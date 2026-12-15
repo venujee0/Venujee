@@ -37,16 +37,24 @@ function extra(ch,t){
  return null;
 }
 var fallbackMistake=['','','Do not skip units, sign conventions or the stated assumptions. Check that the final result is physically meaningful.','इकाइयाँ, चिह्न परंपरा और दी गई मान्यताएँ न छोड़ें। अंतिम परिणाम भौतिक रूप से उचित है या नहीं, जाँचें।'];
+var subjRules={
+ physics:['Identify the physical system, draw a clean free-body/circuit/ray diagram, and define coordinate axes or sign convention for '+'"TITLE"'+'.','भौतिक निकाय पहचानें, स्पष्ट आरेख बनाएँ और निर्देशांक अक्ष/चिह्न परिपाटी तय करें।','Check vector directions, SI units, and limiting cases (e.g. θ→0, m→∞) before finalising.','सदिश दिशा, SI मात्रक और सीमांत स्थितियाँ जाँचें।'],
+ chemistry:['Write the balanced chemical species/equation, state phase and medium, and track moles, charge, or electron transfer.','संतुलित रासायनिक समीकरण, अवस्था व माध्यम लिखें तथा मोल/आवेश/इलेक्ट्रॉन स्थानांतरण ट्रैक करें।','Verify stoichiometry, sign of ΔH/ΔG/E°, and reaction conditions (T, P, catalyst/solvent).','स्टॉइकियोमेट्री, ΔH/ΔG/E° के चिह्न और अभिक्रिया शर्तें सत्यापित करें।'],
+ maths:['State the domain, principal branch, or parameter constraints before manipulating algebraic/geometric expressions.','बीजगणितीय या ज्यामितीय व्यंजक हल करने से पहले प्रांत, मुख्य शाखा या प्राचल शर्तें लिखें।','Test boundary values, extraneous roots, and special cases against the original condition.','सीमांत मान, अतिरिक्त मूल और मूल शर्त से उत्तर की पुष्टि करें।']
+};
 CH.forEach(function(ch){
  var isMath=ch.cls===11&&ch.subject==='maths';
- var n=Number(ch.ord),r=isMath?(rules[n]||fallbackMistake):fallbackMistake;
+ var n=Number(ch.ord),r=isMath?(rules[n]||subjRules.maths):(subjRules[ch.subject]||subjRules.physics);
  (ch.sections||[]).forEach(function(s){
   var title=(s.h&&s.h.en)||'';
   if(!/^\s*\d+(?:\.\d+)*\s+/.test(title))return;
   if(s._depthGuideAdded)return;
+  var bodyEn=(s.body&&s.body.en)||'';
+  if(/data-part-complete=["']1["']|<h3>12\./i.test(bodyEn))return;
   var x=isMath?extra(n,title.toLowerCase()):null;
-  var enSteps=(x?[x[0]]:[]).concat(base.map(function(v){return v[0];}));
-  var hiSteps=(x?[x[1]]:[]).concat(base.map(function(v){return v[1];}));
+  var cleanT=title.replace(/^\s*\d+(?:\.\d+)*\s+/,'').trim();
+  var enSteps=(x?[x[0]]:[]).concat(['Identify the given quantities and constraints specific to '+cleanT+'.',r[0],'Verify units, domain, and limiting cases for '+cleanT+'.']);
+  var hiSteps=(x?[x[1]]:[]).concat([cleanT+' से संबंधित दी गई राशियाँ व शर्तें पहचानें।',r[1],cleanT+' के मात्रक, प्रांत और सीमांत स्थितियाँ जाँचें।']);
   var en='<details class="topic-solve-guide"><summary>How to solve questions from this topic</summary><ol>'+enSteps.map(function(v){return '<li>'+v+'</li>';}).join('')+'</ol><p><b>Common mistake:</b> '+r[2]+'</p></details>';
   var hi='<details class="topic-solve-guide"><summary>इस विषय के प्रश्न कैसे हल करें</summary><ol>'+hiSteps.map(function(v){return '<li>'+v+'</li>';}).join('')+'</ol><p><b>सामान्य गलती:</b> '+r[3]+'</p></details>';
   if(s.body&&typeof s.body==='object'){s.body.en=(s.body.en||'')+en;s.body.hi=(s.body.hi||'')+hi;}

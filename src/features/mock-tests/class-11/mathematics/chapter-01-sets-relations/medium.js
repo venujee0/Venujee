@@ -1808,4 +1808,4 @@
       }
     ]
   }
-];if(typeof module!=='undefined'&&module.exports)module.exports=bank;else(root.VenuJEEQuestionBank||(root.VenuJEEQuestionBank={})).medium=bank;})(typeof globalThis!=='undefined'?globalThis:this);
+];if(typeof module!=="undefined"&&module.exports)module.exports=bank;(root.VenuJEEQuestionBank||(root.VenuJEEQuestionBank={})).medium=bank;})(typeof globalThis!=="undefined"?globalThis:this);

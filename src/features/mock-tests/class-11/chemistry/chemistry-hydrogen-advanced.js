@@ -1,1 +1,12523 @@
-(function(w){'use strict';w.VENU_CHAPTER_MOCK_BANKS=w.VENU_CHAPTER_MOCK_BANKS||{};w.VENU_CHAPTER_MOCK_BANKS["chemistry-hydrogen-advanced"]={"questions": [{"id": "chemistry-hydrogen-advanced_Q001", "difficulty": "medium", "question": {"en": "[JEE Main] For an atomic orbital with principal quantum number n = 5 and azimuthal l = 1, radial and angular nodes are:", "hi": "[JEE Main] क्वांटम संख्या n = 5 और l = 1 वाले परमाणु कक्षक में त्रिज्यीय व कोणीय नोड्स हैं:"}, "options": [{"en": "4 radial, 1 angular", "hi": "4 radial, 1 angular"}, {"en": "3 radial, 1 angular", "hi": "3 radial, 1 angular"}, {"en": "5 radial, 1 angular", "hi": "5 radial, 1 angular"}, {"en": "1 radial, 3 angular", "hi": "1 radial, 3 angular"}]}, {"id": "chemistry-hydrogen-advanced_Q002", "difficulty": "medium", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 2.88 and pK_a2 = 10.72. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 2.88 व pK_a2 = 10.72 है। विलयन का pH होगा:"}, "options": [{"en": "10.72", "hi": "10.72"}, {"en": "5.6", "hi": "5.6"}, {"en": "6.8", "hi": "6.8"}, {"en": "2.88", "hi": "2.88"}]}, {"id": "chemistry-hydrogen-advanced_Q003", "difficulty": "medium", "question": {"en": "[JEE Adv] 5 mol monatomic ideal gas goes reversibly from 398 K to 862 K with volume expanding 4×. ΔS/R equals:", "hi": "[JEE Adv] 5 मोल एकपरमाण्विक आदर्श गैस 398 K से 862 K तक फैलती है (आयतन 4 गुना)। ΔS/R है:"}, "options": [{"en": "14.227", "hi": "14.227"}, {"en": "12.727", "hi": "12.727"}, {"en": "6.364", "hi": "6.364"}, {"en": "6.931", "hi": "6.931"}]}, {"id": "chemistry-hydrogen-advanced_Q004", "difficulty": "medium", "question": {"en": "[JEE Adv] At 298 K, cell with n = 2 electrons has E° = 1.43 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 2 वाले सेल का E° = 1.43 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "53.0", "hi": "53.0"}, {"en": "48.5", "hi": "48.5"}, {"en": "97.0", "hi": "97.0"}, {"en": "24.2", "hi": "24.2"}]}, {"id": "chemistry-hydrogen-advanced_Q005", "difficulty": "medium", "question": {"en": "[Olympiad] Electrolyte AB₃ dissociates 63% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB₃ जल में 63% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "1.63", "hi": "1.63"}, {"en": "2.89", "hi": "2.89"}, {"en": "2.49", "hi": "2.49"}, {"en": "4.0", "hi": "4.0"}]}, {"id": "chemistry-hydrogen-advanced_Q006", "difficulty": "medium", "question": {"en": "[JEE Main] Mixing 458 mL of 1.2 M HCl with 470 mL of 2.04 M HCl yields final molarity:", "hi": "[JEE Main] 458 mL, 1.2 M HCl को 470 mL, 2.04 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "1.875 M", "hi": "1.875 M"}, {"en": "1.625 M", "hi": "1.625 M"}, {"en": "0.975 M", "hi": "0.975 M"}, {"en": "1.62 M", "hi": "1.62 M"}]}, {"id": "chemistry-hydrogen-advanced_Q007", "difficulty": "medium", "question": {"en": "[JEE Main] For an atomic orbital with principal quantum number n = 6 and azimuthal l = 0, radial and angular nodes are:", "hi": "[JEE Main] क्वांटम संख्या n = 6 और l = 0 वाले परमाणु कक्षक में त्रिज्यीय व कोणीय नोड्स हैं:"}, "options": [{"en": "5 radial, 0 angular", "hi": "5 radial, 0 angular"}, {"en": "0 radial, 5 angular", "hi": "0 radial, 5 angular"}, {"en": "6 radial, 0 angular", "hi": "6 radial, 0 angular"}, {"en": "5 radial, 0 angular (alt 1)", "hi": "5 radial, 0 angular (alt 1)"}]}, {"id": "chemistry-hydrogen-advanced_Q008", "difficulty": "medium", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 6.45 and pK_a2 = 8.3. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 6.45 व pK_a2 = 8.3 है। विलयन का pH होगा:"}, "options": [{"en": "7.38", "hi": "7.38"}, {"en": "8.3", "hi": "8.3"}, {"en": "6.18", "hi": "6.18"}, {"en": "6.45", "hi": "6.45"}]}, {"id": "chemistry-hydrogen-advanced_Q009", "difficulty": "medium", "question": {"en": "[JEE Adv] 4 mol monatomic ideal gas goes reversibly from 335 K to 643 K with volume expanding 2×. ΔS/R equals:", "hi": "[JEE Adv] 4 मोल एकपरमाण्विक आदर्श गैस 335 K से 643 K तक फैलती है (आयतन 2 गुना)। ΔS/R है:"}, "options": [{"en": "3.342", "hi": "3.342"}, {"en": "2.773", "hi": "2.773"}, {"en": "8.185", "hi": "8.185"}, {"en": "6.685", "hi": "6.685"}]}, {"id": "chemistry-hydrogen-advanced_Q010", "difficulty": "medium", "question": {"en": "[JEE Adv] At 298 K, cell with n = 3 electrons has E° = 1.19 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 3 वाले सेल का E° = 1.19 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "121.0", "hi": "121.0"}, {"en": "30.2", "hi": "30.2"}, {"en": "60.5", "hi": "60.5"}, {"en": "65.0", "hi": "65.0"}]}, {"id": "chemistry-hydrogen-advanced_Q011", "difficulty": "medium", "question": {"en": "[Olympiad] Electrolyte AB dissociates 79% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB जल में 79% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "1.39", "hi": "1.39"}, {"en": "2.58", "hi": "2.58"}, {"en": "2.0", "hi": "2.0"}, {"en": "1.79", "hi": "1.79"}]}, {"id": "chemistry-hydrogen-advanced_Q012", "difficulty": "medium", "question": {"en": "[JEE Main] Mixing 348 mL of 0.85 M HCl with 450 mL of 1.18 M HCl yields final molarity:", "hi": "[JEE Main] 348 mL, 0.85 M HCl को 450 mL, 1.18 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "1.036 M", "hi": "1.036 M"}, {"en": "0.622 M", "hi": "0.622 M"}, {"en": "1.015 M", "hi": "1.015 M"}, {"en": "1.286 M", "hi": "1.286 M"}]}, {"id": "chemistry-hydrogen-advanced_Q013", "difficulty": "medium", "question": {"en": "[JEE Main] For an atomic orbital with principal quantum number n = 8 and azimuthal l = 5, radial and angular nodes are:", "hi": "[JEE Main] क्वांटम संख्या n = 8 और l = 5 वाले परमाणु कक्षक में त्रिज्यीय व कोणीय नोड्स हैं:"}, "options": [{"en": "3 radial, 5 angular", "hi": "3 radial, 5 angular"}, {"en": "8 radial, 5 angular", "hi": "8 radial, 5 angular"}, {"en": "2 radial, 5 angular", "hi": "2 radial, 5 angular"}, {"en": "5 radial, 2 angular", "hi": "5 radial, 2 angular"}]}, {"id": "chemistry-hydrogen-advanced_Q014", "difficulty": "medium", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 5.79 and pK_a2 = 9.28. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 5.79 व pK_a2 = 9.28 है। विलयन का pH होगा:"}, "options": [{"en": "6.34", "hi": "6.34"}, {"en": "7.54", "hi": "7.54"}, {"en": "5.79", "hi": "5.79"}, {"en": "9.28", "hi": "9.28"}]}, {"id": "chemistry-hydrogen-advanced_Q015", "difficulty": "medium", "question": {"en": "[JEE Adv] 4 mol monatomic ideal gas goes reversibly from 371 K to 513 K with volume expanding 5×. ΔS/R equals:", "hi": "[JEE Adv] 4 मोल एकपरमाण्विक आदर्श गैस 371 K से 513 K तक फैलती है (आयतन 5 गुना)। ΔS/R है:"}, "options": [{"en": "6.438", "hi": "6.438"}, {"en": "8.382", "hi": "8.382"}, {"en": "9.882", "hi": "9.882"}, {"en": "4.191", "hi": "4.191"}]}, {"id": "chemistry-hydrogen-advanced_Q016", "difficulty": "medium", "question": {"en": "[JEE Adv] At 298 K, cell with n = 1 electrons has E° = 0.4 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 1 वाले सेल का E° = 0.4 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "11.3", "hi": "11.3"}, {"en": "13.6", "hi": "13.6"}, {"en": "6.8", "hi": "6.8"}, {"en": "3.4", "hi": "3.4"}]}, {"id": "chemistry-hydrogen-advanced_Q017", "difficulty": "medium", "question": {"en": "[Olympiad] Electrolyte AB₂ dissociates 21% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB₂ जल में 21% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "1.21", "hi": "1.21"}, {"en": "1.42", "hi": "1.42"}, {"en": "3.0", "hi": "3.0"}, {"en": "1.02", "hi": "1.02"}]}, {"id": "chemistry-hydrogen-advanced_Q018", "difficulty": "medium", "question": {"en": "[JEE Main] Mixing 469 mL of 0.75 M HCl with 493 mL of 0.41 M HCl yields final molarity:", "hi": "[JEE Main] 469 mL, 0.75 M HCl को 493 mL, 0.41 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "0.346 M", "hi": "0.346 M"}, {"en": "0.576 M", "hi": "0.576 M"}, {"en": "0.58 M", "hi": "0.58 M"}, {"en": "0.826 M", "hi": "0.826 M"}]}, {"id": "chemistry-hydrogen-advanced_Q019", "difficulty": "medium", "question": {"en": "[JEE Main] For an atomic orbital with principal quantum number n = 4 and azimuthal l = 0, radial and angular nodes are:", "hi": "[JEE Main] क्वांटम संख्या n = 4 और l = 0 वाले परमाणु कक्षक में त्रिज्यीय व कोणीय नोड्स हैं:"}, "options": [{"en": "3 radial, 0 angular", "hi": "3 radial, 0 angular"}, {"en": "4 radial, 0 angular", "hi": "4 radial, 0 angular"}, {"en": "0 radial, 3 angular", "hi": "0 radial, 3 angular"}, {"en": "3 radial, 0 angular (alt 1)", "hi": "3 radial, 0 angular (alt 1)"}]}, {"id": "chemistry-hydrogen-advanced_Q020", "difficulty": "medium", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 3.1 and pK_a2 = 10.33. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 3.1 व pK_a2 = 10.33 है। विलयन का pH होगा:"}, "options": [{"en": "5.51", "hi": "5.51"}, {"en": "6.71", "hi": "6.71"}, {"en": "10.33", "hi": "10.33"}, {"en": "3.1", "hi": "3.1"}]}, {"id": "chemistry-hydrogen-advanced_Q021", "difficulty": "medium", "question": {"en": "[JEE Adv] 5 mol monatomic ideal gas goes reversibly from 390 K to 841 K with volume expanding 2×. ΔS/R equals:", "hi": "[JEE Adv] 5 मोल एकपरमाण्विक आदर्श गैस 390 K से 841 K तक फैलती है (आयतन 2 गुना)। ΔS/R है:"}, "options": [{"en": "4.614", "hi": "4.614"}, {"en": "10.729", "hi": "10.729"}, {"en": "3.466", "hi": "3.466"}, {"en": "9.229", "hi": "9.229"}]}, {"id": "chemistry-hydrogen-advanced_Q022", "difficulty": "medium", "question": {"en": "[JEE Adv] At 298 K, cell with n = 2 electrons has E° = 1.32 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 2 वाले सेल का E° = 1.32 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "49.2", "hi": "49.2"}, {"en": "22.4", "hi": "22.4"}, {"en": "44.7", "hi": "44.7"}, {"en": "89.4", "hi": "89.4"}]}, {"id": "chemistry-hydrogen-advanced_Q023", "difficulty": "medium", "question": {"en": "[Olympiad] Electrolyte AB₂ dissociates 91% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB₂ जल में 91% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "2.42", "hi": "2.42"}, {"en": "2.82", "hi": "2.82"}, {"en": "1.91", "hi": "1.91"}, {"en": "3.0", "hi": "3.0"}]}, {"id": "chemistry-hydrogen-advanced_Q024", "difficulty": "medium", "question": {"en": "[JEE Main] Mixing 137 mL of 1.21 M HCl with 212 mL of 1.06 M HCl yields final molarity:", "hi": "[JEE Main] 137 mL, 1.21 M HCl को 212 mL, 1.06 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "1.369 M", "hi": "1.369 M"}, {"en": "1.135 M", "hi": "1.135 M"}, {"en": "1.119 M", "hi": "1.119 M"}, {"en": "0.671 M", "hi": "0.671 M"}]}, {"id": "chemistry-hydrogen-advanced_Q025", "difficulty": "medium", "question": {"en": "[JEE Main] For an atomic orbital with principal quantum number n = 5 and azimuthal l = 4, radial and angular nodes are:", "hi": "[JEE Main] क्वांटम संख्या n = 5 और l = 4 वाले परमाणु कक्षक में त्रिज्यीय व कोणीय नोड्स हैं:"}, "options": [{"en": "5 radial, 4 angular", "hi": "5 radial, 4 angular"}, {"en": "0 radial, 4 angular", "hi": "0 radial, 4 angular"}, {"en": "4 radial, 0 angular", "hi": "4 radial, 0 angular"}, {"en": "1 radial, 4 angular", "hi": "1 radial, 4 angular"}]}, {"id": "chemistry-hydrogen-advanced_Q026", "difficulty": "medium", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 6.79 and pK_a2 = 9.57. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 6.79 व pK_a2 = 9.57 है। विलयन का pH होगा:"}, "options": [{"en": "6.79", "hi": "6.79"}, {"en": "9.57", "hi": "9.57"}, {"en": "8.18", "hi": "8.18"}, {"en": "6.98", "hi": "6.98"}]}, {"id": "chemistry-hydrogen-advanced_Q027", "difficulty": "medium", "question": {"en": "[JEE Adv] 3 mol monatomic ideal gas goes reversibly from 250 K to 547 K with volume expanding 3×. ΔS/R equals:", "hi": "[JEE Adv] 3 मोल एकपरमाण्विक आदर्श गैस 250 K से 547 K तक फैलती है (आयतन 3 गुना)। ΔS/R है:"}, "options": [{"en": "6.819", "hi": "6.819"}, {"en": "3.409", "hi": "3.409"}, {"en": "3.296", "hi": "3.296"}, {"en": "8.319", "hi": "8.319"}]}, {"id": "chemistry-hydrogen-advanced_Q028", "difficulty": "medium", "question": {"en": "[JEE Adv] At 298 K, cell with n = 1 electrons has E° = 0.63 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 1 वाले सेल का E° = 0.63 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "5.3", "hi": "5.3"}, {"en": "15.2", "hi": "15.2"}, {"en": "21.4", "hi": "21.4"}, {"en": "10.7", "hi": "10.7"}]}, {"id": "chemistry-hydrogen-advanced_Q029", "difficulty": "medium", "question": {"en": "[Olympiad] Electrolyte AB₃ dissociates 59% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB₃ जल में 59% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "2.77", "hi": "2.77"}, {"en": "1.59", "hi": "1.59"}, {"en": "4.0", "hi": "4.0"}, {"en": "2.37", "hi": "2.37"}]}, {"id": "chemistry-hydrogen-advanced_Q030", "difficulty": "medium", "question": {"en": "[JEE Main] Mixing 165 mL of 1.43 M HCl with 361 mL of 0.2 M HCl yields final molarity:", "hi": "[JEE Main] 165 mL, 1.43 M HCl को 361 mL, 0.2 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "0.836 M", "hi": "0.836 M"}, {"en": "0.586 M", "hi": "0.586 M"}, {"en": "0.815 M", "hi": "0.815 M"}, {"en": "0.352 M", "hi": "0.352 M"}]}, {"id": "chemistry-hydrogen-advanced_Q031", "difficulty": "medium", "question": {"en": "[JEE Main] For an atomic orbital with principal quantum number n = 3 and azimuthal l = 0, radial and angular nodes are:", "hi": "[JEE Main] क्वांटम संख्या n = 3 और l = 0 वाले परमाणु कक्षक में त्रिज्यीय व कोणीय नोड्स हैं:"}, "options": [{"en": "2 radial, 0 angular (alt 1)", "hi": "2 radial, 0 angular (alt 1)"}, {"en": "2 radial, 0 angular", "hi": "2 radial, 0 angular"}, {"en": "0 radial, 2 angular", "hi": "0 radial, 2 angular"}, {"en": "3 radial, 0 angular", "hi": "3 radial, 0 angular"}]}, {"id": "chemistry-hydrogen-advanced_Q032", "difficulty": "medium", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 6.79 and pK_a2 = 11.11. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 6.79 व pK_a2 = 11.11 है। विलयन का pH होगा:"}, "options": [{"en": "11.11", "hi": "11.11"}, {"en": "6.79", "hi": "6.79"}, {"en": "8.95", "hi": "8.95"}, {"en": "7.75", "hi": "7.75"}]}, {"id": "chemistry-hydrogen-advanced_Q033", "difficulty": "medium", "question": {"en": "[JEE Adv] 5 mol monatomic ideal gas goes reversibly from 262 K to 847 K with volume expanding 3×. ΔS/R equals:", "hi": "[JEE Adv] 5 मोल एकपरमाण्विक आदर्श गैस 262 K से 847 K तक फैलती है (आयतन 3 गुना)। ΔS/R है:"}, "options": [{"en": "5.493", "hi": "5.493"}, {"en": "7.146", "hi": "7.146"}, {"en": "14.293", "hi": "14.293"}, {"en": "15.793", "hi": "15.793"}]}, {"id": "chemistry-hydrogen-advanced_Q034", "difficulty": "medium", "question": {"en": "[JEE Adv] At 298 K, cell with n = 1 electrons has E° = 0.74 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 1 वाले सेल का E° = 0.74 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "12.5", "hi": "12.5"}, {"en": "17.0", "hi": "17.0"}, {"en": "25.0", "hi": "25.0"}, {"en": "6.2", "hi": "6.2"}]}, {"id": "chemistry-hydrogen-advanced_Q035", "difficulty": "medium", "question": {"en": "[Olympiad] Electrolyte AB₃ dissociates 73% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB₃ जल में 73% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "2.79", "hi": "2.79"}, {"en": "4.0", "hi": "4.0"}, {"en": "3.19", "hi": "3.19"}, {"en": "1.73", "hi": "1.73"}]}, {"id": "chemistry-hydrogen-advanced_Q036", "difficulty": "medium", "question": {"en": "[JEE Main] Mixing 321 mL of 0.2 M HCl with 384 mL of 2.33 M HCl yields final molarity:", "hi": "[JEE Main] 321 mL, 0.2 M HCl को 384 mL, 2.33 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "0.816 M", "hi": "0.816 M"}, {"en": "1.265 M", "hi": "1.265 M"}, {"en": "1.61 M", "hi": "1.61 M"}, {"en": "1.36 M", "hi": "1.36 M"}]}, {"id": "chemistry-hydrogen-advanced_Q037", "difficulty": "medium", "question": {"en": "[JEE Main] For an atomic orbital with principal quantum number n = 4 and azimuthal l = 1, radial and angular nodes are:", "hi": "[JEE Main] क्वांटम संख्या n = 4 और l = 1 वाले परमाणु कक्षक में त्रिज्यीय व कोणीय नोड्स हैं:"}, "options": [{"en": "4 radial, 1 angular", "hi": "4 radial, 1 angular"}, {"en": "1 radial, 2 angular", "hi": "1 radial, 2 angular"}, {"en": "2 radial, 1 angular", "hi": "2 radial, 1 angular"}, {"en": "3 radial, 1 angular", "hi": "3 radial, 1 angular"}]}, {"id": "chemistry-hydrogen-advanced_Q038", "difficulty": "medium", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 3.63 and pK_a2 = 11.82. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 3.63 व pK_a2 = 11.82 है। विलयन का pH होगा:"}, "options": [{"en": "3.63", "hi": "3.63"}, {"en": "11.82", "hi": "11.82"}, {"en": "7.72", "hi": "7.72"}, {"en": "6.52", "hi": "6.52"}]}, {"id": "chemistry-hydrogen-advanced_Q039", "difficulty": "medium", "question": {"en": "[JEE Adv] 6 mol monatomic ideal gas goes reversibly from 285 K to 661 K with volume expanding 4×. ΔS/R equals:", "hi": "[JEE Adv] 6 मोल एकपरमाण्विक आदर्श गैस 285 K से 661 K तक फैलती है (आयतन 4 गुना)। ΔS/R है:"}, "options": [{"en": "15.889", "hi": "15.889"}, {"en": "8.318", "hi": "8.318"}, {"en": "17.389", "hi": "17.389"}, {"en": "7.944", "hi": "7.944"}]}, {"id": "chemistry-hydrogen-advanced_Q040", "difficulty": "medium", "question": {"en": "[JEE Adv] At 298 K, cell with n = 3 electrons has E° = 1.11 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 3 वाले सेल का E° = 1.11 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "112.8", "hi": "112.8"}, {"en": "56.4", "hi": "56.4"}, {"en": "60.9", "hi": "60.9"}, {"en": "28.2", "hi": "28.2"}]}, {"id": "chemistry-hydrogen-advanced_Q041", "difficulty": "medium", "question": {"en": "[Olympiad] Electrolyte AB dissociates 69% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB जल में 69% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "1.29", "hi": "1.29"}, {"en": "2.38", "hi": "2.38"}, {"en": "2.0", "hi": "2.0"}, {"en": "1.69", "hi": "1.69"}]}, {"id": "chemistry-hydrogen-advanced_Q042", "difficulty": "medium", "question": {"en": "[JEE Main] Mixing 420 mL of 1.99 M HCl with 276 mL of 1.87 M HCl yields final molarity:", "hi": "[JEE Main] 420 mL, 1.99 M HCl को 276 mL, 1.87 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "1.942 M", "hi": "1.942 M"}, {"en": "2.192 M", "hi": "2.192 M"}, {"en": "1.165 M", "hi": "1.165 M"}, {"en": "1.93 M", "hi": "1.93 M"}]}, {"id": "chemistry-hydrogen-advanced_Q043", "difficulty": "medium", "question": {"en": "[JEE Main] For an atomic orbital with principal quantum number n = 6 and azimuthal l = 1, radial and angular nodes are:", "hi": "[JEE Main] क्वांटम संख्या n = 6 और l = 1 वाले परमाणु कक्षक में त्रिज्यीय व कोणीय नोड्स हैं:"}, "options": [{"en": "1 radial, 4 angular", "hi": "1 radial, 4 angular"}, {"en": "4 radial, 1 angular", "hi": "4 radial, 1 angular"}, {"en": "6 radial, 1 angular", "hi": "6 radial, 1 angular"}, {"en": "5 radial, 1 angular", "hi": "5 radial, 1 angular"}]}, {"id": "chemistry-hydrogen-advanced_Q044", "difficulty": "medium", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 3.55 and pK_a2 = 11.26. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 3.55 व pK_a2 = 11.26 है। विलयन का pH होगा:"}, "options": [{"en": "3.55", "hi": "3.55"}, {"en": "6.2", "hi": "6.2"}, {"en": "11.26", "hi": "11.26"}, {"en": "7.4", "hi": "7.4"}]}, {"id": "chemistry-hydrogen-advanced_Q045", "difficulty": "medium", "question": {"en": "[JEE Adv] 1 mol monatomic ideal gas goes reversibly from 329 K to 809 K with volume expanding 6×. ΔS/R equals:", "hi": "[JEE Adv] 1 मोल एकपरमाण्विक आदर्श गैस 329 K से 809 K तक फैलती है (आयतन 6 गुना)। ΔS/R है:"}, "options": [{"en": "3.141", "hi": "3.141"}, {"en": "4.641", "hi": "4.641"}, {"en": "1.571", "hi": "1.571"}, {"en": "1.792", "hi": "1.792"}]}, {"id": "chemistry-hydrogen-advanced_Q046", "difficulty": "medium", "question": {"en": "[JEE Adv] At 298 K, cell with n = 1 electrons has E° = 0.89 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 1 वाले सेल का E° = 0.89 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "15.1", "hi": "15.1"}, {"en": "19.6", "hi": "19.6"}, {"en": "7.5", "hi": "7.5"}, {"en": "30.2", "hi": "30.2"}]}, {"id": "chemistry-hydrogen-advanced_Q047", "difficulty": "medium", "question": {"en": "[Olympiad] Electrolyte AB dissociates 25% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB जल में 25% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "2.0", "hi": "2.0"}, {"en": "1.25", "hi": "1.25"}, {"en": "0.85", "hi": "0.85"}, {"en": "1.5", "hi": "1.5"}]}, {"id": "chemistry-hydrogen-advanced_Q048", "difficulty": "medium", "question": {"en": "[JEE Main] Mixing 347 mL of 0.42 M HCl with 421 mL of 2.21 M HCl yields final molarity:", "hi": "[JEE Main] 347 mL, 0.42 M HCl को 421 mL, 2.21 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "0.841 M", "hi": "0.841 M"}, {"en": "1.651 M", "hi": "1.651 M"}, {"en": "1.315 M", "hi": "1.315 M"}, {"en": "1.401 M", "hi": "1.401 M"}]}, {"id": "chemistry-hydrogen-advanced_Q049", "difficulty": "medium", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 5.38 and pK_a2 = 9.65. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 5.38 व pK_a2 = 9.65 है। विलयन का pH होगा:"}, "options": [{"en": "6.32", "hi": "6.32"}, {"en": "9.65", "hi": "9.65"}, {"en": "7.52", "hi": "7.52"}, {"en": "5.38", "hi": "5.38"}]}, {"id": "chemistry-hydrogen-advanced_Q050", "difficulty": "medium", "question": {"en": "[JEE Adv] 2 mol monatomic ideal gas goes reversibly from 379 K to 542 K with volume expanding 7×. ΔS/R equals:", "hi": "[JEE Adv] 2 मोल एकपरमाण्विक आदर्श गैस 379 K से 542 K तक फैलती है (आयतन 7 गुना)। ΔS/R है:"}, "options": [{"en": "6.465", "hi": "6.465"}, {"en": "2.482", "hi": "2.482"}, {"en": "3.892", "hi": "3.892"}, {"en": "4.965", "hi": "4.965"}]}, {"id": "chemistry-hydrogen-advanced_Q051", "difficulty": "medium", "question": {"en": "[JEE Adv] At 298 K, cell with n = 1 electrons has E° = 1.41 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 1 वाले सेल का E° = 1.41 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "23.9", "hi": "23.9"}, {"en": "47.8", "hi": "47.8"}, {"en": "11.9", "hi": "11.9"}, {"en": "28.4", "hi": "28.4"}]}, {"id": "chemistry-hydrogen-advanced_Q052", "difficulty": "medium", "question": {"en": "[Olympiad] Electrolyte AB₂ dissociates 82% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB₂ जल में 82% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "2.24", "hi": "2.24"}, {"en": "2.64", "hi": "2.64"}, {"en": "3.0", "hi": "3.0"}, {"en": "1.82", "hi": "1.82"}]}, {"id": "chemistry-hydrogen-advanced_Q053", "difficulty": "medium", "question": {"en": "[JEE Main] Mixing 416 mL of 0.3 M HCl with 358 mL of 1.87 M HCl yields final molarity:", "hi": "[JEE Main] 416 mL, 0.3 M HCl को 358 mL, 1.87 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "0.616 M", "hi": "0.616 M"}, {"en": "1.026 M", "hi": "1.026 M"}, {"en": "1.276 M", "hi": "1.276 M"}, {"en": "1.085 M", "hi": "1.085 M"}]}, {"id": "chemistry-hydrogen-advanced_Q054", "difficulty": "medium", "question": {"en": "[JEE Main] For an atomic orbital with principal quantum number n = 8 and azimuthal l = 3, radial and angular nodes are:", "hi": "[JEE Main] क्वांटम संख्या n = 8 और l = 3 वाले परमाणु कक्षक में त्रिज्यीय व कोणीय नोड्स हैं:"}, "options": [{"en": "8 radial, 3 angular", "hi": "8 radial, 3 angular"}, {"en": "3 radial, 4 angular", "hi": "3 radial, 4 angular"}, {"en": "4 radial, 3 angular", "hi": "4 radial, 3 angular"}, {"en": "5 radial, 3 angular", "hi": "5 radial, 3 angular"}]}, {"id": "chemistry-hydrogen-advanced_Q055", "difficulty": "medium", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 5.19 and pK_a2 = 8.84. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 5.19 व pK_a2 = 8.84 है। विलयन का pH होगा:"}, "options": [{"en": "7.02", "hi": "7.02"}, {"en": "5.82", "hi": "5.82"}, {"en": "5.19", "hi": "5.19"}, {"en": "8.84", "hi": "8.84"}]}, {"id": "chemistry-hydrogen-advanced_Q056", "difficulty": "medium", "question": {"en": "[JEE Adv] 1 mol monatomic ideal gas goes reversibly from 333 K to 838 K with volume expanding 3×. ΔS/R equals:", "hi": "[JEE Adv] 1 मोल एकपरमाण्विक आदर्श गैस 333 K से 838 K तक फैलती है (आयतन 3 गुना)। ΔS/R है:"}, "options": [{"en": "2.483", "hi": "2.483"}, {"en": "1.242", "hi": "1.242"}, {"en": "1.099", "hi": "1.099"}, {"en": "3.983", "hi": "3.983"}]}, {"id": "chemistry-hydrogen-advanced_Q057", "difficulty": "medium", "question": {"en": "[JEE Adv] At 298 K, cell with n = 2 electrons has E° = 1.66 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 2 वाले सेल का E° = 1.66 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "112.6", "hi": "112.6"}, {"en": "56.3", "hi": "56.3"}, {"en": "60.8", "hi": "60.8"}, {"en": "28.1", "hi": "28.1"}]}, {"id": "chemistry-hydrogen-advanced_Q058", "difficulty": "medium", "question": {"en": "[Olympiad] Electrolyte AB₃ dissociates 65% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB₃ जल में 65% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "2.95", "hi": "2.95"}, {"en": "1.65", "hi": "1.65"}, {"en": "2.55", "hi": "2.55"}, {"en": "4.0", "hi": "4.0"}]}, {"id": "chemistry-hydrogen-advanced_Q059", "difficulty": "medium", "question": {"en": "[JEE Main] Mixing 486 mL of 1.92 M HCl with 221 mL of 1.41 M HCl yields final molarity:", "hi": "[JEE Main] 486 mL, 1.92 M HCl को 221 mL, 1.41 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "1.761 M", "hi": "1.761 M"}, {"en": "2.011 M", "hi": "2.011 M"}, {"en": "1.665 M", "hi": "1.665 M"}, {"en": "1.057 M", "hi": "1.057 M"}]}, {"id": "chemistry-hydrogen-advanced_Q060", "difficulty": "medium", "question": {"en": "[JEE Main] For an atomic orbital with principal quantum number n = 8 and azimuthal l = 7, radial and angular nodes are:", "hi": "[JEE Main] क्वांटम संख्या n = 8 और l = 7 वाले परमाणु कक्षक में त्रिज्यीय व कोणीय नोड्स हैं:"}, "options": [{"en": "1 radial, 7 angular", "hi": "1 radial, 7 angular"}, {"en": "7 radial, 0 angular", "hi": "7 radial, 0 angular"}, {"en": "8 radial, 7 angular", "hi": "8 radial, 7 angular"}, {"en": "0 radial, 7 angular", "hi": "0 radial, 7 angular"}]}, {"id": "chemistry-hydrogen-advanced_Q061", "difficulty": "hard", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 2.52 and pK_a2 = 8.97. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 2.52 व pK_a2 = 8.97 है। विलयन का pH होगा:"}, "options": [{"en": "2.52", "hi": "2.52"}, {"en": "8.97", "hi": "8.97"}, {"en": "5.75", "hi": "5.75"}, {"en": "4.55", "hi": "4.55"}]}, {"id": "chemistry-hydrogen-advanced_Q062", "difficulty": "hard", "question": {"en": "[JEE Adv] 3 mol monatomic ideal gas goes reversibly from 264 K to 766 K with volume expanding 4×. ΔS/R equals:", "hi": "[JEE Adv] 3 मोल एकपरमाण्विक आदर्श गैस 264 K से 766 K तक फैलती है (आयतन 4 गुना)। ΔS/R है:"}, "options": [{"en": "8.952", "hi": "8.952"}, {"en": "10.452", "hi": "10.452"}, {"en": "4.159", "hi": "4.159"}, {"en": "4.476", "hi": "4.476"}]}, {"id": "chemistry-hydrogen-advanced_Q063", "difficulty": "hard", "question": {"en": "[JEE Adv] At 298 K, cell with n = 3 electrons has E° = 1.25 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 3 वाले सेल का E° = 1.25 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "127.2", "hi": "127.2"}, {"en": "31.8", "hi": "31.8"}, {"en": "68.1", "hi": "68.1"}, {"en": "63.6", "hi": "63.6"}]}, {"id": "chemistry-hydrogen-advanced_Q064", "difficulty": "hard", "question": {"en": "[Olympiad] Electrolyte AB dissociates 81% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB जल में 81% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "1.81", "hi": "1.81"}, {"en": "2.62", "hi": "2.62"}, {"en": "2.0", "hi": "2.0"}, {"en": "1.41", "hi": "1.41"}]}, {"id": "chemistry-hydrogen-advanced_Q065", "difficulty": "hard", "question": {"en": "[JEE Main] Mixing 450 mL of 0.25 M HCl with 272 mL of 0.45 M HCl yields final molarity:", "hi": "[JEE Main] 450 mL, 0.25 M HCl को 272 mL, 0.45 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "0.575 M", "hi": "0.575 M"}, {"en": "0.325 M", "hi": "0.325 M"}, {"en": "0.35 M", "hi": "0.35 M"}, {"en": "0.195 M", "hi": "0.195 M"}]}, {"id": "chemistry-hydrogen-advanced_Q066", "difficulty": "hard", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 5.86 and pK_a2 = 10.16. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 5.86 व pK_a2 = 10.16 है। विलयन का pH होगा:"}, "options": [{"en": "5.86", "hi": "5.86"}, {"en": "6.81", "hi": "6.81"}, {"en": "10.16", "hi": "10.16"}, {"en": "8.01", "hi": "8.01"}]}, {"id": "chemistry-hydrogen-advanced_Q067", "difficulty": "hard", "question": {"en": "[JEE Adv] 6 mol monatomic ideal gas goes reversibly from 450 K to 548 K with volume expanding 5×. ΔS/R equals:", "hi": "[JEE Adv] 6 मोल एकपरमाण्विक आदर्श गैस 450 K से 548 K तक फैलती है (आयतन 5 गुना)। ΔS/R है:"}, "options": [{"en": "5.715", "hi": "5.715"}, {"en": "11.43", "hi": "11.43"}, {"en": "9.657", "hi": "9.657"}, {"en": "12.93", "hi": "12.93"}]}, {"id": "chemistry-hydrogen-advanced_Q068", "difficulty": "hard", "question": {"en": "[JEE Adv] At 298 K, cell with n = 3 electrons has E° = 1.28 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 3 वाले सेल का E° = 1.28 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "65.1", "hi": "65.1"}, {"en": "32.5", "hi": "32.5"}, {"en": "130.2", "hi": "130.2"}, {"en": "69.6", "hi": "69.6"}]}, {"id": "chemistry-hydrogen-advanced_Q069", "difficulty": "hard", "question": {"en": "[JEE Main] Mixing 448 mL of 0.48 M HCl with 449 mL of 0.77 M HCl yields final molarity:", "hi": "[JEE Main] 448 mL, 0.48 M HCl को 449 mL, 0.77 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "0.875 M", "hi": "0.875 M"}, {"en": "0.625 M (alt 1)", "hi": "0.625 M (alt 1)"}, {"en": "0.625 M", "hi": "0.625 M"}, {"en": "0.375 M", "hi": "0.375 M"}]}, {"id": "chemistry-hydrogen-advanced_Q070", "difficulty": "hard", "question": {"en": "[JEE Main] For an atomic orbital with principal quantum number n = 2 and azimuthal l = 1, radial and angular nodes are:", "hi": "[JEE Main] क्वांटम संख्या n = 2 और l = 1 वाले परमाणु कक्षक में त्रिज्यीय व कोणीय नोड्स हैं:"}, "options": [{"en": "1 radial, 0 angular", "hi": "1 radial, 0 angular"}, {"en": "0 radial, 1 angular", "hi": "0 radial, 1 angular"}, {"en": "1 radial, 1 angular", "hi": "1 radial, 1 angular"}, {"en": "2 radial, 1 angular", "hi": "2 radial, 1 angular"}]}, {"id": "chemistry-hydrogen-advanced_Q071", "difficulty": "hard", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 6.22 and pK_a2 = 10.08. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 6.22 व pK_a2 = 10.08 है। विलयन का pH होगा:"}, "options": [{"en": "8.15", "hi": "8.15"}, {"en": "6.22", "hi": "6.22"}, {"en": "6.95", "hi": "6.95"}, {"en": "10.08", "hi": "10.08"}]}, {"id": "chemistry-hydrogen-advanced_Q072", "difficulty": "hard", "question": {"en": "[JEE Adv] 4 mol monatomic ideal gas goes reversibly from 328 K to 670 K with volume expanding 3×. ΔS/R equals:", "hi": "[JEE Adv] 4 मोल एकपरमाण्विक आदर्श गैस 328 K से 670 K तक फैलती है (आयतन 3 गुना)। ΔS/R है:"}, "options": [{"en": "4.34", "hi": "4.34"}, {"en": "4.394", "hi": "4.394"}, {"en": "8.68", "hi": "8.68"}, {"en": "10.18", "hi": "10.18"}]}, {"id": "chemistry-hydrogen-advanced_Q073", "difficulty": "hard", "question": {"en": "[JEE Adv] At 298 K, cell with n = 2 electrons has E° = 1.12 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 2 वाले सेल का E° = 1.12 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "42.5", "hi": "42.5"}, {"en": "19.0", "hi": "19.0"}, {"en": "38.0", "hi": "38.0"}, {"en": "76.0", "hi": "76.0"}]}, {"id": "chemistry-hydrogen-advanced_Q074", "difficulty": "hard", "question": {"en": "[Olympiad] Electrolyte AB dissociates 48% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB जल में 48% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "2.0", "hi": "2.0"}, {"en": "1.08", "hi": "1.08"}, {"en": "1.96", "hi": "1.96"}, {"en": "1.48", "hi": "1.48"}]}, {"id": "chemistry-hydrogen-advanced_Q075", "difficulty": "hard", "question": {"en": "[JEE Main] Mixing 470 mL of 1.87 M HCl with 424 mL of 0.13 M HCl yields final molarity:", "hi": "[JEE Main] 470 mL, 1.87 M HCl को 424 mL, 0.13 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "1.045 M", "hi": "1.045 M"}, {"en": "0.627 M", "hi": "0.627 M"}, {"en": "1.0 M", "hi": "1.0 M"}, {"en": "1.295 M", "hi": "1.295 M"}]}, {"id": "chemistry-hydrogen-advanced_Q076", "difficulty": "hard", "question": {"en": "[JEE Main] For an atomic orbital with principal quantum number n = 2 and azimuthal l = 0, radial and angular nodes are:", "hi": "[JEE Main] क्वांटम संख्या n = 2 और l = 0 वाले परमाणु कक्षक में त्रिज्यीय व कोणीय नोड्स हैं:"}, "options": [{"en": "2 radial, 0 angular", "hi": "2 radial, 0 angular"}, {"en": "1 radial, 0 angular", "hi": "1 radial, 0 angular"}, {"en": "0 radial, 1 angular", "hi": "0 radial, 1 angular"}, {"en": "1 radial, 0 angular (alt 1)", "hi": "1 radial, 0 angular (alt 1)"}]}, {"id": "chemistry-hydrogen-advanced_Q077", "difficulty": "hard", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 5.65 and pK_a2 = 12.37. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 5.65 व pK_a2 = 12.37 है। विलयन का pH होगा:"}, "options": [{"en": "12.37", "hi": "12.37"}, {"en": "7.81", "hi": "7.81"}, {"en": "9.01", "hi": "9.01"}, {"en": "5.65", "hi": "5.65"}]}, {"id": "chemistry-hydrogen-advanced_Q078", "difficulty": "hard", "question": {"en": "[JEE Adv] 1 mol monatomic ideal gas goes reversibly from 253 K to 768 K with volume expanding 4×. ΔS/R equals:", "hi": "[JEE Adv] 1 मोल एकपरमाण्विक आदर्श गैस 253 K से 768 K तक फैलती है (आयतन 4 गुना)। ΔS/R है:"}, "options": [{"en": "1.386", "hi": "1.386"}, {"en": "4.552", "hi": "4.552"}, {"en": "3.052", "hi": "3.052"}, {"en": "1.526", "hi": "1.526"}]}, {"id": "chemistry-hydrogen-advanced_Q079", "difficulty": "hard", "question": {"en": "[JEE Adv] At 298 K, cell with n = 1 electrons has E° = 1.68 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 1 वाले सेल का E° = 1.68 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "57.0", "hi": "57.0"}, {"en": "28.5", "hi": "28.5"}, {"en": "14.2", "hi": "14.2"}, {"en": "33.0", "hi": "33.0"}]}, {"id": "chemistry-hydrogen-advanced_Q080", "difficulty": "hard", "question": {"en": "[Olympiad] Electrolyte AB₂ dissociates 34% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB₂ जल में 34% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "1.68", "hi": "1.68"}, {"en": "1.34", "hi": "1.34"}, {"en": "1.28", "hi": "1.28"}, {"en": "3.0", "hi": "3.0"}]}, {"id": "chemistry-hydrogen-advanced_Q081", "difficulty": "hard", "question": {"en": "[JEE Main] Mixing 331 mL of 1.91 M HCl with 57 mL of 0.18 M HCl yields final molarity:", "hi": "[JEE Main] 331 mL, 1.91 M HCl को 57 mL, 0.18 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "1.906 M", "hi": "1.906 M"}, {"en": "1.656 M", "hi": "1.656 M"}, {"en": "0.994 M", "hi": "0.994 M"}, {"en": "1.045 M", "hi": "1.045 M"}]}, {"id": "chemistry-hydrogen-advanced_Q082", "difficulty": "hard", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 4.87 and pK_a2 = 8.84. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 4.87 व pK_a2 = 8.84 है। विलयन का pH होगा:"}, "options": [{"en": "6.86", "hi": "6.86"}, {"en": "8.84", "hi": "8.84"}, {"en": "5.66", "hi": "5.66"}, {"en": "4.87", "hi": "4.87"}]}, {"id": "chemistry-hydrogen-advanced_Q083", "difficulty": "hard", "question": {"en": "[JEE Adv] 2 mol monatomic ideal gas goes reversibly from 443 K to 598 K with volume expanding 2×. ΔS/R equals:", "hi": "[JEE Adv] 2 मोल एकपरमाण्विक आदर्श गैस 443 K से 598 K तक फैलती है (आयतन 2 गुना)। ΔS/R है:"}, "options": [{"en": "2.286", "hi": "2.286"}, {"en": "1.143", "hi": "1.143"}, {"en": "1.386", "hi": "1.386"}, {"en": "3.786", "hi": "3.786"}]}, {"id": "chemistry-hydrogen-advanced_Q084", "difficulty": "hard", "question": {"en": "[JEE Adv] At 298 K, cell with n = 1 electrons has E° = 1.09 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 1 वाले सेल का E° = 1.09 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "9.2", "hi": "9.2"}, {"en": "37.0", "hi": "37.0"}, {"en": "18.5", "hi": "18.5"}, {"en": "23.0", "hi": "23.0"}]}, {"id": "chemistry-hydrogen-advanced_Q085", "difficulty": "hard", "question": {"en": "[Olympiad] Electrolyte AB dissociates 41% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB जल में 41% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "2.0", "hi": "2.0"}, {"en": "1.82", "hi": "1.82"}, {"en": "1.41", "hi": "1.41"}, {"en": "1.01", "hi": "1.01"}]}, {"id": "chemistry-hydrogen-advanced_Q086", "difficulty": "hard", "question": {"en": "[JEE Main] Mixing 250 mL of 1.55 M HCl with 340 mL of 0.73 M HCl yields final molarity:", "hi": "[JEE Main] 250 mL, 1.55 M HCl को 340 mL, 0.73 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "1.077 M", "hi": "1.077 M"}, {"en": "1.14 M", "hi": "1.14 M"}, {"en": "1.327 M", "hi": "1.327 M"}, {"en": "0.646 M", "hi": "0.646 M"}]}, {"id": "chemistry-hydrogen-advanced_Q087", "difficulty": "hard", "question": {"en": "[JEE Main] For an atomic orbital with principal quantum number n = 8 and azimuthal l = 2, radial and angular nodes are:", "hi": "[JEE Main] क्वांटम संख्या n = 8 और l = 2 वाले परमाणु कक्षक में त्रिज्यीय व कोणीय नोड्स हैं:"}, "options": [{"en": "2 radial, 5 angular", "hi": "2 radial, 5 angular"}, {"en": "8 radial, 2 angular", "hi": "8 radial, 2 angular"}, {"en": "6 radial, 2 angular", "hi": "6 radial, 2 angular"}, {"en": "5 radial, 2 angular", "hi": "5 radial, 2 angular"}]}, {"id": "chemistry-hydrogen-advanced_Q088", "difficulty": "hard", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 4.47 and pK_a2 = 12.22. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 4.47 व pK_a2 = 12.22 है। विलयन का pH होगा:"}, "options": [{"en": "12.22", "hi": "12.22"}, {"en": "4.47", "hi": "4.47"}, {"en": "7.15", "hi": "7.15"}, {"en": "8.35", "hi": "8.35"}]}, {"id": "chemistry-hydrogen-advanced_Q089", "difficulty": "hard", "question": {"en": "[JEE Adv] 1 mol monatomic ideal gas goes reversibly from 362 K to 850 K with volume expanding 7×. ΔS/R equals:", "hi": "[JEE Adv] 1 मोल एकपरमाण्विक आदर्श गैस 362 K से 850 K तक फैलती है (आयतन 7 गुना)। ΔS/R है:"}, "options": [{"en": "1.613", "hi": "1.613"}, {"en": "1.946", "hi": "1.946"}, {"en": "3.226", "hi": "3.226"}, {"en": "4.726", "hi": "4.726"}]}, {"id": "chemistry-hydrogen-advanced_Q090", "difficulty": "hard", "question": {"en": "[JEE Adv] At 298 K, cell with n = 2 electrons has E° = 1.15 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 2 वाले सेल का E° = 1.15 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "43.5", "hi": "43.5"}, {"en": "39.0", "hi": "39.0"}, {"en": "19.5", "hi": "19.5"}, {"en": "78.0", "hi": "78.0"}]}, {"id": "chemistry-hydrogen-advanced_Q091", "difficulty": "hard", "question": {"en": "[Olympiad] Electrolyte AB₂ dissociates 36% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB₂ जल में 36% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "1.32", "hi": "1.32"}, {"en": "1.36", "hi": "1.36"}, {"en": "1.72", "hi": "1.72"}, {"en": "3.0", "hi": "3.0"}]}, {"id": "chemistry-hydrogen-advanced_Q092", "difficulty": "hard", "question": {"en": "[JEE Main] Mixing 484 mL of 1.16 M HCl with 397 mL of 1.09 M HCl yields final molarity:", "hi": "[JEE Main] 484 mL, 1.16 M HCl को 397 mL, 1.09 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "1.128 M", "hi": "1.128 M"}, {"en": "1.125 M", "hi": "1.125 M"}, {"en": "1.378 M", "hi": "1.378 M"}, {"en": "0.677 M", "hi": "0.677 M"}]}, {"id": "chemistry-hydrogen-advanced_Q093", "difficulty": "hard", "question": {"en": "[JEE Main] For an atomic orbital with principal quantum number n = 7 and azimuthal l = 0, radial and angular nodes are:", "hi": "[JEE Main] क्वांटम संख्या n = 7 और l = 0 वाले परमाणु कक्षक में त्रिज्यीय व कोणीय नोड्स हैं:"}, "options": [{"en": "6 radial, 0 angular", "hi": "6 radial, 0 angular"}, {"en": "7 radial, 0 angular", "hi": "7 radial, 0 angular"}, {"en": "0 radial, 6 angular", "hi": "0 radial, 6 angular"}, {"en": "6 radial, 0 angular (alt 1)", "hi": "6 radial, 0 angular (alt 1)"}]}, {"id": "chemistry-hydrogen-advanced_Q094", "difficulty": "hard", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 4.55 and pK_a2 = 10.64. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 4.55 व pK_a2 = 10.64 है। विलयन का pH होगा:"}, "options": [{"en": "10.64", "hi": "10.64"}, {"en": "6.4", "hi": "6.4"}, {"en": "7.6", "hi": "7.6"}, {"en": "4.55", "hi": "4.55"}]}, {"id": "chemistry-hydrogen-advanced_Q095", "difficulty": "hard", "question": {"en": "[JEE Adv] 1 mol monatomic ideal gas goes reversibly from 279 K to 501 K with volume expanding 5×. ΔS/R equals:", "hi": "[JEE Adv] 1 मोल एकपरमाण्विक आदर्श गैस 279 K से 501 K तक फैलती है (आयतन 5 गुना)। ΔS/R है:"}, "options": [{"en": "3.988", "hi": "3.988"}, {"en": "2.488", "hi": "2.488"}, {"en": "1.244", "hi": "1.244"}, {"en": "1.609", "hi": "1.609"}]}, {"id": "chemistry-hydrogen-advanced_Q096", "difficulty": "hard", "question": {"en": "[JEE Adv] At 298 K, cell with n = 2 electrons has E° = 0.78 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 2 वाले सेल का E° = 0.78 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "26.4", "hi": "26.4"}, {"en": "30.9", "hi": "30.9"}, {"en": "13.2", "hi": "13.2"}, {"en": "52.8", "hi": "52.8"}]}, {"id": "chemistry-hydrogen-advanced_Q097", "difficulty": "hard", "question": {"en": "[Olympiad] Electrolyte AB₃ dissociates 60% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB₃ जल में 60% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "4.0", "hi": "4.0"}, {"en": "1.6", "hi": "1.6"}, {"en": "2.4", "hi": "2.4"}, {"en": "2.8", "hi": "2.8"}]}, {"id": "chemistry-hydrogen-advanced_Q098", "difficulty": "hard", "question": {"en": "[JEE Main] Mixing 284 mL of 0.28 M HCl with 419 mL of 0.45 M HCl yields final molarity:", "hi": "[JEE Main] 284 mL, 0.28 M HCl को 419 mL, 0.45 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "0.229 M", "hi": "0.229 M"}, {"en": "0.381 M", "hi": "0.381 M"}, {"en": "0.365 M", "hi": "0.365 M"}, {"en": "0.631 M", "hi": "0.631 M"}]}, {"id": "chemistry-hydrogen-advanced_Q099", "difficulty": "hard", "question": {"en": "[JEE Main] For an atomic orbital with principal quantum number n = 6 and azimuthal l = 2, radial and angular nodes are:", "hi": "[JEE Main] क्वांटम संख्या n = 6 और l = 2 वाले परमाणु कक्षक में त्रिज्यीय व कोणीय नोड्स हैं:"}, "options": [{"en": "2 radial, 3 angular", "hi": "2 radial, 3 angular"}, {"en": "3 radial, 2 angular", "hi": "3 radial, 2 angular"}, {"en": "6 radial, 2 angular", "hi": "6 radial, 2 angular"}, {"en": "4 radial, 2 angular", "hi": "4 radial, 2 angular"}]}, {"id": "chemistry-hydrogen-advanced_Q100", "difficulty": "hard", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 4.67 and pK_a2 = 11.72. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 4.67 व pK_a2 = 11.72 है। विलयन का pH होगा:"}, "options": [{"en": "7.0", "hi": "7.0"}, {"en": "11.72", "hi": "11.72"}, {"en": "8.2", "hi": "8.2"}, {"en": "4.67", "hi": "4.67"}]}, {"id": "chemistry-hydrogen-advanced_Q101", "difficulty": "hard", "question": {"en": "[JEE Adv] 5 mol monatomic ideal gas goes reversibly from 339 K to 679 K with volume expanding 2×. ΔS/R equals:", "hi": "[JEE Adv] 5 मोल एकपरमाण्विक आदर्श गैस 339 K से 679 K तक फैलती है (आयतन 2 गुना)। ΔS/R है:"}, "options": [{"en": "3.466", "hi": "3.466"}, {"en": "10.175", "hi": "10.175"}, {"en": "4.338", "hi": "4.338"}, {"en": "8.675", "hi": "8.675"}]}, {"id": "chemistry-hydrogen-advanced_Q102", "difficulty": "hard", "question": {"en": "[JEE Adv] At 298 K, cell with n = 2 electrons has E° = 0.34 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 2 वाले सेल का E° = 0.34 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "11.5", "hi": "11.5"}, {"en": "16.0", "hi": "16.0"}, {"en": "5.8", "hi": "5.8"}, {"en": "23.0", "hi": "23.0"}]}, {"id": "chemistry-hydrogen-advanced_Q103", "difficulty": "hard", "question": {"en": "[Olympiad] Electrolyte AB₃ dissociates 94% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB₃ जल में 94% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "3.82", "hi": "3.82"}, {"en": "3.42", "hi": "3.42"}, {"en": "4.0", "hi": "4.0"}, {"en": "1.94", "hi": "1.94"}]}, {"id": "chemistry-hydrogen-advanced_Q104", "difficulty": "hard", "question": {"en": "[JEE Main] Mixing 129 mL of 0.59 M HCl with 51 mL of 0.16 M HCl yields final molarity:", "hi": "[JEE Main] 129 mL, 0.59 M HCl को 51 mL, 0.16 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "0.468 M", "hi": "0.468 M"}, {"en": "0.718 M", "hi": "0.718 M"}, {"en": "0.281 M", "hi": "0.281 M"}, {"en": "0.375 M", "hi": "0.375 M"}]}, {"id": "chemistry-hydrogen-advanced_Q105", "difficulty": "hard", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 2.74 and pK_a2 = 11.65. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 2.74 व pK_a2 = 11.65 है। विलयन का pH होगा:"}, "options": [{"en": "7.2", "hi": "7.2"}, {"en": "6.0", "hi": "6.0"}, {"en": "11.65", "hi": "11.65"}, {"en": "2.74", "hi": "2.74"}]}, {"id": "chemistry-hydrogen-advanced_Q106", "difficulty": "hard", "question": {"en": "[JEE Adv] 5 mol monatomic ideal gas goes reversibly from 440 K to 526 K with volume expanding 3×. ΔS/R equals:", "hi": "[JEE Adv] 5 मोल एकपरमाण्विक आदर्श गैस 440 K से 526 K तक फैलती है (आयतन 3 गुना)। ΔS/R है:"}, "options": [{"en": "5.493", "hi": "5.493"}, {"en": "8.332", "hi": "8.332"}, {"en": "3.416", "hi": "3.416"}, {"en": "6.832", "hi": "6.832"}]}, {"id": "chemistry-hydrogen-advanced_Q107", "difficulty": "hard", "question": {"en": "[JEE Adv] At 298 K, cell with n = 3 electrons has E° = 0.7 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 3 वाले सेल का E° = 0.7 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "17.8", "hi": "17.8"}, {"en": "35.6", "hi": "35.6"}, {"en": "40.1", "hi": "40.1"}, {"en": "71.2", "hi": "71.2"}]}, {"id": "chemistry-hydrogen-advanced_Q108", "difficulty": "hard", "question": {"en": "[Olympiad] Electrolyte AB₃ dissociates 28% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB₃ जल में 28% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "1.28", "hi": "1.28"}, {"en": "1.44", "hi": "1.44"}, {"en": "1.84", "hi": "1.84"}, {"en": "4.0", "hi": "4.0"}]}, {"id": "chemistry-hydrogen-advanced_Q109", "difficulty": "hard", "question": {"en": "[JEE Main] Mixing 422 mL of 1.03 M HCl with 74 mL of 0.88 M HCl yields final molarity:", "hi": "[JEE Main] 422 mL, 1.03 M HCl को 74 mL, 0.88 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "1.008 M", "hi": "1.008 M"}, {"en": "0.955 M", "hi": "0.955 M"}, {"en": "1.258 M", "hi": "1.258 M"}, {"en": "0.605 M", "hi": "0.605 M"}]}, {"id": "chemistry-hydrogen-advanced_Q110", "difficulty": "hard", "question": {"en": "[JEE Main] For an atomic orbital with principal quantum number n = 8 and azimuthal l = 4, radial and angular nodes are:", "hi": "[JEE Main] क्वांटम संख्या n = 8 और l = 4 वाले परमाणु कक्षक में त्रिज्यीय व कोणीय नोड्स हैं:"}, "options": [{"en": "3 radial, 4 angular", "hi": "3 radial, 4 angular"}, {"en": "4 radial, 3 angular", "hi": "4 radial, 3 angular"}, {"en": "4 radial, 4 angular", "hi": "4 radial, 4 angular"}, {"en": "8 radial, 4 angular", "hi": "8 radial, 4 angular"}]}, {"id": "chemistry-hydrogen-advanced_Q111", "difficulty": "hard", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 3.63 and pK_a2 = 9.36. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 3.63 व pK_a2 = 9.36 है। विलयन का pH होगा:"}, "options": [{"en": "5.29", "hi": "5.29"}, {"en": "6.49", "hi": "6.49"}, {"en": "3.63", "hi": "3.63"}, {"en": "9.36", "hi": "9.36"}]}, {"id": "chemistry-hydrogen-advanced_Q112", "difficulty": "hard", "question": {"en": "[JEE Adv] 2 mol monatomic ideal gas goes reversibly from 268 K to 750 K with volume expanding 3×. ΔS/R equals:", "hi": "[JEE Adv] 2 मोल एकपरमाण्विक आदर्श गैस 268 K से 750 K तक फैलती है (आयतन 3 गुना)। ΔS/R है:"}, "options": [{"en": "2.642", "hi": "2.642"}, {"en": "2.197", "hi": "2.197"}, {"en": "5.284", "hi": "5.284"}, {"en": "6.784", "hi": "6.784"}]}, {"id": "chemistry-hydrogen-advanced_Q113", "difficulty": "hard", "question": {"en": "[JEE Adv] At 298 K, cell with n = 3 electrons has E° = 1.62 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 3 वाले सेल का E° = 1.62 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "164.8", "hi": "164.8"}, {"en": "86.9", "hi": "86.9"}, {"en": "82.4", "hi": "82.4"}, {"en": "41.2", "hi": "41.2"}]}, {"id": "chemistry-hydrogen-advanced_Q114", "difficulty": "hard", "question": {"en": "[Olympiad] Electrolyte AB₃ dissociates 93% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB₃ जल में 93% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "3.39", "hi": "3.39"}, {"en": "4.0", "hi": "4.0"}, {"en": "3.79", "hi": "3.79"}, {"en": "1.93", "hi": "1.93"}]}, {"id": "chemistry-hydrogen-advanced_Q115", "difficulty": "hard", "question": {"en": "[JEE Main] Mixing 194 mL of 1.03 M HCl with 473 mL of 2.41 M HCl yields final molarity:", "hi": "[JEE Main] 194 mL, 1.03 M HCl को 473 mL, 2.41 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "1.205 M", "hi": "1.205 M"}, {"en": "2.259 M", "hi": "2.259 M"}, {"en": "1.72 M", "hi": "1.72 M"}, {"en": "2.009 M", "hi": "2.009 M"}]}, {"id": "chemistry-hydrogen-advanced_Q116", "difficulty": "hard", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 6.59 and pK_a2 = 8.26. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 6.59 व pK_a2 = 8.26 है। विलयन का pH होगा:"}, "options": [{"en": "6.22", "hi": "6.22"}, {"en": "6.59", "hi": "6.59"}, {"en": "8.26", "hi": "8.26"}, {"en": "7.42", "hi": "7.42"}]}, {"id": "chemistry-hydrogen-advanced_Q117", "difficulty": "hard", "question": {"en": "[JEE Adv] 1 mol monatomic ideal gas goes reversibly from 393 K to 874 K with volume expanding 3×. ΔS/R equals:", "hi": "[JEE Adv] 1 मोल एकपरमाण्विक आदर्श गैस 393 K से 874 K तक फैलती है (आयतन 3 गुना)। ΔS/R है:"}, "options": [{"en": "3.798", "hi": "3.798"}, {"en": "2.298", "hi": "2.298"}, {"en": "1.149", "hi": "1.149"}, {"en": "1.099", "hi": "1.099"}]}, {"id": "chemistry-hydrogen-advanced_Q118", "difficulty": "hard", "question": {"en": "[JEE Adv] At 298 K, cell with n = 3 electrons has E° = 0.25 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 3 वाले सेल का E° = 0.25 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "25.4", "hi": "25.4"}, {"en": "6.3", "hi": "6.3"}, {"en": "17.2", "hi": "17.2"}, {"en": "12.7", "hi": "12.7"}]}, {"id": "chemistry-hydrogen-advanced_Q119", "difficulty": "hard", "question": {"en": "[Olympiad] Electrolyte AB₂ dissociates 70% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB₂ जल में 70% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "2.0", "hi": "2.0"}, {"en": "2.4", "hi": "2.4"}, {"en": "3.0", "hi": "3.0"}, {"en": "1.7", "hi": "1.7"}]}, {"id": "chemistry-hydrogen-advanced_Q120", "difficulty": "hard", "question": {"en": "[JEE Main] Mixing 166 mL of 1.66 M HCl with 159 mL of 1.6 M HCl yields final molarity:", "hi": "[JEE Main] 166 mL, 1.66 M HCl को 159 mL, 1.6 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "0.979 M", "hi": "0.979 M"}, {"en": "1.881 M", "hi": "1.881 M"}, {"en": "1.631 M", "hi": "1.631 M"}, {"en": "1.63 M", "hi": "1.63 M"}]}, {"id": "chemistry-hydrogen-advanced_Q121", "difficulty": "hard", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 3.64 and pK_a2 = 11.48. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 3.64 व pK_a2 = 11.48 है। विलयन का pH होगा:"}, "options": [{"en": "3.64", "hi": "3.64"}, {"en": "6.36", "hi": "6.36"}, {"en": "7.56", "hi": "7.56"}, {"en": "11.48", "hi": "11.48"}]}, {"id": "chemistry-hydrogen-advanced_Q122", "difficulty": "hard", "question": {"en": "[JEE Adv] 2 mol monatomic ideal gas goes reversibly from 354 K to 796 K with volume expanding 7×. ΔS/R equals:", "hi": "[JEE Adv] 2 मोल एकपरमाण्विक आदर्श गैस 354 K से 796 K तक फैलती है (आयतन 7 गुना)। ΔS/R है:"}, "options": [{"en": "6.323", "hi": "6.323"}, {"en": "3.892", "hi": "3.892"}, {"en": "3.162", "hi": "3.162"}, {"en": "7.823", "hi": "7.823"}]}, {"id": "chemistry-hydrogen-advanced_Q123", "difficulty": "hard", "question": {"en": "[JEE Adv] At 298 K, cell with n = 3 electrons has E° = 1.56 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 3 वाले सेल का E° = 1.56 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "39.6", "hi": "39.6"}, {"en": "83.8", "hi": "83.8"}, {"en": "158.6", "hi": "158.6"}, {"en": "79.3", "hi": "79.3"}]}, {"id": "chemistry-hydrogen-advanced_Q124", "difficulty": "hard", "question": {"en": "[JEE Main] Mixing 81 mL of 1.32 M HCl with 143 mL of 1.35 M HCl yields final molarity:", "hi": "[JEE Main] 81 mL, 1.32 M HCl को 143 mL, 1.35 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "0.803 M", "hi": "0.803 M"}, {"en": "1.335 M", "hi": "1.335 M"}, {"en": "1.589 M", "hi": "1.589 M"}, {"en": "1.339 M", "hi": "1.339 M"}]}, {"id": "chemistry-hydrogen-advanced_Q125", "difficulty": "hard", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 5.69 and pK_a2 = 11.61. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 5.69 व pK_a2 = 11.61 है। विलयन का pH होगा:"}, "options": [{"en": "5.69", "hi": "5.69"}, {"en": "11.61", "hi": "11.61"}, {"en": "7.45", "hi": "7.45"}, {"en": "8.65", "hi": "8.65"}]}, {"id": "chemistry-hydrogen-advanced_Q126", "difficulty": "hard", "question": {"en": "[JEE Adv] 5 mol monatomic ideal gas goes reversibly from 436 K to 501 K with volume expanding 7×. ΔS/R equals:", "hi": "[JEE Adv] 5 मोल एकपरमाण्विक आदर्श गैस 436 K से 501 K तक फैलती है (आयतन 7 गुना)। ΔS/R है:"}, "options": [{"en": "10.772", "hi": "10.772"}, {"en": "12.272", "hi": "12.272"}, {"en": "9.73", "hi": "9.73"}, {"en": "5.386", "hi": "5.386"}]}, {"id": "chemistry-hydrogen-advanced_Q127", "difficulty": "hard", "question": {"en": "[JEE Adv] At 298 K, cell with n = 2 electrons has E° = 1.37 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 2 वाले सेल का E° = 1.37 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "23.2", "hi": "23.2"}, {"en": "92.8", "hi": "92.8"}, {"en": "50.9", "hi": "50.9"}, {"en": "46.4", "hi": "46.4"}]}, {"id": "chemistry-hydrogen-advanced_Q128", "difficulty": "hard", "question": {"en": "[Olympiad] Electrolyte AB₂ dissociates 90% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB₂ जल में 90% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "2.4", "hi": "2.4"}, {"en": "2.8", "hi": "2.8"}, {"en": "3.0", "hi": "3.0"}, {"en": "1.9", "hi": "1.9"}]}, {"id": "chemistry-hydrogen-advanced_Q129", "difficulty": "hard", "question": {"en": "[JEE Main] Mixing 375 mL of 1.67 M HCl with 89 mL of 0.28 M HCl yields final molarity:", "hi": "[JEE Main] 375 mL, 1.67 M HCl को 89 mL, 0.28 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "0.975 M", "hi": "0.975 M"}, {"en": "1.403 M", "hi": "1.403 M"}, {"en": "0.842 M", "hi": "0.842 M"}, {"en": "1.653 M", "hi": "1.653 M"}]}, {"id": "chemistry-hydrogen-advanced_Q130", "difficulty": "hard", "question": {"en": "[JEE Main] For an atomic orbital with principal quantum number n = 7 and azimuthal l = 1, radial and angular nodes are:", "hi": "[JEE Main] क्वांटम संख्या n = 7 और l = 1 वाले परमाणु कक्षक में त्रिज्यीय व कोणीय नोड्स हैं:"}, "options": [{"en": "6 radial, 1 angular", "hi": "6 radial, 1 angular"}, {"en": "5 radial, 1 angular", "hi": "5 radial, 1 angular"}, {"en": "1 radial, 5 angular", "hi": "1 radial, 5 angular"}, {"en": "7 radial, 1 angular", "hi": "7 radial, 1 angular"}]}, {"id": "chemistry-hydrogen-advanced_Q131", "difficulty": "hard", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 3.3 and pK_a2 = 9.41. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 3.3 व pK_a2 = 9.41 है। विलयन का pH होगा:"}, "options": [{"en": "6.36", "hi": "6.36"}, {"en": "5.16", "hi": "5.16"}, {"en": "3.3", "hi": "3.3"}, {"en": "9.41", "hi": "9.41"}]}, {"id": "chemistry-hydrogen-advanced_Q132", "difficulty": "hard", "question": {"en": "[JEE Adv] 3 mol monatomic ideal gas goes reversibly from 391 K to 897 K with volume expanding 7×. ΔS/R equals:", "hi": "[JEE Adv] 3 मोल एकपरमाण्विक आदर्श गैस 391 K से 897 K तक फैलती है (आयतन 7 गुना)। ΔS/R है:"}, "options": [{"en": "4.787", "hi": "4.787"}, {"en": "11.074", "hi": "11.074"}, {"en": "9.574", "hi": "9.574"}, {"en": "5.838", "hi": "5.838"}]}, {"id": "chemistry-hydrogen-advanced_Q133", "difficulty": "hard", "question": {"en": "[JEE Adv] At 298 K, cell with n = 1 electrons has E° = 1.47 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 1 वाले सेल का E° = 1.47 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "24.9", "hi": "24.9"}, {"en": "12.4", "hi": "12.4"}, {"en": "29.4", "hi": "29.4"}, {"en": "49.8", "hi": "49.8"}]}, {"id": "chemistry-hydrogen-advanced_Q134", "difficulty": "hard", "question": {"en": "[Olympiad] Electrolyte AB₂ dissociates 54% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB₂ जल में 54% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "3.0", "hi": "3.0"}, {"en": "1.68", "hi": "1.68"}, {"en": "2.08", "hi": "2.08"}, {"en": "1.54", "hi": "1.54"}]}, {"id": "chemistry-hydrogen-advanced_Q135", "difficulty": "hard", "question": {"en": "[JEE Main] Mixing 197 mL of 0.54 M HCl with 334 mL of 1.95 M HCl yields final molarity:", "hi": "[JEE Main] 197 mL, 0.54 M HCl को 334 mL, 1.95 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "1.677 M", "hi": "1.677 M"}, {"en": "0.856 M", "hi": "0.856 M"}, {"en": "1.245 M", "hi": "1.245 M"}, {"en": "1.427 M", "hi": "1.427 M"}]}, {"id": "chemistry-hydrogen-advanced_Q136", "difficulty": "hard", "question": {"en": "[JEE Main] For an atomic orbital with principal quantum number n = 7 and azimuthal l = 6, radial and angular nodes are:", "hi": "[JEE Main] क्वांटम संख्या n = 7 और l = 6 वाले परमाणु कक्षक में त्रिज्यीय व कोणीय नोड्स हैं:"}, "options": [{"en": "1 radial, 6 angular", "hi": "1 radial, 6 angular"}, {"en": "0 radial, 6 angular", "hi": "0 radial, 6 angular"}, {"en": "6 radial, 0 angular", "hi": "6 radial, 0 angular"}, {"en": "7 radial, 6 angular", "hi": "7 radial, 6 angular"}]}, {"id": "chemistry-hydrogen-advanced_Q137", "difficulty": "hard", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 5.58 and pK_a2 = 10.1. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 5.58 व pK_a2 = 10.1 है। विलयन का pH होगा:"}, "options": [{"en": "6.64", "hi": "6.64"}, {"en": "7.84", "hi": "7.84"}, {"en": "5.58", "hi": "5.58"}, {"en": "10.1", "hi": "10.1"}]}, {"id": "chemistry-hydrogen-advanced_Q138", "difficulty": "hard", "question": {"en": "[JEE Adv] 2 mol monatomic ideal gas goes reversibly from 274 K to 846 K with volume expanding 4×. ΔS/R equals:", "hi": "[JEE Adv] 2 मोल एकपरमाण्विक आदर्श गैस 274 K से 846 K तक फैलती है (आयतन 4 गुना)। ΔS/R है:"}, "options": [{"en": "6.155", "hi": "6.155"}, {"en": "7.655", "hi": "7.655"}, {"en": "3.078", "hi": "3.078"}, {"en": "2.773", "hi": "2.773"}]}, {"id": "chemistry-hydrogen-advanced_Q139", "difficulty": "hard", "question": {"en": "[JEE Adv] At 298 K, cell with n = 2 electrons has E° = 1.04 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 2 वाले सेल का E° = 1.04 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "70.6", "hi": "70.6"}, {"en": "39.8", "hi": "39.8"}, {"en": "35.3", "hi": "35.3"}, {"en": "17.6", "hi": "17.6"}]}, {"id": "chemistry-hydrogen-advanced_Q140", "difficulty": "hard", "question": {"en": "[Olympiad] Electrolyte AB₃ dissociates 16% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB₃ जल में 16% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "1.16", "hi": "1.16"}, {"en": "1.48", "hi": "1.48"}, {"en": "1.08", "hi": "1.08"}, {"en": "4.0", "hi": "4.0"}]}, {"id": "chemistry-hydrogen-advanced_Q141", "difficulty": "hard", "question": {"en": "[JEE Main] Mixing 143 mL of 1.23 M HCl with 272 mL of 0.25 M HCl yields final molarity:", "hi": "[JEE Main] 143 mL, 1.23 M HCl को 272 mL, 0.25 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "0.353 M", "hi": "0.353 M"}, {"en": "0.74 M", "hi": "0.74 M"}, {"en": "0.838 M", "hi": "0.838 M"}, {"en": "0.588 M", "hi": "0.588 M"}]}, {"id": "chemistry-hydrogen-advanced_Q142", "difficulty": "hard", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 5.72 and pK_a2 = 9.46. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 5.72 व pK_a2 = 9.46 है। विलयन का pH होगा:"}, "options": [{"en": "6.39", "hi": "6.39"}, {"en": "7.59", "hi": "7.59"}, {"en": "9.46", "hi": "9.46"}, {"en": "5.72", "hi": "5.72"}]}, {"id": "chemistry-hydrogen-advanced_Q143", "difficulty": "hard", "question": {"en": "[JEE Adv] 5 mol monatomic ideal gas goes reversibly from 409 K to 767 K with volume expanding 6×. ΔS/R equals:", "hi": "[JEE Adv] 5 मोल एकपरमाण्विक आदर्श गैस 409 K से 767 K तक फैलती है (आयतन 6 गुना)। ΔS/R है:"}, "options": [{"en": "6.838", "hi": "6.838"}, {"en": "13.675", "hi": "13.675"}, {"en": "15.175", "hi": "15.175"}, {"en": "8.959", "hi": "8.959"}]}, {"id": "chemistry-hydrogen-advanced_Q144", "difficulty": "hard", "question": {"en": "[JEE Adv] At 298 K, cell with n = 1 electrons has E° = 0.23 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 1 वाले सेल का E° = 0.23 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "8.4", "hi": "8.4"}, {"en": "7.8", "hi": "7.8"}, {"en": "1.9", "hi": "1.9"}, {"en": "3.9", "hi": "3.9"}]}, {"id": "chemistry-hydrogen-advanced_Q145", "difficulty": "hard", "question": {"en": "[Olympiad] Electrolyte AB₃ dissociates 33% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB₃ जल में 33% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "1.33", "hi": "1.33"}, {"en": "1.59", "hi": "1.59"}, {"en": "4.0", "hi": "4.0"}, {"en": "1.99", "hi": "1.99"}]}, {"id": "chemistry-hydrogen-advanced_Q146", "difficulty": "hard", "question": {"en": "[JEE Main] Mixing 81 mL of 1.53 M HCl with 280 mL of 1.23 M HCl yields final molarity:", "hi": "[JEE Main] 81 mL, 1.53 M HCl को 280 mL, 1.23 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "1.547 M", "hi": "1.547 M"}, {"en": "1.38 M", "hi": "1.38 M"}, {"en": "0.778 M", "hi": "0.778 M"}, {"en": "1.297 M", "hi": "1.297 M"}]}, {"id": "chemistry-hydrogen-advanced_Q147", "difficulty": "hard", "question": {"en": "[JEE Main] For an atomic orbital with principal quantum number n = 5 and azimuthal l = 2, radial and angular nodes are:", "hi": "[JEE Main] क्वांटम संख्या n = 5 और l = 2 वाले परमाणु कक्षक में त्रिज्यीय व कोणीय नोड्स हैं:"}, "options": [{"en": "2 radial, 2 angular", "hi": "2 radial, 2 angular"}, {"en": "3 radial, 2 angular", "hi": "3 radial, 2 angular"}, {"en": "2 radial, 2 angular (alt 1)", "hi": "2 radial, 2 angular (alt 1)"}, {"en": "5 radial, 2 angular", "hi": "5 radial, 2 angular"}]}, {"id": "chemistry-hydrogen-advanced_Q148", "difficulty": "hard", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 4.87 and pK_a2 = 11.52. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 4.87 व pK_a2 = 11.52 है। विलयन का pH होगा:"}, "options": [{"en": "8.2", "hi": "8.2"}, {"en": "11.52", "hi": "11.52"}, {"en": "4.87", "hi": "4.87"}, {"en": "7.0", "hi": "7.0"}]}, {"id": "chemistry-hydrogen-advanced_Q149", "difficulty": "hard", "question": {"en": "[JEE Adv] 2 mol monatomic ideal gas goes reversibly from 335 K to 874 K with volume expanding 5×. ΔS/R equals:", "hi": "[JEE Adv] 2 मोल एकपरमाण्विक आदर्श गैस 335 K से 874 K तक फैलती है (आयतन 5 गुना)। ΔS/R है:"}, "options": [{"en": "6.096", "hi": "6.096"}, {"en": "3.048", "hi": "3.048"}, {"en": "3.219", "hi": "3.219"}, {"en": "7.596", "hi": "7.596"}]}, {"id": "chemistry-hydrogen-advanced_Q150", "difficulty": "hard", "question": {"en": "[JEE Adv] At 298 K, cell with n = 2 electrons has E° = 0.16 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 2 वाले सेल का E° = 0.16 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "5.4", "hi": "5.4"}, {"en": "9.9", "hi": "9.9"}, {"en": "2.7", "hi": "2.7"}, {"en": "10.8", "hi": "10.8"}]}, {"id": "chemistry-hydrogen-advanced_Q151", "difficulty": "hard", "question": {"en": "[Olympiad] Electrolyte AB₂ dissociates 65% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB₂ जल में 65% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "1.65", "hi": "1.65"}, {"en": "3.0", "hi": "3.0"}, {"en": "2.3", "hi": "2.3"}, {"en": "1.9", "hi": "1.9"}]}, {"id": "chemistry-hydrogen-advanced_Q152", "difficulty": "hard", "question": {"en": "[JEE Main] Mixing 124 mL of 1.95 M HCl with 391 mL of 0.6 M HCl yields final molarity:", "hi": "[JEE Main] 124 mL, 1.95 M HCl को 391 mL, 0.6 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "0.555 M", "hi": "0.555 M"}, {"en": "1.275 M", "hi": "1.275 M"}, {"en": "1.175 M", "hi": "1.175 M"}, {"en": "0.925 M", "hi": "0.925 M"}]}, {"id": "chemistry-hydrogen-advanced_Q153", "difficulty": "hard", "question": {"en": "[JEE Main] For an atomic orbital with principal quantum number n = 4 and azimuthal l = 2, radial and angular nodes are:", "hi": "[JEE Main] क्वांटम संख्या n = 4 और l = 2 वाले परमाणु कक्षक में त्रिज्यीय व कोणीय नोड्स हैं:"}, "options": [{"en": "1 radial, 2 angular", "hi": "1 radial, 2 angular"}, {"en": "2 radial, 2 angular", "hi": "2 radial, 2 angular"}, {"en": "4 radial, 2 angular", "hi": "4 radial, 2 angular"}, {"en": "2 radial, 1 angular", "hi": "2 radial, 1 angular"}]}, {"id": "chemistry-hydrogen-advanced_Q154", "difficulty": "hard", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 3.31 and pK_a2 = 9.56. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 3.31 व pK_a2 = 9.56 है। विलयन का pH होगा:"}, "options": [{"en": "5.24", "hi": "5.24"}, {"en": "9.56", "hi": "9.56"}, {"en": "3.31", "hi": "3.31"}, {"en": "6.44", "hi": "6.44"}]}, {"id": "chemistry-hydrogen-advanced_Q155", "difficulty": "hard", "question": {"en": "[JEE Adv] 4 mol monatomic ideal gas goes reversibly from 276 K to 704 K with volume expanding 6×. ΔS/R equals:", "hi": "[JEE Adv] 4 मोल एकपरमाण्विक आदर्श गैस 276 K से 704 K तक फैलती है (आयतन 6 गुना)। ΔS/R है:"}, "options": [{"en": "7.167", "hi": "7.167"}, {"en": "12.785", "hi": "12.785"}, {"en": "14.285", "hi": "14.285"}, {"en": "6.393", "hi": "6.393"}]}, {"id": "chemistry-hydrogen-advanced_Q156", "difficulty": "hard", "question": {"en": "[JEE Adv] At 298 K, cell with n = 3 electrons has E° = 1.81 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 3 वाले सेल का E° = 1.81 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "46.0", "hi": "46.0"}, {"en": "184.0", "hi": "184.0"}, {"en": "92.0", "hi": "92.0"}, {"en": "96.5", "hi": "96.5"}]}, {"id": "chemistry-hydrogen-advanced_Q157", "difficulty": "hard", "question": {"en": "[Olympiad] Electrolyte AB₃ dissociates 50% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB₃ जल में 50% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "1.5", "hi": "1.5"}, {"en": "2.1", "hi": "2.1"}, {"en": "2.5", "hi": "2.5"}, {"en": "4.0", "hi": "4.0"}]}, {"id": "chemistry-hydrogen-advanced_Q158", "difficulty": "hard", "question": {"en": "[JEE Main] Mixing 242 mL of 0.7 M HCl with 246 mL of 2.48 M HCl yields final molarity:", "hi": "[JEE Main] 242 mL, 0.7 M HCl को 246 mL, 2.48 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "0.958 M", "hi": "0.958 M"}, {"en": "1.59 M", "hi": "1.59 M"}, {"en": "1.597 M", "hi": "1.597 M"}, {"en": "1.847 M", "hi": "1.847 M"}]}, {"id": "chemistry-hydrogen-advanced_Q159", "difficulty": "hard", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 2.67 and pK_a2 = 11.62. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 2.67 व pK_a2 = 11.62 है। विलयन का pH होगा:"}, "options": [{"en": "11.62", "hi": "11.62"}, {"en": "2.67", "hi": "2.67"}, {"en": "5.94", "hi": "5.94"}, {"en": "7.14", "hi": "7.14"}]}, {"id": "chemistry-hydrogen-advanced_Q160", "difficulty": "hard", "question": {"en": "[JEE Adv] 4 mol monatomic ideal gas goes reversibly from 446 K to 809 K with volume expanding 2×. ΔS/R equals:", "hi": "[JEE Adv] 4 मोल एकपरमाण्विक आदर्श गैस 446 K से 809 K तक फैलती है (आयतन 2 गुना)। ΔS/R है:"}, "options": [{"en": "7.845", "hi": "7.845"}, {"en": "6.345", "hi": "6.345"}, {"en": "2.773", "hi": "2.773"}, {"en": "3.172", "hi": "3.172"}]}, {"id": "chemistry-hydrogen-advanced_Q161", "difficulty": "hard", "question": {"en": "[JEE Adv] At 298 K, cell with n = 2 electrons has E° = 0.38 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 2 वाले सेल का E° = 0.38 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "25.8", "hi": "25.8"}, {"en": "6.5", "hi": "6.5"}, {"en": "17.4", "hi": "17.4"}, {"en": "12.9", "hi": "12.9"}]}, {"id": "chemistry-hydrogen-advanced_Q162", "difficulty": "hard", "question": {"en": "[Olympiad] Electrolyte AB₂ dissociates 18% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB₂ जल में 18% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "3.0", "hi": "3.0"}, {"en": "0.96", "hi": "0.96"}, {"en": "1.36", "hi": "1.36"}, {"en": "1.18", "hi": "1.18"}]}, {"id": "chemistry-hydrogen-advanced_Q163", "difficulty": "hard", "question": {"en": "[JEE Main] Mixing 111 mL of 1.0 M HCl with 472 mL of 2.11 M HCl yields final molarity:", "hi": "[JEE Main] 111 mL, 1.0 M HCl को 472 mL, 2.11 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "1.555 M", "hi": "1.555 M"}, {"en": "2.149 M", "hi": "2.149 M"}, {"en": "1.139 M", "hi": "1.139 M"}, {"en": "1.899 M", "hi": "1.899 M"}]}, {"id": "chemistry-hydrogen-advanced_Q164", "difficulty": "hard", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 6.47 and pK_a2 = 8.63. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 6.47 व pK_a2 = 8.63 है। विलयन का pH होगा:"}, "options": [{"en": "8.63", "hi": "8.63"}, {"en": "6.47", "hi": "6.47"}, {"en": "6.35", "hi": "6.35"}, {"en": "7.55", "hi": "7.55"}]}, {"id": "chemistry-hydrogen-advanced_Q165", "difficulty": "hard", "question": {"en": "[JEE Adv] 3 mol monatomic ideal gas goes reversibly from 363 K to 771 K with volume expanding 4×. ΔS/R equals:", "hi": "[JEE Adv] 3 मोल एकपरमाण्विक आदर्श गैस 363 K से 771 K तक फैलती है (आयतन 4 गुना)। ΔS/R है:"}, "options": [{"en": "9.049", "hi": "9.049"}, {"en": "3.775", "hi": "3.775"}, {"en": "4.159", "hi": "4.159"}, {"en": "7.549", "hi": "7.549"}]}, {"id": "chemistry-hydrogen-advanced_Q166", "difficulty": "hard", "question": {"en": "[JEE Adv] At 298 K, cell with n = 2 electrons has E° = 1.0 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 2 वाले सेल का E° = 1.0 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "38.4", "hi": "38.4"}, {"en": "67.8", "hi": "67.8"}, {"en": "33.9", "hi": "33.9"}, {"en": "16.9", "hi": "16.9"}]}, {"id": "chemistry-hydrogen-advanced_Q167", "difficulty": "hard", "question": {"en": "[Olympiad] Electrolyte AB₃ dissociates 43% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB₃ जल में 43% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "1.43", "hi": "1.43"}, {"en": "4.0", "hi": "4.0"}, {"en": "1.89", "hi": "1.89"}, {"en": "2.29", "hi": "2.29"}]}, {"id": "chemistry-hydrogen-advanced_Q168", "difficulty": "hard", "question": {"en": "[JEE Main] Mixing 50 mL of 0.11 M HCl with 251 mL of 0.32 M HCl yields final molarity:", "hi": "[JEE Main] 50 mL, 0.11 M HCl को 251 mL, 0.32 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "0.285 M", "hi": "0.285 M"}, {"en": "0.215 M", "hi": "0.215 M"}, {"en": "0.171 M", "hi": "0.171 M"}, {"en": "0.535 M", "hi": "0.535 M"}]}, {"id": "chemistry-hydrogen-advanced_Q169", "difficulty": "hard", "question": {"en": "[JEE Main] For an atomic orbital with principal quantum number n = 7 and azimuthal l = 5, radial and angular nodes are:", "hi": "[JEE Main] क्वांटम संख्या n = 7 और l = 5 वाले परमाणु कक्षक में त्रिज्यीय व कोणीय नोड्स हैं:"}, "options": [{"en": "2 radial, 5 angular", "hi": "2 radial, 5 angular"}, {"en": "1 radial, 5 angular", "hi": "1 radial, 5 angular"}, {"en": "5 radial, 1 angular", "hi": "5 radial, 1 angular"}, {"en": "7 radial, 5 angular", "hi": "7 radial, 5 angular"}]}, {"id": "chemistry-hydrogen-advanced_Q170", "difficulty": "hard", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 4.79 and pK_a2 = 11.79. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 4.79 व pK_a2 = 11.79 है। विलयन का pH होगा:"}, "options": [{"en": "7.09", "hi": "7.09"}, {"en": "11.79", "hi": "11.79"}, {"en": "4.79", "hi": "4.79"}, {"en": "8.29", "hi": "8.29"}]}, {"id": "chemistry-hydrogen-advanced_Q171", "difficulty": "hard", "question": {"en": "[JEE Adv] 6 mol monatomic ideal gas goes reversibly from 406 K to 670 K with volume expanding 3×. ΔS/R equals:", "hi": "[JEE Adv] 6 मोल एकपरमाण्विक आदर्श गैस 406 K से 670 K तक फैलती है (आयतन 3 गुना)। ΔS/R है:"}, "options": [{"en": "12.6", "hi": "12.6"}, {"en": "6.592", "hi": "6.592"}, {"en": "5.55", "hi": "5.55"}, {"en": "11.1", "hi": "11.1"}]}, {"id": "chemistry-hydrogen-advanced_Q172", "difficulty": "hard", "question": {"en": "[Olympiad] Electrolyte AB₂ dissociates 29% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB₂ जल में 29% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "1.18", "hi": "1.18"}, {"en": "3.0", "hi": "3.0"}, {"en": "1.29", "hi": "1.29"}, {"en": "1.58", "hi": "1.58"}]}, {"id": "chemistry-hydrogen-advanced_Q173", "difficulty": "hard", "question": {"en": "[JEE Main] Mixing 384 mL of 1.65 M HCl with 178 mL of 1.11 M HCl yields final molarity:", "hi": "[JEE Main] 384 mL, 1.65 M HCl को 178 mL, 1.11 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "1.479 M", "hi": "1.479 M"}, {"en": "1.729 M", "hi": "1.729 M"}, {"en": "1.38 M", "hi": "1.38 M"}, {"en": "0.887 M", "hi": "0.887 M"}]}, {"id": "chemistry-hydrogen-advanced_Q174", "difficulty": "hard", "question": {"en": "[JEE Main] For an atomic orbital with principal quantum number n = 3 and azimuthal l = 1, radial and angular nodes are:", "hi": "[JEE Main] क्वांटम संख्या n = 3 और l = 1 वाले परमाणु कक्षक में त्रिज्यीय व कोणीय नोड्स हैं:"}, "options": [{"en": "1 radial, 1 angular (alt 1)", "hi": "1 radial, 1 angular (alt 1)"}, {"en": "2 radial, 1 angular", "hi": "2 radial, 1 angular"}, {"en": "1 radial, 1 angular", "hi": "1 radial, 1 angular"}, {"en": "3 radial, 1 angular", "hi": "3 radial, 1 angular"}]}, {"id": "chemistry-hydrogen-advanced_Q175", "difficulty": "hard", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 6.55 and pK_a2 = 9.55. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 6.55 व pK_a2 = 9.55 है। विलयन का pH होगा:"}, "options": [{"en": "6.55", "hi": "6.55"}, {"en": "9.55", "hi": "9.55"}, {"en": "8.05", "hi": "8.05"}, {"en": "6.85", "hi": "6.85"}]}, {"id": "chemistry-hydrogen-advanced_Q176", "difficulty": "hard", "question": {"en": "[JEE Adv] 3 mol monatomic ideal gas goes reversibly from 258 K to 548 K with volume expanding 6×. ΔS/R equals:", "hi": "[JEE Adv] 3 मोल एकपरमाण्विक आदर्श गैस 258 K से 548 K तक फैलती है (आयतन 6 गुना)। ΔS/R है:"}, "options": [{"en": "4.383", "hi": "4.383"}, {"en": "8.765", "hi": "8.765"}, {"en": "5.375", "hi": "5.375"}, {"en": "10.265", "hi": "10.265"}]}, {"id": "chemistry-hydrogen-advanced_Q177", "difficulty": "hard", "question": {"en": "[JEE Adv] At 298 K, cell with n = 2 electrons has E° = 1.51 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 2 वाले सेल का E° = 1.51 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "51.2", "hi": "51.2"}, {"en": "102.4", "hi": "102.4"}, {"en": "25.6", "hi": "25.6"}, {"en": "55.7", "hi": "55.7"}]}, {"id": "chemistry-hydrogen-advanced_Q178", "difficulty": "hard", "question": {"en": "[Olympiad] Electrolyte AB₂ dissociates 64% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB₂ जल में 64% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "1.64", "hi": "1.64"}, {"en": "2.28", "hi": "2.28"}, {"en": "1.88", "hi": "1.88"}, {"en": "3.0", "hi": "3.0"}]}, {"id": "chemistry-hydrogen-advanced_Q179", "difficulty": "hard", "question": {"en": "[JEE Main] Mixing 86 mL of 0.16 M HCl with 330 mL of 0.66 M HCl yields final molarity:", "hi": "[JEE Main] 86 mL, 0.16 M HCl को 330 mL, 0.66 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "0.334 M", "hi": "0.334 M"}, {"en": "0.41 M", "hi": "0.41 M"}, {"en": "0.557 M", "hi": "0.557 M"}, {"en": "0.807 M", "hi": "0.807 M"}]}, {"id": "chemistry-hydrogen-advanced_Q180", "difficulty": "hard", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 5.22 and pK_a2 = 10.41. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 5.22 व pK_a2 = 10.41 है। विलयन का pH होगा:"}, "options": [{"en": "7.81", "hi": "7.81"}, {"en": "5.22", "hi": "5.22"}, {"en": "10.41", "hi": "10.41"}, {"en": "6.61", "hi": "6.61"}]}, {"id": "chemistry-hydrogen-advanced_Q181", "difficulty": "hard", "question": {"en": "[JEE Adv] 6 mol monatomic ideal gas goes reversibly from 422 K to 710 K with volume expanding 4×. ΔS/R equals:", "hi": "[JEE Adv] 6 मोल एकपरमाण्विक आदर्श गैस 422 K से 710 K तक फैलती है (आयतन 4 गुना)। ΔS/R है:"}, "options": [{"en": "14.5", "hi": "14.5"}, {"en": "8.318", "hi": "8.318"}, {"en": "13.0", "hi": "13.0"}, {"en": "6.5", "hi": "6.5"}]}, {"id": "chemistry-hydrogen-advanced_Q182", "difficulty": "hard", "question": {"en": "[JEE Adv] At 298 K, cell with n = 2 electrons has E° = 1.69 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 2 वाले सेल का E° = 1.69 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "61.8", "hi": "61.8"}, {"en": "57.3", "hi": "57.3"}, {"en": "28.6", "hi": "28.6"}, {"en": "114.6", "hi": "114.6"}]}, {"id": "chemistry-hydrogen-advanced_Q183", "difficulty": "hard", "question": {"en": "[Olympiad] Electrolyte AB₃ dissociates 19% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB₃ जल में 19% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "1.17", "hi": "1.17"}, {"en": "4.0", "hi": "4.0"}, {"en": "1.19", "hi": "1.19"}, {"en": "1.57", "hi": "1.57"}]}, {"id": "chemistry-hydrogen-advanced_Q184", "difficulty": "hard", "question": {"en": "[JEE Main] Mixing 423 mL of 1.67 M HCl with 207 mL of 1.3 M HCl yields final molarity:", "hi": "[JEE Main] 423 mL, 1.67 M HCl को 207 mL, 1.3 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "0.929 M", "hi": "0.929 M"}, {"en": "1.798 M", "hi": "1.798 M"}, {"en": "1.548 M", "hi": "1.548 M"}, {"en": "1.485 M", "hi": "1.485 M"}]}, {"id": "chemistry-hydrogen-advanced_Q185", "difficulty": "hard", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 5.96 and pK_a2 = 10.84. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 5.96 व pK_a2 = 10.84 है। विलयन का pH होगा:"}, "options": [{"en": "10.84", "hi": "10.84"}, {"en": "5.96", "hi": "5.96"}, {"en": "7.2", "hi": "7.2"}, {"en": "8.4", "hi": "8.4"}]}, {"id": "chemistry-hydrogen-advanced_Q186", "difficulty": "hard", "question": {"en": "[JEE Adv] 6 mol monatomic ideal gas goes reversibly from 355 K to 752 K with volume expanding 2×. ΔS/R equals:", "hi": "[JEE Adv] 6 मोल एकपरमाण्विक आदर्श गैस 355 K से 752 K तक फैलती है (आयतन 2 गुना)। ΔS/R है:"}, "options": [{"en": "5.457", "hi": "5.457"}, {"en": "4.159", "hi": "4.159"}, {"en": "10.914", "hi": "10.914"}, {"en": "12.414", "hi": "12.414"}]}, {"id": "chemistry-hydrogen-advanced_Q187", "difficulty": "hard", "question": {"en": "[JEE Adv] At 298 K, cell with n = 1 electrons has E° = 1.23 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 1 वाले सेल का E° = 1.23 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "20.8", "hi": "20.8"}, {"en": "10.4", "hi": "10.4"}, {"en": "25.3", "hi": "25.3"}, {"en": "41.6", "hi": "41.6"}]}, {"id": "chemistry-hydrogen-advanced_Q188", "difficulty": "hard", "question": {"en": "[Olympiad] Electrolyte AB₃ dissociates 81% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB₃ जल में 81% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "3.03", "hi": "3.03"}, {"en": "1.81", "hi": "1.81"}, {"en": "3.43", "hi": "3.43"}, {"en": "4.0", "hi": "4.0"}]}, {"id": "chemistry-hydrogen-advanced_Q189", "difficulty": "hard", "question": {"en": "[JEE Main] Mixing 484 mL of 2.43 M HCl with 153 mL of 1.45 M HCl yields final molarity:", "hi": "[JEE Main] 484 mL, 2.43 M HCl को 153 mL, 1.45 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "2.445 M", "hi": "2.445 M"}, {"en": "2.195 M", "hi": "2.195 M"}, {"en": "1.94 M", "hi": "1.94 M"}, {"en": "1.317 M", "hi": "1.317 M"}]}, {"id": "chemistry-hydrogen-advanced_Q190", "difficulty": "hard", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 4.33 and pK_a2 = 10.51. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 4.33 व pK_a2 = 10.51 है। विलयन का pH होगा:"}, "options": [{"en": "7.42", "hi": "7.42"}, {"en": "4.33", "hi": "4.33"}, {"en": "10.51", "hi": "10.51"}, {"en": "6.22", "hi": "6.22"}]}, {"id": "chemistry-hydrogen-advanced_Q191", "difficulty": "hard", "question": {"en": "[JEE Adv] 2 mol monatomic ideal gas goes reversibly from 342 K to 638 K with volume expanding 6×. ΔS/R equals:", "hi": "[JEE Adv] 2 मोल एकपरमाण्विक आदर्श गैस 342 K से 638 K तक फैलती है (आयतन 6 गुना)। ΔS/R है:"}, "options": [{"en": "2.727", "hi": "2.727"}, {"en": "5.454", "hi": "5.454"}, {"en": "6.954", "hi": "6.954"}, {"en": "3.584", "hi": "3.584"}]}, {"id": "chemistry-hydrogen-advanced_Q192", "difficulty": "hard", "question": {"en": "[JEE Adv] At 298 K, cell with n = 2 electrons has E° = 1.84 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 2 वाले सेल का E° = 1.84 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "66.9", "hi": "66.9"}, {"en": "31.2", "hi": "31.2"}, {"en": "124.8", "hi": "124.8"}, {"en": "62.4", "hi": "62.4"}]}, {"id": "chemistry-hydrogen-advanced_Q193", "difficulty": "hard", "question": {"en": "[Olympiad] Electrolyte AB dissociates 43% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB जल में 43% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "1.43", "hi": "1.43"}, {"en": "2.0", "hi": "2.0"}, {"en": "1.03", "hi": "1.03"}, {"en": "1.86", "hi": "1.86"}]}, {"id": "chemistry-hydrogen-advanced_Q194", "difficulty": "hard", "question": {"en": "[JEE Main] Mixing 196 mL of 1.03 M HCl with 181 mL of 1.04 M HCl yields final molarity:", "hi": "[JEE Main] 196 mL, 1.03 M HCl को 181 mL, 1.04 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "1.035 M", "hi": "1.035 M"}, {"en": "1.035 M (alt 1)", "hi": "1.035 M (alt 1)"}, {"en": "0.621 M", "hi": "0.621 M"}, {"en": "1.285 M", "hi": "1.285 M"}]}, {"id": "chemistry-hydrogen-advanced_Q195", "difficulty": "hard", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 4.81 and pK_a2 = 10.82. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 4.81 व pK_a2 = 10.82 है। विलयन का pH होगा:"}, "options": [{"en": "7.81", "hi": "7.81"}, {"en": "10.82", "hi": "10.82"}, {"en": "4.81", "hi": "4.81"}, {"en": "6.61", "hi": "6.61"}]}, {"id": "chemistry-hydrogen-advanced_Q196", "difficulty": "hard", "question": {"en": "[JEE Adv] 5 mol monatomic ideal gas goes reversibly from 362 K to 876 K with volume expanding 6×. ΔS/R equals:", "hi": "[JEE Adv] 5 मोल एकपरमाण्विक आदर्श गैस 362 K से 876 K तक फैलती है (आयतन 6 गुना)। ΔS/R है:"}, "options": [{"en": "8.959", "hi": "8.959"}, {"en": "15.587", "hi": "15.587"}, {"en": "17.087", "hi": "17.087"}, {"en": "7.793", "hi": "7.793"}]}, {"id": "chemistry-hydrogen-advanced_Q197", "difficulty": "hard", "question": {"en": "[JEE Adv] At 298 K, cell with n = 3 electrons has E° = 0.31 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 3 वाले सेल का E° = 0.31 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "20.3", "hi": "20.3"}, {"en": "31.6", "hi": "31.6"}, {"en": "15.8", "hi": "15.8"}, {"en": "7.9", "hi": "7.9"}]}, {"id": "chemistry-hydrogen-advanced_Q198", "difficulty": "hard", "question": {"en": "[Olympiad] Electrolyte AB₂ dissociates 32% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB₂ जल में 32% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "1.32", "hi": "1.32"}, {"en": "3.0", "hi": "3.0"}, {"en": "1.24", "hi": "1.24"}, {"en": "1.64", "hi": "1.64"}]}, {"id": "chemistry-hydrogen-advanced_Q199", "difficulty": "hard", "question": {"en": "[JEE Main] Mixing 119 mL of 2.39 M HCl with 487 mL of 0.86 M HCl yields final molarity:", "hi": "[JEE Main] 119 mL, 2.39 M HCl को 487 mL, 0.86 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "1.41 M", "hi": "1.41 M"}, {"en": "1.625 M", "hi": "1.625 M"}, {"en": "1.16 M", "hi": "1.16 M"}, {"en": "0.696 M", "hi": "0.696 M"}]}, {"id": "chemistry-hydrogen-advanced_Q200", "difficulty": "hard", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 5.29 and pK_a2 = 11.15. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 5.29 व pK_a2 = 11.15 है। विलयन का pH होगा:"}, "options": [{"en": "5.29", "hi": "5.29"}, {"en": "7.02", "hi": "7.02"}, {"en": "8.22", "hi": "8.22"}, {"en": "11.15", "hi": "11.15"}]}, {"id": "chemistry-hydrogen-advanced_Q201", "difficulty": "hard", "question": {"en": "[JEE Adv] 2 mol monatomic ideal gas goes reversibly from 404 K to 840 K with volume expanding 5×. ΔS/R equals:", "hi": "[JEE Adv] 2 मोल एकपरमाण्विक आदर्श गैस 404 K से 840 K तक फैलती है (आयतन 5 गुना)। ΔS/R है:"}, "options": [{"en": "6.915", "hi": "6.915"}, {"en": "3.219", "hi": "3.219"}, {"en": "2.708", "hi": "2.708"}, {"en": "5.415", "hi": "5.415"}]}, {"id": "chemistry-hydrogen-advanced_Q202", "difficulty": "hard", "question": {"en": "[JEE Adv] At 298 K, cell with n = 1 electrons has E° = 1.45 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 1 वाले सेल का E° = 1.45 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "12.3", "hi": "12.3"}, {"en": "49.2", "hi": "49.2"}, {"en": "24.6", "hi": "24.6"}, {"en": "29.1", "hi": "29.1"}]}, {"id": "chemistry-hydrogen-advanced_Q203", "difficulty": "hard", "question": {"en": "[Olympiad] Electrolyte AB₂ dissociates 60% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB₂ जल में 60% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "1.6", "hi": "1.6"}, {"en": "2.2", "hi": "2.2"}, {"en": "3.0", "hi": "3.0"}, {"en": "1.8", "hi": "1.8"}]}, {"id": "chemistry-hydrogen-advanced_Q204", "difficulty": "hard", "question": {"en": "[JEE Main] Mixing 235 mL of 1.76 M HCl with 482 mL of 1.35 M HCl yields final molarity:", "hi": "[JEE Main] 235 mL, 1.76 M HCl को 482 mL, 1.35 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "0.89 M", "hi": "0.89 M"}, {"en": "1.734 M", "hi": "1.734 M"}, {"en": "1.555 M", "hi": "1.555 M"}, {"en": "1.484 M", "hi": "1.484 M"}]}, {"id": "chemistry-hydrogen-advanced_Q205", "difficulty": "hard", "question": {"en": "[JEE Main] For an atomic orbital with principal quantum number n = 7 and azimuthal l = 3, radial and angular nodes are:", "hi": "[JEE Main] क्वांटम संख्या n = 7 और l = 3 वाले परमाणु कक्षक में त्रिज्यीय व कोणीय नोड्स हैं:"}, "options": [{"en": "3 radial, 3 angular", "hi": "3 radial, 3 angular"}, {"en": "4 radial, 3 angular", "hi": "4 radial, 3 angular"}, {"en": "7 radial, 3 angular", "hi": "7 radial, 3 angular"}, {"en": "3 radial, 3 angular (alt 1)", "hi": "3 radial, 3 angular (alt 1)"}]}, {"id": "chemistry-hydrogen-advanced_Q206", "difficulty": "hard", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 2.53 and pK_a2 = 9.72. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 2.53 व pK_a2 = 9.72 है। विलयन का pH होगा:"}, "options": [{"en": "2.53", "hi": "2.53"}, {"en": "4.92", "hi": "4.92"}, {"en": "6.12", "hi": "6.12"}, {"en": "9.72", "hi": "9.72"}]}, {"id": "chemistry-hydrogen-advanced_Q207", "difficulty": "hard", "question": {"en": "[JEE Adv] 6 mol monatomic ideal gas goes reversibly from 323 K to 899 K with volume expanding 2×. ΔS/R equals:", "hi": "[JEE Adv] 6 मोल एकपरमाण्विक आदर्श गैस 323 K से 899 K तक फैलती है (आयतन 2 गुना)। ΔS/R है:"}, "options": [{"en": "6.686", "hi": "6.686"}, {"en": "4.159", "hi": "4.159"}, {"en": "14.872", "hi": "14.872"}, {"en": "13.372", "hi": "13.372"}]}, {"id": "chemistry-hydrogen-advanced_Q208", "difficulty": "hard", "question": {"en": "[JEE Adv] At 298 K, cell with n = 2 electrons has E° = 1.52 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 2 वाले सेल का E° = 1.52 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "56.0", "hi": "56.0"}, {"en": "51.5", "hi": "51.5"}, {"en": "25.8", "hi": "25.8"}, {"en": "103.0", "hi": "103.0"}]}, {"id": "chemistry-hydrogen-advanced_Q209", "difficulty": "hard", "question": {"en": "[Olympiad] Electrolyte AB dissociates 89% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB जल में 89% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "1.49", "hi": "1.49"}, {"en": "1.89", "hi": "1.89"}, {"en": "2.0", "hi": "2.0"}, {"en": "2.78", "hi": "2.78"}]}, {"id": "chemistry-hydrogen-advanced_Q210", "difficulty": "hard", "question": {"en": "[JEE Main] Mixing 329 mL of 0.95 M HCl with 258 mL of 1.59 M HCl yields final molarity:", "hi": "[JEE Main] 329 mL, 0.95 M HCl को 258 mL, 1.59 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "1.231 M", "hi": "1.231 M"}, {"en": "1.27 M", "hi": "1.27 M"}, {"en": "0.739 M", "hi": "0.739 M"}, {"en": "1.481 M", "hi": "1.481 M"}]}, {"id": "chemistry-hydrogen-advanced_Q211", "difficulty": "olympiad", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 4.69 and pK_a2 = 10.08. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 4.69 व pK_a2 = 10.08 है। विलयन का pH होगा:"}, "options": [{"en": "6.18", "hi": "6.18"}, {"en": "4.69", "hi": "4.69"}, {"en": "10.08", "hi": "10.08"}, {"en": "7.38", "hi": "7.38"}]}, {"id": "chemistry-hydrogen-advanced_Q212", "difficulty": "olympiad", "question": {"en": "[JEE Adv] 3 mol monatomic ideal gas goes reversibly from 314 K to 864 K with volume expanding 2×. ΔS/R equals:", "hi": "[JEE Adv] 3 मोल एकपरमाण्विक आदर्श गैस 314 K से 864 K तक फैलती है (आयतन 2 गुना)। ΔS/R है:"}, "options": [{"en": "3.317", "hi": "3.317"}, {"en": "2.079", "hi": "2.079"}, {"en": "8.134", "hi": "8.134"}, {"en": "6.634", "hi": "6.634"}]}, {"id": "chemistry-hydrogen-advanced_Q213", "difficulty": "olympiad", "question": {"en": "[JEE Adv] At 298 K, cell with n = 1 electrons has E° = 1.42 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 1 वाले सेल का E° = 1.42 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "48.2", "hi": "48.2"}, {"en": "12.1", "hi": "12.1"}, {"en": "28.6", "hi": "28.6"}, {"en": "24.1", "hi": "24.1"}]}, {"id": "chemistry-hydrogen-advanced_Q214", "difficulty": "olympiad", "question": {"en": "[Olympiad] Electrolyte AB dissociates 40% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB जल में 40% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "1.0", "hi": "1.0"}, {"en": "2.0", "hi": "2.0"}, {"en": "1.4", "hi": "1.4"}, {"en": "1.8", "hi": "1.8"}]}, {"id": "chemistry-hydrogen-advanced_Q215", "difficulty": "olympiad", "question": {"en": "[JEE Main] Mixing 362 mL of 0.54 M HCl with 488 mL of 0.8 M HCl yields final molarity:", "hi": "[JEE Main] 362 mL, 0.54 M HCl को 488 mL, 0.8 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "0.67 M", "hi": "0.67 M"}, {"en": "0.413 M", "hi": "0.413 M"}, {"en": "0.939 M", "hi": "0.939 M"}, {"en": "0.689 M", "hi": "0.689 M"}]}, {"id": "chemistry-hydrogen-advanced_Q216", "difficulty": "olympiad", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 4.23 and pK_a2 = 10.1. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 4.23 व pK_a2 = 10.1 है। विलयन का pH होगा:"}, "options": [{"en": "5.97", "hi": "5.97"}, {"en": "4.23", "hi": "4.23"}, {"en": "10.1", "hi": "10.1"}, {"en": "7.17", "hi": "7.17"}]}, {"id": "chemistry-hydrogen-advanced_Q217", "difficulty": "olympiad", "question": {"en": "[JEE Adv] 6 mol monatomic ideal gas goes reversibly from 291 K to 668 K with volume expanding 5×. ΔS/R equals:", "hi": "[JEE Adv] 6 मोल एकपरमाण्विक आदर्श गैस 291 K से 668 K तक फैलती है (आयतन 5 गुना)। ΔS/R है:"}, "options": [{"en": "9.657", "hi": "9.657"}, {"en": "17.135", "hi": "17.135"}, {"en": "8.568", "hi": "8.568"}, {"en": "18.635", "hi": "18.635"}]}, {"id": "chemistry-hydrogen-advanced_Q218", "difficulty": "olympiad", "question": {"en": "[JEE Adv] At 298 K, cell with n = 3 electrons has E° = 0.46 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 3 वाले सेल का E° = 0.46 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "11.7", "hi": "11.7"}, {"en": "23.4", "hi": "23.4"}, {"en": "46.8", "hi": "46.8"}, {"en": "27.9", "hi": "27.9"}]}, {"id": "chemistry-hydrogen-advanced_Q219", "difficulty": "olympiad", "question": {"en": "[Olympiad] Electrolyte AB₃ dissociates 83% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB₃ जल में 83% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "3.09", "hi": "3.09"}, {"en": "3.49", "hi": "3.49"}, {"en": "4.0", "hi": "4.0"}, {"en": "1.83", "hi": "1.83"}]}, {"id": "chemistry-hydrogen-advanced_Q220", "difficulty": "olympiad", "question": {"en": "[JEE Main] Mixing 289 mL of 0.12 M HCl with 275 mL of 1.78 M HCl yields final molarity:", "hi": "[JEE Main] 289 mL, 0.12 M HCl को 275 mL, 1.78 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "0.929 M", "hi": "0.929 M"}, {"en": "0.95 M", "hi": "0.95 M"}, {"en": "1.179 M", "hi": "1.179 M"}, {"en": "0.557 M", "hi": "0.557 M"}]}, {"id": "chemistry-hydrogen-advanced_Q221", "difficulty": "olympiad", "question": {"en": "[JEE Main] For an atomic orbital with principal quantum number n = 6 and azimuthal l = 4, radial and angular nodes are:", "hi": "[JEE Main] क्वांटम संख्या n = 6 और l = 4 वाले परमाणु कक्षक में त्रिज्यीय व कोणीय नोड्स हैं:"}, "options": [{"en": "1 radial, 4 angular", "hi": "1 radial, 4 angular"}, {"en": "2 radial, 4 angular", "hi": "2 radial, 4 angular"}, {"en": "4 radial, 1 angular", "hi": "4 radial, 1 angular"}, {"en": "6 radial, 4 angular", "hi": "6 radial, 4 angular"}]}, {"id": "chemistry-hydrogen-advanced_Q222", "difficulty": "olympiad", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 6.74 and pK_a2 = 9.28. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 6.74 व pK_a2 = 9.28 है। विलयन का pH होगा:"}, "options": [{"en": "6.74", "hi": "6.74"}, {"en": "8.01", "hi": "8.01"}, {"en": "9.28", "hi": "9.28"}, {"en": "6.81", "hi": "6.81"}]}, {"id": "chemistry-hydrogen-advanced_Q223", "difficulty": "olympiad", "question": {"en": "[JEE Adv] 5 mol monatomic ideal gas goes reversibly from 448 K to 746 K with volume expanding 6×. ΔS/R equals:", "hi": "[JEE Adv] 5 मोल एकपरमाण्विक आदर्श गैस 448 K से 746 K तक फैलती है (आयतन 6 गुना)। ΔS/R है:"}, "options": [{"en": "12.783", "hi": "12.783"}, {"en": "14.283", "hi": "14.283"}, {"en": "6.391", "hi": "6.391"}, {"en": "8.959", "hi": "8.959"}]}, {"id": "chemistry-hydrogen-advanced_Q224", "difficulty": "olympiad", "question": {"en": "[JEE Adv] At 298 K, cell with n = 2 electrons has E° = 1.8 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 2 वाले सेल का E° = 1.8 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "65.5", "hi": "65.5"}, {"en": "30.5", "hi": "30.5"}, {"en": "122.0", "hi": "122.0"}, {"en": "61.0", "hi": "61.0"}]}, {"id": "chemistry-hydrogen-advanced_Q225", "difficulty": "olympiad", "question": {"en": "[Olympiad] Electrolyte AB₃ dissociates 23% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB₃ जल में 23% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "1.23", "hi": "1.23"}, {"en": "1.69", "hi": "1.69"}, {"en": "4.0", "hi": "4.0"}, {"en": "1.29", "hi": "1.29"}]}, {"id": "chemistry-hydrogen-advanced_Q226", "difficulty": "olympiad", "question": {"en": "[JEE Main] Mixing 235 mL of 1.25 M HCl with 461 mL of 0.65 M HCl yields final molarity:", "hi": "[JEE Main] 235 mL, 1.25 M HCl को 461 mL, 0.65 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "0.512 M", "hi": "0.512 M"}, {"en": "0.853 M", "hi": "0.853 M"}, {"en": "1.103 M", "hi": "1.103 M"}, {"en": "0.95 M", "hi": "0.95 M"}]}, {"id": "chemistry-hydrogen-advanced_Q227", "difficulty": "olympiad", "question": {"en": "[JEE Main] For an atomic orbital with principal quantum number n = 6 and azimuthal l = 3, radial and angular nodes are:", "hi": "[JEE Main] क्वांटम संख्या n = 6 और l = 3 वाले परमाणु कक्षक में त्रिज्यीय व कोणीय नोड्स हैं:"}, "options": [{"en": "3 radial, 3 angular", "hi": "3 radial, 3 angular"}, {"en": "3 radial, 2 angular", "hi": "3 radial, 2 angular"}, {"en": "6 radial, 3 angular", "hi": "6 radial, 3 angular"}, {"en": "2 radial, 3 angular", "hi": "2 radial, 3 angular"}]}, {"id": "chemistry-hydrogen-advanced_Q228", "difficulty": "olympiad", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 3.44 and pK_a2 = 11.52. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 3.44 व pK_a2 = 11.52 है। विलयन का pH होगा:"}, "options": [{"en": "6.28", "hi": "6.28"}, {"en": "3.44", "hi": "3.44"}, {"en": "11.52", "hi": "11.52"}, {"en": "7.48", "hi": "7.48"}]}, {"id": "chemistry-hydrogen-advanced_Q229", "difficulty": "olympiad", "question": {"en": "[JEE Adv] 5 mol monatomic ideal gas goes reversibly from 386 K to 836 K with volume expanding 8×. ΔS/R equals:", "hi": "[JEE Adv] 5 मोल एकपरमाण्विक आदर्श गैस 386 K से 836 K तक फैलती है (आयतन 8 गुना)। ΔS/R है:"}, "options": [{"en": "8.097", "hi": "8.097"}, {"en": "10.397", "hi": "10.397"}, {"en": "17.693", "hi": "17.693"}, {"en": "16.193", "hi": "16.193"}]}, {"id": "chemistry-hydrogen-advanced_Q230", "difficulty": "olympiad", "question": {"en": "[JEE Adv] At 298 K, cell with n = 1 electrons has E° = 1.69 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 1 वाले सेल का E° = 1.69 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "14.3", "hi": "14.3"}, {"en": "57.2", "hi": "57.2"}, {"en": "28.6", "hi": "28.6"}, {"en": "33.1", "hi": "33.1"}]}, {"id": "chemistry-hydrogen-advanced_Q231", "difficulty": "olympiad", "question": {"en": "[JEE Main] Mixing 367 mL of 0.99 M HCl with 385 mL of 0.27 M HCl yields final molarity:", "hi": "[JEE Main] 367 mL, 0.99 M HCl को 385 mL, 0.27 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "0.871 M", "hi": "0.871 M"}, {"en": "0.63 M", "hi": "0.63 M"}, {"en": "0.373 M", "hi": "0.373 M"}, {"en": "0.621 M", "hi": "0.621 M"}]}, {"id": "chemistry-hydrogen-advanced_Q232", "difficulty": "olympiad", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 2.78 and pK_a2 = 12.04. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 2.78 व pK_a2 = 12.04 है। विलयन का pH होगा:"}, "options": [{"en": "7.41", "hi": "7.41"}, {"en": "2.78", "hi": "2.78"}, {"en": "12.04", "hi": "12.04"}, {"en": "6.21", "hi": "6.21"}]}, {"id": "chemistry-hydrogen-advanced_Q233", "difficulty": "olympiad", "question": {"en": "[JEE Adv] 2 mol monatomic ideal gas goes reversibly from 390 K to 686 K with volume expanding 5×. ΔS/R equals:", "hi": "[JEE Adv] 2 मोल एकपरमाण्विक आदर्श गैस 390 K से 686 K तक फैलती है (आयतन 5 गुना)। ΔS/R है:"}, "options": [{"en": "6.413", "hi": "6.413"}, {"en": "4.913", "hi": "4.913"}, {"en": "2.457", "hi": "2.457"}, {"en": "3.219", "hi": "3.219"}]}, {"id": "chemistry-hydrogen-advanced_Q234", "difficulty": "olympiad", "question": {"en": "[JEE Adv] At 298 K, cell with n = 3 electrons has E° = 1.8 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 3 वाले सेल का E° = 1.8 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "183.0", "hi": "183.0"}, {"en": "45.8", "hi": "45.8"}, {"en": "96.0", "hi": "96.0"}, {"en": "91.5", "hi": "91.5"}]}, {"id": "chemistry-hydrogen-advanced_Q235", "difficulty": "olympiad", "question": {"en": "[Olympiad] Electrolyte AB₂ dissociates 77% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB₂ जल में 77% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "2.14", "hi": "2.14"}, {"en": "3.0", "hi": "3.0"}, {"en": "1.77", "hi": "1.77"}, {"en": "2.54", "hi": "2.54"}]}, {"id": "chemistry-hydrogen-advanced_Q236", "difficulty": "olympiad", "question": {"en": "[JEE Main] Mixing 76 mL of 2.49 M HCl with 368 mL of 0.54 M HCl yields final molarity:", "hi": "[JEE Main] 76 mL, 2.49 M HCl को 368 mL, 0.54 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "1.515 M", "hi": "1.515 M"}, {"en": "1.124 M", "hi": "1.124 M"}, {"en": "0.524 M", "hi": "0.524 M"}, {"en": "0.874 M", "hi": "0.874 M"}]}, {"id": "chemistry-hydrogen-advanced_Q237", "difficulty": "olympiad", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 3.36 and pK_a2 = 11.93. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 3.36 व pK_a2 = 11.93 है। विलयन का pH होगा:"}, "options": [{"en": "3.36", "hi": "3.36"}, {"en": "6.44", "hi": "6.44"}, {"en": "11.93", "hi": "11.93"}, {"en": "7.64", "hi": "7.64"}]}, {"id": "chemistry-hydrogen-advanced_Q238", "difficulty": "olympiad", "question": {"en": "[JEE Adv] 3 mol monatomic ideal gas goes reversibly from 381 K to 609 K with volume expanding 5×. ΔS/R equals:", "hi": "[JEE Adv] 3 मोल एकपरमाण्विक आदर्श गैस 381 K से 609 K तक फैलती है (आयतन 5 गुना)। ΔS/R है:"}, "options": [{"en": "6.939", "hi": "6.939"}, {"en": "3.47", "hi": "3.47"}, {"en": "4.828", "hi": "4.828"}, {"en": "8.439", "hi": "8.439"}]}, {"id": "chemistry-hydrogen-advanced_Q239", "difficulty": "olympiad", "question": {"en": "[JEE Adv] At 298 K, cell with n = 3 electrons has E° = 1.01 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 3 वाले सेल का E° = 1.01 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "102.8", "hi": "102.8"}, {"en": "55.9", "hi": "55.9"}, {"en": "25.7", "hi": "25.7"}, {"en": "51.4", "hi": "51.4"}]}, {"id": "chemistry-hydrogen-advanced_Q240", "difficulty": "olympiad", "question": {"en": "[Olympiad] Electrolyte AB₂ dissociates 20% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB₂ जल में 20% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "1.2", "hi": "1.2"}, {"en": "1.0", "hi": "1.0"}, {"en": "1.4", "hi": "1.4"}, {"en": "3.0", "hi": "3.0"}]}, {"id": "chemistry-hydrogen-advanced_Q241", "difficulty": "olympiad", "question": {"en": "[JEE Main] Mixing 79 mL of 2.02 M HCl with 213 mL of 1.93 M HCl yields final molarity:", "hi": "[JEE Main] 79 mL, 2.02 M HCl को 213 mL, 1.93 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "1.172 M", "hi": "1.172 M"}, {"en": "1.975 M", "hi": "1.975 M"}, {"en": "2.204 M", "hi": "2.204 M"}, {"en": "1.954 M", "hi": "1.954 M"}]}, {"id": "chemistry-hydrogen-advanced_Q242", "difficulty": "olympiad", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 4.55 and pK_a2 = 9.73. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 4.55 व pK_a2 = 9.73 है। विलयन का pH होगा:"}, "options": [{"en": "5.94", "hi": "5.94"}, {"en": "7.14", "hi": "7.14"}, {"en": "4.55", "hi": "4.55"}, {"en": "9.73", "hi": "9.73"}]}, {"id": "chemistry-hydrogen-advanced_Q243", "difficulty": "olympiad", "question": {"en": "[JEE Adv] 2 mol monatomic ideal gas goes reversibly from 392 K to 827 K with volume expanding 7×. ΔS/R equals:", "hi": "[JEE Adv] 2 मोल एकपरमाण्विक आदर्श गैस 392 K से 827 K तक फैलती है (आयतन 7 गुना)। ΔS/R है:"}, "options": [{"en": "6.131", "hi": "6.131"}, {"en": "3.066", "hi": "3.066"}, {"en": "3.892", "hi": "3.892"}, {"en": "7.631", "hi": "7.631"}]}, {"id": "chemistry-hydrogen-advanced_Q244", "difficulty": "olympiad", "question": {"en": "[JEE Adv] At 298 K, cell with n = 3 electrons has E° = 1.36 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 3 वाले सेल का E° = 1.36 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "34.6", "hi": "34.6"}, {"en": "69.2", "hi": "69.2"}, {"en": "73.7", "hi": "73.7"}, {"en": "138.4", "hi": "138.4"}]}, {"id": "chemistry-hydrogen-advanced_Q245", "difficulty": "olympiad", "question": {"en": "[Olympiad] Electrolyte AB₃ dissociates 79% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB₃ जल में 79% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "4.0", "hi": "4.0"}, {"en": "2.97", "hi": "2.97"}, {"en": "1.79", "hi": "1.79"}, {"en": "3.37", "hi": "3.37"}]}, {"id": "chemistry-hydrogen-advanced_Q246", "difficulty": "olympiad", "question": {"en": "[JEE Main] Mixing 406 mL of 0.76 M HCl with 131 mL of 1.19 M HCl yields final molarity:", "hi": "[JEE Main] 406 mL, 0.76 M HCl को 131 mL, 1.19 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "0.975 M", "hi": "0.975 M"}, {"en": "1.115 M", "hi": "1.115 M"}, {"en": "0.519 M", "hi": "0.519 M"}, {"en": "0.865 M", "hi": "0.865 M"}]}, {"id": "chemistry-hydrogen-advanced_Q247", "difficulty": "olympiad", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 3.61 and pK_a2 = 10.2. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 3.61 व pK_a2 = 10.2 है। विलयन का pH होगा:"}, "options": [{"en": "6.9", "hi": "6.9"}, {"en": "5.7", "hi": "5.7"}, {"en": "10.2", "hi": "10.2"}, {"en": "3.61", "hi": "3.61"}]}, {"id": "chemistry-hydrogen-advanced_Q248", "difficulty": "olympiad", "question": {"en": "[JEE Adv] 5 mol monatomic ideal gas goes reversibly from 340 K to 611 K with volume expanding 4×. ΔS/R equals:", "hi": "[JEE Adv] 5 मोल एकपरमाण्विक आदर्श गैस 340 K से 611 K तक फैलती है (आयतन 4 गुना)। ΔS/R है:"}, "options": [{"en": "12.828", "hi": "12.828"}, {"en": "11.328", "hi": "11.328"}, {"en": "5.664", "hi": "5.664"}, {"en": "6.931", "hi": "6.931"}]}, {"id": "chemistry-hydrogen-advanced_Q249", "difficulty": "olympiad", "question": {"en": "[Olympiad] Electrolyte AB₂ dissociates 19% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB₂ जल में 19% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "3.0", "hi": "3.0"}, {"en": "0.98", "hi": "0.98"}, {"en": "1.38", "hi": "1.38"}, {"en": "1.19", "hi": "1.19"}]}, {"id": "chemistry-hydrogen-advanced_Q250", "difficulty": "olympiad", "question": {"en": "[JEE Main] Mixing 190 mL of 1.47 M HCl with 70 mL of 1.82 M HCl yields final molarity:", "hi": "[JEE Main] 190 mL, 1.47 M HCl को 70 mL, 1.82 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "1.645 M", "hi": "1.645 M"}, {"en": "0.938 M", "hi": "0.938 M"}, {"en": "1.564 M", "hi": "1.564 M"}, {"en": "1.814 M", "hi": "1.814 M"}]}, {"id": "chemistry-hydrogen-advanced_Q251", "difficulty": "olympiad", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 2.77 and pK_a2 = 12.0. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 2.77 व pK_a2 = 12.0 है। विलयन का pH होगा:"}, "options": [{"en": "7.38", "hi": "7.38"}, {"en": "2.77", "hi": "2.77"}, {"en": "6.18", "hi": "6.18"}, {"en": "12.0", "hi": "12.0"}]}, {"id": "chemistry-hydrogen-advanced_Q252", "difficulty": "olympiad", "question": {"en": "[JEE Adv] 5 mol monatomic ideal gas goes reversibly from 306 K to 796 K with volume expanding 5×. ΔS/R equals:", "hi": "[JEE Adv] 5 मोल एकपरमाण्विक आदर्श गैस 306 K से 796 K तक फैलती है (आयतन 5 गुना)। ΔS/R है:"}, "options": [{"en": "8.047", "hi": "8.047"}, {"en": "7.609", "hi": "7.609"}, {"en": "15.217", "hi": "15.217"}, {"en": "16.717", "hi": "16.717"}]}, {"id": "chemistry-hydrogen-advanced_Q253", "difficulty": "olympiad", "question": {"en": "[JEE Adv] At 298 K, cell with n = 3 electrons has E° = 0.85 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 3 वाले सेल का E° = 0.85 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "43.2", "hi": "43.2"}, {"en": "86.4", "hi": "86.4"}, {"en": "21.6", "hi": "21.6"}, {"en": "47.7", "hi": "47.7"}]}, {"id": "chemistry-hydrogen-advanced_Q254", "difficulty": "olympiad", "question": {"en": "[Olympiad] Electrolyte AB dissociates 92% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB जल में 92% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "2.0", "hi": "2.0"}, {"en": "2.84", "hi": "2.84"}, {"en": "1.92", "hi": "1.92"}, {"en": "1.52", "hi": "1.52"}]}, {"id": "chemistry-hydrogen-advanced_Q255", "difficulty": "olympiad", "question": {"en": "[JEE Main] Mixing 382 mL of 0.78 M HCl with 375 mL of 0.53 M HCl yields final molarity:", "hi": "[JEE Main] 382 mL, 0.78 M HCl को 375 mL, 0.53 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "0.906 M", "hi": "0.906 M"}, {"en": "0.655 M", "hi": "0.655 M"}, {"en": "0.394 M", "hi": "0.394 M"}, {"en": "0.656 M", "hi": "0.656 M"}]}, {"id": "chemistry-hydrogen-advanced_Q256", "difficulty": "olympiad", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 6.74 and pK_a2 = 9.92. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 6.74 व pK_a2 = 9.92 है। विलयन का pH होगा:"}, "options": [{"en": "7.13", "hi": "7.13"}, {"en": "9.92", "hi": "9.92"}, {"en": "8.33", "hi": "8.33"}, {"en": "6.74", "hi": "6.74"}]}, {"id": "chemistry-hydrogen-advanced_Q257", "difficulty": "olympiad", "question": {"en": "[JEE Adv] 6 mol monatomic ideal gas goes reversibly from 293 K to 703 K with volume expanding 8×. ΔS/R equals:", "hi": "[JEE Adv] 6 मोल एकपरमाण्विक आदर्श गैस 293 K से 703 K तक फैलती है (आयतन 8 गुना)। ΔS/R है:"}, "options": [{"en": "10.177", "hi": "10.177"}, {"en": "12.477", "hi": "12.477"}, {"en": "21.853", "hi": "21.853"}, {"en": "20.353", "hi": "20.353"}]}, {"id": "chemistry-hydrogen-advanced_Q258", "difficulty": "olympiad", "question": {"en": "[JEE Adv] At 298 K, cell with n = 2 electrons has E° = 1.57 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 2 वाले सेल का E° = 1.57 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "53.2", "hi": "53.2"}, {"en": "106.4", "hi": "106.4"}, {"en": "26.6", "hi": "26.6"}, {"en": "57.7", "hi": "57.7"}]}, {"id": "chemistry-hydrogen-advanced_Q259", "difficulty": "olympiad", "question": {"en": "[JEE Main] Mixing 392 mL of 0.46 M HCl with 107 mL of 0.33 M HCl yields final molarity:", "hi": "[JEE Main] 392 mL, 0.46 M HCl को 107 mL, 0.33 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "0.395 M", "hi": "0.395 M"}, {"en": "0.432 M", "hi": "0.432 M"}, {"en": "0.259 M", "hi": "0.259 M"}, {"en": "0.682 M", "hi": "0.682 M"}]}, {"id": "chemistry-hydrogen-advanced_Q260", "difficulty": "olympiad", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 3.93 and pK_a2 = 9.74. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 3.93 व pK_a2 = 9.74 है। विलयन का pH होगा:"}, "options": [{"en": "6.83", "hi": "6.83"}, {"en": "9.74", "hi": "9.74"}, {"en": "5.63", "hi": "5.63"}, {"en": "3.93", "hi": "3.93"}]}, {"id": "chemistry-hydrogen-advanced_Q261", "difficulty": "olympiad", "question": {"en": "[JEE Adv] 6 mol monatomic ideal gas goes reversibly from 254 K to 776 K with volume expanding 2×. ΔS/R equals:", "hi": "[JEE Adv] 6 मोल एकपरमाण्विक आदर्श गैस 254 K से 776 K तक फैलती है (आयतन 2 गुना)। ΔS/R है:"}, "options": [{"en": "7.105", "hi": "7.105"}, {"en": "14.21", "hi": "14.21"}, {"en": "15.71", "hi": "15.71"}, {"en": "4.159", "hi": "4.159"}]}, {"id": "chemistry-hydrogen-advanced_Q262", "difficulty": "olympiad", "question": {"en": "[JEE Adv] At 298 K, cell with n = 3 electrons has E° = 1.67 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 3 वाले सेल का E° = 1.67 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "89.4", "hi": "89.4"}, {"en": "169.8", "hi": "169.8"}, {"en": "42.5", "hi": "42.5"}, {"en": "84.9", "hi": "84.9"}]}, {"id": "chemistry-hydrogen-advanced_Q263", "difficulty": "olympiad", "question": {"en": "[Olympiad] Electrolyte AB₂ dissociates 89% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB₂ जल में 89% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "2.38", "hi": "2.38"}, {"en": "2.78", "hi": "2.78"}, {"en": "1.89", "hi": "1.89"}, {"en": "3.0", "hi": "3.0"}]}, {"id": "chemistry-hydrogen-advanced_Q264", "difficulty": "olympiad", "question": {"en": "[JEE Main] Mixing 236 mL of 0.37 M HCl with 245 mL of 2.45 M HCl yields final molarity:", "hi": "[JEE Main] 236 mL, 0.37 M HCl को 245 mL, 2.45 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "0.857 M", "hi": "0.857 M"}, {"en": "1.429 M", "hi": "1.429 M"}, {"en": "1.679 M", "hi": "1.679 M"}, {"en": "1.41 M", "hi": "1.41 M"}]}, {"id": "chemistry-hydrogen-advanced_Q265", "difficulty": "olympiad", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 3.76 and pK_a2 = 9.98. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 3.76 व pK_a2 = 9.98 है। विलयन का pH होगा:"}, "options": [{"en": "3.76", "hi": "3.76"}, {"en": "9.98", "hi": "9.98"}, {"en": "6.87", "hi": "6.87"}, {"en": "5.67", "hi": "5.67"}]}, {"id": "chemistry-hydrogen-advanced_Q266", "difficulty": "olympiad", "question": {"en": "[JEE Adv] 6 mol monatomic ideal gas goes reversibly from 349 K to 710 K with volume expanding 3×. ΔS/R equals:", "hi": "[JEE Adv] 6 मोल एकपरमाण्विक आदर्श गैस 349 K से 710 K तक फैलती है (आयतन 3 गुना)। ΔS/R है:"}, "options": [{"en": "14.483", "hi": "14.483"}, {"en": "12.983", "hi": "12.983"}, {"en": "6.492", "hi": "6.492"}, {"en": "6.592", "hi": "6.592"}]}, {"id": "chemistry-hydrogen-advanced_Q267", "difficulty": "olympiad", "question": {"en": "[JEE Adv] At 298 K, cell with n = 1 electrons has E° = 0.59 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 1 वाले सेल का E° = 0.59 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "5.0", "hi": "5.0"}, {"en": "10.0", "hi": "10.0"}, {"en": "20.0", "hi": "20.0"}, {"en": "14.5", "hi": "14.5"}]}, {"id": "chemistry-hydrogen-advanced_Q268", "difficulty": "olympiad", "question": {"en": "[Olympiad] Electrolyte AB₃ dissociates 46% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB₃ जल में 46% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "2.38", "hi": "2.38"}, {"en": "1.98", "hi": "1.98"}, {"en": "1.46", "hi": "1.46"}, {"en": "4.0", "hi": "4.0"}]}, {"id": "chemistry-hydrogen-advanced_Q269", "difficulty": "olympiad", "question": {"en": "[JEE Main] Mixing 465 mL of 1.12 M HCl with 275 mL of 1.42 M HCl yields final molarity:", "hi": "[JEE Main] 465 mL, 1.12 M HCl को 275 mL, 1.42 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "0.739 M", "hi": "0.739 M"}, {"en": "1.231 M", "hi": "1.231 M"}, {"en": "1.481 M", "hi": "1.481 M"}, {"en": "1.27 M", "hi": "1.27 M"}]}, {"id": "chemistry-hydrogen-advanced_Q270", "difficulty": "olympiad", "question": {"en": "[JEE Main] For an atomic orbital with principal quantum number n = 7 and azimuthal l = 4, radial and angular nodes are:", "hi": "[JEE Main] क्वांटम संख्या n = 7 और l = 4 वाले परमाणु कक्षक में त्रिज्यीय व कोणीय नोड्स हैं:"}, "options": [{"en": "2 radial, 4 angular", "hi": "2 radial, 4 angular"}, {"en": "7 radial, 4 angular", "hi": "7 radial, 4 angular"}, {"en": "3 radial, 4 angular", "hi": "3 radial, 4 angular"}, {"en": "4 radial, 2 angular", "hi": "4 radial, 2 angular"}]}, {"id": "chemistry-hydrogen-advanced_Q271", "difficulty": "olympiad", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 6.09 and pK_a2 = 9.37. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 6.09 व pK_a2 = 9.37 है। विलयन का pH होगा:"}, "options": [{"en": "6.09", "hi": "6.09"}, {"en": "7.73", "hi": "7.73"}, {"en": "9.37", "hi": "9.37"}, {"en": "6.53", "hi": "6.53"}]}, {"id": "chemistry-hydrogen-advanced_Q272", "difficulty": "olympiad", "question": {"en": "[JEE Adv] 4 mol monatomic ideal gas goes reversibly from 333 K to 504 K with volume expanding 2×. ΔS/R equals:", "hi": "[JEE Adv] 4 मोल एकपरमाण्विक आदर्श गैस 333 K से 504 K तक फैलती है (आयतन 2 गुना)। ΔS/R है:"}, "options": [{"en": "2.63", "hi": "2.63"}, {"en": "6.759", "hi": "6.759"}, {"en": "2.773", "hi": "2.773"}, {"en": "5.259", "hi": "5.259"}]}, {"id": "chemistry-hydrogen-advanced_Q273", "difficulty": "olympiad", "question": {"en": "[JEE Adv] At 298 K, cell with n = 1 electrons has E° = 1.43 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 1 वाले सेल का E° = 1.43 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "12.1", "hi": "12.1"}, {"en": "24.2", "hi": "24.2"}, {"en": "48.4", "hi": "48.4"}, {"en": "28.7", "hi": "28.7"}]}, {"id": "chemistry-hydrogen-advanced_Q274", "difficulty": "olympiad", "question": {"en": "[Olympiad] Electrolyte AB₃ dissociates 62% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB₃ जल में 62% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "2.86", "hi": "2.86"}, {"en": "2.46", "hi": "2.46"}, {"en": "4.0", "hi": "4.0"}, {"en": "1.62", "hi": "1.62"}]}, {"id": "chemistry-hydrogen-advanced_Q275", "difficulty": "olympiad", "question": {"en": "[JEE Main] Mixing 323 mL of 2.35 M HCl with 333 mL of 1.04 M HCl yields final molarity:", "hi": "[JEE Main] 323 mL, 2.35 M HCl को 333 mL, 1.04 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "1.685 M", "hi": "1.685 M"}, {"en": "1.011 M", "hi": "1.011 M"}, {"en": "1.695 M", "hi": "1.695 M"}, {"en": "1.935 M", "hi": "1.935 M"}]}, {"id": "chemistry-hydrogen-advanced_Q276", "difficulty": "olympiad", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 3.99 and pK_a2 = 11.63. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 3.99 व pK_a2 = 11.63 है। विलयन का pH होगा:"}, "options": [{"en": "11.63", "hi": "11.63"}, {"en": "7.81", "hi": "7.81"}, {"en": "3.99", "hi": "3.99"}, {"en": "6.61", "hi": "6.61"}]}, {"id": "chemistry-hydrogen-advanced_Q277", "difficulty": "olympiad", "question": {"en": "[JEE Adv] 5 mol monatomic ideal gas goes reversibly from 406 K to 712 K with volume expanding 6×. ΔS/R equals:", "hi": "[JEE Adv] 5 मोल एकपरमाण्विक आदर्श गैस 406 K से 712 K तक फैलती है (आयतन 6 गुना)। ΔS/R है:"}, "options": [{"en": "13.172", "hi": "13.172"}, {"en": "14.672", "hi": "14.672"}, {"en": "6.586", "hi": "6.586"}, {"en": "8.959", "hi": "8.959"}]}, {"id": "chemistry-hydrogen-advanced_Q278", "difficulty": "olympiad", "question": {"en": "[JEE Main] Mixing 165 mL of 0.98 M HCl with 275 mL of 2.0 M HCl yields final molarity:", "hi": "[JEE Main] 165 mL, 0.98 M HCl को 275 mL, 2.0 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "1.618 M", "hi": "1.618 M"}, {"en": "1.49 M", "hi": "1.49 M"}, {"en": "0.971 M", "hi": "0.971 M"}, {"en": "1.868 M", "hi": "1.868 M"}]}, {"id": "chemistry-hydrogen-advanced_Q279", "difficulty": "olympiad", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 6.74 and pK_a2 = 9.8. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 6.74 व pK_a2 = 9.8 है। विलयन का pH होगा:"}, "options": [{"en": "8.27", "hi": "8.27"}, {"en": "6.74", "hi": "6.74"}, {"en": "9.8", "hi": "9.8"}, {"en": "7.07", "hi": "7.07"}]}, {"id": "chemistry-hydrogen-advanced_Q280", "difficulty": "olympiad", "question": {"en": "[JEE Adv] 6 mol monatomic ideal gas goes reversibly from 314 K to 845 K with volume expanding 8×. ΔS/R equals:", "hi": "[JEE Adv] 6 मोल एकपरमाण्विक आदर्श गैस 314 K से 845 K तक फैलती है (आयतन 8 गुना)। ΔS/R है:"}, "options": [{"en": "10.693", "hi": "10.693"}, {"en": "21.386", "hi": "21.386"}, {"en": "22.886", "hi": "22.886"}, {"en": "12.477", "hi": "12.477"}]}, {"id": "chemistry-hydrogen-advanced_Q281", "difficulty": "olympiad", "question": {"en": "[JEE Adv] At 298 K, cell with n = 1 electrons has E° = 0.88 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 1 वाले सेल का E° = 0.88 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "7.5", "hi": "7.5"}, {"en": "19.4", "hi": "19.4"}, {"en": "29.8", "hi": "29.8"}, {"en": "14.9", "hi": "14.9"}]}, {"id": "chemistry-hydrogen-advanced_Q282", "difficulty": "olympiad", "question": {"en": "[Olympiad] Electrolyte AB₃ dissociates 87% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB₃ जल में 87% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "1.87", "hi": "1.87"}, {"en": "3.21", "hi": "3.21"}, {"en": "3.61", "hi": "3.61"}, {"en": "4.0", "hi": "4.0"}]}, {"id": "chemistry-hydrogen-advanced_Q283", "difficulty": "olympiad", "question": {"en": "[JEE Main] Mixing 312 mL of 1.81 M HCl with 324 mL of 0.29 M HCl yields final molarity:", "hi": "[JEE Main] 312 mL, 1.81 M HCl को 324 mL, 0.29 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "0.622 M", "hi": "0.622 M"}, {"en": "1.286 M", "hi": "1.286 M"}, {"en": "1.05 M", "hi": "1.05 M"}, {"en": "1.036 M", "hi": "1.036 M"}]}, {"id": "chemistry-hydrogen-advanced_Q284", "difficulty": "olympiad", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 5.03 and pK_a2 = 10.51. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 5.03 व pK_a2 = 10.51 है। विलयन का pH होगा:"}, "options": [{"en": "7.77", "hi": "7.77"}, {"en": "10.51", "hi": "10.51"}, {"en": "6.57", "hi": "6.57"}, {"en": "5.03", "hi": "5.03"}]}, {"id": "chemistry-hydrogen-advanced_Q285", "difficulty": "olympiad", "question": {"en": "[JEE Adv] 2 mol monatomic ideal gas goes reversibly from 251 K to 744 K with volume expanding 5×. ΔS/R equals:", "hi": "[JEE Adv] 2 मोल एकपरमाण्विक आदर्श गैस 251 K से 744 K तक फैलती है (आयतन 5 गुना)। ΔS/R है:"}, "options": [{"en": "7.979", "hi": "7.979"}, {"en": "6.479", "hi": "6.479"}, {"en": "3.219", "hi": "3.219"}, {"en": "3.24", "hi": "3.24"}]}, {"id": "chemistry-hydrogen-advanced_Q286", "difficulty": "olympiad", "question": {"en": "[JEE Adv] At 298 K, cell with n = 3 electrons has E° = 0.98 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 3 वाले सेल का E° = 0.98 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "49.8", "hi": "49.8"}, {"en": "54.3", "hi": "54.3"}, {"en": "99.6", "hi": "99.6"}, {"en": "24.9", "hi": "24.9"}]}, {"id": "chemistry-hydrogen-advanced_Q287", "difficulty": "olympiad", "question": {"en": "[Olympiad] Electrolyte AB dissociates 22% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB जल में 22% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "1.22", "hi": "1.22"}, {"en": "2.0", "hi": "2.0"}, {"en": "0.82", "hi": "0.82"}, {"en": "1.44", "hi": "1.44"}]}, {"id": "chemistry-hydrogen-advanced_Q288", "difficulty": "olympiad", "question": {"en": "[JEE Main] Mixing 303 mL of 1.52 M HCl with 127 mL of 0.42 M HCl yields final molarity:", "hi": "[JEE Main] 303 mL, 1.52 M HCl को 127 mL, 0.42 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "1.195 M", "hi": "1.195 M"}, {"en": "0.97 M", "hi": "0.97 M"}, {"en": "0.717 M", "hi": "0.717 M"}, {"en": "1.445 M", "hi": "1.445 M"}]}, {"id": "chemistry-hydrogen-advanced_Q289", "difficulty": "olympiad", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 5.55 and pK_a2 = 9.18. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 5.55 व pK_a2 = 9.18 है। विलयन का pH होगा:"}, "options": [{"en": "7.37", "hi": "7.37"}, {"en": "6.17", "hi": "6.17"}, {"en": "5.55", "hi": "5.55"}, {"en": "9.18", "hi": "9.18"}]}, {"id": "chemistry-hydrogen-advanced_Q290", "difficulty": "olympiad", "question": {"en": "[JEE Adv] 6 mol monatomic ideal gas goes reversibly from 300 K to 559 K with volume expanding 5×. ΔS/R equals:", "hi": "[JEE Adv] 6 मोल एकपरमाण्विक आदर्श गैस 300 K से 559 K तक फैलती है (आयतन 5 गुना)। ΔS/R है:"}, "options": [{"en": "16.758", "hi": "16.758"}, {"en": "9.657", "hi": "9.657"}, {"en": "15.258", "hi": "15.258"}, {"en": "7.629", "hi": "7.629"}]}, {"id": "chemistry-hydrogen-advanced_Q291", "difficulty": "olympiad", "question": {"en": "[JEE Adv] At 298 K, cell with n = 2 electrons has E° = 1.06 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 2 वाले सेल का E° = 1.06 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "17.9", "hi": "17.9"}, {"en": "40.4", "hi": "40.4"}, {"en": "71.8", "hi": "71.8"}, {"en": "35.9", "hi": "35.9"}]}, {"id": "chemistry-hydrogen-advanced_Q292", "difficulty": "olympiad", "question": {"en": "[JEE Main] Mixing 384 mL of 1.09 M HCl with 189 mL of 1.63 M HCl yields final molarity:", "hi": "[JEE Main] 384 mL, 1.09 M HCl को 189 mL, 1.63 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "1.268 M", "hi": "1.268 M"}, {"en": "0.761 M", "hi": "0.761 M"}, {"en": "1.36 M", "hi": "1.36 M"}, {"en": "1.518 M", "hi": "1.518 M"}]}, {"id": "chemistry-hydrogen-advanced_Q293", "difficulty": "olympiad", "question": {"en": "[JEE Main] For an atomic orbital with principal quantum number n = 4 and azimuthal l = 3, radial and angular nodes are:", "hi": "[JEE Main] क्वांटम संख्या n = 4 और l = 3 वाले परमाणु कक्षक में त्रिज्यीय व कोणीय नोड्स हैं:"}, "options": [{"en": "4 radial, 3 angular", "hi": "4 radial, 3 angular"}, {"en": "0 radial, 3 angular", "hi": "0 radial, 3 angular"}, {"en": "1 radial, 3 angular", "hi": "1 radial, 3 angular"}, {"en": "3 radial, 0 angular", "hi": "3 radial, 0 angular"}]}, {"id": "chemistry-hydrogen-advanced_Q294", "difficulty": "olympiad", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 4.59 and pK_a2 = 9.06. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 4.59 व pK_a2 = 9.06 है। विलयन का pH होगा:"}, "options": [{"en": "6.83", "hi": "6.83"}, {"en": "9.06", "hi": "9.06"}, {"en": "5.63", "hi": "5.63"}, {"en": "4.59", "hi": "4.59"}]}, {"id": "chemistry-hydrogen-advanced_Q295", "difficulty": "olympiad", "question": {"en": "[JEE Adv] 2 mol monatomic ideal gas goes reversibly from 324 K to 541 K with volume expanding 4×. ΔS/R equals:", "hi": "[JEE Adv] 2 मोल एकपरमाण्विक आदर्श गैस 324 K से 541 K तक फैलती है (आयतन 4 गुना)। ΔS/R है:"}, "options": [{"en": "4.311", "hi": "4.311"}, {"en": "2.773", "hi": "2.773"}, {"en": "5.811", "hi": "5.811"}, {"en": "2.155", "hi": "2.155"}]}, {"id": "chemistry-hydrogen-advanced_Q296", "difficulty": "olympiad", "question": {"en": "[JEE Adv] At 298 K, cell with n = 1 electrons has E° = 0.46 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 1 वाले सेल का E° = 0.46 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "15.6", "hi": "15.6"}, {"en": "12.3", "hi": "12.3"}, {"en": "3.9", "hi": "3.9"}, {"en": "7.8", "hi": "7.8"}]}, {"id": "chemistry-hydrogen-advanced_Q297", "difficulty": "olympiad", "question": {"en": "[Olympiad] Electrolyte AB₃ dissociates 54% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB₃ जल में 54% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "2.62", "hi": "2.62"}, {"en": "1.54", "hi": "1.54"}, {"en": "4.0", "hi": "4.0"}, {"en": "2.22", "hi": "2.22"}]}, {"id": "chemistry-hydrogen-advanced_Q298", "difficulty": "olympiad", "question": {"en": "[JEE Main] Mixing 440 mL of 1.81 M HCl with 384 mL of 0.43 M HCl yields final molarity:", "hi": "[JEE Main] 440 mL, 1.81 M HCl को 384 mL, 0.43 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "1.417 M", "hi": "1.417 M"}, {"en": "1.12 M", "hi": "1.12 M"}, {"en": "1.167 M", "hi": "1.167 M"}, {"en": "0.7 M", "hi": "0.7 M"}]}, {"id": "chemistry-hydrogen-advanced_Q299", "difficulty": "olympiad", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 5.72 and pK_a2 = 10.92. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 5.72 व pK_a2 = 10.92 है। विलयन का pH होगा:"}, "options": [{"en": "7.12", "hi": "7.12"}, {"en": "5.72", "hi": "5.72"}, {"en": "10.92", "hi": "10.92"}, {"en": "8.32", "hi": "8.32"}]}, {"id": "chemistry-hydrogen-advanced_Q300", "difficulty": "olympiad", "question": {"en": "[JEE Adv] 1 mol monatomic ideal gas goes reversibly from 386 K to 724 K with volume expanding 4×. ΔS/R equals:", "hi": "[JEE Adv] 1 मोल एकपरमाण्विक आदर्श गैस 386 K से 724 K तक फैलती है (आयतन 4 गुना)। ΔS/R है:"}, "options": [{"en": "3.83", "hi": "3.83"}, {"en": "2.33", "hi": "2.33"}, {"en": "1.386", "hi": "1.386"}, {"en": "1.165", "hi": "1.165"}]}], "answerKeys": {"chemistry-hydrogen-advanced_Q001": {"correctOption": 1, "explanation": {"en": "Radial = n−l−1 = 3; Angular = l = 1.", "hi": "त्रिज्यीय = 3, कोणीय = 1।"}, "steps": {"en": ["Radial = n−l−1.", "Angular = l = 1."], "hi": ["त्रिज्यीय = n−l−1।", "कोणीय = 1।"]}}, "chemistry-hydrogen-advanced_Q002": {"correctOption": 2, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 6.8.", "hi": "pH = (pK_a1 + pK_a2)/2 = 6.8।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 6.8."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 6.8।"]}}, "chemistry-hydrogen-advanced_Q003": {"correctOption": 1, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(4) = 12.727.", "hi": "ΔS/R = 12.727।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 12.727."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 12.727।"]}}, "chemistry-hydrogen-advanced_Q004": {"correctOption": 1, "explanation": {"en": "log₁₀K = nE°/0.059 = 48.5.", "hi": "log₁₀K = 48.5।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 48.5."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 48.5।"]}}, "chemistry-hydrogen-advanced_Q005": {"correctOption": 1, "explanation": {"en": "n = 4 ions ⇒ i = 1 + (4−1)×0.63 = 2.89.", "hi": "i = 1 + (4−1)×0.63 = 2.89।"}, "steps": {"en": ["AB₃ gives n = 4 ions.", "i = 2.89."], "hi": ["AB₃ से n = 4 आयन बनते हैं।", "i = 2.89।"]}}, "chemistry-hydrogen-advanced_Q006": {"correctOption": 1, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 1.625 M.", "hi": "M_mix = 1.625 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 1.625 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 1.625 M।"]}}, "chemistry-hydrogen-advanced_Q007": {"correctOption": 0, "explanation": {"en": "Radial = n−l−1 = 5; Angular = l = 0.", "hi": "त्रिज्यीय = 5, कोणीय = 0।"}, "steps": {"en": ["Radial = n−l−1.", "Angular = l = 0."], "hi": ["त्रिज्यीय = n−l−1।", "कोणीय = 0।"]}}, "chemistry-hydrogen-advanced_Q008": {"correctOption": 0, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 7.38.", "hi": "pH = (pK_a1 + pK_a2)/2 = 7.38।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 7.38."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 7.38।"]}}, "chemistry-hydrogen-advanced_Q009": {"correctOption": 3, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(2) = 6.685.", "hi": "ΔS/R = 6.685।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 6.685."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 6.685।"]}}, "chemistry-hydrogen-advanced_Q010": {"correctOption": 2, "explanation": {"en": "log₁₀K = nE°/0.059 = 60.5.", "hi": "log₁₀K = 60.5।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 60.5."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 60.5।"]}}, "chemistry-hydrogen-advanced_Q011": {"correctOption": 3, "explanation": {"en": "n = 2 ions ⇒ i = 1 + (2−1)×0.79 = 1.79.", "hi": "i = 1 + (2−1)×0.79 = 1.79।"}, "steps": {"en": ["AB gives n = 2 ions.", "i = 1.79."], "hi": ["AB से n = 2 आयन बनते हैं।", "i = 1.79।"]}}, "chemistry-hydrogen-advanced_Q012": {"correctOption": 0, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 1.036 M.", "hi": "M_mix = 1.036 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 1.036 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 1.036 M।"]}}, "chemistry-hydrogen-advanced_Q013": {"correctOption": 2, "explanation": {"en": "Radial = n−l−1 = 2; Angular = l = 5.", "hi": "त्रिज्यीय = 2, कोणीय = 5।"}, "steps": {"en": ["Radial = n−l−1.", "Angular = l = 5."], "hi": ["त्रिज्यीय = n−l−1।", "कोणीय = 5।"]}}, "chemistry-hydrogen-advanced_Q014": {"correctOption": 1, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 7.54.", "hi": "pH = (pK_a1 + pK_a2)/2 = 7.54।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 7.54."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 7.54।"]}}, "chemistry-hydrogen-advanced_Q015": {"correctOption": 1, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(5) = 8.382.", "hi": "ΔS/R = 8.382।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 8.382."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 8.382।"]}}, "chemistry-hydrogen-advanced_Q016": {"correctOption": 2, "explanation": {"en": "log₁₀K = nE°/0.059 = 6.8.", "hi": "log₁₀K = 6.8।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 6.8."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 6.8।"]}}, "chemistry-hydrogen-advanced_Q017": {"correctOption": 1, "explanation": {"en": "n = 3 ions ⇒ i = 1 + (3−1)×0.21 = 1.42.", "hi": "i = 1 + (3−1)×0.21 = 1.42।"}, "steps": {"en": ["AB₂ gives n = 3 ions.", "i = 1.42."], "hi": ["AB₂ से n = 3 आयन बनते हैं।", "i = 1.42।"]}}, "chemistry-hydrogen-advanced_Q018": {"correctOption": 1, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 0.576 M.", "hi": "M_mix = 0.576 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 0.576 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 0.576 M।"]}}, "chemistry-hydrogen-advanced_Q019": {"correctOption": 0, "explanation": {"en": "Radial = n−l−1 = 3; Angular = l = 0.", "hi": "त्रिज्यीय = 3, कोणीय = 0।"}, "steps": {"en": ["Radial = n−l−1.", "Angular = l = 0."], "hi": ["त्रिज्यीय = n−l−1।", "कोणीय = 0।"]}}, "chemistry-hydrogen-advanced_Q020": {"correctOption": 1, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 6.71.", "hi": "pH = (pK_a1 + pK_a2)/2 = 6.71।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 6.71."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 6.71।"]}}, "chemistry-hydrogen-advanced_Q021": {"correctOption": 3, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(2) = 9.229.", "hi": "ΔS/R = 9.229।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 9.229."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 9.229।"]}}, "chemistry-hydrogen-advanced_Q022": {"correctOption": 2, "explanation": {"en": "log₁₀K = nE°/0.059 = 44.7.", "hi": "log₁₀K = 44.7।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 44.7."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 44.7।"]}}, "chemistry-hydrogen-advanced_Q023": {"correctOption": 1, "explanation": {"en": "n = 3 ions ⇒ i = 1 + (3−1)×0.91 = 2.82.", "hi": "i = 1 + (3−1)×0.91 = 2.82।"}, "steps": {"en": ["AB₂ gives n = 3 ions.", "i = 2.82."], "hi": ["AB₂ से n = 3 आयन बनते हैं।", "i = 2.82।"]}}, "chemistry-hydrogen-advanced_Q024": {"correctOption": 2, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 1.119 M.", "hi": "M_mix = 1.119 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 1.119 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 1.119 M।"]}}, "chemistry-hydrogen-advanced_Q025": {"correctOption": 1, "explanation": {"en": "Radial = n−l−1 = 0; Angular = l = 4.", "hi": "त्रिज्यीय = 0, कोणीय = 4।"}, "steps": {"en": ["Radial = n−l−1.", "Angular = l = 4."], "hi": ["त्रिज्यीय = n−l−1।", "कोणीय = 4।"]}}, "chemistry-hydrogen-advanced_Q026": {"correctOption": 2, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 8.18.", "hi": "pH = (pK_a1 + pK_a2)/2 = 8.18।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 8.18."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 8.18।"]}}, "chemistry-hydrogen-advanced_Q027": {"correctOption": 0, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(3) = 6.819.", "hi": "ΔS/R = 6.819।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 6.819."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 6.819।"]}}, "chemistry-hydrogen-advanced_Q028": {"correctOption": 3, "explanation": {"en": "log₁₀K = nE°/0.059 = 10.7.", "hi": "log₁₀K = 10.7।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 10.7."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 10.7।"]}}, "chemistry-hydrogen-advanced_Q029": {"correctOption": 0, "explanation": {"en": "n = 4 ions ⇒ i = 1 + (4−1)×0.59 = 2.77.", "hi": "i = 1 + (4−1)×0.59 = 2.77।"}, "steps": {"en": ["AB₃ gives n = 4 ions.", "i = 2.77."], "hi": ["AB₃ से n = 4 आयन बनते हैं।", "i = 2.77।"]}}, "chemistry-hydrogen-advanced_Q030": {"correctOption": 1, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 0.586 M.", "hi": "M_mix = 0.586 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 0.586 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 0.586 M।"]}}, "chemistry-hydrogen-advanced_Q031": {"correctOption": 1, "explanation": {"en": "Radial = n−l−1 = 2; Angular = l = 0.", "hi": "त्रिज्यीय = 2, कोणीय = 0।"}, "steps": {"en": ["Radial = n−l−1.", "Angular = l = 0."], "hi": ["त्रिज्यीय = n−l−1।", "कोणीय = 0।"]}}, "chemistry-hydrogen-advanced_Q032": {"correctOption": 2, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 8.95.", "hi": "pH = (pK_a1 + pK_a2)/2 = 8.95।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 8.95."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 8.95।"]}}, "chemistry-hydrogen-advanced_Q033": {"correctOption": 2, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(3) = 14.293.", "hi": "ΔS/R = 14.293।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 14.293."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 14.293।"]}}, "chemistry-hydrogen-advanced_Q034": {"correctOption": 0, "explanation": {"en": "log₁₀K = nE°/0.059 = 12.5.", "hi": "log₁₀K = 12.5।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 12.5."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 12.5।"]}}, "chemistry-hydrogen-advanced_Q035": {"correctOption": 2, "explanation": {"en": "n = 4 ions ⇒ i = 1 + (4−1)×0.73 = 3.19.", "hi": "i = 1 + (4−1)×0.73 = 3.19।"}, "steps": {"en": ["AB₃ gives n = 4 ions.", "i = 3.19."], "hi": ["AB₃ से n = 4 आयन बनते हैं।", "i = 3.19।"]}}, "chemistry-hydrogen-advanced_Q036": {"correctOption": 3, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 1.36 M.", "hi": "M_mix = 1.36 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 1.36 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 1.36 M।"]}}, "chemistry-hydrogen-advanced_Q037": {"correctOption": 2, "explanation": {"en": "Radial = n−l−1 = 2; Angular = l = 1.", "hi": "त्रिज्यीय = 2, कोणीय = 1।"}, "steps": {"en": ["Radial = n−l−1.", "Angular = l = 1."], "hi": ["त्रिज्यीय = n−l−1।", "कोणीय = 1।"]}}, "chemistry-hydrogen-advanced_Q038": {"correctOption": 2, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 7.72.", "hi": "pH = (pK_a1 + pK_a2)/2 = 7.72।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 7.72."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 7.72।"]}}, "chemistry-hydrogen-advanced_Q039": {"correctOption": 0, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(4) = 15.889.", "hi": "ΔS/R = 15.889।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 15.889."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 15.889।"]}}, "chemistry-hydrogen-advanced_Q040": {"correctOption": 1, "explanation": {"en": "log₁₀K = nE°/0.059 = 56.4.", "hi": "log₁₀K = 56.4।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 56.4."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 56.4।"]}}, "chemistry-hydrogen-advanced_Q041": {"correctOption": 3, "explanation": {"en": "n = 2 ions ⇒ i = 1 + (2−1)×0.69 = 1.69.", "hi": "i = 1 + (2−1)×0.69 = 1.69।"}, "steps": {"en": ["AB gives n = 2 ions.", "i = 1.69."], "hi": ["AB से n = 2 आयन बनते हैं।", "i = 1.69।"]}}, "chemistry-hydrogen-advanced_Q042": {"correctOption": 0, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 1.942 M.", "hi": "M_mix = 1.942 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 1.942 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 1.942 M।"]}}, "chemistry-hydrogen-advanced_Q043": {"correctOption": 1, "explanation": {"en": "Radial = n−l−1 = 4; Angular = l = 1.", "hi": "त्रिज्यीय = 4, कोणीय = 1।"}, "steps": {"en": ["Radial = n−l−1.", "Angular = l = 1."], "hi": ["त्रिज्यीय = n−l−1।", "कोणीय = 1।"]}}, "chemistry-hydrogen-advanced_Q044": {"correctOption": 3, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 7.4.", "hi": "pH = (pK_a1 + pK_a2)/2 = 7.4।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 7.4."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 7.4।"]}}, "chemistry-hydrogen-advanced_Q045": {"correctOption": 0, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(6) = 3.141.", "hi": "ΔS/R = 3.141।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 3.141."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 3.141।"]}}, "chemistry-hydrogen-advanced_Q046": {"correctOption": 0, "explanation": {"en": "log₁₀K = nE°/0.059 = 15.1.", "hi": "log₁₀K = 15.1।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 15.1."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 15.1।"]}}, "chemistry-hydrogen-advanced_Q047": {"correctOption": 1, "explanation": {"en": "n = 2 ions ⇒ i = 1 + (2−1)×0.25 = 1.25.", "hi": "i = 1 + (2−1)×0.25 = 1.25।"}, "steps": {"en": ["AB gives n = 2 ions.", "i = 1.25."], "hi": ["AB से n = 2 आयन बनते हैं।", "i = 1.25।"]}}, "chemistry-hydrogen-advanced_Q048": {"correctOption": 3, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 1.401 M.", "hi": "M_mix = 1.401 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 1.401 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 1.401 M।"]}}, "chemistry-hydrogen-advanced_Q049": {"correctOption": 2, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 7.52.", "hi": "pH = (pK_a1 + pK_a2)/2 = 7.52।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 7.52."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 7.52।"]}}, "chemistry-hydrogen-advanced_Q050": {"correctOption": 3, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(7) = 4.965.", "hi": "ΔS/R = 4.965।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 4.965."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 4.965।"]}}, "chemistry-hydrogen-advanced_Q051": {"correctOption": 0, "explanation": {"en": "log₁₀K = nE°/0.059 = 23.9.", "hi": "log₁₀K = 23.9।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 23.9."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 23.9।"]}}, "chemistry-hydrogen-advanced_Q052": {"correctOption": 1, "explanation": {"en": "n = 3 ions ⇒ i = 1 + (3−1)×0.82 = 2.64.", "hi": "i = 1 + (3−1)×0.82 = 2.64।"}, "steps": {"en": ["AB₂ gives n = 3 ions.", "i = 2.64."], "hi": ["AB₂ से n = 3 आयन बनते हैं।", "i = 2.64।"]}}, "chemistry-hydrogen-advanced_Q053": {"correctOption": 1, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 1.026 M.", "hi": "M_mix = 1.026 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 1.026 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 1.026 M।"]}}, "chemistry-hydrogen-advanced_Q054": {"correctOption": 2, "explanation": {"en": "Radial = n−l−1 = 4; Angular = l = 3.", "hi": "त्रिज्यीय = 4, कोणीय = 3।"}, "steps": {"en": ["Radial = n−l−1.", "Angular = l = 3."], "hi": ["त्रिज्यीय = n−l−1।", "कोणीय = 3।"]}}, "chemistry-hydrogen-advanced_Q055": {"correctOption": 0, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 7.02.", "hi": "pH = (pK_a1 + pK_a2)/2 = 7.02।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 7.02."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 7.02।"]}}, "chemistry-hydrogen-advanced_Q056": {"correctOption": 0, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(3) = 2.483.", "hi": "ΔS/R = 2.483।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 2.483."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 2.483।"]}}, "chemistry-hydrogen-advanced_Q057": {"correctOption": 1, "explanation": {"en": "log₁₀K = nE°/0.059 = 56.3.", "hi": "log₁₀K = 56.3।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 56.3."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 56.3।"]}}, "chemistry-hydrogen-advanced_Q058": {"correctOption": 0, "explanation": {"en": "n = 4 ions ⇒ i = 1 + (4−1)×0.65 = 2.95.", "hi": "i = 1 + (4−1)×0.65 = 2.95।"}, "steps": {"en": ["AB₃ gives n = 4 ions.", "i = 2.95."], "hi": ["AB₃ से n = 4 आयन बनते हैं।", "i = 2.95।"]}}, "chemistry-hydrogen-advanced_Q059": {"correctOption": 0, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 1.761 M.", "hi": "M_mix = 1.761 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 1.761 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 1.761 M।"]}}, "chemistry-hydrogen-advanced_Q060": {"correctOption": 3, "explanation": {"en": "Radial = n−l−1 = 0; Angular = l = 7.", "hi": "त्रिज्यीय = 0, कोणीय = 7।"}, "steps": {"en": ["Radial = n−l−1.", "Angular = l = 7."], "hi": ["त्रिज्यीय = n−l−1।", "कोणीय = 7।"]}}, "chemistry-hydrogen-advanced_Q061": {"correctOption": 2, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 5.75.", "hi": "pH = (pK_a1 + pK_a2)/2 = 5.75।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 5.75."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 5.75।"]}}, "chemistry-hydrogen-advanced_Q062": {"correctOption": 0, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(4) = 8.952.", "hi": "ΔS/R = 8.952।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 8.952."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 8.952।"]}}, "chemistry-hydrogen-advanced_Q063": {"correctOption": 3, "explanation": {"en": "log₁₀K = nE°/0.059 = 63.6.", "hi": "log₁₀K = 63.6।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 63.6."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 63.6।"]}}, "chemistry-hydrogen-advanced_Q064": {"correctOption": 0, "explanation": {"en": "n = 2 ions ⇒ i = 1 + (2−1)×0.81 = 1.81.", "hi": "i = 1 + (2−1)×0.81 = 1.81।"}, "steps": {"en": ["AB gives n = 2 ions.", "i = 1.81."], "hi": ["AB से n = 2 आयन बनते हैं।", "i = 1.81।"]}}, "chemistry-hydrogen-advanced_Q065": {"correctOption": 1, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 0.325 M.", "hi": "M_mix = 0.325 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 0.325 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 0.325 M।"]}}, "chemistry-hydrogen-advanced_Q066": {"correctOption": 3, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 8.01.", "hi": "pH = (pK_a1 + pK_a2)/2 = 8.01।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 8.01."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 8.01।"]}}, "chemistry-hydrogen-advanced_Q067": {"correctOption": 1, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(5) = 11.43.", "hi": "ΔS/R = 11.43।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 11.43."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 11.43।"]}}, "chemistry-hydrogen-advanced_Q068": {"correctOption": 0, "explanation": {"en": "log₁₀K = nE°/0.059 = 65.1.", "hi": "log₁₀K = 65.1।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 65.1."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 65.1।"]}}, "chemistry-hydrogen-advanced_Q069": {"correctOption": 2, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 0.625 M.", "hi": "M_mix = 0.625 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 0.625 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 0.625 M।"]}}, "chemistry-hydrogen-advanced_Q070": {"correctOption": 1, "explanation": {"en": "Radial = n−l−1 = 0; Angular = l = 1.", "hi": "त्रिज्यीय = 0, कोणीय = 1।"}, "steps": {"en": ["Radial = n−l−1.", "Angular = l = 1."], "hi": ["त्रिज्यीय = n−l−1।", "कोणीय = 1।"]}}, "chemistry-hydrogen-advanced_Q071": {"correctOption": 0, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 8.15.", "hi": "pH = (pK_a1 + pK_a2)/2 = 8.15।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 8.15."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 8.15।"]}}, "chemistry-hydrogen-advanced_Q072": {"correctOption": 2, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(3) = 8.68.", "hi": "ΔS/R = 8.68।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 8.68."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 8.68।"]}}, "chemistry-hydrogen-advanced_Q073": {"correctOption": 2, "explanation": {"en": "log₁₀K = nE°/0.059 = 38.0.", "hi": "log₁₀K = 38.0।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 38.0."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 38.0।"]}}, "chemistry-hydrogen-advanced_Q074": {"correctOption": 3, "explanation": {"en": "n = 2 ions ⇒ i = 1 + (2−1)×0.48 = 1.48.", "hi": "i = 1 + (2−1)×0.48 = 1.48।"}, "steps": {"en": ["AB gives n = 2 ions.", "i = 1.48."], "hi": ["AB से n = 2 आयन बनते हैं।", "i = 1.48।"]}}, "chemistry-hydrogen-advanced_Q075": {"correctOption": 0, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 1.045 M.", "hi": "M_mix = 1.045 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 1.045 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 1.045 M।"]}}, "chemistry-hydrogen-advanced_Q076": {"correctOption": 1, "explanation": {"en": "Radial = n−l−1 = 1; Angular = l = 0.", "hi": "त्रिज्यीय = 1, कोणीय = 0।"}, "steps": {"en": ["Radial = n−l−1.", "Angular = l = 0."], "hi": ["त्रिज्यीय = n−l−1।", "कोणीय = 0।"]}}, "chemistry-hydrogen-advanced_Q077": {"correctOption": 2, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 9.01.", "hi": "pH = (pK_a1 + pK_a2)/2 = 9.01।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 9.01."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 9.01।"]}}, "chemistry-hydrogen-advanced_Q078": {"correctOption": 2, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(4) = 3.052.", "hi": "ΔS/R = 3.052।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 3.052."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 3.052।"]}}, "chemistry-hydrogen-advanced_Q079": {"correctOption": 1, "explanation": {"en": "log₁₀K = nE°/0.059 = 28.5.", "hi": "log₁₀K = 28.5।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 28.5."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 28.5।"]}}, "chemistry-hydrogen-advanced_Q080": {"correctOption": 0, "explanation": {"en": "n = 3 ions ⇒ i = 1 + (3−1)×0.34 = 1.68.", "hi": "i = 1 + (3−1)×0.34 = 1.68।"}, "steps": {"en": ["AB₂ gives n = 3 ions.", "i = 1.68."], "hi": ["AB₂ से n = 3 आयन बनते हैं।", "i = 1.68।"]}}, "chemistry-hydrogen-advanced_Q081": {"correctOption": 1, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 1.656 M.", "hi": "M_mix = 1.656 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 1.656 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 1.656 M।"]}}, "chemistry-hydrogen-advanced_Q082": {"correctOption": 0, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 6.86.", "hi": "pH = (pK_a1 + pK_a2)/2 = 6.86।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 6.86."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 6.86।"]}}, "chemistry-hydrogen-advanced_Q083": {"correctOption": 0, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(2) = 2.286.", "hi": "ΔS/R = 2.286।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 2.286."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 2.286।"]}}, "chemistry-hydrogen-advanced_Q084": {"correctOption": 2, "explanation": {"en": "log₁₀K = nE°/0.059 = 18.5.", "hi": "log₁₀K = 18.5।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 18.5."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 18.5।"]}}, "chemistry-hydrogen-advanced_Q085": {"correctOption": 2, "explanation": {"en": "n = 2 ions ⇒ i = 1 + (2−1)×0.41 = 1.41.", "hi": "i = 1 + (2−1)×0.41 = 1.41।"}, "steps": {"en": ["AB gives n = 2 ions.", "i = 1.41."], "hi": ["AB से n = 2 आयन बनते हैं।", "i = 1.41।"]}}, "chemistry-hydrogen-advanced_Q086": {"correctOption": 0, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 1.077 M.", "hi": "M_mix = 1.077 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 1.077 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 1.077 M।"]}}, "chemistry-hydrogen-advanced_Q087": {"correctOption": 3, "explanation": {"en": "Radial = n−l−1 = 5; Angular = l = 2.", "hi": "त्रिज्यीय = 5, कोणीय = 2।"}, "steps": {"en": ["Radial = n−l−1.", "Angular = l = 2."], "hi": ["त्रिज्यीय = n−l−1।", "कोणीय = 2।"]}}, "chemistry-hydrogen-advanced_Q088": {"correctOption": 3, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 8.35.", "hi": "pH = (pK_a1 + pK_a2)/2 = 8.35।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 8.35."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 8.35।"]}}, "chemistry-hydrogen-advanced_Q089": {"correctOption": 2, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(7) = 3.226.", "hi": "ΔS/R = 3.226।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 3.226."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 3.226।"]}}, "chemistry-hydrogen-advanced_Q090": {"correctOption": 1, "explanation": {"en": "log₁₀K = nE°/0.059 = 39.0.", "hi": "log₁₀K = 39.0।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 39.0."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 39.0।"]}}, "chemistry-hydrogen-advanced_Q091": {"correctOption": 2, "explanation": {"en": "n = 3 ions ⇒ i = 1 + (3−1)×0.36 = 1.72.", "hi": "i = 1 + (3−1)×0.36 = 1.72।"}, "steps": {"en": ["AB₂ gives n = 3 ions.", "i = 1.72."], "hi": ["AB₂ से n = 3 आयन बनते हैं।", "i = 1.72।"]}}, "chemistry-hydrogen-advanced_Q092": {"correctOption": 0, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 1.128 M.", "hi": "M_mix = 1.128 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 1.128 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 1.128 M।"]}}, "chemistry-hydrogen-advanced_Q093": {"correctOption": 0, "explanation": {"en": "Radial = n−l−1 = 6; Angular = l = 0.", "hi": "त्रिज्यीय = 6, कोणीय = 0।"}, "steps": {"en": ["Radial = n−l−1.", "Angular = l = 0."], "hi": ["त्रिज्यीय = n−l−1।", "कोणीय = 0।"]}}, "chemistry-hydrogen-advanced_Q094": {"correctOption": 2, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 7.6.", "hi": "pH = (pK_a1 + pK_a2)/2 = 7.6।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 7.6."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 7.6।"]}}, "chemistry-hydrogen-advanced_Q095": {"correctOption": 1, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(5) = 2.488.", "hi": "ΔS/R = 2.488।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 2.488."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 2.488।"]}}, "chemistry-hydrogen-advanced_Q096": {"correctOption": 0, "explanation": {"en": "log₁₀K = nE°/0.059 = 26.4.", "hi": "log₁₀K = 26.4।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 26.4."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 26.4।"]}}, "chemistry-hydrogen-advanced_Q097": {"correctOption": 3, "explanation": {"en": "n = 4 ions ⇒ i = 1 + (4−1)×0.6 = 2.8.", "hi": "i = 1 + (4−1)×0.6 = 2.8।"}, "steps": {"en": ["AB₃ gives n = 4 ions.", "i = 2.8."], "hi": ["AB₃ से n = 4 आयन बनते हैं।", "i = 2.8।"]}}, "chemistry-hydrogen-advanced_Q098": {"correctOption": 1, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 0.381 M.", "hi": "M_mix = 0.381 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 0.381 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 0.381 M।"]}}, "chemistry-hydrogen-advanced_Q099": {"correctOption": 1, "explanation": {"en": "Radial = n−l−1 = 3; Angular = l = 2.", "hi": "त्रिज्यीय = 3, कोणीय = 2।"}, "steps": {"en": ["Radial = n−l−1.", "Angular = l = 2."], "hi": ["त्रिज्यीय = n−l−1।", "कोणीय = 2।"]}}, "chemistry-hydrogen-advanced_Q100": {"correctOption": 2, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 8.2.", "hi": "pH = (pK_a1 + pK_a2)/2 = 8.2।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 8.2."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 8.2।"]}}, "chemistry-hydrogen-advanced_Q101": {"correctOption": 3, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(2) = 8.675.", "hi": "ΔS/R = 8.675।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 8.675."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 8.675।"]}}, "chemistry-hydrogen-advanced_Q102": {"correctOption": 0, "explanation": {"en": "log₁₀K = nE°/0.059 = 11.5.", "hi": "log₁₀K = 11.5।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 11.5."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 11.5।"]}}, "chemistry-hydrogen-advanced_Q103": {"correctOption": 0, "explanation": {"en": "n = 4 ions ⇒ i = 1 + (4−1)×0.94 = 3.82.", "hi": "i = 1 + (4−1)×0.94 = 3.82।"}, "steps": {"en": ["AB₃ gives n = 4 ions.", "i = 3.82."], "hi": ["AB₃ से n = 4 आयन बनते हैं।", "i = 3.82।"]}}, "chemistry-hydrogen-advanced_Q104": {"correctOption": 0, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 0.468 M.", "hi": "M_mix = 0.468 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 0.468 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 0.468 M।"]}}, "chemistry-hydrogen-advanced_Q105": {"correctOption": 0, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 7.2.", "hi": "pH = (pK_a1 + pK_a2)/2 = 7.2।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 7.2."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 7.2।"]}}, "chemistry-hydrogen-advanced_Q106": {"correctOption": 3, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(3) = 6.832.", "hi": "ΔS/R = 6.832।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 6.832."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 6.832।"]}}, "chemistry-hydrogen-advanced_Q107": {"correctOption": 1, "explanation": {"en": "log₁₀K = nE°/0.059 = 35.6.", "hi": "log₁₀K = 35.6।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 35.6."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 35.6।"]}}, "chemistry-hydrogen-advanced_Q108": {"correctOption": 2, "explanation": {"en": "n = 4 ions ⇒ i = 1 + (4−1)×0.28 = 1.84.", "hi": "i = 1 + (4−1)×0.28 = 1.84।"}, "steps": {"en": ["AB₃ gives n = 4 ions.", "i = 1.84."], "hi": ["AB₃ से n = 4 आयन बनते हैं।", "i = 1.84।"]}}, "chemistry-hydrogen-advanced_Q109": {"correctOption": 0, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 1.008 M.", "hi": "M_mix = 1.008 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 1.008 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 1.008 M।"]}}, "chemistry-hydrogen-advanced_Q110": {"correctOption": 0, "explanation": {"en": "Radial = n−l−1 = 3; Angular = l = 4.", "hi": "त्रिज्यीय = 3, कोणीय = 4।"}, "steps": {"en": ["Radial = n−l−1.", "Angular = l = 4."], "hi": ["त्रिज्यीय = n−l−1।", "कोणीय = 4।"]}}, "chemistry-hydrogen-advanced_Q111": {"correctOption": 1, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 6.49.", "hi": "pH = (pK_a1 + pK_a2)/2 = 6.49।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 6.49."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 6.49।"]}}, "chemistry-hydrogen-advanced_Q112": {"correctOption": 2, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(3) = 5.284.", "hi": "ΔS/R = 5.284।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 5.284."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 5.284।"]}}, "chemistry-hydrogen-advanced_Q113": {"correctOption": 2, "explanation": {"en": "log₁₀K = nE°/0.059 = 82.4.", "hi": "log₁₀K = 82.4।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 82.4."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 82.4।"]}}, "chemistry-hydrogen-advanced_Q114": {"correctOption": 2, "explanation": {"en": "n = 4 ions ⇒ i = 1 + (4−1)×0.93 = 3.79.", "hi": "i = 1 + (4−1)×0.93 = 3.79।"}, "steps": {"en": ["AB₃ gives n = 4 ions.", "i = 3.79."], "hi": ["AB₃ से n = 4 आयन बनते हैं।", "i = 3.79।"]}}, "chemistry-hydrogen-advanced_Q115": {"correctOption": 3, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 2.009 M.", "hi": "M_mix = 2.009 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 2.009 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 2.009 M।"]}}, "chemistry-hydrogen-advanced_Q116": {"correctOption": 3, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 7.42.", "hi": "pH = (pK_a1 + pK_a2)/2 = 7.42।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 7.42."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 7.42।"]}}, "chemistry-hydrogen-advanced_Q117": {"correctOption": 1, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(3) = 2.298.", "hi": "ΔS/R = 2.298।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 2.298."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 2.298।"]}}, "chemistry-hydrogen-advanced_Q118": {"correctOption": 3, "explanation": {"en": "log₁₀K = nE°/0.059 = 12.7.", "hi": "log₁₀K = 12.7।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 12.7."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 12.7।"]}}, "chemistry-hydrogen-advanced_Q119": {"correctOption": 1, "explanation": {"en": "n = 3 ions ⇒ i = 1 + (3−1)×0.7 = 2.4.", "hi": "i = 1 + (3−1)×0.7 = 2.4।"}, "steps": {"en": ["AB₂ gives n = 3 ions.", "i = 2.4."], "hi": ["AB₂ से n = 3 आयन बनते हैं।", "i = 2.4।"]}}, "chemistry-hydrogen-advanced_Q120": {"correctOption": 2, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 1.631 M.", "hi": "M_mix = 1.631 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 1.631 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 1.631 M।"]}}, "chemistry-hydrogen-advanced_Q121": {"correctOption": 2, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 7.56.", "hi": "pH = (pK_a1 + pK_a2)/2 = 7.56।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 7.56."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 7.56।"]}}, "chemistry-hydrogen-advanced_Q122": {"correctOption": 0, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(7) = 6.323.", "hi": "ΔS/R = 6.323।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 6.323."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 6.323।"]}}, "chemistry-hydrogen-advanced_Q123": {"correctOption": 3, "explanation": {"en": "log₁₀K = nE°/0.059 = 79.3.", "hi": "log₁₀K = 79.3।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 79.3."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 79.3।"]}}, "chemistry-hydrogen-advanced_Q124": {"correctOption": 3, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 1.339 M.", "hi": "M_mix = 1.339 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 1.339 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 1.339 M।"]}}, "chemistry-hydrogen-advanced_Q125": {"correctOption": 3, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 8.65.", "hi": "pH = (pK_a1 + pK_a2)/2 = 8.65।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 8.65."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 8.65।"]}}, "chemistry-hydrogen-advanced_Q126": {"correctOption": 0, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(7) = 10.772.", "hi": "ΔS/R = 10.772।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 10.772."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 10.772।"]}}, "chemistry-hydrogen-advanced_Q127": {"correctOption": 3, "explanation": {"en": "log₁₀K = nE°/0.059 = 46.4.", "hi": "log₁₀K = 46.4।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 46.4."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 46.4।"]}}, "chemistry-hydrogen-advanced_Q128": {"correctOption": 1, "explanation": {"en": "n = 3 ions ⇒ i = 1 + (3−1)×0.9 = 2.8.", "hi": "i = 1 + (3−1)×0.9 = 2.8।"}, "steps": {"en": ["AB₂ gives n = 3 ions.", "i = 2.8."], "hi": ["AB₂ से n = 3 आयन बनते हैं।", "i = 2.8।"]}}, "chemistry-hydrogen-advanced_Q129": {"correctOption": 1, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 1.403 M.", "hi": "M_mix = 1.403 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 1.403 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 1.403 M।"]}}, "chemistry-hydrogen-advanced_Q130": {"correctOption": 1, "explanation": {"en": "Radial = n−l−1 = 5; Angular = l = 1.", "hi": "त्रिज्यीय = 5, कोणीय = 1।"}, "steps": {"en": ["Radial = n−l−1.", "Angular = l = 1."], "hi": ["त्रिज्यीय = n−l−1।", "कोणीय = 1।"]}}, "chemistry-hydrogen-advanced_Q131": {"correctOption": 0, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 6.36.", "hi": "pH = (pK_a1 + pK_a2)/2 = 6.36।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 6.36."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 6.36।"]}}, "chemistry-hydrogen-advanced_Q132": {"correctOption": 2, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(7) = 9.574.", "hi": "ΔS/R = 9.574।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 9.574."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 9.574।"]}}, "chemistry-hydrogen-advanced_Q133": {"correctOption": 0, "explanation": {"en": "log₁₀K = nE°/0.059 = 24.9.", "hi": "log₁₀K = 24.9।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 24.9."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 24.9।"]}}, "chemistry-hydrogen-advanced_Q134": {"correctOption": 2, "explanation": {"en": "n = 3 ions ⇒ i = 1 + (3−1)×0.54 = 2.08.", "hi": "i = 1 + (3−1)×0.54 = 2.08।"}, "steps": {"en": ["AB₂ gives n = 3 ions.", "i = 2.08."], "hi": ["AB₂ से n = 3 आयन बनते हैं।", "i = 2.08।"]}}, "chemistry-hydrogen-advanced_Q135": {"correctOption": 3, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 1.427 M.", "hi": "M_mix = 1.427 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 1.427 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 1.427 M।"]}}, "chemistry-hydrogen-advanced_Q136": {"correctOption": 1, "explanation": {"en": "Radial = n−l−1 = 0; Angular = l = 6.", "hi": "त्रिज्यीय = 0, कोणीय = 6।"}, "steps": {"en": ["Radial = n−l−1.", "Angular = l = 6."], "hi": ["त्रिज्यीय = n−l−1।", "कोणीय = 6।"]}}, "chemistry-hydrogen-advanced_Q137": {"correctOption": 1, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 7.84.", "hi": "pH = (pK_a1 + pK_a2)/2 = 7.84।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 7.84."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 7.84।"]}}, "chemistry-hydrogen-advanced_Q138": {"correctOption": 0, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(4) = 6.155.", "hi": "ΔS/R = 6.155।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 6.155."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 6.155।"]}}, "chemistry-hydrogen-advanced_Q139": {"correctOption": 2, "explanation": {"en": "log₁₀K = nE°/0.059 = 35.3.", "hi": "log₁₀K = 35.3।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 35.3."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 35.3।"]}}, "chemistry-hydrogen-advanced_Q140": {"correctOption": 1, "explanation": {"en": "n = 4 ions ⇒ i = 1 + (4−1)×0.16 = 1.48.", "hi": "i = 1 + (4−1)×0.16 = 1.48।"}, "steps": {"en": ["AB₃ gives n = 4 ions.", "i = 1.48."], "hi": ["AB₃ से n = 4 आयन बनते हैं।", "i = 1.48।"]}}, "chemistry-hydrogen-advanced_Q141": {"correctOption": 3, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 0.588 M.", "hi": "M_mix = 0.588 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 0.588 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 0.588 M।"]}}, "chemistry-hydrogen-advanced_Q142": {"correctOption": 1, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 7.59.", "hi": "pH = (pK_a1 + pK_a2)/2 = 7.59।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 7.59."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 7.59।"]}}, "chemistry-hydrogen-advanced_Q143": {"correctOption": 1, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(6) = 13.675.", "hi": "ΔS/R = 13.675।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 13.675."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 13.675।"]}}, "chemistry-hydrogen-advanced_Q144": {"correctOption": 3, "explanation": {"en": "log₁₀K = nE°/0.059 = 3.9.", "hi": "log₁₀K = 3.9।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 3.9."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 3.9।"]}}, "chemistry-hydrogen-advanced_Q145": {"correctOption": 3, "explanation": {"en": "n = 4 ions ⇒ i = 1 + (4−1)×0.33 = 1.99.", "hi": "i = 1 + (4−1)×0.33 = 1.99।"}, "steps": {"en": ["AB₃ gives n = 4 ions.", "i = 1.99."], "hi": ["AB₃ से n = 4 आयन बनते हैं।", "i = 1.99।"]}}, "chemistry-hydrogen-advanced_Q146": {"correctOption": 3, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 1.297 M.", "hi": "M_mix = 1.297 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 1.297 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 1.297 M।"]}}, "chemistry-hydrogen-advanced_Q147": {"correctOption": 0, "explanation": {"en": "Radial = n−l−1 = 2; Angular = l = 2.", "hi": "त्रिज्यीय = 2, कोणीय = 2।"}, "steps": {"en": ["Radial = n−l−1.", "Angular = l = 2."], "hi": ["त्रिज्यीय = n−l−1।", "कोणीय = 2।"]}}, "chemistry-hydrogen-advanced_Q148": {"correctOption": 0, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 8.2.", "hi": "pH = (pK_a1 + pK_a2)/2 = 8.2।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 8.2."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 8.2।"]}}, "chemistry-hydrogen-advanced_Q149": {"correctOption": 0, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(5) = 6.096.", "hi": "ΔS/R = 6.096।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 6.096."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 6.096।"]}}, "chemistry-hydrogen-advanced_Q150": {"correctOption": 0, "explanation": {"en": "log₁₀K = nE°/0.059 = 5.4.", "hi": "log₁₀K = 5.4।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 5.4."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 5.4।"]}}, "chemistry-hydrogen-advanced_Q151": {"correctOption": 2, "explanation": {"en": "n = 3 ions ⇒ i = 1 + (3−1)×0.65 = 2.3.", "hi": "i = 1 + (3−1)×0.65 = 2.3।"}, "steps": {"en": ["AB₂ gives n = 3 ions.", "i = 2.3."], "hi": ["AB₂ से n = 3 आयन बनते हैं।", "i = 2.3।"]}}, "chemistry-hydrogen-advanced_Q152": {"correctOption": 3, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 0.925 M.", "hi": "M_mix = 0.925 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 0.925 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 0.925 M।"]}}, "chemistry-hydrogen-advanced_Q153": {"correctOption": 0, "explanation": {"en": "Radial = n−l−1 = 1; Angular = l = 2.", "hi": "त्रिज्यीय = 1, कोणीय = 2।"}, "steps": {"en": ["Radial = n−l−1.", "Angular = l = 2."], "hi": ["त्रिज्यीय = n−l−1।", "कोणीय = 2।"]}}, "chemistry-hydrogen-advanced_Q154": {"correctOption": 3, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 6.44.", "hi": "pH = (pK_a1 + pK_a2)/2 = 6.44।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 6.44."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 6.44।"]}}, "chemistry-hydrogen-advanced_Q155": {"correctOption": 1, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(6) = 12.785.", "hi": "ΔS/R = 12.785।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 12.785."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 12.785।"]}}, "chemistry-hydrogen-advanced_Q156": {"correctOption": 2, "explanation": {"en": "log₁₀K = nE°/0.059 = 92.0.", "hi": "log₁₀K = 92.0।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 92.0."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 92.0।"]}}, "chemistry-hydrogen-advanced_Q157": {"correctOption": 2, "explanation": {"en": "n = 4 ions ⇒ i = 1 + (4−1)×0.5 = 2.5.", "hi": "i = 1 + (4−1)×0.5 = 2.5।"}, "steps": {"en": ["AB₃ gives n = 4 ions.", "i = 2.5."], "hi": ["AB₃ से n = 4 आयन बनते हैं।", "i = 2.5।"]}}, "chemistry-hydrogen-advanced_Q158": {"correctOption": 2, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 1.597 M.", "hi": "M_mix = 1.597 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 1.597 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 1.597 M।"]}}, "chemistry-hydrogen-advanced_Q159": {"correctOption": 3, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 7.14.", "hi": "pH = (pK_a1 + pK_a2)/2 = 7.14।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 7.14."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 7.14।"]}}, "chemistry-hydrogen-advanced_Q160": {"correctOption": 1, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(2) = 6.345.", "hi": "ΔS/R = 6.345।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 6.345."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 6.345।"]}}, "chemistry-hydrogen-advanced_Q161": {"correctOption": 3, "explanation": {"en": "log₁₀K = nE°/0.059 = 12.9.", "hi": "log₁₀K = 12.9।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 12.9."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 12.9।"]}}, "chemistry-hydrogen-advanced_Q162": {"correctOption": 2, "explanation": {"en": "n = 3 ions ⇒ i = 1 + (3−1)×0.18 = 1.36.", "hi": "i = 1 + (3−1)×0.18 = 1.36।"}, "steps": {"en": ["AB₂ gives n = 3 ions.", "i = 1.36."], "hi": ["AB₂ से n = 3 आयन बनते हैं।", "i = 1.36।"]}}, "chemistry-hydrogen-advanced_Q163": {"correctOption": 3, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 1.899 M.", "hi": "M_mix = 1.899 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 1.899 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 1.899 M।"]}}, "chemistry-hydrogen-advanced_Q164": {"correctOption": 3, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 7.55.", "hi": "pH = (pK_a1 + pK_a2)/2 = 7.55।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 7.55."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 7.55।"]}}, "chemistry-hydrogen-advanced_Q165": {"correctOption": 3, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(4) = 7.549.", "hi": "ΔS/R = 7.549।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 7.549."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 7.549।"]}}, "chemistry-hydrogen-advanced_Q166": {"correctOption": 2, "explanation": {"en": "log₁₀K = nE°/0.059 = 33.9.", "hi": "log₁₀K = 33.9।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 33.9."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 33.9।"]}}, "chemistry-hydrogen-advanced_Q167": {"correctOption": 3, "explanation": {"en": "n = 4 ions ⇒ i = 1 + (4−1)×0.43 = 2.29.", "hi": "i = 1 + (4−1)×0.43 = 2.29।"}, "steps": {"en": ["AB₃ gives n = 4 ions.", "i = 2.29."], "hi": ["AB₃ से n = 4 आयन बनते हैं।", "i = 2.29।"]}}, "chemistry-hydrogen-advanced_Q168": {"correctOption": 0, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 0.285 M.", "hi": "M_mix = 0.285 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 0.285 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 0.285 M।"]}}, "chemistry-hydrogen-advanced_Q169": {"correctOption": 1, "explanation": {"en": "Radial = n−l−1 = 1; Angular = l = 5.", "hi": "त्रिज्यीय = 1, कोणीय = 5।"}, "steps": {"en": ["Radial = n−l−1.", "Angular = l = 5."], "hi": ["त्रिज्यीय = n−l−1।", "कोणीय = 5।"]}}, "chemistry-hydrogen-advanced_Q170": {"correctOption": 3, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 8.29.", "hi": "pH = (pK_a1 + pK_a2)/2 = 8.29।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 8.29."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 8.29।"]}}, "chemistry-hydrogen-advanced_Q171": {"correctOption": 3, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(3) = 11.1.", "hi": "ΔS/R = 11.1।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 11.1."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 11.1।"]}}, "chemistry-hydrogen-advanced_Q172": {"correctOption": 3, "explanation": {"en": "n = 3 ions ⇒ i = 1 + (3−1)×0.29 = 1.58.", "hi": "i = 1 + (3−1)×0.29 = 1.58।"}, "steps": {"en": ["AB₂ gives n = 3 ions.", "i = 1.58."], "hi": ["AB₂ से n = 3 आयन बनते हैं।", "i = 1.58।"]}}, "chemistry-hydrogen-advanced_Q173": {"correctOption": 0, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 1.479 M.", "hi": "M_mix = 1.479 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 1.479 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 1.479 M।"]}}, "chemistry-hydrogen-advanced_Q174": {"correctOption": 2, "explanation": {"en": "Radial = n−l−1 = 1; Angular = l = 1.", "hi": "त्रिज्यीय = 1, कोणीय = 1।"}, "steps": {"en": ["Radial = n−l−1.", "Angular = l = 1."], "hi": ["त्रिज्यीय = n−l−1।", "कोणीय = 1।"]}}, "chemistry-hydrogen-advanced_Q175": {"correctOption": 2, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 8.05.", "hi": "pH = (pK_a1 + pK_a2)/2 = 8.05।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 8.05."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 8.05।"]}}, "chemistry-hydrogen-advanced_Q176": {"correctOption": 1, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(6) = 8.765.", "hi": "ΔS/R = 8.765।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 8.765."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 8.765।"]}}, "chemistry-hydrogen-advanced_Q177": {"correctOption": 0, "explanation": {"en": "log₁₀K = nE°/0.059 = 51.2.", "hi": "log₁₀K = 51.2।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 51.2."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 51.2।"]}}, "chemistry-hydrogen-advanced_Q178": {"correctOption": 1, "explanation": {"en": "n = 3 ions ⇒ i = 1 + (3−1)×0.64 = 2.28.", "hi": "i = 1 + (3−1)×0.64 = 2.28।"}, "steps": {"en": ["AB₂ gives n = 3 ions.", "i = 2.28."], "hi": ["AB₂ से n = 3 आयन बनते हैं।", "i = 2.28।"]}}, "chemistry-hydrogen-advanced_Q179": {"correctOption": 2, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 0.557 M.", "hi": "M_mix = 0.557 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 0.557 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 0.557 M।"]}}, "chemistry-hydrogen-advanced_Q180": {"correctOption": 0, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 7.81.", "hi": "pH = (pK_a1 + pK_a2)/2 = 7.81।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 7.81."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 7.81।"]}}, "chemistry-hydrogen-advanced_Q181": {"correctOption": 2, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(4) = 13.0.", "hi": "ΔS/R = 13.0।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 13.0."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 13.0।"]}}, "chemistry-hydrogen-advanced_Q182": {"correctOption": 1, "explanation": {"en": "log₁₀K = nE°/0.059 = 57.3.", "hi": "log₁₀K = 57.3।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 57.3."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 57.3।"]}}, "chemistry-hydrogen-advanced_Q183": {"correctOption": 3, "explanation": {"en": "n = 4 ions ⇒ i = 1 + (4−1)×0.19 = 1.57.", "hi": "i = 1 + (4−1)×0.19 = 1.57।"}, "steps": {"en": ["AB₃ gives n = 4 ions.", "i = 1.57."], "hi": ["AB₃ से n = 4 आयन बनते हैं।", "i = 1.57।"]}}, "chemistry-hydrogen-advanced_Q184": {"correctOption": 2, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 1.548 M.", "hi": "M_mix = 1.548 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 1.548 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 1.548 M।"]}}, "chemistry-hydrogen-advanced_Q185": {"correctOption": 3, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 8.4.", "hi": "pH = (pK_a1 + pK_a2)/2 = 8.4।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 8.4."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 8.4।"]}}, "chemistry-hydrogen-advanced_Q186": {"correctOption": 2, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(2) = 10.914.", "hi": "ΔS/R = 10.914।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 10.914."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 10.914।"]}}, "chemistry-hydrogen-advanced_Q187": {"correctOption": 0, "explanation": {"en": "log₁₀K = nE°/0.059 = 20.8.", "hi": "log₁₀K = 20.8।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 20.8."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 20.8।"]}}, "chemistry-hydrogen-advanced_Q188": {"correctOption": 2, "explanation": {"en": "n = 4 ions ⇒ i = 1 + (4−1)×0.81 = 3.43.", "hi": "i = 1 + (4−1)×0.81 = 3.43।"}, "steps": {"en": ["AB₃ gives n = 4 ions.", "i = 3.43."], "hi": ["AB₃ से n = 4 आयन बनते हैं।", "i = 3.43।"]}}, "chemistry-hydrogen-advanced_Q189": {"correctOption": 1, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 2.195 M.", "hi": "M_mix = 2.195 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 2.195 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 2.195 M।"]}}, "chemistry-hydrogen-advanced_Q190": {"correctOption": 0, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 7.42.", "hi": "pH = (pK_a1 + pK_a2)/2 = 7.42।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 7.42."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 7.42।"]}}, "chemistry-hydrogen-advanced_Q191": {"correctOption": 1, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(6) = 5.454.", "hi": "ΔS/R = 5.454।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 5.454."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 5.454।"]}}, "chemistry-hydrogen-advanced_Q192": {"correctOption": 3, "explanation": {"en": "log₁₀K = nE°/0.059 = 62.4.", "hi": "log₁₀K = 62.4।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 62.4."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 62.4।"]}}, "chemistry-hydrogen-advanced_Q193": {"correctOption": 0, "explanation": {"en": "n = 2 ions ⇒ i = 1 + (2−1)×0.43 = 1.43.", "hi": "i = 1 + (2−1)×0.43 = 1.43।"}, "steps": {"en": ["AB gives n = 2 ions.", "i = 1.43."], "hi": ["AB से n = 2 आयन बनते हैं।", "i = 1.43।"]}}, "chemistry-hydrogen-advanced_Q194": {"correctOption": 0, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 1.035 M.", "hi": "M_mix = 1.035 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 1.035 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 1.035 M।"]}}, "chemistry-hydrogen-advanced_Q195": {"correctOption": 0, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 7.81.", "hi": "pH = (pK_a1 + pK_a2)/2 = 7.81।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 7.81."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 7.81।"]}}, "chemistry-hydrogen-advanced_Q196": {"correctOption": 1, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(6) = 15.587.", "hi": "ΔS/R = 15.587।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 15.587."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 15.587।"]}}, "chemistry-hydrogen-advanced_Q197": {"correctOption": 2, "explanation": {"en": "log₁₀K = nE°/0.059 = 15.8.", "hi": "log₁₀K = 15.8।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 15.8."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 15.8।"]}}, "chemistry-hydrogen-advanced_Q198": {"correctOption": 3, "explanation": {"en": "n = 3 ions ⇒ i = 1 + (3−1)×0.32 = 1.64.", "hi": "i = 1 + (3−1)×0.32 = 1.64।"}, "steps": {"en": ["AB₂ gives n = 3 ions.", "i = 1.64."], "hi": ["AB₂ से n = 3 आयन बनते हैं।", "i = 1.64।"]}}, "chemistry-hydrogen-advanced_Q199": {"correctOption": 2, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 1.16 M.", "hi": "M_mix = 1.16 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 1.16 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 1.16 M।"]}}, "chemistry-hydrogen-advanced_Q200": {"correctOption": 2, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 8.22.", "hi": "pH = (pK_a1 + pK_a2)/2 = 8.22।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 8.22."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 8.22।"]}}, "chemistry-hydrogen-advanced_Q201": {"correctOption": 3, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(5) = 5.415.", "hi": "ΔS/R = 5.415।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 5.415."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 5.415।"]}}, "chemistry-hydrogen-advanced_Q202": {"correctOption": 2, "explanation": {"en": "log₁₀K = nE°/0.059 = 24.6.", "hi": "log₁₀K = 24.6।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 24.6."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 24.6।"]}}, "chemistry-hydrogen-advanced_Q203": {"correctOption": 1, "explanation": {"en": "n = 3 ions ⇒ i = 1 + (3−1)×0.6 = 2.2.", "hi": "i = 1 + (3−1)×0.6 = 2.2।"}, "steps": {"en": ["AB₂ gives n = 3 ions.", "i = 2.2."], "hi": ["AB₂ से n = 3 आयन बनते हैं।", "i = 2.2।"]}}, "chemistry-hydrogen-advanced_Q204": {"correctOption": 3, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 1.484 M.", "hi": "M_mix = 1.484 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 1.484 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 1.484 M।"]}}, "chemistry-hydrogen-advanced_Q205": {"correctOption": 0, "explanation": {"en": "Radial = n−l−1 = 3; Angular = l = 3.", "hi": "त्रिज्यीय = 3, कोणीय = 3।"}, "steps": {"en": ["Radial = n−l−1.", "Angular = l = 3."], "hi": ["त्रिज्यीय = n−l−1।", "कोणीय = 3।"]}}, "chemistry-hydrogen-advanced_Q206": {"correctOption": 2, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 6.12.", "hi": "pH = (pK_a1 + pK_a2)/2 = 6.12।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 6.12."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 6.12।"]}}, "chemistry-hydrogen-advanced_Q207": {"correctOption": 3, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(2) = 13.372.", "hi": "ΔS/R = 13.372।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 13.372."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 13.372।"]}}, "chemistry-hydrogen-advanced_Q208": {"correctOption": 1, "explanation": {"en": "log₁₀K = nE°/0.059 = 51.5.", "hi": "log₁₀K = 51.5।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 51.5."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 51.5।"]}}, "chemistry-hydrogen-advanced_Q209": {"correctOption": 1, "explanation": {"en": "n = 2 ions ⇒ i = 1 + (2−1)×0.89 = 1.89.", "hi": "i = 1 + (2−1)×0.89 = 1.89।"}, "steps": {"en": ["AB gives n = 2 ions.", "i = 1.89."], "hi": ["AB से n = 2 आयन बनते हैं।", "i = 1.89।"]}}, "chemistry-hydrogen-advanced_Q210": {"correctOption": 0, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 1.231 M.", "hi": "M_mix = 1.231 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 1.231 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 1.231 M।"]}}, "chemistry-hydrogen-advanced_Q211": {"correctOption": 3, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 7.38.", "hi": "pH = (pK_a1 + pK_a2)/2 = 7.38।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 7.38."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 7.38।"]}}, "chemistry-hydrogen-advanced_Q212": {"correctOption": 3, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(2) = 6.634.", "hi": "ΔS/R = 6.634।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 6.634."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 6.634।"]}}, "chemistry-hydrogen-advanced_Q213": {"correctOption": 3, "explanation": {"en": "log₁₀K = nE°/0.059 = 24.1.", "hi": "log₁₀K = 24.1।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 24.1."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 24.1।"]}}, "chemistry-hydrogen-advanced_Q214": {"correctOption": 2, "explanation": {"en": "n = 2 ions ⇒ i = 1 + (2−1)×0.4 = 1.4.", "hi": "i = 1 + (2−1)×0.4 = 1.4।"}, "steps": {"en": ["AB gives n = 2 ions.", "i = 1.4."], "hi": ["AB से n = 2 आयन बनते हैं।", "i = 1.4।"]}}, "chemistry-hydrogen-advanced_Q215": {"correctOption": 3, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 0.689 M.", "hi": "M_mix = 0.689 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 0.689 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 0.689 M।"]}}, "chemistry-hydrogen-advanced_Q216": {"correctOption": 3, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 7.17.", "hi": "pH = (pK_a1 + pK_a2)/2 = 7.17।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 7.17."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 7.17।"]}}, "chemistry-hydrogen-advanced_Q217": {"correctOption": 1, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(5) = 17.135.", "hi": "ΔS/R = 17.135।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 17.135."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 17.135।"]}}, "chemistry-hydrogen-advanced_Q218": {"correctOption": 1, "explanation": {"en": "log₁₀K = nE°/0.059 = 23.4.", "hi": "log₁₀K = 23.4।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 23.4."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 23.4।"]}}, "chemistry-hydrogen-advanced_Q219": {"correctOption": 1, "explanation": {"en": "n = 4 ions ⇒ i = 1 + (4−1)×0.83 = 3.49.", "hi": "i = 1 + (4−1)×0.83 = 3.49।"}, "steps": {"en": ["AB₃ gives n = 4 ions.", "i = 3.49."], "hi": ["AB₃ से n = 4 आयन बनते हैं।", "i = 3.49।"]}}, "chemistry-hydrogen-advanced_Q220": {"correctOption": 0, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 0.929 M.", "hi": "M_mix = 0.929 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 0.929 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 0.929 M।"]}}, "chemistry-hydrogen-advanced_Q221": {"correctOption": 0, "explanation": {"en": "Radial = n−l−1 = 1; Angular = l = 4.", "hi": "त्रिज्यीय = 1, कोणीय = 4।"}, "steps": {"en": ["Radial = n−l−1.", "Angular = l = 4."], "hi": ["त्रिज्यीय = n−l−1।", "कोणीय = 4।"]}}, "chemistry-hydrogen-advanced_Q222": {"correctOption": 1, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 8.01.", "hi": "pH = (pK_a1 + pK_a2)/2 = 8.01।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 8.01."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 8.01।"]}}, "chemistry-hydrogen-advanced_Q223": {"correctOption": 0, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(6) = 12.783.", "hi": "ΔS/R = 12.783।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 12.783."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 12.783।"]}}, "chemistry-hydrogen-advanced_Q224": {"correctOption": 3, "explanation": {"en": "log₁₀K = nE°/0.059 = 61.0.", "hi": "log₁₀K = 61.0।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 61.0."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 61.0।"]}}, "chemistry-hydrogen-advanced_Q225": {"correctOption": 1, "explanation": {"en": "n = 4 ions ⇒ i = 1 + (4−1)×0.23 = 1.69.", "hi": "i = 1 + (4−1)×0.23 = 1.69।"}, "steps": {"en": ["AB₃ gives n = 4 ions.", "i = 1.69."], "hi": ["AB₃ से n = 4 आयन बनते हैं।", "i = 1.69।"]}}, "chemistry-hydrogen-advanced_Q226": {"correctOption": 1, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 0.853 M.", "hi": "M_mix = 0.853 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 0.853 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 0.853 M।"]}}, "chemistry-hydrogen-advanced_Q227": {"correctOption": 3, "explanation": {"en": "Radial = n−l−1 = 2; Angular = l = 3.", "hi": "त्रिज्यीय = 2, कोणीय = 3।"}, "steps": {"en": ["Radial = n−l−1.", "Angular = l = 3."], "hi": ["त्रिज्यीय = n−l−1।", "कोणीय = 3।"]}}, "chemistry-hydrogen-advanced_Q228": {"correctOption": 3, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 7.48.", "hi": "pH = (pK_a1 + pK_a2)/2 = 7.48।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 7.48."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 7.48।"]}}, "chemistry-hydrogen-advanced_Q229": {"correctOption": 3, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(8) = 16.193.", "hi": "ΔS/R = 16.193।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 16.193."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 16.193।"]}}, "chemistry-hydrogen-advanced_Q230": {"correctOption": 2, "explanation": {"en": "log₁₀K = nE°/0.059 = 28.6.", "hi": "log₁₀K = 28.6।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 28.6."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 28.6।"]}}, "chemistry-hydrogen-advanced_Q231": {"correctOption": 3, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 0.621 M.", "hi": "M_mix = 0.621 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 0.621 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 0.621 M।"]}}, "chemistry-hydrogen-advanced_Q232": {"correctOption": 0, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 7.41.", "hi": "pH = (pK_a1 + pK_a2)/2 = 7.41।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 7.41."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 7.41।"]}}, "chemistry-hydrogen-advanced_Q233": {"correctOption": 1, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(5) = 4.913.", "hi": "ΔS/R = 4.913।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 4.913."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 4.913।"]}}, "chemistry-hydrogen-advanced_Q234": {"correctOption": 3, "explanation": {"en": "log₁₀K = nE°/0.059 = 91.5.", "hi": "log₁₀K = 91.5।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 91.5."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 91.5।"]}}, "chemistry-hydrogen-advanced_Q235": {"correctOption": 3, "explanation": {"en": "n = 3 ions ⇒ i = 1 + (3−1)×0.77 = 2.54.", "hi": "i = 1 + (3−1)×0.77 = 2.54।"}, "steps": {"en": ["AB₂ gives n = 3 ions.", "i = 2.54."], "hi": ["AB₂ से n = 3 आयन बनते हैं।", "i = 2.54।"]}}, "chemistry-hydrogen-advanced_Q236": {"correctOption": 3, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 0.874 M.", "hi": "M_mix = 0.874 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 0.874 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 0.874 M।"]}}, "chemistry-hydrogen-advanced_Q237": {"correctOption": 3, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 7.64.", "hi": "pH = (pK_a1 + pK_a2)/2 = 7.64।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 7.64."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 7.64।"]}}, "chemistry-hydrogen-advanced_Q238": {"correctOption": 0, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(5) = 6.939.", "hi": "ΔS/R = 6.939।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 6.939."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 6.939।"]}}, "chemistry-hydrogen-advanced_Q239": {"correctOption": 3, "explanation": {"en": "log₁₀K = nE°/0.059 = 51.4.", "hi": "log₁₀K = 51.4।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 51.4."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 51.4।"]}}, "chemistry-hydrogen-advanced_Q240": {"correctOption": 2, "explanation": {"en": "n = 3 ions ⇒ i = 1 + (3−1)×0.2 = 1.4.", "hi": "i = 1 + (3−1)×0.2 = 1.4।"}, "steps": {"en": ["AB₂ gives n = 3 ions.", "i = 1.4."], "hi": ["AB₂ से n = 3 आयन बनते हैं।", "i = 1.4।"]}}, "chemistry-hydrogen-advanced_Q241": {"correctOption": 3, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 1.954 M.", "hi": "M_mix = 1.954 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 1.954 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 1.954 M।"]}}, "chemistry-hydrogen-advanced_Q242": {"correctOption": 1, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 7.14.", "hi": "pH = (pK_a1 + pK_a2)/2 = 7.14।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 7.14."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 7.14।"]}}, "chemistry-hydrogen-advanced_Q243": {"correctOption": 0, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(7) = 6.131.", "hi": "ΔS/R = 6.131।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 6.131."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 6.131।"]}}, "chemistry-hydrogen-advanced_Q244": {"correctOption": 1, "explanation": {"en": "log₁₀K = nE°/0.059 = 69.2.", "hi": "log₁₀K = 69.2।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 69.2."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 69.2।"]}}, "chemistry-hydrogen-advanced_Q245": {"correctOption": 3, "explanation": {"en": "n = 4 ions ⇒ i = 1 + (4−1)×0.79 = 3.37.", "hi": "i = 1 + (4−1)×0.79 = 3.37।"}, "steps": {"en": ["AB₃ gives n = 4 ions.", "i = 3.37."], "hi": ["AB₃ से n = 4 आयन बनते हैं।", "i = 3.37।"]}}, "chemistry-hydrogen-advanced_Q246": {"correctOption": 3, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 0.865 M.", "hi": "M_mix = 0.865 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 0.865 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 0.865 M।"]}}, "chemistry-hydrogen-advanced_Q247": {"correctOption": 0, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 6.9.", "hi": "pH = (pK_a1 + pK_a2)/2 = 6.9।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 6.9."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 6.9।"]}}, "chemistry-hydrogen-advanced_Q248": {"correctOption": 1, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(4) = 11.328.", "hi": "ΔS/R = 11.328।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 11.328."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 11.328।"]}}, "chemistry-hydrogen-advanced_Q249": {"correctOption": 2, "explanation": {"en": "n = 3 ions ⇒ i = 1 + (3−1)×0.19 = 1.38.", "hi": "i = 1 + (3−1)×0.19 = 1.38।"}, "steps": {"en": ["AB₂ gives n = 3 ions.", "i = 1.38."], "hi": ["AB₂ से n = 3 आयन बनते हैं।", "i = 1.38।"]}}, "chemistry-hydrogen-advanced_Q250": {"correctOption": 2, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 1.564 M.", "hi": "M_mix = 1.564 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 1.564 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 1.564 M।"]}}, "chemistry-hydrogen-advanced_Q251": {"correctOption": 0, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 7.38.", "hi": "pH = (pK_a1 + pK_a2)/2 = 7.38।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 7.38."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 7.38।"]}}, "chemistry-hydrogen-advanced_Q252": {"correctOption": 2, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(5) = 15.217.", "hi": "ΔS/R = 15.217।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 15.217."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 15.217।"]}}, "chemistry-hydrogen-advanced_Q253": {"correctOption": 0, "explanation": {"en": "log₁₀K = nE°/0.059 = 43.2.", "hi": "log₁₀K = 43.2।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 43.2."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 43.2।"]}}, "chemistry-hydrogen-advanced_Q254": {"correctOption": 2, "explanation": {"en": "n = 2 ions ⇒ i = 1 + (2−1)×0.92 = 1.92.", "hi": "i = 1 + (2−1)×0.92 = 1.92।"}, "steps": {"en": ["AB gives n = 2 ions.", "i = 1.92."], "hi": ["AB से n = 2 आयन बनते हैं।", "i = 1.92।"]}}, "chemistry-hydrogen-advanced_Q255": {"correctOption": 3, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 0.656 M.", "hi": "M_mix = 0.656 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 0.656 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 0.656 M।"]}}, "chemistry-hydrogen-advanced_Q256": {"correctOption": 2, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 8.33.", "hi": "pH = (pK_a1 + pK_a2)/2 = 8.33।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 8.33."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 8.33।"]}}, "chemistry-hydrogen-advanced_Q257": {"correctOption": 3, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(8) = 20.353.", "hi": "ΔS/R = 20.353।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 20.353."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 20.353।"]}}, "chemistry-hydrogen-advanced_Q258": {"correctOption": 0, "explanation": {"en": "log₁₀K = nE°/0.059 = 53.2.", "hi": "log₁₀K = 53.2।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 53.2."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 53.2।"]}}, "chemistry-hydrogen-advanced_Q259": {"correctOption": 1, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 0.432 M.", "hi": "M_mix = 0.432 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 0.432 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 0.432 M।"]}}, "chemistry-hydrogen-advanced_Q260": {"correctOption": 0, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 6.83.", "hi": "pH = (pK_a1 + pK_a2)/2 = 6.83।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 6.83."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 6.83।"]}}, "chemistry-hydrogen-advanced_Q261": {"correctOption": 1, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(2) = 14.21.", "hi": "ΔS/R = 14.21।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 14.21."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 14.21।"]}}, "chemistry-hydrogen-advanced_Q262": {"correctOption": 3, "explanation": {"en": "log₁₀K = nE°/0.059 = 84.9.", "hi": "log₁₀K = 84.9।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 84.9."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 84.9।"]}}, "chemistry-hydrogen-advanced_Q263": {"correctOption": 1, "explanation": {"en": "n = 3 ions ⇒ i = 1 + (3−1)×0.89 = 2.78.", "hi": "i = 1 + (3−1)×0.89 = 2.78।"}, "steps": {"en": ["AB₂ gives n = 3 ions.", "i = 2.78."], "hi": ["AB₂ से n = 3 आयन बनते हैं।", "i = 2.78।"]}}, "chemistry-hydrogen-advanced_Q264": {"correctOption": 1, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 1.429 M.", "hi": "M_mix = 1.429 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 1.429 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 1.429 M।"]}}, "chemistry-hydrogen-advanced_Q265": {"correctOption": 2, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 6.87.", "hi": "pH = (pK_a1 + pK_a2)/2 = 6.87।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 6.87."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 6.87।"]}}, "chemistry-hydrogen-advanced_Q266": {"correctOption": 1, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(3) = 12.983.", "hi": "ΔS/R = 12.983।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 12.983."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 12.983।"]}}, "chemistry-hydrogen-advanced_Q267": {"correctOption": 1, "explanation": {"en": "log₁₀K = nE°/0.059 = 10.0.", "hi": "log₁₀K = 10.0।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 10.0."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 10.0।"]}}, "chemistry-hydrogen-advanced_Q268": {"correctOption": 0, "explanation": {"en": "n = 4 ions ⇒ i = 1 + (4−1)×0.46 = 2.38.", "hi": "i = 1 + (4−1)×0.46 = 2.38।"}, "steps": {"en": ["AB₃ gives n = 4 ions.", "i = 2.38."], "hi": ["AB₃ से n = 4 आयन बनते हैं।", "i = 2.38।"]}}, "chemistry-hydrogen-advanced_Q269": {"correctOption": 1, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 1.231 M.", "hi": "M_mix = 1.231 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 1.231 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 1.231 M।"]}}, "chemistry-hydrogen-advanced_Q270": {"correctOption": 0, "explanation": {"en": "Radial = n−l−1 = 2; Angular = l = 4.", "hi": "त्रिज्यीय = 2, कोणीय = 4।"}, "steps": {"en": ["Radial = n−l−1.", "Angular = l = 4."], "hi": ["त्रिज्यीय = n−l−1।", "कोणीय = 4।"]}}, "chemistry-hydrogen-advanced_Q271": {"correctOption": 1, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 7.73.", "hi": "pH = (pK_a1 + pK_a2)/2 = 7.73।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 7.73."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 7.73।"]}}, "chemistry-hydrogen-advanced_Q272": {"correctOption": 3, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(2) = 5.259.", "hi": "ΔS/R = 5.259।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 5.259."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 5.259।"]}}, "chemistry-hydrogen-advanced_Q273": {"correctOption": 1, "explanation": {"en": "log₁₀K = nE°/0.059 = 24.2.", "hi": "log₁₀K = 24.2।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 24.2."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 24.2।"]}}, "chemistry-hydrogen-advanced_Q274": {"correctOption": 0, "explanation": {"en": "n = 4 ions ⇒ i = 1 + (4−1)×0.62 = 2.86.", "hi": "i = 1 + (4−1)×0.62 = 2.86।"}, "steps": {"en": ["AB₃ gives n = 4 ions.", "i = 2.86."], "hi": ["AB₃ से n = 4 आयन बनते हैं।", "i = 2.86।"]}}, "chemistry-hydrogen-advanced_Q275": {"correctOption": 0, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 1.685 M.", "hi": "M_mix = 1.685 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 1.685 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 1.685 M।"]}}, "chemistry-hydrogen-advanced_Q276": {"correctOption": 1, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 7.81.", "hi": "pH = (pK_a1 + pK_a2)/2 = 7.81।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 7.81."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 7.81।"]}}, "chemistry-hydrogen-advanced_Q277": {"correctOption": 0, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(6) = 13.172.", "hi": "ΔS/R = 13.172।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 13.172."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 13.172।"]}}, "chemistry-hydrogen-advanced_Q278": {"correctOption": 0, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 1.618 M.", "hi": "M_mix = 1.618 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 1.618 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 1.618 M।"]}}, "chemistry-hydrogen-advanced_Q279": {"correctOption": 0, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 8.27.", "hi": "pH = (pK_a1 + pK_a2)/2 = 8.27।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 8.27."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 8.27।"]}}, "chemistry-hydrogen-advanced_Q280": {"correctOption": 1, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(8) = 21.386.", "hi": "ΔS/R = 21.386।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 21.386."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 21.386।"]}}, "chemistry-hydrogen-advanced_Q281": {"correctOption": 3, "explanation": {"en": "log₁₀K = nE°/0.059 = 14.9.", "hi": "log₁₀K = 14.9।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 14.9."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 14.9।"]}}, "chemistry-hydrogen-advanced_Q282": {"correctOption": 2, "explanation": {"en": "n = 4 ions ⇒ i = 1 + (4−1)×0.87 = 3.61.", "hi": "i = 1 + (4−1)×0.87 = 3.61।"}, "steps": {"en": ["AB₃ gives n = 4 ions.", "i = 3.61."], "hi": ["AB₃ से n = 4 आयन बनते हैं।", "i = 3.61।"]}}, "chemistry-hydrogen-advanced_Q283": {"correctOption": 3, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 1.036 M.", "hi": "M_mix = 1.036 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 1.036 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 1.036 M।"]}}, "chemistry-hydrogen-advanced_Q284": {"correctOption": 0, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 7.77.", "hi": "pH = (pK_a1 + pK_a2)/2 = 7.77।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 7.77."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 7.77।"]}}, "chemistry-hydrogen-advanced_Q285": {"correctOption": 1, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(5) = 6.479.", "hi": "ΔS/R = 6.479।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 6.479."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 6.479।"]}}, "chemistry-hydrogen-advanced_Q286": {"correctOption": 0, "explanation": {"en": "log₁₀K = nE°/0.059 = 49.8.", "hi": "log₁₀K = 49.8।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 49.8."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 49.8।"]}}, "chemistry-hydrogen-advanced_Q287": {"correctOption": 0, "explanation": {"en": "n = 2 ions ⇒ i = 1 + (2−1)×0.22 = 1.22.", "hi": "i = 1 + (2−1)×0.22 = 1.22।"}, "steps": {"en": ["AB gives n = 2 ions.", "i = 1.22."], "hi": ["AB से n = 2 आयन बनते हैं।", "i = 1.22।"]}}, "chemistry-hydrogen-advanced_Q288": {"correctOption": 0, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 1.195 M.", "hi": "M_mix = 1.195 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 1.195 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 1.195 M।"]}}, "chemistry-hydrogen-advanced_Q289": {"correctOption": 0, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 7.37.", "hi": "pH = (pK_a1 + pK_a2)/2 = 7.37।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 7.37."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 7.37।"]}}, "chemistry-hydrogen-advanced_Q290": {"correctOption": 2, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(5) = 15.258.", "hi": "ΔS/R = 15.258।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 15.258."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 15.258।"]}}, "chemistry-hydrogen-advanced_Q291": {"correctOption": 3, "explanation": {"en": "log₁₀K = nE°/0.059 = 35.9.", "hi": "log₁₀K = 35.9।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 35.9."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 35.9।"]}}, "chemistry-hydrogen-advanced_Q292": {"correctOption": 0, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 1.268 M.", "hi": "M_mix = 1.268 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 1.268 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 1.268 M।"]}}, "chemistry-hydrogen-advanced_Q293": {"correctOption": 1, "explanation": {"en": "Radial = n−l−1 = 0; Angular = l = 3.", "hi": "त्रिज्यीय = 0, कोणीय = 3।"}, "steps": {"en": ["Radial = n−l−1.", "Angular = l = 3."], "hi": ["त्रिज्यीय = n−l−1।", "कोणीय = 3।"]}}, "chemistry-hydrogen-advanced_Q294": {"correctOption": 0, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 6.83.", "hi": "pH = (pK_a1 + pK_a2)/2 = 6.83।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 6.83."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 6.83।"]}}, "chemistry-hydrogen-advanced_Q295": {"correctOption": 0, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(4) = 4.311.", "hi": "ΔS/R = 4.311।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 4.311."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 4.311।"]}}, "chemistry-hydrogen-advanced_Q296": {"correctOption": 3, "explanation": {"en": "log₁₀K = nE°/0.059 = 7.8.", "hi": "log₁₀K = 7.8।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 7.8."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 7.8।"]}}, "chemistry-hydrogen-advanced_Q297": {"correctOption": 0, "explanation": {"en": "n = 4 ions ⇒ i = 1 + (4−1)×0.54 = 2.62.", "hi": "i = 1 + (4−1)×0.54 = 2.62।"}, "steps": {"en": ["AB₃ gives n = 4 ions.", "i = 2.62."], "hi": ["AB₃ से n = 4 आयन बनते हैं।", "i = 2.62।"]}}, "chemistry-hydrogen-advanced_Q298": {"correctOption": 2, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 1.167 M.", "hi": "M_mix = 1.167 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 1.167 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 1.167 M।"]}}, "chemistry-hydrogen-advanced_Q299": {"correctOption": 3, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 8.32.", "hi": "pH = (pK_a1 + pK_a2)/2 = 8.32।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 8.32."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 8.32।"]}}, "chemistry-hydrogen-advanced_Q300": {"correctOption": 1, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(4) = 2.33.", "hi": "ΔS/R = 2.33।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 2.33."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 2.33।"]}}}};})(window);
+(function(w){
+  w.VENU_CHAPTER_MOCK_BANKS = w.VENU_CHAPTER_MOCK_BANKS || {};
+  w.VENU_CHAPTER_MOCK_BANKS["chemistry-hydrogen-advanced"] = {
+  "questions": [
+    {
+      "id": "chemistry-hydrogen-advanced_Q001",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Which chemical species is responsible for / represents Temporary hardness of water?",
+        "hi": "जल की अस्थायी कठोरता से संबंधित रासायनिक स्पीशीज़ कौन-सी है?"
+      },
+      "options": [
+        {
+          "en": "CaSO₄ and MgCl₂",
+          "hi": "CaSO₄ और MgCl₂"
+        },
+        {
+          "en": "NaCl and KCl",
+          "hi": "NaCl और KCl"
+        },
+        {
+          "en": "Ca(HCO₃)₂ and Mg(HCO₃)₂",
+          "hi": "Ca(HCO₃)₂ और Mg(HCO₃)₂"
+        },
+        {
+          "en": "CaCl₂ and MgSO₄",
+          "hi": "CaCl₂ और MgSO₄"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrogen-advanced_Q002",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Calculate the strength in g/L of a '10 V' H₂O₂ solution (molar mass = 34 g/mol).",
+        "hi": "'10 V' H₂O₂ विलयन की सांद्रता (g/L में) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "30.4 g/L",
+          "hi": "30.4 g/L"
+        },
+        {
+          "en": "60.8",
+          "hi": "60.8"
+        },
+        {
+          "en": "17",
+          "hi": "17"
+        },
+        {
+          "en": "15.2",
+          "hi": "15.2"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrogen-advanced_Q003",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Which chemical species is responsible for / represents Calgon used for water softening?",
+        "hi": "जल मृदुकरण में प्रयुक्त कैलगॉन से संबंधित रासायनिक स्पीशीज़ कौन-सी है?"
+      },
+      "options": [
+        {
+          "en": "NaAlSiO₄",
+          "hi": "NaAlSiO₄"
+        },
+        {
+          "en": "Na₆P₆O₁₈ (sodium hexametaphosphate)",
+          "hi": "Na₆P₆O₁₈ (sodium hexametaphosphate)"
+        },
+        {
+          "en": "Ca(OCl)Cl",
+          "hi": "Ca(OCl)Cl"
+        },
+        {
+          "en": "Na₂CO₃·10H₂O",
+          "hi": "Na₂CO₃·10H₂O"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrogen-advanced_Q004",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Calculate the strength in g/L of a '20 V' H₂O₂ solution (molar mass = 34 g/mol).",
+        "hi": "'20 V' H₂O₂ विलयन की सांद्रता (g/L में) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "34",
+          "hi": "34"
+        },
+        {
+          "en": "30.4",
+          "hi": "30.4"
+        },
+        {
+          "en": "121.4",
+          "hi": "121.4"
+        },
+        {
+          "en": "60.7 g/L",
+          "hi": "60.7 g/L"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrogen-advanced_Q005",
+      "difficulty": "Easy",
+      "question": {
+        "en": "Calculate approximate volume strength (11×M) (V_str) when molarity is 1 M and approx 11.2 factor is 1 V/M:",
+        "hi": "जब मोलरता 1 M और 11.2 गुणक 1 V/M हो, तो लगभग आयतन सामर्थ्य (V_str) की गणना कीजिए:"
+      },
+      "options": [
+        {
+          "en": "12 V",
+          "hi": "12 V"
+        },
+        {
+          "en": "11 V",
+          "hi": "11 V"
+        },
+        {
+          "en": "22 V",
+          "hi": "22 V"
+        },
+        {
+          "en": "13 V",
+          "hi": "13 V"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrogen-advanced_Q006",
+      "difficulty": "Very Hard",
+      "topic": "Chemistry Hydrogen Advanced",
+      "subtopic": "Analytical Problem Solving",
+      "question": {
+        "en": "In an SN2 nucleophilic substitution of an alkyl halide (case #549) following A + 2B → C, 7 mol of A reacts with 12 mol of B. How many moles of C are formed?",
+        "hi": "ऐल्किल हैलाइड के SN2 नाभिकरागी प्रतिस्थापन (प्रकरण #549) में अभिक्रिया A + 2B → C के लिए 7 mol A की 12 mol B से अभिक्रिया कराने पर C के कितने मोल बनेंगे?"
+      },
+      "options": [
+        {
+          "en": "6 mol",
+          "hi": "6 mol"
+        },
+        {
+          "en": "7 mol",
+          "hi": "7 mol"
+        },
+        {
+          "en": "8 mol",
+          "hi": "8 mol"
+        },
+        {
+          "en": "19 mol",
+          "hi": "19 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrogen-advanced_Q007",
+      "difficulty": "Easy",
+      "question": {
+        "en": "Calculate approximate volume strength (11×M) (V_str) when molarity is 2 M and approx 11.2 factor is 1 V/M:",
+        "hi": "जब मोलरता 2 M और 11.2 गुणक 1 V/M हो, तो लगभग आयतन सामर्थ्य (V_str) की गणना कीजिए:"
+      },
+      "options": [
+        {
+          "en": "24 V",
+          "hi": "24 V"
+        },
+        {
+          "en": "22 V",
+          "hi": "22 V"
+        },
+        {
+          "en": "33 V",
+          "hi": "33 V"
+        },
+        {
+          "en": "44 V",
+          "hi": "44 V"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrogen-advanced_Q008",
+      "difficulty": "Hard",
+      "topic": "Chemistry Hydrogen Advanced",
+      "subtopic": "Analytical Problem Solving",
+      "question": {
+        "en": "For an aldol condensation of an aliphatic aldehyde (kinetics #550) with first-order half-life 16 min, calculate the time required for 87.5% completion.",
+        "hi": "ऐलिफैटिक ऐल्डिहाइड के ऐल्डोल संघनन (बलगतिकी #550) में प्रथम कोटि अभिक्रिया की अर्ध-आयु 16 min है। 87.5% पूर्ण होने में लगा समय ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "47 min",
+          "hi": "47 min"
+        },
+        {
+          "en": "48 min",
+          "hi": "48 min"
+        },
+        {
+          "en": "16 min",
+          "hi": "16 min"
+        },
+        {
+          "en": "64 min",
+          "hi": "64 min"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrogen-advanced_Q009",
+      "difficulty": "Easy",
+      "question": {
+        "en": "What molarity (M_h) yields approximate volume strength (11×M) of 44 V if approx 11.2 factor is 1 V/M?",
+        "hi": "यदि 11.2 गुणक 1 V/M हो, तो 44 V लगभग आयतन सामर्थ्य प्राप्त करने के लिए मोलरता (M_h) क्या होगा?"
+      },
+      "options": [
+        {
+          "en": "6 M",
+          "hi": "6 M"
+        },
+        {
+          "en": "3 M",
+          "hi": "3 M"
+        },
+        {
+          "en": "4 M",
+          "hi": "4 M"
+        },
+        {
+          "en": "5 M",
+          "hi": "5 M"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrogen-advanced_Q010",
+      "difficulty": "Easy",
+      "question": {
+        "en": "What molarity (M_h) yields approximate volume strength (11×M) of 55 V if approx 11.2 factor is 1 V/M?",
+        "hi": "यदि 11.2 गुणक 1 V/M हो, तो 55 V लगभग आयतन सामर्थ्य प्राप्त करने के लिए मोलरता (M_h) क्या होगा?"
+      },
+      "options": [
+        {
+          "en": "4 M",
+          "hi": "4 M"
+        },
+        {
+          "en": "5 M",
+          "hi": "5 M"
+        },
+        {
+          "en": "6 M",
+          "hi": "6 M"
+        },
+        {
+          "en": "7 M",
+          "hi": "7 M"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrogen-advanced_Q011",
+      "difficulty": "Very Hard",
+      "topic": "Chemistry Hydrogen Advanced",
+      "subtopic": "Analytical Problem Solving",
+      "question": {
+        "en": "In a xenon fluorides hydrolysis pathway (thermo #551), step enthalpies are ΔH₁ = 80 kJ, ΔH₂ = 45 kJ, and reverse step ΔH₃ = 8 kJ. Find ΔH_net = ΔH₁ + ΔH₂ − ΔH₃.",
+        "hi": "जीनॉन फ्लोराइड के जल-अपघटन मार्ग (ऊष्मागतिकी #551) में पद एन्थैल्पी ΔH₁ = 80 kJ, ΔH₂ = 45 kJ तथा व्युत्क्रम पद ΔH₃ = 8 kJ हैं। ΔH_net = ΔH₁ + ΔH₂ − ΔH₃ ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "35 kJ",
+          "hi": "35 kJ"
+        },
+        {
+          "en": "122 kJ",
+          "hi": "122 kJ"
+        },
+        {
+          "en": "117 kJ",
+          "hi": "117 kJ"
+        },
+        {
+          "en": "133 kJ",
+          "hi": "133 kJ"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrogen-advanced_Q012",
+      "difficulty": "Easy",
+      "question": {
+        "en": "Determine approx 11.2 factor (11) needed for approximate volume strength (11×M) = 77 V at molarity = 7 M:",
+        "hi": "मोलरता = 7 M पर लगभग आयतन सामर्थ्य = 77 V के लिए आवश्यक 11.2 गुणक (11) ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "1 V/M",
+          "hi": "1 V/M"
+        },
+        {
+          "en": "2 V/M",
+          "hi": "2 V/M"
+        },
+        {
+          "en": "3 V/M",
+          "hi": "3 V/M"
+        },
+        {
+          "en": "0 V/M",
+          "hi": "0 V/M"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrogen-advanced_Q013",
+      "difficulty": "Easy",
+      "question": {
+        "en": "Determine approx 11.2 factor (11) needed for approximate volume strength (11×M) = 88 V at molarity = 8 M:",
+        "hi": "मोलरता = 8 M पर लगभग आयतन सामर्थ्य = 88 V के लिए आवश्यक 11.2 गुणक (11) ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "0 V/M",
+          "hi": "0 V/M"
+        },
+        {
+          "en": "1 V/M",
+          "hi": "1 V/M"
+        },
+        {
+          "en": "2 V/M",
+          "hi": "2 V/M"
+        },
+        {
+          "en": "3 V/M",
+          "hi": "3 V/M"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrogen-advanced_Q014",
+      "difficulty": "Hard",
+      "topic": "Chemistry Hydrogen Advanced",
+      "subtopic": "Analytical Problem Solving",
+      "question": {
+        "en": "In a zone-refining metallurgical purification step (dilution #552), 90 mL of 9 M solution is diluted to 90 mL. Calculate the final molarity.",
+        "hi": "क्षेत्र परिष्करण धातुकर्म शुद्धिकरण चरण (तनुकरण #552) में 9 M विलयन के 90 mL को 90 mL तक तनु किया जाता है। अंतिम मोलरता ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "10 M",
+          "hi": "10 M"
+        },
+        {
+          "en": "18 M",
+          "hi": "18 M"
+        },
+        {
+          "en": "8 M",
+          "hi": "8 M"
+        },
+        {
+          "en": "9 M",
+          "hi": "9 M"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrogen-advanced_Q015",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Find the change in approximate volume strength (11×M) when molarity rises from 10 M to 12 M at approx 11.2 factor = 1 V/M:",
+        "hi": "11.2 गुणक = 1 V/M पर मोलरता के 10 M से 12 M तक बढ़ने पर लगभग आयतन सामर्थ्य में परिवर्तन ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "44 V",
+          "hi": "44 V"
+        },
+        {
+          "en": "22 V",
+          "hi": "22 V"
+        },
+        {
+          "en": "11 V",
+          "hi": "11 V"
+        },
+        {
+          "en": "33 V",
+          "hi": "33 V"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrogen-advanced_Q016",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Find the change in approximate volume strength (11×M) when molarity rises from 11 M to 13 M at approx 11.2 factor = 1 V/M:",
+        "hi": "11.2 गुणक = 1 V/M पर मोलरता के 11 M से 13 M तक बढ़ने पर लगभग आयतन सामर्थ्य में परिवर्तन ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "11 V",
+          "hi": "11 V"
+        },
+        {
+          "en": "33 V",
+          "hi": "33 V"
+        },
+        {
+          "en": "44 V",
+          "hi": "44 V"
+        },
+        {
+          "en": "22 V",
+          "hi": "22 V"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrogen-advanced_Q017",
+      "difficulty": "Very Hard",
+      "topic": "Chemistry Hydrogen Advanced",
+      "subtopic": "Analytical Problem Solving",
+      "question": {
+        "en": "In an ideal gas sample at STP (case #553) following A + 2B → C, 11 mol of A reacts with 20 mol of B. How many moles of C are formed?",
+        "hi": "STP पर एक आदर्श गैस नमूने (प्रकरण #553) में अभिक्रिया A + 2B → C के लिए 11 mol A की 20 mol B से अभिक्रिया कराने पर C के कितने मोल बनेंगे?"
+      },
+      "options": [
+        {
+          "en": "10 mol",
+          "hi": "10 mol"
+        },
+        {
+          "en": "11 mol",
+          "hi": "11 mol"
+        },
+        {
+          "en": "12 mol",
+          "hi": "12 mol"
+        },
+        {
+          "en": "31 mol",
+          "hi": "31 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrogen-advanced_Q018",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Two setups have molarity values 13 M and 14 M with common approx 11.2 factor 1 V/M. Find total approximate volume strength (11×M):",
+        "hi": "दो व्यवस्थाओं में मोलरता के मान 13 M और 14 M तथा उभयनिष्ठ 11.2 गुणक 1 V/M है। कुल लगभग आयतन सामर्थ्य ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "154 V",
+          "hi": "154 V"
+        },
+        {
+          "en": "308 V",
+          "hi": "308 V"
+        },
+        {
+          "en": "297 V",
+          "hi": "297 V"
+        },
+        {
+          "en": "143 V",
+          "hi": "143 V"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrogen-advanced_Q019",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Two setups have molarity values 14 M and 15 M with common approx 11.2 factor 1 V/M. Find total approximate volume strength (11×M):",
+        "hi": "दो व्यवस्थाओं में मोलरता के मान 14 M और 15 M तथा उभयनिष्ठ 11.2 गुणक 1 V/M है। कुल लगभग आयतन सामर्थ्य ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "165 V",
+          "hi": "165 V"
+        },
+        {
+          "en": "330 V",
+          "hi": "330 V"
+        },
+        {
+          "en": "319 V",
+          "hi": "319 V"
+        },
+        {
+          "en": "154 V",
+          "hi": "154 V"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrogen-advanced_Q020",
+      "difficulty": "Hard",
+      "topic": "Chemistry Hydrogen Advanced",
+      "subtopic": "Analytical Problem Solving",
+      "question": {
+        "en": "For a buffer solution of weak acid and conjugate base (kinetics #554) with first-order half-life 20 min, calculate the time required for 87.5% completion.",
+        "hi": "दुर्बल अम्ल और संयुग्मी क्षार के बफर विलयन (बलगतिकी #554) में प्रथम कोटि अभिक्रिया की अर्ध-आयु 20 min है। 87.5% पूर्ण होने में लगा समय ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "59 min",
+          "hi": "59 min"
+        },
+        {
+          "en": "60 min",
+          "hi": "60 min"
+        },
+        {
+          "en": "20 min",
+          "hi": "20 min"
+        },
+        {
+          "en": "80 min",
+          "hi": "80 min"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrogen-advanced_Q021",
+      "difficulty": "Easy",
+      "question": {
+        "en": "If molarity is scaled by 2 and approx 11.2 factor by 3, by what factor does approximate volume strength (11×M) multiply?",
+        "hi": "यदि मोलरता को 2 गुना और 11.2 गुणक को 3 गुना कर दिया जाए, तो लगभग आयतन सामर्थ्य कितने गुना हो जाएगा?"
+      },
+      "options": [
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "7",
+          "hi": "7"
+        },
+        {
+          "en": "8",
+          "hi": "8"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrogen-advanced_Q022",
+      "difficulty": "Easy",
+      "question": {
+        "en": "If molarity is scaled by 3 and approx 11.2 factor by 4, by what factor does approximate volume strength (11×M) multiply?",
+        "hi": "यदि मोलरता को 3 गुना और 11.2 गुणक को 4 गुना कर दिया जाए, तो लगभग आयतन सामर्थ्य कितने गुना हो जाएगा?"
+      },
+      "options": [
+        {
+          "en": "13",
+          "hi": "13"
+        },
+        {
+          "en": "11",
+          "hi": "11"
+        },
+        {
+          "en": "12",
+          "hi": "12"
+        },
+        {
+          "en": "7",
+          "hi": "7"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrogen-advanced_Q023",
+      "difficulty": "Very Hard",
+      "topic": "Chemistry Hydrogen Advanced",
+      "subtopic": "Analytical Problem Solving",
+      "question": {
+        "en": "In a first-order decomposition reaction in a closed vessel (thermo #555), step enthalpies are ΔH₁ = 120 kJ, ΔH₂ = 45 kJ, and reverse step ΔH₃ = 8 kJ. Find ΔH_net = ΔH₁ + ΔH₂ − ΔH₃.",
+        "hi": "बंद पात्र में प्रथम कोटि अपघटन अभिक्रिया (ऊष्मागतिकी #555) में पद एन्थैल्पी ΔH₁ = 120 kJ, ΔH₂ = 45 kJ तथा व्युत्क्रम पद ΔH₃ = 8 kJ हैं। ΔH_net = ΔH₁ + ΔH₂ − ΔH₃ ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "75 kJ",
+          "hi": "75 kJ"
+        },
+        {
+          "en": "162 kJ",
+          "hi": "162 kJ"
+        },
+        {
+          "en": "157 kJ",
+          "hi": "157 kJ"
+        },
+        {
+          "en": "173 kJ",
+          "hi": "173 kJ"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrogen-advanced_Q024",
+      "difficulty": "Easy",
+      "question": {
+        "en": "Holding approx 11.2 factor constant, molarity grows by 15%. What percentage rise occurs in approximate volume strength (11×M)?",
+        "hi": "11.2 गुणक को नियत रखते हुए मोलरता में 15% वृद्धि होने पर लगभग आयतन सामर्थ्य में कितने प्रतिशत वृद्धि होगी?"
+      },
+      "options": [
+        {
+          "en": "7 %",
+          "hi": "7 %"
+        },
+        {
+          "en": "15 %",
+          "hi": "15 %"
+        },
+        {
+          "en": "30 %",
+          "hi": "30 %"
+        },
+        {
+          "en": "25 %",
+          "hi": "25 %"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrogen-advanced_Q025",
+      "difficulty": "Easy",
+      "question": {
+        "en": "Holding approx 11.2 factor constant, molarity grows by 25%. What percentage rise occurs in approximate volume strength (11×M)?",
+        "hi": "11.2 गुणक को नियत रखते हुए मोलरता में 25% वृद्धि होने पर लगभग आयतन सामर्थ्य में कितने प्रतिशत वृद्धि होगी?"
+      },
+      "options": [
+        {
+          "en": "35 %",
+          "hi": "35 %"
+        },
+        {
+          "en": "12 %",
+          "hi": "12 %"
+        },
+        {
+          "en": "25 %",
+          "hi": "25 %"
+        },
+        {
+          "en": "50 %",
+          "hi": "50 %"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrogen-advanced_Q026",
+      "difficulty": "Hard",
+      "topic": "Chemistry Hydrogen Advanced",
+      "subtopic": "Analytical Problem Solving",
+      "question": {
+        "en": "In a Daniell galvanic cell with non-standard concentrations (dilution #556), 90 mL of 13 M solution is diluted to 130 mL. Calculate the final molarity.",
+        "hi": "अमानक सांद्रता वाले डेनियल गैल्वेनिक सेल (तनुकरण #556) में 13 M विलयन के 90 mL को 130 mL तक तनु किया जाता है। अंतिम मोलरता ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "10 M",
+          "hi": "10 M"
+        },
+        {
+          "en": "18 M",
+          "hi": "18 M"
+        },
+        {
+          "en": "8 M",
+          "hi": "8 M"
+        },
+        {
+          "en": "9 M",
+          "hi": "9 M"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrogen-advanced_Q027",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "State 1 has molarity=1 M, approx 11.2 factor=1 V/M; State 2 has 2 M, 3 V/M. Find approximate volume strength (11×M) gain:",
+        "hi": "अवस्था 1 में मोलरता=1 M, 11.2 गुणक=1 V/M तथा अवस्था 2 में 2 M, 3 V/M है। लगभग आयतन सामर्थ्य में वृद्धि ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "55 V",
+          "hi": "55 V"
+        },
+        {
+          "en": "11 V",
+          "hi": "11 V"
+        },
+        {
+          "en": "22 V",
+          "hi": "22 V"
+        },
+        {
+          "en": "66 V",
+          "hi": "66 V"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrogen-advanced_Q028",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "State 1 has molarity=2 M, approx 11.2 factor=1 V/M; State 2 has 4 M, 3 V/M. Find approximate volume strength (11×M) gain:",
+        "hi": "अवस्था 1 में मोलरता=2 M, 11.2 गुणक=1 V/M तथा अवस्था 2 में 4 M, 3 V/M है। लगभग आयतन सामर्थ्य में वृद्धि ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "22 V",
+          "hi": "22 V"
+        },
+        {
+          "en": "44 V",
+          "hi": "44 V"
+        },
+        {
+          "en": "132 V",
+          "hi": "132 V"
+        },
+        {
+          "en": "110 V",
+          "hi": "110 V"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrogen-advanced_Q029",
+      "difficulty": "Very Hard",
+      "topic": "Chemistry Hydrogen Advanced",
+      "subtopic": "Analytical Problem Solving",
+      "question": {
+        "en": "In a dilute aqueous non-electrolyte solution (case #557) following A + 2B → C, 15 mol of A reacts with 28 mol of B. How many moles of C are formed?",
+        "hi": "तनु जलीय अन-विद्युतअपघट्य विलयन (प्रकरण #557) में अभिक्रिया A + 2B → C के लिए 15 mol A की 28 mol B से अभिक्रिया कराने पर C के कितने मोल बनेंगे?"
+      },
+      "options": [
+        {
+          "en": "14 mol",
+          "hi": "14 mol"
+        },
+        {
+          "en": "15 mol",
+          "hi": "15 mol"
+        },
+        {
+          "en": "16 mol",
+          "hi": "16 mol"
+        },
+        {
+          "en": "43 mol",
+          "hi": "43 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrogen-advanced_Q030",
+      "difficulty": "Easy",
+      "question": {
+        "en": "Calculate O2 volume factor (5×N) (V_n) when normality is 2 N and approx 5.6 factor is 1 V/N:",
+        "hi": "जब नॉर्मलता 2 N और 5.6 गुणक 1 V/N हो, तो O2 आयतन गुणक (V_n) की गणना कीजिए:"
+      },
+      "options": [
+        {
+          "en": "10 V",
+          "hi": "10 V"
+        },
+        {
+          "en": "15 V",
+          "hi": "15 V"
+        },
+        {
+          "en": "20 V",
+          "hi": "20 V"
+        },
+        {
+          "en": "12 V",
+          "hi": "12 V"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrogen-advanced_Q031",
+      "difficulty": "Easy",
+      "question": {
+        "en": "Calculate O2 volume factor (5×N) (V_n) when normality is 3 N and approx 5.6 factor is 1 V/N:",
+        "hi": "जब नॉर्मलता 3 N और 5.6 गुणक 1 V/N हो, तो O2 आयतन गुणक (V_n) की गणना कीजिए:"
+      },
+      "options": [
+        {
+          "en": "17 V",
+          "hi": "17 V"
+        },
+        {
+          "en": "15 V",
+          "hi": "15 V"
+        },
+        {
+          "en": "20 V",
+          "hi": "20 V"
+        },
+        {
+          "en": "30 V",
+          "hi": "30 V"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrogen-advanced_Q032",
+      "difficulty": "Hard",
+      "topic": "Chemistry Hydrogen Advanced",
+      "subtopic": "Analytical Problem Solving",
+      "question": {
+        "en": "For an octahedral transition-metal complex (kinetics #558) with first-order half-life 24 min, calculate the time required for 87.5% completion.",
+        "hi": "अष्टफलकीय संक्रमण-धातु संकुल (बलगतिकी #558) में प्रथम कोटि अभिक्रिया की अर्ध-आयु 24 min है। 87.5% पूर्ण होने में लगा समय ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "71 min",
+          "hi": "71 min"
+        },
+        {
+          "en": "72 min",
+          "hi": "72 min"
+        },
+        {
+          "en": "24 min",
+          "hi": "24 min"
+        },
+        {
+          "en": "96 min",
+          "hi": "96 min"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrogen-advanced_Q033",
+      "difficulty": "Easy",
+      "question": {
+        "en": "What normality (N_h) yields O2 volume factor (5×N) of 25 V if approx 5.6 factor is 1 V/N?",
+        "hi": "यदि 5.6 गुणक 1 V/N हो, तो 25 V O2 आयतन गुणक प्राप्त करने के लिए नॉर्मलता (N_h) क्या होगा?"
+      },
+      "options": [
+        {
+          "en": "4 N",
+          "hi": "4 N"
+        },
+        {
+          "en": "5 N",
+          "hi": "5 N"
+        },
+        {
+          "en": "6 N",
+          "hi": "6 N"
+        },
+        {
+          "en": "7 N",
+          "hi": "7 N"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrogen-advanced_Q034",
+      "difficulty": "Easy",
+      "question": {
+        "en": "What normality (N_h) yields O2 volume factor (5×N) of 30 V if approx 5.6 factor is 1 V/N?",
+        "hi": "यदि 5.6 गुणक 1 V/N हो, तो 30 V O2 आयतन गुणक प्राप्त करने के लिए नॉर्मलता (N_h) क्या होगा?"
+      },
+      "options": [
+        {
+          "en": "7 N",
+          "hi": "7 N"
+        },
+        {
+          "en": "8 N",
+          "hi": "8 N"
+        },
+        {
+          "en": "5 N",
+          "hi": "5 N"
+        },
+        {
+          "en": "6 N",
+          "hi": "6 N"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrogen-advanced_Q035",
+      "difficulty": "Very Hard",
+      "topic": "Chemistry Hydrogen Advanced",
+      "subtopic": "Analytical Problem Solving",
+      "question": {
+        "en": "In a cubic crystal lattice with tetrahedral and octahedral voids (thermo #559), step enthalpies are ΔH₁ = 160 kJ, ΔH₂ = 45 kJ, and reverse step ΔH₃ = 8 kJ. Find ΔH_net = ΔH₁ + ΔH₂ − ΔH₃.",
+        "hi": "चतुष्फलकीय और अष्टफलकीय रिक्तियों वाले घनीय क्रिस्टल जालक (ऊष्मागतिकी #559) में पद एन्थैल्पी ΔH₁ = 160 kJ, ΔH₂ = 45 kJ तथा व्युत्क्रम पद ΔH₃ = 8 kJ हैं। ΔH_net = ΔH₁ + ΔH₂ − ΔH₃ ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "115 kJ",
+          "hi": "115 kJ"
+        },
+        {
+          "en": "202 kJ",
+          "hi": "202 kJ"
+        },
+        {
+          "en": "197 kJ",
+          "hi": "197 kJ"
+        },
+        {
+          "en": "213 kJ",
+          "hi": "213 kJ"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrogen-advanced_Q036",
+      "difficulty": "Easy",
+      "question": {
+        "en": "Determine approx 5.6 factor (5) needed for O2 volume factor (5×N) = 40 V at normality = 8 N:",
+        "hi": "नॉर्मलता = 8 N पर O2 आयतन गुणक = 40 V के लिए आवश्यक 5.6 गुणक (5) ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "3 V/N",
+          "hi": "3 V/N"
+        },
+        {
+          "en": "0 V/N",
+          "hi": "0 V/N"
+        },
+        {
+          "en": "1 V/N",
+          "hi": "1 V/N"
+        },
+        {
+          "en": "2 V/N",
+          "hi": "2 V/N"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrogen-advanced_Q037",
+      "difficulty": "Easy",
+      "question": {
+        "en": "Determine approx 5.6 factor (5) needed for O2 volume factor (5×N) = 45 V at normality = 9 N:",
+        "hi": "नॉर्मलता = 9 N पर O2 आयतन गुणक = 45 V के लिए आवश्यक 5.6 गुणक (5) ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "2 V/N",
+          "hi": "2 V/N"
+        },
+        {
+          "en": "3 V/N",
+          "hi": "3 V/N"
+        },
+        {
+          "en": "0 V/N",
+          "hi": "0 V/N"
+        },
+        {
+          "en": "1 V/N",
+          "hi": "1 V/N"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrogen-advanced_Q038",
+      "difficulty": "Hard",
+      "topic": "Chemistry Hydrogen Advanced",
+      "subtopic": "Analytical Problem Solving",
+      "question": {
+        "en": "In a Freundlich physisorption isotherm on activated charcoal (dilution #560), 90 mL of 17 M solution is diluted to 170 mL. Calculate the final molarity.",
+        "hi": "सक्रिय चारकोल पर फ्रॉयंडलिक भौतिक अधिशोषण समतापी (तनुकरण #560) में 17 M विलयन के 90 mL को 170 mL तक तनु किया जाता है। अंतिम मोलरता ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "10 M",
+          "hi": "10 M"
+        },
+        {
+          "en": "18 M",
+          "hi": "18 M"
+        },
+        {
+          "en": "8 M",
+          "hi": "8 M"
+        },
+        {
+          "en": "9 M",
+          "hi": "9 M"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrogen-advanced_Q039",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Find the change in O2 volume factor (5×N) when normality rises from 11 N to 13 N at approx 5.6 factor = 1 V/N:",
+        "hi": "5.6 गुणक = 1 V/N पर नॉर्मलता के 11 N से 13 N तक बढ़ने पर O2 आयतन गुणक में परिवर्तन ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "20 V",
+          "hi": "20 V"
+        },
+        {
+          "en": "10 V",
+          "hi": "10 V"
+        },
+        {
+          "en": "5 V",
+          "hi": "5 V"
+        },
+        {
+          "en": "15 V",
+          "hi": "15 V"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrogen-advanced_Q040",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Find the change in O2 volume factor (5×N) when normality rises from 12 N to 14 N at approx 5.6 factor = 1 V/N:",
+        "hi": "5.6 गुणक = 1 V/N पर नॉर्मलता के 12 N से 14 N तक बढ़ने पर O2 आयतन गुणक में परिवर्तन ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "20 V",
+          "hi": "20 V"
+        },
+        {
+          "en": "10 V",
+          "hi": "10 V"
+        },
+        {
+          "en": "5 V",
+          "hi": "5 V"
+        },
+        {
+          "en": "15 V",
+          "hi": "15 V"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrogen-advanced_Q041",
+      "difficulty": "Very Hard",
+      "topic": "Chemistry Hydrogen Advanced",
+      "subtopic": "Analytical Problem Solving",
+      "question": {
+        "en": "In an SN2 nucleophilic substitution of an alkyl halide (case #561) following A + 2B → C, 19 mol of A reacts with 36 mol of B. How many moles of C are formed?",
+        "hi": "ऐल्किल हैलाइड के SN2 नाभिकरागी प्रतिस्थापन (प्रकरण #561) में अभिक्रिया A + 2B → C के लिए 19 mol A की 36 mol B से अभिक्रिया कराने पर C के कितने मोल बनेंगे?"
+      },
+      "options": [
+        {
+          "en": "18 mol",
+          "hi": "18 mol"
+        },
+        {
+          "en": "19 mol",
+          "hi": "19 mol"
+        },
+        {
+          "en": "20 mol",
+          "hi": "20 mol"
+        },
+        {
+          "en": "55 mol",
+          "hi": "55 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrogen-advanced_Q042",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Two setups have normality values 14 N and 15 N with common approx 5.6 factor 1 V/N. Find total O2 volume factor (5×N):",
+        "hi": "दो व्यवस्थाओं में नॉर्मलता के मान 14 N और 15 N तथा उभयनिष्ठ 5.6 गुणक 1 V/N है। कुल O2 आयतन गुणक ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "75 V",
+          "hi": "75 V"
+        },
+        {
+          "en": "150 V",
+          "hi": "150 V"
+        },
+        {
+          "en": "145 V",
+          "hi": "145 V"
+        },
+        {
+          "en": "70 V",
+          "hi": "70 V"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrogen-advanced_Q043",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Two setups have normality values 15 N and 16 N with common approx 5.6 factor 1 V/N. Find total O2 volume factor (5×N):",
+        "hi": "दो व्यवस्थाओं में नॉर्मलता के मान 15 N और 16 N तथा उभयनिष्ठ 5.6 गुणक 1 V/N है। कुल O2 आयतन गुणक ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "160 V",
+          "hi": "160 V"
+        },
+        {
+          "en": "155 V",
+          "hi": "155 V"
+        },
+        {
+          "en": "75 V",
+          "hi": "75 V"
+        },
+        {
+          "en": "80 V",
+          "hi": "80 V"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrogen-advanced_Q044",
+      "difficulty": "Hard",
+      "topic": "Chemistry Hydrogen Advanced",
+      "subtopic": "Analytical Problem Solving",
+      "question": {
+        "en": "For an aldol condensation of an aliphatic aldehyde (kinetics #562) with first-order half-life 12 min, calculate the time required for 87.5% completion.",
+        "hi": "ऐलिफैटिक ऐल्डिहाइड के ऐल्डोल संघनन (बलगतिकी #562) में प्रथम कोटि अभिक्रिया की अर्ध-आयु 12 min है। 87.5% पूर्ण होने में लगा समय ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "35 min",
+          "hi": "35 min"
+        },
+        {
+          "en": "36 min",
+          "hi": "36 min"
+        },
+        {
+          "en": "12 min",
+          "hi": "12 min"
+        },
+        {
+          "en": "48 min",
+          "hi": "48 min"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrogen-advanced_Q045",
+      "difficulty": "Easy",
+      "question": {
+        "en": "If normality is scaled by 2 and approx 5.6 factor by 3, by what factor does O2 volume factor (5×N) multiply?",
+        "hi": "यदि नॉर्मलता को 2 गुना और 5.6 गुणक को 3 गुना कर दिया जाए, तो O2 आयतन गुणक कितने गुना हो जाएगा?"
+      },
+      "options": [
+        {
+          "en": "8",
+          "hi": "8"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "7",
+          "hi": "7"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrogen-advanced_Q046",
+      "difficulty": "Easy",
+      "question": {
+        "en": "If normality is scaled by 3 and approx 5.6 factor by 4, by what factor does O2 volume factor (5×N) multiply?",
+        "hi": "यदि नॉर्मलता को 3 गुना और 5.6 गुणक को 4 गुना कर दिया जाए, तो O2 आयतन गुणक कितने गुना हो जाएगा?"
+      },
+      "options": [
+        {
+          "en": "13",
+          "hi": "13"
+        },
+        {
+          "en": "11",
+          "hi": "11"
+        },
+        {
+          "en": "12",
+          "hi": "12"
+        },
+        {
+          "en": "7",
+          "hi": "7"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrogen-advanced_Q047",
+      "difficulty": "Very Hard",
+      "topic": "Chemistry Hydrogen Advanced",
+      "subtopic": "Analytical Problem Solving",
+      "question": {
+        "en": "In a xenon fluorides hydrolysis pathway (thermo #563), step enthalpies are ΔH₁ = 30 kJ, ΔH₂ = 50 kJ, and reverse step ΔH₃ = 8 kJ. Find ΔH_net = ΔH₁ + ΔH₂ − ΔH₃.",
+        "hi": "जीनॉन फ्लोराइड के जल-अपघटन मार्ग (ऊष्मागतिकी #563) में पद एन्थैल्पी ΔH₁ = 30 kJ, ΔH₂ = 50 kJ तथा व्युत्क्रम पद ΔH₃ = 8 kJ हैं। ΔH_net = ΔH₁ + ΔH₂ − ΔH₃ ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "-20 kJ",
+          "hi": "-20 kJ"
+        },
+        {
+          "en": "77 kJ",
+          "hi": "77 kJ"
+        },
+        {
+          "en": "72 kJ",
+          "hi": "72 kJ"
+        },
+        {
+          "en": "88 kJ",
+          "hi": "88 kJ"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrogen-advanced_Q048",
+      "difficulty": "Easy",
+      "question": {
+        "en": "Holding approx 5.6 factor constant, normality grows by 15%. What percentage rise occurs in O2 volume factor (5×N)?",
+        "hi": "5.6 गुणक को नियत रखते हुए नॉर्मलता में 15% वृद्धि होने पर O2 आयतन गुणक में कितने प्रतिशत वृद्धि होगी?"
+      },
+      "options": [
+        {
+          "en": "30 %",
+          "hi": "30 %"
+        },
+        {
+          "en": "25 %",
+          "hi": "25 %"
+        },
+        {
+          "en": "7 %",
+          "hi": "7 %"
+        },
+        {
+          "en": "15 %",
+          "hi": "15 %"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrogen-advanced_Q049",
+      "difficulty": "Easy",
+      "question": {
+        "en": "Holding approx 5.6 factor constant, normality grows by 25%. What percentage rise occurs in O2 volume factor (5×N)?",
+        "hi": "5.6 गुणक को नियत रखते हुए नॉर्मलता में 25% वृद्धि होने पर O2 आयतन गुणक में कितने प्रतिशत वृद्धि होगी?"
+      },
+      "options": [
+        {
+          "en": "35 %",
+          "hi": "35 %"
+        },
+        {
+          "en": "12 %",
+          "hi": "12 %"
+        },
+        {
+          "en": "25 %",
+          "hi": "25 %"
+        },
+        {
+          "en": "50 %",
+          "hi": "50 %"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrogen-advanced_Q050",
+      "difficulty": "Hard",
+      "topic": "Chemistry Hydrogen Advanced",
+      "subtopic": "Analytical Problem Solving",
+      "question": {
+        "en": "In a zone-refining metallurgical purification step (dilution #564), 100 mL of 4 M solution is diluted to 40 mL. Calculate the final molarity.",
+        "hi": "क्षेत्र परिष्करण धातुकर्म शुद्धिकरण चरण (तनुकरण #564) में 4 M विलयन के 100 mL को 40 mL तक तनु किया जाता है। अंतिम मोलरता ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "11 M",
+          "hi": "11 M"
+        },
+        {
+          "en": "20 M",
+          "hi": "20 M"
+        },
+        {
+          "en": "9 M",
+          "hi": "9 M"
+        },
+        {
+          "en": "10 M",
+          "hi": "10 M"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrogen-advanced_Q051",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "State 1 has normality=2 N, approx 5.6 factor=1 V/N; State 2 has 4 N, 3 V/N. Find O2 volume factor (5×N) gain:",
+        "hi": "अवस्था 1 में नॉर्मलता=2 N, 5.6 गुणक=1 V/N तथा अवस्था 2 में 4 N, 3 V/N है। O2 आयतन गुणक में वृद्धि ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "10 V",
+          "hi": "10 V"
+        },
+        {
+          "en": "20 V",
+          "hi": "20 V"
+        },
+        {
+          "en": "60 V",
+          "hi": "60 V"
+        },
+        {
+          "en": "50 V",
+          "hi": "50 V"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrogen-advanced_Q052",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "State 1 has normality=3 N, approx 5.6 factor=1 V/N; State 2 has 6 N, 3 V/N. Find O2 volume factor (5×N) gain:",
+        "hi": "अवस्था 1 में नॉर्मलता=3 N, 5.6 गुणक=1 V/N तथा अवस्था 2 में 6 N, 3 V/N है। O2 आयतन गुणक में वृद्धि ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "15 V",
+          "hi": "15 V"
+        },
+        {
+          "en": "30 V",
+          "hi": "30 V"
+        },
+        {
+          "en": "90 V",
+          "hi": "90 V"
+        },
+        {
+          "en": "75 V",
+          "hi": "75 V"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrogen-advanced_Q053",
+      "difficulty": "Very Hard",
+      "topic": "Chemistry Hydrogen Advanced",
+      "subtopic": "Analytical Problem Solving",
+      "question": {
+        "en": "In an ideal gas sample at STP (case #565) following A + 2B → C, 6 mol of A reacts with 10 mol of B. How many moles of C are formed?",
+        "hi": "STP पर एक आदर्श गैस नमूने (प्रकरण #565) में अभिक्रिया A + 2B → C के लिए 6 mol A की 10 mol B से अभिक्रिया कराने पर C के कितने मोल बनेंगे?"
+      },
+      "options": [
+        {
+          "en": "5 mol",
+          "hi": "5 mol"
+        },
+        {
+          "en": "6 mol",
+          "hi": "6 mol"
+        },
+        {
+          "en": "7 mol",
+          "hi": "7 mol"
+        },
+        {
+          "en": "16 mol",
+          "hi": "16 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrogen-advanced_Q054",
+      "difficulty": "Easy",
+      "question": {
+        "en": "Calculate water moles formed (n_H2O) when H2 moles burned is 2 mol and stoichiometric ratio is 2:",
+        "hi": "जब दहन H2 मोल 2 mol और रससमीकरणमितीय अनुपात 2 हो, तो निर्मित जल मोल (n_H2O) की गणना कीजिए:"
+      },
+      "options": [
+        {
+          "en": "3 mol",
+          "hi": "3 mol"
+        },
+        {
+          "en": "4 mol",
+          "hi": "4 mol"
+        },
+        {
+          "en": "6 mol",
+          "hi": "6 mol"
+        },
+        {
+          "en": "5 mol",
+          "hi": "5 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrogen-advanced_Q055",
+      "difficulty": "Easy",
+      "question": {
+        "en": "Calculate water moles formed (n_H2O) when H2 moles burned is 3 mol and stoichiometric ratio is 2:",
+        "hi": "जब दहन H2 मोल 3 mol और रससमीकरणमितीय अनुपात 2 हो, तो निर्मित जल मोल (n_H2O) की गणना कीजिए:"
+      },
+      "options": [
+        {
+          "en": "8 mol",
+          "hi": "8 mol"
+        },
+        {
+          "en": "9 mol",
+          "hi": "9 mol"
+        },
+        {
+          "en": "7 mol",
+          "hi": "7 mol"
+        },
+        {
+          "en": "6 mol",
+          "hi": "6 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrogen-advanced_Q056",
+      "difficulty": "Hard",
+      "topic": "Chemistry Hydrogen Advanced",
+      "subtopic": "Analytical Problem Solving",
+      "question": {
+        "en": "For a buffer solution of weak acid and conjugate base (kinetics #566) with first-order half-life 16 min, calculate the time required for 87.5% completion.",
+        "hi": "दुर्बल अम्ल और संयुग्मी क्षार के बफर विलयन (बलगतिकी #566) में प्रथम कोटि अभिक्रिया की अर्ध-आयु 16 min है। 87.5% पूर्ण होने में लगा समय ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "47 min",
+          "hi": "47 min"
+        },
+        {
+          "en": "48 min",
+          "hi": "48 min"
+        },
+        {
+          "en": "16 min",
+          "hi": "16 min"
+        },
+        {
+          "en": "64 min",
+          "hi": "64 min"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrogen-advanced_Q057",
+      "difficulty": "Easy",
+      "question": {
+        "en": "What H2 moles burned (n_H2) yields water moles formed of 10 mol if stoichiometric ratio is 2?",
+        "hi": "यदि रससमीकरणमितीय अनुपात 2 हो, तो 10 mol निर्मित जल मोल प्राप्त करने के लिए दहन H2 मोल (n_H2) क्या होगा?"
+      },
+      "options": [
+        {
+          "en": "5 mol",
+          "hi": "5 mol"
+        },
+        {
+          "en": "6 mol",
+          "hi": "6 mol"
+        },
+        {
+          "en": "7 mol",
+          "hi": "7 mol"
+        },
+        {
+          "en": "4 mol",
+          "hi": "4 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrogen-advanced_Q058",
+      "difficulty": "Easy",
+      "question": {
+        "en": "What H2 moles burned (n_H2) yields water moles formed of 12 mol if stoichiometric ratio is 2?",
+        "hi": "यदि रससमीकरणमितीय अनुपात 2 हो, तो 12 mol निर्मित जल मोल प्राप्त करने के लिए दहन H2 मोल (n_H2) क्या होगा?"
+      },
+      "options": [
+        {
+          "en": "7 mol",
+          "hi": "7 mol"
+        },
+        {
+          "en": "8 mol",
+          "hi": "8 mol"
+        },
+        {
+          "en": "5 mol",
+          "hi": "5 mol"
+        },
+        {
+          "en": "6 mol",
+          "hi": "6 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrogen-advanced_Q059",
+      "difficulty": "Very Hard",
+      "topic": "Chemistry Hydrogen Advanced",
+      "subtopic": "Analytical Problem Solving",
+      "question": {
+        "en": "In a first-order decomposition reaction in a closed vessel (thermo #567), step enthalpies are ΔH₁ = 70 kJ, ΔH₂ = 50 kJ, and reverse step ΔH₃ = 8 kJ. Find ΔH_net = ΔH₁ + ΔH₂ − ΔH₃.",
+        "hi": "बंद पात्र में प्रथम कोटि अपघटन अभिक्रिया (ऊष्मागतिकी #567) में पद एन्थैल्पी ΔH₁ = 70 kJ, ΔH₂ = 50 kJ तथा व्युत्क्रम पद ΔH₃ = 8 kJ हैं। ΔH_net = ΔH₁ + ΔH₂ − ΔH₃ ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "20 kJ",
+          "hi": "20 kJ"
+        },
+        {
+          "en": "117 kJ",
+          "hi": "117 kJ"
+        },
+        {
+          "en": "112 kJ",
+          "hi": "112 kJ"
+        },
+        {
+          "en": "128 kJ",
+          "hi": "128 kJ"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrogen-advanced_Q060",
+      "difficulty": "Easy",
+      "question": {
+        "en": "Determine stoichiometric ratio (1) needed for water moles formed = 16 mol at H2 moles burned = 8 mol:",
+        "hi": "दहन H2 मोल = 8 mol पर निर्मित जल मोल = 16 mol के लिए आवश्यक रससमीकरणमितीय अनुपात (1) ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrogen-advanced_Q061",
+      "difficulty": "Easy",
+      "question": {
+        "en": "Determine stoichiometric ratio (1) needed for water moles formed = 18 mol at H2 moles burned = 9 mol:",
+        "hi": "दहन H2 मोल = 9 mol पर निर्मित जल मोल = 18 mol के लिए आवश्यक रससमीकरणमितीय अनुपात (1) ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrogen-advanced_Q062",
+      "difficulty": "Hard",
+      "topic": "Chemistry Hydrogen Advanced",
+      "subtopic": "Analytical Problem Solving",
+      "question": {
+        "en": "In a Daniell galvanic cell with non-standard concentrations (dilution #568), 100 mL of 8 M solution is diluted to 80 mL. Calculate the final molarity.",
+        "hi": "अमानक सांद्रता वाले डेनियल गैल्वेनिक सेल (तनुकरण #568) में 8 M विलयन के 100 mL को 80 mL तक तनु किया जाता है। अंतिम मोलरता ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "11 M",
+          "hi": "11 M"
+        },
+        {
+          "en": "20 M",
+          "hi": "20 M"
+        },
+        {
+          "en": "9 M",
+          "hi": "9 M"
+        },
+        {
+          "en": "10 M",
+          "hi": "10 M"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrogen-advanced_Q063",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Find the change in water moles formed when H2 moles burned rises from 11 mol to 13 mol at stoichiometric ratio = 2:",
+        "hi": "रससमीकरणमितीय अनुपात = 2 पर दहन H2 मोल के 11 mol से 13 mol तक बढ़ने पर निर्मित जल मोल में परिवर्तन ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "2 mol",
+          "hi": "2 mol"
+        },
+        {
+          "en": "6 mol",
+          "hi": "6 mol"
+        },
+        {
+          "en": "8 mol",
+          "hi": "8 mol"
+        },
+        {
+          "en": "4 mol",
+          "hi": "4 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrogen-advanced_Q064",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Find the change in water moles formed when H2 moles burned rises from 12 mol to 14 mol at stoichiometric ratio = 2:",
+        "hi": "रससमीकरणमितीय अनुपात = 2 पर दहन H2 मोल के 12 mol से 14 mol तक बढ़ने पर निर्मित जल मोल में परिवर्तन ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "2 mol",
+          "hi": "2 mol"
+        },
+        {
+          "en": "6 mol",
+          "hi": "6 mol"
+        },
+        {
+          "en": "8 mol",
+          "hi": "8 mol"
+        },
+        {
+          "en": "4 mol",
+          "hi": "4 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrogen-advanced_Q065",
+      "difficulty": "Very Hard",
+      "topic": "Chemistry Hydrogen Advanced",
+      "subtopic": "Analytical Problem Solving",
+      "question": {
+        "en": "In a dilute aqueous non-electrolyte solution (case #569) following A + 2B → C, 10 mol of A reacts with 18 mol of B. How many moles of C are formed?",
+        "hi": "तनु जलीय अन-विद्युतअपघट्य विलयन (प्रकरण #569) में अभिक्रिया A + 2B → C के लिए 10 mol A की 18 mol B से अभिक्रिया कराने पर C के कितने मोल बनेंगे?"
+      },
+      "options": [
+        {
+          "en": "9 mol",
+          "hi": "9 mol"
+        },
+        {
+          "en": "10 mol",
+          "hi": "10 mol"
+        },
+        {
+          "en": "11 mol",
+          "hi": "11 mol"
+        },
+        {
+          "en": "28 mol",
+          "hi": "28 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrogen-advanced_Q066",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Two setups have H2 moles burned values 14 mol and 15 mol with common stoichiometric ratio 2. Find total water moles formed:",
+        "hi": "दो व्यवस्थाओं में दहन H2 मोल के मान 14 mol और 15 mol तथा उभयनिष्ठ रससमीकरणमितीय अनुपात 2 है। कुल निर्मित जल मोल ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "28 mol",
+          "hi": "28 mol"
+        },
+        {
+          "en": "30 mol",
+          "hi": "30 mol"
+        },
+        {
+          "en": "60 mol",
+          "hi": "60 mol"
+        },
+        {
+          "en": "58 mol",
+          "hi": "58 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrogen-advanced_Q067",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Two setups have H2 moles burned values 15 mol and 16 mol with common stoichiometric ratio 2. Find total water moles formed:",
+        "hi": "दो व्यवस्थाओं में दहन H2 मोल के मान 15 mol और 16 mol तथा उभयनिष्ठ रससमीकरणमितीय अनुपात 2 है। कुल निर्मित जल मोल ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "62 mol",
+          "hi": "62 mol"
+        },
+        {
+          "en": "30 mol",
+          "hi": "30 mol"
+        },
+        {
+          "en": "32 mol",
+          "hi": "32 mol"
+        },
+        {
+          "en": "64 mol",
+          "hi": "64 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrogen-advanced_Q068",
+      "difficulty": "Hard",
+      "topic": "Chemistry Hydrogen Advanced",
+      "subtopic": "Analytical Problem Solving",
+      "question": {
+        "en": "For an octahedral transition-metal complex (kinetics #570) with first-order half-life 20 min, calculate the time required for 87.5% completion.",
+        "hi": "अष्टफलकीय संक्रमण-धातु संकुल (बलगतिकी #570) में प्रथम कोटि अभिक्रिया की अर्ध-आयु 20 min है। 87.5% पूर्ण होने में लगा समय ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "59 min",
+          "hi": "59 min"
+        },
+        {
+          "en": "60 min",
+          "hi": "60 min"
+        },
+        {
+          "en": "20 min",
+          "hi": "20 min"
+        },
+        {
+          "en": "80 min",
+          "hi": "80 min"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrogen-advanced_Q069",
+      "difficulty": "Easy",
+      "question": {
+        "en": "If H2 moles burned is scaled by 2 and stoichiometric ratio by 3, by what factor does water moles formed multiply?",
+        "hi": "यदि दहन H2 मोल को 2 गुना और रससमीकरणमितीय अनुपात को 3 गुना कर दिया जाए, तो निर्मित जल मोल कितने गुना हो जाएगा?"
+      },
+      "options": [
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "7",
+          "hi": "7"
+        },
+        {
+          "en": "8",
+          "hi": "8"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrogen-advanced_Q070",
+      "difficulty": "Easy",
+      "question": {
+        "en": "If H2 moles burned is scaled by 3 and stoichiometric ratio by 4, by what factor does water moles formed multiply?",
+        "hi": "यदि दहन H2 मोल को 3 गुना और रससमीकरणमितीय अनुपात को 4 गुना कर दिया जाए, तो निर्मित जल मोल कितने गुना हो जाएगा?"
+      },
+      "options": [
+        {
+          "en": "12",
+          "hi": "12"
+        },
+        {
+          "en": "7",
+          "hi": "7"
+        },
+        {
+          "en": "13",
+          "hi": "13"
+        },
+        {
+          "en": "11",
+          "hi": "11"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrogen-advanced_Q071",
+      "difficulty": "Very Hard",
+      "topic": "Chemistry Hydrogen Advanced",
+      "subtopic": "Analytical Problem Solving",
+      "question": {
+        "en": "In a cubic crystal lattice with tetrahedral and octahedral voids (thermo #571), step enthalpies are ΔH₁ = 110 kJ, ΔH₂ = 50 kJ, and reverse step ΔH₃ = 8 kJ. Find ΔH_net = ΔH₁ + ΔH₂ − ΔH₃.",
+        "hi": "चतुष्फलकीय और अष्टफलकीय रिक्तियों वाले घनीय क्रिस्टल जालक (ऊष्मागतिकी #571) में पद एन्थैल्पी ΔH₁ = 110 kJ, ΔH₂ = 50 kJ तथा व्युत्क्रम पद ΔH₃ = 8 kJ हैं। ΔH_net = ΔH₁ + ΔH₂ − ΔH₃ ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "60 kJ",
+          "hi": "60 kJ"
+        },
+        {
+          "en": "157 kJ",
+          "hi": "157 kJ"
+        },
+        {
+          "en": "152 kJ",
+          "hi": "152 kJ"
+        },
+        {
+          "en": "168 kJ",
+          "hi": "168 kJ"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrogen-advanced_Q072",
+      "difficulty": "Easy",
+      "question": {
+        "en": "Holding stoichiometric ratio constant, H2 moles burned grows by 15%. What percentage rise occurs in water moles formed?",
+        "hi": "रससमीकरणमितीय अनुपात को नियत रखते हुए दहन H2 मोल में 15% वृद्धि होने पर निर्मित जल मोल में कितने प्रतिशत वृद्धि होगी?"
+      },
+      "options": [
+        {
+          "en": "25 %",
+          "hi": "25 %"
+        },
+        {
+          "en": "7 %",
+          "hi": "7 %"
+        },
+        {
+          "en": "15 %",
+          "hi": "15 %"
+        },
+        {
+          "en": "30 %",
+          "hi": "30 %"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrogen-advanced_Q073",
+      "difficulty": "Easy",
+      "question": {
+        "en": "Holding stoichiometric ratio constant, H2 moles burned grows by 25%. What percentage rise occurs in water moles formed?",
+        "hi": "रससमीकरणमितीय अनुपात को नियत रखते हुए दहन H2 मोल में 25% वृद्धि होने पर निर्मित जल मोल में कितने प्रतिशत वृद्धि होगी?"
+      },
+      "options": [
+        {
+          "en": "50 %",
+          "hi": "50 %"
+        },
+        {
+          "en": "35 %",
+          "hi": "35 %"
+        },
+        {
+          "en": "12 %",
+          "hi": "12 %"
+        },
+        {
+          "en": "25 %",
+          "hi": "25 %"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrogen-advanced_Q074",
+      "difficulty": "Hard",
+      "topic": "Chemistry Hydrogen Advanced",
+      "subtopic": "Analytical Problem Solving",
+      "question": {
+        "en": "In a Freundlich physisorption isotherm on activated charcoal (dilution #572), 100 mL of 12 M solution is diluted to 120 mL. Calculate the final molarity.",
+        "hi": "सक्रिय चारकोल पर फ्रॉयंडलिक भौतिक अधिशोषण समतापी (तनुकरण #572) में 12 M विलयन के 100 mL को 120 mL तक तनु किया जाता है। अंतिम मोलरता ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "11 M",
+          "hi": "11 M"
+        },
+        {
+          "en": "20 M",
+          "hi": "20 M"
+        },
+        {
+          "en": "9 M",
+          "hi": "9 M"
+        },
+        {
+          "en": "10 M",
+          "hi": "10 M"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrogen-advanced_Q075",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "State 1 has H2 moles burned=2 mol, stoichiometric ratio=2; State 2 has 4 mol, 6. Find water moles formed gain:",
+        "hi": "अवस्था 1 में दहन H2 मोल=2 mol, रससमीकरणमितीय अनुपात=2 तथा अवस्था 2 में 4 mol, 6 है। निर्मित जल मोल में वृद्धि ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "8 mol",
+          "hi": "8 mol"
+        },
+        {
+          "en": "24 mol",
+          "hi": "24 mol"
+        },
+        {
+          "en": "20 mol",
+          "hi": "20 mol"
+        },
+        {
+          "en": "4 mol",
+          "hi": "4 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrogen-advanced_Q076",
+      "difficulty": "Hard",
+      "question": {
+        "en": "A 10⁶ g water sample has 100 ppm hardness due to CaSO₄ (equivalent to CaCO₃, M = 100 g/mol). Find the mass of Na₂CO₃ (M = 106 g/mol) required to soften it.",
+        "hi": "10⁶ g जल नमूने में 100 ppm कठोरता (CaCO₃ समतुल्य) है। इसे मृदु करने हेतु आवश्यक Na₂CO₃ का द्रव्यमान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "126",
+          "hi": "126"
+        },
+        {
+          "en": "86",
+          "hi": "86"
+        },
+        {
+          "en": "106 g",
+          "hi": "106 g"
+        },
+        {
+          "en": "53",
+          "hi": "53"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrogen-advanced_Q077",
+      "difficulty": "Hard",
+      "question": {
+        "en": "What is the equilibrium ortho : para hydrogen ratio at 300 K (room temperature)?",
+        "hi": "300 K (room temperature) पर साम्य ऑर्थो : पैरा हाइड्रोजन अनुपात क्या होता है?"
+      },
+      "options": [
+        {
+          "en": "100% ortho-hydrogen",
+          "hi": "100% ortho-hydrogen"
+        },
+        {
+          "en": "1 : 1",
+          "hi": "1 : 1"
+        },
+        {
+          "en": "3 : 1 (75% ortho, 25% para)",
+          "hi": "3 : 1 (75% ortho, 25% para)"
+        },
+        {
+          "en": "1 : 3",
+          "hi": "1 : 3"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrogen-advanced_Q078",
+      "difficulty": "Hard",
+      "question": {
+        "en": "A 10⁶ g water sample has 200 ppm hardness due to CaSO₄ (equivalent to CaCO₃, M = 100 g/mol). Find the mass of Na₂CO₃ (M = 106 g/mol) required to soften it.",
+        "hi": "10⁶ g जल नमूने में 200 ppm कठोरता (CaCO₃ समतुल्य) है। इसे मृदु करने हेतु आवश्यक Na₂CO₃ का द्रव्यमान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "192",
+          "hi": "192"
+        },
+        {
+          "en": "212 g",
+          "hi": "212 g"
+        },
+        {
+          "en": "232",
+          "hi": "232"
+        },
+        {
+          "en": "106",
+          "hi": "106"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrogen-advanced_Q079",
+      "difficulty": "Hard",
+      "question": {
+        "en": "What is the equilibrium ortho : para hydrogen ratio at 0 K (absolute zero)?",
+        "hi": "0 K (absolute zero) पर साम्य ऑर्थो : पैरा हाइड्रोजन अनुपात क्या होता है?"
+      },
+      "options": [
+        {
+          "en": "75% ortho, 25% para",
+          "hi": "75% ortho, 25% para"
+        },
+        {
+          "en": "100% para-hydrogen",
+          "hi": "100% para-hydrogen"
+        },
+        {
+          "en": "1 : 3",
+          "hi": "1 : 3"
+        },
+        {
+          "en": "50% ortho, 50% para",
+          "hi": "50% ortho, 50% para"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrogen-advanced_Q080",
+      "difficulty": "Very Hard",
+      "topic": "Chemistry Hydrogen Advanced",
+      "subtopic": "Analytical Problem Solving",
+      "question": {
+        "en": "In an SN2 nucleophilic substitution of an alkyl halide (case #573) following A + 2B → C, 14 mol of A reacts with 26 mol of B. How many moles of C are formed?",
+        "hi": "ऐल्किल हैलाइड के SN2 नाभिकरागी प्रतिस्थापन (प्रकरण #573) में अभिक्रिया A + 2B → C के लिए 14 mol A की 26 mol B से अभिक्रिया कराने पर C के कितने मोल बनेंगे?"
+      },
+      "options": [
+        {
+          "en": "13 mol",
+          "hi": "13 mol"
+        },
+        {
+          "en": "14 mol",
+          "hi": "14 mol"
+        },
+        {
+          "en": "15 mol",
+          "hi": "15 mol"
+        },
+        {
+          "en": "40 mol",
+          "hi": "40 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrogen-advanced_Q081",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "State 1 has H2 moles burned=3 mol, stoichiometric ratio=2; State 2 has 6 mol, 6. Find water moles formed gain:",
+        "hi": "अवस्था 1 में दहन H2 मोल=3 mol, रससमीकरणमितीय अनुपात=2 तथा अवस्था 2 में 6 mol, 6 है। निर्मित जल मोल में वृद्धि ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "36 mol",
+          "hi": "36 mol"
+        },
+        {
+          "en": "30 mol",
+          "hi": "30 mol"
+        },
+        {
+          "en": "6 mol",
+          "hi": "6 mol"
+        },
+        {
+          "en": "12 mol",
+          "hi": "12 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrogen-advanced_Q082",
+      "difficulty": "Hard",
+      "topic": "Chemistry Hydrogen Advanced",
+      "subtopic": "Analytical Problem Solving",
+      "question": {
+        "en": "For an aldol condensation of an aliphatic aldehyde (kinetics #574) with first-order half-life 24 min, calculate the time required for 87.5% completion.",
+        "hi": "ऐलिफैटिक ऐल्डिहाइड के ऐल्डोल संघनन (बलगतिकी #574) में प्रथम कोटि अभिक्रिया की अर्ध-आयु 24 min है। 87.5% पूर्ण होने में लगा समय ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "71 min",
+          "hi": "71 min"
+        },
+        {
+          "en": "72 min",
+          "hi": "72 min"
+        },
+        {
+          "en": "24 min",
+          "hi": "24 min"
+        },
+        {
+          "en": "96 min",
+          "hi": "96 min"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrogen-advanced_Q083",
+      "difficulty": "Easy",
+      "question": {
+        "en": "Calculate D2O sample mass (m_D2O) when D2O moles is 1 mol and D2O molar mass is 1 g/mol:",
+        "hi": "जब D2O मोल 1 mol और D2O मोलर द्रव्यमान 1 g/mol हो, तो D2O नमूना द्रव्यमान (m_D2O) की गणना कीजिए:"
+      },
+      "options": [
+        {
+          "en": "40 g",
+          "hi": "40 g"
+        },
+        {
+          "en": "22 g",
+          "hi": "22 g"
+        },
+        {
+          "en": "21 g",
+          "hi": "21 g"
+        },
+        {
+          "en": "20 g",
+          "hi": "20 g"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrogen-advanced_Q084",
+      "difficulty": "Easy",
+      "question": {
+        "en": "Calculate D2O sample mass (m_D2O) when D2O moles is 2 mol and D2O molar mass is 1 g/mol:",
+        "hi": "जब D2O मोल 2 mol और D2O मोलर द्रव्यमान 1 g/mol हो, तो D2O नमूना द्रव्यमान (m_D2O) की गणना कीजिए:"
+      },
+      "options": [
+        {
+          "en": "80 g",
+          "hi": "80 g"
+        },
+        {
+          "en": "42 g",
+          "hi": "42 g"
+        },
+        {
+          "en": "40 g",
+          "hi": "40 g"
+        },
+        {
+          "en": "60 g",
+          "hi": "60 g"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrogen-advanced_Q085",
+      "difficulty": "Very Hard",
+      "topic": "Chemistry Hydrogen Advanced",
+      "subtopic": "Analytical Problem Solving",
+      "question": {
+        "en": "In a xenon fluorides hydrolysis pathway (thermo #575), step enthalpies are ΔH₁ = 150 kJ, ΔH₂ = 50 kJ, and reverse step ΔH₃ = 8 kJ. Find ΔH_net = ΔH₁ + ΔH₂ − ΔH₃.",
+        "hi": "जीनॉन फ्लोराइड के जल-अपघटन मार्ग (ऊष्मागतिकी #575) में पद एन्थैल्पी ΔH₁ = 150 kJ, ΔH₂ = 50 kJ तथा व्युत्क्रम पद ΔH₃ = 8 kJ हैं। ΔH_net = ΔH₁ + ΔH₂ − ΔH₃ ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "100 kJ",
+          "hi": "100 kJ"
+        },
+        {
+          "en": "197 kJ",
+          "hi": "197 kJ"
+        },
+        {
+          "en": "192 kJ",
+          "hi": "192 kJ"
+        },
+        {
+          "en": "208 kJ",
+          "hi": "208 kJ"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrogen-advanced_Q086",
+      "difficulty": "Easy",
+      "question": {
+        "en": "What D2O moles (n_D2O) yields D2O sample mass of 80 g if D2O molar mass is 1 g/mol?",
+        "hi": "यदि D2O मोलर द्रव्यमान 1 g/mol हो, तो 80 g D2O नमूना द्रव्यमान प्राप्त करने के लिए D2O मोल (n_D2O) क्या होगा?"
+      },
+      "options": [
+        {
+          "en": "3 mol",
+          "hi": "3 mol"
+        },
+        {
+          "en": "4 mol",
+          "hi": "4 mol"
+        },
+        {
+          "en": "5 mol",
+          "hi": "5 mol"
+        },
+        {
+          "en": "6 mol",
+          "hi": "6 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrogen-advanced_Q087",
+      "difficulty": "Easy",
+      "question": {
+        "en": "What D2O moles (n_D2O) yields D2O sample mass of 100 g if D2O molar mass is 1 g/mol?",
+        "hi": "यदि D2O मोलर द्रव्यमान 1 g/mol हो, तो 100 g D2O नमूना द्रव्यमान प्राप्त करने के लिए D2O मोल (n_D2O) क्या होगा?"
+      },
+      "options": [
+        {
+          "en": "7 mol",
+          "hi": "7 mol"
+        },
+        {
+          "en": "4 mol",
+          "hi": "4 mol"
+        },
+        {
+          "en": "5 mol",
+          "hi": "5 mol"
+        },
+        {
+          "en": "6 mol",
+          "hi": "6 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrogen-advanced_Q088",
+      "difficulty": "Hard",
+      "topic": "Chemistry Hydrogen Advanced",
+      "subtopic": "Analytical Problem Solving",
+      "question": {
+        "en": "In a zone-refining metallurgical purification step (dilution #576), 100 mL of 16 M solution is diluted to 160 mL. Calculate the final molarity.",
+        "hi": "क्षेत्र परिष्करण धातुकर्म शुद्धिकरण चरण (तनुकरण #576) में 16 M विलयन के 100 mL को 160 mL तक तनु किया जाता है। अंतिम मोलरता ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "11 M",
+          "hi": "11 M"
+        },
+        {
+          "en": "20 M",
+          "hi": "20 M"
+        },
+        {
+          "en": "9 M",
+          "hi": "9 M"
+        },
+        {
+          "en": "10 M",
+          "hi": "10 M"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrogen-advanced_Q089",
+      "difficulty": "Easy",
+      "question": {
+        "en": "Determine D2O molar mass (20) needed for D2O sample mass = 140 g at D2O moles = 7 mol:",
+        "hi": "D2O मोल = 7 mol पर D2O नमूना द्रव्यमान = 140 g के लिए आवश्यक D2O मोलर द्रव्यमान (20) ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "2 g/mol",
+          "hi": "2 g/mol"
+        },
+        {
+          "en": "3 g/mol",
+          "hi": "3 g/mol"
+        },
+        {
+          "en": "0 g/mol",
+          "hi": "0 g/mol"
+        },
+        {
+          "en": "1 g/mol",
+          "hi": "1 g/mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrogen-advanced_Q090",
+      "difficulty": "Easy",
+      "question": {
+        "en": "Determine D2O molar mass (20) needed for D2O sample mass = 160 g at D2O moles = 8 mol:",
+        "hi": "D2O मोल = 8 mol पर D2O नमूना द्रव्यमान = 160 g के लिए आवश्यक D2O मोलर द्रव्यमान (20) ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "2 g/mol",
+          "hi": "2 g/mol"
+        },
+        {
+          "en": "3 g/mol",
+          "hi": "3 g/mol"
+        },
+        {
+          "en": "0 g/mol",
+          "hi": "0 g/mol"
+        },
+        {
+          "en": "1 g/mol",
+          "hi": "1 g/mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrogen-advanced_Q091",
+      "difficulty": "Very Hard",
+      "topic": "Chemistry Hydrogen Advanced",
+      "subtopic": "Analytical Problem Solving",
+      "question": {
+        "en": "In an ideal gas sample at STP (case #577) following A + 2B → C, 18 mol of A reacts with 34 mol of B. How many moles of C are formed?",
+        "hi": "STP पर एक आदर्श गैस नमूने (प्रकरण #577) में अभिक्रिया A + 2B → C के लिए 18 mol A की 34 mol B से अभिक्रिया कराने पर C के कितने मोल बनेंगे?"
+      },
+      "options": [
+        {
+          "en": "17 mol",
+          "hi": "17 mol"
+        },
+        {
+          "en": "18 mol",
+          "hi": "18 mol"
+        },
+        {
+          "en": "19 mol",
+          "hi": "19 mol"
+        },
+        {
+          "en": "52 mol",
+          "hi": "52 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrogen-advanced_Q092",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Find the change in D2O sample mass when D2O moles rises from 10 mol to 12 mol at D2O molar mass = 1 g/mol:",
+        "hi": "D2O मोलर द्रव्यमान = 1 g/mol पर D2O मोल के 10 mol से 12 mol तक बढ़ने पर D2O नमूना द्रव्यमान में परिवर्तन ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "20 g",
+          "hi": "20 g"
+        },
+        {
+          "en": "60 g",
+          "hi": "60 g"
+        },
+        {
+          "en": "80 g",
+          "hi": "80 g"
+        },
+        {
+          "en": "40 g",
+          "hi": "40 g"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrogen-advanced_Q093",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Find the change in D2O sample mass when D2O moles rises from 11 mol to 13 mol at D2O molar mass = 1 g/mol:",
+        "hi": "D2O मोलर द्रव्यमान = 1 g/mol पर D2O मोल के 11 mol से 13 mol तक बढ़ने पर D2O नमूना द्रव्यमान में परिवर्तन ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "20 g",
+          "hi": "20 g"
+        },
+        {
+          "en": "60 g",
+          "hi": "60 g"
+        },
+        {
+          "en": "80 g",
+          "hi": "80 g"
+        },
+        {
+          "en": "40 g",
+          "hi": "40 g"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrogen-advanced_Q094",
+      "difficulty": "Hard",
+      "topic": "Chemistry Hydrogen Advanced",
+      "subtopic": "Analytical Problem Solving",
+      "question": {
+        "en": "For a buffer solution of weak acid and conjugate base (kinetics #578) with first-order half-life 28 min, calculate the time required for 87.5% completion.",
+        "hi": "दुर्बल अम्ल और संयुग्मी क्षार के बफर विलयन (बलगतिकी #578) में प्रथम कोटि अभिक्रिया की अर्ध-आयु 28 min है। 87.5% पूर्ण होने में लगा समय ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "83 min",
+          "hi": "83 min"
+        },
+        {
+          "en": "84 min",
+          "hi": "84 min"
+        },
+        {
+          "en": "28 min",
+          "hi": "28 min"
+        },
+        {
+          "en": "112 min",
+          "hi": "112 min"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrogen-advanced_Q095",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Two setups have D2O moles values 13 mol and 14 mol with common D2O molar mass 1 g/mol. Find total D2O sample mass:",
+        "hi": "दो व्यवस्थाओं में D2O मोल के मान 13 mol और 14 mol तथा उभयनिष्ठ D2O मोलर द्रव्यमान 1 g/mol है। कुल D2O नमूना द्रव्यमान ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "540 g",
+          "hi": "540 g"
+        },
+        {
+          "en": "260 g",
+          "hi": "260 g"
+        },
+        {
+          "en": "280 g",
+          "hi": "280 g"
+        },
+        {
+          "en": "560 g",
+          "hi": "560 g"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrogen-advanced_Q096",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Two setups have D2O moles values 14 mol and 15 mol with common D2O molar mass 1 g/mol. Find total D2O sample mass:",
+        "hi": "दो व्यवस्थाओं में D2O मोल के मान 14 mol और 15 mol तथा उभयनिष्ठ D2O मोलर द्रव्यमान 1 g/mol है। कुल D2O नमूना द्रव्यमान ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "300 g",
+          "hi": "300 g"
+        },
+        {
+          "en": "600 g",
+          "hi": "600 g"
+        },
+        {
+          "en": "580 g",
+          "hi": "580 g"
+        },
+        {
+          "en": "280 g",
+          "hi": "280 g"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrogen-advanced_Q097",
+      "difficulty": "Very Hard",
+      "topic": "Chemistry Hydrogen Advanced",
+      "subtopic": "Analytical Problem Solving",
+      "question": {
+        "en": "In a first-order decomposition reaction in a closed vessel (thermo #579), step enthalpies are ΔH₁ = 20 kJ, ΔH₂ = 55 kJ, and reverse step ΔH₃ = 8 kJ. Find ΔH_net = ΔH₁ + ΔH₂ − ΔH₃.",
+        "hi": "बंद पात्र में प्रथम कोटि अपघटन अभिक्रिया (ऊष्मागतिकी #579) में पद एन्थैल्पी ΔH₁ = 20 kJ, ΔH₂ = 55 kJ तथा व्युत्क्रम पद ΔH₃ = 8 kJ हैं। ΔH_net = ΔH₁ + ΔH₂ − ΔH₃ ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "-35 kJ",
+          "hi": "-35 kJ"
+        },
+        {
+          "en": "72 kJ",
+          "hi": "72 kJ"
+        },
+        {
+          "en": "67 kJ",
+          "hi": "67 kJ"
+        },
+        {
+          "en": "83 kJ",
+          "hi": "83 kJ"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrogen-advanced_Q098",
+      "difficulty": "Easy",
+      "question": {
+        "en": "If D2O moles is scaled by 2 and D2O molar mass by 3, by what factor does D2O sample mass multiply?",
+        "hi": "यदि D2O मोल को 2 गुना और D2O मोलर द्रव्यमान को 3 गुना कर दिया जाए, तो D2O नमूना द्रव्यमान कितने गुना हो जाएगा?"
+      },
+      "options": [
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "7",
+          "hi": "7"
+        },
+        {
+          "en": "8",
+          "hi": "8"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrogen-advanced_Q099",
+      "difficulty": "Easy",
+      "question": {
+        "en": "If D2O moles is scaled by 3 and D2O molar mass by 4, by what factor does D2O sample mass multiply?",
+        "hi": "यदि D2O मोल को 3 गुना और D2O मोलर द्रव्यमान को 4 गुना कर दिया जाए, तो D2O नमूना द्रव्यमान कितने गुना हो जाएगा?"
+      },
+      "options": [
+        {
+          "en": "13",
+          "hi": "13"
+        },
+        {
+          "en": "11",
+          "hi": "11"
+        },
+        {
+          "en": "12",
+          "hi": "12"
+        },
+        {
+          "en": "7",
+          "hi": "7"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrogen-advanced_Q100",
+      "difficulty": "Hard",
+      "topic": "Chemistry Hydrogen Advanced",
+      "subtopic": "Analytical Problem Solving",
+      "question": {
+        "en": "In a Daniell galvanic cell with non-standard concentrations (dilution #580), 110 mL of 3 M solution is diluted to 30 mL. Calculate the final molarity.",
+        "hi": "अमानक सांद्रता वाले डेनियल गैल्वेनिक सेल (तनुकरण #580) में 3 M विलयन के 110 mL को 30 mL तक तनु किया जाता है। अंतिम मोलरता ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "12 M",
+          "hi": "12 M"
+        },
+        {
+          "en": "22 M",
+          "hi": "22 M"
+        },
+        {
+          "en": "10 M",
+          "hi": "10 M"
+        },
+        {
+          "en": "11 M",
+          "hi": "11 M"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrogen-advanced_Q101",
+      "difficulty": "Easy",
+      "question": {
+        "en": "Holding D2O molar mass constant, D2O moles grows by 15%. What percentage rise occurs in D2O sample mass?",
+        "hi": "D2O मोलर द्रव्यमान को नियत रखते हुए D2O मोल में 15% वृद्धि होने पर D2O नमूना द्रव्यमान में कितने प्रतिशत वृद्धि होगी?"
+      },
+      "options": [
+        {
+          "en": "15 %",
+          "hi": "15 %"
+        },
+        {
+          "en": "30 %",
+          "hi": "30 %"
+        },
+        {
+          "en": "25 %",
+          "hi": "25 %"
+        },
+        {
+          "en": "7 %",
+          "hi": "7 %"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrogen-advanced_Q102",
+      "difficulty": "Easy",
+      "question": {
+        "en": "Holding D2O molar mass constant, D2O moles grows by 25%. What percentage rise occurs in D2O sample mass?",
+        "hi": "D2O मोलर द्रव्यमान को नियत रखते हुए D2O मोल में 25% वृद्धि होने पर D2O नमूना द्रव्यमान में कितने प्रतिशत वृद्धि होगी?"
+      },
+      "options": [
+        {
+          "en": "35 %",
+          "hi": "35 %"
+        },
+        {
+          "en": "12 %",
+          "hi": "12 %"
+        },
+        {
+          "en": "25 %",
+          "hi": "25 %"
+        },
+        {
+          "en": "50 %",
+          "hi": "50 %"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrogen-advanced_Q103",
+      "difficulty": "Very Hard",
+      "topic": "Chemistry Hydrogen Advanced",
+      "subtopic": "Analytical Problem Solving",
+      "question": {
+        "en": "In a dilute aqueous non-electrolyte solution (case #581) following A + 2B → C, 5 mol of A reacts with 8 mol of B. How many moles of C are formed?",
+        "hi": "तनु जलीय अन-विद्युतअपघट्य विलयन (प्रकरण #581) में अभिक्रिया A + 2B → C के लिए 5 mol A की 8 mol B से अभिक्रिया कराने पर C के कितने मोल बनेंगे?"
+      },
+      "options": [
+        {
+          "en": "4 mol",
+          "hi": "4 mol"
+        },
+        {
+          "en": "5 mol",
+          "hi": "5 mol"
+        },
+        {
+          "en": "6 mol",
+          "hi": "6 mol"
+        },
+        {
+          "en": "13 mol",
+          "hi": "13 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrogen-advanced_Q104",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "State 1 has D2O moles=1 mol, D2O molar mass=1 g/mol; State 2 has 2 mol, 3 g/mol. Find D2O sample mass gain:",
+        "hi": "अवस्था 1 में D2O मोल=1 mol, D2O मोलर द्रव्यमान=1 g/mol तथा अवस्था 2 में 2 mol, 3 g/mol है। D2O नमूना द्रव्यमान में वृद्धि ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "100 g",
+          "hi": "100 g"
+        },
+        {
+          "en": "20 g",
+          "hi": "20 g"
+        },
+        {
+          "en": "40 g",
+          "hi": "40 g"
+        },
+        {
+          "en": "120 g",
+          "hi": "120 g"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrogen-advanced_Q105",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "State 1 has D2O moles=2 mol, D2O molar mass=1 g/mol; State 2 has 4 mol, 3 g/mol. Find D2O sample mass gain:",
+        "hi": "अवस्था 1 में D2O मोल=2 mol, D2O मोलर द्रव्यमान=1 g/mol तथा अवस्था 2 में 4 mol, 3 g/mol है। D2O नमूना द्रव्यमान में वृद्धि ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "80 g",
+          "hi": "80 g"
+        },
+        {
+          "en": "240 g",
+          "hi": "240 g"
+        },
+        {
+          "en": "200 g",
+          "hi": "200 g"
+        },
+        {
+          "en": "40 g",
+          "hi": "40 g"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrogen-advanced_Q106",
+      "difficulty": "Hard",
+      "topic": "Chemistry Hydrogen Advanced",
+      "subtopic": "Analytical Problem Solving",
+      "question": {
+        "en": "For an octahedral transition-metal complex (kinetics #582) with first-order half-life 16 min, calculate the time required for 87.5% completion.",
+        "hi": "अष्टफलकीय संक्रमण-धातु संकुल (बलगतिकी #582) में प्रथम कोटि अभिक्रिया की अर्ध-आयु 16 min है। 87.5% पूर्ण होने में लगा समय ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "47 min",
+          "hi": "47 min"
+        },
+        {
+          "en": "48 min",
+          "hi": "48 min"
+        },
+        {
+          "en": "16 min",
+          "hi": "16 min"
+        },
+        {
+          "en": "64 min",
+          "hi": "64 min"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrogen-advanced_Q107",
+      "difficulty": "Easy",
+      "question": {
+        "en": "Find D2O moles (n_D2O) when heavy water mass is 40 g and molar mass 20 is 20 g/mol:",
+        "hi": "जब भारी जल द्रव्यमान 40 g और मोलर द्रव्यमान 20 20 g/mol हो, तो D2O मोल (n_D2O) ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "3 mol",
+          "hi": "3 mol"
+        },
+        {
+          "en": "4 mol",
+          "hi": "4 mol"
+        },
+        {
+          "en": "1 mol",
+          "hi": "1 mol"
+        },
+        {
+          "en": "2 mol",
+          "hi": "2 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrogen-advanced_Q108",
+      "difficulty": "Easy",
+      "question": {
+        "en": "Find D2O moles (n_D2O) when heavy water mass is 60 g and molar mass 20 is 20 g/mol:",
+        "hi": "जब भारी जल द्रव्यमान 60 g और मोलर द्रव्यमान 20 20 g/mol हो, तो D2O मोल (n_D2O) ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "6 mol",
+          "hi": "6 mol"
+        },
+        {
+          "en": "2 mol",
+          "hi": "2 mol"
+        },
+        {
+          "en": "3 mol",
+          "hi": "3 mol"
+        },
+        {
+          "en": "4 mol",
+          "hi": "4 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrogen-advanced_Q109",
+      "difficulty": "Very Hard",
+      "topic": "Chemistry Hydrogen Advanced",
+      "subtopic": "Analytical Problem Solving",
+      "question": {
+        "en": "In a cubic crystal lattice with tetrahedral and octahedral voids (thermo #583), step enthalpies are ΔH₁ = 60 kJ, ΔH₂ = 55 kJ, and reverse step ΔH₃ = 8 kJ. Find ΔH_net = ΔH₁ + ΔH₂ − ΔH₃.",
+        "hi": "चतुष्फलकीय और अष्टफलकीय रिक्तियों वाले घनीय क्रिस्टल जालक (ऊष्मागतिकी #583) में पद एन्थैल्पी ΔH₁ = 60 kJ, ΔH₂ = 55 kJ तथा व्युत्क्रम पद ΔH₃ = 8 kJ हैं। ΔH_net = ΔH₁ + ΔH₂ − ΔH₃ ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "5 kJ",
+          "hi": "5 kJ"
+        },
+        {
+          "en": "112 kJ",
+          "hi": "112 kJ"
+        },
+        {
+          "en": "107 kJ",
+          "hi": "107 kJ"
+        },
+        {
+          "en": "123 kJ",
+          "hi": "123 kJ"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrogen-advanced_Q110",
+      "difficulty": "Easy",
+      "question": {
+        "en": "Calculate heavy water mass (m_d) required to produce D2O moles = 5 mol with molar mass 20 = 20 g/mol:",
+        "hi": "मोलर द्रव्यमान 20 = 20 g/mol के साथ D2O मोल = 5 mol प्राप्त करने के लिए आवश्यक भारी जल द्रव्यमान (m_d) ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "200 g",
+          "hi": "200 g"
+        },
+        {
+          "en": "98 g",
+          "hi": "98 g"
+        },
+        {
+          "en": "100 g",
+          "hi": "100 g"
+        },
+        {
+          "en": "102 g",
+          "hi": "102 g"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrogen-advanced_Q111",
+      "difficulty": "Easy",
+      "question": {
+        "en": "Calculate heavy water mass (m_d) required to produce D2O moles = 6 mol with molar mass 20 = 20 g/mol:",
+        "hi": "मोलर द्रव्यमान 20 = 20 g/mol के साथ D2O मोल = 6 mol प्राप्त करने के लिए आवश्यक भारी जल द्रव्यमान (m_d) ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "118 g",
+          "hi": "118 g"
+        },
+        {
+          "en": "120 g",
+          "hi": "120 g"
+        },
+        {
+          "en": "122 g",
+          "hi": "122 g"
+        },
+        {
+          "en": "240 g",
+          "hi": "240 g"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrogen-advanced_Q112",
+      "difficulty": "Hard",
+      "topic": "Chemistry Hydrogen Advanced",
+      "subtopic": "Analytical Problem Solving",
+      "question": {
+        "en": "In a Freundlich physisorption isotherm on activated charcoal (dilution #584), 110 mL of 7 M solution is diluted to 70 mL. Calculate the final molarity.",
+        "hi": "सक्रिय चारकोल पर फ्रॉयंडलिक भौतिक अधिशोषण समतापी (तनुकरण #584) में 7 M विलयन के 110 mL को 70 mL तक तनु किया जाता है। अंतिम मोलरता ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "12 M",
+          "hi": "12 M"
+        },
+        {
+          "en": "22 M",
+          "hi": "22 M"
+        },
+        {
+          "en": "10 M",
+          "hi": "10 M"
+        },
+        {
+          "en": "11 M",
+          "hi": "11 M"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrogen-advanced_Q113",
+      "difficulty": "Easy",
+      "question": {
+        "en": "For heavy water mass = 160 g and D2O moles = 8 mol, determine molar mass 20 (20):",
+        "hi": "भारी जल द्रव्यमान = 160 g और D2O मोल = 8 mol के लिए मोलर द्रव्यमान 20 (20) ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "20 g/mol",
+          "hi": "20 g/mol"
+        },
+        {
+          "en": "21 g/mol",
+          "hi": "21 g/mol"
+        },
+        {
+          "en": "40 g/mol",
+          "hi": "40 g/mol"
+        },
+        {
+          "en": "19 g/mol",
+          "hi": "19 g/mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrogen-advanced_Q114",
+      "difficulty": "Easy",
+      "question": {
+        "en": "For heavy water mass = 180 g and D2O moles = 9 mol, determine molar mass 20 (20):",
+        "hi": "भारी जल द्रव्यमान = 180 g और D2O मोल = 9 mol के लिए मोलर द्रव्यमान 20 (20) ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "21 g/mol",
+          "hi": "21 g/mol"
+        },
+        {
+          "en": "40 g/mol",
+          "hi": "40 g/mol"
+        },
+        {
+          "en": "19 g/mol",
+          "hi": "19 g/mol"
+        },
+        {
+          "en": "20 g/mol",
+          "hi": "20 g/mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrogen-advanced_Q115",
+      "difficulty": "Very Hard",
+      "topic": "Chemistry Hydrogen Advanced",
+      "subtopic": "Analytical Problem Solving",
+      "question": {
+        "en": "In an SN2 nucleophilic substitution of an alkyl halide (case #585) following A + 2B → C, 9 mol of A reacts with 16 mol of B. How many moles of C are formed?",
+        "hi": "ऐल्किल हैलाइड के SN2 नाभिकरागी प्रतिस्थापन (प्रकरण #585) में अभिक्रिया A + 2B → C के लिए 9 mol A की 16 mol B से अभिक्रिया कराने पर C के कितने मोल बनेंगे?"
+      },
+      "options": [
+        {
+          "en": "8 mol",
+          "hi": "8 mol"
+        },
+        {
+          "en": "9 mol",
+          "hi": "9 mol"
+        },
+        {
+          "en": "10 mol",
+          "hi": "10 mol"
+        },
+        {
+          "en": "25 mol",
+          "hi": "25 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrogen-advanced_Q116",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Initial D2O moles is 22 mol. If molar mass 20 increases 2-fold at constant heavy water mass, find new D2O moles:",
+        "hi": "प्रारंभिक D2O मोल 22 mol है। यदि नियत भारी जल द्रव्यमान पर मोलर द्रव्यमान 20 2 गुना हो जाए, तो नया D2O मोल ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "13 mol",
+          "hi": "13 mol"
+        },
+        {
+          "en": "22 mol",
+          "hi": "22 mol"
+        },
+        {
+          "en": "11 mol",
+          "hi": "11 mol"
+        },
+        {
+          "en": "44 mol",
+          "hi": "44 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrogen-advanced_Q117",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Initial D2O moles is 36 mol. If molar mass 20 increases 3-fold at constant heavy water mass, find new D2O moles:",
+        "hi": "प्रारंभिक D2O मोल 36 mol है। यदि नियत भारी जल द्रव्यमान पर मोलर द्रव्यमान 20 3 गुना हो जाए, तो नया D2O मोल ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "14 mol",
+          "hi": "14 mol"
+        },
+        {
+          "en": "24 mol",
+          "hi": "24 mol"
+        },
+        {
+          "en": "12 mol",
+          "hi": "12 mol"
+        },
+        {
+          "en": "108 mol",
+          "hi": "108 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrogen-advanced_Q118",
+      "difficulty": "Hard",
+      "topic": "Chemistry Hydrogen Advanced",
+      "subtopic": "Analytical Problem Solving",
+      "question": {
+        "en": "For an aldol condensation of an aliphatic aldehyde (kinetics #586) with first-order half-life 20 min, calculate the time required for 87.5% completion.",
+        "hi": "ऐलिफैटिक ऐल्डिहाइड के ऐल्डोल संघनन (बलगतिकी #586) में प्रथम कोटि अभिक्रिया की अर्ध-आयु 20 min है। 87.5% पूर्ण होने में लगा समय ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "59 min",
+          "hi": "59 min"
+        },
+        {
+          "en": "60 min",
+          "hi": "60 min"
+        },
+        {
+          "en": "20 min",
+          "hi": "20 min"
+        },
+        {
+          "en": "80 min",
+          "hi": "80 min"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrogen-advanced_Q119",
+      "difficulty": "Easy",
+      "question": {
+        "en": "Given D2O moles = 14 mol, what happens to D2O moles if heavy water mass becomes 2 times larger at fixed molar mass 20?",
+        "hi": "दिया गया D2O मोल = 14 mol है। नियत मोलर द्रव्यमान 20 पर भारी जल द्रव्यमान 2 गुना होने पर नया D2O मोल क्या होगा?"
+      },
+      "options": [
+        {
+          "en": "31 mol",
+          "hi": "31 mol"
+        },
+        {
+          "en": "14 mol",
+          "hi": "14 mol"
+        },
+        {
+          "en": "7 mol",
+          "hi": "7 mol"
+        },
+        {
+          "en": "28 mol",
+          "hi": "28 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrogen-advanced_Q120",
+      "difficulty": "Easy",
+      "question": {
+        "en": "Given D2O moles = 15 mol, what happens to D2O moles if heavy water mass becomes 3 times larger at fixed molar mass 20?",
+        "hi": "दिया गया D2O मोल = 15 mol है। नियत मोलर द्रव्यमान 20 पर भारी जल द्रव्यमान 3 गुना होने पर नया D2O मोल क्या होगा?"
+      },
+      "options": [
+        {
+          "en": "15 mol",
+          "hi": "15 mol"
+        },
+        {
+          "en": "5 mol",
+          "hi": "5 mol"
+        },
+        {
+          "en": "45 mol",
+          "hi": "45 mol"
+        },
+        {
+          "en": "48 mol",
+          "hi": "48 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrogen-advanced_Q121",
+      "difficulty": "Very Hard",
+      "topic": "Chemistry Hydrogen Advanced",
+      "subtopic": "Analytical Problem Solving",
+      "question": {
+        "en": "In a xenon fluorides hydrolysis pathway (thermo #587), step enthalpies are ΔH₁ = 100 kJ, ΔH₂ = 55 kJ, and reverse step ΔH₃ = 8 kJ. Find ΔH_net = ΔH₁ + ΔH₂ − ΔH₃.",
+        "hi": "जीनॉन फ्लोराइड के जल-अपघटन मार्ग (ऊष्मागतिकी #587) में पद एन्थैल्पी ΔH₁ = 100 kJ, ΔH₂ = 55 kJ तथा व्युत्क्रम पद ΔH₃ = 8 kJ हैं। ΔH_net = ΔH₁ + ΔH₂ − ΔH₃ ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "45 kJ",
+          "hi": "45 kJ"
+        },
+        {
+          "en": "152 kJ",
+          "hi": "152 kJ"
+        },
+        {
+          "en": "147 kJ",
+          "hi": "147 kJ"
+        },
+        {
+          "en": "163 kJ",
+          "hi": "163 kJ"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrogen-advanced_Q122",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "When heavy water mass doubles from 40 g to 80 g at molar mass 20=20 g/mol, find the rise in D2O moles:",
+        "hi": "मोलर द्रव्यमान 20=20 g/mol पर भारी जल द्रव्यमान के 40 g से 80 g तक दोगुना होने पर D2O मोल में वृद्धि ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "4 mol",
+          "hi": "4 mol"
+        },
+        {
+          "en": "1 mol",
+          "hi": "1 mol"
+        },
+        {
+          "en": "3 mol",
+          "hi": "3 mol"
+        },
+        {
+          "en": "2 mol",
+          "hi": "2 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrogen-advanced_Q123",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "When heavy water mass doubles from 60 g to 120 g at molar mass 20=20 g/mol, find the rise in D2O moles:",
+        "hi": "मोलर द्रव्यमान 20=20 g/mol पर भारी जल द्रव्यमान के 60 g से 120 g तक दोगुना होने पर D2O मोल में वृद्धि ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "5 mol",
+          "hi": "5 mol"
+        },
+        {
+          "en": "1 mol",
+          "hi": "1 mol"
+        },
+        {
+          "en": "3 mol",
+          "hi": "3 mol"
+        },
+        {
+          "en": "6 mol",
+          "hi": "6 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrogen-advanced_Q124",
+      "difficulty": "Hard",
+      "topic": "Chemistry Hydrogen Advanced",
+      "subtopic": "Analytical Problem Solving",
+      "question": {
+        "en": "In a zone-refining metallurgical purification step (dilution #588), 110 mL of 11 M solution is diluted to 110 mL. Calculate the final molarity.",
+        "hi": "क्षेत्र परिष्करण धातुकर्म शुद्धिकरण चरण (तनुकरण #588) में 11 M विलयन के 110 mL को 110 mL तक तनु किया जाता है। अंतिम मोलरता ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "12 M",
+          "hi": "12 M"
+        },
+        {
+          "en": "22 M",
+          "hi": "22 M"
+        },
+        {
+          "en": "10 M",
+          "hi": "10 M"
+        },
+        {
+          "en": "11 M",
+          "hi": "11 M"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrogen-advanced_Q125",
+      "difficulty": "Easy",
+      "question": {
+        "en": "Calculate hydrogen gas moles (n_H2) when NaH moles hydrolyzed is 3 mol and H2 per NaH is 1:",
+        "hi": "जब जल-अपघटित NaH मोल 3 mol और प्रति NaH उत्पन्न H2 1 हो, तो हाइड्रोजन गैस मोल (n_H2) की गणना कीजिए:"
+      },
+      "options": [
+        {
+          "en": "6 mol",
+          "hi": "6 mol"
+        },
+        {
+          "en": "5 mol",
+          "hi": "5 mol"
+        },
+        {
+          "en": "3 mol",
+          "hi": "3 mol"
+        },
+        {
+          "en": "4 mol",
+          "hi": "4 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrogen-advanced_Q126",
+      "difficulty": "Easy",
+      "question": {
+        "en": "Calculate hydrogen gas moles (n_H2) when NaH moles hydrolyzed is 4 mol and H2 per NaH is 1:",
+        "hi": "जब जल-अपघटित NaH मोल 4 mol और प्रति NaH उत्पन्न H2 1 हो, तो हाइड्रोजन गैस मोल (n_H2) की गणना कीजिए:"
+      },
+      "options": [
+        {
+          "en": "6 mol",
+          "hi": "6 mol"
+        },
+        {
+          "en": "4 mol",
+          "hi": "4 mol"
+        },
+        {
+          "en": "5 mol",
+          "hi": "5 mol"
+        },
+        {
+          "en": "8 mol",
+          "hi": "8 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrogen-advanced_Q127",
+      "difficulty": "Very Hard",
+      "topic": "Chemistry Hydrogen Advanced",
+      "subtopic": "Analytical Problem Solving",
+      "question": {
+        "en": "In an ideal gas sample at STP (case #589) following A + 2B → C, 13 mol of A reacts with 24 mol of B. How many moles of C are formed?",
+        "hi": "STP पर एक आदर्श गैस नमूने (प्रकरण #589) में अभिक्रिया A + 2B → C के लिए 13 mol A की 24 mol B से अभिक्रिया कराने पर C के कितने मोल बनेंगे?"
+      },
+      "options": [
+        {
+          "en": "12 mol",
+          "hi": "12 mol"
+        },
+        {
+          "en": "13 mol",
+          "hi": "13 mol"
+        },
+        {
+          "en": "14 mol",
+          "hi": "14 mol"
+        },
+        {
+          "en": "37 mol",
+          "hi": "37 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrogen-advanced_Q128",
+      "difficulty": "Easy",
+      "question": {
+        "en": "What NaH moles hydrolyzed (n_NaH) yields hydrogen gas moles of 6 mol if H2 per NaH is 1?",
+        "hi": "यदि प्रति NaH उत्पन्न H2 1 हो, तो 6 mol हाइड्रोजन गैस मोल प्राप्त करने के लिए जल-अपघटित NaH मोल (n_NaH) क्या होगा?"
+      },
+      "options": [
+        {
+          "en": "5 mol",
+          "hi": "5 mol"
+        },
+        {
+          "en": "6 mol",
+          "hi": "6 mol"
+        },
+        {
+          "en": "7 mol",
+          "hi": "7 mol"
+        },
+        {
+          "en": "8 mol",
+          "hi": "8 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrogen-advanced_Q129",
+      "difficulty": "Easy",
+      "question": {
+        "en": "What NaH moles hydrolyzed (n_NaH) yields hydrogen gas moles of 7 mol if H2 per NaH is 1?",
+        "hi": "यदि प्रति NaH उत्पन्न H2 1 हो, तो 7 mol हाइड्रोजन गैस मोल प्राप्त करने के लिए जल-अपघटित NaH मोल (n_NaH) क्या होगा?"
+      },
+      "options": [
+        {
+          "en": "6 mol",
+          "hi": "6 mol"
+        },
+        {
+          "en": "7 mol",
+          "hi": "7 mol"
+        },
+        {
+          "en": "8 mol",
+          "hi": "8 mol"
+        },
+        {
+          "en": "9 mol",
+          "hi": "9 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrogen-advanced_Q130",
+      "difficulty": "Hard",
+      "topic": "Chemistry Hydrogen Advanced",
+      "subtopic": "Analytical Problem Solving",
+      "question": {
+        "en": "For a buffer solution of weak acid and conjugate base (kinetics #590) with first-order half-life 24 min, calculate the time required for 87.5% completion.",
+        "hi": "दुर्बल अम्ल और संयुग्मी क्षार के बफर विलयन (बलगतिकी #590) में प्रथम कोटि अभिक्रिया की अर्ध-आयु 24 min है। 87.5% पूर्ण होने में लगा समय ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "71 min",
+          "hi": "71 min"
+        },
+        {
+          "en": "72 min",
+          "hi": "72 min"
+        },
+        {
+          "en": "24 min",
+          "hi": "24 min"
+        },
+        {
+          "en": "96 min",
+          "hi": "96 min"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrogen-advanced_Q131",
+      "difficulty": "Easy",
+      "question": {
+        "en": "Determine H2 per NaH (1) needed for hydrogen gas moles = 9 mol at NaH moles hydrolyzed = 9 mol:",
+        "hi": "जल-अपघटित NaH मोल = 9 mol पर हाइड्रोजन गैस मोल = 9 mol के लिए आवश्यक प्रति NaH उत्पन्न H2 (1) ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "1",
+          "hi": "1"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "0",
+          "hi": "0"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrogen-advanced_Q132",
+      "difficulty": "Easy",
+      "question": {
+        "en": "Determine H2 per NaH (1) needed for hydrogen gas moles = 10 mol at NaH moles hydrolyzed = 10 mol:",
+        "hi": "जल-अपघटित NaH मोल = 10 mol पर हाइड्रोजन गैस मोल = 10 mol के लिए आवश्यक प्रति NaH उत्पन्न H2 (1) ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "1",
+          "hi": "1"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "0",
+          "hi": "0"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrogen-advanced_Q133",
+      "difficulty": "Very Hard",
+      "topic": "Chemistry Hydrogen Advanced",
+      "subtopic": "Analytical Problem Solving",
+      "question": {
+        "en": "In a first-order decomposition reaction in a closed vessel (thermo #591), step enthalpies are ΔH₁ = 140 kJ, ΔH₂ = 55 kJ, and reverse step ΔH₃ = 8 kJ. Find ΔH_net = ΔH₁ + ΔH₂ − ΔH₃.",
+        "hi": "बंद पात्र में प्रथम कोटि अपघटन अभिक्रिया (ऊष्मागतिकी #591) में पद एन्थैल्पी ΔH₁ = 140 kJ, ΔH₂ = 55 kJ तथा व्युत्क्रम पद ΔH₃ = 8 kJ हैं। ΔH_net = ΔH₁ + ΔH₂ − ΔH₃ ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "85 kJ",
+          "hi": "85 kJ"
+        },
+        {
+          "en": "192 kJ",
+          "hi": "192 kJ"
+        },
+        {
+          "en": "187 kJ",
+          "hi": "187 kJ"
+        },
+        {
+          "en": "203 kJ",
+          "hi": "203 kJ"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrogen-advanced_Q134",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Find the change in hydrogen gas moles when NaH moles hydrolyzed rises from 12 mol to 14 mol at H2 per NaH = 1:",
+        "hi": "प्रति NaH उत्पन्न H2 = 1 पर जल-अपघटित NaH मोल के 12 mol से 14 mol तक बढ़ने पर हाइड्रोजन गैस मोल में परिवर्तन ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "2 mol",
+          "hi": "2 mol"
+        },
+        {
+          "en": "1 mol",
+          "hi": "1 mol"
+        },
+        {
+          "en": "3 mol",
+          "hi": "3 mol"
+        },
+        {
+          "en": "4 mol",
+          "hi": "4 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrogen-advanced_Q135",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Find the change in hydrogen gas moles when NaH moles hydrolyzed rises from 13 mol to 15 mol at H2 per NaH = 1:",
+        "hi": "प्रति NaH उत्पन्न H2 = 1 पर जल-अपघटित NaH मोल के 13 mol से 15 mol तक बढ़ने पर हाइड्रोजन गैस मोल में परिवर्तन ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "1 mol",
+          "hi": "1 mol"
+        },
+        {
+          "en": "3 mol",
+          "hi": "3 mol"
+        },
+        {
+          "en": "4 mol",
+          "hi": "4 mol"
+        },
+        {
+          "en": "2 mol",
+          "hi": "2 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrogen-advanced_Q136",
+      "difficulty": "Hard",
+      "topic": "Chemistry Hydrogen Advanced",
+      "subtopic": "Analytical Problem Solving",
+      "question": {
+        "en": "In a Daniell galvanic cell with non-standard concentrations (dilution #592), 110 mL of 15 M solution is diluted to 150 mL. Calculate the final molarity.",
+        "hi": "अमानक सांद्रता वाले डेनियल गैल्वेनिक सेल (तनुकरण #592) में 15 M विलयन के 110 mL को 150 mL तक तनु किया जाता है। अंतिम मोलरता ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "12 M",
+          "hi": "12 M"
+        },
+        {
+          "en": "22 M",
+          "hi": "22 M"
+        },
+        {
+          "en": "10 M",
+          "hi": "10 M"
+        },
+        {
+          "en": "11 M",
+          "hi": "11 M"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrogen-advanced_Q137",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Two setups have NaH moles hydrolyzed values 15 mol and 16 mol with common H2 per NaH 1. Find total hydrogen gas moles:",
+        "hi": "दो व्यवस्थाओं में जल-अपघटित NaH मोल के मान 15 mol और 16 mol तथा उभयनिष्ठ प्रति NaH उत्पन्न H2 1 है। कुल हाइड्रोजन गैस मोल ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "31 mol",
+          "hi": "31 mol"
+        },
+        {
+          "en": "15 mol",
+          "hi": "15 mol"
+        },
+        {
+          "en": "16 mol",
+          "hi": "16 mol"
+        },
+        {
+          "en": "32 mol",
+          "hi": "32 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrogen-advanced_Q138",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Two setups have NaH moles hydrolyzed values 16 mol and 17 mol with common H2 per NaH 1. Find total hydrogen gas moles:",
+        "hi": "दो व्यवस्थाओं में जल-अपघटित NaH मोल के मान 16 mol और 17 mol तथा उभयनिष्ठ प्रति NaH उत्पन्न H2 1 है। कुल हाइड्रोजन गैस मोल ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "33 mol",
+          "hi": "33 mol"
+        },
+        {
+          "en": "16 mol",
+          "hi": "16 mol"
+        },
+        {
+          "en": "17 mol",
+          "hi": "17 mol"
+        },
+        {
+          "en": "34 mol",
+          "hi": "34 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrogen-advanced_Q139",
+      "difficulty": "Very Hard",
+      "topic": "Chemistry Hydrogen Advanced",
+      "subtopic": "Analytical Problem Solving",
+      "question": {
+        "en": "In a dilute aqueous non-electrolyte solution (case #593) following A + 2B → C, 17 mol of A reacts with 32 mol of B. How many moles of C are formed?",
+        "hi": "तनु जलीय अन-विद्युतअपघट्य विलयन (प्रकरण #593) में अभिक्रिया A + 2B → C के लिए 17 mol A की 32 mol B से अभिक्रिया कराने पर C के कितने मोल बनेंगे?"
+      },
+      "options": [
+        {
+          "en": "16 mol",
+          "hi": "16 mol"
+        },
+        {
+          "en": "17 mol",
+          "hi": "17 mol"
+        },
+        {
+          "en": "18 mol",
+          "hi": "18 mol"
+        },
+        {
+          "en": "49 mol",
+          "hi": "49 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrogen-advanced_Q140",
+      "difficulty": "Easy",
+      "question": {
+        "en": "If NaH moles hydrolyzed is scaled by 2 and H2 per NaH by 3, by what factor does hydrogen gas moles multiply?",
+        "hi": "यदि जल-अपघटित NaH मोल को 2 गुना और प्रति NaH उत्पन्न H2 को 3 गुना कर दिया जाए, तो हाइड्रोजन गैस मोल कितने गुना हो जाएगा?"
+      },
+      "options": [
+        {
+          "en": "7",
+          "hi": "7"
+        },
+        {
+          "en": "8",
+          "hi": "8"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrogen-advanced_Q141",
+      "difficulty": "Easy",
+      "question": {
+        "en": "If NaH moles hydrolyzed is scaled by 3 and H2 per NaH by 4, by what factor does hydrogen gas moles multiply?",
+        "hi": "यदि जल-अपघटित NaH मोल को 3 गुना और प्रति NaH उत्पन्न H2 को 4 गुना कर दिया जाए, तो हाइड्रोजन गैस मोल कितने गुना हो जाएगा?"
+      },
+      "options": [
+        {
+          "en": "11",
+          "hi": "11"
+        },
+        {
+          "en": "12",
+          "hi": "12"
+        },
+        {
+          "en": "7",
+          "hi": "7"
+        },
+        {
+          "en": "13",
+          "hi": "13"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrogen-advanced_Q142",
+      "difficulty": "Hard",
+      "topic": "Chemistry Hydrogen Advanced",
+      "subtopic": "Analytical Problem Solving",
+      "question": {
+        "en": "For an octahedral transition-metal complex (kinetics #594) with first-order half-life 28 min, calculate the time required for 87.5% completion.",
+        "hi": "अष्टफलकीय संक्रमण-धातु संकुल (बलगतिकी #594) में प्रथम कोटि अभिक्रिया की अर्ध-आयु 28 min है। 87.5% पूर्ण होने में लगा समय ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "83 min",
+          "hi": "83 min"
+        },
+        {
+          "en": "84 min",
+          "hi": "84 min"
+        },
+        {
+          "en": "28 min",
+          "hi": "28 min"
+        },
+        {
+          "en": "112 min",
+          "hi": "112 min"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrogen-advanced_Q143",
+      "difficulty": "Easy",
+      "question": {
+        "en": "Holding H2 per NaH constant, NaH moles hydrolyzed grows by 15%. What percentage rise occurs in hydrogen gas moles?",
+        "hi": "प्रति NaH उत्पन्न H2 को नियत रखते हुए जल-अपघटित NaH मोल में 15% वृद्धि होने पर हाइड्रोजन गैस मोल में कितने प्रतिशत वृद्धि होगी?"
+      },
+      "options": [
+        {
+          "en": "25 %",
+          "hi": "25 %"
+        },
+        {
+          "en": "7 %",
+          "hi": "7 %"
+        },
+        {
+          "en": "15 %",
+          "hi": "15 %"
+        },
+        {
+          "en": "30 %",
+          "hi": "30 %"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrogen-advanced_Q144",
+      "difficulty": "Easy",
+      "question": {
+        "en": "Holding H2 per NaH constant, NaH moles hydrolyzed grows by 25%. What percentage rise occurs in hydrogen gas moles?",
+        "hi": "प्रति NaH उत्पन्न H2 को नियत रखते हुए जल-अपघटित NaH मोल में 25% वृद्धि होने पर हाइड्रोजन गैस मोल में कितने प्रतिशत वृद्धि होगी?"
+      },
+      "options": [
+        {
+          "en": "50 %",
+          "hi": "50 %"
+        },
+        {
+          "en": "35 %",
+          "hi": "35 %"
+        },
+        {
+          "en": "12 %",
+          "hi": "12 %"
+        },
+        {
+          "en": "25 %",
+          "hi": "25 %"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrogen-advanced_Q145",
+      "difficulty": "Very Hard",
+      "topic": "Chemistry Hydrogen Advanced",
+      "subtopic": "Analytical Problem Solving",
+      "question": {
+        "en": "In a cubic crystal lattice with tetrahedral and octahedral voids (thermo #595), step enthalpies are ΔH₁ = 180 kJ, ΔH₂ = 55 kJ, and reverse step ΔH₃ = 8 kJ. Find ΔH_net = ΔH₁ + ΔH₂ − ΔH₃.",
+        "hi": "चतुष्फलकीय और अष्टफलकीय रिक्तियों वाले घनीय क्रिस्टल जालक (ऊष्मागतिकी #595) में पद एन्थैल्पी ΔH₁ = 180 kJ, ΔH₂ = 55 kJ तथा व्युत्क्रम पद ΔH₃ = 8 kJ हैं। ΔH_net = ΔH₁ + ΔH₂ − ΔH₃ ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "125 kJ",
+          "hi": "125 kJ"
+        },
+        {
+          "en": "232 kJ",
+          "hi": "232 kJ"
+        },
+        {
+          "en": "227 kJ",
+          "hi": "227 kJ"
+        },
+        {
+          "en": "243 kJ",
+          "hi": "243 kJ"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrogen-advanced_Q146",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "State 1 has NaH moles hydrolyzed=3 mol, H2 per NaH=1; State 2 has 6 mol, 3. Find hydrogen gas moles gain:",
+        "hi": "अवस्था 1 में जल-अपघटित NaH मोल=3 mol, प्रति NaH उत्पन्न H2=1 तथा अवस्था 2 में 6 mol, 3 है। हाइड्रोजन गैस मोल में वृद्धि ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "18 mol",
+          "hi": "18 mol"
+        },
+        {
+          "en": "15 mol",
+          "hi": "15 mol"
+        },
+        {
+          "en": "3 mol",
+          "hi": "3 mol"
+        },
+        {
+          "en": "6 mol",
+          "hi": "6 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrogen-advanced_Q147",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "State 1 has NaH moles hydrolyzed=4 mol, H2 per NaH=1; State 2 has 8 mol, 3. Find hydrogen gas moles gain:",
+        "hi": "अवस्था 1 में जल-अपघटित NaH मोल=4 mol, प्रति NaH उत्पन्न H2=1 तथा अवस्था 2 में 8 mol, 3 है। हाइड्रोजन गैस मोल में वृद्धि ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "24 mol",
+          "hi": "24 mol"
+        },
+        {
+          "en": "20 mol",
+          "hi": "20 mol"
+        },
+        {
+          "en": "4 mol",
+          "hi": "4 mol"
+        },
+        {
+          "en": "8 mol",
+          "hi": "8 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrogen-advanced_Q148",
+      "difficulty": "Hard",
+      "topic": "Chemistry Hydrogen Advanced",
+      "subtopic": "Analytical Problem Solving",
+      "question": {
+        "en": "In a Freundlich physisorption isotherm on activated charcoal (dilution #596), 120 mL of 2 M solution is diluted to 20 mL. Calculate the final molarity.",
+        "hi": "सक्रिय चारकोल पर फ्रॉयंडलिक भौतिक अधिशोषण समतापी (तनुकरण #596) में 2 M विलयन के 120 mL को 20 mL तक तनु किया जाता है। अंतिम मोलरता ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "13 M",
+          "hi": "13 M"
+        },
+        {
+          "en": "24 M",
+          "hi": "24 M"
+        },
+        {
+          "en": "11 M",
+          "hi": "11 M"
+        },
+        {
+          "en": "12 M",
+          "hi": "12 M"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrogen-advanced_Q149",
+      "difficulty": "Easy",
+      "question": {
+        "en": "Calculate H2 moles evolved (n_H2_c) when CaH2 moles reacted is 1 mol and H2 per CaH2 is 1 :",
+        "hi": "जब अभिकृत CaH2 मोल 1 mol और प्रति CaH2 उत्पन्न H2 1  हो, तो उत्सर्जित H2 मोल (n_H2_c) की गणना कीजिए:"
+      },
+      "options": [
+        {
+          "en": "3 mol",
+          "hi": "3 mol"
+        },
+        {
+          "en": "1 mol",
+          "hi": "1 mol"
+        },
+        {
+          "en": "2 mol",
+          "hi": "2 mol"
+        },
+        {
+          "en": "4 mol",
+          "hi": "4 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrogen-advanced_Q150",
+      "difficulty": "Easy",
+      "question": {
+        "en": "Calculate H2 moles evolved (n_H2_c) when CaH2 moles reacted is 2 mol and H2 per CaH2 is 1 :",
+        "hi": "जब अभिकृत CaH2 मोल 2 mol और प्रति CaH2 उत्पन्न H2 1  हो, तो उत्सर्जित H2 मोल (n_H2_c) की गणना कीजिए:"
+      },
+      "options": [
+        {
+          "en": "5 mol",
+          "hi": "5 mol"
+        },
+        {
+          "en": "4 mol",
+          "hi": "4 mol"
+        },
+        {
+          "en": "6 mol",
+          "hi": "6 mol"
+        },
+        {
+          "en": "8 mol",
+          "hi": "8 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrogen-advanced_Q151",
+      "difficulty": "Very Hard",
+      "question": {
+        "en": "Identify the Electron-deficient covalent hydride among the following:",
+        "hi": "निम्नलिखित में से Electron-deficient covalent hydride की पहचान कीजिए:"
+      },
+      "options": [
+        {
+          "en": "NH₃",
+          "hi": "NH₃"
+        },
+        {
+          "en": "NaH",
+          "hi": "NaH"
+        },
+        {
+          "en": "CH₄",
+          "hi": "CH₄"
+        },
+        {
+          "en": "B₂H₆ (diborane)",
+          "hi": "B₂H₆ (diborane)"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrogen-advanced_Q152",
+      "difficulty": "Very Hard",
+      "topic": "Chemistry Hydrogen Advanced",
+      "subtopic": "Analytical Problem Solving",
+      "question": {
+        "en": "In an SN2 nucleophilic substitution of an alkyl halide (case #597) following A + 2B → C, 4 mol of A reacts with 6 mol of B. How many moles of C are formed?",
+        "hi": "ऐल्किल हैलाइड के SN2 नाभिकरागी प्रतिस्थापन (प्रकरण #597) में अभिक्रिया A + 2B → C के लिए 4 mol A की 6 mol B से अभिक्रिया कराने पर C के कितने मोल बनेंगे?"
+      },
+      "options": [
+        {
+          "en": "3 mol",
+          "hi": "3 mol"
+        },
+        {
+          "en": "4 mol",
+          "hi": "4 mol"
+        },
+        {
+          "en": "5 mol",
+          "hi": "5 mol"
+        },
+        {
+          "en": "10 mol",
+          "hi": "10 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrogen-advanced_Q153",
+      "difficulty": "Easy",
+      "question": {
+        "en": "What CaH2 moles reacted (n_CaH2) yields H2 moles evolved of 8 mol if H2 per CaH2 is 1?",
+        "hi": "यदि प्रति CaH2 उत्पन्न H2 1 हो, तो 8 mol उत्सर्जित H2 मोल प्राप्त करने के लिए अभिकृत CaH2 मोल (n_CaH2) क्या होगा?"
+      },
+      "options": [
+        {
+          "en": "4 mol",
+          "hi": "4 mol"
+        },
+        {
+          "en": "5 mol",
+          "hi": "5 mol"
+        },
+        {
+          "en": "6 mol",
+          "hi": "6 mol"
+        },
+        {
+          "en": "3 mol",
+          "hi": "3 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrogen-advanced_Q154",
+      "difficulty": "Easy",
+      "question": {
+        "en": "What CaH2 moles reacted (n_CaH2) yields H2 moles evolved of 10 mol if H2 per CaH2 is 1?",
+        "hi": "यदि प्रति CaH2 उत्पन्न H2 1 हो, तो 10 mol उत्सर्जित H2 मोल प्राप्त करने के लिए अभिकृत CaH2 मोल (n_CaH2) क्या होगा?"
+      },
+      "options": [
+        {
+          "en": "6 mol",
+          "hi": "6 mol"
+        },
+        {
+          "en": "7 mol",
+          "hi": "7 mol"
+        },
+        {
+          "en": "4 mol",
+          "hi": "4 mol"
+        },
+        {
+          "en": "5 mol",
+          "hi": "5 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrogen-advanced_Q155",
+      "difficulty": "Hard",
+      "topic": "Chemistry Hydrogen Advanced",
+      "subtopic": "Analytical Problem Solving",
+      "question": {
+        "en": "For an aldol condensation of an aliphatic aldehyde (kinetics #598) with first-order half-life 16 min, calculate the time required for 87.5% completion.",
+        "hi": "ऐलिफैटिक ऐल्डिहाइड के ऐल्डोल संघनन (बलगतिकी #598) में प्रथम कोटि अभिक्रिया की अर्ध-आयु 16 min है। 87.5% पूर्ण होने में लगा समय ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "47 min",
+          "hi": "47 min"
+        },
+        {
+          "en": "48 min",
+          "hi": "48 min"
+        },
+        {
+          "en": "16 min",
+          "hi": "16 min"
+        },
+        {
+          "en": "64 min",
+          "hi": "64 min"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrogen-advanced_Q156",
+      "difficulty": "Easy",
+      "question": {
+        "en": "Determine H2 per CaH2 (2) needed for H2 moles evolved = 14 mol at CaH2 moles reacted = 7 mol:",
+        "hi": "अभिकृत CaH2 मोल = 7 mol पर उत्सर्जित H2 मोल = 14 mol के लिए आवश्यक प्रति CaH2 उत्पन्न H2 (2) ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "0",
+          "hi": "0"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrogen-advanced_Q157",
+      "difficulty": "Easy",
+      "question": {
+        "en": "Determine H2 per CaH2 (2) needed for H2 moles evolved = 16 mol at CaH2 moles reacted = 8 mol:",
+        "hi": "अभिकृत CaH2 मोल = 8 mol पर उत्सर्जित H2 मोल = 16 mol के लिए आवश्यक प्रति CaH2 उत्पन्न H2 (2) ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "0",
+          "hi": "0"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrogen-advanced_Q158",
+      "difficulty": "Very Hard",
+      "topic": "Chemistry Hydrogen Advanced",
+      "subtopic": "Analytical Problem Solving",
+      "question": {
+        "en": "In a xenon fluorides hydrolysis pathway (thermo #599), step enthalpies are ΔH₁ = 50 kJ, ΔH₂ = 60 kJ, and reverse step ΔH₃ = 8 kJ. Find ΔH_net = ΔH₁ + ΔH₂ − ΔH₃.",
+        "hi": "जीनॉन फ्लोराइड के जल-अपघटन मार्ग (ऊष्मागतिकी #599) में पद एन्थैल्पी ΔH₁ = 50 kJ, ΔH₂ = 60 kJ तथा व्युत्क्रम पद ΔH₃ = 8 kJ हैं। ΔH_net = ΔH₁ + ΔH₂ − ΔH₃ ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "-10 kJ",
+          "hi": "-10 kJ"
+        },
+        {
+          "en": "107 kJ",
+          "hi": "107 kJ"
+        },
+        {
+          "en": "102 kJ",
+          "hi": "102 kJ"
+        },
+        {
+          "en": "118 kJ",
+          "hi": "118 kJ"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrogen-advanced_Q159",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Find the change in H2 moles evolved when CaH2 moles reacted rises from 10 mol to 12 mol at H2 per CaH2 = 1:",
+        "hi": "प्रति CaH2 उत्पन्न H2 = 1 पर अभिकृत CaH2 मोल के 10 mol से 12 mol तक बढ़ने पर उत्सर्जित H2 मोल में परिवर्तन ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "6 mol",
+          "hi": "6 mol"
+        },
+        {
+          "en": "8 mol",
+          "hi": "8 mol"
+        },
+        {
+          "en": "4 mol",
+          "hi": "4 mol"
+        },
+        {
+          "en": "2 mol",
+          "hi": "2 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrogen-advanced_Q160",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Find the change in H2 moles evolved when CaH2 moles reacted rises from 11 mol to 13 mol at H2 per CaH2 = 1:",
+        "hi": "प्रति CaH2 उत्पन्न H2 = 1 पर अभिकृत CaH2 मोल के 11 mol से 13 mol तक बढ़ने पर उत्सर्जित H2 मोल में परिवर्तन ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "6 mol",
+          "hi": "6 mol"
+        },
+        {
+          "en": "8 mol",
+          "hi": "8 mol"
+        },
+        {
+          "en": "4 mol",
+          "hi": "4 mol"
+        },
+        {
+          "en": "2 mol",
+          "hi": "2 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrogen-advanced_Q161",
+      "difficulty": "Hard",
+      "topic": "Chemistry Hydrogen Advanced",
+      "subtopic": "Analytical Problem Solving",
+      "question": {
+        "en": "In a zone-refining metallurgical purification step (dilution #600), 120 mL of 6 M solution is diluted to 60 mL. Calculate the final molarity.",
+        "hi": "क्षेत्र परिष्करण धातुकर्म शुद्धिकरण चरण (तनुकरण #600) में 6 M विलयन के 120 mL को 60 mL तक तनु किया जाता है। अंतिम मोलरता ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "13 M",
+          "hi": "13 M"
+        },
+        {
+          "en": "24 M",
+          "hi": "24 M"
+        },
+        {
+          "en": "11 M",
+          "hi": "11 M"
+        },
+        {
+          "en": "12 M",
+          "hi": "12 M"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrogen-advanced_Q162",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Two setups have CaH2 moles reacted values 13 mol and 14 mol with common H2 per CaH2 1. Find total H2 moles evolved:",
+        "hi": "दो व्यवस्थाओं में अभिकृत CaH2 मोल के मान 13 mol और 14 mol तथा उभयनिष्ठ प्रति CaH2 उत्पन्न H2 1 है। कुल उत्सर्जित H2 मोल ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "26 mol",
+          "hi": "26 mol"
+        },
+        {
+          "en": "28 mol",
+          "hi": "28 mol"
+        },
+        {
+          "en": "56 mol",
+          "hi": "56 mol"
+        },
+        {
+          "en": "54 mol",
+          "hi": "54 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrogen-advanced_Q163",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Two setups have CaH2 moles reacted values 14 mol and 15 mol with common H2 per CaH2 1. Find total H2 moles evolved:",
+        "hi": "दो व्यवस्थाओं में अभिकृत CaH2 मोल के मान 14 mol और 15 mol तथा उभयनिष्ठ प्रति CaH2 उत्पन्न H2 1 है। कुल उत्सर्जित H2 मोल ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "30 mol",
+          "hi": "30 mol"
+        },
+        {
+          "en": "60 mol",
+          "hi": "60 mol"
+        },
+        {
+          "en": "58 mol",
+          "hi": "58 mol"
+        },
+        {
+          "en": "28 mol",
+          "hi": "28 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrogen-advanced_Q164",
+      "difficulty": "Very Hard",
+      "topic": "Chemistry Hydrogen Advanced",
+      "subtopic": "Analytical Problem Solving",
+      "question": {
+        "en": "In an ideal gas sample at STP (case #601) following A + 2B → C, 8 mol of A reacts with 14 mol of B. How many moles of C are formed?",
+        "hi": "STP पर एक आदर्श गैस नमूने (प्रकरण #601) में अभिक्रिया A + 2B → C के लिए 8 mol A की 14 mol B से अभिक्रिया कराने पर C के कितने मोल बनेंगे?"
+      },
+      "options": [
+        {
+          "en": "7 mol",
+          "hi": "7 mol"
+        },
+        {
+          "en": "8 mol",
+          "hi": "8 mol"
+        },
+        {
+          "en": "9 mol",
+          "hi": "9 mol"
+        },
+        {
+          "en": "22 mol",
+          "hi": "22 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrogen-advanced_Q165",
+      "difficulty": "Easy",
+      "question": {
+        "en": "If CaH2 moles reacted is scaled by 2 and H2 per CaH2 by 3, by what factor does H2 moles evolved multiply?",
+        "hi": "यदि अभिकृत CaH2 मोल को 2 गुना और प्रति CaH2 उत्पन्न H2 को 3 गुना कर दिया जाए, तो उत्सर्जित H2 मोल कितने गुना हो जाएगा?"
+      },
+      "options": [
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "7",
+          "hi": "7"
+        },
+        {
+          "en": "8",
+          "hi": "8"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrogen-advanced_Q166",
+      "difficulty": "Easy",
+      "question": {
+        "en": "If CaH2 moles reacted is scaled by 3 and H2 per CaH2 by 4, by what factor does H2 moles evolved multiply?",
+        "hi": "यदि अभिकृत CaH2 मोल को 3 गुना और प्रति CaH2 उत्पन्न H2 को 4 गुना कर दिया जाए, तो उत्सर्जित H2 मोल कितने गुना हो जाएगा?"
+      },
+      "options": [
+        {
+          "en": "7",
+          "hi": "7"
+        },
+        {
+          "en": "13",
+          "hi": "13"
+        },
+        {
+          "en": "11",
+          "hi": "11"
+        },
+        {
+          "en": "12",
+          "hi": "12"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrogen-advanced_Q167",
+      "difficulty": "Hard",
+      "topic": "Chemistry Hydrogen Advanced",
+      "subtopic": "Analytical Problem Solving",
+      "question": {
+        "en": "For a buffer solution of weak acid and conjugate base (kinetics #602) with first-order half-life 20 min, calculate the time required for 87.5% completion.",
+        "hi": "दुर्बल अम्ल और संयुग्मी क्षार के बफर विलयन (बलगतिकी #602) में प्रथम कोटि अभिक्रिया की अर्ध-आयु 20 min है। 87.5% पूर्ण होने में लगा समय ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "59 min",
+          "hi": "59 min"
+        },
+        {
+          "en": "60 min",
+          "hi": "60 min"
+        },
+        {
+          "en": "20 min",
+          "hi": "20 min"
+        },
+        {
+          "en": "80 min",
+          "hi": "80 min"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrogen-advanced_Q168",
+      "difficulty": "Easy",
+      "question": {
+        "en": "Holding H2 per CaH2 constant, CaH2 moles reacted grows by 15%. What percentage rise occurs in H2 moles evolved?",
+        "hi": "प्रति CaH2 उत्पन्न H2 को नियत रखते हुए अभिकृत CaH2 मोल में 15% वृद्धि होने पर उत्सर्जित H2 मोल में कितने प्रतिशत वृद्धि होगी?"
+      },
+      "options": [
+        {
+          "en": "7 %",
+          "hi": "7 %"
+        },
+        {
+          "en": "15 %",
+          "hi": "15 %"
+        },
+        {
+          "en": "30 %",
+          "hi": "30 %"
+        },
+        {
+          "en": "25 %",
+          "hi": "25 %"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrogen-advanced_Q169",
+      "difficulty": "Easy",
+      "question": {
+        "en": "Holding H2 per CaH2 constant, CaH2 moles reacted grows by 25%. What percentage rise occurs in H2 moles evolved?",
+        "hi": "प्रति CaH2 उत्पन्न H2 को नियत रखते हुए अभिकृत CaH2 मोल में 25% वृद्धि होने पर उत्सर्जित H2 मोल में कितने प्रतिशत वृद्धि होगी?"
+      },
+      "options": [
+        {
+          "en": "50 %",
+          "hi": "50 %"
+        },
+        {
+          "en": "35 %",
+          "hi": "35 %"
+        },
+        {
+          "en": "12 %",
+          "hi": "12 %"
+        },
+        {
+          "en": "25 %",
+          "hi": "25 %"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrogen-advanced_Q170",
+      "difficulty": "Very Hard",
+      "topic": "Chemistry Hydrogen Advanced",
+      "subtopic": "Analytical Problem Solving",
+      "question": {
+        "en": "In a first-order decomposition reaction in a closed vessel (thermo #603), step enthalpies are ΔH₁ = 90 kJ, ΔH₂ = 60 kJ, and reverse step ΔH₃ = 8 kJ. Find ΔH_net = ΔH₁ + ΔH₂ − ΔH₃.",
+        "hi": "बंद पात्र में प्रथम कोटि अपघटन अभिक्रिया (ऊष्मागतिकी #603) में पद एन्थैल्पी ΔH₁ = 90 kJ, ΔH₂ = 60 kJ तथा व्युत्क्रम पद ΔH₃ = 8 kJ हैं। ΔH_net = ΔH₁ + ΔH₂ − ΔH₃ ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "30 kJ",
+          "hi": "30 kJ"
+        },
+        {
+          "en": "147 kJ",
+          "hi": "147 kJ"
+        },
+        {
+          "en": "142 kJ",
+          "hi": "142 kJ"
+        },
+        {
+          "en": "158 kJ",
+          "hi": "158 kJ"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrogen-advanced_Q171",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "State 1 has CaH2 moles reacted=1 mol, H2 per CaH2=1; State 2 has 2 mol, 3. Find H2 moles evolved gain:",
+        "hi": "अवस्था 1 में अभिकृत CaH2 मोल=1 mol, प्रति CaH2 उत्पन्न H2=1 तथा अवस्था 2 में 2 mol, 3 है। उत्सर्जित H2 मोल में वृद्धि ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "10 mol",
+          "hi": "10 mol"
+        },
+        {
+          "en": "2 mol",
+          "hi": "2 mol"
+        },
+        {
+          "en": "4 mol",
+          "hi": "4 mol"
+        },
+        {
+          "en": "12 mol",
+          "hi": "12 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrogen-advanced_Q172",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "State 1 has CaH2 moles reacted=2 mol, H2 per CaH2=1; State 2 has 4 mol, 3. Find H2 moles evolved gain:",
+        "hi": "अवस्था 1 में अभिकृत CaH2 मोल=2 mol, प्रति CaH2 उत्पन्न H2=1 तथा अवस्था 2 में 4 mol, 3 है। उत्सर्जित H2 मोल में वृद्धि ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "8 mol",
+          "hi": "8 mol"
+        },
+        {
+          "en": "24 mol",
+          "hi": "24 mol"
+        },
+        {
+          "en": "20 mol",
+          "hi": "20 mol"
+        },
+        {
+          "en": "4 mol",
+          "hi": "4 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrogen-advanced_Q173",
+      "difficulty": "Hard",
+      "topic": "Chemistry Hydrogen Advanced",
+      "subtopic": "Analytical Problem Solving",
+      "question": {
+        "en": "In a Daniell galvanic cell with non-standard concentrations (dilution #604), 120 mL of 10 M solution is diluted to 100 mL. Calculate the final molarity.",
+        "hi": "अमानक सांद्रता वाले डेनियल गैल्वेनिक सेल (तनुकरण #604) में 10 M विलयन के 120 mL को 100 mL तक तनु किया जाता है। अंतिम मोलरता ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "13 M",
+          "hi": "13 M"
+        },
+        {
+          "en": "24 M",
+          "hi": "24 M"
+        },
+        {
+          "en": "11 M",
+          "hi": "11 M"
+        },
+        {
+          "en": "12 M",
+          "hi": "12 M"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrogen-advanced_Q174",
+      "difficulty": "Easy",
+      "question": {
+        "en": "Calculate CaO moles needed (n_CaO) when Ca(HCO3)2 moles is 2 mol and Clark stoichiometry is 1:",
+        "hi": "जब Ca(HCO3)2 मोल 2 mol और क्लार्क रससमीकरणमिति 1 हो, तो आवश्यक CaO मोल (n_CaO) की गणना कीजिए:"
+      },
+      "options": [
+        {
+          "en": "2 mol",
+          "hi": "2 mol"
+        },
+        {
+          "en": "3 mol",
+          "hi": "3 mol"
+        },
+        {
+          "en": "4 mol",
+          "hi": "4 mol"
+        },
+        {
+          "en": "1 mol",
+          "hi": "1 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrogen-advanced_Q175",
+      "difficulty": "Easy",
+      "question": {
+        "en": "Calculate CaO moles needed (n_CaO) when Ca(HCO3)2 moles is 3 mol and Clark stoichiometry is 1:",
+        "hi": "जब Ca(HCO3)2 मोल 3 mol और क्लार्क रससमीकरणमिति 1 हो, तो आवश्यक CaO मोल (n_CaO) की गणना कीजिए:"
+      },
+      "options": [
+        {
+          "en": "6 mol",
+          "hi": "6 mol"
+        },
+        {
+          "en": "5 mol",
+          "hi": "5 mol"
+        },
+        {
+          "en": "3 mol",
+          "hi": "3 mol"
+        },
+        {
+          "en": "4 mol",
+          "hi": "4 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrogen-advanced_Q176",
+      "difficulty": "Very Hard",
+      "topic": "Chemistry Hydrogen Advanced",
+      "subtopic": "Analytical Problem Solving",
+      "question": {
+        "en": "In a dilute aqueous non-electrolyte solution (case #605) following A + 2B → C, 12 mol of A reacts with 22 mol of B. How many moles of C are formed?",
+        "hi": "तनु जलीय अन-विद्युतअपघट्य विलयन (प्रकरण #605) में अभिक्रिया A + 2B → C के लिए 12 mol A की 22 mol B से अभिक्रिया कराने पर C के कितने मोल बनेंगे?"
+      },
+      "options": [
+        {
+          "en": "11 mol",
+          "hi": "11 mol"
+        },
+        {
+          "en": "12 mol",
+          "hi": "12 mol"
+        },
+        {
+          "en": "13 mol",
+          "hi": "13 mol"
+        },
+        {
+          "en": "34 mol",
+          "hi": "34 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrogen-advanced_Q177",
+      "difficulty": "Easy",
+      "question": {
+        "en": "What Ca(HCO3)2 moles (n_HCO3) yields CaO moles needed of 5 mol if Clark stoichiometry is 1?",
+        "hi": "यदि क्लार्क रससमीकरणमिति 1 हो, तो 5 mol आवश्यक CaO मोल प्राप्त करने के लिए Ca(HCO3)2 मोल (n_HCO3) क्या होगा?"
+      },
+      "options": [
+        {
+          "en": "4 mol",
+          "hi": "4 mol"
+        },
+        {
+          "en": "5 mol",
+          "hi": "5 mol"
+        },
+        {
+          "en": "6 mol",
+          "hi": "6 mol"
+        },
+        {
+          "en": "7 mol",
+          "hi": "7 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrogen-advanced_Q178",
+      "difficulty": "Easy",
+      "question": {
+        "en": "What Ca(HCO3)2 moles (n_HCO3) yields CaO moles needed of 6 mol if Clark stoichiometry is 1?",
+        "hi": "यदि क्लार्क रससमीकरणमिति 1 हो, तो 6 mol आवश्यक CaO मोल प्राप्त करने के लिए Ca(HCO3)2 मोल (n_HCO3) क्या होगा?"
+      },
+      "options": [
+        {
+          "en": "5 mol",
+          "hi": "5 mol"
+        },
+        {
+          "en": "6 mol",
+          "hi": "6 mol"
+        },
+        {
+          "en": "7 mol",
+          "hi": "7 mol"
+        },
+        {
+          "en": "8 mol",
+          "hi": "8 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrogen-advanced_Q179",
+      "difficulty": "Hard",
+      "topic": "Chemistry Hydrogen Advanced",
+      "subtopic": "Analytical Problem Solving",
+      "question": {
+        "en": "For an octahedral transition-metal complex (kinetics #606) with first-order half-life 24 min, calculate the time required for 87.5% completion.",
+        "hi": "अष्टफलकीय संक्रमण-धातु संकुल (बलगतिकी #606) में प्रथम कोटि अभिक्रिया की अर्ध-आयु 24 min है। 87.5% पूर्ण होने में लगा समय ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "71 min",
+          "hi": "71 min"
+        },
+        {
+          "en": "72 min",
+          "hi": "72 min"
+        },
+        {
+          "en": "24 min",
+          "hi": "24 min"
+        },
+        {
+          "en": "96 min",
+          "hi": "96 min"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrogen-advanced_Q180",
+      "difficulty": "Easy",
+      "question": {
+        "en": "Determine Clark stoichiometry (1) needed for CaO moles needed = 8 mol at Ca(HCO3)2 moles = 8 mol:",
+        "hi": "Ca(HCO3)2 मोल = 8 mol पर आवश्यक CaO मोल = 8 mol के लिए आवश्यक क्लार्क रससमीकरणमिति (1) ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "1",
+          "hi": "1"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "0",
+          "hi": "0"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrogen-advanced_Q181",
+      "difficulty": "Easy",
+      "question": {
+        "en": "Determine Clark stoichiometry (1) needed for CaO moles needed = 9 mol at Ca(HCO3)2 moles = 9 mol:",
+        "hi": "Ca(HCO3)2 मोल = 9 mol पर आवश्यक CaO मोल = 9 mol के लिए आवश्यक क्लार्क रससमीकरणमिति (1) ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "0",
+          "hi": "0"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrogen-advanced_Q182",
+      "difficulty": "Very Hard",
+      "topic": "Chemistry Hydrogen Advanced",
+      "subtopic": "Analytical Problem Solving",
+      "question": {
+        "en": "In a cubic crystal lattice with tetrahedral and octahedral voids (thermo #607), step enthalpies are ΔH₁ = 130 kJ, ΔH₂ = 60 kJ, and reverse step ΔH₃ = 8 kJ. Find ΔH_net = ΔH₁ + ΔH₂ − ΔH₃.",
+        "hi": "चतुष्फलकीय और अष्टफलकीय रिक्तियों वाले घनीय क्रिस्टल जालक (ऊष्मागतिकी #607) में पद एन्थैल्पी ΔH₁ = 130 kJ, ΔH₂ = 60 kJ तथा व्युत्क्रम पद ΔH₃ = 8 kJ हैं। ΔH_net = ΔH₁ + ΔH₂ − ΔH₃ ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "70 kJ",
+          "hi": "70 kJ"
+        },
+        {
+          "en": "187 kJ",
+          "hi": "187 kJ"
+        },
+        {
+          "en": "182 kJ",
+          "hi": "182 kJ"
+        },
+        {
+          "en": "198 kJ",
+          "hi": "198 kJ"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrogen-advanced_Q183",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Find the change in CaO moles needed when Ca(HCO3)2 moles rises from 11 mol to 13 mol at Clark stoichiometry = 1:",
+        "hi": "क्लार्क रससमीकरणमिति = 1 पर Ca(HCO3)2 मोल के 11 mol से 13 mol तक बढ़ने पर आवश्यक CaO मोल में परिवर्तन ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "2 mol",
+          "hi": "2 mol"
+        },
+        {
+          "en": "1 mol",
+          "hi": "1 mol"
+        },
+        {
+          "en": "3 mol",
+          "hi": "3 mol"
+        },
+        {
+          "en": "4 mol",
+          "hi": "4 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrogen-advanced_Q184",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Find the change in CaO moles needed when Ca(HCO3)2 moles rises from 12 mol to 14 mol at Clark stoichiometry = 1:",
+        "hi": "क्लार्क रससमीकरणमिति = 1 पर Ca(HCO3)2 मोल के 12 mol से 14 mol तक बढ़ने पर आवश्यक CaO मोल में परिवर्तन ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "3 mol",
+          "hi": "3 mol"
+        },
+        {
+          "en": "4 mol",
+          "hi": "4 mol"
+        },
+        {
+          "en": "2 mol",
+          "hi": "2 mol"
+        },
+        {
+          "en": "1 mol",
+          "hi": "1 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrogen-advanced_Q185",
+      "difficulty": "Hard",
+      "topic": "Chemistry Hydrogen Advanced",
+      "subtopic": "Analytical Problem Solving",
+      "question": {
+        "en": "In a Freundlich physisorption isotherm on activated charcoal (dilution #608), 120 mL of 14 M solution is diluted to 140 mL. Calculate the final molarity.",
+        "hi": "सक्रिय चारकोल पर फ्रॉयंडलिक भौतिक अधिशोषण समतापी (तनुकरण #608) में 14 M विलयन के 120 mL को 140 mL तक तनु किया जाता है। अंतिम मोलरता ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "13 M",
+          "hi": "13 M"
+        },
+        {
+          "en": "24 M",
+          "hi": "24 M"
+        },
+        {
+          "en": "11 M",
+          "hi": "11 M"
+        },
+        {
+          "en": "12 M",
+          "hi": "12 M"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrogen-advanced_Q186",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Two setups have Ca(HCO3)2 moles values 14 mol and 15 mol with common Clark stoichiometry 1. Find total CaO moles needed:",
+        "hi": "दो व्यवस्थाओं में Ca(HCO3)2 मोल के मान 14 mol और 15 mol तथा उभयनिष्ठ क्लार्क रससमीकरणमिति 1 है। कुल आवश्यक CaO मोल ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "14 mol",
+          "hi": "14 mol"
+        },
+        {
+          "en": "15 mol",
+          "hi": "15 mol"
+        },
+        {
+          "en": "30 mol",
+          "hi": "30 mol"
+        },
+        {
+          "en": "29 mol",
+          "hi": "29 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrogen-advanced_Q187",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Two setups have Ca(HCO3)2 moles values 15 mol and 16 mol with common Clark stoichiometry 1. Find total CaO moles needed:",
+        "hi": "दो व्यवस्थाओं में Ca(HCO3)2 मोल के मान 15 mol और 16 mol तथा उभयनिष्ठ क्लार्क रससमीकरणमिति 1 है। कुल आवश्यक CaO मोल ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "31 mol",
+          "hi": "31 mol"
+        },
+        {
+          "en": "15 mol",
+          "hi": "15 mol"
+        },
+        {
+          "en": "16 mol",
+          "hi": "16 mol"
+        },
+        {
+          "en": "32 mol",
+          "hi": "32 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrogen-advanced_Q188",
+      "difficulty": "Very Hard",
+      "topic": "Chemistry Hydrogen Advanced",
+      "subtopic": "Analytical Problem Solving",
+      "question": {
+        "en": "In an SN2 nucleophilic substitution of an alkyl halide (case #609) following A + 2B → C, 16 mol of A reacts with 30 mol of B. How many moles of C are formed?",
+        "hi": "ऐल्किल हैलाइड के SN2 नाभिकरागी प्रतिस्थापन (प्रकरण #609) में अभिक्रिया A + 2B → C के लिए 16 mol A की 30 mol B से अभिक्रिया कराने पर C के कितने मोल बनेंगे?"
+      },
+      "options": [
+        {
+          "en": "15 mol",
+          "hi": "15 mol"
+        },
+        {
+          "en": "16 mol",
+          "hi": "16 mol"
+        },
+        {
+          "en": "17 mol",
+          "hi": "17 mol"
+        },
+        {
+          "en": "46 mol",
+          "hi": "46 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrogen-advanced_Q189",
+      "difficulty": "Easy",
+      "question": {
+        "en": "If Ca(HCO3)2 moles is scaled by 2 and Clark stoichiometry by 3, by what factor does CaO moles needed multiply?",
+        "hi": "यदि Ca(HCO3)2 मोल को 2 गुना और क्लार्क रससमीकरणमिति को 3 गुना कर दिया जाए, तो आवश्यक CaO मोल कितने गुना हो जाएगा?"
+      },
+      "options": [
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "7",
+          "hi": "7"
+        },
+        {
+          "en": "8",
+          "hi": "8"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrogen-advanced_Q190",
+      "difficulty": "Easy",
+      "question": {
+        "en": "If Ca(HCO3)2 moles is scaled by 3 and Clark stoichiometry by 4, by what factor does CaO moles needed multiply?",
+        "hi": "यदि Ca(HCO3)2 मोल को 3 गुना और क्लार्क रससमीकरणमिति को 4 गुना कर दिया जाए, तो आवश्यक CaO मोल कितने गुना हो जाएगा?"
+      },
+      "options": [
+        {
+          "en": "13",
+          "hi": "13"
+        },
+        {
+          "en": "11",
+          "hi": "11"
+        },
+        {
+          "en": "12",
+          "hi": "12"
+        },
+        {
+          "en": "7",
+          "hi": "7"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrogen-advanced_Q191",
+      "difficulty": "Hard",
+      "topic": "Chemistry Hydrogen Advanced",
+      "subtopic": "Analytical Problem Solving",
+      "question": {
+        "en": "For an aldol condensation of an aliphatic aldehyde (kinetics #610) with first-order half-life 28 min, calculate the time required for 87.5% completion.",
+        "hi": "ऐलिफैटिक ऐल्डिहाइड के ऐल्डोल संघनन (बलगतिकी #610) में प्रथम कोटि अभिक्रिया की अर्ध-आयु 28 min है। 87.5% पूर्ण होने में लगा समय ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "83 min",
+          "hi": "83 min"
+        },
+        {
+          "en": "84 min",
+          "hi": "84 min"
+        },
+        {
+          "en": "28 min",
+          "hi": "28 min"
+        },
+        {
+          "en": "112 min",
+          "hi": "112 min"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrogen-advanced_Q192",
+      "difficulty": "Easy",
+      "question": {
+        "en": "Holding Clark stoichiometry constant, Ca(HCO3)2 moles grows by 15%. What percentage rise occurs in CaO moles needed?",
+        "hi": "क्लार्क रससमीकरणमिति को नियत रखते हुए Ca(HCO3)2 मोल में 15% वृद्धि होने पर आवश्यक CaO मोल में कितने प्रतिशत वृद्धि होगी?"
+      },
+      "options": [
+        {
+          "en": "25 %",
+          "hi": "25 %"
+        },
+        {
+          "en": "7 %",
+          "hi": "7 %"
+        },
+        {
+          "en": "15 %",
+          "hi": "15 %"
+        },
+        {
+          "en": "30 %",
+          "hi": "30 %"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrogen-advanced_Q193",
+      "difficulty": "Easy",
+      "question": {
+        "en": "Holding Clark stoichiometry constant, Ca(HCO3)2 moles grows by 25%. What percentage rise occurs in CaO moles needed?",
+        "hi": "क्लार्क रससमीकरणमिति को नियत रखते हुए Ca(HCO3)2 मोल में 25% वृद्धि होने पर आवश्यक CaO मोल में कितने प्रतिशत वृद्धि होगी?"
+      },
+      "options": [
+        {
+          "en": "35 %",
+          "hi": "35 %"
+        },
+        {
+          "en": "12 %",
+          "hi": "12 %"
+        },
+        {
+          "en": "25 %",
+          "hi": "25 %"
+        },
+        {
+          "en": "50 %",
+          "hi": "50 %"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrogen-advanced_Q194",
+      "difficulty": "Very Hard",
+      "topic": "Chemistry Hydrogen Advanced",
+      "subtopic": "Analytical Problem Solving",
+      "question": {
+        "en": "In a xenon fluorides hydrolysis pathway (thermo #611), step enthalpies are ΔH₁ = 170 kJ, ΔH₂ = 60 kJ, and reverse step ΔH₃ = 8 kJ. Find ΔH_net = ΔH₁ + ΔH₂ − ΔH₃.",
+        "hi": "जीनॉन फ्लोराइड के जल-अपघटन मार्ग (ऊष्मागतिकी #611) में पद एन्थैल्पी ΔH₁ = 170 kJ, ΔH₂ = 60 kJ तथा व्युत्क्रम पद ΔH₃ = 8 kJ हैं। ΔH_net = ΔH₁ + ΔH₂ − ΔH₃ ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "110 kJ",
+          "hi": "110 kJ"
+        },
+        {
+          "en": "227 kJ",
+          "hi": "227 kJ"
+        },
+        {
+          "en": "222 kJ",
+          "hi": "222 kJ"
+        },
+        {
+          "en": "238 kJ",
+          "hi": "238 kJ"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrogen-advanced_Q195",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "State 1 has Ca(HCO3)2 moles=2 mol, Clark stoichiometry=1; State 2 has 4 mol, 3. Find CaO moles needed gain:",
+        "hi": "अवस्था 1 में Ca(HCO3)2 मोल=2 mol, क्लार्क रससमीकरणमिति=1 तथा अवस्था 2 में 4 mol, 3 है। आवश्यक CaO मोल में वृद्धि ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "10 mol",
+          "hi": "10 mol"
+        },
+        {
+          "en": "2 mol",
+          "hi": "2 mol"
+        },
+        {
+          "en": "4 mol",
+          "hi": "4 mol"
+        },
+        {
+          "en": "12 mol",
+          "hi": "12 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrogen-advanced_Q196",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "State 1 has Ca(HCO3)2 moles=3 mol, Clark stoichiometry=1; State 2 has 6 mol, 3. Find CaO moles needed gain:",
+        "hi": "अवस्था 1 में Ca(HCO3)2 मोल=3 mol, क्लार्क रससमीकरणमिति=1 तथा अवस्था 2 में 6 mol, 3 है। आवश्यक CaO मोल में वृद्धि ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "15 mol",
+          "hi": "15 mol"
+        },
+        {
+          "en": "3 mol",
+          "hi": "3 mol"
+        },
+        {
+          "en": "6 mol",
+          "hi": "6 mol"
+        },
+        {
+          "en": "18 mol",
+          "hi": "18 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrogen-advanced_Q197",
+      "difficulty": "Hard",
+      "topic": "Chemistry Hydrogen Advanced",
+      "subtopic": "Analytical Problem Solving",
+      "question": {
+        "en": "In a zone-refining metallurgical purification step (dilution #612), 120 mL of 18 M solution is diluted to 180 mL. Calculate the final molarity.",
+        "hi": "क्षेत्र परिष्करण धातुकर्म शुद्धिकरण चरण (तनुकरण #612) में 18 M विलयन के 120 mL को 180 mL तक तनु किया जाता है। अंतिम मोलरता ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "13 M",
+          "hi": "13 M"
+        },
+        {
+          "en": "24 M",
+          "hi": "24 M"
+        },
+        {
+          "en": "11 M",
+          "hi": "11 M"
+        },
+        {
+          "en": "12 M",
+          "hi": "12 M"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrogen-advanced_Q198",
+      "difficulty": "Easy",
+      "question": {
+        "en": "Find H2O2 mass decomposed (m_H2O2) when O2 volume at STP is 34 L and stoichiometric factor is 1:",
+        "hi": "जब STP पर O2 आयतन 34 L और रससमीकरणमितीय गुणक 1 हो, तो विघटित H2O2 द्रव्यमान (m_H2O2) ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "33 g",
+          "hi": "33 g"
+        },
+        {
+          "en": "34 g",
+          "hi": "34 g"
+        },
+        {
+          "en": "35 g",
+          "hi": "35 g"
+        },
+        {
+          "en": "68 g",
+          "hi": "68 g"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrogen-advanced_Q199",
+      "difficulty": "Easy",
+      "question": {
+        "en": "Find H2O2 mass decomposed (m_H2O2) when O2 volume at STP is 68 L and stoichiometric factor is 2:",
+        "hi": "जब STP पर O2 आयतन 68 L और रससमीकरणमितीय गुणक 2 हो, तो विघटित H2O2 द्रव्यमान (m_H2O2) ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "34 g",
+          "hi": "34 g"
+        },
+        {
+          "en": "35 g",
+          "hi": "35 g"
+        },
+        {
+          "en": "68 g",
+          "hi": "68 g"
+        },
+        {
+          "en": "33 g",
+          "hi": "33 g"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrogen-advanced_Q200",
+      "difficulty": "Very Hard",
+      "topic": "Chemistry Hydrogen Advanced",
+      "subtopic": "Analytical Problem Solving",
+      "question": {
+        "en": "In an ideal gas sample at STP (case #613) following A + 2B → C, 3 mol of A reacts with 4 mol of B. How many moles of C are formed?",
+        "hi": "STP पर एक आदर्श गैस नमूने (प्रकरण #613) में अभिक्रिया A + 2B → C के लिए 3 mol A की 4 mol B से अभिक्रिया कराने पर C के कितने मोल बनेंगे?"
+      },
+      "options": [
+        {
+          "en": "2 mol",
+          "hi": "2 mol"
+        },
+        {
+          "en": "3 mol",
+          "hi": "3 mol"
+        },
+        {
+          "en": "4 mol",
+          "hi": "4 mol"
+        },
+        {
+          "en": "7 mol",
+          "hi": "7 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrogen-advanced_Q201",
+      "difficulty": "Easy",
+      "question": {
+        "en": "Calculate O2 volume at STP (V_O2) required to produce H2O2 mass decomposed = 34 g with stoichiometric factor = 4:",
+        "hi": "रससमीकरणमितीय गुणक = 4 के साथ विघटित H2O2 द्रव्यमान = 34 g प्राप्त करने के लिए आवश्यक STP पर O2 आयतन (V_O2) ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "138 L",
+          "hi": "138 L"
+        },
+        {
+          "en": "272 L",
+          "hi": "272 L"
+        },
+        {
+          "en": "134 L",
+          "hi": "134 L"
+        },
+        {
+          "en": "136 L",
+          "hi": "136 L"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrogen-advanced_Q202",
+      "difficulty": "Easy",
+      "question": {
+        "en": "Calculate O2 volume at STP (V_O2) required to produce H2O2 mass decomposed = 34 g with stoichiometric factor = 5:",
+        "hi": "रससमीकरणमितीय गुणक = 5 के साथ विघटित H2O2 द्रव्यमान = 34 g प्राप्त करने के लिए आवश्यक STP पर O2 आयतन (V_O2) ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "168 L",
+          "hi": "168 L"
+        },
+        {
+          "en": "170 L",
+          "hi": "170 L"
+        },
+        {
+          "en": "172 L",
+          "hi": "172 L"
+        },
+        {
+          "en": "340 L",
+          "hi": "340 L"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrogen-advanced_Q203",
+      "difficulty": "Hard",
+      "topic": "Chemistry Hydrogen Advanced",
+      "subtopic": "Analytical Problem Solving",
+      "question": {
+        "en": "For a buffer solution of weak acid and conjugate base (kinetics #614) with first-order half-life 16 min, calculate the time required for 87.5% completion.",
+        "hi": "दुर्बल अम्ल और संयुग्मी क्षार के बफर विलयन (बलगतिकी #614) में प्रथम कोटि अभिक्रिया की अर्ध-आयु 16 min है। 87.5% पूर्ण होने में लगा समय ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "47 min",
+          "hi": "47 min"
+        },
+        {
+          "en": "48 min",
+          "hi": "48 min"
+        },
+        {
+          "en": "16 min",
+          "hi": "16 min"
+        },
+        {
+          "en": "64 min",
+          "hi": "64 min"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrogen-advanced_Q204",
+      "difficulty": "Easy",
+      "question": {
+        "en": "For O2 volume at STP = 238 L and H2O2 mass decomposed = 34 g, determine stoichiometric factor (k_v):",
+        "hi": "STP पर O2 आयतन = 238 L और विघटित H2O2 द्रव्यमान = 34 g के लिए रससमीकरणमितीय गुणक (k_v) ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "7",
+          "hi": "7"
+        },
+        {
+          "en": "8",
+          "hi": "8"
+        },
+        {
+          "en": "14",
+          "hi": "14"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrogen-advanced_Q205",
+      "difficulty": "Easy",
+      "question": {
+        "en": "For O2 volume at STP = 272 L and H2O2 mass decomposed = 34 g, determine stoichiometric factor (k_v):",
+        "hi": "STP पर O2 आयतन = 272 L और विघटित H2O2 द्रव्यमान = 34 g के लिए रससमीकरणमितीय गुणक (k_v) ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "8",
+          "hi": "8"
+        },
+        {
+          "en": "9",
+          "hi": "9"
+        },
+        {
+          "en": "16",
+          "hi": "16"
+        },
+        {
+          "en": "7",
+          "hi": "7"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrogen-advanced_Q206",
+      "difficulty": "Very Hard",
+      "topic": "Chemistry Hydrogen Advanced",
+      "subtopic": "Analytical Problem Solving",
+      "question": {
+        "en": "In a first-order decomposition reaction in a closed vessel (thermo #615), step enthalpies are ΔH₁ = 40 kJ, ΔH₂ = 65 kJ, and reverse step ΔH₃ = 8 kJ. Find ΔH_net = ΔH₁ + ΔH₂ − ΔH₃.",
+        "hi": "बंद पात्र में प्रथम कोटि अपघटन अभिक्रिया (ऊष्मागतिकी #615) में पद एन्थैल्पी ΔH₁ = 40 kJ, ΔH₂ = 65 kJ तथा व्युत्क्रम पद ΔH₃ = 8 kJ हैं। ΔH_net = ΔH₁ + ΔH₂ − ΔH₃ ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "-25 kJ",
+          "hi": "-25 kJ"
+        },
+        {
+          "en": "102 kJ",
+          "hi": "102 kJ"
+        },
+        {
+          "en": "97 kJ",
+          "hi": "97 kJ"
+        },
+        {
+          "en": "113 kJ",
+          "hi": "113 kJ"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrogen-advanced_Q207",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Initial H2O2 mass decomposed is 68 g. If stoichiometric factor increases 2-fold at constant O2 volume at STP, find new H2O2 mass decomposed:",
+        "hi": "प्रारंभिक विघटित H2O2 द्रव्यमान 68 g है। यदि नियत STP पर O2 आयतन पर रससमीकरणमितीय गुणक 2 गुना हो जाए, तो नया विघटित H2O2 द्रव्यमान ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "34 g",
+          "hi": "34 g"
+        },
+        {
+          "en": "136 g",
+          "hi": "136 g"
+        },
+        {
+          "en": "36 g",
+          "hi": "36 g"
+        },
+        {
+          "en": "68 g",
+          "hi": "68 g"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrogen-advanced_Q208",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Initial H2O2 mass decomposed is 102 g. If stoichiometric factor increases 3-fold at constant O2 volume at STP, find new H2O2 mass decomposed:",
+        "hi": "प्रारंभिक विघटित H2O2 द्रव्यमान 102 g है। यदि नियत STP पर O2 आयतन पर रससमीकरणमितीय गुणक 3 गुना हो जाए, तो नया विघटित H2O2 द्रव्यमान ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "306 g",
+          "hi": "306 g"
+        },
+        {
+          "en": "36 g",
+          "hi": "36 g"
+        },
+        {
+          "en": "68 g",
+          "hi": "68 g"
+        },
+        {
+          "en": "34 g",
+          "hi": "34 g"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrogen-advanced_Q209",
+      "difficulty": "Hard",
+      "topic": "Chemistry Hydrogen Advanced",
+      "subtopic": "Analytical Problem Solving",
+      "question": {
+        "en": "In a Daniell galvanic cell with non-standard concentrations (dilution #616), 130 mL of 5 M solution is diluted to 50 mL. Calculate the final molarity.",
+        "hi": "अमानक सांद्रता वाले डेनियल गैल्वेनिक सेल (तनुकरण #616) में 5 M विलयन के 130 mL को 50 mL तक तनु किया जाता है। अंतिम मोलरता ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "14 M",
+          "hi": "14 M"
+        },
+        {
+          "en": "26 M",
+          "hi": "26 M"
+        },
+        {
+          "en": "12 M",
+          "hi": "12 M"
+        },
+        {
+          "en": "13 M",
+          "hi": "13 M"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrogen-advanced_Q210",
+      "difficulty": "Easy",
+      "question": {
+        "en": "Given H2O2 mass decomposed = 34 g, what happens to H2O2 mass decomposed if O2 volume at STP becomes 2 times larger at fixed stoichiometric factor?",
+        "hi": "दिया गया विघटित H2O2 द्रव्यमान = 34 g है। नियत रससमीकरणमितीय गुणक पर STP पर O2 आयतन 2 गुना होने पर नया विघटित H2O2 द्रव्यमान क्या होगा?"
+      },
+      "options": [
+        {
+          "en": "17 g",
+          "hi": "17 g"
+        },
+        {
+          "en": "68 g",
+          "hi": "68 g"
+        },
+        {
+          "en": "71 g",
+          "hi": "71 g"
+        },
+        {
+          "en": "34 g",
+          "hi": "34 g"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrogen-advanced_Q211",
+      "difficulty": "Easy",
+      "question": {
+        "en": "Given H2O2 mass decomposed = 34 g, what happens to H2O2 mass decomposed if O2 volume at STP becomes 3 times larger at fixed stoichiometric factor?",
+        "hi": "दिया गया विघटित H2O2 द्रव्यमान = 34 g है। नियत रससमीकरणमितीय गुणक पर STP पर O2 आयतन 3 गुना होने पर नया विघटित H2O2 द्रव्यमान क्या होगा?"
+      },
+      "options": [
+        {
+          "en": "34 g",
+          "hi": "34 g"
+        },
+        {
+          "en": "11 g",
+          "hi": "11 g"
+        },
+        {
+          "en": "102 g",
+          "hi": "102 g"
+        },
+        {
+          "en": "105 g",
+          "hi": "105 g"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrogen-advanced_Q212",
+      "difficulty": "Very Hard",
+      "topic": "Chemistry Hydrogen Advanced",
+      "subtopic": "Analytical Problem Solving",
+      "question": {
+        "en": "In a dilute aqueous non-electrolyte solution (case #617) following A + 2B → C, 7 mol of A reacts with 12 mol of B. How many moles of C are formed?",
+        "hi": "तनु जलीय अन-विद्युतअपघट्य विलयन (प्रकरण #617) में अभिक्रिया A + 2B → C के लिए 7 mol A की 12 mol B से अभिक्रिया कराने पर C के कितने मोल बनेंगे?"
+      },
+      "options": [
+        {
+          "en": "6 mol",
+          "hi": "6 mol"
+        },
+        {
+          "en": "7 mol",
+          "hi": "7 mol"
+        },
+        {
+          "en": "8 mol",
+          "hi": "8 mol"
+        },
+        {
+          "en": "19 mol",
+          "hi": "19 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrogen-advanced_Q213",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "When O2 volume at STP doubles from 34 L to 68 L at stoichiometric factor=1, find the rise in H2O2 mass decomposed:",
+        "hi": "रससमीकरणमितीय गुणक=1 पर STP पर O2 आयतन के 34 L से 68 L तक दोगुना होने पर विघटित H2O2 द्रव्यमान में वृद्धि ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "36 g",
+          "hi": "36 g"
+        },
+        {
+          "en": "17 g",
+          "hi": "17 g"
+        },
+        {
+          "en": "34 g",
+          "hi": "34 g"
+        },
+        {
+          "en": "68 g",
+          "hi": "68 g"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrogen-advanced_Q214",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "When O2 volume at STP doubles from 68 L to 136 L at stoichiometric factor=2, find the rise in H2O2 mass decomposed:",
+        "hi": "रससमीकरणमितीय गुणक=2 पर STP पर O2 आयतन के 68 L से 136 L तक दोगुना होने पर विघटित H2O2 द्रव्यमान में वृद्धि ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "17 g",
+          "hi": "17 g"
+        },
+        {
+          "en": "34 g",
+          "hi": "34 g"
+        },
+        {
+          "en": "68 g",
+          "hi": "68 g"
+        },
+        {
+          "en": "36 g",
+          "hi": "36 g"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrogen-advanced_Q215",
+      "difficulty": "Hard",
+      "topic": "Chemistry Hydrogen Advanced",
+      "subtopic": "Analytical Problem Solving",
+      "question": {
+        "en": "For an octahedral transition-metal complex (kinetics #618) with first-order half-life 20 min, calculate the time required for 87.5% completion.",
+        "hi": "अष्टफलकीय संक्रमण-धातु संकुल (बलगतिकी #618) में प्रथम कोटि अभिक्रिया की अर्ध-आयु 20 min है। 87.5% पूर्ण होने में लगा समय ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "59 min",
+          "hi": "59 min"
+        },
+        {
+          "en": "60 min",
+          "hi": "60 min"
+        },
+        {
+          "en": "20 min",
+          "hi": "20 min"
+        },
+        {
+          "en": "80 min",
+          "hi": "80 min"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrogen-advanced_Q216",
+      "difficulty": "Easy",
+      "question": {
+        "en": "Calculate remaining tritium (N_rem) when initial tritium fraction is 8 units and survival factor is 2:",
+        "hi": "जब प्रारंभिक ट्रिटियम अंश 8 units और अवशेष गुणक 2 हो, तो शेष ट्रिटियम (N_rem) की गणना कीजिए:"
+      },
+      "options": [
+        {
+          "en": "24 units",
+          "hi": "24 मात्रक"
+        },
+        {
+          "en": "17 units",
+          "hi": "17 मात्रक"
+        },
+        {
+          "en": "16 units",
+          "hi": "16 मात्रक"
+        },
+        {
+          "en": "18 units",
+          "hi": "18 मात्रक"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrogen-advanced_Q217",
+      "difficulty": "Easy",
+      "question": {
+        "en": "Calculate remaining tritium (N_rem) when initial tritium fraction is 16 units and survival factor is 2:",
+        "hi": "जब प्रारंभिक ट्रिटियम अंश 16 units और अवशेष गुणक 2 हो, तो शेष ट्रिटियम (N_rem) की गणना कीजिए:"
+      },
+      "options": [
+        {
+          "en": "32 units",
+          "hi": "32 मात्रक"
+        },
+        {
+          "en": "34 units",
+          "hi": "34 मात्रक"
+        },
+        {
+          "en": "48 units",
+          "hi": "48 मात्रक"
+        },
+        {
+          "en": "33 units",
+          "hi": "33 मात्रक"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrogen-advanced_Q218",
+      "difficulty": "Very Hard",
+      "topic": "Chemistry Hydrogen Advanced",
+      "subtopic": "Analytical Problem Solving",
+      "question": {
+        "en": "In a cubic crystal lattice with tetrahedral and octahedral voids (thermo #619), step enthalpies are ΔH₁ = 80 kJ, ΔH₂ = 65 kJ, and reverse step ΔH₃ = 8 kJ. Find ΔH_net = ΔH₁ + ΔH₂ − ΔH₃.",
+        "hi": "चतुष्फलकीय और अष्टफलकीय रिक्तियों वाले घनीय क्रिस्टल जालक (ऊष्मागतिकी #619) में पद एन्थैल्पी ΔH₁ = 80 kJ, ΔH₂ = 65 kJ तथा व्युत्क्रम पद ΔH₃ = 8 kJ हैं। ΔH_net = ΔH₁ + ΔH₂ − ΔH₃ ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "15 kJ",
+          "hi": "15 kJ"
+        },
+        {
+          "en": "142 kJ",
+          "hi": "142 kJ"
+        },
+        {
+          "en": "137 kJ",
+          "hi": "137 kJ"
+        },
+        {
+          "en": "153 kJ",
+          "hi": "153 kJ"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrogen-advanced_Q219",
+      "difficulty": "Easy",
+      "question": {
+        "en": "What initial tritium fraction (N0_f) yields remaining tritium of 64 units if survival factor is 2?",
+        "hi": "यदि अवशेष गुणक 2 हो, तो 64 units शेष ट्रिटियम प्राप्त करने के लिए प्रारंभिक ट्रिटियम अंश (N0_f) क्या होगा?"
+      },
+      "options": [
+        {
+          "en": "34 units",
+          "hi": "34 मात्रक"
+        },
+        {
+          "en": "31 units",
+          "hi": "31 मात्रक"
+        },
+        {
+          "en": "32 units",
+          "hi": "32 मात्रक"
+        },
+        {
+          "en": "33 units",
+          "hi": "33 मात्रक"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrogen-advanced_Q220",
+      "difficulty": "Easy",
+      "question": {
+        "en": "What initial tritium fraction (N0_f) yields remaining tritium of 80 units if survival factor is 2?",
+        "hi": "यदि अवशेष गुणक 2 हो, तो 80 units शेष ट्रिटियम प्राप्त करने के लिए प्रारंभिक ट्रिटियम अंश (N0_f) क्या होगा?"
+      },
+      "options": [
+        {
+          "en": "41 units",
+          "hi": "41 मात्रक"
+        },
+        {
+          "en": "42 units",
+          "hi": "42 मात्रक"
+        },
+        {
+          "en": "39 units",
+          "hi": "39 मात्रक"
+        },
+        {
+          "en": "40 units",
+          "hi": "40 मात्रक"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrogen-advanced_Q221",
+      "difficulty": "Hard",
+      "topic": "Chemistry Hydrogen Advanced",
+      "subtopic": "Analytical Problem Solving",
+      "question": {
+        "en": "In a Freundlich physisorption isotherm on activated charcoal (dilution #620), 130 mL of 9 M solution is diluted to 90 mL. Calculate the final molarity.",
+        "hi": "सक्रिय चारकोल पर फ्रॉयंडलिक भौतिक अधिशोषण समतापी (तनुकरण #620) में 9 M विलयन के 130 mL को 90 mL तक तनु किया जाता है। अंतिम मोलरता ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "14 M",
+          "hi": "14 M"
+        },
+        {
+          "en": "26 M",
+          "hi": "26 M"
+        },
+        {
+          "en": "12 M",
+          "hi": "12 M"
+        },
+        {
+          "en": "13 M",
+          "hi": "13 M"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrogen-advanced_Q222",
+      "difficulty": "Easy",
+      "question": {
+        "en": "Determine survival factor (1) needed for remaining tritium = 112 units at initial tritium fraction = 56 units:",
+        "hi": "प्रारंभिक ट्रिटियम अंश = 56 units पर शेष ट्रिटियम = 112 units के लिए आवश्यक अवशेष गुणक (1) ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrogen-advanced_Q223",
+      "difficulty": "Easy",
+      "question": {
+        "en": "Determine survival factor (1) needed for remaining tritium = 128 units at initial tritium fraction = 64 units:",
+        "hi": "प्रारंभिक ट्रिटियम अंश = 64 units पर शेष ट्रिटियम = 128 units के लिए आवश्यक अवशेष गुणक (1) ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrogen-advanced_Q224",
+      "difficulty": "Very Hard",
+      "topic": "Chemistry Hydrogen Advanced",
+      "subtopic": "Analytical Problem Solving",
+      "question": {
+        "en": "In an SN2 nucleophilic substitution of an alkyl halide (case #621) following A + 2B → C, 11 mol of A reacts with 20 mol of B. How many moles of C are formed?",
+        "hi": "ऐल्किल हैलाइड के SN2 नाभिकरागी प्रतिस्थापन (प्रकरण #621) में अभिक्रिया A + 2B → C के लिए 11 mol A की 20 mol B से अभिक्रिया कराने पर C के कितने मोल बनेंगे?"
+      },
+      "options": [
+        {
+          "en": "10 mol",
+          "hi": "10 mol"
+        },
+        {
+          "en": "11 mol",
+          "hi": "11 mol"
+        },
+        {
+          "en": "12 mol",
+          "hi": "12 mol"
+        },
+        {
+          "en": "31 mol",
+          "hi": "31 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrogen-advanced_Q225",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Find the change in remaining tritium when initial tritium fraction rises from 80 units to 82 units at survival factor = 2:",
+        "hi": "अवशेष गुणक = 2 पर प्रारंभिक ट्रिटियम अंश के 80 units से 82 units तक बढ़ने पर शेष ट्रिटियम में परिवर्तन ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "6 units",
+          "hi": "6 मात्रक"
+        },
+        {
+          "en": "8 units",
+          "hi": "8 मात्रक"
+        },
+        {
+          "en": "4 units",
+          "hi": "4 मात्रक"
+        },
+        {
+          "en": "2 units",
+          "hi": "2 मात्रक"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrogen-advanced_Q226",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Find the change in remaining tritium when initial tritium fraction rises from 88 units to 90 units at survival factor = 2:",
+        "hi": "अवशेष गुणक = 2 पर प्रारंभिक ट्रिटियम अंश के 88 units से 90 units तक बढ़ने पर शेष ट्रिटियम में परिवर्तन ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "4 units",
+          "hi": "4 मात्रक"
+        },
+        {
+          "en": "2 units",
+          "hi": "2 मात्रक"
+        },
+        {
+          "en": "6 units",
+          "hi": "6 मात्रक"
+        },
+        {
+          "en": "8 units",
+          "hi": "8 मात्रक"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrogen-advanced_Q227",
+      "difficulty": "Hard",
+      "topic": "Chemistry Hydrogen Advanced",
+      "subtopic": "Analytical Problem Solving",
+      "question": {
+        "en": "For an aldol condensation of an aliphatic aldehyde (kinetics #622) with first-order half-life 24 min, calculate the time required for 87.5% completion.",
+        "hi": "ऐलिफैटिक ऐल्डिहाइड के ऐल्डोल संघनन (बलगतिकी #622) में प्रथम कोटि अभिक्रिया की अर्ध-आयु 24 min है। 87.5% पूर्ण होने में लगा समय ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "71 min",
+          "hi": "71 min"
+        },
+        {
+          "en": "72 min",
+          "hi": "72 min"
+        },
+        {
+          "en": "24 min",
+          "hi": "24 min"
+        },
+        {
+          "en": "96 min",
+          "hi": "96 min"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrogen-advanced_Q228",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Two setups have initial tritium fraction values 104 units and 105 units with common survival factor 2. Find total remaining tritium:",
+        "hi": "दो व्यवस्थाओं में प्रारंभिक ट्रिटियम अंश के मान 104 units और 105 units तथा उभयनिष्ठ अवशेष गुणक 2 है। कुल शेष ट्रिटियम ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "418 units",
+          "hi": "418 मात्रक"
+        },
+        {
+          "en": "208 units",
+          "hi": "208 मात्रक"
+        },
+        {
+          "en": "210 units",
+          "hi": "210 मात्रक"
+        },
+        {
+          "en": "420 units",
+          "hi": "420 मात्रक"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrogen-advanced_Q229",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Two setups have initial tritium fraction values 112 units and 113 units with common survival factor 2. Find total remaining tritium:",
+        "hi": "दो व्यवस्थाओं में प्रारंभिक ट्रिटियम अंश के मान 112 units और 113 units तथा उभयनिष्ठ अवशेष गुणक 2 है। कुल शेष ट्रिटियम ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "450 units",
+          "hi": "450 मात्रक"
+        },
+        {
+          "en": "224 units",
+          "hi": "224 मात्रक"
+        },
+        {
+          "en": "226 units",
+          "hi": "226 मात्रक"
+        },
+        {
+          "en": "452 units",
+          "hi": "452 मात्रक"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrogen-advanced_Q230",
+      "difficulty": "Very Hard",
+      "topic": "Chemistry Hydrogen Advanced",
+      "subtopic": "Analytical Problem Solving",
+      "question": {
+        "en": "In a xenon fluorides hydrolysis pathway (thermo #623), step enthalpies are ΔH₁ = 120 kJ, ΔH₂ = 65 kJ, and reverse step ΔH₃ = 8 kJ. Find ΔH_net = ΔH₁ + ΔH₂ − ΔH₃.",
+        "hi": "जीनॉन फ्लोराइड के जल-अपघटन मार्ग (ऊष्मागतिकी #623) में पद एन्थैल्पी ΔH₁ = 120 kJ, ΔH₂ = 65 kJ तथा व्युत्क्रम पद ΔH₃ = 8 kJ हैं। ΔH_net = ΔH₁ + ΔH₂ − ΔH₃ ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "55 kJ",
+          "hi": "55 kJ"
+        },
+        {
+          "en": "182 kJ",
+          "hi": "182 kJ"
+        },
+        {
+          "en": "177 kJ",
+          "hi": "177 kJ"
+        },
+        {
+          "en": "193 kJ",
+          "hi": "193 kJ"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrogen-advanced_Q231",
+      "difficulty": "Easy",
+      "question": {
+        "en": "If initial tritium fraction is scaled by 2 and survival factor by 3, by what factor does remaining tritium multiply?",
+        "hi": "यदि प्रारंभिक ट्रिटियम अंश को 2 गुना और अवशेष गुणक को 3 गुना कर दिया जाए, तो शेष ट्रिटियम कितने गुना हो जाएगा?"
+      },
+      "options": [
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "7",
+          "hi": "7"
+        },
+        {
+          "en": "8",
+          "hi": "8"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrogen-advanced_Q232",
+      "difficulty": "Easy",
+      "question": {
+        "en": "If initial tritium fraction is scaled by 3 and survival factor by 4, by what factor does remaining tritium multiply?",
+        "hi": "यदि प्रारंभिक ट्रिटियम अंश को 3 गुना और अवशेष गुणक को 4 गुना कर दिया जाए, तो शेष ट्रिटियम कितने गुना हो जाएगा?"
+      },
+      "options": [
+        {
+          "en": "13",
+          "hi": "13"
+        },
+        {
+          "en": "11",
+          "hi": "11"
+        },
+        {
+          "en": "12",
+          "hi": "12"
+        },
+        {
+          "en": "7",
+          "hi": "7"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrogen-advanced_Q233",
+      "difficulty": "Hard",
+      "topic": "Chemistry Hydrogen Advanced",
+      "subtopic": "Analytical Problem Solving",
+      "question": {
+        "en": "In a zone-refining metallurgical purification step (dilution #624), 130 mL of 13 M solution is diluted to 130 mL. Calculate the final molarity.",
+        "hi": "क्षेत्र परिष्करण धातुकर्म शुद्धिकरण चरण (तनुकरण #624) में 13 M विलयन के 130 mL को 130 mL तक तनु किया जाता है। अंतिम मोलरता ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "14 M",
+          "hi": "14 M"
+        },
+        {
+          "en": "26 M",
+          "hi": "26 M"
+        },
+        {
+          "en": "12 M",
+          "hi": "12 M"
+        },
+        {
+          "en": "13 M",
+          "hi": "13 M"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrogen-advanced_Q234",
+      "difficulty": "Easy",
+      "question": {
+        "en": "Holding survival factor constant, initial tritium fraction grows by 15%. What percentage rise occurs in remaining tritium?",
+        "hi": "अवशेष गुणक को नियत रखते हुए प्रारंभिक ट्रिटियम अंश में 15% वृद्धि होने पर शेष ट्रिटियम में कितने प्रतिशत वृद्धि होगी?"
+      },
+      "options": [
+        {
+          "en": "25 %",
+          "hi": "25 %"
+        },
+        {
+          "en": "7 %",
+          "hi": "7 %"
+        },
+        {
+          "en": "15 %",
+          "hi": "15 %"
+        },
+        {
+          "en": "30 %",
+          "hi": "30 %"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrogen-advanced_Q235",
+      "difficulty": "Easy",
+      "question": {
+        "en": "Holding survival factor constant, initial tritium fraction grows by 25%. What percentage rise occurs in remaining tritium?",
+        "hi": "अवशेष गुणक को नियत रखते हुए प्रारंभिक ट्रिटियम अंश में 25% वृद्धि होने पर शेष ट्रिटियम में कितने प्रतिशत वृद्धि होगी?"
+      },
+      "options": [
+        {
+          "en": "25 %",
+          "hi": "25 %"
+        },
+        {
+          "en": "50 %",
+          "hi": "50 %"
+        },
+        {
+          "en": "35 %",
+          "hi": "35 %"
+        },
+        {
+          "en": "12 %",
+          "hi": "12 %"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrogen-advanced_Q236",
+      "difficulty": "Very Hard",
+      "topic": "Chemistry Hydrogen Advanced",
+      "subtopic": "Analytical Problem Solving",
+      "question": {
+        "en": "In an ideal gas sample at STP (case #625) following A + 2B → C, 15 mol of A reacts with 28 mol of B. How many moles of C are formed?",
+        "hi": "STP पर एक आदर्श गैस नमूने (प्रकरण #625) में अभिक्रिया A + 2B → C के लिए 15 mol A की 28 mol B से अभिक्रिया कराने पर C के कितने मोल बनेंगे?"
+      },
+      "options": [
+        {
+          "en": "14 mol",
+          "hi": "14 mol"
+        },
+        {
+          "en": "15 mol",
+          "hi": "15 mol"
+        },
+        {
+          "en": "16 mol",
+          "hi": "16 mol"
+        },
+        {
+          "en": "43 mol",
+          "hi": "43 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrogen-advanced_Q237",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "State 1 has initial tritium fraction=8 units, survival factor=2; State 2 has 16 units, 6. Find remaining tritium gain:",
+        "hi": "अवस्था 1 में प्रारंभिक ट्रिटियम अंश=8 units, अवशेष गुणक=2 तथा अवस्था 2 में 16 units, 6 है। शेष ट्रिटियम में वृद्धि ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "80 units",
+          "hi": "80 मात्रक"
+        },
+        {
+          "en": "16 units",
+          "hi": "16 मात्रक"
+        },
+        {
+          "en": "32 units",
+          "hi": "32 मात्रक"
+        },
+        {
+          "en": "96 units",
+          "hi": "96 मात्रक"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrogen-advanced_Q238",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "State 1 has initial tritium fraction=16 units, survival factor=2; State 2 has 32 units, 6. Find remaining tritium gain:",
+        "hi": "अवस्था 1 में प्रारंभिक ट्रिटियम अंश=16 units, अवशेष गुणक=2 तथा अवस्था 2 में 32 units, 6 है। शेष ट्रिटियम में वृद्धि ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "32 units",
+          "hi": "32 मात्रक"
+        },
+        {
+          "en": "64 units",
+          "hi": "64 मात्रक"
+        },
+        {
+          "en": "192 units",
+          "hi": "192 मात्रक"
+        },
+        {
+          "en": "160 units",
+          "hi": "160 मात्रक"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrogen-advanced_Q239",
+      "difficulty": "Hard",
+      "topic": "Chemistry Hydrogen Advanced",
+      "subtopic": "Analytical Problem Solving",
+      "question": {
+        "en": "For a buffer solution of weak acid and conjugate base (kinetics #626) with first-order half-life 28 min, calculate the time required for 87.5% completion.",
+        "hi": "दुर्बल अम्ल और संयुग्मी क्षार के बफर विलयन (बलगतिकी #626) में प्रथम कोटि अभिक्रिया की अर्ध-आयु 28 min है। 87.5% पूर्ण होने में लगा समय ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "83 min",
+          "hi": "83 min"
+        },
+        {
+          "en": "84 min",
+          "hi": "84 min"
+        },
+        {
+          "en": "28 min",
+          "hi": "28 min"
+        },
+        {
+          "en": "112 min",
+          "hi": "112 min"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrogen-advanced_Q240",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Compute thermal rate factor (k_eff) for temperature step = 2  and base factor = 5 units:",
+        "hi": "ताप चरण = 2  और आधार गुणक = 5 units के लिए तापीय दर गुणक (k_eff) की गणना कीजिए:"
+      },
+      "options": [
+        {
+          "en": "24 units",
+          "hi": "24 मात्रक"
+        },
+        {
+          "en": "20 units",
+          "hi": "20 मात्रक"
+        },
+        {
+          "en": "10 units",
+          "hi": "10 मात्रक"
+        },
+        {
+          "en": "40 units",
+          "hi": "40 मात्रक"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrogen-advanced_Q241",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Compute thermal rate factor (k_eff) for temperature step = 3  and base factor = 5 units:",
+        "hi": "ताप चरण = 3  और आधार गुणक = 5 units के लिए तापीय दर गुणक (k_eff) की गणना कीजिए:"
+      },
+      "options": [
+        {
+          "en": "45 units",
+          "hi": "45 मात्रक"
+        },
+        {
+          "en": "15 units",
+          "hi": "15 मात्रक"
+        },
+        {
+          "en": "90 units",
+          "hi": "90 मात्रक"
+        },
+        {
+          "en": "49 units",
+          "hi": "49 मात्रक"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrogen-advanced_Q242",
+      "difficulty": "Very Hard",
+      "topic": "Chemistry Hydrogen Advanced",
+      "subtopic": "Analytical Problem Solving",
+      "question": {
+        "en": "In a first-order decomposition reaction in a closed vessel (thermo #627), step enthalpies are ΔH₁ = 160 kJ, ΔH₂ = 65 kJ, and reverse step ΔH₃ = 8 kJ. Find ΔH_net = ΔH₁ + ΔH₂ − ΔH₃.",
+        "hi": "बंद पात्र में प्रथम कोटि अपघटन अभिक्रिया (ऊष्मागतिकी #627) में पद एन्थैल्पी ΔH₁ = 160 kJ, ΔH₂ = 65 kJ तथा व्युत्क्रम पद ΔH₃ = 8 kJ हैं। ΔH_net = ΔH₁ + ΔH₂ − ΔH₃ ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "95 kJ",
+          "hi": "95 kJ"
+        },
+        {
+          "en": "222 kJ",
+          "hi": "222 kJ"
+        },
+        {
+          "en": "217 kJ",
+          "hi": "217 kJ"
+        },
+        {
+          "en": "233 kJ",
+          "hi": "233 kJ"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrogen-advanced_Q243",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Find temperature step (T_r) if thermal rate factor = 24 units and base factor = 6 units:",
+        "hi": "यदि तापीय दर गुणक = 24 units और आधार गुणक = 6 units हो, तो ताप चरण (T_r) ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrogen-advanced_Q244",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Find temperature step (T_r) if thermal rate factor = 54 units and base factor = 6 units:",
+        "hi": "यदि तापीय दर गुणक = 54 units और आधार गुणक = 6 units हो, तो ताप चरण (T_r) ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "9",
+          "hi": "9"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrogen-advanced_Q245",
+      "difficulty": "Hard",
+      "topic": "Chemistry Hydrogen Advanced",
+      "subtopic": "Analytical Problem Solving",
+      "question": {
+        "en": "In a Daniell galvanic cell with non-standard concentrations (dilution #628), 130 mL of 17 M solution is diluted to 170 mL. Calculate the final molarity.",
+        "hi": "अमानक सांद्रता वाले डेनियल गैल्वेनिक सेल (तनुकरण #628) में 17 M विलयन के 130 mL को 170 mL तक तनु किया जाता है। अंतिम मोलरता ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "14 M",
+          "hi": "14 M"
+        },
+        {
+          "en": "26 M",
+          "hi": "26 M"
+        },
+        {
+          "en": "12 M",
+          "hi": "12 M"
+        },
+        {
+          "en": "13 M",
+          "hi": "13 M"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrogen-advanced_Q246",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "What base factor (k_0) corresponds to thermal rate factor = 28 units when temperature step is 2?",
+        "hi": "जब ताप चरण 2 हो, तो तापीय दर गुणक = 28 units के संगत आधार गुणक (k_0) क्या होगा?"
+      },
+      "options": [
+        {
+          "en": "14 units",
+          "hi": "14 मात्रक"
+        },
+        {
+          "en": "6 units",
+          "hi": "6 मात्रक"
+        },
+        {
+          "en": "7 units",
+          "hi": "7 मात्रक"
+        },
+        {
+          "en": "9 units",
+          "hi": "9 मात्रक"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrogen-advanced_Q247",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "What base factor (k_0) corresponds to thermal rate factor = 63 units when temperature step is 3?",
+        "hi": "जब ताप चरण 3 हो, तो तापीय दर गुणक = 63 units के संगत आधार गुणक (k_0) क्या होगा?"
+      },
+      "options": [
+        {
+          "en": "14 units",
+          "hi": "14 मात्रक"
+        },
+        {
+          "en": "6 units",
+          "hi": "6 मात्रक"
+        },
+        {
+          "en": "7 units",
+          "hi": "7 मात्रक"
+        },
+        {
+          "en": "9 units",
+          "hi": "9 मात्रक"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrogen-advanced_Q248",
+      "difficulty": "Very Hard",
+      "topic": "Chemistry Hydrogen Advanced",
+      "subtopic": "Analytical Problem Solving",
+      "question": {
+        "en": "In a dilute aqueous non-electrolyte solution (case #629) following A + 2B → C, 19 mol of A reacts with 36 mol of B. How many moles of C are formed?",
+        "hi": "तनु जलीय अन-विद्युतअपघट्य विलयन (प्रकरण #629) में अभिक्रिया A + 2B → C के लिए 19 mol A की 36 mol B से अभिक्रिया कराने पर C के कितने मोल बनेंगे?"
+      },
+      "options": [
+        {
+          "en": "18 mol",
+          "hi": "18 mol"
+        },
+        {
+          "en": "19 mol",
+          "hi": "19 mol"
+        },
+        {
+          "en": "20 mol",
+          "hi": "20 mol"
+        },
+        {
+          "en": "55 mol",
+          "hi": "55 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrogen-advanced_Q249",
+      "difficulty": "Easy",
+      "question": {
+        "en": "When temperature step becomes 2 times its initial value at fixed base factor, by what factor does thermal rate factor grow?",
+        "hi": "नियत आधार गुणक पर ताप चरण को प्रारंभिक मान का 2 गुना करने पर तापीय दर गुणक कितने गुना हो जाएगा?"
+      },
+      "options": [
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrogen-advanced_Q250",
+      "difficulty": "Easy",
+      "question": {
+        "en": "When temperature step becomes 3 times its initial value at fixed base factor, by what factor does thermal rate factor grow?",
+        "hi": "नियत आधार गुणक पर ताप चरण को प्रारंभिक मान का 3 गुना करने पर तापीय दर गुणक कितने गुना हो जाएगा?"
+      },
+      "options": [
+        {
+          "en": "10",
+          "hi": "10"
+        },
+        {
+          "en": "9",
+          "hi": "9"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrogen-advanced_Q251",
+      "difficulty": "Hard",
+      "topic": "Chemistry Hydrogen Advanced",
+      "subtopic": "Analytical Problem Solving",
+      "question": {
+        "en": "For an octahedral transition-metal complex (kinetics #630) with first-order half-life 16 min, calculate the time required for 87.5% completion.",
+        "hi": "अष्टफलकीय संक्रमण-धातु संकुल (बलगतिकी #630) में प्रथम कोटि अभिक्रिया की अर्ध-आयु 16 min है। 87.5% पूर्ण होने में लगा समय ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "47 min",
+          "hi": "47 min"
+        },
+        {
+          "en": "48 min",
+          "hi": "48 min"
+        },
+        {
+          "en": "16 min",
+          "hi": "16 min"
+        },
+        {
+          "en": "64 min",
+          "hi": "64 min"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrogen-advanced_Q252",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "If temperature step increases by 10% while base factor remains unchanged, find the percentage increase in thermal rate factor:",
+        "hi": "यदि आधार गुणक अपरिवर्तित रहे और ताप चरण में 10% की वृद्धि हो, तो तापीय दर गुणक में प्रतिशत वृद्धि ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "100 %",
+          "hi": "100 %"
+        },
+        {
+          "en": "21 %",
+          "hi": "21 %"
+        },
+        {
+          "en": "10 %",
+          "hi": "10 %"
+        },
+        {
+          "en": "20 %",
+          "hi": "20 %"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrogen-advanced_Q253",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "If temperature step increases by 20% while base factor remains unchanged, find the percentage increase in thermal rate factor:",
+        "hi": "यदि आधार गुणक अपरिवर्तित रहे और ताप चरण में 20% की वृद्धि हो, तो तापीय दर गुणक में प्रतिशत वृद्धि ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "44 %",
+          "hi": "44 %"
+        },
+        {
+          "en": "20 %",
+          "hi": "20 %"
+        },
+        {
+          "en": "40 %",
+          "hi": "40 %"
+        },
+        {
+          "en": "400 %",
+          "hi": "400 %"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrogen-advanced_Q254",
+      "difficulty": "Very Hard",
+      "topic": "Chemistry Hydrogen Advanced",
+      "subtopic": "Analytical Problem Solving",
+      "question": {
+        "en": "In a cubic crystal lattice with tetrahedral and octahedral voids (thermo #631), step enthalpies are ΔH₁ = 30 kJ, ΔH₂ = 70 kJ, and reverse step ΔH₃ = 8 kJ. Find ΔH_net = ΔH₁ + ΔH₂ − ΔH₃.",
+        "hi": "चतुष्फलकीय और अष्टफलकीय रिक्तियों वाले घनीय क्रिस्टल जालक (ऊष्मागतिकी #631) में पद एन्थैल्पी ΔH₁ = 30 kJ, ΔH₂ = 70 kJ तथा व्युत्क्रम पद ΔH₃ = 8 kJ हैं। ΔH_net = ΔH₁ + ΔH₂ − ΔH₃ ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "-40 kJ",
+          "hi": "-40 kJ"
+        },
+        {
+          "en": "97 kJ",
+          "hi": "97 kJ"
+        },
+        {
+          "en": "92 kJ",
+          "hi": "92 kJ"
+        },
+        {
+          "en": "108 kJ",
+          "hi": "108 kJ"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrogen-advanced_Q255",
+      "difficulty": "Easy",
+      "question": {
+        "en": "Calculate CO moles in syngas (n_CO_s) when coke moles is 3 mol and 1:1 stoichiometry is 1:",
+        "hi": "जब कोक मोल 3 mol और 1:1 रससमीकरणमिति 1 हो, तो सिनगैस में CO मोल (n_CO_s) की गणना कीजिए:"
+      },
+      "options": [
+        {
+          "en": "3 mol",
+          "hi": "3 mol"
+        },
+        {
+          "en": "4 mol",
+          "hi": "4 mol"
+        },
+        {
+          "en": "6 mol",
+          "hi": "6 mol"
+        },
+        {
+          "en": "5 mol",
+          "hi": "5 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrogen-advanced_Q256",
+      "difficulty": "Easy",
+      "question": {
+        "en": "Calculate CO moles in syngas (n_CO_s) when coke moles is 4 mol and 1:1 stoichiometry is 1:",
+        "hi": "जब कोक मोल 4 mol और 1:1 रससमीकरणमिति 1 हो, तो सिनगैस में CO मोल (n_CO_s) की गणना कीजिए:"
+      },
+      "options": [
+        {
+          "en": "6 mol",
+          "hi": "6 mol"
+        },
+        {
+          "en": "4 mol",
+          "hi": "4 mol"
+        },
+        {
+          "en": "5 mol",
+          "hi": "5 mol"
+        },
+        {
+          "en": "8 mol",
+          "hi": "8 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrogen-advanced_Q257",
+      "difficulty": "Hard",
+      "topic": "Chemistry Hydrogen Advanced",
+      "subtopic": "Analytical Problem Solving",
+      "question": {
+        "en": "In a Freundlich physisorption isotherm on activated charcoal (dilution #632), 140 mL of 4 M solution is diluted to 40 mL. Calculate the final molarity.",
+        "hi": "सक्रिय चारकोल पर फ्रॉयंडलिक भौतिक अधिशोषण समतापी (तनुकरण #632) में 4 M विलयन के 140 mL को 40 mL तक तनु किया जाता है। अंतिम मोलरता ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "15 M",
+          "hi": "15 M"
+        },
+        {
+          "en": "28 M",
+          "hi": "28 M"
+        },
+        {
+          "en": "13 M",
+          "hi": "13 M"
+        },
+        {
+          "en": "14 M",
+          "hi": "14 M"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrogen-advanced_Q258",
+      "difficulty": "Easy",
+      "question": {
+        "en": "What coke moles (n_C) yields CO moles in syngas of 6 mol if 1:1 stoichiometry is 1?",
+        "hi": "यदि 1:1 रससमीकरणमिति 1 हो, तो 6 mol सिनगैस में CO मोल प्राप्त करने के लिए कोक मोल (n_C) क्या होगा?"
+      },
+      "options": [
+        {
+          "en": "8 mol",
+          "hi": "8 mol"
+        },
+        {
+          "en": "5 mol",
+          "hi": "5 mol"
+        },
+        {
+          "en": "6 mol",
+          "hi": "6 mol"
+        },
+        {
+          "en": "7 mol",
+          "hi": "7 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrogen-advanced_Q259",
+      "difficulty": "Easy",
+      "question": {
+        "en": "What coke moles (n_C) yields CO moles in syngas of 7 mol if 1:1 stoichiometry is 1?",
+        "hi": "यदि 1:1 रससमीकरणमिति 1 हो, तो 7 mol सिनगैस में CO मोल प्राप्त करने के लिए कोक मोल (n_C) क्या होगा?"
+      },
+      "options": [
+        {
+          "en": "9 mol",
+          "hi": "9 mol"
+        },
+        {
+          "en": "6 mol",
+          "hi": "6 mol"
+        },
+        {
+          "en": "7 mol",
+          "hi": "7 mol"
+        },
+        {
+          "en": "8 mol",
+          "hi": "8 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrogen-advanced_Q260",
+      "difficulty": "Very Hard",
+      "topic": "Chemistry Hydrogen Advanced",
+      "subtopic": "Analytical Problem Solving",
+      "question": {
+        "en": "In an SN2 nucleophilic substitution of an alkyl halide (case #633) following A + 2B → C, 6 mol of A reacts with 10 mol of B. How many moles of C are formed?",
+        "hi": "ऐल्किल हैलाइड के SN2 नाभिकरागी प्रतिस्थापन (प्रकरण #633) में अभिक्रिया A + 2B → C के लिए 6 mol A की 10 mol B से अभिक्रिया कराने पर C के कितने मोल बनेंगे?"
+      },
+      "options": [
+        {
+          "en": "5 mol",
+          "hi": "5 mol"
+        },
+        {
+          "en": "6 mol",
+          "hi": "6 mol"
+        },
+        {
+          "en": "7 mol",
+          "hi": "7 mol"
+        },
+        {
+          "en": "16 mol",
+          "hi": "16 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrogen-advanced_Q261",
+      "difficulty": "Easy",
+      "question": {
+        "en": "Determine 1:1 stoichiometry (1) needed for CO moles in syngas = 9 mol at coke moles = 9 mol:",
+        "hi": "कोक मोल = 9 mol पर सिनगैस में CO मोल = 9 mol के लिए आवश्यक 1:1 रससमीकरणमिति (1) ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "0",
+          "hi": "0"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrogen-advanced_Q262",
+      "difficulty": "Easy",
+      "question": {
+        "en": "Determine 1:1 stoichiometry (1) needed for CO moles in syngas = 10 mol at coke moles = 10 mol:",
+        "hi": "कोक मोल = 10 mol पर सिनगैस में CO मोल = 10 mol के लिए आवश्यक 1:1 रससमीकरणमिति (1) ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "1",
+          "hi": "1"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "0",
+          "hi": "0"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrogen-advanced_Q263",
+      "difficulty": "Hard",
+      "topic": "Chemistry Hydrogen Advanced",
+      "subtopic": "Analytical Problem Solving",
+      "question": {
+        "en": "For an aldol condensation of an aliphatic aldehyde (kinetics #634) with first-order half-life 20 min, calculate the time required for 87.5% completion.",
+        "hi": "ऐलिफैटिक ऐल्डिहाइड के ऐल्डोल संघनन (बलगतिकी #634) में प्रथम कोटि अभिक्रिया की अर्ध-आयु 20 min है। 87.5% पूर्ण होने में लगा समय ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "59 min",
+          "hi": "59 min"
+        },
+        {
+          "en": "60 min",
+          "hi": "60 min"
+        },
+        {
+          "en": "20 min",
+          "hi": "20 min"
+        },
+        {
+          "en": "80 min",
+          "hi": "80 min"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrogen-advanced_Q264",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Find the change in CO moles in syngas when coke moles rises from 12 mol to 14 mol at 1:1 stoichiometry = 1:",
+        "hi": "1:1 रससमीकरणमिति = 1 पर कोक मोल के 12 mol से 14 mol तक बढ़ने पर सिनगैस में CO मोल में परिवर्तन ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "4 mol",
+          "hi": "4 mol"
+        },
+        {
+          "en": "2 mol",
+          "hi": "2 mol"
+        },
+        {
+          "en": "1 mol",
+          "hi": "1 mol"
+        },
+        {
+          "en": "3 mol",
+          "hi": "3 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrogen-advanced_Q265",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Find the change in CO moles in syngas when coke moles rises from 13 mol to 15 mol at 1:1 stoichiometry = 1:",
+        "hi": "1:1 रससमीकरणमिति = 1 पर कोक मोल के 13 mol से 15 mol तक बढ़ने पर सिनगैस में CO मोल में परिवर्तन ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "3 mol",
+          "hi": "3 mol"
+        },
+        {
+          "en": "4 mol",
+          "hi": "4 mol"
+        },
+        {
+          "en": "2 mol",
+          "hi": "2 mol"
+        },
+        {
+          "en": "1 mol",
+          "hi": "1 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrogen-advanced_Q266",
+      "difficulty": "Very Hard",
+      "topic": "Chemistry Hydrogen Advanced",
+      "subtopic": "Analytical Problem Solving",
+      "question": {
+        "en": "In a xenon fluorides hydrolysis pathway (thermo #635), step enthalpies are ΔH₁ = 70 kJ, ΔH₂ = 70 kJ, and reverse step ΔH₃ = 8 kJ. Find ΔH_net = ΔH₁ + ΔH₂ − ΔH₃.",
+        "hi": "जीनॉन फ्लोराइड के जल-अपघटन मार्ग (ऊष्मागतिकी #635) में पद एन्थैल्पी ΔH₁ = 70 kJ, ΔH₂ = 70 kJ तथा व्युत्क्रम पद ΔH₃ = 8 kJ हैं। ΔH_net = ΔH₁ + ΔH₂ − ΔH₃ ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "0 kJ",
+          "hi": "0 kJ"
+        },
+        {
+          "en": "137 kJ",
+          "hi": "137 kJ"
+        },
+        {
+          "en": "132 kJ",
+          "hi": "132 kJ"
+        },
+        {
+          "en": "148 kJ",
+          "hi": "148 kJ"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrogen-advanced_Q267",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Two setups have coke moles values 15 mol and 16 mol with common 1:1 stoichiometry 1. Find total CO moles in syngas:",
+        "hi": "दो व्यवस्थाओं में कोक मोल के मान 15 mol और 16 mol तथा उभयनिष्ठ 1:1 रससमीकरणमिति 1 है। कुल सिनगैस में CO मोल ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "15 mol",
+          "hi": "15 mol"
+        },
+        {
+          "en": "16 mol",
+          "hi": "16 mol"
+        },
+        {
+          "en": "32 mol",
+          "hi": "32 mol"
+        },
+        {
+          "en": "31 mol",
+          "hi": "31 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrogen-advanced_Q268",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Two setups have coke moles values 16 mol and 17 mol with common 1:1 stoichiometry 1. Find total CO moles in syngas:",
+        "hi": "दो व्यवस्थाओं में कोक मोल के मान 16 mol और 17 mol तथा उभयनिष्ठ 1:1 रससमीकरणमिति 1 है। कुल सिनगैस में CO मोल ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "17 mol",
+          "hi": "17 mol"
+        },
+        {
+          "en": "34 mol",
+          "hi": "34 mol"
+        },
+        {
+          "en": "33 mol",
+          "hi": "33 mol"
+        },
+        {
+          "en": "16 mol",
+          "hi": "16 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrogen-advanced_Q269",
+      "difficulty": "Hard",
+      "topic": "Chemistry Hydrogen Advanced",
+      "subtopic": "Analytical Problem Solving",
+      "question": {
+        "en": "In a zone-refining metallurgical purification step (dilution #636), 140 mL of 8 M solution is diluted to 80 mL. Calculate the final molarity.",
+        "hi": "क्षेत्र परिष्करण धातुकर्म शुद्धिकरण चरण (तनुकरण #636) में 8 M विलयन के 140 mL को 80 mL तक तनु किया जाता है। अंतिम मोलरता ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "15 M",
+          "hi": "15 M"
+        },
+        {
+          "en": "28 M",
+          "hi": "28 M"
+        },
+        {
+          "en": "13 M",
+          "hi": "13 M"
+        },
+        {
+          "en": "14 M",
+          "hi": "14 M"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrogen-advanced_Q270",
+      "difficulty": "Easy",
+      "question": {
+        "en": "If coke moles is scaled by 2 and 1:1 stoichiometry by 3, by what factor does CO moles in syngas multiply?",
+        "hi": "यदि कोक मोल को 2 गुना और 1:1 रससमीकरणमिति को 3 गुना कर दिया जाए, तो सिनगैस में CO मोल कितने गुना हो जाएगा?"
+      },
+      "options": [
+        {
+          "en": "8",
+          "hi": "8"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "7",
+          "hi": "7"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrogen-advanced_Q271",
+      "difficulty": "Easy",
+      "question": {
+        "en": "If coke moles is scaled by 3 and 1:1 stoichiometry by 4, by what factor does CO moles in syngas multiply?",
+        "hi": "यदि कोक मोल को 3 गुना और 1:1 रससमीकरणमिति को 4 गुना कर दिया जाए, तो सिनगैस में CO मोल कितने गुना हो जाएगा?"
+      },
+      "options": [
+        {
+          "en": "11",
+          "hi": "11"
+        },
+        {
+          "en": "12",
+          "hi": "12"
+        },
+        {
+          "en": "7",
+          "hi": "7"
+        },
+        {
+          "en": "13",
+          "hi": "13"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrogen-advanced_Q272",
+      "difficulty": "Very Hard",
+      "topic": "Chemistry Hydrogen Advanced",
+      "subtopic": "Analytical Problem Solving",
+      "question": {
+        "en": "In an ideal gas sample at STP (case #637) following A + 2B → C, 10 mol of A reacts with 18 mol of B. How many moles of C are formed?",
+        "hi": "STP पर एक आदर्श गैस नमूने (प्रकरण #637) में अभिक्रिया A + 2B → C के लिए 10 mol A की 18 mol B से अभिक्रिया कराने पर C के कितने मोल बनेंगे?"
+      },
+      "options": [
+        {
+          "en": "9 mol",
+          "hi": "9 mol"
+        },
+        {
+          "en": "10 mol",
+          "hi": "10 mol"
+        },
+        {
+          "en": "11 mol",
+          "hi": "11 mol"
+        },
+        {
+          "en": "28 mol",
+          "hi": "28 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrogen-advanced_Q273",
+      "difficulty": "Easy",
+      "question": {
+        "en": "Holding 1:1 stoichiometry constant, coke moles grows by 15%. What percentage rise occurs in CO moles in syngas?",
+        "hi": "1:1 रससमीकरणमिति को नियत रखते हुए कोक मोल में 15% वृद्धि होने पर सिनगैस में CO मोल में कितने प्रतिशत वृद्धि होगी?"
+      },
+      "options": [
+        {
+          "en": "25 %",
+          "hi": "25 %"
+        },
+        {
+          "en": "7 %",
+          "hi": "7 %"
+        },
+        {
+          "en": "15 %",
+          "hi": "15 %"
+        },
+        {
+          "en": "30 %",
+          "hi": "30 %"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrogen-advanced_Q274",
+      "difficulty": "Easy",
+      "question": {
+        "en": "Holding 1:1 stoichiometry constant, coke moles grows by 25%. What percentage rise occurs in CO moles in syngas?",
+        "hi": "1:1 रससमीकरणमिति को नियत रखते हुए कोक मोल में 25% वृद्धि होने पर सिनगैस में CO मोल में कितने प्रतिशत वृद्धि होगी?"
+      },
+      "options": [
+        {
+          "en": "50 %",
+          "hi": "50 %"
+        },
+        {
+          "en": "35 %",
+          "hi": "35 %"
+        },
+        {
+          "en": "12 %",
+          "hi": "12 %"
+        },
+        {
+          "en": "25 %",
+          "hi": "25 %"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrogen-advanced_Q275",
+      "difficulty": "Hard",
+      "topic": "Chemistry Hydrogen Advanced",
+      "subtopic": "Analytical Problem Solving",
+      "question": {
+        "en": "For a buffer solution of weak acid and conjugate base (kinetics #638) with first-order half-life 24 min, calculate the time required for 87.5% completion.",
+        "hi": "दुर्बल अम्ल और संयुग्मी क्षार के बफर विलयन (बलगतिकी #638) में प्रथम कोटि अभिक्रिया की अर्ध-आयु 24 min है। 87.5% पूर्ण होने में लगा समय ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "71 min",
+          "hi": "71 min"
+        },
+        {
+          "en": "72 min",
+          "hi": "72 min"
+        },
+        {
+          "en": "24 min",
+          "hi": "24 min"
+        },
+        {
+          "en": "96 min",
+          "hi": "96 min"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrogen-advanced_Q276",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "State 1 has coke moles=3 mol, 1:1 stoichiometry=1; State 2 has 6 mol, 3. Find CO moles in syngas gain:",
+        "hi": "अवस्था 1 में कोक मोल=3 mol, 1:1 रससमीकरणमिति=1 तथा अवस्था 2 में 6 mol, 3 है। सिनगैस में CO मोल में वृद्धि ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "3 mol",
+          "hi": "3 mol"
+        },
+        {
+          "en": "6 mol",
+          "hi": "6 mol"
+        },
+        {
+          "en": "18 mol",
+          "hi": "18 mol"
+        },
+        {
+          "en": "15 mol",
+          "hi": "15 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrogen-advanced_Q277",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "State 1 has coke moles=4 mol, 1:1 stoichiometry=1; State 2 has 8 mol, 3. Find CO moles in syngas gain:",
+        "hi": "अवस्था 1 में कोक मोल=4 mol, 1:1 रससमीकरणमिति=1 तथा अवस्था 2 में 8 mol, 3 है। सिनगैस में CO मोल में वृद्धि ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "24 mol",
+          "hi": "24 mol"
+        },
+        {
+          "en": "20 mol",
+          "hi": "20 mol"
+        },
+        {
+          "en": "4 mol",
+          "hi": "4 mol"
+        },
+        {
+          "en": "8 mol",
+          "hi": "8 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrogen-advanced_Q278",
+      "difficulty": "Very Hard",
+      "topic": "Chemistry Hydrogen Advanced",
+      "subtopic": "Analytical Problem Solving",
+      "question": {
+        "en": "In a first-order decomposition reaction in a closed vessel (thermo #639), step enthalpies are ΔH₁ = 110 kJ, ΔH₂ = 70 kJ, and reverse step ΔH₃ = 8 kJ. Find ΔH_net = ΔH₁ + ΔH₂ − ΔH₃.",
+        "hi": "बंद पात्र में प्रथम कोटि अपघटन अभिक्रिया (ऊष्मागतिकी #639) में पद एन्थैल्पी ΔH₁ = 110 kJ, ΔH₂ = 70 kJ तथा व्युत्क्रम पद ΔH₃ = 8 kJ हैं। ΔH_net = ΔH₁ + ΔH₂ − ΔH₃ ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "40 kJ",
+          "hi": "40 kJ"
+        },
+        {
+          "en": "177 kJ",
+          "hi": "177 kJ"
+        },
+        {
+          "en": "172 kJ",
+          "hi": "172 kJ"
+        },
+        {
+          "en": "188 kJ",
+          "hi": "188 kJ"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrogen-advanced_Q279",
+      "difficulty": "Easy",
+      "question": {
+        "en": "Calculate hydrogen gas moles (n_H2_e) when 2-Faraday batches is 2 F and H2 per 2F is 1:",
+        "hi": "जब 2-फैराडे बैच 2 F और प्रति 2F H2 1 हो, तो हाइड्रोजन गैस मोल (n_H2_e) की गणना कीजिए:"
+      },
+      "options": [
+        {
+          "en": "3 mol",
+          "hi": "3 mol"
+        },
+        {
+          "en": "4 mol",
+          "hi": "4 mol"
+        },
+        {
+          "en": "1 mol",
+          "hi": "1 mol"
+        },
+        {
+          "en": "2 mol",
+          "hi": "2 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrogen-advanced_Q280",
+      "difficulty": "Easy",
+      "question": {
+        "en": "Calculate hydrogen gas moles (n_H2_e) when 2-Faraday batches is 3 F and H2 per 2F is 1:",
+        "hi": "जब 2-फैराडे बैच 3 F और प्रति 2F H2 1 हो, तो हाइड्रोजन गैस मोल (n_H2_e) की गणना कीजिए:"
+      },
+      "options": [
+        {
+          "en": "3 mol",
+          "hi": "3 mol"
+        },
+        {
+          "en": "4 mol",
+          "hi": "4 mol"
+        },
+        {
+          "en": "6 mol",
+          "hi": "6 mol"
+        },
+        {
+          "en": "5 mol",
+          "hi": "5 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrogen-advanced_Q281",
+      "difficulty": "Hard",
+      "topic": "Chemistry Hydrogen Advanced",
+      "subtopic": "Analytical Problem Solving",
+      "question": {
+        "en": "In a Daniell galvanic cell with non-standard concentrations (dilution #640), 140 mL of 12 M solution is diluted to 120 mL. Calculate the final molarity.",
+        "hi": "अमानक सांद्रता वाले डेनियल गैल्वेनिक सेल (तनुकरण #640) में 12 M विलयन के 140 mL को 120 mL तक तनु किया जाता है। अंतिम मोलरता ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "15 M",
+          "hi": "15 M"
+        },
+        {
+          "en": "28 M",
+          "hi": "28 M"
+        },
+        {
+          "en": "13 M",
+          "hi": "13 M"
+        },
+        {
+          "en": "14 M",
+          "hi": "14 M"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrogen-advanced_Q282",
+      "difficulty": "Easy",
+      "question": {
+        "en": "What 2-Faraday batches (n_F_e) yields hydrogen gas moles of 5 mol if H2 per 2F is 1?",
+        "hi": "यदि प्रति 2F H2 1 हो, तो 5 mol हाइड्रोजन गैस मोल प्राप्त करने के लिए 2-फैराडे बैच (n_F_e) क्या होगा?"
+      },
+      "options": [
+        {
+          "en": "4 F",
+          "hi": "4 F"
+        },
+        {
+          "en": "5 F",
+          "hi": "5 F"
+        },
+        {
+          "en": "6 F",
+          "hi": "6 F"
+        },
+        {
+          "en": "7 F",
+          "hi": "7 F"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrogen-advanced_Q283",
+      "difficulty": "Easy",
+      "question": {
+        "en": "What 2-Faraday batches (n_F_e) yields hydrogen gas moles of 6 mol if H2 per 2F is 1?",
+        "hi": "यदि प्रति 2F H2 1 हो, तो 6 mol हाइड्रोजन गैस मोल प्राप्त करने के लिए 2-फैराडे बैच (n_F_e) क्या होगा?"
+      },
+      "options": [
+        {
+          "en": "8 F",
+          "hi": "8 F"
+        },
+        {
+          "en": "5 F",
+          "hi": "5 F"
+        },
+        {
+          "en": "6 F",
+          "hi": "6 F"
+        },
+        {
+          "en": "7 F",
+          "hi": "7 F"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrogen-advanced_Q284",
+      "difficulty": "Very Hard",
+      "topic": "Chemistry Hydrogen Advanced",
+      "subtopic": "Analytical Problem Solving",
+      "question": {
+        "en": "In a dilute aqueous non-electrolyte solution (case #641) following A + 2B → C, 14 mol of A reacts with 26 mol of B. How many moles of C are formed?",
+        "hi": "तनु जलीय अन-विद्युतअपघट्य विलयन (प्रकरण #641) में अभिक्रिया A + 2B → C के लिए 14 mol A की 26 mol B से अभिक्रिया कराने पर C के कितने मोल बनेंगे?"
+      },
+      "options": [
+        {
+          "en": "13 mol",
+          "hi": "13 mol"
+        },
+        {
+          "en": "14 mol",
+          "hi": "14 mol"
+        },
+        {
+          "en": "15 mol",
+          "hi": "15 mol"
+        },
+        {
+          "en": "40 mol",
+          "hi": "40 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrogen-advanced_Q285",
+      "difficulty": "Easy",
+      "question": {
+        "en": "Determine H2 per 2F (1) needed for hydrogen gas moles = 8 mol at 2-Faraday batches = 8 F:",
+        "hi": "2-फैराडे बैच = 8 F पर हाइड्रोजन गैस मोल = 8 mol के लिए आवश्यक प्रति 2F H2 (1) ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "0",
+          "hi": "0"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrogen-advanced_Q286",
+      "difficulty": "Easy",
+      "question": {
+        "en": "Determine H2 per 2F (1) needed for hydrogen gas moles = 9 mol at 2-Faraday batches = 9 F:",
+        "hi": "2-फैराडे बैच = 9 F पर हाइड्रोजन गैस मोल = 9 mol के लिए आवश्यक प्रति 2F H2 (1) ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "0",
+          "hi": "0"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrogen-advanced_Q287",
+      "difficulty": "Hard",
+      "topic": "Chemistry Hydrogen Advanced",
+      "subtopic": "Analytical Problem Solving",
+      "question": {
+        "en": "For an octahedral transition-metal complex (kinetics #642) with first-order half-life 28 min, calculate the time required for 87.5% completion.",
+        "hi": "अष्टफलकीय संक्रमण-धातु संकुल (बलगतिकी #642) में प्रथम कोटि अभिक्रिया की अर्ध-आयु 28 min है। 87.5% पूर्ण होने में लगा समय ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "83 min",
+          "hi": "83 min"
+        },
+        {
+          "en": "84 min",
+          "hi": "84 min"
+        },
+        {
+          "en": "28 min",
+          "hi": "28 min"
+        },
+        {
+          "en": "112 min",
+          "hi": "112 min"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrogen-advanced_Q288",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Find the change in hydrogen gas moles when 2-Faraday batches rises from 11 F to 13 F at H2 per 2F = 1:",
+        "hi": "प्रति 2F H2 = 1 पर 2-फैराडे बैच के 11 F से 13 F तक बढ़ने पर हाइड्रोजन गैस मोल में परिवर्तन ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "3 mol",
+          "hi": "3 mol"
+        },
+        {
+          "en": "4 mol",
+          "hi": "4 mol"
+        },
+        {
+          "en": "2 mol",
+          "hi": "2 mol"
+        },
+        {
+          "en": "1 mol",
+          "hi": "1 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrogen-advanced_Q289",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Find the change in hydrogen gas moles when 2-Faraday batches rises from 12 F to 14 F at H2 per 2F = 1:",
+        "hi": "प्रति 2F H2 = 1 पर 2-फैराडे बैच के 12 F से 14 F तक बढ़ने पर हाइड्रोजन गैस मोल में परिवर्तन ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "1 mol",
+          "hi": "1 mol"
+        },
+        {
+          "en": "3 mol",
+          "hi": "3 mol"
+        },
+        {
+          "en": "4 mol",
+          "hi": "4 mol"
+        },
+        {
+          "en": "2 mol",
+          "hi": "2 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrogen-advanced_Q290",
+      "difficulty": "Very Hard",
+      "topic": "Chemistry Hydrogen Advanced",
+      "subtopic": "Analytical Problem Solving",
+      "question": {
+        "en": "In a cubic crystal lattice with tetrahedral and octahedral voids (thermo #643), step enthalpies are ΔH₁ = 150 kJ, ΔH₂ = 70 kJ, and reverse step ΔH₃ = 8 kJ. Find ΔH_net = ΔH₁ + ΔH₂ − ΔH₃.",
+        "hi": "चतुष्फलकीय और अष्टफलकीय रिक्तियों वाले घनीय क्रिस्टल जालक (ऊष्मागतिकी #643) में पद एन्थैल्पी ΔH₁ = 150 kJ, ΔH₂ = 70 kJ तथा व्युत्क्रम पद ΔH₃ = 8 kJ हैं। ΔH_net = ΔH₁ + ΔH₂ − ΔH₃ ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "80 kJ",
+          "hi": "80 kJ"
+        },
+        {
+          "en": "217 kJ",
+          "hi": "217 kJ"
+        },
+        {
+          "en": "212 kJ",
+          "hi": "212 kJ"
+        },
+        {
+          "en": "228 kJ",
+          "hi": "228 kJ"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrogen-advanced_Q291",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Two setups have 2-Faraday batches values 14 F and 15 F with common H2 per 2F 1. Find total hydrogen gas moles:",
+        "hi": "दो व्यवस्थाओं में 2-फैराडे बैच के मान 14 F और 15 F तथा उभयनिष्ठ प्रति 2F H2 1 है। कुल हाइड्रोजन गैस मोल ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "29 mol",
+          "hi": "29 mol"
+        },
+        {
+          "en": "14 mol",
+          "hi": "14 mol"
+        },
+        {
+          "en": "15 mol",
+          "hi": "15 mol"
+        },
+        {
+          "en": "30 mol",
+          "hi": "30 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrogen-advanced_Q292",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Two setups have 2-Faraday batches values 15 F and 16 F with common H2 per 2F 1. Find total hydrogen gas moles:",
+        "hi": "दो व्यवस्थाओं में 2-फैराडे बैच के मान 15 F और 16 F तथा उभयनिष्ठ प्रति 2F H2 1 है। कुल हाइड्रोजन गैस मोल ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "15 mol",
+          "hi": "15 mol"
+        },
+        {
+          "en": "16 mol",
+          "hi": "16 mol"
+        },
+        {
+          "en": "32 mol",
+          "hi": "32 mol"
+        },
+        {
+          "en": "31 mol",
+          "hi": "31 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrogen-advanced_Q293",
+      "difficulty": "Hard",
+      "topic": "Chemistry Hydrogen Advanced",
+      "subtopic": "Analytical Problem Solving",
+      "question": {
+        "en": "In a Freundlich physisorption isotherm on activated charcoal (dilution #644), 140 mL of 16 M solution is diluted to 160 mL. Calculate the final molarity.",
+        "hi": "सक्रिय चारकोल पर फ्रॉयंडलिक भौतिक अधिशोषण समतापी (तनुकरण #644) में 16 M विलयन के 140 mL को 160 mL तक तनु किया जाता है। अंतिम मोलरता ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "15 M",
+          "hi": "15 M"
+        },
+        {
+          "en": "28 M",
+          "hi": "28 M"
+        },
+        {
+          "en": "13 M",
+          "hi": "13 M"
+        },
+        {
+          "en": "14 M",
+          "hi": "14 M"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrogen-advanced_Q294",
+      "difficulty": "Easy",
+      "question": {
+        "en": "If 2-Faraday batches is scaled by 2 and H2 per 2F by 3, by what factor does hydrogen gas moles multiply?",
+        "hi": "यदि 2-फैराडे बैच को 2 गुना और प्रति 2F H2 को 3 गुना कर दिया जाए, तो हाइड्रोजन गैस मोल कितने गुना हो जाएगा?"
+      },
+      "options": [
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "7",
+          "hi": "7"
+        },
+        {
+          "en": "8",
+          "hi": "8"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrogen-advanced_Q295",
+      "difficulty": "Easy",
+      "question": {
+        "en": "If 2-Faraday batches is scaled by 3 and H2 per 2F by 4, by what factor does hydrogen gas moles multiply?",
+        "hi": "यदि 2-फैराडे बैच को 3 गुना और प्रति 2F H2 को 4 गुना कर दिया जाए, तो हाइड्रोजन गैस मोल कितने गुना हो जाएगा?"
+      },
+      "options": [
+        {
+          "en": "11",
+          "hi": "11"
+        },
+        {
+          "en": "12",
+          "hi": "12"
+        },
+        {
+          "en": "7",
+          "hi": "7"
+        },
+        {
+          "en": "13",
+          "hi": "13"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrogen-advanced_Q296",
+      "difficulty": "Very Hard",
+      "topic": "Chemistry Hydrogen Advanced",
+      "subtopic": "Analytical Problem Solving",
+      "question": {
+        "en": "In an SN2 nucleophilic substitution of an alkyl halide (case #645) following A + 2B → C, 18 mol of A reacts with 34 mol of B. How many moles of C are formed?",
+        "hi": "ऐल्किल हैलाइड के SN2 नाभिकरागी प्रतिस्थापन (प्रकरण #645) में अभिक्रिया A + 2B → C के लिए 18 mol A की 34 mol B से अभिक्रिया कराने पर C के कितने मोल बनेंगे?"
+      },
+      "options": [
+        {
+          "en": "17 mol",
+          "hi": "17 mol"
+        },
+        {
+          "en": "18 mol",
+          "hi": "18 mol"
+        },
+        {
+          "en": "19 mol",
+          "hi": "19 mol"
+        },
+        {
+          "en": "52 mol",
+          "hi": "52 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrogen-advanced_Q297",
+      "difficulty": "Easy",
+      "question": {
+        "en": "Holding H2 per 2F constant, 2-Faraday batches grows by 15%. What percentage rise occurs in hydrogen gas moles?",
+        "hi": "प्रति 2F H2 को नियत रखते हुए 2-फैराडे बैच में 15% वृद्धि होने पर हाइड्रोजन गैस मोल में कितने प्रतिशत वृद्धि होगी?"
+      },
+      "options": [
+        {
+          "en": "15 %",
+          "hi": "15 %"
+        },
+        {
+          "en": "30 %",
+          "hi": "30 %"
+        },
+        {
+          "en": "25 %",
+          "hi": "25 %"
+        },
+        {
+          "en": "7 %",
+          "hi": "7 %"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrogen-advanced_Q298",
+      "difficulty": "Easy",
+      "question": {
+        "en": "Holding H2 per 2F constant, 2-Faraday batches grows by 25%. What percentage rise occurs in hydrogen gas moles?",
+        "hi": "प्रति 2F H2 को नियत रखते हुए 2-फैराडे बैच में 25% वृद्धि होने पर हाइड्रोजन गैस मोल में कितने प्रतिशत वृद्धि होगी?"
+      },
+      "options": [
+        {
+          "en": "25 %",
+          "hi": "25 %"
+        },
+        {
+          "en": "50 %",
+          "hi": "50 %"
+        },
+        {
+          "en": "35 %",
+          "hi": "35 %"
+        },
+        {
+          "en": "12 %",
+          "hi": "12 %"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrogen-advanced_Q299",
+      "difficulty": "Hard",
+      "topic": "Chemistry Hydrogen Advanced",
+      "subtopic": "Analytical Problem Solving",
+      "question": {
+        "en": "For an aldol condensation of an aliphatic aldehyde (kinetics #646) with first-order half-life 32 min, calculate the time required for 87.5% completion.",
+        "hi": "ऐलिफैटिक ऐल्डिहाइड के ऐल्डोल संघनन (बलगतिकी #646) में प्रथम कोटि अभिक्रिया की अर्ध-आयु 32 min है। 87.5% पूर्ण होने में लगा समय ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "95 min",
+          "hi": "95 min"
+        },
+        {
+          "en": "96 min",
+          "hi": "96 min"
+        },
+        {
+          "en": "32 min",
+          "hi": "32 min"
+        },
+        {
+          "en": "128 min",
+          "hi": "128 min"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-hydrogen-advanced_Q300",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "State 1 has 2-Faraday batches=2 F, H2 per 2F=1; State 2 has 4 F, 3. Find hydrogen gas moles gain:",
+        "hi": "अवस्था 1 में 2-फैराडे बैच=2 F, प्रति 2F H2=1 तथा अवस्था 2 में 4 F, 3 है। हाइड्रोजन गैस मोल में वृद्धि ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "4 mol",
+          "hi": "4 mol"
+        },
+        {
+          "en": "12 mol",
+          "hi": "12 mol"
+        },
+        {
+          "en": "10 mol",
+          "hi": "10 mol"
+        },
+        {
+          "en": "2 mol",
+          "hi": "2 mol"
+        }
+      ]
+    }
+  ],
+  "answerKeys": {
+    "chemistry-hydrogen-advanced_Q001": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Temporary hardness of water corresponds to Ca(HCO₃)₂ and Mg(HCO₃)₂.",
+        "hi": "जल की अस्थायी कठोरता के लिए उत्तर Ca(HCO₃)₂ and Mg(HCO₃)₂ है।"
+      },
+      "steps": {
+        "en": [
+          "Recall water hardness chemistry.",
+          "Answer: Ca(HCO₃)₂ and Mg(HCO₃)₂."
+        ],
+        "hi": [
+          "जल कठोरता रसायन याद करें।",
+          "उत्तर: Ca(HCO₃)₂ and Mg(HCO₃)₂।"
+        ]
+      }
+    },
+    "chemistry-hydrogen-advanced_Q002": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "M = 10/11.2 ⇒ strength = (10/11.2)×34 = 30.4 g/L.",
+        "hi": "सांद्रता = (10/11.2)×34 = 30.4 g/L।"
+      },
+      "steps": {
+        "en": [
+          "Use M = V_str / 11.2.",
+          "Strength = M × 34 = 30.4 g/L."
+        ],
+        "hi": [
+          "M = V_str / 11.2 निकालें।",
+          "सांद्रता = 30.4 g/L।"
+        ]
+      }
+    },
+    "chemistry-hydrogen-advanced_Q003": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Calgon used for water softening corresponds to Na₆P₆O₁₈ (sodium hexametaphosphate).",
+        "hi": "जल मृदुकरण में प्रयुक्त कैलगॉन के लिए उत्तर Na₆P₆O₁₈ (sodium hexametaphosphate) है।"
+      },
+      "steps": {
+        "en": [
+          "Recall water hardness chemistry.",
+          "Answer: Na₆P₆O₁₈ (sodium hexametaphosphate)."
+        ],
+        "hi": [
+          "जल कठोरता रसायन याद करें।",
+          "उत्तर: Na₆P₆O₁₈ (sodium hexametaphosphate)।"
+        ]
+      }
+    },
+    "chemistry-hydrogen-advanced_Q004": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "M = 20/11.2 ⇒ strength = (20/11.2)×34 = 60.7 g/L.",
+        "hi": "सांद्रता = (20/11.2)×34 = 60.7 g/L।"
+      },
+      "steps": {
+        "en": [
+          "Use M = V_str / 11.2.",
+          "Strength = M × 34 = 60.7 g/L."
+        ],
+        "hi": [
+          "M = V_str / 11.2 निकालें।",
+          "सांद्रता = 60.7 g/L।"
+        ]
+      }
+    },
+    "chemistry-hydrogen-advanced_Q005": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Using V_str = 11·M_h·11 = 11×1×1 = 11 V.",
+        "hi": "सूत्र V_str = 11·M_h·11 से V_str = 11×1×1 = 11 V।"
+      },
+      "steps": {
+        "en": [
+          "Using V_str = 11·M_h·11 = 11×1×1 = 11 V."
+        ],
+        "hi": [
+          "सूत्र V_str = 11·M_h·11 से V_str = 11×1×1 = 11 V।"
+        ]
+      }
+    },
+    "chemistry-hydrogen-advanced_Q006": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "B is the limiting reagent (12/2 = 6 < 7). Hence moles of C formed = 6 mol.",
+        "hi": "B सीमांत अभिकर्मक है (12/2 = 6 < 7)। अतः निर्मित C के मोल = 6 mol।"
+      },
+      "steps": {
+        "en": [
+          "B is the limiting reagent (12/2 = 6 < 7). Hence moles of C formed = 6 mol."
+        ],
+        "hi": [
+          "B सीमांत अभिकर्मक है (12/2 = 6 < 7)। अतः निर्मित C के मोल = 6 mol।"
+        ]
+      }
+    },
+    "chemistry-hydrogen-advanced_Q007": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Using V_str = 11·M_h·11 = 11×2×1 = 22 V.",
+        "hi": "सूत्र V_str = 11·M_h·11 से V_str = 11×2×1 = 22 V।"
+      },
+      "steps": {
+        "en": [
+          "Using V_str = 11·M_h·11 = 11×2×1 = 22 V."
+        ],
+        "hi": [
+          "सूत्र V_str = 11·M_h·11 से V_str = 11×2×1 = 22 V।"
+        ]
+      }
+    },
+    "chemistry-hydrogen-advanced_Q008": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "For 87.5% completion, 3 half-lives elapse: t = 3 × 16 = 48 min.",
+        "hi": "87.5% पूर्ण होने में 3 अर्ध-आयु लगती हैं: t = 3 × 16 = 48 min।"
+      },
+      "steps": {
+        "en": [
+          "For 87.5% completion, 3 half-lives elapse: t = 3 × 16 = 48 min."
+        ],
+        "hi": [
+          "87.5% पूर्ण होने में 3 अर्ध-आयु लगती हैं: t = 3 × 16 = 48 min।"
+        ]
+      }
+    },
+    "chemistry-hydrogen-advanced_Q009": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Rearranging gives M_h = V_str/(11·11) = 44/(11×1) = 4 M.",
+        "hi": "पुनर्व्यवस्थित करने पर M_h = V_str/(11·11) = 44/(11×1) = 4 M।"
+      },
+      "steps": {
+        "en": [
+          "Rearranging gives M_h = V_str/(11·11) = 44/(11×1) = 4 M."
+        ],
+        "hi": [
+          "पुनर्व्यवस्थित करने पर M_h = V_str/(11·11) = 44/(11×1) = 4 M।"
+        ]
+      }
+    },
+    "chemistry-hydrogen-advanced_Q010": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Rearranging gives M_h = V_str/(11·11) = 55/(11×1) = 5 M.",
+        "hi": "पुनर्व्यवस्थित करने पर M_h = V_str/(11·11) = 55/(11×1) = 5 M।"
+      },
+      "steps": {
+        "en": [
+          "Rearranging gives M_h = V_str/(11·11) = 55/(11×1) = 5 M."
+        ],
+        "hi": [
+          "पुनर्व्यवस्थित करने पर M_h = V_str/(11·11) = 55/(11×1) = 5 M।"
+        ]
+      }
+    },
+    "chemistry-hydrogen-advanced_Q011": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "By Hess's law, ΔH_net = 80 + 45 − 8 = 117 kJ.",
+        "hi": "हेस के नियम से ΔH_net = 80 + 45 − 8 = 117 kJ।"
+      },
+      "steps": {
+        "en": [
+          "By Hess's law, ΔH_net = 80 + 45 − 8 = 117 kJ."
+        ],
+        "hi": [
+          "हेस के नियम से ΔH_net = 80 + 45 − 8 = 117 kJ।"
+        ]
+      }
+    },
+    "chemistry-hydrogen-advanced_Q012": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Solving 11 = V_str/(11·M_h) = 77/(11×7) = 1 V/M.",
+        "hi": "हल करने पर 11 = V_str/(11·M_h) = 77/(11×7) = 1 V/M।"
+      },
+      "steps": {
+        "en": [
+          "Solving 11 = V_str/(11·M_h) = 77/(11×7) = 1 V/M."
+        ],
+        "hi": [
+          "हल करने पर 11 = V_str/(11·M_h) = 77/(11×7) = 1 V/M।"
+        ]
+      }
+    },
+    "chemistry-hydrogen-advanced_Q013": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Solving 11 = V_str/(11·M_h) = 88/(11×8) = 1 V/M.",
+        "hi": "हल करने पर 11 = V_str/(11·M_h) = 88/(11×8) = 1 V/M।"
+      },
+      "steps": {
+        "en": [
+          "Solving 11 = V_str/(11·M_h) = 88/(11×8) = 1 V/M."
+        ],
+        "hi": [
+          "हल करने पर 11 = V_str/(11·M_h) = 88/(11×8) = 1 V/M।"
+        ]
+      }
+    },
+    "chemistry-hydrogen-advanced_Q014": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "M₂ = M₁V₁ / V₂ = (9 × 90) / 90 = 9 M.",
+        "hi": "M₂ = M₁V₁ / V₂ = (9 × 90) / 90 = 9 M।"
+      },
+      "steps": {
+        "en": [
+          "M₂ = M₁V₁ / V₂ = (9 × 90) / 90 = 9 M."
+        ],
+        "hi": [
+          "M₂ = M₁V₁ / V₂ = (9 × 90) / 90 = 9 M।"
+        ]
+      }
+    },
+    "chemistry-hydrogen-advanced_Q015": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "ΔV_str = 11·(12 - 10)·1 = 22 V.",
+        "hi": "ΔV_str = 11·(12 - 10)·1 = 22 V।"
+      },
+      "steps": {
+        "en": [
+          "ΔV_str = 11·(12 - 10)·1 = 22 V."
+        ],
+        "hi": [
+          "ΔV_str = 11·(12 - 10)·1 = 22 V।"
+        ]
+      }
+    },
+    "chemistry-hydrogen-advanced_Q016": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "ΔV_str = 11·(13 - 11)·1 = 22 V.",
+        "hi": "ΔV_str = 11·(13 - 11)·1 = 22 V।"
+      },
+      "steps": {
+        "en": [
+          "ΔV_str = 11·(13 - 11)·1 = 22 V."
+        ],
+        "hi": [
+          "ΔV_str = 11·(13 - 11)·1 = 22 V।"
+        ]
+      }
+    },
+    "chemistry-hydrogen-advanced_Q017": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "B is the limiting reagent (20/2 = 10 < 11). Hence moles of C formed = 10 mol.",
+        "hi": "B सीमांत अभिकर्मक है (20/2 = 10 < 11)। अतः निर्मित C के मोल = 10 mol।"
+      },
+      "steps": {
+        "en": [
+          "B is the limiting reagent (20/2 = 10 < 11). Hence moles of C formed = 10 mol."
+        ],
+        "hi": [
+          "B सीमांत अभिकर्मक है (20/2 = 10 < 11)। अतः निर्मित C के मोल = 10 mol।"
+        ]
+      }
+    },
+    "chemistry-hydrogen-advanced_Q018": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Sum V_str_total = 11·(13 + 14)·1 = 297 V.",
+        "hi": "कुल V_str_total = 11·(13 + 14)·1 = 297 V।"
+      },
+      "steps": {
+        "en": [
+          "Sum V_str_total = 11·(13 + 14)·1 = 297 V."
+        ],
+        "hi": [
+          "कुल V_str_total = 11·(13 + 14)·1 = 297 V।"
+        ]
+      }
+    },
+    "chemistry-hydrogen-advanced_Q019": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Sum V_str_total = 11·(14 + 15)·1 = 319 V.",
+        "hi": "कुल V_str_total = 11·(14 + 15)·1 = 319 V।"
+      },
+      "steps": {
+        "en": [
+          "Sum V_str_total = 11·(14 + 15)·1 = 319 V."
+        ],
+        "hi": [
+          "कुल V_str_total = 11·(14 + 15)·1 = 319 V।"
+        ]
+      }
+    },
+    "chemistry-hydrogen-advanced_Q020": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "For 87.5% completion, 3 half-lives elapse: t = 3 × 20 = 60 min.",
+        "hi": "87.5% पूर्ण होने में 3 अर्ध-आयु लगती हैं: t = 3 × 20 = 60 min।"
+      },
+      "steps": {
+        "en": [
+          "For 87.5% completion, 3 half-lives elapse: t = 3 × 20 = 60 min."
+        ],
+        "hi": [
+          "87.5% पूर्ण होने में 3 अर्ध-आयु लगती हैं: t = 3 × 20 = 60 min।"
+        ]
+      }
+    },
+    "chemistry-hydrogen-advanced_Q021": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Ratio V_str'/V_str = 2 × 3 = 6.",
+        "hi": "अनुपात V_str'/V_str = 2 × 3 = 6।"
+      },
+      "steps": {
+        "en": [
+          "Ratio V_str'/V_str = 2 × 3 = 6."
+        ],
+        "hi": [
+          "अनुपात V_str'/V_str = 2 × 3 = 6।"
+        ]
+      }
+    },
+    "chemistry-hydrogen-advanced_Q022": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Ratio V_str'/V_str = 3 × 4 = 12.",
+        "hi": "अनुपात V_str'/V_str = 3 × 4 = 12।"
+      },
+      "steps": {
+        "en": [
+          "Ratio V_str'/V_str = 3 × 4 = 12."
+        ],
+        "hi": [
+          "अनुपात V_str'/V_str = 3 × 4 = 12।"
+        ]
+      }
+    },
+    "chemistry-hydrogen-advanced_Q023": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "By Hess's law, ΔH_net = 120 + 45 − 8 = 157 kJ.",
+        "hi": "हेस के नियम से ΔH_net = 120 + 45 − 8 = 157 kJ।"
+      },
+      "steps": {
+        "en": [
+          "By Hess's law, ΔH_net = 120 + 45 − 8 = 157 kJ."
+        ],
+        "hi": [
+          "हेस के नियम से ΔH_net = 120 + 45 − 8 = 157 kJ।"
+        ]
+      }
+    },
+    "chemistry-hydrogen-advanced_Q024": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Linear dependence V_str ∝ M_h gives ΔV_str/V_str = 15%.",
+        "hi": "रेखीय निर्भरता V_str ∝ M_h से ΔV_str/V_str = 15%।"
+      },
+      "steps": {
+        "en": [
+          "Linear dependence V_str ∝ M_h gives ΔV_str/V_str = 15%."
+        ],
+        "hi": [
+          "रेखीय निर्भरता V_str ∝ M_h से ΔV_str/V_str = 15%।"
+        ]
+      }
+    },
+    "chemistry-hydrogen-advanced_Q025": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Linear dependence V_str ∝ M_h gives ΔV_str/V_str = 25%.",
+        "hi": "रेखीय निर्भरता V_str ∝ M_h से ΔV_str/V_str = 25%।"
+      },
+      "steps": {
+        "en": [
+          "Linear dependence V_str ∝ M_h gives ΔV_str/V_str = 25%."
+        ],
+        "hi": [
+          "रेखीय निर्भरता V_str ∝ M_h से ΔV_str/V_str = 25%।"
+        ]
+      }
+    },
+    "chemistry-hydrogen-advanced_Q026": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "M₂ = M₁V₁ / V₂ = (13 × 90) / 130 = 9 M.",
+        "hi": "M₂ = M₁V₁ / V₂ = (13 × 90) / 130 = 9 M।"
+      },
+      "steps": {
+        "en": [
+          "M₂ = M₁V₁ / V₂ = (13 × 90) / 130 = 9 M."
+        ],
+        "hi": [
+          "M₂ = M₁V₁ / V₂ = (13 × 90) / 130 = 9 M।"
+        ]
+      }
+    },
+    "chemistry-hydrogen-advanced_Q027": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "V_str₂ - V_str₁ = 11·(2·3 - 1·1) = 55 V.",
+        "hi": "V_str₂ - V_str₁ = 55 V।"
+      },
+      "steps": {
+        "en": [
+          "V_str₂ - V_str₁ = 11·(2·3 - 1·1) = 55 V."
+        ],
+        "hi": [
+          "V_str₂ - V_str₁ = 55 V।"
+        ]
+      }
+    },
+    "chemistry-hydrogen-advanced_Q028": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "V_str₂ - V_str₁ = 11·(4·3 - 2·1) = 110 V.",
+        "hi": "V_str₂ - V_str₁ = 110 V।"
+      },
+      "steps": {
+        "en": [
+          "V_str₂ - V_str₁ = 11·(4·3 - 2·1) = 110 V."
+        ],
+        "hi": [
+          "V_str₂ - V_str₁ = 110 V।"
+        ]
+      }
+    },
+    "chemistry-hydrogen-advanced_Q029": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "B is the limiting reagent (28/2 = 14 < 15). Hence moles of C formed = 14 mol.",
+        "hi": "B सीमांत अभिकर्मक है (28/2 = 14 < 15)। अतः निर्मित C के मोल = 14 mol।"
+      },
+      "steps": {
+        "en": [
+          "B is the limiting reagent (28/2 = 14 < 15). Hence moles of C formed = 14 mol."
+        ],
+        "hi": [
+          "B सीमांत अभिकर्मक है (28/2 = 14 < 15)। अतः निर्मित C के मोल = 14 mol।"
+        ]
+      }
+    },
+    "chemistry-hydrogen-advanced_Q030": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Using V_n = 5·N_h·5 = 5×2×1 = 10 V.",
+        "hi": "सूत्र V_n = 5·N_h·5 से V_n = 5×2×1 = 10 V।"
+      },
+      "steps": {
+        "en": [
+          "Using V_n = 5·N_h·5 = 5×2×1 = 10 V."
+        ],
+        "hi": [
+          "सूत्र V_n = 5·N_h·5 से V_n = 5×2×1 = 10 V।"
+        ]
+      }
+    },
+    "chemistry-hydrogen-advanced_Q031": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Using V_n = 5·N_h·5 = 5×3×1 = 15 V.",
+        "hi": "सूत्र V_n = 5·N_h·5 से V_n = 5×3×1 = 15 V।"
+      },
+      "steps": {
+        "en": [
+          "Using V_n = 5·N_h·5 = 5×3×1 = 15 V."
+        ],
+        "hi": [
+          "सूत्र V_n = 5·N_h·5 से V_n = 5×3×1 = 15 V।"
+        ]
+      }
+    },
+    "chemistry-hydrogen-advanced_Q032": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "For 87.5% completion, 3 half-lives elapse: t = 3 × 24 = 72 min.",
+        "hi": "87.5% पूर्ण होने में 3 अर्ध-आयु लगती हैं: t = 3 × 24 = 72 min।"
+      },
+      "steps": {
+        "en": [
+          "For 87.5% completion, 3 half-lives elapse: t = 3 × 24 = 72 min."
+        ],
+        "hi": [
+          "87.5% पूर्ण होने में 3 अर्ध-आयु लगती हैं: t = 3 × 24 = 72 min।"
+        ]
+      }
+    },
+    "chemistry-hydrogen-advanced_Q033": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Rearranging gives N_h = V_n/(5·5) = 25/(5×1) = 5 N.",
+        "hi": "पुनर्व्यवस्थित करने पर N_h = V_n/(5·5) = 25/(5×1) = 5 N।"
+      },
+      "steps": {
+        "en": [
+          "Rearranging gives N_h = V_n/(5·5) = 25/(5×1) = 5 N."
+        ],
+        "hi": [
+          "पुनर्व्यवस्थित करने पर N_h = V_n/(5·5) = 25/(5×1) = 5 N।"
+        ]
+      }
+    },
+    "chemistry-hydrogen-advanced_Q034": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Rearranging gives N_h = V_n/(5·5) = 30/(5×1) = 6 N.",
+        "hi": "पुनर्व्यवस्थित करने पर N_h = V_n/(5·5) = 30/(5×1) = 6 N।"
+      },
+      "steps": {
+        "en": [
+          "Rearranging gives N_h = V_n/(5·5) = 30/(5×1) = 6 N."
+        ],
+        "hi": [
+          "पुनर्व्यवस्थित करने पर N_h = V_n/(5·5) = 30/(5×1) = 6 N।"
+        ]
+      }
+    },
+    "chemistry-hydrogen-advanced_Q035": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "By Hess's law, ΔH_net = 160 + 45 − 8 = 197 kJ.",
+        "hi": "हेस के नियम से ΔH_net = 160 + 45 − 8 = 197 kJ।"
+      },
+      "steps": {
+        "en": [
+          "By Hess's law, ΔH_net = 160 + 45 − 8 = 197 kJ."
+        ],
+        "hi": [
+          "हेस के नियम से ΔH_net = 160 + 45 − 8 = 197 kJ।"
+        ]
+      }
+    },
+    "chemistry-hydrogen-advanced_Q036": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Solving 5 = V_n/(5·N_h) = 40/(5×8) = 1 V/N.",
+        "hi": "हल करने पर 5 = V_n/(5·N_h) = 40/(5×8) = 1 V/N।"
+      },
+      "steps": {
+        "en": [
+          "Solving 5 = V_n/(5·N_h) = 40/(5×8) = 1 V/N."
+        ],
+        "hi": [
+          "हल करने पर 5 = V_n/(5·N_h) = 40/(5×8) = 1 V/N।"
+        ]
+      }
+    },
+    "chemistry-hydrogen-advanced_Q037": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Solving 5 = V_n/(5·N_h) = 45/(5×9) = 1 V/N.",
+        "hi": "हल करने पर 5 = V_n/(5·N_h) = 45/(5×9) = 1 V/N।"
+      },
+      "steps": {
+        "en": [
+          "Solving 5 = V_n/(5·N_h) = 45/(5×9) = 1 V/N."
+        ],
+        "hi": [
+          "हल करने पर 5 = V_n/(5·N_h) = 45/(5×9) = 1 V/N।"
+        ]
+      }
+    },
+    "chemistry-hydrogen-advanced_Q038": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "M₂ = M₁V₁ / V₂ = (17 × 90) / 170 = 9 M.",
+        "hi": "M₂ = M₁V₁ / V₂ = (17 × 90) / 170 = 9 M।"
+      },
+      "steps": {
+        "en": [
+          "M₂ = M₁V₁ / V₂ = (17 × 90) / 170 = 9 M."
+        ],
+        "hi": [
+          "M₂ = M₁V₁ / V₂ = (17 × 90) / 170 = 9 M।"
+        ]
+      }
+    },
+    "chemistry-hydrogen-advanced_Q039": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "ΔV_n = 5·(13 - 11)·1 = 10 V.",
+        "hi": "ΔV_n = 5·(13 - 11)·1 = 10 V।"
+      },
+      "steps": {
+        "en": [
+          "ΔV_n = 5·(13 - 11)·1 = 10 V."
+        ],
+        "hi": [
+          "ΔV_n = 5·(13 - 11)·1 = 10 V।"
+        ]
+      }
+    },
+    "chemistry-hydrogen-advanced_Q040": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "ΔV_n = 5·(14 - 12)·1 = 10 V.",
+        "hi": "ΔV_n = 5·(14 - 12)·1 = 10 V।"
+      },
+      "steps": {
+        "en": [
+          "ΔV_n = 5·(14 - 12)·1 = 10 V."
+        ],
+        "hi": [
+          "ΔV_n = 5·(14 - 12)·1 = 10 V।"
+        ]
+      }
+    },
+    "chemistry-hydrogen-advanced_Q041": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "B is the limiting reagent (36/2 = 18 < 19). Hence moles of C formed = 18 mol.",
+        "hi": "B सीमांत अभिकर्मक है (36/2 = 18 < 19)। अतः निर्मित C के मोल = 18 mol।"
+      },
+      "steps": {
+        "en": [
+          "B is the limiting reagent (36/2 = 18 < 19). Hence moles of C formed = 18 mol."
+        ],
+        "hi": [
+          "B सीमांत अभिकर्मक है (36/2 = 18 < 19)। अतः निर्मित C के मोल = 18 mol।"
+        ]
+      }
+    },
+    "chemistry-hydrogen-advanced_Q042": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Sum V_n_total = 5·(14 + 15)·1 = 145 V.",
+        "hi": "कुल V_n_total = 5·(14 + 15)·1 = 145 V।"
+      },
+      "steps": {
+        "en": [
+          "Sum V_n_total = 5·(14 + 15)·1 = 145 V."
+        ],
+        "hi": [
+          "कुल V_n_total = 5·(14 + 15)·1 = 145 V।"
+        ]
+      }
+    },
+    "chemistry-hydrogen-advanced_Q043": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Sum V_n_total = 5·(15 + 16)·1 = 155 V.",
+        "hi": "कुल V_n_total = 5·(15 + 16)·1 = 155 V।"
+      },
+      "steps": {
+        "en": [
+          "Sum V_n_total = 5·(15 + 16)·1 = 155 V."
+        ],
+        "hi": [
+          "कुल V_n_total = 5·(15 + 16)·1 = 155 V।"
+        ]
+      }
+    },
+    "chemistry-hydrogen-advanced_Q044": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "For 87.5% completion, 3 half-lives elapse: t = 3 × 12 = 36 min.",
+        "hi": "87.5% पूर्ण होने में 3 अर्ध-आयु लगती हैं: t = 3 × 12 = 36 min।"
+      },
+      "steps": {
+        "en": [
+          "For 87.5% completion, 3 half-lives elapse: t = 3 × 12 = 36 min."
+        ],
+        "hi": [
+          "87.5% पूर्ण होने में 3 अर्ध-आयु लगती हैं: t = 3 × 12 = 36 min।"
+        ]
+      }
+    },
+    "chemistry-hydrogen-advanced_Q045": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Ratio V_n'/V_n = 2 × 3 = 6.",
+        "hi": "अनुपात V_n'/V_n = 2 × 3 = 6।"
+      },
+      "steps": {
+        "en": [
+          "Ratio V_n'/V_n = 2 × 3 = 6."
+        ],
+        "hi": [
+          "अनुपात V_n'/V_n = 2 × 3 = 6।"
+        ]
+      }
+    },
+    "chemistry-hydrogen-advanced_Q046": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Ratio V_n'/V_n = 3 × 4 = 12.",
+        "hi": "अनुपात V_n'/V_n = 3 × 4 = 12।"
+      },
+      "steps": {
+        "en": [
+          "Ratio V_n'/V_n = 3 × 4 = 12."
+        ],
+        "hi": [
+          "अनुपात V_n'/V_n = 3 × 4 = 12।"
+        ]
+      }
+    },
+    "chemistry-hydrogen-advanced_Q047": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "By Hess's law, ΔH_net = 30 + 50 − 8 = 72 kJ.",
+        "hi": "हेस के नियम से ΔH_net = 30 + 50 − 8 = 72 kJ।"
+      },
+      "steps": {
+        "en": [
+          "By Hess's law, ΔH_net = 30 + 50 − 8 = 72 kJ."
+        ],
+        "hi": [
+          "हेस के नियम से ΔH_net = 30 + 50 − 8 = 72 kJ।"
+        ]
+      }
+    },
+    "chemistry-hydrogen-advanced_Q048": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Linear dependence V_n ∝ N_h gives ΔV_n/V_n = 15%.",
+        "hi": "रेखीय निर्भरता V_n ∝ N_h से ΔV_n/V_n = 15%।"
+      },
+      "steps": {
+        "en": [
+          "Linear dependence V_n ∝ N_h gives ΔV_n/V_n = 15%."
+        ],
+        "hi": [
+          "रेखीय निर्भरता V_n ∝ N_h से ΔV_n/V_n = 15%।"
+        ]
+      }
+    },
+    "chemistry-hydrogen-advanced_Q049": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Linear dependence V_n ∝ N_h gives ΔV_n/V_n = 25%.",
+        "hi": "रेखीय निर्भरता V_n ∝ N_h से ΔV_n/V_n = 25%।"
+      },
+      "steps": {
+        "en": [
+          "Linear dependence V_n ∝ N_h gives ΔV_n/V_n = 25%."
+        ],
+        "hi": [
+          "रेखीय निर्भरता V_n ∝ N_h से ΔV_n/V_n = 25%।"
+        ]
+      }
+    },
+    "chemistry-hydrogen-advanced_Q050": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "M₂ = M₁V₁ / V₂ = (4 × 100) / 40 = 10 M.",
+        "hi": "M₂ = M₁V₁ / V₂ = (4 × 100) / 40 = 10 M।"
+      },
+      "steps": {
+        "en": [
+          "M₂ = M₁V₁ / V₂ = (4 × 100) / 40 = 10 M."
+        ],
+        "hi": [
+          "M₂ = M₁V₁ / V₂ = (4 × 100) / 40 = 10 M।"
+        ]
+      }
+    },
+    "chemistry-hydrogen-advanced_Q051": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "V_n₂ - V_n₁ = 5·(4·3 - 2·1) = 50 V.",
+        "hi": "V_n₂ - V_n₁ = 50 V।"
+      },
+      "steps": {
+        "en": [
+          "V_n₂ - V_n₁ = 5·(4·3 - 2·1) = 50 V."
+        ],
+        "hi": [
+          "V_n₂ - V_n₁ = 50 V।"
+        ]
+      }
+    },
+    "chemistry-hydrogen-advanced_Q052": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "V_n₂ - V_n₁ = 5·(6·3 - 3·1) = 75 V.",
+        "hi": "V_n₂ - V_n₁ = 75 V।"
+      },
+      "steps": {
+        "en": [
+          "V_n₂ - V_n₁ = 5·(6·3 - 3·1) = 75 V."
+        ],
+        "hi": [
+          "V_n₂ - V_n₁ = 75 V।"
+        ]
+      }
+    },
+    "chemistry-hydrogen-advanced_Q053": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "B is the limiting reagent (10/2 = 5 < 6). Hence moles of C formed = 5 mol.",
+        "hi": "B सीमांत अभिकर्मक है (10/2 = 5 < 6)। अतः निर्मित C के मोल = 5 mol।"
+      },
+      "steps": {
+        "en": [
+          "B is the limiting reagent (10/2 = 5 < 6). Hence moles of C formed = 5 mol."
+        ],
+        "hi": [
+          "B सीमांत अभिकर्मक है (10/2 = 5 < 6)। अतः निर्मित C के मोल = 5 mol।"
+        ]
+      }
+    },
+    "chemistry-hydrogen-advanced_Q054": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Using n_H2O = 1·n_H2·1 = 1×2×2 = 4 mol.",
+        "hi": "सूत्र n_H2O = 1·n_H2·1 से n_H2O = 1×2×2 = 4 mol।"
+      },
+      "steps": {
+        "en": [
+          "Using n_H2O = 1·n_H2·1 = 1×2×2 = 4 mol."
+        ],
+        "hi": [
+          "सूत्र n_H2O = 1·n_H2·1 से n_H2O = 1×2×2 = 4 mol।"
+        ]
+      }
+    },
+    "chemistry-hydrogen-advanced_Q055": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Using n_H2O = 1·n_H2·1 = 1×3×2 = 6 mol.",
+        "hi": "सूत्र n_H2O = 1·n_H2·1 से n_H2O = 1×3×2 = 6 mol।"
+      },
+      "steps": {
+        "en": [
+          "Using n_H2O = 1·n_H2·1 = 1×3×2 = 6 mol."
+        ],
+        "hi": [
+          "सूत्र n_H2O = 1·n_H2·1 से n_H2O = 1×3×2 = 6 mol।"
+        ]
+      }
+    },
+    "chemistry-hydrogen-advanced_Q056": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "For 87.5% completion, 3 half-lives elapse: t = 3 × 16 = 48 min.",
+        "hi": "87.5% पूर्ण होने में 3 अर्ध-आयु लगती हैं: t = 3 × 16 = 48 min।"
+      },
+      "steps": {
+        "en": [
+          "For 87.5% completion, 3 half-lives elapse: t = 3 × 16 = 48 min."
+        ],
+        "hi": [
+          "87.5% पूर्ण होने में 3 अर्ध-आयु लगती हैं: t = 3 × 16 = 48 min।"
+        ]
+      }
+    },
+    "chemistry-hydrogen-advanced_Q057": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Rearranging gives n_H2 = n_H2O/(1·1) = 10/(1×2) = 5 mol.",
+        "hi": "पुनर्व्यवस्थित करने पर n_H2 = n_H2O/(1·1) = 10/(1×2) = 5 mol।"
+      },
+      "steps": {
+        "en": [
+          "Rearranging gives n_H2 = n_H2O/(1·1) = 10/(1×2) = 5 mol."
+        ],
+        "hi": [
+          "पुनर्व्यवस्थित करने पर n_H2 = n_H2O/(1·1) = 10/(1×2) = 5 mol।"
+        ]
+      }
+    },
+    "chemistry-hydrogen-advanced_Q058": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Rearranging gives n_H2 = n_H2O/(1·1) = 12/(1×2) = 6 mol.",
+        "hi": "पुनर्व्यवस्थित करने पर n_H2 = n_H2O/(1·1) = 12/(1×2) = 6 mol।"
+      },
+      "steps": {
+        "en": [
+          "Rearranging gives n_H2 = n_H2O/(1·1) = 12/(1×2) = 6 mol."
+        ],
+        "hi": [
+          "पुनर्व्यवस्थित करने पर n_H2 = n_H2O/(1·1) = 12/(1×2) = 6 mol।"
+        ]
+      }
+    },
+    "chemistry-hydrogen-advanced_Q059": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "By Hess's law, ΔH_net = 70 + 50 − 8 = 112 kJ.",
+        "hi": "हेस के नियम से ΔH_net = 70 + 50 − 8 = 112 kJ।"
+      },
+      "steps": {
+        "en": [
+          "By Hess's law, ΔH_net = 70 + 50 − 8 = 112 kJ."
+        ],
+        "hi": [
+          "हेस के नियम से ΔH_net = 70 + 50 − 8 = 112 kJ।"
+        ]
+      }
+    },
+    "chemistry-hydrogen-advanced_Q060": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Solving 1 = n_H2O/(1·n_H2) = 16/(1×8) = 2 .",
+        "hi": "हल करने पर 1 = n_H2O/(1·n_H2) = 16/(1×8) = 2 ।"
+      },
+      "steps": {
+        "en": [
+          "Solving 1 = n_H2O/(1·n_H2) = 16/(1×8) = 2 ."
+        ],
+        "hi": [
+          "हल करने पर 1 = n_H2O/(1·n_H2) = 16/(1×8) = 2 ।"
+        ]
+      }
+    },
+    "chemistry-hydrogen-advanced_Q061": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Solving 1 = n_H2O/(1·n_H2) = 18/(1×9) = 2 .",
+        "hi": "हल करने पर 1 = n_H2O/(1·n_H2) = 18/(1×9) = 2 ।"
+      },
+      "steps": {
+        "en": [
+          "Solving 1 = n_H2O/(1·n_H2) = 18/(1×9) = 2 ."
+        ],
+        "hi": [
+          "हल करने पर 1 = n_H2O/(1·n_H2) = 18/(1×9) = 2 ।"
+        ]
+      }
+    },
+    "chemistry-hydrogen-advanced_Q062": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "M₂ = M₁V₁ / V₂ = (8 × 100) / 80 = 10 M.",
+        "hi": "M₂ = M₁V₁ / V₂ = (8 × 100) / 80 = 10 M।"
+      },
+      "steps": {
+        "en": [
+          "M₂ = M₁V₁ / V₂ = (8 × 100) / 80 = 10 M."
+        ],
+        "hi": [
+          "M₂ = M₁V₁ / V₂ = (8 × 100) / 80 = 10 M।"
+        ]
+      }
+    },
+    "chemistry-hydrogen-advanced_Q063": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Δn_H2O = 1·(13 - 11)·2 = 4 mol.",
+        "hi": "Δn_H2O = 1·(13 - 11)·2 = 4 mol।"
+      },
+      "steps": {
+        "en": [
+          "Δn_H2O = 1·(13 - 11)·2 = 4 mol."
+        ],
+        "hi": [
+          "Δn_H2O = 1·(13 - 11)·2 = 4 mol।"
+        ]
+      }
+    },
+    "chemistry-hydrogen-advanced_Q064": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Δn_H2O = 1·(14 - 12)·2 = 4 mol.",
+        "hi": "Δn_H2O = 1·(14 - 12)·2 = 4 mol।"
+      },
+      "steps": {
+        "en": [
+          "Δn_H2O = 1·(14 - 12)·2 = 4 mol."
+        ],
+        "hi": [
+          "Δn_H2O = 1·(14 - 12)·2 = 4 mol।"
+        ]
+      }
+    },
+    "chemistry-hydrogen-advanced_Q065": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "B is the limiting reagent (18/2 = 9 < 10). Hence moles of C formed = 9 mol.",
+        "hi": "B सीमांत अभिकर्मक है (18/2 = 9 < 10)। अतः निर्मित C के मोल = 9 mol।"
+      },
+      "steps": {
+        "en": [
+          "B is the limiting reagent (18/2 = 9 < 10). Hence moles of C formed = 9 mol."
+        ],
+        "hi": [
+          "B सीमांत अभिकर्मक है (18/2 = 9 < 10)। अतः निर्मित C के मोल = 9 mol।"
+        ]
+      }
+    },
+    "chemistry-hydrogen-advanced_Q066": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Sum n_H2O_total = 1·(14 + 15)·2 = 58 mol.",
+        "hi": "कुल n_H2O_total = 1·(14 + 15)·2 = 58 mol।"
+      },
+      "steps": {
+        "en": [
+          "Sum n_H2O_total = 1·(14 + 15)·2 = 58 mol."
+        ],
+        "hi": [
+          "कुल n_H2O_total = 1·(14 + 15)·2 = 58 mol।"
+        ]
+      }
+    },
+    "chemistry-hydrogen-advanced_Q067": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Sum n_H2O_total = 1·(15 + 16)·2 = 62 mol.",
+        "hi": "कुल n_H2O_total = 1·(15 + 16)·2 = 62 mol।"
+      },
+      "steps": {
+        "en": [
+          "Sum n_H2O_total = 1·(15 + 16)·2 = 62 mol."
+        ],
+        "hi": [
+          "कुल n_H2O_total = 1·(15 + 16)·2 = 62 mol।"
+        ]
+      }
+    },
+    "chemistry-hydrogen-advanced_Q068": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "For 87.5% completion, 3 half-lives elapse: t = 3 × 20 = 60 min.",
+        "hi": "87.5% पूर्ण होने में 3 अर्ध-आयु लगती हैं: t = 3 × 20 = 60 min।"
+      },
+      "steps": {
+        "en": [
+          "For 87.5% completion, 3 half-lives elapse: t = 3 × 20 = 60 min."
+        ],
+        "hi": [
+          "87.5% पूर्ण होने में 3 अर्ध-आयु लगती हैं: t = 3 × 20 = 60 min।"
+        ]
+      }
+    },
+    "chemistry-hydrogen-advanced_Q069": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Ratio n_H2O'/n_H2O = 2 × 3 = 6.",
+        "hi": "अनुपात n_H2O'/n_H2O = 2 × 3 = 6।"
+      },
+      "steps": {
+        "en": [
+          "Ratio n_H2O'/n_H2O = 2 × 3 = 6."
+        ],
+        "hi": [
+          "अनुपात n_H2O'/n_H2O = 2 × 3 = 6।"
+        ]
+      }
+    },
+    "chemistry-hydrogen-advanced_Q070": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Ratio n_H2O'/n_H2O = 3 × 4 = 12.",
+        "hi": "अनुपात n_H2O'/n_H2O = 3 × 4 = 12।"
+      },
+      "steps": {
+        "en": [
+          "Ratio n_H2O'/n_H2O = 3 × 4 = 12."
+        ],
+        "hi": [
+          "अनुपात n_H2O'/n_H2O = 3 × 4 = 12।"
+        ]
+      }
+    },
+    "chemistry-hydrogen-advanced_Q071": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "By Hess's law, ΔH_net = 110 + 50 − 8 = 152 kJ.",
+        "hi": "हेस के नियम से ΔH_net = 110 + 50 − 8 = 152 kJ।"
+      },
+      "steps": {
+        "en": [
+          "By Hess's law, ΔH_net = 110 + 50 − 8 = 152 kJ."
+        ],
+        "hi": [
+          "हेस के नियम से ΔH_net = 110 + 50 − 8 = 152 kJ।"
+        ]
+      }
+    },
+    "chemistry-hydrogen-advanced_Q072": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Linear dependence n_H2O ∝ n_H2 gives Δn_H2O/n_H2O = 15%.",
+        "hi": "रेखीय निर्भरता n_H2O ∝ n_H2 से Δn_H2O/n_H2O = 15%।"
+      },
+      "steps": {
+        "en": [
+          "Linear dependence n_H2O ∝ n_H2 gives Δn_H2O/n_H2O = 15%."
+        ],
+        "hi": [
+          "रेखीय निर्भरता n_H2O ∝ n_H2 से Δn_H2O/n_H2O = 15%।"
+        ]
+      }
+    },
+    "chemistry-hydrogen-advanced_Q073": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Linear dependence n_H2O ∝ n_H2 gives Δn_H2O/n_H2O = 25%.",
+        "hi": "रेखीय निर्भरता n_H2O ∝ n_H2 से Δn_H2O/n_H2O = 25%।"
+      },
+      "steps": {
+        "en": [
+          "Linear dependence n_H2O ∝ n_H2 gives Δn_H2O/n_H2O = 25%."
+        ],
+        "hi": [
+          "रेखीय निर्भरता n_H2O ∝ n_H2 से Δn_H2O/n_H2O = 25%।"
+        ]
+      }
+    },
+    "chemistry-hydrogen-advanced_Q074": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "M₂ = M₁V₁ / V₂ = (12 × 100) / 120 = 10 M.",
+        "hi": "M₂ = M₁V₁ / V₂ = (12 × 100) / 120 = 10 M।"
+      },
+      "steps": {
+        "en": [
+          "M₂ = M₁V₁ / V₂ = (12 × 100) / 120 = 10 M."
+        ],
+        "hi": [
+          "M₂ = M₁V₁ / V₂ = (12 × 100) / 120 = 10 M।"
+        ]
+      }
+    },
+    "chemistry-hydrogen-advanced_Q075": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "n_H2O₂ - n_H2O₁ = 1·(4·6 - 2·2) = 20 mol.",
+        "hi": "n_H2O₂ - n_H2O₁ = 20 mol।"
+      },
+      "steps": {
+        "en": [
+          "n_H2O₂ - n_H2O₁ = 1·(4·6 - 2·2) = 20 mol."
+        ],
+        "hi": [
+          "n_H2O₂ - n_H2O₁ = 20 mol।"
+        ]
+      }
+    },
+    "chemistry-hydrogen-advanced_Q076": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "100 ppm in 10⁶ g = 100 g CaCO₃ = 1 mol ⇒ 1 mol Na₂CO₃ = 106 g.",
+        "hi": "1 मोल CaCO₃ के लिए 106 g Na₂CO₃ आवश्यक है।"
+      },
+      "steps": {
+        "en": [
+          "Convert ppm to moles of CaCO₃.",
+          "1:1 stoichiometry gives 106 g Na₂CO₃."
+        ],
+        "hi": [
+          "ppm को CaCO₃ मोल में बदलें।",
+          "द्रव्यमान = 106 g।"
+        ]
+      }
+    },
+    "chemistry-hydrogen-advanced_Q077": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "At 300 K (room temperature), nuclear spin statistics yield 3 : 1 (75% ortho, 25% para).",
+        "hi": "300 K (room temperature) पर मान 3 : 1 (75% ortho, 25% para) होता है।"
+      },
+      "steps": {
+        "en": [
+          "Recall spin-isomer statistical weights (3:1 at high T, 100% para at 0 K).",
+          "Answer: 3 : 1 (75% ortho, 25% para)."
+        ],
+        "hi": [
+          "चक्रण-समावयवी सांख्यिकी लागू करें।",
+          "उत्तर: 3 : 1 (75% ortho, 25% para)।"
+        ]
+      }
+    },
+    "chemistry-hydrogen-advanced_Q078": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "200 ppm in 10⁶ g = 200 g CaCO₃ = 2 mol ⇒ 2 mol Na₂CO₃ = 212 g.",
+        "hi": "2 मोल CaCO₃ के लिए 212 g Na₂CO₃ आवश्यक है।"
+      },
+      "steps": {
+        "en": [
+          "Convert ppm to moles of CaCO₃.",
+          "1:1 stoichiometry gives 212 g Na₂CO₃."
+        ],
+        "hi": [
+          "ppm को CaCO₃ मोल में बदलें।",
+          "द्रव्यमान = 212 g।"
+        ]
+      }
+    },
+    "chemistry-hydrogen-advanced_Q079": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "At 0 K (absolute zero), nuclear spin statistics yield 100% para-hydrogen.",
+        "hi": "0 K (absolute zero) पर मान 100% para-hydrogen होता है।"
+      },
+      "steps": {
+        "en": [
+          "Recall spin-isomer statistical weights (3:1 at high T, 100% para at 0 K).",
+          "Answer: 100% para-hydrogen."
+        ],
+        "hi": [
+          "चक्रण-समावयवी सांख्यिकी लागू करें।",
+          "उत्तर: 100% para-hydrogen।"
+        ]
+      }
+    },
+    "chemistry-hydrogen-advanced_Q080": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "B is the limiting reagent (26/2 = 13 < 14). Hence moles of C formed = 13 mol.",
+        "hi": "B सीमांत अभिकर्मक है (26/2 = 13 < 14)। अतः निर्मित C के मोल = 13 mol।"
+      },
+      "steps": {
+        "en": [
+          "B is the limiting reagent (26/2 = 13 < 14). Hence moles of C formed = 13 mol."
+        ],
+        "hi": [
+          "B सीमांत अभिकर्मक है (26/2 = 13 < 14)। अतः निर्मित C के मोल = 13 mol।"
+        ]
+      }
+    },
+    "chemistry-hydrogen-advanced_Q081": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "n_H2O₂ - n_H2O₁ = 1·(6·6 - 3·2) = 30 mol.",
+        "hi": "n_H2O₂ - n_H2O₁ = 30 mol।"
+      },
+      "steps": {
+        "en": [
+          "n_H2O₂ - n_H2O₁ = 1·(6·6 - 3·2) = 30 mol."
+        ],
+        "hi": [
+          "n_H2O₂ - n_H2O₁ = 30 mol।"
+        ]
+      }
+    },
+    "chemistry-hydrogen-advanced_Q082": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "For 87.5% completion, 3 half-lives elapse: t = 3 × 24 = 72 min.",
+        "hi": "87.5% पूर्ण होने में 3 अर्ध-आयु लगती हैं: t = 3 × 24 = 72 min।"
+      },
+      "steps": {
+        "en": [
+          "For 87.5% completion, 3 half-lives elapse: t = 3 × 24 = 72 min."
+        ],
+        "hi": [
+          "87.5% पूर्ण होने में 3 अर्ध-आयु लगती हैं: t = 3 × 24 = 72 min।"
+        ]
+      }
+    },
+    "chemistry-hydrogen-advanced_Q083": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Using m_D2O = 20·n_D2O·20 = 20×1×1 = 20 g.",
+        "hi": "सूत्र m_D2O = 20·n_D2O·20 से m_D2O = 20×1×1 = 20 g।"
+      },
+      "steps": {
+        "en": [
+          "Using m_D2O = 20·n_D2O·20 = 20×1×1 = 20 g."
+        ],
+        "hi": [
+          "सूत्र m_D2O = 20·n_D2O·20 से m_D2O = 20×1×1 = 20 g।"
+        ]
+      }
+    },
+    "chemistry-hydrogen-advanced_Q084": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Using m_D2O = 20·n_D2O·20 = 20×2×1 = 40 g.",
+        "hi": "सूत्र m_D2O = 20·n_D2O·20 से m_D2O = 20×2×1 = 40 g।"
+      },
+      "steps": {
+        "en": [
+          "Using m_D2O = 20·n_D2O·20 = 20×2×1 = 40 g."
+        ],
+        "hi": [
+          "सूत्र m_D2O = 20·n_D2O·20 से m_D2O = 20×2×1 = 40 g।"
+        ]
+      }
+    },
+    "chemistry-hydrogen-advanced_Q085": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "By Hess's law, ΔH_net = 150 + 50 − 8 = 192 kJ.",
+        "hi": "हेस के नियम से ΔH_net = 150 + 50 − 8 = 192 kJ।"
+      },
+      "steps": {
+        "en": [
+          "By Hess's law, ΔH_net = 150 + 50 − 8 = 192 kJ."
+        ],
+        "hi": [
+          "हेस के नियम से ΔH_net = 150 + 50 − 8 = 192 kJ।"
+        ]
+      }
+    },
+    "chemistry-hydrogen-advanced_Q086": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Rearranging gives n_D2O = m_D2O/(20·20) = 80/(20×1) = 4 mol.",
+        "hi": "पुनर्व्यवस्थित करने पर n_D2O = m_D2O/(20·20) = 80/(20×1) = 4 mol।"
+      },
+      "steps": {
+        "en": [
+          "Rearranging gives n_D2O = m_D2O/(20·20) = 80/(20×1) = 4 mol."
+        ],
+        "hi": [
+          "पुनर्व्यवस्थित करने पर n_D2O = m_D2O/(20·20) = 80/(20×1) = 4 mol।"
+        ]
+      }
+    },
+    "chemistry-hydrogen-advanced_Q087": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Rearranging gives n_D2O = m_D2O/(20·20) = 100/(20×1) = 5 mol.",
+        "hi": "पुनर्व्यवस्थित करने पर n_D2O = m_D2O/(20·20) = 100/(20×1) = 5 mol।"
+      },
+      "steps": {
+        "en": [
+          "Rearranging gives n_D2O = m_D2O/(20·20) = 100/(20×1) = 5 mol."
+        ],
+        "hi": [
+          "पुनर्व्यवस्थित करने पर n_D2O = m_D2O/(20·20) = 100/(20×1) = 5 mol।"
+        ]
+      }
+    },
+    "chemistry-hydrogen-advanced_Q088": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "M₂ = M₁V₁ / V₂ = (16 × 100) / 160 = 10 M.",
+        "hi": "M₂ = M₁V₁ / V₂ = (16 × 100) / 160 = 10 M।"
+      },
+      "steps": {
+        "en": [
+          "M₂ = M₁V₁ / V₂ = (16 × 100) / 160 = 10 M."
+        ],
+        "hi": [
+          "M₂ = M₁V₁ / V₂ = (16 × 100) / 160 = 10 M।"
+        ]
+      }
+    },
+    "chemistry-hydrogen-advanced_Q089": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Solving 20 = m_D2O/(20·n_D2O) = 140/(20×7) = 1 g/mol.",
+        "hi": "हल करने पर 20 = m_D2O/(20·n_D2O) = 140/(20×7) = 1 g/mol।"
+      },
+      "steps": {
+        "en": [
+          "Solving 20 = m_D2O/(20·n_D2O) = 140/(20×7) = 1 g/mol."
+        ],
+        "hi": [
+          "हल करने पर 20 = m_D2O/(20·n_D2O) = 140/(20×7) = 1 g/mol।"
+        ]
+      }
+    },
+    "chemistry-hydrogen-advanced_Q090": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Solving 20 = m_D2O/(20·n_D2O) = 160/(20×8) = 1 g/mol.",
+        "hi": "हल करने पर 20 = m_D2O/(20·n_D2O) = 160/(20×8) = 1 g/mol।"
+      },
+      "steps": {
+        "en": [
+          "Solving 20 = m_D2O/(20·n_D2O) = 160/(20×8) = 1 g/mol."
+        ],
+        "hi": [
+          "हल करने पर 20 = m_D2O/(20·n_D2O) = 160/(20×8) = 1 g/mol।"
+        ]
+      }
+    },
+    "chemistry-hydrogen-advanced_Q091": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "B is the limiting reagent (34/2 = 17 < 18). Hence moles of C formed = 17 mol.",
+        "hi": "B सीमांत अभिकर्मक है (34/2 = 17 < 18)। अतः निर्मित C के मोल = 17 mol।"
+      },
+      "steps": {
+        "en": [
+          "B is the limiting reagent (34/2 = 17 < 18). Hence moles of C formed = 17 mol."
+        ],
+        "hi": [
+          "B सीमांत अभिकर्मक है (34/2 = 17 < 18)। अतः निर्मित C के मोल = 17 mol।"
+        ]
+      }
+    },
+    "chemistry-hydrogen-advanced_Q092": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Δm_D2O = 20·(12 - 10)·1 = 40 g.",
+        "hi": "Δm_D2O = 20·(12 - 10)·1 = 40 g।"
+      },
+      "steps": {
+        "en": [
+          "Δm_D2O = 20·(12 - 10)·1 = 40 g."
+        ],
+        "hi": [
+          "Δm_D2O = 20·(12 - 10)·1 = 40 g।"
+        ]
+      }
+    },
+    "chemistry-hydrogen-advanced_Q093": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Δm_D2O = 20·(13 - 11)·1 = 40 g.",
+        "hi": "Δm_D2O = 20·(13 - 11)·1 = 40 g।"
+      },
+      "steps": {
+        "en": [
+          "Δm_D2O = 20·(13 - 11)·1 = 40 g."
+        ],
+        "hi": [
+          "Δm_D2O = 20·(13 - 11)·1 = 40 g।"
+        ]
+      }
+    },
+    "chemistry-hydrogen-advanced_Q094": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "For 87.5% completion, 3 half-lives elapse: t = 3 × 28 = 84 min.",
+        "hi": "87.5% पूर्ण होने में 3 अर्ध-आयु लगती हैं: t = 3 × 28 = 84 min।"
+      },
+      "steps": {
+        "en": [
+          "For 87.5% completion, 3 half-lives elapse: t = 3 × 28 = 84 min."
+        ],
+        "hi": [
+          "87.5% पूर्ण होने में 3 अर्ध-आयु लगती हैं: t = 3 × 28 = 84 min।"
+        ]
+      }
+    },
+    "chemistry-hydrogen-advanced_Q095": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Sum m_D2O_total = 20·(13 + 14)·1 = 540 g.",
+        "hi": "कुल m_D2O_total = 20·(13 + 14)·1 = 540 g।"
+      },
+      "steps": {
+        "en": [
+          "Sum m_D2O_total = 20·(13 + 14)·1 = 540 g."
+        ],
+        "hi": [
+          "कुल m_D2O_total = 20·(13 + 14)·1 = 540 g।"
+        ]
+      }
+    },
+    "chemistry-hydrogen-advanced_Q096": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Sum m_D2O_total = 20·(14 + 15)·1 = 580 g.",
+        "hi": "कुल m_D2O_total = 20·(14 + 15)·1 = 580 g।"
+      },
+      "steps": {
+        "en": [
+          "Sum m_D2O_total = 20·(14 + 15)·1 = 580 g."
+        ],
+        "hi": [
+          "कुल m_D2O_total = 20·(14 + 15)·1 = 580 g।"
+        ]
+      }
+    },
+    "chemistry-hydrogen-advanced_Q097": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "By Hess's law, ΔH_net = 20 + 55 − 8 = 67 kJ.",
+        "hi": "हेस के नियम से ΔH_net = 20 + 55 − 8 = 67 kJ।"
+      },
+      "steps": {
+        "en": [
+          "By Hess's law, ΔH_net = 20 + 55 − 8 = 67 kJ."
+        ],
+        "hi": [
+          "हेस के नियम से ΔH_net = 20 + 55 − 8 = 67 kJ।"
+        ]
+      }
+    },
+    "chemistry-hydrogen-advanced_Q098": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Ratio m_D2O'/m_D2O = 2 × 3 = 6.",
+        "hi": "अनुपात m_D2O'/m_D2O = 2 × 3 = 6।"
+      },
+      "steps": {
+        "en": [
+          "Ratio m_D2O'/m_D2O = 2 × 3 = 6."
+        ],
+        "hi": [
+          "अनुपात m_D2O'/m_D2O = 2 × 3 = 6।"
+        ]
+      }
+    },
+    "chemistry-hydrogen-advanced_Q099": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Ratio m_D2O'/m_D2O = 3 × 4 = 12.",
+        "hi": "अनुपात m_D2O'/m_D2O = 3 × 4 = 12।"
+      },
+      "steps": {
+        "en": [
+          "Ratio m_D2O'/m_D2O = 3 × 4 = 12."
+        ],
+        "hi": [
+          "अनुपात m_D2O'/m_D2O = 3 × 4 = 12।"
+        ]
+      }
+    },
+    "chemistry-hydrogen-advanced_Q100": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "M₂ = M₁V₁ / V₂ = (3 × 110) / 30 = 11 M.",
+        "hi": "M₂ = M₁V₁ / V₂ = (3 × 110) / 30 = 11 M।"
+      },
+      "steps": {
+        "en": [
+          "M₂ = M₁V₁ / V₂ = (3 × 110) / 30 = 11 M."
+        ],
+        "hi": [
+          "M₂ = M₁V₁ / V₂ = (3 × 110) / 30 = 11 M।"
+        ]
+      }
+    },
+    "chemistry-hydrogen-advanced_Q101": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Linear dependence m_D2O ∝ n_D2O gives Δm_D2O/m_D2O = 15%.",
+        "hi": "रेखीय निर्भरता m_D2O ∝ n_D2O से Δm_D2O/m_D2O = 15%।"
+      },
+      "steps": {
+        "en": [
+          "Linear dependence m_D2O ∝ n_D2O gives Δm_D2O/m_D2O = 15%."
+        ],
+        "hi": [
+          "रेखीय निर्भरता m_D2O ∝ n_D2O से Δm_D2O/m_D2O = 15%।"
+        ]
+      }
+    },
+    "chemistry-hydrogen-advanced_Q102": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Linear dependence m_D2O ∝ n_D2O gives Δm_D2O/m_D2O = 25%.",
+        "hi": "रेखीय निर्भरता m_D2O ∝ n_D2O से Δm_D2O/m_D2O = 25%।"
+      },
+      "steps": {
+        "en": [
+          "Linear dependence m_D2O ∝ n_D2O gives Δm_D2O/m_D2O = 25%."
+        ],
+        "hi": [
+          "रेखीय निर्भरता m_D2O ∝ n_D2O से Δm_D2O/m_D2O = 25%।"
+        ]
+      }
+    },
+    "chemistry-hydrogen-advanced_Q103": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "B is the limiting reagent (8/2 = 4 < 5). Hence moles of C formed = 4 mol.",
+        "hi": "B सीमांत अभिकर्मक है (8/2 = 4 < 5)। अतः निर्मित C के मोल = 4 mol।"
+      },
+      "steps": {
+        "en": [
+          "B is the limiting reagent (8/2 = 4 < 5). Hence moles of C formed = 4 mol."
+        ],
+        "hi": [
+          "B सीमांत अभिकर्मक है (8/2 = 4 < 5)। अतः निर्मित C के मोल = 4 mol।"
+        ]
+      }
+    },
+    "chemistry-hydrogen-advanced_Q104": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "m_D2O₂ - m_D2O₁ = 20·(2·3 - 1·1) = 100 g.",
+        "hi": "m_D2O₂ - m_D2O₁ = 100 g।"
+      },
+      "steps": {
+        "en": [
+          "m_D2O₂ - m_D2O₁ = 20·(2·3 - 1·1) = 100 g."
+        ],
+        "hi": [
+          "m_D2O₂ - m_D2O₁ = 100 g।"
+        ]
+      }
+    },
+    "chemistry-hydrogen-advanced_Q105": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "m_D2O₂ - m_D2O₁ = 20·(4·3 - 2·1) = 200 g.",
+        "hi": "m_D2O₂ - m_D2O₁ = 200 g।"
+      },
+      "steps": {
+        "en": [
+          "m_D2O₂ - m_D2O₁ = 20·(4·3 - 2·1) = 200 g."
+        ],
+        "hi": [
+          "m_D2O₂ - m_D2O₁ = 200 g।"
+        ]
+      }
+    },
+    "chemistry-hydrogen-advanced_Q106": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "For 87.5% completion, 3 half-lives elapse: t = 3 × 16 = 48 min.",
+        "hi": "87.5% पूर्ण होने में 3 अर्ध-आयु लगती हैं: t = 3 × 16 = 48 min।"
+      },
+      "steps": {
+        "en": [
+          "For 87.5% completion, 3 half-lives elapse: t = 3 × 16 = 48 min."
+        ],
+        "hi": [
+          "87.5% पूर्ण होने में 3 अर्ध-आयु लगती हैं: t = 3 × 16 = 48 min।"
+        ]
+      }
+    },
+    "chemistry-hydrogen-advanced_Q107": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "n_D2O = 40/20 = 2 mol.",
+        "hi": "n_D2O = 40/20 = 2 mol।"
+      },
+      "steps": {
+        "en": [
+          "n_D2O = 40/20 = 2 mol."
+        ],
+        "hi": [
+          "n_D2O = 40/20 = 2 mol।"
+        ]
+      }
+    },
+    "chemistry-hydrogen-advanced_Q108": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "n_D2O = 60/20 = 3 mol.",
+        "hi": "n_D2O = 60/20 = 3 mol।"
+      },
+      "steps": {
+        "en": [
+          "n_D2O = 60/20 = 3 mol."
+        ],
+        "hi": [
+          "n_D2O = 60/20 = 3 mol।"
+        ]
+      }
+    },
+    "chemistry-hydrogen-advanced_Q109": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "By Hess's law, ΔH_net = 60 + 55 − 8 = 107 kJ.",
+        "hi": "हेस के नियम से ΔH_net = 60 + 55 − 8 = 107 kJ।"
+      },
+      "steps": {
+        "en": [
+          "By Hess's law, ΔH_net = 60 + 55 − 8 = 107 kJ."
+        ],
+        "hi": [
+          "हेस के नियम से ΔH_net = 60 + 55 − 8 = 107 kJ।"
+        ]
+      }
+    },
+    "chemistry-hydrogen-advanced_Q110": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "From m_d = n_D2O·20 = 5×20 = 100 g.",
+        "hi": "m_d = n_D2O·20 = 100 g।"
+      },
+      "steps": {
+        "en": [
+          "From m_d = n_D2O·20 = 5×20 = 100 g."
+        ],
+        "hi": [
+          "m_d = n_D2O·20 = 100 g।"
+        ]
+      }
+    },
+    "chemistry-hydrogen-advanced_Q111": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "From m_d = n_D2O·20 = 6×20 = 120 g.",
+        "hi": "m_d = n_D2O·20 = 120 g।"
+      },
+      "steps": {
+        "en": [
+          "From m_d = n_D2O·20 = 6×20 = 120 g."
+        ],
+        "hi": [
+          "m_d = n_D2O·20 = 120 g।"
+        ]
+      }
+    },
+    "chemistry-hydrogen-advanced_Q112": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "M₂ = M₁V₁ / V₂ = (7 × 110) / 70 = 11 M.",
+        "hi": "M₂ = M₁V₁ / V₂ = (7 × 110) / 70 = 11 M।"
+      },
+      "steps": {
+        "en": [
+          "M₂ = M₁V₁ / V₂ = (7 × 110) / 70 = 11 M."
+        ],
+        "hi": [
+          "M₂ = M₁V₁ / V₂ = (7 × 110) / 70 = 11 M।"
+        ]
+      }
+    },
+    "chemistry-hydrogen-advanced_Q113": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Inverting gives 20 = m_d/n_D2O = 160/8 = 20 g/mol.",
+        "hi": "व्युत्क्रम से 20 = 20 g/mol।"
+      },
+      "steps": {
+        "en": [
+          "Inverting gives 20 = m_d/n_D2O = 160/8 = 20 g/mol."
+        ],
+        "hi": [
+          "व्युत्क्रम से 20 = 20 g/mol।"
+        ]
+      }
+    },
+    "chemistry-hydrogen-advanced_Q114": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Inverting gives 20 = m_d/n_D2O = 180/9 = 20 g/mol.",
+        "hi": "व्युत्क्रम से 20 = 20 g/mol।"
+      },
+      "steps": {
+        "en": [
+          "Inverting gives 20 = m_d/n_D2O = 180/9 = 20 g/mol."
+        ],
+        "hi": [
+          "व्युत्क्रम से 20 = 20 g/mol।"
+        ]
+      }
+    },
+    "chemistry-hydrogen-advanced_Q115": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "B is the limiting reagent (16/2 = 8 < 9). Hence moles of C formed = 8 mol.",
+        "hi": "B सीमांत अभिकर्मक है (16/2 = 8 < 9)। अतः निर्मित C के मोल = 8 mol।"
+      },
+      "steps": {
+        "en": [
+          "B is the limiting reagent (16/2 = 8 < 9). Hence moles of C formed = 8 mol."
+        ],
+        "hi": [
+          "B सीमांत अभिकर्मक है (16/2 = 8 < 9)। अतः निर्मित C के मोल = 8 mol।"
+        ]
+      }
+    },
+    "chemistry-hydrogen-advanced_Q116": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Since n_D2O ∝ 1/20, n_D2O' = 22/2 = 11 mol.",
+        "hi": "चूँकि n_D2O ∝ 1/20, n_D2O' = 22/2 = 11 mol।"
+      },
+      "steps": {
+        "en": [
+          "Since n_D2O ∝ 1/20, n_D2O' = 22/2 = 11 mol."
+        ],
+        "hi": [
+          "चूँकि n_D2O ∝ 1/20, n_D2O' = 22/2 = 11 mol।"
+        ]
+      }
+    },
+    "chemistry-hydrogen-advanced_Q117": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Since n_D2O ∝ 1/20, n_D2O' = 36/3 = 12 mol.",
+        "hi": "चूँकि n_D2O ∝ 1/20, n_D2O' = 36/3 = 12 mol।"
+      },
+      "steps": {
+        "en": [
+          "Since n_D2O ∝ 1/20, n_D2O' = 36/3 = 12 mol."
+        ],
+        "hi": [
+          "चूँकि n_D2O ∝ 1/20, n_D2O' = 36/3 = 12 mol।"
+        ]
+      }
+    },
+    "chemistry-hydrogen-advanced_Q118": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "For 87.5% completion, 3 half-lives elapse: t = 3 × 20 = 60 min.",
+        "hi": "87.5% पूर्ण होने में 3 अर्ध-आयु लगती हैं: t = 3 × 20 = 60 min।"
+      },
+      "steps": {
+        "en": [
+          "For 87.5% completion, 3 half-lives elapse: t = 3 × 20 = 60 min."
+        ],
+        "hi": [
+          "87.5% पूर्ण होने में 3 अर्ध-आयु लगती हैं: t = 3 × 20 = 60 min।"
+        ]
+      }
+    },
+    "chemistry-hydrogen-advanced_Q119": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Direct proportionality n_D2O ∝ m_d gives n_D2O' = 2×14 = 28 mol.",
+        "hi": "समानुपातिता n_D2O ∝ m_d से n_D2O' = 2×14 = 28 mol।"
+      },
+      "steps": {
+        "en": [
+          "Direct proportionality n_D2O ∝ m_d gives n_D2O' = 2×14 = 28 mol."
+        ],
+        "hi": [
+          "समानुपातिता n_D2O ∝ m_d से n_D2O' = 2×14 = 28 mol।"
+        ]
+      }
+    },
+    "chemistry-hydrogen-advanced_Q120": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Direct proportionality n_D2O ∝ m_d gives n_D2O' = 3×15 = 45 mol.",
+        "hi": "समानुपातिता n_D2O ∝ m_d से n_D2O' = 3×15 = 45 mol।"
+      },
+      "steps": {
+        "en": [
+          "Direct proportionality n_D2O ∝ m_d gives n_D2O' = 3×15 = 45 mol."
+        ],
+        "hi": [
+          "समानुपातिता n_D2O ∝ m_d से n_D2O' = 3×15 = 45 mol।"
+        ]
+      }
+    },
+    "chemistry-hydrogen-advanced_Q121": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "By Hess's law, ΔH_net = 100 + 55 − 8 = 147 kJ.",
+        "hi": "हेस के नियम से ΔH_net = 100 + 55 − 8 = 147 kJ।"
+      },
+      "steps": {
+        "en": [
+          "By Hess's law, ΔH_net = 100 + 55 − 8 = 147 kJ."
+        ],
+        "hi": [
+          "हेस के नियम से ΔH_net = 100 + 55 − 8 = 147 kJ।"
+        ]
+      }
+    },
+    "chemistry-hydrogen-advanced_Q122": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Δn_D2O = 1·(80-40)/20 = 2 mol.",
+        "hi": "Δn_D2O = 2 mol।"
+      },
+      "steps": {
+        "en": [
+          "Δn_D2O = 1·(80-40)/20 = 2 mol."
+        ],
+        "hi": [
+          "Δn_D2O = 2 mol।"
+        ]
+      }
+    },
+    "chemistry-hydrogen-advanced_Q123": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Δn_D2O = 1·(120-60)/20 = 3 mol.",
+        "hi": "Δn_D2O = 3 mol।"
+      },
+      "steps": {
+        "en": [
+          "Δn_D2O = 1·(120-60)/20 = 3 mol."
+        ],
+        "hi": [
+          "Δn_D2O = 3 mol।"
+        ]
+      }
+    },
+    "chemistry-hydrogen-advanced_Q124": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "M₂ = M₁V₁ / V₂ = (11 × 110) / 110 = 11 M.",
+        "hi": "M₂ = M₁V₁ / V₂ = (11 × 110) / 110 = 11 M।"
+      },
+      "steps": {
+        "en": [
+          "M₂ = M₁V₁ / V₂ = (11 × 110) / 110 = 11 M."
+        ],
+        "hi": [
+          "M₂ = M₁V₁ / V₂ = (11 × 110) / 110 = 11 M।"
+        ]
+      }
+    },
+    "chemistry-hydrogen-advanced_Q125": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Using n_H2 = 1·n_NaH·1 = 1×3×1 = 3 mol.",
+        "hi": "सूत्र n_H2 = 1·n_NaH·1 से n_H2 = 1×3×1 = 3 mol।"
+      },
+      "steps": {
+        "en": [
+          "Using n_H2 = 1·n_NaH·1 = 1×3×1 = 3 mol."
+        ],
+        "hi": [
+          "सूत्र n_H2 = 1·n_NaH·1 से n_H2 = 1×3×1 = 3 mol।"
+        ]
+      }
+    },
+    "chemistry-hydrogen-advanced_Q126": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Using n_H2 = 1·n_NaH·1 = 1×4×1 = 4 mol.",
+        "hi": "सूत्र n_H2 = 1·n_NaH·1 से n_H2 = 1×4×1 = 4 mol।"
+      },
+      "steps": {
+        "en": [
+          "Using n_H2 = 1·n_NaH·1 = 1×4×1 = 4 mol."
+        ],
+        "hi": [
+          "सूत्र n_H2 = 1·n_NaH·1 से n_H2 = 1×4×1 = 4 mol।"
+        ]
+      }
+    },
+    "chemistry-hydrogen-advanced_Q127": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "B is the limiting reagent (24/2 = 12 < 13). Hence moles of C formed = 12 mol.",
+        "hi": "B सीमांत अभिकर्मक है (24/2 = 12 < 13)। अतः निर्मित C के मोल = 12 mol।"
+      },
+      "steps": {
+        "en": [
+          "B is the limiting reagent (24/2 = 12 < 13). Hence moles of C formed = 12 mol."
+        ],
+        "hi": [
+          "B सीमांत अभिकर्मक है (24/2 = 12 < 13)। अतः निर्मित C के मोल = 12 mol।"
+        ]
+      }
+    },
+    "chemistry-hydrogen-advanced_Q128": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Rearranging gives n_NaH = n_H2/(1·1) = 6/(1×1) = 6 mol.",
+        "hi": "पुनर्व्यवस्थित करने पर n_NaH = n_H2/(1·1) = 6/(1×1) = 6 mol।"
+      },
+      "steps": {
+        "en": [
+          "Rearranging gives n_NaH = n_H2/(1·1) = 6/(1×1) = 6 mol."
+        ],
+        "hi": [
+          "पुनर्व्यवस्थित करने पर n_NaH = n_H2/(1·1) = 6/(1×1) = 6 mol।"
+        ]
+      }
+    },
+    "chemistry-hydrogen-advanced_Q129": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Rearranging gives n_NaH = n_H2/(1·1) = 7/(1×1) = 7 mol.",
+        "hi": "पुनर्व्यवस्थित करने पर n_NaH = n_H2/(1·1) = 7/(1×1) = 7 mol।"
+      },
+      "steps": {
+        "en": [
+          "Rearranging gives n_NaH = n_H2/(1·1) = 7/(1×1) = 7 mol."
+        ],
+        "hi": [
+          "पुनर्व्यवस्थित करने पर n_NaH = n_H2/(1·1) = 7/(1×1) = 7 mol।"
+        ]
+      }
+    },
+    "chemistry-hydrogen-advanced_Q130": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "For 87.5% completion, 3 half-lives elapse: t = 3 × 24 = 72 min.",
+        "hi": "87.5% पूर्ण होने में 3 अर्ध-आयु लगती हैं: t = 3 × 24 = 72 min।"
+      },
+      "steps": {
+        "en": [
+          "For 87.5% completion, 3 half-lives elapse: t = 3 × 24 = 72 min."
+        ],
+        "hi": [
+          "87.5% पूर्ण होने में 3 अर्ध-आयु लगती हैं: t = 3 × 24 = 72 min।"
+        ]
+      }
+    },
+    "chemistry-hydrogen-advanced_Q131": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Solving 1 = n_H2/(1·n_NaH) = 9/(1×9) = 1 .",
+        "hi": "हल करने पर 1 = n_H2/(1·n_NaH) = 9/(1×9) = 1 ।"
+      },
+      "steps": {
+        "en": [
+          "Solving 1 = n_H2/(1·n_NaH) = 9/(1×9) = 1 ."
+        ],
+        "hi": [
+          "हल करने पर 1 = n_H2/(1·n_NaH) = 9/(1×9) = 1 ।"
+        ]
+      }
+    },
+    "chemistry-hydrogen-advanced_Q132": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Solving 1 = n_H2/(1·n_NaH) = 10/(1×10) = 1 .",
+        "hi": "हल करने पर 1 = n_H2/(1·n_NaH) = 10/(1×10) = 1 ।"
+      },
+      "steps": {
+        "en": [
+          "Solving 1 = n_H2/(1·n_NaH) = 10/(1×10) = 1 ."
+        ],
+        "hi": [
+          "हल करने पर 1 = n_H2/(1·n_NaH) = 10/(1×10) = 1 ।"
+        ]
+      }
+    },
+    "chemistry-hydrogen-advanced_Q133": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "By Hess's law, ΔH_net = 140 + 55 − 8 = 187 kJ.",
+        "hi": "हेस के नियम से ΔH_net = 140 + 55 − 8 = 187 kJ।"
+      },
+      "steps": {
+        "en": [
+          "By Hess's law, ΔH_net = 140 + 55 − 8 = 187 kJ."
+        ],
+        "hi": [
+          "हेस के नियम से ΔH_net = 140 + 55 − 8 = 187 kJ।"
+        ]
+      }
+    },
+    "chemistry-hydrogen-advanced_Q134": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Δn_H2 = 1·(14 - 12)·1 = 2 mol.",
+        "hi": "Δn_H2 = 1·(14 - 12)·1 = 2 mol।"
+      },
+      "steps": {
+        "en": [
+          "Δn_H2 = 1·(14 - 12)·1 = 2 mol."
+        ],
+        "hi": [
+          "Δn_H2 = 1·(14 - 12)·1 = 2 mol।"
+        ]
+      }
+    },
+    "chemistry-hydrogen-advanced_Q135": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Δn_H2 = 1·(15 - 13)·1 = 2 mol.",
+        "hi": "Δn_H2 = 1·(15 - 13)·1 = 2 mol।"
+      },
+      "steps": {
+        "en": [
+          "Δn_H2 = 1·(15 - 13)·1 = 2 mol."
+        ],
+        "hi": [
+          "Δn_H2 = 1·(15 - 13)·1 = 2 mol।"
+        ]
+      }
+    },
+    "chemistry-hydrogen-advanced_Q136": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "M₂ = M₁V₁ / V₂ = (15 × 110) / 150 = 11 M.",
+        "hi": "M₂ = M₁V₁ / V₂ = (15 × 110) / 150 = 11 M।"
+      },
+      "steps": {
+        "en": [
+          "M₂ = M₁V₁ / V₂ = (15 × 110) / 150 = 11 M."
+        ],
+        "hi": [
+          "M₂ = M₁V₁ / V₂ = (15 × 110) / 150 = 11 M।"
+        ]
+      }
+    },
+    "chemistry-hydrogen-advanced_Q137": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Sum n_H2_total = 1·(15 + 16)·1 = 31 mol.",
+        "hi": "कुल n_H2_total = 1·(15 + 16)·1 = 31 mol।"
+      },
+      "steps": {
+        "en": [
+          "Sum n_H2_total = 1·(15 + 16)·1 = 31 mol."
+        ],
+        "hi": [
+          "कुल n_H2_total = 1·(15 + 16)·1 = 31 mol।"
+        ]
+      }
+    },
+    "chemistry-hydrogen-advanced_Q138": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Sum n_H2_total = 1·(16 + 17)·1 = 33 mol.",
+        "hi": "कुल n_H2_total = 1·(16 + 17)·1 = 33 mol।"
+      },
+      "steps": {
+        "en": [
+          "Sum n_H2_total = 1·(16 + 17)·1 = 33 mol."
+        ],
+        "hi": [
+          "कुल n_H2_total = 1·(16 + 17)·1 = 33 mol।"
+        ]
+      }
+    },
+    "chemistry-hydrogen-advanced_Q139": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "B is the limiting reagent (32/2 = 16 < 17). Hence moles of C formed = 16 mol.",
+        "hi": "B सीमांत अभिकर्मक है (32/2 = 16 < 17)। अतः निर्मित C के मोल = 16 mol।"
+      },
+      "steps": {
+        "en": [
+          "B is the limiting reagent (32/2 = 16 < 17). Hence moles of C formed = 16 mol."
+        ],
+        "hi": [
+          "B सीमांत अभिकर्मक है (32/2 = 16 < 17)। अतः निर्मित C के मोल = 16 mol।"
+        ]
+      }
+    },
+    "chemistry-hydrogen-advanced_Q140": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Ratio n_H2'/n_H2 = 2 × 3 = 6.",
+        "hi": "अनुपात n_H2'/n_H2 = 2 × 3 = 6।"
+      },
+      "steps": {
+        "en": [
+          "Ratio n_H2'/n_H2 = 2 × 3 = 6."
+        ],
+        "hi": [
+          "अनुपात n_H2'/n_H2 = 2 × 3 = 6।"
+        ]
+      }
+    },
+    "chemistry-hydrogen-advanced_Q141": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Ratio n_H2'/n_H2 = 3 × 4 = 12.",
+        "hi": "अनुपात n_H2'/n_H2 = 3 × 4 = 12।"
+      },
+      "steps": {
+        "en": [
+          "Ratio n_H2'/n_H2 = 3 × 4 = 12."
+        ],
+        "hi": [
+          "अनुपात n_H2'/n_H2 = 3 × 4 = 12।"
+        ]
+      }
+    },
+    "chemistry-hydrogen-advanced_Q142": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "For 87.5% completion, 3 half-lives elapse: t = 3 × 28 = 84 min.",
+        "hi": "87.5% पूर्ण होने में 3 अर्ध-आयु लगती हैं: t = 3 × 28 = 84 min।"
+      },
+      "steps": {
+        "en": [
+          "For 87.5% completion, 3 half-lives elapse: t = 3 × 28 = 84 min."
+        ],
+        "hi": [
+          "87.5% पूर्ण होने में 3 अर्ध-आयु लगती हैं: t = 3 × 28 = 84 min।"
+        ]
+      }
+    },
+    "chemistry-hydrogen-advanced_Q143": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Linear dependence n_H2 ∝ n_NaH gives Δn_H2/n_H2 = 15%.",
+        "hi": "रेखीय निर्भरता n_H2 ∝ n_NaH से Δn_H2/n_H2 = 15%।"
+      },
+      "steps": {
+        "en": [
+          "Linear dependence n_H2 ∝ n_NaH gives Δn_H2/n_H2 = 15%."
+        ],
+        "hi": [
+          "रेखीय निर्भरता n_H2 ∝ n_NaH से Δn_H2/n_H2 = 15%।"
+        ]
+      }
+    },
+    "chemistry-hydrogen-advanced_Q144": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Linear dependence n_H2 ∝ n_NaH gives Δn_H2/n_H2 = 25%.",
+        "hi": "रेखीय निर्भरता n_H2 ∝ n_NaH से Δn_H2/n_H2 = 25%।"
+      },
+      "steps": {
+        "en": [
+          "Linear dependence n_H2 ∝ n_NaH gives Δn_H2/n_H2 = 25%."
+        ],
+        "hi": [
+          "रेखीय निर्भरता n_H2 ∝ n_NaH से Δn_H2/n_H2 = 25%।"
+        ]
+      }
+    },
+    "chemistry-hydrogen-advanced_Q145": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "By Hess's law, ΔH_net = 180 + 55 − 8 = 227 kJ.",
+        "hi": "हेस के नियम से ΔH_net = 180 + 55 − 8 = 227 kJ।"
+      },
+      "steps": {
+        "en": [
+          "By Hess's law, ΔH_net = 180 + 55 − 8 = 227 kJ."
+        ],
+        "hi": [
+          "हेस के नियम से ΔH_net = 180 + 55 − 8 = 227 kJ।"
+        ]
+      }
+    },
+    "chemistry-hydrogen-advanced_Q146": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "n_H2₂ - n_H2₁ = 1·(6·3 - 3·1) = 15 mol.",
+        "hi": "n_H2₂ - n_H2₁ = 15 mol।"
+      },
+      "steps": {
+        "en": [
+          "n_H2₂ - n_H2₁ = 1·(6·3 - 3·1) = 15 mol."
+        ],
+        "hi": [
+          "n_H2₂ - n_H2₁ = 15 mol।"
+        ]
+      }
+    },
+    "chemistry-hydrogen-advanced_Q147": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "n_H2₂ - n_H2₁ = 1·(8·3 - 4·1) = 20 mol.",
+        "hi": "n_H2₂ - n_H2₁ = 20 mol।"
+      },
+      "steps": {
+        "en": [
+          "n_H2₂ - n_H2₁ = 1·(8·3 - 4·1) = 20 mol."
+        ],
+        "hi": [
+          "n_H2₂ - n_H2₁ = 20 mol।"
+        ]
+      }
+    },
+    "chemistry-hydrogen-advanced_Q148": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "M₂ = M₁V₁ / V₂ = (2 × 120) / 20 = 12 M.",
+        "hi": "M₂ = M₁V₁ / V₂ = (2 × 120) / 20 = 12 M।"
+      },
+      "steps": {
+        "en": [
+          "M₂ = M₁V₁ / V₂ = (2 × 120) / 20 = 12 M."
+        ],
+        "hi": [
+          "M₂ = M₁V₁ / V₂ = (2 × 120) / 20 = 12 M।"
+        ]
+      }
+    },
+    "chemistry-hydrogen-advanced_Q149": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Using n_H2_c = 2·n_CaH2·2 = 2×1×1 = 2 mol.",
+        "hi": "सूत्र n_H2_c = 2·n_CaH2·2 से n_H2_c = 2×1×1 = 2 mol।"
+      },
+      "steps": {
+        "en": [
+          "Using n_H2_c = 2·n_CaH2·2 = 2×1×1 = 2 mol."
+        ],
+        "hi": [
+          "सूत्र n_H2_c = 2·n_CaH2·2 से n_H2_c = 2×1×1 = 2 mol।"
+        ]
+      }
+    },
+    "chemistry-hydrogen-advanced_Q150": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Using n_H2_c = 2·n_CaH2·2 = 2×2×1 = 4 mol.",
+        "hi": "सूत्र n_H2_c = 2·n_CaH2·2 से n_H2_c = 2×2×1 = 4 mol।"
+      },
+      "steps": {
+        "en": [
+          "Using n_H2_c = 2·n_CaH2·2 = 2×2×1 = 4 mol."
+        ],
+        "hi": [
+          "सूत्र n_H2_c = 2·n_CaH2·2 से n_H2_c = 2×2×1 = 4 mol।"
+        ]
+      }
+    },
+    "chemistry-hydrogen-advanced_Q151": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "B₂H₆ (diborane) is a classic electron-deficient covalent hydride.",
+        "hi": "B₂H₆ (diborane) सही उदाहरण है।"
+      },
+      "steps": {
+        "en": [
+          "Classify hydrides as ionic, covalent (deficient/precise/rich), or metallic.",
+          "Answer: B₂H₆ (diborane)."
+        ],
+        "hi": [
+          "हाइड्राइडों का वर्गीकरण करें।",
+          "उत्तर: B₂H₆ (diborane)।"
+        ]
+      }
+    },
+    "chemistry-hydrogen-advanced_Q152": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "B is the limiting reagent (6/2 = 3 < 4). Hence moles of C formed = 3 mol.",
+        "hi": "B सीमांत अभिकर्मक है (6/2 = 3 < 4)। अतः निर्मित C के मोल = 3 mol।"
+      },
+      "steps": {
+        "en": [
+          "B is the limiting reagent (6/2 = 3 < 4). Hence moles of C formed = 3 mol."
+        ],
+        "hi": [
+          "B सीमांत अभिकर्मक है (6/2 = 3 < 4)। अतः निर्मित C के मोल = 3 mol।"
+        ]
+      }
+    },
+    "chemistry-hydrogen-advanced_Q153": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Rearranging gives n_CaH2 = n_H2_c/(2·2) = 8/(2×1) = 4 mol.",
+        "hi": "पुनर्व्यवस्थित करने पर n_CaH2 = n_H2_c/(2·2) = 8/(2×1) = 4 mol।"
+      },
+      "steps": {
+        "en": [
+          "Rearranging gives n_CaH2 = n_H2_c/(2·2) = 8/(2×1) = 4 mol."
+        ],
+        "hi": [
+          "पुनर्व्यवस्थित करने पर n_CaH2 = n_H2_c/(2·2) = 8/(2×1) = 4 mol।"
+        ]
+      }
+    },
+    "chemistry-hydrogen-advanced_Q154": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Rearranging gives n_CaH2 = n_H2_c/(2·2) = 10/(2×1) = 5 mol.",
+        "hi": "पुनर्व्यवस्थित करने पर n_CaH2 = n_H2_c/(2·2) = 10/(2×1) = 5 mol।"
+      },
+      "steps": {
+        "en": [
+          "Rearranging gives n_CaH2 = n_H2_c/(2·2) = 10/(2×1) = 5 mol."
+        ],
+        "hi": [
+          "पुनर्व्यवस्थित करने पर n_CaH2 = n_H2_c/(2·2) = 10/(2×1) = 5 mol।"
+        ]
+      }
+    },
+    "chemistry-hydrogen-advanced_Q155": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "For 87.5% completion, 3 half-lives elapse: t = 3 × 16 = 48 min.",
+        "hi": "87.5% पूर्ण होने में 3 अर्ध-आयु लगती हैं: t = 3 × 16 = 48 min।"
+      },
+      "steps": {
+        "en": [
+          "For 87.5% completion, 3 half-lives elapse: t = 3 × 16 = 48 min."
+        ],
+        "hi": [
+          "87.5% पूर्ण होने में 3 अर्ध-आयु लगती हैं: t = 3 × 16 = 48 min।"
+        ]
+      }
+    },
+    "chemistry-hydrogen-advanced_Q156": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Solving 2 = n_H2_c/(2·n_CaH2) = 14/(2×7) = 1 .",
+        "hi": "हल करने पर 2 = n_H2_c/(2·n_CaH2) = 14/(2×7) = 1 ।"
+      },
+      "steps": {
+        "en": [
+          "Solving 2 = n_H2_c/(2·n_CaH2) = 14/(2×7) = 1 ."
+        ],
+        "hi": [
+          "हल करने पर 2 = n_H2_c/(2·n_CaH2) = 14/(2×7) = 1 ।"
+        ]
+      }
+    },
+    "chemistry-hydrogen-advanced_Q157": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Solving 2 = n_H2_c/(2·n_CaH2) = 16/(2×8) = 1 .",
+        "hi": "हल करने पर 2 = n_H2_c/(2·n_CaH2) = 16/(2×8) = 1 ।"
+      },
+      "steps": {
+        "en": [
+          "Solving 2 = n_H2_c/(2·n_CaH2) = 16/(2×8) = 1 ."
+        ],
+        "hi": [
+          "हल करने पर 2 = n_H2_c/(2·n_CaH2) = 16/(2×8) = 1 ।"
+        ]
+      }
+    },
+    "chemistry-hydrogen-advanced_Q158": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "By Hess's law, ΔH_net = 50 + 60 − 8 = 102 kJ.",
+        "hi": "हेस के नियम से ΔH_net = 50 + 60 − 8 = 102 kJ।"
+      },
+      "steps": {
+        "en": [
+          "By Hess's law, ΔH_net = 50 + 60 − 8 = 102 kJ."
+        ],
+        "hi": [
+          "हेस के नियम से ΔH_net = 50 + 60 − 8 = 102 kJ।"
+        ]
+      }
+    },
+    "chemistry-hydrogen-advanced_Q159": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Δn_H2_c = 2·(12 - 10)·1 = 4 mol.",
+        "hi": "Δn_H2_c = 2·(12 - 10)·1 = 4 mol।"
+      },
+      "steps": {
+        "en": [
+          "Δn_H2_c = 2·(12 - 10)·1 = 4 mol."
+        ],
+        "hi": [
+          "Δn_H2_c = 2·(12 - 10)·1 = 4 mol।"
+        ]
+      }
+    },
+    "chemistry-hydrogen-advanced_Q160": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Δn_H2_c = 2·(13 - 11)·1 = 4 mol.",
+        "hi": "Δn_H2_c = 2·(13 - 11)·1 = 4 mol।"
+      },
+      "steps": {
+        "en": [
+          "Δn_H2_c = 2·(13 - 11)·1 = 4 mol."
+        ],
+        "hi": [
+          "Δn_H2_c = 2·(13 - 11)·1 = 4 mol।"
+        ]
+      }
+    },
+    "chemistry-hydrogen-advanced_Q161": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "M₂ = M₁V₁ / V₂ = (6 × 120) / 60 = 12 M.",
+        "hi": "M₂ = M₁V₁ / V₂ = (6 × 120) / 60 = 12 M।"
+      },
+      "steps": {
+        "en": [
+          "M₂ = M₁V₁ / V₂ = (6 × 120) / 60 = 12 M."
+        ],
+        "hi": [
+          "M₂ = M₁V₁ / V₂ = (6 × 120) / 60 = 12 M।"
+        ]
+      }
+    },
+    "chemistry-hydrogen-advanced_Q162": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Sum n_H2_c_total = 2·(13 + 14)·1 = 54 mol.",
+        "hi": "कुल n_H2_c_total = 2·(13 + 14)·1 = 54 mol।"
+      },
+      "steps": {
+        "en": [
+          "Sum n_H2_c_total = 2·(13 + 14)·1 = 54 mol."
+        ],
+        "hi": [
+          "कुल n_H2_c_total = 2·(13 + 14)·1 = 54 mol।"
+        ]
+      }
+    },
+    "chemistry-hydrogen-advanced_Q163": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Sum n_H2_c_total = 2·(14 + 15)·1 = 58 mol.",
+        "hi": "कुल n_H2_c_total = 2·(14 + 15)·1 = 58 mol।"
+      },
+      "steps": {
+        "en": [
+          "Sum n_H2_c_total = 2·(14 + 15)·1 = 58 mol."
+        ],
+        "hi": [
+          "कुल n_H2_c_total = 2·(14 + 15)·1 = 58 mol।"
+        ]
+      }
+    },
+    "chemistry-hydrogen-advanced_Q164": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "B is the limiting reagent (14/2 = 7 < 8). Hence moles of C formed = 7 mol.",
+        "hi": "B सीमांत अभिकर्मक है (14/2 = 7 < 8)। अतः निर्मित C के मोल = 7 mol।"
+      },
+      "steps": {
+        "en": [
+          "B is the limiting reagent (14/2 = 7 < 8). Hence moles of C formed = 7 mol."
+        ],
+        "hi": [
+          "B सीमांत अभिकर्मक है (14/2 = 7 < 8)। अतः निर्मित C के मोल = 7 mol।"
+        ]
+      }
+    },
+    "chemistry-hydrogen-advanced_Q165": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Ratio n_H2_c'/n_H2_c = 2 × 3 = 6.",
+        "hi": "अनुपात n_H2_c'/n_H2_c = 2 × 3 = 6।"
+      },
+      "steps": {
+        "en": [
+          "Ratio n_H2_c'/n_H2_c = 2 × 3 = 6."
+        ],
+        "hi": [
+          "अनुपात n_H2_c'/n_H2_c = 2 × 3 = 6।"
+        ]
+      }
+    },
+    "chemistry-hydrogen-advanced_Q166": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Ratio n_H2_c'/n_H2_c = 3 × 4 = 12.",
+        "hi": "अनुपात n_H2_c'/n_H2_c = 3 × 4 = 12।"
+      },
+      "steps": {
+        "en": [
+          "Ratio n_H2_c'/n_H2_c = 3 × 4 = 12."
+        ],
+        "hi": [
+          "अनुपात n_H2_c'/n_H2_c = 3 × 4 = 12।"
+        ]
+      }
+    },
+    "chemistry-hydrogen-advanced_Q167": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "For 87.5% completion, 3 half-lives elapse: t = 3 × 20 = 60 min.",
+        "hi": "87.5% पूर्ण होने में 3 अर्ध-आयु लगती हैं: t = 3 × 20 = 60 min।"
+      },
+      "steps": {
+        "en": [
+          "For 87.5% completion, 3 half-lives elapse: t = 3 × 20 = 60 min."
+        ],
+        "hi": [
+          "87.5% पूर्ण होने में 3 अर्ध-आयु लगती हैं: t = 3 × 20 = 60 min।"
+        ]
+      }
+    },
+    "chemistry-hydrogen-advanced_Q168": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Linear dependence n_H2_c ∝ n_CaH2 gives Δn_H2_c/n_H2_c = 15%.",
+        "hi": "रेखीय निर्भरता n_H2_c ∝ n_CaH2 से Δn_H2_c/n_H2_c = 15%।"
+      },
+      "steps": {
+        "en": [
+          "Linear dependence n_H2_c ∝ n_CaH2 gives Δn_H2_c/n_H2_c = 15%."
+        ],
+        "hi": [
+          "रेखीय निर्भरता n_H2_c ∝ n_CaH2 से Δn_H2_c/n_H2_c = 15%।"
+        ]
+      }
+    },
+    "chemistry-hydrogen-advanced_Q169": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Linear dependence n_H2_c ∝ n_CaH2 gives Δn_H2_c/n_H2_c = 25%.",
+        "hi": "रेखीय निर्भरता n_H2_c ∝ n_CaH2 से Δn_H2_c/n_H2_c = 25%।"
+      },
+      "steps": {
+        "en": [
+          "Linear dependence n_H2_c ∝ n_CaH2 gives Δn_H2_c/n_H2_c = 25%."
+        ],
+        "hi": [
+          "रेखीय निर्भरता n_H2_c ∝ n_CaH2 से Δn_H2_c/n_H2_c = 25%।"
+        ]
+      }
+    },
+    "chemistry-hydrogen-advanced_Q170": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "By Hess's law, ΔH_net = 90 + 60 − 8 = 142 kJ.",
+        "hi": "हेस के नियम से ΔH_net = 90 + 60 − 8 = 142 kJ।"
+      },
+      "steps": {
+        "en": [
+          "By Hess's law, ΔH_net = 90 + 60 − 8 = 142 kJ."
+        ],
+        "hi": [
+          "हेस के नियम से ΔH_net = 90 + 60 − 8 = 142 kJ।"
+        ]
+      }
+    },
+    "chemistry-hydrogen-advanced_Q171": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "n_H2_c₂ - n_H2_c₁ = 2·(2·3 - 1·1) = 10 mol.",
+        "hi": "n_H2_c₂ - n_H2_c₁ = 10 mol।"
+      },
+      "steps": {
+        "en": [
+          "n_H2_c₂ - n_H2_c₁ = 2·(2·3 - 1·1) = 10 mol."
+        ],
+        "hi": [
+          "n_H2_c₂ - n_H2_c₁ = 10 mol।"
+        ]
+      }
+    },
+    "chemistry-hydrogen-advanced_Q172": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "n_H2_c₂ - n_H2_c₁ = 2·(4·3 - 2·1) = 20 mol.",
+        "hi": "n_H2_c₂ - n_H2_c₁ = 20 mol।"
+      },
+      "steps": {
+        "en": [
+          "n_H2_c₂ - n_H2_c₁ = 2·(4·3 - 2·1) = 20 mol."
+        ],
+        "hi": [
+          "n_H2_c₂ - n_H2_c₁ = 20 mol।"
+        ]
+      }
+    },
+    "chemistry-hydrogen-advanced_Q173": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "M₂ = M₁V₁ / V₂ = (10 × 120) / 100 = 12 M.",
+        "hi": "M₂ = M₁V₁ / V₂ = (10 × 120) / 100 = 12 M।"
+      },
+      "steps": {
+        "en": [
+          "M₂ = M₁V₁ / V₂ = (10 × 120) / 100 = 12 M."
+        ],
+        "hi": [
+          "M₂ = M₁V₁ / V₂ = (10 × 120) / 100 = 12 M।"
+        ]
+      }
+    },
+    "chemistry-hydrogen-advanced_Q174": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Using n_CaO = 1·n_HCO3·1 = 1×2×1 = 2 mol.",
+        "hi": "सूत्र n_CaO = 1·n_HCO3·1 से n_CaO = 1×2×1 = 2 mol।"
+      },
+      "steps": {
+        "en": [
+          "Using n_CaO = 1·n_HCO3·1 = 1×2×1 = 2 mol."
+        ],
+        "hi": [
+          "सूत्र n_CaO = 1·n_HCO3·1 से n_CaO = 1×2×1 = 2 mol।"
+        ]
+      }
+    },
+    "chemistry-hydrogen-advanced_Q175": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Using n_CaO = 1·n_HCO3·1 = 1×3×1 = 3 mol.",
+        "hi": "सूत्र n_CaO = 1·n_HCO3·1 से n_CaO = 1×3×1 = 3 mol।"
+      },
+      "steps": {
+        "en": [
+          "Using n_CaO = 1·n_HCO3·1 = 1×3×1 = 3 mol."
+        ],
+        "hi": [
+          "सूत्र n_CaO = 1·n_HCO3·1 से n_CaO = 1×3×1 = 3 mol।"
+        ]
+      }
+    },
+    "chemistry-hydrogen-advanced_Q176": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "B is the limiting reagent (22/2 = 11 < 12). Hence moles of C formed = 11 mol.",
+        "hi": "B सीमांत अभिकर्मक है (22/2 = 11 < 12)। अतः निर्मित C के मोल = 11 mol।"
+      },
+      "steps": {
+        "en": [
+          "B is the limiting reagent (22/2 = 11 < 12). Hence moles of C formed = 11 mol."
+        ],
+        "hi": [
+          "B सीमांत अभिकर्मक है (22/2 = 11 < 12)। अतः निर्मित C के मोल = 11 mol।"
+        ]
+      }
+    },
+    "chemistry-hydrogen-advanced_Q177": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Rearranging gives n_HCO3 = n_CaO/(1·1) = 5/(1×1) = 5 mol.",
+        "hi": "पुनर्व्यवस्थित करने पर n_HCO3 = n_CaO/(1·1) = 5/(1×1) = 5 mol।"
+      },
+      "steps": {
+        "en": [
+          "Rearranging gives n_HCO3 = n_CaO/(1·1) = 5/(1×1) = 5 mol."
+        ],
+        "hi": [
+          "पुनर्व्यवस्थित करने पर n_HCO3 = n_CaO/(1·1) = 5/(1×1) = 5 mol।"
+        ]
+      }
+    },
+    "chemistry-hydrogen-advanced_Q178": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Rearranging gives n_HCO3 = n_CaO/(1·1) = 6/(1×1) = 6 mol.",
+        "hi": "पुनर्व्यवस्थित करने पर n_HCO3 = n_CaO/(1·1) = 6/(1×1) = 6 mol।"
+      },
+      "steps": {
+        "en": [
+          "Rearranging gives n_HCO3 = n_CaO/(1·1) = 6/(1×1) = 6 mol."
+        ],
+        "hi": [
+          "पुनर्व्यवस्थित करने पर n_HCO3 = n_CaO/(1·1) = 6/(1×1) = 6 mol।"
+        ]
+      }
+    },
+    "chemistry-hydrogen-advanced_Q179": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "For 87.5% completion, 3 half-lives elapse: t = 3 × 24 = 72 min.",
+        "hi": "87.5% पूर्ण होने में 3 अर्ध-आयु लगती हैं: t = 3 × 24 = 72 min।"
+      },
+      "steps": {
+        "en": [
+          "For 87.5% completion, 3 half-lives elapse: t = 3 × 24 = 72 min."
+        ],
+        "hi": [
+          "87.5% पूर्ण होने में 3 अर्ध-आयु लगती हैं: t = 3 × 24 = 72 min।"
+        ]
+      }
+    },
+    "chemistry-hydrogen-advanced_Q180": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Solving 1 = n_CaO/(1·n_HCO3) = 8/(1×8) = 1 .",
+        "hi": "हल करने पर 1 = n_CaO/(1·n_HCO3) = 8/(1×8) = 1 ।"
+      },
+      "steps": {
+        "en": [
+          "Solving 1 = n_CaO/(1·n_HCO3) = 8/(1×8) = 1 ."
+        ],
+        "hi": [
+          "हल करने पर 1 = n_CaO/(1·n_HCO3) = 8/(1×8) = 1 ।"
+        ]
+      }
+    },
+    "chemistry-hydrogen-advanced_Q181": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Solving 1 = n_CaO/(1·n_HCO3) = 9/(1×9) = 1 .",
+        "hi": "हल करने पर 1 = n_CaO/(1·n_HCO3) = 9/(1×9) = 1 ।"
+      },
+      "steps": {
+        "en": [
+          "Solving 1 = n_CaO/(1·n_HCO3) = 9/(1×9) = 1 ."
+        ],
+        "hi": [
+          "हल करने पर 1 = n_CaO/(1·n_HCO3) = 9/(1×9) = 1 ।"
+        ]
+      }
+    },
+    "chemistry-hydrogen-advanced_Q182": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "By Hess's law, ΔH_net = 130 + 60 − 8 = 182 kJ.",
+        "hi": "हेस के नियम से ΔH_net = 130 + 60 − 8 = 182 kJ।"
+      },
+      "steps": {
+        "en": [
+          "By Hess's law, ΔH_net = 130 + 60 − 8 = 182 kJ."
+        ],
+        "hi": [
+          "हेस के नियम से ΔH_net = 130 + 60 − 8 = 182 kJ।"
+        ]
+      }
+    },
+    "chemistry-hydrogen-advanced_Q183": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Δn_CaO = 1·(13 - 11)·1 = 2 mol.",
+        "hi": "Δn_CaO = 1·(13 - 11)·1 = 2 mol।"
+      },
+      "steps": {
+        "en": [
+          "Δn_CaO = 1·(13 - 11)·1 = 2 mol."
+        ],
+        "hi": [
+          "Δn_CaO = 1·(13 - 11)·1 = 2 mol।"
+        ]
+      }
+    },
+    "chemistry-hydrogen-advanced_Q184": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Δn_CaO = 1·(14 - 12)·1 = 2 mol.",
+        "hi": "Δn_CaO = 1·(14 - 12)·1 = 2 mol।"
+      },
+      "steps": {
+        "en": [
+          "Δn_CaO = 1·(14 - 12)·1 = 2 mol."
+        ],
+        "hi": [
+          "Δn_CaO = 1·(14 - 12)·1 = 2 mol।"
+        ]
+      }
+    },
+    "chemistry-hydrogen-advanced_Q185": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "M₂ = M₁V₁ / V₂ = (14 × 120) / 140 = 12 M.",
+        "hi": "M₂ = M₁V₁ / V₂ = (14 × 120) / 140 = 12 M।"
+      },
+      "steps": {
+        "en": [
+          "M₂ = M₁V₁ / V₂ = (14 × 120) / 140 = 12 M."
+        ],
+        "hi": [
+          "M₂ = M₁V₁ / V₂ = (14 × 120) / 140 = 12 M।"
+        ]
+      }
+    },
+    "chemistry-hydrogen-advanced_Q186": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Sum n_CaO_total = 1·(14 + 15)·1 = 29 mol.",
+        "hi": "कुल n_CaO_total = 1·(14 + 15)·1 = 29 mol।"
+      },
+      "steps": {
+        "en": [
+          "Sum n_CaO_total = 1·(14 + 15)·1 = 29 mol."
+        ],
+        "hi": [
+          "कुल n_CaO_total = 1·(14 + 15)·1 = 29 mol।"
+        ]
+      }
+    },
+    "chemistry-hydrogen-advanced_Q187": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Sum n_CaO_total = 1·(15 + 16)·1 = 31 mol.",
+        "hi": "कुल n_CaO_total = 1·(15 + 16)·1 = 31 mol।"
+      },
+      "steps": {
+        "en": [
+          "Sum n_CaO_total = 1·(15 + 16)·1 = 31 mol."
+        ],
+        "hi": [
+          "कुल n_CaO_total = 1·(15 + 16)·1 = 31 mol।"
+        ]
+      }
+    },
+    "chemistry-hydrogen-advanced_Q188": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "B is the limiting reagent (30/2 = 15 < 16). Hence moles of C formed = 15 mol.",
+        "hi": "B सीमांत अभिकर्मक है (30/2 = 15 < 16)। अतः निर्मित C के मोल = 15 mol।"
+      },
+      "steps": {
+        "en": [
+          "B is the limiting reagent (30/2 = 15 < 16). Hence moles of C formed = 15 mol."
+        ],
+        "hi": [
+          "B सीमांत अभिकर्मक है (30/2 = 15 < 16)। अतः निर्मित C के मोल = 15 mol।"
+        ]
+      }
+    },
+    "chemistry-hydrogen-advanced_Q189": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Ratio n_CaO'/n_CaO = 2 × 3 = 6.",
+        "hi": "अनुपात n_CaO'/n_CaO = 2 × 3 = 6।"
+      },
+      "steps": {
+        "en": [
+          "Ratio n_CaO'/n_CaO = 2 × 3 = 6."
+        ],
+        "hi": [
+          "अनुपात n_CaO'/n_CaO = 2 × 3 = 6।"
+        ]
+      }
+    },
+    "chemistry-hydrogen-advanced_Q190": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Ratio n_CaO'/n_CaO = 3 × 4 = 12.",
+        "hi": "अनुपात n_CaO'/n_CaO = 3 × 4 = 12।"
+      },
+      "steps": {
+        "en": [
+          "Ratio n_CaO'/n_CaO = 3 × 4 = 12."
+        ],
+        "hi": [
+          "अनुपात n_CaO'/n_CaO = 3 × 4 = 12।"
+        ]
+      }
+    },
+    "chemistry-hydrogen-advanced_Q191": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "For 87.5% completion, 3 half-lives elapse: t = 3 × 28 = 84 min.",
+        "hi": "87.5% पूर्ण होने में 3 अर्ध-आयु लगती हैं: t = 3 × 28 = 84 min।"
+      },
+      "steps": {
+        "en": [
+          "For 87.5% completion, 3 half-lives elapse: t = 3 × 28 = 84 min."
+        ],
+        "hi": [
+          "87.5% पूर्ण होने में 3 अर्ध-आयु लगती हैं: t = 3 × 28 = 84 min।"
+        ]
+      }
+    },
+    "chemistry-hydrogen-advanced_Q192": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Linear dependence n_CaO ∝ n_HCO3 gives Δn_CaO/n_CaO = 15%.",
+        "hi": "रेखीय निर्भरता n_CaO ∝ n_HCO3 से Δn_CaO/n_CaO = 15%।"
+      },
+      "steps": {
+        "en": [
+          "Linear dependence n_CaO ∝ n_HCO3 gives Δn_CaO/n_CaO = 15%."
+        ],
+        "hi": [
+          "रेखीय निर्भरता n_CaO ∝ n_HCO3 से Δn_CaO/n_CaO = 15%।"
+        ]
+      }
+    },
+    "chemistry-hydrogen-advanced_Q193": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Linear dependence n_CaO ∝ n_HCO3 gives Δn_CaO/n_CaO = 25%.",
+        "hi": "रेखीय निर्भरता n_CaO ∝ n_HCO3 से Δn_CaO/n_CaO = 25%।"
+      },
+      "steps": {
+        "en": [
+          "Linear dependence n_CaO ∝ n_HCO3 gives Δn_CaO/n_CaO = 25%."
+        ],
+        "hi": [
+          "रेखीय निर्भरता n_CaO ∝ n_HCO3 से Δn_CaO/n_CaO = 25%।"
+        ]
+      }
+    },
+    "chemistry-hydrogen-advanced_Q194": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "By Hess's law, ΔH_net = 170 + 60 − 8 = 222 kJ.",
+        "hi": "हेस के नियम से ΔH_net = 170 + 60 − 8 = 222 kJ।"
+      },
+      "steps": {
+        "en": [
+          "By Hess's law, ΔH_net = 170 + 60 − 8 = 222 kJ."
+        ],
+        "hi": [
+          "हेस के नियम से ΔH_net = 170 + 60 − 8 = 222 kJ।"
+        ]
+      }
+    },
+    "chemistry-hydrogen-advanced_Q195": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "n_CaO₂ - n_CaO₁ = 1·(4·3 - 2·1) = 10 mol.",
+        "hi": "n_CaO₂ - n_CaO₁ = 10 mol।"
+      },
+      "steps": {
+        "en": [
+          "n_CaO₂ - n_CaO₁ = 1·(4·3 - 2·1) = 10 mol."
+        ],
+        "hi": [
+          "n_CaO₂ - n_CaO₁ = 10 mol।"
+        ]
+      }
+    },
+    "chemistry-hydrogen-advanced_Q196": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "n_CaO₂ - n_CaO₁ = 1·(6·3 - 3·1) = 15 mol.",
+        "hi": "n_CaO₂ - n_CaO₁ = 15 mol।"
+      },
+      "steps": {
+        "en": [
+          "n_CaO₂ - n_CaO₁ = 1·(6·3 - 3·1) = 15 mol."
+        ],
+        "hi": [
+          "n_CaO₂ - n_CaO₁ = 15 mol।"
+        ]
+      }
+    },
+    "chemistry-hydrogen-advanced_Q197": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "M₂ = M₁V₁ / V₂ = (18 × 120) / 180 = 12 M.",
+        "hi": "M₂ = M₁V₁ / V₂ = (18 × 120) / 180 = 12 M।"
+      },
+      "steps": {
+        "en": [
+          "M₂ = M₁V₁ / V₂ = (18 × 120) / 180 = 12 M."
+        ],
+        "hi": [
+          "M₂ = M₁V₁ / V₂ = (18 × 120) / 180 = 12 M।"
+        ]
+      }
+    },
+    "chemistry-hydrogen-advanced_Q198": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "m_H2O2 = 34/1 = 34 g.",
+        "hi": "m_H2O2 = 34/1 = 34 g।"
+      },
+      "steps": {
+        "en": [
+          "m_H2O2 = 34/1 = 34 g."
+        ],
+        "hi": [
+          "m_H2O2 = 34/1 = 34 g।"
+        ]
+      }
+    },
+    "chemistry-hydrogen-advanced_Q199": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "m_H2O2 = 68/2 = 34 g.",
+        "hi": "m_H2O2 = 68/2 = 34 g।"
+      },
+      "steps": {
+        "en": [
+          "m_H2O2 = 68/2 = 34 g."
+        ],
+        "hi": [
+          "m_H2O2 = 68/2 = 34 g।"
+        ]
+      }
+    },
+    "chemistry-hydrogen-advanced_Q200": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "B is the limiting reagent (4/2 = 2 < 3). Hence moles of C formed = 2 mol.",
+        "hi": "B सीमांत अभिकर्मक है (4/2 = 2 < 3)। अतः निर्मित C के मोल = 2 mol।"
+      },
+      "steps": {
+        "en": [
+          "B is the limiting reagent (4/2 = 2 < 3). Hence moles of C formed = 2 mol."
+        ],
+        "hi": [
+          "B सीमांत अभिकर्मक है (4/2 = 2 < 3)। अतः निर्मित C के मोल = 2 mol।"
+        ]
+      }
+    },
+    "chemistry-hydrogen-advanced_Q201": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "From V_O2 = m_H2O2·k_v = 34×4 = 136 L.",
+        "hi": "V_O2 = m_H2O2·k_v = 136 L।"
+      },
+      "steps": {
+        "en": [
+          "From V_O2 = m_H2O2·k_v = 34×4 = 136 L."
+        ],
+        "hi": [
+          "V_O2 = m_H2O2·k_v = 136 L।"
+        ]
+      }
+    },
+    "chemistry-hydrogen-advanced_Q202": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "From V_O2 = m_H2O2·k_v = 34×5 = 170 L.",
+        "hi": "V_O2 = m_H2O2·k_v = 170 L।"
+      },
+      "steps": {
+        "en": [
+          "From V_O2 = m_H2O2·k_v = 34×5 = 170 L."
+        ],
+        "hi": [
+          "V_O2 = m_H2O2·k_v = 170 L।"
+        ]
+      }
+    },
+    "chemistry-hydrogen-advanced_Q203": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "For 87.5% completion, 3 half-lives elapse: t = 3 × 16 = 48 min.",
+        "hi": "87.5% पूर्ण होने में 3 अर्ध-आयु लगती हैं: t = 3 × 16 = 48 min।"
+      },
+      "steps": {
+        "en": [
+          "For 87.5% completion, 3 half-lives elapse: t = 3 × 16 = 48 min."
+        ],
+        "hi": [
+          "87.5% पूर्ण होने में 3 अर्ध-आयु लगती हैं: t = 3 × 16 = 48 min।"
+        ]
+      }
+    },
+    "chemistry-hydrogen-advanced_Q204": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Inverting gives k_v = V_O2/m_H2O2 = 238/34 = 7 .",
+        "hi": "व्युत्क्रम से k_v = 7 ।"
+      },
+      "steps": {
+        "en": [
+          "Inverting gives k_v = V_O2/m_H2O2 = 238/34 = 7 ."
+        ],
+        "hi": [
+          "व्युत्क्रम से k_v = 7 ।"
+        ]
+      }
+    },
+    "chemistry-hydrogen-advanced_Q205": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Inverting gives k_v = V_O2/m_H2O2 = 272/34 = 8 .",
+        "hi": "व्युत्क्रम से k_v = 8 ।"
+      },
+      "steps": {
+        "en": [
+          "Inverting gives k_v = V_O2/m_H2O2 = 272/34 = 8 ."
+        ],
+        "hi": [
+          "व्युत्क्रम से k_v = 8 ।"
+        ]
+      }
+    },
+    "chemistry-hydrogen-advanced_Q206": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "By Hess's law, ΔH_net = 40 + 65 − 8 = 97 kJ.",
+        "hi": "हेस के नियम से ΔH_net = 40 + 65 − 8 = 97 kJ।"
+      },
+      "steps": {
+        "en": [
+          "By Hess's law, ΔH_net = 40 + 65 − 8 = 97 kJ."
+        ],
+        "hi": [
+          "हेस के नियम से ΔH_net = 40 + 65 − 8 = 97 kJ।"
+        ]
+      }
+    },
+    "chemistry-hydrogen-advanced_Q207": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Since m_H2O2 ∝ 1/k_v, m_H2O2' = 68/2 = 34 g.",
+        "hi": "चूँकि m_H2O2 ∝ 1/k_v, m_H2O2' = 68/2 = 34 g।"
+      },
+      "steps": {
+        "en": [
+          "Since m_H2O2 ∝ 1/k_v, m_H2O2' = 68/2 = 34 g."
+        ],
+        "hi": [
+          "चूँकि m_H2O2 ∝ 1/k_v, m_H2O2' = 68/2 = 34 g।"
+        ]
+      }
+    },
+    "chemistry-hydrogen-advanced_Q208": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Since m_H2O2 ∝ 1/k_v, m_H2O2' = 102/3 = 34 g.",
+        "hi": "चूँकि m_H2O2 ∝ 1/k_v, m_H2O2' = 102/3 = 34 g।"
+      },
+      "steps": {
+        "en": [
+          "Since m_H2O2 ∝ 1/k_v, m_H2O2' = 102/3 = 34 g."
+        ],
+        "hi": [
+          "चूँकि m_H2O2 ∝ 1/k_v, m_H2O2' = 102/3 = 34 g।"
+        ]
+      }
+    },
+    "chemistry-hydrogen-advanced_Q209": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "M₂ = M₁V₁ / V₂ = (5 × 130) / 50 = 13 M.",
+        "hi": "M₂ = M₁V₁ / V₂ = (5 × 130) / 50 = 13 M।"
+      },
+      "steps": {
+        "en": [
+          "M₂ = M₁V₁ / V₂ = (5 × 130) / 50 = 13 M."
+        ],
+        "hi": [
+          "M₂ = M₁V₁ / V₂ = (5 × 130) / 50 = 13 M।"
+        ]
+      }
+    },
+    "chemistry-hydrogen-advanced_Q210": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Direct proportionality m_H2O2 ∝ V_O2 gives m_H2O2' = 2×34 = 68 g.",
+        "hi": "समानुपातिता m_H2O2 ∝ V_O2 से m_H2O2' = 2×34 = 68 g।"
+      },
+      "steps": {
+        "en": [
+          "Direct proportionality m_H2O2 ∝ V_O2 gives m_H2O2' = 2×34 = 68 g."
+        ],
+        "hi": [
+          "समानुपातिता m_H2O2 ∝ V_O2 से m_H2O2' = 2×34 = 68 g।"
+        ]
+      }
+    },
+    "chemistry-hydrogen-advanced_Q211": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Direct proportionality m_H2O2 ∝ V_O2 gives m_H2O2' = 3×34 = 102 g.",
+        "hi": "समानुपातिता m_H2O2 ∝ V_O2 से m_H2O2' = 3×34 = 102 g।"
+      },
+      "steps": {
+        "en": [
+          "Direct proportionality m_H2O2 ∝ V_O2 gives m_H2O2' = 3×34 = 102 g."
+        ],
+        "hi": [
+          "समानुपातिता m_H2O2 ∝ V_O2 से m_H2O2' = 3×34 = 102 g।"
+        ]
+      }
+    },
+    "chemistry-hydrogen-advanced_Q212": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "B is the limiting reagent (12/2 = 6 < 7). Hence moles of C formed = 6 mol.",
+        "hi": "B सीमांत अभिकर्मक है (12/2 = 6 < 7)। अतः निर्मित C के मोल = 6 mol।"
+      },
+      "steps": {
+        "en": [
+          "B is the limiting reagent (12/2 = 6 < 7). Hence moles of C formed = 6 mol."
+        ],
+        "hi": [
+          "B सीमांत अभिकर्मक है (12/2 = 6 < 7)। अतः निर्मित C के मोल = 6 mol।"
+        ]
+      }
+    },
+    "chemistry-hydrogen-advanced_Q213": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Δm_H2O2 = 1·(68-34)/1 = 34 g.",
+        "hi": "Δm_H2O2 = 34 g।"
+      },
+      "steps": {
+        "en": [
+          "Δm_H2O2 = 1·(68-34)/1 = 34 g."
+        ],
+        "hi": [
+          "Δm_H2O2 = 34 g।"
+        ]
+      }
+    },
+    "chemistry-hydrogen-advanced_Q214": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Δm_H2O2 = 1·(136-68)/2 = 34 g.",
+        "hi": "Δm_H2O2 = 34 g।"
+      },
+      "steps": {
+        "en": [
+          "Δm_H2O2 = 1·(136-68)/2 = 34 g."
+        ],
+        "hi": [
+          "Δm_H2O2 = 34 g।"
+        ]
+      }
+    },
+    "chemistry-hydrogen-advanced_Q215": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "For 87.5% completion, 3 half-lives elapse: t = 3 × 20 = 60 min.",
+        "hi": "87.5% पूर्ण होने में 3 अर्ध-आयु लगती हैं: t = 3 × 20 = 60 min।"
+      },
+      "steps": {
+        "en": [
+          "For 87.5% completion, 3 half-lives elapse: t = 3 × 20 = 60 min."
+        ],
+        "hi": [
+          "87.5% पूर्ण होने में 3 अर्ध-आयु लगती हैं: t = 3 × 20 = 60 min।"
+        ]
+      }
+    },
+    "chemistry-hydrogen-advanced_Q216": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Using N_rem = 1·N0_f·1 = 1×8×2 = 16 units.",
+        "hi": "सूत्र N_rem = 1·N0_f·1 से N_rem = 1×8×2 = 16 units।"
+      },
+      "steps": {
+        "en": [
+          "Using N_rem = 1·N0_f·1 = 1×8×2 = 16 units."
+        ],
+        "hi": [
+          "सूत्र N_rem = 1·N0_f·1 से N_rem = 1×8×2 = 16 units।"
+        ]
+      }
+    },
+    "chemistry-hydrogen-advanced_Q217": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Using N_rem = 1·N0_f·1 = 1×16×2 = 32 units.",
+        "hi": "सूत्र N_rem = 1·N0_f·1 से N_rem = 1×16×2 = 32 units।"
+      },
+      "steps": {
+        "en": [
+          "Using N_rem = 1·N0_f·1 = 1×16×2 = 32 units."
+        ],
+        "hi": [
+          "सूत्र N_rem = 1·N0_f·1 से N_rem = 1×16×2 = 32 units।"
+        ]
+      }
+    },
+    "chemistry-hydrogen-advanced_Q218": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "By Hess's law, ΔH_net = 80 + 65 − 8 = 137 kJ.",
+        "hi": "हेस के नियम से ΔH_net = 80 + 65 − 8 = 137 kJ।"
+      },
+      "steps": {
+        "en": [
+          "By Hess's law, ΔH_net = 80 + 65 − 8 = 137 kJ."
+        ],
+        "hi": [
+          "हेस के नियम से ΔH_net = 80 + 65 − 8 = 137 kJ।"
+        ]
+      }
+    },
+    "chemistry-hydrogen-advanced_Q219": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Rearranging gives N0_f = N_rem/(1·1) = 64/(1×2) = 32 units.",
+        "hi": "पुनर्व्यवस्थित करने पर N0_f = N_rem/(1·1) = 64/(1×2) = 32 units।"
+      },
+      "steps": {
+        "en": [
+          "Rearranging gives N0_f = N_rem/(1·1) = 64/(1×2) = 32 units."
+        ],
+        "hi": [
+          "पुनर्व्यवस्थित करने पर N0_f = N_rem/(1·1) = 64/(1×2) = 32 units।"
+        ]
+      }
+    },
+    "chemistry-hydrogen-advanced_Q220": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Rearranging gives N0_f = N_rem/(1·1) = 80/(1×2) = 40 units.",
+        "hi": "पुनर्व्यवस्थित करने पर N0_f = N_rem/(1·1) = 80/(1×2) = 40 units।"
+      },
+      "steps": {
+        "en": [
+          "Rearranging gives N0_f = N_rem/(1·1) = 80/(1×2) = 40 units."
+        ],
+        "hi": [
+          "पुनर्व्यवस्थित करने पर N0_f = N_rem/(1·1) = 80/(1×2) = 40 units।"
+        ]
+      }
+    },
+    "chemistry-hydrogen-advanced_Q221": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "M₂ = M₁V₁ / V₂ = (9 × 130) / 90 = 13 M.",
+        "hi": "M₂ = M₁V₁ / V₂ = (9 × 130) / 90 = 13 M।"
+      },
+      "steps": {
+        "en": [
+          "M₂ = M₁V₁ / V₂ = (9 × 130) / 90 = 13 M."
+        ],
+        "hi": [
+          "M₂ = M₁V₁ / V₂ = (9 × 130) / 90 = 13 M।"
+        ]
+      }
+    },
+    "chemistry-hydrogen-advanced_Q222": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Solving 1 = N_rem/(1·N0_f) = 112/(1×56) = 2 .",
+        "hi": "हल करने पर 1 = N_rem/(1·N0_f) = 112/(1×56) = 2 ।"
+      },
+      "steps": {
+        "en": [
+          "Solving 1 = N_rem/(1·N0_f) = 112/(1×56) = 2 ."
+        ],
+        "hi": [
+          "हल करने पर 1 = N_rem/(1·N0_f) = 112/(1×56) = 2 ।"
+        ]
+      }
+    },
+    "chemistry-hydrogen-advanced_Q223": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Solving 1 = N_rem/(1·N0_f) = 128/(1×64) = 2 .",
+        "hi": "हल करने पर 1 = N_rem/(1·N0_f) = 128/(1×64) = 2 ।"
+      },
+      "steps": {
+        "en": [
+          "Solving 1 = N_rem/(1·N0_f) = 128/(1×64) = 2 ."
+        ],
+        "hi": [
+          "हल करने पर 1 = N_rem/(1·N0_f) = 128/(1×64) = 2 ।"
+        ]
+      }
+    },
+    "chemistry-hydrogen-advanced_Q224": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "B is the limiting reagent (20/2 = 10 < 11). Hence moles of C formed = 10 mol.",
+        "hi": "B सीमांत अभिकर्मक है (20/2 = 10 < 11)। अतः निर्मित C के मोल = 10 mol।"
+      },
+      "steps": {
+        "en": [
+          "B is the limiting reagent (20/2 = 10 < 11). Hence moles of C formed = 10 mol."
+        ],
+        "hi": [
+          "B सीमांत अभिकर्मक है (20/2 = 10 < 11)। अतः निर्मित C के मोल = 10 mol।"
+        ]
+      }
+    },
+    "chemistry-hydrogen-advanced_Q225": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "ΔN_rem = 1·(82 - 80)·2 = 4 units.",
+        "hi": "ΔN_rem = 1·(82 - 80)·2 = 4 units।"
+      },
+      "steps": {
+        "en": [
+          "ΔN_rem = 1·(82 - 80)·2 = 4 units."
+        ],
+        "hi": [
+          "ΔN_rem = 1·(82 - 80)·2 = 4 units।"
+        ]
+      }
+    },
+    "chemistry-hydrogen-advanced_Q226": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "ΔN_rem = 1·(90 - 88)·2 = 4 units.",
+        "hi": "ΔN_rem = 1·(90 - 88)·2 = 4 units।"
+      },
+      "steps": {
+        "en": [
+          "ΔN_rem = 1·(90 - 88)·2 = 4 units."
+        ],
+        "hi": [
+          "ΔN_rem = 1·(90 - 88)·2 = 4 units।"
+        ]
+      }
+    },
+    "chemistry-hydrogen-advanced_Q227": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "For 87.5% completion, 3 half-lives elapse: t = 3 × 24 = 72 min.",
+        "hi": "87.5% पूर्ण होने में 3 अर्ध-आयु लगती हैं: t = 3 × 24 = 72 min।"
+      },
+      "steps": {
+        "en": [
+          "For 87.5% completion, 3 half-lives elapse: t = 3 × 24 = 72 min."
+        ],
+        "hi": [
+          "87.5% पूर्ण होने में 3 अर्ध-आयु लगती हैं: t = 3 × 24 = 72 min।"
+        ]
+      }
+    },
+    "chemistry-hydrogen-advanced_Q228": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Sum N_rem_total = 1·(104 + 105)·2 = 418 units.",
+        "hi": "कुल N_rem_total = 1·(104 + 105)·2 = 418 units।"
+      },
+      "steps": {
+        "en": [
+          "Sum N_rem_total = 1·(104 + 105)·2 = 418 units."
+        ],
+        "hi": [
+          "कुल N_rem_total = 1·(104 + 105)·2 = 418 units।"
+        ]
+      }
+    },
+    "chemistry-hydrogen-advanced_Q229": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Sum N_rem_total = 1·(112 + 113)·2 = 450 units.",
+        "hi": "कुल N_rem_total = 1·(112 + 113)·2 = 450 units।"
+      },
+      "steps": {
+        "en": [
+          "Sum N_rem_total = 1·(112 + 113)·2 = 450 units."
+        ],
+        "hi": [
+          "कुल N_rem_total = 1·(112 + 113)·2 = 450 units।"
+        ]
+      }
+    },
+    "chemistry-hydrogen-advanced_Q230": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "By Hess's law, ΔH_net = 120 + 65 − 8 = 177 kJ.",
+        "hi": "हेस के नियम से ΔH_net = 120 + 65 − 8 = 177 kJ।"
+      },
+      "steps": {
+        "en": [
+          "By Hess's law, ΔH_net = 120 + 65 − 8 = 177 kJ."
+        ],
+        "hi": [
+          "हेस के नियम से ΔH_net = 120 + 65 − 8 = 177 kJ।"
+        ]
+      }
+    },
+    "chemistry-hydrogen-advanced_Q231": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Ratio N_rem'/N_rem = 2 × 3 = 6.",
+        "hi": "अनुपात N_rem'/N_rem = 2 × 3 = 6।"
+      },
+      "steps": {
+        "en": [
+          "Ratio N_rem'/N_rem = 2 × 3 = 6."
+        ],
+        "hi": [
+          "अनुपात N_rem'/N_rem = 2 × 3 = 6।"
+        ]
+      }
+    },
+    "chemistry-hydrogen-advanced_Q232": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Ratio N_rem'/N_rem = 3 × 4 = 12.",
+        "hi": "अनुपात N_rem'/N_rem = 3 × 4 = 12।"
+      },
+      "steps": {
+        "en": [
+          "Ratio N_rem'/N_rem = 3 × 4 = 12."
+        ],
+        "hi": [
+          "अनुपात N_rem'/N_rem = 3 × 4 = 12।"
+        ]
+      }
+    },
+    "chemistry-hydrogen-advanced_Q233": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "M₂ = M₁V₁ / V₂ = (13 × 130) / 130 = 13 M.",
+        "hi": "M₂ = M₁V₁ / V₂ = (13 × 130) / 130 = 13 M।"
+      },
+      "steps": {
+        "en": [
+          "M₂ = M₁V₁ / V₂ = (13 × 130) / 130 = 13 M."
+        ],
+        "hi": [
+          "M₂ = M₁V₁ / V₂ = (13 × 130) / 130 = 13 M।"
+        ]
+      }
+    },
+    "chemistry-hydrogen-advanced_Q234": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Linear dependence N_rem ∝ N0_f gives ΔN_rem/N_rem = 15%.",
+        "hi": "रेखीय निर्भरता N_rem ∝ N0_f से ΔN_rem/N_rem = 15%।"
+      },
+      "steps": {
+        "en": [
+          "Linear dependence N_rem ∝ N0_f gives ΔN_rem/N_rem = 15%."
+        ],
+        "hi": [
+          "रेखीय निर्भरता N_rem ∝ N0_f से ΔN_rem/N_rem = 15%।"
+        ]
+      }
+    },
+    "chemistry-hydrogen-advanced_Q235": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Linear dependence N_rem ∝ N0_f gives ΔN_rem/N_rem = 25%.",
+        "hi": "रेखीय निर्भरता N_rem ∝ N0_f से ΔN_rem/N_rem = 25%।"
+      },
+      "steps": {
+        "en": [
+          "Linear dependence N_rem ∝ N0_f gives ΔN_rem/N_rem = 25%."
+        ],
+        "hi": [
+          "रेखीय निर्भरता N_rem ∝ N0_f से ΔN_rem/N_rem = 25%।"
+        ]
+      }
+    },
+    "chemistry-hydrogen-advanced_Q236": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "B is the limiting reagent (28/2 = 14 < 15). Hence moles of C formed = 14 mol.",
+        "hi": "B सीमांत अभिकर्मक है (28/2 = 14 < 15)। अतः निर्मित C के मोल = 14 mol।"
+      },
+      "steps": {
+        "en": [
+          "B is the limiting reagent (28/2 = 14 < 15). Hence moles of C formed = 14 mol."
+        ],
+        "hi": [
+          "B सीमांत अभिकर्मक है (28/2 = 14 < 15)। अतः निर्मित C के मोल = 14 mol।"
+        ]
+      }
+    },
+    "chemistry-hydrogen-advanced_Q237": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "N_rem₂ - N_rem₁ = 1·(16·6 - 8·2) = 80 units.",
+        "hi": "N_rem₂ - N_rem₁ = 80 units।"
+      },
+      "steps": {
+        "en": [
+          "N_rem₂ - N_rem₁ = 1·(16·6 - 8·2) = 80 units."
+        ],
+        "hi": [
+          "N_rem₂ - N_rem₁ = 80 units।"
+        ]
+      }
+    },
+    "chemistry-hydrogen-advanced_Q238": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "N_rem₂ - N_rem₁ = 1·(32·6 - 16·2) = 160 units.",
+        "hi": "N_rem₂ - N_rem₁ = 160 units।"
+      },
+      "steps": {
+        "en": [
+          "N_rem₂ - N_rem₁ = 1·(32·6 - 16·2) = 160 units."
+        ],
+        "hi": [
+          "N_rem₂ - N_rem₁ = 160 units।"
+        ]
+      }
+    },
+    "chemistry-hydrogen-advanced_Q239": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "For 87.5% completion, 3 half-lives elapse: t = 3 × 28 = 84 min.",
+        "hi": "87.5% पूर्ण होने में 3 अर्ध-आयु लगती हैं: t = 3 × 28 = 84 min।"
+      },
+      "steps": {
+        "en": [
+          "For 87.5% completion, 3 half-lives elapse: t = 3 × 28 = 84 min."
+        ],
+        "hi": [
+          "87.5% पूर्ण होने में 3 अर्ध-आयु लगती हैं: t = 3 × 28 = 84 min।"
+        ]
+      }
+    },
+    "chemistry-hydrogen-advanced_Q240": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Formula k_eff = 1·T_r²·k_0 = 1×2²×5 = 20 units.",
+        "hi": "सूत्र k_eff = 1·T_r²·k_0 = 20 units।"
+      },
+      "steps": {
+        "en": [
+          "Formula k_eff = 1·T_r²·k_0 = 1×2²×5 = 20 units."
+        ],
+        "hi": [
+          "सूत्र k_eff = 1·T_r²·k_0 = 20 units।"
+        ]
+      }
+    },
+    "chemistry-hydrogen-advanced_Q241": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Formula k_eff = 1·T_r²·k_0 = 1×3²×5 = 45 units.",
+        "hi": "सूत्र k_eff = 1·T_r²·k_0 = 45 units।"
+      },
+      "steps": {
+        "en": [
+          "Formula k_eff = 1·T_r²·k_0 = 1×3²×5 = 45 units."
+        ],
+        "hi": [
+          "सूत्र k_eff = 1·T_r²·k_0 = 45 units।"
+        ]
+      }
+    },
+    "chemistry-hydrogen-advanced_Q242": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "By Hess's law, ΔH_net = 160 + 65 − 8 = 217 kJ.",
+        "hi": "हेस के नियम से ΔH_net = 160 + 65 − 8 = 217 kJ।"
+      },
+      "steps": {
+        "en": [
+          "By Hess's law, ΔH_net = 160 + 65 − 8 = 217 kJ."
+        ],
+        "hi": [
+          "हेस के नियम से ΔH_net = 160 + 65 − 8 = 217 kJ।"
+        ]
+      }
+    },
+    "chemistry-hydrogen-advanced_Q243": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Taking square root: T_r = √(k_eff/(1·k_0)) = 2 .",
+        "hi": "वर्गमूल लेने पर: T_r = √(k_eff/(1·k_0)) = 2 ।"
+      },
+      "steps": {
+        "en": [
+          "Taking square root: T_r = √(k_eff/(1·k_0)) = 2 ."
+        ],
+        "hi": [
+          "वर्गमूल लेने पर: T_r = √(k_eff/(1·k_0)) = 2 ।"
+        ]
+      }
+    },
+    "chemistry-hydrogen-advanced_Q244": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Taking square root: T_r = √(k_eff/(1·k_0)) = 3 .",
+        "hi": "वर्गमूल लेने पर: T_r = √(k_eff/(1·k_0)) = 3 ।"
+      },
+      "steps": {
+        "en": [
+          "Taking square root: T_r = √(k_eff/(1·k_0)) = 3 ."
+        ],
+        "hi": [
+          "वर्गमूल लेने पर: T_r = √(k_eff/(1·k_0)) = 3 ।"
+        ]
+      }
+    },
+    "chemistry-hydrogen-advanced_Q245": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "M₂ = M₁V₁ / V₂ = (17 × 130) / 170 = 13 M.",
+        "hi": "M₂ = M₁V₁ / V₂ = (17 × 130) / 170 = 13 M।"
+      },
+      "steps": {
+        "en": [
+          "M₂ = M₁V₁ / V₂ = (17 × 130) / 170 = 13 M."
+        ],
+        "hi": [
+          "M₂ = M₁V₁ / V₂ = (17 × 130) / 170 = 13 M।"
+        ]
+      }
+    },
+    "chemistry-hydrogen-advanced_Q246": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Dividing gives k_0 = k_eff/(1·T_r²) = 7 units.",
+        "hi": "भाग देने पर k_0 = k_eff/(1·T_r²) = 7 units।"
+      },
+      "steps": {
+        "en": [
+          "Dividing gives k_0 = k_eff/(1·T_r²) = 7 units."
+        ],
+        "hi": [
+          "भाग देने पर k_0 = k_eff/(1·T_r²) = 7 units।"
+        ]
+      }
+    },
+    "chemistry-hydrogen-advanced_Q247": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Dividing gives k_0 = k_eff/(1·T_r²) = 7 units.",
+        "hi": "भाग देने पर k_0 = k_eff/(1·T_r²) = 7 units।"
+      },
+      "steps": {
+        "en": [
+          "Dividing gives k_0 = k_eff/(1·T_r²) = 7 units."
+        ],
+        "hi": [
+          "भाग देने पर k_0 = k_eff/(1·T_r²) = 7 units।"
+        ]
+      }
+    },
+    "chemistry-hydrogen-advanced_Q248": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "B is the limiting reagent (36/2 = 18 < 19). Hence moles of C formed = 18 mol.",
+        "hi": "B सीमांत अभिकर्मक है (36/2 = 18 < 19)। अतः निर्मित C के मोल = 18 mol।"
+      },
+      "steps": {
+        "en": [
+          "B is the limiting reagent (36/2 = 18 < 19). Hence moles of C formed = 18 mol."
+        ],
+        "hi": [
+          "B सीमांत अभिकर्मक है (36/2 = 18 < 19)। अतः निर्मित C के मोल = 18 mol।"
+        ]
+      }
+    },
+    "chemistry-hydrogen-advanced_Q249": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Quadratic dependence k_eff ∝ T_r² gives factor 2² = 4.",
+        "hi": "द्विघात निर्भरता k_eff ∝ T_r² से गुणक 2² = 4।"
+      },
+      "steps": {
+        "en": [
+          "Quadratic dependence k_eff ∝ T_r² gives factor 2² = 4."
+        ],
+        "hi": [
+          "द्विघात निर्भरता k_eff ∝ T_r² से गुणक 2² = 4।"
+        ]
+      }
+    },
+    "chemistry-hydrogen-advanced_Q250": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Quadratic dependence k_eff ∝ T_r² gives factor 3² = 9.",
+        "hi": "द्विघात निर्भरता k_eff ∝ T_r² से गुणक 3² = 9।"
+      },
+      "steps": {
+        "en": [
+          "Quadratic dependence k_eff ∝ T_r² gives factor 3² = 9."
+        ],
+        "hi": [
+          "द्विघात निर्भरता k_eff ∝ T_r² से गुणक 3² = 9।"
+        ]
+      }
+    },
+    "chemistry-hydrogen-advanced_Q251": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "For 87.5% completion, 3 half-lives elapse: t = 3 × 16 = 48 min.",
+        "hi": "87.5% पूर्ण होने में 3 अर्ध-आयु लगती हैं: t = 3 × 16 = 48 min।"
+      },
+      "steps": {
+        "en": [
+          "For 87.5% completion, 3 half-lives elapse: t = 3 × 16 = 48 min."
+        ],
+        "hi": [
+          "87.5% पूर्ण होने में 3 अर्ध-आयु लगती हैं: t = 3 × 16 = 48 min।"
+        ]
+      }
+    },
+    "chemistry-hydrogen-advanced_Q252": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Percentage change = (1 + 10/100)²×100 - 100 = 21%.",
+        "hi": "प्रतिशत परिवर्तन = (1 + 10/100)²×100 - 100 = 21%।"
+      },
+      "steps": {
+        "en": [
+          "Percentage change = (1 + 10/100)²×100 - 100 = 21%."
+        ],
+        "hi": [
+          "प्रतिशत परिवर्तन = (1 + 10/100)²×100 - 100 = 21%।"
+        ]
+      }
+    },
+    "chemistry-hydrogen-advanced_Q253": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Percentage change = (1 + 20/100)²×100 - 100 = 44%.",
+        "hi": "प्रतिशत परिवर्तन = (1 + 20/100)²×100 - 100 = 44%।"
+      },
+      "steps": {
+        "en": [
+          "Percentage change = (1 + 20/100)²×100 - 100 = 44%."
+        ],
+        "hi": [
+          "प्रतिशत परिवर्तन = (1 + 20/100)²×100 - 100 = 44%।"
+        ]
+      }
+    },
+    "chemistry-hydrogen-advanced_Q254": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "By Hess's law, ΔH_net = 30 + 70 − 8 = 92 kJ.",
+        "hi": "हेस के नियम से ΔH_net = 30 + 70 − 8 = 92 kJ।"
+      },
+      "steps": {
+        "en": [
+          "By Hess's law, ΔH_net = 30 + 70 − 8 = 92 kJ."
+        ],
+        "hi": [
+          "हेस के नियम से ΔH_net = 30 + 70 − 8 = 92 kJ।"
+        ]
+      }
+    },
+    "chemistry-hydrogen-advanced_Q255": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Using n_CO_s = 1·n_C·1 = 1×3×1 = 3 mol.",
+        "hi": "सूत्र n_CO_s = 1·n_C·1 से n_CO_s = 1×3×1 = 3 mol।"
+      },
+      "steps": {
+        "en": [
+          "Using n_CO_s = 1·n_C·1 = 1×3×1 = 3 mol."
+        ],
+        "hi": [
+          "सूत्र n_CO_s = 1·n_C·1 से n_CO_s = 1×3×1 = 3 mol।"
+        ]
+      }
+    },
+    "chemistry-hydrogen-advanced_Q256": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Using n_CO_s = 1·n_C·1 = 1×4×1 = 4 mol.",
+        "hi": "सूत्र n_CO_s = 1·n_C·1 से n_CO_s = 1×4×1 = 4 mol।"
+      },
+      "steps": {
+        "en": [
+          "Using n_CO_s = 1·n_C·1 = 1×4×1 = 4 mol."
+        ],
+        "hi": [
+          "सूत्र n_CO_s = 1·n_C·1 से n_CO_s = 1×4×1 = 4 mol।"
+        ]
+      }
+    },
+    "chemistry-hydrogen-advanced_Q257": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "M₂ = M₁V₁ / V₂ = (4 × 140) / 40 = 14 M.",
+        "hi": "M₂ = M₁V₁ / V₂ = (4 × 140) / 40 = 14 M।"
+      },
+      "steps": {
+        "en": [
+          "M₂ = M₁V₁ / V₂ = (4 × 140) / 40 = 14 M."
+        ],
+        "hi": [
+          "M₂ = M₁V₁ / V₂ = (4 × 140) / 40 = 14 M।"
+        ]
+      }
+    },
+    "chemistry-hydrogen-advanced_Q258": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Rearranging gives n_C = n_CO_s/(1·1) = 6/(1×1) = 6 mol.",
+        "hi": "पुनर्व्यवस्थित करने पर n_C = n_CO_s/(1·1) = 6/(1×1) = 6 mol।"
+      },
+      "steps": {
+        "en": [
+          "Rearranging gives n_C = n_CO_s/(1·1) = 6/(1×1) = 6 mol."
+        ],
+        "hi": [
+          "पुनर्व्यवस्थित करने पर n_C = n_CO_s/(1·1) = 6/(1×1) = 6 mol।"
+        ]
+      }
+    },
+    "chemistry-hydrogen-advanced_Q259": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Rearranging gives n_C = n_CO_s/(1·1) = 7/(1×1) = 7 mol.",
+        "hi": "पुनर्व्यवस्थित करने पर n_C = n_CO_s/(1·1) = 7/(1×1) = 7 mol।"
+      },
+      "steps": {
+        "en": [
+          "Rearranging gives n_C = n_CO_s/(1·1) = 7/(1×1) = 7 mol."
+        ],
+        "hi": [
+          "पुनर्व्यवस्थित करने पर n_C = n_CO_s/(1·1) = 7/(1×1) = 7 mol।"
+        ]
+      }
+    },
+    "chemistry-hydrogen-advanced_Q260": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "B is the limiting reagent (10/2 = 5 < 6). Hence moles of C formed = 5 mol.",
+        "hi": "B सीमांत अभिकर्मक है (10/2 = 5 < 6)। अतः निर्मित C के मोल = 5 mol।"
+      },
+      "steps": {
+        "en": [
+          "B is the limiting reagent (10/2 = 5 < 6). Hence moles of C formed = 5 mol."
+        ],
+        "hi": [
+          "B सीमांत अभिकर्मक है (10/2 = 5 < 6)। अतः निर्मित C के मोल = 5 mol।"
+        ]
+      }
+    },
+    "chemistry-hydrogen-advanced_Q261": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Solving 1 = n_CO_s/(1·n_C) = 9/(1×9) = 1 .",
+        "hi": "हल करने पर 1 = n_CO_s/(1·n_C) = 9/(1×9) = 1 ।"
+      },
+      "steps": {
+        "en": [
+          "Solving 1 = n_CO_s/(1·n_C) = 9/(1×9) = 1 ."
+        ],
+        "hi": [
+          "हल करने पर 1 = n_CO_s/(1·n_C) = 9/(1×9) = 1 ।"
+        ]
+      }
+    },
+    "chemistry-hydrogen-advanced_Q262": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Solving 1 = n_CO_s/(1·n_C) = 10/(1×10) = 1 .",
+        "hi": "हल करने पर 1 = n_CO_s/(1·n_C) = 10/(1×10) = 1 ।"
+      },
+      "steps": {
+        "en": [
+          "Solving 1 = n_CO_s/(1·n_C) = 10/(1×10) = 1 ."
+        ],
+        "hi": [
+          "हल करने पर 1 = n_CO_s/(1·n_C) = 10/(1×10) = 1 ।"
+        ]
+      }
+    },
+    "chemistry-hydrogen-advanced_Q263": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "For 87.5% completion, 3 half-lives elapse: t = 3 × 20 = 60 min.",
+        "hi": "87.5% पूर्ण होने में 3 अर्ध-आयु लगती हैं: t = 3 × 20 = 60 min।"
+      },
+      "steps": {
+        "en": [
+          "For 87.5% completion, 3 half-lives elapse: t = 3 × 20 = 60 min."
+        ],
+        "hi": [
+          "87.5% पूर्ण होने में 3 अर्ध-आयु लगती हैं: t = 3 × 20 = 60 min।"
+        ]
+      }
+    },
+    "chemistry-hydrogen-advanced_Q264": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Δn_CO_s = 1·(14 - 12)·1 = 2 mol.",
+        "hi": "Δn_CO_s = 1·(14 - 12)·1 = 2 mol।"
+      },
+      "steps": {
+        "en": [
+          "Δn_CO_s = 1·(14 - 12)·1 = 2 mol."
+        ],
+        "hi": [
+          "Δn_CO_s = 1·(14 - 12)·1 = 2 mol।"
+        ]
+      }
+    },
+    "chemistry-hydrogen-advanced_Q265": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Δn_CO_s = 1·(15 - 13)·1 = 2 mol.",
+        "hi": "Δn_CO_s = 1·(15 - 13)·1 = 2 mol।"
+      },
+      "steps": {
+        "en": [
+          "Δn_CO_s = 1·(15 - 13)·1 = 2 mol."
+        ],
+        "hi": [
+          "Δn_CO_s = 1·(15 - 13)·1 = 2 mol।"
+        ]
+      }
+    },
+    "chemistry-hydrogen-advanced_Q266": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "By Hess's law, ΔH_net = 70 + 70 − 8 = 132 kJ.",
+        "hi": "हेस के नियम से ΔH_net = 70 + 70 − 8 = 132 kJ।"
+      },
+      "steps": {
+        "en": [
+          "By Hess's law, ΔH_net = 70 + 70 − 8 = 132 kJ."
+        ],
+        "hi": [
+          "हेस के नियम से ΔH_net = 70 + 70 − 8 = 132 kJ।"
+        ]
+      }
+    },
+    "chemistry-hydrogen-advanced_Q267": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Sum n_CO_s_total = 1·(15 + 16)·1 = 31 mol.",
+        "hi": "कुल n_CO_s_total = 1·(15 + 16)·1 = 31 mol।"
+      },
+      "steps": {
+        "en": [
+          "Sum n_CO_s_total = 1·(15 + 16)·1 = 31 mol."
+        ],
+        "hi": [
+          "कुल n_CO_s_total = 1·(15 + 16)·1 = 31 mol।"
+        ]
+      }
+    },
+    "chemistry-hydrogen-advanced_Q268": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Sum n_CO_s_total = 1·(16 + 17)·1 = 33 mol.",
+        "hi": "कुल n_CO_s_total = 1·(16 + 17)·1 = 33 mol।"
+      },
+      "steps": {
+        "en": [
+          "Sum n_CO_s_total = 1·(16 + 17)·1 = 33 mol."
+        ],
+        "hi": [
+          "कुल n_CO_s_total = 1·(16 + 17)·1 = 33 mol।"
+        ]
+      }
+    },
+    "chemistry-hydrogen-advanced_Q269": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "M₂ = M₁V₁ / V₂ = (8 × 140) / 80 = 14 M.",
+        "hi": "M₂ = M₁V₁ / V₂ = (8 × 140) / 80 = 14 M।"
+      },
+      "steps": {
+        "en": [
+          "M₂ = M₁V₁ / V₂ = (8 × 140) / 80 = 14 M."
+        ],
+        "hi": [
+          "M₂ = M₁V₁ / V₂ = (8 × 140) / 80 = 14 M।"
+        ]
+      }
+    },
+    "chemistry-hydrogen-advanced_Q270": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Ratio n_CO_s'/n_CO_s = 2 × 3 = 6.",
+        "hi": "अनुपात n_CO_s'/n_CO_s = 2 × 3 = 6।"
+      },
+      "steps": {
+        "en": [
+          "Ratio n_CO_s'/n_CO_s = 2 × 3 = 6."
+        ],
+        "hi": [
+          "अनुपात n_CO_s'/n_CO_s = 2 × 3 = 6।"
+        ]
+      }
+    },
+    "chemistry-hydrogen-advanced_Q271": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Ratio n_CO_s'/n_CO_s = 3 × 4 = 12.",
+        "hi": "अनुपात n_CO_s'/n_CO_s = 3 × 4 = 12।"
+      },
+      "steps": {
+        "en": [
+          "Ratio n_CO_s'/n_CO_s = 3 × 4 = 12."
+        ],
+        "hi": [
+          "अनुपात n_CO_s'/n_CO_s = 3 × 4 = 12।"
+        ]
+      }
+    },
+    "chemistry-hydrogen-advanced_Q272": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "B is the limiting reagent (18/2 = 9 < 10). Hence moles of C formed = 9 mol.",
+        "hi": "B सीमांत अभिकर्मक है (18/2 = 9 < 10)। अतः निर्मित C के मोल = 9 mol।"
+      },
+      "steps": {
+        "en": [
+          "B is the limiting reagent (18/2 = 9 < 10). Hence moles of C formed = 9 mol."
+        ],
+        "hi": [
+          "B सीमांत अभिकर्मक है (18/2 = 9 < 10)। अतः निर्मित C के मोल = 9 mol।"
+        ]
+      }
+    },
+    "chemistry-hydrogen-advanced_Q273": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Linear dependence n_CO_s ∝ n_C gives Δn_CO_s/n_CO_s = 15%.",
+        "hi": "रेखीय निर्भरता n_CO_s ∝ n_C से Δn_CO_s/n_CO_s = 15%।"
+      },
+      "steps": {
+        "en": [
+          "Linear dependence n_CO_s ∝ n_C gives Δn_CO_s/n_CO_s = 15%."
+        ],
+        "hi": [
+          "रेखीय निर्भरता n_CO_s ∝ n_C से Δn_CO_s/n_CO_s = 15%।"
+        ]
+      }
+    },
+    "chemistry-hydrogen-advanced_Q274": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Linear dependence n_CO_s ∝ n_C gives Δn_CO_s/n_CO_s = 25%.",
+        "hi": "रेखीय निर्भरता n_CO_s ∝ n_C से Δn_CO_s/n_CO_s = 25%।"
+      },
+      "steps": {
+        "en": [
+          "Linear dependence n_CO_s ∝ n_C gives Δn_CO_s/n_CO_s = 25%."
+        ],
+        "hi": [
+          "रेखीय निर्भरता n_CO_s ∝ n_C से Δn_CO_s/n_CO_s = 25%।"
+        ]
+      }
+    },
+    "chemistry-hydrogen-advanced_Q275": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "For 87.5% completion, 3 half-lives elapse: t = 3 × 24 = 72 min.",
+        "hi": "87.5% पूर्ण होने में 3 अर्ध-आयु लगती हैं: t = 3 × 24 = 72 min।"
+      },
+      "steps": {
+        "en": [
+          "For 87.5% completion, 3 half-lives elapse: t = 3 × 24 = 72 min."
+        ],
+        "hi": [
+          "87.5% पूर्ण होने में 3 अर्ध-आयु लगती हैं: t = 3 × 24 = 72 min।"
+        ]
+      }
+    },
+    "chemistry-hydrogen-advanced_Q276": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "n_CO_s₂ - n_CO_s₁ = 1·(6·3 - 3·1) = 15 mol.",
+        "hi": "n_CO_s₂ - n_CO_s₁ = 15 mol।"
+      },
+      "steps": {
+        "en": [
+          "n_CO_s₂ - n_CO_s₁ = 1·(6·3 - 3·1) = 15 mol."
+        ],
+        "hi": [
+          "n_CO_s₂ - n_CO_s₁ = 15 mol।"
+        ]
+      }
+    },
+    "chemistry-hydrogen-advanced_Q277": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "n_CO_s₂ - n_CO_s₁ = 1·(8·3 - 4·1) = 20 mol.",
+        "hi": "n_CO_s₂ - n_CO_s₁ = 20 mol।"
+      },
+      "steps": {
+        "en": [
+          "n_CO_s₂ - n_CO_s₁ = 1·(8·3 - 4·1) = 20 mol."
+        ],
+        "hi": [
+          "n_CO_s₂ - n_CO_s₁ = 20 mol।"
+        ]
+      }
+    },
+    "chemistry-hydrogen-advanced_Q278": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "By Hess's law, ΔH_net = 110 + 70 − 8 = 172 kJ.",
+        "hi": "हेस के नियम से ΔH_net = 110 + 70 − 8 = 172 kJ।"
+      },
+      "steps": {
+        "en": [
+          "By Hess's law, ΔH_net = 110 + 70 − 8 = 172 kJ."
+        ],
+        "hi": [
+          "हेस के नियम से ΔH_net = 110 + 70 − 8 = 172 kJ।"
+        ]
+      }
+    },
+    "chemistry-hydrogen-advanced_Q279": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Using n_H2_e = 1·n_F_e·1 = 1×2×1 = 2 mol.",
+        "hi": "सूत्र n_H2_e = 1·n_F_e·1 से n_H2_e = 1×2×1 = 2 mol।"
+      },
+      "steps": {
+        "en": [
+          "Using n_H2_e = 1·n_F_e·1 = 1×2×1 = 2 mol."
+        ],
+        "hi": [
+          "सूत्र n_H2_e = 1·n_F_e·1 से n_H2_e = 1×2×1 = 2 mol।"
+        ]
+      }
+    },
+    "chemistry-hydrogen-advanced_Q280": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Using n_H2_e = 1·n_F_e·1 = 1×3×1 = 3 mol.",
+        "hi": "सूत्र n_H2_e = 1·n_F_e·1 से n_H2_e = 1×3×1 = 3 mol।"
+      },
+      "steps": {
+        "en": [
+          "Using n_H2_e = 1·n_F_e·1 = 1×3×1 = 3 mol."
+        ],
+        "hi": [
+          "सूत्र n_H2_e = 1·n_F_e·1 से n_H2_e = 1×3×1 = 3 mol।"
+        ]
+      }
+    },
+    "chemistry-hydrogen-advanced_Q281": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "M₂ = M₁V₁ / V₂ = (12 × 140) / 120 = 14 M.",
+        "hi": "M₂ = M₁V₁ / V₂ = (12 × 140) / 120 = 14 M।"
+      },
+      "steps": {
+        "en": [
+          "M₂ = M₁V₁ / V₂ = (12 × 140) / 120 = 14 M."
+        ],
+        "hi": [
+          "M₂ = M₁V₁ / V₂ = (12 × 140) / 120 = 14 M।"
+        ]
+      }
+    },
+    "chemistry-hydrogen-advanced_Q282": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Rearranging gives n_F_e = n_H2_e/(1·1) = 5/(1×1) = 5 F.",
+        "hi": "पुनर्व्यवस्थित करने पर n_F_e = n_H2_e/(1·1) = 5/(1×1) = 5 F।"
+      },
+      "steps": {
+        "en": [
+          "Rearranging gives n_F_e = n_H2_e/(1·1) = 5/(1×1) = 5 F."
+        ],
+        "hi": [
+          "पुनर्व्यवस्थित करने पर n_F_e = n_H2_e/(1·1) = 5/(1×1) = 5 F।"
+        ]
+      }
+    },
+    "chemistry-hydrogen-advanced_Q283": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Rearranging gives n_F_e = n_H2_e/(1·1) = 6/(1×1) = 6 F.",
+        "hi": "पुनर्व्यवस्थित करने पर n_F_e = n_H2_e/(1·1) = 6/(1×1) = 6 F।"
+      },
+      "steps": {
+        "en": [
+          "Rearranging gives n_F_e = n_H2_e/(1·1) = 6/(1×1) = 6 F."
+        ],
+        "hi": [
+          "पुनर्व्यवस्थित करने पर n_F_e = n_H2_e/(1·1) = 6/(1×1) = 6 F।"
+        ]
+      }
+    },
+    "chemistry-hydrogen-advanced_Q284": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "B is the limiting reagent (26/2 = 13 < 14). Hence moles of C formed = 13 mol.",
+        "hi": "B सीमांत अभिकर्मक है (26/2 = 13 < 14)। अतः निर्मित C के मोल = 13 mol।"
+      },
+      "steps": {
+        "en": [
+          "B is the limiting reagent (26/2 = 13 < 14). Hence moles of C formed = 13 mol."
+        ],
+        "hi": [
+          "B सीमांत अभिकर्मक है (26/2 = 13 < 14)। अतः निर्मित C के मोल = 13 mol।"
+        ]
+      }
+    },
+    "chemistry-hydrogen-advanced_Q285": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Solving 1 = n_H2_e/(1·n_F_e) = 8/(1×8) = 1 .",
+        "hi": "हल करने पर 1 = n_H2_e/(1·n_F_e) = 8/(1×8) = 1 ।"
+      },
+      "steps": {
+        "en": [
+          "Solving 1 = n_H2_e/(1·n_F_e) = 8/(1×8) = 1 ."
+        ],
+        "hi": [
+          "हल करने पर 1 = n_H2_e/(1·n_F_e) = 8/(1×8) = 1 ।"
+        ]
+      }
+    },
+    "chemistry-hydrogen-advanced_Q286": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Solving 1 = n_H2_e/(1·n_F_e) = 9/(1×9) = 1 .",
+        "hi": "हल करने पर 1 = n_H2_e/(1·n_F_e) = 9/(1×9) = 1 ।"
+      },
+      "steps": {
+        "en": [
+          "Solving 1 = n_H2_e/(1·n_F_e) = 9/(1×9) = 1 ."
+        ],
+        "hi": [
+          "हल करने पर 1 = n_H2_e/(1·n_F_e) = 9/(1×9) = 1 ।"
+        ]
+      }
+    },
+    "chemistry-hydrogen-advanced_Q287": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "For 87.5% completion, 3 half-lives elapse: t = 3 × 28 = 84 min.",
+        "hi": "87.5% पूर्ण होने में 3 अर्ध-आयु लगती हैं: t = 3 × 28 = 84 min।"
+      },
+      "steps": {
+        "en": [
+          "For 87.5% completion, 3 half-lives elapse: t = 3 × 28 = 84 min."
+        ],
+        "hi": [
+          "87.5% पूर्ण होने में 3 अर्ध-आयु लगती हैं: t = 3 × 28 = 84 min।"
+        ]
+      }
+    },
+    "chemistry-hydrogen-advanced_Q288": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Δn_H2_e = 1·(13 - 11)·1 = 2 mol.",
+        "hi": "Δn_H2_e = 1·(13 - 11)·1 = 2 mol।"
+      },
+      "steps": {
+        "en": [
+          "Δn_H2_e = 1·(13 - 11)·1 = 2 mol."
+        ],
+        "hi": [
+          "Δn_H2_e = 1·(13 - 11)·1 = 2 mol।"
+        ]
+      }
+    },
+    "chemistry-hydrogen-advanced_Q289": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Δn_H2_e = 1·(14 - 12)·1 = 2 mol.",
+        "hi": "Δn_H2_e = 1·(14 - 12)·1 = 2 mol।"
+      },
+      "steps": {
+        "en": [
+          "Δn_H2_e = 1·(14 - 12)·1 = 2 mol."
+        ],
+        "hi": [
+          "Δn_H2_e = 1·(14 - 12)·1 = 2 mol।"
+        ]
+      }
+    },
+    "chemistry-hydrogen-advanced_Q290": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "By Hess's law, ΔH_net = 150 + 70 − 8 = 212 kJ.",
+        "hi": "हेस के नियम से ΔH_net = 150 + 70 − 8 = 212 kJ।"
+      },
+      "steps": {
+        "en": [
+          "By Hess's law, ΔH_net = 150 + 70 − 8 = 212 kJ."
+        ],
+        "hi": [
+          "हेस के नियम से ΔH_net = 150 + 70 − 8 = 212 kJ।"
+        ]
+      }
+    },
+    "chemistry-hydrogen-advanced_Q291": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Sum n_H2_e_total = 1·(14 + 15)·1 = 29 mol.",
+        "hi": "कुल n_H2_e_total = 1·(14 + 15)·1 = 29 mol।"
+      },
+      "steps": {
+        "en": [
+          "Sum n_H2_e_total = 1·(14 + 15)·1 = 29 mol."
+        ],
+        "hi": [
+          "कुल n_H2_e_total = 1·(14 + 15)·1 = 29 mol।"
+        ]
+      }
+    },
+    "chemistry-hydrogen-advanced_Q292": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Sum n_H2_e_total = 1·(15 + 16)·1 = 31 mol.",
+        "hi": "कुल n_H2_e_total = 1·(15 + 16)·1 = 31 mol।"
+      },
+      "steps": {
+        "en": [
+          "Sum n_H2_e_total = 1·(15 + 16)·1 = 31 mol."
+        ],
+        "hi": [
+          "कुल n_H2_e_total = 1·(15 + 16)·1 = 31 mol।"
+        ]
+      }
+    },
+    "chemistry-hydrogen-advanced_Q293": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "M₂ = M₁V₁ / V₂ = (16 × 140) / 160 = 14 M.",
+        "hi": "M₂ = M₁V₁ / V₂ = (16 × 140) / 160 = 14 M।"
+      },
+      "steps": {
+        "en": [
+          "M₂ = M₁V₁ / V₂ = (16 × 140) / 160 = 14 M."
+        ],
+        "hi": [
+          "M₂ = M₁V₁ / V₂ = (16 × 140) / 160 = 14 M।"
+        ]
+      }
+    },
+    "chemistry-hydrogen-advanced_Q294": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Ratio n_H2_e'/n_H2_e = 2 × 3 = 6.",
+        "hi": "अनुपात n_H2_e'/n_H2_e = 2 × 3 = 6।"
+      },
+      "steps": {
+        "en": [
+          "Ratio n_H2_e'/n_H2_e = 2 × 3 = 6."
+        ],
+        "hi": [
+          "अनुपात n_H2_e'/n_H2_e = 2 × 3 = 6।"
+        ]
+      }
+    },
+    "chemistry-hydrogen-advanced_Q295": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Ratio n_H2_e'/n_H2_e = 3 × 4 = 12.",
+        "hi": "अनुपात n_H2_e'/n_H2_e = 3 × 4 = 12।"
+      },
+      "steps": {
+        "en": [
+          "Ratio n_H2_e'/n_H2_e = 3 × 4 = 12."
+        ],
+        "hi": [
+          "अनुपात n_H2_e'/n_H2_e = 3 × 4 = 12।"
+        ]
+      }
+    },
+    "chemistry-hydrogen-advanced_Q296": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "B is the limiting reagent (34/2 = 17 < 18). Hence moles of C formed = 17 mol.",
+        "hi": "B सीमांत अभिकर्मक है (34/2 = 17 < 18)। अतः निर्मित C के मोल = 17 mol।"
+      },
+      "steps": {
+        "en": [
+          "B is the limiting reagent (34/2 = 17 < 18). Hence moles of C formed = 17 mol."
+        ],
+        "hi": [
+          "B सीमांत अभिकर्मक है (34/2 = 17 < 18)। अतः निर्मित C के मोल = 17 mol।"
+        ]
+      }
+    },
+    "chemistry-hydrogen-advanced_Q297": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Linear dependence n_H2_e ∝ n_F_e gives Δn_H2_e/n_H2_e = 15%.",
+        "hi": "रेखीय निर्भरता n_H2_e ∝ n_F_e से Δn_H2_e/n_H2_e = 15%।"
+      },
+      "steps": {
+        "en": [
+          "Linear dependence n_H2_e ∝ n_F_e gives Δn_H2_e/n_H2_e = 15%."
+        ],
+        "hi": [
+          "रेखीय निर्भरता n_H2_e ∝ n_F_e से Δn_H2_e/n_H2_e = 15%।"
+        ]
+      }
+    },
+    "chemistry-hydrogen-advanced_Q298": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Linear dependence n_H2_e ∝ n_F_e gives Δn_H2_e/n_H2_e = 25%.",
+        "hi": "रेखीय निर्भरता n_H2_e ∝ n_F_e से Δn_H2_e/n_H2_e = 25%।"
+      },
+      "steps": {
+        "en": [
+          "Linear dependence n_H2_e ∝ n_F_e gives Δn_H2_e/n_H2_e = 25%."
+        ],
+        "hi": [
+          "रेखीय निर्भरता n_H2_e ∝ n_F_e से Δn_H2_e/n_H2_e = 25%।"
+        ]
+      }
+    },
+    "chemistry-hydrogen-advanced_Q299": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "For 87.5% completion, 3 half-lives elapse: t = 3 × 32 = 96 min.",
+        "hi": "87.5% पूर्ण होने में 3 अर्ध-आयु लगती हैं: t = 3 × 32 = 96 min।"
+      },
+      "steps": {
+        "en": [
+          "For 87.5% completion, 3 half-lives elapse: t = 3 × 32 = 96 min."
+        ],
+        "hi": [
+          "87.5% पूर्ण होने में 3 अर्ध-आयु लगती हैं: t = 3 × 32 = 96 min।"
+        ]
+      }
+    },
+    "chemistry-hydrogen-advanced_Q300": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "n_H2_e₂ - n_H2_e₁ = 1·(4·3 - 2·1) = 10 mol.",
+        "hi": "n_H2_e₂ - n_H2_e₁ = 10 mol।"
+      },
+      "steps": {
+        "en": [
+          "n_H2_e₂ - n_H2_e₁ = 1·(4·3 - 2·1) = 10 mol."
+        ],
+        "hi": [
+          "n_H2_e₂ - n_H2_e₁ = 10 mol।"
+        ]
+      }
+    }
+  }
+};
+})(window);

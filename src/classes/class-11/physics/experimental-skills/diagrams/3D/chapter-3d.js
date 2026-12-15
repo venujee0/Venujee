@@ -1,0 +1,22 @@
+(function(){
+'use strict';
+  if(window.VENU_TOPIC_3D)window.VENU_TOPIC_3D.register("d3_physics-experimental-skills_s0",{"en":"3D · P1 Vernier calipers: least count and zero correction","hi":"3D · P1 वर्नियर कैलिपर्स: अल्पतमांक और शून्य संशोधन","baseKind":"lab3_lab_p1_vernier_calipers_least_count_and_zero_correction","variant":"default"});
+  if(window.VENU_TOPIC_3D)window.VENU_TOPIC_3D.register("d3_physics-experimental-skills_s1",{"en":"3D · P2 Screw gauge: pitch, least count and backlash","hi":"3D · P2 स्क्रू गेज: पिच, अल्पतमांक और बैकलैश","baseKind":"lab3_lab_p2_screw_gauge_pitch_least_count_and_backlash","variant":"default"});
+  if(window.VENU_TOPIC_3D)window.VENU_TOPIC_3D.register("d3_physics-experimental-skills_s2",{"en":"3D · P3 Simple pendulum: g, T²–L graph and damping","hi":"3D · P3 सरल लोलक: g, T²–L ग्राफ और अवमंदन","baseKind":"lab3_lab_p3_simple_pendulum_g_t_l_graph_and_damping","variant":"default"});
+  if(window.VENU_TOPIC_3D)window.VENU_TOPIC_3D.register("d3_physics-experimental-skills_s5",{"en":"3D · P6 Surface tension: capillary rise method","hi":"3D · P6 पृष्ठ तनाव: केशिका उत्थान विधि","baseKind":"lab3_lab_p6_surface_tension_capillary_rise_method","variant":"default"});
+  if(window.VENU_TOPIC_3D)window.VENU_TOPIC_3D.register("d3_physics-experimental-skills_s13",{"en":"3D · P14 Focal length of lenses and mirrors by parallax","hi":"3D · P14 पैरालैक्स विधि से लेंस और दर्पण की फोकस दूरी","baseKind":"lab3_lab_p14_focal_length_of_lenses_and_mirrors_by_parallax","variant":"default"});
+  if(window.VENU_TOPIC_3D)window.VENU_TOPIC_3D.register("d3_physics-experimental-skills_s14",{"en":"3D · P15 Triangular prism: angle of deviation versus incidence","hi":"3D · P15 त्रिभुजाकार प्रिज्म: विचलन कोण बनाम आपतन कोण","baseKind":"lab3_lab_p15_triangular_prism_angle_of_deviation_versus_incidence","variant":"default"});
+  if(window.VENU_TOPIC_3D)window.VENU_TOPIC_3D.register("d3_physics-experimental-skills_s18",{"en":"3D · P19 Identify diode, LED, resistor and capacitor","hi":"3D · P19 डायोड, LED, प्रतिरोधक और संधारित्र की पहचान","baseKind":"lab3_lab_p19_identify_diode_led_resistor_and_capacitor","variant":"default"});
+  if(window.VENU_TOPIC_3D)window.VENU_TOPIC_3D.register("d3_physics-experimental-skills_s21",{"en":"3D · Inclined plane and limiting friction experiment","hi":"3D · झुका तल और सीमांत घर्षण का प्रयोग","baseKind":"lab3_lab_inclined_plane_and_limiting_friction_experiment","variant":"default"});
+  if(window.VENU_TOPIC_3D)window.VENU_TOPIC_3D.register("d3_physics-experimental-skills_s22",{"en":"3D · Spring constant and mass–period relation","hi":"3D · स्प्रिंग नियतांक और द्रव्यमान–आवर्तकाल संबंध","baseKind":"lab3_lab_spring_constant_and_mass_period_relation","variant":"default"});
+  var ch=(window.VENU_CHAPTERS_DATA||[]).find(function(c){return c.id==="physics-experimental-skills";});
+  if(ch&&ch.sections&&ch.sections[0])ch.sections[0].d3="d3_physics-experimental-skills_s0";
+  if(ch&&ch.sections&&ch.sections[1])ch.sections[1].d3="d3_physics-experimental-skills_s1";
+  if(ch&&ch.sections&&ch.sections[2])ch.sections[2].d3="d3_physics-experimental-skills_s2";
+  if(ch&&ch.sections&&ch.sections[5])ch.sections[5].d3="d3_physics-experimental-skills_s5";
+  if(ch&&ch.sections&&ch.sections[13])ch.sections[13].d3="d3_physics-experimental-skills_s13";
+  if(ch&&ch.sections&&ch.sections[14])ch.sections[14].d3="d3_physics-experimental-skills_s14";
+  if(ch&&ch.sections&&ch.sections[18])ch.sections[18].d3="d3_physics-experimental-skills_s18";
+  if(ch&&ch.sections&&ch.sections[21])ch.sections[21].d3="d3_physics-experimental-skills_s21";
+  if(ch&&ch.sections&&ch.sections[22])ch.sections[22].d3="d3_physics-experimental-skills_s22";
+})();

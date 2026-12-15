@@ -1,1 +1,12907 @@
-(function(w){'use strict';w.VENU_CHAPTER_MOCK_BANKS=w.VENU_CHAPTER_MOCK_BANKS||{};w.VENU_CHAPTER_MOCK_BANKS["physics-semiconductor-electronics"]={"questions": [{"id": "physics-semiconductor-electronics_Q001", "difficulty": "medium", "question": {"en": "[JEE Adv] A particle is launched at u = 42 m/s at θ = 15° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 42 m/s व θ = 15° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "82.29 m", "hi": "82.29 m"}, {"en": "329.16 m", "hi": "329.16 m"}, {"en": "164.58 m", "hi": "164.58 m"}, {"en": "176.4 m", "hi": "176.4 m"}]}, {"id": "physics-semiconductor-electronics_Q002", "difficulty": "medium", "question": {"en": "[JEE Main] Masses 18 kg and 33 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 18 kg व 33 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "255 N", "hi": "255 N"}, {"en": "180 N", "hi": "180 N"}, {"en": "232.94 N", "hi": "232.94 N"}, {"en": "244.94 N", "hi": "244.94 N"}]}, {"id": "physics-semiconductor-electronics_Q003", "difficulty": "medium", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 13 kg, R = 10 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 13 kg, R = 10 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "650.0 kg·m²", "hi": "650.0 kg·m²"}, {"en": "325.0 kg·m²", "hi": "325.0 kg·m²"}, {"en": "1625.0 kg·m²", "hi": "1625.0 kg·m²"}, {"en": "1950.0 kg·m²", "hi": "1950.0 kg·m²"}]}, {"id": "physics-semiconductor-electronics_Q004", "difficulty": "medium", "question": {"en": "[JEE Main] A reversible Carnot engine works between 741 K and 213 K. Its maximum efficiency is:", "hi": "[JEE Main] 741 K व 213 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "83.76%", "hi": "83.76%"}, {"en": "71.26%", "hi": "71.26%"}, {"en": "28.74%", "hi": "28.74%"}, {"en": "53.45%", "hi": "53.45%"}]}, {"id": "physics-semiconductor-electronics_Q005", "difficulty": "medium", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 79 Ω, L = 2 H, C = 4 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 79 Ω, L = 2 H, C = 4 μF) का गुणता कारक Q है:"}, "options": [{"en": "23.95", "hi": "23.95"}, {"en": "8.95", "hi": "8.95"}, {"en": "4.47", "hi": "4.47"}, {"en": "17.9", "hi": "17.9"}]}, {"id": "physics-semiconductor-electronics_Q006", "difficulty": "medium", "question": {"en": "[JEE Main] Sound source (492 Hz) approaches a stationary listener at 59 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 492 Hz ध्वनि स्रोत 59 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "419.25 Hz", "hi": "419.25 Hz"}, {"en": "492 Hz", "hi": "492 Hz"}, {"en": "595.3 Hz", "hi": "595.3 Hz"}, {"en": "613.3 Hz", "hi": "613.3 Hz"}]}, {"id": "physics-semiconductor-electronics_Q007", "difficulty": "medium", "question": {"en": "[Olympiad] Block (1 kg) slides on smooth wedge (13 kg, θ = 45°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 13 kg, 45° वेज पर 1 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "0.74 m/s²", "hi": "0.74 m/s²"}, {"en": "0.714 m/s²", "hi": "0.714 m/s²"}, {"en": "0.37 m/s²", "hi": "0.37 m/s²"}, {"en": "7.071 m/s²", "hi": "7.071 m/s²"}]}, {"id": "physics-semiconductor-electronics_Q008", "difficulty": "medium", "question": {"en": "[JEE Main/Adv] For Semiconductor Electronics: Materials, Devices and Simple Circuits: if Z = A^2 B^5 / C^3 with % errors 2.5%, 3.0%, 2.6%, maximum % error in Z is:", "hi": "[JEE Main/Adv] अर्धचालक इलेक्ट्रॉनिकी: पदार्थ, युक्तियाँ तथा सरल परिपथ: यदि Z = A^2 B^5 / C^3 में % त्रुटियाँ क्रमशः 2.5%, 3.0%, 2.6% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "29.2%", "hi": "29.2%"}, {"en": "2.2%", "hi": "2.2%"}, {"en": "27.8%", "hi": "27.8%"}, {"en": "8.1%", "hi": "8.1%"}]}, {"id": "physics-semiconductor-electronics_Q009", "difficulty": "medium", "question": {"en": "[JEE Adv] A particle is launched at u = 52 m/s at θ = 15° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 52 m/s व θ = 15° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "504.58 m", "hi": "504.58 m"}, {"en": "252.29 m", "hi": "252.29 m"}, {"en": "126.14 m", "hi": "126.14 m"}, {"en": "270.4 m", "hi": "270.4 m"}]}, {"id": "physics-semiconductor-electronics_Q010", "difficulty": "medium", "question": {"en": "[JEE Main] Masses 15 kg and 38 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 15 kg व 38 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "265 N", "hi": "265 N"}, {"en": "215.09 N", "hi": "215.09 N"}, {"en": "227.09 N", "hi": "227.09 N"}, {"en": "150 N", "hi": "150 N"}]}, {"id": "physics-semiconductor-electronics_Q011", "difficulty": "medium", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 7 kg, R = 5 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 7 kg, R = 5 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "43.75 kg·m²", "hi": "43.75 kg·m²"}, {"en": "262.5 kg·m²", "hi": "262.5 kg·m²"}, {"en": "87.5 kg·m²", "hi": "87.5 kg·m²"}, {"en": "218.75 kg·m²", "hi": "218.75 kg·m²"}]}, {"id": "physics-semiconductor-electronics_Q012", "difficulty": "medium", "question": {"en": "[JEE Main] A reversible Carnot engine works between 953 K and 294 K. Its maximum efficiency is:", "hi": "[JEE Main] 953 K व 294 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "51.86%", "hi": "51.86%"}, {"en": "69.15%", "hi": "69.15%"}, {"en": "81.65%", "hi": "81.65%"}, {"en": "30.85%", "hi": "30.85%"}]}, {"id": "physics-semiconductor-electronics_Q013", "difficulty": "medium", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 15 Ω, L = 2 H, C = 1 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 15 Ω, L = 2 H, C = 1 μF) का गुणता कारक Q है:"}, "options": [{"en": "94.28", "hi": "94.28"}, {"en": "188.56", "hi": "188.56"}, {"en": "47.14", "hi": "47.14"}, {"en": "109.28", "hi": "109.28"}]}, {"id": "physics-semiconductor-electronics_Q014", "difficulty": "medium", "question": {"en": "[JEE Main] Sound source (289 Hz) approaches a stationary listener at 83 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 289 Hz ध्वनि स्रोत 83 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "289 Hz", "hi": "289 Hz"}, {"en": "382.33 Hz", "hi": "382.33 Hz"}, {"en": "232.29 Hz", "hi": "232.29 Hz"}, {"en": "400.33 Hz", "hi": "400.33 Hz"}]}, {"id": "physics-semiconductor-electronics_Q015", "difficulty": "medium", "question": {"en": "[Olympiad] Block (1 kg) slides on smooth wedge (4 kg, θ = 30°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 4 kg, 30° वेज पर 1 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "1.019 m/s²", "hi": "1.019 m/s²"}, {"en": "2.038 m/s²", "hi": "2.038 m/s²"}, {"en": "2.0 m/s²", "hi": "2.0 m/s²"}, {"en": "5.0 m/s²", "hi": "5.0 m/s²"}]}, {"id": "physics-semiconductor-electronics_Q016", "difficulty": "medium", "question": {"en": "[JEE Main/Adv] For Semiconductor Electronics: Materials, Devices and Simple Circuits: if Z = A^5 B^5 / C^4 with % errors 1.1%, 1.6%, 0.5%, maximum % error in Z is:", "hi": "[JEE Main/Adv] अर्धचालक इलेक्ट्रॉनिकी: पदार्थ, युक्तियाँ तथा सरल परिपथ: यदि Z = A^5 B^5 / C^4 में % त्रुटियाँ क्रमशः 1.1%, 1.6%, 0.5% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "16.9%", "hi": "16.9%"}, {"en": "15.5%", "hi": "15.5%"}, {"en": "0.5%", "hi": "0.5%"}, {"en": "3.2%", "hi": "3.2%"}]}, {"id": "physics-semiconductor-electronics_Q017", "difficulty": "medium", "question": {"en": "[JEE Adv] A particle is launched at u = 43 m/s at θ = 45° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 43 m/s व θ = 45° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "92.45 m (alt 1)", "hi": "92.45 m (alt 1)"}, {"en": "92.45 m", "hi": "92.45 m"}, {"en": "46.23 m", "hi": "46.23 m"}, {"en": "184.9 m", "hi": "184.9 m"}]}, {"id": "physics-semiconductor-electronics_Q018", "difficulty": "medium", "question": {"en": "[JEE Main] Masses 6 kg and 25 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 6 kg व 25 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "155 N", "hi": "155 N"}, {"en": "60 N", "hi": "60 N"}, {"en": "108.77 N", "hi": "108.77 N"}, {"en": "96.77 N", "hi": "96.77 N"}]}, {"id": "physics-semiconductor-electronics_Q019", "difficulty": "medium", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 25 kg, R = 9 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 25 kg, R = 9 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "3037.5 kg·m²", "hi": "3037.5 kg·m²"}, {"en": "2531.25 kg·m²", "hi": "2531.25 kg·m²"}, {"en": "1012.5 kg·m²", "hi": "1012.5 kg·m²"}, {"en": "506.25 kg·m²", "hi": "506.25 kg·m²"}]}, {"id": "physics-semiconductor-electronics_Q020", "difficulty": "medium", "question": {"en": "[JEE Main] A reversible Carnot engine works between 686 K and 281 K. Its maximum efficiency is:", "hi": "[JEE Main] 686 K व 281 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "59.04%", "hi": "59.04%"}, {"en": "44.28%", "hi": "44.28%"}, {"en": "40.96%", "hi": "40.96%"}, {"en": "71.54%", "hi": "71.54%"}]}, {"id": "physics-semiconductor-electronics_Q021", "difficulty": "medium", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 75 Ω, L = 7 H, C = 10 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 75 Ω, L = 7 H, C = 10 μF) का गुणता कारक Q है:"}, "options": [{"en": "22.32", "hi": "22.32"}, {"en": "26.16", "hi": "26.16"}, {"en": "11.16", "hi": "11.16"}, {"en": "5.58", "hi": "5.58"}]}, {"id": "physics-semiconductor-electronics_Q022", "difficulty": "medium", "question": {"en": "[JEE Main] Sound source (709 Hz) approaches a stationary listener at 47 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 709 Hz ध्वनि स्रोत 47 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "709 Hz", "hi": "709 Hz"}, {"en": "840.73 Hz", "hi": "840.73 Hz"}, {"en": "622.89 Hz", "hi": "622.89 Hz"}, {"en": "822.73 Hz", "hi": "822.73 Hz"}]}, {"id": "physics-semiconductor-electronics_Q023", "difficulty": "medium", "question": {"en": "[Olympiad] Block (5 kg) slides on smooth wedge (7 kg, θ = 37°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 7 kg, 37° वेज पर 5 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "6.018 m/s²", "hi": "6.018 m/s²"}, {"en": "5.454 m/s²", "hi": "5.454 m/s²"}, {"en": "2.727 m/s²", "hi": "2.727 m/s²"}, {"en": "4.167 m/s²", "hi": "4.167 m/s²"}]}, {"id": "physics-semiconductor-electronics_Q024", "difficulty": "medium", "question": {"en": "[JEE Main/Adv] For Semiconductor Electronics: Materials, Devices and Simple Circuits: if Z = A^5 B^5 / C^4 with % errors 0.3%, 1.1%, 1.8%, maximum % error in Z is:", "hi": "[JEE Main/Adv] अर्धचालक इलेक्ट्रॉनिकी: पदार्थ, युक्तियाँ तथा सरल परिपथ: यदि Z = A^5 B^5 / C^4 में % त्रुटियाँ क्रमशः 0.3%, 1.1%, 1.8% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "3.2%", "hi": "3.2%"}, {"en": "14.2%", "hi": "14.2%"}, {"en": "15.6%", "hi": "15.6%"}, {"en": "14.2% (alt 1)", "hi": "14.2% (alt 1)"}]}, {"id": "physics-semiconductor-electronics_Q025", "difficulty": "medium", "question": {"en": "[JEE Adv] A particle is launched at u = 55 m/s at θ = 15° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 55 m/s व θ = 15° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "564.48 m", "hi": "564.48 m"}, {"en": "141.12 m", "hi": "141.12 m"}, {"en": "302.5 m", "hi": "302.5 m"}, {"en": "282.24 m", "hi": "282.24 m"}]}, {"id": "physics-semiconductor-electronics_Q026", "difficulty": "medium", "question": {"en": "[JEE Main] Masses 16 kg and 37 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 16 kg व 37 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "265 N", "hi": "265 N"}, {"en": "223.4 N", "hi": "223.4 N"}, {"en": "160 N", "hi": "160 N"}, {"en": "235.4 N", "hi": "235.4 N"}]}, {"id": "physics-semiconductor-electronics_Q027", "difficulty": "medium", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 24 kg, R = 2 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 24 kg, R = 2 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "24.0 kg·m²", "hi": "24.0 kg·m²"}, {"en": "144.0 kg·m²", "hi": "144.0 kg·m²"}, {"en": "48.0 kg·m²", "hi": "48.0 kg·m²"}, {"en": "120.0 kg·m²", "hi": "120.0 kg·m²"}]}, {"id": "physics-semiconductor-electronics_Q028", "difficulty": "medium", "question": {"en": "[JEE Main] A reversible Carnot engine works between 1116 K and 212 K. Its maximum efficiency is:", "hi": "[JEE Main] 1116 K व 212 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "81.0%", "hi": "81.0%"}, {"en": "93.5%", "hi": "93.5%"}, {"en": "19.0%", "hi": "19.0%"}, {"en": "60.75%", "hi": "60.75%"}]}, {"id": "physics-semiconductor-electronics_Q029", "difficulty": "medium", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 19 Ω, L = 4 H, C = 10 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 19 Ω, L = 4 H, C = 10 μF) का गुणता कारक Q है:"}, "options": [{"en": "66.58", "hi": "66.58"}, {"en": "33.29", "hi": "33.29"}, {"en": "16.64", "hi": "16.64"}, {"en": "48.29", "hi": "48.29"}]}, {"id": "physics-semiconductor-electronics_Q030", "difficulty": "medium", "question": {"en": "[JEE Main] Sound source (619 Hz) approaches a stationary listener at 39 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 619 Hz ध्वनि स्रोत 39 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "555.3 Hz", "hi": "555.3 Hz"}, {"en": "717.2 Hz", "hi": "717.2 Hz"}, {"en": "699.2 Hz", "hi": "699.2 Hz"}, {"en": "619 Hz", "hi": "619 Hz"}]}, {"id": "physics-semiconductor-electronics_Q031", "difficulty": "medium", "question": {"en": "[Olympiad] Block (3 kg) slides on smooth wedge (15 kg, θ = 37°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 15 kg, 37° वेज पर 3 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "1.792 m/s²", "hi": "1.792 m/s²"}, {"en": "1.667 m/s²", "hi": "1.667 m/s²"}, {"en": "6.018 m/s²", "hi": "6.018 m/s²"}, {"en": "0.896 m/s²", "hi": "0.896 m/s²"}]}, {"id": "physics-semiconductor-electronics_Q032", "difficulty": "medium", "question": {"en": "[JEE Main/Adv] For Semiconductor Electronics: Materials, Devices and Simple Circuits: if Z = A^6 B^4 / C^3 with % errors 3.0%, 1.0%, 0.9%, maximum % error in Z is:", "hi": "[JEE Main/Adv] अर्धचालक इलेक्ट्रॉनिकी: पदार्थ, युक्तियाँ तथा सरल परिपथ: यदि Z = A^6 B^4 / C^3 में % त्रुटियाँ क्रमशः 3.0%, 1.0%, 0.9% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "26.1%", "hi": "26.1%"}, {"en": "24.7%", "hi": "24.7%"}, {"en": "16.7%", "hi": "16.7%"}, {"en": "4.9%", "hi": "4.9%"}]}, {"id": "physics-semiconductor-electronics_Q033", "difficulty": "medium", "question": {"en": "[JEE Adv] A particle is launched at u = 60 m/s at θ = 60° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 60 m/s व θ = 60° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "360.0 m", "hi": "360.0 m"}, {"en": "180.0 m", "hi": "180.0 m"}, {"en": "45.0 m", "hi": "45.0 m"}, {"en": "90.0 m", "hi": "90.0 m"}]}, {"id": "physics-semiconductor-electronics_Q034", "difficulty": "medium", "question": {"en": "[JEE Main] Masses 5 kg and 42 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 5 kg व 42 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "101.36 N", "hi": "101.36 N"}, {"en": "235 N", "hi": "235 N"}, {"en": "89.36 N", "hi": "89.36 N"}, {"en": "50 N", "hi": "50 N"}]}, {"id": "physics-semiconductor-electronics_Q035", "difficulty": "medium", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 15 kg, R = 1 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 15 kg, R = 1 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "22.5 kg·m²", "hi": "22.5 kg·m²"}, {"en": "7.5 kg·m²", "hi": "7.5 kg·m²"}, {"en": "3.75 kg·m²", "hi": "3.75 kg·m²"}, {"en": "18.75 kg·m²", "hi": "18.75 kg·m²"}]}, {"id": "physics-semiconductor-electronics_Q036", "difficulty": "medium", "question": {"en": "[JEE Main] A reversible Carnot engine works between 597 K and 393 K. Its maximum efficiency is:", "hi": "[JEE Main] 597 K व 393 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "65.83%", "hi": "65.83%"}, {"en": "46.67%", "hi": "46.67%"}, {"en": "34.17%", "hi": "34.17%"}, {"en": "25.63%", "hi": "25.63%"}]}, {"id": "physics-semiconductor-electronics_Q037", "difficulty": "medium", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 54 Ω, L = 5 H, C = 10 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 54 Ω, L = 5 H, C = 10 μF) का गुणता कारक Q है:"}, "options": [{"en": "28.09", "hi": "28.09"}, {"en": "6.54", "hi": "6.54"}, {"en": "26.18", "hi": "26.18"}, {"en": "13.09", "hi": "13.09"}]}, {"id": "physics-semiconductor-electronics_Q038", "difficulty": "medium", "question": {"en": "[JEE Main] Sound source (478 Hz) approaches a stationary listener at 32 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 478 Hz ध्वनि स्रोत 32 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "527.66 Hz", "hi": "527.66 Hz"}, {"en": "545.66 Hz", "hi": "545.66 Hz"}, {"en": "436.88 Hz", "hi": "436.88 Hz"}, {"en": "478 Hz", "hi": "478 Hz"}]}, {"id": "physics-semiconductor-electronics_Q039", "difficulty": "medium", "question": {"en": "[Olympiad] Block (3 kg) slides on smooth wedge (9 kg, θ = 45°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 9 kg, 45° वेज पर 3 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "1.429 m/s²", "hi": "1.429 m/s²"}, {"en": "2.858 m/s²", "hi": "2.858 m/s²"}, {"en": "7.071 m/s²", "hi": "7.071 m/s²"}, {"en": "2.5 m/s²", "hi": "2.5 m/s²"}]}, {"id": "physics-semiconductor-electronics_Q040", "difficulty": "medium", "question": {"en": "[JEE Main/Adv] For Semiconductor Electronics: Materials, Devices and Simple Circuits: if Z = A^3 B^4 / C^1 with % errors 2.3%, 3.0%, 1.5%, maximum % error in Z is:", "hi": "[JEE Main/Adv] अर्धचालक इलेक्ट्रॉनिकी: पदार्थ, युक्तियाँ तथा सरल परिपथ: यदि Z = A^3 B^4 / C^1 में % त्रुटियाँ क्रमशः 2.3%, 3.0%, 1.5% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "6.8%", "hi": "6.8%"}, {"en": "20.4%", "hi": "20.4%"}, {"en": "3.6%", "hi": "3.6%"}, {"en": "21.8%", "hi": "21.8%"}]}, {"id": "physics-semiconductor-electronics_Q041", "difficulty": "medium", "question": {"en": "[JEE Adv] A particle is launched at u = 27 m/s at θ = 30° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 27 m/s व θ = 30° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "72.9 m", "hi": "72.9 m"}, {"en": "54.67 m", "hi": "54.67 m"}, {"en": "109.34 m", "hi": "109.34 m"}, {"en": "27.34 m", "hi": "27.34 m"}]}, {"id": "physics-semiconductor-electronics_Q042", "difficulty": "medium", "question": {"en": "[JEE Main] Masses 4 kg and 37 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 4 kg व 37 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "72.2 N", "hi": "72.2 N"}, {"en": "40 N", "hi": "40 N"}, {"en": "84.2 N", "hi": "84.2 N"}, {"en": "205 N", "hi": "205 N"}]}, {"id": "physics-semiconductor-electronics_Q043", "difficulty": "medium", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 9 kg, R = 7 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 9 kg, R = 7 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "220.5 kg·m²", "hi": "220.5 kg·m²"}, {"en": "110.25 kg·m²", "hi": "110.25 kg·m²"}, {"en": "661.5 kg·m²", "hi": "661.5 kg·m²"}, {"en": "551.25 kg·m²", "hi": "551.25 kg·m²"}]}, {"id": "physics-semiconductor-electronics_Q044", "difficulty": "medium", "question": {"en": "[JEE Main] A reversible Carnot engine works between 567 K and 269 K. Its maximum efficiency is:", "hi": "[JEE Main] 567 K व 269 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "52.56%", "hi": "52.56%"}, {"en": "47.44%", "hi": "47.44%"}, {"en": "39.42%", "hi": "39.42%"}, {"en": "65.06%", "hi": "65.06%"}]}, {"id": "physics-semiconductor-electronics_Q045", "difficulty": "medium", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 72 Ω, L = 3 H, C = 25 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 72 Ω, L = 3 H, C = 25 μF) का गुणता कारक Q है:"}, "options": [{"en": "2.4", "hi": "2.4"}, {"en": "9.62", "hi": "9.62"}, {"en": "19.81", "hi": "19.81"}, {"en": "4.81", "hi": "4.81"}]}, {"id": "physics-semiconductor-electronics_Q046", "difficulty": "medium", "question": {"en": "[JEE Main] Sound source (936 Hz) approaches a stationary listener at 25 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 936 Hz ध्वनि स्रोत 25 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "1010.29 Hz", "hi": "1010.29 Hz"}, {"en": "871.89 Hz", "hi": "871.89 Hz"}, {"en": "1028.29 Hz", "hi": "1028.29 Hz"}, {"en": "936 Hz", "hi": "936 Hz"}]}, {"id": "physics-semiconductor-electronics_Q047", "difficulty": "medium", "question": {"en": "[Olympiad] Block (2 kg) slides on smooth wedge (15 kg, θ = 53°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 15 kg, 53° वेज पर 2 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "1.176 m/s²", "hi": "1.176 m/s²"}, {"en": "0.591 m/s²", "hi": "0.591 m/s²"}, {"en": "7.986 m/s²", "hi": "7.986 m/s²"}, {"en": "1.182 m/s²", "hi": "1.182 m/s²"}]}, {"id": "physics-semiconductor-electronics_Q048", "difficulty": "medium", "question": {"en": "[JEE Main/Adv] For Semiconductor Electronics: Materials, Devices and Simple Circuits: if Z = A^1 B^1 / C^1 with % errors 3.1%, 3.2%, 0.6%, maximum % error in Z is:", "hi": "[JEE Main/Adv] अर्धचालक इलेक्ट्रॉनिकी: पदार्थ, युक्तियाँ तथा सरल परिपथ: यदि Z = A^1 B^1 / C^1 में % त्रुटियाँ क्रमशः 3.1%, 3.2%, 0.6% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "0.5%", "hi": "0.5%"}, {"en": "6.9%", "hi": "6.9%"}, {"en": "6.9% (alt 1)", "hi": "6.9% (alt 1)"}, {"en": "8.3%", "hi": "8.3%"}]}, {"id": "physics-semiconductor-electronics_Q049", "difficulty": "medium", "question": {"en": "[JEE Adv] A particle is launched at u = 33 m/s at θ = 15° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 33 m/s व θ = 15° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "50.8 m", "hi": "50.8 m"}, {"en": "108.9 m", "hi": "108.9 m"}, {"en": "203.22 m", "hi": "203.22 m"}, {"en": "101.61 m", "hi": "101.61 m"}]}, {"id": "physics-semiconductor-electronics_Q050", "difficulty": "medium", "question": {"en": "[JEE Main] Masses 3 kg and 22 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 3 kg व 22 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "52.8 N", "hi": "52.8 N"}, {"en": "125 N", "hi": "125 N"}, {"en": "64.8 N", "hi": "64.8 N"}, {"en": "30 N", "hi": "30 N"}]}, {"id": "physics-semiconductor-electronics_Q051", "difficulty": "medium", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 22 kg, R = 2 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 22 kg, R = 2 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "22.0 kg·m²", "hi": "22.0 kg·m²"}, {"en": "132.0 kg·m²", "hi": "132.0 kg·m²"}, {"en": "110.0 kg·m²", "hi": "110.0 kg·m²"}, {"en": "44.0 kg·m²", "hi": "44.0 kg·m²"}]}, {"id": "physics-semiconductor-electronics_Q052", "difficulty": "medium", "question": {"en": "[JEE Main] A reversible Carnot engine works between 1123 K and 281 K. Its maximum efficiency is:", "hi": "[JEE Main] 1123 K व 281 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "25.02%", "hi": "25.02%"}, {"en": "74.98%", "hi": "74.98%"}, {"en": "87.48%", "hi": "87.48%"}, {"en": "56.23%", "hi": "56.23%"}]}, {"id": "physics-semiconductor-electronics_Q053", "difficulty": "medium", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 40 Ω, L = 7 H, C = 8 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 40 Ω, L = 7 H, C = 8 μF) का गुणता कारक Q है:"}, "options": [{"en": "23.39", "hi": "23.39"}, {"en": "38.39", "hi": "38.39"}, {"en": "46.78", "hi": "46.78"}, {"en": "11.7", "hi": "11.7"}]}, {"id": "physics-semiconductor-electronics_Q054", "difficulty": "medium", "question": {"en": "[JEE Main] Sound source (330 Hz) approaches a stationary listener at 74 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 330 Hz ध्वनि स्रोत 74 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "330 Hz", "hi": "330 Hz"}, {"en": "271.01 Hz", "hi": "271.01 Hz"}, {"en": "421.8 Hz", "hi": "421.8 Hz"}, {"en": "439.8 Hz", "hi": "439.8 Hz"}]}, {"id": "physics-semiconductor-electronics_Q055", "difficulty": "medium", "question": {"en": "[Olympiad] Block (1 kg) slides on smooth wedge (13 kg, θ = 60°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 13 kg, 60° वेज पर 1 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "8.66 m/s²", "hi": "8.66 m/s²"}, {"en": "0.63 m/s²", "hi": "0.63 m/s²"}, {"en": "0.714 m/s²", "hi": "0.714 m/s²"}, {"en": "0.315 m/s²", "hi": "0.315 m/s²"}]}, {"id": "physics-semiconductor-electronics_Q056", "difficulty": "medium", "question": {"en": "[JEE Main/Adv] For Semiconductor Electronics: Materials, Devices and Simple Circuits: if Z = A^2 B^2 / C^2 with % errors 2.6%, 1.6%, 3.0%, maximum % error in Z is:", "hi": "[JEE Main/Adv] अर्धचालक इलेक्ट्रॉनिकी: पदार्थ, युक्तियाँ तथा सरल परिपथ: यदि Z = A^2 B^2 / C^2 में % त्रुटियाँ क्रमशः 2.6%, 1.6%, 3.0% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "8.0%", "hi": "8.0%"}, {"en": "14.4%", "hi": "14.4%"}, {"en": "15.8%", "hi": "15.8%"}, {"en": "7.2%", "hi": "7.2%"}]}, {"id": "physics-semiconductor-electronics_Q057", "difficulty": "medium", "question": {"en": "[JEE Adv] A particle is launched at u = 42 m/s at θ = 60° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 42 m/s व θ = 60° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "176.4 m", "hi": "176.4 m"}, {"en": "88.2 m", "hi": "88.2 m"}, {"en": "22.05 m", "hi": "22.05 m"}, {"en": "44.1 m", "hi": "44.1 m"}]}, {"id": "physics-semiconductor-electronics_Q058", "difficulty": "medium", "question": {"en": "[JEE Main] Masses 12 kg and 26 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 12 kg व 26 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "176.21 N", "hi": "176.21 N"}, {"en": "120 N", "hi": "120 N"}, {"en": "164.21 N", "hi": "164.21 N"}, {"en": "190 N", "hi": "190 N"}]}, {"id": "physics-semiconductor-electronics_Q059", "difficulty": "medium", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 13 kg, R = 11 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 13 kg, R = 11 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "2359.5 kg·m²", "hi": "2359.5 kg·m²"}, {"en": "1966.25 kg·m²", "hi": "1966.25 kg·m²"}, {"en": "786.5 kg·m²", "hi": "786.5 kg·m²"}, {"en": "393.25 kg·m²", "hi": "393.25 kg·m²"}]}, {"id": "physics-semiconductor-electronics_Q060", "difficulty": "medium", "question": {"en": "[JEE Main] A reversible Carnot engine works between 905 K and 321 K. Its maximum efficiency is:", "hi": "[JEE Main] 905 K व 321 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "64.53%", "hi": "64.53%"}, {"en": "77.03%", "hi": "77.03%"}, {"en": "48.4%", "hi": "48.4%"}, {"en": "35.47%", "hi": "35.47%"}]}, {"id": "physics-semiconductor-electronics_Q061", "difficulty": "hard", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 51 Ω, L = 7 H, C = 4 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 51 Ω, L = 7 H, C = 4 μF) का गुणता कारक Q है:"}, "options": [{"en": "40.94", "hi": "40.94"}, {"en": "25.94", "hi": "25.94"}, {"en": "51.88", "hi": "51.88"}, {"en": "12.97", "hi": "12.97"}]}, {"id": "physics-semiconductor-electronics_Q062", "difficulty": "hard", "question": {"en": "[JEE Main] Sound source (939 Hz) approaches a stationary listener at 78 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 939 Hz ध्वनि स्रोत 78 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "1218.55 Hz", "hi": "1218.55 Hz"}, {"en": "939 Hz", "hi": "939 Hz"}, {"en": "763.78 Hz", "hi": "763.78 Hz"}, {"en": "1236.55 Hz", "hi": "1236.55 Hz"}]}, {"id": "physics-semiconductor-electronics_Q063", "difficulty": "hard", "question": {"en": "[Olympiad] Block (5 kg) slides on smooth wedge (11 kg, θ = 60°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 11 kg, 60° वेज पर 5 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "3.125 m/s²", "hi": "3.125 m/s²"}, {"en": "1.468 m/s²", "hi": "1.468 m/s²"}, {"en": "8.66 m/s²", "hi": "8.66 m/s²"}, {"en": "2.936 m/s²", "hi": "2.936 m/s²"}]}, {"id": "physics-semiconductor-electronics_Q064", "difficulty": "hard", "question": {"en": "[JEE Main/Adv] For Semiconductor Electronics: Materials, Devices and Simple Circuits: if Z = A^4 B^1 / C^2 with % errors 1.5%, 2.5%, 2.8%, maximum % error in Z is:", "hi": "[JEE Main/Adv] अर्धचालक इलेक्ट्रॉनिकी: पदार्थ, युक्तियाँ तथा सरल परिपथ: यदि Z = A^4 B^1 / C^2 में % त्रुटियाँ क्रमशः 1.5%, 2.5%, 2.8% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "15.5%", "hi": "15.5%"}, {"en": "6.8%", "hi": "6.8%"}, {"en": "9.1%", "hi": "9.1%"}, {"en": "14.1%", "hi": "14.1%"}]}, {"id": "physics-semiconductor-electronics_Q065", "difficulty": "hard", "question": {"en": "[JEE Adv] A particle is launched at u = 28 m/s at θ = 45° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 28 m/s व θ = 45° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "19.6 m", "hi": "19.6 m"}, {"en": "39.2 m (alt 1)", "hi": "39.2 m (alt 1)"}, {"en": "39.2 m", "hi": "39.2 m"}, {"en": "78.4 m", "hi": "78.4 m"}]}, {"id": "physics-semiconductor-electronics_Q066", "difficulty": "hard", "question": {"en": "[JEE Main] Masses 18 kg and 44 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 18 kg व 44 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "267.48 N", "hi": "267.48 N"}, {"en": "255.48 N", "hi": "255.48 N"}, {"en": "310 N", "hi": "310 N"}, {"en": "180 N", "hi": "180 N"}]}, {"id": "physics-semiconductor-electronics_Q067", "difficulty": "hard", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 3 kg, R = 11 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 3 kg, R = 11 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "90.75 kg·m²", "hi": "90.75 kg·m²"}, {"en": "544.5 kg·m²", "hi": "544.5 kg·m²"}, {"en": "181.5 kg·m²", "hi": "181.5 kg·m²"}, {"en": "453.75 kg·m²", "hi": "453.75 kg·m²"}]}, {"id": "physics-semiconductor-electronics_Q068", "difficulty": "hard", "question": {"en": "[JEE Main] A reversible Carnot engine works between 904 K and 278 K. Its maximum efficiency is:", "hi": "[JEE Main] 904 K व 278 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "69.25%", "hi": "69.25%"}, {"en": "30.75%", "hi": "30.75%"}, {"en": "51.94%", "hi": "51.94%"}, {"en": "81.75%", "hi": "81.75%"}]}, {"id": "physics-semiconductor-electronics_Q069", "difficulty": "hard", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 13 Ω, L = 9 H, C = 25 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 13 Ω, L = 9 H, C = 25 μF) का गुणता कारक Q है:"}, "options": [{"en": "23.07", "hi": "23.07"}, {"en": "61.15", "hi": "61.15"}, {"en": "46.15", "hi": "46.15"}, {"en": "92.3", "hi": "92.3"}]}, {"id": "physics-semiconductor-electronics_Q070", "difficulty": "hard", "question": {"en": "[JEE Main] Sound source (289 Hz) approaches a stationary listener at 37 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 289 Hz ध्वनि स्रोत 37 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "260.64 Hz", "hi": "260.64 Hz"}, {"en": "324.29 Hz", "hi": "324.29 Hz"}, {"en": "342.29 Hz", "hi": "342.29 Hz"}, {"en": "289 Hz", "hi": "289 Hz"}]}, {"id": "physics-semiconductor-electronics_Q071", "difficulty": "hard", "question": {"en": "[Olympiad] Block (5 kg) slides on smooth wedge (15 kg, θ = 45°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 15 kg, 45° वेज पर 5 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "2.5 m/s²", "hi": "2.5 m/s²"}, {"en": "2.858 m/s²", "hi": "2.858 m/s²"}, {"en": "1.429 m/s²", "hi": "1.429 m/s²"}, {"en": "7.071 m/s²", "hi": "7.071 m/s²"}]}, {"id": "physics-semiconductor-electronics_Q072", "difficulty": "hard", "question": {"en": "[JEE Main/Adv] For Semiconductor Electronics: Materials, Devices and Simple Circuits: if Z = A^5 B^2 / C^1 with % errors 0.8%, 2.9%, 2.1%, maximum % error in Z is:", "hi": "[JEE Main/Adv] अर्धचालक इलेक्ट्रॉनिकी: पदार्थ, युक्तियाँ तथा सरल परिपथ: यदि Z = A^5 B^2 / C^1 में % त्रुटियाँ क्रमशः 0.8%, 2.9%, 2.1% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "0.3%", "hi": "0.3%"}, {"en": "11.9%", "hi": "11.9%"}, {"en": "13.3%", "hi": "13.3%"}, {"en": "5.8%", "hi": "5.8%"}]}, {"id": "physics-semiconductor-electronics_Q073", "difficulty": "hard", "question": {"en": "[JEE Adv] A particle is launched at u = 35 m/s at θ = 75° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 35 m/s व θ = 75° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "4.11 m", "hi": "4.11 m"}, {"en": "16.42 m", "hi": "16.42 m"}, {"en": "8.21 m", "hi": "8.21 m"}, {"en": "122.5 m", "hi": "122.5 m"}]}, {"id": "physics-semiconductor-electronics_Q074", "difficulty": "hard", "question": {"en": "[JEE Main] Masses 9 kg and 44 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 9 kg व 44 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "149.43 N", "hi": "149.43 N"}, {"en": "90 N", "hi": "90 N"}, {"en": "265 N", "hi": "265 N"}, {"en": "161.43 N", "hi": "161.43 N"}]}, {"id": "physics-semiconductor-electronics_Q075", "difficulty": "hard", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 2 kg, R = 12 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 2 kg, R = 12 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "360.0 kg·m²", "hi": "360.0 kg·m²"}, {"en": "72.0 kg·m²", "hi": "72.0 kg·m²"}, {"en": "144.0 kg·m²", "hi": "144.0 kg·m²"}, {"en": "432.0 kg·m²", "hi": "432.0 kg·m²"}]}, {"id": "physics-semiconductor-electronics_Q076", "difficulty": "hard", "question": {"en": "[JEE Main] A reversible Carnot engine works between 590 K and 329 K. Its maximum efficiency is:", "hi": "[JEE Main] 590 K व 329 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "56.74%", "hi": "56.74%"}, {"en": "55.76%", "hi": "55.76%"}, {"en": "33.18%", "hi": "33.18%"}, {"en": "44.24%", "hi": "44.24%"}]}, {"id": "physics-semiconductor-electronics_Q077", "difficulty": "hard", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 73 Ω, L = 8 H, C = 2 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 73 Ω, L = 8 H, C = 2 μF) का गुणता कारक Q है:"}, "options": [{"en": "42.4", "hi": "42.4"}, {"en": "54.8", "hi": "54.8"}, {"en": "27.4", "hi": "27.4"}, {"en": "13.7", "hi": "13.7"}]}, {"id": "physics-semiconductor-electronics_Q078", "difficulty": "hard", "question": {"en": "[JEE Main] Sound source (433 Hz) approaches a stationary listener at 23 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 433 Hz ध्वनि स्रोत 23 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "405.56 Hz", "hi": "405.56 Hz"}, {"en": "482.42 Hz", "hi": "482.42 Hz"}, {"en": "433 Hz", "hi": "433 Hz"}, {"en": "464.42 Hz", "hi": "464.42 Hz"}]}, {"id": "physics-semiconductor-electronics_Q079", "difficulty": "hard", "question": {"en": "[Olympiad] Block (3 kg) slides on smooth wedge (5 kg, θ = 45°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 5 kg, 45° वेज पर 3 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "3.75 m/s²", "hi": "3.75 m/s²"}, {"en": "2.308 m/s²", "hi": "2.308 m/s²"}, {"en": "7.071 m/s²", "hi": "7.071 m/s²"}, {"en": "4.616 m/s²", "hi": "4.616 m/s²"}]}, {"id": "physics-semiconductor-electronics_Q080", "difficulty": "hard", "question": {"en": "[JEE Main/Adv] For Semiconductor Electronics: Materials, Devices and Simple Circuits: if Z = A^5 B^1 / C^3 with % errors 2.4%, 0.8%, 3.4%, maximum % error in Z is:", "hi": "[JEE Main/Adv] अर्धचालक इलेक्ट्रॉनिकी: पदार्थ, युक्तियाँ तथा सरल परिपथ: यदि Z = A^5 B^1 / C^3 में % त्रुटियाँ क्रमशः 2.4%, 0.8%, 3.4% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "6.6%", "hi": "6.6%"}, {"en": "24.4%", "hi": "24.4%"}, {"en": "23.0%", "hi": "23.0%"}, {"en": "21.4%", "hi": "21.4%"}]}, {"id": "physics-semiconductor-electronics_Q081", "difficulty": "hard", "question": {"en": "[JEE Adv] A particle is launched at u = 42 m/s at θ = 53° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 42 m/s व θ = 53° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "31.95 m", "hi": "31.95 m"}, {"en": "176.4 m", "hi": "176.4 m"}, {"en": "127.78 m", "hi": "127.78 m"}, {"en": "63.89 m", "hi": "63.89 m"}]}, {"id": "physics-semiconductor-electronics_Q082", "difficulty": "hard", "question": {"en": "[JEE Main] Masses 4 kg and 23 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 4 kg व 23 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "40 N", "hi": "40 N"}, {"en": "68.15 N", "hi": "68.15 N"}, {"en": "80.15 N", "hi": "80.15 N"}, {"en": "135 N", "hi": "135 N"}]}, {"id": "physics-semiconductor-electronics_Q083", "difficulty": "hard", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 5 kg, R = 10 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 5 kg, R = 10 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "125.0 kg·m²", "hi": "125.0 kg·m²"}, {"en": "625.0 kg·m²", "hi": "625.0 kg·m²"}, {"en": "250.0 kg·m²", "hi": "250.0 kg·m²"}, {"en": "750.0 kg·m²", "hi": "750.0 kg·m²"}]}, {"id": "physics-semiconductor-electronics_Q084", "difficulty": "hard", "question": {"en": "[JEE Main] A reversible Carnot engine works between 898 K and 329 K. Its maximum efficiency is:", "hi": "[JEE Main] 898 K व 329 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "36.64%", "hi": "36.64%"}, {"en": "63.36%", "hi": "63.36%"}, {"en": "47.52%", "hi": "47.52%"}, {"en": "75.86%", "hi": "75.86%"}]}, {"id": "physics-semiconductor-electronics_Q085", "difficulty": "hard", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 70 Ω, L = 9 H, C = 16 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 70 Ω, L = 9 H, C = 16 μF) का गुणता कारक Q है:"}, "options": [{"en": "25.71", "hi": "25.71"}, {"en": "21.42", "hi": "21.42"}, {"en": "5.36", "hi": "5.36"}, {"en": "10.71", "hi": "10.71"}]}, {"id": "physics-semiconductor-electronics_Q086", "difficulty": "hard", "question": {"en": "[JEE Main] Sound source (878 Hz) approaches a stationary listener at 58 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 878 Hz ध्वनि स्रोत 58 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "1076.58 Hz", "hi": "1076.58 Hz"}, {"en": "878 Hz", "hi": "878 Hz"}, {"en": "1058.58 Hz", "hi": "1058.58 Hz"}, {"en": "750.05 Hz", "hi": "750.05 Hz"}]}, {"id": "physics-semiconductor-electronics_Q087", "difficulty": "hard", "question": {"en": "[Olympiad] Block (2 kg) slides on smooth wedge (4 kg, θ = 45°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 4 kg, 45° वेज पर 2 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "2.0 m/s²", "hi": "2.0 m/s²"}, {"en": "7.071 m/s²", "hi": "7.071 m/s²"}, {"en": "4.0 m/s²", "hi": "4.0 m/s²"}, {"en": "3.333 m/s²", "hi": "3.333 m/s²"}]}, {"id": "physics-semiconductor-electronics_Q088", "difficulty": "hard", "question": {"en": "[JEE Main/Adv] For Semiconductor Electronics: Materials, Devices and Simple Circuits: if Z = A^5 B^2 / C^3 with % errors 3.1%, 0.4%, 3.2%, maximum % error in Z is:", "hi": "[JEE Main/Adv] अर्धचालक इलेक्ट्रॉनिकी: पदार्थ, युक्तियाँ तथा सरल परिपथ: यदि Z = A^5 B^2 / C^3 में % त्रुटियाँ क्रमशः 3.1%, 0.4%, 3.2% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "27.3%", "hi": "27.3%"}, {"en": "25.9%", "hi": "25.9%"}, {"en": "6.7%", "hi": "6.7%"}, {"en": "24.3%", "hi": "24.3%"}]}, {"id": "physics-semiconductor-electronics_Q089", "difficulty": "hard", "question": {"en": "[JEE Adv] A particle is launched at u = 12 m/s at θ = 37° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 12 m/s व θ = 37° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "9.18 m", "hi": "9.18 m"}, {"en": "4.59 m", "hi": "4.59 m"}, {"en": "14.4 m", "hi": "14.4 m"}, {"en": "18.36 m", "hi": "18.36 m"}]}, {"id": "physics-semiconductor-electronics_Q090", "difficulty": "hard", "question": {"en": "[JEE Main] Masses 4 kg and 32 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 4 kg व 32 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "71.11 N", "hi": "71.11 N"}, {"en": "40 N", "hi": "40 N"}, {"en": "180 N", "hi": "180 N"}, {"en": "83.11 N", "hi": "83.11 N"}]}, {"id": "physics-semiconductor-electronics_Q091", "difficulty": "hard", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 20 kg, R = 2 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 20 kg, R = 2 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "20.0 kg·m²", "hi": "20.0 kg·m²"}, {"en": "120.0 kg·m²", "hi": "120.0 kg·m²"}, {"en": "40.0 kg·m²", "hi": "40.0 kg·m²"}, {"en": "100.0 kg·m²", "hi": "100.0 kg·m²"}]}, {"id": "physics-semiconductor-electronics_Q092", "difficulty": "hard", "question": {"en": "[JEE Main] A reversible Carnot engine works between 1170 K and 388 K. Its maximum efficiency is:", "hi": "[JEE Main] 1170 K व 388 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "66.84%", "hi": "66.84%"}, {"en": "79.34%", "hi": "79.34%"}, {"en": "33.16%", "hi": "33.16%"}, {"en": "50.13%", "hi": "50.13%"}]}, {"id": "physics-semiconductor-electronics_Q093", "difficulty": "hard", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 32 Ω, L = 7 H, C = 1 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 32 Ω, L = 7 H, C = 1 μF) का गुणता कारक Q है:"}, "options": [{"en": "165.36", "hi": "165.36"}, {"en": "82.68", "hi": "82.68"}, {"en": "97.68", "hi": "97.68"}, {"en": "41.34", "hi": "41.34"}]}, {"id": "physics-semiconductor-electronics_Q094", "difficulty": "hard", "question": {"en": "[JEE Main] Sound source (699 Hz) approaches a stationary listener at 82 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 699 Hz ध्वनि स्रोत 82 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "699 Hz", "hi": "699 Hz"}, {"en": "563.18 Hz", "hi": "563.18 Hz"}, {"en": "939.16 Hz", "hi": "939.16 Hz"}, {"en": "921.16 Hz", "hi": "921.16 Hz"}]}, {"id": "physics-semiconductor-electronics_Q095", "difficulty": "hard", "question": {"en": "[Olympiad] Block (4 kg) slides on smooth wedge (6 kg, θ = 30°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 6 kg, 30° वेज पर 4 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "5.0 m/s²", "hi": "5.0 m/s²"}, {"en": "4.0 m/s²", "hi": "4.0 m/s²"}, {"en": "4.948 m/s²", "hi": "4.948 m/s²"}, {"en": "2.474 m/s²", "hi": "2.474 m/s²"}]}, {"id": "physics-semiconductor-electronics_Q096", "difficulty": "hard", "question": {"en": "[JEE Main/Adv] For Semiconductor Electronics: Materials, Devices and Simple Circuits: if Z = A^6 B^5 / C^1 with % errors 1.3%, 0.4%, 3.3%, maximum % error in Z is:", "hi": "[JEE Main/Adv] अर्धचालक इलेक्ट्रॉनिकी: पदार्थ, युक्तियाँ तथा सरल परिपथ: यदि Z = A^6 B^5 / C^1 में % त्रुटियाँ क्रमशः 1.3%, 0.4%, 3.3% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "14.5%", "hi": "14.5%"}, {"en": "5.0%", "hi": "5.0%"}, {"en": "9.1%", "hi": "9.1%"}, {"en": "13.1%", "hi": "13.1%"}]}, {"id": "physics-semiconductor-electronics_Q097", "difficulty": "hard", "question": {"en": "[JEE Adv] A particle is launched at u = 42 m/s at θ = 37° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 42 m/s व θ = 37° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "225.02 m", "hi": "225.02 m"}, {"en": "176.4 m", "hi": "176.4 m"}, {"en": "56.26 m", "hi": "56.26 m"}, {"en": "112.51 m", "hi": "112.51 m"}]}, {"id": "physics-semiconductor-electronics_Q098", "difficulty": "hard", "question": {"en": "[JEE Main] Masses 4 kg and 29 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 4 kg व 29 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "165 N", "hi": "165 N"}, {"en": "82.3 N", "hi": "82.3 N"}, {"en": "40 N", "hi": "40 N"}, {"en": "70.3 N", "hi": "70.3 N"}]}, {"id": "physics-semiconductor-electronics_Q099", "difficulty": "hard", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 4 kg, R = 1 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 4 kg, R = 1 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "6.0 kg·m²", "hi": "6.0 kg·m²"}, {"en": "1.0 kg·m²", "hi": "1.0 kg·m²"}, {"en": "5.0 kg·m²", "hi": "5.0 kg·m²"}, {"en": "2.0 kg·m²", "hi": "2.0 kg·m²"}]}, {"id": "physics-semiconductor-electronics_Q100", "difficulty": "hard", "question": {"en": "[JEE Main] A reversible Carnot engine works between 1035 K and 296 K. Its maximum efficiency is:", "hi": "[JEE Main] 1035 K व 296 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "28.6%", "hi": "28.6%"}, {"en": "83.9%", "hi": "83.9%"}, {"en": "71.4%", "hi": "71.4%"}, {"en": "53.55%", "hi": "53.55%"}]}, {"id": "physics-semiconductor-electronics_Q101", "difficulty": "hard", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 68 Ω, L = 6 H, C = 10 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 68 Ω, L = 6 H, C = 10 μF) का गुणता कारक Q है:"}, "options": [{"en": "5.7", "hi": "5.7"}, {"en": "22.78", "hi": "22.78"}, {"en": "26.39", "hi": "26.39"}, {"en": "11.39", "hi": "11.39"}]}, {"id": "physics-semiconductor-electronics_Q102", "difficulty": "hard", "question": {"en": "[JEE Main] Sound source (766 Hz) approaches a stationary listener at 23 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 766 Hz ध्वनि स्रोत 23 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "821.58 Hz", "hi": "821.58 Hz"}, {"en": "717.47 Hz", "hi": "717.47 Hz"}, {"en": "766 Hz", "hi": "766 Hz"}, {"en": "839.58 Hz", "hi": "839.58 Hz"}]}, {"id": "physics-semiconductor-electronics_Q103", "difficulty": "hard", "question": {"en": "[Olympiad] Block (2 kg) slides on smooth wedge (10 kg, θ = 45°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 10 kg, 45° वेज पर 2 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "0.909 m/s²", "hi": "0.909 m/s²"}, {"en": "1.667 m/s²", "hi": "1.667 m/s²"}, {"en": "7.071 m/s²", "hi": "7.071 m/s²"}, {"en": "1.818 m/s²", "hi": "1.818 m/s²"}]}, {"id": "physics-semiconductor-electronics_Q104", "difficulty": "hard", "question": {"en": "[JEE Main/Adv] For Semiconductor Electronics: Materials, Devices and Simple Circuits: if Z = A^4 B^4 / C^2 with % errors 1.3%, 3.5%, 0.9%, maximum % error in Z is:", "hi": "[JEE Main/Adv] अर्धचालक इलेक्ट्रॉनिकी: पदार्थ, युक्तियाँ तथा सरल परिपथ: यदि Z = A^4 B^4 / C^2 में % त्रुटियाँ क्रमशः 1.3%, 3.5%, 0.9% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "5.7%", "hi": "5.7%"}, {"en": "7.0%", "hi": "7.0%"}, {"en": "22.4%", "hi": "22.4%"}, {"en": "21.0%", "hi": "21.0%"}]}, {"id": "physics-semiconductor-electronics_Q105", "difficulty": "hard", "question": {"en": "[JEE Adv] A particle is launched at u = 48 m/s at θ = 30° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 48 m/s व θ = 30° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "86.4 m", "hi": "86.4 m"}, {"en": "345.6 m", "hi": "345.6 m"}, {"en": "230.4 m", "hi": "230.4 m"}, {"en": "172.8 m", "hi": "172.8 m"}]}, {"id": "physics-semiconductor-electronics_Q106", "difficulty": "hard", "question": {"en": "[JEE Main] Masses 17 kg and 22 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 17 kg व 22 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "191.79 N", "hi": "191.79 N"}, {"en": "195 N", "hi": "195 N"}, {"en": "203.79 N", "hi": "203.79 N"}, {"en": "170 N", "hi": "170 N"}]}, {"id": "physics-semiconductor-electronics_Q107", "difficulty": "hard", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 8 kg, R = 2 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 8 kg, R = 2 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "8.0 kg·m²", "hi": "8.0 kg·m²"}, {"en": "16.0 kg·m²", "hi": "16.0 kg·m²"}, {"en": "40.0 kg·m²", "hi": "40.0 kg·m²"}, {"en": "48.0 kg·m²", "hi": "48.0 kg·m²"}]}, {"id": "physics-semiconductor-electronics_Q108", "difficulty": "hard", "question": {"en": "[JEE Main] A reversible Carnot engine works between 682 K and 223 K. Its maximum efficiency is:", "hi": "[JEE Main] 682 K व 223 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "79.8%", "hi": "79.8%"}, {"en": "50.47%", "hi": "50.47%"}, {"en": "67.3%", "hi": "67.3%"}, {"en": "32.7%", "hi": "32.7%"}]}, {"id": "physics-semiconductor-electronics_Q109", "difficulty": "hard", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 54 Ω, L = 5 H, C = 25 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 54 Ω, L = 5 H, C = 25 μF) का गुणता कारक Q है:"}, "options": [{"en": "4.14", "hi": "4.14"}, {"en": "23.28", "hi": "23.28"}, {"en": "8.28", "hi": "8.28"}, {"en": "16.56", "hi": "16.56"}]}, {"id": "physics-semiconductor-electronics_Q110", "difficulty": "hard", "question": {"en": "[JEE Main] Sound source (597 Hz) approaches a stationary listener at 59 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 597 Hz ध्वनि स्रोत 59 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "597 Hz", "hi": "597 Hz"}, {"en": "722.35 Hz", "hi": "722.35 Hz"}, {"en": "740.35 Hz", "hi": "740.35 Hz"}, {"en": "508.72 Hz", "hi": "508.72 Hz"}]}, {"id": "physics-semiconductor-electronics_Q111", "difficulty": "hard", "question": {"en": "[Olympiad] Block (4 kg) slides on smooth wedge (1 kg, θ = 30°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 1 kg, 30° वेज पर 4 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "8.66 m/s²", "hi": "8.66 m/s²"}, {"en": "8.0 m/s²", "hi": "8.0 m/s²"}, {"en": "5.0 m/s²", "hi": "5.0 m/s²"}, {"en": "17.32 m/s²", "hi": "17.32 m/s²"}]}, {"id": "physics-semiconductor-electronics_Q112", "difficulty": "hard", "question": {"en": "[JEE Main/Adv] For Semiconductor Electronics: Materials, Devices and Simple Circuits: if Z = A^3 B^1 / C^1 with % errors 1.8%, 1.4%, 1.1%, maximum % error in Z is:", "hi": "[JEE Main/Adv] अर्धचालक इलेक्ट्रॉनिकी: पदार्थ, युक्तियाँ तथा सरल परिपथ: यदि Z = A^3 B^1 / C^1 में % त्रुटियाँ क्रमशः 1.8%, 1.4%, 1.1% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "5.1%", "hi": "5.1%"}, {"en": "4.3%", "hi": "4.3%"}, {"en": "7.9%", "hi": "7.9%"}, {"en": "9.3%", "hi": "9.3%"}]}, {"id": "physics-semiconductor-electronics_Q113", "difficulty": "hard", "question": {"en": "[JEE Adv] A particle is launched at u = 17 m/s at θ = 53° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 17 m/s व θ = 53° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "10.47 m", "hi": "10.47 m"}, {"en": "5.24 m", "hi": "5.24 m"}, {"en": "20.94 m", "hi": "20.94 m"}, {"en": "28.9 m", "hi": "28.9 m"}]}, {"id": "physics-semiconductor-electronics_Q114", "difficulty": "hard", "question": {"en": "[JEE Main] Masses 11 kg and 37 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 11 kg व 37 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "169.58 N", "hi": "169.58 N"}, {"en": "110 N", "hi": "110 N"}, {"en": "181.58 N", "hi": "181.58 N"}, {"en": "240 N", "hi": "240 N"}]}, {"id": "physics-semiconductor-electronics_Q115", "difficulty": "hard", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 18 kg, R = 10 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 18 kg, R = 10 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "900.0 kg·m²", "hi": "900.0 kg·m²"}, {"en": "2250.0 kg·m²", "hi": "2250.0 kg·m²"}, {"en": "2700.0 kg·m²", "hi": "2700.0 kg·m²"}, {"en": "450.0 kg·m²", "hi": "450.0 kg·m²"}]}, {"id": "physics-semiconductor-electronics_Q116", "difficulty": "hard", "question": {"en": "[JEE Main] A reversible Carnot engine works between 802 K and 352 K. Its maximum efficiency is:", "hi": "[JEE Main] 802 K व 352 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "43.89%", "hi": "43.89%"}, {"en": "56.11%", "hi": "56.11%"}, {"en": "68.61%", "hi": "68.61%"}, {"en": "42.08%", "hi": "42.08%"}]}, {"id": "physics-semiconductor-electronics_Q117", "difficulty": "hard", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 58 Ω, L = 5 H, C = 4 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 58 Ω, L = 5 H, C = 4 μF) का गुणता कारक Q है:"}, "options": [{"en": "19.28", "hi": "19.28"}, {"en": "34.28", "hi": "34.28"}, {"en": "9.64", "hi": "9.64"}, {"en": "38.56", "hi": "38.56"}]}, {"id": "physics-semiconductor-electronics_Q118", "difficulty": "hard", "question": {"en": "[JEE Main] Sound source (746 Hz) approaches a stationary listener at 23 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 746 Hz ध्वनि स्रोत 23 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "746 Hz", "hi": "746 Hz"}, {"en": "698.73 Hz", "hi": "698.73 Hz"}, {"en": "800.13 Hz", "hi": "800.13 Hz"}, {"en": "818.13 Hz", "hi": "818.13 Hz"}]}, {"id": "physics-semiconductor-electronics_Q119", "difficulty": "hard", "question": {"en": "[Olympiad] Block (5 kg) slides on smooth wedge (14 kg, θ = 37°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 14 kg, 37° वेज पर 5 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "6.018 m/s²", "hi": "6.018 m/s²"}, {"en": "3.04 m/s²", "hi": "3.04 m/s²"}, {"en": "2.632 m/s²", "hi": "2.632 m/s²"}, {"en": "1.52 m/s²", "hi": "1.52 m/s²"}]}, {"id": "physics-semiconductor-electronics_Q120", "difficulty": "hard", "question": {"en": "[JEE Main/Adv] For Semiconductor Electronics: Materials, Devices and Simple Circuits: if Z = A^4 B^1 / C^3 with % errors 1.8%, 2.2%, 3.4%, maximum % error in Z is:", "hi": "[JEE Main/Adv] अर्धचालक इलेक्ट्रॉनिकी: पदार्थ, युक्तियाँ तथा सरल परिपथ: यदि Z = A^4 B^1 / C^3 में % त्रुटियाँ क्रमशः 1.8%, 2.2%, 3.4% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "19.6%", "hi": "19.6%"}, {"en": "7.4%", "hi": "7.4%"}, {"en": "21.0%", "hi": "21.0%"}, {"en": "15.2%", "hi": "15.2%"}]}, {"id": "physics-semiconductor-electronics_Q121", "difficulty": "hard", "question": {"en": "[JEE Adv] A particle is launched at u = 54 m/s at θ = 30° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 54 m/s व θ = 30° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "437.4 m", "hi": "437.4 m"}, {"en": "109.35 m", "hi": "109.35 m"}, {"en": "291.6 m", "hi": "291.6 m"}, {"en": "218.7 m", "hi": "218.7 m"}]}, {"id": "physics-semiconductor-electronics_Q122", "difficulty": "hard", "question": {"en": "[JEE Main] Masses 9 kg and 41 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 9 kg व 41 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "90 N", "hi": "90 N"}, {"en": "147.6 N", "hi": "147.6 N"}, {"en": "250 N", "hi": "250 N"}, {"en": "159.6 N", "hi": "159.6 N"}]}, {"id": "physics-semiconductor-electronics_Q123", "difficulty": "hard", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 5 kg, R = 5 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 5 kg, R = 5 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "62.5 kg·m²", "hi": "62.5 kg·m²"}, {"en": "156.25 kg·m²", "hi": "156.25 kg·m²"}, {"en": "187.5 kg·m²", "hi": "187.5 kg·m²"}, {"en": "31.25 kg·m²", "hi": "31.25 kg·m²"}]}, {"id": "physics-semiconductor-electronics_Q124", "difficulty": "hard", "question": {"en": "[JEE Main] A reversible Carnot engine works between 688 K and 386 K. Its maximum efficiency is:", "hi": "[JEE Main] 688 K व 386 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "56.4%", "hi": "56.4%"}, {"en": "43.9%", "hi": "43.9%"}, {"en": "56.1%", "hi": "56.1%"}, {"en": "32.92%", "hi": "32.92%"}]}, {"id": "physics-semiconductor-electronics_Q125", "difficulty": "hard", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 36 Ω, L = 9 H, C = 25 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 36 Ω, L = 9 H, C = 25 μF) का गुणता कारक Q है:"}, "options": [{"en": "33.34", "hi": "33.34"}, {"en": "31.67", "hi": "31.67"}, {"en": "16.67", "hi": "16.67"}, {"en": "8.34", "hi": "8.34"}]}, {"id": "physics-semiconductor-electronics_Q126", "difficulty": "hard", "question": {"en": "[JEE Main] Sound source (315 Hz) approaches a stationary listener at 63 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 315 Hz ध्वनि स्रोत 63 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "404.64 Hz", "hi": "404.64 Hz"}, {"en": "386.64 Hz", "hi": "386.64 Hz"}, {"en": "265.76 Hz", "hi": "265.76 Hz"}, {"en": "315 Hz", "hi": "315 Hz"}]}, {"id": "physics-semiconductor-electronics_Q127", "difficulty": "hard", "question": {"en": "[Olympiad] Block (1 kg) slides on smooth wedge (15 kg, θ = 30°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 15 kg, 30° वेज पर 1 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "0.284 m/s²", "hi": "0.284 m/s²"}, {"en": "5.0 m/s²", "hi": "5.0 m/s²"}, {"en": "0.568 m/s²", "hi": "0.568 m/s²"}, {"en": "0.625 m/s²", "hi": "0.625 m/s²"}]}, {"id": "physics-semiconductor-electronics_Q128", "difficulty": "hard", "question": {"en": "[JEE Main/Adv] For Semiconductor Electronics: Materials, Devices and Simple Circuits: if Z = A^3 B^2 / C^3 with % errors 1.2%, 1.2%, 1.2%, maximum % error in Z is:", "hi": "[JEE Main/Adv] अर्धचालक इलेक्ट्रॉनिकी: पदार्थ, युक्तियाँ तथा सरल परिपथ: यदि Z = A^3 B^2 / C^3 में % त्रुटियाँ क्रमशः 1.2%, 1.2%, 1.2% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "3.6%", "hi": "3.6%"}, {"en": "11.0%", "hi": "11.0%"}, {"en": "9.6%", "hi": "9.6%"}, {"en": "4.8%", "hi": "4.8%"}]}, {"id": "physics-semiconductor-electronics_Q129", "difficulty": "hard", "question": {"en": "[JEE Adv] A particle is launched at u = 51 m/s at θ = 15° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 51 m/s व θ = 15° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "485.36 m", "hi": "485.36 m"}, {"en": "242.68 m", "hi": "242.68 m"}, {"en": "121.34 m", "hi": "121.34 m"}, {"en": "260.1 m", "hi": "260.1 m"}]}, {"id": "physics-semiconductor-electronics_Q130", "difficulty": "hard", "question": {"en": "[JEE Main] Masses 16 kg and 41 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 16 kg व 41 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "230.18 N", "hi": "230.18 N"}, {"en": "160 N", "hi": "160 N"}, {"en": "285 N", "hi": "285 N"}, {"en": "242.18 N", "hi": "242.18 N"}]}, {"id": "physics-semiconductor-electronics_Q131", "difficulty": "hard", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 3 kg, R = 4 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 3 kg, R = 4 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "12.0 kg·m²", "hi": "12.0 kg·m²"}, {"en": "60.0 kg·m²", "hi": "60.0 kg·m²"}, {"en": "72.0 kg·m²", "hi": "72.0 kg·m²"}, {"en": "24.0 kg·m²", "hi": "24.0 kg·m²"}]}, {"id": "physics-semiconductor-electronics_Q132", "difficulty": "hard", "question": {"en": "[JEE Main] A reversible Carnot engine works between 837 K and 332 K. Its maximum efficiency is:", "hi": "[JEE Main] 837 K व 332 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "45.25%", "hi": "45.25%"}, {"en": "72.83%", "hi": "72.83%"}, {"en": "39.67%", "hi": "39.67%"}, {"en": "60.33%", "hi": "60.33%"}]}, {"id": "physics-semiconductor-electronics_Q133", "difficulty": "hard", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 36 Ω, L = 8 H, C = 4 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 36 Ω, L = 8 H, C = 4 μF) का गुणता कारक Q है:"}, "options": [{"en": "54.28", "hi": "54.28"}, {"en": "78.56", "hi": "78.56"}, {"en": "39.28", "hi": "39.28"}, {"en": "19.64", "hi": "19.64"}]}, {"id": "physics-semiconductor-electronics_Q134", "difficulty": "hard", "question": {"en": "[JEE Main] Sound source (539 Hz) approaches a stationary listener at 36 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 539 Hz ध्वनि स्रोत 36 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "620.83 Hz", "hi": "620.83 Hz"}, {"en": "487.39 Hz", "hi": "487.39 Hz"}, {"en": "539 Hz", "hi": "539 Hz"}, {"en": "602.83 Hz", "hi": "602.83 Hz"}]}, {"id": "physics-semiconductor-electronics_Q135", "difficulty": "hard", "question": {"en": "[Olympiad] Block (3 kg) slides on smooth wedge (8 kg, θ = 45°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 8 kg, 45° वेज पर 3 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "7.071 m/s²", "hi": "7.071 m/s²"}, {"en": "3.158 m/s²", "hi": "3.158 m/s²"}, {"en": "2.727 m/s²", "hi": "2.727 m/s²"}, {"en": "1.579 m/s²", "hi": "1.579 m/s²"}]}, {"id": "physics-semiconductor-electronics_Q136", "difficulty": "hard", "question": {"en": "[JEE Main/Adv] For Semiconductor Electronics: Materials, Devices and Simple Circuits: if Z = A^6 B^5 / C^3 with % errors 1.3%, 0.9%, 0.8%, maximum % error in Z is:", "hi": "[JEE Main/Adv] अर्धचालक इलेक्ट्रॉनिकी: पदार्थ, युक्तियाँ तथा सरल परिपथ: यदि Z = A^6 B^5 / C^3 में % त्रुटियाँ क्रमशः 1.3%, 0.9%, 0.8% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "3.0%", "hi": "3.0%"}, {"en": "16.1%", "hi": "16.1%"}, {"en": "5.7%", "hi": "5.7%"}, {"en": "14.7%", "hi": "14.7%"}]}, {"id": "physics-semiconductor-electronics_Q137", "difficulty": "hard", "question": {"en": "[JEE Adv] A particle is launched at u = 64 m/s at θ = 60° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 64 m/s व θ = 60° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "51.2 m", "hi": "51.2 m"}, {"en": "409.6 m", "hi": "409.6 m"}, {"en": "204.8 m", "hi": "204.8 m"}, {"en": "102.4 m", "hi": "102.4 m"}]}, {"id": "physics-semiconductor-electronics_Q138", "difficulty": "hard", "question": {"en": "[JEE Main] Masses 3 kg and 23 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 3 kg व 23 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "130 N", "hi": "130 N"}, {"en": "53.08 N", "hi": "53.08 N"}, {"en": "65.08 N", "hi": "65.08 N"}, {"en": "30 N", "hi": "30 N"}]}, {"id": "physics-semiconductor-electronics_Q139", "difficulty": "hard", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 23 kg, R = 7 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 23 kg, R = 7 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "1408.75 kg·m²", "hi": "1408.75 kg·m²"}, {"en": "563.5 kg·m²", "hi": "563.5 kg·m²"}, {"en": "281.75 kg·m²", "hi": "281.75 kg·m²"}, {"en": "1690.5 kg·m²", "hi": "1690.5 kg·m²"}]}, {"id": "physics-semiconductor-electronics_Q140", "difficulty": "hard", "question": {"en": "[JEE Main] A reversible Carnot engine works between 808 K and 222 K. Its maximum efficiency is:", "hi": "[JEE Main] 808 K व 222 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "27.48%", "hi": "27.48%"}, {"en": "54.39%", "hi": "54.39%"}, {"en": "85.02%", "hi": "85.02%"}, {"en": "72.52%", "hi": "72.52%"}]}, {"id": "physics-semiconductor-electronics_Q141", "difficulty": "hard", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 22 Ω, L = 2 H, C = 2 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 22 Ω, L = 2 H, C = 2 μF) का गुणता कारक Q है:"}, "options": [{"en": "45.45", "hi": "45.45"}, {"en": "90.9", "hi": "90.9"}, {"en": "22.73", "hi": "22.73"}, {"en": "60.45", "hi": "60.45"}]}, {"id": "physics-semiconductor-electronics_Q142", "difficulty": "hard", "question": {"en": "[JEE Main] Sound source (541 Hz) approaches a stationary listener at 60 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 541 Hz ध्वनि स्रोत 60 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "674.93 Hz", "hi": "674.93 Hz"}, {"en": "459.85 Hz", "hi": "459.85 Hz"}, {"en": "541 Hz", "hi": "541 Hz"}, {"en": "656.93 Hz", "hi": "656.93 Hz"}]}, {"id": "physics-semiconductor-electronics_Q143", "difficulty": "hard", "question": {"en": "[Olympiad] Block (4 kg) slides on smooth wedge (13 kg, θ = 30°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 13 kg, 30° वेज पर 4 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "2.353 m/s²", "hi": "2.353 m/s²"}, {"en": "1.237 m/s²", "hi": "1.237 m/s²"}, {"en": "2.474 m/s²", "hi": "2.474 m/s²"}, {"en": "5.0 m/s²", "hi": "5.0 m/s²"}]}, {"id": "physics-semiconductor-electronics_Q144", "difficulty": "hard", "question": {"en": "[JEE Main/Adv] For Semiconductor Electronics: Materials, Devices and Simple Circuits: if Z = A^4 B^1 / C^2 with % errors 0.9%, 2.9%, 3.0%, maximum % error in Z is:", "hi": "[JEE Main/Adv] अर्धचालक इलेक्ट्रॉनिकी: पदार्थ, युक्तियाँ तथा सरल परिपथ: यदि Z = A^4 B^1 / C^2 में % त्रुटियाँ क्रमशः 0.9%, 2.9%, 3.0% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "6.7%", "hi": "6.7%"}, {"en": "6.8%", "hi": "6.8%"}, {"en": "12.5%", "hi": "12.5%"}, {"en": "13.9%", "hi": "13.9%"}]}, {"id": "physics-semiconductor-electronics_Q145", "difficulty": "hard", "question": {"en": "[JEE Adv] A particle is launched at u = 46 m/s at θ = 30° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 46 m/s व θ = 30° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "158.7 m", "hi": "158.7 m"}, {"en": "211.6 m", "hi": "211.6 m"}, {"en": "79.35 m", "hi": "79.35 m"}, {"en": "317.4 m", "hi": "317.4 m"}]}, {"id": "physics-semiconductor-electronics_Q146", "difficulty": "hard", "question": {"en": "[JEE Main] Masses 17 kg and 20 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 17 kg व 20 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "195.78 N", "hi": "195.78 N"}, {"en": "183.78 N", "hi": "183.78 N"}, {"en": "170 N", "hi": "170 N"}, {"en": "185 N", "hi": "185 N"}]}, {"id": "physics-semiconductor-electronics_Q147", "difficulty": "hard", "question": {"en": "[JEE Main] A reversible Carnot engine works between 830 K and 256 K. Its maximum efficiency is:", "hi": "[JEE Main] 830 K व 256 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "81.66%", "hi": "81.66%"}, {"en": "69.16%", "hi": "69.16%"}, {"en": "30.84%", "hi": "30.84%"}, {"en": "51.87%", "hi": "51.87%"}]}, {"id": "physics-semiconductor-electronics_Q148", "difficulty": "hard", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 68 Ω, L = 9 H, C = 2 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 68 Ω, L = 9 H, C = 2 μF) का गुणता कारक Q है:"}, "options": [{"en": "62.4", "hi": "62.4"}, {"en": "15.6", "hi": "15.6"}, {"en": "31.2", "hi": "31.2"}, {"en": "46.2", "hi": "46.2"}]}, {"id": "physics-semiconductor-electronics_Q149", "difficulty": "hard", "question": {"en": "[JEE Main] Sound source (528 Hz) approaches a stationary listener at 33 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 528 Hz ध्वनि स्रोत 33 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "584.76 Hz", "hi": "584.76 Hz"}, {"en": "481.29 Hz", "hi": "481.29 Hz"}, {"en": "602.76 Hz", "hi": "602.76 Hz"}, {"en": "528 Hz", "hi": "528 Hz"}]}, {"id": "physics-semiconductor-electronics_Q150", "difficulty": "hard", "question": {"en": "[Olympiad] Block (2 kg) slides on smooth wedge (9 kg, θ = 53°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 9 kg, 53° वेज पर 2 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "0.935 m/s²", "hi": "0.935 m/s²"}, {"en": "1.818 m/s²", "hi": "1.818 m/s²"}, {"en": "1.87 m/s²", "hi": "1.87 m/s²"}, {"en": "7.986 m/s²", "hi": "7.986 m/s²"}]}, {"id": "physics-semiconductor-electronics_Q151", "difficulty": "hard", "question": {"en": "[JEE Main/Adv] For Semiconductor Electronics: Materials, Devices and Simple Circuits: if Z = A^4 B^5 / C^4 with % errors 2.8%, 2.7%, 2.5%, maximum % error in Z is:", "hi": "[JEE Main/Adv] अर्धचालक इलेक्ट्रॉनिकी: पदार्थ, युक्तियाँ तथा सरल परिपथ: यदि Z = A^4 B^5 / C^4 में % त्रुटियाँ क्रमशः 2.8%, 2.7%, 2.5% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "34.7%", "hi": "34.7%"}, {"en": "8.0%", "hi": "8.0%"}, {"en": "7.7%", "hi": "7.7%"}, {"en": "36.1%", "hi": "36.1%"}]}, {"id": "physics-semiconductor-electronics_Q152", "difficulty": "hard", "question": {"en": "[JEE Adv] A particle is launched at u = 19 m/s at θ = 53° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 19 m/s व θ = 53° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "13.07 m", "hi": "13.07 m"}, {"en": "26.14 m", "hi": "26.14 m"}, {"en": "36.1 m", "hi": "36.1 m"}, {"en": "6.54 m", "hi": "6.54 m"}]}, {"id": "physics-semiconductor-electronics_Q153", "difficulty": "hard", "question": {"en": "[JEE Main] Masses 11 kg and 33 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 11 kg व 33 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "165.0 N", "hi": "165.0 N"}, {"en": "110 N", "hi": "110 N"}, {"en": "220 N", "hi": "220 N"}, {"en": "177.0 N", "hi": "177.0 N"}]}, {"id": "physics-semiconductor-electronics_Q154", "difficulty": "hard", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 12 kg, R = 11 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 12 kg, R = 11 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "1815.0 kg·m²", "hi": "1815.0 kg·m²"}, {"en": "363.0 kg·m²", "hi": "363.0 kg·m²"}, {"en": "726.0 kg·m²", "hi": "726.0 kg·m²"}, {"en": "2178.0 kg·m²", "hi": "2178.0 kg·m²"}]}, {"id": "physics-semiconductor-electronics_Q155", "difficulty": "hard", "question": {"en": "[JEE Main] A reversible Carnot engine works between 970 K and 226 K. Its maximum efficiency is:", "hi": "[JEE Main] 970 K व 226 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "89.2%", "hi": "89.2%"}, {"en": "76.7%", "hi": "76.7%"}, {"en": "57.53%", "hi": "57.53%"}, {"en": "23.3%", "hi": "23.3%"}]}, {"id": "physics-semiconductor-electronics_Q156", "difficulty": "hard", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 6 Ω, L = 3 H, C = 25 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 6 Ω, L = 3 H, C = 25 μF) का गुणता कारक Q है:"}, "options": [{"en": "57.74", "hi": "57.74"}, {"en": "115.48", "hi": "115.48"}, {"en": "72.74", "hi": "72.74"}, {"en": "28.87", "hi": "28.87"}]}, {"id": "physics-semiconductor-electronics_Q157", "difficulty": "hard", "question": {"en": "[JEE Main] Sound source (550 Hz) approaches a stationary listener at 83 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 550 Hz ध्वनि स्रोत 83 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "745.63 Hz", "hi": "745.63 Hz"}, {"en": "727.63 Hz", "hi": "727.63 Hz"}, {"en": "442.08 Hz", "hi": "442.08 Hz"}, {"en": "550 Hz", "hi": "550 Hz"}]}, {"id": "physics-semiconductor-electronics_Q158", "difficulty": "hard", "question": {"en": "[Olympiad] Block (3 kg) slides on smooth wedge (4 kg, θ = 60°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 4 kg, 60° वेज पर 3 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "4.286 m/s²", "hi": "4.286 m/s²"}, {"en": "4.156 m/s²", "hi": "4.156 m/s²"}, {"en": "2.078 m/s²", "hi": "2.078 m/s²"}, {"en": "8.66 m/s²", "hi": "8.66 m/s²"}]}, {"id": "physics-semiconductor-electronics_Q159", "difficulty": "hard", "question": {"en": "[JEE Main/Adv] For Semiconductor Electronics: Materials, Devices and Simple Circuits: if Z = A^1 B^4 / C^2 with % errors 1.2%, 2.9%, 1.1%, maximum % error in Z is:", "hi": "[JEE Main/Adv] अर्धचालक इलेक्ट्रॉनिकी: पदार्थ, युक्तियाँ तथा सरल परिपथ: यदि Z = A^1 B^4 / C^2 में % त्रुटियाँ क्रमशः 1.2%, 2.9%, 1.1% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "8.2%", "hi": "8.2%"}, {"en": "16.4%", "hi": "16.4%"}, {"en": "15.0%", "hi": "15.0%"}, {"en": "5.2%", "hi": "5.2%"}]}, {"id": "physics-semiconductor-electronics_Q160", "difficulty": "hard", "question": {"en": "[JEE Adv] A particle is launched at u = 46 m/s at θ = 75° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 46 m/s व θ = 75° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "7.08 m", "hi": "7.08 m"}, {"en": "28.34 m", "hi": "28.34 m"}, {"en": "211.6 m", "hi": "211.6 m"}, {"en": "14.17 m", "hi": "14.17 m"}]}, {"id": "physics-semiconductor-electronics_Q161", "difficulty": "hard", "question": {"en": "[JEE Main] Masses 10 kg and 34 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 10 kg व 34 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "166.55 N", "hi": "166.55 N"}, {"en": "154.55 N", "hi": "154.55 N"}, {"en": "100 N", "hi": "100 N"}, {"en": "220 N", "hi": "220 N"}]}, {"id": "physics-semiconductor-electronics_Q162", "difficulty": "hard", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 9 kg, R = 12 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 9 kg, R = 12 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "1944.0 kg·m²", "hi": "1944.0 kg·m²"}, {"en": "1620.0 kg·m²", "hi": "1620.0 kg·m²"}, {"en": "648.0 kg·m²", "hi": "648.0 kg·m²"}, {"en": "324.0 kg·m²", "hi": "324.0 kg·m²"}]}, {"id": "physics-semiconductor-electronics_Q163", "difficulty": "hard", "question": {"en": "[JEE Main] A reversible Carnot engine works between 596 K and 241 K. Its maximum efficiency is:", "hi": "[JEE Main] 596 K व 241 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "59.56%", "hi": "59.56%"}, {"en": "72.06%", "hi": "72.06%"}, {"en": "40.44%", "hi": "40.44%"}, {"en": "44.67%", "hi": "44.67%"}]}, {"id": "physics-semiconductor-electronics_Q164", "difficulty": "hard", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 33 Ω, L = 8 H, C = 16 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 33 Ω, L = 8 H, C = 16 μF) का गुणता कारक Q है:"}, "options": [{"en": "36.43", "hi": "36.43"}, {"en": "10.71", "hi": "10.71"}, {"en": "21.43", "hi": "21.43"}, {"en": "42.86", "hi": "42.86"}]}, {"id": "physics-semiconductor-electronics_Q165", "difficulty": "hard", "question": {"en": "[JEE Main] Sound source (459 Hz) approaches a stationary listener at 23 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 459 Hz ध्वनि स्रोत 23 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "492.3 Hz", "hi": "492.3 Hz"}, {"en": "459 Hz", "hi": "459 Hz"}, {"en": "429.92 Hz", "hi": "429.92 Hz"}, {"en": "510.3 Hz", "hi": "510.3 Hz"}]}, {"id": "physics-semiconductor-electronics_Q166", "difficulty": "hard", "question": {"en": "[Olympiad] Block (3 kg) slides on smooth wedge (11 kg, θ = 30°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 11 kg, 30° वेज पर 3 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "2.212 m/s²", "hi": "2.212 m/s²"}, {"en": "2.143 m/s²", "hi": "2.143 m/s²"}, {"en": "5.0 m/s²", "hi": "5.0 m/s²"}, {"en": "1.106 m/s²", "hi": "1.106 m/s²"}]}, {"id": "physics-semiconductor-electronics_Q167", "difficulty": "hard", "question": {"en": "[JEE Main/Adv] For Semiconductor Electronics: Materials, Devices and Simple Circuits: if Z = A^1 B^3 / C^2 with % errors 1.9%, 1.7%, 0.2%, maximum % error in Z is:", "hi": "[JEE Main/Adv] अर्धचालक इलेक्ट्रॉनिकी: पदार्थ, युक्तियाँ तथा सरल परिपथ: यदि Z = A^1 B^3 / C^2 में % त्रुटियाँ क्रमशः 1.9%, 1.7%, 0.2% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "8.8%", "hi": "8.8%"}, {"en": "7.4%", "hi": "7.4%"}, {"en": "2.8%", "hi": "2.8%"}, {"en": "3.8%", "hi": "3.8%"}]}, {"id": "physics-semiconductor-electronics_Q168", "difficulty": "hard", "question": {"en": "[JEE Adv] A particle is launched at u = 11 m/s at θ = 15° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 11 m/s व θ = 15° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "11.29 m", "hi": "11.29 m"}, {"en": "5.64 m", "hi": "5.64 m"}, {"en": "22.58 m", "hi": "22.58 m"}, {"en": "12.1 m", "hi": "12.1 m"}]}, {"id": "physics-semiconductor-electronics_Q169", "difficulty": "hard", "question": {"en": "[JEE Main] Masses 17 kg and 36 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 17 kg व 36 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "230.94 N", "hi": "230.94 N"}, {"en": "170 N", "hi": "170 N"}, {"en": "265 N", "hi": "265 N"}, {"en": "242.94 N", "hi": "242.94 N"}]}, {"id": "physics-semiconductor-electronics_Q170", "difficulty": "hard", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 14 kg, R = 2 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 14 kg, R = 2 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "14.0 kg·m²", "hi": "14.0 kg·m²"}, {"en": "28.0 kg·m²", "hi": "28.0 kg·m²"}, {"en": "70.0 kg·m²", "hi": "70.0 kg·m²"}, {"en": "84.0 kg·m²", "hi": "84.0 kg·m²"}]}, {"id": "physics-semiconductor-electronics_Q171", "difficulty": "hard", "question": {"en": "[JEE Main] A reversible Carnot engine works between 1039 K and 409 K. Its maximum efficiency is:", "hi": "[JEE Main] 1039 K व 409 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "39.36%", "hi": "39.36%"}, {"en": "73.14%", "hi": "73.14%"}, {"en": "45.48%", "hi": "45.48%"}, {"en": "60.64%", "hi": "60.64%"}]}, {"id": "physics-semiconductor-electronics_Q172", "difficulty": "hard", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 73 Ω, L = 6 H, C = 10 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 73 Ω, L = 6 H, C = 10 μF) का गुणता कारक Q है:"}, "options": [{"en": "5.3", "hi": "5.3"}, {"en": "21.22", "hi": "21.22"}, {"en": "10.61", "hi": "10.61"}, {"en": "25.61", "hi": "25.61"}]}, {"id": "physics-semiconductor-electronics_Q173", "difficulty": "hard", "question": {"en": "[JEE Main] Sound source (257 Hz) approaches a stationary listener at 41 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 257 Hz ध्वनि स्रोत 41 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "292.24 Hz", "hi": "292.24 Hz"}, {"en": "310.24 Hz", "hi": "310.24 Hz"}, {"en": "257 Hz", "hi": "257 Hz"}, {"en": "229.34 Hz", "hi": "229.34 Hz"}]}, {"id": "physics-semiconductor-electronics_Q174", "difficulty": "hard", "question": {"en": "[Olympiad] Block (5 kg) slides on smooth wedge (10 kg, θ = 53°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 10 kg, 53° वेज पर 5 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "7.986 m/s²", "hi": "7.986 m/s²"}, {"en": "3.644 m/s²", "hi": "3.644 m/s²"}, {"en": "1.822 m/s²", "hi": "1.822 m/s²"}, {"en": "3.333 m/s²", "hi": "3.333 m/s²"}]}, {"id": "physics-semiconductor-electronics_Q175", "difficulty": "hard", "question": {"en": "[JEE Main/Adv] For Semiconductor Electronics: Materials, Devices and Simple Circuits: if Z = A^3 B^3 / C^3 with % errors 1.1%, 2.8%, 2.6%, maximum % error in Z is:", "hi": "[JEE Main/Adv] अर्धचालक इलेक्ट्रॉनिकी: पदार्थ, युक्तियाँ तथा सरल परिपथ: यदि Z = A^3 B^3 / C^3 में % त्रुटियाँ क्रमशः 1.1%, 2.8%, 2.6% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "20.9%", "hi": "20.9%"}, {"en": "2.7%", "hi": "2.7%"}, {"en": "6.5%", "hi": "6.5%"}, {"en": "19.5%", "hi": "19.5%"}]}, {"id": "physics-semiconductor-electronics_Q176", "difficulty": "hard", "question": {"en": "[JEE Adv] A particle is launched at u = 64 m/s at θ = 15° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 64 m/s व θ = 15° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "764.32 m", "hi": "764.32 m"}, {"en": "191.08 m", "hi": "191.08 m"}, {"en": "382.16 m", "hi": "382.16 m"}, {"en": "409.6 m", "hi": "409.6 m"}]}, {"id": "physics-semiconductor-electronics_Q177", "difficulty": "hard", "question": {"en": "[JEE Main] Masses 7 kg and 45 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 7 kg व 45 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "121.15 N", "hi": "121.15 N"}, {"en": "133.15 N", "hi": "133.15 N"}, {"en": "70 N", "hi": "70 N"}, {"en": "260 N", "hi": "260 N"}]}, {"id": "physics-semiconductor-electronics_Q178", "difficulty": "hard", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 24 kg, R = 10 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 24 kg, R = 10 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "600.0 kg·m²", "hi": "600.0 kg·m²"}, {"en": "3600.0 kg·m²", "hi": "3600.0 kg·m²"}, {"en": "1200.0 kg·m²", "hi": "1200.0 kg·m²"}, {"en": "3000.0 kg·m²", "hi": "3000.0 kg·m²"}]}, {"id": "physics-semiconductor-electronics_Q179", "difficulty": "hard", "question": {"en": "[JEE Main] A reversible Carnot engine works between 1013 K and 334 K. Its maximum efficiency is:", "hi": "[JEE Main] 1013 K व 334 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "67.03%", "hi": "67.03%"}, {"en": "32.97%", "hi": "32.97%"}, {"en": "50.27%", "hi": "50.27%"}, {"en": "79.53%", "hi": "79.53%"}]}, {"id": "physics-semiconductor-electronics_Q180", "difficulty": "hard", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 7 Ω, L = 4 H, C = 8 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 7 Ω, L = 4 H, C = 8 μF) का गुणता कारक Q है:"}, "options": [{"en": "202.04", "hi": "202.04"}, {"en": "50.51", "hi": "50.51"}, {"en": "101.02", "hi": "101.02"}, {"en": "116.02", "hi": "116.02"}]}, {"id": "physics-semiconductor-electronics_Q181", "difficulty": "hard", "question": {"en": "[JEE Main] Sound source (892 Hz) approaches a stationary listener at 16 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 892 Hz ध्वनि स्रोत 16 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "892 Hz", "hi": "892 Hz"}, {"en": "851.91 Hz", "hi": "851.91 Hz"}, {"en": "954.05 Hz", "hi": "954.05 Hz"}, {"en": "936.05 Hz", "hi": "936.05 Hz"}]}, {"id": "physics-semiconductor-electronics_Q182", "difficulty": "hard", "question": {"en": "[Olympiad] Block (5 kg) slides on smooth wedge (10 kg, θ = 30°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 10 kg, 30° वेज पर 5 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "3.333 m/s²", "hi": "3.333 m/s²"}, {"en": "3.85 m/s²", "hi": "3.85 m/s²"}, {"en": "1.925 m/s²", "hi": "1.925 m/s²"}, {"en": "5.0 m/s²", "hi": "5.0 m/s²"}]}, {"id": "physics-semiconductor-electronics_Q183", "difficulty": "hard", "question": {"en": "[JEE Main/Adv] For Semiconductor Electronics: Materials, Devices and Simple Circuits: if Z = A^6 B^2 / C^2 with % errors 0.9%, 0.4%, 3.0%, maximum % error in Z is:", "hi": "[JEE Main/Adv] अर्धचालक इलेक्ट्रॉनिकी: पदार्थ, युक्तियाँ तथा सरल परिपथ: यदि Z = A^6 B^2 / C^2 में % त्रुटियाँ क्रमशः 0.9%, 0.4%, 3.0% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "10.6%", "hi": "10.6%"}, {"en": "4.3%", "hi": "4.3%"}, {"en": "12.2%", "hi": "12.2%"}, {"en": "13.6%", "hi": "13.6%"}]}, {"id": "physics-semiconductor-electronics_Q184", "difficulty": "hard", "question": {"en": "[JEE Adv] A particle is launched at u = 39 m/s at θ = 15° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 39 m/s व θ = 15° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "70.95 m", "hi": "70.95 m"}, {"en": "152.1 m", "hi": "152.1 m"}, {"en": "283.82 m", "hi": "283.82 m"}, {"en": "141.91 m", "hi": "141.91 m"}]}, {"id": "physics-semiconductor-electronics_Q185", "difficulty": "hard", "question": {"en": "[JEE Main] Masses 17 kg and 42 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 17 kg व 42 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "254.03 N", "hi": "254.03 N"}, {"en": "170 N", "hi": "170 N"}, {"en": "242.03 N", "hi": "242.03 N"}, {"en": "295 N", "hi": "295 N"}]}, {"id": "physics-semiconductor-electronics_Q186", "difficulty": "hard", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 9 kg, R = 5 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 9 kg, R = 5 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "112.5 kg·m²", "hi": "112.5 kg·m²"}, {"en": "337.5 kg·m²", "hi": "337.5 kg·m²"}, {"en": "281.25 kg·m²", "hi": "281.25 kg·m²"}, {"en": "56.25 kg·m²", "hi": "56.25 kg·m²"}]}, {"id": "physics-semiconductor-electronics_Q187", "difficulty": "hard", "question": {"en": "[JEE Main] A reversible Carnot engine works between 1039 K and 339 K. Its maximum efficiency is:", "hi": "[JEE Main] 1039 K व 339 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "32.63%", "hi": "32.63%"}, {"en": "67.37%", "hi": "67.37%"}, {"en": "79.87%", "hi": "79.87%"}, {"en": "50.53%", "hi": "50.53%"}]}, {"id": "physics-semiconductor-electronics_Q188", "difficulty": "hard", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 53 Ω, L = 6 H, C = 16 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 53 Ω, L = 6 H, C = 16 μF) का गुणता कारक Q है:"}, "options": [{"en": "5.78", "hi": "5.78"}, {"en": "23.1", "hi": "23.1"}, {"en": "11.55", "hi": "11.55"}, {"en": "26.55", "hi": "26.55"}]}, {"id": "physics-semiconductor-electronics_Q189", "difficulty": "hard", "question": {"en": "[JEE Main] Sound source (636 Hz) approaches a stationary listener at 83 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 636 Hz ध्वनि स्रोत 83 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "636 Hz", "hi": "636 Hz"}, {"en": "841.4 Hz", "hi": "841.4 Hz"}, {"en": "859.4 Hz", "hi": "859.4 Hz"}, {"en": "511.21 Hz", "hi": "511.21 Hz"}]}, {"id": "physics-semiconductor-electronics_Q190", "difficulty": "hard", "question": {"en": "[Olympiad] Block (5 kg) slides on smooth wedge (1 kg, θ = 30°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 1 kg, 30° वेज पर 5 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "9.623 m/s²", "hi": "9.623 m/s²"}, {"en": "19.246 m/s²", "hi": "19.246 m/s²"}, {"en": "8.333 m/s²", "hi": "8.333 m/s²"}, {"en": "5.0 m/s²", "hi": "5.0 m/s²"}]}, {"id": "physics-semiconductor-electronics_Q191", "difficulty": "hard", "question": {"en": "[JEE Main/Adv] For Semiconductor Electronics: Materials, Devices and Simple Circuits: if Z = A^5 B^1 / C^4 with % errors 1.7%, 2.8%, 2.9%, maximum % error in Z is:", "hi": "[JEE Main/Adv] अर्धचालक इलेक्ट्रॉनिकी: पदार्थ, युक्तियाँ तथा सरल परिपथ: यदि Z = A^5 B^1 / C^4 में % त्रुटियाँ क्रमशः 1.7%, 2.8%, 2.9% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "22.9%", "hi": "22.9%"}, {"en": "24.3%", "hi": "24.3%"}, {"en": "17.3%", "hi": "17.3%"}, {"en": "7.4%", "hi": "7.4%"}]}, {"id": "physics-semiconductor-electronics_Q192", "difficulty": "hard", "question": {"en": "[JEE Adv] A particle is launched at u = 16 m/s at θ = 53° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 16 m/s व θ = 53° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "18.54 m", "hi": "18.54 m"}, {"en": "25.6 m", "hi": "25.6 m"}, {"en": "9.27 m", "hi": "9.27 m"}, {"en": "4.63 m", "hi": "4.63 m"}]}, {"id": "physics-semiconductor-electronics_Q193", "difficulty": "hard", "question": {"en": "[JEE Main] Masses 10 kg and 28 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 10 kg व 28 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "147.37 N", "hi": "147.37 N"}, {"en": "100 N", "hi": "100 N"}, {"en": "190 N", "hi": "190 N"}, {"en": "159.37 N", "hi": "159.37 N"}]}, {"id": "physics-semiconductor-electronics_Q194", "difficulty": "hard", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 8 kg, R = 6 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 8 kg, R = 6 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "72.0 kg·m²", "hi": "72.0 kg·m²"}, {"en": "144.0 kg·m²", "hi": "144.0 kg·m²"}, {"en": "360.0 kg·m²", "hi": "360.0 kg·m²"}, {"en": "432.0 kg·m²", "hi": "432.0 kg·m²"}]}, {"id": "physics-semiconductor-electronics_Q195", "difficulty": "hard", "question": {"en": "[JEE Main] A reversible Carnot engine works between 1169 K and 203 K. Its maximum efficiency is:", "hi": "[JEE Main] 1169 K व 203 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "61.97%", "hi": "61.97%"}, {"en": "95.13%", "hi": "95.13%"}, {"en": "17.37%", "hi": "17.37%"}, {"en": "82.63%", "hi": "82.63%"}]}, {"id": "physics-semiconductor-electronics_Q196", "difficulty": "hard", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 60 Ω, L = 8 H, C = 8 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 60 Ω, L = 8 H, C = 8 μF) का गुणता कारक Q है:"}, "options": [{"en": "31.67", "hi": "31.67"}, {"en": "8.34", "hi": "8.34"}, {"en": "33.34", "hi": "33.34"}, {"en": "16.67", "hi": "16.67"}]}, {"id": "physics-semiconductor-electronics_Q197", "difficulty": "hard", "question": {"en": "[JEE Main] Sound source (588 Hz) approaches a stationary listener at 10 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 588 Hz ध्वनि स्रोत 10 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "588 Hz", "hi": "588 Hz"}, {"en": "571.2 Hz", "hi": "571.2 Hz"}, {"en": "623.82 Hz", "hi": "623.82 Hz"}, {"en": "605.82 Hz", "hi": "605.82 Hz"}]}, {"id": "physics-semiconductor-electronics_Q198", "difficulty": "hard", "question": {"en": "[Olympiad] Block (1 kg) slides on smooth wedge (2 kg, θ = 37°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 2 kg, 37° वेज पर 1 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "2.035 m/s²", "hi": "2.035 m/s²"}, {"en": "4.07 m/s²", "hi": "4.07 m/s²"}, {"en": "6.018 m/s²", "hi": "6.018 m/s²"}, {"en": "3.333 m/s²", "hi": "3.333 m/s²"}]}, {"id": "physics-semiconductor-electronics_Q199", "difficulty": "hard", "question": {"en": "[JEE Main/Adv] For Semiconductor Electronics: Materials, Devices and Simple Circuits: if Z = A^5 B^1 / C^3 with % errors 3.4%, 3.1%, 1.4%, maximum % error in Z is:", "hi": "[JEE Main/Adv] अर्धचालक इलेक्ट्रॉनिकी: पदार्थ, युक्तियाँ तथा सरल परिपथ: यदि Z = A^5 B^1 / C^3 में % त्रुटियाँ क्रमशः 3.4%, 3.1%, 1.4% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "25.7%", "hi": "25.7%"}, {"en": "7.9%", "hi": "7.9%"}, {"en": "18.1%", "hi": "18.1%"}, {"en": "24.3%", "hi": "24.3%"}]}, {"id": "physics-semiconductor-electronics_Q200", "difficulty": "hard", "question": {"en": "[JEE Adv] A particle is launched at u = 58 m/s at θ = 53° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 58 m/s व θ = 53° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "121.84 m", "hi": "121.84 m"}, {"en": "243.68 m", "hi": "243.68 m"}, {"en": "60.92 m", "hi": "60.92 m"}, {"en": "336.4 m", "hi": "336.4 m"}]}, {"id": "physics-semiconductor-electronics_Q201", "difficulty": "hard", "question": {"en": "[JEE Main] Masses 9 kg and 28 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 9 kg व 28 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "90 N", "hi": "90 N"}, {"en": "148.22 N", "hi": "148.22 N"}, {"en": "185 N", "hi": "185 N"}, {"en": "136.22 N", "hi": "136.22 N"}]}, {"id": "physics-semiconductor-electronics_Q202", "difficulty": "hard", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 25 kg, R = 7 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 25 kg, R = 7 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "1531.25 kg·m²", "hi": "1531.25 kg·m²"}, {"en": "306.25 kg·m²", "hi": "306.25 kg·m²"}, {"en": "612.5 kg·m²", "hi": "612.5 kg·m²"}, {"en": "1837.5 kg·m²", "hi": "1837.5 kg·m²"}]}, {"id": "physics-semiconductor-electronics_Q203", "difficulty": "hard", "question": {"en": "[JEE Main] A reversible Carnot engine works between 1099 K and 353 K. Its maximum efficiency is:", "hi": "[JEE Main] 1099 K व 353 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "80.38%", "hi": "80.38%"}, {"en": "32.12%", "hi": "32.12%"}, {"en": "67.88%", "hi": "67.88%"}, {"en": "50.91%", "hi": "50.91%"}]}, {"id": "physics-semiconductor-electronics_Q204", "difficulty": "hard", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 35 Ω, L = 2 H, C = 1 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 35 Ω, L = 2 H, C = 1 μF) का गुणता कारक Q है:"}, "options": [{"en": "55.41", "hi": "55.41"}, {"en": "20.2", "hi": "20.2"}, {"en": "80.82", "hi": "80.82"}, {"en": "40.41", "hi": "40.41"}]}, {"id": "physics-semiconductor-electronics_Q205", "difficulty": "hard", "question": {"en": "[JEE Main] Sound source (413 Hz) approaches a stationary listener at 24 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 413 Hz ध्वनि स्रोत 24 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "413 Hz", "hi": "413 Hz"}, {"en": "385.77 Hz", "hi": "385.77 Hz"}, {"en": "444.37 Hz", "hi": "444.37 Hz"}, {"en": "462.37 Hz", "hi": "462.37 Hz"}]}, {"id": "physics-semiconductor-electronics_Q206", "difficulty": "hard", "question": {"en": "[Olympiad] Block (3 kg) slides on smooth wedge (11 kg, θ = 37°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 11 kg, 37° वेज पर 3 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "2.143 m/s²", "hi": "2.143 m/s²"}, {"en": "2.386 m/s²", "hi": "2.386 m/s²"}, {"en": "6.018 m/s²", "hi": "6.018 m/s²"}, {"en": "1.193 m/s²", "hi": "1.193 m/s²"}]}, {"id": "physics-semiconductor-electronics_Q207", "difficulty": "hard", "question": {"en": "[JEE Main/Adv] For Semiconductor Electronics: Materials, Devices and Simple Circuits: if Z = A^3 B^3 / C^2 with % errors 2.3%, 2.8%, 0.3%, maximum % error in Z is:", "hi": "[JEE Main/Adv] अर्धचालक इलेक्ट्रॉनिकी: पदार्थ, युक्तियाँ तथा सरल परिपथ: यदि Z = A^3 B^3 / C^2 में % त्रुटियाँ क्रमशः 2.3%, 2.8%, 0.3% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "15.9%", "hi": "15.9%"}, {"en": "17.3%", "hi": "17.3%"}, {"en": "5.4%", "hi": "5.4%"}, {"en": "0.9%", "hi": "0.9%"}]}, {"id": "physics-semiconductor-electronics_Q208", "difficulty": "hard", "question": {"en": "[JEE Adv] A particle is launched at u = 34 m/s at θ = 37° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 34 m/s व θ = 37° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "36.87 m", "hi": "36.87 m"}, {"en": "73.73 m", "hi": "73.73 m"}, {"en": "115.6 m", "hi": "115.6 m"}, {"en": "147.46 m", "hi": "147.46 m"}]}, {"id": "physics-semiconductor-electronics_Q209", "difficulty": "hard", "question": {"en": "[JEE Main] Masses 6 kg and 35 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 6 kg व 35 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "114.44 N", "hi": "114.44 N"}, {"en": "102.44 N", "hi": "102.44 N"}, {"en": "60 N", "hi": "60 N"}, {"en": "205 N", "hi": "205 N"}]}, {"id": "physics-semiconductor-electronics_Q210", "difficulty": "hard", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 10 kg, R = 6 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 10 kg, R = 6 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "180.0 kg·m²", "hi": "180.0 kg·m²"}, {"en": "450.0 kg·m²", "hi": "450.0 kg·m²"}, {"en": "540.0 kg·m²", "hi": "540.0 kg·m²"}, {"en": "90.0 kg·m²", "hi": "90.0 kg·m²"}]}, {"id": "physics-semiconductor-electronics_Q211", "difficulty": "olympiad", "question": {"en": "[JEE Main] A reversible Carnot engine works between 805 K and 368 K. Its maximum efficiency is:", "hi": "[JEE Main] 805 K व 368 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "40.72%", "hi": "40.72%"}, {"en": "54.29%", "hi": "54.29%"}, {"en": "45.71%", "hi": "45.71%"}, {"en": "66.79%", "hi": "66.79%"}]}, {"id": "physics-semiconductor-electronics_Q212", "difficulty": "olympiad", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 68 Ω, L = 8 H, C = 10 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 68 Ω, L = 8 H, C = 10 μF) का गुणता कारक Q है:"}, "options": [{"en": "28.15", "hi": "28.15"}, {"en": "13.15", "hi": "13.15"}, {"en": "6.58", "hi": "6.58"}, {"en": "26.3", "hi": "26.3"}]}, {"id": "physics-semiconductor-electronics_Q213", "difficulty": "olympiad", "question": {"en": "[JEE Main] Sound source (463 Hz) approaches a stationary listener at 63 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 463 Hz ध्वनि स्रोत 63 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "463 Hz", "hi": "463 Hz"}, {"en": "568.3 Hz", "hi": "568.3 Hz"}, {"en": "586.3 Hz", "hi": "586.3 Hz"}, {"en": "390.62 Hz", "hi": "390.62 Hz"}]}, {"id": "physics-semiconductor-electronics_Q214", "difficulty": "olympiad", "question": {"en": "[Olympiad] Block (3 kg) slides on smooth wedge (3 kg, θ = 53°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 3 kg, 53° वेज पर 3 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "5.0 m/s²", "hi": "5.0 m/s²"}, {"en": "7.986 m/s²", "hi": "7.986 m/s²"}, {"en": "5.87 m/s²", "hi": "5.87 m/s²"}, {"en": "2.935 m/s²", "hi": "2.935 m/s²"}]}, {"id": "physics-semiconductor-electronics_Q215", "difficulty": "olympiad", "question": {"en": "[JEE Main/Adv] For Semiconductor Electronics: Materials, Devices and Simple Circuits: if Z = A^1 B^3 / C^2 with % errors 1.2%, 3.0%, 2.4%, maximum % error in Z is:", "hi": "[JEE Main/Adv] अर्धचालक इलेक्ट्रॉनिकी: पदार्थ, युक्तियाँ तथा सरल परिपथ: यदि Z = A^1 B^3 / C^2 में % त्रुटियाँ क्रमशः 1.2%, 3.0%, 2.4% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "15.0%", "hi": "15.0%"}, {"en": "3.0%", "hi": "3.0%"}, {"en": "16.4%", "hi": "16.4%"}, {"en": "6.6%", "hi": "6.6%"}]}, {"id": "physics-semiconductor-electronics_Q216", "difficulty": "olympiad", "question": {"en": "[JEE Adv] A particle is launched at u = 38 m/s at θ = 37° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 38 m/s व θ = 37° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "46.05 m", "hi": "46.05 m"}, {"en": "184.2 m", "hi": "184.2 m"}, {"en": "92.1 m", "hi": "92.1 m"}, {"en": "144.4 m", "hi": "144.4 m"}]}, {"id": "physics-semiconductor-electronics_Q217", "difficulty": "olympiad", "question": {"en": "[JEE Main] Masses 16 kg and 20 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 16 kg व 20 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "177.78 N", "hi": "177.78 N"}, {"en": "189.78 N", "hi": "189.78 N"}, {"en": "160 N", "hi": "160 N"}, {"en": "180 N", "hi": "180 N"}]}, {"id": "physics-semiconductor-electronics_Q218", "difficulty": "olympiad", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 25 kg, R = 5 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 25 kg, R = 5 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "781.25 kg·m²", "hi": "781.25 kg·m²"}, {"en": "937.5 kg·m²", "hi": "937.5 kg·m²"}, {"en": "156.25 kg·m²", "hi": "156.25 kg·m²"}, {"en": "312.5 kg·m²", "hi": "312.5 kg·m²"}]}, {"id": "physics-semiconductor-electronics_Q219", "difficulty": "olympiad", "question": {"en": "[JEE Main] A reversible Carnot engine works between 592 K and 355 K. Its maximum efficiency is:", "hi": "[JEE Main] 592 K व 355 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "40.03%", "hi": "40.03%"}, {"en": "30.02%", "hi": "30.02%"}, {"en": "59.97%", "hi": "59.97%"}, {"en": "52.53%", "hi": "52.53%"}]}, {"id": "physics-semiconductor-electronics_Q220", "difficulty": "olympiad", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 48 Ω, L = 7 H, C = 16 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 48 Ω, L = 7 H, C = 16 μF) का गुणता कारक Q है:"}, "options": [{"en": "13.78", "hi": "13.78"}, {"en": "27.56", "hi": "27.56"}, {"en": "28.78", "hi": "28.78"}, {"en": "6.89", "hi": "6.89"}]}, {"id": "physics-semiconductor-electronics_Q221", "difficulty": "olympiad", "question": {"en": "[JEE Main] Sound source (602 Hz) approaches a stationary listener at 24 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 602 Hz ध्वनि स्रोत 24 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "562.31 Hz", "hi": "562.31 Hz"}, {"en": "602 Hz", "hi": "602 Hz"}, {"en": "665.72 Hz", "hi": "665.72 Hz"}, {"en": "647.72 Hz", "hi": "647.72 Hz"}]}, {"id": "physics-semiconductor-electronics_Q222", "difficulty": "olympiad", "question": {"en": "[Olympiad] Block (5 kg) slides on smooth wedge (12 kg, θ = 53°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 12 kg, 53° वेज पर 5 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "3.164 m/s²", "hi": "3.164 m/s²"}, {"en": "1.582 m/s²", "hi": "1.582 m/s²"}, {"en": "7.986 m/s²", "hi": "7.986 m/s²"}, {"en": "2.941 m/s²", "hi": "2.941 m/s²"}]}, {"id": "physics-semiconductor-electronics_Q223", "difficulty": "olympiad", "question": {"en": "[JEE Main/Adv] For Semiconductor Electronics: Materials, Devices and Simple Circuits: if Z = A^2 B^3 / C^1 with % errors 2.3%, 3.2%, 1.5%, maximum % error in Z is:", "hi": "[JEE Main/Adv] अर्धचालक इलेक्ट्रॉनिकी: पदार्थ, युक्तियाँ तथा सरल परिपथ: यदि Z = A^2 B^3 / C^1 में % त्रुटियाँ क्रमशः 2.3%, 3.2%, 1.5% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "3.5%", "hi": "3.5%"}, {"en": "17.1%", "hi": "17.1%"}, {"en": "7.0%", "hi": "7.0%"}, {"en": "15.7%", "hi": "15.7%"}]}, {"id": "physics-semiconductor-electronics_Q224", "difficulty": "olympiad", "question": {"en": "[JEE Adv] A particle is launched at u = 50 m/s at θ = 15° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 50 m/s व θ = 15° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "466.5 m", "hi": "466.5 m"}, {"en": "233.25 m", "hi": "233.25 m"}, {"en": "250.0 m", "hi": "250.0 m"}, {"en": "116.62 m", "hi": "116.62 m"}]}, {"id": "physics-semiconductor-electronics_Q225", "difficulty": "olympiad", "question": {"en": "[JEE Main] Masses 7 kg and 44 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 7 kg व 44 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "132.78 N", "hi": "132.78 N"}, {"en": "120.78 N", "hi": "120.78 N"}, {"en": "70 N", "hi": "70 N"}, {"en": "255 N", "hi": "255 N"}]}, {"id": "physics-semiconductor-electronics_Q226", "difficulty": "olympiad", "question": {"en": "[JEE Main] A reversible Carnot engine works between 664 K and 347 K. Its maximum efficiency is:", "hi": "[JEE Main] 664 K व 347 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "47.74%", "hi": "47.74%"}, {"en": "52.26%", "hi": "52.26%"}, {"en": "35.8%", "hi": "35.8%"}, {"en": "60.24%", "hi": "60.24%"}]}, {"id": "physics-semiconductor-electronics_Q227", "difficulty": "olympiad", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 70 Ω, L = 3 H, C = 8 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 70 Ω, L = 3 H, C = 8 μF) का गुणता कारक Q है:"}, "options": [{"en": "8.75", "hi": "8.75"}, {"en": "17.5", "hi": "17.5"}, {"en": "23.75", "hi": "23.75"}, {"en": "4.38", "hi": "4.38"}]}, {"id": "physics-semiconductor-electronics_Q228", "difficulty": "olympiad", "question": {"en": "[JEE Main] Sound source (668 Hz) approaches a stationary listener at 82 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 668 Hz ध्वनि स्रोत 82 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "668 Hz", "hi": "668 Hz"}, {"en": "880.31 Hz", "hi": "880.31 Hz"}, {"en": "538.2 Hz", "hi": "538.2 Hz"}, {"en": "898.31 Hz", "hi": "898.31 Hz"}]}, {"id": "physics-semiconductor-electronics_Q229", "difficulty": "olympiad", "question": {"en": "[Olympiad] Block (1 kg) slides on smooth wedge (12 kg, θ = 60°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 12 kg, 60° वेज पर 1 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "0.769 m/s²", "hi": "0.769 m/s²"}, {"en": "8.66 m/s²", "hi": "8.66 m/s²"}, {"en": "0.68 m/s²", "hi": "0.68 m/s²"}, {"en": "0.34 m/s²", "hi": "0.34 m/s²"}]}, {"id": "physics-semiconductor-electronics_Q230", "difficulty": "olympiad", "question": {"en": "[JEE Main/Adv] For Semiconductor Electronics: Materials, Devices and Simple Circuits: if Z = A^3 B^3 / C^4 with % errors 1.5%, 2.0%, 1.4%, maximum % error in Z is:", "hi": "[JEE Main/Adv] अर्धचालक इलेक्ट्रॉनिकी: पदार्थ, युक्तियाँ तथा सरल परिपथ: यदि Z = A^3 B^3 / C^4 में % त्रुटियाँ क्रमशः 1.5%, 2.0%, 1.4% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "4.1%", "hi": "4.1%"}, {"en": "17.5%", "hi": "17.5%"}, {"en": "16.1%", "hi": "16.1%"}, {"en": "4.9%", "hi": "4.9%"}]}, {"id": "physics-semiconductor-electronics_Q231", "difficulty": "olympiad", "question": {"en": "[JEE Adv] A particle is launched at u = 16 m/s at θ = 45° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 16 m/s व θ = 45° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "6.4 m", "hi": "6.4 m"}, {"en": "12.8 m (alt 1)", "hi": "12.8 m (alt 1)"}, {"en": "25.6 m", "hi": "25.6 m"}, {"en": "12.8 m", "hi": "12.8 m"}]}, {"id": "physics-semiconductor-electronics_Q232", "difficulty": "olympiad", "question": {"en": "[JEE Main] Masses 3 kg and 33 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 3 kg व 33 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "55.0 N", "hi": "55.0 N"}, {"en": "30 N", "hi": "30 N"}, {"en": "180 N", "hi": "180 N"}, {"en": "67.0 N", "hi": "67.0 N"}]}, {"id": "physics-semiconductor-electronics_Q233", "difficulty": "olympiad", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 21 kg, R = 11 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 21 kg, R = 11 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "3811.5 kg·m²", "hi": "3811.5 kg·m²"}, {"en": "1270.5 kg·m²", "hi": "1270.5 kg·m²"}, {"en": "3176.25 kg·m²", "hi": "3176.25 kg·m²"}, {"en": "635.25 kg·m²", "hi": "635.25 kg·m²"}]}, {"id": "physics-semiconductor-electronics_Q234", "difficulty": "olympiad", "question": {"en": "[JEE Main] A reversible Carnot engine works between 811 K and 373 K. Its maximum efficiency is:", "hi": "[JEE Main] 811 K व 373 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "40.51%", "hi": "40.51%"}, {"en": "66.51%", "hi": "66.51%"}, {"en": "54.01%", "hi": "54.01%"}, {"en": "45.99%", "hi": "45.99%"}]}, {"id": "physics-semiconductor-electronics_Q235", "difficulty": "olympiad", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 9 Ω, L = 9 H, C = 10 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 9 Ω, L = 9 H, C = 10 μF) का गुणता कारक Q है:"}, "options": [{"en": "210.82", "hi": "210.82"}, {"en": "120.41", "hi": "120.41"}, {"en": "52.7", "hi": "52.7"}, {"en": "105.41", "hi": "105.41"}]}, {"id": "physics-semiconductor-electronics_Q236", "difficulty": "olympiad", "question": {"en": "[JEE Main] Sound source (339 Hz) approaches a stationary listener at 22 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 339 Hz ध्वनि स्रोत 22 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "362.45 Hz", "hi": "362.45 Hz"}, {"en": "380.45 Hz", "hi": "380.45 Hz"}, {"en": "318.4 Hz", "hi": "318.4 Hz"}, {"en": "339 Hz", "hi": "339 Hz"}]}, {"id": "physics-semiconductor-electronics_Q237", "difficulty": "olympiad", "question": {"en": "[Olympiad] Block (4 kg) slides on smooth wedge (15 kg, θ = 53°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 15 kg, 53° वेज पर 4 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "2.19 m/s²", "hi": "2.19 m/s²"}, {"en": "2.105 m/s²", "hi": "2.105 m/s²"}, {"en": "1.095 m/s²", "hi": "1.095 m/s²"}, {"en": "7.986 m/s²", "hi": "7.986 m/s²"}]}, {"id": "physics-semiconductor-electronics_Q238", "difficulty": "olympiad", "question": {"en": "[JEE Main/Adv] For Semiconductor Electronics: Materials, Devices and Simple Circuits: if Z = A^2 B^3 / C^3 with % errors 3.3%, 2.4%, 0.8%, maximum % error in Z is:", "hi": "[JEE Main/Adv] अर्धचालक इलेक्ट्रॉनिकी: पदार्थ, युक्तियाँ तथा सरल परिपथ: यदि Z = A^2 B^3 / C^3 में % त्रुटियाँ क्रमशः 3.3%, 2.4%, 0.8% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "6.5%", "hi": "6.5%"}, {"en": "1.8%", "hi": "1.8%"}, {"en": "16.2%", "hi": "16.2%"}, {"en": "17.6%", "hi": "17.6%"}]}, {"id": "physics-semiconductor-electronics_Q239", "difficulty": "olympiad", "question": {"en": "[JEE Adv] A particle is launched at u = 15 m/s at θ = 53° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 15 m/s व θ = 53° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "8.15 m", "hi": "8.15 m"}, {"en": "16.3 m", "hi": "16.3 m"}, {"en": "4.08 m", "hi": "4.08 m"}, {"en": "22.5 m", "hi": "22.5 m"}]}, {"id": "physics-semiconductor-electronics_Q240", "difficulty": "olympiad", "question": {"en": "[JEE Main] Masses 7 kg and 24 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 7 kg व 24 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "120.39 N", "hi": "120.39 N"}, {"en": "70 N", "hi": "70 N"}, {"en": "108.39 N", "hi": "108.39 N"}, {"en": "155 N", "hi": "155 N"}]}, {"id": "physics-semiconductor-electronics_Q241", "difficulty": "olympiad", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 6 kg, R = 2 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 6 kg, R = 2 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "36.0 kg·m²", "hi": "36.0 kg·m²"}, {"en": "12.0 kg·m²", "hi": "12.0 kg·m²"}, {"en": "30.0 kg·m²", "hi": "30.0 kg·m²"}, {"en": "6.0 kg·m²", "hi": "6.0 kg·m²"}]}, {"id": "physics-semiconductor-electronics_Q242", "difficulty": "olympiad", "question": {"en": "[JEE Main] A reversible Carnot engine works between 491 K and 286 K. Its maximum efficiency is:", "hi": "[JEE Main] 491 K व 286 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "41.75%", "hi": "41.75%"}, {"en": "54.25%", "hi": "54.25%"}, {"en": "58.25%", "hi": "58.25%"}, {"en": "31.31%", "hi": "31.31%"}]}, {"id": "physics-semiconductor-electronics_Q243", "difficulty": "olympiad", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 42 Ω, L = 1 H, C = 2 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 42 Ω, L = 1 H, C = 2 μF) का गुणता कारक Q है:"}, "options": [{"en": "31.84", "hi": "31.84"}, {"en": "16.84", "hi": "16.84"}, {"en": "8.42", "hi": "8.42"}, {"en": "33.68", "hi": "33.68"}]}, {"id": "physics-semiconductor-electronics_Q244", "difficulty": "olympiad", "question": {"en": "[JEE Main] Sound source (652 Hz) approaches a stationary listener at 66 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 652 Hz ध्वनि स्रोत 66 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "827.05 Hz", "hi": "827.05 Hz"}, {"en": "809.05 Hz", "hi": "809.05 Hz"}, {"en": "546.01 Hz", "hi": "546.01 Hz"}, {"en": "652 Hz", "hi": "652 Hz"}]}, {"id": "physics-semiconductor-electronics_Q245", "difficulty": "olympiad", "question": {"en": "[Olympiad] Block (2 kg) slides on smooth wedge (7 kg, θ = 30°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 7 kg, 30° वेज पर 2 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "2.222 m/s²", "hi": "2.222 m/s²"}, {"en": "2.31 m/s²", "hi": "2.31 m/s²"}, {"en": "5.0 m/s²", "hi": "5.0 m/s²"}, {"en": "1.155 m/s²", "hi": "1.155 m/s²"}]}, {"id": "physics-semiconductor-electronics_Q246", "difficulty": "olympiad", "question": {"en": "[JEE Main/Adv] For Semiconductor Electronics: Materials, Devices and Simple Circuits: if Z = A^5 B^5 / C^3 with % errors 3.0%, 0.8%, 1.2%, maximum % error in Z is:", "hi": "[JEE Main/Adv] अर्धचालक इलेक्ट्रॉनिकी: पदार्थ, युक्तियाँ तथा सरल परिपथ: यदि Z = A^5 B^5 / C^3 में % त्रुटियाँ क्रमशः 3.0%, 0.8%, 1.2% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "5.0%", "hi": "5.0%"}, {"en": "22.6%", "hi": "22.6%"}, {"en": "24.0%", "hi": "24.0%"}, {"en": "14.6%", "hi": "14.6%"}]}, {"id": "physics-semiconductor-electronics_Q247", "difficulty": "olympiad", "question": {"en": "[JEE Adv] A particle is launched at u = 52 m/s at θ = 37° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 52 m/s व θ = 37° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "86.23 m", "hi": "86.23 m"}, {"en": "172.47 m", "hi": "172.47 m"}, {"en": "270.4 m", "hi": "270.4 m"}, {"en": "344.94 m", "hi": "344.94 m"}]}, {"id": "physics-semiconductor-electronics_Q248", "difficulty": "olympiad", "question": {"en": "[JEE Main] Masses 5 kg and 22 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 5 kg व 22 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "135 N", "hi": "135 N"}, {"en": "93.48 N", "hi": "93.48 N"}, {"en": "50 N", "hi": "50 N"}, {"en": "81.48 N", "hi": "81.48 N"}]}, {"id": "physics-semiconductor-electronics_Q249", "difficulty": "olympiad", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 15 kg, R = 4 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 15 kg, R = 4 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "300.0 kg·m²", "hi": "300.0 kg·m²"}, {"en": "60.0 kg·m²", "hi": "60.0 kg·m²"}, {"en": "120.0 kg·m²", "hi": "120.0 kg·m²"}, {"en": "360.0 kg·m²", "hi": "360.0 kg·m²"}]}, {"id": "physics-semiconductor-electronics_Q250", "difficulty": "olympiad", "question": {"en": "[JEE Main] A reversible Carnot engine works between 1116 K and 374 K. Its maximum efficiency is:", "hi": "[JEE Main] 1116 K व 374 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "78.99%", "hi": "78.99%"}, {"en": "66.49%", "hi": "66.49%"}, {"en": "49.87%", "hi": "49.87%"}, {"en": "33.51%", "hi": "33.51%"}]}, {"id": "physics-semiconductor-electronics_Q251", "difficulty": "olympiad", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 27 Ω, L = 1 H, C = 8 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 27 Ω, L = 1 H, C = 8 μF) का गुणता कारक Q है:"}, "options": [{"en": "26.18", "hi": "26.18"}, {"en": "13.09", "hi": "13.09"}, {"en": "28.09", "hi": "28.09"}, {"en": "6.54", "hi": "6.54"}]}, {"id": "physics-semiconductor-electronics_Q252", "difficulty": "olympiad", "question": {"en": "[JEE Main] Sound source (535 Hz) approaches a stationary listener at 51 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 535 Hz ध्वनि स्रोत 51 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "647.41 Hz", "hi": "647.41 Hz"}, {"en": "629.41 Hz", "hi": "629.41 Hz"}, {"en": "535 Hz", "hi": "535 Hz"}, {"en": "465.22 Hz", "hi": "465.22 Hz"}]}, {"id": "physics-semiconductor-electronics_Q253", "difficulty": "olympiad", "question": {"en": "[Olympiad] Block (4 kg) slides on smooth wedge (7 kg, θ = 53°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 7 kg, 53° वेज पर 4 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "4.026 m/s²", "hi": "4.026 m/s²"}, {"en": "2.013 m/s²", "hi": "2.013 m/s²"}, {"en": "7.986 m/s²", "hi": "7.986 m/s²"}, {"en": "3.636 m/s²", "hi": "3.636 m/s²"}]}, {"id": "physics-semiconductor-electronics_Q254", "difficulty": "olympiad", "question": {"en": "[JEE Main/Adv] For Semiconductor Electronics: Materials, Devices and Simple Circuits: if Z = A^1 B^3 / C^2 with % errors 2.2%, 0.9%, 3.4%, maximum % error in Z is:", "hi": "[JEE Main/Adv] अर्धचालक इलेक्ट्रॉनिकी: पदार्थ, युक्तियाँ तथा सरल परिपथ: यदि Z = A^1 B^3 / C^2 में % त्रुटियाँ क्रमशः 2.2%, 0.9%, 3.4% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "13.1%", "hi": "13.1%"}, {"en": "6.5%", "hi": "6.5%"}, {"en": "6.3%", "hi": "6.3%"}, {"en": "11.7%", "hi": "11.7%"}]}, {"id": "physics-semiconductor-electronics_Q255", "difficulty": "olympiad", "question": {"en": "[JEE Adv] A particle is launched at u = 18 m/s at θ = 53° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 18 m/s व θ = 53° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "32.4 m", "hi": "32.4 m"}, {"en": "5.87 m", "hi": "5.87 m"}, {"en": "11.73 m", "hi": "11.73 m"}, {"en": "23.46 m", "hi": "23.46 m"}]}, {"id": "physics-semiconductor-electronics_Q256", "difficulty": "olympiad", "question": {"en": "[JEE Main] Masses 15 kg and 26 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 15 kg व 26 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "202.24 N", "hi": "202.24 N"}, {"en": "150 N", "hi": "150 N"}, {"en": "205 N", "hi": "205 N"}, {"en": "190.24 N", "hi": "190.24 N"}]}, {"id": "physics-semiconductor-electronics_Q257", "difficulty": "olympiad", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 10 kg, R = 3 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 10 kg, R = 3 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "135.0 kg·m²", "hi": "135.0 kg·m²"}, {"en": "112.5 kg·m²", "hi": "112.5 kg·m²"}, {"en": "22.5 kg·m²", "hi": "22.5 kg·m²"}, {"en": "45.0 kg·m²", "hi": "45.0 kg·m²"}]}, {"id": "physics-semiconductor-electronics_Q258", "difficulty": "olympiad", "question": {"en": "[JEE Main] A reversible Carnot engine works between 929 K and 385 K. Its maximum efficiency is:", "hi": "[JEE Main] 929 K व 385 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "71.06%", "hi": "71.06%"}, {"en": "41.44%", "hi": "41.44%"}, {"en": "58.56%", "hi": "58.56%"}, {"en": "43.92%", "hi": "43.92%"}]}, {"id": "physics-semiconductor-electronics_Q259", "difficulty": "olympiad", "question": {"en": "[JEE Main] Sound source (341 Hz) approaches a stationary listener at 77 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 341 Hz ध्वनि स्रोत 77 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "440.84 Hz", "hi": "440.84 Hz"}, {"en": "341 Hz", "hi": "341 Hz"}, {"en": "278.03 Hz", "hi": "278.03 Hz"}, {"en": "458.84 Hz", "hi": "458.84 Hz"}]}, {"id": "physics-semiconductor-electronics_Q260", "difficulty": "olympiad", "question": {"en": "[JEE Main/Adv] For Semiconductor Electronics: Materials, Devices and Simple Circuits: if Z = A^2 B^4 / C^2 with % errors 1.5%, 0.3%, 3.2%, maximum % error in Z is:", "hi": "[JEE Main/Adv] अर्धचालक इलेक्ट्रॉनिकी: पदार्थ, युक्तियाँ तथा सरल परिपथ: यदि Z = A^2 B^4 / C^2 में % त्रुटियाँ क्रमशः 1.5%, 0.3%, 3.2% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "10.6%", "hi": "10.6%"}, {"en": "5.0%", "hi": "5.0%"}, {"en": "12.0%", "hi": "12.0%"}, {"en": "8.2%", "hi": "8.2%"}]}, {"id": "physics-semiconductor-electronics_Q261", "difficulty": "olympiad", "question": {"en": "[JEE Adv] A particle is launched at u = 58 m/s at θ = 37° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 58 m/s व θ = 37° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "107.28 m", "hi": "107.28 m"}, {"en": "214.56 m", "hi": "214.56 m"}, {"en": "429.12 m", "hi": "429.12 m"}, {"en": "336.4 m", "hi": "336.4 m"}]}, {"id": "physics-semiconductor-electronics_Q262", "difficulty": "olympiad", "question": {"en": "[JEE Main] Masses 13 kg and 20 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 13 kg व 20 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "169.58 N", "hi": "169.58 N"}, {"en": "130 N", "hi": "130 N"}, {"en": "157.58 N", "hi": "157.58 N"}, {"en": "165 N", "hi": "165 N"}]}, {"id": "physics-semiconductor-electronics_Q263", "difficulty": "olympiad", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 4 kg, R = 11 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 4 kg, R = 11 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "726.0 kg·m²", "hi": "726.0 kg·m²"}, {"en": "242.0 kg·m²", "hi": "242.0 kg·m²"}, {"en": "605.0 kg·m²", "hi": "605.0 kg·m²"}, {"en": "121.0 kg·m²", "hi": "121.0 kg·m²"}]}, {"id": "physics-semiconductor-electronics_Q264", "difficulty": "olympiad", "question": {"en": "[JEE Main] A reversible Carnot engine works between 776 K and 391 K. Its maximum efficiency is:", "hi": "[JEE Main] 776 K व 391 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "37.21%", "hi": "37.21%"}, {"en": "49.61%", "hi": "49.61%"}, {"en": "62.11%", "hi": "62.11%"}, {"en": "50.39%", "hi": "50.39%"}]}, {"id": "physics-semiconductor-electronics_Q265", "difficulty": "olympiad", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 24 Ω, L = 6 H, C = 1 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 24 Ω, L = 6 H, C = 1 μF) का गुणता कारक Q है:"}, "options": [{"en": "102.06", "hi": "102.06"}, {"en": "204.12", "hi": "204.12"}, {"en": "117.06", "hi": "117.06"}, {"en": "51.03", "hi": "51.03"}]}, {"id": "physics-semiconductor-electronics_Q266", "difficulty": "olympiad", "question": {"en": "[JEE Main] Sound source (535 Hz) approaches a stationary listener at 60 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 535 Hz ध्वनि स्रोत 60 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "649.64 Hz", "hi": "649.64 Hz"}, {"en": "667.64 Hz", "hi": "667.64 Hz"}, {"en": "535 Hz", "hi": "535 Hz"}, {"en": "454.75 Hz", "hi": "454.75 Hz"}]}, {"id": "physics-semiconductor-electronics_Q267", "difficulty": "olympiad", "question": {"en": "[Olympiad] Block (3 kg) slides on smooth wedge (1 kg, θ = 45°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 1 kg, 45° वेज पर 3 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "12.0 m/s²", "hi": "12.0 m/s²"}, {"en": "7.5 m/s²", "hi": "7.5 m/s²"}, {"en": "7.071 m/s²", "hi": "7.071 m/s²"}, {"en": "6.0 m/s²", "hi": "6.0 m/s²"}]}, {"id": "physics-semiconductor-electronics_Q268", "difficulty": "olympiad", "question": {"en": "[JEE Main/Adv] For Semiconductor Electronics: Materials, Devices and Simple Circuits: if Z = A^6 B^4 / C^4 with % errors 2.2%, 3.4%, 0.8%, maximum % error in Z is:", "hi": "[JEE Main/Adv] अर्धचालक इलेक्ट्रॉनिकी: पदार्थ, युक्तियाँ तथा सरल परिपथ: यदि Z = A^6 B^4 / C^4 में % त्रुटियाँ क्रमशः 2.2%, 3.4%, 0.8% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "31.4%", "hi": "31.4%"}, {"en": "30.0%", "hi": "30.0%"}, {"en": "2.8%", "hi": "2.8%"}, {"en": "6.4%", "hi": "6.4%"}]}, {"id": "physics-semiconductor-electronics_Q269", "difficulty": "olympiad", "question": {"en": "[JEE Adv] A particle is launched at u = 29 m/s at θ = 37° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 29 m/s व θ = 37° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "26.82 m", "hi": "26.82 m"}, {"en": "84.1 m", "hi": "84.1 m"}, {"en": "107.28 m", "hi": "107.28 m"}, {"en": "53.64 m", "hi": "53.64 m"}]}, {"id": "physics-semiconductor-electronics_Q270", "difficulty": "olympiad", "question": {"en": "[JEE Main] Masses 10 kg and 21 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 10 kg व 21 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "147.48 N", "hi": "147.48 N"}, {"en": "155 N", "hi": "155 N"}, {"en": "135.48 N", "hi": "135.48 N"}, {"en": "100 N", "hi": "100 N"}]}, {"id": "physics-semiconductor-electronics_Q271", "difficulty": "olympiad", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 25 kg, R = 8 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 25 kg, R = 8 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "2400.0 kg·m²", "hi": "2400.0 kg·m²"}, {"en": "400.0 kg·m²", "hi": "400.0 kg·m²"}, {"en": "2000.0 kg·m²", "hi": "2000.0 kg·m²"}, {"en": "800.0 kg·m²", "hi": "800.0 kg·m²"}]}, {"id": "physics-semiconductor-electronics_Q272", "difficulty": "olympiad", "question": {"en": "[JEE Main] A reversible Carnot engine works between 1196 K and 239 K. Its maximum efficiency is:", "hi": "[JEE Main] 1196 K व 239 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "80.02%", "hi": "80.02%"}, {"en": "60.02%", "hi": "60.02%"}, {"en": "19.98%", "hi": "19.98%"}, {"en": "92.52%", "hi": "92.52%"}]}, {"id": "physics-semiconductor-electronics_Q273", "difficulty": "olympiad", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 46 Ω, L = 8 H, C = 25 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 46 Ω, L = 8 H, C = 25 μF) का गुणता कारक Q है:"}, "options": [{"en": "24.6", "hi": "24.6"}, {"en": "12.3", "hi": "12.3"}, {"en": "6.15", "hi": "6.15"}, {"en": "27.3", "hi": "27.3"}]}, {"id": "physics-semiconductor-electronics_Q274", "difficulty": "olympiad", "question": {"en": "[JEE Main] Sound source (293 Hz) approaches a stationary listener at 85 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 293 Hz ध्वनि स्रोत 85 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "293 Hz", "hi": "293 Hz"}, {"en": "390.67 Hz", "hi": "390.67 Hz"}, {"en": "234.4 Hz", "hi": "234.4 Hz"}, {"en": "408.67 Hz", "hi": "408.67 Hz"}]}, {"id": "physics-semiconductor-electronics_Q275", "difficulty": "olympiad", "question": {"en": "[Olympiad] Block (3 kg) slides on smooth wedge (4 kg, θ = 45°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 4 kg, 45° वेज पर 3 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "7.071 m/s²", "hi": "7.071 m/s²"}, {"en": "5.454 m/s²", "hi": "5.454 m/s²"}, {"en": "2.727 m/s²", "hi": "2.727 m/s²"}, {"en": "4.286 m/s²", "hi": "4.286 m/s²"}]}, {"id": "physics-semiconductor-electronics_Q276", "difficulty": "olympiad", "question": {"en": "[JEE Main/Adv] For Semiconductor Electronics: Materials, Devices and Simple Circuits: if Z = A^3 B^5 / C^2 with % errors 3.1%, 2.3%, 0.4%, maximum % error in Z is:", "hi": "[JEE Main/Adv] अर्धचालक इलेक्ट्रॉनिकी: पदार्थ, युक्तियाँ तथा सरल परिपथ: यदि Z = A^3 B^5 / C^2 में % त्रुटियाँ क्रमशः 3.1%, 2.3%, 0.4% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "21.6%", "hi": "21.6%"}, {"en": "23.0%", "hi": "23.0%"}, {"en": "1.4%", "hi": "1.4%"}, {"en": "5.8%", "hi": "5.8%"}]}, {"id": "physics-semiconductor-electronics_Q277", "difficulty": "olympiad", "question": {"en": "[JEE Adv] A particle is launched at u = 37 m/s at θ = 60° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 37 m/s व θ = 60° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "17.11 m", "hi": "17.11 m"}, {"en": "34.23 m", "hi": "34.23 m"}, {"en": "68.46 m", "hi": "68.46 m"}, {"en": "136.9 m", "hi": "136.9 m"}]}, {"id": "physics-semiconductor-electronics_Q278", "difficulty": "olympiad", "question": {"en": "[JEE Main] Masses 13 kg and 29 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 13 kg व 29 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "210 N", "hi": "210 N"}, {"en": "191.52 N", "hi": "191.52 N"}, {"en": "130 N", "hi": "130 N"}, {"en": "179.52 N", "hi": "179.52 N"}]}, {"id": "physics-semiconductor-electronics_Q279", "difficulty": "olympiad", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 2 kg, R = 2 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 2 kg, R = 2 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "12.0 kg·m²", "hi": "12.0 kg·m²"}, {"en": "10.0 kg·m²", "hi": "10.0 kg·m²"}, {"en": "2.0 kg·m²", "hi": "2.0 kg·m²"}, {"en": "4.0 kg·m²", "hi": "4.0 kg·m²"}]}, {"id": "physics-semiconductor-electronics_Q280", "difficulty": "olympiad", "question": {"en": "[JEE Main] A reversible Carnot engine works between 1196 K and 238 K. Its maximum efficiency is:", "hi": "[JEE Main] 1196 K व 238 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "60.07%", "hi": "60.07%"}, {"en": "92.6%", "hi": "92.6%"}, {"en": "80.1%", "hi": "80.1%"}, {"en": "19.9%", "hi": "19.9%"}]}, {"id": "physics-semiconductor-electronics_Q281", "difficulty": "olympiad", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 55 Ω, L = 1 H, C = 25 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 55 Ω, L = 1 H, C = 25 μF) का गुणता कारक Q है:"}, "options": [{"en": "18.64", "hi": "18.64"}, {"en": "1.82", "hi": "1.82"}, {"en": "3.64", "hi": "3.64"}, {"en": "7.28", "hi": "7.28"}]}, {"id": "physics-semiconductor-electronics_Q282", "difficulty": "olympiad", "question": {"en": "[JEE Main] Sound source (705 Hz) approaches a stationary listener at 30 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 705 Hz ध्वनि स्रोत 30 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "791.23 Hz", "hi": "791.23 Hz"}, {"en": "773.23 Hz", "hi": "773.23 Hz"}, {"en": "647.84 Hz", "hi": "647.84 Hz"}, {"en": "705 Hz", "hi": "705 Hz"}]}, {"id": "physics-semiconductor-electronics_Q283", "difficulty": "olympiad", "question": {"en": "[Olympiad] Block (2 kg) slides on smooth wedge (10 kg, θ = 60°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 10 kg, 60° वेज पर 2 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "0.753 m/s²", "hi": "0.753 m/s²"}, {"en": "8.66 m/s²", "hi": "8.66 m/s²"}, {"en": "1.506 m/s²", "hi": "1.506 m/s²"}, {"en": "1.667 m/s²", "hi": "1.667 m/s²"}]}, {"id": "physics-semiconductor-electronics_Q284", "difficulty": "olympiad", "question": {"en": "[JEE Main/Adv] For Semiconductor Electronics: Materials, Devices and Simple Circuits: if Z = A^1 B^1 / C^4 with % errors 3.2%, 1.5%, 2.7%, maximum % error in Z is:", "hi": "[JEE Main/Adv] अर्धचालक इलेक्ट्रॉनिकी: पदार्थ, युक्तियाँ तथा सरल परिपथ: यदि Z = A^1 B^1 / C^4 में % त्रुटियाँ क्रमशः 3.2%, 1.5%, 2.7% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "7.4%", "hi": "7.4%"}, {"en": "15.5%", "hi": "15.5%"}, {"en": "12.5%", "hi": "12.5%"}, {"en": "16.9%", "hi": "16.9%"}]}, {"id": "physics-semiconductor-electronics_Q285", "difficulty": "olympiad", "question": {"en": "[JEE Adv] A particle is launched at u = 20 m/s at θ = 15° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 20 m/s व θ = 15° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "40.0 m", "hi": "40.0 m"}, {"en": "37.32 m", "hi": "37.32 m"}, {"en": "74.64 m", "hi": "74.64 m"}, {"en": "18.66 m", "hi": "18.66 m"}]}, {"id": "physics-semiconductor-electronics_Q286", "difficulty": "olympiad", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 16 kg, R = 12 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 16 kg, R = 12 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "576.0 kg·m²", "hi": "576.0 kg·m²"}, {"en": "3456.0 kg·m²", "hi": "3456.0 kg·m²"}, {"en": "1152.0 kg·m²", "hi": "1152.0 kg·m²"}, {"en": "2880.0 kg·m²", "hi": "2880.0 kg·m²"}]}, {"id": "physics-semiconductor-electronics_Q287", "difficulty": "olympiad", "question": {"en": "[JEE Main] A reversible Carnot engine works between 879 K and 230 K. Its maximum efficiency is:", "hi": "[JEE Main] 879 K व 230 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "26.17%", "hi": "26.17%"}, {"en": "73.83%", "hi": "73.83%"}, {"en": "55.37%", "hi": "55.37%"}, {"en": "86.33%", "hi": "86.33%"}]}, {"id": "physics-semiconductor-electronics_Q288", "difficulty": "olympiad", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 23 Ω, L = 4 H, C = 1 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 23 Ω, L = 4 H, C = 1 μF) का गुणता कारक Q है:"}, "options": [{"en": "43.48", "hi": "43.48"}, {"en": "86.96", "hi": "86.96"}, {"en": "101.96", "hi": "101.96"}, {"en": "173.92", "hi": "173.92"}]}, {"id": "physics-semiconductor-electronics_Q289", "difficulty": "olympiad", "question": {"en": "[JEE Main] Sound source (717 Hz) approaches a stationary listener at 41 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 717 Hz ध्वनि स्रोत 41 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "639.84 Hz", "hi": "639.84 Hz"}, {"en": "833.32 Hz", "hi": "833.32 Hz"}, {"en": "815.32 Hz", "hi": "815.32 Hz"}, {"en": "717 Hz", "hi": "717 Hz"}]}, {"id": "physics-semiconductor-electronics_Q290", "difficulty": "olympiad", "question": {"en": "[Olympiad] Block (1 kg) slides on smooth wedge (15 kg, θ = 45°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 15 kg, 45° वेज पर 1 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "0.646 m/s²", "hi": "0.646 m/s²"}, {"en": "7.071 m/s²", "hi": "7.071 m/s²"}, {"en": "0.625 m/s²", "hi": "0.625 m/s²"}, {"en": "0.323 m/s²", "hi": "0.323 m/s²"}]}, {"id": "physics-semiconductor-electronics_Q291", "difficulty": "olympiad", "question": {"en": "[JEE Main/Adv] For Semiconductor Electronics: Materials, Devices and Simple Circuits: if Z = A^2 B^5 / C^2 with % errors 1.8%, 0.6%, 1.7%, maximum % error in Z is:", "hi": "[JEE Main/Adv] अर्धचालक इलेक्ट्रॉनिकी: पदार्थ, युक्तियाँ तथा सरल परिपथ: यदि Z = A^2 B^5 / C^2 में % त्रुटियाँ क्रमशः 1.8%, 0.6%, 1.7% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "4.0%", "hi": "4.0%"}, {"en": "4.1%", "hi": "4.1%"}, {"en": "11.4%", "hi": "11.4%"}, {"en": "10.0%", "hi": "10.0%"}]}, {"id": "physics-semiconductor-electronics_Q292", "difficulty": "olympiad", "question": {"en": "[JEE Adv] A particle is launched at u = 59 m/s at θ = 75° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 59 m/s व θ = 75° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "23.32 m", "hi": "23.32 m"}, {"en": "11.66 m", "hi": "11.66 m"}, {"en": "348.1 m", "hi": "348.1 m"}, {"en": "46.64 m", "hi": "46.64 m"}]}, {"id": "physics-semiconductor-electronics_Q293", "difficulty": "olympiad", "question": {"en": "[JEE Main] Masses 13 kg and 39 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 13 kg व 39 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "207.0 N", "hi": "207.0 N"}, {"en": "260 N", "hi": "260 N"}, {"en": "130 N", "hi": "130 N"}, {"en": "195.0 N", "hi": "195.0 N"}]}, {"id": "physics-semiconductor-electronics_Q294", "difficulty": "olympiad", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 23 kg, R = 9 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 23 kg, R = 9 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "2794.5 kg·m²", "hi": "2794.5 kg·m²"}, {"en": "931.5 kg·m²", "hi": "931.5 kg·m²"}, {"en": "2328.75 kg·m²", "hi": "2328.75 kg·m²"}, {"en": "465.75 kg·m²", "hi": "465.75 kg·m²"}]}, {"id": "physics-semiconductor-electronics_Q295", "difficulty": "olympiad", "question": {"en": "[JEE Main] A reversible Carnot engine works between 538 K and 345 K. Its maximum efficiency is:", "hi": "[JEE Main] 538 K व 345 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "64.13%", "hi": "64.13%"}, {"en": "35.87%", "hi": "35.87%"}, {"en": "48.37%", "hi": "48.37%"}, {"en": "26.9%", "hi": "26.9%"}]}, {"id": "physics-semiconductor-electronics_Q296", "difficulty": "olympiad", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 76 Ω, L = 9 H, C = 16 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 76 Ω, L = 9 H, C = 16 μF) का गुणता कारक Q है:"}, "options": [{"en": "19.74", "hi": "19.74"}, {"en": "9.87", "hi": "9.87"}, {"en": "4.93", "hi": "4.93"}, {"en": "24.87", "hi": "24.87"}]}, {"id": "physics-semiconductor-electronics_Q297", "difficulty": "olympiad", "question": {"en": "[JEE Main] Sound source (775 Hz) approaches a stationary listener at 37 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 775 Hz ध्वनि स्रोत 37 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "698.94 Hz", "hi": "698.94 Hz"}, {"en": "869.64 Hz", "hi": "869.64 Hz"}, {"en": "775 Hz", "hi": "775 Hz"}, {"en": "887.64 Hz", "hi": "887.64 Hz"}]}, {"id": "physics-semiconductor-electronics_Q298", "difficulty": "olympiad", "question": {"en": "[Olympiad] Block (5 kg) slides on smooth wedge (8 kg, θ = 45°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 8 kg, 45° वेज पर 5 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "4.762 m/s²", "hi": "4.762 m/s²"}, {"en": "3.846 m/s²", "hi": "3.846 m/s²"}, {"en": "7.071 m/s²", "hi": "7.071 m/s²"}, {"en": "2.381 m/s²", "hi": "2.381 m/s²"}]}, {"id": "physics-semiconductor-electronics_Q299", "difficulty": "olympiad", "question": {"en": "[JEE Main/Adv] For Semiconductor Electronics: Materials, Devices and Simple Circuits: if Z = A^2 B^3 / C^1 with % errors 3.5%, 2.4%, 2.3%, maximum % error in Z is:", "hi": "[JEE Main/Adv] अर्धचालक इलेक्ट्रॉनिकी: पदार्थ, युक्तियाँ तथा सरल परिपथ: यदि Z = A^2 B^3 / C^1 में % त्रुटियाँ क्रमशः 3.5%, 2.4%, 2.3% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "17.9%", "hi": "17.9%"}, {"en": "8.2%", "hi": "8.2%"}, {"en": "16.5%", "hi": "16.5%"}, {"en": "2.1%", "hi": "2.1%"}]}, {"id": "physics-semiconductor-electronics_Q300", "difficulty": "olympiad", "question": {"en": "[JEE Adv] A particle is launched at u = 17 m/s at θ = 15° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 17 m/s व θ = 15° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "13.48 m", "hi": "13.48 m"}, {"en": "53.92 m", "hi": "53.92 m"}, {"en": "28.9 m", "hi": "28.9 m"}, {"en": "26.96 m", "hi": "26.96 m"}]}], "answerKeys": {"physics-semiconductor-electronics_Q001": {"correctOption": 2, "explanation": {"en": "v_top = 42 cos15°, R = v_top²/g = 164.58 m.", "hi": "R = (u cos15°)²/g = 164.58 m।"}, "steps": {"en": ["At peak, v = 42 cos15°.", "R = v²/10 = 164.58 m."], "hi": ["शीर्ष पर v = 42 cos15°।", "R = 164.58 m।"]}}, "physics-semiconductor-electronics_Q002": {"correctOption": 2, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 232.94 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 232.94 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 232.94 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 232.94 N।"]}}, "physics-semiconductor-electronics_Q003": {"correctOption": 2, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 1625.0 kg·m².", "hi": "I = 1.25 MR² = 1625.0 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 1625.0 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 1625.0 kg·m²।"]}}, "physics-semiconductor-electronics_Q004": {"correctOption": 1, "explanation": {"en": "η = (1 − 213/741)×100% = 71.26%.", "hi": "η = (1 − 213/741)×100% = 71.26%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 71.26%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 71.26%।"]}}, "physics-semiconductor-electronics_Q005": {"correctOption": 1, "explanation": {"en": "Q = (1/R)√(L/C) = 8.95.", "hi": "Q = (1/R)√(L/C) = 8.95।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 8.95."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 8.95।"]}}, "physics-semiconductor-electronics_Q006": {"correctOption": 2, "explanation": {"en": "f′ = f·v/(v − v_s) = 595.3 Hz.", "hi": "f′ = 595.3 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 595.3 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 595.3 Hz।"]}}, "physics-semiconductor-electronics_Q007": {"correctOption": 2, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 0.37 m/s².", "hi": "a_w = 0.37 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 0.37 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 0.37 m/s²।"]}}, "physics-semiconductor-electronics_Q008": {"correctOption": 2, "explanation": {"en": "ΔZ/Z = 2(2.5%) + 5(3.0%) + 3(2.6%) = 27.8%.", "hi": "ΔZ/Z = 27.8%।"}, "steps": {"en": ["Sum weighted % errors: 2(2.5)+5(3.0)+3(2.6).", "Total = 27.8%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 27.8%।"]}}, "physics-semiconductor-electronics_Q009": {"correctOption": 1, "explanation": {"en": "v_top = 52 cos15°, R = v_top²/g = 252.29 m.", "hi": "R = (u cos15°)²/g = 252.29 m।"}, "steps": {"en": ["At peak, v = 52 cos15°.", "R = v²/10 = 252.29 m."], "hi": ["शीर्ष पर v = 52 cos15°।", "R = 252.29 m।"]}}, "physics-semiconductor-electronics_Q010": {"correctOption": 1, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 215.09 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 215.09 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 215.09 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 215.09 N।"]}}, "physics-semiconductor-electronics_Q011": {"correctOption": 3, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 218.75 kg·m².", "hi": "I = 1.25 MR² = 218.75 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 218.75 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 218.75 kg·m²।"]}}, "physics-semiconductor-electronics_Q012": {"correctOption": 1, "explanation": {"en": "η = (1 − 294/953)×100% = 69.15%.", "hi": "η = (1 − 294/953)×100% = 69.15%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 69.15%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 69.15%।"]}}, "physics-semiconductor-electronics_Q013": {"correctOption": 0, "explanation": {"en": "Q = (1/R)√(L/C) = 94.28.", "hi": "Q = (1/R)√(L/C) = 94.28।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 94.28."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 94.28।"]}}, "physics-semiconductor-electronics_Q014": {"correctOption": 1, "explanation": {"en": "f′ = f·v/(v − v_s) = 382.33 Hz.", "hi": "f′ = 382.33 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 382.33 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 382.33 Hz।"]}}, "physics-semiconductor-electronics_Q015": {"correctOption": 0, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 1.019 m/s².", "hi": "a_w = 1.019 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 1.019 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 1.019 m/s²।"]}}, "physics-semiconductor-electronics_Q016": {"correctOption": 1, "explanation": {"en": "ΔZ/Z = 5(1.1%) + 5(1.6%) + 4(0.5%) = 15.5%.", "hi": "ΔZ/Z = 15.5%।"}, "steps": {"en": ["Sum weighted % errors: 5(1.1)+5(1.6)+4(0.5).", "Total = 15.5%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 15.5%।"]}}, "physics-semiconductor-electronics_Q017": {"correctOption": 1, "explanation": {"en": "v_top = 43 cos45°, R = v_top²/g = 92.45 m.", "hi": "R = (u cos45°)²/g = 92.45 m।"}, "steps": {"en": ["At peak, v = 43 cos45°.", "R = v²/10 = 92.45 m."], "hi": ["शीर्ष पर v = 43 cos45°।", "R = 92.45 m।"]}}, "physics-semiconductor-electronics_Q018": {"correctOption": 3, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 96.77 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 96.77 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 96.77 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 96.77 N।"]}}, "physics-semiconductor-electronics_Q019": {"correctOption": 1, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 2531.25 kg·m².", "hi": "I = 1.25 MR² = 2531.25 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 2531.25 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 2531.25 kg·m²।"]}}, "physics-semiconductor-electronics_Q020": {"correctOption": 0, "explanation": {"en": "η = (1 − 281/686)×100% = 59.04%.", "hi": "η = (1 − 281/686)×100% = 59.04%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 59.04%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 59.04%।"]}}, "physics-semiconductor-electronics_Q021": {"correctOption": 2, "explanation": {"en": "Q = (1/R)√(L/C) = 11.16.", "hi": "Q = (1/R)√(L/C) = 11.16।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 11.16."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 11.16।"]}}, "physics-semiconductor-electronics_Q022": {"correctOption": 3, "explanation": {"en": "f′ = f·v/(v − v_s) = 822.73 Hz.", "hi": "f′ = 822.73 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 822.73 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 822.73 Hz।"]}}, "physics-semiconductor-electronics_Q023": {"correctOption": 2, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 2.727 m/s².", "hi": "a_w = 2.727 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 2.727 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 2.727 m/s²।"]}}, "physics-semiconductor-electronics_Q024": {"correctOption": 1, "explanation": {"en": "ΔZ/Z = 5(0.3%) + 5(1.1%) + 4(1.8%) = 14.2%.", "hi": "ΔZ/Z = 14.2%।"}, "steps": {"en": ["Sum weighted % errors: 5(0.3)+5(1.1)+4(1.8).", "Total = 14.2%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 14.2%।"]}}, "physics-semiconductor-electronics_Q025": {"correctOption": 3, "explanation": {"en": "v_top = 55 cos15°, R = v_top²/g = 282.24 m.", "hi": "R = (u cos15°)²/g = 282.24 m।"}, "steps": {"en": ["At peak, v = 55 cos15°.", "R = v²/10 = 282.24 m."], "hi": ["शीर्ष पर v = 55 cos15°।", "R = 282.24 m।"]}}, "physics-semiconductor-electronics_Q026": {"correctOption": 1, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 223.4 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 223.4 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 223.4 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 223.4 N।"]}}, "physics-semiconductor-electronics_Q027": {"correctOption": 3, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 120.0 kg·m².", "hi": "I = 1.25 MR² = 120.0 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 120.0 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 120.0 kg·m²।"]}}, "physics-semiconductor-electronics_Q028": {"correctOption": 0, "explanation": {"en": "η = (1 − 212/1116)×100% = 81.0%.", "hi": "η = (1 − 212/1116)×100% = 81.0%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 81.0%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 81.0%।"]}}, "physics-semiconductor-electronics_Q029": {"correctOption": 1, "explanation": {"en": "Q = (1/R)√(L/C) = 33.29.", "hi": "Q = (1/R)√(L/C) = 33.29।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 33.29."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 33.29।"]}}, "physics-semiconductor-electronics_Q030": {"correctOption": 2, "explanation": {"en": "f′ = f·v/(v − v_s) = 699.2 Hz.", "hi": "f′ = 699.2 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 699.2 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 699.2 Hz।"]}}, "physics-semiconductor-electronics_Q031": {"correctOption": 3, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 0.896 m/s².", "hi": "a_w = 0.896 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 0.896 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 0.896 m/s²।"]}}, "physics-semiconductor-electronics_Q032": {"correctOption": 1, "explanation": {"en": "ΔZ/Z = 6(3.0%) + 4(1.0%) + 3(0.9%) = 24.7%.", "hi": "ΔZ/Z = 24.7%।"}, "steps": {"en": ["Sum weighted % errors: 6(3.0)+4(1.0)+3(0.9).", "Total = 24.7%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 24.7%।"]}}, "physics-semiconductor-electronics_Q033": {"correctOption": 3, "explanation": {"en": "v_top = 60 cos60°, R = v_top²/g = 90.0 m.", "hi": "R = (u cos60°)²/g = 90.0 m।"}, "steps": {"en": ["At peak, v = 60 cos60°.", "R = v²/10 = 90.0 m."], "hi": ["शीर्ष पर v = 60 cos60°।", "R = 90.0 m।"]}}, "physics-semiconductor-electronics_Q034": {"correctOption": 2, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 89.36 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 89.36 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 89.36 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 89.36 N।"]}}, "physics-semiconductor-electronics_Q035": {"correctOption": 3, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 18.75 kg·m².", "hi": "I = 1.25 MR² = 18.75 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 18.75 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 18.75 kg·m²।"]}}, "physics-semiconductor-electronics_Q036": {"correctOption": 2, "explanation": {"en": "η = (1 − 393/597)×100% = 34.17%.", "hi": "η = (1 − 393/597)×100% = 34.17%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 34.17%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 34.17%।"]}}, "physics-semiconductor-electronics_Q037": {"correctOption": 3, "explanation": {"en": "Q = (1/R)√(L/C) = 13.09.", "hi": "Q = (1/R)√(L/C) = 13.09।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 13.09."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 13.09।"]}}, "physics-semiconductor-electronics_Q038": {"correctOption": 0, "explanation": {"en": "f′ = f·v/(v − v_s) = 527.66 Hz.", "hi": "f′ = 527.66 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 527.66 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 527.66 Hz।"]}}, "physics-semiconductor-electronics_Q039": {"correctOption": 0, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 1.429 m/s².", "hi": "a_w = 1.429 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 1.429 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 1.429 m/s²।"]}}, "physics-semiconductor-electronics_Q040": {"correctOption": 1, "explanation": {"en": "ΔZ/Z = 3(2.3%) + 4(3.0%) + 1(1.5%) = 20.4%.", "hi": "ΔZ/Z = 20.4%।"}, "steps": {"en": ["Sum weighted % errors: 3(2.3)+4(3.0)+1(1.5).", "Total = 20.4%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 20.4%।"]}}, "physics-semiconductor-electronics_Q041": {"correctOption": 1, "explanation": {"en": "v_top = 27 cos30°, R = v_top²/g = 54.67 m.", "hi": "R = (u cos30°)²/g = 54.67 m।"}, "steps": {"en": ["At peak, v = 27 cos30°.", "R = v²/10 = 54.67 m."], "hi": ["शीर्ष पर v = 27 cos30°।", "R = 54.67 m।"]}}, "physics-semiconductor-electronics_Q042": {"correctOption": 0, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 72.2 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 72.2 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 72.2 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 72.2 N।"]}}, "physics-semiconductor-electronics_Q043": {"correctOption": 3, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 551.25 kg·m².", "hi": "I = 1.25 MR² = 551.25 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 551.25 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 551.25 kg·m²।"]}}, "physics-semiconductor-electronics_Q044": {"correctOption": 0, "explanation": {"en": "η = (1 − 269/567)×100% = 52.56%.", "hi": "η = (1 − 269/567)×100% = 52.56%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 52.56%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 52.56%।"]}}, "physics-semiconductor-electronics_Q045": {"correctOption": 3, "explanation": {"en": "Q = (1/R)√(L/C) = 4.81.", "hi": "Q = (1/R)√(L/C) = 4.81।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 4.81."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 4.81।"]}}, "physics-semiconductor-electronics_Q046": {"correctOption": 0, "explanation": {"en": "f′ = f·v/(v − v_s) = 1010.29 Hz.", "hi": "f′ = 1010.29 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 1010.29 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 1010.29 Hz।"]}}, "physics-semiconductor-electronics_Q047": {"correctOption": 1, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 0.591 m/s².", "hi": "a_w = 0.591 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 0.591 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 0.591 m/s²।"]}}, "physics-semiconductor-electronics_Q048": {"correctOption": 1, "explanation": {"en": "ΔZ/Z = 1(3.1%) + 1(3.2%) + 1(0.6%) = 6.9%.", "hi": "ΔZ/Z = 6.9%।"}, "steps": {"en": ["Sum weighted % errors: 1(3.1)+1(3.2)+1(0.6).", "Total = 6.9%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 6.9%।"]}}, "physics-semiconductor-electronics_Q049": {"correctOption": 3, "explanation": {"en": "v_top = 33 cos15°, R = v_top²/g = 101.61 m.", "hi": "R = (u cos15°)²/g = 101.61 m।"}, "steps": {"en": ["At peak, v = 33 cos15°.", "R = v²/10 = 101.61 m."], "hi": ["शीर्ष पर v = 33 cos15°।", "R = 101.61 m।"]}}, "physics-semiconductor-electronics_Q050": {"correctOption": 0, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 52.8 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 52.8 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 52.8 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 52.8 N।"]}}, "physics-semiconductor-electronics_Q051": {"correctOption": 2, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 110.0 kg·m².", "hi": "I = 1.25 MR² = 110.0 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 110.0 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 110.0 kg·m²।"]}}, "physics-semiconductor-electronics_Q052": {"correctOption": 1, "explanation": {"en": "η = (1 − 281/1123)×100% = 74.98%.", "hi": "η = (1 − 281/1123)×100% = 74.98%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 74.98%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 74.98%।"]}}, "physics-semiconductor-electronics_Q053": {"correctOption": 0, "explanation": {"en": "Q = (1/R)√(L/C) = 23.39.", "hi": "Q = (1/R)√(L/C) = 23.39।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 23.39."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 23.39।"]}}, "physics-semiconductor-electronics_Q054": {"correctOption": 2, "explanation": {"en": "f′ = f·v/(v − v_s) = 421.8 Hz.", "hi": "f′ = 421.8 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 421.8 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 421.8 Hz।"]}}, "physics-semiconductor-electronics_Q055": {"correctOption": 3, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 0.315 m/s².", "hi": "a_w = 0.315 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 0.315 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 0.315 m/s²।"]}}, "physics-semiconductor-electronics_Q056": {"correctOption": 1, "explanation": {"en": "ΔZ/Z = 2(2.6%) + 2(1.6%) + 2(3.0%) = 14.4%.", "hi": "ΔZ/Z = 14.4%।"}, "steps": {"en": ["Sum weighted % errors: 2(2.6)+2(1.6)+2(3.0).", "Total = 14.4%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 14.4%।"]}}, "physics-semiconductor-electronics_Q057": {"correctOption": 3, "explanation": {"en": "v_top = 42 cos60°, R = v_top²/g = 44.1 m.", "hi": "R = (u cos60°)²/g = 44.1 m।"}, "steps": {"en": ["At peak, v = 42 cos60°.", "R = v²/10 = 44.1 m."], "hi": ["शीर्ष पर v = 42 cos60°।", "R = 44.1 m।"]}}, "physics-semiconductor-electronics_Q058": {"correctOption": 2, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 164.21 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 164.21 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 164.21 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 164.21 N।"]}}, "physics-semiconductor-electronics_Q059": {"correctOption": 1, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 1966.25 kg·m².", "hi": "I = 1.25 MR² = 1966.25 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 1966.25 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 1966.25 kg·m²।"]}}, "physics-semiconductor-electronics_Q060": {"correctOption": 0, "explanation": {"en": "η = (1 − 321/905)×100% = 64.53%.", "hi": "η = (1 − 321/905)×100% = 64.53%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 64.53%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 64.53%।"]}}, "physics-semiconductor-electronics_Q061": {"correctOption": 1, "explanation": {"en": "Q = (1/R)√(L/C) = 25.94.", "hi": "Q = (1/R)√(L/C) = 25.94।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 25.94."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 25.94।"]}}, "physics-semiconductor-electronics_Q062": {"correctOption": 0, "explanation": {"en": "f′ = f·v/(v − v_s) = 1218.55 Hz.", "hi": "f′ = 1218.55 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 1218.55 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 1218.55 Hz।"]}}, "physics-semiconductor-electronics_Q063": {"correctOption": 1, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 1.468 m/s².", "hi": "a_w = 1.468 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 1.468 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 1.468 m/s²।"]}}, "physics-semiconductor-electronics_Q064": {"correctOption": 3, "explanation": {"en": "ΔZ/Z = 4(1.5%) + 1(2.5%) + 2(2.8%) = 14.1%.", "hi": "ΔZ/Z = 14.1%।"}, "steps": {"en": ["Sum weighted % errors: 4(1.5)+1(2.5)+2(2.8).", "Total = 14.1%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 14.1%।"]}}, "physics-semiconductor-electronics_Q065": {"correctOption": 2, "explanation": {"en": "v_top = 28 cos45°, R = v_top²/g = 39.2 m.", "hi": "R = (u cos45°)²/g = 39.2 m।"}, "steps": {"en": ["At peak, v = 28 cos45°.", "R = v²/10 = 39.2 m."], "hi": ["शीर्ष पर v = 28 cos45°।", "R = 39.2 m।"]}}, "physics-semiconductor-electronics_Q066": {"correctOption": 1, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 255.48 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 255.48 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 255.48 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 255.48 N।"]}}, "physics-semiconductor-electronics_Q067": {"correctOption": 3, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 453.75 kg·m².", "hi": "I = 1.25 MR² = 453.75 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 453.75 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 453.75 kg·m²।"]}}, "physics-semiconductor-electronics_Q068": {"correctOption": 0, "explanation": {"en": "η = (1 − 278/904)×100% = 69.25%.", "hi": "η = (1 − 278/904)×100% = 69.25%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 69.25%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 69.25%।"]}}, "physics-semiconductor-electronics_Q069": {"correctOption": 2, "explanation": {"en": "Q = (1/R)√(L/C) = 46.15.", "hi": "Q = (1/R)√(L/C) = 46.15।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 46.15."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 46.15।"]}}, "physics-semiconductor-electronics_Q070": {"correctOption": 1, "explanation": {"en": "f′ = f·v/(v − v_s) = 324.29 Hz.", "hi": "f′ = 324.29 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 324.29 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 324.29 Hz।"]}}, "physics-semiconductor-electronics_Q071": {"correctOption": 2, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 1.429 m/s².", "hi": "a_w = 1.429 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 1.429 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 1.429 m/s²।"]}}, "physics-semiconductor-electronics_Q072": {"correctOption": 1, "explanation": {"en": "ΔZ/Z = 5(0.8%) + 2(2.9%) + 1(2.1%) = 11.9%.", "hi": "ΔZ/Z = 11.9%।"}, "steps": {"en": ["Sum weighted % errors: 5(0.8)+2(2.9)+1(2.1).", "Total = 11.9%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 11.9%।"]}}, "physics-semiconductor-electronics_Q073": {"correctOption": 2, "explanation": {"en": "v_top = 35 cos75°, R = v_top²/g = 8.21 m.", "hi": "R = (u cos75°)²/g = 8.21 m।"}, "steps": {"en": ["At peak, v = 35 cos75°.", "R = v²/10 = 8.21 m."], "hi": ["शीर्ष पर v = 35 cos75°।", "R = 8.21 m।"]}}, "physics-semiconductor-electronics_Q074": {"correctOption": 0, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 149.43 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 149.43 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 149.43 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 149.43 N।"]}}, "physics-semiconductor-electronics_Q075": {"correctOption": 0, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 360.0 kg·m².", "hi": "I = 1.25 MR² = 360.0 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 360.0 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 360.0 kg·m²।"]}}, "physics-semiconductor-electronics_Q076": {"correctOption": 3, "explanation": {"en": "η = (1 − 329/590)×100% = 44.24%.", "hi": "η = (1 − 329/590)×100% = 44.24%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 44.24%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 44.24%।"]}}, "physics-semiconductor-electronics_Q077": {"correctOption": 2, "explanation": {"en": "Q = (1/R)√(L/C) = 27.4.", "hi": "Q = (1/R)√(L/C) = 27.4।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 27.4."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 27.4।"]}}, "physics-semiconductor-electronics_Q078": {"correctOption": 3, "explanation": {"en": "f′ = f·v/(v − v_s) = 464.42 Hz.", "hi": "f′ = 464.42 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 464.42 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 464.42 Hz।"]}}, "physics-semiconductor-electronics_Q079": {"correctOption": 1, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 2.308 m/s².", "hi": "a_w = 2.308 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 2.308 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 2.308 m/s²।"]}}, "physics-semiconductor-electronics_Q080": {"correctOption": 2, "explanation": {"en": "ΔZ/Z = 5(2.4%) + 1(0.8%) + 3(3.4%) = 23.0%.", "hi": "ΔZ/Z = 23.0%।"}, "steps": {"en": ["Sum weighted % errors: 5(2.4)+1(0.8)+3(3.4).", "Total = 23.0%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 23.0%।"]}}, "physics-semiconductor-electronics_Q081": {"correctOption": 3, "explanation": {"en": "v_top = 42 cos53°, R = v_top²/g = 63.89 m.", "hi": "R = (u cos53°)²/g = 63.89 m।"}, "steps": {"en": ["At peak, v = 42 cos53°.", "R = v²/10 = 63.89 m."], "hi": ["शीर्ष पर v = 42 cos53°।", "R = 63.89 m।"]}}, "physics-semiconductor-electronics_Q082": {"correctOption": 1, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 68.15 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 68.15 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 68.15 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 68.15 N।"]}}, "physics-semiconductor-electronics_Q083": {"correctOption": 1, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 625.0 kg·m².", "hi": "I = 1.25 MR² = 625.0 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 625.0 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 625.0 kg·m²।"]}}, "physics-semiconductor-electronics_Q084": {"correctOption": 1, "explanation": {"en": "η = (1 − 329/898)×100% = 63.36%.", "hi": "η = (1 − 329/898)×100% = 63.36%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 63.36%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 63.36%।"]}}, "physics-semiconductor-electronics_Q085": {"correctOption": 3, "explanation": {"en": "Q = (1/R)√(L/C) = 10.71.", "hi": "Q = (1/R)√(L/C) = 10.71।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 10.71."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 10.71।"]}}, "physics-semiconductor-electronics_Q086": {"correctOption": 2, "explanation": {"en": "f′ = f·v/(v − v_s) = 1058.58 Hz.", "hi": "f′ = 1058.58 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 1058.58 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 1058.58 Hz।"]}}, "physics-semiconductor-electronics_Q087": {"correctOption": 0, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 2.0 m/s².", "hi": "a_w = 2.0 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 2.0 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 2.0 m/s²।"]}}, "physics-semiconductor-electronics_Q088": {"correctOption": 1, "explanation": {"en": "ΔZ/Z = 5(3.1%) + 2(0.4%) + 3(3.2%) = 25.9%.", "hi": "ΔZ/Z = 25.9%।"}, "steps": {"en": ["Sum weighted % errors: 5(3.1)+2(0.4)+3(3.2).", "Total = 25.9%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 25.9%।"]}}, "physics-semiconductor-electronics_Q089": {"correctOption": 0, "explanation": {"en": "v_top = 12 cos37°, R = v_top²/g = 9.18 m.", "hi": "R = (u cos37°)²/g = 9.18 m।"}, "steps": {"en": ["At peak, v = 12 cos37°.", "R = v²/10 = 9.18 m."], "hi": ["शीर्ष पर v = 12 cos37°।", "R = 9.18 m।"]}}, "physics-semiconductor-electronics_Q090": {"correctOption": 0, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 71.11 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 71.11 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 71.11 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 71.11 N।"]}}, "physics-semiconductor-electronics_Q091": {"correctOption": 3, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 100.0 kg·m².", "hi": "I = 1.25 MR² = 100.0 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 100.0 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 100.0 kg·m²।"]}}, "physics-semiconductor-electronics_Q092": {"correctOption": 0, "explanation": {"en": "η = (1 − 388/1170)×100% = 66.84%.", "hi": "η = (1 − 388/1170)×100% = 66.84%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 66.84%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 66.84%।"]}}, "physics-semiconductor-electronics_Q093": {"correctOption": 1, "explanation": {"en": "Q = (1/R)√(L/C) = 82.68.", "hi": "Q = (1/R)√(L/C) = 82.68।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 82.68."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 82.68।"]}}, "physics-semiconductor-electronics_Q094": {"correctOption": 3, "explanation": {"en": "f′ = f·v/(v − v_s) = 921.16 Hz.", "hi": "f′ = 921.16 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 921.16 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 921.16 Hz।"]}}, "physics-semiconductor-electronics_Q095": {"correctOption": 3, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 2.474 m/s².", "hi": "a_w = 2.474 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 2.474 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 2.474 m/s²।"]}}, "physics-semiconductor-electronics_Q096": {"correctOption": 3, "explanation": {"en": "ΔZ/Z = 6(1.3%) + 5(0.4%) + 1(3.3%) = 13.1%.", "hi": "ΔZ/Z = 13.1%।"}, "steps": {"en": ["Sum weighted % errors: 6(1.3)+5(0.4)+1(3.3).", "Total = 13.1%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 13.1%।"]}}, "physics-semiconductor-electronics_Q097": {"correctOption": 3, "explanation": {"en": "v_top = 42 cos37°, R = v_top²/g = 112.51 m.", "hi": "R = (u cos37°)²/g = 112.51 m।"}, "steps": {"en": ["At peak, v = 42 cos37°.", "R = v²/10 = 112.51 m."], "hi": ["शीर्ष पर v = 42 cos37°।", "R = 112.51 m।"]}}, "physics-semiconductor-electronics_Q098": {"correctOption": 3, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 70.3 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 70.3 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 70.3 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 70.3 N।"]}}, "physics-semiconductor-electronics_Q099": {"correctOption": 2, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 5.0 kg·m².", "hi": "I = 1.25 MR² = 5.0 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 5.0 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 5.0 kg·m²।"]}}, "physics-semiconductor-electronics_Q100": {"correctOption": 2, "explanation": {"en": "η = (1 − 296/1035)×100% = 71.4%.", "hi": "η = (1 − 296/1035)×100% = 71.4%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 71.4%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 71.4%।"]}}, "physics-semiconductor-electronics_Q101": {"correctOption": 3, "explanation": {"en": "Q = (1/R)√(L/C) = 11.39.", "hi": "Q = (1/R)√(L/C) = 11.39।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 11.39."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 11.39।"]}}, "physics-semiconductor-electronics_Q102": {"correctOption": 0, "explanation": {"en": "f′ = f·v/(v − v_s) = 821.58 Hz.", "hi": "f′ = 821.58 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 821.58 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 821.58 Hz।"]}}, "physics-semiconductor-electronics_Q103": {"correctOption": 0, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 0.909 m/s².", "hi": "a_w = 0.909 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 0.909 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 0.909 m/s²।"]}}, "physics-semiconductor-electronics_Q104": {"correctOption": 3, "explanation": {"en": "ΔZ/Z = 4(1.3%) + 4(3.5%) + 2(0.9%) = 21.0%.", "hi": "ΔZ/Z = 21.0%।"}, "steps": {"en": ["Sum weighted % errors: 4(1.3)+4(3.5)+2(0.9).", "Total = 21.0%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 21.0%।"]}}, "physics-semiconductor-electronics_Q105": {"correctOption": 3, "explanation": {"en": "v_top = 48 cos30°, R = v_top²/g = 172.8 m.", "hi": "R = (u cos30°)²/g = 172.8 m।"}, "steps": {"en": ["At peak, v = 48 cos30°.", "R = v²/10 = 172.8 m."], "hi": ["शीर्ष पर v = 48 cos30°।", "R = 172.8 m।"]}}, "physics-semiconductor-electronics_Q106": {"correctOption": 0, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 191.79 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 191.79 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 191.79 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 191.79 N।"]}}, "physics-semiconductor-electronics_Q107": {"correctOption": 2, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 40.0 kg·m².", "hi": "I = 1.25 MR² = 40.0 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 40.0 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 40.0 kg·m²।"]}}, "physics-semiconductor-electronics_Q108": {"correctOption": 2, "explanation": {"en": "η = (1 − 223/682)×100% = 67.3%.", "hi": "η = (1 − 223/682)×100% = 67.3%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 67.3%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 67.3%।"]}}, "physics-semiconductor-electronics_Q109": {"correctOption": 2, "explanation": {"en": "Q = (1/R)√(L/C) = 8.28.", "hi": "Q = (1/R)√(L/C) = 8.28।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 8.28."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 8.28।"]}}, "physics-semiconductor-electronics_Q110": {"correctOption": 1, "explanation": {"en": "f′ = f·v/(v − v_s) = 722.35 Hz.", "hi": "f′ = 722.35 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 722.35 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 722.35 Hz।"]}}, "physics-semiconductor-electronics_Q111": {"correctOption": 0, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 8.66 m/s².", "hi": "a_w = 8.66 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 8.66 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 8.66 m/s²।"]}}, "physics-semiconductor-electronics_Q112": {"correctOption": 2, "explanation": {"en": "ΔZ/Z = 3(1.8%) + 1(1.4%) + 1(1.1%) = 7.9%.", "hi": "ΔZ/Z = 7.9%।"}, "steps": {"en": ["Sum weighted % errors: 3(1.8)+1(1.4)+1(1.1).", "Total = 7.9%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 7.9%।"]}}, "physics-semiconductor-electronics_Q113": {"correctOption": 0, "explanation": {"en": "v_top = 17 cos53°, R = v_top²/g = 10.47 m.", "hi": "R = (u cos53°)²/g = 10.47 m।"}, "steps": {"en": ["At peak, v = 17 cos53°.", "R = v²/10 = 10.47 m."], "hi": ["शीर्ष पर v = 17 cos53°।", "R = 10.47 m।"]}}, "physics-semiconductor-electronics_Q114": {"correctOption": 0, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 169.58 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 169.58 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 169.58 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 169.58 N।"]}}, "physics-semiconductor-electronics_Q115": {"correctOption": 1, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 2250.0 kg·m².", "hi": "I = 1.25 MR² = 2250.0 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 2250.0 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 2250.0 kg·m²।"]}}, "physics-semiconductor-electronics_Q116": {"correctOption": 1, "explanation": {"en": "η = (1 − 352/802)×100% = 56.11%.", "hi": "η = (1 − 352/802)×100% = 56.11%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 56.11%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 56.11%।"]}}, "physics-semiconductor-electronics_Q117": {"correctOption": 0, "explanation": {"en": "Q = (1/R)√(L/C) = 19.28.", "hi": "Q = (1/R)√(L/C) = 19.28।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 19.28."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 19.28।"]}}, "physics-semiconductor-electronics_Q118": {"correctOption": 2, "explanation": {"en": "f′ = f·v/(v − v_s) = 800.13 Hz.", "hi": "f′ = 800.13 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 800.13 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 800.13 Hz।"]}}, "physics-semiconductor-electronics_Q119": {"correctOption": 3, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 1.52 m/s².", "hi": "a_w = 1.52 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 1.52 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 1.52 m/s²।"]}}, "physics-semiconductor-electronics_Q120": {"correctOption": 0, "explanation": {"en": "ΔZ/Z = 4(1.8%) + 1(2.2%) + 3(3.4%) = 19.6%.", "hi": "ΔZ/Z = 19.6%।"}, "steps": {"en": ["Sum weighted % errors: 4(1.8)+1(2.2)+3(3.4).", "Total = 19.6%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 19.6%।"]}}, "physics-semiconductor-electronics_Q121": {"correctOption": 3, "explanation": {"en": "v_top = 54 cos30°, R = v_top²/g = 218.7 m.", "hi": "R = (u cos30°)²/g = 218.7 m।"}, "steps": {"en": ["At peak, v = 54 cos30°.", "R = v²/10 = 218.7 m."], "hi": ["शीर्ष पर v = 54 cos30°।", "R = 218.7 m।"]}}, "physics-semiconductor-electronics_Q122": {"correctOption": 1, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 147.6 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 147.6 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 147.6 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 147.6 N।"]}}, "physics-semiconductor-electronics_Q123": {"correctOption": 1, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 156.25 kg·m².", "hi": "I = 1.25 MR² = 156.25 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 156.25 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 156.25 kg·m²।"]}}, "physics-semiconductor-electronics_Q124": {"correctOption": 1, "explanation": {"en": "η = (1 − 386/688)×100% = 43.9%.", "hi": "η = (1 − 386/688)×100% = 43.9%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 43.9%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 43.9%।"]}}, "physics-semiconductor-electronics_Q125": {"correctOption": 2, "explanation": {"en": "Q = (1/R)√(L/C) = 16.67.", "hi": "Q = (1/R)√(L/C) = 16.67।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 16.67."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 16.67।"]}}, "physics-semiconductor-electronics_Q126": {"correctOption": 1, "explanation": {"en": "f′ = f·v/(v − v_s) = 386.64 Hz.", "hi": "f′ = 386.64 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 386.64 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 386.64 Hz।"]}}, "physics-semiconductor-electronics_Q127": {"correctOption": 0, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 0.284 m/s².", "hi": "a_w = 0.284 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 0.284 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 0.284 m/s²।"]}}, "physics-semiconductor-electronics_Q128": {"correctOption": 2, "explanation": {"en": "ΔZ/Z = 3(1.2%) + 2(1.2%) + 3(1.2%) = 9.6%.", "hi": "ΔZ/Z = 9.6%।"}, "steps": {"en": ["Sum weighted % errors: 3(1.2)+2(1.2)+3(1.2).", "Total = 9.6%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 9.6%।"]}}, "physics-semiconductor-electronics_Q129": {"correctOption": 1, "explanation": {"en": "v_top = 51 cos15°, R = v_top²/g = 242.68 m.", "hi": "R = (u cos15°)²/g = 242.68 m।"}, "steps": {"en": ["At peak, v = 51 cos15°.", "R = v²/10 = 242.68 m."], "hi": ["शीर्ष पर v = 51 cos15°।", "R = 242.68 m।"]}}, "physics-semiconductor-electronics_Q130": {"correctOption": 0, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 230.18 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 230.18 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 230.18 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 230.18 N।"]}}, "physics-semiconductor-electronics_Q131": {"correctOption": 1, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 60.0 kg·m².", "hi": "I = 1.25 MR² = 60.0 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 60.0 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 60.0 kg·m²।"]}}, "physics-semiconductor-electronics_Q132": {"correctOption": 3, "explanation": {"en": "η = (1 − 332/837)×100% = 60.33%.", "hi": "η = (1 − 332/837)×100% = 60.33%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 60.33%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 60.33%।"]}}, "physics-semiconductor-electronics_Q133": {"correctOption": 2, "explanation": {"en": "Q = (1/R)√(L/C) = 39.28.", "hi": "Q = (1/R)√(L/C) = 39.28।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 39.28."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 39.28।"]}}, "physics-semiconductor-electronics_Q134": {"correctOption": 3, "explanation": {"en": "f′ = f·v/(v − v_s) = 602.83 Hz.", "hi": "f′ = 602.83 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 602.83 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 602.83 Hz।"]}}, "physics-semiconductor-electronics_Q135": {"correctOption": 3, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 1.579 m/s².", "hi": "a_w = 1.579 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 1.579 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 1.579 m/s²।"]}}, "physics-semiconductor-electronics_Q136": {"correctOption": 3, "explanation": {"en": "ΔZ/Z = 6(1.3%) + 5(0.9%) + 3(0.8%) = 14.7%.", "hi": "ΔZ/Z = 14.7%।"}, "steps": {"en": ["Sum weighted % errors: 6(1.3)+5(0.9)+3(0.8).", "Total = 14.7%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 14.7%।"]}}, "physics-semiconductor-electronics_Q137": {"correctOption": 3, "explanation": {"en": "v_top = 64 cos60°, R = v_top²/g = 102.4 m.", "hi": "R = (u cos60°)²/g = 102.4 m।"}, "steps": {"en": ["At peak, v = 64 cos60°.", "R = v²/10 = 102.4 m."], "hi": ["शीर्ष पर v = 64 cos60°।", "R = 102.4 m।"]}}, "physics-semiconductor-electronics_Q138": {"correctOption": 1, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 53.08 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 53.08 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 53.08 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 53.08 N।"]}}, "physics-semiconductor-electronics_Q139": {"correctOption": 0, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 1408.75 kg·m².", "hi": "I = 1.25 MR² = 1408.75 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 1408.75 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 1408.75 kg·m²।"]}}, "physics-semiconductor-electronics_Q140": {"correctOption": 3, "explanation": {"en": "η = (1 − 222/808)×100% = 72.52%.", "hi": "η = (1 − 222/808)×100% = 72.52%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 72.52%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 72.52%।"]}}, "physics-semiconductor-electronics_Q141": {"correctOption": 0, "explanation": {"en": "Q = (1/R)√(L/C) = 45.45.", "hi": "Q = (1/R)√(L/C) = 45.45।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 45.45."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 45.45।"]}}, "physics-semiconductor-electronics_Q142": {"correctOption": 3, "explanation": {"en": "f′ = f·v/(v − v_s) = 656.93 Hz.", "hi": "f′ = 656.93 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 656.93 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 656.93 Hz।"]}}, "physics-semiconductor-electronics_Q143": {"correctOption": 1, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 1.237 m/s².", "hi": "a_w = 1.237 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 1.237 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 1.237 m/s²।"]}}, "physics-semiconductor-electronics_Q144": {"correctOption": 2, "explanation": {"en": "ΔZ/Z = 4(0.9%) + 1(2.9%) + 2(3.0%) = 12.5%.", "hi": "ΔZ/Z = 12.5%।"}, "steps": {"en": ["Sum weighted % errors: 4(0.9)+1(2.9)+2(3.0).", "Total = 12.5%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 12.5%।"]}}, "physics-semiconductor-electronics_Q145": {"correctOption": 0, "explanation": {"en": "v_top = 46 cos30°, R = v_top²/g = 158.7 m.", "hi": "R = (u cos30°)²/g = 158.7 m।"}, "steps": {"en": ["At peak, v = 46 cos30°.", "R = v²/10 = 158.7 m."], "hi": ["शीर्ष पर v = 46 cos30°।", "R = 158.7 m।"]}}, "physics-semiconductor-electronics_Q146": {"correctOption": 1, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 183.78 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 183.78 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 183.78 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 183.78 N।"]}}, "physics-semiconductor-electronics_Q147": {"correctOption": 1, "explanation": {"en": "η = (1 − 256/830)×100% = 69.16%.", "hi": "η = (1 − 256/830)×100% = 69.16%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 69.16%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 69.16%।"]}}, "physics-semiconductor-electronics_Q148": {"correctOption": 2, "explanation": {"en": "Q = (1/R)√(L/C) = 31.2.", "hi": "Q = (1/R)√(L/C) = 31.2।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 31.2."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 31.2।"]}}, "physics-semiconductor-electronics_Q149": {"correctOption": 0, "explanation": {"en": "f′ = f·v/(v − v_s) = 584.76 Hz.", "hi": "f′ = 584.76 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 584.76 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 584.76 Hz।"]}}, "physics-semiconductor-electronics_Q150": {"correctOption": 0, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 0.935 m/s².", "hi": "a_w = 0.935 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 0.935 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 0.935 m/s²।"]}}, "physics-semiconductor-electronics_Q151": {"correctOption": 0, "explanation": {"en": "ΔZ/Z = 4(2.8%) + 5(2.7%) + 4(2.5%) = 34.7%.", "hi": "ΔZ/Z = 34.7%।"}, "steps": {"en": ["Sum weighted % errors: 4(2.8)+5(2.7)+4(2.5).", "Total = 34.7%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 34.7%।"]}}, "physics-semiconductor-electronics_Q152": {"correctOption": 0, "explanation": {"en": "v_top = 19 cos53°, R = v_top²/g = 13.07 m.", "hi": "R = (u cos53°)²/g = 13.07 m।"}, "steps": {"en": ["At peak, v = 19 cos53°.", "R = v²/10 = 13.07 m."], "hi": ["शीर्ष पर v = 19 cos53°।", "R = 13.07 m।"]}}, "physics-semiconductor-electronics_Q153": {"correctOption": 0, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 165.0 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 165.0 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 165.0 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 165.0 N।"]}}, "physics-semiconductor-electronics_Q154": {"correctOption": 0, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 1815.0 kg·m².", "hi": "I = 1.25 MR² = 1815.0 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 1815.0 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 1815.0 kg·m²।"]}}, "physics-semiconductor-electronics_Q155": {"correctOption": 1, "explanation": {"en": "η = (1 − 226/970)×100% = 76.7%.", "hi": "η = (1 − 226/970)×100% = 76.7%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 76.7%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 76.7%।"]}}, "physics-semiconductor-electronics_Q156": {"correctOption": 0, "explanation": {"en": "Q = (1/R)√(L/C) = 57.74.", "hi": "Q = (1/R)√(L/C) = 57.74।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 57.74."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 57.74।"]}}, "physics-semiconductor-electronics_Q157": {"correctOption": 1, "explanation": {"en": "f′ = f·v/(v − v_s) = 727.63 Hz.", "hi": "f′ = 727.63 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 727.63 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 727.63 Hz।"]}}, "physics-semiconductor-electronics_Q158": {"correctOption": 2, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 2.078 m/s².", "hi": "a_w = 2.078 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 2.078 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 2.078 m/s²।"]}}, "physics-semiconductor-electronics_Q159": {"correctOption": 2, "explanation": {"en": "ΔZ/Z = 1(1.2%) + 4(2.9%) + 2(1.1%) = 15.0%.", "hi": "ΔZ/Z = 15.0%।"}, "steps": {"en": ["Sum weighted % errors: 1(1.2)+4(2.9)+2(1.1).", "Total = 15.0%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 15.0%।"]}}, "physics-semiconductor-electronics_Q160": {"correctOption": 3, "explanation": {"en": "v_top = 46 cos75°, R = v_top²/g = 14.17 m.", "hi": "R = (u cos75°)²/g = 14.17 m।"}, "steps": {"en": ["At peak, v = 46 cos75°.", "R = v²/10 = 14.17 m."], "hi": ["शीर्ष पर v = 46 cos75°।", "R = 14.17 m।"]}}, "physics-semiconductor-electronics_Q161": {"correctOption": 1, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 154.55 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 154.55 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 154.55 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 154.55 N।"]}}, "physics-semiconductor-electronics_Q162": {"correctOption": 1, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 1620.0 kg·m².", "hi": "I = 1.25 MR² = 1620.0 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 1620.0 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 1620.0 kg·m²।"]}}, "physics-semiconductor-electronics_Q163": {"correctOption": 0, "explanation": {"en": "η = (1 − 241/596)×100% = 59.56%.", "hi": "η = (1 − 241/596)×100% = 59.56%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 59.56%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 59.56%।"]}}, "physics-semiconductor-electronics_Q164": {"correctOption": 2, "explanation": {"en": "Q = (1/R)√(L/C) = 21.43.", "hi": "Q = (1/R)√(L/C) = 21.43।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 21.43."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 21.43।"]}}, "physics-semiconductor-electronics_Q165": {"correctOption": 0, "explanation": {"en": "f′ = f·v/(v − v_s) = 492.3 Hz.", "hi": "f′ = 492.3 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 492.3 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 492.3 Hz।"]}}, "physics-semiconductor-electronics_Q166": {"correctOption": 3, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 1.106 m/s².", "hi": "a_w = 1.106 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 1.106 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 1.106 m/s²।"]}}, "physics-semiconductor-electronics_Q167": {"correctOption": 1, "explanation": {"en": "ΔZ/Z = 1(1.9%) + 3(1.7%) + 2(0.2%) = 7.4%.", "hi": "ΔZ/Z = 7.4%।"}, "steps": {"en": ["Sum weighted % errors: 1(1.9)+3(1.7)+2(0.2).", "Total = 7.4%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 7.4%।"]}}, "physics-semiconductor-electronics_Q168": {"correctOption": 0, "explanation": {"en": "v_top = 11 cos15°, R = v_top²/g = 11.29 m.", "hi": "R = (u cos15°)²/g = 11.29 m।"}, "steps": {"en": ["At peak, v = 11 cos15°.", "R = v²/10 = 11.29 m."], "hi": ["शीर्ष पर v = 11 cos15°।", "R = 11.29 m।"]}}, "physics-semiconductor-electronics_Q169": {"correctOption": 0, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 230.94 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 230.94 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 230.94 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 230.94 N।"]}}, "physics-semiconductor-electronics_Q170": {"correctOption": 2, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 70.0 kg·m².", "hi": "I = 1.25 MR² = 70.0 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 70.0 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 70.0 kg·m²।"]}}, "physics-semiconductor-electronics_Q171": {"correctOption": 3, "explanation": {"en": "η = (1 − 409/1039)×100% = 60.64%.", "hi": "η = (1 − 409/1039)×100% = 60.64%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 60.64%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 60.64%।"]}}, "physics-semiconductor-electronics_Q172": {"correctOption": 2, "explanation": {"en": "Q = (1/R)√(L/C) = 10.61.", "hi": "Q = (1/R)√(L/C) = 10.61।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 10.61."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 10.61।"]}}, "physics-semiconductor-electronics_Q173": {"correctOption": 0, "explanation": {"en": "f′ = f·v/(v − v_s) = 292.24 Hz.", "hi": "f′ = 292.24 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 292.24 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 292.24 Hz।"]}}, "physics-semiconductor-electronics_Q174": {"correctOption": 2, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 1.822 m/s².", "hi": "a_w = 1.822 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 1.822 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 1.822 m/s²।"]}}, "physics-semiconductor-electronics_Q175": {"correctOption": 3, "explanation": {"en": "ΔZ/Z = 3(1.1%) + 3(2.8%) + 3(2.6%) = 19.5%.", "hi": "ΔZ/Z = 19.5%।"}, "steps": {"en": ["Sum weighted % errors: 3(1.1)+3(2.8)+3(2.6).", "Total = 19.5%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 19.5%।"]}}, "physics-semiconductor-electronics_Q176": {"correctOption": 2, "explanation": {"en": "v_top = 64 cos15°, R = v_top²/g = 382.16 m.", "hi": "R = (u cos15°)²/g = 382.16 m।"}, "steps": {"en": ["At peak, v = 64 cos15°.", "R = v²/10 = 382.16 m."], "hi": ["शीर्ष पर v = 64 cos15°।", "R = 382.16 m।"]}}, "physics-semiconductor-electronics_Q177": {"correctOption": 0, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 121.15 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 121.15 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 121.15 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 121.15 N।"]}}, "physics-semiconductor-electronics_Q178": {"correctOption": 3, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 3000.0 kg·m².", "hi": "I = 1.25 MR² = 3000.0 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 3000.0 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 3000.0 kg·m²।"]}}, "physics-semiconductor-electronics_Q179": {"correctOption": 0, "explanation": {"en": "η = (1 − 334/1013)×100% = 67.03%.", "hi": "η = (1 − 334/1013)×100% = 67.03%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 67.03%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 67.03%।"]}}, "physics-semiconductor-electronics_Q180": {"correctOption": 2, "explanation": {"en": "Q = (1/R)√(L/C) = 101.02.", "hi": "Q = (1/R)√(L/C) = 101.02।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 101.02."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 101.02।"]}}, "physics-semiconductor-electronics_Q181": {"correctOption": 3, "explanation": {"en": "f′ = f·v/(v − v_s) = 936.05 Hz.", "hi": "f′ = 936.05 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 936.05 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 936.05 Hz।"]}}, "physics-semiconductor-electronics_Q182": {"correctOption": 2, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 1.925 m/s².", "hi": "a_w = 1.925 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 1.925 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 1.925 m/s²।"]}}, "physics-semiconductor-electronics_Q183": {"correctOption": 2, "explanation": {"en": "ΔZ/Z = 6(0.9%) + 2(0.4%) + 2(3.0%) = 12.2%.", "hi": "ΔZ/Z = 12.2%।"}, "steps": {"en": ["Sum weighted % errors: 6(0.9)+2(0.4)+2(3.0).", "Total = 12.2%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 12.2%।"]}}, "physics-semiconductor-electronics_Q184": {"correctOption": 3, "explanation": {"en": "v_top = 39 cos15°, R = v_top²/g = 141.91 m.", "hi": "R = (u cos15°)²/g = 141.91 m।"}, "steps": {"en": ["At peak, v = 39 cos15°.", "R = v²/10 = 141.91 m."], "hi": ["शीर्ष पर v = 39 cos15°।", "R = 141.91 m।"]}}, "physics-semiconductor-electronics_Q185": {"correctOption": 2, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 242.03 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 242.03 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 242.03 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 242.03 N।"]}}, "physics-semiconductor-electronics_Q186": {"correctOption": 2, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 281.25 kg·m².", "hi": "I = 1.25 MR² = 281.25 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 281.25 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 281.25 kg·m²।"]}}, "physics-semiconductor-electronics_Q187": {"correctOption": 1, "explanation": {"en": "η = (1 − 339/1039)×100% = 67.37%.", "hi": "η = (1 − 339/1039)×100% = 67.37%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 67.37%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 67.37%।"]}}, "physics-semiconductor-electronics_Q188": {"correctOption": 2, "explanation": {"en": "Q = (1/R)√(L/C) = 11.55.", "hi": "Q = (1/R)√(L/C) = 11.55।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 11.55."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 11.55।"]}}, "physics-semiconductor-electronics_Q189": {"correctOption": 1, "explanation": {"en": "f′ = f·v/(v − v_s) = 841.4 Hz.", "hi": "f′ = 841.4 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 841.4 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 841.4 Hz।"]}}, "physics-semiconductor-electronics_Q190": {"correctOption": 0, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 9.623 m/s².", "hi": "a_w = 9.623 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 9.623 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 9.623 m/s²।"]}}, "physics-semiconductor-electronics_Q191": {"correctOption": 0, "explanation": {"en": "ΔZ/Z = 5(1.7%) + 1(2.8%) + 4(2.9%) = 22.9%.", "hi": "ΔZ/Z = 22.9%।"}, "steps": {"en": ["Sum weighted % errors: 5(1.7)+1(2.8)+4(2.9).", "Total = 22.9%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 22.9%।"]}}, "physics-semiconductor-electronics_Q192": {"correctOption": 2, "explanation": {"en": "v_top = 16 cos53°, R = v_top²/g = 9.27 m.", "hi": "R = (u cos53°)²/g = 9.27 m।"}, "steps": {"en": ["At peak, v = 16 cos53°.", "R = v²/10 = 9.27 m."], "hi": ["शीर्ष पर v = 16 cos53°।", "R = 9.27 m।"]}}, "physics-semiconductor-electronics_Q193": {"correctOption": 0, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 147.37 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 147.37 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 147.37 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 147.37 N।"]}}, "physics-semiconductor-electronics_Q194": {"correctOption": 2, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 360.0 kg·m².", "hi": "I = 1.25 MR² = 360.0 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 360.0 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 360.0 kg·m²।"]}}, "physics-semiconductor-electronics_Q195": {"correctOption": 3, "explanation": {"en": "η = (1 − 203/1169)×100% = 82.63%.", "hi": "η = (1 − 203/1169)×100% = 82.63%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 82.63%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 82.63%।"]}}, "physics-semiconductor-electronics_Q196": {"correctOption": 3, "explanation": {"en": "Q = (1/R)√(L/C) = 16.67.", "hi": "Q = (1/R)√(L/C) = 16.67।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 16.67."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 16.67।"]}}, "physics-semiconductor-electronics_Q197": {"correctOption": 3, "explanation": {"en": "f′ = f·v/(v − v_s) = 605.82 Hz.", "hi": "f′ = 605.82 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 605.82 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 605.82 Hz।"]}}, "physics-semiconductor-electronics_Q198": {"correctOption": 0, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 2.035 m/s².", "hi": "a_w = 2.035 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 2.035 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 2.035 m/s²।"]}}, "physics-semiconductor-electronics_Q199": {"correctOption": 3, "explanation": {"en": "ΔZ/Z = 5(3.4%) + 1(3.1%) + 3(1.4%) = 24.3%.", "hi": "ΔZ/Z = 24.3%।"}, "steps": {"en": ["Sum weighted % errors: 5(3.4)+1(3.1)+3(1.4).", "Total = 24.3%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 24.3%।"]}}, "physics-semiconductor-electronics_Q200": {"correctOption": 0, "explanation": {"en": "v_top = 58 cos53°, R = v_top²/g = 121.84 m.", "hi": "R = (u cos53°)²/g = 121.84 m।"}, "steps": {"en": ["At peak, v = 58 cos53°.", "R = v²/10 = 121.84 m."], "hi": ["शीर्ष पर v = 58 cos53°।", "R = 121.84 m।"]}}, "physics-semiconductor-electronics_Q201": {"correctOption": 3, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 136.22 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 136.22 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 136.22 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 136.22 N।"]}}, "physics-semiconductor-electronics_Q202": {"correctOption": 0, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 1531.25 kg·m².", "hi": "I = 1.25 MR² = 1531.25 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 1531.25 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 1531.25 kg·m²।"]}}, "physics-semiconductor-electronics_Q203": {"correctOption": 2, "explanation": {"en": "η = (1 − 353/1099)×100% = 67.88%.", "hi": "η = (1 − 353/1099)×100% = 67.88%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 67.88%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 67.88%।"]}}, "physics-semiconductor-electronics_Q204": {"correctOption": 3, "explanation": {"en": "Q = (1/R)√(L/C) = 40.41.", "hi": "Q = (1/R)√(L/C) = 40.41।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 40.41."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 40.41।"]}}, "physics-semiconductor-electronics_Q205": {"correctOption": 2, "explanation": {"en": "f′ = f·v/(v − v_s) = 444.37 Hz.", "hi": "f′ = 444.37 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 444.37 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 444.37 Hz।"]}}, "physics-semiconductor-electronics_Q206": {"correctOption": 3, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 1.193 m/s².", "hi": "a_w = 1.193 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 1.193 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 1.193 m/s²।"]}}, "physics-semiconductor-electronics_Q207": {"correctOption": 0, "explanation": {"en": "ΔZ/Z = 3(2.3%) + 3(2.8%) + 2(0.3%) = 15.9%.", "hi": "ΔZ/Z = 15.9%।"}, "steps": {"en": ["Sum weighted % errors: 3(2.3)+3(2.8)+2(0.3).", "Total = 15.9%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 15.9%।"]}}, "physics-semiconductor-electronics_Q208": {"correctOption": 1, "explanation": {"en": "v_top = 34 cos37°, R = v_top²/g = 73.73 m.", "hi": "R = (u cos37°)²/g = 73.73 m।"}, "steps": {"en": ["At peak, v = 34 cos37°.", "R = v²/10 = 73.73 m."], "hi": ["शीर्ष पर v = 34 cos37°।", "R = 73.73 m।"]}}, "physics-semiconductor-electronics_Q209": {"correctOption": 1, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 102.44 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 102.44 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 102.44 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 102.44 N।"]}}, "physics-semiconductor-electronics_Q210": {"correctOption": 1, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 450.0 kg·m².", "hi": "I = 1.25 MR² = 450.0 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 450.0 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 450.0 kg·m²।"]}}, "physics-semiconductor-electronics_Q211": {"correctOption": 1, "explanation": {"en": "η = (1 − 368/805)×100% = 54.29%.", "hi": "η = (1 − 368/805)×100% = 54.29%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 54.29%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 54.29%।"]}}, "physics-semiconductor-electronics_Q212": {"correctOption": 1, "explanation": {"en": "Q = (1/R)√(L/C) = 13.15.", "hi": "Q = (1/R)√(L/C) = 13.15।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 13.15."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 13.15।"]}}, "physics-semiconductor-electronics_Q213": {"correctOption": 1, "explanation": {"en": "f′ = f·v/(v − v_s) = 568.3 Hz.", "hi": "f′ = 568.3 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 568.3 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 568.3 Hz।"]}}, "physics-semiconductor-electronics_Q214": {"correctOption": 3, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 2.935 m/s².", "hi": "a_w = 2.935 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 2.935 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 2.935 m/s²।"]}}, "physics-semiconductor-electronics_Q215": {"correctOption": 0, "explanation": {"en": "ΔZ/Z = 1(1.2%) + 3(3.0%) + 2(2.4%) = 15.0%.", "hi": "ΔZ/Z = 15.0%।"}, "steps": {"en": ["Sum weighted % errors: 1(1.2)+3(3.0)+2(2.4).", "Total = 15.0%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 15.0%।"]}}, "physics-semiconductor-electronics_Q216": {"correctOption": 2, "explanation": {"en": "v_top = 38 cos37°, R = v_top²/g = 92.1 m.", "hi": "R = (u cos37°)²/g = 92.1 m।"}, "steps": {"en": ["At peak, v = 38 cos37°.", "R = v²/10 = 92.1 m."], "hi": ["शीर्ष पर v = 38 cos37°।", "R = 92.1 m।"]}}, "physics-semiconductor-electronics_Q217": {"correctOption": 0, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 177.78 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 177.78 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 177.78 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 177.78 N।"]}}, "physics-semiconductor-electronics_Q218": {"correctOption": 0, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 781.25 kg·m².", "hi": "I = 1.25 MR² = 781.25 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 781.25 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 781.25 kg·m²।"]}}, "physics-semiconductor-electronics_Q219": {"correctOption": 0, "explanation": {"en": "η = (1 − 355/592)×100% = 40.03%.", "hi": "η = (1 − 355/592)×100% = 40.03%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 40.03%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 40.03%।"]}}, "physics-semiconductor-electronics_Q220": {"correctOption": 0, "explanation": {"en": "Q = (1/R)√(L/C) = 13.78.", "hi": "Q = (1/R)√(L/C) = 13.78।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 13.78."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 13.78।"]}}, "physics-semiconductor-electronics_Q221": {"correctOption": 3, "explanation": {"en": "f′ = f·v/(v − v_s) = 647.72 Hz.", "hi": "f′ = 647.72 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 647.72 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 647.72 Hz।"]}}, "physics-semiconductor-electronics_Q222": {"correctOption": 1, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 1.582 m/s².", "hi": "a_w = 1.582 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 1.582 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 1.582 m/s²।"]}}, "physics-semiconductor-electronics_Q223": {"correctOption": 3, "explanation": {"en": "ΔZ/Z = 2(2.3%) + 3(3.2%) + 1(1.5%) = 15.7%.", "hi": "ΔZ/Z = 15.7%।"}, "steps": {"en": ["Sum weighted % errors: 2(2.3)+3(3.2)+1(1.5).", "Total = 15.7%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 15.7%।"]}}, "physics-semiconductor-electronics_Q224": {"correctOption": 1, "explanation": {"en": "v_top = 50 cos15°, R = v_top²/g = 233.25 m.", "hi": "R = (u cos15°)²/g = 233.25 m।"}, "steps": {"en": ["At peak, v = 50 cos15°.", "R = v²/10 = 233.25 m."], "hi": ["शीर्ष पर v = 50 cos15°।", "R = 233.25 m।"]}}, "physics-semiconductor-electronics_Q225": {"correctOption": 1, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 120.78 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 120.78 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 120.78 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 120.78 N।"]}}, "physics-semiconductor-electronics_Q226": {"correctOption": 0, "explanation": {"en": "η = (1 − 347/664)×100% = 47.74%.", "hi": "η = (1 − 347/664)×100% = 47.74%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 47.74%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 47.74%।"]}}, "physics-semiconductor-electronics_Q227": {"correctOption": 0, "explanation": {"en": "Q = (1/R)√(L/C) = 8.75.", "hi": "Q = (1/R)√(L/C) = 8.75।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 8.75."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 8.75।"]}}, "physics-semiconductor-electronics_Q228": {"correctOption": 1, "explanation": {"en": "f′ = f·v/(v − v_s) = 880.31 Hz.", "hi": "f′ = 880.31 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 880.31 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 880.31 Hz।"]}}, "physics-semiconductor-electronics_Q229": {"correctOption": 3, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 0.34 m/s².", "hi": "a_w = 0.34 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 0.34 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 0.34 m/s²।"]}}, "physics-semiconductor-electronics_Q230": {"correctOption": 2, "explanation": {"en": "ΔZ/Z = 3(1.5%) + 3(2.0%) + 4(1.4%) = 16.1%.", "hi": "ΔZ/Z = 16.1%।"}, "steps": {"en": ["Sum weighted % errors: 3(1.5)+3(2.0)+4(1.4).", "Total = 16.1%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 16.1%।"]}}, "physics-semiconductor-electronics_Q231": {"correctOption": 3, "explanation": {"en": "v_top = 16 cos45°, R = v_top²/g = 12.8 m.", "hi": "R = (u cos45°)²/g = 12.8 m।"}, "steps": {"en": ["At peak, v = 16 cos45°.", "R = v²/10 = 12.8 m."], "hi": ["शीर्ष पर v = 16 cos45°।", "R = 12.8 m।"]}}, "physics-semiconductor-electronics_Q232": {"correctOption": 0, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 55.0 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 55.0 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 55.0 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 55.0 N।"]}}, "physics-semiconductor-electronics_Q233": {"correctOption": 2, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 3176.25 kg·m².", "hi": "I = 1.25 MR² = 3176.25 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 3176.25 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 3176.25 kg·m²।"]}}, "physics-semiconductor-electronics_Q234": {"correctOption": 2, "explanation": {"en": "η = (1 − 373/811)×100% = 54.01%.", "hi": "η = (1 − 373/811)×100% = 54.01%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 54.01%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 54.01%।"]}}, "physics-semiconductor-electronics_Q235": {"correctOption": 3, "explanation": {"en": "Q = (1/R)√(L/C) = 105.41.", "hi": "Q = (1/R)√(L/C) = 105.41।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 105.41."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 105.41।"]}}, "physics-semiconductor-electronics_Q236": {"correctOption": 0, "explanation": {"en": "f′ = f·v/(v − v_s) = 362.45 Hz.", "hi": "f′ = 362.45 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 362.45 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 362.45 Hz।"]}}, "physics-semiconductor-electronics_Q237": {"correctOption": 2, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 1.095 m/s².", "hi": "a_w = 1.095 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 1.095 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 1.095 m/s²।"]}}, "physics-semiconductor-electronics_Q238": {"correctOption": 2, "explanation": {"en": "ΔZ/Z = 2(3.3%) + 3(2.4%) + 3(0.8%) = 16.2%.", "hi": "ΔZ/Z = 16.2%।"}, "steps": {"en": ["Sum weighted % errors: 2(3.3)+3(2.4)+3(0.8).", "Total = 16.2%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 16.2%।"]}}, "physics-semiconductor-electronics_Q239": {"correctOption": 0, "explanation": {"en": "v_top = 15 cos53°, R = v_top²/g = 8.15 m.", "hi": "R = (u cos53°)²/g = 8.15 m।"}, "steps": {"en": ["At peak, v = 15 cos53°.", "R = v²/10 = 8.15 m."], "hi": ["शीर्ष पर v = 15 cos53°।", "R = 8.15 m।"]}}, "physics-semiconductor-electronics_Q240": {"correctOption": 2, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 108.39 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 108.39 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 108.39 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 108.39 N।"]}}, "physics-semiconductor-electronics_Q241": {"correctOption": 2, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 30.0 kg·m².", "hi": "I = 1.25 MR² = 30.0 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 30.0 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 30.0 kg·m²।"]}}, "physics-semiconductor-electronics_Q242": {"correctOption": 0, "explanation": {"en": "η = (1 − 286/491)×100% = 41.75%.", "hi": "η = (1 − 286/491)×100% = 41.75%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 41.75%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 41.75%।"]}}, "physics-semiconductor-electronics_Q243": {"correctOption": 1, "explanation": {"en": "Q = (1/R)√(L/C) = 16.84.", "hi": "Q = (1/R)√(L/C) = 16.84।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 16.84."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 16.84।"]}}, "physics-semiconductor-electronics_Q244": {"correctOption": 1, "explanation": {"en": "f′ = f·v/(v − v_s) = 809.05 Hz.", "hi": "f′ = 809.05 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 809.05 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 809.05 Hz।"]}}, "physics-semiconductor-electronics_Q245": {"correctOption": 3, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 1.155 m/s².", "hi": "a_w = 1.155 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 1.155 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 1.155 m/s²।"]}}, "physics-semiconductor-electronics_Q246": {"correctOption": 1, "explanation": {"en": "ΔZ/Z = 5(3.0%) + 5(0.8%) + 3(1.2%) = 22.6%.", "hi": "ΔZ/Z = 22.6%।"}, "steps": {"en": ["Sum weighted % errors: 5(3.0)+5(0.8)+3(1.2).", "Total = 22.6%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 22.6%।"]}}, "physics-semiconductor-electronics_Q247": {"correctOption": 1, "explanation": {"en": "v_top = 52 cos37°, R = v_top²/g = 172.47 m.", "hi": "R = (u cos37°)²/g = 172.47 m।"}, "steps": {"en": ["At peak, v = 52 cos37°.", "R = v²/10 = 172.47 m."], "hi": ["शीर्ष पर v = 52 cos37°।", "R = 172.47 m।"]}}, "physics-semiconductor-electronics_Q248": {"correctOption": 3, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 81.48 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 81.48 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 81.48 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 81.48 N।"]}}, "physics-semiconductor-electronics_Q249": {"correctOption": 0, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 300.0 kg·m².", "hi": "I = 1.25 MR² = 300.0 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 300.0 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 300.0 kg·m²।"]}}, "physics-semiconductor-electronics_Q250": {"correctOption": 1, "explanation": {"en": "η = (1 − 374/1116)×100% = 66.49%.", "hi": "η = (1 − 374/1116)×100% = 66.49%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 66.49%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 66.49%।"]}}, "physics-semiconductor-electronics_Q251": {"correctOption": 1, "explanation": {"en": "Q = (1/R)√(L/C) = 13.09.", "hi": "Q = (1/R)√(L/C) = 13.09।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 13.09."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 13.09।"]}}, "physics-semiconductor-electronics_Q252": {"correctOption": 1, "explanation": {"en": "f′ = f·v/(v − v_s) = 629.41 Hz.", "hi": "f′ = 629.41 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 629.41 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 629.41 Hz।"]}}, "physics-semiconductor-electronics_Q253": {"correctOption": 1, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 2.013 m/s².", "hi": "a_w = 2.013 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 2.013 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 2.013 m/s²।"]}}, "physics-semiconductor-electronics_Q254": {"correctOption": 3, "explanation": {"en": "ΔZ/Z = 1(2.2%) + 3(0.9%) + 2(3.4%) = 11.7%.", "hi": "ΔZ/Z = 11.7%।"}, "steps": {"en": ["Sum weighted % errors: 1(2.2)+3(0.9)+2(3.4).", "Total = 11.7%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 11.7%।"]}}, "physics-semiconductor-electronics_Q255": {"correctOption": 2, "explanation": {"en": "v_top = 18 cos53°, R = v_top²/g = 11.73 m.", "hi": "R = (u cos53°)²/g = 11.73 m।"}, "steps": {"en": ["At peak, v = 18 cos53°.", "R = v²/10 = 11.73 m."], "hi": ["शीर्ष पर v = 18 cos53°।", "R = 11.73 m।"]}}, "physics-semiconductor-electronics_Q256": {"correctOption": 3, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 190.24 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 190.24 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 190.24 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 190.24 N।"]}}, "physics-semiconductor-electronics_Q257": {"correctOption": 1, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 112.5 kg·m².", "hi": "I = 1.25 MR² = 112.5 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 112.5 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 112.5 kg·m²।"]}}, "physics-semiconductor-electronics_Q258": {"correctOption": 2, "explanation": {"en": "η = (1 − 385/929)×100% = 58.56%.", "hi": "η = (1 − 385/929)×100% = 58.56%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 58.56%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 58.56%।"]}}, "physics-semiconductor-electronics_Q259": {"correctOption": 0, "explanation": {"en": "f′ = f·v/(v − v_s) = 440.84 Hz.", "hi": "f′ = 440.84 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 440.84 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 440.84 Hz।"]}}, "physics-semiconductor-electronics_Q260": {"correctOption": 0, "explanation": {"en": "ΔZ/Z = 2(1.5%) + 4(0.3%) + 2(3.2%) = 10.6%.", "hi": "ΔZ/Z = 10.6%।"}, "steps": {"en": ["Sum weighted % errors: 2(1.5)+4(0.3)+2(3.2).", "Total = 10.6%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 10.6%।"]}}, "physics-semiconductor-electronics_Q261": {"correctOption": 1, "explanation": {"en": "v_top = 58 cos37°, R = v_top²/g = 214.56 m.", "hi": "R = (u cos37°)²/g = 214.56 m।"}, "steps": {"en": ["At peak, v = 58 cos37°.", "R = v²/10 = 214.56 m."], "hi": ["शीर्ष पर v = 58 cos37°।", "R = 214.56 m।"]}}, "physics-semiconductor-electronics_Q262": {"correctOption": 2, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 157.58 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 157.58 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 157.58 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 157.58 N।"]}}, "physics-semiconductor-electronics_Q263": {"correctOption": 2, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 605.0 kg·m².", "hi": "I = 1.25 MR² = 605.0 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 605.0 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 605.0 kg·m²।"]}}, "physics-semiconductor-electronics_Q264": {"correctOption": 1, "explanation": {"en": "η = (1 − 391/776)×100% = 49.61%.", "hi": "η = (1 − 391/776)×100% = 49.61%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 49.61%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 49.61%।"]}}, "physics-semiconductor-electronics_Q265": {"correctOption": 0, "explanation": {"en": "Q = (1/R)√(L/C) = 102.06.", "hi": "Q = (1/R)√(L/C) = 102.06।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 102.06."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 102.06।"]}}, "physics-semiconductor-electronics_Q266": {"correctOption": 0, "explanation": {"en": "f′ = f·v/(v − v_s) = 649.64 Hz.", "hi": "f′ = 649.64 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 649.64 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 649.64 Hz।"]}}, "physics-semiconductor-electronics_Q267": {"correctOption": 3, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 6.0 m/s².", "hi": "a_w = 6.0 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 6.0 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 6.0 m/s²।"]}}, "physics-semiconductor-electronics_Q268": {"correctOption": 1, "explanation": {"en": "ΔZ/Z = 6(2.2%) + 4(3.4%) + 4(0.8%) = 30.0%.", "hi": "ΔZ/Z = 30.0%।"}, "steps": {"en": ["Sum weighted % errors: 6(2.2)+4(3.4)+4(0.8).", "Total = 30.0%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 30.0%।"]}}, "physics-semiconductor-electronics_Q269": {"correctOption": 3, "explanation": {"en": "v_top = 29 cos37°, R = v_top²/g = 53.64 m.", "hi": "R = (u cos37°)²/g = 53.64 m।"}, "steps": {"en": ["At peak, v = 29 cos37°.", "R = v²/10 = 53.64 m."], "hi": ["शीर्ष पर v = 29 cos37°।", "R = 53.64 m।"]}}, "physics-semiconductor-electronics_Q270": {"correctOption": 2, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 135.48 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 135.48 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 135.48 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 135.48 N।"]}}, "physics-semiconductor-electronics_Q271": {"correctOption": 2, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 2000.0 kg·m².", "hi": "I = 1.25 MR² = 2000.0 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 2000.0 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 2000.0 kg·m²।"]}}, "physics-semiconductor-electronics_Q272": {"correctOption": 0, "explanation": {"en": "η = (1 − 239/1196)×100% = 80.02%.", "hi": "η = (1 − 239/1196)×100% = 80.02%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 80.02%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 80.02%।"]}}, "physics-semiconductor-electronics_Q273": {"correctOption": 1, "explanation": {"en": "Q = (1/R)√(L/C) = 12.3.", "hi": "Q = (1/R)√(L/C) = 12.3।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 12.3."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 12.3।"]}}, "physics-semiconductor-electronics_Q274": {"correctOption": 1, "explanation": {"en": "f′ = f·v/(v − v_s) = 390.67 Hz.", "hi": "f′ = 390.67 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 390.67 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 390.67 Hz।"]}}, "physics-semiconductor-electronics_Q275": {"correctOption": 2, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 2.727 m/s².", "hi": "a_w = 2.727 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 2.727 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 2.727 m/s²।"]}}, "physics-semiconductor-electronics_Q276": {"correctOption": 0, "explanation": {"en": "ΔZ/Z = 3(3.1%) + 5(2.3%) + 2(0.4%) = 21.6%.", "hi": "ΔZ/Z = 21.6%।"}, "steps": {"en": ["Sum weighted % errors: 3(3.1)+5(2.3)+2(0.4).", "Total = 21.6%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 21.6%।"]}}, "physics-semiconductor-electronics_Q277": {"correctOption": 1, "explanation": {"en": "v_top = 37 cos60°, R = v_top²/g = 34.23 m.", "hi": "R = (u cos60°)²/g = 34.23 m।"}, "steps": {"en": ["At peak, v = 37 cos60°.", "R = v²/10 = 34.23 m."], "hi": ["शीर्ष पर v = 37 cos60°।", "R = 34.23 m।"]}}, "physics-semiconductor-electronics_Q278": {"correctOption": 3, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 179.52 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 179.52 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 179.52 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 179.52 N।"]}}, "physics-semiconductor-electronics_Q279": {"correctOption": 1, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 10.0 kg·m².", "hi": "I = 1.25 MR² = 10.0 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 10.0 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 10.0 kg·m²।"]}}, "physics-semiconductor-electronics_Q280": {"correctOption": 2, "explanation": {"en": "η = (1 − 238/1196)×100% = 80.1%.", "hi": "η = (1 − 238/1196)×100% = 80.1%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 80.1%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 80.1%।"]}}, "physics-semiconductor-electronics_Q281": {"correctOption": 2, "explanation": {"en": "Q = (1/R)√(L/C) = 3.64.", "hi": "Q = (1/R)√(L/C) = 3.64।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 3.64."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 3.64।"]}}, "physics-semiconductor-electronics_Q282": {"correctOption": 1, "explanation": {"en": "f′ = f·v/(v − v_s) = 773.23 Hz.", "hi": "f′ = 773.23 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 773.23 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 773.23 Hz।"]}}, "physics-semiconductor-electronics_Q283": {"correctOption": 0, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 0.753 m/s².", "hi": "a_w = 0.753 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 0.753 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 0.753 m/s²।"]}}, "physics-semiconductor-electronics_Q284": {"correctOption": 1, "explanation": {"en": "ΔZ/Z = 1(3.2%) + 1(1.5%) + 4(2.7%) = 15.5%.", "hi": "ΔZ/Z = 15.5%।"}, "steps": {"en": ["Sum weighted % errors: 1(3.2)+1(1.5)+4(2.7).", "Total = 15.5%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 15.5%।"]}}, "physics-semiconductor-electronics_Q285": {"correctOption": 1, "explanation": {"en": "v_top = 20 cos15°, R = v_top²/g = 37.32 m.", "hi": "R = (u cos15°)²/g = 37.32 m।"}, "steps": {"en": ["At peak, v = 20 cos15°.", "R = v²/10 = 37.32 m."], "hi": ["शीर्ष पर v = 20 cos15°।", "R = 37.32 m।"]}}, "physics-semiconductor-electronics_Q286": {"correctOption": 3, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 2880.0 kg·m².", "hi": "I = 1.25 MR² = 2880.0 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 2880.0 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 2880.0 kg·m²।"]}}, "physics-semiconductor-electronics_Q287": {"correctOption": 1, "explanation": {"en": "η = (1 − 230/879)×100% = 73.83%.", "hi": "η = (1 − 230/879)×100% = 73.83%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 73.83%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 73.83%।"]}}, "physics-semiconductor-electronics_Q288": {"correctOption": 1, "explanation": {"en": "Q = (1/R)√(L/C) = 86.96.", "hi": "Q = (1/R)√(L/C) = 86.96।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 86.96."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 86.96।"]}}, "physics-semiconductor-electronics_Q289": {"correctOption": 2, "explanation": {"en": "f′ = f·v/(v − v_s) = 815.32 Hz.", "hi": "f′ = 815.32 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 815.32 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 815.32 Hz।"]}}, "physics-semiconductor-electronics_Q290": {"correctOption": 3, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 0.323 m/s².", "hi": "a_w = 0.323 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 0.323 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 0.323 m/s²।"]}}, "physics-semiconductor-electronics_Q291": {"correctOption": 3, "explanation": {"en": "ΔZ/Z = 2(1.8%) + 5(0.6%) + 2(1.7%) = 10.0%.", "hi": "ΔZ/Z = 10.0%।"}, "steps": {"en": ["Sum weighted % errors: 2(1.8)+5(0.6)+2(1.7).", "Total = 10.0%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 10.0%।"]}}, "physics-semiconductor-electronics_Q292": {"correctOption": 0, "explanation": {"en": "v_top = 59 cos75°, R = v_top²/g = 23.32 m.", "hi": "R = (u cos75°)²/g = 23.32 m।"}, "steps": {"en": ["At peak, v = 59 cos75°.", "R = v²/10 = 23.32 m."], "hi": ["शीर्ष पर v = 59 cos75°।", "R = 23.32 m।"]}}, "physics-semiconductor-electronics_Q293": {"correctOption": 3, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 195.0 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 195.0 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 195.0 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 195.0 N।"]}}, "physics-semiconductor-electronics_Q294": {"correctOption": 2, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 2328.75 kg·m².", "hi": "I = 1.25 MR² = 2328.75 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 2328.75 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 2328.75 kg·m²।"]}}, "physics-semiconductor-electronics_Q295": {"correctOption": 1, "explanation": {"en": "η = (1 − 345/538)×100% = 35.87%.", "hi": "η = (1 − 345/538)×100% = 35.87%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 35.87%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 35.87%।"]}}, "physics-semiconductor-electronics_Q296": {"correctOption": 1, "explanation": {"en": "Q = (1/R)√(L/C) = 9.87.", "hi": "Q = (1/R)√(L/C) = 9.87।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 9.87."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 9.87।"]}}, "physics-semiconductor-electronics_Q297": {"correctOption": 1, "explanation": {"en": "f′ = f·v/(v − v_s) = 869.64 Hz.", "hi": "f′ = 869.64 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 869.64 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 869.64 Hz।"]}}, "physics-semiconductor-electronics_Q298": {"correctOption": 3, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 2.381 m/s².", "hi": "a_w = 2.381 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 2.381 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 2.381 m/s²।"]}}, "physics-semiconductor-electronics_Q299": {"correctOption": 2, "explanation": {"en": "ΔZ/Z = 2(3.5%) + 3(2.4%) + 1(2.3%) = 16.5%.", "hi": "ΔZ/Z = 16.5%।"}, "steps": {"en": ["Sum weighted % errors: 2(3.5)+3(2.4)+1(2.3).", "Total = 16.5%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 16.5%।"]}}, "physics-semiconductor-electronics_Q300": {"correctOption": 3, "explanation": {"en": "v_top = 17 cos15°, R = v_top²/g = 26.96 m.", "hi": "R = (u cos15°)²/g = 26.96 m।"}, "steps": {"en": ["At peak, v = 17 cos15°.", "R = v²/10 = 26.96 m."], "hi": ["शीर्ष पर v = 17 cos15°।", "R = 26.96 m।"]}}}};})(window);
+window.VENU_CHAPTER_MOCK_BANKS = window.VENU_CHAPTER_MOCK_BANKS || {};
+window.VENU_CHAPTER_MOCK_BANKS["physics-semiconductor-electronics"] = {
+  "questions": [
+    {
+      "id": "physics-semiconductor-electronics_Q001",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Pure silicon at 300 K has intrinsic carrier concentration n_i = 1.5 × 10¹⁶ m⁻³. It is doped with donor impurity concentration N_d = 4.5 × 10²² m⁻³. Find the minority hole concentration n_h (in m⁻³).",
+        "hi": "300 K पर शुद्ध सिलिकॉन की नैज वाहक सांद्रता n_i = 1.5 × 10¹⁶ m⁻³ है। इसे N_d = 4.5 × 10²² m⁻³ दाता अशुद्धि से मादित किया जाता है। अल्पसंख्यक होल सांद्रता n_h (m⁻³ में) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "5×10¹⁰",
+          "hi": "5×10¹⁰"
+        },
+        {
+          "en": "5×10⁹",
+          "hi": "5×10⁹"
+        },
+        {
+          "en": "10×10⁹",
+          "hi": "10×10⁹"
+        },
+        {
+          "en": "5×10⁸",
+          "hi": "5×10⁸"
+        }
+      ]
+    },
+    {
+      "id": "physics-semiconductor-electronics_Q002",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Two NAND gates connected as Y = NOT(A NAND B). Which single basic logic gate does this circuit implement?",
+        "hi": "दो NAND गेट इस प्रकार जुड़े हैं कि Y = NOT(A NAND B)। यह परिपथ किस एकल मूल लॉजिक गेट के तुल्य है?"
+      },
+      "options": [
+        {
+          "en": "AND gate",
+          "hi": "AND गेट"
+        },
+        {
+          "en": "OR gate",
+          "hi": "OR गेट"
+        },
+        {
+          "en": "NOR gate",
+          "hi": "NOR गेट"
+        },
+        {
+          "en": "XOR gate",
+          "hi": "XOR गेट"
+        }
+      ]
+    },
+    {
+      "id": "physics-semiconductor-electronics_Q003",
+      "difficulty": "Easy",
+      "topic": "Intrinsic Semiconductors",
+      "subtopic": "Carrier Concentration",
+      "question": {
+        "en": "In a pure intrinsic semiconductor at room temperature, how do the electron concentration n_e and hole concentration n_h compare?",
+        "hi": "कमरे के ताप पर शुद्ध नैज अर्धचालक में इलेक्ट्रॉन सांद्रता n_e और होल सांद्रता n_h की तुलना कैसे होती है?"
+      },
+      "options": [
+        {
+          "en": "n_e >> n_h",
+          "hi": "n_e >> n_h"
+        },
+        {
+          "en": "n_h >> n_e",
+          "hi": "n_h >> n_e"
+        },
+        {
+          "en": "n_e = 0",
+          "hi": "n_e = 0"
+        },
+        {
+          "en": "n_e = n_h = n_i",
+          "hi": "n_e = n_h = n_i"
+        }
+      ]
+    },
+    {
+      "id": "physics-semiconductor-electronics_Q004",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "A NOR gate with both inputs tied together: Y = A NOR A. Which single basic logic gate does this circuit implement?",
+        "hi": "एक NOR गेट जिसके दोनों निवेश आपस में जुड़े हैं: Y = A NOR A। यह परिपथ किस एकल मूल लॉजिक गेट के तुल्य है?"
+      },
+      "options": [
+        {
+          "en": "NAND gate",
+          "hi": "NAND गेट"
+        },
+        {
+          "en": "AND gate",
+          "hi": "AND गेट"
+        },
+        {
+          "en": "OR gate",
+          "hi": "OR गेट"
+        },
+        {
+          "en": "NOT gate",
+          "hi": "NOT गेट"
+        }
+      ]
+    },
+    {
+      "id": "physics-semiconductor-electronics_Q005",
+      "difficulty": "Easy",
+      "topic": "Doping",
+      "subtopic": "Pentavalent Impurity",
+      "question": {
+        "en": "Doping pure silicon with a pentavalent element like phosphorus produces what type of semiconductor?",
+        "hi": "शुद्ध सिलिकॉन में फॉस्फोरस जैसी पंचसंयोजक अशुद्धि मिलाने से किस प्रकार का अर्धचालक बनता है?"
+      },
+      "options": [
+        {
+          "en": "p-type semiconductor",
+          "hi": "p-प्रकार का अर्धचालक"
+        },
+        {
+          "en": "Intrinsic insulator",
+          "hi": "नैज विद्युतरोधी"
+        },
+        {
+          "en": "Superconductor",
+          "hi": "अतिचालक"
+        },
+        {
+          "en": "n-type semiconductor",
+          "hi": "n-प्रकार का अर्धचालक"
+        }
+      ]
+    },
+    {
+      "id": "physics-semiconductor-electronics_Q006",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Two NOR gates followed by a third NOR gate: Y = (A NOR A) NOR (B NOR B). Which single basic logic gate does this circuit implement?",
+        "hi": "दो NOR गेट के बाद तीसरा NOR गेट: Y = (A NOR A) NOR (B NOR B)। यह परिपथ किस एकल मूल लॉजिक गेट के तुल्य है?"
+      },
+      "options": [
+        {
+          "en": "XOR gate",
+          "hi": "XOR गेट"
+        },
+        {
+          "en": "AND gate",
+          "hi": "AND गेट"
+        },
+        {
+          "en": "NAND gate",
+          "hi": "NAND गेट"
+        },
+        {
+          "en": "OR gate",
+          "hi": "OR गेट"
+        }
+      ]
+    },
+    {
+      "id": "physics-semiconductor-electronics_Q007",
+      "difficulty": "Medium",
+      "topic": "p-n Junction",
+      "subtopic": "Reverse Bias Depletion Width",
+      "question": {
+        "en": "When a p-n junction diode is reverse-biased, what happens to its depletion region width and barrier potential?",
+        "hi": "जब किसी p-n संधि डायोड को पश्च अभिनति (reverse bias) में जोड़ा जाता है, तो अवक्षय परत की चौड़ाई और रोधिका विभव पर क्या प्रभाव पड़ता है?"
+      },
+      "options": [
+        {
+          "en": "Both decrease",
+          "hi": "दोनों घटते हैं"
+        },
+        {
+          "en": "Both increase",
+          "hi": "दोनों बढ़ते हैं"
+        },
+        {
+          "en": "Width increases, barrier decreases",
+          "hi": "चौड़ाई बढ़ती है, रोधिका घटती है"
+        },
+        {
+          "en": "Both remain unchanged",
+          "hi": "दोनों अपरिवर्तित रहते हैं"
+        }
+      ]
+    },
+    {
+      "id": "physics-semiconductor-electronics_Q008",
+      "difficulty": "Medium",
+      "topic": "Zener Diode",
+      "subtopic": "Voltage Regulation Mode",
+      "question": {
+        "en": "In a DC voltage regulator circuit, in which bias region is a Zener diode normally operated?",
+        "hi": "DC वोल्टता नियामक परिपथ में जेनर डायोड सामान्यतः किस अभिनति क्षेत्र में प्रचालित किया जाता है?"
+      },
+      "options": [
+        {
+          "en": "Reverse breakdown region",
+          "hi": "पश्च भंजन (reverse breakdown) क्षेत्र में"
+        },
+        {
+          "en": "Forward conduction region",
+          "hi": "अग्र चालन क्षेत्र में"
+        },
+        {
+          "en": "Zero-bias cutoff",
+          "hi": "शून्य-अभिनति अंतक में"
+        },
+        {
+          "en": "Ohmic linear region",
+          "hi": "ओमीय रैखिक क्षेत्र में"
+        }
+      ]
+    },
+    {
+      "id": "physics-semiconductor-electronics_Q009",
+      "difficulty": "Hard",
+      "topic": "Logic Gates",
+      "subtopic": "Universal Gates",
+      "question": {
+        "en": "Which pair of logic gates are known as universal gates because any Boolean function can be built from either alone?",
+        "hi": "किन दो लॉजिक गेटों को सार्वत्रिक (Universal) गेट कहा जाता है क्योंकि अकेले उनसे कोई भी बूलियन फलन बनाया जा सकता है?"
+      },
+      "options": [
+        {
+          "en": "AND and OR",
+          "hi": "AND और OR"
+        },
+        {
+          "en": "XOR and XNOR",
+          "hi": "XOR और XNOR"
+        },
+        {
+          "en": "NAND and NOR",
+          "hi": "NAND और NOR"
+        },
+        {
+          "en": "NOT and AND",
+          "hi": "NOT और AND"
+        }
+      ]
+    },
+    {
+      "id": "physics-semiconductor-electronics_Q010",
+      "difficulty": "Pro Max",
+      "topic": "LED vs Solar Cell",
+      "subtopic": "Photonic Biasing",
+      "question": {
+        "en": "Under normal operation, how are a Light Emitting Diode (LED) and a photodiode biased respectively?",
+        "hi": "सामान्य प्रचालन में प्रकाश उत्सर्जक डायोड (LED) और फोटोडायोड क्रमशः किस अभिनति में जोड़े जाते हैं?"
+      },
+      "options": [
+        {
+          "en": "Both forward-biased",
+          "hi": "दोनों अग्र अभिनति में"
+        },
+        {
+          "en": "LED forward-biased; photodiode reverse-biased",
+          "hi": "LED अग्र अभिनति में; फोटोडायोड पश्च अभिनति में"
+        },
+        {
+          "en": "Both reverse-biased",
+          "hi": "दोनों पश्च अभिनति में"
+        },
+        {
+          "en": "LED reverse-biased; photodiode forward-biased",
+          "hi": "LED पश्च में; फोटोडायोड अग्र में"
+        }
+      ]
+    },
+    {
+      "id": "physics-semiconductor-electronics_Q011",
+      "difficulty": "Medium",
+      "topic": "Extrinsic Semiconductors",
+      "subtopic": "Mass Action Law",
+      "question": {
+        "en": "For a doped silicon sample in a precision laboratory experiment with n_i = 2 × 10¹⁰ cm⁻³ and electron density 2 × 10¹⁵ cm⁻³, find the hole concentration.",
+        "hi": "एक सटीक प्रयोगशाला प्रयोग में n_i = 2 × 10¹⁰ cm⁻³ और इलेक्ट्रॉन सांद्रता 2 × 10¹⁵ cm⁻³ वाले अपमिश्रित सिलिकॉन में होल सांद्रता ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "4 × 10⁵ cm⁻³",
+          "hi": "4 × 10⁵ cm⁻³"
+        },
+        {
+          "en": "2 × 10¹⁰ cm⁻³",
+          "hi": "2 × 10¹⁰ cm⁻³"
+        },
+        {
+          "en": "2 × 10⁵ cm⁻³",
+          "hi": "2 × 10⁵ cm⁻³"
+        },
+        {
+          "en": "2 × 10¹⁵ cm⁻³",
+          "hi": "2 × 10¹⁵ cm⁻³"
+        }
+      ]
+    },
+    {
+      "id": "physics-semiconductor-electronics_Q012",
+      "difficulty": "Easy",
+      "topic": "p-n Junction Circuit",
+      "subtopic": "Diode Forward Current",
+      "question": {
+        "en": "A diode (knee voltage 0.6 V) is in series with a 100 Ω resistor and a 5 V battery in a precision laboratory experiment. Find the forward current.",
+        "hi": "एक सटीक प्रयोगशाला प्रयोग में 0.6 V नी-वोल्टता वाला डायोड 100 Ω प्रतिरोधक और 5 V बैटरी के साथ श्रेणीक्रम में है। अग्र धारा ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "50 mA",
+          "hi": "50 mA"
+        },
+        {
+          "en": "88 mA",
+          "hi": "88 mA"
+        },
+        {
+          "en": "44 mA",
+          "hi": "44 mA"
+        },
+        {
+          "en": "40 mA",
+          "hi": "40 mA"
+        }
+      ]
+    },
+    {
+      "id": "physics-semiconductor-electronics_Q013",
+      "difficulty": "Easy",
+      "topic": "Rectifiers",
+      "subtopic": "Full-Wave Ripple Frequency",
+      "question": {
+        "en": "Driven by a 50 Hz AC mains in a precision laboratory experiment, a full-wave bridge rectifier produces a fundamental ripple frequency of:",
+        "hi": "एक सटीक प्रयोगशाला प्रयोग में 50 Hz AC स्रोत से संचालित पूर्ण-तरंग सेतु दिष्टकारी की मूल ऊर्मिका (ripple) आवृत्ति कितनी होगी?"
+      },
+      "options": [
+        {
+          "en": "100 Hz",
+          "hi": "100 Hz"
+        },
+        {
+          "en": "50 Hz",
+          "hi": "50 Hz"
+        },
+        {
+          "en": "25 Hz",
+          "hi": "25 Hz"
+        },
+        {
+          "en": "200 Hz",
+          "hi": "200 Hz"
+        }
+      ]
+    },
+    {
+      "id": "physics-semiconductor-electronics_Q014",
+      "difficulty": "Hard",
+      "topic": "Zener Regulator",
+      "subtopic": "Zener Shunt Current",
+      "question": {
+        "en": "In a 6 V Zener regulator in a precision laboratory experiment with V_in = 12 V, series resistor 100 Ω, and load current 20 mA, find the Zener current.",
+        "hi": "एक सटीक प्रयोगशाला प्रयोग में V_in = 12 V, श्रेणी प्रतिरोध 100 Ω तथा लोड धारा 20 mA वाले 6 V जेनर नियामक में जेनर धारा ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "40 mA",
+          "hi": "40 mA"
+        },
+        {
+          "en": "60 mA",
+          "hi": "60 mA"
+        },
+        {
+          "en": "20 mA",
+          "hi": "20 mA"
+        },
+        {
+          "en": "50 mA",
+          "hi": "50 mA"
+        }
+      ]
+    },
+    {
+      "id": "physics-semiconductor-electronics_Q015",
+      "difficulty": "Medium",
+      "topic": "BJT Parameters",
+      "subtopic": "Alpha-Beta Conversion",
+      "question": {
+        "en": "A bipolar transistor in a precision laboratory experiment has common-base current gain α = 19/20. Calculate its common-emitter gain β.",
+        "hi": "एक सटीक प्रयोगशाला प्रयोग में एक द्विध्रुवी ट्रांजिस्टर का उभयनिष्ठ-आधार धारा लाभ α = 19/20 है। इसका उभयनिष्ठ-उत्सर्जक लाभ β ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "20",
+          "hi": "20"
+        },
+        {
+          "en": "18",
+          "hi": "18"
+        },
+        {
+          "en": "19",
+          "hi": "19"
+        },
+        {
+          "en": "38",
+          "hi": "38"
+        }
+      ]
+    },
+    {
+      "id": "physics-semiconductor-electronics_Q016",
+      "difficulty": "Medium",
+      "topic": "CE Amplifier",
+      "subtopic": "Voltage Gain",
+      "question": {
+        "en": "A common-emitter stage in a precision laboratory experiment has β = 50, input resistance 1 kΩ, and load 2 kΩ. Find the voltage gain magnitude.",
+        "hi": "एक सटीक प्रयोगशाला प्रयोग में एक उभयनिष्ठ-उत्सर्जक प्रवर्धक में β = 50, निवेश प्रतिरोध 1 kΩ और लोड 2 kΩ है। वोल्टता लाभ का परिमाण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "50",
+          "hi": "50"
+        },
+        {
+          "en": "200",
+          "hi": "200"
+        },
+        {
+          "en": "125",
+          "hi": "125"
+        },
+        {
+          "en": "100",
+          "hi": "100"
+        }
+      ]
+    },
+    {
+      "id": "physics-semiconductor-electronics_Q017",
+      "difficulty": "Easy",
+      "topic": "Digital Electronics",
+      "subtopic": "Boolean Gate Evaluation",
+      "question": {
+        "en": "For logic inputs A = 0 and B = 0 in a precision laboratory experiment, evaluate Y = (A · B)' + A'.",
+        "hi": "एक सटीक प्रयोगशाला प्रयोग में तार्किक निवेश A = 0 और B = 0 के लिए Y = (A · B)' + A' का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "1",
+          "hi": "1"
+        },
+        {
+          "en": "0",
+          "hi": "0"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "Undefined",
+          "hi": "अपरिभाषित"
+        }
+      ]
+    },
+    {
+      "id": "physics-semiconductor-electronics_Q018",
+      "difficulty": "Medium",
+      "topic": "Optoelectronic Devices",
+      "subtopic": "Bandgap Wavelength Threshold",
+      "question": {
+        "en": "Using hc = 1240 eV·nm in a precision laboratory experiment, find the maximum wavelength detectable by a photodiode with bandgap 2.0 eV.",
+        "hi": "एक सटीक प्रयोगशाला प्रयोग में hc = 1240 eV·nm लेकर 2.0 eV ऊर्जा अंतराल वाले फोटोडायोड द्वारा संसूचित अधिकतम तरंगदैर्ध्य ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "720 nm",
+          "hi": "720 nm"
+        },
+        {
+          "en": "620 nm",
+          "hi": "620 nm"
+        },
+        {
+          "en": "310 nm",
+          "hi": "310 nm"
+        },
+        {
+          "en": "1240 nm",
+          "hi": "1240 nm"
+        }
+      ]
+    },
+    {
+      "id": "physics-semiconductor-electronics_Q019",
+      "difficulty": "Hard",
+      "topic": "Semiconductor Conductivity",
+      "subtopic": "Drift Conductivity",
+      "question": {
+        "en": "An n-type sample in a precision laboratory experiment has n_e = 1 × 10²⁰ m⁻³ and electron mobility 0.1 m²/(V·s). Estimate conductivity (e = 1.6×10⁻¹⁹ C).",
+        "hi": "एक सटीक प्रयोगशाला प्रयोग में एक n-प्रकार के नमूने में n_e = 1 × 10²⁰ m⁻³ और गतिशीलता 0.1 m²/(V·s) है। चालकता ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "1.6 S/m",
+          "hi": "1.6 S/m"
+        },
+        {
+          "en": "3.2 S/m",
+          "hi": "3.2 S/m"
+        },
+        {
+          "en": "0.8 S/m",
+          "hi": "0.8 S/m"
+        },
+        {
+          "en": "2.6 S/m",
+          "hi": "2.6 S/m"
+        }
+      ]
+    },
+    {
+      "id": "physics-semiconductor-electronics_Q020",
+      "difficulty": "Easy",
+      "topic": "p-n Junction",
+      "subtopic": "Barrier Electric Field",
+      "question": {
+        "en": "A junction barrier of 0.5 V spans a 1 μm depletion width in a precision laboratory experiment. Estimate the average barrier electric field.",
+        "hi": "एक सटीक प्रयोगशाला प्रयोग में 1 μm चौड़ी अवक्षय परत पर 0.5 V का रोधिका विभव है। औसत रोधिका विद्युत क्षेत्र ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "1000 kV/m",
+          "hi": "1000 kV/m"
+        },
+        {
+          "en": "250 kV/m",
+          "hi": "250 kV/m"
+        },
+        {
+          "en": "500 kV/m",
+          "hi": "500 kV/m"
+        },
+        {
+          "en": "700 kV/m",
+          "hi": "700 kV/m"
+        }
+      ]
+    },
+    {
+      "id": "physics-semiconductor-electronics_Q021",
+      "difficulty": "Easy",
+      "topic": "BJT Currents",
+      "subtopic": "Emitter Current KCL",
+      "question": {
+        "en": "In an active transistor in a precision laboratory experiment, collector current is 10 mA and base current is 100 μA. Find the emitter current.",
+        "hi": "एक सटीक प्रयोगशाला प्रयोग में सक्रिय ट्रांजिस्टर में संग्राहक धारा 10 mA और आधार धारा 100 μA है। उत्सर्जक धारा ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "9.90 mA",
+          "hi": "9.90 mA"
+        },
+        {
+          "en": "11.00 mA",
+          "hi": "11.00 mA"
+        },
+        {
+          "en": "20.20 mA",
+          "hi": "20.20 mA"
+        },
+        {
+          "en": "10.10 mA",
+          "hi": "10.10 mA"
+        }
+      ]
+    },
+    {
+      "id": "physics-semiconductor-electronics_Q022",
+      "difficulty": "Hard",
+      "topic": "Zener Diode",
+      "subtopic": "Power Dissipation",
+      "question": {
+        "en": "Regulating at 5 V while sinking 20 mA in a precision laboratory experiment, how much power does a Zener diode dissipate?",
+        "hi": "एक सटीक प्रयोगशाला प्रयोग में 5 V पर नियमन करते हुए 20 mA धारा प्रवाहित करने वाला जेनर डायोड कितनी शक्ति क्षयित करता है?"
+      },
+      "options": [
+        {
+          "en": "200 mW",
+          "hi": "200 mW"
+        },
+        {
+          "en": "50 mW",
+          "hi": "50 mW"
+        },
+        {
+          "en": "150 mW",
+          "hi": "150 mW"
+        },
+        {
+          "en": "100 mW",
+          "hi": "100 mW"
+        }
+      ]
+    },
+    {
+      "id": "physics-semiconductor-electronics_Q023",
+      "difficulty": "Medium",
+      "topic": "Extrinsic Semiconductors",
+      "subtopic": "Mass Action Law",
+      "question": {
+        "en": "For a doped silicon sample for an ideal mechanical assembly with n_i = 3 × 10¹⁰ cm⁻³ and electron density 3 × 10¹⁵ cm⁻³, find the hole concentration.",
+        "hi": "एक आदर्श यांत्रिक विन्यास के लिए n_i = 3 × 10¹⁰ cm⁻³ और इलेक्ट्रॉन सांद्रता 3 × 10¹⁵ cm⁻³ वाले अपमिश्रित सिलिकॉन में होल सांद्रता ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "6 × 10⁵ cm⁻³",
+          "hi": "6 × 10⁵ cm⁻³"
+        },
+        {
+          "en": "3 × 10¹⁰ cm⁻³",
+          "hi": "3 × 10¹⁰ cm⁻³"
+        },
+        {
+          "en": "3 × 10⁵ cm⁻³",
+          "hi": "3 × 10⁵ cm⁻³"
+        },
+        {
+          "en": "3 × 10¹⁵ cm⁻³",
+          "hi": "3 × 10¹⁵ cm⁻³"
+        }
+      ]
+    },
+    {
+      "id": "physics-semiconductor-electronics_Q024",
+      "difficulty": "Easy",
+      "topic": "p-n Junction Circuit",
+      "subtopic": "Diode Forward Current",
+      "question": {
+        "en": "A diode (knee voltage 0.6 V) is in series with a 100 Ω resistor and a 6 V battery for an ideal mechanical assembly. Find the forward current.",
+        "hi": "एक आदर्श यांत्रिक विन्यास के लिए 0.6 V नी-वोल्टता वाला डायोड 100 Ω प्रतिरोधक और 6 V बैटरी के साथ श्रेणीक्रम में है। अग्र धारा ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "54 mA",
+          "hi": "54 mA"
+        },
+        {
+          "en": "60 mA",
+          "hi": "60 mA"
+        },
+        {
+          "en": "108 mA",
+          "hi": "108 mA"
+        },
+        {
+          "en": "50 mA",
+          "hi": "50 mA"
+        }
+      ]
+    },
+    {
+      "id": "physics-semiconductor-electronics_Q025",
+      "difficulty": "Easy",
+      "topic": "Rectifiers",
+      "subtopic": "Full-Wave Ripple Frequency",
+      "question": {
+        "en": "Driven by a 55 Hz AC mains for an ideal mechanical assembly, a full-wave bridge rectifier produces a fundamental ripple frequency of:",
+        "hi": "एक आदर्श यांत्रिक विन्यास के लिए 55 Hz AC स्रोत से संचालित पूर्ण-तरंग सेतु दिष्टकारी की मूल ऊर्मिका (ripple) आवृत्ति कितनी होगी?"
+      },
+      "options": [
+        {
+          "en": "55 Hz",
+          "hi": "55 Hz"
+        },
+        {
+          "en": "27 Hz",
+          "hi": "27 Hz"
+        },
+        {
+          "en": "110 Hz",
+          "hi": "110 Hz"
+        },
+        {
+          "en": "220 Hz",
+          "hi": "220 Hz"
+        }
+      ]
+    },
+    {
+      "id": "physics-semiconductor-electronics_Q026",
+      "difficulty": "Hard",
+      "topic": "Zener Regulator",
+      "subtopic": "Zener Shunt Current",
+      "question": {
+        "en": "In a 8 V Zener regulator for an ideal mechanical assembly with V_in = 14 V, series resistor 100 Ω, and load current 30 mA, find the Zener current.",
+        "hi": "एक आदर्श यांत्रिक विन्यास के लिए V_in = 14 V, श्रेणी प्रतिरोध 100 Ω तथा लोड धारा 30 mA वाले 8 V जेनर नियामक में जेनर धारा ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "60 mA",
+          "hi": "60 mA"
+        },
+        {
+          "en": "30 mA",
+          "hi": "30 mA"
+        },
+        {
+          "en": "50 mA",
+          "hi": "50 mA"
+        },
+        {
+          "en": "40 mA",
+          "hi": "40 mA"
+        }
+      ]
+    },
+    {
+      "id": "physics-semiconductor-electronics_Q027",
+      "difficulty": "Medium",
+      "topic": "BJT Parameters",
+      "subtopic": "Alpha-Beta Conversion",
+      "question": {
+        "en": "A bipolar transistor for an ideal mechanical assembly has common-base current gain α = 24/25. Calculate its common-emitter gain β.",
+        "hi": "एक आदर्श यांत्रिक विन्यास के लिए एक द्विध्रुवी ट्रांजिस्टर का उभयनिष्ठ-आधार धारा लाभ α = 24/25 है। इसका उभयनिष्ठ-उत्सर्जक लाभ β ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "24",
+          "hi": "24"
+        },
+        {
+          "en": "25",
+          "hi": "25"
+        },
+        {
+          "en": "23",
+          "hi": "23"
+        },
+        {
+          "en": "48",
+          "hi": "48"
+        }
+      ]
+    },
+    {
+      "id": "physics-semiconductor-electronics_Q028",
+      "difficulty": "Medium",
+      "topic": "CE Amplifier",
+      "subtopic": "Voltage Gain",
+      "question": {
+        "en": "A common-emitter stage for an ideal mechanical assembly has β = 60, input resistance 1 kΩ, and load 2 kΩ. Find the voltage gain magnitude.",
+        "hi": "एक आदर्श यांत्रिक विन्यास के लिए एक उभयनिष्ठ-उत्सर्जक प्रवर्धक में β = 60, निवेश प्रतिरोध 1 kΩ और लोड 2 kΩ है। वोल्टता लाभ का परिमाण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "60",
+          "hi": "60"
+        },
+        {
+          "en": "240",
+          "hi": "240"
+        },
+        {
+          "en": "120",
+          "hi": "120"
+        },
+        {
+          "en": "145",
+          "hi": "145"
+        }
+      ]
+    },
+    {
+      "id": "physics-semiconductor-electronics_Q029",
+      "difficulty": "Easy",
+      "topic": "Digital Electronics",
+      "subtopic": "Boolean Gate Evaluation",
+      "question": {
+        "en": "For logic inputs A = 1 and B = 0 for an ideal mechanical assembly, evaluate Y = (A + B)' · B.",
+        "hi": "एक आदर्श यांत्रिक विन्यास के लिए तार्किक निवेश A = 1 और B = 0 के लिए Y = (A + B)' · B का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "1",
+          "hi": "1"
+        },
+        {
+          "en": "0",
+          "hi": "0"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "Undefined",
+          "hi": "अपरिभाषित"
+        }
+      ]
+    },
+    {
+      "id": "physics-semiconductor-electronics_Q030",
+      "difficulty": "Medium",
+      "topic": "Optoelectronic Devices",
+      "subtopic": "Bandgap Wavelength Threshold",
+      "question": {
+        "en": "Using hc = 1240 eV·nm for an ideal mechanical assembly, find the maximum wavelength detectable by a photodiode with bandgap 2.5 eV.",
+        "hi": "एक आदर्श यांत्रिक विन्यास के लिए hc = 1240 eV·nm लेकर 2.5 eV ऊर्जा अंतराल वाले फोटोडायोड द्वारा संसूचित अधिकतम तरंगदैर्ध्य ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "596 nm",
+          "hi": "596 nm"
+        },
+        {
+          "en": "496 nm",
+          "hi": "496 nm"
+        },
+        {
+          "en": "248 nm",
+          "hi": "248 nm"
+        },
+        {
+          "en": "992 nm",
+          "hi": "992 nm"
+        }
+      ]
+    },
+    {
+      "id": "physics-semiconductor-electronics_Q031",
+      "difficulty": "Hard",
+      "topic": "Semiconductor Conductivity",
+      "subtopic": "Drift Conductivity",
+      "question": {
+        "en": "An n-type sample for an ideal mechanical assembly has n_e = 1 × 10²⁰ m⁻³ and electron mobility 0.2 m²/(V·s). Estimate conductivity (e = 1.6×10⁻¹⁹ C).",
+        "hi": "एक आदर्श यांत्रिक विन्यास के लिए एक n-प्रकार के नमूने में n_e = 1 × 10²⁰ m⁻³ और गतिशीलता 0.2 m²/(V·s) है। चालकता ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "6.4 S/m",
+          "hi": "6.4 S/m"
+        },
+        {
+          "en": "1.6 S/m",
+          "hi": "1.6 S/m"
+        },
+        {
+          "en": "3.2 S/m",
+          "hi": "3.2 S/m"
+        },
+        {
+          "en": "4.2 S/m",
+          "hi": "4.2 S/m"
+        }
+      ]
+    },
+    {
+      "id": "physics-semiconductor-electronics_Q032",
+      "difficulty": "Easy",
+      "topic": "p-n Junction",
+      "subtopic": "Barrier Electric Field",
+      "question": {
+        "en": "A junction barrier of 0.6 V spans a 1 μm depletion width for an ideal mechanical assembly. Estimate the average barrier electric field.",
+        "hi": "एक आदर्श यांत्रिक विन्यास के लिए 1 μm चौड़ी अवक्षय परत पर 0.6 V का रोधिका विभव है। औसत रोधिका विद्युत क्षेत्र ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "1200 kV/m",
+          "hi": "1200 kV/m"
+        },
+        {
+          "en": "300 kV/m",
+          "hi": "300 kV/m"
+        },
+        {
+          "en": "800 kV/m",
+          "hi": "800 kV/m"
+        },
+        {
+          "en": "600 kV/m",
+          "hi": "600 kV/m"
+        }
+      ]
+    },
+    {
+      "id": "physics-semiconductor-electronics_Q033",
+      "difficulty": "Easy",
+      "topic": "BJT Currents",
+      "subtopic": "Emitter Current KCL",
+      "question": {
+        "en": "In an active transistor for an ideal mechanical assembly, collector current is 12 mA and base current is 150 μA. Find the emitter current.",
+        "hi": "एक आदर्श यांत्रिक विन्यास के लिए सक्रिय ट्रांजिस्टर में संग्राहक धारा 12 mA और आधार धारा 150 μA है। उत्सर्जक धारा ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "11.85 mA",
+          "hi": "11.85 mA"
+        },
+        {
+          "en": "13.50 mA",
+          "hi": "13.50 mA"
+        },
+        {
+          "en": "12.15 mA",
+          "hi": "12.15 mA"
+        },
+        {
+          "en": "24.30 mA",
+          "hi": "24.30 mA"
+        }
+      ]
+    },
+    {
+      "id": "physics-semiconductor-electronics_Q034",
+      "difficulty": "Hard",
+      "topic": "Zener Diode",
+      "subtopic": "Power Dissipation",
+      "question": {
+        "en": "Regulating at 6 V while sinking 20 mA for an ideal mechanical assembly, how much power does a Zener diode dissipate?",
+        "hi": "एक आदर्श यांत्रिक विन्यास के लिए 6 V पर नियमन करते हुए 20 mA धारा प्रवाहित करने वाला जेनर डायोड कितनी शक्ति क्षयित करता है?"
+      },
+      "options": [
+        {
+          "en": "240 mW",
+          "hi": "240 mW"
+        },
+        {
+          "en": "120 mW",
+          "hi": "120 mW"
+        },
+        {
+          "en": "60 mW",
+          "hi": "60 mW"
+        },
+        {
+          "en": "170 mW",
+          "hi": "170 mW"
+        }
+      ]
+    },
+    {
+      "id": "physics-semiconductor-electronics_Q035",
+      "difficulty": "Medium",
+      "topic": "Extrinsic Semiconductors",
+      "subtopic": "Mass Action Law",
+      "question": {
+        "en": "For a doped silicon sample during a controlled physics trial with n_i = 4 × 10¹⁰ cm⁻³ and electron density 4 × 10¹⁵ cm⁻³, find the hole concentration.",
+        "hi": "एक नियंत्रित भौतिकी परीक्षण के दौरान n_i = 4 × 10¹⁰ cm⁻³ और इलेक्ट्रॉन सांद्रता 4 × 10¹⁵ cm⁻³ वाले अपमिश्रित सिलिकॉन में होल सांद्रता ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "4 × 10⁵ cm⁻³",
+          "hi": "4 × 10⁵ cm⁻³"
+        },
+        {
+          "en": "8 × 10⁵ cm⁻³",
+          "hi": "8 × 10⁵ cm⁻³"
+        },
+        {
+          "en": "4 × 10¹⁰ cm⁻³",
+          "hi": "4 × 10¹⁰ cm⁻³"
+        },
+        {
+          "en": "4 × 10¹⁵ cm⁻³",
+          "hi": "4 × 10¹⁵ cm⁻³"
+        }
+      ]
+    },
+    {
+      "id": "physics-semiconductor-electronics_Q036",
+      "difficulty": "Easy",
+      "topic": "p-n Junction Circuit",
+      "subtopic": "Diode Forward Current",
+      "question": {
+        "en": "A diode (knee voltage 0.6 V) is in series with a 100 Ω resistor and a 7 V battery during a controlled physics trial. Find the forward current.",
+        "hi": "एक नियंत्रित भौतिकी परीक्षण के दौरान 0.6 V नी-वोल्टता वाला डायोड 100 Ω प्रतिरोधक और 7 V बैटरी के साथ श्रेणीक्रम में है। अग्र धारा ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "70 mA",
+          "hi": "70 mA"
+        },
+        {
+          "en": "128 mA",
+          "hi": "128 mA"
+        },
+        {
+          "en": "64 mA",
+          "hi": "64 mA"
+        },
+        {
+          "en": "60 mA",
+          "hi": "60 mA"
+        }
+      ]
+    },
+    {
+      "id": "physics-semiconductor-electronics_Q037",
+      "difficulty": "Easy",
+      "topic": "Rectifiers",
+      "subtopic": "Full-Wave Ripple Frequency",
+      "question": {
+        "en": "Driven by a 60 Hz AC mains during a controlled physics trial, a full-wave bridge rectifier produces a fundamental ripple frequency of:",
+        "hi": "एक नियंत्रित भौतिकी परीक्षण के दौरान 60 Hz AC स्रोत से संचालित पूर्ण-तरंग सेतु दिष्टकारी की मूल ऊर्मिका (ripple) आवृत्ति कितनी होगी?"
+      },
+      "options": [
+        {
+          "en": "60 Hz",
+          "hi": "60 Hz"
+        },
+        {
+          "en": "30 Hz",
+          "hi": "30 Hz"
+        },
+        {
+          "en": "240 Hz",
+          "hi": "240 Hz"
+        },
+        {
+          "en": "120 Hz",
+          "hi": "120 Hz"
+        }
+      ]
+    },
+    {
+      "id": "physics-semiconductor-electronics_Q038",
+      "difficulty": "Hard",
+      "topic": "Zener Regulator",
+      "subtopic": "Zener Shunt Current",
+      "question": {
+        "en": "In a 10 V Zener regulator during a controlled physics trial with V_in = 16 V, series resistor 100 Ω, and load current 40 mA, find the Zener current.",
+        "hi": "एक नियंत्रित भौतिकी परीक्षण के दौरान V_in = 16 V, श्रेणी प्रतिरोध 100 Ω तथा लोड धारा 40 mA वाले 10 V जेनर नियामक में जेनर धारा ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "60 mA",
+          "hi": "60 mA"
+        },
+        {
+          "en": "40 mA",
+          "hi": "40 mA"
+        },
+        {
+          "en": "20 mA",
+          "hi": "20 mA"
+        },
+        {
+          "en": "30 mA",
+          "hi": "30 mA"
+        }
+      ]
+    },
+    {
+      "id": "physics-semiconductor-electronics_Q039",
+      "difficulty": "Medium",
+      "topic": "BJT Parameters",
+      "subtopic": "Alpha-Beta Conversion",
+      "question": {
+        "en": "A bipolar transistor during a controlled physics trial has common-base current gain α = 29/30. Calculate its common-emitter gain β.",
+        "hi": "एक नियंत्रित भौतिकी परीक्षण के दौरान एक द्विध्रुवी ट्रांजिस्टर का उभयनिष्ठ-आधार धारा लाभ α = 29/30 है। इसका उभयनिष्ठ-उत्सर्जक लाभ β ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "30",
+          "hi": "30"
+        },
+        {
+          "en": "28",
+          "hi": "28"
+        },
+        {
+          "en": "58",
+          "hi": "58"
+        },
+        {
+          "en": "29",
+          "hi": "29"
+        }
+      ]
+    },
+    {
+      "id": "physics-semiconductor-electronics_Q040",
+      "difficulty": "Medium",
+      "topic": "CE Amplifier",
+      "subtopic": "Voltage Gain",
+      "question": {
+        "en": "A common-emitter stage during a controlled physics trial has β = 70, input resistance 1 kΩ, and load 2 kΩ. Find the voltage gain magnitude.",
+        "hi": "एक नियंत्रित भौतिकी परीक्षण के दौरान एक उभयनिष्ठ-उत्सर्जक प्रवर्धक में β = 70, निवेश प्रतिरोध 1 kΩ और लोड 2 kΩ है। वोल्टता लाभ का परिमाण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "70",
+          "hi": "70"
+        },
+        {
+          "en": "140",
+          "hi": "140"
+        },
+        {
+          "en": "280",
+          "hi": "280"
+        },
+        {
+          "en": "165",
+          "hi": "165"
+        }
+      ]
+    },
+    {
+      "id": "physics-semiconductor-electronics_Q041",
+      "difficulty": "Easy",
+      "topic": "Digital Electronics",
+      "subtopic": "Boolean Gate Evaluation",
+      "question": {
+        "en": "For logic inputs A = 0 and B = 1 during a controlled physics trial, evaluate Y = A ⊕ (A · B).",
+        "hi": "एक नियंत्रित भौतिकी परीक्षण के दौरान तार्किक निवेश A = 0 और B = 1 के लिए Y = A ⊕ (A · B) का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "1",
+          "hi": "1"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "Undefined",
+          "hi": "अपरिभाषित"
+        },
+        {
+          "en": "0",
+          "hi": "0"
+        }
+      ]
+    },
+    {
+      "id": "physics-semiconductor-electronics_Q042",
+      "difficulty": "Medium",
+      "topic": "Optoelectronic Devices",
+      "subtopic": "Bandgap Wavelength Threshold",
+      "question": {
+        "en": "Using hc = 1240 eV·nm during a controlled physics trial, find the maximum wavelength detectable by a photodiode with bandgap 3.1 eV.",
+        "hi": "एक नियंत्रित भौतिकी परीक्षण के दौरान hc = 1240 eV·nm लेकर 3.1 eV ऊर्जा अंतराल वाले फोटोडायोड द्वारा संसूचित अधिकतम तरंगदैर्ध्य ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "500 nm",
+          "hi": "500 nm"
+        },
+        {
+          "en": "200 nm",
+          "hi": "200 nm"
+        },
+        {
+          "en": "400 nm",
+          "hi": "400 nm"
+        },
+        {
+          "en": "800 nm",
+          "hi": "800 nm"
+        }
+      ]
+    },
+    {
+      "id": "physics-semiconductor-electronics_Q043",
+      "difficulty": "Hard",
+      "topic": "Semiconductor Conductivity",
+      "subtopic": "Drift Conductivity",
+      "question": {
+        "en": "An n-type sample during a controlled physics trial has n_e = 1 × 10²⁰ m⁻³ and electron mobility 0.3 m²/(V·s). Estimate conductivity (e = 1.6×10⁻¹⁹ C).",
+        "hi": "एक नियंत्रित भौतिकी परीक्षण के दौरान एक n-प्रकार के नमूने में n_e = 1 × 10²⁰ m⁻³ और गतिशीलता 0.3 m²/(V·s) है। चालकता ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "9.6 S/m",
+          "hi": "9.6 S/m"
+        },
+        {
+          "en": "4.8 S/m",
+          "hi": "4.8 S/m"
+        },
+        {
+          "en": "2.4 S/m",
+          "hi": "2.4 S/m"
+        },
+        {
+          "en": "5.8 S/m",
+          "hi": "5.8 S/m"
+        }
+      ]
+    },
+    {
+      "id": "physics-semiconductor-electronics_Q044",
+      "difficulty": "Easy",
+      "topic": "p-n Junction",
+      "subtopic": "Barrier Electric Field",
+      "question": {
+        "en": "A junction barrier of 0.7 V spans a 1 μm depletion width during a controlled physics trial. Estimate the average barrier electric field.",
+        "hi": "एक नियंत्रित भौतिकी परीक्षण के दौरान 1 μm चौड़ी अवक्षय परत पर 0.7 V का रोधिका विभव है। औसत रोधिका विद्युत क्षेत्र ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "1400 kV/m",
+          "hi": "1400 kV/m"
+        },
+        {
+          "en": "700 kV/m",
+          "hi": "700 kV/m"
+        },
+        {
+          "en": "350 kV/m",
+          "hi": "350 kV/m"
+        },
+        {
+          "en": "900 kV/m",
+          "hi": "900 kV/m"
+        }
+      ]
+    },
+    {
+      "id": "physics-semiconductor-electronics_Q045",
+      "difficulty": "Easy",
+      "topic": "BJT Currents",
+      "subtopic": "Emitter Current KCL",
+      "question": {
+        "en": "In an active transistor during a controlled physics trial, collector current is 14 mA and base current is 200 μA. Find the emitter current.",
+        "hi": "एक नियंत्रित भौतिकी परीक्षण के दौरान सक्रिय ट्रांजिस्टर में संग्राहक धारा 14 mA और आधार धारा 200 μA है। उत्सर्जक धारा ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "14.20 mA",
+          "hi": "14.20 mA"
+        },
+        {
+          "en": "13.80 mA",
+          "hi": "13.80 mA"
+        },
+        {
+          "en": "16.00 mA",
+          "hi": "16.00 mA"
+        },
+        {
+          "en": "28.40 mA",
+          "hi": "28.40 mA"
+        }
+      ]
+    },
+    {
+      "id": "physics-semiconductor-electronics_Q046",
+      "difficulty": "Hard",
+      "topic": "Zener Diode",
+      "subtopic": "Power Dissipation",
+      "question": {
+        "en": "Regulating at 7 V while sinking 20 mA during a controlled physics trial, how much power does a Zener diode dissipate?",
+        "hi": "एक नियंत्रित भौतिकी परीक्षण के दौरान 7 V पर नियमन करते हुए 20 mA धारा प्रवाहित करने वाला जेनर डायोड कितनी शक्ति क्षयित करता है?"
+      },
+      "options": [
+        {
+          "en": "280 mW",
+          "hi": "280 mW"
+        },
+        {
+          "en": "70 mW",
+          "hi": "70 mW"
+        },
+        {
+          "en": "140 mW",
+          "hi": "140 mW"
+        },
+        {
+          "en": "190 mW",
+          "hi": "190 mW"
+        }
+      ]
+    },
+    {
+      "id": "physics-semiconductor-electronics_Q047",
+      "difficulty": "Medium",
+      "topic": "Extrinsic Semiconductors",
+      "subtopic": "Mass Action Law",
+      "question": {
+        "en": "For a doped silicon sample in a calibrated measurement setup with n_i = 5 × 10¹⁰ cm⁻³ and electron density 5 × 10¹⁵ cm⁻³, find the hole concentration.",
+        "hi": "एक अंशांकित मापन व्यवस्था में n_i = 5 × 10¹⁰ cm⁻³ और इलेक्ट्रॉन सांद्रता 5 × 10¹⁵ cm⁻³ वाले अपमिश्रित सिलिकॉन में होल सांद्रता ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "10 × 10⁵ cm⁻³",
+          "hi": "10 × 10⁵ cm⁻³"
+        },
+        {
+          "en": "5 × 10¹⁰ cm⁻³",
+          "hi": "5 × 10¹⁰ cm⁻³"
+        },
+        {
+          "en": "5 × 10¹⁵ cm⁻³",
+          "hi": "5 × 10¹⁵ cm⁻³"
+        },
+        {
+          "en": "5 × 10⁵ cm⁻³",
+          "hi": "5 × 10⁵ cm⁻³"
+        }
+      ]
+    },
+    {
+      "id": "physics-semiconductor-electronics_Q048",
+      "difficulty": "Easy",
+      "topic": "p-n Junction Circuit",
+      "subtopic": "Diode Forward Current",
+      "question": {
+        "en": "A diode (knee voltage 0.6 V) is in series with a 100 Ω resistor and a 8 V battery in a calibrated measurement setup. Find the forward current.",
+        "hi": "एक अंशांकित मापन व्यवस्था में 0.6 V नी-वोल्टता वाला डायोड 100 Ω प्रतिरोधक और 8 V बैटरी के साथ श्रेणीक्रम में है। अग्र धारा ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "80 mA",
+          "hi": "80 mA"
+        },
+        {
+          "en": "148 mA",
+          "hi": "148 mA"
+        },
+        {
+          "en": "74 mA",
+          "hi": "74 mA"
+        },
+        {
+          "en": "70 mA",
+          "hi": "70 mA"
+        }
+      ]
+    },
+    {
+      "id": "physics-semiconductor-electronics_Q049",
+      "difficulty": "Easy",
+      "topic": "Rectifiers",
+      "subtopic": "Full-Wave Ripple Frequency",
+      "question": {
+        "en": "Driven by a 65 Hz AC mains in a calibrated measurement setup, a full-wave bridge rectifier produces a fundamental ripple frequency of:",
+        "hi": "एक अंशांकित मापन व्यवस्था में 65 Hz AC स्रोत से संचालित पूर्ण-तरंग सेतु दिष्टकारी की मूल ऊर्मिका (ripple) आवृत्ति कितनी होगी?"
+      },
+      "options": [
+        {
+          "en": "130 Hz",
+          "hi": "130 Hz"
+        },
+        {
+          "en": "65 Hz",
+          "hi": "65 Hz"
+        },
+        {
+          "en": "32 Hz",
+          "hi": "32 Hz"
+        },
+        {
+          "en": "260 Hz",
+          "hi": "260 Hz"
+        }
+      ]
+    },
+    {
+      "id": "physics-semiconductor-electronics_Q050",
+      "difficulty": "Hard",
+      "topic": "Zener Regulator",
+      "subtopic": "Zener Shunt Current",
+      "question": {
+        "en": "In a 12 V Zener regulator in a calibrated measurement setup with V_in = 18 V, series resistor 100 Ω, and load current 20 mA, find the Zener current.",
+        "hi": "एक अंशांकित मापन व्यवस्था में V_in = 18 V, श्रेणी प्रतिरोध 100 Ω तथा लोड धारा 20 mA वाले 12 V जेनर नियामक में जेनर धारा ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "60 mA",
+          "hi": "60 mA"
+        },
+        {
+          "en": "20 mA",
+          "hi": "20 mA"
+        },
+        {
+          "en": "50 mA",
+          "hi": "50 mA"
+        },
+        {
+          "en": "40 mA",
+          "hi": "40 mA"
+        }
+      ]
+    },
+    {
+      "id": "physics-semiconductor-electronics_Q051",
+      "difficulty": "Medium",
+      "topic": "BJT Parameters",
+      "subtopic": "Alpha-Beta Conversion",
+      "question": {
+        "en": "A bipolar transistor in a calibrated measurement setup has common-base current gain α = 34/35. Calculate its common-emitter gain β.",
+        "hi": "एक अंशांकित मापन व्यवस्था में एक द्विध्रुवी ट्रांजिस्टर का उभयनिष्ठ-आधार धारा लाभ α = 34/35 है। इसका उभयनिष्ठ-उत्सर्जक लाभ β ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "35",
+          "hi": "35"
+        },
+        {
+          "en": "33",
+          "hi": "33"
+        },
+        {
+          "en": "68",
+          "hi": "68"
+        },
+        {
+          "en": "34",
+          "hi": "34"
+        }
+      ]
+    },
+    {
+      "id": "physics-semiconductor-electronics_Q052",
+      "difficulty": "Medium",
+      "topic": "CE Amplifier",
+      "subtopic": "Voltage Gain",
+      "question": {
+        "en": "A common-emitter stage in a calibrated measurement setup has β = 80, input resistance 1 kΩ, and load 2 kΩ. Find the voltage gain magnitude.",
+        "hi": "एक अंशांकित मापन व्यवस्था में एक उभयनिष्ठ-उत्सर्जक प्रवर्धक में β = 80, निवेश प्रतिरोध 1 kΩ और लोड 2 kΩ है। वोल्टता लाभ का परिमाण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "160",
+          "hi": "160"
+        },
+        {
+          "en": "80",
+          "hi": "80"
+        },
+        {
+          "en": "320",
+          "hi": "320"
+        },
+        {
+          "en": "185",
+          "hi": "185"
+        }
+      ]
+    },
+    {
+      "id": "physics-semiconductor-electronics_Q053",
+      "difficulty": "Easy",
+      "topic": "Digital Electronics",
+      "subtopic": "Boolean Gate Evaluation",
+      "question": {
+        "en": "For logic inputs A = 1 and B = 1 in a calibrated measurement setup, evaluate Y = (A · B)' + A'.",
+        "hi": "एक अंशांकित मापन व्यवस्था में तार्किक निवेश A = 1 और B = 1 के लिए Y = (A · B)' + A' का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "1",
+          "hi": "1"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "Undefined",
+          "hi": "अपरिभाषित"
+        },
+        {
+          "en": "0",
+          "hi": "0"
+        }
+      ]
+    },
+    {
+      "id": "physics-semiconductor-electronics_Q054",
+      "difficulty": "Medium",
+      "topic": "Optoelectronic Devices",
+      "subtopic": "Bandgap Wavelength Threshold",
+      "question": {
+        "en": "Using hc = 1240 eV·nm in a calibrated measurement setup, find the maximum wavelength detectable by a photodiode with bandgap 1.24 eV.",
+        "hi": "एक अंशांकित मापन व्यवस्था में hc = 1240 eV·nm लेकर 1.24 eV ऊर्जा अंतराल वाले फोटोडायोड द्वारा संसूचित अधिकतम तरंगदैर्ध्य ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "1100 nm",
+          "hi": "1100 nm"
+        },
+        {
+          "en": "500 nm",
+          "hi": "500 nm"
+        },
+        {
+          "en": "1000 nm",
+          "hi": "1000 nm"
+        },
+        {
+          "en": "2000 nm",
+          "hi": "2000 nm"
+        }
+      ]
+    },
+    {
+      "id": "physics-semiconductor-electronics_Q055",
+      "difficulty": "Hard",
+      "topic": "Semiconductor Conductivity",
+      "subtopic": "Drift Conductivity",
+      "question": {
+        "en": "An n-type sample in a calibrated measurement setup has n_e = 1 × 10²⁰ m⁻³ and electron mobility 0.4 m²/(V·s). Estimate conductivity (e = 1.6×10⁻¹⁹ C).",
+        "hi": "एक अंशांकित मापन व्यवस्था में एक n-प्रकार के नमूने में n_e = 1 × 10²⁰ m⁻³ और गतिशीलता 0.4 m²/(V·s) है। चालकता ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "6.4 S/m",
+          "hi": "6.4 S/m"
+        },
+        {
+          "en": "12.8 S/m",
+          "hi": "12.8 S/m"
+        },
+        {
+          "en": "3.2 S/m",
+          "hi": "3.2 S/m"
+        },
+        {
+          "en": "7.4 S/m",
+          "hi": "7.4 S/m"
+        }
+      ]
+    },
+    {
+      "id": "physics-semiconductor-electronics_Q056",
+      "difficulty": "Easy",
+      "topic": "p-n Junction",
+      "subtopic": "Barrier Electric Field",
+      "question": {
+        "en": "A junction barrier of 0.8 V spans a 1 μm depletion width in a calibrated measurement setup. Estimate the average barrier electric field.",
+        "hi": "एक अंशांकित मापन व्यवस्था में 1 μm चौड़ी अवक्षय परत पर 0.8 V का रोधिका विभव है। औसत रोधिका विद्युत क्षेत्र ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "1600 kV/m",
+          "hi": "1600 kV/m"
+        },
+        {
+          "en": "400 kV/m",
+          "hi": "400 kV/m"
+        },
+        {
+          "en": "800 kV/m",
+          "hi": "800 kV/m"
+        },
+        {
+          "en": "1000 kV/m",
+          "hi": "1000 kV/m"
+        }
+      ]
+    },
+    {
+      "id": "physics-semiconductor-electronics_Q057",
+      "difficulty": "Easy",
+      "topic": "BJT Currents",
+      "subtopic": "Emitter Current KCL",
+      "question": {
+        "en": "In an active transistor in a calibrated measurement setup, collector current is 16 mA and base current is 250 μA. Find the emitter current.",
+        "hi": "एक अंशांकित मापन व्यवस्था में सक्रिय ट्रांजिस्टर में संग्राहक धारा 16 mA और आधार धारा 250 μA है। उत्सर्जक धारा ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "16.25 mA",
+          "hi": "16.25 mA"
+        },
+        {
+          "en": "15.75 mA",
+          "hi": "15.75 mA"
+        },
+        {
+          "en": "18.50 mA",
+          "hi": "18.50 mA"
+        },
+        {
+          "en": "32.50 mA",
+          "hi": "32.50 mA"
+        }
+      ]
+    },
+    {
+      "id": "physics-semiconductor-electronics_Q058",
+      "difficulty": "Hard",
+      "topic": "Zener Diode",
+      "subtopic": "Power Dissipation",
+      "question": {
+        "en": "Regulating at 8 V while sinking 20 mA in a calibrated measurement setup, how much power does a Zener diode dissipate?",
+        "hi": "एक अंशांकित मापन व्यवस्था में 8 V पर नियमन करते हुए 20 mA धारा प्रवाहित करने वाला जेनर डायोड कितनी शक्ति क्षयित करता है?"
+      },
+      "options": [
+        {
+          "en": "160 mW",
+          "hi": "160 mW"
+        },
+        {
+          "en": "320 mW",
+          "hi": "320 mW"
+        },
+        {
+          "en": "80 mW",
+          "hi": "80 mW"
+        },
+        {
+          "en": "210 mW",
+          "hi": "210 mW"
+        }
+      ]
+    },
+    {
+      "id": "physics-semiconductor-electronics_Q059",
+      "difficulty": "Medium",
+      "topic": "Extrinsic Semiconductors",
+      "subtopic": "Mass Action Law",
+      "question": {
+        "en": "For a doped silicon sample within an isolated physical system with n_i = 2 × 10¹⁰ cm⁻³ and electron density 2 × 10¹⁵ cm⁻³, find the hole concentration.",
+        "hi": "एक विलगित भौतिक निकाय के भीतर n_i = 2 × 10¹⁰ cm⁻³ और इलेक्ट्रॉन सांद्रता 2 × 10¹⁵ cm⁻³ वाले अपमिश्रित सिलिकॉन में होल सांद्रता ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "2 × 10⁵ cm⁻³",
+          "hi": "2 × 10⁵ cm⁻³"
+        },
+        {
+          "en": "4 × 10⁵ cm⁻³",
+          "hi": "4 × 10⁵ cm⁻³"
+        },
+        {
+          "en": "2 × 10¹⁰ cm⁻³",
+          "hi": "2 × 10¹⁰ cm⁻³"
+        },
+        {
+          "en": "2 × 10¹⁵ cm⁻³",
+          "hi": "2 × 10¹⁵ cm⁻³"
+        }
+      ]
+    },
+    {
+      "id": "physics-semiconductor-electronics_Q060",
+      "difficulty": "Easy",
+      "topic": "p-n Junction Circuit",
+      "subtopic": "Diode Forward Current",
+      "question": {
+        "en": "A diode (knee voltage 0.6 V) is in series with a 100 Ω resistor and a 9 V battery within an isolated physical system. Find the forward current.",
+        "hi": "एक विलगित भौतिक निकाय के भीतर 0.6 V नी-वोल्टता वाला डायोड 100 Ω प्रतिरोधक और 9 V बैटरी के साथ श्रेणीक्रम में है। अग्र धारा ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "90 mA",
+          "hi": "90 mA"
+        },
+        {
+          "en": "84 mA",
+          "hi": "84 mA"
+        },
+        {
+          "en": "168 mA",
+          "hi": "168 mA"
+        },
+        {
+          "en": "80 mA",
+          "hi": "80 mA"
+        }
+      ]
+    },
+    {
+      "id": "physics-semiconductor-electronics_Q061",
+      "difficulty": "Easy",
+      "topic": "Rectifiers",
+      "subtopic": "Full-Wave Ripple Frequency",
+      "question": {
+        "en": "Driven by a 70 Hz AC mains within an isolated physical system, a full-wave bridge rectifier produces a fundamental ripple frequency of:",
+        "hi": "एक विलगित भौतिक निकाय के भीतर 70 Hz AC स्रोत से संचालित पूर्ण-तरंग सेतु दिष्टकारी की मूल ऊर्मिका (ripple) आवृत्ति कितनी होगी?"
+      },
+      "options": [
+        {
+          "en": "140 Hz",
+          "hi": "140 Hz"
+        },
+        {
+          "en": "70 Hz",
+          "hi": "70 Hz"
+        },
+        {
+          "en": "35 Hz",
+          "hi": "35 Hz"
+        },
+        {
+          "en": "280 Hz",
+          "hi": "280 Hz"
+        }
+      ]
+    },
+    {
+      "id": "physics-semiconductor-electronics_Q062",
+      "difficulty": "Hard",
+      "topic": "Zener Regulator",
+      "subtopic": "Zener Shunt Current",
+      "question": {
+        "en": "In a 6 V Zener regulator within an isolated physical system with V_in = 14 V, series resistor 100 Ω, and load current 30 mA, find the Zener current.",
+        "hi": "एक विलगित भौतिक निकाय के भीतर V_in = 14 V, श्रेणी प्रतिरोध 100 Ω तथा लोड धारा 30 mA वाले 6 V जेनर नियामक में जेनर धारा ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "80 mA",
+          "hi": "80 mA"
+        },
+        {
+          "en": "30 mA",
+          "hi": "30 mA"
+        },
+        {
+          "en": "50 mA",
+          "hi": "50 mA"
+        },
+        {
+          "en": "70 mA",
+          "hi": "70 mA"
+        }
+      ]
+    },
+    {
+      "id": "physics-semiconductor-electronics_Q063",
+      "difficulty": "Medium",
+      "topic": "BJT Parameters",
+      "subtopic": "Alpha-Beta Conversion",
+      "question": {
+        "en": "A bipolar transistor within an isolated physical system has common-base current gain α = 39/40. Calculate its common-emitter gain β.",
+        "hi": "एक विलगित भौतिक निकाय के भीतर एक द्विध्रुवी ट्रांजिस्टर का उभयनिष्ठ-आधार धारा लाभ α = 39/40 है। इसका उभयनिष्ठ-उत्सर्जक लाभ β ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "40",
+          "hi": "40"
+        },
+        {
+          "en": "39",
+          "hi": "39"
+        },
+        {
+          "en": "38",
+          "hi": "38"
+        },
+        {
+          "en": "78",
+          "hi": "78"
+        }
+      ]
+    },
+    {
+      "id": "physics-semiconductor-electronics_Q064",
+      "difficulty": "Medium",
+      "topic": "CE Amplifier",
+      "subtopic": "Voltage Gain",
+      "question": {
+        "en": "A common-emitter stage within an isolated physical system has β = 90, input resistance 1 kΩ, and load 2 kΩ. Find the voltage gain magnitude.",
+        "hi": "एक विलगित भौतिक निकाय के भीतर एक उभयनिष्ठ-उत्सर्जक प्रवर्धक में β = 90, निवेश प्रतिरोध 1 kΩ और लोड 2 kΩ है। वोल्टता लाभ का परिमाण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "90",
+          "hi": "90"
+        },
+        {
+          "en": "360",
+          "hi": "360"
+        },
+        {
+          "en": "180",
+          "hi": "180"
+        },
+        {
+          "en": "205",
+          "hi": "205"
+        }
+      ]
+    },
+    {
+      "id": "physics-semiconductor-electronics_Q065",
+      "difficulty": "Easy",
+      "topic": "Digital Electronics",
+      "subtopic": "Boolean Gate Evaluation",
+      "question": {
+        "en": "For logic inputs A = 0 and B = 0 within an isolated physical system, evaluate Y = (A + B)' · B.",
+        "hi": "एक विलगित भौतिक निकाय के भीतर तार्किक निवेश A = 0 और B = 0 के लिए Y = (A + B)' · B का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "1",
+          "hi": "1"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "0",
+          "hi": "0"
+        },
+        {
+          "en": "Undefined",
+          "hi": "अपरिभाषित"
+        }
+      ]
+    },
+    {
+      "id": "physics-semiconductor-electronics_Q066",
+      "difficulty": "Medium",
+      "topic": "Optoelectronic Devices",
+      "subtopic": "Bandgap Wavelength Threshold",
+      "question": {
+        "en": "Using hc = 1240 eV·nm within an isolated physical system, find the maximum wavelength detectable by a photodiode with bandgap 1.55 eV.",
+        "hi": "एक विलगित भौतिक निकाय के भीतर hc = 1240 eV·nm लेकर 1.55 eV ऊर्जा अंतराल वाले फोटोडायोड द्वारा संसूचित अधिकतम तरंगदैर्ध्य ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "900 nm",
+          "hi": "900 nm"
+        },
+        {
+          "en": "400 nm",
+          "hi": "400 nm"
+        },
+        {
+          "en": "800 nm",
+          "hi": "800 nm"
+        },
+        {
+          "en": "1600 nm",
+          "hi": "1600 nm"
+        }
+      ]
+    },
+    {
+      "id": "physics-semiconductor-electronics_Q067",
+      "difficulty": "Hard",
+      "topic": "Semiconductor Conductivity",
+      "subtopic": "Drift Conductivity",
+      "question": {
+        "en": "An n-type sample within an isolated physical system has n_e = 1 × 10²⁰ m⁻³ and electron mobility 0.5 m²/(V·s). Estimate conductivity (e = 1.6×10⁻¹⁹ C).",
+        "hi": "एक विलगित भौतिक निकाय के भीतर एक n-प्रकार के नमूने में n_e = 1 × 10²⁰ m⁻³ और गतिशीलता 0.5 m²/(V·s) है। चालकता ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "16.0 S/m",
+          "hi": "16.0 S/m"
+        },
+        {
+          "en": "8.0 S/m",
+          "hi": "8.0 S/m"
+        },
+        {
+          "en": "4.0 S/m",
+          "hi": "4.0 S/m"
+        },
+        {
+          "en": "9.0 S/m",
+          "hi": "9.0 S/m"
+        }
+      ]
+    },
+    {
+      "id": "physics-semiconductor-electronics_Q068",
+      "difficulty": "Easy",
+      "topic": "p-n Junction",
+      "subtopic": "Barrier Electric Field",
+      "question": {
+        "en": "A junction barrier of 0.9 V spans a 1 μm depletion width within an isolated physical system. Estimate the average barrier electric field.",
+        "hi": "एक विलगित भौतिक निकाय के भीतर 1 μm चौड़ी अवक्षय परत पर 0.9 V का रोधिका विभव है। औसत रोधिका विद्युत क्षेत्र ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "1800 kV/m",
+          "hi": "1800 kV/m"
+        },
+        {
+          "en": "900 kV/m",
+          "hi": "900 kV/m"
+        },
+        {
+          "en": "450 kV/m",
+          "hi": "450 kV/m"
+        },
+        {
+          "en": "1100 kV/m",
+          "hi": "1100 kV/m"
+        }
+      ]
+    },
+    {
+      "id": "physics-semiconductor-electronics_Q069",
+      "difficulty": "Easy",
+      "topic": "BJT Currents",
+      "subtopic": "Emitter Current KCL",
+      "question": {
+        "en": "In an active transistor within an isolated physical system, collector current is 18 mA and base current is 300 μA. Find the emitter current.",
+        "hi": "एक विलगित भौतिक निकाय के भीतर सक्रिय ट्रांजिस्टर में संग्राहक धारा 18 mA और आधार धारा 300 μA है। उत्सर्जक धारा ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "17.70 mA",
+          "hi": "17.70 mA"
+        },
+        {
+          "en": "21.00 mA",
+          "hi": "21.00 mA"
+        },
+        {
+          "en": "18.30 mA",
+          "hi": "18.30 mA"
+        },
+        {
+          "en": "36.60 mA",
+          "hi": "36.60 mA"
+        }
+      ]
+    },
+    {
+      "id": "physics-semiconductor-electronics_Q070",
+      "difficulty": "Hard",
+      "topic": "Zener Diode",
+      "subtopic": "Power Dissipation",
+      "question": {
+        "en": "Regulating at 9 V while sinking 20 mA within an isolated physical system, how much power does a Zener diode dissipate?",
+        "hi": "एक विलगित भौतिक निकाय के भीतर 9 V पर नियमन करते हुए 20 mA धारा प्रवाहित करने वाला जेनर डायोड कितनी शक्ति क्षयित करता है?"
+      },
+      "options": [
+        {
+          "en": "180 mW",
+          "hi": "180 mW"
+        },
+        {
+          "en": "360 mW",
+          "hi": "360 mW"
+        },
+        {
+          "en": "90 mW",
+          "hi": "90 mW"
+        },
+        {
+          "en": "230 mW",
+          "hi": "230 mW"
+        }
+      ]
+    },
+    {
+      "id": "physics-semiconductor-electronics_Q071",
+      "difficulty": "Medium",
+      "topic": "Extrinsic Semiconductors",
+      "subtopic": "Mass Action Law",
+      "question": {
+        "en": "For a doped silicon sample during a benchtop test observation with n_i = 3 × 10¹⁰ cm⁻³ and electron density 3 × 10¹⁵ cm⁻³, find the hole concentration.",
+        "hi": "एक बेंचटॉप परीक्षण अवलोकन के दौरान n_i = 3 × 10¹⁰ cm⁻³ और इलेक्ट्रॉन सांद्रता 3 × 10¹⁵ cm⁻³ वाले अपमिश्रित सिलिकॉन में होल सांद्रता ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "3 × 10⁵ cm⁻³",
+          "hi": "3 × 10⁵ cm⁻³"
+        },
+        {
+          "en": "6 × 10⁵ cm⁻³",
+          "hi": "6 × 10⁵ cm⁻³"
+        },
+        {
+          "en": "3 × 10¹⁰ cm⁻³",
+          "hi": "3 × 10¹⁰ cm⁻³"
+        },
+        {
+          "en": "3 × 10¹⁵ cm⁻³",
+          "hi": "3 × 10¹⁵ cm⁻³"
+        }
+      ]
+    },
+    {
+      "id": "physics-semiconductor-electronics_Q072",
+      "difficulty": "Easy",
+      "topic": "p-n Junction Circuit",
+      "subtopic": "Diode Forward Current",
+      "question": {
+        "en": "A diode (knee voltage 0.6 V) is in series with a 100 Ω resistor and a 10 V battery during a benchtop test observation. Find the forward current.",
+        "hi": "एक बेंचटॉप परीक्षण अवलोकन के दौरान 0.6 V नी-वोल्टता वाला डायोड 100 Ω प्रतिरोधक और 10 V बैटरी के साथ श्रेणीक्रम में है। अग्र धारा ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "100 mA",
+          "hi": "100 mA"
+        },
+        {
+          "en": "188 mA",
+          "hi": "188 mA"
+        },
+        {
+          "en": "94 mA",
+          "hi": "94 mA"
+        },
+        {
+          "en": "90 mA",
+          "hi": "90 mA"
+        }
+      ]
+    },
+    {
+      "id": "physics-semiconductor-electronics_Q073",
+      "difficulty": "Easy",
+      "topic": "Rectifiers",
+      "subtopic": "Full-Wave Ripple Frequency",
+      "question": {
+        "en": "Driven by a 75 Hz AC mains during a benchtop test observation, a full-wave bridge rectifier produces a fundamental ripple frequency of:",
+        "hi": "एक बेंचटॉप परीक्षण अवलोकन के दौरान 75 Hz AC स्रोत से संचालित पूर्ण-तरंग सेतु दिष्टकारी की मूल ऊर्मिका (ripple) आवृत्ति कितनी होगी?"
+      },
+      "options": [
+        {
+          "en": "75 Hz",
+          "hi": "75 Hz"
+        },
+        {
+          "en": "150 Hz",
+          "hi": "150 Hz"
+        },
+        {
+          "en": "37 Hz",
+          "hi": "37 Hz"
+        },
+        {
+          "en": "300 Hz",
+          "hi": "300 Hz"
+        }
+      ]
+    },
+    {
+      "id": "physics-semiconductor-electronics_Q074",
+      "difficulty": "Hard",
+      "topic": "Zener Regulator",
+      "subtopic": "Zener Shunt Current",
+      "question": {
+        "en": "In a 8 V Zener regulator during a benchtop test observation with V_in = 16 V, series resistor 100 Ω, and load current 40 mA, find the Zener current.",
+        "hi": "एक बेंचटॉप परीक्षण अवलोकन के दौरान V_in = 16 V, श्रेणी प्रतिरोध 100 Ω तथा लोड धारा 40 mA वाले 8 V जेनर नियामक में जेनर धारा ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "80 mA",
+          "hi": "80 mA"
+        },
+        {
+          "en": "40 mA",
+          "hi": "40 mA"
+        },
+        {
+          "en": "60 mA",
+          "hi": "60 mA"
+        },
+        {
+          "en": "50 mA",
+          "hi": "50 mA"
+        }
+      ]
+    },
+    {
+      "id": "physics-semiconductor-electronics_Q075",
+      "difficulty": "Medium",
+      "topic": "BJT Parameters",
+      "subtopic": "Alpha-Beta Conversion",
+      "question": {
+        "en": "A bipolar transistor during a benchtop test observation has common-base current gain α = 44/45. Calculate its common-emitter gain β.",
+        "hi": "एक बेंचटॉप परीक्षण अवलोकन के दौरान एक द्विध्रुवी ट्रांजिस्टर का उभयनिष्ठ-आधार धारा लाभ α = 44/45 है। इसका उभयनिष्ठ-उत्सर्जक लाभ β ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "44",
+          "hi": "44"
+        },
+        {
+          "en": "45",
+          "hi": "45"
+        },
+        {
+          "en": "43",
+          "hi": "43"
+        },
+        {
+          "en": "88",
+          "hi": "88"
+        }
+      ]
+    },
+    {
+      "id": "physics-semiconductor-electronics_Q076",
+      "difficulty": "Hard",
+      "question": {
+        "en": "In a Zener voltage regulator, V_in = 18 V, series resistor R_s = 200 Ω, Zener breakdown V_Z = 6 V, and load resistor R_L = 600 Ω. Find the current through the Zener diode in mA.",
+        "hi": "एक ज़ेनर वोल्टता नियंत्रक में V_in = 18 V, श्रेणी प्रतिरोध R_s = 200 Ω, ज़ेनर वोल्टता V_Z = 6 V तथा लोड प्रतिरोध R_L = 600 Ω है। ज़ेनर डायोड से प्रवाहित धारा (mA में) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "50 mA",
+          "hi": "50 mA"
+        },
+        {
+          "en": "10",
+          "hi": "10"
+        },
+        {
+          "en": "70",
+          "hi": "70"
+        },
+        {
+          "en": "60",
+          "hi": "60"
+        }
+      ]
+    },
+    {
+      "id": "physics-semiconductor-electronics_Q077",
+      "difficulty": "Hard",
+      "question": {
+        "en": "A silicon diode (forward barrier potential 0.7 V) is forward-biased in series with a 200 Ω resistor across a 4.7 V DC source. Find the circuit current in mA.",
+        "hi": "एक सिलिकॉन डायोड (अग्र प्राचीर विभव 0.7 V) को 200 Ω प्रतिरोध के साथ श्रेणीक्रम में 4.7 V DC स्रोत से अग्र अभिनत किया गया है। परिपथ धारा (mA में) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "10",
+          "hi": "10"
+        },
+        {
+          "en": "47/2",
+          "hi": "47/2"
+        },
+        {
+          "en": "25",
+          "hi": "25"
+        },
+        {
+          "en": "20 mA",
+          "hi": "20 mA"
+        }
+      ]
+    },
+    {
+      "id": "physics-semiconductor-electronics_Q078",
+      "difficulty": "Medium",
+      "topic": "CE Amplifier",
+      "subtopic": "Voltage Gain",
+      "question": {
+        "en": "A common-emitter stage during a benchtop test observation has β = 50, input resistance 2 kΩ, and load 4 kΩ. Find the voltage gain magnitude.",
+        "hi": "एक बेंचटॉप परीक्षण अवलोकन के दौरान एक उभयनिष्ठ-उत्सर्जक प्रवर्धक में β = 50, निवेश प्रतिरोध 2 kΩ और लोड 4 kΩ है। वोल्टता लाभ का परिमाण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "50",
+          "hi": "50"
+        },
+        {
+          "en": "100",
+          "hi": "100"
+        },
+        {
+          "en": "200",
+          "hi": "200"
+        },
+        {
+          "en": "125",
+          "hi": "125"
+        }
+      ]
+    },
+    {
+      "id": "physics-semiconductor-electronics_Q079",
+      "difficulty": "Easy",
+      "topic": "Digital Electronics",
+      "subtopic": "Boolean Gate Evaluation",
+      "question": {
+        "en": "For logic inputs A = 1 and B = 0 during a benchtop test observation, evaluate Y = A ⊕ (A · B).",
+        "hi": "एक बेंचटॉप परीक्षण अवलोकन के दौरान तार्किक निवेश A = 1 और B = 0 के लिए Y = A ⊕ (A · B) का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "0",
+          "hi": "0"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "Undefined",
+          "hi": "अपरिभाषित"
+        }
+      ]
+    },
+    {
+      "id": "physics-semiconductor-electronics_Q080",
+      "difficulty": "Medium",
+      "topic": "Optoelectronic Devices",
+      "subtopic": "Bandgap Wavelength Threshold",
+      "question": {
+        "en": "Using hc = 1240 eV·nm during a benchtop test observation, find the maximum wavelength detectable by a photodiode with bandgap 4.0 eV.",
+        "hi": "एक बेंचटॉप परीक्षण अवलोकन के दौरान hc = 1240 eV·nm लेकर 4.0 eV ऊर्जा अंतराल वाले फोटोडायोड द्वारा संसूचित अधिकतम तरंगदैर्ध्य ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "410 nm",
+          "hi": "410 nm"
+        },
+        {
+          "en": "310 nm",
+          "hi": "310 nm"
+        },
+        {
+          "en": "155 nm",
+          "hi": "155 nm"
+        },
+        {
+          "en": "620 nm",
+          "hi": "620 nm"
+        }
+      ]
+    },
+    {
+      "id": "physics-semiconductor-electronics_Q081",
+      "difficulty": "Hard",
+      "topic": "Semiconductor Conductivity",
+      "subtopic": "Drift Conductivity",
+      "question": {
+        "en": "An n-type sample during a benchtop test observation has n_e = 2 × 10²⁰ m⁻³ and electron mobility 0.1 m²/(V·s). Estimate conductivity (e = 1.6×10⁻¹⁹ C).",
+        "hi": "एक बेंचटॉप परीक्षण अवलोकन के दौरान एक n-प्रकार के नमूने में n_e = 2 × 10²⁰ m⁻³ और गतिशीलता 0.1 m²/(V·s) है। चालकता ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "6.4 S/m",
+          "hi": "6.4 S/m"
+        },
+        {
+          "en": "3.2 S/m",
+          "hi": "3.2 S/m"
+        },
+        {
+          "en": "1.6 S/m",
+          "hi": "1.6 S/m"
+        },
+        {
+          "en": "4.2 S/m",
+          "hi": "4.2 S/m"
+        }
+      ]
+    },
+    {
+      "id": "physics-semiconductor-electronics_Q082",
+      "difficulty": "Easy",
+      "topic": "p-n Junction",
+      "subtopic": "Barrier Electric Field",
+      "question": {
+        "en": "A junction barrier of 0.5 V spans a 1 μm depletion width during a benchtop test observation. Estimate the average barrier electric field.",
+        "hi": "एक बेंचटॉप परीक्षण अवलोकन के दौरान 1 μm चौड़ी अवक्षय परत पर 0.5 V का रोधिका विभव है। औसत रोधिका विद्युत क्षेत्र ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "1000 kV/m",
+          "hi": "1000 kV/m"
+        },
+        {
+          "en": "500 kV/m",
+          "hi": "500 kV/m"
+        },
+        {
+          "en": "250 kV/m",
+          "hi": "250 kV/m"
+        },
+        {
+          "en": "700 kV/m",
+          "hi": "700 kV/m"
+        }
+      ]
+    },
+    {
+      "id": "physics-semiconductor-electronics_Q083",
+      "difficulty": "Easy",
+      "topic": "BJT Currents",
+      "subtopic": "Emitter Current KCL",
+      "question": {
+        "en": "In an active transistor during a benchtop test observation, collector current is 20 mA and base current is 100 μA. Find the emitter current.",
+        "hi": "एक बेंचटॉप परीक्षण अवलोकन के दौरान सक्रिय ट्रांजिस्टर में संग्राहक धारा 20 mA और आधार धारा 100 μA है। उत्सर्जक धारा ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "20.10 mA",
+          "hi": "20.10 mA"
+        },
+        {
+          "en": "19.90 mA",
+          "hi": "19.90 mA"
+        },
+        {
+          "en": "21.00 mA",
+          "hi": "21.00 mA"
+        },
+        {
+          "en": "40.20 mA",
+          "hi": "40.20 mA"
+        }
+      ]
+    },
+    {
+      "id": "physics-semiconductor-electronics_Q084",
+      "difficulty": "Hard",
+      "topic": "Zener Diode",
+      "subtopic": "Power Dissipation",
+      "question": {
+        "en": "Regulating at 10 V while sinking 20 mA during a benchtop test observation, how much power does a Zener diode dissipate?",
+        "hi": "एक बेंचटॉप परीक्षण अवलोकन के दौरान 10 V पर नियमन करते हुए 20 mA धारा प्रवाहित करने वाला जेनर डायोड कितनी शक्ति क्षयित करता है?"
+      },
+      "options": [
+        {
+          "en": "400 mW",
+          "hi": "400 mW"
+        },
+        {
+          "en": "100 mW",
+          "hi": "100 mW"
+        },
+        {
+          "en": "250 mW",
+          "hi": "250 mW"
+        },
+        {
+          "en": "200 mW",
+          "hi": "200 mW"
+        }
+      ]
+    },
+    {
+      "id": "physics-semiconductor-electronics_Q085",
+      "difficulty": "Medium",
+      "topic": "Extrinsic Semiconductors",
+      "subtopic": "Mass Action Law",
+      "question": {
+        "en": "For a doped silicon sample for a standard reference apparatus with n_i = 4 × 10¹⁰ cm⁻³ and electron density 4 × 10¹⁵ cm⁻³, find the hole concentration.",
+        "hi": "एक मानक संदर्भ उपकरण के लिए n_i = 4 × 10¹⁰ cm⁻³ और इलेक्ट्रॉन सांद्रता 4 × 10¹⁵ cm⁻³ वाले अपमिश्रित सिलिकॉन में होल सांद्रता ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "8 × 10⁵ cm⁻³",
+          "hi": "8 × 10⁵ cm⁻³"
+        },
+        {
+          "en": "4 × 10¹⁰ cm⁻³",
+          "hi": "4 × 10¹⁰ cm⁻³"
+        },
+        {
+          "en": "4 × 10¹⁵ cm⁻³",
+          "hi": "4 × 10¹⁵ cm⁻³"
+        },
+        {
+          "en": "4 × 10⁵ cm⁻³",
+          "hi": "4 × 10⁵ cm⁻³"
+        }
+      ]
+    },
+    {
+      "id": "physics-semiconductor-electronics_Q086",
+      "difficulty": "Easy",
+      "topic": "p-n Junction Circuit",
+      "subtopic": "Diode Forward Current",
+      "question": {
+        "en": "A diode (knee voltage 0.6 V) is in series with a 200 Ω resistor and a 5 V battery for a standard reference apparatus. Find the forward current.",
+        "hi": "एक मानक संदर्भ उपकरण के लिए 0.6 V नी-वोल्टता वाला डायोड 200 Ω प्रतिरोधक और 5 V बैटरी के साथ श्रेणीक्रम में है। अग्र धारा ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "28 mA",
+          "hi": "28 mA"
+        },
+        {
+          "en": "44 mA",
+          "hi": "44 mA"
+        },
+        {
+          "en": "18 mA",
+          "hi": "18 mA"
+        },
+        {
+          "en": "22 mA",
+          "hi": "22 mA"
+        }
+      ]
+    },
+    {
+      "id": "physics-semiconductor-electronics_Q087",
+      "difficulty": "Easy",
+      "topic": "Rectifiers",
+      "subtopic": "Full-Wave Ripple Frequency",
+      "question": {
+        "en": "Driven by a 80 Hz AC mains for a standard reference apparatus, a full-wave bridge rectifier produces a fundamental ripple frequency of:",
+        "hi": "एक मानक संदर्भ उपकरण के लिए 80 Hz AC स्रोत से संचालित पूर्ण-तरंग सेतु दिष्टकारी की मूल ऊर्मिका (ripple) आवृत्ति कितनी होगी?"
+      },
+      "options": [
+        {
+          "en": "80 Hz",
+          "hi": "80 Hz"
+        },
+        {
+          "en": "40 Hz",
+          "hi": "40 Hz"
+        },
+        {
+          "en": "320 Hz",
+          "hi": "320 Hz"
+        },
+        {
+          "en": "160 Hz",
+          "hi": "160 Hz"
+        }
+      ]
+    },
+    {
+      "id": "physics-semiconductor-electronics_Q088",
+      "difficulty": "Hard",
+      "topic": "Zener Regulator",
+      "subtopic": "Zener Shunt Current",
+      "question": {
+        "en": "In a 10 V Zener regulator for a standard reference apparatus with V_in = 18 V, series resistor 100 Ω, and load current 20 mA, find the Zener current.",
+        "hi": "एक मानक संदर्भ उपकरण के लिए V_in = 18 V, श्रेणी प्रतिरोध 100 Ω तथा लोड धारा 20 mA वाले 10 V जेनर नियामक में जेनर धारा ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "60 mA",
+          "hi": "60 mA"
+        },
+        {
+          "en": "80 mA",
+          "hi": "80 mA"
+        },
+        {
+          "en": "20 mA",
+          "hi": "20 mA"
+        },
+        {
+          "en": "70 mA",
+          "hi": "70 mA"
+        }
+      ]
+    },
+    {
+      "id": "physics-semiconductor-electronics_Q089",
+      "difficulty": "Medium",
+      "topic": "BJT Parameters",
+      "subtopic": "Alpha-Beta Conversion",
+      "question": {
+        "en": "A bipolar transistor for a standard reference apparatus has common-base current gain α = 49/50. Calculate its common-emitter gain β.",
+        "hi": "एक मानक संदर्भ उपकरण के लिए एक द्विध्रुवी ट्रांजिस्टर का उभयनिष्ठ-आधार धारा लाभ α = 49/50 है। इसका उभयनिष्ठ-उत्सर्जक लाभ β ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "50",
+          "hi": "50"
+        },
+        {
+          "en": "48",
+          "hi": "48"
+        },
+        {
+          "en": "49",
+          "hi": "49"
+        },
+        {
+          "en": "98",
+          "hi": "98"
+        }
+      ]
+    },
+    {
+      "id": "physics-semiconductor-electronics_Q090",
+      "difficulty": "Medium",
+      "topic": "CE Amplifier",
+      "subtopic": "Voltage Gain",
+      "question": {
+        "en": "A common-emitter stage for a standard reference apparatus has β = 60, input resistance 2 kΩ, and load 4 kΩ. Find the voltage gain magnitude.",
+        "hi": "एक मानक संदर्भ उपकरण के लिए एक उभयनिष्ठ-उत्सर्जक प्रवर्धक में β = 60, निवेश प्रतिरोध 2 kΩ और लोड 4 kΩ है। वोल्टता लाभ का परिमाण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "60",
+          "hi": "60"
+        },
+        {
+          "en": "120",
+          "hi": "120"
+        },
+        {
+          "en": "240",
+          "hi": "240"
+        },
+        {
+          "en": "145",
+          "hi": "145"
+        }
+      ]
+    },
+    {
+      "id": "physics-semiconductor-electronics_Q091",
+      "difficulty": "Easy",
+      "topic": "Digital Electronics",
+      "subtopic": "Boolean Gate Evaluation",
+      "question": {
+        "en": "For logic inputs A = 0 and B = 1 for a standard reference apparatus, evaluate Y = (A · B)' + A'.",
+        "hi": "एक मानक संदर्भ उपकरण के लिए तार्किक निवेश A = 0 और B = 1 के लिए Y = (A · B)' + A' का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "0",
+          "hi": "0"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        },
+        {
+          "en": "Undefined",
+          "hi": "अपरिभाषित"
+        }
+      ]
+    },
+    {
+      "id": "physics-semiconductor-electronics_Q092",
+      "difficulty": "Hard",
+      "topic": "Semiconductor Conductivity",
+      "subtopic": "Drift Conductivity",
+      "question": {
+        "en": "An n-type sample for a standard reference apparatus has n_e = 2 × 10²⁰ m⁻³ and electron mobility 0.2 m²/(V·s). Estimate conductivity (e = 1.6×10⁻¹⁹ C).",
+        "hi": "एक मानक संदर्भ उपकरण के लिए एक n-प्रकार के नमूने में n_e = 2 × 10²⁰ m⁻³ और गतिशीलता 0.2 m²/(V·s) है। चालकता ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "12.8 S/m",
+          "hi": "12.8 S/m"
+        },
+        {
+          "en": "6.4 S/m",
+          "hi": "6.4 S/m"
+        },
+        {
+          "en": "3.2 S/m",
+          "hi": "3.2 S/m"
+        },
+        {
+          "en": "7.4 S/m",
+          "hi": "7.4 S/m"
+        }
+      ]
+    },
+    {
+      "id": "physics-semiconductor-electronics_Q093",
+      "difficulty": "Easy",
+      "topic": "p-n Junction",
+      "subtopic": "Barrier Electric Field",
+      "question": {
+        "en": "A junction barrier of 0.6 V spans a 1 μm depletion width for a standard reference apparatus. Estimate the average barrier electric field.",
+        "hi": "एक मानक संदर्भ उपकरण के लिए 1 μm चौड़ी अवक्षय परत पर 0.6 V का रोधिका विभव है। औसत रोधिका विद्युत क्षेत्र ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "1200 kV/m",
+          "hi": "1200 kV/m"
+        },
+        {
+          "en": "300 kV/m",
+          "hi": "300 kV/m"
+        },
+        {
+          "en": "800 kV/m",
+          "hi": "800 kV/m"
+        },
+        {
+          "en": "600 kV/m",
+          "hi": "600 kV/m"
+        }
+      ]
+    },
+    {
+      "id": "physics-semiconductor-electronics_Q094",
+      "difficulty": "Easy",
+      "topic": "BJT Currents",
+      "subtopic": "Emitter Current KCL",
+      "question": {
+        "en": "In an active transistor for a standard reference apparatus, collector current is 22 mA and base current is 150 μA. Find the emitter current.",
+        "hi": "एक मानक संदर्भ उपकरण के लिए सक्रिय ट्रांजिस्टर में संग्राहक धारा 22 mA और आधार धारा 150 μA है। उत्सर्जक धारा ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "21.85 mA",
+          "hi": "21.85 mA"
+        },
+        {
+          "en": "23.50 mA",
+          "hi": "23.50 mA"
+        },
+        {
+          "en": "22.15 mA",
+          "hi": "22.15 mA"
+        },
+        {
+          "en": "44.30 mA",
+          "hi": "44.30 mA"
+        }
+      ]
+    },
+    {
+      "id": "physics-semiconductor-electronics_Q095",
+      "difficulty": "Hard",
+      "topic": "Zener Diode",
+      "subtopic": "Power Dissipation",
+      "question": {
+        "en": "Regulating at 5 V while sinking 30 mA for a standard reference apparatus, how much power does a Zener diode dissipate?",
+        "hi": "एक मानक संदर्भ उपकरण के लिए 5 V पर नियमन करते हुए 30 mA धारा प्रवाहित करने वाला जेनर डायोड कितनी शक्ति क्षयित करता है?"
+      },
+      "options": [
+        {
+          "en": "300 mW",
+          "hi": "300 mW"
+        },
+        {
+          "en": "75 mW",
+          "hi": "75 mW"
+        },
+        {
+          "en": "200 mW",
+          "hi": "200 mW"
+        },
+        {
+          "en": "150 mW",
+          "hi": "150 mW"
+        }
+      ]
+    },
+    {
+      "id": "physics-semiconductor-electronics_Q096",
+      "difficulty": "Medium",
+      "topic": "Extrinsic Semiconductors",
+      "subtopic": "Mass Action Law",
+      "question": {
+        "en": "For a doped silicon sample in an idealized theoretical model with n_i = 5 × 10¹⁰ cm⁻³ and electron density 5 × 10¹⁵ cm⁻³, find the hole concentration.",
+        "hi": "एक आदर्श सैद्धांतिक मॉडल में n_i = 5 × 10¹⁰ cm⁻³ और इलेक्ट्रॉन सांद्रता 5 × 10¹⁵ cm⁻³ वाले अपमिश्रित सिलिकॉन में होल सांद्रता ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "10 × 10⁵ cm⁻³",
+          "hi": "10 × 10⁵ cm⁻³"
+        },
+        {
+          "en": "5 × 10¹⁰ cm⁻³",
+          "hi": "5 × 10¹⁰ cm⁻³"
+        },
+        {
+          "en": "5 × 10¹⁵ cm⁻³",
+          "hi": "5 × 10¹⁵ cm⁻³"
+        },
+        {
+          "en": "5 × 10⁵ cm⁻³",
+          "hi": "5 × 10⁵ cm⁻³"
+        }
+      ]
+    },
+    {
+      "id": "physics-semiconductor-electronics_Q097",
+      "difficulty": "Easy",
+      "topic": "p-n Junction Circuit",
+      "subtopic": "Diode Forward Current",
+      "question": {
+        "en": "A diode (knee voltage 0.6 V) is in series with a 200 Ω resistor and a 6 V battery in an idealized theoretical model. Find the forward current.",
+        "hi": "एक आदर्श सैद्धांतिक मॉडल में 0.6 V नी-वोल्टता वाला डायोड 200 Ω प्रतिरोधक और 6 V बैटरी के साथ श्रेणीक्रम में है। अग्र धारा ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "33 mA",
+          "hi": "33 mA"
+        },
+        {
+          "en": "54 mA",
+          "hi": "54 mA"
+        },
+        {
+          "en": "27 mA",
+          "hi": "27 mA"
+        },
+        {
+          "en": "23 mA",
+          "hi": "23 mA"
+        }
+      ]
+    },
+    {
+      "id": "physics-semiconductor-electronics_Q098",
+      "difficulty": "Easy",
+      "topic": "Rectifiers",
+      "subtopic": "Full-Wave Ripple Frequency",
+      "question": {
+        "en": "Driven by a 85 Hz AC mains in an idealized theoretical model, a full-wave bridge rectifier produces a fundamental ripple frequency of:",
+        "hi": "एक आदर्श सैद्धांतिक मॉडल में 85 Hz AC स्रोत से संचालित पूर्ण-तरंग सेतु दिष्टकारी की मूल ऊर्मिका (ripple) आवृत्ति कितनी होगी?"
+      },
+      "options": [
+        {
+          "en": "85 Hz",
+          "hi": "85 Hz"
+        },
+        {
+          "en": "42 Hz",
+          "hi": "42 Hz"
+        },
+        {
+          "en": "340 Hz",
+          "hi": "340 Hz"
+        },
+        {
+          "en": "170 Hz",
+          "hi": "170 Hz"
+        }
+      ]
+    },
+    {
+      "id": "physics-semiconductor-electronics_Q099",
+      "difficulty": "Hard",
+      "topic": "Zener Regulator",
+      "subtopic": "Zener Shunt Current",
+      "question": {
+        "en": "In a 12 V Zener regulator in an idealized theoretical model with V_in = 20 V, series resistor 100 Ω, and load current 30 mA, find the Zener current.",
+        "hi": "एक आदर्श सैद्धांतिक मॉडल में V_in = 20 V, श्रेणी प्रतिरोध 100 Ω तथा लोड धारा 30 mA वाले 12 V जेनर नियामक में जेनर धारा ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "80 mA",
+          "hi": "80 mA"
+        },
+        {
+          "en": "30 mA",
+          "hi": "30 mA"
+        },
+        {
+          "en": "70 mA",
+          "hi": "70 mA"
+        },
+        {
+          "en": "50 mA",
+          "hi": "50 mA"
+        }
+      ]
+    },
+    {
+      "id": "physics-semiconductor-electronics_Q100",
+      "difficulty": "Medium",
+      "topic": "BJT Parameters",
+      "subtopic": "Alpha-Beta Conversion",
+      "question": {
+        "en": "A bipolar transistor in an idealized theoretical model has common-base current gain α = 54/55. Calculate its common-emitter gain β.",
+        "hi": "एक आदर्श सैद्धांतिक मॉडल में एक द्विध्रुवी ट्रांजिस्टर का उभयनिष्ठ-आधार धारा लाभ α = 54/55 है। इसका उभयनिष्ठ-उत्सर्जक लाभ β ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "55",
+          "hi": "55"
+        },
+        {
+          "en": "54",
+          "hi": "54"
+        },
+        {
+          "en": "53",
+          "hi": "53"
+        },
+        {
+          "en": "108",
+          "hi": "108"
+        }
+      ]
+    },
+    {
+      "id": "physics-semiconductor-electronics_Q101",
+      "difficulty": "Medium",
+      "topic": "CE Amplifier",
+      "subtopic": "Voltage Gain",
+      "question": {
+        "en": "A common-emitter stage in an idealized theoretical model has β = 70, input resistance 2 kΩ, and load 4 kΩ. Find the voltage gain magnitude.",
+        "hi": "एक आदर्श सैद्धांतिक मॉडल में एक उभयनिष्ठ-उत्सर्जक प्रवर्धक में β = 70, निवेश प्रतिरोध 2 kΩ और लोड 4 kΩ है। वोल्टता लाभ का परिमाण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "70",
+          "hi": "70"
+        },
+        {
+          "en": "280",
+          "hi": "280"
+        },
+        {
+          "en": "140",
+          "hi": "140"
+        },
+        {
+          "en": "165",
+          "hi": "165"
+        }
+      ]
+    },
+    {
+      "id": "physics-semiconductor-electronics_Q102",
+      "difficulty": "Easy",
+      "topic": "Digital Electronics",
+      "subtopic": "Boolean Gate Evaluation",
+      "question": {
+        "en": "For logic inputs A = 1 and B = 1 in an idealized theoretical model, evaluate Y = (A + B)' · B.",
+        "hi": "एक आदर्श सैद्धांतिक मॉडल में तार्किक निवेश A = 1 और B = 1 के लिए Y = (A + B)' · B का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "1",
+          "hi": "1"
+        },
+        {
+          "en": "0",
+          "hi": "0"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "Undefined",
+          "hi": "अपरिभाषित"
+        }
+      ]
+    },
+    {
+      "id": "physics-semiconductor-electronics_Q103",
+      "difficulty": "Hard",
+      "topic": "Semiconductor Conductivity",
+      "subtopic": "Drift Conductivity",
+      "question": {
+        "en": "An n-type sample in an idealized theoretical model has n_e = 2 × 10²⁰ m⁻³ and electron mobility 0.3 m²/(V·s). Estimate conductivity (e = 1.6×10⁻¹⁹ C).",
+        "hi": "एक आदर्श सैद्धांतिक मॉडल में एक n-प्रकार के नमूने में n_e = 2 × 10²⁰ m⁻³ और गतिशीलता 0.3 m²/(V·s) है। चालकता ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "19.2 S/m",
+          "hi": "19.2 S/m"
+        },
+        {
+          "en": "4.8 S/m",
+          "hi": "4.8 S/m"
+        },
+        {
+          "en": "9.6 S/m",
+          "hi": "9.6 S/m"
+        },
+        {
+          "en": "10.6 S/m",
+          "hi": "10.6 S/m"
+        }
+      ]
+    },
+    {
+      "id": "physics-semiconductor-electronics_Q104",
+      "difficulty": "Easy",
+      "topic": "p-n Junction",
+      "subtopic": "Barrier Electric Field",
+      "question": {
+        "en": "A junction barrier of 0.7 V spans a 1 μm depletion width in an idealized theoretical model. Estimate the average barrier electric field.",
+        "hi": "एक आदर्श सैद्धांतिक मॉडल में 1 μm चौड़ी अवक्षय परत पर 0.7 V का रोधिका विभव है। औसत रोधिका विद्युत क्षेत्र ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "1400 kV/m",
+          "hi": "1400 kV/m"
+        },
+        {
+          "en": "700 kV/m",
+          "hi": "700 kV/m"
+        },
+        {
+          "en": "350 kV/m",
+          "hi": "350 kV/m"
+        },
+        {
+          "en": "900 kV/m",
+          "hi": "900 kV/m"
+        }
+      ]
+    },
+    {
+      "id": "physics-semiconductor-electronics_Q105",
+      "difficulty": "Easy",
+      "topic": "BJT Currents",
+      "subtopic": "Emitter Current KCL",
+      "question": {
+        "en": "In an active transistor in an idealized theoretical model, collector current is 24 mA and base current is 200 μA. Find the emitter current.",
+        "hi": "एक आदर्श सैद्धांतिक मॉडल में सक्रिय ट्रांजिस्टर में संग्राहक धारा 24 mA और आधार धारा 200 μA है। उत्सर्जक धारा ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "23.80 mA",
+          "hi": "23.80 mA"
+        },
+        {
+          "en": "26.00 mA",
+          "hi": "26.00 mA"
+        },
+        {
+          "en": "24.20 mA",
+          "hi": "24.20 mA"
+        },
+        {
+          "en": "48.40 mA",
+          "hi": "48.40 mA"
+        }
+      ]
+    },
+    {
+      "id": "physics-semiconductor-electronics_Q106",
+      "difficulty": "Hard",
+      "topic": "Zener Diode",
+      "subtopic": "Power Dissipation",
+      "question": {
+        "en": "Regulating at 6 V while sinking 30 mA in an idealized theoretical model, how much power does a Zener diode dissipate?",
+        "hi": "एक आदर्श सैद्धांतिक मॉडल में 6 V पर नियमन करते हुए 30 mA धारा प्रवाहित करने वाला जेनर डायोड कितनी शक्ति क्षयित करता है?"
+      },
+      "options": [
+        {
+          "en": "360 mW",
+          "hi": "360 mW"
+        },
+        {
+          "en": "90 mW",
+          "hi": "90 mW"
+        },
+        {
+          "en": "180 mW",
+          "hi": "180 mW"
+        },
+        {
+          "en": "230 mW",
+          "hi": "230 mW"
+        }
+      ]
+    },
+    {
+      "id": "physics-semiconductor-electronics_Q107",
+      "difficulty": "Medium",
+      "topic": "Extrinsic Semiconductors",
+      "subtopic": "Mass Action Law",
+      "question": {
+        "en": "For a doped silicon sample during an analytical evaluation with n_i = 2 × 10¹⁰ cm⁻³ and electron density 2 × 10¹⁵ cm⁻³, find the hole concentration.",
+        "hi": "एक विश्लेषणात्मक मूल्यांकन के दौरान n_i = 2 × 10¹⁰ cm⁻³ और इलेक्ट्रॉन सांद्रता 2 × 10¹⁵ cm⁻³ वाले अपमिश्रित सिलिकॉन में होल सांद्रता ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "4 × 10⁵ cm⁻³",
+          "hi": "4 × 10⁵ cm⁻³"
+        },
+        {
+          "en": "2 × 10¹⁰ cm⁻³",
+          "hi": "2 × 10¹⁰ cm⁻³"
+        },
+        {
+          "en": "2 × 10¹⁵ cm⁻³",
+          "hi": "2 × 10¹⁵ cm⁻³"
+        },
+        {
+          "en": "2 × 10⁵ cm⁻³",
+          "hi": "2 × 10⁵ cm⁻³"
+        }
+      ]
+    },
+    {
+      "id": "physics-semiconductor-electronics_Q108",
+      "difficulty": "Easy",
+      "topic": "p-n Junction Circuit",
+      "subtopic": "Diode Forward Current",
+      "question": {
+        "en": "A diode (knee voltage 0.6 V) is in series with a 200 Ω resistor and a 7 V battery during an analytical evaluation. Find the forward current.",
+        "hi": "एक विश्लेषणात्मक मूल्यांकन के दौरान 0.6 V नी-वोल्टता वाला डायोड 200 Ω प्रतिरोधक और 7 V बैटरी के साथ श्रेणीक्रम में है। अग्र धारा ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "38 mA",
+          "hi": "38 mA"
+        },
+        {
+          "en": "32 mA",
+          "hi": "32 mA"
+        },
+        {
+          "en": "64 mA",
+          "hi": "64 mA"
+        },
+        {
+          "en": "28 mA",
+          "hi": "28 mA"
+        }
+      ]
+    },
+    {
+      "id": "physics-semiconductor-electronics_Q109",
+      "difficulty": "Easy",
+      "topic": "Rectifiers",
+      "subtopic": "Full-Wave Ripple Frequency",
+      "question": {
+        "en": "Driven by a 90 Hz AC mains during an analytical evaluation, a full-wave bridge rectifier produces a fundamental ripple frequency of:",
+        "hi": "एक विश्लेषणात्मक मूल्यांकन के दौरान 90 Hz AC स्रोत से संचालित पूर्ण-तरंग सेतु दिष्टकारी की मूल ऊर्मिका (ripple) आवृत्ति कितनी होगी?"
+      },
+      "options": [
+        {
+          "en": "90 Hz",
+          "hi": "90 Hz"
+        },
+        {
+          "en": "45 Hz",
+          "hi": "45 Hz"
+        },
+        {
+          "en": "360 Hz",
+          "hi": "360 Hz"
+        },
+        {
+          "en": "180 Hz",
+          "hi": "180 Hz"
+        }
+      ]
+    },
+    {
+      "id": "physics-semiconductor-electronics_Q110",
+      "difficulty": "Hard",
+      "topic": "Zener Regulator",
+      "subtopic": "Zener Shunt Current",
+      "question": {
+        "en": "In a 6 V Zener regulator during an analytical evaluation with V_in = 16 V, series resistor 100 Ω, and load current 40 mA, find the Zener current.",
+        "hi": "एक विश्लेषणात्मक मूल्यांकन के दौरान V_in = 16 V, श्रेणी प्रतिरोध 100 Ω तथा लोड धारा 40 mA वाले 6 V जेनर नियामक में जेनर धारा ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "60 mA",
+          "hi": "60 mA"
+        },
+        {
+          "en": "100 mA",
+          "hi": "100 mA"
+        },
+        {
+          "en": "40 mA",
+          "hi": "40 mA"
+        },
+        {
+          "en": "80 mA",
+          "hi": "80 mA"
+        }
+      ]
+    },
+    {
+      "id": "physics-semiconductor-electronics_Q111",
+      "difficulty": "Medium",
+      "topic": "BJT Parameters",
+      "subtopic": "Alpha-Beta Conversion",
+      "question": {
+        "en": "A bipolar transistor during an analytical evaluation has common-base current gain α = 59/60. Calculate its common-emitter gain β.",
+        "hi": "एक विश्लेषणात्मक मूल्यांकन के दौरान एक द्विध्रुवी ट्रांजिस्टर का उभयनिष्ठ-आधार धारा लाभ α = 59/60 है। इसका उभयनिष्ठ-उत्सर्जक लाभ β ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "60",
+          "hi": "60"
+        },
+        {
+          "en": "58",
+          "hi": "58"
+        },
+        {
+          "en": "118",
+          "hi": "118"
+        },
+        {
+          "en": "59",
+          "hi": "59"
+        }
+      ]
+    },
+    {
+      "id": "physics-semiconductor-electronics_Q112",
+      "difficulty": "Medium",
+      "topic": "CE Amplifier",
+      "subtopic": "Voltage Gain",
+      "question": {
+        "en": "A common-emitter stage during an analytical evaluation has β = 80, input resistance 2 kΩ, and load 4 kΩ. Find the voltage gain magnitude.",
+        "hi": "एक विश्लेषणात्मक मूल्यांकन के दौरान एक उभयनिष्ठ-उत्सर्जक प्रवर्धक में β = 80, निवेश प्रतिरोध 2 kΩ और लोड 4 kΩ है। वोल्टता लाभ का परिमाण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "80",
+          "hi": "80"
+        },
+        {
+          "en": "160",
+          "hi": "160"
+        },
+        {
+          "en": "320",
+          "hi": "320"
+        },
+        {
+          "en": "185",
+          "hi": "185"
+        }
+      ]
+    },
+    {
+      "id": "physics-semiconductor-electronics_Q113",
+      "difficulty": "Easy",
+      "topic": "Digital Electronics",
+      "subtopic": "Boolean Gate Evaluation",
+      "question": {
+        "en": "For logic inputs A = 0 and B = 0 during an analytical evaluation, evaluate Y = A ⊕ (A · B).",
+        "hi": "एक विश्लेषणात्मक मूल्यांकन के दौरान तार्किक निवेश A = 0 और B = 0 के लिए Y = A ⊕ (A · B) का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "1",
+          "hi": "1"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "0",
+          "hi": "0"
+        },
+        {
+          "en": "Undefined",
+          "hi": "अपरिभाषित"
+        }
+      ]
+    },
+    {
+      "id": "physics-semiconductor-electronics_Q114",
+      "difficulty": "Hard",
+      "topic": "Semiconductor Conductivity",
+      "subtopic": "Drift Conductivity",
+      "question": {
+        "en": "An n-type sample during an analytical evaluation has n_e = 2 × 10²⁰ m⁻³ and electron mobility 0.4 m²/(V·s). Estimate conductivity (e = 1.6×10⁻¹⁹ C).",
+        "hi": "एक विश्लेषणात्मक मूल्यांकन के दौरान एक n-प्रकार के नमूने में n_e = 2 × 10²⁰ m⁻³ और गतिशीलता 0.4 m²/(V·s) है। चालकता ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "25.6 S/m",
+          "hi": "25.6 S/m"
+        },
+        {
+          "en": "12.8 S/m",
+          "hi": "12.8 S/m"
+        },
+        {
+          "en": "6.4 S/m",
+          "hi": "6.4 S/m"
+        },
+        {
+          "en": "13.8 S/m",
+          "hi": "13.8 S/m"
+        }
+      ]
+    },
+    {
+      "id": "physics-semiconductor-electronics_Q115",
+      "difficulty": "Easy",
+      "topic": "p-n Junction",
+      "subtopic": "Barrier Electric Field",
+      "question": {
+        "en": "A junction barrier of 0.8 V spans a 1 μm depletion width during an analytical evaluation. Estimate the average barrier electric field.",
+        "hi": "एक विश्लेषणात्मक मूल्यांकन के दौरान 1 μm चौड़ी अवक्षय परत पर 0.8 V का रोधिका विभव है। औसत रोधिका विद्युत क्षेत्र ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "1600 kV/m",
+          "hi": "1600 kV/m"
+        },
+        {
+          "en": "400 kV/m",
+          "hi": "400 kV/m"
+        },
+        {
+          "en": "1000 kV/m",
+          "hi": "1000 kV/m"
+        },
+        {
+          "en": "800 kV/m",
+          "hi": "800 kV/m"
+        }
+      ]
+    },
+    {
+      "id": "physics-semiconductor-electronics_Q116",
+      "difficulty": "Easy",
+      "topic": "BJT Currents",
+      "subtopic": "Emitter Current KCL",
+      "question": {
+        "en": "In an active transistor during an analytical evaluation, collector current is 26 mA and base current is 250 μA. Find the emitter current.",
+        "hi": "एक विश्लेषणात्मक मूल्यांकन के दौरान सक्रिय ट्रांजिस्टर में संग्राहक धारा 26 mA और आधार धारा 250 μA है। उत्सर्जक धारा ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "25.75 mA",
+          "hi": "25.75 mA"
+        },
+        {
+          "en": "26.25 mA",
+          "hi": "26.25 mA"
+        },
+        {
+          "en": "28.50 mA",
+          "hi": "28.50 mA"
+        },
+        {
+          "en": "52.50 mA",
+          "hi": "52.50 mA"
+        }
+      ]
+    },
+    {
+      "id": "physics-semiconductor-electronics_Q117",
+      "difficulty": "Hard",
+      "topic": "Zener Diode",
+      "subtopic": "Power Dissipation",
+      "question": {
+        "en": "Regulating at 7 V while sinking 30 mA during an analytical evaluation, how much power does a Zener diode dissipate?",
+        "hi": "एक विश्लेषणात्मक मूल्यांकन के दौरान 7 V पर नियमन करते हुए 30 mA धारा प्रवाहित करने वाला जेनर डायोड कितनी शक्ति क्षयित करता है?"
+      },
+      "options": [
+        {
+          "en": "420 mW",
+          "hi": "420 mW"
+        },
+        {
+          "en": "105 mW",
+          "hi": "105 mW"
+        },
+        {
+          "en": "260 mW",
+          "hi": "260 mW"
+        },
+        {
+          "en": "210 mW",
+          "hi": "210 mW"
+        }
+      ]
+    },
+    {
+      "id": "physics-semiconductor-electronics_Q118",
+      "difficulty": "Medium",
+      "topic": "Extrinsic Semiconductors",
+      "subtopic": "Mass Action Law",
+      "question": {
+        "en": "For a doped silicon sample under frictionless standard conditions with n_i = 3 × 10¹⁰ cm⁻³ and electron density 3 × 10¹⁵ cm⁻³, find the hole concentration.",
+        "hi": "घर्षणरहित मानक परिस्थितियों में n_i = 3 × 10¹⁰ cm⁻³ और इलेक्ट्रॉन सांद्रता 3 × 10¹⁵ cm⁻³ वाले अपमिश्रित सिलिकॉन में होल सांद्रता ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "3 × 10⁵ cm⁻³",
+          "hi": "3 × 10⁵ cm⁻³"
+        },
+        {
+          "en": "6 × 10⁵ cm⁻³",
+          "hi": "6 × 10⁵ cm⁻³"
+        },
+        {
+          "en": "3 × 10¹⁰ cm⁻³",
+          "hi": "3 × 10¹⁰ cm⁻³"
+        },
+        {
+          "en": "3 × 10¹⁵ cm⁻³",
+          "hi": "3 × 10¹⁵ cm⁻³"
+        }
+      ]
+    },
+    {
+      "id": "physics-semiconductor-electronics_Q119",
+      "difficulty": "Easy",
+      "topic": "p-n Junction Circuit",
+      "subtopic": "Diode Forward Current",
+      "question": {
+        "en": "A diode (knee voltage 0.6 V) is in series with a 200 Ω resistor and a 8 V battery under frictionless standard conditions. Find the forward current.",
+        "hi": "घर्षणरहित मानक परिस्थितियों में 0.6 V नी-वोल्टता वाला डायोड 200 Ω प्रतिरोधक और 8 V बैटरी के साथ श्रेणीक्रम में है। अग्र धारा ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "43 mA",
+          "hi": "43 mA"
+        },
+        {
+          "en": "74 mA",
+          "hi": "74 mA"
+        },
+        {
+          "en": "37 mA",
+          "hi": "37 mA"
+        },
+        {
+          "en": "33 mA",
+          "hi": "33 mA"
+        }
+      ]
+    },
+    {
+      "id": "physics-semiconductor-electronics_Q120",
+      "difficulty": "Easy",
+      "topic": "Rectifiers",
+      "subtopic": "Full-Wave Ripple Frequency",
+      "question": {
+        "en": "Driven by a 95 Hz AC mains under frictionless standard conditions, a full-wave bridge rectifier produces a fundamental ripple frequency of:",
+        "hi": "घर्षणरहित मानक परिस्थितियों में 95 Hz AC स्रोत से संचालित पूर्ण-तरंग सेतु दिष्टकारी की मूल ऊर्मिका (ripple) आवृत्ति कितनी होगी?"
+      },
+      "options": [
+        {
+          "en": "95 Hz",
+          "hi": "95 Hz"
+        },
+        {
+          "en": "47 Hz",
+          "hi": "47 Hz"
+        },
+        {
+          "en": "380 Hz",
+          "hi": "380 Hz"
+        },
+        {
+          "en": "190 Hz",
+          "hi": "190 Hz"
+        }
+      ]
+    },
+    {
+      "id": "physics-semiconductor-electronics_Q121",
+      "difficulty": "Hard",
+      "topic": "Zener Regulator",
+      "subtopic": "Zener Shunt Current",
+      "question": {
+        "en": "In a 8 V Zener regulator under frictionless standard conditions with V_in = 18 V, series resistor 100 Ω, and load current 20 mA, find the Zener current.",
+        "hi": "घर्षणरहित मानक परिस्थितियों में V_in = 18 V, श्रेणी प्रतिरोध 100 Ω तथा लोड धारा 20 mA वाले 8 V जेनर नियामक में जेनर धारा ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "100 mA",
+          "hi": "100 mA"
+        },
+        {
+          "en": "20 mA",
+          "hi": "20 mA"
+        },
+        {
+          "en": "80 mA",
+          "hi": "80 mA"
+        },
+        {
+          "en": "90 mA",
+          "hi": "90 mA"
+        }
+      ]
+    },
+    {
+      "id": "physics-semiconductor-electronics_Q122",
+      "difficulty": "Medium",
+      "topic": "BJT Parameters",
+      "subtopic": "Alpha-Beta Conversion",
+      "question": {
+        "en": "A bipolar transistor under frictionless standard conditions has common-base current gain α = 64/65. Calculate its common-emitter gain β.",
+        "hi": "घर्षणरहित मानक परिस्थितियों में एक द्विध्रुवी ट्रांजिस्टर का उभयनिष्ठ-आधार धारा लाभ α = 64/65 है। इसका उभयनिष्ठ-उत्सर्जक लाभ β ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "65",
+          "hi": "65"
+        },
+        {
+          "en": "63",
+          "hi": "63"
+        },
+        {
+          "en": "64",
+          "hi": "64"
+        },
+        {
+          "en": "128",
+          "hi": "128"
+        }
+      ]
+    },
+    {
+      "id": "physics-semiconductor-electronics_Q123",
+      "difficulty": "Medium",
+      "topic": "CE Amplifier",
+      "subtopic": "Voltage Gain",
+      "question": {
+        "en": "A common-emitter stage under frictionless standard conditions has β = 90, input resistance 2 kΩ, and load 4 kΩ. Find the voltage gain magnitude.",
+        "hi": "घर्षणरहित मानक परिस्थितियों में एक उभयनिष्ठ-उत्सर्जक प्रवर्धक में β = 90, निवेश प्रतिरोध 2 kΩ और लोड 4 kΩ है। वोल्टता लाभ का परिमाण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "90",
+          "hi": "90"
+        },
+        {
+          "en": "360",
+          "hi": "360"
+        },
+        {
+          "en": "205",
+          "hi": "205"
+        },
+        {
+          "en": "180",
+          "hi": "180"
+        }
+      ]
+    },
+    {
+      "id": "physics-semiconductor-electronics_Q124",
+      "difficulty": "Easy",
+      "topic": "Digital Electronics",
+      "subtopic": "Boolean Gate Evaluation",
+      "question": {
+        "en": "For logic inputs A = 1 and B = 0 under frictionless standard conditions, evaluate Y = (A · B)' + A'.",
+        "hi": "घर्षणरहित मानक परिस्थितियों में तार्किक निवेश A = 1 और B = 0 के लिए Y = (A · B)' + A' का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "0",
+          "hi": "0"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "Undefined",
+          "hi": "अपरिभाषित"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        }
+      ]
+    },
+    {
+      "id": "physics-semiconductor-electronics_Q125",
+      "difficulty": "Hard",
+      "topic": "Semiconductor Conductivity",
+      "subtopic": "Drift Conductivity",
+      "question": {
+        "en": "An n-type sample under frictionless standard conditions has n_e = 2 × 10²⁰ m⁻³ and electron mobility 0.5 m²/(V·s). Estimate conductivity (e = 1.6×10⁻¹⁹ C).",
+        "hi": "घर्षणरहित मानक परिस्थितियों में एक n-प्रकार के नमूने में n_e = 2 × 10²⁰ m⁻³ और गतिशीलता 0.5 m²/(V·s) है। चालकता ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "32.0 S/m",
+          "hi": "32.0 S/m"
+        },
+        {
+          "en": "8.0 S/m",
+          "hi": "8.0 S/m"
+        },
+        {
+          "en": "16.0 S/m",
+          "hi": "16.0 S/m"
+        },
+        {
+          "en": "17.0 S/m",
+          "hi": "17.0 S/m"
+        }
+      ]
+    },
+    {
+      "id": "physics-semiconductor-electronics_Q126",
+      "difficulty": "Easy",
+      "topic": "p-n Junction",
+      "subtopic": "Barrier Electric Field",
+      "question": {
+        "en": "A junction barrier of 0.9 V spans a 1 μm depletion width under frictionless standard conditions. Estimate the average barrier electric field.",
+        "hi": "घर्षणरहित मानक परिस्थितियों में 1 μm चौड़ी अवक्षय परत पर 0.9 V का रोधिका विभव है। औसत रोधिका विद्युत क्षेत्र ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "1800 kV/m",
+          "hi": "1800 kV/m"
+        },
+        {
+          "en": "450 kV/m",
+          "hi": "450 kV/m"
+        },
+        {
+          "en": "1100 kV/m",
+          "hi": "1100 kV/m"
+        },
+        {
+          "en": "900 kV/m",
+          "hi": "900 kV/m"
+        }
+      ]
+    },
+    {
+      "id": "physics-semiconductor-electronics_Q127",
+      "difficulty": "Easy",
+      "topic": "BJT Currents",
+      "subtopic": "Emitter Current KCL",
+      "question": {
+        "en": "In an active transistor under frictionless standard conditions, collector current is 28 mA and base current is 300 μA. Find the emitter current.",
+        "hi": "घर्षणरहित मानक परिस्थितियों में सक्रिय ट्रांजिस्टर में संग्राहक धारा 28 mA और आधार धारा 300 μA है। उत्सर्जक धारा ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "28.30 mA",
+          "hi": "28.30 mA"
+        },
+        {
+          "en": "27.70 mA",
+          "hi": "27.70 mA"
+        },
+        {
+          "en": "31.00 mA",
+          "hi": "31.00 mA"
+        },
+        {
+          "en": "56.60 mA",
+          "hi": "56.60 mA"
+        }
+      ]
+    },
+    {
+      "id": "physics-semiconductor-electronics_Q128",
+      "difficulty": "Hard",
+      "topic": "Zener Diode",
+      "subtopic": "Power Dissipation",
+      "question": {
+        "en": "Regulating at 8 V while sinking 30 mA under frictionless standard conditions, how much power does a Zener diode dissipate?",
+        "hi": "घर्षणरहित मानक परिस्थितियों में 8 V पर नियमन करते हुए 30 mA धारा प्रवाहित करने वाला जेनर डायोड कितनी शक्ति क्षयित करता है?"
+      },
+      "options": [
+        {
+          "en": "480 mW",
+          "hi": "480 mW"
+        },
+        {
+          "en": "120 mW",
+          "hi": "120 mW"
+        },
+        {
+          "en": "240 mW",
+          "hi": "240 mW"
+        },
+        {
+          "en": "290 mW",
+          "hi": "290 mW"
+        }
+      ]
+    },
+    {
+      "id": "physics-semiconductor-electronics_Q129",
+      "difficulty": "Medium",
+      "topic": "Extrinsic Semiconductors",
+      "subtopic": "Mass Action Law",
+      "question": {
+        "en": "For a doped silicon sample for a steady-state physical configuration with n_i = 4 × 10¹⁰ cm⁻³ and electron density 4 × 10¹⁵ cm⁻³, find the hole concentration.",
+        "hi": "एक स्थायी-अवस्था भौतिक विन्यास के लिए n_i = 4 × 10¹⁰ cm⁻³ और इलेक्ट्रॉन सांद्रता 4 × 10¹⁵ cm⁻³ वाले अपमिश्रित सिलिकॉन में होल सांद्रता ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "8 × 10⁵ cm⁻³",
+          "hi": "8 × 10⁵ cm⁻³"
+        },
+        {
+          "en": "4 × 10¹⁰ cm⁻³",
+          "hi": "4 × 10¹⁰ cm⁻³"
+        },
+        {
+          "en": "4 × 10¹⁵ cm⁻³",
+          "hi": "4 × 10¹⁵ cm⁻³"
+        },
+        {
+          "en": "4 × 10⁵ cm⁻³",
+          "hi": "4 × 10⁵ cm⁻³"
+        }
+      ]
+    },
+    {
+      "id": "physics-semiconductor-electronics_Q130",
+      "difficulty": "Easy",
+      "topic": "p-n Junction Circuit",
+      "subtopic": "Diode Forward Current",
+      "question": {
+        "en": "A diode (knee voltage 0.6 V) is in series with a 200 Ω resistor and a 9 V battery for a steady-state physical configuration. Find the forward current.",
+        "hi": "एक स्थायी-अवस्था भौतिक विन्यास के लिए 0.6 V नी-वोल्टता वाला डायोड 200 Ω प्रतिरोधक और 9 V बैटरी के साथ श्रेणीक्रम में है। अग्र धारा ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "48 mA",
+          "hi": "48 mA"
+        },
+        {
+          "en": "84 mA",
+          "hi": "84 mA"
+        },
+        {
+          "en": "42 mA",
+          "hi": "42 mA"
+        },
+        {
+          "en": "38 mA",
+          "hi": "38 mA"
+        }
+      ]
+    },
+    {
+      "id": "physics-semiconductor-electronics_Q131",
+      "difficulty": "Easy",
+      "topic": "Rectifiers",
+      "subtopic": "Full-Wave Ripple Frequency",
+      "question": {
+        "en": "Driven by a 100 Hz AC mains for a steady-state physical configuration, a full-wave bridge rectifier produces a fundamental ripple frequency of:",
+        "hi": "एक स्थायी-अवस्था भौतिक विन्यास के लिए 100 Hz AC स्रोत से संचालित पूर्ण-तरंग सेतु दिष्टकारी की मूल ऊर्मिका (ripple) आवृत्ति कितनी होगी?"
+      },
+      "options": [
+        {
+          "en": "100 Hz",
+          "hi": "100 Hz"
+        },
+        {
+          "en": "50 Hz",
+          "hi": "50 Hz"
+        },
+        {
+          "en": "200 Hz",
+          "hi": "200 Hz"
+        },
+        {
+          "en": "400 Hz",
+          "hi": "400 Hz"
+        }
+      ]
+    },
+    {
+      "id": "physics-semiconductor-electronics_Q132",
+      "difficulty": "Hard",
+      "topic": "Zener Regulator",
+      "subtopic": "Zener Shunt Current",
+      "question": {
+        "en": "In a 10 V Zener regulator for a steady-state physical configuration with V_in = 20 V, series resistor 100 Ω, and load current 30 mA, find the Zener current.",
+        "hi": "एक स्थायी-अवस्था भौतिक विन्यास के लिए V_in = 20 V, श्रेणी प्रतिरोध 100 Ω तथा लोड धारा 30 mA वाले 10 V जेनर नियामक में जेनर धारा ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "100 mA",
+          "hi": "100 mA"
+        },
+        {
+          "en": "30 mA",
+          "hi": "30 mA"
+        },
+        {
+          "en": "90 mA",
+          "hi": "90 mA"
+        },
+        {
+          "en": "70 mA",
+          "hi": "70 mA"
+        }
+      ]
+    },
+    {
+      "id": "physics-semiconductor-electronics_Q133",
+      "difficulty": "Medium",
+      "topic": "BJT Parameters",
+      "subtopic": "Alpha-Beta Conversion",
+      "question": {
+        "en": "A bipolar transistor for a steady-state physical configuration has common-base current gain α = 69/70. Calculate its common-emitter gain β.",
+        "hi": "एक स्थायी-अवस्था भौतिक विन्यास के लिए एक द्विध्रुवी ट्रांजिस्टर का उभयनिष्ठ-आधार धारा लाभ α = 69/70 है। इसका उभयनिष्ठ-उत्सर्जक लाभ β ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "70",
+          "hi": "70"
+        },
+        {
+          "en": "68",
+          "hi": "68"
+        },
+        {
+          "en": "138",
+          "hi": "138"
+        },
+        {
+          "en": "69",
+          "hi": "69"
+        }
+      ]
+    },
+    {
+      "id": "physics-semiconductor-electronics_Q134",
+      "difficulty": "Medium",
+      "topic": "CE Amplifier",
+      "subtopic": "Voltage Gain",
+      "question": {
+        "en": "A common-emitter stage for a steady-state physical configuration has β = 50, input resistance 3 kΩ, and load 6 kΩ. Find the voltage gain magnitude.",
+        "hi": "एक स्थायी-अवस्था भौतिक विन्यास के लिए एक उभयनिष्ठ-उत्सर्जक प्रवर्धक में β = 50, निवेश प्रतिरोध 3 kΩ और लोड 6 kΩ है। वोल्टता लाभ का परिमाण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "50",
+          "hi": "50"
+        },
+        {
+          "en": "100",
+          "hi": "100"
+        },
+        {
+          "en": "200",
+          "hi": "200"
+        },
+        {
+          "en": "125",
+          "hi": "125"
+        }
+      ]
+    },
+    {
+      "id": "physics-semiconductor-electronics_Q135",
+      "difficulty": "Easy",
+      "topic": "Digital Electronics",
+      "subtopic": "Boolean Gate Evaluation",
+      "question": {
+        "en": "For logic inputs A = 0 and B = 1 for a steady-state physical configuration, evaluate Y = (A + B)' · B.",
+        "hi": "एक स्थायी-अवस्था भौतिक विन्यास के लिए तार्किक निवेश A = 0 और B = 1 के लिए Y = (A + B)' · B का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "1",
+          "hi": "1"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "Undefined",
+          "hi": "अपरिभाषित"
+        },
+        {
+          "en": "0",
+          "hi": "0"
+        }
+      ]
+    },
+    {
+      "id": "physics-semiconductor-electronics_Q136",
+      "difficulty": "Hard",
+      "topic": "Semiconductor Conductivity",
+      "subtopic": "Drift Conductivity",
+      "question": {
+        "en": "An n-type sample for a steady-state physical configuration has n_e = 3 × 10²⁰ m⁻³ and electron mobility 0.1 m²/(V·s). Estimate conductivity (e = 1.6×10⁻¹⁹ C).",
+        "hi": "एक स्थायी-अवस्था भौतिक विन्यास के लिए एक n-प्रकार के नमूने में n_e = 3 × 10²⁰ m⁻³ और गतिशीलता 0.1 m²/(V·s) है। चालकता ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "9.6 S/m",
+          "hi": "9.6 S/m"
+        },
+        {
+          "en": "2.4 S/m",
+          "hi": "2.4 S/m"
+        },
+        {
+          "en": "5.8 S/m",
+          "hi": "5.8 S/m"
+        },
+        {
+          "en": "4.8 S/m",
+          "hi": "4.8 S/m"
+        }
+      ]
+    },
+    {
+      "id": "physics-semiconductor-electronics_Q137",
+      "difficulty": "Easy",
+      "topic": "p-n Junction",
+      "subtopic": "Barrier Electric Field",
+      "question": {
+        "en": "A junction barrier of 0.5 V spans a 1 μm depletion width for a steady-state physical configuration. Estimate the average barrier electric field.",
+        "hi": "एक स्थायी-अवस्था भौतिक विन्यास के लिए 1 μm चौड़ी अवक्षय परत पर 0.5 V का रोधिका विभव है। औसत रोधिका विद्युत क्षेत्र ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "500 kV/m",
+          "hi": "500 kV/m"
+        },
+        {
+          "en": "1000 kV/m",
+          "hi": "1000 kV/m"
+        },
+        {
+          "en": "250 kV/m",
+          "hi": "250 kV/m"
+        },
+        {
+          "en": "700 kV/m",
+          "hi": "700 kV/m"
+        }
+      ]
+    },
+    {
+      "id": "physics-semiconductor-electronics_Q138",
+      "difficulty": "Easy",
+      "topic": "BJT Currents",
+      "subtopic": "Emitter Current KCL",
+      "question": {
+        "en": "In an active transistor for a steady-state physical configuration, collector current is 30 mA and base current is 100 μA. Find the emitter current.",
+        "hi": "एक स्थायी-अवस्था भौतिक विन्यास के लिए सक्रिय ट्रांजिस्टर में संग्राहक धारा 30 mA और आधार धारा 100 μA है। उत्सर्जक धारा ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "30.10 mA",
+          "hi": "30.10 mA"
+        },
+        {
+          "en": "29.90 mA",
+          "hi": "29.90 mA"
+        },
+        {
+          "en": "31.00 mA",
+          "hi": "31.00 mA"
+        },
+        {
+          "en": "60.20 mA",
+          "hi": "60.20 mA"
+        }
+      ]
+    },
+    {
+      "id": "physics-semiconductor-electronics_Q139",
+      "difficulty": "Hard",
+      "topic": "Zener Diode",
+      "subtopic": "Power Dissipation",
+      "question": {
+        "en": "Regulating at 9 V while sinking 30 mA for a steady-state physical configuration, how much power does a Zener diode dissipate?",
+        "hi": "एक स्थायी-अवस्था भौतिक विन्यास के लिए 9 V पर नियमन करते हुए 30 mA धारा प्रवाहित करने वाला जेनर डायोड कितनी शक्ति क्षयित करता है?"
+      },
+      "options": [
+        {
+          "en": "270 mW",
+          "hi": "270 mW"
+        },
+        {
+          "en": "540 mW",
+          "hi": "540 mW"
+        },
+        {
+          "en": "135 mW",
+          "hi": "135 mW"
+        },
+        {
+          "en": "320 mW",
+          "hi": "320 mW"
+        }
+      ]
+    },
+    {
+      "id": "physics-semiconductor-electronics_Q140",
+      "difficulty": "Medium",
+      "topic": "Extrinsic Semiconductors",
+      "subtopic": "Mass Action Law",
+      "question": {
+        "en": "For a doped silicon sample in a classroom demonstration rig with n_i = 5 × 10¹⁰ cm⁻³ and electron density 5 × 10¹⁵ cm⁻³, find the hole concentration.",
+        "hi": "एक कक्षा प्रदर्शन उपकरण में n_i = 5 × 10¹⁰ cm⁻³ और इलेक्ट्रॉन सांद्रता 5 × 10¹⁵ cm⁻³ वाले अपमिश्रित सिलिकॉन में होल सांद्रता ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "10 × 10⁵ cm⁻³",
+          "hi": "10 × 10⁵ cm⁻³"
+        },
+        {
+          "en": "5 × 10¹⁰ cm⁻³",
+          "hi": "5 × 10¹⁰ cm⁻³"
+        },
+        {
+          "en": "5 × 10⁵ cm⁻³",
+          "hi": "5 × 10⁵ cm⁻³"
+        },
+        {
+          "en": "5 × 10¹⁵ cm⁻³",
+          "hi": "5 × 10¹⁵ cm⁻³"
+        }
+      ]
+    },
+    {
+      "id": "physics-semiconductor-electronics_Q141",
+      "difficulty": "Easy",
+      "topic": "p-n Junction Circuit",
+      "subtopic": "Diode Forward Current",
+      "question": {
+        "en": "A diode (knee voltage 0.6 V) is in series with a 200 Ω resistor and a 10 V battery in a classroom demonstration rig. Find the forward current.",
+        "hi": "एक कक्षा प्रदर्शन उपकरण में 0.6 V नी-वोल्टता वाला डायोड 200 Ω प्रतिरोधक और 10 V बैटरी के साथ श्रेणीक्रम में है। अग्र धारा ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "53 mA",
+          "hi": "53 mA"
+        },
+        {
+          "en": "94 mA",
+          "hi": "94 mA"
+        },
+        {
+          "en": "47 mA",
+          "hi": "47 mA"
+        },
+        {
+          "en": "43 mA",
+          "hi": "43 mA"
+        }
+      ]
+    },
+    {
+      "id": "physics-semiconductor-electronics_Q142",
+      "difficulty": "Easy",
+      "topic": "Rectifiers",
+      "subtopic": "Full-Wave Ripple Frequency",
+      "question": {
+        "en": "Driven by a 105 Hz AC mains in a classroom demonstration rig, a full-wave bridge rectifier produces a fundamental ripple frequency of:",
+        "hi": "एक कक्षा प्रदर्शन उपकरण में 105 Hz AC स्रोत से संचालित पूर्ण-तरंग सेतु दिष्टकारी की मूल ऊर्मिका (ripple) आवृत्ति कितनी होगी?"
+      },
+      "options": [
+        {
+          "en": "210 Hz",
+          "hi": "210 Hz"
+        },
+        {
+          "en": "105 Hz",
+          "hi": "105 Hz"
+        },
+        {
+          "en": "52 Hz",
+          "hi": "52 Hz"
+        },
+        {
+          "en": "420 Hz",
+          "hi": "420 Hz"
+        }
+      ]
+    },
+    {
+      "id": "physics-semiconductor-electronics_Q143",
+      "difficulty": "Hard",
+      "topic": "Zener Regulator",
+      "subtopic": "Zener Shunt Current",
+      "question": {
+        "en": "In a 12 V Zener regulator in a classroom demonstration rig with V_in = 22 V, series resistor 100 Ω, and load current 40 mA, find the Zener current.",
+        "hi": "एक कक्षा प्रदर्शन उपकरण में V_in = 22 V, श्रेणी प्रतिरोध 100 Ω तथा लोड धारा 40 mA वाले 12 V जेनर नियामक में जेनर धारा ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "100 mA",
+          "hi": "100 mA"
+        },
+        {
+          "en": "60 mA",
+          "hi": "60 mA"
+        },
+        {
+          "en": "40 mA",
+          "hi": "40 mA"
+        },
+        {
+          "en": "80 mA",
+          "hi": "80 mA"
+        }
+      ]
+    },
+    {
+      "id": "physics-semiconductor-electronics_Q144",
+      "difficulty": "Medium",
+      "topic": "BJT Parameters",
+      "subtopic": "Alpha-Beta Conversion",
+      "question": {
+        "en": "A bipolar transistor in a classroom demonstration rig has common-base current gain α = 74/75. Calculate its common-emitter gain β.",
+        "hi": "एक कक्षा प्रदर्शन उपकरण में एक द्विध्रुवी ट्रांजिस्टर का उभयनिष्ठ-आधार धारा लाभ α = 74/75 है। इसका उभयनिष्ठ-उत्सर्जक लाभ β ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "75",
+          "hi": "75"
+        },
+        {
+          "en": "74",
+          "hi": "74"
+        },
+        {
+          "en": "73",
+          "hi": "73"
+        },
+        {
+          "en": "148",
+          "hi": "148"
+        }
+      ]
+    },
+    {
+      "id": "physics-semiconductor-electronics_Q145",
+      "difficulty": "Medium",
+      "topic": "CE Amplifier",
+      "subtopic": "Voltage Gain",
+      "question": {
+        "en": "A common-emitter stage in a classroom demonstration rig has β = 60, input resistance 3 kΩ, and load 6 kΩ. Find the voltage gain magnitude.",
+        "hi": "एक कक्षा प्रदर्शन उपकरण में एक उभयनिष्ठ-उत्सर्जक प्रवर्धक में β = 60, निवेश प्रतिरोध 3 kΩ और लोड 6 kΩ है। वोल्टता लाभ का परिमाण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "120",
+          "hi": "120"
+        },
+        {
+          "en": "60",
+          "hi": "60"
+        },
+        {
+          "en": "240",
+          "hi": "240"
+        },
+        {
+          "en": "145",
+          "hi": "145"
+        }
+      ]
+    },
+    {
+      "id": "physics-semiconductor-electronics_Q146",
+      "difficulty": "Easy",
+      "topic": "Digital Electronics",
+      "subtopic": "Boolean Gate Evaluation",
+      "question": {
+        "en": "For logic inputs A = 1 and B = 1 in a classroom demonstration rig, evaluate Y = A ⊕ (A · B).",
+        "hi": "एक कक्षा प्रदर्शन उपकरण में तार्किक निवेश A = 1 और B = 1 के लिए Y = A ⊕ (A · B) का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "1",
+          "hi": "1"
+        },
+        {
+          "en": "0",
+          "hi": "0"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "Undefined",
+          "hi": "अपरिभाषित"
+        }
+      ]
+    },
+    {
+      "id": "physics-semiconductor-electronics_Q147",
+      "difficulty": "Hard",
+      "topic": "Semiconductor Conductivity",
+      "subtopic": "Drift Conductivity",
+      "question": {
+        "en": "An n-type sample in a classroom demonstration rig has n_e = 3 × 10²⁰ m⁻³ and electron mobility 0.2 m²/(V·s). Estimate conductivity (e = 1.6×10⁻¹⁹ C).",
+        "hi": "एक कक्षा प्रदर्शन उपकरण में एक n-प्रकार के नमूने में n_e = 3 × 10²⁰ m⁻³ और गतिशीलता 0.2 m²/(V·s) है। चालकता ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "19.2 S/m",
+          "hi": "19.2 S/m"
+        },
+        {
+          "en": "4.8 S/m",
+          "hi": "4.8 S/m"
+        },
+        {
+          "en": "9.6 S/m",
+          "hi": "9.6 S/m"
+        },
+        {
+          "en": "10.6 S/m",
+          "hi": "10.6 S/m"
+        }
+      ]
+    },
+    {
+      "id": "physics-semiconductor-electronics_Q148",
+      "difficulty": "Easy",
+      "topic": "p-n Junction",
+      "subtopic": "Barrier Electric Field",
+      "question": {
+        "en": "A junction barrier of 0.6 V spans a 1 μm depletion width in a classroom demonstration rig. Estimate the average barrier electric field.",
+        "hi": "एक कक्षा प्रदर्शन उपकरण में 1 μm चौड़ी अवक्षय परत पर 0.6 V का रोधिका विभव है। औसत रोधिका विद्युत क्षेत्र ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "600 kV/m",
+          "hi": "600 kV/m"
+        },
+        {
+          "en": "1200 kV/m",
+          "hi": "1200 kV/m"
+        },
+        {
+          "en": "300 kV/m",
+          "hi": "300 kV/m"
+        },
+        {
+          "en": "800 kV/m",
+          "hi": "800 kV/m"
+        }
+      ]
+    },
+    {
+      "id": "physics-semiconductor-electronics_Q149",
+      "difficulty": "Easy",
+      "topic": "BJT Currents",
+      "subtopic": "Emitter Current KCL",
+      "question": {
+        "en": "In an active transistor in a classroom demonstration rig, collector current is 32 mA and base current is 150 μA. Find the emitter current.",
+        "hi": "एक कक्षा प्रदर्शन उपकरण में सक्रिय ट्रांजिस्टर में संग्राहक धारा 32 mA और आधार धारा 150 μA है। उत्सर्जक धारा ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "31.85 mA",
+          "hi": "31.85 mA"
+        },
+        {
+          "en": "33.50 mA",
+          "hi": "33.50 mA"
+        },
+        {
+          "en": "64.30 mA",
+          "hi": "64.30 mA"
+        },
+        {
+          "en": "32.15 mA",
+          "hi": "32.15 mA"
+        }
+      ]
+    },
+    {
+      "id": "physics-semiconductor-electronics_Q150",
+      "difficulty": "Hard",
+      "topic": "Zener Diode",
+      "subtopic": "Power Dissipation",
+      "question": {
+        "en": "Regulating at 10 V while sinking 30 mA in a classroom demonstration rig, how much power does a Zener diode dissipate?",
+        "hi": "एक कक्षा प्रदर्शन उपकरण में 10 V पर नियमन करते हुए 30 mA धारा प्रवाहित करने वाला जेनर डायोड कितनी शक्ति क्षयित करता है?"
+      },
+      "options": [
+        {
+          "en": "600 mW",
+          "hi": "600 mW"
+        },
+        {
+          "en": "150 mW",
+          "hi": "150 mW"
+        },
+        {
+          "en": "300 mW",
+          "hi": "300 mW"
+        },
+        {
+          "en": "350 mW",
+          "hi": "350 mW"
+        }
+      ]
+    },
+    {
+      "id": "physics-semiconductor-electronics_Q151",
+      "difficulty": "Very Hard",
+      "question": {
+        "en": "In a common-emitter NPN transistor amplifier (β = 100), the base current is 20 μA, collector resistor R_C = 1 kΩ, and supply V_CC = 12 V (active mode). Find the collector-emitter voltage V_CE.",
+        "hi": "एक उभयनिष्ठ-उत्सर्जक NPN ट्रांजिस्टर प्रवर्धक (β = 100) में आधार धारा 20 μA, संग्राहक प्रतिरोध R_C = 1 kΩ तथा सप्लाई V_CC = 12 V है (सक्रिय विधा)। संग्राहक-उत्सर्जक वोल्टता V_CE ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "8 V",
+          "hi": "8 V"
+        },
+        {
+          "en": "10 V",
+          "hi": "10 V"
+        },
+        {
+          "en": "12 V",
+          "hi": "12 V"
+        },
+        {
+          "en": "11 V",
+          "hi": "11 V"
+        }
+      ]
+    },
+    {
+      "id": "physics-semiconductor-electronics_Q152",
+      "difficulty": "Very Hard",
+      "question": {
+        "en": "An abrupt p-n junction has built-in potential 0.5 V. At a reverse bias of 1.5 V, its depletion layer width is W₀. What reverse bias voltage is required to increase the depletion width to 2W₀?",
+        "hi": "एक p-n संधि का अंतर्निहित विभव 0.5 V है। 1.5 V के पश्च अभिनत पर अवक्षय परत की चौड़ाई W₀ है। चौड़ाई को 2W₀ करने के लिए कितना पश्च अभिनत वोल्टेज आवश्यक होगा?"
+      },
+      "options": [
+        {
+          "en": "8 V",
+          "hi": "8 V"
+        },
+        {
+          "en": "3 V",
+          "hi": "3 V"
+        },
+        {
+          "en": "19/2 V",
+          "hi": "19/2 V"
+        },
+        {
+          "en": "15/2 V",
+          "hi": "15/2 V"
+        }
+      ]
+    },
+    {
+      "id": "physics-semiconductor-electronics_Q153",
+      "difficulty": "Medium",
+      "topic": "Extrinsic Semiconductors",
+      "subtopic": "Mass Action Law",
+      "question": {
+        "en": "For a doped silicon sample across a uniform test specimen with n_i = 2 × 10¹⁰ cm⁻³ and electron density 2 × 10¹⁵ cm⁻³, find the hole concentration.",
+        "hi": "एक समरूप परीक्षण नमूने पर n_i = 2 × 10¹⁰ cm⁻³ और इलेक्ट्रॉन सांद्रता 2 × 10¹⁵ cm⁻³ वाले अपमिश्रित सिलिकॉन में होल सांद्रता ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "4 × 10⁵ cm⁻³",
+          "hi": "4 × 10⁵ cm⁻³"
+        },
+        {
+          "en": "2 × 10¹⁰ cm⁻³",
+          "hi": "2 × 10¹⁰ cm⁻³"
+        },
+        {
+          "en": "2 × 10⁵ cm⁻³",
+          "hi": "2 × 10⁵ cm⁻³"
+        },
+        {
+          "en": "2 × 10¹⁵ cm⁻³",
+          "hi": "2 × 10¹⁵ cm⁻³"
+        }
+      ]
+    },
+    {
+      "id": "physics-semiconductor-electronics_Q154",
+      "difficulty": "Easy",
+      "topic": "p-n Junction Circuit",
+      "subtopic": "Diode Forward Current",
+      "question": {
+        "en": "A diode (knee voltage 0.6 V) is in series with a 100 Ω resistor and a 5 V battery across a uniform test specimen. Find the forward current.",
+        "hi": "एक समरूप परीक्षण नमूने पर 0.6 V नी-वोल्टता वाला डायोड 100 Ω प्रतिरोधक और 5 V बैटरी के साथ श्रेणीक्रम में है। अग्र धारा ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "50 mA",
+          "hi": "50 mA"
+        },
+        {
+          "en": "88 mA",
+          "hi": "88 mA"
+        },
+        {
+          "en": "40 mA",
+          "hi": "40 mA"
+        },
+        {
+          "en": "44 mA",
+          "hi": "44 mA"
+        }
+      ]
+    },
+    {
+      "id": "physics-semiconductor-electronics_Q155",
+      "difficulty": "Easy",
+      "topic": "Rectifiers",
+      "subtopic": "Full-Wave Ripple Frequency",
+      "question": {
+        "en": "Driven by a 110 Hz AC mains across a uniform test specimen, a full-wave bridge rectifier produces a fundamental ripple frequency of:",
+        "hi": "एक समरूप परीक्षण नमूने पर 110 Hz AC स्रोत से संचालित पूर्ण-तरंग सेतु दिष्टकारी की मूल ऊर्मिका (ripple) आवृत्ति कितनी होगी?"
+      },
+      "options": [
+        {
+          "en": "110 Hz",
+          "hi": "110 Hz"
+        },
+        {
+          "en": "55 Hz",
+          "hi": "55 Hz"
+        },
+        {
+          "en": "440 Hz",
+          "hi": "440 Hz"
+        },
+        {
+          "en": "220 Hz",
+          "hi": "220 Hz"
+        }
+      ]
+    },
+    {
+      "id": "physics-semiconductor-electronics_Q156",
+      "difficulty": "Hard",
+      "topic": "Zener Regulator",
+      "subtopic": "Zener Shunt Current",
+      "question": {
+        "en": "In a 6 V Zener regulator across a uniform test specimen with V_in = 18 V, series resistor 100 Ω, and load current 20 mA, find the Zener current.",
+        "hi": "एक समरूप परीक्षण नमूने पर V_in = 18 V, श्रेणी प्रतिरोध 100 Ω तथा लोड धारा 20 mA वाले 6 V जेनर नियामक में जेनर धारा ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "120 mA",
+          "hi": "120 mA"
+        },
+        {
+          "en": "100 mA",
+          "hi": "100 mA"
+        },
+        {
+          "en": "20 mA",
+          "hi": "20 mA"
+        },
+        {
+          "en": "110 mA",
+          "hi": "110 mA"
+        }
+      ]
+    },
+    {
+      "id": "physics-semiconductor-electronics_Q157",
+      "difficulty": "Medium",
+      "topic": "BJT Parameters",
+      "subtopic": "Alpha-Beta Conversion",
+      "question": {
+        "en": "A bipolar transistor across a uniform test specimen has common-base current gain α = 79/80. Calculate its common-emitter gain β.",
+        "hi": "एक समरूप परीक्षण नमूने पर एक द्विध्रुवी ट्रांजिस्टर का उभयनिष्ठ-आधार धारा लाभ α = 79/80 है। इसका उभयनिष्ठ-उत्सर्जक लाभ β ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "80",
+          "hi": "80"
+        },
+        {
+          "en": "79",
+          "hi": "79"
+        },
+        {
+          "en": "78",
+          "hi": "78"
+        },
+        {
+          "en": "158",
+          "hi": "158"
+        }
+      ]
+    },
+    {
+      "id": "physics-semiconductor-electronics_Q158",
+      "difficulty": "Medium",
+      "topic": "CE Amplifier",
+      "subtopic": "Voltage Gain",
+      "question": {
+        "en": "A common-emitter stage across a uniform test specimen has β = 70, input resistance 3 kΩ, and load 6 kΩ. Find the voltage gain magnitude.",
+        "hi": "एक समरूप परीक्षण नमूने पर एक उभयनिष्ठ-उत्सर्जक प्रवर्धक में β = 70, निवेश प्रतिरोध 3 kΩ और लोड 6 kΩ है। वोल्टता लाभ का परिमाण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "70",
+          "hi": "70"
+        },
+        {
+          "en": "140",
+          "hi": "140"
+        },
+        {
+          "en": "280",
+          "hi": "280"
+        },
+        {
+          "en": "165",
+          "hi": "165"
+        }
+      ]
+    },
+    {
+      "id": "physics-semiconductor-electronics_Q159",
+      "difficulty": "Easy",
+      "topic": "Digital Electronics",
+      "subtopic": "Boolean Gate Evaluation",
+      "question": {
+        "en": "For logic inputs A = 0 and B = 0 across a uniform test specimen, evaluate Y = (A · B)' + A'.",
+        "hi": "एक समरूप परीक्षण नमूने पर तार्किक निवेश A = 0 और B = 0 के लिए Y = (A · B)' + A' का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "1",
+          "hi": "1"
+        },
+        {
+          "en": "0",
+          "hi": "0"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "Undefined",
+          "hi": "अपरिभाषित"
+        }
+      ]
+    },
+    {
+      "id": "physics-semiconductor-electronics_Q160",
+      "difficulty": "Hard",
+      "topic": "Semiconductor Conductivity",
+      "subtopic": "Drift Conductivity",
+      "question": {
+        "en": "An n-type sample across a uniform test specimen has n_e = 3 × 10²⁰ m⁻³ and electron mobility 0.3 m²/(V·s). Estimate conductivity (e = 1.6×10⁻¹⁹ C).",
+        "hi": "एक समरूप परीक्षण नमूने पर एक n-प्रकार के नमूने में n_e = 3 × 10²⁰ m⁻³ और गतिशीलता 0.3 m²/(V·s) है। चालकता ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "28.8 S/m",
+          "hi": "28.8 S/m"
+        },
+        {
+          "en": "7.2 S/m",
+          "hi": "7.2 S/m"
+        },
+        {
+          "en": "15.4 S/m",
+          "hi": "15.4 S/m"
+        },
+        {
+          "en": "14.4 S/m",
+          "hi": "14.4 S/m"
+        }
+      ]
+    },
+    {
+      "id": "physics-semiconductor-electronics_Q161",
+      "difficulty": "Easy",
+      "topic": "p-n Junction",
+      "subtopic": "Barrier Electric Field",
+      "question": {
+        "en": "A junction barrier of 0.7 V spans a 1 μm depletion width across a uniform test specimen. Estimate the average barrier electric field.",
+        "hi": "एक समरूप परीक्षण नमूने पर 1 μm चौड़ी अवक्षय परत पर 0.7 V का रोधिका विभव है। औसत रोधिका विद्युत क्षेत्र ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "1400 kV/m",
+          "hi": "1400 kV/m"
+        },
+        {
+          "en": "350 kV/m",
+          "hi": "350 kV/m"
+        },
+        {
+          "en": "900 kV/m",
+          "hi": "900 kV/m"
+        },
+        {
+          "en": "700 kV/m",
+          "hi": "700 kV/m"
+        }
+      ]
+    },
+    {
+      "id": "physics-semiconductor-electronics_Q162",
+      "difficulty": "Easy",
+      "topic": "BJT Currents",
+      "subtopic": "Emitter Current KCL",
+      "question": {
+        "en": "In an active transistor across a uniform test specimen, collector current is 34 mA and base current is 200 μA. Find the emitter current.",
+        "hi": "एक समरूप परीक्षण नमूने पर सक्रिय ट्रांजिस्टर में संग्राहक धारा 34 mA और आधार धारा 200 μA है। उत्सर्जक धारा ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "33.80 mA",
+          "hi": "33.80 mA"
+        },
+        {
+          "en": "36.00 mA",
+          "hi": "36.00 mA"
+        },
+        {
+          "en": "68.40 mA",
+          "hi": "68.40 mA"
+        },
+        {
+          "en": "34.20 mA",
+          "hi": "34.20 mA"
+        }
+      ]
+    },
+    {
+      "id": "physics-semiconductor-electronics_Q163",
+      "difficulty": "Hard",
+      "topic": "Zener Diode",
+      "subtopic": "Power Dissipation",
+      "question": {
+        "en": "Regulating at 5 V while sinking 40 mA across a uniform test specimen, how much power does a Zener diode dissipate?",
+        "hi": "एक समरूप परीक्षण नमूने पर 5 V पर नियमन करते हुए 40 mA धारा प्रवाहित करने वाला जेनर डायोड कितनी शक्ति क्षयित करता है?"
+      },
+      "options": [
+        {
+          "en": "200 mW",
+          "hi": "200 mW"
+        },
+        {
+          "en": "400 mW",
+          "hi": "400 mW"
+        },
+        {
+          "en": "100 mW",
+          "hi": "100 mW"
+        },
+        {
+          "en": "250 mW",
+          "hi": "250 mW"
+        }
+      ]
+    },
+    {
+      "id": "physics-semiconductor-electronics_Q164",
+      "difficulty": "Medium",
+      "topic": "Extrinsic Semiconductors",
+      "subtopic": "Mass Action Law",
+      "question": {
+        "en": "For a doped silicon sample within a closed diagnostic chamber with n_i = 3 × 10¹⁰ cm⁻³ and electron density 3 × 10¹⁵ cm⁻³, find the hole concentration.",
+        "hi": "एक बंद निदान कक्ष के भीतर n_i = 3 × 10¹⁰ cm⁻³ और इलेक्ट्रॉन सांद्रता 3 × 10¹⁵ cm⁻³ वाले अपमिश्रित सिलिकॉन में होल सांद्रता ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "6 × 10⁵ cm⁻³",
+          "hi": "6 × 10⁵ cm⁻³"
+        },
+        {
+          "en": "3 × 10¹⁰ cm⁻³",
+          "hi": "3 × 10¹⁰ cm⁻³"
+        },
+        {
+          "en": "3 × 10¹⁵ cm⁻³",
+          "hi": "3 × 10¹⁵ cm⁻³"
+        },
+        {
+          "en": "3 × 10⁵ cm⁻³",
+          "hi": "3 × 10⁵ cm⁻³"
+        }
+      ]
+    },
+    {
+      "id": "physics-semiconductor-electronics_Q165",
+      "difficulty": "Easy",
+      "topic": "p-n Junction Circuit",
+      "subtopic": "Diode Forward Current",
+      "question": {
+        "en": "A diode (knee voltage 0.6 V) is in series with a 100 Ω resistor and a 6 V battery within a closed diagnostic chamber. Find the forward current.",
+        "hi": "एक बंद निदान कक्ष के भीतर 0.6 V नी-वोल्टता वाला डायोड 100 Ω प्रतिरोधक और 6 V बैटरी के साथ श्रेणीक्रम में है। अग्र धारा ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "60 mA",
+          "hi": "60 mA"
+        },
+        {
+          "en": "108 mA",
+          "hi": "108 mA"
+        },
+        {
+          "en": "54 mA",
+          "hi": "54 mA"
+        },
+        {
+          "en": "50 mA",
+          "hi": "50 mA"
+        }
+      ]
+    },
+    {
+      "id": "physics-semiconductor-electronics_Q166",
+      "difficulty": "Easy",
+      "topic": "Rectifiers",
+      "subtopic": "Full-Wave Ripple Frequency",
+      "question": {
+        "en": "Driven by a 115 Hz AC mains within a closed diagnostic chamber, a full-wave bridge rectifier produces a fundamental ripple frequency of:",
+        "hi": "एक बंद निदान कक्ष के भीतर 115 Hz AC स्रोत से संचालित पूर्ण-तरंग सेतु दिष्टकारी की मूल ऊर्मिका (ripple) आवृत्ति कितनी होगी?"
+      },
+      "options": [
+        {
+          "en": "115 Hz",
+          "hi": "115 Hz"
+        },
+        {
+          "en": "230 Hz",
+          "hi": "230 Hz"
+        },
+        {
+          "en": "57 Hz",
+          "hi": "57 Hz"
+        },
+        {
+          "en": "460 Hz",
+          "hi": "460 Hz"
+        }
+      ]
+    },
+    {
+      "id": "physics-semiconductor-electronics_Q167",
+      "difficulty": "Hard",
+      "topic": "Zener Regulator",
+      "subtopic": "Zener Shunt Current",
+      "question": {
+        "en": "In a 8 V Zener regulator within a closed diagnostic chamber with V_in = 20 V, series resistor 100 Ω, and load current 30 mA, find the Zener current.",
+        "hi": "एक बंद निदान कक्ष के भीतर V_in = 20 V, श्रेणी प्रतिरोध 100 Ω तथा लोड धारा 30 mA वाले 8 V जेनर नियामक में जेनर धारा ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "120 mA",
+          "hi": "120 mA"
+        },
+        {
+          "en": "30 mA",
+          "hi": "30 mA"
+        },
+        {
+          "en": "110 mA",
+          "hi": "110 mA"
+        },
+        {
+          "en": "90 mA",
+          "hi": "90 mA"
+        }
+      ]
+    },
+    {
+      "id": "physics-semiconductor-electronics_Q168",
+      "difficulty": "Medium",
+      "topic": "BJT Parameters",
+      "subtopic": "Alpha-Beta Conversion",
+      "question": {
+        "en": "A bipolar transistor within a closed diagnostic chamber has common-base current gain α = 84/85. Calculate its common-emitter gain β.",
+        "hi": "एक बंद निदान कक्ष के भीतर एक द्विध्रुवी ट्रांजिस्टर का उभयनिष्ठ-आधार धारा लाभ α = 84/85 है। इसका उभयनिष्ठ-उत्सर्जक लाभ β ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "85",
+          "hi": "85"
+        },
+        {
+          "en": "83",
+          "hi": "83"
+        },
+        {
+          "en": "84",
+          "hi": "84"
+        },
+        {
+          "en": "168",
+          "hi": "168"
+        }
+      ]
+    },
+    {
+      "id": "physics-semiconductor-electronics_Q169",
+      "difficulty": "Medium",
+      "topic": "CE Amplifier",
+      "subtopic": "Voltage Gain",
+      "question": {
+        "en": "A common-emitter stage within a closed diagnostic chamber has β = 80, input resistance 3 kΩ, and load 6 kΩ. Find the voltage gain magnitude.",
+        "hi": "एक बंद निदान कक्ष के भीतर एक उभयनिष्ठ-उत्सर्जक प्रवर्धक में β = 80, निवेश प्रतिरोध 3 kΩ और लोड 6 kΩ है। वोल्टता लाभ का परिमाण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "80",
+          "hi": "80"
+        },
+        {
+          "en": "320",
+          "hi": "320"
+        },
+        {
+          "en": "160",
+          "hi": "160"
+        },
+        {
+          "en": "185",
+          "hi": "185"
+        }
+      ]
+    },
+    {
+      "id": "physics-semiconductor-electronics_Q170",
+      "difficulty": "Easy",
+      "topic": "Digital Electronics",
+      "subtopic": "Boolean Gate Evaluation",
+      "question": {
+        "en": "For logic inputs A = 1 and B = 0 within a closed diagnostic chamber, evaluate Y = (A + B)' · B.",
+        "hi": "एक बंद निदान कक्ष के भीतर तार्किक निवेश A = 1 और B = 0 के लिए Y = (A + B)' · B का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "1",
+          "hi": "1"
+        },
+        {
+          "en": "0",
+          "hi": "0"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "Undefined",
+          "hi": "अपरिभाषित"
+        }
+      ]
+    },
+    {
+      "id": "physics-semiconductor-electronics_Q171",
+      "difficulty": "Hard",
+      "topic": "Semiconductor Conductivity",
+      "subtopic": "Drift Conductivity",
+      "question": {
+        "en": "An n-type sample within a closed diagnostic chamber has n_e = 3 × 10²⁰ m⁻³ and electron mobility 0.4 m²/(V·s). Estimate conductivity (e = 1.6×10⁻¹⁹ C).",
+        "hi": "एक बंद निदान कक्ष के भीतर एक n-प्रकार के नमूने में n_e = 3 × 10²⁰ m⁻³ और गतिशीलता 0.4 m²/(V·s) है। चालकता ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "19.2 S/m",
+          "hi": "19.2 S/m"
+        },
+        {
+          "en": "38.4 S/m",
+          "hi": "38.4 S/m"
+        },
+        {
+          "en": "9.6 S/m",
+          "hi": "9.6 S/m"
+        },
+        {
+          "en": "20.2 S/m",
+          "hi": "20.2 S/m"
+        }
+      ]
+    },
+    {
+      "id": "physics-semiconductor-electronics_Q172",
+      "difficulty": "Easy",
+      "topic": "p-n Junction",
+      "subtopic": "Barrier Electric Field",
+      "question": {
+        "en": "A junction barrier of 0.8 V spans a 1 μm depletion width within a closed diagnostic chamber. Estimate the average barrier electric field.",
+        "hi": "एक बंद निदान कक्ष के भीतर 1 μm चौड़ी अवक्षय परत पर 0.8 V का रोधिका विभव है। औसत रोधिका विद्युत क्षेत्र ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "800 kV/m",
+          "hi": "800 kV/m"
+        },
+        {
+          "en": "1600 kV/m",
+          "hi": "1600 kV/m"
+        },
+        {
+          "en": "400 kV/m",
+          "hi": "400 kV/m"
+        },
+        {
+          "en": "1000 kV/m",
+          "hi": "1000 kV/m"
+        }
+      ]
+    },
+    {
+      "id": "physics-semiconductor-electronics_Q173",
+      "difficulty": "Easy",
+      "topic": "BJT Currents",
+      "subtopic": "Emitter Current KCL",
+      "question": {
+        "en": "In an active transistor within a closed diagnostic chamber, collector current is 36 mA and base current is 250 μA. Find the emitter current.",
+        "hi": "एक बंद निदान कक्ष के भीतर सक्रिय ट्रांजिस्टर में संग्राहक धारा 36 mA और आधार धारा 250 μA है। उत्सर्जक धारा ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "35.75 mA",
+          "hi": "35.75 mA"
+        },
+        {
+          "en": "36.25 mA",
+          "hi": "36.25 mA"
+        },
+        {
+          "en": "38.50 mA",
+          "hi": "38.50 mA"
+        },
+        {
+          "en": "72.50 mA",
+          "hi": "72.50 mA"
+        }
+      ]
+    },
+    {
+      "id": "physics-semiconductor-electronics_Q174",
+      "difficulty": "Hard",
+      "topic": "Zener Diode",
+      "subtopic": "Power Dissipation",
+      "question": {
+        "en": "Regulating at 6 V while sinking 40 mA within a closed diagnostic chamber, how much power does a Zener diode dissipate?",
+        "hi": "एक बंद निदान कक्ष के भीतर 6 V पर नियमन करते हुए 40 mA धारा प्रवाहित करने वाला जेनर डायोड कितनी शक्ति क्षयित करता है?"
+      },
+      "options": [
+        {
+          "en": "480 mW",
+          "hi": "480 mW"
+        },
+        {
+          "en": "240 mW",
+          "hi": "240 mW"
+        },
+        {
+          "en": "120 mW",
+          "hi": "120 mW"
+        },
+        {
+          "en": "290 mW",
+          "hi": "290 mW"
+        }
+      ]
+    },
+    {
+      "id": "physics-semiconductor-electronics_Q175",
+      "difficulty": "Medium",
+      "topic": "Extrinsic Semiconductors",
+      "subtopic": "Mass Action Law",
+      "question": {
+        "en": "For a doped silicon sample for an equilibrium verification run with n_i = 4 × 10¹⁰ cm⁻³ and electron density 4 × 10¹⁵ cm⁻³, find the hole concentration.",
+        "hi": "एक साम्यावस्था सत्यापन परीक्षण के लिए n_i = 4 × 10¹⁰ cm⁻³ और इलेक्ट्रॉन सांद्रता 4 × 10¹⁵ cm⁻³ वाले अपमिश्रित सिलिकॉन में होल सांद्रता ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "8 × 10⁵ cm⁻³",
+          "hi": "8 × 10⁵ cm⁻³"
+        },
+        {
+          "en": "4 × 10⁵ cm⁻³",
+          "hi": "4 × 10⁵ cm⁻³"
+        },
+        {
+          "en": "4 × 10¹⁰ cm⁻³",
+          "hi": "4 × 10¹⁰ cm⁻³"
+        },
+        {
+          "en": "4 × 10¹⁵ cm⁻³",
+          "hi": "4 × 10¹⁵ cm⁻³"
+        }
+      ]
+    },
+    {
+      "id": "physics-semiconductor-electronics_Q176",
+      "difficulty": "Easy",
+      "topic": "p-n Junction Circuit",
+      "subtopic": "Diode Forward Current",
+      "question": {
+        "en": "A diode (knee voltage 0.6 V) is in series with a 100 Ω resistor and a 7 V battery for an equilibrium verification run. Find the forward current.",
+        "hi": "एक साम्यावस्था सत्यापन परीक्षण के लिए 0.6 V नी-वोल्टता वाला डायोड 100 Ω प्रतिरोधक और 7 V बैटरी के साथ श्रेणीक्रम में है। अग्र धारा ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "70 mA",
+          "hi": "70 mA"
+        },
+        {
+          "en": "128 mA",
+          "hi": "128 mA"
+        },
+        {
+          "en": "60 mA",
+          "hi": "60 mA"
+        },
+        {
+          "en": "64 mA",
+          "hi": "64 mA"
+        }
+      ]
+    },
+    {
+      "id": "physics-semiconductor-electronics_Q177",
+      "difficulty": "Easy",
+      "topic": "Rectifiers",
+      "subtopic": "Full-Wave Ripple Frequency",
+      "question": {
+        "en": "Driven by a 120 Hz AC mains for an equilibrium verification run, a full-wave bridge rectifier produces a fundamental ripple frequency of:",
+        "hi": "एक साम्यावस्था सत्यापन परीक्षण के लिए 120 Hz AC स्रोत से संचालित पूर्ण-तरंग सेतु दिष्टकारी की मूल ऊर्मिका (ripple) आवृत्ति कितनी होगी?"
+      },
+      "options": [
+        {
+          "en": "240 Hz",
+          "hi": "240 Hz"
+        },
+        {
+          "en": "120 Hz",
+          "hi": "120 Hz"
+        },
+        {
+          "en": "60 Hz",
+          "hi": "60 Hz"
+        },
+        {
+          "en": "480 Hz",
+          "hi": "480 Hz"
+        }
+      ]
+    },
+    {
+      "id": "physics-semiconductor-electronics_Q178",
+      "difficulty": "Hard",
+      "topic": "Zener Regulator",
+      "subtopic": "Zener Shunt Current",
+      "question": {
+        "en": "In a 10 V Zener regulator for an equilibrium verification run with V_in = 22 V, series resistor 100 Ω, and load current 40 mA, find the Zener current.",
+        "hi": "एक साम्यावस्था सत्यापन परीक्षण के लिए V_in = 22 V, श्रेणी प्रतिरोध 100 Ω तथा लोड धारा 40 mA वाले 10 V जेनर नियामक में जेनर धारा ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "120 mA",
+          "hi": "120 mA"
+        },
+        {
+          "en": "40 mA",
+          "hi": "40 mA"
+        },
+        {
+          "en": "100 mA",
+          "hi": "100 mA"
+        },
+        {
+          "en": "80 mA",
+          "hi": "80 mA"
+        }
+      ]
+    },
+    {
+      "id": "physics-semiconductor-electronics_Q179",
+      "difficulty": "Medium",
+      "topic": "BJT Parameters",
+      "subtopic": "Alpha-Beta Conversion",
+      "question": {
+        "en": "A bipolar transistor for an equilibrium verification run has common-base current gain α = 89/90. Calculate its common-emitter gain β.",
+        "hi": "एक साम्यावस्था सत्यापन परीक्षण के लिए एक द्विध्रुवी ट्रांजिस्टर का उभयनिष्ठ-आधार धारा लाभ α = 89/90 है। इसका उभयनिष्ठ-उत्सर्जक लाभ β ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "90",
+          "hi": "90"
+        },
+        {
+          "en": "88",
+          "hi": "88"
+        },
+        {
+          "en": "178",
+          "hi": "178"
+        },
+        {
+          "en": "89",
+          "hi": "89"
+        }
+      ]
+    },
+    {
+      "id": "physics-semiconductor-electronics_Q180",
+      "difficulty": "Medium",
+      "topic": "CE Amplifier",
+      "subtopic": "Voltage Gain",
+      "question": {
+        "en": "A common-emitter stage for an equilibrium verification run has β = 90, input resistance 3 kΩ, and load 6 kΩ. Find the voltage gain magnitude.",
+        "hi": "एक साम्यावस्था सत्यापन परीक्षण के लिए एक उभयनिष्ठ-उत्सर्जक प्रवर्धक में β = 90, निवेश प्रतिरोध 3 kΩ और लोड 6 kΩ है। वोल्टता लाभ का परिमाण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "90",
+          "hi": "90"
+        },
+        {
+          "en": "180",
+          "hi": "180"
+        },
+        {
+          "en": "360",
+          "hi": "360"
+        },
+        {
+          "en": "205",
+          "hi": "205"
+        }
+      ]
+    },
+    {
+      "id": "physics-semiconductor-electronics_Q181",
+      "difficulty": "Easy",
+      "topic": "Digital Electronics",
+      "subtopic": "Boolean Gate Evaluation",
+      "question": {
+        "en": "For logic inputs A = 0 and B = 1 for an equilibrium verification run, evaluate Y = A ⊕ (A · B).",
+        "hi": "एक साम्यावस्था सत्यापन परीक्षण के लिए तार्किक निवेश A = 0 और B = 1 के लिए Y = A ⊕ (A · B) का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "1",
+          "hi": "1"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "Undefined",
+          "hi": "अपरिभाषित"
+        },
+        {
+          "en": "0",
+          "hi": "0"
+        }
+      ]
+    },
+    {
+      "id": "physics-semiconductor-electronics_Q182",
+      "difficulty": "Hard",
+      "topic": "Semiconductor Conductivity",
+      "subtopic": "Drift Conductivity",
+      "question": {
+        "en": "An n-type sample for an equilibrium verification run has n_e = 3 × 10²⁰ m⁻³ and electron mobility 0.5 m²/(V·s). Estimate conductivity (e = 1.6×10⁻¹⁹ C).",
+        "hi": "एक साम्यावस्था सत्यापन परीक्षण के लिए एक n-प्रकार के नमूने में n_e = 3 × 10²⁰ m⁻³ और गतिशीलता 0.5 m²/(V·s) है। चालकता ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "24.0 S/m",
+          "hi": "24.0 S/m"
+        },
+        {
+          "en": "48.0 S/m",
+          "hi": "48.0 S/m"
+        },
+        {
+          "en": "12.0 S/m",
+          "hi": "12.0 S/m"
+        },
+        {
+          "en": "25.0 S/m",
+          "hi": "25.0 S/m"
+        }
+      ]
+    },
+    {
+      "id": "physics-semiconductor-electronics_Q183",
+      "difficulty": "Easy",
+      "topic": "p-n Junction",
+      "subtopic": "Barrier Electric Field",
+      "question": {
+        "en": "A junction barrier of 0.9 V spans a 1 μm depletion width for an equilibrium verification run. Estimate the average barrier electric field.",
+        "hi": "एक साम्यावस्था सत्यापन परीक्षण के लिए 1 μm चौड़ी अवक्षय परत पर 0.9 V का रोधिका विभव है। औसत रोधिका विद्युत क्षेत्र ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "1800 kV/m",
+          "hi": "1800 kV/m"
+        },
+        {
+          "en": "450 kV/m",
+          "hi": "450 kV/m"
+        },
+        {
+          "en": "900 kV/m",
+          "hi": "900 kV/m"
+        },
+        {
+          "en": "1100 kV/m",
+          "hi": "1100 kV/m"
+        }
+      ]
+    },
+    {
+      "id": "physics-semiconductor-electronics_Q184",
+      "difficulty": "Easy",
+      "topic": "BJT Currents",
+      "subtopic": "Emitter Current KCL",
+      "question": {
+        "en": "In an active transistor for an equilibrium verification run, collector current is 38 mA and base current is 300 μA. Find the emitter current.",
+        "hi": "एक साम्यावस्था सत्यापन परीक्षण के लिए सक्रिय ट्रांजिस्टर में संग्राहक धारा 38 mA और आधार धारा 300 μA है। उत्सर्जक धारा ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "38.30 mA",
+          "hi": "38.30 mA"
+        },
+        {
+          "en": "37.70 mA",
+          "hi": "37.70 mA"
+        },
+        {
+          "en": "41.00 mA",
+          "hi": "41.00 mA"
+        },
+        {
+          "en": "76.60 mA",
+          "hi": "76.60 mA"
+        }
+      ]
+    },
+    {
+      "id": "physics-semiconductor-electronics_Q185",
+      "difficulty": "Hard",
+      "topic": "Zener Diode",
+      "subtopic": "Power Dissipation",
+      "question": {
+        "en": "Regulating at 7 V while sinking 40 mA for an equilibrium verification run, how much power does a Zener diode dissipate?",
+        "hi": "एक साम्यावस्था सत्यापन परीक्षण के लिए 7 V पर नियमन करते हुए 40 mA धारा प्रवाहित करने वाला जेनर डायोड कितनी शक्ति क्षयित करता है?"
+      },
+      "options": [
+        {
+          "en": "560 mW",
+          "hi": "560 mW"
+        },
+        {
+          "en": "140 mW",
+          "hi": "140 mW"
+        },
+        {
+          "en": "330 mW",
+          "hi": "330 mW"
+        },
+        {
+          "en": "280 mW",
+          "hi": "280 mW"
+        }
+      ]
+    },
+    {
+      "id": "physics-semiconductor-electronics_Q186",
+      "difficulty": "Medium",
+      "topic": "Extrinsic Semiconductors",
+      "subtopic": "Mass Action Law",
+      "question": {
+        "en": "For a doped silicon sample in a high-accuracy sensor test with n_i = 5 × 10¹⁰ cm⁻³ and electron density 5 × 10¹⁵ cm⁻³, find the hole concentration.",
+        "hi": "एक उच्च-सटीकता संवेदक परीक्षण में n_i = 5 × 10¹⁰ cm⁻³ और इलेक्ट्रॉन सांद्रता 5 × 10¹⁵ cm⁻³ वाले अपमिश्रित सिलिकॉन में होल सांद्रता ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "10 × 10⁵ cm⁻³",
+          "hi": "10 × 10⁵ cm⁻³"
+        },
+        {
+          "en": "5 × 10⁵ cm⁻³",
+          "hi": "5 × 10⁵ cm⁻³"
+        },
+        {
+          "en": "5 × 10¹⁰ cm⁻³",
+          "hi": "5 × 10¹⁰ cm⁻³"
+        },
+        {
+          "en": "5 × 10¹⁵ cm⁻³",
+          "hi": "5 × 10¹⁵ cm⁻³"
+        }
+      ]
+    },
+    {
+      "id": "physics-semiconductor-electronics_Q187",
+      "difficulty": "Easy",
+      "topic": "p-n Junction Circuit",
+      "subtopic": "Diode Forward Current",
+      "question": {
+        "en": "A diode (knee voltage 0.6 V) is in series with a 100 Ω resistor and a 8 V battery in a high-accuracy sensor test. Find the forward current.",
+        "hi": "एक उच्च-सटीकता संवेदक परीक्षण में 0.6 V नी-वोल्टता वाला डायोड 100 Ω प्रतिरोधक और 8 V बैटरी के साथ श्रेणीक्रम में है। अग्र धारा ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "80 mA",
+          "hi": "80 mA"
+        },
+        {
+          "en": "148 mA",
+          "hi": "148 mA"
+        },
+        {
+          "en": "70 mA",
+          "hi": "70 mA"
+        },
+        {
+          "en": "74 mA",
+          "hi": "74 mA"
+        }
+      ]
+    },
+    {
+      "id": "physics-semiconductor-electronics_Q188",
+      "difficulty": "Easy",
+      "topic": "Rectifiers",
+      "subtopic": "Full-Wave Ripple Frequency",
+      "question": {
+        "en": "Driven by a 125 Hz AC mains in a high-accuracy sensor test, a full-wave bridge rectifier produces a fundamental ripple frequency of:",
+        "hi": "एक उच्च-सटीकता संवेदक परीक्षण में 125 Hz AC स्रोत से संचालित पूर्ण-तरंग सेतु दिष्टकारी की मूल ऊर्मिका (ripple) आवृत्ति कितनी होगी?"
+      },
+      "options": [
+        {
+          "en": "125 Hz",
+          "hi": "125 Hz"
+        },
+        {
+          "en": "250 Hz",
+          "hi": "250 Hz"
+        },
+        {
+          "en": "62 Hz",
+          "hi": "62 Hz"
+        },
+        {
+          "en": "500 Hz",
+          "hi": "500 Hz"
+        }
+      ]
+    },
+    {
+      "id": "physics-semiconductor-electronics_Q189",
+      "difficulty": "Hard",
+      "topic": "Zener Regulator",
+      "subtopic": "Zener Shunt Current",
+      "question": {
+        "en": "In a 12 V Zener regulator in a high-accuracy sensor test with V_in = 24 V, series resistor 100 Ω, and load current 20 mA, find the Zener current.",
+        "hi": "एक उच्च-सटीकता संवेदक परीक्षण में V_in = 24 V, श्रेणी प्रतिरोध 100 Ω तथा लोड धारा 20 mA वाले 12 V जेनर नियामक में जेनर धारा ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "120 mA",
+          "hi": "120 mA"
+        },
+        {
+          "en": "20 mA",
+          "hi": "20 mA"
+        },
+        {
+          "en": "100 mA",
+          "hi": "100 mA"
+        },
+        {
+          "en": "110 mA",
+          "hi": "110 mA"
+        }
+      ]
+    },
+    {
+      "id": "physics-semiconductor-electronics_Q190",
+      "difficulty": "Medium",
+      "topic": "BJT Parameters",
+      "subtopic": "Alpha-Beta Conversion",
+      "question": {
+        "en": "A bipolar transistor in a high-accuracy sensor test has common-base current gain α = 94/95. Calculate its common-emitter gain β.",
+        "hi": "एक उच्च-सटीकता संवेदक परीक्षण में एक द्विध्रुवी ट्रांजिस्टर का उभयनिष्ठ-आधार धारा लाभ α = 94/95 है। इसका उभयनिष्ठ-उत्सर्जक लाभ β ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "95",
+          "hi": "95"
+        },
+        {
+          "en": "93",
+          "hi": "93"
+        },
+        {
+          "en": "188",
+          "hi": "188"
+        },
+        {
+          "en": "94",
+          "hi": "94"
+        }
+      ]
+    },
+    {
+      "id": "physics-semiconductor-electronics_Q191",
+      "difficulty": "Medium",
+      "topic": "CE Amplifier",
+      "subtopic": "Voltage Gain",
+      "question": {
+        "en": "A common-emitter stage in a high-accuracy sensor test has β = 50, input resistance 4 kΩ, and load 8 kΩ. Find the voltage gain magnitude.",
+        "hi": "एक उच्च-सटीकता संवेदक परीक्षण में एक उभयनिष्ठ-उत्सर्जक प्रवर्धक में β = 50, निवेश प्रतिरोध 4 kΩ और लोड 8 kΩ है। वोल्टता लाभ का परिमाण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "50",
+          "hi": "50"
+        },
+        {
+          "en": "200",
+          "hi": "200"
+        },
+        {
+          "en": "100",
+          "hi": "100"
+        },
+        {
+          "en": "125",
+          "hi": "125"
+        }
+      ]
+    },
+    {
+      "id": "physics-semiconductor-electronics_Q192",
+      "difficulty": "Easy",
+      "topic": "Digital Electronics",
+      "subtopic": "Boolean Gate Evaluation",
+      "question": {
+        "en": "For logic inputs A = 1 and B = 1 in a high-accuracy sensor test, evaluate Y = (A · B)' + A'.",
+        "hi": "एक उच्च-सटीकता संवेदक परीक्षण में तार्किक निवेश A = 1 और B = 1 के लिए Y = (A · B)' + A' का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "1",
+          "hi": "1"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "Undefined",
+          "hi": "अपरिभाषित"
+        },
+        {
+          "en": "0",
+          "hi": "0"
+        }
+      ]
+    },
+    {
+      "id": "physics-semiconductor-electronics_Q193",
+      "difficulty": "Hard",
+      "topic": "Semiconductor Conductivity",
+      "subtopic": "Drift Conductivity",
+      "question": {
+        "en": "An n-type sample in a high-accuracy sensor test has n_e = 4 × 10²⁰ m⁻³ and electron mobility 0.1 m²/(V·s). Estimate conductivity (e = 1.6×10⁻¹⁹ C).",
+        "hi": "एक उच्च-सटीकता संवेदक परीक्षण में एक n-प्रकार के नमूने में n_e = 4 × 10²⁰ m⁻³ और गतिशीलता 0.1 m²/(V·s) है। चालकता ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "12.8 S/m",
+          "hi": "12.8 S/m"
+        },
+        {
+          "en": "3.2 S/m",
+          "hi": "3.2 S/m"
+        },
+        {
+          "en": "6.4 S/m",
+          "hi": "6.4 S/m"
+        },
+        {
+          "en": "7.4 S/m",
+          "hi": "7.4 S/m"
+        }
+      ]
+    },
+    {
+      "id": "physics-semiconductor-electronics_Q194",
+      "difficulty": "Easy",
+      "topic": "p-n Junction",
+      "subtopic": "Barrier Electric Field",
+      "question": {
+        "en": "A junction barrier of 0.5 V spans a 1 μm depletion width in a high-accuracy sensor test. Estimate the average barrier electric field.",
+        "hi": "एक उच्च-सटीकता संवेदक परीक्षण में 1 μm चौड़ी अवक्षय परत पर 0.5 V का रोधिका विभव है। औसत रोधिका विद्युत क्षेत्र ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "500 kV/m",
+          "hi": "500 kV/m"
+        },
+        {
+          "en": "1000 kV/m",
+          "hi": "1000 kV/m"
+        },
+        {
+          "en": "250 kV/m",
+          "hi": "250 kV/m"
+        },
+        {
+          "en": "700 kV/m",
+          "hi": "700 kV/m"
+        }
+      ]
+    },
+    {
+      "id": "physics-semiconductor-electronics_Q195",
+      "difficulty": "Easy",
+      "topic": "BJT Currents",
+      "subtopic": "Emitter Current KCL",
+      "question": {
+        "en": "In an active transistor in a high-accuracy sensor test, collector current is 40 mA and base current is 100 μA. Find the emitter current.",
+        "hi": "एक उच्च-सटीकता संवेदक परीक्षण में सक्रिय ट्रांजिस्टर में संग्राहक धारा 40 mA और आधार धारा 100 μA है। उत्सर्जक धारा ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "40.10 mA",
+          "hi": "40.10 mA"
+        },
+        {
+          "en": "39.90 mA",
+          "hi": "39.90 mA"
+        },
+        {
+          "en": "41.00 mA",
+          "hi": "41.00 mA"
+        },
+        {
+          "en": "80.20 mA",
+          "hi": "80.20 mA"
+        }
+      ]
+    },
+    {
+      "id": "physics-semiconductor-electronics_Q196",
+      "difficulty": "Hard",
+      "topic": "Zener Diode",
+      "subtopic": "Power Dissipation",
+      "question": {
+        "en": "Regulating at 8 V while sinking 40 mA in a high-accuracy sensor test, how much power does a Zener diode dissipate?",
+        "hi": "एक उच्च-सटीकता संवेदक परीक्षण में 8 V पर नियमन करते हुए 40 mA धारा प्रवाहित करने वाला जेनर डायोड कितनी शक्ति क्षयित करता है?"
+      },
+      "options": [
+        {
+          "en": "640 mW",
+          "hi": "640 mW"
+        },
+        {
+          "en": "160 mW",
+          "hi": "160 mW"
+        },
+        {
+          "en": "370 mW",
+          "hi": "370 mW"
+        },
+        {
+          "en": "320 mW",
+          "hi": "320 mW"
+        }
+      ]
+    },
+    {
+      "id": "physics-semiconductor-electronics_Q197",
+      "difficulty": "Medium",
+      "topic": "Extrinsic Semiconductors",
+      "subtopic": "Mass Action Law",
+      "question": {
+        "en": "For a doped silicon sample during a dynamic response study with n_i = 2 × 10¹⁰ cm⁻³ and electron density 2 × 10¹⁵ cm⁻³, find the hole concentration.",
+        "hi": "एक गतिक अनुक्रिया अध्ययन के दौरान n_i = 2 × 10¹⁰ cm⁻³ और इलेक्ट्रॉन सांद्रता 2 × 10¹⁵ cm⁻³ वाले अपमिश्रित सिलिकॉन में होल सांद्रता ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "2 × 10⁵ cm⁻³",
+          "hi": "2 × 10⁵ cm⁻³"
+        },
+        {
+          "en": "4 × 10⁵ cm⁻³",
+          "hi": "4 × 10⁵ cm⁻³"
+        },
+        {
+          "en": "2 × 10¹⁰ cm⁻³",
+          "hi": "2 × 10¹⁰ cm⁻³"
+        },
+        {
+          "en": "2 × 10¹⁵ cm⁻³",
+          "hi": "2 × 10¹⁵ cm⁻³"
+        }
+      ]
+    },
+    {
+      "id": "physics-semiconductor-electronics_Q198",
+      "difficulty": "Easy",
+      "topic": "p-n Junction Circuit",
+      "subtopic": "Diode Forward Current",
+      "question": {
+        "en": "A diode (knee voltage 0.6 V) is in series with a 100 Ω resistor and a 9 V battery during a dynamic response study. Find the forward current.",
+        "hi": "एक गतिक अनुक्रिया अध्ययन के दौरान 0.6 V नी-वोल्टता वाला डायोड 100 Ω प्रतिरोधक और 9 V बैटरी के साथ श्रेणीक्रम में है। अग्र धारा ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "84 mA",
+          "hi": "84 mA"
+        },
+        {
+          "en": "90 mA",
+          "hi": "90 mA"
+        },
+        {
+          "en": "168 mA",
+          "hi": "168 mA"
+        },
+        {
+          "en": "80 mA",
+          "hi": "80 mA"
+        }
+      ]
+    },
+    {
+      "id": "physics-semiconductor-electronics_Q199",
+      "difficulty": "Easy",
+      "topic": "Rectifiers",
+      "subtopic": "Full-Wave Ripple Frequency",
+      "question": {
+        "en": "Driven by a 130 Hz AC mains during a dynamic response study, a full-wave bridge rectifier produces a fundamental ripple frequency of:",
+        "hi": "एक गतिक अनुक्रिया अध्ययन के दौरान 130 Hz AC स्रोत से संचालित पूर्ण-तरंग सेतु दिष्टकारी की मूल ऊर्मिका (ripple) आवृत्ति कितनी होगी?"
+      },
+      "options": [
+        {
+          "en": "260 Hz",
+          "hi": "260 Hz"
+        },
+        {
+          "en": "130 Hz",
+          "hi": "130 Hz"
+        },
+        {
+          "en": "65 Hz",
+          "hi": "65 Hz"
+        },
+        {
+          "en": "520 Hz",
+          "hi": "520 Hz"
+        }
+      ]
+    },
+    {
+      "id": "physics-semiconductor-electronics_Q200",
+      "difficulty": "Hard",
+      "topic": "Zener Regulator",
+      "subtopic": "Zener Shunt Current",
+      "question": {
+        "en": "In a 6 V Zener regulator during a dynamic response study with V_in = 20 V, series resistor 100 Ω, and load current 30 mA, find the Zener current.",
+        "hi": "एक गतिक अनुक्रिया अध्ययन के दौरान V_in = 20 V, श्रेणी प्रतिरोध 100 Ω तथा लोड धारा 30 mA वाले 6 V जेनर नियामक में जेनर धारा ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "110 mA",
+          "hi": "110 mA"
+        },
+        {
+          "en": "140 mA",
+          "hi": "140 mA"
+        },
+        {
+          "en": "30 mA",
+          "hi": "30 mA"
+        },
+        {
+          "en": "130 mA",
+          "hi": "130 mA"
+        }
+      ]
+    },
+    {
+      "id": "physics-semiconductor-electronics_Q201",
+      "difficulty": "Medium",
+      "topic": "BJT Parameters",
+      "subtopic": "Alpha-Beta Conversion",
+      "question": {
+        "en": "A bipolar transistor during a dynamic response study has common-base current gain α = 99/100. Calculate its common-emitter gain β.",
+        "hi": "एक गतिक अनुक्रिया अध्ययन के दौरान एक द्विध्रुवी ट्रांजिस्टर का उभयनिष्ठ-आधार धारा लाभ α = 99/100 है। इसका उभयनिष्ठ-उत्सर्जक लाभ β ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "100",
+          "hi": "100"
+        },
+        {
+          "en": "99",
+          "hi": "99"
+        },
+        {
+          "en": "98",
+          "hi": "98"
+        },
+        {
+          "en": "198",
+          "hi": "198"
+        }
+      ]
+    },
+    {
+      "id": "physics-semiconductor-electronics_Q202",
+      "difficulty": "Medium",
+      "topic": "CE Amplifier",
+      "subtopic": "Voltage Gain",
+      "question": {
+        "en": "A common-emitter stage during a dynamic response study has β = 60, input resistance 4 kΩ, and load 8 kΩ. Find the voltage gain magnitude.",
+        "hi": "एक गतिक अनुक्रिया अध्ययन के दौरान एक उभयनिष्ठ-उत्सर्जक प्रवर्धक में β = 60, निवेश प्रतिरोध 4 kΩ और लोड 8 kΩ है। वोल्टता लाभ का परिमाण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "60",
+          "hi": "60"
+        },
+        {
+          "en": "120",
+          "hi": "120"
+        },
+        {
+          "en": "240",
+          "hi": "240"
+        },
+        {
+          "en": "145",
+          "hi": "145"
+        }
+      ]
+    },
+    {
+      "id": "physics-semiconductor-electronics_Q203",
+      "difficulty": "Easy",
+      "topic": "Digital Electronics",
+      "subtopic": "Boolean Gate Evaluation",
+      "question": {
+        "en": "For logic inputs A = 0 and B = 0 during a dynamic response study, evaluate Y = (A + B)' · B.",
+        "hi": "एक गतिक अनुक्रिया अध्ययन के दौरान तार्किक निवेश A = 0 और B = 0 के लिए Y = (A + B)' · B का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "1",
+          "hi": "1"
+        },
+        {
+          "en": "0",
+          "hi": "0"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "Undefined",
+          "hi": "अपरिभाषित"
+        }
+      ]
+    },
+    {
+      "id": "physics-semiconductor-electronics_Q204",
+      "difficulty": "Hard",
+      "topic": "Semiconductor Conductivity",
+      "subtopic": "Drift Conductivity",
+      "question": {
+        "en": "An n-type sample during a dynamic response study has n_e = 4 × 10²⁰ m⁻³ and electron mobility 0.2 m²/(V·s). Estimate conductivity (e = 1.6×10⁻¹⁹ C).",
+        "hi": "एक गतिक अनुक्रिया अध्ययन के दौरान एक n-प्रकार के नमूने में n_e = 4 × 10²⁰ m⁻³ और गतिशीलता 0.2 m²/(V·s) है। चालकता ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "25.6 S/m",
+          "hi": "25.6 S/m"
+        },
+        {
+          "en": "12.8 S/m",
+          "hi": "12.8 S/m"
+        },
+        {
+          "en": "6.4 S/m",
+          "hi": "6.4 S/m"
+        },
+        {
+          "en": "13.8 S/m",
+          "hi": "13.8 S/m"
+        }
+      ]
+    },
+    {
+      "id": "physics-semiconductor-electronics_Q205",
+      "difficulty": "Easy",
+      "topic": "p-n Junction",
+      "subtopic": "Barrier Electric Field",
+      "question": {
+        "en": "A junction barrier of 0.6 V spans a 1 μm depletion width during a dynamic response study. Estimate the average barrier electric field.",
+        "hi": "एक गतिक अनुक्रिया अध्ययन के दौरान 1 μm चौड़ी अवक्षय परत पर 0.6 V का रोधिका विभव है। औसत रोधिका विद्युत क्षेत्र ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "600 kV/m",
+          "hi": "600 kV/m"
+        },
+        {
+          "en": "1200 kV/m",
+          "hi": "1200 kV/m"
+        },
+        {
+          "en": "300 kV/m",
+          "hi": "300 kV/m"
+        },
+        {
+          "en": "800 kV/m",
+          "hi": "800 kV/m"
+        }
+      ]
+    },
+    {
+      "id": "physics-semiconductor-electronics_Q206",
+      "difficulty": "Easy",
+      "topic": "BJT Currents",
+      "subtopic": "Emitter Current KCL",
+      "question": {
+        "en": "In an active transistor during a dynamic response study, collector current is 42 mA and base current is 150 μA. Find the emitter current.",
+        "hi": "एक गतिक अनुक्रिया अध्ययन के दौरान सक्रिय ट्रांजिस्टर में संग्राहक धारा 42 mA और आधार धारा 150 μA है। उत्सर्जक धारा ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "41.85 mA",
+          "hi": "41.85 mA"
+        },
+        {
+          "en": "43.50 mA",
+          "hi": "43.50 mA"
+        },
+        {
+          "en": "42.15 mA",
+          "hi": "42.15 mA"
+        },
+        {
+          "en": "84.30 mA",
+          "hi": "84.30 mA"
+        }
+      ]
+    },
+    {
+      "id": "physics-semiconductor-electronics_Q207",
+      "difficulty": "Hard",
+      "topic": "Zener Diode",
+      "subtopic": "Power Dissipation",
+      "question": {
+        "en": "Regulating at 9 V while sinking 40 mA during a dynamic response study, how much power does a Zener diode dissipate?",
+        "hi": "एक गतिक अनुक्रिया अध्ययन के दौरान 9 V पर नियमन करते हुए 40 mA धारा प्रवाहित करने वाला जेनर डायोड कितनी शक्ति क्षयित करता है?"
+      },
+      "options": [
+        {
+          "en": "720 mW",
+          "hi": "720 mW"
+        },
+        {
+          "en": "360 mW",
+          "hi": "360 mW"
+        },
+        {
+          "en": "180 mW",
+          "hi": "180 mW"
+        },
+        {
+          "en": "410 mW",
+          "hi": "410 mW"
+        }
+      ]
+    },
+    {
+      "id": "physics-semiconductor-electronics_Q208",
+      "difficulty": "Medium",
+      "topic": "Extrinsic Semiconductors",
+      "subtopic": "Mass Action Law",
+      "question": {
+        "en": "For a doped silicon sample on an optical-grade test bench with n_i = 3 × 10¹⁰ cm⁻³ and electron density 3 × 10¹⁵ cm⁻³, find the hole concentration.",
+        "hi": "एक प्रकाशीय-श्रेणी परीक्षण बेंच पर n_i = 3 × 10¹⁰ cm⁻³ और इलेक्ट्रॉन सांद्रता 3 × 10¹⁵ cm⁻³ वाले अपमिश्रित सिलिकॉन में होल सांद्रता ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "6 × 10⁵ cm⁻³",
+          "hi": "6 × 10⁵ cm⁻³"
+        },
+        {
+          "en": "3 × 10⁵ cm⁻³",
+          "hi": "3 × 10⁵ cm⁻³"
+        },
+        {
+          "en": "3 × 10¹⁰ cm⁻³",
+          "hi": "3 × 10¹⁰ cm⁻³"
+        },
+        {
+          "en": "3 × 10¹⁵ cm⁻³",
+          "hi": "3 × 10¹⁵ cm⁻³"
+        }
+      ]
+    },
+    {
+      "id": "physics-semiconductor-electronics_Q209",
+      "difficulty": "Easy",
+      "topic": "p-n Junction Circuit",
+      "subtopic": "Diode Forward Current",
+      "question": {
+        "en": "A diode (knee voltage 0.6 V) is in series with a 100 Ω resistor and a 10 V battery on an optical-grade test bench. Find the forward current.",
+        "hi": "एक प्रकाशीय-श्रेणी परीक्षण बेंच पर 0.6 V नी-वोल्टता वाला डायोड 100 Ω प्रतिरोधक और 10 V बैटरी के साथ श्रेणीक्रम में है। अग्र धारा ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "100 mA",
+          "hi": "100 mA"
+        },
+        {
+          "en": "188 mA",
+          "hi": "188 mA"
+        },
+        {
+          "en": "90 mA",
+          "hi": "90 mA"
+        },
+        {
+          "en": "94 mA",
+          "hi": "94 mA"
+        }
+      ]
+    },
+    {
+      "id": "physics-semiconductor-electronics_Q210",
+      "difficulty": "Easy",
+      "topic": "Rectifiers",
+      "subtopic": "Full-Wave Ripple Frequency",
+      "question": {
+        "en": "Driven by a 135 Hz AC mains on an optical-grade test bench, a full-wave bridge rectifier produces a fundamental ripple frequency of:",
+        "hi": "एक प्रकाशीय-श्रेणी परीक्षण बेंच पर 135 Hz AC स्रोत से संचालित पूर्ण-तरंग सेतु दिष्टकारी की मूल ऊर्मिका (ripple) आवृत्ति कितनी होगी?"
+      },
+      "options": [
+        {
+          "en": "270 Hz",
+          "hi": "270 Hz"
+        },
+        {
+          "en": "135 Hz",
+          "hi": "135 Hz"
+        },
+        {
+          "en": "67 Hz",
+          "hi": "67 Hz"
+        },
+        {
+          "en": "540 Hz",
+          "hi": "540 Hz"
+        }
+      ]
+    },
+    {
+      "id": "physics-semiconductor-electronics_Q211",
+      "difficulty": "Hard",
+      "topic": "Zener Regulator",
+      "subtopic": "Zener Shunt Current",
+      "question": {
+        "en": "In a 8 V Zener regulator on an optical-grade test bench with V_in = 22 V, series resistor 100 Ω, and load current 40 mA, find the Zener current.",
+        "hi": "एक प्रकाशीय-श्रेणी परीक्षण बेंच पर V_in = 22 V, श्रेणी प्रतिरोध 100 Ω तथा लोड धारा 40 mA वाले 8 V जेनर नियामक में जेनर धारा ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "140 mA",
+          "hi": "140 mA"
+        },
+        {
+          "en": "40 mA",
+          "hi": "40 mA"
+        },
+        {
+          "en": "100 mA",
+          "hi": "100 mA"
+        },
+        {
+          "en": "120 mA",
+          "hi": "120 mA"
+        }
+      ]
+    },
+    {
+      "id": "physics-semiconductor-electronics_Q212",
+      "difficulty": "Medium",
+      "topic": "BJT Parameters",
+      "subtopic": "Alpha-Beta Conversion",
+      "question": {
+        "en": "A bipolar transistor on an optical-grade test bench has common-base current gain α = 104/105. Calculate its common-emitter gain β.",
+        "hi": "एक प्रकाशीय-श्रेणी परीक्षण बेंच पर एक द्विध्रुवी ट्रांजिस्टर का उभयनिष्ठ-आधार धारा लाभ α = 104/105 है। इसका उभयनिष्ठ-उत्सर्जक लाभ β ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "104",
+          "hi": "104"
+        },
+        {
+          "en": "105",
+          "hi": "105"
+        },
+        {
+          "en": "103",
+          "hi": "103"
+        },
+        {
+          "en": "208",
+          "hi": "208"
+        }
+      ]
+    },
+    {
+      "id": "physics-semiconductor-electronics_Q213",
+      "difficulty": "Medium",
+      "topic": "CE Amplifier",
+      "subtopic": "Voltage Gain",
+      "question": {
+        "en": "A common-emitter stage on an optical-grade test bench has β = 70, input resistance 4 kΩ, and load 8 kΩ. Find the voltage gain magnitude.",
+        "hi": "एक प्रकाशीय-श्रेणी परीक्षण बेंच पर एक उभयनिष्ठ-उत्सर्जक प्रवर्धक में β = 70, निवेश प्रतिरोध 4 kΩ और लोड 8 kΩ है। वोल्टता लाभ का परिमाण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "70",
+          "hi": "70"
+        },
+        {
+          "en": "280",
+          "hi": "280"
+        },
+        {
+          "en": "165",
+          "hi": "165"
+        },
+        {
+          "en": "140",
+          "hi": "140"
+        }
+      ]
+    },
+    {
+      "id": "physics-semiconductor-electronics_Q214",
+      "difficulty": "Easy",
+      "topic": "Digital Electronics",
+      "subtopic": "Boolean Gate Evaluation",
+      "question": {
+        "en": "For logic inputs A = 1 and B = 0 on an optical-grade test bench, evaluate Y = A ⊕ (A · B).",
+        "hi": "एक प्रकाशीय-श्रेणी परीक्षण बेंच पर तार्किक निवेश A = 1 और B = 0 के लिए Y = A ⊕ (A · B) का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "1",
+          "hi": "1"
+        },
+        {
+          "en": "0",
+          "hi": "0"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "Undefined",
+          "hi": "अपरिभाषित"
+        }
+      ]
+    },
+    {
+      "id": "physics-semiconductor-electronics_Q215",
+      "difficulty": "Hard",
+      "topic": "Semiconductor Conductivity",
+      "subtopic": "Drift Conductivity",
+      "question": {
+        "en": "An n-type sample on an optical-grade test bench has n_e = 4 × 10²⁰ m⁻³ and electron mobility 0.3 m²/(V·s). Estimate conductivity (e = 1.6×10⁻¹⁹ C).",
+        "hi": "एक प्रकाशीय-श्रेणी परीक्षण बेंच पर एक n-प्रकार के नमूने में n_e = 4 × 10²⁰ m⁻³ और गतिशीलता 0.3 m²/(V·s) है। चालकता ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "38.4 S/m",
+          "hi": "38.4 S/m"
+        },
+        {
+          "en": "9.6 S/m",
+          "hi": "9.6 S/m"
+        },
+        {
+          "en": "19.2 S/m",
+          "hi": "19.2 S/m"
+        },
+        {
+          "en": "20.2 S/m",
+          "hi": "20.2 S/m"
+        }
+      ]
+    },
+    {
+      "id": "physics-semiconductor-electronics_Q216",
+      "difficulty": "Easy",
+      "topic": "p-n Junction",
+      "subtopic": "Barrier Electric Field",
+      "question": {
+        "en": "A junction barrier of 0.7 V spans a 1 μm depletion width on an optical-grade test bench. Estimate the average barrier electric field.",
+        "hi": "एक प्रकाशीय-श्रेणी परीक्षण बेंच पर 1 μm चौड़ी अवक्षय परत पर 0.7 V का रोधिका विभव है। औसत रोधिका विद्युत क्षेत्र ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "700 kV/m",
+          "hi": "700 kV/m"
+        },
+        {
+          "en": "1400 kV/m",
+          "hi": "1400 kV/m"
+        },
+        {
+          "en": "350 kV/m",
+          "hi": "350 kV/m"
+        },
+        {
+          "en": "900 kV/m",
+          "hi": "900 kV/m"
+        }
+      ]
+    },
+    {
+      "id": "physics-semiconductor-electronics_Q217",
+      "difficulty": "Easy",
+      "topic": "BJT Currents",
+      "subtopic": "Emitter Current KCL",
+      "question": {
+        "en": "In an active transistor on an optical-grade test bench, collector current is 44 mA and base current is 200 μA. Find the emitter current.",
+        "hi": "एक प्रकाशीय-श्रेणी परीक्षण बेंच पर सक्रिय ट्रांजिस्टर में संग्राहक धारा 44 mA और आधार धारा 200 μA है। उत्सर्जक धारा ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "43.80 mA",
+          "hi": "43.80 mA"
+        },
+        {
+          "en": "46.00 mA",
+          "hi": "46.00 mA"
+        },
+        {
+          "en": "88.40 mA",
+          "hi": "88.40 mA"
+        },
+        {
+          "en": "44.20 mA",
+          "hi": "44.20 mA"
+        }
+      ]
+    },
+    {
+      "id": "physics-semiconductor-electronics_Q218",
+      "difficulty": "Hard",
+      "topic": "Zener Diode",
+      "subtopic": "Power Dissipation",
+      "question": {
+        "en": "Regulating at 10 V while sinking 40 mA on an optical-grade test bench, how much power does a Zener diode dissipate?",
+        "hi": "एक प्रकाशीय-श्रेणी परीक्षण बेंच पर 10 V पर नियमन करते हुए 40 mA धारा प्रवाहित करने वाला जेनर डायोड कितनी शक्ति क्षयित करता है?"
+      },
+      "options": [
+        {
+          "en": "400 mW",
+          "hi": "400 mW"
+        },
+        {
+          "en": "800 mW",
+          "hi": "800 mW"
+        },
+        {
+          "en": "200 mW",
+          "hi": "200 mW"
+        },
+        {
+          "en": "450 mW",
+          "hi": "450 mW"
+        }
+      ]
+    },
+    {
+      "id": "physics-semiconductor-electronics_Q219",
+      "difficulty": "Medium",
+      "topic": "Extrinsic Semiconductors",
+      "subtopic": "Mass Action Law",
+      "question": {
+        "en": "For a doped silicon sample in a cryogenic calibration unit with n_i = 4 × 10¹⁰ cm⁻³ and electron density 4 × 10¹⁵ cm⁻³, find the hole concentration.",
+        "hi": "एक क्रायोजेनिक अंशांकन इकाई में n_i = 4 × 10¹⁰ cm⁻³ और इलेक्ट्रॉन सांद्रता 4 × 10¹⁵ cm⁻³ वाले अपमिश्रित सिलिकॉन में होल सांद्रता ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "8 × 10⁵ cm⁻³",
+          "hi": "8 × 10⁵ cm⁻³"
+        },
+        {
+          "en": "4 × 10⁵ cm⁻³",
+          "hi": "4 × 10⁵ cm⁻³"
+        },
+        {
+          "en": "4 × 10¹⁰ cm⁻³",
+          "hi": "4 × 10¹⁰ cm⁻³"
+        },
+        {
+          "en": "4 × 10¹⁵ cm⁻³",
+          "hi": "4 × 10¹⁵ cm⁻³"
+        }
+      ]
+    },
+    {
+      "id": "physics-semiconductor-electronics_Q220",
+      "difficulty": "Easy",
+      "topic": "p-n Junction Circuit",
+      "subtopic": "Diode Forward Current",
+      "question": {
+        "en": "A diode (knee voltage 0.6 V) is in series with a 200 Ω resistor and a 5 V battery in a cryogenic calibration unit. Find the forward current.",
+        "hi": "एक क्रायोजेनिक अंशांकन इकाई में 0.6 V नी-वोल्टता वाला डायोड 200 Ω प्रतिरोधक और 5 V बैटरी के साथ श्रेणीक्रम में है। अग्र धारा ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "28 mA",
+          "hi": "28 mA"
+        },
+        {
+          "en": "44 mA",
+          "hi": "44 mA"
+        },
+        {
+          "en": "18 mA",
+          "hi": "18 mA"
+        },
+        {
+          "en": "22 mA",
+          "hi": "22 mA"
+        }
+      ]
+    },
+    {
+      "id": "physics-semiconductor-electronics_Q221",
+      "difficulty": "Easy",
+      "topic": "Rectifiers",
+      "subtopic": "Full-Wave Ripple Frequency",
+      "question": {
+        "en": "Driven by a 140 Hz AC mains in a cryogenic calibration unit, a full-wave bridge rectifier produces a fundamental ripple frequency of:",
+        "hi": "एक क्रायोजेनिक अंशांकन इकाई में 140 Hz AC स्रोत से संचालित पूर्ण-तरंग सेतु दिष्टकारी की मूल ऊर्मिका (ripple) आवृत्ति कितनी होगी?"
+      },
+      "options": [
+        {
+          "en": "280 Hz",
+          "hi": "280 Hz"
+        },
+        {
+          "en": "140 Hz",
+          "hi": "140 Hz"
+        },
+        {
+          "en": "70 Hz",
+          "hi": "70 Hz"
+        },
+        {
+          "en": "560 Hz",
+          "hi": "560 Hz"
+        }
+      ]
+    },
+    {
+      "id": "physics-semiconductor-electronics_Q222",
+      "difficulty": "Hard",
+      "topic": "Zener Regulator",
+      "subtopic": "Zener Shunt Current",
+      "question": {
+        "en": "In a 10 V Zener regulator in a cryogenic calibration unit with V_in = 24 V, series resistor 100 Ω, and load current 20 mA, find the Zener current.",
+        "hi": "एक क्रायोजेनिक अंशांकन इकाई में V_in = 24 V, श्रेणी प्रतिरोध 100 Ω तथा लोड धारा 20 mA वाले 10 V जेनर नियामक में जेनर धारा ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "120 mA",
+          "hi": "120 mA"
+        },
+        {
+          "en": "140 mA",
+          "hi": "140 mA"
+        },
+        {
+          "en": "20 mA",
+          "hi": "20 mA"
+        },
+        {
+          "en": "130 mA",
+          "hi": "130 mA"
+        }
+      ]
+    },
+    {
+      "id": "physics-semiconductor-electronics_Q223",
+      "difficulty": "Medium",
+      "topic": "BJT Parameters",
+      "subtopic": "Alpha-Beta Conversion",
+      "question": {
+        "en": "A bipolar transistor in a cryogenic calibration unit has common-base current gain α = 109/110. Calculate its common-emitter gain β.",
+        "hi": "एक क्रायोजेनिक अंशांकन इकाई में एक द्विध्रुवी ट्रांजिस्टर का उभयनिष्ठ-आधार धारा लाभ α = 109/110 है। इसका उभयनिष्ठ-उत्सर्जक लाभ β ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "110",
+          "hi": "110"
+        },
+        {
+          "en": "109",
+          "hi": "109"
+        },
+        {
+          "en": "108",
+          "hi": "108"
+        },
+        {
+          "en": "218",
+          "hi": "218"
+        }
+      ]
+    },
+    {
+      "id": "physics-semiconductor-electronics_Q224",
+      "difficulty": "Medium",
+      "topic": "CE Amplifier",
+      "subtopic": "Voltage Gain",
+      "question": {
+        "en": "A common-emitter stage in a cryogenic calibration unit has β = 80, input resistance 4 kΩ, and load 8 kΩ. Find the voltage gain magnitude.",
+        "hi": "एक क्रायोजेनिक अंशांकन इकाई में एक उभयनिष्ठ-उत्सर्जक प्रवर्धक में β = 80, निवेश प्रतिरोध 4 kΩ और लोड 8 kΩ है। वोल्टता लाभ का परिमाण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "160",
+          "hi": "160"
+        },
+        {
+          "en": "80",
+          "hi": "80"
+        },
+        {
+          "en": "320",
+          "hi": "320"
+        },
+        {
+          "en": "185",
+          "hi": "185"
+        }
+      ]
+    },
+    {
+      "id": "physics-semiconductor-electronics_Q225",
+      "difficulty": "Easy",
+      "topic": "Digital Electronics",
+      "subtopic": "Boolean Gate Evaluation",
+      "question": {
+        "en": "For logic inputs A = 0 and B = 1 in a cryogenic calibration unit, evaluate Y = (A · B)' + A'.",
+        "hi": "एक क्रायोजेनिक अंशांकन इकाई में तार्किक निवेश A = 0 और B = 1 के लिए Y = (A · B)' + A' का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "0",
+          "hi": "0"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        },
+        {
+          "en": "Undefined",
+          "hi": "अपरिभाषित"
+        }
+      ]
+    },
+    {
+      "id": "physics-semiconductor-electronics_Q226",
+      "difficulty": "Extreme",
+      "question": {
+        "en": "Olympiad-level: A full-wave bridge rectifier using four silicon diodes (0.7 V forward drop each) is fed by a sinusoidal AC voltage of peak value 10 V. Find the peak output voltage across the load resistor.",
+        "hi": "ओलंपियाड स्तर: चार सिलिकॉन डायोड (प्रत्येक 0.7 V अग्र पतन) वाले एक पूर्ण-तरंग सेतु दिष्टकारी को 10 V शिखर मान की ज्यावक्रीय AC वोल्टता दी जाती है। लोड प्रतिरोध पर शिखर निर्गत वोल्टता ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "8.6 V",
+          "hi": "8.6 V"
+        },
+        {
+          "en": "9.3 V",
+          "hi": "9.3 V"
+        },
+        {
+          "en": "10 V",
+          "hi": "10 V"
+        },
+        {
+          "en": "7.2 V",
+          "hi": "7.2 V"
+        }
+      ]
+    },
+    {
+      "id": "physics-semiconductor-electronics_Q227",
+      "difficulty": "Extreme",
+      "question": {
+        "en": "Olympiad-level: A p-type semiconductor slab of thickness 1 mm carries current 2 mA in a transverse magnetic field B = 0.5 T, developing a Hall voltage of 1.25 mV. Find the hole concentration p (in m⁻³, take e = 1.6 × 10⁻¹⁹ C).",
+        "hi": "ओलंपियाड स्तर: 1 mm मोटाई की p-प्रकार अर्धचालक पट्टिका में B = 0.5 T अनुप्रस्थ चुंबकीय क्षेत्र में 2 mA धारा प्रवाहित होने पर 1.25 mV का हॉल विभव उत्पन्न होता है। होल सांद्रता p (m⁻³ में, e = 1.6 × 10⁻¹⁹ C) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "5×10²⁰",
+          "hi": "5×10²⁰"
+        },
+        {
+          "en": "10×10²¹",
+          "hi": "10×10²¹"
+        },
+        {
+          "en": "5×10²¹",
+          "hi": "5×10²¹"
+        },
+        {
+          "en": "5×10²²",
+          "hi": "5×10²²"
+        }
+      ]
+    },
+    {
+      "id": "physics-semiconductor-electronics_Q228",
+      "difficulty": "Hard",
+      "topic": "Semiconductor Conductivity",
+      "subtopic": "Drift Conductivity",
+      "question": {
+        "en": "An n-type sample in a cryogenic calibration unit has n_e = 4 × 10²⁰ m⁻³ and electron mobility 0.4 m²/(V·s). Estimate conductivity (e = 1.6×10⁻¹⁹ C).",
+        "hi": "एक क्रायोजेनिक अंशांकन इकाई में एक n-प्रकार के नमूने में n_e = 4 × 10²⁰ m⁻³ और गतिशीलता 0.4 m²/(V·s) है। चालकता ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "25.6 S/m",
+          "hi": "25.6 S/m"
+        },
+        {
+          "en": "51.2 S/m",
+          "hi": "51.2 S/m"
+        },
+        {
+          "en": "12.8 S/m",
+          "hi": "12.8 S/m"
+        },
+        {
+          "en": "26.6 S/m",
+          "hi": "26.6 S/m"
+        }
+      ]
+    },
+    {
+      "id": "physics-semiconductor-electronics_Q229",
+      "difficulty": "Easy",
+      "topic": "p-n Junction",
+      "subtopic": "Barrier Electric Field",
+      "question": {
+        "en": "A junction barrier of 0.8 V spans a 1 μm depletion width in a cryogenic calibration unit. Estimate the average barrier electric field.",
+        "hi": "एक क्रायोजेनिक अंशांकन इकाई में 1 μm चौड़ी अवक्षय परत पर 0.8 V का रोधिका विभव है। औसत रोधिका विद्युत क्षेत्र ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "1600 kV/m",
+          "hi": "1600 kV/m"
+        },
+        {
+          "en": "800 kV/m",
+          "hi": "800 kV/m"
+        },
+        {
+          "en": "400 kV/m",
+          "hi": "400 kV/m"
+        },
+        {
+          "en": "1000 kV/m",
+          "hi": "1000 kV/m"
+        }
+      ]
+    },
+    {
+      "id": "physics-semiconductor-electronics_Q230",
+      "difficulty": "Easy",
+      "topic": "BJT Currents",
+      "subtopic": "Emitter Current KCL",
+      "question": {
+        "en": "In an active transistor in a cryogenic calibration unit, collector current is 46 mA and base current is 250 μA. Find the emitter current.",
+        "hi": "एक क्रायोजेनिक अंशांकन इकाई में सक्रिय ट्रांजिस्टर में संग्राहक धारा 46 mA और आधार धारा 250 μA है। उत्सर्जक धारा ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "45.75 mA",
+          "hi": "45.75 mA"
+        },
+        {
+          "en": "48.50 mA",
+          "hi": "48.50 mA"
+        },
+        {
+          "en": "92.50 mA",
+          "hi": "92.50 mA"
+        },
+        {
+          "en": "46.25 mA",
+          "hi": "46.25 mA"
+        }
+      ]
+    },
+    {
+      "id": "physics-semiconductor-electronics_Q231",
+      "difficulty": "Hard",
+      "topic": "Zener Diode",
+      "subtopic": "Power Dissipation",
+      "question": {
+        "en": "Regulating at 5 V while sinking 50 mA in a cryogenic calibration unit, how much power does a Zener diode dissipate?",
+        "hi": "एक क्रायोजेनिक अंशांकन इकाई में 5 V पर नियमन करते हुए 50 mA धारा प्रवाहित करने वाला जेनर डायोड कितनी शक्ति क्षयित करता है?"
+      },
+      "options": [
+        {
+          "en": "500 mW",
+          "hi": "500 mW"
+        },
+        {
+          "en": "250 mW",
+          "hi": "250 mW"
+        },
+        {
+          "en": "125 mW",
+          "hi": "125 mW"
+        },
+        {
+          "en": "300 mW",
+          "hi": "300 mW"
+        }
+      ]
+    },
+    {
+      "id": "physics-semiconductor-electronics_Q232",
+      "difficulty": "Medium",
+      "topic": "Extrinsic Semiconductors",
+      "subtopic": "Mass Action Law",
+      "question": {
+        "en": "For a doped silicon sample for a multi-stage engineering prototype with n_i = 5 × 10¹⁰ cm⁻³ and electron density 5 × 10¹⁵ cm⁻³, find the hole concentration.",
+        "hi": "एक बहु-चरणीय अभियांत्रिकी प्रोटोटाइप के लिए n_i = 5 × 10¹⁰ cm⁻³ और इलेक्ट्रॉन सांद्रता 5 × 10¹⁵ cm⁻³ वाले अपमिश्रित सिलिकॉन में होल सांद्रता ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "10 × 10⁵ cm⁻³",
+          "hi": "10 × 10⁵ cm⁻³"
+        },
+        {
+          "en": "5 × 10¹⁰ cm⁻³",
+          "hi": "5 × 10¹⁰ cm⁻³"
+        },
+        {
+          "en": "5 × 10¹⁵ cm⁻³",
+          "hi": "5 × 10¹⁵ cm⁻³"
+        },
+        {
+          "en": "5 × 10⁵ cm⁻³",
+          "hi": "5 × 10⁵ cm⁻³"
+        }
+      ]
+    },
+    {
+      "id": "physics-semiconductor-electronics_Q233",
+      "difficulty": "Easy",
+      "topic": "p-n Junction Circuit",
+      "subtopic": "Diode Forward Current",
+      "question": {
+        "en": "A diode (knee voltage 0.6 V) is in series with a 200 Ω resistor and a 6 V battery for a multi-stage engineering prototype. Find the forward current.",
+        "hi": "एक बहु-चरणीय अभियांत्रिकी प्रोटोटाइप के लिए 0.6 V नी-वोल्टता वाला डायोड 200 Ω प्रतिरोधक और 6 V बैटरी के साथ श्रेणीक्रम में है। अग्र धारा ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "33 mA",
+          "hi": "33 mA"
+        },
+        {
+          "en": "54 mA",
+          "hi": "54 mA"
+        },
+        {
+          "en": "27 mA",
+          "hi": "27 mA"
+        },
+        {
+          "en": "23 mA",
+          "hi": "23 mA"
+        }
+      ]
+    },
+    {
+      "id": "physics-semiconductor-electronics_Q234",
+      "difficulty": "Easy",
+      "topic": "Rectifiers",
+      "subtopic": "Full-Wave Ripple Frequency",
+      "question": {
+        "en": "Driven by a 145 Hz AC mains for a multi-stage engineering prototype, a full-wave bridge rectifier produces a fundamental ripple frequency of:",
+        "hi": "एक बहु-चरणीय अभियांत्रिकी प्रोटोटाइप के लिए 145 Hz AC स्रोत से संचालित पूर्ण-तरंग सेतु दिष्टकारी की मूल ऊर्मिका (ripple) आवृत्ति कितनी होगी?"
+      },
+      "options": [
+        {
+          "en": "145 Hz",
+          "hi": "145 Hz"
+        },
+        {
+          "en": "72 Hz",
+          "hi": "72 Hz"
+        },
+        {
+          "en": "580 Hz",
+          "hi": "580 Hz"
+        },
+        {
+          "en": "290 Hz",
+          "hi": "290 Hz"
+        }
+      ]
+    },
+    {
+      "id": "physics-semiconductor-electronics_Q235",
+      "difficulty": "Hard",
+      "topic": "Zener Regulator",
+      "subtopic": "Zener Shunt Current",
+      "question": {
+        "en": "In a 12 V Zener regulator for a multi-stage engineering prototype with V_in = 26 V, series resistor 100 Ω, and load current 30 mA, find the Zener current.",
+        "hi": "एक बहु-चरणीय अभियांत्रिकी प्रोटोटाइप के लिए V_in = 26 V, श्रेणी प्रतिरोध 100 Ω तथा लोड धारा 30 mA वाले 12 V जेनर नियामक में जेनर धारा ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "110 mA",
+          "hi": "110 mA"
+        },
+        {
+          "en": "140 mA",
+          "hi": "140 mA"
+        },
+        {
+          "en": "30 mA",
+          "hi": "30 mA"
+        },
+        {
+          "en": "130 mA",
+          "hi": "130 mA"
+        }
+      ]
+    },
+    {
+      "id": "physics-semiconductor-electronics_Q236",
+      "difficulty": "Medium",
+      "topic": "BJT Parameters",
+      "subtopic": "Alpha-Beta Conversion",
+      "question": {
+        "en": "A bipolar transistor for a multi-stage engineering prototype has common-base current gain α = 114/115. Calculate its common-emitter gain β.",
+        "hi": "एक बहु-चरणीय अभियांत्रिकी प्रोटोटाइप के लिए एक द्विध्रुवी ट्रांजिस्टर का उभयनिष्ठ-आधार धारा लाभ α = 114/115 है। इसका उभयनिष्ठ-उत्सर्जक लाभ β ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "115",
+          "hi": "115"
+        },
+        {
+          "en": "113",
+          "hi": "113"
+        },
+        {
+          "en": "228",
+          "hi": "228"
+        },
+        {
+          "en": "114",
+          "hi": "114"
+        }
+      ]
+    },
+    {
+      "id": "physics-semiconductor-electronics_Q237",
+      "difficulty": "Medium",
+      "topic": "CE Amplifier",
+      "subtopic": "Voltage Gain",
+      "question": {
+        "en": "A common-emitter stage for a multi-stage engineering prototype has β = 90, input resistance 4 kΩ, and load 8 kΩ. Find the voltage gain magnitude.",
+        "hi": "एक बहु-चरणीय अभियांत्रिकी प्रोटोटाइप के लिए एक उभयनिष्ठ-उत्सर्जक प्रवर्धक में β = 90, निवेश प्रतिरोध 4 kΩ और लोड 8 kΩ है। वोल्टता लाभ का परिमाण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "90",
+          "hi": "90"
+        },
+        {
+          "en": "180",
+          "hi": "180"
+        },
+        {
+          "en": "360",
+          "hi": "360"
+        },
+        {
+          "en": "205",
+          "hi": "205"
+        }
+      ]
+    },
+    {
+      "id": "physics-semiconductor-electronics_Q238",
+      "difficulty": "Easy",
+      "topic": "Digital Electronics",
+      "subtopic": "Boolean Gate Evaluation",
+      "question": {
+        "en": "For logic inputs A = 1 and B = 1 for a multi-stage engineering prototype, evaluate Y = (A + B)' · B.",
+        "hi": "एक बहु-चरणीय अभियांत्रिकी प्रोटोटाइप के लिए तार्किक निवेश A = 1 और B = 1 के लिए Y = (A + B)' · B का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "0",
+          "hi": "0"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "Undefined",
+          "hi": "अपरिभाषित"
+        }
+      ]
+    },
+    {
+      "id": "physics-semiconductor-electronics_Q239",
+      "difficulty": "Hard",
+      "topic": "Semiconductor Conductivity",
+      "subtopic": "Drift Conductivity",
+      "question": {
+        "en": "An n-type sample for a multi-stage engineering prototype has n_e = 4 × 10²⁰ m⁻³ and electron mobility 0.5 m²/(V·s). Estimate conductivity (e = 1.6×10⁻¹⁹ C).",
+        "hi": "एक बहु-चरणीय अभियांत्रिकी प्रोटोटाइप के लिए एक n-प्रकार के नमूने में n_e = 4 × 10²⁰ m⁻³ और गतिशीलता 0.5 m²/(V·s) है। चालकता ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "64.0 S/m",
+          "hi": "64.0 S/m"
+        },
+        {
+          "en": "16.0 S/m",
+          "hi": "16.0 S/m"
+        },
+        {
+          "en": "33.0 S/m",
+          "hi": "33.0 S/m"
+        },
+        {
+          "en": "32.0 S/m",
+          "hi": "32.0 S/m"
+        }
+      ]
+    },
+    {
+      "id": "physics-semiconductor-electronics_Q240",
+      "difficulty": "Easy",
+      "topic": "p-n Junction",
+      "subtopic": "Barrier Electric Field",
+      "question": {
+        "en": "A junction barrier of 0.9 V spans a 1 μm depletion width for a multi-stage engineering prototype. Estimate the average barrier electric field.",
+        "hi": "एक बहु-चरणीय अभियांत्रिकी प्रोटोटाइप के लिए 1 μm चौड़ी अवक्षय परत पर 0.9 V का रोधिका विभव है। औसत रोधिका विद्युत क्षेत्र ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "1800 kV/m",
+          "hi": "1800 kV/m"
+        },
+        {
+          "en": "900 kV/m",
+          "hi": "900 kV/m"
+        },
+        {
+          "en": "450 kV/m",
+          "hi": "450 kV/m"
+        },
+        {
+          "en": "1100 kV/m",
+          "hi": "1100 kV/m"
+        }
+      ]
+    },
+    {
+      "id": "physics-semiconductor-electronics_Q241",
+      "difficulty": "Easy",
+      "topic": "BJT Currents",
+      "subtopic": "Emitter Current KCL",
+      "question": {
+        "en": "In an active transistor for a multi-stage engineering prototype, collector current is 48 mA and base current is 300 μA. Find the emitter current.",
+        "hi": "एक बहु-चरणीय अभियांत्रिकी प्रोटोटाइप के लिए सक्रिय ट्रांजिस्टर में संग्राहक धारा 48 mA और आधार धारा 300 μA है। उत्सर्जक धारा ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "47.70 mA",
+          "hi": "47.70 mA"
+        },
+        {
+          "en": "51.00 mA",
+          "hi": "51.00 mA"
+        },
+        {
+          "en": "96.60 mA",
+          "hi": "96.60 mA"
+        },
+        {
+          "en": "48.30 mA",
+          "hi": "48.30 mA"
+        }
+      ]
+    },
+    {
+      "id": "physics-semiconductor-electronics_Q242",
+      "difficulty": "Hard",
+      "topic": "Zener Diode",
+      "subtopic": "Power Dissipation",
+      "question": {
+        "en": "Regulating at 6 V while sinking 50 mA for a multi-stage engineering prototype, how much power does a Zener diode dissipate?",
+        "hi": "एक बहु-चरणीय अभियांत्रिकी प्रोटोटाइप के लिए 6 V पर नियमन करते हुए 50 mA धारा प्रवाहित करने वाला जेनर डायोड कितनी शक्ति क्षयित करता है?"
+      },
+      "options": [
+        {
+          "en": "600 mW",
+          "hi": "600 mW"
+        },
+        {
+          "en": "150 mW",
+          "hi": "150 mW"
+        },
+        {
+          "en": "300 mW",
+          "hi": "300 mW"
+        },
+        {
+          "en": "350 mW",
+          "hi": "350 mW"
+        }
+      ]
+    },
+    {
+      "id": "physics-semiconductor-electronics_Q243",
+      "difficulty": "Medium",
+      "topic": "Extrinsic Semiconductors",
+      "subtopic": "Mass Action Law",
+      "question": {
+        "en": "For a doped silicon sample within a shielded vacuum enclosure with n_i = 2 × 10¹⁰ cm⁻³ and electron density 2 × 10¹⁵ cm⁻³, find the hole concentration.",
+        "hi": "एक परिरक्षित निर्वात आवरण के भीतर n_i = 2 × 10¹⁰ cm⁻³ और इलेक्ट्रॉन सांद्रता 2 × 10¹⁵ cm⁻³ वाले अपमिश्रित सिलिकॉन में होल सांद्रता ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "4 × 10⁵ cm⁻³",
+          "hi": "4 × 10⁵ cm⁻³"
+        },
+        {
+          "en": "2 × 10⁵ cm⁻³",
+          "hi": "2 × 10⁵ cm⁻³"
+        },
+        {
+          "en": "2 × 10¹⁰ cm⁻³",
+          "hi": "2 × 10¹⁰ cm⁻³"
+        },
+        {
+          "en": "2 × 10¹⁵ cm⁻³",
+          "hi": "2 × 10¹⁵ cm⁻³"
+        }
+      ]
+    },
+    {
+      "id": "physics-semiconductor-electronics_Q244",
+      "difficulty": "Easy",
+      "topic": "p-n Junction Circuit",
+      "subtopic": "Diode Forward Current",
+      "question": {
+        "en": "A diode (knee voltage 0.6 V) is in series with a 200 Ω resistor and a 7 V battery within a shielded vacuum enclosure. Find the forward current.",
+        "hi": "एक परिरक्षित निर्वात आवरण के भीतर 0.6 V नी-वोल्टता वाला डायोड 200 Ω प्रतिरोधक और 7 V बैटरी के साथ श्रेणीक्रम में है। अग्र धारा ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "38 mA",
+          "hi": "38 mA"
+        },
+        {
+          "en": "64 mA",
+          "hi": "64 mA"
+        },
+        {
+          "en": "28 mA",
+          "hi": "28 mA"
+        },
+        {
+          "en": "32 mA",
+          "hi": "32 mA"
+        }
+      ]
+    },
+    {
+      "id": "physics-semiconductor-electronics_Q245",
+      "difficulty": "Easy",
+      "topic": "Rectifiers",
+      "subtopic": "Full-Wave Ripple Frequency",
+      "question": {
+        "en": "Driven by a 150 Hz AC mains within a shielded vacuum enclosure, a full-wave bridge rectifier produces a fundamental ripple frequency of:",
+        "hi": "एक परिरक्षित निर्वात आवरण के भीतर 150 Hz AC स्रोत से संचालित पूर्ण-तरंग सेतु दिष्टकारी की मूल ऊर्मिका (ripple) आवृत्ति कितनी होगी?"
+      },
+      "options": [
+        {
+          "en": "150 Hz",
+          "hi": "150 Hz"
+        },
+        {
+          "en": "300 Hz",
+          "hi": "300 Hz"
+        },
+        {
+          "en": "75 Hz",
+          "hi": "75 Hz"
+        },
+        {
+          "en": "600 Hz",
+          "hi": "600 Hz"
+        }
+      ]
+    },
+    {
+      "id": "physics-semiconductor-electronics_Q246",
+      "difficulty": "Hard",
+      "topic": "Zener Regulator",
+      "subtopic": "Zener Shunt Current",
+      "question": {
+        "en": "In a 6 V Zener regulator within a shielded vacuum enclosure with V_in = 22 V, series resistor 100 Ω, and load current 40 mA, find the Zener current.",
+        "hi": "एक परिरक्षित निर्वात आवरण के भीतर V_in = 22 V, श्रेणी प्रतिरोध 100 Ω तथा लोड धारा 40 mA वाले 6 V जेनर नियामक में जेनर धारा ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "160 mA",
+          "hi": "160 mA"
+        },
+        {
+          "en": "120 mA",
+          "hi": "120 mA"
+        },
+        {
+          "en": "40 mA",
+          "hi": "40 mA"
+        },
+        {
+          "en": "140 mA",
+          "hi": "140 mA"
+        }
+      ]
+    },
+    {
+      "id": "physics-semiconductor-electronics_Q247",
+      "difficulty": "Medium",
+      "topic": "BJT Parameters",
+      "subtopic": "Alpha-Beta Conversion",
+      "question": {
+        "en": "A bipolar transistor within a shielded vacuum enclosure has common-base current gain α = 119/120. Calculate its common-emitter gain β.",
+        "hi": "एक परिरक्षित निर्वात आवरण के भीतर एक द्विध्रुवी ट्रांजिस्टर का उभयनिष्ठ-आधार धारा लाभ α = 119/120 है। इसका उभयनिष्ठ-उत्सर्जक लाभ β ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "120",
+          "hi": "120"
+        },
+        {
+          "en": "119",
+          "hi": "119"
+        },
+        {
+          "en": "118",
+          "hi": "118"
+        },
+        {
+          "en": "238",
+          "hi": "238"
+        }
+      ]
+    },
+    {
+      "id": "physics-semiconductor-electronics_Q248",
+      "difficulty": "Medium",
+      "topic": "CE Amplifier",
+      "subtopic": "Voltage Gain",
+      "question": {
+        "en": "A common-emitter stage within a shielded vacuum enclosure has β = 50, input resistance 5 kΩ, and load 10 kΩ. Find the voltage gain magnitude.",
+        "hi": "एक परिरक्षित निर्वात आवरण के भीतर एक उभयनिष्ठ-उत्सर्जक प्रवर्धक में β = 50, निवेश प्रतिरोध 5 kΩ और लोड 10 kΩ है। वोल्टता लाभ का परिमाण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "50",
+          "hi": "50"
+        },
+        {
+          "en": "200",
+          "hi": "200"
+        },
+        {
+          "en": "100",
+          "hi": "100"
+        },
+        {
+          "en": "125",
+          "hi": "125"
+        }
+      ]
+    },
+    {
+      "id": "physics-semiconductor-electronics_Q249",
+      "difficulty": "Easy",
+      "topic": "Digital Electronics",
+      "subtopic": "Boolean Gate Evaluation",
+      "question": {
+        "en": "For logic inputs A = 0 and B = 0 within a shielded vacuum enclosure, evaluate Y = A ⊕ (A · B).",
+        "hi": "एक परिरक्षित निर्वात आवरण के भीतर तार्किक निवेश A = 0 और B = 0 के लिए Y = A ⊕ (A · B) का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "1",
+          "hi": "1"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "Undefined",
+          "hi": "अपरिभाषित"
+        },
+        {
+          "en": "0",
+          "hi": "0"
+        }
+      ]
+    },
+    {
+      "id": "physics-semiconductor-electronics_Q250",
+      "difficulty": "Hard",
+      "topic": "Semiconductor Conductivity",
+      "subtopic": "Drift Conductivity",
+      "question": {
+        "en": "An n-type sample within a shielded vacuum enclosure has n_e = 5 × 10²⁰ m⁻³ and electron mobility 0.1 m²/(V·s). Estimate conductivity (e = 1.6×10⁻¹⁹ C).",
+        "hi": "एक परिरक्षित निर्वात आवरण के भीतर एक n-प्रकार के नमूने में n_e = 5 × 10²⁰ m⁻³ और गतिशीलता 0.1 m²/(V·s) है। चालकता ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "16.0 S/m",
+          "hi": "16.0 S/m"
+        },
+        {
+          "en": "8.0 S/m",
+          "hi": "8.0 S/m"
+        },
+        {
+          "en": "4.0 S/m",
+          "hi": "4.0 S/m"
+        },
+        {
+          "en": "9.0 S/m",
+          "hi": "9.0 S/m"
+        }
+      ]
+    },
+    {
+      "id": "physics-semiconductor-electronics_Q251",
+      "difficulty": "Easy",
+      "topic": "p-n Junction",
+      "subtopic": "Barrier Electric Field",
+      "question": {
+        "en": "A junction barrier of 0.5 V spans a 1 μm depletion width within a shielded vacuum enclosure. Estimate the average barrier electric field.",
+        "hi": "एक परिरक्षित निर्वात आवरण के भीतर 1 μm चौड़ी अवक्षय परत पर 0.5 V का रोधिका विभव है। औसत रोधिका विद्युत क्षेत्र ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "1000 kV/m",
+          "hi": "1000 kV/m"
+        },
+        {
+          "en": "250 kV/m",
+          "hi": "250 kV/m"
+        },
+        {
+          "en": "500 kV/m",
+          "hi": "500 kV/m"
+        },
+        {
+          "en": "700 kV/m",
+          "hi": "700 kV/m"
+        }
+      ]
+    },
+    {
+      "id": "physics-semiconductor-electronics_Q252",
+      "difficulty": "Easy",
+      "topic": "BJT Currents",
+      "subtopic": "Emitter Current KCL",
+      "question": {
+        "en": "In an active transistor within a shielded vacuum enclosure, collector current is 50 mA and base current is 100 μA. Find the emitter current.",
+        "hi": "एक परिरक्षित निर्वात आवरण के भीतर सक्रिय ट्रांजिस्टर में संग्राहक धारा 50 mA और आधार धारा 100 μA है। उत्सर्जक धारा ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "49.90 mA",
+          "hi": "49.90 mA"
+        },
+        {
+          "en": "51.00 mA",
+          "hi": "51.00 mA"
+        },
+        {
+          "en": "100.20 mA",
+          "hi": "100.20 mA"
+        },
+        {
+          "en": "50.10 mA",
+          "hi": "50.10 mA"
+        }
+      ]
+    },
+    {
+      "id": "physics-semiconductor-electronics_Q253",
+      "difficulty": "Hard",
+      "topic": "Zener Diode",
+      "subtopic": "Power Dissipation",
+      "question": {
+        "en": "Regulating at 7 V while sinking 50 mA within a shielded vacuum enclosure, how much power does a Zener diode dissipate?",
+        "hi": "एक परिरक्षित निर्वात आवरण के भीतर 7 V पर नियमन करते हुए 50 mA धारा प्रवाहित करने वाला जेनर डायोड कितनी शक्ति क्षयित करता है?"
+      },
+      "options": [
+        {
+          "en": "350 mW",
+          "hi": "350 mW"
+        },
+        {
+          "en": "700 mW",
+          "hi": "700 mW"
+        },
+        {
+          "en": "175 mW",
+          "hi": "175 mW"
+        },
+        {
+          "en": "400 mW",
+          "hi": "400 mW"
+        }
+      ]
+    },
+    {
+      "id": "physics-semiconductor-electronics_Q254",
+      "difficulty": "Medium",
+      "topic": "Extrinsic Semiconductors",
+      "subtopic": "Mass Action Law",
+      "question": {
+        "en": "For a doped silicon sample during a harmonic stability check with n_i = 3 × 10¹⁰ cm⁻³ and electron density 3 × 10¹⁵ cm⁻³, find the hole concentration.",
+        "hi": "एक आवर्ती स्थिरता जाँच के दौरान n_i = 3 × 10¹⁰ cm⁻³ और इलेक्ट्रॉन सांद्रता 3 × 10¹⁵ cm⁻³ वाले अपमिश्रित सिलिकॉन में होल सांद्रता ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "3 × 10⁵ cm⁻³",
+          "hi": "3 × 10⁵ cm⁻³"
+        },
+        {
+          "en": "6 × 10⁵ cm⁻³",
+          "hi": "6 × 10⁵ cm⁻³"
+        },
+        {
+          "en": "3 × 10¹⁰ cm⁻³",
+          "hi": "3 × 10¹⁰ cm⁻³"
+        },
+        {
+          "en": "3 × 10¹⁵ cm⁻³",
+          "hi": "3 × 10¹⁵ cm⁻³"
+        }
+      ]
+    },
+    {
+      "id": "physics-semiconductor-electronics_Q255",
+      "difficulty": "Easy",
+      "topic": "p-n Junction Circuit",
+      "subtopic": "Diode Forward Current",
+      "question": {
+        "en": "A diode (knee voltage 0.6 V) is in series with a 200 Ω resistor and a 8 V battery during a harmonic stability check. Find the forward current.",
+        "hi": "एक आवर्ती स्थिरता जाँच के दौरान 0.6 V नी-वोल्टता वाला डायोड 200 Ω प्रतिरोधक और 8 V बैटरी के साथ श्रेणीक्रम में है। अग्र धारा ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "43 mA",
+          "hi": "43 mA"
+        },
+        {
+          "en": "74 mA",
+          "hi": "74 mA"
+        },
+        {
+          "en": "33 mA",
+          "hi": "33 mA"
+        },
+        {
+          "en": "37 mA",
+          "hi": "37 mA"
+        }
+      ]
+    },
+    {
+      "id": "physics-semiconductor-electronics_Q256",
+      "difficulty": "Easy",
+      "topic": "Rectifiers",
+      "subtopic": "Full-Wave Ripple Frequency",
+      "question": {
+        "en": "Driven by a 155 Hz AC mains during a harmonic stability check, a full-wave bridge rectifier produces a fundamental ripple frequency of:",
+        "hi": "एक आवर्ती स्थिरता जाँच के दौरान 155 Hz AC स्रोत से संचालित पूर्ण-तरंग सेतु दिष्टकारी की मूल ऊर्मिका (ripple) आवृत्ति कितनी होगी?"
+      },
+      "options": [
+        {
+          "en": "155 Hz",
+          "hi": "155 Hz"
+        },
+        {
+          "en": "310 Hz",
+          "hi": "310 Hz"
+        },
+        {
+          "en": "77 Hz",
+          "hi": "77 Hz"
+        },
+        {
+          "en": "620 Hz",
+          "hi": "620 Hz"
+        }
+      ]
+    },
+    {
+      "id": "physics-semiconductor-electronics_Q257",
+      "difficulty": "Hard",
+      "topic": "Zener Regulator",
+      "subtopic": "Zener Shunt Current",
+      "question": {
+        "en": "In a 8 V Zener regulator during a harmonic stability check with V_in = 24 V, series resistor 100 Ω, and load current 20 mA, find the Zener current.",
+        "hi": "एक आवर्ती स्थिरता जाँच के दौरान V_in = 24 V, श्रेणी प्रतिरोध 100 Ω तथा लोड धारा 20 mA वाले 8 V जेनर नियामक में जेनर धारा ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "160 mA",
+          "hi": "160 mA"
+        },
+        {
+          "en": "20 mA",
+          "hi": "20 mA"
+        },
+        {
+          "en": "150 mA",
+          "hi": "150 mA"
+        },
+        {
+          "en": "140 mA",
+          "hi": "140 mA"
+        }
+      ]
+    },
+    {
+      "id": "physics-semiconductor-electronics_Q258",
+      "difficulty": "Medium",
+      "topic": "BJT Parameters",
+      "subtopic": "Alpha-Beta Conversion",
+      "question": {
+        "en": "A bipolar transistor during a harmonic stability check has common-base current gain α = 124/125. Calculate its common-emitter gain β.",
+        "hi": "एक आवर्ती स्थिरता जाँच के दौरान एक द्विध्रुवी ट्रांजिस्टर का उभयनिष्ठ-आधार धारा लाभ α = 124/125 है। इसका उभयनिष्ठ-उत्सर्जक लाभ β ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "125",
+          "hi": "125"
+        },
+        {
+          "en": "123",
+          "hi": "123"
+        },
+        {
+          "en": "248",
+          "hi": "248"
+        },
+        {
+          "en": "124",
+          "hi": "124"
+        }
+      ]
+    },
+    {
+      "id": "physics-semiconductor-electronics_Q259",
+      "difficulty": "Medium",
+      "topic": "CE Amplifier",
+      "subtopic": "Voltage Gain",
+      "question": {
+        "en": "A common-emitter stage during a harmonic stability check has β = 60, input resistance 5 kΩ, and load 10 kΩ. Find the voltage gain magnitude.",
+        "hi": "एक आवर्ती स्थिरता जाँच के दौरान एक उभयनिष्ठ-उत्सर्जक प्रवर्धक में β = 60, निवेश प्रतिरोध 5 kΩ और लोड 10 kΩ है। वोल्टता लाभ का परिमाण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "60",
+          "hi": "60"
+        },
+        {
+          "en": "240",
+          "hi": "240"
+        },
+        {
+          "en": "145",
+          "hi": "145"
+        },
+        {
+          "en": "120",
+          "hi": "120"
+        }
+      ]
+    },
+    {
+      "id": "physics-semiconductor-electronics_Q260",
+      "difficulty": "Easy",
+      "topic": "Digital Electronics",
+      "subtopic": "Boolean Gate Evaluation",
+      "question": {
+        "en": "For logic inputs A = 1 and B = 0 during a harmonic stability check, evaluate Y = (A · B)' + A'.",
+        "hi": "एक आवर्ती स्थिरता जाँच के दौरान तार्किक निवेश A = 1 और B = 0 के लिए Y = (A · B)' + A' का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "0",
+          "hi": "0"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "Undefined",
+          "hi": "अपरिभाषित"
+        }
+      ]
+    },
+    {
+      "id": "physics-semiconductor-electronics_Q261",
+      "difficulty": "Hard",
+      "topic": "Semiconductor Conductivity",
+      "subtopic": "Drift Conductivity",
+      "question": {
+        "en": "An n-type sample during a harmonic stability check has n_e = 5 × 10²⁰ m⁻³ and electron mobility 0.2 m²/(V·s). Estimate conductivity (e = 1.6×10⁻¹⁹ C).",
+        "hi": "एक आवर्ती स्थिरता जाँच के दौरान एक n-प्रकार के नमूने में n_e = 5 × 10²⁰ m⁻³ और गतिशीलता 0.2 m²/(V·s) है। चालकता ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "16.0 S/m",
+          "hi": "16.0 S/m"
+        },
+        {
+          "en": "32.0 S/m",
+          "hi": "32.0 S/m"
+        },
+        {
+          "en": "8.0 S/m",
+          "hi": "8.0 S/m"
+        },
+        {
+          "en": "17.0 S/m",
+          "hi": "17.0 S/m"
+        }
+      ]
+    },
+    {
+      "id": "physics-semiconductor-electronics_Q262",
+      "difficulty": "Easy",
+      "topic": "p-n Junction",
+      "subtopic": "Barrier Electric Field",
+      "question": {
+        "en": "A junction barrier of 0.6 V spans a 1 μm depletion width during a harmonic stability check. Estimate the average barrier electric field.",
+        "hi": "एक आवर्ती स्थिरता जाँच के दौरान 1 μm चौड़ी अवक्षय परत पर 0.6 V का रोधिका विभव है। औसत रोधिका विद्युत क्षेत्र ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "600 kV/m",
+          "hi": "600 kV/m"
+        },
+        {
+          "en": "1200 kV/m",
+          "hi": "1200 kV/m"
+        },
+        {
+          "en": "300 kV/m",
+          "hi": "300 kV/m"
+        },
+        {
+          "en": "800 kV/m",
+          "hi": "800 kV/m"
+        }
+      ]
+    },
+    {
+      "id": "physics-semiconductor-electronics_Q263",
+      "difficulty": "Easy",
+      "topic": "BJT Currents",
+      "subtopic": "Emitter Current KCL",
+      "question": {
+        "en": "In an active transistor during a harmonic stability check, collector current is 52 mA and base current is 150 μA. Find the emitter current.",
+        "hi": "एक आवर्ती स्थिरता जाँच के दौरान सक्रिय ट्रांजिस्टर में संग्राहक धारा 52 mA और आधार धारा 150 μA है। उत्सर्जक धारा ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "52.15 mA",
+          "hi": "52.15 mA"
+        },
+        {
+          "en": "51.85 mA",
+          "hi": "51.85 mA"
+        },
+        {
+          "en": "53.50 mA",
+          "hi": "53.50 mA"
+        },
+        {
+          "en": "104.30 mA",
+          "hi": "104.30 mA"
+        }
+      ]
+    },
+    {
+      "id": "physics-semiconductor-electronics_Q264",
+      "difficulty": "Hard",
+      "topic": "Zener Diode",
+      "subtopic": "Power Dissipation",
+      "question": {
+        "en": "Regulating at 8 V while sinking 50 mA during a harmonic stability check, how much power does a Zener diode dissipate?",
+        "hi": "एक आवर्ती स्थिरता जाँच के दौरान 8 V पर नियमन करते हुए 50 mA धारा प्रवाहित करने वाला जेनर डायोड कितनी शक्ति क्षयित करता है?"
+      },
+      "options": [
+        {
+          "en": "800 mW",
+          "hi": "800 mW"
+        },
+        {
+          "en": "200 mW",
+          "hi": "200 mW"
+        },
+        {
+          "en": "400 mW",
+          "hi": "400 mW"
+        },
+        {
+          "en": "450 mW",
+          "hi": "450 mW"
+        }
+      ]
+    },
+    {
+      "id": "physics-semiconductor-electronics_Q265",
+      "difficulty": "Medium",
+      "topic": "Semiconductors",
+      "subtopic": "Zener Voltage Regulation",
+      "question": {
+        "en": "In a voltage regulator circuit, in which biasing region is a Zener diode normally operated to maintain constant load voltage?",
+        "hi": "वोल्टता नियंत्रक परिपथ में स्थिर लोड वोल्टता बनाए रखने के लिए ज़ेनर डायोड को सामान्यतः किस बायस क्षेत्र में संचालित किया जाता है?"
+      },
+      "options": [
+        {
+          "en": "Forward active conduction region",
+          "hi": "अग्र सक्रिय चालन क्षेत्र में"
+        },
+        {
+          "en": "Zero-bias depletion region",
+          "hi": "शून्य-बायस अवक्षय क्षेत्र में"
+        },
+        {
+          "en": "Reverse breakdown region",
+          "hi": "पश्च भंजन (reverse breakdown) क्षेत्र में"
+        },
+        {
+          "en": "Thermal runaway cutoff region",
+          "hi": "तापीय भगोड़ा कटऑफ क्षेत्र में"
+        }
+      ]
+    },
+    {
+      "id": "physics-semiconductor-electronics_Q266",
+      "difficulty": "Easy",
+      "topic": "p-n Junction Circuit",
+      "subtopic": "Diode Forward Current",
+      "question": {
+        "en": "A diode (knee voltage 0.6 V) is in series with a 200 Ω resistor and a 9 V battery in a quantitative verification exercise. Find the forward current.",
+        "hi": "एक मात्रात्मक सत्यापन अभ्यास में 0.6 V नी-वोल्टता वाला डायोड 200 Ω प्रतिरोधक और 9 V बैटरी के साथ श्रेणीक्रम में है। अग्र धारा ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "48 mA",
+          "hi": "48 mA"
+        },
+        {
+          "en": "84 mA",
+          "hi": "84 mA"
+        },
+        {
+          "en": "38 mA",
+          "hi": "38 mA"
+        },
+        {
+          "en": "42 mA",
+          "hi": "42 mA"
+        }
+      ]
+    },
+    {
+      "id": "physics-semiconductor-electronics_Q267",
+      "difficulty": "Easy",
+      "topic": "Rectifiers",
+      "subtopic": "Full-Wave Ripple Frequency",
+      "question": {
+        "en": "Driven by a 160 Hz AC mains in a quantitative verification exercise, a full-wave bridge rectifier produces a fundamental ripple frequency of:",
+        "hi": "एक मात्रात्मक सत्यापन अभ्यास में 160 Hz AC स्रोत से संचालित पूर्ण-तरंग सेतु दिष्टकारी की मूल ऊर्मिका (ripple) आवृत्ति कितनी होगी?"
+      },
+      "options": [
+        {
+          "en": "160 Hz",
+          "hi": "160 Hz"
+        },
+        {
+          "en": "80 Hz",
+          "hi": "80 Hz"
+        },
+        {
+          "en": "640 Hz",
+          "hi": "640 Hz"
+        },
+        {
+          "en": "320 Hz",
+          "hi": "320 Hz"
+        }
+      ]
+    },
+    {
+      "id": "physics-semiconductor-electronics_Q268",
+      "difficulty": "Hard",
+      "topic": "Zener Regulator",
+      "subtopic": "Zener Shunt Current",
+      "question": {
+        "en": "In a 10 V Zener regulator in a quantitative verification exercise with V_in = 26 V, series resistor 100 Ω, and load current 30 mA, find the Zener current.",
+        "hi": "एक मात्रात्मक सत्यापन अभ्यास में V_in = 26 V, श्रेणी प्रतिरोध 100 Ω तथा लोड धारा 30 mA वाले 10 V जेनर नियामक में जेनर धारा ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "130 mA",
+          "hi": "130 mA"
+        },
+        {
+          "en": "160 mA",
+          "hi": "160 mA"
+        },
+        {
+          "en": "30 mA",
+          "hi": "30 mA"
+        },
+        {
+          "en": "150 mA",
+          "hi": "150 mA"
+        }
+      ]
+    },
+    {
+      "id": "physics-semiconductor-electronics_Q269",
+      "difficulty": "Medium",
+      "topic": "BJT Parameters",
+      "subtopic": "Alpha-Beta Conversion",
+      "question": {
+        "en": "A bipolar transistor in a quantitative verification exercise has common-base current gain α = 129/130. Calculate its common-emitter gain β.",
+        "hi": "एक मात्रात्मक सत्यापन अभ्यास में एक द्विध्रुवी ट्रांजिस्टर का उभयनिष्ठ-आधार धारा लाभ α = 129/130 है। इसका उभयनिष्ठ-उत्सर्जक लाभ β ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "130",
+          "hi": "130"
+        },
+        {
+          "en": "128",
+          "hi": "128"
+        },
+        {
+          "en": "129",
+          "hi": "129"
+        },
+        {
+          "en": "258",
+          "hi": "258"
+        }
+      ]
+    },
+    {
+      "id": "physics-semiconductor-electronics_Q270",
+      "difficulty": "Medium",
+      "topic": "CE Amplifier",
+      "subtopic": "Voltage Gain",
+      "question": {
+        "en": "A common-emitter stage in a quantitative verification exercise has β = 70, input resistance 5 kΩ, and load 10 kΩ. Find the voltage gain magnitude.",
+        "hi": "एक मात्रात्मक सत्यापन अभ्यास में एक उभयनिष्ठ-उत्सर्जक प्रवर्धक में β = 70, निवेश प्रतिरोध 5 kΩ और लोड 10 kΩ है। वोल्टता लाभ का परिमाण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "70",
+          "hi": "70"
+        },
+        {
+          "en": "280",
+          "hi": "280"
+        },
+        {
+          "en": "140",
+          "hi": "140"
+        },
+        {
+          "en": "165",
+          "hi": "165"
+        }
+      ]
+    },
+    {
+      "id": "physics-semiconductor-electronics_Q271",
+      "difficulty": "Easy",
+      "topic": "Digital Electronics",
+      "subtopic": "Boolean Gate Evaluation",
+      "question": {
+        "en": "For logic inputs A = 0 and B = 1 in a quantitative verification exercise, evaluate Y = (A + B)' · B.",
+        "hi": "एक मात्रात्मक सत्यापन अभ्यास में तार्किक निवेश A = 0 और B = 1 के लिए Y = (A + B)' · B का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "1",
+          "hi": "1"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "0",
+          "hi": "0"
+        },
+        {
+          "en": "Undefined",
+          "hi": "अपरिभाषित"
+        }
+      ]
+    },
+    {
+      "id": "physics-semiconductor-electronics_Q272",
+      "difficulty": "Hard",
+      "topic": "Semiconductor Conductivity",
+      "subtopic": "Drift Conductivity",
+      "question": {
+        "en": "An n-type sample in a quantitative verification exercise has n_e = 5 × 10²⁰ m⁻³ and electron mobility 0.3 m²/(V·s). Estimate conductivity (e = 1.6×10⁻¹⁹ C).",
+        "hi": "एक मात्रात्मक सत्यापन अभ्यास में एक n-प्रकार के नमूने में n_e = 5 × 10²⁰ m⁻³ और गतिशीलता 0.3 m²/(V·s) है। चालकता ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "48.0 S/m",
+          "hi": "48.0 S/m"
+        },
+        {
+          "en": "24.0 S/m",
+          "hi": "24.0 S/m"
+        },
+        {
+          "en": "12.0 S/m",
+          "hi": "12.0 S/m"
+        },
+        {
+          "en": "25.0 S/m",
+          "hi": "25.0 S/m"
+        }
+      ]
+    },
+    {
+      "id": "physics-semiconductor-electronics_Q273",
+      "difficulty": "Easy",
+      "topic": "p-n Junction",
+      "subtopic": "Barrier Electric Field",
+      "question": {
+        "en": "A junction barrier of 0.7 V spans a 1 μm depletion width in a quantitative verification exercise. Estimate the average barrier electric field.",
+        "hi": "एक मात्रात्मक सत्यापन अभ्यास में 1 μm चौड़ी अवक्षय परत पर 0.7 V का रोधिका विभव है। औसत रोधिका विद्युत क्षेत्र ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "700 kV/m",
+          "hi": "700 kV/m"
+        },
+        {
+          "en": "1400 kV/m",
+          "hi": "1400 kV/m"
+        },
+        {
+          "en": "350 kV/m",
+          "hi": "350 kV/m"
+        },
+        {
+          "en": "900 kV/m",
+          "hi": "900 kV/m"
+        }
+      ]
+    },
+    {
+      "id": "physics-semiconductor-electronics_Q274",
+      "difficulty": "Easy",
+      "topic": "BJT Currents",
+      "subtopic": "Emitter Current KCL",
+      "question": {
+        "en": "In an active transistor in a quantitative verification exercise, collector current is 54 mA and base current is 200 μA. Find the emitter current.",
+        "hi": "एक मात्रात्मक सत्यापन अभ्यास में सक्रिय ट्रांजिस्टर में संग्राहक धारा 54 mA और आधार धारा 200 μA है। उत्सर्जक धारा ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "53.80 mA",
+          "hi": "53.80 mA"
+        },
+        {
+          "en": "54.20 mA",
+          "hi": "54.20 mA"
+        },
+        {
+          "en": "56.00 mA",
+          "hi": "56.00 mA"
+        },
+        {
+          "en": "108.40 mA",
+          "hi": "108.40 mA"
+        }
+      ]
+    },
+    {
+      "id": "physics-semiconductor-electronics_Q275",
+      "difficulty": "Hard",
+      "topic": "Zener Diode",
+      "subtopic": "Power Dissipation",
+      "question": {
+        "en": "Regulating at 9 V while sinking 50 mA in a quantitative verification exercise, how much power does a Zener diode dissipate?",
+        "hi": "एक मात्रात्मक सत्यापन अभ्यास में 9 V पर नियमन करते हुए 50 mA धारा प्रवाहित करने वाला जेनर डायोड कितनी शक्ति क्षयित करता है?"
+      },
+      "options": [
+        {
+          "en": "900 mW",
+          "hi": "900 mW"
+        },
+        {
+          "en": "225 mW",
+          "hi": "225 mW"
+        },
+        {
+          "en": "450 mW",
+          "hi": "450 mW"
+        },
+        {
+          "en": "500 mW",
+          "hi": "500 mW"
+        }
+      ]
+    },
+    {
+      "id": "physics-semiconductor-electronics_Q276",
+      "difficulty": "Medium",
+      "topic": "Extrinsic Semiconductors",
+      "subtopic": "Mass Action Law",
+      "question": {
+        "en": "For a doped silicon sample for a symmetric boundary arrangement with n_i = 5 × 10¹⁰ cm⁻³ and electron density 5 × 10¹⁵ cm⁻³, find the hole concentration.",
+        "hi": "एक सममित सीमा व्यवस्था के लिए n_i = 5 × 10¹⁰ cm⁻³ और इलेक्ट्रॉन सांद्रता 5 × 10¹⁵ cm⁻³ वाले अपमिश्रित सिलिकॉन में होल सांद्रता ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "10 × 10⁵ cm⁻³",
+          "hi": "10 × 10⁵ cm⁻³"
+        },
+        {
+          "en": "5 × 10¹⁰ cm⁻³",
+          "hi": "5 × 10¹⁰ cm⁻³"
+        },
+        {
+          "en": "5 × 10⁵ cm⁻³",
+          "hi": "5 × 10⁵ cm⁻³"
+        },
+        {
+          "en": "5 × 10¹⁵ cm⁻³",
+          "hi": "5 × 10¹⁵ cm⁻³"
+        }
+      ]
+    },
+    {
+      "id": "physics-semiconductor-electronics_Q277",
+      "difficulty": "Easy",
+      "topic": "p-n Junction Circuit",
+      "subtopic": "Diode Forward Current",
+      "question": {
+        "en": "A diode (knee voltage 0.6 V) is in series with a 200 Ω resistor and a 10 V battery for a symmetric boundary arrangement. Find the forward current.",
+        "hi": "एक सममित सीमा व्यवस्था के लिए 0.6 V नी-वोल्टता वाला डायोड 200 Ω प्रतिरोधक और 10 V बैटरी के साथ श्रेणीक्रम में है। अग्र धारा ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "53 mA",
+          "hi": "53 mA"
+        },
+        {
+          "en": "94 mA",
+          "hi": "94 mA"
+        },
+        {
+          "en": "43 mA",
+          "hi": "43 mA"
+        },
+        {
+          "en": "47 mA",
+          "hi": "47 mA"
+        }
+      ]
+    },
+    {
+      "id": "physics-semiconductor-electronics_Q278",
+      "difficulty": "Easy",
+      "topic": "Rectifiers",
+      "subtopic": "Full-Wave Ripple Frequency",
+      "question": {
+        "en": "Driven by a 165 Hz AC mains for a symmetric boundary arrangement, a full-wave bridge rectifier produces a fundamental ripple frequency of:",
+        "hi": "एक सममित सीमा व्यवस्था के लिए 165 Hz AC स्रोत से संचालित पूर्ण-तरंग सेतु दिष्टकारी की मूल ऊर्मिका (ripple) आवृत्ति कितनी होगी?"
+      },
+      "options": [
+        {
+          "en": "165 Hz",
+          "hi": "165 Hz"
+        },
+        {
+          "en": "330 Hz",
+          "hi": "330 Hz"
+        },
+        {
+          "en": "82 Hz",
+          "hi": "82 Hz"
+        },
+        {
+          "en": "660 Hz",
+          "hi": "660 Hz"
+        }
+      ]
+    },
+    {
+      "id": "physics-semiconductor-electronics_Q279",
+      "difficulty": "Hard",
+      "topic": "Zener Regulator",
+      "subtopic": "Zener Shunt Current",
+      "question": {
+        "en": "In a 12 V Zener regulator for a symmetric boundary arrangement with V_in = 28 V, series resistor 100 Ω, and load current 40 mA, find the Zener current.",
+        "hi": "एक सममित सीमा व्यवस्था के लिए V_in = 28 V, श्रेणी प्रतिरोध 100 Ω तथा लोड धारा 40 mA वाले 12 V जेनर नियामक में जेनर धारा ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "160 mA",
+          "hi": "160 mA"
+        },
+        {
+          "en": "120 mA",
+          "hi": "120 mA"
+        },
+        {
+          "en": "40 mA",
+          "hi": "40 mA"
+        },
+        {
+          "en": "140 mA",
+          "hi": "140 mA"
+        }
+      ]
+    },
+    {
+      "id": "physics-semiconductor-electronics_Q280",
+      "difficulty": "Medium",
+      "topic": "BJT Parameters",
+      "subtopic": "Alpha-Beta Conversion",
+      "question": {
+        "en": "A bipolar transistor for a symmetric boundary arrangement has common-base current gain α = 134/135. Calculate its common-emitter gain β.",
+        "hi": "एक सममित सीमा व्यवस्था के लिए एक द्विध्रुवी ट्रांजिस्टर का उभयनिष्ठ-आधार धारा लाभ α = 134/135 है। इसका उभयनिष्ठ-उत्सर्जक लाभ β ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "135",
+          "hi": "135"
+        },
+        {
+          "en": "133",
+          "hi": "133"
+        },
+        {
+          "en": "268",
+          "hi": "268"
+        },
+        {
+          "en": "134",
+          "hi": "134"
+        }
+      ]
+    },
+    {
+      "id": "physics-semiconductor-electronics_Q281",
+      "difficulty": "Medium",
+      "topic": "CE Amplifier",
+      "subtopic": "Voltage Gain",
+      "question": {
+        "en": "A common-emitter stage for a symmetric boundary arrangement has β = 80, input resistance 5 kΩ, and load 10 kΩ. Find the voltage gain magnitude.",
+        "hi": "एक सममित सीमा व्यवस्था के लिए एक उभयनिष्ठ-उत्सर्जक प्रवर्धक में β = 80, निवेश प्रतिरोध 5 kΩ और लोड 10 kΩ है। वोल्टता लाभ का परिमाण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "160",
+          "hi": "160"
+        },
+        {
+          "en": "80",
+          "hi": "80"
+        },
+        {
+          "en": "320",
+          "hi": "320"
+        },
+        {
+          "en": "185",
+          "hi": "185"
+        }
+      ]
+    },
+    {
+      "id": "physics-semiconductor-electronics_Q282",
+      "difficulty": "Easy",
+      "topic": "Digital Electronics",
+      "subtopic": "Boolean Gate Evaluation",
+      "question": {
+        "en": "For logic inputs A = 1 and B = 1 for a symmetric boundary arrangement, evaluate Y = A ⊕ (A · B).",
+        "hi": "एक सममित सीमा व्यवस्था के लिए तार्किक निवेश A = 1 और B = 1 के लिए Y = A ⊕ (A · B) का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "0",
+          "hi": "0"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "Undefined",
+          "hi": "अपरिभाषित"
+        }
+      ]
+    },
+    {
+      "id": "physics-semiconductor-electronics_Q283",
+      "difficulty": "Hard",
+      "topic": "Semiconductor Conductivity",
+      "subtopic": "Drift Conductivity",
+      "question": {
+        "en": "An n-type sample for a symmetric boundary arrangement has n_e = 5 × 10²⁰ m⁻³ and electron mobility 0.4 m²/(V·s). Estimate conductivity (e = 1.6×10⁻¹⁹ C).",
+        "hi": "एक सममित सीमा व्यवस्था के लिए एक n-प्रकार के नमूने में n_e = 5 × 10²⁰ m⁻³ और गतिशीलता 0.4 m²/(V·s) है। चालकता ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "32.0 S/m",
+          "hi": "32.0 S/m"
+        },
+        {
+          "en": "64.0 S/m",
+          "hi": "64.0 S/m"
+        },
+        {
+          "en": "16.0 S/m",
+          "hi": "16.0 S/m"
+        },
+        {
+          "en": "33.0 S/m",
+          "hi": "33.0 S/m"
+        }
+      ]
+    },
+    {
+      "id": "physics-semiconductor-electronics_Q284",
+      "difficulty": "Easy",
+      "topic": "p-n Junction",
+      "subtopic": "Barrier Electric Field",
+      "question": {
+        "en": "A junction barrier of 0.8 V spans a 1 μm depletion width for a symmetric boundary arrangement. Estimate the average barrier electric field.",
+        "hi": "एक सममित सीमा व्यवस्था के लिए 1 μm चौड़ी अवक्षय परत पर 0.8 V का रोधिका विभव है। औसत रोधिका विद्युत क्षेत्र ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "1600 kV/m",
+          "hi": "1600 kV/m"
+        },
+        {
+          "en": "800 kV/m",
+          "hi": "800 kV/m"
+        },
+        {
+          "en": "400 kV/m",
+          "hi": "400 kV/m"
+        },
+        {
+          "en": "1000 kV/m",
+          "hi": "1000 kV/m"
+        }
+      ]
+    },
+    {
+      "id": "physics-semiconductor-electronics_Q285",
+      "difficulty": "Easy",
+      "topic": "BJT Currents",
+      "subtopic": "Emitter Current KCL",
+      "question": {
+        "en": "In an active transistor for a symmetric boundary arrangement, collector current is 56 mA and base current is 250 μA. Find the emitter current.",
+        "hi": "एक सममित सीमा व्यवस्था के लिए सक्रिय ट्रांजिस्टर में संग्राहक धारा 56 mA और आधार धारा 250 μA है। उत्सर्जक धारा ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "55.75 mA",
+          "hi": "55.75 mA"
+        },
+        {
+          "en": "56.25 mA",
+          "hi": "56.25 mA"
+        },
+        {
+          "en": "58.50 mA",
+          "hi": "58.50 mA"
+        },
+        {
+          "en": "112.50 mA",
+          "hi": "112.50 mA"
+        }
+      ]
+    },
+    {
+      "id": "physics-semiconductor-electronics_Q286",
+      "difficulty": "Hard",
+      "topic": "Zener Diode",
+      "subtopic": "Power Dissipation",
+      "question": {
+        "en": "Regulating at 10 V while sinking 50 mA for a symmetric boundary arrangement, how much power does a Zener diode dissipate?",
+        "hi": "एक सममित सीमा व्यवस्था के लिए 10 V पर नियमन करते हुए 50 mA धारा प्रवाहित करने वाला जेनर डायोड कितनी शक्ति क्षयित करता है?"
+      },
+      "options": [
+        {
+          "en": "1000 mW",
+          "hi": "1000 mW"
+        },
+        {
+          "en": "250 mW",
+          "hi": "250 mW"
+        },
+        {
+          "en": "500 mW",
+          "hi": "500 mW"
+        },
+        {
+          "en": "550 mW",
+          "hi": "550 mW"
+        }
+      ]
+    },
+    {
+      "id": "physics-semiconductor-electronics_Q287",
+      "difficulty": "Pro Max",
+      "topic": "BJT Small-Signal Model",
+      "subtopic": "Transconductance",
+      "question": {
+        "en": "An amplifier transistor in a precision laboratory experiment exhibits β = 40 and input resistance r_π = 1 kΩ. Compute its transconductance g_m.",
+        "hi": "एक सटीक प्रयोगशाला प्रयोग में एक प्रवर्धक ट्रांजिस्टर में β = 40 और निवेश प्रतिरोध r_π = 1 kΩ है। इसकी अन्योन्य चालकता g_m ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "80 mS",
+          "hi": "80 mS"
+        },
+        {
+          "en": "40 mS",
+          "hi": "40 mS"
+        },
+        {
+          "en": "50 mS",
+          "hi": "50 mS"
+        },
+        {
+          "en": "1/40 mS",
+          "hi": "1/40 mS"
+        }
+      ]
+    },
+    {
+      "id": "physics-semiconductor-electronics_Q288",
+      "difficulty": "Hard",
+      "topic": "BJT Biasing",
+      "subtopic": "Base Bias Resistor",
+      "question": {
+        "en": "For a silicon transistor (V_BE = 0.6 V) biased from V_CC = 6.6 V in a precision laboratory experiment, what base resistor R_B gives I_B = 100 μA?",
+        "hi": "एक सटीक प्रयोगशाला प्रयोग में V_CC = 6.6 V से बायसित सिलिकॉन ट्रांजिस्टर (V_BE = 0.6 V) में I_B = 100 μA के लिए आधार प्रतिरोध R_B ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "120 kΩ",
+          "hi": "120 kΩ"
+        },
+        {
+          "en": "30 kΩ",
+          "hi": "30 kΩ"
+        },
+        {
+          "en": "80 kΩ",
+          "hi": "80 kΩ"
+        },
+        {
+          "en": "60 kΩ",
+          "hi": "60 kΩ"
+        }
+      ]
+    },
+    {
+      "id": "physics-semiconductor-electronics_Q289",
+      "difficulty": "Pro Max",
+      "topic": "BJT Small-Signal Model",
+      "subtopic": "Transconductance",
+      "question": {
+        "en": "An amplifier transistor for an ideal mechanical assembly exhibits β = 60 and input resistance r_π = 1 kΩ. Compute its transconductance g_m.",
+        "hi": "एक आदर्श यांत्रिक विन्यास के लिए एक प्रवर्धक ट्रांजिस्टर में β = 60 और निवेश प्रतिरोध r_π = 1 kΩ है। इसकी अन्योन्य चालकता g_m ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "120 mS",
+          "hi": "120 mS"
+        },
+        {
+          "en": "60 mS",
+          "hi": "60 mS"
+        },
+        {
+          "en": "70 mS",
+          "hi": "70 mS"
+        },
+        {
+          "en": "1/60 mS",
+          "hi": "1/60 mS"
+        }
+      ]
+    },
+    {
+      "id": "physics-semiconductor-electronics_Q290",
+      "difficulty": "Hard",
+      "topic": "BJT Biasing",
+      "subtopic": "Base Bias Resistor",
+      "question": {
+        "en": "For a silicon transistor (V_BE = 0.6 V) biased from V_CC = 9.6 V for an ideal mechanical assembly, what base resistor R_B gives I_B = 100 μA?",
+        "hi": "एक आदर्श यांत्रिक विन्यास के लिए V_CC = 9.6 V से बायसित सिलिकॉन ट्रांजिस्टर (V_BE = 0.6 V) में I_B = 100 μA के लिए आधार प्रतिरोध R_B ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "180 kΩ",
+          "hi": "180 kΩ"
+        },
+        {
+          "en": "45 kΩ",
+          "hi": "45 kΩ"
+        },
+        {
+          "en": "90 kΩ",
+          "hi": "90 kΩ"
+        },
+        {
+          "en": "110 kΩ",
+          "hi": "110 kΩ"
+        }
+      ]
+    },
+    {
+      "id": "physics-semiconductor-electronics_Q291",
+      "difficulty": "Pro Max",
+      "topic": "BJT Small-Signal Model",
+      "subtopic": "Transconductance",
+      "question": {
+        "en": "An amplifier transistor during a controlled physics trial exhibits β = 80 and input resistance r_π = 1 kΩ. Compute its transconductance g_m.",
+        "hi": "एक नियंत्रित भौतिकी परीक्षण के दौरान एक प्रवर्धक ट्रांजिस्टर में β = 80 और निवेश प्रतिरोध r_π = 1 kΩ है। इसकी अन्योन्य चालकता g_m ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "160 mS",
+          "hi": "160 mS"
+        },
+        {
+          "en": "80 mS",
+          "hi": "80 mS"
+        },
+        {
+          "en": "90 mS",
+          "hi": "90 mS"
+        },
+        {
+          "en": "1/80 mS",
+          "hi": "1/80 mS"
+        }
+      ]
+    },
+    {
+      "id": "physics-semiconductor-electronics_Q292",
+      "difficulty": "Hard",
+      "topic": "BJT Biasing",
+      "subtopic": "Base Bias Resistor",
+      "question": {
+        "en": "For a silicon transistor (V_BE = 0.6 V) biased from V_CC = 12.6 V during a controlled physics trial, what base resistor R_B gives I_B = 100 μA?",
+        "hi": "एक नियंत्रित भौतिकी परीक्षण के दौरान V_CC = 12.6 V से बायसित सिलिकॉन ट्रांजिस्टर (V_BE = 0.6 V) में I_B = 100 μA के लिए आधार प्रतिरोध R_B ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "120 kΩ",
+          "hi": "120 kΩ"
+        },
+        {
+          "en": "240 kΩ",
+          "hi": "240 kΩ"
+        },
+        {
+          "en": "60 kΩ",
+          "hi": "60 kΩ"
+        },
+        {
+          "en": "140 kΩ",
+          "hi": "140 kΩ"
+        }
+      ]
+    },
+    {
+      "id": "physics-semiconductor-electronics_Q293",
+      "difficulty": "Pro Max",
+      "topic": "BJT Small-Signal Model",
+      "subtopic": "Transconductance",
+      "question": {
+        "en": "An amplifier transistor in a calibrated measurement setup exhibits β = 100 and input resistance r_π = 1 kΩ. Compute its transconductance g_m.",
+        "hi": "एक अंशांकित मापन व्यवस्था में एक प्रवर्धक ट्रांजिस्टर में β = 100 और निवेश प्रतिरोध r_π = 1 kΩ है। इसकी अन्योन्य चालकता g_m ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "200 mS",
+          "hi": "200 mS"
+        },
+        {
+          "en": "110 mS",
+          "hi": "110 mS"
+        },
+        {
+          "en": "100 mS",
+          "hi": "100 mS"
+        },
+        {
+          "en": "1/100 mS",
+          "hi": "1/100 mS"
+        }
+      ]
+    },
+    {
+      "id": "physics-semiconductor-electronics_Q294",
+      "difficulty": "Hard",
+      "topic": "BJT Biasing",
+      "subtopic": "Base Bias Resistor",
+      "question": {
+        "en": "For a silicon transistor (V_BE = 0.6 V) biased from V_CC = 15.6 V in a calibrated measurement setup, what base resistor R_B gives I_B = 100 μA?",
+        "hi": "एक अंशांकित मापन व्यवस्था में V_CC = 15.6 V से बायसित सिलिकॉन ट्रांजिस्टर (V_BE = 0.6 V) में I_B = 100 μA के लिए आधार प्रतिरोध R_B ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "300 kΩ",
+          "hi": "300 kΩ"
+        },
+        {
+          "en": "75 kΩ",
+          "hi": "75 kΩ"
+        },
+        {
+          "en": "150 kΩ",
+          "hi": "150 kΩ"
+        },
+        {
+          "en": "170 kΩ",
+          "hi": "170 kΩ"
+        }
+      ]
+    },
+    {
+      "id": "physics-semiconductor-electronics_Q295",
+      "difficulty": "Pro Max",
+      "topic": "BJT Small-Signal Model",
+      "subtopic": "Transconductance",
+      "question": {
+        "en": "An amplifier transistor within an isolated physical system exhibits β = 120 and input resistance r_π = 1 kΩ. Compute its transconductance g_m.",
+        "hi": "एक विलगित भौतिक निकाय के भीतर एक प्रवर्धक ट्रांजिस्टर में β = 120 और निवेश प्रतिरोध r_π = 1 kΩ है। इसकी अन्योन्य चालकता g_m ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "240 mS",
+          "hi": "240 mS"
+        },
+        {
+          "en": "120 mS",
+          "hi": "120 mS"
+        },
+        {
+          "en": "130 mS",
+          "hi": "130 mS"
+        },
+        {
+          "en": "1/120 mS",
+          "hi": "1/120 mS"
+        }
+      ]
+    },
+    {
+      "id": "physics-semiconductor-electronics_Q296",
+      "difficulty": "Hard",
+      "topic": "BJT Biasing",
+      "subtopic": "Base Bias Resistor",
+      "question": {
+        "en": "For a silicon transistor (V_BE = 0.6 V) biased from V_CC = 18.6 V within an isolated physical system, what base resistor R_B gives I_B = 100 μA?",
+        "hi": "एक विलगित भौतिक निकाय के भीतर V_CC = 18.6 V से बायसित सिलिकॉन ट्रांजिस्टर (V_BE = 0.6 V) में I_B = 100 μA के लिए आधार प्रतिरोध R_B ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "180 kΩ",
+          "hi": "180 kΩ"
+        },
+        {
+          "en": "360 kΩ",
+          "hi": "360 kΩ"
+        },
+        {
+          "en": "90 kΩ",
+          "hi": "90 kΩ"
+        },
+        {
+          "en": "200 kΩ",
+          "hi": "200 kΩ"
+        }
+      ]
+    },
+    {
+      "id": "physics-semiconductor-electronics_Q297",
+      "difficulty": "Pro Max",
+      "topic": "BJT Small-Signal Model",
+      "subtopic": "Transconductance",
+      "question": {
+        "en": "An amplifier transistor during a benchtop test observation exhibits β = 40 and input resistance r_π = 2 kΩ. Compute its transconductance g_m.",
+        "hi": "एक बेंचटॉप परीक्षण अवलोकन के दौरान एक प्रवर्धक ट्रांजिस्टर में β = 40 और निवेश प्रतिरोध r_π = 2 kΩ है। इसकी अन्योन्य चालकता g_m ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "40 mS",
+          "hi": "40 mS"
+        },
+        {
+          "en": "30 mS",
+          "hi": "30 mS"
+        },
+        {
+          "en": "1/20 mS",
+          "hi": "1/20 mS"
+        },
+        {
+          "en": "20 mS",
+          "hi": "20 mS"
+        }
+      ]
+    },
+    {
+      "id": "physics-semiconductor-electronics_Q298",
+      "difficulty": "Hard",
+      "topic": "BJT Biasing",
+      "subtopic": "Base Bias Resistor",
+      "question": {
+        "en": "For a silicon transistor (V_BE = 0.6 V) biased from V_CC = 6.6 V during a benchtop test observation, what base resistor R_B gives I_B = 200 μA?",
+        "hi": "एक बेंचटॉप परीक्षण अवलोकन के दौरान V_CC = 6.6 V से बायसित सिलिकॉन ट्रांजिस्टर (V_BE = 0.6 V) में I_B = 200 μA के लिए आधार प्रतिरोध R_B ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "60 kΩ",
+          "hi": "60 kΩ"
+        },
+        {
+          "en": "30 kΩ",
+          "hi": "30 kΩ"
+        },
+        {
+          "en": "15 kΩ",
+          "hi": "15 kΩ"
+        },
+        {
+          "en": "50 kΩ",
+          "hi": "50 kΩ"
+        }
+      ]
+    },
+    {
+      "id": "physics-semiconductor-electronics_Q299",
+      "difficulty": "Pro Max",
+      "topic": "BJT Small-Signal Model",
+      "subtopic": "Transconductance",
+      "question": {
+        "en": "An amplifier transistor for a standard reference apparatus exhibits β = 60 and input resistance r_π = 2 kΩ. Compute its transconductance g_m.",
+        "hi": "एक मानक संदर्भ उपकरण के लिए एक प्रवर्धक ट्रांजिस्टर में β = 60 और निवेश प्रतिरोध r_π = 2 kΩ है। इसकी अन्योन्य चालकता g_m ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "30 mS",
+          "hi": "30 mS"
+        },
+        {
+          "en": "60 mS",
+          "hi": "60 mS"
+        },
+        {
+          "en": "40 mS",
+          "hi": "40 mS"
+        },
+        {
+          "en": "1/30 mS",
+          "hi": "1/30 mS"
+        }
+      ]
+    },
+    {
+      "id": "physics-semiconductor-electronics_Q300",
+      "difficulty": "Hard",
+      "topic": "BJT Biasing",
+      "subtopic": "Base Bias Resistor",
+      "question": {
+        "en": "For a silicon transistor (V_BE = 0.6 V) biased from V_CC = 9.6 V for a standard reference apparatus, what base resistor R_B gives I_B = 200 μA?",
+        "hi": "एक मानक संदर्भ उपकरण के लिए V_CC = 9.6 V से बायसित सिलिकॉन ट्रांजिस्टर (V_BE = 0.6 V) में I_B = 200 μA के लिए आधार प्रतिरोध R_B ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "45 kΩ",
+          "hi": "45 kΩ"
+        },
+        {
+          "en": "90 kΩ",
+          "hi": "90 kΩ"
+        },
+        {
+          "en": "22 kΩ",
+          "hi": "22 kΩ"
+        },
+        {
+          "en": "65 kΩ",
+          "hi": "65 kΩ"
+        }
+      ]
+    }
+  ],
+  "answerKeys": {
+    "physics-semiconductor-electronics_Q001": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "By mass-action law, n_e n_h = n_i² ⇒ n_h ≈ n_i² / N_d = (1.5×10¹⁶)² / (4.5×10²²) = 5×10⁹ m⁻³.",
+        "hi": "द्रव्यमान-क्रिया नियम n_e n_h = n_i² से n_h = 5×10⁹ m⁻³।"
+      },
+      "steps": {
+        "en": [
+          "Apply n_e ≈ N_d and n_h = n_i² / N_d.",
+          "n_h = 5×10⁹ m⁻³."
+        ],
+        "hi": [
+          "n_e ≈ N_d तथा n_h = n_i² / N_d लागू करें।",
+          "n_h = 5×10⁹ m⁻³।"
+        ]
+      }
+    },
+    "physics-semiconductor-electronics_Q002": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Applying De Morgan's theorem simplifies the Boolean expression to AND gate.",
+        "hi": "डी मॉर्गन प्रमेय से बूलियन व्यंजक सरल होकर AND गेट बनता है।"
+      },
+      "steps": {
+        "en": [
+          "Write Boolean expression for each gate stage.",
+          "Simplify via De Morgan's laws to AND gate."
+        ],
+        "hi": [
+          "प्रत्येक चरण का बूलियन व्यंजक लिखें।",
+          "डी मॉर्गन नियम से AND गेट प्राप्त होता है।"
+        ]
+      }
+    },
+    "physics-semiconductor-electronics_Q003": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Thermal excitation creates electron-hole pairs in equal numbers, so n_e = n_h = n_i.",
+        "hi": "ऊष्मीय उत्तेजन से इलेक्ट्रॉन-होल युग्म समान संख्या में बनते हैं, अतः n_e = n_h = n_i।"
+      },
+      "steps": {
+        "en": [
+          "Thermal excitation creates electron-hole pairs in equal numbers, so n_e = n_h = n_i."
+        ],
+        "hi": [
+          "ऊष्मीय उत्तेजन से इलेक्ट्रॉन-होल युग्म समान संख्या में बनते हैं, अतः n_e = n_h = n_i।"
+        ]
+      }
+    },
+    "physics-semiconductor-electronics_Q004": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Applying De Morgan's theorem simplifies the Boolean expression to NOT gate.",
+        "hi": "डी मॉर्गन प्रमेय से बूलियन व्यंजक सरल होकर NOT गेट बनता है।"
+      },
+      "steps": {
+        "en": [
+          "Write Boolean expression for each gate stage.",
+          "Simplify via De Morgan's laws to NOT gate."
+        ],
+        "hi": [
+          "प्रत्येक चरण का बूलियन व्यंजक लिखें।",
+          "डी मॉर्गन नियम से NOT गेट प्राप्त होता है।"
+        ]
+      }
+    },
+    "physics-semiconductor-electronics_Q005": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Pentavalent donor atoms donate extra conduction electrons, creating an n-type extrinsic semiconductor.",
+        "hi": "पंचसंयोजक दाता परमाणु अतिरिक्त इलेक्ट्रॉन प्रदान करते हैं, जिससे n-प्रकार का अर्धचालक बनता है।"
+      },
+      "steps": {
+        "en": [
+          "Pentavalent donor atoms donate extra conduction electrons, creating an n-type extrinsic semiconductor."
+        ],
+        "hi": [
+          "पंचसंयोजक दाता परमाणु अतिरिक्त इलेक्ट्रॉन प्रदान करते हैं, जिससे n-प्रकार का अर्धचालक बनता है।"
+        ]
+      }
+    },
+    "physics-semiconductor-electronics_Q006": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Applying De Morgan's theorem simplifies the Boolean expression to AND gate.",
+        "hi": "डी मॉर्गन प्रमेय से बूलियन व्यंजक सरल होकर AND गेट बनता है।"
+      },
+      "steps": {
+        "en": [
+          "Write Boolean expression for each gate stage.",
+          "Simplify via De Morgan's laws to AND gate."
+        ],
+        "hi": [
+          "प्रत्येक चरण का बूलियन व्यंजक लिखें।",
+          "डी मॉर्गन नियम से AND गेट प्राप्त होता है।"
+        ]
+      }
+    },
+    "physics-semiconductor-electronics_Q007": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Reverse bias pulls majority carriers away from the junction, widening the depletion layer and raising the effective barrier.",
+        "hi": "पश्च अभिनति बहुसंख्यक वाहकों को संधि से दूर खींचती है, जिससे अवक्षय परत और रोधिका विभव दोनों बढ़ते हैं।"
+      },
+      "steps": {
+        "en": [
+          "Reverse bias pulls majority carriers away from the junction, widening the depletion layer and raising the effective barrier."
+        ],
+        "hi": [
+          "पश्च अभिनति बहुसंख्यक वाहकों को संधि से दूर खींचती है, जिससे अवक्षय परत और रोधिका विभव दोनों बढ़ते हैं।"
+        ]
+      }
+    },
+    "physics-semiconductor-electronics_Q008": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "In reverse breakdown, the Zener diode maintains a nearly constant voltage V_Z across wide current variations.",
+        "hi": "पश्च भंजन क्षेत्र में धारा बदलने पर भी जेनर डायोड के सिरों पर वोल्टता V_Z लगभग नियत रहती है।"
+      },
+      "steps": {
+        "en": [
+          "In reverse breakdown, the Zener diode maintains a nearly constant voltage V_Z across wide current variations."
+        ],
+        "hi": [
+          "पश्च भंजन क्षेत्र में धारा बदलने पर भी जेनर डायोड के सिरों पर वोल्टता V_Z लगभग नियत रहती है।"
+        ]
+      }
+    },
+    "physics-semiconductor-electronics_Q009": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Both NAND and NOR gates are functionally complete and can synthesize NOT, AND, and OR operations.",
+        "hi": "NAND और NOR दोनों कार्यात्मक रूप से पूर्ण हैं और इनसे सभी मूल गेट बनाए जा सकते हैं।"
+      },
+      "steps": {
+        "en": [
+          "Both NAND and NOR gates are functionally complete and can synthesize NOT, AND, and OR operations."
+        ],
+        "hi": [
+          "NAND और NOR दोनों कार्यात्मक रूप से पूर्ण हैं और इनसे सभी मूल गेट बनाए जा सकते हैं।"
+        ]
+      }
+    },
+    "physics-semiconductor-electronics_Q010": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "LEDs inject carriers under forward bias for radiative recombination, whereas photodiodes use reverse bias for high fractional photocurrent sensitivity.",
+        "hi": "LED अग्र अभिनति में विकिरण उत्सर्जित करता है, जबकि फोटोडायोड पश्च अभिनति में प्रकाश-धारा का मापन करता है।"
+      },
+      "steps": {
+        "en": [
+          "LEDs inject carriers under forward bias for radiative recombination, whereas photodiodes use reverse bias for high fractional photocurrent sensitivity."
+        ],
+        "hi": [
+          "LED अग्र अभिनति में विकिरण उत्सर्जित करता है, जबकि फोटोडायोड पश्च अभिनति में प्रकाश-धारा का मापन करता है।"
+        ]
+      }
+    },
+    "physics-semiconductor-electronics_Q011": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "By mass-action law n_e n_h = n_i², n_h = (2×10¹⁰)² / (2×10¹⁵) = 2 × 10⁵ cm⁻³.",
+        "hi": "द्रव्य-अनुपाती नियम n_e n_h = n_i² से n_h = 2 × 10⁵ cm⁻³ प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "By mass-action law n_e n_h = n_i², n_h = (2×10¹⁰)² / (2×10¹⁵) = 2 × 10⁵ cm⁻³."
+        ],
+        "hi": [
+          "द्रव्य-अनुपाती नियम n_e n_h = n_i² से n_h = 2 × 10⁵ cm⁻³ प्राप्त होता है।"
+        ]
+      }
+    },
+    "physics-semiconductor-electronics_Q012": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Current I = (V_s − V_k)/R = (5 − 0.6)/100 = 44 mA.",
+        "hi": "अग्र धारा I = (5 − 0.6)/100 = 44 mA।"
+      },
+      "steps": {
+        "en": [
+          "Current I = (V_s − V_k)/R = (5 − 0.6)/100 = 44 mA."
+        ],
+        "hi": [
+          "अग्र धारा I = (5 − 0.6)/100 = 44 mA।"
+        ]
+      }
+    },
+    "physics-semiconductor-electronics_Q013": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "A full-wave rectifier inverts both half-cycles, doubling the ripple frequency to 2 × 50 = 100 Hz.",
+        "hi": "पूर्ण-तरंग दिष्टकारी दोनों अर्ध-चक्रों को दिष्ट करता है, अतः ऊर्मिका आवृत्ति 2 × 50 = 100 Hz होती है।"
+      },
+      "steps": {
+        "en": [
+          "A full-wave rectifier inverts both half-cycles, doubling the ripple frequency to 2 × 50 = 100 Hz."
+        ],
+        "hi": [
+          "पूर्ण-तरंग दिष्टकारी दोनों अर्ध-चक्रों को दिष्ट करता है, अतः ऊर्मिका आवृत्ति 2 × 50 = 100 Hz होती है।"
+        ]
+      }
+    },
+    "physics-semiconductor-electronics_Q014": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Series current I_s = (12−6)/100 = 60 mA; by KCL, I_Z = I_s − I_L = 60 − 20 = 40 mA.",
+        "hi": "श्रेणी धारा I_s = 60 mA, अतः किरचॉफ नियम से I_Z = 60 − 20 = 40 mA।"
+      },
+      "steps": {
+        "en": [
+          "Series current I_s = (12−6)/100 = 60 mA; by KCL, I_Z = I_s − I_L = 60 − 20 = 40 mA."
+        ],
+        "hi": [
+          "श्रेणी धारा I_s = 60 mA, अतः किरचॉफ नियम से I_Z = 60 − 20 = 40 mA।"
+        ]
+      }
+    },
+    "physics-semiconductor-electronics_Q015": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Using β = α/(1 − α) = (19/20) / (1/20) = 19.",
+        "hi": "β = α/(1 − α) से β = 19 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Using β = α/(1 − α) = (19/20) / (1/20) = 19."
+        ],
+        "hi": [
+          "β = α/(1 − α) से β = 19 प्राप्त होता है।"
+        ]
+      }
+    },
+    "physics-semiconductor-electronics_Q016": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Voltage gain |A_v| = β(R_L/R_in) = 50 × (2/1) = 100.",
+        "hi": "वोल्टता लाभ |A_v| = β(R_L/R_in) = 100।"
+      },
+      "steps": {
+        "en": [
+          "Voltage gain |A_v| = β(R_L/R_in) = 50 × (2/1) = 100."
+        ],
+        "hi": [
+          "वोल्टता लाभ |A_v| = β(R_L/R_in) = 100।"
+        ]
+      }
+    },
+    "physics-semiconductor-electronics_Q017": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Substituting A = 0, B = 0 into Y = (A · B)' + A' yields Y = 1.",
+        "hi": "A = 0, B = 0 रखने पर Y = (A · B)' + A' से Y = 1 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Substituting A = 0, B = 0 into Y = (A · B)' + A' yields Y = 1."
+        ],
+        "hi": [
+          "A = 0, B = 0 रखने पर Y = (A · B)' + A' से Y = 1 प्राप्त होता है।"
+        ]
+      }
+    },
+    "physics-semiconductor-electronics_Q018": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Threshold wavelength λ_max = hc/E_g = 1240 / 2.0 = 620 nm.",
+        "hi": "देहली तरंगदैर्ध्य λ_max = 1240 / 2.0 = 620 nm।"
+      },
+      "steps": {
+        "en": [
+          "Threshold wavelength λ_max = hc/E_g = 1240 / 2.0 = 620 nm."
+        ],
+        "hi": [
+          "देहली तरंगदैर्ध्य λ_max = 1240 / 2.0 = 620 nm।"
+        ]
+      }
+    },
+    "physics-semiconductor-electronics_Q019": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Neglecting holes, σ ≈ n_e e μ_e = (1×10²⁰)(1.6×10⁻¹⁹)(0.1) = 1.6 S/m.",
+        "hi": "चालकता σ ≈ n_e e μ_e = 1.6 S/m।"
+      },
+      "steps": {
+        "en": [
+          "Neglecting holes, σ ≈ n_e e μ_e = (1×10²⁰)(1.6×10⁻¹⁹)(0.1) = 1.6 S/m."
+        ],
+        "hi": [
+          "चालकता σ ≈ n_e e μ_e = 1.6 S/m।"
+        ]
+      }
+    },
+    "physics-semiconductor-electronics_Q020": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Average field E = V_b/d = 0.5 V / 10⁻⁶ m = 500 kV/m.",
+        "hi": "औसत क्षेत्र E = V_b/d = 500 kV/m।"
+      },
+      "steps": {
+        "en": [
+          "Average field E = V_b/d = 0.5 V / 10⁻⁶ m = 500 kV/m."
+        ],
+        "hi": [
+          "औसत क्षेत्र E = V_b/d = 500 kV/m।"
+        ]
+      }
+    },
+    "physics-semiconductor-electronics_Q021": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "By transistor KCL, I_E = I_C + I_B = 10 mA + 0.10 mA = 10.10 mA.",
+        "hi": "I_E = I_C + I_B = 10 + 0.10 = 10.10 mA।"
+      },
+      "steps": {
+        "en": [
+          "By transistor KCL, I_E = I_C + I_B = 10 mA + 0.10 mA = 10.10 mA."
+        ],
+        "hi": [
+          "I_E = I_C + I_B = 10 + 0.10 = 10.10 mA।"
+        ]
+      }
+    },
+    "physics-semiconductor-electronics_Q022": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Zener power dissipation P_Z = V_Z I_Z = 5 × 20 mA = 100 mW.",
+        "hi": "जेनर शक्ति क्षय P_Z = V_Z I_Z = 100 mW।"
+      },
+      "steps": {
+        "en": [
+          "Zener power dissipation P_Z = V_Z I_Z = 5 × 20 mA = 100 mW."
+        ],
+        "hi": [
+          "जेनर शक्ति क्षय P_Z = V_Z I_Z = 100 mW।"
+        ]
+      }
+    },
+    "physics-semiconductor-electronics_Q023": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "By mass-action law n_e n_h = n_i², n_h = (3×10¹⁰)² / (3×10¹⁵) = 3 × 10⁵ cm⁻³.",
+        "hi": "द्रव्य-अनुपाती नियम n_e n_h = n_i² से n_h = 3 × 10⁵ cm⁻³ प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "By mass-action law n_e n_h = n_i², n_h = (3×10¹⁰)² / (3×10¹⁵) = 3 × 10⁵ cm⁻³."
+        ],
+        "hi": [
+          "द्रव्य-अनुपाती नियम n_e n_h = n_i² से n_h = 3 × 10⁵ cm⁻³ प्राप्त होता है।"
+        ]
+      }
+    },
+    "physics-semiconductor-electronics_Q024": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Current I = (V_s − V_k)/R = (6 − 0.6)/100 = 54 mA.",
+        "hi": "अग्र धारा I = (6 − 0.6)/100 = 54 mA।"
+      },
+      "steps": {
+        "en": [
+          "Current I = (V_s − V_k)/R = (6 − 0.6)/100 = 54 mA."
+        ],
+        "hi": [
+          "अग्र धारा I = (6 − 0.6)/100 = 54 mA।"
+        ]
+      }
+    },
+    "physics-semiconductor-electronics_Q025": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "A full-wave rectifier inverts both half-cycles, doubling the ripple frequency to 2 × 55 = 110 Hz.",
+        "hi": "पूर्ण-तरंग दिष्टकारी दोनों अर्ध-चक्रों को दिष्ट करता है, अतः ऊर्मिका आवृत्ति 2 × 55 = 110 Hz होती है।"
+      },
+      "steps": {
+        "en": [
+          "A full-wave rectifier inverts both half-cycles, doubling the ripple frequency to 2 × 55 = 110 Hz."
+        ],
+        "hi": [
+          "पूर्ण-तरंग दिष्टकारी दोनों अर्ध-चक्रों को दिष्ट करता है, अतः ऊर्मिका आवृत्ति 2 × 55 = 110 Hz होती है।"
+        ]
+      }
+    },
+    "physics-semiconductor-electronics_Q026": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Series current I_s = (14−8)/100 = 60 mA; by KCL, I_Z = I_s − I_L = 60 − 30 = 30 mA.",
+        "hi": "श्रेणी धारा I_s = 60 mA, अतः किरचॉफ नियम से I_Z = 60 − 30 = 30 mA।"
+      },
+      "steps": {
+        "en": [
+          "Series current I_s = (14−8)/100 = 60 mA; by KCL, I_Z = I_s − I_L = 60 − 30 = 30 mA."
+        ],
+        "hi": [
+          "श्रेणी धारा I_s = 60 mA, अतः किरचॉफ नियम से I_Z = 60 − 30 = 30 mA।"
+        ]
+      }
+    },
+    "physics-semiconductor-electronics_Q027": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Using β = α/(1 − α) = (24/25) / (1/25) = 24.",
+        "hi": "β = α/(1 − α) से β = 24 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Using β = α/(1 − α) = (24/25) / (1/25) = 24."
+        ],
+        "hi": [
+          "β = α/(1 − α) से β = 24 प्राप्त होता है।"
+        ]
+      }
+    },
+    "physics-semiconductor-electronics_Q028": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Voltage gain |A_v| = β(R_L/R_in) = 60 × (2/1) = 120.",
+        "hi": "वोल्टता लाभ |A_v| = β(R_L/R_in) = 120।"
+      },
+      "steps": {
+        "en": [
+          "Voltage gain |A_v| = β(R_L/R_in) = 60 × (2/1) = 120."
+        ],
+        "hi": [
+          "वोल्टता लाभ |A_v| = β(R_L/R_in) = 120।"
+        ]
+      }
+    },
+    "physics-semiconductor-electronics_Q029": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Substituting A = 1, B = 0 into Y = (A + B)' · B yields Y = 0.",
+        "hi": "A = 1, B = 0 रखने पर Y = (A + B)' · B से Y = 0 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Substituting A = 1, B = 0 into Y = (A + B)' · B yields Y = 0."
+        ],
+        "hi": [
+          "A = 1, B = 0 रखने पर Y = (A + B)' · B से Y = 0 प्राप्त होता है।"
+        ]
+      }
+    },
+    "physics-semiconductor-electronics_Q030": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Threshold wavelength λ_max = hc/E_g = 1240 / 2.5 = 496 nm.",
+        "hi": "देहली तरंगदैर्ध्य λ_max = 1240 / 2.5 = 496 nm।"
+      },
+      "steps": {
+        "en": [
+          "Threshold wavelength λ_max = hc/E_g = 1240 / 2.5 = 496 nm."
+        ],
+        "hi": [
+          "देहली तरंगदैर्ध्य λ_max = 1240 / 2.5 = 496 nm।"
+        ]
+      }
+    },
+    "physics-semiconductor-electronics_Q031": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Neglecting holes, σ ≈ n_e e μ_e = (1×10²⁰)(1.6×10⁻¹⁹)(0.2) = 3.2 S/m.",
+        "hi": "चालकता σ ≈ n_e e μ_e = 3.2 S/m।"
+      },
+      "steps": {
+        "en": [
+          "Neglecting holes, σ ≈ n_e e μ_e = (1×10²⁰)(1.6×10⁻¹⁹)(0.2) = 3.2 S/m."
+        ],
+        "hi": [
+          "चालकता σ ≈ n_e e μ_e = 3.2 S/m।"
+        ]
+      }
+    },
+    "physics-semiconductor-electronics_Q032": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Average field E = V_b/d = 0.6 V / 10⁻⁶ m = 600 kV/m.",
+        "hi": "औसत क्षेत्र E = V_b/d = 600 kV/m।"
+      },
+      "steps": {
+        "en": [
+          "Average field E = V_b/d = 0.6 V / 10⁻⁶ m = 600 kV/m."
+        ],
+        "hi": [
+          "औसत क्षेत्र E = V_b/d = 600 kV/m।"
+        ]
+      }
+    },
+    "physics-semiconductor-electronics_Q033": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "By transistor KCL, I_E = I_C + I_B = 12 mA + 0.15 mA = 12.15 mA.",
+        "hi": "I_E = I_C + I_B = 12 + 0.15 = 12.15 mA।"
+      },
+      "steps": {
+        "en": [
+          "By transistor KCL, I_E = I_C + I_B = 12 mA + 0.15 mA = 12.15 mA."
+        ],
+        "hi": [
+          "I_E = I_C + I_B = 12 + 0.15 = 12.15 mA।"
+        ]
+      }
+    },
+    "physics-semiconductor-electronics_Q034": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Zener power dissipation P_Z = V_Z I_Z = 6 × 20 mA = 120 mW.",
+        "hi": "जेनर शक्ति क्षय P_Z = V_Z I_Z = 120 mW।"
+      },
+      "steps": {
+        "en": [
+          "Zener power dissipation P_Z = V_Z I_Z = 6 × 20 mA = 120 mW."
+        ],
+        "hi": [
+          "जेनर शक्ति क्षय P_Z = V_Z I_Z = 120 mW।"
+        ]
+      }
+    },
+    "physics-semiconductor-electronics_Q035": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "By mass-action law n_e n_h = n_i², n_h = (4×10¹⁰)² / (4×10¹⁵) = 4 × 10⁵ cm⁻³.",
+        "hi": "द्रव्य-अनुपाती नियम n_e n_h = n_i² से n_h = 4 × 10⁵ cm⁻³ प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "By mass-action law n_e n_h = n_i², n_h = (4×10¹⁰)² / (4×10¹⁵) = 4 × 10⁵ cm⁻³."
+        ],
+        "hi": [
+          "द्रव्य-अनुपाती नियम n_e n_h = n_i² से n_h = 4 × 10⁵ cm⁻³ प्राप्त होता है।"
+        ]
+      }
+    },
+    "physics-semiconductor-electronics_Q036": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Current I = (V_s − V_k)/R = (7 − 0.6)/100 = 64 mA.",
+        "hi": "अग्र धारा I = (7 − 0.6)/100 = 64 mA।"
+      },
+      "steps": {
+        "en": [
+          "Current I = (V_s − V_k)/R = (7 − 0.6)/100 = 64 mA."
+        ],
+        "hi": [
+          "अग्र धारा I = (7 − 0.6)/100 = 64 mA।"
+        ]
+      }
+    },
+    "physics-semiconductor-electronics_Q037": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "A full-wave rectifier inverts both half-cycles, doubling the ripple frequency to 2 × 60 = 120 Hz.",
+        "hi": "पूर्ण-तरंग दिष्टकारी दोनों अर्ध-चक्रों को दिष्ट करता है, अतः ऊर्मिका आवृत्ति 2 × 60 = 120 Hz होती है।"
+      },
+      "steps": {
+        "en": [
+          "A full-wave rectifier inverts both half-cycles, doubling the ripple frequency to 2 × 60 = 120 Hz."
+        ],
+        "hi": [
+          "पूर्ण-तरंग दिष्टकारी दोनों अर्ध-चक्रों को दिष्ट करता है, अतः ऊर्मिका आवृत्ति 2 × 60 = 120 Hz होती है।"
+        ]
+      }
+    },
+    "physics-semiconductor-electronics_Q038": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Series current I_s = (16−10)/100 = 60 mA; by KCL, I_Z = I_s − I_L = 60 − 40 = 20 mA.",
+        "hi": "श्रेणी धारा I_s = 60 mA, अतः किरचॉफ नियम से I_Z = 60 − 40 = 20 mA।"
+      },
+      "steps": {
+        "en": [
+          "Series current I_s = (16−10)/100 = 60 mA; by KCL, I_Z = I_s − I_L = 60 − 40 = 20 mA."
+        ],
+        "hi": [
+          "श्रेणी धारा I_s = 60 mA, अतः किरचॉफ नियम से I_Z = 60 − 40 = 20 mA।"
+        ]
+      }
+    },
+    "physics-semiconductor-electronics_Q039": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Using β = α/(1 − α) = (29/30) / (1/30) = 29.",
+        "hi": "β = α/(1 − α) से β = 29 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Using β = α/(1 − α) = (29/30) / (1/30) = 29."
+        ],
+        "hi": [
+          "β = α/(1 − α) से β = 29 प्राप्त होता है।"
+        ]
+      }
+    },
+    "physics-semiconductor-electronics_Q040": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Voltage gain |A_v| = β(R_L/R_in) = 70 × (2/1) = 140.",
+        "hi": "वोल्टता लाभ |A_v| = β(R_L/R_in) = 140।"
+      },
+      "steps": {
+        "en": [
+          "Voltage gain |A_v| = β(R_L/R_in) = 70 × (2/1) = 140."
+        ],
+        "hi": [
+          "वोल्टता लाभ |A_v| = β(R_L/R_in) = 140।"
+        ]
+      }
+    },
+    "physics-semiconductor-electronics_Q041": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Substituting A = 0, B = 1 into Y = A ⊕ (A · B) yields Y = 0.",
+        "hi": "A = 0, B = 1 रखने पर Y = A ⊕ (A · B) से Y = 0 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Substituting A = 0, B = 1 into Y = A ⊕ (A · B) yields Y = 0."
+        ],
+        "hi": [
+          "A = 0, B = 1 रखने पर Y = A ⊕ (A · B) से Y = 0 प्राप्त होता है।"
+        ]
+      }
+    },
+    "physics-semiconductor-electronics_Q042": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Threshold wavelength λ_max = hc/E_g = 1240 / 3.1 = 400 nm.",
+        "hi": "देहली तरंगदैर्ध्य λ_max = 1240 / 3.1 = 400 nm।"
+      },
+      "steps": {
+        "en": [
+          "Threshold wavelength λ_max = hc/E_g = 1240 / 3.1 = 400 nm."
+        ],
+        "hi": [
+          "देहली तरंगदैर्ध्य λ_max = 1240 / 3.1 = 400 nm।"
+        ]
+      }
+    },
+    "physics-semiconductor-electronics_Q043": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Neglecting holes, σ ≈ n_e e μ_e = (1×10²⁰)(1.6×10⁻¹⁹)(0.3) = 4.8 S/m.",
+        "hi": "चालकता σ ≈ n_e e μ_e = 4.8 S/m।"
+      },
+      "steps": {
+        "en": [
+          "Neglecting holes, σ ≈ n_e e μ_e = (1×10²⁰)(1.6×10⁻¹⁹)(0.3) = 4.8 S/m."
+        ],
+        "hi": [
+          "चालकता σ ≈ n_e e μ_e = 4.8 S/m।"
+        ]
+      }
+    },
+    "physics-semiconductor-electronics_Q044": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Average field E = V_b/d = 0.7 V / 10⁻⁶ m = 700 kV/m.",
+        "hi": "औसत क्षेत्र E = V_b/d = 700 kV/m।"
+      },
+      "steps": {
+        "en": [
+          "Average field E = V_b/d = 0.7 V / 10⁻⁶ m = 700 kV/m."
+        ],
+        "hi": [
+          "औसत क्षेत्र E = V_b/d = 700 kV/m।"
+        ]
+      }
+    },
+    "physics-semiconductor-electronics_Q045": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "By transistor KCL, I_E = I_C + I_B = 14 mA + 0.20 mA = 14.20 mA.",
+        "hi": "I_E = I_C + I_B = 14 + 0.20 = 14.20 mA।"
+      },
+      "steps": {
+        "en": [
+          "By transistor KCL, I_E = I_C + I_B = 14 mA + 0.20 mA = 14.20 mA."
+        ],
+        "hi": [
+          "I_E = I_C + I_B = 14 + 0.20 = 14.20 mA।"
+        ]
+      }
+    },
+    "physics-semiconductor-electronics_Q046": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Zener power dissipation P_Z = V_Z I_Z = 7 × 20 mA = 140 mW.",
+        "hi": "जेनर शक्ति क्षय P_Z = V_Z I_Z = 140 mW।"
+      },
+      "steps": {
+        "en": [
+          "Zener power dissipation P_Z = V_Z I_Z = 7 × 20 mA = 140 mW."
+        ],
+        "hi": [
+          "जेनर शक्ति क्षय P_Z = V_Z I_Z = 140 mW।"
+        ]
+      }
+    },
+    "physics-semiconductor-electronics_Q047": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "By mass-action law n_e n_h = n_i², n_h = (5×10¹⁰)² / (5×10¹⁵) = 5 × 10⁵ cm⁻³.",
+        "hi": "द्रव्य-अनुपाती नियम n_e n_h = n_i² से n_h = 5 × 10⁵ cm⁻³ प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "By mass-action law n_e n_h = n_i², n_h = (5×10¹⁰)² / (5×10¹⁵) = 5 × 10⁵ cm⁻³."
+        ],
+        "hi": [
+          "द्रव्य-अनुपाती नियम n_e n_h = n_i² से n_h = 5 × 10⁵ cm⁻³ प्राप्त होता है।"
+        ]
+      }
+    },
+    "physics-semiconductor-electronics_Q048": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Current I = (V_s − V_k)/R = (8 − 0.6)/100 = 74 mA.",
+        "hi": "अग्र धारा I = (8 − 0.6)/100 = 74 mA।"
+      },
+      "steps": {
+        "en": [
+          "Current I = (V_s − V_k)/R = (8 − 0.6)/100 = 74 mA."
+        ],
+        "hi": [
+          "अग्र धारा I = (8 − 0.6)/100 = 74 mA।"
+        ]
+      }
+    },
+    "physics-semiconductor-electronics_Q049": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "A full-wave rectifier inverts both half-cycles, doubling the ripple frequency to 2 × 65 = 130 Hz.",
+        "hi": "पूर्ण-तरंग दिष्टकारी दोनों अर्ध-चक्रों को दिष्ट करता है, अतः ऊर्मिका आवृत्ति 2 × 65 = 130 Hz होती है।"
+      },
+      "steps": {
+        "en": [
+          "A full-wave rectifier inverts both half-cycles, doubling the ripple frequency to 2 × 65 = 130 Hz."
+        ],
+        "hi": [
+          "पूर्ण-तरंग दिष्टकारी दोनों अर्ध-चक्रों को दिष्ट करता है, अतः ऊर्मिका आवृत्ति 2 × 65 = 130 Hz होती है।"
+        ]
+      }
+    },
+    "physics-semiconductor-electronics_Q050": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Series current I_s = (18−12)/100 = 60 mA; by KCL, I_Z = I_s − I_L = 60 − 20 = 40 mA.",
+        "hi": "श्रेणी धारा I_s = 60 mA, अतः किरचॉफ नियम से I_Z = 60 − 20 = 40 mA।"
+      },
+      "steps": {
+        "en": [
+          "Series current I_s = (18−12)/100 = 60 mA; by KCL, I_Z = I_s − I_L = 60 − 20 = 40 mA."
+        ],
+        "hi": [
+          "श्रेणी धारा I_s = 60 mA, अतः किरचॉफ नियम से I_Z = 60 − 20 = 40 mA।"
+        ]
+      }
+    },
+    "physics-semiconductor-electronics_Q051": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Using β = α/(1 − α) = (34/35) / (1/35) = 34.",
+        "hi": "β = α/(1 − α) से β = 34 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Using β = α/(1 − α) = (34/35) / (1/35) = 34."
+        ],
+        "hi": [
+          "β = α/(1 − α) से β = 34 प्राप्त होता है।"
+        ]
+      }
+    },
+    "physics-semiconductor-electronics_Q052": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Voltage gain |A_v| = β(R_L/R_in) = 80 × (2/1) = 160.",
+        "hi": "वोल्टता लाभ |A_v| = β(R_L/R_in) = 160।"
+      },
+      "steps": {
+        "en": [
+          "Voltage gain |A_v| = β(R_L/R_in) = 80 × (2/1) = 160."
+        ],
+        "hi": [
+          "वोल्टता लाभ |A_v| = β(R_L/R_in) = 160।"
+        ]
+      }
+    },
+    "physics-semiconductor-electronics_Q053": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Substituting A = 1, B = 1 into Y = (A · B)' + A' yields Y = 0.",
+        "hi": "A = 1, B = 1 रखने पर Y = (A · B)' + A' से Y = 0 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Substituting A = 1, B = 1 into Y = (A · B)' + A' yields Y = 0."
+        ],
+        "hi": [
+          "A = 1, B = 1 रखने पर Y = (A · B)' + A' से Y = 0 प्राप्त होता है।"
+        ]
+      }
+    },
+    "physics-semiconductor-electronics_Q054": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Threshold wavelength λ_max = hc/E_g = 1240 / 1.24 = 1000 nm.",
+        "hi": "देहली तरंगदैर्ध्य λ_max = 1240 / 1.24 = 1000 nm।"
+      },
+      "steps": {
+        "en": [
+          "Threshold wavelength λ_max = hc/E_g = 1240 / 1.24 = 1000 nm."
+        ],
+        "hi": [
+          "देहली तरंगदैर्ध्य λ_max = 1240 / 1.24 = 1000 nm।"
+        ]
+      }
+    },
+    "physics-semiconductor-electronics_Q055": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Neglecting holes, σ ≈ n_e e μ_e = (1×10²⁰)(1.6×10⁻¹⁹)(0.4) = 6.4 S/m.",
+        "hi": "चालकता σ ≈ n_e e μ_e = 6.4 S/m।"
+      },
+      "steps": {
+        "en": [
+          "Neglecting holes, σ ≈ n_e e μ_e = (1×10²⁰)(1.6×10⁻¹⁹)(0.4) = 6.4 S/m."
+        ],
+        "hi": [
+          "चालकता σ ≈ n_e e μ_e = 6.4 S/m।"
+        ]
+      }
+    },
+    "physics-semiconductor-electronics_Q056": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Average field E = V_b/d = 0.8 V / 10⁻⁶ m = 800 kV/m.",
+        "hi": "औसत क्षेत्र E = V_b/d = 800 kV/m।"
+      },
+      "steps": {
+        "en": [
+          "Average field E = V_b/d = 0.8 V / 10⁻⁶ m = 800 kV/m."
+        ],
+        "hi": [
+          "औसत क्षेत्र E = V_b/d = 800 kV/m।"
+        ]
+      }
+    },
+    "physics-semiconductor-electronics_Q057": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "By transistor KCL, I_E = I_C + I_B = 16 mA + 0.25 mA = 16.25 mA.",
+        "hi": "I_E = I_C + I_B = 16 + 0.25 = 16.25 mA।"
+      },
+      "steps": {
+        "en": [
+          "By transistor KCL, I_E = I_C + I_B = 16 mA + 0.25 mA = 16.25 mA."
+        ],
+        "hi": [
+          "I_E = I_C + I_B = 16 + 0.25 = 16.25 mA।"
+        ]
+      }
+    },
+    "physics-semiconductor-electronics_Q058": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Zener power dissipation P_Z = V_Z I_Z = 8 × 20 mA = 160 mW.",
+        "hi": "जेनर शक्ति क्षय P_Z = V_Z I_Z = 160 mW।"
+      },
+      "steps": {
+        "en": [
+          "Zener power dissipation P_Z = V_Z I_Z = 8 × 20 mA = 160 mW."
+        ],
+        "hi": [
+          "जेनर शक्ति क्षय P_Z = V_Z I_Z = 160 mW।"
+        ]
+      }
+    },
+    "physics-semiconductor-electronics_Q059": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "By mass-action law n_e n_h = n_i², n_h = (2×10¹⁰)² / (2×10¹⁵) = 2 × 10⁵ cm⁻³.",
+        "hi": "द्रव्य-अनुपाती नियम n_e n_h = n_i² से n_h = 2 × 10⁵ cm⁻³ प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "By mass-action law n_e n_h = n_i², n_h = (2×10¹⁰)² / (2×10¹⁵) = 2 × 10⁵ cm⁻³."
+        ],
+        "hi": [
+          "द्रव्य-अनुपाती नियम n_e n_h = n_i² से n_h = 2 × 10⁵ cm⁻³ प्राप्त होता है।"
+        ]
+      }
+    },
+    "physics-semiconductor-electronics_Q060": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Current I = (V_s − V_k)/R = (9 − 0.6)/100 = 84 mA.",
+        "hi": "अग्र धारा I = (9 − 0.6)/100 = 84 mA।"
+      },
+      "steps": {
+        "en": [
+          "Current I = (V_s − V_k)/R = (9 − 0.6)/100 = 84 mA."
+        ],
+        "hi": [
+          "अग्र धारा I = (9 − 0.6)/100 = 84 mA।"
+        ]
+      }
+    },
+    "physics-semiconductor-electronics_Q061": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "A full-wave rectifier inverts both half-cycles, doubling the ripple frequency to 2 × 70 = 140 Hz.",
+        "hi": "पूर्ण-तरंग दिष्टकारी दोनों अर्ध-चक्रों को दिष्ट करता है, अतः ऊर्मिका आवृत्ति 2 × 70 = 140 Hz होती है।"
+      },
+      "steps": {
+        "en": [
+          "A full-wave rectifier inverts both half-cycles, doubling the ripple frequency to 2 × 70 = 140 Hz."
+        ],
+        "hi": [
+          "पूर्ण-तरंग दिष्टकारी दोनों अर्ध-चक्रों को दिष्ट करता है, अतः ऊर्मिका आवृत्ति 2 × 70 = 140 Hz होती है।"
+        ]
+      }
+    },
+    "physics-semiconductor-electronics_Q062": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Series current I_s = (14−6)/100 = 80 mA; by KCL, I_Z = I_s − I_L = 80 − 30 = 50 mA.",
+        "hi": "श्रेणी धारा I_s = 80 mA, अतः किरचॉफ नियम से I_Z = 80 − 30 = 50 mA।"
+      },
+      "steps": {
+        "en": [
+          "Series current I_s = (14−6)/100 = 80 mA; by KCL, I_Z = I_s − I_L = 80 − 30 = 50 mA."
+        ],
+        "hi": [
+          "श्रेणी धारा I_s = 80 mA, अतः किरचॉफ नियम से I_Z = 80 − 30 = 50 mA।"
+        ]
+      }
+    },
+    "physics-semiconductor-electronics_Q063": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Using β = α/(1 − α) = (39/40) / (1/40) = 39.",
+        "hi": "β = α/(1 − α) से β = 39 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Using β = α/(1 − α) = (39/40) / (1/40) = 39."
+        ],
+        "hi": [
+          "β = α/(1 − α) से β = 39 प्राप्त होता है।"
+        ]
+      }
+    },
+    "physics-semiconductor-electronics_Q064": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Voltage gain |A_v| = β(R_L/R_in) = 90 × (2/1) = 180.",
+        "hi": "वोल्टता लाभ |A_v| = β(R_L/R_in) = 180।"
+      },
+      "steps": {
+        "en": [
+          "Voltage gain |A_v| = β(R_L/R_in) = 90 × (2/1) = 180."
+        ],
+        "hi": [
+          "वोल्टता लाभ |A_v| = β(R_L/R_in) = 180।"
+        ]
+      }
+    },
+    "physics-semiconductor-electronics_Q065": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Substituting A = 0, B = 0 into Y = (A + B)' · B yields Y = 0.",
+        "hi": "A = 0, B = 0 रखने पर Y = (A + B)' · B से Y = 0 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Substituting A = 0, B = 0 into Y = (A + B)' · B yields Y = 0."
+        ],
+        "hi": [
+          "A = 0, B = 0 रखने पर Y = (A + B)' · B से Y = 0 प्राप्त होता है।"
+        ]
+      }
+    },
+    "physics-semiconductor-electronics_Q066": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Threshold wavelength λ_max = hc/E_g = 1240 / 1.55 = 800 nm.",
+        "hi": "देहली तरंगदैर्ध्य λ_max = 1240 / 1.55 = 800 nm।"
+      },
+      "steps": {
+        "en": [
+          "Threshold wavelength λ_max = hc/E_g = 1240 / 1.55 = 800 nm."
+        ],
+        "hi": [
+          "देहली तरंगदैर्ध्य λ_max = 1240 / 1.55 = 800 nm।"
+        ]
+      }
+    },
+    "physics-semiconductor-electronics_Q067": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Neglecting holes, σ ≈ n_e e μ_e = (1×10²⁰)(1.6×10⁻¹⁹)(0.5) = 8.0 S/m.",
+        "hi": "चालकता σ ≈ n_e e μ_e = 8.0 S/m।"
+      },
+      "steps": {
+        "en": [
+          "Neglecting holes, σ ≈ n_e e μ_e = (1×10²⁰)(1.6×10⁻¹⁹)(0.5) = 8.0 S/m."
+        ],
+        "hi": [
+          "चालकता σ ≈ n_e e μ_e = 8.0 S/m।"
+        ]
+      }
+    },
+    "physics-semiconductor-electronics_Q068": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Average field E = V_b/d = 0.9 V / 10⁻⁶ m = 900 kV/m.",
+        "hi": "औसत क्षेत्र E = V_b/d = 900 kV/m।"
+      },
+      "steps": {
+        "en": [
+          "Average field E = V_b/d = 0.9 V / 10⁻⁶ m = 900 kV/m."
+        ],
+        "hi": [
+          "औसत क्षेत्र E = V_b/d = 900 kV/m।"
+        ]
+      }
+    },
+    "physics-semiconductor-electronics_Q069": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "By transistor KCL, I_E = I_C + I_B = 18 mA + 0.30 mA = 18.30 mA.",
+        "hi": "I_E = I_C + I_B = 18 + 0.30 = 18.30 mA।"
+      },
+      "steps": {
+        "en": [
+          "By transistor KCL, I_E = I_C + I_B = 18 mA + 0.30 mA = 18.30 mA."
+        ],
+        "hi": [
+          "I_E = I_C + I_B = 18 + 0.30 = 18.30 mA।"
+        ]
+      }
+    },
+    "physics-semiconductor-electronics_Q070": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Zener power dissipation P_Z = V_Z I_Z = 9 × 20 mA = 180 mW.",
+        "hi": "जेनर शक्ति क्षय P_Z = V_Z I_Z = 180 mW।"
+      },
+      "steps": {
+        "en": [
+          "Zener power dissipation P_Z = V_Z I_Z = 9 × 20 mA = 180 mW."
+        ],
+        "hi": [
+          "जेनर शक्ति क्षय P_Z = V_Z I_Z = 180 mW।"
+        ]
+      }
+    },
+    "physics-semiconductor-electronics_Q071": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "By mass-action law n_e n_h = n_i², n_h = (3×10¹⁰)² / (3×10¹⁵) = 3 × 10⁵ cm⁻³.",
+        "hi": "द्रव्य-अनुपाती नियम n_e n_h = n_i² से n_h = 3 × 10⁵ cm⁻³ प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "By mass-action law n_e n_h = n_i², n_h = (3×10¹⁰)² / (3×10¹⁵) = 3 × 10⁵ cm⁻³."
+        ],
+        "hi": [
+          "द्रव्य-अनुपाती नियम n_e n_h = n_i² से n_h = 3 × 10⁵ cm⁻³ प्राप्त होता है।"
+        ]
+      }
+    },
+    "physics-semiconductor-electronics_Q072": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Current I = (V_s − V_k)/R = (10 − 0.6)/100 = 94 mA.",
+        "hi": "अग्र धारा I = (10 − 0.6)/100 = 94 mA।"
+      },
+      "steps": {
+        "en": [
+          "Current I = (V_s − V_k)/R = (10 − 0.6)/100 = 94 mA."
+        ],
+        "hi": [
+          "अग्र धारा I = (10 − 0.6)/100 = 94 mA।"
+        ]
+      }
+    },
+    "physics-semiconductor-electronics_Q073": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "A full-wave rectifier inverts both half-cycles, doubling the ripple frequency to 2 × 75 = 150 Hz.",
+        "hi": "पूर्ण-तरंग दिष्टकारी दोनों अर्ध-चक्रों को दिष्ट करता है, अतः ऊर्मिका आवृत्ति 2 × 75 = 150 Hz होती है।"
+      },
+      "steps": {
+        "en": [
+          "A full-wave rectifier inverts both half-cycles, doubling the ripple frequency to 2 × 75 = 150 Hz."
+        ],
+        "hi": [
+          "पूर्ण-तरंग दिष्टकारी दोनों अर्ध-चक्रों को दिष्ट करता है, अतः ऊर्मिका आवृत्ति 2 × 75 = 150 Hz होती है।"
+        ]
+      }
+    },
+    "physics-semiconductor-electronics_Q074": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Series current I_s = (16−8)/100 = 80 mA; by KCL, I_Z = I_s − I_L = 80 − 40 = 40 mA.",
+        "hi": "श्रेणी धारा I_s = 80 mA, अतः किरचॉफ नियम से I_Z = 80 − 40 = 40 mA।"
+      },
+      "steps": {
+        "en": [
+          "Series current I_s = (16−8)/100 = 80 mA; by KCL, I_Z = I_s − I_L = 80 − 40 = 40 mA."
+        ],
+        "hi": [
+          "श्रेणी धारा I_s = 80 mA, अतः किरचॉफ नियम से I_Z = 80 − 40 = 40 mA।"
+        ]
+      }
+    },
+    "physics-semiconductor-electronics_Q075": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Using β = α/(1 − α) = (44/45) / (1/45) = 44.",
+        "hi": "β = α/(1 − α) से β = 44 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Using β = α/(1 − α) = (44/45) / (1/45) = 44."
+        ],
+        "hi": [
+          "β = α/(1 − α) से β = 44 प्राप्त होता है।"
+        ]
+      }
+    },
+    "physics-semiconductor-electronics_Q076": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "I_s = (V_in − V_Z)/R_s = 60 mA, and I_L = V_Z/R_L = 10 mA ⇒ I_Z = I_s − I_L = 50 mA.",
+        "hi": "I_s = 60 mA तथा I_L = 10 mA से I_Z = I_s − I_L = 50 mA।"
+      },
+      "steps": {
+        "en": [
+          "Compute series current I_s = (18−6)/200 = 60 mA.",
+          "Subtract load current I_L = 10 mA → I_Z = 50 mA."
+        ],
+        "hi": [
+          "श्रेणी धारा I_s = 60 mA निकालें।",
+          "I_Z = 50 mA।"
+        ]
+      }
+    },
+    "physics-semiconductor-electronics_Q077": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "I = (V − V_knee)/R = (4.7 − 0.7)/200 = 20 mA.",
+        "hi": "धारा I = (V − 0.7)/200 = 20 mA।"
+      },
+      "steps": {
+        "en": [
+          "Subtract 0.7 V diode drop from source voltage.",
+          "I = 20 mA."
+        ],
+        "hi": [
+          "स्रोत वोल्टता से 0.7 V घटाएँ।",
+          "I = 20 mA।"
+        ]
+      }
+    },
+    "physics-semiconductor-electronics_Q078": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Voltage gain |A_v| = β(R_L/R_in) = 50 × (4/2) = 100.",
+        "hi": "वोल्टता लाभ |A_v| = β(R_L/R_in) = 100।"
+      },
+      "steps": {
+        "en": [
+          "Voltage gain |A_v| = β(R_L/R_in) = 50 × (4/2) = 100."
+        ],
+        "hi": [
+          "वोल्टता लाभ |A_v| = β(R_L/R_in) = 100।"
+        ]
+      }
+    },
+    "physics-semiconductor-electronics_Q079": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Substituting A = 1, B = 0 into Y = A ⊕ (A · B) yields Y = 1.",
+        "hi": "A = 1, B = 0 रखने पर Y = A ⊕ (A · B) से Y = 1 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Substituting A = 1, B = 0 into Y = A ⊕ (A · B) yields Y = 1."
+        ],
+        "hi": [
+          "A = 1, B = 0 रखने पर Y = A ⊕ (A · B) से Y = 1 प्राप्त होता है।"
+        ]
+      }
+    },
+    "physics-semiconductor-electronics_Q080": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Threshold wavelength λ_max = hc/E_g = 1240 / 4.0 = 310 nm.",
+        "hi": "देहली तरंगदैर्ध्य λ_max = 1240 / 4.0 = 310 nm।"
+      },
+      "steps": {
+        "en": [
+          "Threshold wavelength λ_max = hc/E_g = 1240 / 4.0 = 310 nm."
+        ],
+        "hi": [
+          "देहली तरंगदैर्ध्य λ_max = 1240 / 4.0 = 310 nm।"
+        ]
+      }
+    },
+    "physics-semiconductor-electronics_Q081": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Neglecting holes, σ ≈ n_e e μ_e = (2×10²⁰)(1.6×10⁻¹⁹)(0.1) = 3.2 S/m.",
+        "hi": "चालकता σ ≈ n_e e μ_e = 3.2 S/m।"
+      },
+      "steps": {
+        "en": [
+          "Neglecting holes, σ ≈ n_e e μ_e = (2×10²⁰)(1.6×10⁻¹⁹)(0.1) = 3.2 S/m."
+        ],
+        "hi": [
+          "चालकता σ ≈ n_e e μ_e = 3.2 S/m।"
+        ]
+      }
+    },
+    "physics-semiconductor-electronics_Q082": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Average field E = V_b/d = 0.5 V / 10⁻⁶ m = 500 kV/m.",
+        "hi": "औसत क्षेत्र E = V_b/d = 500 kV/m।"
+      },
+      "steps": {
+        "en": [
+          "Average field E = V_b/d = 0.5 V / 10⁻⁶ m = 500 kV/m."
+        ],
+        "hi": [
+          "औसत क्षेत्र E = V_b/d = 500 kV/m।"
+        ]
+      }
+    },
+    "physics-semiconductor-electronics_Q083": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "By transistor KCL, I_E = I_C + I_B = 20 mA + 0.10 mA = 20.10 mA.",
+        "hi": "I_E = I_C + I_B = 20 + 0.10 = 20.10 mA।"
+      },
+      "steps": {
+        "en": [
+          "By transistor KCL, I_E = I_C + I_B = 20 mA + 0.10 mA = 20.10 mA."
+        ],
+        "hi": [
+          "I_E = I_C + I_B = 20 + 0.10 = 20.10 mA।"
+        ]
+      }
+    },
+    "physics-semiconductor-electronics_Q084": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Zener power dissipation P_Z = V_Z I_Z = 10 × 20 mA = 200 mW.",
+        "hi": "जेनर शक्ति क्षय P_Z = V_Z I_Z = 200 mW।"
+      },
+      "steps": {
+        "en": [
+          "Zener power dissipation P_Z = V_Z I_Z = 10 × 20 mA = 200 mW."
+        ],
+        "hi": [
+          "जेनर शक्ति क्षय P_Z = V_Z I_Z = 200 mW।"
+        ]
+      }
+    },
+    "physics-semiconductor-electronics_Q085": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "By mass-action law n_e n_h = n_i², n_h = (4×10¹⁰)² / (4×10¹⁵) = 4 × 10⁵ cm⁻³.",
+        "hi": "द्रव्य-अनुपाती नियम n_e n_h = n_i² से n_h = 4 × 10⁵ cm⁻³ प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "By mass-action law n_e n_h = n_i², n_h = (4×10¹⁰)² / (4×10¹⁵) = 4 × 10⁵ cm⁻³."
+        ],
+        "hi": [
+          "द्रव्य-अनुपाती नियम n_e n_h = n_i² से n_h = 4 × 10⁵ cm⁻³ प्राप्त होता है।"
+        ]
+      }
+    },
+    "physics-semiconductor-electronics_Q086": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Current I = (V_s − V_k)/R = (5 − 0.6)/200 = 22 mA.",
+        "hi": "अग्र धारा I = (5 − 0.6)/200 = 22 mA।"
+      },
+      "steps": {
+        "en": [
+          "Current I = (V_s − V_k)/R = (5 − 0.6)/200 = 22 mA."
+        ],
+        "hi": [
+          "अग्र धारा I = (5 − 0.6)/200 = 22 mA।"
+        ]
+      }
+    },
+    "physics-semiconductor-electronics_Q087": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "A full-wave rectifier inverts both half-cycles, doubling the ripple frequency to 2 × 80 = 160 Hz.",
+        "hi": "पूर्ण-तरंग दिष्टकारी दोनों अर्ध-चक्रों को दिष्ट करता है, अतः ऊर्मिका आवृत्ति 2 × 80 = 160 Hz होती है।"
+      },
+      "steps": {
+        "en": [
+          "A full-wave rectifier inverts both half-cycles, doubling the ripple frequency to 2 × 80 = 160 Hz."
+        ],
+        "hi": [
+          "पूर्ण-तरंग दिष्टकारी दोनों अर्ध-चक्रों को दिष्ट करता है, अतः ऊर्मिका आवृत्ति 2 × 80 = 160 Hz होती है।"
+        ]
+      }
+    },
+    "physics-semiconductor-electronics_Q088": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Series current I_s = (18−10)/100 = 80 mA; by KCL, I_Z = I_s − I_L = 80 − 20 = 60 mA.",
+        "hi": "श्रेणी धारा I_s = 80 mA, अतः किरचॉफ नियम से I_Z = 80 − 20 = 60 mA।"
+      },
+      "steps": {
+        "en": [
+          "Series current I_s = (18−10)/100 = 80 mA; by KCL, I_Z = I_s − I_L = 80 − 20 = 60 mA."
+        ],
+        "hi": [
+          "श्रेणी धारा I_s = 80 mA, अतः किरचॉफ नियम से I_Z = 80 − 20 = 60 mA।"
+        ]
+      }
+    },
+    "physics-semiconductor-electronics_Q089": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Using β = α/(1 − α) = (49/50) / (1/50) = 49.",
+        "hi": "β = α/(1 − α) से β = 49 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Using β = α/(1 − α) = (49/50) / (1/50) = 49."
+        ],
+        "hi": [
+          "β = α/(1 − α) से β = 49 प्राप्त होता है।"
+        ]
+      }
+    },
+    "physics-semiconductor-electronics_Q090": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Voltage gain |A_v| = β(R_L/R_in) = 60 × (4/2) = 120.",
+        "hi": "वोल्टता लाभ |A_v| = β(R_L/R_in) = 120।"
+      },
+      "steps": {
+        "en": [
+          "Voltage gain |A_v| = β(R_L/R_in) = 60 × (4/2) = 120."
+        ],
+        "hi": [
+          "वोल्टता लाभ |A_v| = β(R_L/R_in) = 120।"
+        ]
+      }
+    },
+    "physics-semiconductor-electronics_Q091": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Substituting A = 0, B = 1 into Y = (A · B)' + A' yields Y = 1.",
+        "hi": "A = 0, B = 1 रखने पर Y = (A · B)' + A' से Y = 1 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Substituting A = 0, B = 1 into Y = (A · B)' + A' yields Y = 1."
+        ],
+        "hi": [
+          "A = 0, B = 1 रखने पर Y = (A · B)' + A' से Y = 1 प्राप्त होता है।"
+        ]
+      }
+    },
+    "physics-semiconductor-electronics_Q092": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Neglecting holes, σ ≈ n_e e μ_e = (2×10²⁰)(1.6×10⁻¹⁹)(0.2) = 6.4 S/m.",
+        "hi": "चालकता σ ≈ n_e e μ_e = 6.4 S/m।"
+      },
+      "steps": {
+        "en": [
+          "Neglecting holes, σ ≈ n_e e μ_e = (2×10²⁰)(1.6×10⁻¹⁹)(0.2) = 6.4 S/m."
+        ],
+        "hi": [
+          "चालकता σ ≈ n_e e μ_e = 6.4 S/m।"
+        ]
+      }
+    },
+    "physics-semiconductor-electronics_Q093": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Average field E = V_b/d = 0.6 V / 10⁻⁶ m = 600 kV/m.",
+        "hi": "औसत क्षेत्र E = V_b/d = 600 kV/m।"
+      },
+      "steps": {
+        "en": [
+          "Average field E = V_b/d = 0.6 V / 10⁻⁶ m = 600 kV/m."
+        ],
+        "hi": [
+          "औसत क्षेत्र E = V_b/d = 600 kV/m।"
+        ]
+      }
+    },
+    "physics-semiconductor-electronics_Q094": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "By transistor KCL, I_E = I_C + I_B = 22 mA + 0.15 mA = 22.15 mA.",
+        "hi": "I_E = I_C + I_B = 22 + 0.15 = 22.15 mA।"
+      },
+      "steps": {
+        "en": [
+          "By transistor KCL, I_E = I_C + I_B = 22 mA + 0.15 mA = 22.15 mA."
+        ],
+        "hi": [
+          "I_E = I_C + I_B = 22 + 0.15 = 22.15 mA।"
+        ]
+      }
+    },
+    "physics-semiconductor-electronics_Q095": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Zener power dissipation P_Z = V_Z I_Z = 5 × 30 mA = 150 mW.",
+        "hi": "जेनर शक्ति क्षय P_Z = V_Z I_Z = 150 mW।"
+      },
+      "steps": {
+        "en": [
+          "Zener power dissipation P_Z = V_Z I_Z = 5 × 30 mA = 150 mW."
+        ],
+        "hi": [
+          "जेनर शक्ति क्षय P_Z = V_Z I_Z = 150 mW।"
+        ]
+      }
+    },
+    "physics-semiconductor-electronics_Q096": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "By mass-action law n_e n_h = n_i², n_h = (5×10¹⁰)² / (5×10¹⁵) = 5 × 10⁵ cm⁻³.",
+        "hi": "द्रव्य-अनुपाती नियम n_e n_h = n_i² से n_h = 5 × 10⁵ cm⁻³ प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "By mass-action law n_e n_h = n_i², n_h = (5×10¹⁰)² / (5×10¹⁵) = 5 × 10⁵ cm⁻³."
+        ],
+        "hi": [
+          "द्रव्य-अनुपाती नियम n_e n_h = n_i² से n_h = 5 × 10⁵ cm⁻³ प्राप्त होता है।"
+        ]
+      }
+    },
+    "physics-semiconductor-electronics_Q097": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Current I = (V_s − V_k)/R = (6 − 0.6)/200 = 27 mA.",
+        "hi": "अग्र धारा I = (6 − 0.6)/200 = 27 mA।"
+      },
+      "steps": {
+        "en": [
+          "Current I = (V_s − V_k)/R = (6 − 0.6)/200 = 27 mA."
+        ],
+        "hi": [
+          "अग्र धारा I = (6 − 0.6)/200 = 27 mA।"
+        ]
+      }
+    },
+    "physics-semiconductor-electronics_Q098": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "A full-wave rectifier inverts both half-cycles, doubling the ripple frequency to 2 × 85 = 170 Hz.",
+        "hi": "पूर्ण-तरंग दिष्टकारी दोनों अर्ध-चक्रों को दिष्ट करता है, अतः ऊर्मिका आवृत्ति 2 × 85 = 170 Hz होती है।"
+      },
+      "steps": {
+        "en": [
+          "A full-wave rectifier inverts both half-cycles, doubling the ripple frequency to 2 × 85 = 170 Hz."
+        ],
+        "hi": [
+          "पूर्ण-तरंग दिष्टकारी दोनों अर्ध-चक्रों को दिष्ट करता है, अतः ऊर्मिका आवृत्ति 2 × 85 = 170 Hz होती है।"
+        ]
+      }
+    },
+    "physics-semiconductor-electronics_Q099": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Series current I_s = (20−12)/100 = 80 mA; by KCL, I_Z = I_s − I_L = 80 − 30 = 50 mA.",
+        "hi": "श्रेणी धारा I_s = 80 mA, अतः किरचॉफ नियम से I_Z = 80 − 30 = 50 mA।"
+      },
+      "steps": {
+        "en": [
+          "Series current I_s = (20−12)/100 = 80 mA; by KCL, I_Z = I_s − I_L = 80 − 30 = 50 mA."
+        ],
+        "hi": [
+          "श्रेणी धारा I_s = 80 mA, अतः किरचॉफ नियम से I_Z = 80 − 30 = 50 mA।"
+        ]
+      }
+    },
+    "physics-semiconductor-electronics_Q100": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Using β = α/(1 − α) = (54/55) / (1/55) = 54.",
+        "hi": "β = α/(1 − α) से β = 54 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Using β = α/(1 − α) = (54/55) / (1/55) = 54."
+        ],
+        "hi": [
+          "β = α/(1 − α) से β = 54 प्राप्त होता है।"
+        ]
+      }
+    },
+    "physics-semiconductor-electronics_Q101": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Voltage gain |A_v| = β(R_L/R_in) = 70 × (4/2) = 140.",
+        "hi": "वोल्टता लाभ |A_v| = β(R_L/R_in) = 140।"
+      },
+      "steps": {
+        "en": [
+          "Voltage gain |A_v| = β(R_L/R_in) = 70 × (4/2) = 140."
+        ],
+        "hi": [
+          "वोल्टता लाभ |A_v| = β(R_L/R_in) = 140।"
+        ]
+      }
+    },
+    "physics-semiconductor-electronics_Q102": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Substituting A = 1, B = 1 into Y = (A + B)' · B yields Y = 0.",
+        "hi": "A = 1, B = 1 रखने पर Y = (A + B)' · B से Y = 0 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Substituting A = 1, B = 1 into Y = (A + B)' · B yields Y = 0."
+        ],
+        "hi": [
+          "A = 1, B = 1 रखने पर Y = (A + B)' · B से Y = 0 प्राप्त होता है।"
+        ]
+      }
+    },
+    "physics-semiconductor-electronics_Q103": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Neglecting holes, σ ≈ n_e e μ_e = (2×10²⁰)(1.6×10⁻¹⁹)(0.3) = 9.6 S/m.",
+        "hi": "चालकता σ ≈ n_e e μ_e = 9.6 S/m।"
+      },
+      "steps": {
+        "en": [
+          "Neglecting holes, σ ≈ n_e e μ_e = (2×10²⁰)(1.6×10⁻¹⁹)(0.3) = 9.6 S/m."
+        ],
+        "hi": [
+          "चालकता σ ≈ n_e e μ_e = 9.6 S/m।"
+        ]
+      }
+    },
+    "physics-semiconductor-electronics_Q104": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Average field E = V_b/d = 0.7 V / 10⁻⁶ m = 700 kV/m.",
+        "hi": "औसत क्षेत्र E = V_b/d = 700 kV/m।"
+      },
+      "steps": {
+        "en": [
+          "Average field E = V_b/d = 0.7 V / 10⁻⁶ m = 700 kV/m."
+        ],
+        "hi": [
+          "औसत क्षेत्र E = V_b/d = 700 kV/m।"
+        ]
+      }
+    },
+    "physics-semiconductor-electronics_Q105": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "By transistor KCL, I_E = I_C + I_B = 24 mA + 0.20 mA = 24.20 mA.",
+        "hi": "I_E = I_C + I_B = 24 + 0.20 = 24.20 mA।"
+      },
+      "steps": {
+        "en": [
+          "By transistor KCL, I_E = I_C + I_B = 24 mA + 0.20 mA = 24.20 mA."
+        ],
+        "hi": [
+          "I_E = I_C + I_B = 24 + 0.20 = 24.20 mA।"
+        ]
+      }
+    },
+    "physics-semiconductor-electronics_Q106": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Zener power dissipation P_Z = V_Z I_Z = 6 × 30 mA = 180 mW.",
+        "hi": "जेनर शक्ति क्षय P_Z = V_Z I_Z = 180 mW।"
+      },
+      "steps": {
+        "en": [
+          "Zener power dissipation P_Z = V_Z I_Z = 6 × 30 mA = 180 mW."
+        ],
+        "hi": [
+          "जेनर शक्ति क्षय P_Z = V_Z I_Z = 180 mW।"
+        ]
+      }
+    },
+    "physics-semiconductor-electronics_Q107": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "By mass-action law n_e n_h = n_i², n_h = (2×10¹⁰)² / (2×10¹⁵) = 2 × 10⁵ cm⁻³.",
+        "hi": "द्रव्य-अनुपाती नियम n_e n_h = n_i² से n_h = 2 × 10⁵ cm⁻³ प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "By mass-action law n_e n_h = n_i², n_h = (2×10¹⁰)² / (2×10¹⁵) = 2 × 10⁵ cm⁻³."
+        ],
+        "hi": [
+          "द्रव्य-अनुपाती नियम n_e n_h = n_i² से n_h = 2 × 10⁵ cm⁻³ प्राप्त होता है।"
+        ]
+      }
+    },
+    "physics-semiconductor-electronics_Q108": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Current I = (V_s − V_k)/R = (7 − 0.6)/200 = 32 mA.",
+        "hi": "अग्र धारा I = (7 − 0.6)/200 = 32 mA।"
+      },
+      "steps": {
+        "en": [
+          "Current I = (V_s − V_k)/R = (7 − 0.6)/200 = 32 mA."
+        ],
+        "hi": [
+          "अग्र धारा I = (7 − 0.6)/200 = 32 mA।"
+        ]
+      }
+    },
+    "physics-semiconductor-electronics_Q109": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "A full-wave rectifier inverts both half-cycles, doubling the ripple frequency to 2 × 90 = 180 Hz.",
+        "hi": "पूर्ण-तरंग दिष्टकारी दोनों अर्ध-चक्रों को दिष्ट करता है, अतः ऊर्मिका आवृत्ति 2 × 90 = 180 Hz होती है।"
+      },
+      "steps": {
+        "en": [
+          "A full-wave rectifier inverts both half-cycles, doubling the ripple frequency to 2 × 90 = 180 Hz."
+        ],
+        "hi": [
+          "पूर्ण-तरंग दिष्टकारी दोनों अर्ध-चक्रों को दिष्ट करता है, अतः ऊर्मिका आवृत्ति 2 × 90 = 180 Hz होती है।"
+        ]
+      }
+    },
+    "physics-semiconductor-electronics_Q110": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Series current I_s = (16−6)/100 = 100 mA; by KCL, I_Z = I_s − I_L = 100 − 40 = 60 mA.",
+        "hi": "श्रेणी धारा I_s = 100 mA, अतः किरचॉफ नियम से I_Z = 100 − 40 = 60 mA।"
+      },
+      "steps": {
+        "en": [
+          "Series current I_s = (16−6)/100 = 100 mA; by KCL, I_Z = I_s − I_L = 100 − 40 = 60 mA."
+        ],
+        "hi": [
+          "श्रेणी धारा I_s = 100 mA, अतः किरचॉफ नियम से I_Z = 100 − 40 = 60 mA।"
+        ]
+      }
+    },
+    "physics-semiconductor-electronics_Q111": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Using β = α/(1 − α) = (59/60) / (1/60) = 59.",
+        "hi": "β = α/(1 − α) से β = 59 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Using β = α/(1 − α) = (59/60) / (1/60) = 59."
+        ],
+        "hi": [
+          "β = α/(1 − α) से β = 59 प्राप्त होता है।"
+        ]
+      }
+    },
+    "physics-semiconductor-electronics_Q112": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Voltage gain |A_v| = β(R_L/R_in) = 80 × (4/2) = 160.",
+        "hi": "वोल्टता लाभ |A_v| = β(R_L/R_in) = 160।"
+      },
+      "steps": {
+        "en": [
+          "Voltage gain |A_v| = β(R_L/R_in) = 80 × (4/2) = 160."
+        ],
+        "hi": [
+          "वोल्टता लाभ |A_v| = β(R_L/R_in) = 160।"
+        ]
+      }
+    },
+    "physics-semiconductor-electronics_Q113": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Substituting A = 0, B = 0 into Y = A ⊕ (A · B) yields Y = 0.",
+        "hi": "A = 0, B = 0 रखने पर Y = A ⊕ (A · B) से Y = 0 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Substituting A = 0, B = 0 into Y = A ⊕ (A · B) yields Y = 0."
+        ],
+        "hi": [
+          "A = 0, B = 0 रखने पर Y = A ⊕ (A · B) से Y = 0 प्राप्त होता है।"
+        ]
+      }
+    },
+    "physics-semiconductor-electronics_Q114": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Neglecting holes, σ ≈ n_e e μ_e = (2×10²⁰)(1.6×10⁻¹⁹)(0.4) = 12.8 S/m.",
+        "hi": "चालकता σ ≈ n_e e μ_e = 12.8 S/m।"
+      },
+      "steps": {
+        "en": [
+          "Neglecting holes, σ ≈ n_e e μ_e = (2×10²⁰)(1.6×10⁻¹⁹)(0.4) = 12.8 S/m."
+        ],
+        "hi": [
+          "चालकता σ ≈ n_e e μ_e = 12.8 S/m।"
+        ]
+      }
+    },
+    "physics-semiconductor-electronics_Q115": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Average field E = V_b/d = 0.8 V / 10⁻⁶ m = 800 kV/m.",
+        "hi": "औसत क्षेत्र E = V_b/d = 800 kV/m।"
+      },
+      "steps": {
+        "en": [
+          "Average field E = V_b/d = 0.8 V / 10⁻⁶ m = 800 kV/m."
+        ],
+        "hi": [
+          "औसत क्षेत्र E = V_b/d = 800 kV/m।"
+        ]
+      }
+    },
+    "physics-semiconductor-electronics_Q116": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "By transistor KCL, I_E = I_C + I_B = 26 mA + 0.25 mA = 26.25 mA.",
+        "hi": "I_E = I_C + I_B = 26 + 0.25 = 26.25 mA।"
+      },
+      "steps": {
+        "en": [
+          "By transistor KCL, I_E = I_C + I_B = 26 mA + 0.25 mA = 26.25 mA."
+        ],
+        "hi": [
+          "I_E = I_C + I_B = 26 + 0.25 = 26.25 mA।"
+        ]
+      }
+    },
+    "physics-semiconductor-electronics_Q117": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Zener power dissipation P_Z = V_Z I_Z = 7 × 30 mA = 210 mW.",
+        "hi": "जेनर शक्ति क्षय P_Z = V_Z I_Z = 210 mW।"
+      },
+      "steps": {
+        "en": [
+          "Zener power dissipation P_Z = V_Z I_Z = 7 × 30 mA = 210 mW."
+        ],
+        "hi": [
+          "जेनर शक्ति क्षय P_Z = V_Z I_Z = 210 mW।"
+        ]
+      }
+    },
+    "physics-semiconductor-electronics_Q118": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "By mass-action law n_e n_h = n_i², n_h = (3×10¹⁰)² / (3×10¹⁵) = 3 × 10⁵ cm⁻³.",
+        "hi": "द्रव्य-अनुपाती नियम n_e n_h = n_i² से n_h = 3 × 10⁵ cm⁻³ प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "By mass-action law n_e n_h = n_i², n_h = (3×10¹⁰)² / (3×10¹⁵) = 3 × 10⁵ cm⁻³."
+        ],
+        "hi": [
+          "द्रव्य-अनुपाती नियम n_e n_h = n_i² से n_h = 3 × 10⁵ cm⁻³ प्राप्त होता है।"
+        ]
+      }
+    },
+    "physics-semiconductor-electronics_Q119": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Current I = (V_s − V_k)/R = (8 − 0.6)/200 = 37 mA.",
+        "hi": "अग्र धारा I = (8 − 0.6)/200 = 37 mA।"
+      },
+      "steps": {
+        "en": [
+          "Current I = (V_s − V_k)/R = (8 − 0.6)/200 = 37 mA."
+        ],
+        "hi": [
+          "अग्र धारा I = (8 − 0.6)/200 = 37 mA।"
+        ]
+      }
+    },
+    "physics-semiconductor-electronics_Q120": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "A full-wave rectifier inverts both half-cycles, doubling the ripple frequency to 2 × 95 = 190 Hz.",
+        "hi": "पूर्ण-तरंग दिष्टकारी दोनों अर्ध-चक्रों को दिष्ट करता है, अतः ऊर्मिका आवृत्ति 2 × 95 = 190 Hz होती है।"
+      },
+      "steps": {
+        "en": [
+          "A full-wave rectifier inverts both half-cycles, doubling the ripple frequency to 2 × 95 = 190 Hz."
+        ],
+        "hi": [
+          "पूर्ण-तरंग दिष्टकारी दोनों अर्ध-चक्रों को दिष्ट करता है, अतः ऊर्मिका आवृत्ति 2 × 95 = 190 Hz होती है।"
+        ]
+      }
+    },
+    "physics-semiconductor-electronics_Q121": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Series current I_s = (18−8)/100 = 100 mA; by KCL, I_Z = I_s − I_L = 100 − 20 = 80 mA.",
+        "hi": "श्रेणी धारा I_s = 100 mA, अतः किरचॉफ नियम से I_Z = 100 − 20 = 80 mA।"
+      },
+      "steps": {
+        "en": [
+          "Series current I_s = (18−8)/100 = 100 mA; by KCL, I_Z = I_s − I_L = 100 − 20 = 80 mA."
+        ],
+        "hi": [
+          "श्रेणी धारा I_s = 100 mA, अतः किरचॉफ नियम से I_Z = 100 − 20 = 80 mA।"
+        ]
+      }
+    },
+    "physics-semiconductor-electronics_Q122": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Using β = α/(1 − α) = (64/65) / (1/65) = 64.",
+        "hi": "β = α/(1 − α) से β = 64 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Using β = α/(1 − α) = (64/65) / (1/65) = 64."
+        ],
+        "hi": [
+          "β = α/(1 − α) से β = 64 प्राप्त होता है।"
+        ]
+      }
+    },
+    "physics-semiconductor-electronics_Q123": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Voltage gain |A_v| = β(R_L/R_in) = 90 × (4/2) = 180.",
+        "hi": "वोल्टता लाभ |A_v| = β(R_L/R_in) = 180।"
+      },
+      "steps": {
+        "en": [
+          "Voltage gain |A_v| = β(R_L/R_in) = 90 × (4/2) = 180."
+        ],
+        "hi": [
+          "वोल्टता लाभ |A_v| = β(R_L/R_in) = 180।"
+        ]
+      }
+    },
+    "physics-semiconductor-electronics_Q124": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Substituting A = 1, B = 0 into Y = (A · B)' + A' yields Y = 1.",
+        "hi": "A = 1, B = 0 रखने पर Y = (A · B)' + A' से Y = 1 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Substituting A = 1, B = 0 into Y = (A · B)' + A' yields Y = 1."
+        ],
+        "hi": [
+          "A = 1, B = 0 रखने पर Y = (A · B)' + A' से Y = 1 प्राप्त होता है।"
+        ]
+      }
+    },
+    "physics-semiconductor-electronics_Q125": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Neglecting holes, σ ≈ n_e e μ_e = (2×10²⁰)(1.6×10⁻¹⁹)(0.5) = 16.0 S/m.",
+        "hi": "चालकता σ ≈ n_e e μ_e = 16.0 S/m।"
+      },
+      "steps": {
+        "en": [
+          "Neglecting holes, σ ≈ n_e e μ_e = (2×10²⁰)(1.6×10⁻¹⁹)(0.5) = 16.0 S/m."
+        ],
+        "hi": [
+          "चालकता σ ≈ n_e e μ_e = 16.0 S/m।"
+        ]
+      }
+    },
+    "physics-semiconductor-electronics_Q126": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Average field E = V_b/d = 0.9 V / 10⁻⁶ m = 900 kV/m.",
+        "hi": "औसत क्षेत्र E = V_b/d = 900 kV/m।"
+      },
+      "steps": {
+        "en": [
+          "Average field E = V_b/d = 0.9 V / 10⁻⁶ m = 900 kV/m."
+        ],
+        "hi": [
+          "औसत क्षेत्र E = V_b/d = 900 kV/m।"
+        ]
+      }
+    },
+    "physics-semiconductor-electronics_Q127": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "By transistor KCL, I_E = I_C + I_B = 28 mA + 0.30 mA = 28.30 mA.",
+        "hi": "I_E = I_C + I_B = 28 + 0.30 = 28.30 mA।"
+      },
+      "steps": {
+        "en": [
+          "By transistor KCL, I_E = I_C + I_B = 28 mA + 0.30 mA = 28.30 mA."
+        ],
+        "hi": [
+          "I_E = I_C + I_B = 28 + 0.30 = 28.30 mA।"
+        ]
+      }
+    },
+    "physics-semiconductor-electronics_Q128": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Zener power dissipation P_Z = V_Z I_Z = 8 × 30 mA = 240 mW.",
+        "hi": "जेनर शक्ति क्षय P_Z = V_Z I_Z = 240 mW।"
+      },
+      "steps": {
+        "en": [
+          "Zener power dissipation P_Z = V_Z I_Z = 8 × 30 mA = 240 mW."
+        ],
+        "hi": [
+          "जेनर शक्ति क्षय P_Z = V_Z I_Z = 240 mW।"
+        ]
+      }
+    },
+    "physics-semiconductor-electronics_Q129": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "By mass-action law n_e n_h = n_i², n_h = (4×10¹⁰)² / (4×10¹⁵) = 4 × 10⁵ cm⁻³.",
+        "hi": "द्रव्य-अनुपाती नियम n_e n_h = n_i² से n_h = 4 × 10⁵ cm⁻³ प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "By mass-action law n_e n_h = n_i², n_h = (4×10¹⁰)² / (4×10¹⁵) = 4 × 10⁵ cm⁻³."
+        ],
+        "hi": [
+          "द्रव्य-अनुपाती नियम n_e n_h = n_i² से n_h = 4 × 10⁵ cm⁻³ प्राप्त होता है।"
+        ]
+      }
+    },
+    "physics-semiconductor-electronics_Q130": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Current I = (V_s − V_k)/R = (9 − 0.6)/200 = 42 mA.",
+        "hi": "अग्र धारा I = (9 − 0.6)/200 = 42 mA।"
+      },
+      "steps": {
+        "en": [
+          "Current I = (V_s − V_k)/R = (9 − 0.6)/200 = 42 mA."
+        ],
+        "hi": [
+          "अग्र धारा I = (9 − 0.6)/200 = 42 mA।"
+        ]
+      }
+    },
+    "physics-semiconductor-electronics_Q131": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "A full-wave rectifier inverts both half-cycles, doubling the ripple frequency to 2 × 100 = 200 Hz.",
+        "hi": "पूर्ण-तरंग दिष्टकारी दोनों अर्ध-चक्रों को दिष्ट करता है, अतः ऊर्मिका आवृत्ति 2 × 100 = 200 Hz होती है।"
+      },
+      "steps": {
+        "en": [
+          "A full-wave rectifier inverts both half-cycles, doubling the ripple frequency to 2 × 100 = 200 Hz."
+        ],
+        "hi": [
+          "पूर्ण-तरंग दिष्टकारी दोनों अर्ध-चक्रों को दिष्ट करता है, अतः ऊर्मिका आवृत्ति 2 × 100 = 200 Hz होती है।"
+        ]
+      }
+    },
+    "physics-semiconductor-electronics_Q132": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Series current I_s = (20−10)/100 = 100 mA; by KCL, I_Z = I_s − I_L = 100 − 30 = 70 mA.",
+        "hi": "श्रेणी धारा I_s = 100 mA, अतः किरचॉफ नियम से I_Z = 100 − 30 = 70 mA।"
+      },
+      "steps": {
+        "en": [
+          "Series current I_s = (20−10)/100 = 100 mA; by KCL, I_Z = I_s − I_L = 100 − 30 = 70 mA."
+        ],
+        "hi": [
+          "श्रेणी धारा I_s = 100 mA, अतः किरचॉफ नियम से I_Z = 100 − 30 = 70 mA।"
+        ]
+      }
+    },
+    "physics-semiconductor-electronics_Q133": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Using β = α/(1 − α) = (69/70) / (1/70) = 69.",
+        "hi": "β = α/(1 − α) से β = 69 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Using β = α/(1 − α) = (69/70) / (1/70) = 69."
+        ],
+        "hi": [
+          "β = α/(1 − α) से β = 69 प्राप्त होता है।"
+        ]
+      }
+    },
+    "physics-semiconductor-electronics_Q134": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Voltage gain |A_v| = β(R_L/R_in) = 50 × (6/3) = 100.",
+        "hi": "वोल्टता लाभ |A_v| = β(R_L/R_in) = 100।"
+      },
+      "steps": {
+        "en": [
+          "Voltage gain |A_v| = β(R_L/R_in) = 50 × (6/3) = 100."
+        ],
+        "hi": [
+          "वोल्टता लाभ |A_v| = β(R_L/R_in) = 100।"
+        ]
+      }
+    },
+    "physics-semiconductor-electronics_Q135": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Substituting A = 0, B = 1 into Y = (A + B)' · B yields Y = 0.",
+        "hi": "A = 0, B = 1 रखने पर Y = (A + B)' · B से Y = 0 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Substituting A = 0, B = 1 into Y = (A + B)' · B yields Y = 0."
+        ],
+        "hi": [
+          "A = 0, B = 1 रखने पर Y = (A + B)' · B से Y = 0 प्राप्त होता है।"
+        ]
+      }
+    },
+    "physics-semiconductor-electronics_Q136": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Neglecting holes, σ ≈ n_e e μ_e = (3×10²⁰)(1.6×10⁻¹⁹)(0.1) = 4.8 S/m.",
+        "hi": "चालकता σ ≈ n_e e μ_e = 4.8 S/m।"
+      },
+      "steps": {
+        "en": [
+          "Neglecting holes, σ ≈ n_e e μ_e = (3×10²⁰)(1.6×10⁻¹⁹)(0.1) = 4.8 S/m."
+        ],
+        "hi": [
+          "चालकता σ ≈ n_e e μ_e = 4.8 S/m।"
+        ]
+      }
+    },
+    "physics-semiconductor-electronics_Q137": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Average field E = V_b/d = 0.5 V / 10⁻⁶ m = 500 kV/m.",
+        "hi": "औसत क्षेत्र E = V_b/d = 500 kV/m।"
+      },
+      "steps": {
+        "en": [
+          "Average field E = V_b/d = 0.5 V / 10⁻⁶ m = 500 kV/m."
+        ],
+        "hi": [
+          "औसत क्षेत्र E = V_b/d = 500 kV/m।"
+        ]
+      }
+    },
+    "physics-semiconductor-electronics_Q138": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "By transistor KCL, I_E = I_C + I_B = 30 mA + 0.10 mA = 30.10 mA.",
+        "hi": "I_E = I_C + I_B = 30 + 0.10 = 30.10 mA।"
+      },
+      "steps": {
+        "en": [
+          "By transistor KCL, I_E = I_C + I_B = 30 mA + 0.10 mA = 30.10 mA."
+        ],
+        "hi": [
+          "I_E = I_C + I_B = 30 + 0.10 = 30.10 mA।"
+        ]
+      }
+    },
+    "physics-semiconductor-electronics_Q139": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Zener power dissipation P_Z = V_Z I_Z = 9 × 30 mA = 270 mW.",
+        "hi": "जेनर शक्ति क्षय P_Z = V_Z I_Z = 270 mW।"
+      },
+      "steps": {
+        "en": [
+          "Zener power dissipation P_Z = V_Z I_Z = 9 × 30 mA = 270 mW."
+        ],
+        "hi": [
+          "जेनर शक्ति क्षय P_Z = V_Z I_Z = 270 mW।"
+        ]
+      }
+    },
+    "physics-semiconductor-electronics_Q140": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "By mass-action law n_e n_h = n_i², n_h = (5×10¹⁰)² / (5×10¹⁵) = 5 × 10⁵ cm⁻³.",
+        "hi": "द्रव्य-अनुपाती नियम n_e n_h = n_i² से n_h = 5 × 10⁵ cm⁻³ प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "By mass-action law n_e n_h = n_i², n_h = (5×10¹⁰)² / (5×10¹⁵) = 5 × 10⁵ cm⁻³."
+        ],
+        "hi": [
+          "द्रव्य-अनुपाती नियम n_e n_h = n_i² से n_h = 5 × 10⁵ cm⁻³ प्राप्त होता है।"
+        ]
+      }
+    },
+    "physics-semiconductor-electronics_Q141": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Current I = (V_s − V_k)/R = (10 − 0.6)/200 = 47 mA.",
+        "hi": "अग्र धारा I = (10 − 0.6)/200 = 47 mA।"
+      },
+      "steps": {
+        "en": [
+          "Current I = (V_s − V_k)/R = (10 − 0.6)/200 = 47 mA."
+        ],
+        "hi": [
+          "अग्र धारा I = (10 − 0.6)/200 = 47 mA।"
+        ]
+      }
+    },
+    "physics-semiconductor-electronics_Q142": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "A full-wave rectifier inverts both half-cycles, doubling the ripple frequency to 2 × 105 = 210 Hz.",
+        "hi": "पूर्ण-तरंग दिष्टकारी दोनों अर्ध-चक्रों को दिष्ट करता है, अतः ऊर्मिका आवृत्ति 2 × 105 = 210 Hz होती है।"
+      },
+      "steps": {
+        "en": [
+          "A full-wave rectifier inverts both half-cycles, doubling the ripple frequency to 2 × 105 = 210 Hz."
+        ],
+        "hi": [
+          "पूर्ण-तरंग दिष्टकारी दोनों अर्ध-चक्रों को दिष्ट करता है, अतः ऊर्मिका आवृत्ति 2 × 105 = 210 Hz होती है।"
+        ]
+      }
+    },
+    "physics-semiconductor-electronics_Q143": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Series current I_s = (22−12)/100 = 100 mA; by KCL, I_Z = I_s − I_L = 100 − 40 = 60 mA.",
+        "hi": "श्रेणी धारा I_s = 100 mA, अतः किरचॉफ नियम से I_Z = 100 − 40 = 60 mA।"
+      },
+      "steps": {
+        "en": [
+          "Series current I_s = (22−12)/100 = 100 mA; by KCL, I_Z = I_s − I_L = 100 − 40 = 60 mA."
+        ],
+        "hi": [
+          "श्रेणी धारा I_s = 100 mA, अतः किरचॉफ नियम से I_Z = 100 − 40 = 60 mA।"
+        ]
+      }
+    },
+    "physics-semiconductor-electronics_Q144": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Using β = α/(1 − α) = (74/75) / (1/75) = 74.",
+        "hi": "β = α/(1 − α) से β = 74 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Using β = α/(1 − α) = (74/75) / (1/75) = 74."
+        ],
+        "hi": [
+          "β = α/(1 − α) से β = 74 प्राप्त होता है।"
+        ]
+      }
+    },
+    "physics-semiconductor-electronics_Q145": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Voltage gain |A_v| = β(R_L/R_in) = 60 × (6/3) = 120.",
+        "hi": "वोल्टता लाभ |A_v| = β(R_L/R_in) = 120।"
+      },
+      "steps": {
+        "en": [
+          "Voltage gain |A_v| = β(R_L/R_in) = 60 × (6/3) = 120."
+        ],
+        "hi": [
+          "वोल्टता लाभ |A_v| = β(R_L/R_in) = 120।"
+        ]
+      }
+    },
+    "physics-semiconductor-electronics_Q146": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Substituting A = 1, B = 1 into Y = A ⊕ (A · B) yields Y = 0.",
+        "hi": "A = 1, B = 1 रखने पर Y = A ⊕ (A · B) से Y = 0 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Substituting A = 1, B = 1 into Y = A ⊕ (A · B) yields Y = 0."
+        ],
+        "hi": [
+          "A = 1, B = 1 रखने पर Y = A ⊕ (A · B) से Y = 0 प्राप्त होता है।"
+        ]
+      }
+    },
+    "physics-semiconductor-electronics_Q147": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Neglecting holes, σ ≈ n_e e μ_e = (3×10²⁰)(1.6×10⁻¹⁹)(0.2) = 9.6 S/m.",
+        "hi": "चालकता σ ≈ n_e e μ_e = 9.6 S/m।"
+      },
+      "steps": {
+        "en": [
+          "Neglecting holes, σ ≈ n_e e μ_e = (3×10²⁰)(1.6×10⁻¹⁹)(0.2) = 9.6 S/m."
+        ],
+        "hi": [
+          "चालकता σ ≈ n_e e μ_e = 9.6 S/m।"
+        ]
+      }
+    },
+    "physics-semiconductor-electronics_Q148": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Average field E = V_b/d = 0.6 V / 10⁻⁶ m = 600 kV/m.",
+        "hi": "औसत क्षेत्र E = V_b/d = 600 kV/m।"
+      },
+      "steps": {
+        "en": [
+          "Average field E = V_b/d = 0.6 V / 10⁻⁶ m = 600 kV/m."
+        ],
+        "hi": [
+          "औसत क्षेत्र E = V_b/d = 600 kV/m।"
+        ]
+      }
+    },
+    "physics-semiconductor-electronics_Q149": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "By transistor KCL, I_E = I_C + I_B = 32 mA + 0.15 mA = 32.15 mA.",
+        "hi": "I_E = I_C + I_B = 32 + 0.15 = 32.15 mA।"
+      },
+      "steps": {
+        "en": [
+          "By transistor KCL, I_E = I_C + I_B = 32 mA + 0.15 mA = 32.15 mA."
+        ],
+        "hi": [
+          "I_E = I_C + I_B = 32 + 0.15 = 32.15 mA।"
+        ]
+      }
+    },
+    "physics-semiconductor-electronics_Q150": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Zener power dissipation P_Z = V_Z I_Z = 10 × 30 mA = 300 mW.",
+        "hi": "जेनर शक्ति क्षय P_Z = V_Z I_Z = 300 mW।"
+      },
+      "steps": {
+        "en": [
+          "Zener power dissipation P_Z = V_Z I_Z = 10 × 30 mA = 300 mW."
+        ],
+        "hi": [
+          "जेनर शक्ति क्षय P_Z = V_Z I_Z = 300 mW।"
+        ]
+      }
+    },
+    "physics-semiconductor-electronics_Q151": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "I_C = β I_B = 100×20 μA = 2 mA. Then V_CE = V_CC − I_C R_C = 12 − 2×1 = 10 V.",
+        "hi": "I_C = β I_B = 2 mA। अतः V_CE = V_CC − I_C R_C = 10 V।"
+      },
+      "steps": {
+        "en": [
+          "Compute I_C = β I_B = 2 mA.",
+          "V_CE = 12 − I_C R_C = 10 V."
+        ],
+        "hi": [
+          "I_C = 2 mA निकालें।",
+          "V_CE = 10 V।"
+        ]
+      }
+    },
+    "physics-semiconductor-electronics_Q152": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "W ∝ √(V_bi + V_R). Initially V_bi + V_R1 = 2.0 V. For 2W₀, we need V_bi + V_R2 = 2.0 × 2² = 8 V ⇒ V_R2 = 15/2 V.",
+        "hi": "W ∝ √(V_bi + V_R) से 0.5 + V_R2 = 2 × 2² ⇒ V_R2 = 15/2 V।"
+      },
+      "steps": {
+        "en": [
+          "Use W ∝ √(V_bi + V_R).",
+          "0.5 + V_R2 = 2(2²) ⇒ V_R2 = 15/2 V."
+        ],
+        "hi": [
+          "W ∝ √(V_bi + V_R) लागू करें।",
+          "V_R2 = 15/2 V।"
+        ]
+      }
+    },
+    "physics-semiconductor-electronics_Q153": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "By mass-action law n_e n_h = n_i², n_h = (2×10¹⁰)² / (2×10¹⁵) = 2 × 10⁵ cm⁻³.",
+        "hi": "द्रव्य-अनुपाती नियम n_e n_h = n_i² से n_h = 2 × 10⁵ cm⁻³ प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "By mass-action law n_e n_h = n_i², n_h = (2×10¹⁰)² / (2×10¹⁵) = 2 × 10⁵ cm⁻³."
+        ],
+        "hi": [
+          "द्रव्य-अनुपाती नियम n_e n_h = n_i² से n_h = 2 × 10⁵ cm⁻³ प्राप्त होता है।"
+        ]
+      }
+    },
+    "physics-semiconductor-electronics_Q154": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Current I = (V_s − V_k)/R = (5 − 0.6)/100 = 44 mA.",
+        "hi": "अग्र धारा I = (5 − 0.6)/100 = 44 mA।"
+      },
+      "steps": {
+        "en": [
+          "Current I = (V_s − V_k)/R = (5 − 0.6)/100 = 44 mA."
+        ],
+        "hi": [
+          "अग्र धारा I = (5 − 0.6)/100 = 44 mA।"
+        ]
+      }
+    },
+    "physics-semiconductor-electronics_Q155": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "A full-wave rectifier inverts both half-cycles, doubling the ripple frequency to 2 × 110 = 220 Hz.",
+        "hi": "पूर्ण-तरंग दिष्टकारी दोनों अर्ध-चक्रों को दिष्ट करता है, अतः ऊर्मिका आवृत्ति 2 × 110 = 220 Hz होती है।"
+      },
+      "steps": {
+        "en": [
+          "A full-wave rectifier inverts both half-cycles, doubling the ripple frequency to 2 × 110 = 220 Hz."
+        ],
+        "hi": [
+          "पूर्ण-तरंग दिष्टकारी दोनों अर्ध-चक्रों को दिष्ट करता है, अतः ऊर्मिका आवृत्ति 2 × 110 = 220 Hz होती है।"
+        ]
+      }
+    },
+    "physics-semiconductor-electronics_Q156": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Series current I_s = (18−6)/100 = 120 mA; by KCL, I_Z = I_s − I_L = 120 − 20 = 100 mA.",
+        "hi": "श्रेणी धारा I_s = 120 mA, अतः किरचॉफ नियम से I_Z = 120 − 20 = 100 mA।"
+      },
+      "steps": {
+        "en": [
+          "Series current I_s = (18−6)/100 = 120 mA; by KCL, I_Z = I_s − I_L = 120 − 20 = 100 mA."
+        ],
+        "hi": [
+          "श्रेणी धारा I_s = 120 mA, अतः किरचॉफ नियम से I_Z = 120 − 20 = 100 mA।"
+        ]
+      }
+    },
+    "physics-semiconductor-electronics_Q157": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Using β = α/(1 − α) = (79/80) / (1/80) = 79.",
+        "hi": "β = α/(1 − α) से β = 79 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Using β = α/(1 − α) = (79/80) / (1/80) = 79."
+        ],
+        "hi": [
+          "β = α/(1 − α) से β = 79 प्राप्त होता है।"
+        ]
+      }
+    },
+    "physics-semiconductor-electronics_Q158": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Voltage gain |A_v| = β(R_L/R_in) = 70 × (6/3) = 140.",
+        "hi": "वोल्टता लाभ |A_v| = β(R_L/R_in) = 140।"
+      },
+      "steps": {
+        "en": [
+          "Voltage gain |A_v| = β(R_L/R_in) = 70 × (6/3) = 140."
+        ],
+        "hi": [
+          "वोल्टता लाभ |A_v| = β(R_L/R_in) = 140।"
+        ]
+      }
+    },
+    "physics-semiconductor-electronics_Q159": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Substituting A = 0, B = 0 into Y = (A · B)' + A' yields Y = 1.",
+        "hi": "A = 0, B = 0 रखने पर Y = (A · B)' + A' से Y = 1 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Substituting A = 0, B = 0 into Y = (A · B)' + A' yields Y = 1."
+        ],
+        "hi": [
+          "A = 0, B = 0 रखने पर Y = (A · B)' + A' से Y = 1 प्राप्त होता है।"
+        ]
+      }
+    },
+    "physics-semiconductor-electronics_Q160": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Neglecting holes, σ ≈ n_e e μ_e = (3×10²⁰)(1.6×10⁻¹⁹)(0.3) = 14.4 S/m.",
+        "hi": "चालकता σ ≈ n_e e μ_e = 14.4 S/m।"
+      },
+      "steps": {
+        "en": [
+          "Neglecting holes, σ ≈ n_e e μ_e = (3×10²⁰)(1.6×10⁻¹⁹)(0.3) = 14.4 S/m."
+        ],
+        "hi": [
+          "चालकता σ ≈ n_e e μ_e = 14.4 S/m।"
+        ]
+      }
+    },
+    "physics-semiconductor-electronics_Q161": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Average field E = V_b/d = 0.7 V / 10⁻⁶ m = 700 kV/m.",
+        "hi": "औसत क्षेत्र E = V_b/d = 700 kV/m।"
+      },
+      "steps": {
+        "en": [
+          "Average field E = V_b/d = 0.7 V / 10⁻⁶ m = 700 kV/m."
+        ],
+        "hi": [
+          "औसत क्षेत्र E = V_b/d = 700 kV/m।"
+        ]
+      }
+    },
+    "physics-semiconductor-electronics_Q162": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "By transistor KCL, I_E = I_C + I_B = 34 mA + 0.20 mA = 34.20 mA.",
+        "hi": "I_E = I_C + I_B = 34 + 0.20 = 34.20 mA।"
+      },
+      "steps": {
+        "en": [
+          "By transistor KCL, I_E = I_C + I_B = 34 mA + 0.20 mA = 34.20 mA."
+        ],
+        "hi": [
+          "I_E = I_C + I_B = 34 + 0.20 = 34.20 mA।"
+        ]
+      }
+    },
+    "physics-semiconductor-electronics_Q163": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Zener power dissipation P_Z = V_Z I_Z = 5 × 40 mA = 200 mW.",
+        "hi": "जेनर शक्ति क्षय P_Z = V_Z I_Z = 200 mW।"
+      },
+      "steps": {
+        "en": [
+          "Zener power dissipation P_Z = V_Z I_Z = 5 × 40 mA = 200 mW."
+        ],
+        "hi": [
+          "जेनर शक्ति क्षय P_Z = V_Z I_Z = 200 mW।"
+        ]
+      }
+    },
+    "physics-semiconductor-electronics_Q164": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "By mass-action law n_e n_h = n_i², n_h = (3×10¹⁰)² / (3×10¹⁵) = 3 × 10⁵ cm⁻³.",
+        "hi": "द्रव्य-अनुपाती नियम n_e n_h = n_i² से n_h = 3 × 10⁵ cm⁻³ प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "By mass-action law n_e n_h = n_i², n_h = (3×10¹⁰)² / (3×10¹⁵) = 3 × 10⁵ cm⁻³."
+        ],
+        "hi": [
+          "द्रव्य-अनुपाती नियम n_e n_h = n_i² से n_h = 3 × 10⁵ cm⁻³ प्राप्त होता है।"
+        ]
+      }
+    },
+    "physics-semiconductor-electronics_Q165": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Current I = (V_s − V_k)/R = (6 − 0.6)/100 = 54 mA.",
+        "hi": "अग्र धारा I = (6 − 0.6)/100 = 54 mA।"
+      },
+      "steps": {
+        "en": [
+          "Current I = (V_s − V_k)/R = (6 − 0.6)/100 = 54 mA."
+        ],
+        "hi": [
+          "अग्र धारा I = (6 − 0.6)/100 = 54 mA।"
+        ]
+      }
+    },
+    "physics-semiconductor-electronics_Q166": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "A full-wave rectifier inverts both half-cycles, doubling the ripple frequency to 2 × 115 = 230 Hz.",
+        "hi": "पूर्ण-तरंग दिष्टकारी दोनों अर्ध-चक्रों को दिष्ट करता है, अतः ऊर्मिका आवृत्ति 2 × 115 = 230 Hz होती है।"
+      },
+      "steps": {
+        "en": [
+          "A full-wave rectifier inverts both half-cycles, doubling the ripple frequency to 2 × 115 = 230 Hz."
+        ],
+        "hi": [
+          "पूर्ण-तरंग दिष्टकारी दोनों अर्ध-चक्रों को दिष्ट करता है, अतः ऊर्मिका आवृत्ति 2 × 115 = 230 Hz होती है।"
+        ]
+      }
+    },
+    "physics-semiconductor-electronics_Q167": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Series current I_s = (20−8)/100 = 120 mA; by KCL, I_Z = I_s − I_L = 120 − 30 = 90 mA.",
+        "hi": "श्रेणी धारा I_s = 120 mA, अतः किरचॉफ नियम से I_Z = 120 − 30 = 90 mA।"
+      },
+      "steps": {
+        "en": [
+          "Series current I_s = (20−8)/100 = 120 mA; by KCL, I_Z = I_s − I_L = 120 − 30 = 90 mA."
+        ],
+        "hi": [
+          "श्रेणी धारा I_s = 120 mA, अतः किरचॉफ नियम से I_Z = 120 − 30 = 90 mA।"
+        ]
+      }
+    },
+    "physics-semiconductor-electronics_Q168": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Using β = α/(1 − α) = (84/85) / (1/85) = 84.",
+        "hi": "β = α/(1 − α) से β = 84 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Using β = α/(1 − α) = (84/85) / (1/85) = 84."
+        ],
+        "hi": [
+          "β = α/(1 − α) से β = 84 प्राप्त होता है।"
+        ]
+      }
+    },
+    "physics-semiconductor-electronics_Q169": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Voltage gain |A_v| = β(R_L/R_in) = 80 × (6/3) = 160.",
+        "hi": "वोल्टता लाभ |A_v| = β(R_L/R_in) = 160।"
+      },
+      "steps": {
+        "en": [
+          "Voltage gain |A_v| = β(R_L/R_in) = 80 × (6/3) = 160."
+        ],
+        "hi": [
+          "वोल्टता लाभ |A_v| = β(R_L/R_in) = 160।"
+        ]
+      }
+    },
+    "physics-semiconductor-electronics_Q170": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Substituting A = 1, B = 0 into Y = (A + B)' · B yields Y = 0.",
+        "hi": "A = 1, B = 0 रखने पर Y = (A + B)' · B से Y = 0 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Substituting A = 1, B = 0 into Y = (A + B)' · B yields Y = 0."
+        ],
+        "hi": [
+          "A = 1, B = 0 रखने पर Y = (A + B)' · B से Y = 0 प्राप्त होता है।"
+        ]
+      }
+    },
+    "physics-semiconductor-electronics_Q171": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Neglecting holes, σ ≈ n_e e μ_e = (3×10²⁰)(1.6×10⁻¹⁹)(0.4) = 19.2 S/m.",
+        "hi": "चालकता σ ≈ n_e e μ_e = 19.2 S/m।"
+      },
+      "steps": {
+        "en": [
+          "Neglecting holes, σ ≈ n_e e μ_e = (3×10²⁰)(1.6×10⁻¹⁹)(0.4) = 19.2 S/m."
+        ],
+        "hi": [
+          "चालकता σ ≈ n_e e μ_e = 19.2 S/m।"
+        ]
+      }
+    },
+    "physics-semiconductor-electronics_Q172": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Average field E = V_b/d = 0.8 V / 10⁻⁶ m = 800 kV/m.",
+        "hi": "औसत क्षेत्र E = V_b/d = 800 kV/m।"
+      },
+      "steps": {
+        "en": [
+          "Average field E = V_b/d = 0.8 V / 10⁻⁶ m = 800 kV/m."
+        ],
+        "hi": [
+          "औसत क्षेत्र E = V_b/d = 800 kV/m।"
+        ]
+      }
+    },
+    "physics-semiconductor-electronics_Q173": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "By transistor KCL, I_E = I_C + I_B = 36 mA + 0.25 mA = 36.25 mA.",
+        "hi": "I_E = I_C + I_B = 36 + 0.25 = 36.25 mA।"
+      },
+      "steps": {
+        "en": [
+          "By transistor KCL, I_E = I_C + I_B = 36 mA + 0.25 mA = 36.25 mA."
+        ],
+        "hi": [
+          "I_E = I_C + I_B = 36 + 0.25 = 36.25 mA।"
+        ]
+      }
+    },
+    "physics-semiconductor-electronics_Q174": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Zener power dissipation P_Z = V_Z I_Z = 6 × 40 mA = 240 mW.",
+        "hi": "जेनर शक्ति क्षय P_Z = V_Z I_Z = 240 mW।"
+      },
+      "steps": {
+        "en": [
+          "Zener power dissipation P_Z = V_Z I_Z = 6 × 40 mA = 240 mW."
+        ],
+        "hi": [
+          "जेनर शक्ति क्षय P_Z = V_Z I_Z = 240 mW।"
+        ]
+      }
+    },
+    "physics-semiconductor-electronics_Q175": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "By mass-action law n_e n_h = n_i², n_h = (4×10¹⁰)² / (4×10¹⁵) = 4 × 10⁵ cm⁻³.",
+        "hi": "द्रव्य-अनुपाती नियम n_e n_h = n_i² से n_h = 4 × 10⁵ cm⁻³ प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "By mass-action law n_e n_h = n_i², n_h = (4×10¹⁰)² / (4×10¹⁵) = 4 × 10⁵ cm⁻³."
+        ],
+        "hi": [
+          "द्रव्य-अनुपाती नियम n_e n_h = n_i² से n_h = 4 × 10⁵ cm⁻³ प्राप्त होता है।"
+        ]
+      }
+    },
+    "physics-semiconductor-electronics_Q176": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Current I = (V_s − V_k)/R = (7 − 0.6)/100 = 64 mA.",
+        "hi": "अग्र धारा I = (7 − 0.6)/100 = 64 mA।"
+      },
+      "steps": {
+        "en": [
+          "Current I = (V_s − V_k)/R = (7 − 0.6)/100 = 64 mA."
+        ],
+        "hi": [
+          "अग्र धारा I = (7 − 0.6)/100 = 64 mA।"
+        ]
+      }
+    },
+    "physics-semiconductor-electronics_Q177": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "A full-wave rectifier inverts both half-cycles, doubling the ripple frequency to 2 × 120 = 240 Hz.",
+        "hi": "पूर्ण-तरंग दिष्टकारी दोनों अर्ध-चक्रों को दिष्ट करता है, अतः ऊर्मिका आवृत्ति 2 × 120 = 240 Hz होती है।"
+      },
+      "steps": {
+        "en": [
+          "A full-wave rectifier inverts both half-cycles, doubling the ripple frequency to 2 × 120 = 240 Hz."
+        ],
+        "hi": [
+          "पूर्ण-तरंग दिष्टकारी दोनों अर्ध-चक्रों को दिष्ट करता है, अतः ऊर्मिका आवृत्ति 2 × 120 = 240 Hz होती है।"
+        ]
+      }
+    },
+    "physics-semiconductor-electronics_Q178": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Series current I_s = (22−10)/100 = 120 mA; by KCL, I_Z = I_s − I_L = 120 − 40 = 80 mA.",
+        "hi": "श्रेणी धारा I_s = 120 mA, अतः किरचॉफ नियम से I_Z = 120 − 40 = 80 mA।"
+      },
+      "steps": {
+        "en": [
+          "Series current I_s = (22−10)/100 = 120 mA; by KCL, I_Z = I_s − I_L = 120 − 40 = 80 mA."
+        ],
+        "hi": [
+          "श्रेणी धारा I_s = 120 mA, अतः किरचॉफ नियम से I_Z = 120 − 40 = 80 mA।"
+        ]
+      }
+    },
+    "physics-semiconductor-electronics_Q179": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Using β = α/(1 − α) = (89/90) / (1/90) = 89.",
+        "hi": "β = α/(1 − α) से β = 89 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Using β = α/(1 − α) = (89/90) / (1/90) = 89."
+        ],
+        "hi": [
+          "β = α/(1 − α) से β = 89 प्राप्त होता है।"
+        ]
+      }
+    },
+    "physics-semiconductor-electronics_Q180": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Voltage gain |A_v| = β(R_L/R_in) = 90 × (6/3) = 180.",
+        "hi": "वोल्टता लाभ |A_v| = β(R_L/R_in) = 180।"
+      },
+      "steps": {
+        "en": [
+          "Voltage gain |A_v| = β(R_L/R_in) = 90 × (6/3) = 180."
+        ],
+        "hi": [
+          "वोल्टता लाभ |A_v| = β(R_L/R_in) = 180।"
+        ]
+      }
+    },
+    "physics-semiconductor-electronics_Q181": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Substituting A = 0, B = 1 into Y = A ⊕ (A · B) yields Y = 0.",
+        "hi": "A = 0, B = 1 रखने पर Y = A ⊕ (A · B) से Y = 0 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Substituting A = 0, B = 1 into Y = A ⊕ (A · B) yields Y = 0."
+        ],
+        "hi": [
+          "A = 0, B = 1 रखने पर Y = A ⊕ (A · B) से Y = 0 प्राप्त होता है।"
+        ]
+      }
+    },
+    "physics-semiconductor-electronics_Q182": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Neglecting holes, σ ≈ n_e e μ_e = (3×10²⁰)(1.6×10⁻¹⁹)(0.5) = 24.0 S/m.",
+        "hi": "चालकता σ ≈ n_e e μ_e = 24.0 S/m।"
+      },
+      "steps": {
+        "en": [
+          "Neglecting holes, σ ≈ n_e e μ_e = (3×10²⁰)(1.6×10⁻¹⁹)(0.5) = 24.0 S/m."
+        ],
+        "hi": [
+          "चालकता σ ≈ n_e e μ_e = 24.0 S/m।"
+        ]
+      }
+    },
+    "physics-semiconductor-electronics_Q183": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Average field E = V_b/d = 0.9 V / 10⁻⁶ m = 900 kV/m.",
+        "hi": "औसत क्षेत्र E = V_b/d = 900 kV/m।"
+      },
+      "steps": {
+        "en": [
+          "Average field E = V_b/d = 0.9 V / 10⁻⁶ m = 900 kV/m."
+        ],
+        "hi": [
+          "औसत क्षेत्र E = V_b/d = 900 kV/m।"
+        ]
+      }
+    },
+    "physics-semiconductor-electronics_Q184": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "By transistor KCL, I_E = I_C + I_B = 38 mA + 0.30 mA = 38.30 mA.",
+        "hi": "I_E = I_C + I_B = 38 + 0.30 = 38.30 mA।"
+      },
+      "steps": {
+        "en": [
+          "By transistor KCL, I_E = I_C + I_B = 38 mA + 0.30 mA = 38.30 mA."
+        ],
+        "hi": [
+          "I_E = I_C + I_B = 38 + 0.30 = 38.30 mA।"
+        ]
+      }
+    },
+    "physics-semiconductor-electronics_Q185": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Zener power dissipation P_Z = V_Z I_Z = 7 × 40 mA = 280 mW.",
+        "hi": "जेनर शक्ति क्षय P_Z = V_Z I_Z = 280 mW।"
+      },
+      "steps": {
+        "en": [
+          "Zener power dissipation P_Z = V_Z I_Z = 7 × 40 mA = 280 mW."
+        ],
+        "hi": [
+          "जेनर शक्ति क्षय P_Z = V_Z I_Z = 280 mW।"
+        ]
+      }
+    },
+    "physics-semiconductor-electronics_Q186": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "By mass-action law n_e n_h = n_i², n_h = (5×10¹⁰)² / (5×10¹⁵) = 5 × 10⁵ cm⁻³.",
+        "hi": "द्रव्य-अनुपाती नियम n_e n_h = n_i² से n_h = 5 × 10⁵ cm⁻³ प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "By mass-action law n_e n_h = n_i², n_h = (5×10¹⁰)² / (5×10¹⁵) = 5 × 10⁵ cm⁻³."
+        ],
+        "hi": [
+          "द्रव्य-अनुपाती नियम n_e n_h = n_i² से n_h = 5 × 10⁵ cm⁻³ प्राप्त होता है।"
+        ]
+      }
+    },
+    "physics-semiconductor-electronics_Q187": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Current I = (V_s − V_k)/R = (8 − 0.6)/100 = 74 mA.",
+        "hi": "अग्र धारा I = (8 − 0.6)/100 = 74 mA।"
+      },
+      "steps": {
+        "en": [
+          "Current I = (V_s − V_k)/R = (8 − 0.6)/100 = 74 mA."
+        ],
+        "hi": [
+          "अग्र धारा I = (8 − 0.6)/100 = 74 mA।"
+        ]
+      }
+    },
+    "physics-semiconductor-electronics_Q188": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "A full-wave rectifier inverts both half-cycles, doubling the ripple frequency to 2 × 125 = 250 Hz.",
+        "hi": "पूर्ण-तरंग दिष्टकारी दोनों अर्ध-चक्रों को दिष्ट करता है, अतः ऊर्मिका आवृत्ति 2 × 125 = 250 Hz होती है।"
+      },
+      "steps": {
+        "en": [
+          "A full-wave rectifier inverts both half-cycles, doubling the ripple frequency to 2 × 125 = 250 Hz."
+        ],
+        "hi": [
+          "पूर्ण-तरंग दिष्टकारी दोनों अर्ध-चक्रों को दिष्ट करता है, अतः ऊर्मिका आवृत्ति 2 × 125 = 250 Hz होती है।"
+        ]
+      }
+    },
+    "physics-semiconductor-electronics_Q189": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Series current I_s = (24−12)/100 = 120 mA; by KCL, I_Z = I_s − I_L = 120 − 20 = 100 mA.",
+        "hi": "श्रेणी धारा I_s = 120 mA, अतः किरचॉफ नियम से I_Z = 120 − 20 = 100 mA।"
+      },
+      "steps": {
+        "en": [
+          "Series current I_s = (24−12)/100 = 120 mA; by KCL, I_Z = I_s − I_L = 120 − 20 = 100 mA."
+        ],
+        "hi": [
+          "श्रेणी धारा I_s = 120 mA, अतः किरचॉफ नियम से I_Z = 120 − 20 = 100 mA।"
+        ]
+      }
+    },
+    "physics-semiconductor-electronics_Q190": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Using β = α/(1 − α) = (94/95) / (1/95) = 94.",
+        "hi": "β = α/(1 − α) से β = 94 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Using β = α/(1 − α) = (94/95) / (1/95) = 94."
+        ],
+        "hi": [
+          "β = α/(1 − α) से β = 94 प्राप्त होता है।"
+        ]
+      }
+    },
+    "physics-semiconductor-electronics_Q191": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Voltage gain |A_v| = β(R_L/R_in) = 50 × (8/4) = 100.",
+        "hi": "वोल्टता लाभ |A_v| = β(R_L/R_in) = 100।"
+      },
+      "steps": {
+        "en": [
+          "Voltage gain |A_v| = β(R_L/R_in) = 50 × (8/4) = 100."
+        ],
+        "hi": [
+          "वोल्टता लाभ |A_v| = β(R_L/R_in) = 100।"
+        ]
+      }
+    },
+    "physics-semiconductor-electronics_Q192": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Substituting A = 1, B = 1 into Y = (A · B)' + A' yields Y = 0.",
+        "hi": "A = 1, B = 1 रखने पर Y = (A · B)' + A' से Y = 0 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Substituting A = 1, B = 1 into Y = (A · B)' + A' yields Y = 0."
+        ],
+        "hi": [
+          "A = 1, B = 1 रखने पर Y = (A · B)' + A' से Y = 0 प्राप्त होता है।"
+        ]
+      }
+    },
+    "physics-semiconductor-electronics_Q193": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Neglecting holes, σ ≈ n_e e μ_e = (4×10²⁰)(1.6×10⁻¹⁹)(0.1) = 6.4 S/m.",
+        "hi": "चालकता σ ≈ n_e e μ_e = 6.4 S/m।"
+      },
+      "steps": {
+        "en": [
+          "Neglecting holes, σ ≈ n_e e μ_e = (4×10²⁰)(1.6×10⁻¹⁹)(0.1) = 6.4 S/m."
+        ],
+        "hi": [
+          "चालकता σ ≈ n_e e μ_e = 6.4 S/m।"
+        ]
+      }
+    },
+    "physics-semiconductor-electronics_Q194": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Average field E = V_b/d = 0.5 V / 10⁻⁶ m = 500 kV/m.",
+        "hi": "औसत क्षेत्र E = V_b/d = 500 kV/m।"
+      },
+      "steps": {
+        "en": [
+          "Average field E = V_b/d = 0.5 V / 10⁻⁶ m = 500 kV/m."
+        ],
+        "hi": [
+          "औसत क्षेत्र E = V_b/d = 500 kV/m।"
+        ]
+      }
+    },
+    "physics-semiconductor-electronics_Q195": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "By transistor KCL, I_E = I_C + I_B = 40 mA + 0.10 mA = 40.10 mA.",
+        "hi": "I_E = I_C + I_B = 40 + 0.10 = 40.10 mA।"
+      },
+      "steps": {
+        "en": [
+          "By transistor KCL, I_E = I_C + I_B = 40 mA + 0.10 mA = 40.10 mA."
+        ],
+        "hi": [
+          "I_E = I_C + I_B = 40 + 0.10 = 40.10 mA।"
+        ]
+      }
+    },
+    "physics-semiconductor-electronics_Q196": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Zener power dissipation P_Z = V_Z I_Z = 8 × 40 mA = 320 mW.",
+        "hi": "जेनर शक्ति क्षय P_Z = V_Z I_Z = 320 mW।"
+      },
+      "steps": {
+        "en": [
+          "Zener power dissipation P_Z = V_Z I_Z = 8 × 40 mA = 320 mW."
+        ],
+        "hi": [
+          "जेनर शक्ति क्षय P_Z = V_Z I_Z = 320 mW।"
+        ]
+      }
+    },
+    "physics-semiconductor-electronics_Q197": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "By mass-action law n_e n_h = n_i², n_h = (2×10¹⁰)² / (2×10¹⁵) = 2 × 10⁵ cm⁻³.",
+        "hi": "द्रव्य-अनुपाती नियम n_e n_h = n_i² से n_h = 2 × 10⁵ cm⁻³ प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "By mass-action law n_e n_h = n_i², n_h = (2×10¹⁰)² / (2×10¹⁵) = 2 × 10⁵ cm⁻³."
+        ],
+        "hi": [
+          "द्रव्य-अनुपाती नियम n_e n_h = n_i² से n_h = 2 × 10⁵ cm⁻³ प्राप्त होता है।"
+        ]
+      }
+    },
+    "physics-semiconductor-electronics_Q198": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Current I = (V_s − V_k)/R = (9 − 0.6)/100 = 84 mA.",
+        "hi": "अग्र धारा I = (9 − 0.6)/100 = 84 mA।"
+      },
+      "steps": {
+        "en": [
+          "Current I = (V_s − V_k)/R = (9 − 0.6)/100 = 84 mA."
+        ],
+        "hi": [
+          "अग्र धारा I = (9 − 0.6)/100 = 84 mA।"
+        ]
+      }
+    },
+    "physics-semiconductor-electronics_Q199": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "A full-wave rectifier inverts both half-cycles, doubling the ripple frequency to 2 × 130 = 260 Hz.",
+        "hi": "पूर्ण-तरंग दिष्टकारी दोनों अर्ध-चक्रों को दिष्ट करता है, अतः ऊर्मिका आवृत्ति 2 × 130 = 260 Hz होती है।"
+      },
+      "steps": {
+        "en": [
+          "A full-wave rectifier inverts both half-cycles, doubling the ripple frequency to 2 × 130 = 260 Hz."
+        ],
+        "hi": [
+          "पूर्ण-तरंग दिष्टकारी दोनों अर्ध-चक्रों को दिष्ट करता है, अतः ऊर्मिका आवृत्ति 2 × 130 = 260 Hz होती है।"
+        ]
+      }
+    },
+    "physics-semiconductor-electronics_Q200": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Series current I_s = (20−6)/100 = 140 mA; by KCL, I_Z = I_s − I_L = 140 − 30 = 110 mA.",
+        "hi": "श्रेणी धारा I_s = 140 mA, अतः किरचॉफ नियम से I_Z = 140 − 30 = 110 mA।"
+      },
+      "steps": {
+        "en": [
+          "Series current I_s = (20−6)/100 = 140 mA; by KCL, I_Z = I_s − I_L = 140 − 30 = 110 mA."
+        ],
+        "hi": [
+          "श्रेणी धारा I_s = 140 mA, अतः किरचॉफ नियम से I_Z = 140 − 30 = 110 mA।"
+        ]
+      }
+    },
+    "physics-semiconductor-electronics_Q201": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Using β = α/(1 − α) = (99/100) / (1/100) = 99.",
+        "hi": "β = α/(1 − α) से β = 99 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Using β = α/(1 − α) = (99/100) / (1/100) = 99."
+        ],
+        "hi": [
+          "β = α/(1 − α) से β = 99 प्राप्त होता है।"
+        ]
+      }
+    },
+    "physics-semiconductor-electronics_Q202": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Voltage gain |A_v| = β(R_L/R_in) = 60 × (8/4) = 120.",
+        "hi": "वोल्टता लाभ |A_v| = β(R_L/R_in) = 120।"
+      },
+      "steps": {
+        "en": [
+          "Voltage gain |A_v| = β(R_L/R_in) = 60 × (8/4) = 120."
+        ],
+        "hi": [
+          "वोल्टता लाभ |A_v| = β(R_L/R_in) = 120।"
+        ]
+      }
+    },
+    "physics-semiconductor-electronics_Q203": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Substituting A = 0, B = 0 into Y = (A + B)' · B yields Y = 0.",
+        "hi": "A = 0, B = 0 रखने पर Y = (A + B)' · B से Y = 0 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Substituting A = 0, B = 0 into Y = (A + B)' · B yields Y = 0."
+        ],
+        "hi": [
+          "A = 0, B = 0 रखने पर Y = (A + B)' · B से Y = 0 प्राप्त होता है।"
+        ]
+      }
+    },
+    "physics-semiconductor-electronics_Q204": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Neglecting holes, σ ≈ n_e e μ_e = (4×10²⁰)(1.6×10⁻¹⁹)(0.2) = 12.8 S/m.",
+        "hi": "चालकता σ ≈ n_e e μ_e = 12.8 S/m।"
+      },
+      "steps": {
+        "en": [
+          "Neglecting holes, σ ≈ n_e e μ_e = (4×10²⁰)(1.6×10⁻¹⁹)(0.2) = 12.8 S/m."
+        ],
+        "hi": [
+          "चालकता σ ≈ n_e e μ_e = 12.8 S/m।"
+        ]
+      }
+    },
+    "physics-semiconductor-electronics_Q205": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Average field E = V_b/d = 0.6 V / 10⁻⁶ m = 600 kV/m.",
+        "hi": "औसत क्षेत्र E = V_b/d = 600 kV/m।"
+      },
+      "steps": {
+        "en": [
+          "Average field E = V_b/d = 0.6 V / 10⁻⁶ m = 600 kV/m."
+        ],
+        "hi": [
+          "औसत क्षेत्र E = V_b/d = 600 kV/m।"
+        ]
+      }
+    },
+    "physics-semiconductor-electronics_Q206": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "By transistor KCL, I_E = I_C + I_B = 42 mA + 0.15 mA = 42.15 mA.",
+        "hi": "I_E = I_C + I_B = 42 + 0.15 = 42.15 mA।"
+      },
+      "steps": {
+        "en": [
+          "By transistor KCL, I_E = I_C + I_B = 42 mA + 0.15 mA = 42.15 mA."
+        ],
+        "hi": [
+          "I_E = I_C + I_B = 42 + 0.15 = 42.15 mA।"
+        ]
+      }
+    },
+    "physics-semiconductor-electronics_Q207": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Zener power dissipation P_Z = V_Z I_Z = 9 × 40 mA = 360 mW.",
+        "hi": "जेनर शक्ति क्षय P_Z = V_Z I_Z = 360 mW।"
+      },
+      "steps": {
+        "en": [
+          "Zener power dissipation P_Z = V_Z I_Z = 9 × 40 mA = 360 mW."
+        ],
+        "hi": [
+          "जेनर शक्ति क्षय P_Z = V_Z I_Z = 360 mW।"
+        ]
+      }
+    },
+    "physics-semiconductor-electronics_Q208": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "By mass-action law n_e n_h = n_i², n_h = (3×10¹⁰)² / (3×10¹⁵) = 3 × 10⁵ cm⁻³.",
+        "hi": "द्रव्य-अनुपाती नियम n_e n_h = n_i² से n_h = 3 × 10⁵ cm⁻³ प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "By mass-action law n_e n_h = n_i², n_h = (3×10¹⁰)² / (3×10¹⁵) = 3 × 10⁵ cm⁻³."
+        ],
+        "hi": [
+          "द्रव्य-अनुपाती नियम n_e n_h = n_i² से n_h = 3 × 10⁵ cm⁻³ प्राप्त होता है।"
+        ]
+      }
+    },
+    "physics-semiconductor-electronics_Q209": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Current I = (V_s − V_k)/R = (10 − 0.6)/100 = 94 mA.",
+        "hi": "अग्र धारा I = (10 − 0.6)/100 = 94 mA।"
+      },
+      "steps": {
+        "en": [
+          "Current I = (V_s − V_k)/R = (10 − 0.6)/100 = 94 mA."
+        ],
+        "hi": [
+          "अग्र धारा I = (10 − 0.6)/100 = 94 mA।"
+        ]
+      }
+    },
+    "physics-semiconductor-electronics_Q210": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "A full-wave rectifier inverts both half-cycles, doubling the ripple frequency to 2 × 135 = 270 Hz.",
+        "hi": "पूर्ण-तरंग दिष्टकारी दोनों अर्ध-चक्रों को दिष्ट करता है, अतः ऊर्मिका आवृत्ति 2 × 135 = 270 Hz होती है।"
+      },
+      "steps": {
+        "en": [
+          "A full-wave rectifier inverts both half-cycles, doubling the ripple frequency to 2 × 135 = 270 Hz."
+        ],
+        "hi": [
+          "पूर्ण-तरंग दिष्टकारी दोनों अर्ध-चक्रों को दिष्ट करता है, अतः ऊर्मिका आवृत्ति 2 × 135 = 270 Hz होती है।"
+        ]
+      }
+    },
+    "physics-semiconductor-electronics_Q211": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Series current I_s = (22−8)/100 = 140 mA; by KCL, I_Z = I_s − I_L = 140 − 40 = 100 mA.",
+        "hi": "श्रेणी धारा I_s = 140 mA, अतः किरचॉफ नियम से I_Z = 140 − 40 = 100 mA।"
+      },
+      "steps": {
+        "en": [
+          "Series current I_s = (22−8)/100 = 140 mA; by KCL, I_Z = I_s − I_L = 140 − 40 = 100 mA."
+        ],
+        "hi": [
+          "श्रेणी धारा I_s = 140 mA, अतः किरचॉफ नियम से I_Z = 140 − 40 = 100 mA।"
+        ]
+      }
+    },
+    "physics-semiconductor-electronics_Q212": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Using β = α/(1 − α) = (104/105) / (1/105) = 104.",
+        "hi": "β = α/(1 − α) से β = 104 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Using β = α/(1 − α) = (104/105) / (1/105) = 104."
+        ],
+        "hi": [
+          "β = α/(1 − α) से β = 104 प्राप्त होता है।"
+        ]
+      }
+    },
+    "physics-semiconductor-electronics_Q213": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Voltage gain |A_v| = β(R_L/R_in) = 70 × (8/4) = 140.",
+        "hi": "वोल्टता लाभ |A_v| = β(R_L/R_in) = 140।"
+      },
+      "steps": {
+        "en": [
+          "Voltage gain |A_v| = β(R_L/R_in) = 70 × (8/4) = 140."
+        ],
+        "hi": [
+          "वोल्टता लाभ |A_v| = β(R_L/R_in) = 140।"
+        ]
+      }
+    },
+    "physics-semiconductor-electronics_Q214": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Substituting A = 1, B = 0 into Y = A ⊕ (A · B) yields Y = 1.",
+        "hi": "A = 1, B = 0 रखने पर Y = A ⊕ (A · B) से Y = 1 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Substituting A = 1, B = 0 into Y = A ⊕ (A · B) yields Y = 1."
+        ],
+        "hi": [
+          "A = 1, B = 0 रखने पर Y = A ⊕ (A · B) से Y = 1 प्राप्त होता है।"
+        ]
+      }
+    },
+    "physics-semiconductor-electronics_Q215": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Neglecting holes, σ ≈ n_e e μ_e = (4×10²⁰)(1.6×10⁻¹⁹)(0.3) = 19.2 S/m.",
+        "hi": "चालकता σ ≈ n_e e μ_e = 19.2 S/m।"
+      },
+      "steps": {
+        "en": [
+          "Neglecting holes, σ ≈ n_e e μ_e = (4×10²⁰)(1.6×10⁻¹⁹)(0.3) = 19.2 S/m."
+        ],
+        "hi": [
+          "चालकता σ ≈ n_e e μ_e = 19.2 S/m।"
+        ]
+      }
+    },
+    "physics-semiconductor-electronics_Q216": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Average field E = V_b/d = 0.7 V / 10⁻⁶ m = 700 kV/m.",
+        "hi": "औसत क्षेत्र E = V_b/d = 700 kV/m।"
+      },
+      "steps": {
+        "en": [
+          "Average field E = V_b/d = 0.7 V / 10⁻⁶ m = 700 kV/m."
+        ],
+        "hi": [
+          "औसत क्षेत्र E = V_b/d = 700 kV/m।"
+        ]
+      }
+    },
+    "physics-semiconductor-electronics_Q217": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "By transistor KCL, I_E = I_C + I_B = 44 mA + 0.20 mA = 44.20 mA.",
+        "hi": "I_E = I_C + I_B = 44 + 0.20 = 44.20 mA।"
+      },
+      "steps": {
+        "en": [
+          "By transistor KCL, I_E = I_C + I_B = 44 mA + 0.20 mA = 44.20 mA."
+        ],
+        "hi": [
+          "I_E = I_C + I_B = 44 + 0.20 = 44.20 mA।"
+        ]
+      }
+    },
+    "physics-semiconductor-electronics_Q218": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Zener power dissipation P_Z = V_Z I_Z = 10 × 40 mA = 400 mW.",
+        "hi": "जेनर शक्ति क्षय P_Z = V_Z I_Z = 400 mW।"
+      },
+      "steps": {
+        "en": [
+          "Zener power dissipation P_Z = V_Z I_Z = 10 × 40 mA = 400 mW."
+        ],
+        "hi": [
+          "जेनर शक्ति क्षय P_Z = V_Z I_Z = 400 mW।"
+        ]
+      }
+    },
+    "physics-semiconductor-electronics_Q219": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "By mass-action law n_e n_h = n_i², n_h = (4×10¹⁰)² / (4×10¹⁵) = 4 × 10⁵ cm⁻³.",
+        "hi": "द्रव्य-अनुपाती नियम n_e n_h = n_i² से n_h = 4 × 10⁵ cm⁻³ प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "By mass-action law n_e n_h = n_i², n_h = (4×10¹⁰)² / (4×10¹⁵) = 4 × 10⁵ cm⁻³."
+        ],
+        "hi": [
+          "द्रव्य-अनुपाती नियम n_e n_h = n_i² से n_h = 4 × 10⁵ cm⁻³ प्राप्त होता है।"
+        ]
+      }
+    },
+    "physics-semiconductor-electronics_Q220": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Current I = (V_s − V_k)/R = (5 − 0.6)/200 = 22 mA.",
+        "hi": "अग्र धारा I = (5 − 0.6)/200 = 22 mA।"
+      },
+      "steps": {
+        "en": [
+          "Current I = (V_s − V_k)/R = (5 − 0.6)/200 = 22 mA."
+        ],
+        "hi": [
+          "अग्र धारा I = (5 − 0.6)/200 = 22 mA।"
+        ]
+      }
+    },
+    "physics-semiconductor-electronics_Q221": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "A full-wave rectifier inverts both half-cycles, doubling the ripple frequency to 2 × 140 = 280 Hz.",
+        "hi": "पूर्ण-तरंग दिष्टकारी दोनों अर्ध-चक्रों को दिष्ट करता है, अतः ऊर्मिका आवृत्ति 2 × 140 = 280 Hz होती है।"
+      },
+      "steps": {
+        "en": [
+          "A full-wave rectifier inverts both half-cycles, doubling the ripple frequency to 2 × 140 = 280 Hz."
+        ],
+        "hi": [
+          "पूर्ण-तरंग दिष्टकारी दोनों अर्ध-चक्रों को दिष्ट करता है, अतः ऊर्मिका आवृत्ति 2 × 140 = 280 Hz होती है।"
+        ]
+      }
+    },
+    "physics-semiconductor-electronics_Q222": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Series current I_s = (24−10)/100 = 140 mA; by KCL, I_Z = I_s − I_L = 140 − 20 = 120 mA.",
+        "hi": "श्रेणी धारा I_s = 140 mA, अतः किरचॉफ नियम से I_Z = 140 − 20 = 120 mA।"
+      },
+      "steps": {
+        "en": [
+          "Series current I_s = (24−10)/100 = 140 mA; by KCL, I_Z = I_s − I_L = 140 − 20 = 120 mA."
+        ],
+        "hi": [
+          "श्रेणी धारा I_s = 140 mA, अतः किरचॉफ नियम से I_Z = 140 − 20 = 120 mA।"
+        ]
+      }
+    },
+    "physics-semiconductor-electronics_Q223": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Using β = α/(1 − α) = (109/110) / (1/110) = 109.",
+        "hi": "β = α/(1 − α) से β = 109 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Using β = α/(1 − α) = (109/110) / (1/110) = 109."
+        ],
+        "hi": [
+          "β = α/(1 − α) से β = 109 प्राप्त होता है।"
+        ]
+      }
+    },
+    "physics-semiconductor-electronics_Q224": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Voltage gain |A_v| = β(R_L/R_in) = 80 × (8/4) = 160.",
+        "hi": "वोल्टता लाभ |A_v| = β(R_L/R_in) = 160।"
+      },
+      "steps": {
+        "en": [
+          "Voltage gain |A_v| = β(R_L/R_in) = 80 × (8/4) = 160."
+        ],
+        "hi": [
+          "वोल्टता लाभ |A_v| = β(R_L/R_in) = 160।"
+        ]
+      }
+    },
+    "physics-semiconductor-electronics_Q225": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Substituting A = 0, B = 1 into Y = (A · B)' + A' yields Y = 1.",
+        "hi": "A = 0, B = 1 रखने पर Y = (A · B)' + A' से Y = 1 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Substituting A = 0, B = 1 into Y = (A · B)' + A' yields Y = 1."
+        ],
+        "hi": [
+          "A = 0, B = 1 रखने पर Y = (A · B)' + A' से Y = 1 प्राप्त होता है।"
+        ]
+      }
+    },
+    "physics-semiconductor-electronics_Q226": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "In each half-cycle, two diodes conduct in series with the load, dropping 2 × 0.7 = 1.4 V ⇒ V_peak,out = 10 − 1.4 = 8.6 V.",
+        "hi": "प्रत्येक अर्ध-चक्र में दो डायोड श्रेणीक्रम में चालन करते हैं (कुल पतन 1.4 V) ⇒ V_peak,out = 8.6 V।"
+      },
+      "steps": {
+        "en": [
+          "Identify that 2 diodes conduct in series per half-cycle.",
+          "V_peak,out = 10 − 1.4 = 8.6 V."
+        ],
+        "hi": [
+          "प्रत्येक अर्ध-चक्र में 2 डायोड श्रेणीक्रम में होते हैं।",
+          "V_peak,out = 8.6 V।"
+        ]
+      }
+    },
+    "physics-semiconductor-electronics_Q227": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "V_H = IB/(pet) ⇒ p = (2×10⁻³ × 0.5)/(1.6×10⁻¹⁹ × 1.25×10⁻³ × 10⁻³) = 5×10²¹ m⁻³.",
+        "hi": "हॉल विभव V_H = IB/(pet) से p = 5×10²¹ m⁻³।"
+      },
+      "steps": {
+        "en": [
+          "Apply Hall effect formula p = IB/(e t V_H).",
+          "p = 5×10²¹ m⁻³."
+        ],
+        "hi": [
+          "हॉल प्रभाव सूत्र p = IB/(e t V_H) लागू करें।",
+          "p = 5×10²¹ m⁻³।"
+        ]
+      }
+    },
+    "physics-semiconductor-electronics_Q228": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Neglecting holes, σ ≈ n_e e μ_e = (4×10²⁰)(1.6×10⁻¹⁹)(0.4) = 25.6 S/m.",
+        "hi": "चालकता σ ≈ n_e e μ_e = 25.6 S/m।"
+      },
+      "steps": {
+        "en": [
+          "Neglecting holes, σ ≈ n_e e μ_e = (4×10²⁰)(1.6×10⁻¹⁹)(0.4) = 25.6 S/m."
+        ],
+        "hi": [
+          "चालकता σ ≈ n_e e μ_e = 25.6 S/m।"
+        ]
+      }
+    },
+    "physics-semiconductor-electronics_Q229": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Average field E = V_b/d = 0.8 V / 10⁻⁶ m = 800 kV/m.",
+        "hi": "औसत क्षेत्र E = V_b/d = 800 kV/m।"
+      },
+      "steps": {
+        "en": [
+          "Average field E = V_b/d = 0.8 V / 10⁻⁶ m = 800 kV/m."
+        ],
+        "hi": [
+          "औसत क्षेत्र E = V_b/d = 800 kV/m।"
+        ]
+      }
+    },
+    "physics-semiconductor-electronics_Q230": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "By transistor KCL, I_E = I_C + I_B = 46 mA + 0.25 mA = 46.25 mA.",
+        "hi": "I_E = I_C + I_B = 46 + 0.25 = 46.25 mA।"
+      },
+      "steps": {
+        "en": [
+          "By transistor KCL, I_E = I_C + I_B = 46 mA + 0.25 mA = 46.25 mA."
+        ],
+        "hi": [
+          "I_E = I_C + I_B = 46 + 0.25 = 46.25 mA।"
+        ]
+      }
+    },
+    "physics-semiconductor-electronics_Q231": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Zener power dissipation P_Z = V_Z I_Z = 5 × 50 mA = 250 mW.",
+        "hi": "जेनर शक्ति क्षय P_Z = V_Z I_Z = 250 mW।"
+      },
+      "steps": {
+        "en": [
+          "Zener power dissipation P_Z = V_Z I_Z = 5 × 50 mA = 250 mW."
+        ],
+        "hi": [
+          "जेनर शक्ति क्षय P_Z = V_Z I_Z = 250 mW।"
+        ]
+      }
+    },
+    "physics-semiconductor-electronics_Q232": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "By mass-action law n_e n_h = n_i², n_h = (5×10¹⁰)² / (5×10¹⁵) = 5 × 10⁵ cm⁻³.",
+        "hi": "द्रव्य-अनुपाती नियम n_e n_h = n_i² से n_h = 5 × 10⁵ cm⁻³ प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "By mass-action law n_e n_h = n_i², n_h = (5×10¹⁰)² / (5×10¹⁵) = 5 × 10⁵ cm⁻³."
+        ],
+        "hi": [
+          "द्रव्य-अनुपाती नियम n_e n_h = n_i² से n_h = 5 × 10⁵ cm⁻³ प्राप्त होता है।"
+        ]
+      }
+    },
+    "physics-semiconductor-electronics_Q233": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Current I = (V_s − V_k)/R = (6 − 0.6)/200 = 27 mA.",
+        "hi": "अग्र धारा I = (6 − 0.6)/200 = 27 mA।"
+      },
+      "steps": {
+        "en": [
+          "Current I = (V_s − V_k)/R = (6 − 0.6)/200 = 27 mA."
+        ],
+        "hi": [
+          "अग्र धारा I = (6 − 0.6)/200 = 27 mA।"
+        ]
+      }
+    },
+    "physics-semiconductor-electronics_Q234": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "A full-wave rectifier inverts both half-cycles, doubling the ripple frequency to 2 × 145 = 290 Hz.",
+        "hi": "पूर्ण-तरंग दिष्टकारी दोनों अर्ध-चक्रों को दिष्ट करता है, अतः ऊर्मिका आवृत्ति 2 × 145 = 290 Hz होती है।"
+      },
+      "steps": {
+        "en": [
+          "A full-wave rectifier inverts both half-cycles, doubling the ripple frequency to 2 × 145 = 290 Hz."
+        ],
+        "hi": [
+          "पूर्ण-तरंग दिष्टकारी दोनों अर्ध-चक्रों को दिष्ट करता है, अतः ऊर्मिका आवृत्ति 2 × 145 = 290 Hz होती है।"
+        ]
+      }
+    },
+    "physics-semiconductor-electronics_Q235": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Series current I_s = (26−12)/100 = 140 mA; by KCL, I_Z = I_s − I_L = 140 − 30 = 110 mA.",
+        "hi": "श्रेणी धारा I_s = 140 mA, अतः किरचॉफ नियम से I_Z = 140 − 30 = 110 mA।"
+      },
+      "steps": {
+        "en": [
+          "Series current I_s = (26−12)/100 = 140 mA; by KCL, I_Z = I_s − I_L = 140 − 30 = 110 mA."
+        ],
+        "hi": [
+          "श्रेणी धारा I_s = 140 mA, अतः किरचॉफ नियम से I_Z = 140 − 30 = 110 mA।"
+        ]
+      }
+    },
+    "physics-semiconductor-electronics_Q236": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Using β = α/(1 − α) = (114/115) / (1/115) = 114.",
+        "hi": "β = α/(1 − α) से β = 114 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Using β = α/(1 − α) = (114/115) / (1/115) = 114."
+        ],
+        "hi": [
+          "β = α/(1 − α) से β = 114 प्राप्त होता है।"
+        ]
+      }
+    },
+    "physics-semiconductor-electronics_Q237": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Voltage gain |A_v| = β(R_L/R_in) = 90 × (8/4) = 180.",
+        "hi": "वोल्टता लाभ |A_v| = β(R_L/R_in) = 180।"
+      },
+      "steps": {
+        "en": [
+          "Voltage gain |A_v| = β(R_L/R_in) = 90 × (8/4) = 180."
+        ],
+        "hi": [
+          "वोल्टता लाभ |A_v| = β(R_L/R_in) = 180।"
+        ]
+      }
+    },
+    "physics-semiconductor-electronics_Q238": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Substituting A = 1, B = 1 into Y = (A + B)' · B yields Y = 0.",
+        "hi": "A = 1, B = 1 रखने पर Y = (A + B)' · B से Y = 0 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Substituting A = 1, B = 1 into Y = (A + B)' · B yields Y = 0."
+        ],
+        "hi": [
+          "A = 1, B = 1 रखने पर Y = (A + B)' · B से Y = 0 प्राप्त होता है।"
+        ]
+      }
+    },
+    "physics-semiconductor-electronics_Q239": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Neglecting holes, σ ≈ n_e e μ_e = (4×10²⁰)(1.6×10⁻¹⁹)(0.5) = 32.0 S/m.",
+        "hi": "चालकता σ ≈ n_e e μ_e = 32.0 S/m।"
+      },
+      "steps": {
+        "en": [
+          "Neglecting holes, σ ≈ n_e e μ_e = (4×10²⁰)(1.6×10⁻¹⁹)(0.5) = 32.0 S/m."
+        ],
+        "hi": [
+          "चालकता σ ≈ n_e e μ_e = 32.0 S/m।"
+        ]
+      }
+    },
+    "physics-semiconductor-electronics_Q240": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Average field E = V_b/d = 0.9 V / 10⁻⁶ m = 900 kV/m.",
+        "hi": "औसत क्षेत्र E = V_b/d = 900 kV/m।"
+      },
+      "steps": {
+        "en": [
+          "Average field E = V_b/d = 0.9 V / 10⁻⁶ m = 900 kV/m."
+        ],
+        "hi": [
+          "औसत क्षेत्र E = V_b/d = 900 kV/m।"
+        ]
+      }
+    },
+    "physics-semiconductor-electronics_Q241": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "By transistor KCL, I_E = I_C + I_B = 48 mA + 0.30 mA = 48.30 mA.",
+        "hi": "I_E = I_C + I_B = 48 + 0.30 = 48.30 mA।"
+      },
+      "steps": {
+        "en": [
+          "By transistor KCL, I_E = I_C + I_B = 48 mA + 0.30 mA = 48.30 mA."
+        ],
+        "hi": [
+          "I_E = I_C + I_B = 48 + 0.30 = 48.30 mA।"
+        ]
+      }
+    },
+    "physics-semiconductor-electronics_Q242": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Zener power dissipation P_Z = V_Z I_Z = 6 × 50 mA = 300 mW.",
+        "hi": "जेनर शक्ति क्षय P_Z = V_Z I_Z = 300 mW।"
+      },
+      "steps": {
+        "en": [
+          "Zener power dissipation P_Z = V_Z I_Z = 6 × 50 mA = 300 mW."
+        ],
+        "hi": [
+          "जेनर शक्ति क्षय P_Z = V_Z I_Z = 300 mW।"
+        ]
+      }
+    },
+    "physics-semiconductor-electronics_Q243": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "By mass-action law n_e n_h = n_i², n_h = (2×10¹⁰)² / (2×10¹⁵) = 2 × 10⁵ cm⁻³.",
+        "hi": "द्रव्य-अनुपाती नियम n_e n_h = n_i² से n_h = 2 × 10⁵ cm⁻³ प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "By mass-action law n_e n_h = n_i², n_h = (2×10¹⁰)² / (2×10¹⁵) = 2 × 10⁵ cm⁻³."
+        ],
+        "hi": [
+          "द्रव्य-अनुपाती नियम n_e n_h = n_i² से n_h = 2 × 10⁵ cm⁻³ प्राप्त होता है।"
+        ]
+      }
+    },
+    "physics-semiconductor-electronics_Q244": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Current I = (V_s − V_k)/R = (7 − 0.6)/200 = 32 mA.",
+        "hi": "अग्र धारा I = (7 − 0.6)/200 = 32 mA।"
+      },
+      "steps": {
+        "en": [
+          "Current I = (V_s − V_k)/R = (7 − 0.6)/200 = 32 mA."
+        ],
+        "hi": [
+          "अग्र धारा I = (7 − 0.6)/200 = 32 mA।"
+        ]
+      }
+    },
+    "physics-semiconductor-electronics_Q245": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "A full-wave rectifier inverts both half-cycles, doubling the ripple frequency to 2 × 150 = 300 Hz.",
+        "hi": "पूर्ण-तरंग दिष्टकारी दोनों अर्ध-चक्रों को दिष्ट करता है, अतः ऊर्मिका आवृत्ति 2 × 150 = 300 Hz होती है।"
+      },
+      "steps": {
+        "en": [
+          "A full-wave rectifier inverts both half-cycles, doubling the ripple frequency to 2 × 150 = 300 Hz."
+        ],
+        "hi": [
+          "पूर्ण-तरंग दिष्टकारी दोनों अर्ध-चक्रों को दिष्ट करता है, अतः ऊर्मिका आवृत्ति 2 × 150 = 300 Hz होती है।"
+        ]
+      }
+    },
+    "physics-semiconductor-electronics_Q246": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Series current I_s = (22−6)/100 = 160 mA; by KCL, I_Z = I_s − I_L = 160 − 40 = 120 mA.",
+        "hi": "श्रेणी धारा I_s = 160 mA, अतः किरचॉफ नियम से I_Z = 160 − 40 = 120 mA।"
+      },
+      "steps": {
+        "en": [
+          "Series current I_s = (22−6)/100 = 160 mA; by KCL, I_Z = I_s − I_L = 160 − 40 = 120 mA."
+        ],
+        "hi": [
+          "श्रेणी धारा I_s = 160 mA, अतः किरचॉफ नियम से I_Z = 160 − 40 = 120 mA।"
+        ]
+      }
+    },
+    "physics-semiconductor-electronics_Q247": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Using β = α/(1 − α) = (119/120) / (1/120) = 119.",
+        "hi": "β = α/(1 − α) से β = 119 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Using β = α/(1 − α) = (119/120) / (1/120) = 119."
+        ],
+        "hi": [
+          "β = α/(1 − α) से β = 119 प्राप्त होता है।"
+        ]
+      }
+    },
+    "physics-semiconductor-electronics_Q248": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Voltage gain |A_v| = β(R_L/R_in) = 50 × (10/5) = 100.",
+        "hi": "वोल्टता लाभ |A_v| = β(R_L/R_in) = 100।"
+      },
+      "steps": {
+        "en": [
+          "Voltage gain |A_v| = β(R_L/R_in) = 50 × (10/5) = 100."
+        ],
+        "hi": [
+          "वोल्टता लाभ |A_v| = β(R_L/R_in) = 100।"
+        ]
+      }
+    },
+    "physics-semiconductor-electronics_Q249": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Substituting A = 0, B = 0 into Y = A ⊕ (A · B) yields Y = 0.",
+        "hi": "A = 0, B = 0 रखने पर Y = A ⊕ (A · B) से Y = 0 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Substituting A = 0, B = 0 into Y = A ⊕ (A · B) yields Y = 0."
+        ],
+        "hi": [
+          "A = 0, B = 0 रखने पर Y = A ⊕ (A · B) से Y = 0 प्राप्त होता है।"
+        ]
+      }
+    },
+    "physics-semiconductor-electronics_Q250": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Neglecting holes, σ ≈ n_e e μ_e = (5×10²⁰)(1.6×10⁻¹⁹)(0.1) = 8.0 S/m.",
+        "hi": "चालकता σ ≈ n_e e μ_e = 8.0 S/m।"
+      },
+      "steps": {
+        "en": [
+          "Neglecting holes, σ ≈ n_e e μ_e = (5×10²⁰)(1.6×10⁻¹⁹)(0.1) = 8.0 S/m."
+        ],
+        "hi": [
+          "चालकता σ ≈ n_e e μ_e = 8.0 S/m।"
+        ]
+      }
+    },
+    "physics-semiconductor-electronics_Q251": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Average field E = V_b/d = 0.5 V / 10⁻⁶ m = 500 kV/m.",
+        "hi": "औसत क्षेत्र E = V_b/d = 500 kV/m।"
+      },
+      "steps": {
+        "en": [
+          "Average field E = V_b/d = 0.5 V / 10⁻⁶ m = 500 kV/m."
+        ],
+        "hi": [
+          "औसत क्षेत्र E = V_b/d = 500 kV/m।"
+        ]
+      }
+    },
+    "physics-semiconductor-electronics_Q252": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "By transistor KCL, I_E = I_C + I_B = 50 mA + 0.10 mA = 50.10 mA.",
+        "hi": "I_E = I_C + I_B = 50 + 0.10 = 50.10 mA।"
+      },
+      "steps": {
+        "en": [
+          "By transistor KCL, I_E = I_C + I_B = 50 mA + 0.10 mA = 50.10 mA."
+        ],
+        "hi": [
+          "I_E = I_C + I_B = 50 + 0.10 = 50.10 mA।"
+        ]
+      }
+    },
+    "physics-semiconductor-electronics_Q253": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Zener power dissipation P_Z = V_Z I_Z = 7 × 50 mA = 350 mW.",
+        "hi": "जेनर शक्ति क्षय P_Z = V_Z I_Z = 350 mW।"
+      },
+      "steps": {
+        "en": [
+          "Zener power dissipation P_Z = V_Z I_Z = 7 × 50 mA = 350 mW."
+        ],
+        "hi": [
+          "जेनर शक्ति क्षय P_Z = V_Z I_Z = 350 mW।"
+        ]
+      }
+    },
+    "physics-semiconductor-electronics_Q254": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "By mass-action law n_e n_h = n_i², n_h = (3×10¹⁰)² / (3×10¹⁵) = 3 × 10⁵ cm⁻³.",
+        "hi": "द्रव्य-अनुपाती नियम n_e n_h = n_i² से n_h = 3 × 10⁵ cm⁻³ प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "By mass-action law n_e n_h = n_i², n_h = (3×10¹⁰)² / (3×10¹⁵) = 3 × 10⁵ cm⁻³."
+        ],
+        "hi": [
+          "द्रव्य-अनुपाती नियम n_e n_h = n_i² से n_h = 3 × 10⁵ cm⁻³ प्राप्त होता है।"
+        ]
+      }
+    },
+    "physics-semiconductor-electronics_Q255": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Current I = (V_s − V_k)/R = (8 − 0.6)/200 = 37 mA.",
+        "hi": "अग्र धारा I = (8 − 0.6)/200 = 37 mA।"
+      },
+      "steps": {
+        "en": [
+          "Current I = (V_s − V_k)/R = (8 − 0.6)/200 = 37 mA."
+        ],
+        "hi": [
+          "अग्र धारा I = (8 − 0.6)/200 = 37 mA।"
+        ]
+      }
+    },
+    "physics-semiconductor-electronics_Q256": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "A full-wave rectifier inverts both half-cycles, doubling the ripple frequency to 2 × 155 = 310 Hz.",
+        "hi": "पूर्ण-तरंग दिष्टकारी दोनों अर्ध-चक्रों को दिष्ट करता है, अतः ऊर्मिका आवृत्ति 2 × 155 = 310 Hz होती है।"
+      },
+      "steps": {
+        "en": [
+          "A full-wave rectifier inverts both half-cycles, doubling the ripple frequency to 2 × 155 = 310 Hz."
+        ],
+        "hi": [
+          "पूर्ण-तरंग दिष्टकारी दोनों अर्ध-चक्रों को दिष्ट करता है, अतः ऊर्मिका आवृत्ति 2 × 155 = 310 Hz होती है।"
+        ]
+      }
+    },
+    "physics-semiconductor-electronics_Q257": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Series current I_s = (24−8)/100 = 160 mA; by KCL, I_Z = I_s − I_L = 160 − 20 = 140 mA.",
+        "hi": "श्रेणी धारा I_s = 160 mA, अतः किरचॉफ नियम से I_Z = 160 − 20 = 140 mA।"
+      },
+      "steps": {
+        "en": [
+          "Series current I_s = (24−8)/100 = 160 mA; by KCL, I_Z = I_s − I_L = 160 − 20 = 140 mA."
+        ],
+        "hi": [
+          "श्रेणी धारा I_s = 160 mA, अतः किरचॉफ नियम से I_Z = 160 − 20 = 140 mA।"
+        ]
+      }
+    },
+    "physics-semiconductor-electronics_Q258": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Using β = α/(1 − α) = (124/125) / (1/125) = 124.",
+        "hi": "β = α/(1 − α) से β = 124 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Using β = α/(1 − α) = (124/125) / (1/125) = 124."
+        ],
+        "hi": [
+          "β = α/(1 − α) से β = 124 प्राप्त होता है।"
+        ]
+      }
+    },
+    "physics-semiconductor-electronics_Q259": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Voltage gain |A_v| = β(R_L/R_in) = 60 × (10/5) = 120.",
+        "hi": "वोल्टता लाभ |A_v| = β(R_L/R_in) = 120।"
+      },
+      "steps": {
+        "en": [
+          "Voltage gain |A_v| = β(R_L/R_in) = 60 × (10/5) = 120."
+        ],
+        "hi": [
+          "वोल्टता लाभ |A_v| = β(R_L/R_in) = 120।"
+        ]
+      }
+    },
+    "physics-semiconductor-electronics_Q260": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Substituting A = 1, B = 0 into Y = (A · B)' + A' yields Y = 1.",
+        "hi": "A = 1, B = 0 रखने पर Y = (A · B)' + A' से Y = 1 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Substituting A = 1, B = 0 into Y = (A · B)' + A' yields Y = 1."
+        ],
+        "hi": [
+          "A = 1, B = 0 रखने पर Y = (A · B)' + A' से Y = 1 प्राप्त होता है।"
+        ]
+      }
+    },
+    "physics-semiconductor-electronics_Q261": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Neglecting holes, σ ≈ n_e e μ_e = (5×10²⁰)(1.6×10⁻¹⁹)(0.2) = 16.0 S/m.",
+        "hi": "चालकता σ ≈ n_e e μ_e = 16.0 S/m।"
+      },
+      "steps": {
+        "en": [
+          "Neglecting holes, σ ≈ n_e e μ_e = (5×10²⁰)(1.6×10⁻¹⁹)(0.2) = 16.0 S/m."
+        ],
+        "hi": [
+          "चालकता σ ≈ n_e e μ_e = 16.0 S/m।"
+        ]
+      }
+    },
+    "physics-semiconductor-electronics_Q262": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Average field E = V_b/d = 0.6 V / 10⁻⁶ m = 600 kV/m.",
+        "hi": "औसत क्षेत्र E = V_b/d = 600 kV/m।"
+      },
+      "steps": {
+        "en": [
+          "Average field E = V_b/d = 0.6 V / 10⁻⁶ m = 600 kV/m."
+        ],
+        "hi": [
+          "औसत क्षेत्र E = V_b/d = 600 kV/m।"
+        ]
+      }
+    },
+    "physics-semiconductor-electronics_Q263": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "By transistor KCL, I_E = I_C + I_B = 52 mA + 0.15 mA = 52.15 mA.",
+        "hi": "I_E = I_C + I_B = 52 + 0.15 = 52.15 mA।"
+      },
+      "steps": {
+        "en": [
+          "By transistor KCL, I_E = I_C + I_B = 52 mA + 0.15 mA = 52.15 mA."
+        ],
+        "hi": [
+          "I_E = I_C + I_B = 52 + 0.15 = 52.15 mA।"
+        ]
+      }
+    },
+    "physics-semiconductor-electronics_Q264": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Zener power dissipation P_Z = V_Z I_Z = 8 × 50 mA = 400 mW.",
+        "hi": "जेनर शक्ति क्षय P_Z = V_Z I_Z = 400 mW।"
+      },
+      "steps": {
+        "en": [
+          "Zener power dissipation P_Z = V_Z I_Z = 8 × 50 mA = 400 mW."
+        ],
+        "hi": [
+          "जेनर शक्ति क्षय P_Z = V_Z I_Z = 400 mW।"
+        ]
+      }
+    },
+    "physics-semiconductor-electronics_Q265": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "In reverse breakdown, a Zener diode maintains a nearly constant voltage V_Z across its terminals over a wide range of reverse currents.",
+        "hi": "पश्च भंजन क्षेत्र में ज़ेनर डायोड धारा में बड़े परिवर्तन के बावजूद अपने सिरों पर लगभग नियत वोल्टता V_Z बनाए रखता है।"
+      },
+      "steps": {
+        "en": [
+          "In reverse breakdown, a Zener diode maintains a nearly constant voltage V_Z across its terminals over a wide range of reverse currents."
+        ],
+        "hi": [
+          "पश्च भंजन क्षेत्र में ज़ेनर डायोड धारा में बड़े परिवर्तन के बावजूद अपने सिरों पर लगभग नियत वोल्टता V_Z बनाए रखता है।"
+        ]
+      }
+    },
+    "physics-semiconductor-electronics_Q266": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Current I = (V_s − V_k)/R = (9 − 0.6)/200 = 42 mA.",
+        "hi": "अग्र धारा I = (9 − 0.6)/200 = 42 mA।"
+      },
+      "steps": {
+        "en": [
+          "Current I = (V_s − V_k)/R = (9 − 0.6)/200 = 42 mA."
+        ],
+        "hi": [
+          "अग्र धारा I = (9 − 0.6)/200 = 42 mA।"
+        ]
+      }
+    },
+    "physics-semiconductor-electronics_Q267": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "A full-wave rectifier inverts both half-cycles, doubling the ripple frequency to 2 × 160 = 320 Hz.",
+        "hi": "पूर्ण-तरंग दिष्टकारी दोनों अर्ध-चक्रों को दिष्ट करता है, अतः ऊर्मिका आवृत्ति 2 × 160 = 320 Hz होती है।"
+      },
+      "steps": {
+        "en": [
+          "A full-wave rectifier inverts both half-cycles, doubling the ripple frequency to 2 × 160 = 320 Hz."
+        ],
+        "hi": [
+          "पूर्ण-तरंग दिष्टकारी दोनों अर्ध-चक्रों को दिष्ट करता है, अतः ऊर्मिका आवृत्ति 2 × 160 = 320 Hz होती है।"
+        ]
+      }
+    },
+    "physics-semiconductor-electronics_Q268": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Series current I_s = (26−10)/100 = 160 mA; by KCL, I_Z = I_s − I_L = 160 − 30 = 130 mA.",
+        "hi": "श्रेणी धारा I_s = 160 mA, अतः किरचॉफ नियम से I_Z = 160 − 30 = 130 mA।"
+      },
+      "steps": {
+        "en": [
+          "Series current I_s = (26−10)/100 = 160 mA; by KCL, I_Z = I_s − I_L = 160 − 30 = 130 mA."
+        ],
+        "hi": [
+          "श्रेणी धारा I_s = 160 mA, अतः किरचॉफ नियम से I_Z = 160 − 30 = 130 mA।"
+        ]
+      }
+    },
+    "physics-semiconductor-electronics_Q269": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Using β = α/(1 − α) = (129/130) / (1/130) = 129.",
+        "hi": "β = α/(1 − α) से β = 129 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Using β = α/(1 − α) = (129/130) / (1/130) = 129."
+        ],
+        "hi": [
+          "β = α/(1 − α) से β = 129 प्राप्त होता है।"
+        ]
+      }
+    },
+    "physics-semiconductor-electronics_Q270": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Voltage gain |A_v| = β(R_L/R_in) = 70 × (10/5) = 140.",
+        "hi": "वोल्टता लाभ |A_v| = β(R_L/R_in) = 140।"
+      },
+      "steps": {
+        "en": [
+          "Voltage gain |A_v| = β(R_L/R_in) = 70 × (10/5) = 140."
+        ],
+        "hi": [
+          "वोल्टता लाभ |A_v| = β(R_L/R_in) = 140।"
+        ]
+      }
+    },
+    "physics-semiconductor-electronics_Q271": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Substituting A = 0, B = 1 into Y = (A + B)' · B yields Y = 0.",
+        "hi": "A = 0, B = 1 रखने पर Y = (A + B)' · B से Y = 0 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Substituting A = 0, B = 1 into Y = (A + B)' · B yields Y = 0."
+        ],
+        "hi": [
+          "A = 0, B = 1 रखने पर Y = (A + B)' · B से Y = 0 प्राप्त होता है।"
+        ]
+      }
+    },
+    "physics-semiconductor-electronics_Q272": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Neglecting holes, σ ≈ n_e e μ_e = (5×10²⁰)(1.6×10⁻¹⁹)(0.3) = 24.0 S/m.",
+        "hi": "चालकता σ ≈ n_e e μ_e = 24.0 S/m।"
+      },
+      "steps": {
+        "en": [
+          "Neglecting holes, σ ≈ n_e e μ_e = (5×10²⁰)(1.6×10⁻¹⁹)(0.3) = 24.0 S/m."
+        ],
+        "hi": [
+          "चालकता σ ≈ n_e e μ_e = 24.0 S/m।"
+        ]
+      }
+    },
+    "physics-semiconductor-electronics_Q273": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Average field E = V_b/d = 0.7 V / 10⁻⁶ m = 700 kV/m.",
+        "hi": "औसत क्षेत्र E = V_b/d = 700 kV/m।"
+      },
+      "steps": {
+        "en": [
+          "Average field E = V_b/d = 0.7 V / 10⁻⁶ m = 700 kV/m."
+        ],
+        "hi": [
+          "औसत क्षेत्र E = V_b/d = 700 kV/m।"
+        ]
+      }
+    },
+    "physics-semiconductor-electronics_Q274": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "By transistor KCL, I_E = I_C + I_B = 54 mA + 0.20 mA = 54.20 mA.",
+        "hi": "I_E = I_C + I_B = 54 + 0.20 = 54.20 mA।"
+      },
+      "steps": {
+        "en": [
+          "By transistor KCL, I_E = I_C + I_B = 54 mA + 0.20 mA = 54.20 mA."
+        ],
+        "hi": [
+          "I_E = I_C + I_B = 54 + 0.20 = 54.20 mA।"
+        ]
+      }
+    },
+    "physics-semiconductor-electronics_Q275": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Zener power dissipation P_Z = V_Z I_Z = 9 × 50 mA = 450 mW.",
+        "hi": "जेनर शक्ति क्षय P_Z = V_Z I_Z = 450 mW।"
+      },
+      "steps": {
+        "en": [
+          "Zener power dissipation P_Z = V_Z I_Z = 9 × 50 mA = 450 mW."
+        ],
+        "hi": [
+          "जेनर शक्ति क्षय P_Z = V_Z I_Z = 450 mW।"
+        ]
+      }
+    },
+    "physics-semiconductor-electronics_Q276": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "By mass-action law n_e n_h = n_i², n_h = (5×10¹⁰)² / (5×10¹⁵) = 5 × 10⁵ cm⁻³.",
+        "hi": "द्रव्य-अनुपाती नियम n_e n_h = n_i² से n_h = 5 × 10⁵ cm⁻³ प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "By mass-action law n_e n_h = n_i², n_h = (5×10¹⁰)² / (5×10¹⁵) = 5 × 10⁵ cm⁻³."
+        ],
+        "hi": [
+          "द्रव्य-अनुपाती नियम n_e n_h = n_i² से n_h = 5 × 10⁵ cm⁻³ प्राप्त होता है।"
+        ]
+      }
+    },
+    "physics-semiconductor-electronics_Q277": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Current I = (V_s − V_k)/R = (10 − 0.6)/200 = 47 mA.",
+        "hi": "अग्र धारा I = (10 − 0.6)/200 = 47 mA।"
+      },
+      "steps": {
+        "en": [
+          "Current I = (V_s − V_k)/R = (10 − 0.6)/200 = 47 mA."
+        ],
+        "hi": [
+          "अग्र धारा I = (10 − 0.6)/200 = 47 mA।"
+        ]
+      }
+    },
+    "physics-semiconductor-electronics_Q278": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "A full-wave rectifier inverts both half-cycles, doubling the ripple frequency to 2 × 165 = 330 Hz.",
+        "hi": "पूर्ण-तरंग दिष्टकारी दोनों अर्ध-चक्रों को दिष्ट करता है, अतः ऊर्मिका आवृत्ति 2 × 165 = 330 Hz होती है।"
+      },
+      "steps": {
+        "en": [
+          "A full-wave rectifier inverts both half-cycles, doubling the ripple frequency to 2 × 165 = 330 Hz."
+        ],
+        "hi": [
+          "पूर्ण-तरंग दिष्टकारी दोनों अर्ध-चक्रों को दिष्ट करता है, अतः ऊर्मिका आवृत्ति 2 × 165 = 330 Hz होती है।"
+        ]
+      }
+    },
+    "physics-semiconductor-electronics_Q279": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Series current I_s = (28−12)/100 = 160 mA; by KCL, I_Z = I_s − I_L = 160 − 40 = 120 mA.",
+        "hi": "श्रेणी धारा I_s = 160 mA, अतः किरचॉफ नियम से I_Z = 160 − 40 = 120 mA।"
+      },
+      "steps": {
+        "en": [
+          "Series current I_s = (28−12)/100 = 160 mA; by KCL, I_Z = I_s − I_L = 160 − 40 = 120 mA."
+        ],
+        "hi": [
+          "श्रेणी धारा I_s = 160 mA, अतः किरचॉफ नियम से I_Z = 160 − 40 = 120 mA।"
+        ]
+      }
+    },
+    "physics-semiconductor-electronics_Q280": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Using β = α/(1 − α) = (134/135) / (1/135) = 134.",
+        "hi": "β = α/(1 − α) से β = 134 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Using β = α/(1 − α) = (134/135) / (1/135) = 134."
+        ],
+        "hi": [
+          "β = α/(1 − α) से β = 134 प्राप्त होता है।"
+        ]
+      }
+    },
+    "physics-semiconductor-electronics_Q281": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Voltage gain |A_v| = β(R_L/R_in) = 80 × (10/5) = 160.",
+        "hi": "वोल्टता लाभ |A_v| = β(R_L/R_in) = 160।"
+      },
+      "steps": {
+        "en": [
+          "Voltage gain |A_v| = β(R_L/R_in) = 80 × (10/5) = 160."
+        ],
+        "hi": [
+          "वोल्टता लाभ |A_v| = β(R_L/R_in) = 160।"
+        ]
+      }
+    },
+    "physics-semiconductor-electronics_Q282": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Substituting A = 1, B = 1 into Y = A ⊕ (A · B) yields Y = 0.",
+        "hi": "A = 1, B = 1 रखने पर Y = A ⊕ (A · B) से Y = 0 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Substituting A = 1, B = 1 into Y = A ⊕ (A · B) yields Y = 0."
+        ],
+        "hi": [
+          "A = 1, B = 1 रखने पर Y = A ⊕ (A · B) से Y = 0 प्राप्त होता है।"
+        ]
+      }
+    },
+    "physics-semiconductor-electronics_Q283": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Neglecting holes, σ ≈ n_e e μ_e = (5×10²⁰)(1.6×10⁻¹⁹)(0.4) = 32.0 S/m.",
+        "hi": "चालकता σ ≈ n_e e μ_e = 32.0 S/m।"
+      },
+      "steps": {
+        "en": [
+          "Neglecting holes, σ ≈ n_e e μ_e = (5×10²⁰)(1.6×10⁻¹⁹)(0.4) = 32.0 S/m."
+        ],
+        "hi": [
+          "चालकता σ ≈ n_e e μ_e = 32.0 S/m।"
+        ]
+      }
+    },
+    "physics-semiconductor-electronics_Q284": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Average field E = V_b/d = 0.8 V / 10⁻⁶ m = 800 kV/m.",
+        "hi": "औसत क्षेत्र E = V_b/d = 800 kV/m।"
+      },
+      "steps": {
+        "en": [
+          "Average field E = V_b/d = 0.8 V / 10⁻⁶ m = 800 kV/m."
+        ],
+        "hi": [
+          "औसत क्षेत्र E = V_b/d = 800 kV/m।"
+        ]
+      }
+    },
+    "physics-semiconductor-electronics_Q285": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "By transistor KCL, I_E = I_C + I_B = 56 mA + 0.25 mA = 56.25 mA.",
+        "hi": "I_E = I_C + I_B = 56 + 0.25 = 56.25 mA।"
+      },
+      "steps": {
+        "en": [
+          "By transistor KCL, I_E = I_C + I_B = 56 mA + 0.25 mA = 56.25 mA."
+        ],
+        "hi": [
+          "I_E = I_C + I_B = 56 + 0.25 = 56.25 mA।"
+        ]
+      }
+    },
+    "physics-semiconductor-electronics_Q286": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Zener power dissipation P_Z = V_Z I_Z = 10 × 50 mA = 500 mW.",
+        "hi": "जेनर शक्ति क्षय P_Z = V_Z I_Z = 500 mW।"
+      },
+      "steps": {
+        "en": [
+          "Zener power dissipation P_Z = V_Z I_Z = 10 × 50 mA = 500 mW."
+        ],
+        "hi": [
+          "जेनर शक्ति क्षय P_Z = V_Z I_Z = 500 mW।"
+        ]
+      }
+    },
+    "physics-semiconductor-electronics_Q287": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Transconductance g_m = β/r_π = 40/(1 kΩ) = 40 mS.",
+        "hi": "अन्योन्य चालकता g_m = β/r_π = 40 mS।"
+      },
+      "steps": {
+        "en": [
+          "Transconductance g_m = β/r_π = 40/(1 kΩ) = 40 mS."
+        ],
+        "hi": [
+          "अन्योन्य चालकता g_m = β/r_π = 40 mS।"
+        ]
+      }
+    },
+    "physics-semiconductor-electronics_Q288": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "R_B = (V_CC − V_BE)/I_B = (6.6 − 0.6) / (100×10⁻⁶) = 60 kΩ.",
+        "hi": "R_B = (6.6 − 0.6)/I_B = 60 kΩ।"
+      },
+      "steps": {
+        "en": [
+          "R_B = (V_CC − V_BE)/I_B = (6.6 − 0.6) / (100×10⁻⁶) = 60 kΩ."
+        ],
+        "hi": [
+          "R_B = (6.6 − 0.6)/I_B = 60 kΩ।"
+        ]
+      }
+    },
+    "physics-semiconductor-electronics_Q289": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Transconductance g_m = β/r_π = 60/(1 kΩ) = 60 mS.",
+        "hi": "अन्योन्य चालकता g_m = β/r_π = 60 mS।"
+      },
+      "steps": {
+        "en": [
+          "Transconductance g_m = β/r_π = 60/(1 kΩ) = 60 mS."
+        ],
+        "hi": [
+          "अन्योन्य चालकता g_m = β/r_π = 60 mS।"
+        ]
+      }
+    },
+    "physics-semiconductor-electronics_Q290": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "R_B = (V_CC − V_BE)/I_B = (9.6 − 0.6) / (100×10⁻⁶) = 90 kΩ.",
+        "hi": "R_B = (9.6 − 0.6)/I_B = 90 kΩ।"
+      },
+      "steps": {
+        "en": [
+          "R_B = (V_CC − V_BE)/I_B = (9.6 − 0.6) / (100×10⁻⁶) = 90 kΩ."
+        ],
+        "hi": [
+          "R_B = (9.6 − 0.6)/I_B = 90 kΩ।"
+        ]
+      }
+    },
+    "physics-semiconductor-electronics_Q291": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Transconductance g_m = β/r_π = 80/(1 kΩ) = 80 mS.",
+        "hi": "अन्योन्य चालकता g_m = β/r_π = 80 mS।"
+      },
+      "steps": {
+        "en": [
+          "Transconductance g_m = β/r_π = 80/(1 kΩ) = 80 mS."
+        ],
+        "hi": [
+          "अन्योन्य चालकता g_m = β/r_π = 80 mS।"
+        ]
+      }
+    },
+    "physics-semiconductor-electronics_Q292": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "R_B = (V_CC − V_BE)/I_B = (12.6 − 0.6) / (100×10⁻⁶) = 120 kΩ.",
+        "hi": "R_B = (12.6 − 0.6)/I_B = 120 kΩ।"
+      },
+      "steps": {
+        "en": [
+          "R_B = (V_CC − V_BE)/I_B = (12.6 − 0.6) / (100×10⁻⁶) = 120 kΩ."
+        ],
+        "hi": [
+          "R_B = (12.6 − 0.6)/I_B = 120 kΩ।"
+        ]
+      }
+    },
+    "physics-semiconductor-electronics_Q293": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Transconductance g_m = β/r_π = 100/(1 kΩ) = 100 mS.",
+        "hi": "अन्योन्य चालकता g_m = β/r_π = 100 mS।"
+      },
+      "steps": {
+        "en": [
+          "Transconductance g_m = β/r_π = 100/(1 kΩ) = 100 mS."
+        ],
+        "hi": [
+          "अन्योन्य चालकता g_m = β/r_π = 100 mS।"
+        ]
+      }
+    },
+    "physics-semiconductor-electronics_Q294": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "R_B = (V_CC − V_BE)/I_B = (15.6 − 0.6) / (100×10⁻⁶) = 150 kΩ.",
+        "hi": "R_B = (15.6 − 0.6)/I_B = 150 kΩ।"
+      },
+      "steps": {
+        "en": [
+          "R_B = (V_CC − V_BE)/I_B = (15.6 − 0.6) / (100×10⁻⁶) = 150 kΩ."
+        ],
+        "hi": [
+          "R_B = (15.6 − 0.6)/I_B = 150 kΩ।"
+        ]
+      }
+    },
+    "physics-semiconductor-electronics_Q295": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Transconductance g_m = β/r_π = 120/(1 kΩ) = 120 mS.",
+        "hi": "अन्योन्य चालकता g_m = β/r_π = 120 mS।"
+      },
+      "steps": {
+        "en": [
+          "Transconductance g_m = β/r_π = 120/(1 kΩ) = 120 mS."
+        ],
+        "hi": [
+          "अन्योन्य चालकता g_m = β/r_π = 120 mS।"
+        ]
+      }
+    },
+    "physics-semiconductor-electronics_Q296": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "R_B = (V_CC − V_BE)/I_B = (18.6 − 0.6) / (100×10⁻⁶) = 180 kΩ.",
+        "hi": "R_B = (18.6 − 0.6)/I_B = 180 kΩ।"
+      },
+      "steps": {
+        "en": [
+          "R_B = (V_CC − V_BE)/I_B = (18.6 − 0.6) / (100×10⁻⁶) = 180 kΩ."
+        ],
+        "hi": [
+          "R_B = (18.6 − 0.6)/I_B = 180 kΩ।"
+        ]
+      }
+    },
+    "physics-semiconductor-electronics_Q297": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Transconductance g_m = β/r_π = 40/(2 kΩ) = 20 mS.",
+        "hi": "अन्योन्य चालकता g_m = β/r_π = 20 mS।"
+      },
+      "steps": {
+        "en": [
+          "Transconductance g_m = β/r_π = 40/(2 kΩ) = 20 mS."
+        ],
+        "hi": [
+          "अन्योन्य चालकता g_m = β/r_π = 20 mS।"
+        ]
+      }
+    },
+    "physics-semiconductor-electronics_Q298": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "R_B = (V_CC − V_BE)/I_B = (6.6 − 0.6) / (200×10⁻⁶) = 30 kΩ.",
+        "hi": "R_B = (6.6 − 0.6)/I_B = 30 kΩ।"
+      },
+      "steps": {
+        "en": [
+          "R_B = (V_CC − V_BE)/I_B = (6.6 − 0.6) / (200×10⁻⁶) = 30 kΩ."
+        ],
+        "hi": [
+          "R_B = (6.6 − 0.6)/I_B = 30 kΩ।"
+        ]
+      }
+    },
+    "physics-semiconductor-electronics_Q299": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Transconductance g_m = β/r_π = 60/(2 kΩ) = 30 mS.",
+        "hi": "अन्योन्य चालकता g_m = β/r_π = 30 mS।"
+      },
+      "steps": {
+        "en": [
+          "Transconductance g_m = β/r_π = 60/(2 kΩ) = 30 mS."
+        ],
+        "hi": [
+          "अन्योन्य चालकता g_m = β/r_π = 30 mS।"
+        ]
+      }
+    },
+    "physics-semiconductor-electronics_Q300": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "R_B = (V_CC − V_BE)/I_B = (9.6 − 0.6) / (200×10⁻⁶) = 45 kΩ.",
+        "hi": "R_B = (9.6 − 0.6)/I_B = 45 kΩ।"
+      },
+      "steps": {
+        "en": [
+          "R_B = (V_CC − V_BE)/I_B = (9.6 − 0.6) / (200×10⁻⁶) = 45 kΩ."
+        ],
+        "hi": [
+          "R_B = (9.6 − 0.6)/I_B = 45 kΩ।"
+        ]
+      }
+    }
+  }
+};

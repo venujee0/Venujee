@@ -1,0 +1,20 @@
+(function(){
+'use strict';
+  if(window.VENU_TOPIC_3D)window.VENU_TOPIC_3D.register("d3_physics-magnetism-and-matter_s0",{"en":"3D · Bar magnet as a magnetic dipole; poles, axis, equatorial line and magnetic moment.","hi":"3D · विद्युत द्विध्रुव, अक्षीय/निरक्षीय क्षेत्र तथा बल-आघूर्ण","baseKind":"dipole3d","variant":"default"});
+  if(window.VENU_TOPIC_3D)window.VENU_TOPIC_3D.register("d3_physics-magnetism-and-matter_s1",{"en":"3D · Magnetic field lines; direction, continuity, density and closed-loop nature.","hi":"3D · विद्युत क्षेत्र, बल-रेखाएँ एवं सतत आवेश वितरण ($\\lambda, \\sigma, \\rho$)","baseKind":"dipole3d","variant":"default"});
+  if(window.VENU_TOPIC_3D)window.VENU_TOPIC_3D.register("d3_physics-magnetism-and-matter_s2",{"en":"3D · Bar magnet as an equivalent solenoid; qualitative equivalence.","hi":"3D · बायो-सावर्त नियम, ऐम्पियर परिपथीय नियम, परिनालिका एवं टोरॉइड","baseKind":"dipole3d","variant":"default"});
+  if(window.VENU_TOPIC_3D)window.VENU_TOPIC_3D.register("d3_physics-magnetism-and-matter_s3",{"en":"3D · Magnetic field due to a bar magnet on axial line (qualitative treatment as prescribed).","hi":"3D · विद्युत द्विध्रुव, अक्षीय/निरक्षीय क्षेत्र तथा बल-आघूर्ण","baseKind":"dipole3d","variant":"default"});
+  if(window.VENU_TOPIC_3D)window.VENU_TOPIC_3D.register("d3_physics-magnetism-and-matter_s4",{"en":"3D · Magnetic field due to a bar magnet on equatorial line (qualitative treatment as prescribed).","hi":"3D · विद्युत द्विध्रुव, अक्षीय/निरक्षीय क्षेत्र तथा बल-आघूर्ण","baseKind":"dipole3d","variant":"default"});
+  if(window.VENU_TOPIC_3D)window.VENU_TOPIC_3D.register("d3_physics-magnetism-and-matter_s5",{"en":"3D · Torque on a magnetic dipole in uniform magnetic field; orientation and equilibrium.","hi":"3D · विद्युत द्विध्रुव, अक्षीय/निरक्षीय क्षेत्र तथा बल-आघूर्ण","baseKind":"dipole3d","variant":"default"});
+  if(window.VENU_TOPIC_3D)window.VENU_TOPIC_3D.register("d3_physics-magnetism-and-matter_s6",{"en":"3D · Magnetic dipole moment of a current loop; comparison with bar magnet.","hi":"3D · विद्युत द्विध्रुव, अक्षीय/निरक्षीय क्षेत्र तथा बल-आघूर्ण","baseKind":"dipole3d","variant":"default"});
+  if(window.VENU_TOPIC_3D)window.VENU_TOPIC_3D.register("d3_physics-magnetism-and-matter_s7",{"en":"3D · Earth's magnetism: declination, inclination/dip and horizontal component (ISC/Advanced cross-reference; tag exact scope).","hi":"3D · चुंबकीय द्विध्रुव, प्रति-/अनु-/लौह-चुंबकीय पदार्थ एवं शैथिल्य","baseKind":"dipole3d","variant":"default"});
+  var ch=(window.VENU_CHAPTERS_DATA||[]).find(function(c){return c.id==="physics-magnetism-and-matter";});
+  if(ch&&ch.sections&&ch.sections[0])ch.sections[0].d3="d3_physics-magnetism-and-matter_s0";
+  if(ch&&ch.sections&&ch.sections[1])ch.sections[1].d3="d3_physics-magnetism-and-matter_s1";
+  if(ch&&ch.sections&&ch.sections[2])ch.sections[2].d3="d3_physics-magnetism-and-matter_s2";
+  if(ch&&ch.sections&&ch.sections[3])ch.sections[3].d3="d3_physics-magnetism-and-matter_s3";
+  if(ch&&ch.sections&&ch.sections[4])ch.sections[4].d3="d3_physics-magnetism-and-matter_s4";
+  if(ch&&ch.sections&&ch.sections[5])ch.sections[5].d3="d3_physics-magnetism-and-matter_s5";
+  if(ch&&ch.sections&&ch.sections[6])ch.sections[6].d3="d3_physics-magnetism-and-matter_s6";
+  if(ch&&ch.sections&&ch.sections[7])ch.sections[7].d3="d3_physics-magnetism-and-matter_s7";
+})();

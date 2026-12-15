@@ -1,1 +1,12391 @@
-(function(w){'use strict';w.VENU_CHAPTER_MOCK_BANKS=w.VENU_CHAPTER_MOCK_BANKS||{};w.VENU_CHAPTER_MOCK_BANKS["maths-probability"]={"questions": [{"id": "maths-probability_Q001", "difficulty": "medium", "question": {"en": "[JEE Adv] If |z − (-1 + -2i)| ≤ 2, maximum value of |z − (-3 + -2i)| is:", "hi": "[JEE Adv] यदि |z − (-1 + -2i)| ≤ 2 हो, तो |z − (-3 + -2i)| का अधिकतम मान है:"}, "options": [{"en": "0.0", "hi": "0.0"}, {"en": "7.0", "hi": "7.0"}, {"en": "4.0", "hi": "4.0"}, {"en": "2.0", "hi": "2.0"}]}, {"id": "maths-probability_Q002", "difficulty": "medium", "question": {"en": "[Olympiad] Find the remainder when 16^1290 is divided by prime 19:", "hi": "[ओलंपियाड] 16^1290 को अभाज्य 19 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "12", "hi": "12"}, {"en": "14", "hi": "14"}, {"en": "11", "hi": "11"}, {"en": "13", "hi": "13"}]}, {"id": "maths-probability_Q003", "difficulty": "medium", "question": {"en": "[JEE Adv] Evaluate lim(x→0) [tan(24x) − sin(24x)] / x³:", "hi": "[JEE Adv] lim(x→0) [tan(24x) − sin(24x)] / x³ का मान है:"}, "options": [{"en": "2304.0", "hi": "2304.0"}, {"en": "13824", "hi": "13824"}, {"en": "6912.0", "hi": "6912.0"}, {"en": "12.0", "hi": "12.0"}]}, {"id": "maths-probability_Q004", "difficulty": "medium", "question": {"en": "[JEE Main] For parabola y² = 64x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 64x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "64, (0, 16)", "hi": "64, (0, 16)"}, {"en": "64, (16, 0)", "hi": "64, (16, 0)"}, {"en": "16, (64, 0)", "hi": "16, (64, 0)"}, {"en": "32, (16, 0)", "hi": "32, (16, 0)"}]}, {"id": "maths-probability_Q005", "difficulty": "medium", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 5 dividing (21^5 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (21^5 − 1) को विभाजित करने वाली 5 की अधिकतम घात है:"}, "options": [{"en": "4", "hi": "4"}, {"en": "1", "hi": "1"}, {"en": "2", "hi": "2"}, {"en": "3", "hi": "3"}]}, {"id": "maths-probability_Q006", "difficulty": "medium", "question": {"en": "[JEE Main] Number of ways to choose 5 objects from 10 distinct items is:", "hi": "[JEE Main] 10 भिन्न वस्तुओं में से 5 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "30240", "hi": "30240"}, {"en": "262", "hi": "262"}, {"en": "252", "hi": "252"}, {"en": "247", "hi": "247"}]}, {"id": "maths-probability_Q007", "difficulty": "medium", "question": {"en": "[JEE Adv] If |z − (-7 + -5i)| ≤ 6, maximum value of |z − (5 + 0i)| is:", "hi": "[JEE Adv] यदि |z − (-7 + -5i)| ≤ 6 हो, तो |z − (5 + 0i)| का अधिकतम मान है:"}, "options": [{"en": "22.0", "hi": "22.0"}, {"en": "19.0", "hi": "19.0"}, {"en": "13.0", "hi": "13.0"}, {"en": "7.0", "hi": "7.0"}]}, {"id": "maths-probability_Q008", "difficulty": "medium", "question": {"en": "[Olympiad] Find the remainder when 4^747 is divided by prime 11:", "hi": "[ओलंपियाड] 4^747 को अभाज्य 11 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "8", "hi": "8"}, {"en": "5", "hi": "5"}, {"en": "7", "hi": "7"}, {"en": "6", "hi": "6"}]}, {"id": "maths-probability_Q009", "difficulty": "medium", "question": {"en": "[JEE Adv] Evaluate lim(x→0) [tan(19x) − sin(19x)] / x³:", "hi": "[JEE Adv] lim(x→0) [tan(19x) − sin(19x)] / x³ का मान है:"}, "options": [{"en": "3429.5", "hi": "3429.5"}, {"en": "6859", "hi": "6859"}, {"en": "9.5", "hi": "9.5"}, {"en": "1143.17", "hi": "1143.17"}]}, {"id": "maths-probability_Q010", "difficulty": "medium", "question": {"en": "[JEE Main] For parabola y² = 132x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 132x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "132, (0, 33)", "hi": "132, (0, 33)"}, {"en": "33, (132, 0)", "hi": "33, (132, 0)"}, {"en": "66, (33, 0)", "hi": "66, (33, 0)"}, {"en": "132, (33, 0)", "hi": "132, (33, 0)"}]}, {"id": "maths-probability_Q011", "difficulty": "medium", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 11 dividing (12^121 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (12^121 − 1) को विभाजित करने वाली 11 की अधिकतम घात है:"}, "options": [{"en": "3", "hi": "3"}, {"en": "4", "hi": "4"}, {"en": "2", "hi": "2"}, {"en": "5", "hi": "5"}]}, {"id": "maths-probability_Q012", "difficulty": "medium", "question": {"en": "[JEE Main] Number of ways to choose 7 objects from 9 distinct items is:", "hi": "[JEE Main] 9 भिन्न वस्तुओं में से 7 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "181440", "hi": "181440"}, {"en": "45", "hi": "45"}, {"en": "29", "hi": "29"}, {"en": "36", "hi": "36"}]}, {"id": "maths-probability_Q013", "difficulty": "medium", "question": {"en": "[JEE Adv] If |z − (10 + -7i)| ≤ 6, maximum value of |z − (-8 + 10i)| is:", "hi": "[JEE Adv] यदि |z − (10 + -7i)| ≤ 6 हो, तो |z − (-8 + 10i)| का अधिकतम मान है:"}, "options": [{"en": "30.76", "hi": "30.76"}, {"en": "24.76", "hi": "24.76"}, {"en": "33.76", "hi": "33.76"}, {"en": "18.76", "hi": "18.76"}]}, {"id": "maths-probability_Q014", "difficulty": "medium", "question": {"en": "[Olympiad] Find the remainder when 2^147 is divided by prime 11:", "hi": "[ओलंपियाड] 2^147 को अभाज्य 11 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "7", "hi": "7"}, {"en": "9", "hi": "9"}, {"en": "10", "hi": "10"}, {"en": "8", "hi": "8"}]}, {"id": "maths-probability_Q015", "difficulty": "medium", "question": {"en": "[JEE Adv] Evaluate lim(x→0) [tan(20x) − sin(20x)] / x³:", "hi": "[JEE Adv] lim(x→0) [tan(20x) − sin(20x)] / x³ का मान है:"}, "options": [{"en": "8000", "hi": "8000"}, {"en": "4000.0", "hi": "4000.0"}, {"en": "1333.33", "hi": "1333.33"}, {"en": "10.0", "hi": "10.0"}]}, {"id": "maths-probability_Q016", "difficulty": "medium", "question": {"en": "[JEE Main] For parabola y² = 76x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 76x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "19, (76, 0)", "hi": "19, (76, 0)"}, {"en": "76, (19, 0)", "hi": "76, (19, 0)"}, {"en": "76, (0, 19)", "hi": "76, (0, 19)"}, {"en": "38, (19, 0)", "hi": "38, (19, 0)"}]}, {"id": "maths-probability_Q017", "difficulty": "medium", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 5 dividing (6^625 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (6^625 − 1) को विभाजित करने वाली 5 की अधिकतम घात है:"}, "options": [{"en": "5", "hi": "5"}, {"en": "6", "hi": "6"}, {"en": "7", "hi": "7"}, {"en": "4", "hi": "4"}]}, {"id": "maths-probability_Q018", "difficulty": "medium", "question": {"en": "[JEE Main] Number of ways to choose 2 objects from 10 distinct items is:", "hi": "[JEE Main] 10 भिन्न वस्तुओं में से 2 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "45", "hi": "45"}, {"en": "43", "hi": "43"}, {"en": "55", "hi": "55"}, {"en": "90", "hi": "90"}]}, {"id": "maths-probability_Q019", "difficulty": "medium", "question": {"en": "[JEE Adv] If |z − (0 + -11i)| ≤ 5, maximum value of |z − (-2 + 8i)| is:", "hi": "[JEE Adv] यदि |z − (0 + -11i)| ≤ 5 हो, तो |z − (-2 + 8i)| का अधिकतम मान है:"}, "options": [{"en": "14.1", "hi": "14.1"}, {"en": "19.1", "hi": "19.1"}, {"en": "24.1", "hi": "24.1"}, {"en": "27.1", "hi": "27.1"}]}, {"id": "maths-probability_Q020", "difficulty": "medium", "question": {"en": "[Olympiad] Find the remainder when 4^241 is divided by prime 5:", "hi": "[ओलंपियाड] 4^241 को अभाज्य 5 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "0", "hi": "0"}, {"en": "1", "hi": "1"}, {"en": "2", "hi": "2"}, {"en": "4", "hi": "4"}]}, {"id": "maths-probability_Q021", "difficulty": "medium", "question": {"en": "[JEE Adv] Evaluate lim(x→0) [tan(16x) − sin(16x)] / x³:", "hi": "[JEE Adv] lim(x→0) [tan(16x) − sin(16x)] / x³ का मान है:"}, "options": [{"en": "682.67", "hi": "682.67"}, {"en": "2048.0", "hi": "2048.0"}, {"en": "4096", "hi": "4096"}, {"en": "8.0", "hi": "8.0"}]}, {"id": "maths-probability_Q022", "difficulty": "medium", "question": {"en": "[JEE Main] For parabola y² = 144x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 144x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "144, (36, 0)", "hi": "144, (36, 0)"}, {"en": "144, (0, 36)", "hi": "144, (0, 36)"}, {"en": "36, (144, 0)", "hi": "36, (144, 0)"}, {"en": "72, (36, 0)", "hi": "72, (36, 0)"}]}, {"id": "maths-probability_Q023", "difficulty": "medium", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 3 dividing (10^9 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (10^9 − 1) को विभाजित करने वाली 3 की अधिकतम घात है:"}, "options": [{"en": "3", "hi": "3"}, {"en": "6", "hi": "6"}, {"en": "4", "hi": "4"}, {"en": "5", "hi": "5"}]}, {"id": "maths-probability_Q024", "difficulty": "medium", "question": {"en": "[JEE Main] Number of ways to choose 6 objects from 8 distinct items is:", "hi": "[JEE Main] 8 भिन्न वस्तुओं में से 6 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "36", "hi": "36"}, {"en": "22", "hi": "22"}, {"en": "20160", "hi": "20160"}, {"en": "28", "hi": "28"}]}, {"id": "maths-probability_Q025", "difficulty": "medium", "question": {"en": "[JEE Adv] If |z − (-4 + 9i)| ≤ 5, maximum value of |z − (-12 + 7i)| is:", "hi": "[JEE Adv] यदि |z − (-4 + 9i)| ≤ 5 हो, तो |z − (-12 + 7i)| का अधिकतम मान है:"}, "options": [{"en": "13.25", "hi": "13.25"}, {"en": "8.25", "hi": "8.25"}, {"en": "3.25", "hi": "3.25"}, {"en": "16.25", "hi": "16.25"}]}, {"id": "maths-probability_Q026", "difficulty": "medium", "question": {"en": "[Olympiad] Find the remainder when 10^156 is divided by prime 11:", "hi": "[ओलंपियाड] 10^156 को अभाज्य 11 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "2", "hi": "2"}, {"en": "1", "hi": "1"}, {"en": "4", "hi": "4"}, {"en": "3", "hi": "3"}]}, {"id": "maths-probability_Q027", "difficulty": "medium", "question": {"en": "[JEE Adv] Evaluate lim(x→0) [tan(2x) − sin(2x)] / x³:", "hi": "[JEE Adv] lim(x→0) [tan(2x) − sin(2x)] / x³ का मान है:"}, "options": [{"en": "8", "hi": "8"}, {"en": "4.0", "hi": "4.0"}, {"en": "1.0", "hi": "1.0"}, {"en": "1.33", "hi": "1.33"}]}, {"id": "maths-probability_Q028", "difficulty": "medium", "question": {"en": "[JEE Main] For parabola y² = 108x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 108x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "54, (27, 0)", "hi": "54, (27, 0)"}, {"en": "27, (108, 0)", "hi": "27, (108, 0)"}, {"en": "108, (27, 0)", "hi": "108, (27, 0)"}, {"en": "108, (0, 27)", "hi": "108, (0, 27)"}]}, {"id": "maths-probability_Q029", "difficulty": "medium", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 5 dividing (26^25 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (26^25 − 1) को विभाजित करने वाली 5 की अधिकतम घात है:"}, "options": [{"en": "5", "hi": "5"}, {"en": "4", "hi": "4"}, {"en": "3", "hi": "3"}, {"en": "6", "hi": "6"}]}, {"id": "maths-probability_Q030", "difficulty": "medium", "question": {"en": "[JEE Main] Number of ways to choose 7 objects from 18 distinct items is:", "hi": "[JEE Main] 18 भिन्न वस्तुओं में से 7 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "31842", "hi": "31842"}, {"en": "31817", "hi": "31817"}, {"en": "160392960", "hi": "160392960"}, {"en": "31824", "hi": "31824"}]}, {"id": "maths-probability_Q031", "difficulty": "medium", "question": {"en": "[JEE Adv] If |z − (2 + 4i)| ≤ 2, maximum value of |z − (12 + -11i)| is:", "hi": "[JEE Adv] यदि |z − (2 + 4i)| ≤ 2 हो, तो |z − (12 + -11i)| का अधिकतम मान है:"}, "options": [{"en": "23.03", "hi": "23.03"}, {"en": "18.03", "hi": "18.03"}, {"en": "16.03", "hi": "16.03"}, {"en": "20.03", "hi": "20.03"}]}, {"id": "maths-probability_Q032", "difficulty": "medium", "question": {"en": "[Olympiad] Find the remainder when 18^1424 is divided by prime 19:", "hi": "[ओलंपियाड] 18^1424 को अभाज्य 19 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "4", "hi": "4"}, {"en": "2", "hi": "2"}, {"en": "3", "hi": "3"}, {"en": "1", "hi": "1"}]}, {"id": "maths-probability_Q033", "difficulty": "medium", "question": {"en": "[JEE Adv] Evaluate lim(x→0) [tan(13x) − sin(13x)] / x³:", "hi": "[JEE Adv] lim(x→0) [tan(13x) − sin(13x)] / x³ का मान है:"}, "options": [{"en": "2197", "hi": "2197"}, {"en": "6.5", "hi": "6.5"}, {"en": "366.17", "hi": "366.17"}, {"en": "1098.5", "hi": "1098.5"}]}, {"id": "maths-probability_Q034", "difficulty": "medium", "question": {"en": "[JEE Main] For parabola y² = 32x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 32x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "16, (8, 0)", "hi": "16, (8, 0)"}, {"en": "32, (0, 8)", "hi": "32, (0, 8)"}, {"en": "8, (32, 0)", "hi": "8, (32, 0)"}, {"en": "32, (8, 0)", "hi": "32, (8, 0)"}]}, {"id": "maths-probability_Q035", "difficulty": "medium", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 5 dividing (16^125 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (16^125 − 1) को विभाजित करने वाली 5 की अधिकतम घात है:"}, "options": [{"en": "4", "hi": "4"}, {"en": "6", "hi": "6"}, {"en": "3", "hi": "3"}, {"en": "5", "hi": "5"}]}, {"id": "maths-probability_Q036", "difficulty": "medium", "question": {"en": "[JEE Main] Number of ways to choose 7 objects from 14 distinct items is:", "hi": "[JEE Main] 14 भिन्न वस्तुओं में से 7 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "17297280", "hi": "17297280"}, {"en": "3446", "hi": "3446"}, {"en": "3432", "hi": "3432"}, {"en": "3425", "hi": "3425"}]}, {"id": "maths-probability_Q037", "difficulty": "medium", "question": {"en": "[JEE Adv] If |z − (-6 + -9i)| ≤ 2, maximum value of |z − (-9 + -4i)| is:", "hi": "[JEE Adv] यदि |z − (-6 + -9i)| ≤ 2 हो, तो |z − (-9 + -4i)| का अधिकतम मान है:"}, "options": [{"en": "3.83", "hi": "3.83"}, {"en": "5.83", "hi": "5.83"}, {"en": "7.83", "hi": "7.83"}, {"en": "10.83", "hi": "10.83"}]}, {"id": "maths-probability_Q038", "difficulty": "medium", "question": {"en": "[Olympiad] Find the remainder when 5^375 is divided by prime 19:", "hi": "[ओलंपियाड] 5^375 को अभाज्य 19 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "8", "hi": "8"}, {"en": "10", "hi": "10"}, {"en": "7", "hi": "7"}, {"en": "9", "hi": "9"}]}, {"id": "maths-probability_Q039", "difficulty": "medium", "question": {"en": "[JEE Adv] Evaluate lim(x→0) [tan(10x) − sin(10x)] / x³:", "hi": "[JEE Adv] lim(x→0) [tan(10x) − sin(10x)] / x³ का मान है:"}, "options": [{"en": "1000", "hi": "1000"}, {"en": "500.0", "hi": "500.0"}, {"en": "5.0", "hi": "5.0"}, {"en": "166.67", "hi": "166.67"}]}, {"id": "maths-probability_Q040", "difficulty": "medium", "question": {"en": "[JEE Main] For parabola y² = 148x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 148x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "148, (37, 0)", "hi": "148, (37, 0)"}, {"en": "148, (0, 37)", "hi": "148, (0, 37)"}, {"en": "37, (148, 0)", "hi": "37, (148, 0)"}, {"en": "74, (37, 0)", "hi": "74, (37, 0)"}]}, {"id": "maths-probability_Q041", "difficulty": "medium", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 7 dividing (29^7 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (29^7 − 1) को विभाजित करने वाली 7 की अधिकतम घात है:"}, "options": [{"en": "4", "hi": "4"}, {"en": "3", "hi": "3"}, {"en": "2", "hi": "2"}, {"en": "1", "hi": "1"}]}, {"id": "maths-probability_Q042", "difficulty": "medium", "question": {"en": "[JEE Main] Number of ways to choose 5 objects from 18 distinct items is:", "hi": "[JEE Main] 18 भिन्न वस्तुओं में से 5 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "1028160", "hi": "1028160"}, {"en": "8563", "hi": "8563"}, {"en": "8586", "hi": "8586"}, {"en": "8568", "hi": "8568"}]}, {"id": "maths-probability_Q043", "difficulty": "medium", "question": {"en": "[JEE Adv] If |z − (-2 + -5i)| ≤ 6, maximum value of |z − (-12 + 11i)| is:", "hi": "[JEE Adv] यदि |z − (-2 + -5i)| ≤ 6 हो, तो |z − (-12 + 11i)| का अधिकतम मान है:"}, "options": [{"en": "27.87", "hi": "27.87"}, {"en": "12.87", "hi": "12.87"}, {"en": "18.87", "hi": "18.87"}, {"en": "24.87", "hi": "24.87"}]}, {"id": "maths-probability_Q044", "difficulty": "medium", "question": {"en": "[Olympiad] Find the remainder when 2^338 is divided by prime 13:", "hi": "[ओलंपियाड] 2^338 को अभाज्य 13 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "6", "hi": "6"}, {"en": "7", "hi": "7"}, {"en": "4", "hi": "4"}, {"en": "5", "hi": "5"}]}, {"id": "maths-probability_Q045", "difficulty": "medium", "question": {"en": "[JEE Adv] Evaluate lim(x→0) [tan(14x) − sin(14x)] / x³:", "hi": "[JEE Adv] lim(x→0) [tan(14x) − sin(14x)] / x³ का मान है:"}, "options": [{"en": "457.33", "hi": "457.33"}, {"en": "1372.0", "hi": "1372.0"}, {"en": "7.0", "hi": "7.0"}, {"en": "2744", "hi": "2744"}]}, {"id": "maths-probability_Q046", "difficulty": "medium", "question": {"en": "[JEE Main] For parabola y² = 36x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 36x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "36, (0, 9)", "hi": "36, (0, 9)"}, {"en": "36, (9, 0)", "hi": "36, (9, 0)"}, {"en": "9, (36, 0)", "hi": "9, (36, 0)"}, {"en": "18, (9, 0)", "hi": "18, (9, 0)"}]}, {"id": "maths-probability_Q047", "difficulty": "medium", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 7 dividing (36^343 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (36^343 − 1) को विभाजित करने वाली 7 की अधिकतम घात है:"}, "options": [{"en": "5", "hi": "5"}, {"en": "6", "hi": "6"}, {"en": "4", "hi": "4"}, {"en": "3", "hi": "3"}]}, {"id": "maths-probability_Q048", "difficulty": "medium", "question": {"en": "[JEE Main] Number of ways to choose 6 objects from 10 distinct items is:", "hi": "[JEE Main] 10 भिन्न वस्तुओं में से 6 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "151200", "hi": "151200"}, {"en": "220", "hi": "220"}, {"en": "204", "hi": "204"}, {"en": "210", "hi": "210"}]}, {"id": "maths-probability_Q049", "difficulty": "medium", "question": {"en": "[JEE Adv] If |z − (-2 + 3i)| ≤ 1, maximum value of |z − (5 + 9i)| is:", "hi": "[JEE Adv] यदि |z − (-2 + 3i)| ≤ 1 हो, तो |z − (5 + 9i)| का अधिकतम मान है:"}, "options": [{"en": "8.22", "hi": "8.22"}, {"en": "13.22", "hi": "13.22"}, {"en": "9.22", "hi": "9.22"}, {"en": "10.22", "hi": "10.22"}]}, {"id": "maths-probability_Q050", "difficulty": "medium", "question": {"en": "[Olympiad] Find the remainder when 7^674 is divided by prime 11:", "hi": "[ओलंपियाड] 7^674 को अभाज्य 11 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "4", "hi": "4"}, {"en": "6", "hi": "6"}, {"en": "3", "hi": "3"}, {"en": "5", "hi": "5"}]}, {"id": "maths-probability_Q051", "difficulty": "medium", "question": {"en": "[JEE Adv] Evaluate lim(x→0) [tan(21x) − sin(21x)] / x³:", "hi": "[JEE Adv] lim(x→0) [tan(21x) − sin(21x)] / x³ का मान है:"}, "options": [{"en": "1543.5", "hi": "1543.5"}, {"en": "9261", "hi": "9261"}, {"en": "4630.5", "hi": "4630.5"}, {"en": "10.5", "hi": "10.5"}]}, {"id": "maths-probability_Q052", "difficulty": "medium", "question": {"en": "[JEE Main] For parabola y² = 112x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 112x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "56, (28, 0)", "hi": "56, (28, 0)"}, {"en": "28, (112, 0)", "hi": "28, (112, 0)"}, {"en": "112, (0, 28)", "hi": "112, (0, 28)"}, {"en": "112, (28, 0)", "hi": "112, (28, 0)"}]}, {"id": "maths-probability_Q053", "difficulty": "medium", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 5 dividing (21^25 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (21^25 − 1) को विभाजित करने वाली 5 की अधिकतम घात है:"}, "options": [{"en": "3", "hi": "3"}, {"en": "2", "hi": "2"}, {"en": "5", "hi": "5"}, {"en": "4", "hi": "4"}]}, {"id": "maths-probability_Q054", "difficulty": "medium", "question": {"en": "[JEE Main] Number of ways to choose 3 objects from 8 distinct items is:", "hi": "[JEE Main] 8 भिन्न वस्तुओं में से 3 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "64", "hi": "64"}, {"en": "56", "hi": "56"}, {"en": "53", "hi": "53"}, {"en": "336", "hi": "336"}]}, {"id": "maths-probability_Q055", "difficulty": "medium", "question": {"en": "[JEE Adv] If |z − (-11 + 7i)| ≤ 4, maximum value of |z − (-12 + -6i)| is:", "hi": "[JEE Adv] यदि |z − (-11 + 7i)| ≤ 4 हो, तो |z − (-12 + -6i)| का अधिकतम मान है:"}, "options": [{"en": "17.04", "hi": "17.04"}, {"en": "13.04", "hi": "13.04"}, {"en": "20.04", "hi": "20.04"}, {"en": "9.04", "hi": "9.04"}]}, {"id": "maths-probability_Q056", "difficulty": "medium", "question": {"en": "[Olympiad] Find the remainder when 2^274 is divided by prime 5:", "hi": "[ओलंपियाड] 2^274 को अभाज्य 5 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "2", "hi": "2"}, {"en": "0", "hi": "0"}, {"en": "4", "hi": "4"}, {"en": "1", "hi": "1"}]}, {"id": "maths-probability_Q057", "difficulty": "medium", "question": {"en": "[JEE Main] For parabola y² = 8x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 8x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "8, (2, 0)", "hi": "8, (2, 0)"}, {"en": "8, (0, 2)", "hi": "8, (0, 2)"}, {"en": "4, (2, 0)", "hi": "4, (2, 0)"}, {"en": "2, (8, 0)", "hi": "2, (8, 0)"}]}, {"id": "maths-probability_Q058", "difficulty": "medium", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 11 dividing (12^14641 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (12^14641 − 1) को विभाजित करने वाली 11 की अधिकतम घात है:"}, "options": [{"en": "7", "hi": "7"}, {"en": "6", "hi": "6"}, {"en": "5", "hi": "5"}, {"en": "4", "hi": "4"}]}, {"id": "maths-probability_Q059", "difficulty": "medium", "question": {"en": "[JEE Main] Number of ways to choose 3 objects from 18 distinct items is:", "hi": "[JEE Main] 18 भिन्न वस्तुओं में से 3 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "816", "hi": "816"}, {"en": "4896", "hi": "4896"}, {"en": "813", "hi": "813"}, {"en": "834", "hi": "834"}]}, {"id": "maths-probability_Q060", "difficulty": "medium", "question": {"en": "[JEE Adv] If |z − (3 + 5i)| ≤ 3, maximum value of |z − (-11 + -6i)| is:", "hi": "[JEE Adv] यदि |z − (3 + 5i)| ≤ 3 हो, तो |z − (-11 + -6i)| का अधिकतम मान है:"}, "options": [{"en": "14.8", "hi": "14.8"}, {"en": "23.8", "hi": "23.8"}, {"en": "20.8", "hi": "20.8"}, {"en": "17.8", "hi": "17.8"}]}, {"id": "maths-probability_Q061", "difficulty": "hard", "question": {"en": "[Olympiad] Find the remainder when 2^412 is divided by prime 7:", "hi": "[ओलंपियाड] 2^412 को अभाज्य 7 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "2", "hi": "2"}, {"en": "5", "hi": "5"}, {"en": "4", "hi": "4"}, {"en": "3", "hi": "3"}]}, {"id": "maths-probability_Q062", "difficulty": "hard", "question": {"en": "[JEE Main] For parabola y² = 16x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 16x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "16, (0, 4)", "hi": "16, (0, 4)"}, {"en": "16, (4, 0)", "hi": "16, (4, 0)"}, {"en": "4, (16, 0)", "hi": "4, (16, 0)"}, {"en": "8, (4, 0)", "hi": "8, (4, 0)"}]}, {"id": "maths-probability_Q063", "difficulty": "hard", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 7 dividing (22^2401 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (22^2401 − 1) को विभाजित करने वाली 7 की अधिकतम घात है:"}, "options": [{"en": "5", "hi": "5"}, {"en": "4", "hi": "4"}, {"en": "6", "hi": "6"}, {"en": "7", "hi": "7"}]}, {"id": "maths-probability_Q064", "difficulty": "hard", "question": {"en": "[JEE Adv] If |z − (7 + -7i)| ≤ 4, maximum value of |z − (-9 + -6i)| is:", "hi": "[JEE Adv] यदि |z − (7 + -7i)| ≤ 4 हो, तो |z − (-9 + -6i)| का अधिकतम मान है:"}, "options": [{"en": "20.03", "hi": "20.03"}, {"en": "12.03", "hi": "12.03"}, {"en": "23.03", "hi": "23.03"}, {"en": "16.03", "hi": "16.03"}]}, {"id": "maths-probability_Q065", "difficulty": "hard", "question": {"en": "[Olympiad] Find the remainder when 2^230 is divided by prime 7:", "hi": "[ओलंपियाड] 2^230 को अभाज्य 7 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "0", "hi": "0"}, {"en": "5", "hi": "5"}, {"en": "4", "hi": "4"}, {"en": "6", "hi": "6"}]}, {"id": "maths-probability_Q066", "difficulty": "hard", "question": {"en": "[JEE Adv] Evaluate lim(x→0) [tan(23x) − sin(23x)] / x³:", "hi": "[JEE Adv] lim(x→0) [tan(23x) − sin(23x)] / x³ का मान है:"}, "options": [{"en": "12167", "hi": "12167"}, {"en": "6083.5", "hi": "6083.5"}, {"en": "11.5", "hi": "11.5"}, {"en": "2027.83", "hi": "2027.83"}]}, {"id": "maths-probability_Q067", "difficulty": "hard", "question": {"en": "[JEE Main] For parabola y² = 48x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 48x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "24, (12, 0)", "hi": "24, (12, 0)"}, {"en": "48, (0, 12)", "hi": "48, (0, 12)"}, {"en": "12, (48, 0)", "hi": "12, (48, 0)"}, {"en": "48, (12, 0)", "hi": "48, (12, 0)"}]}, {"id": "maths-probability_Q068", "difficulty": "hard", "question": {"en": "[JEE Main] Number of ways to choose 2 objects from 14 distinct items is:", "hi": "[JEE Main] 14 भिन्न वस्तुओं में से 2 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "105", "hi": "105"}, {"en": "89", "hi": "89"}, {"en": "182", "hi": "182"}, {"en": "91", "hi": "91"}]}, {"id": "maths-probability_Q069", "difficulty": "hard", "question": {"en": "[JEE Adv] If |z − (5 + -7i)| ≤ 6, maximum value of |z − (4 + 4i)| is:", "hi": "[JEE Adv] यदि |z − (5 + -7i)| ≤ 6 हो, तो |z − (4 + 4i)| का अधिकतम मान है:"}, "options": [{"en": "5.05", "hi": "5.05"}, {"en": "17.05", "hi": "17.05"}, {"en": "20.05", "hi": "20.05"}, {"en": "11.05", "hi": "11.05"}]}, {"id": "maths-probability_Q070", "difficulty": "hard", "question": {"en": "[Olympiad] Find the remainder when 12^1337 is divided by prime 19:", "hi": "[ओलंपियाड] 12^1337 को अभाज्य 19 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "8", "hi": "8"}, {"en": "10", "hi": "10"}, {"en": "11", "hi": "11"}, {"en": "9", "hi": "9"}]}, {"id": "maths-probability_Q071", "difficulty": "hard", "question": {"en": "[JEE Adv] Evaluate lim(x→0) [tan(17x) − sin(17x)] / x³:", "hi": "[JEE Adv] lim(x→0) [tan(17x) − sin(17x)] / x³ का मान है:"}, "options": [{"en": "2456.5", "hi": "2456.5"}, {"en": "8.5", "hi": "8.5"}, {"en": "818.83", "hi": "818.83"}, {"en": "4913", "hi": "4913"}]}, {"id": "maths-probability_Q072", "difficulty": "hard", "question": {"en": "[JEE Main] For parabola y² = 160x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 160x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "40, (160, 0)", "hi": "40, (160, 0)"}, {"en": "80, (40, 0)", "hi": "80, (40, 0)"}, {"en": "160, (0, 40)", "hi": "160, (0, 40)"}, {"en": "160, (40, 0)", "hi": "160, (40, 0)"}]}, {"id": "maths-probability_Q073", "difficulty": "hard", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 7 dividing (22^343 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (22^343 − 1) को विभाजित करने वाली 7 की अधिकतम घात है:"}, "options": [{"en": "5", "hi": "5"}, {"en": "6", "hi": "6"}, {"en": "3", "hi": "3"}, {"en": "4", "hi": "4"}]}, {"id": "maths-probability_Q074", "difficulty": "hard", "question": {"en": "[JEE Main] Number of ways to choose 4 objects from 12 distinct items is:", "hi": "[JEE Main] 12 भिन्न वस्तुओं में से 4 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "11880", "hi": "11880"}, {"en": "495", "hi": "495"}, {"en": "507", "hi": "507"}, {"en": "491", "hi": "491"}]}, {"id": "maths-probability_Q075", "difficulty": "hard", "question": {"en": "[JEE Adv] If |z − (7 + 0i)| ≤ 6, maximum value of |z − (8 + 1i)| is:", "hi": "[JEE Adv] यदि |z − (7 + 0i)| ≤ 6 हो, तो |z − (8 + 1i)| का अधिकतम मान है:"}, "options": [{"en": "10.41", "hi": "10.41"}, {"en": "4.59", "hi": "4.59"}, {"en": "7.41", "hi": "7.41"}, {"en": "1.41", "hi": "1.41"}]}, {"id": "maths-probability_Q076", "difficulty": "hard", "question": {"en": "[Olympiad] Find the remainder when 4^185 is divided by prime 5:", "hi": "[ओलंपियाड] 4^185 को अभाज्य 5 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "0", "hi": "0"}, {"en": "1", "hi": "1"}, {"en": "4", "hi": "4"}, {"en": "2", "hi": "2"}]}, {"id": "maths-probability_Q077", "difficulty": "hard", "question": {"en": "[JEE Adv] Evaluate lim(x→0) [tan(7x) − sin(7x)] / x³:", "hi": "[JEE Adv] lim(x→0) [tan(7x) − sin(7x)] / x³ का मान है:"}, "options": [{"en": "57.17", "hi": "57.17"}, {"en": "343", "hi": "343"}, {"en": "3.5", "hi": "3.5"}, {"en": "171.5", "hi": "171.5"}]}, {"id": "maths-probability_Q078", "difficulty": "hard", "question": {"en": "[JEE Main] For parabola y² = 92x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 92x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "92, (23, 0)", "hi": "92, (23, 0)"}, {"en": "46, (23, 0)", "hi": "46, (23, 0)"}, {"en": "23, (92, 0)", "hi": "23, (92, 0)"}, {"en": "92, (0, 23)", "hi": "92, (0, 23)"}]}, {"id": "maths-probability_Q079", "difficulty": "hard", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 11 dividing (45^14641 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (45^14641 − 1) को विभाजित करने वाली 11 की अधिकतम घात है:"}, "options": [{"en": "7", "hi": "7"}, {"en": "6", "hi": "6"}, {"en": "5", "hi": "5"}, {"en": "4", "hi": "4"}]}, {"id": "maths-probability_Q080", "difficulty": "hard", "question": {"en": "[JEE Main] Number of ways to choose 3 objects from 9 distinct items is:", "hi": "[JEE Main] 9 भिन्न वस्तुओं में से 3 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "81", "hi": "81"}, {"en": "93", "hi": "93"}, {"en": "84", "hi": "84"}, {"en": "504", "hi": "504"}]}, {"id": "maths-probability_Q081", "difficulty": "hard", "question": {"en": "[JEE Adv] If |z − (-10 + 9i)| ≤ 5, maximum value of |z − (-7 + -9i)| is:", "hi": "[JEE Adv] यदि |z − (-10 + 9i)| ≤ 5 हो, तो |z − (-7 + -9i)| का अधिकतम मान है:"}, "options": [{"en": "23.25", "hi": "23.25"}, {"en": "13.25", "hi": "13.25"}, {"en": "18.25", "hi": "18.25"}, {"en": "26.25", "hi": "26.25"}]}, {"id": "maths-probability_Q082", "difficulty": "hard", "question": {"en": "[Olympiad] Find the remainder when 6^192 is divided by prime 19:", "hi": "[ओलंपियाड] 6^192 को अभाज्य 19 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "9", "hi": "9"}, {"en": "10", "hi": "10"}, {"en": "8", "hi": "8"}, {"en": "7", "hi": "7"}]}, {"id": "maths-probability_Q083", "difficulty": "hard", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 3 dividing (7^81 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (7^81 − 1) को विभाजित करने वाली 3 की अधिकतम घात है:"}, "options": [{"en": "6", "hi": "6"}, {"en": "4", "hi": "4"}, {"en": "7", "hi": "7"}, {"en": "5", "hi": "5"}]}, {"id": "maths-probability_Q084", "difficulty": "hard", "question": {"en": "[JEE Main] Number of ways to choose 4 objects from 17 distinct items is:", "hi": "[JEE Main] 17 भिन्न वस्तुओं में से 4 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "57120", "hi": "57120"}, {"en": "2380", "hi": "2380"}, {"en": "2376", "hi": "2376"}, {"en": "2397", "hi": "2397"}]}, {"id": "maths-probability_Q085", "difficulty": "hard", "question": {"en": "[JEE Adv] If |z − (-3 + -3i)| ≤ 1, maximum value of |z − (6 + -9i)| is:", "hi": "[JEE Adv] यदि |z − (-3 + -3i)| ≤ 1 हो, तो |z − (6 + -9i)| का अधिकतम मान है:"}, "options": [{"en": "14.82", "hi": "14.82"}, {"en": "9.82", "hi": "9.82"}, {"en": "10.82", "hi": "10.82"}, {"en": "11.82", "hi": "11.82"}]}, {"id": "maths-probability_Q086", "difficulty": "hard", "question": {"en": "[Olympiad] Find the remainder when 3^79 is divided by prime 5:", "hi": "[ओलंपियाड] 3^79 को अभाज्य 5 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "4", "hi": "4"}, {"en": "2", "hi": "2"}, {"en": "0", "hi": "0"}, {"en": "3", "hi": "3"}]}, {"id": "maths-probability_Q087", "difficulty": "hard", "question": {"en": "[JEE Main] For parabola y² = 28x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 28x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "14, (7, 0)", "hi": "14, (7, 0)"}, {"en": "28, (0, 7)", "hi": "28, (0, 7)"}, {"en": "7, (28, 0)", "hi": "7, (28, 0)"}, {"en": "28, (7, 0)", "hi": "28, (7, 0)"}]}, {"id": "maths-probability_Q088", "difficulty": "hard", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 11 dividing (56^14641 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (56^14641 − 1) को विभाजित करने वाली 11 की अधिकतम घात है:"}, "options": [{"en": "5", "hi": "5"}, {"en": "4", "hi": "4"}, {"en": "7", "hi": "7"}, {"en": "6", "hi": "6"}]}, {"id": "maths-probability_Q089", "difficulty": "hard", "question": {"en": "[JEE Main] Number of ways to choose 3 objects from 7 distinct items is:", "hi": "[JEE Main] 7 भिन्न वस्तुओं में से 3 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "32", "hi": "32"}, {"en": "210", "hi": "210"}, {"en": "42", "hi": "42"}, {"en": "35", "hi": "35"}]}, {"id": "maths-probability_Q090", "difficulty": "hard", "question": {"en": "[JEE Adv] If |z − (4 + 2i)| ≤ 5, maximum value of |z − (12 + 2i)| is:", "hi": "[JEE Adv] यदि |z − (4 + 2i)| ≤ 5 हो, तो |z − (12 + 2i)| का अधिकतम मान है:"}, "options": [{"en": "3.0", "hi": "3.0"}, {"en": "8.0", "hi": "8.0"}, {"en": "16.0", "hi": "16.0"}, {"en": "13.0", "hi": "13.0"}]}, {"id": "maths-probability_Q091", "difficulty": "hard", "question": {"en": "[Olympiad] Find the remainder when 5^243 is divided by prime 11:", "hi": "[ओलंपियाड] 5^243 को अभाज्य 11 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "7", "hi": "7"}, {"en": "5", "hi": "5"}, {"en": "6", "hi": "6"}, {"en": "4", "hi": "4"}]}, {"id": "maths-probability_Q092", "difficulty": "hard", "question": {"en": "[JEE Main] For parabola y² = 100x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 100x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "100, (25, 0)", "hi": "100, (25, 0)"}, {"en": "25, (100, 0)", "hi": "25, (100, 0)"}, {"en": "50, (25, 0)", "hi": "50, (25, 0)"}, {"en": "100, (0, 25)", "hi": "100, (0, 25)"}]}, {"id": "maths-probability_Q093", "difficulty": "hard", "question": {"en": "[JEE Main] Number of ways to choose 5 objects from 8 distinct items is:", "hi": "[JEE Main] 8 भिन्न वस्तुओं में से 5 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "6720", "hi": "6720"}, {"en": "56", "hi": "56"}, {"en": "51", "hi": "51"}, {"en": "64", "hi": "64"}]}, {"id": "maths-probability_Q094", "difficulty": "hard", "question": {"en": "[JEE Adv] If |z − (12 + -5i)| ≤ 6, maximum value of |z − (-5 + -2i)| is:", "hi": "[JEE Adv] यदि |z − (12 + -5i)| ≤ 6 हो, तो |z − (-5 + -2i)| का अधिकतम मान है:"}, "options": [{"en": "23.26", "hi": "23.26"}, {"en": "26.26", "hi": "26.26"}, {"en": "17.26", "hi": "17.26"}, {"en": "11.26", "hi": "11.26"}]}, {"id": "maths-probability_Q095", "difficulty": "hard", "question": {"en": "[Olympiad] Find the remainder when 3^1222 is divided by prime 17:", "hi": "[ओलंपियाड] 3^1222 को अभाज्य 17 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "0", "hi": "0"}, {"en": "1", "hi": "1"}, {"en": "16", "hi": "16"}, {"en": "15", "hi": "15"}]}, {"id": "maths-probability_Q096", "difficulty": "hard", "question": {"en": "[JEE Main] For parabola y² = 136x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 136x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "68, (34, 0)", "hi": "68, (34, 0)"}, {"en": "136, (34, 0)", "hi": "136, (34, 0)"}, {"en": "136, (0, 34)", "hi": "136, (0, 34)"}, {"en": "34, (136, 0)", "hi": "34, (136, 0)"}]}, {"id": "maths-probability_Q097", "difficulty": "hard", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 5 dividing (6^125 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (6^125 − 1) को विभाजित करने वाली 5 की अधिकतम घात है:"}, "options": [{"en": "5", "hi": "5"}, {"en": "3", "hi": "3"}, {"en": "4", "hi": "4"}, {"en": "6", "hi": "6"}]}, {"id": "maths-probability_Q098", "difficulty": "hard", "question": {"en": "[JEE Main] Number of ways to choose 2 objects from 6 distinct items is:", "hi": "[JEE Main] 6 भिन्न वस्तुओं में से 2 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "30", "hi": "30"}, {"en": "21", "hi": "21"}, {"en": "15", "hi": "15"}, {"en": "13", "hi": "13"}]}, {"id": "maths-probability_Q099", "difficulty": "hard", "question": {"en": "[JEE Adv] If |z − (12 + 5i)| ≤ 5, maximum value of |z − (-1 + -8i)| is:", "hi": "[JEE Adv] यदि |z − (12 + 5i)| ≤ 5 हो, तो |z − (-1 + -8i)| का अधिकतम मान है:"}, "options": [{"en": "18.38", "hi": "18.38"}, {"en": "13.38", "hi": "13.38"}, {"en": "26.38", "hi": "26.38"}, {"en": "23.38", "hi": "23.38"}]}, {"id": "maths-probability_Q100", "difficulty": "hard", "question": {"en": "[Olympiad] Find the remainder when 13^1311 is divided by prime 19:", "hi": "[ओलंपियाड] 13^1311 को अभाज्य 19 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "8", "hi": "8"}, {"en": "11", "hi": "11"}, {"en": "10", "hi": "10"}, {"en": "9", "hi": "9"}]}, {"id": "maths-probability_Q101", "difficulty": "hard", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 3 dividing (4^3 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (4^3 − 1) को विभाजित करने वाली 3 की अधिकतम घात है:"}, "options": [{"en": "2", "hi": "2"}, {"en": "1", "hi": "1"}, {"en": "3", "hi": "3"}, {"en": "4", "hi": "4"}]}, {"id": "maths-probability_Q102", "difficulty": "hard", "question": {"en": "[JEE Main] Number of ways to choose 6 objects from 9 distinct items is:", "hi": "[JEE Main] 9 भिन्न वस्तुओं में से 6 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "93", "hi": "93"}, {"en": "84", "hi": "84"}, {"en": "60480", "hi": "60480"}, {"en": "78", "hi": "78"}]}, {"id": "maths-probability_Q103", "difficulty": "hard", "question": {"en": "[JEE Adv] If |z − (-5 + -5i)| ≤ 4, maximum value of |z − (10 + -4i)| is:", "hi": "[JEE Adv] यदि |z − (-5 + -5i)| ≤ 4 हो, तो |z − (10 + -4i)| का अधिकतम मान है:"}, "options": [{"en": "11.03", "hi": "11.03"}, {"en": "22.03", "hi": "22.03"}, {"en": "15.03", "hi": "15.03"}, {"en": "19.03", "hi": "19.03"}]}, {"id": "maths-probability_Q104", "difficulty": "hard", "question": {"en": "[Olympiad] Find the remainder when 2^91 is divided by prime 7:", "hi": "[ओलंपियाड] 2^91 को अभाज्य 7 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "2", "hi": "2"}, {"en": "5", "hi": "5"}, {"en": "3", "hi": "3"}, {"en": "4", "hi": "4"}]}, {"id": "maths-probability_Q105", "difficulty": "hard", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 3 dividing (10^81 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (10^81 − 1) को विभाजित करने वाली 3 की अधिकतम घात है:"}, "options": [{"en": "8", "hi": "8"}, {"en": "7", "hi": "7"}, {"en": "5", "hi": "5"}, {"en": "6", "hi": "6"}]}, {"id": "maths-probability_Q106", "difficulty": "hard", "question": {"en": "[JEE Main] Number of ways to choose 4 objects from 14 distinct items is:", "hi": "[JEE Main] 14 भिन्न वस्तुओं में से 4 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "24024", "hi": "24024"}, {"en": "1001", "hi": "1001"}, {"en": "997", "hi": "997"}, {"en": "1015", "hi": "1015"}]}, {"id": "maths-probability_Q107", "difficulty": "hard", "question": {"en": "[JEE Adv] If |z − (1 + -1i)| ≤ 2, maximum value of |z − (4 + -10i)| is:", "hi": "[JEE Adv] यदि |z − (1 + -1i)| ≤ 2 हो, तो |z − (4 + -10i)| का अधिकतम मान है:"}, "options": [{"en": "11.49", "hi": "11.49"}, {"en": "9.49", "hi": "9.49"}, {"en": "7.49", "hi": "7.49"}, {"en": "14.49", "hi": "14.49"}]}, {"id": "maths-probability_Q108", "difficulty": "hard", "question": {"en": "[Olympiad] Find the remainder when 3^233 is divided by prime 11:", "hi": "[ओलंपियाड] 3^233 को अभाज्य 11 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "6", "hi": "6"}, {"en": "8", "hi": "8"}, {"en": "5", "hi": "5"}, {"en": "7", "hi": "7"}]}, {"id": "maths-probability_Q109", "difficulty": "hard", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 11 dividing (23^1331 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (23^1331 − 1) को विभाजित करने वाली 11 की अधिकतम घात है:"}, "options": [{"en": "4", "hi": "4"}, {"en": "5", "hi": "5"}, {"en": "3", "hi": "3"}, {"en": "6", "hi": "6"}]}, {"id": "maths-probability_Q110", "difficulty": "hard", "question": {"en": "[JEE Main] Number of ways to choose 4 objects from 6 distinct items is:", "hi": "[JEE Main] 6 भिन्न वस्तुओं में से 4 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "11", "hi": "11"}, {"en": "360", "hi": "360"}, {"en": "15", "hi": "15"}, {"en": "21", "hi": "21"}]}, {"id": "maths-probability_Q111", "difficulty": "hard", "question": {"en": "[JEE Adv] If |z − (11 + -3i)| ≤ 5, maximum value of |z − (-9 + -5i)| is:", "hi": "[JEE Adv] यदि |z − (11 + -3i)| ≤ 5 हो, तो |z − (-9 + -5i)| का अधिकतम मान है:"}, "options": [{"en": "25.1", "hi": "25.1"}, {"en": "15.1", "hi": "15.1"}, {"en": "20.1", "hi": "20.1"}, {"en": "28.1", "hi": "28.1"}]}, {"id": "maths-probability_Q112", "difficulty": "hard", "question": {"en": "[Olympiad] Find the remainder when 16^187 is divided by prime 19:", "hi": "[ओलंपियाड] 16^187 को अभाज्य 19 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "1", "hi": "1"}, {"en": "0", "hi": "0"}, {"en": "17", "hi": "17"}, {"en": "18", "hi": "18"}]}, {"id": "maths-probability_Q113", "difficulty": "hard", "question": {"en": "[JEE Main] For parabola y² = 128x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 128x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "128, (32, 0)", "hi": "128, (32, 0)"}, {"en": "64, (32, 0)", "hi": "64, (32, 0)"}, {"en": "128, (0, 32)", "hi": "128, (0, 32)"}, {"en": "32, (128, 0)", "hi": "32, (128, 0)"}]}, {"id": "maths-probability_Q114", "difficulty": "hard", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 5 dividing (11^125 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (11^125 − 1) को विभाजित करने वाली 5 की अधिकतम घात है:"}, "options": [{"en": "3", "hi": "3"}, {"en": "6", "hi": "6"}, {"en": "5", "hi": "5"}, {"en": "4", "hi": "4"}]}, {"id": "maths-probability_Q115", "difficulty": "hard", "question": {"en": "[JEE Adv] If |z − (-11 + 3i)| ≤ 6, maximum value of |z − (-3 + -11i)| is:", "hi": "[JEE Adv] यदि |z − (-11 + 3i)| ≤ 6 हो, तो |z − (-3 + -11i)| का अधिकतम मान है:"}, "options": [{"en": "10.12", "hi": "10.12"}, {"en": "16.12", "hi": "16.12"}, {"en": "22.12", "hi": "22.12"}, {"en": "25.12", "hi": "25.12"}]}, {"id": "maths-probability_Q116", "difficulty": "hard", "question": {"en": "[Olympiad] Find the remainder when 2^241 is divided by prime 5:", "hi": "[ओलंपियाड] 2^241 को अभाज्य 5 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "0", "hi": "0"}, {"en": "2", "hi": "2"}, {"en": "3", "hi": "3"}, {"en": "4", "hi": "4"}]}, {"id": "maths-probability_Q117", "difficulty": "hard", "question": {"en": "[JEE Adv] Evaluate lim(x→0) [tan(11x) − sin(11x)] / x³:", "hi": "[JEE Adv] lim(x→0) [tan(11x) − sin(11x)] / x³ का मान है:"}, "options": [{"en": "5.5", "hi": "5.5"}, {"en": "1331", "hi": "1331"}, {"en": "221.83", "hi": "221.83"}, {"en": "665.5", "hi": "665.5"}]}, {"id": "maths-probability_Q118", "difficulty": "hard", "question": {"en": "[JEE Main] For parabola y² = 60x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 60x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "60, (15, 0)", "hi": "60, (15, 0)"}, {"en": "30, (15, 0)", "hi": "30, (15, 0)"}, {"en": "15, (60, 0)", "hi": "15, (60, 0)"}, {"en": "60, (0, 15)", "hi": "60, (0, 15)"}]}, {"id": "maths-probability_Q119", "difficulty": "hard", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 3 dividing (7^9 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (7^9 − 1) को विभाजित करने वाली 3 की अधिकतम घात है:"}, "options": [{"en": "5", "hi": "5"}, {"en": "4", "hi": "4"}, {"en": "2", "hi": "2"}, {"en": "3", "hi": "3"}]}, {"id": "maths-probability_Q120", "difficulty": "hard", "question": {"en": "[JEE Adv] If |z − (1 + -4i)| ≤ 5, maximum value of |z − (2 + -9i)| is:", "hi": "[JEE Adv] यदि |z − (1 + -4i)| ≤ 5 हो, तो |z − (2 + -9i)| का अधिकतम मान है:"}, "options": [{"en": "13.1", "hi": "13.1"}, {"en": "5.1", "hi": "5.1"}, {"en": "0.1", "hi": "0.1"}, {"en": "10.1", "hi": "10.1"}]}, {"id": "maths-probability_Q121", "difficulty": "hard", "question": {"en": "[Olympiad] Find the remainder when 7^183 is divided by prime 11:", "hi": "[ओलंपियाड] 7^183 को अभाज्य 11 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "2", "hi": "2"}, {"en": "4", "hi": "4"}, {"en": "5", "hi": "5"}, {"en": "3", "hi": "3"}]}, {"id": "maths-probability_Q122", "difficulty": "hard", "question": {"en": "[JEE Adv] Evaluate lim(x→0) [tan(18x) − sin(18x)] / x³:", "hi": "[JEE Adv] lim(x→0) [tan(18x) − sin(18x)] / x³ का मान है:"}, "options": [{"en": "972.0", "hi": "972.0"}, {"en": "5832", "hi": "5832"}, {"en": "2916.0", "hi": "2916.0"}, {"en": "9.0", "hi": "9.0"}]}, {"id": "maths-probability_Q123", "difficulty": "hard", "question": {"en": "[JEE Main] Number of ways to choose 4 objects from 16 distinct items is:", "hi": "[JEE Main] 16 भिन्न वस्तुओं में से 4 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "1836", "hi": "1836"}, {"en": "43680", "hi": "43680"}, {"en": "1820", "hi": "1820"}, {"en": "1816", "hi": "1816"}]}, {"id": "maths-probability_Q124", "difficulty": "hard", "question": {"en": "[JEE Adv] If |z − (-10 + -3i)| ≤ 1, maximum value of |z − (-10 + -2i)| is:", "hi": "[JEE Adv] यदि |z − (-10 + -3i)| ≤ 1 हो, तो |z − (-10 + -2i)| का अधिकतम मान है:"}, "options": [{"en": "1.0", "hi": "1.0"}, {"en": "5.0", "hi": "5.0"}, {"en": "2.0", "hi": "2.0"}, {"en": "0.0", "hi": "0.0"}]}, {"id": "maths-probability_Q125", "difficulty": "hard", "question": {"en": "[Olympiad] Find the remainder when 3^73 is divided by prime 5:", "hi": "[ओलंपियाड] 3^73 को अभाज्य 5 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "4", "hi": "4"}, {"en": "1", "hi": "1"}, {"en": "0", "hi": "0"}, {"en": "3", "hi": "3"}]}, {"id": "maths-probability_Q126", "difficulty": "hard", "question": {"en": "[JEE Main] For parabola y² = 124x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 124x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "124, (31, 0)", "hi": "124, (31, 0)"}, {"en": "124, (0, 31)", "hi": "124, (0, 31)"}, {"en": "31, (124, 0)", "hi": "31, (124, 0)"}, {"en": "62, (31, 0)", "hi": "62, (31, 0)"}]}, {"id": "maths-probability_Q127", "difficulty": "hard", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 5 dividing (16^625 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (16^625 − 1) को विभाजित करने वाली 5 की अधिकतम घात है:"}, "options": [{"en": "5", "hi": "5"}, {"en": "6", "hi": "6"}, {"en": "7", "hi": "7"}, {"en": "4", "hi": "4"}]}, {"id": "maths-probability_Q128", "difficulty": "hard", "question": {"en": "[JEE Main] Number of ways to choose 5 objects from 6 distinct items is:", "hi": "[JEE Main] 6 भिन्न वस्तुओं में से 5 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "1", "hi": "1"}, {"en": "12", "hi": "12"}, {"en": "720", "hi": "720"}, {"en": "6", "hi": "6"}]}, {"id": "maths-probability_Q129", "difficulty": "hard", "question": {"en": "[JEE Adv] If |z − (8 + 4i)| ≤ 4, maximum value of |z − (-9 + 2i)| is:", "hi": "[JEE Adv] यदि |z − (8 + 4i)| ≤ 4 हो, तो |z − (-9 + 2i)| का अधिकतम मान है:"}, "options": [{"en": "21.12", "hi": "21.12"}, {"en": "13.12", "hi": "13.12"}, {"en": "24.12", "hi": "24.12"}, {"en": "17.12", "hi": "17.12"}]}, {"id": "maths-probability_Q130", "difficulty": "hard", "question": {"en": "[Olympiad] Find the remainder when 11^760 is divided by prime 13:", "hi": "[ओलंपियाड] 11^760 को अभाज्य 13 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "3", "hi": "3"}, {"en": "5", "hi": "5"}, {"en": "4", "hi": "4"}, {"en": "6", "hi": "6"}]}, {"id": "maths-probability_Q131", "difficulty": "hard", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 5 dividing (26^125 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (26^125 − 1) को विभाजित करने वाली 5 की अधिकतम घात है:"}, "options": [{"en": "5", "hi": "5"}, {"en": "7", "hi": "7"}, {"en": "4", "hi": "4"}, {"en": "6", "hi": "6"}]}, {"id": "maths-probability_Q132", "difficulty": "hard", "question": {"en": "[JEE Main] Number of ways to choose 4 objects from 13 distinct items is:", "hi": "[JEE Main] 13 भिन्न वस्तुओं में से 4 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "728", "hi": "728"}, {"en": "17160", "hi": "17160"}, {"en": "711", "hi": "711"}, {"en": "715", "hi": "715"}]}, {"id": "maths-probability_Q133", "difficulty": "hard", "question": {"en": "[JEE Adv] If |z − (11 + 2i)| ≤ 2, maximum value of |z − (-5 + 9i)| is:", "hi": "[JEE Adv] यदि |z − (11 + 2i)| ≤ 2 हो, तो |z − (-5 + 9i)| का अधिकतम मान है:"}, "options": [{"en": "15.46", "hi": "15.46"}, {"en": "22.46", "hi": "22.46"}, {"en": "19.46", "hi": "19.46"}, {"en": "17.46", "hi": "17.46"}]}, {"id": "maths-probability_Q134", "difficulty": "hard", "question": {"en": "[Olympiad] Find the remainder when 2^165 is divided by prime 5:", "hi": "[ओलंपियाड] 2^165 को अभाज्य 5 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "2", "hi": "2"}, {"en": "3", "hi": "3"}, {"en": "0", "hi": "0"}, {"en": "4", "hi": "4"}]}, {"id": "maths-probability_Q135", "difficulty": "hard", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 7 dividing (8^49 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (8^49 − 1) को विभाजित करने वाली 7 की अधिकतम घात है:"}, "options": [{"en": "4", "hi": "4"}, {"en": "2", "hi": "2"}, {"en": "3", "hi": "3"}, {"en": "5", "hi": "5"}]}, {"id": "maths-probability_Q136", "difficulty": "hard", "question": {"en": "[JEE Adv] If |z − (4 + 0i)| ≤ 1, maximum value of |z − (10 + -8i)| is:", "hi": "[JEE Adv] यदि |z − (4 + 0i)| ≤ 1 हो, तो |z − (10 + -8i)| का अधिकतम मान है:"}, "options": [{"en": "14.0", "hi": "14.0"}, {"en": "10.0", "hi": "10.0"}, {"en": "9.0", "hi": "9.0"}, {"en": "11.0", "hi": "11.0"}]}, {"id": "maths-probability_Q137", "difficulty": "hard", "question": {"en": "[Olympiad] Find the remainder when 13^524 is divided by prime 19:", "hi": "[ओलंपियाड] 13^524 को अभाज्य 19 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "0", "hi": "0"}, {"en": "18", "hi": "18"}, {"en": "17", "hi": "17"}, {"en": "1", "hi": "1"}]}, {"id": "maths-probability_Q138", "difficulty": "hard", "question": {"en": "[JEE Main] For parabola y² = 80x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 80x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "20, (80, 0)", "hi": "20, (80, 0)"}, {"en": "80, (20, 0)", "hi": "80, (20, 0)"}, {"en": "80, (0, 20)", "hi": "80, (0, 20)"}, {"en": "40, (20, 0)", "hi": "40, (20, 0)"}]}, {"id": "maths-probability_Q139", "difficulty": "hard", "question": {"en": "[JEE Adv] If |z − (11 + 6i)| ≤ 5, maximum value of |z − (-5 + 6i)| is:", "hi": "[JEE Adv] यदि |z − (11 + 6i)| ≤ 5 हो, तो |z − (-5 + 6i)| का अधिकतम मान है:"}, "options": [{"en": "21.0", "hi": "21.0"}, {"en": "11.0", "hi": "11.0"}, {"en": "16.0", "hi": "16.0"}, {"en": "24.0", "hi": "24.0"}]}, {"id": "maths-probability_Q140", "difficulty": "hard", "question": {"en": "[Olympiad] Find the remainder when 4^50 is divided by prime 5:", "hi": "[ओलंपियाड] 4^50 को अभाज्य 5 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "3", "hi": "3"}, {"en": "2", "hi": "2"}, {"en": "1", "hi": "1"}, {"en": "4", "hi": "4"}]}, {"id": "maths-probability_Q141", "difficulty": "hard", "question": {"en": "[JEE Main] For parabola y² = 68x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 68x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "68, (0, 17)", "hi": "68, (0, 17)"}, {"en": "68, (17, 0)", "hi": "68, (17, 0)"}, {"en": "17, (68, 0)", "hi": "17, (68, 0)"}, {"en": "34, (17, 0)", "hi": "34, (17, 0)"}]}, {"id": "maths-probability_Q142", "difficulty": "hard", "question": {"en": "[JEE Main] Number of ways to choose 3 objects from 11 distinct items is:", "hi": "[JEE Main] 11 भिन्न वस्तुओं में से 3 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "162", "hi": "162"}, {"en": "990", "hi": "990"}, {"en": "165", "hi": "165"}, {"en": "176", "hi": "176"}]}, {"id": "maths-probability_Q143", "difficulty": "hard", "question": {"en": "[JEE Adv] If |z − (-9 + -5i)| ≤ 5, maximum value of |z − (12 + -8i)| is:", "hi": "[JEE Adv] यदि |z − (-9 + -5i)| ≤ 5 हो, तो |z − (12 + -8i)| का अधिकतम मान है:"}, "options": [{"en": "21.21", "hi": "21.21"}, {"en": "29.21", "hi": "29.21"}, {"en": "16.21", "hi": "16.21"}, {"en": "26.21", "hi": "26.21"}]}, {"id": "maths-probability_Q144", "difficulty": "hard", "question": {"en": "[Olympiad] Find the remainder when 7^231 is divided by prime 13:", "hi": "[ओलंपियाड] 7^231 को अभाज्य 13 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "8", "hi": "8"}, {"en": "6", "hi": "6"}, {"en": "7", "hi": "7"}, {"en": "5", "hi": "5"}]}, {"id": "maths-probability_Q145", "difficulty": "hard", "question": {"en": "[JEE Main] For parabola y² = 120x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 120x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "60, (30, 0)", "hi": "60, (30, 0)"}, {"en": "120, (0, 30)", "hi": "120, (0, 30)"}, {"en": "30, (120, 0)", "hi": "30, (120, 0)"}, {"en": "120, (30, 0)", "hi": "120, (30, 0)"}]}, {"id": "maths-probability_Q146", "difficulty": "hard", "question": {"en": "[JEE Main] Number of ways to choose 7 objects from 8 distinct items is:", "hi": "[JEE Main] 8 भिन्न वस्तुओं में से 7 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "40320", "hi": "40320"}, {"en": "1", "hi": "1"}, {"en": "16", "hi": "16"}, {"en": "8", "hi": "8"}]}, {"id": "maths-probability_Q147", "difficulty": "hard", "question": {"en": "[JEE Adv] If |z − (7 + -4i)| ≤ 2, maximum value of |z − (4 + -6i)| is:", "hi": "[JEE Adv] यदि |z − (7 + -4i)| ≤ 2 हो, तो |z − (4 + -6i)| का अधिकतम मान है:"}, "options": [{"en": "8.61", "hi": "8.61"}, {"en": "1.61", "hi": "1.61"}, {"en": "5.61", "hi": "5.61"}, {"en": "3.61", "hi": "3.61"}]}, {"id": "maths-probability_Q148", "difficulty": "hard", "question": {"en": "[Olympiad] Find the remainder when 3^213 is divided by prime 7:", "hi": "[ओलंपियाड] 3^213 को अभाज्य 7 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "0", "hi": "0"}, {"en": "1", "hi": "1"}, {"en": "6", "hi": "6"}, {"en": "2", "hi": "2"}]}, {"id": "maths-probability_Q149", "difficulty": "hard", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 5 dividing (11^625 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (11^625 − 1) को विभाजित करने वाली 5 की अधिकतम घात है:"}, "options": [{"en": "4", "hi": "4"}, {"en": "5", "hi": "5"}, {"en": "7", "hi": "7"}, {"en": "6", "hi": "6"}]}, {"id": "maths-probability_Q150", "difficulty": "hard", "question": {"en": "[JEE Main] Number of ways to choose 5 objects from 14 distinct items is:", "hi": "[JEE Main] 14 भिन्न वस्तुओं में से 5 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "2002", "hi": "2002"}, {"en": "2016", "hi": "2016"}, {"en": "1997", "hi": "1997"}, {"en": "240240", "hi": "240240"}]}, {"id": "maths-probability_Q151", "difficulty": "hard", "question": {"en": "[JEE Adv] If |z − (8 + -1i)| ≤ 3, maximum value of |z − (7 + 9i)| is:", "hi": "[JEE Adv] यदि |z − (8 + -1i)| ≤ 3 हो, तो |z − (7 + 9i)| का अधिकतम मान है:"}, "options": [{"en": "13.05", "hi": "13.05"}, {"en": "10.05", "hi": "10.05"}, {"en": "7.05", "hi": "7.05"}, {"en": "16.05", "hi": "16.05"}]}, {"id": "maths-probability_Q152", "difficulty": "hard", "question": {"en": "[Olympiad] Find the remainder when 10^549 is divided by prime 13:", "hi": "[ओलंपियाड] 10^549 को अभाज्य 13 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "12", "hi": "12"}, {"en": "1", "hi": "1"}, {"en": "2", "hi": "2"}, {"en": "0", "hi": "0"}]}, {"id": "maths-probability_Q153", "difficulty": "hard", "question": {"en": "[JEE Adv] Evaluate lim(x→0) [tan(15x) − sin(15x)] / x³:", "hi": "[JEE Adv] lim(x→0) [tan(15x) − sin(15x)] / x³ का मान है:"}, "options": [{"en": "1687.5", "hi": "1687.5"}, {"en": "3375", "hi": "3375"}, {"en": "562.5", "hi": "562.5"}, {"en": "7.5", "hi": "7.5"}]}, {"id": "maths-probability_Q154", "difficulty": "hard", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 5 dividing (21^125 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (21^125 − 1) को विभाजित करने वाली 5 की अधिकतम घात है:"}, "options": [{"en": "4", "hi": "4"}, {"en": "6", "hi": "6"}, {"en": "3", "hi": "3"}, {"en": "5", "hi": "5"}]}, {"id": "maths-probability_Q155", "difficulty": "hard", "question": {"en": "[JEE Adv] If |z − (-4 + 4i)| ≤ 3, maximum value of |z − (-8 + -7i)| is:", "hi": "[JEE Adv] यदि |z − (-4 + 4i)| ≤ 3 हो, तो |z − (-8 + -7i)| का अधिकतम मान है:"}, "options": [{"en": "17.7", "hi": "17.7"}, {"en": "8.7", "hi": "8.7"}, {"en": "11.7", "hi": "11.7"}, {"en": "14.7", "hi": "14.7"}]}, {"id": "maths-probability_Q156", "difficulty": "hard", "question": {"en": "[Olympiad] Find the remainder when 8^657 is divided by prime 13:", "hi": "[ओलंपियाड] 8^657 को अभाज्य 13 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "8", "hi": "8"}, {"en": "9", "hi": "9"}, {"en": "11", "hi": "11"}, {"en": "10", "hi": "10"}]}, {"id": "maths-probability_Q157", "difficulty": "hard", "question": {"en": "[JEE Main] For parabola y² = 72x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 72x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "36, (18, 0)", "hi": "36, (18, 0)"}, {"en": "72, (18, 0)", "hi": "72, (18, 0)"}, {"en": "18, (72, 0)", "hi": "18, (72, 0)"}, {"en": "72, (0, 18)", "hi": "72, (0, 18)"}]}, {"id": "maths-probability_Q158", "difficulty": "hard", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 11 dividing (12^1331 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (12^1331 − 1) को विभाजित करने वाली 11 की अधिकतम घात है:"}, "options": [{"en": "6", "hi": "6"}, {"en": "4", "hi": "4"}, {"en": "5", "hi": "5"}, {"en": "3", "hi": "3"}]}, {"id": "maths-probability_Q159", "difficulty": "hard", "question": {"en": "[JEE Adv] If |z − (11 + -7i)| ≤ 6, maximum value of |z − (6 + -6i)| is:", "hi": "[JEE Adv] यदि |z − (11 + -7i)| ≤ 6 हो, तो |z − (6 + -6i)| का अधिकतम मान है:"}, "options": [{"en": "14.1", "hi": "14.1"}, {"en": "11.1", "hi": "11.1"}, {"en": "5.1", "hi": "5.1"}, {"en": "0.9", "hi": "0.9"}]}, {"id": "maths-probability_Q160", "difficulty": "hard", "question": {"en": "[Olympiad] Find the remainder when 6^269 is divided by prime 7:", "hi": "[ओलंपियाड] 6^269 को अभाज्य 7 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "2", "hi": "2"}, {"en": "1", "hi": "1"}, {"en": "6", "hi": "6"}, {"en": "0", "hi": "0"}]}, {"id": "maths-probability_Q161", "difficulty": "hard", "question": {"en": "[JEE Main] For parabola y² = 172x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 172x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "86, (43, 0)", "hi": "86, (43, 0)"}, {"en": "172, (43, 0)", "hi": "172, (43, 0)"}, {"en": "172, (0, 43)", "hi": "172, (0, 43)"}, {"en": "43, (172, 0)", "hi": "43, (172, 0)"}]}, {"id": "maths-probability_Q162", "difficulty": "hard", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 3 dividing (16^81 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (16^81 − 1) को विभाजित करने वाली 3 की अधिकतम घात है:"}, "options": [{"en": "4", "hi": "4"}, {"en": "5", "hi": "5"}, {"en": "6", "hi": "6"}, {"en": "7", "hi": "7"}]}, {"id": "maths-probability_Q163", "difficulty": "hard", "question": {"en": "[JEE Main] Number of ways to choose 4 objects from 11 distinct items is:", "hi": "[JEE Main] 11 भिन्न वस्तुओं में से 4 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "326", "hi": "326"}, {"en": "330", "hi": "330"}, {"en": "7920", "hi": "7920"}, {"en": "341", "hi": "341"}]}, {"id": "maths-probability_Q164", "difficulty": "hard", "question": {"en": "[JEE Adv] If |z − (11 + 2i)| ≤ 4, maximum value of |z − (11 + 12i)| is:", "hi": "[JEE Adv] यदि |z − (11 + 2i)| ≤ 4 हो, तो |z − (11 + 12i)| का अधिकतम मान है:"}, "options": [{"en": "6.0", "hi": "6.0"}, {"en": "17.0", "hi": "17.0"}, {"en": "14.0", "hi": "14.0"}, {"en": "10.0", "hi": "10.0"}]}, {"id": "maths-probability_Q165", "difficulty": "hard", "question": {"en": "[Olympiad] Find the remainder when 10^655 is divided by prime 11:", "hi": "[ओलंपियाड] 10^655 को अभाज्य 11 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "10", "hi": "10"}, {"en": "1", "hi": "1"}, {"en": "2", "hi": "2"}, {"en": "0", "hi": "0"}]}, {"id": "maths-probability_Q166", "difficulty": "hard", "question": {"en": "[JEE Main] For parabola y² = 52x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 52x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "52, (13, 0)", "hi": "52, (13, 0)"}, {"en": "52, (0, 13)", "hi": "52, (0, 13)"}, {"en": "13, (52, 0)", "hi": "13, (52, 0)"}, {"en": "26, (13, 0)", "hi": "26, (13, 0)"}]}, {"id": "maths-probability_Q167", "difficulty": "hard", "question": {"en": "[JEE Main] Number of ways to choose 6 objects from 13 distinct items is:", "hi": "[JEE Main] 13 भिन्न वस्तुओं में से 6 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "1729", "hi": "1729"}, {"en": "1716", "hi": "1716"}, {"en": "1710", "hi": "1710"}, {"en": "1235520", "hi": "1235520"}]}, {"id": "maths-probability_Q168", "difficulty": "hard", "question": {"en": "[JEE Adv] If |z − (8 + 8i)| ≤ 2, maximum value of |z − (-12 + 2i)| is:", "hi": "[JEE Adv] यदि |z − (8 + 8i)| ≤ 2 हो, तो |z − (-12 + 2i)| का अधिकतम मान है:"}, "options": [{"en": "22.88", "hi": "22.88"}, {"en": "20.88", "hi": "20.88"}, {"en": "25.88", "hi": "25.88"}, {"en": "18.88", "hi": "18.88"}]}, {"id": "maths-probability_Q169", "difficulty": "hard", "question": {"en": "[Olympiad] Find the remainder when 10^868 is divided by prime 13:", "hi": "[ओलंपियाड] 10^868 को अभाज्य 13 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "6", "hi": "6"}, {"en": "5", "hi": "5"}, {"en": "4", "hi": "4"}, {"en": "3", "hi": "3"}]}, {"id": "maths-probability_Q170", "difficulty": "hard", "question": {"en": "[JEE Main] For parabola y² = 88x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 88x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "22, (88, 0)", "hi": "22, (88, 0)"}, {"en": "88, (0, 22)", "hi": "88, (0, 22)"}, {"en": "44, (22, 0)", "hi": "44, (22, 0)"}, {"en": "88, (22, 0)", "hi": "88, (22, 0)"}]}, {"id": "maths-probability_Q171", "difficulty": "hard", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 5 dividing (21^625 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (21^625 − 1) को विभाजित करने वाली 5 की अधिकतम घात है:"}, "options": [{"en": "4", "hi": "4"}, {"en": "7", "hi": "7"}, {"en": "6", "hi": "6"}, {"en": "5", "hi": "5"}]}, {"id": "maths-probability_Q172", "difficulty": "hard", "question": {"en": "[JEE Adv] If |z − (-3 + -9i)| ≤ 3, maximum value of |z − (-1 + -1i)| is:", "hi": "[JEE Adv] यदि |z − (-3 + -9i)| ≤ 3 हो, तो |z − (-1 + -1i)| का अधिकतम मान है:"}, "options": [{"en": "5.25", "hi": "5.25"}, {"en": "14.25", "hi": "14.25"}, {"en": "8.25", "hi": "8.25"}, {"en": "11.25", "hi": "11.25"}]}, {"id": "maths-probability_Q173", "difficulty": "hard", "question": {"en": "[Olympiad] Find the remainder when 15^730 is divided by prime 17:", "hi": "[ओलंपियाड] 15^730 को अभाज्य 17 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "5", "hi": "5"}, {"en": "6", "hi": "6"}, {"en": "4", "hi": "4"}, {"en": "7", "hi": "7"}]}, {"id": "maths-probability_Q174", "difficulty": "hard", "question": {"en": "[JEE Main] For parabola y² = 24x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 24x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "6, (24, 0)", "hi": "6, (24, 0)"}, {"en": "24, (6, 0)", "hi": "24, (6, 0)"}, {"en": "24, (0, 6)", "hi": "24, (0, 6)"}, {"en": "12, (6, 0)", "hi": "12, (6, 0)"}]}, {"id": "maths-probability_Q175", "difficulty": "hard", "question": {"en": "[JEE Main] Number of ways to choose 2 objects from 11 distinct items is:", "hi": "[JEE Main] 11 भिन्न वस्तुओं में से 2 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "66", "hi": "66"}, {"en": "110", "hi": "110"}, {"en": "55", "hi": "55"}, {"en": "53", "hi": "53"}]}, {"id": "maths-probability_Q176", "difficulty": "hard", "question": {"en": "[JEE Adv] If |z − (10 + 12i)| ≤ 4, maximum value of |z − (-8 + 7i)| is:", "hi": "[JEE Adv] यदि |z − (10 + 12i)| ≤ 4 हो, तो |z − (-8 + 7i)| का अधिकतम मान है:"}, "options": [{"en": "22.68", "hi": "22.68"}, {"en": "14.68", "hi": "14.68"}, {"en": "25.68", "hi": "25.68"}, {"en": "18.68", "hi": "18.68"}]}, {"id": "maths-probability_Q177", "difficulty": "hard", "question": {"en": "[Olympiad] Find the remainder when 8^435 is divided by prime 11:", "hi": "[ओलंपियाड] 8^435 को अभाज्य 11 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "2", "hi": "2"}, {"en": "0", "hi": "0"}, {"en": "1", "hi": "1"}, {"en": "10", "hi": "10"}]}, {"id": "maths-probability_Q178", "difficulty": "hard", "question": {"en": "[JEE Main] For parabola y² = 164x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 164x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "41, (164, 0)", "hi": "41, (164, 0)"}, {"en": "82, (41, 0)", "hi": "82, (41, 0)"}, {"en": "164, (0, 41)", "hi": "164, (0, 41)"}, {"en": "164, (41, 0)", "hi": "164, (41, 0)"}]}, {"id": "maths-probability_Q179", "difficulty": "hard", "question": {"en": "[JEE Main] Number of ways to choose 3 objects from 16 distinct items is:", "hi": "[JEE Main] 16 भिन्न वस्तुओं में से 3 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "560", "hi": "560"}, {"en": "576", "hi": "576"}, {"en": "557", "hi": "557"}, {"en": "3360", "hi": "3360"}]}, {"id": "maths-probability_Q180", "difficulty": "hard", "question": {"en": "[JEE Adv] If |z − (-1 + -11i)| ≤ 2, maximum value of |z − (-4 + -2i)| is:", "hi": "[JEE Adv] यदि |z − (-1 + -11i)| ≤ 2 हो, तो |z − (-4 + -2i)| का अधिकतम मान है:"}, "options": [{"en": "7.49", "hi": "7.49"}, {"en": "14.49", "hi": "14.49"}, {"en": "9.49", "hi": "9.49"}, {"en": "11.49", "hi": "11.49"}]}, {"id": "maths-probability_Q181", "difficulty": "hard", "question": {"en": "[Olympiad] Find the remainder when 6^436 is divided by prime 7:", "hi": "[ओलंपियाड] 6^436 को अभाज्य 7 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "3", "hi": "3"}, {"en": "1", "hi": "1"}, {"en": "4", "hi": "4"}, {"en": "2", "hi": "2"}]}, {"id": "maths-probability_Q182", "difficulty": "hard", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 3 dividing (13^3 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (13^3 − 1) को विभाजित करने वाली 3 की अधिकतम घात है:"}, "options": [{"en": "4", "hi": "4"}, {"en": "2", "hi": "2"}, {"en": "3", "hi": "3"}, {"en": "1", "hi": "1"}]}, {"id": "maths-probability_Q183", "difficulty": "hard", "question": {"en": "[JEE Main] Number of ways to choose 7 objects from 16 distinct items is:", "hi": "[JEE Main] 16 भिन्न वस्तुओं में से 7 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "11456", "hi": "11456"}, {"en": "57657600", "hi": "57657600"}, {"en": "11440", "hi": "11440"}, {"en": "11433", "hi": "11433"}]}, {"id": "maths-probability_Q184", "difficulty": "hard", "question": {"en": "[JEE Adv] If |z − (1 + 10i)| ≤ 3, maximum value of |z − (3 + 1i)| is:", "hi": "[JEE Adv] यदि |z − (1 + 10i)| ≤ 3 हो, तो |z − (3 + 1i)| का अधिकतम मान है:"}, "options": [{"en": "15.22", "hi": "15.22"}, {"en": "9.22", "hi": "9.22"}, {"en": "6.22", "hi": "6.22"}, {"en": "12.22", "hi": "12.22"}]}, {"id": "maths-probability_Q185", "difficulty": "hard", "question": {"en": "[Olympiad] Find the remainder when 3^310 is divided by prime 5:", "hi": "[ओलंपियाड] 3^310 को अभाज्य 5 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "1", "hi": "1"}, {"en": "0", "hi": "0"}, {"en": "2", "hi": "2"}, {"en": "4", "hi": "4"}]}, {"id": "maths-probability_Q186", "difficulty": "hard", "question": {"en": "[JEE Adv] Evaluate lim(x→0) [tan(3x) − sin(3x)] / x³:", "hi": "[JEE Adv] lim(x→0) [tan(3x) − sin(3x)] / x³ का मान है:"}, "options": [{"en": "27", "hi": "27"}, {"en": "4.5", "hi": "4.5"}, {"en": "13.5", "hi": "13.5"}, {"en": "1.5", "hi": "1.5"}]}, {"id": "maths-probability_Q187", "difficulty": "hard", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 7 dividing (15^49 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (15^49 − 1) को विभाजित करने वाली 7 की अधिकतम घात है:"}, "options": [{"en": "3", "hi": "3"}, {"en": "2", "hi": "2"}, {"en": "5", "hi": "5"}, {"en": "4", "hi": "4"}]}, {"id": "maths-probability_Q188", "difficulty": "hard", "question": {"en": "[JEE Adv] If |z − (2 + 7i)| ≤ 6, maximum value of |z − (3 + 10i)| is:", "hi": "[JEE Adv] यदि |z − (2 + 7i)| ≤ 6 हो, तो |z − (3 + 10i)| का अधिकतम मान है:"}, "options": [{"en": "12.16", "hi": "12.16"}, {"en": "9.16", "hi": "9.16"}, {"en": "3.16", "hi": "3.16"}, {"en": "2.84", "hi": "2.84"}]}, {"id": "maths-probability_Q189", "difficulty": "hard", "question": {"en": "[Olympiad] Find the remainder when 6^762 is divided by prime 13:", "hi": "[ओलंपियाड] 6^762 को अभाज्य 13 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "0", "hi": "0"}, {"en": "2", "hi": "2"}, {"en": "12", "hi": "12"}, {"en": "1", "hi": "1"}]}, {"id": "maths-probability_Q190", "difficulty": "hard", "question": {"en": "[JEE Main] For parabola y² = 176x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 176x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "44, (176, 0)", "hi": "44, (176, 0)"}, {"en": "176, (0, 44)", "hi": "176, (0, 44)"}, {"en": "88, (44, 0)", "hi": "88, (44, 0)"}, {"en": "176, (44, 0)", "hi": "176, (44, 0)"}]}, {"id": "maths-probability_Q191", "difficulty": "hard", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 3 dividing (7^3 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (7^3 − 1) को विभाजित करने वाली 3 की अधिकतम घात है:"}, "options": [{"en": "3", "hi": "3"}, {"en": "1", "hi": "1"}, {"en": "4", "hi": "4"}, {"en": "2", "hi": "2"}]}, {"id": "maths-probability_Q192", "difficulty": "hard", "question": {"en": "[JEE Main] Number of ways to choose 3 objects from 10 distinct items is:", "hi": "[JEE Main] 10 भिन्न वस्तुओं में से 3 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "117", "hi": "117"}, {"en": "720", "hi": "720"}, {"en": "120", "hi": "120"}, {"en": "130", "hi": "130"}]}, {"id": "maths-probability_Q193", "difficulty": "hard", "question": {"en": "[JEE Adv] If |z − (4 + -11i)| ≤ 4, maximum value of |z − (-2 + -8i)| is:", "hi": "[JEE Adv] यदि |z − (4 + -11i)| ≤ 4 हो, तो |z − (-2 + -8i)| का अधिकतम मान है:"}, "options": [{"en": "6.71", "hi": "6.71"}, {"en": "2.71", "hi": "2.71"}, {"en": "13.71", "hi": "13.71"}, {"en": "10.71", "hi": "10.71"}]}, {"id": "maths-probability_Q194", "difficulty": "hard", "question": {"en": "[Olympiad] Find the remainder when 2^484 is divided by prime 7:", "hi": "[ओलंपियाड] 2^484 को अभाज्य 7 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "4", "hi": "4"}, {"en": "2", "hi": "2"}, {"en": "5", "hi": "5"}, {"en": "3", "hi": "3"}]}, {"id": "maths-probability_Q195", "difficulty": "hard", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 11 dividing (23^14641 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (23^14641 − 1) को विभाजित करने वाली 11 की अधिकतम घात है:"}, "options": [{"en": "4", "hi": "4"}, {"en": "7", "hi": "7"}, {"en": "6", "hi": "6"}, {"en": "5", "hi": "5"}]}, {"id": "maths-probability_Q196", "difficulty": "hard", "question": {"en": "[JEE Main] Number of ways to choose 3 objects from 12 distinct items is:", "hi": "[JEE Main] 12 भिन्न वस्तुओं में से 3 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "232", "hi": "232"}, {"en": "220", "hi": "220"}, {"en": "1320", "hi": "1320"}, {"en": "217", "hi": "217"}]}, {"id": "maths-probability_Q197", "difficulty": "hard", "question": {"en": "[JEE Adv] If |z − (11 + 3i)| ≤ 4, maximum value of |z − (12 + 5i)| is:", "hi": "[JEE Adv] यदि |z − (11 + 3i)| ≤ 4 हो, तो |z − (12 + 5i)| का अधिकतम मान है:"}, "options": [{"en": "1.76", "hi": "1.76"}, {"en": "2.24", "hi": "2.24"}, {"en": "6.24", "hi": "6.24"}, {"en": "9.24", "hi": "9.24"}]}, {"id": "maths-probability_Q198", "difficulty": "hard", "question": {"en": "[Olympiad] Find the remainder when 2^126 is divided by prime 5:", "hi": "[ओलंपियाड] 2^126 को अभाज्य 5 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "4", "hi": "4"}, {"en": "0", "hi": "0"}, {"en": "1", "hi": "1"}, {"en": "2", "hi": "2"}]}, {"id": "maths-probability_Q199", "difficulty": "hard", "question": {"en": "[JEE Adv] Evaluate lim(x→0) [tan(9x) − sin(9x)] / x³:", "hi": "[JEE Adv] lim(x→0) [tan(9x) − sin(9x)] / x³ का मान है:"}, "options": [{"en": "729", "hi": "729"}, {"en": "364.5", "hi": "364.5"}, {"en": "121.5", "hi": "121.5"}, {"en": "4.5", "hi": "4.5"}]}, {"id": "maths-probability_Q200", "difficulty": "hard", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 11 dividing (34^121 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (34^121 − 1) को विभाजित करने वाली 11 की अधिकतम घात है:"}, "options": [{"en": "2", "hi": "2"}, {"en": "5", "hi": "5"}, {"en": "4", "hi": "4"}, {"en": "3", "hi": "3"}]}, {"id": "maths-probability_Q201", "difficulty": "hard", "question": {"en": "[JEE Adv] If |z − (4 + 5i)| ≤ 1, maximum value of |z − (0 + 5i)| is:", "hi": "[JEE Adv] यदि |z − (4 + 5i)| ≤ 1 हो, तो |z − (0 + 5i)| का अधिकतम मान है:"}, "options": [{"en": "3.0", "hi": "3.0"}, {"en": "5.0", "hi": "5.0"}, {"en": "8.0", "hi": "8.0"}, {"en": "4.0", "hi": "4.0"}]}, {"id": "maths-probability_Q202", "difficulty": "hard", "question": {"en": "[Olympiad] Find the remainder when 6^131 is divided by prime 17:", "hi": "[ओलंपियाड] 6^131 को अभाज्य 17 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "15", "hi": "15"}, {"en": "13", "hi": "13"}, {"en": "12", "hi": "12"}, {"en": "14", "hi": "14"}]}, {"id": "maths-probability_Q203", "difficulty": "hard", "question": {"en": "[JEE Adv] Evaluate lim(x→0) [tan(6x) − sin(6x)] / x³:", "hi": "[JEE Adv] lim(x→0) [tan(6x) − sin(6x)] / x³ का मान है:"}, "options": [{"en": "36.0", "hi": "36.0"}, {"en": "216", "hi": "216"}, {"en": "3.0", "hi": "3.0"}, {"en": "108.0", "hi": "108.0"}]}, {"id": "maths-probability_Q204", "difficulty": "hard", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 11 dividing (56^121 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (56^121 − 1) को विभाजित करने वाली 11 की अधिकतम घात है:"}, "options": [{"en": "3", "hi": "3"}, {"en": "2", "hi": "2"}, {"en": "5", "hi": "5"}, {"en": "4", "hi": "4"}]}, {"id": "maths-probability_Q205", "difficulty": "hard", "question": {"en": "[JEE Adv] If |z − (6 + -6i)| ≤ 5, maximum value of |z − (-2 + 3i)| is:", "hi": "[JEE Adv] यदि |z − (6 + -6i)| ≤ 5 हो, तो |z − (-2 + 3i)| का अधिकतम मान है:"}, "options": [{"en": "17.04", "hi": "17.04"}, {"en": "12.04", "hi": "12.04"}, {"en": "20.04", "hi": "20.04"}, {"en": "7.04", "hi": "7.04"}]}, {"id": "maths-probability_Q206", "difficulty": "hard", "question": {"en": "[Olympiad] Find the remainder when 6^77 is divided by prime 11:", "hi": "[ओलंपियाड] 6^77 को अभाज्य 11 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "8", "hi": "8"}, {"en": "10", "hi": "10"}, {"en": "9", "hi": "9"}, {"en": "0", "hi": "0"}]}, {"id": "maths-probability_Q207", "difficulty": "hard", "question": {"en": "[JEE Main] For parabola y² = 40x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 40x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "10, (40, 0)", "hi": "10, (40, 0)"}, {"en": "40, (0, 10)", "hi": "40, (0, 10)"}, {"en": "40, (10, 0)", "hi": "40, (10, 0)"}, {"en": "20, (10, 0)", "hi": "20, (10, 0)"}]}, {"id": "maths-probability_Q208", "difficulty": "hard", "question": {"en": "[JEE Main] Number of ways to choose 2 objects from 13 distinct items is:", "hi": "[JEE Main] 13 भिन्न वस्तुओं में से 2 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "156", "hi": "156"}, {"en": "91", "hi": "91"}, {"en": "76", "hi": "76"}, {"en": "78", "hi": "78"}]}, {"id": "maths-probability_Q209", "difficulty": "hard", "question": {"en": "[JEE Adv] If |z − (2 + -3i)| ≤ 4, maximum value of |z − (4 + -8i)| is:", "hi": "[JEE Adv] यदि |z − (2 + -3i)| ≤ 4 हो, तो |z − (4 + -8i)| का अधिकतम मान है:"}, "options": [{"en": "1.39", "hi": "1.39"}, {"en": "12.39", "hi": "12.39"}, {"en": "9.39", "hi": "9.39"}, {"en": "5.39", "hi": "5.39"}]}, {"id": "maths-probability_Q210", "difficulty": "hard", "question": {"en": "[Olympiad] Find the remainder when 6^785 is divided by prime 11:", "hi": "[ओलंपियाड] 6^785 को अभाज्य 11 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "0", "hi": "0"}, {"en": "1", "hi": "1"}, {"en": "2", "hi": "2"}, {"en": "10", "hi": "10"}]}, {"id": "maths-probability_Q211", "difficulty": "olympiad", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 11 dividing (56^1331 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (56^1331 − 1) को विभाजित करने वाली 11 की अधिकतम घात है:"}, "options": [{"en": "3", "hi": "3"}, {"en": "6", "hi": "6"}, {"en": "5", "hi": "5"}, {"en": "4", "hi": "4"}]}, {"id": "maths-probability_Q212", "difficulty": "olympiad", "question": {"en": "[JEE Main] Number of ways to choose 2 objects from 17 distinct items is:", "hi": "[JEE Main] 17 भिन्न वस्तुओं में से 2 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "134", "hi": "134"}, {"en": "153", "hi": "153"}, {"en": "136", "hi": "136"}, {"en": "272", "hi": "272"}]}, {"id": "maths-probability_Q213", "difficulty": "olympiad", "question": {"en": "[JEE Adv] If |z − (-6 + 4i)| ≤ 4, maximum value of |z − (11 + -1i)| is:", "hi": "[JEE Adv] यदि |z − (-6 + 4i)| ≤ 4 हो, तो |z − (11 + -1i)| का अधिकतम मान है:"}, "options": [{"en": "17.72", "hi": "17.72"}, {"en": "13.72", "hi": "13.72"}, {"en": "24.72", "hi": "24.72"}, {"en": "21.72", "hi": "21.72"}]}, {"id": "maths-probability_Q214", "difficulty": "olympiad", "question": {"en": "[Olympiad] Find the remainder when 4^402 is divided by prime 19:", "hi": "[ओलंपियाड] 4^402 को अभाज्य 19 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "12", "hi": "12"}, {"en": "14", "hi": "14"}, {"en": "13", "hi": "13"}, {"en": "11", "hi": "11"}]}, {"id": "maths-probability_Q215", "difficulty": "olympiad", "question": {"en": "[JEE Main] For parabola y² = 12x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 12x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "3, (12, 0)", "hi": "3, (12, 0)"}, {"en": "12, (3, 0)", "hi": "12, (3, 0)"}, {"en": "6, (3, 0)", "hi": "6, (3, 0)"}, {"en": "12, (0, 3)", "hi": "12, (0, 3)"}]}, {"id": "maths-probability_Q216", "difficulty": "olympiad", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 11 dividing (45^121 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (45^121 − 1) को विभाजित करने वाली 11 की अधिकतम घात है:"}, "options": [{"en": "5", "hi": "5"}, {"en": "3", "hi": "3"}, {"en": "4", "hi": "4"}, {"en": "2", "hi": "2"}]}, {"id": "maths-probability_Q217", "difficulty": "olympiad", "question": {"en": "[JEE Adv] If |z − (-12 + -1i)| ≤ 1, maximum value of |z − (-10 + 2i)| is:", "hi": "[JEE Adv] यदि |z − (-12 + -1i)| ≤ 1 हो, तो |z − (-10 + 2i)| का अधिकतम मान है:"}, "options": [{"en": "3.61", "hi": "3.61"}, {"en": "2.61", "hi": "2.61"}, {"en": "7.61", "hi": "7.61"}, {"en": "4.61", "hi": "4.61"}]}, {"id": "maths-probability_Q218", "difficulty": "olympiad", "question": {"en": "[Olympiad] Find the remainder when 4^298 is divided by prime 7:", "hi": "[ओलंपियाड] 4^298 को अभाज्य 7 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "0", "hi": "0"}, {"en": "6", "hi": "6"}, {"en": "5", "hi": "5"}, {"en": "4", "hi": "4"}]}, {"id": "maths-probability_Q219", "difficulty": "olympiad", "question": {"en": "[JEE Main] For parabola y² = 180x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 180x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "45, (180, 0)", "hi": "45, (180, 0)"}, {"en": "90, (45, 0)", "hi": "90, (45, 0)"}, {"en": "180, (45, 0)", "hi": "180, (45, 0)"}, {"en": "180, (0, 45)", "hi": "180, (0, 45)"}]}, {"id": "maths-probability_Q220", "difficulty": "olympiad", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 3 dividing (4^81 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (4^81 − 1) को विभाजित करने वाली 3 की अधिकतम घात है:"}, "options": [{"en": "7", "hi": "7"}, {"en": "6", "hi": "6"}, {"en": "4", "hi": "4"}, {"en": "5", "hi": "5"}]}, {"id": "maths-probability_Q221", "difficulty": "olympiad", "question": {"en": "[JEE Main] Number of ways to choose 3 objects from 17 distinct items is:", "hi": "[JEE Main] 17 भिन्न वस्तुओं में से 3 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "697", "hi": "697"}, {"en": "677", "hi": "677"}, {"en": "4080", "hi": "4080"}, {"en": "680", "hi": "680"}]}, {"id": "maths-probability_Q222", "difficulty": "olympiad", "question": {"en": "[JEE Adv] If |z − (-7 + 9i)| ≤ 2, maximum value of |z − (0 + 12i)| is:", "hi": "[JEE Adv] यदि |z − (-7 + 9i)| ≤ 2 हो, तो |z − (0 + 12i)| का अधिकतम मान है:"}, "options": [{"en": "7.62", "hi": "7.62"}, {"en": "5.62", "hi": "5.62"}, {"en": "9.62", "hi": "9.62"}, {"en": "12.62", "hi": "12.62"}]}, {"id": "maths-probability_Q223", "difficulty": "olympiad", "question": {"en": "[Olympiad] Find the remainder when 5^650 is divided by prime 13:", "hi": "[ओलंपियाड] 5^650 को अभाज्य 13 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "1", "hi": "1"}, {"en": "12", "hi": "12"}, {"en": "2", "hi": "2"}, {"en": "0", "hi": "0"}]}, {"id": "maths-probability_Q224", "difficulty": "olympiad", "question": {"en": "[JEE Adv] If |z − (-8 + 1i)| ≤ 3, maximum value of |z − (-1 + -9i)| is:", "hi": "[JEE Adv] यदि |z − (-8 + 1i)| ≤ 3 हो, तो |z − (-1 + -9i)| का अधिकतम मान है:"}, "options": [{"en": "15.21", "hi": "15.21"}, {"en": "12.21", "hi": "12.21"}, {"en": "18.21", "hi": "18.21"}, {"en": "9.21", "hi": "9.21"}]}, {"id": "maths-probability_Q225", "difficulty": "olympiad", "question": {"en": "[Olympiad] Find the remainder when 3^239 is divided by prime 7:", "hi": "[ओलंपियाड] 3^239 को अभाज्य 7 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "1", "hi": "1"}, {"en": "5", "hi": "5"}, {"en": "0", "hi": "0"}, {"en": "6", "hi": "6"}]}, {"id": "maths-probability_Q226", "difficulty": "olympiad", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 5 dividing (16^5 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (16^5 − 1) को विभाजित करने वाली 5 की अधिकतम घात है:"}, "options": [{"en": "2", "hi": "2"}, {"en": "4", "hi": "4"}, {"en": "1", "hi": "1"}, {"en": "3", "hi": "3"}]}, {"id": "maths-probability_Q227", "difficulty": "olympiad", "question": {"en": "[JEE Main] Number of ways to choose 7 objects from 11 distinct items is:", "hi": "[JEE Main] 11 भिन्न वस्तुओं में से 7 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "323", "hi": "323"}, {"en": "330", "hi": "330"}, {"en": "1663200", "hi": "1663200"}, {"en": "341", "hi": "341"}]}, {"id": "maths-probability_Q228", "difficulty": "olympiad", "question": {"en": "[JEE Adv] If |z − (-2 + 6i)| ≤ 2, maximum value of |z − (-2 + 9i)| is:", "hi": "[JEE Adv] यदि |z − (-2 + 6i)| ≤ 2 हो, तो |z − (-2 + 9i)| का अधिकतम मान है:"}, "options": [{"en": "3.0", "hi": "3.0"}, {"en": "1.0", "hi": "1.0"}, {"en": "8.0", "hi": "8.0"}, {"en": "5.0", "hi": "5.0"}]}, {"id": "maths-probability_Q229", "difficulty": "olympiad", "question": {"en": "[Olympiad] Find the remainder when 4^34 is divided by prime 5:", "hi": "[ओलंपियाड] 4^34 को अभाज्य 5 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "1", "hi": "1"}, {"en": "3", "hi": "3"}, {"en": "2", "hi": "2"}, {"en": "4", "hi": "4"}]}, {"id": "maths-probability_Q230", "difficulty": "olympiad", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 3 dividing (13^27 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (13^27 − 1) को विभाजित करने वाली 3 की अधिकतम घात है:"}, "options": [{"en": "6", "hi": "6"}, {"en": "3", "hi": "3"}, {"en": "4", "hi": "4"}, {"en": "5", "hi": "5"}]}, {"id": "maths-probability_Q231", "difficulty": "olympiad", "question": {"en": "[JEE Main] Number of ways to choose 6 objects from 16 distinct items is:", "hi": "[JEE Main] 16 भिन्न वस्तुओं में से 6 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "8008", "hi": "8008"}, {"en": "8002", "hi": "8002"}, {"en": "8024", "hi": "8024"}, {"en": "5765760", "hi": "5765760"}]}, {"id": "maths-probability_Q232", "difficulty": "olympiad", "question": {"en": "[JEE Adv] If |z − (12 + 11i)| ≤ 3, maximum value of |z − (-10 + -11i)| is:", "hi": "[JEE Adv] यदि |z − (12 + 11i)| ≤ 3 हो, तो |z − (-10 + -11i)| का अधिकतम मान है:"}, "options": [{"en": "31.11", "hi": "31.11"}, {"en": "34.11", "hi": "34.11"}, {"en": "37.11", "hi": "37.11"}, {"en": "28.11", "hi": "28.11"}]}, {"id": "maths-probability_Q233", "difficulty": "olympiad", "question": {"en": "[Olympiad] Find the remainder when 2^179 is divided by prime 5:", "hi": "[ओलंपियाड] 2^179 को अभाज्य 5 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "3", "hi": "3"}, {"en": "0", "hi": "0"}, {"en": "1", "hi": "1"}, {"en": "4", "hi": "4"}]}, {"id": "maths-probability_Q234", "difficulty": "olympiad", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 11 dividing (34^14641 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (34^14641 − 1) को विभाजित करने वाली 11 की अधिकतम घात है:"}, "options": [{"en": "6", "hi": "6"}, {"en": "4", "hi": "4"}, {"en": "5", "hi": "5"}, {"en": "7", "hi": "7"}]}, {"id": "maths-probability_Q235", "difficulty": "olympiad", "question": {"en": "[JEE Adv] If |z − (12 + 5i)| ≤ 2, maximum value of |z − (10 + 4i)| is:", "hi": "[JEE Adv] यदि |z − (12 + 5i)| ≤ 2 हो, तो |z − (10 + 4i)| का अधिकतम मान है:"}, "options": [{"en": "2.24", "hi": "2.24"}, {"en": "0.24", "hi": "0.24"}, {"en": "7.24", "hi": "7.24"}, {"en": "4.24", "hi": "4.24"}]}, {"id": "maths-probability_Q236", "difficulty": "olympiad", "question": {"en": "[Olympiad] Find the remainder when 5^414 is divided by prime 17:", "hi": "[ओलंपियाड] 5^414 को अभाज्य 17 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "15", "hi": "15"}, {"en": "16", "hi": "16"}, {"en": "1", "hi": "1"}, {"en": "0", "hi": "0"}]}, {"id": "maths-probability_Q237", "difficulty": "olympiad", "question": {"en": "[JEE Adv] If |z − (6 + 9i)| ≤ 6, maximum value of |z − (-7 + 11i)| is:", "hi": "[JEE Adv] यदि |z − (6 + 9i)| ≤ 6 हो, तो |z − (-7 + 11i)| का अधिकतम मान है:"}, "options": [{"en": "13.15", "hi": "13.15"}, {"en": "7.15", "hi": "7.15"}, {"en": "22.15", "hi": "22.15"}, {"en": "19.15", "hi": "19.15"}]}, {"id": "maths-probability_Q238", "difficulty": "olympiad", "question": {"en": "[Olympiad] Find the remainder when 5^545 is divided by prime 13:", "hi": "[ओलंपियाड] 5^545 को अभाज्य 13 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "7", "hi": "7"}, {"en": "8", "hi": "8"}, {"en": "5", "hi": "5"}, {"en": "6", "hi": "6"}]}, {"id": "maths-probability_Q239", "difficulty": "olympiad", "question": {"en": "[JEE Adv] Evaluate lim(x→0) [tan(22x) − sin(22x)] / x³:", "hi": "[JEE Adv] lim(x→0) [tan(22x) − sin(22x)] / x³ का मान है:"}, "options": [{"en": "11.0", "hi": "11.0"}, {"en": "10648", "hi": "10648"}, {"en": "5324.0", "hi": "5324.0"}, {"en": "1774.67", "hi": "1774.67"}]}, {"id": "maths-probability_Q240", "difficulty": "olympiad", "question": {"en": "[JEE Adv] If |z − (-6 + -2i)| ≤ 1, maximum value of |z − (10 + -9i)| is:", "hi": "[JEE Adv] यदि |z − (-6 + -2i)| ≤ 1 हो, तो |z − (10 + -9i)| का अधिकतम मान है:"}, "options": [{"en": "18.46", "hi": "18.46"}, {"en": "21.46", "hi": "21.46"}, {"en": "17.46", "hi": "17.46"}, {"en": "16.46", "hi": "16.46"}]}, {"id": "maths-probability_Q241", "difficulty": "olympiad", "question": {"en": "[Olympiad] Find the remainder when 12^474 is divided by prime 13:", "hi": "[ओलंपियाड] 12^474 को अभाज्य 13 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "4", "hi": "4"}, {"en": "1", "hi": "1"}, {"en": "2", "hi": "2"}, {"en": "3", "hi": "3"}]}, {"id": "maths-probability_Q242", "difficulty": "olympiad", "question": {"en": "[JEE Main] For parabola y² = 44x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 44x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "44, (11, 0)", "hi": "44, (11, 0)"}, {"en": "44, (0, 11)", "hi": "44, (0, 11)"}, {"en": "22, (11, 0)", "hi": "22, (11, 0)"}, {"en": "11, (44, 0)", "hi": "11, (44, 0)"}]}, {"id": "maths-probability_Q243", "difficulty": "olympiad", "question": {"en": "[JEE Main] Number of ways to choose 5 objects from 7 distinct items is:", "hi": "[JEE Main] 7 भिन्न वस्तुओं में से 5 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "28", "hi": "28"}, {"en": "2520", "hi": "2520"}, {"en": "16", "hi": "16"}, {"en": "21", "hi": "21"}]}, {"id": "maths-probability_Q244", "difficulty": "olympiad", "question": {"en": "[JEE Adv] If |z − (1 + 9i)| ≤ 6, maximum value of |z − (10 + 0i)| is:", "hi": "[JEE Adv] यदि |z − (1 + 9i)| ≤ 6 हो, तो |z − (10 + 0i)| का अधिकतम मान है:"}, "options": [{"en": "12.73", "hi": "12.73"}, {"en": "18.73", "hi": "18.73"}, {"en": "6.73", "hi": "6.73"}, {"en": "21.73", "hi": "21.73"}]}, {"id": "maths-probability_Q245", "difficulty": "olympiad", "question": {"en": "[Olympiad] Find the remainder when 2^232 is divided by prime 7:", "hi": "[ओलंपियाड] 2^232 को अभाज्य 7 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "2", "hi": "2"}, {"en": "4", "hi": "4"}, {"en": "5", "hi": "5"}, {"en": "3", "hi": "3"}]}, {"id": "maths-probability_Q246", "difficulty": "olympiad", "question": {"en": "[JEE Main] Number of ways to choose 4 objects from 9 distinct items is:", "hi": "[JEE Main] 9 भिन्न वस्तुओं में से 4 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "126", "hi": "126"}, {"en": "3024", "hi": "3024"}, {"en": "135", "hi": "135"}, {"en": "122", "hi": "122"}]}, {"id": "maths-probability_Q247", "difficulty": "olympiad", "question": {"en": "[JEE Adv] If |z − (-3 + -2i)| ≤ 6, maximum value of |z − (8 + -9i)| is:", "hi": "[JEE Adv] यदि |z − (-3 + -2i)| ≤ 6 हो, तो |z − (8 + -9i)| का अधिकतम मान है:"}, "options": [{"en": "22.04", "hi": "22.04"}, {"en": "7.04", "hi": "7.04"}, {"en": "13.04", "hi": "13.04"}, {"en": "19.04", "hi": "19.04"}]}, {"id": "maths-probability_Q248", "difficulty": "olympiad", "question": {"en": "[Olympiad] Find the remainder when 16^759 is divided by prime 19:", "hi": "[ओलंपियाड] 16^759 को अभाज्य 19 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "12", "hi": "12"}, {"en": "13", "hi": "13"}, {"en": "14", "hi": "14"}, {"en": "11", "hi": "11"}]}, {"id": "maths-probability_Q249", "difficulty": "olympiad", "question": {"en": "[JEE Adv] Evaluate lim(x→0) [tan(5x) − sin(5x)] / x³:", "hi": "[JEE Adv] lim(x→0) [tan(5x) − sin(5x)] / x³ का मान है:"}, "options": [{"en": "2.5", "hi": "2.5"}, {"en": "20.83", "hi": "20.83"}, {"en": "125", "hi": "125"}, {"en": "62.5", "hi": "62.5"}]}, {"id": "maths-probability_Q250", "difficulty": "olympiad", "question": {"en": "[JEE Main] For parabola y² = 152x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 152x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "152, (38, 0)", "hi": "152, (38, 0)"}, {"en": "38, (152, 0)", "hi": "38, (152, 0)"}, {"en": "76, (38, 0)", "hi": "76, (38, 0)"}, {"en": "152, (0, 38)", "hi": "152, (0, 38)"}]}, {"id": "maths-probability_Q251", "difficulty": "olympiad", "question": {"en": "[JEE Main] Number of ways to choose 2 objects from 9 distinct items is:", "hi": "[JEE Main] 9 भिन्न वस्तुओं में से 2 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "45", "hi": "45"}, {"en": "36", "hi": "36"}, {"en": "34", "hi": "34"}, {"en": "72", "hi": "72"}]}, {"id": "maths-probability_Q252", "difficulty": "olympiad", "question": {"en": "[JEE Adv] If |z − (-9 + 10i)| ≤ 4, maximum value of |z − (-1 + 10i)| is:", "hi": "[JEE Adv] यदि |z − (-9 + 10i)| ≤ 4 हो, तो |z − (-1 + 10i)| का अधिकतम मान है:"}, "options": [{"en": "8.0", "hi": "8.0"}, {"en": "15.0", "hi": "15.0"}, {"en": "4.0", "hi": "4.0"}, {"en": "12.0", "hi": "12.0"}]}, {"id": "maths-probability_Q253", "difficulty": "olympiad", "question": {"en": "[Olympiad] Find the remainder when 4^783 is divided by prime 11:", "hi": "[ओलंपियाड] 4^783 को अभाज्य 11 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "10", "hi": "10"}, {"en": "1", "hi": "1"}, {"en": "9", "hi": "9"}, {"en": "0", "hi": "0"}]}, {"id": "maths-probability_Q254", "difficulty": "olympiad", "question": {"en": "[JEE Main] For parabola y² = 84x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 84x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "84, (0, 21)", "hi": "84, (0, 21)"}, {"en": "84, (21, 0)", "hi": "84, (21, 0)"}, {"en": "42, (21, 0)", "hi": "42, (21, 0)"}, {"en": "21, (84, 0)", "hi": "21, (84, 0)"}]}, {"id": "maths-probability_Q255", "difficulty": "olympiad", "question": {"en": "[JEE Adv] If |z − (4 + -10i)| ≤ 3, maximum value of |z − (8 + 1i)| is:", "hi": "[JEE Adv] यदि |z − (4 + -10i)| ≤ 3 हो, तो |z − (8 + 1i)| का अधिकतम मान है:"}, "options": [{"en": "8.7", "hi": "8.7"}, {"en": "17.7", "hi": "17.7"}, {"en": "11.7", "hi": "11.7"}, {"en": "14.7", "hi": "14.7"}]}, {"id": "maths-probability_Q256", "difficulty": "olympiad", "question": {"en": "[Olympiad] Find the remainder when 7^215 is divided by prime 13:", "hi": "[ओलंपियाड] 7^215 को अभाज्य 13 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "4", "hi": "4"}, {"en": "2", "hi": "2"}, {"en": "3", "hi": "3"}, {"en": "5", "hi": "5"}]}, {"id": "maths-probability_Q257", "difficulty": "olympiad", "question": {"en": "[JEE Main] For parabola y² = 168x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 168x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "42, (168, 0)", "hi": "42, (168, 0)"}, {"en": "84, (42, 0)", "hi": "84, (42, 0)"}, {"en": "168, (42, 0)", "hi": "168, (42, 0)"}, {"en": "168, (0, 42)", "hi": "168, (0, 42)"}]}, {"id": "maths-probability_Q258", "difficulty": "olympiad", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 7 dividing (29^49 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (29^49 − 1) को विभाजित करने वाली 7 की अधिकतम घात है:"}, "options": [{"en": "4", "hi": "4"}, {"en": "3", "hi": "3"}, {"en": "5", "hi": "5"}, {"en": "2", "hi": "2"}]}, {"id": "maths-probability_Q259", "difficulty": "olympiad", "question": {"en": "[JEE Main] Number of ways to choose 2 objects from 18 distinct items is:", "hi": "[JEE Main] 18 भिन्न वस्तुओं में से 2 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "151", "hi": "151"}, {"en": "306", "hi": "306"}, {"en": "153", "hi": "153"}, {"en": "171", "hi": "171"}]}, {"id": "maths-probability_Q260", "difficulty": "olympiad", "question": {"en": "[JEE Adv] If |z − (-12 + -11i)| ≤ 1, maximum value of |z − (-12 + -5i)| is:", "hi": "[JEE Adv] यदि |z − (-12 + -11i)| ≤ 1 हो, तो |z − (-12 + -5i)| का अधिकतम मान है:"}, "options": [{"en": "10.0", "hi": "10.0"}, {"en": "6.0", "hi": "6.0"}, {"en": "7.0", "hi": "7.0"}, {"en": "5.0", "hi": "5.0"}]}, {"id": "maths-probability_Q261", "difficulty": "olympiad", "question": {"en": "[Olympiad] Find the remainder when 2^107 is divided by prime 5:", "hi": "[ओलंपियाड] 2^107 को अभाज्य 5 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "0", "hi": "0"}, {"en": "3", "hi": "3"}, {"en": "4", "hi": "4"}, {"en": "1", "hi": "1"}]}, {"id": "maths-probability_Q262", "difficulty": "olympiad", "question": {"en": "[JEE Adv] If |z − (6 + -4i)| ≤ 1, maximum value of |z − (1 + -5i)| is:", "hi": "[JEE Adv] यदि |z − (6 + -4i)| ≤ 1 हो, तो |z − (1 + -5i)| का अधिकतम मान है:"}, "options": [{"en": "6.1", "hi": "6.1"}, {"en": "9.1", "hi": "9.1"}, {"en": "5.1", "hi": "5.1"}, {"en": "4.1", "hi": "4.1"}]}, {"id": "maths-probability_Q263", "difficulty": "olympiad", "question": {"en": "[Olympiad] Find the remainder when 6^425 is divided by prime 17:", "hi": "[ओलंपियाड] 6^425 को अभाज्य 17 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "11", "hi": "11"}, {"en": "14", "hi": "14"}, {"en": "13", "hi": "13"}, {"en": "12", "hi": "12"}]}, {"id": "maths-probability_Q264", "difficulty": "olympiad", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 7 dividing (36^49 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (36^49 − 1) को विभाजित करने वाली 7 की अधिकतम घात है:"}, "options": [{"en": "2", "hi": "2"}, {"en": "5", "hi": "5"}, {"en": "4", "hi": "4"}, {"en": "3", "hi": "3"}]}, {"id": "maths-probability_Q265", "difficulty": "olympiad", "question": {"en": "[JEE Main] Number of ways to choose 5 objects from 9 distinct items is:", "hi": "[JEE Main] 9 भिन्न वस्तुओं में से 5 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "15120", "hi": "15120"}, {"en": "135", "hi": "135"}, {"en": "126", "hi": "126"}, {"en": "121", "hi": "121"}]}, {"id": "maths-probability_Q266", "difficulty": "olympiad", "question": {"en": "[JEE Adv] If |z − (-8 + -6i)| ≤ 2, maximum value of |z − (-12 + -6i)| is:", "hi": "[JEE Adv] यदि |z − (-8 + -6i)| ≤ 2 हो, तो |z − (-12 + -6i)| का अधिकतम मान है:"}, "options": [{"en": "2.0", "hi": "2.0"}, {"en": "6.0", "hi": "6.0"}, {"en": "9.0", "hi": "9.0"}, {"en": "4.0", "hi": "4.0"}]}, {"id": "maths-probability_Q267", "difficulty": "olympiad", "question": {"en": "[Olympiad] Find the remainder when 2^1050 is divided by prime 17:", "hi": "[ओलंपियाड] 2^1050 को अभाज्य 17 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "4", "hi": "4"}, {"en": "5", "hi": "5"}, {"en": "7", "hi": "7"}, {"en": "6", "hi": "6"}]}, {"id": "maths-probability_Q268", "difficulty": "olympiad", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 5 dividing (6^5 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (6^5 − 1) को विभाजित करने वाली 5 की अधिकतम घात है:"}, "options": [{"en": "1", "hi": "1"}, {"en": "2", "hi": "2"}, {"en": "3", "hi": "3"}, {"en": "4", "hi": "4"}]}, {"id": "maths-probability_Q269", "difficulty": "olympiad", "question": {"en": "[JEE Adv] If |z − (3 + -3i)| ≤ 6, maximum value of |z − (-11 + -11i)| is:", "hi": "[JEE Adv] यदि |z − (3 + -3i)| ≤ 6 हो, तो |z − (-11 + -11i)| का अधिकतम मान है:"}, "options": [{"en": "22.12", "hi": "22.12"}, {"en": "10.12", "hi": "10.12"}, {"en": "16.12", "hi": "16.12"}, {"en": "25.12", "hi": "25.12"}]}, {"id": "maths-probability_Q270", "difficulty": "olympiad", "question": {"en": "[Olympiad] Find the remainder when 4^743 is divided by prime 11:", "hi": "[ओलंपियाड] 4^743 को अभाज्य 11 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "9", "hi": "9"}, {"en": "1", "hi": "1"}, {"en": "0", "hi": "0"}, {"en": "10", "hi": "10"}]}, {"id": "maths-probability_Q271", "difficulty": "olympiad", "question": {"en": "[JEE Main] Number of ways to choose 4 objects from 7 distinct items is:", "hi": "[JEE Main] 7 भिन्न वस्तुओं में से 4 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "35", "hi": "35"}, {"en": "42", "hi": "42"}, {"en": "840", "hi": "840"}, {"en": "31", "hi": "31"}]}, {"id": "maths-probability_Q272", "difficulty": "olympiad", "question": {"en": "[JEE Adv] If |z − (-4 + -2i)| ≤ 4, maximum value of |z − (-11 + -1i)| is:", "hi": "[JEE Adv] यदि |z − (-4 + -2i)| ≤ 4 हो, तो |z − (-11 + -1i)| का अधिकतम मान है:"}, "options": [{"en": "11.07", "hi": "11.07"}, {"en": "3.07", "hi": "3.07"}, {"en": "14.07", "hi": "14.07"}, {"en": "7.07", "hi": "7.07"}]}, {"id": "maths-probability_Q273", "difficulty": "olympiad", "question": {"en": "[Olympiad] Find the remainder when 3^102 is divided by prime 11:", "hi": "[ओलंपियाड] 3^102 को अभाज्य 11 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "0", "hi": "0"}, {"en": "9", "hi": "9"}, {"en": "1", "hi": "1"}, {"en": "10", "hi": "10"}]}, {"id": "maths-probability_Q274", "difficulty": "olympiad", "question": {"en": "[JEE Main] For parabola y² = 56x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 56x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "28, (14, 0)", "hi": "28, (14, 0)"}, {"en": "56, (0, 14)", "hi": "56, (0, 14)"}, {"en": "56, (14, 0)", "hi": "56, (14, 0)"}, {"en": "14, (56, 0)", "hi": "14, (56, 0)"}]}, {"id": "maths-probability_Q275", "difficulty": "olympiad", "question": {"en": "[JEE Main] Number of ways to choose 3 objects from 15 distinct items is:", "hi": "[JEE Main] 15 भिन्न वस्तुओं में से 3 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "2730", "hi": "2730"}, {"en": "452", "hi": "452"}, {"en": "455", "hi": "455"}, {"en": "470", "hi": "470"}]}, {"id": "maths-probability_Q276", "difficulty": "olympiad", "question": {"en": "[JEE Adv] If |z − (-7 + -2i)| ≤ 2, maximum value of |z − (12 + 2i)| is:", "hi": "[JEE Adv] यदि |z − (-7 + -2i)| ≤ 2 हो, तो |z − (12 + 2i)| का अधिकतम मान है:"}, "options": [{"en": "21.42", "hi": "21.42"}, {"en": "19.42", "hi": "19.42"}, {"en": "24.42", "hi": "24.42"}, {"en": "17.42", "hi": "17.42"}]}, {"id": "maths-probability_Q277", "difficulty": "olympiad", "question": {"en": "[Olympiad] Find the remainder when 6^644 is divided by prime 19:", "hi": "[ओलंपियाड] 6^644 को अभाज्य 19 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "5", "hi": "5"}, {"en": "8", "hi": "8"}, {"en": "6", "hi": "6"}, {"en": "7", "hi": "7"}]}, {"id": "maths-probability_Q278", "difficulty": "olympiad", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 5 dividing (16^25 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (16^25 − 1) को विभाजित करने वाली 5 की अधिकतम घात है:"}, "options": [{"en": "2", "hi": "2"}, {"en": "5", "hi": "5"}, {"en": "3", "hi": "3"}, {"en": "4", "hi": "4"}]}, {"id": "maths-probability_Q279", "difficulty": "olympiad", "question": {"en": "[JEE Main] Number of ways to choose 5 objects from 15 distinct items is:", "hi": "[JEE Main] 15 भिन्न वस्तुओं में से 5 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "3018", "hi": "3018"}, {"en": "2998", "hi": "2998"}, {"en": "3003", "hi": "3003"}, {"en": "360360", "hi": "360360"}]}, {"id": "maths-probability_Q280", "difficulty": "olympiad", "question": {"en": "[JEE Adv] If |z − (-6 + -10i)| ≤ 6, maximum value of |z − (3 + -5i)| is:", "hi": "[JEE Adv] यदि |z − (-6 + -10i)| ≤ 6 हो, तो |z − (3 + -5i)| का अधिकतम मान है:"}, "options": [{"en": "16.3", "hi": "16.3"}, {"en": "4.3", "hi": "4.3"}, {"en": "19.3", "hi": "19.3"}, {"en": "10.3", "hi": "10.3"}]}, {"id": "maths-probability_Q281", "difficulty": "olympiad", "question": {"en": "[Olympiad] Find the remainder when 2^383 is divided by prime 7:", "hi": "[ओलंपियाड] 2^383 को अभाज्य 7 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "4", "hi": "4"}, {"en": "0", "hi": "0"}, {"en": "6", "hi": "6"}, {"en": "5", "hi": "5"}]}, {"id": "maths-probability_Q282", "difficulty": "olympiad", "question": {"en": "[JEE Main] For parabola y² = 20x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 20x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "20, (0, 5)", "hi": "20, (0, 5)"}, {"en": "10, (5, 0)", "hi": "10, (5, 0)"}, {"en": "5, (20, 0)", "hi": "5, (20, 0)"}, {"en": "20, (5, 0)", "hi": "20, (5, 0)"}]}, {"id": "maths-probability_Q283", "difficulty": "olympiad", "question": {"en": "[JEE Adv] If |z − (-1 + -6i)| ≤ 2, maximum value of |z − (5 + -6i)| is:", "hi": "[JEE Adv] यदि |z − (-1 + -6i)| ≤ 2 हो, तो |z − (5 + -6i)| का अधिकतम मान है:"}, "options": [{"en": "11.0", "hi": "11.0"}, {"en": "4.0", "hi": "4.0"}, {"en": "8.0", "hi": "8.0"}, {"en": "6.0", "hi": "6.0"}]}, {"id": "maths-probability_Q284", "difficulty": "olympiad", "question": {"en": "[Olympiad] Find the remainder when 8^743 is divided by prime 19:", "hi": "[ओलंपियाड] 8^743 को अभाज्य 19 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "13", "hi": "13"}, {"en": "14", "hi": "14"}, {"en": "15", "hi": "15"}, {"en": "12", "hi": "12"}]}, {"id": "maths-probability_Q285", "difficulty": "olympiad", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 7 dividing (22^7 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (22^7 − 1) को विभाजित करने वाली 7 की अधिकतम घात है:"}, "options": [{"en": "3", "hi": "3"}, {"en": "2", "hi": "2"}, {"en": "4", "hi": "4"}, {"en": "1", "hi": "1"}]}, {"id": "maths-probability_Q286", "difficulty": "olympiad", "question": {"en": "[JEE Main] Number of ways to choose 6 objects from 11 distinct items is:", "hi": "[JEE Main] 11 भिन्न वस्तुओं में से 6 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "332640", "hi": "332640"}, {"en": "462", "hi": "462"}, {"en": "456", "hi": "456"}, {"en": "473", "hi": "473"}]}, {"id": "maths-probability_Q287", "difficulty": "olympiad", "question": {"en": "[JEE Adv] If |z − (4 + -1i)| ≤ 2, maximum value of |z − (-12 + -8i)| is:", "hi": "[JEE Adv] यदि |z − (4 + -1i)| ≤ 2 हो, तो |z − (-12 + -8i)| का अधिकतम मान है:"}, "options": [{"en": "19.46", "hi": "19.46"}, {"en": "15.46", "hi": "15.46"}, {"en": "17.46", "hi": "17.46"}, {"en": "22.46", "hi": "22.46"}]}, {"id": "maths-probability_Q288", "difficulty": "olympiad", "question": {"en": "[Olympiad] Find the remainder when 2^155 is divided by prime 5:", "hi": "[ओलंपियाड] 2^155 को अभाज्य 5 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "1", "hi": "1"}, {"en": "0", "hi": "0"}, {"en": "3", "hi": "3"}, {"en": "4", "hi": "4"}]}, {"id": "maths-probability_Q289", "difficulty": "olympiad", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 11 dividing (34^11 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (34^11 − 1) को विभाजित करने वाली 11 की अधिकतम घात है:"}, "options": [{"en": "4", "hi": "4"}, {"en": "3", "hi": "3"}, {"en": "2", "hi": "2"}, {"en": "1", "hi": "1"}]}, {"id": "maths-probability_Q290", "difficulty": "olympiad", "question": {"en": "[JEE Adv] If |z − (-10 + -4i)| ≤ 2, maximum value of |z − (-5 + 0i)| is:", "hi": "[JEE Adv] यदि |z − (-10 + -4i)| ≤ 2 हो, तो |z − (-5 + 0i)| का अधिकतम मान है:"}, "options": [{"en": "11.4", "hi": "11.4"}, {"en": "8.4", "hi": "8.4"}, {"en": "6.4", "hi": "6.4"}, {"en": "4.4", "hi": "4.4"}]}, {"id": "maths-probability_Q291", "difficulty": "olympiad", "question": {"en": "[Olympiad] Find the remainder when 8^721 is divided by prime 13:", "hi": "[ओलंपियाड] 8^721 को अभाज्य 13 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "10", "hi": "10"}, {"en": "11", "hi": "11"}, {"en": "8", "hi": "8"}, {"en": "9", "hi": "9"}]}, {"id": "maths-probability_Q292", "difficulty": "olympiad", "question": {"en": "[JEE Main] Number of ways to choose 3 objects from 14 distinct items is:", "hi": "[JEE Main] 14 भिन्न वस्तुओं में से 3 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "364", "hi": "364"}, {"en": "2184", "hi": "2184"}, {"en": "378", "hi": "378"}, {"en": "361", "hi": "361"}]}, {"id": "maths-probability_Q293", "difficulty": "olympiad", "question": {"en": "[JEE Adv] If |z − (9 + -11i)| ≤ 5, maximum value of |z − (-11 + 6i)| is:", "hi": "[JEE Adv] यदि |z − (9 + -11i)| ≤ 5 हो, तो |z − (-11 + 6i)| का अधिकतम मान है:"}, "options": [{"en": "31.25", "hi": "31.25"}, {"en": "21.25", "hi": "21.25"}, {"en": "34.25", "hi": "34.25"}, {"en": "26.25", "hi": "26.25"}]}, {"id": "maths-probability_Q294", "difficulty": "olympiad", "question": {"en": "[Olympiad] Find the remainder when 3^209 is divided by prime 5:", "hi": "[ओलंपियाड] 3^209 को अभाज्य 5 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "3", "hi": "3"}, {"en": "0", "hi": "0"}, {"en": "4", "hi": "4"}, {"en": "1", "hi": "1"}]}, {"id": "maths-probability_Q295", "difficulty": "olympiad", "question": {"en": "[JEE Adv] Evaluate lim(x→0) [tan(8x) − sin(8x)] / x³:", "hi": "[JEE Adv] lim(x→0) [tan(8x) − sin(8x)] / x³ का मान है:"}, "options": [{"en": "256.0", "hi": "256.0"}, {"en": "85.33", "hi": "85.33"}, {"en": "512", "hi": "512"}, {"en": "4.0", "hi": "4.0"}]}, {"id": "maths-probability_Q296", "difficulty": "olympiad", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 3 dividing (4^27 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (4^27 − 1) को विभाजित करने वाली 3 की अधिकतम घात है:"}, "options": [{"en": "3", "hi": "3"}, {"en": "5", "hi": "5"}, {"en": "6", "hi": "6"}, {"en": "4", "hi": "4"}]}, {"id": "maths-probability_Q297", "difficulty": "olympiad", "question": {"en": "[JEE Adv] If |z − (-7 + -6i)| ≤ 6, maximum value of |z − (-9 + 1i)| is:", "hi": "[JEE Adv] यदि |z − (-7 + -6i)| ≤ 6 हो, तो |z − (-9 + 1i)| का अधिकतम मान है:"}, "options": [{"en": "1.28", "hi": "1.28"}, {"en": "16.28", "hi": "16.28"}, {"en": "13.28", "hi": "13.28"}, {"en": "7.28", "hi": "7.28"}]}, {"id": "maths-probability_Q298", "difficulty": "olympiad", "question": {"en": "[Olympiad] Find the remainder when 4^193 is divided by prime 7:", "hi": "[ओलंपियाड] 4^193 को अभाज्य 7 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "5", "hi": "5"}, {"en": "4", "hi": "4"}, {"en": "6", "hi": "6"}, {"en": "0", "hi": "0"}]}, {"id": "maths-probability_Q299", "difficulty": "olympiad", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 3 dividing (13^81 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (13^81 − 1) को विभाजित करने वाली 3 की अधिकतम घात है:"}, "options": [{"en": "5", "hi": "5"}, {"en": "6", "hi": "6"}, {"en": "7", "hi": "7"}, {"en": "4", "hi": "4"}]}, {"id": "maths-probability_Q300", "difficulty": "olympiad", "question": {"en": "[JEE Main] Number of ways to choose 6 objects from 18 distinct items is:", "hi": "[JEE Main] 18 भिन्न वस्तुओं में से 6 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "18564", "hi": "18564"}, {"en": "18582", "hi": "18582"}, {"en": "18558", "hi": "18558"}, {"en": "13366080", "hi": "13366080"}]}], "answerKeys": {"maths-probability_Q001": {"correctOption": 2, "explanation": {"en": "Max = centre distance + radius = 2.0 + 2 = 4.0.", "hi": "अधिकतम = 2.0 + 2 = 4.0।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 4.0."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 4.0।"]}}, "maths-probability_Q002": {"correctOption": 2, "explanation": {"en": "By Fermat's Little Theorem, 16^18 ≡ 1 (mod 19) ⇒ 16^1290 ≡ 16^12 ≡ 11 (mod 19).", "hi": "फर्मा प्रमेय से 16^1290 ≡ 11 (mod 19)।"}, "steps": {"en": ["Use 16^18 ≡ 1 (mod 19).", "Remainder = 11."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 11।"]}}, "maths-probability_Q003": {"correctOption": 2, "explanation": {"en": "tan(24x)(1 − cos(24x))/x³ → 24·(24²/2) = 6912.0.", "hi": "सीमा मान = 6912.0।"}, "steps": {"en": ["Factor tan(kx)(1−cos(kx)).", "Result = 6912.0."], "hi": ["मानक सीमा लगाएँ।", "उत्तर = 6912.0।"]}}, "maths-probability_Q004": {"correctOption": 1, "explanation": {"en": "Latus rectum = 4a = 64, focus = (16, 0).", "hi": "नाभिलंब = 64, नाभि = (16, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 64, focus = (16, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 64, (16, 0)।"]}}, "maths-probability_Q005": {"correctOption": 2, "explanation": {"en": "v_5(21^5−1) = v_5(20) + v_5(5) = 1 + 1 = 2.", "hi": "LTE से v_5 = 1 + 1 = 2।"}, "steps": {"en": ["Apply LTE for odd prime 5.", "v_p = 1 + 1 = 2."], "hi": ["LTE लगाएँ।", "उत्तर = 2।"]}}, "maths-probability_Q006": {"correctOption": 2, "explanation": {"en": "C(10, 5) = 252.", "hi": "C(10, 5) = 252।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(10,5) = 252."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 252।"]}}, "maths-probability_Q007": {"correctOption": 1, "explanation": {"en": "Max = centre distance + radius = 13.0 + 6 = 19.0.", "hi": "अधिकतम = 13.0 + 6 = 19.0।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 19.0."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 19.0।"]}}, "maths-probability_Q008": {"correctOption": 1, "explanation": {"en": "By Fermat's Little Theorem, 4^10 ≡ 1 (mod 11) ⇒ 4^747 ≡ 4^7 ≡ 5 (mod 11).", "hi": "फर्मा प्रमेय से 4^747 ≡ 5 (mod 11)।"}, "steps": {"en": ["Use 4^10 ≡ 1 (mod 11).", "Remainder = 5."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 5।"]}}, "maths-probability_Q009": {"correctOption": 0, "explanation": {"en": "tan(19x)(1 − cos(19x))/x³ → 19·(19²/2) = 3429.5.", "hi": "सीमा मान = 3429.5।"}, "steps": {"en": ["Factor tan(kx)(1−cos(kx)).", "Result = 3429.5."], "hi": ["मानक सीमा लगाएँ।", "उत्तर = 3429.5।"]}}, "maths-probability_Q010": {"correctOption": 3, "explanation": {"en": "Latus rectum = 4a = 132, focus = (33, 0).", "hi": "नाभिलंब = 132, नाभि = (33, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 132, focus = (33, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 132, (33, 0)।"]}}, "maths-probability_Q011": {"correctOption": 0, "explanation": {"en": "v_11(12^121−1) = v_11(11) + v_11(121) = 1 + 2 = 3.", "hi": "LTE से v_11 = 1 + 2 = 3।"}, "steps": {"en": ["Apply LTE for odd prime 11.", "v_p = 1 + 2 = 3."], "hi": ["LTE लगाएँ।", "उत्तर = 3।"]}}, "maths-probability_Q012": {"correctOption": 3, "explanation": {"en": "C(9, 7) = 36.", "hi": "C(9, 7) = 36।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(9,7) = 36."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 36।"]}}, "maths-probability_Q013": {"correctOption": 0, "explanation": {"en": "Max = centre distance + radius = 24.76 + 6 = 30.76.", "hi": "अधिकतम = 24.76 + 6 = 30.76।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 30.76."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 30.76।"]}}, "maths-probability_Q014": {"correctOption": 0, "explanation": {"en": "By Fermat's Little Theorem, 2^10 ≡ 1 (mod 11) ⇒ 2^147 ≡ 2^7 ≡ 7 (mod 11).", "hi": "फर्मा प्रमेय से 2^147 ≡ 7 (mod 11)।"}, "steps": {"en": ["Use 2^10 ≡ 1 (mod 11).", "Remainder = 7."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 7।"]}}, "maths-probability_Q015": {"correctOption": 1, "explanation": {"en": "tan(20x)(1 − cos(20x))/x³ → 20·(20²/2) = 4000.0.", "hi": "सीमा मान = 4000.0।"}, "steps": {"en": ["Factor tan(kx)(1−cos(kx)).", "Result = 4000.0."], "hi": ["मानक सीमा लगाएँ।", "उत्तर = 4000.0।"]}}, "maths-probability_Q016": {"correctOption": 1, "explanation": {"en": "Latus rectum = 4a = 76, focus = (19, 0).", "hi": "नाभिलंब = 76, नाभि = (19, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 76, focus = (19, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 76, (19, 0)।"]}}, "maths-probability_Q017": {"correctOption": 0, "explanation": {"en": "v_5(6^625−1) = v_5(5) + v_5(625) = 1 + 4 = 5.", "hi": "LTE से v_5 = 1 + 4 = 5।"}, "steps": {"en": ["Apply LTE for odd prime 5.", "v_p = 1 + 4 = 5."], "hi": ["LTE लगाएँ।", "उत्तर = 5।"]}}, "maths-probability_Q018": {"correctOption": 0, "explanation": {"en": "C(10, 2) = 45.", "hi": "C(10, 2) = 45।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(10,2) = 45."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 45।"]}}, "maths-probability_Q019": {"correctOption": 2, "explanation": {"en": "Max = centre distance + radius = 19.1 + 5 = 24.1.", "hi": "अधिकतम = 19.1 + 5 = 24.1।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 24.1."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 24.1।"]}}, "maths-probability_Q020": {"correctOption": 3, "explanation": {"en": "By Fermat's Little Theorem, 4^4 ≡ 1 (mod 5) ⇒ 4^241 ≡ 4^1 ≡ 4 (mod 5).", "hi": "फर्मा प्रमेय से 4^241 ≡ 4 (mod 5)।"}, "steps": {"en": ["Use 4^4 ≡ 1 (mod 5).", "Remainder = 4."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 4।"]}}, "maths-probability_Q021": {"correctOption": 1, "explanation": {"en": "tan(16x)(1 − cos(16x))/x³ → 16·(16²/2) = 2048.0.", "hi": "सीमा मान = 2048.0।"}, "steps": {"en": ["Factor tan(kx)(1−cos(kx)).", "Result = 2048.0."], "hi": ["मानक सीमा लगाएँ।", "उत्तर = 2048.0।"]}}, "maths-probability_Q022": {"correctOption": 0, "explanation": {"en": "Latus rectum = 4a = 144, focus = (36, 0).", "hi": "नाभिलंब = 144, नाभि = (36, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 144, focus = (36, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 144, (36, 0)।"]}}, "maths-probability_Q023": {"correctOption": 2, "explanation": {"en": "v_3(10^9−1) = v_3(9) + v_3(9) = 2 + 2 = 4.", "hi": "LTE से v_3 = 2 + 2 = 4।"}, "steps": {"en": ["Apply LTE for odd prime 3.", "v_p = 2 + 2 = 4."], "hi": ["LTE लगाएँ।", "उत्तर = 4।"]}}, "maths-probability_Q024": {"correctOption": 3, "explanation": {"en": "C(8, 6) = 28.", "hi": "C(8, 6) = 28।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(8,6) = 28."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 28।"]}}, "maths-probability_Q025": {"correctOption": 0, "explanation": {"en": "Max = centre distance + radius = 8.25 + 5 = 13.25.", "hi": "अधिकतम = 8.25 + 5 = 13.25।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 13.25."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 13.25।"]}}, "maths-probability_Q026": {"correctOption": 1, "explanation": {"en": "By Fermat's Little Theorem, 10^10 ≡ 1 (mod 11) ⇒ 10^156 ≡ 10^6 ≡ 1 (mod 11).", "hi": "फर्मा प्रमेय से 10^156 ≡ 1 (mod 11)।"}, "steps": {"en": ["Use 10^10 ≡ 1 (mod 11).", "Remainder = 1."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 1।"]}}, "maths-probability_Q027": {"correctOption": 1, "explanation": {"en": "tan(2x)(1 − cos(2x))/x³ → 2·(2²/2) = 4.0.", "hi": "सीमा मान = 4.0।"}, "steps": {"en": ["Factor tan(kx)(1−cos(kx)).", "Result = 4.0."], "hi": ["मानक सीमा लगाएँ।", "उत्तर = 4.0।"]}}, "maths-probability_Q028": {"correctOption": 2, "explanation": {"en": "Latus rectum = 4a = 108, focus = (27, 0).", "hi": "नाभिलंब = 108, नाभि = (27, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 108, focus = (27, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 108, (27, 0)।"]}}, "maths-probability_Q029": {"correctOption": 1, "explanation": {"en": "v_5(26^25−1) = v_5(25) + v_5(25) = 2 + 2 = 4.", "hi": "LTE से v_5 = 2 + 2 = 4।"}, "steps": {"en": ["Apply LTE for odd prime 5.", "v_p = 2 + 2 = 4."], "hi": ["LTE लगाएँ।", "उत्तर = 4।"]}}, "maths-probability_Q030": {"correctOption": 3, "explanation": {"en": "C(18, 7) = 31824.", "hi": "C(18, 7) = 31824।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(18,7) = 31824."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 31824।"]}}, "maths-probability_Q031": {"correctOption": 3, "explanation": {"en": "Max = centre distance + radius = 18.03 + 2 = 20.03.", "hi": "अधिकतम = 18.03 + 2 = 20.03।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 20.03."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 20.03।"]}}, "maths-probability_Q032": {"correctOption": 3, "explanation": {"en": "By Fermat's Little Theorem, 18^18 ≡ 1 (mod 19) ⇒ 18^1424 ≡ 18^2 ≡ 1 (mod 19).", "hi": "फर्मा प्रमेय से 18^1424 ≡ 1 (mod 19)।"}, "steps": {"en": ["Use 18^18 ≡ 1 (mod 19).", "Remainder = 1."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 1।"]}}, "maths-probability_Q033": {"correctOption": 3, "explanation": {"en": "tan(13x)(1 − cos(13x))/x³ → 13·(13²/2) = 1098.5.", "hi": "सीमा मान = 1098.5।"}, "steps": {"en": ["Factor tan(kx)(1−cos(kx)).", "Result = 1098.5."], "hi": ["मानक सीमा लगाएँ।", "उत्तर = 1098.5।"]}}, "maths-probability_Q034": {"correctOption": 3, "explanation": {"en": "Latus rectum = 4a = 32, focus = (8, 0).", "hi": "नाभिलंब = 32, नाभि = (8, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 32, focus = (8, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 32, (8, 0)।"]}}, "maths-probability_Q035": {"correctOption": 0, "explanation": {"en": "v_5(16^125−1) = v_5(15) + v_5(125) = 1 + 3 = 4.", "hi": "LTE से v_5 = 1 + 3 = 4।"}, "steps": {"en": ["Apply LTE for odd prime 5.", "v_p = 1 + 3 = 4."], "hi": ["LTE लगाएँ।", "उत्तर = 4।"]}}, "maths-probability_Q036": {"correctOption": 2, "explanation": {"en": "C(14, 7) = 3432.", "hi": "C(14, 7) = 3432।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(14,7) = 3432."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 3432।"]}}, "maths-probability_Q037": {"correctOption": 2, "explanation": {"en": "Max = centre distance + radius = 5.83 + 2 = 7.83.", "hi": "अधिकतम = 5.83 + 2 = 7.83।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 7.83."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 7.83।"]}}, "maths-probability_Q038": {"correctOption": 2, "explanation": {"en": "By Fermat's Little Theorem, 5^18 ≡ 1 (mod 19) ⇒ 5^375 ≡ 5^15 ≡ 7 (mod 19).", "hi": "फर्मा प्रमेय से 5^375 ≡ 7 (mod 19)।"}, "steps": {"en": ["Use 5^18 ≡ 1 (mod 19).", "Remainder = 7."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 7।"]}}, "maths-probability_Q039": {"correctOption": 1, "explanation": {"en": "tan(10x)(1 − cos(10x))/x³ → 10·(10²/2) = 500.0.", "hi": "सीमा मान = 500.0।"}, "steps": {"en": ["Factor tan(kx)(1−cos(kx)).", "Result = 500.0."], "hi": ["मानक सीमा लगाएँ।", "उत्तर = 500.0।"]}}, "maths-probability_Q040": {"correctOption": 0, "explanation": {"en": "Latus rectum = 4a = 148, focus = (37, 0).", "hi": "नाभिलंब = 148, नाभि = (37, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 148, focus = (37, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 148, (37, 0)।"]}}, "maths-probability_Q041": {"correctOption": 2, "explanation": {"en": "v_7(29^7−1) = v_7(28) + v_7(7) = 1 + 1 = 2.", "hi": "LTE से v_7 = 1 + 1 = 2।"}, "steps": {"en": ["Apply LTE for odd prime 7.", "v_p = 1 + 1 = 2."], "hi": ["LTE लगाएँ।", "उत्तर = 2।"]}}, "maths-probability_Q042": {"correctOption": 3, "explanation": {"en": "C(18, 5) = 8568.", "hi": "C(18, 5) = 8568।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(18,5) = 8568."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 8568।"]}}, "maths-probability_Q043": {"correctOption": 3, "explanation": {"en": "Max = centre distance + radius = 18.87 + 6 = 24.87.", "hi": "अधिकतम = 18.87 + 6 = 24.87।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 24.87."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 24.87।"]}}, "maths-probability_Q044": {"correctOption": 2, "explanation": {"en": "By Fermat's Little Theorem, 2^12 ≡ 1 (mod 13) ⇒ 2^338 ≡ 2^2 ≡ 4 (mod 13).", "hi": "फर्मा प्रमेय से 2^338 ≡ 4 (mod 13)।"}, "steps": {"en": ["Use 2^12 ≡ 1 (mod 13).", "Remainder = 4."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 4।"]}}, "maths-probability_Q045": {"correctOption": 1, "explanation": {"en": "tan(14x)(1 − cos(14x))/x³ → 14·(14²/2) = 1372.0.", "hi": "सीमा मान = 1372.0।"}, "steps": {"en": ["Factor tan(kx)(1−cos(kx)).", "Result = 1372.0."], "hi": ["मानक सीमा लगाएँ।", "उत्तर = 1372.0।"]}}, "maths-probability_Q046": {"correctOption": 1, "explanation": {"en": "Latus rectum = 4a = 36, focus = (9, 0).", "hi": "नाभिलंब = 36, नाभि = (9, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 36, focus = (9, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 36, (9, 0)।"]}}, "maths-probability_Q047": {"correctOption": 2, "explanation": {"en": "v_7(36^343−1) = v_7(35) + v_7(343) = 1 + 3 = 4.", "hi": "LTE से v_7 = 1 + 3 = 4।"}, "steps": {"en": ["Apply LTE for odd prime 7.", "v_p = 1 + 3 = 4."], "hi": ["LTE लगाएँ।", "उत्तर = 4।"]}}, "maths-probability_Q048": {"correctOption": 3, "explanation": {"en": "C(10, 6) = 210.", "hi": "C(10, 6) = 210।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(10,6) = 210."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 210।"]}}, "maths-probability_Q049": {"correctOption": 3, "explanation": {"en": "Max = centre distance + radius = 9.22 + 1 = 10.22.", "hi": "अधिकतम = 9.22 + 1 = 10.22।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 10.22."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 10.22।"]}}, "maths-probability_Q050": {"correctOption": 2, "explanation": {"en": "By Fermat's Little Theorem, 7^10 ≡ 1 (mod 11) ⇒ 7^674 ≡ 7^4 ≡ 3 (mod 11).", "hi": "फर्मा प्रमेय से 7^674 ≡ 3 (mod 11)।"}, "steps": {"en": ["Use 7^10 ≡ 1 (mod 11).", "Remainder = 3."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 3।"]}}, "maths-probability_Q051": {"correctOption": 2, "explanation": {"en": "tan(21x)(1 − cos(21x))/x³ → 21·(21²/2) = 4630.5.", "hi": "सीमा मान = 4630.5।"}, "steps": {"en": ["Factor tan(kx)(1−cos(kx)).", "Result = 4630.5."], "hi": ["मानक सीमा लगाएँ।", "उत्तर = 4630.5।"]}}, "maths-probability_Q052": {"correctOption": 3, "explanation": {"en": "Latus rectum = 4a = 112, focus = (28, 0).", "hi": "नाभिलंब = 112, नाभि = (28, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 112, focus = (28, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 112, (28, 0)।"]}}, "maths-probability_Q053": {"correctOption": 0, "explanation": {"en": "v_5(21^25−1) = v_5(20) + v_5(25) = 1 + 2 = 3.", "hi": "LTE से v_5 = 1 + 2 = 3।"}, "steps": {"en": ["Apply LTE for odd prime 5.", "v_p = 1 + 2 = 3."], "hi": ["LTE लगाएँ।", "उत्तर = 3।"]}}, "maths-probability_Q054": {"correctOption": 1, "explanation": {"en": "C(8, 3) = 56.", "hi": "C(8, 3) = 56।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(8,3) = 56."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 56।"]}}, "maths-probability_Q055": {"correctOption": 0, "explanation": {"en": "Max = centre distance + radius = 13.04 + 4 = 17.04.", "hi": "अधिकतम = 13.04 + 4 = 17.04।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 17.04."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 17.04।"]}}, "maths-probability_Q056": {"correctOption": 2, "explanation": {"en": "By Fermat's Little Theorem, 2^4 ≡ 1 (mod 5) ⇒ 2^274 ≡ 2^2 ≡ 4 (mod 5).", "hi": "फर्मा प्रमेय से 2^274 ≡ 4 (mod 5)।"}, "steps": {"en": ["Use 2^4 ≡ 1 (mod 5).", "Remainder = 4."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 4।"]}}, "maths-probability_Q057": {"correctOption": 0, "explanation": {"en": "Latus rectum = 4a = 8, focus = (2, 0).", "hi": "नाभिलंब = 8, नाभि = (2, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 8, focus = (2, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 8, (2, 0)।"]}}, "maths-probability_Q058": {"correctOption": 2, "explanation": {"en": "v_11(12^14641−1) = v_11(11) + v_11(14641) = 1 + 4 = 5.", "hi": "LTE से v_11 = 1 + 4 = 5।"}, "steps": {"en": ["Apply LTE for odd prime 11.", "v_p = 1 + 4 = 5."], "hi": ["LTE लगाएँ।", "उत्तर = 5।"]}}, "maths-probability_Q059": {"correctOption": 0, "explanation": {"en": "C(18, 3) = 816.", "hi": "C(18, 3) = 816।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(18,3) = 816."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 816।"]}}, "maths-probability_Q060": {"correctOption": 2, "explanation": {"en": "Max = centre distance + radius = 17.8 + 3 = 20.8.", "hi": "अधिकतम = 17.8 + 3 = 20.8।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 20.8."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 20.8।"]}}, "maths-probability_Q061": {"correctOption": 0, "explanation": {"en": "By Fermat's Little Theorem, 2^6 ≡ 1 (mod 7) ⇒ 2^412 ≡ 2^4 ≡ 2 (mod 7).", "hi": "फर्मा प्रमेय से 2^412 ≡ 2 (mod 7)।"}, "steps": {"en": ["Use 2^6 ≡ 1 (mod 7).", "Remainder = 2."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 2।"]}}, "maths-probability_Q062": {"correctOption": 1, "explanation": {"en": "Latus rectum = 4a = 16, focus = (4, 0).", "hi": "नाभिलंब = 16, नाभि = (4, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 16, focus = (4, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 16, (4, 0)।"]}}, "maths-probability_Q063": {"correctOption": 0, "explanation": {"en": "v_7(22^2401−1) = v_7(21) + v_7(2401) = 1 + 4 = 5.", "hi": "LTE से v_7 = 1 + 4 = 5।"}, "steps": {"en": ["Apply LTE for odd prime 7.", "v_p = 1 + 4 = 5."], "hi": ["LTE लगाएँ।", "उत्तर = 5।"]}}, "maths-probability_Q064": {"correctOption": 0, "explanation": {"en": "Max = centre distance + radius = 16.03 + 4 = 20.03.", "hi": "अधिकतम = 16.03 + 4 = 20.03।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 20.03."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 20.03।"]}}, "maths-probability_Q065": {"correctOption": 2, "explanation": {"en": "By Fermat's Little Theorem, 2^6 ≡ 1 (mod 7) ⇒ 2^230 ≡ 2^2 ≡ 4 (mod 7).", "hi": "फर्मा प्रमेय से 2^230 ≡ 4 (mod 7)।"}, "steps": {"en": ["Use 2^6 ≡ 1 (mod 7).", "Remainder = 4."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 4।"]}}, "maths-probability_Q066": {"correctOption": 1, "explanation": {"en": "tan(23x)(1 − cos(23x))/x³ → 23·(23²/2) = 6083.5.", "hi": "सीमा मान = 6083.5।"}, "steps": {"en": ["Factor tan(kx)(1−cos(kx)).", "Result = 6083.5."], "hi": ["मानक सीमा लगाएँ।", "उत्तर = 6083.5।"]}}, "maths-probability_Q067": {"correctOption": 3, "explanation": {"en": "Latus rectum = 4a = 48, focus = (12, 0).", "hi": "नाभिलंब = 48, नाभि = (12, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 48, focus = (12, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 48, (12, 0)।"]}}, "maths-probability_Q068": {"correctOption": 3, "explanation": {"en": "C(14, 2) = 91.", "hi": "C(14, 2) = 91।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(14,2) = 91."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 91।"]}}, "maths-probability_Q069": {"correctOption": 1, "explanation": {"en": "Max = centre distance + radius = 11.05 + 6 = 17.05.", "hi": "अधिकतम = 11.05 + 6 = 17.05।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 17.05."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 17.05।"]}}, "maths-probability_Q070": {"correctOption": 0, "explanation": {"en": "By Fermat's Little Theorem, 12^18 ≡ 1 (mod 19) ⇒ 12^1337 ≡ 12^5 ≡ 8 (mod 19).", "hi": "फर्मा प्रमेय से 12^1337 ≡ 8 (mod 19)।"}, "steps": {"en": ["Use 12^18 ≡ 1 (mod 19).", "Remainder = 8."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 8।"]}}, "maths-probability_Q071": {"correctOption": 0, "explanation": {"en": "tan(17x)(1 − cos(17x))/x³ → 17·(17²/2) = 2456.5.", "hi": "सीमा मान = 2456.5।"}, "steps": {"en": ["Factor tan(kx)(1−cos(kx)).", "Result = 2456.5."], "hi": ["मानक सीमा लगाएँ।", "उत्तर = 2456.5।"]}}, "maths-probability_Q072": {"correctOption": 3, "explanation": {"en": "Latus rectum = 4a = 160, focus = (40, 0).", "hi": "नाभिलंब = 160, नाभि = (40, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 160, focus = (40, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 160, (40, 0)।"]}}, "maths-probability_Q073": {"correctOption": 3, "explanation": {"en": "v_7(22^343−1) = v_7(21) + v_7(343) = 1 + 3 = 4.", "hi": "LTE से v_7 = 1 + 3 = 4।"}, "steps": {"en": ["Apply LTE for odd prime 7.", "v_p = 1 + 3 = 4."], "hi": ["LTE लगाएँ।", "उत्तर = 4।"]}}, "maths-probability_Q074": {"correctOption": 1, "explanation": {"en": "C(12, 4) = 495.", "hi": "C(12, 4) = 495।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(12,4) = 495."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 495।"]}}, "maths-probability_Q075": {"correctOption": 2, "explanation": {"en": "Max = centre distance + radius = 1.41 + 6 = 7.41.", "hi": "अधिकतम = 1.41 + 6 = 7.41।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 7.41."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 7.41।"]}}, "maths-probability_Q076": {"correctOption": 2, "explanation": {"en": "By Fermat's Little Theorem, 4^4 ≡ 1 (mod 5) ⇒ 4^185 ≡ 4^1 ≡ 4 (mod 5).", "hi": "फर्मा प्रमेय से 4^185 ≡ 4 (mod 5)।"}, "steps": {"en": ["Use 4^4 ≡ 1 (mod 5).", "Remainder = 4."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 4।"]}}, "maths-probability_Q077": {"correctOption": 3, "explanation": {"en": "tan(7x)(1 − cos(7x))/x³ → 7·(7²/2) = 171.5.", "hi": "सीमा मान = 171.5।"}, "steps": {"en": ["Factor tan(kx)(1−cos(kx)).", "Result = 171.5."], "hi": ["मानक सीमा लगाएँ।", "उत्तर = 171.5।"]}}, "maths-probability_Q078": {"correctOption": 0, "explanation": {"en": "Latus rectum = 4a = 92, focus = (23, 0).", "hi": "नाभिलंब = 92, नाभि = (23, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 92, focus = (23, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 92, (23, 0)।"]}}, "maths-probability_Q079": {"correctOption": 2, "explanation": {"en": "v_11(45^14641−1) = v_11(44) + v_11(14641) = 1 + 4 = 5.", "hi": "LTE से v_11 = 1 + 4 = 5।"}, "steps": {"en": ["Apply LTE for odd prime 11.", "v_p = 1 + 4 = 5."], "hi": ["LTE लगाएँ।", "उत्तर = 5।"]}}, "maths-probability_Q080": {"correctOption": 2, "explanation": {"en": "C(9, 3) = 84.", "hi": "C(9, 3) = 84।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(9,3) = 84."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 84।"]}}, "maths-probability_Q081": {"correctOption": 0, "explanation": {"en": "Max = centre distance + radius = 18.25 + 5 = 23.25.", "hi": "अधिकतम = 18.25 + 5 = 23.25।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 23.25."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 23.25।"]}}, "maths-probability_Q082": {"correctOption": 3, "explanation": {"en": "By Fermat's Little Theorem, 6^18 ≡ 1 (mod 19) ⇒ 6^192 ≡ 6^12 ≡ 7 (mod 19).", "hi": "फर्मा प्रमेय से 6^192 ≡ 7 (mod 19)।"}, "steps": {"en": ["Use 6^18 ≡ 1 (mod 19).", "Remainder = 7."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 7।"]}}, "maths-probability_Q083": {"correctOption": 3, "explanation": {"en": "v_3(7^81−1) = v_3(6) + v_3(81) = 1 + 4 = 5.", "hi": "LTE से v_3 = 1 + 4 = 5।"}, "steps": {"en": ["Apply LTE for odd prime 3.", "v_p = 1 + 4 = 5."], "hi": ["LTE लगाएँ।", "उत्तर = 5।"]}}, "maths-probability_Q084": {"correctOption": 1, "explanation": {"en": "C(17, 4) = 2380.", "hi": "C(17, 4) = 2380।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(17,4) = 2380."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 2380।"]}}, "maths-probability_Q085": {"correctOption": 3, "explanation": {"en": "Max = centre distance + radius = 10.82 + 1 = 11.82.", "hi": "अधिकतम = 10.82 + 1 = 11.82।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 11.82."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 11.82।"]}}, "maths-probability_Q086": {"correctOption": 1, "explanation": {"en": "By Fermat's Little Theorem, 3^4 ≡ 1 (mod 5) ⇒ 3^79 ≡ 3^3 ≡ 2 (mod 5).", "hi": "फर्मा प्रमेय से 3^79 ≡ 2 (mod 5)।"}, "steps": {"en": ["Use 3^4 ≡ 1 (mod 5).", "Remainder = 2."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 2।"]}}, "maths-probability_Q087": {"correctOption": 3, "explanation": {"en": "Latus rectum = 4a = 28, focus = (7, 0).", "hi": "नाभिलंब = 28, नाभि = (7, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 28, focus = (7, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 28, (7, 0)।"]}}, "maths-probability_Q088": {"correctOption": 0, "explanation": {"en": "v_11(56^14641−1) = v_11(55) + v_11(14641) = 1 + 4 = 5.", "hi": "LTE से v_11 = 1 + 4 = 5।"}, "steps": {"en": ["Apply LTE for odd prime 11.", "v_p = 1 + 4 = 5."], "hi": ["LTE लगाएँ।", "उत्तर = 5।"]}}, "maths-probability_Q089": {"correctOption": 3, "explanation": {"en": "C(7, 3) = 35.", "hi": "C(7, 3) = 35।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(7,3) = 35."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 35।"]}}, "maths-probability_Q090": {"correctOption": 3, "explanation": {"en": "Max = centre distance + radius = 8.0 + 5 = 13.0.", "hi": "अधिकतम = 8.0 + 5 = 13.0।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 13.0."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 13.0।"]}}, "maths-probability_Q091": {"correctOption": 3, "explanation": {"en": "By Fermat's Little Theorem, 5^10 ≡ 1 (mod 11) ⇒ 5^243 ≡ 5^3 ≡ 4 (mod 11).", "hi": "फर्मा प्रमेय से 5^243 ≡ 4 (mod 11)।"}, "steps": {"en": ["Use 5^10 ≡ 1 (mod 11).", "Remainder = 4."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 4।"]}}, "maths-probability_Q092": {"correctOption": 0, "explanation": {"en": "Latus rectum = 4a = 100, focus = (25, 0).", "hi": "नाभिलंब = 100, नाभि = (25, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 100, focus = (25, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 100, (25, 0)।"]}}, "maths-probability_Q093": {"correctOption": 1, "explanation": {"en": "C(8, 5) = 56.", "hi": "C(8, 5) = 56।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(8,5) = 56."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 56।"]}}, "maths-probability_Q094": {"correctOption": 0, "explanation": {"en": "Max = centre distance + radius = 17.26 + 6 = 23.26.", "hi": "अधिकतम = 17.26 + 6 = 23.26।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 23.26."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 23.26।"]}}, "maths-probability_Q095": {"correctOption": 3, "explanation": {"en": "By Fermat's Little Theorem, 3^16 ≡ 1 (mod 17) ⇒ 3^1222 ≡ 3^6 ≡ 15 (mod 17).", "hi": "फर्मा प्रमेय से 3^1222 ≡ 15 (mod 17)।"}, "steps": {"en": ["Use 3^16 ≡ 1 (mod 17).", "Remainder = 15."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 15।"]}}, "maths-probability_Q096": {"correctOption": 1, "explanation": {"en": "Latus rectum = 4a = 136, focus = (34, 0).", "hi": "नाभिलंब = 136, नाभि = (34, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 136, focus = (34, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 136, (34, 0)।"]}}, "maths-probability_Q097": {"correctOption": 2, "explanation": {"en": "v_5(6^125−1) = v_5(5) + v_5(125) = 1 + 3 = 4.", "hi": "LTE से v_5 = 1 + 3 = 4।"}, "steps": {"en": ["Apply LTE for odd prime 5.", "v_p = 1 + 3 = 4."], "hi": ["LTE लगाएँ।", "उत्तर = 4।"]}}, "maths-probability_Q098": {"correctOption": 2, "explanation": {"en": "C(6, 2) = 15.", "hi": "C(6, 2) = 15।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(6,2) = 15."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 15।"]}}, "maths-probability_Q099": {"correctOption": 3, "explanation": {"en": "Max = centre distance + radius = 18.38 + 5 = 23.38.", "hi": "अधिकतम = 18.38 + 5 = 23.38।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 23.38."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 23.38।"]}}, "maths-probability_Q100": {"correctOption": 0, "explanation": {"en": "By Fermat's Little Theorem, 13^18 ≡ 1 (mod 19) ⇒ 13^1311 ≡ 13^15 ≡ 8 (mod 19).", "hi": "फर्मा प्रमेय से 13^1311 ≡ 8 (mod 19)।"}, "steps": {"en": ["Use 13^18 ≡ 1 (mod 19).", "Remainder = 8."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 8।"]}}, "maths-probability_Q101": {"correctOption": 0, "explanation": {"en": "v_3(4^3−1) = v_3(3) + v_3(3) = 1 + 1 = 2.", "hi": "LTE से v_3 = 1 + 1 = 2।"}, "steps": {"en": ["Apply LTE for odd prime 3.", "v_p = 1 + 1 = 2."], "hi": ["LTE लगाएँ।", "उत्तर = 2।"]}}, "maths-probability_Q102": {"correctOption": 1, "explanation": {"en": "C(9, 6) = 84.", "hi": "C(9, 6) = 84।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(9,6) = 84."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 84।"]}}, "maths-probability_Q103": {"correctOption": 3, "explanation": {"en": "Max = centre distance + radius = 15.03 + 4 = 19.03.", "hi": "अधिकतम = 15.03 + 4 = 19.03।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 19.03."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 19.03।"]}}, "maths-probability_Q104": {"correctOption": 0, "explanation": {"en": "By Fermat's Little Theorem, 2^6 ≡ 1 (mod 7) ⇒ 2^91 ≡ 2^1 ≡ 2 (mod 7).", "hi": "फर्मा प्रमेय से 2^91 ≡ 2 (mod 7)।"}, "steps": {"en": ["Use 2^6 ≡ 1 (mod 7).", "Remainder = 2."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 2।"]}}, "maths-probability_Q105": {"correctOption": 3, "explanation": {"en": "v_3(10^81−1) = v_3(9) + v_3(81) = 2 + 4 = 6.", "hi": "LTE से v_3 = 2 + 4 = 6।"}, "steps": {"en": ["Apply LTE for odd prime 3.", "v_p = 2 + 4 = 6."], "hi": ["LTE लगाएँ।", "उत्तर = 6।"]}}, "maths-probability_Q106": {"correctOption": 1, "explanation": {"en": "C(14, 4) = 1001.", "hi": "C(14, 4) = 1001।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(14,4) = 1001."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 1001।"]}}, "maths-probability_Q107": {"correctOption": 0, "explanation": {"en": "Max = centre distance + radius = 9.49 + 2 = 11.49.", "hi": "अधिकतम = 9.49 + 2 = 11.49।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 11.49."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 11.49।"]}}, "maths-probability_Q108": {"correctOption": 2, "explanation": {"en": "By Fermat's Little Theorem, 3^10 ≡ 1 (mod 11) ⇒ 3^233 ≡ 3^3 ≡ 5 (mod 11).", "hi": "फर्मा प्रमेय से 3^233 ≡ 5 (mod 11)।"}, "steps": {"en": ["Use 3^10 ≡ 1 (mod 11).", "Remainder = 5."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 5।"]}}, "maths-probability_Q109": {"correctOption": 0, "explanation": {"en": "v_11(23^1331−1) = v_11(22) + v_11(1331) = 1 + 3 = 4.", "hi": "LTE से v_11 = 1 + 3 = 4।"}, "steps": {"en": ["Apply LTE for odd prime 11.", "v_p = 1 + 3 = 4."], "hi": ["LTE लगाएँ।", "उत्तर = 4।"]}}, "maths-probability_Q110": {"correctOption": 2, "explanation": {"en": "C(6, 4) = 15.", "hi": "C(6, 4) = 15।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(6,4) = 15."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 15।"]}}, "maths-probability_Q111": {"correctOption": 0, "explanation": {"en": "Max = centre distance + radius = 20.1 + 5 = 25.1.", "hi": "अधिकतम = 20.1 + 5 = 25.1।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 25.1."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 25.1।"]}}, "maths-probability_Q112": {"correctOption": 2, "explanation": {"en": "By Fermat's Little Theorem, 16^18 ≡ 1 (mod 19) ⇒ 16^187 ≡ 16^7 ≡ 17 (mod 19).", "hi": "फर्मा प्रमेय से 16^187 ≡ 17 (mod 19)।"}, "steps": {"en": ["Use 16^18 ≡ 1 (mod 19).", "Remainder = 17."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 17।"]}}, "maths-probability_Q113": {"correctOption": 0, "explanation": {"en": "Latus rectum = 4a = 128, focus = (32, 0).", "hi": "नाभिलंब = 128, नाभि = (32, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 128, focus = (32, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 128, (32, 0)।"]}}, "maths-probability_Q114": {"correctOption": 3, "explanation": {"en": "v_5(11^125−1) = v_5(10) + v_5(125) = 1 + 3 = 4.", "hi": "LTE से v_5 = 1 + 3 = 4।"}, "steps": {"en": ["Apply LTE for odd prime 5.", "v_p = 1 + 3 = 4."], "hi": ["LTE लगाएँ।", "उत्तर = 4।"]}}, "maths-probability_Q115": {"correctOption": 2, "explanation": {"en": "Max = centre distance + radius = 16.12 + 6 = 22.12.", "hi": "अधिकतम = 16.12 + 6 = 22.12।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 22.12."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 22.12।"]}}, "maths-probability_Q116": {"correctOption": 1, "explanation": {"en": "By Fermat's Little Theorem, 2^4 ≡ 1 (mod 5) ⇒ 2^241 ≡ 2^1 ≡ 2 (mod 5).", "hi": "फर्मा प्रमेय से 2^241 ≡ 2 (mod 5)।"}, "steps": {"en": ["Use 2^4 ≡ 1 (mod 5).", "Remainder = 2."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 2।"]}}, "maths-probability_Q117": {"correctOption": 3, "explanation": {"en": "tan(11x)(1 − cos(11x))/x³ → 11·(11²/2) = 665.5.", "hi": "सीमा मान = 665.5।"}, "steps": {"en": ["Factor tan(kx)(1−cos(kx)).", "Result = 665.5."], "hi": ["मानक सीमा लगाएँ।", "उत्तर = 665.5।"]}}, "maths-probability_Q118": {"correctOption": 0, "explanation": {"en": "Latus rectum = 4a = 60, focus = (15, 0).", "hi": "नाभिलंब = 60, नाभि = (15, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 60, focus = (15, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 60, (15, 0)।"]}}, "maths-probability_Q119": {"correctOption": 3, "explanation": {"en": "v_3(7^9−1) = v_3(6) + v_3(9) = 1 + 2 = 3.", "hi": "LTE से v_3 = 1 + 2 = 3।"}, "steps": {"en": ["Apply LTE for odd prime 3.", "v_p = 1 + 2 = 3."], "hi": ["LTE लगाएँ।", "उत्तर = 3।"]}}, "maths-probability_Q120": {"correctOption": 3, "explanation": {"en": "Max = centre distance + radius = 5.1 + 5 = 10.1.", "hi": "अधिकतम = 5.1 + 5 = 10.1।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 10.1."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 10.1।"]}}, "maths-probability_Q121": {"correctOption": 0, "explanation": {"en": "By Fermat's Little Theorem, 7^10 ≡ 1 (mod 11) ⇒ 7^183 ≡ 7^3 ≡ 2 (mod 11).", "hi": "फर्मा प्रमेय से 7^183 ≡ 2 (mod 11)।"}, "steps": {"en": ["Use 7^10 ≡ 1 (mod 11).", "Remainder = 2."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 2।"]}}, "maths-probability_Q122": {"correctOption": 2, "explanation": {"en": "tan(18x)(1 − cos(18x))/x³ → 18·(18²/2) = 2916.0.", "hi": "सीमा मान = 2916.0।"}, "steps": {"en": ["Factor tan(kx)(1−cos(kx)).", "Result = 2916.0."], "hi": ["मानक सीमा लगाएँ।", "उत्तर = 2916.0।"]}}, "maths-probability_Q123": {"correctOption": 2, "explanation": {"en": "C(16, 4) = 1820.", "hi": "C(16, 4) = 1820।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(16,4) = 1820."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 1820।"]}}, "maths-probability_Q124": {"correctOption": 2, "explanation": {"en": "Max = centre distance + radius = 1.0 + 1 = 2.0.", "hi": "अधिकतम = 1.0 + 1 = 2.0।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 2.0."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 2.0।"]}}, "maths-probability_Q125": {"correctOption": 3, "explanation": {"en": "By Fermat's Little Theorem, 3^4 ≡ 1 (mod 5) ⇒ 3^73 ≡ 3^1 ≡ 3 (mod 5).", "hi": "फर्मा प्रमेय से 3^73 ≡ 3 (mod 5)।"}, "steps": {"en": ["Use 3^4 ≡ 1 (mod 5).", "Remainder = 3."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 3।"]}}, "maths-probability_Q126": {"correctOption": 0, "explanation": {"en": "Latus rectum = 4a = 124, focus = (31, 0).", "hi": "नाभिलंब = 124, नाभि = (31, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 124, focus = (31, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 124, (31, 0)।"]}}, "maths-probability_Q127": {"correctOption": 0, "explanation": {"en": "v_5(16^625−1) = v_5(15) + v_5(625) = 1 + 4 = 5.", "hi": "LTE से v_5 = 1 + 4 = 5।"}, "steps": {"en": ["Apply LTE for odd prime 5.", "v_p = 1 + 4 = 5."], "hi": ["LTE लगाएँ।", "उत्तर = 5।"]}}, "maths-probability_Q128": {"correctOption": 3, "explanation": {"en": "C(6, 5) = 6.", "hi": "C(6, 5) = 6।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(6,5) = 6."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 6।"]}}, "maths-probability_Q129": {"correctOption": 0, "explanation": {"en": "Max = centre distance + radius = 17.12 + 4 = 21.12.", "hi": "अधिकतम = 17.12 + 4 = 21.12।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 21.12."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 21.12।"]}}, "maths-probability_Q130": {"correctOption": 0, "explanation": {"en": "By Fermat's Little Theorem, 11^12 ≡ 1 (mod 13) ⇒ 11^760 ≡ 11^4 ≡ 3 (mod 13).", "hi": "फर्मा प्रमेय से 11^760 ≡ 3 (mod 13)।"}, "steps": {"en": ["Use 11^12 ≡ 1 (mod 13).", "Remainder = 3."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 3।"]}}, "maths-probability_Q131": {"correctOption": 0, "explanation": {"en": "v_5(26^125−1) = v_5(25) + v_5(125) = 2 + 3 = 5.", "hi": "LTE से v_5 = 2 + 3 = 5।"}, "steps": {"en": ["Apply LTE for odd prime 5.", "v_p = 2 + 3 = 5."], "hi": ["LTE लगाएँ।", "उत्तर = 5।"]}}, "maths-probability_Q132": {"correctOption": 3, "explanation": {"en": "C(13, 4) = 715.", "hi": "C(13, 4) = 715।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(13,4) = 715."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 715।"]}}, "maths-probability_Q133": {"correctOption": 2, "explanation": {"en": "Max = centre distance + radius = 17.46 + 2 = 19.46.", "hi": "अधिकतम = 17.46 + 2 = 19.46।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 19.46."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 19.46।"]}}, "maths-probability_Q134": {"correctOption": 0, "explanation": {"en": "By Fermat's Little Theorem, 2^4 ≡ 1 (mod 5) ⇒ 2^165 ≡ 2^1 ≡ 2 (mod 5).", "hi": "फर्मा प्रमेय से 2^165 ≡ 2 (mod 5)।"}, "steps": {"en": ["Use 2^4 ≡ 1 (mod 5).", "Remainder = 2."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 2।"]}}, "maths-probability_Q135": {"correctOption": 2, "explanation": {"en": "v_7(8^49−1) = v_7(7) + v_7(49) = 1 + 2 = 3.", "hi": "LTE से v_7 = 1 + 2 = 3।"}, "steps": {"en": ["Apply LTE for odd prime 7.", "v_p = 1 + 2 = 3."], "hi": ["LTE लगाएँ।", "उत्तर = 3।"]}}, "maths-probability_Q136": {"correctOption": 3, "explanation": {"en": "Max = centre distance + radius = 10.0 + 1 = 11.0.", "hi": "अधिकतम = 10.0 + 1 = 11.0।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 11.0."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 11.0।"]}}, "maths-probability_Q137": {"correctOption": 2, "explanation": {"en": "By Fermat's Little Theorem, 13^18 ≡ 1 (mod 19) ⇒ 13^524 ≡ 13^2 ≡ 17 (mod 19).", "hi": "फर्मा प्रमेय से 13^524 ≡ 17 (mod 19)।"}, "steps": {"en": ["Use 13^18 ≡ 1 (mod 19).", "Remainder = 17."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 17।"]}}, "maths-probability_Q138": {"correctOption": 1, "explanation": {"en": "Latus rectum = 4a = 80, focus = (20, 0).", "hi": "नाभिलंब = 80, नाभि = (20, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 80, focus = (20, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 80, (20, 0)।"]}}, "maths-probability_Q139": {"correctOption": 0, "explanation": {"en": "Max = centre distance + radius = 16.0 + 5 = 21.0.", "hi": "अधिकतम = 16.0 + 5 = 21.0।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 21.0."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 21.0।"]}}, "maths-probability_Q140": {"correctOption": 2, "explanation": {"en": "By Fermat's Little Theorem, 4^4 ≡ 1 (mod 5) ⇒ 4^50 ≡ 4^2 ≡ 1 (mod 5).", "hi": "फर्मा प्रमेय से 4^50 ≡ 1 (mod 5)।"}, "steps": {"en": ["Use 4^4 ≡ 1 (mod 5).", "Remainder = 1."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 1।"]}}, "maths-probability_Q141": {"correctOption": 1, "explanation": {"en": "Latus rectum = 4a = 68, focus = (17, 0).", "hi": "नाभिलंब = 68, नाभि = (17, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 68, focus = (17, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 68, (17, 0)।"]}}, "maths-probability_Q142": {"correctOption": 2, "explanation": {"en": "C(11, 3) = 165.", "hi": "C(11, 3) = 165।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(11,3) = 165."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 165।"]}}, "maths-probability_Q143": {"correctOption": 3, "explanation": {"en": "Max = centre distance + radius = 21.21 + 5 = 26.21.", "hi": "अधिकतम = 21.21 + 5 = 26.21।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 26.21."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 26.21।"]}}, "maths-probability_Q144": {"correctOption": 3, "explanation": {"en": "By Fermat's Little Theorem, 7^12 ≡ 1 (mod 13) ⇒ 7^231 ≡ 7^3 ≡ 5 (mod 13).", "hi": "फर्मा प्रमेय से 7^231 ≡ 5 (mod 13)।"}, "steps": {"en": ["Use 7^12 ≡ 1 (mod 13).", "Remainder = 5."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 5।"]}}, "maths-probability_Q145": {"correctOption": 3, "explanation": {"en": "Latus rectum = 4a = 120, focus = (30, 0).", "hi": "नाभिलंब = 120, नाभि = (30, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 120, focus = (30, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 120, (30, 0)।"]}}, "maths-probability_Q146": {"correctOption": 3, "explanation": {"en": "C(8, 7) = 8.", "hi": "C(8, 7) = 8।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(8,7) = 8."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 8।"]}}, "maths-probability_Q147": {"correctOption": 2, "explanation": {"en": "Max = centre distance + radius = 3.61 + 2 = 5.61.", "hi": "अधिकतम = 3.61 + 2 = 5.61।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 5.61."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 5.61।"]}}, "maths-probability_Q148": {"correctOption": 2, "explanation": {"en": "By Fermat's Little Theorem, 3^6 ≡ 1 (mod 7) ⇒ 3^213 ≡ 3^3 ≡ 6 (mod 7).", "hi": "फर्मा प्रमेय से 3^213 ≡ 6 (mod 7)।"}, "steps": {"en": ["Use 3^6 ≡ 1 (mod 7).", "Remainder = 6."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 6।"]}}, "maths-probability_Q149": {"correctOption": 1, "explanation": {"en": "v_5(11^625−1) = v_5(10) + v_5(625) = 1 + 4 = 5.", "hi": "LTE से v_5 = 1 + 4 = 5।"}, "steps": {"en": ["Apply LTE for odd prime 5.", "v_p = 1 + 4 = 5."], "hi": ["LTE लगाएँ।", "उत्तर = 5।"]}}, "maths-probability_Q150": {"correctOption": 0, "explanation": {"en": "C(14, 5) = 2002.", "hi": "C(14, 5) = 2002।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(14,5) = 2002."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 2002।"]}}, "maths-probability_Q151": {"correctOption": 0, "explanation": {"en": "Max = centre distance + radius = 10.05 + 3 = 13.05.", "hi": "अधिकतम = 10.05 + 3 = 13.05।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 13.05."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 13.05।"]}}, "maths-probability_Q152": {"correctOption": 0, "explanation": {"en": "By Fermat's Little Theorem, 10^12 ≡ 1 (mod 13) ⇒ 10^549 ≡ 10^9 ≡ 12 (mod 13).", "hi": "फर्मा प्रमेय से 10^549 ≡ 12 (mod 13)।"}, "steps": {"en": ["Use 10^12 ≡ 1 (mod 13).", "Remainder = 12."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 12।"]}}, "maths-probability_Q153": {"correctOption": 0, "explanation": {"en": "tan(15x)(1 − cos(15x))/x³ → 15·(15²/2) = 1687.5.", "hi": "सीमा मान = 1687.5।"}, "steps": {"en": ["Factor tan(kx)(1−cos(kx)).", "Result = 1687.5."], "hi": ["मानक सीमा लगाएँ।", "उत्तर = 1687.5।"]}}, "maths-probability_Q154": {"correctOption": 0, "explanation": {"en": "v_5(21^125−1) = v_5(20) + v_5(125) = 1 + 3 = 4.", "hi": "LTE से v_5 = 1 + 3 = 4।"}, "steps": {"en": ["Apply LTE for odd prime 5.", "v_p = 1 + 3 = 4."], "hi": ["LTE लगाएँ।", "उत्तर = 4।"]}}, "maths-probability_Q155": {"correctOption": 3, "explanation": {"en": "Max = centre distance + radius = 11.7 + 3 = 14.7.", "hi": "अधिकतम = 11.7 + 3 = 14.7।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 14.7."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 14.7।"]}}, "maths-probability_Q156": {"correctOption": 0, "explanation": {"en": "By Fermat's Little Theorem, 8^12 ≡ 1 (mod 13) ⇒ 8^657 ≡ 8^9 ≡ 8 (mod 13).", "hi": "फर्मा प्रमेय से 8^657 ≡ 8 (mod 13)।"}, "steps": {"en": ["Use 8^12 ≡ 1 (mod 13).", "Remainder = 8."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 8।"]}}, "maths-probability_Q157": {"correctOption": 1, "explanation": {"en": "Latus rectum = 4a = 72, focus = (18, 0).", "hi": "नाभिलंब = 72, नाभि = (18, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 72, focus = (18, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 72, (18, 0)।"]}}, "maths-probability_Q158": {"correctOption": 1, "explanation": {"en": "v_11(12^1331−1) = v_11(11) + v_11(1331) = 1 + 3 = 4.", "hi": "LTE से v_11 = 1 + 3 = 4।"}, "steps": {"en": ["Apply LTE for odd prime 11.", "v_p = 1 + 3 = 4."], "hi": ["LTE लगाएँ।", "उत्तर = 4।"]}}, "maths-probability_Q159": {"correctOption": 1, "explanation": {"en": "Max = centre distance + radius = 5.1 + 6 = 11.1.", "hi": "अधिकतम = 5.1 + 6 = 11.1।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 11.1."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 11.1।"]}}, "maths-probability_Q160": {"correctOption": 2, "explanation": {"en": "By Fermat's Little Theorem, 6^6 ≡ 1 (mod 7) ⇒ 6^269 ≡ 6^5 ≡ 6 (mod 7).", "hi": "फर्मा प्रमेय से 6^269 ≡ 6 (mod 7)।"}, "steps": {"en": ["Use 6^6 ≡ 1 (mod 7).", "Remainder = 6."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 6।"]}}, "maths-probability_Q161": {"correctOption": 1, "explanation": {"en": "Latus rectum = 4a = 172, focus = (43, 0).", "hi": "नाभिलंब = 172, नाभि = (43, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 172, focus = (43, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 172, (43, 0)।"]}}, "maths-probability_Q162": {"correctOption": 1, "explanation": {"en": "v_3(16^81−1) = v_3(15) + v_3(81) = 1 + 4 = 5.", "hi": "LTE से v_3 = 1 + 4 = 5।"}, "steps": {"en": ["Apply LTE for odd prime 3.", "v_p = 1 + 4 = 5."], "hi": ["LTE लगाएँ।", "उत्तर = 5।"]}}, "maths-probability_Q163": {"correctOption": 1, "explanation": {"en": "C(11, 4) = 330.", "hi": "C(11, 4) = 330।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(11,4) = 330."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 330।"]}}, "maths-probability_Q164": {"correctOption": 2, "explanation": {"en": "Max = centre distance + radius = 10.0 + 4 = 14.0.", "hi": "अधिकतम = 10.0 + 4 = 14.0।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 14.0."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 14.0।"]}}, "maths-probability_Q165": {"correctOption": 0, "explanation": {"en": "By Fermat's Little Theorem, 10^10 ≡ 1 (mod 11) ⇒ 10^655 ≡ 10^5 ≡ 10 (mod 11).", "hi": "फर्मा प्रमेय से 10^655 ≡ 10 (mod 11)।"}, "steps": {"en": ["Use 10^10 ≡ 1 (mod 11).", "Remainder = 10."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 10।"]}}, "maths-probability_Q166": {"correctOption": 0, "explanation": {"en": "Latus rectum = 4a = 52, focus = (13, 0).", "hi": "नाभिलंब = 52, नाभि = (13, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 52, focus = (13, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 52, (13, 0)।"]}}, "maths-probability_Q167": {"correctOption": 1, "explanation": {"en": "C(13, 6) = 1716.", "hi": "C(13, 6) = 1716।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(13,6) = 1716."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 1716।"]}}, "maths-probability_Q168": {"correctOption": 0, "explanation": {"en": "Max = centre distance + radius = 20.88 + 2 = 22.88.", "hi": "अधिकतम = 20.88 + 2 = 22.88।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 22.88."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 22.88।"]}}, "maths-probability_Q169": {"correctOption": 3, "explanation": {"en": "By Fermat's Little Theorem, 10^12 ≡ 1 (mod 13) ⇒ 10^868 ≡ 10^4 ≡ 3 (mod 13).", "hi": "फर्मा प्रमेय से 10^868 ≡ 3 (mod 13)।"}, "steps": {"en": ["Use 10^12 ≡ 1 (mod 13).", "Remainder = 3."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 3।"]}}, "maths-probability_Q170": {"correctOption": 3, "explanation": {"en": "Latus rectum = 4a = 88, focus = (22, 0).", "hi": "नाभिलंब = 88, नाभि = (22, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 88, focus = (22, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 88, (22, 0)।"]}}, "maths-probability_Q171": {"correctOption": 3, "explanation": {"en": "v_5(21^625−1) = v_5(20) + v_5(625) = 1 + 4 = 5.", "hi": "LTE से v_5 = 1 + 4 = 5।"}, "steps": {"en": ["Apply LTE for odd prime 5.", "v_p = 1 + 4 = 5."], "hi": ["LTE लगाएँ।", "उत्तर = 5।"]}}, "maths-probability_Q172": {"correctOption": 3, "explanation": {"en": "Max = centre distance + radius = 8.25 + 3 = 11.25.", "hi": "अधिकतम = 8.25 + 3 = 11.25।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 11.25."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 11.25।"]}}, "maths-probability_Q173": {"correctOption": 2, "explanation": {"en": "By Fermat's Little Theorem, 15^16 ≡ 1 (mod 17) ⇒ 15^730 ≡ 15^10 ≡ 4 (mod 17).", "hi": "फर्मा प्रमेय से 15^730 ≡ 4 (mod 17)।"}, "steps": {"en": ["Use 15^16 ≡ 1 (mod 17).", "Remainder = 4."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 4।"]}}, "maths-probability_Q174": {"correctOption": 1, "explanation": {"en": "Latus rectum = 4a = 24, focus = (6, 0).", "hi": "नाभिलंब = 24, नाभि = (6, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 24, focus = (6, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 24, (6, 0)।"]}}, "maths-probability_Q175": {"correctOption": 2, "explanation": {"en": "C(11, 2) = 55.", "hi": "C(11, 2) = 55।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(11,2) = 55."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 55।"]}}, "maths-probability_Q176": {"correctOption": 0, "explanation": {"en": "Max = centre distance + radius = 18.68 + 4 = 22.68.", "hi": "अधिकतम = 18.68 + 4 = 22.68।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 22.68."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 22.68।"]}}, "maths-probability_Q177": {"correctOption": 3, "explanation": {"en": "By Fermat's Little Theorem, 8^10 ≡ 1 (mod 11) ⇒ 8^435 ≡ 8^5 ≡ 10 (mod 11).", "hi": "फर्मा प्रमेय से 8^435 ≡ 10 (mod 11)।"}, "steps": {"en": ["Use 8^10 ≡ 1 (mod 11).", "Remainder = 10."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 10।"]}}, "maths-probability_Q178": {"correctOption": 3, "explanation": {"en": "Latus rectum = 4a = 164, focus = (41, 0).", "hi": "नाभिलंब = 164, नाभि = (41, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 164, focus = (41, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 164, (41, 0)।"]}}, "maths-probability_Q179": {"correctOption": 0, "explanation": {"en": "C(16, 3) = 560.", "hi": "C(16, 3) = 560।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(16,3) = 560."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 560।"]}}, "maths-probability_Q180": {"correctOption": 3, "explanation": {"en": "Max = centre distance + radius = 9.49 + 2 = 11.49.", "hi": "अधिकतम = 9.49 + 2 = 11.49।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 11.49."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 11.49।"]}}, "maths-probability_Q181": {"correctOption": 1, "explanation": {"en": "By Fermat's Little Theorem, 6^6 ≡ 1 (mod 7) ⇒ 6^436 ≡ 6^4 ≡ 1 (mod 7).", "hi": "फर्मा प्रमेय से 6^436 ≡ 1 (mod 7)।"}, "steps": {"en": ["Use 6^6 ≡ 1 (mod 7).", "Remainder = 1."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 1।"]}}, "maths-probability_Q182": {"correctOption": 1, "explanation": {"en": "v_3(13^3−1) = v_3(12) + v_3(3) = 1 + 1 = 2.", "hi": "LTE से v_3 = 1 + 1 = 2।"}, "steps": {"en": ["Apply LTE for odd prime 3.", "v_p = 1 + 1 = 2."], "hi": ["LTE लगाएँ।", "उत्तर = 2।"]}}, "maths-probability_Q183": {"correctOption": 2, "explanation": {"en": "C(16, 7) = 11440.", "hi": "C(16, 7) = 11440।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(16,7) = 11440."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 11440।"]}}, "maths-probability_Q184": {"correctOption": 3, "explanation": {"en": "Max = centre distance + radius = 9.22 + 3 = 12.22.", "hi": "अधिकतम = 9.22 + 3 = 12.22।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 12.22."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 12.22।"]}}, "maths-probability_Q185": {"correctOption": 3, "explanation": {"en": "By Fermat's Little Theorem, 3^4 ≡ 1 (mod 5) ⇒ 3^310 ≡ 3^2 ≡ 4 (mod 5).", "hi": "फर्मा प्रमेय से 3^310 ≡ 4 (mod 5)।"}, "steps": {"en": ["Use 3^4 ≡ 1 (mod 5).", "Remainder = 4."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 4।"]}}, "maths-probability_Q186": {"correctOption": 2, "explanation": {"en": "tan(3x)(1 − cos(3x))/x³ → 3·(3²/2) = 13.5.", "hi": "सीमा मान = 13.5।"}, "steps": {"en": ["Factor tan(kx)(1−cos(kx)).", "Result = 13.5."], "hi": ["मानक सीमा लगाएँ।", "उत्तर = 13.5।"]}}, "maths-probability_Q187": {"correctOption": 0, "explanation": {"en": "v_7(15^49−1) = v_7(14) + v_7(49) = 1 + 2 = 3.", "hi": "LTE से v_7 = 1 + 2 = 3।"}, "steps": {"en": ["Apply LTE for odd prime 7.", "v_p = 1 + 2 = 3."], "hi": ["LTE लगाएँ।", "उत्तर = 3।"]}}, "maths-probability_Q188": {"correctOption": 1, "explanation": {"en": "Max = centre distance + radius = 3.16 + 6 = 9.16.", "hi": "अधिकतम = 3.16 + 6 = 9.16।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 9.16."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 9.16।"]}}, "maths-probability_Q189": {"correctOption": 2, "explanation": {"en": "By Fermat's Little Theorem, 6^12 ≡ 1 (mod 13) ⇒ 6^762 ≡ 6^6 ≡ 12 (mod 13).", "hi": "फर्मा प्रमेय से 6^762 ≡ 12 (mod 13)।"}, "steps": {"en": ["Use 6^12 ≡ 1 (mod 13).", "Remainder = 12."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 12।"]}}, "maths-probability_Q190": {"correctOption": 3, "explanation": {"en": "Latus rectum = 4a = 176, focus = (44, 0).", "hi": "नाभिलंब = 176, नाभि = (44, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 176, focus = (44, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 176, (44, 0)।"]}}, "maths-probability_Q191": {"correctOption": 3, "explanation": {"en": "v_3(7^3−1) = v_3(6) + v_3(3) = 1 + 1 = 2.", "hi": "LTE से v_3 = 1 + 1 = 2।"}, "steps": {"en": ["Apply LTE for odd prime 3.", "v_p = 1 + 1 = 2."], "hi": ["LTE लगाएँ।", "उत्तर = 2।"]}}, "maths-probability_Q192": {"correctOption": 2, "explanation": {"en": "C(10, 3) = 120.", "hi": "C(10, 3) = 120।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(10,3) = 120."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 120।"]}}, "maths-probability_Q193": {"correctOption": 3, "explanation": {"en": "Max = centre distance + radius = 6.71 + 4 = 10.71.", "hi": "अधिकतम = 6.71 + 4 = 10.71।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 10.71."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 10.71।"]}}, "maths-probability_Q194": {"correctOption": 1, "explanation": {"en": "By Fermat's Little Theorem, 2^6 ≡ 1 (mod 7) ⇒ 2^484 ≡ 2^4 ≡ 2 (mod 7).", "hi": "फर्मा प्रमेय से 2^484 ≡ 2 (mod 7)।"}, "steps": {"en": ["Use 2^6 ≡ 1 (mod 7).", "Remainder = 2."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 2।"]}}, "maths-probability_Q195": {"correctOption": 3, "explanation": {"en": "v_11(23^14641−1) = v_11(22) + v_11(14641) = 1 + 4 = 5.", "hi": "LTE से v_11 = 1 + 4 = 5।"}, "steps": {"en": ["Apply LTE for odd prime 11.", "v_p = 1 + 4 = 5."], "hi": ["LTE लगाएँ।", "उत्तर = 5।"]}}, "maths-probability_Q196": {"correctOption": 1, "explanation": {"en": "C(12, 3) = 220.", "hi": "C(12, 3) = 220।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(12,3) = 220."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 220।"]}}, "maths-probability_Q197": {"correctOption": 2, "explanation": {"en": "Max = centre distance + radius = 2.24 + 4 = 6.24.", "hi": "अधिकतम = 2.24 + 4 = 6.24।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 6.24."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 6.24।"]}}, "maths-probability_Q198": {"correctOption": 0, "explanation": {"en": "By Fermat's Little Theorem, 2^4 ≡ 1 (mod 5) ⇒ 2^126 ≡ 2^2 ≡ 4 (mod 5).", "hi": "फर्मा प्रमेय से 2^126 ≡ 4 (mod 5)।"}, "steps": {"en": ["Use 2^4 ≡ 1 (mod 5).", "Remainder = 4."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 4।"]}}, "maths-probability_Q199": {"correctOption": 1, "explanation": {"en": "tan(9x)(1 − cos(9x))/x³ → 9·(9²/2) = 364.5.", "hi": "सीमा मान = 364.5।"}, "steps": {"en": ["Factor tan(kx)(1−cos(kx)).", "Result = 364.5."], "hi": ["मानक सीमा लगाएँ।", "उत्तर = 364.5।"]}}, "maths-probability_Q200": {"correctOption": 3, "explanation": {"en": "v_11(34^121−1) = v_11(33) + v_11(121) = 1 + 2 = 3.", "hi": "LTE से v_11 = 1 + 2 = 3।"}, "steps": {"en": ["Apply LTE for odd prime 11.", "v_p = 1 + 2 = 3."], "hi": ["LTE लगाएँ।", "उत्तर = 3।"]}}, "maths-probability_Q201": {"correctOption": 1, "explanation": {"en": "Max = centre distance + radius = 4.0 + 1 = 5.0.", "hi": "अधिकतम = 4.0 + 1 = 5.0।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 5.0."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 5.0।"]}}, "maths-probability_Q202": {"correctOption": 2, "explanation": {"en": "By Fermat's Little Theorem, 6^16 ≡ 1 (mod 17) ⇒ 6^131 ≡ 6^3 ≡ 12 (mod 17).", "hi": "फर्मा प्रमेय से 6^131 ≡ 12 (mod 17)।"}, "steps": {"en": ["Use 6^16 ≡ 1 (mod 17).", "Remainder = 12."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 12।"]}}, "maths-probability_Q203": {"correctOption": 3, "explanation": {"en": "tan(6x)(1 − cos(6x))/x³ → 6·(6²/2) = 108.0.", "hi": "सीमा मान = 108.0।"}, "steps": {"en": ["Factor tan(kx)(1−cos(kx)).", "Result = 108.0."], "hi": ["मानक सीमा लगाएँ।", "उत्तर = 108.0।"]}}, "maths-probability_Q204": {"correctOption": 0, "explanation": {"en": "v_11(56^121−1) = v_11(55) + v_11(121) = 1 + 2 = 3.", "hi": "LTE से v_11 = 1 + 2 = 3।"}, "steps": {"en": ["Apply LTE for odd prime 11.", "v_p = 1 + 2 = 3."], "hi": ["LTE लगाएँ।", "उत्तर = 3।"]}}, "maths-probability_Q205": {"correctOption": 0, "explanation": {"en": "Max = centre distance + radius = 12.04 + 5 = 17.04.", "hi": "अधिकतम = 12.04 + 5 = 17.04।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 17.04."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 17.04।"]}}, "maths-probability_Q206": {"correctOption": 0, "explanation": {"en": "By Fermat's Little Theorem, 6^10 ≡ 1 (mod 11) ⇒ 6^77 ≡ 6^7 ≡ 8 (mod 11).", "hi": "फर्मा प्रमेय से 6^77 ≡ 8 (mod 11)।"}, "steps": {"en": ["Use 6^10 ≡ 1 (mod 11).", "Remainder = 8."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 8।"]}}, "maths-probability_Q207": {"correctOption": 2, "explanation": {"en": "Latus rectum = 4a = 40, focus = (10, 0).", "hi": "नाभिलंब = 40, नाभि = (10, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 40, focus = (10, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 40, (10, 0)।"]}}, "maths-probability_Q208": {"correctOption": 3, "explanation": {"en": "C(13, 2) = 78.", "hi": "C(13, 2) = 78।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(13,2) = 78."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 78।"]}}, "maths-probability_Q209": {"correctOption": 2, "explanation": {"en": "Max = centre distance + radius = 5.39 + 4 = 9.39.", "hi": "अधिकतम = 5.39 + 4 = 9.39।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 9.39."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 9.39।"]}}, "maths-probability_Q210": {"correctOption": 3, "explanation": {"en": "By Fermat's Little Theorem, 6^10 ≡ 1 (mod 11) ⇒ 6^785 ≡ 6^5 ≡ 10 (mod 11).", "hi": "फर्मा प्रमेय से 6^785 ≡ 10 (mod 11)।"}, "steps": {"en": ["Use 6^10 ≡ 1 (mod 11).", "Remainder = 10."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 10।"]}}, "maths-probability_Q211": {"correctOption": 3, "explanation": {"en": "v_11(56^1331−1) = v_11(55) + v_11(1331) = 1 + 3 = 4.", "hi": "LTE से v_11 = 1 + 3 = 4।"}, "steps": {"en": ["Apply LTE for odd prime 11.", "v_p = 1 + 3 = 4."], "hi": ["LTE लगाएँ।", "उत्तर = 4।"]}}, "maths-probability_Q212": {"correctOption": 2, "explanation": {"en": "C(17, 2) = 136.", "hi": "C(17, 2) = 136।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(17,2) = 136."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 136।"]}}, "maths-probability_Q213": {"correctOption": 3, "explanation": {"en": "Max = centre distance + radius = 17.72 + 4 = 21.72.", "hi": "अधिकतम = 17.72 + 4 = 21.72।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 21.72."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 21.72।"]}}, "maths-probability_Q214": {"correctOption": 3, "explanation": {"en": "By Fermat's Little Theorem, 4^18 ≡ 1 (mod 19) ⇒ 4^402 ≡ 4^6 ≡ 11 (mod 19).", "hi": "फर्मा प्रमेय से 4^402 ≡ 11 (mod 19)।"}, "steps": {"en": ["Use 4^18 ≡ 1 (mod 19).", "Remainder = 11."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 11।"]}}, "maths-probability_Q215": {"correctOption": 1, "explanation": {"en": "Latus rectum = 4a = 12, focus = (3, 0).", "hi": "नाभिलंब = 12, नाभि = (3, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 12, focus = (3, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 12, (3, 0)।"]}}, "maths-probability_Q216": {"correctOption": 1, "explanation": {"en": "v_11(45^121−1) = v_11(44) + v_11(121) = 1 + 2 = 3.", "hi": "LTE से v_11 = 1 + 2 = 3।"}, "steps": {"en": ["Apply LTE for odd prime 11.", "v_p = 1 + 2 = 3."], "hi": ["LTE लगाएँ।", "उत्तर = 3।"]}}, "maths-probability_Q217": {"correctOption": 3, "explanation": {"en": "Max = centre distance + radius = 3.61 + 1 = 4.61.", "hi": "अधिकतम = 3.61 + 1 = 4.61।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 4.61."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 4.61।"]}}, "maths-probability_Q218": {"correctOption": 3, "explanation": {"en": "By Fermat's Little Theorem, 4^6 ≡ 1 (mod 7) ⇒ 4^298 ≡ 4^4 ≡ 4 (mod 7).", "hi": "फर्मा प्रमेय से 4^298 ≡ 4 (mod 7)।"}, "steps": {"en": ["Use 4^6 ≡ 1 (mod 7).", "Remainder = 4."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 4।"]}}, "maths-probability_Q219": {"correctOption": 2, "explanation": {"en": "Latus rectum = 4a = 180, focus = (45, 0).", "hi": "नाभिलंब = 180, नाभि = (45, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 180, focus = (45, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 180, (45, 0)।"]}}, "maths-probability_Q220": {"correctOption": 3, "explanation": {"en": "v_3(4^81−1) = v_3(3) + v_3(81) = 1 + 4 = 5.", "hi": "LTE से v_3 = 1 + 4 = 5।"}, "steps": {"en": ["Apply LTE for odd prime 3.", "v_p = 1 + 4 = 5."], "hi": ["LTE लगाएँ।", "उत्तर = 5।"]}}, "maths-probability_Q221": {"correctOption": 3, "explanation": {"en": "C(17, 3) = 680.", "hi": "C(17, 3) = 680।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(17,3) = 680."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 680।"]}}, "maths-probability_Q222": {"correctOption": 2, "explanation": {"en": "Max = centre distance + radius = 7.62 + 2 = 9.62.", "hi": "अधिकतम = 7.62 + 2 = 9.62।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 9.62."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 9.62।"]}}, "maths-probability_Q223": {"correctOption": 1, "explanation": {"en": "By Fermat's Little Theorem, 5^12 ≡ 1 (mod 13) ⇒ 5^650 ≡ 5^2 ≡ 12 (mod 13).", "hi": "फर्मा प्रमेय से 5^650 ≡ 12 (mod 13)।"}, "steps": {"en": ["Use 5^12 ≡ 1 (mod 13).", "Remainder = 12."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 12।"]}}, "maths-probability_Q224": {"correctOption": 0, "explanation": {"en": "Max = centre distance + radius = 12.21 + 3 = 15.21.", "hi": "अधिकतम = 12.21 + 3 = 15.21।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 15.21."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 15.21।"]}}, "maths-probability_Q225": {"correctOption": 1, "explanation": {"en": "By Fermat's Little Theorem, 3^6 ≡ 1 (mod 7) ⇒ 3^239 ≡ 3^5 ≡ 5 (mod 7).", "hi": "फर्मा प्रमेय से 3^239 ≡ 5 (mod 7)।"}, "steps": {"en": ["Use 3^6 ≡ 1 (mod 7).", "Remainder = 5."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 5।"]}}, "maths-probability_Q226": {"correctOption": 0, "explanation": {"en": "v_5(16^5−1) = v_5(15) + v_5(5) = 1 + 1 = 2.", "hi": "LTE से v_5 = 1 + 1 = 2।"}, "steps": {"en": ["Apply LTE for odd prime 5.", "v_p = 1 + 1 = 2."], "hi": ["LTE लगाएँ।", "उत्तर = 2।"]}}, "maths-probability_Q227": {"correctOption": 1, "explanation": {"en": "C(11, 7) = 330.", "hi": "C(11, 7) = 330।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(11,7) = 330."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 330।"]}}, "maths-probability_Q228": {"correctOption": 3, "explanation": {"en": "Max = centre distance + radius = 3.0 + 2 = 5.0.", "hi": "अधिकतम = 3.0 + 2 = 5.0।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 5.0."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 5.0।"]}}, "maths-probability_Q229": {"correctOption": 0, "explanation": {"en": "By Fermat's Little Theorem, 4^4 ≡ 1 (mod 5) ⇒ 4^34 ≡ 4^2 ≡ 1 (mod 5).", "hi": "फर्मा प्रमेय से 4^34 ≡ 1 (mod 5)।"}, "steps": {"en": ["Use 4^4 ≡ 1 (mod 5).", "Remainder = 1."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 1।"]}}, "maths-probability_Q230": {"correctOption": 2, "explanation": {"en": "v_3(13^27−1) = v_3(12) + v_3(27) = 1 + 3 = 4.", "hi": "LTE से v_3 = 1 + 3 = 4।"}, "steps": {"en": ["Apply LTE for odd prime 3.", "v_p = 1 + 3 = 4."], "hi": ["LTE लगाएँ।", "उत्तर = 4।"]}}, "maths-probability_Q231": {"correctOption": 0, "explanation": {"en": "C(16, 6) = 8008.", "hi": "C(16, 6) = 8008।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(16,6) = 8008."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 8008।"]}}, "maths-probability_Q232": {"correctOption": 1, "explanation": {"en": "Max = centre distance + radius = 31.11 + 3 = 34.11.", "hi": "अधिकतम = 31.11 + 3 = 34.11।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 34.11."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 34.11।"]}}, "maths-probability_Q233": {"correctOption": 0, "explanation": {"en": "By Fermat's Little Theorem, 2^4 ≡ 1 (mod 5) ⇒ 2^179 ≡ 2^3 ≡ 3 (mod 5).", "hi": "फर्मा प्रमेय से 2^179 ≡ 3 (mod 5)।"}, "steps": {"en": ["Use 2^4 ≡ 1 (mod 5).", "Remainder = 3."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 3।"]}}, "maths-probability_Q234": {"correctOption": 2, "explanation": {"en": "v_11(34^14641−1) = v_11(33) + v_11(14641) = 1 + 4 = 5.", "hi": "LTE से v_11 = 1 + 4 = 5।"}, "steps": {"en": ["Apply LTE for odd prime 11.", "v_p = 1 + 4 = 5."], "hi": ["LTE लगाएँ।", "उत्तर = 5।"]}}, "maths-probability_Q235": {"correctOption": 3, "explanation": {"en": "Max = centre distance + radius = 2.24 + 2 = 4.24.", "hi": "अधिकतम = 2.24 + 2 = 4.24।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 4.24."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 4.24।"]}}, "maths-probability_Q236": {"correctOption": 0, "explanation": {"en": "By Fermat's Little Theorem, 5^16 ≡ 1 (mod 17) ⇒ 5^414 ≡ 5^14 ≡ 15 (mod 17).", "hi": "फर्मा प्रमेय से 5^414 ≡ 15 (mod 17)।"}, "steps": {"en": ["Use 5^16 ≡ 1 (mod 17).", "Remainder = 15."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 15।"]}}, "maths-probability_Q237": {"correctOption": 3, "explanation": {"en": "Max = centre distance + radius = 13.15 + 6 = 19.15.", "hi": "अधिकतम = 13.15 + 6 = 19.15।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 19.15."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 19.15।"]}}, "maths-probability_Q238": {"correctOption": 2, "explanation": {"en": "By Fermat's Little Theorem, 5^12 ≡ 1 (mod 13) ⇒ 5^545 ≡ 5^5 ≡ 5 (mod 13).", "hi": "फर्मा प्रमेय से 5^545 ≡ 5 (mod 13)।"}, "steps": {"en": ["Use 5^12 ≡ 1 (mod 13).", "Remainder = 5."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 5।"]}}, "maths-probability_Q239": {"correctOption": 2, "explanation": {"en": "tan(22x)(1 − cos(22x))/x³ → 22·(22²/2) = 5324.0.", "hi": "सीमा मान = 5324.0।"}, "steps": {"en": ["Factor tan(kx)(1−cos(kx)).", "Result = 5324.0."], "hi": ["मानक सीमा लगाएँ।", "उत्तर = 5324.0।"]}}, "maths-probability_Q240": {"correctOption": 0, "explanation": {"en": "Max = centre distance + radius = 17.46 + 1 = 18.46.", "hi": "अधिकतम = 17.46 + 1 = 18.46।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 18.46."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 18.46।"]}}, "maths-probability_Q241": {"correctOption": 1, "explanation": {"en": "By Fermat's Little Theorem, 12^12 ≡ 1 (mod 13) ⇒ 12^474 ≡ 12^6 ≡ 1 (mod 13).", "hi": "फर्मा प्रमेय से 12^474 ≡ 1 (mod 13)।"}, "steps": {"en": ["Use 12^12 ≡ 1 (mod 13).", "Remainder = 1."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 1।"]}}, "maths-probability_Q242": {"correctOption": 0, "explanation": {"en": "Latus rectum = 4a = 44, focus = (11, 0).", "hi": "नाभिलंब = 44, नाभि = (11, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 44, focus = (11, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 44, (11, 0)।"]}}, "maths-probability_Q243": {"correctOption": 3, "explanation": {"en": "C(7, 5) = 21.", "hi": "C(7, 5) = 21।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(7,5) = 21."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 21।"]}}, "maths-probability_Q244": {"correctOption": 1, "explanation": {"en": "Max = centre distance + radius = 12.73 + 6 = 18.73.", "hi": "अधिकतम = 12.73 + 6 = 18.73।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 18.73."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 18.73।"]}}, "maths-probability_Q245": {"correctOption": 0, "explanation": {"en": "By Fermat's Little Theorem, 2^6 ≡ 1 (mod 7) ⇒ 2^232 ≡ 2^4 ≡ 2 (mod 7).", "hi": "फर्मा प्रमेय से 2^232 ≡ 2 (mod 7)।"}, "steps": {"en": ["Use 2^6 ≡ 1 (mod 7).", "Remainder = 2."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 2।"]}}, "maths-probability_Q246": {"correctOption": 0, "explanation": {"en": "C(9, 4) = 126.", "hi": "C(9, 4) = 126।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(9,4) = 126."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 126।"]}}, "maths-probability_Q247": {"correctOption": 3, "explanation": {"en": "Max = centre distance + radius = 13.04 + 6 = 19.04.", "hi": "अधिकतम = 13.04 + 6 = 19.04।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 19.04."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 19.04।"]}}, "maths-probability_Q248": {"correctOption": 3, "explanation": {"en": "By Fermat's Little Theorem, 16^18 ≡ 1 (mod 19) ⇒ 16^759 ≡ 16^3 ≡ 11 (mod 19).", "hi": "फर्मा प्रमेय से 16^759 ≡ 11 (mod 19)।"}, "steps": {"en": ["Use 16^18 ≡ 1 (mod 19).", "Remainder = 11."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 11।"]}}, "maths-probability_Q249": {"correctOption": 3, "explanation": {"en": "tan(5x)(1 − cos(5x))/x³ → 5·(5²/2) = 62.5.", "hi": "सीमा मान = 62.5।"}, "steps": {"en": ["Factor tan(kx)(1−cos(kx)).", "Result = 62.5."], "hi": ["मानक सीमा लगाएँ।", "उत्तर = 62.5।"]}}, "maths-probability_Q250": {"correctOption": 0, "explanation": {"en": "Latus rectum = 4a = 152, focus = (38, 0).", "hi": "नाभिलंब = 152, नाभि = (38, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 152, focus = (38, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 152, (38, 0)।"]}}, "maths-probability_Q251": {"correctOption": 1, "explanation": {"en": "C(9, 2) = 36.", "hi": "C(9, 2) = 36।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(9,2) = 36."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 36।"]}}, "maths-probability_Q252": {"correctOption": 3, "explanation": {"en": "Max = centre distance + radius = 8.0 + 4 = 12.0.", "hi": "अधिकतम = 8.0 + 4 = 12.0।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 12.0."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 12.0।"]}}, "maths-probability_Q253": {"correctOption": 2, "explanation": {"en": "By Fermat's Little Theorem, 4^10 ≡ 1 (mod 11) ⇒ 4^783 ≡ 4^3 ≡ 9 (mod 11).", "hi": "फर्मा प्रमेय से 4^783 ≡ 9 (mod 11)।"}, "steps": {"en": ["Use 4^10 ≡ 1 (mod 11).", "Remainder = 9."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 9।"]}}, "maths-probability_Q254": {"correctOption": 1, "explanation": {"en": "Latus rectum = 4a = 84, focus = (21, 0).", "hi": "नाभिलंब = 84, नाभि = (21, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 84, focus = (21, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 84, (21, 0)।"]}}, "maths-probability_Q255": {"correctOption": 3, "explanation": {"en": "Max = centre distance + radius = 11.7 + 3 = 14.7.", "hi": "अधिकतम = 11.7 + 3 = 14.7।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 14.7."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 14.7।"]}}, "maths-probability_Q256": {"correctOption": 1, "explanation": {"en": "By Fermat's Little Theorem, 7^12 ≡ 1 (mod 13) ⇒ 7^215 ≡ 7^11 ≡ 2 (mod 13).", "hi": "फर्मा प्रमेय से 7^215 ≡ 2 (mod 13)।"}, "steps": {"en": ["Use 7^12 ≡ 1 (mod 13).", "Remainder = 2."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 2।"]}}, "maths-probability_Q257": {"correctOption": 2, "explanation": {"en": "Latus rectum = 4a = 168, focus = (42, 0).", "hi": "नाभिलंब = 168, नाभि = (42, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 168, focus = (42, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 168, (42, 0)।"]}}, "maths-probability_Q258": {"correctOption": 1, "explanation": {"en": "v_7(29^49−1) = v_7(28) + v_7(49) = 1 + 2 = 3.", "hi": "LTE से v_7 = 1 + 2 = 3।"}, "steps": {"en": ["Apply LTE for odd prime 7.", "v_p = 1 + 2 = 3."], "hi": ["LTE लगाएँ।", "उत्तर = 3।"]}}, "maths-probability_Q259": {"correctOption": 2, "explanation": {"en": "C(18, 2) = 153.", "hi": "C(18, 2) = 153।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(18,2) = 153."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 153।"]}}, "maths-probability_Q260": {"correctOption": 2, "explanation": {"en": "Max = centre distance + radius = 6.0 + 1 = 7.0.", "hi": "अधिकतम = 6.0 + 1 = 7.0।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 7.0."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 7.0।"]}}, "maths-probability_Q261": {"correctOption": 1, "explanation": {"en": "By Fermat's Little Theorem, 2^4 ≡ 1 (mod 5) ⇒ 2^107 ≡ 2^3 ≡ 3 (mod 5).", "hi": "फर्मा प्रमेय से 2^107 ≡ 3 (mod 5)।"}, "steps": {"en": ["Use 2^4 ≡ 1 (mod 5).", "Remainder = 3."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 3।"]}}, "maths-probability_Q262": {"correctOption": 0, "explanation": {"en": "Max = centre distance + radius = 5.1 + 1 = 6.1.", "hi": "अधिकतम = 5.1 + 1 = 6.1।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 6.1."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 6.1।"]}}, "maths-probability_Q263": {"correctOption": 0, "explanation": {"en": "By Fermat's Little Theorem, 6^16 ≡ 1 (mod 17) ⇒ 6^425 ≡ 6^9 ≡ 11 (mod 17).", "hi": "फर्मा प्रमेय से 6^425 ≡ 11 (mod 17)।"}, "steps": {"en": ["Use 6^16 ≡ 1 (mod 17).", "Remainder = 11."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 11।"]}}, "maths-probability_Q264": {"correctOption": 3, "explanation": {"en": "v_7(36^49−1) = v_7(35) + v_7(49) = 1 + 2 = 3.", "hi": "LTE से v_7 = 1 + 2 = 3।"}, "steps": {"en": ["Apply LTE for odd prime 7.", "v_p = 1 + 2 = 3."], "hi": ["LTE लगाएँ।", "उत्तर = 3।"]}}, "maths-probability_Q265": {"correctOption": 2, "explanation": {"en": "C(9, 5) = 126.", "hi": "C(9, 5) = 126।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(9,5) = 126."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 126।"]}}, "maths-probability_Q266": {"correctOption": 1, "explanation": {"en": "Max = centre distance + radius = 4.0 + 2 = 6.0.", "hi": "अधिकतम = 4.0 + 2 = 6.0।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 6.0."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 6.0।"]}}, "maths-probability_Q267": {"correctOption": 0, "explanation": {"en": "By Fermat's Little Theorem, 2^16 ≡ 1 (mod 17) ⇒ 2^1050 ≡ 2^10 ≡ 4 (mod 17).", "hi": "फर्मा प्रमेय से 2^1050 ≡ 4 (mod 17)।"}, "steps": {"en": ["Use 2^16 ≡ 1 (mod 17).", "Remainder = 4."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 4।"]}}, "maths-probability_Q268": {"correctOption": 1, "explanation": {"en": "v_5(6^5−1) = v_5(5) + v_5(5) = 1 + 1 = 2.", "hi": "LTE से v_5 = 1 + 1 = 2।"}, "steps": {"en": ["Apply LTE for odd prime 5.", "v_p = 1 + 1 = 2."], "hi": ["LTE लगाएँ।", "उत्तर = 2।"]}}, "maths-probability_Q269": {"correctOption": 0, "explanation": {"en": "Max = centre distance + radius = 16.12 + 6 = 22.12.", "hi": "अधिकतम = 16.12 + 6 = 22.12।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 22.12."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 22.12।"]}}, "maths-probability_Q270": {"correctOption": 0, "explanation": {"en": "By Fermat's Little Theorem, 4^10 ≡ 1 (mod 11) ⇒ 4^743 ≡ 4^3 ≡ 9 (mod 11).", "hi": "फर्मा प्रमेय से 4^743 ≡ 9 (mod 11)।"}, "steps": {"en": ["Use 4^10 ≡ 1 (mod 11).", "Remainder = 9."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 9।"]}}, "maths-probability_Q271": {"correctOption": 0, "explanation": {"en": "C(7, 4) = 35.", "hi": "C(7, 4) = 35।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(7,4) = 35."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 35।"]}}, "maths-probability_Q272": {"correctOption": 0, "explanation": {"en": "Max = centre distance + radius = 7.07 + 4 = 11.07.", "hi": "अधिकतम = 7.07 + 4 = 11.07।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 11.07."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 11.07।"]}}, "maths-probability_Q273": {"correctOption": 1, "explanation": {"en": "By Fermat's Little Theorem, 3^10 ≡ 1 (mod 11) ⇒ 3^102 ≡ 3^2 ≡ 9 (mod 11).", "hi": "फर्मा प्रमेय से 3^102 ≡ 9 (mod 11)।"}, "steps": {"en": ["Use 3^10 ≡ 1 (mod 11).", "Remainder = 9."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 9।"]}}, "maths-probability_Q274": {"correctOption": 2, "explanation": {"en": "Latus rectum = 4a = 56, focus = (14, 0).", "hi": "नाभिलंब = 56, नाभि = (14, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 56, focus = (14, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 56, (14, 0)।"]}}, "maths-probability_Q275": {"correctOption": 2, "explanation": {"en": "C(15, 3) = 455.", "hi": "C(15, 3) = 455।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(15,3) = 455."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 455।"]}}, "maths-probability_Q276": {"correctOption": 0, "explanation": {"en": "Max = centre distance + radius = 19.42 + 2 = 21.42.", "hi": "अधिकतम = 19.42 + 2 = 21.42।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 21.42."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 21.42।"]}}, "maths-probability_Q277": {"correctOption": 0, "explanation": {"en": "By Fermat's Little Theorem, 6^18 ≡ 1 (mod 19) ⇒ 6^644 ≡ 6^14 ≡ 5 (mod 19).", "hi": "फर्मा प्रमेय से 6^644 ≡ 5 (mod 19)।"}, "steps": {"en": ["Use 6^18 ≡ 1 (mod 19).", "Remainder = 5."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 5।"]}}, "maths-probability_Q278": {"correctOption": 2, "explanation": {"en": "v_5(16^25−1) = v_5(15) + v_5(25) = 1 + 2 = 3.", "hi": "LTE से v_5 = 1 + 2 = 3।"}, "steps": {"en": ["Apply LTE for odd prime 5.", "v_p = 1 + 2 = 3."], "hi": ["LTE लगाएँ।", "उत्तर = 3।"]}}, "maths-probability_Q279": {"correctOption": 2, "explanation": {"en": "C(15, 5) = 3003.", "hi": "C(15, 5) = 3003।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(15,5) = 3003."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 3003।"]}}, "maths-probability_Q280": {"correctOption": 0, "explanation": {"en": "Max = centre distance + radius = 10.3 + 6 = 16.3.", "hi": "अधिकतम = 10.3 + 6 = 16.3।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 16.3."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 16.3।"]}}, "maths-probability_Q281": {"correctOption": 0, "explanation": {"en": "By Fermat's Little Theorem, 2^6 ≡ 1 (mod 7) ⇒ 2^383 ≡ 2^5 ≡ 4 (mod 7).", "hi": "फर्मा प्रमेय से 2^383 ≡ 4 (mod 7)।"}, "steps": {"en": ["Use 2^6 ≡ 1 (mod 7).", "Remainder = 4."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 4।"]}}, "maths-probability_Q282": {"correctOption": 3, "explanation": {"en": "Latus rectum = 4a = 20, focus = (5, 0).", "hi": "नाभिलंब = 20, नाभि = (5, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 20, focus = (5, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 20, (5, 0)।"]}}, "maths-probability_Q283": {"correctOption": 2, "explanation": {"en": "Max = centre distance + radius = 6.0 + 2 = 8.0.", "hi": "अधिकतम = 6.0 + 2 = 8.0।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 8.0."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 8.0।"]}}, "maths-probability_Q284": {"correctOption": 3, "explanation": {"en": "By Fermat's Little Theorem, 8^18 ≡ 1 (mod 19) ⇒ 8^743 ≡ 8^5 ≡ 12 (mod 19).", "hi": "फर्मा प्रमेय से 8^743 ≡ 12 (mod 19)।"}, "steps": {"en": ["Use 8^18 ≡ 1 (mod 19).", "Remainder = 12."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 12।"]}}, "maths-probability_Q285": {"correctOption": 1, "explanation": {"en": "v_7(22^7−1) = v_7(21) + v_7(7) = 1 + 1 = 2.", "hi": "LTE से v_7 = 1 + 1 = 2।"}, "steps": {"en": ["Apply LTE for odd prime 7.", "v_p = 1 + 1 = 2."], "hi": ["LTE लगाएँ।", "उत्तर = 2।"]}}, "maths-probability_Q286": {"correctOption": 1, "explanation": {"en": "C(11, 6) = 462.", "hi": "C(11, 6) = 462।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(11,6) = 462."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 462।"]}}, "maths-probability_Q287": {"correctOption": 0, "explanation": {"en": "Max = centre distance + radius = 17.46 + 2 = 19.46.", "hi": "अधिकतम = 17.46 + 2 = 19.46।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 19.46."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 19.46।"]}}, "maths-probability_Q288": {"correctOption": 2, "explanation": {"en": "By Fermat's Little Theorem, 2^4 ≡ 1 (mod 5) ⇒ 2^155 ≡ 2^3 ≡ 3 (mod 5).", "hi": "फर्मा प्रमेय से 2^155 ≡ 3 (mod 5)।"}, "steps": {"en": ["Use 2^4 ≡ 1 (mod 5).", "Remainder = 3."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 3।"]}}, "maths-probability_Q289": {"correctOption": 2, "explanation": {"en": "v_11(34^11−1) = v_11(33) + v_11(11) = 1 + 1 = 2.", "hi": "LTE से v_11 = 1 + 1 = 2।"}, "steps": {"en": ["Apply LTE for odd prime 11.", "v_p = 1 + 1 = 2."], "hi": ["LTE लगाएँ।", "उत्तर = 2।"]}}, "maths-probability_Q290": {"correctOption": 1, "explanation": {"en": "Max = centre distance + radius = 6.4 + 2 = 8.4.", "hi": "अधिकतम = 6.4 + 2 = 8.4।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 8.4."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 8.4।"]}}, "maths-probability_Q291": {"correctOption": 2, "explanation": {"en": "By Fermat's Little Theorem, 8^12 ≡ 1 (mod 13) ⇒ 8^721 ≡ 8^1 ≡ 8 (mod 13).", "hi": "फर्मा प्रमेय से 8^721 ≡ 8 (mod 13)।"}, "steps": {"en": ["Use 8^12 ≡ 1 (mod 13).", "Remainder = 8."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 8।"]}}, "maths-probability_Q292": {"correctOption": 0, "explanation": {"en": "C(14, 3) = 364.", "hi": "C(14, 3) = 364।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(14,3) = 364."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 364।"]}}, "maths-probability_Q293": {"correctOption": 0, "explanation": {"en": "Max = centre distance + radius = 26.25 + 5 = 31.25.", "hi": "अधिकतम = 26.25 + 5 = 31.25।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 31.25."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 31.25।"]}}, "maths-probability_Q294": {"correctOption": 0, "explanation": {"en": "By Fermat's Little Theorem, 3^4 ≡ 1 (mod 5) ⇒ 3^209 ≡ 3^1 ≡ 3 (mod 5).", "hi": "फर्मा प्रमेय से 3^209 ≡ 3 (mod 5)।"}, "steps": {"en": ["Use 3^4 ≡ 1 (mod 5).", "Remainder = 3."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 3।"]}}, "maths-probability_Q295": {"correctOption": 0, "explanation": {"en": "tan(8x)(1 − cos(8x))/x³ → 8·(8²/2) = 256.0.", "hi": "सीमा मान = 256.0।"}, "steps": {"en": ["Factor tan(kx)(1−cos(kx)).", "Result = 256.0."], "hi": ["मानक सीमा लगाएँ।", "उत्तर = 256.0।"]}}, "maths-probability_Q296": {"correctOption": 3, "explanation": {"en": "v_3(4^27−1) = v_3(3) + v_3(27) = 1 + 3 = 4.", "hi": "LTE से v_3 = 1 + 3 = 4।"}, "steps": {"en": ["Apply LTE for odd prime 3.", "v_p = 1 + 3 = 4."], "hi": ["LTE लगाएँ।", "उत्तर = 4।"]}}, "maths-probability_Q297": {"correctOption": 2, "explanation": {"en": "Max = centre distance + radius = 7.28 + 6 = 13.28.", "hi": "अधिकतम = 7.28 + 6 = 13.28।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 13.28."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 13.28।"]}}, "maths-probability_Q298": {"correctOption": 1, "explanation": {"en": "By Fermat's Little Theorem, 4^6 ≡ 1 (mod 7) ⇒ 4^193 ≡ 4^1 ≡ 4 (mod 7).", "hi": "फर्मा प्रमेय से 4^193 ≡ 4 (mod 7)।"}, "steps": {"en": ["Use 4^6 ≡ 1 (mod 7).", "Remainder = 4."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 4।"]}}, "maths-probability_Q299": {"correctOption": 0, "explanation": {"en": "v_3(13^81−1) = v_3(12) + v_3(81) = 1 + 4 = 5.", "hi": "LTE से v_3 = 1 + 4 = 5।"}, "steps": {"en": ["Apply LTE for odd prime 3.", "v_p = 1 + 4 = 5."], "hi": ["LTE लगाएँ।", "उत्तर = 5।"]}}, "maths-probability_Q300": {"correctOption": 0, "explanation": {"en": "C(18, 6) = 18564.", "hi": "C(18, 6) = 18564।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(18,6) = 18564."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 18564।"]}}}};})(window);
+(function(w){
+  w.VENU_CHAPTER_MOCK_BANKS = w.VENU_CHAPTER_MOCK_BANKS || {};
+  w.VENU_CHAPTER_MOCK_BANKS["maths-probability"] = {
+  "questions": [
+    {
+      "id": "maths-probability_Q001",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Two fair six-sided dice are rolled simultaneously. What is the probability that the sum of the numbers on top is a prime number?",
+        "hi": "दो निष्पक्ष पासे एक साथ फेंके जाते हैं। ऊपरी फलकों पर आए अंकों का योग a prime number होने की प्रायिकता क्या है?"
+      },
+      "options": [
+        {
+          "en": "1/2",
+          "hi": "1/2"
+        },
+        {
+          "en": "1/3",
+          "hi": "1/3"
+        },
+        {
+          "en": "5/12",
+          "hi": "5/12"
+        },
+        {
+          "en": "7/12",
+          "hi": "7/12"
+        }
+      ]
+    },
+    {
+      "id": "maths-probability_Q002",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "What is the probability that a randomly chosen leap year has 53 Sundays?",
+        "hi": "इस बात की क्या प्रायिकता है कि a randomly chosen leap year has 53 Sundays?"
+      },
+      "options": [
+        {
+          "en": "53/366",
+          "hi": "53/366"
+        },
+        {
+          "en": "2/7",
+          "hi": "2/7"
+        },
+        {
+          "en": "1/7",
+          "hi": "1/7"
+        },
+        {
+          "en": "3/7",
+          "hi": "3/7"
+        }
+      ]
+    },
+    {
+      "id": "maths-probability_Q003",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "A fair coin is tossed 4 times. Find the probability of getting exactly 2 heads.",
+        "hi": "एक निष्पक्ष सिक्के को 4 बार उछाला जाता है। ठीक 2 चित आने की प्रायिकता ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "3/8",
+          "hi": "3/8"
+        },
+        {
+          "en": "5/8",
+          "hi": "5/8"
+        },
+        {
+          "en": "3/16",
+          "hi": "3/16"
+        },
+        {
+          "en": "11/24",
+          "hi": "11/24"
+        }
+      ]
+    },
+    {
+      "id": "maths-probability_Q004",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "When a fair coin is flipped 5 times, what is the probability of obtaining at least 4 heads?",
+        "hi": "एक निष्पक्ष सिक्के को 5 बार उछालने पर कम से कम 4 चित आने की प्रायिकता क्या है?"
+      },
+      "options": [
+        {
+          "en": "13/48",
+          "hi": "13/48"
+        },
+        {
+          "en": "3/16",
+          "hi": "3/16"
+        },
+        {
+          "en": "13/16",
+          "hi": "13/16"
+        },
+        {
+          "en": "3/32",
+          "hi": "3/32"
+        }
+      ]
+    },
+    {
+      "id": "maths-probability_Q005",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "A biased coin with P(Head) = 2/3 is tossed 3 times. Compute the probability of getting 2 heads.",
+        "hi": "एक अभिनत सिक्के पर P(चित) = 2/3 है। इसे 3 बार उछालने पर 2 चित आने की प्रायिकता ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "2/9",
+          "hi": "2/9"
+        },
+        {
+          "en": "19/36",
+          "hi": "19/36"
+        },
+        {
+          "en": "4/9",
+          "hi": "4/9"
+        },
+        {
+          "en": "5/9",
+          "hi": "5/9"
+        }
+      ]
+    },
+    {
+      "id": "maths-probability_Q006",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "In 3 tosses of a fair coin, find the probability that no two consecutive heads appear.",
+        "hi": "एक निष्पक्ष सिक्के की 3 उछालों में कोई दो लगातार चित न आने की प्रायिकता ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "3/8",
+          "hi": "3/8"
+        },
+        {
+          "en": "5/16",
+          "hi": "5/16"
+        },
+        {
+          "en": "17/24",
+          "hi": "17/24"
+        },
+        {
+          "en": "5/8",
+          "hi": "5/8"
+        }
+      ]
+    },
+    {
+      "id": "maths-probability_Q007",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Two fair six-sided dice are rolled simultaneously. Find the probability that the sum of faces is 8.",
+        "hi": "दो निष्पक्ष पासे एक साथ फेंके जाते हैं। अंकों का योग 8 होने की प्रायिकता ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "5/36",
+          "hi": "5/36"
+        },
+        {
+          "en": "31/36",
+          "hi": "31/36"
+        },
+        {
+          "en": "5/72",
+          "hi": "5/72"
+        },
+        {
+          "en": "2/9",
+          "hi": "2/9"
+        }
+      ]
+    },
+    {
+      "id": "maths-probability_Q008",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Two standard dice are thrown together. What is the probability that the product of the numbers is divisible by 6?",
+        "hi": "दो मानक पासे एक साथ फेंके जाते हैं। गुणनफल 6 से विभाज्य होने की प्रायिकता क्या है?"
+      },
+      "options": [
+        {
+          "en": "1/2",
+          "hi": "1/2"
+        },
+        {
+          "en": "5/12",
+          "hi": "5/12"
+        },
+        {
+          "en": "7/12",
+          "hi": "7/12"
+        },
+        {
+          "en": "5/24",
+          "hi": "5/24"
+        }
+      ]
+    },
+    {
+      "id": "maths-probability_Q009",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Two fair dice show different numbers. Find the conditional probability that their sum is 6.",
+        "hi": "दो निष्पक्ष पासों पर भिन्न संख्याएँ आती हैं। उनका योग 6 होने की सप्रतिबंध प्रायिकता ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "1/15",
+          "hi": "1/15"
+        },
+        {
+          "en": "13/60",
+          "hi": "13/60"
+        },
+        {
+          "en": "2/15",
+          "hi": "2/15"
+        },
+        {
+          "en": "13/15",
+          "hi": "13/15"
+        }
+      ]
+    },
+    {
+      "id": "maths-probability_Q010",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Two fair dice are rolled. Find the probability that the maximum of the two numbers is 4.",
+        "hi": "दो निष्पक्ष पासे फेंके जाते हैं। दोनों संख्याओं का अधिकतम मान 4 होने की प्रायिकता ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "29/36",
+          "hi": "29/36"
+        },
+        {
+          "en": "7/72",
+          "hi": "7/72"
+        },
+        {
+          "en": "5/18",
+          "hi": "5/18"
+        },
+        {
+          "en": "7/36",
+          "hi": "7/36"
+        }
+      ]
+    },
+    {
+      "id": "maths-probability_Q011",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Two fair dice are thrown. What is the probability that the absolute difference of the faces is 2?",
+        "hi": "दो निष्पक्ष पासे फेंके जाते हैं। दोनों अंकों का निरपेक्ष अंतर 2 होने की प्रायिकता क्या है?"
+      },
+      "options": [
+        {
+          "en": "2/9",
+          "hi": "2/9"
+        },
+        {
+          "en": "7/9",
+          "hi": "7/9"
+        },
+        {
+          "en": "1/9",
+          "hi": "1/9"
+        },
+        {
+          "en": "11/36",
+          "hi": "11/36"
+        }
+      ]
+    },
+    {
+      "id": "maths-probability_Q012",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Three fair dice are thrown once. Calculate the probability of obtaining a total sum of 5.",
+        "hi": "तीन निष्पक्ष पासे एक बार फेंके जाते हैं। कुल योग 5 आने की प्रायिकता ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "1/9",
+          "hi": "1/9"
+        },
+        {
+          "en": "1/36",
+          "hi": "1/36"
+        },
+        {
+          "en": "35/36",
+          "hi": "35/36"
+        },
+        {
+          "en": "1/72",
+          "hi": "1/72"
+        }
+      ]
+    },
+    {
+      "id": "maths-probability_Q013",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "An urn contains 5 red and 4 black balls. Two balls are drawn without replacement; find P(1 red, 1 black).",
+        "hi": "एक कलश में 5 लाल और 4 काली गेंदें हैं। बिना प्रतिस्थापन 2 गेंदें निकाली जाती हैं; 1 लाल, 1 काली की प्रायिकता ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "5/18",
+          "hi": "5/18"
+        },
+        {
+          "en": "23/36",
+          "hi": "23/36"
+        },
+        {
+          "en": "5/9",
+          "hi": "5/9"
+        },
+        {
+          "en": "4/9",
+          "hi": "4/9"
+        }
+      ]
+    },
+    {
+      "id": "maths-probability_Q014",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "A bag holds 4 red and 5 blue marbles. Two marbles are drawn with replacement; find P(both red).",
+        "hi": "एक थैले में 4 लाल और 5 नीली गोलियाँ हैं। प्रतिस्थापन सहित 2 गोलियाँ निकाली जाती हैं; दोनों लाल होने की प्रायिकता ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "65/81",
+          "hi": "65/81"
+        },
+        {
+          "en": "8/81",
+          "hi": "8/81"
+        },
+        {
+          "en": "91/324",
+          "hi": "91/324"
+        },
+        {
+          "en": "16/81",
+          "hi": "16/81"
+        }
+      ]
+    },
+    {
+      "id": "maths-probability_Q015",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Urn I has 3 red, 4 white balls; Urn II has 5 red, 2 white balls. One ball is moved from I to II, then one is drawn from II; find P(red).",
+        "hi": "कलश I में 3 लाल, 4 सफेद और कलश II में 5 लाल, 2 सफेद गेंदें हैं। I से एक गेंद II में डालकर II से एक गेंद निकाली जाती है; लाल होने की प्रायिकता ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "19/28",
+          "hi": "19/28"
+        },
+        {
+          "en": "9/28",
+          "hi": "9/28"
+        },
+        {
+          "en": "19/56",
+          "hi": "19/56"
+        },
+        {
+          "en": "16/21",
+          "hi": "16/21"
+        }
+      ]
+    },
+    {
+      "id": "maths-probability_Q016",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "From 52 cards, 2 cards are drawn without replacement. Find the probability both belong to the same suit.",
+        "hi": "52 पत्तों में से बिना प्रतिस्थापन 2 पत्ते निकाले जाते हैं। दोनों के एक ही सूट के होने की प्रायिकता ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "65/204",
+          "hi": "65/204"
+        },
+        {
+          "en": "4/17",
+          "hi": "4/17"
+        },
+        {
+          "en": "13/17",
+          "hi": "13/17"
+        },
+        {
+          "en": "2/17",
+          "hi": "2/17"
+        }
+      ]
+    },
+    {
+      "id": "maths-probability_Q017",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "From 52 cards, 3 cards are drawn without replacement. Find the probability of getting at least one ace.",
+        "hi": "52 पत्तों में से बिना प्रतिस्थापन 3 पत्ते निकाले जाते हैं। कम से कम एक इक्का मिलने की प्रायिकता ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "1201/11050",
+          "hi": "1201/11050"
+        },
+        {
+          "en": "19937/66300",
+          "hi": "19937/66300"
+        },
+        {
+          "en": "1201/5525",
+          "hi": "1201/5525"
+        },
+        {
+          "en": "4324/5525",
+          "hi": "4324/5525"
+        }
+      ]
+    },
+    {
+      "id": "maths-probability_Q018",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "From 52 cards, 2 cards are drawn without replacement. Find the probability both are face cards.",
+        "hi": "52 पत्तों में से बिना प्रतिस्थापन 2 पत्ते निकाले जाते हैं। दोनों के फेस कार्ड होने की प्रायिकता ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "210/221",
+          "hi": "210/221"
+        },
+        {
+          "en": "11/442",
+          "hi": "11/442"
+        },
+        {
+          "en": "353/2652",
+          "hi": "353/2652"
+        },
+        {
+          "en": "11/221",
+          "hi": "11/221"
+        }
+      ]
+    },
+    {
+      "id": "maths-probability_Q019",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "4 letters are placed randomly into 4 addressed envelopes. Find the probability no letter matches its envelope.",
+        "hi": "4 पत्रों को 4 पते वाले लिफाफों में यादृच्छिक डाला जाता है। किसी भी पत्र के सही लिफाफे में न जाने की प्रायिकता ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "3/8",
+          "hi": "3/8"
+        },
+        {
+          "en": "5/8",
+          "hi": "5/8"
+        },
+        {
+          "en": "3/16",
+          "hi": "3/16"
+        },
+        {
+          "en": "11/24",
+          "hi": "11/24"
+        }
+      ]
+    },
+    {
+      "id": "maths-probability_Q020",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "5 persons sit randomly in a row. Find the probability two particular persons sit adjacent.",
+        "hi": "5 व्यक्ति एक पंक्ति में यादृच्छिक बैठते हैं। दो विशेष व्यक्तियों के अगल-बगल बैठने की प्रायिकता ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "29/60",
+          "hi": "29/60"
+        },
+        {
+          "en": "2/5",
+          "hi": "2/5"
+        },
+        {
+          "en": "3/5",
+          "hi": "3/5"
+        },
+        {
+          "en": "1/5",
+          "hi": "1/5"
+        }
+      ]
+    },
+    {
+      "id": "maths-probability_Q021",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Find the probability that a randomly selected leap year contains 53 Sundays.",
+        "hi": "यादृच्छिक चुने गए एक लीप वर्ष में 53 रविवार होने की प्रायिकता ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "1/7",
+          "hi": "1/7"
+        },
+        {
+          "en": "31/84",
+          "hi": "31/84"
+        },
+        {
+          "en": "2/7",
+          "hi": "2/7"
+        },
+        {
+          "en": "5/7",
+          "hi": "5/7"
+        }
+      ]
+    },
+    {
+      "id": "maths-probability_Q022",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "A parameter b is chosen uniformly in [0, 6]. Find P(x^2 + bx + 1 = 0 has real roots).",
+        "hi": "अंतराल [0, 6] से b यादृच्छिक चुना जाता है। x^2 + bx + 1 = 0 के वास्तविक मूल होने की प्रायिकता ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "1/3",
+          "hi": "1/3"
+        },
+        {
+          "en": "3/4",
+          "hi": "3/4"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        },
+        {
+          "en": "2/3",
+          "hi": "2/3"
+        }
+      ]
+    },
+    {
+      "id": "maths-probability_Q023",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "A point is chosen uniformly inside a circle of radius 5. Find the probability its distance from the center is at most 2.",
+        "hi": "त्रिज्या 5 के वृत्त के अंदर एक बिंदु यादृच्छिक चुना जाता है। केंद्र से इसकी दूरी अधिकतम 2 होने की प्रायिकता ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "4/25",
+          "hi": "4/25"
+        },
+        {
+          "en": "21/25",
+          "hi": "21/25"
+        },
+        {
+          "en": "2/25",
+          "hi": "2/25"
+        },
+        {
+          "en": "73/300",
+          "hi": "73/300"
+        }
+      ]
+    },
+    {
+      "id": "maths-probability_Q024",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "A committee of 3 is chosen from 4 men and 3 women. Find the probability it includes at least one woman.",
+        "hi": "4 पुरुषों और 3 महिलाओं में से 3 की समिति चुनी जाती है। कम से कम एक महिला होने की प्रायिकता ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "407/420",
+          "hi": "407/420"
+        },
+        {
+          "en": "31/35",
+          "hi": "31/35"
+        },
+        {
+          "en": "4/35",
+          "hi": "4/35"
+        },
+        {
+          "en": "31/70",
+          "hi": "31/70"
+        }
+      ]
+    },
+    {
+      "id": "maths-probability_Q025",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "A and B take turns with success probability 1/3 each, starting with A. Find P(A succeeds first).",
+        "hi": "A और B बारी-बारी से 1/3 सफलता प्रायिकता के साथ प्रयास करते हैं, A शुरू करता है। A के पहले सफल होने की प्रायिकता ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "3/10",
+          "hi": "3/10"
+        },
+        {
+          "en": "41/60",
+          "hi": "41/60"
+        },
+        {
+          "en": "3/5",
+          "hi": "3/5"
+        },
+        {
+          "en": "2/5",
+          "hi": "2/5"
+        }
+      ]
+    },
+    {
+      "id": "maths-probability_Q026",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Joint intersection P(A ∩ B) for two independent trials (P(A) = 1/4, P(B) = 1/5):",
+        "hi": "दो स्वतंत्र परीक्षण (P(A) = 1/4, P(B) = 1/5) के लिए संयुक्त प्रतिच्छेदन P(A ∩ B):"
+      },
+      "options": [
+        {
+          "en": "19/20",
+          "hi": "19/20"
+        },
+        {
+          "en": "1/40",
+          "hi": "1/40"
+        },
+        {
+          "en": "3/20",
+          "hi": "3/20"
+        },
+        {
+          "en": "1/20",
+          "hi": "1/20"
+        }
+      ]
+    },
+    {
+      "id": "maths-probability_Q027",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Joint intersection P(A ∩ B) for autonomous dual sensors (P(A) = 0.50, P(B) = 0.40):",
+        "hi": "स्वायत्त द्वि संवेदक (P(A) = 0.50, P(B) = 0.40) के लिए संयुक्त प्रतिच्छेदन P(A ∩ B):"
+      },
+      "options": [
+        {
+          "en": "1/5",
+          "hi": "1/5"
+        },
+        {
+          "en": "4/5",
+          "hi": "4/5"
+        },
+        {
+          "en": "1/10",
+          "hi": "1/10"
+        },
+        {
+          "en": "3/10",
+          "hi": "3/10"
+        }
+      ]
+    },
+    {
+      "id": "maths-probability_Q028",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Joint intersection P(A ∩ B) for parallel relay switches (P(A) = 75%, P(B) = 60%):",
+        "hi": "समानांतर रिले स्विच (P(A) = 75%, P(B) = 60%) के लिए संयुक्त प्रतिच्छेदन P(A ∩ B):"
+      },
+      "options": [
+        {
+          "en": "1/2",
+          "hi": "1/2"
+        },
+        {
+          "en": "9/20",
+          "hi": "9/20"
+        },
+        {
+          "en": "11/20",
+          "hi": "11/20"
+        },
+        {
+          "en": "9/40",
+          "hi": "9/40"
+        }
+      ]
+    },
+    {
+      "id": "maths-probability_Q029",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "A fair coin is tossed 4 times. Find the probability of exactly 1 heads:",
+        "hi": "एक निष्पक्ष सिक्का 4 बार उछाला जाता है। ठीक 1 चित आने की प्रायिकता ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "3/4",
+          "hi": "3/4"
+        },
+        {
+          "en": "9/20",
+          "hi": "9/20"
+        },
+        {
+          "en": "1/4",
+          "hi": "1/4"
+        },
+        {
+          "en": "5/16",
+          "hi": "5/16"
+        }
+      ]
+    },
+    {
+      "id": "maths-probability_Q030",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "A fair coin is tossed 4 times. Find the probability of exactly 2 heads:",
+        "hi": "एक निष्पक्ष सिक्का 4 बार उछाला जाता है। ठीक 2 चित आने की प्रायिकता ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "7/16",
+          "hi": "7/16"
+        },
+        {
+          "en": "1/2",
+          "hi": "1/2"
+        },
+        {
+          "en": "5/8",
+          "hi": "5/8"
+        },
+        {
+          "en": "3/8",
+          "hi": "3/8"
+        }
+      ]
+    },
+    {
+      "id": "maths-probability_Q031",
+      "difficulty": "Hard",
+      "topic": "Maths Probability",
+      "subtopic": "Analytical Problem Solving",
+      "question": {
+        "en": "For a symmetric non-singular square matrix (matrix #2562), compute the determinant det([[16, 6], [1, 12]]).",
+        "hi": "सममित व्युत्क्रमणीय वर्ग आव्यूह (आव्यूह #2562) के लिए सारणिक det([[16, 6], [1, 12]]) का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "184",
+          "hi": "184"
+        },
+        {
+          "en": "186",
+          "hi": "186"
+        },
+        {
+          "en": "198",
+          "hi": "198"
+        },
+        {
+          "en": "189",
+          "hi": "189"
+        }
+      ]
+    },
+    {
+      "id": "maths-probability_Q032",
+      "difficulty": "Hard",
+      "question": {
+        "en": "Machine A makes 30% of output (2% defective) and B makes 70% (5% defective). If an item is defective, find P(from A):",
+        "hi": "मशीन A 30% (2% खराब) तथा B 70% (5% खराब) बनाती है। खराब वस्तु के A से होने की प्रायिकता ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "35/41",
+          "hi": "35/41"
+        },
+        {
+          "en": "3/10",
+          "hi": "3/10"
+        },
+        {
+          "en": "2/7",
+          "hi": "2/7"
+        },
+        {
+          "en": "6/41",
+          "hi": "6/41"
+        }
+      ]
+    },
+    {
+      "id": "maths-probability_Q033",
+      "difficulty": "Hard",
+      "question": {
+        "en": "Machine A makes 40% of output (3% defective) and B makes 60% (6% defective). If an item is defective, find P(from A):",
+        "hi": "मशीन A 40% (3% खराब) तथा B 60% (6% खराब) बनाती है। खराब वस्तु के A से होने की प्रायिकता ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "1/3",
+          "hi": "1/3"
+        },
+        {
+          "en": "1/4",
+          "hi": "1/4"
+        },
+        {
+          "en": "3/4",
+          "hi": "3/4"
+        },
+        {
+          "en": "2/5",
+          "hi": "2/5"
+        }
+      ]
+    },
+    {
+      "id": "maths-probability_Q034",
+      "difficulty": "Very Hard",
+      "topic": "Maths Probability",
+      "subtopic": "Analytical Problem Solving",
+      "question": {
+        "en": "Using an ellipse with rational eccentricity (calculus #2563), evaluate the definite integral ∫₀^7 (3x² + 28x) dx.",
+        "hi": "परिमेय उत्केंद्रता वाले दीर्घवृत्त (कलन #2563) का उपयोग करते हुए निश्चित समाकलन ∫₀^7 (3x² + 28x) dx का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "1015",
+          "hi": "1015"
+        },
+        {
+          "en": "343",
+          "hi": "343"
+        },
+        {
+          "en": "1029",
+          "hi": "1029"
+        },
+        {
+          "en": "1036",
+          "hi": "1036"
+        }
+      ]
+    },
+    {
+      "id": "maths-probability_Q035",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "An urn has 4 red and 3 blue balls. Two are drawn without replacement; find P(both red):",
+        "hi": "एक कलश में 4 लाल और 3 नीली गेंदें हैं। बिना प्रतिस्थापन के 2 गेंदों के लाल होने की प्रायिकता ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "16/49",
+          "hi": "16/49"
+        },
+        {
+          "en": "4/7",
+          "hi": "4/7"
+        },
+        {
+          "en": "5/7",
+          "hi": "5/7"
+        },
+        {
+          "en": "2/7",
+          "hi": "2/7"
+        }
+      ]
+    },
+    {
+      "id": "maths-probability_Q036",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "An urn has 5 red and 4 blue balls. Two are drawn without replacement; find P(both red):",
+        "hi": "एक कलश में 5 लाल और 4 नीली गेंदें हैं। बिना प्रतिस्थापन के 2 गेंदों के लाल होने की प्रायिकता ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "5/18",
+          "hi": "5/18"
+        },
+        {
+          "en": "25/81",
+          "hi": "25/81"
+        },
+        {
+          "en": "5/9",
+          "hi": "5/9"
+        },
+        {
+          "en": "13/18",
+          "hi": "13/18"
+        }
+      ]
+    },
+    {
+      "id": "maths-probability_Q037",
+      "difficulty": "Hard",
+      "topic": "Maths Probability",
+      "subtopic": "Analytical Problem Solving",
+      "question": {
+        "en": "In a differential equation with integrating factor (counting #2564), find the value of C(19, 2) + 10.",
+        "hi": "समाकलन गुणांक वाले अवकल समीकरण (गणना #2564) में C(19, 2) + 10 का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "352",
+          "hi": "352"
+        },
+        {
+          "en": "185",
+          "hi": "185"
+        },
+        {
+          "en": "178",
+          "hi": "178"
+        },
+        {
+          "en": "181",
+          "hi": "181"
+        }
+      ]
+    },
+    {
+      "id": "maths-probability_Q038",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Event union P(A ∪ B) for two independent trials (P(A) = 1/4, P(B) = 1/5):",
+        "hi": "दो स्वतंत्र परीक्षण (P(A) = 1/4, P(B) = 1/5) के लिए घटना संघ P(A ∪ B):"
+      },
+      "options": [
+        {
+          "en": "3/5",
+          "hi": "3/5"
+        },
+        {
+          "en": "1/5",
+          "hi": "1/5"
+        },
+        {
+          "en": "1/2",
+          "hi": "1/2"
+        },
+        {
+          "en": "2/5",
+          "hi": "2/5"
+        }
+      ]
+    },
+    {
+      "id": "maths-probability_Q039",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Event union P(A ∪ B) for autonomous dual sensors (P(A) = 0.50, P(B) = 0.40):",
+        "hi": "स्वायत्त द्वि संवेदक (P(A) = 0.50, P(B) = 0.40) के लिए घटना संघ P(A ∪ B):"
+      },
+      "options": [
+        {
+          "en": "7/10",
+          "hi": "7/10"
+        },
+        {
+          "en": "3/10",
+          "hi": "3/10"
+        },
+        {
+          "en": "7/20",
+          "hi": "7/20"
+        },
+        {
+          "en": "4/5",
+          "hi": "4/5"
+        }
+      ]
+    },
+    {
+      "id": "maths-probability_Q040",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Event union P(A ∪ B) for parallel relay switches (P(A) = 75%, P(B) = 60%):",
+        "hi": "समानांतर रिले स्विच (P(A) = 75%, P(B) = 60%) के लिए घटना संघ P(A ∪ B):"
+      },
+      "options": [
+        {
+          "en": "1",
+          "hi": "1"
+        },
+        {
+          "en": "9/10",
+          "hi": "9/10"
+        },
+        {
+          "en": "1/10",
+          "hi": "1/10"
+        },
+        {
+          "en": "9/20",
+          "hi": "9/20"
+        }
+      ]
+    },
+    {
+      "id": "maths-probability_Q041",
+      "difficulty": "Easy",
+      "question": {
+        "en": "For X ~ Binomial(n=12, p=1/2), calculate Var(X):",
+        "hi": "X ~ Binomial(n=12, p=1/2) के लिए Var(X) ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        }
+      ]
+    },
+    {
+      "id": "maths-probability_Q042",
+      "difficulty": "Easy",
+      "question": {
+        "en": "For X ~ Binomial(n=18, p=1/3), calculate Var(X):",
+        "hi": "X ~ Binomial(n=18, p=1/3) के लिए Var(X) ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "7",
+          "hi": "7"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        }
+      ]
+    },
+    {
+      "id": "maths-probability_Q043",
+      "difficulty": "Very Hard",
+      "topic": "Maths Probability",
+      "subtopic": "Analytical Problem Solving",
+      "question": {
+        "en": "In a three-dimensional skew-line configuration (problem #2565), if α and β are roots of x² − 18x + 10 = 0, evaluate α² + β².",
+        "hi": "त्रिविमीय विषम-रेखा विन्यास (प्रश्न #2565) में यदि α और β समीकरण x² − 18x + 10 = 0 के मूल हैं, तो α² + β² का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "304",
+          "hi": "304"
+        },
+        {
+          "en": "344",
+          "hi": "344"
+        },
+        {
+          "en": "324",
+          "hi": "324"
+        },
+        {
+          "en": "306",
+          "hi": "306"
+        }
+      ]
+    },
+    {
+      "id": "maths-probability_Q044",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Find the probability that a randomly chosen leap year has 53 Sundays (round 2):",
+        "hi": "एक यादृच्छिक अधिवर्ष में 53 रविवार होने की प्रायिकता ज्ञात कीजिए (सेट 2):"
+      },
+      "options": [
+        {
+          "en": "5/7",
+          "hi": "5/7"
+        },
+        {
+          "en": "2/7",
+          "hi": "2/7"
+        },
+        {
+          "en": "1/7",
+          "hi": "1/7"
+        },
+        {
+          "en": "3/7",
+          "hi": "3/7"
+        }
+      ]
+    },
+    {
+      "id": "maths-probability_Q045",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Two fair dice are rolled (trial 2). Find P(sum > 9):",
+        "hi": "दो निष्पक्ष पासे फेंके जाते हैं (प्रयास 2)। योग > 9 होने की प्रायिकता ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "5/36",
+          "hi": "5/36"
+        },
+        {
+          "en": "1/6",
+          "hi": "1/6"
+        },
+        {
+          "en": "1/9",
+          "hi": "1/9"
+        },
+        {
+          "en": "1/12",
+          "hi": "1/12"
+        }
+      ]
+    },
+    {
+      "id": "maths-probability_Q046",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Two fair dice are rolled (experiment 2). Find P(sum = 7):",
+        "hi": "दो निष्पक्ष पासे फेंके जाते हैं (प्रयोग 2)। योग = 7 होने की प्रायिकता ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "7/36",
+          "hi": "7/36"
+        },
+        {
+          "en": "1/6",
+          "hi": "1/6"
+        },
+        {
+          "en": "1/12",
+          "hi": "1/12"
+        },
+        {
+          "en": "5/36",
+          "hi": "5/36"
+        }
+      ]
+    },
+    {
+      "id": "maths-probability_Q047",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "A fair coin is tossed until a head appears. Find P(first head on toss 2):",
+        "hi": "एक निष्पक्ष सिक्का तब तक उछाला जाता है जब तक चित न आए। 2-वीं उछाल पर पहला चित आने की प्रायिकता ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "1/4",
+          "hi": "1/4"
+        },
+        {
+          "en": "1/2",
+          "hi": "1/2"
+        },
+        {
+          "en": "1/8",
+          "hi": "1/8"
+        },
+        {
+          "en": "9/20",
+          "hi": "9/20"
+        }
+      ]
+    },
+    {
+      "id": "maths-probability_Q048",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Independent events A and B have P(A)=1/2 and P(B)=1/3. Find P(A ∪ B):",
+        "hi": "स्वतंत्र घटनाओं A व B के लिए P(A)=1/2 तथा P(B)=1/3 है। P(A ∪ B) ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "1/6",
+          "hi": "1/6"
+        },
+        {
+          "en": "1/3",
+          "hi": "1/3"
+        },
+        {
+          "en": "2/3",
+          "hi": "2/3"
+        },
+        {
+          "en": "5/6",
+          "hi": "5/6"
+        }
+      ]
+    },
+    {
+      "id": "maths-probability_Q049",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Two archers hit a target independently with probabilities 1/2 and 1/3. Find P(target is hit):",
+        "hi": "दो तीरंदाज़ स्वतंत्र रूप से 1/2 व 1/3 प्रायिकता से निशाना लगाते हैं। लक्ष्य पर तीर लगने की प्रायिकता ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "5/6",
+          "hi": "5/6"
+        },
+        {
+          "en": "2/3",
+          "hi": "2/3"
+        },
+        {
+          "en": "1/6",
+          "hi": "1/6"
+        },
+        {
+          "en": "1/3",
+          "hi": "1/3"
+        }
+      ]
+    },
+    {
+      "id": "maths-probability_Q050",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Simultaneous failure P(A' ∩ B') for two independent trials (P(A) = 1/4, P(B) = 1/5):",
+        "hi": "दो स्वतंत्र परीक्षण (P(A) = 1/4, P(B) = 1/5) के लिए एक साथ असफलता P(A' ∩ B'):"
+      },
+      "options": [
+        {
+          "en": "2/5",
+          "hi": "2/5"
+        },
+        {
+          "en": "3/10",
+          "hi": "3/10"
+        },
+        {
+          "en": "7/10",
+          "hi": "7/10"
+        },
+        {
+          "en": "3/5",
+          "hi": "3/5"
+        }
+      ]
+    },
+    {
+      "id": "maths-probability_Q051",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Simultaneous failure P(A' ∩ B') for autonomous dual sensors (P(A) = 0.50, P(B) = 0.40):",
+        "hi": "स्वायत्त द्वि संवेदक (P(A) = 0.50, P(B) = 0.40) के लिए एक साथ असफलता P(A' ∩ B'):"
+      },
+      "options": [
+        {
+          "en": "3/10",
+          "hi": "3/10"
+        },
+        {
+          "en": "7/10",
+          "hi": "7/10"
+        },
+        {
+          "en": "3/20",
+          "hi": "3/20"
+        },
+        {
+          "en": "2/5",
+          "hi": "2/5"
+        }
+      ]
+    },
+    {
+      "id": "maths-probability_Q052",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Simultaneous failure P(A' ∩ B') for parallel relay switches (P(A) = 75%, P(B) = 60%):",
+        "hi": "समानांतर रिले स्विच (P(A) = 75%, P(B) = 60%) के लिए एक साथ असफलता P(A' ∩ B'):"
+      },
+      "options": [
+        {
+          "en": "1/5",
+          "hi": "1/5"
+        },
+        {
+          "en": "1/10",
+          "hi": "1/10"
+        },
+        {
+          "en": "9/10",
+          "hi": "9/10"
+        },
+        {
+          "en": "1/20",
+          "hi": "1/20"
+        }
+      ]
+    },
+    {
+      "id": "maths-probability_Q053",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "If P(A) = 1/2 and P(A ∩ B) = 1/4, find P(B | A):",
+        "hi": "यदि P(A) = 1/2 तथा P(A ∩ B) = 1/4 है, तो P(B | A) ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "1/2",
+          "hi": "1/2"
+        },
+        {
+          "en": "1/4",
+          "hi": "1/4"
+        },
+        {
+          "en": "1/3",
+          "hi": "1/3"
+        },
+        {
+          "en": "2/3",
+          "hi": "2/3"
+        }
+      ]
+    },
+    {
+      "id": "maths-probability_Q054",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "A continuous PDF is f(x) = c·x^1 on [0, 1]. Find the normalization constant c:",
+        "hi": "[0, 1] पर एक सतत प्रायिकता घनत्व फलन f(x) = c·x^1 है। नियतांक c ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "1",
+          "hi": "1"
+        },
+        {
+          "en": "1/2",
+          "hi": "1/2"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        }
+      ]
+    },
+    {
+      "id": "maths-probability_Q055",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "For PDF f(x) = 2x^1 on [0, 1], compute P(X ≤ 1/2):",
+        "hi": "[0, 1] पर f(x) = 2x^1 के लिए P(X ≤ 1/2) ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "1/2",
+          "hi": "1/2"
+        },
+        {
+          "en": "9/20",
+          "hi": "9/20"
+        },
+        {
+          "en": "13/20",
+          "hi": "13/20"
+        },
+        {
+          "en": "1/4",
+          "hi": "1/4"
+        }
+      ]
+    },
+    {
+      "id": "maths-probability_Q056",
+      "difficulty": "Easy",
+      "question": {
+        "en": "A fair 4-sided die numbered 1 to 4 is rolled. Find E[X]:",
+        "hi": "1 से 4 तक अंकित एक निष्पक्ष 4-फलकीय पासे के लिए E[X] ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "5/2",
+          "hi": "5/2"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        }
+      ]
+    },
+    {
+      "id": "maths-probability_Q057",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "A circle of radius 1 is inscribed inside a square of side 4. Find P(random point in square lies in circle):",
+        "hi": "भुजा 4 के वर्ग के भीतर त्रिज्या 1 का वृत्त है। वर्ग में यादृच्छिक बिंदु के वृत्त में होने की प्रायिकता ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "π/4",
+          "hi": "π/4"
+        },
+        {
+          "en": "1/16",
+          "hi": "1/16"
+        },
+        {
+          "en": "π/16",
+          "hi": "π/16"
+        },
+        {
+          "en": "π/8",
+          "hi": "π/8"
+        }
+      ]
+    },
+    {
+      "id": "maths-probability_Q058",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "3 letters are placed randomly in 3 addressed envelopes. Find P(none in correct envelope):",
+        "hi": "3 पत्रों को 3 लिफाफों में यादृच्छिक रूप से रखा जाता है। किसी भी पत्र के सही लिफाफे में न होने की प्रायिकता ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "1/6",
+          "hi": "1/6"
+        },
+        {
+          "en": "2/3",
+          "hi": "2/3"
+        },
+        {
+          "en": "1/2",
+          "hi": "1/2"
+        },
+        {
+          "en": "1/3",
+          "hi": "1/3"
+        }
+      ]
+    },
+    {
+      "id": "maths-probability_Q059",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "A Poisson random variable has mean λ = 2. Find P(X = 0):",
+        "hi": "माध्य λ = 2 वाले प्वासों चर के लिए P(X = 0) ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "e^(-3)",
+          "hi": "e^(-3)"
+        },
+        {
+          "en": "e^(-2)",
+          "hi": "e^(-2)"
+        },
+        {
+          "en": "2e^(-2)",
+          "hi": "2e^(-2)"
+        },
+        {
+          "en": "1 - e^(-2)",
+          "hi": "1 - e^(-2)"
+        }
+      ]
+    },
+    {
+      "id": "maths-probability_Q060",
+      "difficulty": "Easy",
+      "question": {
+        "en": "A Bernoulli trial has success probability p = 1/2. Find its variance:",
+        "hi": "सफलता प्रायिकता p = 1/2 वाले बर्नौली परीक्षण का प्रसरण ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "9/20",
+          "hi": "9/20"
+        },
+        {
+          "en": "13/20",
+          "hi": "13/20"
+        },
+        {
+          "en": "1/4",
+          "hi": "1/4"
+        },
+        {
+          "en": "1/2",
+          "hi": "1/2"
+        }
+      ]
+    },
+    {
+      "id": "maths-probability_Q061",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "X and Y are independent Bernoulli(1/2) variables. Find Var(X + Y):",
+        "hi": "X और Y स्वतंत्र बर्नौली(1/2) चर हैं। Var(X + Y) ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "1/2",
+          "hi": "1/2"
+        },
+        {
+          "en": "1/4",
+          "hi": "1/4"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        },
+        {
+          "en": "5/6",
+          "hi": "5/6"
+        }
+      ]
+    },
+    {
+      "id": "maths-probability_Q062",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "A-only occurrence P(A ∩ B') for two independent trials (P(A) = 1/4, P(B) = 1/5):",
+        "hi": "दो स्वतंत्र परीक्षण (P(A) = 1/4, P(B) = 1/5) के लिए केवल A की घटना P(A ∩ B'):"
+      },
+      "options": [
+        {
+          "en": "4/5",
+          "hi": "4/5"
+        },
+        {
+          "en": "1/10",
+          "hi": "1/10"
+        },
+        {
+          "en": "3/10",
+          "hi": "3/10"
+        },
+        {
+          "en": "1/5",
+          "hi": "1/5"
+        }
+      ]
+    },
+    {
+      "id": "maths-probability_Q063",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "A-only occurrence P(A ∩ B') for autonomous dual sensors (P(A) = 0.50, P(B) = 0.40):",
+        "hi": "स्वायत्त द्वि संवेदक (P(A) = 0.50, P(B) = 0.40) के लिए केवल A की घटना P(A ∩ B'):"
+      },
+      "options": [
+        {
+          "en": "3/10",
+          "hi": "3/10"
+        },
+        {
+          "en": "7/10",
+          "hi": "7/10"
+        },
+        {
+          "en": "3/20",
+          "hi": "3/20"
+        },
+        {
+          "en": "2/5",
+          "hi": "2/5"
+        }
+      ]
+    },
+    {
+      "id": "maths-probability_Q064",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "A-only occurrence P(A ∩ B') for parallel relay switches (P(A) = 75%, P(B) = 60%):",
+        "hi": "समानांतर रिले स्विच (P(A) = 75%, P(B) = 60%) के लिए केवल A की घटना P(A ∩ B'):"
+      },
+      "options": [
+        {
+          "en": "2/5",
+          "hi": "2/5"
+        },
+        {
+          "en": "3/10",
+          "hi": "3/10"
+        },
+        {
+          "en": "7/10",
+          "hi": "7/10"
+        },
+        {
+          "en": "3/20",
+          "hi": "3/20"
+        }
+      ]
+    },
+    {
+      "id": "maths-probability_Q065",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "If Var(X) = 2, find Cov(X, -2X + 5):",
+        "hi": "यदि Var(X) = 2 है, तो Cov(X, -2X + 5) ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "-2",
+          "hi": "-2"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        },
+        {
+          "en": "-4",
+          "hi": "-4"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        }
+      ]
+    },
+    {
+      "id": "maths-probability_Q066",
+      "difficulty": "Easy",
+      "question": {
+        "en": "The odds in favor of an event are 2: 5. Find the probability of the event:",
+        "hi": "किसी घटना के पक्ष में संयोगानुपात 2: 5 है। घटना की प्रायिकता ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "2/7",
+          "hi": "2/7"
+        },
+        {
+          "en": "5/7",
+          "hi": "5/7"
+        },
+        {
+          "en": "2/5",
+          "hi": "2/5"
+        },
+        {
+          "en": "1/5",
+          "hi": "1/5"
+        }
+      ]
+    },
+    {
+      "id": "maths-probability_Q067",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Find the probability that a randomly chosen leap year has 53 Sundays (round 3):",
+        "hi": "एक यादृच्छिक अधिवर्ष में 53 रविवार होने की प्रायिकता ज्ञात कीजिए (सेट 3):"
+      },
+      "options": [
+        {
+          "en": "1/7",
+          "hi": "1/7"
+        },
+        {
+          "en": "3/7",
+          "hi": "3/7"
+        },
+        {
+          "en": "5/7",
+          "hi": "5/7"
+        },
+        {
+          "en": "2/7",
+          "hi": "2/7"
+        }
+      ]
+    },
+    {
+      "id": "maths-probability_Q068",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Two fair dice are rolled (trial 3). Find P(sum > 9):",
+        "hi": "दो निष्पक्ष पासे फेंके जाते हैं (प्रयास 3)। योग > 9 होने की प्रायिकता ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "1/9",
+          "hi": "1/9"
+        },
+        {
+          "en": "1/12",
+          "hi": "1/12"
+        },
+        {
+          "en": "5/36",
+          "hi": "5/36"
+        },
+        {
+          "en": "1/6",
+          "hi": "1/6"
+        }
+      ]
+    },
+    {
+      "id": "maths-probability_Q069",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Two fair dice are rolled (experiment 3). Find P(sum = 7):",
+        "hi": "दो निष्पक्ष पासे फेंके जाते हैं (प्रयोग 3)। योग = 7 होने की प्रायिकता ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "1/6",
+          "hi": "1/6"
+        },
+        {
+          "en": "1/12",
+          "hi": "1/12"
+        },
+        {
+          "en": "5/36",
+          "hi": "5/36"
+        },
+        {
+          "en": "7/36",
+          "hi": "7/36"
+        }
+      ]
+    },
+    {
+      "id": "maths-probability_Q070",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "A fair coin is tossed until a head appears. Find P(first head on toss 3):",
+        "hi": "एक निष्पक्ष सिक्का तब तक उछाला जाता है जब तक चित न आए। 3-वीं उछाल पर पहला चित आने की प्रायिकता ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "1/4",
+          "hi": "1/4"
+        },
+        {
+          "en": "1/16",
+          "hi": "1/16"
+        },
+        {
+          "en": "3/8",
+          "hi": "3/8"
+        },
+        {
+          "en": "1/8",
+          "hi": "1/8"
+        }
+      ]
+    },
+    {
+      "id": "maths-probability_Q071",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Independent events A and B have P(A)=1/3 and P(B)=1/4. Find P(A ∪ B):",
+        "hi": "स्वतंत्र घटनाओं A व B के लिए P(A)=1/3 तथा P(B)=1/4 है। P(A ∪ B) ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "1/12",
+          "hi": "1/12"
+        },
+        {
+          "en": "5/6",
+          "hi": "5/6"
+        },
+        {
+          "en": "1/2",
+          "hi": "1/2"
+        },
+        {
+          "en": "7/12",
+          "hi": "7/12"
+        }
+      ]
+    },
+    {
+      "id": "maths-probability_Q072",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Two archers hit a target independently with probabilities 1/3 and 1/4. Find P(target is hit):",
+        "hi": "दो तीरंदाज़ स्वतंत्र रूप से 1/3 व 1/4 प्रायिकता से निशाना लगाते हैं। लक्ष्य पर तीर लगने की प्रायिकता ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "7/12",
+          "hi": "7/12"
+        },
+        {
+          "en": "5/6",
+          "hi": "5/6"
+        },
+        {
+          "en": "1/2",
+          "hi": "1/2"
+        },
+        {
+          "en": "1/12",
+          "hi": "1/12"
+        }
+      ]
+    },
+    {
+      "id": "maths-probability_Q073",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "If P(A) = 1/3 and P(A ∩ B) = 1/6, find P(B | A):",
+        "hi": "यदि P(A) = 1/3 तथा P(A ∩ B) = 1/6 है, तो P(B | A) ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "1/3",
+          "hi": "1/3"
+        },
+        {
+          "en": "2/3",
+          "hi": "2/3"
+        },
+        {
+          "en": "1/2",
+          "hi": "1/2"
+        },
+        {
+          "en": "1/4",
+          "hi": "1/4"
+        }
+      ]
+    },
+    {
+      "id": "maths-probability_Q074",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Symmetric difference P(A Δ B) for two independent trials (P(A) = 1/4, P(B) = 1/5):",
+        "hi": "दो स्वतंत्र परीक्षण (P(A) = 1/4, P(B) = 1/5) के लिए सममित अंतर P(A Δ B):"
+      },
+      "options": [
+        {
+          "en": "13/20",
+          "hi": "13/20"
+        },
+        {
+          "en": "7/40",
+          "hi": "7/40"
+        },
+        {
+          "en": "9/20",
+          "hi": "9/20"
+        },
+        {
+          "en": "7/20",
+          "hi": "7/20"
+        }
+      ]
+    },
+    {
+      "id": "maths-probability_Q075",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Symmetric difference P(A Δ B) for autonomous dual sensors (P(A) = 0.50, P(B) = 0.40):",
+        "hi": "स्वायत्त द्वि संवेदक (P(A) = 0.50, P(B) = 0.40) के लिए सममित अंतर P(A Δ B):"
+      },
+      "options": [
+        {
+          "en": "1/2",
+          "hi": "1/2"
+        },
+        {
+          "en": "1/4",
+          "hi": "1/4"
+        },
+        {
+          "en": "3/5",
+          "hi": "3/5"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        }
+      ]
+    },
+    {
+      "id": "maths-probability_Q076",
+      "difficulty": "Hard",
+      "question": {
+        "en": "An urn contains 3 red and 4 blue balls. Three balls are drawn at random without replacement. Find the probability of getting AT LEAST ONE red ball.",
+        "hi": "एक कलश में 3 लाल और 4 नीली गेंदें हैं। बिना प्रतिस्थापन के यादृच्छिक रूप से 3 गेंदें निकाली जाती हैं। कम से कम एक लाल गेंद मिलने की प्रायिकता ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "3/7",
+          "hi": "3/7"
+        },
+        {
+          "en": "4/35",
+          "hi": "4/35"
+        },
+        {
+          "en": "31/35",
+          "hi": "31/35"
+        },
+        {
+          "en": "1/35",
+          "hi": "1/35"
+        }
+      ]
+    },
+    {
+      "id": "maths-probability_Q077",
+      "difficulty": "Hard",
+      "question": {
+        "en": "Two students A and B independently attempt a problem with success probabilities 1/2 and 1/3 respectively. What is the probability that the problem is solved?",
+        "hi": "दो विद्यार्थी A और B स्वतंत्र रूप से एक प्रश्न हल करने का प्रयास करते हैं जिनकी प्रायिकताएँ क्रमशः 1/2 और 1/3 हैं। प्रश्न के हल होने की प्रायिकता क्या है?"
+      },
+      "options": [
+        {
+          "en": "1/3",
+          "hi": "1/3"
+        },
+        {
+          "en": "1/6",
+          "hi": "1/6"
+        },
+        {
+          "en": "2/3",
+          "hi": "2/3"
+        },
+        {
+          "en": "5/6",
+          "hi": "5/6"
+        }
+      ]
+    },
+    {
+      "id": "maths-probability_Q078",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Symmetric difference P(A Δ B) for parallel relay switches (P(A) = 75%, P(B) = 60%):",
+        "hi": "समानांतर रिले स्विच (P(A) = 75%, P(B) = 60%) के लिए सममित अंतर P(A Δ B):"
+      },
+      "options": [
+        {
+          "en": "1/2",
+          "hi": "1/2"
+        },
+        {
+          "en": "9/20",
+          "hi": "9/20"
+        },
+        {
+          "en": "11/20",
+          "hi": "11/20"
+        },
+        {
+          "en": "9/40",
+          "hi": "9/40"
+        }
+      ]
+    },
+    {
+      "id": "maths-probability_Q079",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "A continuous PDF is f(x) = c·x^2 on [0, 1]. Find the normalization constant c:",
+        "hi": "[0, 1] पर एक सतत प्रायिकता घनत्व फलन f(x) = c·x^2 है। नियतांक c ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "1/3",
+          "hi": "1/3"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        }
+      ]
+    },
+    {
+      "id": "maths-probability_Q080",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "For PDF f(x) = 3x^2 on [0, 1], compute P(X ≤ 1/2):",
+        "hi": "[0, 1] पर f(x) = 3x^2 के लिए P(X ≤ 1/2) ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "1/2",
+          "hi": "1/2"
+        },
+        {
+          "en": "1/3",
+          "hi": "1/3"
+        },
+        {
+          "en": "1/8",
+          "hi": "1/8"
+        },
+        {
+          "en": "1/4",
+          "hi": "1/4"
+        }
+      ]
+    },
+    {
+      "id": "maths-probability_Q081",
+      "difficulty": "Easy",
+      "question": {
+        "en": "A fair 6-sided die numbered 1 to 6 is rolled. Find E[X]:",
+        "hi": "1 से 6 तक अंकित एक निष्पक्ष 6-फलकीय पासे के लिए E[X] ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "7/2",
+          "hi": "7/2"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        }
+      ]
+    },
+    {
+      "id": "maths-probability_Q082",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "A circle of radius 1 is inscribed inside a square of side 6. Find P(random point in square lies in circle):",
+        "hi": "भुजा 6 के वर्ग के भीतर त्रिज्या 1 का वृत्त है। वर्ग में यादृच्छिक बिंदु के वृत्त में होने की प्रायिकता ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "1/36",
+          "hi": "1/36"
+        },
+        {
+          "en": "π/36",
+          "hi": "π/36"
+        },
+        {
+          "en": "π/18",
+          "hi": "π/18"
+        },
+        {
+          "en": "π/9",
+          "hi": "π/9"
+        }
+      ]
+    },
+    {
+      "id": "maths-probability_Q083",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "4 letters are placed randomly in 4 addressed envelopes. Find P(none in correct envelope):",
+        "hi": "4 पत्रों को 4 लिफाफों में यादृच्छिक रूप से रखा जाता है। किसी भी पत्र के सही लिफाफे में न होने की प्रायिकता ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "3/8",
+          "hi": "3/8"
+        },
+        {
+          "en": "1/4",
+          "hi": "1/4"
+        },
+        {
+          "en": "1/24",
+          "hi": "1/24"
+        },
+        {
+          "en": "5/24",
+          "hi": "5/24"
+        }
+      ]
+    },
+    {
+      "id": "maths-probability_Q084",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "A Poisson random variable has mean λ = 3. Find P(X = 0):",
+        "hi": "माध्य λ = 3 वाले प्वासों चर के लिए P(X = 0) ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "3e^(-3)",
+          "hi": "3e^(-3)"
+        },
+        {
+          "en": "1 - e^(-3)",
+          "hi": "1 - e^(-3)"
+        },
+        {
+          "en": "e^(-4)",
+          "hi": "e^(-4)"
+        },
+        {
+          "en": "e^(-3)",
+          "hi": "e^(-3)"
+        }
+      ]
+    },
+    {
+      "id": "maths-probability_Q085",
+      "difficulty": "Easy",
+      "question": {
+        "en": "A Bernoulli trial has success probability p = 1/3. Find its variance:",
+        "hi": "सफलता प्रायिकता p = 1/3 वाले बर्नौली परीक्षण का प्रसरण ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "1/3",
+          "hi": "1/3"
+        },
+        {
+          "en": "1/9",
+          "hi": "1/9"
+        },
+        {
+          "en": "2/3",
+          "hi": "2/3"
+        },
+        {
+          "en": "2/9",
+          "hi": "2/9"
+        }
+      ]
+    },
+    {
+      "id": "maths-probability_Q086",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "X and Y are independent Bernoulli(1/3) variables. Find Var(X + Y):",
+        "hi": "X और Y स्वतंत्र बर्नौली(1/3) चर हैं। Var(X + Y) ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "2/3",
+          "hi": "2/3"
+        },
+        {
+          "en": "8/9",
+          "hi": "8/9"
+        },
+        {
+          "en": "4/9",
+          "hi": "4/9"
+        },
+        {
+          "en": "2/9",
+          "hi": "2/9"
+        }
+      ]
+    },
+    {
+      "id": "maths-probability_Q087",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Conditional P(A | A ∪ B) for two independent trials (P(A) = 1/4, P(B) = 1/5):",
+        "hi": "दो स्वतंत्र परीक्षण (P(A) = 1/4, P(B) = 1/5) के लिए सप्रतिबंध P(A | A ∪ B):"
+      },
+      "options": [
+        {
+          "en": "5/16",
+          "hi": "5/16"
+        },
+        {
+          "en": "29/40",
+          "hi": "29/40"
+        },
+        {
+          "en": "5/8",
+          "hi": "5/8"
+        },
+        {
+          "en": "3/8",
+          "hi": "3/8"
+        }
+      ]
+    },
+    {
+      "id": "maths-probability_Q088",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Conditional P(A | A ∪ B) for autonomous dual sensors (P(A) = 0.50, P(B) = 0.40):",
+        "hi": "स्वायत्त द्वि संवेदक (P(A) = 0.50, P(B) = 0.40) के लिए सप्रतिबंध P(A | A ∪ B):"
+      },
+      "options": [
+        {
+          "en": "2/7",
+          "hi": "2/7"
+        },
+        {
+          "en": "5/14",
+          "hi": "5/14"
+        },
+        {
+          "en": "57/70",
+          "hi": "57/70"
+        },
+        {
+          "en": "5/7",
+          "hi": "5/7"
+        }
+      ]
+    },
+    {
+      "id": "maths-probability_Q089",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Conditional P(A | A ∪ B) for parallel relay switches (P(A) = 75%, P(B) = 60%):",
+        "hi": "समानांतर रिले स्विच (P(A) = 75%, P(B) = 60%) के लिए सप्रतिबंध P(A | A ∪ B):"
+      },
+      "options": [
+        {
+          "en": "5/6",
+          "hi": "5/6"
+        },
+        {
+          "en": "1/6",
+          "hi": "1/6"
+        },
+        {
+          "en": "5/12",
+          "hi": "5/12"
+        },
+        {
+          "en": "14/15",
+          "hi": "14/15"
+        }
+      ]
+    },
+    {
+      "id": "maths-probability_Q090",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "If Var(X) = 3, find Cov(X, -2X + 5):",
+        "hi": "यदि Var(X) = 3 है, तो Cov(X, -2X + 5) ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "-3",
+          "hi": "-3"
+        },
+        {
+          "en": "-1",
+          "hi": "-1"
+        },
+        {
+          "en": "-6",
+          "hi": "-6"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        }
+      ]
+    },
+    {
+      "id": "maths-probability_Q091",
+      "difficulty": "Easy",
+      "question": {
+        "en": "The odds in favor of an event are 3: 6. Find the probability of the event:",
+        "hi": "किसी घटना के पक्ष में संयोगानुपात 3: 6 है। घटना की प्रायिकता ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "2/3",
+          "hi": "2/3"
+        },
+        {
+          "en": "1/2",
+          "hi": "1/2"
+        },
+        {
+          "en": "1/6",
+          "hi": "1/6"
+        },
+        {
+          "en": "1/3",
+          "hi": "1/3"
+        }
+      ]
+    },
+    {
+      "id": "maths-probability_Q092",
+      "difficulty": "Hard",
+      "topic": "Maths Probability",
+      "subtopic": "Analytical Problem Solving",
+      "question": {
+        "en": "For a conditional probability tree over independent trials (matrix #2566), compute the determinant det([[20, 6], [1, 12]]).",
+        "hi": "स्वतंत्र परीक्षणों पर सप्रतिबंध प्रायिकता (आव्यूह #2566) के लिए सारणिक det([[20, 6], [1, 12]]) का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "232",
+          "hi": "232"
+        },
+        {
+          "en": "234",
+          "hi": "234"
+        },
+        {
+          "en": "246",
+          "hi": "246"
+        },
+        {
+          "en": "237",
+          "hi": "237"
+        }
+      ]
+    },
+    {
+      "id": "maths-probability_Q093",
+      "difficulty": "Very Hard",
+      "topic": "Maths Probability",
+      "subtopic": "Analytical Problem Solving",
+      "question": {
+        "en": "Using a complex-plane locus satisfying modular constraints (calculus #2567), evaluate the definite integral ∫₀^7 (3x² + 36x) dx.",
+        "hi": "मापांक प्रतिबंधों को संतुष्ट करने वाले सम्मिश्र तल बिंदुपथ (कलन #2567) का उपयोग करते हुए निश्चित समाकलन ∫₀^7 (3x² + 36x) dx का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "1207",
+          "hi": "1207"
+        },
+        {
+          "en": "399",
+          "hi": "399"
+        },
+        {
+          "en": "1225",
+          "hi": "1225"
+        },
+        {
+          "en": "1232",
+          "hi": "1232"
+        }
+      ]
+    },
+    {
+      "id": "maths-probability_Q094",
+      "difficulty": "Hard",
+      "topic": "Maths Probability",
+      "subtopic": "Analytical Problem Solving",
+      "question": {
+        "en": "In a Diophantine congruence in modular arithmetic (counting #2568), find the value of C(6, 2) + 11.",
+        "hi": "मॉड्यूलर अंकगणित में डायोफैंटाइन सर्वांगसमता (गणना #2568) में C(6, 2) + 11 का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "41",
+          "hi": "41"
+        },
+        {
+          "en": "30",
+          "hi": "30"
+        },
+        {
+          "en": "23",
+          "hi": "23"
+        },
+        {
+          "en": "26",
+          "hi": "26"
+        }
+      ]
+    },
+    {
+      "id": "maths-probability_Q095",
+      "difficulty": "Very Hard",
+      "topic": "Maths Probability",
+      "subtopic": "Analytical Problem Solving",
+      "question": {
+        "en": "In a cyclic quadrilateral inscribed in a circle (problem #2569), if α and β are roots of x² − 5x + 11 = 0, evaluate α² + β².",
+        "hi": "वृत्त में अंतर्निहित चक्रीय चतुर्भुज (प्रश्न #2569) में यदि α और β समीकरण x² − 5x + 11 = 0 के मूल हैं, तो α² + β² का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "47",
+          "hi": "47"
+        },
+        {
+          "en": "25",
+          "hi": "25"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        }
+      ]
+    },
+    {
+      "id": "maths-probability_Q096",
+      "difficulty": "Hard",
+      "topic": "Maths Probability",
+      "subtopic": "Analytical Problem Solving",
+      "question": {
+        "en": "For a definite integral with King's symmetry property (matrix #2570), compute the determinant det([[7, 6], [1, 13]]).",
+        "hi": "किंग सममिति गुणधर्म वाले निश्चित समाकलन (आव्यूह #2570) के लिए सारणिक det([[7, 6], [1, 13]]) का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "83",
+          "hi": "83"
+        },
+        {
+          "en": "85",
+          "hi": "85"
+        },
+        {
+          "en": "97",
+          "hi": "97"
+        },
+        {
+          "en": "88",
+          "hi": "88"
+        }
+      ]
+    },
+    {
+      "id": "maths-probability_Q097",
+      "difficulty": "Very Hard",
+      "topic": "Maths Probability",
+      "subtopic": "Analytical Problem Solving",
+      "question": {
+        "en": "Using a strictly increasing real-valued polynomial (calculus #2571), evaluate the definite integral ∫₀^7 (3x² + 10x) dx.",
+        "hi": "निरंतर वर्धमान वास्तविक बहुपद (कलन #2571) का उपयोग करते हुए निश्चित समाकलन ∫₀^7 (3x² + 10x) dx का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "583",
+          "hi": "583"
+        },
+        {
+          "en": "217",
+          "hi": "217"
+        },
+        {
+          "en": "588",
+          "hi": "588"
+        },
+        {
+          "en": "595",
+          "hi": "595"
+        }
+      ]
+    },
+    {
+      "id": "maths-probability_Q098",
+      "difficulty": "Hard",
+      "topic": "Maths Probability",
+      "subtopic": "Analytical Problem Solving",
+      "question": {
+        "en": "In a symmetric non-singular square matrix (counting #2572), find the value of C(10, 2) + 11.",
+        "hi": "सममित व्युत्क्रमणीय वर्ग आव्यूह (गणना #2572) में C(10, 2) + 11 का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "101",
+          "hi": "101"
+        },
+        {
+          "en": "60",
+          "hi": "60"
+        },
+        {
+          "en": "53",
+          "hi": "53"
+        },
+        {
+          "en": "56",
+          "hi": "56"
+        }
+      ]
+    },
+    {
+      "id": "maths-probability_Q099",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Complement-union P(A' ∪ B') for two independent trials (P(A) = 1/4, P(B) = 1/5):",
+        "hi": "दो स्वतंत्र परीक्षण (P(A) = 1/4, P(B) = 1/5) के लिए पूरक-संघ P(A' ∪ B'):"
+      },
+      "options": [
+        {
+          "en": "19/40",
+          "hi": "19/40"
+        },
+        {
+          "en": "21/20",
+          "hi": "21/20"
+        },
+        {
+          "en": "19/20",
+          "hi": "19/20"
+        },
+        {
+          "en": "1/20",
+          "hi": "1/20"
+        }
+      ]
+    },
+    {
+      "id": "maths-probability_Q100",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Complement-union P(A' ∪ B') for autonomous dual sensors (P(A) = 0.50, P(B) = 0.40):",
+        "hi": "स्वायत्त द्वि संवेदक (P(A) = 0.50, P(B) = 0.40) के लिए पूरक-संघ P(A' ∪ B'):"
+      },
+      "options": [
+        {
+          "en": "1/5",
+          "hi": "1/5"
+        },
+        {
+          "en": "2/5",
+          "hi": "2/5"
+        },
+        {
+          "en": "9/10",
+          "hi": "9/10"
+        },
+        {
+          "en": "4/5",
+          "hi": "4/5"
+        }
+      ]
+    },
+    {
+      "id": "maths-probability_Q101",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Complement-union P(A' ∪ B') for parallel relay switches (P(A) = 75%, P(B) = 60%):",
+        "hi": "समानांतर रिले स्विच (P(A) = 75%, P(B) = 60%) के लिए पूरक-संघ P(A' ∪ B'):"
+      },
+      "options": [
+        {
+          "en": "11/20",
+          "hi": "11/20"
+        },
+        {
+          "en": "9/20",
+          "hi": "9/20"
+        },
+        {
+          "en": "11/40",
+          "hi": "11/40"
+        },
+        {
+          "en": "13/20",
+          "hi": "13/20"
+        }
+      ]
+    },
+    {
+      "id": "maths-probability_Q102",
+      "difficulty": "Very Hard",
+      "topic": "Maths Probability",
+      "subtopic": "Analytical Problem Solving",
+      "question": {
+        "en": "In an ellipse with rational eccentricity (problem #2573), if α and β are roots of x² − 9x + 11 = 0, evaluate α² + β².",
+        "hi": "परिमेय उत्केंद्रता वाले दीर्घवृत्त (प्रश्न #2573) में यदि α और β समीकरण x² − 9x + 11 = 0 के मूल हैं, तो α² + β² का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "59",
+          "hi": "59"
+        },
+        {
+          "en": "103",
+          "hi": "103"
+        },
+        {
+          "en": "81",
+          "hi": "81"
+        },
+        {
+          "en": "61",
+          "hi": "61"
+        }
+      ]
+    },
+    {
+      "id": "maths-probability_Q103",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "For PDF f(x) = 4x^3 on [0, 1], compute P(X ≤ 1/2):",
+        "hi": "[0, 1] पर f(x) = 4x^3 के लिए P(X ≤ 1/2) ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "1/8",
+          "hi": "1/8"
+        },
+        {
+          "en": "1/2",
+          "hi": "1/2"
+        },
+        {
+          "en": "1/4",
+          "hi": "1/4"
+        },
+        {
+          "en": "1/16",
+          "hi": "1/16"
+        }
+      ]
+    },
+    {
+      "id": "maths-probability_Q104",
+      "difficulty": "Hard",
+      "topic": "Maths Probability",
+      "subtopic": "Analytical Problem Solving",
+      "question": {
+        "en": "For a differential equation with integrating factor (matrix #2574), compute the determinant det([[11, 6], [1, 13]]).",
+        "hi": "समाकलन गुणांक वाले अवकल समीकरण (आव्यूह #2574) के लिए सारणिक det([[11, 6], [1, 13]]) का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "135",
+          "hi": "135"
+        },
+        {
+          "en": "137",
+          "hi": "137"
+        },
+        {
+          "en": "149",
+          "hi": "149"
+        },
+        {
+          "en": "140",
+          "hi": "140"
+        }
+      ]
+    },
+    {
+      "id": "maths-probability_Q105",
+      "difficulty": "Very Hard",
+      "topic": "Maths Probability",
+      "subtopic": "Analytical Problem Solving",
+      "question": {
+        "en": "Using a three-dimensional skew-line configuration (calculus #2575), evaluate the definite integral ∫₀^7 (3x² + 18x) dx.",
+        "hi": "त्रिविमीय विषम-रेखा विन्यास (कलन #2575) का उपयोग करते हुए निश्चित समाकलन ∫₀^7 (3x² + 18x) dx का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "775",
+          "hi": "775"
+        },
+        {
+          "en": "273",
+          "hi": "273"
+        },
+        {
+          "en": "784",
+          "hi": "784"
+        },
+        {
+          "en": "791",
+          "hi": "791"
+        }
+      ]
+    },
+    {
+      "id": "maths-probability_Q106",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "From a standard 52-card deck, 2 cards are drawn without replacement. Find P(both are Aces):",
+        "hi": "52 पत्तों की गड्डी से बिना प्रतिस्थापन के 2 पत्ते निकाले जाते हैं। दोनों के इक्का होने की प्रायिकता ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "1/169",
+          "hi": "1/169"
+        },
+        {
+          "en": "1/26",
+          "hi": "1/26"
+        },
+        {
+          "en": "4/663",
+          "hi": "4/663"
+        },
+        {
+          "en": "1/221",
+          "hi": "1/221"
+        }
+      ]
+    },
+    {
+      "id": "maths-probability_Q107",
+      "difficulty": "Hard",
+      "topic": "Maths Probability",
+      "subtopic": "Analytical Problem Solving",
+      "question": {
+        "en": "In a conditional probability tree over independent trials (counting #2576), find the value of C(14, 2) + 11.",
+        "hi": "स्वतंत्र परीक्षणों पर सप्रतिबंध प्रायिकता (गणना #2576) में C(14, 2) + 11 का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "193",
+          "hi": "193"
+        },
+        {
+          "en": "106",
+          "hi": "106"
+        },
+        {
+          "en": "99",
+          "hi": "99"
+        },
+        {
+          "en": "102",
+          "hi": "102"
+        }
+      ]
+    },
+    {
+      "id": "maths-probability_Q108",
+      "difficulty": "Very Hard",
+      "topic": "Maths Probability",
+      "subtopic": "Analytical Problem Solving",
+      "question": {
+        "en": "In a complex-plane locus satisfying modular constraints (problem #2577), if α and β are roots of x² − 13x + 11 = 0, evaluate α² + β².",
+        "hi": "मापांक प्रतिबंधों को संतुष्ट करने वाले सम्मिश्र तल बिंदुपथ (प्रश्न #2577) में यदि α और β समीकरण x² − 13x + 11 = 0 के मूल हैं, तो α² + β² का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "147",
+          "hi": "147"
+        },
+        {
+          "en": "191",
+          "hi": "191"
+        },
+        {
+          "en": "169",
+          "hi": "169"
+        },
+        {
+          "en": "149",
+          "hi": "149"
+        }
+      ]
+    },
+    {
+      "id": "maths-probability_Q109",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Indicator sum E[I_A + I_B] for two independent trials (P(A) = 1/4, P(B) = 1/5):",
+        "hi": "दो स्वतंत्र परीक्षण (P(A) = 1/4, P(B) = 1/5) के लिए सूचक योग E[I_A + I_B]:"
+      },
+      "options": [
+        {
+          "en": "9/20",
+          "hi": "9/20"
+        },
+        {
+          "en": "11/20",
+          "hi": "11/20"
+        },
+        {
+          "en": "9/40",
+          "hi": "9/40"
+        },
+        {
+          "en": "1/2",
+          "hi": "1/2"
+        }
+      ]
+    },
+    {
+      "id": "maths-probability_Q110",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Indicator sum E[I_A + I_B] for autonomous dual sensors (P(A) = 0.50, P(B) = 0.40):",
+        "hi": "स्वायत्त द्वि संवेदक (P(A) = 0.50, P(B) = 0.40) के लिए सूचक योग E[I_A + I_B]:"
+      },
+      "options": [
+        {
+          "en": "1",
+          "hi": "1"
+        },
+        {
+          "en": "9/10",
+          "hi": "9/10"
+        },
+        {
+          "en": "1/10",
+          "hi": "1/10"
+        },
+        {
+          "en": "9/20",
+          "hi": "9/20"
+        }
+      ]
+    },
+    {
+      "id": "maths-probability_Q111",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Indicator sum E[I_A + I_B] for parallel relay switches (P(A) = 75%, P(B) = 60%):",
+        "hi": "समानांतर रिले स्विच (P(A) = 75%, P(B) = 60%) के लिए सूचक योग E[I_A + I_B]:"
+      },
+      "options": [
+        {
+          "en": "27/40",
+          "hi": "27/40"
+        },
+        {
+          "en": "29/20",
+          "hi": "29/20"
+        },
+        {
+          "en": "27/20",
+          "hi": "27/20"
+        },
+        {
+          "en": "-7/20",
+          "hi": "-7/20"
+        }
+      ]
+    },
+    {
+      "id": "maths-probability_Q112",
+      "difficulty": "Hard",
+      "topic": "Maths Probability",
+      "subtopic": "Analytical Problem Solving",
+      "question": {
+        "en": "For a Diophantine congruence in modular arithmetic (matrix #2578), compute the determinant det([[15, 6], [1, 13]]).",
+        "hi": "मॉड्यूलर अंकगणित में डायोफैंटाइन सर्वांगसमता (आव्यूह #2578) के लिए सारणिक det([[15, 6], [1, 13]]) का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "187",
+          "hi": "187"
+        },
+        {
+          "en": "189",
+          "hi": "189"
+        },
+        {
+          "en": "201",
+          "hi": "201"
+        },
+        {
+          "en": "192",
+          "hi": "192"
+        }
+      ]
+    },
+    {
+      "id": "maths-probability_Q113",
+      "difficulty": "Very Hard",
+      "topic": "Maths Probability",
+      "subtopic": "Analytical Problem Solving",
+      "question": {
+        "en": "Using a cyclic quadrilateral inscribed in a circle (calculus #2579), evaluate the definite integral ∫₀^7 (3x² + 26x) dx.",
+        "hi": "वृत्त में अंतर्निहित चक्रीय चतुर्भुज (कलन #2579) का उपयोग करते हुए निश्चित समाकलन ∫₀^7 (3x² + 26x) dx का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "967",
+          "hi": "967"
+        },
+        {
+          "en": "329",
+          "hi": "329"
+        },
+        {
+          "en": "980",
+          "hi": "980"
+        },
+        {
+          "en": "987",
+          "hi": "987"
+        }
+      ]
+    },
+    {
+      "id": "maths-probability_Q114",
+      "difficulty": "Hard",
+      "topic": "Maths Probability",
+      "subtopic": "Analytical Problem Solving",
+      "question": {
+        "en": "In a definite integral with King's symmetry property (counting #2580), find the value of C(18, 2) + 11.",
+        "hi": "किंग सममिति गुणधर्म वाले निश्चित समाकलन (गणना #2580) में C(18, 2) + 11 का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "317",
+          "hi": "317"
+        },
+        {
+          "en": "168",
+          "hi": "168"
+        },
+        {
+          "en": "161",
+          "hi": "161"
+        },
+        {
+          "en": "164",
+          "hi": "164"
+        }
+      ]
+    },
+    {
+      "id": "maths-probability_Q115",
+      "difficulty": "Easy",
+      "question": {
+        "en": "If E[X] = 6, find E[4X - 2]:",
+        "hi": "यदि E[X] = 6 है, तो E[4X - 2] ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "26",
+          "hi": "26"
+        },
+        {
+          "en": "22",
+          "hi": "22"
+        },
+        {
+          "en": "24",
+          "hi": "24"
+        },
+        {
+          "en": "20",
+          "hi": "20"
+        }
+      ]
+    },
+    {
+      "id": "maths-probability_Q116",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Given E[X] = 3 and Var(X) = 4, find E[X²]:",
+        "hi": "यदि E[X] = 3 तथा Var(X) = 4 है, तो E[X²] ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "9",
+          "hi": "9"
+        },
+        {
+          "en": "14",
+          "hi": "14"
+        },
+        {
+          "en": "13",
+          "hi": "13"
+        }
+      ]
+    },
+    {
+      "id": "maths-probability_Q117",
+      "difficulty": "Easy",
+      "question": {
+        "en": "Mutually exclusive events A, B have P(A)=1/3 and P(B)=1/4. Find P(A ∪ B):",
+        "hi": "परस्पर अपवर्जी घटनाओं A, B के लिए P(A)=1/3 व P(B)=1/4 है। P(A ∪ B) ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "5/12",
+          "hi": "5/12"
+        },
+        {
+          "en": "1/3",
+          "hi": "1/3"
+        },
+        {
+          "en": "7/12",
+          "hi": "7/12"
+        },
+        {
+          "en": "1/12",
+          "hi": "1/12"
+        }
+      ]
+    },
+    {
+      "id": "maths-probability_Q118",
+      "difficulty": "Easy",
+      "question": {
+        "en": "Find the mean of X ~ Binomial(n=20, p=1/3):",
+        "hi": "X ~ Binomial(n=20, p=1/3) का माध्य ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "20",
+          "hi": "20"
+        },
+        {
+          "en": "23/3",
+          "hi": "23/3"
+        },
+        {
+          "en": "10/3",
+          "hi": "10/3"
+        },
+        {
+          "en": "20/3",
+          "hi": "20/3"
+        }
+      ]
+    },
+    {
+      "id": "maths-probability_Q119",
+      "difficulty": "Easy",
+      "question": {
+        "en": "A random variable X takes values 1, 2, 3 with probabilities c, 2c, 2c. Find c:",
+        "hi": "एक यादृच्छिक चर X के मान 1, 2, 3 की प्रायिकताएँ c, 2c, 2c हैं। c ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "1/4",
+          "hi": "1/4"
+        },
+        {
+          "en": "1/6",
+          "hi": "1/6"
+        },
+        {
+          "en": "2/5",
+          "hi": "2/5"
+        },
+        {
+          "en": "1/5",
+          "hi": "1/5"
+        }
+      ]
+    },
+    {
+      "id": "maths-probability_Q120",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Indicator sum E[I_A + I_B] for symmetric decimal pair (P(A) = 0.25, P(B) = 0.75):",
+        "hi": "सममित दशमलव युग्म (P(A) = 0.25, P(B) = 0.75) के लिए सूचक योग E[I_A + I_B]:"
+      },
+      "options": [
+        {
+          "en": "0",
+          "hi": "0"
+        },
+        {
+          "en": "1/2",
+          "hi": "1/2"
+        },
+        {
+          "en": "11/10",
+          "hi": "11/10"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        }
+      ]
+    },
+    {
+      "id": "maths-probability_Q121",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Mean E[X] of four-trial quarter-rate model (X ~ B(4, 1/4)):",
+        "hi": "चार-परीक्षण चतुर्थांश मॉडल (X ~ B(4, 1/4)) का माध्य E[X]:"
+      },
+      "options": [
+        {
+          "en": "1",
+          "hi": "1"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "1/2",
+          "hi": "1/2"
+        },
+        {
+          "en": "5/4",
+          "hi": "5/4"
+        }
+      ]
+    },
+    {
+      "id": "maths-probability_Q122",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Mean E[X] of five-trial decimal-rate model (X ~ B(5, 0.2)):",
+        "hi": "पाँच-परीक्षण दशमलव मॉडल (X ~ B(5, 0.2)) का माध्य E[X]:"
+      },
+      "options": [
+        {
+          "en": "5/4",
+          "hi": "5/4"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "1/2",
+          "hi": "1/2"
+        }
+      ]
+    },
+    {
+      "id": "maths-probability_Q123",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Mean E[X] of six-trial symmetric-coin model (X ~ B(6, 50%)):",
+        "hi": "छह-परीक्षण सममित मॉडल (X ~ B(6, 50%)) का माध्य E[X]:"
+      },
+      "options": [
+        {
+          "en": "3/2",
+          "hi": "3/2"
+        },
+        {
+          "en": "13/4",
+          "hi": "13/4"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        }
+      ]
+    },
+    {
+      "id": "maths-probability_Q124",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Independent events A, B have P(A)=1/3 and P(B)=1/4. Find P(neither A nor B):",
+        "hi": "स्वतंत्र घटनाओं A, B के लिए P(A)=1/3 व P(B)=1/4 है। P(न A न B) ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "1/12",
+          "hi": "1/12"
+        },
+        {
+          "en": "1/3",
+          "hi": "1/3"
+        },
+        {
+          "en": "5/6",
+          "hi": "5/6"
+        },
+        {
+          "en": "1/2",
+          "hi": "1/2"
+        }
+      ]
+    },
+    {
+      "id": "maths-probability_Q125",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "A fair coin is tossed 3 times. Find P(at least one head):",
+        "hi": "एक निष्पक्ष सिक्का 3 बार उछाला जाता है। कम से कम एक चित आने की प्रायिकता ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "2/3",
+          "hi": "2/3"
+        },
+        {
+          "en": "7/8",
+          "hi": "7/8"
+        },
+        {
+          "en": "1/8",
+          "hi": "1/8"
+        },
+        {
+          "en": "1/2",
+          "hi": "1/2"
+        }
+      ]
+    },
+    {
+      "id": "maths-probability_Q126",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Mean E[X] of three-trial sixty-percent model (X ~ B(3, 60%)):",
+        "hi": "तीन-परीक्षण साठ-प्रतिशत मॉडल (X ~ B(3, 60%)) का माध्य E[X]:"
+      },
+      "options": [
+        {
+          "en": "41/20",
+          "hi": "41/20"
+        },
+        {
+          "en": "9/5",
+          "hi": "9/5"
+        },
+        {
+          "en": "14/5",
+          "hi": "14/5"
+        },
+        {
+          "en": "9/10",
+          "hi": "9/10"
+        }
+      ]
+    },
+    {
+      "id": "maths-probability_Q127",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "From 3 men and 2 women, 2 are chosen at random. Find P(both are men):",
+        "hi": "3 पुरुषों व 2 महिलाओं में से यादृच्छिक 2 चुने जाते हैं। दोनों के पुरुष होने की प्रायिकता ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "1/5",
+          "hi": "1/5"
+        },
+        {
+          "en": "7/10",
+          "hi": "7/10"
+        },
+        {
+          "en": "1/10",
+          "hi": "1/10"
+        },
+        {
+          "en": "3/10",
+          "hi": "3/10"
+        }
+      ]
+    },
+    {
+      "id": "maths-probability_Q128",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Given P(A)=1/2, P(B)=1/3, P(A∩B)=1/8, find P(exactly one of A or B):",
+        "hi": "यदि P(A)=1/2, P(B)=1/3, P(A∩B)=1/8 है, तो ठीक एक घटना होने की प्रायिकता ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "1/8",
+          "hi": "1/8"
+        },
+        {
+          "en": "5/12",
+          "hi": "5/12"
+        },
+        {
+          "en": "7/12",
+          "hi": "7/12"
+        },
+        {
+          "en": "17/24",
+          "hi": "17/24"
+        }
+      ]
+    },
+    {
+      "id": "maths-probability_Q129",
+      "difficulty": "Easy",
+      "question": {
+        "en": "If E[X] = 9, find E[4X - 3]:",
+        "hi": "यदि E[X] = 9 है, तो E[4X - 3] ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "33",
+          "hi": "33"
+        },
+        {
+          "en": "36",
+          "hi": "36"
+        },
+        {
+          "en": "30",
+          "hi": "30"
+        },
+        {
+          "en": "39",
+          "hi": "39"
+        }
+      ]
+    },
+    {
+      "id": "maths-probability_Q130",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Mean E[X] of odds-driven three-trial process (n=3, success odds 3:1):",
+        "hi": "संयोगानुपात तीन-परीक्षण प्रक्रिया (n=3, success odds 3:1) का माध्य E[X]:"
+      },
+      "options": [
+        {
+          "en": "5/2",
+          "hi": "5/2"
+        },
+        {
+          "en": "9/4",
+          "hi": "9/4"
+        },
+        {
+          "en": "13/4",
+          "hi": "13/4"
+        },
+        {
+          "en": "9/8",
+          "hi": "9/8"
+        }
+      ]
+    },
+    {
+      "id": "maths-probability_Q131",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Mean E[X] of seven-trial half-rate process (X ~ B(7, 1/2)):",
+        "hi": "सात-परीक्षण अर्ध-दर प्रक्रिया (X ~ B(7, 1/2)) का माध्य E[X]:"
+      },
+      "options": [
+        {
+          "en": "7/4",
+          "hi": "7/4"
+        },
+        {
+          "en": "15/4",
+          "hi": "15/4"
+        },
+        {
+          "en": "7/2",
+          "hi": "7/2"
+        },
+        {
+          "en": "9/2",
+          "hi": "9/2"
+        }
+      ]
+    },
+    {
+      "id": "maths-probability_Q132",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Given E[X] = 4 and Var(X) = 6, find E[X²]:",
+        "hi": "यदि E[X] = 4 तथा Var(X) = 6 है, तो E[X²] ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "23",
+          "hi": "23"
+        },
+        {
+          "en": "22",
+          "hi": "22"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "16",
+          "hi": "16"
+        }
+      ]
+    },
+    {
+      "id": "maths-probability_Q133",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Variance Var(X) of four-trial quarter-rate model (X ~ B(4, 1/4)):",
+        "hi": "चार-परीक्षण चतुर्थांश मॉडल (X ~ B(4, 1/4)) का प्रसरण Var(X):"
+      },
+      "options": [
+        {
+          "en": "3/4",
+          "hi": "3/4"
+        },
+        {
+          "en": "7/4",
+          "hi": "7/4"
+        },
+        {
+          "en": "3/8",
+          "hi": "3/8"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        }
+      ]
+    },
+    {
+      "id": "maths-probability_Q134",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Variance Var(X) of five-trial decimal-rate model (X ~ B(5, 0.2)):",
+        "hi": "पाँच-परीक्षण दशमलव मॉडल (X ~ B(5, 0.2)) का प्रसरण Var(X):"
+      },
+      "options": [
+        {
+          "en": "21/20",
+          "hi": "21/20"
+        },
+        {
+          "en": "4/5",
+          "hi": "4/5"
+        },
+        {
+          "en": "9/5",
+          "hi": "9/5"
+        },
+        {
+          "en": "2/5",
+          "hi": "2/5"
+        }
+      ]
+    },
+    {
+      "id": "maths-probability_Q135",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Variance Var(X) of six-trial symmetric-coin model (X ~ B(6, 50%)):",
+        "hi": "छह-परीक्षण सममित मॉडल (X ~ B(6, 50%)) का प्रसरण Var(X):"
+      },
+      "options": [
+        {
+          "en": "3/4",
+          "hi": "3/4"
+        },
+        {
+          "en": "7/4",
+          "hi": "7/4"
+        },
+        {
+          "en": "3/2",
+          "hi": "3/2"
+        },
+        {
+          "en": "5/2",
+          "hi": "5/2"
+        }
+      ]
+    },
+    {
+      "id": "maths-probability_Q136",
+      "difficulty": "Easy",
+      "question": {
+        "en": "Mutually exclusive events A, B have P(A)=1/4 and P(B)=1/5. Find P(A ∪ B):",
+        "hi": "परस्पर अपवर्जी घटनाओं A, B के लिए P(A)=1/4 व P(B)=1/5 है। P(A ∪ B) ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "1/20",
+          "hi": "1/20"
+        },
+        {
+          "en": "11/20",
+          "hi": "11/20"
+        },
+        {
+          "en": "1/4",
+          "hi": "1/4"
+        },
+        {
+          "en": "9/20",
+          "hi": "9/20"
+        }
+      ]
+    },
+    {
+      "id": "maths-probability_Q137",
+      "difficulty": "Easy",
+      "question": {
+        "en": "Find the mean of X ~ Binomial(n=30, p=1/4):",
+        "hi": "X ~ Binomial(n=30, p=1/4) का माध्य ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "5/2",
+          "hi": "5/2"
+        },
+        {
+          "en": "15/2",
+          "hi": "15/2"
+        },
+        {
+          "en": "30",
+          "hi": "30"
+        },
+        {
+          "en": "17/2",
+          "hi": "17/2"
+        }
+      ]
+    },
+    {
+      "id": "maths-probability_Q138",
+      "difficulty": "Easy",
+      "question": {
+        "en": "A random variable X takes values 1, 2, 3 with probabilities c, 2c, 3c. Find c:",
+        "hi": "एक यादृच्छिक चर X के मान 1, 2, 3 की प्रायिकताएँ c, 2c, 3c हैं। c ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "1/5",
+          "hi": "1/5"
+        },
+        {
+          "en": "1/7",
+          "hi": "1/7"
+        },
+        {
+          "en": "1/3",
+          "hi": "1/3"
+        },
+        {
+          "en": "1/6",
+          "hi": "1/6"
+        }
+      ]
+    },
+    {
+      "id": "maths-probability_Q139",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Independent events A, B have P(A)=1/4 and P(B)=1/5. Find P(neither A nor B):",
+        "hi": "स्वतंत्र घटनाओं A, B के लिए P(A)=1/4 व P(B)=1/5 है। P(न A न B) ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "2/5",
+          "hi": "2/5"
+        },
+        {
+          "en": "1/20",
+          "hi": "1/20"
+        },
+        {
+          "en": "1/4",
+          "hi": "1/4"
+        },
+        {
+          "en": "3/5",
+          "hi": "3/5"
+        }
+      ]
+    },
+    {
+      "id": "maths-probability_Q140",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "A fair coin is tossed 4 times. Find P(at least one head):",
+        "hi": "एक निष्पक्ष सिक्का 4 बार उछाला जाता है। कम से कम एक चित आने की प्रायिकता ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "3/4",
+          "hi": "3/4"
+        },
+        {
+          "en": "15/16",
+          "hi": "15/16"
+        },
+        {
+          "en": "1/16",
+          "hi": "1/16"
+        },
+        {
+          "en": "1/2",
+          "hi": "1/2"
+        }
+      ]
+    },
+    {
+      "id": "maths-probability_Q141",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "From 3 men and 3 women, 2 are chosen at random. Find P(both are men):",
+        "hi": "3 पुरुषों व 3 महिलाओं में से यादृच्छिक 2 चुने जाते हैं। दोनों के पुरुष होने की प्रायिकता ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "11/30",
+          "hi": "11/30"
+        },
+        {
+          "en": "1/5",
+          "hi": "1/5"
+        },
+        {
+          "en": "1/6",
+          "hi": "1/6"
+        },
+        {
+          "en": "4/5",
+          "hi": "4/5"
+        }
+      ]
+    },
+    {
+      "id": "maths-probability_Q142",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Given P(A)=1/2, P(B)=1/4, P(A∩B)=1/12, find P(exactly one of A or B):",
+        "hi": "यदि P(A)=1/2, P(B)=1/4, P(A∩B)=1/12 है, तो ठीक एक घटना होने की प्रायिकता ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "5/12",
+          "hi": "5/12"
+        },
+        {
+          "en": "7/12",
+          "hi": "7/12"
+        },
+        {
+          "en": "2/3",
+          "hi": "2/3"
+        },
+        {
+          "en": "1/12",
+          "hi": "1/12"
+        }
+      ]
+    },
+    {
+      "id": "maths-probability_Q143",
+      "difficulty": "Very Hard",
+      "topic": "Maths Probability",
+      "subtopic": "Analytical Problem Solving",
+      "question": {
+        "en": "In a strictly increasing real-valued polynomial (problem #2581), if α and β are roots of x² − 17x + 11 = 0, evaluate α² + β².",
+        "hi": "निरंतर वर्धमान वास्तविक बहुपद (प्रश्न #2581) में यदि α और β समीकरण x² − 17x + 11 = 0 के मूल हैं, तो α² + β² का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "267",
+          "hi": "267"
+        },
+        {
+          "en": "311",
+          "hi": "311"
+        },
+        {
+          "en": "289",
+          "hi": "289"
+        },
+        {
+          "en": "269",
+          "hi": "269"
+        }
+      ]
+    },
+    {
+      "id": "maths-probability_Q144",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Second moment E[X^2] of four-trial quarter-rate model (X ~ B(4, 1/4)):",
+        "hi": "चार-परीक्षण चतुर्थांश मॉडल (X ~ B(4, 1/4)) का द्वितीय आघूर्ण E[X^2]:"
+      },
+      "options": [
+        {
+          "en": "11/4",
+          "hi": "11/4"
+        },
+        {
+          "en": "7/8",
+          "hi": "7/8"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "7/4",
+          "hi": "7/4"
+        }
+      ]
+    },
+    {
+      "id": "maths-probability_Q145",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Second moment E[X^2] of five-trial decimal-rate model (X ~ B(5, 0.2)):",
+        "hi": "पाँच-परीक्षण दशमलव मॉडल (X ~ B(5, 0.2)) का द्वितीय आघूर्ण E[X^2]:"
+      },
+      "options": [
+        {
+          "en": "9/5",
+          "hi": "9/5"
+        },
+        {
+          "en": "14/5",
+          "hi": "14/5"
+        },
+        {
+          "en": "9/10",
+          "hi": "9/10"
+        },
+        {
+          "en": "41/20",
+          "hi": "41/20"
+        }
+      ]
+    },
+    {
+      "id": "maths-probability_Q146",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Second moment E[X^2] of six-trial symmetric-coin model (X ~ B(6, 50%)):",
+        "hi": "छह-परीक्षण सममित मॉडल (X ~ B(6, 50%)) का द्वितीय आघूर्ण E[X^2]:"
+      },
+      "options": [
+        {
+          "en": "43/4",
+          "hi": "43/4"
+        },
+        {
+          "en": "21/2",
+          "hi": "21/2"
+        },
+        {
+          "en": "23/2",
+          "hi": "23/2"
+        },
+        {
+          "en": "21/4",
+          "hi": "21/4"
+        }
+      ]
+    },
+    {
+      "id": "maths-probability_Q147",
+      "difficulty": "Hard",
+      "topic": "Maths Probability",
+      "subtopic": "Analytical Problem Solving",
+      "question": {
+        "en": "For a symmetric non-singular square matrix (matrix #2582), compute the determinant det([[19, 6], [1, 13]]).",
+        "hi": "सममित व्युत्क्रमणीय वर्ग आव्यूह (आव्यूह #2582) के लिए सारणिक det([[19, 6], [1, 13]]) का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "239",
+          "hi": "239"
+        },
+        {
+          "en": "241",
+          "hi": "241"
+        },
+        {
+          "en": "253",
+          "hi": "253"
+        },
+        {
+          "en": "244",
+          "hi": "244"
+        }
+      ]
+    },
+    {
+      "id": "maths-probability_Q148",
+      "difficulty": "Very Hard",
+      "topic": "Maths Probability",
+      "subtopic": "Analytical Problem Solving",
+      "question": {
+        "en": "Using an ellipse with rational eccentricity (calculus #2583), evaluate the definite integral ∫₀^7 (3x² + 34x) dx.",
+        "hi": "परिमेय उत्केंद्रता वाले दीर्घवृत्त (कलन #2583) का उपयोग करते हुए निश्चित समाकलन ∫₀^7 (3x² + 34x) dx का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "1159",
+          "hi": "1159"
+        },
+        {
+          "en": "385",
+          "hi": "385"
+        },
+        {
+          "en": "1176",
+          "hi": "1176"
+        },
+        {
+          "en": "1183",
+          "hi": "1183"
+        }
+      ]
+    },
+    {
+      "id": "maths-probability_Q149",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Second moment E[X^2] of three-trial sixty-percent model (X ~ B(3, 60%)):",
+        "hi": "तीन-परीक्षण साठ-प्रतिशत मॉडल (X ~ B(3, 60%)) का द्वितीय आघूर्ण E[X^2]:"
+      },
+      "options": [
+        {
+          "en": "99/25",
+          "hi": "99/25"
+        },
+        {
+          "en": "124/25",
+          "hi": "124/25"
+        },
+        {
+          "en": "99/50",
+          "hi": "99/50"
+        },
+        {
+          "en": "421/100",
+          "hi": "421/100"
+        }
+      ]
+    },
+    {
+      "id": "maths-probability_Q150",
+      "difficulty": "Hard",
+      "topic": "Maths Probability",
+      "subtopic": "Analytical Problem Solving",
+      "question": {
+        "en": "In a differential equation with integrating factor (counting #2584), find the value of C(22, 2) + 11.",
+        "hi": "समाकलन गुणांक वाले अवकल समीकरण (गणना #2584) में C(22, 2) + 11 का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "473",
+          "hi": "473"
+        },
+        {
+          "en": "246",
+          "hi": "246"
+        },
+        {
+          "en": "239",
+          "hi": "239"
+        },
+        {
+          "en": "242",
+          "hi": "242"
+        }
+      ]
+    },
+    {
+      "id": "maths-probability_Q151",
+      "difficulty": "Very Hard",
+      "question": {
+        "en": "Two friends agree to meet between 12:00 and 1:00 PM. Each arrives independently and uniformly at random and waits for 15 minutes before leaving. What is the probability that they meet?",
+        "hi": "दो मित्र 12:00 से 1:00 PM के बीच मिलने का निश्चय करते हैं। प्रत्येक स्वतंत्र और समान रूप से यादृच्छिक समय पर आता है और 15 मिनट प्रतीक्षा करता है। उनके मिलने की प्रायिकता क्या है?"
+      },
+      "options": [
+        {
+          "en": "9/16",
+          "hi": "9/16"
+        },
+        {
+          "en": "1/4",
+          "hi": "1/4"
+        },
+        {
+          "en": "1/16",
+          "hi": "1/16"
+        },
+        {
+          "en": "7/16",
+          "hi": "7/16"
+        }
+      ]
+    },
+    {
+      "id": "maths-probability_Q152",
+      "difficulty": "Very Hard",
+      "question": {
+        "en": "Three vertices of a regular 8-gon are chosen uniformly at random to form a triangle. What is the probability that the triangle is right-angled?",
+        "hi": "एक सम 8-भुज के तीन शीर्ष यादृच्छिक रूप से चुने जाते हैं। बनने वाले त्रिभुज के समकोण होने की प्रायिकता क्या है?"
+      },
+      "options": [
+        {
+          "en": "1/14",
+          "hi": "1/14"
+        },
+        {
+          "en": "3/7",
+          "hi": "3/7"
+        },
+        {
+          "en": "6/7",
+          "hi": "6/7"
+        },
+        {
+          "en": "1/2",
+          "hi": "1/2"
+        }
+      ]
+    },
+    {
+      "id": "maths-probability_Q153",
+      "difficulty": "Easy",
+      "question": {
+        "en": "A random variable X takes values 1, 2, 3 with probabilities c, 2c, 4c. Find c:",
+        "hi": "एक यादृच्छिक चर X के मान 1, 2, 3 की प्रायिकताएँ c, 2c, 4c हैं। c ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "1/6",
+          "hi": "1/6"
+        },
+        {
+          "en": "1/8",
+          "hi": "1/8"
+        },
+        {
+          "en": "2/7",
+          "hi": "2/7"
+        },
+        {
+          "en": "1/7",
+          "hi": "1/7"
+        }
+      ]
+    },
+    {
+      "id": "maths-probability_Q154",
+      "difficulty": "Very Hard",
+      "topic": "Maths Probability",
+      "subtopic": "Analytical Problem Solving",
+      "question": {
+        "en": "In a three-dimensional skew-line configuration (problem #2585), if α and β are roots of x² − 4x + 12 = 0, evaluate α² + β².",
+        "hi": "त्रिविमीय विषम-रेखा विन्यास (प्रश्न #2585) में यदि α और β समीकरण x² − 4x + 12 = 0 के मूल हैं, तो α² + β² का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "-8",
+          "hi": "-8"
+        },
+        {
+          "en": "40",
+          "hi": "40"
+        },
+        {
+          "en": "16",
+          "hi": "16"
+        },
+        {
+          "en": "-6",
+          "hi": "-6"
+        }
+      ]
+    },
+    {
+      "id": "maths-probability_Q155",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Second moment E[X^2] of seven-trial half-rate process (X ~ B(7, 1/2)):",
+        "hi": "सात-परीक्षण अर्ध-दर प्रक्रिया (X ~ B(7, 1/2)) का द्वितीय आघूर्ण E[X^2]:"
+      },
+      "options": [
+        {
+          "en": "14",
+          "hi": "14"
+        },
+        {
+          "en": "15",
+          "hi": "15"
+        },
+        {
+          "en": "7",
+          "hi": "7"
+        },
+        {
+          "en": "57/4",
+          "hi": "57/4"
+        }
+      ]
+    },
+    {
+      "id": "maths-probability_Q156",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Second moment E[X^2] of three-trial fifth-rate process (X ~ B(3, 0.20)):",
+        "hi": "तीन-परीक्षण पंचमांश प्रक्रिया (X ~ B(3, 0.20)) का द्वितीय आघूर्ण E[X^2]:"
+      },
+      "options": [
+        {
+          "en": "109/100",
+          "hi": "109/100"
+        },
+        {
+          "en": "21/25",
+          "hi": "21/25"
+        },
+        {
+          "en": "46/25",
+          "hi": "46/25"
+        },
+        {
+          "en": "21/50",
+          "hi": "21/50"
+        }
+      ]
+    },
+    {
+      "id": "maths-probability_Q157",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Zero-success P(X = 0) of four-trial quarter-rate model (X ~ B(4, 1/4)):",
+        "hi": "चार-परीक्षण चतुर्थांश मॉडल (X ~ B(4, 1/4)) का शून्य-सफलता P(X = 0):"
+      },
+      "options": [
+        {
+          "en": "81/512",
+          "hi": "81/512"
+        },
+        {
+          "en": "145/256",
+          "hi": "145/256"
+        },
+        {
+          "en": "81/256",
+          "hi": "81/256"
+        },
+        {
+          "en": "337/256",
+          "hi": "337/256"
+        }
+      ]
+    },
+    {
+      "id": "maths-probability_Q158",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Zero-success P(X = 0) of five-trial decimal-rate model (X ~ B(5, 0.2)):",
+        "hi": "पाँच-परीक्षण दशमलव मॉडल (X ~ B(5, 0.2)) का शून्य-सफलता P(X = 0):"
+      },
+      "options": [
+        {
+          "en": "4149/3125",
+          "hi": "4149/3125"
+        },
+        {
+          "en": "512/3125",
+          "hi": "512/3125"
+        },
+        {
+          "en": "7221/12500",
+          "hi": "7221/12500"
+        },
+        {
+          "en": "1024/3125",
+          "hi": "1024/3125"
+        }
+      ]
+    },
+    {
+      "id": "maths-probability_Q159",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Zero-success P(X = 0) of six-trial symmetric-coin model (X ~ B(6, 50%)):",
+        "hi": "छह-परीक्षण सममित मॉडल (X ~ B(6, 50%)) का शून्य-सफलता P(X = 0):"
+      },
+      "options": [
+        {
+          "en": "1/64",
+          "hi": "1/64"
+        },
+        {
+          "en": "65/64",
+          "hi": "65/64"
+        },
+        {
+          "en": "1/128",
+          "hi": "1/128"
+        },
+        {
+          "en": "17/64",
+          "hi": "17/64"
+        }
+      ]
+    },
+    {
+      "id": "maths-probability_Q160",
+      "difficulty": "Hard",
+      "topic": "Maths Probability",
+      "subtopic": "Analytical Problem Solving",
+      "question": {
+        "en": "For a conditional probability tree over independent trials (matrix #2586), compute the determinant det([[6, 6], [1, 14]]).",
+        "hi": "स्वतंत्र परीक्षणों पर सप्रतिबंध प्रायिकता (आव्यूह #2586) के लिए सारणिक det([[6, 6], [1, 14]]) का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "76",
+          "hi": "76"
+        },
+        {
+          "en": "78",
+          "hi": "78"
+        },
+        {
+          "en": "90",
+          "hi": "90"
+        },
+        {
+          "en": "81",
+          "hi": "81"
+        }
+      ]
+    },
+    {
+      "id": "maths-probability_Q161",
+      "difficulty": "Very Hard",
+      "topic": "Maths Probability",
+      "subtopic": "Analytical Problem Solving",
+      "question": {
+        "en": "Using a complex-plane locus satisfying modular constraints (calculus #2587), evaluate the definite integral ∫₀^7 (3x² + 8x) dx.",
+        "hi": "मापांक प्रतिबंधों को संतुष्ट करने वाले सम्मिश्र तल बिंदुपथ (कलन #2587) का उपयोग करते हुए निश्चित समाकलन ∫₀^7 (3x² + 8x) dx का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "535",
+          "hi": "535"
+        },
+        {
+          "en": "203",
+          "hi": "203"
+        },
+        {
+          "en": "539",
+          "hi": "539"
+        },
+        {
+          "en": "546",
+          "hi": "546"
+        }
+      ]
+    },
+    {
+      "id": "maths-probability_Q162",
+      "difficulty": "Hard",
+      "topic": "Maths Probability",
+      "subtopic": "Analytical Problem Solving",
+      "question": {
+        "en": "In a Diophantine congruence in modular arithmetic (counting #2588), find the value of C(9, 2) + 12.",
+        "hi": "मॉड्यूलर अंकगणित में डायोफैंटाइन सर्वांगसमता (गणना #2588) में C(9, 2) + 12 का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "84",
+          "hi": "84"
+        },
+        {
+          "en": "52",
+          "hi": "52"
+        },
+        {
+          "en": "45",
+          "hi": "45"
+        },
+        {
+          "en": "48",
+          "hi": "48"
+        }
+      ]
+    },
+    {
+      "id": "maths-probability_Q163",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Find the most probable number of successes (mode) for X ~ B(n=10, p=1/3):",
+        "hi": "X ~ B(n=10, p=1/3) के लिए सर्वाधिक संभावित सफलता संख्या (बहुलक) ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "10",
+          "hi": "10"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        }
+      ]
+    },
+    {
+      "id": "maths-probability_Q164",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "A trial succeeds with probability p = 1/4. Find the expected number of trials until first success:",
+        "hi": "किसी परीक्षण की सफलता प्रायिकता p = 1/4 है। प्रथम सफलता तक अपेक्षित परीक्षणों की संख्या ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "1/4",
+          "hi": "1/4"
+        }
+      ]
+    },
+    {
+      "id": "maths-probability_Q165",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "For a geometric distribution with success probability p = 1/3, find its variance:",
+        "hi": "p = 1/3 वाले ज्यामितीय बंटन का प्रसरण ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "9",
+          "hi": "9"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        }
+      ]
+    },
+    {
+      "id": "maths-probability_Q166",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "A Poisson variable X satisfies P(X=1) = 2·P(X=0). Find Var(X):",
+        "hi": "एक प्वासों चर X के लिए P(X=1) = 2·P(X=0) है। Var(X) ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "1/2",
+          "hi": "1/2"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        }
+      ]
+    },
+    {
+      "id": "maths-probability_Q167",
+      "difficulty": "Easy",
+      "question": {
+        "en": "X ~ Poisson(2) and Y ~ Poisson(4) are independent. Find E[X + Y]:",
+        "hi": "X ~ Poisson(2) तथा Y ~ Poisson(4) स्वतंत्र हैं। E[X + Y] ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "8",
+          "hi": "8"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        }
+      ]
+    },
+    {
+      "id": "maths-probability_Q168",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Find the variance of a continuous uniform variable X ~ U(0, 5):",
+        "hi": "सतत एकसमान चर X ~ U(0, 5) का प्रसरण ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "25/12",
+          "hi": "25/12"
+        },
+        {
+          "en": "5/2",
+          "hi": "5/2"
+        },
+        {
+          "en": "25/6",
+          "hi": "25/6"
+        }
+      ]
+    },
+    {
+      "id": "maths-probability_Q169",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "At-least-one P(X ≥ 1) of four-trial quarter-rate model (X ~ B(4, 1/4)):",
+        "hi": "चार-परीक्षण चतुर्थांश मॉडल (X ~ B(4, 1/4)) का कम-से-कम एक P(X ≥ 1):"
+      },
+      "options": [
+        {
+          "en": "175/512",
+          "hi": "175/512"
+        },
+        {
+          "en": "239/256",
+          "hi": "239/256"
+        },
+        {
+          "en": "175/256",
+          "hi": "175/256"
+        },
+        {
+          "en": "431/256",
+          "hi": "431/256"
+        }
+      ]
+    },
+    {
+      "id": "maths-probability_Q170",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "At-least-one P(X ≥ 1) of five-trial decimal-rate model (X ~ B(5, 0.2)):",
+        "hi": "पाँच-परीक्षण दशमलव मॉडल (X ~ B(5, 0.2)) का कम-से-कम एक P(X ≥ 1):"
+      },
+      "options": [
+        {
+          "en": "5226/3125",
+          "hi": "5226/3125"
+        },
+        {
+          "en": "2101/6250",
+          "hi": "2101/6250"
+        },
+        {
+          "en": "11529/12500",
+          "hi": "11529/12500"
+        },
+        {
+          "en": "2101/3125",
+          "hi": "2101/3125"
+        }
+      ]
+    },
+    {
+      "id": "maths-probability_Q171",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "At-least-one P(X ≥ 1) of six-trial symmetric-coin model (X ~ B(6, 50%)):",
+        "hi": "छह-परीक्षण सममित मॉडल (X ~ B(6, 50%)) का कम-से-कम एक P(X ≥ 1):"
+      },
+      "options": [
+        {
+          "en": "63/64",
+          "hi": "63/64"
+        },
+        {
+          "en": "127/64",
+          "hi": "127/64"
+        },
+        {
+          "en": "63/128",
+          "hi": "63/128"
+        },
+        {
+          "en": "79/64",
+          "hi": "79/64"
+        }
+      ]
+    },
+    {
+      "id": "maths-probability_Q172",
+      "difficulty": "Easy",
+      "question": {
+        "en": "If X ~ Uniform(0, 4), find P(X > 1):",
+        "hi": "यदि X ~ Uniform(0, 4) है, तो P(X > 1) ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "19/20",
+          "hi": "19/20"
+        },
+        {
+          "en": "3/4",
+          "hi": "3/4"
+        },
+        {
+          "en": "1/4",
+          "hi": "1/4"
+        },
+        {
+          "en": "1/2",
+          "hi": "1/2"
+        }
+      ]
+    },
+    {
+      "id": "maths-probability_Q173",
+      "difficulty": "Easy",
+      "question": {
+        "en": "An exponential waiting time has rate λ = 2 per hour. Find the mean waiting time (hours):",
+        "hi": "एक चरघातांकी प्रतीक्षा समय की दर λ = 2 प्रति घंटा है। माध्य प्रतीक्षा समय (घंटों में) ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "1/4",
+          "hi": "1/4"
+        },
+        {
+          "en": "2/2",
+          "hi": "2/2"
+        },
+        {
+          "en": "1/2",
+          "hi": "1/2"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        }
+      ]
+    },
+    {
+      "id": "maths-probability_Q174",
+      "difficulty": "Easy",
+      "question": {
+        "en": "If P(A | B) = 1/3, find P(A' | B):",
+        "hi": "यदि P(A | B) = 1/3 है, तो P(A' | B) ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "1/3",
+          "hi": "1/3"
+        },
+        {
+          "en": "1/2",
+          "hi": "1/2"
+        },
+        {
+          "en": "11/12",
+          "hi": "11/12"
+        },
+        {
+          "en": "2/3",
+          "hi": "2/3"
+        }
+      ]
+    },
+    {
+      "id": "maths-probability_Q175",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Given P(B)=1/2, P(A|B)=1/2, and P(A|B')=1/3, find P(A):",
+        "hi": "यदि P(B)=1/2, P(A|B)=1/2 तथा P(A|B')=1/3 है, तो P(A) ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "1/4",
+          "hi": "1/4"
+        },
+        {
+          "en": "7/12",
+          "hi": "7/12"
+        },
+        {
+          "en": "5/12",
+          "hi": "5/12"
+        },
+        {
+          "en": "5/6",
+          "hi": "5/6"
+        }
+      ]
+    },
+    {
+      "id": "maths-probability_Q176",
+      "difficulty": "Easy",
+      "question": {
+        "en": "If Var(X) = 3, calculate Var(3X - 4):",
+        "hi": "यदि Var(X) = 3 है, तो Var(3X - 4) की गणना कीजिए:"
+      },
+      "options": [
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "27",
+          "hi": "27"
+        },
+        {
+          "en": "9",
+          "hi": "9"
+        },
+        {
+          "en": "23",
+          "hi": "23"
+        }
+      ]
+    },
+    {
+      "id": "maths-probability_Q177",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "A binomial distribution has mean 3 and variance 3/2. Find the number of trials n:",
+        "hi": "एक द्विपद बंटन का माध्य 3 तथा प्रसरण 3/2 है। परीक्षणों की संख्या n ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "12",
+          "hi": "12"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        }
+      ]
+    },
+    {
+      "id": "maths-probability_Q178",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "A box has 1 fair coin and 1 two-headed coin. A random coin is tossed and shows Head. Find P(it is two-headed):",
+        "hi": "एक बक्से में 1 निष्पक्ष व 1 दोनों ओर चित वाला सिक्का है। यादृच्छिक सिक्का उछालने पर चित आता है; इसके दोनों ओर चित वाला होने की प्रायिकता ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "2/3",
+          "hi": "2/3"
+        },
+        {
+          "en": "1/2",
+          "hi": "1/2"
+        },
+        {
+          "en": "1/3",
+          "hi": "1/3"
+        },
+        {
+          "en": "3/4",
+          "hi": "3/4"
+        }
+      ]
+    },
+    {
+      "id": "maths-probability_Q179",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "5 people sit around a round table at random. Find P(two specific friends sit next to each other):",
+        "hi": "5 व्यक्ति एक गोल मेज़ के चारों ओर बैठते हैं। दो विशेष मित्रों के साथ बैठने की प्रायिकता ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "1/2",
+          "hi": "1/2"
+        },
+        {
+          "en": "1/4",
+          "hi": "1/4"
+        },
+        {
+          "en": "2/5",
+          "hi": "2/5"
+        },
+        {
+          "en": "5/6",
+          "hi": "5/6"
+        }
+      ]
+    },
+    {
+      "id": "maths-probability_Q180",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Single-success P(X = 1) of four-trial quarter-rate model (X ~ B(4, 1/4)):",
+        "hi": "चार-परीक्षण चतुर्थांश मॉडल (X ~ B(4, 1/4)) का एक-सफलता P(X = 1):"
+      },
+      "options": [
+        {
+          "en": "43/64",
+          "hi": "43/64"
+        },
+        {
+          "en": "27/64",
+          "hi": "27/64"
+        },
+        {
+          "en": "91/64",
+          "hi": "91/64"
+        },
+        {
+          "en": "27/128",
+          "hi": "27/128"
+        }
+      ]
+    },
+    {
+      "id": "maths-probability_Q181",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Single-success P(X = 1) of five-trial decimal-rate model (X ~ B(5, 0.2)):",
+        "hi": "पाँच-परीक्षण दशमलव मॉडल (X ~ B(5, 0.2)) का एक-सफलता P(X = 1):"
+      },
+      "options": [
+        {
+          "en": "128/625",
+          "hi": "128/625"
+        },
+        {
+          "en": "1649/2500",
+          "hi": "1649/2500"
+        },
+        {
+          "en": "256/625",
+          "hi": "256/625"
+        },
+        {
+          "en": "881/625",
+          "hi": "881/625"
+        }
+      ]
+    },
+    {
+      "id": "maths-probability_Q182",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Single-success P(X = 1) of six-trial symmetric-coin model (X ~ B(6, 50%)):",
+        "hi": "छह-परीक्षण सममित मॉडल (X ~ B(6, 50%)) का एक-सफलता P(X = 1):"
+      },
+      "options": [
+        {
+          "en": "35/32",
+          "hi": "35/32"
+        },
+        {
+          "en": "3/64",
+          "hi": "3/64"
+        },
+        {
+          "en": "11/32",
+          "hi": "11/32"
+        },
+        {
+          "en": "3/32",
+          "hi": "3/32"
+        }
+      ]
+    },
+    {
+      "id": "maths-probability_Q183",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Find the most probable number of successes (mode) for X ~ B(n=13, p=1/3):",
+        "hi": "X ~ B(n=13, p=1/3) के लिए सर्वाधिक संभावित सफलता संख्या (बहुलक) ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "13",
+          "hi": "13"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        }
+      ]
+    },
+    {
+      "id": "maths-probability_Q184",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "A trial succeeds with probability p = 1/5. Find the expected number of trials until first success:",
+        "hi": "किसी परीक्षण की सफलता प्रायिकता p = 1/5 है। प्रथम सफलता तक अपेक्षित परीक्षणों की संख्या ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "1/5",
+          "hi": "1/5"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        }
+      ]
+    },
+    {
+      "id": "maths-probability_Q185",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "For a geometric distribution with success probability p = 1/4, find its variance:",
+        "hi": "p = 1/4 वाले ज्यामितीय बंटन का प्रसरण ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "9",
+          "hi": "9"
+        },
+        {
+          "en": "16",
+          "hi": "16"
+        },
+        {
+          "en": "12",
+          "hi": "12"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        }
+      ]
+    },
+    {
+      "id": "maths-probability_Q186",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "A Poisson variable X satisfies P(X=1) = 3·P(X=0). Find Var(X):",
+        "hi": "एक प्वासों चर X के लिए P(X=1) = 3·P(X=0) है। Var(X) ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "9",
+          "hi": "9"
+        },
+        {
+          "en": "1/3",
+          "hi": "1/3"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        }
+      ]
+    },
+    {
+      "id": "maths-probability_Q187",
+      "difficulty": "Easy",
+      "question": {
+        "en": "X ~ Poisson(3) and Y ~ Poisson(5) are independent. Find E[X + Y]:",
+        "hi": "X ~ Poisson(3) तथा Y ~ Poisson(5) स्वतंत्र हैं। E[X + Y] ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "8",
+          "hi": "8"
+        },
+        {
+          "en": "15",
+          "hi": "15"
+        }
+      ]
+    },
+    {
+      "id": "maths-probability_Q188",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Find the variance of a continuous uniform variable X ~ U(0, 6):",
+        "hi": "सतत एकसमान चर X ~ U(0, 6) का प्रसरण ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        }
+      ]
+    },
+    {
+      "id": "maths-probability_Q189",
+      "difficulty": "Easy",
+      "question": {
+        "en": "If X ~ Uniform(0, 5), find P(X > 1):",
+        "hi": "यदि X ~ Uniform(0, 5) है, तो P(X > 1) ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "1/5",
+          "hi": "1/5"
+        },
+        {
+          "en": "3/5",
+          "hi": "3/5"
+        },
+        {
+          "en": "1/2",
+          "hi": "1/2"
+        },
+        {
+          "en": "4/5",
+          "hi": "4/5"
+        }
+      ]
+    },
+    {
+      "id": "maths-probability_Q190",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Likelihood ratio P(X=1)/P(X=0) of four-trial quarter-rate model (X ~ B(4, 1/4)):",
+        "hi": "चार-परीक्षण चतुर्थांश मॉडल (X ~ B(4, 1/4)) का अनुपात P(X=1)/P(X=0):"
+      },
+      "options": [
+        {
+          "en": "7/3",
+          "hi": "7/3"
+        },
+        {
+          "en": "2/3",
+          "hi": "2/3"
+        },
+        {
+          "en": "19/12",
+          "hi": "19/12"
+        },
+        {
+          "en": "4/3",
+          "hi": "4/3"
+        }
+      ]
+    },
+    {
+      "id": "maths-probability_Q191",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Likelihood ratio P(X=1)/P(X=0) of five-trial decimal-rate model (X ~ B(5, 0.2)):",
+        "hi": "पाँच-परीक्षण दशमलव मॉडल (X ~ B(5, 0.2)) का अनुपात P(X=1)/P(X=0):"
+      },
+      "options": [
+        {
+          "en": "5/4",
+          "hi": "5/4"
+        },
+        {
+          "en": "9/4",
+          "hi": "9/4"
+        },
+        {
+          "en": "5/8",
+          "hi": "5/8"
+        },
+        {
+          "en": "3/2",
+          "hi": "3/2"
+        }
+      ]
+    },
+    {
+      "id": "maths-probability_Q192",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Likelihood ratio P(X=1)/P(X=0) of six-trial symmetric-coin model (X ~ B(6, 50%)):",
+        "hi": "छह-परीक्षण सममित मॉडल (X ~ B(6, 50%)) का अनुपात P(X=1)/P(X=0):"
+      },
+      "options": [
+        {
+          "en": "25/4",
+          "hi": "25/4"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "7",
+          "hi": "7"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        }
+      ]
+    },
+    {
+      "id": "maths-probability_Q193",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Likelihood ratio P(X=1)/P(X=0) of four-trial high-success model (X ~ B(4, 3/4)):",
+        "hi": "चार-परीक्षण उच्च-सफलता मॉडल (X ~ B(4, 3/4)) का अनुपात P(X=1)/P(X=0):"
+      },
+      "options": [
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "49/4",
+          "hi": "49/4"
+        },
+        {
+          "en": "12",
+          "hi": "12"
+        },
+        {
+          "en": "13",
+          "hi": "13"
+        }
+      ]
+    },
+    {
+      "id": "maths-probability_Q194",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Likelihood ratio P(X=1)/P(X=0) of five-trial two-fifths model (X ~ B(5, 0.4)):",
+        "hi": "पाँच-परीक्षण दो-पाँचवाँ मॉडल (X ~ B(5, 0.4)) का अनुपात P(X=1)/P(X=0):"
+      },
+      "options": [
+        {
+          "en": "13/3",
+          "hi": "13/3"
+        },
+        {
+          "en": "5/3",
+          "hi": "5/3"
+        },
+        {
+          "en": "43/12",
+          "hi": "43/12"
+        },
+        {
+          "en": "10/3",
+          "hi": "10/3"
+        }
+      ]
+    },
+    {
+      "id": "maths-probability_Q195",
+      "difficulty": "Easy",
+      "question": {
+        "en": "An exponential waiting time has rate λ = 3 per hour. Find the mean waiting time (hours):",
+        "hi": "एक चरघातांकी प्रतीक्षा समय की दर λ = 3 प्रति घंटा है। माध्य प्रतीक्षा समय (घंटों में) ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "1/3",
+          "hi": "1/3"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "1/9",
+          "hi": "1/9"
+        },
+        {
+          "en": "2/3",
+          "hi": "2/3"
+        }
+      ]
+    },
+    {
+      "id": "maths-probability_Q196",
+      "difficulty": "Easy",
+      "question": {
+        "en": "If P(A | B) = 1/4, find P(A' | B):",
+        "hi": "यदि P(A | B) = 1/4 है, तो P(A' | B) ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "1/3",
+          "hi": "1/3"
+        },
+        {
+          "en": "1/2",
+          "hi": "1/2"
+        },
+        {
+          "en": "3/4",
+          "hi": "3/4"
+        },
+        {
+          "en": "1/4",
+          "hi": "1/4"
+        }
+      ]
+    },
+    {
+      "id": "maths-probability_Q197",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Given P(B)=1/3, P(A|B)=1/2, and P(A|B')=1/3, find P(A):",
+        "hi": "यदि P(B)=1/3, P(A|B)=1/2 तथा P(A|B')=1/3 है, तो P(A) ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "1/6",
+          "hi": "1/6"
+        },
+        {
+          "en": "11/18",
+          "hi": "11/18"
+        },
+        {
+          "en": "7/18",
+          "hi": "7/18"
+        },
+        {
+          "en": "5/6",
+          "hi": "5/6"
+        }
+      ]
+    },
+    {
+      "id": "maths-probability_Q198",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Likelihood ratio P(X=1)/P(X=0) of balanced six-trial process (n=6, failure chance 50%):",
+        "hi": "संतुलित छह-परीक्षण प्रक्रिया (n=6, failure chance 50%) का अनुपात P(X=1)/P(X=0):"
+      },
+      "options": [
+        {
+          "en": "7",
+          "hi": "7"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "25/4",
+          "hi": "25/4"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        }
+      ]
+    },
+    {
+      "id": "maths-probability_Q199",
+      "difficulty": "Easy",
+      "question": {
+        "en": "If Var(X) = 4, calculate Var(3X - 4):",
+        "hi": "यदि Var(X) = 4 है, तो Var(3X - 4) की गणना कीजिए:"
+      },
+      "options": [
+        {
+          "en": "32",
+          "hi": "32"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "36",
+          "hi": "36"
+        },
+        {
+          "en": "12",
+          "hi": "12"
+        }
+      ]
+    },
+    {
+      "id": "maths-probability_Q200",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "A binomial distribution has mean 4 and variance 4/2. Find the number of trials n:",
+        "hi": "एक द्विपद बंटन का माध्य 4 तथा प्रसरण 4/2 है। परीक्षणों की संख्या n ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "8",
+          "hi": "8"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "16",
+          "hi": "16"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        }
+      ]
+    },
+    {
+      "id": "maths-probability_Q201",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "At-most-one P(X ≤ 1) of odds-driven three-trial process (n=3, success odds 3:1):",
+        "hi": "संयोगानुपात तीन-परीक्षण प्रक्रिया (n=3, success odds 3:1) का अधिकतम एक P(X ≤ 1):"
+      },
+      "options": [
+        {
+          "en": "5/64",
+          "hi": "5/64"
+        },
+        {
+          "en": "13/32",
+          "hi": "13/32"
+        },
+        {
+          "en": "5/32",
+          "hi": "5/32"
+        },
+        {
+          "en": "37/32",
+          "hi": "37/32"
+        }
+      ]
+    },
+    {
+      "id": "maths-probability_Q202",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Scaled variance Var(3X - 5) of odds-driven three-trial process (n=3, success odds 3:1):",
+        "hi": "संयोगानुपात तीन-परीक्षण प्रक्रिया (n=3, success odds 3:1) का मापित प्रसरण Var(3X - 5):"
+      },
+      "options": [
+        {
+          "en": "97/16",
+          "hi": "97/16"
+        },
+        {
+          "en": "81/32",
+          "hi": "81/32"
+        },
+        {
+          "en": "85/16",
+          "hi": "85/16"
+        },
+        {
+          "en": "81/16",
+          "hi": "81/16"
+        }
+      ]
+    },
+    {
+      "id": "maths-probability_Q203",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Expected value E[X] for discrete uniform four-state unit support {1, 2, 3, 4}:",
+        "hi": "असतत एकसमान चार-अवस्था इकाई समुच्चय {1, 2, 3, 4} के लिए प्रत्याशित मान E[X]:"
+      },
+      "options": [
+        {
+          "en": "5/2",
+          "hi": "5/2"
+        },
+        {
+          "en": "7/2",
+          "hi": "7/2"
+        },
+        {
+          "en": "3/2",
+          "hi": "3/2"
+        },
+        {
+          "en": "17/6",
+          "hi": "17/6"
+        }
+      ]
+    },
+    {
+      "id": "maths-probability_Q204",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Expected value E[X] for discrete uniform five-state zero-based support {0, 1, 2, 3, 4}:",
+        "hi": "असतत एकसमान पाँच-अवस्था शून्य-आधारित समुच्चय {0, 1, 2, 3, 4} के लिए प्रत्याशित मान E[X]:"
+      },
+      "options": [
+        {
+          "en": "7/3",
+          "hi": "7/3"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        }
+      ]
+    },
+    {
+      "id": "maths-probability_Q205",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Expected value E[X] for discrete uniform even-integer quartet {2, 4, 6, 8}:",
+        "hi": "असतत एकसमान सम-पूर्णांक चतुष्टय {2, 4, 6, 8} के लिए प्रत्याशित मान E[X]:"
+      },
+      "options": [
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "16/3",
+          "hi": "16/3"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        }
+      ]
+    },
+    {
+      "id": "maths-probability_Q206",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Expected value E[X] for discrete uniform odd-integer quintet {1, 3, 5, 7, 9}:",
+        "hi": "असतत एकसमान विषम-पूर्णांक पंचक {1, 3, 5, 7, 9} के लिए प्रत्याशित मान E[X]:"
+      },
+      "options": [
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "16/3",
+          "hi": "16/3"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        }
+      ]
+    },
+    {
+      "id": "maths-probability_Q207",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Expected value E[X] for discrete uniform symmetric integer quintet {-2, -1, 0, 1, 2}:",
+        "hi": "असतत एकसमान सममित पूर्णांक पंचक {-2, -1, 0, 1, 2} के लिए प्रत्याशित मान E[X]:"
+      },
+      "options": [
+        {
+          "en": "0",
+          "hi": "0"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "1/3",
+          "hi": "1/3"
+        }
+      ]
+    },
+    {
+      "id": "maths-probability_Q208",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Expected value E[X] for discrete uniform decimal-scaled quartet {10, 20, 30, 40}:",
+        "hi": "असतत एकसमान दशमलव-मापित चतुष्टय {10, 20, 30, 40} के लिए प्रत्याशित मान E[X]:"
+      },
+      "options": [
+        {
+          "en": "76/3",
+          "hi": "76/3"
+        },
+        {
+          "en": "25",
+          "hi": "25"
+        },
+        {
+          "en": "26",
+          "hi": "26"
+        },
+        {
+          "en": "24",
+          "hi": "24"
+        }
+      ]
+    },
+    {
+      "id": "maths-probability_Q209",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Expected value E[X] for discrete uniform geometric-power quartet {1, 2, 4, 8}:",
+        "hi": "असतत एकसमान गुणोत्तर-घात चतुष्टय {1, 2, 4, 8} के लिए प्रत्याशित मान E[X]:"
+      },
+      "options": [
+        {
+          "en": "11/4",
+          "hi": "11/4"
+        },
+        {
+          "en": "49/12",
+          "hi": "49/12"
+        },
+        {
+          "en": "15/4",
+          "hi": "15/4"
+        },
+        {
+          "en": "19/4",
+          "hi": "19/4"
+        }
+      ]
+    },
+    {
+      "id": "maths-probability_Q210",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Expected value E[X] for discrete uniform triple-step quintet {0, 3, 6, 9, 12}:",
+        "hi": "असतत एकसमान त्रि-चरण पंचक {0, 3, 6, 9, 12} के लिए प्रत्याशित मान E[X]:"
+      },
+      "options": [
+        {
+          "en": "7",
+          "hi": "7"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "19/3",
+          "hi": "19/3"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        }
+      ]
+    },
+    {
+      "id": "maths-probability_Q211",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Expected value E[X] for discrete uniform signed arithmetic quartet {-3, 0, 3, 6}:",
+        "hi": "असतत एकसमान चिह्नित समांतर चतुष्टय {-3, 0, 3, 6} के लिए प्रत्याशित मान E[X]:"
+      },
+      "options": [
+        {
+          "en": "3/2",
+          "hi": "3/2"
+        },
+        {
+          "en": "5/2",
+          "hi": "5/2"
+        },
+        {
+          "en": "1/2",
+          "hi": "1/2"
+        },
+        {
+          "en": "11/6",
+          "hi": "11/6"
+        }
+      ]
+    },
+    {
+      "id": "maths-probability_Q212",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "A box has 2 fair coins and 1 two-headed coin. A random coin shows Head. Find P(it is two-headed):",
+        "hi": "एक बक्से में 2 निष्पक्ष व 1 दोनों ओर चित वाला सिक्का है। यादृच्छिक सिक्का उछालने पर चित आता है; इसके दोनों ओर चित वाला होने की प्रायिकता ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "2/3",
+          "hi": "2/3"
+        },
+        {
+          "en": "1/4",
+          "hi": "1/4"
+        },
+        {
+          "en": "1/2",
+          "hi": "1/2"
+        },
+        {
+          "en": "1/3",
+          "hi": "1/3"
+        }
+      ]
+    },
+    {
+      "id": "maths-probability_Q213",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Expected value E[X] for discrete uniform standard die support {1, 2, 3, 4, 5, 6}:",
+        "hi": "असतत एकसमान मानक पासा समुच्चय {1, 2, 3, 4, 5, 6} के लिए प्रत्याशित मान E[X]:"
+      },
+      "options": [
+        {
+          "en": "5/2",
+          "hi": "5/2"
+        },
+        {
+          "en": "23/6",
+          "hi": "23/6"
+        },
+        {
+          "en": "7/2",
+          "hi": "7/2"
+        },
+        {
+          "en": "9/2",
+          "hi": "9/2"
+        }
+      ]
+    },
+    {
+      "id": "maths-probability_Q214",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Expected value E[X] for discrete uniform perfect-square quartet {1, 4, 9, 16}:",
+        "hi": "असतत एकसमान पूर्ण-वर्ग चतुष्टय {1, 4, 9, 16} के लिए प्रत्याशित मान E[X]:"
+      },
+      "options": [
+        {
+          "en": "17/2",
+          "hi": "17/2"
+        },
+        {
+          "en": "13/2",
+          "hi": "13/2"
+        },
+        {
+          "en": "47/6",
+          "hi": "47/6"
+        },
+        {
+          "en": "15/2",
+          "hi": "15/2"
+        }
+      ]
+    },
+    {
+      "id": "maths-probability_Q215",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Second moment E[X^2] for discrete uniform four-state unit support {1, 2, 3, 4}:",
+        "hi": "असतत एकसमान चार-अवस्था इकाई समुच्चय {1, 2, 3, 4} के लिए द्वितीय आघूर्ण E[X^2]:"
+      },
+      "options": [
+        {
+          "en": "15/2",
+          "hi": "15/2"
+        },
+        {
+          "en": "17/2",
+          "hi": "17/2"
+        },
+        {
+          "en": "13/2",
+          "hi": "13/2"
+        },
+        {
+          "en": "47/6",
+          "hi": "47/6"
+        }
+      ]
+    },
+    {
+      "id": "maths-probability_Q216",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Second moment E[X^2] for discrete uniform five-state zero-based support {0, 1, 2, 3, 4}:",
+        "hi": "असतत एकसमान पाँच-अवस्था शून्य-आधारित समुच्चय {0, 1, 2, 3, 4} के लिए द्वितीय आघूर्ण E[X^2]:"
+      },
+      "options": [
+        {
+          "en": "19/3",
+          "hi": "19/3"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "7",
+          "hi": "7"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        }
+      ]
+    },
+    {
+      "id": "maths-probability_Q217",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Second moment E[X^2] for discrete uniform even-integer quartet {2, 4, 6, 8}:",
+        "hi": "असतत एकसमान सम-पूर्णांक चतुष्टय {2, 4, 6, 8} के लिए द्वितीय आघूर्ण E[X^2]:"
+      },
+      "options": [
+        {
+          "en": "29",
+          "hi": "29"
+        },
+        {
+          "en": "91/3",
+          "hi": "91/3"
+        },
+        {
+          "en": "30",
+          "hi": "30"
+        },
+        {
+          "en": "31",
+          "hi": "31"
+        }
+      ]
+    },
+    {
+      "id": "maths-probability_Q218",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Second moment E[X^2] for discrete uniform odd-integer quintet {1, 3, 5, 7, 9}:",
+        "hi": "असतत एकसमान विषम-पूर्णांक पंचक {1, 3, 5, 7, 9} के लिए द्वितीय आघूर्ण E[X^2]:"
+      },
+      "options": [
+        {
+          "en": "34",
+          "hi": "34"
+        },
+        {
+          "en": "32",
+          "hi": "32"
+        },
+        {
+          "en": "100/3",
+          "hi": "100/3"
+        },
+        {
+          "en": "33",
+          "hi": "33"
+        }
+      ]
+    },
+    {
+      "id": "maths-probability_Q219",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Second moment E[X^2] for discrete uniform symmetric integer quintet {-2, -1, 0, 1, 2}:",
+        "hi": "असतत एकसमान सममित पूर्णांक पंचक {-2, -1, 0, 1, 2} के लिए द्वितीय आघूर्ण E[X^2]:"
+      },
+      "options": [
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        },
+        {
+          "en": "7/3",
+          "hi": "7/3"
+        }
+      ]
+    },
+    {
+      "id": "maths-probability_Q220",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Second moment E[X^2] for discrete uniform decimal-scaled quartet {10, 20, 30, 40}:",
+        "hi": "असतत एकसमान दशमलव-मापित चतुष्टय {10, 20, 30, 40} के लिए द्वितीय आघूर्ण E[X^2]:"
+      },
+      "options": [
+        {
+          "en": "2251/3",
+          "hi": "2251/3"
+        },
+        {
+          "en": "750",
+          "hi": "750"
+        },
+        {
+          "en": "751",
+          "hi": "751"
+        },
+        {
+          "en": "749",
+          "hi": "749"
+        }
+      ]
+    },
+    {
+      "id": "maths-probability_Q221",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Second moment E[X^2] for discrete uniform geometric-power quartet {1, 2, 4, 8}:",
+        "hi": "असतत एकसमान गुणोत्तर-घात चतुष्टय {1, 2, 4, 8} के लिए द्वितीय आघूर्ण E[X^2]:"
+      },
+      "options": [
+        {
+          "en": "81/4",
+          "hi": "81/4"
+        },
+        {
+          "en": "259/12",
+          "hi": "259/12"
+        },
+        {
+          "en": "85/4",
+          "hi": "85/4"
+        },
+        {
+          "en": "89/4",
+          "hi": "89/4"
+        }
+      ]
+    },
+    {
+      "id": "maths-probability_Q222",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Second moment E[X^2] for discrete uniform triple-step quintet {0, 3, 6, 9, 12}:",
+        "hi": "असतत एकसमान त्रि-चरण पंचक {0, 3, 6, 9, 12} के लिए द्वितीय आघूर्ण E[X^2]:"
+      },
+      "options": [
+        {
+          "en": "55",
+          "hi": "55"
+        },
+        {
+          "en": "53",
+          "hi": "53"
+        },
+        {
+          "en": "163/3",
+          "hi": "163/3"
+        },
+        {
+          "en": "54",
+          "hi": "54"
+        }
+      ]
+    },
+    {
+      "id": "maths-probability_Q223",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Second moment E[X^2] for discrete uniform signed arithmetic quartet {-3, 0, 3, 6}:",
+        "hi": "असतत एकसमान चिह्नित समांतर चतुष्टय {-3, 0, 3, 6} के लिए द्वितीय आघूर्ण E[X^2]:"
+      },
+      "options": [
+        {
+          "en": "27/2",
+          "hi": "27/2"
+        },
+        {
+          "en": "29/2",
+          "hi": "29/2"
+        },
+        {
+          "en": "25/2",
+          "hi": "25/2"
+        },
+        {
+          "en": "83/6",
+          "hi": "83/6"
+        }
+      ]
+    },
+    {
+      "id": "maths-probability_Q224",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "6 people sit around a round table at random. Find P(two specific friends sit next to each other):",
+        "hi": "6 व्यक्ति एक गोल मेज़ के चारों ओर बैठते हैं। दो विशेष मित्रों के साथ बैठने की प्रायिकता ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "1/5",
+          "hi": "1/5"
+        },
+        {
+          "en": "1/3",
+          "hi": "1/3"
+        },
+        {
+          "en": "3/5",
+          "hi": "3/5"
+        },
+        {
+          "en": "2/5",
+          "hi": "2/5"
+        }
+      ]
+    },
+    {
+      "id": "maths-probability_Q225",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Second moment E[X^2] for discrete uniform standard die support {1, 2, 3, 4, 5, 6}:",
+        "hi": "असतत एकसमान मानक पासा समुच्चय {1, 2, 3, 4, 5, 6} के लिए द्वितीय आघूर्ण E[X^2]:"
+      },
+      "options": [
+        {
+          "en": "85/6",
+          "hi": "85/6"
+        },
+        {
+          "en": "31/2",
+          "hi": "31/2"
+        },
+        {
+          "en": "91/6",
+          "hi": "91/6"
+        },
+        {
+          "en": "97/6",
+          "hi": "97/6"
+        }
+      ]
+    },
+    {
+      "id": "maths-probability_Q226",
+      "difficulty": "Extreme",
+      "question": {
+        "en": "Olympiad-level (Bertrand's Ballot Theorem): In an election, candidate A receives 7 votes and candidate B receives 3 votes. If votes are tallied in uniformly random order, what is the probability that A is STRICTLY ahead of B throughout the entire count?",
+        "hi": "ओलंपियाड स्तर (बैलेट प्रमेय): एक चुनाव में A को 7 मत और B को 3 मत मिलते हैं। यदि मतों की गिनती यादृच्छिक क्रम में हो, तो पूरी गिनती के दौरान A के B से सदैव आगे रहने की प्रायिकता क्या है?"
+      },
+      "options": [
+        {
+          "en": "2/5",
+          "hi": "2/5"
+        },
+        {
+          "en": "7/10",
+          "hi": "7/10"
+        },
+        {
+          "en": "3/10",
+          "hi": "3/10"
+        },
+        {
+          "en": "4/7",
+          "hi": "4/7"
+        }
+      ]
+    },
+    {
+      "id": "maths-probability_Q227",
+      "difficulty": "Extreme",
+      "question": {
+        "en": "Olympiad-level (Geometric probability on a circle): 4 points are chosen independently and uniformly at random on the circumference of a circle. What is the probability that all 4 points lie on some semicircle?",
+        "hi": "ओलंपियाड स्तर: एक वृत्त की परिधि पर 4 बिंदु स्वतंत्र और समान रूप से यादृच्छिक चुने जाते हैं। सभी 4 बिंदुओं के किसी एक अर्धवृत्त पर स्थित होने की प्रायिकता क्या है?"
+      },
+      "options": [
+        {
+          "en": "1/4",
+          "hi": "1/4"
+        },
+        {
+          "en": "1/8",
+          "hi": "1/8"
+        },
+        {
+          "en": "3/8",
+          "hi": "3/8"
+        },
+        {
+          "en": "1/2",
+          "hi": "1/2"
+        }
+      ]
+    },
+    {
+      "id": "maths-probability_Q228",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Second moment E[X^2] for discrete uniform perfect-square quartet {1, 4, 9, 16}:",
+        "hi": "असतत एकसमान पूर्ण-वर्ग चतुष्टय {1, 4, 9, 16} के लिए द्वितीय आघूर्ण E[X^2]:"
+      },
+      "options": [
+        {
+          "en": "179/2",
+          "hi": "179/2"
+        },
+        {
+          "en": "175/2",
+          "hi": "175/2"
+        },
+        {
+          "en": "533/6",
+          "hi": "533/6"
+        },
+        {
+          "en": "177/2",
+          "hi": "177/2"
+        }
+      ]
+    },
+    {
+      "id": "maths-probability_Q229",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Variance Var(X) for discrete uniform four-state unit support {1, 2, 3, 4}:",
+        "hi": "असतत एकसमान चार-अवस्था इकाई समुच्चय {1, 2, 3, 4} के लिए प्रसरण Var(X):"
+      },
+      "options": [
+        {
+          "en": "5/4",
+          "hi": "5/4"
+        },
+        {
+          "en": "9/4",
+          "hi": "9/4"
+        },
+        {
+          "en": "1/4",
+          "hi": "1/4"
+        },
+        {
+          "en": "19/12",
+          "hi": "19/12"
+        }
+      ]
+    },
+    {
+      "id": "maths-probability_Q230",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Variance Var(X) for discrete uniform five-state zero-based support {0, 1, 2, 3, 4}:",
+        "hi": "असतत एकसमान पाँच-अवस्था शून्य-आधारित समुच्चय {0, 1, 2, 3, 4} के लिए प्रसरण Var(X):"
+      },
+      "options": [
+        {
+          "en": "7/3",
+          "hi": "7/3"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        }
+      ]
+    },
+    {
+      "id": "maths-probability_Q231",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Variance Var(X) for discrete uniform even-integer quartet {2, 4, 6, 8}:",
+        "hi": "असतत एकसमान सम-पूर्णांक चतुष्टय {2, 4, 6, 8} के लिए प्रसरण Var(X):"
+      },
+      "options": [
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "16/3",
+          "hi": "16/3"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        }
+      ]
+    },
+    {
+      "id": "maths-probability_Q232",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Variance Var(X) for discrete uniform odd-integer quintet {1, 3, 5, 7, 9}:",
+        "hi": "असतत एकसमान विषम-पूर्णांक पंचक {1, 3, 5, 7, 9} के लिए प्रसरण Var(X):"
+      },
+      "options": [
+        {
+          "en": "9",
+          "hi": "9"
+        },
+        {
+          "en": "7",
+          "hi": "7"
+        },
+        {
+          "en": "25/3",
+          "hi": "25/3"
+        },
+        {
+          "en": "8",
+          "hi": "8"
+        }
+      ]
+    },
+    {
+      "id": "maths-probability_Q233",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Variance Var(X) for discrete uniform symmetric integer quintet {-2, -1, 0, 1, 2}:",
+        "hi": "असतत एकसमान सममित पूर्णांक पंचक {-2, -1, 0, 1, 2} के लिए प्रसरण Var(X):"
+      },
+      "options": [
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        },
+        {
+          "en": "7/3",
+          "hi": "7/3"
+        }
+      ]
+    },
+    {
+      "id": "maths-probability_Q234",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Variance Var(X) for discrete uniform decimal-scaled quartet {10, 20, 30, 40}:",
+        "hi": "असतत एकसमान दशमलव-मापित चतुष्टय {10, 20, 30, 40} के लिए प्रसरण Var(X):"
+      },
+      "options": [
+        {
+          "en": "376/3",
+          "hi": "376/3"
+        },
+        {
+          "en": "125",
+          "hi": "125"
+        },
+        {
+          "en": "126",
+          "hi": "126"
+        },
+        {
+          "en": "124",
+          "hi": "124"
+        }
+      ]
+    },
+    {
+      "id": "maths-probability_Q235",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Variance Var(X) for discrete uniform geometric-power quartet {1, 2, 4, 8}:",
+        "hi": "असतत एकसमान गुणोत्तर-घात चतुष्टय {1, 2, 4, 8} के लिए प्रसरण Var(X):"
+      },
+      "options": [
+        {
+          "en": "99/16",
+          "hi": "99/16"
+        },
+        {
+          "en": "361/48",
+          "hi": "361/48"
+        },
+        {
+          "en": "115/16",
+          "hi": "115/16"
+        },
+        {
+          "en": "131/16",
+          "hi": "131/16"
+        }
+      ]
+    },
+    {
+      "id": "maths-probability_Q236",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Variance Var(X) for discrete uniform triple-step quintet {0, 3, 6, 9, 12}:",
+        "hi": "असतत एकसमान त्रि-चरण पंचक {0, 3, 6, 9, 12} के लिए प्रसरण Var(X):"
+      },
+      "options": [
+        {
+          "en": "19",
+          "hi": "19"
+        },
+        {
+          "en": "17",
+          "hi": "17"
+        },
+        {
+          "en": "55/3",
+          "hi": "55/3"
+        },
+        {
+          "en": "18",
+          "hi": "18"
+        }
+      ]
+    },
+    {
+      "id": "maths-probability_Q237",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Variance Var(X) for discrete uniform signed arithmetic quartet {-3, 0, 3, 6}:",
+        "hi": "असतत एकसमान चिह्नित समांतर चतुष्टय {-3, 0, 3, 6} के लिए प्रसरण Var(X):"
+      },
+      "options": [
+        {
+          "en": "45/4",
+          "hi": "45/4"
+        },
+        {
+          "en": "49/4",
+          "hi": "49/4"
+        },
+        {
+          "en": "41/4",
+          "hi": "41/4"
+        },
+        {
+          "en": "139/12",
+          "hi": "139/12"
+        }
+      ]
+    },
+    {
+      "id": "maths-probability_Q238",
+      "difficulty": "Very Hard",
+      "topic": "Maths Probability",
+      "subtopic": "Analytical Problem Solving",
+      "question": {
+        "en": "In a cyclic quadrilateral inscribed in a circle (problem #2589), if α and β are roots of x² − 8x + 12 = 0, evaluate α² + β².",
+        "hi": "वृत्त में अंतर्निहित चक्रीय चतुर्भुज (प्रश्न #2589) में यदि α और β समीकरण x² − 8x + 12 = 0 के मूल हैं, तो α² + β² का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "40",
+          "hi": "40"
+        },
+        {
+          "en": "88",
+          "hi": "88"
+        },
+        {
+          "en": "64",
+          "hi": "64"
+        },
+        {
+          "en": "42",
+          "hi": "42"
+        }
+      ]
+    },
+    {
+      "id": "maths-probability_Q239",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Variance Var(X) for discrete uniform standard die support {1, 2, 3, 4, 5, 6}:",
+        "hi": "असतत एकसमान मानक पासा समुच्चय {1, 2, 3, 4, 5, 6} के लिए प्रसरण Var(X):"
+      },
+      "options": [
+        {
+          "en": "23/12",
+          "hi": "23/12"
+        },
+        {
+          "en": "13/4",
+          "hi": "13/4"
+        },
+        {
+          "en": "35/12",
+          "hi": "35/12"
+        },
+        {
+          "en": "47/12",
+          "hi": "47/12"
+        }
+      ]
+    },
+    {
+      "id": "maths-probability_Q240",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Variance Var(X) for discrete uniform perfect-square quartet {1, 4, 9, 16}:",
+        "hi": "असतत एकसमान पूर्ण-वर्ग चतुष्टय {1, 4, 9, 16} के लिए प्रसरण Var(X):"
+      },
+      "options": [
+        {
+          "en": "133/4",
+          "hi": "133/4"
+        },
+        {
+          "en": "125/4",
+          "hi": "125/4"
+        },
+        {
+          "en": "391/12",
+          "hi": "391/12"
+        },
+        {
+          "en": "129/4",
+          "hi": "129/4"
+        }
+      ]
+    },
+    {
+      "id": "maths-probability_Q241",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Tail probability P(X > 2) for discrete uniform four-state unit support {1, 2, 3, 4}:",
+        "hi": "असतत एकसमान चार-अवस्था इकाई समुच्चय {1, 2, 3, 4} के लिए पुच्छ प्रायिकता P(X > 2):"
+      },
+      "options": [
+        {
+          "en": "1/2",
+          "hi": "1/2"
+        },
+        {
+          "en": "3/2",
+          "hi": "3/2"
+        },
+        {
+          "en": "-1/2",
+          "hi": "-1/2"
+        },
+        {
+          "en": "5/6",
+          "hi": "5/6"
+        }
+      ]
+    },
+    {
+      "id": "maths-probability_Q242",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Tail probability P(X > 2) for discrete uniform five-state zero-based support {0, 1, 2, 3, 4}:",
+        "hi": "असतत एकसमान पाँच-अवस्था शून्य-आधारित समुच्चय {0, 1, 2, 3, 4} के लिए पुच्छ प्रायिकता P(X > 2):"
+      },
+      "options": [
+        {
+          "en": "11/15",
+          "hi": "11/15"
+        },
+        {
+          "en": "2/5",
+          "hi": "2/5"
+        },
+        {
+          "en": "7/5",
+          "hi": "7/5"
+        },
+        {
+          "en": "-3/5",
+          "hi": "-3/5"
+        }
+      ]
+    },
+    {
+      "id": "maths-probability_Q243",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Tail probability P(X > 2) for discrete uniform even-integer quartet {2, 4, 6, 8}:",
+        "hi": "असतत एकसमान सम-पूर्णांक चतुष्टय {2, 4, 6, 8} के लिए पुच्छ प्रायिकता P(X > 2):"
+      },
+      "options": [
+        {
+          "en": "-1/4",
+          "hi": "-1/4"
+        },
+        {
+          "en": "13/12",
+          "hi": "13/12"
+        },
+        {
+          "en": "3/4",
+          "hi": "3/4"
+        },
+        {
+          "en": "7/4",
+          "hi": "7/4"
+        }
+      ]
+    },
+    {
+      "id": "maths-probability_Q244",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Tail probability P(X > 2) for discrete uniform odd-integer quintet {1, 3, 5, 7, 9}:",
+        "hi": "असतत एकसमान विषम-पूर्णांक पंचक {1, 3, 5, 7, 9} के लिए पुच्छ प्रायिकता P(X > 2):"
+      },
+      "options": [
+        {
+          "en": "9/5",
+          "hi": "9/5"
+        },
+        {
+          "en": "-1/5",
+          "hi": "-1/5"
+        },
+        {
+          "en": "17/15",
+          "hi": "17/15"
+        },
+        {
+          "en": "4/5",
+          "hi": "4/5"
+        }
+      ]
+    },
+    {
+      "id": "maths-probability_Q245",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Tail probability P(X > 2) for discrete uniform symmetric integer quintet {-2, -1, 0, 1, 2}:",
+        "hi": "असतत एकसमान सममित पूर्णांक पंचक {-2, -1, 0, 1, 2} के लिए पुच्छ प्रायिकता P(X > 2):"
+      },
+      "options": [
+        {
+          "en": "0",
+          "hi": "0"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "1/3",
+          "hi": "1/3"
+        }
+      ]
+    },
+    {
+      "id": "maths-probability_Q246",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Tail probability P(X > 2) for discrete uniform decimal-scaled quartet {10, 20, 30, 40}:",
+        "hi": "असतत एकसमान दशमलव-मापित चतुष्टय {10, 20, 30, 40} के लिए पुच्छ प्रायिकता P(X > 2):"
+      },
+      "options": [
+        {
+          "en": "4/3",
+          "hi": "4/3"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "0",
+          "hi": "0"
+        }
+      ]
+    },
+    {
+      "id": "maths-probability_Q247",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Tail probability P(X > 2) for discrete uniform geometric-power quartet {1, 2, 4, 8}:",
+        "hi": "असतत एकसमान गुणोत्तर-घात चतुष्टय {1, 2, 4, 8} के लिए पुच्छ प्रायिकता P(X > 2):"
+      },
+      "options": [
+        {
+          "en": "-1/2",
+          "hi": "-1/2"
+        },
+        {
+          "en": "5/6",
+          "hi": "5/6"
+        },
+        {
+          "en": "1/2",
+          "hi": "1/2"
+        },
+        {
+          "en": "3/2",
+          "hi": "3/2"
+        }
+      ]
+    },
+    {
+      "id": "maths-probability_Q248",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Tail probability P(X > 2) for discrete uniform triple-step quintet {0, 3, 6, 9, 12}:",
+        "hi": "असतत एकसमान त्रि-चरण पंचक {0, 3, 6, 9, 12} के लिए पुच्छ प्रायिकता P(X > 2):"
+      },
+      "options": [
+        {
+          "en": "9/5",
+          "hi": "9/5"
+        },
+        {
+          "en": "-1/5",
+          "hi": "-1/5"
+        },
+        {
+          "en": "17/15",
+          "hi": "17/15"
+        },
+        {
+          "en": "4/5",
+          "hi": "4/5"
+        }
+      ]
+    },
+    {
+      "id": "maths-probability_Q249",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Tail probability P(X > 2) for discrete uniform signed arithmetic quartet {-3, 0, 3, 6}:",
+        "hi": "असतत एकसमान चिह्नित समांतर चतुष्टय {-3, 0, 3, 6} के लिए पुच्छ प्रायिकता P(X > 2):"
+      },
+      "options": [
+        {
+          "en": "1/2",
+          "hi": "1/2"
+        },
+        {
+          "en": "3/2",
+          "hi": "3/2"
+        },
+        {
+          "en": "-1/2",
+          "hi": "-1/2"
+        },
+        {
+          "en": "5/6",
+          "hi": "5/6"
+        }
+      ]
+    },
+    {
+      "id": "maths-probability_Q250",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Tail probability P(X > 2) for discrete uniform five-step quintet {5, 10, 15, 20, 25}:",
+        "hi": "असतत एकसमान पाँच-चरण पंचक {5, 10, 15, 20, 25} के लिए पुच्छ प्रायिकता P(X > 2):"
+      },
+      "options": [
+        {
+          "en": "4/3",
+          "hi": "4/3"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "0",
+          "hi": "0"
+        }
+      ]
+    },
+    {
+      "id": "maths-probability_Q251",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Tail probability P(X > 2) for discrete uniform standard die support {1, 2, 3, 4, 5, 6}:",
+        "hi": "असतत एकसमान मानक पासा समुच्चय {1, 2, 3, 4, 5, 6} के लिए पुच्छ प्रायिकता P(X > 2):"
+      },
+      "options": [
+        {
+          "en": "-1/3",
+          "hi": "-1/3"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        },
+        {
+          "en": "2/3",
+          "hi": "2/3"
+        },
+        {
+          "en": "5/3",
+          "hi": "5/3"
+        }
+      ]
+    },
+    {
+      "id": "maths-probability_Q252",
+      "difficulty": "Hard",
+      "topic": "Maths Probability",
+      "subtopic": "Analytical Problem Solving",
+      "question": {
+        "en": "For a definite integral with King's symmetry property (matrix #2590), compute the determinant det([[10, 6], [1, 14]]).",
+        "hi": "किंग सममिति गुणधर्म वाले निश्चित समाकलन (आव्यूह #2590) के लिए सारणिक det([[10, 6], [1, 14]]) का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "132",
+          "hi": "132"
+        },
+        {
+          "en": "134",
+          "hi": "134"
+        },
+        {
+          "en": "146",
+          "hi": "146"
+        },
+        {
+          "en": "137",
+          "hi": "137"
+        }
+      ]
+    },
+    {
+      "id": "maths-probability_Q253",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Cumulative P(X ≤ 4) for discrete uniform four-state unit support {1, 2, 3, 4}:",
+        "hi": "असतत एकसमान चार-अवस्था इकाई समुच्चय {1, 2, 3, 4} के लिए संचयी P(X ≤ 4):"
+      },
+      "options": [
+        {
+          "en": "1",
+          "hi": "1"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "0",
+          "hi": "0"
+        },
+        {
+          "en": "4/3",
+          "hi": "4/3"
+        }
+      ]
+    },
+    {
+      "id": "maths-probability_Q254",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Cumulative P(X ≤ 4) for discrete uniform five-state zero-based support {0, 1, 2, 3, 4}:",
+        "hi": "असतत एकसमान पाँच-अवस्था शून्य-आधारित समुच्चय {0, 1, 2, 3, 4} के लिए संचयी P(X ≤ 4):"
+      },
+      "options": [
+        {
+          "en": "4/3",
+          "hi": "4/3"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "0",
+          "hi": "0"
+        }
+      ]
+    },
+    {
+      "id": "maths-probability_Q255",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Cumulative P(X ≤ 4) for discrete uniform even-integer quartet {2, 4, 6, 8}:",
+        "hi": "असतत एकसमान सम-पूर्णांक चतुष्टय {2, 4, 6, 8} के लिए संचयी P(X ≤ 4):"
+      },
+      "options": [
+        {
+          "en": "-1/2",
+          "hi": "-1/2"
+        },
+        {
+          "en": "5/6",
+          "hi": "5/6"
+        },
+        {
+          "en": "1/2",
+          "hi": "1/2"
+        },
+        {
+          "en": "3/2",
+          "hi": "3/2"
+        }
+      ]
+    },
+    {
+      "id": "maths-probability_Q256",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Cumulative P(X ≤ 4) for discrete uniform odd-integer quintet {1, 3, 5, 7, 9}:",
+        "hi": "असतत एकसमान विषम-पूर्णांक पंचक {1, 3, 5, 7, 9} के लिए संचयी P(X ≤ 4):"
+      },
+      "options": [
+        {
+          "en": "7/5",
+          "hi": "7/5"
+        },
+        {
+          "en": "-3/5",
+          "hi": "-3/5"
+        },
+        {
+          "en": "11/15",
+          "hi": "11/15"
+        },
+        {
+          "en": "2/5",
+          "hi": "2/5"
+        }
+      ]
+    },
+    {
+      "id": "maths-probability_Q257",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Cumulative P(X ≤ 4) for discrete uniform symmetric integer quintet {-2, -1, 0, 1, 2}:",
+        "hi": "असतत एकसमान सममित पूर्णांक पंचक {-2, -1, 0, 1, 2} के लिए संचयी P(X ≤ 4):"
+      },
+      "options": [
+        {
+          "en": "1",
+          "hi": "1"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "0",
+          "hi": "0"
+        },
+        {
+          "en": "4/3",
+          "hi": "4/3"
+        }
+      ]
+    },
+    {
+      "id": "maths-probability_Q258",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Cumulative P(X ≤ 4) for discrete uniform decimal-scaled quartet {10, 20, 30, 40}:",
+        "hi": "असतत एकसमान दशमलव-मापित चतुष्टय {10, 20, 30, 40} के लिए संचयी P(X ≤ 4):"
+      },
+      "options": [
+        {
+          "en": "1/3",
+          "hi": "1/3"
+        },
+        {
+          "en": "0",
+          "hi": "0"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        }
+      ]
+    },
+    {
+      "id": "maths-probability_Q259",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Cumulative P(X ≤ 4) for discrete uniform geometric-power quartet {1, 2, 4, 8}:",
+        "hi": "असतत एकसमान गुणोत्तर-घात चतुष्टय {1, 2, 4, 8} के लिए संचयी P(X ≤ 4):"
+      },
+      "options": [
+        {
+          "en": "-1/4",
+          "hi": "-1/4"
+        },
+        {
+          "en": "13/12",
+          "hi": "13/12"
+        },
+        {
+          "en": "3/4",
+          "hi": "3/4"
+        },
+        {
+          "en": "7/4",
+          "hi": "7/4"
+        }
+      ]
+    },
+    {
+      "id": "maths-probability_Q260",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Cumulative P(X ≤ 4) for discrete uniform triple-step quintet {0, 3, 6, 9, 12}:",
+        "hi": "असतत एकसमान त्रि-चरण पंचक {0, 3, 6, 9, 12} के लिए संचयी P(X ≤ 4):"
+      },
+      "options": [
+        {
+          "en": "7/5",
+          "hi": "7/5"
+        },
+        {
+          "en": "-3/5",
+          "hi": "-3/5"
+        },
+        {
+          "en": "11/15",
+          "hi": "11/15"
+        },
+        {
+          "en": "2/5",
+          "hi": "2/5"
+        }
+      ]
+    },
+    {
+      "id": "maths-probability_Q261",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Cumulative P(X ≤ 4) for discrete uniform signed arithmetic quartet {-3, 0, 3, 6}:",
+        "hi": "असतत एकसमान चिह्नित समांतर चतुष्टय {-3, 0, 3, 6} के लिए संचयी P(X ≤ 4):"
+      },
+      "options": [
+        {
+          "en": "3/4",
+          "hi": "3/4"
+        },
+        {
+          "en": "7/4",
+          "hi": "7/4"
+        },
+        {
+          "en": "-1/4",
+          "hi": "-1/4"
+        },
+        {
+          "en": "13/12",
+          "hi": "13/12"
+        }
+      ]
+    },
+    {
+      "id": "maths-probability_Q262",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Cumulative P(X ≤ 4) for discrete uniform five-step quintet {5, 10, 15, 20, 25}:",
+        "hi": "असतत एकसमान पाँच-चरण पंचक {5, 10, 15, 20, 25} के लिए संचयी P(X ≤ 4):"
+      },
+      "options": [
+        {
+          "en": "1/3",
+          "hi": "1/3"
+        },
+        {
+          "en": "0",
+          "hi": "0"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        }
+      ]
+    },
+    {
+      "id": "maths-probability_Q263",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Cumulative P(X ≤ 4) for discrete uniform standard die support {1, 2, 3, 4, 5, 6}:",
+        "hi": "असतत एकसमान मानक पासा समुच्चय {1, 2, 3, 4, 5, 6} के लिए संचयी P(X ≤ 4):"
+      },
+      "options": [
+        {
+          "en": "-1/3",
+          "hi": "-1/3"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        },
+        {
+          "en": "2/3",
+          "hi": "2/3"
+        },
+        {
+          "en": "5/3",
+          "hi": "5/3"
+        }
+      ]
+    },
+    {
+      "id": "maths-probability_Q264",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Cumulative P(X ≤ 4) for discrete uniform perfect-square quartet {1, 4, 9, 16}:",
+        "hi": "असतत एकसमान पूर्ण-वर्ग चतुष्टय {1, 4, 9, 16} के लिए संचयी P(X ≤ 4):"
+      },
+      "options": [
+        {
+          "en": "3/2",
+          "hi": "3/2"
+        },
+        {
+          "en": "-1/2",
+          "hi": "-1/2"
+        },
+        {
+          "en": "5/6",
+          "hi": "5/6"
+        },
+        {
+          "en": "1/2",
+          "hi": "1/2"
+        }
+      ]
+    },
+    {
+      "id": "maths-probability_Q265",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Parity P(X is even) for discrete uniform four-state unit support {1, 2, 3, 4}:",
+        "hi": "असतत एकसमान चार-अवस्था इकाई समुच्चय {1, 2, 3, 4} के लिए समता P(X सम है):"
+      },
+      "options": [
+        {
+          "en": "1/2",
+          "hi": "1/2"
+        },
+        {
+          "en": "3/2",
+          "hi": "3/2"
+        },
+        {
+          "en": "-1/2",
+          "hi": "-1/2"
+        },
+        {
+          "en": "5/6",
+          "hi": "5/6"
+        }
+      ]
+    },
+    {
+      "id": "maths-probability_Q266",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Parity P(X is even) for discrete uniform five-state zero-based support {0, 1, 2, 3, 4}:",
+        "hi": "असतत एकसमान पाँच-अवस्था शून्य-आधारित समुच्चय {0, 1, 2, 3, 4} के लिए समता P(X सम है):"
+      },
+      "options": [
+        {
+          "en": "14/15",
+          "hi": "14/15"
+        },
+        {
+          "en": "3/5",
+          "hi": "3/5"
+        },
+        {
+          "en": "8/5",
+          "hi": "8/5"
+        },
+        {
+          "en": "-2/5",
+          "hi": "-2/5"
+        }
+      ]
+    },
+    {
+      "id": "maths-probability_Q267",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Parity P(X is even) for discrete uniform even-integer quartet {2, 4, 6, 8}:",
+        "hi": "असतत एकसमान सम-पूर्णांक चतुष्टय {2, 4, 6, 8} के लिए समता P(X सम है):"
+      },
+      "options": [
+        {
+          "en": "0",
+          "hi": "0"
+        },
+        {
+          "en": "4/3",
+          "hi": "4/3"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        }
+      ]
+    },
+    {
+      "id": "maths-probability_Q268",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Parity P(X is even) for discrete uniform odd-integer quintet {1, 3, 5, 7, 9}:",
+        "hi": "असतत एकसमान विषम-पूर्णांक पंचक {1, 3, 5, 7, 9} के लिए समता P(X सम है):"
+      },
+      "options": [
+        {
+          "en": "1",
+          "hi": "1"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "1/3",
+          "hi": "1/3"
+        },
+        {
+          "en": "0",
+          "hi": "0"
+        }
+      ]
+    },
+    {
+      "id": "maths-probability_Q269",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Parity P(X is even) for discrete uniform decimal-scaled quartet {10, 20, 30, 40}:",
+        "hi": "असतत एकसमान दशमलव-मापित चतुष्टय {10, 20, 30, 40} के लिए समता P(X सम है):"
+      },
+      "options": [
+        {
+          "en": "1",
+          "hi": "1"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "0",
+          "hi": "0"
+        },
+        {
+          "en": "4/3",
+          "hi": "4/3"
+        }
+      ]
+    },
+    {
+      "id": "maths-probability_Q270",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Parity P(X is even) for discrete uniform geometric-power quartet {1, 2, 4, 8}:",
+        "hi": "असतत एकसमान गुणोत्तर-घात चतुष्टय {1, 2, 4, 8} के लिए समता P(X सम है):"
+      },
+      "options": [
+        {
+          "en": "13/12",
+          "hi": "13/12"
+        },
+        {
+          "en": "3/4",
+          "hi": "3/4"
+        },
+        {
+          "en": "7/4",
+          "hi": "7/4"
+        },
+        {
+          "en": "-1/4",
+          "hi": "-1/4"
+        }
+      ]
+    },
+    {
+      "id": "maths-probability_Q271",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Parity P(X is even) for discrete uniform triple-step quintet {0, 3, 6, 9, 12}:",
+        "hi": "असतत एकसमान त्रि-चरण पंचक {0, 3, 6, 9, 12} के लिए समता P(X सम है):"
+      },
+      "options": [
+        {
+          "en": "-2/5",
+          "hi": "-2/5"
+        },
+        {
+          "en": "14/15",
+          "hi": "14/15"
+        },
+        {
+          "en": "3/5",
+          "hi": "3/5"
+        },
+        {
+          "en": "8/5",
+          "hi": "8/5"
+        }
+      ]
+    },
+    {
+      "id": "maths-probability_Q272",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Parity P(X is even) for discrete uniform signed arithmetic quartet {-3, 0, 3, 6}:",
+        "hi": "असतत एकसमान चिह्नित समांतर चतुष्टय {-3, 0, 3, 6} के लिए समता P(X सम है):"
+      },
+      "options": [
+        {
+          "en": "3/2",
+          "hi": "3/2"
+        },
+        {
+          "en": "-1/2",
+          "hi": "-1/2"
+        },
+        {
+          "en": "5/6",
+          "hi": "5/6"
+        },
+        {
+          "en": "1/2",
+          "hi": "1/2"
+        }
+      ]
+    },
+    {
+      "id": "maths-probability_Q273",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Parity P(X is even) for discrete uniform standard die support {1, 2, 3, 4, 5, 6}:",
+        "hi": "असतत एकसमान मानक पासा समुच्चय {1, 2, 3, 4, 5, 6} के लिए समता P(X सम है):"
+      },
+      "options": [
+        {
+          "en": "1/2",
+          "hi": "1/2"
+        },
+        {
+          "en": "3/2",
+          "hi": "3/2"
+        },
+        {
+          "en": "-1/2",
+          "hi": "-1/2"
+        },
+        {
+          "en": "5/6",
+          "hi": "5/6"
+        }
+      ]
+    },
+    {
+      "id": "maths-probability_Q274",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Parity P(X is even) for discrete uniform perfect-square quartet {1, 4, 9, 16}:",
+        "hi": "असतत एकसमान पूर्ण-वर्ग चतुष्टय {1, 4, 9, 16} के लिए समता P(X सम है):"
+      },
+      "options": [
+        {
+          "en": "5/6",
+          "hi": "5/6"
+        },
+        {
+          "en": "1/2",
+          "hi": "1/2"
+        },
+        {
+          "en": "3/2",
+          "hi": "3/2"
+        },
+        {
+          "en": "-1/2",
+          "hi": "-1/2"
+        }
+      ]
+    },
+    {
+      "id": "maths-probability_Q275",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Positivity P(X > 0) for discrete uniform four-state unit support {1, 2, 3, 4}:",
+        "hi": "असतत एकसमान चार-अवस्था इकाई समुच्चय {1, 2, 3, 4} के लिए धनात्मकता P(X > 0):"
+      },
+      "options": [
+        {
+          "en": "0",
+          "hi": "0"
+        },
+        {
+          "en": "4/3",
+          "hi": "4/3"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        }
+      ]
+    },
+    {
+      "id": "maths-probability_Q276",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Positivity P(X > 0) for discrete uniform even-integer quartet {2, 4, 6, 8}:",
+        "hi": "असतत एकसमान सम-पूर्णांक चतुष्टय {2, 4, 6, 8} के लिए धनात्मकता P(X > 0):"
+      },
+      "options": [
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "0",
+          "hi": "0"
+        },
+        {
+          "en": "4/3",
+          "hi": "4/3"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        }
+      ]
+    },
+    {
+      "id": "maths-probability_Q277",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Positivity P(X > 0) for discrete uniform odd-integer quintet {1, 3, 5, 7, 9}:",
+        "hi": "असतत एकसमान विषम-पूर्णांक पंचक {1, 3, 5, 7, 9} के लिए धनात्मकता P(X > 0):"
+      },
+      "options": [
+        {
+          "en": "1",
+          "hi": "1"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "0",
+          "hi": "0"
+        },
+        {
+          "en": "4/3",
+          "hi": "4/3"
+        }
+      ]
+    },
+    {
+      "id": "maths-probability_Q278",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Positivity P(X > 0) for discrete uniform symmetric integer quintet {-2, -1, 0, 1, 2}:",
+        "hi": "असतत एकसमान सममित पूर्णांक पंचक {-2, -1, 0, 1, 2} के लिए धनात्मकता P(X > 0):"
+      },
+      "options": [
+        {
+          "en": "11/15",
+          "hi": "11/15"
+        },
+        {
+          "en": "2/5",
+          "hi": "2/5"
+        },
+        {
+          "en": "7/5",
+          "hi": "7/5"
+        },
+        {
+          "en": "-3/5",
+          "hi": "-3/5"
+        }
+      ]
+    },
+    {
+      "id": "maths-probability_Q279",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Positivity P(X > 0) for discrete uniform decimal-scaled quartet {10, 20, 30, 40}:",
+        "hi": "असतत एकसमान दशमलव-मापित चतुष्टय {10, 20, 30, 40} के लिए धनात्मकता P(X > 0):"
+      },
+      "options": [
+        {
+          "en": "0",
+          "hi": "0"
+        },
+        {
+          "en": "4/3",
+          "hi": "4/3"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        }
+      ]
+    },
+    {
+      "id": "maths-probability_Q280",
+      "difficulty": "Very Hard",
+      "topic": "Maths Probability",
+      "subtopic": "Analytical Problem Solving",
+      "question": {
+        "en": "Using a strictly increasing real-valued polynomial (calculus #2591), evaluate the definite integral ∫₀^7 (3x² + 16x) dx.",
+        "hi": "निरंतर वर्धमान वास्तविक बहुपद (कलन #2591) का उपयोग करते हुए निश्चित समाकलन ∫₀^7 (3x² + 16x) dx का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "727",
+          "hi": "727"
+        },
+        {
+          "en": "259",
+          "hi": "259"
+        },
+        {
+          "en": "735",
+          "hi": "735"
+        },
+        {
+          "en": "742",
+          "hi": "742"
+        }
+      ]
+    },
+    {
+      "id": "maths-probability_Q281",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Positivity P(X > 0) for discrete uniform triple-step quintet {0, 3, 6, 9, 12}:",
+        "hi": "असतत एकसमान त्रि-चरण पंचक {0, 3, 6, 9, 12} के लिए धनात्मकता P(X > 0):"
+      },
+      "options": [
+        {
+          "en": "4/5",
+          "hi": "4/5"
+        },
+        {
+          "en": "9/5",
+          "hi": "9/5"
+        },
+        {
+          "en": "-1/5",
+          "hi": "-1/5"
+        },
+        {
+          "en": "17/15",
+          "hi": "17/15"
+        }
+      ]
+    },
+    {
+      "id": "maths-probability_Q282",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Positivity P(X > 0) for discrete uniform signed arithmetic quartet {-3, 0, 3, 6}:",
+        "hi": "असतत एकसमान चिह्नित समांतर चतुष्टय {-3, 0, 3, 6} के लिए धनात्मकता P(X > 0):"
+      },
+      "options": [
+        {
+          "en": "5/6",
+          "hi": "5/6"
+        },
+        {
+          "en": "1/2",
+          "hi": "1/2"
+        },
+        {
+          "en": "3/2",
+          "hi": "3/2"
+        },
+        {
+          "en": "-1/2",
+          "hi": "-1/2"
+        }
+      ]
+    },
+    {
+      "id": "maths-probability_Q283",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Positivity P(X > 0) for discrete uniform five-step quintet {5, 10, 15, 20, 25}:",
+        "hi": "असतत एकसमान पाँच-चरण पंचक {5, 10, 15, 20, 25} के लिए धनात्मकता P(X > 0):"
+      },
+      "options": [
+        {
+          "en": "0",
+          "hi": "0"
+        },
+        {
+          "en": "4/3",
+          "hi": "4/3"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        }
+      ]
+    },
+    {
+      "id": "maths-probability_Q284",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Positivity P(X > 0) for discrete uniform standard die support {1, 2, 3, 4, 5, 6}:",
+        "hi": "असतत एकसमान मानक पासा समुच्चय {1, 2, 3, 4, 5, 6} के लिए धनात्मकता P(X > 0):"
+      },
+      "options": [
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "0",
+          "hi": "0"
+        },
+        {
+          "en": "4/3",
+          "hi": "4/3"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        }
+      ]
+    },
+    {
+      "id": "maths-probability_Q285",
+      "difficulty": "Hard",
+      "topic": "Maths Probability",
+      "subtopic": "Analytical Problem Solving",
+      "question": {
+        "en": "In a symmetric non-singular square matrix (counting #2592), find the value of C(13, 2) + 12.",
+        "hi": "सममित व्युत्क्रमणीय वर्ग आव्यूह (गणना #2592) में C(13, 2) + 12 का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "168",
+          "hi": "168"
+        },
+        {
+          "en": "94",
+          "hi": "94"
+        },
+        {
+          "en": "87",
+          "hi": "87"
+        },
+        {
+          "en": "90",
+          "hi": "90"
+        }
+      ]
+    },
+    {
+      "id": "maths-probability_Q286",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Affine mean E[2X + 1] for discrete uniform four-state unit support {1, 2, 3, 4}:",
+        "hi": "असतत एकसमान चार-अवस्था इकाई समुच्चय {1, 2, 3, 4} के लिए रैखिक माध्य E[2X + 1]:"
+      },
+      "options": [
+        {
+          "en": "19/3",
+          "hi": "19/3"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "7",
+          "hi": "7"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        }
+      ]
+    },
+    {
+      "id": "maths-probability_Q287",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Affine mean E[2X + 1] for discrete uniform five-state zero-based support {0, 1, 2, 3, 4}:",
+        "hi": "असतत एकसमान पाँच-अवस्था शून्य-आधारित समुच्चय {0, 1, 2, 3, 4} के लिए रैखिक माध्य E[2X + 1]:"
+      },
+      "options": [
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "16/3",
+          "hi": "16/3"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        }
+      ]
+    },
+    {
+      "id": "maths-probability_Q288",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Affine mean E[2X + 1] for discrete uniform even-integer quartet {2, 4, 6, 8}:",
+        "hi": "असतत एकसमान सम-पूर्णांक चतुष्टय {2, 4, 6, 8} के लिए रैखिक माध्य E[2X + 1]:"
+      },
+      "options": [
+        {
+          "en": "12",
+          "hi": "12"
+        },
+        {
+          "en": "10",
+          "hi": "10"
+        },
+        {
+          "en": "34/3",
+          "hi": "34/3"
+        },
+        {
+          "en": "11",
+          "hi": "11"
+        }
+      ]
+    },
+    {
+      "id": "maths-probability_Q289",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Affine mean E[2X + 1] for discrete uniform odd-integer quintet {1, 3, 5, 7, 9}:",
+        "hi": "असतत एकसमान विषम-पूर्णांक पंचक {1, 3, 5, 7, 9} के लिए रैखिक माध्य E[2X + 1]:"
+      },
+      "options": [
+        {
+          "en": "11",
+          "hi": "11"
+        },
+        {
+          "en": "12",
+          "hi": "12"
+        },
+        {
+          "en": "10",
+          "hi": "10"
+        },
+        {
+          "en": "34/3",
+          "hi": "34/3"
+        }
+      ]
+    },
+    {
+      "id": "maths-probability_Q290",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Affine mean E[2X + 1] for discrete uniform symmetric integer quintet {-2, -1, 0, 1, 2}:",
+        "hi": "असतत एकसमान सममित पूर्णांक पंचक {-2, -1, 0, 1, 2} के लिए रैखिक माध्य E[2X + 1]:"
+      },
+      "options": [
+        {
+          "en": "4/3",
+          "hi": "4/3"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "0",
+          "hi": "0"
+        }
+      ]
+    },
+    {
+      "id": "maths-probability_Q291",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Affine mean E[2X + 1] for discrete uniform decimal-scaled quartet {10, 20, 30, 40}:",
+        "hi": "असतत एकसमान दशमलव-मापित चतुष्टय {10, 20, 30, 40} के लिए रैखिक माध्य E[2X + 1]:"
+      },
+      "options": [
+        {
+          "en": "50",
+          "hi": "50"
+        },
+        {
+          "en": "154/3",
+          "hi": "154/3"
+        },
+        {
+          "en": "51",
+          "hi": "51"
+        },
+        {
+          "en": "52",
+          "hi": "52"
+        }
+      ]
+    },
+    {
+      "id": "maths-probability_Q292",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Affine mean E[2X + 1] for discrete uniform geometric-power quartet {1, 2, 4, 8}:",
+        "hi": "असतत एकसमान गुणोत्तर-घात चतुष्टय {1, 2, 4, 8} के लिए रैखिक माध्य E[2X + 1]:"
+      },
+      "options": [
+        {
+          "en": "19/2",
+          "hi": "19/2"
+        },
+        {
+          "en": "15/2",
+          "hi": "15/2"
+        },
+        {
+          "en": "53/6",
+          "hi": "53/6"
+        },
+        {
+          "en": "17/2",
+          "hi": "17/2"
+        }
+      ]
+    },
+    {
+      "id": "maths-probability_Q293",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Affine mean E[2X + 1] for discrete uniform triple-step quintet {0, 3, 6, 9, 12}:",
+        "hi": "असतत एकसमान त्रि-चरण पंचक {0, 3, 6, 9, 12} के लिए रैखिक माध्य E[2X + 1]:"
+      },
+      "options": [
+        {
+          "en": "13",
+          "hi": "13"
+        },
+        {
+          "en": "14",
+          "hi": "14"
+        },
+        {
+          "en": "12",
+          "hi": "12"
+        },
+        {
+          "en": "40/3",
+          "hi": "40/3"
+        }
+      ]
+    },
+    {
+      "id": "maths-probability_Q294",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Affine mean E[2X + 1] for discrete uniform signed arithmetic quartet {-3, 0, 3, 6}:",
+        "hi": "असतत एकसमान चिह्नित समांतर चतुष्टय {-3, 0, 3, 6} के लिए रैखिक माध्य E[2X + 1]:"
+      },
+      "options": [
+        {
+          "en": "13/3",
+          "hi": "13/3"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        }
+      ]
+    },
+    {
+      "id": "maths-probability_Q295",
+      "difficulty": "Very Hard",
+      "topic": "Maths Probability",
+      "subtopic": "Analytical Problem Solving",
+      "question": {
+        "en": "In an ellipse with rational eccentricity (problem #2593), if α and β are roots of x² − 12x + 12 = 0, evaluate α² + β².",
+        "hi": "परिमेय उत्केंद्रता वाले दीर्घवृत्त (प्रश्न #2593) में यदि α और β समीकरण x² − 12x + 12 = 0 के मूल हैं, तो α² + β² का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "120",
+          "hi": "120"
+        },
+        {
+          "en": "168",
+          "hi": "168"
+        },
+        {
+          "en": "144",
+          "hi": "144"
+        },
+        {
+          "en": "122",
+          "hi": "122"
+        }
+      ]
+    },
+    {
+      "id": "maths-probability_Q296",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Affine mean E[2X + 1] for discrete uniform standard die support {1, 2, 3, 4, 5, 6}:",
+        "hi": "असतत एकसमान मानक पासा समुच्चय {1, 2, 3, 4, 5, 6} के लिए रैखिक माध्य E[2X + 1]:"
+      },
+      "options": [
+        {
+          "en": "9",
+          "hi": "9"
+        },
+        {
+          "en": "7",
+          "hi": "7"
+        },
+        {
+          "en": "25/3",
+          "hi": "25/3"
+        },
+        {
+          "en": "8",
+          "hi": "8"
+        }
+      ]
+    },
+    {
+      "id": "maths-probability_Q297",
+      "difficulty": "Hard",
+      "topic": "Maths Probability",
+      "subtopic": "Analytical Problem Solving",
+      "question": {
+        "en": "For a differential equation with integrating factor (matrix #2594), compute the determinant det([[14, 6], [1, 14]]).",
+        "hi": "समाकलन गुणांक वाले अवकल समीकरण (आव्यूह #2594) के लिए सारणिक det([[14, 6], [1, 14]]) का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "188",
+          "hi": "188"
+        },
+        {
+          "en": "190",
+          "hi": "190"
+        },
+        {
+          "en": "202",
+          "hi": "202"
+        },
+        {
+          "en": "193",
+          "hi": "193"
+        }
+      ]
+    },
+    {
+      "id": "maths-probability_Q298",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Third moment E[X^3] for discrete uniform even-integer quartet {2, 4, 6, 8}:",
+        "hi": "असतत एकसमान सम-पूर्णांक चतुष्टय {2, 4, 6, 8} के लिए तृतीय आघूर्ण E[X^3]:"
+      },
+      "options": [
+        {
+          "en": "601/3",
+          "hi": "601/3"
+        },
+        {
+          "en": "200",
+          "hi": "200"
+        },
+        {
+          "en": "201",
+          "hi": "201"
+        },
+        {
+          "en": "199",
+          "hi": "199"
+        }
+      ]
+    },
+    {
+      "id": "maths-probability_Q299",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Third moment E[X^3] for discrete uniform odd-integer quintet {1, 3, 5, 7, 9}:",
+        "hi": "असतत एकसमान विषम-पूर्णांक पंचक {1, 3, 5, 7, 9} के लिए तृतीय आघूर्ण E[X^3]:"
+      },
+      "options": [
+        {
+          "en": "244",
+          "hi": "244"
+        },
+        {
+          "en": "736/3",
+          "hi": "736/3"
+        },
+        {
+          "en": "245",
+          "hi": "245"
+        },
+        {
+          "en": "246",
+          "hi": "246"
+        }
+      ]
+    },
+    {
+      "id": "maths-probability_Q300",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Third moment E[X^3] for discrete uniform symmetric integer quintet {-2, -1, 0, 1, 2}:",
+        "hi": "असतत एकसमान सममित पूर्णांक पंचक {-2, -1, 0, 1, 2} के लिए तृतीय आघूर्ण E[X^3]:"
+      },
+      "options": [
+        {
+          "en": "1",
+          "hi": "1"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "1/3",
+          "hi": "1/3"
+        },
+        {
+          "en": "0",
+          "hi": "0"
+        }
+      ]
+    }
+  ],
+  "answerKeys": {
+    "maths-probability_Q001": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Out of 36 equally likely outcomes, counting favorable pairs gives 5/12.",
+        "hi": "कुल 36 समसंभावी परिणामों में से अनुकूल परिणाम गिनने पर प्रायिकता 5/12 प्राप्त होती है।"
+      },
+      "steps": {
+        "en": [
+          "List all sums from 2 to 12 with their frequencies.",
+          "Probability = 5/12."
+        ],
+        "hi": [
+          "अनुकूल युग्म गिनें।",
+          "प्रायिकता = 5/12।"
+        ]
+      }
+    },
+    "maths-probability_Q002": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "A leap year has 52 weeks + 2 extra days (2/7 chance); a non-leap year has 52 weeks + 1 extra day (1/7 chance).",
+        "hi": "लीप वर्ष में 52 सप्ताह + 2 अतिरिक्त दिन (2/7) और सामान्य वर्ष में 1 अतिरिक्त दिन (1/7) होता है।"
+      },
+      "steps": {
+        "en": [
+          "Divide 366 or 365 by 7 to find remaining days.",
+          "Probability = 2/7."
+        ],
+        "hi": [
+          "शेष दिनों की संख्या निकालें।",
+          "प्रायिकता = 2/7।"
+        ]
+      }
+    },
+    "maths-probability_Q003": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "C(4,2)/16 = 6/16 = 3/8.",
+        "hi": "गणना के अनुसार: C(4,2)/16 = 6/16 = 3/8."
+      },
+      "steps": {
+        "en": [
+          "C(4,2)/16 = 6/16 = 3/8."
+        ],
+        "hi": [
+          "गणना के अनुसार: C(4,2)/16 = 6/16 = 3/8."
+        ]
+      }
+    },
+    "maths-probability_Q004": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "[C(5,4)+C(5,5)]/32 = 6/32 = 3/16.",
+        "hi": "गणना के अनुसार: [C(5,4)+C(5,5)]/32 = 6/32 = 3/16."
+      },
+      "steps": {
+        "en": [
+          "[C(5,4)+C(5,5)]/32 = 6/32 = 3/16."
+        ],
+        "hi": [
+          "गणना के अनुसार: [C(5,4)+C(5,5)]/32 = 6/32 = 3/16."
+        ]
+      }
+    },
+    "maths-probability_Q005": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "C(3,2)·(2/3)^2·(1/3) = 4/9.",
+        "hi": "गणना के अनुसार: C(3,2)·(2/3)^2·(1/3) = 4/9."
+      },
+      "steps": {
+        "en": [
+          "C(3,2)·(2/3)^2·(1/3) = 4/9."
+        ],
+        "hi": [
+          "गणना के अनुसार: C(3,2)·(2/3)^2·(1/3) = 4/9."
+        ]
+      }
+    },
+    "maths-probability_Q006": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "5 out of 8 outcomes avoid consecutive heads: 5/8.",
+        "hi": "गणना के अनुसार: 5 out of 8 outcomes avoid consecutive heads: 5/8."
+      },
+      "steps": {
+        "en": [
+          "5 out of 8 outcomes avoid consecutive heads: 5/8."
+        ],
+        "hi": [
+          "गणना के अनुसार: 5 out of 8 outcomes avoid consecutive heads: 5/8."
+        ]
+      }
+    },
+    "maths-probability_Q007": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "5 pairs sum to 8 out of 36, giving 5/36.",
+        "hi": "गणना के अनुसार: 5 pairs sum to 8 out of 36, giving 5/36."
+      },
+      "steps": {
+        "en": [
+          "5 pairs sum to 8 out of 36, giving 5/36."
+        ],
+        "hi": [
+          "गणना के अनुसार: 5 pairs sum to 8 out of 36, giving 5/36."
+        ]
+      }
+    },
+    "maths-probability_Q008": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "15 out of 36 pairs have 6 | ab, giving 5/12.",
+        "hi": "गणना के अनुसार: 15 out of 36 pairs have 6 | ab, giving 5/12."
+      },
+      "steps": {
+        "en": [
+          "15 out of 36 pairs have 6 | ab, giving 5/12."
+        ],
+        "hi": [
+          "गणना के अनुसार: 15 out of 36 pairs have 6 | ab, giving 5/12."
+        ]
+      }
+    },
+    "maths-probability_Q009": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "4 out of 30 distinct-face pairs sum to 6, giving 2/15.",
+        "hi": "गणना के अनुसार: 4 out of 30 distinct-face pairs sum to 6, giving 2/15."
+      },
+      "steps": {
+        "en": [
+          "4 out of 30 distinct-face pairs sum to 6, giving 2/15."
+        ],
+        "hi": [
+          "गणना के अनुसार: 4 out of 30 distinct-face pairs sum to 6, giving 2/15."
+        ]
+      }
+    },
+    "maths-probability_Q010": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "4^2 - 3^2 = 7 pairs have max = 4, giving 7/36.",
+        "hi": "गणना के अनुसार: 4^2 - 3^2 = 7 pairs have max = 4, giving 7/36."
+      },
+      "steps": {
+        "en": [
+          "4^2 - 3^2 = 7 pairs have max = 4, giving 7/36."
+        ],
+        "hi": [
+          "गणना के अनुसार: 4^2 - 3^2 = 7 pairs have max = 4, giving 7/36."
+        ]
+      }
+    },
+    "maths-probability_Q011": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "8 out of 36 pairs satisfy |a-b|=2, giving 2/9.",
+        "hi": "गणना के अनुसार: 8 out of 36 pairs satisfy |a-b|=2, giving 2/9."
+      },
+      "steps": {
+        "en": [
+          "8 out of 36 pairs satisfy |a-b|=2, giving 2/9."
+        ],
+        "hi": [
+          "गणना के अनुसार: 8 out of 36 pairs satisfy |a-b|=2, giving 2/9."
+        ]
+      }
+    },
+    "maths-probability_Q012": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "C(4,2)=6 triples sum to 5 out of 216, giving 1/36.",
+        "hi": "गणना के अनुसार: C(4,2)=6 triples sum to 5 out of 216, giving 1/36."
+      },
+      "steps": {
+        "en": [
+          "C(4,2)=6 triples sum to 5 out of 216, giving 1/36."
+        ],
+        "hi": [
+          "गणना के अनुसार: C(4,2)=6 triples sum to 5 out of 216, giving 1/36."
+        ]
+      }
+    },
+    "maths-probability_Q013": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "5·4 / C(9,2) = 20/36 = 5/9.",
+        "hi": "गणना के अनुसार: 5·4 / C(9,2) = 20/36 = 5/9."
+      },
+      "steps": {
+        "en": [
+          "5·4 / C(9,2) = 20/36 = 5/9."
+        ],
+        "hi": [
+          "गणना के अनुसार: 5·4 / C(9,2) = 20/36 = 5/9."
+        ]
+      }
+    },
+    "maths-probability_Q014": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "By direct algebraic evaluation, (4/9)^2 = 16/81.",
+        "hi": "गणना के अनुसार: By direct algebraic evaluation, (4/9)^2 = 16/81."
+      },
+      "steps": {
+        "en": [
+          "By direct algebraic evaluation, (4/9)^2 = 16/81."
+        ],
+        "hi": [
+          "गणना के अनुसार: By direct algebraic evaluation, (4/9)^2 = 16/81."
+        ]
+      }
+    },
+    "maths-probability_Q015": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "(3/7)(6/8) + (4/7)(5/8) = 19/28.",
+        "hi": "गणना के अनुसार: (3/7)(6/8) + (4/7)(5/8) = 19/28."
+      },
+      "steps": {
+        "en": [
+          "(3/7)(6/8) + (4/7)(5/8) = 19/28."
+        ],
+        "hi": [
+          "गणना के अनुसार: (3/7)(6/8) + (4/7)(5/8) = 19/28."
+        ]
+      }
+    },
+    "maths-probability_Q016": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "4·C(13,2)/C(52,2) = 4/17.",
+        "hi": "गणना के अनुसार: 4·C(13,2)/C(52,2) = 4/17."
+      },
+      "steps": {
+        "en": [
+          "4·C(13,2)/C(52,2) = 4/17."
+        ],
+        "hi": [
+          "गणना के अनुसार: 4·C(13,2)/C(52,2) = 4/17."
+        ]
+      }
+    },
+    "maths-probability_Q017": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "1 - C(48,3)/C(52,3) = 1201/5525.",
+        "hi": "गणना के अनुसार: 1 - C(48,3)/C(52,3) = 1201/5525."
+      },
+      "steps": {
+        "en": [
+          "1 - C(48,3)/C(52,3) = 1201/5525."
+        ],
+        "hi": [
+          "गणना के अनुसार: 1 - C(48,3)/C(52,3) = 1201/5525."
+        ]
+      }
+    },
+    "maths-probability_Q018": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "C(12,2)/C(52,2) = 11/221.",
+        "hi": "गणना के अनुसार: C(12,2)/C(52,2) = 11/221."
+      },
+      "steps": {
+        "en": [
+          "C(12,2)/C(52,2) = 11/221."
+        ],
+        "hi": [
+          "गणना के अनुसार: C(12,2)/C(52,2) = 11/221."
+        ]
+      }
+    },
+    "maths-probability_Q019": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Derangements D_4 = 9, so 9/24 = 3/8.",
+        "hi": "गणना के अनुसार: Derangements D_4 = 9, so 9/24 = 3/8."
+      },
+      "steps": {
+        "en": [
+          "Derangements D_4 = 9, so 9/24 = 3/8."
+        ],
+        "hi": [
+          "गणना के अनुसार: Derangements D_4 = 9, so 9/24 = 3/8."
+        ]
+      }
+    },
+    "maths-probability_Q020": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "By direct algebraic evaluation, 2·4!/5! = 2/5.",
+        "hi": "गणना के अनुसार: By direct algebraic evaluation, 2·4!/5! = 2/5."
+      },
+      "steps": {
+        "en": [
+          "By direct algebraic evaluation, 2·4!/5! = 2/5."
+        ],
+        "hi": [
+          "गणना के अनुसार: By direct algebraic evaluation, 2·4!/5! = 2/5."
+        ]
+      }
+    },
+    "maths-probability_Q021": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "A leap year has 52 weeks + 2 days, giving 2/7.",
+        "hi": "गणना के अनुसार: A leap year has 52 weeks + 2 days, giving 2/7."
+      },
+      "steps": {
+        "en": [
+          "A leap year has 52 weeks + 2 days, giving 2/7."
+        ],
+        "hi": [
+          "गणना के अनुसार: A leap year has 52 weeks + 2 days, giving 2/7."
+        ]
+      }
+    },
+    "maths-probability_Q022": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Real roots require b ≥ 2, giving (6-2)/6 = 2/3.",
+        "hi": "गणना के अनुसार: Real roots require b ≥ 2, giving (6-2)/6 = 2/3."
+      },
+      "steps": {
+        "en": [
+          "Real roots require b ≥ 2, giving (6-2)/6 = 2/3."
+        ],
+        "hi": [
+          "गणना के अनुसार: Real roots require b ≥ 2, giving (6-2)/6 = 2/3."
+        ]
+      }
+    },
+    "maths-probability_Q023": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Area ratio π·2^2 / π·5^2 = 4/25.",
+        "hi": "गणना के अनुसार: Area ratio π·2^2 / π·5^2 = 4/25."
+      },
+      "steps": {
+        "en": [
+          "Area ratio π·2^2 / π·5^2 = 4/25."
+        ],
+        "hi": [
+          "गणना के अनुसार: Area ratio π·2^2 / π·5^2 = 4/25."
+        ]
+      }
+    },
+    "maths-probability_Q024": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "1 - C(4,3)/C(7,3) = 31/35.",
+        "hi": "गणना के अनुसार: 1 - C(4,3)/C(7,3) = 31/35."
+      },
+      "steps": {
+        "en": [
+          "1 - C(4,3)/C(7,3) = 31/35."
+        ],
+        "hi": [
+          "गणना के अनुसार: 1 - C(4,3)/C(7,3) = 31/35."
+        ]
+      }
+    },
+    "maths-probability_Q025": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "(1/3) / [1 - (2/3)^2] = 3/5.",
+        "hi": "गणना के अनुसार: (1/3) / [1 - (2/3)^2] = 3/5."
+      },
+      "steps": {
+        "en": [
+          "(1/3) / [1 - (2/3)^2] = 3/5."
+        ],
+        "hi": [
+          "गणना के अनुसार: (1/3) / [1 - (2/3)^2] = 3/5."
+        ]
+      }
+    },
+    "maths-probability_Q026": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "[two independent trials] Product P(A)·P(B) = (1/4)·(1/5) = 1/20.",
+        "hi": "गणना के अनुसार: [two independent trials] Product P(A)·P(B) = (1/4)·(1/5) = 1/20."
+      },
+      "steps": {
+        "en": [
+          "[two independent trials] Product P(A)·P(B) = (1/4)·(1/5) = 1/20."
+        ],
+        "hi": [
+          "गणना के अनुसार: [two independent trials] Product P(A)·P(B) = (1/4)·(1/5) = 1/20."
+        ]
+      }
+    },
+    "maths-probability_Q027": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "[autonomous dual sensors] Product P(A)·P(B) = (1/2)·(2/5) = 1/5.",
+        "hi": "गणना के अनुसार: [autonomous dual sensors] Product P(A)·P(B) = (1/2)·(2/5) = 1/5."
+      },
+      "steps": {
+        "en": [
+          "[autonomous dual sensors] Product P(A)·P(B) = (1/2)·(2/5) = 1/5."
+        ],
+        "hi": [
+          "गणना के अनुसार: [autonomous dual sensors] Product P(A)·P(B) = (1/2)·(2/5) = 1/5."
+        ]
+      }
+    },
+    "maths-probability_Q028": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "[parallel relay switches] Product P(A)·P(B) = (3/4)·(3/5) = 9/20.",
+        "hi": "गणना के अनुसार: [parallel relay switches] Product P(A)·P(B) = (3/4)·(3/5) = 9/20."
+      },
+      "steps": {
+        "en": [
+          "[parallel relay switches] Product P(A)·P(B) = (3/4)·(3/5) = 9/20."
+        ],
+        "hi": [
+          "गणना के अनुसार: [parallel relay switches] Product P(A)·P(B) = (3/4)·(3/5) = 9/20."
+        ]
+      }
+    },
+    "maths-probability_Q029": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Binomial B(4,1/2): C(4,1)/2^4 = 1/4.",
+        "hi": "द्विपद बंटन से P(X=1) = 1/4।"
+      },
+      "steps": {
+        "en": [
+          "Binomial B(4,1/2): C(4,1)/2^4 = 1/4."
+        ],
+        "hi": [
+          "द्विपद बंटन से P(X=1) = 1/4।"
+        ]
+      }
+    },
+    "maths-probability_Q030": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Binomial B(4,1/2): C(4,2)/2^4 = 3/8.",
+        "hi": "द्विपद बंटन से P(X=2) = 3/8।"
+      },
+      "steps": {
+        "en": [
+          "Binomial B(4,1/2): C(4,2)/2^4 = 3/8."
+        ],
+        "hi": [
+          "द्विपद बंटन से P(X=2) = 3/8।"
+        ]
+      }
+    },
+    "maths-probability_Q031": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "det = (16)(12) − (6)(1) = 192 − 6 = 186.",
+        "hi": "सारणिक = (16)(12) − (6)(1) = 192 − 6 = 186।"
+      },
+      "steps": {
+        "en": [
+          "det = (16)(12) − (6)(1) = 192 − 6 = 186."
+        ],
+        "hi": [
+          "सारणिक = (16)(12) − (6)(1) = 192 − 6 = 186।"
+        ]
+      }
+    },
+    "maths-probability_Q032": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Bayes' theorem: (30·2)/(30·2+70·5) = 6/41.",
+        "hi": "बेज़ प्रमेय से प्रायिकता = 6/41।"
+      },
+      "steps": {
+        "en": [
+          "Bayes' theorem: (30·2)/(30·2+70·5) = 6/41."
+        ],
+        "hi": [
+          "बेज़ प्रमेय से प्रायिकता = 6/41।"
+        ]
+      }
+    },
+    "maths-probability_Q033": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Bayes' theorem: (40·3)/(40·3+60·6) = 1/4.",
+        "hi": "बेज़ प्रमेय से प्रायिकता = 1/4।"
+      },
+      "steps": {
+        "en": [
+          "Bayes' theorem: (40·3)/(40·3+60·6) = 1/4."
+        ],
+        "hi": [
+          "बेज़ प्रमेय से प्रायिकता = 1/4।"
+        ]
+      }
+    },
+    "maths-probability_Q034": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Antiderivative is x³ + 14x². Evaluating from 0 to 7 gives 7³ + 14(7)² = 1029.",
+        "hi": "प्रतिअवकलज x³ + 14x² है। 0 से 7 तक मान रखने पर 7³ + 14(7)² = 1029 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Antiderivative is x³ + 14x². Evaluating from 0 to 7 gives 7³ + 14(7)² = 1029."
+        ],
+        "hi": [
+          "प्रतिअवकलज x³ + 14x² है। 0 से 7 तक मान रखने पर 7³ + 14(7)² = 1029 प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-probability_Q035": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Without replacement: C(4,2)/C(7,2) = 2/7.",
+        "hi": "बिना प्रतिस्थापन के C(4,2)/C(7,2) = 2/7।"
+      },
+      "steps": {
+        "en": [
+          "Without replacement: C(4,2)/C(7,2) = 2/7."
+        ],
+        "hi": [
+          "बिना प्रतिस्थापन के C(4,2)/C(7,2) = 2/7।"
+        ]
+      }
+    },
+    "maths-probability_Q036": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Without replacement: C(5,2)/C(9,2) = 5/18.",
+        "hi": "बिना प्रतिस्थापन के C(5,2)/C(9,2) = 5/18।"
+      },
+      "steps": {
+        "en": [
+          "Without replacement: C(5,2)/C(9,2) = 5/18."
+        ],
+        "hi": [
+          "बिना प्रतिस्थापन के C(5,2)/C(9,2) = 5/18।"
+        ]
+      }
+    },
+    "maths-probability_Q037": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "C(19, 2) = 19×18/2 = 171. Adding 10 gives 181.",
+        "hi": "C(19, 2) = 19×18/2 = 171। इसमें 10 जोड़ने पर 181 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "C(19, 2) = 19×18/2 = 171. Adding 10 gives 181."
+        ],
+        "hi": [
+          "C(19, 2) = 19×18/2 = 171। इसमें 10 जोड़ने पर 181 प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-probability_Q038": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "[two independent trials] Inclusion-exclusion 1/4 + 1/5 - (1/4)(1/5) = 2/5.",
+        "hi": "गणना के अनुसार: [two independent trials] Inclusion-exclusion 1/4 + 1/5 - (1/4)(1/5) = 2/5."
+      },
+      "steps": {
+        "en": [
+          "[two independent trials] Inclusion-exclusion 1/4 + 1/5 - (1/4)(1/5) = 2/5."
+        ],
+        "hi": [
+          "गणना के अनुसार: [two independent trials] Inclusion-exclusion 1/4 + 1/5 - (1/4)(1/5) = 2/5."
+        ]
+      }
+    },
+    "maths-probability_Q039": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "[autonomous dual sensors] Inclusion-exclusion 1/2 + 2/5 - (1/2)(2/5) = 7/10.",
+        "hi": "गणना के अनुसार: [autonomous dual sensors] Inclusion-exclusion 1/2 + 2/5 - (1/2)(2/5) = 7/10."
+      },
+      "steps": {
+        "en": [
+          "[autonomous dual sensors] Inclusion-exclusion 1/2 + 2/5 - (1/2)(2/5) = 7/10."
+        ],
+        "hi": [
+          "गणना के अनुसार: [autonomous dual sensors] Inclusion-exclusion 1/2 + 2/5 - (1/2)(2/5) = 7/10."
+        ]
+      }
+    },
+    "maths-probability_Q040": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "[parallel relay switches] Inclusion-exclusion 3/4 + 3/5 - (3/4)(3/5) = 9/10.",
+        "hi": "गणना के अनुसार: [parallel relay switches] Inclusion-exclusion 3/4 + 3/5 - (3/4)(3/5) = 9/10."
+      },
+      "steps": {
+        "en": [
+          "[parallel relay switches] Inclusion-exclusion 3/4 + 3/5 - (3/4)(3/5) = 9/10."
+        ],
+        "hi": [
+          "गणना के अनुसार: [parallel relay switches] Inclusion-exclusion 3/4 + 3/5 - (3/4)(3/5) = 9/10."
+        ]
+      }
+    },
+    "maths-probability_Q041": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Binomial variance np(1-p) = 12·(1/2)·(1/2) = 3.",
+        "hi": "द्विपद प्रसरण np(1-p) = 3।"
+      },
+      "steps": {
+        "en": [
+          "Binomial variance np(1-p) = 12·(1/2)·(1/2) = 3."
+        ],
+        "hi": [
+          "द्विपद प्रसरण np(1-p) = 3।"
+        ]
+      }
+    },
+    "maths-probability_Q042": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Binomial variance np(1-p) = 18·(1/3)·(2/3) = 4.",
+        "hi": "द्विपद प्रसरण np(1-p) = 4।"
+      },
+      "steps": {
+        "en": [
+          "Binomial variance np(1-p) = 18·(1/3)·(2/3) = 4."
+        ],
+        "hi": [
+          "द्विपद प्रसरण np(1-p) = 4।"
+        ]
+      }
+    },
+    "maths-probability_Q043": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Here α + β = 18 and αβ = 10. Thus α² + β² = (18)² − 2(10) = 304.",
+        "hi": "यहाँ α + β = 18 तथा αβ = 10 है। अतः α² + β² = (18)² − 2(10) = 304।"
+      },
+      "steps": {
+        "en": [
+          "Here α + β = 18 and αβ = 10. Thus α² + β² = (18)² − 2(10) = 304."
+        ],
+        "hi": [
+          "यहाँ α + β = 18 तथा αβ = 10 है। अतः α² + β² = (18)² − 2(10) = 304।"
+        ]
+      }
+    },
+    "maths-probability_Q044": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "A leap year has 366 days = 52 weeks + 2 extra days, giving 2/7 (case 2).",
+        "hi": "अधिवर्ष में 2 अतिरिक्त दिन होते हैं, अतः प्रायिकता 2/7 है।"
+      },
+      "steps": {
+        "en": [
+          "A leap year has 366 days = 52 weeks + 2 extra days, giving 2/7 (case 2)."
+        ],
+        "hi": [
+          "अधिवर्ष में 2 अतिरिक्त दिन होते हैं, अतः प्रायिकता 2/7 है।"
+        ]
+      }
+    },
+    "maths-probability_Q045": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "6 outcomes out of 36 have sum ≥ 10, so P = 6/36 = 1/6 (trial 2).",
+        "hi": "36 में से 6 परिणामों का योग ≥ 10 है, अतः 1/6।"
+      },
+      "steps": {
+        "en": [
+          "6 outcomes out of 36 have sum ≥ 10, so P = 6/36 = 1/6 (trial 2)."
+        ],
+        "hi": [
+          "36 में से 6 परिणामों का योग ≥ 10 है, अतः 1/6।"
+        ]
+      }
+    },
+    "maths-probability_Q046": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Six pairs (1,6)..(6,1) sum to 7 out of 36: 1/6 (exp 2).",
+        "hi": "36 में से 6 जोड़ों का योग 7 है, अतः 1/6।"
+      },
+      "steps": {
+        "en": [
+          "Six pairs (1,6)..(6,1) sum to 7 out of 36: 1/6 (exp 2)."
+        ],
+        "hi": [
+          "36 में से 6 जोड़ों का योग 7 है, अतः 1/6।"
+        ]
+      }
+    },
+    "maths-probability_Q047": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Geometric trial (1-1/2)^1·(1/2) = 1/2^2 = 1/4.",
+        "hi": "ज्यामितीय बंटन से प्रायिकता 1/4 है।"
+      },
+      "steps": {
+        "en": [
+          "Geometric trial (1-1/2)^1·(1/2) = 1/2^2 = 1/4."
+        ],
+        "hi": [
+          "ज्यामितीय बंटन से प्रायिकता 1/4 है।"
+        ]
+      }
+    },
+    "maths-probability_Q048": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Inclusion-exclusion P(A)+P(B)-P(A)P(B) = 1/2+1/3-1/6 = 2/3.",
+        "hi": "समावेश-बहिष्कार से P(A∪B) = 2/3।"
+      },
+      "steps": {
+        "en": [
+          "Inclusion-exclusion P(A)+P(B)-P(A)P(B) = 1/2+1/3-1/6 = 2/3."
+        ],
+        "hi": [
+          "समावेश-बहिष्कार से P(A∪B) = 2/3।"
+        ]
+      }
+    },
+    "maths-probability_Q049": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Complement of both missing: 1 - (1-1/2)(1-1/3) = 2/3.",
+        "hi": "दोनों के चूकने का पूरक: 1 - (1-1/2)(1-1/3) = 2/3।"
+      },
+      "steps": {
+        "en": [
+          "Complement of both missing: 1 - (1-1/2)(1-1/3) = 2/3."
+        ],
+        "hi": [
+          "दोनों के चूकने का पूरक: 1 - (1-1/2)(1-1/3) = 2/3।"
+        ]
+      }
+    },
+    "maths-probability_Q050": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "[two independent trials] Complement product (1-1/4)(1-1/5) = 3/5.",
+        "hi": "गणना के अनुसार: [two independent trials] Complement product (1-1/4)(1-1/5) = 3/5."
+      },
+      "steps": {
+        "en": [
+          "[two independent trials] Complement product (1-1/4)(1-1/5) = 3/5."
+        ],
+        "hi": [
+          "गणना के अनुसार: [two independent trials] Complement product (1-1/4)(1-1/5) = 3/5."
+        ]
+      }
+    },
+    "maths-probability_Q051": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "[autonomous dual sensors] Complement product (1-1/2)(1-2/5) = 3/10.",
+        "hi": "गणना के अनुसार: [autonomous dual sensors] Complement product (1-1/2)(1-2/5) = 3/10."
+      },
+      "steps": {
+        "en": [
+          "[autonomous dual sensors] Complement product (1-1/2)(1-2/5) = 3/10."
+        ],
+        "hi": [
+          "गणना के अनुसार: [autonomous dual sensors] Complement product (1-1/2)(1-2/5) = 3/10."
+        ]
+      }
+    },
+    "maths-probability_Q052": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "[parallel relay switches] Complement product (1-3/4)(1-3/5) = 1/10.",
+        "hi": "गणना के अनुसार: [parallel relay switches] Complement product (1-3/4)(1-3/5) = 1/10."
+      },
+      "steps": {
+        "en": [
+          "[parallel relay switches] Complement product (1-3/4)(1-3/5) = 1/10."
+        ],
+        "hi": [
+          "गणना के अनुसार: [parallel relay switches] Complement product (1-3/4)(1-3/5) = 1/10."
+        ]
+      }
+    },
+    "maths-probability_Q053": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Conditional definition P(A∩B)/P(A) = (1/4)/(1/2) = 1/2.",
+        "hi": "प्रतिबंधी प्रायिकता P(B|A) = 1/2।"
+      },
+      "steps": {
+        "en": [
+          "Conditional definition P(A∩B)/P(A) = (1/4)/(1/2) = 1/2."
+        ],
+        "hi": [
+          "प्रतिबंधी प्रायिकता P(B|A) = 1/2।"
+        ]
+      }
+    },
+    "maths-probability_Q054": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Normalization ∫₀¹ c·x^1 dx = c/2 = 1 gives c = 2.",
+        "hi": "समाकलन ∫₀¹ c·x^1 dx = 1 से c = 2।"
+      },
+      "steps": {
+        "en": [
+          "Normalization ∫₀¹ c·x^1 dx = c/2 = 1 gives c = 2."
+        ],
+        "hi": [
+          "समाकलन ∫₀¹ c·x^1 dx = 1 से c = 2।"
+        ]
+      }
+    },
+    "maths-probability_Q055": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Integrating ∫₀^(1/2) 2x^1 dx = (1/2)^2 = 1/4.",
+        "hi": "समाकलन से P(X ≤ 1/2) = 1/4।"
+      },
+      "steps": {
+        "en": [
+          "Integrating ∫₀^(1/2) 2x^1 dx = (1/2)^2 = 1/4."
+        ],
+        "hi": [
+          "समाकलन से P(X ≤ 1/2) = 1/4।"
+        ]
+      }
+    },
+    "maths-probability_Q056": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Discrete uniform mean (1 + 4)/2 = 5/2.",
+        "hi": "असतत एकसमान माध्य = 5/2।"
+      },
+      "steps": {
+        "en": [
+          "Discrete uniform mean (1 + 4)/2 = 5/2."
+        ],
+        "hi": [
+          "असतत एकसमान माध्य = 5/2।"
+        ]
+      }
+    },
+    "maths-probability_Q057": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Area ratio π(1)² / (4)² = π/16.",
+        "hi": "क्षेत्रफल अनुपात π/16।"
+      },
+      "steps": {
+        "en": [
+          "Area ratio π(1)² / (4)² = π/16."
+        ],
+        "hi": [
+          "क्षेत्रफल अनुपात π/16।"
+        ]
+      }
+    },
+    "maths-probability_Q058": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Derangements D₃ = 2 out of 3! = 6 permutations, giving 2/6 = 1/3.",
+        "hi": "विस्थापन D₃ = 2 होने से प्रायिकता 2/6 = 1/3।"
+      },
+      "steps": {
+        "en": [
+          "Derangements D₃ = 2 out of 3! = 6 permutations, giving 2/6 = 1/3."
+        ],
+        "hi": [
+          "विस्थापन D₃ = 2 होने से प्रायिकता 2/6 = 1/3।"
+        ]
+      }
+    },
+    "maths-probability_Q059": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Poisson PMF e^(-λ) λ⁰ / 0! at λ=2 equals e^(-2).",
+        "hi": "प्वासों सूत्र से P(X=0) = e^(-2)।"
+      },
+      "steps": {
+        "en": [
+          "Poisson PMF e^(-λ) λ⁰ / 0! at λ=2 equals e^(-2)."
+        ],
+        "hi": [
+          "प्वासों सूत्र से P(X=0) = e^(-2)।"
+        ]
+      }
+    },
+    "maths-probability_Q060": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Bernoulli variance p(1-p) = (1/2)(1 - 1/2) = 1/4.",
+        "hi": "बर्नौली प्रसरण p(1-p) = 1/4।"
+      },
+      "steps": {
+        "en": [
+          "Bernoulli variance p(1-p) = (1/2)(1 - 1/2) = 1/4."
+        ],
+        "hi": [
+          "बर्नौली प्रसरण p(1-p) = 1/4।"
+        ]
+      }
+    },
+    "maths-probability_Q061": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Independent sum variance Var(X)+Var(Y) = 2·1/4 = 1/2.",
+        "hi": "स्वतंत्र योग का प्रसरण = 1/2।"
+      },
+      "steps": {
+        "en": [
+          "Independent sum variance Var(X)+Var(Y) = 2·1/4 = 1/2."
+        ],
+        "hi": [
+          "स्वतंत्र योग का प्रसरण = 1/2।"
+        ]
+      }
+    },
+    "maths-probability_Q062": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "[two independent trials] Product P(A)·P(B') = (1/4)(1-1/5) = 1/5.",
+        "hi": "गणना के अनुसार: [two independent trials] Product P(A)·P(B') = (1/4)(1-1/5) = 1/5."
+      },
+      "steps": {
+        "en": [
+          "[two independent trials] Product P(A)·P(B') = (1/4)(1-1/5) = 1/5."
+        ],
+        "hi": [
+          "गणना के अनुसार: [two independent trials] Product P(A)·P(B') = (1/4)(1-1/5) = 1/5."
+        ]
+      }
+    },
+    "maths-probability_Q063": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "[autonomous dual sensors] Product P(A)·P(B') = (1/2)(1-2/5) = 3/10.",
+        "hi": "गणना के अनुसार: [autonomous dual sensors] Product P(A)·P(B') = (1/2)(1-2/5) = 3/10."
+      },
+      "steps": {
+        "en": [
+          "[autonomous dual sensors] Product P(A)·P(B') = (1/2)(1-2/5) = 3/10."
+        ],
+        "hi": [
+          "गणना के अनुसार: [autonomous dual sensors] Product P(A)·P(B') = (1/2)(1-2/5) = 3/10."
+        ]
+      }
+    },
+    "maths-probability_Q064": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "[parallel relay switches] Product P(A)·P(B') = (3/4)(1-3/5) = 3/10.",
+        "hi": "गणना के अनुसार: [parallel relay switches] Product P(A)·P(B') = (3/4)(1-3/5) = 3/10."
+      },
+      "steps": {
+        "en": [
+          "[parallel relay switches] Product P(A)·P(B') = (3/4)(1-3/5) = 3/10."
+        ],
+        "hi": [
+          "गणना के अनुसार: [parallel relay switches] Product P(A)·P(B') = (3/4)(1-3/5) = 3/10."
+        ]
+      }
+    },
+    "maths-probability_Q065": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Linearity of covariance: Cov(X, -2X+5) = -2·Var(X) = -4.",
+        "hi": "सहप्रसरण की रैखिकता से मान -4 है।"
+      },
+      "steps": {
+        "en": [
+          "Linearity of covariance: Cov(X, -2X+5) = -2·Var(X) = -4."
+        ],
+        "hi": [
+          "सहप्रसरण की रैखिकता से मान -4 है।"
+        ]
+      }
+    },
+    "maths-probability_Q066": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Odds a:b convert to probability a/(a+b) = 2/(2+5) = 2/7.",
+        "hi": "संयोगानुपात से प्रायिकता = 2/7।"
+      },
+      "steps": {
+        "en": [
+          "Odds a:b convert to probability a/(a+b) = 2/(2+5) = 2/7."
+        ],
+        "hi": [
+          "संयोगानुपात से प्रायिकता = 2/7।"
+        ]
+      }
+    },
+    "maths-probability_Q067": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "A leap year has 366 days = 52 weeks + 2 extra days, giving 2/7 (case 3).",
+        "hi": "अधिवर्ष में 2 अतिरिक्त दिन होते हैं, अतः प्रायिकता 2/7 है।"
+      },
+      "steps": {
+        "en": [
+          "A leap year has 366 days = 52 weeks + 2 extra days, giving 2/7 (case 3)."
+        ],
+        "hi": [
+          "अधिवर्ष में 2 अतिरिक्त दिन होते हैं, अतः प्रायिकता 2/7 है।"
+        ]
+      }
+    },
+    "maths-probability_Q068": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "6 outcomes out of 36 have sum ≥ 10, so P = 6/36 = 1/6 (trial 3).",
+        "hi": "36 में से 6 परिणामों का योग ≥ 10 है, अतः 1/6।"
+      },
+      "steps": {
+        "en": [
+          "6 outcomes out of 36 have sum ≥ 10, so P = 6/36 = 1/6 (trial 3)."
+        ],
+        "hi": [
+          "36 में से 6 परिणामों का योग ≥ 10 है, अतः 1/6।"
+        ]
+      }
+    },
+    "maths-probability_Q069": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Six pairs (1,6)..(6,1) sum to 7 out of 36: 1/6 (exp 3).",
+        "hi": "36 में से 6 जोड़ों का योग 7 है, अतः 1/6।"
+      },
+      "steps": {
+        "en": [
+          "Six pairs (1,6)..(6,1) sum to 7 out of 36: 1/6 (exp 3)."
+        ],
+        "hi": [
+          "36 में से 6 जोड़ों का योग 7 है, अतः 1/6।"
+        ]
+      }
+    },
+    "maths-probability_Q070": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Geometric trial (1-1/2)^2·(1/2) = 1/2^3 = 1/8.",
+        "hi": "ज्यामितीय बंटन से प्रायिकता 1/8 है।"
+      },
+      "steps": {
+        "en": [
+          "Geometric trial (1-1/2)^2·(1/2) = 1/2^3 = 1/8."
+        ],
+        "hi": [
+          "ज्यामितीय बंटन से प्रायिकता 1/8 है।"
+        ]
+      }
+    },
+    "maths-probability_Q071": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Inclusion-exclusion P(A)+P(B)-P(A)P(B) = 1/3+1/4-1/12 = 1/2.",
+        "hi": "समावेश-बहिष्कार से P(A∪B) = 1/2।"
+      },
+      "steps": {
+        "en": [
+          "Inclusion-exclusion P(A)+P(B)-P(A)P(B) = 1/3+1/4-1/12 = 1/2."
+        ],
+        "hi": [
+          "समावेश-बहिष्कार से P(A∪B) = 1/2।"
+        ]
+      }
+    },
+    "maths-probability_Q072": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Complement of both missing: 1 - (1-1/3)(1-1/4) = 1/2.",
+        "hi": "दोनों के चूकने का पूरक: 1 - (1-1/3)(1-1/4) = 1/2।"
+      },
+      "steps": {
+        "en": [
+          "Complement of both missing: 1 - (1-1/3)(1-1/4) = 1/2."
+        ],
+        "hi": [
+          "दोनों के चूकने का पूरक: 1 - (1-1/3)(1-1/4) = 1/2।"
+        ]
+      }
+    },
+    "maths-probability_Q073": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Conditional definition P(A∩B)/P(A) = (1/6)/(1/3) = 1/2.",
+        "hi": "प्रतिबंधी प्रायिकता P(B|A) = 1/2।"
+      },
+      "steps": {
+        "en": [
+          "Conditional definition P(A∩B)/P(A) = (1/6)/(1/3) = 1/2."
+        ],
+        "hi": [
+          "प्रतिबंधी प्रायिकता P(B|A) = 1/2।"
+        ]
+      }
+    },
+    "maths-probability_Q074": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "[two independent trials] Exactly one occurs: 1/4+1/5-2(1/4)(1/5) = 7/20.",
+        "hi": "गणना के अनुसार: [two independent trials] Exactly one occurs: 1/4+1/5-2(1/4)(1/5) = 7/20."
+      },
+      "steps": {
+        "en": [
+          "[two independent trials] Exactly one occurs: 1/4+1/5-2(1/4)(1/5) = 7/20."
+        ],
+        "hi": [
+          "गणना के अनुसार: [two independent trials] Exactly one occurs: 1/4+1/5-2(1/4)(1/5) = 7/20."
+        ]
+      }
+    },
+    "maths-probability_Q075": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "[autonomous dual sensors] Exactly one occurs: 1/2+2/5-2(1/2)(2/5) = 1/2.",
+        "hi": "गणना के अनुसार: [autonomous dual sensors] Exactly one occurs: 1/2+2/5-2(1/2)(2/5) = 1/2."
+      },
+      "steps": {
+        "en": [
+          "[autonomous dual sensors] Exactly one occurs: 1/2+2/5-2(1/2)(2/5) = 1/2."
+        ],
+        "hi": [
+          "गणना के अनुसार: [autonomous dual sensors] Exactly one occurs: 1/2+2/5-2(1/2)(2/5) = 1/2."
+        ]
+      }
+    },
+    "maths-probability_Q076": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "P(at least 1 red) = 1 − P(all 3 blue) = 1 − C(4,3)/C(7,3) = 1 − 4/35 = 31/35.",
+        "hi": "P(कम से कम 1 लाल) = 1 − C(4,3)/C(7,3) = 31/35।"
+      },
+      "steps": {
+        "en": [
+          "Use complement: 1 − P(no red).",
+          "1 − 4/35 = 31/35."
+        ],
+        "hi": [
+          "पूरक घटना का प्रयोग करें।",
+          "प्रायिकता = 31/35।"
+        ]
+      }
+    },
+    "maths-probability_Q077": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "P(solved) = 1 − P(both fail) = 1 − (1 − 1/2)(1 − 1/3) = 2/3.",
+        "hi": "P(हल) = 1 − (1 − 1/2)(1 − 1/3) = 2/3।"
+      },
+      "steps": {
+        "en": [
+          "Apply independence: P(A∪B) = 1 − P(A')P(B').",
+          "Result = 2/3."
+        ],
+        "hi": [
+          "स्वतंत्र घटनाओं का पूरक सूत्र लगाएँ।",
+          "प्रायिकता = 2/3।"
+        ]
+      }
+    },
+    "maths-probability_Q078": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "[parallel relay switches] Exactly one occurs: 3/4+3/5-2(3/4)(3/5) = 9/20.",
+        "hi": "गणना के अनुसार: [parallel relay switches] Exactly one occurs: 3/4+3/5-2(3/4)(3/5) = 9/20."
+      },
+      "steps": {
+        "en": [
+          "[parallel relay switches] Exactly one occurs: 3/4+3/5-2(3/4)(3/5) = 9/20."
+        ],
+        "hi": [
+          "गणना के अनुसार: [parallel relay switches] Exactly one occurs: 3/4+3/5-2(3/4)(3/5) = 9/20."
+        ]
+      }
+    },
+    "maths-probability_Q079": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Normalization ∫₀¹ c·x^2 dx = c/3 = 1 gives c = 3.",
+        "hi": "समाकलन ∫₀¹ c·x^2 dx = 1 से c = 3।"
+      },
+      "steps": {
+        "en": [
+          "Normalization ∫₀¹ c·x^2 dx = c/3 = 1 gives c = 3."
+        ],
+        "hi": [
+          "समाकलन ∫₀¹ c·x^2 dx = 1 से c = 3।"
+        ]
+      }
+    },
+    "maths-probability_Q080": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Integrating ∫₀^(1/2) 3x^2 dx = (1/2)^3 = 1/8.",
+        "hi": "समाकलन से P(X ≤ 1/2) = 1/8।"
+      },
+      "steps": {
+        "en": [
+          "Integrating ∫₀^(1/2) 3x^2 dx = (1/2)^3 = 1/8."
+        ],
+        "hi": [
+          "समाकलन से P(X ≤ 1/2) = 1/8।"
+        ]
+      }
+    },
+    "maths-probability_Q081": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Discrete uniform mean (1 + 6)/2 = 7/2.",
+        "hi": "असतत एकसमान माध्य = 7/2।"
+      },
+      "steps": {
+        "en": [
+          "Discrete uniform mean (1 + 6)/2 = 7/2."
+        ],
+        "hi": [
+          "असतत एकसमान माध्य = 7/2।"
+        ]
+      }
+    },
+    "maths-probability_Q082": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Area ratio π(1)² / (6)² = π/36.",
+        "hi": "क्षेत्रफल अनुपात π/36।"
+      },
+      "steps": {
+        "en": [
+          "Area ratio π(1)² / (6)² = π/36."
+        ],
+        "hi": [
+          "क्षेत्रफल अनुपात π/36।"
+        ]
+      }
+    },
+    "maths-probability_Q083": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Derangements D₄ = 9 out of 4! = 24 permutations, giving 9/24 = 3/8.",
+        "hi": "विस्थापन D₄ = 9 होने से प्रायिकता 9/24 = 3/8।"
+      },
+      "steps": {
+        "en": [
+          "Derangements D₄ = 9 out of 4! = 24 permutations, giving 9/24 = 3/8."
+        ],
+        "hi": [
+          "विस्थापन D₄ = 9 होने से प्रायिकता 9/24 = 3/8।"
+        ]
+      }
+    },
+    "maths-probability_Q084": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Poisson PMF e^(-λ) λ⁰ / 0! at λ=3 equals e^(-3).",
+        "hi": "प्वासों सूत्र से P(X=0) = e^(-3)।"
+      },
+      "steps": {
+        "en": [
+          "Poisson PMF e^(-λ) λ⁰ / 0! at λ=3 equals e^(-3)."
+        ],
+        "hi": [
+          "प्वासों सूत्र से P(X=0) = e^(-3)।"
+        ]
+      }
+    },
+    "maths-probability_Q085": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Bernoulli variance p(1-p) = (1/3)(1 - 1/3) = 2/9.",
+        "hi": "बर्नौली प्रसरण p(1-p) = 2/9।"
+      },
+      "steps": {
+        "en": [
+          "Bernoulli variance p(1-p) = (1/3)(1 - 1/3) = 2/9."
+        ],
+        "hi": [
+          "बर्नौली प्रसरण p(1-p) = 2/9।"
+        ]
+      }
+    },
+    "maths-probability_Q086": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Independent sum variance Var(X)+Var(Y) = 2·2/9 = 4/9.",
+        "hi": "स्वतंत्र योग का प्रसरण = 4/9।"
+      },
+      "steps": {
+        "en": [
+          "Independent sum variance Var(X)+Var(Y) = 2·2/9 = 4/9."
+        ],
+        "hi": [
+          "स्वतंत्र योग का प्रसरण = 4/9।"
+        ]
+      }
+    },
+    "maths-probability_Q087": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "[two independent trials] Ratio P(A)/P(A∪B) = (1/4)/(2/5) = 5/8.",
+        "hi": "गणना के अनुसार: [two independent trials] Ratio P(A)/P(A∪B) = (1/4)/(2/5) = 5/8."
+      },
+      "steps": {
+        "en": [
+          "[two independent trials] Ratio P(A)/P(A∪B) = (1/4)/(2/5) = 5/8."
+        ],
+        "hi": [
+          "गणना के अनुसार: [two independent trials] Ratio P(A)/P(A∪B) = (1/4)/(2/5) = 5/8."
+        ]
+      }
+    },
+    "maths-probability_Q088": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "[autonomous dual sensors] Ratio P(A)/P(A∪B) = (1/2)/(7/10) = 5/7.",
+        "hi": "गणना के अनुसार: [autonomous dual sensors] Ratio P(A)/P(A∪B) = (1/2)/(7/10) = 5/7."
+      },
+      "steps": {
+        "en": [
+          "[autonomous dual sensors] Ratio P(A)/P(A∪B) = (1/2)/(7/10) = 5/7."
+        ],
+        "hi": [
+          "गणना के अनुसार: [autonomous dual sensors] Ratio P(A)/P(A∪B) = (1/2)/(7/10) = 5/7."
+        ]
+      }
+    },
+    "maths-probability_Q089": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "[parallel relay switches] Ratio P(A)/P(A∪B) = (3/4)/(9/10) = 5/6.",
+        "hi": "गणना के अनुसार: [parallel relay switches] Ratio P(A)/P(A∪B) = (3/4)/(9/10) = 5/6."
+      },
+      "steps": {
+        "en": [
+          "[parallel relay switches] Ratio P(A)/P(A∪B) = (3/4)/(9/10) = 5/6."
+        ],
+        "hi": [
+          "गणना के अनुसार: [parallel relay switches] Ratio P(A)/P(A∪B) = (3/4)/(9/10) = 5/6."
+        ]
+      }
+    },
+    "maths-probability_Q090": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Linearity of covariance: Cov(X, -2X+5) = -2·Var(X) = -6.",
+        "hi": "सहप्रसरण की रैखिकता से मान -6 है।"
+      },
+      "steps": {
+        "en": [
+          "Linearity of covariance: Cov(X, -2X+5) = -2·Var(X) = -6."
+        ],
+        "hi": [
+          "सहप्रसरण की रैखिकता से मान -6 है।"
+        ]
+      }
+    },
+    "maths-probability_Q091": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Odds a:b convert to probability a/(a+b) = 3/(3+6) = 1/3.",
+        "hi": "संयोगानुपात से प्रायिकता = 1/3।"
+      },
+      "steps": {
+        "en": [
+          "Odds a:b convert to probability a/(a+b) = 3/(3+6) = 1/3."
+        ],
+        "hi": [
+          "संयोगानुपात से प्रायिकता = 1/3।"
+        ]
+      }
+    },
+    "maths-probability_Q092": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "det = (20)(12) − (6)(1) = 240 − 6 = 234.",
+        "hi": "सारणिक = (20)(12) − (6)(1) = 240 − 6 = 234।"
+      },
+      "steps": {
+        "en": [
+          "det = (20)(12) − (6)(1) = 240 − 6 = 234."
+        ],
+        "hi": [
+          "सारणिक = (20)(12) − (6)(1) = 240 − 6 = 234।"
+        ]
+      }
+    },
+    "maths-probability_Q093": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Antiderivative is x³ + 18x². Evaluating from 0 to 7 gives 7³ + 18(7)² = 1225.",
+        "hi": "प्रतिअवकलज x³ + 18x² है। 0 से 7 तक मान रखने पर 7³ + 18(7)² = 1225 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Antiderivative is x³ + 18x². Evaluating from 0 to 7 gives 7³ + 18(7)² = 1225."
+        ],
+        "hi": [
+          "प्रतिअवकलज x³ + 18x² है। 0 से 7 तक मान रखने पर 7³ + 18(7)² = 1225 प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-probability_Q094": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "C(6, 2) = 6×5/2 = 15. Adding 11 gives 26.",
+        "hi": "C(6, 2) = 6×5/2 = 15। इसमें 11 जोड़ने पर 26 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "C(6, 2) = 6×5/2 = 15. Adding 11 gives 26."
+        ],
+        "hi": [
+          "C(6, 2) = 6×5/2 = 15। इसमें 11 जोड़ने पर 26 प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-probability_Q095": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Here α + β = 5 and αβ = 11. Thus α² + β² = (5)² − 2(11) = 3.",
+        "hi": "यहाँ α + β = 5 तथा αβ = 11 है। अतः α² + β² = (5)² − 2(11) = 3।"
+      },
+      "steps": {
+        "en": [
+          "Here α + β = 5 and αβ = 11. Thus α² + β² = (5)² − 2(11) = 3."
+        ],
+        "hi": [
+          "यहाँ α + β = 5 तथा αβ = 11 है। अतः α² + β² = (5)² − 2(11) = 3।"
+        ]
+      }
+    },
+    "maths-probability_Q096": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "det = (7)(13) − (6)(1) = 91 − 6 = 85.",
+        "hi": "सारणिक = (7)(13) − (6)(1) = 91 − 6 = 85।"
+      },
+      "steps": {
+        "en": [
+          "det = (7)(13) − (6)(1) = 91 − 6 = 85."
+        ],
+        "hi": [
+          "सारणिक = (7)(13) − (6)(1) = 91 − 6 = 85।"
+        ]
+      }
+    },
+    "maths-probability_Q097": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Antiderivative is x³ + 5x². Evaluating from 0 to 7 gives 7³ + 5(7)² = 588.",
+        "hi": "प्रतिअवकलज x³ + 5x² है। 0 से 7 तक मान रखने पर 7³ + 5(7)² = 588 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Antiderivative is x³ + 5x². Evaluating from 0 to 7 gives 7³ + 5(7)² = 588."
+        ],
+        "hi": [
+          "प्रतिअवकलज x³ + 5x² है। 0 से 7 तक मान रखने पर 7³ + 5(7)² = 588 प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-probability_Q098": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "C(10, 2) = 10×9/2 = 45. Adding 11 gives 56.",
+        "hi": "C(10, 2) = 10×9/2 = 45। इसमें 11 जोड़ने पर 56 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "C(10, 2) = 10×9/2 = 45. Adding 11 gives 56."
+        ],
+        "hi": [
+          "C(10, 2) = 10×9/2 = 45। इसमें 11 जोड़ने पर 56 प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-probability_Q099": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "[two independent trials] De Morgan 1 - P(A∩B) = 1 - (1/4)(1/5) = 19/20.",
+        "hi": "गणना के अनुसार: [two independent trials] De Morgan 1 - P(A∩B) = 1 - (1/4)(1/5) = 19/20."
+      },
+      "steps": {
+        "en": [
+          "[two independent trials] De Morgan 1 - P(A∩B) = 1 - (1/4)(1/5) = 19/20."
+        ],
+        "hi": [
+          "गणना के अनुसार: [two independent trials] De Morgan 1 - P(A∩B) = 1 - (1/4)(1/5) = 19/20."
+        ]
+      }
+    },
+    "maths-probability_Q100": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "[autonomous dual sensors] De Morgan 1 - P(A∩B) = 1 - (1/2)(2/5) = 4/5.",
+        "hi": "गणना के अनुसार: [autonomous dual sensors] De Morgan 1 - P(A∩B) = 1 - (1/2)(2/5) = 4/5."
+      },
+      "steps": {
+        "en": [
+          "[autonomous dual sensors] De Morgan 1 - P(A∩B) = 1 - (1/2)(2/5) = 4/5."
+        ],
+        "hi": [
+          "गणना के अनुसार: [autonomous dual sensors] De Morgan 1 - P(A∩B) = 1 - (1/2)(2/5) = 4/5."
+        ]
+      }
+    },
+    "maths-probability_Q101": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "[parallel relay switches] De Morgan 1 - P(A∩B) = 1 - (3/4)(3/5) = 11/20.",
+        "hi": "गणना के अनुसार: [parallel relay switches] De Morgan 1 - P(A∩B) = 1 - (3/4)(3/5) = 11/20."
+      },
+      "steps": {
+        "en": [
+          "[parallel relay switches] De Morgan 1 - P(A∩B) = 1 - (3/4)(3/5) = 11/20."
+        ],
+        "hi": [
+          "गणना के अनुसार: [parallel relay switches] De Morgan 1 - P(A∩B) = 1 - (3/4)(3/5) = 11/20."
+        ]
+      }
+    },
+    "maths-probability_Q102": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Here α + β = 9 and αβ = 11. Thus α² + β² = (9)² − 2(11) = 59.",
+        "hi": "यहाँ α + β = 9 तथा αβ = 11 है। अतः α² + β² = (9)² − 2(11) = 59।"
+      },
+      "steps": {
+        "en": [
+          "Here α + β = 9 and αβ = 11. Thus α² + β² = (9)² − 2(11) = 59."
+        ],
+        "hi": [
+          "यहाँ α + β = 9 तथा αβ = 11 है। अतः α² + β² = (9)² − 2(11) = 59।"
+        ]
+      }
+    },
+    "maths-probability_Q103": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Integrating ∫₀^(1/2) 4x^3 dx = (1/2)^4 = 1/16.",
+        "hi": "समाकलन से P(X ≤ 1/2) = 1/16।"
+      },
+      "steps": {
+        "en": [
+          "Integrating ∫₀^(1/2) 4x^3 dx = (1/2)^4 = 1/16."
+        ],
+        "hi": [
+          "समाकलन से P(X ≤ 1/2) = 1/16।"
+        ]
+      }
+    },
+    "maths-probability_Q104": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "det = (11)(13) − (6)(1) = 143 − 6 = 137.",
+        "hi": "सारणिक = (11)(13) − (6)(1) = 143 − 6 = 137।"
+      },
+      "steps": {
+        "en": [
+          "det = (11)(13) − (6)(1) = 143 − 6 = 137."
+        ],
+        "hi": [
+          "सारणिक = (11)(13) − (6)(1) = 143 − 6 = 137।"
+        ]
+      }
+    },
+    "maths-probability_Q105": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Antiderivative is x³ + 9x². Evaluating from 0 to 7 gives 7³ + 9(7)² = 784.",
+        "hi": "प्रतिअवकलज x³ + 9x² है। 0 से 7 तक मान रखने पर 7³ + 9(7)² = 784 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Antiderivative is x³ + 9x². Evaluating from 0 to 7 gives 7³ + 9(7)² = 784."
+        ],
+        "hi": [
+          "प्रतिअवकलज x³ + 9x² है। 0 से 7 तक मान रखने पर 7³ + 9(7)² = 784 प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-probability_Q106": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "C(4,2)/C(52,2) = 6/1326 = 1/221.",
+        "hi": "C(4,2)/C(52,2) = 6/1326 = 1/221।"
+      },
+      "steps": {
+        "en": [
+          "C(4,2)/C(52,2) = 6/1326 = 1/221."
+        ],
+        "hi": [
+          "C(4,2)/C(52,2) = 6/1326 = 1/221।"
+        ]
+      }
+    },
+    "maths-probability_Q107": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "C(14, 2) = 14×13/2 = 91. Adding 11 gives 102.",
+        "hi": "C(14, 2) = 14×13/2 = 91। इसमें 11 जोड़ने पर 102 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "C(14, 2) = 14×13/2 = 91. Adding 11 gives 102."
+        ],
+        "hi": [
+          "C(14, 2) = 14×13/2 = 91। इसमें 11 जोड़ने पर 102 प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-probability_Q108": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Here α + β = 13 and αβ = 11. Thus α² + β² = (13)² − 2(11) = 147.",
+        "hi": "यहाँ α + β = 13 तथा αβ = 11 है। अतः α² + β² = (13)² − 2(11) = 147।"
+      },
+      "steps": {
+        "en": [
+          "Here α + β = 13 and αβ = 11. Thus α² + β² = (13)² − 2(11) = 147."
+        ],
+        "hi": [
+          "यहाँ α + β = 13 तथा αβ = 11 है। अतः α² + β² = (13)² − 2(11) = 147।"
+        ]
+      }
+    },
+    "maths-probability_Q109": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "[two independent trials] Linearity of expectation gives 1/4 + 1/5 = 9/20.",
+        "hi": "[two independent trials] Linearity of expectation देता है 1/4 + 1/5 = 9/20."
+      },
+      "steps": {
+        "en": [
+          "[two independent trials] Linearity of expectation gives 1/4 + 1/5 = 9/20."
+        ],
+        "hi": [
+          "[two independent trials] Linearity of expectation देता है 1/4 + 1/5 = 9/20."
+        ]
+      }
+    },
+    "maths-probability_Q110": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "[autonomous dual sensors] Linearity of expectation gives 1/2 + 2/5 = 9/10.",
+        "hi": "[autonomous dual sensors] Linearity of expectation देता है 1/2 + 2/5 = 9/10."
+      },
+      "steps": {
+        "en": [
+          "[autonomous dual sensors] Linearity of expectation gives 1/2 + 2/5 = 9/10."
+        ],
+        "hi": [
+          "[autonomous dual sensors] Linearity of expectation देता है 1/2 + 2/5 = 9/10."
+        ]
+      }
+    },
+    "maths-probability_Q111": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "[parallel relay switches] Linearity of expectation gives 3/4 + 3/5 = 27/20.",
+        "hi": "[parallel relay switches] Linearity of expectation देता है 3/4 + 3/5 = 27/20."
+      },
+      "steps": {
+        "en": [
+          "[parallel relay switches] Linearity of expectation gives 3/4 + 3/5 = 27/20."
+        ],
+        "hi": [
+          "[parallel relay switches] Linearity of expectation देता है 3/4 + 3/5 = 27/20."
+        ]
+      }
+    },
+    "maths-probability_Q112": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "det = (15)(13) − (6)(1) = 195 − 6 = 189.",
+        "hi": "सारणिक = (15)(13) − (6)(1) = 195 − 6 = 189।"
+      },
+      "steps": {
+        "en": [
+          "det = (15)(13) − (6)(1) = 195 − 6 = 189."
+        ],
+        "hi": [
+          "सारणिक = (15)(13) − (6)(1) = 195 − 6 = 189।"
+        ]
+      }
+    },
+    "maths-probability_Q113": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Antiderivative is x³ + 13x². Evaluating from 0 to 7 gives 7³ + 13(7)² = 980.",
+        "hi": "प्रतिअवकलज x³ + 13x² है। 0 से 7 तक मान रखने पर 7³ + 13(7)² = 980 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Antiderivative is x³ + 13x². Evaluating from 0 to 7 gives 7³ + 13(7)² = 980."
+        ],
+        "hi": [
+          "प्रतिअवकलज x³ + 13x² है। 0 से 7 तक मान रखने पर 7³ + 13(7)² = 980 प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-probability_Q114": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "C(18, 2) = 18×17/2 = 153. Adding 11 gives 164.",
+        "hi": "C(18, 2) = 18×17/2 = 153। इसमें 11 जोड़ने पर 164 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "C(18, 2) = 18×17/2 = 153. Adding 11 gives 164."
+        ],
+        "hi": [
+          "C(18, 2) = 18×17/2 = 153। इसमें 11 जोड़ने पर 164 प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-probability_Q115": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Linearity of expectation: 4(6) - 2 = 22.",
+        "hi": "प्रत्याशा की रैखिकता से मान 22 है।"
+      },
+      "steps": {
+        "en": [
+          "Linearity of expectation: 4(6) - 2 = 22."
+        ],
+        "hi": [
+          "प्रत्याशा की रैखिकता से मान 22 है।"
+        ]
+      }
+    },
+    "maths-probability_Q116": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Second moment formula Var(X) + (E[X])² = 4 + 3² = 13.",
+        "hi": "E[X²] = Var(X) + (E[X])² = 13।"
+      },
+      "steps": {
+        "en": [
+          "Second moment formula Var(X) + (E[X])² = 4 + 3² = 13."
+        ],
+        "hi": [
+          "E[X²] = Var(X) + (E[X])² = 13।"
+        ]
+      }
+    },
+    "maths-probability_Q117": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Disjoint union adds directly: 1/3 + 1/4 = 7/12.",
+        "hi": "अपवर्जी घटनाओं के लिए P(A∪B) = 7/12।"
+      },
+      "steps": {
+        "en": [
+          "Disjoint union adds directly: 1/3 + 1/4 = 7/12."
+        ],
+        "hi": [
+          "अपवर्जी घटनाओं के लिए P(A∪B) = 7/12।"
+        ]
+      }
+    },
+    "maths-probability_Q118": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Binomial mean μ = np = 20/(3) = 20/3.",
+        "hi": "द्विपद माध्य np = 20/3।"
+      },
+      "steps": {
+        "en": [
+          "Binomial mean μ = np = 20/(3) = 20/3."
+        ],
+        "hi": [
+          "द्विपद माध्य np = 20/3।"
+        ]
+      }
+    },
+    "maths-probability_Q119": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Normalization (1 + 2 + 2)c = 1 gives c = 1/5.",
+        "hi": "कुल प्रायिकता 1 से c = 1/5।"
+      },
+      "steps": {
+        "en": [
+          "Normalization (1 + 2 + 2)c = 1 gives c = 1/5."
+        ],
+        "hi": [
+          "कुल प्रायिकता 1 से c = 1/5।"
+        ]
+      }
+    },
+    "maths-probability_Q120": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "[symmetric decimal pair] Linearity of expectation gives 1/4 + 3/4 = 1.",
+        "hi": "[symmetric decimal pair] Linearity of expectation देता है 1/4 + 3/4 = 1."
+      },
+      "steps": {
+        "en": [
+          "[symmetric decimal pair] Linearity of expectation gives 1/4 + 3/4 = 1."
+        ],
+        "hi": [
+          "[symmetric decimal pair] Linearity of expectation देता है 1/4 + 3/4 = 1."
+        ]
+      }
+    },
+    "maths-probability_Q121": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "[four-trial quarter-rate model] Binomial mean n·p = 4·(1/4) = 1.",
+        "hi": "गणना के अनुसार: [four-trial quarter-rate model] Binomial mean n·p = 4·(1/4) = 1."
+      },
+      "steps": {
+        "en": [
+          "[four-trial quarter-rate model] Binomial mean n·p = 4·(1/4) = 1."
+        ],
+        "hi": [
+          "गणना के अनुसार: [four-trial quarter-rate model] Binomial mean n·p = 4·(1/4) = 1."
+        ]
+      }
+    },
+    "maths-probability_Q122": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "[five-trial decimal-rate model] Binomial mean n·p = 5·(1/5) = 1.",
+        "hi": "गणना के अनुसार: [five-trial decimal-rate model] Binomial mean n·p = 5·(1/5) = 1."
+      },
+      "steps": {
+        "en": [
+          "[five-trial decimal-rate model] Binomial mean n·p = 5·(1/5) = 1."
+        ],
+        "hi": [
+          "गणना के अनुसार: [five-trial decimal-rate model] Binomial mean n·p = 5·(1/5) = 1."
+        ]
+      }
+    },
+    "maths-probability_Q123": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "[six-trial symmetric-coin model] Binomial mean n·p = 6·(1/2) = 3.",
+        "hi": "गणना के अनुसार: [six-trial symmetric-coin model] Binomial mean n·p = 6·(1/2) = 3."
+      },
+      "steps": {
+        "en": [
+          "[six-trial symmetric-coin model] Binomial mean n·p = 6·(1/2) = 3."
+        ],
+        "hi": [
+          "गणना के अनुसार: [six-trial symmetric-coin model] Binomial mean n·p = 6·(1/2) = 3."
+        ]
+      }
+    },
+    "maths-probability_Q124": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Product of complements (1-1/3)(1-1/4) = 1/2.",
+        "hi": "पूरकों के गुणनफल से मान 1/2 है।"
+      },
+      "steps": {
+        "en": [
+          "Product of complements (1-1/3)(1-1/4) = 1/2."
+        ],
+        "hi": [
+          "पूरकों के गुणनफल से मान 1/2 है।"
+        ]
+      }
+    },
+    "maths-probability_Q125": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Complement of all tails: 1 - (1/2)^3 = 7/8.",
+        "hi": "सभी पट आने का पूरक: 1 - (1/2)^3 = 7/8।"
+      },
+      "steps": {
+        "en": [
+          "Complement of all tails: 1 - (1/2)^3 = 7/8."
+        ],
+        "hi": [
+          "सभी पट आने का पूरक: 1 - (1/2)^3 = 7/8।"
+        ]
+      }
+    },
+    "maths-probability_Q126": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "[three-trial sixty-percent model] Binomial mean n·p = 3·(3/5) = 9/5.",
+        "hi": "गणना के अनुसार: [three-trial sixty-percent model] Binomial mean n·p = 3·(3/5) = 9/5."
+      },
+      "steps": {
+        "en": [
+          "[three-trial sixty-percent model] Binomial mean n·p = 3·(3/5) = 9/5."
+        ],
+        "hi": [
+          "गणना के अनुसार: [three-trial sixty-percent model] Binomial mean n·p = 3·(3/5) = 9/5."
+        ]
+      }
+    },
+    "maths-probability_Q127": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Combinatorial ratio C(3,2)/C(5,2) = 3/10.",
+        "hi": "C(3,2)/C(5,2) = 3/10।"
+      },
+      "steps": {
+        "en": [
+          "Combinatorial ratio C(3,2)/C(5,2) = 3/10."
+        ],
+        "hi": [
+          "C(3,2)/C(5,2) = 3/10।"
+        ]
+      }
+    },
+    "maths-probability_Q128": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Symmetric difference P(A)+P(B)-2P(A∩B) = 7/12.",
+        "hi": "P(A)+P(B)-2P(A∩B) = 7/12।"
+      },
+      "steps": {
+        "en": [
+          "Symmetric difference P(A)+P(B)-2P(A∩B) = 7/12."
+        ],
+        "hi": [
+          "P(A)+P(B)-2P(A∩B) = 7/12।"
+        ]
+      }
+    },
+    "maths-probability_Q129": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Linearity of expectation: 4(9) - 3 = 33.",
+        "hi": "प्रत्याशा की रैखिकता से मान 33 है।"
+      },
+      "steps": {
+        "en": [
+          "Linearity of expectation: 4(9) - 3 = 33."
+        ],
+        "hi": [
+          "प्रत्याशा की रैखिकता से मान 33 है।"
+        ]
+      }
+    },
+    "maths-probability_Q130": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "[odds-driven three-trial process] Binomial mean n·p = 3·(3/4) = 9/4.",
+        "hi": "गणना के अनुसार: [odds-driven three-trial process] Binomial mean n·p = 3·(3/4) = 9/4."
+      },
+      "steps": {
+        "en": [
+          "[odds-driven three-trial process] Binomial mean n·p = 3·(3/4) = 9/4."
+        ],
+        "hi": [
+          "गणना के अनुसार: [odds-driven three-trial process] Binomial mean n·p = 3·(3/4) = 9/4."
+        ]
+      }
+    },
+    "maths-probability_Q131": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "[seven-trial half-rate process] Binomial mean n·p = 7·(1/2) = 7/2.",
+        "hi": "गणना के अनुसार: [seven-trial half-rate process] Binomial mean n·p = 7·(1/2) = 7/2."
+      },
+      "steps": {
+        "en": [
+          "[seven-trial half-rate process] Binomial mean n·p = 7·(1/2) = 7/2."
+        ],
+        "hi": [
+          "गणना के अनुसार: [seven-trial half-rate process] Binomial mean n·p = 7·(1/2) = 7/2."
+        ]
+      }
+    },
+    "maths-probability_Q132": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Second moment formula Var(X) + (E[X])² = 6 + 4² = 22.",
+        "hi": "E[X²] = Var(X) + (E[X])² = 22।"
+      },
+      "steps": {
+        "en": [
+          "Second moment formula Var(X) + (E[X])² = 6 + 4² = 22."
+        ],
+        "hi": [
+          "E[X²] = Var(X) + (E[X])² = 22।"
+        ]
+      }
+    },
+    "maths-probability_Q133": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "[four-trial quarter-rate model] Binomial variance n·p·(1-p) = 4·(1/4)·(3/4) = 3/4.",
+        "hi": "गणना के अनुसार: [four-trial quarter-rate model] Binomial variance n·p·(1-p) = 4·(1/4)·(3/4) = 3/4."
+      },
+      "steps": {
+        "en": [
+          "[four-trial quarter-rate model] Binomial variance n·p·(1-p) = 4·(1/4)·(3/4) = 3/4."
+        ],
+        "hi": [
+          "गणना के अनुसार: [four-trial quarter-rate model] Binomial variance n·p·(1-p) = 4·(1/4)·(3/4) = 3/4."
+        ]
+      }
+    },
+    "maths-probability_Q134": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "[five-trial decimal-rate model] Binomial variance n·p·(1-p) = 5·(1/5)·(4/5) = 4/5.",
+        "hi": "गणना के अनुसार: [five-trial decimal-rate model] Binomial variance n·p·(1-p) = 5·(1/5)·(4/5) = 4/5."
+      },
+      "steps": {
+        "en": [
+          "[five-trial decimal-rate model] Binomial variance n·p·(1-p) = 5·(1/5)·(4/5) = 4/5."
+        ],
+        "hi": [
+          "गणना के अनुसार: [five-trial decimal-rate model] Binomial variance n·p·(1-p) = 5·(1/5)·(4/5) = 4/5."
+        ]
+      }
+    },
+    "maths-probability_Q135": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "[six-trial symmetric-coin model] Binomial variance n·p·(1-p) = 6·(1/2)·(1/2) = 3/2.",
+        "hi": "गणना के अनुसार: [six-trial symmetric-coin model] Binomial variance n·p·(1-p) = 6·(1/2)·(1/2) = 3/2."
+      },
+      "steps": {
+        "en": [
+          "[six-trial symmetric-coin model] Binomial variance n·p·(1-p) = 6·(1/2)·(1/2) = 3/2."
+        ],
+        "hi": [
+          "गणना के अनुसार: [six-trial symmetric-coin model] Binomial variance n·p·(1-p) = 6·(1/2)·(1/2) = 3/2."
+        ]
+      }
+    },
+    "maths-probability_Q136": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Disjoint union adds directly: 1/4 + 1/5 = 9/20.",
+        "hi": "अपवर्जी घटनाओं के लिए P(A∪B) = 9/20।"
+      },
+      "steps": {
+        "en": [
+          "Disjoint union adds directly: 1/4 + 1/5 = 9/20."
+        ],
+        "hi": [
+          "अपवर्जी घटनाओं के लिए P(A∪B) = 9/20।"
+        ]
+      }
+    },
+    "maths-probability_Q137": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Binomial mean μ = np = 30/(4) = 15/2.",
+        "hi": "द्विपद माध्य np = 15/2।"
+      },
+      "steps": {
+        "en": [
+          "Binomial mean μ = np = 30/(4) = 15/2."
+        ],
+        "hi": [
+          "द्विपद माध्य np = 15/2।"
+        ]
+      }
+    },
+    "maths-probability_Q138": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Normalization (1 + 2 + 3)c = 1 gives c = 1/6.",
+        "hi": "कुल प्रायिकता 1 से c = 1/6।"
+      },
+      "steps": {
+        "en": [
+          "Normalization (1 + 2 + 3)c = 1 gives c = 1/6."
+        ],
+        "hi": [
+          "कुल प्रायिकता 1 से c = 1/6।"
+        ]
+      }
+    },
+    "maths-probability_Q139": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Product of complements (1-1/4)(1-1/5) = 3/5.",
+        "hi": "पूरकों के गुणनफल से मान 3/5 है।"
+      },
+      "steps": {
+        "en": [
+          "Product of complements (1-1/4)(1-1/5) = 3/5."
+        ],
+        "hi": [
+          "पूरकों के गुणनफल से मान 3/5 है।"
+        ]
+      }
+    },
+    "maths-probability_Q140": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Complement of all tails: 1 - (1/2)^4 = 15/16.",
+        "hi": "सभी पट आने का पूरक: 1 - (1/2)^4 = 15/16।"
+      },
+      "steps": {
+        "en": [
+          "Complement of all tails: 1 - (1/2)^4 = 15/16."
+        ],
+        "hi": [
+          "सभी पट आने का पूरक: 1 - (1/2)^4 = 15/16।"
+        ]
+      }
+    },
+    "maths-probability_Q141": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Combinatorial ratio C(3,2)/C(6,2) = 1/5.",
+        "hi": "C(3,2)/C(6,2) = 1/5।"
+      },
+      "steps": {
+        "en": [
+          "Combinatorial ratio C(3,2)/C(6,2) = 1/5."
+        ],
+        "hi": [
+          "C(3,2)/C(6,2) = 1/5।"
+        ]
+      }
+    },
+    "maths-probability_Q142": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Symmetric difference P(A)+P(B)-2P(A∩B) = 7/12.",
+        "hi": "P(A)+P(B)-2P(A∩B) = 7/12।"
+      },
+      "steps": {
+        "en": [
+          "Symmetric difference P(A)+P(B)-2P(A∩B) = 7/12."
+        ],
+        "hi": [
+          "P(A)+P(B)-2P(A∩B) = 7/12।"
+        ]
+      }
+    },
+    "maths-probability_Q143": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Here α + β = 17 and αβ = 11. Thus α² + β² = (17)² − 2(11) = 267.",
+        "hi": "यहाँ α + β = 17 तथा αβ = 11 है। अतः α² + β² = (17)² − 2(11) = 267।"
+      },
+      "steps": {
+        "en": [
+          "Here α + β = 17 and αβ = 11. Thus α² + β² = (17)² − 2(11) = 267."
+        ],
+        "hi": [
+          "यहाँ α + β = 17 तथा αβ = 11 है। अतः α² + β² = (17)² − 2(11) = 267।"
+        ]
+      }
+    },
+    "maths-probability_Q144": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "[four-trial quarter-rate model] Var(X)+(E[X])^2 = 3/4 + 1 = 7/4.",
+        "hi": "गणना के अनुसार: [four-trial quarter-rate model] Var(X)+(E[X])^2 = 3/4 + 1 = 7/4."
+      },
+      "steps": {
+        "en": [
+          "[four-trial quarter-rate model] Var(X)+(E[X])^2 = 3/4 + 1 = 7/4."
+        ],
+        "hi": [
+          "गणना के अनुसार: [four-trial quarter-rate model] Var(X)+(E[X])^2 = 3/4 + 1 = 7/4."
+        ]
+      }
+    },
+    "maths-probability_Q145": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "[five-trial decimal-rate model] Var(X)+(E[X])^2 = 4/5 + 1 = 9/5.",
+        "hi": "गणना के अनुसार: [five-trial decimal-rate model] Var(X)+(E[X])^2 = 4/5 + 1 = 9/5."
+      },
+      "steps": {
+        "en": [
+          "[five-trial decimal-rate model] Var(X)+(E[X])^2 = 4/5 + 1 = 9/5."
+        ],
+        "hi": [
+          "गणना के अनुसार: [five-trial decimal-rate model] Var(X)+(E[X])^2 = 4/5 + 1 = 9/5."
+        ]
+      }
+    },
+    "maths-probability_Q146": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "[six-trial symmetric-coin model] Var(X)+(E[X])^2 = 3/2 + 9 = 21/2.",
+        "hi": "गणना के अनुसार: [six-trial symmetric-coin model] Var(X)+(E[X])^2 = 3/2 + 9 = 21/2."
+      },
+      "steps": {
+        "en": [
+          "[six-trial symmetric-coin model] Var(X)+(E[X])^2 = 3/2 + 9 = 21/2."
+        ],
+        "hi": [
+          "गणना के अनुसार: [six-trial symmetric-coin model] Var(X)+(E[X])^2 = 3/2 + 9 = 21/2."
+        ]
+      }
+    },
+    "maths-probability_Q147": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "det = (19)(13) − (6)(1) = 247 − 6 = 241.",
+        "hi": "सारणिक = (19)(13) − (6)(1) = 247 − 6 = 241।"
+      },
+      "steps": {
+        "en": [
+          "det = (19)(13) − (6)(1) = 247 − 6 = 241."
+        ],
+        "hi": [
+          "सारणिक = (19)(13) − (6)(1) = 247 − 6 = 241।"
+        ]
+      }
+    },
+    "maths-probability_Q148": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Antiderivative is x³ + 17x². Evaluating from 0 to 7 gives 7³ + 17(7)² = 1176.",
+        "hi": "प्रतिअवकलज x³ + 17x² है। 0 से 7 तक मान रखने पर 7³ + 17(7)² = 1176 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Antiderivative is x³ + 17x². Evaluating from 0 to 7 gives 7³ + 17(7)² = 1176."
+        ],
+        "hi": [
+          "प्रतिअवकलज x³ + 17x² है। 0 से 7 तक मान रखने पर 7³ + 17(7)² = 1176 प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-probability_Q149": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "[three-trial sixty-percent model] Var(X)+(E[X])^2 = 18/25 + 81/25 = 99/25.",
+        "hi": "गणना के अनुसार: [three-trial sixty-percent model] Var(X)+(E[X])^2 = 18/25 + 81/25 = 99/25."
+      },
+      "steps": {
+        "en": [
+          "[three-trial sixty-percent model] Var(X)+(E[X])^2 = 18/25 + 81/25 = 99/25."
+        ],
+        "hi": [
+          "गणना के अनुसार: [three-trial sixty-percent model] Var(X)+(E[X])^2 = 18/25 + 81/25 = 99/25."
+        ]
+      }
+    },
+    "maths-probability_Q150": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "C(22, 2) = 22×21/2 = 231. Adding 11 gives 242.",
+        "hi": "C(22, 2) = 22×21/2 = 231। इसमें 11 जोड़ने पर 242 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "C(22, 2) = 22×21/2 = 231. Adding 11 gives 242."
+        ],
+        "hi": [
+          "C(22, 2) = 22×21/2 = 231। इसमें 11 जोड़ने पर 242 प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-probability_Q151": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "In the unit square [0, 1]², |x − y| ≤ 1/4 excludes two corner triangles of side 1 − 1/4. Area = 1 − (1 − 1/4)² = 7/16.",
+        "hi": "इकाई वर्ग में |x − y| ≤ 1/4 का क्षेत्रफल = 1 − (1 − 1/4)² = 7/16।"
+      },
+      "steps": {
+        "en": [
+          "Model arrival times (x, y) in [0, 60]².",
+          "Area(|x−y| ≤ 15) / 60² = 7/16."
+        ],
+        "hi": [
+          "आगमन समय को [0, 60]² वर्ग में निरूपित करें।",
+          "प्रायिकता = 7/16।"
+        ]
+      }
+    },
+    "maths-probability_Q152": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "A triangle inscribed in a circle is right-angled iff one side is a diameter. There are 4 diameters and 6 choices for the third vertex ⇒ 24 / C(8, 3) = 3/7.",
+        "hi": "वृत्त में अंकित त्रिभुज समकोण होता है यदि एक भुजा व्यास हो। अनुकूल त्रिभुज = 4 × 6 = 24, अतः प्रायिकता = 3/7।"
+      },
+      "steps": {
+        "en": [
+          "Count diameters = 4; third vertex choices = 6.",
+          "P = 24/56 = 3/7."
+        ],
+        "hi": [
+          "व्यासों की संख्या गिनें।",
+          "प्रायिकता = 3/7।"
+        ]
+      }
+    },
+    "maths-probability_Q153": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Normalization (1 + 2 + 4)c = 1 gives c = 1/7.",
+        "hi": "कुल प्रायिकता 1 से c = 1/7।"
+      },
+      "steps": {
+        "en": [
+          "Normalization (1 + 2 + 4)c = 1 gives c = 1/7."
+        ],
+        "hi": [
+          "कुल प्रायिकता 1 से c = 1/7।"
+        ]
+      }
+    },
+    "maths-probability_Q154": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Here α + β = 4 and αβ = 12. Thus α² + β² = (4)² − 2(12) = -8.",
+        "hi": "यहाँ α + β = 4 तथा αβ = 12 है। अतः α² + β² = (4)² − 2(12) = -8।"
+      },
+      "steps": {
+        "en": [
+          "Here α + β = 4 and αβ = 12. Thus α² + β² = (4)² − 2(12) = -8."
+        ],
+        "hi": [
+          "यहाँ α + β = 4 तथा αβ = 12 है। अतः α² + β² = (4)² − 2(12) = -8।"
+        ]
+      }
+    },
+    "maths-probability_Q155": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "[seven-trial half-rate process] Var(X)+(E[X])^2 = 7/4 + 49/4 = 14.",
+        "hi": "गणना के अनुसार: [seven-trial half-rate process] Var(X)+(E[X])^2 = 7/4 + 49/4 = 14."
+      },
+      "steps": {
+        "en": [
+          "[seven-trial half-rate process] Var(X)+(E[X])^2 = 7/4 + 49/4 = 14."
+        ],
+        "hi": [
+          "गणना के अनुसार: [seven-trial half-rate process] Var(X)+(E[X])^2 = 7/4 + 49/4 = 14."
+        ]
+      }
+    },
+    "maths-probability_Q156": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "[three-trial fifth-rate process] Var(X)+(E[X])^2 = 12/25 + 9/25 = 21/25.",
+        "hi": "गणना के अनुसार: [three-trial fifth-rate process] Var(X)+(E[X])^2 = 12/25 + 9/25 = 21/25."
+      },
+      "steps": {
+        "en": [
+          "[three-trial fifth-rate process] Var(X)+(E[X])^2 = 12/25 + 9/25 = 21/25."
+        ],
+        "hi": [
+          "गणना के अनुसार: [three-trial fifth-rate process] Var(X)+(E[X])^2 = 12/25 + 9/25 = 21/25."
+        ]
+      }
+    },
+    "maths-probability_Q157": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "[four-trial quarter-rate model] Failure in all 4 trials: (1-1/4)^4 = 81/256.",
+        "hi": "गणना के अनुसार: [four-trial quarter-rate model] Failure in all 4 trials: (1-1/4)^4 = 81/256."
+      },
+      "steps": {
+        "en": [
+          "[four-trial quarter-rate model] Failure in all 4 trials: (1-1/4)^4 = 81/256."
+        ],
+        "hi": [
+          "गणना के अनुसार: [four-trial quarter-rate model] Failure in all 4 trials: (1-1/4)^4 = 81/256."
+        ]
+      }
+    },
+    "maths-probability_Q158": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "[five-trial decimal-rate model] Failure in all 5 trials: (1-1/5)^5 = 1024/3125.",
+        "hi": "गणना के अनुसार: [five-trial decimal-rate model] Failure in all 5 trials: (1-1/5)^5 = 1024/3125."
+      },
+      "steps": {
+        "en": [
+          "[five-trial decimal-rate model] Failure in all 5 trials: (1-1/5)^5 = 1024/3125."
+        ],
+        "hi": [
+          "गणना के अनुसार: [five-trial decimal-rate model] Failure in all 5 trials: (1-1/5)^5 = 1024/3125."
+        ]
+      }
+    },
+    "maths-probability_Q159": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "[six-trial symmetric-coin model] Failure in all 6 trials: (1-1/2)^6 = 1/64.",
+        "hi": "गणना के अनुसार: [six-trial symmetric-coin model] Failure in all 6 trials: (1-1/2)^6 = 1/64."
+      },
+      "steps": {
+        "en": [
+          "[six-trial symmetric-coin model] Failure in all 6 trials: (1-1/2)^6 = 1/64."
+        ],
+        "hi": [
+          "गणना के अनुसार: [six-trial symmetric-coin model] Failure in all 6 trials: (1-1/2)^6 = 1/64."
+        ]
+      }
+    },
+    "maths-probability_Q160": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "det = (6)(14) − (6)(1) = 84 − 6 = 78.",
+        "hi": "सारणिक = (6)(14) − (6)(1) = 84 − 6 = 78।"
+      },
+      "steps": {
+        "en": [
+          "det = (6)(14) − (6)(1) = 84 − 6 = 78."
+        ],
+        "hi": [
+          "सारणिक = (6)(14) − (6)(1) = 84 − 6 = 78।"
+        ]
+      }
+    },
+    "maths-probability_Q161": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Antiderivative is x³ + 4x². Evaluating from 0 to 7 gives 7³ + 4(7)² = 539.",
+        "hi": "प्रतिअवकलज x³ + 4x² है। 0 से 7 तक मान रखने पर 7³ + 4(7)² = 539 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Antiderivative is x³ + 4x². Evaluating from 0 to 7 gives 7³ + 4(7)² = 539."
+        ],
+        "hi": [
+          "प्रतिअवकलज x³ + 4x² है। 0 से 7 तक मान रखने पर 7³ + 4(7)² = 539 प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-probability_Q162": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "C(9, 2) = 9×8/2 = 36. Adding 12 gives 48.",
+        "hi": "C(9, 2) = 9×8/2 = 36। इसमें 12 जोड़ने पर 48 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "C(9, 2) = 9×8/2 = 36. Adding 12 gives 48."
+        ],
+        "hi": [
+          "C(9, 2) = 9×8/2 = 36। इसमें 12 जोड़ने पर 48 प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-probability_Q163": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Binomial mode ⌊(n+1)p⌋ = ⌊(11)/3⌋ = 3.",
+        "hi": "द्विपद बहुलक ⌊(n+1)p⌋ = 3।"
+      },
+      "steps": {
+        "en": [
+          "Binomial mode ⌊(n+1)p⌋ = ⌊(11)/3⌋ = 3."
+        ],
+        "hi": [
+          "द्विपद बहुलक ⌊(n+1)p⌋ = 3।"
+        ]
+      }
+    },
+    "maths-probability_Q164": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Geometric expectation 1/p = 4.",
+        "hi": "ज्यामितीय प्रत्याशा 1/p = 4।"
+      },
+      "steps": {
+        "en": [
+          "Geometric expectation 1/p = 4."
+        ],
+        "hi": [
+          "ज्यामितीय प्रत्याशा 1/p = 4।"
+        ]
+      }
+    },
+    "maths-probability_Q165": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Geometric variance (1-p)/p² = (2/3)·(3)² = 6.",
+        "hi": "ज्यामितीय प्रसरण = 6।"
+      },
+      "steps": {
+        "en": [
+          "Geometric variance (1-p)/p² = (2/3)·(3)² = 6."
+        ],
+        "hi": [
+          "ज्यामितीय प्रसरण = 6।"
+        ]
+      }
+    },
+    "maths-probability_Q166": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Ratio P(1)/P(0) = λ = 2, and for Poisson Var(X) = λ = 2.",
+        "hi": "λ = 2 तथा प्वासों प्रसरण = λ = 2।"
+      },
+      "steps": {
+        "en": [
+          "Ratio P(1)/P(0) = λ = 2, and for Poisson Var(X) = λ = 2."
+        ],
+        "hi": [
+          "λ = 2 तथा प्वासों प्रसरण = λ = 2।"
+        ]
+      }
+    },
+    "maths-probability_Q167": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Independent Poisson sum has parameter λ₁+λ₂ = 2+4 = 6.",
+        "hi": "स्वतंत्र प्वासों योग का माध्य = 6।"
+      },
+      "steps": {
+        "en": [
+          "Independent Poisson sum has parameter λ₁+λ₂ = 2+4 = 6."
+        ],
+        "hi": [
+          "स्वतंत्र प्वासों योग का माध्य = 6।"
+        ]
+      }
+    },
+    "maths-probability_Q168": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Uniform interval variance (b-a)²/12 = (5)²/12 = 25/12.",
+        "hi": "एकसमान बंटन प्रसरण = 25/12।"
+      },
+      "steps": {
+        "en": [
+          "Uniform interval variance (b-a)²/12 = (5)²/12 = 25/12."
+        ],
+        "hi": [
+          "एकसमान बंटन प्रसरण = 25/12।"
+        ]
+      }
+    },
+    "maths-probability_Q169": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "[four-trial quarter-rate model] Complement 1 - P(X=0) = 1 - (3/4)^4 = 175/256.",
+        "hi": "गणना के अनुसार: [four-trial quarter-rate model] Complement 1 - P(X=0) = 1 - (3/4)^4 = 175/256."
+      },
+      "steps": {
+        "en": [
+          "[four-trial quarter-rate model] Complement 1 - P(X=0) = 1 - (3/4)^4 = 175/256."
+        ],
+        "hi": [
+          "गणना के अनुसार: [four-trial quarter-rate model] Complement 1 - P(X=0) = 1 - (3/4)^4 = 175/256."
+        ]
+      }
+    },
+    "maths-probability_Q170": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "[five-trial decimal-rate model] Complement 1 - P(X=0) = 1 - (4/5)^5 = 2101/3125.",
+        "hi": "गणना के अनुसार: [five-trial decimal-rate model] Complement 1 - P(X=0) = 1 - (4/5)^5 = 2101/3125."
+      },
+      "steps": {
+        "en": [
+          "[five-trial decimal-rate model] Complement 1 - P(X=0) = 1 - (4/5)^5 = 2101/3125."
+        ],
+        "hi": [
+          "गणना के अनुसार: [five-trial decimal-rate model] Complement 1 - P(X=0) = 1 - (4/5)^5 = 2101/3125."
+        ]
+      }
+    },
+    "maths-probability_Q171": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "[six-trial symmetric-coin model] Complement 1 - P(X=0) = 1 - (1/2)^6 = 63/64.",
+        "hi": "गणना के अनुसार: [six-trial symmetric-coin model] Complement 1 - P(X=0) = 1 - (1/2)^6 = 63/64."
+      },
+      "steps": {
+        "en": [
+          "[six-trial symmetric-coin model] Complement 1 - P(X=0) = 1 - (1/2)^6 = 63/64."
+        ],
+        "hi": [
+          "गणना के अनुसार: [six-trial symmetric-coin model] Complement 1 - P(X=0) = 1 - (1/2)^6 = 63/64."
+        ]
+      }
+    },
+    "maths-probability_Q172": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Length ratio (4 - 1)/(4) = 3/4.",
+        "hi": "लंबाई अनुपात (4-1)/(4) = 3/4।"
+      },
+      "steps": {
+        "en": [
+          "Length ratio (4 - 1)/(4) = 3/4."
+        ],
+        "hi": [
+          "लंबाई अनुपात (4-1)/(4) = 3/4।"
+        ]
+      }
+    },
+    "maths-probability_Q173": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Exponential mean 1/λ = 1/2 hours.",
+        "hi": "चरघातांकी माध्य = 1/2 घंटे।"
+      },
+      "steps": {
+        "en": [
+          "Exponential mean 1/λ = 1/2 hours."
+        ],
+        "hi": [
+          "चरघातांकी माध्य = 1/2 घंटे।"
+        ]
+      }
+    },
+    "maths-probability_Q174": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Conditional complement 1 - P(A|B) = 1 - 1/3 = 2/3.",
+        "hi": "प्रतिबंधी पूरक = 1 - 1/3 = 2/3।"
+      },
+      "steps": {
+        "en": [
+          "Conditional complement 1 - P(A|B) = 1 - 1/3 = 2/3."
+        ],
+        "hi": [
+          "प्रतिबंधी पूरक = 1 - 1/3 = 2/3।"
+        ]
+      }
+    },
+    "maths-probability_Q175": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Law of total probability: (1/2)(1/2) + (1-1/2)(1/3) = 5/12.",
+        "hi": "संपूर्ण प्रायिकता प्रमेय से P(A) = 5/12।"
+      },
+      "steps": {
+        "en": [
+          "Law of total probability: (1/2)(1/2) + (1-1/2)(1/3) = 5/12."
+        ],
+        "hi": [
+          "संपूर्ण प्रायिकता प्रमेय से P(A) = 5/12।"
+        ]
+      }
+    },
+    "maths-probability_Q176": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Quadratic variance scaling 3²·Var(X) = 9(3) = 27.",
+        "hi": "Var(3X-4) = 9·(3) = 27।"
+      },
+      "steps": {
+        "en": [
+          "Quadratic variance scaling 3²·Var(X) = 9(3) = 27."
+        ],
+        "hi": [
+          "Var(3X-4) = 9·(3) = 27।"
+        ]
+      }
+    },
+    "maths-probability_Q177": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Dividing variance by mean gives q = 1/2, so p = 1/2 and n = mean/p = 6.",
+        "hi": "q = Var/Mean = 1/2 से n = 6।"
+      },
+      "steps": {
+        "en": [
+          "Dividing variance by mean gives q = 1/2, so p = 1/2 and n = mean/p = 6."
+        ],
+        "hi": [
+          "q = Var/Mean = 1/2 से n = 6।"
+        ]
+      }
+    },
+    "maths-probability_Q178": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Bayes ratio (0.5×1)/(0.5×1 + 0.5×1/2) = 2/3.",
+        "hi": "बेज़ अनुपात से प्रायिकता 2/3 है।"
+      },
+      "steps": {
+        "en": [
+          "Bayes ratio (0.5×1)/(0.5×1 + 0.5×1/2) = 2/3."
+        ],
+        "hi": [
+          "बेज़ अनुपात से प्रायिकता 2/3 है।"
+        ]
+      }
+    },
+    "maths-probability_Q179": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Circular count 2·(3)! / (4)! = 2/(4) = 1/2.",
+        "hi": "वृत्तीय क्रमचय से प्रायिकता 1/2 है।"
+      },
+      "steps": {
+        "en": [
+          "Circular count 2·(3)! / (4)! = 2/(4) = 1/2."
+        ],
+        "hi": [
+          "वृत्तीय क्रमचय से प्रायिकता 1/2 है।"
+        ]
+      }
+    },
+    "maths-probability_Q180": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "[four-trial quarter-rate model] C(4,1)·(1/4)·(3/4)^3 = 27/64.",
+        "hi": "गणना के अनुसार: [four-trial quarter-rate model] C(4,1)·(1/4)·(3/4)^3 = 27/64."
+      },
+      "steps": {
+        "en": [
+          "[four-trial quarter-rate model] C(4,1)·(1/4)·(3/4)^3 = 27/64."
+        ],
+        "hi": [
+          "गणना के अनुसार: [four-trial quarter-rate model] C(4,1)·(1/4)·(3/4)^3 = 27/64."
+        ]
+      }
+    },
+    "maths-probability_Q181": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "[five-trial decimal-rate model] C(5,1)·(1/5)·(4/5)^4 = 256/625.",
+        "hi": "गणना के अनुसार: [five-trial decimal-rate model] C(5,1)·(1/5)·(4/5)^4 = 256/625."
+      },
+      "steps": {
+        "en": [
+          "[five-trial decimal-rate model] C(5,1)·(1/5)·(4/5)^4 = 256/625."
+        ],
+        "hi": [
+          "गणना के अनुसार: [five-trial decimal-rate model] C(5,1)·(1/5)·(4/5)^4 = 256/625."
+        ]
+      }
+    },
+    "maths-probability_Q182": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "[six-trial symmetric-coin model] C(6,1)·(1/2)·(1/2)^5 = 3/32.",
+        "hi": "गणना के अनुसार: [six-trial symmetric-coin model] C(6,1)·(1/2)·(1/2)^5 = 3/32."
+      },
+      "steps": {
+        "en": [
+          "[six-trial symmetric-coin model] C(6,1)·(1/2)·(1/2)^5 = 3/32."
+        ],
+        "hi": [
+          "गणना के अनुसार: [six-trial symmetric-coin model] C(6,1)·(1/2)·(1/2)^5 = 3/32."
+        ]
+      }
+    },
+    "maths-probability_Q183": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Binomial mode ⌊(n+1)p⌋ = ⌊(14)/3⌋ = 4.",
+        "hi": "द्विपद बहुलक ⌊(n+1)p⌋ = 4।"
+      },
+      "steps": {
+        "en": [
+          "Binomial mode ⌊(n+1)p⌋ = ⌊(14)/3⌋ = 4."
+        ],
+        "hi": [
+          "द्विपद बहुलक ⌊(n+1)p⌋ = 4।"
+        ]
+      }
+    },
+    "maths-probability_Q184": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Geometric expectation 1/p = 5.",
+        "hi": "ज्यामितीय प्रत्याशा 1/p = 5।"
+      },
+      "steps": {
+        "en": [
+          "Geometric expectation 1/p = 5."
+        ],
+        "hi": [
+          "ज्यामितीय प्रत्याशा 1/p = 5।"
+        ]
+      }
+    },
+    "maths-probability_Q185": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Geometric variance (1-p)/p² = (3/4)·(4)² = 12.",
+        "hi": "ज्यामितीय प्रसरण = 12।"
+      },
+      "steps": {
+        "en": [
+          "Geometric variance (1-p)/p² = (3/4)·(4)² = 12."
+        ],
+        "hi": [
+          "ज्यामितीय प्रसरण = 12।"
+        ]
+      }
+    },
+    "maths-probability_Q186": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Ratio P(1)/P(0) = λ = 3, and for Poisson Var(X) = λ = 3.",
+        "hi": "λ = 3 तथा प्वासों प्रसरण = λ = 3।"
+      },
+      "steps": {
+        "en": [
+          "Ratio P(1)/P(0) = λ = 3, and for Poisson Var(X) = λ = 3."
+        ],
+        "hi": [
+          "λ = 3 तथा प्वासों प्रसरण = λ = 3।"
+        ]
+      }
+    },
+    "maths-probability_Q187": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Independent Poisson sum has parameter λ₁+λ₂ = 3+5 = 8.",
+        "hi": "स्वतंत्र प्वासों योग का माध्य = 8।"
+      },
+      "steps": {
+        "en": [
+          "Independent Poisson sum has parameter λ₁+λ₂ = 3+5 = 8."
+        ],
+        "hi": [
+          "स्वतंत्र प्वासों योग का माध्य = 8।"
+        ]
+      }
+    },
+    "maths-probability_Q188": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Uniform interval variance (b-a)²/12 = (6)²/12 = 3.",
+        "hi": "एकसमान बंटन प्रसरण = 3।"
+      },
+      "steps": {
+        "en": [
+          "Uniform interval variance (b-a)²/12 = (6)²/12 = 3."
+        ],
+        "hi": [
+          "एकसमान बंटन प्रसरण = 3।"
+        ]
+      }
+    },
+    "maths-probability_Q189": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Length ratio (5 - 1)/(5) = 4/5.",
+        "hi": "लंबाई अनुपात (5-1)/(5) = 4/5।"
+      },
+      "steps": {
+        "en": [
+          "Length ratio (5 - 1)/(5) = 4/5."
+        ],
+        "hi": [
+          "लंबाई अनुपात (5-1)/(5) = 4/5।"
+        ]
+      }
+    },
+    "maths-probability_Q190": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "[four-trial quarter-rate model] Ratio 4·p/(1-p) = 4·(1/4)/(3/4) = 4/3.",
+        "hi": "गणना के अनुसार: [four-trial quarter-rate model] Ratio 4·p/(1-p) = 4·(1/4)/(3/4) = 4/3."
+      },
+      "steps": {
+        "en": [
+          "[four-trial quarter-rate model] Ratio 4·p/(1-p) = 4·(1/4)/(3/4) = 4/3."
+        ],
+        "hi": [
+          "गणना के अनुसार: [four-trial quarter-rate model] Ratio 4·p/(1-p) = 4·(1/4)/(3/4) = 4/3."
+        ]
+      }
+    },
+    "maths-probability_Q191": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "[five-trial decimal-rate model] Ratio 5·p/(1-p) = 5·(1/5)/(4/5) = 5/4.",
+        "hi": "गणना के अनुसार: [five-trial decimal-rate model] Ratio 5·p/(1-p) = 5·(1/5)/(4/5) = 5/4."
+      },
+      "steps": {
+        "en": [
+          "[five-trial decimal-rate model] Ratio 5·p/(1-p) = 5·(1/5)/(4/5) = 5/4."
+        ],
+        "hi": [
+          "गणना के अनुसार: [five-trial decimal-rate model] Ratio 5·p/(1-p) = 5·(1/5)/(4/5) = 5/4."
+        ]
+      }
+    },
+    "maths-probability_Q192": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "[six-trial symmetric-coin model] Ratio 6·p/(1-p) = 6·(1/2)/(1/2) = 6.",
+        "hi": "गणना के अनुसार: [six-trial symmetric-coin model] Ratio 6·p/(1-p) = 6·(1/2)/(1/2) = 6."
+      },
+      "steps": {
+        "en": [
+          "[six-trial symmetric-coin model] Ratio 6·p/(1-p) = 6·(1/2)/(1/2) = 6."
+        ],
+        "hi": [
+          "गणना के अनुसार: [six-trial symmetric-coin model] Ratio 6·p/(1-p) = 6·(1/2)/(1/2) = 6."
+        ]
+      }
+    },
+    "maths-probability_Q193": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "[four-trial high-success model] Ratio 4·p/(1-p) = 4·(3/4)/(1/4) = 12.",
+        "hi": "गणना के अनुसार: [four-trial high-success model] Ratio 4·p/(1-p) = 4·(3/4)/(1/4) = 12."
+      },
+      "steps": {
+        "en": [
+          "[four-trial high-success model] Ratio 4·p/(1-p) = 4·(3/4)/(1/4) = 12."
+        ],
+        "hi": [
+          "गणना के अनुसार: [four-trial high-success model] Ratio 4·p/(1-p) = 4·(3/4)/(1/4) = 12."
+        ]
+      }
+    },
+    "maths-probability_Q194": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "[five-trial two-fifths model] Ratio 5·p/(1-p) = 5·(2/5)/(3/5) = 10/3.",
+        "hi": "गणना के अनुसार: [five-trial two-fifths model] Ratio 5·p/(1-p) = 5·(2/5)/(3/5) = 10/3."
+      },
+      "steps": {
+        "en": [
+          "[five-trial two-fifths model] Ratio 5·p/(1-p) = 5·(2/5)/(3/5) = 10/3."
+        ],
+        "hi": [
+          "गणना के अनुसार: [five-trial two-fifths model] Ratio 5·p/(1-p) = 5·(2/5)/(3/5) = 10/3."
+        ]
+      }
+    },
+    "maths-probability_Q195": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Exponential mean 1/λ = 1/3 hours.",
+        "hi": "चरघातांकी माध्य = 1/3 घंटे।"
+      },
+      "steps": {
+        "en": [
+          "Exponential mean 1/λ = 1/3 hours."
+        ],
+        "hi": [
+          "चरघातांकी माध्य = 1/3 घंटे।"
+        ]
+      }
+    },
+    "maths-probability_Q196": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Conditional complement 1 - P(A|B) = 1 - 1/4 = 3/4.",
+        "hi": "प्रतिबंधी पूरक = 1 - 1/4 = 3/4।"
+      },
+      "steps": {
+        "en": [
+          "Conditional complement 1 - P(A|B) = 1 - 1/4 = 3/4."
+        ],
+        "hi": [
+          "प्रतिबंधी पूरक = 1 - 1/4 = 3/4।"
+        ]
+      }
+    },
+    "maths-probability_Q197": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Law of total probability: (1/3)(1/2) + (1-1/3)(1/3) = 7/18.",
+        "hi": "संपूर्ण प्रायिकता प्रमेय से P(A) = 7/18।"
+      },
+      "steps": {
+        "en": [
+          "Law of total probability: (1/3)(1/2) + (1-1/3)(1/3) = 7/18."
+        ],
+        "hi": [
+          "संपूर्ण प्रायिकता प्रमेय से P(A) = 7/18।"
+        ]
+      }
+    },
+    "maths-probability_Q198": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "[balanced six-trial process] Ratio 6·p/(1-p) = 6·(1/2)/(1/2) = 6.",
+        "hi": "गणना के अनुसार: [balanced six-trial process] Ratio 6·p/(1-p) = 6·(1/2)/(1/2) = 6."
+      },
+      "steps": {
+        "en": [
+          "[balanced six-trial process] Ratio 6·p/(1-p) = 6·(1/2)/(1/2) = 6."
+        ],
+        "hi": [
+          "गणना के अनुसार: [balanced six-trial process] Ratio 6·p/(1-p) = 6·(1/2)/(1/2) = 6."
+        ]
+      }
+    },
+    "maths-probability_Q199": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Quadratic variance scaling 3²·Var(X) = 9(4) = 36.",
+        "hi": "Var(3X-4) = 9·(4) = 36।"
+      },
+      "steps": {
+        "en": [
+          "Quadratic variance scaling 3²·Var(X) = 9(4) = 36."
+        ],
+        "hi": [
+          "Var(3X-4) = 9·(4) = 36।"
+        ]
+      }
+    },
+    "maths-probability_Q200": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Dividing variance by mean gives q = 1/2, so p = 1/2 and n = mean/p = 8.",
+        "hi": "q = Var/Mean = 1/2 से n = 8।"
+      },
+      "steps": {
+        "en": [
+          "Dividing variance by mean gives q = 1/2, so p = 1/2 and n = mean/p = 8."
+        ],
+        "hi": [
+          "q = Var/Mean = 1/2 से n = 8।"
+        ]
+      }
+    },
+    "maths-probability_Q201": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "[odds-driven three-trial process] Sum P(0)+P(1) for n=3, p=3/4 = 5/32.",
+        "hi": "गणना के अनुसार: [odds-driven three-trial process] Sum P(0)+P(1) for n=3, p=3/4 = 5/32."
+      },
+      "steps": {
+        "en": [
+          "[odds-driven three-trial process] Sum P(0)+P(1) for n=3, p=3/4 = 5/32."
+        ],
+        "hi": [
+          "गणना के अनुसार: [odds-driven three-trial process] Sum P(0)+P(1) for n=3, p=3/4 = 5/32."
+        ]
+      }
+    },
+    "maths-probability_Q202": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "[odds-driven three-trial process] Quadratic scaling 9·n·p·(1-p) = 81/16.",
+        "hi": "गणना के अनुसार: [odds-driven three-trial process] Quadratic scaling 9·n·p·(1-p) = 81/16."
+      },
+      "steps": {
+        "en": [
+          "[odds-driven three-trial process] Quadratic scaling 9·n·p·(1-p) = 81/16."
+        ],
+        "hi": [
+          "गणना के अनुसार: [odds-driven three-trial process] Quadratic scaling 9·n·p·(1-p) = 81/16."
+        ]
+      }
+    },
+    "maths-probability_Q203": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "[four-state unit support] Mean of [1, 2, 3, 4] is 10/4 = 5/2.",
+        "hi": "गणना के अनुसार: [four-state unit support] Mean of [1, 2, 3, 4] is 10/4 = 5/2."
+      },
+      "steps": {
+        "en": [
+          "[four-state unit support] Mean of [1, 2, 3, 4] is 10/4 = 5/2."
+        ],
+        "hi": [
+          "गणना के अनुसार: [four-state unit support] Mean of [1, 2, 3, 4] is 10/4 = 5/2."
+        ]
+      }
+    },
+    "maths-probability_Q204": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "[five-state zero-based support] Mean of [0, 1, 2, 3, 4] is 10/5 = 2.",
+        "hi": "गणना के अनुसार: [five-state zero-based support] Mean of [0, 1, 2, 3, 4] is 10/5 = 2."
+      },
+      "steps": {
+        "en": [
+          "[five-state zero-based support] Mean of [0, 1, 2, 3, 4] is 10/5 = 2."
+        ],
+        "hi": [
+          "गणना के अनुसार: [five-state zero-based support] Mean of [0, 1, 2, 3, 4] is 10/5 = 2."
+        ]
+      }
+    },
+    "maths-probability_Q205": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "[even-integer quartet] Mean of [2, 4, 6, 8] is 20/4 = 5.",
+        "hi": "गणना के अनुसार: [even-integer quartet] Mean of [2, 4, 6, 8] is 20/4 = 5."
+      },
+      "steps": {
+        "en": [
+          "[even-integer quartet] Mean of [2, 4, 6, 8] is 20/4 = 5."
+        ],
+        "hi": [
+          "गणना के अनुसार: [even-integer quartet] Mean of [2, 4, 6, 8] is 20/4 = 5."
+        ]
+      }
+    },
+    "maths-probability_Q206": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "[odd-integer quintet] Mean of [1, 3, 5, 7, 9] is 25/5 = 5.",
+        "hi": "गणना के अनुसार: [odd-integer quintet] Mean of [1, 3, 5, 7, 9] is 25/5 = 5."
+      },
+      "steps": {
+        "en": [
+          "[odd-integer quintet] Mean of [1, 3, 5, 7, 9] is 25/5 = 5."
+        ],
+        "hi": [
+          "गणना के अनुसार: [odd-integer quintet] Mean of [1, 3, 5, 7, 9] is 25/5 = 5."
+        ]
+      }
+    },
+    "maths-probability_Q207": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "[symmetric integer quintet] Mean of [-2, -1, 0, 1, 2] is 0/5 = 0.",
+        "hi": "गणना के अनुसार: [symmetric integer quintet] Mean of [-2, -1, 0, 1, 2] is 0/5 = 0."
+      },
+      "steps": {
+        "en": [
+          "[symmetric integer quintet] Mean of [-2, -1, 0, 1, 2] is 0/5 = 0."
+        ],
+        "hi": [
+          "गणना के अनुसार: [symmetric integer quintet] Mean of [-2, -1, 0, 1, 2] is 0/5 = 0."
+        ]
+      }
+    },
+    "maths-probability_Q208": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "[decimal-scaled quartet] Mean of [10, 20, 30, 40] is 100/4 = 25.",
+        "hi": "गणना के अनुसार: [decimal-scaled quartet] Mean of [10, 20, 30, 40] is 100/4 = 25."
+      },
+      "steps": {
+        "en": [
+          "[decimal-scaled quartet] Mean of [10, 20, 30, 40] is 100/4 = 25."
+        ],
+        "hi": [
+          "गणना के अनुसार: [decimal-scaled quartet] Mean of [10, 20, 30, 40] is 100/4 = 25."
+        ]
+      }
+    },
+    "maths-probability_Q209": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "[geometric-power quartet] Mean of [1, 2, 4, 8] is 15/4 = 15/4.",
+        "hi": "गणना के अनुसार: [geometric-power quartet] Mean of [1, 2, 4, 8] is 15/4 = 15/4."
+      },
+      "steps": {
+        "en": [
+          "[geometric-power quartet] Mean of [1, 2, 4, 8] is 15/4 = 15/4."
+        ],
+        "hi": [
+          "गणना के अनुसार: [geometric-power quartet] Mean of [1, 2, 4, 8] is 15/4 = 15/4."
+        ]
+      }
+    },
+    "maths-probability_Q210": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "[triple-step quintet] Mean of [0, 3, 6, 9, 12] is 30/5 = 6.",
+        "hi": "गणना के अनुसार: [triple-step quintet] Mean of [0, 3, 6, 9, 12] is 30/5 = 6."
+      },
+      "steps": {
+        "en": [
+          "[triple-step quintet] Mean of [0, 3, 6, 9, 12] is 30/5 = 6."
+        ],
+        "hi": [
+          "गणना के अनुसार: [triple-step quintet] Mean of [0, 3, 6, 9, 12] is 30/5 = 6."
+        ]
+      }
+    },
+    "maths-probability_Q211": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "[signed arithmetic quartet] Mean of [-3, 0, 3, 6] is 6/4 = 3/2.",
+        "hi": "गणना के अनुसार: [signed arithmetic quartet] Mean of [-3, 0, 3, 6] is 6/4 = 3/2."
+      },
+      "steps": {
+        "en": [
+          "[signed arithmetic quartet] Mean of [-3, 0, 3, 6] is 6/4 = 3/2."
+        ],
+        "hi": [
+          "गणना के अनुसार: [signed arithmetic quartet] Mean of [-3, 0, 3, 6] is 6/4 = 3/2."
+        ]
+      }
+    },
+    "maths-probability_Q212": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Posterior ratio (1/3×1)/(1/3×1 + 2/3×1/2) = 1/2.",
+        "hi": "बेज़ प्रमेय से प्रायिकता 1/2 है।"
+      },
+      "steps": {
+        "en": [
+          "Posterior ratio (1/3×1)/(1/3×1 + 2/3×1/2) = 1/2."
+        ],
+        "hi": [
+          "बेज़ प्रमेय से प्रायिकता 1/2 है।"
+        ]
+      }
+    },
+    "maths-probability_Q213": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "[standard die support] Mean of [1, 2, 3, 4, 5, 6] is 21/6 = 7/2.",
+        "hi": "गणना के अनुसार: [standard die support] Mean of [1, 2, 3, 4, 5, 6] is 21/6 = 7/2."
+      },
+      "steps": {
+        "en": [
+          "[standard die support] Mean of [1, 2, 3, 4, 5, 6] is 21/6 = 7/2."
+        ],
+        "hi": [
+          "गणना के अनुसार: [standard die support] Mean of [1, 2, 3, 4, 5, 6] is 21/6 = 7/2."
+        ]
+      }
+    },
+    "maths-probability_Q214": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "[perfect-square quartet] Mean of [1, 4, 9, 16] is 30/4 = 15/2.",
+        "hi": "गणना के अनुसार: [perfect-square quartet] Mean of [1, 4, 9, 16] is 30/4 = 15/2."
+      },
+      "steps": {
+        "en": [
+          "[perfect-square quartet] Mean of [1, 4, 9, 16] is 30/4 = 15/2."
+        ],
+        "hi": [
+          "गणना के अनुसार: [perfect-square quartet] Mean of [1, 4, 9, 16] is 30/4 = 15/2."
+        ]
+      }
+    },
+    "maths-probability_Q215": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "[four-state unit support] Average of squares over [1, 2, 3, 4] is 15/2.",
+        "hi": "गणना के अनुसार: [four-state unit support] Average of squares over [1, 2, 3, 4] is 15/2."
+      },
+      "steps": {
+        "en": [
+          "[four-state unit support] Average of squares over [1, 2, 3, 4] is 15/2."
+        ],
+        "hi": [
+          "गणना के अनुसार: [four-state unit support] Average of squares over [1, 2, 3, 4] is 15/2."
+        ]
+      }
+    },
+    "maths-probability_Q216": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "[five-state zero-based support] Average of squares over [0, 1, 2, 3, 4] is 6.",
+        "hi": "गणना के अनुसार: [five-state zero-based support] Average of squares over [0, 1, 2, 3, 4] is 6."
+      },
+      "steps": {
+        "en": [
+          "[five-state zero-based support] Average of squares over [0, 1, 2, 3, 4] is 6."
+        ],
+        "hi": [
+          "गणना के अनुसार: [five-state zero-based support] Average of squares over [0, 1, 2, 3, 4] is 6."
+        ]
+      }
+    },
+    "maths-probability_Q217": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "[even-integer quartet] Average of squares over [2, 4, 6, 8] is 30.",
+        "hi": "गणना के अनुसार: [even-integer quartet] Average of squares over [2, 4, 6, 8] is 30."
+      },
+      "steps": {
+        "en": [
+          "[even-integer quartet] Average of squares over [2, 4, 6, 8] is 30."
+        ],
+        "hi": [
+          "गणना के अनुसार: [even-integer quartet] Average of squares over [2, 4, 6, 8] is 30."
+        ]
+      }
+    },
+    "maths-probability_Q218": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "[odd-integer quintet] Average of squares over [1, 3, 5, 7, 9] is 33.",
+        "hi": "गणना के अनुसार: [odd-integer quintet] Average of squares over [1, 3, 5, 7, 9] is 33."
+      },
+      "steps": {
+        "en": [
+          "[odd-integer quintet] Average of squares over [1, 3, 5, 7, 9] is 33."
+        ],
+        "hi": [
+          "गणना के अनुसार: [odd-integer quintet] Average of squares over [1, 3, 5, 7, 9] is 33."
+        ]
+      }
+    },
+    "maths-probability_Q219": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "[symmetric integer quintet] Average of squares over [-2, -1, 0, 1, 2] is 2.",
+        "hi": "गणना के अनुसार: [symmetric integer quintet] Average of squares over [-2, -1, 0, 1, 2] is 2."
+      },
+      "steps": {
+        "en": [
+          "[symmetric integer quintet] Average of squares over [-2, -1, 0, 1, 2] is 2."
+        ],
+        "hi": [
+          "गणना के अनुसार: [symmetric integer quintet] Average of squares over [-2, -1, 0, 1, 2] is 2."
+        ]
+      }
+    },
+    "maths-probability_Q220": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "[decimal-scaled quartet] Average of squares over [10, 20, 30, 40] is 750.",
+        "hi": "गणना के अनुसार: [decimal-scaled quartet] Average of squares over [10, 20, 30, 40] is 750."
+      },
+      "steps": {
+        "en": [
+          "[decimal-scaled quartet] Average of squares over [10, 20, 30, 40] is 750."
+        ],
+        "hi": [
+          "गणना के अनुसार: [decimal-scaled quartet] Average of squares over [10, 20, 30, 40] is 750."
+        ]
+      }
+    },
+    "maths-probability_Q221": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "[geometric-power quartet] Average of squares over [1, 2, 4, 8] is 85/4.",
+        "hi": "गणना के अनुसार: [geometric-power quartet] Average of squares over [1, 2, 4, 8] is 85/4."
+      },
+      "steps": {
+        "en": [
+          "[geometric-power quartet] Average of squares over [1, 2, 4, 8] is 85/4."
+        ],
+        "hi": [
+          "गणना के अनुसार: [geometric-power quartet] Average of squares over [1, 2, 4, 8] is 85/4."
+        ]
+      }
+    },
+    "maths-probability_Q222": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "[triple-step quintet] Average of squares over [0, 3, 6, 9, 12] is 54.",
+        "hi": "गणना के अनुसार: [triple-step quintet] Average of squares over [0, 3, 6, 9, 12] is 54."
+      },
+      "steps": {
+        "en": [
+          "[triple-step quintet] Average of squares over [0, 3, 6, 9, 12] is 54."
+        ],
+        "hi": [
+          "गणना के अनुसार: [triple-step quintet] Average of squares over [0, 3, 6, 9, 12] is 54."
+        ]
+      }
+    },
+    "maths-probability_Q223": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "[signed arithmetic quartet] Average of squares over [-3, 0, 3, 6] is 27/2.",
+        "hi": "गणना के अनुसार: [signed arithmetic quartet] Average of squares over [-3, 0, 3, 6] is 27/2."
+      },
+      "steps": {
+        "en": [
+          "[signed arithmetic quartet] Average of squares over [-3, 0, 3, 6] is 27/2."
+        ],
+        "hi": [
+          "गणना के अनुसार: [signed arithmetic quartet] Average of squares over [-3, 0, 3, 6] is 27/2."
+        ]
+      }
+    },
+    "maths-probability_Q224": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Circular count 2·(4)! / (5)! = 2/(5) = 2/5.",
+        "hi": "वृत्तीय क्रमचय से प्रायिकता 2/5 है।"
+      },
+      "steps": {
+        "en": [
+          "Circular count 2·(4)! / (5)! = 2/(5) = 2/5."
+        ],
+        "hi": [
+          "वृत्तीय क्रमचय से प्रायिकता 2/5 है।"
+        ]
+      }
+    },
+    "maths-probability_Q225": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "[standard die support] Average of squares over [1, 2, 3, 4, 5, 6] is 91/6.",
+        "hi": "गणना के अनुसार: [standard die support] Average of squares over [1, 2, 3, 4, 5, 6] is 91/6."
+      },
+      "steps": {
+        "en": [
+          "[standard die support] Average of squares over [1, 2, 3, 4, 5, 6] is 91/6."
+        ],
+        "hi": [
+          "गणना के अनुसार: [standard die support] Average of squares over [1, 2, 3, 4, 5, 6] is 91/6."
+        ]
+      }
+    },
+    "maths-probability_Q226": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "By Bertrand's Ballot Theorem (proved via André's reflection principle), the probability is (p − q)/(p + q) = (7−3)/(7+3) = 2/5.",
+        "hi": "बर्ट्रेंड के बैलेट प्रमेय से प्रायिकता (p − q)/(p + q) = 2/5 होती है।"
+      },
+      "steps": {
+        "en": [
+          "Apply Bertrand's Ballot Theorem.",
+          "P = (7−3)/(7+3) = 2/5."
+        ],
+        "hi": [
+          "बैलेट प्रमेय लागू करें।",
+          "प्रायिकता = 2/5।"
+        ]
+      }
+    },
+    "maths-probability_Q227": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "For each point P_k, the event that all other 3 points lie in the clockwise semicircle starting at P_k has probability (1/2)^3. These 4 events are mutually exclusive (almost surely), giving 4/2^3 = 1/2.",
+        "hi": "प्रत्येक बिंदु से दक्षिणावर्त अर्धवृत्त में शेष 3 बिंदुओं के होने की प्रायिकता (1/2)^3 है। ये 4 घटनाएँ परस्पर अपवर्जी हैं ⇒ 1/2।"
+      },
+      "steps": {
+        "en": [
+          "Condition on the leading clockwise endpoint of the semicircle.",
+          "Sum 4 disjoint events of prob (1/2)^3 ⇒ 1/2."
+        ],
+        "hi": [
+          "प्रत्येक संभावित प्रारंभिक बिंदु के लिए घटनाएँ अलग करें।",
+          "प्रायिकता = 1/2।"
+        ]
+      }
+    },
+    "maths-probability_Q228": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "[perfect-square quartet] Average of squares over [1, 4, 9, 16] is 177/2.",
+        "hi": "गणना के अनुसार: [perfect-square quartet] Average of squares over [1, 4, 9, 16] is 177/2."
+      },
+      "steps": {
+        "en": [
+          "[perfect-square quartet] Average of squares over [1, 4, 9, 16] is 177/2."
+        ],
+        "hi": [
+          "गणना के अनुसार: [perfect-square quartet] Average of squares over [1, 4, 9, 16] is 177/2."
+        ]
+      }
+    },
+    "maths-probability_Q229": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "[four-state unit support] E[X^2] - (E[X])^2 over [1, 2, 3, 4] = 5/4.",
+        "hi": "गणना के अनुसार: [four-state unit support] E[X^2] - (E[X])^2 over [1, 2, 3, 4] = 5/4."
+      },
+      "steps": {
+        "en": [
+          "[four-state unit support] E[X^2] - (E[X])^2 over [1, 2, 3, 4] = 5/4."
+        ],
+        "hi": [
+          "गणना के अनुसार: [four-state unit support] E[X^2] - (E[X])^2 over [1, 2, 3, 4] = 5/4."
+        ]
+      }
+    },
+    "maths-probability_Q230": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "[five-state zero-based support] E[X^2] - (E[X])^2 over [0, 1, 2, 3, 4] = 2.",
+        "hi": "गणना के अनुसार: [five-state zero-based support] E[X^2] - (E[X])^2 over [0, 1, 2, 3, 4] = 2."
+      },
+      "steps": {
+        "en": [
+          "[five-state zero-based support] E[X^2] - (E[X])^2 over [0, 1, 2, 3, 4] = 2."
+        ],
+        "hi": [
+          "गणना के अनुसार: [five-state zero-based support] E[X^2] - (E[X])^2 over [0, 1, 2, 3, 4] = 2."
+        ]
+      }
+    },
+    "maths-probability_Q231": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "[even-integer quartet] E[X^2] - (E[X])^2 over [2, 4, 6, 8] = 5.",
+        "hi": "गणना के अनुसार: [even-integer quartet] E[X^2] - (E[X])^2 over [2, 4, 6, 8] = 5."
+      },
+      "steps": {
+        "en": [
+          "[even-integer quartet] E[X^2] - (E[X])^2 over [2, 4, 6, 8] = 5."
+        ],
+        "hi": [
+          "गणना के अनुसार: [even-integer quartet] E[X^2] - (E[X])^2 over [2, 4, 6, 8] = 5."
+        ]
+      }
+    },
+    "maths-probability_Q232": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "[odd-integer quintet] E[X^2] - (E[X])^2 over [1, 3, 5, 7, 9] = 8.",
+        "hi": "गणना के अनुसार: [odd-integer quintet] E[X^2] - (E[X])^2 over [1, 3, 5, 7, 9] = 8."
+      },
+      "steps": {
+        "en": [
+          "[odd-integer quintet] E[X^2] - (E[X])^2 over [1, 3, 5, 7, 9] = 8."
+        ],
+        "hi": [
+          "गणना के अनुसार: [odd-integer quintet] E[X^2] - (E[X])^2 over [1, 3, 5, 7, 9] = 8."
+        ]
+      }
+    },
+    "maths-probability_Q233": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "[symmetric integer quintet] E[X^2] - (E[X])^2 over [-2, -1, 0, 1, 2] = 2.",
+        "hi": "गणना के अनुसार: [symmetric integer quintet] E[X^2] - (E[X])^2 over [-2, -1, 0, 1, 2] = 2."
+      },
+      "steps": {
+        "en": [
+          "[symmetric integer quintet] E[X^2] - (E[X])^2 over [-2, -1, 0, 1, 2] = 2."
+        ],
+        "hi": [
+          "गणना के अनुसार: [symmetric integer quintet] E[X^2] - (E[X])^2 over [-2, -1, 0, 1, 2] = 2."
+        ]
+      }
+    },
+    "maths-probability_Q234": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "[decimal-scaled quartet] E[X^2] - (E[X])^2 over [10, 20, 30, 40] = 125.",
+        "hi": "गणना के अनुसार: [decimal-scaled quartet] E[X^2] - (E[X])^2 over [10, 20, 30, 40] = 125."
+      },
+      "steps": {
+        "en": [
+          "[decimal-scaled quartet] E[X^2] - (E[X])^2 over [10, 20, 30, 40] = 125."
+        ],
+        "hi": [
+          "गणना के अनुसार: [decimal-scaled quartet] E[X^2] - (E[X])^2 over [10, 20, 30, 40] = 125."
+        ]
+      }
+    },
+    "maths-probability_Q235": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "[geometric-power quartet] E[X^2] - (E[X])^2 over [1, 2, 4, 8] = 115/16.",
+        "hi": "गणना के अनुसार: [geometric-power quartet] E[X^2] - (E[X])^2 over [1, 2, 4, 8] = 115/16."
+      },
+      "steps": {
+        "en": [
+          "[geometric-power quartet] E[X^2] - (E[X])^2 over [1, 2, 4, 8] = 115/16."
+        ],
+        "hi": [
+          "गणना के अनुसार: [geometric-power quartet] E[X^2] - (E[X])^2 over [1, 2, 4, 8] = 115/16."
+        ]
+      }
+    },
+    "maths-probability_Q236": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "[triple-step quintet] E[X^2] - (E[X])^2 over [0, 3, 6, 9, 12] = 18.",
+        "hi": "गणना के अनुसार: [triple-step quintet] E[X^2] - (E[X])^2 over [0, 3, 6, 9, 12] = 18."
+      },
+      "steps": {
+        "en": [
+          "[triple-step quintet] E[X^2] - (E[X])^2 over [0, 3, 6, 9, 12] = 18."
+        ],
+        "hi": [
+          "गणना के अनुसार: [triple-step quintet] E[X^2] - (E[X])^2 over [0, 3, 6, 9, 12] = 18."
+        ]
+      }
+    },
+    "maths-probability_Q237": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "[signed arithmetic quartet] E[X^2] - (E[X])^2 over [-3, 0, 3, 6] = 45/4.",
+        "hi": "गणना के अनुसार: [signed arithmetic quartet] E[X^2] - (E[X])^2 over [-3, 0, 3, 6] = 45/4."
+      },
+      "steps": {
+        "en": [
+          "[signed arithmetic quartet] E[X^2] - (E[X])^2 over [-3, 0, 3, 6] = 45/4."
+        ],
+        "hi": [
+          "गणना के अनुसार: [signed arithmetic quartet] E[X^2] - (E[X])^2 over [-3, 0, 3, 6] = 45/4."
+        ]
+      }
+    },
+    "maths-probability_Q238": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Here α + β = 8 and αβ = 12. Thus α² + β² = (8)² − 2(12) = 40.",
+        "hi": "यहाँ α + β = 8 तथा αβ = 12 है। अतः α² + β² = (8)² − 2(12) = 40।"
+      },
+      "steps": {
+        "en": [
+          "Here α + β = 8 and αβ = 12. Thus α² + β² = (8)² − 2(12) = 40."
+        ],
+        "hi": [
+          "यहाँ α + β = 8 तथा αβ = 12 है। अतः α² + β² = (8)² − 2(12) = 40।"
+        ]
+      }
+    },
+    "maths-probability_Q239": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "[standard die support] E[X^2] - (E[X])^2 over [1, 2, 3, 4, 5, 6] = 35/12.",
+        "hi": "गणना के अनुसार: [standard die support] E[X^2] - (E[X])^2 over [1, 2, 3, 4, 5, 6] = 35/12."
+      },
+      "steps": {
+        "en": [
+          "[standard die support] E[X^2] - (E[X])^2 over [1, 2, 3, 4, 5, 6] = 35/12."
+        ],
+        "hi": [
+          "गणना के अनुसार: [standard die support] E[X^2] - (E[X])^2 over [1, 2, 3, 4, 5, 6] = 35/12."
+        ]
+      }
+    },
+    "maths-probability_Q240": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "[perfect-square quartet] E[X^2] - (E[X])^2 over [1, 4, 9, 16] = 129/4.",
+        "hi": "गणना के अनुसार: [perfect-square quartet] E[X^2] - (E[X])^2 over [1, 4, 9, 16] = 129/4."
+      },
+      "steps": {
+        "en": [
+          "[perfect-square quartet] E[X^2] - (E[X])^2 over [1, 4, 9, 16] = 129/4."
+        ],
+        "hi": [
+          "गणना के अनुसार: [perfect-square quartet] E[X^2] - (E[X])^2 over [1, 4, 9, 16] = 129/4."
+        ]
+      }
+    },
+    "maths-probability_Q241": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "[four-state unit support] Count of elements > 2 in [1, 2, 3, 4] divided by 4 = 1/2.",
+        "hi": "गणना के अनुसार: [four-state unit support] Count of elements > 2 in [1, 2, 3, 4] divided by 4 = 1/2."
+      },
+      "steps": {
+        "en": [
+          "[four-state unit support] Count of elements > 2 in [1, 2, 3, 4] divided by 4 = 1/2."
+        ],
+        "hi": [
+          "गणना के अनुसार: [four-state unit support] Count of elements > 2 in [1, 2, 3, 4] divided by 4 = 1/2."
+        ]
+      }
+    },
+    "maths-probability_Q242": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "[five-state zero-based support] Count of elements > 2 in [0, 1, 2, 3, 4] divided by 5 = 2/5.",
+        "hi": "गणना के अनुसार: [five-state zero-based support] Count of elements > 2 in [0, 1, 2, 3, 4] divided by 5 = 2/5."
+      },
+      "steps": {
+        "en": [
+          "[five-state zero-based support] Count of elements > 2 in [0, 1, 2, 3, 4] divided by 5 = 2/5."
+        ],
+        "hi": [
+          "गणना के अनुसार: [five-state zero-based support] Count of elements > 2 in [0, 1, 2, 3, 4] divided by 5 = 2/5."
+        ]
+      }
+    },
+    "maths-probability_Q243": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "[even-integer quartet] Count of elements > 2 in [2, 4, 6, 8] divided by 4 = 3/4.",
+        "hi": "गणना के अनुसार: [even-integer quartet] Count of elements > 2 in [2, 4, 6, 8] divided by 4 = 3/4."
+      },
+      "steps": {
+        "en": [
+          "[even-integer quartet] Count of elements > 2 in [2, 4, 6, 8] divided by 4 = 3/4."
+        ],
+        "hi": [
+          "गणना के अनुसार: [even-integer quartet] Count of elements > 2 in [2, 4, 6, 8] divided by 4 = 3/4."
+        ]
+      }
+    },
+    "maths-probability_Q244": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "[odd-integer quintet] Count of elements > 2 in [1, 3, 5, 7, 9] divided by 5 = 4/5.",
+        "hi": "गणना के अनुसार: [odd-integer quintet] Count of elements > 2 in [1, 3, 5, 7, 9] divided by 5 = 4/5."
+      },
+      "steps": {
+        "en": [
+          "[odd-integer quintet] Count of elements > 2 in [1, 3, 5, 7, 9] divided by 5 = 4/5."
+        ],
+        "hi": [
+          "गणना के अनुसार: [odd-integer quintet] Count of elements > 2 in [1, 3, 5, 7, 9] divided by 5 = 4/5."
+        ]
+      }
+    },
+    "maths-probability_Q245": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "[symmetric integer quintet] Count of elements > 2 in [-2, -1, 0, 1, 2] divided by 5 = 0.",
+        "hi": "गणना के अनुसार: [symmetric integer quintet] Count of elements > 2 in [-2, -1, 0, 1, 2] divided by 5 = 0."
+      },
+      "steps": {
+        "en": [
+          "[symmetric integer quintet] Count of elements > 2 in [-2, -1, 0, 1, 2] divided by 5 = 0."
+        ],
+        "hi": [
+          "गणना के अनुसार: [symmetric integer quintet] Count of elements > 2 in [-2, -1, 0, 1, 2] divided by 5 = 0."
+        ]
+      }
+    },
+    "maths-probability_Q246": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "[decimal-scaled quartet] Count of elements > 2 in [10, 20, 30, 40] divided by 4 = 1.",
+        "hi": "गणना के अनुसार: [decimal-scaled quartet] Count of elements > 2 in [10, 20, 30, 40] divided by 4 = 1."
+      },
+      "steps": {
+        "en": [
+          "[decimal-scaled quartet] Count of elements > 2 in [10, 20, 30, 40] divided by 4 = 1."
+        ],
+        "hi": [
+          "गणना के अनुसार: [decimal-scaled quartet] Count of elements > 2 in [10, 20, 30, 40] divided by 4 = 1."
+        ]
+      }
+    },
+    "maths-probability_Q247": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "[geometric-power quartet] Count of elements > 2 in [1, 2, 4, 8] divided by 4 = 1/2.",
+        "hi": "गणना के अनुसार: [geometric-power quartet] Count of elements > 2 in [1, 2, 4, 8] divided by 4 = 1/2."
+      },
+      "steps": {
+        "en": [
+          "[geometric-power quartet] Count of elements > 2 in [1, 2, 4, 8] divided by 4 = 1/2."
+        ],
+        "hi": [
+          "गणना के अनुसार: [geometric-power quartet] Count of elements > 2 in [1, 2, 4, 8] divided by 4 = 1/2."
+        ]
+      }
+    },
+    "maths-probability_Q248": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "[triple-step quintet] Count of elements > 2 in [0, 3, 6, 9, 12] divided by 5 = 4/5.",
+        "hi": "गणना के अनुसार: [triple-step quintet] Count of elements > 2 in [0, 3, 6, 9, 12] divided by 5 = 4/5."
+      },
+      "steps": {
+        "en": [
+          "[triple-step quintet] Count of elements > 2 in [0, 3, 6, 9, 12] divided by 5 = 4/5."
+        ],
+        "hi": [
+          "गणना के अनुसार: [triple-step quintet] Count of elements > 2 in [0, 3, 6, 9, 12] divided by 5 = 4/5."
+        ]
+      }
+    },
+    "maths-probability_Q249": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "[signed arithmetic quartet] Count of elements > 2 in [-3, 0, 3, 6] divided by 4 = 1/2.",
+        "hi": "गणना के अनुसार: [signed arithmetic quartet] Count of elements > 2 in [-3, 0, 3, 6] divided by 4 = 1/2."
+      },
+      "steps": {
+        "en": [
+          "[signed arithmetic quartet] Count of elements > 2 in [-3, 0, 3, 6] divided by 4 = 1/2."
+        ],
+        "hi": [
+          "गणना के अनुसार: [signed arithmetic quartet] Count of elements > 2 in [-3, 0, 3, 6] divided by 4 = 1/2."
+        ]
+      }
+    },
+    "maths-probability_Q250": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "[five-step quintet] Count of elements > 2 in [5, 10, 15, 20, 25] divided by 5 = 1.",
+        "hi": "गणना के अनुसार: [five-step quintet] Count of elements > 2 in [5, 10, 15, 20, 25] divided by 5 = 1."
+      },
+      "steps": {
+        "en": [
+          "[five-step quintet] Count of elements > 2 in [5, 10, 15, 20, 25] divided by 5 = 1."
+        ],
+        "hi": [
+          "गणना के अनुसार: [five-step quintet] Count of elements > 2 in [5, 10, 15, 20, 25] divided by 5 = 1."
+        ]
+      }
+    },
+    "maths-probability_Q251": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "[standard die support] Count of elements > 2 in [1, 2, 3, 4, 5, 6] divided by 6 = 2/3.",
+        "hi": "गणना के अनुसार: [standard die support] Count of elements > 2 in [1, 2, 3, 4, 5, 6] divided by 6 = 2/3."
+      },
+      "steps": {
+        "en": [
+          "[standard die support] Count of elements > 2 in [1, 2, 3, 4, 5, 6] divided by 6 = 2/3."
+        ],
+        "hi": [
+          "गणना के अनुसार: [standard die support] Count of elements > 2 in [1, 2, 3, 4, 5, 6] divided by 6 = 2/3."
+        ]
+      }
+    },
+    "maths-probability_Q252": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "det = (10)(14) − (6)(1) = 140 − 6 = 134.",
+        "hi": "सारणिक = (10)(14) − (6)(1) = 140 − 6 = 134।"
+      },
+      "steps": {
+        "en": [
+          "det = (10)(14) − (6)(1) = 140 − 6 = 134."
+        ],
+        "hi": [
+          "सारणिक = (10)(14) − (6)(1) = 140 − 6 = 134।"
+        ]
+      }
+    },
+    "maths-probability_Q253": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "[four-state unit support] Count of elements ≤ 4 in [1, 2, 3, 4] divided by 4 = 1.",
+        "hi": "गणना के अनुसार: [four-state unit support] Count of elements ≤ 4 in [1, 2, 3, 4] divided by 4 = 1."
+      },
+      "steps": {
+        "en": [
+          "[four-state unit support] Count of elements ≤ 4 in [1, 2, 3, 4] divided by 4 = 1."
+        ],
+        "hi": [
+          "गणना के अनुसार: [four-state unit support] Count of elements ≤ 4 in [1, 2, 3, 4] divided by 4 = 1."
+        ]
+      }
+    },
+    "maths-probability_Q254": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "[five-state zero-based support] Count of elements ≤ 4 in [0, 1, 2, 3, 4] divided by 5 = 1.",
+        "hi": "गणना के अनुसार: [five-state zero-based support] Count of elements ≤ 4 in [0, 1, 2, 3, 4] divided by 5 = 1."
+      },
+      "steps": {
+        "en": [
+          "[five-state zero-based support] Count of elements ≤ 4 in [0, 1, 2, 3, 4] divided by 5 = 1."
+        ],
+        "hi": [
+          "गणना के अनुसार: [five-state zero-based support] Count of elements ≤ 4 in [0, 1, 2, 3, 4] divided by 5 = 1."
+        ]
+      }
+    },
+    "maths-probability_Q255": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "[even-integer quartet] Count of elements ≤ 4 in [2, 4, 6, 8] divided by 4 = 1/2.",
+        "hi": "गणना के अनुसार: [even-integer quartet] Count of elements ≤ 4 in [2, 4, 6, 8] divided by 4 = 1/2."
+      },
+      "steps": {
+        "en": [
+          "[even-integer quartet] Count of elements ≤ 4 in [2, 4, 6, 8] divided by 4 = 1/2."
+        ],
+        "hi": [
+          "गणना के अनुसार: [even-integer quartet] Count of elements ≤ 4 in [2, 4, 6, 8] divided by 4 = 1/2."
+        ]
+      }
+    },
+    "maths-probability_Q256": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "[odd-integer quintet] Count of elements ≤ 4 in [1, 3, 5, 7, 9] divided by 5 = 2/5.",
+        "hi": "गणना के अनुसार: [odd-integer quintet] Count of elements ≤ 4 in [1, 3, 5, 7, 9] divided by 5 = 2/5."
+      },
+      "steps": {
+        "en": [
+          "[odd-integer quintet] Count of elements ≤ 4 in [1, 3, 5, 7, 9] divided by 5 = 2/5."
+        ],
+        "hi": [
+          "गणना के अनुसार: [odd-integer quintet] Count of elements ≤ 4 in [1, 3, 5, 7, 9] divided by 5 = 2/5."
+        ]
+      }
+    },
+    "maths-probability_Q257": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "[symmetric integer quintet] Count of elements ≤ 4 in [-2, -1, 0, 1, 2] divided by 5 = 1.",
+        "hi": "गणना के अनुसार: [symmetric integer quintet] Count of elements ≤ 4 in [-2, -1, 0, 1, 2] divided by 5 = 1."
+      },
+      "steps": {
+        "en": [
+          "[symmetric integer quintet] Count of elements ≤ 4 in [-2, -1, 0, 1, 2] divided by 5 = 1."
+        ],
+        "hi": [
+          "गणना के अनुसार: [symmetric integer quintet] Count of elements ≤ 4 in [-2, -1, 0, 1, 2] divided by 5 = 1."
+        ]
+      }
+    },
+    "maths-probability_Q258": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "[decimal-scaled quartet] Count of elements ≤ 4 in [10, 20, 30, 40] divided by 4 = 0.",
+        "hi": "गणना के अनुसार: [decimal-scaled quartet] Count of elements ≤ 4 in [10, 20, 30, 40] divided by 4 = 0."
+      },
+      "steps": {
+        "en": [
+          "[decimal-scaled quartet] Count of elements ≤ 4 in [10, 20, 30, 40] divided by 4 = 0."
+        ],
+        "hi": [
+          "गणना के अनुसार: [decimal-scaled quartet] Count of elements ≤ 4 in [10, 20, 30, 40] divided by 4 = 0."
+        ]
+      }
+    },
+    "maths-probability_Q259": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "[geometric-power quartet] Count of elements ≤ 4 in [1, 2, 4, 8] divided by 4 = 3/4.",
+        "hi": "गणना के अनुसार: [geometric-power quartet] Count of elements ≤ 4 in [1, 2, 4, 8] divided by 4 = 3/4."
+      },
+      "steps": {
+        "en": [
+          "[geometric-power quartet] Count of elements ≤ 4 in [1, 2, 4, 8] divided by 4 = 3/4."
+        ],
+        "hi": [
+          "गणना के अनुसार: [geometric-power quartet] Count of elements ≤ 4 in [1, 2, 4, 8] divided by 4 = 3/4."
+        ]
+      }
+    },
+    "maths-probability_Q260": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "[triple-step quintet] Count of elements ≤ 4 in [0, 3, 6, 9, 12] divided by 5 = 2/5.",
+        "hi": "गणना के अनुसार: [triple-step quintet] Count of elements ≤ 4 in [0, 3, 6, 9, 12] divided by 5 = 2/5."
+      },
+      "steps": {
+        "en": [
+          "[triple-step quintet] Count of elements ≤ 4 in [0, 3, 6, 9, 12] divided by 5 = 2/5."
+        ],
+        "hi": [
+          "गणना के अनुसार: [triple-step quintet] Count of elements ≤ 4 in [0, 3, 6, 9, 12] divided by 5 = 2/5."
+        ]
+      }
+    },
+    "maths-probability_Q261": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "[signed arithmetic quartet] Count of elements ≤ 4 in [-3, 0, 3, 6] divided by 4 = 3/4.",
+        "hi": "गणना के अनुसार: [signed arithmetic quartet] Count of elements ≤ 4 in [-3, 0, 3, 6] divided by 4 = 3/4."
+      },
+      "steps": {
+        "en": [
+          "[signed arithmetic quartet] Count of elements ≤ 4 in [-3, 0, 3, 6] divided by 4 = 3/4."
+        ],
+        "hi": [
+          "गणना के अनुसार: [signed arithmetic quartet] Count of elements ≤ 4 in [-3, 0, 3, 6] divided by 4 = 3/4."
+        ]
+      }
+    },
+    "maths-probability_Q262": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "[five-step quintet] Count of elements ≤ 4 in [5, 10, 15, 20, 25] divided by 5 = 0.",
+        "hi": "गणना के अनुसार: [five-step quintet] Count of elements ≤ 4 in [5, 10, 15, 20, 25] divided by 5 = 0."
+      },
+      "steps": {
+        "en": [
+          "[five-step quintet] Count of elements ≤ 4 in [5, 10, 15, 20, 25] divided by 5 = 0."
+        ],
+        "hi": [
+          "गणना के अनुसार: [five-step quintet] Count of elements ≤ 4 in [5, 10, 15, 20, 25] divided by 5 = 0."
+        ]
+      }
+    },
+    "maths-probability_Q263": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "[standard die support] Count of elements ≤ 4 in [1, 2, 3, 4, 5, 6] divided by 6 = 2/3.",
+        "hi": "गणना के अनुसार: [standard die support] Count of elements ≤ 4 in [1, 2, 3, 4, 5, 6] divided by 6 = 2/3."
+      },
+      "steps": {
+        "en": [
+          "[standard die support] Count of elements ≤ 4 in [1, 2, 3, 4, 5, 6] divided by 6 = 2/3."
+        ],
+        "hi": [
+          "गणना के अनुसार: [standard die support] Count of elements ≤ 4 in [1, 2, 3, 4, 5, 6] divided by 6 = 2/3."
+        ]
+      }
+    },
+    "maths-probability_Q264": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "[perfect-square quartet] Count of elements ≤ 4 in [1, 4, 9, 16] divided by 4 = 1/2.",
+        "hi": "गणना के अनुसार: [perfect-square quartet] Count of elements ≤ 4 in [1, 4, 9, 16] divided by 4 = 1/2."
+      },
+      "steps": {
+        "en": [
+          "[perfect-square quartet] Count of elements ≤ 4 in [1, 4, 9, 16] divided by 4 = 1/2."
+        ],
+        "hi": [
+          "गणना के अनुसार: [perfect-square quartet] Count of elements ≤ 4 in [1, 4, 9, 16] divided by 4 = 1/2."
+        ]
+      }
+    },
+    "maths-probability_Q265": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "[four-state unit support] Fraction of even elements in [1, 2, 3, 4] is 1/2.",
+        "hi": "गणना के अनुसार: [four-state unit support] Fraction of even elements in [1, 2, 3, 4] is 1/2."
+      },
+      "steps": {
+        "en": [
+          "[four-state unit support] Fraction of even elements in [1, 2, 3, 4] is 1/2."
+        ],
+        "hi": [
+          "गणना के अनुसार: [four-state unit support] Fraction of even elements in [1, 2, 3, 4] is 1/2."
+        ]
+      }
+    },
+    "maths-probability_Q266": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "[five-state zero-based support] Fraction of even elements in [0, 1, 2, 3, 4] is 3/5.",
+        "hi": "गणना के अनुसार: [five-state zero-based support] Fraction of even elements in [0, 1, 2, 3, 4] is 3/5."
+      },
+      "steps": {
+        "en": [
+          "[five-state zero-based support] Fraction of even elements in [0, 1, 2, 3, 4] is 3/5."
+        ],
+        "hi": [
+          "गणना के अनुसार: [five-state zero-based support] Fraction of even elements in [0, 1, 2, 3, 4] is 3/5."
+        ]
+      }
+    },
+    "maths-probability_Q267": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "[even-integer quartet] Fraction of even elements in [2, 4, 6, 8] is 1.",
+        "hi": "गणना के अनुसार: [even-integer quartet] Fraction of even elements in [2, 4, 6, 8] is 1."
+      },
+      "steps": {
+        "en": [
+          "[even-integer quartet] Fraction of even elements in [2, 4, 6, 8] is 1."
+        ],
+        "hi": [
+          "गणना के अनुसार: [even-integer quartet] Fraction of even elements in [2, 4, 6, 8] is 1."
+        ]
+      }
+    },
+    "maths-probability_Q268": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "[odd-integer quintet] Fraction of even elements in [1, 3, 5, 7, 9] is 0.",
+        "hi": "गणना के अनुसार: [odd-integer quintet] Fraction of even elements in [1, 3, 5, 7, 9] is 0."
+      },
+      "steps": {
+        "en": [
+          "[odd-integer quintet] Fraction of even elements in [1, 3, 5, 7, 9] is 0."
+        ],
+        "hi": [
+          "गणना के अनुसार: [odd-integer quintet] Fraction of even elements in [1, 3, 5, 7, 9] is 0."
+        ]
+      }
+    },
+    "maths-probability_Q269": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "[decimal-scaled quartet] Fraction of even elements in [10, 20, 30, 40] is 1.",
+        "hi": "गणना के अनुसार: [decimal-scaled quartet] Fraction of even elements in [10, 20, 30, 40] is 1."
+      },
+      "steps": {
+        "en": [
+          "[decimal-scaled quartet] Fraction of even elements in [10, 20, 30, 40] is 1."
+        ],
+        "hi": [
+          "गणना के अनुसार: [decimal-scaled quartet] Fraction of even elements in [10, 20, 30, 40] is 1."
+        ]
+      }
+    },
+    "maths-probability_Q270": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "[geometric-power quartet] Fraction of even elements in [1, 2, 4, 8] is 3/4.",
+        "hi": "गणना के अनुसार: [geometric-power quartet] Fraction of even elements in [1, 2, 4, 8] is 3/4."
+      },
+      "steps": {
+        "en": [
+          "[geometric-power quartet] Fraction of even elements in [1, 2, 4, 8] is 3/4."
+        ],
+        "hi": [
+          "गणना के अनुसार: [geometric-power quartet] Fraction of even elements in [1, 2, 4, 8] is 3/4."
+        ]
+      }
+    },
+    "maths-probability_Q271": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "[triple-step quintet] Fraction of even elements in [0, 3, 6, 9, 12] is 3/5.",
+        "hi": "गणना के अनुसार: [triple-step quintet] Fraction of even elements in [0, 3, 6, 9, 12] is 3/5."
+      },
+      "steps": {
+        "en": [
+          "[triple-step quintet] Fraction of even elements in [0, 3, 6, 9, 12] is 3/5."
+        ],
+        "hi": [
+          "गणना के अनुसार: [triple-step quintet] Fraction of even elements in [0, 3, 6, 9, 12] is 3/5."
+        ]
+      }
+    },
+    "maths-probability_Q272": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "[signed arithmetic quartet] Fraction of even elements in [-3, 0, 3, 6] is 1/2.",
+        "hi": "गणना के अनुसार: [signed arithmetic quartet] Fraction of even elements in [-3, 0, 3, 6] is 1/2."
+      },
+      "steps": {
+        "en": [
+          "[signed arithmetic quartet] Fraction of even elements in [-3, 0, 3, 6] is 1/2."
+        ],
+        "hi": [
+          "गणना के अनुसार: [signed arithmetic quartet] Fraction of even elements in [-3, 0, 3, 6] is 1/2."
+        ]
+      }
+    },
+    "maths-probability_Q273": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "[standard die support] Fraction of even elements in [1, 2, 3, 4, 5, 6] is 1/2.",
+        "hi": "गणना के अनुसार: [standard die support] Fraction of even elements in [1, 2, 3, 4, 5, 6] is 1/2."
+      },
+      "steps": {
+        "en": [
+          "[standard die support] Fraction of even elements in [1, 2, 3, 4, 5, 6] is 1/2."
+        ],
+        "hi": [
+          "गणना के अनुसार: [standard die support] Fraction of even elements in [1, 2, 3, 4, 5, 6] is 1/2."
+        ]
+      }
+    },
+    "maths-probability_Q274": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "[perfect-square quartet] Fraction of even elements in [1, 4, 9, 16] is 1/2.",
+        "hi": "गणना के अनुसार: [perfect-square quartet] Fraction of even elements in [1, 4, 9, 16] is 1/2."
+      },
+      "steps": {
+        "en": [
+          "[perfect-square quartet] Fraction of even elements in [1, 4, 9, 16] is 1/2."
+        ],
+        "hi": [
+          "गणना के अनुसार: [perfect-square quartet] Fraction of even elements in [1, 4, 9, 16] is 1/2."
+        ]
+      }
+    },
+    "maths-probability_Q275": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "[four-state unit support] Fraction of positive elements in [1, 2, 3, 4] is 1.",
+        "hi": "गणना के अनुसार: [four-state unit support] Fraction of positive elements in [1, 2, 3, 4] is 1."
+      },
+      "steps": {
+        "en": [
+          "[four-state unit support] Fraction of positive elements in [1, 2, 3, 4] is 1."
+        ],
+        "hi": [
+          "गणना के अनुसार: [four-state unit support] Fraction of positive elements in [1, 2, 3, 4] is 1."
+        ]
+      }
+    },
+    "maths-probability_Q276": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "[even-integer quartet] Fraction of positive elements in [2, 4, 6, 8] is 1.",
+        "hi": "गणना के अनुसार: [even-integer quartet] Fraction of positive elements in [2, 4, 6, 8] is 1."
+      },
+      "steps": {
+        "en": [
+          "[even-integer quartet] Fraction of positive elements in [2, 4, 6, 8] is 1."
+        ],
+        "hi": [
+          "गणना के अनुसार: [even-integer quartet] Fraction of positive elements in [2, 4, 6, 8] is 1."
+        ]
+      }
+    },
+    "maths-probability_Q277": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "[odd-integer quintet] Fraction of positive elements in [1, 3, 5, 7, 9] is 1.",
+        "hi": "गणना के अनुसार: [odd-integer quintet] Fraction of positive elements in [1, 3, 5, 7, 9] is 1."
+      },
+      "steps": {
+        "en": [
+          "[odd-integer quintet] Fraction of positive elements in [1, 3, 5, 7, 9] is 1."
+        ],
+        "hi": [
+          "गणना के अनुसार: [odd-integer quintet] Fraction of positive elements in [1, 3, 5, 7, 9] is 1."
+        ]
+      }
+    },
+    "maths-probability_Q278": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "[symmetric integer quintet] Fraction of positive elements in [-2, -1, 0, 1, 2] is 2/5.",
+        "hi": "गणना के अनुसार: [symmetric integer quintet] Fraction of positive elements in [-2, -1, 0, 1, 2] is 2/5."
+      },
+      "steps": {
+        "en": [
+          "[symmetric integer quintet] Fraction of positive elements in [-2, -1, 0, 1, 2] is 2/5."
+        ],
+        "hi": [
+          "गणना के अनुसार: [symmetric integer quintet] Fraction of positive elements in [-2, -1, 0, 1, 2] is 2/5."
+        ]
+      }
+    },
+    "maths-probability_Q279": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "[decimal-scaled quartet] Fraction of positive elements in [10, 20, 30, 40] is 1.",
+        "hi": "गणना के अनुसार: [decimal-scaled quartet] Fraction of positive elements in [10, 20, 30, 40] is 1."
+      },
+      "steps": {
+        "en": [
+          "[decimal-scaled quartet] Fraction of positive elements in [10, 20, 30, 40] is 1."
+        ],
+        "hi": [
+          "गणना के अनुसार: [decimal-scaled quartet] Fraction of positive elements in [10, 20, 30, 40] is 1."
+        ]
+      }
+    },
+    "maths-probability_Q280": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Antiderivative is x³ + 8x². Evaluating from 0 to 7 gives 7³ + 8(7)² = 735.",
+        "hi": "प्रतिअवकलज x³ + 8x² है। 0 से 7 तक मान रखने पर 7³ + 8(7)² = 735 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Antiderivative is x³ + 8x². Evaluating from 0 to 7 gives 7³ + 8(7)² = 735."
+        ],
+        "hi": [
+          "प्रतिअवकलज x³ + 8x² है। 0 से 7 तक मान रखने पर 7³ + 8(7)² = 735 प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-probability_Q281": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "[triple-step quintet] Fraction of positive elements in [0, 3, 6, 9, 12] is 4/5.",
+        "hi": "गणना के अनुसार: [triple-step quintet] Fraction of positive elements in [0, 3, 6, 9, 12] is 4/5."
+      },
+      "steps": {
+        "en": [
+          "[triple-step quintet] Fraction of positive elements in [0, 3, 6, 9, 12] is 4/5."
+        ],
+        "hi": [
+          "गणना के अनुसार: [triple-step quintet] Fraction of positive elements in [0, 3, 6, 9, 12] is 4/5."
+        ]
+      }
+    },
+    "maths-probability_Q282": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "[signed arithmetic quartet] Fraction of positive elements in [-3, 0, 3, 6] is 1/2.",
+        "hi": "गणना के अनुसार: [signed arithmetic quartet] Fraction of positive elements in [-3, 0, 3, 6] is 1/2."
+      },
+      "steps": {
+        "en": [
+          "[signed arithmetic quartet] Fraction of positive elements in [-3, 0, 3, 6] is 1/2."
+        ],
+        "hi": [
+          "गणना के अनुसार: [signed arithmetic quartet] Fraction of positive elements in [-3, 0, 3, 6] is 1/2."
+        ]
+      }
+    },
+    "maths-probability_Q283": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "[five-step quintet] Fraction of positive elements in [5, 10, 15, 20, 25] is 1.",
+        "hi": "गणना के अनुसार: [five-step quintet] Fraction of positive elements in [5, 10, 15, 20, 25] is 1."
+      },
+      "steps": {
+        "en": [
+          "[five-step quintet] Fraction of positive elements in [5, 10, 15, 20, 25] is 1."
+        ],
+        "hi": [
+          "गणना के अनुसार: [five-step quintet] Fraction of positive elements in [5, 10, 15, 20, 25] is 1."
+        ]
+      }
+    },
+    "maths-probability_Q284": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "[standard die support] Fraction of positive elements in [1, 2, 3, 4, 5, 6] is 1.",
+        "hi": "गणना के अनुसार: [standard die support] Fraction of positive elements in [1, 2, 3, 4, 5, 6] is 1."
+      },
+      "steps": {
+        "en": [
+          "[standard die support] Fraction of positive elements in [1, 2, 3, 4, 5, 6] is 1."
+        ],
+        "hi": [
+          "गणना के अनुसार: [standard die support] Fraction of positive elements in [1, 2, 3, 4, 5, 6] is 1."
+        ]
+      }
+    },
+    "maths-probability_Q285": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "C(13, 2) = 13×12/2 = 78. Adding 12 gives 90.",
+        "hi": "C(13, 2) = 13×12/2 = 78। इसमें 12 जोड़ने पर 90 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "C(13, 2) = 13×12/2 = 78. Adding 12 gives 90."
+        ],
+        "hi": [
+          "C(13, 2) = 13×12/2 = 78। इसमें 12 जोड़ने पर 90 प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-probability_Q286": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "[four-state unit support] 2·E[X] + 1 over [1, 2, 3, 4] = 6.",
+        "hi": "गणना के अनुसार: [four-state unit support] 2·E[X] + 1 over [1, 2, 3, 4] = 6."
+      },
+      "steps": {
+        "en": [
+          "[four-state unit support] 2·E[X] + 1 over [1, 2, 3, 4] = 6."
+        ],
+        "hi": [
+          "गणना के अनुसार: [four-state unit support] 2·E[X] + 1 over [1, 2, 3, 4] = 6."
+        ]
+      }
+    },
+    "maths-probability_Q287": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "[five-state zero-based support] 2·E[X] + 1 over [0, 1, 2, 3, 4] = 5.",
+        "hi": "गणना के अनुसार: [five-state zero-based support] 2·E[X] + 1 over [0, 1, 2, 3, 4] = 5."
+      },
+      "steps": {
+        "en": [
+          "[five-state zero-based support] 2·E[X] + 1 over [0, 1, 2, 3, 4] = 5."
+        ],
+        "hi": [
+          "गणना के अनुसार: [five-state zero-based support] 2·E[X] + 1 over [0, 1, 2, 3, 4] = 5."
+        ]
+      }
+    },
+    "maths-probability_Q288": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "[even-integer quartet] 2·E[X] + 1 over [2, 4, 6, 8] = 11.",
+        "hi": "गणना के अनुसार: [even-integer quartet] 2·E[X] + 1 over [2, 4, 6, 8] = 11."
+      },
+      "steps": {
+        "en": [
+          "[even-integer quartet] 2·E[X] + 1 over [2, 4, 6, 8] = 11."
+        ],
+        "hi": [
+          "गणना के अनुसार: [even-integer quartet] 2·E[X] + 1 over [2, 4, 6, 8] = 11."
+        ]
+      }
+    },
+    "maths-probability_Q289": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "[odd-integer quintet] 2·E[X] + 1 over [1, 3, 5, 7, 9] = 11.",
+        "hi": "गणना के अनुसार: [odd-integer quintet] 2·E[X] + 1 over [1, 3, 5, 7, 9] = 11."
+      },
+      "steps": {
+        "en": [
+          "[odd-integer quintet] 2·E[X] + 1 over [1, 3, 5, 7, 9] = 11."
+        ],
+        "hi": [
+          "गणना के अनुसार: [odd-integer quintet] 2·E[X] + 1 over [1, 3, 5, 7, 9] = 11."
+        ]
+      }
+    },
+    "maths-probability_Q290": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "[symmetric integer quintet] 2·E[X] + 1 over [-2, -1, 0, 1, 2] = 1.",
+        "hi": "गणना के अनुसार: [symmetric integer quintet] 2·E[X] + 1 over [-2, -1, 0, 1, 2] = 1."
+      },
+      "steps": {
+        "en": [
+          "[symmetric integer quintet] 2·E[X] + 1 over [-2, -1, 0, 1, 2] = 1."
+        ],
+        "hi": [
+          "गणना के अनुसार: [symmetric integer quintet] 2·E[X] + 1 over [-2, -1, 0, 1, 2] = 1."
+        ]
+      }
+    },
+    "maths-probability_Q291": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "[decimal-scaled quartet] 2·E[X] + 1 over [10, 20, 30, 40] = 51.",
+        "hi": "गणना के अनुसार: [decimal-scaled quartet] 2·E[X] + 1 over [10, 20, 30, 40] = 51."
+      },
+      "steps": {
+        "en": [
+          "[decimal-scaled quartet] 2·E[X] + 1 over [10, 20, 30, 40] = 51."
+        ],
+        "hi": [
+          "गणना के अनुसार: [decimal-scaled quartet] 2·E[X] + 1 over [10, 20, 30, 40] = 51."
+        ]
+      }
+    },
+    "maths-probability_Q292": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "[geometric-power quartet] 2·E[X] + 1 over [1, 2, 4, 8] = 17/2.",
+        "hi": "गणना के अनुसार: [geometric-power quartet] 2·E[X] + 1 over [1, 2, 4, 8] = 17/2."
+      },
+      "steps": {
+        "en": [
+          "[geometric-power quartet] 2·E[X] + 1 over [1, 2, 4, 8] = 17/2."
+        ],
+        "hi": [
+          "गणना के अनुसार: [geometric-power quartet] 2·E[X] + 1 over [1, 2, 4, 8] = 17/2."
+        ]
+      }
+    },
+    "maths-probability_Q293": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "[triple-step quintet] 2·E[X] + 1 over [0, 3, 6, 9, 12] = 13.",
+        "hi": "गणना के अनुसार: [triple-step quintet] 2·E[X] + 1 over [0, 3, 6, 9, 12] = 13."
+      },
+      "steps": {
+        "en": [
+          "[triple-step quintet] 2·E[X] + 1 over [0, 3, 6, 9, 12] = 13."
+        ],
+        "hi": [
+          "गणना के अनुसार: [triple-step quintet] 2·E[X] + 1 over [0, 3, 6, 9, 12] = 13."
+        ]
+      }
+    },
+    "maths-probability_Q294": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "[signed arithmetic quartet] 2·E[X] + 1 over [-3, 0, 3, 6] = 4.",
+        "hi": "गणना के अनुसार: [signed arithmetic quartet] 2·E[X] + 1 over [-3, 0, 3, 6] = 4."
+      },
+      "steps": {
+        "en": [
+          "[signed arithmetic quartet] 2·E[X] + 1 over [-3, 0, 3, 6] = 4."
+        ],
+        "hi": [
+          "गणना के अनुसार: [signed arithmetic quartet] 2·E[X] + 1 over [-3, 0, 3, 6] = 4."
+        ]
+      }
+    },
+    "maths-probability_Q295": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Here α + β = 12 and αβ = 12. Thus α² + β² = (12)² − 2(12) = 120.",
+        "hi": "यहाँ α + β = 12 तथा αβ = 12 है। अतः α² + β² = (12)² − 2(12) = 120।"
+      },
+      "steps": {
+        "en": [
+          "Here α + β = 12 and αβ = 12. Thus α² + β² = (12)² − 2(12) = 120."
+        ],
+        "hi": [
+          "यहाँ α + β = 12 तथा αβ = 12 है। अतः α² + β² = (12)² − 2(12) = 120।"
+        ]
+      }
+    },
+    "maths-probability_Q296": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "[standard die support] 2·E[X] + 1 over [1, 2, 3, 4, 5, 6] = 8.",
+        "hi": "गणना के अनुसार: [standard die support] 2·E[X] + 1 over [1, 2, 3, 4, 5, 6] = 8."
+      },
+      "steps": {
+        "en": [
+          "[standard die support] 2·E[X] + 1 over [1, 2, 3, 4, 5, 6] = 8."
+        ],
+        "hi": [
+          "गणना के अनुसार: [standard die support] 2·E[X] + 1 over [1, 2, 3, 4, 5, 6] = 8."
+        ]
+      }
+    },
+    "maths-probability_Q297": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "det = (14)(14) − (6)(1) = 196 − 6 = 190.",
+        "hi": "सारणिक = (14)(14) − (6)(1) = 196 − 6 = 190।"
+      },
+      "steps": {
+        "en": [
+          "det = (14)(14) − (6)(1) = 196 − 6 = 190."
+        ],
+        "hi": [
+          "सारणिक = (14)(14) − (6)(1) = 196 − 6 = 190।"
+        ]
+      }
+    },
+    "maths-probability_Q298": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "[even-integer quartet] Average of cubes over [2, 4, 6, 8] = 200.",
+        "hi": "गणना के अनुसार: [even-integer quartet] Average of cubes over [2, 4, 6, 8] = 200."
+      },
+      "steps": {
+        "en": [
+          "[even-integer quartet] Average of cubes over [2, 4, 6, 8] = 200."
+        ],
+        "hi": [
+          "गणना के अनुसार: [even-integer quartet] Average of cubes over [2, 4, 6, 8] = 200."
+        ]
+      }
+    },
+    "maths-probability_Q299": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "[odd-integer quintet] Average of cubes over [1, 3, 5, 7, 9] = 245.",
+        "hi": "गणना के अनुसार: [odd-integer quintet] Average of cubes over [1, 3, 5, 7, 9] = 245."
+      },
+      "steps": {
+        "en": [
+          "[odd-integer quintet] Average of cubes over [1, 3, 5, 7, 9] = 245."
+        ],
+        "hi": [
+          "गणना के अनुसार: [odd-integer quintet] Average of cubes over [1, 3, 5, 7, 9] = 245."
+        ]
+      }
+    },
+    "maths-probability_Q300": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "[symmetric integer quintet] Average of cubes over [-2, -1, 0, 1, 2] = 0.",
+        "hi": "गणना के अनुसार: [symmetric integer quintet] Average of cubes over [-2, -1, 0, 1, 2] = 0."
+      },
+      "steps": {
+        "en": [
+          "[symmetric integer quintet] Average of cubes over [-2, -1, 0, 1, 2] = 0."
+        ],
+        "hi": [
+          "गणना के अनुसार: [symmetric integer quintet] Average of cubes over [-2, -1, 0, 1, 2] = 0."
+        ]
+      }
+    }
+  }
+};
+})(window);

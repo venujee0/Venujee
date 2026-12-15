@@ -1,1 +1,12324 @@
-(function(w){'use strict';w.VENU_CHAPTER_MOCK_BANKS=w.VENU_CHAPTER_MOCK_BANKS||{};w.VENU_CHAPTER_MOCK_BANKS["physics-mechanical-fluids"]={"questions": [{"id": "physics-mechanical-fluids_Q001", "difficulty": "medium", "question": {"en": "[JEE Adv] A particle is launched at u = 40 m/s at θ = 60° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 40 m/s व θ = 60° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "20.0 m", "hi": "20.0 m"}, {"en": "40.0 m", "hi": "40.0 m"}, {"en": "160.0 m", "hi": "160.0 m"}, {"en": "80.0 m", "hi": "80.0 m"}]}, {"id": "physics-mechanical-fluids_Q002", "difficulty": "medium", "question": {"en": "[JEE Main] Masses 6 kg and 29 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 6 kg व 29 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "99.43 N", "hi": "99.43 N"}, {"en": "111.43 N", "hi": "111.43 N"}, {"en": "60 N", "hi": "60 N"}, {"en": "175 N", "hi": "175 N"}]}, {"id": "physics-mechanical-fluids_Q003", "difficulty": "medium", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 19 kg, R = 8 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 19 kg, R = 8 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "1520.0 kg·m²", "hi": "1520.0 kg·m²"}, {"en": "304.0 kg·m²", "hi": "304.0 kg·m²"}, {"en": "1824.0 kg·m²", "hi": "1824.0 kg·m²"}, {"en": "608.0 kg·m²", "hi": "608.0 kg·m²"}]}, {"id": "physics-mechanical-fluids_Q004", "difficulty": "medium", "question": {"en": "[JEE Main] A reversible Carnot engine works between 1117 K and 301 K. Its maximum efficiency is:", "hi": "[JEE Main] 1117 K व 301 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "54.79%", "hi": "54.79%"}, {"en": "26.95%", "hi": "26.95%"}, {"en": "73.05%", "hi": "73.05%"}, {"en": "85.55%", "hi": "85.55%"}]}, {"id": "physics-mechanical-fluids_Q005", "difficulty": "medium", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 66 Ω, L = 3 H, C = 16 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 66 Ω, L = 3 H, C = 16 μF) का गुणता कारक Q है:"}, "options": [{"en": "13.12", "hi": "13.12"}, {"en": "6.56", "hi": "6.56"}, {"en": "21.56", "hi": "21.56"}, {"en": "3.28", "hi": "3.28"}]}, {"id": "physics-mechanical-fluids_Q006", "difficulty": "medium", "question": {"en": "[JEE Main] Sound source (314 Hz) approaches a stationary listener at 39 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 314 Hz ध्वनि स्रोत 39 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "354.68 Hz", "hi": "354.68 Hz"}, {"en": "372.68 Hz", "hi": "372.68 Hz"}, {"en": "281.69 Hz", "hi": "281.69 Hz"}, {"en": "314 Hz", "hi": "314 Hz"}]}, {"id": "physics-mechanical-fluids_Q007", "difficulty": "medium", "question": {"en": "[Olympiad] Block (4 kg) slides on smooth wedge (10 kg, θ = 37°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 10 kg, 37° वेज पर 4 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "6.018 m/s²", "hi": "6.018 m/s²"}, {"en": "1.679 m/s²", "hi": "1.679 m/s²"}, {"en": "2.857 m/s²", "hi": "2.857 m/s²"}, {"en": "3.358 m/s²", "hi": "3.358 m/s²"}]}, {"id": "physics-mechanical-fluids_Q008", "difficulty": "medium", "question": {"en": "[JEE Main/Adv] For Mechanical Properties of Fluids: if Z = A^2 B^3 / C^2 with % errors 1.8%, 1.8%, 0.2%, maximum % error in Z is:", "hi": "[JEE Main/Adv] द्रवों के यांत्रिक गुण: यदि Z = A^2 B^3 / C^2 में % त्रुटियाँ क्रमशः 1.8%, 1.8%, 0.2% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "9.4%", "hi": "9.4%"}, {"en": "3.8%", "hi": "3.8%"}, {"en": "10.8%", "hi": "10.8%"}, {"en": "1.4%", "hi": "1.4%"}]}, {"id": "physics-mechanical-fluids_Q009", "difficulty": "medium", "question": {"en": "[JEE Adv] A particle is launched at u = 10 m/s at θ = 53° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 10 m/s व θ = 53° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "10.0 m", "hi": "10.0 m"}, {"en": "3.62 m", "hi": "3.62 m"}, {"en": "1.81 m", "hi": "1.81 m"}, {"en": "7.24 m", "hi": "7.24 m"}]}, {"id": "physics-mechanical-fluids_Q010", "difficulty": "medium", "question": {"en": "[JEE Main] Masses 15 kg and 40 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 15 kg व 40 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "230.18 N", "hi": "230.18 N"}, {"en": "218.18 N", "hi": "218.18 N"}, {"en": "275 N", "hi": "275 N"}, {"en": "150 N", "hi": "150 N"}]}, {"id": "physics-mechanical-fluids_Q011", "difficulty": "medium", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 23 kg, R = 5 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 23 kg, R = 5 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "143.75 kg·m²", "hi": "143.75 kg·m²"}, {"en": "287.5 kg·m²", "hi": "287.5 kg·m²"}, {"en": "718.75 kg·m²", "hi": "718.75 kg·m²"}, {"en": "862.5 kg·m²", "hi": "862.5 kg·m²"}]}, {"id": "physics-mechanical-fluids_Q012", "difficulty": "medium", "question": {"en": "[JEE Main] A reversible Carnot engine works between 1001 K and 289 K. Its maximum efficiency is:", "hi": "[JEE Main] 1001 K व 289 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "71.13%", "hi": "71.13%"}, {"en": "28.87%", "hi": "28.87%"}, {"en": "83.63%", "hi": "83.63%"}, {"en": "53.35%", "hi": "53.35%"}]}, {"id": "physics-mechanical-fluids_Q013", "difficulty": "medium", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 5 Ω, L = 1 H, C = 8 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 5 Ω, L = 1 H, C = 8 μF) का गुणता कारक Q है:"}, "options": [{"en": "70.71", "hi": "70.71"}, {"en": "85.71", "hi": "85.71"}, {"en": "35.35", "hi": "35.35"}, {"en": "141.42", "hi": "141.42"}]}, {"id": "physics-mechanical-fluids_Q014", "difficulty": "medium", "question": {"en": "[JEE Main] Sound source (279 Hz) approaches a stationary listener at 67 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 279 Hz ध्वनि स्रोत 67 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "365.47 Hz", "hi": "365.47 Hz"}, {"en": "279 Hz", "hi": "279 Hz"}, {"en": "347.47 Hz", "hi": "347.47 Hz"}, {"en": "233.07 Hz", "hi": "233.07 Hz"}]}, {"id": "physics-mechanical-fluids_Q015", "difficulty": "medium", "question": {"en": "[Olympiad] Block (2 kg) slides on smooth wedge (13 kg, θ = 45°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 13 kg, 45° वेज पर 2 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "1.333 m/s²", "hi": "1.333 m/s²"}, {"en": "7.071 m/s²", "hi": "7.071 m/s²"}, {"en": "1.428 m/s²", "hi": "1.428 m/s²"}, {"en": "0.714 m/s²", "hi": "0.714 m/s²"}]}, {"id": "physics-mechanical-fluids_Q016", "difficulty": "medium", "question": {"en": "[JEE Main/Adv] For Mechanical Properties of Fluids: if Z = A^2 B^4 / C^2 with % errors 1.7%, 1.1%, 1.4%, maximum % error in Z is:", "hi": "[JEE Main/Adv] द्रवों के यांत्रिक गुण: यदि Z = A^2 B^4 / C^2 में % त्रुटियाँ क्रमशः 1.7%, 1.1%, 1.4% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "12.0%", "hi": "12.0%"}, {"en": "10.6%", "hi": "10.6%"}, {"en": "1.8%", "hi": "1.8%"}, {"en": "4.2%", "hi": "4.2%"}]}, {"id": "physics-mechanical-fluids_Q017", "difficulty": "medium", "question": {"en": "[JEE Adv] A particle is launched at u = 60 m/s at θ = 53° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 60 m/s व θ = 53° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "130.39 m", "hi": "130.39 m"}, {"en": "260.78 m", "hi": "260.78 m"}, {"en": "65.19 m", "hi": "65.19 m"}, {"en": "360.0 m", "hi": "360.0 m"}]}, {"id": "physics-mechanical-fluids_Q018", "difficulty": "medium", "question": {"en": "[JEE Main] Masses 13 kg and 22 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 13 kg व 22 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "175 N", "hi": "175 N"}, {"en": "175.43 N", "hi": "175.43 N"}, {"en": "163.43 N", "hi": "163.43 N"}, {"en": "130 N", "hi": "130 N"}]}, {"id": "physics-mechanical-fluids_Q019", "difficulty": "medium", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 11 kg, R = 8 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 11 kg, R = 8 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "176.0 kg·m²", "hi": "176.0 kg·m²"}, {"en": "880.0 kg·m²", "hi": "880.0 kg·m²"}, {"en": "352.0 kg·m²", "hi": "352.0 kg·m²"}, {"en": "1056.0 kg·m²", "hi": "1056.0 kg·m²"}]}, {"id": "physics-mechanical-fluids_Q020", "difficulty": "medium", "question": {"en": "[JEE Main] A reversible Carnot engine works between 894 K and 398 K. Its maximum efficiency is:", "hi": "[JEE Main] 894 K व 398 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "44.52%", "hi": "44.52%"}, {"en": "55.48%", "hi": "55.48%"}, {"en": "67.98%", "hi": "67.98%"}, {"en": "41.61%", "hi": "41.61%"}]}, {"id": "physics-mechanical-fluids_Q021", "difficulty": "medium", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 54 Ω, L = 2 H, C = 4 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 54 Ω, L = 2 H, C = 4 μF) का गुणता कारक Q है:"}, "options": [{"en": "6.54", "hi": "6.54"}, {"en": "28.09", "hi": "28.09"}, {"en": "13.09", "hi": "13.09"}, {"en": "26.18", "hi": "26.18"}]}, {"id": "physics-mechanical-fluids_Q022", "difficulty": "medium", "question": {"en": "[JEE Main] Sound source (724 Hz) approaches a stationary listener at 77 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 724 Hz ध्वनि स्रोत 77 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "935.97 Hz", "hi": "935.97 Hz"}, {"en": "590.31 Hz", "hi": "590.31 Hz"}, {"en": "724 Hz", "hi": "724 Hz"}, {"en": "953.97 Hz", "hi": "953.97 Hz"}]}, {"id": "physics-mechanical-fluids_Q023", "difficulty": "medium", "question": {"en": "[Olympiad] Block (2 kg) slides on smooth wedge (8 kg, θ = 60°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 8 kg, 60° वेज पर 2 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "8.66 m/s²", "hi": "8.66 m/s²"}, {"en": "1.824 m/s²", "hi": "1.824 m/s²"}, {"en": "2.0 m/s²", "hi": "2.0 m/s²"}, {"en": "0.912 m/s²", "hi": "0.912 m/s²"}]}, {"id": "physics-mechanical-fluids_Q024", "difficulty": "medium", "question": {"en": "[JEE Main/Adv] For Mechanical Properties of Fluids: if Z = A^2 B^5 / C^4 with % errors 2.8%, 3.4%, 2.2%, maximum % error in Z is:", "hi": "[JEE Main/Adv] द्रवों के यांत्रिक गुण: यदि Z = A^2 B^5 / C^4 में % त्रुटियाँ क्रमशः 2.8%, 3.4%, 2.2% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "8.4%", "hi": "8.4%"}, {"en": "31.4%", "hi": "31.4%"}, {"en": "32.8%", "hi": "32.8%"}, {"en": "2.6%", "hi": "2.6%"}]}, {"id": "physics-mechanical-fluids_Q025", "difficulty": "medium", "question": {"en": "[JEE Adv] A particle is launched at u = 51 m/s at θ = 45° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 51 m/s व θ = 45° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "260.1 m", "hi": "260.1 m"}, {"en": "65.03 m", "hi": "65.03 m"}, {"en": "130.05 m", "hi": "130.05 m"}, {"en": "130.05 m (alt 1)", "hi": "130.05 m (alt 1)"}]}, {"id": "physics-mechanical-fluids_Q026", "difficulty": "medium", "question": {"en": "[JEE Main] Masses 7 kg and 41 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 7 kg व 41 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "70 N", "hi": "70 N"}, {"en": "240 N", "hi": "240 N"}, {"en": "131.58 N", "hi": "131.58 N"}, {"en": "119.58 N", "hi": "119.58 N"}]}, {"id": "physics-mechanical-fluids_Q027", "difficulty": "medium", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 15 kg, R = 1 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 15 kg, R = 1 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "22.5 kg·m²", "hi": "22.5 kg·m²"}, {"en": "18.75 kg·m²", "hi": "18.75 kg·m²"}, {"en": "7.5 kg·m²", "hi": "7.5 kg·m²"}, {"en": "3.75 kg·m²", "hi": "3.75 kg·m²"}]}, {"id": "physics-mechanical-fluids_Q028", "difficulty": "medium", "question": {"en": "[JEE Main] A reversible Carnot engine works between 735 K and 274 K. Its maximum efficiency is:", "hi": "[JEE Main] 735 K व 274 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "75.22%", "hi": "75.22%"}, {"en": "47.04%", "hi": "47.04%"}, {"en": "37.28%", "hi": "37.28%"}, {"en": "62.72%", "hi": "62.72%"}]}, {"id": "physics-mechanical-fluids_Q029", "difficulty": "medium", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 55 Ω, L = 1 H, C = 2 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 55 Ω, L = 1 H, C = 2 μF) का गुणता कारक Q है:"}, "options": [{"en": "25.72", "hi": "25.72"}, {"en": "12.86", "hi": "12.86"}, {"en": "6.43", "hi": "6.43"}, {"en": "27.86", "hi": "27.86"}]}, {"id": "physics-mechanical-fluids_Q030", "difficulty": "medium", "question": {"en": "[JEE Main] Sound source (507 Hz) approaches a stationary listener at 10 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 507 Hz ध्वनि स्रोत 10 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "507 Hz", "hi": "507 Hz"}, {"en": "492.51 Hz", "hi": "492.51 Hz"}, {"en": "522.36 Hz", "hi": "522.36 Hz"}, {"en": "540.36 Hz", "hi": "540.36 Hz"}]}, {"id": "physics-mechanical-fluids_Q031", "difficulty": "medium", "question": {"en": "[Olympiad] Block (5 kg) slides on smooth wedge (3 kg, θ = 53°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 3 kg, 53° वेज पर 5 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "7.986 m/s²", "hi": "7.986 m/s²"}, {"en": "7.766 m/s²", "hi": "7.766 m/s²"}, {"en": "6.25 m/s²", "hi": "6.25 m/s²"}, {"en": "3.883 m/s²", "hi": "3.883 m/s²"}]}, {"id": "physics-mechanical-fluids_Q032", "difficulty": "medium", "question": {"en": "[JEE Main/Adv] For Mechanical Properties of Fluids: if Z = A^2 B^5 / C^2 with % errors 0.7%, 1.9%, 1.1%, maximum % error in Z is:", "hi": "[JEE Main/Adv] द्रवों के यांत्रिक गुण: यदि Z = A^2 B^5 / C^2 में % त्रुटियाँ क्रमशः 0.7%, 1.9%, 1.1% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "14.5%", "hi": "14.5%"}, {"en": "13.1%", "hi": "13.1%"}, {"en": "5.9%", "hi": "5.9%"}, {"en": "3.7%", "hi": "3.7%"}]}, {"id": "physics-mechanical-fluids_Q033", "difficulty": "medium", "question": {"en": "[JEE Adv] A particle is launched at u = 42 m/s at θ = 75° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 42 m/s व θ = 75° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "23.64 m", "hi": "23.64 m"}, {"en": "176.4 m", "hi": "176.4 m"}, {"en": "5.91 m", "hi": "5.91 m"}, {"en": "11.82 m", "hi": "11.82 m"}]}, {"id": "physics-mechanical-fluids_Q034", "difficulty": "medium", "question": {"en": "[JEE Main] Masses 10 kg and 21 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 10 kg व 21 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "147.48 N", "hi": "147.48 N"}, {"en": "135.48 N", "hi": "135.48 N"}, {"en": "155 N", "hi": "155 N"}, {"en": "100 N", "hi": "100 N"}]}, {"id": "physics-mechanical-fluids_Q035", "difficulty": "medium", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 25 kg, R = 8 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 25 kg, R = 8 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "800.0 kg·m²", "hi": "800.0 kg·m²"}, {"en": "2400.0 kg·m²", "hi": "2400.0 kg·m²"}, {"en": "400.0 kg·m²", "hi": "400.0 kg·m²"}, {"en": "2000.0 kg·m²", "hi": "2000.0 kg·m²"}]}, {"id": "physics-mechanical-fluids_Q036", "difficulty": "medium", "question": {"en": "[JEE Main] A reversible Carnot engine works between 555 K and 373 K. Its maximum efficiency is:", "hi": "[JEE Main] 555 K व 373 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "45.29%", "hi": "45.29%"}, {"en": "24.59%", "hi": "24.59%"}, {"en": "32.79%", "hi": "32.79%"}, {"en": "67.21%", "hi": "67.21%"}]}, {"id": "physics-mechanical-fluids_Q037", "difficulty": "medium", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 69 Ω, L = 4 H, C = 4 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 69 Ω, L = 4 H, C = 4 μF) का गुणता कारक Q है:"}, "options": [{"en": "14.49", "hi": "14.49"}, {"en": "7.25", "hi": "7.25"}, {"en": "29.49", "hi": "29.49"}, {"en": "28.98", "hi": "28.98"}]}, {"id": "physics-mechanical-fluids_Q038", "difficulty": "medium", "question": {"en": "[JEE Main] Sound source (654 Hz) approaches a stationary listener at 26 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 654 Hz ध्वनि स्रोत 26 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "654 Hz", "hi": "654 Hz"}, {"en": "708.15 Hz", "hi": "708.15 Hz"}, {"en": "726.15 Hz", "hi": "726.15 Hz"}, {"en": "607.54 Hz", "hi": "607.54 Hz"}]}, {"id": "physics-mechanical-fluids_Q039", "difficulty": "medium", "question": {"en": "[Olympiad] Block (4 kg) slides on smooth wedge (4 kg, θ = 37°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 4 kg, 37° वेज पर 4 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "5.0 m/s²", "hi": "5.0 m/s²"}, {"en": "3.528 m/s²", "hi": "3.528 m/s²"}, {"en": "7.056 m/s²", "hi": "7.056 m/s²"}, {"en": "6.018 m/s²", "hi": "6.018 m/s²"}]}, {"id": "physics-mechanical-fluids_Q040", "difficulty": "medium", "question": {"en": "[JEE Main/Adv] For Mechanical Properties of Fluids: if Z = A^3 B^5 / C^1 with % errors 2.9%, 1.3%, 2.0%, maximum % error in Z is:", "hi": "[JEE Main/Adv] द्रवों के यांत्रिक गुण: यदि Z = A^3 B^5 / C^1 में % त्रुटियाँ क्रमशः 2.9%, 1.3%, 2.0% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "17.2%", "hi": "17.2%"}, {"en": "18.6%", "hi": "18.6%"}, {"en": "6.2%", "hi": "6.2%"}, {"en": "4.2%", "hi": "4.2%"}]}, {"id": "physics-mechanical-fluids_Q041", "difficulty": "medium", "question": {"en": "[JEE Adv] A particle is launched at u = 12 m/s at θ = 30° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 12 m/s व θ = 30° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "21.6 m", "hi": "21.6 m"}, {"en": "5.4 m", "hi": "5.4 m"}, {"en": "10.8 m", "hi": "10.8 m"}, {"en": "14.4 m", "hi": "14.4 m"}]}, {"id": "physics-mechanical-fluids_Q042", "difficulty": "medium", "question": {"en": "[JEE Main] Masses 6 kg and 42 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 6 kg व 42 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "105.0 N", "hi": "105.0 N"}, {"en": "240 N", "hi": "240 N"}, {"en": "117.0 N", "hi": "117.0 N"}, {"en": "60 N", "hi": "60 N"}]}, {"id": "physics-mechanical-fluids_Q043", "difficulty": "medium", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 11 kg, R = 1 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 11 kg, R = 1 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "2.75 kg·m²", "hi": "2.75 kg·m²"}, {"en": "13.75 kg·m²", "hi": "13.75 kg·m²"}, {"en": "5.5 kg·m²", "hi": "5.5 kg·m²"}, {"en": "16.5 kg·m²", "hi": "16.5 kg·m²"}]}, {"id": "physics-mechanical-fluids_Q044", "difficulty": "medium", "question": {"en": "[JEE Main] A reversible Carnot engine works between 774 K and 256 K. Its maximum efficiency is:", "hi": "[JEE Main] 774 K व 256 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "50.2%", "hi": "50.2%"}, {"en": "33.07%", "hi": "33.07%"}, {"en": "79.43%", "hi": "79.43%"}, {"en": "66.93%", "hi": "66.93%"}]}, {"id": "physics-mechanical-fluids_Q045", "difficulty": "medium", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 73 Ω, L = 9 H, C = 16 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 73 Ω, L = 9 H, C = 16 μF) का गुणता कारक Q है:"}, "options": [{"en": "20.54", "hi": "20.54"}, {"en": "25.27", "hi": "25.27"}, {"en": "5.13", "hi": "5.13"}, {"en": "10.27", "hi": "10.27"}]}, {"id": "physics-mechanical-fluids_Q046", "difficulty": "medium", "question": {"en": "[JEE Main] Sound source (466 Hz) approaches a stationary listener at 33 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 466 Hz ध्वनि स्रोत 33 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "424.77 Hz", "hi": "424.77 Hz"}, {"en": "516.09 Hz", "hi": "516.09 Hz"}, {"en": "466 Hz", "hi": "466 Hz"}, {"en": "534.09 Hz", "hi": "534.09 Hz"}]}, {"id": "physics-mechanical-fluids_Q047", "difficulty": "medium", "question": {"en": "[Olympiad] Block (3 kg) slides on smooth wedge (14 kg, θ = 60°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 14 kg, 60° वेज पर 3 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "1.765 m/s²", "hi": "1.765 m/s²"}, {"en": "1.598 m/s²", "hi": "1.598 m/s²"}, {"en": "0.799 m/s²", "hi": "0.799 m/s²"}, {"en": "8.66 m/s²", "hi": "8.66 m/s²"}]}, {"id": "physics-mechanical-fluids_Q048", "difficulty": "medium", "question": {"en": "[JEE Main/Adv] For Mechanical Properties of Fluids: if Z = A^4 B^2 / C^1 with % errors 3.3%, 3.0%, 1.0%, maximum % error in Z is:", "hi": "[JEE Main/Adv] द्रवों के यांत्रिक गुण: यदि Z = A^4 B^2 / C^1 में % त्रुटियाँ क्रमशः 3.3%, 3.0%, 1.0% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "20.2%", "hi": "20.2%"}, {"en": "7.3%", "hi": "7.3%"}, {"en": "21.6%", "hi": "21.6%"}, {"en": "8.2%", "hi": "8.2%"}]}, {"id": "physics-mechanical-fluids_Q049", "difficulty": "medium", "question": {"en": "[JEE Adv] A particle is launched at u = 19 m/s at θ = 75° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 19 m/s व θ = 75° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "36.1 m", "hi": "36.1 m"}, {"en": "4.84 m", "hi": "4.84 m"}, {"en": "2.42 m", "hi": "2.42 m"}, {"en": "1.21 m", "hi": "1.21 m"}]}, {"id": "physics-mechanical-fluids_Q050", "difficulty": "medium", "question": {"en": "[JEE Main] Masses 11 kg and 26 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 11 kg व 26 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "166.59 N", "hi": "166.59 N"}, {"en": "185 N", "hi": "185 N"}, {"en": "110 N", "hi": "110 N"}, {"en": "154.59 N", "hi": "154.59 N"}]}, {"id": "physics-mechanical-fluids_Q051", "difficulty": "medium", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 15 kg, R = 3 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 15 kg, R = 3 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "168.75 kg·m²", "hi": "168.75 kg·m²"}, {"en": "67.5 kg·m²", "hi": "67.5 kg·m²"}, {"en": "33.75 kg·m²", "hi": "33.75 kg·m²"}, {"en": "202.5 kg·m²", "hi": "202.5 kg·m²"}]}, {"id": "physics-mechanical-fluids_Q052", "difficulty": "medium", "question": {"en": "[JEE Main] A reversible Carnot engine works between 1189 K and 258 K. Its maximum efficiency is:", "hi": "[JEE Main] 1189 K व 258 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "90.8%", "hi": "90.8%"}, {"en": "58.72%", "hi": "58.72%"}, {"en": "78.3%", "hi": "78.3%"}, {"en": "21.7%", "hi": "21.7%"}]}, {"id": "physics-mechanical-fluids_Q053", "difficulty": "medium", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 61 Ω, L = 5 H, C = 8 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 61 Ω, L = 5 H, C = 8 μF) का गुणता कारक Q है:"}, "options": [{"en": "12.96", "hi": "12.96"}, {"en": "25.92", "hi": "25.92"}, {"en": "27.96", "hi": "27.96"}, {"en": "6.48", "hi": "6.48"}]}, {"id": "physics-mechanical-fluids_Q054", "difficulty": "medium", "question": {"en": "[JEE Main] Sound source (738 Hz) approaches a stationary listener at 62 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 738 Hz ध्वनि स्रोत 62 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "738 Hz", "hi": "738 Hz"}, {"en": "624.18 Hz", "hi": "624.18 Hz"}, {"en": "920.59 Hz", "hi": "920.59 Hz"}, {"en": "902.59 Hz", "hi": "902.59 Hz"}]}, {"id": "physics-mechanical-fluids_Q055", "difficulty": "medium", "question": {"en": "[Olympiad] Block (2 kg) slides on smooth wedge (15 kg, θ = 37°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 15 kg, 37° वेज पर 2 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "6.018 m/s²", "hi": "6.018 m/s²"}, {"en": "0.611 m/s²", "hi": "0.611 m/s²"}, {"en": "1.222 m/s²", "hi": "1.222 m/s²"}, {"en": "1.176 m/s²", "hi": "1.176 m/s²"}]}, {"id": "physics-mechanical-fluids_Q056", "difficulty": "medium", "question": {"en": "[JEE Main/Adv] For Mechanical Properties of Fluids: if Z = A^2 B^4 / C^4 with % errors 0.5%, 0.4%, 2.5%, maximum % error in Z is:", "hi": "[JEE Main/Adv] द्रवों के यांत्रिक गुण: यदि Z = A^2 B^4 / C^4 में % त्रुटियाँ क्रमशः 0.5%, 0.4%, 2.5% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "12.6%", "hi": "12.6%"}, {"en": "9.4%", "hi": "9.4%"}, {"en": "3.4%", "hi": "3.4%"}, {"en": "14.0%", "hi": "14.0%"}]}, {"id": "physics-mechanical-fluids_Q057", "difficulty": "medium", "question": {"en": "[JEE Adv] A particle is launched at u = 37 m/s at θ = 15° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 37 m/s व θ = 15° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "255.46 m", "hi": "255.46 m"}, {"en": "127.73 m", "hi": "127.73 m"}, {"en": "136.9 m", "hi": "136.9 m"}, {"en": "63.87 m", "hi": "63.87 m"}]}, {"id": "physics-mechanical-fluids_Q058", "difficulty": "medium", "question": {"en": "[JEE Main] Masses 13 kg and 41 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 13 kg व 41 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "270 N", "hi": "270 N"}, {"en": "209.41 N", "hi": "209.41 N"}, {"en": "197.41 N", "hi": "197.41 N"}, {"en": "130 N", "hi": "130 N"}]}, {"id": "physics-mechanical-fluids_Q059", "difficulty": "medium", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 9 kg, R = 9 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 9 kg, R = 9 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "364.5 kg·m²", "hi": "364.5 kg·m²"}, {"en": "1093.5 kg·m²", "hi": "1093.5 kg·m²"}, {"en": "911.25 kg·m²", "hi": "911.25 kg·m²"}, {"en": "182.25 kg·m²", "hi": "182.25 kg·m²"}]}, {"id": "physics-mechanical-fluids_Q060", "difficulty": "medium", "question": {"en": "[JEE Main] A reversible Carnot engine works between 915 K and 390 K. Its maximum efficiency is:", "hi": "[JEE Main] 915 K व 390 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "57.38%", "hi": "57.38%"}, {"en": "69.88%", "hi": "69.88%"}, {"en": "43.04%", "hi": "43.04%"}, {"en": "42.62%", "hi": "42.62%"}]}, {"id": "physics-mechanical-fluids_Q061", "difficulty": "hard", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 35 Ω, L = 7 H, C = 1 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 35 Ω, L = 7 H, C = 1 μF) का गुणता कारक Q है:"}, "options": [{"en": "37.8", "hi": "37.8"}, {"en": "151.18", "hi": "151.18"}, {"en": "75.59", "hi": "75.59"}, {"en": "90.59", "hi": "90.59"}]}, {"id": "physics-mechanical-fluids_Q062", "difficulty": "hard", "question": {"en": "[JEE Main] Sound source (288 Hz) approaches a stationary listener at 52 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 288 Hz ध्वनि स्रोत 52 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "340.0 Hz", "hi": "340.0 Hz"}, {"en": "358.0 Hz", "hi": "358.0 Hz"}, {"en": "249.8 Hz", "hi": "249.8 Hz"}, {"en": "288 Hz", "hi": "288 Hz"}]}, {"id": "physics-mechanical-fluids_Q063", "difficulty": "hard", "question": {"en": "[Olympiad] Block (3 kg) slides on smooth wedge (11 kg, θ = 45°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 11 kg, 45° वेज पर 3 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "2.4 m/s²", "hi": "2.4 m/s²"}, {"en": "1.2 m/s²", "hi": "1.2 m/s²"}, {"en": "7.071 m/s²", "hi": "7.071 m/s²"}, {"en": "2.143 m/s²", "hi": "2.143 m/s²"}]}, {"id": "physics-mechanical-fluids_Q064", "difficulty": "hard", "question": {"en": "[JEE Main/Adv] For Mechanical Properties of Fluids: if Z = A^5 B^2 / C^4 with % errors 2.7%, 1.2%, 2.1%, maximum % error in Z is:", "hi": "[JEE Main/Adv] द्रवों के यांत्रिक गुण: यदि Z = A^5 B^2 / C^4 में % त्रुटियाँ क्रमशः 2.7%, 1.2%, 2.1% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "6.0%", "hi": "6.0%"}, {"en": "19.5%", "hi": "19.5%"}, {"en": "25.7%", "hi": "25.7%"}, {"en": "24.3%", "hi": "24.3%"}]}, {"id": "physics-mechanical-fluids_Q065", "difficulty": "hard", "question": {"en": "[JEE Adv] A particle is launched at u = 41 m/s at θ = 15° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 41 m/s व θ = 15° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "156.84 m", "hi": "156.84 m"}, {"en": "78.42 m", "hi": "78.42 m"}, {"en": "168.1 m", "hi": "168.1 m"}, {"en": "313.68 m", "hi": "313.68 m"}]}, {"id": "physics-mechanical-fluids_Q066", "difficulty": "hard", "question": {"en": "[JEE Main] Masses 11 kg and 28 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 11 kg व 28 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "195 N", "hi": "195 N"}, {"en": "169.95 N", "hi": "169.95 N"}, {"en": "110 N", "hi": "110 N"}, {"en": "157.95 N", "hi": "157.95 N"}]}, {"id": "physics-mechanical-fluids_Q067", "difficulty": "hard", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 12 kg, R = 8 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 12 kg, R = 8 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "1152.0 kg·m²", "hi": "1152.0 kg·m²"}, {"en": "960.0 kg·m²", "hi": "960.0 kg·m²"}, {"en": "192.0 kg·m²", "hi": "192.0 kg·m²"}, {"en": "384.0 kg·m²", "hi": "384.0 kg·m²"}]}, {"id": "physics-mechanical-fluids_Q068", "difficulty": "hard", "question": {"en": "[JEE Main] A reversible Carnot engine works between 818 K and 374 K. Its maximum efficiency is:", "hi": "[JEE Main] 818 K व 374 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "40.71%", "hi": "40.71%"}, {"en": "54.28%", "hi": "54.28%"}, {"en": "45.72%", "hi": "45.72%"}, {"en": "66.78%", "hi": "66.78%"}]}, {"id": "physics-mechanical-fluids_Q069", "difficulty": "hard", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 5 Ω, L = 8 H, C = 2 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 5 Ω, L = 8 H, C = 2 μF) का गुणता कारक Q है:"}, "options": [{"en": "200.0", "hi": "200.0"}, {"en": "400.0", "hi": "400.0"}, {"en": "800.0", "hi": "800.0"}, {"en": "415.0", "hi": "415.0"}]}, {"id": "physics-mechanical-fluids_Q070", "difficulty": "hard", "question": {"en": "[JEE Main] Sound source (272 Hz) approaches a stationary listener at 27 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 272 Hz ध्वनि स्रोत 27 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "272 Hz", "hi": "272 Hz"}, {"en": "251.99 Hz", "hi": "251.99 Hz"}, {"en": "313.46 Hz", "hi": "313.46 Hz"}, {"en": "295.46 Hz", "hi": "295.46 Hz"}]}, {"id": "physics-mechanical-fluids_Q071", "difficulty": "hard", "question": {"en": "[Olympiad] Block (1 kg) slides on smooth wedge (2 kg, θ = 45°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 2 kg, 45° वेज पर 1 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "4.0 m/s²", "hi": "4.0 m/s²"}, {"en": "3.333 m/s²", "hi": "3.333 m/s²"}, {"en": "2.0 m/s²", "hi": "2.0 m/s²"}, {"en": "7.071 m/s²", "hi": "7.071 m/s²"}]}, {"id": "physics-mechanical-fluids_Q072", "difficulty": "hard", "question": {"en": "[JEE Main/Adv] For Mechanical Properties of Fluids: if Z = A^5 B^4 / C^4 with % errors 1.9%, 0.9%, 3.0%, maximum % error in Z is:", "hi": "[JEE Main/Adv] द्रवों के यांत्रिक गुण: यदि Z = A^5 B^4 / C^4 में % त्रुटियाँ क्रमशः 1.9%, 0.9%, 3.0% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "5.8%", "hi": "5.8%"}, {"en": "26.5%", "hi": "26.5%"}, {"en": "25.1%", "hi": "25.1%"}, {"en": "17.9%", "hi": "17.9%"}]}, {"id": "physics-mechanical-fluids_Q073", "difficulty": "hard", "question": {"en": "[JEE Adv] A particle is launched at u = 45 m/s at θ = 45° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 45 m/s व θ = 45° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "50.62 m", "hi": "50.62 m"}, {"en": "202.5 m", "hi": "202.5 m"}, {"en": "101.25 m", "hi": "101.25 m"}, {"en": "101.25 m (alt 1)", "hi": "101.25 m (alt 1)"}]}, {"id": "physics-mechanical-fluids_Q074", "difficulty": "hard", "question": {"en": "[JEE Main] Masses 2 kg and 37 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 2 kg व 37 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "37.95 N", "hi": "37.95 N"}, {"en": "195 N", "hi": "195 N"}, {"en": "20 N", "hi": "20 N"}, {"en": "49.95 N", "hi": "49.95 N"}]}, {"id": "physics-mechanical-fluids_Q075", "difficulty": "hard", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 2 kg, R = 12 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 2 kg, R = 12 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "72.0 kg·m²", "hi": "72.0 kg·m²"}, {"en": "360.0 kg·m²", "hi": "360.0 kg·m²"}, {"en": "144.0 kg·m²", "hi": "144.0 kg·m²"}, {"en": "432.0 kg·m²", "hi": "432.0 kg·m²"}]}, {"id": "physics-mechanical-fluids_Q076", "difficulty": "hard", "question": {"en": "[JEE Main] A reversible Carnot engine works between 1158 K and 212 K. Its maximum efficiency is:", "hi": "[JEE Main] 1158 K व 212 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "18.31%", "hi": "18.31%"}, {"en": "94.19%", "hi": "94.19%"}, {"en": "61.27%", "hi": "61.27%"}, {"en": "81.69%", "hi": "81.69%"}]}, {"id": "physics-mechanical-fluids_Q077", "difficulty": "hard", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 69 Ω, L = 4 H, C = 8 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 69 Ω, L = 4 H, C = 8 μF) का गुणता कारक Q है:"}, "options": [{"en": "25.25", "hi": "25.25"}, {"en": "10.25", "hi": "10.25"}, {"en": "20.5", "hi": "20.5"}, {"en": "5.12", "hi": "5.12"}]}, {"id": "physics-mechanical-fluids_Q078", "difficulty": "hard", "question": {"en": "[JEE Main] Sound source (651 Hz) approaches a stationary listener at 76 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 651 Hz ध्वनि स्रोत 76 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "838.41 Hz", "hi": "838.41 Hz"}, {"en": "651 Hz", "hi": "651 Hz"}, {"en": "856.41 Hz", "hi": "856.41 Hz"}, {"en": "532.07 Hz", "hi": "532.07 Hz"}]}, {"id": "physics-mechanical-fluids_Q079", "difficulty": "hard", "question": {"en": "[Olympiad] Block (2 kg) slides on smooth wedge (3 kg, θ = 53°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 3 kg, 53° वेज पर 2 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "2.248 m/s²", "hi": "2.248 m/s²"}, {"en": "4.0 m/s²", "hi": "4.0 m/s²"}, {"en": "7.986 m/s²", "hi": "7.986 m/s²"}, {"en": "4.496 m/s²", "hi": "4.496 m/s²"}]}, {"id": "physics-mechanical-fluids_Q080", "difficulty": "hard", "question": {"en": "[JEE Main/Adv] For Mechanical Properties of Fluids: if Z = A^1 B^1 / C^2 with % errors 0.6%, 0.4%, 1.9%, maximum % error in Z is:", "hi": "[JEE Main/Adv] द्रवों के यांत्रिक गुण: यदि Z = A^1 B^1 / C^2 में % त्रुटियाँ क्रमशः 0.6%, 0.4%, 1.9% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "4.0%", "hi": "4.0%"}, {"en": "6.2%", "hi": "6.2%"}, {"en": "4.8%", "hi": "4.8%"}, {"en": "2.9%", "hi": "2.9%"}]}, {"id": "physics-mechanical-fluids_Q081", "difficulty": "hard", "question": {"en": "[JEE Adv] A particle is launched at u = 14 m/s at θ = 45° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 14 m/s व θ = 45° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "9.8 m", "hi": "9.8 m"}, {"en": "19.6 m", "hi": "19.6 m"}, {"en": "9.8 m (alt 1)", "hi": "9.8 m (alt 1)"}, {"en": "4.9 m", "hi": "4.9 m"}]}, {"id": "physics-mechanical-fluids_Q082", "difficulty": "hard", "question": {"en": "[JEE Main] Masses 12 kg and 35 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 12 kg व 35 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "178.72 N", "hi": "178.72 N"}, {"en": "235 N", "hi": "235 N"}, {"en": "190.72 N", "hi": "190.72 N"}, {"en": "120 N", "hi": "120 N"}]}, {"id": "physics-mechanical-fluids_Q083", "difficulty": "hard", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 23 kg, R = 4 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 23 kg, R = 4 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "552.0 kg·m²", "hi": "552.0 kg·m²"}, {"en": "460.0 kg·m²", "hi": "460.0 kg·m²"}, {"en": "184.0 kg·m²", "hi": "184.0 kg·m²"}, {"en": "92.0 kg·m²", "hi": "92.0 kg·m²"}]}, {"id": "physics-mechanical-fluids_Q084", "difficulty": "hard", "question": {"en": "[JEE Main] A reversible Carnot engine works between 543 K and 213 K. Its maximum efficiency is:", "hi": "[JEE Main] 543 K व 213 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "45.58%", "hi": "45.58%"}, {"en": "39.23%", "hi": "39.23%"}, {"en": "73.27%", "hi": "73.27%"}, {"en": "60.77%", "hi": "60.77%"}]}, {"id": "physics-mechanical-fluids_Q085", "difficulty": "hard", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 17 Ω, L = 2 H, C = 4 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 17 Ω, L = 2 H, C = 4 μF) का गुणता कारक Q है:"}, "options": [{"en": "83.18", "hi": "83.18"}, {"en": "20.8", "hi": "20.8"}, {"en": "41.59", "hi": "41.59"}, {"en": "56.59", "hi": "56.59"}]}, {"id": "physics-mechanical-fluids_Q086", "difficulty": "hard", "question": {"en": "[JEE Main] Sound source (719 Hz) approaches a stationary listener at 19 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 719 Hz ध्वनि स्रोत 19 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "719 Hz", "hi": "719 Hz"}, {"en": "761.56 Hz", "hi": "761.56 Hz"}, {"en": "779.56 Hz", "hi": "779.56 Hz"}, {"en": "680.95 Hz", "hi": "680.95 Hz"}]}, {"id": "physics-mechanical-fluids_Q087", "difficulty": "hard", "question": {"en": "[Olympiad] Block (2 kg) slides on smooth wedge (7 kg, θ = 45°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 7 kg, 45° वेज पर 2 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "2.5 m/s²", "hi": "2.5 m/s²"}, {"en": "1.25 m/s²", "hi": "1.25 m/s²"}, {"en": "2.222 m/s²", "hi": "2.222 m/s²"}, {"en": "7.071 m/s²", "hi": "7.071 m/s²"}]}, {"id": "physics-mechanical-fluids_Q088", "difficulty": "hard", "question": {"en": "[JEE Main/Adv] For Mechanical Properties of Fluids: if Z = A^2 B^3 / C^4 with % errors 1.0%, 1.0%, 1.6%, maximum % error in Z is:", "hi": "[JEE Main/Adv] द्रवों के यांत्रिक गुण: यदि Z = A^2 B^3 / C^4 में % त्रुटियाँ क्रमशः 1.0%, 1.0%, 1.6% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "12.8%", "hi": "12.8%"}, {"en": "3.6%", "hi": "3.6%"}, {"en": "11.4%", "hi": "11.4%"}, {"en": "5.4%", "hi": "5.4%"}]}, {"id": "physics-mechanical-fluids_Q089", "difficulty": "hard", "question": {"en": "[JEE Adv] A particle is launched at u = 33 m/s at θ = 60° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 33 m/s व θ = 60° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "27.23 m", "hi": "27.23 m"}, {"en": "108.9 m", "hi": "108.9 m"}, {"en": "13.62 m", "hi": "13.62 m"}, {"en": "54.46 m", "hi": "54.46 m"}]}, {"id": "physics-mechanical-fluids_Q090", "difficulty": "hard", "question": {"en": "[JEE Main] Masses 15 kg and 33 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 15 kg व 33 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "218.25 N", "hi": "218.25 N"}, {"en": "206.25 N", "hi": "206.25 N"}, {"en": "240 N", "hi": "240 N"}, {"en": "150 N", "hi": "150 N"}]}, {"id": "physics-mechanical-fluids_Q091", "difficulty": "hard", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 6 kg, R = 9 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 6 kg, R = 9 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "121.5 kg·m²", "hi": "121.5 kg·m²"}, {"en": "607.5 kg·m²", "hi": "607.5 kg·m²"}, {"en": "243.0 kg·m²", "hi": "243.0 kg·m²"}, {"en": "729.0 kg·m²", "hi": "729.0 kg·m²"}]}, {"id": "physics-mechanical-fluids_Q092", "difficulty": "hard", "question": {"en": "[JEE Main] A reversible Carnot engine works between 459 K and 382 K. Its maximum efficiency is:", "hi": "[JEE Main] 459 K व 382 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "12.59%", "hi": "12.59%"}, {"en": "83.22%", "hi": "83.22%"}, {"en": "16.78%", "hi": "16.78%"}, {"en": "29.28%", "hi": "29.28%"}]}, {"id": "physics-mechanical-fluids_Q093", "difficulty": "hard", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 34 Ω, L = 8 H, C = 25 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 34 Ω, L = 8 H, C = 25 μF) का गुणता कारक Q है:"}, "options": [{"en": "16.64", "hi": "16.64"}, {"en": "8.32", "hi": "8.32"}, {"en": "31.64", "hi": "31.64"}, {"en": "33.28", "hi": "33.28"}]}, {"id": "physics-mechanical-fluids_Q094", "difficulty": "hard", "question": {"en": "[JEE Main] Sound source (862 Hz) approaches a stationary listener at 33 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 862 Hz ध्वनि स्रोत 33 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "954.66 Hz", "hi": "954.66 Hz"}, {"en": "862 Hz", "hi": "862 Hz"}, {"en": "972.66 Hz", "hi": "972.66 Hz"}, {"en": "785.74 Hz", "hi": "785.74 Hz"}]}, {"id": "physics-mechanical-fluids_Q095", "difficulty": "hard", "question": {"en": "[Olympiad] Block (2 kg) slides on smooth wedge (13 kg, θ = 37°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 13 kg, 37° वेज पर 2 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "0.7 m/s²", "hi": "0.7 m/s²"}, {"en": "1.333 m/s²", "hi": "1.333 m/s²"}, {"en": "1.4 m/s²", "hi": "1.4 m/s²"}, {"en": "6.018 m/s²", "hi": "6.018 m/s²"}]}, {"id": "physics-mechanical-fluids_Q096", "difficulty": "hard", "question": {"en": "[JEE Main/Adv] For Mechanical Properties of Fluids: if Z = A^5 B^5 / C^1 with % errors 0.6%, 1.9%, 3.1%, maximum % error in Z is:", "hi": "[JEE Main/Adv] द्रवों के यांत्रिक गुण: यदि Z = A^5 B^5 / C^1 में % त्रुटियाँ क्रमशः 0.6%, 1.9%, 3.1% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "17.0%", "hi": "17.0%"}, {"en": "5.6%", "hi": "5.6%"}, {"en": "3.4%", "hi": "3.4%"}, {"en": "15.6%", "hi": "15.6%"}]}, {"id": "physics-mechanical-fluids_Q097", "difficulty": "hard", "question": {"en": "[JEE Adv] A particle is launched at u = 33 m/s at θ = 30° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 33 m/s व θ = 30° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "81.67 m", "hi": "81.67 m"}, {"en": "163.34 m", "hi": "163.34 m"}, {"en": "108.9 m", "hi": "108.9 m"}, {"en": "40.84 m", "hi": "40.84 m"}]}, {"id": "physics-mechanical-fluids_Q098", "difficulty": "hard", "question": {"en": "[JEE Main] Masses 14 kg and 41 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 14 kg व 41 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "208.73 N", "hi": "208.73 N"}, {"en": "220.73 N", "hi": "220.73 N"}, {"en": "140 N", "hi": "140 N"}, {"en": "275 N", "hi": "275 N"}]}, {"id": "physics-mechanical-fluids_Q099", "difficulty": "hard", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 25 kg, R = 5 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 25 kg, R = 5 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "312.5 kg·m²", "hi": "312.5 kg·m²"}, {"en": "156.25 kg·m²", "hi": "156.25 kg·m²"}, {"en": "781.25 kg·m²", "hi": "781.25 kg·m²"}, {"en": "937.5 kg·m²", "hi": "937.5 kg·m²"}]}, {"id": "physics-mechanical-fluids_Q100", "difficulty": "hard", "question": {"en": "[JEE Main] A reversible Carnot engine works between 536 K and 348 K. Its maximum efficiency is:", "hi": "[JEE Main] 536 K व 348 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "26.3%", "hi": "26.3%"}, {"en": "35.07%", "hi": "35.07%"}, {"en": "64.93%", "hi": "64.93%"}, {"en": "47.57%", "hi": "47.57%"}]}, {"id": "physics-mechanical-fluids_Q101", "difficulty": "hard", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 69 Ω, L = 2 H, C = 1 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 69 Ω, L = 2 H, C = 1 μF) का गुणता कारक Q है:"}, "options": [{"en": "10.25", "hi": "10.25"}, {"en": "41.0", "hi": "41.0"}, {"en": "35.5", "hi": "35.5"}, {"en": "20.5", "hi": "20.5"}]}, {"id": "physics-mechanical-fluids_Q102", "difficulty": "hard", "question": {"en": "[JEE Main] Sound source (831 Hz) approaches a stationary listener at 24 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 831 Hz ध्वनि स्रोत 24 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "776.21 Hz", "hi": "776.21 Hz"}, {"en": "894.11 Hz", "hi": "894.11 Hz"}, {"en": "912.11 Hz", "hi": "912.11 Hz"}, {"en": "831 Hz", "hi": "831 Hz"}]}, {"id": "physics-mechanical-fluids_Q103", "difficulty": "hard", "question": {"en": "[Olympiad] Block (1 kg) slides on smooth wedge (14 kg, θ = 30°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 14 kg, 30° वेज पर 1 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "5.0 m/s²", "hi": "5.0 m/s²"}, {"en": "0.304 m/s²", "hi": "0.304 m/s²"}, {"en": "0.608 m/s²", "hi": "0.608 m/s²"}, {"en": "0.667 m/s²", "hi": "0.667 m/s²"}]}, {"id": "physics-mechanical-fluids_Q104", "difficulty": "hard", "question": {"en": "[JEE Main/Adv] For Mechanical Properties of Fluids: if Z = A^1 B^2 / C^1 with % errors 3.2%, 0.9%, 1.9%, maximum % error in Z is:", "hi": "[JEE Main/Adv] द्रवों के यांत्रिक गुण: यदि Z = A^1 B^2 / C^1 में % त्रुटियाँ क्रमशः 3.2%, 0.9%, 1.9% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "6.0%", "hi": "6.0%"}, {"en": "8.3%", "hi": "8.3%"}, {"en": "6.9%", "hi": "6.9%"}, {"en": "3.3%", "hi": "3.3%"}]}, {"id": "physics-mechanical-fluids_Q105", "difficulty": "hard", "question": {"en": "[JEE Adv] A particle is launched at u = 47 m/s at θ = 75° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 47 m/s व θ = 75° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "7.4 m", "hi": "7.4 m"}, {"en": "220.9 m", "hi": "220.9 m"}, {"en": "14.8 m", "hi": "14.8 m"}, {"en": "29.6 m", "hi": "29.6 m"}]}, {"id": "physics-mechanical-fluids_Q106", "difficulty": "hard", "question": {"en": "[JEE Main] Masses 16 kg and 25 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 16 kg व 25 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "160 N", "hi": "160 N"}, {"en": "205 N", "hi": "205 N"}, {"en": "195.12 N", "hi": "195.12 N"}, {"en": "207.12 N", "hi": "207.12 N"}]}, {"id": "physics-mechanical-fluids_Q107", "difficulty": "hard", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 3 kg, R = 1 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 3 kg, R = 1 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "0.75 kg·m²", "hi": "0.75 kg·m²"}, {"en": "4.5 kg·m²", "hi": "4.5 kg·m²"}, {"en": "1.5 kg·m²", "hi": "1.5 kg·m²"}, {"en": "3.75 kg·m²", "hi": "3.75 kg·m²"}]}, {"id": "physics-mechanical-fluids_Q108", "difficulty": "hard", "question": {"en": "[JEE Main] A reversible Carnot engine works between 451 K and 386 K. Its maximum efficiency is:", "hi": "[JEE Main] 451 K व 386 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "10.81%", "hi": "10.81%"}, {"en": "85.59%", "hi": "85.59%"}, {"en": "26.91%", "hi": "26.91%"}, {"en": "14.41%", "hi": "14.41%"}]}, {"id": "physics-mechanical-fluids_Q109", "difficulty": "hard", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 78 Ω, L = 1 H, C = 25 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 78 Ω, L = 1 H, C = 25 μF) का गुणता कारक Q है:"}, "options": [{"en": "17.56", "hi": "17.56"}, {"en": "1.28", "hi": "1.28"}, {"en": "5.12", "hi": "5.12"}, {"en": "2.56", "hi": "2.56"}]}, {"id": "physics-mechanical-fluids_Q110", "difficulty": "hard", "question": {"en": "[JEE Main] Sound source (638 Hz) approaches a stationary listener at 62 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 638 Hz ध्वनि स्रोत 62 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "780.29 Hz", "hi": "780.29 Hz"}, {"en": "798.29 Hz", "hi": "798.29 Hz"}, {"en": "638 Hz", "hi": "638 Hz"}, {"en": "539.6 Hz", "hi": "539.6 Hz"}]}, {"id": "physics-mechanical-fluids_Q111", "difficulty": "hard", "question": {"en": "[Olympiad] Block (5 kg) slides on smooth wedge (10 kg, θ = 53°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 10 kg, 53° वेज पर 5 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "3.333 m/s²", "hi": "3.333 m/s²"}, {"en": "3.644 m/s²", "hi": "3.644 m/s²"}, {"en": "7.986 m/s²", "hi": "7.986 m/s²"}, {"en": "1.822 m/s²", "hi": "1.822 m/s²"}]}, {"id": "physics-mechanical-fluids_Q112", "difficulty": "hard", "question": {"en": "[JEE Main/Adv] For Mechanical Properties of Fluids: if Z = A^2 B^2 / C^2 with % errors 2.7%, 3.1%, 2.0%, maximum % error in Z is:", "hi": "[JEE Main/Adv] द्रवों के यांत्रिक गुण: यदि Z = A^2 B^2 / C^2 में % त्रुटियाँ क्रमशः 2.7%, 3.1%, 2.0% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "7.8%", "hi": "7.8%"}, {"en": "15.6%", "hi": "15.6%"}, {"en": "3.2%", "hi": "3.2%"}, {"en": "17.0%", "hi": "17.0%"}]}, {"id": "physics-mechanical-fluids_Q113", "difficulty": "hard", "question": {"en": "[JEE Adv] A particle is launched at u = 41 m/s at θ = 53° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 41 m/s व θ = 53° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "60.88 m", "hi": "60.88 m"}, {"en": "121.76 m", "hi": "121.76 m"}, {"en": "168.1 m", "hi": "168.1 m"}, {"en": "30.44 m", "hi": "30.44 m"}]}, {"id": "physics-mechanical-fluids_Q114", "difficulty": "hard", "question": {"en": "[JEE Main] Masses 14 kg and 30 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 14 kg व 30 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "220 N", "hi": "220 N"}, {"en": "202.91 N", "hi": "202.91 N"}, {"en": "140 N", "hi": "140 N"}, {"en": "190.91 N", "hi": "190.91 N"}]}, {"id": "physics-mechanical-fluids_Q115", "difficulty": "hard", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 5 kg, R = 4 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 5 kg, R = 4 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "20.0 kg·m²", "hi": "20.0 kg·m²"}, {"en": "40.0 kg·m²", "hi": "40.0 kg·m²"}, {"en": "100.0 kg·m²", "hi": "100.0 kg·m²"}, {"en": "120.0 kg·m²", "hi": "120.0 kg·m²"}]}, {"id": "physics-mechanical-fluids_Q116", "difficulty": "hard", "question": {"en": "[JEE Main] A reversible Carnot engine works between 1114 K and 304 K. Its maximum efficiency is:", "hi": "[JEE Main] 1114 K व 304 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "85.21%", "hi": "85.21%"}, {"en": "72.71%", "hi": "72.71%"}, {"en": "27.29%", "hi": "27.29%"}, {"en": "54.53%", "hi": "54.53%"}]}, {"id": "physics-mechanical-fluids_Q117", "difficulty": "hard", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 45 Ω, L = 8 H, C = 10 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 45 Ω, L = 8 H, C = 10 μF) का गुणता कारक Q है:"}, "options": [{"en": "34.88", "hi": "34.88"}, {"en": "39.76", "hi": "39.76"}, {"en": "9.94", "hi": "9.94"}, {"en": "19.88", "hi": "19.88"}]}, {"id": "physics-mechanical-fluids_Q118", "difficulty": "hard", "question": {"en": "[JEE Main] Sound source (278 Hz) approaches a stationary listener at 40 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 278 Hz ध्वनि स्रोत 40 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "248.74 Hz", "hi": "248.74 Hz"}, {"en": "278 Hz", "hi": "278 Hz"}, {"en": "333.07 Hz", "hi": "333.07 Hz"}, {"en": "315.07 Hz", "hi": "315.07 Hz"}]}, {"id": "physics-mechanical-fluids_Q119", "difficulty": "hard", "question": {"en": "[Olympiad] Block (4 kg) slides on smooth wedge (2 kg, θ = 45°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 2 kg, 45° वेज पर 4 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "10.0 m/s²", "hi": "10.0 m/s²"}, {"en": "5.0 m/s²", "hi": "5.0 m/s²"}, {"en": "7.071 m/s²", "hi": "7.071 m/s²"}, {"en": "6.667 m/s²", "hi": "6.667 m/s²"}]}, {"id": "physics-mechanical-fluids_Q120", "difficulty": "hard", "question": {"en": "[JEE Main/Adv] For Mechanical Properties of Fluids: if Z = A^2 B^1 / C^4 with % errors 0.4%, 0.8%, 0.3%, maximum % error in Z is:", "hi": "[JEE Main/Adv] द्रवों के यांत्रिक गुण: यदि Z = A^2 B^1 / C^4 में % त्रुटियाँ क्रमशः 0.4%, 0.8%, 0.3% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "1.5%", "hi": "1.5%"}, {"en": "1.2%", "hi": "1.2%"}, {"en": "4.2%", "hi": "4.2%"}, {"en": "2.8%", "hi": "2.8%"}]}, {"id": "physics-mechanical-fluids_Q121", "difficulty": "hard", "question": {"en": "[JEE Adv] A particle is launched at u = 15 m/s at θ = 60° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 15 m/s व θ = 60° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "2.81 m", "hi": "2.81 m"}, {"en": "22.5 m", "hi": "22.5 m"}, {"en": "5.63 m", "hi": "5.63 m"}, {"en": "11.26 m", "hi": "11.26 m"}]}, {"id": "physics-mechanical-fluids_Q122", "difficulty": "hard", "question": {"en": "[JEE Main] Masses 10 kg and 19 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 10 kg व 19 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "131.03 N", "hi": "131.03 N"}, {"en": "143.03 N", "hi": "143.03 N"}, {"en": "100 N", "hi": "100 N"}, {"en": "145 N", "hi": "145 N"}]}, {"id": "physics-mechanical-fluids_Q123", "difficulty": "hard", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 18 kg, R = 11 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 18 kg, R = 11 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "2722.5 kg·m²", "hi": "2722.5 kg·m²"}, {"en": "544.5 kg·m²", "hi": "544.5 kg·m²"}, {"en": "3267.0 kg·m²", "hi": "3267.0 kg·m²"}, {"en": "1089.0 kg·m²", "hi": "1089.0 kg·m²"}]}, {"id": "physics-mechanical-fluids_Q124", "difficulty": "hard", "question": {"en": "[JEE Main] A reversible Carnot engine works between 604 K and 332 K. Its maximum efficiency is:", "hi": "[JEE Main] 604 K व 332 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "54.97%", "hi": "54.97%"}, {"en": "33.77%", "hi": "33.77%"}, {"en": "57.53%", "hi": "57.53%"}, {"en": "45.03%", "hi": "45.03%"}]}, {"id": "physics-mechanical-fluids_Q125", "difficulty": "hard", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 37 Ω, L = 5 H, C = 8 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 37 Ω, L = 5 H, C = 8 μF) का गुणता कारक Q है:"}, "options": [{"en": "21.37", "hi": "21.37"}, {"en": "42.74", "hi": "42.74"}, {"en": "36.37", "hi": "36.37"}, {"en": "10.69", "hi": "10.69"}]}, {"id": "physics-mechanical-fluids_Q126", "difficulty": "hard", "question": {"en": "[JEE Main] Sound source (662 Hz) approaches a stationary listener at 25 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 662 Hz ध्वनि स्रोत 25 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "616.66 Hz", "hi": "616.66 Hz"}, {"en": "732.54 Hz", "hi": "732.54 Hz"}, {"en": "714.54 Hz", "hi": "714.54 Hz"}, {"en": "662 Hz", "hi": "662 Hz"}]}, {"id": "physics-mechanical-fluids_Q127", "difficulty": "hard", "question": {"en": "[Olympiad] Block (2 kg) slides on smooth wedge (15 kg, θ = 60°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 15 kg, 60° वेज पर 2 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "8.66 m/s²", "hi": "8.66 m/s²"}, {"en": "1.05 m/s²", "hi": "1.05 m/s²"}, {"en": "1.176 m/s²", "hi": "1.176 m/s²"}, {"en": "0.525 m/s²", "hi": "0.525 m/s²"}]}, {"id": "physics-mechanical-fluids_Q128", "difficulty": "hard", "question": {"en": "[JEE Main/Adv] For Mechanical Properties of Fluids: if Z = A^6 B^2 / C^3 with % errors 1.7%, 3.1%, 1.9%, maximum % error in Z is:", "hi": "[JEE Main/Adv] द्रवों के यांत्रिक गुण: यदि Z = A^6 B^2 / C^3 में % त्रुटियाँ क्रमशः 1.7%, 3.1%, 1.9% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "9.7%", "hi": "9.7%"}, {"en": "23.5%", "hi": "23.5%"}, {"en": "6.7%", "hi": "6.7%"}, {"en": "22.1%", "hi": "22.1%"}]}, {"id": "physics-mechanical-fluids_Q129", "difficulty": "hard", "question": {"en": "[JEE Adv] A particle is launched at u = 23 m/s at θ = 60° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 23 m/s व θ = 60° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "52.9 m", "hi": "52.9 m"}, {"en": "6.62 m", "hi": "6.62 m"}, {"en": "26.46 m", "hi": "26.46 m"}, {"en": "13.23 m", "hi": "13.23 m"}]}, {"id": "physics-mechanical-fluids_Q130", "difficulty": "hard", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 12 kg, R = 4 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 12 kg, R = 4 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "96.0 kg·m²", "hi": "96.0 kg·m²"}, {"en": "48.0 kg·m²", "hi": "48.0 kg·m²"}, {"en": "240.0 kg·m²", "hi": "240.0 kg·m²"}, {"en": "288.0 kg·m²", "hi": "288.0 kg·m²"}]}, {"id": "physics-mechanical-fluids_Q131", "difficulty": "hard", "question": {"en": "[JEE Main] A reversible Carnot engine works between 837 K and 354 K. Its maximum efficiency is:", "hi": "[JEE Main] 837 K व 354 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "42.29%", "hi": "42.29%"}, {"en": "57.71%", "hi": "57.71%"}, {"en": "70.21%", "hi": "70.21%"}, {"en": "43.28%", "hi": "43.28%"}]}, {"id": "physics-mechanical-fluids_Q132", "difficulty": "hard", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 23 Ω, L = 7 H, C = 25 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 23 Ω, L = 7 H, C = 25 μF) का गुणता कारक Q है:"}, "options": [{"en": "46.02", "hi": "46.02"}, {"en": "38.01", "hi": "38.01"}, {"en": "23.01", "hi": "23.01"}, {"en": "11.51", "hi": "11.51"}]}, {"id": "physics-mechanical-fluids_Q133", "difficulty": "hard", "question": {"en": "[JEE Main] Sound source (684 Hz) approaches a stationary listener at 66 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 684 Hz ध्वनि स्रोत 66 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "866.76 Hz", "hi": "866.76 Hz"}, {"en": "848.76 Hz", "hi": "848.76 Hz"}, {"en": "684 Hz", "hi": "684 Hz"}, {"en": "572.81 Hz", "hi": "572.81 Hz"}]}, {"id": "physics-mechanical-fluids_Q134", "difficulty": "hard", "question": {"en": "[Olympiad] Block (3 kg) slides on smooth wedge (6 kg, θ = 53°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 6 kg, 53° वेज पर 3 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "3.333 m/s²", "hi": "3.333 m/s²"}, {"en": "3.644 m/s²", "hi": "3.644 m/s²"}, {"en": "7.986 m/s²", "hi": "7.986 m/s²"}, {"en": "1.822 m/s²", "hi": "1.822 m/s²"}]}, {"id": "physics-mechanical-fluids_Q135", "difficulty": "hard", "question": {"en": "[JEE Main/Adv] For Mechanical Properties of Fluids: if Z = A^5 B^2 / C^1 with % errors 0.7%, 0.8%, 3.1%, maximum % error in Z is:", "hi": "[JEE Main/Adv] द्रवों के यांत्रिक गुण: यदि Z = A^5 B^2 / C^1 में % त्रुटियाँ क्रमशः 0.7%, 0.8%, 3.1% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "9.6%", "hi": "9.6%"}, {"en": "4.6%", "hi": "4.6%"}, {"en": "8.2%", "hi": "8.2%"}, {"en": "5.0%", "hi": "5.0%"}]}, {"id": "physics-mechanical-fluids_Q136", "difficulty": "hard", "question": {"en": "[JEE Adv] A particle is launched at u = 65 m/s at θ = 37° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 65 m/s व θ = 37° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "269.48 m", "hi": "269.48 m"}, {"en": "538.96 m", "hi": "538.96 m"}, {"en": "134.74 m", "hi": "134.74 m"}, {"en": "422.5 m", "hi": "422.5 m"}]}, {"id": "physics-mechanical-fluids_Q137", "difficulty": "hard", "question": {"en": "[JEE Main] Masses 8 kg and 22 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 8 kg व 22 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "117.33 N", "hi": "117.33 N"}, {"en": "150 N", "hi": "150 N"}, {"en": "129.33 N", "hi": "129.33 N"}, {"en": "80 N", "hi": "80 N"}]}, {"id": "physics-mechanical-fluids_Q138", "difficulty": "hard", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 22 kg, R = 6 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 22 kg, R = 6 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "1188.0 kg·m²", "hi": "1188.0 kg·m²"}, {"en": "198.0 kg·m²", "hi": "198.0 kg·m²"}, {"en": "396.0 kg·m²", "hi": "396.0 kg·m²"}, {"en": "990.0 kg·m²", "hi": "990.0 kg·m²"}]}, {"id": "physics-mechanical-fluids_Q139", "difficulty": "hard", "question": {"en": "[JEE Main] A reversible Carnot engine works between 707 K and 305 K. Its maximum efficiency is:", "hi": "[JEE Main] 707 K व 305 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "56.86%", "hi": "56.86%"}, {"en": "42.64%", "hi": "42.64%"}, {"en": "69.36%", "hi": "69.36%"}, {"en": "43.14%", "hi": "43.14%"}]}, {"id": "physics-mechanical-fluids_Q140", "difficulty": "hard", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 37 Ω, L = 6 H, C = 16 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 37 Ω, L = 6 H, C = 16 μF) का गुणता कारक Q है:"}, "options": [{"en": "8.28", "hi": "8.28"}, {"en": "16.55", "hi": "16.55"}, {"en": "33.1", "hi": "33.1"}, {"en": "31.55", "hi": "31.55"}]}, {"id": "physics-mechanical-fluids_Q141", "difficulty": "hard", "question": {"en": "[JEE Main] Sound source (449 Hz) approaches a stationary listener at 58 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 449 Hz ध्वनि स्रोत 58 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "383.57 Hz", "hi": "383.57 Hz"}, {"en": "559.35 Hz", "hi": "559.35 Hz"}, {"en": "541.35 Hz", "hi": "541.35 Hz"}, {"en": "449 Hz", "hi": "449 Hz"}]}, {"id": "physics-mechanical-fluids_Q142", "difficulty": "hard", "question": {"en": "[Olympiad] Block (4 kg) slides on smooth wedge (15 kg, θ = 30°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 15 kg, 30° वेज पर 4 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "2.166 m/s²", "hi": "2.166 m/s²"}, {"en": "1.083 m/s²", "hi": "1.083 m/s²"}, {"en": "2.105 m/s²", "hi": "2.105 m/s²"}, {"en": "5.0 m/s²", "hi": "5.0 m/s²"}]}, {"id": "physics-mechanical-fluids_Q143", "difficulty": "hard", "question": {"en": "[JEE Main/Adv] For Mechanical Properties of Fluids: if Z = A^3 B^1 / C^3 with % errors 2.6%, 1.3%, 2.3%, maximum % error in Z is:", "hi": "[JEE Main/Adv] द्रवों के यांत्रिक गुण: यदि Z = A^3 B^1 / C^3 में % त्रुटियाँ क्रमशः 2.6%, 1.3%, 2.3% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "13.4%", "hi": "13.4%"}, {"en": "16.0%", "hi": "16.0%"}, {"en": "17.4%", "hi": "17.4%"}, {"en": "6.2%", "hi": "6.2%"}]}, {"id": "physics-mechanical-fluids_Q144", "difficulty": "hard", "question": {"en": "[JEE Adv] A particle is launched at u = 31 m/s at θ = 45° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 31 m/s व θ = 45° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "48.05 m", "hi": "48.05 m"}, {"en": "48.05 m (alt 1)", "hi": "48.05 m (alt 1)"}, {"en": "96.1 m", "hi": "96.1 m"}, {"en": "24.02 m", "hi": "24.02 m"}]}, {"id": "physics-mechanical-fluids_Q145", "difficulty": "hard", "question": {"en": "[JEE Main] Masses 2 kg and 25 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 2 kg व 25 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "20 N", "hi": "20 N"}, {"en": "135 N", "hi": "135 N"}, {"en": "37.04 N", "hi": "37.04 N"}, {"en": "49.04 N", "hi": "49.04 N"}]}, {"id": "physics-mechanical-fluids_Q146", "difficulty": "hard", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 17 kg, R = 1 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 17 kg, R = 1 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "21.25 kg·m²", "hi": "21.25 kg·m²"}, {"en": "8.5 kg·m²", "hi": "8.5 kg·m²"}, {"en": "25.5 kg·m²", "hi": "25.5 kg·m²"}, {"en": "4.25 kg·m²", "hi": "4.25 kg·m²"}]}, {"id": "physics-mechanical-fluids_Q147", "difficulty": "hard", "question": {"en": "[JEE Main] A reversible Carnot engine works between 642 K and 389 K. Its maximum efficiency is:", "hi": "[JEE Main] 642 K व 389 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "29.56%", "hi": "29.56%"}, {"en": "60.59%", "hi": "60.59%"}, {"en": "51.91%", "hi": "51.91%"}, {"en": "39.41%", "hi": "39.41%"}]}, {"id": "physics-mechanical-fluids_Q148", "difficulty": "hard", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 78 Ω, L = 4 H, C = 8 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 78 Ω, L = 4 H, C = 8 μF) का गुणता कारक Q है:"}, "options": [{"en": "18.14", "hi": "18.14"}, {"en": "24.07", "hi": "24.07"}, {"en": "4.54", "hi": "4.54"}, {"en": "9.07", "hi": "9.07"}]}, {"id": "physics-mechanical-fluids_Q149", "difficulty": "hard", "question": {"en": "[JEE Main] Sound source (364 Hz) approaches a stationary listener at 34 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 364 Hz ध्वनि स्रोत 34 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "422.44 Hz", "hi": "422.44 Hz"}, {"en": "404.44 Hz", "hi": "404.44 Hz"}, {"en": "330.91 Hz", "hi": "330.91 Hz"}, {"en": "364 Hz", "hi": "364 Hz"}]}, {"id": "physics-mechanical-fluids_Q150", "difficulty": "hard", "question": {"en": "[Olympiad] Block (1 kg) slides on smooth wedge (10 kg, θ = 37°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 10 kg, 37° वेज पर 1 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "0.928 m/s²", "hi": "0.928 m/s²"}, {"en": "0.909 m/s²", "hi": "0.909 m/s²"}, {"en": "6.018 m/s²", "hi": "6.018 m/s²"}, {"en": "0.464 m/s²", "hi": "0.464 m/s²"}]}, {"id": "physics-mechanical-fluids_Q151", "difficulty": "hard", "question": {"en": "[JEE Main/Adv] For Mechanical Properties of Fluids: if Z = A^3 B^4 / C^2 with % errors 1.9%, 0.4%, 0.6%, maximum % error in Z is:", "hi": "[JEE Main/Adv] द्रवों के यांत्रिक गुण: यदि Z = A^3 B^4 / C^2 में % त्रुटियाँ क्रमशः 1.9%, 0.4%, 0.6% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "2.9%", "hi": "2.9%"}, {"en": "5.3%", "hi": "5.3%"}, {"en": "8.5%", "hi": "8.5%"}, {"en": "9.9%", "hi": "9.9%"}]}, {"id": "physics-mechanical-fluids_Q152", "difficulty": "hard", "question": {"en": "[JEE Adv] A particle is launched at u = 20 m/s at θ = 53° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 20 m/s व θ = 53° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "28.98 m", "hi": "28.98 m"}, {"en": "7.25 m", "hi": "7.25 m"}, {"en": "40.0 m", "hi": "40.0 m"}, {"en": "14.49 m", "hi": "14.49 m"}]}, {"id": "physics-mechanical-fluids_Q153", "difficulty": "hard", "question": {"en": "[JEE Main] Masses 17 kg and 39 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 17 kg व 39 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "280 N", "hi": "280 N"}, {"en": "236.79 N", "hi": "236.79 N"}, {"en": "248.79 N", "hi": "248.79 N"}, {"en": "170 N", "hi": "170 N"}]}, {"id": "physics-mechanical-fluids_Q154", "difficulty": "hard", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 7 kg, R = 4 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 7 kg, R = 4 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "140.0 kg·m²", "hi": "140.0 kg·m²"}, {"en": "56.0 kg·m²", "hi": "56.0 kg·m²"}, {"en": "168.0 kg·m²", "hi": "168.0 kg·m²"}, {"en": "28.0 kg·m²", "hi": "28.0 kg·m²"}]}, {"id": "physics-mechanical-fluids_Q155", "difficulty": "hard", "question": {"en": "[JEE Main] A reversible Carnot engine works between 682 K and 216 K. Its maximum efficiency is:", "hi": "[JEE Main] 682 K व 216 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "68.33%", "hi": "68.33%"}, {"en": "31.67%", "hi": "31.67%"}, {"en": "51.25%", "hi": "51.25%"}, {"en": "80.83%", "hi": "80.83%"}]}, {"id": "physics-mechanical-fluids_Q156", "difficulty": "hard", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 49 Ω, L = 2 H, C = 4 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 49 Ω, L = 2 H, C = 4 μF) का गुणता कारक Q है:"}, "options": [{"en": "14.43", "hi": "14.43"}, {"en": "28.86", "hi": "28.86"}, {"en": "7.21", "hi": "7.21"}, {"en": "29.43", "hi": "29.43"}]}, {"id": "physics-mechanical-fluids_Q157", "difficulty": "hard", "question": {"en": "[JEE Main] Sound source (706 Hz) approaches a stationary listener at 13 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 706 Hz ध्वनि स्रोत 13 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "706 Hz", "hi": "706 Hz"}, {"en": "752.07 Hz", "hi": "752.07 Hz"}, {"en": "734.07 Hz", "hi": "734.07 Hz"}, {"en": "680.0 Hz", "hi": "680.0 Hz"}]}, {"id": "physics-mechanical-fluids_Q158", "difficulty": "hard", "question": {"en": "[Olympiad] Block (3 kg) slides on smooth wedge (8 kg, θ = 30°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 8 kg, 30° वेज पर 3 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "1.485 m/s²", "hi": "1.485 m/s²"}, {"en": "5.0 m/s²", "hi": "5.0 m/s²"}, {"en": "2.97 m/s²", "hi": "2.97 m/s²"}, {"en": "2.727 m/s²", "hi": "2.727 m/s²"}]}, {"id": "physics-mechanical-fluids_Q159", "difficulty": "hard", "question": {"en": "[JEE Main/Adv] For Mechanical Properties of Fluids: if Z = A^4 B^3 / C^2 with % errors 3.3%, 2.8%, 0.4%, maximum % error in Z is:", "hi": "[JEE Main/Adv] द्रवों के यांत्रिक गुण: यदि Z = A^4 B^3 / C^2 में % त्रुटियाँ क्रमशः 3.3%, 2.8%, 0.4% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "5.6%", "hi": "5.6%"}, {"en": "6.5%", "hi": "6.5%"}, {"en": "22.4%", "hi": "22.4%"}, {"en": "23.8%", "hi": "23.8%"}]}, {"id": "physics-mechanical-fluids_Q160", "difficulty": "hard", "question": {"en": "[JEE Adv] A particle is launched at u = 49 m/s at θ = 53° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 49 m/s व θ = 53° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "173.92 m", "hi": "173.92 m"}, {"en": "43.48 m", "hi": "43.48 m"}, {"en": "240.1 m", "hi": "240.1 m"}, {"en": "86.96 m", "hi": "86.96 m"}]}, {"id": "physics-mechanical-fluids_Q161", "difficulty": "hard", "question": {"en": "[JEE Main] Masses 15 kg and 32 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 15 kg व 32 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "204.26 N", "hi": "204.26 N"}, {"en": "150 N", "hi": "150 N"}, {"en": "235 N", "hi": "235 N"}, {"en": "216.26 N", "hi": "216.26 N"}]}, {"id": "physics-mechanical-fluids_Q162", "difficulty": "hard", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 21 kg, R = 8 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 21 kg, R = 8 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "1680.0 kg·m²", "hi": "1680.0 kg·m²"}, {"en": "672.0 kg·m²", "hi": "672.0 kg·m²"}, {"en": "336.0 kg·m²", "hi": "336.0 kg·m²"}, {"en": "2016.0 kg·m²", "hi": "2016.0 kg·m²"}]}, {"id": "physics-mechanical-fluids_Q163", "difficulty": "hard", "question": {"en": "[JEE Main] A reversible Carnot engine works between 798 K and 267 K. Its maximum efficiency is:", "hi": "[JEE Main] 798 K व 267 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "79.04%", "hi": "79.04%"}, {"en": "33.46%", "hi": "33.46%"}, {"en": "66.54%", "hi": "66.54%"}, {"en": "49.91%", "hi": "49.91%"}]}, {"id": "physics-mechanical-fluids_Q164", "difficulty": "hard", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 70 Ω, L = 2 H, C = 1 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 70 Ω, L = 2 H, C = 1 μF) का गुणता कारक Q है:"}, "options": [{"en": "10.1", "hi": "10.1"}, {"en": "35.2", "hi": "35.2"}, {"en": "40.4", "hi": "40.4"}, {"en": "20.2", "hi": "20.2"}]}, {"id": "physics-mechanical-fluids_Q165", "difficulty": "hard", "question": {"en": "[JEE Main] Sound source (482 Hz) approaches a stationary listener at 19 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 482 Hz ध्वनि स्रोत 19 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "456.49 Hz", "hi": "456.49 Hz"}, {"en": "510.53 Hz", "hi": "510.53 Hz"}, {"en": "482 Hz", "hi": "482 Hz"}, {"en": "528.53 Hz", "hi": "528.53 Hz"}]}, {"id": "physics-mechanical-fluids_Q166", "difficulty": "hard", "question": {"en": "[Olympiad] Block (5 kg) slides on smooth wedge (10 kg, θ = 30°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 10 kg, 30° वेज पर 5 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "3.85 m/s²", "hi": "3.85 m/s²"}, {"en": "3.333 m/s²", "hi": "3.333 m/s²"}, {"en": "1.925 m/s²", "hi": "1.925 m/s²"}, {"en": "5.0 m/s²", "hi": "5.0 m/s²"}]}, {"id": "physics-mechanical-fluids_Q167", "difficulty": "hard", "question": {"en": "[JEE Main/Adv] For Mechanical Properties of Fluids: if Z = A^4 B^1 / C^2 with % errors 3.3%, 1.6%, 2.3%, maximum % error in Z is:", "hi": "[JEE Main/Adv] द्रवों के यांत्रिक गुण: यदि Z = A^4 B^1 / C^2 में % त्रुटियाँ क्रमशः 3.3%, 1.6%, 2.3% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "20.8%", "hi": "20.8%"}, {"en": "7.2%", "hi": "7.2%"}, {"en": "19.4%", "hi": "19.4%"}, {"en": "16.2%", "hi": "16.2%"}]}, {"id": "physics-mechanical-fluids_Q168", "difficulty": "hard", "question": {"en": "[JEE Adv] A particle is launched at u = 32 m/s at θ = 37° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 32 m/s व θ = 37° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "102.4 m", "hi": "102.4 m"}, {"en": "130.62 m", "hi": "130.62 m"}, {"en": "32.66 m", "hi": "32.66 m"}, {"en": "65.31 m", "hi": "65.31 m"}]}, {"id": "physics-mechanical-fluids_Q169", "difficulty": "hard", "question": {"en": "[JEE Main] Masses 6 kg and 41 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 6 kg व 41 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "235 N", "hi": "235 N"}, {"en": "60 N", "hi": "60 N"}, {"en": "116.68 N", "hi": "116.68 N"}, {"en": "104.68 N", "hi": "104.68 N"}]}, {"id": "physics-mechanical-fluids_Q170", "difficulty": "hard", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 10 kg, R = 12 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 10 kg, R = 12 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "2160.0 kg·m²", "hi": "2160.0 kg·m²"}, {"en": "360.0 kg·m²", "hi": "360.0 kg·m²"}, {"en": "1800.0 kg·m²", "hi": "1800.0 kg·m²"}, {"en": "720.0 kg·m²", "hi": "720.0 kg·m²"}]}, {"id": "physics-mechanical-fluids_Q171", "difficulty": "hard", "question": {"en": "[JEE Main] A reversible Carnot engine works between 864 K and 326 K. Its maximum efficiency is:", "hi": "[JEE Main] 864 K व 326 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "62.27%", "hi": "62.27%"}, {"en": "37.73%", "hi": "37.73%"}, {"en": "46.7%", "hi": "46.7%"}, {"en": "74.77%", "hi": "74.77%"}]}, {"id": "physics-mechanical-fluids_Q172", "difficulty": "hard", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 56 Ω, L = 2 H, C = 1 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 56 Ω, L = 2 H, C = 1 μF) का गुणता कारक Q है:"}, "options": [{"en": "40.25", "hi": "40.25"}, {"en": "25.25", "hi": "25.25"}, {"en": "12.62", "hi": "12.62"}, {"en": "50.5", "hi": "50.5"}]}, {"id": "physics-mechanical-fluids_Q173", "difficulty": "hard", "question": {"en": "[JEE Main] Sound source (512 Hz) approaches a stationary listener at 53 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 512 Hz ध्वनि स्रोत 53 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "624.55 Hz", "hi": "624.55 Hz"}, {"en": "606.55 Hz", "hi": "606.55 Hz"}, {"en": "512 Hz", "hi": "512 Hz"}, {"en": "442.95 Hz", "hi": "442.95 Hz"}]}, {"id": "physics-mechanical-fluids_Q174", "difficulty": "hard", "question": {"en": "[Olympiad] Block (2 kg) slides on smooth wedge (5 kg, θ = 30°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 5 kg, 30° वेज पर 2 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "2.857 m/s²", "hi": "2.857 m/s²"}, {"en": "1.575 m/s²", "hi": "1.575 m/s²"}, {"en": "3.15 m/s²", "hi": "3.15 m/s²"}, {"en": "5.0 m/s²", "hi": "5.0 m/s²"}]}, {"id": "physics-mechanical-fluids_Q175", "difficulty": "hard", "question": {"en": "[JEE Main/Adv] For Mechanical Properties of Fluids: if Z = A^3 B^4 / C^3 with % errors 3.0%, 1.0%, 2.9%, maximum % error in Z is:", "hi": "[JEE Main/Adv] द्रवों के यांत्रिक गुण: यदि Z = A^3 B^4 / C^3 में % त्रुटियाँ क्रमशः 3.0%, 1.0%, 2.9% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "13.7%", "hi": "13.7%"}, {"en": "21.7%", "hi": "21.7%"}, {"en": "23.1%", "hi": "23.1%"}, {"en": "6.9%", "hi": "6.9%"}]}, {"id": "physics-mechanical-fluids_Q176", "difficulty": "hard", "question": {"en": "[JEE Adv] A particle is launched at u = 63 m/s at θ = 15° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 63 m/s व θ = 15° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "396.9 m", "hi": "396.9 m"}, {"en": "185.16 m", "hi": "185.16 m"}, {"en": "370.31 m", "hi": "370.31 m"}, {"en": "740.62 m", "hi": "740.62 m"}]}, {"id": "physics-mechanical-fluids_Q177", "difficulty": "hard", "question": {"en": "[JEE Main] Masses 3 kg and 28 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 3 kg व 28 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "30 N", "hi": "30 N"}, {"en": "54.19 N", "hi": "54.19 N"}, {"en": "155 N", "hi": "155 N"}, {"en": "66.19 N", "hi": "66.19 N"}]}, {"id": "physics-mechanical-fluids_Q178", "difficulty": "hard", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 5 kg, R = 6 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 5 kg, R = 6 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "90.0 kg·m²", "hi": "90.0 kg·m²"}, {"en": "270.0 kg·m²", "hi": "270.0 kg·m²"}, {"en": "45.0 kg·m²", "hi": "45.0 kg·m²"}, {"en": "225.0 kg·m²", "hi": "225.0 kg·m²"}]}, {"id": "physics-mechanical-fluids_Q179", "difficulty": "hard", "question": {"en": "[JEE Main] A reversible Carnot engine works between 1128 K and 247 K. Its maximum efficiency is:", "hi": "[JEE Main] 1128 K व 247 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "21.9%", "hi": "21.9%"}, {"en": "90.6%", "hi": "90.6%"}, {"en": "58.57%", "hi": "58.57%"}, {"en": "78.1%", "hi": "78.1%"}]}, {"id": "physics-mechanical-fluids_Q180", "difficulty": "hard", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 26 Ω, L = 3 H, C = 16 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 26 Ω, L = 3 H, C = 16 μF) का गुणता कारक Q है:"}, "options": [{"en": "33.3", "hi": "33.3"}, {"en": "8.32", "hi": "8.32"}, {"en": "16.65", "hi": "16.65"}, {"en": "31.65", "hi": "31.65"}]}, {"id": "physics-mechanical-fluids_Q181", "difficulty": "hard", "question": {"en": "[JEE Main] Sound source (510 Hz) approaches a stationary listener at 33 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 510 Hz ध्वनि स्रोत 33 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "510 Hz", "hi": "510 Hz"}, {"en": "582.82 Hz", "hi": "582.82 Hz"}, {"en": "564.82 Hz", "hi": "564.82 Hz"}, {"en": "464.88 Hz", "hi": "464.88 Hz"}]}, {"id": "physics-mechanical-fluids_Q182", "difficulty": "hard", "question": {"en": "[Olympiad] Block (3 kg) slides on smooth wedge (14 kg, θ = 45°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 14 kg, 45° वेज पर 3 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "1.765 m/s²", "hi": "1.765 m/s²"}, {"en": "0.968 m/s²", "hi": "0.968 m/s²"}, {"en": "7.071 m/s²", "hi": "7.071 m/s²"}, {"en": "1.936 m/s²", "hi": "1.936 m/s²"}]}, {"id": "physics-mechanical-fluids_Q183", "difficulty": "hard", "question": {"en": "[JEE Main/Adv] For Mechanical Properties of Fluids: if Z = A^6 B^4 / C^2 with % errors 3.2%, 1.1%, 1.8%, maximum % error in Z is:", "hi": "[JEE Main/Adv] द्रवों के यांत्रिक गुण: यदि Z = A^6 B^4 / C^2 में % त्रुटियाँ क्रमशः 3.2%, 1.1%, 1.8% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "6.1%", "hi": "6.1%"}, {"en": "18.4%", "hi": "18.4%"}, {"en": "27.2%", "hi": "27.2%"}, {"en": "28.6%", "hi": "28.6%"}]}, {"id": "physics-mechanical-fluids_Q184", "difficulty": "hard", "question": {"en": "[JEE Adv] A particle is launched at u = 34 m/s at θ = 60° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 34 m/s व θ = 60° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "57.8 m", "hi": "57.8 m"}, {"en": "28.9 m", "hi": "28.9 m"}, {"en": "115.6 m", "hi": "115.6 m"}, {"en": "14.45 m", "hi": "14.45 m"}]}, {"id": "physics-mechanical-fluids_Q185", "difficulty": "hard", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 13 kg, R = 10 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 13 kg, R = 10 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "325.0 kg·m²", "hi": "325.0 kg·m²"}, {"en": "650.0 kg·m²", "hi": "650.0 kg·m²"}, {"en": "1625.0 kg·m²", "hi": "1625.0 kg·m²"}, {"en": "1950.0 kg·m²", "hi": "1950.0 kg·m²"}]}, {"id": "physics-mechanical-fluids_Q186", "difficulty": "hard", "question": {"en": "[JEE Main] A reversible Carnot engine works between 655 K and 360 K. Its maximum efficiency is:", "hi": "[JEE Main] 655 K व 360 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "54.96%", "hi": "54.96%"}, {"en": "33.78%", "hi": "33.78%"}, {"en": "57.54%", "hi": "57.54%"}, {"en": "45.04%", "hi": "45.04%"}]}, {"id": "physics-mechanical-fluids_Q187", "difficulty": "hard", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 9 Ω, L = 4 H, C = 1 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 9 Ω, L = 4 H, C = 1 μF) का गुणता कारक Q है:"}, "options": [{"en": "237.22", "hi": "237.22"}, {"en": "111.11", "hi": "111.11"}, {"en": "444.44", "hi": "444.44"}, {"en": "222.22", "hi": "222.22"}]}, {"id": "physics-mechanical-fluids_Q188", "difficulty": "hard", "question": {"en": "[JEE Main] Sound source (778 Hz) approaches a stationary listener at 10 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 778 Hz ध्वनि स्रोत 10 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "778 Hz", "hi": "778 Hz"}, {"en": "801.58 Hz", "hi": "801.58 Hz"}, {"en": "819.58 Hz", "hi": "819.58 Hz"}, {"en": "755.77 Hz", "hi": "755.77 Hz"}]}, {"id": "physics-mechanical-fluids_Q189", "difficulty": "hard", "question": {"en": "[Olympiad] Block (2 kg) slides on smooth wedge (4 kg, θ = 37°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 4 kg, 37° वेज पर 2 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "6.018 m/s²", "hi": "6.018 m/s²"}, {"en": "3.333 m/s²", "hi": "3.333 m/s²"}, {"en": "2.035 m/s²", "hi": "2.035 m/s²"}, {"en": "4.07 m/s²", "hi": "4.07 m/s²"}]}, {"id": "physics-mechanical-fluids_Q190", "difficulty": "hard", "question": {"en": "[JEE Main/Adv] For Mechanical Properties of Fluids: if Z = A^6 B^4 / C^2 with % errors 0.3%, 1.1%, 2.1%, maximum % error in Z is:", "hi": "[JEE Main/Adv] द्रवों के यांत्रिक गुण: यदि Z = A^6 B^4 / C^2 में % त्रुटियाँ क्रमशः 0.3%, 1.1%, 2.1% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "11.8%", "hi": "11.8%"}, {"en": "1.6%", "hi": "1.6%"}, {"en": "3.5%", "hi": "3.5%"}, {"en": "10.4%", "hi": "10.4%"}]}, {"id": "physics-mechanical-fluids_Q191", "difficulty": "hard", "question": {"en": "[JEE Adv] A particle is launched at u = 56 m/s at θ = 53° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 56 m/s व θ = 53° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "113.58 m", "hi": "113.58 m"}, {"en": "313.6 m", "hi": "313.6 m"}, {"en": "227.16 m", "hi": "227.16 m"}, {"en": "56.79 m", "hi": "56.79 m"}]}, {"id": "physics-mechanical-fluids_Q192", "difficulty": "hard", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 15 kg, R = 8 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 15 kg, R = 8 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "480.0 kg·m²", "hi": "480.0 kg·m²"}, {"en": "1440.0 kg·m²", "hi": "1440.0 kg·m²"}, {"en": "240.0 kg·m²", "hi": "240.0 kg·m²"}, {"en": "1200.0 kg·m²", "hi": "1200.0 kg·m²"}]}, {"id": "physics-mechanical-fluids_Q193", "difficulty": "hard", "question": {"en": "[JEE Main] A reversible Carnot engine works between 924 K and 244 K. Its maximum efficiency is:", "hi": "[JEE Main] 924 K व 244 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "73.59%", "hi": "73.59%"}, {"en": "86.09%", "hi": "86.09%"}, {"en": "55.19%", "hi": "55.19%"}, {"en": "26.41%", "hi": "26.41%"}]}, {"id": "physics-mechanical-fluids_Q194", "difficulty": "hard", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 15 Ω, L = 3 H, C = 25 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 15 Ω, L = 3 H, C = 25 μF) का गुणता कारक Q है:"}, "options": [{"en": "38.09", "hi": "38.09"}, {"en": "23.09", "hi": "23.09"}, {"en": "11.54", "hi": "11.54"}, {"en": "46.18", "hi": "46.18"}]}, {"id": "physics-mechanical-fluids_Q195", "difficulty": "hard", "question": {"en": "[JEE Main] Sound source (821 Hz) approaches a stationary listener at 13 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 821 Hz ध्वनि स्रोत 13 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "871.64 Hz", "hi": "871.64 Hz"}, {"en": "853.64 Hz", "hi": "853.64 Hz"}, {"en": "790.76 Hz", "hi": "790.76 Hz"}, {"en": "821 Hz", "hi": "821 Hz"}]}, {"id": "physics-mechanical-fluids_Q196", "difficulty": "hard", "question": {"en": "[Olympiad] Block (4 kg) slides on smooth wedge (12 kg, θ = 53°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 12 kg, 53° वेज पर 4 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "2.5 m/s²", "hi": "2.5 m/s²"}, {"en": "7.986 m/s²", "hi": "7.986 m/s²"}, {"en": "1.321 m/s²", "hi": "1.321 m/s²"}, {"en": "2.642 m/s²", "hi": "2.642 m/s²"}]}, {"id": "physics-mechanical-fluids_Q197", "difficulty": "hard", "question": {"en": "[JEE Main/Adv] For Mechanical Properties of Fluids: if Z = A^6 B^5 / C^3 with % errors 1.3%, 0.4%, 2.5%, maximum % error in Z is:", "hi": "[JEE Main/Adv] द्रवों के यांत्रिक गुण: यदि Z = A^6 B^5 / C^3 में % त्रुटियाँ क्रमशः 1.3%, 0.4%, 2.5% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "17.3%", "hi": "17.3%"}, {"en": "13.3%", "hi": "13.3%"}, {"en": "18.7%", "hi": "18.7%"}, {"en": "4.2%", "hi": "4.2%"}]}, {"id": "physics-mechanical-fluids_Q198", "difficulty": "hard", "question": {"en": "[JEE Adv] A particle is launched at u = 32 m/s at θ = 60° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 32 m/s व θ = 60° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "12.8 m", "hi": "12.8 m"}, {"en": "25.6 m", "hi": "25.6 m"}, {"en": "102.4 m", "hi": "102.4 m"}, {"en": "51.2 m", "hi": "51.2 m"}]}, {"id": "physics-mechanical-fluids_Q199", "difficulty": "hard", "question": {"en": "[JEE Main] Masses 14 kg and 27 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 14 kg व 27 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "196.39 N", "hi": "196.39 N"}, {"en": "205 N", "hi": "205 N"}, {"en": "184.39 N", "hi": "184.39 N"}, {"en": "140 N", "hi": "140 N"}]}, {"id": "physics-mechanical-fluids_Q200", "difficulty": "hard", "question": {"en": "[JEE Main] A reversible Carnot engine works between 566 K and 262 K. Its maximum efficiency is:", "hi": "[JEE Main] 566 K व 262 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "66.21%", "hi": "66.21%"}, {"en": "53.71%", "hi": "53.71%"}, {"en": "46.29%", "hi": "46.29%"}, {"en": "40.28%", "hi": "40.28%"}]}, {"id": "physics-mechanical-fluids_Q201", "difficulty": "hard", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 80 Ω, L = 4 H, C = 2 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 80 Ω, L = 4 H, C = 2 μF) का गुणता कारक Q है:"}, "options": [{"en": "35.36", "hi": "35.36"}, {"en": "17.68", "hi": "17.68"}, {"en": "8.84", "hi": "8.84"}, {"en": "32.68", "hi": "32.68"}]}, {"id": "physics-mechanical-fluids_Q202", "difficulty": "hard", "question": {"en": "[JEE Main] Sound source (347 Hz) approaches a stationary listener at 57 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 347 Hz ध्वनि स्रोत 57 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "347 Hz", "hi": "347 Hz"}, {"en": "416.89 Hz", "hi": "416.89 Hz"}, {"en": "297.18 Hz", "hi": "297.18 Hz"}, {"en": "434.89 Hz", "hi": "434.89 Hz"}]}, {"id": "physics-mechanical-fluids_Q203", "difficulty": "hard", "question": {"en": "[Olympiad] Block (2 kg) slides on smooth wedge (7 kg, θ = 30°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 7 kg, 30° वेज पर 2 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "2.222 m/s²", "hi": "2.222 m/s²"}, {"en": "1.155 m/s²", "hi": "1.155 m/s²"}, {"en": "5.0 m/s²", "hi": "5.0 m/s²"}, {"en": "2.31 m/s²", "hi": "2.31 m/s²"}]}, {"id": "physics-mechanical-fluids_Q204", "difficulty": "hard", "question": {"en": "[JEE Main/Adv] For Mechanical Properties of Fluids: if Z = A^6 B^2 / C^3 with % errors 1.9%, 1.1%, 1.2%, maximum % error in Z is:", "hi": "[JEE Main/Adv] द्रवों के यांत्रिक गुण: यदि Z = A^6 B^2 / C^3 में % त्रुटियाँ क्रमशः 1.9%, 1.1%, 1.2% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "12.8%", "hi": "12.8%"}, {"en": "17.2%", "hi": "17.2%"}, {"en": "4.2%", "hi": "4.2%"}, {"en": "18.6%", "hi": "18.6%"}]}, {"id": "physics-mechanical-fluids_Q205", "difficulty": "hard", "question": {"en": "[JEE Adv] A particle is launched at u = 30 m/s at θ = 37° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 30 m/s व θ = 37° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "57.4 m", "hi": "57.4 m"}, {"en": "90.0 m", "hi": "90.0 m"}, {"en": "28.7 m", "hi": "28.7 m"}, {"en": "114.8 m", "hi": "114.8 m"}]}, {"id": "physics-mechanical-fluids_Q206", "difficulty": "hard", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 9 kg, R = 3 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 9 kg, R = 3 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "101.25 kg·m²", "hi": "101.25 kg·m²"}, {"en": "20.25 kg·m²", "hi": "20.25 kg·m²"}, {"en": "40.5 kg·m²", "hi": "40.5 kg·m²"}, {"en": "121.5 kg·m²", "hi": "121.5 kg·m²"}]}, {"id": "physics-mechanical-fluids_Q207", "difficulty": "hard", "question": {"en": "[JEE Main] A reversible Carnot engine works between 636 K and 388 K. Its maximum efficiency is:", "hi": "[JEE Main] 636 K व 388 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "61.01%", "hi": "61.01%"}, {"en": "29.24%", "hi": "29.24%"}, {"en": "51.49%", "hi": "51.49%"}, {"en": "38.99%", "hi": "38.99%"}]}, {"id": "physics-mechanical-fluids_Q208", "difficulty": "hard", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 73 Ω, L = 3 H, C = 1 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 73 Ω, L = 3 H, C = 1 μF) का गुणता कारक Q है:"}, "options": [{"en": "11.87", "hi": "11.87"}, {"en": "38.73", "hi": "38.73"}, {"en": "23.73", "hi": "23.73"}, {"en": "47.46", "hi": "47.46"}]}, {"id": "physics-mechanical-fluids_Q209", "difficulty": "hard", "question": {"en": "[JEE Main] Sound source (654 Hz) approaches a stationary listener at 15 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 654 Hz ध्वनि स्रोत 15 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "702.18 Hz", "hi": "702.18 Hz"}, {"en": "684.18 Hz", "hi": "684.18 Hz"}, {"en": "654 Hz", "hi": "654 Hz"}, {"en": "626.37 Hz", "hi": "626.37 Hz"}]}, {"id": "physics-mechanical-fluids_Q210", "difficulty": "hard", "question": {"en": "[Olympiad] Block (1 kg) slides on smooth wedge (10 kg, θ = 30°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 10 kg, 30° वेज पर 1 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "5.0 m/s²", "hi": "5.0 m/s²"}, {"en": "0.909 m/s²", "hi": "0.909 m/s²"}, {"en": "0.422 m/s²", "hi": "0.422 m/s²"}, {"en": "0.844 m/s²", "hi": "0.844 m/s²"}]}, {"id": "physics-mechanical-fluids_Q211", "difficulty": "olympiad", "question": {"en": "[JEE Main/Adv] For Mechanical Properties of Fluids: if Z = A^3 B^2 / C^1 with % errors 2.5%, 0.6%, 1.0%, maximum % error in Z is:", "hi": "[JEE Main/Adv] द्रवों के यांत्रिक गुण: यदि Z = A^3 B^2 / C^1 में % त्रुटियाँ क्रमशः 2.5%, 0.6%, 1.0% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "7.3%", "hi": "7.3%"}, {"en": "9.7%", "hi": "9.7%"}, {"en": "11.1%", "hi": "11.1%"}, {"en": "4.1%", "hi": "4.1%"}]}, {"id": "physics-mechanical-fluids_Q212", "difficulty": "olympiad", "question": {"en": "[JEE Adv] A particle is launched at u = 12 m/s at θ = 15° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 12 m/s व θ = 15° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "13.44 m", "hi": "13.44 m"}, {"en": "6.72 m", "hi": "6.72 m"}, {"en": "14.4 m", "hi": "14.4 m"}, {"en": "26.88 m", "hi": "26.88 m"}]}, {"id": "physics-mechanical-fluids_Q213", "difficulty": "olympiad", "question": {"en": "[JEE Main] Masses 6 kg and 26 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 6 kg व 26 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "97.5 N", "hi": "97.5 N"}, {"en": "160 N", "hi": "160 N"}, {"en": "60 N", "hi": "60 N"}, {"en": "109.5 N", "hi": "109.5 N"}]}, {"id": "physics-mechanical-fluids_Q214", "difficulty": "olympiad", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 22 kg, R = 10 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 22 kg, R = 10 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "1100.0 kg·m²", "hi": "1100.0 kg·m²"}, {"en": "550.0 kg·m²", "hi": "550.0 kg·m²"}, {"en": "2750.0 kg·m²", "hi": "2750.0 kg·m²"}, {"en": "3300.0 kg·m²", "hi": "3300.0 kg·m²"}]}, {"id": "physics-mechanical-fluids_Q215", "difficulty": "olympiad", "question": {"en": "[JEE Main] A reversible Carnot engine works between 570 K and 338 K. Its maximum efficiency is:", "hi": "[JEE Main] 570 K व 338 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "40.7%", "hi": "40.7%"}, {"en": "59.3%", "hi": "59.3%"}, {"en": "30.53%", "hi": "30.53%"}, {"en": "53.2%", "hi": "53.2%"}]}, {"id": "physics-mechanical-fluids_Q216", "difficulty": "olympiad", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 74 Ω, L = 6 H, C = 10 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 74 Ω, L = 6 H, C = 10 μF) का गुणता कारक Q है:"}, "options": [{"en": "25.47", "hi": "25.47"}, {"en": "10.47", "hi": "10.47"}, {"en": "5.24", "hi": "5.24"}, {"en": "20.94", "hi": "20.94"}]}, {"id": "physics-mechanical-fluids_Q217", "difficulty": "olympiad", "question": {"en": "[JEE Main] Sound source (815 Hz) approaches a stationary listener at 47 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 815 Hz ध्वनि स्रोत 47 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "963.73 Hz", "hi": "963.73 Hz"}, {"en": "716.02 Hz", "hi": "716.02 Hz"}, {"en": "815 Hz", "hi": "815 Hz"}, {"en": "945.73 Hz", "hi": "945.73 Hz"}]}, {"id": "physics-mechanical-fluids_Q218", "difficulty": "olympiad", "question": {"en": "[Olympiad] Block (3 kg) slides on smooth wedge (7 kg, θ = 45°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 7 kg, 45° वेज पर 3 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "3.53 m/s²", "hi": "3.53 m/s²"}, {"en": "1.765 m/s²", "hi": "1.765 m/s²"}, {"en": "3.0 m/s²", "hi": "3.0 m/s²"}, {"en": "7.071 m/s²", "hi": "7.071 m/s²"}]}, {"id": "physics-mechanical-fluids_Q219", "difficulty": "olympiad", "question": {"en": "[JEE Main/Adv] For Mechanical Properties of Fluids: if Z = A^2 B^5 / C^2 with % errors 1.6%, 1.9%, 2.0%, maximum % error in Z is:", "hi": "[JEE Main/Adv] द्रवों के यांत्रिक गुण: यदि Z = A^2 B^5 / C^2 में % त्रुटियाँ क्रमशः 1.6%, 1.9%, 2.0% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "16.7%", "hi": "16.7%"}, {"en": "2.3%", "hi": "2.3%"}, {"en": "18.1%", "hi": "18.1%"}, {"en": "5.5%", "hi": "5.5%"}]}, {"id": "physics-mechanical-fluids_Q220", "difficulty": "olympiad", "question": {"en": "[JEE Adv] A particle is launched at u = 51 m/s at θ = 53° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 51 m/s व θ = 53° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "94.2 m", "hi": "94.2 m"}, {"en": "47.1 m", "hi": "47.1 m"}, {"en": "188.4 m", "hi": "188.4 m"}, {"en": "260.1 m", "hi": "260.1 m"}]}, {"id": "physics-mechanical-fluids_Q221", "difficulty": "olympiad", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 20 kg, R = 6 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 20 kg, R = 6 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "900.0 kg·m²", "hi": "900.0 kg·m²"}, {"en": "180.0 kg·m²", "hi": "180.0 kg·m²"}, {"en": "1080.0 kg·m²", "hi": "1080.0 kg·m²"}, {"en": "360.0 kg·m²", "hi": "360.0 kg·m²"}]}, {"id": "physics-mechanical-fluids_Q222", "difficulty": "olympiad", "question": {"en": "[JEE Main] A reversible Carnot engine works between 1047 K and 263 K. Its maximum efficiency is:", "hi": "[JEE Main] 1047 K व 263 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "74.88%", "hi": "74.88%"}, {"en": "56.16%", "hi": "56.16%"}, {"en": "87.38%", "hi": "87.38%"}, {"en": "25.12%", "hi": "25.12%"}]}, {"id": "physics-mechanical-fluids_Q223", "difficulty": "olympiad", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 77 Ω, L = 6 H, C = 2 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 77 Ω, L = 6 H, C = 2 μF) का गुणता कारक Q है:"}, "options": [{"en": "37.49", "hi": "37.49"}, {"en": "44.98", "hi": "44.98"}, {"en": "22.49", "hi": "22.49"}, {"en": "11.24", "hi": "11.24"}]}, {"id": "physics-mechanical-fluids_Q224", "difficulty": "olympiad", "question": {"en": "[JEE Main] Sound source (668 Hz) approaches a stationary listener at 49 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 668 Hz ध्वनि स्रोत 49 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "583.86 Hz", "hi": "583.86 Hz"}, {"en": "668 Hz", "hi": "668 Hz"}, {"en": "798.48 Hz", "hi": "798.48 Hz"}, {"en": "780.48 Hz", "hi": "780.48 Hz"}]}, {"id": "physics-mechanical-fluids_Q225", "difficulty": "olympiad", "question": {"en": "[Olympiad] Block (3 kg) slides on smooth wedge (6 kg, θ = 37°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 6 kg, 37° वेज पर 3 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "3.333 m/s²", "hi": "3.333 m/s²"}, {"en": "2.035 m/s²", "hi": "2.035 m/s²"}, {"en": "4.07 m/s²", "hi": "4.07 m/s²"}, {"en": "6.018 m/s²", "hi": "6.018 m/s²"}]}, {"id": "physics-mechanical-fluids_Q226", "difficulty": "olympiad", "question": {"en": "[JEE Main/Adv] For Mechanical Properties of Fluids: if Z = A^4 B^1 / C^2 with % errors 0.4%, 0.4%, 2.8%, maximum % error in Z is:", "hi": "[JEE Main/Adv] द्रवों के यांत्रिक गुण: यदि Z = A^4 B^1 / C^2 में % त्रुटियाँ क्रमशः 0.4%, 0.4%, 2.8% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "3.6%", "hi": "3.6%"}, {"en": "9.0%", "hi": "9.0%"}, {"en": "6.8%", "hi": "6.8%"}, {"en": "7.6%", "hi": "7.6%"}]}, {"id": "physics-mechanical-fluids_Q227", "difficulty": "olympiad", "question": {"en": "[JEE Adv] A particle is launched at u = 33 m/s at θ = 15° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 33 m/s व θ = 15° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "101.61 m", "hi": "101.61 m"}, {"en": "203.22 m", "hi": "203.22 m"}, {"en": "50.8 m", "hi": "50.8 m"}, {"en": "108.9 m", "hi": "108.9 m"}]}, {"id": "physics-mechanical-fluids_Q228", "difficulty": "olympiad", "question": {"en": "[JEE Main] Masses 12 kg and 36 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 12 kg व 36 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "192.0 N", "hi": "192.0 N"}, {"en": "120 N", "hi": "120 N"}, {"en": "180.0 N", "hi": "180.0 N"}, {"en": "240 N", "hi": "240 N"}]}, {"id": "physics-mechanical-fluids_Q229", "difficulty": "olympiad", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 5 kg, R = 2 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 5 kg, R = 2 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "5.0 kg·m²", "hi": "5.0 kg·m²"}, {"en": "25.0 kg·m²", "hi": "25.0 kg·m²"}, {"en": "30.0 kg·m²", "hi": "30.0 kg·m²"}, {"en": "10.0 kg·m²", "hi": "10.0 kg·m²"}]}, {"id": "physics-mechanical-fluids_Q230", "difficulty": "olympiad", "question": {"en": "[JEE Main] A reversible Carnot engine works between 510 K and 294 K. Its maximum efficiency is:", "hi": "[JEE Main] 510 K व 294 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "57.65%", "hi": "57.65%"}, {"en": "31.76%", "hi": "31.76%"}, {"en": "42.35%", "hi": "42.35%"}, {"en": "54.85%", "hi": "54.85%"}]}, {"id": "physics-mechanical-fluids_Q231", "difficulty": "olympiad", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 78 Ω, L = 3 H, C = 1 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 78 Ω, L = 3 H, C = 1 μF) का गुणता कारक Q है:"}, "options": [{"en": "11.11", "hi": "11.11"}, {"en": "44.42", "hi": "44.42"}, {"en": "37.21", "hi": "37.21"}, {"en": "22.21", "hi": "22.21"}]}, {"id": "physics-mechanical-fluids_Q232", "difficulty": "olympiad", "question": {"en": "[JEE Main] Sound source (360 Hz) approaches a stationary listener at 29 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 360 Hz ध्वनि स्रोत 29 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "411.57 Hz", "hi": "411.57 Hz"}, {"en": "393.57 Hz", "hi": "393.57 Hz"}, {"en": "360 Hz", "hi": "360 Hz"}, {"en": "331.71 Hz", "hi": "331.71 Hz"}]}, {"id": "physics-mechanical-fluids_Q233", "difficulty": "olympiad", "question": {"en": "[Olympiad] Block (2 kg) slides on smooth wedge (11 kg, θ = 30°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 11 kg, 30° वेज पर 2 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "1.506 m/s²", "hi": "1.506 m/s²"}, {"en": "5.0 m/s²", "hi": "5.0 m/s²"}, {"en": "0.753 m/s²", "hi": "0.753 m/s²"}, {"en": "1.538 m/s²", "hi": "1.538 m/s²"}]}, {"id": "physics-mechanical-fluids_Q234", "difficulty": "olympiad", "question": {"en": "[JEE Main/Adv] For Mechanical Properties of Fluids: if Z = A^1 B^2 / C^2 with % errors 2.8%, 2.2%, 1.8%, maximum % error in Z is:", "hi": "[JEE Main/Adv] द्रवों के यांत्रिक गुण: यदि Z = A^1 B^2 / C^2 में % त्रुटियाँ क्रमशः 2.8%, 2.2%, 1.8% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "2.0%", "hi": "2.0%"}, {"en": "10.8%", "hi": "10.8%"}, {"en": "12.2%", "hi": "12.2%"}, {"en": "6.8%", "hi": "6.8%"}]}, {"id": "physics-mechanical-fluids_Q235", "difficulty": "olympiad", "question": {"en": "[JEE Adv] A particle is launched at u = 23 m/s at θ = 45° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 23 m/s व θ = 45° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "13.22 m", "hi": "13.22 m"}, {"en": "26.45 m", "hi": "26.45 m"}, {"en": "26.45 m (alt 1)", "hi": "26.45 m (alt 1)"}, {"en": "52.9 m", "hi": "52.9 m"}]}, {"id": "physics-mechanical-fluids_Q236", "difficulty": "olympiad", "question": {"en": "[JEE Main] Masses 9 kg and 19 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 9 kg व 19 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "122.14 N", "hi": "122.14 N"}, {"en": "134.14 N", "hi": "134.14 N"}, {"en": "140 N", "hi": "140 N"}, {"en": "90 N", "hi": "90 N"}]}, {"id": "physics-mechanical-fluids_Q237", "difficulty": "olympiad", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 11 kg, R = 7 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 11 kg, R = 7 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "269.5 kg·m²", "hi": "269.5 kg·m²"}, {"en": "134.75 kg·m²", "hi": "134.75 kg·m²"}, {"en": "673.75 kg·m²", "hi": "673.75 kg·m²"}, {"en": "808.5 kg·m²", "hi": "808.5 kg·m²"}]}, {"id": "physics-mechanical-fluids_Q238", "difficulty": "olympiad", "question": {"en": "[JEE Main] A reversible Carnot engine works between 481 K and 329 K. Its maximum efficiency is:", "hi": "[JEE Main] 481 K व 329 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "44.1%", "hi": "44.1%"}, {"en": "31.6%", "hi": "31.6%"}, {"en": "23.7%", "hi": "23.7%"}, {"en": "68.4%", "hi": "68.4%"}]}, {"id": "physics-mechanical-fluids_Q239", "difficulty": "olympiad", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 49 Ω, L = 9 H, C = 10 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 49 Ω, L = 9 H, C = 10 μF) का गुणता कारक Q है:"}, "options": [{"en": "34.36", "hi": "34.36"}, {"en": "38.72", "hi": "38.72"}, {"en": "19.36", "hi": "19.36"}, {"en": "9.68", "hi": "9.68"}]}, {"id": "physics-mechanical-fluids_Q240", "difficulty": "olympiad", "question": {"en": "[JEE Main] Sound source (554 Hz) approaches a stationary listener at 25 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 554 Hz ध्वनि स्रोत 25 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "615.97 Hz", "hi": "615.97 Hz"}, {"en": "554 Hz", "hi": "554 Hz"}, {"en": "597.97 Hz", "hi": "597.97 Hz"}, {"en": "516.05 Hz", "hi": "516.05 Hz"}]}, {"id": "physics-mechanical-fluids_Q241", "difficulty": "olympiad", "question": {"en": "[Olympiad] Block (3 kg) slides on smooth wedge (10 kg, θ = 53°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 10 kg, 53° वेज पर 3 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "2.42 m/s²", "hi": "2.42 m/s²"}, {"en": "2.308 m/s²", "hi": "2.308 m/s²"}, {"en": "7.986 m/s²", "hi": "7.986 m/s²"}, {"en": "1.21 m/s²", "hi": "1.21 m/s²"}]}, {"id": "physics-mechanical-fluids_Q242", "difficulty": "olympiad", "question": {"en": "[JEE Main/Adv] For Mechanical Properties of Fluids: if Z = A^3 B^2 / C^4 with % errors 0.5%, 1.8%, 2.4%, maximum % error in Z is:", "hi": "[JEE Main/Adv] द्रवों के यांत्रिक गुण: यदि Z = A^3 B^2 / C^4 में % त्रुटियाँ क्रमशः 0.5%, 1.8%, 2.4% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "14.7%", "hi": "14.7%"}, {"en": "16.1%", "hi": "16.1%"}, {"en": "7.5%", "hi": "7.5%"}, {"en": "4.7%", "hi": "4.7%"}]}, {"id": "physics-mechanical-fluids_Q243", "difficulty": "olympiad", "question": {"en": "[JEE Adv] A particle is launched at u = 18 m/s at θ = 37° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 18 m/s व θ = 37° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "20.67 m", "hi": "20.67 m"}, {"en": "10.34 m", "hi": "10.34 m"}, {"en": "41.34 m", "hi": "41.34 m"}, {"en": "32.4 m", "hi": "32.4 m"}]}, {"id": "physics-mechanical-fluids_Q244", "difficulty": "olympiad", "question": {"en": "[JEE Main] Masses 15 kg and 41 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 15 kg व 41 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "231.64 N", "hi": "231.64 N"}, {"en": "219.64 N", "hi": "219.64 N"}, {"en": "280 N", "hi": "280 N"}, {"en": "150 N", "hi": "150 N"}]}, {"id": "physics-mechanical-fluids_Q245", "difficulty": "olympiad", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 5 kg, R = 1 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 5 kg, R = 1 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "2.5 kg·m²", "hi": "2.5 kg·m²"}, {"en": "7.5 kg·m²", "hi": "7.5 kg·m²"}, {"en": "1.25 kg·m²", "hi": "1.25 kg·m²"}, {"en": "6.25 kg·m²", "hi": "6.25 kg·m²"}]}, {"id": "physics-mechanical-fluids_Q246", "difficulty": "olympiad", "question": {"en": "[JEE Main] A reversible Carnot engine works between 909 K and 293 K. Its maximum efficiency is:", "hi": "[JEE Main] 909 K व 293 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "32.23%", "hi": "32.23%"}, {"en": "80.27%", "hi": "80.27%"}, {"en": "50.83%", "hi": "50.83%"}, {"en": "67.77%", "hi": "67.77%"}]}, {"id": "physics-mechanical-fluids_Q247", "difficulty": "olympiad", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 49 Ω, L = 4 H, C = 1 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 49 Ω, L = 4 H, C = 1 μF) का गुणता कारक Q है:"}, "options": [{"en": "40.82", "hi": "40.82"}, {"en": "20.41", "hi": "20.41"}, {"en": "81.64", "hi": "81.64"}, {"en": "55.82", "hi": "55.82"}]}, {"id": "physics-mechanical-fluids_Q248", "difficulty": "olympiad", "question": {"en": "[JEE Main] Sound source (496 Hz) approaches a stationary listener at 65 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 496 Hz ध्वनि स्रोत 65 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "631.24 Hz", "hi": "631.24 Hz"}, {"en": "496 Hz", "hi": "496 Hz"}, {"en": "416.4 Hz", "hi": "416.4 Hz"}, {"en": "613.24 Hz", "hi": "613.24 Hz"}]}, {"id": "physics-mechanical-fluids_Q249", "difficulty": "olympiad", "question": {"en": "[Olympiad] Block (2 kg) slides on smooth wedge (14 kg, θ = 30°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 14 kg, 30° वेज पर 2 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "1.194 m/s²", "hi": "1.194 m/s²"}, {"en": "0.597 m/s²", "hi": "0.597 m/s²"}, {"en": "5.0 m/s²", "hi": "5.0 m/s²"}, {"en": "1.25 m/s²", "hi": "1.25 m/s²"}]}, {"id": "physics-mechanical-fluids_Q250", "difficulty": "olympiad", "question": {"en": "[JEE Main/Adv] For Mechanical Properties of Fluids: if Z = A^3 B^4 / C^1 with % errors 2.6%, 3.3%, 0.2%, maximum % error in Z is:", "hi": "[JEE Main/Adv] द्रवों के यांत्रिक गुण: यदि Z = A^3 B^4 / C^1 में % त्रुटियाँ क्रमशः 2.6%, 3.3%, 0.2% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "6.1%", "hi": "6.1%"}, {"en": "22.6%", "hi": "22.6%"}, {"en": "21.2%", "hi": "21.2%"}, {"en": "5.2%", "hi": "5.2%"}]}, {"id": "physics-mechanical-fluids_Q251", "difficulty": "olympiad", "question": {"en": "[JEE Adv] A particle is launched at u = 55 m/s at θ = 75° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 55 m/s व θ = 75° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "10.13 m", "hi": "10.13 m"}, {"en": "20.26 m", "hi": "20.26 m"}, {"en": "40.52 m", "hi": "40.52 m"}, {"en": "302.5 m", "hi": "302.5 m"}]}, {"id": "physics-mechanical-fluids_Q252", "difficulty": "olympiad", "question": {"en": "[JEE Main] Masses 17 kg and 26 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 17 kg व 26 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "205.58 N", "hi": "205.58 N"}, {"en": "217.58 N", "hi": "217.58 N"}, {"en": "170 N", "hi": "170 N"}, {"en": "215 N", "hi": "215 N"}]}, {"id": "physics-mechanical-fluids_Q253", "difficulty": "olympiad", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 7 kg, R = 5 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 7 kg, R = 5 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "218.75 kg·m²", "hi": "218.75 kg·m²"}, {"en": "262.5 kg·m²", "hi": "262.5 kg·m²"}, {"en": "87.5 kg·m²", "hi": "87.5 kg·m²"}, {"en": "43.75 kg·m²", "hi": "43.75 kg·m²"}]}, {"id": "physics-mechanical-fluids_Q254", "difficulty": "olympiad", "question": {"en": "[JEE Main] A reversible Carnot engine works between 783 K and 234 K. Its maximum efficiency is:", "hi": "[JEE Main] 783 K व 234 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "29.89%", "hi": "29.89%"}, {"en": "70.11%", "hi": "70.11%"}, {"en": "52.58%", "hi": "52.58%"}, {"en": "82.61%", "hi": "82.61%"}]}, {"id": "physics-mechanical-fluids_Q255", "difficulty": "olympiad", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 72 Ω, L = 9 H, C = 4 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 72 Ω, L = 9 H, C = 4 μF) का गुणता कारक Q है:"}, "options": [{"en": "35.83", "hi": "35.83"}, {"en": "10.41", "hi": "10.41"}, {"en": "41.66", "hi": "41.66"}, {"en": "20.83", "hi": "20.83"}]}, {"id": "physics-mechanical-fluids_Q256", "difficulty": "olympiad", "question": {"en": "[JEE Main] Sound source (627 Hz) approaches a stationary listener at 50 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 627 Hz ध्वनि स्रोत 50 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "735.1 Hz", "hi": "735.1 Hz"}, {"en": "753.1 Hz", "hi": "753.1 Hz"}, {"en": "627 Hz", "hi": "627 Hz"}, {"en": "546.62 Hz", "hi": "546.62 Hz"}]}, {"id": "physics-mechanical-fluids_Q257", "difficulty": "olympiad", "question": {"en": "[Olympiad] Block (5 kg) slides on smooth wedge (4 kg, θ = 60°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 4 kg, 60° वेज पर 5 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "5.588 m/s²", "hi": "5.588 m/s²"}, {"en": "5.556 m/s²", "hi": "5.556 m/s²"}, {"en": "2.794 m/s²", "hi": "2.794 m/s²"}, {"en": "8.66 m/s²", "hi": "8.66 m/s²"}]}, {"id": "physics-mechanical-fluids_Q258", "difficulty": "olympiad", "question": {"en": "[JEE Main/Adv] For Mechanical Properties of Fluids: if Z = A^4 B^2 / C^4 with % errors 2.3%, 2.9%, 1.2%, maximum % error in Z is:", "hi": "[JEE Main/Adv] द्रवों के यांत्रिक गुण: यदि Z = A^4 B^2 / C^4 में % त्रुटियाँ क्रमशः 2.3%, 2.9%, 1.2% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "19.8%", "hi": "19.8%"}, {"en": "8.2%", "hi": "8.2%"}, {"en": "6.4%", "hi": "6.4%"}, {"en": "21.2%", "hi": "21.2%"}]}, {"id": "physics-mechanical-fluids_Q259", "difficulty": "olympiad", "question": {"en": "[JEE Adv] A particle is launched at u = 46 m/s at θ = 30° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 46 m/s व θ = 30° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "79.35 m", "hi": "79.35 m"}, {"en": "211.6 m", "hi": "211.6 m"}, {"en": "317.4 m", "hi": "317.4 m"}, {"en": "158.7 m", "hi": "158.7 m"}]}, {"id": "physics-mechanical-fluids_Q260", "difficulty": "olympiad", "question": {"en": "[JEE Main] Masses 2 kg and 39 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 2 kg व 39 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "38.05 N", "hi": "38.05 N"}, {"en": "50.05 N", "hi": "50.05 N"}, {"en": "20 N", "hi": "20 N"}, {"en": "205 N", "hi": "205 N"}]}, {"id": "physics-mechanical-fluids_Q261", "difficulty": "olympiad", "question": {"en": "[JEE Main] A reversible Carnot engine works between 534 K and 339 K. Its maximum efficiency is:", "hi": "[JEE Main] 534 K व 339 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "49.02%", "hi": "49.02%"}, {"en": "27.39%", "hi": "27.39%"}, {"en": "63.48%", "hi": "63.48%"}, {"en": "36.52%", "hi": "36.52%"}]}, {"id": "physics-mechanical-fluids_Q262", "difficulty": "olympiad", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 48 Ω, L = 3 H, C = 10 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 48 Ω, L = 3 H, C = 10 μF) का गुणता कारक Q है:"}, "options": [{"en": "26.41", "hi": "26.41"}, {"en": "22.82", "hi": "22.82"}, {"en": "11.41", "hi": "11.41"}, {"en": "5.71", "hi": "5.71"}]}, {"id": "physics-mechanical-fluids_Q263", "difficulty": "olympiad", "question": {"en": "[JEE Main] Sound source (433 Hz) approaches a stationary listener at 20 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 433 Hz ध्वनि स्रोत 20 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "408.94 Hz", "hi": "408.94 Hz"}, {"en": "433 Hz", "hi": "433 Hz"}, {"en": "478.06 Hz", "hi": "478.06 Hz"}, {"en": "460.06 Hz", "hi": "460.06 Hz"}]}, {"id": "physics-mechanical-fluids_Q264", "difficulty": "olympiad", "question": {"en": "[Olympiad] Block (4 kg) slides on smooth wedge (11 kg, θ = 30°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 11 kg, 30° वेज पर 4 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "1.443 m/s²", "hi": "1.443 m/s²"}, {"en": "2.886 m/s²", "hi": "2.886 m/s²"}, {"en": "2.667 m/s²", "hi": "2.667 m/s²"}, {"en": "5.0 m/s²", "hi": "5.0 m/s²"}]}, {"id": "physics-mechanical-fluids_Q265", "difficulty": "olympiad", "question": {"en": "[JEE Main/Adv] For Mechanical Properties of Fluids: if Z = A^5 B^3 / C^3 with % errors 2.6%, 2.8%, 2.0%, maximum % error in Z is:", "hi": "[JEE Main/Adv] द्रवों के यांत्रिक गुण: यदि Z = A^5 B^3 / C^3 में % त्रुटियाँ क्रमशः 2.6%, 2.8%, 2.0% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "7.4%", "hi": "7.4%"}, {"en": "27.4%", "hi": "27.4%"}, {"en": "28.8%", "hi": "28.8%"}, {"en": "10.6%", "hi": "10.6%"}]}, {"id": "physics-mechanical-fluids_Q266", "difficulty": "olympiad", "question": {"en": "[JEE Adv] A particle is launched at u = 61 m/s at θ = 30° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 61 m/s व θ = 30° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "279.08 m", "hi": "279.08 m"}, {"en": "558.16 m", "hi": "558.16 m"}, {"en": "372.1 m", "hi": "372.1 m"}, {"en": "139.54 m", "hi": "139.54 m"}]}, {"id": "physics-mechanical-fluids_Q267", "difficulty": "olympiad", "question": {"en": "[JEE Main] Masses 18 kg and 42 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 18 kg व 42 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "252.0 N", "hi": "252.0 N"}, {"en": "264.0 N", "hi": "264.0 N"}, {"en": "300 N", "hi": "300 N"}, {"en": "180 N", "hi": "180 N"}]}, {"id": "physics-mechanical-fluids_Q268", "difficulty": "olympiad", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 11 kg, R = 9 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 11 kg, R = 9 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "1113.75 kg·m²", "hi": "1113.75 kg·m²"}, {"en": "445.5 kg·m²", "hi": "445.5 kg·m²"}, {"en": "1336.5 kg·m²", "hi": "1336.5 kg·m²"}, {"en": "222.75 kg·m²", "hi": "222.75 kg·m²"}]}, {"id": "physics-mechanical-fluids_Q269", "difficulty": "olympiad", "question": {"en": "[JEE Main] A reversible Carnot engine works between 915 K and 400 K. Its maximum efficiency is:", "hi": "[JEE Main] 915 K व 400 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "56.28%", "hi": "56.28%"}, {"en": "43.72%", "hi": "43.72%"}, {"en": "68.78%", "hi": "68.78%"}, {"en": "42.21%", "hi": "42.21%"}]}, {"id": "physics-mechanical-fluids_Q270", "difficulty": "olympiad", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 46 Ω, L = 9 H, C = 1 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 46 Ω, L = 9 H, C = 1 μF) का गुणता कारक Q है:"}, "options": [{"en": "80.22", "hi": "80.22"}, {"en": "130.44", "hi": "130.44"}, {"en": "32.61", "hi": "32.61"}, {"en": "65.22", "hi": "65.22"}]}, {"id": "physics-mechanical-fluids_Q271", "difficulty": "olympiad", "question": {"en": "[JEE Main] Sound source (282 Hz) approaches a stationary listener at 15 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 282 Hz ध्वनि स्रोत 15 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "282 Hz", "hi": "282 Hz"}, {"en": "295.02 Hz", "hi": "295.02 Hz"}, {"en": "313.02 Hz", "hi": "313.02 Hz"}, {"en": "270.08 Hz", "hi": "270.08 Hz"}]}, {"id": "physics-mechanical-fluids_Q272", "difficulty": "olympiad", "question": {"en": "[Olympiad] Block (3 kg) slides on smooth wedge (9 kg, θ = 60°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 9 kg, 60° वेज पर 3 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "2.31 m/s²", "hi": "2.31 m/s²"}, {"en": "8.66 m/s²", "hi": "8.66 m/s²"}, {"en": "1.155 m/s²", "hi": "1.155 m/s²"}, {"en": "2.5 m/s²", "hi": "2.5 m/s²"}]}, {"id": "physics-mechanical-fluids_Q273", "difficulty": "olympiad", "question": {"en": "[JEE Main/Adv] For Mechanical Properties of Fluids: if Z = A^2 B^2 / C^4 with % errors 1.0%, 0.4%, 0.5%, maximum % error in Z is:", "hi": "[JEE Main/Adv] द्रवों के यांत्रिक गुण: यदि Z = A^2 B^2 / C^4 में % त्रुटियाँ क्रमशः 1.0%, 0.4%, 0.5% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "4.8%", "hi": "4.8%"}, {"en": "6.2%", "hi": "6.2%"}, {"en": "3.2%", "hi": "3.2%"}, {"en": "1.9%", "hi": "1.9%"}]}, {"id": "physics-mechanical-fluids_Q274", "difficulty": "olympiad", "question": {"en": "[JEE Adv] A particle is launched at u = 28 m/s at θ = 37° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 28 m/s व θ = 37° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "100.0 m", "hi": "100.0 m"}, {"en": "50.0 m", "hi": "50.0 m"}, {"en": "78.4 m", "hi": "78.4 m"}, {"en": "25.0 m", "hi": "25.0 m"}]}, {"id": "physics-mechanical-fluids_Q275", "difficulty": "olympiad", "question": {"en": "[JEE Main] Masses 15 kg and 44 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 15 kg व 44 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "150 N", "hi": "150 N"}, {"en": "295 N", "hi": "295 N"}, {"en": "235.73 N", "hi": "235.73 N"}, {"en": "223.73 N", "hi": "223.73 N"}]}, {"id": "physics-mechanical-fluids_Q276", "difficulty": "olympiad", "question": {"en": "[JEE Main] A reversible Carnot engine works between 485 K and 296 K. Its maximum efficiency is:", "hi": "[JEE Main] 485 K व 296 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "29.23%", "hi": "29.23%"}, {"en": "38.97%", "hi": "38.97%"}, {"en": "51.47%", "hi": "51.47%"}, {"en": "61.03%", "hi": "61.03%"}]}, {"id": "physics-mechanical-fluids_Q277", "difficulty": "olympiad", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 62 Ω, L = 2 H, C = 16 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 62 Ω, L = 2 H, C = 16 μF) का गुणता कारक Q है:"}, "options": [{"en": "11.4", "hi": "11.4"}, {"en": "2.85", "hi": "2.85"}, {"en": "20.7", "hi": "20.7"}, {"en": "5.7", "hi": "5.7"}]}, {"id": "physics-mechanical-fluids_Q278", "difficulty": "olympiad", "question": {"en": "[JEE Main] Sound source (522 Hz) approaches a stationary listener at 80 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 522 Hz ध्वनि स्रोत 80 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "422.57 Hz", "hi": "422.57 Hz"}, {"en": "700.62 Hz", "hi": "700.62 Hz"}, {"en": "682.62 Hz", "hi": "682.62 Hz"}, {"en": "522 Hz", "hi": "522 Hz"}]}, {"id": "physics-mechanical-fluids_Q279", "difficulty": "olympiad", "question": {"en": "[Olympiad] Block (4 kg) slides on smooth wedge (2 kg, θ = 37°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 2 kg, 37° वेज पर 4 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "6.667 m/s²", "hi": "6.667 m/s²"}, {"en": "6.018 m/s²", "hi": "6.018 m/s²"}, {"en": "5.575 m/s²", "hi": "5.575 m/s²"}, {"en": "11.15 m/s²", "hi": "11.15 m/s²"}]}, {"id": "physics-mechanical-fluids_Q280", "difficulty": "olympiad", "question": {"en": "[JEE Main/Adv] For Mechanical Properties of Fluids: if Z = A^2 B^4 / C^3 with % errors 2.6%, 1.8%, 0.9%, maximum % error in Z is:", "hi": "[JEE Main/Adv] द्रवों के यांत्रिक गुण: यदि Z = A^2 B^4 / C^3 में % त्रुटियाँ क्रमशः 2.6%, 1.8%, 0.9% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "5.3%", "hi": "5.3%"}, {"en": "15.1%", "hi": "15.1%"}, {"en": "0.7%", "hi": "0.7%"}, {"en": "16.5%", "hi": "16.5%"}]}, {"id": "physics-mechanical-fluids_Q281", "difficulty": "olympiad", "question": {"en": "[JEE Adv] A particle is launched at u = 52 m/s at θ = 30° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 52 m/s व θ = 30° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "405.6 m", "hi": "405.6 m"}, {"en": "270.4 m", "hi": "270.4 m"}, {"en": "202.8 m", "hi": "202.8 m"}, {"en": "101.4 m", "hi": "101.4 m"}]}, {"id": "physics-mechanical-fluids_Q282", "difficulty": "olympiad", "question": {"en": "[JEE Main] Masses 9 kg and 42 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 9 kg व 42 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "148.24 N", "hi": "148.24 N"}, {"en": "90 N", "hi": "90 N"}, {"en": "160.24 N", "hi": "160.24 N"}, {"en": "255 N", "hi": "255 N"}]}, {"id": "physics-mechanical-fluids_Q283", "difficulty": "olympiad", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 21 kg, R = 3 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 21 kg, R = 3 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "47.25 kg·m²", "hi": "47.25 kg·m²"}, {"en": "94.5 kg·m²", "hi": "94.5 kg·m²"}, {"en": "236.25 kg·m²", "hi": "236.25 kg·m²"}, {"en": "283.5 kg·m²", "hi": "283.5 kg·m²"}]}, {"id": "physics-mechanical-fluids_Q284", "difficulty": "olympiad", "question": {"en": "[JEE Main] A reversible Carnot engine works between 737 K and 284 K. Its maximum efficiency is:", "hi": "[JEE Main] 737 K व 284 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "73.97%", "hi": "73.97%"}, {"en": "38.53%", "hi": "38.53%"}, {"en": "46.1%", "hi": "46.1%"}, {"en": "61.47%", "hi": "61.47%"}]}, {"id": "physics-mechanical-fluids_Q285", "difficulty": "olympiad", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 34 Ω, L = 3 H, C = 4 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 34 Ω, L = 3 H, C = 4 μF) का गुणता कारक Q है:"}, "options": [{"en": "12.73", "hi": "12.73"}, {"en": "50.94", "hi": "50.94"}, {"en": "40.47", "hi": "40.47"}, {"en": "25.47", "hi": "25.47"}]}, {"id": "physics-mechanical-fluids_Q286", "difficulty": "olympiad", "question": {"en": "[JEE Main] Sound source (414 Hz) approaches a stationary listener at 67 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 414 Hz ध्वनि स्रोत 67 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "515.6 Hz", "hi": "515.6 Hz"}, {"en": "533.6 Hz", "hi": "533.6 Hz"}, {"en": "345.85 Hz", "hi": "345.85 Hz"}, {"en": "414 Hz", "hi": "414 Hz"}]}, {"id": "physics-mechanical-fluids_Q287", "difficulty": "olympiad", "question": {"en": "[Olympiad] Block (3 kg) slides on smooth wedge (3 kg, θ = 45°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 3 kg, 45° वेज पर 3 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "3.333 m/s²", "hi": "3.333 m/s²"}, {"en": "7.071 m/s²", "hi": "7.071 m/s²"}, {"en": "5.0 m/s²", "hi": "5.0 m/s²"}, {"en": "6.666 m/s²", "hi": "6.666 m/s²"}]}, {"id": "physics-mechanical-fluids_Q288", "difficulty": "olympiad", "question": {"en": "[JEE Main/Adv] For Mechanical Properties of Fluids: if Z = A^1 B^4 / C^3 with % errors 1.8%, 1.0%, 1.0%, maximum % error in Z is:", "hi": "[JEE Main/Adv] द्रवों के यांत्रिक गुण: यदि Z = A^1 B^4 / C^3 में % त्रुटियाँ क्रमशः 1.8%, 1.0%, 1.0% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "3.8%", "hi": "3.8%"}, {"en": "8.8%", "hi": "8.8%"}, {"en": "10.2%", "hi": "10.2%"}, {"en": "0.8%", "hi": "0.8%"}]}, {"id": "physics-mechanical-fluids_Q289", "difficulty": "olympiad", "question": {"en": "[JEE Adv] A particle is launched at u = 36 m/s at θ = 60° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 36 m/s व θ = 60° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "129.6 m", "hi": "129.6 m"}, {"en": "64.8 m", "hi": "64.8 m"}, {"en": "16.2 m", "hi": "16.2 m"}, {"en": "32.4 m", "hi": "32.4 m"}]}, {"id": "physics-mechanical-fluids_Q290", "difficulty": "olympiad", "question": {"en": "[JEE Main] Masses 8 kg and 28 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 8 kg व 28 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "180 N", "hi": "180 N"}, {"en": "124.44 N", "hi": "124.44 N"}, {"en": "136.44 N", "hi": "136.44 N"}, {"en": "80 N", "hi": "80 N"}]}, {"id": "physics-mechanical-fluids_Q291", "difficulty": "olympiad", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 21 kg, R = 4 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 21 kg, R = 4 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "168.0 kg·m²", "hi": "168.0 kg·m²"}, {"en": "420.0 kg·m²", "hi": "420.0 kg·m²"}, {"en": "504.0 kg·m²", "hi": "504.0 kg·m²"}, {"en": "84.0 kg·m²", "hi": "84.0 kg·m²"}]}, {"id": "physics-mechanical-fluids_Q292", "difficulty": "olympiad", "question": {"en": "[JEE Main] A reversible Carnot engine works between 693 K and 354 K. Its maximum efficiency is:", "hi": "[JEE Main] 693 K व 354 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "61.42%", "hi": "61.42%"}, {"en": "48.92%", "hi": "48.92%"}, {"en": "51.08%", "hi": "51.08%"}, {"en": "36.69%", "hi": "36.69%"}]}, {"id": "physics-mechanical-fluids_Q293", "difficulty": "olympiad", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 9 Ω, L = 7 H, C = 4 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 9 Ω, L = 7 H, C = 4 μF) का गुणता कारक Q है:"}, "options": [{"en": "73.5", "hi": "73.5"}, {"en": "293.98", "hi": "293.98"}, {"en": "146.99", "hi": "146.99"}, {"en": "161.99", "hi": "161.99"}]}, {"id": "physics-mechanical-fluids_Q294", "difficulty": "olympiad", "question": {"en": "[JEE Main] Sound source (396 Hz) approaches a stationary listener at 26 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 396 Hz ध्वनि स्रोत 26 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "446.79 Hz", "hi": "446.79 Hz"}, {"en": "428.79 Hz", "hi": "428.79 Hz"}, {"en": "396 Hz", "hi": "396 Hz"}, {"en": "367.87 Hz", "hi": "367.87 Hz"}]}, {"id": "physics-mechanical-fluids_Q295", "difficulty": "olympiad", "question": {"en": "[Olympiad] Block (4 kg) slides on smooth wedge (12 kg, θ = 37°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 12 kg, 37° वेज पर 4 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "2.5 m/s²", "hi": "2.5 m/s²"}, {"en": "2.86 m/s²", "hi": "2.86 m/s²"}, {"en": "1.43 m/s²", "hi": "1.43 m/s²"}, {"en": "6.018 m/s²", "hi": "6.018 m/s²"}]}, {"id": "physics-mechanical-fluids_Q296", "difficulty": "olympiad", "question": {"en": "[JEE Main/Adv] For Mechanical Properties of Fluids: if Z = A^5 B^3 / C^3 with % errors 2.3%, 1.0%, 0.9%, maximum % error in Z is:", "hi": "[JEE Main/Adv] द्रवों के यांत्रिक गुण: यदि Z = A^5 B^3 / C^3 में % त्रुटियाँ क्रमशः 2.3%, 1.0%, 0.9% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "17.2%", "hi": "17.2%"}, {"en": "4.2%", "hi": "4.2%"}, {"en": "11.2%", "hi": "11.2%"}, {"en": "18.6%", "hi": "18.6%"}]}, {"id": "physics-mechanical-fluids_Q297", "difficulty": "olympiad", "question": {"en": "[JEE Adv] A particle is launched at u = 11 m/s at θ = 53° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 11 m/s व θ = 53° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "2.19 m", "hi": "2.19 m"}, {"en": "8.76 m", "hi": "8.76 m"}, {"en": "12.1 m", "hi": "12.1 m"}, {"en": "4.38 m", "hi": "4.38 m"}]}, {"id": "physics-mechanical-fluids_Q298", "difficulty": "olympiad", "question": {"en": "[JEE Main] Masses 3 kg and 26 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 3 kg व 26 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "30 N", "hi": "30 N"}, {"en": "53.79 N", "hi": "53.79 N"}, {"en": "145 N", "hi": "145 N"}, {"en": "65.79 N", "hi": "65.79 N"}]}, {"id": "physics-mechanical-fluids_Q299", "difficulty": "olympiad", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 14 kg, R = 9 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 14 kg, R = 9 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "283.5 kg·m²", "hi": "283.5 kg·m²"}, {"en": "567.0 kg·m²", "hi": "567.0 kg·m²"}, {"en": "1417.5 kg·m²", "hi": "1417.5 kg·m²"}, {"en": "1701.0 kg·m²", "hi": "1701.0 kg·m²"}]}, {"id": "physics-mechanical-fluids_Q300", "difficulty": "olympiad", "question": {"en": "[JEE Main] A reversible Carnot engine works between 1183 K and 202 K. Its maximum efficiency is:", "hi": "[JEE Main] 1183 K व 202 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "95.42%", "hi": "95.42%"}, {"en": "17.08%", "hi": "17.08%"}, {"en": "82.92%", "hi": "82.92%"}, {"en": "62.19%", "hi": "62.19%"}]}], "answerKeys": {"physics-mechanical-fluids_Q001": {"correctOption": 1, "explanation": {"en": "v_top = 40 cos60°, R = v_top²/g = 40.0 m.", "hi": "R = (u cos60°)²/g = 40.0 m।"}, "steps": {"en": ["At peak, v = 40 cos60°.", "R = v²/10 = 40.0 m."], "hi": ["शीर्ष पर v = 40 cos60°।", "R = 40.0 m।"]}}, "physics-mechanical-fluids_Q002": {"correctOption": 0, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 99.43 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 99.43 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 99.43 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 99.43 N।"]}}, "physics-mechanical-fluids_Q003": {"correctOption": 0, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 1520.0 kg·m².", "hi": "I = 1.25 MR² = 1520.0 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 1520.0 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 1520.0 kg·m²।"]}}, "physics-mechanical-fluids_Q004": {"correctOption": 2, "explanation": {"en": "η = (1 − 301/1117)×100% = 73.05%.", "hi": "η = (1 − 301/1117)×100% = 73.05%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 73.05%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 73.05%।"]}}, "physics-mechanical-fluids_Q005": {"correctOption": 1, "explanation": {"en": "Q = (1/R)√(L/C) = 6.56.", "hi": "Q = (1/R)√(L/C) = 6.56।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 6.56."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 6.56।"]}}, "physics-mechanical-fluids_Q006": {"correctOption": 0, "explanation": {"en": "f′ = f·v/(v − v_s) = 354.68 Hz.", "hi": "f′ = 354.68 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 354.68 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 354.68 Hz।"]}}, "physics-mechanical-fluids_Q007": {"correctOption": 1, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 1.679 m/s².", "hi": "a_w = 1.679 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 1.679 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 1.679 m/s²।"]}}, "physics-mechanical-fluids_Q008": {"correctOption": 0, "explanation": {"en": "ΔZ/Z = 2(1.8%) + 3(1.8%) + 2(0.2%) = 9.4%.", "hi": "ΔZ/Z = 9.4%।"}, "steps": {"en": ["Sum weighted % errors: 2(1.8)+3(1.8)+2(0.2).", "Total = 9.4%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 9.4%।"]}}, "physics-mechanical-fluids_Q009": {"correctOption": 1, "explanation": {"en": "v_top = 10 cos53°, R = v_top²/g = 3.62 m.", "hi": "R = (u cos53°)²/g = 3.62 m।"}, "steps": {"en": ["At peak, v = 10 cos53°.", "R = v²/10 = 3.62 m."], "hi": ["शीर्ष पर v = 10 cos53°।", "R = 3.62 m।"]}}, "physics-mechanical-fluids_Q010": {"correctOption": 1, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 218.18 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 218.18 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 218.18 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 218.18 N।"]}}, "physics-mechanical-fluids_Q011": {"correctOption": 2, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 718.75 kg·m².", "hi": "I = 1.25 MR² = 718.75 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 718.75 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 718.75 kg·m²।"]}}, "physics-mechanical-fluids_Q012": {"correctOption": 0, "explanation": {"en": "η = (1 − 289/1001)×100% = 71.13%.", "hi": "η = (1 − 289/1001)×100% = 71.13%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 71.13%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 71.13%।"]}}, "physics-mechanical-fluids_Q013": {"correctOption": 0, "explanation": {"en": "Q = (1/R)√(L/C) = 70.71.", "hi": "Q = (1/R)√(L/C) = 70.71।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 70.71."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 70.71।"]}}, "physics-mechanical-fluids_Q014": {"correctOption": 2, "explanation": {"en": "f′ = f·v/(v − v_s) = 347.47 Hz.", "hi": "f′ = 347.47 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 347.47 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 347.47 Hz।"]}}, "physics-mechanical-fluids_Q015": {"correctOption": 3, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 0.714 m/s².", "hi": "a_w = 0.714 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 0.714 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 0.714 m/s²।"]}}, "physics-mechanical-fluids_Q016": {"correctOption": 1, "explanation": {"en": "ΔZ/Z = 2(1.7%) + 4(1.1%) + 2(1.4%) = 10.6%.", "hi": "ΔZ/Z = 10.6%।"}, "steps": {"en": ["Sum weighted % errors: 2(1.7)+4(1.1)+2(1.4).", "Total = 10.6%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 10.6%।"]}}, "physics-mechanical-fluids_Q017": {"correctOption": 0, "explanation": {"en": "v_top = 60 cos53°, R = v_top²/g = 130.39 m.", "hi": "R = (u cos53°)²/g = 130.39 m।"}, "steps": {"en": ["At peak, v = 60 cos53°.", "R = v²/10 = 130.39 m."], "hi": ["शीर्ष पर v = 60 cos53°।", "R = 130.39 m।"]}}, "physics-mechanical-fluids_Q018": {"correctOption": 2, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 163.43 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 163.43 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 163.43 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 163.43 N।"]}}, "physics-mechanical-fluids_Q019": {"correctOption": 1, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 880.0 kg·m².", "hi": "I = 1.25 MR² = 880.0 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 880.0 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 880.0 kg·m²।"]}}, "physics-mechanical-fluids_Q020": {"correctOption": 1, "explanation": {"en": "η = (1 − 398/894)×100% = 55.48%.", "hi": "η = (1 − 398/894)×100% = 55.48%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 55.48%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 55.48%।"]}}, "physics-mechanical-fluids_Q021": {"correctOption": 2, "explanation": {"en": "Q = (1/R)√(L/C) = 13.09.", "hi": "Q = (1/R)√(L/C) = 13.09।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 13.09."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 13.09।"]}}, "physics-mechanical-fluids_Q022": {"correctOption": 0, "explanation": {"en": "f′ = f·v/(v − v_s) = 935.97 Hz.", "hi": "f′ = 935.97 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 935.97 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 935.97 Hz।"]}}, "physics-mechanical-fluids_Q023": {"correctOption": 3, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 0.912 m/s².", "hi": "a_w = 0.912 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 0.912 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 0.912 m/s²।"]}}, "physics-mechanical-fluids_Q024": {"correctOption": 1, "explanation": {"en": "ΔZ/Z = 2(2.8%) + 5(3.4%) + 4(2.2%) = 31.4%.", "hi": "ΔZ/Z = 31.4%।"}, "steps": {"en": ["Sum weighted % errors: 2(2.8)+5(3.4)+4(2.2).", "Total = 31.4%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 31.4%।"]}}, "physics-mechanical-fluids_Q025": {"correctOption": 2, "explanation": {"en": "v_top = 51 cos45°, R = v_top²/g = 130.05 m.", "hi": "R = (u cos45°)²/g = 130.05 m।"}, "steps": {"en": ["At peak, v = 51 cos45°.", "R = v²/10 = 130.05 m."], "hi": ["शीर्ष पर v = 51 cos45°।", "R = 130.05 m।"]}}, "physics-mechanical-fluids_Q026": {"correctOption": 3, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 119.58 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 119.58 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 119.58 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 119.58 N।"]}}, "physics-mechanical-fluids_Q027": {"correctOption": 1, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 18.75 kg·m².", "hi": "I = 1.25 MR² = 18.75 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 18.75 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 18.75 kg·m²।"]}}, "physics-mechanical-fluids_Q028": {"correctOption": 3, "explanation": {"en": "η = (1 − 274/735)×100% = 62.72%.", "hi": "η = (1 − 274/735)×100% = 62.72%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 62.72%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 62.72%।"]}}, "physics-mechanical-fluids_Q029": {"correctOption": 1, "explanation": {"en": "Q = (1/R)√(L/C) = 12.86.", "hi": "Q = (1/R)√(L/C) = 12.86।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 12.86."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 12.86।"]}}, "physics-mechanical-fluids_Q030": {"correctOption": 2, "explanation": {"en": "f′ = f·v/(v − v_s) = 522.36 Hz.", "hi": "f′ = 522.36 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 522.36 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 522.36 Hz।"]}}, "physics-mechanical-fluids_Q031": {"correctOption": 3, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 3.883 m/s².", "hi": "a_w = 3.883 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 3.883 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 3.883 m/s²।"]}}, "physics-mechanical-fluids_Q032": {"correctOption": 1, "explanation": {"en": "ΔZ/Z = 2(0.7%) + 5(1.9%) + 2(1.1%) = 13.1%.", "hi": "ΔZ/Z = 13.1%।"}, "steps": {"en": ["Sum weighted % errors: 2(0.7)+5(1.9)+2(1.1).", "Total = 13.1%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 13.1%।"]}}, "physics-mechanical-fluids_Q033": {"correctOption": 3, "explanation": {"en": "v_top = 42 cos75°, R = v_top²/g = 11.82 m.", "hi": "R = (u cos75°)²/g = 11.82 m।"}, "steps": {"en": ["At peak, v = 42 cos75°.", "R = v²/10 = 11.82 m."], "hi": ["शीर्ष पर v = 42 cos75°।", "R = 11.82 m।"]}}, "physics-mechanical-fluids_Q034": {"correctOption": 1, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 135.48 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 135.48 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 135.48 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 135.48 N।"]}}, "physics-mechanical-fluids_Q035": {"correctOption": 3, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 2000.0 kg·m².", "hi": "I = 1.25 MR² = 2000.0 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 2000.0 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 2000.0 kg·m²।"]}}, "physics-mechanical-fluids_Q036": {"correctOption": 2, "explanation": {"en": "η = (1 − 373/555)×100% = 32.79%.", "hi": "η = (1 − 373/555)×100% = 32.79%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 32.79%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 32.79%।"]}}, "physics-mechanical-fluids_Q037": {"correctOption": 0, "explanation": {"en": "Q = (1/R)√(L/C) = 14.49.", "hi": "Q = (1/R)√(L/C) = 14.49।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 14.49."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 14.49।"]}}, "physics-mechanical-fluids_Q038": {"correctOption": 1, "explanation": {"en": "f′ = f·v/(v − v_s) = 708.15 Hz.", "hi": "f′ = 708.15 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 708.15 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 708.15 Hz।"]}}, "physics-mechanical-fluids_Q039": {"correctOption": 1, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 3.528 m/s².", "hi": "a_w = 3.528 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 3.528 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 3.528 m/s²।"]}}, "physics-mechanical-fluids_Q040": {"correctOption": 0, "explanation": {"en": "ΔZ/Z = 3(2.9%) + 5(1.3%) + 1(2.0%) = 17.2%.", "hi": "ΔZ/Z = 17.2%।"}, "steps": {"en": ["Sum weighted % errors: 3(2.9)+5(1.3)+1(2.0).", "Total = 17.2%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 17.2%।"]}}, "physics-mechanical-fluids_Q041": {"correctOption": 2, "explanation": {"en": "v_top = 12 cos30°, R = v_top²/g = 10.8 m.", "hi": "R = (u cos30°)²/g = 10.8 m।"}, "steps": {"en": ["At peak, v = 12 cos30°.", "R = v²/10 = 10.8 m."], "hi": ["शीर्ष पर v = 12 cos30°।", "R = 10.8 m।"]}}, "physics-mechanical-fluids_Q042": {"correctOption": 0, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 105.0 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 105.0 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 105.0 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 105.0 N।"]}}, "physics-mechanical-fluids_Q043": {"correctOption": 1, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 13.75 kg·m².", "hi": "I = 1.25 MR² = 13.75 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 13.75 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 13.75 kg·m²।"]}}, "physics-mechanical-fluids_Q044": {"correctOption": 3, "explanation": {"en": "η = (1 − 256/774)×100% = 66.93%.", "hi": "η = (1 − 256/774)×100% = 66.93%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 66.93%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 66.93%।"]}}, "physics-mechanical-fluids_Q045": {"correctOption": 3, "explanation": {"en": "Q = (1/R)√(L/C) = 10.27.", "hi": "Q = (1/R)√(L/C) = 10.27।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 10.27."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 10.27।"]}}, "physics-mechanical-fluids_Q046": {"correctOption": 1, "explanation": {"en": "f′ = f·v/(v − v_s) = 516.09 Hz.", "hi": "f′ = 516.09 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 516.09 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 516.09 Hz।"]}}, "physics-mechanical-fluids_Q047": {"correctOption": 2, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 0.799 m/s².", "hi": "a_w = 0.799 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 0.799 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 0.799 m/s²।"]}}, "physics-mechanical-fluids_Q048": {"correctOption": 0, "explanation": {"en": "ΔZ/Z = 4(3.3%) + 2(3.0%) + 1(1.0%) = 20.2%.", "hi": "ΔZ/Z = 20.2%।"}, "steps": {"en": ["Sum weighted % errors: 4(3.3)+2(3.0)+1(1.0).", "Total = 20.2%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 20.2%।"]}}, "physics-mechanical-fluids_Q049": {"correctOption": 2, "explanation": {"en": "v_top = 19 cos75°, R = v_top²/g = 2.42 m.", "hi": "R = (u cos75°)²/g = 2.42 m।"}, "steps": {"en": ["At peak, v = 19 cos75°.", "R = v²/10 = 2.42 m."], "hi": ["शीर्ष पर v = 19 cos75°।", "R = 2.42 m।"]}}, "physics-mechanical-fluids_Q050": {"correctOption": 3, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 154.59 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 154.59 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 154.59 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 154.59 N।"]}}, "physics-mechanical-fluids_Q051": {"correctOption": 0, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 168.75 kg·m².", "hi": "I = 1.25 MR² = 168.75 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 168.75 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 168.75 kg·m²।"]}}, "physics-mechanical-fluids_Q052": {"correctOption": 2, "explanation": {"en": "η = (1 − 258/1189)×100% = 78.3%.", "hi": "η = (1 − 258/1189)×100% = 78.3%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 78.3%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 78.3%।"]}}, "physics-mechanical-fluids_Q053": {"correctOption": 0, "explanation": {"en": "Q = (1/R)√(L/C) = 12.96.", "hi": "Q = (1/R)√(L/C) = 12.96।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 12.96."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 12.96।"]}}, "physics-mechanical-fluids_Q054": {"correctOption": 3, "explanation": {"en": "f′ = f·v/(v − v_s) = 902.59 Hz.", "hi": "f′ = 902.59 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 902.59 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 902.59 Hz।"]}}, "physics-mechanical-fluids_Q055": {"correctOption": 1, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 0.611 m/s².", "hi": "a_w = 0.611 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 0.611 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 0.611 m/s²।"]}}, "physics-mechanical-fluids_Q056": {"correctOption": 0, "explanation": {"en": "ΔZ/Z = 2(0.5%) + 4(0.4%) + 4(2.5%) = 12.6%.", "hi": "ΔZ/Z = 12.6%।"}, "steps": {"en": ["Sum weighted % errors: 2(0.5)+4(0.4)+4(2.5).", "Total = 12.6%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 12.6%।"]}}, "physics-mechanical-fluids_Q057": {"correctOption": 1, "explanation": {"en": "v_top = 37 cos15°, R = v_top²/g = 127.73 m.", "hi": "R = (u cos15°)²/g = 127.73 m।"}, "steps": {"en": ["At peak, v = 37 cos15°.", "R = v²/10 = 127.73 m."], "hi": ["शीर्ष पर v = 37 cos15°।", "R = 127.73 m।"]}}, "physics-mechanical-fluids_Q058": {"correctOption": 2, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 197.41 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 197.41 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 197.41 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 197.41 N।"]}}, "physics-mechanical-fluids_Q059": {"correctOption": 2, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 911.25 kg·m².", "hi": "I = 1.25 MR² = 911.25 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 911.25 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 911.25 kg·m²।"]}}, "physics-mechanical-fluids_Q060": {"correctOption": 0, "explanation": {"en": "η = (1 − 390/915)×100% = 57.38%.", "hi": "η = (1 − 390/915)×100% = 57.38%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 57.38%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 57.38%।"]}}, "physics-mechanical-fluids_Q061": {"correctOption": 2, "explanation": {"en": "Q = (1/R)√(L/C) = 75.59.", "hi": "Q = (1/R)√(L/C) = 75.59।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 75.59."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 75.59।"]}}, "physics-mechanical-fluids_Q062": {"correctOption": 0, "explanation": {"en": "f′ = f·v/(v − v_s) = 340.0 Hz.", "hi": "f′ = 340.0 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 340.0 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 340.0 Hz।"]}}, "physics-mechanical-fluids_Q063": {"correctOption": 1, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 1.2 m/s².", "hi": "a_w = 1.2 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 1.2 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 1.2 m/s²।"]}}, "physics-mechanical-fluids_Q064": {"correctOption": 3, "explanation": {"en": "ΔZ/Z = 5(2.7%) + 2(1.2%) + 4(2.1%) = 24.3%.", "hi": "ΔZ/Z = 24.3%।"}, "steps": {"en": ["Sum weighted % errors: 5(2.7)+2(1.2)+4(2.1).", "Total = 24.3%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 24.3%।"]}}, "physics-mechanical-fluids_Q065": {"correctOption": 0, "explanation": {"en": "v_top = 41 cos15°, R = v_top²/g = 156.84 m.", "hi": "R = (u cos15°)²/g = 156.84 m।"}, "steps": {"en": ["At peak, v = 41 cos15°.", "R = v²/10 = 156.84 m."], "hi": ["शीर्ष पर v = 41 cos15°।", "R = 156.84 m।"]}}, "physics-mechanical-fluids_Q066": {"correctOption": 3, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 157.95 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 157.95 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 157.95 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 157.95 N।"]}}, "physics-mechanical-fluids_Q067": {"correctOption": 1, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 960.0 kg·m².", "hi": "I = 1.25 MR² = 960.0 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 960.0 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 960.0 kg·m²।"]}}, "physics-mechanical-fluids_Q068": {"correctOption": 1, "explanation": {"en": "η = (1 − 374/818)×100% = 54.28%.", "hi": "η = (1 − 374/818)×100% = 54.28%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 54.28%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 54.28%।"]}}, "physics-mechanical-fluids_Q069": {"correctOption": 1, "explanation": {"en": "Q = (1/R)√(L/C) = 400.0.", "hi": "Q = (1/R)√(L/C) = 400.0।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 400.0."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 400.0।"]}}, "physics-mechanical-fluids_Q070": {"correctOption": 3, "explanation": {"en": "f′ = f·v/(v − v_s) = 295.46 Hz.", "hi": "f′ = 295.46 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 295.46 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 295.46 Hz।"]}}, "physics-mechanical-fluids_Q071": {"correctOption": 2, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 2.0 m/s².", "hi": "a_w = 2.0 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 2.0 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 2.0 m/s²।"]}}, "physics-mechanical-fluids_Q072": {"correctOption": 2, "explanation": {"en": "ΔZ/Z = 5(1.9%) + 4(0.9%) + 4(3.0%) = 25.1%.", "hi": "ΔZ/Z = 25.1%।"}, "steps": {"en": ["Sum weighted % errors: 5(1.9)+4(0.9)+4(3.0).", "Total = 25.1%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 25.1%।"]}}, "physics-mechanical-fluids_Q073": {"correctOption": 2, "explanation": {"en": "v_top = 45 cos45°, R = v_top²/g = 101.25 m.", "hi": "R = (u cos45°)²/g = 101.25 m।"}, "steps": {"en": ["At peak, v = 45 cos45°.", "R = v²/10 = 101.25 m."], "hi": ["शीर्ष पर v = 45 cos45°।", "R = 101.25 m।"]}}, "physics-mechanical-fluids_Q074": {"correctOption": 0, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 37.95 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 37.95 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 37.95 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 37.95 N।"]}}, "physics-mechanical-fluids_Q075": {"correctOption": 1, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 360.0 kg·m².", "hi": "I = 1.25 MR² = 360.0 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 360.0 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 360.0 kg·m²।"]}}, "physics-mechanical-fluids_Q076": {"correctOption": 3, "explanation": {"en": "η = (1 − 212/1158)×100% = 81.69%.", "hi": "η = (1 − 212/1158)×100% = 81.69%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 81.69%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 81.69%।"]}}, "physics-mechanical-fluids_Q077": {"correctOption": 1, "explanation": {"en": "Q = (1/R)√(L/C) = 10.25.", "hi": "Q = (1/R)√(L/C) = 10.25।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 10.25."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 10.25।"]}}, "physics-mechanical-fluids_Q078": {"correctOption": 0, "explanation": {"en": "f′ = f·v/(v − v_s) = 838.41 Hz.", "hi": "f′ = 838.41 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 838.41 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 838.41 Hz।"]}}, "physics-mechanical-fluids_Q079": {"correctOption": 0, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 2.248 m/s².", "hi": "a_w = 2.248 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 2.248 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 2.248 m/s²।"]}}, "physics-mechanical-fluids_Q080": {"correctOption": 2, "explanation": {"en": "ΔZ/Z = 1(0.6%) + 1(0.4%) + 2(1.9%) = 4.8%.", "hi": "ΔZ/Z = 4.8%।"}, "steps": {"en": ["Sum weighted % errors: 1(0.6)+1(0.4)+2(1.9).", "Total = 4.8%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 4.8%।"]}}, "physics-mechanical-fluids_Q081": {"correctOption": 0, "explanation": {"en": "v_top = 14 cos45°, R = v_top²/g = 9.8 m.", "hi": "R = (u cos45°)²/g = 9.8 m।"}, "steps": {"en": ["At peak, v = 14 cos45°.", "R = v²/10 = 9.8 m."], "hi": ["शीर्ष पर v = 14 cos45°।", "R = 9.8 m।"]}}, "physics-mechanical-fluids_Q082": {"correctOption": 0, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 178.72 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 178.72 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 178.72 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 178.72 N।"]}}, "physics-mechanical-fluids_Q083": {"correctOption": 1, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 460.0 kg·m².", "hi": "I = 1.25 MR² = 460.0 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 460.0 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 460.0 kg·m²।"]}}, "physics-mechanical-fluids_Q084": {"correctOption": 3, "explanation": {"en": "η = (1 − 213/543)×100% = 60.77%.", "hi": "η = (1 − 213/543)×100% = 60.77%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 60.77%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 60.77%।"]}}, "physics-mechanical-fluids_Q085": {"correctOption": 2, "explanation": {"en": "Q = (1/R)√(L/C) = 41.59.", "hi": "Q = (1/R)√(L/C) = 41.59।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 41.59."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 41.59।"]}}, "physics-mechanical-fluids_Q086": {"correctOption": 1, "explanation": {"en": "f′ = f·v/(v − v_s) = 761.56 Hz.", "hi": "f′ = 761.56 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 761.56 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 761.56 Hz।"]}}, "physics-mechanical-fluids_Q087": {"correctOption": 1, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 1.25 m/s².", "hi": "a_w = 1.25 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 1.25 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 1.25 m/s²।"]}}, "physics-mechanical-fluids_Q088": {"correctOption": 2, "explanation": {"en": "ΔZ/Z = 2(1.0%) + 3(1.0%) + 4(1.6%) = 11.4%.", "hi": "ΔZ/Z = 11.4%।"}, "steps": {"en": ["Sum weighted % errors: 2(1.0)+3(1.0)+4(1.6).", "Total = 11.4%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 11.4%।"]}}, "physics-mechanical-fluids_Q089": {"correctOption": 0, "explanation": {"en": "v_top = 33 cos60°, R = v_top²/g = 27.23 m.", "hi": "R = (u cos60°)²/g = 27.23 m।"}, "steps": {"en": ["At peak, v = 33 cos60°.", "R = v²/10 = 27.23 m."], "hi": ["शीर्ष पर v = 33 cos60°।", "R = 27.23 m।"]}}, "physics-mechanical-fluids_Q090": {"correctOption": 1, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 206.25 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 206.25 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 206.25 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 206.25 N।"]}}, "physics-mechanical-fluids_Q091": {"correctOption": 1, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 607.5 kg·m².", "hi": "I = 1.25 MR² = 607.5 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 607.5 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 607.5 kg·m²।"]}}, "physics-mechanical-fluids_Q092": {"correctOption": 2, "explanation": {"en": "η = (1 − 382/459)×100% = 16.78%.", "hi": "η = (1 − 382/459)×100% = 16.78%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 16.78%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 16.78%।"]}}, "physics-mechanical-fluids_Q093": {"correctOption": 0, "explanation": {"en": "Q = (1/R)√(L/C) = 16.64.", "hi": "Q = (1/R)√(L/C) = 16.64।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 16.64."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 16.64।"]}}, "physics-mechanical-fluids_Q094": {"correctOption": 0, "explanation": {"en": "f′ = f·v/(v − v_s) = 954.66 Hz.", "hi": "f′ = 954.66 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 954.66 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 954.66 Hz।"]}}, "physics-mechanical-fluids_Q095": {"correctOption": 0, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 0.7 m/s².", "hi": "a_w = 0.7 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 0.7 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 0.7 m/s²।"]}}, "physics-mechanical-fluids_Q096": {"correctOption": 3, "explanation": {"en": "ΔZ/Z = 5(0.6%) + 5(1.9%) + 1(3.1%) = 15.6%.", "hi": "ΔZ/Z = 15.6%।"}, "steps": {"en": ["Sum weighted % errors: 5(0.6)+5(1.9)+1(3.1).", "Total = 15.6%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 15.6%।"]}}, "physics-mechanical-fluids_Q097": {"correctOption": 0, "explanation": {"en": "v_top = 33 cos30°, R = v_top²/g = 81.67 m.", "hi": "R = (u cos30°)²/g = 81.67 m।"}, "steps": {"en": ["At peak, v = 33 cos30°.", "R = v²/10 = 81.67 m."], "hi": ["शीर्ष पर v = 33 cos30°।", "R = 81.67 m।"]}}, "physics-mechanical-fluids_Q098": {"correctOption": 0, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 208.73 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 208.73 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 208.73 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 208.73 N।"]}}, "physics-mechanical-fluids_Q099": {"correctOption": 2, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 781.25 kg·m².", "hi": "I = 1.25 MR² = 781.25 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 781.25 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 781.25 kg·m²।"]}}, "physics-mechanical-fluids_Q100": {"correctOption": 1, "explanation": {"en": "η = (1 − 348/536)×100% = 35.07%.", "hi": "η = (1 − 348/536)×100% = 35.07%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 35.07%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 35.07%।"]}}, "physics-mechanical-fluids_Q101": {"correctOption": 3, "explanation": {"en": "Q = (1/R)√(L/C) = 20.5.", "hi": "Q = (1/R)√(L/C) = 20.5।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 20.5."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 20.5।"]}}, "physics-mechanical-fluids_Q102": {"correctOption": 1, "explanation": {"en": "f′ = f·v/(v − v_s) = 894.11 Hz.", "hi": "f′ = 894.11 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 894.11 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 894.11 Hz।"]}}, "physics-mechanical-fluids_Q103": {"correctOption": 1, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 0.304 m/s².", "hi": "a_w = 0.304 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 0.304 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 0.304 m/s²।"]}}, "physics-mechanical-fluids_Q104": {"correctOption": 2, "explanation": {"en": "ΔZ/Z = 1(3.2%) + 2(0.9%) + 1(1.9%) = 6.9%.", "hi": "ΔZ/Z = 6.9%।"}, "steps": {"en": ["Sum weighted % errors: 1(3.2)+2(0.9)+1(1.9).", "Total = 6.9%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 6.9%।"]}}, "physics-mechanical-fluids_Q105": {"correctOption": 2, "explanation": {"en": "v_top = 47 cos75°, R = v_top²/g = 14.8 m.", "hi": "R = (u cos75°)²/g = 14.8 m।"}, "steps": {"en": ["At peak, v = 47 cos75°.", "R = v²/10 = 14.8 m."], "hi": ["शीर्ष पर v = 47 cos75°।", "R = 14.8 m।"]}}, "physics-mechanical-fluids_Q106": {"correctOption": 2, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 195.12 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 195.12 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 195.12 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 195.12 N।"]}}, "physics-mechanical-fluids_Q107": {"correctOption": 3, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 3.75 kg·m².", "hi": "I = 1.25 MR² = 3.75 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 3.75 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 3.75 kg·m²।"]}}, "physics-mechanical-fluids_Q108": {"correctOption": 3, "explanation": {"en": "η = (1 − 386/451)×100% = 14.41%.", "hi": "η = (1 − 386/451)×100% = 14.41%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 14.41%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 14.41%।"]}}, "physics-mechanical-fluids_Q109": {"correctOption": 3, "explanation": {"en": "Q = (1/R)√(L/C) = 2.56.", "hi": "Q = (1/R)√(L/C) = 2.56।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 2.56."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 2.56।"]}}, "physics-mechanical-fluids_Q110": {"correctOption": 0, "explanation": {"en": "f′ = f·v/(v − v_s) = 780.29 Hz.", "hi": "f′ = 780.29 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 780.29 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 780.29 Hz।"]}}, "physics-mechanical-fluids_Q111": {"correctOption": 3, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 1.822 m/s².", "hi": "a_w = 1.822 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 1.822 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 1.822 m/s²।"]}}, "physics-mechanical-fluids_Q112": {"correctOption": 1, "explanation": {"en": "ΔZ/Z = 2(2.7%) + 2(3.1%) + 2(2.0%) = 15.6%.", "hi": "ΔZ/Z = 15.6%।"}, "steps": {"en": ["Sum weighted % errors: 2(2.7)+2(3.1)+2(2.0).", "Total = 15.6%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 15.6%।"]}}, "physics-mechanical-fluids_Q113": {"correctOption": 0, "explanation": {"en": "v_top = 41 cos53°, R = v_top²/g = 60.88 m.", "hi": "R = (u cos53°)²/g = 60.88 m।"}, "steps": {"en": ["At peak, v = 41 cos53°.", "R = v²/10 = 60.88 m."], "hi": ["शीर्ष पर v = 41 cos53°।", "R = 60.88 m।"]}}, "physics-mechanical-fluids_Q114": {"correctOption": 3, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 190.91 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 190.91 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 190.91 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 190.91 N।"]}}, "physics-mechanical-fluids_Q115": {"correctOption": 2, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 100.0 kg·m².", "hi": "I = 1.25 MR² = 100.0 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 100.0 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 100.0 kg·m²।"]}}, "physics-mechanical-fluids_Q116": {"correctOption": 1, "explanation": {"en": "η = (1 − 304/1114)×100% = 72.71%.", "hi": "η = (1 − 304/1114)×100% = 72.71%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 72.71%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 72.71%।"]}}, "physics-mechanical-fluids_Q117": {"correctOption": 3, "explanation": {"en": "Q = (1/R)√(L/C) = 19.88.", "hi": "Q = (1/R)√(L/C) = 19.88।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 19.88."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 19.88।"]}}, "physics-mechanical-fluids_Q118": {"correctOption": 3, "explanation": {"en": "f′ = f·v/(v − v_s) = 315.07 Hz.", "hi": "f′ = 315.07 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 315.07 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 315.07 Hz।"]}}, "physics-mechanical-fluids_Q119": {"correctOption": 1, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 5.0 m/s².", "hi": "a_w = 5.0 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 5.0 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 5.0 m/s²।"]}}, "physics-mechanical-fluids_Q120": {"correctOption": 3, "explanation": {"en": "ΔZ/Z = 2(0.4%) + 1(0.8%) + 4(0.3%) = 2.8%.", "hi": "ΔZ/Z = 2.8%।"}, "steps": {"en": ["Sum weighted % errors: 2(0.4)+1(0.8)+4(0.3).", "Total = 2.8%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 2.8%।"]}}, "physics-mechanical-fluids_Q121": {"correctOption": 2, "explanation": {"en": "v_top = 15 cos60°, R = v_top²/g = 5.63 m.", "hi": "R = (u cos60°)²/g = 5.63 m।"}, "steps": {"en": ["At peak, v = 15 cos60°.", "R = v²/10 = 5.63 m."], "hi": ["शीर्ष पर v = 15 cos60°।", "R = 5.63 m।"]}}, "physics-mechanical-fluids_Q122": {"correctOption": 0, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 131.03 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 131.03 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 131.03 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 131.03 N।"]}}, "physics-mechanical-fluids_Q123": {"correctOption": 0, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 2722.5 kg·m².", "hi": "I = 1.25 MR² = 2722.5 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 2722.5 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 2722.5 kg·m²।"]}}, "physics-mechanical-fluids_Q124": {"correctOption": 3, "explanation": {"en": "η = (1 − 332/604)×100% = 45.03%.", "hi": "η = (1 − 332/604)×100% = 45.03%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 45.03%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 45.03%।"]}}, "physics-mechanical-fluids_Q125": {"correctOption": 0, "explanation": {"en": "Q = (1/R)√(L/C) = 21.37.", "hi": "Q = (1/R)√(L/C) = 21.37।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 21.37."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 21.37।"]}}, "physics-mechanical-fluids_Q126": {"correctOption": 2, "explanation": {"en": "f′ = f·v/(v − v_s) = 714.54 Hz.", "hi": "f′ = 714.54 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 714.54 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 714.54 Hz।"]}}, "physics-mechanical-fluids_Q127": {"correctOption": 3, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 0.525 m/s².", "hi": "a_w = 0.525 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 0.525 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 0.525 m/s²।"]}}, "physics-mechanical-fluids_Q128": {"correctOption": 3, "explanation": {"en": "ΔZ/Z = 6(1.7%) + 2(3.1%) + 3(1.9%) = 22.1%.", "hi": "ΔZ/Z = 22.1%।"}, "steps": {"en": ["Sum weighted % errors: 6(1.7)+2(3.1)+3(1.9).", "Total = 22.1%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 22.1%।"]}}, "physics-mechanical-fluids_Q129": {"correctOption": 3, "explanation": {"en": "v_top = 23 cos60°, R = v_top²/g = 13.23 m.", "hi": "R = (u cos60°)²/g = 13.23 m।"}, "steps": {"en": ["At peak, v = 23 cos60°.", "R = v²/10 = 13.23 m."], "hi": ["शीर्ष पर v = 23 cos60°।", "R = 13.23 m।"]}}, "physics-mechanical-fluids_Q130": {"correctOption": 2, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 240.0 kg·m².", "hi": "I = 1.25 MR² = 240.0 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 240.0 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 240.0 kg·m²।"]}}, "physics-mechanical-fluids_Q131": {"correctOption": 1, "explanation": {"en": "η = (1 − 354/837)×100% = 57.71%.", "hi": "η = (1 − 354/837)×100% = 57.71%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 57.71%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 57.71%।"]}}, "physics-mechanical-fluids_Q132": {"correctOption": 2, "explanation": {"en": "Q = (1/R)√(L/C) = 23.01.", "hi": "Q = (1/R)√(L/C) = 23.01।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 23.01."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 23.01।"]}}, "physics-mechanical-fluids_Q133": {"correctOption": 1, "explanation": {"en": "f′ = f·v/(v − v_s) = 848.76 Hz.", "hi": "f′ = 848.76 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 848.76 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 848.76 Hz।"]}}, "physics-mechanical-fluids_Q134": {"correctOption": 3, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 1.822 m/s².", "hi": "a_w = 1.822 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 1.822 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 1.822 m/s²।"]}}, "physics-mechanical-fluids_Q135": {"correctOption": 2, "explanation": {"en": "ΔZ/Z = 5(0.7%) + 2(0.8%) + 1(3.1%) = 8.2%.", "hi": "ΔZ/Z = 8.2%।"}, "steps": {"en": ["Sum weighted % errors: 5(0.7)+2(0.8)+1(3.1).", "Total = 8.2%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 8.2%।"]}}, "physics-mechanical-fluids_Q136": {"correctOption": 0, "explanation": {"en": "v_top = 65 cos37°, R = v_top²/g = 269.48 m.", "hi": "R = (u cos37°)²/g = 269.48 m।"}, "steps": {"en": ["At peak, v = 65 cos37°.", "R = v²/10 = 269.48 m."], "hi": ["शीर्ष पर v = 65 cos37°।", "R = 269.48 m।"]}}, "physics-mechanical-fluids_Q137": {"correctOption": 0, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 117.33 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 117.33 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 117.33 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 117.33 N।"]}}, "physics-mechanical-fluids_Q138": {"correctOption": 3, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 990.0 kg·m².", "hi": "I = 1.25 MR² = 990.0 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 990.0 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 990.0 kg·m²।"]}}, "physics-mechanical-fluids_Q139": {"correctOption": 0, "explanation": {"en": "η = (1 − 305/707)×100% = 56.86%.", "hi": "η = (1 − 305/707)×100% = 56.86%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 56.86%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 56.86%।"]}}, "physics-mechanical-fluids_Q140": {"correctOption": 1, "explanation": {"en": "Q = (1/R)√(L/C) = 16.55.", "hi": "Q = (1/R)√(L/C) = 16.55।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 16.55."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 16.55।"]}}, "physics-mechanical-fluids_Q141": {"correctOption": 2, "explanation": {"en": "f′ = f·v/(v − v_s) = 541.35 Hz.", "hi": "f′ = 541.35 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 541.35 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 541.35 Hz।"]}}, "physics-mechanical-fluids_Q142": {"correctOption": 1, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 1.083 m/s².", "hi": "a_w = 1.083 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 1.083 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 1.083 m/s²।"]}}, "physics-mechanical-fluids_Q143": {"correctOption": 1, "explanation": {"en": "ΔZ/Z = 3(2.6%) + 1(1.3%) + 3(2.3%) = 16.0%.", "hi": "ΔZ/Z = 16.0%।"}, "steps": {"en": ["Sum weighted % errors: 3(2.6)+1(1.3)+3(2.3).", "Total = 16.0%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 16.0%।"]}}, "physics-mechanical-fluids_Q144": {"correctOption": 0, "explanation": {"en": "v_top = 31 cos45°, R = v_top²/g = 48.05 m.", "hi": "R = (u cos45°)²/g = 48.05 m।"}, "steps": {"en": ["At peak, v = 31 cos45°.", "R = v²/10 = 48.05 m."], "hi": ["शीर्ष पर v = 31 cos45°।", "R = 48.05 m।"]}}, "physics-mechanical-fluids_Q145": {"correctOption": 2, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 37.04 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 37.04 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 37.04 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 37.04 N।"]}}, "physics-mechanical-fluids_Q146": {"correctOption": 0, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 21.25 kg·m².", "hi": "I = 1.25 MR² = 21.25 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 21.25 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 21.25 kg·m²।"]}}, "physics-mechanical-fluids_Q147": {"correctOption": 3, "explanation": {"en": "η = (1 − 389/642)×100% = 39.41%.", "hi": "η = (1 − 389/642)×100% = 39.41%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 39.41%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 39.41%।"]}}, "physics-mechanical-fluids_Q148": {"correctOption": 3, "explanation": {"en": "Q = (1/R)√(L/C) = 9.07.", "hi": "Q = (1/R)√(L/C) = 9.07।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 9.07."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 9.07।"]}}, "physics-mechanical-fluids_Q149": {"correctOption": 1, "explanation": {"en": "f′ = f·v/(v − v_s) = 404.44 Hz.", "hi": "f′ = 404.44 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 404.44 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 404.44 Hz।"]}}, "physics-mechanical-fluids_Q150": {"correctOption": 3, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 0.464 m/s².", "hi": "a_w = 0.464 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 0.464 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 0.464 m/s²।"]}}, "physics-mechanical-fluids_Q151": {"correctOption": 2, "explanation": {"en": "ΔZ/Z = 3(1.9%) + 4(0.4%) + 2(0.6%) = 8.5%.", "hi": "ΔZ/Z = 8.5%।"}, "steps": {"en": ["Sum weighted % errors: 3(1.9)+4(0.4)+2(0.6).", "Total = 8.5%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 8.5%।"]}}, "physics-mechanical-fluids_Q152": {"correctOption": 3, "explanation": {"en": "v_top = 20 cos53°, R = v_top²/g = 14.49 m.", "hi": "R = (u cos53°)²/g = 14.49 m।"}, "steps": {"en": ["At peak, v = 20 cos53°.", "R = v²/10 = 14.49 m."], "hi": ["शीर्ष पर v = 20 cos53°।", "R = 14.49 m।"]}}, "physics-mechanical-fluids_Q153": {"correctOption": 1, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 236.79 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 236.79 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 236.79 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 236.79 N।"]}}, "physics-mechanical-fluids_Q154": {"correctOption": 0, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 140.0 kg·m².", "hi": "I = 1.25 MR² = 140.0 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 140.0 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 140.0 kg·m²।"]}}, "physics-mechanical-fluids_Q155": {"correctOption": 0, "explanation": {"en": "η = (1 − 216/682)×100% = 68.33%.", "hi": "η = (1 − 216/682)×100% = 68.33%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 68.33%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 68.33%।"]}}, "physics-mechanical-fluids_Q156": {"correctOption": 0, "explanation": {"en": "Q = (1/R)√(L/C) = 14.43.", "hi": "Q = (1/R)√(L/C) = 14.43।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 14.43."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 14.43।"]}}, "physics-mechanical-fluids_Q157": {"correctOption": 2, "explanation": {"en": "f′ = f·v/(v − v_s) = 734.07 Hz.", "hi": "f′ = 734.07 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 734.07 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 734.07 Hz।"]}}, "physics-mechanical-fluids_Q158": {"correctOption": 0, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 1.485 m/s².", "hi": "a_w = 1.485 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 1.485 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 1.485 m/s²।"]}}, "physics-mechanical-fluids_Q159": {"correctOption": 2, "explanation": {"en": "ΔZ/Z = 4(3.3%) + 3(2.8%) + 2(0.4%) = 22.4%.", "hi": "ΔZ/Z = 22.4%।"}, "steps": {"en": ["Sum weighted % errors: 4(3.3)+3(2.8)+2(0.4).", "Total = 22.4%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 22.4%।"]}}, "physics-mechanical-fluids_Q160": {"correctOption": 3, "explanation": {"en": "v_top = 49 cos53°, R = v_top²/g = 86.96 m.", "hi": "R = (u cos53°)²/g = 86.96 m।"}, "steps": {"en": ["At peak, v = 49 cos53°.", "R = v²/10 = 86.96 m."], "hi": ["शीर्ष पर v = 49 cos53°।", "R = 86.96 m।"]}}, "physics-mechanical-fluids_Q161": {"correctOption": 0, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 204.26 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 204.26 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 204.26 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 204.26 N।"]}}, "physics-mechanical-fluids_Q162": {"correctOption": 0, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 1680.0 kg·m².", "hi": "I = 1.25 MR² = 1680.0 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 1680.0 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 1680.0 kg·m²।"]}}, "physics-mechanical-fluids_Q163": {"correctOption": 2, "explanation": {"en": "η = (1 − 267/798)×100% = 66.54%.", "hi": "η = (1 − 267/798)×100% = 66.54%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 66.54%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 66.54%।"]}}, "physics-mechanical-fluids_Q164": {"correctOption": 3, "explanation": {"en": "Q = (1/R)√(L/C) = 20.2.", "hi": "Q = (1/R)√(L/C) = 20.2।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 20.2."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 20.2।"]}}, "physics-mechanical-fluids_Q165": {"correctOption": 1, "explanation": {"en": "f′ = f·v/(v − v_s) = 510.53 Hz.", "hi": "f′ = 510.53 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 510.53 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 510.53 Hz।"]}}, "physics-mechanical-fluids_Q166": {"correctOption": 2, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 1.925 m/s².", "hi": "a_w = 1.925 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 1.925 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 1.925 m/s²।"]}}, "physics-mechanical-fluids_Q167": {"correctOption": 2, "explanation": {"en": "ΔZ/Z = 4(3.3%) + 1(1.6%) + 2(2.3%) = 19.4%.", "hi": "ΔZ/Z = 19.4%।"}, "steps": {"en": ["Sum weighted % errors: 4(3.3)+1(1.6)+2(2.3).", "Total = 19.4%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 19.4%।"]}}, "physics-mechanical-fluids_Q168": {"correctOption": 3, "explanation": {"en": "v_top = 32 cos37°, R = v_top²/g = 65.31 m.", "hi": "R = (u cos37°)²/g = 65.31 m।"}, "steps": {"en": ["At peak, v = 32 cos37°.", "R = v²/10 = 65.31 m."], "hi": ["शीर्ष पर v = 32 cos37°।", "R = 65.31 m।"]}}, "physics-mechanical-fluids_Q169": {"correctOption": 3, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 104.68 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 104.68 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 104.68 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 104.68 N।"]}}, "physics-mechanical-fluids_Q170": {"correctOption": 2, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 1800.0 kg·m².", "hi": "I = 1.25 MR² = 1800.0 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 1800.0 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 1800.0 kg·m²।"]}}, "physics-mechanical-fluids_Q171": {"correctOption": 0, "explanation": {"en": "η = (1 − 326/864)×100% = 62.27%.", "hi": "η = (1 − 326/864)×100% = 62.27%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 62.27%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 62.27%।"]}}, "physics-mechanical-fluids_Q172": {"correctOption": 1, "explanation": {"en": "Q = (1/R)√(L/C) = 25.25.", "hi": "Q = (1/R)√(L/C) = 25.25।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 25.25."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 25.25।"]}}, "physics-mechanical-fluids_Q173": {"correctOption": 1, "explanation": {"en": "f′ = f·v/(v − v_s) = 606.55 Hz.", "hi": "f′ = 606.55 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 606.55 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 606.55 Hz।"]}}, "physics-mechanical-fluids_Q174": {"correctOption": 1, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 1.575 m/s².", "hi": "a_w = 1.575 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 1.575 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 1.575 m/s²।"]}}, "physics-mechanical-fluids_Q175": {"correctOption": 1, "explanation": {"en": "ΔZ/Z = 3(3.0%) + 4(1.0%) + 3(2.9%) = 21.7%.", "hi": "ΔZ/Z = 21.7%।"}, "steps": {"en": ["Sum weighted % errors: 3(3.0)+4(1.0)+3(2.9).", "Total = 21.7%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 21.7%।"]}}, "physics-mechanical-fluids_Q176": {"correctOption": 2, "explanation": {"en": "v_top = 63 cos15°, R = v_top²/g = 370.31 m.", "hi": "R = (u cos15°)²/g = 370.31 m।"}, "steps": {"en": ["At peak, v = 63 cos15°.", "R = v²/10 = 370.31 m."], "hi": ["शीर्ष पर v = 63 cos15°।", "R = 370.31 m।"]}}, "physics-mechanical-fluids_Q177": {"correctOption": 1, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 54.19 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 54.19 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 54.19 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 54.19 N।"]}}, "physics-mechanical-fluids_Q178": {"correctOption": 3, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 225.0 kg·m².", "hi": "I = 1.25 MR² = 225.0 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 225.0 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 225.0 kg·m²।"]}}, "physics-mechanical-fluids_Q179": {"correctOption": 3, "explanation": {"en": "η = (1 − 247/1128)×100% = 78.1%.", "hi": "η = (1 − 247/1128)×100% = 78.1%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 78.1%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 78.1%।"]}}, "physics-mechanical-fluids_Q180": {"correctOption": 2, "explanation": {"en": "Q = (1/R)√(L/C) = 16.65.", "hi": "Q = (1/R)√(L/C) = 16.65।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 16.65."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 16.65।"]}}, "physics-mechanical-fluids_Q181": {"correctOption": 2, "explanation": {"en": "f′ = f·v/(v − v_s) = 564.82 Hz.", "hi": "f′ = 564.82 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 564.82 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 564.82 Hz।"]}}, "physics-mechanical-fluids_Q182": {"correctOption": 1, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 0.968 m/s².", "hi": "a_w = 0.968 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 0.968 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 0.968 m/s²।"]}}, "physics-mechanical-fluids_Q183": {"correctOption": 2, "explanation": {"en": "ΔZ/Z = 6(3.2%) + 4(1.1%) + 2(1.8%) = 27.2%.", "hi": "ΔZ/Z = 27.2%।"}, "steps": {"en": ["Sum weighted % errors: 6(3.2)+4(1.1)+2(1.8).", "Total = 27.2%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 27.2%।"]}}, "physics-mechanical-fluids_Q184": {"correctOption": 1, "explanation": {"en": "v_top = 34 cos60°, R = v_top²/g = 28.9 m.", "hi": "R = (u cos60°)²/g = 28.9 m।"}, "steps": {"en": ["At peak, v = 34 cos60°.", "R = v²/10 = 28.9 m."], "hi": ["शीर्ष पर v = 34 cos60°।", "R = 28.9 m।"]}}, "physics-mechanical-fluids_Q185": {"correctOption": 2, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 1625.0 kg·m².", "hi": "I = 1.25 MR² = 1625.0 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 1625.0 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 1625.0 kg·m²।"]}}, "physics-mechanical-fluids_Q186": {"correctOption": 3, "explanation": {"en": "η = (1 − 360/655)×100% = 45.04%.", "hi": "η = (1 − 360/655)×100% = 45.04%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 45.04%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 45.04%।"]}}, "physics-mechanical-fluids_Q187": {"correctOption": 3, "explanation": {"en": "Q = (1/R)√(L/C) = 222.22.", "hi": "Q = (1/R)√(L/C) = 222.22।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 222.22."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 222.22।"]}}, "physics-mechanical-fluids_Q188": {"correctOption": 1, "explanation": {"en": "f′ = f·v/(v − v_s) = 801.58 Hz.", "hi": "f′ = 801.58 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 801.58 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 801.58 Hz।"]}}, "physics-mechanical-fluids_Q189": {"correctOption": 2, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 2.035 m/s².", "hi": "a_w = 2.035 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 2.035 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 2.035 m/s²।"]}}, "physics-mechanical-fluids_Q190": {"correctOption": 3, "explanation": {"en": "ΔZ/Z = 6(0.3%) + 4(1.1%) + 2(2.1%) = 10.4%.", "hi": "ΔZ/Z = 10.4%।"}, "steps": {"en": ["Sum weighted % errors: 6(0.3)+4(1.1)+2(2.1).", "Total = 10.4%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 10.4%।"]}}, "physics-mechanical-fluids_Q191": {"correctOption": 0, "explanation": {"en": "v_top = 56 cos53°, R = v_top²/g = 113.58 m.", "hi": "R = (u cos53°)²/g = 113.58 m।"}, "steps": {"en": ["At peak, v = 56 cos53°.", "R = v²/10 = 113.58 m."], "hi": ["शीर्ष पर v = 56 cos53°।", "R = 113.58 m।"]}}, "physics-mechanical-fluids_Q192": {"correctOption": 3, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 1200.0 kg·m².", "hi": "I = 1.25 MR² = 1200.0 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 1200.0 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 1200.0 kg·m²।"]}}, "physics-mechanical-fluids_Q193": {"correctOption": 0, "explanation": {"en": "η = (1 − 244/924)×100% = 73.59%.", "hi": "η = (1 − 244/924)×100% = 73.59%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 73.59%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 73.59%।"]}}, "physics-mechanical-fluids_Q194": {"correctOption": 1, "explanation": {"en": "Q = (1/R)√(L/C) = 23.09.", "hi": "Q = (1/R)√(L/C) = 23.09।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 23.09."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 23.09।"]}}, "physics-mechanical-fluids_Q195": {"correctOption": 1, "explanation": {"en": "f′ = f·v/(v − v_s) = 853.64 Hz.", "hi": "f′ = 853.64 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 853.64 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 853.64 Hz।"]}}, "physics-mechanical-fluids_Q196": {"correctOption": 2, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 1.321 m/s².", "hi": "a_w = 1.321 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 1.321 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 1.321 m/s²।"]}}, "physics-mechanical-fluids_Q197": {"correctOption": 0, "explanation": {"en": "ΔZ/Z = 6(1.3%) + 5(0.4%) + 3(2.5%) = 17.3%.", "hi": "ΔZ/Z = 17.3%।"}, "steps": {"en": ["Sum weighted % errors: 6(1.3)+5(0.4)+3(2.5).", "Total = 17.3%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 17.3%।"]}}, "physics-mechanical-fluids_Q198": {"correctOption": 1, "explanation": {"en": "v_top = 32 cos60°, R = v_top²/g = 25.6 m.", "hi": "R = (u cos60°)²/g = 25.6 m।"}, "steps": {"en": ["At peak, v = 32 cos60°.", "R = v²/10 = 25.6 m."], "hi": ["शीर्ष पर v = 32 cos60°।", "R = 25.6 m।"]}}, "physics-mechanical-fluids_Q199": {"correctOption": 2, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 184.39 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 184.39 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 184.39 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 184.39 N।"]}}, "physics-mechanical-fluids_Q200": {"correctOption": 1, "explanation": {"en": "η = (1 − 262/566)×100% = 53.71%.", "hi": "η = (1 − 262/566)×100% = 53.71%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 53.71%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 53.71%।"]}}, "physics-mechanical-fluids_Q201": {"correctOption": 1, "explanation": {"en": "Q = (1/R)√(L/C) = 17.68.", "hi": "Q = (1/R)√(L/C) = 17.68।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 17.68."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 17.68।"]}}, "physics-mechanical-fluids_Q202": {"correctOption": 1, "explanation": {"en": "f′ = f·v/(v − v_s) = 416.89 Hz.", "hi": "f′ = 416.89 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 416.89 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 416.89 Hz।"]}}, "physics-mechanical-fluids_Q203": {"correctOption": 1, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 1.155 m/s².", "hi": "a_w = 1.155 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 1.155 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 1.155 m/s²।"]}}, "physics-mechanical-fluids_Q204": {"correctOption": 1, "explanation": {"en": "ΔZ/Z = 6(1.9%) + 2(1.1%) + 3(1.2%) = 17.2%.", "hi": "ΔZ/Z = 17.2%।"}, "steps": {"en": ["Sum weighted % errors: 6(1.9)+2(1.1)+3(1.2).", "Total = 17.2%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 17.2%।"]}}, "physics-mechanical-fluids_Q205": {"correctOption": 0, "explanation": {"en": "v_top = 30 cos37°, R = v_top²/g = 57.4 m.", "hi": "R = (u cos37°)²/g = 57.4 m।"}, "steps": {"en": ["At peak, v = 30 cos37°.", "R = v²/10 = 57.4 m."], "hi": ["शीर्ष पर v = 30 cos37°।", "R = 57.4 m।"]}}, "physics-mechanical-fluids_Q206": {"correctOption": 0, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 101.25 kg·m².", "hi": "I = 1.25 MR² = 101.25 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 101.25 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 101.25 kg·m²।"]}}, "physics-mechanical-fluids_Q207": {"correctOption": 3, "explanation": {"en": "η = (1 − 388/636)×100% = 38.99%.", "hi": "η = (1 − 388/636)×100% = 38.99%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 38.99%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 38.99%।"]}}, "physics-mechanical-fluids_Q208": {"correctOption": 2, "explanation": {"en": "Q = (1/R)√(L/C) = 23.73.", "hi": "Q = (1/R)√(L/C) = 23.73।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 23.73."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 23.73।"]}}, "physics-mechanical-fluids_Q209": {"correctOption": 1, "explanation": {"en": "f′ = f·v/(v − v_s) = 684.18 Hz.", "hi": "f′ = 684.18 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 684.18 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 684.18 Hz।"]}}, "physics-mechanical-fluids_Q210": {"correctOption": 2, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 0.422 m/s².", "hi": "a_w = 0.422 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 0.422 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 0.422 m/s²।"]}}, "physics-mechanical-fluids_Q211": {"correctOption": 1, "explanation": {"en": "ΔZ/Z = 3(2.5%) + 2(0.6%) + 1(1.0%) = 9.7%.", "hi": "ΔZ/Z = 9.7%।"}, "steps": {"en": ["Sum weighted % errors: 3(2.5)+2(0.6)+1(1.0).", "Total = 9.7%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 9.7%।"]}}, "physics-mechanical-fluids_Q212": {"correctOption": 0, "explanation": {"en": "v_top = 12 cos15°, R = v_top²/g = 13.44 m.", "hi": "R = (u cos15°)²/g = 13.44 m।"}, "steps": {"en": ["At peak, v = 12 cos15°.", "R = v²/10 = 13.44 m."], "hi": ["शीर्ष पर v = 12 cos15°।", "R = 13.44 m।"]}}, "physics-mechanical-fluids_Q213": {"correctOption": 0, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 97.5 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 97.5 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 97.5 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 97.5 N।"]}}, "physics-mechanical-fluids_Q214": {"correctOption": 2, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 2750.0 kg·m².", "hi": "I = 1.25 MR² = 2750.0 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 2750.0 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 2750.0 kg·m²।"]}}, "physics-mechanical-fluids_Q215": {"correctOption": 0, "explanation": {"en": "η = (1 − 338/570)×100% = 40.7%.", "hi": "η = (1 − 338/570)×100% = 40.7%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 40.7%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 40.7%।"]}}, "physics-mechanical-fluids_Q216": {"correctOption": 1, "explanation": {"en": "Q = (1/R)√(L/C) = 10.47.", "hi": "Q = (1/R)√(L/C) = 10.47।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 10.47."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 10.47।"]}}, "physics-mechanical-fluids_Q217": {"correctOption": 3, "explanation": {"en": "f′ = f·v/(v − v_s) = 945.73 Hz.", "hi": "f′ = 945.73 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 945.73 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 945.73 Hz।"]}}, "physics-mechanical-fluids_Q218": {"correctOption": 1, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 1.765 m/s².", "hi": "a_w = 1.765 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 1.765 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 1.765 m/s²।"]}}, "physics-mechanical-fluids_Q219": {"correctOption": 0, "explanation": {"en": "ΔZ/Z = 2(1.6%) + 5(1.9%) + 2(2.0%) = 16.7%.", "hi": "ΔZ/Z = 16.7%।"}, "steps": {"en": ["Sum weighted % errors: 2(1.6)+5(1.9)+2(2.0).", "Total = 16.7%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 16.7%।"]}}, "physics-mechanical-fluids_Q220": {"correctOption": 0, "explanation": {"en": "v_top = 51 cos53°, R = v_top²/g = 94.2 m.", "hi": "R = (u cos53°)²/g = 94.2 m।"}, "steps": {"en": ["At peak, v = 51 cos53°.", "R = v²/10 = 94.2 m."], "hi": ["शीर्ष पर v = 51 cos53°।", "R = 94.2 m।"]}}, "physics-mechanical-fluids_Q221": {"correctOption": 0, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 900.0 kg·m².", "hi": "I = 1.25 MR² = 900.0 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 900.0 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 900.0 kg·m²।"]}}, "physics-mechanical-fluids_Q222": {"correctOption": 0, "explanation": {"en": "η = (1 − 263/1047)×100% = 74.88%.", "hi": "η = (1 − 263/1047)×100% = 74.88%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 74.88%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 74.88%।"]}}, "physics-mechanical-fluids_Q223": {"correctOption": 2, "explanation": {"en": "Q = (1/R)√(L/C) = 22.49.", "hi": "Q = (1/R)√(L/C) = 22.49।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 22.49."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 22.49।"]}}, "physics-mechanical-fluids_Q224": {"correctOption": 3, "explanation": {"en": "f′ = f·v/(v − v_s) = 780.48 Hz.", "hi": "f′ = 780.48 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 780.48 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 780.48 Hz।"]}}, "physics-mechanical-fluids_Q225": {"correctOption": 1, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 2.035 m/s².", "hi": "a_w = 2.035 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 2.035 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 2.035 m/s²।"]}}, "physics-mechanical-fluids_Q226": {"correctOption": 3, "explanation": {"en": "ΔZ/Z = 4(0.4%) + 1(0.4%) + 2(2.8%) = 7.6%.", "hi": "ΔZ/Z = 7.6%।"}, "steps": {"en": ["Sum weighted % errors: 4(0.4)+1(0.4)+2(2.8).", "Total = 7.6%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 7.6%।"]}}, "physics-mechanical-fluids_Q227": {"correctOption": 0, "explanation": {"en": "v_top = 33 cos15°, R = v_top²/g = 101.61 m.", "hi": "R = (u cos15°)²/g = 101.61 m।"}, "steps": {"en": ["At peak, v = 33 cos15°.", "R = v²/10 = 101.61 m."], "hi": ["शीर्ष पर v = 33 cos15°।", "R = 101.61 m।"]}}, "physics-mechanical-fluids_Q228": {"correctOption": 2, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 180.0 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 180.0 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 180.0 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 180.0 N।"]}}, "physics-mechanical-fluids_Q229": {"correctOption": 1, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 25.0 kg·m².", "hi": "I = 1.25 MR² = 25.0 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 25.0 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 25.0 kg·m²।"]}}, "physics-mechanical-fluids_Q230": {"correctOption": 2, "explanation": {"en": "η = (1 − 294/510)×100% = 42.35%.", "hi": "η = (1 − 294/510)×100% = 42.35%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 42.35%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 42.35%।"]}}, "physics-mechanical-fluids_Q231": {"correctOption": 3, "explanation": {"en": "Q = (1/R)√(L/C) = 22.21.", "hi": "Q = (1/R)√(L/C) = 22.21।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 22.21."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 22.21।"]}}, "physics-mechanical-fluids_Q232": {"correctOption": 1, "explanation": {"en": "f′ = f·v/(v − v_s) = 393.57 Hz.", "hi": "f′ = 393.57 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 393.57 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 393.57 Hz।"]}}, "physics-mechanical-fluids_Q233": {"correctOption": 2, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 0.753 m/s².", "hi": "a_w = 0.753 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 0.753 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 0.753 m/s²।"]}}, "physics-mechanical-fluids_Q234": {"correctOption": 1, "explanation": {"en": "ΔZ/Z = 1(2.8%) + 2(2.2%) + 2(1.8%) = 10.8%.", "hi": "ΔZ/Z = 10.8%।"}, "steps": {"en": ["Sum weighted % errors: 1(2.8)+2(2.2)+2(1.8).", "Total = 10.8%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 10.8%।"]}}, "physics-mechanical-fluids_Q235": {"correctOption": 1, "explanation": {"en": "v_top = 23 cos45°, R = v_top²/g = 26.45 m.", "hi": "R = (u cos45°)²/g = 26.45 m।"}, "steps": {"en": ["At peak, v = 23 cos45°.", "R = v²/10 = 26.45 m."], "hi": ["शीर्ष पर v = 23 cos45°।", "R = 26.45 m।"]}}, "physics-mechanical-fluids_Q236": {"correctOption": 0, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 122.14 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 122.14 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 122.14 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 122.14 N।"]}}, "physics-mechanical-fluids_Q237": {"correctOption": 2, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 673.75 kg·m².", "hi": "I = 1.25 MR² = 673.75 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 673.75 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 673.75 kg·m²।"]}}, "physics-mechanical-fluids_Q238": {"correctOption": 1, "explanation": {"en": "η = (1 − 329/481)×100% = 31.6%.", "hi": "η = (1 − 329/481)×100% = 31.6%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 31.6%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 31.6%।"]}}, "physics-mechanical-fluids_Q239": {"correctOption": 2, "explanation": {"en": "Q = (1/R)√(L/C) = 19.36.", "hi": "Q = (1/R)√(L/C) = 19.36।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 19.36."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 19.36।"]}}, "physics-mechanical-fluids_Q240": {"correctOption": 2, "explanation": {"en": "f′ = f·v/(v − v_s) = 597.97 Hz.", "hi": "f′ = 597.97 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 597.97 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 597.97 Hz।"]}}, "physics-mechanical-fluids_Q241": {"correctOption": 3, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 1.21 m/s².", "hi": "a_w = 1.21 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 1.21 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 1.21 m/s²।"]}}, "physics-mechanical-fluids_Q242": {"correctOption": 0, "explanation": {"en": "ΔZ/Z = 3(0.5%) + 2(1.8%) + 4(2.4%) = 14.7%.", "hi": "ΔZ/Z = 14.7%।"}, "steps": {"en": ["Sum weighted % errors: 3(0.5)+2(1.8)+4(2.4).", "Total = 14.7%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 14.7%।"]}}, "physics-mechanical-fluids_Q243": {"correctOption": 0, "explanation": {"en": "v_top = 18 cos37°, R = v_top²/g = 20.67 m.", "hi": "R = (u cos37°)²/g = 20.67 m।"}, "steps": {"en": ["At peak, v = 18 cos37°.", "R = v²/10 = 20.67 m."], "hi": ["शीर्ष पर v = 18 cos37°।", "R = 20.67 m।"]}}, "physics-mechanical-fluids_Q244": {"correctOption": 1, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 219.64 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 219.64 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 219.64 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 219.64 N।"]}}, "physics-mechanical-fluids_Q245": {"correctOption": 3, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 6.25 kg·m².", "hi": "I = 1.25 MR² = 6.25 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 6.25 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 6.25 kg·m²।"]}}, "physics-mechanical-fluids_Q246": {"correctOption": 3, "explanation": {"en": "η = (1 − 293/909)×100% = 67.77%.", "hi": "η = (1 − 293/909)×100% = 67.77%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 67.77%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 67.77%।"]}}, "physics-mechanical-fluids_Q247": {"correctOption": 0, "explanation": {"en": "Q = (1/R)√(L/C) = 40.82.", "hi": "Q = (1/R)√(L/C) = 40.82।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 40.82."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 40.82।"]}}, "physics-mechanical-fluids_Q248": {"correctOption": 3, "explanation": {"en": "f′ = f·v/(v − v_s) = 613.24 Hz.", "hi": "f′ = 613.24 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 613.24 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 613.24 Hz।"]}}, "physics-mechanical-fluids_Q249": {"correctOption": 1, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 0.597 m/s².", "hi": "a_w = 0.597 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 0.597 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 0.597 m/s²।"]}}, "physics-mechanical-fluids_Q250": {"correctOption": 2, "explanation": {"en": "ΔZ/Z = 3(2.6%) + 4(3.3%) + 1(0.2%) = 21.2%.", "hi": "ΔZ/Z = 21.2%।"}, "steps": {"en": ["Sum weighted % errors: 3(2.6)+4(3.3)+1(0.2).", "Total = 21.2%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 21.2%।"]}}, "physics-mechanical-fluids_Q251": {"correctOption": 1, "explanation": {"en": "v_top = 55 cos75°, R = v_top²/g = 20.26 m.", "hi": "R = (u cos75°)²/g = 20.26 m।"}, "steps": {"en": ["At peak, v = 55 cos75°.", "R = v²/10 = 20.26 m."], "hi": ["शीर्ष पर v = 55 cos75°।", "R = 20.26 m।"]}}, "physics-mechanical-fluids_Q252": {"correctOption": 0, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 205.58 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 205.58 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 205.58 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 205.58 N।"]}}, "physics-mechanical-fluids_Q253": {"correctOption": 0, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 218.75 kg·m².", "hi": "I = 1.25 MR² = 218.75 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 218.75 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 218.75 kg·m²।"]}}, "physics-mechanical-fluids_Q254": {"correctOption": 1, "explanation": {"en": "η = (1 − 234/783)×100% = 70.11%.", "hi": "η = (1 − 234/783)×100% = 70.11%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 70.11%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 70.11%।"]}}, "physics-mechanical-fluids_Q255": {"correctOption": 3, "explanation": {"en": "Q = (1/R)√(L/C) = 20.83.", "hi": "Q = (1/R)√(L/C) = 20.83।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 20.83."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 20.83।"]}}, "physics-mechanical-fluids_Q256": {"correctOption": 0, "explanation": {"en": "f′ = f·v/(v − v_s) = 735.1 Hz.", "hi": "f′ = 735.1 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 735.1 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 735.1 Hz।"]}}, "physics-mechanical-fluids_Q257": {"correctOption": 2, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 2.794 m/s².", "hi": "a_w = 2.794 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 2.794 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 2.794 m/s²।"]}}, "physics-mechanical-fluids_Q258": {"correctOption": 0, "explanation": {"en": "ΔZ/Z = 4(2.3%) + 2(2.9%) + 4(1.2%) = 19.8%.", "hi": "ΔZ/Z = 19.8%।"}, "steps": {"en": ["Sum weighted % errors: 4(2.3)+2(2.9)+4(1.2).", "Total = 19.8%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 19.8%।"]}}, "physics-mechanical-fluids_Q259": {"correctOption": 3, "explanation": {"en": "v_top = 46 cos30°, R = v_top²/g = 158.7 m.", "hi": "R = (u cos30°)²/g = 158.7 m।"}, "steps": {"en": ["At peak, v = 46 cos30°.", "R = v²/10 = 158.7 m."], "hi": ["शीर्ष पर v = 46 cos30°।", "R = 158.7 m।"]}}, "physics-mechanical-fluids_Q260": {"correctOption": 0, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 38.05 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 38.05 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 38.05 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 38.05 N।"]}}, "physics-mechanical-fluids_Q261": {"correctOption": 3, "explanation": {"en": "η = (1 − 339/534)×100% = 36.52%.", "hi": "η = (1 − 339/534)×100% = 36.52%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 36.52%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 36.52%।"]}}, "physics-mechanical-fluids_Q262": {"correctOption": 2, "explanation": {"en": "Q = (1/R)√(L/C) = 11.41.", "hi": "Q = (1/R)√(L/C) = 11.41।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 11.41."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 11.41।"]}}, "physics-mechanical-fluids_Q263": {"correctOption": 3, "explanation": {"en": "f′ = f·v/(v − v_s) = 460.06 Hz.", "hi": "f′ = 460.06 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 460.06 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 460.06 Hz।"]}}, "physics-mechanical-fluids_Q264": {"correctOption": 0, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 1.443 m/s².", "hi": "a_w = 1.443 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 1.443 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 1.443 m/s²।"]}}, "physics-mechanical-fluids_Q265": {"correctOption": 1, "explanation": {"en": "ΔZ/Z = 5(2.6%) + 3(2.8%) + 3(2.0%) = 27.4%.", "hi": "ΔZ/Z = 27.4%।"}, "steps": {"en": ["Sum weighted % errors: 5(2.6)+3(2.8)+3(2.0).", "Total = 27.4%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 27.4%।"]}}, "physics-mechanical-fluids_Q266": {"correctOption": 0, "explanation": {"en": "v_top = 61 cos30°, R = v_top²/g = 279.08 m.", "hi": "R = (u cos30°)²/g = 279.08 m।"}, "steps": {"en": ["At peak, v = 61 cos30°.", "R = v²/10 = 279.08 m."], "hi": ["शीर्ष पर v = 61 cos30°।", "R = 279.08 m।"]}}, "physics-mechanical-fluids_Q267": {"correctOption": 0, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 252.0 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 252.0 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 252.0 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 252.0 N।"]}}, "physics-mechanical-fluids_Q268": {"correctOption": 0, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 1113.75 kg·m².", "hi": "I = 1.25 MR² = 1113.75 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 1113.75 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 1113.75 kg·m²।"]}}, "physics-mechanical-fluids_Q269": {"correctOption": 0, "explanation": {"en": "η = (1 − 400/915)×100% = 56.28%.", "hi": "η = (1 − 400/915)×100% = 56.28%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 56.28%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 56.28%।"]}}, "physics-mechanical-fluids_Q270": {"correctOption": 3, "explanation": {"en": "Q = (1/R)√(L/C) = 65.22.", "hi": "Q = (1/R)√(L/C) = 65.22।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 65.22."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 65.22।"]}}, "physics-mechanical-fluids_Q271": {"correctOption": 1, "explanation": {"en": "f′ = f·v/(v − v_s) = 295.02 Hz.", "hi": "f′ = 295.02 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 295.02 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 295.02 Hz।"]}}, "physics-mechanical-fluids_Q272": {"correctOption": 2, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 1.155 m/s².", "hi": "a_w = 1.155 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 1.155 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 1.155 m/s²।"]}}, "physics-mechanical-fluids_Q273": {"correctOption": 0, "explanation": {"en": "ΔZ/Z = 2(1.0%) + 2(0.4%) + 4(0.5%) = 4.8%.", "hi": "ΔZ/Z = 4.8%।"}, "steps": {"en": ["Sum weighted % errors: 2(1.0)+2(0.4)+4(0.5).", "Total = 4.8%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 4.8%।"]}}, "physics-mechanical-fluids_Q274": {"correctOption": 1, "explanation": {"en": "v_top = 28 cos37°, R = v_top²/g = 50.0 m.", "hi": "R = (u cos37°)²/g = 50.0 m।"}, "steps": {"en": ["At peak, v = 28 cos37°.", "R = v²/10 = 50.0 m."], "hi": ["शीर्ष पर v = 28 cos37°।", "R = 50.0 m।"]}}, "physics-mechanical-fluids_Q275": {"correctOption": 3, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 223.73 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 223.73 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 223.73 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 223.73 N।"]}}, "physics-mechanical-fluids_Q276": {"correctOption": 1, "explanation": {"en": "η = (1 − 296/485)×100% = 38.97%.", "hi": "η = (1 − 296/485)×100% = 38.97%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 38.97%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 38.97%।"]}}, "physics-mechanical-fluids_Q277": {"correctOption": 3, "explanation": {"en": "Q = (1/R)√(L/C) = 5.7.", "hi": "Q = (1/R)√(L/C) = 5.7।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 5.7."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 5.7।"]}}, "physics-mechanical-fluids_Q278": {"correctOption": 2, "explanation": {"en": "f′ = f·v/(v − v_s) = 682.62 Hz.", "hi": "f′ = 682.62 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 682.62 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 682.62 Hz।"]}}, "physics-mechanical-fluids_Q279": {"correctOption": 2, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 5.575 m/s².", "hi": "a_w = 5.575 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 5.575 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 5.575 m/s²।"]}}, "physics-mechanical-fluids_Q280": {"correctOption": 1, "explanation": {"en": "ΔZ/Z = 2(2.6%) + 4(1.8%) + 3(0.9%) = 15.1%.", "hi": "ΔZ/Z = 15.1%।"}, "steps": {"en": ["Sum weighted % errors: 2(2.6)+4(1.8)+3(0.9).", "Total = 15.1%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 15.1%।"]}}, "physics-mechanical-fluids_Q281": {"correctOption": 2, "explanation": {"en": "v_top = 52 cos30°, R = v_top²/g = 202.8 m.", "hi": "R = (u cos30°)²/g = 202.8 m।"}, "steps": {"en": ["At peak, v = 52 cos30°.", "R = v²/10 = 202.8 m."], "hi": ["शीर्ष पर v = 52 cos30°।", "R = 202.8 m।"]}}, "physics-mechanical-fluids_Q282": {"correctOption": 0, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 148.24 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 148.24 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 148.24 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 148.24 N।"]}}, "physics-mechanical-fluids_Q283": {"correctOption": 2, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 236.25 kg·m².", "hi": "I = 1.25 MR² = 236.25 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 236.25 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 236.25 kg·m²।"]}}, "physics-mechanical-fluids_Q284": {"correctOption": 3, "explanation": {"en": "η = (1 − 284/737)×100% = 61.47%.", "hi": "η = (1 − 284/737)×100% = 61.47%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 61.47%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 61.47%।"]}}, "physics-mechanical-fluids_Q285": {"correctOption": 3, "explanation": {"en": "Q = (1/R)√(L/C) = 25.47.", "hi": "Q = (1/R)√(L/C) = 25.47।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 25.47."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 25.47।"]}}, "physics-mechanical-fluids_Q286": {"correctOption": 0, "explanation": {"en": "f′ = f·v/(v − v_s) = 515.6 Hz.", "hi": "f′ = 515.6 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 515.6 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 515.6 Hz।"]}}, "physics-mechanical-fluids_Q287": {"correctOption": 0, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 3.333 m/s².", "hi": "a_w = 3.333 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 3.333 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 3.333 m/s²।"]}}, "physics-mechanical-fluids_Q288": {"correctOption": 1, "explanation": {"en": "ΔZ/Z = 1(1.8%) + 4(1.0%) + 3(1.0%) = 8.8%.", "hi": "ΔZ/Z = 8.8%।"}, "steps": {"en": ["Sum weighted % errors: 1(1.8)+4(1.0)+3(1.0).", "Total = 8.8%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 8.8%।"]}}, "physics-mechanical-fluids_Q289": {"correctOption": 3, "explanation": {"en": "v_top = 36 cos60°, R = v_top²/g = 32.4 m.", "hi": "R = (u cos60°)²/g = 32.4 m।"}, "steps": {"en": ["At peak, v = 36 cos60°.", "R = v²/10 = 32.4 m."], "hi": ["शीर्ष पर v = 36 cos60°।", "R = 32.4 m।"]}}, "physics-mechanical-fluids_Q290": {"correctOption": 1, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 124.44 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 124.44 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 124.44 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 124.44 N।"]}}, "physics-mechanical-fluids_Q291": {"correctOption": 1, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 420.0 kg·m².", "hi": "I = 1.25 MR² = 420.0 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 420.0 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 420.0 kg·m²।"]}}, "physics-mechanical-fluids_Q292": {"correctOption": 1, "explanation": {"en": "η = (1 − 354/693)×100% = 48.92%.", "hi": "η = (1 − 354/693)×100% = 48.92%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 48.92%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 48.92%।"]}}, "physics-mechanical-fluids_Q293": {"correctOption": 2, "explanation": {"en": "Q = (1/R)√(L/C) = 146.99.", "hi": "Q = (1/R)√(L/C) = 146.99।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 146.99."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 146.99।"]}}, "physics-mechanical-fluids_Q294": {"correctOption": 1, "explanation": {"en": "f′ = f·v/(v − v_s) = 428.79 Hz.", "hi": "f′ = 428.79 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 428.79 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 428.79 Hz।"]}}, "physics-mechanical-fluids_Q295": {"correctOption": 2, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 1.43 m/s².", "hi": "a_w = 1.43 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 1.43 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 1.43 m/s²।"]}}, "physics-mechanical-fluids_Q296": {"correctOption": 0, "explanation": {"en": "ΔZ/Z = 5(2.3%) + 3(1.0%) + 3(0.9%) = 17.2%.", "hi": "ΔZ/Z = 17.2%।"}, "steps": {"en": ["Sum weighted % errors: 5(2.3)+3(1.0)+3(0.9).", "Total = 17.2%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 17.2%।"]}}, "physics-mechanical-fluids_Q297": {"correctOption": 3, "explanation": {"en": "v_top = 11 cos53°, R = v_top²/g = 4.38 m.", "hi": "R = (u cos53°)²/g = 4.38 m।"}, "steps": {"en": ["At peak, v = 11 cos53°.", "R = v²/10 = 4.38 m."], "hi": ["शीर्ष पर v = 11 cos53°।", "R = 4.38 m।"]}}, "physics-mechanical-fluids_Q298": {"correctOption": 1, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 53.79 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 53.79 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 53.79 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 53.79 N।"]}}, "physics-mechanical-fluids_Q299": {"correctOption": 2, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 1417.5 kg·m².", "hi": "I = 1.25 MR² = 1417.5 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 1417.5 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 1417.5 kg·m²।"]}}, "physics-mechanical-fluids_Q300": {"correctOption": 2, "explanation": {"en": "η = (1 − 202/1183)×100% = 82.92%.", "hi": "η = (1 − 202/1183)×100% = 82.92%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 82.92%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 82.92%।"]}}}};})(window);
+(function(w){
+  w.VENU_CHAPTER_MOCK_BANKS = w.VENU_CHAPTER_MOCK_BANKS || {};
+  w.VENU_CHAPTER_MOCK_BANKS["physics-mechanical-fluids"] = {
+  "questions": [
+    {
+      "id": "physics-mechanical-fluids_Q001",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "A large open tank is filled with water to height 10 m. A small orifice is made at depth 2 m below the free water surface. Find the horizontal range of the emerging water jet on the floor.",
+        "hi": "एक बड़े खुले टैंक में 10 m ऊँचाई तक पानी भरा है। मुक्त जल सतह से 2 m गहराई पर एक छोटा छिद्र किया जाता है। फर्श पर निकलने वाली जल धारा की क्षैतिज परास ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "4 m",
+          "hi": "4 m"
+        },
+        {
+          "en": "8 m",
+          "hi": "8 m"
+        },
+        {
+          "en": "10 m",
+          "hi": "10 m"
+        },
+        {
+          "en": "16 m",
+          "hi": "16 m"
+        }
+      ]
+    },
+    {
+      "id": "physics-mechanical-fluids_Q002",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "A uniform block of relative density 21/25 floats at the interface of water (relative density 1.0) and immiscible oil (relative density 0.80) above it. What fraction of the block's volume is submerged in water?",
+        "hi": "21/25 आपेक्षिक घनत्व का एक गुटका जल (1.0) और उसके ऊपर अमिश्रणीय तेल (0.80) के अंतरापृष्ठ पर तैरता है। गुटके के आयतन का कितना अंश जल में डूबा है?"
+      },
+      "options": [
+        {
+          "en": "1/10",
+          "hi": "1/10"
+        },
+        {
+          "en": "1/5",
+          "hi": "1/5"
+        },
+        {
+          "en": "21/25",
+          "hi": "21/25"
+        },
+        {
+          "en": "4/5",
+          "hi": "4/5"
+        }
+      ]
+    },
+    {
+      "id": "physics-mechanical-fluids_Q003",
+      "difficulty": "Easy",
+      "question": {
+        "en": "In Hydrostatics (Gauge Pressure), how does P_g depend on fluid density ρ when column depth gh is held constant?",
+        "hi": "Hydrostatics (Gauge Pressure) में जब स्तंभ गहराई gh नियत हो, तो गेज दाब P_g, द्रव घनत्व ρ पर कैसे निर्भर करता है?"
+      },
+      "options": [
+        {
+          "en": "Directly proportional to fluid density ρ",
+          "hi": "द्रव घनत्व ρ के अनुक्रमानुपाती"
+        },
+        {
+          "en": "Inversely proportional to fluid density ρ",
+          "hi": "द्रव घनत्व ρ के व्युत्क्रमानुपाती"
+        },
+        {
+          "en": "Proportional to (fluid density ρ)²",
+          "hi": "(द्रव घनत्व ρ)² के समानुपाती"
+        },
+        {
+          "en": "Independent of fluid density ρ",
+          "hi": "द्रव घनत्व ρ से स्वतंत्र"
+        }
+      ]
+    },
+    {
+      "id": "physics-mechanical-fluids_Q004",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "On a plot of P_g (vertical axis) versus column depth gh (horizontal axis) at constant fluid density ρ in Gauge Pressure, what does the slope represent?",
+        "hi": "Gauge Pressure में नियत द्रव घनत्व ρ पर गेज दाब P_g (ऊर्ध्वाधर अक्ष) बनाम स्तंभ गहराई gh (क्षैतिज अक्ष) के ग्राफ की ढाल क्या दर्शाती है?"
+      },
+      "options": [
+        {
+          "en": "Always zero",
+          "hi": "सदैव शून्य"
+        },
+        {
+          "en": "Proportional to fluid density ρ",
+          "hi": "द्रव घनत्व ρ के समानुपाती"
+        },
+        {
+          "en": "Inversely proportional to fluid density ρ",
+          "hi": "द्रव घनत्व ρ के व्युत्क्रमानुपाती"
+        },
+        {
+          "en": "Equal to P_g × column depth gh",
+          "hi": "गेज दाब P_g × स्तंभ गहराई gh के बराबर"
+        }
+      ]
+    },
+    {
+      "id": "physics-mechanical-fluids_Q005",
+      "difficulty": "Easy",
+      "question": {
+        "en": "In Pascal's Law (Hydraulic Lift), how does F_2 depend on input force F_1 when area ratio A₂/A₁ is held constant?",
+        "hi": "Pascal's Law (Hydraulic Lift) में जब क्षेत्रफल अनुपात A₂/A₁ नियत हो, तो आउटपुट बल F_2, इनपुट बल F_1 पर कैसे निर्भर करता है?"
+      },
+      "options": [
+        {
+          "en": "Proportional to (input force F_1)²",
+          "hi": "(इनपुट बल F_1)² के समानुपाती"
+        },
+        {
+          "en": "Independent of input force F_1",
+          "hi": "इनपुट बल F_1 से स्वतंत्र"
+        },
+        {
+          "en": "Directly proportional to input force F_1",
+          "hi": "इनपुट बल F_1 के अनुक्रमानुपाती"
+        },
+        {
+          "en": "Inversely proportional to input force F_1",
+          "hi": "इनपुट बल F_1 के व्युत्क्रमानुपाती"
+        }
+      ]
+    },
+    {
+      "id": "physics-mechanical-fluids_Q006",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "On a plot of F_2 (vertical axis) versus area ratio A₂/A₁ (horizontal axis) at constant input force F_1 in Hydraulic Lift, what does the slope represent?",
+        "hi": "Hydraulic Lift में नियत इनपुट बल F_1 पर आउटपुट बल F_2 (ऊर्ध्वाधर अक्ष) बनाम क्षेत्रफल अनुपात A₂/A₁ (क्षैतिज अक्ष) के ग्राफ की ढाल क्या दर्शाती है?"
+      },
+      "options": [
+        {
+          "en": "Inversely proportional to input force F_1",
+          "hi": "इनपुट बल F_1 के व्युत्क्रमानुपाती"
+        },
+        {
+          "en": "Equal to F_2 × area ratio A₂/A₁",
+          "hi": "आउटपुट बल F_2 × क्षेत्रफल अनुपात A₂/A₁ के बराबर"
+        },
+        {
+          "en": "Always zero",
+          "hi": "सदैव शून्य"
+        },
+        {
+          "en": "Proportional to input force F_1",
+          "hi": "इनपुट बल F_1 के समानुपाती"
+        }
+      ]
+    },
+    {
+      "id": "physics-mechanical-fluids_Q007",
+      "difficulty": "Easy",
+      "question": {
+        "en": "In Buoyancy (Upthrust Force), how does F_B depend on displaced mass m_d when gravity g is held constant?",
+        "hi": "Buoyancy (Upthrust Force) में जब गुरुत्वीय त्वरण g नियत हो, तो उत्प्लावन बल F_B, विस्थापित द्रव्यमान m_d पर कैसे निर्भर करता है?"
+      },
+      "options": [
+        {
+          "en": "Directly proportional to displaced mass m_d",
+          "hi": "विस्थापित द्रव्यमान m_d के अनुक्रमानुपाती"
+        },
+        {
+          "en": "Inversely proportional to displaced mass m_d",
+          "hi": "विस्थापित द्रव्यमान m_d के व्युत्क्रमानुपाती"
+        },
+        {
+          "en": "Proportional to (displaced mass m_d)²",
+          "hi": "(विस्थापित द्रव्यमान m_d)² के समानुपाती"
+        },
+        {
+          "en": "Independent of displaced mass m_d",
+          "hi": "विस्थापित द्रव्यमान m_d से स्वतंत्र"
+        }
+      ]
+    },
+    {
+      "id": "physics-mechanical-fluids_Q008",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "On a plot of F_B (vertical axis) versus gravity g (horizontal axis) at constant displaced mass m_d in Upthrust Force, what does the slope represent?",
+        "hi": "Upthrust Force में नियत विस्थापित द्रव्यमान m_d पर उत्प्लावन बल F_B (ऊर्ध्वाधर अक्ष) बनाम गुरुत्वीय त्वरण g (क्षैतिज अक्ष) के ग्राफ की ढाल क्या दर्शाती है?"
+      },
+      "options": [
+        {
+          "en": "Always zero",
+          "hi": "सदैव शून्य"
+        },
+        {
+          "en": "Proportional to displaced mass m_d",
+          "hi": "विस्थापित द्रव्यमान m_d के समानुपाती"
+        },
+        {
+          "en": "Inversely proportional to displaced mass m_d",
+          "hi": "विस्थापित द्रव्यमान m_d के व्युत्क्रमानुपाती"
+        },
+        {
+          "en": "Equal to F_B × gravity g",
+          "hi": "उत्प्लावन बल F_B × गुरुत्वीय त्वरण g के बराबर"
+        }
+      ]
+    },
+    {
+      "id": "physics-mechanical-fluids_Q009",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "In hydrostatic gauge pressure, fluid density ρ is 1000 kg/m³ and g·depth gh is 50 m²/s². Calculate gauge pressure P.",
+        "hi": "द्रवस्थैतिक गेज दाब में द्रव घनत्व ρ = 1000 kg/m³ तथा g·गहराई gh = 50 m²/s² है। गेज दाब P की गणना कीजिए।"
+      },
+      "options": [
+        {
+          "en": "50 kPa",
+          "hi": "50 kPa"
+        },
+        {
+          "en": "52 kPa",
+          "hi": "52 kPa"
+        },
+        {
+          "en": "25 kPa",
+          "hi": "25 kPa"
+        },
+        {
+          "en": "100 kPa",
+          "hi": "100 kPa"
+        }
+      ]
+    },
+    {
+      "id": "physics-mechanical-fluids_Q010",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "During hydrostatic gauge pressure, gauge pressure P equals 90 kPa at g·depth gh = 60 m²/s². Find fluid density ρ.",
+        "hi": "द्रवस्थैतिक गेज दाब के दौरान g·गहराई gh = 60 m²/s² पर गेज दाब P = 90 kPa है। द्रव घनत्व ρ ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "3000 kg/m³",
+          "hi": "3000 kg/m³"
+        },
+        {
+          "en": "1500 kg/m³",
+          "hi": "1500 kg/m³"
+        },
+        {
+          "en": "1502 kg/m³",
+          "hi": "1502 kg/m³"
+        },
+        {
+          "en": "750 kg/m³",
+          "hi": "750 kg/m³"
+        }
+      ]
+    },
+    {
+      "id": "physics-mechanical-fluids_Q011",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "A hydrostatic gauge pressure measurement yields gauge pressure P = 125 kPa when fluid density ρ is 2000 kg/m³. Determine g·depth gh.",
+        "hi": "द्रवस्थैतिक गेज दाब मापन में द्रव घनत्व ρ = 2000 kg/m³ पर गेज दाब P = 125 kPa मिलता है। g·गहराई gh ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "31.25 m²/s²",
+          "hi": "31.25 m²/s²"
+        },
+        {
+          "en": "93.75 m²/s²",
+          "hi": "93.75 m²/s²"
+        },
+        {
+          "en": "62.5 m²/s²",
+          "hi": "62.5 m²/s²"
+        },
+        {
+          "en": "125 m²/s²",
+          "hi": "125 m²/s²"
+        }
+      ]
+    },
+    {
+      "id": "physics-mechanical-fluids_Q012",
+      "difficulty": "Easy",
+      "question": {
+        "en": "In hydrostatic gauge pressure, which physical principle governs gauge pressure P?",
+        "hi": "द्रवस्थैतिक गेज दाब में गेज दाब P को कौन-सा भौतिक सिद्धांत नियंत्रित करता है?"
+      },
+      "options": [
+        {
+          "en": "Conservation of baryon number",
+          "hi": "बेरिऑन संख्या संरक्षण"
+        },
+        {
+          "en": "Meissner magnetic expulsion",
+          "hi": "माइस्नर चुंबकीय निष्कासन"
+        },
+        {
+          "en": "Pauli exclusion principle",
+          "hi": "पाउली अपवर्जन सिद्धांत"
+        },
+        {
+          "en": "Pressure at depth depends on ρ, g, h and not container shape",
+          "hi": "गहराई पर दाब पात्र के आकार से स्वतंत्र होता है"
+        }
+      ]
+    },
+    {
+      "id": "physics-mechanical-fluids_Q013",
+      "difficulty": "Hard",
+      "question": {
+        "en": "For hydrostatic gauge pressure at fixed g·depth gh, how does doubling fluid density ρ affect gauge pressure P?",
+        "hi": "नियत g·गहराई gh पर द्रवस्थैतिक गेज दाब में द्रव घनत्व ρ दुगुना करने पर गेज दाब P पर क्या प्रभाव पड़ता है?"
+      },
+      "options": [
+        {
+          "en": "Doubles",
+          "hi": "दुगुना होता है"
+        },
+        {
+          "en": "Halves",
+          "hi": "आधा हो जाता है"
+        },
+        {
+          "en": "Becomes zero",
+          "hi": "शून्य हो जाता है"
+        },
+        {
+          "en": "Remains invariant",
+          "hi": "अपरिवर्तित रहता है"
+        }
+      ]
+    },
+    {
+      "id": "physics-mechanical-fluids_Q014",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "In Pascal hydraulic lift, fluid pressure P is 200 kPa and output piston area A_out is 0.05 m². Calculate output lifting force F_out.",
+        "hi": "पास्कल द्रवचालित उत्थापक में द्रव दाब P = 200 kPa तथा निर्गत पिस्टन क्षेत्रफल = 0.05 m² है। निर्गत उत्थापन बल F_out की गणना कीजिए।"
+      },
+      "options": [
+        {
+          "en": "20 kN",
+          "hi": "20 kN"
+        },
+        {
+          "en": "10 kN",
+          "hi": "10 kN"
+        },
+        {
+          "en": "12 kN",
+          "hi": "12 kN"
+        },
+        {
+          "en": "5 kN",
+          "hi": "5 kN"
+        }
+      ]
+    },
+    {
+      "id": "physics-mechanical-fluids_Q015",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "During Pascal hydraulic lift, output lifting force F_out equals 18 kN at output piston area A_out = 0.06 m². Find fluid pressure P.",
+        "hi": "पास्कल द्रवचालित उत्थापक के दौरान निर्गत पिस्टन क्षेत्रफल = 0.06 m² पर निर्गत उत्थापन बल F_out = 18 kN है। द्रव दाब P ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "150 kPa",
+          "hi": "150 kPa"
+        },
+        {
+          "en": "600 kPa",
+          "hi": "600 kPa"
+        },
+        {
+          "en": "300 kPa",
+          "hi": "300 kPa"
+        },
+        {
+          "en": "302 kPa",
+          "hi": "302 kPa"
+        }
+      ]
+    },
+    {
+      "id": "physics-mechanical-fluids_Q016",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "A Pascal hydraulic lift measurement yields output lifting force F_out = 25 kN when fluid pressure P is 400 kPa. Determine output piston area A_out.",
+        "hi": "पास्कल द्रवचालित उत्थापक मापन में द्रव दाब P = 400 kPa पर निर्गत उत्थापन बल F_out = 25 kN मिलता है। निर्गत पिस्टन क्षेत्रफल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "0.12 m²",
+          "hi": "0.12 m²"
+        },
+        {
+          "en": "0.03 m²",
+          "hi": "0.03 m²"
+        },
+        {
+          "en": "0.09 m²",
+          "hi": "0.09 m²"
+        },
+        {
+          "en": "0.06 m²",
+          "hi": "0.06 m²"
+        }
+      ]
+    },
+    {
+      "id": "physics-mechanical-fluids_Q017",
+      "difficulty": "Easy",
+      "question": {
+        "en": "In Pascal hydraulic lift, which physical principle governs output lifting force F_out?",
+        "hi": "पास्कल द्रवचालित उत्थापक में निर्गत उत्थापन बल F_out को कौन-सा भौतिक सिद्धांत नियंत्रित करता है?"
+      },
+      "options": [
+        {
+          "en": "Pressure applied to an enclosed incompressible fluid transmits undiminished",
+          "hi": "बंद असंपीड्य द्रव में दाब सभी दिशाओं में समान संचरित होता है"
+        },
+        {
+          "en": "Conservation of baryon number",
+          "hi": "बेरिऑन संख्या संरक्षण"
+        },
+        {
+          "en": "Meissner magnetic expulsion",
+          "hi": "माइस्नर चुंबकीय निष्कासन"
+        },
+        {
+          "en": "Pauli exclusion principle",
+          "hi": "पाउली अपवर्जन सिद्धांत"
+        }
+      ]
+    },
+    {
+      "id": "physics-mechanical-fluids_Q018",
+      "difficulty": "Hard",
+      "question": {
+        "en": "For Pascal hydraulic lift at fixed output piston area A_out, how does doubling fluid pressure P affect output lifting force F_out?",
+        "hi": "नियत निर्गत पिस्टन क्षेत्रफल पर पास्कल द्रवचालित उत्थापक में द्रव दाब P दुगुना करने पर निर्गत उत्थापन बल F_out पर क्या प्रभाव पड़ता है?"
+      },
+      "options": [
+        {
+          "en": "Remains invariant",
+          "hi": "अपरिवर्तित रहता है"
+        },
+        {
+          "en": "Doubles",
+          "hi": "दुगुना होता है"
+        },
+        {
+          "en": "Halves",
+          "hi": "आधा हो जाता है"
+        },
+        {
+          "en": "Becomes zero",
+          "hi": "शून्य हो जाता है"
+        }
+      ]
+    },
+    {
+      "id": "physics-mechanical-fluids_Q019",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "In Archimedes buoyant upthrust, fluid density ρ_f is 1000 kg/m³ and g·submerged volume is 0.04 m⁴/s². Calculate buoyant force F_b.",
+        "hi": "आर्किमिडीज उत्प्लावन बल में द्रव घनत्व ρ_f = 1000 kg/m³ तथा g·डूबा आयतन = 0.04 m⁴/s² है। उत्प्लावन बल F_b की गणना कीजिए।"
+      },
+      "options": [
+        {
+          "en": "20 N",
+          "hi": "20 N"
+        },
+        {
+          "en": "80 N",
+          "hi": "80 N"
+        },
+        {
+          "en": "40 N",
+          "hi": "40 N"
+        },
+        {
+          "en": "42 N",
+          "hi": "42 N"
+        }
+      ]
+    },
+    {
+      "id": "physics-mechanical-fluids_Q020",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "During Archimedes buoyant upthrust, buoyant force F_b equals 72 N at g·submerged volume = 0.048 m⁴/s². Find fluid density ρ_f.",
+        "hi": "आर्किमिडीज उत्प्लावन बल के दौरान g·डूबा आयतन = 0.048 m⁴/s² पर उत्प्लावन बल F_b = 72 N है। द्रव घनत्व ρ_f ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "1502 kg/m³",
+          "hi": "1502 kg/m³"
+        },
+        {
+          "en": "750 kg/m³",
+          "hi": "750 kg/m³"
+        },
+        {
+          "en": "3000 kg/m³",
+          "hi": "3000 kg/m³"
+        },
+        {
+          "en": "1500 kg/m³",
+          "hi": "1500 kg/m³"
+        }
+      ]
+    },
+    {
+      "id": "physics-mechanical-fluids_Q021",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "A Archimedes buoyant upthrust measurement yields buoyant force F_b = 100 N when fluid density ρ_f is 2000 kg/m³. Determine g·submerged volume.",
+        "hi": "आर्किमिडीज उत्प्लावन बल मापन में द्रव घनत्व ρ_f = 2000 kg/m³ पर उत्प्लावन बल F_b = 100 N मिलता है। g·डूबा आयतन ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "0.05 m⁴/s²",
+          "hi": "0.05 m⁴/s²"
+        },
+        {
+          "en": "0.1 m⁴/s²",
+          "hi": "0.1 m⁴/s²"
+        },
+        {
+          "en": "0.03 m⁴/s²",
+          "hi": "0.03 m⁴/s²"
+        },
+        {
+          "en": "0.08 m⁴/s²",
+          "hi": "0.08 m⁴/s²"
+        }
+      ]
+    },
+    {
+      "id": "physics-mechanical-fluids_Q022",
+      "difficulty": "Easy",
+      "question": {
+        "en": "In Archimedes buoyant upthrust, which physical principle governs buoyant force F_b?",
+        "hi": "आर्किमिडीज उत्प्लावन बल में उत्प्लावन बल F_b को कौन-सा भौतिक सिद्धांत नियंत्रित करता है?"
+      },
+      "options": [
+        {
+          "en": "Pauli exclusion principle",
+          "hi": "पाउली अपवर्जन सिद्धांत"
+        },
+        {
+          "en": "Upthrust equals weight of fluid displaced by the submerged volume",
+          "hi": "उत्प्लावन बल विस्थापित द्रव के भार के बराबर होता है"
+        },
+        {
+          "en": "Conservation of baryon number",
+          "hi": "बेरिऑन संख्या संरक्षण"
+        },
+        {
+          "en": "Meissner magnetic expulsion",
+          "hi": "माइस्नर चुंबकीय निष्कासन"
+        }
+      ]
+    },
+    {
+      "id": "physics-mechanical-fluids_Q023",
+      "difficulty": "Hard",
+      "question": {
+        "en": "For Archimedes buoyant upthrust at fixed g·submerged volume, how does doubling fluid density ρ_f affect buoyant force F_b?",
+        "hi": "नियत g·डूबा आयतन पर आर्किमिडीज उत्प्लावन बल में द्रव घनत्व ρ_f दुगुना करने पर उत्प्लावन बल F_b पर क्या प्रभाव पड़ता है?"
+      },
+      "options": [
+        {
+          "en": "Becomes zero",
+          "hi": "शून्य हो जाता है"
+        },
+        {
+          "en": "Remains invariant",
+          "hi": "अपरिवर्तित रहता है"
+        },
+        {
+          "en": "Doubles",
+          "hi": "दुगुना होता है"
+        },
+        {
+          "en": "Halves",
+          "hi": "आधा हो जाता है"
+        }
+      ]
+    },
+    {
+      "id": "physics-mechanical-fluids_Q024",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "In continuity pipe flow rate, pipe area A is 4 cm² and flow velocity v is 5 m/s. Calculate volume flow rate Q.",
+        "hi": "सांतत्य समीकरण नली प्रवाह में नली क्षेत्रफल A = 4 cm² तथा प्रवाह वेग v = 5 m/s है। आयतन प्रवाह दर Q की गणना कीजिए।"
+      },
+      "options": [
+        {
+          "en": "4 L/s",
+          "hi": "4 L/s"
+        },
+        {
+          "en": "7 L/s",
+          "hi": "7 L/s"
+        },
+        {
+          "en": "9 L/s",
+          "hi": "9 L/s"
+        },
+        {
+          "en": "2 L/s",
+          "hi": "2 L/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-mechanical-fluids_Q025",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "During continuity pipe flow rate, volume flow rate Q equals 3.6 L/s at flow velocity v = 6 m/s. Find pipe area A.",
+        "hi": "सांतत्य समीकरण नली प्रवाह के दौरान प्रवाह वेग v = 6 m/s पर आयतन प्रवाह दर Q = 3.6 L/s है। नली क्षेत्रफल A ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "6 cm²",
+          "hi": "6 cm²"
+        },
+        {
+          "en": "8 cm²",
+          "hi": "8 cm²"
+        },
+        {
+          "en": "3 cm²",
+          "hi": "3 cm²"
+        },
+        {
+          "en": "12 cm²",
+          "hi": "12 cm²"
+        }
+      ]
+    },
+    {
+      "id": "physics-mechanical-fluids_Q026",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "A continuity pipe flow rate measurement yields volume flow rate Q = 5 L/s when pipe area A is 8 cm². Determine flow velocity v.",
+        "hi": "सांतत्य समीकरण नली प्रवाह मापन में नली क्षेत्रफल A = 8 cm² पर आयतन प्रवाह दर Q = 5 L/s मिलता है। प्रवाह वेग v ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "9.38 m/s",
+          "hi": "9.38 m/s"
+        },
+        {
+          "en": "6.25 m/s",
+          "hi": "6.25 m/s"
+        },
+        {
+          "en": "12.5 m/s",
+          "hi": "12.5 m/s"
+        },
+        {
+          "en": "3.12 m/s",
+          "hi": "3.12 m/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-mechanical-fluids_Q027",
+      "difficulty": "Easy",
+      "question": {
+        "en": "In continuity pipe flow rate, which physical principle governs volume flow rate Q?",
+        "hi": "सांतत्य समीकरण नली प्रवाह में आयतन प्रवाह दर Q को कौन-सा भौतिक सिद्धांत नियंत्रित करता है?"
+      },
+      "options": [
+        {
+          "en": "Meissner magnetic expulsion",
+          "hi": "माइस्नर चुंबकीय निष्कासन"
+        },
+        {
+          "en": "Pauli exclusion principle",
+          "hi": "पाउली अपवर्जन सिद्धांत"
+        },
+        {
+          "en": "Mass conservation in steady incompressible flow yields Av = constant",
+          "hi": "स्थिर असंपीड्य प्रवाह में द्रव्यमान संरक्षण से Av = नियत"
+        },
+        {
+          "en": "Conservation of baryon number",
+          "hi": "बेरिऑन संख्या संरक्षण"
+        }
+      ]
+    },
+    {
+      "id": "physics-mechanical-fluids_Q028",
+      "difficulty": "Hard",
+      "question": {
+        "en": "For continuity pipe flow rate at fixed flow velocity v, how does doubling pipe area A affect volume flow rate Q?",
+        "hi": "नियत प्रवाह वेग v पर सांतत्य समीकरण नली प्रवाह में नली क्षेत्रफल A दुगुना करने पर आयतन प्रवाह दर Q पर क्या प्रभाव पड़ता है?"
+      },
+      "options": [
+        {
+          "en": "Halves",
+          "hi": "आधा हो जाता है"
+        },
+        {
+          "en": "Becomes zero",
+          "hi": "शून्य हो जाता है"
+        },
+        {
+          "en": "Remains invariant",
+          "hi": "अपरिवर्तित रहता है"
+        },
+        {
+          "en": "Doubles",
+          "hi": "दुगुना होता है"
+        }
+      ]
+    },
+    {
+      "id": "physics-mechanical-fluids_Q029",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "In Bernoulli dynamic pressure, half density ½ρ is 500 kg/m³ and squared speed v² is 16 m²/s². Calculate dynamic pressure q.",
+        "hi": "बर्नौली गतिक दाब में अर्ध घनत्व ½ρ = 500 kg/m³ तथा वर्ग चाल v² = 16 m²/s² है। गतिक दाब q की गणना कीजिए।"
+      },
+      "options": [
+        {
+          "en": "8 kPa",
+          "hi": "8 kPa"
+        },
+        {
+          "en": "10 kPa",
+          "hi": "10 kPa"
+        },
+        {
+          "en": "4 kPa",
+          "hi": "4 kPa"
+        },
+        {
+          "en": "16 kPa",
+          "hi": "16 kPa"
+        }
+      ]
+    },
+    {
+      "id": "physics-mechanical-fluids_Q030",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "During Bernoulli dynamic pressure, dynamic pressure q equals 14.4 kPa at squared speed v² = 19.2 m²/s². Find half density ½ρ.",
+        "hi": "बर्नौली गतिक दाब के दौरान वर्ग चाल v² = 19.2 m²/s² पर गतिक दाब q = 14.4 kPa है। अर्ध घनत्व ½ρ ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "1500 kg/m³",
+          "hi": "1500 kg/m³"
+        },
+        {
+          "en": "750 kg/m³",
+          "hi": "750 kg/m³"
+        },
+        {
+          "en": "752 kg/m³",
+          "hi": "752 kg/m³"
+        },
+        {
+          "en": "375 kg/m³",
+          "hi": "375 kg/m³"
+        }
+      ]
+    },
+    {
+      "id": "physics-mechanical-fluids_Q031",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "A Bernoulli dynamic pressure measurement yields dynamic pressure q = 20 kPa when half density ½ρ is 1000 kg/m³. Determine squared speed v².",
+        "hi": "बर्नौली गतिक दाब मापन में अर्ध घनत्व ½ρ = 1000 kg/m³ पर गतिक दाब q = 20 kPa मिलता है। वर्ग चाल v² ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "10 m²/s²",
+          "hi": "10 m²/s²"
+        },
+        {
+          "en": "40 m²/s²",
+          "hi": "40 m²/s²"
+        },
+        {
+          "en": "20 m²/s²",
+          "hi": "20 m²/s²"
+        },
+        {
+          "en": "22 m²/s²",
+          "hi": "22 m²/s²"
+        }
+      ]
+    },
+    {
+      "id": "physics-mechanical-fluids_Q032",
+      "difficulty": "Easy",
+      "question": {
+        "en": "In Bernoulli dynamic pressure, which physical principle governs dynamic pressure q?",
+        "hi": "बर्नौली गतिक दाब में गतिक दाब q को कौन-सा भौतिक सिद्धांत नियंत्रित करता है?"
+      },
+      "options": [
+        {
+          "en": "Conservation of baryon number",
+          "hi": "बेरिऑन संख्या संरक्षण"
+        },
+        {
+          "en": "Meissner magnetic expulsion",
+          "hi": "माइस्नर चुंबकीय निष्कासन"
+        },
+        {
+          "en": "Pauli exclusion principle",
+          "hi": "पाउली अपवर्जन सिद्धांत"
+        },
+        {
+          "en": "Energy conservation along a streamline links pressure, speed, and height",
+          "hi": "धारा-रेखा के अनुदिश ऊर्जा संरक्षण दाब व वेग को जोड़ता है"
+        }
+      ]
+    },
+    {
+      "id": "physics-mechanical-fluids_Q033",
+      "difficulty": "Hard",
+      "question": {
+        "en": "For Bernoulli dynamic pressure at fixed squared speed v², how does doubling half density ½ρ affect dynamic pressure q?",
+        "hi": "नियत वर्ग चाल v² पर बर्नौली गतिक दाब में अर्ध घनत्व ½ρ दुगुना करने पर गतिक दाब q पर क्या प्रभाव पड़ता है?"
+      },
+      "options": [
+        {
+          "en": "Doubles",
+          "hi": "दुगुना होता है"
+        },
+        {
+          "en": "Halves",
+          "hi": "आधा हो जाता है"
+        },
+        {
+          "en": "Becomes zero",
+          "hi": "शून्य हो जाता है"
+        },
+        {
+          "en": "Remains invariant",
+          "hi": "अपरिवर्तित रहता है"
+        }
+      ]
+    },
+    {
+      "id": "physics-mechanical-fluids_Q034",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "In Torricelli efflux velocity, 2g factor is 20 m/s² and fluid head h is 5 m. Calculate squared efflux speed v².",
+        "hi": "टॉरिसेली बहिःस्राव वेग में 2g गुणक = 20 m/s² तथा द्रव शीर्ष h = 5 m है। वर्ग बहिःस्राव चाल v² की गणना कीजिए।"
+      },
+      "options": [
+        {
+          "en": "200 m²/s²",
+          "hi": "200 m²/s²"
+        },
+        {
+          "en": "100 m²/s²",
+          "hi": "100 m²/s²"
+        },
+        {
+          "en": "102 m²/s²",
+          "hi": "102 m²/s²"
+        },
+        {
+          "en": "50 m²/s²",
+          "hi": "50 m²/s²"
+        }
+      ]
+    },
+    {
+      "id": "physics-mechanical-fluids_Q035",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "During Torricelli efflux velocity, squared efflux speed v² equals 180 m²/s² at fluid head h = 6 m. Find 2g factor.",
+        "hi": "टॉरिसेली बहिःस्राव वेग के दौरान द्रव शीर्ष h = 6 m पर वर्ग बहिःस्राव चाल v² = 180 m²/s² है। 2g गुणक ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "15 m/s²",
+          "hi": "15 m/s²"
+        },
+        {
+          "en": "60 m/s²",
+          "hi": "60 m/s²"
+        },
+        {
+          "en": "30 m/s²",
+          "hi": "30 m/s²"
+        },
+        {
+          "en": "32 m/s²",
+          "hi": "32 m/s²"
+        }
+      ]
+    },
+    {
+      "id": "physics-mechanical-fluids_Q036",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "A Torricelli efflux velocity measurement yields squared efflux speed v² = 250 m²/s² when 2g factor is 40 m/s². Determine fluid head h.",
+        "hi": "टॉरिसेली बहिःस्राव वेग मापन में 2g गुणक = 40 m/s² पर वर्ग बहिःस्राव चाल v² = 250 m²/s² मिलता है। द्रव शीर्ष h ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "12.5 m",
+          "hi": "12.5 m"
+        },
+        {
+          "en": "3.12 m",
+          "hi": "3.12 m"
+        },
+        {
+          "en": "9.38 m",
+          "hi": "9.38 m"
+        },
+        {
+          "en": "6.25 m",
+          "hi": "6.25 m"
+        }
+      ]
+    },
+    {
+      "id": "physics-mechanical-fluids_Q037",
+      "difficulty": "Easy",
+      "question": {
+        "en": "In Torricelli efflux velocity, which physical principle governs squared efflux speed v²?",
+        "hi": "टॉरिसेली बहिःस्राव वेग में वर्ग बहिःस्राव चाल v² को कौन-सा भौतिक सिद्धांत नियंत्रित करता है?"
+      },
+      "options": [
+        {
+          "en": "Efflux speed from a small orifice matches free-fall speed from depth h",
+          "hi": "सूक्ष्म छिद्र से बहिःस्राव चाल h ऊँचाई से मुक्त पतन के समान है"
+        },
+        {
+          "en": "Conservation of baryon number",
+          "hi": "बेरिऑन संख्या संरक्षण"
+        },
+        {
+          "en": "Meissner magnetic expulsion",
+          "hi": "माइस्नर चुंबकीय निष्कासन"
+        },
+        {
+          "en": "Pauli exclusion principle",
+          "hi": "पाउली अपवर्जन सिद्धांत"
+        }
+      ]
+    },
+    {
+      "id": "physics-mechanical-fluids_Q038",
+      "difficulty": "Hard",
+      "question": {
+        "en": "For Torricelli efflux velocity at fixed fluid head h, how does doubling 2g factor affect squared efflux speed v²?",
+        "hi": "नियत द्रव शीर्ष h पर टॉरिसेली बहिःस्राव वेग में 2g गुणक दुगुना करने पर वर्ग बहिःस्राव चाल v² पर क्या प्रभाव पड़ता है?"
+      },
+      "options": [
+        {
+          "en": "Remains invariant",
+          "hi": "अपरिवर्तित रहता है"
+        },
+        {
+          "en": "Doubles",
+          "hi": "दुगुना होता है"
+        },
+        {
+          "en": "Halves",
+          "hi": "आधा हो जाता है"
+        },
+        {
+          "en": "Becomes zero",
+          "hi": "शून्य हो जाता है"
+        }
+      ]
+    },
+    {
+      "id": "physics-mechanical-fluids_Q039",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "In Newtonian viscous shear force, viscosity η is 0.8 Pa·s and area×velocity gradient is 5 m²/s. Calculate viscous drag force F.",
+        "hi": "न्यूटनीय श्यान कर्षण बल में श्यानता η = 0.8 Pa·s तथा क्षेत्रफल×वेग प्रवणता = 5 m²/s है। श्यान बल F की गणना कीजिए।"
+      },
+      "options": [
+        {
+          "en": "2 N",
+          "hi": "2 N"
+        },
+        {
+          "en": "8 N",
+          "hi": "8 N"
+        },
+        {
+          "en": "4 N",
+          "hi": "4 N"
+        },
+        {
+          "en": "6 N",
+          "hi": "6 N"
+        }
+      ]
+    },
+    {
+      "id": "physics-mechanical-fluids_Q040",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "During Newtonian viscous shear force, viscous drag force F equals 7.2 N at area×velocity gradient = 6 m²/s. Find viscosity η.",
+        "hi": "न्यूटनीय श्यान कर्षण बल के दौरान क्षेत्रफल×वेग प्रवणता = 6 m²/s पर श्यान बल F = 7.2 N है। श्यानता η ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "2.4 Pa·s",
+          "hi": "2.4 Pa·s"
+        },
+        {
+          "en": "0.6 Pa·s",
+          "hi": "0.6 Pa·s"
+        },
+        {
+          "en": "1.8 Pa·s",
+          "hi": "1.8 Pa·s"
+        },
+        {
+          "en": "1.2 Pa·s",
+          "hi": "1.2 Pa·s"
+        }
+      ]
+    },
+    {
+      "id": "physics-mechanical-fluids_Q041",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "A Newtonian viscous shear force measurement yields viscous drag force F = 10 N when viscosity η is 1.6 Pa·s. Determine area×velocity gradient.",
+        "hi": "न्यूटनीय श्यान कर्षण बल मापन में श्यानता η = 1.6 Pa·s पर श्यान बल F = 10 N मिलता है। क्षेत्रफल×वेग प्रवणता ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "6.25 m²/s",
+          "hi": "6.25 m²/s"
+        },
+        {
+          "en": "12.5 m²/s",
+          "hi": "12.5 m²/s"
+        },
+        {
+          "en": "3.12 m²/s",
+          "hi": "3.12 m²/s"
+        },
+        {
+          "en": "9.38 m²/s",
+          "hi": "9.38 m²/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-mechanical-fluids_Q042",
+      "difficulty": "Easy",
+      "question": {
+        "en": "In Newtonian viscous shear force, which physical principle governs viscous drag force F?",
+        "hi": "न्यूटनीय श्यान कर्षण बल में श्यान बल F को कौन-सा भौतिक सिद्धांत नियंत्रित करता है?"
+      },
+      "options": [
+        {
+          "en": "Pauli exclusion principle",
+          "hi": "पाउली अपवर्जन सिद्धांत"
+        },
+        {
+          "en": "Tangential viscous stress is proportional to transverse velocity gradient",
+          "hi": "श्यान प्रतिबल अनुप्रस्थ वेग प्रवणता के समानुपाती होता है"
+        },
+        {
+          "en": "Conservation of baryon number",
+          "hi": "बेरिऑन संख्या संरक्षण"
+        },
+        {
+          "en": "Meissner magnetic expulsion",
+          "hi": "माइस्नर चुंबकीय निष्कासन"
+        }
+      ]
+    },
+    {
+      "id": "physics-mechanical-fluids_Q043",
+      "difficulty": "Hard",
+      "question": {
+        "en": "For Newtonian viscous shear force at fixed area×velocity gradient, how does doubling viscosity η affect viscous drag force F?",
+        "hi": "नियत क्षेत्रफल×वेग प्रवणता पर न्यूटनीय श्यान कर्षण बल में श्यानता η दुगुना करने पर श्यान बल F पर क्या प्रभाव पड़ता है?"
+      },
+      "options": [
+        {
+          "en": "Becomes zero",
+          "hi": "शून्य हो जाता है"
+        },
+        {
+          "en": "Remains invariant",
+          "hi": "अपरिवर्तित रहता है"
+        },
+        {
+          "en": "Doubles",
+          "hi": "दुगुना होता है"
+        },
+        {
+          "en": "Halves",
+          "hi": "आधा हो जाता है"
+        }
+      ]
+    },
+    {
+      "id": "physics-mechanical-fluids_Q044",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "In Stokes spherical terminal drag, Stokes drag coeff 6πηr is 0.02 N·s/m and terminal speed v is 5 m/s. Calculate viscous drag F_v.",
+        "hi": "स्टोक्स गोलाकार सीमांत कर्षण में स्टोक्स गुणांक 6πηr = 0.02 N·s/m तथा सीमांत वेग v = 5 m/s है। श्यान कर्षण F_v की गणना कीजिए।"
+      },
+      "options": [
+        {
+          "en": "0.2 N",
+          "hi": "0.2 N"
+        },
+        {
+          "en": "0.05 N",
+          "hi": "0.05 N"
+        },
+        {
+          "en": "0.15 N",
+          "hi": "0.15 N"
+        },
+        {
+          "en": "0.1 N",
+          "hi": "0.1 N"
+        }
+      ]
+    },
+    {
+      "id": "physics-mechanical-fluids_Q045",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "During Stokes spherical terminal drag, viscous drag F_v equals 0.18 N at terminal speed v = 6 m/s. Find Stokes drag coeff 6πηr.",
+        "hi": "स्टोक्स गोलाकार सीमांत कर्षण के दौरान सीमांत वेग v = 6 m/s पर श्यान कर्षण F_v = 0.18 N है। स्टोक्स गुणांक 6πηr ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "0.03 N·s/m",
+          "hi": "0.03 N·s/m"
+        },
+        {
+          "en": "0.06 N·s/m",
+          "hi": "0.06 N·s/m"
+        },
+        {
+          "en": "0.01 N·s/m",
+          "hi": "0.01 N·s/m"
+        },
+        {
+          "en": "0.04 N·s/m",
+          "hi": "0.04 N·s/m"
+        }
+      ]
+    },
+    {
+      "id": "physics-mechanical-fluids_Q046",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "A Stokes spherical terminal drag measurement yields viscous drag F_v = 0.25 N when Stokes drag coeff 6πηr is 0.04 N·s/m. Determine terminal speed v.",
+        "hi": "स्टोक्स गोलाकार सीमांत कर्षण मापन में स्टोक्स गुणांक 6πηr = 0.04 N·s/m पर श्यान कर्षण F_v = 0.25 N मिलता है। सीमांत वेग v ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "9.38 m/s",
+          "hi": "9.38 m/s"
+        },
+        {
+          "en": "6.25 m/s",
+          "hi": "6.25 m/s"
+        },
+        {
+          "en": "12.5 m/s",
+          "hi": "12.5 m/s"
+        },
+        {
+          "en": "3.12 m/s",
+          "hi": "3.12 m/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-mechanical-fluids_Q047",
+      "difficulty": "Easy",
+      "question": {
+        "en": "In mechanical fluids, which physical quantity remains invariant under ideal steady-state scaling?",
+        "hi": "mechanical fluids में आदर्श स्थायी अवस्था में कौन-सी भौतिक राशि अपरिवर्तित रहती है?"
+      },
+      "options": [
+        {
+          "en": "Intensive material/constitutive constants",
+          "hi": "गहन पदार्थ/संघटक नियतांक"
+        },
+        {
+          "en": "Total system volume",
+          "hi": "कुल निकाय आयतन"
+        },
+        {
+          "en": "Absolute boundary force",
+          "hi": "परम सीमा बल"
+        },
+        {
+          "en": "Specimen length",
+          "hi": "नमूने की लंबाई"
+        }
+      ]
+    },
+    {
+      "id": "physics-mechanical-fluids_Q048",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Which experimental law directly relates flux/response to the driving gradient in mechanical fluids?",
+        "hi": "mechanical fluids में फ्लक्स/अनुक्रिया को चालक प्रवणता से कौन-सा प्रायोगिक नियम जोड़ता है?"
+      },
+      "options": [
+        {
+          "en": "Radioactive half-life law",
+          "hi": "रेडियोधर्मी अर्ध-आयु नियम"
+        },
+        {
+          "en": "Linear constitutive transport law",
+          "hi": "रैखिक संघटक परिवहन नियम"
+        },
+        {
+          "en": "Nuclear binding law",
+          "hi": "नाभिकीय बंधन नियम"
+        },
+        {
+          "en": "Photoelectric threshold law",
+          "hi": "प्रकाश-विद्युत देहली नियम"
+        }
+      ]
+    },
+    {
+      "id": "physics-mechanical-fluids_Q049",
+      "difficulty": "Easy",
+      "question": {
+        "en": "Determine the P_g when fluid density ρ is 10 kg/m³ and column depth gh is 2 m²/s² (Hydrostatics: Gauge Pressure).",
+        "hi": "Hydrostatics (Gauge Pressure) में जब द्रव घनत्व ρ 10 kg/m³ और स्तंभ गहराई gh 2 m²/s² हो, तो गेज दाब P_g ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "10 kPa",
+          "hi": "10 kPa"
+        },
+        {
+          "en": "30 kPa",
+          "hi": "30 kPa"
+        },
+        {
+          "en": "20 kPa",
+          "hi": "20 kPa"
+        },
+        {
+          "en": "40 kPa",
+          "hi": "40 kPa"
+        }
+      ]
+    },
+    {
+      "id": "physics-mechanical-fluids_Q050",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "A system exhibits P_g of 45 kPa for column depth gh = 3 m²/s². Calculate the corresponding fluid density ρ.",
+        "hi": "एक निकाय में स्तंभ गहराई gh = 3 m²/s² के लिए गेज दाब P_g 45 kPa है। संगत द्रव घनत्व ρ ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "30 kg/m³",
+          "hi": "30 kg/m³"
+        },
+        {
+          "en": "7 kg/m³",
+          "hi": "7 kg/m³"
+        },
+        {
+          "en": "25 kg/m³",
+          "hi": "25 kg/m³"
+        },
+        {
+          "en": "15 kg/m³",
+          "hi": "15 kg/m³"
+        }
+      ]
+    },
+    {
+      "id": "physics-mechanical-fluids_Q051",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "If the observed P_g equals 80 kPa while fluid density ρ is maintained at 20 kg/m³, what must be the column depth gh?",
+        "hi": "यदि द्रव घनत्व ρ को 20 kg/m³ पर बनाए रखते हुए प्रेक्षित गेज दाब P_g 80 kPa है, तो स्तंभ गहराई gh क्या होगा?"
+      },
+      "options": [
+        {
+          "en": "4 m²/s²",
+          "hi": "4 m²/s²"
+        },
+        {
+          "en": "8 m²/s²",
+          "hi": "8 m²/s²"
+        },
+        {
+          "en": "2 m²/s²",
+          "hi": "2 m²/s²"
+        },
+        {
+          "en": "11 m²/s²",
+          "hi": "11 m²/s²"
+        }
+      ]
+    },
+    {
+      "id": "physics-mechanical-fluids_Q052",
+      "difficulty": "Easy",
+      "question": {
+        "en": "In Gauge Pressure, if fluid density ρ is doubled and column depth gh is tripled simultaneously, by what factor does P_g change?",
+        "hi": "Gauge Pressure में यदि द्रव घनत्व ρ को दोगुना और स्तंभ गहराई gh को तिगुना कर दिया जाए, तो गेज दाब P_g किस गुणक से बदलेगा?"
+      },
+      "options": [
+        {
+          "en": "Remains unchanged",
+          "hi": "अपरिवर्तित रहता है"
+        },
+        {
+          "en": "Increases 6 times",
+          "hi": "6 गुना बढ़ता है"
+        },
+        {
+          "en": "Increases 5 times",
+          "hi": "5 गुना बढ़ता है"
+        },
+        {
+          "en": "Increases 1.5 times",
+          "hi": "1.5 गुना बढ़ता है"
+        }
+      ]
+    },
+    {
+      "id": "physics-mechanical-fluids_Q053",
+      "difficulty": "Easy",
+      "question": {
+        "en": "Determine the F_2 when input force F_1 is 11 N and area ratio A₂/A₁ is 3  (Pascal's Law: Hydraulic Lift).",
+        "hi": "Pascal's Law (Hydraulic Lift) में जब इनपुट बल F_1 11 N और क्षेत्रफल अनुपात A₂/A₁ 3  हो, तो आउटपुट बल F_2 ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "16 N",
+          "hi": "16 N"
+        },
+        {
+          "en": "43 N",
+          "hi": "43 N"
+        },
+        {
+          "en": "33 N",
+          "hi": "33 N"
+        },
+        {
+          "en": "66 N",
+          "hi": "66 N"
+        }
+      ]
+    },
+    {
+      "id": "physics-mechanical-fluids_Q054",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "A system exhibits F_2 of 64 N for area ratio A₂/A₁ = 4. Calculate the corresponding input force F_1.",
+        "hi": "एक निकाय में क्षेत्रफल अनुपात A₂/A₁ = 4 के लिए आउटपुट बल F_2 64 N है। संगत इनपुट बल F_1 ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "32 N",
+          "hi": "32 N"
+        },
+        {
+          "en": "8 N",
+          "hi": "8 N"
+        },
+        {
+          "en": "26 N",
+          "hi": "26 N"
+        },
+        {
+          "en": "16 N",
+          "hi": "16 N"
+        }
+      ]
+    },
+    {
+      "id": "physics-mechanical-fluids_Q055",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "If the observed F_2 equals 105 N while input force F_1 is maintained at 21 N, what must be the area ratio A₂/A₁?",
+        "hi": "यदि इनपुट बल F_1 को 21 N पर बनाए रखते हुए प्रेक्षित आउटपुट बल F_2 105 N है, तो क्षेत्रफल अनुपात A₂/A₁ क्या होगा?"
+      },
+      "options": [
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "10",
+          "hi": "10"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "9",
+          "hi": "9"
+        }
+      ]
+    },
+    {
+      "id": "physics-mechanical-fluids_Q056",
+      "difficulty": "Easy",
+      "question": {
+        "en": "In Hydraulic Lift, if input force F_1 is doubled and area ratio A₂/A₁ is tripled simultaneously, by what factor does F_2 change?",
+        "hi": "Hydraulic Lift में यदि इनपुट बल F_1 को दोगुना और क्षेत्रफल अनुपात A₂/A₁ को तिगुना कर दिया जाए, तो आउटपुट बल F_2 किस गुणक से बदलेगा?"
+      },
+      "options": [
+        {
+          "en": "Remains unchanged",
+          "hi": "अपरिवर्तित रहता है"
+        },
+        {
+          "en": "Increases 6 times",
+          "hi": "6 गुना बढ़ता है"
+        },
+        {
+          "en": "Increases 5 times",
+          "hi": "5 गुना बढ़ता है"
+        },
+        {
+          "en": "Increases 1.5 times",
+          "hi": "1.5 गुना बढ़ता है"
+        }
+      ]
+    },
+    {
+      "id": "physics-mechanical-fluids_Q057",
+      "difficulty": "Easy",
+      "question": {
+        "en": "Determine the F_B when displaced mass m_d is 12 kg and gravity g is 4 m/s² (Buoyancy: Upthrust Force).",
+        "hi": "Buoyancy (Upthrust Force) में जब विस्थापित द्रव्यमान m_d 12 kg और गुरुत्वीय त्वरण g 4 m/s² हो, तो उत्प्लावन बल F_B ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "24 N",
+          "hi": "24 N"
+        },
+        {
+          "en": "58 N",
+          "hi": "58 N"
+        },
+        {
+          "en": "48 N",
+          "hi": "48 N"
+        },
+        {
+          "en": "96 N",
+          "hi": "96 N"
+        }
+      ]
+    },
+    {
+      "id": "physics-mechanical-fluids_Q058",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "A system exhibits F_B of 85 N for gravity g = 5 m/s². Calculate the corresponding displaced mass m_d.",
+        "hi": "एक निकाय में गुरुत्वीय त्वरण g = 5 m/s² के लिए उत्प्लावन बल F_B 85 N है। संगत विस्थापित द्रव्यमान m_d ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "34 kg",
+          "hi": "34 kg"
+        },
+        {
+          "en": "8 kg",
+          "hi": "8 kg"
+        },
+        {
+          "en": "27 kg",
+          "hi": "27 kg"
+        },
+        {
+          "en": "17 kg",
+          "hi": "17 kg"
+        }
+      ]
+    },
+    {
+      "id": "physics-mechanical-fluids_Q059",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "If the observed F_B equals 132 N while displaced mass m_d is maintained at 22 kg, what must be the gravity g?",
+        "hi": "यदि विस्थापित द्रव्यमान m_d को 22 kg पर बनाए रखते हुए प्रेक्षित उत्प्लावन बल F_B 132 N है, तो गुरुत्वीय त्वरण g क्या होगा?"
+      },
+      "options": [
+        {
+          "en": "6 m/s²",
+          "hi": "6 m/s²"
+        },
+        {
+          "en": "12 m/s²",
+          "hi": "12 m/s²"
+        },
+        {
+          "en": "3 m/s²",
+          "hi": "3 m/s²"
+        },
+        {
+          "en": "16 m/s²",
+          "hi": "16 m/s²"
+        }
+      ]
+    },
+    {
+      "id": "physics-mechanical-fluids_Q060",
+      "difficulty": "Easy",
+      "question": {
+        "en": "In Upthrust Force, if displaced mass m_d is doubled and gravity g is tripled simultaneously, by what factor does F_B change?",
+        "hi": "Upthrust Force में यदि विस्थापित द्रव्यमान m_d को दोगुना और गुरुत्वीय त्वरण g को तिगुना कर दिया जाए, तो उत्प्लावन बल F_B किस गुणक से बदलेगा?"
+      },
+      "options": [
+        {
+          "en": "Remains unchanged",
+          "hi": "अपरिवर्तित रहता है"
+        },
+        {
+          "en": "Increases 6 times",
+          "hi": "6 गुना बढ़ता है"
+        },
+        {
+          "en": "Increases 5 times",
+          "hi": "5 गुना बढ़ता है"
+        },
+        {
+          "en": "Increases 1.5 times",
+          "hi": "1.5 गुना बढ़ता है"
+        }
+      ]
+    },
+    {
+      "id": "physics-mechanical-fluids_Q061",
+      "difficulty": "Easy",
+      "question": {
+        "en": "Determine the Q when pipe area A is 13 cm² and flow speed v is 5 m/s (Continuity: Volume Flow Rate).",
+        "hi": "Continuity (Volume Flow Rate) में जब पाइप क्षेत्रफल A 13 cm² और प्रवाह चाल v 5 m/s हो, तो आयतन प्रवाह दर Q ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "32 L/s",
+          "hi": "32 L/s"
+        },
+        {
+          "en": "75 L/s",
+          "hi": "75 L/s"
+        },
+        {
+          "en": "65 L/s",
+          "hi": "65 L/s"
+        },
+        {
+          "en": "130 L/s",
+          "hi": "130 L/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-mechanical-fluids_Q062",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "A system exhibits Q of 54 L/s for flow speed v = 3 m/s. Calculate the corresponding pipe area A.",
+        "hi": "एक निकाय में प्रवाह चाल v = 3 m/s के लिए आयतन प्रवाह दर Q 54 L/s है। संगत पाइप क्षेत्रफल A ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "36 cm²",
+          "hi": "36 cm²"
+        },
+        {
+          "en": "9 cm²",
+          "hi": "9 cm²"
+        },
+        {
+          "en": "28 cm²",
+          "hi": "28 cm²"
+        },
+        {
+          "en": "18 cm²",
+          "hi": "18 cm²"
+        }
+      ]
+    },
+    {
+      "id": "physics-mechanical-fluids_Q063",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "If the observed Q equals 92 L/s while pipe area A is maintained at 23 cm², what must be the flow speed v?",
+        "hi": "यदि पाइप क्षेत्रफल A को 23 cm² पर बनाए रखते हुए प्रेक्षित आयतन प्रवाह दर Q 92 L/s है, तो प्रवाह चाल v क्या होगा?"
+      },
+      "options": [
+        {
+          "en": "4 m/s",
+          "hi": "4 m/s"
+        },
+        {
+          "en": "8 m/s",
+          "hi": "8 m/s"
+        },
+        {
+          "en": "2 m/s",
+          "hi": "2 m/s"
+        },
+        {
+          "en": "11 m/s",
+          "hi": "11 m/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-mechanical-fluids_Q064",
+      "difficulty": "Easy",
+      "question": {
+        "en": "In Volume Flow Rate, if pipe area A is doubled and flow speed v is tripled simultaneously, by what factor does Q change?",
+        "hi": "Volume Flow Rate में यदि पाइप क्षेत्रफल A को दोगुना और प्रवाह चाल v को तिगुना कर दिया जाए, तो आयतन प्रवाह दर Q किस गुणक से बदलेगा?"
+      },
+      "options": [
+        {
+          "en": "Remains unchanged",
+          "hi": "अपरिवर्तित रहता है"
+        },
+        {
+          "en": "Increases 6 times",
+          "hi": "6 गुना बढ़ता है"
+        },
+        {
+          "en": "Increases 5 times",
+          "hi": "5 गुना बढ़ता है"
+        },
+        {
+          "en": "Increases 1.5 times",
+          "hi": "1.5 गुना बढ़ता है"
+        }
+      ]
+    },
+    {
+      "id": "physics-mechanical-fluids_Q065",
+      "difficulty": "Easy",
+      "question": {
+        "en": "Determine the P_dyn when density ρ/2 is 14 kg/m³ and speed squared v² is 2 m²/s² (Bernoulli: Dynamic Pressure).",
+        "hi": "Bernoulli (Dynamic Pressure) में जब घनत्व ρ/2 14 kg/m³ और चाल वर्ग v² 2 m²/s² हो, तो गतिक दाब P_dyn ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "14 Pa",
+          "hi": "14 Pa"
+        },
+        {
+          "en": "38 Pa",
+          "hi": "38 Pa"
+        },
+        {
+          "en": "28 Pa",
+          "hi": "28 Pa"
+        },
+        {
+          "en": "56 Pa",
+          "hi": "56 Pa"
+        }
+      ]
+    },
+    {
+      "id": "physics-mechanical-fluids_Q066",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "A system exhibits P_dyn of 76 Pa for speed squared v² = 4 m²/s². Calculate the corresponding density ρ/2.",
+        "hi": "एक निकाय में चाल वर्ग v² = 4 m²/s² के लिए गतिक दाब P_dyn 76 Pa है। संगत घनत्व ρ/2 ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "38 kg/m³",
+          "hi": "38 kg/m³"
+        },
+        {
+          "en": "9 kg/m³",
+          "hi": "9 kg/m³"
+        },
+        {
+          "en": "29 kg/m³",
+          "hi": "29 kg/m³"
+        },
+        {
+          "en": "19 kg/m³",
+          "hi": "19 kg/m³"
+        }
+      ]
+    },
+    {
+      "id": "physics-mechanical-fluids_Q067",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "If the observed P_dyn equals 120 Pa while density ρ/2 is maintained at 24 kg/m³, what must be the speed squared v²?",
+        "hi": "यदि घनत्व ρ/2 को 24 kg/m³ पर बनाए रखते हुए प्रेक्षित गतिक दाब P_dyn 120 Pa है, तो चाल वर्ग v² क्या होगा?"
+      },
+      "options": [
+        {
+          "en": "5 m²/s²",
+          "hi": "5 m²/s²"
+        },
+        {
+          "en": "10 m²/s²",
+          "hi": "10 m²/s²"
+        },
+        {
+          "en": "2 m²/s²",
+          "hi": "2 m²/s²"
+        },
+        {
+          "en": "9 m²/s²",
+          "hi": "9 m²/s²"
+        }
+      ]
+    },
+    {
+      "id": "physics-mechanical-fluids_Q068",
+      "difficulty": "Easy",
+      "question": {
+        "en": "In Dynamic Pressure, if density ρ/2 is doubled and speed squared v² is tripled simultaneously, by what factor does P_dyn change?",
+        "hi": "Dynamic Pressure में यदि घनत्व ρ/2 को दोगुना और चाल वर्ग v² को तिगुना कर दिया जाए, तो गतिक दाब P_dyn किस गुणक से बदलेगा?"
+      },
+      "options": [
+        {
+          "en": "Remains unchanged",
+          "hi": "अपरिवर्तित रहता है"
+        },
+        {
+          "en": "Increases 6 times",
+          "hi": "6 गुना बढ़ता है"
+        },
+        {
+          "en": "Increases 5 times",
+          "hi": "5 गुना बढ़ता है"
+        },
+        {
+          "en": "Increases 1.5 times",
+          "hi": "1.5 गुना बढ़ता है"
+        }
+      ]
+    },
+    {
+      "id": "physics-mechanical-fluids_Q069",
+      "difficulty": "Easy",
+      "question": {
+        "en": "In Stokes spherical terminal drag, which physical principle governs viscous drag F_v?",
+        "hi": "स्टोक्स गोलाकार सीमांत कर्षण में श्यान कर्षण F_v को कौन-सा भौतिक सिद्धांत नियंत्रित करता है?"
+      },
+      "options": [
+        {
+          "en": "Meissner magnetic expulsion",
+          "hi": "माइस्नर चुंबकीय निष्कासन"
+        },
+        {
+          "en": "Pauli exclusion principle",
+          "hi": "पाउली अपवर्जन सिद्धांत"
+        },
+        {
+          "en": "At terminal velocity, upward buoyancy plus drag balances weight",
+          "hi": "सीमांत वेग पर उत्प्लावन व श्यान बल का योग भार को संतुलित करता है"
+        },
+        {
+          "en": "Conservation of baryon number",
+          "hi": "बेरिऑन संख्या संरक्षण"
+        }
+      ]
+    },
+    {
+      "id": "physics-mechanical-fluids_Q070",
+      "difficulty": "Hard",
+      "question": {
+        "en": "For Stokes spherical terminal drag at fixed terminal speed v, how does doubling Stokes drag coeff 6πηr affect viscous drag F_v?",
+        "hi": "नियत सीमांत वेग v पर स्टोक्स गोलाकार सीमांत कर्षण में स्टोक्स गुणांक 6πηr दुगुना करने पर श्यान कर्षण F_v पर क्या प्रभाव पड़ता है?"
+      },
+      "options": [
+        {
+          "en": "Halves",
+          "hi": "आधा हो जाता है"
+        },
+        {
+          "en": "Becomes zero",
+          "hi": "शून्य हो जाता है"
+        },
+        {
+          "en": "Remains invariant",
+          "hi": "अपरिवर्तित रहता है"
+        },
+        {
+          "en": "Doubles",
+          "hi": "दुगुना होता है"
+        }
+      ]
+    },
+    {
+      "id": "physics-mechanical-fluids_Q071",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "In Poiseuille laminar tube flow, hydraulic conductance πr⁴/(8ηL) is 0.002 m³/(s·kPa) and pressure drop ΔP is 15 kPa. Calculate laminar flow rate Q.",
+        "hi": "पॉइज़ुइल स्तरीय नली प्रवाह में द्रवचालित चालकता = 0.002 m³/(s·kPa) तथा दाबांतर ΔP = 15 kPa है। स्तरीय प्रवाह दर Q की गणना कीजिए।"
+      },
+      "options": [
+        {
+          "en": "0.03 m³/s",
+          "hi": "0.03 m³/s"
+        },
+        {
+          "en": "0.06 m³/s",
+          "hi": "0.06 m³/s"
+        },
+        {
+          "en": "0.01 m³/s",
+          "hi": "0.01 m³/s"
+        },
+        {
+          "en": "0.04 m³/s",
+          "hi": "0.04 m³/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-mechanical-fluids_Q072",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "A Poiseuille laminar tube flow measurement yields laminar flow rate Q = 0.075 m³/s when hydraulic conductance πr⁴/(8ηL) is 0.004 m³/(s·kPa). Determine pressure drop ΔP.",
+        "hi": "पॉइज़ुइल स्तरीय नली प्रवाह मापन में द्रवचालित चालकता = 0.004 m³/(s·kPa) पर स्तरीय प्रवाह दर Q = 0.075 m³/s मिलता है। दाबांतर ΔP ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "28.12 kPa",
+          "hi": "28.12 kPa"
+        },
+        {
+          "en": "18.75 kPa",
+          "hi": "18.75 kPa"
+        },
+        {
+          "en": "37.5 kPa",
+          "hi": "37.5 kPa"
+        },
+        {
+          "en": "9.38 kPa",
+          "hi": "9.38 kPa"
+        }
+      ]
+    },
+    {
+      "id": "physics-mechanical-fluids_Q073",
+      "difficulty": "Easy",
+      "question": {
+        "en": "In Poiseuille laminar tube flow, which physical principle governs laminar flow rate Q?",
+        "hi": "पॉइज़ुइल स्तरीय नली प्रवाह में स्तरीय प्रवाह दर Q को कौन-सा भौतिक सिद्धांत नियंत्रित करता है?"
+      },
+      "options": [
+        {
+          "en": "Meissner magnetic expulsion",
+          "hi": "माइस्नर चुंबकीय निष्कासन"
+        },
+        {
+          "en": "Pauli exclusion principle",
+          "hi": "पाउली अपवर्जन सिद्धांत"
+        },
+        {
+          "en": "Laminar flow rate scales with fourth power of tube radius r⁴",
+          "hi": "स्तरीय प्रवाह दर नली त्रिज्या की चतुर्थ घात r⁴ के समानुपाती है"
+        },
+        {
+          "en": "Conservation of baryon number",
+          "hi": "बेरिऑन संख्या संरक्षण"
+        }
+      ]
+    },
+    {
+      "id": "physics-mechanical-fluids_Q074",
+      "difficulty": "Hard",
+      "question": {
+        "en": "For Poiseuille laminar tube flow at fixed pressure drop ΔP, how does doubling hydraulic conductance πr⁴/(8ηL) affect laminar flow rate Q?",
+        "hi": "नियत दाबांतर ΔP पर पॉइज़ुइल स्तरीय नली प्रवाह में द्रवचालित चालकता दुगुना करने पर स्तरीय प्रवाह दर Q पर क्या प्रभाव पड़ता है?"
+      },
+      "options": [
+        {
+          "en": "Halves",
+          "hi": "आधा हो जाता है"
+        },
+        {
+          "en": "Becomes zero",
+          "hi": "शून्य हो जाता है"
+        },
+        {
+          "en": "Remains invariant",
+          "hi": "अपरिवर्तित रहता है"
+        },
+        {
+          "en": "Doubles",
+          "hi": "दुगुना होता है"
+        }
+      ]
+    },
+    {
+      "id": "physics-mechanical-fluids_Q075",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "In Reynolds number flow regime, momentum flux ρv is 2000 kg/(m²·s) and D/η ratio is 1.5 m²·s/kg. Calculate Reynolds number Re.",
+        "hi": "रेनॉल्ड्स संख्या प्रवाह अवस्था में संवेग फ्लक्स ρv = 2000 kg/(m²·s) तथा D/η अनुपात = 1.5 m²·s/kg है। रेनॉल्ड्स संख्या Re की गणना कीजिए।"
+      },
+      "options": [
+        {
+          "en": "3000",
+          "hi": "3000"
+        },
+        {
+          "en": "3002",
+          "hi": "3002"
+        },
+        {
+          "en": "1500",
+          "hi": "1500"
+        },
+        {
+          "en": "6000",
+          "hi": "6000"
+        }
+      ]
+    },
+    {
+      "id": "physics-mechanical-fluids_Q076",
+      "difficulty": "Hard",
+      "question": {
+        "en": "Two soap bubbles of radii 3 cm and 4 cm coalesce in vacuum under isothermal conditions to form a single soap bubble. Find the radius of the resulting bubble.",
+        "hi": "निर्वात में समतापीय परिस्थितियों में 3 cm और 4 cm त्रिज्या के दो साबुन के बुलबुले मिलकर एक एकल बुलबुला बनाते हैं। परिणामी बुलबुले की त्रिज्या ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "6 cm",
+          "hi": "6 cm"
+        },
+        {
+          "en": "5 cm",
+          "hi": "5 cm"
+        },
+        {
+          "en": "4 cm",
+          "hi": "4 cm"
+        },
+        {
+          "en": "7 cm",
+          "hi": "7 cm"
+        }
+      ]
+    },
+    {
+      "id": "physics-mechanical-fluids_Q077",
+      "difficulty": "Hard",
+      "question": {
+        "en": "8 identical spherical raindrops each falling through air at terminal speed 2 m/s coalesce into one large spherical drop. Find the terminal speed of the combined drop.",
+        "hi": "वायु में 2 m/s के सीमांत वेग से गिरती हुई 8 एकसमान गोलाकार वर्षा बूँदें मिलकर एक बड़ी गोलाकार बूँद बनाती हैं। संयुक्त बूँद का सीमांत वेग ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "8 m/s",
+          "hi": "8 m/s"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "10",
+          "hi": "10"
+        }
+      ]
+    },
+    {
+      "id": "physics-mechanical-fluids_Q078",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "During Reynolds number flow regime, Reynolds number Re equals 5400 at D/η ratio = 1.8 m²·s/kg. Find momentum flux ρv.",
+        "hi": "रेनॉल्ड्स संख्या प्रवाह अवस्था के दौरान D/η अनुपात = 1.8 m²·s/kg पर रेनॉल्ड्स संख्या Re = 5400 है। संवेग फ्लक्स ρv ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "6000 kg/(m²·s)",
+          "hi": "6000 kg/(m²·s)"
+        },
+        {
+          "en": "3000 kg/(m²·s)",
+          "hi": "3000 kg/(m²·s)"
+        },
+        {
+          "en": "3002 kg/(m²·s)",
+          "hi": "3002 kg/(m²·s)"
+        },
+        {
+          "en": "1500 kg/(m²·s)",
+          "hi": "1500 kg/(m²·s)"
+        }
+      ]
+    },
+    {
+      "id": "physics-mechanical-fluids_Q079",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "A Reynolds number flow regime measurement yields Reynolds number Re = 7500 when momentum flux ρv is 4000 kg/(m²·s). Determine D/η ratio.",
+        "hi": "रेनॉल्ड्स संख्या प्रवाह अवस्था मापन में संवेग फ्लक्स ρv = 4000 kg/(m²·s) पर रेनॉल्ड्स संख्या Re = 7500 मिलता है। D/η अनुपात ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "0.94 m²·s/kg",
+          "hi": "0.94 m²·s/kg"
+        },
+        {
+          "en": "2.81 m²·s/kg",
+          "hi": "2.81 m²·s/kg"
+        },
+        {
+          "en": "1.88 m²·s/kg",
+          "hi": "1.88 m²·s/kg"
+        },
+        {
+          "en": "3.75 m²·s/kg",
+          "hi": "3.75 m²·s/kg"
+        }
+      ]
+    },
+    {
+      "id": "physics-mechanical-fluids_Q080",
+      "difficulty": "Easy",
+      "question": {
+        "en": "In Reynolds number flow regime, which physical principle governs Reynolds number Re?",
+        "hi": "रेनॉल्ड्स संख्या प्रवाह अवस्था में रेनॉल्ड्स संख्या Re को कौन-सा भौतिक सिद्धांत नियंत्रित करता है?"
+      },
+      "options": [
+        {
+          "en": "Conservation of baryon number",
+          "hi": "बेरिऑन संख्या संरक्षण"
+        },
+        {
+          "en": "Meissner magnetic expulsion",
+          "hi": "माइस्नर चुंबकीय निष्कासन"
+        },
+        {
+          "en": "Pauli exclusion principle",
+          "hi": "पाउली अपवर्जन सिद्धांत"
+        },
+        {
+          "en": "Ratio of inertial force to viscous force determines laminar vs turbulent flow",
+          "hi": "जड़त्वीय व श्यान बल का अनुपात स्तरीय या प्रक्षुब्ध प्रवाह तय करता है"
+        }
+      ]
+    },
+    {
+      "id": "physics-mechanical-fluids_Q081",
+      "difficulty": "Hard",
+      "question": {
+        "en": "For Reynolds number flow regime at fixed D/η ratio, how does doubling momentum flux ρv affect Reynolds number Re?",
+        "hi": "नियत D/η अनुपात पर रेनॉल्ड्स संख्या प्रवाह अवस्था में संवेग फ्लक्स ρv दुगुना करने पर रेनॉल्ड्स संख्या Re पर क्या प्रभाव पड़ता है?"
+      },
+      "options": [
+        {
+          "en": "Doubles",
+          "hi": "दुगुना होता है"
+        },
+        {
+          "en": "Halves",
+          "hi": "आधा हो जाता है"
+        },
+        {
+          "en": "Becomes zero",
+          "hi": "शून्य हो जाता है"
+        },
+        {
+          "en": "Remains invariant",
+          "hi": "अपरिवर्तित रहता है"
+        }
+      ]
+    },
+    {
+      "id": "physics-mechanical-fluids_Q082",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "During surface tension film work, surface work W equals 0.011 J at new area ΔA = 0.24 m². Find surface tension T.",
+        "hi": "पृष्ठ तनाव फिल्म कार्य के दौरान नया क्षेत्रफल ΔA = 0.24 m² पर पृष्ठीय कार्य W = 0.011 J है। पृष्ठ तनाव T ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "0.07 N/m",
+          "hi": "0.07 N/m"
+        },
+        {
+          "en": "0.04 N/m",
+          "hi": "0.04 N/m"
+        },
+        {
+          "en": "0.09 N/m",
+          "hi": "0.09 N/m"
+        },
+        {
+          "en": "0.02 N/m",
+          "hi": "0.02 N/m"
+        }
+      ]
+    },
+    {
+      "id": "physics-mechanical-fluids_Q083",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "A surface tension film work measurement yields surface work W = 0.015 J when surface tension T is 0.06 N/m. Determine new area ΔA.",
+        "hi": "पृष्ठ तनाव फिल्म कार्य मापन में पृष्ठ तनाव T = 0.06 N/m पर पृष्ठीय कार्य W = 0.015 J मिलता है। नया क्षेत्रफल ΔA ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "0.12 m²",
+          "hi": "0.12 m²"
+        },
+        {
+          "en": "0.38 m²",
+          "hi": "0.38 m²"
+        },
+        {
+          "en": "0.25 m²",
+          "hi": "0.25 m²"
+        },
+        {
+          "en": "0.5 m²",
+          "hi": "0.5 m²"
+        }
+      ]
+    },
+    {
+      "id": "physics-mechanical-fluids_Q084",
+      "difficulty": "Easy",
+      "question": {
+        "en": "In surface tension film work, which physical principle governs surface work W?",
+        "hi": "पृष्ठ तनाव फिल्म कार्य में पृष्ठीय कार्य W को कौन-सा भौतिक सिद्धांत नियंत्रित करता है?"
+      },
+      "options": [
+        {
+          "en": "Conservation of baryon number",
+          "hi": "बेरिऑन संख्या संरक्षण"
+        },
+        {
+          "en": "Meissner magnetic expulsion",
+          "hi": "माइस्नर चुंबकीय निष्कासन"
+        },
+        {
+          "en": "Pauli exclusion principle",
+          "hi": "पाउली अपवर्जन सिद्धांत"
+        },
+        {
+          "en": "A soap film possesses two liquid-air interfaces so ΔA = 2A",
+          "hi": "साबुन की फिल्म में दो मुक्त पृष्ठ होते हैं, अतः ΔA = 2A"
+        }
+      ]
+    },
+    {
+      "id": "physics-mechanical-fluids_Q085",
+      "difficulty": "Hard",
+      "question": {
+        "en": "For surface tension film work at fixed new area ΔA, how does doubling surface tension T affect surface work W?",
+        "hi": "नियत नया क्षेत्रफल ΔA पर पृष्ठ तनाव फिल्म कार्य में पृष्ठ तनाव T दुगुना करने पर पृष्ठीय कार्य W पर क्या प्रभाव पड़ता है?"
+      },
+      "options": [
+        {
+          "en": "Doubles",
+          "hi": "दुगुना होता है"
+        },
+        {
+          "en": "Halves",
+          "hi": "आधा हो जाता है"
+        },
+        {
+          "en": "Becomes zero",
+          "hi": "शून्य हो जाता है"
+        },
+        {
+          "en": "Remains invariant",
+          "hi": "अपरिवर्तित रहता है"
+        }
+      ]
+    },
+    {
+      "id": "physics-mechanical-fluids_Q086",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "In soap bubble excess pressure, 4T factor is 0.12 N/m and inverse radius 1/R is 50 m⁻¹. Calculate excess pressure ΔP.",
+        "hi": "साबुन बुलबुला अतिरिक्त दाब में 4T गुणक = 0.12 N/m तथा व्युत्क्रम त्रिज्या 1/R = 50 m⁻¹ है। अतिरिक्त दाब ΔP की गणना कीजिए।"
+      },
+      "options": [
+        {
+          "en": "12 Pa",
+          "hi": "12 Pa"
+        },
+        {
+          "en": "6 Pa",
+          "hi": "6 Pa"
+        },
+        {
+          "en": "8 Pa",
+          "hi": "8 Pa"
+        },
+        {
+          "en": "3 Pa",
+          "hi": "3 Pa"
+        }
+      ]
+    },
+    {
+      "id": "physics-mechanical-fluids_Q087",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "During soap bubble excess pressure, excess pressure ΔP equals 10.8 Pa at inverse radius 1/R = 60 m⁻¹. Find 4T factor.",
+        "hi": "साबुन बुलबुला अतिरिक्त दाब के दौरान व्युत्क्रम त्रिज्या 1/R = 60 m⁻¹ पर अतिरिक्त दाब ΔP = 10.8 Pa है। 4T गुणक ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "0.09 N/m",
+          "hi": "0.09 N/m"
+        },
+        {
+          "en": "0.27 N/m",
+          "hi": "0.27 N/m"
+        },
+        {
+          "en": "0.18 N/m",
+          "hi": "0.18 N/m"
+        },
+        {
+          "en": "0.36 N/m",
+          "hi": "0.36 N/m"
+        }
+      ]
+    },
+    {
+      "id": "physics-mechanical-fluids_Q088",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "A soap bubble excess pressure measurement yields excess pressure ΔP = 15 Pa when 4T factor is 0.24 N/m. Determine inverse radius 1/R.",
+        "hi": "साबुन बुलबुला अतिरिक्त दाब मापन में 4T गुणक = 0.24 N/m पर अतिरिक्त दाब ΔP = 15 Pa मिलता है। व्युत्क्रम त्रिज्या 1/R ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "125 m⁻¹",
+          "hi": "125 m⁻¹"
+        },
+        {
+          "en": "31.25 m⁻¹",
+          "hi": "31.25 m⁻¹"
+        },
+        {
+          "en": "93.75 m⁻¹",
+          "hi": "93.75 m⁻¹"
+        },
+        {
+          "en": "62.5 m⁻¹",
+          "hi": "62.5 m⁻¹"
+        }
+      ]
+    },
+    {
+      "id": "physics-mechanical-fluids_Q089",
+      "difficulty": "Easy",
+      "question": {
+        "en": "In soap bubble excess pressure, which physical principle governs excess pressure ΔP?",
+        "hi": "साबुन बुलबुला अतिरिक्त दाब में अतिरिक्त दाब ΔP को कौन-सा भौतिक सिद्धांत नियंत्रित करता है?"
+      },
+      "options": [
+        {
+          "en": "Smaller bubbles have higher internal pressure than larger bubbles",
+          "hi": "छोटे बुलबुले के भीतर दाब बड़े बुलबुले से अधिक होता है"
+        },
+        {
+          "en": "Conservation of baryon number",
+          "hi": "बेरिऑन संख्या संरक्षण"
+        },
+        {
+          "en": "Meissner magnetic expulsion",
+          "hi": "माइस्नर चुंबकीय निष्कासन"
+        },
+        {
+          "en": "Pauli exclusion principle",
+          "hi": "पाउली अपवर्जन सिद्धांत"
+        }
+      ]
+    },
+    {
+      "id": "physics-mechanical-fluids_Q090",
+      "difficulty": "Hard",
+      "question": {
+        "en": "For soap bubble excess pressure at fixed inverse radius 1/R, how does doubling 4T factor affect excess pressure ΔP?",
+        "hi": "नियत व्युत्क्रम त्रिज्या 1/R पर साबुन बुलबुला अतिरिक्त दाब में 4T गुणक दुगुना करने पर अतिरिक्त दाब ΔP पर क्या प्रभाव पड़ता है?"
+      },
+      "options": [
+        {
+          "en": "Remains invariant",
+          "hi": "अपरिवर्तित रहता है"
+        },
+        {
+          "en": "Doubles",
+          "hi": "दुगुना होता है"
+        },
+        {
+          "en": "Halves",
+          "hi": "आधा हो जाता है"
+        },
+        {
+          "en": "Becomes zero",
+          "hi": "शून्य हो जाता है"
+        }
+      ]
+    },
+    {
+      "id": "physics-mechanical-fluids_Q091",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "In liquid droplet excess pressure, 2T factor is 0.14 N/m and inverse radius 1/R is 1000 m⁻¹. Calculate droplet excess pressure ΔP.",
+        "hi": "द्रव बूँद अतिरिक्त दाब में 2T गुणक = 0.14 N/m तथा व्युत्क्रम त्रिज्या 1/R = 1000 m⁻¹ है। बूँद अतिरिक्त दाब ΔP की गणना कीजिए।"
+      },
+      "options": [
+        {
+          "en": "70 Pa",
+          "hi": "70 Pa"
+        },
+        {
+          "en": "280 Pa",
+          "hi": "280 Pa"
+        },
+        {
+          "en": "140 Pa",
+          "hi": "140 Pa"
+        },
+        {
+          "en": "142 Pa",
+          "hi": "142 Pa"
+        }
+      ]
+    },
+    {
+      "id": "physics-mechanical-fluids_Q092",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "During liquid droplet excess pressure, droplet excess pressure ΔP equals 252 Pa at inverse radius 1/R = 1200 m⁻¹. Find 2T factor.",
+        "hi": "द्रव बूँद अतिरिक्त दाब के दौरान व्युत्क्रम त्रिज्या 1/R = 1200 m⁻¹ पर बूँद अतिरिक्त दाब ΔP = 252 Pa है। 2T गुणक ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "0.42 N/m",
+          "hi": "0.42 N/m"
+        },
+        {
+          "en": "0.1 N/m",
+          "hi": "0.1 N/m"
+        },
+        {
+          "en": "0.32 N/m",
+          "hi": "0.32 N/m"
+        },
+        {
+          "en": "0.21 N/m",
+          "hi": "0.21 N/m"
+        }
+      ]
+    },
+    {
+      "id": "physics-mechanical-fluids_Q093",
+      "difficulty": "Easy",
+      "question": {
+        "en": "In liquid droplet excess pressure, which physical principle governs droplet excess pressure ΔP?",
+        "hi": "द्रव बूँद अतिरिक्त दाब में बूँद अतिरिक्त दाब ΔP को कौन-सा भौतिक सिद्धांत नियंत्रित करता है?"
+      },
+      "options": [
+        {
+          "en": "A spherical liquid drop has only one liquid-vapor interface",
+          "hi": "द्रव बूँद में केवल एक मुक्त पृष्ठ होता है"
+        },
+        {
+          "en": "Conservation of baryon number",
+          "hi": "बेरिऑन संख्या संरक्षण"
+        },
+        {
+          "en": "Meissner magnetic expulsion",
+          "hi": "माइस्नर चुंबकीय निष्कासन"
+        },
+        {
+          "en": "Pauli exclusion principle",
+          "hi": "पाउली अपवर्जन सिद्धांत"
+        }
+      ]
+    },
+    {
+      "id": "physics-mechanical-fluids_Q094",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "In capillary rise height, capillary factor 2T cosθ/ρg is 1.5e-05 m² and inverse tube radius 1/r is 2000 m⁻¹. Calculate capillary rise h.",
+        "hi": "केशिका चढ़ाव ऊँचाई में केशिका गुणक = 1.5e-05 m² तथा व्युत्क्रम त्रिज्या 1/r = 2000 m⁻¹ है। केशिका ऊँचाई h की गणना कीजिए।"
+      },
+      "options": [
+        {
+          "en": "0.04 m",
+          "hi": "0.04 m"
+        },
+        {
+          "en": "0.03 m",
+          "hi": "0.03 m"
+        },
+        {
+          "en": "0.06 m",
+          "hi": "0.06 m"
+        },
+        {
+          "en": "0.01 m",
+          "hi": "0.01 m"
+        }
+      ]
+    },
+    {
+      "id": "physics-mechanical-fluids_Q095",
+      "difficulty": "Easy",
+      "question": {
+        "en": "Water rises to a height h = 0.054 m in a capillary tube of radius r = 0.25 mm. Calculate the capillary factor (2T cosθ / ρg).",
+        "hi": "r = 0.25 mm त्रिज्या की केशनली में जल h = 0.054 m ऊँचाई तक चढ़ता है। केशिकत्व गुणांक (2T cosθ / ρg) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "1.35 × 10⁻⁵ m²",
+          "hi": "1.35 × 10⁻⁵ m²"
+        },
+        {
+          "en": "2.70 × 10⁻⁵ m²",
+          "hi": "2.70 × 10⁻⁵ m²"
+        },
+        {
+          "en": "0.675 × 10⁻⁵ m²",
+          "hi": "0.675 × 10⁻⁵ m²"
+        },
+        {
+          "en": "5.40 × 10⁻⁵ m²",
+          "hi": "5.40 × 10⁻⁵ m²"
+        }
+      ]
+    },
+    {
+      "id": "physics-mechanical-fluids_Q096",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "A capillary rise height measurement yields capillary rise h = 0.075 m when capillary factor 2T cosθ/ρg is 0 m². Determine inverse tube radius 1/r.",
+        "hi": "केशिका चढ़ाव ऊँचाई मापन में केशिका गुणक = 0 m² पर केशिका ऊँचाई h = 0.075 m मिलता है। व्युत्क्रम त्रिज्या 1/r ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "2502 m⁻¹",
+          "hi": "2502 m⁻¹"
+        },
+        {
+          "en": "1250 m⁻¹",
+          "hi": "1250 m⁻¹"
+        },
+        {
+          "en": "5000 m⁻¹",
+          "hi": "5000 m⁻¹"
+        },
+        {
+          "en": "2500 m⁻¹",
+          "hi": "2500 m⁻¹"
+        }
+      ]
+    },
+    {
+      "id": "physics-mechanical-fluids_Q097",
+      "difficulty": "Easy",
+      "question": {
+        "en": "In capillary rise height, which physical principle governs capillary rise h?",
+        "hi": "केशिका चढ़ाव ऊँचाई में केशिका ऊँचाई h को कौन-सा भौतिक सिद्धांत नियंत्रित करता है?"
+      },
+      "options": [
+        {
+          "en": "Acute contact angle gives concave meniscus and upward capillary rise",
+          "hi": "न्यून संपर्क कोण अवतल नवचंद्रक व ऊर्ध्वमुखी चढ़ाव देता है"
+        },
+        {
+          "en": "Conservation of baryon number",
+          "hi": "बेरिऑन संख्या संरक्षण"
+        },
+        {
+          "en": "Meissner magnetic expulsion",
+          "hi": "माइस्नर चुंबकीय निष्कासन"
+        },
+        {
+          "en": "Pauli exclusion principle",
+          "hi": "पाउली अपवर्जन सिद्धांत"
+        }
+      ]
+    },
+    {
+      "id": "physics-mechanical-fluids_Q098",
+      "difficulty": "Hard",
+      "question": {
+        "en": "For capillary rise height at fixed inverse tube radius 1/r, how does doubling capillary factor 2T cosθ/ρg affect capillary rise h?",
+        "hi": "नियत व्युत्क्रम त्रिज्या 1/r पर केशिका चढ़ाव ऊँचाई में केशिका गुणक दुगुना करने पर केशिका ऊँचाई h पर क्या प्रभाव पड़ता है?"
+      },
+      "options": [
+        {
+          "en": "Remains invariant",
+          "hi": "अपरिवर्तित रहता है"
+        },
+        {
+          "en": "Doubles",
+          "hi": "दुगुना होता है"
+        },
+        {
+          "en": "Halves",
+          "hi": "आधा हो जाता है"
+        },
+        {
+          "en": "Becomes zero",
+          "hi": "शून्य हो जाता है"
+        }
+      ]
+    },
+    {
+      "id": "physics-mechanical-fluids_Q099",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "In Venturi meter pressure drop, half density ½ρ is 500 kg/m³ and velocity squared diff Δv² is 12 m²/s². Calculate Venturi pressure drop ΔP.",
+        "hi": "वेंचुरीमीटर दाबांतर में अर्ध घनत्व ½ρ = 500 kg/m³ तथा वेग वर्ग अंतर Δv² = 12 m²/s² है। वेंचुरी दाबांतर ΔP की गणना कीजिए।"
+      },
+      "options": [
+        {
+          "en": "3 kPa",
+          "hi": "3 kPa"
+        },
+        {
+          "en": "12 kPa",
+          "hi": "12 kPa"
+        },
+        {
+          "en": "6 kPa",
+          "hi": "6 kPa"
+        },
+        {
+          "en": "8 kPa",
+          "hi": "8 kPa"
+        }
+      ]
+    },
+    {
+      "id": "physics-mechanical-fluids_Q100",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "During Venturi meter pressure drop, Venturi pressure drop ΔP equals 10.8 kPa at velocity squared diff Δv² = 14.4 m²/s². Find half density ½ρ.",
+        "hi": "वेंचुरीमीटर दाबांतर के दौरान वेग वर्ग अंतर Δv² = 14.4 m²/s² पर वेंचुरी दाबांतर ΔP = 10.8 kPa है। अर्ध घनत्व ½ρ ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "752 kg/m³",
+          "hi": "752 kg/m³"
+        },
+        {
+          "en": "375 kg/m³",
+          "hi": "375 kg/m³"
+        },
+        {
+          "en": "1500 kg/m³",
+          "hi": "1500 kg/m³"
+        },
+        {
+          "en": "750 kg/m³",
+          "hi": "750 kg/m³"
+        }
+      ]
+    },
+    {
+      "id": "physics-mechanical-fluids_Q101",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "A Venturi meter pressure drop measurement yields Venturi pressure drop ΔP = 15 kPa when half density ½ρ is 1000 kg/m³. Determine velocity squared diff Δv².",
+        "hi": "वेंचुरीमीटर दाबांतर मापन में अर्ध घनत्व ½ρ = 1000 kg/m³ पर वेंचुरी दाबांतर ΔP = 15 kPa मिलता है। वेग वर्ग अंतर Δv² ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "15 m²/s²",
+          "hi": "15 m²/s²"
+        },
+        {
+          "en": "17 m²/s²",
+          "hi": "17 m²/s²"
+        },
+        {
+          "en": "7 m²/s²",
+          "hi": "7 m²/s²"
+        },
+        {
+          "en": "30 m²/s²",
+          "hi": "30 m²/s²"
+        }
+      ]
+    },
+    {
+      "id": "physics-mechanical-fluids_Q102",
+      "difficulty": "Easy",
+      "question": {
+        "en": "In Venturi meter pressure drop, which physical principle governs Venturi pressure drop ΔP?",
+        "hi": "वेंचुरीमीटर दाबांतर में वेंचुरी दाबांतर ΔP को कौन-सा भौतिक सिद्धांत नियंत्रित करता है?"
+      },
+      "options": [
+        {
+          "en": "Pauli exclusion principle",
+          "hi": "पाउली अपवर्जन सिद्धांत"
+        },
+        {
+          "en": "Constriction accelerates flow and lowers static pressure per Bernoulli",
+          "hi": "संकीर्ण भाग में वेग बढ़ने से स्थैतिक दाब घटता है"
+        },
+        {
+          "en": "Conservation of baryon number",
+          "hi": "बेरिऑन संख्या संरक्षण"
+        },
+        {
+          "en": "Meissner magnetic expulsion",
+          "hi": "माइस्नर चुंबकीय निष्कासन"
+        }
+      ]
+    },
+    {
+      "id": "physics-mechanical-fluids_Q103",
+      "difficulty": "Hard",
+      "question": {
+        "en": "For Venturi meter pressure drop at fixed velocity squared diff Δv², how does doubling half density ½ρ affect Venturi pressure drop ΔP?",
+        "hi": "नियत वेग वर्ग अंतर Δv² पर वेंचुरीमीटर दाबांतर में अर्ध घनत्व ½ρ दुगुना करने पर वेंचुरी दाबांतर ΔP पर क्या प्रभाव पड़ता है?"
+      },
+      "options": [
+        {
+          "en": "Becomes zero",
+          "hi": "शून्य हो जाता है"
+        },
+        {
+          "en": "Remains invariant",
+          "hi": "अपरिवर्तित रहता है"
+        },
+        {
+          "en": "Doubles",
+          "hi": "दुगुना होता है"
+        },
+        {
+          "en": "Halves",
+          "hi": "आधा हो जाता है"
+        }
+      ]
+    },
+    {
+      "id": "physics-mechanical-fluids_Q104",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "In aeroplane wing Bernoulli lift, pressure difference ΔP is 1200 Pa and wing planform area A is 25 m². Calculate aerodynamic lift F_lift.",
+        "hi": "विमान पंख बर्नौली उत्थापन में दाबांतर ΔP = 1200 Pa तथा पंख क्षेत्रफल A = 25 m² है। वायुगतिकीय उत्थापन F_lift की गणना कीजिए।"
+      },
+      "options": [
+        {
+          "en": "32 kN",
+          "hi": "32 kN"
+        },
+        {
+          "en": "15 kN",
+          "hi": "15 kN"
+        },
+        {
+          "en": "60 kN",
+          "hi": "60 kN"
+        },
+        {
+          "en": "30 kN",
+          "hi": "30 kN"
+        }
+      ]
+    },
+    {
+      "id": "physics-mechanical-fluids_Q105",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "During aeroplane wing Bernoulli lift, aerodynamic lift F_lift equals 54 kN at wing planform area A = 30 m². Find pressure difference ΔP.",
+        "hi": "विमान पंख बर्नौली उत्थापन के दौरान पंख क्षेत्रफल A = 30 m² पर वायुगतिकीय उत्थापन F_lift = 54 kN है। दाबांतर ΔP ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "1800 Pa",
+          "hi": "1800 Pa"
+        },
+        {
+          "en": "1802 Pa",
+          "hi": "1802 Pa"
+        },
+        {
+          "en": "900 Pa",
+          "hi": "900 Pa"
+        },
+        {
+          "en": "3600 Pa",
+          "hi": "3600 Pa"
+        }
+      ]
+    },
+    {
+      "id": "physics-mechanical-fluids_Q106",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "A aeroplane wing Bernoulli lift measurement yields aerodynamic lift F_lift = 75 kN when pressure difference ΔP is 2400 Pa. Determine wing planform area A.",
+        "hi": "विमान पंख बर्नौली उत्थापन मापन में दाबांतर ΔP = 2400 Pa पर वायुगतिकीय उत्थापन F_lift = 75 kN मिलता है। पंख क्षेत्रफल A ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "46.88 m²",
+          "hi": "46.88 m²"
+        },
+        {
+          "en": "31.25 m²",
+          "hi": "31.25 m²"
+        },
+        {
+          "en": "62.5 m²",
+          "hi": "62.5 m²"
+        },
+        {
+          "en": "15.62 m²",
+          "hi": "15.62 m²"
+        }
+      ]
+    },
+    {
+      "id": "physics-mechanical-fluids_Q107",
+      "difficulty": "Easy",
+      "question": {
+        "en": "In aeroplane wing Bernoulli lift, which physical principle governs aerodynamic lift F_lift?",
+        "hi": "विमान पंख बर्नौली उत्थापन में वायुगतिकीय उत्थापन F_lift को कौन-सा भौतिक सिद्धांत नियंत्रित करता है?"
+      },
+      "options": [
+        {
+          "en": "Meissner magnetic expulsion",
+          "hi": "माइस्नर चुंबकीय निष्कासन"
+        },
+        {
+          "en": "Pauli exclusion principle",
+          "hi": "पाउली अपवर्जन सिद्धांत"
+        },
+        {
+          "en": "Higher airspeed above cambered wing lowers upper static pressure",
+          "hi": "पंख के ऊपर तेज वायु प्रवाह ऊपरी दाब कम कर उत्थापन देता है"
+        },
+        {
+          "en": "Conservation of baryon number",
+          "hi": "बेरिऑन संख्या संरक्षण"
+        }
+      ]
+    },
+    {
+      "id": "physics-mechanical-fluids_Q108",
+      "difficulty": "Hard",
+      "question": {
+        "en": "For aeroplane wing Bernoulli lift at fixed wing planform area A, how does doubling pressure difference ΔP affect aerodynamic lift F_lift?",
+        "hi": "नियत पंख क्षेत्रफल A पर विमान पंख बर्नौली उत्थापन में दाबांतर ΔP दुगुना करने पर वायुगतिकीय उत्थापन F_lift पर क्या प्रभाव पड़ता है?"
+      },
+      "options": [
+        {
+          "en": "Halves",
+          "hi": "आधा हो जाता है"
+        },
+        {
+          "en": "Becomes zero",
+          "hi": "शून्य हो जाता है"
+        },
+        {
+          "en": "Remains invariant",
+          "hi": "अपरिवर्तित रहता है"
+        },
+        {
+          "en": "Doubles",
+          "hi": "दुगुना होता है"
+        }
+      ]
+    },
+    {
+      "id": "physics-mechanical-fluids_Q109",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "In horizontal range of tank jet, factor 2 is 2 and geometric mean √(h(H-h)) is 3 m. Calculate jet horizontal range R.",
+        "hi": "टंकी छिद्र जेट क्षैतिज परास में गुणक 2 = 2 तथा गुणोत्तर माध्य = 3 m है। जेट क्षैतिज परास R की गणना कीजिए।"
+      },
+      "options": [
+        {
+          "en": "6 m",
+          "hi": "6 m"
+        },
+        {
+          "en": "8 m",
+          "hi": "8 m"
+        },
+        {
+          "en": "3 m",
+          "hi": "3 m"
+        },
+        {
+          "en": "12 m",
+          "hi": "12 m"
+        }
+      ]
+    },
+    {
+      "id": "physics-mechanical-fluids_Q110",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "During horizontal range of tank jet, jet horizontal range R equals 10.8 m at geometric mean √(h(H-h)) = 3.6 m. Find factor 2.",
+        "hi": "टंकी छिद्र जेट क्षैतिज परास के दौरान गुणोत्तर माध्य = 3.6 m पर जेट क्षैतिज परास R = 10.8 m है। गुणक 2 ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        }
+      ]
+    },
+    {
+      "id": "physics-mechanical-fluids_Q111",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "A horizontal range of tank jet measurement yields jet horizontal range R = 15 m when factor 2 is 4. Determine geometric mean √(h(H-h)).",
+        "hi": "टंकी छिद्र जेट क्षैतिज परास मापन में गुणक 2 = 4 पर जेट क्षैतिज परास R = 15 m मिलता है। गुणोत्तर माध्य ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "1.88 m",
+          "hi": "1.88 m"
+        },
+        {
+          "en": "5.62 m",
+          "hi": "5.62 m"
+        },
+        {
+          "en": "3.75 m",
+          "hi": "3.75 m"
+        },
+        {
+          "en": "7.5 m",
+          "hi": "7.5 m"
+        }
+      ]
+    },
+    {
+      "id": "physics-mechanical-fluids_Q112",
+      "difficulty": "Easy",
+      "question": {
+        "en": "In horizontal range of tank jet, which physical principle governs jet horizontal range R?",
+        "hi": "टंकी छिद्र जेट क्षैतिज परास में जेट क्षैतिज परास R को कौन-सा भौतिक सिद्धांत नियंत्रित करता है?"
+      },
+      "options": [
+        {
+          "en": "Conservation of baryon number",
+          "hi": "बेरिऑन संख्या संरक्षण"
+        },
+        {
+          "en": "Meissner magnetic expulsion",
+          "hi": "माइस्नर चुंबकीय निष्कासन"
+        },
+        {
+          "en": "Pauli exclusion principle",
+          "hi": "पाउली अपवर्जन सिद्धांत"
+        },
+        {
+          "en": "Range is maximum (R_max = H) when orifice is at midpoint h = H/2",
+          "hi": "छिद्र मध्य बिंदु h = H/2 पर होने पर परास अधिकतम होता है"
+        }
+      ]
+    },
+    {
+      "id": "physics-mechanical-fluids_Q113",
+      "difficulty": "Hard",
+      "question": {
+        "en": "For horizontal range of tank jet at fixed geometric mean √(h(H-h)), how does doubling factor 2 affect jet horizontal range R?",
+        "hi": "नियत गुणोत्तर माध्य पर टंकी छिद्र जेट क्षैतिज परास में गुणक 2 दुगुना करने पर जेट क्षैतिज परास R पर क्या प्रभाव पड़ता है?"
+      },
+      "options": [
+        {
+          "en": "Doubles",
+          "hi": "दुगुना होता है"
+        },
+        {
+          "en": "Halves",
+          "hi": "आधा हो जाता है"
+        },
+        {
+          "en": "Becomes zero",
+          "hi": "शून्य हो जाता है"
+        },
+        {
+          "en": "Remains invariant",
+          "hi": "अपरिवर्तित रहता है"
+        }
+      ]
+    },
+    {
+      "id": "physics-mechanical-fluids_Q114",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "In falling drop terminal speed, Stokes mobility 2r²g/9η is 0.002 m⁴/(kg·s) and density diff Δρ is 900 kg/m³. Calculate terminal speed v_t.",
+        "hi": "गिरती बूँद सीमांत चाल में स्टोक्स गतिशीलता = 0.002 m⁴/(kg·s) तथा घनत्व अंतर Δρ = 900 kg/m³ है। सीमांत चाल v_t की गणना कीजिए।"
+      },
+      "options": [
+        {
+          "en": "2.7 m/s",
+          "hi": "2.7 m/s"
+        },
+        {
+          "en": "1.8 m/s",
+          "hi": "1.8 m/s"
+        },
+        {
+          "en": "3.6 m/s",
+          "hi": "3.6 m/s"
+        },
+        {
+          "en": "0.9 m/s",
+          "hi": "0.9 m/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-mechanical-fluids_Q115",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "A falling drop terminal speed measurement yields terminal speed v_t = 4.5 m/s when Stokes mobility 2r²g/9η is 0.004 m⁴/(kg·s). Determine density diff Δρ.",
+        "hi": "गिरती बूँद सीमांत चाल मापन में स्टोक्स गतिशीलता = 0.004 m⁴/(kg·s) पर सीमांत चाल v_t = 4.5 m/s मिलता है। घनत्व अंतर Δρ ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "562 kg/m³",
+          "hi": "562 kg/m³"
+        },
+        {
+          "en": "2250 kg/m³",
+          "hi": "2250 kg/m³"
+        },
+        {
+          "en": "1125 kg/m³",
+          "hi": "1125 kg/m³"
+        },
+        {
+          "en": "1127 kg/m³",
+          "hi": "1127 kg/m³"
+        }
+      ]
+    },
+    {
+      "id": "physics-mechanical-fluids_Q116",
+      "difficulty": "Easy",
+      "question": {
+        "en": "In falling drop terminal speed, which physical principle governs terminal speed v_t?",
+        "hi": "गिरती बूँद सीमांत चाल में सीमांत चाल v_t को कौन-सा भौतिक सिद्धांत नियंत्रित करता है?"
+      },
+      "options": [
+        {
+          "en": "Conservation of baryon number",
+          "hi": "बेरिऑन संख्या संरक्षण"
+        },
+        {
+          "en": "Meissner magnetic expulsion",
+          "hi": "माइस्नर चुंबकीय निष्कासन"
+        },
+        {
+          "en": "Pauli exclusion principle",
+          "hi": "पाउली अपवर्जन सिद्धांत"
+        },
+        {
+          "en": "Terminal speed scales with square of sphere radius r²",
+          "hi": "सीमांत चाल गोले की त्रिज्या के वर्ग r² के समानुपाती है"
+        }
+      ]
+    },
+    {
+      "id": "physics-mechanical-fluids_Q117",
+      "difficulty": "Hard",
+      "question": {
+        "en": "For falling drop terminal speed at fixed density diff Δρ, how does doubling Stokes mobility 2r²g/9η affect terminal speed v_t?",
+        "hi": "नियत घनत्व अंतर Δρ पर गिरती बूँद सीमांत चाल में स्टोक्स गतिशीलता दुगुना करने पर सीमांत चाल v_t पर क्या प्रभाव पड़ता है?"
+      },
+      "options": [
+        {
+          "en": "Doubles",
+          "hi": "दुगुना होता है"
+        },
+        {
+          "en": "Halves",
+          "hi": "आधा हो जाता है"
+        },
+        {
+          "en": "Becomes zero",
+          "hi": "शून्य हो जाता है"
+        },
+        {
+          "en": "Remains invariant",
+          "hi": "अपरिवर्तित रहता है"
+        }
+      ]
+    },
+    {
+      "id": "physics-mechanical-fluids_Q118",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "In mercury barometer column, mercury density ρ_Hg is 13600 kg/m³ and g·column height gh is 7.45 m²/s². Calculate atmospheric pressure P_atm.",
+        "hi": "पारा बैरोमीटर स्तंभ में पारा घनत्व ρ_Hg = 13600 kg/m³ तथा g·स्तंभ ऊँचाई gh = 7.45 m²/s² है। वायुमंडलीय दाब P_atm की गणना कीजिए।"
+      },
+      "options": [
+        {
+          "en": "151.98 kPa",
+          "hi": "151.98 kPa"
+        },
+        {
+          "en": "101.32 kPa",
+          "hi": "101.32 kPa"
+        },
+        {
+          "en": "202.64 kPa",
+          "hi": "202.64 kPa"
+        },
+        {
+          "en": "50.66 kPa",
+          "hi": "50.66 kPa"
+        }
+      ]
+    },
+    {
+      "id": "physics-mechanical-fluids_Q119",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "During mercury barometer column, atmospheric pressure P_atm equals 182.376 kPa at g·column height gh = 8.94 m²/s². Find mercury density ρ_Hg.",
+        "hi": "पारा बैरोमीटर स्तंभ के दौरान g·स्तंभ ऊँचाई gh = 8.94 m²/s² पर वायुमंडलीय दाब P_atm = 182.376 kPa है। पारा घनत्व ρ_Hg ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "10200 kg/m³",
+          "hi": "10200 kg/m³"
+        },
+        {
+          "en": "40800 kg/m³",
+          "hi": "40800 kg/m³"
+        },
+        {
+          "en": "20400 kg/m³",
+          "hi": "20400 kg/m³"
+        },
+        {
+          "en": "20402 kg/m³",
+          "hi": "20402 kg/m³"
+        }
+      ]
+    },
+    {
+      "id": "physics-mechanical-fluids_Q120",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "A mercury barometer column measurement yields atmospheric pressure P_atm = 253.3 kPa when mercury density ρ_Hg is 27200 kg/m³. Determine g·column height gh.",
+        "hi": "पारा बैरोमीटर स्तंभ मापन में पारा घनत्व ρ_Hg = 27200 kg/m³ पर वायुमंडलीय दाब P_atm = 253.3 kPa मिलता है। g·स्तंभ ऊँचाई gh ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "18.62 m²/s²",
+          "hi": "18.62 m²/s²"
+        },
+        {
+          "en": "4.66 m²/s²",
+          "hi": "4.66 m²/s²"
+        },
+        {
+          "en": "13.97 m²/s²",
+          "hi": "13.97 m²/s²"
+        },
+        {
+          "en": "9.31 m²/s²",
+          "hi": "9.31 m²/s²"
+        }
+      ]
+    },
+    {
+      "id": "physics-mechanical-fluids_Q121",
+      "difficulty": "Easy",
+      "question": {
+        "en": "In mercury barometer column, which physical principle governs atmospheric pressure P_atm?",
+        "hi": "पारा बैरोमीटर स्तंभ में वायुमंडलीय दाब P_atm को कौन-सा भौतिक सिद्धांत नियंत्रित करता है?"
+      },
+      "options": [
+        {
+          "en": "Vacuum above mercury column makes height independent of tube tilt",
+          "hi": "स्तंभ के ऊपर निर्वात होने से ऊर्ध्वाधर ऊँचाई झुकाव से स्वतंत्र है"
+        },
+        {
+          "en": "Conservation of baryon number",
+          "hi": "बेरिऑन संख्या संरक्षण"
+        },
+        {
+          "en": "Meissner magnetic expulsion",
+          "hi": "माइस्नर चुंबकीय निष्कासन"
+        },
+        {
+          "en": "Pauli exclusion principle",
+          "hi": "पाउली अपवर्जन सिद्धांत"
+        }
+      ]
+    },
+    {
+      "id": "physics-mechanical-fluids_Q122",
+      "difficulty": "Hard",
+      "question": {
+        "en": "For mercury barometer column at fixed g·column height gh, how does doubling mercury density ρ_Hg affect atmospheric pressure P_atm?",
+        "hi": "नियत g·स्तंभ ऊँचाई gh पर पारा बैरोमीटर स्तंभ में पारा घनत्व ρ_Hg दुगुना करने पर वायुमंडलीय दाब P_atm पर क्या प्रभाव पड़ता है?"
+      },
+      "options": [
+        {
+          "en": "Remains invariant",
+          "hi": "अपरिवर्तित रहता है"
+        },
+        {
+          "en": "Doubles",
+          "hi": "दुगुना होता है"
+        },
+        {
+          "en": "Halves",
+          "hi": "आधा हो जाता है"
+        },
+        {
+          "en": "Becomes zero",
+          "hi": "शून्य हो जाता है"
+        }
+      ]
+    },
+    {
+      "id": "physics-mechanical-fluids_Q123",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "In U-tube manometer head, manometer ρ_m·g is 136000 N/m³ and level difference Δh is 0.05 m. Calculate gauge pressure ΔP.",
+        "hi": "U-नली मैनोमीटर शीर्ष में मैनोमीटर ρ_m·g = 136000 N/m³ तथा स्तर अंतर Δh = 0.05 m है। गेज दाब ΔP की गणना कीजिए।"
+      },
+      "options": [
+        {
+          "en": "3.4 kPa",
+          "hi": "3.4 kPa"
+        },
+        {
+          "en": "10.2 kPa",
+          "hi": "10.2 kPa"
+        },
+        {
+          "en": "6.8 kPa",
+          "hi": "6.8 kPa"
+        },
+        {
+          "en": "13.6 kPa",
+          "hi": "13.6 kPa"
+        }
+      ]
+    },
+    {
+      "id": "physics-mechanical-fluids_Q124",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "During U-tube manometer head, gauge pressure ΔP equals 12.24 kPa at level difference Δh = 0.06 m. Find manometer ρ_m·g.",
+        "hi": "U-नली मैनोमीटर शीर्ष के दौरान स्तर अंतर Δh = 0.06 m पर गेज दाब ΔP = 12.24 kPa है। मैनोमीटर ρ_m·g ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "204002 N/m³",
+          "hi": "204002 N/m³"
+        },
+        {
+          "en": "102000 N/m³",
+          "hi": "102000 N/m³"
+        },
+        {
+          "en": "408000 N/m³",
+          "hi": "408000 N/m³"
+        },
+        {
+          "en": "204000 N/m³",
+          "hi": "204000 N/m³"
+        }
+      ]
+    },
+    {
+      "id": "physics-mechanical-fluids_Q125",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "A U-tube manometer head measurement yields gauge pressure ΔP = 17 kPa when manometer ρ_m·g is 272000 N/m³. Determine level difference Δh.",
+        "hi": "U-नली मैनोमीटर शीर्ष मापन में मैनोमीटर ρ_m·g = 272000 N/m³ पर गेज दाब ΔP = 17 kPa मिलता है। स्तर अंतर Δh ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "0.06 m",
+          "hi": "0.06 m"
+        },
+        {
+          "en": "0.12 m",
+          "hi": "0.12 m"
+        },
+        {
+          "en": "0.03 m",
+          "hi": "0.03 m"
+        },
+        {
+          "en": "0.09 m",
+          "hi": "0.09 m"
+        }
+      ]
+    },
+    {
+      "id": "physics-mechanical-fluids_Q126",
+      "difficulty": "Easy",
+      "question": {
+        "en": "In U-tube manometer head, which physical principle governs gauge pressure ΔP?",
+        "hi": "U-नली मैनोमीटर शीर्ष में गेज दाब ΔP को कौन-सा भौतिक सिद्धांत नियंत्रित करता है?"
+      },
+      "options": [
+        {
+          "en": "Pauli exclusion principle",
+          "hi": "पाउली अपवर्जन सिद्धांत"
+        },
+        {
+          "en": "Points at same horizontal level in same continuous static fluid have equal P",
+          "hi": "समान स्थैतिक द्रव में समान क्षैतिज स्तर पर दाब बराबर होता है"
+        },
+        {
+          "en": "Conservation of baryon number",
+          "hi": "बेरिऑन संख्या संरक्षण"
+        },
+        {
+          "en": "Meissner magnetic expulsion",
+          "hi": "माइस्नर चुंबकीय निष्कासन"
+        }
+      ]
+    },
+    {
+      "id": "physics-mechanical-fluids_Q127",
+      "difficulty": "Hard",
+      "question": {
+        "en": "For U-tube manometer head at fixed level difference Δh, how does doubling manometer ρ_m·g affect gauge pressure ΔP?",
+        "hi": "नियत स्तर अंतर Δh पर U-नली मैनोमीटर शीर्ष में मैनोमीटर ρ_m·g दुगुना करने पर गेज दाब ΔP पर क्या प्रभाव पड़ता है?"
+      },
+      "options": [
+        {
+          "en": "Becomes zero",
+          "hi": "शून्य हो जाता है"
+        },
+        {
+          "en": "Remains invariant",
+          "hi": "अपरिवर्तित रहता है"
+        },
+        {
+          "en": "Doubles",
+          "hi": "दुगुना होता है"
+        },
+        {
+          "en": "Halves",
+          "hi": "आधा हो जाता है"
+        }
+      ]
+    },
+    {
+      "id": "physics-mechanical-fluids_Q128",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "During liquid film slider equilibrium, restoring force F equals 0.013 N at wire slider length L = 0.12 m. Find double tension 2T.",
+        "hi": "द्रव फिल्म स्लाइडर संतुलन के दौरान तार स्लाइडर लंबाई L = 0.12 m पर प्रत्यानयन बल F = 0.013 N है। द्विगुण तनाव 2T ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "0.21 N/m",
+          "hi": "0.21 N/m"
+        },
+        {
+          "en": "0.05 N/m",
+          "hi": "0.05 N/m"
+        },
+        {
+          "en": "0.16 N/m",
+          "hi": "0.16 N/m"
+        },
+        {
+          "en": "0.1 N/m",
+          "hi": "0.1 N/m"
+        }
+      ]
+    },
+    {
+      "id": "physics-mechanical-fluids_Q129",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "A liquid film slider equilibrium measurement yields restoring force F = 0.018 N when double tension 2T is 0.14 N/m. Determine wire slider length L.",
+        "hi": "द्रव फिल्म स्लाइडर संतुलन मापन में द्विगुण तनाव 2T = 0.14 N/m पर प्रत्यानयन बल F = 0.018 N मिलता है। तार स्लाइडर लंबाई L ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "0.12 m",
+          "hi": "0.12 m"
+        },
+        {
+          "en": "0.25 m",
+          "hi": "0.25 m"
+        },
+        {
+          "en": "0.06 m",
+          "hi": "0.06 m"
+        },
+        {
+          "en": "0.19 m",
+          "hi": "0.19 m"
+        }
+      ]
+    },
+    {
+      "id": "physics-mechanical-fluids_Q130",
+      "difficulty": "Easy",
+      "question": {
+        "en": "In liquid film slider equilibrium, which physical principle governs restoring force F?",
+        "hi": "द्रव फिल्म स्लाइडर संतुलन में प्रत्यानयन बल F को कौन-सा भौतिक सिद्धांत नियंत्रित करता है?"
+      },
+      "options": [
+        {
+          "en": "Pauli exclusion principle",
+          "hi": "पाउली अपवर्जन सिद्धांत"
+        },
+        {
+          "en": "Two surfaces of soap film pull the movable wire inward",
+          "hi": "साबुन फिल्म के दोनों पृष्ठ चल तार को भीतर खींचते हैं"
+        },
+        {
+          "en": "Conservation of baryon number",
+          "hi": "बेरिऑन संख्या संरक्षण"
+        },
+        {
+          "en": "Meissner magnetic expulsion",
+          "hi": "माइस्नर चुंबकीय निष्कासन"
+        }
+      ]
+    },
+    {
+      "id": "physics-mechanical-fluids_Q131",
+      "difficulty": "Hard",
+      "question": {
+        "en": "For liquid film slider equilibrium at fixed wire slider length L, how does doubling double tension 2T affect restoring force F?",
+        "hi": "नियत तार स्लाइडर लंबाई L पर द्रव फिल्म स्लाइडर संतुलन में द्विगुण तनाव 2T दुगुना करने पर प्रत्यानयन बल F पर क्या प्रभाव पड़ता है?"
+      },
+      "options": [
+        {
+          "en": "Becomes zero",
+          "hi": "शून्य हो जाता है"
+        },
+        {
+          "en": "Remains invariant",
+          "hi": "अपरिवर्तित रहता है"
+        },
+        {
+          "en": "Doubles",
+          "hi": "दुगुना होता है"
+        },
+        {
+          "en": "Halves",
+          "hi": "आधा हो जाता है"
+        }
+      ]
+    },
+    {
+      "id": "physics-mechanical-fluids_Q132",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "In hydraulic press mechanical advantage, output area A₂ is 0.2 m² and inverse input area 1/A₁ is 1000 m⁻². Calculate mechanical advantage MA.",
+        "hi": "द्रवचालित प्रेस यांत्रिक लाभ में निर्गत क्षेत्रफल A₂ = 0.2 m² तथा व्युत्क्रम निविष्ट क्षेत्रफल = 1000 m⁻² है। यांत्रिक लाभ MA की गणना कीजिए।"
+      },
+      "options": [
+        {
+          "en": "202",
+          "hi": "202"
+        },
+        {
+          "en": "100",
+          "hi": "100"
+        },
+        {
+          "en": "400",
+          "hi": "400"
+        },
+        {
+          "en": "200",
+          "hi": "200"
+        }
+      ]
+    },
+    {
+      "id": "physics-mechanical-fluids_Q133",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "During hydraulic press mechanical advantage, mechanical advantage MA equals 360 at inverse input area 1/A₁ = 1200 m⁻². Find output area A₂.",
+        "hi": "द्रवचालित प्रेस यांत्रिक लाभ के दौरान व्युत्क्रम निविष्ट क्षेत्रफल = 1200 m⁻² पर यांत्रिक लाभ MA = 360 है। निर्गत क्षेत्रफल A₂ ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "0.3 m²",
+          "hi": "0.3 m²"
+        },
+        {
+          "en": "0.6 m²",
+          "hi": "0.6 m²"
+        },
+        {
+          "en": "0.15 m²",
+          "hi": "0.15 m²"
+        },
+        {
+          "en": "0.45 m²",
+          "hi": "0.45 m²"
+        }
+      ]
+    },
+    {
+      "id": "physics-mechanical-fluids_Q134",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "A hydraulic press mechanical advantage measurement yields mechanical advantage MA = 500 when output area A₂ is 0.4 m². Determine inverse input area 1/A₁.",
+        "hi": "द्रवचालित प्रेस यांत्रिक लाभ मापन में निर्गत क्षेत्रफल A₂ = 0.4 m² पर यांत्रिक लाभ MA = 500 मिलता है। व्युत्क्रम निविष्ट क्षेत्रफल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "2500 m⁻²",
+          "hi": "2500 m⁻²"
+        },
+        {
+          "en": "1250 m⁻²",
+          "hi": "1250 m⁻²"
+        },
+        {
+          "en": "1252 m⁻²",
+          "hi": "1252 m⁻²"
+        },
+        {
+          "en": "625 m⁻²",
+          "hi": "625 m⁻²"
+        }
+      ]
+    },
+    {
+      "id": "physics-mechanical-fluids_Q135",
+      "difficulty": "Easy",
+      "question": {
+        "en": "In hydraulic press mechanical advantage, which physical principle governs mechanical advantage MA?",
+        "hi": "द्रवचालित प्रेस यांत्रिक लाभ में यांत्रिक लाभ MA को कौन-सा भौतिक सिद्धांत नियंत्रित करता है?"
+      },
+      "options": [
+        {
+          "en": "Meissner magnetic expulsion",
+          "hi": "माइस्नर चुंबकीय निष्कासन"
+        },
+        {
+          "en": "Pauli exclusion principle",
+          "hi": "पाउली अपवर्जन सिद्धांत"
+        },
+        {
+          "en": "Ideal hydraulic press conserves work: F₁d₁ = F₂d₂",
+          "hi": "आदर्श द्रवचालित प्रेस में कार्य संरक्षित रहता है: F₁d₁ = F₂d₂"
+        },
+        {
+          "en": "Conservation of baryon number",
+          "hi": "बेरिऑन संख्या संरक्षण"
+        }
+      ]
+    },
+    {
+      "id": "physics-mechanical-fluids_Q136",
+      "difficulty": "Hard",
+      "question": {
+        "en": "For hydraulic press mechanical advantage at fixed inverse input area 1/A₁, how does doubling output area A₂ affect mechanical advantage MA?",
+        "hi": "नियत व्युत्क्रम निविष्ट क्षेत्रफल पर द्रवचालित प्रेस यांत्रिक लाभ में निर्गत क्षेत्रफल A₂ दुगुना करने पर यांत्रिक लाभ MA पर क्या प्रभाव पड़ता है?"
+      },
+      "options": [
+        {
+          "en": "Halves",
+          "hi": "आधा हो जाता है"
+        },
+        {
+          "en": "Becomes zero",
+          "hi": "शून्य हो जाता है"
+        },
+        {
+          "en": "Remains invariant",
+          "hi": "अपरिवर्तित रहता है"
+        },
+        {
+          "en": "Doubles",
+          "hi": "दुगुना होता है"
+        }
+      ]
+    },
+    {
+      "id": "physics-mechanical-fluids_Q137",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "During coalescing droplets energy release, heat released ΔU equals 0.001 J at area reduction ΔA_net = 0.006 m². Find surface tension T.",
+        "hi": "बूँदों के संलयन से ऊर्जा मुक्ति के दौरान क्षेत्रफल कमी ΔA_net = 0.006 m² पर मुक्त ऊष्मा ΔU = 0.001 J है। पृष्ठ तनाव T ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "0.11 N/m",
+          "hi": "0.11 N/m"
+        },
+        {
+          "en": "0.22 N/m",
+          "hi": "0.22 N/m"
+        },
+        {
+          "en": "0.05 N/m",
+          "hi": "0.05 N/m"
+        },
+        {
+          "en": "0.16 N/m",
+          "hi": "0.16 N/m"
+        }
+      ]
+    },
+    {
+      "id": "physics-mechanical-fluids_Q138",
+      "difficulty": "Easy",
+      "question": {
+        "en": "In coalescing droplets energy release, which physical principle governs heat released ΔU?",
+        "hi": "बूँदों के संलयन से ऊर्जा मुक्ति में मुक्त ऊष्मा ΔU को कौन-सा भौतिक सिद्धांत नियंत्रित करता है?"
+      },
+      "options": [
+        {
+          "en": "Pauli exclusion principle",
+          "hi": "पाउली अपवर्जन सिद्धांत"
+        },
+        {
+          "en": "Coalescence reduces total surface area and raises droplet temperature",
+          "hi": "संलयन से कुल पृष्ठीय क्षेत्रफल घटता है व ताप बढ़ता है"
+        },
+        {
+          "en": "Conservation of baryon number",
+          "hi": "बेरिऑन संख्या संरक्षण"
+        },
+        {
+          "en": "Meissner magnetic expulsion",
+          "hi": "माइस्नर चुंबकीय निष्कासन"
+        }
+      ]
+    },
+    {
+      "id": "physics-mechanical-fluids_Q139",
+      "difficulty": "Hard",
+      "question": {
+        "en": "For coalescing droplets energy release at fixed area reduction ΔA_net, how does doubling surface tension T affect heat released ΔU?",
+        "hi": "नियत क्षेत्रफल कमी ΔA_net पर बूँदों के संलयन से ऊर्जा मुक्ति में पृष्ठ तनाव T दुगुना करने पर मुक्त ऊष्मा ΔU पर क्या प्रभाव पड़ता है?"
+      },
+      "options": [
+        {
+          "en": "Becomes zero",
+          "hi": "शून्य हो जाता है"
+        },
+        {
+          "en": "Remains invariant",
+          "hi": "अपरिवर्तित रहता है"
+        },
+        {
+          "en": "Doubles",
+          "hi": "दुगुना होता है"
+        },
+        {
+          "en": "Halves",
+          "hi": "आधा हो जाता है"
+        }
+      ]
+    },
+    {
+      "id": "physics-mechanical-fluids_Q140",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "In atomizer spray pressure drop, half air density ½ρ is 0.6 kg/m³ and air speed squared v_air² is 400 m²/s². Calculate suction pressure ΔP.",
+        "hi": "कणित्र स्प्रे दाबांतर में अर्ध वायु घनत्व ½ρ = 0.6 kg/m³ तथा वायु चाल वर्ग = 400 m²/s² है। चूषण दाब ΔP की गणना कीजिए।"
+      },
+      "options": [
+        {
+          "en": "242 Pa",
+          "hi": "242 Pa"
+        },
+        {
+          "en": "120 Pa",
+          "hi": "120 Pa"
+        },
+        {
+          "en": "480 Pa",
+          "hi": "480 Pa"
+        },
+        {
+          "en": "240 Pa",
+          "hi": "240 Pa"
+        }
+      ]
+    },
+    {
+      "id": "physics-mechanical-fluids_Q141",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "During atomizer spray pressure drop, suction pressure ΔP equals 432 Pa at air speed squared v_air² = 480 m²/s². Find half air density ½ρ.",
+        "hi": "कणित्र स्प्रे दाबांतर के दौरान वायु चाल वर्ग = 480 m²/s² पर चूषण दाब ΔP = 432 Pa है। अर्ध वायु घनत्व ½ρ ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "0.9 kg/m³",
+          "hi": "0.9 kg/m³"
+        },
+        {
+          "en": "1.8 kg/m³",
+          "hi": "1.8 kg/m³"
+        },
+        {
+          "en": "0.45 kg/m³",
+          "hi": "0.45 kg/m³"
+        },
+        {
+          "en": "1.35 kg/m³",
+          "hi": "1.35 kg/m³"
+        }
+      ]
+    },
+    {
+      "id": "physics-mechanical-fluids_Q142",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "A atomizer spray pressure drop measurement yields suction pressure ΔP = 600 Pa when half air density ½ρ is 1.2 kg/m³. Determine air speed squared v_air².",
+        "hi": "कणित्र स्प्रे दाबांतर मापन में अर्ध वायु घनत्व ½ρ = 1.2 kg/m³ पर चूषण दाब ΔP = 600 Pa मिलता है। वायु चाल वर्ग ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "1000 m²/s²",
+          "hi": "1000 m²/s²"
+        },
+        {
+          "en": "500 m²/s²",
+          "hi": "500 m²/s²"
+        },
+        {
+          "en": "502 m²/s²",
+          "hi": "502 m²/s²"
+        },
+        {
+          "en": "250 m²/s²",
+          "hi": "250 m²/s²"
+        }
+      ]
+    },
+    {
+      "id": "physics-mechanical-fluids_Q143",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Compute the quadratic P_g when fluid density ρ = 2 kg/m³ and column depth gh = 2 m²/s² in Gauge Pressure.",
+        "hi": "Gauge Pressure में द्रव घनत्व ρ = 2 kg/m³ तथा स्तंभ गहराई gh = 2 m²/s² होने पर द्विघात गेज दाब P_g की गणना कीजिए।"
+      },
+      "options": [
+        {
+          "en": "2 kPa",
+          "hi": "2 kPa"
+        },
+        {
+          "en": "11 kPa",
+          "hi": "11 kPa"
+        },
+        {
+          "en": "4 kPa",
+          "hi": "4 kPa"
+        },
+        {
+          "en": "8 kPa",
+          "hi": "8 kPa"
+        }
+      ]
+    },
+    {
+      "id": "physics-mechanical-fluids_Q144",
+      "difficulty": "Hard",
+      "question": {
+        "en": "For fluid density ρ = 4 kg/m³, the resulting quadratic P_g is 18 kPa. Determine the magnitude of column depth gh.",
+        "hi": "द्रव घनत्व ρ = 4 kg/m³ के लिए परिणामी द्विघात गेज दाब P_g 18 kPa है। स्तंभ गहराई gh का परिमाण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "6 m²/s²",
+          "hi": "6 m²/s²"
+        },
+        {
+          "en": "1 m²/s²",
+          "hi": "1 m²/s²"
+        },
+        {
+          "en": "7 m²/s²",
+          "hi": "7 m²/s²"
+        },
+        {
+          "en": "3 m²/s²",
+          "hi": "3 m²/s²"
+        }
+      ]
+    },
+    {
+      "id": "physics-mechanical-fluids_Q145",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Given quadratic P_g = 48 kPa and column depth gh = 4 m²/s², evaluate fluid density ρ for this Gauge Pressure configuration.",
+        "hi": "दिया गया है कि द्विघात गेज दाब P_g = 48 kPa और स्तंभ गहराई gh = 4 m²/s², तो इस Gauge Pressure विन्यास के लिए द्रव घनत्व ρ ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "6 kg/m³",
+          "hi": "6 kg/m³"
+        },
+        {
+          "en": "12 kg/m³",
+          "hi": "12 kg/m³"
+        },
+        {
+          "en": "3 kg/m³",
+          "hi": "3 kg/m³"
+        },
+        {
+          "en": "16 kg/m³",
+          "hi": "16 kg/m³"
+        }
+      ]
+    },
+    {
+      "id": "physics-mechanical-fluids_Q146",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "How does quadratic P_g change in Gauge Pressure if column depth gh is tripled while fluid density ρ is halved?",
+        "hi": "Gauge Pressure में यदि स्तंभ गहराई gh को तिगुना और द्रव घनत्व ρ को आधा कर दिया जाए, तो द्विघात गेज दाब P_g कैसे बदलेगा?"
+      },
+      "options": [
+        {
+          "en": "Becomes 3 times",
+          "hi": "3 गुना हो जाता है"
+        },
+        {
+          "en": "Becomes 4.5 times",
+          "hi": "4.5 गुना हो जाता है"
+        },
+        {
+          "en": "Becomes 1.5 times",
+          "hi": "1.5 गुना हो जाता है"
+        },
+        {
+          "en": "Becomes 9 times",
+          "hi": "9 गुना हो जाता है"
+        }
+      ]
+    },
+    {
+      "id": "physics-mechanical-fluids_Q147",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Compute the quadratic F_2 when input force F_1 = 4 N and area ratio A₂/A₁ = 2  in Hydraulic Lift.",
+        "hi": "Hydraulic Lift में इनपुट बल F_1 = 4 N तथा क्षेत्रफल अनुपात A₂/A₁ = 2  होने पर द्विघात आउटपुट बल F_2 की गणना कीजिए।"
+      },
+      "options": [
+        {
+          "en": "4 N",
+          "hi": "4 N"
+        },
+        {
+          "en": "18 N",
+          "hi": "18 N"
+        },
+        {
+          "en": "8 N",
+          "hi": "8 N"
+        },
+        {
+          "en": "16 N",
+          "hi": "16 N"
+        }
+      ]
+    },
+    {
+      "id": "physics-mechanical-fluids_Q148",
+      "difficulty": "Hard",
+      "question": {
+        "en": "For input force F_1 = 8 N, the resulting quadratic F_2 is 36 N. Determine the magnitude of area ratio A₂/A₁.",
+        "hi": "इनपुट बल F_1 = 8 N के लिए परिणामी द्विघात आउटपुट बल F_2 36 N है। क्षेत्रफल अनुपात A₂/A₁ का परिमाण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        },
+        {
+          "en": "7",
+          "hi": "7"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        }
+      ]
+    },
+    {
+      "id": "physics-mechanical-fluids_Q149",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Given quadratic F_2 = 96 N and area ratio A₂/A₁ = 4, evaluate input force F_1 for this Hydraulic Lift configuration.",
+        "hi": "दिया गया है कि द्विघात आउटपुट बल F_2 = 96 N और क्षेत्रफल अनुपात A₂/A₁ = 4, तो इस Hydraulic Lift विन्यास के लिए इनपुट बल F_1 ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "12 N",
+          "hi": "12 N"
+        },
+        {
+          "en": "24 N",
+          "hi": "24 N"
+        },
+        {
+          "en": "6 N",
+          "hi": "6 N"
+        },
+        {
+          "en": "22 N",
+          "hi": "22 N"
+        }
+      ]
+    },
+    {
+      "id": "physics-mechanical-fluids_Q150",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "How does quadratic F_2 change in Hydraulic Lift if area ratio A₂/A₁ is tripled while input force F_1 is halved?",
+        "hi": "Hydraulic Lift में यदि क्षेत्रफल अनुपात A₂/A₁ को तिगुना और इनपुट बल F_1 को आधा कर दिया जाए, तो द्विघात आउटपुट बल F_2 कैसे बदलेगा?"
+      },
+      "options": [
+        {
+          "en": "Becomes 3 times",
+          "hi": "3 गुना हो जाता है"
+        },
+        {
+          "en": "Becomes 4.5 times",
+          "hi": "4.5 गुना हो जाता है"
+        },
+        {
+          "en": "Becomes 1.5 times",
+          "hi": "1.5 गुना हो जाता है"
+        },
+        {
+          "en": "Becomes 9 times",
+          "hi": "9 गुना हो जाता है"
+        }
+      ]
+    },
+    {
+      "id": "physics-mechanical-fluids_Q151",
+      "difficulty": "Very Hard",
+      "question": {
+        "en": "Water rises to a vertical height of 4 cm in a vertical capillary tube. If the tube is tilted by 60° from the vertical (remaining sufficiently long), what is the length of the water column in the tube?",
+        "hi": "एक ऊर्ध्वाधर केशनली में जल 4 cm ऊँचाई तक चढ़ता है। यदि नली को ऊर्ध्वाधर से 60° झुका दिया जाए (पर्याप्त लंबी मानते हुए), तो नली में जल स्तंभ की लंबाई क्या होगी?"
+      },
+      "options": [
+        {
+          "en": "4 cm",
+          "hi": "4 cm"
+        },
+        {
+          "en": "4√3 cm",
+          "hi": "4√3 cm"
+        },
+        {
+          "en": "8 cm",
+          "hi": "8 cm"
+        },
+        {
+          "en": "4/2 cm",
+          "hi": "4/2 cm"
+        }
+      ]
+    },
+    {
+      "id": "physics-mechanical-fluids_Q152",
+      "difficulty": "Very Hard",
+      "question": {
+        "en": "A cylindrical tank of cross-sectional area A is filled with water to height 20 m and has a small hole of area a = A/50 at its bottom (g = 10 m/s²). How much time does it take for the water level to drop from 20 m to 5 m?",
+        "hi": "A अनुप्रस्थ काट क्षेत्रफल वाले एक बेलनाकार टैंक में 20 m ऊँचाई तक जल भरा है और तली में a = A/50 क्षेत्रफल का एक छोटा छिद्र है (g = 10 m/s²)। जल स्तर को 20 m से 5 m तक गिरने में कितना समय लगेगा?"
+      },
+      "options": [
+        {
+          "en": "25 s",
+          "hi": "25 s"
+        },
+        {
+          "en": "50 s",
+          "hi": "50 s"
+        },
+        {
+          "en": "60 s",
+          "hi": "60 s"
+        },
+        {
+          "en": "100 s",
+          "hi": "100 s"
+        }
+      ]
+    },
+    {
+      "id": "physics-mechanical-fluids_Q153",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Compute the quadratic F_B when displaced mass m_d = 6 kg and gravity g = 2 m/s² in Upthrust Force.",
+        "hi": "Upthrust Force में विस्थापित द्रव्यमान m_d = 6 kg तथा गुरुत्वीय त्वरण g = 2 m/s² होने पर द्विघात उत्प्लावन बल F_B की गणना कीजिए।"
+      },
+      "options": [
+        {
+          "en": "6 N",
+          "hi": "6 N"
+        },
+        {
+          "en": "22 N",
+          "hi": "22 N"
+        },
+        {
+          "en": "12 N",
+          "hi": "12 N"
+        },
+        {
+          "en": "24 N",
+          "hi": "24 N"
+        }
+      ]
+    },
+    {
+      "id": "physics-mechanical-fluids_Q154",
+      "difficulty": "Hard",
+      "question": {
+        "en": "For displaced mass m_d = 12 kg, the resulting quadratic F_B is 54 N. Determine the magnitude of gravity g.",
+        "hi": "विस्थापित द्रव्यमान m_d = 12 kg के लिए परिणामी द्विघात उत्प्लावन बल F_B 54 N है। गुरुत्वीय त्वरण g का परिमाण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "6 m/s²",
+          "hi": "6 m/s²"
+        },
+        {
+          "en": "1 m/s²",
+          "hi": "1 m/s²"
+        },
+        {
+          "en": "7 m/s²",
+          "hi": "7 m/s²"
+        },
+        {
+          "en": "3 m/s²",
+          "hi": "3 m/s²"
+        }
+      ]
+    },
+    {
+      "id": "physics-mechanical-fluids_Q155",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Given quadratic F_B = 144 N and gravity g = 4 m/s², evaluate displaced mass m_d for this Upthrust Force configuration.",
+        "hi": "दिया गया है कि द्विघात उत्प्लावन बल F_B = 144 N और गुरुत्वीय त्वरण g = 4 m/s², तो इस Upthrust Force विन्यास के लिए विस्थापित द्रव्यमान m_d ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "18 kg",
+          "hi": "18 kg"
+        },
+        {
+          "en": "36 kg",
+          "hi": "36 kg"
+        },
+        {
+          "en": "9 kg",
+          "hi": "9 kg"
+        },
+        {
+          "en": "28 kg",
+          "hi": "28 kg"
+        }
+      ]
+    },
+    {
+      "id": "physics-mechanical-fluids_Q156",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "How does quadratic F_B change in Upthrust Force if gravity g is tripled while displaced mass m_d is halved?",
+        "hi": "Upthrust Force में यदि गुरुत्वीय त्वरण g को तिगुना और विस्थापित द्रव्यमान m_d को आधा कर दिया जाए, तो द्विघात उत्प्लावन बल F_B कैसे बदलेगा?"
+      },
+      "options": [
+        {
+          "en": "Becomes 3 times",
+          "hi": "3 गुना हो जाता है"
+        },
+        {
+          "en": "Becomes 4.5 times",
+          "hi": "4.5 गुना हो जाता है"
+        },
+        {
+          "en": "Becomes 1.5 times",
+          "hi": "1.5 गुना हो जाता है"
+        },
+        {
+          "en": "Becomes 9 times",
+          "hi": "9 गुना हो जाता है"
+        }
+      ]
+    },
+    {
+      "id": "physics-mechanical-fluids_Q157",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Compute the quadratic Q when pipe area A = 8 cm² and flow speed v = 2 m/s in Volume Flow Rate.",
+        "hi": "Volume Flow Rate में पाइप क्षेत्रफल A = 8 cm² तथा प्रवाह चाल v = 2 m/s होने पर द्विघात आयतन प्रवाह दर Q की गणना कीजिए।"
+      },
+      "options": [
+        {
+          "en": "8 L/s",
+          "hi": "8 L/s"
+        },
+        {
+          "en": "26 L/s",
+          "hi": "26 L/s"
+        },
+        {
+          "en": "16 L/s",
+          "hi": "16 L/s"
+        },
+        {
+          "en": "32 L/s",
+          "hi": "32 L/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-mechanical-fluids_Q158",
+      "difficulty": "Hard",
+      "question": {
+        "en": "For pipe area A = 16 cm², the resulting quadratic Q is 72 L/s. Determine the magnitude of flow speed v.",
+        "hi": "पाइप क्षेत्रफल A = 16 cm² के लिए परिणामी द्विघात आयतन प्रवाह दर Q 72 L/s है। प्रवाह चाल v का परिमाण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "6 m/s",
+          "hi": "6 m/s"
+        },
+        {
+          "en": "1 m/s",
+          "hi": "1 m/s"
+        },
+        {
+          "en": "7 m/s",
+          "hi": "7 m/s"
+        },
+        {
+          "en": "3 m/s",
+          "hi": "3 m/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-mechanical-fluids_Q159",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Given quadratic Q = 192 L/s and flow speed v = 4 m/s, evaluate pipe area A for this Volume Flow Rate configuration.",
+        "hi": "दिया गया है कि द्विघात आयतन प्रवाह दर Q = 192 L/s और प्रवाह चाल v = 4 m/s, तो इस Volume Flow Rate विन्यास के लिए पाइप क्षेत्रफल A ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "24 cm²",
+          "hi": "24 cm²"
+        },
+        {
+          "en": "48 cm²",
+          "hi": "48 cm²"
+        },
+        {
+          "en": "12 cm²",
+          "hi": "12 cm²"
+        },
+        {
+          "en": "34 cm²",
+          "hi": "34 cm²"
+        }
+      ]
+    },
+    {
+      "id": "physics-mechanical-fluids_Q160",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "How does quadratic Q change in Volume Flow Rate if flow speed v is tripled while pipe area A is halved?",
+        "hi": "Volume Flow Rate में यदि प्रवाह चाल v को तिगुना और पाइप क्षेत्रफल A को आधा कर दिया जाए, तो द्विघात आयतन प्रवाह दर Q कैसे बदलेगा?"
+      },
+      "options": [
+        {
+          "en": "Becomes 3 times",
+          "hi": "3 गुना हो जाता है"
+        },
+        {
+          "en": "Becomes 4.5 times",
+          "hi": "4.5 गुना हो जाता है"
+        },
+        {
+          "en": "Becomes 1.5 times",
+          "hi": "1.5 गुना हो जाता है"
+        },
+        {
+          "en": "Becomes 9 times",
+          "hi": "9 गुना हो जाता है"
+        }
+      ]
+    },
+    {
+      "id": "physics-mechanical-fluids_Q161",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Compute the quadratic P_dyn when density ρ/2 = 10 kg/m³ and speed squared v² = 2 m²/s² in Dynamic Pressure.",
+        "hi": "Dynamic Pressure में घनत्व ρ/2 = 10 kg/m³ तथा चाल वर्ग v² = 2 m²/s² होने पर द्विघात गतिक दाब P_dyn की गणना कीजिए।"
+      },
+      "options": [
+        {
+          "en": "10 Pa",
+          "hi": "10 Pa"
+        },
+        {
+          "en": "30 Pa",
+          "hi": "30 Pa"
+        },
+        {
+          "en": "20 Pa",
+          "hi": "20 Pa"
+        },
+        {
+          "en": "40 Pa",
+          "hi": "40 Pa"
+        }
+      ]
+    },
+    {
+      "id": "physics-mechanical-fluids_Q162",
+      "difficulty": "Hard",
+      "question": {
+        "en": "For density ρ/2 = 20 kg/m³, the resulting quadratic P_dyn is 90 Pa. Determine the magnitude of speed squared v².",
+        "hi": "घनत्व ρ/2 = 20 kg/m³ के लिए परिणामी द्विघात गतिक दाब P_dyn 90 Pa है। चाल वर्ग v² का परिमाण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "6 m²/s²",
+          "hi": "6 m²/s²"
+        },
+        {
+          "en": "1 m²/s²",
+          "hi": "1 m²/s²"
+        },
+        {
+          "en": "7 m²/s²",
+          "hi": "7 m²/s²"
+        },
+        {
+          "en": "3 m²/s²",
+          "hi": "3 m²/s²"
+        }
+      ]
+    },
+    {
+      "id": "physics-mechanical-fluids_Q163",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Given quadratic P_dyn = 240 Pa and speed squared v² = 4 m²/s², evaluate density ρ/2 for this Dynamic Pressure configuration.",
+        "hi": "दिया गया है कि द्विघात गतिक दाब P_dyn = 240 Pa और चाल वर्ग v² = 4 m²/s², तो इस Dynamic Pressure विन्यास के लिए घनत्व ρ/2 ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "30 kg/m³",
+          "hi": "30 kg/m³"
+        },
+        {
+          "en": "60 kg/m³",
+          "hi": "60 kg/m³"
+        },
+        {
+          "en": "15 kg/m³",
+          "hi": "15 kg/m³"
+        },
+        {
+          "en": "40 kg/m³",
+          "hi": "40 kg/m³"
+        }
+      ]
+    },
+    {
+      "id": "physics-mechanical-fluids_Q164",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "How does quadratic P_dyn change in Dynamic Pressure if speed squared v² is tripled while density ρ/2 is halved?",
+        "hi": "Dynamic Pressure में यदि चाल वर्ग v² को तिगुना और घनत्व ρ/2 को आधा कर दिया जाए, तो द्विघात गतिक दाब P_dyn कैसे बदलेगा?"
+      },
+      "options": [
+        {
+          "en": "Becomes 3 times",
+          "hi": "3 गुना हो जाता है"
+        },
+        {
+          "en": "Becomes 4.5 times",
+          "hi": "4.5 गुना हो जाता है"
+        },
+        {
+          "en": "Becomes 1.5 times",
+          "hi": "1.5 गुना हो जाता है"
+        },
+        {
+          "en": "Becomes 9 times",
+          "hi": "9 गुना हो जाता है"
+        }
+      ]
+    },
+    {
+      "id": "physics-mechanical-fluids_Q165",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Compute the quadratic F_jet when mass flow rate dm/dt = 12 kg/s and efflux speed v = 2 m/s in Efflux Momentum.",
+        "hi": "Efflux Momentum में द्रव्यमान प्रवाह दर = 12 kg/s तथा बहिःस्राव चाल v = 2 m/s होने पर द्विघात जेट प्रणोद F_jet की गणना कीजिए।"
+      },
+      "options": [
+        {
+          "en": "12 N",
+          "hi": "12 N"
+        },
+        {
+          "en": "34 N",
+          "hi": "34 N"
+        },
+        {
+          "en": "24 N",
+          "hi": "24 N"
+        },
+        {
+          "en": "48 N",
+          "hi": "48 N"
+        }
+      ]
+    },
+    {
+      "id": "physics-mechanical-fluids_Q166",
+      "difficulty": "Hard",
+      "question": {
+        "en": "For mass flow rate dm/dt = 24 kg/s, the resulting quadratic F_jet is 108 N. Determine the magnitude of efflux speed v.",
+        "hi": "द्रव्यमान प्रवाह दर = 24 kg/s के लिए परिणामी द्विघात जेट प्रणोद F_jet 108 N है। बहिःस्राव चाल v का परिमाण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "6 m/s",
+          "hi": "6 m/s"
+        },
+        {
+          "en": "1 m/s",
+          "hi": "1 m/s"
+        },
+        {
+          "en": "7 m/s",
+          "hi": "7 m/s"
+        },
+        {
+          "en": "3 m/s",
+          "hi": "3 m/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-mechanical-fluids_Q167",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Given quadratic F_jet = 288 N and efflux speed v = 4 m/s, evaluate mass flow rate dm/dt for this Efflux Momentum configuration.",
+        "hi": "दिया गया है कि द्विघात जेट प्रणोद F_jet = 288 N और बहिःस्राव चाल v = 4 m/s, तो इस Efflux Momentum विन्यास के लिए द्रव्यमान प्रवाह दर ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "36 kg/s",
+          "hi": "36 kg/s"
+        },
+        {
+          "en": "72 kg/s",
+          "hi": "72 kg/s"
+        },
+        {
+          "en": "18 kg/s",
+          "hi": "18 kg/s"
+        },
+        {
+          "en": "46 kg/s",
+          "hi": "46 kg/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-mechanical-fluids_Q168",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "How does quadratic F_jet change in Efflux Momentum if efflux speed v is tripled while mass flow rate dm/dt is halved?",
+        "hi": "Efflux Momentum में यदि बहिःस्राव चाल v को तिगुना और द्रव्यमान प्रवाह दर को आधा कर दिया जाए, तो द्विघात जेट प्रणोद F_jet कैसे बदलेगा?"
+      },
+      "options": [
+        {
+          "en": "Becomes 3 times",
+          "hi": "3 गुना हो जाता है"
+        },
+        {
+          "en": "Becomes 4.5 times",
+          "hi": "4.5 गुना हो जाता है"
+        },
+        {
+          "en": "Becomes 1.5 times",
+          "hi": "1.5 गुना हो जाता है"
+        },
+        {
+          "en": "Becomes 9 times",
+          "hi": "9 गुना हो जाता है"
+        }
+      ]
+    },
+    {
+      "id": "physics-mechanical-fluids_Q169",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Compute the quadratic F_v when viscosity η = 14 Pa·s and area × velocity gradient = 2 m²/s in Newton Viscous Force.",
+        "hi": "Newton Viscous Force में श्यानता η = 14 Pa·s तथा क्षेत्रफल × वेग प्रवणता = 2 m²/s होने पर द्विघात श्यान बल F_v की गणना कीजिए।"
+      },
+      "options": [
+        {
+          "en": "14 mN",
+          "hi": "14 mN"
+        },
+        {
+          "en": "38 mN",
+          "hi": "38 mN"
+        },
+        {
+          "en": "28 mN",
+          "hi": "28 mN"
+        },
+        {
+          "en": "56 mN",
+          "hi": "56 mN"
+        }
+      ]
+    },
+    {
+      "id": "physics-mechanical-fluids_Q170",
+      "difficulty": "Hard",
+      "question": {
+        "en": "For viscosity η = 28 Pa·s, the resulting quadratic F_v is 126 mN. Determine the magnitude of area × velocity gradient.",
+        "hi": "श्यानता η = 28 Pa·s के लिए परिणामी द्विघात श्यान बल F_v 126 mN है। क्षेत्रफल × वेग प्रवणता का परिमाण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "6 m²/s",
+          "hi": "6 m²/s"
+        },
+        {
+          "en": "1 m²/s",
+          "hi": "1 m²/s"
+        },
+        {
+          "en": "7 m²/s",
+          "hi": "7 m²/s"
+        },
+        {
+          "en": "3 m²/s",
+          "hi": "3 m²/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-mechanical-fluids_Q171",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Given quadratic F_v = 336 mN and area × velocity gradient = 4 m²/s, evaluate viscosity η for this Newton Viscous Force configuration.",
+        "hi": "दिया गया है कि द्विघात श्यान बल F_v = 336 mN और क्षेत्रफल × वेग प्रवणता = 4 m²/s, तो इस Newton Viscous Force विन्यास के लिए श्यानता η ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "42 Pa·s",
+          "hi": "42 Pa·s"
+        },
+        {
+          "en": "84 Pa·s",
+          "hi": "84 Pa·s"
+        },
+        {
+          "en": "21 Pa·s",
+          "hi": "21 Pa·s"
+        },
+        {
+          "en": "52 Pa·s",
+          "hi": "52 Pa·s"
+        }
+      ]
+    },
+    {
+      "id": "physics-mechanical-fluids_Q172",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "How does quadratic F_v change in Newton Viscous Force if area × velocity gradient is tripled while viscosity η is halved?",
+        "hi": "Newton Viscous Force में यदि क्षेत्रफल × वेग प्रवणता को तिगुना और श्यानता η को आधा कर दिया जाए, तो द्विघात श्यान बल F_v कैसे बदलेगा?"
+      },
+      "options": [
+        {
+          "en": "Becomes 3 times",
+          "hi": "3 गुना हो जाता है"
+        },
+        {
+          "en": "Becomes 4.5 times",
+          "hi": "4.5 गुना हो जाता है"
+        },
+        {
+          "en": "Becomes 1.5 times",
+          "hi": "1.5 गुना हो जाता है"
+        },
+        {
+          "en": "Becomes 9 times",
+          "hi": "9 गुना हो जाता है"
+        }
+      ]
+    },
+    {
+      "id": "physics-mechanical-fluids_Q173",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Compute the quadratic F_d when factor 6πηr = 16 N·s/m and sphere speed v = 2 m/s in Viscous Drag.",
+        "hi": "Viscous Drag में गुणक 6πηr = 16 N·s/m तथा गोले की चाल v = 2 m/s होने पर द्विघात श्यान कर्षण F_d की गणना कीजिए।"
+      },
+      "options": [
+        {
+          "en": "16 mN",
+          "hi": "16 mN"
+        },
+        {
+          "en": "42 mN",
+          "hi": "42 mN"
+        },
+        {
+          "en": "32 mN",
+          "hi": "32 mN"
+        },
+        {
+          "en": "64 mN",
+          "hi": "64 mN"
+        }
+      ]
+    },
+    {
+      "id": "physics-mechanical-fluids_Q174",
+      "difficulty": "Hard",
+      "question": {
+        "en": "For factor 6πηr = 32 N·s/m, the resulting quadratic F_d is 144 mN. Determine the magnitude of sphere speed v.",
+        "hi": "गुणक 6πηr = 32 N·s/m के लिए परिणामी द्विघात श्यान कर्षण F_d 144 mN है। गोले की चाल v का परिमाण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "6 m/s",
+          "hi": "6 m/s"
+        },
+        {
+          "en": "1 m/s",
+          "hi": "1 m/s"
+        },
+        {
+          "en": "7 m/s",
+          "hi": "7 m/s"
+        },
+        {
+          "en": "3 m/s",
+          "hi": "3 m/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-mechanical-fluids_Q175",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Given quadratic F_d = 384 mN and sphere speed v = 4 m/s, evaluate factor 6πηr for this Viscous Drag configuration.",
+        "hi": "दिया गया है कि द्विघात श्यान कर्षण F_d = 384 mN और गोले की चाल v = 4 m/s, तो इस Viscous Drag विन्यास के लिए गुणक 6πηr ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "48 N·s/m",
+          "hi": "48 N·s/m"
+        },
+        {
+          "en": "96 N·s/m",
+          "hi": "96 N·s/m"
+        },
+        {
+          "en": "24 N·s/m",
+          "hi": "24 N·s/m"
+        },
+        {
+          "en": "58 N·s/m",
+          "hi": "58 N·s/m"
+        }
+      ]
+    },
+    {
+      "id": "physics-mechanical-fluids_Q176",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "How does quadratic F_d change in Viscous Drag if sphere speed v is tripled while factor 6πηr is halved?",
+        "hi": "Viscous Drag में यदि गोले की चाल v को तिगुना और गुणक 6πηr को आधा कर दिया जाए, तो द्विघात श्यान कर्षण F_d कैसे बदलेगा?"
+      },
+      "options": [
+        {
+          "en": "Becomes 3 times",
+          "hi": "3 गुना हो जाता है"
+        },
+        {
+          "en": "Becomes 4.5 times",
+          "hi": "4.5 गुना हो जाता है"
+        },
+        {
+          "en": "Becomes 1.5 times",
+          "hi": "1.5 गुना हो जाता है"
+        },
+        {
+          "en": "Becomes 9 times",
+          "hi": "9 गुना हो जाता है"
+        }
+      ]
+    },
+    {
+      "id": "physics-mechanical-fluids_Q177",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Compute the quadratic F_s when surface tension T = 18 N/m and contact length 2L = 2 m in Film Force.",
+        "hi": "Film Force में पृष्ठ तनाव T = 18 N/m तथा संपर्क लंबाई 2L = 2 m होने पर द्विघात पृष्ठ तनाव बल F_s की गणना कीजिए।"
+      },
+      "options": [
+        {
+          "en": "18 mN",
+          "hi": "18 mN"
+        },
+        {
+          "en": "46 mN",
+          "hi": "46 mN"
+        },
+        {
+          "en": "36 mN",
+          "hi": "36 mN"
+        },
+        {
+          "en": "72 mN",
+          "hi": "72 mN"
+        }
+      ]
+    },
+    {
+      "id": "physics-mechanical-fluids_Q178",
+      "difficulty": "Hard",
+      "question": {
+        "en": "For surface tension T = 36 N/m, the resulting quadratic F_s is 162 mN. Determine the magnitude of contact length 2L.",
+        "hi": "पृष्ठ तनाव T = 36 N/m के लिए परिणामी द्विघात पृष्ठ तनाव बल F_s 162 mN है। संपर्क लंबाई 2L का परिमाण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "6 m",
+          "hi": "6 m"
+        },
+        {
+          "en": "1 m",
+          "hi": "1 m"
+        },
+        {
+          "en": "7 m",
+          "hi": "7 m"
+        },
+        {
+          "en": "3 m",
+          "hi": "3 m"
+        }
+      ]
+    },
+    {
+      "id": "physics-mechanical-fluids_Q179",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Given quadratic F_s = 432 mN and contact length 2L = 4 m, evaluate surface tension T for this Film Force configuration.",
+        "hi": "दिया गया है कि द्विघात पृष्ठ तनाव बल F_s = 432 mN और संपर्क लंबाई 2L = 4 m, तो इस Film Force विन्यास के लिए पृष्ठ तनाव T ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "54 N/m",
+          "hi": "54 N/m"
+        },
+        {
+          "en": "108 N/m",
+          "hi": "108 N/m"
+        },
+        {
+          "en": "27 N/m",
+          "hi": "27 N/m"
+        },
+        {
+          "en": "64 N/m",
+          "hi": "64 N/m"
+        }
+      ]
+    },
+    {
+      "id": "physics-mechanical-fluids_Q180",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "How does quadratic F_s change in Film Force if contact length 2L is tripled while surface tension T is halved?",
+        "hi": "Film Force में यदि संपर्क लंबाई 2L को तिगुना और पृष्ठ तनाव T को आधा कर दिया जाए, तो द्विघात पृष्ठ तनाव बल F_s कैसे बदलेगा?"
+      },
+      "options": [
+        {
+          "en": "Becomes 3 times",
+          "hi": "3 गुना हो जाता है"
+        },
+        {
+          "en": "Becomes 4.5 times",
+          "hi": "4.5 गुना हो जाता है"
+        },
+        {
+          "en": "Becomes 1.5 times",
+          "hi": "1.5 गुना हो जाता है"
+        },
+        {
+          "en": "Becomes 9 times",
+          "hi": "9 गुना हो जाता है"
+        }
+      ]
+    },
+    {
+      "id": "physics-mechanical-fluids_Q181",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Compute the quadratic W_s when surface tension T = 20 N/m and area increase ΔA = 2 cm² in Film Work.",
+        "hi": "Film Work में पृष्ठ तनाव T = 20 N/m तथा क्षेत्रफल वृद्धि ΔA = 2 cm² होने पर द्विघात पृष्ठीय कार्य W_s की गणना कीजिए।"
+      },
+      "options": [
+        {
+          "en": "20 mJ",
+          "hi": "20 mJ"
+        },
+        {
+          "en": "50 mJ",
+          "hi": "50 mJ"
+        },
+        {
+          "en": "40 mJ",
+          "hi": "40 mJ"
+        },
+        {
+          "en": "80 mJ",
+          "hi": "80 mJ"
+        }
+      ]
+    },
+    {
+      "id": "physics-mechanical-fluids_Q182",
+      "difficulty": "Hard",
+      "question": {
+        "en": "For surface tension T = 40 N/m, the resulting quadratic W_s is 180 mJ. Determine the magnitude of area increase ΔA.",
+        "hi": "पृष्ठ तनाव T = 40 N/m के लिए परिणामी द्विघात पृष्ठीय कार्य W_s 180 mJ है। क्षेत्रफल वृद्धि ΔA का परिमाण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "6 cm²",
+          "hi": "6 cm²"
+        },
+        {
+          "en": "1 cm²",
+          "hi": "1 cm²"
+        },
+        {
+          "en": "7 cm²",
+          "hi": "7 cm²"
+        },
+        {
+          "en": "3 cm²",
+          "hi": "3 cm²"
+        }
+      ]
+    },
+    {
+      "id": "physics-mechanical-fluids_Q183",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Given quadratic W_s = 480 mJ and area increase ΔA = 4 cm², evaluate surface tension T for this Film Work configuration.",
+        "hi": "दिया गया है कि द्विघात पृष्ठीय कार्य W_s = 480 mJ और क्षेत्रफल वृद्धि ΔA = 4 cm², तो इस Film Work विन्यास के लिए पृष्ठ तनाव T ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "60 N/m",
+          "hi": "60 N/m"
+        },
+        {
+          "en": "120 N/m",
+          "hi": "120 N/m"
+        },
+        {
+          "en": "30 N/m",
+          "hi": "30 N/m"
+        },
+        {
+          "en": "70 N/m",
+          "hi": "70 N/m"
+        }
+      ]
+    },
+    {
+      "id": "physics-mechanical-fluids_Q184",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "How does quadratic W_s change in Film Work if area increase ΔA is tripled while surface tension T is halved?",
+        "hi": "Film Work में यदि क्षेत्रफल वृद्धि ΔA को तिगुना और पृष्ठ तनाव T को आधा कर दिया जाए, तो द्विघात पृष्ठीय कार्य W_s कैसे बदलेगा?"
+      },
+      "options": [
+        {
+          "en": "Becomes 3 times",
+          "hi": "3 गुना हो जाता है"
+        },
+        {
+          "en": "Becomes 4.5 times",
+          "hi": "4.5 गुना हो जाता है"
+        },
+        {
+          "en": "Becomes 1.5 times",
+          "hi": "1.5 गुना हो जाता है"
+        },
+        {
+          "en": "Becomes 9 times",
+          "hi": "9 गुना हो जाता है"
+        }
+      ]
+    },
+    {
+      "id": "physics-mechanical-fluids_Q185",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Compute the quadratic ΔP_s when tension 4T = 22 N/m and inverse radius 1/r = 2 m⁻¹ in Excess Pressure.",
+        "hi": "Excess Pressure में तनाव 4T = 22 N/m तथा व्युत्क्रम त्रिज्या 1/r = 2 m⁻¹ होने पर द्विघात अतिरिक्त दाब ΔP_s की गणना कीजिए।"
+      },
+      "options": [
+        {
+          "en": "22 Pa",
+          "hi": "22 Pa"
+        },
+        {
+          "en": "54 Pa",
+          "hi": "54 Pa"
+        },
+        {
+          "en": "44 Pa",
+          "hi": "44 Pa"
+        },
+        {
+          "en": "88 Pa",
+          "hi": "88 Pa"
+        }
+      ]
+    },
+    {
+      "id": "physics-mechanical-fluids_Q186",
+      "difficulty": "Hard",
+      "question": {
+        "en": "For tension 4T = 44 N/m, the resulting quadratic ΔP_s is 198 Pa. Determine the magnitude of inverse radius 1/r.",
+        "hi": "तनाव 4T = 44 N/m के लिए परिणामी द्विघात अतिरिक्त दाब ΔP_s 198 Pa है। व्युत्क्रम त्रिज्या 1/r का परिमाण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "6 m⁻¹",
+          "hi": "6 m⁻¹"
+        },
+        {
+          "en": "1 m⁻¹",
+          "hi": "1 m⁻¹"
+        },
+        {
+          "en": "7 m⁻¹",
+          "hi": "7 m⁻¹"
+        },
+        {
+          "en": "3 m⁻¹",
+          "hi": "3 m⁻¹"
+        }
+      ]
+    },
+    {
+      "id": "physics-mechanical-fluids_Q187",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Given quadratic ΔP_s = 528 Pa and inverse radius 1/r = 4 m⁻¹, evaluate tension 4T for this Excess Pressure configuration.",
+        "hi": "दिया गया है कि द्विघात अतिरिक्त दाब ΔP_s = 528 Pa और व्युत्क्रम त्रिज्या 1/r = 4 m⁻¹, तो इस Excess Pressure विन्यास के लिए तनाव 4T ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "66 N/m",
+          "hi": "66 N/m"
+        },
+        {
+          "en": "132 N/m",
+          "hi": "132 N/m"
+        },
+        {
+          "en": "33 N/m",
+          "hi": "33 N/m"
+        },
+        {
+          "en": "76 N/m",
+          "hi": "76 N/m"
+        }
+      ]
+    },
+    {
+      "id": "physics-mechanical-fluids_Q188",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "How does quadratic ΔP_s change in Excess Pressure if inverse radius 1/r is tripled while tension 4T is halved?",
+        "hi": "Excess Pressure में यदि व्युत्क्रम त्रिज्या 1/r को तिगुना और तनाव 4T को आधा कर दिया जाए, तो द्विघात अतिरिक्त दाब ΔP_s कैसे बदलेगा?"
+      },
+      "options": [
+        {
+          "en": "Becomes 3 times",
+          "hi": "3 गुना हो जाता है"
+        },
+        {
+          "en": "Becomes 4.5 times",
+          "hi": "4.5 गुना हो जाता है"
+        },
+        {
+          "en": "Becomes 1.5 times",
+          "hi": "1.5 गुना हो जाता है"
+        },
+        {
+          "en": "Becomes 9 times",
+          "hi": "9 गुना हो जाता है"
+        }
+      ]
+    },
+    {
+      "id": "physics-mechanical-fluids_Q189",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Compute the quadratic F_cap when perimeter 2πr = 26 m and T cosθ component = 2 N/m in Meniscus Force.",
+        "hi": "Meniscus Force में परिधि 2πr = 26 m तथा T cosθ घटक = 2 N/m होने पर द्विघात केशिका बल F_cap की गणना कीजिए।"
+      },
+      "options": [
+        {
+          "en": "26 mN",
+          "hi": "26 mN"
+        },
+        {
+          "en": "62 mN",
+          "hi": "62 mN"
+        },
+        {
+          "en": "52 mN",
+          "hi": "52 mN"
+        },
+        {
+          "en": "104 mN",
+          "hi": "104 mN"
+        }
+      ]
+    },
+    {
+      "id": "physics-mechanical-fluids_Q190",
+      "difficulty": "Hard",
+      "question": {
+        "en": "For perimeter 2πr = 52 m, the resulting quadratic F_cap is 234 mN. Determine the magnitude of T cosθ component.",
+        "hi": "परिधि 2πr = 52 m के लिए परिणामी द्विघात केशिका बल F_cap 234 mN है। T cosθ घटक का परिमाण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "6 N/m",
+          "hi": "6 N/m"
+        },
+        {
+          "en": "1 N/m",
+          "hi": "1 N/m"
+        },
+        {
+          "en": "7 N/m",
+          "hi": "7 N/m"
+        },
+        {
+          "en": "3 N/m",
+          "hi": "3 N/m"
+        }
+      ]
+    },
+    {
+      "id": "physics-mechanical-fluids_Q191",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Given quadratic F_cap = 624 mN and T cosθ component = 4 N/m, evaluate perimeter 2πr for this Meniscus Force configuration.",
+        "hi": "दिया गया है कि द्विघात केशिका बल F_cap = 624 mN और T cosθ घटक = 4 N/m, तो इस Meniscus Force विन्यास के लिए परिधि 2πr ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "78 m",
+          "hi": "78 m"
+        },
+        {
+          "en": "156 m",
+          "hi": "156 m"
+        },
+        {
+          "en": "39 m",
+          "hi": "39 m"
+        },
+        {
+          "en": "88 m",
+          "hi": "88 m"
+        }
+      ]
+    },
+    {
+      "id": "physics-mechanical-fluids_Q192",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "How does quadratic F_cap change in Meniscus Force if T cosθ component is tripled while perimeter 2πr is halved?",
+        "hi": "Meniscus Force में यदि T cosθ घटक को तिगुना और परिधि 2πr को आधा कर दिया जाए, तो द्विघात केशिका बल F_cap कैसे बदलेगा?"
+      },
+      "options": [
+        {
+          "en": "Becomes 3 times",
+          "hi": "3 गुना हो जाता है"
+        },
+        {
+          "en": "Becomes 4.5 times",
+          "hi": "4.5 गुना हो जाता है"
+        },
+        {
+          "en": "Becomes 1.5 times",
+          "hi": "1.5 गुना हो जाता है"
+        },
+        {
+          "en": "Becomes 9 times",
+          "hi": "9 गुना हो जाता है"
+        }
+      ]
+    },
+    {
+      "id": "physics-mechanical-fluids_Q193",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Compute the quadratic Re when inertial factor ρv = 28 kg/(m²·s) and D/η ratio = 2 m/(Pa·s) in Flow Regime.",
+        "hi": "Flow Regime में जड़त्वीय पद ρv = 28 kg/(m²·s) तथा D/η अनुपात = 2 m/(Pa·s) होने पर द्विघात रेनॉल्ड्स संख्या Re की गणना कीजिए।"
+      },
+      "options": [
+        {
+          "en": "28",
+          "hi": "28"
+        },
+        {
+          "en": "66",
+          "hi": "66"
+        },
+        {
+          "en": "56",
+          "hi": "56"
+        },
+        {
+          "en": "112",
+          "hi": "112"
+        }
+      ]
+    },
+    {
+      "id": "physics-mechanical-fluids_Q194",
+      "difficulty": "Hard",
+      "question": {
+        "en": "For inertial factor ρv = 56 kg/(m²·s), the resulting quadratic Re is 252. Determine the magnitude of D/η ratio.",
+        "hi": "जड़त्वीय पद ρv = 56 kg/(m²·s) के लिए परिणामी द्विघात रेनॉल्ड्स संख्या Re 252 है। D/η अनुपात का परिमाण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "6 m/(Pa·s)",
+          "hi": "6 m/(Pa·s)"
+        },
+        {
+          "en": "1 m/(Pa·s)",
+          "hi": "1 m/(Pa·s)"
+        },
+        {
+          "en": "7 m/(Pa·s)",
+          "hi": "7 m/(Pa·s)"
+        },
+        {
+          "en": "3 m/(Pa·s)",
+          "hi": "3 m/(Pa·s)"
+        }
+      ]
+    },
+    {
+      "id": "physics-mechanical-fluids_Q195",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Given quadratic Re = 672  and D/η ratio = 4 m/(Pa·s), evaluate inertial factor ρv for this Flow Regime configuration.",
+        "hi": "दिया गया है कि द्विघात रेनॉल्ड्स संख्या Re = 672  और D/η अनुपात = 4 m/(Pa·s), तो इस Flow Regime विन्यास के लिए जड़त्वीय पद ρv ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "84 kg/(m²·s)",
+          "hi": "84 kg/(m²·s)"
+        },
+        {
+          "en": "168 kg/(m²·s)",
+          "hi": "168 kg/(m²·s)"
+        },
+        {
+          "en": "42 kg/(m²·s)",
+          "hi": "42 kg/(m²·s)"
+        },
+        {
+          "en": "94 kg/(m²·s)",
+          "hi": "94 kg/(m²·s)"
+        }
+      ]
+    },
+    {
+      "id": "physics-mechanical-fluids_Q196",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "How does quadratic Re change in Flow Regime if D/η ratio is tripled while inertial factor ρv is halved?",
+        "hi": "Flow Regime में यदि D/η अनुपात को तिगुना और जड़त्वीय पद ρv को आधा कर दिया जाए, तो द्विघात रेनॉल्ड्स संख्या Re कैसे बदलेगा?"
+      },
+      "options": [
+        {
+          "en": "Becomes 3 times",
+          "hi": "3 गुना हो जाता है"
+        },
+        {
+          "en": "Becomes 4.5 times",
+          "hi": "4.5 गुना हो जाता है"
+        },
+        {
+          "en": "Becomes 1.5 times",
+          "hi": "1.5 गुना हो जाता है"
+        },
+        {
+          "en": "Becomes 9 times",
+          "hi": "9 गुना हो जाता है"
+        }
+      ]
+    },
+    {
+      "id": "physics-mechanical-fluids_Q197",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Compute the quadratic Q_v when effective area A_eff = 30 cm² and ideal speed √(2gh) = 2 m/s in Discharge Rate.",
+        "hi": "Discharge Rate में प्रभावी क्षेत्रफल A_eff = 30 cm² तथा आदर्श चाल √(2gh) = 2 m/s होने पर द्विघात विसर्जन दर Q_v की गणना कीजिए।"
+      },
+      "options": [
+        {
+          "en": "30 L/s",
+          "hi": "30 L/s"
+        },
+        {
+          "en": "70 L/s",
+          "hi": "70 L/s"
+        },
+        {
+          "en": "60 L/s",
+          "hi": "60 L/s"
+        },
+        {
+          "en": "120 L/s",
+          "hi": "120 L/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-mechanical-fluids_Q198",
+      "difficulty": "Hard",
+      "question": {
+        "en": "For effective area A_eff = 60 cm², the resulting quadratic Q_v is 270 L/s. Determine the magnitude of ideal speed √(2gh).",
+        "hi": "प्रभावी क्षेत्रफल A_eff = 60 cm² के लिए परिणामी द्विघात विसर्जन दर Q_v 270 L/s है। आदर्श चाल √(2gh) का परिमाण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "6 m/s",
+          "hi": "6 m/s"
+        },
+        {
+          "en": "1 m/s",
+          "hi": "1 m/s"
+        },
+        {
+          "en": "7 m/s",
+          "hi": "7 m/s"
+        },
+        {
+          "en": "3 m/s",
+          "hi": "3 m/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-mechanical-fluids_Q199",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Given quadratic Q_v = 720 L/s and ideal speed √(2gh) = 4 m/s, evaluate effective area A_eff for this Discharge Rate configuration.",
+        "hi": "दिया गया है कि द्विघात विसर्जन दर Q_v = 720 L/s और आदर्श चाल √(2gh) = 4 m/s, तो इस Discharge Rate विन्यास के लिए प्रभावी क्षेत्रफल A_eff ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "90 cm²",
+          "hi": "90 cm²"
+        },
+        {
+          "en": "180 cm²",
+          "hi": "180 cm²"
+        },
+        {
+          "en": "45 cm²",
+          "hi": "45 cm²"
+        },
+        {
+          "en": "100 cm²",
+          "hi": "100 cm²"
+        }
+      ]
+    },
+    {
+      "id": "physics-mechanical-fluids_Q200",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "How does quadratic Q_v change in Discharge Rate if ideal speed √(2gh) is tripled while effective area A_eff is halved?",
+        "hi": "Discharge Rate में यदि आदर्श चाल √(2gh) को तिगुना और प्रभावी क्षेत्रफल A_eff को आधा कर दिया जाए, तो द्विघात विसर्जन दर Q_v कैसे बदलेगा?"
+      },
+      "options": [
+        {
+          "en": "Becomes 3 times",
+          "hi": "3 गुना हो जाता है"
+        },
+        {
+          "en": "Becomes 4.5 times",
+          "hi": "4.5 गुना हो जाता है"
+        },
+        {
+          "en": "Becomes 1.5 times",
+          "hi": "1.5 गुना हो जाता है"
+        },
+        {
+          "en": "Becomes 9 times",
+          "hi": "9 गुना हो जाता है"
+        }
+      ]
+    },
+    {
+      "id": "physics-mechanical-fluids_Q201",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Compute the quadratic Δh when factor ω²/(2g) = 32 s²/m and radius squared R² = 2 m² in Parabolic Rise.",
+        "hi": "Parabolic Rise में गुणक ω²/(2g) = 32 s²/m तथा त्रिज्या वर्ग R² = 2 m² होने पर द्विघात परवलयिक उन्नयन Δh की गणना कीजिए।"
+      },
+      "options": [
+        {
+          "en": "32 cm",
+          "hi": "32 cm"
+        },
+        {
+          "en": "74 cm",
+          "hi": "74 cm"
+        },
+        {
+          "en": "64 cm",
+          "hi": "64 cm"
+        },
+        {
+          "en": "128 cm",
+          "hi": "128 cm"
+        }
+      ]
+    },
+    {
+      "id": "physics-mechanical-fluids_Q202",
+      "difficulty": "Hard",
+      "question": {
+        "en": "For factor ω²/(2g) = 64 s²/m, the resulting quadratic Δh is 288 cm. Determine the magnitude of radius squared R².",
+        "hi": "गुणक ω²/(2g) = 64 s²/m के लिए परिणामी द्विघात परवलयिक उन्नयन Δh 288 cm है। त्रिज्या वर्ग R² का परिमाण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "6 m²",
+          "hi": "6 m²"
+        },
+        {
+          "en": "1 m²",
+          "hi": "1 m²"
+        },
+        {
+          "en": "7 m²",
+          "hi": "7 m²"
+        },
+        {
+          "en": "3 m²",
+          "hi": "3 m²"
+        }
+      ]
+    },
+    {
+      "id": "physics-mechanical-fluids_Q203",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Given quadratic Δh = 768 cm and radius squared R² = 4 m², evaluate factor ω²/(2g) for this Parabolic Rise configuration.",
+        "hi": "दिया गया है कि द्विघात परवलयिक उन्नयन Δh = 768 cm और त्रिज्या वर्ग R² = 4 m², तो इस Parabolic Rise विन्यास के लिए गुणक ω²/(2g) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "96 s²/m",
+          "hi": "96 s²/m"
+        },
+        {
+          "en": "192 s²/m",
+          "hi": "192 s²/m"
+        },
+        {
+          "en": "48 s²/m",
+          "hi": "48 s²/m"
+        },
+        {
+          "en": "106 s²/m",
+          "hi": "106 s²/m"
+        }
+      ]
+    },
+    {
+      "id": "physics-mechanical-fluids_Q204",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "How does quadratic Δh change in Parabolic Rise if radius squared R² is tripled while factor ω²/(2g) is halved?",
+        "hi": "Parabolic Rise में यदि त्रिज्या वर्ग R² को तिगुना और गुणक ω²/(2g) को आधा कर दिया जाए, तो द्विघात परवलयिक उन्नयन Δh कैसे बदलेगा?"
+      },
+      "options": [
+        {
+          "en": "Becomes 3 times",
+          "hi": "3 गुना हो जाता है"
+        },
+        {
+          "en": "Becomes 4.5 times",
+          "hi": "4.5 गुना हो जाता है"
+        },
+        {
+          "en": "Becomes 1.5 times",
+          "hi": "1.5 गुना हो जाता है"
+        },
+        {
+          "en": "Becomes 9 times",
+          "hi": "9 गुना हो जाता है"
+        }
+      ]
+    },
+    {
+      "id": "physics-mechanical-fluids_Q205",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Compute the quadratic V_sub when object volume V = 34 cm³ and density ratio ρ_s/ρ_L = 2  in Submerged Volume.",
+        "hi": "Submerged Volume में वस्तु आयतन V = 34 cm³ तथा घनत्व अनुपात ρ_s/ρ_L = 2  होने पर द्विघात डूबा आयतन V_sub की गणना कीजिए।"
+      },
+      "options": [
+        {
+          "en": "34 cm³",
+          "hi": "34 cm³"
+        },
+        {
+          "en": "78 cm³",
+          "hi": "78 cm³"
+        },
+        {
+          "en": "68 cm³",
+          "hi": "68 cm³"
+        },
+        {
+          "en": "136 cm³",
+          "hi": "136 cm³"
+        }
+      ]
+    },
+    {
+      "id": "physics-mechanical-fluids_Q206",
+      "difficulty": "Hard",
+      "question": {
+        "en": "For object volume V = 68 cm³, the resulting quadratic V_sub is 306 cm³. Determine the magnitude of density ratio ρ_s/ρ_L.",
+        "hi": "वस्तु आयतन V = 68 cm³ के लिए परिणामी द्विघात डूबा आयतन V_sub 306 cm³ है। घनत्व अनुपात ρ_s/ρ_L का परिमाण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        },
+        {
+          "en": "7",
+          "hi": "7"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        }
+      ]
+    },
+    {
+      "id": "physics-mechanical-fluids_Q207",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Given quadratic V_sub = 816 cm³ and density ratio ρ_s/ρ_L = 4, evaluate object volume V for this Submerged Volume configuration.",
+        "hi": "दिया गया है कि द्विघात डूबा आयतन V_sub = 816 cm³ और घनत्व अनुपात ρ_s/ρ_L = 4, तो इस Submerged Volume विन्यास के लिए वस्तु आयतन V ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "102 cm³",
+          "hi": "102 cm³"
+        },
+        {
+          "en": "204 cm³",
+          "hi": "204 cm³"
+        },
+        {
+          "en": "51 cm³",
+          "hi": "51 cm³"
+        },
+        {
+          "en": "112 cm³",
+          "hi": "112 cm³"
+        }
+      ]
+    },
+    {
+      "id": "physics-mechanical-fluids_Q208",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "How does quadratic V_sub change in Submerged Volume if density ratio ρ_s/ρ_L is tripled while object volume V is halved?",
+        "hi": "Submerged Volume में यदि घनत्व अनुपात ρ_s/ρ_L को तिगुना और वस्तु आयतन V को आधा कर दिया जाए, तो द्विघात डूबा आयतन V_sub कैसे बदलेगा?"
+      },
+      "options": [
+        {
+          "en": "Becomes 3 times",
+          "hi": "3 गुना हो जाता है"
+        },
+        {
+          "en": "Becomes 4.5 times",
+          "hi": "4.5 गुना हो जाता है"
+        },
+        {
+          "en": "Becomes 1.5 times",
+          "hi": "1.5 गुना हो जाता है"
+        },
+        {
+          "en": "Becomes 9 times",
+          "hi": "9 गुना हो जाता है"
+        }
+      ]
+    },
+    {
+      "id": "physics-mechanical-fluids_Q209",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Compute the quadratic Q_p when conductance C_p = 36 mL/(s·Pa) and pressure drop ΔP = 2 Pa in Flow Conductance.",
+        "hi": "Flow Conductance में चालकता C_p = 36 mL/(s·Pa) तथा दाब पतन ΔP = 2 Pa होने पर द्विघात प्रवाह दर Q_p की गणना कीजिए।"
+      },
+      "options": [
+        {
+          "en": "36 mL/s",
+          "hi": "36 mL/s"
+        },
+        {
+          "en": "82 mL/s",
+          "hi": "82 mL/s"
+        },
+        {
+          "en": "72 mL/s",
+          "hi": "72 mL/s"
+        },
+        {
+          "en": "144 mL/s",
+          "hi": "144 mL/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-mechanical-fluids_Q210",
+      "difficulty": "Hard",
+      "question": {
+        "en": "For conductance C_p = 72 mL/(s·Pa), the resulting quadratic Q_p is 324 mL/s. Determine the magnitude of pressure drop ΔP.",
+        "hi": "चालकता C_p = 72 mL/(s·Pa) के लिए परिणामी द्विघात प्रवाह दर Q_p 324 mL/s है। दाब पतन ΔP का परिमाण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "6 Pa",
+          "hi": "6 Pa"
+        },
+        {
+          "en": "1 Pa",
+          "hi": "1 Pa"
+        },
+        {
+          "en": "7 Pa",
+          "hi": "7 Pa"
+        },
+        {
+          "en": "3 Pa",
+          "hi": "3 Pa"
+        }
+      ]
+    },
+    {
+      "id": "physics-mechanical-fluids_Q211",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Given quadratic Q_p = 864 mL/s and pressure drop ΔP = 4 Pa, evaluate conductance C_p for this Flow Conductance configuration.",
+        "hi": "दिया गया है कि द्विघात प्रवाह दर Q_p = 864 mL/s और दाब पतन ΔP = 4 Pa, तो इस Flow Conductance विन्यास के लिए चालकता C_p ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "108 mL/(s·Pa)",
+          "hi": "108 mL/(s·Pa)"
+        },
+        {
+          "en": "216 mL/(s·Pa)",
+          "hi": "216 mL/(s·Pa)"
+        },
+        {
+          "en": "54 mL/(s·Pa)",
+          "hi": "54 mL/(s·Pa)"
+        },
+        {
+          "en": "118 mL/(s·Pa)",
+          "hi": "118 mL/(s·Pa)"
+        }
+      ]
+    },
+    {
+      "id": "physics-mechanical-fluids_Q212",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "How does quadratic Q_p change in Flow Conductance if pressure drop ΔP is tripled while conductance C_p is halved?",
+        "hi": "Flow Conductance में यदि दाब पतन ΔP को तिगुना और चालकता C_p को आधा कर दिया जाए, तो द्विघात प्रवाह दर Q_p कैसे बदलेगा?"
+      },
+      "options": [
+        {
+          "en": "Becomes 3 times",
+          "hi": "3 गुना हो जाता है"
+        },
+        {
+          "en": "Becomes 4.5 times",
+          "hi": "4.5 गुना हो जाता है"
+        },
+        {
+          "en": "Becomes 1.5 times",
+          "hi": "1.5 गुना हो जाता है"
+        },
+        {
+          "en": "Becomes 9 times",
+          "hi": "9 गुना हो जाता है"
+        }
+      ]
+    },
+    {
+      "id": "physics-mechanical-fluids_Q213",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Compute the quadratic F_L when wing area A = 38 m² and pressure difference ΔP = 2 kPa in Bernoulli Lift.",
+        "hi": "Bernoulli Lift में पंख क्षेत्रफल A = 38 m² तथा दाबांतर ΔP = 2 kPa होने पर द्विघात उत्थापक बल F_L की गणना कीजिए।"
+      },
+      "options": [
+        {
+          "en": "38 kN",
+          "hi": "38 kN"
+        },
+        {
+          "en": "86 kN",
+          "hi": "86 kN"
+        },
+        {
+          "en": "76 kN",
+          "hi": "76 kN"
+        },
+        {
+          "en": "152 kN",
+          "hi": "152 kN"
+        }
+      ]
+    },
+    {
+      "id": "physics-mechanical-fluids_Q214",
+      "difficulty": "Hard",
+      "question": {
+        "en": "For wing area A = 76 m², the resulting quadratic F_L is 342 kN. Determine the magnitude of pressure difference ΔP.",
+        "hi": "पंख क्षेत्रफल A = 76 m² के लिए परिणामी द्विघात उत्थापक बल F_L 342 kN है। दाबांतर ΔP का परिमाण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "6 kPa",
+          "hi": "6 kPa"
+        },
+        {
+          "en": "1 kPa",
+          "hi": "1 kPa"
+        },
+        {
+          "en": "7 kPa",
+          "hi": "7 kPa"
+        },
+        {
+          "en": "3 kPa",
+          "hi": "3 kPa"
+        }
+      ]
+    },
+    {
+      "id": "physics-mechanical-fluids_Q215",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Given quadratic F_L = 912 kN and pressure difference ΔP = 4 kPa, evaluate wing area A for this Bernoulli Lift configuration.",
+        "hi": "दिया गया है कि द्विघात उत्थापक बल F_L = 912 kN और दाबांतर ΔP = 4 kPa, तो इस Bernoulli Lift विन्यास के लिए पंख क्षेत्रफल A ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "114 m²",
+          "hi": "114 m²"
+        },
+        {
+          "en": "228 m²",
+          "hi": "228 m²"
+        },
+        {
+          "en": "57 m²",
+          "hi": "57 m²"
+        },
+        {
+          "en": "124 m²",
+          "hi": "124 m²"
+        }
+      ]
+    },
+    {
+      "id": "physics-mechanical-fluids_Q216",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "How does quadratic F_L change in Bernoulli Lift if pressure difference ΔP is tripled while wing area A is halved?",
+        "hi": "Bernoulli Lift में यदि दाबांतर ΔP को तिगुना और पंख क्षेत्रफल A को आधा कर दिया जाए, तो द्विघात उत्थापक बल F_L कैसे बदलेगा?"
+      },
+      "options": [
+        {
+          "en": "Becomes 3 times",
+          "hi": "3 गुना हो जाता है"
+        },
+        {
+          "en": "Becomes 4.5 times",
+          "hi": "4.5 गुना हो जाता है"
+        },
+        {
+          "en": "Becomes 1.5 times",
+          "hi": "1.5 गुना हो जाता है"
+        },
+        {
+          "en": "Becomes 9 times",
+          "hi": "9 गुना हो जाता है"
+        }
+      ]
+    },
+    {
+      "id": "physics-mechanical-fluids_Q217",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Compute the quadratic F_dam when wall area A = 40 m² and centroid pressure P_c = 2 kPa in Total Hydrostatic Force.",
+        "hi": "Total Hydrostatic Force में दीवार क्षेत्रफल A = 40 m² तथा केंद्रक दाब P_c = 2 kPa होने पर द्विघात बाँध पर कुल बल F_dam की गणना कीजिए।"
+      },
+      "options": [
+        {
+          "en": "40 MN",
+          "hi": "40 MN"
+        },
+        {
+          "en": "90 MN",
+          "hi": "90 MN"
+        },
+        {
+          "en": "80 MN",
+          "hi": "80 MN"
+        },
+        {
+          "en": "160 MN",
+          "hi": "160 MN"
+        }
+      ]
+    },
+    {
+      "id": "physics-mechanical-fluids_Q218",
+      "difficulty": "Hard",
+      "question": {
+        "en": "For wall area A = 80 m², the resulting quadratic F_dam is 360 MN. Determine the magnitude of centroid pressure P_c.",
+        "hi": "दीवार क्षेत्रफल A = 80 m² के लिए परिणामी द्विघात बाँध पर कुल बल F_dam 360 MN है। केंद्रक दाब P_c का परिमाण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "6 kPa",
+          "hi": "6 kPa"
+        },
+        {
+          "en": "1 kPa",
+          "hi": "1 kPa"
+        },
+        {
+          "en": "7 kPa",
+          "hi": "7 kPa"
+        },
+        {
+          "en": "3 kPa",
+          "hi": "3 kPa"
+        }
+      ]
+    },
+    {
+      "id": "physics-mechanical-fluids_Q219",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Given quadratic F_dam = 960 MN and centroid pressure P_c = 4 kPa, evaluate wall area A for this Total Hydrostatic Force configuration.",
+        "hi": "दिया गया है कि द्विघात बाँध पर कुल बल F_dam = 960 MN और केंद्रक दाब P_c = 4 kPa, तो इस Total Hydrostatic Force विन्यास के लिए दीवार क्षेत्रफल A ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "120 m²",
+          "hi": "120 m²"
+        },
+        {
+          "en": "240 m²",
+          "hi": "240 m²"
+        },
+        {
+          "en": "60 m²",
+          "hi": "60 m²"
+        },
+        {
+          "en": "130 m²",
+          "hi": "130 m²"
+        }
+      ]
+    },
+    {
+      "id": "physics-mechanical-fluids_Q220",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "How does quadratic F_dam change in Total Hydrostatic Force if centroid pressure P_c is tripled while wall area A is halved?",
+        "hi": "Total Hydrostatic Force में यदि केंद्रक दाब P_c को तिगुना और दीवार क्षेत्रफल A को आधा कर दिया जाए, तो द्विघात बाँध पर कुल बल F_dam कैसे बदलेगा?"
+      },
+      "options": [
+        {
+          "en": "Becomes 3 times",
+          "hi": "3 गुना हो जाता है"
+        },
+        {
+          "en": "Becomes 4.5 times",
+          "hi": "4.5 गुना हो जाता है"
+        },
+        {
+          "en": "Becomes 1.5 times",
+          "hi": "1.5 गुना हो जाता है"
+        },
+        {
+          "en": "Becomes 9 times",
+          "hi": "9 गुना हो जाता है"
+        }
+      ]
+    },
+    {
+      "id": "physics-mechanical-fluids_Q221",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Compute the quadratic ΔP_st when air density ρ = 42 kg/m³ and half v² = 2 m²/s² in Stagnation Pressure.",
+        "hi": "Stagnation Pressure में वायु घनत्व ρ = 42 kg/m³ तथा v²/2 पद = 2 m²/s² होने पर द्विघात स्थिर दाब ΔP_st की गणना कीजिए।"
+      },
+      "options": [
+        {
+          "en": "42 Pa",
+          "hi": "42 Pa"
+        },
+        {
+          "en": "94 Pa",
+          "hi": "94 Pa"
+        },
+        {
+          "en": "84 Pa",
+          "hi": "84 Pa"
+        },
+        {
+          "en": "168 Pa",
+          "hi": "168 Pa"
+        }
+      ]
+    },
+    {
+      "id": "physics-mechanical-fluids_Q222",
+      "difficulty": "Hard",
+      "question": {
+        "en": "For air density ρ = 84 kg/m³, the resulting quadratic ΔP_st is 378 Pa. Determine the magnitude of half v².",
+        "hi": "वायु घनत्व ρ = 84 kg/m³ के लिए परिणामी द्विघात स्थिर दाब ΔP_st 378 Pa है। v²/2 पद का परिमाण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "6 m²/s²",
+          "hi": "6 m²/s²"
+        },
+        {
+          "en": "1 m²/s²",
+          "hi": "1 m²/s²"
+        },
+        {
+          "en": "7 m²/s²",
+          "hi": "7 m²/s²"
+        },
+        {
+          "en": "3 m²/s²",
+          "hi": "3 m²/s²"
+        }
+      ]
+    },
+    {
+      "id": "physics-mechanical-fluids_Q223",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Given quadratic ΔP_st = 1008 Pa and half v² = 4 m²/s², evaluate air density ρ for this Stagnation Pressure configuration.",
+        "hi": "दिया गया है कि द्विघात स्थिर दाब ΔP_st = 1008 Pa और v²/2 पद = 4 m²/s², तो इस Stagnation Pressure विन्यास के लिए वायु घनत्व ρ ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "126 kg/m³",
+          "hi": "126 kg/m³"
+        },
+        {
+          "en": "252 kg/m³",
+          "hi": "252 kg/m³"
+        },
+        {
+          "en": "63 kg/m³",
+          "hi": "63 kg/m³"
+        },
+        {
+          "en": "136 kg/m³",
+          "hi": "136 kg/m³"
+        }
+      ]
+    },
+    {
+      "id": "physics-mechanical-fluids_Q224",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "How does quadratic ΔP_st change in Stagnation Pressure if half v² is tripled while air density ρ is halved?",
+        "hi": "Stagnation Pressure में यदि v²/2 पद को तिगुना और वायु घनत्व ρ को आधा कर दिया जाए, तो द्विघात स्थिर दाब ΔP_st कैसे बदलेगा?"
+      },
+      "options": [
+        {
+          "en": "Becomes 3 times",
+          "hi": "3 गुना हो जाता है"
+        },
+        {
+          "en": "Becomes 4.5 times",
+          "hi": "4.5 गुना हो जाता है"
+        },
+        {
+          "en": "Becomes 1.5 times",
+          "hi": "1.5 गुना हो जाता है"
+        },
+        {
+          "en": "Becomes 9 times",
+          "hi": "9 गुना हो जाता है"
+        }
+      ]
+    },
+    {
+      "id": "physics-mechanical-fluids_Q225",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Compute the quadratic v_t when buoyant factor 2Δρg/(9η) = 44 m⁻¹s⁻¹ and radius squared r² = 2 mm² in Sphere Settling.",
+        "hi": "Sphere Settling में गुणक 2Δρg/(9η) = 44 m⁻¹s⁻¹ तथा त्रिज्या वर्ग r² = 2 mm² होने पर द्विघात सीमांत वेग v_t की गणना कीजिए।"
+      },
+      "options": [
+        {
+          "en": "44 cm/s",
+          "hi": "44 cm/s"
+        },
+        {
+          "en": "98 cm/s",
+          "hi": "98 cm/s"
+        },
+        {
+          "en": "88 cm/s",
+          "hi": "88 cm/s"
+        },
+        {
+          "en": "176 cm/s",
+          "hi": "176 cm/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-mechanical-fluids_Q226",
+      "difficulty": "Extreme",
+      "question": {
+        "en": "Olympiad-level: An open vertical cylinder of radius 0.5 m containing water is rotated steadily about its vertical axis at 20 rad/s (g = 10 m/s²). Assuming no water spills, find the height difference between the water level at the wall and at the axis.",
+        "hi": "ओलंपियाड स्तर: 0.5 m त्रिज्या के एक खुले ऊर्ध्वाधर बेलन में जल भरा है और इसे इसके ऊर्ध्वाधर अक्ष के परितः 20 rad/s से घुमाया जाता है (g = 10 m/s²)। यदि जल बाहर न गिरे, तो दीवार और अक्ष पर जल स्तर की ऊँचाई का अंतर ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "7 m",
+          "hi": "7 m"
+        },
+        {
+          "en": "5 m",
+          "hi": "5 m"
+        },
+        {
+          "en": "2.5 m",
+          "hi": "2.5 m"
+        },
+        {
+          "en": "3 m",
+          "hi": "3 m"
+        }
+      ]
+    },
+    {
+      "id": "physics-mechanical-fluids_Q227",
+      "difficulty": "Extreme",
+      "question": {
+        "en": "Olympiad-level: A U-tube containing liquid has horizontal base length 2 m and two vertical limbs. It is accelerated horizontally along the base at 4 m/s² (g = 10 m/s²). Find the steady-state height difference between the liquid levels in the two vertical limbs.",
+        "hi": "ओलंपियाड स्तर: द्रव भरी एक U-नली के क्षैतिज आधार की लंबाई 2 m है और इसमें दो ऊर्ध्वाधर भुजाएँ हैं। इसे आधार के अनुदिश 4 m/s² के क्षैतिज त्वरण से चलाया जाता है (g = 10 m/s²)। दोनों ऊर्ध्वाधर भुजाओं में द्रव स्तरों का अंतर ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "2/5 m",
+          "hi": "2/5 m"
+        },
+        {
+          "en": "13/10 m",
+          "hi": "13/10 m"
+        },
+        {
+          "en": "4/5 m",
+          "hi": "4/5 m"
+        },
+        {
+          "en": "8/5 m",
+          "hi": "8/5 m"
+        }
+      ]
+    },
+    {
+      "id": "physics-mechanical-fluids_Q228",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Given quadratic v_t = 1056 cm/s and radius squared r² = 4 mm², evaluate buoyant factor 2Δρg/(9η) for this Sphere Settling configuration.",
+        "hi": "दिया गया है कि द्विघात सीमांत वेग v_t = 1056 cm/s और त्रिज्या वर्ग r² = 4 mm², तो इस Sphere Settling विन्यास के लिए गुणक 2Δρg/(9η) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "264 m⁻¹s⁻¹",
+          "hi": "264 m⁻¹s⁻¹"
+        },
+        {
+          "en": "66 m⁻¹s⁻¹",
+          "hi": "66 m⁻¹s⁻¹"
+        },
+        {
+          "en": "142 m⁻¹s⁻¹",
+          "hi": "142 m⁻¹s⁻¹"
+        },
+        {
+          "en": "132 m⁻¹s⁻¹",
+          "hi": "132 m⁻¹s⁻¹"
+        }
+      ]
+    },
+    {
+      "id": "physics-mechanical-fluids_Q229",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Compute the quadratic ΔU_c when surface tension T = 46 N/m and area reduction ΔA = 2 mm² in Energy Released.",
+        "hi": "Energy Released में पृष्ठ तनाव T = 46 N/m तथा क्षेत्रफल कमी ΔA = 2 mm² होने पर द्विघात मुक्त ऊर्जा ΔU_c की गणना कीजिए।"
+      },
+      "options": [
+        {
+          "en": "92 μJ",
+          "hi": "92 μJ"
+        },
+        {
+          "en": "184 μJ",
+          "hi": "184 μJ"
+        },
+        {
+          "en": "46 μJ",
+          "hi": "46 μJ"
+        },
+        {
+          "en": "102 μJ",
+          "hi": "102 μJ"
+        }
+      ]
+    },
+    {
+      "id": "physics-mechanical-fluids_Q230",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Given quadratic ΔU_c = 1104 μJ and area reduction ΔA = 4 mm², evaluate surface tension T for this Energy Released configuration.",
+        "hi": "दिया गया है कि द्विघात मुक्त ऊर्जा ΔU_c = 1104 μJ और क्षेत्रफल कमी ΔA = 4 mm², तो इस Energy Released विन्यास के लिए पृष्ठ तनाव T ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "148 N/m",
+          "hi": "148 N/m"
+        },
+        {
+          "en": "138 N/m",
+          "hi": "138 N/m"
+        },
+        {
+          "en": "276 N/m",
+          "hi": "276 N/m"
+        },
+        {
+          "en": "69 N/m",
+          "hi": "69 N/m"
+        }
+      ]
+    },
+    {
+      "id": "physics-mechanical-fluids_Q231",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "How does quadratic ΔU_c change in Energy Released if area reduction ΔA is tripled while surface tension T is halved?",
+        "hi": "Energy Released में यदि क्षेत्रफल कमी ΔA को तिगुना और पृष्ठ तनाव T को आधा कर दिया जाए, तो द्विघात मुक्त ऊर्जा ΔU_c कैसे बदलेगा?"
+      },
+      "options": [
+        {
+          "en": "Becomes 9 times",
+          "hi": "9 गुना हो जाता है"
+        },
+        {
+          "en": "Becomes 3 times",
+          "hi": "3 गुना हो जाता है"
+        },
+        {
+          "en": "Becomes 4.5 times",
+          "hi": "4.5 गुना हो जाता है"
+        },
+        {
+          "en": "Becomes 1.5 times",
+          "hi": "1.5 गुना हो जाता है"
+        }
+      ]
+    },
+    {
+      "id": "physics-mechanical-fluids_Q232",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Compute the quadratic h_1 when column h_2 = 48 cm and density ratio ρ₂/ρ₁ = 2  in Immiscible Column.",
+        "hi": "Immiscible Column में स्तंभ h_2 = 48 cm तथा घनत्व अनुपात ρ₂/ρ₁ = 2  होने पर द्विघात स्तंभ ऊँचाई h_1 की गणना कीजिए।"
+      },
+      "options": [
+        {
+          "en": "192 cm",
+          "hi": "192 cm"
+        },
+        {
+          "en": "48 cm",
+          "hi": "48 cm"
+        },
+        {
+          "en": "106 cm",
+          "hi": "106 cm"
+        },
+        {
+          "en": "96 cm",
+          "hi": "96 cm"
+        }
+      ]
+    },
+    {
+      "id": "physics-mechanical-fluids_Q233",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Given quadratic h_1 = 1152 cm and density ratio ρ₂/ρ₁ = 4, evaluate column h_2 for this Immiscible Column configuration.",
+        "hi": "दिया गया है कि द्विघात स्तंभ ऊँचाई h_1 = 1152 cm और घनत्व अनुपात ρ₂/ρ₁ = 4, तो इस Immiscible Column विन्यास के लिए स्तंभ h_2 ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "144 cm",
+          "hi": "144 cm"
+        },
+        {
+          "en": "288 cm",
+          "hi": "288 cm"
+        },
+        {
+          "en": "72 cm",
+          "hi": "72 cm"
+        },
+        {
+          "en": "154 cm",
+          "hi": "154 cm"
+        }
+      ]
+    },
+    {
+      "id": "physics-mechanical-fluids_Q234",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "How does quadratic h_1 change in Immiscible Column if density ratio ρ₂/ρ₁ is tripled while column h_2 is halved?",
+        "hi": "Immiscible Column में यदि घनत्व अनुपात ρ₂/ρ₁ को तिगुना और स्तंभ h_2 को आधा कर दिया जाए, तो द्विघात स्तंभ ऊँचाई h_1 कैसे बदलेगा?"
+      },
+      "options": [
+        {
+          "en": "Becomes 3 times",
+          "hi": "3 गुना हो जाता है"
+        },
+        {
+          "en": "Becomes 4.5 times",
+          "hi": "4.5 गुना हो जाता है"
+        },
+        {
+          "en": "Becomes 1.5 times",
+          "hi": "1.5 गुना हो जाता है"
+        },
+        {
+          "en": "Becomes 9 times",
+          "hi": "9 गुना हो जाता है"
+        }
+      ]
+    },
+    {
+      "id": "physics-mechanical-fluids_Q235",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Compute the quadratic v_s when head factor √(2g) = 50 m⁰·⁵/s and root head √h = 2 m⁰·⁵ in Flow Speed.",
+        "hi": "Flow Speed में शीर्ष गुणक √(2g) = 50 m⁰·⁵/s तथा √h पद = 2 m⁰·⁵ होने पर द्विघात साइफन चाल v_s की गणना कीजिए।"
+      },
+      "options": [
+        {
+          "en": "50 m/s",
+          "hi": "50 m/s"
+        },
+        {
+          "en": "110 m/s",
+          "hi": "110 m/s"
+        },
+        {
+          "en": "100 m/s",
+          "hi": "100 m/s"
+        },
+        {
+          "en": "200 m/s",
+          "hi": "200 m/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-mechanical-fluids_Q236",
+      "difficulty": "Hard",
+      "question": {
+        "en": "For head factor √(2g) = 100 m⁰·⁵/s, the resulting quadratic v_s is 450 m/s. Determine the magnitude of root head √h.",
+        "hi": "शीर्ष गुणक √(2g) = 100 m⁰·⁵/s के लिए परिणामी द्विघात साइफन चाल v_s 450 m/s है। √h पद का परिमाण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "6 m⁰·⁵",
+          "hi": "6 m⁰·⁵"
+        },
+        {
+          "en": "1 m⁰·⁵",
+          "hi": "1 m⁰·⁵"
+        },
+        {
+          "en": "7 m⁰·⁵",
+          "hi": "7 m⁰·⁵"
+        },
+        {
+          "en": "3 m⁰·⁵",
+          "hi": "3 m⁰·⁵"
+        }
+      ]
+    },
+    {
+      "id": "physics-mechanical-fluids_Q237",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Given quadratic v_s = 1200 m/s and root head √h = 4 m⁰·⁵, evaluate head factor √(2g) for this Flow Speed configuration.",
+        "hi": "दिया गया है कि द्विघात साइफन चाल v_s = 1200 m/s और √h पद = 4 m⁰·⁵, तो इस Flow Speed विन्यास के लिए शीर्ष गुणक √(2g) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "150 m⁰·⁵/s",
+          "hi": "150 m⁰·⁵/s"
+        },
+        {
+          "en": "300 m⁰·⁵/s",
+          "hi": "300 m⁰·⁵/s"
+        },
+        {
+          "en": "75 m⁰·⁵/s",
+          "hi": "75 m⁰·⁵/s"
+        },
+        {
+          "en": "160 m⁰·⁵/s",
+          "hi": "160 m⁰·⁵/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-mechanical-fluids_Q238",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "How does quadratic v_s change in Flow Speed if root head √h is tripled while head factor √(2g) is halved?",
+        "hi": "Flow Speed में यदि √h पद को तिगुना और शीर्ष गुणक √(2g) को आधा कर दिया जाए, तो द्विघात साइफन चाल v_s कैसे बदलेगा?"
+      },
+      "options": [
+        {
+          "en": "Becomes 3 times",
+          "hi": "3 गुना हो जाता है"
+        },
+        {
+          "en": "Becomes 4.5 times",
+          "hi": "4.5 गुना हो जाता है"
+        },
+        {
+          "en": "Becomes 1.5 times",
+          "hi": "1.5 गुना हो जाता है"
+        },
+        {
+          "en": "Becomes 9 times",
+          "hi": "9 गुना हो जाता है"
+        }
+      ]
+    },
+    {
+      "id": "physics-mechanical-fluids_Q239",
+      "difficulty": "Easy",
+      "question": {
+        "en": "In atomizer spray pressure drop, which physical principle governs suction pressure ΔP?",
+        "hi": "कणित्र स्प्रे दाबांतर में चूषण दाब ΔP को कौन-सा भौतिक सिद्धांत नियंत्रित करता है?"
+      },
+      "options": [
+        {
+          "en": "Meissner magnetic expulsion",
+          "hi": "माइस्नर चुंबकीय निष्कासन"
+        },
+        {
+          "en": "Pauli exclusion principle",
+          "hi": "पाउली अपवर्जन सिद्धांत"
+        },
+        {
+          "en": "High-speed air jet across nozzle top reduces pressure and draws liquid up",
+          "hi": "नोजल के ऊपर तेज वायु प्रवाह दाब कम कर द्रव को ऊपर खींचता है"
+        },
+        {
+          "en": "Conservation of baryon number",
+          "hi": "बेरिऑन संख्या संरक्षण"
+        }
+      ]
+    },
+    {
+      "id": "physics-mechanical-fluids_Q240",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "When P_g is 18 kPa, the measured specific fluid density ρ is 3 kg/m³. Find the value of column depth gh.",
+        "hi": "जब गेज दाब P_g 18 kPa हो, तो मापा गया विशिष्ट द्रव घनत्व ρ 3 kg/m³ है। स्तंभ गहराई gh ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "12 m²/s²",
+          "hi": "12 m²/s²"
+        },
+        {
+          "en": "3 m²/s²",
+          "hi": "3 m²/s²"
+        },
+        {
+          "en": "16 m²/s²",
+          "hi": "16 m²/s²"
+        },
+        {
+          "en": "6 m²/s²",
+          "hi": "6 m²/s²"
+        }
+      ]
+    },
+    {
+      "id": "physics-mechanical-fluids_Q241",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "To achieve specific fluid density ρ = 6 kg/m³ with column depth gh = 4 m²/s², what P_g is required?",
+        "hi": "स्तंभ गहराई gh = 4 m²/s² के साथ विशिष्ट द्रव घनत्व ρ = 6 kg/m³ प्राप्त करने के लिए कितना गेज दाब P_g आवश्यक है?"
+      },
+      "options": [
+        {
+          "en": "24 kPa",
+          "hi": "24 kPa"
+        },
+        {
+          "en": "48 kPa",
+          "hi": "48 kPa"
+        },
+        {
+          "en": "12 kPa",
+          "hi": "12 kPa"
+        },
+        {
+          "en": "34 kPa",
+          "hi": "34 kPa"
+        }
+      ]
+    },
+    {
+      "id": "physics-mechanical-fluids_Q242",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "If P_g is increased by 50% and column depth gh is decreased by 25%, how does specific fluid density ρ change?",
+        "hi": "यदि गेज दाब P_g में 50% की वृद्धि और स्तंभ गहराई gh में 25% की कमी की जाए, तो विशिष्ट द्रव घनत्व ρ कैसे बदलेगा?"
+      },
+      "options": [
+        {
+          "en": "Increases by 75%",
+          "hi": "75% बढ़ता है"
+        },
+        {
+          "en": "Doubles (200% of original)",
+          "hi": "दोगुना हो जाता है"
+        },
+        {
+          "en": "Increases by 50%",
+          "hi": "50% बढ़ता है"
+        },
+        {
+          "en": "Decreases by 25%",
+          "hi": "25% घटता है"
+        }
+      ]
+    },
+    {
+      "id": "physics-mechanical-fluids_Q243",
+      "difficulty": "Hard",
+      "question": {
+        "en": "For atomizer spray pressure drop at fixed air speed squared v_air², how does doubling half air density ½ρ affect suction pressure ΔP?",
+        "hi": "नियत वायु चाल वर्ग पर कणित्र स्प्रे दाबांतर में अर्ध वायु घनत्व ½ρ दुगुना करने पर चूषण दाब ΔP पर क्या प्रभाव पड़ता है?"
+      },
+      "options": [
+        {
+          "en": "Halves",
+          "hi": "आधा हो जाता है"
+        },
+        {
+          "en": "Becomes zero",
+          "hi": "शून्य हो जाता है"
+        },
+        {
+          "en": "Remains invariant",
+          "hi": "अपरिवर्तित रहता है"
+        },
+        {
+          "en": "Doubles",
+          "hi": "दुगुना होता है"
+        }
+      ]
+    },
+    {
+      "id": "physics-mechanical-fluids_Q244",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "When F_2 is 36 N, the measured specific input force F_1 is 6 N. Find the value of area ratio A₂/A₁.",
+        "hi": "जब आउटपुट बल F_2 36 N हो, तो मापा गया विशिष्ट इनपुट बल F_1 6 N है। क्षेत्रफल अनुपात A₂/A₁ ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "12",
+          "hi": "12"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "16",
+          "hi": "16"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        }
+      ]
+    },
+    {
+      "id": "physics-mechanical-fluids_Q245",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "To achieve specific input force F_1 = 12 N with area ratio A₂/A₁ = 4, what F_2 is required?",
+        "hi": "क्षेत्रफल अनुपात A₂/A₁ = 4 के साथ विशिष्ट इनपुट बल F_1 = 12 N प्राप्त करने के लिए कितना आउटपुट बल F_2 आवश्यक है?"
+      },
+      "options": [
+        {
+          "en": "48 N",
+          "hi": "48 N"
+        },
+        {
+          "en": "96 N",
+          "hi": "96 N"
+        },
+        {
+          "en": "24 N",
+          "hi": "24 N"
+        },
+        {
+          "en": "58 N",
+          "hi": "58 N"
+        }
+      ]
+    },
+    {
+      "id": "physics-mechanical-fluids_Q246",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "If F_2 is increased by 50% and area ratio A₂/A₁ is decreased by 25%, how does specific input force F_1 change?",
+        "hi": "यदि आउटपुट बल F_2 में 50% की वृद्धि और क्षेत्रफल अनुपात A₂/A₁ में 25% की कमी की जाए, तो विशिष्ट इनपुट बल F_1 कैसे बदलेगा?"
+      },
+      "options": [
+        {
+          "en": "Increases by 75%",
+          "hi": "75% बढ़ता है"
+        },
+        {
+          "en": "Doubles (200% of original)",
+          "hi": "दोगुना हो जाता है"
+        },
+        {
+          "en": "Increases by 50%",
+          "hi": "50% बढ़ता है"
+        },
+        {
+          "en": "Decreases by 25%",
+          "hi": "25% घटता है"
+        }
+      ]
+    },
+    {
+      "id": "physics-mechanical-fluids_Q247",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "In Magnus spinning ball force, circulation-density ρv is 24 kg/(m²·s) and circulation·length ΓL is 0.05 m³/s. Calculate lateral Magnus force F_M.",
+        "hi": "मैग्नस घूर्णनशील गेंद बल में परिसंचरण-घनत्व ρv = 24 kg/(m²·s) तथा परिसंचरण·लंबाई ΓL = 0.05 m³/s है। पार्श्व मैग्नस बल F_M की गणना कीजिए।"
+      },
+      "options": [
+        {
+          "en": "1.2 N",
+          "hi": "1.2 N"
+        },
+        {
+          "en": "2.4 N",
+          "hi": "2.4 N"
+        },
+        {
+          "en": "0.6 N",
+          "hi": "0.6 N"
+        },
+        {
+          "en": "1.8 N",
+          "hi": "1.8 N"
+        }
+      ]
+    },
+    {
+      "id": "physics-mechanical-fluids_Q248",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "When F_B is 54 N, the measured specific displaced mass m_d is 9 kg. Find the value of gravity g.",
+        "hi": "जब उत्प्लावन बल F_B 54 N हो, तो मापा गया विशिष्ट विस्थापित द्रव्यमान m_d 9 kg है। गुरुत्वीय त्वरण g ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "12 m/s²",
+          "hi": "12 m/s²"
+        },
+        {
+          "en": "3 m/s²",
+          "hi": "3 m/s²"
+        },
+        {
+          "en": "16 m/s²",
+          "hi": "16 m/s²"
+        },
+        {
+          "en": "6 m/s²",
+          "hi": "6 m/s²"
+        }
+      ]
+    },
+    {
+      "id": "physics-mechanical-fluids_Q249",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "To achieve specific displaced mass m_d = 18 kg with gravity g = 4 m/s², what F_B is required?",
+        "hi": "गुरुत्वीय त्वरण g = 4 m/s² के साथ विशिष्ट विस्थापित द्रव्यमान m_d = 18 kg प्राप्त करने के लिए कितना उत्प्लावन बल F_B आवश्यक है?"
+      },
+      "options": [
+        {
+          "en": "72 N",
+          "hi": "72 N"
+        },
+        {
+          "en": "144 N",
+          "hi": "144 N"
+        },
+        {
+          "en": "36 N",
+          "hi": "36 N"
+        },
+        {
+          "en": "82 N",
+          "hi": "82 N"
+        }
+      ]
+    },
+    {
+      "id": "physics-mechanical-fluids_Q250",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "If F_B is increased by 50% and gravity g is decreased by 25%, how does specific displaced mass m_d change?",
+        "hi": "यदि उत्प्लावन बल F_B में 50% की वृद्धि और गुरुत्वीय त्वरण g में 25% की कमी की जाए, तो विशिष्ट विस्थापित द्रव्यमान m_d कैसे बदलेगा?"
+      },
+      "options": [
+        {
+          "en": "Increases by 75%",
+          "hi": "75% बढ़ता है"
+        },
+        {
+          "en": "Doubles (200% of original)",
+          "hi": "दोगुना हो जाता है"
+        },
+        {
+          "en": "Increases by 50%",
+          "hi": "50% बढ़ता है"
+        },
+        {
+          "en": "Decreases by 25%",
+          "hi": "25% घटता है"
+        }
+      ]
+    },
+    {
+      "id": "physics-mechanical-fluids_Q251",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "During Magnus spinning ball force, lateral Magnus force F_M equals 2.16 N at circulation·length ΓL = 0.06 m³/s. Find circulation-density ρv.",
+        "hi": "मैग्नस घूर्णनशील गेंद बल के दौरान परिसंचरण·लंबाई ΓL = 0.06 m³/s पर पार्श्व मैग्नस बल F_M = 2.16 N है। परिसंचरण-घनत्व ρv ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "72 kg/(m²·s)",
+          "hi": "72 kg/(m²·s)"
+        },
+        {
+          "en": "36 kg/(m²·s)",
+          "hi": "36 kg/(m²·s)"
+        },
+        {
+          "en": "38 kg/(m²·s)",
+          "hi": "38 kg/(m²·s)"
+        },
+        {
+          "en": "18 kg/(m²·s)",
+          "hi": "18 kg/(m²·s)"
+        }
+      ]
+    },
+    {
+      "id": "physics-mechanical-fluids_Q252",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "When Q is 72 L/s, the measured specific pipe area A is 12 cm². Find the value of flow speed v.",
+        "hi": "जब आयतन प्रवाह दर Q 72 L/s हो, तो मापा गया विशिष्ट पाइप क्षेत्रफल A 12 cm² है। प्रवाह चाल v ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "12 m/s",
+          "hi": "12 m/s"
+        },
+        {
+          "en": "3 m/s",
+          "hi": "3 m/s"
+        },
+        {
+          "en": "16 m/s",
+          "hi": "16 m/s"
+        },
+        {
+          "en": "6 m/s",
+          "hi": "6 m/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-mechanical-fluids_Q253",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "To achieve specific pipe area A = 24 cm² with flow speed v = 4 m/s, what Q is required?",
+        "hi": "प्रवाह चाल v = 4 m/s के साथ विशिष्ट पाइप क्षेत्रफल A = 24 cm² प्राप्त करने के लिए कितना आयतन प्रवाह दर Q आवश्यक है?"
+      },
+      "options": [
+        {
+          "en": "96 L/s",
+          "hi": "96 L/s"
+        },
+        {
+          "en": "192 L/s",
+          "hi": "192 L/s"
+        },
+        {
+          "en": "48 L/s",
+          "hi": "48 L/s"
+        },
+        {
+          "en": "106 L/s",
+          "hi": "106 L/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-mechanical-fluids_Q254",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "If Q is increased by 50% and flow speed v is decreased by 25%, how does specific pipe area A change?",
+        "hi": "यदि आयतन प्रवाह दर Q में 50% की वृद्धि और प्रवाह चाल v में 25% की कमी की जाए, तो विशिष्ट पाइप क्षेत्रफल A कैसे बदलेगा?"
+      },
+      "options": [
+        {
+          "en": "Increases by 75%",
+          "hi": "75% बढ़ता है"
+        },
+        {
+          "en": "Doubles (200% of original)",
+          "hi": "दोगुना हो जाता है"
+        },
+        {
+          "en": "Increases by 50%",
+          "hi": "50% बढ़ता है"
+        },
+        {
+          "en": "Decreases by 25%",
+          "hi": "25% घटता है"
+        }
+      ]
+    },
+    {
+      "id": "physics-mechanical-fluids_Q255",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "A Magnus spinning ball force measurement yields lateral Magnus force F_M = 3 N when circulation-density ρv is 48 kg/(m²·s). Determine circulation·length ΓL.",
+        "hi": "मैग्नस घूर्णनशील गेंद बल मापन में परिसंचरण-घनत्व ρv = 48 kg/(m²·s) पर पार्श्व मैग्नस बल F_M = 3 N मिलता है। परिसंचरण·लंबाई ΓL ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "0.03 m³/s",
+          "hi": "0.03 m³/s"
+        },
+        {
+          "en": "0.09 m³/s",
+          "hi": "0.09 m³/s"
+        },
+        {
+          "en": "0.06 m³/s",
+          "hi": "0.06 m³/s"
+        },
+        {
+          "en": "0.12 m³/s",
+          "hi": "0.12 m³/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-mechanical-fluids_Q256",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "When P_dyn is 90 Pa, the measured specific density ρ/2 is 15 kg/m³. Find the value of speed squared v².",
+        "hi": "जब गतिक दाब P_dyn 90 Pa हो, तो मापा गया विशिष्ट घनत्व ρ/2 15 kg/m³ है। चाल वर्ग v² ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "12 m²/s²",
+          "hi": "12 m²/s²"
+        },
+        {
+          "en": "3 m²/s²",
+          "hi": "3 m²/s²"
+        },
+        {
+          "en": "16 m²/s²",
+          "hi": "16 m²/s²"
+        },
+        {
+          "en": "6 m²/s²",
+          "hi": "6 m²/s²"
+        }
+      ]
+    },
+    {
+      "id": "physics-mechanical-fluids_Q257",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "To achieve specific density ρ/2 = 30 kg/m³ with speed squared v² = 4 m²/s², what P_dyn is required?",
+        "hi": "चाल वर्ग v² = 4 m²/s² के साथ विशिष्ट घनत्व ρ/2 = 30 kg/m³ प्राप्त करने के लिए कितना गतिक दाब P_dyn आवश्यक है?"
+      },
+      "options": [
+        {
+          "en": "120 Pa",
+          "hi": "120 Pa"
+        },
+        {
+          "en": "240 Pa",
+          "hi": "240 Pa"
+        },
+        {
+          "en": "60 Pa",
+          "hi": "60 Pa"
+        },
+        {
+          "en": "130 Pa",
+          "hi": "130 Pa"
+        }
+      ]
+    },
+    {
+      "id": "physics-mechanical-fluids_Q258",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "If P_dyn is increased by 50% and speed squared v² is decreased by 25%, how does specific density ρ/2 change?",
+        "hi": "यदि गतिक दाब P_dyn में 50% की वृद्धि और चाल वर्ग v² में 25% की कमी की जाए, तो विशिष्ट घनत्व ρ/2 कैसे बदलेगा?"
+      },
+      "options": [
+        {
+          "en": "Increases by 75%",
+          "hi": "75% बढ़ता है"
+        },
+        {
+          "en": "Doubles (200% of original)",
+          "hi": "दोगुना हो जाता है"
+        },
+        {
+          "en": "Increases by 50%",
+          "hi": "50% बढ़ता है"
+        },
+        {
+          "en": "Decreases by 25%",
+          "hi": "25% घटता है"
+        }
+      ]
+    },
+    {
+      "id": "physics-mechanical-fluids_Q259",
+      "difficulty": "Easy",
+      "question": {
+        "en": "In Magnus spinning ball force, which physical principle governs lateral Magnus force F_M?",
+        "hi": "मैग्नस घूर्णनशील गेंद बल में पार्श्व मैग्नस बल F_M को कौन-सा भौतिक सिद्धांत नियंत्रित करता है?"
+      },
+      "options": [
+        {
+          "en": "Conservation of baryon number",
+          "hi": "बेरिऑन संख्या संरक्षण"
+        },
+        {
+          "en": "Meissner magnetic expulsion",
+          "hi": "माइस्नर चुंबकीय निष्कासन"
+        },
+        {
+          "en": "Pauli exclusion principle",
+          "hi": "पाउली अपवर्जन सिद्धांत"
+        },
+        {
+          "en": "Spin creates asymmetric boundary airspeeds and lateral pressure gradient",
+          "hi": "घूर्णन से असममित वायु वेग व पार्श्व दाब प्रवणता उत्पन्न होती है"
+        }
+      ]
+    },
+    {
+      "id": "physics-mechanical-fluids_Q260",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "When F_jet is 108 N, the measured specific mass flow rate dm/dt is 18 kg/s. Find the value of efflux speed v.",
+        "hi": "जब जेट प्रणोद F_jet 108 N हो, तो मापा गया विशिष्ट द्रव्यमान प्रवाह दर 18 kg/s है। बहिःस्राव चाल v ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "12 m/s",
+          "hi": "12 m/s"
+        },
+        {
+          "en": "3 m/s",
+          "hi": "3 m/s"
+        },
+        {
+          "en": "16 m/s",
+          "hi": "16 m/s"
+        },
+        {
+          "en": "6 m/s",
+          "hi": "6 m/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-mechanical-fluids_Q261",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "To achieve specific mass flow rate dm/dt = 36 kg/s with efflux speed v = 4 m/s, what F_jet is required?",
+        "hi": "बहिःस्राव चाल v = 4 m/s के साथ विशिष्ट द्रव्यमान प्रवाह दर = 36 kg/s प्राप्त करने के लिए कितना जेट प्रणोद F_jet आवश्यक है?"
+      },
+      "options": [
+        {
+          "en": "144 N",
+          "hi": "144 N"
+        },
+        {
+          "en": "288 N",
+          "hi": "288 N"
+        },
+        {
+          "en": "72 N",
+          "hi": "72 N"
+        },
+        {
+          "en": "154 N",
+          "hi": "154 N"
+        }
+      ]
+    },
+    {
+      "id": "physics-mechanical-fluids_Q262",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "If F_jet is increased by 50% and efflux speed v is decreased by 25%, how does specific mass flow rate dm/dt change?",
+        "hi": "यदि जेट प्रणोद F_jet में 50% की वृद्धि और बहिःस्राव चाल v में 25% की कमी की जाए, तो विशिष्ट द्रव्यमान प्रवाह दर कैसे बदलेगा?"
+      },
+      "options": [
+        {
+          "en": "Increases by 75%",
+          "hi": "75% बढ़ता है"
+        },
+        {
+          "en": "Doubles (200% of original)",
+          "hi": "दोगुना हो जाता है"
+        },
+        {
+          "en": "Increases by 50%",
+          "hi": "50% बढ़ता है"
+        },
+        {
+          "en": "Decreases by 25%",
+          "hi": "25% घटता है"
+        }
+      ]
+    },
+    {
+      "id": "physics-mechanical-fluids_Q263",
+      "difficulty": "Hard",
+      "question": {
+        "en": "For Magnus spinning ball force at fixed circulation·length ΓL, how does doubling circulation-density ρv affect lateral Magnus force F_M?",
+        "hi": "नियत परिसंचरण·लंबाई ΓL पर मैग्नस घूर्णनशील गेंद बल में परिसंचरण-घनत्व ρv दुगुना करने पर पार्श्व मैग्नस बल F_M पर क्या प्रभाव पड़ता है?"
+      },
+      "options": [
+        {
+          "en": "Doubles",
+          "hi": "दुगुना होता है"
+        },
+        {
+          "en": "Halves",
+          "hi": "आधा हो जाता है"
+        },
+        {
+          "en": "Becomes zero",
+          "hi": "शून्य हो जाता है"
+        },
+        {
+          "en": "Remains invariant",
+          "hi": "अपरिवर्तित रहता है"
+        }
+      ]
+    },
+    {
+      "id": "physics-mechanical-fluids_Q264",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "When F_v is 126 mN, the measured specific viscosity η is 21 Pa·s. Find the value of area × velocity gradient.",
+        "hi": "जब श्यान बल F_v 126 mN हो, तो मापा गया विशिष्ट श्यानता η 21 Pa·s है। क्षेत्रफल × वेग प्रवणता ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "12 m²/s",
+          "hi": "12 m²/s"
+        },
+        {
+          "en": "3 m²/s",
+          "hi": "3 m²/s"
+        },
+        {
+          "en": "16 m²/s",
+          "hi": "16 m²/s"
+        },
+        {
+          "en": "6 m²/s",
+          "hi": "6 m²/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-mechanical-fluids_Q265",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "To achieve specific viscosity η = 42 Pa·s with area × velocity gradient = 4 m²/s, what F_v is required?",
+        "hi": "क्षेत्रफल × वेग प्रवणता = 4 m²/s के साथ विशिष्ट श्यानता η = 42 Pa·s प्राप्त करने के लिए कितना श्यान बल F_v आवश्यक है?"
+      },
+      "options": [
+        {
+          "en": "168 mN",
+          "hi": "168 mN"
+        },
+        {
+          "en": "336 mN",
+          "hi": "336 mN"
+        },
+        {
+          "en": "84 mN",
+          "hi": "84 mN"
+        },
+        {
+          "en": "178 mN",
+          "hi": "178 mN"
+        }
+      ]
+    },
+    {
+      "id": "physics-mechanical-fluids_Q266",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "If F_v is increased by 50% and area × velocity gradient is decreased by 25%, how does specific viscosity η change?",
+        "hi": "यदि श्यान बल F_v में 50% की वृद्धि और क्षेत्रफल × वेग प्रवणता में 25% की कमी की जाए, तो विशिष्ट श्यानता η कैसे बदलेगा?"
+      },
+      "options": [
+        {
+          "en": "Increases by 75%",
+          "hi": "75% बढ़ता है"
+        },
+        {
+          "en": "Doubles (200% of original)",
+          "hi": "दोगुना हो जाता है"
+        },
+        {
+          "en": "Increases by 50%",
+          "hi": "50% बढ़ता है"
+        },
+        {
+          "en": "Decreases by 25%",
+          "hi": "25% घटता है"
+        }
+      ]
+    },
+    {
+      "id": "physics-mechanical-fluids_Q267",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "In submerged gate hydrostatic torque, centroid pressure P_c is 25 kPa and submerged gate area A is 4 m². Calculate total hydrostatic force F_total.",
+        "hi": "डूबे कपाट पर द्रवस्थैतिक बल में केंद्रक दाब P_c = 25 kPa तथा डूबा कपाट क्षेत्रफल A = 4 m² है। कुल द्रवस्थैतिक बल की गणना कीजिए।"
+      },
+      "options": [
+        {
+          "en": "200 kN",
+          "hi": "200 kN"
+        },
+        {
+          "en": "100 kN",
+          "hi": "100 kN"
+        },
+        {
+          "en": "102 kN",
+          "hi": "102 kN"
+        },
+        {
+          "en": "50 kN",
+          "hi": "50 kN"
+        }
+      ]
+    },
+    {
+      "id": "physics-mechanical-fluids_Q268",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "When F_d is 144 mN, the measured specific factor 6πηr is 24 N·s/m. Find the value of sphere speed v.",
+        "hi": "जब श्यान कर्षण F_d 144 mN हो, तो मापा गया विशिष्ट गुणक 6πηr 24 N·s/m है। गोले की चाल v ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "12 m/s",
+          "hi": "12 m/s"
+        },
+        {
+          "en": "3 m/s",
+          "hi": "3 m/s"
+        },
+        {
+          "en": "16 m/s",
+          "hi": "16 m/s"
+        },
+        {
+          "en": "6 m/s",
+          "hi": "6 m/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-mechanical-fluids_Q269",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "To achieve specific factor 6πηr = 48 N·s/m with sphere speed v = 4 m/s, what F_d is required?",
+        "hi": "गोले की चाल v = 4 m/s के साथ विशिष्ट गुणक 6πηr = 48 N·s/m प्राप्त करने के लिए कितना श्यान कर्षण F_d आवश्यक है?"
+      },
+      "options": [
+        {
+          "en": "192 mN",
+          "hi": "192 mN"
+        },
+        {
+          "en": "384 mN",
+          "hi": "384 mN"
+        },
+        {
+          "en": "96 mN",
+          "hi": "96 mN"
+        },
+        {
+          "en": "202 mN",
+          "hi": "202 mN"
+        }
+      ]
+    },
+    {
+      "id": "physics-mechanical-fluids_Q270",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "If F_d is increased by 50% and sphere speed v is decreased by 25%, how does specific factor 6πηr change?",
+        "hi": "यदि श्यान कर्षण F_d में 50% की वृद्धि और गोले की चाल v में 25% की कमी की जाए, तो विशिष्ट गुणक 6πηr कैसे बदलेगा?"
+      },
+      "options": [
+        {
+          "en": "Increases by 75%",
+          "hi": "75% बढ़ता है"
+        },
+        {
+          "en": "Doubles (200% of original)",
+          "hi": "दोगुना हो जाता है"
+        },
+        {
+          "en": "Increases by 50%",
+          "hi": "50% बढ़ता है"
+        },
+        {
+          "en": "Decreases by 25%",
+          "hi": "25% घटता है"
+        }
+      ]
+    },
+    {
+      "id": "physics-mechanical-fluids_Q271",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "During submerged gate hydrostatic torque, total hydrostatic force F_total equals 180 kN at submerged gate area A = 4.8 m². Find centroid pressure P_c.",
+        "hi": "डूबे कपाट पर द्रवस्थैतिक बल के दौरान डूबा कपाट क्षेत्रफल A = 4.8 m² पर कुल द्रवस्थैतिक बल = 180 kN है। केंद्रक दाब P_c ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "18.75 kPa",
+          "hi": "18.75 kPa"
+        },
+        {
+          "en": "56.25 kPa",
+          "hi": "56.25 kPa"
+        },
+        {
+          "en": "37.5 kPa",
+          "hi": "37.5 kPa"
+        },
+        {
+          "en": "75 kPa",
+          "hi": "75 kPa"
+        }
+      ]
+    },
+    {
+      "id": "physics-mechanical-fluids_Q272",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "When F_s is 162 mN, the measured specific surface tension T is 27 N/m. Find the value of contact length 2L.",
+        "hi": "जब पृष्ठ तनाव बल F_s 162 mN हो, तो मापा गया विशिष्ट पृष्ठ तनाव T 27 N/m है। संपर्क लंबाई 2L ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "12 m",
+          "hi": "12 m"
+        },
+        {
+          "en": "3 m",
+          "hi": "3 m"
+        },
+        {
+          "en": "16 m",
+          "hi": "16 m"
+        },
+        {
+          "en": "6 m",
+          "hi": "6 m"
+        }
+      ]
+    },
+    {
+      "id": "physics-mechanical-fluids_Q273",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "To achieve specific surface tension T = 54 N/m with contact length 2L = 4 m, what F_s is required?",
+        "hi": "संपर्क लंबाई 2L = 4 m के साथ विशिष्ट पृष्ठ तनाव T = 54 N/m प्राप्त करने के लिए कितना पृष्ठ तनाव बल F_s आवश्यक है?"
+      },
+      "options": [
+        {
+          "en": "216 mN",
+          "hi": "216 mN"
+        },
+        {
+          "en": "432 mN",
+          "hi": "432 mN"
+        },
+        {
+          "en": "108 mN",
+          "hi": "108 mN"
+        },
+        {
+          "en": "226 mN",
+          "hi": "226 mN"
+        }
+      ]
+    },
+    {
+      "id": "physics-mechanical-fluids_Q274",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "If F_s is increased by 50% and contact length 2L is decreased by 25%, how does specific surface tension T change?",
+        "hi": "यदि पृष्ठ तनाव बल F_s में 50% की वृद्धि और संपर्क लंबाई 2L में 25% की कमी की जाए, तो विशिष्ट पृष्ठ तनाव T कैसे बदलेगा?"
+      },
+      "options": [
+        {
+          "en": "Increases by 75%",
+          "hi": "75% बढ़ता है"
+        },
+        {
+          "en": "Doubles (200% of original)",
+          "hi": "दोगुना हो जाता है"
+        },
+        {
+          "en": "Increases by 50%",
+          "hi": "50% बढ़ता है"
+        },
+        {
+          "en": "Decreases by 25%",
+          "hi": "25% घटता है"
+        }
+      ]
+    },
+    {
+      "id": "physics-mechanical-fluids_Q275",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "A submerged gate hydrostatic torque measurement yields total hydrostatic force F_total = 250 kN when centroid pressure P_c is 50 kPa. Determine submerged gate area A.",
+        "hi": "डूबे कपाट पर द्रवस्थैतिक बल मापन में केंद्रक दाब P_c = 50 kPa पर कुल द्रवस्थैतिक बल = 250 kN मिलता है। डूबा कपाट क्षेत्रफल A ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "7 m²",
+          "hi": "7 m²"
+        },
+        {
+          "en": "2 m²",
+          "hi": "2 m²"
+        },
+        {
+          "en": "10 m²",
+          "hi": "10 m²"
+        },
+        {
+          "en": "5 m²",
+          "hi": "5 m²"
+        }
+      ]
+    },
+    {
+      "id": "physics-mechanical-fluids_Q276",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "When W_s is 180 mJ, the measured specific surface tension T is 30 N/m. Find the value of area increase ΔA.",
+        "hi": "जब पृष्ठीय कार्य W_s 180 mJ हो, तो मापा गया विशिष्ट पृष्ठ तनाव T 30 N/m है। क्षेत्रफल वृद्धि ΔA ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "12 cm²",
+          "hi": "12 cm²"
+        },
+        {
+          "en": "3 cm²",
+          "hi": "3 cm²"
+        },
+        {
+          "en": "16 cm²",
+          "hi": "16 cm²"
+        },
+        {
+          "en": "6 cm²",
+          "hi": "6 cm²"
+        }
+      ]
+    },
+    {
+      "id": "physics-mechanical-fluids_Q277",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "To achieve specific surface tension T = 60 N/m with area increase ΔA = 4 cm², what W_s is required?",
+        "hi": "क्षेत्रफल वृद्धि ΔA = 4 cm² के साथ विशिष्ट पृष्ठ तनाव T = 60 N/m प्राप्त करने के लिए कितना पृष्ठीय कार्य W_s आवश्यक है?"
+      },
+      "options": [
+        {
+          "en": "240 mJ",
+          "hi": "240 mJ"
+        },
+        {
+          "en": "480 mJ",
+          "hi": "480 mJ"
+        },
+        {
+          "en": "120 mJ",
+          "hi": "120 mJ"
+        },
+        {
+          "en": "250 mJ",
+          "hi": "250 mJ"
+        }
+      ]
+    },
+    {
+      "id": "physics-mechanical-fluids_Q278",
+      "difficulty": "Easy",
+      "question": {
+        "en": "In submerged gate hydrostatic torque, which physical principle governs total hydrostatic force F_total?",
+        "hi": "डूबे कपाट पर द्रवस्थैतिक बल में कुल द्रवस्थैतिक बल को कौन-सा भौतिक सिद्धांत नियंत्रित करता है?"
+      },
+      "options": [
+        {
+          "en": "Center of pressure lies below centroid because pressure grows with depth",
+          "hi": "गहराई संग दाब बढ़ने से दाब केंद्र, केंद्रक के नीचे होता है"
+        },
+        {
+          "en": "Conservation of baryon number",
+          "hi": "बेरिऑन संख्या संरक्षण"
+        },
+        {
+          "en": "Meissner magnetic expulsion",
+          "hi": "माइस्नर चुंबकीय निष्कासन"
+        },
+        {
+          "en": "Pauli exclusion principle",
+          "hi": "पाउली अपवर्जन सिद्धांत"
+        }
+      ]
+    },
+    {
+      "id": "physics-mechanical-fluids_Q279",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "When ΔP_s is 198 Pa, the measured specific tension 4T is 33 N/m. Find the value of inverse radius 1/r.",
+        "hi": "जब अतिरिक्त दाब ΔP_s 198 Pa हो, तो मापा गया विशिष्ट तनाव 4T 33 N/m है। व्युत्क्रम त्रिज्या 1/r ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "3 m⁻¹",
+          "hi": "3 m⁻¹"
+        },
+        {
+          "en": "16 m⁻¹",
+          "hi": "16 m⁻¹"
+        },
+        {
+          "en": "6 m⁻¹",
+          "hi": "6 m⁻¹"
+        },
+        {
+          "en": "12 m⁻¹",
+          "hi": "12 m⁻¹"
+        }
+      ]
+    },
+    {
+      "id": "physics-mechanical-fluids_Q280",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "To achieve specific tension 4T = 66 N/m with inverse radius 1/r = 4 m⁻¹, what ΔP_s is required?",
+        "hi": "व्युत्क्रम त्रिज्या 1/r = 4 m⁻¹ के साथ विशिष्ट तनाव 4T = 66 N/m प्राप्त करने के लिए कितना अतिरिक्त दाब ΔP_s आवश्यक है?"
+      },
+      "options": [
+        {
+          "en": "528 Pa",
+          "hi": "528 Pa"
+        },
+        {
+          "en": "132 Pa",
+          "hi": "132 Pa"
+        },
+        {
+          "en": "274 Pa",
+          "hi": "274 Pa"
+        },
+        {
+          "en": "264 Pa",
+          "hi": "264 Pa"
+        }
+      ]
+    },
+    {
+      "id": "physics-mechanical-fluids_Q281",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "If ΔP_s is increased by 50% and inverse radius 1/r is decreased by 25%, how does specific tension 4T change?",
+        "hi": "यदि अतिरिक्त दाब ΔP_s में 50% की वृद्धि और व्युत्क्रम त्रिज्या 1/r में 25% की कमी की जाए, तो विशिष्ट तनाव 4T कैसे बदलेगा?"
+      },
+      "options": [
+        {
+          "en": "Doubles (200% of original)",
+          "hi": "दोगुना हो जाता है"
+        },
+        {
+          "en": "Increases by 50%",
+          "hi": "50% बढ़ता है"
+        },
+        {
+          "en": "Decreases by 25%",
+          "hi": "25% घटता है"
+        },
+        {
+          "en": "Increases by 75%",
+          "hi": "75% बढ़ता है"
+        }
+      ]
+    },
+    {
+      "id": "physics-mechanical-fluids_Q282",
+      "difficulty": "Hard",
+      "question": {
+        "en": "For submerged gate hydrostatic torque at fixed submerged gate area A, how does doubling centroid pressure P_c affect total hydrostatic force F_total?",
+        "hi": "नियत डूबा कपाट क्षेत्रफल A पर डूबे कपाट पर द्रवस्थैतिक बल में केंद्रक दाब P_c दुगुना करने पर कुल द्रवस्थैतिक बल पर क्या प्रभाव पड़ता है?"
+      },
+      "options": [
+        {
+          "en": "Remains invariant",
+          "hi": "अपरिवर्तित रहता है"
+        },
+        {
+          "en": "Doubles",
+          "hi": "दुगुना होता है"
+        },
+        {
+          "en": "Halves",
+          "hi": "आधा हो जाता है"
+        },
+        {
+          "en": "Becomes zero",
+          "hi": "शून्य हो जाता है"
+        }
+      ]
+    },
+    {
+      "id": "physics-mechanical-fluids_Q283",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "When F_cap is 234 mN, the measured specific perimeter 2πr is 39 m. Find the value of T cosθ component.",
+        "hi": "जब केशिका बल F_cap 234 mN हो, तो मापा गया विशिष्ट परिधि 2πr 39 m है। T cosθ घटक ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "3 N/m",
+          "hi": "3 N/m"
+        },
+        {
+          "en": "16 N/m",
+          "hi": "16 N/m"
+        },
+        {
+          "en": "6 N/m",
+          "hi": "6 N/m"
+        },
+        {
+          "en": "12 N/m",
+          "hi": "12 N/m"
+        }
+      ]
+    },
+    {
+      "id": "physics-mechanical-fluids_Q284",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "To achieve specific perimeter 2πr = 78 m with T cosθ component = 4 N/m, what F_cap is required?",
+        "hi": "T cosθ घटक = 4 N/m के साथ विशिष्ट परिधि 2πr = 78 m प्राप्त करने के लिए कितना केशिका बल F_cap आवश्यक है?"
+      },
+      "options": [
+        {
+          "en": "624 mN",
+          "hi": "624 mN"
+        },
+        {
+          "en": "156 mN",
+          "hi": "156 mN"
+        },
+        {
+          "en": "322 mN",
+          "hi": "322 mN"
+        },
+        {
+          "en": "312 mN",
+          "hi": "312 mN"
+        }
+      ]
+    },
+    {
+      "id": "physics-mechanical-fluids_Q285",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "If F_cap is increased by 50% and T cosθ component is decreased by 25%, how does specific perimeter 2πr change?",
+        "hi": "यदि केशिका बल F_cap में 50% की वृद्धि और T cosθ घटक में 25% की कमी की जाए, तो विशिष्ट परिधि 2πr कैसे बदलेगा?"
+      },
+      "options": [
+        {
+          "en": "Doubles (200% of original)",
+          "hi": "दोगुना हो जाता है"
+        },
+        {
+          "en": "Increases by 50%",
+          "hi": "50% बढ़ता है"
+        },
+        {
+          "en": "Decreases by 25%",
+          "hi": "25% घटता है"
+        },
+        {
+          "en": "Increases by 75%",
+          "hi": "75% बढ़ता है"
+        }
+      ]
+    },
+    {
+      "id": "physics-mechanical-fluids_Q286",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "A hydraulic press force lift measurement yields output lifting force F₂ = 75000 N when fluid pressure P is 400000 Pa. Determine output piston area A₂.",
+        "hi": "द्रवचालित दाब बल उत्थान मापन में द्रव दाब P = 400000 Pa पर निर्गत उत्थापन बल F₂ = 75000 N मिलता है। निर्गत पिस्टन क्षेत्रफल A₂ ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "0.09 m²",
+          "hi": "0.09 m²"
+        },
+        {
+          "en": "0.28 m²",
+          "hi": "0.28 m²"
+        },
+        {
+          "en": "0.19 m²",
+          "hi": "0.19 m²"
+        },
+        {
+          "en": "0.38 m²",
+          "hi": "0.38 m²"
+        }
+      ]
+    },
+    {
+      "id": "physics-mechanical-fluids_Q287",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "When Re is 252, the measured specific inertial factor ρv is 42 kg/(m²·s). Find the value of D/η ratio.",
+        "hi": "जब रेनॉल्ड्स संख्या Re 252 हो, तो मापा गया विशिष्ट जड़त्वीय पद ρv 42 kg/(m²·s) है। D/η अनुपात ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "3 m/(Pa·s)",
+          "hi": "3 m/(Pa·s)"
+        },
+        {
+          "en": "16 m/(Pa·s)",
+          "hi": "16 m/(Pa·s)"
+        },
+        {
+          "en": "6 m/(Pa·s)",
+          "hi": "6 m/(Pa·s)"
+        },
+        {
+          "en": "12 m/(Pa·s)",
+          "hi": "12 m/(Pa·s)"
+        }
+      ]
+    },
+    {
+      "id": "physics-mechanical-fluids_Q288",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "To achieve specific inertial factor ρv = 84 kg/(m²·s) with D/η ratio = 4 m/(Pa·s), what Re is required?",
+        "hi": "D/η अनुपात = 4 m/(Pa·s) के साथ विशिष्ट जड़त्वीय पद ρv = 84 kg/(m²·s) प्राप्त करने के लिए कितना रेनॉल्ड्स संख्या Re आवश्यक है?"
+      },
+      "options": [
+        {
+          "en": "672",
+          "hi": "672"
+        },
+        {
+          "en": "168",
+          "hi": "168"
+        },
+        {
+          "en": "346",
+          "hi": "346"
+        },
+        {
+          "en": "336",
+          "hi": "336"
+        }
+      ]
+    },
+    {
+      "id": "physics-mechanical-fluids_Q289",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "If Re is increased by 50% and D/η ratio is decreased by 25%, how does specific inertial factor ρv change?",
+        "hi": "यदि रेनॉल्ड्स संख्या Re में 50% की वृद्धि और D/η अनुपात में 25% की कमी की जाए, तो विशिष्ट जड़त्वीय पद ρv कैसे बदलेगा?"
+      },
+      "options": [
+        {
+          "en": "Doubles (200% of original)",
+          "hi": "दोगुना हो जाता है"
+        },
+        {
+          "en": "Increases by 50%",
+          "hi": "50% बढ़ता है"
+        },
+        {
+          "en": "Decreases by 25%",
+          "hi": "25% घटता है"
+        },
+        {
+          "en": "Increases by 75%",
+          "hi": "75% बढ़ता है"
+        }
+      ]
+    },
+    {
+      "id": "physics-mechanical-fluids_Q290",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "In capillary rise height, surface tension 2Tcosθ is 0.14 N/m and inverse ρgr is 0.2 m²/N. Calculate capillary rise h.",
+        "hi": "केशिका उन्नयन ऊँचाई में पृष्ठ तनाव 2Tcosθ = 0.14 N/m तथा व्युत्क्रम ρgr = 0.2 m²/N है। केशिका उन्नयन h की गणना कीजिए।"
+      },
+      "options": [
+        {
+          "en": "0.06 m",
+          "hi": "0.06 m"
+        },
+        {
+          "en": "0.01 m",
+          "hi": "0.01 m"
+        },
+        {
+          "en": "0.04 m",
+          "hi": "0.04 m"
+        },
+        {
+          "en": "0.03 m",
+          "hi": "0.03 m"
+        }
+      ]
+    },
+    {
+      "id": "physics-mechanical-fluids_Q291",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "When Q_v is 270 L/s, the measured specific effective area A_eff is 45 cm². Find the value of ideal speed √(2gh).",
+        "hi": "जब विसर्जन दर Q_v 270 L/s हो, तो मापा गया विशिष्ट प्रभावी क्षेत्रफल A_eff 45 cm² है। आदर्श चाल √(2gh) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "3 m/s",
+          "hi": "3 m/s"
+        },
+        {
+          "en": "16 m/s",
+          "hi": "16 m/s"
+        },
+        {
+          "en": "6 m/s",
+          "hi": "6 m/s"
+        },
+        {
+          "en": "12 m/s",
+          "hi": "12 m/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-mechanical-fluids_Q292",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "To achieve specific effective area A_eff = 90 cm² with ideal speed √(2gh) = 4 m/s, what Q_v is required?",
+        "hi": "आदर्श चाल √(2gh) = 4 m/s के साथ विशिष्ट प्रभावी क्षेत्रफल A_eff = 90 cm² प्राप्त करने के लिए कितना विसर्जन दर Q_v आवश्यक है?"
+      },
+      "options": [
+        {
+          "en": "720 L/s",
+          "hi": "720 L/s"
+        },
+        {
+          "en": "180 L/s",
+          "hi": "180 L/s"
+        },
+        {
+          "en": "370 L/s",
+          "hi": "370 L/s"
+        },
+        {
+          "en": "360 L/s",
+          "hi": "360 L/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-mechanical-fluids_Q293",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "If Q_v is increased by 50% and ideal speed √(2gh) is decreased by 25%, how does specific effective area A_eff change?",
+        "hi": "यदि विसर्जन दर Q_v में 50% की वृद्धि और आदर्श चाल √(2gh) में 25% की कमी की जाए, तो विशिष्ट प्रभावी क्षेत्रफल A_eff कैसे बदलेगा?"
+      },
+      "options": [
+        {
+          "en": "Doubles (200% of original)",
+          "hi": "दोगुना हो जाता है"
+        },
+        {
+          "en": "Increases by 50%",
+          "hi": "50% बढ़ता है"
+        },
+        {
+          "en": "Decreases by 25%",
+          "hi": "25% घटता है"
+        },
+        {
+          "en": "Increases by 75%",
+          "hi": "75% बढ़ता है"
+        }
+      ]
+    },
+    {
+      "id": "physics-mechanical-fluids_Q294",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "During capillary rise height, capillary rise h equals 0.05 m at inverse ρgr = 0.24 m²/N. Find surface tension 2Tcosθ.",
+        "hi": "केशिका उन्नयन ऊँचाई के दौरान व्युत्क्रम ρgr = 0.24 m²/N पर केशिका उन्नयन h = 0.05 m है। पृष्ठ तनाव 2Tcosθ ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "0.21 N/m",
+          "hi": "0.21 N/m"
+        },
+        {
+          "en": "0.42 N/m",
+          "hi": "0.42 N/m"
+        },
+        {
+          "en": "0.1 N/m",
+          "hi": "0.1 N/m"
+        },
+        {
+          "en": "0.32 N/m",
+          "hi": "0.32 N/m"
+        }
+      ]
+    },
+    {
+      "id": "physics-mechanical-fluids_Q295",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "When Δh is 288 cm, the measured specific factor ω²/(2g) is 48 s²/m. Find the value of radius squared R².",
+        "hi": "जब परवलयिक उन्नयन Δh 288 cm हो, तो मापा गया विशिष्ट गुणक ω²/(2g) 48 s²/m है। त्रिज्या वर्ग R² ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "3 m²",
+          "hi": "3 m²"
+        },
+        {
+          "en": "16 m²",
+          "hi": "16 m²"
+        },
+        {
+          "en": "6 m²",
+          "hi": "6 m²"
+        },
+        {
+          "en": "12 m²",
+          "hi": "12 m²"
+        }
+      ]
+    },
+    {
+      "id": "physics-mechanical-fluids_Q296",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "To achieve specific factor ω²/(2g) = 96 s²/m with radius squared R² = 4 m², what Δh is required?",
+        "hi": "त्रिज्या वर्ग R² = 4 m² के साथ विशिष्ट गुणक ω²/(2g) = 96 s²/m प्राप्त करने के लिए कितना परवलयिक उन्नयन Δh आवश्यक है?"
+      },
+      "options": [
+        {
+          "en": "768 cm",
+          "hi": "768 cm"
+        },
+        {
+          "en": "192 cm",
+          "hi": "192 cm"
+        },
+        {
+          "en": "394 cm",
+          "hi": "394 cm"
+        },
+        {
+          "en": "384 cm",
+          "hi": "384 cm"
+        }
+      ]
+    },
+    {
+      "id": "physics-mechanical-fluids_Q297",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "A capillary rise height measurement yields capillary rise h = 0.07 m when surface tension 2Tcosθ is 0.28 N/m. Determine inverse ρgr.",
+        "hi": "केशिका उन्नयन ऊँचाई मापन में पृष्ठ तनाव 2Tcosθ = 0.28 N/m पर केशिका उन्नयन h = 0.07 m मिलता है। व्युत्क्रम ρgr ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "0.38 m²/N",
+          "hi": "0.38 m²/N"
+        },
+        {
+          "en": "0.25 m²/N",
+          "hi": "0.25 m²/N"
+        },
+        {
+          "en": "0.5 m²/N",
+          "hi": "0.5 m²/N"
+        },
+        {
+          "en": "0.12 m²/N",
+          "hi": "0.12 m²/N"
+        }
+      ]
+    },
+    {
+      "id": "physics-mechanical-fluids_Q298",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "When V_sub is 306 cm³, the measured specific object volume V is 51 cm³. Find the value of density ratio ρ_s/ρ_L.",
+        "hi": "जब डूबा आयतन V_sub 306 cm³ हो, तो मापा गया विशिष्ट वस्तु आयतन V 51 cm³ है। घनत्व अनुपात ρ_s/ρ_L ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "16",
+          "hi": "16"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "12",
+          "hi": "12"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        }
+      ]
+    },
+    {
+      "id": "physics-mechanical-fluids_Q299",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "To achieve specific object volume V = 102 cm³ with density ratio ρ_s/ρ_L = 4, what V_sub is required?",
+        "hi": "घनत्व अनुपात ρ_s/ρ_L = 4 के साथ विशिष्ट वस्तु आयतन V = 102 cm³ प्राप्त करने के लिए कितना डूबा आयतन V_sub आवश्यक है?"
+      },
+      "options": [
+        {
+          "en": "204 cm³",
+          "hi": "204 cm³"
+        },
+        {
+          "en": "418 cm³",
+          "hi": "418 cm³"
+        },
+        {
+          "en": "408 cm³",
+          "hi": "408 cm³"
+        },
+        {
+          "en": "816 cm³",
+          "hi": "816 cm³"
+        }
+      ]
+    },
+    {
+      "id": "physics-mechanical-fluids_Q300",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "If V_sub is increased by 50% and density ratio ρ_s/ρ_L is decreased by 25%, how does specific object volume V change?",
+        "hi": "यदि डूबा आयतन V_sub में 50% की वृद्धि और घनत्व अनुपात ρ_s/ρ_L में 25% की कमी की जाए, तो विशिष्ट वस्तु आयतन V कैसे बदलेगा?"
+      },
+      "options": [
+        {
+          "en": "Increases by 50%",
+          "hi": "50% बढ़ता है"
+        },
+        {
+          "en": "Decreases by 25%",
+          "hi": "25% घटता है"
+        },
+        {
+          "en": "Increases by 75%",
+          "hi": "75% बढ़ता है"
+        },
+        {
+          "en": "Doubles (200% of original)",
+          "hi": "दोगुना हो जाता है"
+        }
+      ]
+    }
+  ],
+  "answerKeys": {
+    "physics-mechanical-fluids_Q001": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Efflux speed v = √(2gh) and fall time t = √[2(H−h)/g]. Thus horizontal range R = vt = 2√[h(H − h)] = 8.0 m.",
+        "hi": "बहिःस्राव वेग v = √(2gh) और गिरने का समय t = √[2(H−h)/g] से परास R = 2√[h(H−h)] = 8.0 m।"
+      },
+      "steps": {
+        "en": [
+          "Use Torricelli's theorem v = √(2gh).",
+          "R = 2√(2×8) = 8.0 m."
+        ],
+        "hi": [
+          "टॉरिसेली प्रमेय v = √(2gh) लागू करें।",
+          "R = 8.0 m।"
+        ]
+      }
+    },
+    "physics-mechanical-fluids_Q002": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Buoyancy balance: f_w(1.0) + (1 − f_w)(0.8) = 21/25 ⇒ 0.2 f_w = 1/25 ⇒ f_w = 1/5.",
+        "hi": "उत्प्लावन संतुलन से f_w(1.0) + (1 − f_w)(0.8) = 21/25 ⇒ f_w = 1/5।"
+      },
+      "steps": {
+        "en": [
+          "Equate weight to sum of buoyancies from water and oil.",
+          "Solve f_w = 1/5."
+        ],
+        "hi": [
+          "भार को दोनों द्रवों के उत्प्लावन बल के योग के बराबर करें।",
+          "f_w = 1/5।"
+        ]
+      }
+    },
+    "physics-mechanical-fluids_Q003": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "From the governing constitutive relation for Gauge Pressure, P_g scales linearly with fluid density ρ at fixed column depth gh.",
+        "hi": "Gauge Pressure के संघटक संबंध से नियत स्तंभ गहराई gh पर गेज दाब P_g, द्रव घनत्व ρ के रैखिकतः समानुपाती होता है।"
+      },
+      "steps": {
+        "en": [
+          "From the governing constitutive relation for Gauge Pressure, P_g scales linearly with fluid density ρ at fixed column depth gh."
+        ],
+        "hi": [
+          "Gauge Pressure के संघटक संबंध से नियत स्तंभ गहराई gh पर गेज दाब P_g, द्रव घनत्व ρ के रैखिकतः समानुपाती होता है।"
+        ]
+      }
+    },
+    "physics-mechanical-fluids_Q004": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Since P_g = (fluid density ρ)·(column depth gh) in the linear regime of Gauge Pressure, the slope d(P_g)/d(column depth gh) equals fluid density ρ.",
+        "hi": "Gauge Pressure के रैखिक क्षेत्र में ढाल d(गेज दाब P_g)/d(स्तंभ गहराई gh) का मान द्रव घनत्व ρ के बराबर होता है।"
+      },
+      "steps": {
+        "en": [
+          "Since P_g = (fluid density ρ)·(column depth gh) in the linear regime of Gauge Pressure, the slope d(P_g)/d(column depth gh) equals fluid density ρ."
+        ],
+        "hi": [
+          "Gauge Pressure के रैखिक क्षेत्र में ढाल d(गेज दाब P_g)/d(स्तंभ गहराई gh) का मान द्रव घनत्व ρ के बराबर होता है।"
+        ]
+      }
+    },
+    "physics-mechanical-fluids_Q005": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "From the governing constitutive relation for Hydraulic Lift, F_2 scales linearly with input force F_1 at fixed area ratio A₂/A₁.",
+        "hi": "Hydraulic Lift के संघटक संबंध से नियत क्षेत्रफल अनुपात A₂/A₁ पर आउटपुट बल F_2, इनपुट बल F_1 के रैखिकतः समानुपाती होता है।"
+      },
+      "steps": {
+        "en": [
+          "From the governing constitutive relation for Hydraulic Lift, F_2 scales linearly with input force F_1 at fixed area ratio A₂/A₁."
+        ],
+        "hi": [
+          "Hydraulic Lift के संघटक संबंध से नियत क्षेत्रफल अनुपात A₂/A₁ पर आउटपुट बल F_2, इनपुट बल F_1 के रैखिकतः समानुपाती होता है।"
+        ]
+      }
+    },
+    "physics-mechanical-fluids_Q006": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Since F_2 = (input force F_1)·(area ratio A₂/A₁) in the linear regime of Hydraulic Lift, the slope d(F_2)/d(area ratio A₂/A₁) equals input force F_1.",
+        "hi": "Hydraulic Lift के रैखिक क्षेत्र में ढाल d(आउटपुट बल F_2)/d(क्षेत्रफल अनुपात A₂/A₁) का मान इनपुट बल F_1 के बराबर होता है।"
+      },
+      "steps": {
+        "en": [
+          "Since F_2 = (input force F_1)·(area ratio A₂/A₁) in the linear regime of Hydraulic Lift, the slope d(F_2)/d(area ratio A₂/A₁) equals input force F_1."
+        ],
+        "hi": [
+          "Hydraulic Lift के रैखिक क्षेत्र में ढाल d(आउटपुट बल F_2)/d(क्षेत्रफल अनुपात A₂/A₁) का मान इनपुट बल F_1 के बराबर होता है।"
+        ]
+      }
+    },
+    "physics-mechanical-fluids_Q007": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "From the governing constitutive relation for Upthrust Force, F_B scales linearly with displaced mass m_d at fixed gravity g.",
+        "hi": "Upthrust Force के संघटक संबंध से नियत गुरुत्वीय त्वरण g पर उत्प्लावन बल F_B, विस्थापित द्रव्यमान m_d के रैखिकतः समानुपाती होता है।"
+      },
+      "steps": {
+        "en": [
+          "From the governing constitutive relation for Upthrust Force, F_B scales linearly with displaced mass m_d at fixed gravity g."
+        ],
+        "hi": [
+          "Upthrust Force के संघटक संबंध से नियत गुरुत्वीय त्वरण g पर उत्प्लावन बल F_B, विस्थापित द्रव्यमान m_d के रैखिकतः समानुपाती होता है।"
+        ]
+      }
+    },
+    "physics-mechanical-fluids_Q008": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Since F_B = (displaced mass m_d)·(gravity g) in the linear regime of Upthrust Force, the slope d(F_B)/d(gravity g) equals displaced mass m_d.",
+        "hi": "Upthrust Force के रैखिक क्षेत्र में ढाल d(उत्प्लावन बल F_B)/d(गुरुत्वीय त्वरण g) का मान विस्थापित द्रव्यमान m_d के बराबर होता है।"
+      },
+      "steps": {
+        "en": [
+          "Since F_B = (displaced mass m_d)·(gravity g) in the linear regime of Upthrust Force, the slope d(F_B)/d(gravity g) equals displaced mass m_d."
+        ],
+        "hi": [
+          "Upthrust Force के रैखिक क्षेत्र में ढाल d(उत्प्लावन बल F_B)/d(गुरुत्वीय त्वरण g) का मान विस्थापित द्रव्यमान m_d के बराबर होता है।"
+        ]
+      }
+    },
+    "physics-mechanical-fluids_Q009": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Applying P = ρ·gh for hydrostatic gauge pressure gives gauge pressure P = 50 kPa.",
+        "hi": "द्रवस्थैतिक गेज दाब में P = ρ·gh से गेज दाब P = 50 kPa।"
+      },
+      "steps": {
+        "en": [
+          "Applying P = ρ·gh for hydrostatic gauge pressure gives gauge pressure P = 50 kPa."
+        ],
+        "hi": [
+          "द्रवस्थैतिक गेज दाब में P = ρ·gh से गेज दाब P = 50 kPa।"
+        ]
+      }
+    },
+    "physics-mechanical-fluids_Q010": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Inverting P = ρ·gh in hydrostatic gauge pressure yields fluid density ρ = 1500 kg/m³.",
+        "hi": "द्रवस्थैतिक गेज दाब में P = ρ·gh से द्रव घनत्व ρ = 1500 kg/m³।"
+      },
+      "steps": {
+        "en": [
+          "Inverting P = ρ·gh in hydrostatic gauge pressure yields fluid density ρ = 1500 kg/m³."
+        ],
+        "hi": [
+          "द्रवस्थैतिक गेज दाब में P = ρ·gh से द्रव घनत्व ρ = 1500 kg/m³।"
+        ]
+      }
+    },
+    "physics-mechanical-fluids_Q011": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Solving P = ρ·gh for g·depth gh in hydrostatic gauge pressure gives 62.5 m²/s².",
+        "hi": "द्रवस्थैतिक गेज दाब में P = ρ·gh से g·गहराई gh = 62.5 m²/s²।"
+      },
+      "steps": {
+        "en": [
+          "Solving P = ρ·gh for g·depth gh in hydrostatic gauge pressure gives 62.5 m²/s²."
+        ],
+        "hi": [
+          "द्रवस्थैतिक गेज दाब में P = ρ·gh से g·गहराई gh = 62.5 m²/s²।"
+        ]
+      }
+    },
+    "physics-mechanical-fluids_Q012": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "By P = ρ·gh, Pressure at depth depends on ρ, g, h and not container shape governs hydrostatic gauge pressure.",
+        "hi": "P = ρ·gh के अनुसार गहराई पर दाब पात्र के आकार से स्वतंत्र होता है लागू होता है।"
+      },
+      "steps": {
+        "en": [
+          "By P = ρ·gh, Pressure at depth depends on ρ, g, h and not container shape governs hydrostatic gauge pressure."
+        ],
+        "hi": [
+          "P = ρ·gh के अनुसार गहराई पर दाब पात्र के आकार से स्वतंत्र होता है लागू होता है।"
+        ]
+      }
+    },
+    "physics-mechanical-fluids_Q013": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "From P = ρ·gh, gauge pressure P scales as Doubles with fluid density ρ.",
+        "hi": "P = ρ·gh से गेज दाब P दुगुना होता है।"
+      },
+      "steps": {
+        "en": [
+          "From P = ρ·gh, gauge pressure P scales as Doubles with fluid density ρ."
+        ],
+        "hi": [
+          "P = ρ·gh से गेज दाब P दुगुना होता है।"
+        ]
+      }
+    },
+    "physics-mechanical-fluids_Q014": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Applying F_out = P·A_out for Pascal hydraulic lift gives output lifting force F_out = 10 kN.",
+        "hi": "पास्कल द्रवचालित उत्थापक में F_out = P·A_out से निर्गत उत्थापन बल F_out = 10 kN।"
+      },
+      "steps": {
+        "en": [
+          "Applying F_out = P·A_out for Pascal hydraulic lift gives output lifting force F_out = 10 kN."
+        ],
+        "hi": [
+          "पास्कल द्रवचालित उत्थापक में F_out = P·A_out से निर्गत उत्थापन बल F_out = 10 kN।"
+        ]
+      }
+    },
+    "physics-mechanical-fluids_Q015": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Inverting F_out = P·A_out in Pascal hydraulic lift yields fluid pressure P = 300 kPa.",
+        "hi": "पास्कल द्रवचालित उत्थापक में F_out = P·A_out से द्रव दाब P = 300 kPa।"
+      },
+      "steps": {
+        "en": [
+          "Inverting F_out = P·A_out in Pascal hydraulic lift yields fluid pressure P = 300 kPa."
+        ],
+        "hi": [
+          "पास्कल द्रवचालित उत्थापक में F_out = P·A_out से द्रव दाब P = 300 kPa।"
+        ]
+      }
+    },
+    "physics-mechanical-fluids_Q016": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Solving F_out = P·A_out for output piston area A_out in Pascal hydraulic lift gives 0.062 m².",
+        "hi": "पास्कल द्रवचालित उत्थापक में F_out = P·A_out से निर्गत पिस्टन क्षेत्रफल = 0.062 m²।"
+      },
+      "steps": {
+        "en": [
+          "Solving F_out = P·A_out for output piston area A_out in Pascal hydraulic lift gives 0.062 m²."
+        ],
+        "hi": [
+          "पास्कल द्रवचालित उत्थापक में F_out = P·A_out से निर्गत पिस्टन क्षेत्रफल = 0.062 m²।"
+        ]
+      }
+    },
+    "physics-mechanical-fluids_Q017": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "By F_out = P·A_out, Pressure applied to an enclosed incompressible fluid transmits undiminished governs Pascal hydraulic lift.",
+        "hi": "F_out = P·A_out के अनुसार बंद असंपीड्य द्रव में दाब सभी दिशाओं में समान संचरित होता है लागू होता है।"
+      },
+      "steps": {
+        "en": [
+          "By F_out = P·A_out, Pressure applied to an enclosed incompressible fluid transmits undiminished governs Pascal hydraulic lift."
+        ],
+        "hi": [
+          "F_out = P·A_out के अनुसार बंद असंपीड्य द्रव में दाब सभी दिशाओं में समान संचरित होता है लागू होता है।"
+        ]
+      }
+    },
+    "physics-mechanical-fluids_Q018": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "From F_out = P·A_out, output lifting force F_out scales as Doubles with fluid pressure P.",
+        "hi": "F_out = P·A_out से निर्गत उत्थापन बल F_out दुगुना होता है।"
+      },
+      "steps": {
+        "en": [
+          "From F_out = P·A_out, output lifting force F_out scales as Doubles with fluid pressure P."
+        ],
+        "hi": [
+          "F_out = P·A_out से निर्गत उत्थापन बल F_out दुगुना होता है।"
+        ]
+      }
+    },
+    "physics-mechanical-fluids_Q019": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Applying F_b = ρ_f·(V_sub g) for Archimedes buoyant upthrust gives buoyant force F_b = 40 N.",
+        "hi": "आर्किमिडीज उत्प्लावन बल में F_b = ρ_f·(V_sub g) से उत्प्लावन बल F_b = 40 N।"
+      },
+      "steps": {
+        "en": [
+          "Applying F_b = ρ_f·(V_sub g) for Archimedes buoyant upthrust gives buoyant force F_b = 40 N."
+        ],
+        "hi": [
+          "आर्किमिडीज उत्प्लावन बल में F_b = ρ_f·(V_sub g) से उत्प्लावन बल F_b = 40 N।"
+        ]
+      }
+    },
+    "physics-mechanical-fluids_Q020": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Inverting F_b = ρ_f·(V_sub g) in Archimedes buoyant upthrust yields fluid density ρ_f = 1500 kg/m³.",
+        "hi": "आर्किमिडीज उत्प्लावन बल में F_b = ρ_f·(V_sub g) से द्रव घनत्व ρ_f = 1500 kg/m³।"
+      },
+      "steps": {
+        "en": [
+          "Inverting F_b = ρ_f·(V_sub g) in Archimedes buoyant upthrust yields fluid density ρ_f = 1500 kg/m³."
+        ],
+        "hi": [
+          "आर्किमिडीज उत्प्लावन बल में F_b = ρ_f·(V_sub g) से द्रव घनत्व ρ_f = 1500 kg/m³।"
+        ]
+      }
+    },
+    "physics-mechanical-fluids_Q021": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Solving F_b = ρ_f·(V_sub g) for g·submerged volume in Archimedes buoyant upthrust gives 0.05 m⁴/s².",
+        "hi": "आर्किमिडीज उत्प्लावन बल में F_b = ρ_f·(V_sub g) से g·डूबा आयतन = 0.05 m⁴/s²।"
+      },
+      "steps": {
+        "en": [
+          "Solving F_b = ρ_f·(V_sub g) for g·submerged volume in Archimedes buoyant upthrust gives 0.05 m⁴/s²."
+        ],
+        "hi": [
+          "आर्किमिडीज उत्प्लावन बल में F_b = ρ_f·(V_sub g) से g·डूबा आयतन = 0.05 m⁴/s²।"
+        ]
+      }
+    },
+    "physics-mechanical-fluids_Q022": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "By F_b = ρ_f·(V_sub g), Upthrust equals weight of fluid displaced by the submerged volume governs Archimedes buoyant upthrust.",
+        "hi": "F_b = ρ_f·(V_sub g) के अनुसार उत्प्लावन बल विस्थापित द्रव के भार के बराबर होता है लागू होता है।"
+      },
+      "steps": {
+        "en": [
+          "By F_b = ρ_f·(V_sub g), Upthrust equals weight of fluid displaced by the submerged volume governs Archimedes buoyant upthrust."
+        ],
+        "hi": [
+          "F_b = ρ_f·(V_sub g) के अनुसार उत्प्लावन बल विस्थापित द्रव के भार के बराबर होता है लागू होता है।"
+        ]
+      }
+    },
+    "physics-mechanical-fluids_Q023": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "From F_b = ρ_f·(V_sub g), buoyant force F_b scales as Doubles with fluid density ρ_f.",
+        "hi": "F_b = ρ_f·(V_sub g) से उत्प्लावन बल F_b दुगुना होता है।"
+      },
+      "steps": {
+        "en": [
+          "From F_b = ρ_f·(V_sub g), buoyant force F_b scales as Doubles with fluid density ρ_f."
+        ],
+        "hi": [
+          "F_b = ρ_f·(V_sub g) से उत्प्लावन बल F_b दुगुना होता है।"
+        ]
+      }
+    },
+    "physics-mechanical-fluids_Q024": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Applying Q = A·v for continuity pipe flow rate gives volume flow rate Q = 2 L/s.",
+        "hi": "सांतत्य समीकरण नली प्रवाह में Q = A·v से आयतन प्रवाह दर Q = 2 L/s।"
+      },
+      "steps": {
+        "en": [
+          "Applying Q = A·v for continuity pipe flow rate gives volume flow rate Q = 2 L/s."
+        ],
+        "hi": [
+          "सांतत्य समीकरण नली प्रवाह में Q = A·v से आयतन प्रवाह दर Q = 2 L/s।"
+        ]
+      }
+    },
+    "physics-mechanical-fluids_Q025": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Inverting Q = A·v in continuity pipe flow rate yields pipe area A = 6 cm².",
+        "hi": "सांतत्य समीकरण नली प्रवाह में Q = A·v से नली क्षेत्रफल A = 6 cm²।"
+      },
+      "steps": {
+        "en": [
+          "Inverting Q = A·v in continuity pipe flow rate yields pipe area A = 6 cm²."
+        ],
+        "hi": [
+          "सांतत्य समीकरण नली प्रवाह में Q = A·v से नली क्षेत्रफल A = 6 cm²।"
+        ]
+      }
+    },
+    "physics-mechanical-fluids_Q026": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Solving Q = A·v for flow velocity v in continuity pipe flow rate gives 6.25 m/s.",
+        "hi": "सांतत्य समीकरण नली प्रवाह में Q = A·v से प्रवाह वेग v = 6.25 m/s।"
+      },
+      "steps": {
+        "en": [
+          "Solving Q = A·v for flow velocity v in continuity pipe flow rate gives 6.25 m/s."
+        ],
+        "hi": [
+          "सांतत्य समीकरण नली प्रवाह में Q = A·v से प्रवाह वेग v = 6.25 m/s।"
+        ]
+      }
+    },
+    "physics-mechanical-fluids_Q027": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "By Q = A·v, Mass conservation in steady incompressible flow yields Av = constant governs continuity pipe flow rate.",
+        "hi": "Q = A·v के अनुसार स्थिर असंपीड्य प्रवाह में द्रव्यमान संरक्षण से Av = नियत लागू होता है।"
+      },
+      "steps": {
+        "en": [
+          "By Q = A·v, Mass conservation in steady incompressible flow yields Av = constant governs continuity pipe flow rate."
+        ],
+        "hi": [
+          "Q = A·v के अनुसार स्थिर असंपीड्य प्रवाह में द्रव्यमान संरक्षण से Av = नियत लागू होता है।"
+        ]
+      }
+    },
+    "physics-mechanical-fluids_Q028": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "From Q = A·v, volume flow rate Q scales as Doubles with pipe area A.",
+        "hi": "Q = A·v से आयतन प्रवाह दर Q दुगुना होता है।"
+      },
+      "steps": {
+        "en": [
+          "From Q = A·v, volume flow rate Q scales as Doubles with pipe area A."
+        ],
+        "hi": [
+          "Q = A·v से आयतन प्रवाह दर Q दुगुना होता है।"
+        ]
+      }
+    },
+    "physics-mechanical-fluids_Q029": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Applying q = ½ρ·v² for Bernoulli dynamic pressure gives dynamic pressure q = 8 kPa.",
+        "hi": "बर्नौली गतिक दाब में q = ½ρ·v² से गतिक दाब q = 8 kPa।"
+      },
+      "steps": {
+        "en": [
+          "Applying q = ½ρ·v² for Bernoulli dynamic pressure gives dynamic pressure q = 8 kPa."
+        ],
+        "hi": [
+          "बर्नौली गतिक दाब में q = ½ρ·v² से गतिक दाब q = 8 kPa।"
+        ]
+      }
+    },
+    "physics-mechanical-fluids_Q030": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Inverting q = ½ρ·v² in Bernoulli dynamic pressure yields half density ½ρ = 750 kg/m³.",
+        "hi": "बर्नौली गतिक दाब में q = ½ρ·v² से अर्ध घनत्व ½ρ = 750 kg/m³।"
+      },
+      "steps": {
+        "en": [
+          "Inverting q = ½ρ·v² in Bernoulli dynamic pressure yields half density ½ρ = 750 kg/m³."
+        ],
+        "hi": [
+          "बर्नौली गतिक दाब में q = ½ρ·v² से अर्ध घनत्व ½ρ = 750 kg/m³।"
+        ]
+      }
+    },
+    "physics-mechanical-fluids_Q031": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Solving q = ½ρ·v² for squared speed v² in Bernoulli dynamic pressure gives 20 m²/s².",
+        "hi": "बर्नौली गतिक दाब में q = ½ρ·v² से वर्ग चाल v² = 20 m²/s²।"
+      },
+      "steps": {
+        "en": [
+          "Solving q = ½ρ·v² for squared speed v² in Bernoulli dynamic pressure gives 20 m²/s²."
+        ],
+        "hi": [
+          "बर्नौली गतिक दाब में q = ½ρ·v² से वर्ग चाल v² = 20 m²/s²।"
+        ]
+      }
+    },
+    "physics-mechanical-fluids_Q032": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "By q = ½ρ·v², Energy conservation along a streamline links pressure, speed, and height governs Bernoulli dynamic pressure.",
+        "hi": "q = ½ρ·v² के अनुसार धारा-रेखा के अनुदिश ऊर्जा संरक्षण दाब व वेग को जोड़ता है लागू होता है।"
+      },
+      "steps": {
+        "en": [
+          "By q = ½ρ·v², Energy conservation along a streamline links pressure, speed, and height governs Bernoulli dynamic pressure."
+        ],
+        "hi": [
+          "q = ½ρ·v² के अनुसार धारा-रेखा के अनुदिश ऊर्जा संरक्षण दाब व वेग को जोड़ता है लागू होता है।"
+        ]
+      }
+    },
+    "physics-mechanical-fluids_Q033": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "From q = ½ρ·v², dynamic pressure q scales as Doubles with half density ½ρ.",
+        "hi": "q = ½ρ·v² से गतिक दाब q दुगुना होता है।"
+      },
+      "steps": {
+        "en": [
+          "From q = ½ρ·v², dynamic pressure q scales as Doubles with half density ½ρ."
+        ],
+        "hi": [
+          "q = ½ρ·v² से गतिक दाब q दुगुना होता है।"
+        ]
+      }
+    },
+    "physics-mechanical-fluids_Q034": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Applying v² = 2g·h for Torricelli efflux velocity gives squared efflux speed v² = 100 m²/s².",
+        "hi": "टॉरिसेली बहिःस्राव वेग में v² = 2g·h से वर्ग बहिःस्राव चाल v² = 100 m²/s²।"
+      },
+      "steps": {
+        "en": [
+          "Applying v² = 2g·h for Torricelli efflux velocity gives squared efflux speed v² = 100 m²/s²."
+        ],
+        "hi": [
+          "टॉरिसेली बहिःस्राव वेग में v² = 2g·h से वर्ग बहिःस्राव चाल v² = 100 m²/s²।"
+        ]
+      }
+    },
+    "physics-mechanical-fluids_Q035": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Inverting v² = 2g·h in Torricelli efflux velocity yields 2g factor = 30 m/s².",
+        "hi": "टॉरिसेली बहिःस्राव वेग में v² = 2g·h से 2g गुणक = 30 m/s²।"
+      },
+      "steps": {
+        "en": [
+          "Inverting v² = 2g·h in Torricelli efflux velocity yields 2g factor = 30 m/s²."
+        ],
+        "hi": [
+          "टॉरिसेली बहिःस्राव वेग में v² = 2g·h से 2g गुणक = 30 m/s²।"
+        ]
+      }
+    },
+    "physics-mechanical-fluids_Q036": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Solving v² = 2g·h for fluid head h in Torricelli efflux velocity gives 6.25 m.",
+        "hi": "टॉरिसेली बहिःस्राव वेग में v² = 2g·h से द्रव शीर्ष h = 6.25 m।"
+      },
+      "steps": {
+        "en": [
+          "Solving v² = 2g·h for fluid head h in Torricelli efflux velocity gives 6.25 m."
+        ],
+        "hi": [
+          "टॉरिसेली बहिःस्राव वेग में v² = 2g·h से द्रव शीर्ष h = 6.25 m।"
+        ]
+      }
+    },
+    "physics-mechanical-fluids_Q037": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "By v² = 2g·h, Efflux speed from a small orifice matches free-fall speed from depth h governs Torricelli efflux velocity.",
+        "hi": "v² = 2g·h के अनुसार सूक्ष्म छिद्र से बहिःस्राव चाल h ऊँचाई से मुक्त पतन के समान है लागू होता है।"
+      },
+      "steps": {
+        "en": [
+          "By v² = 2g·h, Efflux speed from a small orifice matches free-fall speed from depth h governs Torricelli efflux velocity."
+        ],
+        "hi": [
+          "v² = 2g·h के अनुसार सूक्ष्म छिद्र से बहिःस्राव चाल h ऊँचाई से मुक्त पतन के समान है लागू होता है।"
+        ]
+      }
+    },
+    "physics-mechanical-fluids_Q038": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "From v² = 2g·h, squared efflux speed v² scales as Doubles with 2g factor.",
+        "hi": "v² = 2g·h से वर्ग बहिःस्राव चाल v² दुगुना होता है।"
+      },
+      "steps": {
+        "en": [
+          "From v² = 2g·h, squared efflux speed v² scales as Doubles with 2g factor."
+        ],
+        "hi": [
+          "v² = 2g·h से वर्ग बहिःस्राव चाल v² दुगुना होता है।"
+        ]
+      }
+    },
+    "physics-mechanical-fluids_Q039": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Applying F = η·(A dv/dy) for Newtonian viscous shear force gives viscous drag force F = 4 N.",
+        "hi": "न्यूटनीय श्यान कर्षण बल में F = η·(A dv/dy) से श्यान बल F = 4 N।"
+      },
+      "steps": {
+        "en": [
+          "Applying F = η·(A dv/dy) for Newtonian viscous shear force gives viscous drag force F = 4 N."
+        ],
+        "hi": [
+          "न्यूटनीय श्यान कर्षण बल में F = η·(A dv/dy) से श्यान बल F = 4 N।"
+        ]
+      }
+    },
+    "physics-mechanical-fluids_Q040": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Inverting F = η·(A dv/dy) in Newtonian viscous shear force yields viscosity η = 1.2 Pa·s.",
+        "hi": "न्यूटनीय श्यान कर्षण बल में F = η·(A dv/dy) से श्यानता η = 1.2 Pa·s।"
+      },
+      "steps": {
+        "en": [
+          "Inverting F = η·(A dv/dy) in Newtonian viscous shear force yields viscosity η = 1.2 Pa·s."
+        ],
+        "hi": [
+          "न्यूटनीय श्यान कर्षण बल में F = η·(A dv/dy) से श्यानता η = 1.2 Pa·s।"
+        ]
+      }
+    },
+    "physics-mechanical-fluids_Q041": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Solving F = η·(A dv/dy) for area×velocity gradient in Newtonian viscous shear force gives 6.25 m²/s.",
+        "hi": "न्यूटनीय श्यान कर्षण बल में F = η·(A dv/dy) से क्षेत्रफल×वेग प्रवणता = 6.25 m²/s।"
+      },
+      "steps": {
+        "en": [
+          "Solving F = η·(A dv/dy) for area×velocity gradient in Newtonian viscous shear force gives 6.25 m²/s."
+        ],
+        "hi": [
+          "न्यूटनीय श्यान कर्षण बल में F = η·(A dv/dy) से क्षेत्रफल×वेग प्रवणता = 6.25 m²/s।"
+        ]
+      }
+    },
+    "physics-mechanical-fluids_Q042": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "By F = η·(A dv/dy), Tangential viscous stress is proportional to transverse velocity gradient governs Newtonian viscous shear force.",
+        "hi": "F = η·(A dv/dy) के अनुसार श्यान प्रतिबल अनुप्रस्थ वेग प्रवणता के समानुपाती होता है लागू होता है।"
+      },
+      "steps": {
+        "en": [
+          "By F = η·(A dv/dy), Tangential viscous stress is proportional to transverse velocity gradient governs Newtonian viscous shear force."
+        ],
+        "hi": [
+          "F = η·(A dv/dy) के अनुसार श्यान प्रतिबल अनुप्रस्थ वेग प्रवणता के समानुपाती होता है लागू होता है।"
+        ]
+      }
+    },
+    "physics-mechanical-fluids_Q043": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "From F = η·(A dv/dy), viscous drag force F scales as Doubles with viscosity η.",
+        "hi": "F = η·(A dv/dy) से श्यान बल F दुगुना होता है।"
+      },
+      "steps": {
+        "en": [
+          "From F = η·(A dv/dy), viscous drag force F scales as Doubles with viscosity η."
+        ],
+        "hi": [
+          "F = η·(A dv/dy) से श्यान बल F दुगुना होता है।"
+        ]
+      }
+    },
+    "physics-mechanical-fluids_Q044": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Applying F_v = 6πηr·v for Stokes spherical terminal drag gives viscous drag F_v = 0.1 N.",
+        "hi": "स्टोक्स गोलाकार सीमांत कर्षण में F_v = 6πηr·v से श्यान कर्षण F_v = 0.1 N।"
+      },
+      "steps": {
+        "en": [
+          "Applying F_v = 6πηr·v for Stokes spherical terminal drag gives viscous drag F_v = 0.1 N."
+        ],
+        "hi": [
+          "स्टोक्स गोलाकार सीमांत कर्षण में F_v = 6πηr·v से श्यान कर्षण F_v = 0.1 N।"
+        ]
+      }
+    },
+    "physics-mechanical-fluids_Q045": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Inverting F_v = 6πηr·v in Stokes spherical terminal drag yields Stokes drag coeff 6πηr = 0.03 N·s/m.",
+        "hi": "स्टोक्स गोलाकार सीमांत कर्षण में F_v = 6πηr·v से स्टोक्स गुणांक 6πηr = 0.03 N·s/m।"
+      },
+      "steps": {
+        "en": [
+          "Inverting F_v = 6πηr·v in Stokes spherical terminal drag yields Stokes drag coeff 6πηr = 0.03 N·s/m."
+        ],
+        "hi": [
+          "स्टोक्स गोलाकार सीमांत कर्षण में F_v = 6πηr·v से स्टोक्स गुणांक 6πηr = 0.03 N·s/m।"
+        ]
+      }
+    },
+    "physics-mechanical-fluids_Q046": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Solving F_v = 6πηr·v for terminal speed v in Stokes spherical terminal drag gives 6.25 m/s.",
+        "hi": "स्टोक्स गोलाकार सीमांत कर्षण में F_v = 6πηr·v से सीमांत वेग v = 6.25 m/s।"
+      },
+      "steps": {
+        "en": [
+          "Solving F_v = 6πηr·v for terminal speed v in Stokes spherical terminal drag gives 6.25 m/s."
+        ],
+        "hi": [
+          "स्टोक्स गोलाकार सीमांत कर्षण में F_v = 6πηr·v से सीमांत वेग v = 6.25 m/s।"
+        ]
+      }
+    },
+    "physics-mechanical-fluids_Q047": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Intensive properties depend only on material/state, not specimen dimensions.",
+        "hi": "गहन गुण केवल पदार्थ व अवस्था पर निर्भर करते हैं।"
+      },
+      "steps": {
+        "en": [
+          "Intensive properties depend only on material/state, not specimen dimensions."
+        ],
+        "hi": [
+          "गहन गुण केवल पदार्थ व अवस्था पर निर्भर करते हैं।"
+        ]
+      }
+    },
+    "physics-mechanical-fluids_Q048": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Linear response laws express flux proportional to spatial or temporal gradient.",
+        "hi": "रैखिक अनुक्रिया नियम फ्लक्स को प्रवणता के समानुपाती बताते हैं।"
+      },
+      "steps": {
+        "en": [
+          "Linear response laws express flux proportional to spatial or temporal gradient."
+        ],
+        "hi": [
+          "रैखिक अनुक्रिया नियम फ्लक्स को प्रवणता के समानुपाती बताते हैं।"
+        ]
+      }
+    },
+    "physics-mechanical-fluids_Q049": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Using P_g = fluid density ρ × column depth gh, P_g = 20 kPa.",
+        "hi": "गेज दाब P_g = द्रव घनत्व ρ × स्तंभ गहराई gh से गेज दाब P_g = 20 kPa।"
+      },
+      "steps": {
+        "en": [
+          "Using P_g = fluid density ρ × column depth gh, P_g = 20 kPa."
+        ],
+        "hi": [
+          "गेज दाब P_g = द्रव घनत्व ρ × स्तंभ गहराई gh से गेज दाब P_g = 20 kPa।"
+        ]
+      }
+    },
+    "physics-mechanical-fluids_Q050": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Rearranging P_g = fluid density ρ × column depth gh gives fluid density ρ = 15 kg/m³.",
+        "hi": "गेज दाब P_g = द्रव घनत्व ρ × स्तंभ गहराई gh से द्रव घनत्व ρ = 15 kg/m³।"
+      },
+      "steps": {
+        "en": [
+          "Rearranging P_g = fluid density ρ × column depth gh gives fluid density ρ = 15 kg/m³."
+        ],
+        "hi": [
+          "गेज दाब P_g = द्रव घनत्व ρ × स्तंभ गहराई gh से द्रव घनत्व ρ = 15 kg/m³।"
+        ]
+      }
+    },
+    "physics-mechanical-fluids_Q051": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Solving P_g = fluid density ρ × column depth gh for column depth gh yields 4 m²/s².",
+        "hi": "गेज दाब P_g = द्रव घनत्व ρ × स्तंभ गहराई gh से स्तंभ गहराई gh = 4 m²/s²।"
+      },
+      "steps": {
+        "en": [
+          "Solving P_g = fluid density ρ × column depth gh for column depth gh yields 4 m²/s²."
+        ],
+        "hi": [
+          "गेज दाब P_g = द्रव घनत्व ρ × स्तंभ गहराई gh से स्तंभ गहराई gh = 4 m²/s²।"
+        ]
+      }
+    },
+    "physics-mechanical-fluids_Q052": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Since P_g = fluid density ρ × column depth gh is bilinear in fluid density ρ and column depth gh, scaling them by 2 and 3 multiplies P_g by 6.",
+        "hi": "गेज दाब P_g = द्रव घनत्व ρ × स्तंभ गहराई gh दोनों राशियों के गुणनफल के समानुपाती है, अतः 6 गुना हो जाता है।"
+      },
+      "steps": {
+        "en": [
+          "Since P_g = fluid density ρ × column depth gh is bilinear in fluid density ρ and column depth gh, scaling them by 2 and 3 multiplies P_g by 6."
+        ],
+        "hi": [
+          "गेज दाब P_g = द्रव घनत्व ρ × स्तंभ गहराई gh दोनों राशियों के गुणनफल के समानुपाती है, अतः 6 गुना हो जाता है।"
+        ]
+      }
+    },
+    "physics-mechanical-fluids_Q053": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Using F_2 = input force F_1 × area ratio A₂/A₁, F_2 = 33 N.",
+        "hi": "आउटपुट बल F_2 = इनपुट बल F_1 × क्षेत्रफल अनुपात A₂/A₁ से आउटपुट बल F_2 = 33 N।"
+      },
+      "steps": {
+        "en": [
+          "Using F_2 = input force F_1 × area ratio A₂/A₁, F_2 = 33 N."
+        ],
+        "hi": [
+          "आउटपुट बल F_2 = इनपुट बल F_1 × क्षेत्रफल अनुपात A₂/A₁ से आउटपुट बल F_2 = 33 N।"
+        ]
+      }
+    },
+    "physics-mechanical-fluids_Q054": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Rearranging F_2 = input force F_1 × area ratio A₂/A₁ gives input force F_1 = 16 N.",
+        "hi": "आउटपुट बल F_2 = इनपुट बल F_1 × क्षेत्रफल अनुपात A₂/A₁ से इनपुट बल F_1 = 16 N।"
+      },
+      "steps": {
+        "en": [
+          "Rearranging F_2 = input force F_1 × area ratio A₂/A₁ gives input force F_1 = 16 N."
+        ],
+        "hi": [
+          "आउटपुट बल F_2 = इनपुट बल F_1 × क्षेत्रफल अनुपात A₂/A₁ से इनपुट बल F_1 = 16 N।"
+        ]
+      }
+    },
+    "physics-mechanical-fluids_Q055": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Solving F_2 = input force F_1 × area ratio A₂/A₁ for area ratio A₂/A₁ yields 5 .",
+        "hi": "आउटपुट बल F_2 = इनपुट बल F_1 × क्षेत्रफल अनुपात A₂/A₁ से क्षेत्रफल अनुपात A₂/A₁ = 5 ।"
+      },
+      "steps": {
+        "en": [
+          "Solving F_2 = input force F_1 × area ratio A₂/A₁ for area ratio A₂/A₁ yields 5 ."
+        ],
+        "hi": [
+          "आउटपुट बल F_2 = इनपुट बल F_1 × क्षेत्रफल अनुपात A₂/A₁ से क्षेत्रफल अनुपात A₂/A₁ = 5 ।"
+        ]
+      }
+    },
+    "physics-mechanical-fluids_Q056": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Since F_2 = input force F_1 × area ratio A₂/A₁ is bilinear in input force F_1 and area ratio A₂/A₁, scaling them by 2 and 3 multiplies F_2 by 6.",
+        "hi": "आउटपुट बल F_2 = इनपुट बल F_1 × क्षेत्रफल अनुपात A₂/A₁ दोनों राशियों के गुणनफल के समानुपाती है, अतः 6 गुना हो जाता है।"
+      },
+      "steps": {
+        "en": [
+          "Since F_2 = input force F_1 × area ratio A₂/A₁ is bilinear in input force F_1 and area ratio A₂/A₁, scaling them by 2 and 3 multiplies F_2 by 6."
+        ],
+        "hi": [
+          "आउटपुट बल F_2 = इनपुट बल F_1 × क्षेत्रफल अनुपात A₂/A₁ दोनों राशियों के गुणनफल के समानुपाती है, अतः 6 गुना हो जाता है।"
+        ]
+      }
+    },
+    "physics-mechanical-fluids_Q057": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Using F_B = displaced mass m_d × gravity g, F_B = 48 N.",
+        "hi": "उत्प्लावन बल F_B = विस्थापित द्रव्यमान m_d × गुरुत्वीय त्वरण g से उत्प्लावन बल F_B = 48 N।"
+      },
+      "steps": {
+        "en": [
+          "Using F_B = displaced mass m_d × gravity g, F_B = 48 N."
+        ],
+        "hi": [
+          "उत्प्लावन बल F_B = विस्थापित द्रव्यमान m_d × गुरुत्वीय त्वरण g से उत्प्लावन बल F_B = 48 N।"
+        ]
+      }
+    },
+    "physics-mechanical-fluids_Q058": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Rearranging F_B = displaced mass m_d × gravity g gives displaced mass m_d = 17 kg.",
+        "hi": "उत्प्लावन बल F_B = विस्थापित द्रव्यमान m_d × गुरुत्वीय त्वरण g से विस्थापित द्रव्यमान m_d = 17 kg।"
+      },
+      "steps": {
+        "en": [
+          "Rearranging F_B = displaced mass m_d × gravity g gives displaced mass m_d = 17 kg."
+        ],
+        "hi": [
+          "उत्प्लावन बल F_B = विस्थापित द्रव्यमान m_d × गुरुत्वीय त्वरण g से विस्थापित द्रव्यमान m_d = 17 kg।"
+        ]
+      }
+    },
+    "physics-mechanical-fluids_Q059": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Solving F_B = displaced mass m_d × gravity g for gravity g yields 6 m/s².",
+        "hi": "उत्प्लावन बल F_B = विस्थापित द्रव्यमान m_d × गुरुत्वीय त्वरण g से गुरुत्वीय त्वरण g = 6 m/s²।"
+      },
+      "steps": {
+        "en": [
+          "Solving F_B = displaced mass m_d × gravity g for gravity g yields 6 m/s²."
+        ],
+        "hi": [
+          "उत्प्लावन बल F_B = विस्थापित द्रव्यमान m_d × गुरुत्वीय त्वरण g से गुरुत्वीय त्वरण g = 6 m/s²।"
+        ]
+      }
+    },
+    "physics-mechanical-fluids_Q060": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Since F_B = displaced mass m_d × gravity g is bilinear in displaced mass m_d and gravity g, scaling them by 2 and 3 multiplies F_B by 6.",
+        "hi": "उत्प्लावन बल F_B = विस्थापित द्रव्यमान m_d × गुरुत्वीय त्वरण g दोनों राशियों के गुणनफल के समानुपाती है, अतः 6 गुना हो जाता है।"
+      },
+      "steps": {
+        "en": [
+          "Since F_B = displaced mass m_d × gravity g is bilinear in displaced mass m_d and gravity g, scaling them by 2 and 3 multiplies F_B by 6."
+        ],
+        "hi": [
+          "उत्प्लावन बल F_B = विस्थापित द्रव्यमान m_d × गुरुत्वीय त्वरण g दोनों राशियों के गुणनफल के समानुपाती है, अतः 6 गुना हो जाता है।"
+        ]
+      }
+    },
+    "physics-mechanical-fluids_Q061": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Using Q = pipe area A × flow speed v, Q = 65 L/s.",
+        "hi": "आयतन प्रवाह दर Q = पाइप क्षेत्रफल A × प्रवाह चाल v से आयतन प्रवाह दर Q = 65 L/s।"
+      },
+      "steps": {
+        "en": [
+          "Using Q = pipe area A × flow speed v, Q = 65 L/s."
+        ],
+        "hi": [
+          "आयतन प्रवाह दर Q = पाइप क्षेत्रफल A × प्रवाह चाल v से आयतन प्रवाह दर Q = 65 L/s।"
+        ]
+      }
+    },
+    "physics-mechanical-fluids_Q062": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Rearranging Q = pipe area A × flow speed v gives pipe area A = 18 cm².",
+        "hi": "आयतन प्रवाह दर Q = पाइप क्षेत्रफल A × प्रवाह चाल v से पाइप क्षेत्रफल A = 18 cm²।"
+      },
+      "steps": {
+        "en": [
+          "Rearranging Q = pipe area A × flow speed v gives pipe area A = 18 cm²."
+        ],
+        "hi": [
+          "आयतन प्रवाह दर Q = पाइप क्षेत्रफल A × प्रवाह चाल v से पाइप क्षेत्रफल A = 18 cm²।"
+        ]
+      }
+    },
+    "physics-mechanical-fluids_Q063": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Solving Q = pipe area A × flow speed v for flow speed v yields 4 m/s.",
+        "hi": "आयतन प्रवाह दर Q = पाइप क्षेत्रफल A × प्रवाह चाल v से प्रवाह चाल v = 4 m/s।"
+      },
+      "steps": {
+        "en": [
+          "Solving Q = pipe area A × flow speed v for flow speed v yields 4 m/s."
+        ],
+        "hi": [
+          "आयतन प्रवाह दर Q = पाइप क्षेत्रफल A × प्रवाह चाल v से प्रवाह चाल v = 4 m/s।"
+        ]
+      }
+    },
+    "physics-mechanical-fluids_Q064": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Since Q = pipe area A × flow speed v is bilinear in pipe area A and flow speed v, scaling them by 2 and 3 multiplies Q by 6.",
+        "hi": "आयतन प्रवाह दर Q = पाइप क्षेत्रफल A × प्रवाह चाल v दोनों राशियों के गुणनफल के समानुपाती है, अतः 6 गुना हो जाता है।"
+      },
+      "steps": {
+        "en": [
+          "Since Q = pipe area A × flow speed v is bilinear in pipe area A and flow speed v, scaling them by 2 and 3 multiplies Q by 6."
+        ],
+        "hi": [
+          "आयतन प्रवाह दर Q = पाइप क्षेत्रफल A × प्रवाह चाल v दोनों राशियों के गुणनफल के समानुपाती है, अतः 6 गुना हो जाता है।"
+        ]
+      }
+    },
+    "physics-mechanical-fluids_Q065": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Using P_dyn = density ρ/2 × speed squared v², P_dyn = 28 Pa.",
+        "hi": "गतिक दाब P_dyn = घनत्व ρ/2 × चाल वर्ग v² से गतिक दाब P_dyn = 28 Pa।"
+      },
+      "steps": {
+        "en": [
+          "Using P_dyn = density ρ/2 × speed squared v², P_dyn = 28 Pa."
+        ],
+        "hi": [
+          "गतिक दाब P_dyn = घनत्व ρ/2 × चाल वर्ग v² से गतिक दाब P_dyn = 28 Pa।"
+        ]
+      }
+    },
+    "physics-mechanical-fluids_Q066": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Rearranging P_dyn = density ρ/2 × speed squared v² gives density ρ/2 = 19 kg/m³.",
+        "hi": "गतिक दाब P_dyn = घनत्व ρ/2 × चाल वर्ग v² से घनत्व ρ/2 = 19 kg/m³।"
+      },
+      "steps": {
+        "en": [
+          "Rearranging P_dyn = density ρ/2 × speed squared v² gives density ρ/2 = 19 kg/m³."
+        ],
+        "hi": [
+          "गतिक दाब P_dyn = घनत्व ρ/2 × चाल वर्ग v² से घनत्व ρ/2 = 19 kg/m³।"
+        ]
+      }
+    },
+    "physics-mechanical-fluids_Q067": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Solving P_dyn = density ρ/2 × speed squared v² for speed squared v² yields 5 m²/s².",
+        "hi": "गतिक दाब P_dyn = घनत्व ρ/2 × चाल वर्ग v² से चाल वर्ग v² = 5 m²/s²।"
+      },
+      "steps": {
+        "en": [
+          "Solving P_dyn = density ρ/2 × speed squared v² for speed squared v² yields 5 m²/s²."
+        ],
+        "hi": [
+          "गतिक दाब P_dyn = घनत्व ρ/2 × चाल वर्ग v² से चाल वर्ग v² = 5 m²/s²।"
+        ]
+      }
+    },
+    "physics-mechanical-fluids_Q068": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Since P_dyn = density ρ/2 × speed squared v² is bilinear in density ρ/2 and speed squared v², scaling them by 2 and 3 multiplies P_dyn by 6.",
+        "hi": "गतिक दाब P_dyn = घनत्व ρ/2 × चाल वर्ग v² दोनों राशियों के गुणनफल के समानुपाती है, अतः 6 गुना हो जाता है।"
+      },
+      "steps": {
+        "en": [
+          "Since P_dyn = density ρ/2 × speed squared v² is bilinear in density ρ/2 and speed squared v², scaling them by 2 and 3 multiplies P_dyn by 6."
+        ],
+        "hi": [
+          "गतिक दाब P_dyn = घनत्व ρ/2 × चाल वर्ग v² दोनों राशियों के गुणनफल के समानुपाती है, अतः 6 गुना हो जाता है।"
+        ]
+      }
+    },
+    "physics-mechanical-fluids_Q069": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "By F_v = 6πηr·v, At terminal velocity, upward buoyancy plus drag balances weight governs Stokes spherical terminal drag.",
+        "hi": "F_v = 6πηr·v के अनुसार सीमांत वेग पर उत्प्लावन व श्यान बल का योग भार को संतुलित करता है लागू होता है।"
+      },
+      "steps": {
+        "en": [
+          "By F_v = 6πηr·v, At terminal velocity, upward buoyancy plus drag balances weight governs Stokes spherical terminal drag."
+        ],
+        "hi": [
+          "F_v = 6πηr·v के अनुसार सीमांत वेग पर उत्प्लावन व श्यान बल का योग भार को संतुलित करता है लागू होता है।"
+        ]
+      }
+    },
+    "physics-mechanical-fluids_Q070": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "From F_v = 6πηr·v, viscous drag F_v scales as Doubles with Stokes drag coeff 6πηr.",
+        "hi": "F_v = 6πηr·v से श्यान कर्षण F_v दुगुना होता है।"
+      },
+      "steps": {
+        "en": [
+          "From F_v = 6πηr·v, viscous drag F_v scales as Doubles with Stokes drag coeff 6πηr."
+        ],
+        "hi": [
+          "F_v = 6πηr·v से श्यान कर्षण F_v दुगुना होता है।"
+        ]
+      }
+    },
+    "physics-mechanical-fluids_Q071": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Applying Q = K_p·ΔP for Poiseuille laminar tube flow gives laminar flow rate Q = 0.03 m³/s.",
+        "hi": "पॉइज़ुइल स्तरीय नली प्रवाह में Q = K_p·ΔP से स्तरीय प्रवाह दर Q = 0.03 m³/s।"
+      },
+      "steps": {
+        "en": [
+          "Applying Q = K_p·ΔP for Poiseuille laminar tube flow gives laminar flow rate Q = 0.03 m³/s."
+        ],
+        "hi": [
+          "पॉइज़ुइल स्तरीय नली प्रवाह में Q = K_p·ΔP से स्तरीय प्रवाह दर Q = 0.03 m³/s।"
+        ]
+      }
+    },
+    "physics-mechanical-fluids_Q072": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Solving Q = K_p·ΔP for pressure drop ΔP in Poiseuille laminar tube flow gives 18.75 kPa.",
+        "hi": "पॉइज़ुइल स्तरीय नली प्रवाह में Q = K_p·ΔP से दाबांतर ΔP = 18.75 kPa।"
+      },
+      "steps": {
+        "en": [
+          "Solving Q = K_p·ΔP for pressure drop ΔP in Poiseuille laminar tube flow gives 18.75 kPa."
+        ],
+        "hi": [
+          "पॉइज़ुइल स्तरीय नली प्रवाह में Q = K_p·ΔP से दाबांतर ΔP = 18.75 kPa।"
+        ]
+      }
+    },
+    "physics-mechanical-fluids_Q073": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "By Q = K_p·ΔP, Laminar flow rate scales with fourth power of tube radius r⁴ governs Poiseuille laminar tube flow.",
+        "hi": "Q = K_p·ΔP के अनुसार स्तरीय प्रवाह दर नली त्रिज्या की चतुर्थ घात r⁴ के समानुपाती है लागू होता है।"
+      },
+      "steps": {
+        "en": [
+          "By Q = K_p·ΔP, Laminar flow rate scales with fourth power of tube radius r⁴ governs Poiseuille laminar tube flow."
+        ],
+        "hi": [
+          "Q = K_p·ΔP के अनुसार स्तरीय प्रवाह दर नली त्रिज्या की चतुर्थ घात r⁴ के समानुपाती है लागू होता है।"
+        ]
+      }
+    },
+    "physics-mechanical-fluids_Q074": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "From Q = K_p·ΔP, laminar flow rate Q scales as Doubles with hydraulic conductance πr⁴/(8ηL).",
+        "hi": "Q = K_p·ΔP से स्तरीय प्रवाह दर Q दुगुना होता है।"
+      },
+      "steps": {
+        "en": [
+          "From Q = K_p·ΔP, laminar flow rate Q scales as Doubles with hydraulic conductance πr⁴/(8ηL)."
+        ],
+        "hi": [
+          "Q = K_p·ΔP से स्तरीय प्रवाह दर Q दुगुना होता है।"
+        ]
+      }
+    },
+    "physics-mechanical-fluids_Q075": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Applying Re = ρv·(D/η) for Reynolds number flow regime gives Reynolds number Re = 3000 .",
+        "hi": "रेनॉल्ड्स संख्या प्रवाह अवस्था में Re = ρv·(D/η) से रेनॉल्ड्स संख्या Re = 3000 ।"
+      },
+      "steps": {
+        "en": [
+          "Applying Re = ρv·(D/η) for Reynolds number flow regime gives Reynolds number Re = 3000 ."
+        ],
+        "hi": [
+          "रेनॉल्ड्स संख्या प्रवाह अवस्था में Re = ρv·(D/η) से रेनॉल्ड्स संख्या Re = 3000 ।"
+        ]
+      }
+    },
+    "physics-mechanical-fluids_Q076": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "In vacuum, P_in = 4S/r and PV = const (isothermal) ⇒ (4S/r₁)(4πr₁³/3) + (4S/r₂)(4πr₂³/3) = (4S/R)(4πR³/3) ⇒ R = √(r₁² + r₂²) = 5 cm.",
+        "hi": "निर्वात में समतापीय विलय पर PV = नियत से R = √(r₁² + r₂²) = 5 cm।"
+      },
+      "steps": {
+        "en": [
+          "Conserve nRT ∝ PV ∝ r² for soap bubbles in vacuum.",
+          "R = √(3² + 4²) = 5 cm."
+        ],
+        "hi": [
+          "निर्वात में PV ∝ r² संरक्षित करें।",
+          "R = 5 cm।"
+        ]
+      }
+    },
+    "physics-mechanical-fluids_Q077": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Volume conservation gives R = 8^(1/3) r = 2r. Since v_t ∝ r², v_new = 2² × 2 = 8 m/s.",
+        "hi": "आयतन संरक्षण से R = 2r। चूँकि v_t ∝ r², अतः v_new = 2² × 2 = 8 m/s।"
+      },
+      "steps": {
+        "en": [
+          "Find new radius R = 2r.",
+          "Use v_t ∝ r² ⇒ v_new = 8 m/s."
+        ],
+        "hi": [
+          "नई त्रिज्या R = 2r निकालें।",
+          "v_new = 8 m/s।"
+        ]
+      }
+    },
+    "physics-mechanical-fluids_Q078": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Inverting Re = ρv·(D/η) in Reynolds number flow regime yields momentum flux ρv = 3000 kg/(m²·s).",
+        "hi": "रेनॉल्ड्स संख्या प्रवाह अवस्था में Re = ρv·(D/η) से संवेग फ्लक्स ρv = 3000 kg/(m²·s)।"
+      },
+      "steps": {
+        "en": [
+          "Inverting Re = ρv·(D/η) in Reynolds number flow regime yields momentum flux ρv = 3000 kg/(m²·s)."
+        ],
+        "hi": [
+          "रेनॉल्ड्स संख्या प्रवाह अवस्था में Re = ρv·(D/η) से संवेग फ्लक्स ρv = 3000 kg/(m²·s)।"
+        ]
+      }
+    },
+    "physics-mechanical-fluids_Q079": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Solving Re = ρv·(D/η) for D/η ratio in Reynolds number flow regime gives 1.875 m²·s/kg.",
+        "hi": "रेनॉल्ड्स संख्या प्रवाह अवस्था में Re = ρv·(D/η) से D/η अनुपात = 1.875 m²·s/kg।"
+      },
+      "steps": {
+        "en": [
+          "Solving Re = ρv·(D/η) for D/η ratio in Reynolds number flow regime gives 1.875 m²·s/kg."
+        ],
+        "hi": [
+          "रेनॉल्ड्स संख्या प्रवाह अवस्था में Re = ρv·(D/η) से D/η अनुपात = 1.875 m²·s/kg।"
+        ]
+      }
+    },
+    "physics-mechanical-fluids_Q080": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "By Re = ρv·(D/η), Ratio of inertial force to viscous force determines laminar vs turbulent flow governs Reynolds number flow regime.",
+        "hi": "Re = ρv·(D/η) के अनुसार जड़त्वीय व श्यान बल का अनुपात स्तरीय या प्रक्षुब्ध प्रवाह तय करता है लागू होता है।"
+      },
+      "steps": {
+        "en": [
+          "By Re = ρv·(D/η), Ratio of inertial force to viscous force determines laminar vs turbulent flow governs Reynolds number flow regime."
+        ],
+        "hi": [
+          "Re = ρv·(D/η) के अनुसार जड़त्वीय व श्यान बल का अनुपात स्तरीय या प्रक्षुब्ध प्रवाह तय करता है लागू होता है।"
+        ]
+      }
+    },
+    "physics-mechanical-fluids_Q081": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "From Re = ρv·(D/η), Reynolds number Re scales as Doubles with momentum flux ρv.",
+        "hi": "Re = ρv·(D/η) से रेनॉल्ड्स संख्या Re दुगुना होता है।"
+      },
+      "steps": {
+        "en": [
+          "From Re = ρv·(D/η), Reynolds number Re scales as Doubles with momentum flux ρv."
+        ],
+        "hi": [
+          "Re = ρv·(D/η) से रेनॉल्ड्स संख्या Re दुगुना होता है।"
+        ]
+      }
+    },
+    "physics-mechanical-fluids_Q082": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Inverting W = T·ΔA in surface tension film work yields surface tension T = 0.045 N/m.",
+        "hi": "पृष्ठ तनाव फिल्म कार्य में W = T·ΔA से पृष्ठ तनाव T = 0.045 N/m।"
+      },
+      "steps": {
+        "en": [
+          "Inverting W = T·ΔA in surface tension film work yields surface tension T = 0.045 N/m."
+        ],
+        "hi": [
+          "पृष्ठ तनाव फिल्म कार्य में W = T·ΔA से पृष्ठ तनाव T = 0.045 N/m।"
+        ]
+      }
+    },
+    "physics-mechanical-fluids_Q083": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Solving W = T·ΔA for new area ΔA in surface tension film work gives 0.25 m².",
+        "hi": "पृष्ठ तनाव फिल्म कार्य में W = T·ΔA से नया क्षेत्रफल ΔA = 0.25 m²।"
+      },
+      "steps": {
+        "en": [
+          "Solving W = T·ΔA for new area ΔA in surface tension film work gives 0.25 m²."
+        ],
+        "hi": [
+          "पृष्ठ तनाव फिल्म कार्य में W = T·ΔA से नया क्षेत्रफल ΔA = 0.25 m²।"
+        ]
+      }
+    },
+    "physics-mechanical-fluids_Q084": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "By W = T·ΔA, A soap film possesses two liquid-air interfaces so ΔA = 2A governs surface tension film work.",
+        "hi": "W = T·ΔA के अनुसार साबुन की फिल्म में दो मुक्त पृष्ठ होते हैं, अतः ΔA = 2A लागू होता है।"
+      },
+      "steps": {
+        "en": [
+          "By W = T·ΔA, A soap film possesses two liquid-air interfaces so ΔA = 2A governs surface tension film work."
+        ],
+        "hi": [
+          "W = T·ΔA के अनुसार साबुन की फिल्म में दो मुक्त पृष्ठ होते हैं, अतः ΔA = 2A लागू होता है।"
+        ]
+      }
+    },
+    "physics-mechanical-fluids_Q085": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "From W = T·ΔA, surface work W scales as Doubles with surface tension T.",
+        "hi": "W = T·ΔA से पृष्ठीय कार्य W दुगुना होता है।"
+      },
+      "steps": {
+        "en": [
+          "From W = T·ΔA, surface work W scales as Doubles with surface tension T."
+        ],
+        "hi": [
+          "W = T·ΔA से पृष्ठीय कार्य W दुगुना होता है।"
+        ]
+      }
+    },
+    "physics-mechanical-fluids_Q086": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Applying ΔP = 4T·(1/R) for soap bubble excess pressure gives excess pressure ΔP = 6 Pa.",
+        "hi": "साबुन बुलबुला अतिरिक्त दाब में ΔP = 4T·(1/R) से अतिरिक्त दाब ΔP = 6 Pa।"
+      },
+      "steps": {
+        "en": [
+          "Applying ΔP = 4T·(1/R) for soap bubble excess pressure gives excess pressure ΔP = 6 Pa."
+        ],
+        "hi": [
+          "साबुन बुलबुला अतिरिक्त दाब में ΔP = 4T·(1/R) से अतिरिक्त दाब ΔP = 6 Pa।"
+        ]
+      }
+    },
+    "physics-mechanical-fluids_Q087": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Inverting ΔP = 4T·(1/R) in soap bubble excess pressure yields 4T factor = 0.18 N/m.",
+        "hi": "साबुन बुलबुला अतिरिक्त दाब में ΔP = 4T·(1/R) से 4T गुणक = 0.18 N/m।"
+      },
+      "steps": {
+        "en": [
+          "Inverting ΔP = 4T·(1/R) in soap bubble excess pressure yields 4T factor = 0.18 N/m."
+        ],
+        "hi": [
+          "साबुन बुलबुला अतिरिक्त दाब में ΔP = 4T·(1/R) से 4T गुणक = 0.18 N/m।"
+        ]
+      }
+    },
+    "physics-mechanical-fluids_Q088": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Solving ΔP = 4T·(1/R) for inverse radius 1/R in soap bubble excess pressure gives 62.5 m⁻¹.",
+        "hi": "साबुन बुलबुला अतिरिक्त दाब में ΔP = 4T·(1/R) से व्युत्क्रम त्रिज्या 1/R = 62.5 m⁻¹।"
+      },
+      "steps": {
+        "en": [
+          "Solving ΔP = 4T·(1/R) for inverse radius 1/R in soap bubble excess pressure gives 62.5 m⁻¹."
+        ],
+        "hi": [
+          "साबुन बुलबुला अतिरिक्त दाब में ΔP = 4T·(1/R) से व्युत्क्रम त्रिज्या 1/R = 62.5 m⁻¹।"
+        ]
+      }
+    },
+    "physics-mechanical-fluids_Q089": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "By ΔP = 4T·(1/R), Smaller bubbles have higher internal pressure than larger bubbles governs soap bubble excess pressure.",
+        "hi": "ΔP = 4T·(1/R) के अनुसार छोटे बुलबुले के भीतर दाब बड़े बुलबुले से अधिक होता है लागू होता है।"
+      },
+      "steps": {
+        "en": [
+          "By ΔP = 4T·(1/R), Smaller bubbles have higher internal pressure than larger bubbles governs soap bubble excess pressure."
+        ],
+        "hi": [
+          "ΔP = 4T·(1/R) के अनुसार छोटे बुलबुले के भीतर दाब बड़े बुलबुले से अधिक होता है लागू होता है।"
+        ]
+      }
+    },
+    "physics-mechanical-fluids_Q090": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "From ΔP = 4T·(1/R), excess pressure ΔP scales as Doubles with 4T factor.",
+        "hi": "ΔP = 4T·(1/R) से अतिरिक्त दाब ΔP दुगुना होता है।"
+      },
+      "steps": {
+        "en": [
+          "From ΔP = 4T·(1/R), excess pressure ΔP scales as Doubles with 4T factor."
+        ],
+        "hi": [
+          "ΔP = 4T·(1/R) से अतिरिक्त दाब ΔP दुगुना होता है।"
+        ]
+      }
+    },
+    "physics-mechanical-fluids_Q091": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Applying ΔP = 2T·(1/R) for liquid droplet excess pressure gives droplet excess pressure ΔP = 140 Pa.",
+        "hi": "द्रव बूँद अतिरिक्त दाब में ΔP = 2T·(1/R) से बूँद अतिरिक्त दाब ΔP = 140 Pa।"
+      },
+      "steps": {
+        "en": [
+          "Applying ΔP = 2T·(1/R) for liquid droplet excess pressure gives droplet excess pressure ΔP = 140 Pa."
+        ],
+        "hi": [
+          "द्रव बूँद अतिरिक्त दाब में ΔP = 2T·(1/R) से बूँद अतिरिक्त दाब ΔP = 140 Pa।"
+        ]
+      }
+    },
+    "physics-mechanical-fluids_Q092": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Inverting ΔP = 2T·(1/R) in liquid droplet excess pressure yields 2T factor = 0.21 N/m.",
+        "hi": "द्रव बूँद अतिरिक्त दाब में ΔP = 2T·(1/R) से 2T गुणक = 0.21 N/m।"
+      },
+      "steps": {
+        "en": [
+          "Inverting ΔP = 2T·(1/R) in liquid droplet excess pressure yields 2T factor = 0.21 N/m."
+        ],
+        "hi": [
+          "द्रव बूँद अतिरिक्त दाब में ΔP = 2T·(1/R) से 2T गुणक = 0.21 N/m।"
+        ]
+      }
+    },
+    "physics-mechanical-fluids_Q093": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "By ΔP = 2T·(1/R), A spherical liquid drop has only one liquid-vapor interface governs liquid droplet excess pressure.",
+        "hi": "ΔP = 2T·(1/R) के अनुसार द्रव बूँद में केवल एक मुक्त पृष्ठ होता है लागू होता है।"
+      },
+      "steps": {
+        "en": [
+          "By ΔP = 2T·(1/R), A spherical liquid drop has only one liquid-vapor interface governs liquid droplet excess pressure."
+        ],
+        "hi": [
+          "ΔP = 2T·(1/R) के अनुसार द्रव बूँद में केवल एक मुक्त पृष्ठ होता है लागू होता है।"
+        ]
+      }
+    },
+    "physics-mechanical-fluids_Q094": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Applying h = (2T cosθ/ρg)·(1/r) for capillary rise height gives capillary rise h = 0.03 m.",
+        "hi": "केशिका चढ़ाव ऊँचाई में h = (2T cosθ/ρg)·(1/r) से केशिका ऊँचाई h = 0.03 m।"
+      },
+      "steps": {
+        "en": [
+          "Applying h = (2T cosθ/ρg)·(1/r) for capillary rise height gives capillary rise h = 0.03 m."
+        ],
+        "hi": [
+          "केशिका चढ़ाव ऊँचाई में h = (2T cosθ/ρg)·(1/r) से केशिका ऊँचाई h = 0.03 m।"
+        ]
+      }
+    },
+    "physics-mechanical-fluids_Q095": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Since h = (2T cosθ / ρg) / r, the factor equals h · r = 0.054 × 0.25 × 10⁻³ = 1.35 × 10⁻⁵ m².",
+        "hi": "चूँकि h = (2T cosθ / ρg) / r, अतः गुणांक = h · r = 1.35 × 10⁻⁵ m²।"
+      },
+      "steps": {
+        "en": [
+          "Since h = (2T cosθ / ρg) / r, the factor equals h · r = 0.054 × 0.25 × 10⁻³ = 1.35 × 10⁻⁵ m²."
+        ],
+        "hi": [
+          "चूँकि h = (2T cosθ / ρg) / r, अतः गुणांक = h · r = 1.35 × 10⁻⁵ m²।"
+        ]
+      }
+    },
+    "physics-mechanical-fluids_Q096": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Solving h = (2T cosθ/ρg)·(1/r) for inverse tube radius 1/r in capillary rise height gives 2500 m⁻¹.",
+        "hi": "केशिका चढ़ाव ऊँचाई में h = (2T cosθ/ρg)·(1/r) से व्युत्क्रम त्रिज्या 1/r = 2500 m⁻¹।"
+      },
+      "steps": {
+        "en": [
+          "Solving h = (2T cosθ/ρg)·(1/r) for inverse tube radius 1/r in capillary rise height gives 2500 m⁻¹."
+        ],
+        "hi": [
+          "केशिका चढ़ाव ऊँचाई में h = (2T cosθ/ρg)·(1/r) से व्युत्क्रम त्रिज्या 1/r = 2500 m⁻¹।"
+        ]
+      }
+    },
+    "physics-mechanical-fluids_Q097": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "By h = (2T cosθ/ρg)·(1/r), Acute contact angle gives concave meniscus and upward capillary rise governs capillary rise height.",
+        "hi": "h = (2T cosθ/ρg)·(1/r) के अनुसार न्यून संपर्क कोण अवतल नवचंद्रक व ऊर्ध्वमुखी चढ़ाव देता है लागू होता है।"
+      },
+      "steps": {
+        "en": [
+          "By h = (2T cosθ/ρg)·(1/r), Acute contact angle gives concave meniscus and upward capillary rise governs capillary rise height."
+        ],
+        "hi": [
+          "h = (2T cosθ/ρg)·(1/r) के अनुसार न्यून संपर्क कोण अवतल नवचंद्रक व ऊर्ध्वमुखी चढ़ाव देता है लागू होता है।"
+        ]
+      }
+    },
+    "physics-mechanical-fluids_Q098": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "From h = (2T cosθ/ρg)·(1/r), capillary rise h scales as Doubles with capillary factor 2T cosθ/ρg.",
+        "hi": "h = (2T cosθ/ρg)·(1/r) से केशिका ऊँचाई h दुगुना होता है।"
+      },
+      "steps": {
+        "en": [
+          "From h = (2T cosθ/ρg)·(1/r), capillary rise h scales as Doubles with capillary factor 2T cosθ/ρg."
+        ],
+        "hi": [
+          "h = (2T cosθ/ρg)·(1/r) से केशिका ऊँचाई h दुगुना होता है।"
+        ]
+      }
+    },
+    "physics-mechanical-fluids_Q099": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Applying ΔP = Δ(½ρv²) for Venturi meter pressure drop gives Venturi pressure drop ΔP = 6 kPa.",
+        "hi": "वेंचुरीमीटर दाबांतर में ΔP = Δ(½ρv²) से वेंचुरी दाबांतर ΔP = 6 kPa।"
+      },
+      "steps": {
+        "en": [
+          "Applying ΔP = Δ(½ρv²) for Venturi meter pressure drop gives Venturi pressure drop ΔP = 6 kPa."
+        ],
+        "hi": [
+          "वेंचुरीमीटर दाबांतर में ΔP = Δ(½ρv²) से वेंचुरी दाबांतर ΔP = 6 kPa।"
+        ]
+      }
+    },
+    "physics-mechanical-fluids_Q100": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Inverting ΔP = Δ(½ρv²) in Venturi meter pressure drop yields half density ½ρ = 750 kg/m³.",
+        "hi": "वेंचुरीमीटर दाबांतर में ΔP = Δ(½ρv²) से अर्ध घनत्व ½ρ = 750 kg/m³।"
+      },
+      "steps": {
+        "en": [
+          "Inverting ΔP = Δ(½ρv²) in Venturi meter pressure drop yields half density ½ρ = 750 kg/m³."
+        ],
+        "hi": [
+          "वेंचुरीमीटर दाबांतर में ΔP = Δ(½ρv²) से अर्ध घनत्व ½ρ = 750 kg/m³।"
+        ]
+      }
+    },
+    "physics-mechanical-fluids_Q101": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Solving ΔP = Δ(½ρv²) for velocity squared diff Δv² in Venturi meter pressure drop gives 15 m²/s².",
+        "hi": "वेंचुरीमीटर दाबांतर में ΔP = Δ(½ρv²) से वेग वर्ग अंतर Δv² = 15 m²/s²।"
+      },
+      "steps": {
+        "en": [
+          "Solving ΔP = Δ(½ρv²) for velocity squared diff Δv² in Venturi meter pressure drop gives 15 m²/s²."
+        ],
+        "hi": [
+          "वेंचुरीमीटर दाबांतर में ΔP = Δ(½ρv²) से वेग वर्ग अंतर Δv² = 15 m²/s²।"
+        ]
+      }
+    },
+    "physics-mechanical-fluids_Q102": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "By ΔP = Δ(½ρv²), Constriction accelerates flow and lowers static pressure per Bernoulli governs Venturi meter pressure drop.",
+        "hi": "ΔP = Δ(½ρv²) के अनुसार संकीर्ण भाग में वेग बढ़ने से स्थैतिक दाब घटता है लागू होता है।"
+      },
+      "steps": {
+        "en": [
+          "By ΔP = Δ(½ρv²), Constriction accelerates flow and lowers static pressure per Bernoulli governs Venturi meter pressure drop."
+        ],
+        "hi": [
+          "ΔP = Δ(½ρv²) के अनुसार संकीर्ण भाग में वेग बढ़ने से स्थैतिक दाब घटता है लागू होता है।"
+        ]
+      }
+    },
+    "physics-mechanical-fluids_Q103": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "From ΔP = Δ(½ρv²), Venturi pressure drop ΔP scales as Doubles with half density ½ρ.",
+        "hi": "ΔP = Δ(½ρv²) से वेंचुरी दाबांतर ΔP दुगुना होता है।"
+      },
+      "steps": {
+        "en": [
+          "From ΔP = Δ(½ρv²), Venturi pressure drop ΔP scales as Doubles with half density ½ρ."
+        ],
+        "hi": [
+          "ΔP = Δ(½ρv²) से वेंचुरी दाबांतर ΔP दुगुना होता है।"
+        ]
+      }
+    },
+    "physics-mechanical-fluids_Q104": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Applying F_lift = ΔP·A for aeroplane wing Bernoulli lift gives aerodynamic lift F_lift = 30 kN.",
+        "hi": "विमान पंख बर्नौली उत्थापन में F_lift = ΔP·A से वायुगतिकीय उत्थापन F_lift = 30 kN।"
+      },
+      "steps": {
+        "en": [
+          "Applying F_lift = ΔP·A for aeroplane wing Bernoulli lift gives aerodynamic lift F_lift = 30 kN."
+        ],
+        "hi": [
+          "विमान पंख बर्नौली उत्थापन में F_lift = ΔP·A से वायुगतिकीय उत्थापन F_lift = 30 kN।"
+        ]
+      }
+    },
+    "physics-mechanical-fluids_Q105": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Inverting F_lift = ΔP·A in aeroplane wing Bernoulli lift yields pressure difference ΔP = 1800 Pa.",
+        "hi": "विमान पंख बर्नौली उत्थापन में F_lift = ΔP·A से दाबांतर ΔP = 1800 Pa।"
+      },
+      "steps": {
+        "en": [
+          "Inverting F_lift = ΔP·A in aeroplane wing Bernoulli lift yields pressure difference ΔP = 1800 Pa."
+        ],
+        "hi": [
+          "विमान पंख बर्नौली उत्थापन में F_lift = ΔP·A से दाबांतर ΔP = 1800 Pa।"
+        ]
+      }
+    },
+    "physics-mechanical-fluids_Q106": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Solving F_lift = ΔP·A for wing planform area A in aeroplane wing Bernoulli lift gives 31.25 m².",
+        "hi": "विमान पंख बर्नौली उत्थापन में F_lift = ΔP·A से पंख क्षेत्रफल A = 31.25 m²।"
+      },
+      "steps": {
+        "en": [
+          "Solving F_lift = ΔP·A for wing planform area A in aeroplane wing Bernoulli lift gives 31.25 m²."
+        ],
+        "hi": [
+          "विमान पंख बर्नौली उत्थापन में F_lift = ΔP·A से पंख क्षेत्रफल A = 31.25 m²।"
+        ]
+      }
+    },
+    "physics-mechanical-fluids_Q107": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "By F_lift = ΔP·A, Higher airspeed above cambered wing lowers upper static pressure governs aeroplane wing Bernoulli lift.",
+        "hi": "F_lift = ΔP·A के अनुसार पंख के ऊपर तेज वायु प्रवाह ऊपरी दाब कम कर उत्थापन देता है लागू होता है।"
+      },
+      "steps": {
+        "en": [
+          "By F_lift = ΔP·A, Higher airspeed above cambered wing lowers upper static pressure governs aeroplane wing Bernoulli lift."
+        ],
+        "hi": [
+          "F_lift = ΔP·A के अनुसार पंख के ऊपर तेज वायु प्रवाह ऊपरी दाब कम कर उत्थापन देता है लागू होता है।"
+        ]
+      }
+    },
+    "physics-mechanical-fluids_Q108": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "From F_lift = ΔP·A, aerodynamic lift F_lift scales as Doubles with pressure difference ΔP.",
+        "hi": "F_lift = ΔP·A से वायुगतिकीय उत्थापन F_lift दुगुना होता है।"
+      },
+      "steps": {
+        "en": [
+          "From F_lift = ΔP·A, aerodynamic lift F_lift scales as Doubles with pressure difference ΔP."
+        ],
+        "hi": [
+          "F_lift = ΔP·A से वायुगतिकीय उत्थापन F_lift दुगुना होता है।"
+        ]
+      }
+    },
+    "physics-mechanical-fluids_Q109": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Applying R = 2·√(h(H-h)) for horizontal range of tank jet gives jet horizontal range R = 6 m.",
+        "hi": "टंकी छिद्र जेट क्षैतिज परास में R = 2·√(h(H-h)) से जेट क्षैतिज परास R = 6 m।"
+      },
+      "steps": {
+        "en": [
+          "Applying R = 2·√(h(H-h)) for horizontal range of tank jet gives jet horizontal range R = 6 m."
+        ],
+        "hi": [
+          "टंकी छिद्र जेट क्षैतिज परास में R = 2·√(h(H-h)) से जेट क्षैतिज परास R = 6 m।"
+        ]
+      }
+    },
+    "physics-mechanical-fluids_Q110": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Inverting R = 2·√(h(H-h)) in horizontal range of tank jet yields factor 2 = 3 .",
+        "hi": "टंकी छिद्र जेट क्षैतिज परास में R = 2·√(h(H-h)) से गुणक 2 = 3 ।"
+      },
+      "steps": {
+        "en": [
+          "Inverting R = 2·√(h(H-h)) in horizontal range of tank jet yields factor 2 = 3 ."
+        ],
+        "hi": [
+          "टंकी छिद्र जेट क्षैतिज परास में R = 2·√(h(H-h)) से गुणक 2 = 3 ।"
+        ]
+      }
+    },
+    "physics-mechanical-fluids_Q111": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Solving R = 2·√(h(H-h)) for geometric mean √(h(H-h)) in horizontal range of tank jet gives 3.75 m.",
+        "hi": "टंकी छिद्र जेट क्षैतिज परास में R = 2·√(h(H-h)) से गुणोत्तर माध्य = 3.75 m।"
+      },
+      "steps": {
+        "en": [
+          "Solving R = 2·√(h(H-h)) for geometric mean √(h(H-h)) in horizontal range of tank jet gives 3.75 m."
+        ],
+        "hi": [
+          "टंकी छिद्र जेट क्षैतिज परास में R = 2·√(h(H-h)) से गुणोत्तर माध्य = 3.75 m।"
+        ]
+      }
+    },
+    "physics-mechanical-fluids_Q112": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "By R = 2·√(h(H-h)), Range is maximum (R_max = H) when orifice is at midpoint h = H/2 governs horizontal range of tank jet.",
+        "hi": "R = 2·√(h(H-h)) के अनुसार छिद्र मध्य बिंदु h = H/2 पर होने पर परास अधिकतम होता है लागू होता है।"
+      },
+      "steps": {
+        "en": [
+          "By R = 2·√(h(H-h)), Range is maximum (R_max = H) when orifice is at midpoint h = H/2 governs horizontal range of tank jet."
+        ],
+        "hi": [
+          "R = 2·√(h(H-h)) के अनुसार छिद्र मध्य बिंदु h = H/2 पर होने पर परास अधिकतम होता है लागू होता है।"
+        ]
+      }
+    },
+    "physics-mechanical-fluids_Q113": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "From R = 2·√(h(H-h)), jet horizontal range R scales as Doubles with factor 2.",
+        "hi": "R = 2·√(h(H-h)) से जेट क्षैतिज परास R दुगुना होता है।"
+      },
+      "steps": {
+        "en": [
+          "From R = 2·√(h(H-h)), jet horizontal range R scales as Doubles with factor 2."
+        ],
+        "hi": [
+          "R = 2·√(h(H-h)) से जेट क्षैतिज परास R दुगुना होता है।"
+        ]
+      }
+    },
+    "physics-mechanical-fluids_Q114": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Applying v_t = (2r²g/9η)·Δρ for falling drop terminal speed gives terminal speed v_t = 1.8 m/s.",
+        "hi": "गिरती बूँद सीमांत चाल में v_t = (2r²g/9η)·Δρ से सीमांत चाल v_t = 1.8 m/s।"
+      },
+      "steps": {
+        "en": [
+          "Applying v_t = (2r²g/9η)·Δρ for falling drop terminal speed gives terminal speed v_t = 1.8 m/s."
+        ],
+        "hi": [
+          "गिरती बूँद सीमांत चाल में v_t = (2r²g/9η)·Δρ से सीमांत चाल v_t = 1.8 m/s।"
+        ]
+      }
+    },
+    "physics-mechanical-fluids_Q115": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Solving v_t = (2r²g/9η)·Δρ for density diff Δρ in falling drop terminal speed gives 1125 kg/m³.",
+        "hi": "गिरती बूँद सीमांत चाल में v_t = (2r²g/9η)·Δρ से घनत्व अंतर Δρ = 1125 kg/m³।"
+      },
+      "steps": {
+        "en": [
+          "Solving v_t = (2r²g/9η)·Δρ for density diff Δρ in falling drop terminal speed gives 1125 kg/m³."
+        ],
+        "hi": [
+          "गिरती बूँद सीमांत चाल में v_t = (2r²g/9η)·Δρ से घनत्व अंतर Δρ = 1125 kg/m³।"
+        ]
+      }
+    },
+    "physics-mechanical-fluids_Q116": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "By v_t = (2r²g/9η)·Δρ, Terminal speed scales with square of sphere radius r² governs falling drop terminal speed.",
+        "hi": "v_t = (2r²g/9η)·Δρ के अनुसार सीमांत चाल गोले की त्रिज्या के वर्ग r² के समानुपाती है लागू होता है।"
+      },
+      "steps": {
+        "en": [
+          "By v_t = (2r²g/9η)·Δρ, Terminal speed scales with square of sphere radius r² governs falling drop terminal speed."
+        ],
+        "hi": [
+          "v_t = (2r²g/9η)·Δρ के अनुसार सीमांत चाल गोले की त्रिज्या के वर्ग r² के समानुपाती है लागू होता है।"
+        ]
+      }
+    },
+    "physics-mechanical-fluids_Q117": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "From v_t = (2r²g/9η)·Δρ, terminal speed v_t scales as Doubles with Stokes mobility 2r²g/9η.",
+        "hi": "v_t = (2r²g/9η)·Δρ से सीमांत चाल v_t दुगुना होता है।"
+      },
+      "steps": {
+        "en": [
+          "From v_t = (2r²g/9η)·Δρ, terminal speed v_t scales as Doubles with Stokes mobility 2r²g/9η."
+        ],
+        "hi": [
+          "v_t = (2r²g/9η)·Δρ से सीमांत चाल v_t दुगुना होता है।"
+        ]
+      }
+    },
+    "physics-mechanical-fluids_Q118": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Applying P_atm = ρ_Hg·gh for mercury barometer column gives atmospheric pressure P_atm = 101.32 kPa.",
+        "hi": "पारा बैरोमीटर स्तंभ में P_atm = ρ_Hg·gh से वायुमंडलीय दाब P_atm = 101.32 kPa।"
+      },
+      "steps": {
+        "en": [
+          "Applying P_atm = ρ_Hg·gh for mercury barometer column gives atmospheric pressure P_atm = 101.32 kPa."
+        ],
+        "hi": [
+          "पारा बैरोमीटर स्तंभ में P_atm = ρ_Hg·gh से वायुमंडलीय दाब P_atm = 101.32 kPa।"
+        ]
+      }
+    },
+    "physics-mechanical-fluids_Q119": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Inverting P_atm = ρ_Hg·gh in mercury barometer column yields mercury density ρ_Hg = 20400 kg/m³.",
+        "hi": "पारा बैरोमीटर स्तंभ में P_atm = ρ_Hg·gh से पारा घनत्व ρ_Hg = 20400 kg/m³।"
+      },
+      "steps": {
+        "en": [
+          "Inverting P_atm = ρ_Hg·gh in mercury barometer column yields mercury density ρ_Hg = 20400 kg/m³."
+        ],
+        "hi": [
+          "पारा बैरोमीटर स्तंभ में P_atm = ρ_Hg·gh से पारा घनत्व ρ_Hg = 20400 kg/m³।"
+        ]
+      }
+    },
+    "physics-mechanical-fluids_Q120": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Solving P_atm = ρ_Hg·gh for g·column height gh in mercury barometer column gives 9.312 m²/s².",
+        "hi": "पारा बैरोमीटर स्तंभ में P_atm = ρ_Hg·gh से g·स्तंभ ऊँचाई gh = 9.312 m²/s²।"
+      },
+      "steps": {
+        "en": [
+          "Solving P_atm = ρ_Hg·gh for g·column height gh in mercury barometer column gives 9.312 m²/s²."
+        ],
+        "hi": [
+          "पारा बैरोमीटर स्तंभ में P_atm = ρ_Hg·gh से g·स्तंभ ऊँचाई gh = 9.312 m²/s²।"
+        ]
+      }
+    },
+    "physics-mechanical-fluids_Q121": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "By P_atm = ρ_Hg·gh, Vacuum above mercury column makes height independent of tube tilt governs mercury barometer column.",
+        "hi": "P_atm = ρ_Hg·gh के अनुसार स्तंभ के ऊपर निर्वात होने से ऊर्ध्वाधर ऊँचाई झुकाव से स्वतंत्र है लागू होता है।"
+      },
+      "steps": {
+        "en": [
+          "By P_atm = ρ_Hg·gh, Vacuum above mercury column makes height independent of tube tilt governs mercury barometer column."
+        ],
+        "hi": [
+          "P_atm = ρ_Hg·gh के अनुसार स्तंभ के ऊपर निर्वात होने से ऊर्ध्वाधर ऊँचाई झुकाव से स्वतंत्र है लागू होता है।"
+        ]
+      }
+    },
+    "physics-mechanical-fluids_Q122": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "From P_atm = ρ_Hg·gh, atmospheric pressure P_atm scales as Doubles with mercury density ρ_Hg.",
+        "hi": "P_atm = ρ_Hg·gh से वायुमंडलीय दाब P_atm दुगुना होता है।"
+      },
+      "steps": {
+        "en": [
+          "From P_atm = ρ_Hg·gh, atmospheric pressure P_atm scales as Doubles with mercury density ρ_Hg."
+        ],
+        "hi": [
+          "P_atm = ρ_Hg·gh से वायुमंडलीय दाब P_atm दुगुना होता है।"
+        ]
+      }
+    },
+    "physics-mechanical-fluids_Q123": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Applying ΔP = ρ_m·gΔh for U-tube manometer head gives gauge pressure ΔP = 6.8 kPa.",
+        "hi": "U-नली मैनोमीटर शीर्ष में ΔP = ρ_m·gΔh से गेज दाब ΔP = 6.8 kPa।"
+      },
+      "steps": {
+        "en": [
+          "Applying ΔP = ρ_m·gΔh for U-tube manometer head gives gauge pressure ΔP = 6.8 kPa."
+        ],
+        "hi": [
+          "U-नली मैनोमीटर शीर्ष में ΔP = ρ_m·gΔh से गेज दाब ΔP = 6.8 kPa।"
+        ]
+      }
+    },
+    "physics-mechanical-fluids_Q124": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Inverting ΔP = ρ_m·gΔh in U-tube manometer head yields manometer ρ_m·g = 204000 N/m³.",
+        "hi": "U-नली मैनोमीटर शीर्ष में ΔP = ρ_m·gΔh से मैनोमीटर ρ_m·g = 204000 N/m³।"
+      },
+      "steps": {
+        "en": [
+          "Inverting ΔP = ρ_m·gΔh in U-tube manometer head yields manometer ρ_m·g = 204000 N/m³."
+        ],
+        "hi": [
+          "U-नली मैनोमीटर शीर्ष में ΔP = ρ_m·gΔh से मैनोमीटर ρ_m·g = 204000 N/m³।"
+        ]
+      }
+    },
+    "physics-mechanical-fluids_Q125": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Solving ΔP = ρ_m·gΔh for level difference Δh in U-tube manometer head gives 0.062 m.",
+        "hi": "U-नली मैनोमीटर शीर्ष में ΔP = ρ_m·gΔh से स्तर अंतर Δh = 0.062 m।"
+      },
+      "steps": {
+        "en": [
+          "Solving ΔP = ρ_m·gΔh for level difference Δh in U-tube manometer head gives 0.062 m."
+        ],
+        "hi": [
+          "U-नली मैनोमीटर शीर्ष में ΔP = ρ_m·gΔh से स्तर अंतर Δh = 0.062 m।"
+        ]
+      }
+    },
+    "physics-mechanical-fluids_Q126": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "By ΔP = ρ_m·gΔh, Points at same horizontal level in same continuous static fluid have equal P governs U-tube manometer head.",
+        "hi": "ΔP = ρ_m·gΔh के अनुसार समान स्थैतिक द्रव में समान क्षैतिज स्तर पर दाब बराबर होता है लागू होता है।"
+      },
+      "steps": {
+        "en": [
+          "By ΔP = ρ_m·gΔh, Points at same horizontal level in same continuous static fluid have equal P governs U-tube manometer head."
+        ],
+        "hi": [
+          "ΔP = ρ_m·gΔh के अनुसार समान स्थैतिक द्रव में समान क्षैतिज स्तर पर दाब बराबर होता है लागू होता है।"
+        ]
+      }
+    },
+    "physics-mechanical-fluids_Q127": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "From ΔP = ρ_m·gΔh, gauge pressure ΔP scales as Doubles with manometer ρ_m·g.",
+        "hi": "ΔP = ρ_m·gΔh से गेज दाब ΔP दुगुना होता है।"
+      },
+      "steps": {
+        "en": [
+          "From ΔP = ρ_m·gΔh, gauge pressure ΔP scales as Doubles with manometer ρ_m·g."
+        ],
+        "hi": [
+          "ΔP = ρ_m·gΔh से गेज दाब ΔP दुगुना होता है।"
+        ]
+      }
+    },
+    "physics-mechanical-fluids_Q128": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Inverting F = 2T·L in liquid film slider equilibrium yields double tension 2T = 0.105 N/m.",
+        "hi": "द्रव फिल्म स्लाइडर संतुलन में F = 2T·L से द्विगुण तनाव 2T = 0.105 N/m।"
+      },
+      "steps": {
+        "en": [
+          "Inverting F = 2T·L in liquid film slider equilibrium yields double tension 2T = 0.105 N/m."
+        ],
+        "hi": [
+          "द्रव फिल्म स्लाइडर संतुलन में F = 2T·L से द्विगुण तनाव 2T = 0.105 N/m।"
+        ]
+      }
+    },
+    "physics-mechanical-fluids_Q129": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Solving F = 2T·L for wire slider length L in liquid film slider equilibrium gives 0.125 m.",
+        "hi": "द्रव फिल्म स्लाइडर संतुलन में F = 2T·L से तार स्लाइडर लंबाई L = 0.125 m।"
+      },
+      "steps": {
+        "en": [
+          "Solving F = 2T·L for wire slider length L in liquid film slider equilibrium gives 0.125 m."
+        ],
+        "hi": [
+          "द्रव फिल्म स्लाइडर संतुलन में F = 2T·L से तार स्लाइडर लंबाई L = 0.125 m।"
+        ]
+      }
+    },
+    "physics-mechanical-fluids_Q130": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "By F = 2T·L, Two surfaces of soap film pull the movable wire inward governs liquid film slider equilibrium.",
+        "hi": "F = 2T·L के अनुसार साबुन फिल्म के दोनों पृष्ठ चल तार को भीतर खींचते हैं लागू होता है।"
+      },
+      "steps": {
+        "en": [
+          "By F = 2T·L, Two surfaces of soap film pull the movable wire inward governs liquid film slider equilibrium."
+        ],
+        "hi": [
+          "F = 2T·L के अनुसार साबुन फिल्म के दोनों पृष्ठ चल तार को भीतर खींचते हैं लागू होता है।"
+        ]
+      }
+    },
+    "physics-mechanical-fluids_Q131": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "From F = 2T·L, restoring force F scales as Doubles with double tension 2T.",
+        "hi": "F = 2T·L से प्रत्यानयन बल F दुगुना होता है।"
+      },
+      "steps": {
+        "en": [
+          "From F = 2T·L, restoring force F scales as Doubles with double tension 2T."
+        ],
+        "hi": [
+          "F = 2T·L से प्रत्यानयन बल F दुगुना होता है।"
+        ]
+      }
+    },
+    "physics-mechanical-fluids_Q132": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Applying MA = A₂·(1/A₁) for hydraulic press mechanical advantage gives mechanical advantage MA = 200 .",
+        "hi": "द्रवचालित प्रेस यांत्रिक लाभ में MA = A₂·(1/A₁) से यांत्रिक लाभ MA = 200 ।"
+      },
+      "steps": {
+        "en": [
+          "Applying MA = A₂·(1/A₁) for hydraulic press mechanical advantage gives mechanical advantage MA = 200 ."
+        ],
+        "hi": [
+          "द्रवचालित प्रेस यांत्रिक लाभ में MA = A₂·(1/A₁) से यांत्रिक लाभ MA = 200 ।"
+        ]
+      }
+    },
+    "physics-mechanical-fluids_Q133": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Inverting MA = A₂·(1/A₁) in hydraulic press mechanical advantage yields output area A₂ = 0.3 m².",
+        "hi": "द्रवचालित प्रेस यांत्रिक लाभ में MA = A₂·(1/A₁) से निर्गत क्षेत्रफल A₂ = 0.3 m²।"
+      },
+      "steps": {
+        "en": [
+          "Inverting MA = A₂·(1/A₁) in hydraulic press mechanical advantage yields output area A₂ = 0.3 m²."
+        ],
+        "hi": [
+          "द्रवचालित प्रेस यांत्रिक लाभ में MA = A₂·(1/A₁) से निर्गत क्षेत्रफल A₂ = 0.3 m²।"
+        ]
+      }
+    },
+    "physics-mechanical-fluids_Q134": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Solving MA = A₂·(1/A₁) for inverse input area 1/A₁ in hydraulic press mechanical advantage gives 1250 m⁻².",
+        "hi": "द्रवचालित प्रेस यांत्रिक लाभ में MA = A₂·(1/A₁) से व्युत्क्रम निविष्ट क्षेत्रफल = 1250 m⁻²।"
+      },
+      "steps": {
+        "en": [
+          "Solving MA = A₂·(1/A₁) for inverse input area 1/A₁ in hydraulic press mechanical advantage gives 1250 m⁻²."
+        ],
+        "hi": [
+          "द्रवचालित प्रेस यांत्रिक लाभ में MA = A₂·(1/A₁) से व्युत्क्रम निविष्ट क्षेत्रफल = 1250 m⁻²।"
+        ]
+      }
+    },
+    "physics-mechanical-fluids_Q135": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "By MA = A₂·(1/A₁), Ideal hydraulic press conserves work: F₁d₁ = F₂d₂ governs hydraulic press mechanical advantage.",
+        "hi": "MA = A₂·(1/A₁) के अनुसार आदर्श द्रवचालित प्रेस में कार्य संरक्षित रहता है: F₁d₁ = F₂d₂ लागू होता है।"
+      },
+      "steps": {
+        "en": [
+          "By MA = A₂·(1/A₁), Ideal hydraulic press conserves work: F₁d₁ = F₂d₂ governs hydraulic press mechanical advantage."
+        ],
+        "hi": [
+          "MA = A₂·(1/A₁) के अनुसार आदर्श द्रवचालित प्रेस में कार्य संरक्षित रहता है: F₁d₁ = F₂d₂ लागू होता है।"
+        ]
+      }
+    },
+    "physics-mechanical-fluids_Q136": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "From MA = A₂·(1/A₁), mechanical advantage MA scales as Doubles with output area A₂.",
+        "hi": "MA = A₂·(1/A₁) से यांत्रिक लाभ MA दुगुना होता है।"
+      },
+      "steps": {
+        "en": [
+          "From MA = A₂·(1/A₁), mechanical advantage MA scales as Doubles with output area A₂."
+        ],
+        "hi": [
+          "MA = A₂·(1/A₁) से यांत्रिक लाभ MA दुगुना होता है।"
+        ]
+      }
+    },
+    "physics-mechanical-fluids_Q137": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Inverting ΔU = T·ΔA_net in coalescing droplets energy release yields surface tension T = 0.108 N/m.",
+        "hi": "बूँदों के संलयन से ऊर्जा मुक्ति में ΔU = T·ΔA_net से पृष्ठ तनाव T = 0.108 N/m।"
+      },
+      "steps": {
+        "en": [
+          "Inverting ΔU = T·ΔA_net in coalescing droplets energy release yields surface tension T = 0.108 N/m."
+        ],
+        "hi": [
+          "बूँदों के संलयन से ऊर्जा मुक्ति में ΔU = T·ΔA_net से पृष्ठ तनाव T = 0.108 N/m।"
+        ]
+      }
+    },
+    "physics-mechanical-fluids_Q138": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "By ΔU = T·ΔA_net, Coalescence reduces total surface area and raises droplet temperature governs coalescing droplets energy release.",
+        "hi": "ΔU = T·ΔA_net के अनुसार संलयन से कुल पृष्ठीय क्षेत्रफल घटता है व ताप बढ़ता है लागू होता है।"
+      },
+      "steps": {
+        "en": [
+          "By ΔU = T·ΔA_net, Coalescence reduces total surface area and raises droplet temperature governs coalescing droplets energy release."
+        ],
+        "hi": [
+          "ΔU = T·ΔA_net के अनुसार संलयन से कुल पृष्ठीय क्षेत्रफल घटता है व ताप बढ़ता है लागू होता है।"
+        ]
+      }
+    },
+    "physics-mechanical-fluids_Q139": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "From ΔU = T·ΔA_net, heat released ΔU scales as Doubles with surface tension T.",
+        "hi": "ΔU = T·ΔA_net से मुक्त ऊष्मा ΔU दुगुना होता है।"
+      },
+      "steps": {
+        "en": [
+          "From ΔU = T·ΔA_net, heat released ΔU scales as Doubles with surface tension T."
+        ],
+        "hi": [
+          "ΔU = T·ΔA_net से मुक्त ऊष्मा ΔU दुगुना होता है।"
+        ]
+      }
+    },
+    "physics-mechanical-fluids_Q140": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Applying ΔP = ½ρ·v_air² for atomizer spray pressure drop gives suction pressure ΔP = 240 Pa.",
+        "hi": "कणित्र स्प्रे दाबांतर में ΔP = ½ρ·v_air² से चूषण दाब ΔP = 240 Pa।"
+      },
+      "steps": {
+        "en": [
+          "Applying ΔP = ½ρ·v_air² for atomizer spray pressure drop gives suction pressure ΔP = 240 Pa."
+        ],
+        "hi": [
+          "कणित्र स्प्रे दाबांतर में ΔP = ½ρ·v_air² से चूषण दाब ΔP = 240 Pa।"
+        ]
+      }
+    },
+    "physics-mechanical-fluids_Q141": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Inverting ΔP = ½ρ·v_air² in atomizer spray pressure drop yields half air density ½ρ = 0.9 kg/m³.",
+        "hi": "कणित्र स्प्रे दाबांतर में ΔP = ½ρ·v_air² से अर्ध वायु घनत्व ½ρ = 0.9 kg/m³।"
+      },
+      "steps": {
+        "en": [
+          "Inverting ΔP = ½ρ·v_air² in atomizer spray pressure drop yields half air density ½ρ = 0.9 kg/m³."
+        ],
+        "hi": [
+          "कणित्र स्प्रे दाबांतर में ΔP = ½ρ·v_air² से अर्ध वायु घनत्व ½ρ = 0.9 kg/m³।"
+        ]
+      }
+    },
+    "physics-mechanical-fluids_Q142": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Solving ΔP = ½ρ·v_air² for air speed squared v_air² in atomizer spray pressure drop gives 500 m²/s².",
+        "hi": "कणित्र स्प्रे दाबांतर में ΔP = ½ρ·v_air² से वायु चाल वर्ग = 500 m²/s²।"
+      },
+      "steps": {
+        "en": [
+          "Solving ΔP = ½ρ·v_air² for air speed squared v_air² in atomizer spray pressure drop gives 500 m²/s²."
+        ],
+        "hi": [
+          "कणित्र स्प्रे दाबांतर में ΔP = ½ρ·v_air² से वायु चाल वर्ग = 500 m²/s²।"
+        ]
+      }
+    },
+    "physics-mechanical-fluids_Q143": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Applying E_q = 0.5·fluid density ρ·(column depth gh)², quadratic P_g = 4 kPa.",
+        "hi": "E_q = 0.5·द्रव घनत्व ρ·(स्तंभ गहराई gh)² से द्विघात गेज दाब P_g = 4 kPa।"
+      },
+      "steps": {
+        "en": [
+          "Applying E_q = 0.5·fluid density ρ·(column depth gh)², quadratic P_g = 4 kPa."
+        ],
+        "hi": [
+          "E_q = 0.5·द्रव घनत्व ρ·(स्तंभ गहराई gh)² से द्विघात गेज दाब P_g = 4 kPa।"
+        ]
+      }
+    },
+    "physics-mechanical-fluids_Q144": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Solving E_q = 0.5·fluid density ρ·(column depth gh)² for column depth gh gives 3 m²/s².",
+        "hi": "E_q = 0.5·द्रव घनत्व ρ·(स्तंभ गहराई gh)² से स्तंभ गहराई gh = 3 m²/s²।"
+      },
+      "steps": {
+        "en": [
+          "Solving E_q = 0.5·fluid density ρ·(column depth gh)² for column depth gh gives 3 m²/s²."
+        ],
+        "hi": [
+          "E_q = 0.5·द्रव घनत्व ρ·(स्तंभ गहराई gh)² से स्तंभ गहराई gh = 3 m²/s²।"
+        ]
+      }
+    },
+    "physics-mechanical-fluids_Q145": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "From E_q = 0.5·fluid density ρ·(column depth gh)², fluid density ρ = 6 kg/m³.",
+        "hi": "E_q = 0.5·द्रव घनत्व ρ·(स्तंभ गहराई gh)² से द्रव घनत्व ρ = 6 kg/m³।"
+      },
+      "steps": {
+        "en": [
+          "From E_q = 0.5·fluid density ρ·(column depth gh)², fluid density ρ = 6 kg/m³."
+        ],
+        "hi": [
+          "E_q = 0.5·द्रव घनत्व ρ·(स्तंभ गहराई gh)² से द्रव घनत्व ρ = 6 kg/m³।"
+        ]
+      }
+    },
+    "physics-mechanical-fluids_Q146": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Since quadratic P_g ∝ fluid density ρ·(column depth gh)², the factor is (1/2) × 3² = 4.5.",
+        "hi": "गुणक = (1/2) × 3² = 4.5 है।"
+      },
+      "steps": {
+        "en": [
+          "Since quadratic P_g ∝ fluid density ρ·(column depth gh)², the factor is (1/2) × 3² = 4.5."
+        ],
+        "hi": [
+          "गुणक = (1/2) × 3² = 4.5 है।"
+        ]
+      }
+    },
+    "physics-mechanical-fluids_Q147": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Applying E_q = 0.5·input force F_1·(area ratio A₂/A₁)², quadratic F_2 = 8 N.",
+        "hi": "E_q = 0.5·इनपुट बल F_1·(क्षेत्रफल अनुपात A₂/A₁)² से द्विघात आउटपुट बल F_2 = 8 N।"
+      },
+      "steps": {
+        "en": [
+          "Applying E_q = 0.5·input force F_1·(area ratio A₂/A₁)², quadratic F_2 = 8 N."
+        ],
+        "hi": [
+          "E_q = 0.5·इनपुट बल F_1·(क्षेत्रफल अनुपात A₂/A₁)² से द्विघात आउटपुट बल F_2 = 8 N।"
+        ]
+      }
+    },
+    "physics-mechanical-fluids_Q148": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Solving E_q = 0.5·input force F_1·(area ratio A₂/A₁)² for area ratio A₂/A₁ gives 3 .",
+        "hi": "E_q = 0.5·इनपुट बल F_1·(क्षेत्रफल अनुपात A₂/A₁)² से क्षेत्रफल अनुपात A₂/A₁ = 3 ।"
+      },
+      "steps": {
+        "en": [
+          "Solving E_q = 0.5·input force F_1·(area ratio A₂/A₁)² for area ratio A₂/A₁ gives 3 ."
+        ],
+        "hi": [
+          "E_q = 0.5·इनपुट बल F_1·(क्षेत्रफल अनुपात A₂/A₁)² से क्षेत्रफल अनुपात A₂/A₁ = 3 ।"
+        ]
+      }
+    },
+    "physics-mechanical-fluids_Q149": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "From E_q = 0.5·input force F_1·(area ratio A₂/A₁)², input force F_1 = 12 N.",
+        "hi": "E_q = 0.5·इनपुट बल F_1·(क्षेत्रफल अनुपात A₂/A₁)² से इनपुट बल F_1 = 12 N।"
+      },
+      "steps": {
+        "en": [
+          "From E_q = 0.5·input force F_1·(area ratio A₂/A₁)², input force F_1 = 12 N."
+        ],
+        "hi": [
+          "E_q = 0.5·इनपुट बल F_1·(क्षेत्रफल अनुपात A₂/A₁)² से इनपुट बल F_1 = 12 N।"
+        ]
+      }
+    },
+    "physics-mechanical-fluids_Q150": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Since quadratic F_2 ∝ input force F_1·(area ratio A₂/A₁)², the factor is (1/2) × 3² = 4.5.",
+        "hi": "गुणक = (1/2) × 3² = 4.5 है।"
+      },
+      "steps": {
+        "en": [
+          "Since quadratic F_2 ∝ input force F_1·(area ratio A₂/A₁)², the factor is (1/2) × 3² = 4.5."
+        ],
+        "hi": [
+          "गुणक = (1/2) × 3² = 4.5 है।"
+        ]
+      }
+    },
+    "physics-mechanical-fluids_Q151": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Vertical height remains 4 cm, so column length L = h / cos 60° = 8 cm.",
+        "hi": "ऊर्ध्वाधर ऊँचाई 4 cm अपरिवर्तित रहती है, अतः नली में स्तंभ की लंबाई L = h / cos 60° = 8 cm होगी।"
+      },
+      "steps": {
+        "en": [
+          "Hydrostatic vertical height h = 2S cos θ / (ρgr) is invariant.",
+          "L = h / cos(60°) = 8 cm."
+        ],
+        "hi": [
+          "ऊर्ध्वाधर ऊँचाई 4 cm अपरिवर्तित रहती है, अतः नली में स्तंभ की लंबाई L = h / cos 60° = 8 cm होगी।"
+        ]
+      }
+    },
+    "physics-mechanical-fluids_Q152": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "t = (A/a)√(2/g)(√H₁ − √H₂) = 50×√(0.2)×(√20 − √5) = 50×(2 − 1) = 50 s.",
+        "hi": "t = (A/a)√(2/g)(√H₁ − √H₂) = 50 s।"
+      },
+      "steps": {
+        "en": [
+          "Integrate −A dh = a√(2gh) dt from H₁=20 to H₂=5.",
+          "t = 50 s."
+        ],
+        "hi": [
+          "−A dh = a√(2gh) dt का समाकलन करें।",
+          "t = 50 s।"
+        ]
+      }
+    },
+    "physics-mechanical-fluids_Q153": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Applying E_q = 0.5·displaced mass m_d·(gravity g)², quadratic F_B = 12 N.",
+        "hi": "E_q = 0.5·विस्थापित द्रव्यमान m_d·(गुरुत्वीय त्वरण g)² से द्विघात उत्प्लावन बल F_B = 12 N।"
+      },
+      "steps": {
+        "en": [
+          "Applying E_q = 0.5·displaced mass m_d·(gravity g)², quadratic F_B = 12 N."
+        ],
+        "hi": [
+          "E_q = 0.5·विस्थापित द्रव्यमान m_d·(गुरुत्वीय त्वरण g)² से द्विघात उत्प्लावन बल F_B = 12 N।"
+        ]
+      }
+    },
+    "physics-mechanical-fluids_Q154": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Solving E_q = 0.5·displaced mass m_d·(gravity g)² for gravity g gives 3 m/s².",
+        "hi": "E_q = 0.5·विस्थापित द्रव्यमान m_d·(गुरुत्वीय त्वरण g)² से गुरुत्वीय त्वरण g = 3 m/s²।"
+      },
+      "steps": {
+        "en": [
+          "Solving E_q = 0.5·displaced mass m_d·(gravity g)² for gravity g gives 3 m/s²."
+        ],
+        "hi": [
+          "E_q = 0.5·विस्थापित द्रव्यमान m_d·(गुरुत्वीय त्वरण g)² से गुरुत्वीय त्वरण g = 3 m/s²।"
+        ]
+      }
+    },
+    "physics-mechanical-fluids_Q155": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "From E_q = 0.5·displaced mass m_d·(gravity g)², displaced mass m_d = 18 kg.",
+        "hi": "E_q = 0.5·विस्थापित द्रव्यमान m_d·(गुरुत्वीय त्वरण g)² से विस्थापित द्रव्यमान m_d = 18 kg।"
+      },
+      "steps": {
+        "en": [
+          "From E_q = 0.5·displaced mass m_d·(gravity g)², displaced mass m_d = 18 kg."
+        ],
+        "hi": [
+          "E_q = 0.5·विस्थापित द्रव्यमान m_d·(गुरुत्वीय त्वरण g)² से विस्थापित द्रव्यमान m_d = 18 kg।"
+        ]
+      }
+    },
+    "physics-mechanical-fluids_Q156": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Since quadratic F_B ∝ displaced mass m_d·(gravity g)², the factor is (1/2) × 3² = 4.5.",
+        "hi": "गुणक = (1/2) × 3² = 4.5 है।"
+      },
+      "steps": {
+        "en": [
+          "Since quadratic F_B ∝ displaced mass m_d·(gravity g)², the factor is (1/2) × 3² = 4.5."
+        ],
+        "hi": [
+          "गुणक = (1/2) × 3² = 4.5 है।"
+        ]
+      }
+    },
+    "physics-mechanical-fluids_Q157": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Applying E_q = 0.5·pipe area A·(flow speed v)², quadratic Q = 16 L/s.",
+        "hi": "E_q = 0.5·पाइप क्षेत्रफल A·(प्रवाह चाल v)² से द्विघात आयतन प्रवाह दर Q = 16 L/s।"
+      },
+      "steps": {
+        "en": [
+          "Applying E_q = 0.5·pipe area A·(flow speed v)², quadratic Q = 16 L/s."
+        ],
+        "hi": [
+          "E_q = 0.5·पाइप क्षेत्रफल A·(प्रवाह चाल v)² से द्विघात आयतन प्रवाह दर Q = 16 L/s।"
+        ]
+      }
+    },
+    "physics-mechanical-fluids_Q158": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Solving E_q = 0.5·pipe area A·(flow speed v)² for flow speed v gives 3 m/s.",
+        "hi": "E_q = 0.5·पाइप क्षेत्रफल A·(प्रवाह चाल v)² से प्रवाह चाल v = 3 m/s।"
+      },
+      "steps": {
+        "en": [
+          "Solving E_q = 0.5·pipe area A·(flow speed v)² for flow speed v gives 3 m/s."
+        ],
+        "hi": [
+          "E_q = 0.5·पाइप क्षेत्रफल A·(प्रवाह चाल v)² से प्रवाह चाल v = 3 m/s।"
+        ]
+      }
+    },
+    "physics-mechanical-fluids_Q159": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "From E_q = 0.5·pipe area A·(flow speed v)², pipe area A = 24 cm².",
+        "hi": "E_q = 0.5·पाइप क्षेत्रफल A·(प्रवाह चाल v)² से पाइप क्षेत्रफल A = 24 cm²।"
+      },
+      "steps": {
+        "en": [
+          "From E_q = 0.5·pipe area A·(flow speed v)², pipe area A = 24 cm²."
+        ],
+        "hi": [
+          "E_q = 0.5·पाइप क्षेत्रफल A·(प्रवाह चाल v)² से पाइप क्षेत्रफल A = 24 cm²।"
+        ]
+      }
+    },
+    "physics-mechanical-fluids_Q160": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Since quadratic Q ∝ pipe area A·(flow speed v)², the factor is (1/2) × 3² = 4.5.",
+        "hi": "गुणक = (1/2) × 3² = 4.5 है।"
+      },
+      "steps": {
+        "en": [
+          "Since quadratic Q ∝ pipe area A·(flow speed v)², the factor is (1/2) × 3² = 4.5."
+        ],
+        "hi": [
+          "गुणक = (1/2) × 3² = 4.5 है।"
+        ]
+      }
+    },
+    "physics-mechanical-fluids_Q161": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Applying E_q = 0.5·density ρ/2·(speed squared v²)², quadratic P_dyn = 20 Pa.",
+        "hi": "E_q = 0.5·घनत्व ρ/2·(चाल वर्ग v²)² से द्विघात गतिक दाब P_dyn = 20 Pa।"
+      },
+      "steps": {
+        "en": [
+          "Applying E_q = 0.5·density ρ/2·(speed squared v²)², quadratic P_dyn = 20 Pa."
+        ],
+        "hi": [
+          "E_q = 0.5·घनत्व ρ/2·(चाल वर्ग v²)² से द्विघात गतिक दाब P_dyn = 20 Pa।"
+        ]
+      }
+    },
+    "physics-mechanical-fluids_Q162": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Solving E_q = 0.5·density ρ/2·(speed squared v²)² for speed squared v² gives 3 m²/s².",
+        "hi": "E_q = 0.5·घनत्व ρ/2·(चाल वर्ग v²)² से चाल वर्ग v² = 3 m²/s²।"
+      },
+      "steps": {
+        "en": [
+          "Solving E_q = 0.5·density ρ/2·(speed squared v²)² for speed squared v² gives 3 m²/s²."
+        ],
+        "hi": [
+          "E_q = 0.5·घनत्व ρ/2·(चाल वर्ग v²)² से चाल वर्ग v² = 3 m²/s²।"
+        ]
+      }
+    },
+    "physics-mechanical-fluids_Q163": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "From E_q = 0.5·density ρ/2·(speed squared v²)², density ρ/2 = 30 kg/m³.",
+        "hi": "E_q = 0.5·घनत्व ρ/2·(चाल वर्ग v²)² से घनत्व ρ/2 = 30 kg/m³।"
+      },
+      "steps": {
+        "en": [
+          "From E_q = 0.5·density ρ/2·(speed squared v²)², density ρ/2 = 30 kg/m³."
+        ],
+        "hi": [
+          "E_q = 0.5·घनत्व ρ/2·(चाल वर्ग v²)² से घनत्व ρ/2 = 30 kg/m³।"
+        ]
+      }
+    },
+    "physics-mechanical-fluids_Q164": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Since quadratic P_dyn ∝ density ρ/2·(speed squared v²)², the factor is (1/2) × 3² = 4.5.",
+        "hi": "गुणक = (1/2) × 3² = 4.5 है।"
+      },
+      "steps": {
+        "en": [
+          "Since quadratic P_dyn ∝ density ρ/2·(speed squared v²)², the factor is (1/2) × 3² = 4.5."
+        ],
+        "hi": [
+          "गुणक = (1/2) × 3² = 4.5 है।"
+        ]
+      }
+    },
+    "physics-mechanical-fluids_Q165": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Applying E_q = 0.5·mass flow rate dm/dt·(efflux speed v)², quadratic F_jet = 24 N.",
+        "hi": "E_q = 0.5·द्रव्यमान प्रवाह दर·(बहिःस्राव चाल v)² से द्विघात जेट प्रणोद F_jet = 24 N।"
+      },
+      "steps": {
+        "en": [
+          "Applying E_q = 0.5·mass flow rate dm/dt·(efflux speed v)², quadratic F_jet = 24 N."
+        ],
+        "hi": [
+          "E_q = 0.5·द्रव्यमान प्रवाह दर·(बहिःस्राव चाल v)² से द्विघात जेट प्रणोद F_jet = 24 N।"
+        ]
+      }
+    },
+    "physics-mechanical-fluids_Q166": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Solving E_q = 0.5·mass flow rate dm/dt·(efflux speed v)² for efflux speed v gives 3 m/s.",
+        "hi": "E_q = 0.5·द्रव्यमान प्रवाह दर·(बहिःस्राव चाल v)² से बहिःस्राव चाल v = 3 m/s।"
+      },
+      "steps": {
+        "en": [
+          "Solving E_q = 0.5·mass flow rate dm/dt·(efflux speed v)² for efflux speed v gives 3 m/s."
+        ],
+        "hi": [
+          "E_q = 0.5·द्रव्यमान प्रवाह दर·(बहिःस्राव चाल v)² से बहिःस्राव चाल v = 3 m/s।"
+        ]
+      }
+    },
+    "physics-mechanical-fluids_Q167": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "From E_q = 0.5·mass flow rate dm/dt·(efflux speed v)², mass flow rate dm/dt = 36 kg/s.",
+        "hi": "E_q = 0.5·द्रव्यमान प्रवाह दर·(बहिःस्राव चाल v)² से द्रव्यमान प्रवाह दर = 36 kg/s।"
+      },
+      "steps": {
+        "en": [
+          "From E_q = 0.5·mass flow rate dm/dt·(efflux speed v)², mass flow rate dm/dt = 36 kg/s."
+        ],
+        "hi": [
+          "E_q = 0.5·द्रव्यमान प्रवाह दर·(बहिःस्राव चाल v)² से द्रव्यमान प्रवाह दर = 36 kg/s।"
+        ]
+      }
+    },
+    "physics-mechanical-fluids_Q168": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Since quadratic F_jet ∝ mass flow rate dm/dt·(efflux speed v)², the factor is (1/2) × 3² = 4.5.",
+        "hi": "गुणक = (1/2) × 3² = 4.5 है।"
+      },
+      "steps": {
+        "en": [
+          "Since quadratic F_jet ∝ mass flow rate dm/dt·(efflux speed v)², the factor is (1/2) × 3² = 4.5."
+        ],
+        "hi": [
+          "गुणक = (1/2) × 3² = 4.5 है।"
+        ]
+      }
+    },
+    "physics-mechanical-fluids_Q169": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Applying E_q = 0.5·viscosity η·(area × velocity gradient)², quadratic F_v = 28 mN.",
+        "hi": "E_q = 0.5·श्यानता η·(क्षेत्रफल × वेग प्रवणता)² से द्विघात श्यान बल F_v = 28 mN।"
+      },
+      "steps": {
+        "en": [
+          "Applying E_q = 0.5·viscosity η·(area × velocity gradient)², quadratic F_v = 28 mN."
+        ],
+        "hi": [
+          "E_q = 0.5·श्यानता η·(क्षेत्रफल × वेग प्रवणता)² से द्विघात श्यान बल F_v = 28 mN।"
+        ]
+      }
+    },
+    "physics-mechanical-fluids_Q170": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Solving E_q = 0.5·viscosity η·(area × velocity gradient)² for area × velocity gradient gives 3 m²/s.",
+        "hi": "E_q = 0.5·श्यानता η·(क्षेत्रफल × वेग प्रवणता)² से क्षेत्रफल × वेग प्रवणता = 3 m²/s।"
+      },
+      "steps": {
+        "en": [
+          "Solving E_q = 0.5·viscosity η·(area × velocity gradient)² for area × velocity gradient gives 3 m²/s."
+        ],
+        "hi": [
+          "E_q = 0.5·श्यानता η·(क्षेत्रफल × वेग प्रवणता)² से क्षेत्रफल × वेग प्रवणता = 3 m²/s।"
+        ]
+      }
+    },
+    "physics-mechanical-fluids_Q171": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "From E_q = 0.5·viscosity η·(area × velocity gradient)², viscosity η = 42 Pa·s.",
+        "hi": "E_q = 0.5·श्यानता η·(क्षेत्रफल × वेग प्रवणता)² से श्यानता η = 42 Pa·s।"
+      },
+      "steps": {
+        "en": [
+          "From E_q = 0.5·viscosity η·(area × velocity gradient)², viscosity η = 42 Pa·s."
+        ],
+        "hi": [
+          "E_q = 0.5·श्यानता η·(क्षेत्रफल × वेग प्रवणता)² से श्यानता η = 42 Pa·s।"
+        ]
+      }
+    },
+    "physics-mechanical-fluids_Q172": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Since quadratic F_v ∝ viscosity η·(area × velocity gradient)², the factor is (1/2) × 3² = 4.5.",
+        "hi": "गुणक = (1/2) × 3² = 4.5 है।"
+      },
+      "steps": {
+        "en": [
+          "Since quadratic F_v ∝ viscosity η·(area × velocity gradient)², the factor is (1/2) × 3² = 4.5."
+        ],
+        "hi": [
+          "गुणक = (1/2) × 3² = 4.5 है।"
+        ]
+      }
+    },
+    "physics-mechanical-fluids_Q173": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Applying E_q = 0.5·factor 6πηr·(sphere speed v)², quadratic F_d = 32 mN.",
+        "hi": "E_q = 0.5·गुणक 6πηr·(गोले की चाल v)² से द्विघात श्यान कर्षण F_d = 32 mN।"
+      },
+      "steps": {
+        "en": [
+          "Applying E_q = 0.5·factor 6πηr·(sphere speed v)², quadratic F_d = 32 mN."
+        ],
+        "hi": [
+          "E_q = 0.5·गुणक 6πηr·(गोले की चाल v)² से द्विघात श्यान कर्षण F_d = 32 mN।"
+        ]
+      }
+    },
+    "physics-mechanical-fluids_Q174": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Solving E_q = 0.5·factor 6πηr·(sphere speed v)² for sphere speed v gives 3 m/s.",
+        "hi": "E_q = 0.5·गुणक 6πηr·(गोले की चाल v)² से गोले की चाल v = 3 m/s।"
+      },
+      "steps": {
+        "en": [
+          "Solving E_q = 0.5·factor 6πηr·(sphere speed v)² for sphere speed v gives 3 m/s."
+        ],
+        "hi": [
+          "E_q = 0.5·गुणक 6πηr·(गोले की चाल v)² से गोले की चाल v = 3 m/s।"
+        ]
+      }
+    },
+    "physics-mechanical-fluids_Q175": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "From E_q = 0.5·factor 6πηr·(sphere speed v)², factor 6πηr = 48 N·s/m.",
+        "hi": "E_q = 0.5·गुणक 6πηr·(गोले की चाल v)² से गुणक 6πηr = 48 N·s/m।"
+      },
+      "steps": {
+        "en": [
+          "From E_q = 0.5·factor 6πηr·(sphere speed v)², factor 6πηr = 48 N·s/m."
+        ],
+        "hi": [
+          "E_q = 0.5·गुणक 6πηr·(गोले की चाल v)² से गुणक 6πηr = 48 N·s/m।"
+        ]
+      }
+    },
+    "physics-mechanical-fluids_Q176": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Since quadratic F_d ∝ factor 6πηr·(sphere speed v)², the factor is (1/2) × 3² = 4.5.",
+        "hi": "गुणक = (1/2) × 3² = 4.5 है।"
+      },
+      "steps": {
+        "en": [
+          "Since quadratic F_d ∝ factor 6πηr·(sphere speed v)², the factor is (1/2) × 3² = 4.5."
+        ],
+        "hi": [
+          "गुणक = (1/2) × 3² = 4.5 है।"
+        ]
+      }
+    },
+    "physics-mechanical-fluids_Q177": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Applying E_q = 0.5·surface tension T·(contact length 2L)², quadratic F_s = 36 mN.",
+        "hi": "E_q = 0.5·पृष्ठ तनाव T·(संपर्क लंबाई 2L)² से द्विघात पृष्ठ तनाव बल F_s = 36 mN।"
+      },
+      "steps": {
+        "en": [
+          "Applying E_q = 0.5·surface tension T·(contact length 2L)², quadratic F_s = 36 mN."
+        ],
+        "hi": [
+          "E_q = 0.5·पृष्ठ तनाव T·(संपर्क लंबाई 2L)² से द्विघात पृष्ठ तनाव बल F_s = 36 mN।"
+        ]
+      }
+    },
+    "physics-mechanical-fluids_Q178": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Solving E_q = 0.5·surface tension T·(contact length 2L)² for contact length 2L gives 3 m.",
+        "hi": "E_q = 0.5·पृष्ठ तनाव T·(संपर्क लंबाई 2L)² से संपर्क लंबाई 2L = 3 m।"
+      },
+      "steps": {
+        "en": [
+          "Solving E_q = 0.5·surface tension T·(contact length 2L)² for contact length 2L gives 3 m."
+        ],
+        "hi": [
+          "E_q = 0.5·पृष्ठ तनाव T·(संपर्क लंबाई 2L)² से संपर्क लंबाई 2L = 3 m।"
+        ]
+      }
+    },
+    "physics-mechanical-fluids_Q179": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "From E_q = 0.5·surface tension T·(contact length 2L)², surface tension T = 54 N/m.",
+        "hi": "E_q = 0.5·पृष्ठ तनाव T·(संपर्क लंबाई 2L)² से पृष्ठ तनाव T = 54 N/m।"
+      },
+      "steps": {
+        "en": [
+          "From E_q = 0.5·surface tension T·(contact length 2L)², surface tension T = 54 N/m."
+        ],
+        "hi": [
+          "E_q = 0.5·पृष्ठ तनाव T·(संपर्क लंबाई 2L)² से पृष्ठ तनाव T = 54 N/m।"
+        ]
+      }
+    },
+    "physics-mechanical-fluids_Q180": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Since quadratic F_s ∝ surface tension T·(contact length 2L)², the factor is (1/2) × 3² = 4.5.",
+        "hi": "गुणक = (1/2) × 3² = 4.5 है।"
+      },
+      "steps": {
+        "en": [
+          "Since quadratic F_s ∝ surface tension T·(contact length 2L)², the factor is (1/2) × 3² = 4.5."
+        ],
+        "hi": [
+          "गुणक = (1/2) × 3² = 4.5 है।"
+        ]
+      }
+    },
+    "physics-mechanical-fluids_Q181": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Applying E_q = 0.5·surface tension T·(area increase ΔA)², quadratic W_s = 40 mJ.",
+        "hi": "E_q = 0.5·पृष्ठ तनाव T·(क्षेत्रफल वृद्धि ΔA)² से द्विघात पृष्ठीय कार्य W_s = 40 mJ।"
+      },
+      "steps": {
+        "en": [
+          "Applying E_q = 0.5·surface tension T·(area increase ΔA)², quadratic W_s = 40 mJ."
+        ],
+        "hi": [
+          "E_q = 0.5·पृष्ठ तनाव T·(क्षेत्रफल वृद्धि ΔA)² से द्विघात पृष्ठीय कार्य W_s = 40 mJ।"
+        ]
+      }
+    },
+    "physics-mechanical-fluids_Q182": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Solving E_q = 0.5·surface tension T·(area increase ΔA)² for area increase ΔA gives 3 cm².",
+        "hi": "E_q = 0.5·पृष्ठ तनाव T·(क्षेत्रफल वृद्धि ΔA)² से क्षेत्रफल वृद्धि ΔA = 3 cm²।"
+      },
+      "steps": {
+        "en": [
+          "Solving E_q = 0.5·surface tension T·(area increase ΔA)² for area increase ΔA gives 3 cm²."
+        ],
+        "hi": [
+          "E_q = 0.5·पृष्ठ तनाव T·(क्षेत्रफल वृद्धि ΔA)² से क्षेत्रफल वृद्धि ΔA = 3 cm²।"
+        ]
+      }
+    },
+    "physics-mechanical-fluids_Q183": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "From E_q = 0.5·surface tension T·(area increase ΔA)², surface tension T = 60 N/m.",
+        "hi": "E_q = 0.5·पृष्ठ तनाव T·(क्षेत्रफल वृद्धि ΔA)² से पृष्ठ तनाव T = 60 N/m।"
+      },
+      "steps": {
+        "en": [
+          "From E_q = 0.5·surface tension T·(area increase ΔA)², surface tension T = 60 N/m."
+        ],
+        "hi": [
+          "E_q = 0.5·पृष्ठ तनाव T·(क्षेत्रफल वृद्धि ΔA)² से पृष्ठ तनाव T = 60 N/m।"
+        ]
+      }
+    },
+    "physics-mechanical-fluids_Q184": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Since quadratic W_s ∝ surface tension T·(area increase ΔA)², the factor is (1/2) × 3² = 4.5.",
+        "hi": "गुणक = (1/2) × 3² = 4.5 है।"
+      },
+      "steps": {
+        "en": [
+          "Since quadratic W_s ∝ surface tension T·(area increase ΔA)², the factor is (1/2) × 3² = 4.5."
+        ],
+        "hi": [
+          "गुणक = (1/2) × 3² = 4.5 है।"
+        ]
+      }
+    },
+    "physics-mechanical-fluids_Q185": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Applying E_q = 0.5·tension 4T·(inverse radius 1/r)², quadratic ΔP_s = 44 Pa.",
+        "hi": "E_q = 0.5·तनाव 4T·(व्युत्क्रम त्रिज्या 1/r)² से द्विघात अतिरिक्त दाब ΔP_s = 44 Pa।"
+      },
+      "steps": {
+        "en": [
+          "Applying E_q = 0.5·tension 4T·(inverse radius 1/r)², quadratic ΔP_s = 44 Pa."
+        ],
+        "hi": [
+          "E_q = 0.5·तनाव 4T·(व्युत्क्रम त्रिज्या 1/r)² से द्विघात अतिरिक्त दाब ΔP_s = 44 Pa।"
+        ]
+      }
+    },
+    "physics-mechanical-fluids_Q186": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Solving E_q = 0.5·tension 4T·(inverse radius 1/r)² for inverse radius 1/r gives 3 m⁻¹.",
+        "hi": "E_q = 0.5·तनाव 4T·(व्युत्क्रम त्रिज्या 1/r)² से व्युत्क्रम त्रिज्या 1/r = 3 m⁻¹।"
+      },
+      "steps": {
+        "en": [
+          "Solving E_q = 0.5·tension 4T·(inverse radius 1/r)² for inverse radius 1/r gives 3 m⁻¹."
+        ],
+        "hi": [
+          "E_q = 0.5·तनाव 4T·(व्युत्क्रम त्रिज्या 1/r)² से व्युत्क्रम त्रिज्या 1/r = 3 m⁻¹।"
+        ]
+      }
+    },
+    "physics-mechanical-fluids_Q187": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "From E_q = 0.5·tension 4T·(inverse radius 1/r)², tension 4T = 66 N/m.",
+        "hi": "E_q = 0.5·तनाव 4T·(व्युत्क्रम त्रिज्या 1/r)² से तनाव 4T = 66 N/m।"
+      },
+      "steps": {
+        "en": [
+          "From E_q = 0.5·tension 4T·(inverse radius 1/r)², tension 4T = 66 N/m."
+        ],
+        "hi": [
+          "E_q = 0.5·तनाव 4T·(व्युत्क्रम त्रिज्या 1/r)² से तनाव 4T = 66 N/m।"
+        ]
+      }
+    },
+    "physics-mechanical-fluids_Q188": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Since quadratic ΔP_s ∝ tension 4T·(inverse radius 1/r)², the factor is (1/2) × 3² = 4.5.",
+        "hi": "गुणक = (1/2) × 3² = 4.5 है।"
+      },
+      "steps": {
+        "en": [
+          "Since quadratic ΔP_s ∝ tension 4T·(inverse radius 1/r)², the factor is (1/2) × 3² = 4.5."
+        ],
+        "hi": [
+          "गुणक = (1/2) × 3² = 4.5 है।"
+        ]
+      }
+    },
+    "physics-mechanical-fluids_Q189": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Applying E_q = 0.5·perimeter 2πr·(T cosθ component)², quadratic F_cap = 52 mN.",
+        "hi": "E_q = 0.5·परिधि 2πr·(T cosθ घटक)² से द्विघात केशिका बल F_cap = 52 mN।"
+      },
+      "steps": {
+        "en": [
+          "Applying E_q = 0.5·perimeter 2πr·(T cosθ component)², quadratic F_cap = 52 mN."
+        ],
+        "hi": [
+          "E_q = 0.5·परिधि 2πr·(T cosθ घटक)² से द्विघात केशिका बल F_cap = 52 mN।"
+        ]
+      }
+    },
+    "physics-mechanical-fluids_Q190": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Solving E_q = 0.5·perimeter 2πr·(T cosθ component)² for T cosθ component gives 3 N/m.",
+        "hi": "E_q = 0.5·परिधि 2πr·(T cosθ घटक)² से T cosθ घटक = 3 N/m।"
+      },
+      "steps": {
+        "en": [
+          "Solving E_q = 0.5·perimeter 2πr·(T cosθ component)² for T cosθ component gives 3 N/m."
+        ],
+        "hi": [
+          "E_q = 0.5·परिधि 2πr·(T cosθ घटक)² से T cosθ घटक = 3 N/m।"
+        ]
+      }
+    },
+    "physics-mechanical-fluids_Q191": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "From E_q = 0.5·perimeter 2πr·(T cosθ component)², perimeter 2πr = 78 m.",
+        "hi": "E_q = 0.5·परिधि 2πr·(T cosθ घटक)² से परिधि 2πr = 78 m।"
+      },
+      "steps": {
+        "en": [
+          "From E_q = 0.5·perimeter 2πr·(T cosθ component)², perimeter 2πr = 78 m."
+        ],
+        "hi": [
+          "E_q = 0.5·परिधि 2πr·(T cosθ घटक)² से परिधि 2πr = 78 m।"
+        ]
+      }
+    },
+    "physics-mechanical-fluids_Q192": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Since quadratic F_cap ∝ perimeter 2πr·(T cosθ component)², the factor is (1/2) × 3² = 4.5.",
+        "hi": "गुणक = (1/2) × 3² = 4.5 है।"
+      },
+      "steps": {
+        "en": [
+          "Since quadratic F_cap ∝ perimeter 2πr·(T cosθ component)², the factor is (1/2) × 3² = 4.5."
+        ],
+        "hi": [
+          "गुणक = (1/2) × 3² = 4.5 है।"
+        ]
+      }
+    },
+    "physics-mechanical-fluids_Q193": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Applying E_q = 0.5·inertial factor ρv·(D/η ratio)², quadratic Re = 56 .",
+        "hi": "E_q = 0.5·जड़त्वीय पद ρv·(D/η अनुपात)² से द्विघात रेनॉल्ड्स संख्या Re = 56 ।"
+      },
+      "steps": {
+        "en": [
+          "Applying E_q = 0.5·inertial factor ρv·(D/η ratio)², quadratic Re = 56 ."
+        ],
+        "hi": [
+          "E_q = 0.5·जड़त्वीय पद ρv·(D/η अनुपात)² से द्विघात रेनॉल्ड्स संख्या Re = 56 ।"
+        ]
+      }
+    },
+    "physics-mechanical-fluids_Q194": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Solving E_q = 0.5·inertial factor ρv·(D/η ratio)² for D/η ratio gives 3 m/(Pa·s).",
+        "hi": "E_q = 0.5·जड़त्वीय पद ρv·(D/η अनुपात)² से D/η अनुपात = 3 m/(Pa·s)।"
+      },
+      "steps": {
+        "en": [
+          "Solving E_q = 0.5·inertial factor ρv·(D/η ratio)² for D/η ratio gives 3 m/(Pa·s)."
+        ],
+        "hi": [
+          "E_q = 0.5·जड़त्वीय पद ρv·(D/η अनुपात)² से D/η अनुपात = 3 m/(Pa·s)।"
+        ]
+      }
+    },
+    "physics-mechanical-fluids_Q195": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "From E_q = 0.5·inertial factor ρv·(D/η ratio)², inertial factor ρv = 84 kg/(m²·s).",
+        "hi": "E_q = 0.5·जड़त्वीय पद ρv·(D/η अनुपात)² से जड़त्वीय पद ρv = 84 kg/(m²·s)।"
+      },
+      "steps": {
+        "en": [
+          "From E_q = 0.5·inertial factor ρv·(D/η ratio)², inertial factor ρv = 84 kg/(m²·s)."
+        ],
+        "hi": [
+          "E_q = 0.5·जड़त्वीय पद ρv·(D/η अनुपात)² से जड़त्वीय पद ρv = 84 kg/(m²·s)।"
+        ]
+      }
+    },
+    "physics-mechanical-fluids_Q196": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Since quadratic Re ∝ inertial factor ρv·(D/η ratio)², the factor is (1/2) × 3² = 4.5.",
+        "hi": "गुणक = (1/2) × 3² = 4.5 है।"
+      },
+      "steps": {
+        "en": [
+          "Since quadratic Re ∝ inertial factor ρv·(D/η ratio)², the factor is (1/2) × 3² = 4.5."
+        ],
+        "hi": [
+          "गुणक = (1/2) × 3² = 4.5 है।"
+        ]
+      }
+    },
+    "physics-mechanical-fluids_Q197": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Applying E_q = 0.5·effective area A_eff·(ideal speed √(2gh))², quadratic Q_v = 60 L/s.",
+        "hi": "E_q = 0.5·प्रभावी क्षेत्रफल A_eff·(आदर्श चाल √(2gh))² से द्विघात विसर्जन दर Q_v = 60 L/s।"
+      },
+      "steps": {
+        "en": [
+          "Applying E_q = 0.5·effective area A_eff·(ideal speed √(2gh))², quadratic Q_v = 60 L/s."
+        ],
+        "hi": [
+          "E_q = 0.5·प्रभावी क्षेत्रफल A_eff·(आदर्श चाल √(2gh))² से द्विघात विसर्जन दर Q_v = 60 L/s।"
+        ]
+      }
+    },
+    "physics-mechanical-fluids_Q198": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Solving E_q = 0.5·effective area A_eff·(ideal speed √(2gh))² for ideal speed √(2gh) gives 3 m/s.",
+        "hi": "E_q = 0.5·प्रभावी क्षेत्रफल A_eff·(आदर्श चाल √(2gh))² से आदर्श चाल √(2gh) = 3 m/s।"
+      },
+      "steps": {
+        "en": [
+          "Solving E_q = 0.5·effective area A_eff·(ideal speed √(2gh))² for ideal speed √(2gh) gives 3 m/s."
+        ],
+        "hi": [
+          "E_q = 0.5·प्रभावी क्षेत्रफल A_eff·(आदर्श चाल √(2gh))² से आदर्श चाल √(2gh) = 3 m/s।"
+        ]
+      }
+    },
+    "physics-mechanical-fluids_Q199": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "From E_q = 0.5·effective area A_eff·(ideal speed √(2gh))², effective area A_eff = 90 cm².",
+        "hi": "E_q = 0.5·प्रभावी क्षेत्रफल A_eff·(आदर्श चाल √(2gh))² से प्रभावी क्षेत्रफल A_eff = 90 cm²।"
+      },
+      "steps": {
+        "en": [
+          "From E_q = 0.5·effective area A_eff·(ideal speed √(2gh))², effective area A_eff = 90 cm²."
+        ],
+        "hi": [
+          "E_q = 0.5·प्रभावी क्षेत्रफल A_eff·(आदर्श चाल √(2gh))² से प्रभावी क्षेत्रफल A_eff = 90 cm²।"
+        ]
+      }
+    },
+    "physics-mechanical-fluids_Q200": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Since quadratic Q_v ∝ effective area A_eff·(ideal speed √(2gh))², the factor is (1/2) × 3² = 4.5.",
+        "hi": "गुणक = (1/2) × 3² = 4.5 है।"
+      },
+      "steps": {
+        "en": [
+          "Since quadratic Q_v ∝ effective area A_eff·(ideal speed √(2gh))², the factor is (1/2) × 3² = 4.5."
+        ],
+        "hi": [
+          "गुणक = (1/2) × 3² = 4.5 है।"
+        ]
+      }
+    },
+    "physics-mechanical-fluids_Q201": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Applying E_q = 0.5·factor ω²/(2g)·(radius squared R²)², quadratic Δh = 64 cm.",
+        "hi": "E_q = 0.5·गुणक ω²/(2g)·(त्रिज्या वर्ग R²)² से द्विघात परवलयिक उन्नयन Δh = 64 cm।"
+      },
+      "steps": {
+        "en": [
+          "Applying E_q = 0.5·factor ω²/(2g)·(radius squared R²)², quadratic Δh = 64 cm."
+        ],
+        "hi": [
+          "E_q = 0.5·गुणक ω²/(2g)·(त्रिज्या वर्ग R²)² से द्विघात परवलयिक उन्नयन Δh = 64 cm।"
+        ]
+      }
+    },
+    "physics-mechanical-fluids_Q202": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Solving E_q = 0.5·factor ω²/(2g)·(radius squared R²)² for radius squared R² gives 3 m².",
+        "hi": "E_q = 0.5·गुणक ω²/(2g)·(त्रिज्या वर्ग R²)² से त्रिज्या वर्ग R² = 3 m²।"
+      },
+      "steps": {
+        "en": [
+          "Solving E_q = 0.5·factor ω²/(2g)·(radius squared R²)² for radius squared R² gives 3 m²."
+        ],
+        "hi": [
+          "E_q = 0.5·गुणक ω²/(2g)·(त्रिज्या वर्ग R²)² से त्रिज्या वर्ग R² = 3 m²।"
+        ]
+      }
+    },
+    "physics-mechanical-fluids_Q203": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "From E_q = 0.5·factor ω²/(2g)·(radius squared R²)², factor ω²/(2g) = 96 s²/m.",
+        "hi": "E_q = 0.5·गुणक ω²/(2g)·(त्रिज्या वर्ग R²)² से गुणक ω²/(2g) = 96 s²/m।"
+      },
+      "steps": {
+        "en": [
+          "From E_q = 0.5·factor ω²/(2g)·(radius squared R²)², factor ω²/(2g) = 96 s²/m."
+        ],
+        "hi": [
+          "E_q = 0.5·गुणक ω²/(2g)·(त्रिज्या वर्ग R²)² से गुणक ω²/(2g) = 96 s²/m।"
+        ]
+      }
+    },
+    "physics-mechanical-fluids_Q204": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Since quadratic Δh ∝ factor ω²/(2g)·(radius squared R²)², the factor is (1/2) × 3² = 4.5.",
+        "hi": "गुणक = (1/2) × 3² = 4.5 है।"
+      },
+      "steps": {
+        "en": [
+          "Since quadratic Δh ∝ factor ω²/(2g)·(radius squared R²)², the factor is (1/2) × 3² = 4.5."
+        ],
+        "hi": [
+          "गुणक = (1/2) × 3² = 4.5 है।"
+        ]
+      }
+    },
+    "physics-mechanical-fluids_Q205": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Applying E_q = 0.5·object volume V·(density ratio ρ_s/ρ_L)², quadratic V_sub = 68 cm³.",
+        "hi": "E_q = 0.5·वस्तु आयतन V·(घनत्व अनुपात ρ_s/ρ_L)² से द्विघात डूबा आयतन V_sub = 68 cm³।"
+      },
+      "steps": {
+        "en": [
+          "Applying E_q = 0.5·object volume V·(density ratio ρ_s/ρ_L)², quadratic V_sub = 68 cm³."
+        ],
+        "hi": [
+          "E_q = 0.5·वस्तु आयतन V·(घनत्व अनुपात ρ_s/ρ_L)² से द्विघात डूबा आयतन V_sub = 68 cm³।"
+        ]
+      }
+    },
+    "physics-mechanical-fluids_Q206": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Solving E_q = 0.5·object volume V·(density ratio ρ_s/ρ_L)² for density ratio ρ_s/ρ_L gives 3 .",
+        "hi": "E_q = 0.5·वस्तु आयतन V·(घनत्व अनुपात ρ_s/ρ_L)² से घनत्व अनुपात ρ_s/ρ_L = 3 ।"
+      },
+      "steps": {
+        "en": [
+          "Solving E_q = 0.5·object volume V·(density ratio ρ_s/ρ_L)² for density ratio ρ_s/ρ_L gives 3 ."
+        ],
+        "hi": [
+          "E_q = 0.5·वस्तु आयतन V·(घनत्व अनुपात ρ_s/ρ_L)² से घनत्व अनुपात ρ_s/ρ_L = 3 ।"
+        ]
+      }
+    },
+    "physics-mechanical-fluids_Q207": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "From E_q = 0.5·object volume V·(density ratio ρ_s/ρ_L)², object volume V = 102 cm³.",
+        "hi": "E_q = 0.5·वस्तु आयतन V·(घनत्व अनुपात ρ_s/ρ_L)² से वस्तु आयतन V = 102 cm³।"
+      },
+      "steps": {
+        "en": [
+          "From E_q = 0.5·object volume V·(density ratio ρ_s/ρ_L)², object volume V = 102 cm³."
+        ],
+        "hi": [
+          "E_q = 0.5·वस्तु आयतन V·(घनत्व अनुपात ρ_s/ρ_L)² से वस्तु आयतन V = 102 cm³।"
+        ]
+      }
+    },
+    "physics-mechanical-fluids_Q208": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Since quadratic V_sub ∝ object volume V·(density ratio ρ_s/ρ_L)², the factor is (1/2) × 3² = 4.5.",
+        "hi": "गुणक = (1/2) × 3² = 4.5 है।"
+      },
+      "steps": {
+        "en": [
+          "Since quadratic V_sub ∝ object volume V·(density ratio ρ_s/ρ_L)², the factor is (1/2) × 3² = 4.5."
+        ],
+        "hi": [
+          "गुणक = (1/2) × 3² = 4.5 है।"
+        ]
+      }
+    },
+    "physics-mechanical-fluids_Q209": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Applying E_q = 0.5·conductance C_p·(pressure drop ΔP)², quadratic Q_p = 72 mL/s.",
+        "hi": "E_q = 0.5·चालकता C_p·(दाब पतन ΔP)² से द्विघात प्रवाह दर Q_p = 72 mL/s।"
+      },
+      "steps": {
+        "en": [
+          "Applying E_q = 0.5·conductance C_p·(pressure drop ΔP)², quadratic Q_p = 72 mL/s."
+        ],
+        "hi": [
+          "E_q = 0.5·चालकता C_p·(दाब पतन ΔP)² से द्विघात प्रवाह दर Q_p = 72 mL/s।"
+        ]
+      }
+    },
+    "physics-mechanical-fluids_Q210": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Solving E_q = 0.5·conductance C_p·(pressure drop ΔP)² for pressure drop ΔP gives 3 Pa.",
+        "hi": "E_q = 0.5·चालकता C_p·(दाब पतन ΔP)² से दाब पतन ΔP = 3 Pa।"
+      },
+      "steps": {
+        "en": [
+          "Solving E_q = 0.5·conductance C_p·(pressure drop ΔP)² for pressure drop ΔP gives 3 Pa."
+        ],
+        "hi": [
+          "E_q = 0.5·चालकता C_p·(दाब पतन ΔP)² से दाब पतन ΔP = 3 Pa।"
+        ]
+      }
+    },
+    "physics-mechanical-fluids_Q211": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "From E_q = 0.5·conductance C_p·(pressure drop ΔP)², conductance C_p = 108 mL/(s·Pa).",
+        "hi": "E_q = 0.5·चालकता C_p·(दाब पतन ΔP)² से चालकता C_p = 108 mL/(s·Pa)।"
+      },
+      "steps": {
+        "en": [
+          "From E_q = 0.5·conductance C_p·(pressure drop ΔP)², conductance C_p = 108 mL/(s·Pa)."
+        ],
+        "hi": [
+          "E_q = 0.5·चालकता C_p·(दाब पतन ΔP)² से चालकता C_p = 108 mL/(s·Pa)।"
+        ]
+      }
+    },
+    "physics-mechanical-fluids_Q212": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Since quadratic Q_p ∝ conductance C_p·(pressure drop ΔP)², the factor is (1/2) × 3² = 4.5.",
+        "hi": "गुणक = (1/2) × 3² = 4.5 है।"
+      },
+      "steps": {
+        "en": [
+          "Since quadratic Q_p ∝ conductance C_p·(pressure drop ΔP)², the factor is (1/2) × 3² = 4.5."
+        ],
+        "hi": [
+          "गुणक = (1/2) × 3² = 4.5 है।"
+        ]
+      }
+    },
+    "physics-mechanical-fluids_Q213": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Applying E_q = 0.5·wing area A·(pressure difference ΔP)², quadratic F_L = 76 kN.",
+        "hi": "E_q = 0.5·पंख क्षेत्रफल A·(दाबांतर ΔP)² से द्विघात उत्थापक बल F_L = 76 kN।"
+      },
+      "steps": {
+        "en": [
+          "Applying E_q = 0.5·wing area A·(pressure difference ΔP)², quadratic F_L = 76 kN."
+        ],
+        "hi": [
+          "E_q = 0.5·पंख क्षेत्रफल A·(दाबांतर ΔP)² से द्विघात उत्थापक बल F_L = 76 kN।"
+        ]
+      }
+    },
+    "physics-mechanical-fluids_Q214": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Solving E_q = 0.5·wing area A·(pressure difference ΔP)² for pressure difference ΔP gives 3 kPa.",
+        "hi": "E_q = 0.5·पंख क्षेत्रफल A·(दाबांतर ΔP)² से दाबांतर ΔP = 3 kPa।"
+      },
+      "steps": {
+        "en": [
+          "Solving E_q = 0.5·wing area A·(pressure difference ΔP)² for pressure difference ΔP gives 3 kPa."
+        ],
+        "hi": [
+          "E_q = 0.5·पंख क्षेत्रफल A·(दाबांतर ΔP)² से दाबांतर ΔP = 3 kPa।"
+        ]
+      }
+    },
+    "physics-mechanical-fluids_Q215": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "From E_q = 0.5·wing area A·(pressure difference ΔP)², wing area A = 114 m².",
+        "hi": "E_q = 0.5·पंख क्षेत्रफल A·(दाबांतर ΔP)² से पंख क्षेत्रफल A = 114 m²।"
+      },
+      "steps": {
+        "en": [
+          "From E_q = 0.5·wing area A·(pressure difference ΔP)², wing area A = 114 m²."
+        ],
+        "hi": [
+          "E_q = 0.5·पंख क्षेत्रफल A·(दाबांतर ΔP)² से पंख क्षेत्रफल A = 114 m²।"
+        ]
+      }
+    },
+    "physics-mechanical-fluids_Q216": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Since quadratic F_L ∝ wing area A·(pressure difference ΔP)², the factor is (1/2) × 3² = 4.5.",
+        "hi": "गुणक = (1/2) × 3² = 4.5 है।"
+      },
+      "steps": {
+        "en": [
+          "Since quadratic F_L ∝ wing area A·(pressure difference ΔP)², the factor is (1/2) × 3² = 4.5."
+        ],
+        "hi": [
+          "गुणक = (1/2) × 3² = 4.5 है।"
+        ]
+      }
+    },
+    "physics-mechanical-fluids_Q217": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Applying E_q = 0.5·wall area A·(centroid pressure P_c)², quadratic F_dam = 80 MN.",
+        "hi": "E_q = 0.5·दीवार क्षेत्रफल A·(केंद्रक दाब P_c)² से द्विघात बाँध पर कुल बल F_dam = 80 MN।"
+      },
+      "steps": {
+        "en": [
+          "Applying E_q = 0.5·wall area A·(centroid pressure P_c)², quadratic F_dam = 80 MN."
+        ],
+        "hi": [
+          "E_q = 0.5·दीवार क्षेत्रफल A·(केंद्रक दाब P_c)² से द्विघात बाँध पर कुल बल F_dam = 80 MN।"
+        ]
+      }
+    },
+    "physics-mechanical-fluids_Q218": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Solving E_q = 0.5·wall area A·(centroid pressure P_c)² for centroid pressure P_c gives 3 kPa.",
+        "hi": "E_q = 0.5·दीवार क्षेत्रफल A·(केंद्रक दाब P_c)² से केंद्रक दाब P_c = 3 kPa।"
+      },
+      "steps": {
+        "en": [
+          "Solving E_q = 0.5·wall area A·(centroid pressure P_c)² for centroid pressure P_c gives 3 kPa."
+        ],
+        "hi": [
+          "E_q = 0.5·दीवार क्षेत्रफल A·(केंद्रक दाब P_c)² से केंद्रक दाब P_c = 3 kPa।"
+        ]
+      }
+    },
+    "physics-mechanical-fluids_Q219": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "From E_q = 0.5·wall area A·(centroid pressure P_c)², wall area A = 120 m².",
+        "hi": "E_q = 0.5·दीवार क्षेत्रफल A·(केंद्रक दाब P_c)² से दीवार क्षेत्रफल A = 120 m²।"
+      },
+      "steps": {
+        "en": [
+          "From E_q = 0.5·wall area A·(centroid pressure P_c)², wall area A = 120 m²."
+        ],
+        "hi": [
+          "E_q = 0.5·दीवार क्षेत्रफल A·(केंद्रक दाब P_c)² से दीवार क्षेत्रफल A = 120 m²।"
+        ]
+      }
+    },
+    "physics-mechanical-fluids_Q220": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Since quadratic F_dam ∝ wall area A·(centroid pressure P_c)², the factor is (1/2) × 3² = 4.5.",
+        "hi": "गुणक = (1/2) × 3² = 4.5 है।"
+      },
+      "steps": {
+        "en": [
+          "Since quadratic F_dam ∝ wall area A·(centroid pressure P_c)², the factor is (1/2) × 3² = 4.5."
+        ],
+        "hi": [
+          "गुणक = (1/2) × 3² = 4.5 है।"
+        ]
+      }
+    },
+    "physics-mechanical-fluids_Q221": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Applying E_q = 0.5·air density ρ·(half v²)², quadratic ΔP_st = 84 Pa.",
+        "hi": "E_q = 0.5·वायु घनत्व ρ·(v²/2 पद)² से द्विघात स्थिर दाब ΔP_st = 84 Pa।"
+      },
+      "steps": {
+        "en": [
+          "Applying E_q = 0.5·air density ρ·(half v²)², quadratic ΔP_st = 84 Pa."
+        ],
+        "hi": [
+          "E_q = 0.5·वायु घनत्व ρ·(v²/2 पद)² से द्विघात स्थिर दाब ΔP_st = 84 Pa।"
+        ]
+      }
+    },
+    "physics-mechanical-fluids_Q222": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Solving E_q = 0.5·air density ρ·(half v²)² for half v² gives 3 m²/s².",
+        "hi": "E_q = 0.5·वायु घनत्व ρ·(v²/2 पद)² से v²/2 पद = 3 m²/s²।"
+      },
+      "steps": {
+        "en": [
+          "Solving E_q = 0.5·air density ρ·(half v²)² for half v² gives 3 m²/s²."
+        ],
+        "hi": [
+          "E_q = 0.5·वायु घनत्व ρ·(v²/2 पद)² से v²/2 पद = 3 m²/s²।"
+        ]
+      }
+    },
+    "physics-mechanical-fluids_Q223": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "From E_q = 0.5·air density ρ·(half v²)², air density ρ = 126 kg/m³.",
+        "hi": "E_q = 0.5·वायु घनत्व ρ·(v²/2 पद)² से वायु घनत्व ρ = 126 kg/m³।"
+      },
+      "steps": {
+        "en": [
+          "From E_q = 0.5·air density ρ·(half v²)², air density ρ = 126 kg/m³."
+        ],
+        "hi": [
+          "E_q = 0.5·वायु घनत्व ρ·(v²/2 पद)² से वायु घनत्व ρ = 126 kg/m³।"
+        ]
+      }
+    },
+    "physics-mechanical-fluids_Q224": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Since quadratic ΔP_st ∝ air density ρ·(half v²)², the factor is (1/2) × 3² = 4.5.",
+        "hi": "गुणक = (1/2) × 3² = 4.5 है।"
+      },
+      "steps": {
+        "en": [
+          "Since quadratic ΔP_st ∝ air density ρ·(half v²)², the factor is (1/2) × 3² = 4.5."
+        ],
+        "hi": [
+          "गुणक = (1/2) × 3² = 4.5 है।"
+        ]
+      }
+    },
+    "physics-mechanical-fluids_Q225": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Applying E_q = 0.5·buoyant factor 2Δρg/(9η)·(radius squared r²)², quadratic v_t = 88 cm/s.",
+        "hi": "E_q = 0.5·गुणक 2Δρg/(9η)·(त्रिज्या वर्ग r²)² से द्विघात सीमांत वेग v_t = 88 cm/s।"
+      },
+      "steps": {
+        "en": [
+          "Applying E_q = 0.5·buoyant factor 2Δρg/(9η)·(radius squared r²)², quadratic v_t = 88 cm/s."
+        ],
+        "hi": [
+          "E_q = 0.5·गुणक 2Δρg/(9η)·(त्रिज्या वर्ग r²)² से द्विघात सीमांत वेग v_t = 88 cm/s।"
+        ]
+      }
+    },
+    "physics-mechanical-fluids_Q226": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Free surface forms a paraboloid y(r) = ω²r²/(2g). Height difference Δh = ω²R²/(2g) = (20²×0.25)/20 = 5 m.",
+        "hi": "मुक्त पृष्ठ परवलयज y(r) = ω²r²/(2g) बनाता है। ऊँचाई अंतर Δh = ω²R²/(2g) = 5 m।"
+      },
+      "steps": {
+        "en": [
+          "Use rotating-frame potential: gh − ½ω²r² = const.",
+          "Δh = ω²R²/(2g) = 5 m."
+        ],
+        "hi": [
+          "घूर्णी फ्रेम में gh − ½ω²r² = नियत का उपयोग करें।",
+          "Δh = 5 m।"
+        ]
+      }
+    },
+    "physics-mechanical-fluids_Q227": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Horizontal pressure gradient ∂P/∂x = −ρa gives ΔP = ρaL = ρgh ⇒ h = aL/g = 4×2/10 = 4/5 m.",
+        "hi": "क्षैतिज दाब प्रवणता से ρaL = ρgh ⇒ h = aL/g = 4/5 m।"
+      },
+      "steps": {
+        "en": [
+          "Equate horizontal pseudo-force pressure ρaL to ρgh.",
+          "h = aL/g = 4/5 m."
+        ],
+        "hi": [
+          "क्षैतिज दाब अंतर ρaL को ρgh के बराबर करें।",
+          "h = 4/5 m।"
+        ]
+      }
+    },
+    "physics-mechanical-fluids_Q228": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "From E_q = 0.5·buoyant factor 2Δρg/(9η)·(radius squared r²)², buoyant factor 2Δρg/(9η) = 132 m⁻¹s⁻¹.",
+        "hi": "E_q = 0.5·गुणक 2Δρg/(9η)·(त्रिज्या वर्ग r²)² से गुणक 2Δρg/(9η) = 132 m⁻¹s⁻¹।"
+      },
+      "steps": {
+        "en": [
+          "From E_q = 0.5·buoyant factor 2Δρg/(9η)·(radius squared r²)², buoyant factor 2Δρg/(9η) = 132 m⁻¹s⁻¹."
+        ],
+        "hi": [
+          "E_q = 0.5·गुणक 2Δρg/(9η)·(त्रिज्या वर्ग r²)² से गुणक 2Δρg/(9η) = 132 m⁻¹s⁻¹।"
+        ]
+      }
+    },
+    "physics-mechanical-fluids_Q229": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Applying E_q = 0.5·surface tension T·(area reduction ΔA)², quadratic ΔU_c = 92 μJ.",
+        "hi": "E_q = 0.5·पृष्ठ तनाव T·(क्षेत्रफल कमी ΔA)² से द्विघात मुक्त ऊर्जा ΔU_c = 92 μJ।"
+      },
+      "steps": {
+        "en": [
+          "Applying E_q = 0.5·surface tension T·(area reduction ΔA)², quadratic ΔU_c = 92 μJ."
+        ],
+        "hi": [
+          "E_q = 0.5·पृष्ठ तनाव T·(क्षेत्रफल कमी ΔA)² से द्विघात मुक्त ऊर्जा ΔU_c = 92 μJ।"
+        ]
+      }
+    },
+    "physics-mechanical-fluids_Q230": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "From E_q = 0.5·surface tension T·(area reduction ΔA)², surface tension T = 138 N/m.",
+        "hi": "E_q = 0.5·पृष्ठ तनाव T·(क्षेत्रफल कमी ΔA)² से पृष्ठ तनाव T = 138 N/m।"
+      },
+      "steps": {
+        "en": [
+          "From E_q = 0.5·surface tension T·(area reduction ΔA)², surface tension T = 138 N/m."
+        ],
+        "hi": [
+          "E_q = 0.5·पृष्ठ तनाव T·(क्षेत्रफल कमी ΔA)² से पृष्ठ तनाव T = 138 N/m।"
+        ]
+      }
+    },
+    "physics-mechanical-fluids_Q231": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Since quadratic ΔU_c ∝ surface tension T·(area reduction ΔA)², the factor is (1/2) × 3² = 4.5.",
+        "hi": "गुणक = (1/2) × 3² = 4.5 है।"
+      },
+      "steps": {
+        "en": [
+          "Since quadratic ΔU_c ∝ surface tension T·(area reduction ΔA)², the factor is (1/2) × 3² = 4.5."
+        ],
+        "hi": [
+          "गुणक = (1/2) × 3² = 4.5 है।"
+        ]
+      }
+    },
+    "physics-mechanical-fluids_Q232": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Applying E_q = 0.5·column h_2·(density ratio ρ₂/ρ₁)², quadratic h_1 = 96 cm.",
+        "hi": "E_q = 0.5·स्तंभ h_2·(घनत्व अनुपात ρ₂/ρ₁)² से द्विघात स्तंभ ऊँचाई h_1 = 96 cm।"
+      },
+      "steps": {
+        "en": [
+          "Applying E_q = 0.5·column h_2·(density ratio ρ₂/ρ₁)², quadratic h_1 = 96 cm."
+        ],
+        "hi": [
+          "E_q = 0.5·स्तंभ h_2·(घनत्व अनुपात ρ₂/ρ₁)² से द्विघात स्तंभ ऊँचाई h_1 = 96 cm।"
+        ]
+      }
+    },
+    "physics-mechanical-fluids_Q233": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "From E_q = 0.5·column h_2·(density ratio ρ₂/ρ₁)², column h_2 = 144 cm.",
+        "hi": "E_q = 0.5·स्तंभ h_2·(घनत्व अनुपात ρ₂/ρ₁)² से स्तंभ h_2 = 144 cm।"
+      },
+      "steps": {
+        "en": [
+          "From E_q = 0.5·column h_2·(density ratio ρ₂/ρ₁)², column h_2 = 144 cm."
+        ],
+        "hi": [
+          "E_q = 0.5·स्तंभ h_2·(घनत्व अनुपात ρ₂/ρ₁)² से स्तंभ h_2 = 144 cm।"
+        ]
+      }
+    },
+    "physics-mechanical-fluids_Q234": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Since quadratic h_1 ∝ column h_2·(density ratio ρ₂/ρ₁)², the factor is (1/2) × 3² = 4.5.",
+        "hi": "गुणक = (1/2) × 3² = 4.5 है।"
+      },
+      "steps": {
+        "en": [
+          "Since quadratic h_1 ∝ column h_2·(density ratio ρ₂/ρ₁)², the factor is (1/2) × 3² = 4.5."
+        ],
+        "hi": [
+          "गुणक = (1/2) × 3² = 4.5 है।"
+        ]
+      }
+    },
+    "physics-mechanical-fluids_Q235": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Applying E_q = 0.5·head factor √(2g)·(root head √h)², quadratic v_s = 100 m/s.",
+        "hi": "E_q = 0.5·शीर्ष गुणक √(2g)·(√h पद)² से द्विघात साइफन चाल v_s = 100 m/s।"
+      },
+      "steps": {
+        "en": [
+          "Applying E_q = 0.5·head factor √(2g)·(root head √h)², quadratic v_s = 100 m/s."
+        ],
+        "hi": [
+          "E_q = 0.5·शीर्ष गुणक √(2g)·(√h पद)² से द्विघात साइफन चाल v_s = 100 m/s।"
+        ]
+      }
+    },
+    "physics-mechanical-fluids_Q236": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Solving E_q = 0.5·head factor √(2g)·(root head √h)² for root head √h gives 3 m⁰·⁵.",
+        "hi": "E_q = 0.5·शीर्ष गुणक √(2g)·(√h पद)² से √h पद = 3 m⁰·⁵।"
+      },
+      "steps": {
+        "en": [
+          "Solving E_q = 0.5·head factor √(2g)·(root head √h)² for root head √h gives 3 m⁰·⁵."
+        ],
+        "hi": [
+          "E_q = 0.5·शीर्ष गुणक √(2g)·(√h पद)² से √h पद = 3 m⁰·⁵।"
+        ]
+      }
+    },
+    "physics-mechanical-fluids_Q237": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "From E_q = 0.5·head factor √(2g)·(root head √h)², head factor √(2g) = 150 m⁰·⁵/s.",
+        "hi": "E_q = 0.5·शीर्ष गुणक √(2g)·(√h पद)² से शीर्ष गुणक √(2g) = 150 m⁰·⁵/s।"
+      },
+      "steps": {
+        "en": [
+          "From E_q = 0.5·head factor √(2g)·(root head √h)², head factor √(2g) = 150 m⁰·⁵/s."
+        ],
+        "hi": [
+          "E_q = 0.5·शीर्ष गुणक √(2g)·(√h पद)² से शीर्ष गुणक √(2g) = 150 m⁰·⁵/s।"
+        ]
+      }
+    },
+    "physics-mechanical-fluids_Q238": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Since quadratic v_s ∝ head factor √(2g)·(root head √h)², the factor is (1/2) × 3² = 4.5.",
+        "hi": "गुणक = (1/2) × 3² = 4.5 है।"
+      },
+      "steps": {
+        "en": [
+          "Since quadratic v_s ∝ head factor √(2g)·(root head √h)², the factor is (1/2) × 3² = 4.5."
+        ],
+        "hi": [
+          "गुणक = (1/2) × 3² = 4.5 है।"
+        ]
+      }
+    },
+    "physics-mechanical-fluids_Q239": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "By ΔP = ½ρ·v_air², High-speed air jet across nozzle top reduces pressure and draws liquid up governs atomizer spray pressure drop.",
+        "hi": "ΔP = ½ρ·v_air² के अनुसार नोजल के ऊपर तेज वायु प्रवाह दाब कम कर द्रव को ऊपर खींचता है लागू होता है।"
+      },
+      "steps": {
+        "en": [
+          "By ΔP = ½ρ·v_air², High-speed air jet across nozzle top reduces pressure and draws liquid up governs atomizer spray pressure drop."
+        ],
+        "hi": [
+          "ΔP = ½ρ·v_air² के अनुसार नोजल के ऊपर तेज वायु प्रवाह दाब कम कर द्रव को ऊपर खींचता है लागू होता है।"
+        ]
+      }
+    },
+    "physics-mechanical-fluids_Q240": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "From R = P_g/column depth gh, column depth gh = 6 m²/s².",
+        "hi": "R = गेज दाब P_g/स्तंभ गहराई gh से स्तंभ गहराई gh = 6 m²/s²।"
+      },
+      "steps": {
+        "en": [
+          "From R = P_g/column depth gh, column depth gh = 6 m²/s²."
+        ],
+        "hi": [
+          "R = गेज दाब P_g/स्तंभ गहराई gh से स्तंभ गहराई gh = 6 m²/s²।"
+        ]
+      }
+    },
+    "physics-mechanical-fluids_Q241": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "From R = P_g/column depth gh, P_g = 24 kPa.",
+        "hi": "R = गेज दाब P_g/स्तंभ गहराई gh से गेज दाब P_g = 24 kPa।"
+      },
+      "steps": {
+        "en": [
+          "From R = P_g/column depth gh, P_g = 24 kPa."
+        ],
+        "hi": [
+          "R = गेज दाब P_g/स्तंभ गहराई gh से गेज दाब P_g = 24 kPa।"
+        ]
+      }
+    },
+    "physics-mechanical-fluids_Q242": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Since specific fluid density ρ ∝ P_g/column depth gh, new ratio = 1.5 / 0.75 = 2.0 (doubles).",
+        "hi": "नया अनुपात = 1.5 / 0.75 = 2.0 (दोगुना)।"
+      },
+      "steps": {
+        "en": [
+          "Since specific fluid density ρ ∝ P_g/column depth gh, new ratio = 1.5 / 0.75 = 2.0 (doubles)."
+        ],
+        "hi": [
+          "नया अनुपात = 1.5 / 0.75 = 2.0 (दोगुना)।"
+        ]
+      }
+    },
+    "physics-mechanical-fluids_Q243": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "From ΔP = ½ρ·v_air², suction pressure ΔP scales as Doubles with half air density ½ρ.",
+        "hi": "ΔP = ½ρ·v_air² से चूषण दाब ΔP दुगुना होता है।"
+      },
+      "steps": {
+        "en": [
+          "From ΔP = ½ρ·v_air², suction pressure ΔP scales as Doubles with half air density ½ρ."
+        ],
+        "hi": [
+          "ΔP = ½ρ·v_air² से चूषण दाब ΔP दुगुना होता है।"
+        ]
+      }
+    },
+    "physics-mechanical-fluids_Q244": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "From R = F_2/area ratio A₂/A₁, area ratio A₂/A₁ = 6 .",
+        "hi": "R = आउटपुट बल F_2/क्षेत्रफल अनुपात A₂/A₁ से क्षेत्रफल अनुपात A₂/A₁ = 6 ।"
+      },
+      "steps": {
+        "en": [
+          "From R = F_2/area ratio A₂/A₁, area ratio A₂/A₁ = 6 ."
+        ],
+        "hi": [
+          "R = आउटपुट बल F_2/क्षेत्रफल अनुपात A₂/A₁ से क्षेत्रफल अनुपात A₂/A₁ = 6 ।"
+        ]
+      }
+    },
+    "physics-mechanical-fluids_Q245": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "From R = F_2/area ratio A₂/A₁, F_2 = 48 N.",
+        "hi": "R = आउटपुट बल F_2/क्षेत्रफल अनुपात A₂/A₁ से आउटपुट बल F_2 = 48 N।"
+      },
+      "steps": {
+        "en": [
+          "From R = F_2/area ratio A₂/A₁, F_2 = 48 N."
+        ],
+        "hi": [
+          "R = आउटपुट बल F_2/क्षेत्रफल अनुपात A₂/A₁ से आउटपुट बल F_2 = 48 N।"
+        ]
+      }
+    },
+    "physics-mechanical-fluids_Q246": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Since specific input force F_1 ∝ F_2/area ratio A₂/A₁, new ratio = 1.5 / 0.75 = 2.0 (doubles).",
+        "hi": "नया अनुपात = 1.5 / 0.75 = 2.0 (दोगुना)।"
+      },
+      "steps": {
+        "en": [
+          "Since specific input force F_1 ∝ F_2/area ratio A₂/A₁, new ratio = 1.5 / 0.75 = 2.0 (doubles)."
+        ],
+        "hi": [
+          "नया अनुपात = 1.5 / 0.75 = 2.0 (दोगुना)।"
+        ]
+      }
+    },
+    "physics-mechanical-fluids_Q247": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Applying F_M = ρv·ΓL for Magnus spinning ball force gives lateral Magnus force F_M = 1.2 N.",
+        "hi": "मैग्नस घूर्णनशील गेंद बल में F_M = ρv·ΓL से पार्श्व मैग्नस बल F_M = 1.2 N।"
+      },
+      "steps": {
+        "en": [
+          "Applying F_M = ρv·ΓL for Magnus spinning ball force gives lateral Magnus force F_M = 1.2 N."
+        ],
+        "hi": [
+          "मैग्नस घूर्णनशील गेंद बल में F_M = ρv·ΓL से पार्श्व मैग्नस बल F_M = 1.2 N।"
+        ]
+      }
+    },
+    "physics-mechanical-fluids_Q248": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "From R = F_B/gravity g, gravity g = 6 m/s².",
+        "hi": "R = उत्प्लावन बल F_B/गुरुत्वीय त्वरण g से गुरुत्वीय त्वरण g = 6 m/s²।"
+      },
+      "steps": {
+        "en": [
+          "From R = F_B/gravity g, gravity g = 6 m/s²."
+        ],
+        "hi": [
+          "R = उत्प्लावन बल F_B/गुरुत्वीय त्वरण g से गुरुत्वीय त्वरण g = 6 m/s²।"
+        ]
+      }
+    },
+    "physics-mechanical-fluids_Q249": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "From R = F_B/gravity g, F_B = 72 N.",
+        "hi": "R = उत्प्लावन बल F_B/गुरुत्वीय त्वरण g से उत्प्लावन बल F_B = 72 N।"
+      },
+      "steps": {
+        "en": [
+          "From R = F_B/gravity g, F_B = 72 N."
+        ],
+        "hi": [
+          "R = उत्प्लावन बल F_B/गुरुत्वीय त्वरण g से उत्प्लावन बल F_B = 72 N।"
+        ]
+      }
+    },
+    "physics-mechanical-fluids_Q250": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Since specific displaced mass m_d ∝ F_B/gravity g, new ratio = 1.5 / 0.75 = 2.0 (doubles).",
+        "hi": "नया अनुपात = 1.5 / 0.75 = 2.0 (दोगुना)।"
+      },
+      "steps": {
+        "en": [
+          "Since specific displaced mass m_d ∝ F_B/gravity g, new ratio = 1.5 / 0.75 = 2.0 (doubles)."
+        ],
+        "hi": [
+          "नया अनुपात = 1.5 / 0.75 = 2.0 (दोगुना)।"
+        ]
+      }
+    },
+    "physics-mechanical-fluids_Q251": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Inverting F_M = ρv·ΓL in Magnus spinning ball force yields circulation-density ρv = 36 kg/(m²·s).",
+        "hi": "मैग्नस घूर्णनशील गेंद बल में F_M = ρv·ΓL से परिसंचरण-घनत्व ρv = 36 kg/(m²·s)।"
+      },
+      "steps": {
+        "en": [
+          "Inverting F_M = ρv·ΓL in Magnus spinning ball force yields circulation-density ρv = 36 kg/(m²·s)."
+        ],
+        "hi": [
+          "मैग्नस घूर्णनशील गेंद बल में F_M = ρv·ΓL से परिसंचरण-घनत्व ρv = 36 kg/(m²·s)।"
+        ]
+      }
+    },
+    "physics-mechanical-fluids_Q252": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "From R = Q/flow speed v, flow speed v = 6 m/s.",
+        "hi": "R = आयतन प्रवाह दर Q/प्रवाह चाल v से प्रवाह चाल v = 6 m/s।"
+      },
+      "steps": {
+        "en": [
+          "From R = Q/flow speed v, flow speed v = 6 m/s."
+        ],
+        "hi": [
+          "R = आयतन प्रवाह दर Q/प्रवाह चाल v से प्रवाह चाल v = 6 m/s।"
+        ]
+      }
+    },
+    "physics-mechanical-fluids_Q253": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "From R = Q/flow speed v, Q = 96 L/s.",
+        "hi": "R = आयतन प्रवाह दर Q/प्रवाह चाल v से आयतन प्रवाह दर Q = 96 L/s।"
+      },
+      "steps": {
+        "en": [
+          "From R = Q/flow speed v, Q = 96 L/s."
+        ],
+        "hi": [
+          "R = आयतन प्रवाह दर Q/प्रवाह चाल v से आयतन प्रवाह दर Q = 96 L/s।"
+        ]
+      }
+    },
+    "physics-mechanical-fluids_Q254": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Since specific pipe area A ∝ Q/flow speed v, new ratio = 1.5 / 0.75 = 2.0 (doubles).",
+        "hi": "नया अनुपात = 1.5 / 0.75 = 2.0 (दोगुना)।"
+      },
+      "steps": {
+        "en": [
+          "Since specific pipe area A ∝ Q/flow speed v, new ratio = 1.5 / 0.75 = 2.0 (doubles)."
+        ],
+        "hi": [
+          "नया अनुपात = 1.5 / 0.75 = 2.0 (दोगुना)।"
+        ]
+      }
+    },
+    "physics-mechanical-fluids_Q255": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Solving F_M = ρv·ΓL for circulation·length ΓL in Magnus spinning ball force gives 0.062 m³/s.",
+        "hi": "मैग्नस घूर्णनशील गेंद बल में F_M = ρv·ΓL से परिसंचरण·लंबाई ΓL = 0.062 m³/s।"
+      },
+      "steps": {
+        "en": [
+          "Solving F_M = ρv·ΓL for circulation·length ΓL in Magnus spinning ball force gives 0.062 m³/s."
+        ],
+        "hi": [
+          "मैग्नस घूर्णनशील गेंद बल में F_M = ρv·ΓL से परिसंचरण·लंबाई ΓL = 0.062 m³/s।"
+        ]
+      }
+    },
+    "physics-mechanical-fluids_Q256": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "From R = P_dyn/speed squared v², speed squared v² = 6 m²/s².",
+        "hi": "R = गतिक दाब P_dyn/चाल वर्ग v² से चाल वर्ग v² = 6 m²/s²।"
+      },
+      "steps": {
+        "en": [
+          "From R = P_dyn/speed squared v², speed squared v² = 6 m²/s²."
+        ],
+        "hi": [
+          "R = गतिक दाब P_dyn/चाल वर्ग v² से चाल वर्ग v² = 6 m²/s²।"
+        ]
+      }
+    },
+    "physics-mechanical-fluids_Q257": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "From R = P_dyn/speed squared v², P_dyn = 120 Pa.",
+        "hi": "R = गतिक दाब P_dyn/चाल वर्ग v² से गतिक दाब P_dyn = 120 Pa।"
+      },
+      "steps": {
+        "en": [
+          "From R = P_dyn/speed squared v², P_dyn = 120 Pa."
+        ],
+        "hi": [
+          "R = गतिक दाब P_dyn/चाल वर्ग v² से गतिक दाब P_dyn = 120 Pa।"
+        ]
+      }
+    },
+    "physics-mechanical-fluids_Q258": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Since specific density ρ/2 ∝ P_dyn/speed squared v², new ratio = 1.5 / 0.75 = 2.0 (doubles).",
+        "hi": "नया अनुपात = 1.5 / 0.75 = 2.0 (दोगुना)।"
+      },
+      "steps": {
+        "en": [
+          "Since specific density ρ/2 ∝ P_dyn/speed squared v², new ratio = 1.5 / 0.75 = 2.0 (doubles)."
+        ],
+        "hi": [
+          "नया अनुपात = 1.5 / 0.75 = 2.0 (दोगुना)।"
+        ]
+      }
+    },
+    "physics-mechanical-fluids_Q259": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "By F_M = ρv·ΓL, Spin creates asymmetric boundary airspeeds and lateral pressure gradient governs Magnus spinning ball force.",
+        "hi": "F_M = ρv·ΓL के अनुसार घूर्णन से असममित वायु वेग व पार्श्व दाब प्रवणता उत्पन्न होती है लागू होता है।"
+      },
+      "steps": {
+        "en": [
+          "By F_M = ρv·ΓL, Spin creates asymmetric boundary airspeeds and lateral pressure gradient governs Magnus spinning ball force."
+        ],
+        "hi": [
+          "F_M = ρv·ΓL के अनुसार घूर्णन से असममित वायु वेग व पार्श्व दाब प्रवणता उत्पन्न होती है लागू होता है।"
+        ]
+      }
+    },
+    "physics-mechanical-fluids_Q260": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "From R = F_jet/efflux speed v, efflux speed v = 6 m/s.",
+        "hi": "R = जेट प्रणोद F_jet/बहिःस्राव चाल v से बहिःस्राव चाल v = 6 m/s।"
+      },
+      "steps": {
+        "en": [
+          "From R = F_jet/efflux speed v, efflux speed v = 6 m/s."
+        ],
+        "hi": [
+          "R = जेट प्रणोद F_jet/बहिःस्राव चाल v से बहिःस्राव चाल v = 6 m/s।"
+        ]
+      }
+    },
+    "physics-mechanical-fluids_Q261": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "From R = F_jet/efflux speed v, F_jet = 144 N.",
+        "hi": "R = जेट प्रणोद F_jet/बहिःस्राव चाल v से जेट प्रणोद F_jet = 144 N।"
+      },
+      "steps": {
+        "en": [
+          "From R = F_jet/efflux speed v, F_jet = 144 N."
+        ],
+        "hi": [
+          "R = जेट प्रणोद F_jet/बहिःस्राव चाल v से जेट प्रणोद F_jet = 144 N।"
+        ]
+      }
+    },
+    "physics-mechanical-fluids_Q262": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Since specific mass flow rate dm/dt ∝ F_jet/efflux speed v, new ratio = 1.5 / 0.75 = 2.0 (doubles).",
+        "hi": "नया अनुपात = 1.5 / 0.75 = 2.0 (दोगुना)।"
+      },
+      "steps": {
+        "en": [
+          "Since specific mass flow rate dm/dt ∝ F_jet/efflux speed v, new ratio = 1.5 / 0.75 = 2.0 (doubles)."
+        ],
+        "hi": [
+          "नया अनुपात = 1.5 / 0.75 = 2.0 (दोगुना)।"
+        ]
+      }
+    },
+    "physics-mechanical-fluids_Q263": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "From F_M = ρv·ΓL, lateral Magnus force F_M scales as Doubles with circulation-density ρv.",
+        "hi": "F_M = ρv·ΓL से पार्श्व मैग्नस बल F_M दुगुना होता है।"
+      },
+      "steps": {
+        "en": [
+          "From F_M = ρv·ΓL, lateral Magnus force F_M scales as Doubles with circulation-density ρv."
+        ],
+        "hi": [
+          "F_M = ρv·ΓL से पार्श्व मैग्नस बल F_M दुगुना होता है।"
+        ]
+      }
+    },
+    "physics-mechanical-fluids_Q264": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "From R = F_v/area × velocity gradient, area × velocity gradient = 6 m²/s.",
+        "hi": "R = श्यान बल F_v/क्षेत्रफल × वेग प्रवणता से क्षेत्रफल × वेग प्रवणता = 6 m²/s।"
+      },
+      "steps": {
+        "en": [
+          "From R = F_v/area × velocity gradient, area × velocity gradient = 6 m²/s."
+        ],
+        "hi": [
+          "R = श्यान बल F_v/क्षेत्रफल × वेग प्रवणता से क्षेत्रफल × वेग प्रवणता = 6 m²/s।"
+        ]
+      }
+    },
+    "physics-mechanical-fluids_Q265": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "From R = F_v/area × velocity gradient, F_v = 168 mN.",
+        "hi": "R = श्यान बल F_v/क्षेत्रफल × वेग प्रवणता से श्यान बल F_v = 168 mN।"
+      },
+      "steps": {
+        "en": [
+          "From R = F_v/area × velocity gradient, F_v = 168 mN."
+        ],
+        "hi": [
+          "R = श्यान बल F_v/क्षेत्रफल × वेग प्रवणता से श्यान बल F_v = 168 mN।"
+        ]
+      }
+    },
+    "physics-mechanical-fluids_Q266": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Since specific viscosity η ∝ F_v/area × velocity gradient, new ratio = 1.5 / 0.75 = 2.0 (doubles).",
+        "hi": "नया अनुपात = 1.5 / 0.75 = 2.0 (दोगुना)।"
+      },
+      "steps": {
+        "en": [
+          "Since specific viscosity η ∝ F_v/area × velocity gradient, new ratio = 1.5 / 0.75 = 2.0 (doubles)."
+        ],
+        "hi": [
+          "नया अनुपात = 1.5 / 0.75 = 2.0 (दोगुना)।"
+        ]
+      }
+    },
+    "physics-mechanical-fluids_Q267": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Applying F_total = P_c·A for submerged gate hydrostatic torque gives total hydrostatic force F_total = 100 kN.",
+        "hi": "डूबे कपाट पर द्रवस्थैतिक बल में F_total = P_c·A से कुल द्रवस्थैतिक बल = 100 kN।"
+      },
+      "steps": {
+        "en": [
+          "Applying F_total = P_c·A for submerged gate hydrostatic torque gives total hydrostatic force F_total = 100 kN."
+        ],
+        "hi": [
+          "डूबे कपाट पर द्रवस्थैतिक बल में F_total = P_c·A से कुल द्रवस्थैतिक बल = 100 kN।"
+        ]
+      }
+    },
+    "physics-mechanical-fluids_Q268": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "From R = F_d/sphere speed v, sphere speed v = 6 m/s.",
+        "hi": "R = श्यान कर्षण F_d/गोले की चाल v से गोले की चाल v = 6 m/s।"
+      },
+      "steps": {
+        "en": [
+          "From R = F_d/sphere speed v, sphere speed v = 6 m/s."
+        ],
+        "hi": [
+          "R = श्यान कर्षण F_d/गोले की चाल v से गोले की चाल v = 6 m/s।"
+        ]
+      }
+    },
+    "physics-mechanical-fluids_Q269": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "From R = F_d/sphere speed v, F_d = 192 mN.",
+        "hi": "R = श्यान कर्षण F_d/गोले की चाल v से श्यान कर्षण F_d = 192 mN।"
+      },
+      "steps": {
+        "en": [
+          "From R = F_d/sphere speed v, F_d = 192 mN."
+        ],
+        "hi": [
+          "R = श्यान कर्षण F_d/गोले की चाल v से श्यान कर्षण F_d = 192 mN।"
+        ]
+      }
+    },
+    "physics-mechanical-fluids_Q270": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Since specific factor 6πηr ∝ F_d/sphere speed v, new ratio = 1.5 / 0.75 = 2.0 (doubles).",
+        "hi": "नया अनुपात = 1.5 / 0.75 = 2.0 (दोगुना)।"
+      },
+      "steps": {
+        "en": [
+          "Since specific factor 6πηr ∝ F_d/sphere speed v, new ratio = 1.5 / 0.75 = 2.0 (doubles)."
+        ],
+        "hi": [
+          "नया अनुपात = 1.5 / 0.75 = 2.0 (दोगुना)।"
+        ]
+      }
+    },
+    "physics-mechanical-fluids_Q271": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Inverting F_total = P_c·A in submerged gate hydrostatic torque yields centroid pressure P_c = 37.5 kPa.",
+        "hi": "डूबे कपाट पर द्रवस्थैतिक बल में F_total = P_c·A से केंद्रक दाब P_c = 37.5 kPa।"
+      },
+      "steps": {
+        "en": [
+          "Inverting F_total = P_c·A in submerged gate hydrostatic torque yields centroid pressure P_c = 37.5 kPa."
+        ],
+        "hi": [
+          "डूबे कपाट पर द्रवस्थैतिक बल में F_total = P_c·A से केंद्रक दाब P_c = 37.5 kPa।"
+        ]
+      }
+    },
+    "physics-mechanical-fluids_Q272": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "From R = F_s/contact length 2L, contact length 2L = 6 m.",
+        "hi": "R = पृष्ठ तनाव बल F_s/संपर्क लंबाई 2L से संपर्क लंबाई 2L = 6 m।"
+      },
+      "steps": {
+        "en": [
+          "From R = F_s/contact length 2L, contact length 2L = 6 m."
+        ],
+        "hi": [
+          "R = पृष्ठ तनाव बल F_s/संपर्क लंबाई 2L से संपर्क लंबाई 2L = 6 m।"
+        ]
+      }
+    },
+    "physics-mechanical-fluids_Q273": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "From R = F_s/contact length 2L, F_s = 216 mN.",
+        "hi": "R = पृष्ठ तनाव बल F_s/संपर्क लंबाई 2L से पृष्ठ तनाव बल F_s = 216 mN।"
+      },
+      "steps": {
+        "en": [
+          "From R = F_s/contact length 2L, F_s = 216 mN."
+        ],
+        "hi": [
+          "R = पृष्ठ तनाव बल F_s/संपर्क लंबाई 2L से पृष्ठ तनाव बल F_s = 216 mN।"
+        ]
+      }
+    },
+    "physics-mechanical-fluids_Q274": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Since specific surface tension T ∝ F_s/contact length 2L, new ratio = 1.5 / 0.75 = 2.0 (doubles).",
+        "hi": "नया अनुपात = 1.5 / 0.75 = 2.0 (दोगुना)।"
+      },
+      "steps": {
+        "en": [
+          "Since specific surface tension T ∝ F_s/contact length 2L, new ratio = 1.5 / 0.75 = 2.0 (doubles)."
+        ],
+        "hi": [
+          "नया अनुपात = 1.5 / 0.75 = 2.0 (दोगुना)।"
+        ]
+      }
+    },
+    "physics-mechanical-fluids_Q275": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Solving F_total = P_c·A for submerged gate area A in submerged gate hydrostatic torque gives 5 m².",
+        "hi": "डूबे कपाट पर द्रवस्थैतिक बल में F_total = P_c·A से डूबा कपाट क्षेत्रफल A = 5 m²।"
+      },
+      "steps": {
+        "en": [
+          "Solving F_total = P_c·A for submerged gate area A in submerged gate hydrostatic torque gives 5 m²."
+        ],
+        "hi": [
+          "डूबे कपाट पर द्रवस्थैतिक बल में F_total = P_c·A से डूबा कपाट क्षेत्रफल A = 5 m²।"
+        ]
+      }
+    },
+    "physics-mechanical-fluids_Q276": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "From R = W_s/area increase ΔA, area increase ΔA = 6 cm².",
+        "hi": "R = पृष्ठीय कार्य W_s/क्षेत्रफल वृद्धि ΔA से क्षेत्रफल वृद्धि ΔA = 6 cm²।"
+      },
+      "steps": {
+        "en": [
+          "From R = W_s/area increase ΔA, area increase ΔA = 6 cm²."
+        ],
+        "hi": [
+          "R = पृष्ठीय कार्य W_s/क्षेत्रफल वृद्धि ΔA से क्षेत्रफल वृद्धि ΔA = 6 cm²।"
+        ]
+      }
+    },
+    "physics-mechanical-fluids_Q277": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "From R = W_s/area increase ΔA, W_s = 240 mJ.",
+        "hi": "R = पृष्ठीय कार्य W_s/क्षेत्रफल वृद्धि ΔA से पृष्ठीय कार्य W_s = 240 mJ।"
+      },
+      "steps": {
+        "en": [
+          "From R = W_s/area increase ΔA, W_s = 240 mJ."
+        ],
+        "hi": [
+          "R = पृष्ठीय कार्य W_s/क्षेत्रफल वृद्धि ΔA से पृष्ठीय कार्य W_s = 240 mJ।"
+        ]
+      }
+    },
+    "physics-mechanical-fluids_Q278": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "By F_total = P_c·A, Center of pressure lies below centroid because pressure grows with depth governs submerged gate hydrostatic torque.",
+        "hi": "F_total = P_c·A के अनुसार गहराई संग दाब बढ़ने से दाब केंद्र, केंद्रक के नीचे होता है लागू होता है।"
+      },
+      "steps": {
+        "en": [
+          "By F_total = P_c·A, Center of pressure lies below centroid because pressure grows with depth governs submerged gate hydrostatic torque."
+        ],
+        "hi": [
+          "F_total = P_c·A के अनुसार गहराई संग दाब बढ़ने से दाब केंद्र, केंद्रक के नीचे होता है लागू होता है।"
+        ]
+      }
+    },
+    "physics-mechanical-fluids_Q279": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "From R = ΔP_s/inverse radius 1/r, inverse radius 1/r = 6 m⁻¹.",
+        "hi": "R = अतिरिक्त दाब ΔP_s/व्युत्क्रम त्रिज्या 1/r से व्युत्क्रम त्रिज्या 1/r = 6 m⁻¹।"
+      },
+      "steps": {
+        "en": [
+          "From R = ΔP_s/inverse radius 1/r, inverse radius 1/r = 6 m⁻¹."
+        ],
+        "hi": [
+          "R = अतिरिक्त दाब ΔP_s/व्युत्क्रम त्रिज्या 1/r से व्युत्क्रम त्रिज्या 1/r = 6 m⁻¹।"
+        ]
+      }
+    },
+    "physics-mechanical-fluids_Q280": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "From R = ΔP_s/inverse radius 1/r, ΔP_s = 264 Pa.",
+        "hi": "R = अतिरिक्त दाब ΔP_s/व्युत्क्रम त्रिज्या 1/r से अतिरिक्त दाब ΔP_s = 264 Pa।"
+      },
+      "steps": {
+        "en": [
+          "From R = ΔP_s/inverse radius 1/r, ΔP_s = 264 Pa."
+        ],
+        "hi": [
+          "R = अतिरिक्त दाब ΔP_s/व्युत्क्रम त्रिज्या 1/r से अतिरिक्त दाब ΔP_s = 264 Pa।"
+        ]
+      }
+    },
+    "physics-mechanical-fluids_Q281": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Since specific tension 4T ∝ ΔP_s/inverse radius 1/r, new ratio = 1.5 / 0.75 = 2.0 (doubles).",
+        "hi": "नया अनुपात = 1.5 / 0.75 = 2.0 (दोगुना)।"
+      },
+      "steps": {
+        "en": [
+          "Since specific tension 4T ∝ ΔP_s/inverse radius 1/r, new ratio = 1.5 / 0.75 = 2.0 (doubles)."
+        ],
+        "hi": [
+          "नया अनुपात = 1.5 / 0.75 = 2.0 (दोगुना)।"
+        ]
+      }
+    },
+    "physics-mechanical-fluids_Q282": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "From F_total = P_c·A, total hydrostatic force F_total scales as Doubles with centroid pressure P_c.",
+        "hi": "F_total = P_c·A से कुल द्रवस्थैतिक बल दुगुना होता है।"
+      },
+      "steps": {
+        "en": [
+          "From F_total = P_c·A, total hydrostatic force F_total scales as Doubles with centroid pressure P_c."
+        ],
+        "hi": [
+          "F_total = P_c·A से कुल द्रवस्थैतिक बल दुगुना होता है।"
+        ]
+      }
+    },
+    "physics-mechanical-fluids_Q283": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "From R = F_cap/T cosθ component, T cosθ component = 6 N/m.",
+        "hi": "R = केशिका बल F_cap/T cosθ घटक से T cosθ घटक = 6 N/m।"
+      },
+      "steps": {
+        "en": [
+          "From R = F_cap/T cosθ component, T cosθ component = 6 N/m."
+        ],
+        "hi": [
+          "R = केशिका बल F_cap/T cosθ घटक से T cosθ घटक = 6 N/m।"
+        ]
+      }
+    },
+    "physics-mechanical-fluids_Q284": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "From R = F_cap/T cosθ component, F_cap = 312 mN.",
+        "hi": "R = केशिका बल F_cap/T cosθ घटक से केशिका बल F_cap = 312 mN।"
+      },
+      "steps": {
+        "en": [
+          "From R = F_cap/T cosθ component, F_cap = 312 mN."
+        ],
+        "hi": [
+          "R = केशिका बल F_cap/T cosθ घटक से केशिका बल F_cap = 312 mN।"
+        ]
+      }
+    },
+    "physics-mechanical-fluids_Q285": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Since specific perimeter 2πr ∝ F_cap/T cosθ component, new ratio = 1.5 / 0.75 = 2.0 (doubles).",
+        "hi": "नया अनुपात = 1.5 / 0.75 = 2.0 (दोगुना)।"
+      },
+      "steps": {
+        "en": [
+          "Since specific perimeter 2πr ∝ F_cap/T cosθ component, new ratio = 1.5 / 0.75 = 2.0 (doubles)."
+        ],
+        "hi": [
+          "नया अनुपात = 1.5 / 0.75 = 2.0 (दोगुना)।"
+        ]
+      }
+    },
+    "physics-mechanical-fluids_Q286": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Solving F₂ = P·A₂ for output piston area A₂ in hydraulic press force lift gives 0.188 m².",
+        "hi": "द्रवचालित दाब बल उत्थान में F₂ = P·A₂ से निर्गत पिस्टन क्षेत्रफल A₂ = 0.188 m²।"
+      },
+      "steps": {
+        "en": [
+          "Solving F₂ = P·A₂ for output piston area A₂ in hydraulic press force lift gives 0.188 m²."
+        ],
+        "hi": [
+          "द्रवचालित दाब बल उत्थान में F₂ = P·A₂ से निर्गत पिस्टन क्षेत्रफल A₂ = 0.188 m²।"
+        ]
+      }
+    },
+    "physics-mechanical-fluids_Q287": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "From R = Re/D/η ratio, D/η ratio = 6 m/(Pa·s).",
+        "hi": "R = रेनॉल्ड्स संख्या Re/D/η अनुपात से D/η अनुपात = 6 m/(Pa·s)।"
+      },
+      "steps": {
+        "en": [
+          "From R = Re/D/η ratio, D/η ratio = 6 m/(Pa·s)."
+        ],
+        "hi": [
+          "R = रेनॉल्ड्स संख्या Re/D/η अनुपात से D/η अनुपात = 6 m/(Pa·s)।"
+        ]
+      }
+    },
+    "physics-mechanical-fluids_Q288": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "From R = Re/D/η ratio, Re = 336 .",
+        "hi": "R = रेनॉल्ड्स संख्या Re/D/η अनुपात से रेनॉल्ड्स संख्या Re = 336 ।"
+      },
+      "steps": {
+        "en": [
+          "From R = Re/D/η ratio, Re = 336 ."
+        ],
+        "hi": [
+          "R = रेनॉल्ड्स संख्या Re/D/η अनुपात से रेनॉल्ड्स संख्या Re = 336 ।"
+        ]
+      }
+    },
+    "physics-mechanical-fluids_Q289": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Since specific inertial factor ρv ∝ Re/D/η ratio, new ratio = 1.5 / 0.75 = 2.0 (doubles).",
+        "hi": "नया अनुपात = 1.5 / 0.75 = 2.0 (दोगुना)।"
+      },
+      "steps": {
+        "en": [
+          "Since specific inertial factor ρv ∝ Re/D/η ratio, new ratio = 1.5 / 0.75 = 2.0 (doubles)."
+        ],
+        "hi": [
+          "नया अनुपात = 1.5 / 0.75 = 2.0 (दोगुना)।"
+        ]
+      }
+    },
+    "physics-mechanical-fluids_Q290": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Applying h = (2Tcosθ)/(ρgr) for capillary rise height gives capillary rise h = 0.028 m.",
+        "hi": "केशिका उन्नयन ऊँचाई में h = (2Tcosθ)/(ρgr) से केशिका उन्नयन h = 0.028 m।"
+      },
+      "steps": {
+        "en": [
+          "Applying h = (2Tcosθ)/(ρgr) for capillary rise height gives capillary rise h = 0.028 m."
+        ],
+        "hi": [
+          "केशिका उन्नयन ऊँचाई में h = (2Tcosθ)/(ρgr) से केशिका उन्नयन h = 0.028 m।"
+        ]
+      }
+    },
+    "physics-mechanical-fluids_Q291": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "From R = Q_v/ideal speed √(2gh), ideal speed √(2gh) = 6 m/s.",
+        "hi": "R = विसर्जन दर Q_v/आदर्श चाल √(2gh) से आदर्श चाल √(2gh) = 6 m/s।"
+      },
+      "steps": {
+        "en": [
+          "From R = Q_v/ideal speed √(2gh), ideal speed √(2gh) = 6 m/s."
+        ],
+        "hi": [
+          "R = विसर्जन दर Q_v/आदर्श चाल √(2gh) से आदर्श चाल √(2gh) = 6 m/s।"
+        ]
+      }
+    },
+    "physics-mechanical-fluids_Q292": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "From R = Q_v/ideal speed √(2gh), Q_v = 360 L/s.",
+        "hi": "R = विसर्जन दर Q_v/आदर्श चाल √(2gh) से विसर्जन दर Q_v = 360 L/s।"
+      },
+      "steps": {
+        "en": [
+          "From R = Q_v/ideal speed √(2gh), Q_v = 360 L/s."
+        ],
+        "hi": [
+          "R = विसर्जन दर Q_v/आदर्श चाल √(2gh) से विसर्जन दर Q_v = 360 L/s।"
+        ]
+      }
+    },
+    "physics-mechanical-fluids_Q293": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Since specific effective area A_eff ∝ Q_v/ideal speed √(2gh), new ratio = 1.5 / 0.75 = 2.0 (doubles).",
+        "hi": "नया अनुपात = 1.5 / 0.75 = 2.0 (दोगुना)।"
+      },
+      "steps": {
+        "en": [
+          "Since specific effective area A_eff ∝ Q_v/ideal speed √(2gh), new ratio = 1.5 / 0.75 = 2.0 (doubles)."
+        ],
+        "hi": [
+          "नया अनुपात = 1.5 / 0.75 = 2.0 (दोगुना)।"
+        ]
+      }
+    },
+    "physics-mechanical-fluids_Q294": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Inverting h = (2Tcosθ)/(ρgr) in capillary rise height yields surface tension 2Tcosθ = 0.21 N/m.",
+        "hi": "केशिका उन्नयन ऊँचाई में h = (2Tcosθ)/(ρgr) से पृष्ठ तनाव 2Tcosθ = 0.21 N/m।"
+      },
+      "steps": {
+        "en": [
+          "Inverting h = (2Tcosθ)/(ρgr) in capillary rise height yields surface tension 2Tcosθ = 0.21 N/m."
+        ],
+        "hi": [
+          "केशिका उन्नयन ऊँचाई में h = (2Tcosθ)/(ρgr) से पृष्ठ तनाव 2Tcosθ = 0.21 N/m।"
+        ]
+      }
+    },
+    "physics-mechanical-fluids_Q295": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "From R = Δh/radius squared R², radius squared R² = 6 m².",
+        "hi": "R = परवलयिक उन्नयन Δh/त्रिज्या वर्ग R² से त्रिज्या वर्ग R² = 6 m²।"
+      },
+      "steps": {
+        "en": [
+          "From R = Δh/radius squared R², radius squared R² = 6 m²."
+        ],
+        "hi": [
+          "R = परवलयिक उन्नयन Δh/त्रिज्या वर्ग R² से त्रिज्या वर्ग R² = 6 m²।"
+        ]
+      }
+    },
+    "physics-mechanical-fluids_Q296": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "From R = Δh/radius squared R², Δh = 384 cm.",
+        "hi": "R = परवलयिक उन्नयन Δh/त्रिज्या वर्ग R² से परवलयिक उन्नयन Δh = 384 cm।"
+      },
+      "steps": {
+        "en": [
+          "From R = Δh/radius squared R², Δh = 384 cm."
+        ],
+        "hi": [
+          "R = परवलयिक उन्नयन Δh/त्रिज्या वर्ग R² से परवलयिक उन्नयन Δh = 384 cm।"
+        ]
+      }
+    },
+    "physics-mechanical-fluids_Q297": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Solving h = (2Tcosθ)/(ρgr) for inverse ρgr in capillary rise height gives 0.25 m²/N.",
+        "hi": "केशिका उन्नयन ऊँचाई में h = (2Tcosθ)/(ρgr) से व्युत्क्रम ρgr = 0.25 m²/N।"
+      },
+      "steps": {
+        "en": [
+          "Solving h = (2Tcosθ)/(ρgr) for inverse ρgr in capillary rise height gives 0.25 m²/N."
+        ],
+        "hi": [
+          "केशिका उन्नयन ऊँचाई में h = (2Tcosθ)/(ρgr) से व्युत्क्रम ρgr = 0.25 m²/N।"
+        ]
+      }
+    },
+    "physics-mechanical-fluids_Q298": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "From R = V_sub/density ratio ρ_s/ρ_L, density ratio ρ_s/ρ_L = 6 .",
+        "hi": "R = डूबा आयतन V_sub/घनत्व अनुपात ρ_s/ρ_L से घनत्व अनुपात ρ_s/ρ_L = 6 ।"
+      },
+      "steps": {
+        "en": [
+          "From R = V_sub/density ratio ρ_s/ρ_L, density ratio ρ_s/ρ_L = 6 ."
+        ],
+        "hi": [
+          "R = डूबा आयतन V_sub/घनत्व अनुपात ρ_s/ρ_L से घनत्व अनुपात ρ_s/ρ_L = 6 ।"
+        ]
+      }
+    },
+    "physics-mechanical-fluids_Q299": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "From R = V_sub/density ratio ρ_s/ρ_L, V_sub = 408 cm³.",
+        "hi": "R = डूबा आयतन V_sub/घनत्व अनुपात ρ_s/ρ_L से डूबा आयतन V_sub = 408 cm³।"
+      },
+      "steps": {
+        "en": [
+          "From R = V_sub/density ratio ρ_s/ρ_L, V_sub = 408 cm³."
+        ],
+        "hi": [
+          "R = डूबा आयतन V_sub/घनत्व अनुपात ρ_s/ρ_L से डूबा आयतन V_sub = 408 cm³।"
+        ]
+      }
+    },
+    "physics-mechanical-fluids_Q300": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Since specific object volume V ∝ V_sub/density ratio ρ_s/ρ_L, new ratio = 1.5 / 0.75 = 2.0 (doubles).",
+        "hi": "नया अनुपात = 1.5 / 0.75 = 2.0 (दोगुना)।"
+      },
+      "steps": {
+        "en": [
+          "Since specific object volume V ∝ V_sub/density ratio ρ_s/ρ_L, new ratio = 1.5 / 0.75 = 2.0 (doubles)."
+        ],
+        "hi": [
+          "नया अनुपात = 1.5 / 0.75 = 2.0 (दोगुना)।"
+        ]
+      }
+    }
+  }
+};
+})(window);

@@ -1,0 +1,14 @@
+(function(){
+'use strict';
+  if(window.VENU_TOPIC_2D)window.VENU_TOPIC_2D.register("dg_physics-units-dimensions_s9",{"titleEn":"Heat and thermodynamics","titleHi":"ऊष्मा एवं ऊष्मागतिकी","badge":"Class 11 · PHYSICS","formula":"[F]=[MLT⁻²] ; [E]=[ML²T⁻²] ; [P]=[ML⁻¹T⁻²] ; [G]=[M⁻¹L³T⁻²] ; [R]=[ML²T⁻³A⁻²]","kind":"thermo_pv","variant":"default","p1":{"label":"nRT (L·atm)","min":2,"max":12,"step":0.5,"val":6},"p2":{"label":"V₂ (L)","min":2,"max":6,"step":0.2,"val":4.2}});
+  if(window.VENU_TOPIC_2D)window.VENU_TOPIC_2D.register("dg_physics-units-dimensions_s10",{"titleEn":"Electricity and magnetism (important for JEE Advanced)","titleHi":"विद्युत एवं चुंबकत्व (JEE Advanced के लिए ज़रूरी)","badge":"Class 11 · PHYSICS","formula":"[F]=[MLT⁻²] ; [E]=[ML²T⁻²] ; [P]=[ML⁻¹T⁻²] ; [G]=[M⁻¹L³T⁻²] ; [R]=[ML²T⁻³A⁻²]","kind":"lorentz_helix","variant":"default","p1":{"label":"B (T)","min":0.5,"max":4,"step":0.2,"val":1.6},"p2":{"label":"θ (°)","min":10,"max":85,"step":5,"val":55}});
+  if(window.VENU_TOPIC_2D)window.VENU_TOPIC_2D.register("dg_physics-units-dimensions_s23",{"titleEn":"Picture: measuring g with a pendulum","titleHi":"चित्र: लोलक से g मापना","badge":"Class 11 · PHYSICS","formula":"Z=A±B ⇒ ΔZ=ΔA+ΔB ; Z=AᵃBᵇ/Cᶜ ⇒ ΔZ/Z=a(ΔA/A)+b(ΔB/B)+c(ΔC/C)","kind":"shm_wave","variant":"default","p1":{"label":"A (cm)","min":1,"max":4,"step":0.2,"val":2.4},"p2":{"label":"ω (rad/s)","min":1,"max":6,"step":0.2,"val":2.8}});
+  if(window.VENU_TOPIC_2D)window.VENU_TOPIC_2D.register("dg_physics-units-dimensions_s31",{"titleEn":"accuracy, precision, resolution and uncertainty","titleHi":"पूरक D — यथार्थता, परिशुद्धता, विभेदन और अनिश्चितता","badge":"Class 11 · PHYSICS","formula":"Z=A±B ⇒ ΔZ=ΔA+ΔB ; Z=AᵃBᵇ/Cᶜ ⇒ ΔZ/Z=a(ΔA/A)+b(ΔB/B)+c(ΔC/C)","kind":"vector_resolve","variant":"default","p1":{"label":"|A|","min":2,"max":12,"step":0.5,"val":7.5},"p2":{"label":"θ (°)","min":0,"max":180,"step":5,"val":65}});
+  if(window.VENU_TOPIC_2D)window.VENU_TOPIC_2D.register("dg_physics-units-dimensions_s39",{"titleEn":"Measurement reading: resolution and zero correction","titleHi":"मापन रीडिंग: अल्पतमांक और शून्य संशोधन","badge":"Class 11 · PHYSICS","formula":"LC = 1 MSD − 1 VSD ; True = MSR + (VSR × LC) − ZE","kind":"vector_resolve","variant":"default","p1":{"label":"|A|","min":2,"max":12,"step":0.5,"val":5.5},"p2":{"label":"θ (°)","min":0,"max":180,"step":5,"val":45}});
+  var ch=(window.VENU_CHAPTERS_DATA||[]).find(function(c){return c.id==="physics-units-dimensions";});
+  if(ch&&ch.sections&&ch.sections[9])ch.sections[9].dg="dg_physics-units-dimensions_s9";
+  if(ch&&ch.sections&&ch.sections[10])ch.sections[10].dg="dg_physics-units-dimensions_s10";
+  if(ch&&ch.sections&&ch.sections[23])ch.sections[23].dg="dg_physics-units-dimensions_s23";
+  if(ch&&ch.sections&&ch.sections[31])ch.sections[31].dg="dg_physics-units-dimensions_s31";
+  if(ch&&ch.sections&&ch.sections[39])ch.sections[39].dg="dg_physics-units-dimensions_s39";
+})();

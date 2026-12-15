@@ -91,6 +91,7 @@ var html=function(v){return '<section class="vj-advanced-lesson"><h3>Advanced co
 var hindi=function(v){return '<section class="vj-advanced-lesson"><h3>उन्नत अवधारणा और प्रश्न रणनीति</h3><p>'+v[1]+'</p><p><b>JEE Advanced विस्तार:</b> '+v[3]+'</p><p><b>सामान्य गलती:</b> '+v[5]+'</p></section>';};
 chapters.filter(ch=>ch.cls===12&&banks[ch.subject]).forEach(ch=>{
  (ch.sections||[]).forEach(section=>{
+  if(section.advanced||(section.body&&typeof section.body.en==='string'&&section.body.en.indexOf('vj-advanced-lesson')!==-1)){section.advanced=true;return;}
   var title=section.h?.en||'',rule=(banks[ch.subject]||[]).find(r=>r[0].test(title)),v=rule?rule[1]:fallback[ch.subject];
   if(rule)matched++;else unmatched.push(ch.id+' :: '+title);
   section.body=section.body||{en:'',hi:''};

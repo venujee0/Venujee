@@ -1,1 +1,12909 @@
-(function(w){'use strict';w.VENU_CHAPTER_MOCK_BANKS=w.VENU_CHAPTER_MOCK_BANKS||{};w.VENU_CHAPTER_MOCK_BANKS["physics-oscillations"]={"questions": [{"id": "physics-oscillations_Q001", "difficulty": "medium", "question": {"en": "[JEE Adv] A particle is launched at u = 19 m/s at θ = 30° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 19 m/s व θ = 30° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "36.1 m", "hi": "36.1 m"}, {"en": "13.54 m", "hi": "13.54 m"}, {"en": "54.16 m", "hi": "54.16 m"}, {"en": "27.08 m", "hi": "27.08 m"}]}, {"id": "physics-oscillations_Q002", "difficulty": "medium", "question": {"en": "[JEE Main] Masses 3 kg and 33 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 3 kg व 33 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "55.0 N", "hi": "55.0 N"}, {"en": "30 N", "hi": "30 N"}, {"en": "67.0 N", "hi": "67.0 N"}, {"en": "180 N", "hi": "180 N"}]}, {"id": "physics-oscillations_Q003", "difficulty": "medium", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 13 kg, R = 10 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 13 kg, R = 10 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "1625.0 kg·m²", "hi": "1625.0 kg·m²"}, {"en": "325.0 kg·m²", "hi": "325.0 kg·m²"}, {"en": "1950.0 kg·m²", "hi": "1950.0 kg·m²"}, {"en": "650.0 kg·m²", "hi": "650.0 kg·m²"}]}, {"id": "physics-oscillations_Q004", "difficulty": "medium", "question": {"en": "[JEE Main] A reversible Carnot engine works between 1072 K and 229 K. Its maximum efficiency is:", "hi": "[JEE Main] 1072 K व 229 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "91.14%", "hi": "91.14%"}, {"en": "21.36%", "hi": "21.36%"}, {"en": "78.64%", "hi": "78.64%"}, {"en": "58.98%", "hi": "58.98%"}]}, {"id": "physics-oscillations_Q005", "difficulty": "medium", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 9 Ω, L = 7 H, C = 16 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 9 Ω, L = 7 H, C = 16 μF) का गुणता कारक Q है:"}, "options": [{"en": "36.74", "hi": "36.74"}, {"en": "88.49", "hi": "88.49"}, {"en": "146.98", "hi": "146.98"}, {"en": "73.49", "hi": "73.49"}]}, {"id": "physics-oscillations_Q006", "difficulty": "medium", "question": {"en": "[JEE Main] Sound source (403 Hz) approaches a stationary listener at 36 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 403 Hz ध्वनि स्रोत 36 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "450.72 Hz", "hi": "450.72 Hz"}, {"en": "364.41 Hz", "hi": "364.41 Hz"}, {"en": "468.72 Hz", "hi": "468.72 Hz"}, {"en": "403 Hz", "hi": "403 Hz"}]}, {"id": "physics-oscillations_Q007", "difficulty": "medium", "question": {"en": "[Olympiad] Block (3 kg) slides on smooth wedge (1 kg, θ = 30°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 1 kg, 30° वेज पर 3 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "7.5 m/s²", "hi": "7.5 m/s²"}, {"en": "7.423 m/s²", "hi": "7.423 m/s²"}, {"en": "14.846 m/s²", "hi": "14.846 m/s²"}, {"en": "5.0 m/s²", "hi": "5.0 m/s²"}]}, {"id": "physics-oscillations_Q008", "difficulty": "medium", "question": {"en": "[JEE Main/Adv] For Oscillations: if Z = A^5 B^5 / C^2 with % errors 1.9%, 1.0%, 2.3%, maximum % error in Z is:", "hi": "[JEE Main/Adv] दोलन: यदि Z = A^5 B^5 / C^2 में % त्रुटियाँ क्रमशः 1.9%, 1.0%, 2.3% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "20.5%", "hi": "20.5%"}, {"en": "5.2%", "hi": "5.2%"}, {"en": "19.1%", "hi": "19.1%"}, {"en": "9.1%", "hi": "9.1%"}]}, {"id": "physics-oscillations_Q009", "difficulty": "medium", "question": {"en": "[JEE Adv] A particle is launched at u = 33 m/s at θ = 53° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 33 m/s व θ = 53° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "78.88 m", "hi": "78.88 m"}, {"en": "19.72 m", "hi": "19.72 m"}, {"en": "39.44 m", "hi": "39.44 m"}, {"en": "108.9 m", "hi": "108.9 m"}]}, {"id": "physics-oscillations_Q010", "difficulty": "medium", "question": {"en": "[JEE Main] Masses 13 kg and 30 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 13 kg व 30 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "130 N", "hi": "130 N"}, {"en": "181.4 N", "hi": "181.4 N"}, {"en": "193.4 N", "hi": "193.4 N"}, {"en": "215 N", "hi": "215 N"}]}, {"id": "physics-oscillations_Q011", "difficulty": "medium", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 15 kg, R = 1 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 15 kg, R = 1 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "18.75 kg·m²", "hi": "18.75 kg·m²"}, {"en": "7.5 kg·m²", "hi": "7.5 kg·m²"}, {"en": "3.75 kg·m²", "hi": "3.75 kg·m²"}, {"en": "22.5 kg·m²", "hi": "22.5 kg·m²"}]}, {"id": "physics-oscillations_Q012", "difficulty": "medium", "question": {"en": "[JEE Main] A reversible Carnot engine works between 1015 K and 274 K. Its maximum efficiency is:", "hi": "[JEE Main] 1015 K व 274 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "54.75%", "hi": "54.75%"}, {"en": "85.5%", "hi": "85.5%"}, {"en": "27.0%", "hi": "27.0%"}, {"en": "73.0%", "hi": "73.0%"}]}, {"id": "physics-oscillations_Q013", "difficulty": "medium", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 7 Ω, L = 3 H, C = 4 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 7 Ω, L = 3 H, C = 4 μF) का गुणता कारक Q है:"}, "options": [{"en": "123.72", "hi": "123.72"}, {"en": "247.44", "hi": "247.44"}, {"en": "61.86", "hi": "61.86"}, {"en": "138.72", "hi": "138.72"}]}, {"id": "physics-oscillations_Q014", "difficulty": "medium", "question": {"en": "[JEE Main] Sound source (378 Hz) approaches a stationary listener at 22 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 378 Hz ध्वनि स्रोत 22 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "422.15 Hz", "hi": "422.15 Hz"}, {"en": "378 Hz", "hi": "378 Hz"}, {"en": "355.03 Hz", "hi": "355.03 Hz"}, {"en": "404.15 Hz", "hi": "404.15 Hz"}]}, {"id": "physics-oscillations_Q015", "difficulty": "medium", "question": {"en": "[Olympiad] Block (2 kg) slides on smooth wedge (13 kg, θ = 53°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 13 kg, 53° वेज पर 2 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "7.986 m/s²", "hi": "7.986 m/s²"}, {"en": "1.333 m/s²", "hi": "1.333 m/s²"}, {"en": "1.346 m/s²", "hi": "1.346 m/s²"}, {"en": "0.673 m/s²", "hi": "0.673 m/s²"}]}, {"id": "physics-oscillations_Q016", "difficulty": "medium", "question": {"en": "[JEE Main/Adv] For Oscillations: if Z = A^5 B^4 / C^1 with % errors 1.4%, 2.7%, 2.9%, maximum % error in Z is:", "hi": "[JEE Main/Adv] दोलन: यदि Z = A^5 B^4 / C^1 में % त्रुटियाँ क्रमशः 1.4%, 2.7%, 2.9% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "0.9%", "hi": "0.9%"}, {"en": "7.0%", "hi": "7.0%"}, {"en": "22.1%", "hi": "22.1%"}, {"en": "20.7%", "hi": "20.7%"}]}, {"id": "physics-oscillations_Q017", "difficulty": "medium", "question": {"en": "[JEE Adv] A particle is launched at u = 44 m/s at θ = 37° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 44 m/s व θ = 37° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "123.48 m", "hi": "123.48 m"}, {"en": "193.6 m", "hi": "193.6 m"}, {"en": "61.74 m", "hi": "61.74 m"}, {"en": "246.96 m", "hi": "246.96 m"}]}, {"id": "physics-oscillations_Q018", "difficulty": "medium", "question": {"en": "[JEE Main] Masses 16 kg and 40 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 16 kg व 40 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "240.57 N", "hi": "240.57 N"}, {"en": "228.57 N", "hi": "228.57 N"}, {"en": "160 N", "hi": "160 N"}, {"en": "280 N", "hi": "280 N"}]}, {"id": "physics-oscillations_Q019", "difficulty": "medium", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 3 kg, R = 5 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 3 kg, R = 5 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "37.5 kg·m²", "hi": "37.5 kg·m²"}, {"en": "18.75 kg·m²", "hi": "18.75 kg·m²"}, {"en": "112.5 kg·m²", "hi": "112.5 kg·m²"}, {"en": "93.75 kg·m²", "hi": "93.75 kg·m²"}]}, {"id": "physics-oscillations_Q020", "difficulty": "medium", "question": {"en": "[JEE Main] A reversible Carnot engine works between 558 K and 351 K. Its maximum efficiency is:", "hi": "[JEE Main] 558 K व 351 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "62.9%", "hi": "62.9%"}, {"en": "37.1%", "hi": "37.1%"}, {"en": "49.6%", "hi": "49.6%"}, {"en": "27.83%", "hi": "27.83%"}]}, {"id": "physics-oscillations_Q021", "difficulty": "medium", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 45 Ω, L = 9 H, C = 16 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 45 Ω, L = 9 H, C = 16 μF) का गुणता कारक Q है:"}, "options": [{"en": "31.67", "hi": "31.67"}, {"en": "33.34", "hi": "33.34"}, {"en": "8.34", "hi": "8.34"}, {"en": "16.67", "hi": "16.67"}]}, {"id": "physics-oscillations_Q022", "difficulty": "medium", "question": {"en": "[JEE Main] Sound source (261 Hz) approaches a stationary listener at 61 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 261 Hz ध्वनि स्रोत 61 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "336.06 Hz", "hi": "336.06 Hz"}, {"en": "221.3 Hz", "hi": "221.3 Hz"}, {"en": "261 Hz", "hi": "261 Hz"}, {"en": "318.06 Hz", "hi": "318.06 Hz"}]}, {"id": "physics-oscillations_Q023", "difficulty": "medium", "question": {"en": "[Olympiad] Block (5 kg) slides on smooth wedge (2 kg, θ = 45°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 2 kg, 45° वेज पर 5 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "7.143 m/s²", "hi": "7.143 m/s²"}, {"en": "5.556 m/s²", "hi": "5.556 m/s²"}, {"en": "7.071 m/s²", "hi": "7.071 m/s²"}, {"en": "11.112 m/s²", "hi": "11.112 m/s²"}]}, {"id": "physics-oscillations_Q024", "difficulty": "medium", "question": {"en": "[JEE Main/Adv] For Oscillations: if Z = A^3 B^5 / C^2 with % errors 1.8%, 3.1%, 0.2%, maximum % error in Z is:", "hi": "[JEE Main/Adv] दोलन: यदि Z = A^3 B^5 / C^2 में % त्रुटियाँ क्रमशः 1.8%, 3.1%, 0.2% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "5.1%", "hi": "5.1%"}, {"en": "22.7%", "hi": "22.7%"}, {"en": "21.3%", "hi": "21.3%"}, {"en": "9.7%", "hi": "9.7%"}]}, {"id": "physics-oscillations_Q025", "difficulty": "medium", "question": {"en": "[JEE Adv] A particle is launched at u = 45 m/s at θ = 60° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 45 m/s व θ = 60° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "25.32 m", "hi": "25.32 m"}, {"en": "101.26 m", "hi": "101.26 m"}, {"en": "50.63 m", "hi": "50.63 m"}, {"en": "202.5 m", "hi": "202.5 m"}]}, {"id": "physics-oscillations_Q026", "difficulty": "medium", "question": {"en": "[JEE Main] Masses 10 kg and 40 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 10 kg व 40 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "250 N", "hi": "250 N"}, {"en": "160.0 N", "hi": "160.0 N"}, {"en": "100 N", "hi": "100 N"}, {"en": "172.0 N", "hi": "172.0 N"}]}, {"id": "physics-oscillations_Q027", "difficulty": "medium", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 20 kg, R = 7 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 20 kg, R = 7 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "1470.0 kg·m²", "hi": "1470.0 kg·m²"}, {"en": "490.0 kg·m²", "hi": "490.0 kg·m²"}, {"en": "1225.0 kg·m²", "hi": "1225.0 kg·m²"}, {"en": "245.0 kg·m²", "hi": "245.0 kg·m²"}]}, {"id": "physics-oscillations_Q028", "difficulty": "medium", "question": {"en": "[JEE Main] A reversible Carnot engine works between 760 K and 293 K. Its maximum efficiency is:", "hi": "[JEE Main] 760 K व 293 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "46.09%", "hi": "46.09%"}, {"en": "73.95%", "hi": "73.95%"}, {"en": "61.45%", "hi": "61.45%"}, {"en": "38.55%", "hi": "38.55%"}]}, {"id": "physics-oscillations_Q029", "difficulty": "medium", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 10 Ω, L = 7 H, C = 10 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 10 Ω, L = 7 H, C = 10 μF) का गुणता कारक Q है:"}, "options": [{"en": "167.34", "hi": "167.34"}, {"en": "41.84", "hi": "41.84"}, {"en": "83.67", "hi": "83.67"}, {"en": "98.67", "hi": "98.67"}]}, {"id": "physics-oscillations_Q030", "difficulty": "medium", "question": {"en": "[JEE Main] Sound source (820 Hz) approaches a stationary listener at 62 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 820 Hz ध्वनि स्रोत 62 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "693.53 Hz", "hi": "693.53 Hz"}, {"en": "820 Hz", "hi": "820 Hz"}, {"en": "1002.88 Hz", "hi": "1002.88 Hz"}, {"en": "1020.88 Hz", "hi": "1020.88 Hz"}]}, {"id": "physics-oscillations_Q031", "difficulty": "medium", "question": {"en": "[Olympiad] Block (2 kg) slides on smooth wedge (9 kg, θ = 45°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 9 kg, 45° वेज पर 2 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "1.818 m/s²", "hi": "1.818 m/s²"}, {"en": "2.0 m/s²", "hi": "2.0 m/s²"}, {"en": "1.0 m/s²", "hi": "1.0 m/s²"}, {"en": "7.071 m/s²", "hi": "7.071 m/s²"}]}, {"id": "physics-oscillations_Q032", "difficulty": "medium", "question": {"en": "[JEE Main/Adv] For Oscillations: if Z = A^5 B^5 / C^4 with % errors 3.3%, 2.2%, 1.8%, maximum % error in Z is:", "hi": "[JEE Main/Adv] दोलन: यदि Z = A^5 B^5 / C^4 में % त्रुटियाँ क्रमशः 3.3%, 2.2%, 1.8% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "7.3%", "hi": "7.3%"}, {"en": "36.1%", "hi": "36.1%"}, {"en": "12.7%", "hi": "12.7%"}, {"en": "34.7%", "hi": "34.7%"}]}, {"id": "physics-oscillations_Q033", "difficulty": "medium", "question": {"en": "[JEE Adv] A particle is launched at u = 11 m/s at θ = 75° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 11 m/s व θ = 75° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "0.41 m", "hi": "0.41 m"}, {"en": "0.81 m", "hi": "0.81 m"}, {"en": "1.62 m", "hi": "1.62 m"}, {"en": "12.1 m", "hi": "12.1 m"}]}, {"id": "physics-oscillations_Q034", "difficulty": "medium", "question": {"en": "[JEE Main] Masses 2 kg and 31 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 2 kg व 31 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "165 N", "hi": "165 N"}, {"en": "37.58 N", "hi": "37.58 N"}, {"en": "20 N", "hi": "20 N"}, {"en": "49.58 N", "hi": "49.58 N"}]}, {"id": "physics-oscillations_Q035", "difficulty": "medium", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 10 kg, R = 3 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 10 kg, R = 3 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "45.0 kg·m²", "hi": "45.0 kg·m²"}, {"en": "22.5 kg·m²", "hi": "22.5 kg·m²"}, {"en": "135.0 kg·m²", "hi": "135.0 kg·m²"}, {"en": "112.5 kg·m²", "hi": "112.5 kg·m²"}]}, {"id": "physics-oscillations_Q036", "difficulty": "medium", "question": {"en": "[JEE Main] A reversible Carnot engine works between 1150 K and 275 K. Its maximum efficiency is:", "hi": "[JEE Main] 1150 K व 275 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "88.59%", "hi": "88.59%"}, {"en": "76.09%", "hi": "76.09%"}, {"en": "23.91%", "hi": "23.91%"}, {"en": "57.07%", "hi": "57.07%"}]}, {"id": "physics-oscillations_Q037", "difficulty": "medium", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 5 Ω, L = 9 H, C = 1 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 5 Ω, L = 9 H, C = 1 μF) का गुणता कारक Q है:"}, "options": [{"en": "1200.0", "hi": "1200.0"}, {"en": "600.0", "hi": "600.0"}, {"en": "615.0", "hi": "615.0"}, {"en": "300.0", "hi": "300.0"}]}, {"id": "physics-oscillations_Q038", "difficulty": "medium", "question": {"en": "[JEE Main] Sound source (641 Hz) approaches a stationary listener at 13 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 641 Hz ध्वनि स्रोत 13 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "666.48 Hz", "hi": "666.48 Hz"}, {"en": "617.39 Hz", "hi": "617.39 Hz"}, {"en": "641 Hz", "hi": "641 Hz"}, {"en": "684.48 Hz", "hi": "684.48 Hz"}]}, {"id": "physics-oscillations_Q039", "difficulty": "medium", "question": {"en": "[Olympiad] Block (4 kg) slides on smooth wedge (11 kg, θ = 60°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 11 kg, 60° वेज पर 4 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "2.474 m/s²", "hi": "2.474 m/s²"}, {"en": "1.237 m/s²", "hi": "1.237 m/s²"}, {"en": "8.66 m/s²", "hi": "8.66 m/s²"}, {"en": "2.667 m/s²", "hi": "2.667 m/s²"}]}, {"id": "physics-oscillations_Q040", "difficulty": "medium", "question": {"en": "[JEE Main/Adv] For Oscillations: if Z = A^6 B^3 / C^2 with % errors 1.8%, 1.9%, 0.2%, maximum % error in Z is:", "hi": "[JEE Main/Adv] दोलन: यदि Z = A^6 B^3 / C^2 में % त्रुटियाँ क्रमशः 1.8%, 1.9%, 0.2% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "18.3%", "hi": "18.3%"}, {"en": "16.9%", "hi": "16.9%"}, {"en": "3.9%", "hi": "3.9%"}, {"en": "5.5%", "hi": "5.5%"}]}, {"id": "physics-oscillations_Q041", "difficulty": "medium", "question": {"en": "[JEE Adv] A particle is launched at u = 54 m/s at θ = 30° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 54 m/s व θ = 30° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "291.6 m", "hi": "291.6 m"}, {"en": "218.7 m", "hi": "218.7 m"}, {"en": "437.4 m", "hi": "437.4 m"}, {"en": "109.35 m", "hi": "109.35 m"}]}, {"id": "physics-oscillations_Q042", "difficulty": "medium", "question": {"en": "[JEE Main] Masses 10 kg and 32 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 10 kg व 32 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "100 N", "hi": "100 N"}, {"en": "152.38 N", "hi": "152.38 N"}, {"en": "164.38 N", "hi": "164.38 N"}, {"en": "210 N", "hi": "210 N"}]}, {"id": "physics-oscillations_Q043", "difficulty": "medium", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 22 kg, R = 4 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 22 kg, R = 4 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "88.0 kg·m²", "hi": "88.0 kg·m²"}, {"en": "176.0 kg·m²", "hi": "176.0 kg·m²"}, {"en": "440.0 kg·m²", "hi": "440.0 kg·m²"}, {"en": "528.0 kg·m²", "hi": "528.0 kg·m²"}]}, {"id": "physics-oscillations_Q044", "difficulty": "medium", "question": {"en": "[JEE Main] A reversible Carnot engine works between 862 K and 238 K. Its maximum efficiency is:", "hi": "[JEE Main] 862 K व 238 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "54.29%", "hi": "54.29%"}, {"en": "72.39%", "hi": "72.39%"}, {"en": "84.89%", "hi": "84.89%"}, {"en": "27.61%", "hi": "27.61%"}]}, {"id": "physics-oscillations_Q045", "difficulty": "medium", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 52 Ω, L = 5 H, C = 25 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 52 Ω, L = 5 H, C = 25 μF) का गुणता कारक Q है:"}, "options": [{"en": "17.2", "hi": "17.2"}, {"en": "23.6", "hi": "23.6"}, {"en": "4.3", "hi": "4.3"}, {"en": "8.6", "hi": "8.6"}]}, {"id": "physics-oscillations_Q046", "difficulty": "medium", "question": {"en": "[JEE Main] Sound source (620 Hz) approaches a stationary listener at 54 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 620 Hz ध्वनि स्रोत 54 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "755.06 Hz", "hi": "755.06 Hz"}, {"en": "620 Hz", "hi": "620 Hz"}, {"en": "535.03 Hz", "hi": "535.03 Hz"}, {"en": "737.06 Hz", "hi": "737.06 Hz"}]}, {"id": "physics-oscillations_Q047", "difficulty": "medium", "question": {"en": "[Olympiad] Block (3 kg) slides on smooth wedge (6 kg, θ = 45°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 6 kg, 45° वेज पर 3 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "7.071 m/s²", "hi": "7.071 m/s²"}, {"en": "2.0 m/s²", "hi": "2.0 m/s²"}, {"en": "3.333 m/s²", "hi": "3.333 m/s²"}, {"en": "4.0 m/s²", "hi": "4.0 m/s²"}]}, {"id": "physics-oscillations_Q048", "difficulty": "medium", "question": {"en": "[JEE Main/Adv] For Oscillations: if Z = A^6 B^5 / C^2 with % errors 2.0%, 2.2%, 3.2%, maximum % error in Z is:", "hi": "[JEE Main/Adv] दोलन: यदि Z = A^6 B^5 / C^2 में % त्रुटियाँ क्रमशः 2.0%, 2.2%, 3.2% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "29.4%", "hi": "29.4%"}, {"en": "30.8%", "hi": "30.8%"}, {"en": "7.4%", "hi": "7.4%"}, {"en": "29.4% (alt 1)", "hi": "29.4% (alt 1)"}]}, {"id": "physics-oscillations_Q049", "difficulty": "medium", "question": {"en": "[JEE Adv] A particle is launched at u = 53 m/s at θ = 60° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 53 m/s व θ = 60° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "280.9 m", "hi": "280.9 m"}, {"en": "35.12 m", "hi": "35.12 m"}, {"en": "70.23 m", "hi": "70.23 m"}, {"en": "140.46 m", "hi": "140.46 m"}]}, {"id": "physics-oscillations_Q050", "difficulty": "medium", "question": {"en": "[JEE Main] Masses 7 kg and 20 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 7 kg व 20 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "70 N", "hi": "70 N"}, {"en": "103.7 N", "hi": "103.7 N"}, {"en": "115.7 N", "hi": "115.7 N"}, {"en": "135 N", "hi": "135 N"}]}, {"id": "physics-oscillations_Q051", "difficulty": "medium", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 23 kg, R = 3 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 23 kg, R = 3 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "258.75 kg·m²", "hi": "258.75 kg·m²"}, {"en": "103.5 kg·m²", "hi": "103.5 kg·m²"}, {"en": "310.5 kg·m²", "hi": "310.5 kg·m²"}, {"en": "51.75 kg·m²", "hi": "51.75 kg·m²"}]}, {"id": "physics-oscillations_Q052", "difficulty": "medium", "question": {"en": "[JEE Main] A reversible Carnot engine works between 856 K and 398 K. Its maximum efficiency is:", "hi": "[JEE Main] 856 K व 398 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "40.12%", "hi": "40.12%"}, {"en": "66.0%", "hi": "66.0%"}, {"en": "53.5%", "hi": "53.5%"}, {"en": "46.5%", "hi": "46.5%"}]}, {"id": "physics-oscillations_Q053", "difficulty": "medium", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 13 Ω, L = 5 H, C = 4 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 13 Ω, L = 5 H, C = 4 μF) का गुणता कारक Q है:"}, "options": [{"en": "101.0", "hi": "101.0"}, {"en": "43.0", "hi": "43.0"}, {"en": "172.0", "hi": "172.0"}, {"en": "86.0", "hi": "86.0"}]}, {"id": "physics-oscillations_Q054", "difficulty": "medium", "question": {"en": "[JEE Main] Sound source (516 Hz) approaches a stationary listener at 66 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 516 Hz ध्वनि स्रोत 66 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "432.12 Hz", "hi": "432.12 Hz"}, {"en": "516 Hz", "hi": "516 Hz"}, {"en": "640.29 Hz", "hi": "640.29 Hz"}, {"en": "658.29 Hz", "hi": "658.29 Hz"}]}, {"id": "physics-oscillations_Q055", "difficulty": "medium", "question": {"en": "[Olympiad] Block (1 kg) slides on smooth wedge (7 kg, θ = 37°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 7 kg, 37° वेज पर 1 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "1.25 m/s²", "hi": "1.25 m/s²"}, {"en": "6.018 m/s²", "hi": "6.018 m/s²"}, {"en": "0.653 m/s²", "hi": "0.653 m/s²"}, {"en": "1.306 m/s²", "hi": "1.306 m/s²"}]}, {"id": "physics-oscillations_Q056", "difficulty": "medium", "question": {"en": "[JEE Main/Adv] For Oscillations: if Z = A^6 B^5 / C^3 with % errors 0.3%, 1.7%, 1.0%, maximum % error in Z is:", "hi": "[JEE Main/Adv] दोलन: यदि Z = A^6 B^5 / C^3 में % त्रुटियाँ क्रमशः 0.3%, 1.7%, 1.0% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "3.0%", "hi": "3.0%"}, {"en": "13.3%", "hi": "13.3%"}, {"en": "14.7%", "hi": "14.7%"}, {"en": "3.7%", "hi": "3.7%"}]}, {"id": "physics-oscillations_Q057", "difficulty": "medium", "question": {"en": "[JEE Adv] A particle is launched at u = 46 m/s at θ = 75° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 46 m/s व θ = 75° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "7.08 m", "hi": "7.08 m"}, {"en": "14.17 m", "hi": "14.17 m"}, {"en": "28.34 m", "hi": "28.34 m"}, {"en": "211.6 m", "hi": "211.6 m"}]}, {"id": "physics-oscillations_Q058", "difficulty": "medium", "question": {"en": "[JEE Main] Masses 17 kg and 25 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 17 kg व 25 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "202.38 N", "hi": "202.38 N"}, {"en": "214.38 N", "hi": "214.38 N"}, {"en": "210 N", "hi": "210 N"}, {"en": "170 N", "hi": "170 N"}]}, {"id": "physics-oscillations_Q059", "difficulty": "medium", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 17 kg, R = 3 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 17 kg, R = 3 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "229.5 kg·m²", "hi": "229.5 kg·m²"}, {"en": "191.25 kg·m²", "hi": "191.25 kg·m²"}, {"en": "76.5 kg·m²", "hi": "76.5 kg·m²"}, {"en": "38.25 kg·m²", "hi": "38.25 kg·m²"}]}, {"id": "physics-oscillations_Q060", "difficulty": "medium", "question": {"en": "[JEE Main] A reversible Carnot engine works between 980 K and 397 K. Its maximum efficiency is:", "hi": "[JEE Main] 980 K व 397 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "59.49%", "hi": "59.49%"}, {"en": "40.51%", "hi": "40.51%"}, {"en": "44.62%", "hi": "44.62%"}, {"en": "71.99%", "hi": "71.99%"}]}, {"id": "physics-oscillations_Q061", "difficulty": "hard", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 11 Ω, L = 6 H, C = 25 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 11 Ω, L = 6 H, C = 25 μF) का गुणता कारक Q है:"}, "options": [{"en": "59.54", "hi": "59.54"}, {"en": "22.27", "hi": "22.27"}, {"en": "89.08", "hi": "89.08"}, {"en": "44.54", "hi": "44.54"}]}, {"id": "physics-oscillations_Q062", "difficulty": "hard", "question": {"en": "[JEE Main] Sound source (810 Hz) approaches a stationary listener at 84 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 810 Hz ध्वनि स्रोत 84 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "1075.78 Hz", "hi": "1075.78 Hz"}, {"en": "810 Hz", "hi": "810 Hz"}, {"en": "649.53 Hz", "hi": "649.53 Hz"}, {"en": "1093.78 Hz", "hi": "1093.78 Hz"}]}, {"id": "physics-oscillations_Q063", "difficulty": "hard", "question": {"en": "[Olympiad] Block (5 kg) slides on smooth wedge (8 kg, θ = 53°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 8 kg, 53° वेज पर 5 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "7.986 m/s²", "hi": "7.986 m/s²"}, {"en": "4.296 m/s²", "hi": "4.296 m/s²"}, {"en": "3.846 m/s²", "hi": "3.846 m/s²"}, {"en": "2.148 m/s²", "hi": "2.148 m/s²"}]}, {"id": "physics-oscillations_Q064", "difficulty": "hard", "question": {"en": "[JEE Main/Adv] For Oscillations: if Z = A^4 B^1 / C^1 with % errors 0.4%, 1.6%, 0.6%, maximum % error in Z is:", "hi": "[JEE Main/Adv] दोलन: यदि Z = A^4 B^1 / C^1 में % त्रुटियाँ क्रमशः 0.4%, 1.6%, 0.6% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "3.8%", "hi": "3.8%"}, {"en": "2.6%", "hi": "2.6%"}, {"en": "0.6%", "hi": "0.6%"}, {"en": "5.2%", "hi": "5.2%"}]}, {"id": "physics-oscillations_Q065", "difficulty": "hard", "question": {"en": "[JEE Adv] A particle is launched at u = 30 m/s at θ = 30° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 30 m/s व θ = 30° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "90.0 m", "hi": "90.0 m"}, {"en": "33.75 m", "hi": "33.75 m"}, {"en": "67.5 m", "hi": "67.5 m"}, {"en": "135.0 m", "hi": "135.0 m"}]}, {"id": "physics-oscillations_Q066", "difficulty": "hard", "question": {"en": "[JEE Main] Masses 11 kg and 34 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 11 kg व 34 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "166.22 N", "hi": "166.22 N"}, {"en": "110 N", "hi": "110 N"}, {"en": "225 N", "hi": "225 N"}, {"en": "178.22 N", "hi": "178.22 N"}]}, {"id": "physics-oscillations_Q067", "difficulty": "hard", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 3 kg, R = 12 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 3 kg, R = 12 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "216.0 kg·m²", "hi": "216.0 kg·m²"}, {"en": "540.0 kg·m²", "hi": "540.0 kg·m²"}, {"en": "108.0 kg·m²", "hi": "108.0 kg·m²"}, {"en": "648.0 kg·m²", "hi": "648.0 kg·m²"}]}, {"id": "physics-oscillations_Q068", "difficulty": "hard", "question": {"en": "[JEE Main] A reversible Carnot engine works between 1170 K and 233 K. Its maximum efficiency is:", "hi": "[JEE Main] 1170 K व 233 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "92.59%", "hi": "92.59%"}, {"en": "80.09%", "hi": "80.09%"}, {"en": "60.07%", "hi": "60.07%"}, {"en": "19.91%", "hi": "19.91%"}]}, {"id": "physics-oscillations_Q069", "difficulty": "hard", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 11 Ω, L = 9 H, C = 25 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 11 Ω, L = 9 H, C = 25 μF) का गुणता कारक Q है:"}, "options": [{"en": "109.1", "hi": "109.1"}, {"en": "54.55", "hi": "54.55"}, {"en": "69.55", "hi": "69.55"}, {"en": "27.27", "hi": "27.27"}]}, {"id": "physics-oscillations_Q070", "difficulty": "hard", "question": {"en": "[JEE Main] Sound source (469 Hz) approaches a stationary listener at 21 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 469 Hz ध्वनि स्रोत 21 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "517.87 Hz", "hi": "517.87 Hz"}, {"en": "441.72 Hz", "hi": "441.72 Hz"}, {"en": "469 Hz", "hi": "469 Hz"}, {"en": "499.87 Hz", "hi": "499.87 Hz"}]}, {"id": "physics-oscillations_Q071", "difficulty": "hard", "question": {"en": "[Olympiad] Block (4 kg) slides on smooth wedge (4 kg, θ = 45°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 4 kg, 45° वेज पर 4 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "5.0 m/s²", "hi": "5.0 m/s²"}, {"en": "6.666 m/s²", "hi": "6.666 m/s²"}, {"en": "3.333 m/s²", "hi": "3.333 m/s²"}, {"en": "7.071 m/s²", "hi": "7.071 m/s²"}]}, {"id": "physics-oscillations_Q072", "difficulty": "hard", "question": {"en": "[JEE Main/Adv] For Oscillations: if Z = A^6 B^4 / C^1 with % errors 1.8%, 2.4%, 2.4%, maximum % error in Z is:", "hi": "[JEE Main/Adv] दोलन: यदि Z = A^6 B^4 / C^1 में % त्रुटियाँ क्रमशः 1.8%, 2.4%, 2.4% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "24.2%", "hi": "24.2%"}, {"en": "6.6%", "hi": "6.6%"}, {"en": "22.8%", "hi": "22.8%"}, {"en": "3.6%", "hi": "3.6%"}]}, {"id": "physics-oscillations_Q073", "difficulty": "hard", "question": {"en": "[JEE Adv] A particle is launched at u = 25 m/s at θ = 53° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 25 m/s व θ = 53° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "22.64 m", "hi": "22.64 m"}, {"en": "45.28 m", "hi": "45.28 m"}, {"en": "11.32 m", "hi": "11.32 m"}, {"en": "62.5 m", "hi": "62.5 m"}]}, {"id": "physics-oscillations_Q074", "difficulty": "hard", "question": {"en": "[JEE Main] Masses 7 kg and 26 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 7 kg व 26 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "70 N", "hi": "70 N"}, {"en": "122.3 N", "hi": "122.3 N"}, {"en": "110.3 N", "hi": "110.3 N"}, {"en": "165 N", "hi": "165 N"}]}, {"id": "physics-oscillations_Q075", "difficulty": "hard", "question": {"en": "[JEE Main] A reversible Carnot engine works between 1189 K and 357 K. Its maximum efficiency is:", "hi": "[JEE Main] 1189 K व 357 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "52.48%", "hi": "52.48%"}, {"en": "82.47%", "hi": "82.47%"}, {"en": "69.97%", "hi": "69.97%"}, {"en": "30.03%", "hi": "30.03%"}]}, {"id": "physics-oscillations_Q076", "difficulty": "hard", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 58 Ω, L = 9 H, C = 1 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 58 Ω, L = 9 H, C = 1 μF) का गुणता कारक Q है:"}, "options": [{"en": "66.72", "hi": "66.72"}, {"en": "25.86", "hi": "25.86"}, {"en": "51.72", "hi": "51.72"}, {"en": "103.44", "hi": "103.44"}]}, {"id": "physics-oscillations_Q077", "difficulty": "hard", "question": {"en": "[JEE Main] Sound source (301 Hz) approaches a stationary listener at 57 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 301 Hz ध्वनि स्रोत 57 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "257.78 Hz", "hi": "257.78 Hz"}, {"en": "361.63 Hz", "hi": "361.63 Hz"}, {"en": "379.63 Hz", "hi": "379.63 Hz"}, {"en": "301 Hz", "hi": "301 Hz"}]}, {"id": "physics-oscillations_Q078", "difficulty": "hard", "question": {"en": "[Olympiad] Block (3 kg) slides on smooth wedge (4 kg, θ = 60°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 4 kg, 60° वेज पर 3 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "4.156 m/s²", "hi": "4.156 m/s²"}, {"en": "2.078 m/s²", "hi": "2.078 m/s²"}, {"en": "8.66 m/s²", "hi": "8.66 m/s²"}, {"en": "4.286 m/s²", "hi": "4.286 m/s²"}]}, {"id": "physics-oscillations_Q079", "difficulty": "hard", "question": {"en": "[JEE Main/Adv] For Oscillations: if Z = A^3 B^1 / C^2 with % errors 2.4%, 2.3%, 1.7%, maximum % error in Z is:", "hi": "[JEE Main/Adv] दोलन: यदि Z = A^3 B^1 / C^2 में % त्रुटियाँ क्रमशः 2.4%, 2.3%, 1.7% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "8.3%", "hi": "8.3%"}, {"en": "12.9%", "hi": "12.9%"}, {"en": "6.4%", "hi": "6.4%"}, {"en": "14.3%", "hi": "14.3%"}]}, {"id": "physics-oscillations_Q080", "difficulty": "hard", "question": {"en": "[JEE Adv] A particle is launched at u = 24 m/s at θ = 75° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 24 m/s व θ = 75° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "7.72 m", "hi": "7.72 m"}, {"en": "1.93 m", "hi": "1.93 m"}, {"en": "57.6 m", "hi": "57.6 m"}, {"en": "3.86 m", "hi": "3.86 m"}]}, {"id": "physics-oscillations_Q081", "difficulty": "hard", "question": {"en": "[JEE Main] Masses 12 kg and 20 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 12 kg व 20 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "162.0 N", "hi": "162.0 N"}, {"en": "160 N", "hi": "160 N"}, {"en": "150.0 N", "hi": "150.0 N"}, {"en": "120 N", "hi": "120 N"}]}, {"id": "physics-oscillations_Q082", "difficulty": "hard", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 25 kg, R = 5 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 25 kg, R = 5 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "937.5 kg·m²", "hi": "937.5 kg·m²"}, {"en": "312.5 kg·m²", "hi": "312.5 kg·m²"}, {"en": "156.25 kg·m²", "hi": "156.25 kg·m²"}, {"en": "781.25 kg·m²", "hi": "781.25 kg·m²"}]}, {"id": "physics-oscillations_Q083", "difficulty": "hard", "question": {"en": "[JEE Main] A reversible Carnot engine works between 1116 K and 245 K. Its maximum efficiency is:", "hi": "[JEE Main] 1116 K व 245 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "21.95%", "hi": "21.95%"}, {"en": "90.55%", "hi": "90.55%"}, {"en": "78.05%", "hi": "78.05%"}, {"en": "58.54%", "hi": "58.54%"}]}, {"id": "physics-oscillations_Q084", "difficulty": "hard", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 62 Ω, L = 1 H, C = 16 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 62 Ω, L = 1 H, C = 16 μF) का गुणता कारक Q है:"}, "options": [{"en": "8.06", "hi": "8.06"}, {"en": "2.02", "hi": "2.02"}, {"en": "4.03", "hi": "4.03"}, {"en": "19.03", "hi": "19.03"}]}, {"id": "physics-oscillations_Q085", "difficulty": "hard", "question": {"en": "[JEE Main] Sound source (433 Hz) approaches a stationary listener at 65 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 433 Hz ध्वनि स्रोत 65 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "553.35 Hz", "hi": "553.35 Hz"}, {"en": "535.35 Hz", "hi": "535.35 Hz"}, {"en": "433 Hz", "hi": "433 Hz"}, {"en": "363.51 Hz", "hi": "363.51 Hz"}]}, {"id": "physics-oscillations_Q086", "difficulty": "hard", "question": {"en": "[Olympiad] Block (4 kg) slides on smooth wedge (3 kg, θ = 30°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 3 kg, 30° वेज पर 4 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "5.0 m/s²", "hi": "5.0 m/s²"}, {"en": "8.66 m/s²", "hi": "8.66 m/s²"}, {"en": "5.714 m/s²", "hi": "5.714 m/s²"}, {"en": "4.33 m/s²", "hi": "4.33 m/s²"}]}, {"id": "physics-oscillations_Q087", "difficulty": "hard", "question": {"en": "[JEE Main/Adv] For Oscillations: if Z = A^2 B^5 / C^2 with % errors 3.3%, 2.0%, 2.1%, maximum % error in Z is:", "hi": "[JEE Main/Adv] दोलन: यदि Z = A^2 B^5 / C^2 में % त्रुटियाँ क्रमशः 3.3%, 2.0%, 2.1% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "7.4%", "hi": "7.4%"}, {"en": "22.2%", "hi": "22.2%"}, {"en": "20.8%", "hi": "20.8%"}, {"en": "0.8%", "hi": "0.8%"}]}, {"id": "physics-oscillations_Q088", "difficulty": "hard", "question": {"en": "[JEE Adv] A particle is launched at u = 62 m/s at θ = 45° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 62 m/s व θ = 45° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "384.4 m", "hi": "384.4 m"}, {"en": "96.1 m", "hi": "96.1 m"}, {"en": "192.2 m", "hi": "192.2 m"}, {"en": "192.2 m (alt 1)", "hi": "192.2 m (alt 1)"}]}, {"id": "physics-oscillations_Q089", "difficulty": "hard", "question": {"en": "[JEE Main] Masses 13 kg and 26 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 13 kg व 26 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "185.33 N", "hi": "185.33 N"}, {"en": "173.33 N", "hi": "173.33 N"}, {"en": "130 N", "hi": "130 N"}, {"en": "195 N", "hi": "195 N"}]}, {"id": "physics-oscillations_Q090", "difficulty": "hard", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 17 kg, R = 4 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 17 kg, R = 4 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "68.0 kg·m²", "hi": "68.0 kg·m²"}, {"en": "340.0 kg·m²", "hi": "340.0 kg·m²"}, {"en": "136.0 kg·m²", "hi": "136.0 kg·m²"}, {"en": "408.0 kg·m²", "hi": "408.0 kg·m²"}]}, {"id": "physics-oscillations_Q091", "difficulty": "hard", "question": {"en": "[JEE Main] A reversible Carnot engine works between 527 K and 314 K. Its maximum efficiency is:", "hi": "[JEE Main] 527 K व 314 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "52.92%", "hi": "52.92%"}, {"en": "59.58%", "hi": "59.58%"}, {"en": "30.32%", "hi": "30.32%"}, {"en": "40.42%", "hi": "40.42%"}]}, {"id": "physics-oscillations_Q092", "difficulty": "hard", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 15 Ω, L = 6 H, C = 16 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 15 Ω, L = 6 H, C = 16 μF) का गुणता कारक Q है:"}, "options": [{"en": "20.41", "hi": "20.41"}, {"en": "40.82", "hi": "40.82"}, {"en": "81.64", "hi": "81.64"}, {"en": "55.82", "hi": "55.82"}]}, {"id": "physics-oscillations_Q093", "difficulty": "hard", "question": {"en": "[JEE Main] Sound source (943 Hz) approaches a stationary listener at 48 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 943 Hz ध्वनि स्रोत 48 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "826.34 Hz", "hi": "826.34 Hz"}, {"en": "1098.01 Hz", "hi": "1098.01 Hz"}, {"en": "943 Hz", "hi": "943 Hz"}, {"en": "1116.01 Hz", "hi": "1116.01 Hz"}]}, {"id": "physics-oscillations_Q094", "difficulty": "hard", "question": {"en": "[Olympiad] Block (2 kg) slides on smooth wedge (1 kg, θ = 30°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 1 kg, 30° वेज पर 2 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "5.774 m/s²", "hi": "5.774 m/s²"}, {"en": "11.548 m/s²", "hi": "11.548 m/s²"}, {"en": "5.0 m/s²", "hi": "5.0 m/s²"}, {"en": "6.667 m/s²", "hi": "6.667 m/s²"}]}, {"id": "physics-oscillations_Q095", "difficulty": "hard", "question": {"en": "[JEE Main/Adv] For Oscillations: if Z = A^5 B^5 / C^2 with % errors 1.4%, 1.4%, 0.8%, maximum % error in Z is:", "hi": "[JEE Main/Adv] दोलन: यदि Z = A^5 B^5 / C^2 में % त्रुटियाँ क्रमशः 1.4%, 1.4%, 0.8% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "17.0%", "hi": "17.0%"}, {"en": "1.6%", "hi": "1.6%"}, {"en": "3.6%", "hi": "3.6%"}, {"en": "15.6%", "hi": "15.6%"}]}, {"id": "physics-oscillations_Q096", "difficulty": "hard", "question": {"en": "[JEE Adv] A particle is launched at u = 63 m/s at θ = 53° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 63 m/s व θ = 53° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "143.75 m", "hi": "143.75 m"}, {"en": "287.5 m", "hi": "287.5 m"}, {"en": "71.88 m", "hi": "71.88 m"}, {"en": "396.9 m", "hi": "396.9 m"}]}, {"id": "physics-oscillations_Q097", "difficulty": "hard", "question": {"en": "[JEE Main] Masses 3 kg and 43 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 3 kg व 43 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "68.09 N", "hi": "68.09 N"}, {"en": "56.09 N", "hi": "56.09 N"}, {"en": "30 N", "hi": "30 N"}, {"en": "230 N", "hi": "230 N"}]}, {"id": "physics-oscillations_Q098", "difficulty": "hard", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 20 kg, R = 1 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 20 kg, R = 1 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "10.0 kg·m²", "hi": "10.0 kg·m²"}, {"en": "5.0 kg·m²", "hi": "5.0 kg·m²"}, {"en": "25.0 kg·m²", "hi": "25.0 kg·m²"}, {"en": "30.0 kg·m²", "hi": "30.0 kg·m²"}]}, {"id": "physics-oscillations_Q099", "difficulty": "hard", "question": {"en": "[JEE Main] A reversible Carnot engine works between 713 K and 376 K. Its maximum efficiency is:", "hi": "[JEE Main] 713 K व 376 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "59.77%", "hi": "59.77%"}, {"en": "52.73%", "hi": "52.73%"}, {"en": "35.45%", "hi": "35.45%"}, {"en": "47.27%", "hi": "47.27%"}]}, {"id": "physics-oscillations_Q100", "difficulty": "hard", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 75 Ω, L = 3 H, C = 8 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 75 Ω, L = 3 H, C = 8 μF) का गुणता कारक Q है:"}, "options": [{"en": "4.08", "hi": "4.08"}, {"en": "16.32", "hi": "16.32"}, {"en": "8.16", "hi": "8.16"}, {"en": "23.16", "hi": "23.16"}]}, {"id": "physics-oscillations_Q101", "difficulty": "hard", "question": {"en": "[JEE Main] Sound source (738 Hz) approaches a stationary listener at 32 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 738 Hz ध्वनि स्रोत 32 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "832.68 Hz", "hi": "832.68 Hz"}, {"en": "674.52 Hz", "hi": "674.52 Hz"}, {"en": "738 Hz", "hi": "738 Hz"}, {"en": "814.68 Hz", "hi": "814.68 Hz"}]}, {"id": "physics-oscillations_Q102", "difficulty": "hard", "question": {"en": "[Olympiad] Block (3 kg) slides on smooth wedge (11 kg, θ = 60°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 11 kg, 60° वेज पर 3 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "0.98 m/s²", "hi": "0.98 m/s²"}, {"en": "2.143 m/s²", "hi": "2.143 m/s²"}, {"en": "8.66 m/s²", "hi": "8.66 m/s²"}, {"en": "1.96 m/s²", "hi": "1.96 m/s²"}]}, {"id": "physics-oscillations_Q103", "difficulty": "hard", "question": {"en": "[JEE Main/Adv] For Oscillations: if Z = A^2 B^5 / C^3 with % errors 3.0%, 1.5%, 2.7%, maximum % error in Z is:", "hi": "[JEE Main/Adv] दोलन: यदि Z = A^2 B^5 / C^3 में % त्रुटियाँ क्रमशः 3.0%, 1.5%, 2.7% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "6.6%", "hi": "6.6%"}, {"en": "23.0%", "hi": "23.0%"}, {"en": "7.2%", "hi": "7.2%"}, {"en": "21.6%", "hi": "21.6%"}]}, {"id": "physics-oscillations_Q104", "difficulty": "hard", "question": {"en": "[JEE Adv] A particle is launched at u = 19 m/s at θ = 75° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 19 m/s व θ = 75° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "36.1 m", "hi": "36.1 m"}, {"en": "4.84 m", "hi": "4.84 m"}, {"en": "2.42 m", "hi": "2.42 m"}, {"en": "1.21 m", "hi": "1.21 m"}]}, {"id": "physics-oscillations_Q105", "difficulty": "hard", "question": {"en": "[JEE Main] Masses 2 kg and 22 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 2 kg व 22 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "20 N", "hi": "20 N"}, {"en": "120 N", "hi": "120 N"}, {"en": "36.67 N", "hi": "36.67 N"}, {"en": "48.67 N", "hi": "48.67 N"}]}, {"id": "physics-oscillations_Q106", "difficulty": "hard", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 6 kg, R = 10 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 6 kg, R = 10 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "300.0 kg·m²", "hi": "300.0 kg·m²"}, {"en": "150.0 kg·m²", "hi": "150.0 kg·m²"}, {"en": "750.0 kg·m²", "hi": "750.0 kg·m²"}, {"en": "900.0 kg·m²", "hi": "900.0 kg·m²"}]}, {"id": "physics-oscillations_Q107", "difficulty": "hard", "question": {"en": "[JEE Main] A reversible Carnot engine works between 1072 K and 345 K. Its maximum efficiency is:", "hi": "[JEE Main] 1072 K व 345 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "32.18%", "hi": "32.18%"}, {"en": "67.82%", "hi": "67.82%"}, {"en": "80.32%", "hi": "80.32%"}, {"en": "50.86%", "hi": "50.86%"}]}, {"id": "physics-oscillations_Q108", "difficulty": "hard", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 12 Ω, L = 2 H, C = 2 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 12 Ω, L = 2 H, C = 2 μF) का गुणता कारक Q है:"}, "options": [{"en": "41.66", "hi": "41.66"}, {"en": "166.66", "hi": "166.66"}, {"en": "98.33", "hi": "98.33"}, {"en": "83.33", "hi": "83.33"}]}, {"id": "physics-oscillations_Q109", "difficulty": "hard", "question": {"en": "[JEE Main] Sound source (724 Hz) approaches a stationary listener at 41 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 724 Hz ध्वनि स्रोत 41 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "646.09 Hz", "hi": "646.09 Hz"}, {"en": "724 Hz", "hi": "724 Hz"}, {"en": "841.28 Hz", "hi": "841.28 Hz"}, {"en": "823.28 Hz", "hi": "823.28 Hz"}]}, {"id": "physics-oscillations_Q110", "difficulty": "hard", "question": {"en": "[Olympiad] Block (4 kg) slides on smooth wedge (7 kg, θ = 53°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 7 kg, 53° वेज पर 4 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "7.986 m/s²", "hi": "7.986 m/s²"}, {"en": "3.636 m/s²", "hi": "3.636 m/s²"}, {"en": "4.026 m/s²", "hi": "4.026 m/s²"}, {"en": "2.013 m/s²", "hi": "2.013 m/s²"}]}, {"id": "physics-oscillations_Q111", "difficulty": "hard", "question": {"en": "[JEE Main/Adv] For Oscillations: if Z = A^5 B^2 / C^2 with % errors 2.7%, 2.6%, 3.2%, maximum % error in Z is:", "hi": "[JEE Main/Adv] दोलन: यदि Z = A^5 B^2 / C^2 में % त्रुटियाँ क्रमशः 2.7%, 2.6%, 3.2% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "26.5%", "hi": "26.5%"}, {"en": "14.7%", "hi": "14.7%"}, {"en": "25.1%", "hi": "25.1%"}, {"en": "8.5%", "hi": "8.5%"}]}, {"id": "physics-oscillations_Q112", "difficulty": "hard", "question": {"en": "[JEE Adv] A particle is launched at u = 39 m/s at θ = 53° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 39 m/s व θ = 53° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "152.1 m", "hi": "152.1 m"}, {"en": "110.18 m", "hi": "110.18 m"}, {"en": "27.55 m", "hi": "27.55 m"}, {"en": "55.09 m", "hi": "55.09 m"}]}, {"id": "physics-oscillations_Q113", "difficulty": "hard", "question": {"en": "[JEE Main] Masses 13 kg and 31 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 13 kg व 31 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "183.18 N", "hi": "183.18 N"}, {"en": "195.18 N", "hi": "195.18 N"}, {"en": "220 N", "hi": "220 N"}, {"en": "130 N", "hi": "130 N"}]}, {"id": "physics-oscillations_Q114", "difficulty": "hard", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 13 kg, R = 11 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 13 kg, R = 11 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "393.25 kg·m²", "hi": "393.25 kg·m²"}, {"en": "1966.25 kg·m²", "hi": "1966.25 kg·m²"}, {"en": "786.5 kg·m²", "hi": "786.5 kg·m²"}, {"en": "2359.5 kg·m²", "hi": "2359.5 kg·m²"}]}, {"id": "physics-oscillations_Q115", "difficulty": "hard", "question": {"en": "[JEE Main] A reversible Carnot engine works between 609 K and 310 K. Its maximum efficiency is:", "hi": "[JEE Main] 609 K व 310 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "61.6%", "hi": "61.6%"}, {"en": "50.9%", "hi": "50.9%"}, {"en": "36.83%", "hi": "36.83%"}, {"en": "49.1%", "hi": "49.1%"}]}, {"id": "physics-oscillations_Q116", "difficulty": "hard", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 25 Ω, L = 9 H, C = 1 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 25 Ω, L = 9 H, C = 1 μF) का गुणता कारक Q है:"}, "options": [{"en": "135.0", "hi": "135.0"}, {"en": "120.0", "hi": "120.0"}, {"en": "240.0", "hi": "240.0"}, {"en": "60.0", "hi": "60.0"}]}, {"id": "physics-oscillations_Q117", "difficulty": "hard", "question": {"en": "[JEE Main] Sound source (533 Hz) approaches a stationary listener at 33 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 533 Hz ध्वनि स्रोत 33 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "485.84 Hz", "hi": "485.84 Hz"}, {"en": "590.29 Hz", "hi": "590.29 Hz"}, {"en": "608.29 Hz", "hi": "608.29 Hz"}, {"en": "533 Hz", "hi": "533 Hz"}]}, {"id": "physics-oscillations_Q118", "difficulty": "hard", "question": {"en": "[Olympiad] Block (1 kg) slides on smooth wedge (11 kg, θ = 30°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 11 kg, 30° वेज पर 1 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "0.385 m/s²", "hi": "0.385 m/s²"}, {"en": "0.77 m/s²", "hi": "0.77 m/s²"}, {"en": "5.0 m/s²", "hi": "5.0 m/s²"}, {"en": "0.833 m/s²", "hi": "0.833 m/s²"}]}, {"id": "physics-oscillations_Q119", "difficulty": "hard", "question": {"en": "[JEE Main/Adv] For Oscillations: if Z = A^4 B^1 / C^4 with % errors 1.9%, 1.2%, 1.5%, maximum % error in Z is:", "hi": "[JEE Main/Adv] दोलन: यदि Z = A^4 B^1 / C^4 में % त्रुटियाँ क्रमशः 1.9%, 1.2%, 1.5% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "14.8%", "hi": "14.8%"}, {"en": "16.2%", "hi": "16.2%"}, {"en": "12.4%", "hi": "12.4%"}, {"en": "4.6%", "hi": "4.6%"}]}, {"id": "physics-oscillations_Q120", "difficulty": "hard", "question": {"en": "[JEE Adv] A particle is launched at u = 36 m/s at θ = 15° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 36 m/s व θ = 15° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "129.6 m", "hi": "129.6 m"}, {"en": "120.92 m", "hi": "120.92 m"}, {"en": "60.46 m", "hi": "60.46 m"}, {"en": "241.84 m", "hi": "241.84 m"}]}, {"id": "physics-oscillations_Q121", "difficulty": "hard", "question": {"en": "[JEE Main] Masses 13 kg and 37 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 13 kg व 37 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "250 N", "hi": "250 N"}, {"en": "204.4 N", "hi": "204.4 N"}, {"en": "130 N", "hi": "130 N"}, {"en": "192.4 N", "hi": "192.4 N"}]}, {"id": "physics-oscillations_Q122", "difficulty": "hard", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 8 kg, R = 6 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 8 kg, R = 6 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "144.0 kg·m²", "hi": "144.0 kg·m²"}, {"en": "432.0 kg·m²", "hi": "432.0 kg·m²"}, {"en": "360.0 kg·m²", "hi": "360.0 kg·m²"}, {"en": "72.0 kg·m²", "hi": "72.0 kg·m²"}]}, {"id": "physics-oscillations_Q123", "difficulty": "hard", "question": {"en": "[JEE Main] A reversible Carnot engine works between 938 K and 346 K. Its maximum efficiency is:", "hi": "[JEE Main] 938 K व 346 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "75.61%", "hi": "75.61%"}, {"en": "47.33%", "hi": "47.33%"}, {"en": "63.11%", "hi": "63.11%"}, {"en": "36.89%", "hi": "36.89%"}]}, {"id": "physics-oscillations_Q124", "difficulty": "hard", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 40 Ω, L = 2 H, C = 8 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 40 Ω, L = 2 H, C = 8 μF) का गुणता कारक Q है:"}, "options": [{"en": "25.0", "hi": "25.0"}, {"en": "12.5", "hi": "12.5"}, {"en": "6.25", "hi": "6.25"}, {"en": "27.5", "hi": "27.5"}]}, {"id": "physics-oscillations_Q125", "difficulty": "hard", "question": {"en": "[JEE Main] Sound source (628 Hz) approaches a stationary listener at 85 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 628 Hz ध्वनि स्रोत 85 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "855.33 Hz", "hi": "855.33 Hz"}, {"en": "628 Hz", "hi": "628 Hz"}, {"en": "502.4 Hz", "hi": "502.4 Hz"}, {"en": "837.33 Hz", "hi": "837.33 Hz"}]}, {"id": "physics-oscillations_Q126", "difficulty": "hard", "question": {"en": "[Olympiad] Block (1 kg) slides on smooth wedge (2 kg, θ = 37°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 2 kg, 37° वेज पर 1 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "2.035 m/s²", "hi": "2.035 m/s²"}, {"en": "3.333 m/s²", "hi": "3.333 m/s²"}, {"en": "6.018 m/s²", "hi": "6.018 m/s²"}, {"en": "4.07 m/s²", "hi": "4.07 m/s²"}]}, {"id": "physics-oscillations_Q127", "difficulty": "hard", "question": {"en": "[JEE Main/Adv] For Oscillations: if Z = A^4 B^4 / C^4 with % errors 2.1%, 3.2%, 3.4%, maximum % error in Z is:", "hi": "[JEE Main/Adv] दोलन: यदि Z = A^4 B^4 / C^4 में % त्रुटियाँ क्रमशः 2.1%, 3.2%, 3.4% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "8.7%", "hi": "8.7%"}, {"en": "36.2%", "hi": "36.2%"}, {"en": "9.2%", "hi": "9.2%"}, {"en": "34.8%", "hi": "34.8%"}]}, {"id": "physics-oscillations_Q128", "difficulty": "hard", "question": {"en": "[JEE Adv] A particle is launched at u = 51 m/s at θ = 45° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 51 m/s व θ = 45° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "260.1 m", "hi": "260.1 m"}, {"en": "130.05 m (alt 1)", "hi": "130.05 m (alt 1)"}, {"en": "130.05 m", "hi": "130.05 m"}, {"en": "65.03 m", "hi": "65.03 m"}]}, {"id": "physics-oscillations_Q129", "difficulty": "hard", "question": {"en": "[JEE Main] Masses 3 kg and 44 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 3 kg व 44 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "56.17 N", "hi": "56.17 N"}, {"en": "235 N", "hi": "235 N"}, {"en": "68.17 N", "hi": "68.17 N"}, {"en": "30 N", "hi": "30 N"}]}, {"id": "physics-oscillations_Q130", "difficulty": "hard", "question": {"en": "[JEE Main] A reversible Carnot engine works between 679 K and 245 K. Its maximum efficiency is:", "hi": "[JEE Main] 679 K व 245 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "47.94%", "hi": "47.94%"}, {"en": "36.08%", "hi": "36.08%"}, {"en": "76.42%", "hi": "76.42%"}, {"en": "63.92%", "hi": "63.92%"}]}, {"id": "physics-oscillations_Q131", "difficulty": "hard", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 43 Ω, L = 3 H, C = 10 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 43 Ω, L = 3 H, C = 10 μF) का गुणता कारक Q है:"}, "options": [{"en": "25.48", "hi": "25.48"}, {"en": "12.74", "hi": "12.74"}, {"en": "6.37", "hi": "6.37"}, {"en": "27.74", "hi": "27.74"}]}, {"id": "physics-oscillations_Q132", "difficulty": "hard", "question": {"en": "[JEE Main] Sound source (568 Hz) approaches a stationary listener at 47 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 568 Hz ध्वनि स्रोत 47 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "568 Hz", "hi": "568 Hz"}, {"en": "499.02 Hz", "hi": "499.02 Hz"}, {"en": "677.11 Hz", "hi": "677.11 Hz"}, {"en": "659.11 Hz", "hi": "659.11 Hz"}]}, {"id": "physics-oscillations_Q133", "difficulty": "hard", "question": {"en": "[Olympiad] Block (5 kg) slides on smooth wedge (10 kg, θ = 45°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 10 kg, 45° वेज पर 5 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "3.333 m/s²", "hi": "3.333 m/s²"}, {"en": "7.071 m/s²", "hi": "7.071 m/s²"}, {"en": "4.0 m/s²", "hi": "4.0 m/s²"}, {"en": "2.0 m/s²", "hi": "2.0 m/s²"}]}, {"id": "physics-oscillations_Q134", "difficulty": "hard", "question": {"en": "[JEE Main/Adv] For Oscillations: if Z = A^3 B^4 / C^4 with % errors 2.8%, 1.0%, 2.4%, maximum % error in Z is:", "hi": "[JEE Main/Adv] दोलन: यदि Z = A^3 B^4 / C^4 में % त्रुटियाँ क्रमशः 2.8%, 1.0%, 2.4% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "22.0%", "hi": "22.0%"}, {"en": "14.0%", "hi": "14.0%"}, {"en": "23.4%", "hi": "23.4%"}, {"en": "6.2%", "hi": "6.2%"}]}, {"id": "physics-oscillations_Q135", "difficulty": "hard", "question": {"en": "[JEE Adv] A particle is launched at u = 58 m/s at θ = 37° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 58 m/s व θ = 37° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "429.12 m", "hi": "429.12 m"}, {"en": "336.4 m", "hi": "336.4 m"}, {"en": "107.28 m", "hi": "107.28 m"}, {"en": "214.56 m", "hi": "214.56 m"}]}, {"id": "physics-oscillations_Q136", "difficulty": "hard", "question": {"en": "[JEE Main] Masses 16 kg and 31 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 16 kg व 31 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "211.06 N", "hi": "211.06 N"}, {"en": "160 N", "hi": "160 N"}, {"en": "235 N", "hi": "235 N"}, {"en": "223.06 N", "hi": "223.06 N"}]}, {"id": "physics-oscillations_Q137", "difficulty": "hard", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 4 kg, R = 9 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 4 kg, R = 9 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "486.0 kg·m²", "hi": "486.0 kg·m²"}, {"en": "405.0 kg·m²", "hi": "405.0 kg·m²"}, {"en": "162.0 kg·m²", "hi": "162.0 kg·m²"}, {"en": "81.0 kg·m²", "hi": "81.0 kg·m²"}]}, {"id": "physics-oscillations_Q138", "difficulty": "hard", "question": {"en": "[JEE Main] A reversible Carnot engine works between 739 K and 409 K. Its maximum efficiency is:", "hi": "[JEE Main] 739 K व 409 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "33.49%", "hi": "33.49%"}, {"en": "55.35%", "hi": "55.35%"}, {"en": "44.65%", "hi": "44.65%"}, {"en": "57.15%", "hi": "57.15%"}]}, {"id": "physics-oscillations_Q139", "difficulty": "hard", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 63 Ω, L = 9 H, C = 1 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 63 Ω, L = 9 H, C = 1 μF) का गुणता कारक Q है:"}, "options": [{"en": "47.62", "hi": "47.62"}, {"en": "95.24", "hi": "95.24"}, {"en": "62.62", "hi": "62.62"}, {"en": "23.81", "hi": "23.81"}]}, {"id": "physics-oscillations_Q140", "difficulty": "hard", "question": {"en": "[JEE Main] Sound source (596 Hz) approaches a stationary listener at 61 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 596 Hz ध्वनि स्रोत 61 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "596 Hz", "hi": "596 Hz"}, {"en": "726.31 Hz", "hi": "726.31 Hz"}, {"en": "744.31 Hz", "hi": "744.31 Hz"}, {"en": "505.34 Hz", "hi": "505.34 Hz"}]}, {"id": "physics-oscillations_Q141", "difficulty": "hard", "question": {"en": "[Olympiad] Block (1 kg) slides on smooth wedge (13 kg, θ = 37°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 13 kg, 37° वेज पर 1 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "0.714 m/s²", "hi": "0.714 m/s²"}, {"en": "6.018 m/s²", "hi": "6.018 m/s²"}, {"en": "0.36 m/s²", "hi": "0.36 m/s²"}, {"en": "0.72 m/s²", "hi": "0.72 m/s²"}]}, {"id": "physics-oscillations_Q142", "difficulty": "hard", "question": {"en": "[JEE Main/Adv] For Oscillations: if Z = A^3 B^2 / C^4 with % errors 2.7%, 1.4%, 2.6%, maximum % error in Z is:", "hi": "[JEE Main/Adv] दोलन: यदि Z = A^3 B^2 / C^4 में % त्रुटियाँ क्रमशः 2.7%, 1.4%, 2.6% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "6.7%", "hi": "6.7%"}, {"en": "21.3%", "hi": "21.3%"}, {"en": "15.7%", "hi": "15.7%"}, {"en": "22.7%", "hi": "22.7%"}]}, {"id": "physics-oscillations_Q143", "difficulty": "hard", "question": {"en": "[JEE Adv] A particle is launched at u = 37 m/s at θ = 30° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 37 m/s व θ = 30° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "136.9 m", "hi": "136.9 m"}, {"en": "205.36 m", "hi": "205.36 m"}, {"en": "51.34 m", "hi": "51.34 m"}, {"en": "102.68 m", "hi": "102.68 m"}]}, {"id": "physics-oscillations_Q144", "difficulty": "hard", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 9 kg, R = 9 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 9 kg, R = 9 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "911.25 kg·m²", "hi": "911.25 kg·m²"}, {"en": "364.5 kg·m²", "hi": "364.5 kg·m²"}, {"en": "1093.5 kg·m²", "hi": "1093.5 kg·m²"}, {"en": "182.25 kg·m²", "hi": "182.25 kg·m²"}]}, {"id": "physics-oscillations_Q145", "difficulty": "hard", "question": {"en": "[JEE Main] A reversible Carnot engine works between 665 K and 317 K. Its maximum efficiency is:", "hi": "[JEE Main] 665 K व 317 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "64.83%", "hi": "64.83%"}, {"en": "39.25%", "hi": "39.25%"}, {"en": "52.33%", "hi": "52.33%"}, {"en": "47.67%", "hi": "47.67%"}]}, {"id": "physics-oscillations_Q146", "difficulty": "hard", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 28 Ω, L = 1 H, C = 10 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 28 Ω, L = 1 H, C = 10 μF) का गुणता कारक Q है:"}, "options": [{"en": "26.29", "hi": "26.29"}, {"en": "5.64", "hi": "5.64"}, {"en": "11.29", "hi": "11.29"}, {"en": "22.58", "hi": "22.58"}]}, {"id": "physics-oscillations_Q147", "difficulty": "hard", "question": {"en": "[JEE Main] Sound source (356 Hz) approaches a stationary listener at 37 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 356 Hz ध्वनि स्रोत 37 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "321.06 Hz", "hi": "321.06 Hz"}, {"en": "399.47 Hz", "hi": "399.47 Hz"}, {"en": "356 Hz", "hi": "356 Hz"}, {"en": "417.47 Hz", "hi": "417.47 Hz"}]}, {"id": "physics-oscillations_Q148", "difficulty": "hard", "question": {"en": "[Olympiad] Block (5 kg) slides on smooth wedge (15 kg, θ = 45°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 15 kg, 45° वेज पर 5 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "2.5 m/s²", "hi": "2.5 m/s²"}, {"en": "7.071 m/s²", "hi": "7.071 m/s²"}, {"en": "2.858 m/s²", "hi": "2.858 m/s²"}, {"en": "1.429 m/s²", "hi": "1.429 m/s²"}]}, {"id": "physics-oscillations_Q149", "difficulty": "hard", "question": {"en": "[JEE Main/Adv] For Oscillations: if Z = A^4 B^2 / C^3 with % errors 1.7%, 3.5%, 2.3%, maximum % error in Z is:", "hi": "[JEE Main/Adv] दोलन: यदि Z = A^4 B^2 / C^3 में % त्रुटियाँ क्रमशः 1.7%, 3.5%, 2.3% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "7.5%", "hi": "7.5%"}, {"en": "20.7%", "hi": "20.7%"}, {"en": "6.7%", "hi": "6.7%"}, {"en": "22.1%", "hi": "22.1%"}]}, {"id": "physics-oscillations_Q150", "difficulty": "hard", "question": {"en": "[JEE Adv] A particle is launched at u = 15 m/s at θ = 53° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 15 m/s व θ = 53° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "8.15 m", "hi": "8.15 m"}, {"en": "16.3 m", "hi": "16.3 m"}, {"en": "22.5 m", "hi": "22.5 m"}, {"en": "4.08 m", "hi": "4.08 m"}]}, {"id": "physics-oscillations_Q151", "difficulty": "hard", "question": {"en": "[JEE Main] Masses 7 kg and 30 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 7 kg व 30 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "185 N", "hi": "185 N"}, {"en": "125.51 N", "hi": "125.51 N"}, {"en": "113.51 N", "hi": "113.51 N"}, {"en": "70 N", "hi": "70 N"}]}, {"id": "physics-oscillations_Q152", "difficulty": "hard", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 17 kg, R = 8 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 17 kg, R = 8 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "272.0 kg·m²", "hi": "272.0 kg·m²"}, {"en": "1632.0 kg·m²", "hi": "1632.0 kg·m²"}, {"en": "544.0 kg·m²", "hi": "544.0 kg·m²"}, {"en": "1360.0 kg·m²", "hi": "1360.0 kg·m²"}]}, {"id": "physics-oscillations_Q153", "difficulty": "hard", "question": {"en": "[JEE Main] A reversible Carnot engine works between 582 K and 254 K. Its maximum efficiency is:", "hi": "[JEE Main] 582 K व 254 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "68.86%", "hi": "68.86%"}, {"en": "56.36%", "hi": "56.36%"}, {"en": "43.64%", "hi": "43.64%"}, {"en": "42.27%", "hi": "42.27%"}]}, {"id": "physics-oscillations_Q154", "difficulty": "hard", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 79 Ω, L = 2 H, C = 4 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 79 Ω, L = 2 H, C = 4 μF) का गुणता कारक Q है:"}, "options": [{"en": "4.47", "hi": "4.47"}, {"en": "8.95", "hi": "8.95"}, {"en": "17.9", "hi": "17.9"}, {"en": "23.95", "hi": "23.95"}]}, {"id": "physics-oscillations_Q155", "difficulty": "hard", "question": {"en": "[JEE Main] Sound source (369 Hz) approaches a stationary listener at 74 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 369 Hz ध्वनि स्रोत 74 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "303.04 Hz", "hi": "303.04 Hz"}, {"en": "489.65 Hz", "hi": "489.65 Hz"}, {"en": "471.65 Hz", "hi": "471.65 Hz"}, {"en": "369 Hz", "hi": "369 Hz"}]}, {"id": "physics-oscillations_Q156", "difficulty": "hard", "question": {"en": "[Olympiad] Block (3 kg) slides on smooth wedge (2 kg, θ = 30°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 2 kg, 30° वेज पर 3 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "6.0 m/s²", "hi": "6.0 m/s²"}, {"en": "4.724 m/s²", "hi": "4.724 m/s²"}, {"en": "5.0 m/s²", "hi": "5.0 m/s²"}, {"en": "9.448 m/s²", "hi": "9.448 m/s²"}]}, {"id": "physics-oscillations_Q157", "difficulty": "hard", "question": {"en": "[JEE Main/Adv] For Oscillations: if Z = A^5 B^4 / C^1 with % errors 2.6%, 0.9%, 2.0%, maximum % error in Z is:", "hi": "[JEE Main/Adv] दोलन: यदि Z = A^5 B^4 / C^1 में % त्रुटियाँ क्रमशः 2.6%, 0.9%, 2.0% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "11.4%", "hi": "11.4%"}, {"en": "5.5%", "hi": "5.5%"}, {"en": "18.6%", "hi": "18.6%"}, {"en": "20.0%", "hi": "20.0%"}]}, {"id": "physics-oscillations_Q158", "difficulty": "hard", "question": {"en": "[JEE Adv] A particle is launched at u = 23 m/s at θ = 45° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 23 m/s व θ = 45° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "26.45 m", "hi": "26.45 m"}, {"en": "13.22 m", "hi": "13.22 m"}, {"en": "52.9 m", "hi": "52.9 m"}, {"en": "26.45 m (alt 1)", "hi": "26.45 m (alt 1)"}]}, {"id": "physics-oscillations_Q159", "difficulty": "hard", "question": {"en": "[JEE Main] Masses 14 kg and 33 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 14 kg व 33 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "208.6 N", "hi": "208.6 N"}, {"en": "235 N", "hi": "235 N"}, {"en": "196.6 N", "hi": "196.6 N"}, {"en": "140 N", "hi": "140 N"}]}, {"id": "physics-oscillations_Q160", "difficulty": "hard", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 8 kg, R = 2 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 8 kg, R = 2 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "40.0 kg·m²", "hi": "40.0 kg·m²"}, {"en": "48.0 kg·m²", "hi": "48.0 kg·m²"}, {"en": "16.0 kg·m²", "hi": "16.0 kg·m²"}, {"en": "8.0 kg·m²", "hi": "8.0 kg·m²"}]}, {"id": "physics-oscillations_Q161", "difficulty": "hard", "question": {"en": "[JEE Main] A reversible Carnot engine works between 661 K and 229 K. Its maximum efficiency is:", "hi": "[JEE Main] 661 K व 229 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "65.36%", "hi": "65.36%"}, {"en": "49.02%", "hi": "49.02%"}, {"en": "34.64%", "hi": "34.64%"}, {"en": "77.86%", "hi": "77.86%"}]}, {"id": "physics-oscillations_Q162", "difficulty": "hard", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 8 Ω, L = 4 H, C = 16 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 8 Ω, L = 4 H, C = 16 μF) का गुणता कारक Q है:"}, "options": [{"en": "62.5", "hi": "62.5"}, {"en": "77.5", "hi": "77.5"}, {"en": "125.0", "hi": "125.0"}, {"en": "31.25", "hi": "31.25"}]}, {"id": "physics-oscillations_Q163", "difficulty": "hard", "question": {"en": "[JEE Main] Sound source (551 Hz) approaches a stationary listener at 63 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 551 Hz ध्वनि स्रोत 63 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "676.32 Hz", "hi": "676.32 Hz"}, {"en": "551 Hz", "hi": "551 Hz"}, {"en": "694.32 Hz", "hi": "694.32 Hz"}, {"en": "464.86 Hz", "hi": "464.86 Hz"}]}, {"id": "physics-oscillations_Q164", "difficulty": "hard", "question": {"en": "[Olympiad] Block (3 kg) slides on smooth wedge (1 kg, θ = 53°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 1 kg, 53° वेज पर 3 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "4.949 m/s²", "hi": "4.949 m/s²"}, {"en": "9.898 m/s²", "hi": "9.898 m/s²"}, {"en": "7.986 m/s²", "hi": "7.986 m/s²"}, {"en": "7.5 m/s²", "hi": "7.5 m/s²"}]}, {"id": "physics-oscillations_Q165", "difficulty": "hard", "question": {"en": "[JEE Main/Adv] For Oscillations: if Z = A^4 B^3 / C^3 with % errors 1.4%, 1.5%, 0.2%, maximum % error in Z is:", "hi": "[JEE Main/Adv] दोलन: यदि Z = A^4 B^3 / C^3 में % त्रुटियाँ क्रमशः 1.4%, 1.5%, 0.2% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "1.7%", "hi": "1.7%"}, {"en": "12.1%", "hi": "12.1%"}, {"en": "3.1%", "hi": "3.1%"}, {"en": "10.7%", "hi": "10.7%"}]}, {"id": "physics-oscillations_Q166", "difficulty": "hard", "question": {"en": "[JEE Adv] A particle is launched at u = 29 m/s at θ = 15° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 29 m/s व θ = 15° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "156.94 m", "hi": "156.94 m"}, {"en": "78.47 m", "hi": "78.47 m"}, {"en": "39.23 m", "hi": "39.23 m"}, {"en": "84.1 m", "hi": "84.1 m"}]}, {"id": "physics-oscillations_Q167", "difficulty": "hard", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 16 kg, R = 12 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 16 kg, R = 12 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "3456.0 kg·m²", "hi": "3456.0 kg·m²"}, {"en": "576.0 kg·m²", "hi": "576.0 kg·m²"}, {"en": "1152.0 kg·m²", "hi": "1152.0 kg·m²"}, {"en": "2880.0 kg·m²", "hi": "2880.0 kg·m²"}]}, {"id": "physics-oscillations_Q168", "difficulty": "hard", "question": {"en": "[JEE Main] A reversible Carnot engine works between 1064 K and 341 K. Its maximum efficiency is:", "hi": "[JEE Main] 1064 K व 341 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "80.45%", "hi": "80.45%"}, {"en": "32.05%", "hi": "32.05%"}, {"en": "50.96%", "hi": "50.96%"}, {"en": "67.95%", "hi": "67.95%"}]}, {"id": "physics-oscillations_Q169", "difficulty": "hard", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 74 Ω, L = 4 H, C = 1 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 74 Ω, L = 4 H, C = 1 μF) का गुणता कारक Q है:"}, "options": [{"en": "42.03", "hi": "42.03"}, {"en": "27.03", "hi": "27.03"}, {"en": "13.52", "hi": "13.52"}, {"en": "54.06", "hi": "54.06"}]}, {"id": "physics-oscillations_Q170", "difficulty": "hard", "question": {"en": "[JEE Main] Sound source (452 Hz) approaches a stationary listener at 19 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 452 Hz ध्वनि स्रोत 19 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "428.08 Hz", "hi": "428.08 Hz"}, {"en": "478.75 Hz", "hi": "478.75 Hz"}, {"en": "496.75 Hz", "hi": "496.75 Hz"}, {"en": "452 Hz", "hi": "452 Hz"}]}, {"id": "physics-oscillations_Q171", "difficulty": "hard", "question": {"en": "[Olympiad] Block (5 kg) slides on smooth wedge (4 kg, θ = 45°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 4 kg, 45° वेज पर 5 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "7.692 m/s²", "hi": "7.692 m/s²"}, {"en": "5.556 m/s²", "hi": "5.556 m/s²"}, {"en": "7.071 m/s²", "hi": "7.071 m/s²"}, {"en": "3.846 m/s²", "hi": "3.846 m/s²"}]}, {"id": "physics-oscillations_Q172", "difficulty": "hard", "question": {"en": "[JEE Main/Adv] For Oscillations: if Z = A^6 B^5 / C^2 with % errors 2.5%, 0.8%, 2.7%, maximum % error in Z is:", "hi": "[JEE Main/Adv] दोलन: यदि Z = A^6 B^5 / C^2 में % त्रुटियाँ क्रमशः 2.5%, 0.8%, 2.7% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "16.4%", "hi": "16.4%"}, {"en": "25.8%", "hi": "25.8%"}, {"en": "6.0%", "hi": "6.0%"}, {"en": "24.4%", "hi": "24.4%"}]}, {"id": "physics-oscillations_Q173", "difficulty": "hard", "question": {"en": "[JEE Adv] A particle is launched at u = 17 m/s at θ = 60° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 17 m/s व θ = 60° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "3.62 m", "hi": "3.62 m"}, {"en": "7.23 m", "hi": "7.23 m"}, {"en": "28.9 m", "hi": "28.9 m"}, {"en": "14.46 m", "hi": "14.46 m"}]}, {"id": "physics-oscillations_Q174", "difficulty": "hard", "question": {"en": "[JEE Main] Masses 5 kg and 33 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 5 kg व 33 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "86.84 N", "hi": "86.84 N"}, {"en": "50 N", "hi": "50 N"}, {"en": "98.84 N", "hi": "98.84 N"}, {"en": "190 N", "hi": "190 N"}]}, {"id": "physics-oscillations_Q175", "difficulty": "hard", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 22 kg, R = 6 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 22 kg, R = 6 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "990.0 kg·m²", "hi": "990.0 kg·m²"}, {"en": "198.0 kg·m²", "hi": "198.0 kg·m²"}, {"en": "396.0 kg·m²", "hi": "396.0 kg·m²"}, {"en": "1188.0 kg·m²", "hi": "1188.0 kg·m²"}]}, {"id": "physics-oscillations_Q176", "difficulty": "hard", "question": {"en": "[JEE Main] A reversible Carnot engine works between 1088 K and 290 K. Its maximum efficiency is:", "hi": "[JEE Main] 1088 K व 290 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "55.01%", "hi": "55.01%"}, {"en": "85.85%", "hi": "85.85%"}, {"en": "26.65%", "hi": "26.65%"}, {"en": "73.35%", "hi": "73.35%"}]}, {"id": "physics-oscillations_Q177", "difficulty": "hard", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 62 Ω, L = 7 H, C = 2 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 62 Ω, L = 7 H, C = 2 μF) का गुणता कारक Q है:"}, "options": [{"en": "60.34", "hi": "60.34"}, {"en": "30.17", "hi": "30.17"}, {"en": "15.09", "hi": "15.09"}, {"en": "45.17", "hi": "45.17"}]}, {"id": "physics-oscillations_Q178", "difficulty": "hard", "question": {"en": "[JEE Main] Sound source (486 Hz) approaches a stationary listener at 16 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 486 Hz ध्वनि स्रोत 16 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "510.0 Hz", "hi": "510.0 Hz"}, {"en": "464.16 Hz", "hi": "464.16 Hz"}, {"en": "528.0 Hz", "hi": "528.0 Hz"}, {"en": "486 Hz", "hi": "486 Hz"}]}, {"id": "physics-oscillations_Q179", "difficulty": "hard", "question": {"en": "[Olympiad] Block (1 kg) slides on smooth wedge (1 kg, θ = 37°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 1 kg, 37° वेज पर 1 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "7.056 m/s²", "hi": "7.056 m/s²"}, {"en": "3.528 m/s²", "hi": "3.528 m/s²"}, {"en": "6.018 m/s²", "hi": "6.018 m/s²"}, {"en": "5.0 m/s²", "hi": "5.0 m/s²"}]}, {"id": "physics-oscillations_Q180", "difficulty": "hard", "question": {"en": "[JEE Main/Adv] For Oscillations: if Z = A^6 B^3 / C^2 with % errors 2.1%, 0.7%, 0.5%, maximum % error in Z is:", "hi": "[JEE Main/Adv] दोलन: यदि Z = A^6 B^3 / C^2 में % त्रुटियाँ क्रमशः 2.1%, 0.7%, 0.5% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "3.3%", "hi": "3.3%"}, {"en": "17.1%", "hi": "17.1%"}, {"en": "15.7%", "hi": "15.7%"}, {"en": "11.5%", "hi": "11.5%"}]}, {"id": "physics-oscillations_Q181", "difficulty": "hard", "question": {"en": "[JEE Adv] A particle is launched at u = 32 m/s at θ = 60° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 32 m/s व θ = 60° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "12.8 m", "hi": "12.8 m"}, {"en": "25.6 m", "hi": "25.6 m"}, {"en": "51.2 m", "hi": "51.2 m"}, {"en": "102.4 m", "hi": "102.4 m"}]}, {"id": "physics-oscillations_Q182", "difficulty": "hard", "question": {"en": "[JEE Main] Masses 4 kg and 28 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 4 kg व 28 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "40 N", "hi": "40 N"}, {"en": "160 N", "hi": "160 N"}, {"en": "82.0 N", "hi": "82.0 N"}, {"en": "70.0 N", "hi": "70.0 N"}]}, {"id": "physics-oscillations_Q183", "difficulty": "hard", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 14 kg, R = 1 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 14 kg, R = 1 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "21.0 kg·m²", "hi": "21.0 kg·m²"}, {"en": "3.5 kg·m²", "hi": "3.5 kg·m²"}, {"en": "7.0 kg·m²", "hi": "7.0 kg·m²"}, {"en": "17.5 kg·m²", "hi": "17.5 kg·m²"}]}, {"id": "physics-oscillations_Q184", "difficulty": "hard", "question": {"en": "[JEE Main] A reversible Carnot engine works between 772 K and 289 K. Its maximum efficiency is:", "hi": "[JEE Main] 772 K व 289 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "75.06%", "hi": "75.06%"}, {"en": "46.92%", "hi": "46.92%"}, {"en": "37.44%", "hi": "37.44%"}, {"en": "62.56%", "hi": "62.56%"}]}, {"id": "physics-oscillations_Q185", "difficulty": "hard", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 5 Ω, L = 3 H, C = 4 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 5 Ω, L = 3 H, C = 4 μF) का गुणता कारक Q है:"}, "options": [{"en": "188.21", "hi": "188.21"}, {"en": "86.61", "hi": "86.61"}, {"en": "346.42", "hi": "346.42"}, {"en": "173.21", "hi": "173.21"}]}, {"id": "physics-oscillations_Q186", "difficulty": "hard", "question": {"en": "[JEE Main] Sound source (891 Hz) approaches a stationary listener at 55 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 891 Hz ध्वनि स्रोत 55 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "1062.95 Hz", "hi": "1062.95 Hz"}, {"en": "891 Hz", "hi": "891 Hz"}, {"en": "766.94 Hz", "hi": "766.94 Hz"}, {"en": "1080.95 Hz", "hi": "1080.95 Hz"}]}, {"id": "physics-oscillations_Q187", "difficulty": "hard", "question": {"en": "[Olympiad] Block (5 kg) slides on smooth wedge (4 kg, θ = 53°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 4 kg, 53° वेज पर 5 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "6.686 m/s²", "hi": "6.686 m/s²"}, {"en": "7.986 m/s²", "hi": "7.986 m/s²"}, {"en": "5.556 m/s²", "hi": "5.556 m/s²"}, {"en": "3.343 m/s²", "hi": "3.343 m/s²"}]}, {"id": "physics-oscillations_Q188", "difficulty": "hard", "question": {"en": "[JEE Main/Adv] For Oscillations: if Z = A^6 B^5 / C^3 with % errors 1.4%, 2.9%, 2.7%, maximum % error in Z is:", "hi": "[JEE Main/Adv] दोलन: यदि Z = A^6 B^5 / C^3 में % त्रुटियाँ क्रमशः 1.4%, 2.9%, 2.7% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "2.0%", "hi": "2.0%"}, {"en": "7.0%", "hi": "7.0%"}, {"en": "31.0%", "hi": "31.0%"}, {"en": "32.4%", "hi": "32.4%"}]}, {"id": "physics-oscillations_Q189", "difficulty": "hard", "question": {"en": "[JEE Adv] A particle is launched at u = 43 m/s at θ = 53° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 43 m/s व θ = 53° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "66.97 m", "hi": "66.97 m"}, {"en": "33.48 m", "hi": "33.48 m"}, {"en": "133.94 m", "hi": "133.94 m"}, {"en": "184.9 m", "hi": "184.9 m"}]}, {"id": "physics-oscillations_Q190", "difficulty": "hard", "question": {"en": "[JEE Main] Masses 15 kg and 33 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 15 kg व 33 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "240 N", "hi": "240 N"}, {"en": "150 N", "hi": "150 N"}, {"en": "218.25 N", "hi": "218.25 N"}, {"en": "206.25 N", "hi": "206.25 N"}]}, {"id": "physics-oscillations_Q191", "difficulty": "hard", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 16 kg, R = 8 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 16 kg, R = 8 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "1536.0 kg·m²", "hi": "1536.0 kg·m²"}, {"en": "256.0 kg·m²", "hi": "256.0 kg·m²"}, {"en": "1280.0 kg·m²", "hi": "1280.0 kg·m²"}, {"en": "512.0 kg·m²", "hi": "512.0 kg·m²"}]}, {"id": "physics-oscillations_Q192", "difficulty": "hard", "question": {"en": "[JEE Main] A reversible Carnot engine works between 687 K and 302 K. Its maximum efficiency is:", "hi": "[JEE Main] 687 K व 302 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "43.96%", "hi": "43.96%"}, {"en": "68.54%", "hi": "68.54%"}, {"en": "56.04%", "hi": "56.04%"}, {"en": "42.03%", "hi": "42.03%"}]}, {"id": "physics-oscillations_Q193", "difficulty": "hard", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 45 Ω, L = 8 H, C = 4 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 45 Ω, L = 8 H, C = 4 μF) का गुणता कारक Q है:"}, "options": [{"en": "15.71", "hi": "15.71"}, {"en": "46.43", "hi": "46.43"}, {"en": "31.43", "hi": "31.43"}, {"en": "62.86", "hi": "62.86"}]}, {"id": "physics-oscillations_Q194", "difficulty": "hard", "question": {"en": "[JEE Main] Sound source (403 Hz) approaches a stationary listener at 33 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 403 Hz ध्वनि स्रोत 33 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "464.32 Hz", "hi": "464.32 Hz"}, {"en": "403 Hz", "hi": "403 Hz"}, {"en": "446.32 Hz", "hi": "446.32 Hz"}, {"en": "367.35 Hz", "hi": "367.35 Hz"}]}, {"id": "physics-oscillations_Q195", "difficulty": "hard", "question": {"en": "[Olympiad] Block (4 kg) slides on smooth wedge (11 kg, θ = 53°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 11 kg, 53° वेज पर 4 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "7.986 m/s²", "hi": "7.986 m/s²"}, {"en": "2.838 m/s²", "hi": "2.838 m/s²"}, {"en": "2.667 m/s²", "hi": "2.667 m/s²"}, {"en": "1.419 m/s²", "hi": "1.419 m/s²"}]}, {"id": "physics-oscillations_Q196", "difficulty": "hard", "question": {"en": "[JEE Main/Adv] For Oscillations: if Z = A^5 B^5 / C^1 with % errors 2.8%, 0.8%, 2.4%, maximum % error in Z is:", "hi": "[JEE Main/Adv] दोलन: यदि Z = A^5 B^5 / C^1 में % त्रुटियाँ क्रमशः 2.8%, 0.8%, 2.4% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "12.4%", "hi": "12.4%"}, {"en": "20.4%", "hi": "20.4%"}, {"en": "6.0%", "hi": "6.0%"}, {"en": "21.8%", "hi": "21.8%"}]}, {"id": "physics-oscillations_Q197", "difficulty": "hard", "question": {"en": "[JEE Adv] A particle is launched at u = 22 m/s at θ = 37° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 22 m/s व θ = 37° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "61.74 m", "hi": "61.74 m"}, {"en": "30.87 m", "hi": "30.87 m"}, {"en": "48.4 m", "hi": "48.4 m"}, {"en": "15.44 m", "hi": "15.44 m"}]}, {"id": "physics-oscillations_Q198", "difficulty": "hard", "question": {"en": "[JEE Main] Masses 9 kg and 45 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 9 kg व 45 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "150.0 N", "hi": "150.0 N"}, {"en": "162.0 N", "hi": "162.0 N"}, {"en": "270 N", "hi": "270 N"}, {"en": "90 N", "hi": "90 N"}]}, {"id": "physics-oscillations_Q199", "difficulty": "hard", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 12 kg, R = 11 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 12 kg, R = 11 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "363.0 kg·m²", "hi": "363.0 kg·m²"}, {"en": "726.0 kg·m²", "hi": "726.0 kg·m²"}, {"en": "1815.0 kg·m²", "hi": "1815.0 kg·m²"}, {"en": "2178.0 kg·m²", "hi": "2178.0 kg·m²"}]}, {"id": "physics-oscillations_Q200", "difficulty": "hard", "question": {"en": "[JEE Main] A reversible Carnot engine works between 891 K and 216 K. Its maximum efficiency is:", "hi": "[JEE Main] 891 K व 216 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "24.24%", "hi": "24.24%"}, {"en": "88.26%", "hi": "88.26%"}, {"en": "75.76%", "hi": "75.76%"}, {"en": "56.82%", "hi": "56.82%"}]}, {"id": "physics-oscillations_Q201", "difficulty": "hard", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 39 Ω, L = 8 H, C = 1 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 39 Ω, L = 8 H, C = 1 μF) का गुणता कारक Q है:"}, "options": [{"en": "87.52", "hi": "87.52"}, {"en": "72.52", "hi": "72.52"}, {"en": "145.04", "hi": "145.04"}, {"en": "36.26", "hi": "36.26"}]}, {"id": "physics-oscillations_Q202", "difficulty": "hard", "question": {"en": "[JEE Main] Sound source (335 Hz) approaches a stationary listener at 45 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 335 Hz ध्वनि स्रोत 45 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "404.1 Hz", "hi": "404.1 Hz"}, {"en": "335 Hz", "hi": "335 Hz"}, {"en": "386.1 Hz", "hi": "386.1 Hz"}, {"en": "295.84 Hz", "hi": "295.84 Hz"}]}, {"id": "physics-oscillations_Q203", "difficulty": "hard", "question": {"en": "[Olympiad] Block (3 kg) slides on smooth wedge (13 kg, θ = 37°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 13 kg, 37° वेज पर 3 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "6.018 m/s²", "hi": "6.018 m/s²"}, {"en": "1.024 m/s²", "hi": "1.024 m/s²"}, {"en": "1.875 m/s²", "hi": "1.875 m/s²"}, {"en": "2.048 m/s²", "hi": "2.048 m/s²"}]}, {"id": "physics-oscillations_Q204", "difficulty": "hard", "question": {"en": "[JEE Main/Adv] For Oscillations: if Z = A^2 B^4 / C^2 with % errors 2.7%, 1.5%, 1.5%, maximum % error in Z is:", "hi": "[JEE Main/Adv] दोलन: यदि Z = A^2 B^4 / C^2 में % त्रुटियाँ क्रमशः 2.7%, 1.5%, 1.5% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "14.4%", "hi": "14.4%"}, {"en": "15.8%", "hi": "15.8%"}, {"en": "5.7%", "hi": "5.7%"}, {"en": "2.4%", "hi": "2.4%"}]}, {"id": "physics-oscillations_Q205", "difficulty": "hard", "question": {"en": "[JEE Adv] A particle is launched at u = 46 m/s at θ = 37° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 46 m/s व θ = 37° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "211.6 m", "hi": "211.6 m"}, {"en": "134.96 m", "hi": "134.96 m"}, {"en": "67.48 m", "hi": "67.48 m"}, {"en": "269.92 m", "hi": "269.92 m"}]}, {"id": "physics-oscillations_Q206", "difficulty": "hard", "question": {"en": "[JEE Main] Masses 8 kg and 38 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 8 kg व 38 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "230 N", "hi": "230 N"}, {"en": "144.17 N", "hi": "144.17 N"}, {"en": "80 N", "hi": "80 N"}, {"en": "132.17 N", "hi": "132.17 N"}]}, {"id": "physics-oscillations_Q207", "difficulty": "hard", "question": {"en": "[JEE Main] A reversible Carnot engine works between 756 K and 410 K. Its maximum efficiency is:", "hi": "[JEE Main] 756 K व 410 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "54.23%", "hi": "54.23%"}, {"en": "45.77%", "hi": "45.77%"}, {"en": "34.33%", "hi": "34.33%"}, {"en": "58.27%", "hi": "58.27%"}]}, {"id": "physics-oscillations_Q208", "difficulty": "hard", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 77 Ω, L = 2 H, C = 25 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 77 Ω, L = 2 H, C = 25 μF) का गुणता कारक Q है:"}, "options": [{"en": "7.34", "hi": "7.34"}, {"en": "3.67", "hi": "3.67"}, {"en": "1.83", "hi": "1.83"}, {"en": "18.67", "hi": "18.67"}]}, {"id": "physics-oscillations_Q209", "difficulty": "hard", "question": {"en": "[JEE Main] Sound source (539 Hz) approaches a stationary listener at 24 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 539 Hz ध्वनि स्रोत 24 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "579.94 Hz", "hi": "579.94 Hz"}, {"en": "597.94 Hz", "hi": "597.94 Hz"}, {"en": "503.46 Hz", "hi": "503.46 Hz"}, {"en": "539 Hz", "hi": "539 Hz"}]}, {"id": "physics-oscillations_Q210", "difficulty": "hard", "question": {"en": "[Olympiad] Block (2 kg) slides on smooth wedge (2 kg, θ = 53°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 2 kg, 53° वेज पर 2 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "7.986 m/s²", "hi": "7.986 m/s²"}, {"en": "2.935 m/s²", "hi": "2.935 m/s²"}, {"en": "5.87 m/s²", "hi": "5.87 m/s²"}, {"en": "5.0 m/s²", "hi": "5.0 m/s²"}]}, {"id": "physics-oscillations_Q211", "difficulty": "olympiad", "question": {"en": "[JEE Main/Adv] For Oscillations: if Z = A^3 B^4 / C^1 with % errors 0.5%, 2.3%, 0.6%, maximum % error in Z is:", "hi": "[JEE Main/Adv] दोलन: यदि Z = A^3 B^4 / C^1 में % त्रुटियाँ क्रमशः 0.5%, 2.3%, 0.6% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "3.4%", "hi": "3.4%"}, {"en": "7.1%", "hi": "7.1%"}, {"en": "11.3%", "hi": "11.3%"}, {"en": "12.7%", "hi": "12.7%"}]}, {"id": "physics-oscillations_Q212", "difficulty": "olympiad", "question": {"en": "[JEE Adv] A particle is launched at u = 28 m/s at θ = 75° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 28 m/s व θ = 75° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "10.5 m", "hi": "10.5 m"}, {"en": "78.4 m", "hi": "78.4 m"}, {"en": "2.62 m", "hi": "2.62 m"}, {"en": "5.25 m", "hi": "5.25 m"}]}, {"id": "physics-oscillations_Q213", "difficulty": "olympiad", "question": {"en": "[JEE Main] Masses 11 kg and 27 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 11 kg व 27 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "156.32 N", "hi": "156.32 N"}, {"en": "168.32 N", "hi": "168.32 N"}, {"en": "190 N", "hi": "190 N"}, {"en": "110 N", "hi": "110 N"}]}, {"id": "physics-oscillations_Q214", "difficulty": "olympiad", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 20 kg, R = 6 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 20 kg, R = 6 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "1080.0 kg·m²", "hi": "1080.0 kg·m²"}, {"en": "360.0 kg·m²", "hi": "360.0 kg·m²"}, {"en": "900.0 kg·m²", "hi": "900.0 kg·m²"}, {"en": "180.0 kg·m²", "hi": "180.0 kg·m²"}]}, {"id": "physics-oscillations_Q215", "difficulty": "olympiad", "question": {"en": "[JEE Main] A reversible Carnot engine works between 549 K and 297 K. Its maximum efficiency is:", "hi": "[JEE Main] 549 K व 297 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "45.9%", "hi": "45.9%"}, {"en": "58.4%", "hi": "58.4%"}, {"en": "34.42%", "hi": "34.42%"}, {"en": "54.1%", "hi": "54.1%"}]}, {"id": "physics-oscillations_Q216", "difficulty": "olympiad", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 21 Ω, L = 5 H, C = 8 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 21 Ω, L = 5 H, C = 8 μF) का गुणता कारक Q है:"}, "options": [{"en": "75.3", "hi": "75.3"}, {"en": "52.65", "hi": "52.65"}, {"en": "18.82", "hi": "18.82"}, {"en": "37.65", "hi": "37.65"}]}, {"id": "physics-oscillations_Q217", "difficulty": "olympiad", "question": {"en": "[JEE Main] Sound source (344 Hz) approaches a stationary listener at 27 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 344 Hz ध्वनि स्रोत 27 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "373.67 Hz", "hi": "373.67 Hz"}, {"en": "391.67 Hz", "hi": "391.67 Hz"}, {"en": "318.69 Hz", "hi": "318.69 Hz"}, {"en": "344 Hz", "hi": "344 Hz"}]}, {"id": "physics-oscillations_Q218", "difficulty": "olympiad", "question": {"en": "[JEE Main/Adv] For Oscillations: if Z = A^3 B^1 / C^4 with % errors 3.0%, 3.4%, 1.1%, maximum % error in Z is:", "hi": "[JEE Main/Adv] दोलन: यदि Z = A^3 B^1 / C^4 में % त्रुटियाँ क्रमशः 3.0%, 3.4%, 1.1% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "18.2%", "hi": "18.2%"}, {"en": "7.5%", "hi": "7.5%"}, {"en": "10.0%", "hi": "10.0%"}, {"en": "16.8%", "hi": "16.8%"}]}, {"id": "physics-oscillations_Q219", "difficulty": "olympiad", "question": {"en": "[JEE Adv] A particle is launched at u = 16 m/s at θ = 15° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 16 m/s व θ = 15° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "11.95 m", "hi": "11.95 m"}, {"en": "47.78 m", "hi": "47.78 m"}, {"en": "23.89 m", "hi": "23.89 m"}, {"en": "25.6 m", "hi": "25.6 m"}]}, {"id": "physics-oscillations_Q220", "difficulty": "olympiad", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 20 kg, R = 3 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 20 kg, R = 3 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "45.0 kg·m²", "hi": "45.0 kg·m²"}, {"en": "270.0 kg·m²", "hi": "270.0 kg·m²"}, {"en": "90.0 kg·m²", "hi": "90.0 kg·m²"}, {"en": "225.0 kg·m²", "hi": "225.0 kg·m²"}]}, {"id": "physics-oscillations_Q221", "difficulty": "olympiad", "question": {"en": "[JEE Main] A reversible Carnot engine works between 466 K and 361 K. Its maximum efficiency is:", "hi": "[JEE Main] 466 K व 361 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "35.03%", "hi": "35.03%"}, {"en": "77.47%", "hi": "77.47%"}, {"en": "16.9%", "hi": "16.9%"}, {"en": "22.53%", "hi": "22.53%"}]}, {"id": "physics-oscillations_Q222", "difficulty": "olympiad", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 15 Ω, L = 2 H, C = 1 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 15 Ω, L = 2 H, C = 1 μF) का गुणता कारक Q है:"}, "options": [{"en": "94.28", "hi": "94.28"}, {"en": "47.14", "hi": "47.14"}, {"en": "188.56", "hi": "188.56"}, {"en": "109.28", "hi": "109.28"}]}, {"id": "physics-oscillations_Q223", "difficulty": "olympiad", "question": {"en": "[JEE Main] Sound source (815 Hz) approaches a stationary listener at 83 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 815 Hz ध्वनि स्रोत 83 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "815 Hz", "hi": "815 Hz"}, {"en": "1096.21 Hz", "hi": "1096.21 Hz"}, {"en": "1078.21 Hz", "hi": "1078.21 Hz"}, {"en": "655.08 Hz", "hi": "655.08 Hz"}]}, {"id": "physics-oscillations_Q224", "difficulty": "olympiad", "question": {"en": "[Olympiad] Block (5 kg) slides on smooth wedge (15 kg, θ = 30°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 15 kg, 30° वेज पर 5 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "2.664 m/s²", "hi": "2.664 m/s²"}, {"en": "1.332 m/s²", "hi": "1.332 m/s²"}, {"en": "2.5 m/s²", "hi": "2.5 m/s²"}, {"en": "5.0 m/s²", "hi": "5.0 m/s²"}]}, {"id": "physics-oscillations_Q225", "difficulty": "olympiad", "question": {"en": "[JEE Main/Adv] For Oscillations: if Z = A^3 B^2 / C^2 with % errors 0.8%, 0.7%, 2.1%, maximum % error in Z is:", "hi": "[JEE Main/Adv] दोलन: यदि Z = A^3 B^2 / C^2 में % त्रुटियाँ क्रमशः 0.8%, 0.7%, 2.1% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "9.4%", "hi": "9.4%"}, {"en": "5.2%", "hi": "5.2%"}, {"en": "3.6%", "hi": "3.6%"}, {"en": "8.0%", "hi": "8.0%"}]}, {"id": "physics-oscillations_Q226", "difficulty": "olympiad", "question": {"en": "[JEE Adv] A particle is launched at u = 26 m/s at θ = 60° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 26 m/s व θ = 60° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "16.9 m", "hi": "16.9 m"}, {"en": "8.45 m", "hi": "8.45 m"}, {"en": "67.6 m", "hi": "67.6 m"}, {"en": "33.8 m", "hi": "33.8 m"}]}, {"id": "physics-oscillations_Q227", "difficulty": "olympiad", "question": {"en": "[JEE Main] Masses 16 kg and 32 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 16 kg व 32 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "160 N", "hi": "160 N"}, {"en": "240 N", "hi": "240 N"}, {"en": "225.33 N", "hi": "225.33 N"}, {"en": "213.33 N", "hi": "213.33 N"}]}, {"id": "physics-oscillations_Q228", "difficulty": "olympiad", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 19 kg, R = 8 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 19 kg, R = 8 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "1520.0 kg·m²", "hi": "1520.0 kg·m²"}, {"en": "608.0 kg·m²", "hi": "608.0 kg·m²"}, {"en": "1824.0 kg·m²", "hi": "1824.0 kg·m²"}, {"en": "304.0 kg·m²", "hi": "304.0 kg·m²"}]}, {"id": "physics-oscillations_Q229", "difficulty": "olympiad", "question": {"en": "[JEE Main] A reversible Carnot engine works between 626 K and 326 K. Its maximum efficiency is:", "hi": "[JEE Main] 626 K व 326 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "52.08%", "hi": "52.08%"}, {"en": "60.42%", "hi": "60.42%"}, {"en": "47.92%", "hi": "47.92%"}, {"en": "35.94%", "hi": "35.94%"}]}, {"id": "physics-oscillations_Q230", "difficulty": "olympiad", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 44 Ω, L = 5 H, C = 25 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 44 Ω, L = 5 H, C = 25 μF) का गुणता कारक Q है:"}, "options": [{"en": "10.16", "hi": "10.16"}, {"en": "25.16", "hi": "25.16"}, {"en": "5.08", "hi": "5.08"}, {"en": "20.32", "hi": "20.32"}]}, {"id": "physics-oscillations_Q231", "difficulty": "olympiad", "question": {"en": "[JEE Main] Sound source (500 Hz) approaches a stationary listener at 48 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 500 Hz ध्वनि स्रोत 48 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "500 Hz", "hi": "500 Hz"}, {"en": "438.14 Hz", "hi": "438.14 Hz"}, {"en": "600.19 Hz", "hi": "600.19 Hz"}, {"en": "582.19 Hz", "hi": "582.19 Hz"}]}, {"id": "physics-oscillations_Q232", "difficulty": "olympiad", "question": {"en": "[Olympiad] Block (2 kg) slides on smooth wedge (6 kg, θ = 53°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 6 kg, 53° वेज पर 2 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "1.321 m/s²", "hi": "1.321 m/s²"}, {"en": "2.642 m/s²", "hi": "2.642 m/s²"}, {"en": "7.986 m/s²", "hi": "7.986 m/s²"}, {"en": "2.5 m/s²", "hi": "2.5 m/s²"}]}, {"id": "physics-oscillations_Q233", "difficulty": "olympiad", "question": {"en": "[JEE Main/Adv] For Oscillations: if Z = A^1 B^1 / C^1 with % errors 2.6%, 0.2%, 0.5%, maximum % error in Z is:", "hi": "[JEE Main/Adv] दोलन: यदि Z = A^1 B^1 / C^1 में % त्रुटियाँ क्रमशः 2.6%, 0.2%, 0.5% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "3.3% (alt 1)", "hi": "3.3% (alt 1)"}, {"en": "4.7%", "hi": "4.7%"}, {"en": "3.3%", "hi": "3.3%"}, {"en": "2.9%", "hi": "2.9%"}]}, {"id": "physics-oscillations_Q234", "difficulty": "olympiad", "question": {"en": "[JEE Adv] A particle is launched at u = 22 m/s at θ = 60° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 22 m/s व θ = 60° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "48.4 m", "hi": "48.4 m"}, {"en": "12.1 m", "hi": "12.1 m"}, {"en": "24.2 m", "hi": "24.2 m"}, {"en": "6.05 m", "hi": "6.05 m"}]}, {"id": "physics-oscillations_Q235", "difficulty": "olympiad", "question": {"en": "[JEE Main] Masses 3 kg and 29 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 3 kg व 29 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "54.38 N", "hi": "54.38 N"}, {"en": "160 N", "hi": "160 N"}, {"en": "66.38 N", "hi": "66.38 N"}, {"en": "30 N", "hi": "30 N"}]}, {"id": "physics-oscillations_Q236", "difficulty": "olympiad", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 10 kg, R = 7 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 10 kg, R = 7 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "245.0 kg·m²", "hi": "245.0 kg·m²"}, {"en": "612.5 kg·m²", "hi": "612.5 kg·m²"}, {"en": "735.0 kg·m²", "hi": "735.0 kg·m²"}, {"en": "122.5 kg·m²", "hi": "122.5 kg·m²"}]}, {"id": "physics-oscillations_Q237", "difficulty": "olympiad", "question": {"en": "[JEE Main] A reversible Carnot engine works between 1165 K and 235 K. Its maximum efficiency is:", "hi": "[JEE Main] 1165 K व 235 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "79.83%", "hi": "79.83%"}, {"en": "20.17%", "hi": "20.17%"}, {"en": "59.87%", "hi": "59.87%"}, {"en": "92.33%", "hi": "92.33%"}]}, {"id": "physics-oscillations_Q238", "difficulty": "olympiad", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 59 Ω, L = 4 H, C = 4 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 59 Ω, L = 4 H, C = 4 μF) का गुणता कारक Q है:"}, "options": [{"en": "16.95", "hi": "16.95"}, {"en": "33.9", "hi": "33.9"}, {"en": "8.47", "hi": "8.47"}, {"en": "31.95", "hi": "31.95"}]}, {"id": "physics-oscillations_Q239", "difficulty": "olympiad", "question": {"en": "[JEE Main] Sound source (840 Hz) approaches a stationary listener at 66 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 840 Hz ध्वनि स्रोत 66 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "1060.34 Hz", "hi": "1060.34 Hz"}, {"en": "703.45 Hz", "hi": "703.45 Hz"}, {"en": "840 Hz", "hi": "840 Hz"}, {"en": "1042.34 Hz", "hi": "1042.34 Hz"}]}, {"id": "physics-oscillations_Q240", "difficulty": "olympiad", "question": {"en": "[Olympiad] Block (2 kg) slides on smooth wedge (11 kg, θ = 53°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 11 kg, 53° वेज पर 2 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "7.986 m/s²", "hi": "7.986 m/s²"}, {"en": "1.566 m/s²", "hi": "1.566 m/s²"}, {"en": "1.538 m/s²", "hi": "1.538 m/s²"}, {"en": "0.783 m/s²", "hi": "0.783 m/s²"}]}, {"id": "physics-oscillations_Q241", "difficulty": "olympiad", "question": {"en": "[JEE Main/Adv] For Oscillations: if Z = A^2 B^5 / C^4 with % errors 2.7%, 2.3%, 0.7%, maximum % error in Z is:", "hi": "[JEE Main/Adv] दोलन: यदि Z = A^2 B^5 / C^4 में % त्रुटियाँ क्रमशः 2.7%, 2.3%, 0.7% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "21.1%", "hi": "21.1%"}, {"en": "19.7%", "hi": "19.7%"}, {"en": "5.7%", "hi": "5.7%"}, {"en": "3.3%", "hi": "3.3%"}]}, {"id": "physics-oscillations_Q242", "difficulty": "olympiad", "question": {"en": "[JEE Adv] A particle is launched at u = 58 m/s at θ = 75° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 58 m/s व θ = 75° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "22.53 m", "hi": "22.53 m"}, {"en": "336.4 m", "hi": "336.4 m"}, {"en": "45.06 m", "hi": "45.06 m"}, {"en": "11.27 m", "hi": "11.27 m"}]}, {"id": "physics-oscillations_Q243", "difficulty": "olympiad", "question": {"en": "[JEE Main] Masses 18 kg and 45 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 18 kg व 45 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "257.14 N", "hi": "257.14 N"}, {"en": "315 N", "hi": "315 N"}, {"en": "180 N", "hi": "180 N"}, {"en": "269.14 N", "hi": "269.14 N"}]}, {"id": "physics-oscillations_Q244", "difficulty": "olympiad", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 17 kg, R = 10 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 17 kg, R = 10 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "850.0 kg·m²", "hi": "850.0 kg·m²"}, {"en": "2550.0 kg·m²", "hi": "2550.0 kg·m²"}, {"en": "2125.0 kg·m²", "hi": "2125.0 kg·m²"}, {"en": "425.0 kg·m²", "hi": "425.0 kg·m²"}]}, {"id": "physics-oscillations_Q245", "difficulty": "olympiad", "question": {"en": "[JEE Main] A reversible Carnot engine works between 692 K and 303 K. Its maximum efficiency is:", "hi": "[JEE Main] 692 K व 303 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "68.71%", "hi": "68.71%"}, {"en": "56.21%", "hi": "56.21%"}, {"en": "43.79%", "hi": "43.79%"}, {"en": "42.16%", "hi": "42.16%"}]}, {"id": "physics-oscillations_Q246", "difficulty": "olympiad", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 76 Ω, L = 4 H, C = 1 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 76 Ω, L = 4 H, C = 1 μF) का गुणता कारक Q है:"}, "options": [{"en": "41.32", "hi": "41.32"}, {"en": "26.32", "hi": "26.32"}, {"en": "52.64", "hi": "52.64"}, {"en": "13.16", "hi": "13.16"}]}, {"id": "physics-oscillations_Q247", "difficulty": "olympiad", "question": {"en": "[JEE Main] Sound source (840 Hz) approaches a stationary listener at 72 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 840 Hz ध्वनि स्रोत 72 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "840 Hz", "hi": "840 Hz"}, {"en": "1083.67 Hz", "hi": "1083.67 Hz"}, {"en": "693.2 Hz", "hi": "693.2 Hz"}, {"en": "1065.67 Hz", "hi": "1065.67 Hz"}]}, {"id": "physics-oscillations_Q248", "difficulty": "olympiad", "question": {"en": "[Olympiad] Block (5 kg) slides on smooth wedge (9 kg, θ = 37°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 9 kg, 37° वेज पर 5 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "3.571 m/s²", "hi": "3.571 m/s²"}, {"en": "4.446 m/s²", "hi": "4.446 m/s²"}, {"en": "6.018 m/s²", "hi": "6.018 m/s²"}, {"en": "2.223 m/s²", "hi": "2.223 m/s²"}]}, {"id": "physics-oscillations_Q249", "difficulty": "olympiad", "question": {"en": "[JEE Main/Adv] For Oscillations: if Z = A^1 B^4 / C^4 with % errors 2.4%, 2.0%, 2.4%, maximum % error in Z is:", "hi": "[JEE Main/Adv] दोलन: यदि Z = A^1 B^4 / C^4 में % त्रुटियाँ क्रमशः 2.4%, 2.0%, 2.4% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "20.0%", "hi": "20.0%"}, {"en": "21.4%", "hi": "21.4%"}, {"en": "6.8%", "hi": "6.8%"}, {"en": "4.0%", "hi": "4.0%"}]}, {"id": "physics-oscillations_Q250", "difficulty": "olympiad", "question": {"en": "[JEE Adv] A particle is launched at u = 37 m/s at θ = 60° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 37 m/s व θ = 60° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "68.46 m", "hi": "68.46 m"}, {"en": "34.23 m", "hi": "34.23 m"}, {"en": "136.9 m", "hi": "136.9 m"}, {"en": "17.11 m", "hi": "17.11 m"}]}, {"id": "physics-oscillations_Q251", "difficulty": "olympiad", "question": {"en": "[JEE Main] Masses 13 kg and 27 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 13 kg व 27 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "187.5 N", "hi": "187.5 N"}, {"en": "200 N", "hi": "200 N"}, {"en": "175.5 N", "hi": "175.5 N"}, {"en": "130 N", "hi": "130 N"}]}, {"id": "physics-oscillations_Q252", "difficulty": "olympiad", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 21 kg, R = 3 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 21 kg, R = 3 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "236.25 kg·m²", "hi": "236.25 kg·m²"}, {"en": "94.5 kg·m²", "hi": "94.5 kg·m²"}, {"en": "283.5 kg·m²", "hi": "283.5 kg·m²"}, {"en": "47.25 kg·m²", "hi": "47.25 kg·m²"}]}, {"id": "physics-oscillations_Q253", "difficulty": "olympiad", "question": {"en": "[JEE Main] A reversible Carnot engine works between 1043 K and 250 K. Its maximum efficiency is:", "hi": "[JEE Main] 1043 K व 250 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "76.03%", "hi": "76.03%"}, {"en": "57.02%", "hi": "57.02%"}, {"en": "88.53%", "hi": "88.53%"}, {"en": "23.97%", "hi": "23.97%"}]}, {"id": "physics-oscillations_Q254", "difficulty": "olympiad", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 56 Ω, L = 1 H, C = 2 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 56 Ω, L = 1 H, C = 2 μF) का गुणता कारक Q है:"}, "options": [{"en": "25.26", "hi": "25.26"}, {"en": "12.63", "hi": "12.63"}, {"en": "6.32", "hi": "6.32"}, {"en": "27.63", "hi": "27.63"}]}, {"id": "physics-oscillations_Q255", "difficulty": "olympiad", "question": {"en": "[JEE Main] Sound source (780 Hz) approaches a stationary listener at 63 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 780 Hz ध्वनि स्रोत 63 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "658.06 Hz", "hi": "658.06 Hz"}, {"en": "780 Hz", "hi": "780 Hz"}, {"en": "957.4 Hz", "hi": "957.4 Hz"}, {"en": "975.4 Hz", "hi": "975.4 Hz"}]}, {"id": "physics-oscillations_Q256", "difficulty": "olympiad", "question": {"en": "[JEE Main/Adv] For Oscillations: if Z = A^1 B^2 / C^2 with % errors 2.7%, 1.7%, 3.4%, maximum % error in Z is:", "hi": "[JEE Main/Adv] दोलन: यदि Z = A^1 B^2 / C^2 में % त्रुटियाँ क्रमशः 2.7%, 1.7%, 3.4% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "14.3%", "hi": "14.3%"}, {"en": "6.1%", "hi": "6.1%"}, {"en": "12.9%", "hi": "12.9%"}, {"en": "7.8%", "hi": "7.8%"}]}, {"id": "physics-oscillations_Q257", "difficulty": "olympiad", "question": {"en": "[JEE Main] Masses 18 kg and 19 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 18 kg व 19 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "196.86 N", "hi": "196.86 N"}, {"en": "184.86 N", "hi": "184.86 N"}, {"en": "180 N", "hi": "180 N"}, {"en": "185 N", "hi": "185 N"}]}, {"id": "physics-oscillations_Q258", "difficulty": "olympiad", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 9 kg, R = 6 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 9 kg, R = 6 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "486.0 kg·m²", "hi": "486.0 kg·m²"}, {"en": "405.0 kg·m²", "hi": "405.0 kg·m²"}, {"en": "162.0 kg·m²", "hi": "162.0 kg·m²"}, {"en": "81.0 kg·m²", "hi": "81.0 kg·m²"}]}, {"id": "physics-oscillations_Q259", "difficulty": "olympiad", "question": {"en": "[JEE Main] A reversible Carnot engine works between 576 K and 299 K. Its maximum efficiency is:", "hi": "[JEE Main] 576 K व 299 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "51.91%", "hi": "51.91%"}, {"en": "60.59%", "hi": "60.59%"}, {"en": "36.07%", "hi": "36.07%"}, {"en": "48.09%", "hi": "48.09%"}]}, {"id": "physics-oscillations_Q260", "difficulty": "olympiad", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 73 Ω, L = 6 H, C = 10 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 73 Ω, L = 6 H, C = 10 μF) का गुणता कारक Q है:"}, "options": [{"en": "25.61", "hi": "25.61"}, {"en": "10.61", "hi": "10.61"}, {"en": "21.22", "hi": "21.22"}, {"en": "5.3", "hi": "5.3"}]}, {"id": "physics-oscillations_Q261", "difficulty": "olympiad", "question": {"en": "[JEE Main] Sound source (431 Hz) approaches a stationary listener at 65 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 431 Hz ध्वनि स्रोत 65 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "431 Hz", "hi": "431 Hz"}, {"en": "550.87 Hz", "hi": "550.87 Hz"}, {"en": "532.87 Hz", "hi": "532.87 Hz"}, {"en": "361.83 Hz", "hi": "361.83 Hz"}]}, {"id": "physics-oscillations_Q262", "difficulty": "olympiad", "question": {"en": "[Olympiad] Block (5 kg) slides on smooth wedge (6 kg, θ = 60°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 6 kg, 60° वेज पर 5 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "4.442 m/s²", "hi": "4.442 m/s²"}, {"en": "2.221 m/s²", "hi": "2.221 m/s²"}, {"en": "8.66 m/s²", "hi": "8.66 m/s²"}, {"en": "4.545 m/s²", "hi": "4.545 m/s²"}]}, {"id": "physics-oscillations_Q263", "difficulty": "olympiad", "question": {"en": "[JEE Main/Adv] For Oscillations: if Z = A^2 B^1 / C^4 with % errors 1.4%, 1.9%, 1.7%, maximum % error in Z is:", "hi": "[JEE Main/Adv] दोलन: यदि Z = A^2 B^1 / C^4 में % त्रुटियाँ क्रमशः 1.4%, 1.9%, 1.7% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "11.5%", "hi": "11.5%"}, {"en": "7.7%", "hi": "7.7%"}, {"en": "5.0%", "hi": "5.0%"}, {"en": "12.9%", "hi": "12.9%"}]}, {"id": "physics-oscillations_Q264", "difficulty": "olympiad", "question": {"en": "[JEE Adv] A particle is launched at u = 43 m/s at θ = 37° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 43 m/s व θ = 37° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "184.9 m", "hi": "184.9 m"}, {"en": "235.86 m", "hi": "235.86 m"}, {"en": "58.97 m", "hi": "58.97 m"}, {"en": "117.93 m", "hi": "117.93 m"}]}, {"id": "physics-oscillations_Q265", "difficulty": "olympiad", "question": {"en": "[JEE Main] Masses 6 kg and 44 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 6 kg व 44 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "250 N", "hi": "250 N"}, {"en": "60 N", "hi": "60 N"}, {"en": "117.6 N", "hi": "117.6 N"}, {"en": "105.6 N", "hi": "105.6 N"}]}, {"id": "physics-oscillations_Q266", "difficulty": "olympiad", "question": {"en": "[JEE Main] A reversible Carnot engine works between 681 K and 382 K. Its maximum efficiency is:", "hi": "[JEE Main] 681 K व 382 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "56.41%", "hi": "56.41%"}, {"en": "32.93%", "hi": "32.93%"}, {"en": "43.91%", "hi": "43.91%"}, {"en": "56.09%", "hi": "56.09%"}]}, {"id": "physics-oscillations_Q267", "difficulty": "olympiad", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 29 Ω, L = 6 H, C = 4 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 29 Ω, L = 6 H, C = 4 μF) का गुणता कारक Q है:"}, "options": [{"en": "42.23", "hi": "42.23"}, {"en": "21.11", "hi": "21.11"}, {"en": "84.46", "hi": "84.46"}, {"en": "57.23", "hi": "57.23"}]}, {"id": "physics-oscillations_Q268", "difficulty": "olympiad", "question": {"en": "[JEE Main] Sound source (716 Hz) approaches a stationary listener at 78 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 716 Hz ध्वनि स्रोत 78 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "716 Hz", "hi": "716 Hz"}, {"en": "929.16 Hz", "hi": "929.16 Hz"}, {"en": "947.16 Hz", "hi": "947.16 Hz"}, {"en": "582.39 Hz", "hi": "582.39 Hz"}]}, {"id": "physics-oscillations_Q269", "difficulty": "olympiad", "question": {"en": "[Olympiad] Block (3 kg) slides on smooth wedge (2 kg, θ = 45°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 2 kg, 45° वेज पर 3 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "8.572 m/s²", "hi": "8.572 m/s²"}, {"en": "6.0 m/s²", "hi": "6.0 m/s²"}, {"en": "7.071 m/s²", "hi": "7.071 m/s²"}, {"en": "4.286 m/s²", "hi": "4.286 m/s²"}]}, {"id": "physics-oscillations_Q270", "difficulty": "olympiad", "question": {"en": "[JEE Main/Adv] For Oscillations: if Z = A^4 B^1 / C^3 with % errors 0.4%, 2.3%, 1.7%, maximum % error in Z is:", "hi": "[JEE Main/Adv] दोलन: यदि Z = A^4 B^1 / C^3 में % त्रुटियाँ क्रमशः 0.4%, 2.3%, 1.7% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "9.0% (alt 1)", "hi": "9.0% (alt 1)"}, {"en": "4.4%", "hi": "4.4%"}, {"en": "10.4%", "hi": "10.4%"}, {"en": "9.0%", "hi": "9.0%"}]}, {"id": "physics-oscillations_Q271", "difficulty": "olympiad", "question": {"en": "[JEE Adv] A particle is launched at u = 29 m/s at θ = 60° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 29 m/s व θ = 60° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "42.06 m", "hi": "42.06 m"}, {"en": "84.1 m", "hi": "84.1 m"}, {"en": "10.52 m", "hi": "10.52 m"}, {"en": "21.03 m", "hi": "21.03 m"}]}, {"id": "physics-oscillations_Q272", "difficulty": "olympiad", "question": {"en": "[JEE Main] Masses 13 kg and 22 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 13 kg व 22 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "163.43 N", "hi": "163.43 N"}, {"en": "175 N", "hi": "175 N"}, {"en": "175.43 N", "hi": "175.43 N"}, {"en": "130 N", "hi": "130 N"}]}, {"id": "physics-oscillations_Q273", "difficulty": "olympiad", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 18 kg, R = 10 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 18 kg, R = 10 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "900.0 kg·m²", "hi": "900.0 kg·m²"}, {"en": "2250.0 kg·m²", "hi": "2250.0 kg·m²"}, {"en": "2700.0 kg·m²", "hi": "2700.0 kg·m²"}, {"en": "450.0 kg·m²", "hi": "450.0 kg·m²"}]}, {"id": "physics-oscillations_Q274", "difficulty": "olympiad", "question": {"en": "[JEE Main] A reversible Carnot engine works between 918 K and 405 K. Its maximum efficiency is:", "hi": "[JEE Main] 918 K व 405 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "68.38%", "hi": "68.38%"}, {"en": "41.91%", "hi": "41.91%"}, {"en": "44.12%", "hi": "44.12%"}, {"en": "55.88%", "hi": "55.88%"}]}, {"id": "physics-oscillations_Q275", "difficulty": "olympiad", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 57 Ω, L = 1 H, C = 25 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 57 Ω, L = 1 H, C = 25 μF) का गुणता कारक Q है:"}, "options": [{"en": "18.51", "hi": "18.51"}, {"en": "7.02", "hi": "7.02"}, {"en": "1.75", "hi": "1.75"}, {"en": "3.51", "hi": "3.51"}]}, {"id": "physics-oscillations_Q276", "difficulty": "olympiad", "question": {"en": "[JEE Main] Sound source (334 Hz) approaches a stationary listener at 50 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 334 Hz ध्वनि स्रोत 50 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "291.18 Hz", "hi": "291.18 Hz"}, {"en": "334 Hz", "hi": "334 Hz"}, {"en": "391.59 Hz", "hi": "391.59 Hz"}, {"en": "409.59 Hz", "hi": "409.59 Hz"}]}, {"id": "physics-oscillations_Q277", "difficulty": "olympiad", "question": {"en": "[Olympiad] Block (4 kg) slides on smooth wedge (3 kg, θ = 53°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 3 kg, 53° वेज पर 4 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "7.986 m/s²", "hi": "7.986 m/s²"}, {"en": "3.463 m/s²", "hi": "3.463 m/s²"}, {"en": "5.714 m/s²", "hi": "5.714 m/s²"}, {"en": "6.926 m/s²", "hi": "6.926 m/s²"}]}, {"id": "physics-oscillations_Q278", "difficulty": "olympiad", "question": {"en": "[JEE Main/Adv] For Oscillations: if Z = A^3 B^3 / C^3 with % errors 3.0%, 1.8%, 1.0%, maximum % error in Z is:", "hi": "[JEE Main/Adv] दोलन: यदि Z = A^3 B^3 / C^3 में % त्रुटियाँ क्रमशः 3.0%, 1.8%, 1.0% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "5.8%", "hi": "5.8%"}, {"en": "18.8%", "hi": "18.8%"}, {"en": "6.6%", "hi": "6.6%"}, {"en": "17.4%", "hi": "17.4%"}]}, {"id": "physics-oscillations_Q279", "difficulty": "olympiad", "question": {"en": "[JEE Adv] A particle is launched at u = 13 m/s at θ = 75° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 13 m/s व θ = 75° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "2.26 m", "hi": "2.26 m"}, {"en": "1.13 m", "hi": "1.13 m"}, {"en": "16.9 m", "hi": "16.9 m"}, {"en": "0.56 m", "hi": "0.56 m"}]}, {"id": "physics-oscillations_Q280", "difficulty": "olympiad", "question": {"en": "[JEE Main] Masses 11 kg and 19 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 11 kg व 19 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "110 N", "hi": "110 N"}, {"en": "139.33 N", "hi": "139.33 N"}, {"en": "150 N", "hi": "150 N"}, {"en": "151.33 N", "hi": "151.33 N"}]}, {"id": "physics-oscillations_Q281", "difficulty": "olympiad", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 17 kg, R = 1 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 17 kg, R = 1 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "25.5 kg·m²", "hi": "25.5 kg·m²"}, {"en": "4.25 kg·m²", "hi": "4.25 kg·m²"}, {"en": "8.5 kg·m²", "hi": "8.5 kg·m²"}, {"en": "21.25 kg·m²", "hi": "21.25 kg·m²"}]}, {"id": "physics-oscillations_Q282", "difficulty": "olympiad", "question": {"en": "[JEE Main] A reversible Carnot engine works between 702 K and 326 K. Its maximum efficiency is:", "hi": "[JEE Main] 702 K व 326 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "66.06%", "hi": "66.06%"}, {"en": "40.17%", "hi": "40.17%"}, {"en": "46.44%", "hi": "46.44%"}, {"en": "53.56%", "hi": "53.56%"}]}, {"id": "physics-oscillations_Q283", "difficulty": "olympiad", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 58 Ω, L = 9 H, C = 2 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 58 Ω, L = 9 H, C = 2 μF) का गुणता कारक Q है:"}, "options": [{"en": "73.14", "hi": "73.14"}, {"en": "18.29", "hi": "18.29"}, {"en": "36.57", "hi": "36.57"}, {"en": "51.57", "hi": "51.57"}]}, {"id": "physics-oscillations_Q284", "difficulty": "olympiad", "question": {"en": "[JEE Main] Sound source (512 Hz) approaches a stationary listener at 25 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 512 Hz ध्वनि स्रोत 25 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "476.93 Hz", "hi": "476.93 Hz"}, {"en": "552.63 Hz", "hi": "552.63 Hz"}, {"en": "570.63 Hz", "hi": "570.63 Hz"}, {"en": "512 Hz", "hi": "512 Hz"}]}, {"id": "physics-oscillations_Q285", "difficulty": "olympiad", "question": {"en": "[Olympiad] Block (2 kg) slides on smooth wedge (5 kg, θ = 37°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 5 kg, 37° वेज पर 2 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "3.358 m/s²", "hi": "3.358 m/s²"}, {"en": "1.679 m/s²", "hi": "1.679 m/s²"}, {"en": "6.018 m/s²", "hi": "6.018 m/s²"}, {"en": "2.857 m/s²", "hi": "2.857 m/s²"}]}, {"id": "physics-oscillations_Q286", "difficulty": "olympiad", "question": {"en": "[JEE Main/Adv] For Oscillations: if Z = A^5 B^2 / C^4 with % errors 3.1%, 2.3%, 1.9%, maximum % error in Z is:", "hi": "[JEE Main/Adv] दोलन: यदि Z = A^5 B^2 / C^4 में % त्रुटियाँ क्रमशः 3.1%, 2.3%, 1.9% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "7.3%", "hi": "7.3%"}, {"en": "27.7%", "hi": "27.7%"}, {"en": "29.1%", "hi": "29.1%"}, {"en": "18.5%", "hi": "18.5%"}]}, {"id": "physics-oscillations_Q287", "difficulty": "olympiad", "question": {"en": "[JEE Adv] A particle is launched at u = 54 m/s at θ = 15° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 54 m/s व θ = 15° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "136.03 m", "hi": "136.03 m"}, {"en": "272.07 m", "hi": "272.07 m"}, {"en": "544.14 m", "hi": "544.14 m"}, {"en": "291.6 m", "hi": "291.6 m"}]}, {"id": "physics-oscillations_Q288", "difficulty": "olympiad", "question": {"en": "[JEE Main] Masses 18 kg and 39 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 18 kg व 39 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "258.32 N", "hi": "258.32 N"}, {"en": "246.32 N", "hi": "246.32 N"}, {"en": "285 N", "hi": "285 N"}, {"en": "180 N", "hi": "180 N"}]}, {"id": "physics-oscillations_Q289", "difficulty": "olympiad", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 22 kg, R = 5 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 22 kg, R = 5 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "137.5 kg·m²", "hi": "137.5 kg·m²"}, {"en": "275.0 kg·m²", "hi": "275.0 kg·m²"}, {"en": "687.5 kg·m²", "hi": "687.5 kg·m²"}, {"en": "825.0 kg·m²", "hi": "825.0 kg·m²"}]}, {"id": "physics-oscillations_Q290", "difficulty": "olympiad", "question": {"en": "[JEE Main] A reversible Carnot engine works between 907 K and 209 K. Its maximum efficiency is:", "hi": "[JEE Main] 907 K व 209 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "76.96%", "hi": "76.96%"}, {"en": "89.46%", "hi": "89.46%"}, {"en": "23.04%", "hi": "23.04%"}, {"en": "57.72%", "hi": "57.72%"}]}, {"id": "physics-oscillations_Q291", "difficulty": "olympiad", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 72 Ω, L = 6 H, C = 10 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 72 Ω, L = 6 H, C = 10 μF) का गुणता कारक Q है:"}, "options": [{"en": "10.76", "hi": "10.76"}, {"en": "5.38", "hi": "5.38"}, {"en": "25.76", "hi": "25.76"}, {"en": "21.52", "hi": "21.52"}]}, {"id": "physics-oscillations_Q292", "difficulty": "olympiad", "question": {"en": "[JEE Main] Sound source (745 Hz) approaches a stationary listener at 11 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 745 Hz ध्वनि स्रोत 11 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "721.65 Hz", "hi": "721.65 Hz"}, {"en": "745 Hz", "hi": "745 Hz"}, {"en": "787.91 Hz", "hi": "787.91 Hz"}, {"en": "769.91 Hz", "hi": "769.91 Hz"}]}, {"id": "physics-oscillations_Q293", "difficulty": "olympiad", "question": {"en": "[Olympiad] Block (4 kg) slides on smooth wedge (13 kg, θ = 37°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 13 kg, 37° वेज पर 4 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "2.662 m/s²", "hi": "2.662 m/s²"}, {"en": "1.331 m/s²", "hi": "1.331 m/s²"}, {"en": "6.018 m/s²", "hi": "6.018 m/s²"}, {"en": "2.353 m/s²", "hi": "2.353 m/s²"}]}, {"id": "physics-oscillations_Q294", "difficulty": "olympiad", "question": {"en": "[JEE Main/Adv] For Oscillations: if Z = A^1 B^1 / C^3 with % errors 3.4%, 1.9%, 1.4%, maximum % error in Z is:", "hi": "[JEE Main/Adv] दोलन: यदि Z = A^1 B^1 / C^3 में % त्रुटियाँ क्रमशः 3.4%, 1.9%, 1.4% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "10.9%", "hi": "10.9%"}, {"en": "6.7%", "hi": "6.7%"}, {"en": "9.5%", "hi": "9.5%"}, {"en": "5.7%", "hi": "5.7%"}]}, {"id": "physics-oscillations_Q295", "difficulty": "olympiad", "question": {"en": "[JEE Adv] A particle is launched at u = 14 m/s at θ = 30° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 14 m/s व θ = 30° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "19.6 m", "hi": "19.6 m"}, {"en": "7.35 m", "hi": "7.35 m"}, {"en": "14.7 m", "hi": "14.7 m"}, {"en": "29.4 m", "hi": "29.4 m"}]}, {"id": "physics-oscillations_Q296", "difficulty": "olympiad", "question": {"en": "[JEE Main] Masses 17 kg and 37 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 17 kg व 37 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "170 N", "hi": "170 N"}, {"en": "270 N", "hi": "270 N"}, {"en": "244.96 N", "hi": "244.96 N"}, {"en": "232.96 N", "hi": "232.96 N"}]}, {"id": "physics-oscillations_Q297", "difficulty": "olympiad", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 7 kg, R = 11 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 7 kg, R = 11 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "1270.5 kg·m²", "hi": "1270.5 kg·m²"}, {"en": "423.5 kg·m²", "hi": "423.5 kg·m²"}, {"en": "1058.75 kg·m²", "hi": "1058.75 kg·m²"}, {"en": "211.75 kg·m²", "hi": "211.75 kg·m²"}]}, {"id": "physics-oscillations_Q298", "difficulty": "olympiad", "question": {"en": "[JEE Main] A reversible Carnot engine works between 732 K and 296 K. Its maximum efficiency is:", "hi": "[JEE Main] 732 K व 296 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "59.56%", "hi": "59.56%"}, {"en": "44.67%", "hi": "44.67%"}, {"en": "40.44%", "hi": "40.44%"}, {"en": "72.06%", "hi": "72.06%"}]}, {"id": "physics-oscillations_Q299", "difficulty": "olympiad", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 78 Ω, L = 4 H, C = 10 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 78 Ω, L = 4 H, C = 10 μF) का गुणता कारक Q है:"}, "options": [{"en": "4.05", "hi": "4.05"}, {"en": "8.11", "hi": "8.11"}, {"en": "23.11", "hi": "23.11"}, {"en": "16.22", "hi": "16.22"}]}, {"id": "physics-oscillations_Q300", "difficulty": "olympiad", "question": {"en": "[JEE Main] Sound source (880 Hz) approaches a stationary listener at 82 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 880 Hz ध्वनि स्रोत 82 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "1159.69 Hz", "hi": "1159.69 Hz"}, {"en": "709.0 Hz", "hi": "709.0 Hz"}, {"en": "1177.69 Hz", "hi": "1177.69 Hz"}, {"en": "880 Hz", "hi": "880 Hz"}]}], "answerKeys": {"physics-oscillations_Q001": {"correctOption": 3, "explanation": {"en": "v_top = 19 cos30°, R = v_top²/g = 27.08 m.", "hi": "R = (u cos30°)²/g = 27.08 m।"}, "steps": {"en": ["At peak, v = 19 cos30°.", "R = v²/10 = 27.08 m."], "hi": ["शीर्ष पर v = 19 cos30°।", "R = 27.08 m।"]}}, "physics-oscillations_Q002": {"correctOption": 0, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 55.0 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 55.0 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 55.0 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 55.0 N।"]}}, "physics-oscillations_Q003": {"correctOption": 0, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 1625.0 kg·m².", "hi": "I = 1.25 MR² = 1625.0 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 1625.0 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 1625.0 kg·m²।"]}}, "physics-oscillations_Q004": {"correctOption": 2, "explanation": {"en": "η = (1 − 229/1072)×100% = 78.64%.", "hi": "η = (1 − 229/1072)×100% = 78.64%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 78.64%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 78.64%।"]}}, "physics-oscillations_Q005": {"correctOption": 3, "explanation": {"en": "Q = (1/R)√(L/C) = 73.49.", "hi": "Q = (1/R)√(L/C) = 73.49।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 73.49."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 73.49।"]}}, "physics-oscillations_Q006": {"correctOption": 0, "explanation": {"en": "f′ = f·v/(v − v_s) = 450.72 Hz.", "hi": "f′ = 450.72 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 450.72 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 450.72 Hz।"]}}, "physics-oscillations_Q007": {"correctOption": 1, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 7.423 m/s².", "hi": "a_w = 7.423 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 7.423 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 7.423 m/s²।"]}}, "physics-oscillations_Q008": {"correctOption": 2, "explanation": {"en": "ΔZ/Z = 5(1.9%) + 5(1.0%) + 2(2.3%) = 19.1%.", "hi": "ΔZ/Z = 19.1%।"}, "steps": {"en": ["Sum weighted % errors: 5(1.9)+5(1.0)+2(2.3).", "Total = 19.1%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 19.1%।"]}}, "physics-oscillations_Q009": {"correctOption": 2, "explanation": {"en": "v_top = 33 cos53°, R = v_top²/g = 39.44 m.", "hi": "R = (u cos53°)²/g = 39.44 m।"}, "steps": {"en": ["At peak, v = 33 cos53°.", "R = v²/10 = 39.44 m."], "hi": ["शीर्ष पर v = 33 cos53°।", "R = 39.44 m।"]}}, "physics-oscillations_Q010": {"correctOption": 1, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 181.4 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 181.4 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 181.4 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 181.4 N।"]}}, "physics-oscillations_Q011": {"correctOption": 0, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 18.75 kg·m².", "hi": "I = 1.25 MR² = 18.75 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 18.75 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 18.75 kg·m²।"]}}, "physics-oscillations_Q012": {"correctOption": 3, "explanation": {"en": "η = (1 − 274/1015)×100% = 73.0%.", "hi": "η = (1 − 274/1015)×100% = 73.0%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 73.0%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 73.0%।"]}}, "physics-oscillations_Q013": {"correctOption": 0, "explanation": {"en": "Q = (1/R)√(L/C) = 123.72.", "hi": "Q = (1/R)√(L/C) = 123.72।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 123.72."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 123.72।"]}}, "physics-oscillations_Q014": {"correctOption": 3, "explanation": {"en": "f′ = f·v/(v − v_s) = 404.15 Hz.", "hi": "f′ = 404.15 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 404.15 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 404.15 Hz।"]}}, "physics-oscillations_Q015": {"correctOption": 3, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 0.673 m/s².", "hi": "a_w = 0.673 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 0.673 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 0.673 m/s²।"]}}, "physics-oscillations_Q016": {"correctOption": 3, "explanation": {"en": "ΔZ/Z = 5(1.4%) + 4(2.7%) + 1(2.9%) = 20.7%.", "hi": "ΔZ/Z = 20.7%।"}, "steps": {"en": ["Sum weighted % errors: 5(1.4)+4(2.7)+1(2.9).", "Total = 20.7%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 20.7%।"]}}, "physics-oscillations_Q017": {"correctOption": 0, "explanation": {"en": "v_top = 44 cos37°, R = v_top²/g = 123.48 m.", "hi": "R = (u cos37°)²/g = 123.48 m।"}, "steps": {"en": ["At peak, v = 44 cos37°.", "R = v²/10 = 123.48 m."], "hi": ["शीर्ष पर v = 44 cos37°।", "R = 123.48 m।"]}}, "physics-oscillations_Q018": {"correctOption": 1, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 228.57 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 228.57 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 228.57 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 228.57 N।"]}}, "physics-oscillations_Q019": {"correctOption": 3, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 93.75 kg·m².", "hi": "I = 1.25 MR² = 93.75 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 93.75 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 93.75 kg·m²।"]}}, "physics-oscillations_Q020": {"correctOption": 1, "explanation": {"en": "η = (1 − 351/558)×100% = 37.1%.", "hi": "η = (1 − 351/558)×100% = 37.1%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 37.1%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 37.1%।"]}}, "physics-oscillations_Q021": {"correctOption": 3, "explanation": {"en": "Q = (1/R)√(L/C) = 16.67.", "hi": "Q = (1/R)√(L/C) = 16.67।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 16.67."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 16.67।"]}}, "physics-oscillations_Q022": {"correctOption": 3, "explanation": {"en": "f′ = f·v/(v − v_s) = 318.06 Hz.", "hi": "f′ = 318.06 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 318.06 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 318.06 Hz।"]}}, "physics-oscillations_Q023": {"correctOption": 1, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 5.556 m/s².", "hi": "a_w = 5.556 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 5.556 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 5.556 m/s²।"]}}, "physics-oscillations_Q024": {"correctOption": 2, "explanation": {"en": "ΔZ/Z = 3(1.8%) + 5(3.1%) + 2(0.2%) = 21.3%.", "hi": "ΔZ/Z = 21.3%।"}, "steps": {"en": ["Sum weighted % errors: 3(1.8)+5(3.1)+2(0.2).", "Total = 21.3%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 21.3%।"]}}, "physics-oscillations_Q025": {"correctOption": 2, "explanation": {"en": "v_top = 45 cos60°, R = v_top²/g = 50.63 m.", "hi": "R = (u cos60°)²/g = 50.63 m।"}, "steps": {"en": ["At peak, v = 45 cos60°.", "R = v²/10 = 50.63 m."], "hi": ["शीर्ष पर v = 45 cos60°।", "R = 50.63 m।"]}}, "physics-oscillations_Q026": {"correctOption": 1, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 160.0 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 160.0 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 160.0 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 160.0 N।"]}}, "physics-oscillations_Q027": {"correctOption": 2, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 1225.0 kg·m².", "hi": "I = 1.25 MR² = 1225.0 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 1225.0 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 1225.0 kg·m²।"]}}, "physics-oscillations_Q028": {"correctOption": 2, "explanation": {"en": "η = (1 − 293/760)×100% = 61.45%.", "hi": "η = (1 − 293/760)×100% = 61.45%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 61.45%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 61.45%।"]}}, "physics-oscillations_Q029": {"correctOption": 2, "explanation": {"en": "Q = (1/R)√(L/C) = 83.67.", "hi": "Q = (1/R)√(L/C) = 83.67।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 83.67."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 83.67।"]}}, "physics-oscillations_Q030": {"correctOption": 2, "explanation": {"en": "f′ = f·v/(v − v_s) = 1002.88 Hz.", "hi": "f′ = 1002.88 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 1002.88 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 1002.88 Hz।"]}}, "physics-oscillations_Q031": {"correctOption": 2, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 1.0 m/s².", "hi": "a_w = 1.0 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 1.0 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 1.0 m/s²।"]}}, "physics-oscillations_Q032": {"correctOption": 3, "explanation": {"en": "ΔZ/Z = 5(3.3%) + 5(2.2%) + 4(1.8%) = 34.7%.", "hi": "ΔZ/Z = 34.7%।"}, "steps": {"en": ["Sum weighted % errors: 5(3.3)+5(2.2)+4(1.8).", "Total = 34.7%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 34.7%।"]}}, "physics-oscillations_Q033": {"correctOption": 1, "explanation": {"en": "v_top = 11 cos75°, R = v_top²/g = 0.81 m.", "hi": "R = (u cos75°)²/g = 0.81 m।"}, "steps": {"en": ["At peak, v = 11 cos75°.", "R = v²/10 = 0.81 m."], "hi": ["शीर्ष पर v = 11 cos75°।", "R = 0.81 m।"]}}, "physics-oscillations_Q034": {"correctOption": 1, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 37.58 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 37.58 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 37.58 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 37.58 N।"]}}, "physics-oscillations_Q035": {"correctOption": 3, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 112.5 kg·m².", "hi": "I = 1.25 MR² = 112.5 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 112.5 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 112.5 kg·m²।"]}}, "physics-oscillations_Q036": {"correctOption": 1, "explanation": {"en": "η = (1 − 275/1150)×100% = 76.09%.", "hi": "η = (1 − 275/1150)×100% = 76.09%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 76.09%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 76.09%।"]}}, "physics-oscillations_Q037": {"correctOption": 1, "explanation": {"en": "Q = (1/R)√(L/C) = 600.0.", "hi": "Q = (1/R)√(L/C) = 600.0।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 600.0."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 600.0।"]}}, "physics-oscillations_Q038": {"correctOption": 0, "explanation": {"en": "f′ = f·v/(v − v_s) = 666.48 Hz.", "hi": "f′ = 666.48 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 666.48 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 666.48 Hz।"]}}, "physics-oscillations_Q039": {"correctOption": 1, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 1.237 m/s².", "hi": "a_w = 1.237 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 1.237 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 1.237 m/s²।"]}}, "physics-oscillations_Q040": {"correctOption": 1, "explanation": {"en": "ΔZ/Z = 6(1.8%) + 3(1.9%) + 2(0.2%) = 16.9%.", "hi": "ΔZ/Z = 16.9%।"}, "steps": {"en": ["Sum weighted % errors: 6(1.8)+3(1.9)+2(0.2).", "Total = 16.9%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 16.9%।"]}}, "physics-oscillations_Q041": {"correctOption": 1, "explanation": {"en": "v_top = 54 cos30°, R = v_top²/g = 218.7 m.", "hi": "R = (u cos30°)²/g = 218.7 m।"}, "steps": {"en": ["At peak, v = 54 cos30°.", "R = v²/10 = 218.7 m."], "hi": ["शीर्ष पर v = 54 cos30°।", "R = 218.7 m।"]}}, "physics-oscillations_Q042": {"correctOption": 1, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 152.38 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 152.38 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 152.38 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 152.38 N।"]}}, "physics-oscillations_Q043": {"correctOption": 2, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 440.0 kg·m².", "hi": "I = 1.25 MR² = 440.0 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 440.0 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 440.0 kg·m²।"]}}, "physics-oscillations_Q044": {"correctOption": 1, "explanation": {"en": "η = (1 − 238/862)×100% = 72.39%.", "hi": "η = (1 − 238/862)×100% = 72.39%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 72.39%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 72.39%।"]}}, "physics-oscillations_Q045": {"correctOption": 3, "explanation": {"en": "Q = (1/R)√(L/C) = 8.6.", "hi": "Q = (1/R)√(L/C) = 8.6।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 8.6."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 8.6।"]}}, "physics-oscillations_Q046": {"correctOption": 3, "explanation": {"en": "f′ = f·v/(v − v_s) = 737.06 Hz.", "hi": "f′ = 737.06 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 737.06 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 737.06 Hz।"]}}, "physics-oscillations_Q047": {"correctOption": 1, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 2.0 m/s².", "hi": "a_w = 2.0 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 2.0 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 2.0 m/s²।"]}}, "physics-oscillations_Q048": {"correctOption": 0, "explanation": {"en": "ΔZ/Z = 6(2.0%) + 5(2.2%) + 2(3.2%) = 29.4%.", "hi": "ΔZ/Z = 29.4%।"}, "steps": {"en": ["Sum weighted % errors: 6(2.0)+5(2.2)+2(3.2).", "Total = 29.4%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 29.4%।"]}}, "physics-oscillations_Q049": {"correctOption": 2, "explanation": {"en": "v_top = 53 cos60°, R = v_top²/g = 70.23 m.", "hi": "R = (u cos60°)²/g = 70.23 m।"}, "steps": {"en": ["At peak, v = 53 cos60°.", "R = v²/10 = 70.23 m."], "hi": ["शीर्ष पर v = 53 cos60°।", "R = 70.23 m।"]}}, "physics-oscillations_Q050": {"correctOption": 1, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 103.7 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 103.7 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 103.7 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 103.7 N।"]}}, "physics-oscillations_Q051": {"correctOption": 0, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 258.75 kg·m².", "hi": "I = 1.25 MR² = 258.75 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 258.75 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 258.75 kg·m²।"]}}, "physics-oscillations_Q052": {"correctOption": 2, "explanation": {"en": "η = (1 − 398/856)×100% = 53.5%.", "hi": "η = (1 − 398/856)×100% = 53.5%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 53.5%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 53.5%।"]}}, "physics-oscillations_Q053": {"correctOption": 3, "explanation": {"en": "Q = (1/R)√(L/C) = 86.0.", "hi": "Q = (1/R)√(L/C) = 86.0।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 86.0."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 86.0।"]}}, "physics-oscillations_Q054": {"correctOption": 2, "explanation": {"en": "f′ = f·v/(v − v_s) = 640.29 Hz.", "hi": "f′ = 640.29 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 640.29 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 640.29 Hz।"]}}, "physics-oscillations_Q055": {"correctOption": 2, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 0.653 m/s².", "hi": "a_w = 0.653 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 0.653 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 0.653 m/s²।"]}}, "physics-oscillations_Q056": {"correctOption": 1, "explanation": {"en": "ΔZ/Z = 6(0.3%) + 5(1.7%) + 3(1.0%) = 13.3%.", "hi": "ΔZ/Z = 13.3%।"}, "steps": {"en": ["Sum weighted % errors: 6(0.3)+5(1.7)+3(1.0).", "Total = 13.3%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 13.3%।"]}}, "physics-oscillations_Q057": {"correctOption": 1, "explanation": {"en": "v_top = 46 cos75°, R = v_top²/g = 14.17 m.", "hi": "R = (u cos75°)²/g = 14.17 m।"}, "steps": {"en": ["At peak, v = 46 cos75°.", "R = v²/10 = 14.17 m."], "hi": ["शीर्ष पर v = 46 cos75°।", "R = 14.17 m।"]}}, "physics-oscillations_Q058": {"correctOption": 0, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 202.38 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 202.38 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 202.38 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 202.38 N।"]}}, "physics-oscillations_Q059": {"correctOption": 1, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 191.25 kg·m².", "hi": "I = 1.25 MR² = 191.25 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 191.25 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 191.25 kg·m²।"]}}, "physics-oscillations_Q060": {"correctOption": 0, "explanation": {"en": "η = (1 − 397/980)×100% = 59.49%.", "hi": "η = (1 − 397/980)×100% = 59.49%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 59.49%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 59.49%।"]}}, "physics-oscillations_Q061": {"correctOption": 3, "explanation": {"en": "Q = (1/R)√(L/C) = 44.54.", "hi": "Q = (1/R)√(L/C) = 44.54।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 44.54."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 44.54।"]}}, "physics-oscillations_Q062": {"correctOption": 0, "explanation": {"en": "f′ = f·v/(v − v_s) = 1075.78 Hz.", "hi": "f′ = 1075.78 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 1075.78 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 1075.78 Hz।"]}}, "physics-oscillations_Q063": {"correctOption": 3, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 2.148 m/s².", "hi": "a_w = 2.148 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 2.148 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 2.148 m/s²।"]}}, "physics-oscillations_Q064": {"correctOption": 0, "explanation": {"en": "ΔZ/Z = 4(0.4%) + 1(1.6%) + 1(0.6%) = 3.8%.", "hi": "ΔZ/Z = 3.8%।"}, "steps": {"en": ["Sum weighted % errors: 4(0.4)+1(1.6)+1(0.6).", "Total = 3.8%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 3.8%।"]}}, "physics-oscillations_Q065": {"correctOption": 2, "explanation": {"en": "v_top = 30 cos30°, R = v_top²/g = 67.5 m.", "hi": "R = (u cos30°)²/g = 67.5 m।"}, "steps": {"en": ["At peak, v = 30 cos30°.", "R = v²/10 = 67.5 m."], "hi": ["शीर्ष पर v = 30 cos30°।", "R = 67.5 m।"]}}, "physics-oscillations_Q066": {"correctOption": 0, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 166.22 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 166.22 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 166.22 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 166.22 N।"]}}, "physics-oscillations_Q067": {"correctOption": 1, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 540.0 kg·m².", "hi": "I = 1.25 MR² = 540.0 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 540.0 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 540.0 kg·m²।"]}}, "physics-oscillations_Q068": {"correctOption": 1, "explanation": {"en": "η = (1 − 233/1170)×100% = 80.09%.", "hi": "η = (1 − 233/1170)×100% = 80.09%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 80.09%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 80.09%।"]}}, "physics-oscillations_Q069": {"correctOption": 1, "explanation": {"en": "Q = (1/R)√(L/C) = 54.55.", "hi": "Q = (1/R)√(L/C) = 54.55।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 54.55."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 54.55।"]}}, "physics-oscillations_Q070": {"correctOption": 3, "explanation": {"en": "f′ = f·v/(v − v_s) = 499.87 Hz.", "hi": "f′ = 499.87 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 499.87 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 499.87 Hz।"]}}, "physics-oscillations_Q071": {"correctOption": 2, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 3.333 m/s².", "hi": "a_w = 3.333 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 3.333 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 3.333 m/s²।"]}}, "physics-oscillations_Q072": {"correctOption": 2, "explanation": {"en": "ΔZ/Z = 6(1.8%) + 4(2.4%) + 1(2.4%) = 22.8%.", "hi": "ΔZ/Z = 22.8%।"}, "steps": {"en": ["Sum weighted % errors: 6(1.8)+4(2.4)+1(2.4).", "Total = 22.8%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 22.8%।"]}}, "physics-oscillations_Q073": {"correctOption": 0, "explanation": {"en": "v_top = 25 cos53°, R = v_top²/g = 22.64 m.", "hi": "R = (u cos53°)²/g = 22.64 m।"}, "steps": {"en": ["At peak, v = 25 cos53°.", "R = v²/10 = 22.64 m."], "hi": ["शीर्ष पर v = 25 cos53°।", "R = 22.64 m।"]}}, "physics-oscillations_Q074": {"correctOption": 2, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 110.3 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 110.3 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 110.3 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 110.3 N।"]}}, "physics-oscillations_Q075": {"correctOption": 2, "explanation": {"en": "η = (1 − 357/1189)×100% = 69.97%.", "hi": "η = (1 − 357/1189)×100% = 69.97%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 69.97%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 69.97%।"]}}, "physics-oscillations_Q076": {"correctOption": 2, "explanation": {"en": "Q = (1/R)√(L/C) = 51.72.", "hi": "Q = (1/R)√(L/C) = 51.72।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 51.72."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 51.72।"]}}, "physics-oscillations_Q077": {"correctOption": 1, "explanation": {"en": "f′ = f·v/(v − v_s) = 361.63 Hz.", "hi": "f′ = 361.63 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 361.63 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 361.63 Hz।"]}}, "physics-oscillations_Q078": {"correctOption": 1, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 2.078 m/s².", "hi": "a_w = 2.078 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 2.078 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 2.078 m/s²।"]}}, "physics-oscillations_Q079": {"correctOption": 1, "explanation": {"en": "ΔZ/Z = 3(2.4%) + 1(2.3%) + 2(1.7%) = 12.9%.", "hi": "ΔZ/Z = 12.9%।"}, "steps": {"en": ["Sum weighted % errors: 3(2.4)+1(2.3)+2(1.7).", "Total = 12.9%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 12.9%।"]}}, "physics-oscillations_Q080": {"correctOption": 3, "explanation": {"en": "v_top = 24 cos75°, R = v_top²/g = 3.86 m.", "hi": "R = (u cos75°)²/g = 3.86 m।"}, "steps": {"en": ["At peak, v = 24 cos75°.", "R = v²/10 = 3.86 m."], "hi": ["शीर्ष पर v = 24 cos75°।", "R = 3.86 m।"]}}, "physics-oscillations_Q081": {"correctOption": 2, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 150.0 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 150.0 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 150.0 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 150.0 N।"]}}, "physics-oscillations_Q082": {"correctOption": 3, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 781.25 kg·m².", "hi": "I = 1.25 MR² = 781.25 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 781.25 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 781.25 kg·m²।"]}}, "physics-oscillations_Q083": {"correctOption": 2, "explanation": {"en": "η = (1 − 245/1116)×100% = 78.05%.", "hi": "η = (1 − 245/1116)×100% = 78.05%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 78.05%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 78.05%।"]}}, "physics-oscillations_Q084": {"correctOption": 2, "explanation": {"en": "Q = (1/R)√(L/C) = 4.03.", "hi": "Q = (1/R)√(L/C) = 4.03।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 4.03."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 4.03।"]}}, "physics-oscillations_Q085": {"correctOption": 1, "explanation": {"en": "f′ = f·v/(v − v_s) = 535.35 Hz.", "hi": "f′ = 535.35 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 535.35 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 535.35 Hz।"]}}, "physics-oscillations_Q086": {"correctOption": 3, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 4.33 m/s².", "hi": "a_w = 4.33 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 4.33 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 4.33 m/s²।"]}}, "physics-oscillations_Q087": {"correctOption": 2, "explanation": {"en": "ΔZ/Z = 2(3.3%) + 5(2.0%) + 2(2.1%) = 20.8%.", "hi": "ΔZ/Z = 20.8%।"}, "steps": {"en": ["Sum weighted % errors: 2(3.3)+5(2.0)+2(2.1).", "Total = 20.8%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 20.8%।"]}}, "physics-oscillations_Q088": {"correctOption": 2, "explanation": {"en": "v_top = 62 cos45°, R = v_top²/g = 192.2 m.", "hi": "R = (u cos45°)²/g = 192.2 m।"}, "steps": {"en": ["At peak, v = 62 cos45°.", "R = v²/10 = 192.2 m."], "hi": ["शीर्ष पर v = 62 cos45°।", "R = 192.2 m।"]}}, "physics-oscillations_Q089": {"correctOption": 1, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 173.33 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 173.33 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 173.33 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 173.33 N।"]}}, "physics-oscillations_Q090": {"correctOption": 1, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 340.0 kg·m².", "hi": "I = 1.25 MR² = 340.0 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 340.0 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 340.0 kg·m²।"]}}, "physics-oscillations_Q091": {"correctOption": 3, "explanation": {"en": "η = (1 − 314/527)×100% = 40.42%.", "hi": "η = (1 − 314/527)×100% = 40.42%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 40.42%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 40.42%।"]}}, "physics-oscillations_Q092": {"correctOption": 1, "explanation": {"en": "Q = (1/R)√(L/C) = 40.82.", "hi": "Q = (1/R)√(L/C) = 40.82।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 40.82."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 40.82।"]}}, "physics-oscillations_Q093": {"correctOption": 1, "explanation": {"en": "f′ = f·v/(v − v_s) = 1098.01 Hz.", "hi": "f′ = 1098.01 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 1098.01 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 1098.01 Hz।"]}}, "physics-oscillations_Q094": {"correctOption": 0, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 5.774 m/s².", "hi": "a_w = 5.774 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 5.774 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 5.774 m/s²।"]}}, "physics-oscillations_Q095": {"correctOption": 3, "explanation": {"en": "ΔZ/Z = 5(1.4%) + 5(1.4%) + 2(0.8%) = 15.6%.", "hi": "ΔZ/Z = 15.6%।"}, "steps": {"en": ["Sum weighted % errors: 5(1.4)+5(1.4)+2(0.8).", "Total = 15.6%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 15.6%।"]}}, "physics-oscillations_Q096": {"correctOption": 0, "explanation": {"en": "v_top = 63 cos53°, R = v_top²/g = 143.75 m.", "hi": "R = (u cos53°)²/g = 143.75 m।"}, "steps": {"en": ["At peak, v = 63 cos53°.", "R = v²/10 = 143.75 m."], "hi": ["शीर्ष पर v = 63 cos53°।", "R = 143.75 m।"]}}, "physics-oscillations_Q097": {"correctOption": 1, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 56.09 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 56.09 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 56.09 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 56.09 N।"]}}, "physics-oscillations_Q098": {"correctOption": 2, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 25.0 kg·m².", "hi": "I = 1.25 MR² = 25.0 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 25.0 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 25.0 kg·m²।"]}}, "physics-oscillations_Q099": {"correctOption": 3, "explanation": {"en": "η = (1 − 376/713)×100% = 47.27%.", "hi": "η = (1 − 376/713)×100% = 47.27%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 47.27%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 47.27%।"]}}, "physics-oscillations_Q100": {"correctOption": 2, "explanation": {"en": "Q = (1/R)√(L/C) = 8.16.", "hi": "Q = (1/R)√(L/C) = 8.16।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 8.16."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 8.16।"]}}, "physics-oscillations_Q101": {"correctOption": 3, "explanation": {"en": "f′ = f·v/(v − v_s) = 814.68 Hz.", "hi": "f′ = 814.68 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 814.68 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 814.68 Hz।"]}}, "physics-oscillations_Q102": {"correctOption": 0, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 0.98 m/s².", "hi": "a_w = 0.98 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 0.98 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 0.98 m/s²।"]}}, "physics-oscillations_Q103": {"correctOption": 3, "explanation": {"en": "ΔZ/Z = 2(3.0%) + 5(1.5%) + 3(2.7%) = 21.6%.", "hi": "ΔZ/Z = 21.6%।"}, "steps": {"en": ["Sum weighted % errors: 2(3.0)+5(1.5)+3(2.7).", "Total = 21.6%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 21.6%।"]}}, "physics-oscillations_Q104": {"correctOption": 2, "explanation": {"en": "v_top = 19 cos75°, R = v_top²/g = 2.42 m.", "hi": "R = (u cos75°)²/g = 2.42 m।"}, "steps": {"en": ["At peak, v = 19 cos75°.", "R = v²/10 = 2.42 m."], "hi": ["शीर्ष पर v = 19 cos75°।", "R = 2.42 m।"]}}, "physics-oscillations_Q105": {"correctOption": 2, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 36.67 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 36.67 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 36.67 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 36.67 N।"]}}, "physics-oscillations_Q106": {"correctOption": 2, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 750.0 kg·m².", "hi": "I = 1.25 MR² = 750.0 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 750.0 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 750.0 kg·m²।"]}}, "physics-oscillations_Q107": {"correctOption": 1, "explanation": {"en": "η = (1 − 345/1072)×100% = 67.82%.", "hi": "η = (1 − 345/1072)×100% = 67.82%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 67.82%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 67.82%।"]}}, "physics-oscillations_Q108": {"correctOption": 3, "explanation": {"en": "Q = (1/R)√(L/C) = 83.33.", "hi": "Q = (1/R)√(L/C) = 83.33।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 83.33."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 83.33।"]}}, "physics-oscillations_Q109": {"correctOption": 3, "explanation": {"en": "f′ = f·v/(v − v_s) = 823.28 Hz.", "hi": "f′ = 823.28 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 823.28 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 823.28 Hz।"]}}, "physics-oscillations_Q110": {"correctOption": 3, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 2.013 m/s².", "hi": "a_w = 2.013 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 2.013 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 2.013 m/s²।"]}}, "physics-oscillations_Q111": {"correctOption": 2, "explanation": {"en": "ΔZ/Z = 5(2.7%) + 2(2.6%) + 2(3.2%) = 25.1%.", "hi": "ΔZ/Z = 25.1%।"}, "steps": {"en": ["Sum weighted % errors: 5(2.7)+2(2.6)+2(3.2).", "Total = 25.1%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 25.1%।"]}}, "physics-oscillations_Q112": {"correctOption": 3, "explanation": {"en": "v_top = 39 cos53°, R = v_top²/g = 55.09 m.", "hi": "R = (u cos53°)²/g = 55.09 m।"}, "steps": {"en": ["At peak, v = 39 cos53°.", "R = v²/10 = 55.09 m."], "hi": ["शीर्ष पर v = 39 cos53°।", "R = 55.09 m।"]}}, "physics-oscillations_Q113": {"correctOption": 0, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 183.18 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 183.18 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 183.18 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 183.18 N।"]}}, "physics-oscillations_Q114": {"correctOption": 1, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 1966.25 kg·m².", "hi": "I = 1.25 MR² = 1966.25 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 1966.25 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 1966.25 kg·m²।"]}}, "physics-oscillations_Q115": {"correctOption": 3, "explanation": {"en": "η = (1 − 310/609)×100% = 49.1%.", "hi": "η = (1 − 310/609)×100% = 49.1%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 49.1%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 49.1%।"]}}, "physics-oscillations_Q116": {"correctOption": 1, "explanation": {"en": "Q = (1/R)√(L/C) = 120.0.", "hi": "Q = (1/R)√(L/C) = 120.0।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 120.0."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 120.0।"]}}, "physics-oscillations_Q117": {"correctOption": 1, "explanation": {"en": "f′ = f·v/(v − v_s) = 590.29 Hz.", "hi": "f′ = 590.29 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 590.29 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 590.29 Hz।"]}}, "physics-oscillations_Q118": {"correctOption": 0, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 0.385 m/s².", "hi": "a_w = 0.385 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 0.385 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 0.385 m/s²।"]}}, "physics-oscillations_Q119": {"correctOption": 0, "explanation": {"en": "ΔZ/Z = 4(1.9%) + 1(1.2%) + 4(1.5%) = 14.8%.", "hi": "ΔZ/Z = 14.8%।"}, "steps": {"en": ["Sum weighted % errors: 4(1.9)+1(1.2)+4(1.5).", "Total = 14.8%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 14.8%।"]}}, "physics-oscillations_Q120": {"correctOption": 1, "explanation": {"en": "v_top = 36 cos15°, R = v_top²/g = 120.92 m.", "hi": "R = (u cos15°)²/g = 120.92 m।"}, "steps": {"en": ["At peak, v = 36 cos15°.", "R = v²/10 = 120.92 m."], "hi": ["शीर्ष पर v = 36 cos15°।", "R = 120.92 m।"]}}, "physics-oscillations_Q121": {"correctOption": 3, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 192.4 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 192.4 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 192.4 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 192.4 N।"]}}, "physics-oscillations_Q122": {"correctOption": 2, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 360.0 kg·m².", "hi": "I = 1.25 MR² = 360.0 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 360.0 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 360.0 kg·m²।"]}}, "physics-oscillations_Q123": {"correctOption": 2, "explanation": {"en": "η = (1 − 346/938)×100% = 63.11%.", "hi": "η = (1 − 346/938)×100% = 63.11%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 63.11%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 63.11%।"]}}, "physics-oscillations_Q124": {"correctOption": 1, "explanation": {"en": "Q = (1/R)√(L/C) = 12.5.", "hi": "Q = (1/R)√(L/C) = 12.5।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 12.5."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 12.5।"]}}, "physics-oscillations_Q125": {"correctOption": 3, "explanation": {"en": "f′ = f·v/(v − v_s) = 837.33 Hz.", "hi": "f′ = 837.33 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 837.33 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 837.33 Hz।"]}}, "physics-oscillations_Q126": {"correctOption": 0, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 2.035 m/s².", "hi": "a_w = 2.035 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 2.035 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 2.035 m/s²।"]}}, "physics-oscillations_Q127": {"correctOption": 3, "explanation": {"en": "ΔZ/Z = 4(2.1%) + 4(3.2%) + 4(3.4%) = 34.8%.", "hi": "ΔZ/Z = 34.8%।"}, "steps": {"en": ["Sum weighted % errors: 4(2.1)+4(3.2)+4(3.4).", "Total = 34.8%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 34.8%।"]}}, "physics-oscillations_Q128": {"correctOption": 2, "explanation": {"en": "v_top = 51 cos45°, R = v_top²/g = 130.05 m.", "hi": "R = (u cos45°)²/g = 130.05 m।"}, "steps": {"en": ["At peak, v = 51 cos45°.", "R = v²/10 = 130.05 m."], "hi": ["शीर्ष पर v = 51 cos45°।", "R = 130.05 m।"]}}, "physics-oscillations_Q129": {"correctOption": 0, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 56.17 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 56.17 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 56.17 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 56.17 N।"]}}, "physics-oscillations_Q130": {"correctOption": 3, "explanation": {"en": "η = (1 − 245/679)×100% = 63.92%.", "hi": "η = (1 − 245/679)×100% = 63.92%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 63.92%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 63.92%।"]}}, "physics-oscillations_Q131": {"correctOption": 1, "explanation": {"en": "Q = (1/R)√(L/C) = 12.74.", "hi": "Q = (1/R)√(L/C) = 12.74।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 12.74."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 12.74।"]}}, "physics-oscillations_Q132": {"correctOption": 3, "explanation": {"en": "f′ = f·v/(v − v_s) = 659.11 Hz.", "hi": "f′ = 659.11 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 659.11 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 659.11 Hz।"]}}, "physics-oscillations_Q133": {"correctOption": 3, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 2.0 m/s².", "hi": "a_w = 2.0 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 2.0 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 2.0 m/s²।"]}}, "physics-oscillations_Q134": {"correctOption": 0, "explanation": {"en": "ΔZ/Z = 3(2.8%) + 4(1.0%) + 4(2.4%) = 22.0%.", "hi": "ΔZ/Z = 22.0%।"}, "steps": {"en": ["Sum weighted % errors: 3(2.8)+4(1.0)+4(2.4).", "Total = 22.0%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 22.0%।"]}}, "physics-oscillations_Q135": {"correctOption": 3, "explanation": {"en": "v_top = 58 cos37°, R = v_top²/g = 214.56 m.", "hi": "R = (u cos37°)²/g = 214.56 m।"}, "steps": {"en": ["At peak, v = 58 cos37°.", "R = v²/10 = 214.56 m."], "hi": ["शीर्ष पर v = 58 cos37°।", "R = 214.56 m।"]}}, "physics-oscillations_Q136": {"correctOption": 0, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 211.06 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 211.06 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 211.06 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 211.06 N।"]}}, "physics-oscillations_Q137": {"correctOption": 1, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 405.0 kg·m².", "hi": "I = 1.25 MR² = 405.0 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 405.0 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 405.0 kg·m²।"]}}, "physics-oscillations_Q138": {"correctOption": 2, "explanation": {"en": "η = (1 − 409/739)×100% = 44.65%.", "hi": "η = (1 − 409/739)×100% = 44.65%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 44.65%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 44.65%।"]}}, "physics-oscillations_Q139": {"correctOption": 0, "explanation": {"en": "Q = (1/R)√(L/C) = 47.62.", "hi": "Q = (1/R)√(L/C) = 47.62।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 47.62."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 47.62।"]}}, "physics-oscillations_Q140": {"correctOption": 1, "explanation": {"en": "f′ = f·v/(v − v_s) = 726.31 Hz.", "hi": "f′ = 726.31 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 726.31 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 726.31 Hz।"]}}, "physics-oscillations_Q141": {"correctOption": 2, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 0.36 m/s².", "hi": "a_w = 0.36 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 0.36 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 0.36 m/s²।"]}}, "physics-oscillations_Q142": {"correctOption": 1, "explanation": {"en": "ΔZ/Z = 3(2.7%) + 2(1.4%) + 4(2.6%) = 21.3%.", "hi": "ΔZ/Z = 21.3%।"}, "steps": {"en": ["Sum weighted % errors: 3(2.7)+2(1.4)+4(2.6).", "Total = 21.3%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 21.3%।"]}}, "physics-oscillations_Q143": {"correctOption": 3, "explanation": {"en": "v_top = 37 cos30°, R = v_top²/g = 102.68 m.", "hi": "R = (u cos30°)²/g = 102.68 m।"}, "steps": {"en": ["At peak, v = 37 cos30°.", "R = v²/10 = 102.68 m."], "hi": ["शीर्ष पर v = 37 cos30°।", "R = 102.68 m।"]}}, "physics-oscillations_Q144": {"correctOption": 0, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 911.25 kg·m².", "hi": "I = 1.25 MR² = 911.25 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 911.25 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 911.25 kg·m²।"]}}, "physics-oscillations_Q145": {"correctOption": 2, "explanation": {"en": "η = (1 − 317/665)×100% = 52.33%.", "hi": "η = (1 − 317/665)×100% = 52.33%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 52.33%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 52.33%।"]}}, "physics-oscillations_Q146": {"correctOption": 2, "explanation": {"en": "Q = (1/R)√(L/C) = 11.29.", "hi": "Q = (1/R)√(L/C) = 11.29।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 11.29."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 11.29।"]}}, "physics-oscillations_Q147": {"correctOption": 1, "explanation": {"en": "f′ = f·v/(v − v_s) = 399.47 Hz.", "hi": "f′ = 399.47 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 399.47 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 399.47 Hz।"]}}, "physics-oscillations_Q148": {"correctOption": 3, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 1.429 m/s².", "hi": "a_w = 1.429 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 1.429 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 1.429 m/s²।"]}}, "physics-oscillations_Q149": {"correctOption": 1, "explanation": {"en": "ΔZ/Z = 4(1.7%) + 2(3.5%) + 3(2.3%) = 20.7%.", "hi": "ΔZ/Z = 20.7%।"}, "steps": {"en": ["Sum weighted % errors: 4(1.7)+2(3.5)+3(2.3).", "Total = 20.7%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 20.7%।"]}}, "physics-oscillations_Q150": {"correctOption": 0, "explanation": {"en": "v_top = 15 cos53°, R = v_top²/g = 8.15 m.", "hi": "R = (u cos53°)²/g = 8.15 m।"}, "steps": {"en": ["At peak, v = 15 cos53°.", "R = v²/10 = 8.15 m."], "hi": ["शीर्ष पर v = 15 cos53°।", "R = 8.15 m।"]}}, "physics-oscillations_Q151": {"correctOption": 2, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 113.51 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 113.51 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 113.51 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 113.51 N।"]}}, "physics-oscillations_Q152": {"correctOption": 3, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 1360.0 kg·m².", "hi": "I = 1.25 MR² = 1360.0 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 1360.0 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 1360.0 kg·m²।"]}}, "physics-oscillations_Q153": {"correctOption": 1, "explanation": {"en": "η = (1 − 254/582)×100% = 56.36%.", "hi": "η = (1 − 254/582)×100% = 56.36%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 56.36%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 56.36%।"]}}, "physics-oscillations_Q154": {"correctOption": 1, "explanation": {"en": "Q = (1/R)√(L/C) = 8.95.", "hi": "Q = (1/R)√(L/C) = 8.95।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 8.95."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 8.95।"]}}, "physics-oscillations_Q155": {"correctOption": 2, "explanation": {"en": "f′ = f·v/(v − v_s) = 471.65 Hz.", "hi": "f′ = 471.65 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 471.65 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 471.65 Hz।"]}}, "physics-oscillations_Q156": {"correctOption": 1, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 4.724 m/s².", "hi": "a_w = 4.724 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 4.724 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 4.724 m/s²।"]}}, "physics-oscillations_Q157": {"correctOption": 2, "explanation": {"en": "ΔZ/Z = 5(2.6%) + 4(0.9%) + 1(2.0%) = 18.6%.", "hi": "ΔZ/Z = 18.6%।"}, "steps": {"en": ["Sum weighted % errors: 5(2.6)+4(0.9)+1(2.0).", "Total = 18.6%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 18.6%।"]}}, "physics-oscillations_Q158": {"correctOption": 0, "explanation": {"en": "v_top = 23 cos45°, R = v_top²/g = 26.45 m.", "hi": "R = (u cos45°)²/g = 26.45 m।"}, "steps": {"en": ["At peak, v = 23 cos45°.", "R = v²/10 = 26.45 m."], "hi": ["शीर्ष पर v = 23 cos45°।", "R = 26.45 m।"]}}, "physics-oscillations_Q159": {"correctOption": 2, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 196.6 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 196.6 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 196.6 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 196.6 N।"]}}, "physics-oscillations_Q160": {"correctOption": 0, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 40.0 kg·m².", "hi": "I = 1.25 MR² = 40.0 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 40.0 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 40.0 kg·m²।"]}}, "physics-oscillations_Q161": {"correctOption": 0, "explanation": {"en": "η = (1 − 229/661)×100% = 65.36%.", "hi": "η = (1 − 229/661)×100% = 65.36%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 65.36%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 65.36%।"]}}, "physics-oscillations_Q162": {"correctOption": 0, "explanation": {"en": "Q = (1/R)√(L/C) = 62.5.", "hi": "Q = (1/R)√(L/C) = 62.5।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 62.5."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 62.5।"]}}, "physics-oscillations_Q163": {"correctOption": 0, "explanation": {"en": "f′ = f·v/(v − v_s) = 676.32 Hz.", "hi": "f′ = 676.32 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 676.32 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 676.32 Hz।"]}}, "physics-oscillations_Q164": {"correctOption": 0, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 4.949 m/s².", "hi": "a_w = 4.949 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 4.949 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 4.949 m/s²।"]}}, "physics-oscillations_Q165": {"correctOption": 3, "explanation": {"en": "ΔZ/Z = 4(1.4%) + 3(1.5%) + 3(0.2%) = 10.7%.", "hi": "ΔZ/Z = 10.7%।"}, "steps": {"en": ["Sum weighted % errors: 4(1.4)+3(1.5)+3(0.2).", "Total = 10.7%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 10.7%।"]}}, "physics-oscillations_Q166": {"correctOption": 1, "explanation": {"en": "v_top = 29 cos15°, R = v_top²/g = 78.47 m.", "hi": "R = (u cos15°)²/g = 78.47 m।"}, "steps": {"en": ["At peak, v = 29 cos15°.", "R = v²/10 = 78.47 m."], "hi": ["शीर्ष पर v = 29 cos15°।", "R = 78.47 m।"]}}, "physics-oscillations_Q167": {"correctOption": 3, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 2880.0 kg·m².", "hi": "I = 1.25 MR² = 2880.0 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 2880.0 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 2880.0 kg·m²।"]}}, "physics-oscillations_Q168": {"correctOption": 3, "explanation": {"en": "η = (1 − 341/1064)×100% = 67.95%.", "hi": "η = (1 − 341/1064)×100% = 67.95%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 67.95%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 67.95%।"]}}, "physics-oscillations_Q169": {"correctOption": 1, "explanation": {"en": "Q = (1/R)√(L/C) = 27.03.", "hi": "Q = (1/R)√(L/C) = 27.03।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 27.03."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 27.03।"]}}, "physics-oscillations_Q170": {"correctOption": 1, "explanation": {"en": "f′ = f·v/(v − v_s) = 478.75 Hz.", "hi": "f′ = 478.75 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 478.75 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 478.75 Hz।"]}}, "physics-oscillations_Q171": {"correctOption": 3, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 3.846 m/s².", "hi": "a_w = 3.846 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 3.846 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 3.846 m/s²।"]}}, "physics-oscillations_Q172": {"correctOption": 3, "explanation": {"en": "ΔZ/Z = 6(2.5%) + 5(0.8%) + 2(2.7%) = 24.4%.", "hi": "ΔZ/Z = 24.4%।"}, "steps": {"en": ["Sum weighted % errors: 6(2.5)+5(0.8)+2(2.7).", "Total = 24.4%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 24.4%।"]}}, "physics-oscillations_Q173": {"correctOption": 1, "explanation": {"en": "v_top = 17 cos60°, R = v_top²/g = 7.23 m.", "hi": "R = (u cos60°)²/g = 7.23 m।"}, "steps": {"en": ["At peak, v = 17 cos60°.", "R = v²/10 = 7.23 m."], "hi": ["शीर्ष पर v = 17 cos60°।", "R = 7.23 m।"]}}, "physics-oscillations_Q174": {"correctOption": 0, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 86.84 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 86.84 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 86.84 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 86.84 N।"]}}, "physics-oscillations_Q175": {"correctOption": 0, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 990.0 kg·m².", "hi": "I = 1.25 MR² = 990.0 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 990.0 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 990.0 kg·m²।"]}}, "physics-oscillations_Q176": {"correctOption": 3, "explanation": {"en": "η = (1 − 290/1088)×100% = 73.35%.", "hi": "η = (1 − 290/1088)×100% = 73.35%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 73.35%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 73.35%।"]}}, "physics-oscillations_Q177": {"correctOption": 1, "explanation": {"en": "Q = (1/R)√(L/C) = 30.17.", "hi": "Q = (1/R)√(L/C) = 30.17।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 30.17."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 30.17।"]}}, "physics-oscillations_Q178": {"correctOption": 0, "explanation": {"en": "f′ = f·v/(v − v_s) = 510.0 Hz.", "hi": "f′ = 510.0 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 510.0 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 510.0 Hz।"]}}, "physics-oscillations_Q179": {"correctOption": 1, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 3.528 m/s².", "hi": "a_w = 3.528 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 3.528 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 3.528 m/s²।"]}}, "physics-oscillations_Q180": {"correctOption": 2, "explanation": {"en": "ΔZ/Z = 6(2.1%) + 3(0.7%) + 2(0.5%) = 15.7%.", "hi": "ΔZ/Z = 15.7%।"}, "steps": {"en": ["Sum weighted % errors: 6(2.1)+3(0.7)+2(0.5).", "Total = 15.7%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 15.7%।"]}}, "physics-oscillations_Q181": {"correctOption": 1, "explanation": {"en": "v_top = 32 cos60°, R = v_top²/g = 25.6 m.", "hi": "R = (u cos60°)²/g = 25.6 m।"}, "steps": {"en": ["At peak, v = 32 cos60°.", "R = v²/10 = 25.6 m."], "hi": ["शीर्ष पर v = 32 cos60°।", "R = 25.6 m।"]}}, "physics-oscillations_Q182": {"correctOption": 3, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 70.0 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 70.0 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 70.0 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 70.0 N।"]}}, "physics-oscillations_Q183": {"correctOption": 3, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 17.5 kg·m².", "hi": "I = 1.25 MR² = 17.5 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 17.5 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 17.5 kg·m²।"]}}, "physics-oscillations_Q184": {"correctOption": 3, "explanation": {"en": "η = (1 − 289/772)×100% = 62.56%.", "hi": "η = (1 − 289/772)×100% = 62.56%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 62.56%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 62.56%।"]}}, "physics-oscillations_Q185": {"correctOption": 3, "explanation": {"en": "Q = (1/R)√(L/C) = 173.21.", "hi": "Q = (1/R)√(L/C) = 173.21।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 173.21."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 173.21।"]}}, "physics-oscillations_Q186": {"correctOption": 0, "explanation": {"en": "f′ = f·v/(v − v_s) = 1062.95 Hz.", "hi": "f′ = 1062.95 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 1062.95 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 1062.95 Hz।"]}}, "physics-oscillations_Q187": {"correctOption": 3, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 3.343 m/s².", "hi": "a_w = 3.343 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 3.343 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 3.343 m/s²।"]}}, "physics-oscillations_Q188": {"correctOption": 2, "explanation": {"en": "ΔZ/Z = 6(1.4%) + 5(2.9%) + 3(2.7%) = 31.0%.", "hi": "ΔZ/Z = 31.0%।"}, "steps": {"en": ["Sum weighted % errors: 6(1.4)+5(2.9)+3(2.7).", "Total = 31.0%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 31.0%।"]}}, "physics-oscillations_Q189": {"correctOption": 0, "explanation": {"en": "v_top = 43 cos53°, R = v_top²/g = 66.97 m.", "hi": "R = (u cos53°)²/g = 66.97 m।"}, "steps": {"en": ["At peak, v = 43 cos53°.", "R = v²/10 = 66.97 m."], "hi": ["शीर्ष पर v = 43 cos53°।", "R = 66.97 m।"]}}, "physics-oscillations_Q190": {"correctOption": 3, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 206.25 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 206.25 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 206.25 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 206.25 N।"]}}, "physics-oscillations_Q191": {"correctOption": 2, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 1280.0 kg·m².", "hi": "I = 1.25 MR² = 1280.0 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 1280.0 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 1280.0 kg·m²।"]}}, "physics-oscillations_Q192": {"correctOption": 2, "explanation": {"en": "η = (1 − 302/687)×100% = 56.04%.", "hi": "η = (1 − 302/687)×100% = 56.04%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 56.04%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 56.04%।"]}}, "physics-oscillations_Q193": {"correctOption": 2, "explanation": {"en": "Q = (1/R)√(L/C) = 31.43.", "hi": "Q = (1/R)√(L/C) = 31.43।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 31.43."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 31.43।"]}}, "physics-oscillations_Q194": {"correctOption": 2, "explanation": {"en": "f′ = f·v/(v − v_s) = 446.32 Hz.", "hi": "f′ = 446.32 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 446.32 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 446.32 Hz।"]}}, "physics-oscillations_Q195": {"correctOption": 3, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 1.419 m/s².", "hi": "a_w = 1.419 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 1.419 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 1.419 m/s²।"]}}, "physics-oscillations_Q196": {"correctOption": 1, "explanation": {"en": "ΔZ/Z = 5(2.8%) + 5(0.8%) + 1(2.4%) = 20.4%.", "hi": "ΔZ/Z = 20.4%।"}, "steps": {"en": ["Sum weighted % errors: 5(2.8)+5(0.8)+1(2.4).", "Total = 20.4%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 20.4%।"]}}, "physics-oscillations_Q197": {"correctOption": 1, "explanation": {"en": "v_top = 22 cos37°, R = v_top²/g = 30.87 m.", "hi": "R = (u cos37°)²/g = 30.87 m।"}, "steps": {"en": ["At peak, v = 22 cos37°.", "R = v²/10 = 30.87 m."], "hi": ["शीर्ष पर v = 22 cos37°।", "R = 30.87 m।"]}}, "physics-oscillations_Q198": {"correctOption": 0, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 150.0 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 150.0 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 150.0 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 150.0 N।"]}}, "physics-oscillations_Q199": {"correctOption": 2, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 1815.0 kg·m².", "hi": "I = 1.25 MR² = 1815.0 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 1815.0 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 1815.0 kg·m²।"]}}, "physics-oscillations_Q200": {"correctOption": 2, "explanation": {"en": "η = (1 − 216/891)×100% = 75.76%.", "hi": "η = (1 − 216/891)×100% = 75.76%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 75.76%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 75.76%।"]}}, "physics-oscillations_Q201": {"correctOption": 1, "explanation": {"en": "Q = (1/R)√(L/C) = 72.52.", "hi": "Q = (1/R)√(L/C) = 72.52।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 72.52."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 72.52।"]}}, "physics-oscillations_Q202": {"correctOption": 2, "explanation": {"en": "f′ = f·v/(v − v_s) = 386.1 Hz.", "hi": "f′ = 386.1 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 386.1 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 386.1 Hz।"]}}, "physics-oscillations_Q203": {"correctOption": 1, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 1.024 m/s².", "hi": "a_w = 1.024 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 1.024 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 1.024 m/s²।"]}}, "physics-oscillations_Q204": {"correctOption": 0, "explanation": {"en": "ΔZ/Z = 2(2.7%) + 4(1.5%) + 2(1.5%) = 14.4%.", "hi": "ΔZ/Z = 14.4%।"}, "steps": {"en": ["Sum weighted % errors: 2(2.7)+4(1.5)+2(1.5).", "Total = 14.4%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 14.4%।"]}}, "physics-oscillations_Q205": {"correctOption": 1, "explanation": {"en": "v_top = 46 cos37°, R = v_top²/g = 134.96 m.", "hi": "R = (u cos37°)²/g = 134.96 m।"}, "steps": {"en": ["At peak, v = 46 cos37°.", "R = v²/10 = 134.96 m."], "hi": ["शीर्ष पर v = 46 cos37°।", "R = 134.96 m।"]}}, "physics-oscillations_Q206": {"correctOption": 3, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 132.17 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 132.17 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 132.17 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 132.17 N।"]}}, "physics-oscillations_Q207": {"correctOption": 1, "explanation": {"en": "η = (1 − 410/756)×100% = 45.77%.", "hi": "η = (1 − 410/756)×100% = 45.77%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 45.77%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 45.77%।"]}}, "physics-oscillations_Q208": {"correctOption": 1, "explanation": {"en": "Q = (1/R)√(L/C) = 3.67.", "hi": "Q = (1/R)√(L/C) = 3.67।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 3.67."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 3.67।"]}}, "physics-oscillations_Q209": {"correctOption": 0, "explanation": {"en": "f′ = f·v/(v − v_s) = 579.94 Hz.", "hi": "f′ = 579.94 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 579.94 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 579.94 Hz।"]}}, "physics-oscillations_Q210": {"correctOption": 1, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 2.935 m/s².", "hi": "a_w = 2.935 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 2.935 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 2.935 m/s²।"]}}, "physics-oscillations_Q211": {"correctOption": 2, "explanation": {"en": "ΔZ/Z = 3(0.5%) + 4(2.3%) + 1(0.6%) = 11.3%.", "hi": "ΔZ/Z = 11.3%।"}, "steps": {"en": ["Sum weighted % errors: 3(0.5)+4(2.3)+1(0.6).", "Total = 11.3%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 11.3%।"]}}, "physics-oscillations_Q212": {"correctOption": 3, "explanation": {"en": "v_top = 28 cos75°, R = v_top²/g = 5.25 m.", "hi": "R = (u cos75°)²/g = 5.25 m।"}, "steps": {"en": ["At peak, v = 28 cos75°.", "R = v²/10 = 5.25 m."], "hi": ["शीर्ष पर v = 28 cos75°।", "R = 5.25 m।"]}}, "physics-oscillations_Q213": {"correctOption": 0, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 156.32 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 156.32 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 156.32 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 156.32 N।"]}}, "physics-oscillations_Q214": {"correctOption": 2, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 900.0 kg·m².", "hi": "I = 1.25 MR² = 900.0 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 900.0 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 900.0 kg·m²।"]}}, "physics-oscillations_Q215": {"correctOption": 0, "explanation": {"en": "η = (1 − 297/549)×100% = 45.9%.", "hi": "η = (1 − 297/549)×100% = 45.9%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 45.9%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 45.9%।"]}}, "physics-oscillations_Q216": {"correctOption": 3, "explanation": {"en": "Q = (1/R)√(L/C) = 37.65.", "hi": "Q = (1/R)√(L/C) = 37.65।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 37.65."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 37.65।"]}}, "physics-oscillations_Q217": {"correctOption": 0, "explanation": {"en": "f′ = f·v/(v − v_s) = 373.67 Hz.", "hi": "f′ = 373.67 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 373.67 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 373.67 Hz।"]}}, "physics-oscillations_Q218": {"correctOption": 3, "explanation": {"en": "ΔZ/Z = 3(3.0%) + 1(3.4%) + 4(1.1%) = 16.8%.", "hi": "ΔZ/Z = 16.8%।"}, "steps": {"en": ["Sum weighted % errors: 3(3.0)+1(3.4)+4(1.1).", "Total = 16.8%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 16.8%।"]}}, "physics-oscillations_Q219": {"correctOption": 2, "explanation": {"en": "v_top = 16 cos15°, R = v_top²/g = 23.89 m.", "hi": "R = (u cos15°)²/g = 23.89 m।"}, "steps": {"en": ["At peak, v = 16 cos15°.", "R = v²/10 = 23.89 m."], "hi": ["शीर्ष पर v = 16 cos15°।", "R = 23.89 m।"]}}, "physics-oscillations_Q220": {"correctOption": 3, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 225.0 kg·m².", "hi": "I = 1.25 MR² = 225.0 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 225.0 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 225.0 kg·m²।"]}}, "physics-oscillations_Q221": {"correctOption": 3, "explanation": {"en": "η = (1 − 361/466)×100% = 22.53%.", "hi": "η = (1 − 361/466)×100% = 22.53%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 22.53%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 22.53%।"]}}, "physics-oscillations_Q222": {"correctOption": 0, "explanation": {"en": "Q = (1/R)√(L/C) = 94.28.", "hi": "Q = (1/R)√(L/C) = 94.28।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 94.28."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 94.28।"]}}, "physics-oscillations_Q223": {"correctOption": 2, "explanation": {"en": "f′ = f·v/(v − v_s) = 1078.21 Hz.", "hi": "f′ = 1078.21 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 1078.21 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 1078.21 Hz।"]}}, "physics-oscillations_Q224": {"correctOption": 1, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 1.332 m/s².", "hi": "a_w = 1.332 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 1.332 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 1.332 m/s²।"]}}, "physics-oscillations_Q225": {"correctOption": 3, "explanation": {"en": "ΔZ/Z = 3(0.8%) + 2(0.7%) + 2(2.1%) = 8.0%.", "hi": "ΔZ/Z = 8.0%।"}, "steps": {"en": ["Sum weighted % errors: 3(0.8)+2(0.7)+2(2.1).", "Total = 8.0%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 8.0%।"]}}, "physics-oscillations_Q226": {"correctOption": 0, "explanation": {"en": "v_top = 26 cos60°, R = v_top²/g = 16.9 m.", "hi": "R = (u cos60°)²/g = 16.9 m।"}, "steps": {"en": ["At peak, v = 26 cos60°.", "R = v²/10 = 16.9 m."], "hi": ["शीर्ष पर v = 26 cos60°।", "R = 16.9 m।"]}}, "physics-oscillations_Q227": {"correctOption": 3, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 213.33 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 213.33 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 213.33 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 213.33 N।"]}}, "physics-oscillations_Q228": {"correctOption": 0, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 1520.0 kg·m².", "hi": "I = 1.25 MR² = 1520.0 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 1520.0 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 1520.0 kg·m²।"]}}, "physics-oscillations_Q229": {"correctOption": 2, "explanation": {"en": "η = (1 − 326/626)×100% = 47.92%.", "hi": "η = (1 − 326/626)×100% = 47.92%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 47.92%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 47.92%।"]}}, "physics-oscillations_Q230": {"correctOption": 0, "explanation": {"en": "Q = (1/R)√(L/C) = 10.16.", "hi": "Q = (1/R)√(L/C) = 10.16।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 10.16."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 10.16।"]}}, "physics-oscillations_Q231": {"correctOption": 3, "explanation": {"en": "f′ = f·v/(v − v_s) = 582.19 Hz.", "hi": "f′ = 582.19 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 582.19 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 582.19 Hz।"]}}, "physics-oscillations_Q232": {"correctOption": 0, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 1.321 m/s².", "hi": "a_w = 1.321 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 1.321 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 1.321 m/s²।"]}}, "physics-oscillations_Q233": {"correctOption": 2, "explanation": {"en": "ΔZ/Z = 1(2.6%) + 1(0.2%) + 1(0.5%) = 3.3%.", "hi": "ΔZ/Z = 3.3%।"}, "steps": {"en": ["Sum weighted % errors: 1(2.6)+1(0.2)+1(0.5).", "Total = 3.3%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 3.3%।"]}}, "physics-oscillations_Q234": {"correctOption": 1, "explanation": {"en": "v_top = 22 cos60°, R = v_top²/g = 12.1 m.", "hi": "R = (u cos60°)²/g = 12.1 m।"}, "steps": {"en": ["At peak, v = 22 cos60°.", "R = v²/10 = 12.1 m."], "hi": ["शीर्ष पर v = 22 cos60°।", "R = 12.1 m।"]}}, "physics-oscillations_Q235": {"correctOption": 0, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 54.38 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 54.38 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 54.38 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 54.38 N।"]}}, "physics-oscillations_Q236": {"correctOption": 1, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 612.5 kg·m².", "hi": "I = 1.25 MR² = 612.5 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 612.5 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 612.5 kg·m²।"]}}, "physics-oscillations_Q237": {"correctOption": 0, "explanation": {"en": "η = (1 − 235/1165)×100% = 79.83%.", "hi": "η = (1 − 235/1165)×100% = 79.83%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 79.83%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 79.83%।"]}}, "physics-oscillations_Q238": {"correctOption": 0, "explanation": {"en": "Q = (1/R)√(L/C) = 16.95.", "hi": "Q = (1/R)√(L/C) = 16.95।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 16.95."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 16.95।"]}}, "physics-oscillations_Q239": {"correctOption": 3, "explanation": {"en": "f′ = f·v/(v − v_s) = 1042.34 Hz.", "hi": "f′ = 1042.34 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 1042.34 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 1042.34 Hz।"]}}, "physics-oscillations_Q240": {"correctOption": 3, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 0.783 m/s².", "hi": "a_w = 0.783 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 0.783 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 0.783 m/s²।"]}}, "physics-oscillations_Q241": {"correctOption": 1, "explanation": {"en": "ΔZ/Z = 2(2.7%) + 5(2.3%) + 4(0.7%) = 19.7%.", "hi": "ΔZ/Z = 19.7%।"}, "steps": {"en": ["Sum weighted % errors: 2(2.7)+5(2.3)+4(0.7).", "Total = 19.7%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 19.7%।"]}}, "physics-oscillations_Q242": {"correctOption": 0, "explanation": {"en": "v_top = 58 cos75°, R = v_top²/g = 22.53 m.", "hi": "R = (u cos75°)²/g = 22.53 m।"}, "steps": {"en": ["At peak, v = 58 cos75°.", "R = v²/10 = 22.53 m."], "hi": ["शीर्ष पर v = 58 cos75°।", "R = 22.53 m।"]}}, "physics-oscillations_Q243": {"correctOption": 0, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 257.14 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 257.14 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 257.14 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 257.14 N।"]}}, "physics-oscillations_Q244": {"correctOption": 2, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 2125.0 kg·m².", "hi": "I = 1.25 MR² = 2125.0 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 2125.0 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 2125.0 kg·m²।"]}}, "physics-oscillations_Q245": {"correctOption": 1, "explanation": {"en": "η = (1 − 303/692)×100% = 56.21%.", "hi": "η = (1 − 303/692)×100% = 56.21%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 56.21%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 56.21%।"]}}, "physics-oscillations_Q246": {"correctOption": 1, "explanation": {"en": "Q = (1/R)√(L/C) = 26.32.", "hi": "Q = (1/R)√(L/C) = 26.32।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 26.32."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 26.32।"]}}, "physics-oscillations_Q247": {"correctOption": 3, "explanation": {"en": "f′ = f·v/(v − v_s) = 1065.67 Hz.", "hi": "f′ = 1065.67 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 1065.67 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 1065.67 Hz।"]}}, "physics-oscillations_Q248": {"correctOption": 3, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 2.223 m/s².", "hi": "a_w = 2.223 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 2.223 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 2.223 m/s²।"]}}, "physics-oscillations_Q249": {"correctOption": 0, "explanation": {"en": "ΔZ/Z = 1(2.4%) + 4(2.0%) + 4(2.4%) = 20.0%.", "hi": "ΔZ/Z = 20.0%।"}, "steps": {"en": ["Sum weighted % errors: 1(2.4)+4(2.0)+4(2.4).", "Total = 20.0%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 20.0%।"]}}, "physics-oscillations_Q250": {"correctOption": 1, "explanation": {"en": "v_top = 37 cos60°, R = v_top²/g = 34.23 m.", "hi": "R = (u cos60°)²/g = 34.23 m।"}, "steps": {"en": ["At peak, v = 37 cos60°.", "R = v²/10 = 34.23 m."], "hi": ["शीर्ष पर v = 37 cos60°।", "R = 34.23 m।"]}}, "physics-oscillations_Q251": {"correctOption": 2, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 175.5 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 175.5 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 175.5 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 175.5 N।"]}}, "physics-oscillations_Q252": {"correctOption": 0, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 236.25 kg·m².", "hi": "I = 1.25 MR² = 236.25 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 236.25 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 236.25 kg·m²।"]}}, "physics-oscillations_Q253": {"correctOption": 0, "explanation": {"en": "η = (1 − 250/1043)×100% = 76.03%.", "hi": "η = (1 − 250/1043)×100% = 76.03%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 76.03%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 76.03%।"]}}, "physics-oscillations_Q254": {"correctOption": 1, "explanation": {"en": "Q = (1/R)√(L/C) = 12.63.", "hi": "Q = (1/R)√(L/C) = 12.63।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 12.63."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 12.63।"]}}, "physics-oscillations_Q255": {"correctOption": 2, "explanation": {"en": "f′ = f·v/(v − v_s) = 957.4 Hz.", "hi": "f′ = 957.4 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 957.4 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 957.4 Hz।"]}}, "physics-oscillations_Q256": {"correctOption": 2, "explanation": {"en": "ΔZ/Z = 1(2.7%) + 2(1.7%) + 2(3.4%) = 12.9%.", "hi": "ΔZ/Z = 12.9%।"}, "steps": {"en": ["Sum weighted % errors: 1(2.7)+2(1.7)+2(3.4).", "Total = 12.9%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 12.9%।"]}}, "physics-oscillations_Q257": {"correctOption": 1, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 184.86 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 184.86 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 184.86 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 184.86 N।"]}}, "physics-oscillations_Q258": {"correctOption": 1, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 405.0 kg·m².", "hi": "I = 1.25 MR² = 405.0 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 405.0 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 405.0 kg·m²।"]}}, "physics-oscillations_Q259": {"correctOption": 3, "explanation": {"en": "η = (1 − 299/576)×100% = 48.09%.", "hi": "η = (1 − 299/576)×100% = 48.09%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 48.09%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 48.09%।"]}}, "physics-oscillations_Q260": {"correctOption": 1, "explanation": {"en": "Q = (1/R)√(L/C) = 10.61.", "hi": "Q = (1/R)√(L/C) = 10.61।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 10.61."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 10.61।"]}}, "physics-oscillations_Q261": {"correctOption": 2, "explanation": {"en": "f′ = f·v/(v − v_s) = 532.87 Hz.", "hi": "f′ = 532.87 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 532.87 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 532.87 Hz।"]}}, "physics-oscillations_Q262": {"correctOption": 1, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 2.221 m/s².", "hi": "a_w = 2.221 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 2.221 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 2.221 m/s²।"]}}, "physics-oscillations_Q263": {"correctOption": 0, "explanation": {"en": "ΔZ/Z = 2(1.4%) + 1(1.9%) + 4(1.7%) = 11.5%.", "hi": "ΔZ/Z = 11.5%।"}, "steps": {"en": ["Sum weighted % errors: 2(1.4)+1(1.9)+4(1.7).", "Total = 11.5%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 11.5%।"]}}, "physics-oscillations_Q264": {"correctOption": 3, "explanation": {"en": "v_top = 43 cos37°, R = v_top²/g = 117.93 m.", "hi": "R = (u cos37°)²/g = 117.93 m।"}, "steps": {"en": ["At peak, v = 43 cos37°.", "R = v²/10 = 117.93 m."], "hi": ["शीर्ष पर v = 43 cos37°।", "R = 117.93 m।"]}}, "physics-oscillations_Q265": {"correctOption": 3, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 105.6 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 105.6 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 105.6 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 105.6 N।"]}}, "physics-oscillations_Q266": {"correctOption": 2, "explanation": {"en": "η = (1 − 382/681)×100% = 43.91%.", "hi": "η = (1 − 382/681)×100% = 43.91%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 43.91%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 43.91%।"]}}, "physics-oscillations_Q267": {"correctOption": 0, "explanation": {"en": "Q = (1/R)√(L/C) = 42.23.", "hi": "Q = (1/R)√(L/C) = 42.23।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 42.23."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 42.23।"]}}, "physics-oscillations_Q268": {"correctOption": 1, "explanation": {"en": "f′ = f·v/(v − v_s) = 929.16 Hz.", "hi": "f′ = 929.16 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 929.16 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 929.16 Hz।"]}}, "physics-oscillations_Q269": {"correctOption": 3, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 4.286 m/s².", "hi": "a_w = 4.286 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 4.286 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 4.286 m/s²।"]}}, "physics-oscillations_Q270": {"correctOption": 3, "explanation": {"en": "ΔZ/Z = 4(0.4%) + 1(2.3%) + 3(1.7%) = 9.0%.", "hi": "ΔZ/Z = 9.0%।"}, "steps": {"en": ["Sum weighted % errors: 4(0.4)+1(2.3)+3(1.7).", "Total = 9.0%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 9.0%।"]}}, "physics-oscillations_Q271": {"correctOption": 3, "explanation": {"en": "v_top = 29 cos60°, R = v_top²/g = 21.03 m.", "hi": "R = (u cos60°)²/g = 21.03 m।"}, "steps": {"en": ["At peak, v = 29 cos60°.", "R = v²/10 = 21.03 m."], "hi": ["शीर्ष पर v = 29 cos60°।", "R = 21.03 m।"]}}, "physics-oscillations_Q272": {"correctOption": 0, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 163.43 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 163.43 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 163.43 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 163.43 N।"]}}, "physics-oscillations_Q273": {"correctOption": 1, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 2250.0 kg·m².", "hi": "I = 1.25 MR² = 2250.0 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 2250.0 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 2250.0 kg·m²।"]}}, "physics-oscillations_Q274": {"correctOption": 3, "explanation": {"en": "η = (1 − 405/918)×100% = 55.88%.", "hi": "η = (1 − 405/918)×100% = 55.88%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 55.88%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 55.88%।"]}}, "physics-oscillations_Q275": {"correctOption": 3, "explanation": {"en": "Q = (1/R)√(L/C) = 3.51.", "hi": "Q = (1/R)√(L/C) = 3.51।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 3.51."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 3.51।"]}}, "physics-oscillations_Q276": {"correctOption": 2, "explanation": {"en": "f′ = f·v/(v − v_s) = 391.59 Hz.", "hi": "f′ = 391.59 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 391.59 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 391.59 Hz।"]}}, "physics-oscillations_Q277": {"correctOption": 1, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 3.463 m/s².", "hi": "a_w = 3.463 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 3.463 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 3.463 m/s²।"]}}, "physics-oscillations_Q278": {"correctOption": 3, "explanation": {"en": "ΔZ/Z = 3(3.0%) + 3(1.8%) + 3(1.0%) = 17.4%.", "hi": "ΔZ/Z = 17.4%।"}, "steps": {"en": ["Sum weighted % errors: 3(3.0)+3(1.8)+3(1.0).", "Total = 17.4%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 17.4%।"]}}, "physics-oscillations_Q279": {"correctOption": 1, "explanation": {"en": "v_top = 13 cos75°, R = v_top²/g = 1.13 m.", "hi": "R = (u cos75°)²/g = 1.13 m।"}, "steps": {"en": ["At peak, v = 13 cos75°.", "R = v²/10 = 1.13 m."], "hi": ["शीर्ष पर v = 13 cos75°।", "R = 1.13 m।"]}}, "physics-oscillations_Q280": {"correctOption": 1, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 139.33 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 139.33 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 139.33 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 139.33 N।"]}}, "physics-oscillations_Q281": {"correctOption": 3, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 21.25 kg·m².", "hi": "I = 1.25 MR² = 21.25 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 21.25 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 21.25 kg·m²।"]}}, "physics-oscillations_Q282": {"correctOption": 3, "explanation": {"en": "η = (1 − 326/702)×100% = 53.56%.", "hi": "η = (1 − 326/702)×100% = 53.56%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 53.56%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 53.56%।"]}}, "physics-oscillations_Q283": {"correctOption": 2, "explanation": {"en": "Q = (1/R)√(L/C) = 36.57.", "hi": "Q = (1/R)√(L/C) = 36.57।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 36.57."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 36.57।"]}}, "physics-oscillations_Q284": {"correctOption": 1, "explanation": {"en": "f′ = f·v/(v − v_s) = 552.63 Hz.", "hi": "f′ = 552.63 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 552.63 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 552.63 Hz।"]}}, "physics-oscillations_Q285": {"correctOption": 1, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 1.679 m/s².", "hi": "a_w = 1.679 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 1.679 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 1.679 m/s²।"]}}, "physics-oscillations_Q286": {"correctOption": 1, "explanation": {"en": "ΔZ/Z = 5(3.1%) + 2(2.3%) + 4(1.9%) = 27.7%.", "hi": "ΔZ/Z = 27.7%।"}, "steps": {"en": ["Sum weighted % errors: 5(3.1)+2(2.3)+4(1.9).", "Total = 27.7%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 27.7%।"]}}, "physics-oscillations_Q287": {"correctOption": 1, "explanation": {"en": "v_top = 54 cos15°, R = v_top²/g = 272.07 m.", "hi": "R = (u cos15°)²/g = 272.07 m।"}, "steps": {"en": ["At peak, v = 54 cos15°.", "R = v²/10 = 272.07 m."], "hi": ["शीर्ष पर v = 54 cos15°।", "R = 272.07 m।"]}}, "physics-oscillations_Q288": {"correctOption": 1, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 246.32 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 246.32 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 246.32 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 246.32 N।"]}}, "physics-oscillations_Q289": {"correctOption": 2, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 687.5 kg·m².", "hi": "I = 1.25 MR² = 687.5 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 687.5 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 687.5 kg·m²।"]}}, "physics-oscillations_Q290": {"correctOption": 0, "explanation": {"en": "η = (1 − 209/907)×100% = 76.96%.", "hi": "η = (1 − 209/907)×100% = 76.96%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 76.96%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 76.96%।"]}}, "physics-oscillations_Q291": {"correctOption": 0, "explanation": {"en": "Q = (1/R)√(L/C) = 10.76.", "hi": "Q = (1/R)√(L/C) = 10.76।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 10.76."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 10.76।"]}}, "physics-oscillations_Q292": {"correctOption": 3, "explanation": {"en": "f′ = f·v/(v − v_s) = 769.91 Hz.", "hi": "f′ = 769.91 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 769.91 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 769.91 Hz।"]}}, "physics-oscillations_Q293": {"correctOption": 1, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 1.331 m/s².", "hi": "a_w = 1.331 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 1.331 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 1.331 m/s²।"]}}, "physics-oscillations_Q294": {"correctOption": 2, "explanation": {"en": "ΔZ/Z = 1(3.4%) + 1(1.9%) + 3(1.4%) = 9.5%.", "hi": "ΔZ/Z = 9.5%।"}, "steps": {"en": ["Sum weighted % errors: 1(3.4)+1(1.9)+3(1.4).", "Total = 9.5%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 9.5%।"]}}, "physics-oscillations_Q295": {"correctOption": 2, "explanation": {"en": "v_top = 14 cos30°, R = v_top²/g = 14.7 m.", "hi": "R = (u cos30°)²/g = 14.7 m।"}, "steps": {"en": ["At peak, v = 14 cos30°.", "R = v²/10 = 14.7 m."], "hi": ["शीर्ष पर v = 14 cos30°।", "R = 14.7 m।"]}}, "physics-oscillations_Q296": {"correctOption": 3, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 232.96 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 232.96 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 232.96 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 232.96 N।"]}}, "physics-oscillations_Q297": {"correctOption": 2, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 1058.75 kg·m².", "hi": "I = 1.25 MR² = 1058.75 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 1058.75 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 1058.75 kg·m²।"]}}, "physics-oscillations_Q298": {"correctOption": 0, "explanation": {"en": "η = (1 − 296/732)×100% = 59.56%.", "hi": "η = (1 − 296/732)×100% = 59.56%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 59.56%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 59.56%।"]}}, "physics-oscillations_Q299": {"correctOption": 1, "explanation": {"en": "Q = (1/R)√(L/C) = 8.11.", "hi": "Q = (1/R)√(L/C) = 8.11।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 8.11."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 8.11।"]}}, "physics-oscillations_Q300": {"correctOption": 0, "explanation": {"en": "f′ = f·v/(v − v_s) = 1159.69 Hz.", "hi": "f′ = 1159.69 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 1159.69 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 1159.69 Hz।"]}}}};})(window);
+(function(w){
+  w.VENU_CHAPTER_MOCK_BANKS = w.VENU_CHAPTER_MOCK_BANKS || {};
+  w.VENU_CHAPTER_MOCK_BANKS["physics-oscillations"] = {
+  "questions": [
+    {
+      "id": "physics-oscillations_Q001",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "A particle executes SHM with amplitude 4 cm and angular frequency 10 rad/s. Find its maximum speed (in cm/s).",
+        "hi": "एक कण 4 cm आयाम और 10 rad/s कोणीय आवृत्ति से सरल आवर्त गति करता है। इसकी अधिकतम चाल (cm/s में) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "20",
+          "hi": "20"
+        },
+        {
+          "en": "50",
+          "hi": "50"
+        },
+        {
+          "en": "30",
+          "hi": "30"
+        },
+        {
+          "en": "40 cm/s",
+          "hi": "40 cm/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-oscillations_Q002",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Two massless springs of force constants 100 N/m and 200 N/m are connected in parallel to a block. Find the effective spring constant.",
+        "hi": "100 N/m और 200 N/m बल नियतांक की दो भारहीन स्प्रिंगों को एक गुटके से समानांतर क्रम में जोड़ा गया है। प्रभावी स्प्रिंग नियतांक ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "100",
+          "hi": "100"
+        },
+        {
+          "en": "200",
+          "hi": "200"
+        },
+        {
+          "en": "300 N/m",
+          "hi": "300 N/m"
+        },
+        {
+          "en": "200/3",
+          "hi": "200/3"
+        }
+      ]
+    },
+    {
+      "id": "physics-oscillations_Q003",
+      "difficulty": "Easy",
+      "topic": "SHM Kinematics",
+      "subtopic": "Phase & Restoring Force",
+      "question": {
+        "en": "In simple harmonic motion, what is the phase difference between displacement and acceleration?",
+        "hi": "सरल आवर्त गति में विस्थापन और त्वरण के बीच कलांतर कितना होता है?"
+      },
+      "options": [
+        {
+          "en": "0 rad",
+          "hi": "0 rad"
+        },
+        {
+          "en": "π/2 rad (90°)",
+          "hi": "π/2 rad (90°)"
+        },
+        {
+          "en": "π rad (180°)",
+          "hi": "π rad (180°)"
+        },
+        {
+          "en": "π/4 rad (45°)",
+          "hi": "π/4 rad (45°)"
+        }
+      ]
+    },
+    {
+      "id": "physics-oscillations_Q004",
+      "difficulty": "Easy",
+      "topic": "Simple Pendulum",
+      "subtopic": "Mass Independence",
+      "question": {
+        "en": "If the bob of a simple pendulum is replaced by another bob of double the mass and the same length, its time period:",
+        "hi": "यदि सरल लोलक के गोलक को समान लंबाई रखते हुए दोगुने द्रव्यमान वाले गोलक से बदल दिया जाए, तो उसका आवर्तकाल:"
+      },
+      "options": [
+        {
+          "en": "Doubles",
+          "hi": "दोगुना हो जाता है"
+        },
+        {
+          "en": "Halves",
+          "hi": "आधा हो जाता है"
+        },
+        {
+          "en": "Increases by √2 times",
+          "hi": "√2 गुना बढ़ जाता है"
+        },
+        {
+          "en": "Remains unchanged",
+          "hi": "अपरिवर्तित रहता है"
+        }
+      ]
+    },
+    {
+      "id": "physics-oscillations_Q005",
+      "difficulty": "Medium",
+      "topic": "SHM Energy",
+      "subtopic": "Frequency of Energy Oscillation",
+      "question": {
+        "en": "If a particle executes SHM with frequency f, what is the frequency with which its kinetic energy oscillates?",
+        "hi": "यदि कोई कण आवृत्ति f से सरल आवर्त गति करता है, तो उसकी गतिज ऊर्जा किस आवृत्ति से दोलन करती है?"
+      },
+      "options": [
+        {
+          "en": "2f",
+          "hi": "2f"
+        },
+        {
+          "en": "f",
+          "hi": "f"
+        },
+        {
+          "en": "f/2",
+          "hi": "f/2"
+        },
+        {
+          "en": "4f",
+          "hi": "4f"
+        }
+      ]
+    },
+    {
+      "id": "physics-oscillations_Q006",
+      "difficulty": "Medium",
+      "topic": "Spring-Mass System",
+      "subtopic": "Lift Acceleration",
+      "question": {
+        "en": "A vertical spring-mass system has time period T on Earth. If placed inside an elevator accelerating upward at g/2, the new time period is:",
+        "hi": "पृथ्वी पर एक ऊर्ध्वाधर स्प्रिंग-द्रव्यमान निकाय का आवर्तकाल T है। यदि इसे g/2 त्वरण से ऊपर जाते लिफ्ट में रखा जाए, तो नया आवर्तकाल होगा:"
+      },
+      "options": [
+        {
+          "en": "T√(2/3)",
+          "hi": "T√(2/3)"
+        },
+        {
+          "en": "T√(3/2)",
+          "hi": "T√(3/2)"
+        },
+        {
+          "en": "T (unchanged)",
+          "hi": "T (अपरिवर्तित)"
+        },
+        {
+          "en": "2T",
+          "hi": "2T"
+        }
+      ]
+    },
+    {
+      "id": "physics-oscillations_Q007",
+      "difficulty": "Hard",
+      "topic": "Damped Oscillations",
+      "subtopic": "Amplitude Decay",
+      "question": {
+        "en": "In lightly damped harmonic motion, the mechanical energy decays exponentially with time constant τ. How does the amplitude decay?",
+        "hi": "अल्प अवमंदित आवर्त गति में यांत्रिक ऊर्जा समय नियतांक τ के साथ चरघातांकी रूप से घटती है। आयाम का क्षय कैसे होता है?"
+      },
+      "options": [
+        {
+          "en": "Exponentially with time constant τ/2",
+          "hi": "समय नियतांक τ/2 के साथ चरघातांकी रूप से"
+        },
+        {
+          "en": "Linearly with time",
+          "hi": "समय के साथ रैखिक रूप से"
+        },
+        {
+          "en": "Exponentially with time constant 2τ",
+          "hi": "समय नियतांक 2τ के साथ चरघातांकी रूप से"
+        },
+        {
+          "en": "Exponentially with time constant τ",
+          "hi": "समय नियतांक τ के साथ चरघातांकी रूप से"
+        }
+      ]
+    },
+    {
+      "id": "physics-oscillations_Q008",
+      "difficulty": "Hard",
+      "topic": "Resonance",
+      "subtopic": "Sharpness & Q-Factor",
+      "question": {
+        "en": "At resonance in a forced oscillator, decreasing the damping coefficient while keeping natural frequency fixed causes the resonance peak to:",
+        "hi": "प्रणोदित दोलक में अनुनाद पर, प्राकृतिक आवृत्ति स्थिर रखकर अवमंदन गुणांक कम करने से अनुनाद शिखर:"
+      },
+      "options": [
+        {
+          "en": "Become shorter and wider",
+          "hi": "छोटा और चौड़ा हो जाता है"
+        },
+        {
+          "en": "Shift to twice the frequency",
+          "hi": "दोगुनी आवृत्ति पर खिसक जाता है"
+        },
+        {
+          "en": "Flatten completely",
+          "hi": "पूरी तरह समतल हो जाता है"
+        },
+        {
+          "en": "Become taller and narrower",
+          "hi": "अधिक ऊँचा और संकरा हो जाता है"
+        }
+      ]
+    },
+    {
+      "id": "physics-oscillations_Q009",
+      "difficulty": "Pro Max",
+      "topic": "Compound Pendulum",
+      "subtopic": "Minimum Time Period",
+      "question": {
+        "en": "A uniform rod of length L is pivoted at a distance d from its center of mass to form a physical pendulum. At what value of d is the time period minimum?",
+        "hi": "लंबाई L की एक समरूप छड़ को द्रव्यमान केंद्र से d दूरी पर कीलकित कर भौतिक लोलक बनाया गया है। d के किस मान पर आवर्तकाल न्यूनतम होगा?"
+      },
+      "options": [
+        {
+          "en": "L / 2",
+          "hi": "L / 2"
+        },
+        {
+          "en": "L / √2",
+          "hi": "L / √2"
+        },
+        {
+          "en": "L / 4",
+          "hi": "L / 4"
+        },
+        {
+          "en": "L / (2√3)",
+          "hi": "L / (2√3)"
+        }
+      ]
+    },
+    {
+      "id": "physics-oscillations_Q010",
+      "difficulty": "Pro Max",
+      "topic": "SHM in Liquid",
+      "subtopic": "U-Tube Oscillation",
+      "question": {
+        "en": "A uniform liquid column of total length L oscillates in a frictionless U-tube with vertical arms. Its angular frequency is:",
+        "hi": "कुल लंबाई L का एक समरूप द्रव स्तंभ ऊर्ध्वाधर भुजाओं वाली घर्षणरहित U-नली में दोलन करता है। इसकी कोणीय आवृत्ति क्या है?"
+      },
+      "options": [
+        {
+          "en": "√(2g / L)",
+          "hi": "√(2g / L)"
+        },
+        {
+          "en": "√(g / L)",
+          "hi": "√(g / L)"
+        },
+        {
+          "en": "√(g / 2L)",
+          "hi": "√(g / 2L)"
+        },
+        {
+          "en": "√(4g / L)",
+          "hi": "√(4g / L)"
+        }
+      ]
+    },
+    {
+      "id": "physics-oscillations_Q011",
+      "difficulty": "Easy",
+      "topic": "SHM Equation",
+      "subtopic": "Angular Frequency",
+      "question": {
+        "en": "A particle in a precision laboratory experiment obeys a = −4x in SI units. Determine its angular frequency.",
+        "hi": "एक सटीक प्रयोगशाला प्रयोग में एक कण SI मात्रकों में a = −4x का पालन करता है। इसकी कोणीय आवृत्ति ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "4 rad/s",
+          "hi": "4 rad/s"
+        },
+        {
+          "en": "2 rad/s",
+          "hi": "2 rad/s"
+        },
+        {
+          "en": "5 rad/s",
+          "hi": "5 rad/s"
+        },
+        {
+          "en": "7 rad/s",
+          "hi": "7 rad/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-oscillations_Q012",
+      "difficulty": "Easy",
+      "topic": "SHM Kinematics",
+      "subtopic": "Maximum Speed",
+      "question": {
+        "en": "An oscillator in a precision laboratory experiment has amplitude 4 cm and angular frequency 3 rad/s. Find its maximum speed.",
+        "hi": "एक सटीक प्रयोगशाला प्रयोग में एक दोलक का आयाम 4 cm तथा कोणीय आवृत्ति 3 rad/s है। इसकी अधिकतम चाल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "12 cm/s",
+          "hi": "12 cm/s"
+        },
+        {
+          "en": "15 cm/s",
+          "hi": "15 cm/s"
+        },
+        {
+          "en": "24 cm/s",
+          "hi": "24 cm/s"
+        },
+        {
+          "en": "7 cm/s",
+          "hi": "7 cm/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-oscillations_Q013",
+      "difficulty": "Medium",
+      "topic": "Spring-Mass Oscillator",
+      "subtopic": "Natural Angular Frequency",
+      "question": {
+        "en": "A block of mass 2 kg is attached to a spring of stiffness 8 N/m in a precision laboratory experiment. What is its natural angular frequency?",
+        "hi": "एक सटीक प्रयोगशाला प्रयोग में 2 kg द्रव्यमान का एक गुटका 8 N/m बल नियतांक की स्प्रिंग से जुड़ा है। इसकी प्राकृतिक कोणीय आवृत्ति क्या है?"
+      },
+      "options": [
+        {
+          "en": "2 rad/s",
+          "hi": "2 rad/s"
+        },
+        {
+          "en": "4 rad/s",
+          "hi": "4 rad/s"
+        },
+        {
+          "en": "1 rad/s",
+          "hi": "1 rad/s"
+        },
+        {
+          "en": "3 rad/s",
+          "hi": "3 rad/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-oscillations_Q014",
+      "difficulty": "Medium",
+      "topic": "Spring Combinations",
+      "subtopic": "Series Equivalent Stiffness",
+      "question": {
+        "en": "Two ideal springs of constants 100 N/m and 200 N/m are connected in series in a precision laboratory experiment. Compute the effective spring constant.",
+        "hi": "एक सटीक प्रयोगशाला प्रयोग में 100 N/m और 200 N/m नियतांक की दो आदर्श स्प्रिंगें श्रेणीक्रम में जुड़ी हैं। तुल्य स्प्रिंग नियतांक ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "300 N/m",
+          "hi": "300 N/m"
+        },
+        {
+          "en": "150 N/m",
+          "hi": "150 N/m"
+        },
+        {
+          "en": "400/3 N/m",
+          "hi": "400/3 N/m"
+        },
+        {
+          "en": "200/3 N/m",
+          "hi": "200/3 N/m"
+        }
+      ]
+    },
+    {
+      "id": "physics-oscillations_Q015",
+      "difficulty": "Medium",
+      "topic": "SHM Kinematics",
+      "subtopic": "Speed at Given Displacement",
+      "question": {
+        "en": "Oscillating in a precision laboratory experiment with amplitude 5 m and ω = 2 rad/s, find the particle's speed at displacement x = 3 m.",
+        "hi": "एक सटीक प्रयोगशाला प्रयोग में आयाम 5 m और ω = 2 rad/s से दोलन करते कण की x = 3 m विस्थापन पर चाल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "10 m/s",
+          "hi": "10 m/s"
+        },
+        {
+          "en": "6 m/s",
+          "hi": "6 m/s"
+        },
+        {
+          "en": "16 m/s",
+          "hi": "16 m/s"
+        },
+        {
+          "en": "8 m/s",
+          "hi": "8 m/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-oscillations_Q016",
+      "difficulty": "Hard",
+      "topic": "SHM Energy",
+      "subtopic": "KE to PE Ratio",
+      "question": {
+        "en": "At displacement x = A/2 in a precision laboratory experiment, what is the ratio of kinetic energy to potential energy (K/U) in SHM?",
+        "hi": "एक सटीक प्रयोगशाला प्रयोग में सरल आवर्त गति में विस्थापन x = A/2 पर गतिज ऊर्जा और स्थितिज ऊर्जा का अनुपात (K/U) क्या है?"
+      },
+      "options": [
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        }
+      ]
+    },
+    {
+      "id": "physics-oscillations_Q017",
+      "difficulty": "Medium",
+      "topic": "SHM Phase",
+      "subtopic": "Time Between Positions",
+      "question": {
+        "en": "With time period 12 s in a precision laboratory experiment, how long does an SHM particle take to move from mean position x = 0 to x = A/2?",
+        "hi": "एक सटीक प्रयोगशाला प्रयोग में 12 s आवर्तकाल वाली सरल आवर्त गति में कण को माध्य स्थिति x = 0 से x = A/2 तक जाने में कितना समय लगेगा?"
+      },
+      "options": [
+        {
+          "en": "2 s",
+          "hi": "2 s"
+        },
+        {
+          "en": "3 s",
+          "hi": "3 s"
+        },
+        {
+          "en": "1 s",
+          "hi": "1 s"
+        },
+        {
+          "en": "4 s",
+          "hi": "4 s"
+        }
+      ]
+    },
+    {
+      "id": "physics-oscillations_Q018",
+      "difficulty": "Easy",
+      "topic": "Simple Pendulum",
+      "subtopic": "Length Scaling",
+      "question": {
+        "en": "A simple pendulum has period 2 s in a precision laboratory experiment. If its effective length becomes 4 times longer, find the new period.",
+        "hi": "एक सटीक प्रयोगशाला प्रयोग में एक सरल लोलक का आवर्तकाल 2 s है। यदि इसकी प्रभावी लंबाई 4 गुना कर दी जाए, तो नया आवर्तकाल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "8 s",
+          "hi": "8 s"
+        },
+        {
+          "en": "4 s",
+          "hi": "4 s"
+        },
+        {
+          "en": "6 s",
+          "hi": "6 s"
+        },
+        {
+          "en": "2 s",
+          "hi": "2 s"
+        }
+      ]
+    },
+    {
+      "id": "physics-oscillations_Q019",
+      "difficulty": "Hard",
+      "topic": "Superposition of SHMs",
+      "subtopic": "Orthogonal Phase Superposition",
+      "question": {
+        "en": "Two collinear SHMs of amplitudes 3 cm and 4 cm with phase difference π/2 superpose in a precision laboratory experiment. Calculate the resultant amplitude.",
+        "hi": "एक सटीक प्रयोगशाला प्रयोग में 3 cm और 4 cm आयाम तथा π/2 कलांतर वाली दो समरेखीय सरल आवर्त गतियाँ अध्यारोपित होती हैं। परिणामी आयाम ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "7 cm",
+          "hi": "7 cm"
+        },
+        {
+          "en": "1 cm",
+          "hi": "1 cm"
+        },
+        {
+          "en": "8 cm",
+          "hi": "8 cm"
+        },
+        {
+          "en": "5 cm",
+          "hi": "5 cm"
+        }
+      ]
+    },
+    {
+      "id": "physics-oscillations_Q020",
+      "difficulty": "Medium",
+      "topic": "SHM Energy",
+      "subtopic": "Total Mechanical Energy",
+      "question": {
+        "en": "A spring-block system with k = 200 N/m oscillates with amplitude 10 cm in a precision laboratory experiment. Compute its total mechanical energy.",
+        "hi": "एक सटीक प्रयोगशाला प्रयोग में k = 200 N/m वाली एक स्प्रिंग-गुटका प्रणाली 10 cm आयाम से दोलन करती है। इसकी कुल यांत्रिक ऊर्जा ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "2 J",
+          "hi": "2 J"
+        },
+        {
+          "en": "4 J",
+          "hi": "4 J"
+        },
+        {
+          "en": "1 J",
+          "hi": "1 J"
+        },
+        {
+          "en": "3 J",
+          "hi": "3 J"
+        }
+      ]
+    },
+    {
+      "id": "physics-oscillations_Q021",
+      "difficulty": "Pro Max",
+      "topic": "Two-Body Oscillations",
+      "subtopic": "Reduced Mass Frequency",
+      "question": {
+        "en": "Two identical blocks of mass 2 kg each are joined by a spring of constant 9 N/m in a precision laboratory experiment on a smooth floor. Find the oscillation angular frequency.",
+        "hi": "एक सटीक प्रयोगशाला प्रयोग में चिकनी सतह पर 2 kg द्रव्यमान के दो समान गुटके 9 N/m स्प्रिंग से जुड़े हैं। दोलन की कोणीय आवृत्ति ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "6 rad/s",
+          "hi": "6 rad/s"
+        },
+        {
+          "en": "1 rad/s",
+          "hi": "1 rad/s"
+        },
+        {
+          "en": "3 rad/s",
+          "hi": "3 rad/s"
+        },
+        {
+          "en": "9 rad/s",
+          "hi": "9 rad/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-oscillations_Q022",
+      "difficulty": "Pro Max",
+      "topic": "Potential Well SHM",
+      "subtopic": "Small Oscillation Frequency",
+      "question": {
+        "en": "A 2 kg particle moves in a precision laboratory experiment in potential U(x) = 4.0x² − 5x J. Find the angular frequency of small oscillations about equilibrium.",
+        "hi": "एक सटीक प्रयोगशाला प्रयोग में 2 kg का कण विभव U(x) = 4.0x² − 5x J में गति करता है। साम्यावस्था के परितः अल्प दोलनों की कोणीय आवृत्ति ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "4 rad/s",
+          "hi": "4 rad/s"
+        },
+        {
+          "en": "5 rad/s",
+          "hi": "5 rad/s"
+        },
+        {
+          "en": "2 rad/s",
+          "hi": "2 rad/s"
+        },
+        {
+          "en": "1 rad/s",
+          "hi": "1 rad/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-oscillations_Q023",
+      "difficulty": "Easy",
+      "topic": "SHM Equation",
+      "subtopic": "Angular Frequency",
+      "question": {
+        "en": "A particle for an ideal mechanical assembly obeys a = −9x in SI units. Determine its angular frequency.",
+        "hi": "एक आदर्श यांत्रिक विन्यास के लिए एक कण SI मात्रकों में a = −9x का पालन करता है। इसकी कोणीय आवृत्ति ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "3 rad/s",
+          "hi": "3 rad/s"
+        },
+        {
+          "en": "6 rad/s",
+          "hi": "6 rad/s"
+        },
+        {
+          "en": "2 rad/s",
+          "hi": "2 rad/s"
+        },
+        {
+          "en": "9 rad/s",
+          "hi": "9 rad/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-oscillations_Q024",
+      "difficulty": "Easy",
+      "topic": "SHM Kinematics",
+      "subtopic": "Maximum Speed",
+      "question": {
+        "en": "An oscillator for an ideal mechanical assembly has amplitude 6 cm and angular frequency 4 rad/s. Find its maximum speed.",
+        "hi": "एक आदर्श यांत्रिक विन्यास के लिए एक दोलक का आयाम 6 cm तथा कोणीय आवृत्ति 4 rad/s है। इसकी अधिकतम चाल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "28 cm/s",
+          "hi": "28 cm/s"
+        },
+        {
+          "en": "24 cm/s",
+          "hi": "24 cm/s"
+        },
+        {
+          "en": "48 cm/s",
+          "hi": "48 cm/s"
+        },
+        {
+          "en": "10 cm/s",
+          "hi": "10 cm/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-oscillations_Q025",
+      "difficulty": "Medium",
+      "topic": "Spring-Mass Oscillator",
+      "subtopic": "Natural Angular Frequency",
+      "question": {
+        "en": "A block of mass 3 kg is attached to a spring of stiffness 12 N/m for an ideal mechanical assembly. What is its natural angular frequency?",
+        "hi": "एक आदर्श यांत्रिक विन्यास के लिए 3 kg द्रव्यमान का एक गुटका 12 N/m बल नियतांक की स्प्रिंग से जुड़ा है। इसकी प्राकृतिक कोणीय आवृत्ति क्या है?"
+      },
+      "options": [
+        {
+          "en": "4 rad/s",
+          "hi": "4 rad/s"
+        },
+        {
+          "en": "5 rad/s",
+          "hi": "5 rad/s"
+        },
+        {
+          "en": "2 rad/s",
+          "hi": "2 rad/s"
+        },
+        {
+          "en": "1 rad/s",
+          "hi": "1 rad/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-oscillations_Q026",
+      "difficulty": "Medium",
+      "topic": "Spring Combinations",
+      "subtopic": "Series Equivalent Stiffness",
+      "question": {
+        "en": "Two ideal springs of constants 200 N/m and 200 N/m are connected in series for an ideal mechanical assembly. Compute the effective spring constant.",
+        "hi": "एक आदर्श यांत्रिक विन्यास के लिए 200 N/m और 200 N/m नियतांक की दो आदर्श स्प्रिंगें श्रेणीक्रम में जुड़ी हैं। तुल्य स्प्रिंग नियतांक ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "100 N/m",
+          "hi": "100 N/m"
+        },
+        {
+          "en": "400 N/m",
+          "hi": "400 N/m"
+        },
+        {
+          "en": "50 N/m",
+          "hi": "50 N/m"
+        },
+        {
+          "en": "200 N/m",
+          "hi": "200 N/m"
+        }
+      ]
+    },
+    {
+      "id": "physics-oscillations_Q027",
+      "difficulty": "Medium",
+      "topic": "SHM Kinematics",
+      "subtopic": "Speed at Given Displacement",
+      "question": {
+        "en": "Oscillating for an ideal mechanical assembly with amplitude 13 m and ω = 3 rad/s, find the particle's speed at displacement x = 5 m.",
+        "hi": "एक आदर्श यांत्रिक विन्यास के लिए आयाम 13 m और ω = 3 rad/s से दोलन करते कण की x = 5 m विस्थापन पर चाल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "39 m/s",
+          "hi": "39 m/s"
+        },
+        {
+          "en": "15 m/s",
+          "hi": "15 m/s"
+        },
+        {
+          "en": "36 m/s",
+          "hi": "36 m/s"
+        },
+        {
+          "en": "72 m/s",
+          "hi": "72 m/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-oscillations_Q028",
+      "difficulty": "Hard",
+      "topic": "SHM Energy",
+      "subtopic": "KE to PE Ratio",
+      "question": {
+        "en": "At displacement x = A/3 for an ideal mechanical assembly, what is the ratio of kinetic energy to potential energy (K/U) in SHM?",
+        "hi": "एक आदर्श यांत्रिक विन्यास के लिए सरल आवर्त गति में विस्थापन x = A/3 पर गतिज ऊर्जा और स्थितिज ऊर्जा का अनुपात (K/U) क्या है?"
+      },
+      "options": [
+        {
+          "en": "8",
+          "hi": "8"
+        },
+        {
+          "en": "9",
+          "hi": "9"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "10",
+          "hi": "10"
+        }
+      ]
+    },
+    {
+      "id": "physics-oscillations_Q029",
+      "difficulty": "Medium",
+      "topic": "SHM Phase",
+      "subtopic": "Time Between Positions",
+      "question": {
+        "en": "With time period 24 s for an ideal mechanical assembly, how long does an SHM particle take to move from mean position x = 0 to x = A/2?",
+        "hi": "एक आदर्श यांत्रिक विन्यास के लिए 24 s आवर्तकाल वाली सरल आवर्त गति में कण को माध्य स्थिति x = 0 से x = A/2 तक जाने में कितना समय लगेगा?"
+      },
+      "options": [
+        {
+          "en": "4 s",
+          "hi": "4 s"
+        },
+        {
+          "en": "2 s",
+          "hi": "2 s"
+        },
+        {
+          "en": "6 s",
+          "hi": "6 s"
+        },
+        {
+          "en": "3 s",
+          "hi": "3 s"
+        }
+      ]
+    },
+    {
+      "id": "physics-oscillations_Q030",
+      "difficulty": "Easy",
+      "topic": "Simple Pendulum",
+      "subtopic": "Length Scaling",
+      "question": {
+        "en": "A simple pendulum has period 2 s for an ideal mechanical assembly. If its effective length becomes 9 times longer, find the new period.",
+        "hi": "एक आदर्श यांत्रिक विन्यास के लिए एक सरल लोलक का आवर्तकाल 2 s है। यदि इसकी प्रभावी लंबाई 9 गुना कर दी जाए, तो नया आवर्तकाल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "18 s",
+          "hi": "18 s"
+        },
+        {
+          "en": "6 s",
+          "hi": "6 s"
+        },
+        {
+          "en": "5 s",
+          "hi": "5 s"
+        },
+        {
+          "en": "8 s",
+          "hi": "8 s"
+        }
+      ]
+    },
+    {
+      "id": "physics-oscillations_Q031",
+      "difficulty": "Hard",
+      "topic": "Superposition of SHMs",
+      "subtopic": "Orthogonal Phase Superposition",
+      "question": {
+        "en": "Two collinear SHMs of amplitudes 5 cm and 12 cm with phase difference π/2 superpose for an ideal mechanical assembly. Calculate the resultant amplitude.",
+        "hi": "एक आदर्श यांत्रिक विन्यास के लिए 5 cm और 12 cm आयाम तथा π/2 कलांतर वाली दो समरेखीय सरल आवर्त गतियाँ अध्यारोपित होती हैं। परिणामी आयाम ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "17 cm",
+          "hi": "17 cm"
+        },
+        {
+          "en": "7 cm",
+          "hi": "7 cm"
+        },
+        {
+          "en": "16 cm",
+          "hi": "16 cm"
+        },
+        {
+          "en": "13 cm",
+          "hi": "13 cm"
+        }
+      ]
+    },
+    {
+      "id": "physics-oscillations_Q032",
+      "difficulty": "Medium",
+      "topic": "SHM Energy",
+      "subtopic": "Total Mechanical Energy",
+      "question": {
+        "en": "A spring-block system with k = 400 N/m oscillates with amplitude 10 cm for an ideal mechanical assembly. Compute its total mechanical energy.",
+        "hi": "एक आदर्श यांत्रिक विन्यास के लिए k = 400 N/m वाली एक स्प्रिंग-गुटका प्रणाली 10 cm आयाम से दोलन करती है। इसकी कुल यांत्रिक ऊर्जा ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "2 J",
+          "hi": "2 J"
+        },
+        {
+          "en": "4 J",
+          "hi": "4 J"
+        },
+        {
+          "en": "8 J",
+          "hi": "8 J"
+        },
+        {
+          "en": "1 J",
+          "hi": "1 J"
+        }
+      ]
+    },
+    {
+      "id": "physics-oscillations_Q033",
+      "difficulty": "Pro Max",
+      "topic": "Potential Well SHM",
+      "subtopic": "Small Oscillation Frequency",
+      "question": {
+        "en": "A 2 kg particle moves for an ideal mechanical assembly in potential U(x) = 9.0x² − 6x J. Find the angular frequency of small oscillations about equilibrium.",
+        "hi": "एक आदर्श यांत्रिक विन्यास के लिए 2 kg का कण विभव U(x) = 9.0x² − 6x J में गति करता है। साम्यावस्था के परितः अल्प दोलनों की कोणीय आवृत्ति ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "6 rad/s",
+          "hi": "6 rad/s"
+        },
+        {
+          "en": "2 rad/s",
+          "hi": "2 rad/s"
+        },
+        {
+          "en": "3 rad/s",
+          "hi": "3 rad/s"
+        },
+        {
+          "en": "9 rad/s",
+          "hi": "9 rad/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-oscillations_Q034",
+      "difficulty": "Easy",
+      "topic": "SHM Equation",
+      "subtopic": "Angular Frequency",
+      "question": {
+        "en": "A particle during a controlled physics trial obeys a = −16x in SI units. Determine its angular frequency.",
+        "hi": "एक नियंत्रित भौतिकी परीक्षण के दौरान एक कण SI मात्रकों में a = −16x का पालन करता है। इसकी कोणीय आवृत्ति ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "4 rad/s",
+          "hi": "4 rad/s"
+        },
+        {
+          "en": "8 rad/s",
+          "hi": "8 rad/s"
+        },
+        {
+          "en": "7 rad/s",
+          "hi": "7 rad/s"
+        },
+        {
+          "en": "3 rad/s",
+          "hi": "3 rad/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-oscillations_Q035",
+      "difficulty": "Easy",
+      "topic": "SHM Kinematics",
+      "subtopic": "Maximum Speed",
+      "question": {
+        "en": "An oscillator during a controlled physics trial has amplitude 8 cm and angular frequency 5 rad/s. Find its maximum speed.",
+        "hi": "एक नियंत्रित भौतिकी परीक्षण के दौरान एक दोलक का आयाम 8 cm तथा कोणीय आवृत्ति 5 rad/s है। इसकी अधिकतम चाल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "45 cm/s",
+          "hi": "45 cm/s"
+        },
+        {
+          "en": "80 cm/s",
+          "hi": "80 cm/s"
+        },
+        {
+          "en": "13 cm/s",
+          "hi": "13 cm/s"
+        },
+        {
+          "en": "40 cm/s",
+          "hi": "40 cm/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-oscillations_Q036",
+      "difficulty": "Medium",
+      "topic": "Spring-Mass Oscillator",
+      "subtopic": "Natural Angular Frequency",
+      "question": {
+        "en": "A block of mass 4 kg is attached to a spring of stiffness 16 N/m during a controlled physics trial. What is its natural angular frequency?",
+        "hi": "एक नियंत्रित भौतिकी परीक्षण के दौरान 4 kg द्रव्यमान का एक गुटका 16 N/m बल नियतांक की स्प्रिंग से जुड़ा है। इसकी प्राकृतिक कोणीय आवृत्ति क्या है?"
+      },
+      "options": [
+        {
+          "en": "2 rad/s",
+          "hi": "2 rad/s"
+        },
+        {
+          "en": "4 rad/s",
+          "hi": "4 rad/s"
+        },
+        {
+          "en": "6 rad/s",
+          "hi": "6 rad/s"
+        },
+        {
+          "en": "1 rad/s",
+          "hi": "1 rad/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-oscillations_Q037",
+      "difficulty": "Medium",
+      "topic": "Spring Combinations",
+      "subtopic": "Series Equivalent Stiffness",
+      "question": {
+        "en": "Two ideal springs of constants 300 N/m and 200 N/m are connected in series during a controlled physics trial. Compute the effective spring constant.",
+        "hi": "एक नियंत्रित भौतिकी परीक्षण के दौरान 300 N/m और 200 N/m नियतांक की दो आदर्श स्प्रिंगें श्रेणीक्रम में जुड़ी हैं। तुल्य स्प्रिंग नियतांक ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "120 N/m",
+          "hi": "120 N/m"
+        },
+        {
+          "en": "500 N/m",
+          "hi": "500 N/m"
+        },
+        {
+          "en": "150 N/m",
+          "hi": "150 N/m"
+        },
+        {
+          "en": "250 N/m",
+          "hi": "250 N/m"
+        }
+      ]
+    },
+    {
+      "id": "physics-oscillations_Q038",
+      "difficulty": "Medium",
+      "topic": "SHM Kinematics",
+      "subtopic": "Speed at Given Displacement",
+      "question": {
+        "en": "Oscillating during a controlled physics trial with amplitude 17 m and ω = 4 rad/s, find the particle's speed at displacement x = 8 m.",
+        "hi": "एक नियंत्रित भौतिकी परीक्षण के दौरान आयाम 17 m और ω = 4 rad/s से दोलन करते कण की x = 8 m विस्थापन पर चाल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "68 m/s",
+          "hi": "68 m/s"
+        },
+        {
+          "en": "60 m/s",
+          "hi": "60 m/s"
+        },
+        {
+          "en": "32 m/s",
+          "hi": "32 m/s"
+        },
+        {
+          "en": "64 m/s",
+          "hi": "64 m/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-oscillations_Q039",
+      "difficulty": "Hard",
+      "topic": "SHM Energy",
+      "subtopic": "KE to PE Ratio",
+      "question": {
+        "en": "At displacement x = A/4 during a controlled physics trial, what is the ratio of kinetic energy to potential energy (K/U) in SHM?",
+        "hi": "एक नियंत्रित भौतिकी परीक्षण के दौरान सरल आवर्त गति में विस्थापन x = A/4 पर गतिज ऊर्जा और स्थितिज ऊर्जा का अनुपात (K/U) क्या है?"
+      },
+      "options": [
+        {
+          "en": "16",
+          "hi": "16"
+        },
+        {
+          "en": "15",
+          "hi": "15"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "17",
+          "hi": "17"
+        }
+      ]
+    },
+    {
+      "id": "physics-oscillations_Q040",
+      "difficulty": "Medium",
+      "topic": "SHM Phase",
+      "subtopic": "Time Between Positions",
+      "question": {
+        "en": "With time period 36 s during a controlled physics trial, how long does an SHM particle take to move from mean position x = 0 to x = A/2?",
+        "hi": "एक नियंत्रित भौतिकी परीक्षण के दौरान 36 s आवर्तकाल वाली सरल आवर्त गति में कण को माध्य स्थिति x = 0 से x = A/2 तक जाने में कितना समय लगेगा?"
+      },
+      "options": [
+        {
+          "en": "6 s",
+          "hi": "6 s"
+        },
+        {
+          "en": "3 s",
+          "hi": "3 s"
+        },
+        {
+          "en": "9 s",
+          "hi": "9 s"
+        },
+        {
+          "en": "4 s",
+          "hi": "4 s"
+        }
+      ]
+    },
+    {
+      "id": "physics-oscillations_Q041",
+      "difficulty": "Easy",
+      "topic": "Simple Pendulum",
+      "subtopic": "Length Scaling",
+      "question": {
+        "en": "A simple pendulum has period 2 s during a controlled physics trial. If its effective length becomes 16 times longer, find the new period.",
+        "hi": "एक नियंत्रित भौतिकी परीक्षण के दौरान एक सरल लोलक का आवर्तकाल 2 s है। यदि इसकी प्रभावी लंबाई 16 गुना कर दी जाए, तो नया आवर्तकाल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "8 s",
+          "hi": "8 s"
+        },
+        {
+          "en": "32 s",
+          "hi": "32 s"
+        },
+        {
+          "en": "6 s",
+          "hi": "6 s"
+        },
+        {
+          "en": "10 s",
+          "hi": "10 s"
+        }
+      ]
+    },
+    {
+      "id": "physics-oscillations_Q042",
+      "difficulty": "Hard",
+      "topic": "Superposition of SHMs",
+      "subtopic": "Orthogonal Phase Superposition",
+      "question": {
+        "en": "Two collinear SHMs of amplitudes 8 cm and 15 cm with phase difference π/2 superpose during a controlled physics trial. Calculate the resultant amplitude.",
+        "hi": "एक नियंत्रित भौतिकी परीक्षण के दौरान 8 cm और 15 cm आयाम तथा π/2 कलांतर वाली दो समरेखीय सरल आवर्त गतियाँ अध्यारोपित होती हैं। परिणामी आयाम ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "23 cm",
+          "hi": "23 cm"
+        },
+        {
+          "en": "7 cm",
+          "hi": "7 cm"
+        },
+        {
+          "en": "20 cm",
+          "hi": "20 cm"
+        },
+        {
+          "en": "17 cm",
+          "hi": "17 cm"
+        }
+      ]
+    },
+    {
+      "id": "physics-oscillations_Q043",
+      "difficulty": "Medium",
+      "topic": "SHM Energy",
+      "subtopic": "Total Mechanical Energy",
+      "question": {
+        "en": "A spring-block system with k = 600 N/m oscillates with amplitude 10 cm during a controlled physics trial. Compute its total mechanical energy.",
+        "hi": "एक नियंत्रित भौतिकी परीक्षण के दौरान k = 600 N/m वाली एक स्प्रिंग-गुटका प्रणाली 10 cm आयाम से दोलन करती है। इसकी कुल यांत्रिक ऊर्जा ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "6 J",
+          "hi": "6 J"
+        },
+        {
+          "en": "3 J",
+          "hi": "3 J"
+        },
+        {
+          "en": "12 J",
+          "hi": "12 J"
+        },
+        {
+          "en": "1 J",
+          "hi": "1 J"
+        }
+      ]
+    },
+    {
+      "id": "physics-oscillations_Q044",
+      "difficulty": "Pro Max",
+      "topic": "Two-Body Oscillations",
+      "subtopic": "Reduced Mass Frequency",
+      "question": {
+        "en": "Two identical blocks of mass 4 kg each are joined by a spring of constant 18 N/m during a controlled physics trial on a smooth floor. Find the oscillation angular frequency.",
+        "hi": "एक नियंत्रित भौतिकी परीक्षण के दौरान चिकनी सतह पर 4 kg द्रव्यमान के दो समान गुटके 18 N/m स्प्रिंग से जुड़े हैं। दोलन की कोणीय आवृत्ति ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "6 rad/s",
+          "hi": "6 rad/s"
+        },
+        {
+          "en": "1 rad/s",
+          "hi": "1 rad/s"
+        },
+        {
+          "en": "9 rad/s",
+          "hi": "9 rad/s"
+        },
+        {
+          "en": "3 rad/s",
+          "hi": "3 rad/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-oscillations_Q045",
+      "difficulty": "Pro Max",
+      "topic": "Potential Well SHM",
+      "subtopic": "Small Oscillation Frequency",
+      "question": {
+        "en": "A 2 kg particle moves during a controlled physics trial in potential U(x) = 16.0x² − 7x J. Find the angular frequency of small oscillations about equilibrium.",
+        "hi": "एक नियंत्रित भौतिकी परीक्षण के दौरान 2 kg का कण विभव U(x) = 16.0x² − 7x J में गति करता है। साम्यावस्था के परितः अल्प दोलनों की कोणीय आवृत्ति ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "8 rad/s",
+          "hi": "8 rad/s"
+        },
+        {
+          "en": "7 rad/s",
+          "hi": "7 rad/s"
+        },
+        {
+          "en": "3 rad/s",
+          "hi": "3 rad/s"
+        },
+        {
+          "en": "4 rad/s",
+          "hi": "4 rad/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-oscillations_Q046",
+      "difficulty": "Easy",
+      "topic": "SHM Equation",
+      "subtopic": "Angular Frequency",
+      "question": {
+        "en": "A particle in a calibrated measurement setup obeys a = −25x in SI units. Determine its angular frequency.",
+        "hi": "एक अंशांकित मापन व्यवस्था में एक कण SI मात्रकों में a = −25x का पालन करता है। इसकी कोणीय आवृत्ति ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "10 rad/s",
+          "hi": "10 rad/s"
+        },
+        {
+          "en": "8 rad/s",
+          "hi": "8 rad/s"
+        },
+        {
+          "en": "4 rad/s",
+          "hi": "4 rad/s"
+        },
+        {
+          "en": "5 rad/s",
+          "hi": "5 rad/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-oscillations_Q047",
+      "difficulty": "Easy",
+      "topic": "SHM Kinematics",
+      "subtopic": "Maximum Speed",
+      "question": {
+        "en": "An oscillator in a calibrated measurement setup has amplitude 10 cm and angular frequency 6 rad/s. Find its maximum speed.",
+        "hi": "एक अंशांकित मापन व्यवस्था में एक दोलक का आयाम 10 cm तथा कोणीय आवृत्ति 6 rad/s है। इसकी अधिकतम चाल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "66 cm/s",
+          "hi": "66 cm/s"
+        },
+        {
+          "en": "60 cm/s",
+          "hi": "60 cm/s"
+        },
+        {
+          "en": "120 cm/s",
+          "hi": "120 cm/s"
+        },
+        {
+          "en": "16 cm/s",
+          "hi": "16 cm/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-oscillations_Q048",
+      "difficulty": "Medium",
+      "topic": "Spring-Mass Oscillator",
+      "subtopic": "Natural Angular Frequency",
+      "question": {
+        "en": "A block of mass 5 kg is attached to a spring of stiffness 20 N/m in a calibrated measurement setup. What is its natural angular frequency?",
+        "hi": "एक अंशांकित मापन व्यवस्था में 5 kg द्रव्यमान का एक गुटका 20 N/m बल नियतांक की स्प्रिंग से जुड़ा है। इसकी प्राकृतिक कोणीय आवृत्ति क्या है?"
+      },
+      "options": [
+        {
+          "en": "2 rad/s",
+          "hi": "2 rad/s"
+        },
+        {
+          "en": "4 rad/s",
+          "hi": "4 rad/s"
+        },
+        {
+          "en": "7 rad/s",
+          "hi": "7 rad/s"
+        },
+        {
+          "en": "1 rad/s",
+          "hi": "1 rad/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-oscillations_Q049",
+      "difficulty": "Medium",
+      "topic": "Spring Combinations",
+      "subtopic": "Series Equivalent Stiffness",
+      "question": {
+        "en": "Two ideal springs of constants 400 N/m and 200 N/m are connected in series in a calibrated measurement setup. Compute the effective spring constant.",
+        "hi": "एक अंशांकित मापन व्यवस्था में 400 N/m और 200 N/m नियतांक की दो आदर्श स्प्रिंगें श्रेणीक्रम में जुड़ी हैं। तुल्य स्प्रिंग नियतांक ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "600 N/m",
+          "hi": "600 N/m"
+        },
+        {
+          "en": "250 N/m",
+          "hi": "250 N/m"
+        },
+        {
+          "en": "400/3 N/m",
+          "hi": "400/3 N/m"
+        },
+        {
+          "en": "300 N/m",
+          "hi": "300 N/m"
+        }
+      ]
+    },
+    {
+      "id": "physics-oscillations_Q050",
+      "difficulty": "Medium",
+      "topic": "SHM Kinematics",
+      "subtopic": "Speed at Given Displacement",
+      "question": {
+        "en": "Oscillating in a calibrated measurement setup with amplitude 25 m and ω = 2 rad/s, find the particle's speed at displacement x = 7 m.",
+        "hi": "एक अंशांकित मापन व्यवस्था में आयाम 25 m और ω = 2 rad/s से दोलन करते कण की x = 7 m विस्थापन पर चाल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "50 m/s",
+          "hi": "50 m/s"
+        },
+        {
+          "en": "48 m/s",
+          "hi": "48 m/s"
+        },
+        {
+          "en": "14 m/s",
+          "hi": "14 m/s"
+        },
+        {
+          "en": "96 m/s",
+          "hi": "96 m/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-oscillations_Q051",
+      "difficulty": "Hard",
+      "topic": "SHM Energy",
+      "subtopic": "KE to PE Ratio",
+      "question": {
+        "en": "At displacement x = A/5 in a calibrated measurement setup, what is the ratio of kinetic energy to potential energy (K/U) in SHM?",
+        "hi": "एक अंशांकित मापन व्यवस्था में सरल आवर्त गति में विस्थापन x = A/5 पर गतिज ऊर्जा और स्थितिज ऊर्जा का अनुपात (K/U) क्या है?"
+      },
+      "options": [
+        {
+          "en": "24",
+          "hi": "24"
+        },
+        {
+          "en": "25",
+          "hi": "25"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "26",
+          "hi": "26"
+        }
+      ]
+    },
+    {
+      "id": "physics-oscillations_Q052",
+      "difficulty": "Medium",
+      "topic": "SHM Phase",
+      "subtopic": "Time Between Positions",
+      "question": {
+        "en": "With time period 48 s in a calibrated measurement setup, how long does an SHM particle take to move from mean position x = 0 to x = A/2?",
+        "hi": "एक अंशांकित मापन व्यवस्था में 48 s आवर्तकाल वाली सरल आवर्त गति में कण को माध्य स्थिति x = 0 से x = A/2 तक जाने में कितना समय लगेगा?"
+      },
+      "options": [
+        {
+          "en": "8 s",
+          "hi": "8 s"
+        },
+        {
+          "en": "4 s",
+          "hi": "4 s"
+        },
+        {
+          "en": "12 s",
+          "hi": "12 s"
+        },
+        {
+          "en": "6 s",
+          "hi": "6 s"
+        }
+      ]
+    },
+    {
+      "id": "physics-oscillations_Q053",
+      "difficulty": "Easy",
+      "topic": "Simple Pendulum",
+      "subtopic": "Length Scaling",
+      "question": {
+        "en": "A simple pendulum has period 2 s in a calibrated measurement setup. If its effective length becomes 25 times longer, find the new period.",
+        "hi": "एक अंशांकित मापन व्यवस्था में एक सरल लोलक का आवर्तकाल 2 s है। यदि इसकी प्रभावी लंबाई 25 गुना कर दी जाए, तो नया आवर्तकाल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "50 s",
+          "hi": "50 s"
+        },
+        {
+          "en": "7 s",
+          "hi": "7 s"
+        },
+        {
+          "en": "10 s",
+          "hi": "10 s"
+        },
+        {
+          "en": "12 s",
+          "hi": "12 s"
+        }
+      ]
+    },
+    {
+      "id": "physics-oscillations_Q054",
+      "difficulty": "Hard",
+      "topic": "Superposition of SHMs",
+      "subtopic": "Orthogonal Phase Superposition",
+      "question": {
+        "en": "Two collinear SHMs of amplitudes 6 cm and 8 cm with phase difference π/2 superpose in a calibrated measurement setup. Calculate the resultant amplitude.",
+        "hi": "एक अंशांकित मापन व्यवस्था में 6 cm और 8 cm आयाम तथा π/2 कलांतर वाली दो समरेखीय सरल आवर्त गतियाँ अध्यारोपित होती हैं। परिणामी आयाम ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "14 cm",
+          "hi": "14 cm"
+        },
+        {
+          "en": "2 cm",
+          "hi": "2 cm"
+        },
+        {
+          "en": "10 cm",
+          "hi": "10 cm"
+        },
+        {
+          "en": "13 cm",
+          "hi": "13 cm"
+        }
+      ]
+    },
+    {
+      "id": "physics-oscillations_Q055",
+      "difficulty": "Medium",
+      "topic": "SHM Energy",
+      "subtopic": "Total Mechanical Energy",
+      "question": {
+        "en": "A spring-block system with k = 800 N/m oscillates with amplitude 10 cm in a calibrated measurement setup. Compute its total mechanical energy.",
+        "hi": "एक अंशांकित मापन व्यवस्था में k = 800 N/m वाली एक स्प्रिंग-गुटका प्रणाली 10 cm आयाम से दोलन करती है। इसकी कुल यांत्रिक ऊर्जा ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "8 J",
+          "hi": "8 J"
+        },
+        {
+          "en": "16 J",
+          "hi": "16 J"
+        },
+        {
+          "en": "1 J",
+          "hi": "1 J"
+        },
+        {
+          "en": "4 J",
+          "hi": "4 J"
+        }
+      ]
+    },
+    {
+      "id": "physics-oscillations_Q056",
+      "difficulty": "Pro Max",
+      "topic": "Potential Well SHM",
+      "subtopic": "Small Oscillation Frequency",
+      "question": {
+        "en": "A 2 kg particle moves in a calibrated measurement setup in potential U(x) = 25.0x² − 8x J. Find the angular frequency of small oscillations about equilibrium.",
+        "hi": "एक अंशांकित मापन व्यवस्था में 2 kg का कण विभव U(x) = 25.0x² − 8x J में गति करता है। साम्यावस्था के परितः अल्प दोलनों की कोणीय आवृत्ति ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "5 rad/s",
+          "hi": "5 rad/s"
+        },
+        {
+          "en": "10 rad/s",
+          "hi": "10 rad/s"
+        },
+        {
+          "en": "8 rad/s",
+          "hi": "8 rad/s"
+        },
+        {
+          "en": "4 rad/s",
+          "hi": "4 rad/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-oscillations_Q057",
+      "difficulty": "Easy",
+      "topic": "SHM Equation",
+      "subtopic": "Angular Frequency",
+      "question": {
+        "en": "A particle within an isolated physical system obeys a = −36x in SI units. Determine its angular frequency.",
+        "hi": "एक विलगित भौतिक निकाय के भीतर एक कण SI मात्रकों में a = −36x का पालन करता है। इसकी कोणीय आवृत्ति ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "6 rad/s",
+          "hi": "6 rad/s"
+        },
+        {
+          "en": "12 rad/s",
+          "hi": "12 rad/s"
+        },
+        {
+          "en": "9 rad/s",
+          "hi": "9 rad/s"
+        },
+        {
+          "en": "5 rad/s",
+          "hi": "5 rad/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-oscillations_Q058",
+      "difficulty": "Easy",
+      "topic": "SHM Kinematics",
+      "subtopic": "Maximum Speed",
+      "question": {
+        "en": "An oscillator within an isolated physical system has amplitude 12 cm and angular frequency 7 rad/s. Find its maximum speed.",
+        "hi": "एक विलगित भौतिक निकाय के भीतर एक दोलक का आयाम 12 cm तथा कोणीय आवृत्ति 7 rad/s है। इसकी अधिकतम चाल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "91 cm/s",
+          "hi": "91 cm/s"
+        },
+        {
+          "en": "168 cm/s",
+          "hi": "168 cm/s"
+        },
+        {
+          "en": "84 cm/s",
+          "hi": "84 cm/s"
+        },
+        {
+          "en": "19 cm/s",
+          "hi": "19 cm/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-oscillations_Q059",
+      "difficulty": "Medium",
+      "topic": "Spring-Mass Oscillator",
+      "subtopic": "Natural Angular Frequency",
+      "question": {
+        "en": "A block of mass 6 kg is attached to a spring of stiffness 24 N/m within an isolated physical system. What is its natural angular frequency?",
+        "hi": "एक विलगित भौतिक निकाय के भीतर 6 kg द्रव्यमान का एक गुटका 24 N/m बल नियतांक की स्प्रिंग से जुड़ा है। इसकी प्राकृतिक कोणीय आवृत्ति क्या है?"
+      },
+      "options": [
+        {
+          "en": "4 rad/s",
+          "hi": "4 rad/s"
+        },
+        {
+          "en": "8 rad/s",
+          "hi": "8 rad/s"
+        },
+        {
+          "en": "1 rad/s",
+          "hi": "1 rad/s"
+        },
+        {
+          "en": "2 rad/s",
+          "hi": "2 rad/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-oscillations_Q060",
+      "difficulty": "Medium",
+      "topic": "Spring Combinations",
+      "subtopic": "Series Equivalent Stiffness",
+      "question": {
+        "en": "Two ideal springs of constants 100 N/m and 300 N/m are connected in series within an isolated physical system. Compute the effective spring constant.",
+        "hi": "एक विलगित भौतिक निकाय के भीतर 100 N/m और 300 N/m नियतांक की दो आदर्श स्प्रिंगें श्रेणीक्रम में जुड़ी हैं। तुल्य स्प्रिंग नियतांक ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "75 N/m",
+          "hi": "75 N/m"
+        },
+        {
+          "en": "400 N/m",
+          "hi": "400 N/m"
+        },
+        {
+          "en": "250 N/m",
+          "hi": "250 N/m"
+        },
+        {
+          "en": "200 N/m",
+          "hi": "200 N/m"
+        }
+      ]
+    },
+    {
+      "id": "physics-oscillations_Q061",
+      "difficulty": "Medium",
+      "topic": "SHM Kinematics",
+      "subtopic": "Speed at Given Displacement",
+      "question": {
+        "en": "Oscillating within an isolated physical system with amplitude 10 m and ω = 3 rad/s, find the particle's speed at displacement x = 6 m.",
+        "hi": "एक विलगित भौतिक निकाय के भीतर आयाम 10 m और ω = 3 rad/s से दोलन करते कण की x = 6 m विस्थापन पर चाल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "24 m/s",
+          "hi": "24 m/s"
+        },
+        {
+          "en": "30 m/s",
+          "hi": "30 m/s"
+        },
+        {
+          "en": "18 m/s",
+          "hi": "18 m/s"
+        },
+        {
+          "en": "27 m/s",
+          "hi": "27 m/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-oscillations_Q062",
+      "difficulty": "Hard",
+      "topic": "SHM Energy",
+      "subtopic": "KE to PE Ratio",
+      "question": {
+        "en": "At displacement x = A/6 within an isolated physical system, what is the ratio of kinetic energy to potential energy (K/U) in SHM?",
+        "hi": "एक विलगित भौतिक निकाय के भीतर सरल आवर्त गति में विस्थापन x = A/6 पर गतिज ऊर्जा और स्थितिज ऊर्जा का अनुपात (K/U) क्या है?"
+      },
+      "options": [
+        {
+          "en": "36",
+          "hi": "36"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "37",
+          "hi": "37"
+        },
+        {
+          "en": "35",
+          "hi": "35"
+        }
+      ]
+    },
+    {
+      "id": "physics-oscillations_Q063",
+      "difficulty": "Medium",
+      "topic": "SHM Phase",
+      "subtopic": "Time Between Positions",
+      "question": {
+        "en": "With time period 60 s within an isolated physical system, how long does an SHM particle take to move from mean position x = 0 to x = A/2?",
+        "hi": "एक विलगित भौतिक निकाय के भीतर 60 s आवर्तकाल वाली सरल आवर्त गति में कण को माध्य स्थिति x = 0 से x = A/2 तक जाने में कितना समय लगेगा?"
+      },
+      "options": [
+        {
+          "en": "10 s",
+          "hi": "10 s"
+        },
+        {
+          "en": "5 s",
+          "hi": "5 s"
+        },
+        {
+          "en": "15 s",
+          "hi": "15 s"
+        },
+        {
+          "en": "7 s",
+          "hi": "7 s"
+        }
+      ]
+    },
+    {
+      "id": "physics-oscillations_Q064",
+      "difficulty": "Easy",
+      "topic": "Simple Pendulum",
+      "subtopic": "Length Scaling",
+      "question": {
+        "en": "A simple pendulum has period 2 s within an isolated physical system. If its effective length becomes 36 times longer, find the new period.",
+        "hi": "एक विलगित भौतिक निकाय के भीतर एक सरल लोलक का आवर्तकाल 2 s है। यदि इसकी प्रभावी लंबाई 36 गुना कर दी जाए, तो नया आवर्तकाल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "12 s",
+          "hi": "12 s"
+        },
+        {
+          "en": "72 s",
+          "hi": "72 s"
+        },
+        {
+          "en": "8 s",
+          "hi": "8 s"
+        },
+        {
+          "en": "14 s",
+          "hi": "14 s"
+        }
+      ]
+    },
+    {
+      "id": "physics-oscillations_Q065",
+      "difficulty": "Hard",
+      "topic": "Superposition of SHMs",
+      "subtopic": "Orthogonal Phase Superposition",
+      "question": {
+        "en": "Two collinear SHMs of amplitudes 6 cm and 8 cm with phase difference π/2 superpose within an isolated physical system. Calculate the resultant amplitude.",
+        "hi": "एक विलगित भौतिक निकाय के भीतर 6 cm और 8 cm आयाम तथा π/2 कलांतर वाली दो समरेखीय सरल आवर्त गतियाँ अध्यारोपित होती हैं। परिणामी आयाम ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "14 cm",
+          "hi": "14 cm"
+        },
+        {
+          "en": "10 cm",
+          "hi": "10 cm"
+        },
+        {
+          "en": "2 cm",
+          "hi": "2 cm"
+        },
+        {
+          "en": "13 cm",
+          "hi": "13 cm"
+        }
+      ]
+    },
+    {
+      "id": "physics-oscillations_Q066",
+      "difficulty": "Medium",
+      "topic": "SHM Energy",
+      "subtopic": "Total Mechanical Energy",
+      "question": {
+        "en": "A spring-block system with k = 1000 N/m oscillates with amplitude 10 cm within an isolated physical system. Compute its total mechanical energy.",
+        "hi": "एक विलगित भौतिक निकाय के भीतर k = 1000 N/m वाली एक स्प्रिंग-गुटका प्रणाली 10 cm आयाम से दोलन करती है। इसकी कुल यांत्रिक ऊर्जा ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "10 J",
+          "hi": "10 J"
+        },
+        {
+          "en": "5 J",
+          "hi": "5 J"
+        },
+        {
+          "en": "20 J",
+          "hi": "20 J"
+        },
+        {
+          "en": "1 J",
+          "hi": "1 J"
+        }
+      ]
+    },
+    {
+      "id": "physics-oscillations_Q067",
+      "difficulty": "Pro Max",
+      "topic": "Two-Body Oscillations",
+      "subtopic": "Reduced Mass Frequency",
+      "question": {
+        "en": "Two identical blocks of mass 6 kg each are joined by a spring of constant 27 N/m within an isolated physical system on a smooth floor. Find the oscillation angular frequency.",
+        "hi": "एक विलगित भौतिक निकाय के भीतर चिकनी सतह पर 6 kg द्रव्यमान के दो समान गुटके 27 N/m स्प्रिंग से जुड़े हैं। दोलन की कोणीय आवृत्ति ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "6 rad/s",
+          "hi": "6 rad/s"
+        },
+        {
+          "en": "3 rad/s",
+          "hi": "3 rad/s"
+        },
+        {
+          "en": "1 rad/s",
+          "hi": "1 rad/s"
+        },
+        {
+          "en": "9 rad/s",
+          "hi": "9 rad/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-oscillations_Q068",
+      "difficulty": "Pro Max",
+      "topic": "Potential Well SHM",
+      "subtopic": "Small Oscillation Frequency",
+      "question": {
+        "en": "A 2 kg particle moves within an isolated physical system in potential U(x) = 36.0x² − 9x J. Find the angular frequency of small oscillations about equilibrium.",
+        "hi": "एक विलगित भौतिक निकाय के भीतर 2 kg का कण विभव U(x) = 36.0x² − 9x J में गति करता है। साम्यावस्था के परितः अल्प दोलनों की कोणीय आवृत्ति ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "12 rad/s",
+          "hi": "12 rad/s"
+        },
+        {
+          "en": "9 rad/s",
+          "hi": "9 rad/s"
+        },
+        {
+          "en": "6 rad/s",
+          "hi": "6 rad/s"
+        },
+        {
+          "en": "5 rad/s",
+          "hi": "5 rad/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-oscillations_Q069",
+      "difficulty": "Easy",
+      "topic": "SHM Equation",
+      "subtopic": "Angular Frequency",
+      "question": {
+        "en": "A particle during a benchtop test observation obeys a = −49x in SI units. Determine its angular frequency.",
+        "hi": "एक बेंचटॉप परीक्षण अवलोकन के दौरान एक कण SI मात्रकों में a = −49x का पालन करता है। इसकी कोणीय आवृत्ति ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "14 rad/s",
+          "hi": "14 rad/s"
+        },
+        {
+          "en": "10 rad/s",
+          "hi": "10 rad/s"
+        },
+        {
+          "en": "6 rad/s",
+          "hi": "6 rad/s"
+        },
+        {
+          "en": "7 rad/s",
+          "hi": "7 rad/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-oscillations_Q070",
+      "difficulty": "Easy",
+      "topic": "SHM Kinematics",
+      "subtopic": "Maximum Speed",
+      "question": {
+        "en": "An oscillator during a benchtop test observation has amplitude 14 cm and angular frequency 8 rad/s. Find its maximum speed.",
+        "hi": "एक बेंचटॉप परीक्षण अवलोकन के दौरान एक दोलक का आयाम 14 cm तथा कोणीय आवृत्ति 8 rad/s है। इसकी अधिकतम चाल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "112 cm/s",
+          "hi": "112 cm/s"
+        },
+        {
+          "en": "120 cm/s",
+          "hi": "120 cm/s"
+        },
+        {
+          "en": "224 cm/s",
+          "hi": "224 cm/s"
+        },
+        {
+          "en": "22 cm/s",
+          "hi": "22 cm/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-oscillations_Q071",
+      "difficulty": "Medium",
+      "topic": "Spring-Mass Oscillator",
+      "subtopic": "Natural Angular Frequency",
+      "question": {
+        "en": "A block of mass 2 kg is attached to a spring of stiffness 18 N/m during a benchtop test observation. What is its natural angular frequency?",
+        "hi": "एक बेंचटॉप परीक्षण अवलोकन के दौरान 2 kg द्रव्यमान का एक गुटका 18 N/m बल नियतांक की स्प्रिंग से जुड़ा है। इसकी प्राकृतिक कोणीय आवृत्ति क्या है?"
+      },
+      "options": [
+        {
+          "en": "3 rad/s",
+          "hi": "3 rad/s"
+        },
+        {
+          "en": "6 rad/s",
+          "hi": "6 rad/s"
+        },
+        {
+          "en": "9 rad/s",
+          "hi": "9 rad/s"
+        },
+        {
+          "en": "5 rad/s",
+          "hi": "5 rad/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-oscillations_Q072",
+      "difficulty": "Medium",
+      "topic": "Spring Combinations",
+      "subtopic": "Series Equivalent Stiffness",
+      "question": {
+        "en": "Two ideal springs of constants 200 N/m and 300 N/m are connected in series during a benchtop test observation. Compute the effective spring constant.",
+        "hi": "एक बेंचटॉप परीक्षण अवलोकन के दौरान 200 N/m और 300 N/m नियतांक की दो आदर्श स्प्रिंगें श्रेणीक्रम में जुड़ी हैं। तुल्य स्प्रिंग नियतांक ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "500 N/m",
+          "hi": "500 N/m"
+        },
+        {
+          "en": "150 N/m",
+          "hi": "150 N/m"
+        },
+        {
+          "en": "250 N/m",
+          "hi": "250 N/m"
+        },
+        {
+          "en": "120 N/m",
+          "hi": "120 N/m"
+        }
+      ]
+    },
+    {
+      "id": "physics-oscillations_Q073",
+      "difficulty": "Medium",
+      "topic": "SHM Kinematics",
+      "subtopic": "Speed at Given Displacement",
+      "question": {
+        "en": "Oscillating during a benchtop test observation with amplitude 26 m and ω = 4 rad/s, find the particle's speed at displacement x = 10 m.",
+        "hi": "एक बेंचटॉप परीक्षण अवलोकन के दौरान आयाम 26 m और ω = 4 rad/s से दोलन करते कण की x = 10 m विस्थापन पर चाल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "96 m/s",
+          "hi": "96 m/s"
+        },
+        {
+          "en": "104 m/s",
+          "hi": "104 m/s"
+        },
+        {
+          "en": "40 m/s",
+          "hi": "40 m/s"
+        },
+        {
+          "en": "100 m/s",
+          "hi": "100 m/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-oscillations_Q074",
+      "difficulty": "Hard",
+      "topic": "SHM Energy",
+      "subtopic": "KE to PE Ratio",
+      "question": {
+        "en": "At displacement x = A/7 during a benchtop test observation, what is the ratio of kinetic energy to potential energy (K/U) in SHM?",
+        "hi": "एक बेंचटॉप परीक्षण अवलोकन के दौरान सरल आवर्त गति में विस्थापन x = A/7 पर गतिज ऊर्जा और स्थितिज ऊर्जा का अनुपात (K/U) क्या है?"
+      },
+      "options": [
+        {
+          "en": "48",
+          "hi": "48"
+        },
+        {
+          "en": "49",
+          "hi": "49"
+        },
+        {
+          "en": "7",
+          "hi": "7"
+        },
+        {
+          "en": "50",
+          "hi": "50"
+        }
+      ]
+    },
+    {
+      "id": "physics-oscillations_Q075",
+      "difficulty": "Medium",
+      "topic": "SHM Phase",
+      "subtopic": "Time Between Positions",
+      "question": {
+        "en": "With time period 72 s during a benchtop test observation, how long does an SHM particle take to move from mean position x = 0 to x = A/2?",
+        "hi": "एक बेंचटॉप परीक्षण अवलोकन के दौरान 72 s आवर्तकाल वाली सरल आवर्त गति में कण को माध्य स्थिति x = 0 से x = A/2 तक जाने में कितना समय लगेगा?"
+      },
+      "options": [
+        {
+          "en": "12 s",
+          "hi": "12 s"
+        },
+        {
+          "en": "18 s",
+          "hi": "18 s"
+        },
+        {
+          "en": "6 s",
+          "hi": "6 s"
+        },
+        {
+          "en": "9 s",
+          "hi": "9 s"
+        }
+      ]
+    },
+    {
+      "id": "physics-oscillations_Q076",
+      "difficulty": "Hard",
+      "question": {
+        "en": "A non-viscous liquid of total column length 20 m oscillates in a uniform vertical U-tube (g = 10 m/s²). Find the time period of small oscillations.",
+        "hi": "एकसमान ऊर्ध्वाधर U-नली में कुल 20 m लंबाई का अश्यान द्रव स्तंभ दोलन करता है (g = 10 m/s²)। अल्प दोलनों का आवर्तकाल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "1π s",
+          "hi": "1π s"
+        },
+        {
+          "en": "5π s",
+          "hi": "5π s"
+        },
+        {
+          "en": "2π s",
+          "hi": "2π s"
+        },
+        {
+          "en": "4π s",
+          "hi": "4π s"
+        }
+      ]
+    },
+    {
+      "id": "physics-oscillations_Q077",
+      "difficulty": "Hard",
+      "question": {
+        "en": "A particle executes SHM with amplitude 12 cm. At what displacement from the mean position is its kinetic energy 3 times its potential energy?",
+        "hi": "एक कण 12 cm आयाम से सरल आवर्त गति कर रहा है। माध्य स्थिति से किस विस्थापन पर इसकी गतिज ऊर्जा, स्थितिज ऊर्जा की 3 गुनी होगी?"
+      },
+      "options": [
+        {
+          "en": "4 cm",
+          "hi": "4 cm"
+        },
+        {
+          "en": "8 cm",
+          "hi": "8 cm"
+        },
+        {
+          "en": "6 cm",
+          "hi": "6 cm"
+        },
+        {
+          "en": "3 cm",
+          "hi": "3 cm"
+        }
+      ]
+    },
+    {
+      "id": "physics-oscillations_Q078",
+      "difficulty": "Easy",
+      "topic": "Simple Pendulum",
+      "subtopic": "Length Scaling",
+      "question": {
+        "en": "A simple pendulum has period 3 s during a benchtop test observation. If its effective length becomes 4 times longer, find the new period.",
+        "hi": "एक बेंचटॉप परीक्षण अवलोकन के दौरान एक सरल लोलक का आवर्तकाल 3 s है। यदि इसकी प्रभावी लंबाई 4 गुना कर दी जाए, तो नया आवर्तकाल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "12 s",
+          "hi": "12 s"
+        },
+        {
+          "en": "5 s",
+          "hi": "5 s"
+        },
+        {
+          "en": "8 s",
+          "hi": "8 s"
+        },
+        {
+          "en": "6 s",
+          "hi": "6 s"
+        }
+      ]
+    },
+    {
+      "id": "physics-oscillations_Q079",
+      "difficulty": "Hard",
+      "topic": "Superposition of SHMs",
+      "subtopic": "Orthogonal Phase Superposition",
+      "question": {
+        "en": "Two collinear SHMs of amplitudes 10 cm and 24 cm with phase difference π/2 superpose during a benchtop test observation. Calculate the resultant amplitude.",
+        "hi": "एक बेंचटॉप परीक्षण अवलोकन के दौरान 10 cm और 24 cm आयाम तथा π/2 कलांतर वाली दो समरेखीय सरल आवर्त गतियाँ अध्यारोपित होती हैं। परिणामी आयाम ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "26 cm",
+          "hi": "26 cm"
+        },
+        {
+          "en": "34 cm",
+          "hi": "34 cm"
+        },
+        {
+          "en": "14 cm",
+          "hi": "14 cm"
+        },
+        {
+          "en": "29 cm",
+          "hi": "29 cm"
+        }
+      ]
+    },
+    {
+      "id": "physics-oscillations_Q080",
+      "difficulty": "Medium",
+      "topic": "SHM Energy",
+      "subtopic": "Total Mechanical Energy",
+      "question": {
+        "en": "A spring-block system with k = 200 N/m oscillates with amplitude 20 cm during a benchtop test observation. Compute its total mechanical energy.",
+        "hi": "एक बेंचटॉप परीक्षण अवलोकन के दौरान k = 200 N/m वाली एक स्प्रिंग-गुटका प्रणाली 20 cm आयाम से दोलन करती है। इसकी कुल यांत्रिक ऊर्जा ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "8 J",
+          "hi": "8 J"
+        },
+        {
+          "en": "4 J",
+          "hi": "4 J"
+        },
+        {
+          "en": "5 J",
+          "hi": "5 J"
+        },
+        {
+          "en": "2 J",
+          "hi": "2 J"
+        }
+      ]
+    },
+    {
+      "id": "physics-oscillations_Q081",
+      "difficulty": "Pro Max",
+      "topic": "Potential Well SHM",
+      "subtopic": "Small Oscillation Frequency",
+      "question": {
+        "en": "A 2 kg particle moves during a benchtop test observation in potential U(x) = 49.0x² − 10x J. Find the angular frequency of small oscillations about equilibrium.",
+        "hi": "एक बेंचटॉप परीक्षण अवलोकन के दौरान 2 kg का कण विभव U(x) = 49.0x² − 10x J में गति करता है। साम्यावस्था के परितः अल्प दोलनों की कोणीय आवृत्ति ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "7 rad/s",
+          "hi": "7 rad/s"
+        },
+        {
+          "en": "14 rad/s",
+          "hi": "14 rad/s"
+        },
+        {
+          "en": "10 rad/s",
+          "hi": "10 rad/s"
+        },
+        {
+          "en": "6 rad/s",
+          "hi": "6 rad/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-oscillations_Q082",
+      "difficulty": "Easy",
+      "topic": "SHM Equation",
+      "subtopic": "Angular Frequency",
+      "question": {
+        "en": "A particle for a standard reference apparatus obeys a = −64x in SI units. Determine its angular frequency.",
+        "hi": "एक मानक संदर्भ उपकरण के लिए एक कण SI मात्रकों में a = −64x का पालन करता है। इसकी कोणीय आवृत्ति ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "8 rad/s",
+          "hi": "8 rad/s"
+        },
+        {
+          "en": "16 rad/s",
+          "hi": "16 rad/s"
+        },
+        {
+          "en": "11 rad/s",
+          "hi": "11 rad/s"
+        },
+        {
+          "en": "7 rad/s",
+          "hi": "7 rad/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-oscillations_Q083",
+      "difficulty": "Easy",
+      "topic": "SHM Kinematics",
+      "subtopic": "Maximum Speed",
+      "question": {
+        "en": "An oscillator for a standard reference apparatus has amplitude 16 cm and angular frequency 3 rad/s. Find its maximum speed.",
+        "hi": "एक मानक संदर्भ उपकरण के लिए एक दोलक का आयाम 16 cm तथा कोणीय आवृत्ति 3 rad/s है। इसकी अधिकतम चाल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "51 cm/s",
+          "hi": "51 cm/s"
+        },
+        {
+          "en": "96 cm/s",
+          "hi": "96 cm/s"
+        },
+        {
+          "en": "19 cm/s",
+          "hi": "19 cm/s"
+        },
+        {
+          "en": "48 cm/s",
+          "hi": "48 cm/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-oscillations_Q084",
+      "difficulty": "Medium",
+      "topic": "Spring-Mass Oscillator",
+      "subtopic": "Natural Angular Frequency",
+      "question": {
+        "en": "A block of mass 3 kg is attached to a spring of stiffness 27 N/m for a standard reference apparatus. What is its natural angular frequency?",
+        "hi": "एक मानक संदर्भ उपकरण के लिए 3 kg द्रव्यमान का एक गुटका 27 N/m बल नियतांक की स्प्रिंग से जुड़ा है। इसकी प्राकृतिक कोणीय आवृत्ति क्या है?"
+      },
+      "options": [
+        {
+          "en": "6 rad/s",
+          "hi": "6 rad/s"
+        },
+        {
+          "en": "9 rad/s",
+          "hi": "9 rad/s"
+        },
+        {
+          "en": "5 rad/s",
+          "hi": "5 rad/s"
+        },
+        {
+          "en": "3 rad/s",
+          "hi": "3 rad/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-oscillations_Q085",
+      "difficulty": "Medium",
+      "topic": "Spring Combinations",
+      "subtopic": "Series Equivalent Stiffness",
+      "question": {
+        "en": "Two ideal springs of constants 300 N/m and 300 N/m are connected in series for a standard reference apparatus. Compute the effective spring constant.",
+        "hi": "एक मानक संदर्भ उपकरण के लिए 300 N/m और 300 N/m नियतांक की दो आदर्श स्प्रिंगें श्रेणीक्रम में जुड़ी हैं। तुल्य स्प्रिंग नियतांक ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "600 N/m",
+          "hi": "600 N/m"
+        },
+        {
+          "en": "50 N/m",
+          "hi": "50 N/m"
+        },
+        {
+          "en": "150 N/m",
+          "hi": "150 N/m"
+        },
+        {
+          "en": "300 N/m",
+          "hi": "300 N/m"
+        }
+      ]
+    },
+    {
+      "id": "physics-oscillations_Q086",
+      "difficulty": "Medium",
+      "topic": "SHM Kinematics",
+      "subtopic": "Speed at Given Displacement",
+      "question": {
+        "en": "Oscillating for a standard reference apparatus with amplitude 34 m and ω = 2 rad/s, find the particle's speed at displacement x = 16 m.",
+        "hi": "एक मानक संदर्भ उपकरण के लिए आयाम 34 m और ω = 2 rad/s से दोलन करते कण की x = 16 m विस्थापन पर चाल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "60 m/s",
+          "hi": "60 m/s"
+        },
+        {
+          "en": "68 m/s",
+          "hi": "68 m/s"
+        },
+        {
+          "en": "32 m/s",
+          "hi": "32 m/s"
+        },
+        {
+          "en": "62 m/s",
+          "hi": "62 m/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-oscillations_Q087",
+      "difficulty": "Hard",
+      "topic": "SHM Energy",
+      "subtopic": "KE to PE Ratio",
+      "question": {
+        "en": "At displacement x = A/2 for a standard reference apparatus, what is the ratio of kinetic energy to potential energy (K/U) in SHM?",
+        "hi": "एक मानक संदर्भ उपकरण के लिए सरल आवर्त गति में विस्थापन x = A/2 पर गतिज ऊर्जा और स्थितिज ऊर्जा का अनुपात (K/U) क्या है?"
+      },
+      "options": [
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        }
+      ]
+    },
+    {
+      "id": "physics-oscillations_Q088",
+      "difficulty": "Medium",
+      "topic": "SHM Phase",
+      "subtopic": "Time Between Positions",
+      "question": {
+        "en": "With time period 84 s for a standard reference apparatus, how long does an SHM particle take to move from mean position x = 0 to x = A/2?",
+        "hi": "एक मानक संदर्भ उपकरण के लिए 84 s आवर्तकाल वाली सरल आवर्त गति में कण को माध्य स्थिति x = 0 से x = A/2 तक जाने में कितना समय लगेगा?"
+      },
+      "options": [
+        {
+          "en": "7 s",
+          "hi": "7 s"
+        },
+        {
+          "en": "14 s",
+          "hi": "14 s"
+        },
+        {
+          "en": "21 s",
+          "hi": "21 s"
+        },
+        {
+          "en": "10 s",
+          "hi": "10 s"
+        }
+      ]
+    },
+    {
+      "id": "physics-oscillations_Q089",
+      "difficulty": "Easy",
+      "topic": "Simple Pendulum",
+      "subtopic": "Length Scaling",
+      "question": {
+        "en": "A simple pendulum has period 3 s for a standard reference apparatus. If its effective length becomes 9 times longer, find the new period.",
+        "hi": "एक मानक संदर्भ उपकरण के लिए एक सरल लोलक का आवर्तकाल 3 s है। यदि इसकी प्रभावी लंबाई 9 गुना कर दी जाए, तो नया आवर्तकाल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "27 s",
+          "hi": "27 s"
+        },
+        {
+          "en": "6 s",
+          "hi": "6 s"
+        },
+        {
+          "en": "9 s",
+          "hi": "9 s"
+        },
+        {
+          "en": "11 s",
+          "hi": "11 s"
+        }
+      ]
+    },
+    {
+      "id": "physics-oscillations_Q090",
+      "difficulty": "Hard",
+      "topic": "Superposition of SHMs",
+      "subtopic": "Orthogonal Phase Superposition",
+      "question": {
+        "en": "Two collinear SHMs of amplitudes 16 cm and 30 cm with phase difference π/2 superpose for a standard reference apparatus. Calculate the resultant amplitude.",
+        "hi": "एक मानक संदर्भ उपकरण के लिए 16 cm और 30 cm आयाम तथा π/2 कलांतर वाली दो समरेखीय सरल आवर्त गतियाँ अध्यारोपित होती हैं। परिणामी आयाम ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "46 cm",
+          "hi": "46 cm"
+        },
+        {
+          "en": "34 cm",
+          "hi": "34 cm"
+        },
+        {
+          "en": "14 cm",
+          "hi": "14 cm"
+        },
+        {
+          "en": "37 cm",
+          "hi": "37 cm"
+        }
+      ]
+    },
+    {
+      "id": "physics-oscillations_Q091",
+      "difficulty": "Medium",
+      "topic": "SHM Energy",
+      "subtopic": "Total Mechanical Energy",
+      "question": {
+        "en": "A spring-block system with k = 400 N/m oscillates with amplitude 20 cm for a standard reference apparatus. Compute its total mechanical energy.",
+        "hi": "एक मानक संदर्भ उपकरण के लिए k = 400 N/m वाली एक स्प्रिंग-गुटका प्रणाली 20 cm आयाम से दोलन करती है। इसकी कुल यांत्रिक ऊर्जा ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "8 J",
+          "hi": "8 J"
+        },
+        {
+          "en": "16 J",
+          "hi": "16 J"
+        },
+        {
+          "en": "10 J",
+          "hi": "10 J"
+        },
+        {
+          "en": "4 J",
+          "hi": "4 J"
+        }
+      ]
+    },
+    {
+      "id": "physics-oscillations_Q092",
+      "difficulty": "Pro Max",
+      "topic": "Two-Body Oscillations",
+      "subtopic": "Reduced Mass Frequency",
+      "question": {
+        "en": "Two identical blocks of mass 2 kg each are joined by a spring of constant 16 N/m for a standard reference apparatus on a smooth floor. Find the oscillation angular frequency.",
+        "hi": "एक मानक संदर्भ उपकरण के लिए चिकनी सतह पर 2 kg द्रव्यमान के दो समान गुटके 16 N/m स्प्रिंग से जुड़े हैं। दोलन की कोणीय आवृत्ति ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "4 rad/s",
+          "hi": "4 rad/s"
+        },
+        {
+          "en": "8 rad/s",
+          "hi": "8 rad/s"
+        },
+        {
+          "en": "7 rad/s",
+          "hi": "7 rad/s"
+        },
+        {
+          "en": "2 rad/s",
+          "hi": "2 rad/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-oscillations_Q093",
+      "difficulty": "Pro Max",
+      "topic": "Potential Well SHM",
+      "subtopic": "Small Oscillation Frequency",
+      "question": {
+        "en": "A 2 kg particle moves for a standard reference apparatus in potential U(x) = 64.0x² − 11x J. Find the angular frequency of small oscillations about equilibrium.",
+        "hi": "एक मानक संदर्भ उपकरण के लिए 2 kg का कण विभव U(x) = 64.0x² − 11x J में गति करता है। साम्यावस्था के परितः अल्प दोलनों की कोणीय आवृत्ति ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "16 rad/s",
+          "hi": "16 rad/s"
+        },
+        {
+          "en": "8 rad/s",
+          "hi": "8 rad/s"
+        },
+        {
+          "en": "11 rad/s",
+          "hi": "11 rad/s"
+        },
+        {
+          "en": "7 rad/s",
+          "hi": "7 rad/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-oscillations_Q094",
+      "difficulty": "Easy",
+      "topic": "SHM Equation",
+      "subtopic": "Angular Frequency",
+      "question": {
+        "en": "A particle in an idealized theoretical model obeys a = −81x in SI units. Determine its angular frequency.",
+        "hi": "एक आदर्श सैद्धांतिक मॉडल में एक कण SI मात्रकों में a = −81x का पालन करता है। इसकी कोणीय आवृत्ति ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "18 rad/s",
+          "hi": "18 rad/s"
+        },
+        {
+          "en": "9 rad/s",
+          "hi": "9 rad/s"
+        },
+        {
+          "en": "12 rad/s",
+          "hi": "12 rad/s"
+        },
+        {
+          "en": "8 rad/s",
+          "hi": "8 rad/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-oscillations_Q095",
+      "difficulty": "Easy",
+      "topic": "SHM Kinematics",
+      "subtopic": "Maximum Speed",
+      "question": {
+        "en": "An oscillator in an idealized theoretical model has amplitude 4 cm and angular frequency 4 rad/s. Find its maximum speed.",
+        "hi": "एक आदर्श सैद्धांतिक मॉडल में एक दोलक का आयाम 4 cm तथा कोणीय आवृत्ति 4 rad/s है। इसकी अधिकतम चाल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "16 cm/s",
+          "hi": "16 cm/s"
+        },
+        {
+          "en": "20 cm/s",
+          "hi": "20 cm/s"
+        },
+        {
+          "en": "32 cm/s",
+          "hi": "32 cm/s"
+        },
+        {
+          "en": "8 cm/s",
+          "hi": "8 cm/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-oscillations_Q096",
+      "difficulty": "Medium",
+      "topic": "Spring-Mass Oscillator",
+      "subtopic": "Natural Angular Frequency",
+      "question": {
+        "en": "A block of mass 4 kg is attached to a spring of stiffness 36 N/m in an idealized theoretical model. What is its natural angular frequency?",
+        "hi": "एक आदर्श सैद्धांतिक मॉडल में 4 kg द्रव्यमान का एक गुटका 36 N/m बल नियतांक की स्प्रिंग से जुड़ा है। इसकी प्राकृतिक कोणीय आवृत्ति क्या है?"
+      },
+      "options": [
+        {
+          "en": "6 rad/s",
+          "hi": "6 rad/s"
+        },
+        {
+          "en": "9 rad/s",
+          "hi": "9 rad/s"
+        },
+        {
+          "en": "5 rad/s",
+          "hi": "5 rad/s"
+        },
+        {
+          "en": "3 rad/s",
+          "hi": "3 rad/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-oscillations_Q097",
+      "difficulty": "Medium",
+      "topic": "Spring Combinations",
+      "subtopic": "Series Equivalent Stiffness",
+      "question": {
+        "en": "Two ideal springs of constants 400 N/m and 300 N/m are connected in series in an idealized theoretical model. Compute the effective spring constant.",
+        "hi": "एक आदर्श सैद्धांतिक मॉडल में 400 N/m और 300 N/m नियतांक की दो आदर्श स्प्रिंगें श्रेणीक्रम में जुड़ी हैं। तुल्य स्प्रिंग नियतांक ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "700 N/m",
+          "hi": "700 N/m"
+        },
+        {
+          "en": "150 N/m",
+          "hi": "150 N/m"
+        },
+        {
+          "en": "350 N/m",
+          "hi": "350 N/m"
+        },
+        {
+          "en": "1200/7 N/m",
+          "hi": "1200/7 N/m"
+        }
+      ]
+    },
+    {
+      "id": "physics-oscillations_Q098",
+      "difficulty": "Medium",
+      "topic": "SHM Kinematics",
+      "subtopic": "Speed at Given Displacement",
+      "question": {
+        "en": "Oscillating in an idealized theoretical model with amplitude 50 m and ω = 3 rad/s, find the particle's speed at displacement x = 14 m.",
+        "hi": "एक आदर्श सैद्धांतिक मॉडल में आयाम 50 m और ω = 3 rad/s से दोलन करते कण की x = 14 m विस्थापन पर चाल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "150 m/s",
+          "hi": "150 m/s"
+        },
+        {
+          "en": "42 m/s",
+          "hi": "42 m/s"
+        },
+        {
+          "en": "144 m/s",
+          "hi": "144 m/s"
+        },
+        {
+          "en": "147 m/s",
+          "hi": "147 m/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-oscillations_Q099",
+      "difficulty": "Hard",
+      "topic": "SHM Energy",
+      "subtopic": "KE to PE Ratio",
+      "question": {
+        "en": "At displacement x = A/3 in an idealized theoretical model, what is the ratio of kinetic energy to potential energy (K/U) in SHM?",
+        "hi": "एक आदर्श सैद्धांतिक मॉडल में सरल आवर्त गति में विस्थापन x = A/3 पर गतिज ऊर्जा और स्थितिज ऊर्जा का अनुपात (K/U) क्या है?"
+      },
+      "options": [
+        {
+          "en": "9",
+          "hi": "9"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "8",
+          "hi": "8"
+        },
+        {
+          "en": "10",
+          "hi": "10"
+        }
+      ]
+    },
+    {
+      "id": "physics-oscillations_Q100",
+      "difficulty": "Medium",
+      "topic": "SHM Phase",
+      "subtopic": "Time Between Positions",
+      "question": {
+        "en": "With time period 96 s in an idealized theoretical model, how long does an SHM particle take to move from mean position x = 0 to x = A/2?",
+        "hi": "एक आदर्श सैद्धांतिक मॉडल में 96 s आवर्तकाल वाली सरल आवर्त गति में कण को माध्य स्थिति x = 0 से x = A/2 तक जाने में कितना समय लगेगा?"
+      },
+      "options": [
+        {
+          "en": "16 s",
+          "hi": "16 s"
+        },
+        {
+          "en": "8 s",
+          "hi": "8 s"
+        },
+        {
+          "en": "24 s",
+          "hi": "24 s"
+        },
+        {
+          "en": "12 s",
+          "hi": "12 s"
+        }
+      ]
+    },
+    {
+      "id": "physics-oscillations_Q101",
+      "difficulty": "Easy",
+      "topic": "Simple Pendulum",
+      "subtopic": "Length Scaling",
+      "question": {
+        "en": "A simple pendulum has period 3 s in an idealized theoretical model. If its effective length becomes 16 times longer, find the new period.",
+        "hi": "एक आदर्श सैद्धांतिक मॉडल में एक सरल लोलक का आवर्तकाल 3 s है। यदि इसकी प्रभावी लंबाई 16 गुना कर दी जाए, तो नया आवर्तकाल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "48 s",
+          "hi": "48 s"
+        },
+        {
+          "en": "7 s",
+          "hi": "7 s"
+        },
+        {
+          "en": "14 s",
+          "hi": "14 s"
+        },
+        {
+          "en": "12 s",
+          "hi": "12 s"
+        }
+      ]
+    },
+    {
+      "id": "physics-oscillations_Q102",
+      "difficulty": "Hard",
+      "topic": "Superposition of SHMs",
+      "subtopic": "Orthogonal Phase Superposition",
+      "question": {
+        "en": "Two collinear SHMs of amplitudes 12 cm and 16 cm with phase difference π/2 superpose in an idealized theoretical model. Calculate the resultant amplitude.",
+        "hi": "एक आदर्श सैद्धांतिक मॉडल में 12 cm और 16 cm आयाम तथा π/2 कलांतर वाली दो समरेखीय सरल आवर्त गतियाँ अध्यारोपित होती हैं। परिणामी आयाम ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "20 cm",
+          "hi": "20 cm"
+        },
+        {
+          "en": "28 cm",
+          "hi": "28 cm"
+        },
+        {
+          "en": "4 cm",
+          "hi": "4 cm"
+        },
+        {
+          "en": "23 cm",
+          "hi": "23 cm"
+        }
+      ]
+    },
+    {
+      "id": "physics-oscillations_Q103",
+      "difficulty": "Medium",
+      "topic": "SHM Energy",
+      "subtopic": "Total Mechanical Energy",
+      "question": {
+        "en": "A spring-block system with k = 600 N/m oscillates with amplitude 20 cm in an idealized theoretical model. Compute its total mechanical energy.",
+        "hi": "एक आदर्श सैद्धांतिक मॉडल में k = 600 N/m वाली एक स्प्रिंग-गुटका प्रणाली 20 cm आयाम से दोलन करती है। इसकी कुल यांत्रिक ऊर्जा ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "24 J",
+          "hi": "24 J"
+        },
+        {
+          "en": "15 J",
+          "hi": "15 J"
+        },
+        {
+          "en": "6 J",
+          "hi": "6 J"
+        },
+        {
+          "en": "12 J",
+          "hi": "12 J"
+        }
+      ]
+    },
+    {
+      "id": "physics-oscillations_Q104",
+      "difficulty": "Pro Max",
+      "topic": "Two-Body Oscillations",
+      "subtopic": "Reduced Mass Frequency",
+      "question": {
+        "en": "Two identical blocks of mass 3 kg each are joined by a spring of constant 24 N/m in an idealized theoretical model on a smooth floor. Find the oscillation angular frequency.",
+        "hi": "एक आदर्श सैद्धांतिक मॉडल में चिकनी सतह पर 3 kg द्रव्यमान के दो समान गुटके 24 N/m स्प्रिंग से जुड़े हैं। दोलन की कोणीय आवृत्ति ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "8 rad/s",
+          "hi": "8 rad/s"
+        },
+        {
+          "en": "7 rad/s",
+          "hi": "7 rad/s"
+        },
+        {
+          "en": "4 rad/s",
+          "hi": "4 rad/s"
+        },
+        {
+          "en": "2 rad/s",
+          "hi": "2 rad/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-oscillations_Q105",
+      "difficulty": "Pro Max",
+      "topic": "Potential Well SHM",
+      "subtopic": "Small Oscillation Frequency",
+      "question": {
+        "en": "A 2 kg particle moves in an idealized theoretical model in potential U(x) = 81.0x² − 12x J. Find the angular frequency of small oscillations about equilibrium.",
+        "hi": "एक आदर्श सैद्धांतिक मॉडल में 2 kg का कण विभव U(x) = 81.0x² − 12x J में गति करता है। साम्यावस्था के परितः अल्प दोलनों की कोणीय आवृत्ति ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "18 rad/s",
+          "hi": "18 rad/s"
+        },
+        {
+          "en": "9 rad/s",
+          "hi": "9 rad/s"
+        },
+        {
+          "en": "12 rad/s",
+          "hi": "12 rad/s"
+        },
+        {
+          "en": "8 rad/s",
+          "hi": "8 rad/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-oscillations_Q106",
+      "difficulty": "Easy",
+      "topic": "SHM Equation",
+      "subtopic": "Angular Frequency",
+      "question": {
+        "en": "A particle during an analytical evaluation obeys a = −100x in SI units. Determine its angular frequency.",
+        "hi": "एक विश्लेषणात्मक मूल्यांकन के दौरान एक कण SI मात्रकों में a = −100x का पालन करता है। इसकी कोणीय आवृत्ति ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "20 rad/s",
+          "hi": "20 rad/s"
+        },
+        {
+          "en": "13 rad/s",
+          "hi": "13 rad/s"
+        },
+        {
+          "en": "10 rad/s",
+          "hi": "10 rad/s"
+        },
+        {
+          "en": "9 rad/s",
+          "hi": "9 rad/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-oscillations_Q107",
+      "difficulty": "Easy",
+      "topic": "SHM Kinematics",
+      "subtopic": "Maximum Speed",
+      "question": {
+        "en": "An oscillator during an analytical evaluation has amplitude 6 cm and angular frequency 5 rad/s. Find its maximum speed.",
+        "hi": "एक विश्लेषणात्मक मूल्यांकन के दौरान एक दोलक का आयाम 6 cm तथा कोणीय आवृत्ति 5 rad/s है। इसकी अधिकतम चाल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "35 cm/s",
+          "hi": "35 cm/s"
+        },
+        {
+          "en": "60 cm/s",
+          "hi": "60 cm/s"
+        },
+        {
+          "en": "11 cm/s",
+          "hi": "11 cm/s"
+        },
+        {
+          "en": "30 cm/s",
+          "hi": "30 cm/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-oscillations_Q108",
+      "difficulty": "Medium",
+      "topic": "Spring-Mass Oscillator",
+      "subtopic": "Natural Angular Frequency",
+      "question": {
+        "en": "A block of mass 5 kg is attached to a spring of stiffness 45 N/m during an analytical evaluation. What is its natural angular frequency?",
+        "hi": "एक विश्लेषणात्मक मूल्यांकन के दौरान 5 kg द्रव्यमान का एक गुटका 45 N/m बल नियतांक की स्प्रिंग से जुड़ा है। इसकी प्राकृतिक कोणीय आवृत्ति क्या है?"
+      },
+      "options": [
+        {
+          "en": "6 rad/s",
+          "hi": "6 rad/s"
+        },
+        {
+          "en": "9 rad/s",
+          "hi": "9 rad/s"
+        },
+        {
+          "en": "3 rad/s",
+          "hi": "3 rad/s"
+        },
+        {
+          "en": "5 rad/s",
+          "hi": "5 rad/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-oscillations_Q109",
+      "difficulty": "Medium",
+      "topic": "Spring Combinations",
+      "subtopic": "Series Equivalent Stiffness",
+      "question": {
+        "en": "Two ideal springs of constants 100 N/m and 400 N/m are connected in series during an analytical evaluation. Compute the effective spring constant.",
+        "hi": "एक विश्लेषणात्मक मूल्यांकन के दौरान 100 N/m और 400 N/m नियतांक की दो आदर्श स्प्रिंगें श्रेणीक्रम में जुड़ी हैं। तुल्य स्प्रिंग नियतांक ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "80 N/m",
+          "hi": "80 N/m"
+        },
+        {
+          "en": "500 N/m",
+          "hi": "500 N/m"
+        },
+        {
+          "en": "350 N/m",
+          "hi": "350 N/m"
+        },
+        {
+          "en": "250 N/m",
+          "hi": "250 N/m"
+        }
+      ]
+    },
+    {
+      "id": "physics-oscillations_Q110",
+      "difficulty": "Medium",
+      "topic": "SHM Kinematics",
+      "subtopic": "Speed at Given Displacement",
+      "question": {
+        "en": "Oscillating during an analytical evaluation with amplitude 15 m and ω = 4 rad/s, find the particle's speed at displacement x = 9 m.",
+        "hi": "एक विश्लेषणात्मक मूल्यांकन के दौरान आयाम 15 m और ω = 4 rad/s से दोलन करते कण की x = 9 m विस्थापन पर चाल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "48 m/s",
+          "hi": "48 m/s"
+        },
+        {
+          "en": "60 m/s",
+          "hi": "60 m/s"
+        },
+        {
+          "en": "36 m/s",
+          "hi": "36 m/s"
+        },
+        {
+          "en": "52 m/s",
+          "hi": "52 m/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-oscillations_Q111",
+      "difficulty": "Hard",
+      "topic": "SHM Energy",
+      "subtopic": "KE to PE Ratio",
+      "question": {
+        "en": "At displacement x = A/4 during an analytical evaluation, what is the ratio of kinetic energy to potential energy (K/U) in SHM?",
+        "hi": "एक विश्लेषणात्मक मूल्यांकन के दौरान सरल आवर्त गति में विस्थापन x = A/4 पर गतिज ऊर्जा और स्थितिज ऊर्जा का अनुपात (K/U) क्या है?"
+      },
+      "options": [
+        {
+          "en": "16",
+          "hi": "16"
+        },
+        {
+          "en": "15",
+          "hi": "15"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "17",
+          "hi": "17"
+        }
+      ]
+    },
+    {
+      "id": "physics-oscillations_Q112",
+      "difficulty": "Medium",
+      "topic": "SHM Phase",
+      "subtopic": "Time Between Positions",
+      "question": {
+        "en": "With time period 12 s during an analytical evaluation, how long does an SHM particle take to move from mean position x = 0 to x = A/2?",
+        "hi": "एक विश्लेषणात्मक मूल्यांकन के दौरान 12 s आवर्तकाल वाली सरल आवर्त गति में कण को माध्य स्थिति x = 0 से x = A/2 तक जाने में कितना समय लगेगा?"
+      },
+      "options": [
+        {
+          "en": "1 s",
+          "hi": "1 s"
+        },
+        {
+          "en": "2 s",
+          "hi": "2 s"
+        },
+        {
+          "en": "3 s",
+          "hi": "3 s"
+        },
+        {
+          "en": "4 s",
+          "hi": "4 s"
+        }
+      ]
+    },
+    {
+      "id": "physics-oscillations_Q113",
+      "difficulty": "Easy",
+      "topic": "Simple Pendulum",
+      "subtopic": "Length Scaling",
+      "question": {
+        "en": "A simple pendulum has period 3 s during an analytical evaluation. If its effective length becomes 25 times longer, find the new period.",
+        "hi": "एक विश्लेषणात्मक मूल्यांकन के दौरान एक सरल लोलक का आवर्तकाल 3 s है। यदि इसकी प्रभावी लंबाई 25 गुना कर दी जाए, तो नया आवर्तकाल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "75 s",
+          "hi": "75 s"
+        },
+        {
+          "en": "8 s",
+          "hi": "8 s"
+        },
+        {
+          "en": "17 s",
+          "hi": "17 s"
+        },
+        {
+          "en": "15 s",
+          "hi": "15 s"
+        }
+      ]
+    },
+    {
+      "id": "physics-oscillations_Q114",
+      "difficulty": "Hard",
+      "topic": "Superposition of SHMs",
+      "subtopic": "Orthogonal Phase Superposition",
+      "question": {
+        "en": "Two collinear SHMs of amplitudes 9 cm and 12 cm with phase difference π/2 superpose during an analytical evaluation. Calculate the resultant amplitude.",
+        "hi": "एक विश्लेषणात्मक मूल्यांकन के दौरान 9 cm और 12 cm आयाम तथा π/2 कलांतर वाली दो समरेखीय सरल आवर्त गतियाँ अध्यारोपित होती हैं। परिणामी आयाम ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "15 cm",
+          "hi": "15 cm"
+        },
+        {
+          "en": "21 cm",
+          "hi": "21 cm"
+        },
+        {
+          "en": "3 cm",
+          "hi": "3 cm"
+        },
+        {
+          "en": "18 cm",
+          "hi": "18 cm"
+        }
+      ]
+    },
+    {
+      "id": "physics-oscillations_Q115",
+      "difficulty": "Medium",
+      "topic": "SHM Energy",
+      "subtopic": "Total Mechanical Energy",
+      "question": {
+        "en": "A spring-block system with k = 800 N/m oscillates with amplitude 20 cm during an analytical evaluation. Compute its total mechanical energy.",
+        "hi": "एक विश्लेषणात्मक मूल्यांकन के दौरान k = 800 N/m वाली एक स्प्रिंग-गुटका प्रणाली 20 cm आयाम से दोलन करती है। इसकी कुल यांत्रिक ऊर्जा ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "32 J",
+          "hi": "32 J"
+        },
+        {
+          "en": "16 J",
+          "hi": "16 J"
+        },
+        {
+          "en": "20 J",
+          "hi": "20 J"
+        },
+        {
+          "en": "8 J",
+          "hi": "8 J"
+        }
+      ]
+    },
+    {
+      "id": "physics-oscillations_Q116",
+      "difficulty": "Pro Max",
+      "topic": "Potential Well SHM",
+      "subtopic": "Small Oscillation Frequency",
+      "question": {
+        "en": "A 3 kg particle moves during an analytical evaluation in potential U(x) = 6.0x² − 13x J. Find the angular frequency of small oscillations about equilibrium.",
+        "hi": "एक विश्लेषणात्मक मूल्यांकन के दौरान 3 kg का कण विभव U(x) = 6.0x² − 13x J में गति करता है। साम्यावस्था के परितः अल्प दोलनों की कोणीय आवृत्ति ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "2 rad/s",
+          "hi": "2 rad/s"
+        },
+        {
+          "en": "4 rad/s",
+          "hi": "4 rad/s"
+        },
+        {
+          "en": "5 rad/s",
+          "hi": "5 rad/s"
+        },
+        {
+          "en": "1 rad/s",
+          "hi": "1 rad/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-oscillations_Q117",
+      "difficulty": "Easy",
+      "topic": "SHM Equation",
+      "subtopic": "Angular Frequency",
+      "question": {
+        "en": "A particle under frictionless standard conditions obeys a = −121x in SI units. Determine its angular frequency.",
+        "hi": "घर्षणरहित मानक परिस्थितियों में एक कण SI मात्रकों में a = −121x का पालन करता है। इसकी कोणीय आवृत्ति ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "22 rad/s",
+          "hi": "22 rad/s"
+        },
+        {
+          "en": "14 rad/s",
+          "hi": "14 rad/s"
+        },
+        {
+          "en": "10 rad/s",
+          "hi": "10 rad/s"
+        },
+        {
+          "en": "11 rad/s",
+          "hi": "11 rad/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-oscillations_Q118",
+      "difficulty": "Easy",
+      "topic": "SHM Kinematics",
+      "subtopic": "Maximum Speed",
+      "question": {
+        "en": "An oscillator under frictionless standard conditions has amplitude 8 cm and angular frequency 6 rad/s. Find its maximum speed.",
+        "hi": "घर्षणरहित मानक परिस्थितियों में एक दोलक का आयाम 8 cm तथा कोणीय आवृत्ति 6 rad/s है। इसकी अधिकतम चाल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "54 cm/s",
+          "hi": "54 cm/s"
+        },
+        {
+          "en": "96 cm/s",
+          "hi": "96 cm/s"
+        },
+        {
+          "en": "14 cm/s",
+          "hi": "14 cm/s"
+        },
+        {
+          "en": "48 cm/s",
+          "hi": "48 cm/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-oscillations_Q119",
+      "difficulty": "Medium",
+      "topic": "Spring-Mass Oscillator",
+      "subtopic": "Natural Angular Frequency",
+      "question": {
+        "en": "A block of mass 6 kg is attached to a spring of stiffness 54 N/m under frictionless standard conditions. What is its natural angular frequency?",
+        "hi": "घर्षणरहित मानक परिस्थितियों में 6 kg द्रव्यमान का एक गुटका 54 N/m बल नियतांक की स्प्रिंग से जुड़ा है। इसकी प्राकृतिक कोणीय आवृत्ति क्या है?"
+      },
+      "options": [
+        {
+          "en": "6 rad/s",
+          "hi": "6 rad/s"
+        },
+        {
+          "en": "3 rad/s",
+          "hi": "3 rad/s"
+        },
+        {
+          "en": "9 rad/s",
+          "hi": "9 rad/s"
+        },
+        {
+          "en": "5 rad/s",
+          "hi": "5 rad/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-oscillations_Q120",
+      "difficulty": "Medium",
+      "topic": "Spring Combinations",
+      "subtopic": "Series Equivalent Stiffness",
+      "question": {
+        "en": "Two ideal springs of constants 200 N/m and 400 N/m are connected in series under frictionless standard conditions. Compute the effective spring constant.",
+        "hi": "घर्षणरहित मानक परिस्थितियों में 200 N/m और 400 N/m नियतांक की दो आदर्श स्प्रिंगें श्रेणीक्रम में जुड़ी हैं। तुल्य स्प्रिंग नियतांक ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "600 N/m",
+          "hi": "600 N/m"
+        },
+        {
+          "en": "250 N/m",
+          "hi": "250 N/m"
+        },
+        {
+          "en": "400/3 N/m",
+          "hi": "400/3 N/m"
+        },
+        {
+          "en": "300 N/m",
+          "hi": "300 N/m"
+        }
+      ]
+    },
+    {
+      "id": "physics-oscillations_Q121",
+      "difficulty": "Medium",
+      "topic": "SHM Kinematics",
+      "subtopic": "Speed at Given Displacement",
+      "question": {
+        "en": "Oscillating under frictionless standard conditions with amplitude 39 m and ω = 2 rad/s, find the particle's speed at displacement x = 15 m.",
+        "hi": "घर्षणरहित मानक परिस्थितियों में आयाम 39 m और ω = 2 rad/s से दोलन करते कण की x = 15 m विस्थापन पर चाल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "78 m/s",
+          "hi": "78 m/s"
+        },
+        {
+          "en": "30 m/s",
+          "hi": "30 m/s"
+        },
+        {
+          "en": "74 m/s",
+          "hi": "74 m/s"
+        },
+        {
+          "en": "72 m/s",
+          "hi": "72 m/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-oscillations_Q122",
+      "difficulty": "Hard",
+      "topic": "SHM Energy",
+      "subtopic": "KE to PE Ratio",
+      "question": {
+        "en": "At displacement x = A/5 under frictionless standard conditions, what is the ratio of kinetic energy to potential energy (K/U) in SHM?",
+        "hi": "घर्षणरहित मानक परिस्थितियों में सरल आवर्त गति में विस्थापन x = A/5 पर गतिज ऊर्जा और स्थितिज ऊर्जा का अनुपात (K/U) क्या है?"
+      },
+      "options": [
+        {
+          "en": "25",
+          "hi": "25"
+        },
+        {
+          "en": "24",
+          "hi": "24"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "26",
+          "hi": "26"
+        }
+      ]
+    },
+    {
+      "id": "physics-oscillations_Q123",
+      "difficulty": "Medium",
+      "topic": "SHM Phase",
+      "subtopic": "Time Between Positions",
+      "question": {
+        "en": "With time period 24 s under frictionless standard conditions, how long does an SHM particle take to move from mean position x = 0 to x = A/2?",
+        "hi": "घर्षणरहित मानक परिस्थितियों में 24 s आवर्तकाल वाली सरल आवर्त गति में कण को माध्य स्थिति x = 0 से x = A/2 तक जाने में कितना समय लगेगा?"
+      },
+      "options": [
+        {
+          "en": "4 s",
+          "hi": "4 s"
+        },
+        {
+          "en": "6 s",
+          "hi": "6 s"
+        },
+        {
+          "en": "3 s",
+          "hi": "3 s"
+        },
+        {
+          "en": "2 s",
+          "hi": "2 s"
+        }
+      ]
+    },
+    {
+      "id": "physics-oscillations_Q124",
+      "difficulty": "Easy",
+      "topic": "Simple Pendulum",
+      "subtopic": "Length Scaling",
+      "question": {
+        "en": "A simple pendulum has period 3 s under frictionless standard conditions. If its effective length becomes 36 times longer, find the new period.",
+        "hi": "घर्षणरहित मानक परिस्थितियों में एक सरल लोलक का आवर्तकाल 3 s है। यदि इसकी प्रभावी लंबाई 36 गुना कर दी जाए, तो नया आवर्तकाल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "108 s",
+          "hi": "108 s"
+        },
+        {
+          "en": "9 s",
+          "hi": "9 s"
+        },
+        {
+          "en": "18 s",
+          "hi": "18 s"
+        },
+        {
+          "en": "20 s",
+          "hi": "20 s"
+        }
+      ]
+    },
+    {
+      "id": "physics-oscillations_Q125",
+      "difficulty": "Hard",
+      "topic": "Superposition of SHMs",
+      "subtopic": "Orthogonal Phase Superposition",
+      "question": {
+        "en": "Two collinear SHMs of amplitudes 15 cm and 36 cm with phase difference π/2 superpose under frictionless standard conditions. Calculate the resultant amplitude.",
+        "hi": "घर्षणरहित मानक परिस्थितियों में 15 cm और 36 cm आयाम तथा π/2 कलांतर वाली दो समरेखीय सरल आवर्त गतियाँ अध्यारोपित होती हैं। परिणामी आयाम ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "51 cm",
+          "hi": "51 cm"
+        },
+        {
+          "en": "39 cm",
+          "hi": "39 cm"
+        },
+        {
+          "en": "21 cm",
+          "hi": "21 cm"
+        },
+        {
+          "en": "42 cm",
+          "hi": "42 cm"
+        }
+      ]
+    },
+    {
+      "id": "physics-oscillations_Q126",
+      "difficulty": "Medium",
+      "topic": "SHM Energy",
+      "subtopic": "Total Mechanical Energy",
+      "question": {
+        "en": "A spring-block system with k = 1000 N/m oscillates with amplitude 20 cm under frictionless standard conditions. Compute its total mechanical energy.",
+        "hi": "घर्षणरहित मानक परिस्थितियों में k = 1000 N/m वाली एक स्प्रिंग-गुटका प्रणाली 20 cm आयाम से दोलन करती है। इसकी कुल यांत्रिक ऊर्जा ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "40 J",
+          "hi": "40 J"
+        },
+        {
+          "en": "25 J",
+          "hi": "25 J"
+        },
+        {
+          "en": "10 J",
+          "hi": "10 J"
+        },
+        {
+          "en": "20 J",
+          "hi": "20 J"
+        }
+      ]
+    },
+    {
+      "id": "physics-oscillations_Q127",
+      "difficulty": "Pro Max",
+      "topic": "Two-Body Oscillations",
+      "subtopic": "Reduced Mass Frequency",
+      "question": {
+        "en": "Two identical blocks of mass 5 kg each are joined by a spring of constant 40 N/m under frictionless standard conditions on a smooth floor. Find the oscillation angular frequency.",
+        "hi": "घर्षणरहित मानक परिस्थितियों में चिकनी सतह पर 5 kg द्रव्यमान के दो समान गुटके 40 N/m स्प्रिंग से जुड़े हैं। दोलन की कोणीय आवृत्ति ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "8 rad/s",
+          "hi": "8 rad/s"
+        },
+        {
+          "en": "4 rad/s",
+          "hi": "4 rad/s"
+        },
+        {
+          "en": "7 rad/s",
+          "hi": "7 rad/s"
+        },
+        {
+          "en": "2 rad/s",
+          "hi": "2 rad/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-oscillations_Q128",
+      "difficulty": "Pro Max",
+      "topic": "Potential Well SHM",
+      "subtopic": "Small Oscillation Frequency",
+      "question": {
+        "en": "A 3 kg particle moves under frictionless standard conditions in potential U(x) = 13.5x² − 14x J. Find the angular frequency of small oscillations about equilibrium.",
+        "hi": "घर्षणरहित मानक परिस्थितियों में 3 kg का कण विभव U(x) = 13.5x² − 14x J में गति करता है। साम्यावस्था के परितः अल्प दोलनों की कोणीय आवृत्ति ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "3 rad/s",
+          "hi": "3 rad/s"
+        },
+        {
+          "en": "6 rad/s",
+          "hi": "6 rad/s"
+        },
+        {
+          "en": "2 rad/s",
+          "hi": "2 rad/s"
+        },
+        {
+          "en": "9 rad/s",
+          "hi": "9 rad/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-oscillations_Q129",
+      "difficulty": "Easy",
+      "topic": "SHM Equation",
+      "subtopic": "Angular Frequency",
+      "question": {
+        "en": "A particle for a steady-state physical configuration obeys a = −144x in SI units. Determine its angular frequency.",
+        "hi": "एक स्थायी-अवस्था भौतिक विन्यास के लिए एक कण SI मात्रकों में a = −144x का पालन करता है। इसकी कोणीय आवृत्ति ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "12 rad/s",
+          "hi": "12 rad/s"
+        },
+        {
+          "en": "24 rad/s",
+          "hi": "24 rad/s"
+        },
+        {
+          "en": "15 rad/s",
+          "hi": "15 rad/s"
+        },
+        {
+          "en": "11 rad/s",
+          "hi": "11 rad/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-oscillations_Q130",
+      "difficulty": "Easy",
+      "topic": "SHM Kinematics",
+      "subtopic": "Maximum Speed",
+      "question": {
+        "en": "An oscillator for a steady-state physical configuration has amplitude 10 cm and angular frequency 7 rad/s. Find its maximum speed.",
+        "hi": "एक स्थायी-अवस्था भौतिक विन्यास के लिए एक दोलक का आयाम 10 cm तथा कोणीय आवृत्ति 7 rad/s है। इसकी अधिकतम चाल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "70 cm/s",
+          "hi": "70 cm/s"
+        },
+        {
+          "en": "77 cm/s",
+          "hi": "77 cm/s"
+        },
+        {
+          "en": "140 cm/s",
+          "hi": "140 cm/s"
+        },
+        {
+          "en": "17 cm/s",
+          "hi": "17 cm/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-oscillations_Q131",
+      "difficulty": "Medium",
+      "topic": "Spring-Mass Oscillator",
+      "subtopic": "Natural Angular Frequency",
+      "question": {
+        "en": "A block of mass 2 kg is attached to a spring of stiffness 32 N/m for a steady-state physical configuration. What is its natural angular frequency?",
+        "hi": "एक स्थायी-अवस्था भौतिक विन्यास के लिए 2 kg द्रव्यमान का एक गुटका 32 N/m बल नियतांक की स्प्रिंग से जुड़ा है। इसकी प्राकृतिक कोणीय आवृत्ति क्या है?"
+      },
+      "options": [
+        {
+          "en": "8 rad/s",
+          "hi": "8 rad/s"
+        },
+        {
+          "en": "16 rad/s",
+          "hi": "16 rad/s"
+        },
+        {
+          "en": "6 rad/s",
+          "hi": "6 rad/s"
+        },
+        {
+          "en": "4 rad/s",
+          "hi": "4 rad/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-oscillations_Q132",
+      "difficulty": "Medium",
+      "topic": "Spring Combinations",
+      "subtopic": "Series Equivalent Stiffness",
+      "question": {
+        "en": "Two ideal springs of constants 300 N/m and 400 N/m are connected in series for a steady-state physical configuration. Compute the effective spring constant.",
+        "hi": "एक स्थायी-अवस्था भौतिक विन्यास के लिए 300 N/m और 400 N/m नियतांक की दो आदर्श स्प्रिंगें श्रेणीक्रम में जुड़ी हैं। तुल्य स्प्रिंग नियतांक ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "1200/7 N/m",
+          "hi": "1200/7 N/m"
+        },
+        {
+          "en": "700 N/m",
+          "hi": "700 N/m"
+        },
+        {
+          "en": "150 N/m",
+          "hi": "150 N/m"
+        },
+        {
+          "en": "350 N/m",
+          "hi": "350 N/m"
+        }
+      ]
+    },
+    {
+      "id": "physics-oscillations_Q133",
+      "difficulty": "Medium",
+      "topic": "SHM Kinematics",
+      "subtopic": "Speed at Given Displacement",
+      "question": {
+        "en": "Oscillating for a steady-state physical configuration with amplitude 51 m and ω = 3 rad/s, find the particle's speed at displacement x = 24 m.",
+        "hi": "एक स्थायी-अवस्था भौतिक विन्यास के लिए आयाम 51 m और ω = 3 rad/s से दोलन करते कण की x = 24 m विस्थापन पर चाल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "135 m/s",
+          "hi": "135 m/s"
+        },
+        {
+          "en": "153 m/s",
+          "hi": "153 m/s"
+        },
+        {
+          "en": "72 m/s",
+          "hi": "72 m/s"
+        },
+        {
+          "en": "138 m/s",
+          "hi": "138 m/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-oscillations_Q134",
+      "difficulty": "Hard",
+      "topic": "SHM Energy",
+      "subtopic": "KE to PE Ratio",
+      "question": {
+        "en": "At displacement x = A/6 for a steady-state physical configuration, what is the ratio of kinetic energy to potential energy (K/U) in SHM?",
+        "hi": "एक स्थायी-अवस्था भौतिक विन्यास के लिए सरल आवर्त गति में विस्थापन x = A/6 पर गतिज ऊर्जा और स्थितिज ऊर्जा का अनुपात (K/U) क्या है?"
+      },
+      "options": [
+        {
+          "en": "36",
+          "hi": "36"
+        },
+        {
+          "en": "35",
+          "hi": "35"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "37",
+          "hi": "37"
+        }
+      ]
+    },
+    {
+      "id": "physics-oscillations_Q135",
+      "difficulty": "Medium",
+      "topic": "SHM Phase",
+      "subtopic": "Time Between Positions",
+      "question": {
+        "en": "With time period 36 s for a steady-state physical configuration, how long does an SHM particle take to move from mean position x = 0 to x = A/2?",
+        "hi": "एक स्थायी-अवस्था भौतिक विन्यास के लिए 36 s आवर्तकाल वाली सरल आवर्त गति में कण को माध्य स्थिति x = 0 से x = A/2 तक जाने में कितना समय लगेगा?"
+      },
+      "options": [
+        {
+          "en": "6 s",
+          "hi": "6 s"
+        },
+        {
+          "en": "9 s",
+          "hi": "9 s"
+        },
+        {
+          "en": "4 s",
+          "hi": "4 s"
+        },
+        {
+          "en": "3 s",
+          "hi": "3 s"
+        }
+      ]
+    },
+    {
+      "id": "physics-oscillations_Q136",
+      "difficulty": "Easy",
+      "topic": "Simple Pendulum",
+      "subtopic": "Length Scaling",
+      "question": {
+        "en": "A simple pendulum has period 4 s for a steady-state physical configuration. If its effective length becomes 4 times longer, find the new period.",
+        "hi": "एक स्थायी-अवस्था भौतिक विन्यास के लिए एक सरल लोलक का आवर्तकाल 4 s है। यदि इसकी प्रभावी लंबाई 4 गुना कर दी जाए, तो नया आवर्तकाल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "16 s",
+          "hi": "16 s"
+        },
+        {
+          "en": "6 s",
+          "hi": "6 s"
+        },
+        {
+          "en": "8 s",
+          "hi": "8 s"
+        },
+        {
+          "en": "10 s",
+          "hi": "10 s"
+        }
+      ]
+    },
+    {
+      "id": "physics-oscillations_Q137",
+      "difficulty": "Hard",
+      "topic": "Superposition of SHMs",
+      "subtopic": "Orthogonal Phase Superposition",
+      "question": {
+        "en": "Two collinear SHMs of amplitudes 24 cm and 45 cm with phase difference π/2 superpose for a steady-state physical configuration. Calculate the resultant amplitude.",
+        "hi": "एक स्थायी-अवस्था भौतिक विन्यास के लिए 24 cm और 45 cm आयाम तथा π/2 कलांतर वाली दो समरेखीय सरल आवर्त गतियाँ अध्यारोपित होती हैं। परिणामी आयाम ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "69 cm",
+          "hi": "69 cm"
+        },
+        {
+          "en": "51 cm",
+          "hi": "51 cm"
+        },
+        {
+          "en": "21 cm",
+          "hi": "21 cm"
+        },
+        {
+          "en": "54 cm",
+          "hi": "54 cm"
+        }
+      ]
+    },
+    {
+      "id": "physics-oscillations_Q138",
+      "difficulty": "Medium",
+      "topic": "SHM Energy",
+      "subtopic": "Total Mechanical Energy",
+      "question": {
+        "en": "A spring-block system with k = 200 N/m oscillates with amplitude 30 cm for a steady-state physical configuration. Compute its total mechanical energy.",
+        "hi": "एक स्थायी-अवस्था भौतिक विन्यास के लिए k = 200 N/m वाली एक स्प्रिंग-गुटका प्रणाली 30 cm आयाम से दोलन करती है। इसकी कुल यांत्रिक ऊर्जा ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "9 J",
+          "hi": "9 J"
+        },
+        {
+          "en": "18 J",
+          "hi": "18 J"
+        },
+        {
+          "en": "10 J",
+          "hi": "10 J"
+        },
+        {
+          "en": "3 J",
+          "hi": "3 J"
+        }
+      ]
+    },
+    {
+      "id": "physics-oscillations_Q139",
+      "difficulty": "Pro Max",
+      "topic": "Two-Body Oscillations",
+      "subtopic": "Reduced Mass Frequency",
+      "question": {
+        "en": "Two identical blocks of mass 6 kg each are joined by a spring of constant 48 N/m for a steady-state physical configuration on a smooth floor. Find the oscillation angular frequency.",
+        "hi": "एक स्थायी-अवस्था भौतिक विन्यास के लिए चिकनी सतह पर 6 kg द्रव्यमान के दो समान गुटके 48 N/m स्प्रिंग से जुड़े हैं। दोलन की कोणीय आवृत्ति ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "4 rad/s",
+          "hi": "4 rad/s"
+        },
+        {
+          "en": "8 rad/s",
+          "hi": "8 rad/s"
+        },
+        {
+          "en": "7 rad/s",
+          "hi": "7 rad/s"
+        },
+        {
+          "en": "2 rad/s",
+          "hi": "2 rad/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-oscillations_Q140",
+      "difficulty": "Pro Max",
+      "topic": "Potential Well SHM",
+      "subtopic": "Small Oscillation Frequency",
+      "question": {
+        "en": "A 3 kg particle moves for a steady-state physical configuration in potential U(x) = 24.0x² − 15x J. Find the angular frequency of small oscillations about equilibrium.",
+        "hi": "एक स्थायी-अवस्था भौतिक विन्यास के लिए 3 kg का कण विभव U(x) = 24.0x² − 15x J में गति करता है। साम्यावस्था के परितः अल्प दोलनों की कोणीय आवृत्ति ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "4 rad/s",
+          "hi": "4 rad/s"
+        },
+        {
+          "en": "8 rad/s",
+          "hi": "8 rad/s"
+        },
+        {
+          "en": "7 rad/s",
+          "hi": "7 rad/s"
+        },
+        {
+          "en": "3 rad/s",
+          "hi": "3 rad/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-oscillations_Q141",
+      "difficulty": "Easy",
+      "topic": "SHM Equation",
+      "subtopic": "Angular Frequency",
+      "question": {
+        "en": "A particle in a classroom demonstration rig obeys a = −169x in SI units. Determine its angular frequency.",
+        "hi": "एक कक्षा प्रदर्शन उपकरण में एक कण SI मात्रकों में a = −169x का पालन करता है। इसकी कोणीय आवृत्ति ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "26 rad/s",
+          "hi": "26 rad/s"
+        },
+        {
+          "en": "16 rad/s",
+          "hi": "16 rad/s"
+        },
+        {
+          "en": "12 rad/s",
+          "hi": "12 rad/s"
+        },
+        {
+          "en": "13 rad/s",
+          "hi": "13 rad/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-oscillations_Q142",
+      "difficulty": "Easy",
+      "topic": "SHM Kinematics",
+      "subtopic": "Maximum Speed",
+      "question": {
+        "en": "An oscillator in a classroom demonstration rig has amplitude 12 cm and angular frequency 8 rad/s. Find its maximum speed.",
+        "hi": "एक कक्षा प्रदर्शन उपकरण में एक दोलक का आयाम 12 cm तथा कोणीय आवृत्ति 8 rad/s है। इसकी अधिकतम चाल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "104 cm/s",
+          "hi": "104 cm/s"
+        },
+        {
+          "en": "192 cm/s",
+          "hi": "192 cm/s"
+        },
+        {
+          "en": "96 cm/s",
+          "hi": "96 cm/s"
+        },
+        {
+          "en": "20 cm/s",
+          "hi": "20 cm/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-oscillations_Q143",
+      "difficulty": "Medium",
+      "topic": "Spring-Mass Oscillator",
+      "subtopic": "Natural Angular Frequency",
+      "question": {
+        "en": "A block of mass 3 kg is attached to a spring of stiffness 48 N/m in a classroom demonstration rig. What is its natural angular frequency?",
+        "hi": "एक कक्षा प्रदर्शन उपकरण में 3 kg द्रव्यमान का एक गुटका 48 N/m बल नियतांक की स्प्रिंग से जुड़ा है। इसकी प्राकृतिक कोणीय आवृत्ति क्या है?"
+      },
+      "options": [
+        {
+          "en": "8 rad/s",
+          "hi": "8 rad/s"
+        },
+        {
+          "en": "16 rad/s",
+          "hi": "16 rad/s"
+        },
+        {
+          "en": "6 rad/s",
+          "hi": "6 rad/s"
+        },
+        {
+          "en": "4 rad/s",
+          "hi": "4 rad/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-oscillations_Q144",
+      "difficulty": "Medium",
+      "topic": "Spring Combinations",
+      "subtopic": "Series Equivalent Stiffness",
+      "question": {
+        "en": "Two ideal springs of constants 400 N/m and 400 N/m are connected in series in a classroom demonstration rig. Compute the effective spring constant.",
+        "hi": "एक कक्षा प्रदर्शन उपकरण में 400 N/m और 400 N/m नियतांक की दो आदर्श स्प्रिंगें श्रेणीक्रम में जुड़ी हैं। तुल्य स्प्रिंग नियतांक ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "800 N/m",
+          "hi": "800 N/m"
+        },
+        {
+          "en": "50 N/m",
+          "hi": "50 N/m"
+        },
+        {
+          "en": "200 N/m",
+          "hi": "200 N/m"
+        },
+        {
+          "en": "400 N/m",
+          "hi": "400 N/m"
+        }
+      ]
+    },
+    {
+      "id": "physics-oscillations_Q145",
+      "difficulty": "Medium",
+      "topic": "SHM Kinematics",
+      "subtopic": "Speed at Given Displacement",
+      "question": {
+        "en": "Oscillating in a classroom demonstration rig with amplitude 75 m and ω = 4 rad/s, find the particle's speed at displacement x = 21 m.",
+        "hi": "एक कक्षा प्रदर्शन उपकरण में आयाम 75 m और ω = 4 rad/s से दोलन करते कण की x = 21 m विस्थापन पर चाल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "300 m/s",
+          "hi": "300 m/s"
+        },
+        {
+          "en": "84 m/s",
+          "hi": "84 m/s"
+        },
+        {
+          "en": "292 m/s",
+          "hi": "292 m/s"
+        },
+        {
+          "en": "288 m/s",
+          "hi": "288 m/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-oscillations_Q146",
+      "difficulty": "Hard",
+      "topic": "SHM Energy",
+      "subtopic": "KE to PE Ratio",
+      "question": {
+        "en": "At displacement x = A/7 in a classroom demonstration rig, what is the ratio of kinetic energy to potential energy (K/U) in SHM?",
+        "hi": "एक कक्षा प्रदर्शन उपकरण में सरल आवर्त गति में विस्थापन x = A/7 पर गतिज ऊर्जा और स्थितिज ऊर्जा का अनुपात (K/U) क्या है?"
+      },
+      "options": [
+        {
+          "en": "48",
+          "hi": "48"
+        },
+        {
+          "en": "49",
+          "hi": "49"
+        },
+        {
+          "en": "7",
+          "hi": "7"
+        },
+        {
+          "en": "50",
+          "hi": "50"
+        }
+      ]
+    },
+    {
+      "id": "physics-oscillations_Q147",
+      "difficulty": "Medium",
+      "topic": "SHM Phase",
+      "subtopic": "Time Between Positions",
+      "question": {
+        "en": "With time period 48 s in a classroom demonstration rig, how long does an SHM particle take to move from mean position x = 0 to x = A/2?",
+        "hi": "एक कक्षा प्रदर्शन उपकरण में 48 s आवर्तकाल वाली सरल आवर्त गति में कण को माध्य स्थिति x = 0 से x = A/2 तक जाने में कितना समय लगेगा?"
+      },
+      "options": [
+        {
+          "en": "8 s",
+          "hi": "8 s"
+        },
+        {
+          "en": "12 s",
+          "hi": "12 s"
+        },
+        {
+          "en": "6 s",
+          "hi": "6 s"
+        },
+        {
+          "en": "4 s",
+          "hi": "4 s"
+        }
+      ]
+    },
+    {
+      "id": "physics-oscillations_Q148",
+      "difficulty": "Easy",
+      "topic": "Simple Pendulum",
+      "subtopic": "Length Scaling",
+      "question": {
+        "en": "A simple pendulum has period 4 s in a classroom demonstration rig. If its effective length becomes 9 times longer, find the new period.",
+        "hi": "एक कक्षा प्रदर्शन उपकरण में एक सरल लोलक का आवर्तकाल 4 s है। यदि इसकी प्रभावी लंबाई 9 गुना कर दी जाए, तो नया आवर्तकाल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "36 s",
+          "hi": "36 s"
+        },
+        {
+          "en": "12 s",
+          "hi": "12 s"
+        },
+        {
+          "en": "7 s",
+          "hi": "7 s"
+        },
+        {
+          "en": "14 s",
+          "hi": "14 s"
+        }
+      ]
+    },
+    {
+      "id": "physics-oscillations_Q149",
+      "difficulty": "Hard",
+      "topic": "Superposition of SHMs",
+      "subtopic": "Orthogonal Phase Superposition",
+      "question": {
+        "en": "Two collinear SHMs of amplitudes 18 cm and 24 cm with phase difference π/2 superpose in a classroom demonstration rig. Calculate the resultant amplitude.",
+        "hi": "एक कक्षा प्रदर्शन उपकरण में 18 cm और 24 cm आयाम तथा π/2 कलांतर वाली दो समरेखीय सरल आवर्त गतियाँ अध्यारोपित होती हैं। परिणामी आयाम ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "42 cm",
+          "hi": "42 cm"
+        },
+        {
+          "en": "30 cm",
+          "hi": "30 cm"
+        },
+        {
+          "en": "6 cm",
+          "hi": "6 cm"
+        },
+        {
+          "en": "33 cm",
+          "hi": "33 cm"
+        }
+      ]
+    },
+    {
+      "id": "physics-oscillations_Q150",
+      "difficulty": "Medium",
+      "topic": "SHM Energy",
+      "subtopic": "Total Mechanical Energy",
+      "question": {
+        "en": "A spring-block system with k = 400 N/m oscillates with amplitude 30 cm in a classroom demonstration rig. Compute its total mechanical energy.",
+        "hi": "एक कक्षा प्रदर्शन उपकरण में k = 400 N/m वाली एक स्प्रिंग-गुटका प्रणाली 30 cm आयाम से दोलन करती है। इसकी कुल यांत्रिक ऊर्जा ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "36 J",
+          "hi": "36 J"
+        },
+        {
+          "en": "20 J",
+          "hi": "20 J"
+        },
+        {
+          "en": "6 J",
+          "hi": "6 J"
+        },
+        {
+          "en": "18 J",
+          "hi": "18 J"
+        }
+      ]
+    },
+    {
+      "id": "physics-oscillations_Q151",
+      "difficulty": "Very Hard",
+      "question": {
+        "en": "A uniform thin ring of radius 1 m is suspended from a point on its rim and oscillates in its own plane. Find the equivalent length of a simple pendulum with the same time period.",
+        "hi": "1 m त्रिज्या का एक एकसमान पतला वलय अपनी परिधि के एक बिंदु से लटकाकर अपने ही तल में दोलन करता है। समान आवर्तकाल वाले सरल लोलक की समतुल्य लंबाई ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "1/2 m",
+          "hi": "1/2 m"
+        },
+        {
+          "en": "1 m",
+          "hi": "1 m"
+        },
+        {
+          "en": "3 m",
+          "hi": "3 m"
+        },
+        {
+          "en": "2 m",
+          "hi": "2 m"
+        }
+      ]
+    },
+    {
+      "id": "physics-oscillations_Q152",
+      "difficulty": "Very Hard",
+      "question": {
+        "en": "A particle is subjected to two collinear SHMs: x₁ = 3 sin(ωt) cm and x₂ = 5 sin(ωt + π/3) cm. Find the resultant amplitude of oscillation.",
+        "hi": "एक कण पर दो समरेखीय सरल आवर्त गतियाँ x₁ = 3 sin(ωt) cm तथा x₂ = 5 sin(ωt + π/3) cm अध्यारोपित होती हैं। परिणामी दोलन का आयाम ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "6 cm",
+          "hi": "6 cm"
+        },
+        {
+          "en": "9 cm",
+          "hi": "9 cm"
+        },
+        {
+          "en": "7 cm",
+          "hi": "7 cm"
+        },
+        {
+          "en": "8 cm",
+          "hi": "8 cm"
+        }
+      ]
+    },
+    {
+      "id": "physics-oscillations_Q153",
+      "difficulty": "Pro Max",
+      "topic": "Two-Body Oscillations",
+      "subtopic": "Reduced Mass Frequency",
+      "question": {
+        "en": "Two identical blocks of mass 7 kg each are joined by a spring of constant 56 N/m in a classroom demonstration rig on a smooth floor. Find the oscillation angular frequency.",
+        "hi": "एक कक्षा प्रदर्शन उपकरण में चिकनी सतह पर 7 kg द्रव्यमान के दो समान गुटके 56 N/m स्प्रिंग से जुड़े हैं। दोलन की कोणीय आवृत्ति ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "8 rad/s",
+          "hi": "8 rad/s"
+        },
+        {
+          "en": "7 rad/s",
+          "hi": "7 rad/s"
+        },
+        {
+          "en": "2 rad/s",
+          "hi": "2 rad/s"
+        },
+        {
+          "en": "4 rad/s",
+          "hi": "4 rad/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-oscillations_Q154",
+      "difficulty": "Pro Max",
+      "topic": "Potential Well SHM",
+      "subtopic": "Small Oscillation Frequency",
+      "question": {
+        "en": "A 3 kg particle moves in a classroom demonstration rig in potential U(x) = 37.5x² − 16x J. Find the angular frequency of small oscillations about equilibrium.",
+        "hi": "एक कक्षा प्रदर्शन उपकरण में 3 kg का कण विभव U(x) = 37.5x² − 16x J में गति करता है। साम्यावस्था के परितः अल्प दोलनों की कोणीय आवृत्ति ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "10 rad/s",
+          "hi": "10 rad/s"
+        },
+        {
+          "en": "8 rad/s",
+          "hi": "8 rad/s"
+        },
+        {
+          "en": "4 rad/s",
+          "hi": "4 rad/s"
+        },
+        {
+          "en": "5 rad/s",
+          "hi": "5 rad/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-oscillations_Q155",
+      "difficulty": "Easy",
+      "topic": "SHM Equation",
+      "subtopic": "Angular Frequency",
+      "question": {
+        "en": "A particle across a uniform test specimen obeys a = −196x in SI units. Determine its angular frequency.",
+        "hi": "एक समरूप परीक्षण नमूने पर एक कण SI मात्रकों में a = −196x का पालन करता है। इसकी कोणीय आवृत्ति ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "28 rad/s",
+          "hi": "28 rad/s"
+        },
+        {
+          "en": "17 rad/s",
+          "hi": "17 rad/s"
+        },
+        {
+          "en": "13 rad/s",
+          "hi": "13 rad/s"
+        },
+        {
+          "en": "14 rad/s",
+          "hi": "14 rad/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-oscillations_Q156",
+      "difficulty": "Easy",
+      "topic": "SHM Kinematics",
+      "subtopic": "Maximum Speed",
+      "question": {
+        "en": "An oscillator across a uniform test specimen has amplitude 14 cm and angular frequency 3 rad/s. Find its maximum speed.",
+        "hi": "एक समरूप परीक्षण नमूने पर एक दोलक का आयाम 14 cm तथा कोणीय आवृत्ति 3 rad/s है। इसकी अधिकतम चाल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "42 cm/s",
+          "hi": "42 cm/s"
+        },
+        {
+          "en": "45 cm/s",
+          "hi": "45 cm/s"
+        },
+        {
+          "en": "84 cm/s",
+          "hi": "84 cm/s"
+        },
+        {
+          "en": "17 cm/s",
+          "hi": "17 cm/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-oscillations_Q157",
+      "difficulty": "Medium",
+      "topic": "Spring-Mass Oscillator",
+      "subtopic": "Natural Angular Frequency",
+      "question": {
+        "en": "A block of mass 4 kg is attached to a spring of stiffness 64 N/m across a uniform test specimen. What is its natural angular frequency?",
+        "hi": "एक समरूप परीक्षण नमूने पर 4 kg द्रव्यमान का एक गुटका 64 N/m बल नियतांक की स्प्रिंग से जुड़ा है। इसकी प्राकृतिक कोणीय आवृत्ति क्या है?"
+      },
+      "options": [
+        {
+          "en": "8 rad/s",
+          "hi": "8 rad/s"
+        },
+        {
+          "en": "16 rad/s",
+          "hi": "16 rad/s"
+        },
+        {
+          "en": "4 rad/s",
+          "hi": "4 rad/s"
+        },
+        {
+          "en": "6 rad/s",
+          "hi": "6 rad/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-oscillations_Q158",
+      "difficulty": "Medium",
+      "topic": "Spring Combinations",
+      "subtopic": "Series Equivalent Stiffness",
+      "question": {
+        "en": "Two ideal springs of constants 100 N/m and 500 N/m are connected in series across a uniform test specimen. Compute the effective spring constant.",
+        "hi": "एक समरूप परीक्षण नमूने पर 100 N/m और 500 N/m नियतांक की दो आदर्श स्प्रिंगें श्रेणीक्रम में जुड़ी हैं। तुल्य स्प्रिंग नियतांक ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "600 N/m",
+          "hi": "600 N/m"
+        },
+        {
+          "en": "450 N/m",
+          "hi": "450 N/m"
+        },
+        {
+          "en": "250/3 N/m",
+          "hi": "250/3 N/m"
+        },
+        {
+          "en": "300 N/m",
+          "hi": "300 N/m"
+        }
+      ]
+    },
+    {
+      "id": "physics-oscillations_Q159",
+      "difficulty": "Medium",
+      "topic": "SHM Kinematics",
+      "subtopic": "Speed at Given Displacement",
+      "question": {
+        "en": "Oscillating across a uniform test specimen with amplitude 20 m and ω = 2 rad/s, find the particle's speed at displacement x = 12 m.",
+        "hi": "एक समरूप परीक्षण नमूने पर आयाम 20 m और ω = 2 rad/s से दोलन करते कण की x = 12 m विस्थापन पर चाल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "32 m/s",
+          "hi": "32 m/s"
+        },
+        {
+          "en": "40 m/s",
+          "hi": "40 m/s"
+        },
+        {
+          "en": "24 m/s",
+          "hi": "24 m/s"
+        },
+        {
+          "en": "34 m/s",
+          "hi": "34 m/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-oscillations_Q160",
+      "difficulty": "Hard",
+      "topic": "SHM Energy",
+      "subtopic": "KE to PE Ratio",
+      "question": {
+        "en": "At displacement x = A/2 across a uniform test specimen, what is the ratio of kinetic energy to potential energy (K/U) in SHM?",
+        "hi": "एक समरूप परीक्षण नमूने पर सरल आवर्त गति में विस्थापन x = A/2 पर गतिज ऊर्जा और स्थितिज ऊर्जा का अनुपात (K/U) क्या है?"
+      },
+      "options": [
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        }
+      ]
+    },
+    {
+      "id": "physics-oscillations_Q161",
+      "difficulty": "Medium",
+      "topic": "SHM Phase",
+      "subtopic": "Time Between Positions",
+      "question": {
+        "en": "With time period 60 s across a uniform test specimen, how long does an SHM particle take to move from mean position x = 0 to x = A/2?",
+        "hi": "एक समरूप परीक्षण नमूने पर 60 s आवर्तकाल वाली सरल आवर्त गति में कण को माध्य स्थिति x = 0 से x = A/2 तक जाने में कितना समय लगेगा?"
+      },
+      "options": [
+        {
+          "en": "10 s",
+          "hi": "10 s"
+        },
+        {
+          "en": "15 s",
+          "hi": "15 s"
+        },
+        {
+          "en": "5 s",
+          "hi": "5 s"
+        },
+        {
+          "en": "7 s",
+          "hi": "7 s"
+        }
+      ]
+    },
+    {
+      "id": "physics-oscillations_Q162",
+      "difficulty": "Easy",
+      "topic": "Simple Pendulum",
+      "subtopic": "Length Scaling",
+      "question": {
+        "en": "A simple pendulum has period 4 s across a uniform test specimen. If its effective length becomes 16 times longer, find the new period.",
+        "hi": "एक समरूप परीक्षण नमूने पर एक सरल लोलक का आवर्तकाल 4 s है। यदि इसकी प्रभावी लंबाई 16 गुना कर दी जाए, तो नया आवर्तकाल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "64 s",
+          "hi": "64 s"
+        },
+        {
+          "en": "8 s",
+          "hi": "8 s"
+        },
+        {
+          "en": "18 s",
+          "hi": "18 s"
+        },
+        {
+          "en": "16 s",
+          "hi": "16 s"
+        }
+      ]
+    },
+    {
+      "id": "physics-oscillations_Q163",
+      "difficulty": "Hard",
+      "topic": "Superposition of SHMs",
+      "subtopic": "Orthogonal Phase Superposition",
+      "question": {
+        "en": "Two collinear SHMs of amplitudes 12 cm and 16 cm with phase difference π/2 superpose across a uniform test specimen. Calculate the resultant amplitude.",
+        "hi": "एक समरूप परीक्षण नमूने पर 12 cm और 16 cm आयाम तथा π/2 कलांतर वाली दो समरेखीय सरल आवर्त गतियाँ अध्यारोपित होती हैं। परिणामी आयाम ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "28 cm",
+          "hi": "28 cm"
+        },
+        {
+          "en": "20 cm",
+          "hi": "20 cm"
+        },
+        {
+          "en": "4 cm",
+          "hi": "4 cm"
+        },
+        {
+          "en": "23 cm",
+          "hi": "23 cm"
+        }
+      ]
+    },
+    {
+      "id": "physics-oscillations_Q164",
+      "difficulty": "Medium",
+      "topic": "SHM Energy",
+      "subtopic": "Total Mechanical Energy",
+      "question": {
+        "en": "A spring-block system with k = 600 N/m oscillates with amplitude 30 cm across a uniform test specimen. Compute its total mechanical energy.",
+        "hi": "एक समरूप परीक्षण नमूने पर k = 600 N/m वाली एक स्प्रिंग-गुटका प्रणाली 30 cm आयाम से दोलन करती है। इसकी कुल यांत्रिक ऊर्जा ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "54 J",
+          "hi": "54 J"
+        },
+        {
+          "en": "30 J",
+          "hi": "30 J"
+        },
+        {
+          "en": "27 J",
+          "hi": "27 J"
+        },
+        {
+          "en": "9 J",
+          "hi": "9 J"
+        }
+      ]
+    },
+    {
+      "id": "physics-oscillations_Q165",
+      "difficulty": "Pro Max",
+      "topic": "Two-Body Oscillations",
+      "subtopic": "Reduced Mass Frequency",
+      "question": {
+        "en": "Two identical blocks of mass 2 kg each are joined by a spring of constant 25 N/m across a uniform test specimen on a smooth floor. Find the oscillation angular frequency.",
+        "hi": "एक समरूप परीक्षण नमूने पर चिकनी सतह पर 2 kg द्रव्यमान के दो समान गुटके 25 N/m स्प्रिंग से जुड़े हैं। दोलन की कोणीय आवृत्ति ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "10 rad/s",
+          "hi": "10 rad/s"
+        },
+        {
+          "en": "8 rad/s",
+          "hi": "8 rad/s"
+        },
+        {
+          "en": "5 rad/s",
+          "hi": "5 rad/s"
+        },
+        {
+          "en": "3 rad/s",
+          "hi": "3 rad/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-oscillations_Q166",
+      "difficulty": "Pro Max",
+      "topic": "Potential Well SHM",
+      "subtopic": "Small Oscillation Frequency",
+      "question": {
+        "en": "A 3 kg particle moves across a uniform test specimen in potential U(x) = 54.0x² − 17x J. Find the angular frequency of small oscillations about equilibrium.",
+        "hi": "एक समरूप परीक्षण नमूने पर 3 kg का कण विभव U(x) = 54.0x² − 17x J में गति करता है। साम्यावस्था के परितः अल्प दोलनों की कोणीय आवृत्ति ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "12 rad/s",
+          "hi": "12 rad/s"
+        },
+        {
+          "en": "9 rad/s",
+          "hi": "9 rad/s"
+        },
+        {
+          "en": "5 rad/s",
+          "hi": "5 rad/s"
+        },
+        {
+          "en": "6 rad/s",
+          "hi": "6 rad/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-oscillations_Q167",
+      "difficulty": "Easy",
+      "topic": "SHM Equation",
+      "subtopic": "Angular Frequency",
+      "question": {
+        "en": "A particle within a closed diagnostic chamber obeys a = −225x in SI units. Determine its angular frequency.",
+        "hi": "एक बंद निदान कक्ष के भीतर एक कण SI मात्रकों में a = −225x का पालन करता है। इसकी कोणीय आवृत्ति ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "30 rad/s",
+          "hi": "30 rad/s"
+        },
+        {
+          "en": "18 rad/s",
+          "hi": "18 rad/s"
+        },
+        {
+          "en": "14 rad/s",
+          "hi": "14 rad/s"
+        },
+        {
+          "en": "15 rad/s",
+          "hi": "15 rad/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-oscillations_Q168",
+      "difficulty": "Easy",
+      "topic": "SHM Kinematics",
+      "subtopic": "Maximum Speed",
+      "question": {
+        "en": "An oscillator within a closed diagnostic chamber has amplitude 16 cm and angular frequency 4 rad/s. Find its maximum speed.",
+        "hi": "एक बंद निदान कक्ष के भीतर एक दोलक का आयाम 16 cm तथा कोणीय आवृत्ति 4 rad/s है। इसकी अधिकतम चाल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "68 cm/s",
+          "hi": "68 cm/s"
+        },
+        {
+          "en": "128 cm/s",
+          "hi": "128 cm/s"
+        },
+        {
+          "en": "20 cm/s",
+          "hi": "20 cm/s"
+        },
+        {
+          "en": "64 cm/s",
+          "hi": "64 cm/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-oscillations_Q169",
+      "difficulty": "Medium",
+      "topic": "Spring-Mass Oscillator",
+      "subtopic": "Natural Angular Frequency",
+      "question": {
+        "en": "A block of mass 5 kg is attached to a spring of stiffness 80 N/m within a closed diagnostic chamber. What is its natural angular frequency?",
+        "hi": "एक बंद निदान कक्ष के भीतर 5 kg द्रव्यमान का एक गुटका 80 N/m बल नियतांक की स्प्रिंग से जुड़ा है। इसकी प्राकृतिक कोणीय आवृत्ति क्या है?"
+      },
+      "options": [
+        {
+          "en": "8 rad/s",
+          "hi": "8 rad/s"
+        },
+        {
+          "en": "4 rad/s",
+          "hi": "4 rad/s"
+        },
+        {
+          "en": "16 rad/s",
+          "hi": "16 rad/s"
+        },
+        {
+          "en": "6 rad/s",
+          "hi": "6 rad/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-oscillations_Q170",
+      "difficulty": "Medium",
+      "topic": "Spring Combinations",
+      "subtopic": "Series Equivalent Stiffness",
+      "question": {
+        "en": "Two ideal springs of constants 200 N/m and 500 N/m are connected in series within a closed diagnostic chamber. Compute the effective spring constant.",
+        "hi": "एक बंद निदान कक्ष के भीतर 200 N/m और 500 N/m नियतांक की दो आदर्श स्प्रिंगें श्रेणीक्रम में जुड़ी हैं। तुल्य स्प्रिंग नियतांक ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "700 N/m",
+          "hi": "700 N/m"
+        },
+        {
+          "en": "1000/7 N/m",
+          "hi": "1000/7 N/m"
+        },
+        {
+          "en": "350 N/m",
+          "hi": "350 N/m"
+        },
+        {
+          "en": "2000/7 N/m",
+          "hi": "2000/7 N/m"
+        }
+      ]
+    },
+    {
+      "id": "physics-oscillations_Q171",
+      "difficulty": "Medium",
+      "topic": "SHM Kinematics",
+      "subtopic": "Speed at Given Displacement",
+      "question": {
+        "en": "Oscillating within a closed diagnostic chamber with amplitude 52 m and ω = 3 rad/s, find the particle's speed at displacement x = 20 m.",
+        "hi": "एक बंद निदान कक्ष के भीतर आयाम 52 m और ω = 3 rad/s से दोलन करते कण की x = 20 m विस्थापन पर चाल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "156 m/s",
+          "hi": "156 m/s"
+        },
+        {
+          "en": "144 m/s",
+          "hi": "144 m/s"
+        },
+        {
+          "en": "60 m/s",
+          "hi": "60 m/s"
+        },
+        {
+          "en": "147 m/s",
+          "hi": "147 m/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-oscillations_Q172",
+      "difficulty": "Hard",
+      "topic": "SHM Energy",
+      "subtopic": "KE to PE Ratio",
+      "question": {
+        "en": "At displacement x = A/3 within a closed diagnostic chamber, what is the ratio of kinetic energy to potential energy (K/U) in SHM?",
+        "hi": "एक बंद निदान कक्ष के भीतर सरल आवर्त गति में विस्थापन x = A/3 पर गतिज ऊर्जा और स्थितिज ऊर्जा का अनुपात (K/U) क्या है?"
+      },
+      "options": [
+        {
+          "en": "9",
+          "hi": "9"
+        },
+        {
+          "en": "8",
+          "hi": "8"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "10",
+          "hi": "10"
+        }
+      ]
+    },
+    {
+      "id": "physics-oscillations_Q173",
+      "difficulty": "Medium",
+      "topic": "SHM Phase",
+      "subtopic": "Time Between Positions",
+      "question": {
+        "en": "With time period 72 s within a closed diagnostic chamber, how long does an SHM particle take to move from mean position x = 0 to x = A/2?",
+        "hi": "एक बंद निदान कक्ष के भीतर 72 s आवर्तकाल वाली सरल आवर्त गति में कण को माध्य स्थिति x = 0 से x = A/2 तक जाने में कितना समय लगेगा?"
+      },
+      "options": [
+        {
+          "en": "6 s",
+          "hi": "6 s"
+        },
+        {
+          "en": "12 s",
+          "hi": "12 s"
+        },
+        {
+          "en": "18 s",
+          "hi": "18 s"
+        },
+        {
+          "en": "9 s",
+          "hi": "9 s"
+        }
+      ]
+    },
+    {
+      "id": "physics-oscillations_Q174",
+      "difficulty": "Easy",
+      "topic": "Simple Pendulum",
+      "subtopic": "Length Scaling",
+      "question": {
+        "en": "A simple pendulum has period 4 s within a closed diagnostic chamber. If its effective length becomes 25 times longer, find the new period.",
+        "hi": "एक बंद निदान कक्ष के भीतर एक सरल लोलक का आवर्तकाल 4 s है। यदि इसकी प्रभावी लंबाई 25 गुना कर दी जाए, तो नया आवर्तकाल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "20 s",
+          "hi": "20 s"
+        },
+        {
+          "en": "100 s",
+          "hi": "100 s"
+        },
+        {
+          "en": "9 s",
+          "hi": "9 s"
+        },
+        {
+          "en": "22 s",
+          "hi": "22 s"
+        }
+      ]
+    },
+    {
+      "id": "physics-oscillations_Q175",
+      "difficulty": "Hard",
+      "topic": "Superposition of SHMs",
+      "subtopic": "Orthogonal Phase Superposition",
+      "question": {
+        "en": "Two collinear SHMs of amplitudes 20 cm and 48 cm with phase difference π/2 superpose within a closed diagnostic chamber. Calculate the resultant amplitude.",
+        "hi": "एक बंद निदान कक्ष के भीतर 20 cm और 48 cm आयाम तथा π/2 कलांतर वाली दो समरेखीय सरल आवर्त गतियाँ अध्यारोपित होती हैं। परिणामी आयाम ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "68 cm",
+          "hi": "68 cm"
+        },
+        {
+          "en": "28 cm",
+          "hi": "28 cm"
+        },
+        {
+          "en": "52 cm",
+          "hi": "52 cm"
+        },
+        {
+          "en": "55 cm",
+          "hi": "55 cm"
+        }
+      ]
+    },
+    {
+      "id": "physics-oscillations_Q176",
+      "difficulty": "Medium",
+      "topic": "SHM Energy",
+      "subtopic": "Total Mechanical Energy",
+      "question": {
+        "en": "A spring-block system with k = 800 N/m oscillates with amplitude 30 cm within a closed diagnostic chamber. Compute its total mechanical energy.",
+        "hi": "एक बंद निदान कक्ष के भीतर k = 800 N/m वाली एक स्प्रिंग-गुटका प्रणाली 30 cm आयाम से दोलन करती है। इसकी कुल यांत्रिक ऊर्जा ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "72 J",
+          "hi": "72 J"
+        },
+        {
+          "en": "36 J",
+          "hi": "36 J"
+        },
+        {
+          "en": "40 J",
+          "hi": "40 J"
+        },
+        {
+          "en": "12 J",
+          "hi": "12 J"
+        }
+      ]
+    },
+    {
+      "id": "physics-oscillations_Q177",
+      "difficulty": "Pro Max",
+      "topic": "Potential Well SHM",
+      "subtopic": "Small Oscillation Frequency",
+      "question": {
+        "en": "A 3 kg particle moves within a closed diagnostic chamber in potential U(x) = 73.5x² − 18x J. Find the angular frequency of small oscillations about equilibrium.",
+        "hi": "एक बंद निदान कक्ष के भीतर 3 kg का कण विभव U(x) = 73.5x² − 18x J में गति करता है। साम्यावस्था के परितः अल्प दोलनों की कोणीय आवृत्ति ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "14 rad/s",
+          "hi": "14 rad/s"
+        },
+        {
+          "en": "10 rad/s",
+          "hi": "10 rad/s"
+        },
+        {
+          "en": "6 rad/s",
+          "hi": "6 rad/s"
+        },
+        {
+          "en": "7 rad/s",
+          "hi": "7 rad/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-oscillations_Q178",
+      "difficulty": "Easy",
+      "topic": "SHM Equation",
+      "subtopic": "Angular Frequency",
+      "question": {
+        "en": "A particle for an equilibrium verification run obeys a = −256x in SI units. Determine its angular frequency.",
+        "hi": "एक साम्यावस्था सत्यापन परीक्षण के लिए एक कण SI मात्रकों में a = −256x का पालन करता है। इसकी कोणीय आवृत्ति ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "32 rad/s",
+          "hi": "32 rad/s"
+        },
+        {
+          "en": "16 rad/s",
+          "hi": "16 rad/s"
+        },
+        {
+          "en": "19 rad/s",
+          "hi": "19 rad/s"
+        },
+        {
+          "en": "15 rad/s",
+          "hi": "15 rad/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-oscillations_Q179",
+      "difficulty": "Easy",
+      "topic": "SHM Kinematics",
+      "subtopic": "Maximum Speed",
+      "question": {
+        "en": "An oscillator for an equilibrium verification run has amplitude 4 cm and angular frequency 5 rad/s. Find its maximum speed.",
+        "hi": "एक साम्यावस्था सत्यापन परीक्षण के लिए एक दोलक का आयाम 4 cm तथा कोणीय आवृत्ति 5 rad/s है। इसकी अधिकतम चाल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "25 cm/s",
+          "hi": "25 cm/s"
+        },
+        {
+          "en": "40 cm/s",
+          "hi": "40 cm/s"
+        },
+        {
+          "en": "9 cm/s",
+          "hi": "9 cm/s"
+        },
+        {
+          "en": "20 cm/s",
+          "hi": "20 cm/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-oscillations_Q180",
+      "difficulty": "Medium",
+      "topic": "Spring-Mass Oscillator",
+      "subtopic": "Natural Angular Frequency",
+      "question": {
+        "en": "A block of mass 6 kg is attached to a spring of stiffness 96 N/m for an equilibrium verification run. What is its natural angular frequency?",
+        "hi": "एक साम्यावस्था सत्यापन परीक्षण के लिए 6 kg द्रव्यमान का एक गुटका 96 N/m बल नियतांक की स्प्रिंग से जुड़ा है। इसकी प्राकृतिक कोणीय आवृत्ति क्या है?"
+      },
+      "options": [
+        {
+          "en": "8 rad/s",
+          "hi": "8 rad/s"
+        },
+        {
+          "en": "16 rad/s",
+          "hi": "16 rad/s"
+        },
+        {
+          "en": "4 rad/s",
+          "hi": "4 rad/s"
+        },
+        {
+          "en": "6 rad/s",
+          "hi": "6 rad/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-oscillations_Q181",
+      "difficulty": "Medium",
+      "topic": "Spring Combinations",
+      "subtopic": "Series Equivalent Stiffness",
+      "question": {
+        "en": "Two ideal springs of constants 300 N/m and 500 N/m are connected in series for an equilibrium verification run. Compute the effective spring constant.",
+        "hi": "एक साम्यावस्था सत्यापन परीक्षण के लिए 300 N/m और 500 N/m नियतांक की दो आदर्श स्प्रिंगें श्रेणीक्रम में जुड़ी हैं। तुल्य स्प्रिंग नियतांक ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "800 N/m",
+          "hi": "800 N/m"
+        },
+        {
+          "en": "250 N/m",
+          "hi": "250 N/m"
+        },
+        {
+          "en": "400 N/m",
+          "hi": "400 N/m"
+        },
+        {
+          "en": "375/2 N/m",
+          "hi": "375/2 N/m"
+        }
+      ]
+    },
+    {
+      "id": "physics-oscillations_Q182",
+      "difficulty": "Medium",
+      "topic": "SHM Kinematics",
+      "subtopic": "Speed at Given Displacement",
+      "question": {
+        "en": "Oscillating for an equilibrium verification run with amplitude 68 m and ω = 4 rad/s, find the particle's speed at displacement x = 32 m.",
+        "hi": "एक साम्यावस्था सत्यापन परीक्षण के लिए आयाम 68 m और ω = 4 rad/s से दोलन करते कण की x = 32 m विस्थापन पर चाल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "272 m/s",
+          "hi": "272 m/s"
+        },
+        {
+          "en": "128 m/s",
+          "hi": "128 m/s"
+        },
+        {
+          "en": "244 m/s",
+          "hi": "244 m/s"
+        },
+        {
+          "en": "240 m/s",
+          "hi": "240 m/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-oscillations_Q183",
+      "difficulty": "Hard",
+      "topic": "SHM Energy",
+      "subtopic": "KE to PE Ratio",
+      "question": {
+        "en": "At displacement x = A/4 for an equilibrium verification run, what is the ratio of kinetic energy to potential energy (K/U) in SHM?",
+        "hi": "एक साम्यावस्था सत्यापन परीक्षण के लिए सरल आवर्त गति में विस्थापन x = A/4 पर गतिज ऊर्जा और स्थितिज ऊर्जा का अनुपात (K/U) क्या है?"
+      },
+      "options": [
+        {
+          "en": "15",
+          "hi": "15"
+        },
+        {
+          "en": "16",
+          "hi": "16"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "17",
+          "hi": "17"
+        }
+      ]
+    },
+    {
+      "id": "physics-oscillations_Q184",
+      "difficulty": "Medium",
+      "topic": "SHM Phase",
+      "subtopic": "Time Between Positions",
+      "question": {
+        "en": "With time period 84 s for an equilibrium verification run, how long does an SHM particle take to move from mean position x = 0 to x = A/2?",
+        "hi": "एक साम्यावस्था सत्यापन परीक्षण के लिए 84 s आवर्तकाल वाली सरल आवर्त गति में कण को माध्य स्थिति x = 0 से x = A/2 तक जाने में कितना समय लगेगा?"
+      },
+      "options": [
+        {
+          "en": "14 s",
+          "hi": "14 s"
+        },
+        {
+          "en": "21 s",
+          "hi": "21 s"
+        },
+        {
+          "en": "10 s",
+          "hi": "10 s"
+        },
+        {
+          "en": "7 s",
+          "hi": "7 s"
+        }
+      ]
+    },
+    {
+      "id": "physics-oscillations_Q185",
+      "difficulty": "Easy",
+      "topic": "Simple Pendulum",
+      "subtopic": "Length Scaling",
+      "question": {
+        "en": "A simple pendulum has period 4 s for an equilibrium verification run. If its effective length becomes 36 times longer, find the new period.",
+        "hi": "एक साम्यावस्था सत्यापन परीक्षण के लिए एक सरल लोलक का आवर्तकाल 4 s है। यदि इसकी प्रभावी लंबाई 36 गुना कर दी जाए, तो नया आवर्तकाल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "144 s",
+          "hi": "144 s"
+        },
+        {
+          "en": "24 s",
+          "hi": "24 s"
+        },
+        {
+          "en": "10 s",
+          "hi": "10 s"
+        },
+        {
+          "en": "26 s",
+          "hi": "26 s"
+        }
+      ]
+    },
+    {
+      "id": "physics-oscillations_Q186",
+      "difficulty": "Hard",
+      "topic": "Superposition of SHMs",
+      "subtopic": "Orthogonal Phase Superposition",
+      "question": {
+        "en": "Two collinear SHMs of amplitudes 32 cm and 60 cm with phase difference π/2 superpose for an equilibrium verification run. Calculate the resultant amplitude.",
+        "hi": "एक साम्यावस्था सत्यापन परीक्षण के लिए 32 cm और 60 cm आयाम तथा π/2 कलांतर वाली दो समरेखीय सरल आवर्त गतियाँ अध्यारोपित होती हैं। परिणामी आयाम ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "92 cm",
+          "hi": "92 cm"
+        },
+        {
+          "en": "28 cm",
+          "hi": "28 cm"
+        },
+        {
+          "en": "71 cm",
+          "hi": "71 cm"
+        },
+        {
+          "en": "68 cm",
+          "hi": "68 cm"
+        }
+      ]
+    },
+    {
+      "id": "physics-oscillations_Q187",
+      "difficulty": "Medium",
+      "topic": "SHM Energy",
+      "subtopic": "Total Mechanical Energy",
+      "question": {
+        "en": "A spring-block system with k = 1000 N/m oscillates with amplitude 30 cm for an equilibrium verification run. Compute its total mechanical energy.",
+        "hi": "एक साम्यावस्था सत्यापन परीक्षण के लिए k = 1000 N/m वाली एक स्प्रिंग-गुटका प्रणाली 30 cm आयाम से दोलन करती है। इसकी कुल यांत्रिक ऊर्जा ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "90 J",
+          "hi": "90 J"
+        },
+        {
+          "en": "50 J",
+          "hi": "50 J"
+        },
+        {
+          "en": "15 J",
+          "hi": "15 J"
+        },
+        {
+          "en": "45 J",
+          "hi": "45 J"
+        }
+      ]
+    },
+    {
+      "id": "physics-oscillations_Q188",
+      "difficulty": "Pro Max",
+      "topic": "Two-Body Oscillations",
+      "subtopic": "Reduced Mass Frequency",
+      "question": {
+        "en": "Two identical blocks of mass 4 kg each are joined by a spring of constant 50 N/m for an equilibrium verification run on a smooth floor. Find the oscillation angular frequency.",
+        "hi": "एक साम्यावस्था सत्यापन परीक्षण के लिए चिकनी सतह पर 4 kg द्रव्यमान के दो समान गुटके 50 N/m स्प्रिंग से जुड़े हैं। दोलन की कोणीय आवृत्ति ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "10 rad/s",
+          "hi": "10 rad/s"
+        },
+        {
+          "en": "5 rad/s",
+          "hi": "5 rad/s"
+        },
+        {
+          "en": "8 rad/s",
+          "hi": "8 rad/s"
+        },
+        {
+          "en": "3 rad/s",
+          "hi": "3 rad/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-oscillations_Q189",
+      "difficulty": "Pro Max",
+      "topic": "Potential Well SHM",
+      "subtopic": "Small Oscillation Frequency",
+      "question": {
+        "en": "A 3 kg particle moves for an equilibrium verification run in potential U(x) = 96.0x² − 19x J. Find the angular frequency of small oscillations about equilibrium.",
+        "hi": "एक साम्यावस्था सत्यापन परीक्षण के लिए 3 kg का कण विभव U(x) = 96.0x² − 19x J में गति करता है। साम्यावस्था के परितः अल्प दोलनों की कोणीय आवृत्ति ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "8 rad/s",
+          "hi": "8 rad/s"
+        },
+        {
+          "en": "16 rad/s",
+          "hi": "16 rad/s"
+        },
+        {
+          "en": "11 rad/s",
+          "hi": "11 rad/s"
+        },
+        {
+          "en": "7 rad/s",
+          "hi": "7 rad/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-oscillations_Q190",
+      "difficulty": "Easy",
+      "topic": "SHM Equation",
+      "subtopic": "Angular Frequency",
+      "question": {
+        "en": "A particle in a high-accuracy sensor test obeys a = −289x in SI units. Determine its angular frequency.",
+        "hi": "एक उच्च-सटीकता संवेदक परीक्षण में एक कण SI मात्रकों में a = −289x का पालन करता है। इसकी कोणीय आवृत्ति ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "17 rad/s",
+          "hi": "17 rad/s"
+        },
+        {
+          "en": "34 rad/s",
+          "hi": "34 rad/s"
+        },
+        {
+          "en": "20 rad/s",
+          "hi": "20 rad/s"
+        },
+        {
+          "en": "16 rad/s",
+          "hi": "16 rad/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-oscillations_Q191",
+      "difficulty": "Easy",
+      "topic": "SHM Kinematics",
+      "subtopic": "Maximum Speed",
+      "question": {
+        "en": "An oscillator in a high-accuracy sensor test has amplitude 6 cm and angular frequency 6 rad/s. Find its maximum speed.",
+        "hi": "एक उच्च-सटीकता संवेदक परीक्षण में एक दोलक का आयाम 6 cm तथा कोणीय आवृत्ति 6 rad/s है। इसकी अधिकतम चाल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "42 cm/s",
+          "hi": "42 cm/s"
+        },
+        {
+          "en": "36 cm/s",
+          "hi": "36 cm/s"
+        },
+        {
+          "en": "72 cm/s",
+          "hi": "72 cm/s"
+        },
+        {
+          "en": "12 cm/s",
+          "hi": "12 cm/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-oscillations_Q192",
+      "difficulty": "Medium",
+      "topic": "Spring-Mass Oscillator",
+      "subtopic": "Natural Angular Frequency",
+      "question": {
+        "en": "A block of mass 2 kg is attached to a spring of stiffness 50 N/m in a high-accuracy sensor test. What is its natural angular frequency?",
+        "hi": "एक उच्च-सटीकता संवेदक परीक्षण में 2 kg द्रव्यमान का एक गुटका 50 N/m बल नियतांक की स्प्रिंग से जुड़ा है। इसकी प्राकृतिक कोणीय आवृत्ति क्या है?"
+      },
+      "options": [
+        {
+          "en": "10 rad/s",
+          "hi": "10 rad/s"
+        },
+        {
+          "en": "5 rad/s",
+          "hi": "5 rad/s"
+        },
+        {
+          "en": "25 rad/s",
+          "hi": "25 rad/s"
+        },
+        {
+          "en": "7 rad/s",
+          "hi": "7 rad/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-oscillations_Q193",
+      "difficulty": "Medium",
+      "topic": "Spring Combinations",
+      "subtopic": "Series Equivalent Stiffness",
+      "question": {
+        "en": "Two ideal springs of constants 400 N/m and 500 N/m are connected in series in a high-accuracy sensor test. Compute the effective spring constant.",
+        "hi": "एक उच्च-सटीकता संवेदक परीक्षण में 400 N/m और 500 N/m नियतांक की दो आदर्श स्प्रिंगें श्रेणीक्रम में जुड़ी हैं। तुल्य स्प्रिंग नियतांक ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "900 N/m",
+          "hi": "900 N/m"
+        },
+        {
+          "en": "150 N/m",
+          "hi": "150 N/m"
+        },
+        {
+          "en": "2000/9 N/m",
+          "hi": "2000/9 N/m"
+        },
+        {
+          "en": "450 N/m",
+          "hi": "450 N/m"
+        }
+      ]
+    },
+    {
+      "id": "physics-oscillations_Q194",
+      "difficulty": "Medium",
+      "topic": "SHM Kinematics",
+      "subtopic": "Speed at Given Displacement",
+      "question": {
+        "en": "Oscillating in a high-accuracy sensor test with amplitude 100 m and ω = 2 rad/s, find the particle's speed at displacement x = 28 m.",
+        "hi": "एक उच्च-सटीकता संवेदक परीक्षण में आयाम 100 m और ω = 2 rad/s से दोलन करते कण की x = 28 m विस्थापन पर चाल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "200 m/s",
+          "hi": "200 m/s"
+        },
+        {
+          "en": "192 m/s",
+          "hi": "192 m/s"
+        },
+        {
+          "en": "56 m/s",
+          "hi": "56 m/s"
+        },
+        {
+          "en": "194 m/s",
+          "hi": "194 m/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-oscillations_Q195",
+      "difficulty": "Hard",
+      "topic": "SHM Energy",
+      "subtopic": "KE to PE Ratio",
+      "question": {
+        "en": "At displacement x = A/5 in a high-accuracy sensor test, what is the ratio of kinetic energy to potential energy (K/U) in SHM?",
+        "hi": "एक उच्च-सटीकता संवेदक परीक्षण में सरल आवर्त गति में विस्थापन x = A/5 पर गतिज ऊर्जा और स्थितिज ऊर्जा का अनुपात (K/U) क्या है?"
+      },
+      "options": [
+        {
+          "en": "25",
+          "hi": "25"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "26",
+          "hi": "26"
+        },
+        {
+          "en": "24",
+          "hi": "24"
+        }
+      ]
+    },
+    {
+      "id": "physics-oscillations_Q196",
+      "difficulty": "Medium",
+      "topic": "SHM Phase",
+      "subtopic": "Time Between Positions",
+      "question": {
+        "en": "With time period 96 s in a high-accuracy sensor test, how long does an SHM particle take to move from mean position x = 0 to x = A/2?",
+        "hi": "एक उच्च-सटीकता संवेदक परीक्षण में 96 s आवर्तकाल वाली सरल आवर्त गति में कण को माध्य स्थिति x = 0 से x = A/2 तक जाने में कितना समय लगेगा?"
+      },
+      "options": [
+        {
+          "en": "8 s",
+          "hi": "8 s"
+        },
+        {
+          "en": "16 s",
+          "hi": "16 s"
+        },
+        {
+          "en": "24 s",
+          "hi": "24 s"
+        },
+        {
+          "en": "12 s",
+          "hi": "12 s"
+        }
+      ]
+    },
+    {
+      "id": "physics-oscillations_Q197",
+      "difficulty": "Easy",
+      "topic": "Simple Pendulum",
+      "subtopic": "Length Scaling",
+      "question": {
+        "en": "A simple pendulum has period 5 s in a high-accuracy sensor test. If its effective length becomes 4 times longer, find the new period.",
+        "hi": "एक उच्च-सटीकता संवेदक परीक्षण में एक सरल लोलक का आवर्तकाल 5 s है। यदि इसकी प्रभावी लंबाई 4 गुना कर दी जाए, तो नया आवर्तकाल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "10 s",
+          "hi": "10 s"
+        },
+        {
+          "en": "20 s",
+          "hi": "20 s"
+        },
+        {
+          "en": "7 s",
+          "hi": "7 s"
+        },
+        {
+          "en": "12 s",
+          "hi": "12 s"
+        }
+      ]
+    },
+    {
+      "id": "physics-oscillations_Q198",
+      "difficulty": "Hard",
+      "topic": "Superposition of SHMs",
+      "subtopic": "Orthogonal Phase Superposition",
+      "question": {
+        "en": "Two collinear SHMs of amplitudes 24 cm and 32 cm with phase difference π/2 superpose in a high-accuracy sensor test. Calculate the resultant amplitude.",
+        "hi": "एक उच्च-सटीकता संवेदक परीक्षण में 24 cm और 32 cm आयाम तथा π/2 कलांतर वाली दो समरेखीय सरल आवर्त गतियाँ अध्यारोपित होती हैं। परिणामी आयाम ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "56 cm",
+          "hi": "56 cm"
+        },
+        {
+          "en": "40 cm",
+          "hi": "40 cm"
+        },
+        {
+          "en": "8 cm",
+          "hi": "8 cm"
+        },
+        {
+          "en": "43 cm",
+          "hi": "43 cm"
+        }
+      ]
+    },
+    {
+      "id": "physics-oscillations_Q199",
+      "difficulty": "Medium",
+      "topic": "SHM Energy",
+      "subtopic": "Total Mechanical Energy",
+      "question": {
+        "en": "A spring-block system with k = 200 N/m oscillates with amplitude 40 cm in a high-accuracy sensor test. Compute its total mechanical energy.",
+        "hi": "एक उच्च-सटीकता संवेदक परीक्षण में k = 200 N/m वाली एक स्प्रिंग-गुटका प्रणाली 40 cm आयाम से दोलन करती है। इसकी कुल यांत्रिक ऊर्जा ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "32 J",
+          "hi": "32 J"
+        },
+        {
+          "en": "16 J",
+          "hi": "16 J"
+        },
+        {
+          "en": "17 J",
+          "hi": "17 J"
+        },
+        {
+          "en": "4 J",
+          "hi": "4 J"
+        }
+      ]
+    },
+    {
+      "id": "physics-oscillations_Q200",
+      "difficulty": "Pro Max",
+      "topic": "Potential Well SHM",
+      "subtopic": "Small Oscillation Frequency",
+      "question": {
+        "en": "A 3 kg particle moves in a high-accuracy sensor test in potential U(x) = 121.5x² − 20x J. Find the angular frequency of small oscillations about equilibrium.",
+        "hi": "एक उच्च-सटीकता संवेदक परीक्षण में 3 kg का कण विभव U(x) = 121.5x² − 20x J में गति करता है। साम्यावस्था के परितः अल्प दोलनों की कोणीय आवृत्ति ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "9 rad/s",
+          "hi": "9 rad/s"
+        },
+        {
+          "en": "18 rad/s",
+          "hi": "18 rad/s"
+        },
+        {
+          "en": "12 rad/s",
+          "hi": "12 rad/s"
+        },
+        {
+          "en": "8 rad/s",
+          "hi": "8 rad/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-oscillations_Q201",
+      "difficulty": "Easy",
+      "topic": "SHM Equation",
+      "subtopic": "Angular Frequency",
+      "question": {
+        "en": "A particle during a dynamic response study obeys a = −324x in SI units. Determine its angular frequency.",
+        "hi": "एक गतिक अनुक्रिया अध्ययन के दौरान एक कण SI मात्रकों में a = −324x का पालन करता है। इसकी कोणीय आवृत्ति ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "36 rad/s",
+          "hi": "36 rad/s"
+        },
+        {
+          "en": "18 rad/s",
+          "hi": "18 rad/s"
+        },
+        {
+          "en": "21 rad/s",
+          "hi": "21 rad/s"
+        },
+        {
+          "en": "17 rad/s",
+          "hi": "17 rad/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-oscillations_Q202",
+      "difficulty": "Easy",
+      "topic": "SHM Kinematics",
+      "subtopic": "Maximum Speed",
+      "question": {
+        "en": "An oscillator during a dynamic response study has amplitude 8 cm and angular frequency 7 rad/s. Find its maximum speed.",
+        "hi": "एक गतिक अनुक्रिया अध्ययन के दौरान एक दोलक का आयाम 8 cm तथा कोणीय आवृत्ति 7 rad/s है। इसकी अधिकतम चाल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "56 cm/s",
+          "hi": "56 cm/s"
+        },
+        {
+          "en": "63 cm/s",
+          "hi": "63 cm/s"
+        },
+        {
+          "en": "112 cm/s",
+          "hi": "112 cm/s"
+        },
+        {
+          "en": "15 cm/s",
+          "hi": "15 cm/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-oscillations_Q203",
+      "difficulty": "Medium",
+      "topic": "Spring-Mass Oscillator",
+      "subtopic": "Natural Angular Frequency",
+      "question": {
+        "en": "A block of mass 3 kg is attached to a spring of stiffness 75 N/m during a dynamic response study. What is its natural angular frequency?",
+        "hi": "एक गतिक अनुक्रिया अध्ययन के दौरान 3 kg द्रव्यमान का एक गुटका 75 N/m बल नियतांक की स्प्रिंग से जुड़ा है। इसकी प्राकृतिक कोणीय आवृत्ति क्या है?"
+      },
+      "options": [
+        {
+          "en": "10 rad/s",
+          "hi": "10 rad/s"
+        },
+        {
+          "en": "5 rad/s",
+          "hi": "5 rad/s"
+        },
+        {
+          "en": "25 rad/s",
+          "hi": "25 rad/s"
+        },
+        {
+          "en": "7 rad/s",
+          "hi": "7 rad/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-oscillations_Q204",
+      "difficulty": "Medium",
+      "topic": "Spring Combinations",
+      "subtopic": "Series Equivalent Stiffness",
+      "question": {
+        "en": "Two ideal springs of constants 100 N/m and 200 N/m are connected in series during a dynamic response study. Compute the effective spring constant.",
+        "hi": "एक गतिक अनुक्रिया अध्ययन के दौरान 100 N/m और 200 N/m नियतांक की दो आदर्श स्प्रिंगें श्रेणीक्रम में जुड़ी हैं। तुल्य स्प्रिंग नियतांक ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "200/3 N/m",
+          "hi": "200/3 N/m"
+        },
+        {
+          "en": "300 N/m",
+          "hi": "300 N/m"
+        },
+        {
+          "en": "150 N/m",
+          "hi": "150 N/m"
+        },
+        {
+          "en": "400/3 N/m",
+          "hi": "400/3 N/m"
+        }
+      ]
+    },
+    {
+      "id": "physics-oscillations_Q205",
+      "difficulty": "Medium",
+      "topic": "SHM Kinematics",
+      "subtopic": "Speed at Given Displacement",
+      "question": {
+        "en": "Oscillating during a dynamic response study with amplitude 25 m and ω = 3 rad/s, find the particle's speed at displacement x = 15 m.",
+        "hi": "एक गतिक अनुक्रिया अध्ययन के दौरान आयाम 25 m और ω = 3 rad/s से दोलन करते कण की x = 15 m विस्थापन पर चाल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "75 m/s",
+          "hi": "75 m/s"
+        },
+        {
+          "en": "60 m/s",
+          "hi": "60 m/s"
+        },
+        {
+          "en": "45 m/s",
+          "hi": "45 m/s"
+        },
+        {
+          "en": "63 m/s",
+          "hi": "63 m/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-oscillations_Q206",
+      "difficulty": "Hard",
+      "topic": "SHM Energy",
+      "subtopic": "KE to PE Ratio",
+      "question": {
+        "en": "At displacement x = A/6 during a dynamic response study, what is the ratio of kinetic energy to potential energy (K/U) in SHM?",
+        "hi": "एक गतिक अनुक्रिया अध्ययन के दौरान सरल आवर्त गति में विस्थापन x = A/6 पर गतिज ऊर्जा और स्थितिज ऊर्जा का अनुपात (K/U) क्या है?"
+      },
+      "options": [
+        {
+          "en": "36",
+          "hi": "36"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "35",
+          "hi": "35"
+        },
+        {
+          "en": "37",
+          "hi": "37"
+        }
+      ]
+    },
+    {
+      "id": "physics-oscillations_Q207",
+      "difficulty": "Medium",
+      "topic": "SHM Phase",
+      "subtopic": "Time Between Positions",
+      "question": {
+        "en": "With time period 12 s during a dynamic response study, how long does an SHM particle take to move from mean position x = 0 to x = A/2?",
+        "hi": "एक गतिक अनुक्रिया अध्ययन के दौरान 12 s आवर्तकाल वाली सरल आवर्त गति में कण को माध्य स्थिति x = 0 से x = A/2 तक जाने में कितना समय लगेगा?"
+      },
+      "options": [
+        {
+          "en": "1 s",
+          "hi": "1 s"
+        },
+        {
+          "en": "2 s",
+          "hi": "2 s"
+        },
+        {
+          "en": "3 s",
+          "hi": "3 s"
+        },
+        {
+          "en": "4 s",
+          "hi": "4 s"
+        }
+      ]
+    },
+    {
+      "id": "physics-oscillations_Q208",
+      "difficulty": "Easy",
+      "topic": "Simple Pendulum",
+      "subtopic": "Length Scaling",
+      "question": {
+        "en": "A simple pendulum has period 5 s during a dynamic response study. If its effective length becomes 9 times longer, find the new period.",
+        "hi": "एक गतिक अनुक्रिया अध्ययन के दौरान एक सरल लोलक का आवर्तकाल 5 s है। यदि इसकी प्रभावी लंबाई 9 गुना कर दी जाए, तो नया आवर्तकाल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "15 s",
+          "hi": "15 s"
+        },
+        {
+          "en": "45 s",
+          "hi": "45 s"
+        },
+        {
+          "en": "8 s",
+          "hi": "8 s"
+        },
+        {
+          "en": "17 s",
+          "hi": "17 s"
+        }
+      ]
+    },
+    {
+      "id": "physics-oscillations_Q209",
+      "difficulty": "Hard",
+      "topic": "Superposition of SHMs",
+      "subtopic": "Orthogonal Phase Superposition",
+      "question": {
+        "en": "Two collinear SHMs of amplitudes 15 cm and 20 cm with phase difference π/2 superpose during a dynamic response study. Calculate the resultant amplitude.",
+        "hi": "एक गतिक अनुक्रिया अध्ययन के दौरान 15 cm और 20 cm आयाम तथा π/2 कलांतर वाली दो समरेखीय सरल आवर्त गतियाँ अध्यारोपित होती हैं। परिणामी आयाम ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "35 cm",
+          "hi": "35 cm"
+        },
+        {
+          "en": "25 cm",
+          "hi": "25 cm"
+        },
+        {
+          "en": "5 cm",
+          "hi": "5 cm"
+        },
+        {
+          "en": "28 cm",
+          "hi": "28 cm"
+        }
+      ]
+    },
+    {
+      "id": "physics-oscillations_Q210",
+      "difficulty": "Medium",
+      "topic": "SHM Energy",
+      "subtopic": "Total Mechanical Energy",
+      "question": {
+        "en": "A spring-block system with k = 400 N/m oscillates with amplitude 40 cm during a dynamic response study. Compute its total mechanical energy.",
+        "hi": "एक गतिक अनुक्रिया अध्ययन के दौरान k = 400 N/m वाली एक स्प्रिंग-गुटका प्रणाली 40 cm आयाम से दोलन करती है। इसकी कुल यांत्रिक ऊर्जा ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "64 J",
+          "hi": "64 J"
+        },
+        {
+          "en": "34 J",
+          "hi": "34 J"
+        },
+        {
+          "en": "32 J",
+          "hi": "32 J"
+        },
+        {
+          "en": "8 J",
+          "hi": "8 J"
+        }
+      ]
+    },
+    {
+      "id": "physics-oscillations_Q211",
+      "difficulty": "Pro Max",
+      "topic": "Two-Body Oscillations",
+      "subtopic": "Reduced Mass Frequency",
+      "question": {
+        "en": "Two identical blocks of mass 6 kg each are joined by a spring of constant 75 N/m during a dynamic response study on a smooth floor. Find the oscillation angular frequency.",
+        "hi": "एक गतिक अनुक्रिया अध्ययन के दौरान चिकनी सतह पर 6 kg द्रव्यमान के दो समान गुटके 75 N/m स्प्रिंग से जुड़े हैं। दोलन की कोणीय आवृत्ति ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "10 rad/s",
+          "hi": "10 rad/s"
+        },
+        {
+          "en": "8 rad/s",
+          "hi": "8 rad/s"
+        },
+        {
+          "en": "3 rad/s",
+          "hi": "3 rad/s"
+        },
+        {
+          "en": "5 rad/s",
+          "hi": "5 rad/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-oscillations_Q212",
+      "difficulty": "Pro Max",
+      "topic": "Potential Well SHM",
+      "subtopic": "Small Oscillation Frequency",
+      "question": {
+        "en": "A 4 kg particle moves during a dynamic response study in potential U(x) = 8.0x² − 21x J. Find the angular frequency of small oscillations about equilibrium.",
+        "hi": "एक गतिक अनुक्रिया अध्ययन के दौरान 4 kg का कण विभव U(x) = 8.0x² − 21x J में गति करता है। साम्यावस्था के परितः अल्प दोलनों की कोणीय आवृत्ति ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "2 rad/s",
+          "hi": "2 rad/s"
+        },
+        {
+          "en": "4 rad/s",
+          "hi": "4 rad/s"
+        },
+        {
+          "en": "5 rad/s",
+          "hi": "5 rad/s"
+        },
+        {
+          "en": "1 rad/s",
+          "hi": "1 rad/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-oscillations_Q213",
+      "difficulty": "Easy",
+      "topic": "SHM Equation",
+      "subtopic": "Angular Frequency",
+      "question": {
+        "en": "A particle on an optical-grade test bench obeys a = −361x in SI units. Determine its angular frequency.",
+        "hi": "एक प्रकाशीय-श्रेणी परीक्षण बेंच पर एक कण SI मात्रकों में a = −361x का पालन करता है। इसकी कोणीय आवृत्ति ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "38 rad/s",
+          "hi": "38 rad/s"
+        },
+        {
+          "en": "22 rad/s",
+          "hi": "22 rad/s"
+        },
+        {
+          "en": "19 rad/s",
+          "hi": "19 rad/s"
+        },
+        {
+          "en": "18 rad/s",
+          "hi": "18 rad/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-oscillations_Q214",
+      "difficulty": "Easy",
+      "topic": "SHM Kinematics",
+      "subtopic": "Maximum Speed",
+      "question": {
+        "en": "An oscillator on an optical-grade test bench has amplitude 10 cm and angular frequency 8 rad/s. Find its maximum speed.",
+        "hi": "एक प्रकाशीय-श्रेणी परीक्षण बेंच पर एक दोलक का आयाम 10 cm तथा कोणीय आवृत्ति 8 rad/s है। इसकी अधिकतम चाल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "80 cm/s",
+          "hi": "80 cm/s"
+        },
+        {
+          "en": "88 cm/s",
+          "hi": "88 cm/s"
+        },
+        {
+          "en": "160 cm/s",
+          "hi": "160 cm/s"
+        },
+        {
+          "en": "18 cm/s",
+          "hi": "18 cm/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-oscillations_Q215",
+      "difficulty": "Medium",
+      "topic": "Spring-Mass Oscillator",
+      "subtopic": "Natural Angular Frequency",
+      "question": {
+        "en": "A block of mass 4 kg is attached to a spring of stiffness 100 N/m on an optical-grade test bench. What is its natural angular frequency?",
+        "hi": "एक प्रकाशीय-श्रेणी परीक्षण बेंच पर 4 kg द्रव्यमान का एक गुटका 100 N/m बल नियतांक की स्प्रिंग से जुड़ा है। इसकी प्राकृतिक कोणीय आवृत्ति क्या है?"
+      },
+      "options": [
+        {
+          "en": "10 rad/s",
+          "hi": "10 rad/s"
+        },
+        {
+          "en": "5 rad/s",
+          "hi": "5 rad/s"
+        },
+        {
+          "en": "25 rad/s",
+          "hi": "25 rad/s"
+        },
+        {
+          "en": "7 rad/s",
+          "hi": "7 rad/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-oscillations_Q216",
+      "difficulty": "Medium",
+      "topic": "Spring Combinations",
+      "subtopic": "Series Equivalent Stiffness",
+      "question": {
+        "en": "Two ideal springs of constants 200 N/m and 200 N/m are connected in series on an optical-grade test bench. Compute the effective spring constant.",
+        "hi": "एक प्रकाशीय-श्रेणी परीक्षण बेंच पर 200 N/m और 200 N/m नियतांक की दो आदर्श स्प्रिंगें श्रेणीक्रम में जुड़ी हैं। तुल्य स्प्रिंग नियतांक ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "400 N/m",
+          "hi": "400 N/m"
+        },
+        {
+          "en": "50 N/m",
+          "hi": "50 N/m"
+        },
+        {
+          "en": "100 N/m",
+          "hi": "100 N/m"
+        },
+        {
+          "en": "200 N/m",
+          "hi": "200 N/m"
+        }
+      ]
+    },
+    {
+      "id": "physics-oscillations_Q217",
+      "difficulty": "Medium",
+      "topic": "SHM Kinematics",
+      "subtopic": "Speed at Given Displacement",
+      "question": {
+        "en": "Oscillating on an optical-grade test bench with amplitude 65 m and ω = 4 rad/s, find the particle's speed at displacement x = 25 m.",
+        "hi": "एक प्रकाशीय-श्रेणी परीक्षण बेंच पर आयाम 65 m और ω = 4 rad/s से दोलन करते कण की x = 25 m विस्थापन पर चाल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "240 m/s",
+          "hi": "240 m/s"
+        },
+        {
+          "en": "260 m/s",
+          "hi": "260 m/s"
+        },
+        {
+          "en": "100 m/s",
+          "hi": "100 m/s"
+        },
+        {
+          "en": "244 m/s",
+          "hi": "244 m/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-oscillations_Q218",
+      "difficulty": "Hard",
+      "topic": "SHM Energy",
+      "subtopic": "KE to PE Ratio",
+      "question": {
+        "en": "At displacement x = A/7 on an optical-grade test bench, what is the ratio of kinetic energy to potential energy (K/U) in SHM?",
+        "hi": "एक प्रकाशीय-श्रेणी परीक्षण बेंच पर सरल आवर्त गति में विस्थापन x = A/7 पर गतिज ऊर्जा और स्थितिज ऊर्जा का अनुपात (K/U) क्या है?"
+      },
+      "options": [
+        {
+          "en": "49",
+          "hi": "49"
+        },
+        {
+          "en": "7",
+          "hi": "7"
+        },
+        {
+          "en": "48",
+          "hi": "48"
+        },
+        {
+          "en": "50",
+          "hi": "50"
+        }
+      ]
+    },
+    {
+      "id": "physics-oscillations_Q219",
+      "difficulty": "Medium",
+      "topic": "SHM Phase",
+      "subtopic": "Time Between Positions",
+      "question": {
+        "en": "With time period 24 s on an optical-grade test bench, how long does an SHM particle take to move from mean position x = 0 to x = A/2?",
+        "hi": "एक प्रकाशीय-श्रेणी परीक्षण बेंच पर 24 s आवर्तकाल वाली सरल आवर्त गति में कण को माध्य स्थिति x = 0 से x = A/2 तक जाने में कितना समय लगेगा?"
+      },
+      "options": [
+        {
+          "en": "4 s",
+          "hi": "4 s"
+        },
+        {
+          "en": "6 s",
+          "hi": "6 s"
+        },
+        {
+          "en": "2 s",
+          "hi": "2 s"
+        },
+        {
+          "en": "3 s",
+          "hi": "3 s"
+        }
+      ]
+    },
+    {
+      "id": "physics-oscillations_Q220",
+      "difficulty": "Easy",
+      "topic": "Simple Pendulum",
+      "subtopic": "Length Scaling",
+      "question": {
+        "en": "A simple pendulum has period 5 s on an optical-grade test bench. If its effective length becomes 16 times longer, find the new period.",
+        "hi": "एक प्रकाशीय-श्रेणी परीक्षण बेंच पर एक सरल लोलक का आवर्तकाल 5 s है। यदि इसकी प्रभावी लंबाई 16 गुना कर दी जाए, तो नया आवर्तकाल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "80 s",
+          "hi": "80 s"
+        },
+        {
+          "en": "9 s",
+          "hi": "9 s"
+        },
+        {
+          "en": "20 s",
+          "hi": "20 s"
+        },
+        {
+          "en": "22 s",
+          "hi": "22 s"
+        }
+      ]
+    },
+    {
+      "id": "physics-oscillations_Q221",
+      "difficulty": "Hard",
+      "topic": "Superposition of SHMs",
+      "subtopic": "Orthogonal Phase Superposition",
+      "question": {
+        "en": "Two collinear SHMs of amplitudes 25 cm and 60 cm with phase difference π/2 superpose on an optical-grade test bench. Calculate the resultant amplitude.",
+        "hi": "एक प्रकाशीय-श्रेणी परीक्षण बेंच पर 25 cm और 60 cm आयाम तथा π/2 कलांतर वाली दो समरेखीय सरल आवर्त गतियाँ अध्यारोपित होती हैं। परिणामी आयाम ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "85 cm",
+          "hi": "85 cm"
+        },
+        {
+          "en": "35 cm",
+          "hi": "35 cm"
+        },
+        {
+          "en": "68 cm",
+          "hi": "68 cm"
+        },
+        {
+          "en": "65 cm",
+          "hi": "65 cm"
+        }
+      ]
+    },
+    {
+      "id": "physics-oscillations_Q222",
+      "difficulty": "Medium",
+      "topic": "SHM Energy",
+      "subtopic": "Total Mechanical Energy",
+      "question": {
+        "en": "A spring-block system with k = 600 N/m oscillates with amplitude 40 cm on an optical-grade test bench. Compute its total mechanical energy.",
+        "hi": "एक प्रकाशीय-श्रेणी परीक्षण बेंच पर k = 600 N/m वाली एक स्प्रिंग-गुटका प्रणाली 40 cm आयाम से दोलन करती है। इसकी कुल यांत्रिक ऊर्जा ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "96 J",
+          "hi": "96 J"
+        },
+        {
+          "en": "48 J",
+          "hi": "48 J"
+        },
+        {
+          "en": "51 J",
+          "hi": "51 J"
+        },
+        {
+          "en": "12 J",
+          "hi": "12 J"
+        }
+      ]
+    },
+    {
+      "id": "physics-oscillations_Q223",
+      "difficulty": "Pro Max",
+      "topic": "Potential Well SHM",
+      "subtopic": "Small Oscillation Frequency",
+      "question": {
+        "en": "A 4 kg particle moves on an optical-grade test bench in potential U(x) = 18.0x² − 22x J. Find the angular frequency of small oscillations about equilibrium.",
+        "hi": "एक प्रकाशीय-श्रेणी परीक्षण बेंच पर 4 kg का कण विभव U(x) = 18.0x² − 22x J में गति करता है। साम्यावस्था के परितः अल्प दोलनों की कोणीय आवृत्ति ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "6 rad/s",
+          "hi": "6 rad/s"
+        },
+        {
+          "en": "2 rad/s",
+          "hi": "2 rad/s"
+        },
+        {
+          "en": "9 rad/s",
+          "hi": "9 rad/s"
+        },
+        {
+          "en": "3 rad/s",
+          "hi": "3 rad/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-oscillations_Q224",
+      "difficulty": "Easy",
+      "topic": "SHM Equation",
+      "subtopic": "Angular Frequency",
+      "question": {
+        "en": "A particle in a cryogenic calibration unit obeys a = −400x in SI units. Determine its angular frequency.",
+        "hi": "एक क्रायोजेनिक अंशांकन इकाई में एक कण SI मात्रकों में a = −400x का पालन करता है। इसकी कोणीय आवृत्ति ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "20 rad/s",
+          "hi": "20 rad/s"
+        },
+        {
+          "en": "40 rad/s",
+          "hi": "40 rad/s"
+        },
+        {
+          "en": "23 rad/s",
+          "hi": "23 rad/s"
+        },
+        {
+          "en": "19 rad/s",
+          "hi": "19 rad/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-oscillations_Q225",
+      "difficulty": "Easy",
+      "topic": "SHM Kinematics",
+      "subtopic": "Maximum Speed",
+      "question": {
+        "en": "An oscillator in a cryogenic calibration unit has amplitude 12 cm and angular frequency 3 rad/s. Find its maximum speed.",
+        "hi": "एक क्रायोजेनिक अंशांकन इकाई में एक दोलक का आयाम 12 cm तथा कोणीय आवृत्ति 3 rad/s है। इसकी अधिकतम चाल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "39 cm/s",
+          "hi": "39 cm/s"
+        },
+        {
+          "en": "72 cm/s",
+          "hi": "72 cm/s"
+        },
+        {
+          "en": "36 cm/s",
+          "hi": "36 cm/s"
+        },
+        {
+          "en": "15 cm/s",
+          "hi": "15 cm/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-oscillations_Q226",
+      "difficulty": "Extreme",
+      "question": {
+        "en": "Olympiad-level: Two blocks of masses 2 kg and 4 kg are connected by a massless spring of stiffness 48 N/m on a smooth horizontal floor and released from a stretched state. Find the angular frequency of their relative oscillation.",
+        "hi": "ओलंपियाड स्तर: चिकने क्षैतिज फर्श पर 2 kg और 4 kg के दो गुटके 48 N/m की भारहीन स्प्रिंग से जुड़े हैं और खींचकर छोड़े जाते हैं। उनके आपेक्षिक दोलन की कोणीय आवृत्ति ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "8",
+          "hi": "8"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "6 rad/s",
+          "hi": "6 rad/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-oscillations_Q227",
+      "difficulty": "Extreme",
+      "question": {
+        "en": "Olympiad-level: A solid cylinder of mass 2 kg is attached at its center of mass to a horizontal spring of stiffness 48 N/m and rolls without slipping on a horizontal floor. Find the angular frequency of its small oscillations.",
+        "hi": "ओलंपियाड स्तर: 2 kg द्रव्यमान का एक ठोस बेलन अपने द्रव्यमान केंद्र पर 48 N/m की क्षैतिज स्प्रिंग से जुड़ा है और क्षैतिज फर्श पर बिना फिसले लुढ़कता है। इसके अल्प दोलनों की कोणीय आवृत्ति ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "4 rad/s",
+          "hi": "4 rad/s"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        }
+      ]
+    },
+    {
+      "id": "physics-oscillations_Q228",
+      "difficulty": "Medium",
+      "topic": "Spring-Mass Oscillator",
+      "subtopic": "Natural Angular Frequency",
+      "question": {
+        "en": "A block of mass 5 kg is attached to a spring of stiffness 125 N/m in a cryogenic calibration unit. What is its natural angular frequency?",
+        "hi": "एक क्रायोजेनिक अंशांकन इकाई में 5 kg द्रव्यमान का एक गुटका 125 N/m बल नियतांक की स्प्रिंग से जुड़ा है। इसकी प्राकृतिक कोणीय आवृत्ति क्या है?"
+      },
+      "options": [
+        {
+          "en": "10 rad/s",
+          "hi": "10 rad/s"
+        },
+        {
+          "en": "25 rad/s",
+          "hi": "25 rad/s"
+        },
+        {
+          "en": "7 rad/s",
+          "hi": "7 rad/s"
+        },
+        {
+          "en": "5 rad/s",
+          "hi": "5 rad/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-oscillations_Q229",
+      "difficulty": "Medium",
+      "topic": "Spring Combinations",
+      "subtopic": "Series Equivalent Stiffness",
+      "question": {
+        "en": "Two ideal springs of constants 300 N/m and 200 N/m are connected in series in a cryogenic calibration unit. Compute the effective spring constant.",
+        "hi": "एक क्रायोजेनिक अंशांकन इकाई में 300 N/m और 200 N/m नियतांक की दो आदर्श स्प्रिंगें श्रेणीक्रम में जुड़ी हैं। तुल्य स्प्रिंग नियतांक ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "500 N/m",
+          "hi": "500 N/m"
+        },
+        {
+          "en": "150 N/m",
+          "hi": "150 N/m"
+        },
+        {
+          "en": "250 N/m",
+          "hi": "250 N/m"
+        },
+        {
+          "en": "120 N/m",
+          "hi": "120 N/m"
+        }
+      ]
+    },
+    {
+      "id": "physics-oscillations_Q230",
+      "difficulty": "Medium",
+      "topic": "SHM Kinematics",
+      "subtopic": "Speed at Given Displacement",
+      "question": {
+        "en": "Oscillating in a cryogenic calibration unit with amplitude 85 m and ω = 2 rad/s, find the particle's speed at displacement x = 40 m.",
+        "hi": "एक क्रायोजेनिक अंशांकन इकाई में आयाम 85 m और ω = 2 rad/s से दोलन करते कण की x = 40 m विस्थापन पर चाल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "170 m/s",
+          "hi": "170 m/s"
+        },
+        {
+          "en": "80 m/s",
+          "hi": "80 m/s"
+        },
+        {
+          "en": "152 m/s",
+          "hi": "152 m/s"
+        },
+        {
+          "en": "150 m/s",
+          "hi": "150 m/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-oscillations_Q231",
+      "difficulty": "Hard",
+      "topic": "SHM Energy",
+      "subtopic": "KE to PE Ratio",
+      "question": {
+        "en": "At displacement x = A/2 in a cryogenic calibration unit, what is the ratio of kinetic energy to potential energy (K/U) in SHM?",
+        "hi": "एक क्रायोजेनिक अंशांकन इकाई में सरल आवर्त गति में विस्थापन x = A/2 पर गतिज ऊर्जा और स्थितिज ऊर्जा का अनुपात (K/U) क्या है?"
+      },
+      "options": [
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        }
+      ]
+    },
+    {
+      "id": "physics-oscillations_Q232",
+      "difficulty": "Medium",
+      "topic": "SHM Phase",
+      "subtopic": "Time Between Positions",
+      "question": {
+        "en": "With time period 36 s in a cryogenic calibration unit, how long does an SHM particle take to move from mean position x = 0 to x = A/2?",
+        "hi": "एक क्रायोजेनिक अंशांकन इकाई में 36 s आवर्तकाल वाली सरल आवर्त गति में कण को माध्य स्थिति x = 0 से x = A/2 तक जाने में कितना समय लगेगा?"
+      },
+      "options": [
+        {
+          "en": "6 s",
+          "hi": "6 s"
+        },
+        {
+          "en": "9 s",
+          "hi": "9 s"
+        },
+        {
+          "en": "4 s",
+          "hi": "4 s"
+        },
+        {
+          "en": "3 s",
+          "hi": "3 s"
+        }
+      ]
+    },
+    {
+      "id": "physics-oscillations_Q233",
+      "difficulty": "Easy",
+      "topic": "Simple Pendulum",
+      "subtopic": "Length Scaling",
+      "question": {
+        "en": "A simple pendulum has period 5 s in a cryogenic calibration unit. If its effective length becomes 25 times longer, find the new period.",
+        "hi": "एक क्रायोजेनिक अंशांकन इकाई में एक सरल लोलक का आवर्तकाल 5 s है। यदि इसकी प्रभावी लंबाई 25 गुना कर दी जाए, तो नया आवर्तकाल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "125 s",
+          "hi": "125 s"
+        },
+        {
+          "en": "10 s",
+          "hi": "10 s"
+        },
+        {
+          "en": "27 s",
+          "hi": "27 s"
+        },
+        {
+          "en": "25 s",
+          "hi": "25 s"
+        }
+      ]
+    },
+    {
+      "id": "physics-oscillations_Q234",
+      "difficulty": "Hard",
+      "topic": "Superposition of SHMs",
+      "subtopic": "Orthogonal Phase Superposition",
+      "question": {
+        "en": "Two collinear SHMs of amplitudes 40 cm and 75 cm with phase difference π/2 superpose in a cryogenic calibration unit. Calculate the resultant amplitude.",
+        "hi": "एक क्रायोजेनिक अंशांकन इकाई में 40 cm और 75 cm आयाम तथा π/2 कलांतर वाली दो समरेखीय सरल आवर्त गतियाँ अध्यारोपित होती हैं। परिणामी आयाम ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "115 cm",
+          "hi": "115 cm"
+        },
+        {
+          "en": "35 cm",
+          "hi": "35 cm"
+        },
+        {
+          "en": "85 cm",
+          "hi": "85 cm"
+        },
+        {
+          "en": "88 cm",
+          "hi": "88 cm"
+        }
+      ]
+    },
+    {
+      "id": "physics-oscillations_Q235",
+      "difficulty": "Medium",
+      "topic": "SHM Energy",
+      "subtopic": "Total Mechanical Energy",
+      "question": {
+        "en": "A spring-block system with k = 800 N/m oscillates with amplitude 40 cm in a cryogenic calibration unit. Compute its total mechanical energy.",
+        "hi": "एक क्रायोजेनिक अंशांकन इकाई में k = 800 N/m वाली एक स्प्रिंग-गुटका प्रणाली 40 cm आयाम से दोलन करती है। इसकी कुल यांत्रिक ऊर्जा ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "128 J",
+          "hi": "128 J"
+        },
+        {
+          "en": "64 J",
+          "hi": "64 J"
+        },
+        {
+          "en": "68 J",
+          "hi": "68 J"
+        },
+        {
+          "en": "16 J",
+          "hi": "16 J"
+        }
+      ]
+    },
+    {
+      "id": "physics-oscillations_Q236",
+      "difficulty": "Pro Max",
+      "topic": "Two-Body Oscillations",
+      "subtopic": "Reduced Mass Frequency",
+      "question": {
+        "en": "Two identical blocks of mass 2 kg each are joined by a spring of constant 36 N/m in a cryogenic calibration unit on a smooth floor. Find the oscillation angular frequency.",
+        "hi": "एक क्रायोजेनिक अंशांकन इकाई में चिकनी सतह पर 2 kg द्रव्यमान के दो समान गुटके 36 N/m स्प्रिंग से जुड़े हैं। दोलन की कोणीय आवृत्ति ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "12 rad/s",
+          "hi": "12 rad/s"
+        },
+        {
+          "en": "9 rad/s",
+          "hi": "9 rad/s"
+        },
+        {
+          "en": "6 rad/s",
+          "hi": "6 rad/s"
+        },
+        {
+          "en": "4 rad/s",
+          "hi": "4 rad/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-oscillations_Q237",
+      "difficulty": "Pro Max",
+      "topic": "Potential Well SHM",
+      "subtopic": "Small Oscillation Frequency",
+      "question": {
+        "en": "A 4 kg particle moves in a cryogenic calibration unit in potential U(x) = 32.0x² − 23x J. Find the angular frequency of small oscillations about equilibrium.",
+        "hi": "एक क्रायोजेनिक अंशांकन इकाई में 4 kg का कण विभव U(x) = 32.0x² − 23x J में गति करता है। साम्यावस्था के परितः अल्प दोलनों की कोणीय आवृत्ति ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "8 rad/s",
+          "hi": "8 rad/s"
+        },
+        {
+          "en": "7 rad/s",
+          "hi": "7 rad/s"
+        },
+        {
+          "en": "3 rad/s",
+          "hi": "3 rad/s"
+        },
+        {
+          "en": "4 rad/s",
+          "hi": "4 rad/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-oscillations_Q238",
+      "difficulty": "Easy",
+      "topic": "SHM Equation",
+      "subtopic": "Angular Frequency",
+      "question": {
+        "en": "A particle for a multi-stage engineering prototype obeys a = −441x in SI units. Determine its angular frequency.",
+        "hi": "एक बहु-चरणीय अभियांत्रिकी प्रोटोटाइप के लिए एक कण SI मात्रकों में a = −441x का पालन करता है। इसकी कोणीय आवृत्ति ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "42 rad/s",
+          "hi": "42 rad/s"
+        },
+        {
+          "en": "21 rad/s",
+          "hi": "21 rad/s"
+        },
+        {
+          "en": "24 rad/s",
+          "hi": "24 rad/s"
+        },
+        {
+          "en": "20 rad/s",
+          "hi": "20 rad/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-oscillations_Q239",
+      "difficulty": "Easy",
+      "topic": "SHM Kinematics",
+      "subtopic": "Maximum Speed",
+      "question": {
+        "en": "An oscillator for a multi-stage engineering prototype has amplitude 14 cm and angular frequency 4 rad/s. Find its maximum speed.",
+        "hi": "एक बहु-चरणीय अभियांत्रिकी प्रोटोटाइप के लिए एक दोलक का आयाम 14 cm तथा कोणीय आवृत्ति 4 rad/s है। इसकी अधिकतम चाल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "60 cm/s",
+          "hi": "60 cm/s"
+        },
+        {
+          "en": "56 cm/s",
+          "hi": "56 cm/s"
+        },
+        {
+          "en": "112 cm/s",
+          "hi": "112 cm/s"
+        },
+        {
+          "en": "18 cm/s",
+          "hi": "18 cm/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-oscillations_Q240",
+      "difficulty": "Medium",
+      "topic": "Spring-Mass Oscillator",
+      "subtopic": "Natural Angular Frequency",
+      "question": {
+        "en": "A block of mass 6 kg is attached to a spring of stiffness 150 N/m for a multi-stage engineering prototype. What is its natural angular frequency?",
+        "hi": "एक बहु-चरणीय अभियांत्रिकी प्रोटोटाइप के लिए 6 kg द्रव्यमान का एक गुटका 150 N/m बल नियतांक की स्प्रिंग से जुड़ा है। इसकी प्राकृतिक कोणीय आवृत्ति क्या है?"
+      },
+      "options": [
+        {
+          "en": "10 rad/s",
+          "hi": "10 rad/s"
+        },
+        {
+          "en": "25 rad/s",
+          "hi": "25 rad/s"
+        },
+        {
+          "en": "5 rad/s",
+          "hi": "5 rad/s"
+        },
+        {
+          "en": "7 rad/s",
+          "hi": "7 rad/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-oscillations_Q241",
+      "difficulty": "Medium",
+      "topic": "Spring Combinations",
+      "subtopic": "Series Equivalent Stiffness",
+      "question": {
+        "en": "Two ideal springs of constants 400 N/m and 200 N/m are connected in series for a multi-stage engineering prototype. Compute the effective spring constant.",
+        "hi": "एक बहु-चरणीय अभियांत्रिकी प्रोटोटाइप के लिए 400 N/m और 200 N/m नियतांक की दो आदर्श स्प्रिंगें श्रेणीक्रम में जुड़ी हैं। तुल्य स्प्रिंग नियतांक ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "600 N/m",
+          "hi": "600 N/m"
+        },
+        {
+          "en": "250 N/m",
+          "hi": "250 N/m"
+        },
+        {
+          "en": "300 N/m",
+          "hi": "300 N/m"
+        },
+        {
+          "en": "400/3 N/m",
+          "hi": "400/3 N/m"
+        }
+      ]
+    },
+    {
+      "id": "physics-oscillations_Q242",
+      "difficulty": "Medium",
+      "topic": "SHM Kinematics",
+      "subtopic": "Speed at Given Displacement",
+      "question": {
+        "en": "Oscillating for a multi-stage engineering prototype with amplitude 125 m and ω = 3 rad/s, find the particle's speed at displacement x = 35 m.",
+        "hi": "एक बहु-चरणीय अभियांत्रिकी प्रोटोटाइप के लिए आयाम 125 m और ω = 3 rad/s से दोलन करते कण की x = 35 m विस्थापन पर चाल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "360 m/s",
+          "hi": "360 m/s"
+        },
+        {
+          "en": "375 m/s",
+          "hi": "375 m/s"
+        },
+        {
+          "en": "105 m/s",
+          "hi": "105 m/s"
+        },
+        {
+          "en": "363 m/s",
+          "hi": "363 m/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-oscillations_Q243",
+      "difficulty": "Hard",
+      "topic": "SHM Energy",
+      "subtopic": "KE to PE Ratio",
+      "question": {
+        "en": "At displacement x = A/3 for a multi-stage engineering prototype, what is the ratio of kinetic energy to potential energy (K/U) in SHM?",
+        "hi": "एक बहु-चरणीय अभियांत्रिकी प्रोटोटाइप के लिए सरल आवर्त गति में विस्थापन x = A/3 पर गतिज ऊर्जा और स्थितिज ऊर्जा का अनुपात (K/U) क्या है?"
+      },
+      "options": [
+        {
+          "en": "8",
+          "hi": "8"
+        },
+        {
+          "en": "9",
+          "hi": "9"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "10",
+          "hi": "10"
+        }
+      ]
+    },
+    {
+      "id": "physics-oscillations_Q244",
+      "difficulty": "Medium",
+      "topic": "SHM Phase",
+      "subtopic": "Time Between Positions",
+      "question": {
+        "en": "With time period 48 s for a multi-stage engineering prototype, how long does an SHM particle take to move from mean position x = 0 to x = A/2?",
+        "hi": "एक बहु-चरणीय अभियांत्रिकी प्रोटोटाइप के लिए 48 s आवर्तकाल वाली सरल आवर्त गति में कण को माध्य स्थिति x = 0 से x = A/2 तक जाने में कितना समय लगेगा?"
+      },
+      "options": [
+        {
+          "en": "8 s",
+          "hi": "8 s"
+        },
+        {
+          "en": "12 s",
+          "hi": "12 s"
+        },
+        {
+          "en": "4 s",
+          "hi": "4 s"
+        },
+        {
+          "en": "6 s",
+          "hi": "6 s"
+        }
+      ]
+    },
+    {
+      "id": "physics-oscillations_Q245",
+      "difficulty": "Easy",
+      "topic": "Simple Pendulum",
+      "subtopic": "Length Scaling",
+      "question": {
+        "en": "A simple pendulum has period 5 s for a multi-stage engineering prototype. If its effective length becomes 36 times longer, find the new period.",
+        "hi": "एक बहु-चरणीय अभियांत्रिकी प्रोटोटाइप के लिए एक सरल लोलक का आवर्तकाल 5 s है। यदि इसकी प्रभावी लंबाई 36 गुना कर दी जाए, तो नया आवर्तकाल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "180 s",
+          "hi": "180 s"
+        },
+        {
+          "en": "11 s",
+          "hi": "11 s"
+        },
+        {
+          "en": "30 s",
+          "hi": "30 s"
+        },
+        {
+          "en": "32 s",
+          "hi": "32 s"
+        }
+      ]
+    },
+    {
+      "id": "physics-oscillations_Q246",
+      "difficulty": "Hard",
+      "topic": "Superposition of SHMs",
+      "subtopic": "Orthogonal Phase Superposition",
+      "question": {
+        "en": "Two collinear SHMs of amplitudes 30 cm and 40 cm with phase difference π/2 superpose for a multi-stage engineering prototype. Calculate the resultant amplitude.",
+        "hi": "एक बहु-चरणीय अभियांत्रिकी प्रोटोटाइप के लिए 30 cm और 40 cm आयाम तथा π/2 कलांतर वाली दो समरेखीय सरल आवर्त गतियाँ अध्यारोपित होती हैं। परिणामी आयाम ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "70 cm",
+          "hi": "70 cm"
+        },
+        {
+          "en": "10 cm",
+          "hi": "10 cm"
+        },
+        {
+          "en": "53 cm",
+          "hi": "53 cm"
+        },
+        {
+          "en": "50 cm",
+          "hi": "50 cm"
+        }
+      ]
+    },
+    {
+      "id": "physics-oscillations_Q247",
+      "difficulty": "Medium",
+      "topic": "SHM Energy",
+      "subtopic": "Total Mechanical Energy",
+      "question": {
+        "en": "A spring-block system with k = 1000 N/m oscillates with amplitude 40 cm for a multi-stage engineering prototype. Compute its total mechanical energy.",
+        "hi": "एक बहु-चरणीय अभियांत्रिकी प्रोटोटाइप के लिए k = 1000 N/m वाली एक स्प्रिंग-गुटका प्रणाली 40 cm आयाम से दोलन करती है। इसकी कुल यांत्रिक ऊर्जा ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "160 J",
+          "hi": "160 J"
+        },
+        {
+          "en": "80 J",
+          "hi": "80 J"
+        },
+        {
+          "en": "85 J",
+          "hi": "85 J"
+        },
+        {
+          "en": "20 J",
+          "hi": "20 J"
+        }
+      ]
+    },
+    {
+      "id": "physics-oscillations_Q248",
+      "difficulty": "Pro Max",
+      "topic": "Two-Body Oscillations",
+      "subtopic": "Reduced Mass Frequency",
+      "question": {
+        "en": "Two identical blocks of mass 3 kg each are joined by a spring of constant 54 N/m for a multi-stage engineering prototype on a smooth floor. Find the oscillation angular frequency.",
+        "hi": "एक बहु-चरणीय अभियांत्रिकी प्रोटोटाइप के लिए चिकनी सतह पर 3 kg द्रव्यमान के दो समान गुटके 54 N/m स्प्रिंग से जुड़े हैं। दोलन की कोणीय आवृत्ति ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "12 rad/s",
+          "hi": "12 rad/s"
+        },
+        {
+          "en": "6 rad/s",
+          "hi": "6 rad/s"
+        },
+        {
+          "en": "9 rad/s",
+          "hi": "9 rad/s"
+        },
+        {
+          "en": "4 rad/s",
+          "hi": "4 rad/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-oscillations_Q249",
+      "difficulty": "Pro Max",
+      "topic": "Potential Well SHM",
+      "subtopic": "Small Oscillation Frequency",
+      "question": {
+        "en": "A 4 kg particle moves for a multi-stage engineering prototype in potential U(x) = 50.0x² − 24x J. Find the angular frequency of small oscillations about equilibrium.",
+        "hi": "एक बहु-चरणीय अभियांत्रिकी प्रोटोटाइप के लिए 4 kg का कण विभव U(x) = 50.0x² − 24x J में गति करता है। साम्यावस्था के परितः अल्प दोलनों की कोणीय आवृत्ति ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "10 rad/s",
+          "hi": "10 rad/s"
+        },
+        {
+          "en": "8 rad/s",
+          "hi": "8 rad/s"
+        },
+        {
+          "en": "5 rad/s",
+          "hi": "5 rad/s"
+        },
+        {
+          "en": "4 rad/s",
+          "hi": "4 rad/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-oscillations_Q250",
+      "difficulty": "Easy",
+      "topic": "SHM Equation",
+      "subtopic": "Angular Frequency",
+      "question": {
+        "en": "A particle within a shielded vacuum enclosure obeys a = −484x in SI units. Determine its angular frequency.",
+        "hi": "एक परिरक्षित निर्वात आवरण के भीतर एक कण SI मात्रकों में a = −484x का पालन करता है। इसकी कोणीय आवृत्ति ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "44 rad/s",
+          "hi": "44 rad/s"
+        },
+        {
+          "en": "25 rad/s",
+          "hi": "25 rad/s"
+        },
+        {
+          "en": "22 rad/s",
+          "hi": "22 rad/s"
+        },
+        {
+          "en": "21 rad/s",
+          "hi": "21 rad/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-oscillations_Q251",
+      "difficulty": "Easy",
+      "topic": "SHM Kinematics",
+      "subtopic": "Maximum Speed",
+      "question": {
+        "en": "An oscillator within a shielded vacuum enclosure has amplitude 16 cm and angular frequency 5 rad/s. Find its maximum speed.",
+        "hi": "एक परिरक्षित निर्वात आवरण के भीतर एक दोलक का आयाम 16 cm तथा कोणीय आवृत्ति 5 rad/s है। इसकी अधिकतम चाल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "85 cm/s",
+          "hi": "85 cm/s"
+        },
+        {
+          "en": "80 cm/s",
+          "hi": "80 cm/s"
+        },
+        {
+          "en": "160 cm/s",
+          "hi": "160 cm/s"
+        },
+        {
+          "en": "21 cm/s",
+          "hi": "21 cm/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-oscillations_Q252",
+      "difficulty": "Medium",
+      "topic": "Spring-Mass Oscillator",
+      "subtopic": "Natural Angular Frequency",
+      "question": {
+        "en": "A block of mass 2 kg is attached to a spring of stiffness 72 N/m within a shielded vacuum enclosure. What is its natural angular frequency?",
+        "hi": "एक परिरक्षित निर्वात आवरण के भीतर 2 kg द्रव्यमान का एक गुटका 72 N/m बल नियतांक की स्प्रिंग से जुड़ा है। इसकी प्राकृतिक कोणीय आवृत्ति क्या है?"
+      },
+      "options": [
+        {
+          "en": "12 rad/s",
+          "hi": "12 rad/s"
+        },
+        {
+          "en": "36 rad/s",
+          "hi": "36 rad/s"
+        },
+        {
+          "en": "6 rad/s",
+          "hi": "6 rad/s"
+        },
+        {
+          "en": "8 rad/s",
+          "hi": "8 rad/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-oscillations_Q253",
+      "difficulty": "Medium",
+      "topic": "Spring Combinations",
+      "subtopic": "Series Equivalent Stiffness",
+      "question": {
+        "en": "Two ideal springs of constants 100 N/m and 300 N/m are connected in series within a shielded vacuum enclosure. Compute the effective spring constant.",
+        "hi": "एक परिरक्षित निर्वात आवरण के भीतर 100 N/m और 300 N/m नियतांक की दो आदर्श स्प्रिंगें श्रेणीक्रम में जुड़ी हैं। तुल्य स्प्रिंग नियतांक ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "75 N/m",
+          "hi": "75 N/m"
+        },
+        {
+          "en": "400 N/m",
+          "hi": "400 N/m"
+        },
+        {
+          "en": "250 N/m",
+          "hi": "250 N/m"
+        },
+        {
+          "en": "200 N/m",
+          "hi": "200 N/m"
+        }
+      ]
+    },
+    {
+      "id": "physics-oscillations_Q254",
+      "difficulty": "Medium",
+      "topic": "SHM Kinematics",
+      "subtopic": "Speed at Given Displacement",
+      "question": {
+        "en": "Oscillating within a shielded vacuum enclosure with amplitude 30 m and ω = 4 rad/s, find the particle's speed at displacement x = 18 m.",
+        "hi": "एक परिरक्षित निर्वात आवरण के भीतर आयाम 30 m और ω = 4 rad/s से दोलन करते कण की x = 18 m विस्थापन पर चाल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "120 m/s",
+          "hi": "120 m/s"
+        },
+        {
+          "en": "72 m/s",
+          "hi": "72 m/s"
+        },
+        {
+          "en": "100 m/s",
+          "hi": "100 m/s"
+        },
+        {
+          "en": "96 m/s",
+          "hi": "96 m/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-oscillations_Q255",
+      "difficulty": "Hard",
+      "topic": "SHM Energy",
+      "subtopic": "KE to PE Ratio",
+      "question": {
+        "en": "At displacement x = A/4 within a shielded vacuum enclosure, what is the ratio of kinetic energy to potential energy (K/U) in SHM?",
+        "hi": "एक परिरक्षित निर्वात आवरण के भीतर सरल आवर्त गति में विस्थापन x = A/4 पर गतिज ऊर्जा और स्थितिज ऊर्जा का अनुपात (K/U) क्या है?"
+      },
+      "options": [
+        {
+          "en": "16",
+          "hi": "16"
+        },
+        {
+          "en": "15",
+          "hi": "15"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "17",
+          "hi": "17"
+        }
+      ]
+    },
+    {
+      "id": "physics-oscillations_Q256",
+      "difficulty": "Medium",
+      "topic": "SHM Phase",
+      "subtopic": "Time Between Positions",
+      "question": {
+        "en": "With time period 60 s within a shielded vacuum enclosure, how long does an SHM particle take to move from mean position x = 0 to x = A/2?",
+        "hi": "एक परिरक्षित निर्वात आवरण के भीतर 60 s आवर्तकाल वाली सरल आवर्त गति में कण को माध्य स्थिति x = 0 से x = A/2 तक जाने में कितना समय लगेगा?"
+      },
+      "options": [
+        {
+          "en": "10 s",
+          "hi": "10 s"
+        },
+        {
+          "en": "5 s",
+          "hi": "5 s"
+        },
+        {
+          "en": "15 s",
+          "hi": "15 s"
+        },
+        {
+          "en": "7 s",
+          "hi": "7 s"
+        }
+      ]
+    },
+    {
+      "id": "physics-oscillations_Q257",
+      "difficulty": "Easy",
+      "topic": "Simple Pendulum",
+      "subtopic": "Length Scaling",
+      "question": {
+        "en": "A simple pendulum has period 6 s within a shielded vacuum enclosure. If its effective length becomes 4 times longer, find the new period.",
+        "hi": "एक परिरक्षित निर्वात आवरण के भीतर एक सरल लोलक का आवर्तकाल 6 s है। यदि इसकी प्रभावी लंबाई 4 गुना कर दी जाए, तो नया आवर्तकाल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "24 s",
+          "hi": "24 s"
+        },
+        {
+          "en": "8 s",
+          "hi": "8 s"
+        },
+        {
+          "en": "14 s",
+          "hi": "14 s"
+        },
+        {
+          "en": "12 s",
+          "hi": "12 s"
+        }
+      ]
+    },
+    {
+      "id": "physics-oscillations_Q258",
+      "difficulty": "Hard",
+      "topic": "Superposition of SHMs",
+      "subtopic": "Orthogonal Phase Superposition",
+      "question": {
+        "en": "Two collinear SHMs of amplitudes 18 cm and 24 cm with phase difference π/2 superpose within a shielded vacuum enclosure. Calculate the resultant amplitude.",
+        "hi": "एक परिरक्षित निर्वात आवरण के भीतर 18 cm और 24 cm आयाम तथा π/2 कलांतर वाली दो समरेखीय सरल आवर्त गतियाँ अध्यारोपित होती हैं। परिणामी आयाम ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "42 cm",
+          "hi": "42 cm"
+        },
+        {
+          "en": "6 cm",
+          "hi": "6 cm"
+        },
+        {
+          "en": "33 cm",
+          "hi": "33 cm"
+        },
+        {
+          "en": "30 cm",
+          "hi": "30 cm"
+        }
+      ]
+    },
+    {
+      "id": "physics-oscillations_Q259",
+      "difficulty": "Medium",
+      "topic": "SHM Energy",
+      "subtopic": "Total Mechanical Energy",
+      "question": {
+        "en": "A spring-block system with k = 200 N/m oscillates with amplitude 50 cm within a shielded vacuum enclosure. Compute its total mechanical energy.",
+        "hi": "एक परिरक्षित निर्वात आवरण के भीतर k = 200 N/m वाली एक स्प्रिंग-गुटका प्रणाली 50 cm आयाम से दोलन करती है। इसकी कुल यांत्रिक ऊर्जा ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "50 J",
+          "hi": "50 J"
+        },
+        {
+          "en": "26 J",
+          "hi": "26 J"
+        },
+        {
+          "en": "5 J",
+          "hi": "5 J"
+        },
+        {
+          "en": "25 J",
+          "hi": "25 J"
+        }
+      ]
+    },
+    {
+      "id": "physics-oscillations_Q260",
+      "difficulty": "Pro Max",
+      "topic": "Two-Body Oscillations",
+      "subtopic": "Reduced Mass Frequency",
+      "question": {
+        "en": "Two identical blocks of mass 4 kg each are joined by a spring of constant 72 N/m within a shielded vacuum enclosure on a smooth floor. Find the oscillation angular frequency.",
+        "hi": "एक परिरक्षित निर्वात आवरण के भीतर चिकनी सतह पर 4 kg द्रव्यमान के दो समान गुटके 72 N/m स्प्रिंग से जुड़े हैं। दोलन की कोणीय आवृत्ति ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "6 rad/s",
+          "hi": "6 rad/s"
+        },
+        {
+          "en": "12 rad/s",
+          "hi": "12 rad/s"
+        },
+        {
+          "en": "9 rad/s",
+          "hi": "9 rad/s"
+        },
+        {
+          "en": "4 rad/s",
+          "hi": "4 rad/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-oscillations_Q261",
+      "difficulty": "Pro Max",
+      "topic": "Potential Well SHM",
+      "subtopic": "Small Oscillation Frequency",
+      "question": {
+        "en": "A 4 kg particle moves within a shielded vacuum enclosure in potential U(x) = 72.0x² − 25x J. Find the angular frequency of small oscillations about equilibrium.",
+        "hi": "एक परिरक्षित निर्वात आवरण के भीतर 4 kg का कण विभव U(x) = 72.0x² − 25x J में गति करता है। साम्यावस्था के परितः अल्प दोलनों की कोणीय आवृत्ति ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "12 rad/s",
+          "hi": "12 rad/s"
+        },
+        {
+          "en": "6 rad/s",
+          "hi": "6 rad/s"
+        },
+        {
+          "en": "9 rad/s",
+          "hi": "9 rad/s"
+        },
+        {
+          "en": "5 rad/s",
+          "hi": "5 rad/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-oscillations_Q262",
+      "difficulty": "Easy",
+      "topic": "SHM Equation",
+      "subtopic": "Angular Frequency",
+      "question": {
+        "en": "A particle during a harmonic stability check obeys a = −529x in SI units. Determine its angular frequency.",
+        "hi": "एक आवर्ती स्थिरता जाँच के दौरान एक कण SI मात्रकों में a = −529x का पालन करता है। इसकी कोणीय आवृत्ति ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "23 rad/s",
+          "hi": "23 rad/s"
+        },
+        {
+          "en": "46 rad/s",
+          "hi": "46 rad/s"
+        },
+        {
+          "en": "26 rad/s",
+          "hi": "26 rad/s"
+        },
+        {
+          "en": "22 rad/s",
+          "hi": "22 rad/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-oscillations_Q263",
+      "difficulty": "Easy",
+      "topic": "SHM Kinematics",
+      "subtopic": "Maximum Speed",
+      "question": {
+        "en": "An oscillator during a harmonic stability check has amplitude 4 cm and angular frequency 6 rad/s. Find its maximum speed.",
+        "hi": "एक आवर्ती स्थिरता जाँच के दौरान एक दोलक का आयाम 4 cm तथा कोणीय आवृत्ति 6 rad/s है। इसकी अधिकतम चाल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "30 cm/s",
+          "hi": "30 cm/s"
+        },
+        {
+          "en": "24 cm/s",
+          "hi": "24 cm/s"
+        },
+        {
+          "en": "48 cm/s",
+          "hi": "48 cm/s"
+        },
+        {
+          "en": "10 cm/s",
+          "hi": "10 cm/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-oscillations_Q264",
+      "difficulty": "Medium",
+      "topic": "Spring-Mass Oscillator",
+      "subtopic": "Natural Angular Frequency",
+      "question": {
+        "en": "A block of mass 3 kg is attached to a spring of stiffness 108 N/m during a harmonic stability check. What is its natural angular frequency?",
+        "hi": "एक आवर्ती स्थिरता जाँच के दौरान 3 kg द्रव्यमान का एक गुटका 108 N/m बल नियतांक की स्प्रिंग से जुड़ा है। इसकी प्राकृतिक कोणीय आवृत्ति क्या है?"
+      },
+      "options": [
+        {
+          "en": "6 rad/s",
+          "hi": "6 rad/s"
+        },
+        {
+          "en": "12 rad/s",
+          "hi": "12 rad/s"
+        },
+        {
+          "en": "36 rad/s",
+          "hi": "36 rad/s"
+        },
+        {
+          "en": "8 rad/s",
+          "hi": "8 rad/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-oscillations_Q265",
+      "difficulty": "Medium",
+      "topic": "Spring Combinations",
+      "subtopic": "Series Equivalent Stiffness",
+      "question": {
+        "en": "Two ideal springs of constants 200 N/m and 300 N/m are connected in series during a harmonic stability check. Compute the effective spring constant.",
+        "hi": "एक आवर्ती स्थिरता जाँच के दौरान 200 N/m और 300 N/m नियतांक की दो आदर्श स्प्रिंगें श्रेणीक्रम में जुड़ी हैं। तुल्य स्प्रिंग नियतांक ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "500 N/m",
+          "hi": "500 N/m"
+        },
+        {
+          "en": "150 N/m",
+          "hi": "150 N/m"
+        },
+        {
+          "en": "250 N/m",
+          "hi": "250 N/m"
+        },
+        {
+          "en": "120 N/m",
+          "hi": "120 N/m"
+        }
+      ]
+    },
+    {
+      "id": "physics-oscillations_Q266",
+      "difficulty": "Medium",
+      "topic": "SHM Kinematics",
+      "subtopic": "Speed at Given Displacement",
+      "question": {
+        "en": "Oscillating during a harmonic stability check with amplitude 78 m and ω = 2 rad/s, find the particle's speed at displacement x = 30 m.",
+        "hi": "एक आवर्ती स्थिरता जाँच के दौरान आयाम 78 m और ω = 2 rad/s से दोलन करते कण की x = 30 m विस्थापन पर चाल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "156 m/s",
+          "hi": "156 m/s"
+        },
+        {
+          "en": "60 m/s",
+          "hi": "60 m/s"
+        },
+        {
+          "en": "144 m/s",
+          "hi": "144 m/s"
+        },
+        {
+          "en": "146 m/s",
+          "hi": "146 m/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-oscillations_Q267",
+      "difficulty": "Hard",
+      "topic": "SHM Energy",
+      "subtopic": "KE to PE Ratio",
+      "question": {
+        "en": "At displacement x = A/5 during a harmonic stability check, what is the ratio of kinetic energy to potential energy (K/U) in SHM?",
+        "hi": "एक आवर्ती स्थिरता जाँच के दौरान सरल आवर्त गति में विस्थापन x = A/5 पर गतिज ऊर्जा और स्थितिज ऊर्जा का अनुपात (K/U) क्या है?"
+      },
+      "options": [
+        {
+          "en": "25",
+          "hi": "25"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "26",
+          "hi": "26"
+        },
+        {
+          "en": "24",
+          "hi": "24"
+        }
+      ]
+    },
+    {
+      "id": "physics-oscillations_Q268",
+      "difficulty": "Medium",
+      "topic": "SHM Phase",
+      "subtopic": "Time Between Positions",
+      "question": {
+        "en": "With time period 72 s during a harmonic stability check, how long does an SHM particle take to move from mean position x = 0 to x = A/2?",
+        "hi": "एक आवर्ती स्थिरता जाँच के दौरान 72 s आवर्तकाल वाली सरल आवर्त गति में कण को माध्य स्थिति x = 0 से x = A/2 तक जाने में कितना समय लगेगा?"
+      },
+      "options": [
+        {
+          "en": "12 s",
+          "hi": "12 s"
+        },
+        {
+          "en": "18 s",
+          "hi": "18 s"
+        },
+        {
+          "en": "6 s",
+          "hi": "6 s"
+        },
+        {
+          "en": "9 s",
+          "hi": "9 s"
+        }
+      ]
+    },
+    {
+      "id": "physics-oscillations_Q269",
+      "difficulty": "Easy",
+      "topic": "Simple Pendulum",
+      "subtopic": "Length Scaling",
+      "question": {
+        "en": "A simple pendulum has period 6 s during a harmonic stability check. If its effective length becomes 9 times longer, find the new period.",
+        "hi": "एक आवर्ती स्थिरता जाँच के दौरान एक सरल लोलक का आवर्तकाल 6 s है। यदि इसकी प्रभावी लंबाई 9 गुना कर दी जाए, तो नया आवर्तकाल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "54 s",
+          "hi": "54 s"
+        },
+        {
+          "en": "18 s",
+          "hi": "18 s"
+        },
+        {
+          "en": "9 s",
+          "hi": "9 s"
+        },
+        {
+          "en": "20 s",
+          "hi": "20 s"
+        }
+      ]
+    },
+    {
+      "id": "physics-oscillations_Q270",
+      "difficulty": "Hard",
+      "topic": "Superposition of SHMs",
+      "subtopic": "Orthogonal Phase Superposition",
+      "question": {
+        "en": "Two collinear SHMs of amplitudes 30 cm and 72 cm with phase difference π/2 superpose during a harmonic stability check. Calculate the resultant amplitude.",
+        "hi": "एक आवर्ती स्थिरता जाँच के दौरान 30 cm और 72 cm आयाम तथा π/2 कलांतर वाली दो समरेखीय सरल आवर्त गतियाँ अध्यारोपित होती हैं। परिणामी आयाम ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "102 cm",
+          "hi": "102 cm"
+        },
+        {
+          "en": "42 cm",
+          "hi": "42 cm"
+        },
+        {
+          "en": "81 cm",
+          "hi": "81 cm"
+        },
+        {
+          "en": "78 cm",
+          "hi": "78 cm"
+        }
+      ]
+    },
+    {
+      "id": "physics-oscillations_Q271",
+      "difficulty": "Medium",
+      "topic": "SHM Energy",
+      "subtopic": "Total Mechanical Energy",
+      "question": {
+        "en": "A spring-block system with k = 400 N/m oscillates with amplitude 50 cm during a harmonic stability check. Compute its total mechanical energy.",
+        "hi": "एक आवर्ती स्थिरता जाँच के दौरान k = 400 N/m वाली एक स्प्रिंग-गुटका प्रणाली 50 cm आयाम से दोलन करती है। इसकी कुल यांत्रिक ऊर्जा ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "50 J",
+          "hi": "50 J"
+        },
+        {
+          "en": "100 J",
+          "hi": "100 J"
+        },
+        {
+          "en": "52 J",
+          "hi": "52 J"
+        },
+        {
+          "en": "10 J",
+          "hi": "10 J"
+        }
+      ]
+    },
+    {
+      "id": "physics-oscillations_Q272",
+      "difficulty": "Pro Max",
+      "topic": "Two-Body Oscillations",
+      "subtopic": "Reduced Mass Frequency",
+      "question": {
+        "en": "Two identical blocks of mass 5 kg each are joined by a spring of constant 90 N/m during a harmonic stability check on a smooth floor. Find the oscillation angular frequency.",
+        "hi": "एक आवर्ती स्थिरता जाँच के दौरान चिकनी सतह पर 5 kg द्रव्यमान के दो समान गुटके 90 N/m स्प्रिंग से जुड़े हैं। दोलन की कोणीय आवृत्ति ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "12 rad/s",
+          "hi": "12 rad/s"
+        },
+        {
+          "en": "6 rad/s",
+          "hi": "6 rad/s"
+        },
+        {
+          "en": "9 rad/s",
+          "hi": "9 rad/s"
+        },
+        {
+          "en": "4 rad/s",
+          "hi": "4 rad/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-oscillations_Q273",
+      "difficulty": "Pro Max",
+      "topic": "Potential Well SHM",
+      "subtopic": "Small Oscillation Frequency",
+      "question": {
+        "en": "A 4 kg particle moves during a harmonic stability check in potential U(x) = 98.0x² − 26x J. Find the angular frequency of small oscillations about equilibrium.",
+        "hi": "एक आवर्ती स्थिरता जाँच के दौरान 4 kg का कण विभव U(x) = 98.0x² − 26x J में गति करता है। साम्यावस्था के परितः अल्प दोलनों की कोणीय आवृत्ति ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "14 rad/s",
+          "hi": "14 rad/s"
+        },
+        {
+          "en": "10 rad/s",
+          "hi": "10 rad/s"
+        },
+        {
+          "en": "6 rad/s",
+          "hi": "6 rad/s"
+        },
+        {
+          "en": "7 rad/s",
+          "hi": "7 rad/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-oscillations_Q274",
+      "difficulty": "Easy",
+      "topic": "SHM Equation",
+      "subtopic": "Angular Frequency",
+      "question": {
+        "en": "A particle in a quantitative verification exercise obeys a = −576x in SI units. Determine its angular frequency.",
+        "hi": "एक मात्रात्मक सत्यापन अभ्यास में एक कण SI मात्रकों में a = −576x का पालन करता है। इसकी कोणीय आवृत्ति ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "48 rad/s",
+          "hi": "48 rad/s"
+        },
+        {
+          "en": "27 rad/s",
+          "hi": "27 rad/s"
+        },
+        {
+          "en": "23 rad/s",
+          "hi": "23 rad/s"
+        },
+        {
+          "en": "24 rad/s",
+          "hi": "24 rad/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-oscillations_Q275",
+      "difficulty": "Easy",
+      "topic": "SHM Kinematics",
+      "subtopic": "Maximum Speed",
+      "question": {
+        "en": "An oscillator in a quantitative verification exercise has amplitude 6 cm and angular frequency 7 rad/s. Find its maximum speed.",
+        "hi": "एक मात्रात्मक सत्यापन अभ्यास में एक दोलक का आयाम 6 cm तथा कोणीय आवृत्ति 7 rad/s है। इसकी अधिकतम चाल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "42 cm/s",
+          "hi": "42 cm/s"
+        },
+        {
+          "en": "49 cm/s",
+          "hi": "49 cm/s"
+        },
+        {
+          "en": "84 cm/s",
+          "hi": "84 cm/s"
+        },
+        {
+          "en": "13 cm/s",
+          "hi": "13 cm/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-oscillations_Q276",
+      "difficulty": "Medium",
+      "topic": "Spring-Mass Oscillator",
+      "subtopic": "Natural Angular Frequency",
+      "question": {
+        "en": "A block of mass 4 kg is attached to a spring of stiffness 144 N/m in a quantitative verification exercise. What is its natural angular frequency?",
+        "hi": "एक मात्रात्मक सत्यापन अभ्यास में 4 kg द्रव्यमान का एक गुटका 144 N/m बल नियतांक की स्प्रिंग से जुड़ा है। इसकी प्राकृतिक कोणीय आवृत्ति क्या है?"
+      },
+      "options": [
+        {
+          "en": "6 rad/s",
+          "hi": "6 rad/s"
+        },
+        {
+          "en": "12 rad/s",
+          "hi": "12 rad/s"
+        },
+        {
+          "en": "36 rad/s",
+          "hi": "36 rad/s"
+        },
+        {
+          "en": "8 rad/s",
+          "hi": "8 rad/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-oscillations_Q277",
+      "difficulty": "Medium",
+      "topic": "Spring Combinations",
+      "subtopic": "Series Equivalent Stiffness",
+      "question": {
+        "en": "Two ideal springs of constants 300 N/m and 300 N/m are connected in series in a quantitative verification exercise. Compute the effective spring constant.",
+        "hi": "एक मात्रात्मक सत्यापन अभ्यास में 300 N/m और 300 N/m नियतांक की दो आदर्श स्प्रिंगें श्रेणीक्रम में जुड़ी हैं। तुल्य स्प्रिंग नियतांक ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "600 N/m",
+          "hi": "600 N/m"
+        },
+        {
+          "en": "50 N/m",
+          "hi": "50 N/m"
+        },
+        {
+          "en": "150 N/m",
+          "hi": "150 N/m"
+        },
+        {
+          "en": "300 N/m",
+          "hi": "300 N/m"
+        }
+      ]
+    },
+    {
+      "id": "physics-oscillations_Q278",
+      "difficulty": "Medium",
+      "topic": "SHM Kinematics",
+      "subtopic": "Speed at Given Displacement",
+      "question": {
+        "en": "Oscillating in a quantitative verification exercise with amplitude 102 m and ω = 3 rad/s, find the particle's speed at displacement x = 48 m.",
+        "hi": "एक मात्रात्मक सत्यापन अभ्यास में आयाम 102 m और ω = 3 rad/s से दोलन करते कण की x = 48 m विस्थापन पर चाल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "306 m/s",
+          "hi": "306 m/s"
+        },
+        {
+          "en": "144 m/s",
+          "hi": "144 m/s"
+        },
+        {
+          "en": "273 m/s",
+          "hi": "273 m/s"
+        },
+        {
+          "en": "270 m/s",
+          "hi": "270 m/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-oscillations_Q279",
+      "difficulty": "Hard",
+      "topic": "SHM Energy",
+      "subtopic": "KE to PE Ratio",
+      "question": {
+        "en": "At displacement x = A/6 in a quantitative verification exercise, what is the ratio of kinetic energy to potential energy (K/U) in SHM?",
+        "hi": "एक मात्रात्मक सत्यापन अभ्यास में सरल आवर्त गति में विस्थापन x = A/6 पर गतिज ऊर्जा और स्थितिज ऊर्जा का अनुपात (K/U) क्या है?"
+      },
+      "options": [
+        {
+          "en": "36",
+          "hi": "36"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "37",
+          "hi": "37"
+        },
+        {
+          "en": "35",
+          "hi": "35"
+        }
+      ]
+    },
+    {
+      "id": "physics-oscillations_Q280",
+      "difficulty": "Medium",
+      "topic": "SHM Phase",
+      "subtopic": "Time Between Positions",
+      "question": {
+        "en": "With time period 84 s in a quantitative verification exercise, how long does an SHM particle take to move from mean position x = 0 to x = A/2?",
+        "hi": "एक मात्रात्मक सत्यापन अभ्यास में 84 s आवर्तकाल वाली सरल आवर्त गति में कण को माध्य स्थिति x = 0 से x = A/2 तक जाने में कितना समय लगेगा?"
+      },
+      "options": [
+        {
+          "en": "7 s",
+          "hi": "7 s"
+        },
+        {
+          "en": "14 s",
+          "hi": "14 s"
+        },
+        {
+          "en": "21 s",
+          "hi": "21 s"
+        },
+        {
+          "en": "10 s",
+          "hi": "10 s"
+        }
+      ]
+    },
+    {
+      "id": "physics-oscillations_Q281",
+      "difficulty": "Easy",
+      "topic": "Simple Pendulum",
+      "subtopic": "Length Scaling",
+      "question": {
+        "en": "A simple pendulum has period 6 s in a quantitative verification exercise. If its effective length becomes 16 times longer, find the new period.",
+        "hi": "एक मात्रात्मक सत्यापन अभ्यास में एक सरल लोलक का आवर्तकाल 6 s है। यदि इसकी प्रभावी लंबाई 16 गुना कर दी जाए, तो नया आवर्तकाल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "96 s",
+          "hi": "96 s"
+        },
+        {
+          "en": "24 s",
+          "hi": "24 s"
+        },
+        {
+          "en": "10 s",
+          "hi": "10 s"
+        },
+        {
+          "en": "26 s",
+          "hi": "26 s"
+        }
+      ]
+    },
+    {
+      "id": "physics-oscillations_Q282",
+      "difficulty": "Hard",
+      "topic": "Superposition of SHMs",
+      "subtopic": "Orthogonal Phase Superposition",
+      "question": {
+        "en": "Two collinear SHMs of amplitudes 48 cm and 90 cm with phase difference π/2 superpose in a quantitative verification exercise. Calculate the resultant amplitude.",
+        "hi": "एक मात्रात्मक सत्यापन अभ्यास में 48 cm और 90 cm आयाम तथा π/2 कलांतर वाली दो समरेखीय सरल आवर्त गतियाँ अध्यारोपित होती हैं। परिणामी आयाम ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "138 cm",
+          "hi": "138 cm"
+        },
+        {
+          "en": "102 cm",
+          "hi": "102 cm"
+        },
+        {
+          "en": "42 cm",
+          "hi": "42 cm"
+        },
+        {
+          "en": "105 cm",
+          "hi": "105 cm"
+        }
+      ]
+    },
+    {
+      "id": "physics-oscillations_Q283",
+      "difficulty": "Medium",
+      "topic": "SHM Energy",
+      "subtopic": "Total Mechanical Energy",
+      "question": {
+        "en": "A spring-block system with k = 600 N/m oscillates with amplitude 50 cm in a quantitative verification exercise. Compute its total mechanical energy.",
+        "hi": "एक मात्रात्मक सत्यापन अभ्यास में k = 600 N/m वाली एक स्प्रिंग-गुटका प्रणाली 50 cm आयाम से दोलन करती है। इसकी कुल यांत्रिक ऊर्जा ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "75 J",
+          "hi": "75 J"
+        },
+        {
+          "en": "150 J",
+          "hi": "150 J"
+        },
+        {
+          "en": "78 J",
+          "hi": "78 J"
+        },
+        {
+          "en": "15 J",
+          "hi": "15 J"
+        }
+      ]
+    },
+    {
+      "id": "physics-oscillations_Q284",
+      "difficulty": "Pro Max",
+      "topic": "Two-Body Oscillations",
+      "subtopic": "Reduced Mass Frequency",
+      "question": {
+        "en": "Two identical blocks of mass 6 kg each are joined by a spring of constant 108 N/m in a quantitative verification exercise on a smooth floor. Find the oscillation angular frequency.",
+        "hi": "एक मात्रात्मक सत्यापन अभ्यास में चिकनी सतह पर 6 kg द्रव्यमान के दो समान गुटके 108 N/m स्प्रिंग से जुड़े हैं। दोलन की कोणीय आवृत्ति ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "12 rad/s",
+          "hi": "12 rad/s"
+        },
+        {
+          "en": "9 rad/s",
+          "hi": "9 rad/s"
+        },
+        {
+          "en": "6 rad/s",
+          "hi": "6 rad/s"
+        },
+        {
+          "en": "4 rad/s",
+          "hi": "4 rad/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-oscillations_Q285",
+      "difficulty": "Pro Max",
+      "topic": "Potential Well SHM",
+      "subtopic": "Small Oscillation Frequency",
+      "question": {
+        "en": "A 4 kg particle moves in a quantitative verification exercise in potential U(x) = 128.0x² − 27x J. Find the angular frequency of small oscillations about equilibrium.",
+        "hi": "एक मात्रात्मक सत्यापन अभ्यास में 4 kg का कण विभव U(x) = 128.0x² − 27x J में गति करता है। साम्यावस्था के परितः अल्प दोलनों की कोणीय आवृत्ति ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "16 rad/s",
+          "hi": "16 rad/s"
+        },
+        {
+          "en": "11 rad/s",
+          "hi": "11 rad/s"
+        },
+        {
+          "en": "8 rad/s",
+          "hi": "8 rad/s"
+        },
+        {
+          "en": "7 rad/s",
+          "hi": "7 rad/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-oscillations_Q286",
+      "difficulty": "Easy",
+      "topic": "SHM Equation",
+      "subtopic": "Angular Frequency",
+      "question": {
+        "en": "A particle for a symmetric boundary arrangement obeys a = −625x in SI units. Determine its angular frequency.",
+        "hi": "एक सममित सीमा व्यवस्था के लिए एक कण SI मात्रकों में a = −625x का पालन करता है। इसकी कोणीय आवृत्ति ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "50 rad/s",
+          "hi": "50 rad/s"
+        },
+        {
+          "en": "25 rad/s",
+          "hi": "25 rad/s"
+        },
+        {
+          "en": "28 rad/s",
+          "hi": "28 rad/s"
+        },
+        {
+          "en": "24 rad/s",
+          "hi": "24 rad/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-oscillations_Q287",
+      "difficulty": "Easy",
+      "topic": "SHM Kinematics",
+      "subtopic": "Maximum Speed",
+      "question": {
+        "en": "An oscillator for a symmetric boundary arrangement has amplitude 8 cm and angular frequency 8 rad/s. Find its maximum speed.",
+        "hi": "एक सममित सीमा व्यवस्था के लिए एक दोलक का आयाम 8 cm तथा कोणीय आवृत्ति 8 rad/s है। इसकी अधिकतम चाल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "64 cm/s",
+          "hi": "64 cm/s"
+        },
+        {
+          "en": "72 cm/s",
+          "hi": "72 cm/s"
+        },
+        {
+          "en": "128 cm/s",
+          "hi": "128 cm/s"
+        },
+        {
+          "en": "16 cm/s",
+          "hi": "16 cm/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-oscillations_Q288",
+      "difficulty": "Medium",
+      "topic": "Spring-Mass Oscillator",
+      "subtopic": "Natural Angular Frequency",
+      "question": {
+        "en": "A block of mass 5 kg is attached to a spring of stiffness 180 N/m for a symmetric boundary arrangement. What is its natural angular frequency?",
+        "hi": "एक सममित सीमा व्यवस्था के लिए 5 kg द्रव्यमान का एक गुटका 180 N/m बल नियतांक की स्प्रिंग से जुड़ा है। इसकी प्राकृतिक कोणीय आवृत्ति क्या है?"
+      },
+      "options": [
+        {
+          "en": "6 rad/s",
+          "hi": "6 rad/s"
+        },
+        {
+          "en": "12 rad/s",
+          "hi": "12 rad/s"
+        },
+        {
+          "en": "36 rad/s",
+          "hi": "36 rad/s"
+        },
+        {
+          "en": "8 rad/s",
+          "hi": "8 rad/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-oscillations_Q289",
+      "difficulty": "Medium",
+      "topic": "Spring Combinations",
+      "subtopic": "Series Equivalent Stiffness",
+      "question": {
+        "en": "Two ideal springs of constants 400 N/m and 300 N/m are connected in series for a symmetric boundary arrangement. Compute the effective spring constant.",
+        "hi": "एक सममित सीमा व्यवस्था के लिए 400 N/m और 300 N/m नियतांक की दो आदर्श स्प्रिंगें श्रेणीक्रम में जुड़ी हैं। तुल्य स्प्रिंग नियतांक ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "700 N/m",
+          "hi": "700 N/m"
+        },
+        {
+          "en": "1200/7 N/m",
+          "hi": "1200/7 N/m"
+        },
+        {
+          "en": "150 N/m",
+          "hi": "150 N/m"
+        },
+        {
+          "en": "350 N/m",
+          "hi": "350 N/m"
+        }
+      ]
+    },
+    {
+      "id": "physics-oscillations_Q290",
+      "difficulty": "Medium",
+      "topic": "SHM Kinematics",
+      "subtopic": "Speed at Given Displacement",
+      "question": {
+        "en": "Oscillating for a symmetric boundary arrangement with amplitude 150 m and ω = 4 rad/s, find the particle's speed at displacement x = 42 m.",
+        "hi": "एक सममित सीमा व्यवस्था के लिए आयाम 150 m और ω = 4 rad/s से दोलन करते कण की x = 42 m विस्थापन पर चाल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "600 m/s",
+          "hi": "600 m/s"
+        },
+        {
+          "en": "576 m/s",
+          "hi": "576 m/s"
+        },
+        {
+          "en": "168 m/s",
+          "hi": "168 m/s"
+        },
+        {
+          "en": "580 m/s",
+          "hi": "580 m/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-oscillations_Q291",
+      "difficulty": "Hard",
+      "topic": "SHM Energy",
+      "subtopic": "KE to PE Ratio",
+      "question": {
+        "en": "At displacement x = A/7 for a symmetric boundary arrangement, what is the ratio of kinetic energy to potential energy (K/U) in SHM?",
+        "hi": "एक सममित सीमा व्यवस्था के लिए सरल आवर्त गति में विस्थापन x = A/7 पर गतिज ऊर्जा और स्थितिज ऊर्जा का अनुपात (K/U) क्या है?"
+      },
+      "options": [
+        {
+          "en": "49",
+          "hi": "49"
+        },
+        {
+          "en": "7",
+          "hi": "7"
+        },
+        {
+          "en": "50",
+          "hi": "50"
+        },
+        {
+          "en": "48",
+          "hi": "48"
+        }
+      ]
+    },
+    {
+      "id": "physics-oscillations_Q292",
+      "difficulty": "Medium",
+      "topic": "SHM Phase",
+      "subtopic": "Time Between Positions",
+      "question": {
+        "en": "With time period 96 s for a symmetric boundary arrangement, how long does an SHM particle take to move from mean position x = 0 to x = A/2?",
+        "hi": "एक सममित सीमा व्यवस्था के लिए 96 s आवर्तकाल वाली सरल आवर्त गति में कण को माध्य स्थिति x = 0 से x = A/2 तक जाने में कितना समय लगेगा?"
+      },
+      "options": [
+        {
+          "en": "16 s",
+          "hi": "16 s"
+        },
+        {
+          "en": "24 s",
+          "hi": "24 s"
+        },
+        {
+          "en": "12 s",
+          "hi": "12 s"
+        },
+        {
+          "en": "8 s",
+          "hi": "8 s"
+        }
+      ]
+    },
+    {
+      "id": "physics-oscillations_Q293",
+      "difficulty": "Easy",
+      "topic": "Simple Pendulum",
+      "subtopic": "Length Scaling",
+      "question": {
+        "en": "A simple pendulum has period 6 s for a symmetric boundary arrangement. If its effective length becomes 25 times longer, find the new period.",
+        "hi": "एक सममित सीमा व्यवस्था के लिए एक सरल लोलक का आवर्तकाल 6 s है। यदि इसकी प्रभावी लंबाई 25 गुना कर दी जाए, तो नया आवर्तकाल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "30 s",
+          "hi": "30 s"
+        },
+        {
+          "en": "150 s",
+          "hi": "150 s"
+        },
+        {
+          "en": "11 s",
+          "hi": "11 s"
+        },
+        {
+          "en": "32 s",
+          "hi": "32 s"
+        }
+      ]
+    },
+    {
+      "id": "physics-oscillations_Q294",
+      "difficulty": "Hard",
+      "topic": "Superposition of SHMs",
+      "subtopic": "Orthogonal Phase Superposition",
+      "question": {
+        "en": "Two collinear SHMs of amplitudes 36 cm and 48 cm with phase difference π/2 superpose for a symmetric boundary arrangement. Calculate the resultant amplitude.",
+        "hi": "एक सममित सीमा व्यवस्था के लिए 36 cm और 48 cm आयाम तथा π/2 कलांतर वाली दो समरेखीय सरल आवर्त गतियाँ अध्यारोपित होती हैं। परिणामी आयाम ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "84 cm",
+          "hi": "84 cm"
+        },
+        {
+          "en": "60 cm",
+          "hi": "60 cm"
+        },
+        {
+          "en": "12 cm",
+          "hi": "12 cm"
+        },
+        {
+          "en": "63 cm",
+          "hi": "63 cm"
+        }
+      ]
+    },
+    {
+      "id": "physics-oscillations_Q295",
+      "difficulty": "Medium",
+      "topic": "SHM Energy",
+      "subtopic": "Total Mechanical Energy",
+      "question": {
+        "en": "A spring-block system with k = 800 N/m oscillates with amplitude 50 cm for a symmetric boundary arrangement. Compute its total mechanical energy.",
+        "hi": "एक सममित सीमा व्यवस्था के लिए k = 800 N/m वाली एक स्प्रिंग-गुटका प्रणाली 50 cm आयाम से दोलन करती है। इसकी कुल यांत्रिक ऊर्जा ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "200 J",
+          "hi": "200 J"
+        },
+        {
+          "en": "104 J",
+          "hi": "104 J"
+        },
+        {
+          "en": "100 J",
+          "hi": "100 J"
+        },
+        {
+          "en": "20 J",
+          "hi": "20 J"
+        }
+      ]
+    },
+    {
+      "id": "physics-oscillations_Q296",
+      "difficulty": "Pro Max",
+      "topic": "Two-Body Oscillations",
+      "subtopic": "Reduced Mass Frequency",
+      "question": {
+        "en": "Two identical blocks of mass 7 kg each are joined by a spring of constant 126 N/m for a symmetric boundary arrangement on a smooth floor. Find the oscillation angular frequency.",
+        "hi": "एक सममित सीमा व्यवस्था के लिए चिकनी सतह पर 7 kg द्रव्यमान के दो समान गुटके 126 N/m स्प्रिंग से जुड़े हैं। दोलन की कोणीय आवृत्ति ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "12 rad/s",
+          "hi": "12 rad/s"
+        },
+        {
+          "en": "6 rad/s",
+          "hi": "6 rad/s"
+        },
+        {
+          "en": "9 rad/s",
+          "hi": "9 rad/s"
+        },
+        {
+          "en": "4 rad/s",
+          "hi": "4 rad/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-oscillations_Q297",
+      "difficulty": "Pro Max",
+      "topic": "Potential Well SHM",
+      "subtopic": "Small Oscillation Frequency",
+      "question": {
+        "en": "A 4 kg particle moves for a symmetric boundary arrangement in potential U(x) = 162.0x² − 28x J. Find the angular frequency of small oscillations about equilibrium.",
+        "hi": "एक सममित सीमा व्यवस्था के लिए 4 kg का कण विभव U(x) = 162.0x² − 28x J में गति करता है। साम्यावस्था के परितः अल्प दोलनों की कोणीय आवृत्ति ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "18 rad/s",
+          "hi": "18 rad/s"
+        },
+        {
+          "en": "12 rad/s",
+          "hi": "12 rad/s"
+        },
+        {
+          "en": "8 rad/s",
+          "hi": "8 rad/s"
+        },
+        {
+          "en": "9 rad/s",
+          "hi": "9 rad/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-oscillations_Q298",
+      "difficulty": "Easy",
+      "topic": "SHM Kinematics",
+      "subtopic": "Maximum Acceleration",
+      "question": {
+        "en": "Executing SHM in a precision laboratory experiment with amplitude 2 m and ω = 4 rad/s, what is the peak acceleration magnitude?",
+        "hi": "एक सटीक प्रयोगशाला प्रयोग में 2 m आयाम और ω = 4 rad/s से सरल आवर्त गति करते कण का अधिकतम त्वरण परिमाण क्या है?"
+      },
+      "options": [
+        {
+          "en": "8 m/s²",
+          "hi": "8 m/s²"
+        },
+        {
+          "en": "32 m/s²",
+          "hi": "32 m/s²"
+        },
+        {
+          "en": "36 m/s²",
+          "hi": "36 m/s²"
+        },
+        {
+          "en": "64 m/s²",
+          "hi": "64 m/s²"
+        }
+      ]
+    },
+    {
+      "id": "physics-oscillations_Q299",
+      "difficulty": "Easy",
+      "topic": "Spring Combinations",
+      "subtopic": "Parallel Equivalent Stiffness",
+      "question": {
+        "en": "Connected in parallel in a precision laboratory experiment, two springs have stiffnesses 150 N/m and 250 N/m. Determine the net stiffness.",
+        "hi": "एक सटीक प्रयोगशाला प्रयोग में समानांतर क्रम में जुड़ी दो स्प्रिंगों के नियतांक 150 N/m और 250 N/m हैं। कुल बल नियतांक ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "100 N/m",
+          "hi": "100 N/m"
+        },
+        {
+          "en": "450 N/m",
+          "hi": "450 N/m"
+        },
+        {
+          "en": "800 N/m",
+          "hi": "800 N/m"
+        },
+        {
+          "en": "400 N/m",
+          "hi": "400 N/m"
+        }
+      ]
+    },
+    {
+      "id": "physics-oscillations_Q300",
+      "difficulty": "Hard",
+      "topic": "Simple Pendulum",
+      "subtopic": "Small Perturbation Error",
+      "question": {
+        "en": "Due to thermal expansion in a precision laboratory experiment, a pendulum's length rises by 2%. Estimate the percentage increase in its period.",
+        "hi": "एक सटीक प्रयोगशाला प्रयोग में तापीय प्रसार के कारण एक लोलक की लंबाई 2% बढ़ जाती है। इसके आवर्तकाल में प्रतिशत वृद्धि का अनुमान लगाइए।"
+      },
+      "options": [
+        {
+          "en": "2%",
+          "hi": "2%"
+        },
+        {
+          "en": "4%",
+          "hi": "4%"
+        },
+        {
+          "en": "1%",
+          "hi": "1%"
+        },
+        {
+          "en": "3%",
+          "hi": "3%"
+        }
+      ]
+    }
+  ],
+  "answerKeys": {
+    "physics-oscillations_Q001": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "v_max = ωA = 10 × 4 = 40 cm/s.",
+        "hi": "अधिकतम चाल v_max = ωA = 40 cm/s।"
+      },
+      "steps": {
+        "en": [
+          "Use v_max = ωA.",
+          "v_max = 40 cm/s."
+        ],
+        "hi": [
+          "v_max = ωA का उपयोग करें।",
+          "v_max = 40 cm/s।"
+        ]
+      }
+    },
+    "physics-oscillations_Q002": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "In parallel, k_eff = k₁ + k₂ = 100 + 200 = 300 N/m.",
+        "hi": "में समांतर, k_eff = k₁ + k₂ = 100 + 200 = 300 N/m."
+      },
+      "steps": {
+        "en": [
+          "Apply in parallel spring combination formula.",
+          "In parallel, k_eff = k₁ + k₂ = 100 + 200 = 300 N/m."
+        ],
+        "hi": [
+          "समानांतर क्रम में संयोजन सूत्र लागू करें।",
+          "In parallel, k_eff = k₁ + k₂ = 100 + 200 = 300 N/m."
+        ]
+      }
+    },
+    "physics-oscillations_Q003": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "In SHM, a = −ω²x, so acceleration is always opposite in direction to displacement, corresponding to a phase difference of π rad.",
+        "hi": "सरल आवर्त गति में a = −ω²x होता है, अतः त्वरण सदैव विस्थापन के विपरीत दिशा में (π rad कलांतर) होता है।"
+      },
+      "steps": {
+        "en": [
+          "In SHM, a = −ω²x, so acceleration is always opposite in direction to displacement, corresponding to a phase difference of π rad."
+        ],
+        "hi": [
+          "सरल आवर्त गति में a = −ω²x होता है, अतः त्वरण सदैव विस्थापन के विपरीत दिशा में (π rad कलांतर) होता है।"
+        ]
+      }
+    },
+    "physics-oscillations_Q004": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Time period T = 2π√(L/g) is independent of the mass of the pendulum bob.",
+        "hi": "आवर्तकाल T = 2π√(L/g) गोलक के द्रव्यमान पर निर्भर नहीं करता है।"
+      },
+      "steps": {
+        "en": [
+          "Time period T = 2π√(L/g) is independent of the mass of the pendulum bob."
+        ],
+        "hi": [
+          "आवर्तकाल T = 2π√(L/g) गोलक के द्रव्यमान पर निर्भर नहीं करता है।"
+        ]
+      }
+    },
+    "physics-oscillations_Q005": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Kinetic energy K = ½mω²A²cos²(ωt) = ¼mω²A²(1 + cos 2ωt), which oscillates at twice the SHM frequency (2f).",
+        "hi": "गतिज ऊर्जा K ∝ cos²(ωt) = ½(1 + cos 2ωt), अतः यह 2f आवृत्ति से दोलन करती है।"
+      },
+      "steps": {
+        "en": [
+          "Kinetic energy K = ½mω²A²cos²(ωt) = ¼mω²A²(1 + cos 2ωt), which oscillates at twice the SHM frequency (2f)."
+        ],
+        "hi": [
+          "गतिज ऊर्जा K ∝ cos²(ωt) = ½(1 + cos 2ωt), अतः यह 2f आवृत्ति से दोलन करती है।"
+        ]
+      }
+    },
+    "physics-oscillations_Q006": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Spring-mass time period T = 2π√(m/k) depends only on mass m and spring constant k, not on effective gravity.",
+        "hi": "स्प्रिंग-द्रव्यमान निकाय का आवर्तकाल T = 2π√(m/k) प्रभावी गुरुत्व पर निर्भर नहीं करता।"
+      },
+      "steps": {
+        "en": [
+          "Spring-mass time period T = 2π√(m/k) depends only on mass m and spring constant k, not on effective gravity."
+        ],
+        "hi": [
+          "स्प्रिंग-द्रव्यमान निकाय का आवर्तकाल T = 2π√(m/k) प्रभावी गुरुत्व पर निर्भर नहीं करता।"
+        ]
+      }
+    },
+    "physics-oscillations_Q007": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Energy E ∝ A², so if E(t) = E₀e^(−t/τ), then A(t) = A₀e^(−t/(2τ)), giving amplitude time constant 2τ.",
+        "hi": "ऊर्जा E ∝ A² होने से E ∝ e^(−t/τ) के लिए आयाम A ∝ e^(−t/(2τ)) (समय नियतांक 2τ) होता है।"
+      },
+      "steps": {
+        "en": [
+          "Energy E ∝ A², so if E(t) = E₀e^(−t/τ), then A(t) = A₀e^(−t/(2τ)), giving amplitude time constant 2τ."
+        ],
+        "hi": [
+          "ऊर्जा E ∝ A² होने से E ∝ e^(−t/τ) के लिए आयाम A ∝ e^(−t/(2τ)) (समय नियतांक 2τ) होता है।"
+        ]
+      }
+    },
+    "physics-oscillations_Q008": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Lower damping increases quality factor Q = ω₀/(2γ), producing a sharper and higher resonance amplitude peak.",
+        "hi": "कम अवमंदन से गुणता कारक Q बढ़ता है, जिससे अनुनाद शिखर अधिक ऊँचा और तीक्ष्ण हो जाता है।"
+      },
+      "steps": {
+        "en": [
+          "Lower damping increases quality factor Q = ω₀/(2γ), producing a sharper and higher resonance amplitude peak."
+        ],
+        "hi": [
+          "कम अवमंदन से गुणता कारक Q बढ़ता है, जिससे अनुनाद शिखर अधिक ऊँचा और तीक्ष्ण हो जाता है।"
+        ]
+      }
+    },
+    "physics-oscillations_Q009": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "For a physical pendulum, T is minimum when d equals the radius of gyration k = L/√12 = L/(2√3).",
+        "hi": "भौतिक लोलक का आवर्तकाल न्यूनतम तब होता है जब d = घूर्णन त्रिज्या k = L/√12 = L/(2√3) हो।"
+      },
+      "steps": {
+        "en": [
+          "For a physical pendulum, T is minimum when d equals the radius of gyration k = L/√12 = L/(2√3)."
+        ],
+        "hi": [
+          "भौतिक लोलक का आवर्तकाल न्यूनतम तब होता है जब d = घूर्णन त्रिज्या k = L/√12 = L/(2√3) हो।"
+        ]
+      }
+    },
+    "physics-oscillations_Q010": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Displacing the meniscus by x creates a level difference 2x, giving restoring force −2ρAgx = ρAL·a, so ω = √(2g/L).",
+        "hi": "द्रव को x विस्थापित करने पर 2x ऊँचाई का अंतर बनता है, जिससे a = −(2g/L)x और ω = √(2g/L) मिलता है।"
+      },
+      "steps": {
+        "en": [
+          "Displacing the meniscus by x creates a level difference 2x, giving restoring force −2ρAgx = ρAL·a, so ω = √(2g/L)."
+        ],
+        "hi": [
+          "द्रव को x विस्थापित करने पर 2x ऊँचाई का अंतर बनता है, जिससे a = −(2g/L)x और ω = √(2g/L) मिलता है।"
+        ]
+      }
+    },
+    "physics-oscillations_Q011": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Comparing a = −4x with standard SHM a = −ω²x gives ω² = 4, hence ω = 2 rad/s.",
+        "hi": "a = −ω²x से तुलना करने पर ω² = 4, अतः ω = 2 rad/s।"
+      },
+      "steps": {
+        "en": [
+          "Comparing a = −4x with standard SHM a = −ω²x gives ω² = 4, hence ω = 2 rad/s."
+        ],
+        "hi": [
+          "a = −ω²x से तुलना करने पर ω² = 4, अतः ω = 2 rad/s।"
+        ]
+      }
+    },
+    "physics-oscillations_Q012": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Maximum speed in SHM is v_max = ωA = 3 × 4 = 12 cm/s.",
+        "hi": "अधिकतम चाल v_max = ωA = 3 × 4 = 12 cm/s।"
+      },
+      "steps": {
+        "en": [
+          "Maximum speed in SHM is v_max = ωA = 3 × 4 = 12 cm/s."
+        ],
+        "hi": [
+          "अधिकतम चाल v_max = ωA = 3 × 4 = 12 cm/s।"
+        ]
+      }
+    },
+    "physics-oscillations_Q013": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Natural angular frequency is ω = √(k/m) = √(8/2) = √4 = 2 rad/s.",
+        "hi": "प्राकृतिक कोणीय आवृत्ति ω = √(k/m) = √(8/2) = 2 rad/s।"
+      },
+      "steps": {
+        "en": [
+          "Natural angular frequency is ω = √(k/m) = √(8/2) = √4 = 2 rad/s."
+        ],
+        "hi": [
+          "प्राकृतिक कोणीय आवृत्ति ω = √(k/m) = √(8/2) = 2 rad/s।"
+        ]
+      }
+    },
+    "physics-oscillations_Q014": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "For springs in series, 1/k_eq = 1/100 + 1/200, yielding k_eq = (100×200)/(300) = 200/3 N/m.",
+        "hi": "श्रेणीक्रम में 1/k_eq = 1/100 + 1/200 से k_eq = 200/3 N/m प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "For springs in series, 1/k_eq = 1/100 + 1/200, yielding k_eq = (100×200)/(300) = 200/3 N/m."
+        ],
+        "hi": [
+          "श्रेणीक्रम में 1/k_eq = 1/100 + 1/200 से k_eq = 200/3 N/m प्राप्त होता है।"
+        ]
+      }
+    },
+    "physics-oscillations_Q015": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Using v = ω√(A² − x²) = 2√(5² − 3²) = 2 × 4 = 8 m/s.",
+        "hi": "v = ω√(A² − x²) = 2 × 4 = 8 m/s।"
+      },
+      "steps": {
+        "en": [
+          "Using v = ω√(A² − x²) = 2√(5² − 3²) = 2 × 4 = 8 m/s."
+        ],
+        "hi": [
+          "v = ω√(A² − x²) = 2 × 4 = 8 m/s।"
+        ]
+      }
+    },
+    "physics-oscillations_Q016": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Since U = ½k(A/2)² = E/4 and K = E − U = (3/4)E, the ratio K/U = 3.",
+        "hi": "U = E/4 तथा K = E − U होने से अनुपात K/U = 4 − 1 = 3।"
+      },
+      "steps": {
+        "en": [
+          "Since U = ½k(A/2)² = E/4 and K = E − U = (3/4)E, the ratio K/U = 3."
+        ],
+        "hi": [
+          "U = E/4 तथा K = E − U होने से अनुपात K/U = 4 − 1 = 3।"
+        ]
+      }
+    },
+    "physics-oscillations_Q017": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "From x = A sin(ωt) = A/2, ωt = π/6, so t = T/12 = 12/12 = 1 s.",
+        "hi": "x = A sin(ωt) = A/2 से ωt = π/6, अतः t = T/12 = 1 s।"
+      },
+      "steps": {
+        "en": [
+          "From x = A sin(ωt) = A/2, ωt = π/6, so t = T/12 = 12/12 = 1 s."
+        ],
+        "hi": [
+          "x = A sin(ωt) = A/2 से ωt = π/6, अतः t = T/12 = 1 s।"
+        ]
+      }
+    },
+    "physics-oscillations_Q018": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Since T ∝ √L, multiplying L by 4 multiplies T by √(4) = 2, giving 4 s.",
+        "hi": "T ∝ √L होने से लंबाई 4 गुना करने पर आवर्तकाल 2 × 2 = 4 s हो जाता है।"
+      },
+      "steps": {
+        "en": [
+          "Since T ∝ √L, multiplying L by 4 multiplies T by √(4) = 2, giving 4 s."
+        ],
+        "hi": [
+          "T ∝ √L होने से लंबाई 4 गुना करने पर आवर्तकाल 2 × 2 = 4 s हो जाता है।"
+        ]
+      }
+    },
+    "physics-oscillations_Q019": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "For Δφ = π/2, A_res = √(A₁² + A₂²) = √(3² + 4²) = 5 cm.",
+        "hi": "Δφ = π/2 के लिए परिणामी आयाम A = √(3² + 4²) = 5 cm।"
+      },
+      "steps": {
+        "en": [
+          "For Δφ = π/2, A_res = √(A₁² + A₂²) = √(3² + 4²) = 5 cm."
+        ],
+        "hi": [
+          "Δφ = π/2 के लिए परिणामी आयाम A = √(3² + 4²) = 5 cm।"
+        ]
+      }
+    },
+    "physics-oscillations_Q020": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "With A = 0.10 m, total energy E = ½kA² = 0.5 × 200 × (0.10)² = 1 J.",
+        "hi": "A = 0.10 m रखने पर कुल ऊर्जा E = ½kA² = 1 J प्राप्त होती है।"
+      },
+      "steps": {
+        "en": [
+          "With A = 0.10 m, total energy E = ½kA² = 0.5 × 200 × (0.10)² = 1 J."
+        ],
+        "hi": [
+          "A = 0.10 m रखने पर कुल ऊर्जा E = ½kA² = 1 J प्राप्त होती है।"
+        ]
+      }
+    },
+    "physics-oscillations_Q021": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Reduced mass μ = m/2 = 2/2 kg, so ω = √(k/μ) = √(2×9/2) = 3 rad/s.",
+        "hi": "समानित द्रव्यमान μ = m/2 होने से ω = √(2k/m) = √(2×9/2) = 3 rad/s।"
+      },
+      "steps": {
+        "en": [
+          "Reduced mass μ = m/2 = 2/2 kg, so ω = √(k/μ) = √(2×9/2) = 3 rad/s."
+        ],
+        "hi": [
+          "समानित द्रव्यमान μ = m/2 होने से ω = √(2k/m) = √(2×9/2) = 3 rad/s।"
+        ]
+      }
+    },
+    "physics-oscillations_Q022": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Effective spring constant k_eff = d²U/dx² = 8 N/m, giving ω = √(k_eff/m) = √(8/2) = 2 rad/s.",
+        "hi": "प्रभावी बल नियतांक k_eff = d²U/dx² = 8 N/m, अतः ω = √(8/2) = 2 rad/s।"
+      },
+      "steps": {
+        "en": [
+          "Effective spring constant k_eff = d²U/dx² = 8 N/m, giving ω = √(k_eff/m) = √(8/2) = 2 rad/s."
+        ],
+        "hi": [
+          "प्रभावी बल नियतांक k_eff = d²U/dx² = 8 N/m, अतः ω = √(8/2) = 2 rad/s।"
+        ]
+      }
+    },
+    "physics-oscillations_Q023": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Comparing a = −9x with standard SHM a = −ω²x gives ω² = 9, hence ω = 3 rad/s.",
+        "hi": "a = −ω²x से तुलना करने पर ω² = 9, अतः ω = 3 rad/s।"
+      },
+      "steps": {
+        "en": [
+          "Comparing a = −9x with standard SHM a = −ω²x gives ω² = 9, hence ω = 3 rad/s."
+        ],
+        "hi": [
+          "a = −ω²x से तुलना करने पर ω² = 9, अतः ω = 3 rad/s।"
+        ]
+      }
+    },
+    "physics-oscillations_Q024": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Maximum speed in SHM is v_max = ωA = 4 × 6 = 24 cm/s.",
+        "hi": "अधिकतम चाल v_max = ωA = 4 × 6 = 24 cm/s।"
+      },
+      "steps": {
+        "en": [
+          "Maximum speed in SHM is v_max = ωA = 4 × 6 = 24 cm/s."
+        ],
+        "hi": [
+          "अधिकतम चाल v_max = ωA = 4 × 6 = 24 cm/s।"
+        ]
+      }
+    },
+    "physics-oscillations_Q025": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Natural angular frequency is ω = √(k/m) = √(12/3) = √4 = 2 rad/s.",
+        "hi": "प्राकृतिक कोणीय आवृत्ति ω = √(k/m) = √(12/3) = 2 rad/s।"
+      },
+      "steps": {
+        "en": [
+          "Natural angular frequency is ω = √(k/m) = √(12/3) = √4 = 2 rad/s."
+        ],
+        "hi": [
+          "प्राकृतिक कोणीय आवृत्ति ω = √(k/m) = √(12/3) = 2 rad/s।"
+        ]
+      }
+    },
+    "physics-oscillations_Q026": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "For springs in series, 1/k_eq = 1/200 + 1/200, yielding k_eq = (200×200)/(400) = 100 N/m.",
+        "hi": "श्रेणीक्रम में 1/k_eq = 1/200 + 1/200 से k_eq = 100 N/m प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "For springs in series, 1/k_eq = 1/200 + 1/200, yielding k_eq = (200×200)/(400) = 100 N/m."
+        ],
+        "hi": [
+          "श्रेणीक्रम में 1/k_eq = 1/200 + 1/200 से k_eq = 100 N/m प्राप्त होता है।"
+        ]
+      }
+    },
+    "physics-oscillations_Q027": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Using v = ω√(A² − x²) = 3√(13² − 5²) = 3 × 12 = 36 m/s.",
+        "hi": "v = ω√(A² − x²) = 3 × 12 = 36 m/s।"
+      },
+      "steps": {
+        "en": [
+          "Using v = ω√(A² − x²) = 3√(13² − 5²) = 3 × 12 = 36 m/s."
+        ],
+        "hi": [
+          "v = ω√(A² − x²) = 3 × 12 = 36 m/s।"
+        ]
+      }
+    },
+    "physics-oscillations_Q028": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Since U = ½k(A/3)² = E/9 and K = E − U = (8/9)E, the ratio K/U = 8.",
+        "hi": "U = E/9 तथा K = E − U होने से अनुपात K/U = 9 − 1 = 8।"
+      },
+      "steps": {
+        "en": [
+          "Since U = ½k(A/3)² = E/9 and K = E − U = (8/9)E, the ratio K/U = 8."
+        ],
+        "hi": [
+          "U = E/9 तथा K = E − U होने से अनुपात K/U = 9 − 1 = 8।"
+        ]
+      }
+    },
+    "physics-oscillations_Q029": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "From x = A sin(ωt) = A/2, ωt = π/6, so t = T/12 = 24/12 = 2 s.",
+        "hi": "x = A sin(ωt) = A/2 से ωt = π/6, अतः t = T/12 = 2 s।"
+      },
+      "steps": {
+        "en": [
+          "From x = A sin(ωt) = A/2, ωt = π/6, so t = T/12 = 24/12 = 2 s."
+        ],
+        "hi": [
+          "x = A sin(ωt) = A/2 से ωt = π/6, अतः t = T/12 = 2 s।"
+        ]
+      }
+    },
+    "physics-oscillations_Q030": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Since T ∝ √L, multiplying L by 9 multiplies T by √(9) = 3, giving 6 s.",
+        "hi": "T ∝ √L होने से लंबाई 9 गुना करने पर आवर्तकाल 3 × 2 = 6 s हो जाता है।"
+      },
+      "steps": {
+        "en": [
+          "Since T ∝ √L, multiplying L by 9 multiplies T by √(9) = 3, giving 6 s."
+        ],
+        "hi": [
+          "T ∝ √L होने से लंबाई 9 गुना करने पर आवर्तकाल 3 × 2 = 6 s हो जाता है।"
+        ]
+      }
+    },
+    "physics-oscillations_Q031": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "For Δφ = π/2, A_res = √(A₁² + A₂²) = √(5² + 12²) = 13 cm.",
+        "hi": "Δφ = π/2 के लिए परिणामी आयाम A = √(5² + 12²) = 13 cm।"
+      },
+      "steps": {
+        "en": [
+          "For Δφ = π/2, A_res = √(A₁² + A₂²) = √(5² + 12²) = 13 cm."
+        ],
+        "hi": [
+          "Δφ = π/2 के लिए परिणामी आयाम A = √(5² + 12²) = 13 cm।"
+        ]
+      }
+    },
+    "physics-oscillations_Q032": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "With A = 0.10 m, total energy E = ½kA² = 0.5 × 400 × (0.10)² = 2 J.",
+        "hi": "A = 0.10 m रखने पर कुल ऊर्जा E = ½kA² = 2 J प्राप्त होती है।"
+      },
+      "steps": {
+        "en": [
+          "With A = 0.10 m, total energy E = ½kA² = 0.5 × 400 × (0.10)² = 2 J."
+        ],
+        "hi": [
+          "A = 0.10 m रखने पर कुल ऊर्जा E = ½kA² = 2 J प्राप्त होती है।"
+        ]
+      }
+    },
+    "physics-oscillations_Q033": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Effective spring constant k_eff = d²U/dx² = 18 N/m, giving ω = √(k_eff/m) = √(18/2) = 3 rad/s.",
+        "hi": "प्रभावी बल नियतांक k_eff = d²U/dx² = 18 N/m, अतः ω = √(18/2) = 3 rad/s।"
+      },
+      "steps": {
+        "en": [
+          "Effective spring constant k_eff = d²U/dx² = 18 N/m, giving ω = √(k_eff/m) = √(18/2) = 3 rad/s."
+        ],
+        "hi": [
+          "प्रभावी बल नियतांक k_eff = d²U/dx² = 18 N/m, अतः ω = √(18/2) = 3 rad/s।"
+        ]
+      }
+    },
+    "physics-oscillations_Q034": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Comparing a = −16x with standard SHM a = −ω²x gives ω² = 16, hence ω = 4 rad/s.",
+        "hi": "a = −ω²x से तुलना करने पर ω² = 16, अतः ω = 4 rad/s।"
+      },
+      "steps": {
+        "en": [
+          "Comparing a = −16x with standard SHM a = −ω²x gives ω² = 16, hence ω = 4 rad/s."
+        ],
+        "hi": [
+          "a = −ω²x से तुलना करने पर ω² = 16, अतः ω = 4 rad/s।"
+        ]
+      }
+    },
+    "physics-oscillations_Q035": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Maximum speed in SHM is v_max = ωA = 5 × 8 = 40 cm/s.",
+        "hi": "अधिकतम चाल v_max = ωA = 5 × 8 = 40 cm/s।"
+      },
+      "steps": {
+        "en": [
+          "Maximum speed in SHM is v_max = ωA = 5 × 8 = 40 cm/s."
+        ],
+        "hi": [
+          "अधिकतम चाल v_max = ωA = 5 × 8 = 40 cm/s।"
+        ]
+      }
+    },
+    "physics-oscillations_Q036": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Natural angular frequency is ω = √(k/m) = √(16/4) = √4 = 2 rad/s.",
+        "hi": "प्राकृतिक कोणीय आवृत्ति ω = √(k/m) = √(16/4) = 2 rad/s।"
+      },
+      "steps": {
+        "en": [
+          "Natural angular frequency is ω = √(k/m) = √(16/4) = √4 = 2 rad/s."
+        ],
+        "hi": [
+          "प्राकृतिक कोणीय आवृत्ति ω = √(k/m) = √(16/4) = 2 rad/s।"
+        ]
+      }
+    },
+    "physics-oscillations_Q037": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "For springs in series, 1/k_eq = 1/300 + 1/200, yielding k_eq = (300×200)/(500) = 120 N/m.",
+        "hi": "श्रेणीक्रम में 1/k_eq = 1/300 + 1/200 से k_eq = 120 N/m प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "For springs in series, 1/k_eq = 1/300 + 1/200, yielding k_eq = (300×200)/(500) = 120 N/m."
+        ],
+        "hi": [
+          "श्रेणीक्रम में 1/k_eq = 1/300 + 1/200 से k_eq = 120 N/m प्राप्त होता है।"
+        ]
+      }
+    },
+    "physics-oscillations_Q038": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Using v = ω√(A² − x²) = 4√(17² − 8²) = 4 × 15 = 60 m/s.",
+        "hi": "v = ω√(A² − x²) = 4 × 15 = 60 m/s।"
+      },
+      "steps": {
+        "en": [
+          "Using v = ω√(A² − x²) = 4√(17² − 8²) = 4 × 15 = 60 m/s."
+        ],
+        "hi": [
+          "v = ω√(A² − x²) = 4 × 15 = 60 m/s।"
+        ]
+      }
+    },
+    "physics-oscillations_Q039": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Since U = ½k(A/4)² = E/16 and K = E − U = (15/16)E, the ratio K/U = 15.",
+        "hi": "U = E/16 तथा K = E − U होने से अनुपात K/U = 16 − 1 = 15।"
+      },
+      "steps": {
+        "en": [
+          "Since U = ½k(A/4)² = E/16 and K = E − U = (15/16)E, the ratio K/U = 15."
+        ],
+        "hi": [
+          "U = E/16 तथा K = E − U होने से अनुपात K/U = 16 − 1 = 15।"
+        ]
+      }
+    },
+    "physics-oscillations_Q040": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "From x = A sin(ωt) = A/2, ωt = π/6, so t = T/12 = 36/12 = 3 s.",
+        "hi": "x = A sin(ωt) = A/2 से ωt = π/6, अतः t = T/12 = 3 s।"
+      },
+      "steps": {
+        "en": [
+          "From x = A sin(ωt) = A/2, ωt = π/6, so t = T/12 = 36/12 = 3 s."
+        ],
+        "hi": [
+          "x = A sin(ωt) = A/2 से ωt = π/6, अतः t = T/12 = 3 s।"
+        ]
+      }
+    },
+    "physics-oscillations_Q041": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Since T ∝ √L, multiplying L by 16 multiplies T by √(16) = 4, giving 8 s.",
+        "hi": "T ∝ √L होने से लंबाई 16 गुना करने पर आवर्तकाल 4 × 2 = 8 s हो जाता है।"
+      },
+      "steps": {
+        "en": [
+          "Since T ∝ √L, multiplying L by 16 multiplies T by √(16) = 4, giving 8 s."
+        ],
+        "hi": [
+          "T ∝ √L होने से लंबाई 16 गुना करने पर आवर्तकाल 4 × 2 = 8 s हो जाता है।"
+        ]
+      }
+    },
+    "physics-oscillations_Q042": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "For Δφ = π/2, A_res = √(A₁² + A₂²) = √(8² + 15²) = 17 cm.",
+        "hi": "Δφ = π/2 के लिए परिणामी आयाम A = √(8² + 15²) = 17 cm।"
+      },
+      "steps": {
+        "en": [
+          "For Δφ = π/2, A_res = √(A₁² + A₂²) = √(8² + 15²) = 17 cm."
+        ],
+        "hi": [
+          "Δφ = π/2 के लिए परिणामी आयाम A = √(8² + 15²) = 17 cm।"
+        ]
+      }
+    },
+    "physics-oscillations_Q043": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "With A = 0.10 m, total energy E = ½kA² = 0.5 × 600 × (0.10)² = 3 J.",
+        "hi": "A = 0.10 m रखने पर कुल ऊर्जा E = ½kA² = 3 J प्राप्त होती है।"
+      },
+      "steps": {
+        "en": [
+          "With A = 0.10 m, total energy E = ½kA² = 0.5 × 600 × (0.10)² = 3 J."
+        ],
+        "hi": [
+          "A = 0.10 m रखने पर कुल ऊर्जा E = ½kA² = 3 J प्राप्त होती है।"
+        ]
+      }
+    },
+    "physics-oscillations_Q044": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Reduced mass μ = m/2 = 4/2 kg, so ω = √(k/μ) = √(2×18/4) = 3 rad/s.",
+        "hi": "समानित द्रव्यमान μ = m/2 होने से ω = √(2k/m) = √(2×18/4) = 3 rad/s।"
+      },
+      "steps": {
+        "en": [
+          "Reduced mass μ = m/2 = 4/2 kg, so ω = √(k/μ) = √(2×18/4) = 3 rad/s."
+        ],
+        "hi": [
+          "समानित द्रव्यमान μ = m/2 होने से ω = √(2k/m) = √(2×18/4) = 3 rad/s।"
+        ]
+      }
+    },
+    "physics-oscillations_Q045": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Effective spring constant k_eff = d²U/dx² = 32 N/m, giving ω = √(k_eff/m) = √(32/2) = 4 rad/s.",
+        "hi": "प्रभावी बल नियतांक k_eff = d²U/dx² = 32 N/m, अतः ω = √(32/2) = 4 rad/s।"
+      },
+      "steps": {
+        "en": [
+          "Effective spring constant k_eff = d²U/dx² = 32 N/m, giving ω = √(k_eff/m) = √(32/2) = 4 rad/s."
+        ],
+        "hi": [
+          "प्रभावी बल नियतांक k_eff = d²U/dx² = 32 N/m, अतः ω = √(32/2) = 4 rad/s।"
+        ]
+      }
+    },
+    "physics-oscillations_Q046": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Comparing a = −25x with standard SHM a = −ω²x gives ω² = 25, hence ω = 5 rad/s.",
+        "hi": "a = −ω²x से तुलना करने पर ω² = 25, अतः ω = 5 rad/s।"
+      },
+      "steps": {
+        "en": [
+          "Comparing a = −25x with standard SHM a = −ω²x gives ω² = 25, hence ω = 5 rad/s."
+        ],
+        "hi": [
+          "a = −ω²x से तुलना करने पर ω² = 25, अतः ω = 5 rad/s।"
+        ]
+      }
+    },
+    "physics-oscillations_Q047": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Maximum speed in SHM is v_max = ωA = 6 × 10 = 60 cm/s.",
+        "hi": "अधिकतम चाल v_max = ωA = 6 × 10 = 60 cm/s।"
+      },
+      "steps": {
+        "en": [
+          "Maximum speed in SHM is v_max = ωA = 6 × 10 = 60 cm/s."
+        ],
+        "hi": [
+          "अधिकतम चाल v_max = ωA = 6 × 10 = 60 cm/s।"
+        ]
+      }
+    },
+    "physics-oscillations_Q048": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Natural angular frequency is ω = √(k/m) = √(20/5) = √4 = 2 rad/s.",
+        "hi": "प्राकृतिक कोणीय आवृत्ति ω = √(k/m) = √(20/5) = 2 rad/s।"
+      },
+      "steps": {
+        "en": [
+          "Natural angular frequency is ω = √(k/m) = √(20/5) = √4 = 2 rad/s."
+        ],
+        "hi": [
+          "प्राकृतिक कोणीय आवृत्ति ω = √(k/m) = √(20/5) = 2 rad/s।"
+        ]
+      }
+    },
+    "physics-oscillations_Q049": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "For springs in series, 1/k_eq = 1/400 + 1/200, yielding k_eq = (400×200)/(600) = 400/3 N/m.",
+        "hi": "श्रेणीक्रम में 1/k_eq = 1/400 + 1/200 से k_eq = 400/3 N/m प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "For springs in series, 1/k_eq = 1/400 + 1/200, yielding k_eq = (400×200)/(600) = 400/3 N/m."
+        ],
+        "hi": [
+          "श्रेणीक्रम में 1/k_eq = 1/400 + 1/200 से k_eq = 400/3 N/m प्राप्त होता है।"
+        ]
+      }
+    },
+    "physics-oscillations_Q050": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Using v = ω√(A² − x²) = 2√(25² − 7²) = 2 × 24 = 48 m/s.",
+        "hi": "v = ω√(A² − x²) = 2 × 24 = 48 m/s।"
+      },
+      "steps": {
+        "en": [
+          "Using v = ω√(A² − x²) = 2√(25² − 7²) = 2 × 24 = 48 m/s."
+        ],
+        "hi": [
+          "v = ω√(A² − x²) = 2 × 24 = 48 m/s।"
+        ]
+      }
+    },
+    "physics-oscillations_Q051": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Since U = ½k(A/5)² = E/25 and K = E − U = (24/25)E, the ratio K/U = 24.",
+        "hi": "U = E/25 तथा K = E − U होने से अनुपात K/U = 25 − 1 = 24।"
+      },
+      "steps": {
+        "en": [
+          "Since U = ½k(A/5)² = E/25 and K = E − U = (24/25)E, the ratio K/U = 24."
+        ],
+        "hi": [
+          "U = E/25 तथा K = E − U होने से अनुपात K/U = 25 − 1 = 24।"
+        ]
+      }
+    },
+    "physics-oscillations_Q052": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "From x = A sin(ωt) = A/2, ωt = π/6, so t = T/12 = 48/12 = 4 s.",
+        "hi": "x = A sin(ωt) = A/2 से ωt = π/6, अतः t = T/12 = 4 s।"
+      },
+      "steps": {
+        "en": [
+          "From x = A sin(ωt) = A/2, ωt = π/6, so t = T/12 = 48/12 = 4 s."
+        ],
+        "hi": [
+          "x = A sin(ωt) = A/2 से ωt = π/6, अतः t = T/12 = 4 s।"
+        ]
+      }
+    },
+    "physics-oscillations_Q053": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Since T ∝ √L, multiplying L by 25 multiplies T by √(25) = 5, giving 10 s.",
+        "hi": "T ∝ √L होने से लंबाई 25 गुना करने पर आवर्तकाल 5 × 2 = 10 s हो जाता है।"
+      },
+      "steps": {
+        "en": [
+          "Since T ∝ √L, multiplying L by 25 multiplies T by √(25) = 5, giving 10 s."
+        ],
+        "hi": [
+          "T ∝ √L होने से लंबाई 25 गुना करने पर आवर्तकाल 5 × 2 = 10 s हो जाता है।"
+        ]
+      }
+    },
+    "physics-oscillations_Q054": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "For Δφ = π/2, A_res = √(A₁² + A₂²) = √(6² + 8²) = 10 cm.",
+        "hi": "Δφ = π/2 के लिए परिणामी आयाम A = √(6² + 8²) = 10 cm।"
+      },
+      "steps": {
+        "en": [
+          "For Δφ = π/2, A_res = √(A₁² + A₂²) = √(6² + 8²) = 10 cm."
+        ],
+        "hi": [
+          "Δφ = π/2 के लिए परिणामी आयाम A = √(6² + 8²) = 10 cm।"
+        ]
+      }
+    },
+    "physics-oscillations_Q055": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "With A = 0.10 m, total energy E = ½kA² = 0.5 × 800 × (0.10)² = 4 J.",
+        "hi": "A = 0.10 m रखने पर कुल ऊर्जा E = ½kA² = 4 J प्राप्त होती है।"
+      },
+      "steps": {
+        "en": [
+          "With A = 0.10 m, total energy E = ½kA² = 0.5 × 800 × (0.10)² = 4 J."
+        ],
+        "hi": [
+          "A = 0.10 m रखने पर कुल ऊर्जा E = ½kA² = 4 J प्राप्त होती है।"
+        ]
+      }
+    },
+    "physics-oscillations_Q056": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Effective spring constant k_eff = d²U/dx² = 50 N/m, giving ω = √(k_eff/m) = √(50/2) = 5 rad/s.",
+        "hi": "प्रभावी बल नियतांक k_eff = d²U/dx² = 50 N/m, अतः ω = √(50/2) = 5 rad/s।"
+      },
+      "steps": {
+        "en": [
+          "Effective spring constant k_eff = d²U/dx² = 50 N/m, giving ω = √(k_eff/m) = √(50/2) = 5 rad/s."
+        ],
+        "hi": [
+          "प्रभावी बल नियतांक k_eff = d²U/dx² = 50 N/m, अतः ω = √(50/2) = 5 rad/s।"
+        ]
+      }
+    },
+    "physics-oscillations_Q057": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Comparing a = −36x with standard SHM a = −ω²x gives ω² = 36, hence ω = 6 rad/s.",
+        "hi": "a = −ω²x से तुलना करने पर ω² = 36, अतः ω = 6 rad/s।"
+      },
+      "steps": {
+        "en": [
+          "Comparing a = −36x with standard SHM a = −ω²x gives ω² = 36, hence ω = 6 rad/s."
+        ],
+        "hi": [
+          "a = −ω²x से तुलना करने पर ω² = 36, अतः ω = 6 rad/s।"
+        ]
+      }
+    },
+    "physics-oscillations_Q058": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Maximum speed in SHM is v_max = ωA = 7 × 12 = 84 cm/s.",
+        "hi": "अधिकतम चाल v_max = ωA = 7 × 12 = 84 cm/s।"
+      },
+      "steps": {
+        "en": [
+          "Maximum speed in SHM is v_max = ωA = 7 × 12 = 84 cm/s."
+        ],
+        "hi": [
+          "अधिकतम चाल v_max = ωA = 7 × 12 = 84 cm/s।"
+        ]
+      }
+    },
+    "physics-oscillations_Q059": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Natural angular frequency is ω = √(k/m) = √(24/6) = √4 = 2 rad/s.",
+        "hi": "प्राकृतिक कोणीय आवृत्ति ω = √(k/m) = √(24/6) = 2 rad/s।"
+      },
+      "steps": {
+        "en": [
+          "Natural angular frequency is ω = √(k/m) = √(24/6) = √4 = 2 rad/s."
+        ],
+        "hi": [
+          "प्राकृतिक कोणीय आवृत्ति ω = √(k/m) = √(24/6) = 2 rad/s।"
+        ]
+      }
+    },
+    "physics-oscillations_Q060": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "For springs in series, 1/k_eq = 1/100 + 1/300, yielding k_eq = (100×300)/(400) = 75 N/m.",
+        "hi": "श्रेणीक्रम में 1/k_eq = 1/100 + 1/300 से k_eq = 75 N/m प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "For springs in series, 1/k_eq = 1/100 + 1/300, yielding k_eq = (100×300)/(400) = 75 N/m."
+        ],
+        "hi": [
+          "श्रेणीक्रम में 1/k_eq = 1/100 + 1/300 से k_eq = 75 N/m प्राप्त होता है।"
+        ]
+      }
+    },
+    "physics-oscillations_Q061": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Using v = ω√(A² − x²) = 3√(10² − 6²) = 3 × 8 = 24 m/s.",
+        "hi": "v = ω√(A² − x²) = 3 × 8 = 24 m/s।"
+      },
+      "steps": {
+        "en": [
+          "Using v = ω√(A² − x²) = 3√(10² − 6²) = 3 × 8 = 24 m/s."
+        ],
+        "hi": [
+          "v = ω√(A² − x²) = 3 × 8 = 24 m/s।"
+        ]
+      }
+    },
+    "physics-oscillations_Q062": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Since U = ½k(A/6)² = E/36 and K = E − U = (35/36)E, the ratio K/U = 35.",
+        "hi": "U = E/36 तथा K = E − U होने से अनुपात K/U = 36 − 1 = 35।"
+      },
+      "steps": {
+        "en": [
+          "Since U = ½k(A/6)² = E/36 and K = E − U = (35/36)E, the ratio K/U = 35."
+        ],
+        "hi": [
+          "U = E/36 तथा K = E − U होने से अनुपात K/U = 36 − 1 = 35।"
+        ]
+      }
+    },
+    "physics-oscillations_Q063": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "From x = A sin(ωt) = A/2, ωt = π/6, so t = T/12 = 60/12 = 5 s.",
+        "hi": "x = A sin(ωt) = A/2 से ωt = π/6, अतः t = T/12 = 5 s।"
+      },
+      "steps": {
+        "en": [
+          "From x = A sin(ωt) = A/2, ωt = π/6, so t = T/12 = 60/12 = 5 s."
+        ],
+        "hi": [
+          "x = A sin(ωt) = A/2 से ωt = π/6, अतः t = T/12 = 5 s।"
+        ]
+      }
+    },
+    "physics-oscillations_Q064": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Since T ∝ √L, multiplying L by 36 multiplies T by √(36) = 6, giving 12 s.",
+        "hi": "T ∝ √L होने से लंबाई 36 गुना करने पर आवर्तकाल 6 × 2 = 12 s हो जाता है।"
+      },
+      "steps": {
+        "en": [
+          "Since T ∝ √L, multiplying L by 36 multiplies T by √(36) = 6, giving 12 s."
+        ],
+        "hi": [
+          "T ∝ √L होने से लंबाई 36 गुना करने पर आवर्तकाल 6 × 2 = 12 s हो जाता है।"
+        ]
+      }
+    },
+    "physics-oscillations_Q065": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "For Δφ = π/2, A_res = √(A₁² + A₂²) = √(6² + 8²) = 10 cm.",
+        "hi": "Δφ = π/2 के लिए परिणामी आयाम A = √(6² + 8²) = 10 cm।"
+      },
+      "steps": {
+        "en": [
+          "For Δφ = π/2, A_res = √(A₁² + A₂²) = √(6² + 8²) = 10 cm."
+        ],
+        "hi": [
+          "Δφ = π/2 के लिए परिणामी आयाम A = √(6² + 8²) = 10 cm।"
+        ]
+      }
+    },
+    "physics-oscillations_Q066": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "With A = 0.10 m, total energy E = ½kA² = 0.5 × 1000 × (0.10)² = 5 J.",
+        "hi": "A = 0.10 m रखने पर कुल ऊर्जा E = ½kA² = 5 J प्राप्त होती है।"
+      },
+      "steps": {
+        "en": [
+          "With A = 0.10 m, total energy E = ½kA² = 0.5 × 1000 × (0.10)² = 5 J."
+        ],
+        "hi": [
+          "A = 0.10 m रखने पर कुल ऊर्जा E = ½kA² = 5 J प्राप्त होती है।"
+        ]
+      }
+    },
+    "physics-oscillations_Q067": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Reduced mass μ = m/2 = 6/2 kg, so ω = √(k/μ) = √(2×27/6) = 3 rad/s.",
+        "hi": "समानित द्रव्यमान μ = m/2 होने से ω = √(2k/m) = √(2×27/6) = 3 rad/s।"
+      },
+      "steps": {
+        "en": [
+          "Reduced mass μ = m/2 = 6/2 kg, so ω = √(k/μ) = √(2×27/6) = 3 rad/s."
+        ],
+        "hi": [
+          "समानित द्रव्यमान μ = m/2 होने से ω = √(2k/m) = √(2×27/6) = 3 rad/s।"
+        ]
+      }
+    },
+    "physics-oscillations_Q068": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Effective spring constant k_eff = d²U/dx² = 72 N/m, giving ω = √(k_eff/m) = √(72/2) = 6 rad/s.",
+        "hi": "प्रभावी बल नियतांक k_eff = d²U/dx² = 72 N/m, अतः ω = √(72/2) = 6 rad/s।"
+      },
+      "steps": {
+        "en": [
+          "Effective spring constant k_eff = d²U/dx² = 72 N/m, giving ω = √(k_eff/m) = √(72/2) = 6 rad/s."
+        ],
+        "hi": [
+          "प्रभावी बल नियतांक k_eff = d²U/dx² = 72 N/m, अतः ω = √(72/2) = 6 rad/s।"
+        ]
+      }
+    },
+    "physics-oscillations_Q069": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Comparing a = −49x with standard SHM a = −ω²x gives ω² = 49, hence ω = 7 rad/s.",
+        "hi": "a = −ω²x से तुलना करने पर ω² = 49, अतः ω = 7 rad/s।"
+      },
+      "steps": {
+        "en": [
+          "Comparing a = −49x with standard SHM a = −ω²x gives ω² = 49, hence ω = 7 rad/s."
+        ],
+        "hi": [
+          "a = −ω²x से तुलना करने पर ω² = 49, अतः ω = 7 rad/s।"
+        ]
+      }
+    },
+    "physics-oscillations_Q070": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Maximum speed in SHM is v_max = ωA = 8 × 14 = 112 cm/s.",
+        "hi": "अधिकतम चाल v_max = ωA = 8 × 14 = 112 cm/s।"
+      },
+      "steps": {
+        "en": [
+          "Maximum speed in SHM is v_max = ωA = 8 × 14 = 112 cm/s."
+        ],
+        "hi": [
+          "अधिकतम चाल v_max = ωA = 8 × 14 = 112 cm/s।"
+        ]
+      }
+    },
+    "physics-oscillations_Q071": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Natural angular frequency is ω = √(k/m) = √(18/2) = √9 = 3 rad/s.",
+        "hi": "प्राकृतिक कोणीय आवृत्ति ω = √(k/m) = √(18/2) = 3 rad/s।"
+      },
+      "steps": {
+        "en": [
+          "Natural angular frequency is ω = √(k/m) = √(18/2) = √9 = 3 rad/s."
+        ],
+        "hi": [
+          "प्राकृतिक कोणीय आवृत्ति ω = √(k/m) = √(18/2) = 3 rad/s।"
+        ]
+      }
+    },
+    "physics-oscillations_Q072": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "For springs in series, 1/k_eq = 1/200 + 1/300, yielding k_eq = (200×300)/(500) = 120 N/m.",
+        "hi": "श्रेणीक्रम में 1/k_eq = 1/200 + 1/300 से k_eq = 120 N/m प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "For springs in series, 1/k_eq = 1/200 + 1/300, yielding k_eq = (200×300)/(500) = 120 N/m."
+        ],
+        "hi": [
+          "श्रेणीक्रम में 1/k_eq = 1/200 + 1/300 से k_eq = 120 N/m प्राप्त होता है।"
+        ]
+      }
+    },
+    "physics-oscillations_Q073": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Using v = ω√(A² − x²) = 4√(26² − 10²) = 4 × 24 = 96 m/s.",
+        "hi": "v = ω√(A² − x²) = 4 × 24 = 96 m/s।"
+      },
+      "steps": {
+        "en": [
+          "Using v = ω√(A² − x²) = 4√(26² − 10²) = 4 × 24 = 96 m/s."
+        ],
+        "hi": [
+          "v = ω√(A² − x²) = 4 × 24 = 96 m/s।"
+        ]
+      }
+    },
+    "physics-oscillations_Q074": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Since U = ½k(A/7)² = E/49 and K = E − U = (48/49)E, the ratio K/U = 48.",
+        "hi": "U = E/49 तथा K = E − U होने से अनुपात K/U = 49 − 1 = 48।"
+      },
+      "steps": {
+        "en": [
+          "Since U = ½k(A/7)² = E/49 and K = E − U = (48/49)E, the ratio K/U = 48."
+        ],
+        "hi": [
+          "U = E/49 तथा K = E − U होने से अनुपात K/U = 49 − 1 = 48।"
+        ]
+      }
+    },
+    "physics-oscillations_Q075": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "From x = A sin(ωt) = A/2, ωt = π/6, so t = T/12 = 72/12 = 6 s.",
+        "hi": "x = A sin(ωt) = A/2 से ωt = π/6, अतः t = T/12 = 6 s।"
+      },
+      "steps": {
+        "en": [
+          "From x = A sin(ωt) = A/2, ωt = π/6, so t = T/12 = 72/12 = 6 s."
+        ],
+        "hi": [
+          "x = A sin(ωt) = A/2 से ωt = π/6, अतः t = T/12 = 6 s।"
+        ]
+      }
+    },
+    "physics-oscillations_Q076": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Restoring force for displacement x is −2ρAgx, so a = −(2g/L)x ⇒ T = 2π√(L/2g) = 2π√(20/20) = 2π s.",
+        "hi": "विस्थापन x के लिए प्रत्यानयन त्वरण a = −(2g/L)x ⇒ T = 2π√(L/2g) = 2π s।"
+      },
+      "steps": {
+        "en": [
+          "Write restoring weight 2ρAgx = (ρAL)a.",
+          "T = 2π√(L/2g) = 2π s."
+        ],
+        "hi": [
+          "प्रत्यानयन बल 2ρAgx = (ρAL)a लिखें।",
+          "T = 2π s।"
+        ]
+      }
+    },
+    "physics-oscillations_Q077": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "K = 3U ⇒ ½k(A² − x²) = 3(½kx²) ⇒ x = A/√(3+1) = 12/2 = 6 cm.",
+        "hi": "K = 3U ⇒ A² − x² = 3x² ⇒ x = A/√(3+1) = 6 cm।"
+      },
+      "steps": {
+        "en": [
+          "Set A² − x² = 3x².",
+          "x = 6 cm."
+        ],
+        "hi": [
+          "A² − x² = 3x² रखें।",
+          "x = 6 cm।"
+        ]
+      }
+    },
+    "physics-oscillations_Q078": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Since T ∝ √L, multiplying L by 4 multiplies T by √(4) = 2, giving 6 s.",
+        "hi": "T ∝ √L होने से लंबाई 4 गुना करने पर आवर्तकाल 2 × 3 = 6 s हो जाता है।"
+      },
+      "steps": {
+        "en": [
+          "Since T ∝ √L, multiplying L by 4 multiplies T by √(4) = 2, giving 6 s."
+        ],
+        "hi": [
+          "T ∝ √L होने से लंबाई 4 गुना करने पर आवर्तकाल 2 × 3 = 6 s हो जाता है।"
+        ]
+      }
+    },
+    "physics-oscillations_Q079": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "For Δφ = π/2, A_res = √(A₁² + A₂²) = √(10² + 24²) = 26 cm.",
+        "hi": "Δφ = π/2 के लिए परिणामी आयाम A = √(10² + 24²) = 26 cm।"
+      },
+      "steps": {
+        "en": [
+          "For Δφ = π/2, A_res = √(A₁² + A₂²) = √(10² + 24²) = 26 cm."
+        ],
+        "hi": [
+          "Δφ = π/2 के लिए परिणामी आयाम A = √(10² + 24²) = 26 cm।"
+        ]
+      }
+    },
+    "physics-oscillations_Q080": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "With A = 0.20 m, total energy E = ½kA² = 0.5 × 200 × (0.20)² = 4 J.",
+        "hi": "A = 0.20 m रखने पर कुल ऊर्जा E = ½kA² = 4 J प्राप्त होती है।"
+      },
+      "steps": {
+        "en": [
+          "With A = 0.20 m, total energy E = ½kA² = 0.5 × 200 × (0.20)² = 4 J."
+        ],
+        "hi": [
+          "A = 0.20 m रखने पर कुल ऊर्जा E = ½kA² = 4 J प्राप्त होती है।"
+        ]
+      }
+    },
+    "physics-oscillations_Q081": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Effective spring constant k_eff = d²U/dx² = 98 N/m, giving ω = √(k_eff/m) = √(98/2) = 7 rad/s.",
+        "hi": "प्रभावी बल नियतांक k_eff = d²U/dx² = 98 N/m, अतः ω = √(98/2) = 7 rad/s।"
+      },
+      "steps": {
+        "en": [
+          "Effective spring constant k_eff = d²U/dx² = 98 N/m, giving ω = √(k_eff/m) = √(98/2) = 7 rad/s."
+        ],
+        "hi": [
+          "प्रभावी बल नियतांक k_eff = d²U/dx² = 98 N/m, अतः ω = √(98/2) = 7 rad/s।"
+        ]
+      }
+    },
+    "physics-oscillations_Q082": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Comparing a = −64x with standard SHM a = −ω²x gives ω² = 64, hence ω = 8 rad/s.",
+        "hi": "a = −ω²x से तुलना करने पर ω² = 64, अतः ω = 8 rad/s।"
+      },
+      "steps": {
+        "en": [
+          "Comparing a = −64x with standard SHM a = −ω²x gives ω² = 64, hence ω = 8 rad/s."
+        ],
+        "hi": [
+          "a = −ω²x से तुलना करने पर ω² = 64, अतः ω = 8 rad/s।"
+        ]
+      }
+    },
+    "physics-oscillations_Q083": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Maximum speed in SHM is v_max = ωA = 3 × 16 = 48 cm/s.",
+        "hi": "अधिकतम चाल v_max = ωA = 3 × 16 = 48 cm/s।"
+      },
+      "steps": {
+        "en": [
+          "Maximum speed in SHM is v_max = ωA = 3 × 16 = 48 cm/s."
+        ],
+        "hi": [
+          "अधिकतम चाल v_max = ωA = 3 × 16 = 48 cm/s।"
+        ]
+      }
+    },
+    "physics-oscillations_Q084": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Natural angular frequency is ω = √(k/m) = √(27/3) = √9 = 3 rad/s.",
+        "hi": "प्राकृतिक कोणीय आवृत्ति ω = √(k/m) = √(27/3) = 3 rad/s।"
+      },
+      "steps": {
+        "en": [
+          "Natural angular frequency is ω = √(k/m) = √(27/3) = √9 = 3 rad/s."
+        ],
+        "hi": [
+          "प्राकृतिक कोणीय आवृत्ति ω = √(k/m) = √(27/3) = 3 rad/s।"
+        ]
+      }
+    },
+    "physics-oscillations_Q085": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "For springs in series, 1/k_eq = 1/300 + 1/300, yielding k_eq = (300×300)/(600) = 150 N/m.",
+        "hi": "श्रेणीक्रम में 1/k_eq = 1/300 + 1/300 से k_eq = 150 N/m प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "For springs in series, 1/k_eq = 1/300 + 1/300, yielding k_eq = (300×300)/(600) = 150 N/m."
+        ],
+        "hi": [
+          "श्रेणीक्रम में 1/k_eq = 1/300 + 1/300 से k_eq = 150 N/m प्राप्त होता है।"
+        ]
+      }
+    },
+    "physics-oscillations_Q086": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Using v = ω√(A² − x²) = 2√(34² − 16²) = 2 × 30 = 60 m/s.",
+        "hi": "v = ω√(A² − x²) = 2 × 30 = 60 m/s।"
+      },
+      "steps": {
+        "en": [
+          "Using v = ω√(A² − x²) = 2√(34² − 16²) = 2 × 30 = 60 m/s."
+        ],
+        "hi": [
+          "v = ω√(A² − x²) = 2 × 30 = 60 m/s।"
+        ]
+      }
+    },
+    "physics-oscillations_Q087": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Since U = ½k(A/2)² = E/4 and K = E − U = (3/4)E, the ratio K/U = 3.",
+        "hi": "U = E/4 तथा K = E − U होने से अनुपात K/U = 4 − 1 = 3।"
+      },
+      "steps": {
+        "en": [
+          "Since U = ½k(A/2)² = E/4 and K = E − U = (3/4)E, the ratio K/U = 3."
+        ],
+        "hi": [
+          "U = E/4 तथा K = E − U होने से अनुपात K/U = 4 − 1 = 3।"
+        ]
+      }
+    },
+    "physics-oscillations_Q088": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "From x = A sin(ωt) = A/2, ωt = π/6, so t = T/12 = 84/12 = 7 s.",
+        "hi": "x = A sin(ωt) = A/2 से ωt = π/6, अतः t = T/12 = 7 s।"
+      },
+      "steps": {
+        "en": [
+          "From x = A sin(ωt) = A/2, ωt = π/6, so t = T/12 = 84/12 = 7 s."
+        ],
+        "hi": [
+          "x = A sin(ωt) = A/2 से ωt = π/6, अतः t = T/12 = 7 s।"
+        ]
+      }
+    },
+    "physics-oscillations_Q089": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Since T ∝ √L, multiplying L by 9 multiplies T by √(9) = 3, giving 9 s.",
+        "hi": "T ∝ √L होने से लंबाई 9 गुना करने पर आवर्तकाल 3 × 3 = 9 s हो जाता है।"
+      },
+      "steps": {
+        "en": [
+          "Since T ∝ √L, multiplying L by 9 multiplies T by √(9) = 3, giving 9 s."
+        ],
+        "hi": [
+          "T ∝ √L होने से लंबाई 9 गुना करने पर आवर्तकाल 3 × 3 = 9 s हो जाता है।"
+        ]
+      }
+    },
+    "physics-oscillations_Q090": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "For Δφ = π/2, A_res = √(A₁² + A₂²) = √(16² + 30²) = 34 cm.",
+        "hi": "Δφ = π/2 के लिए परिणामी आयाम A = √(16² + 30²) = 34 cm।"
+      },
+      "steps": {
+        "en": [
+          "For Δφ = π/2, A_res = √(A₁² + A₂²) = √(16² + 30²) = 34 cm."
+        ],
+        "hi": [
+          "Δφ = π/2 के लिए परिणामी आयाम A = √(16² + 30²) = 34 cm।"
+        ]
+      }
+    },
+    "physics-oscillations_Q091": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "With A = 0.20 m, total energy E = ½kA² = 0.5 × 400 × (0.20)² = 8 J.",
+        "hi": "A = 0.20 m रखने पर कुल ऊर्जा E = ½kA² = 8 J प्राप्त होती है।"
+      },
+      "steps": {
+        "en": [
+          "With A = 0.20 m, total energy E = ½kA² = 0.5 × 400 × (0.20)² = 8 J."
+        ],
+        "hi": [
+          "A = 0.20 m रखने पर कुल ऊर्जा E = ½kA² = 8 J प्राप्त होती है।"
+        ]
+      }
+    },
+    "physics-oscillations_Q092": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Reduced mass μ = m/2 = 2/2 kg, so ω = √(k/μ) = √(2×16/2) = 4 rad/s.",
+        "hi": "समानित द्रव्यमान μ = m/2 होने से ω = √(2k/m) = √(2×16/2) = 4 rad/s।"
+      },
+      "steps": {
+        "en": [
+          "Reduced mass μ = m/2 = 2/2 kg, so ω = √(k/μ) = √(2×16/2) = 4 rad/s."
+        ],
+        "hi": [
+          "समानित द्रव्यमान μ = m/2 होने से ω = √(2k/m) = √(2×16/2) = 4 rad/s।"
+        ]
+      }
+    },
+    "physics-oscillations_Q093": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Effective spring constant k_eff = d²U/dx² = 128 N/m, giving ω = √(k_eff/m) = √(128/2) = 8 rad/s.",
+        "hi": "प्रभावी बल नियतांक k_eff = d²U/dx² = 128 N/m, अतः ω = √(128/2) = 8 rad/s।"
+      },
+      "steps": {
+        "en": [
+          "Effective spring constant k_eff = d²U/dx² = 128 N/m, giving ω = √(k_eff/m) = √(128/2) = 8 rad/s."
+        ],
+        "hi": [
+          "प्रभावी बल नियतांक k_eff = d²U/dx² = 128 N/m, अतः ω = √(128/2) = 8 rad/s।"
+        ]
+      }
+    },
+    "physics-oscillations_Q094": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Comparing a = −81x with standard SHM a = −ω²x gives ω² = 81, hence ω = 9 rad/s.",
+        "hi": "a = −ω²x से तुलना करने पर ω² = 81, अतः ω = 9 rad/s।"
+      },
+      "steps": {
+        "en": [
+          "Comparing a = −81x with standard SHM a = −ω²x gives ω² = 81, hence ω = 9 rad/s."
+        ],
+        "hi": [
+          "a = −ω²x से तुलना करने पर ω² = 81, अतः ω = 9 rad/s।"
+        ]
+      }
+    },
+    "physics-oscillations_Q095": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Maximum speed in SHM is v_max = ωA = 4 × 4 = 16 cm/s.",
+        "hi": "अधिकतम चाल v_max = ωA = 4 × 4 = 16 cm/s।"
+      },
+      "steps": {
+        "en": [
+          "Maximum speed in SHM is v_max = ωA = 4 × 4 = 16 cm/s."
+        ],
+        "hi": [
+          "अधिकतम चाल v_max = ωA = 4 × 4 = 16 cm/s।"
+        ]
+      }
+    },
+    "physics-oscillations_Q096": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Natural angular frequency is ω = √(k/m) = √(36/4) = √9 = 3 rad/s.",
+        "hi": "प्राकृतिक कोणीय आवृत्ति ω = √(k/m) = √(36/4) = 3 rad/s।"
+      },
+      "steps": {
+        "en": [
+          "Natural angular frequency is ω = √(k/m) = √(36/4) = √9 = 3 rad/s."
+        ],
+        "hi": [
+          "प्राकृतिक कोणीय आवृत्ति ω = √(k/m) = √(36/4) = 3 rad/s।"
+        ]
+      }
+    },
+    "physics-oscillations_Q097": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "For springs in series, 1/k_eq = 1/400 + 1/300, yielding k_eq = (400×300)/(700) = 1200/7 N/m.",
+        "hi": "श्रेणीक्रम में 1/k_eq = 1/400 + 1/300 से k_eq = 1200/7 N/m प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "For springs in series, 1/k_eq = 1/400 + 1/300, yielding k_eq = (400×300)/(700) = 1200/7 N/m."
+        ],
+        "hi": [
+          "श्रेणीक्रम में 1/k_eq = 1/400 + 1/300 से k_eq = 1200/7 N/m प्राप्त होता है।"
+        ]
+      }
+    },
+    "physics-oscillations_Q098": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Using v = ω√(A² − x²) = 3√(50² − 14²) = 3 × 48 = 144 m/s.",
+        "hi": "v = ω√(A² − x²) = 3 × 48 = 144 m/s।"
+      },
+      "steps": {
+        "en": [
+          "Using v = ω√(A² − x²) = 3√(50² − 14²) = 3 × 48 = 144 m/s."
+        ],
+        "hi": [
+          "v = ω√(A² − x²) = 3 × 48 = 144 m/s।"
+        ]
+      }
+    },
+    "physics-oscillations_Q099": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Since U = ½k(A/3)² = E/9 and K = E − U = (8/9)E, the ratio K/U = 8.",
+        "hi": "U = E/9 तथा K = E − U होने से अनुपात K/U = 9 − 1 = 8।"
+      },
+      "steps": {
+        "en": [
+          "Since U = ½k(A/3)² = E/9 and K = E − U = (8/9)E, the ratio K/U = 8."
+        ],
+        "hi": [
+          "U = E/9 तथा K = E − U होने से अनुपात K/U = 9 − 1 = 8।"
+        ]
+      }
+    },
+    "physics-oscillations_Q100": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "From x = A sin(ωt) = A/2, ωt = π/6, so t = T/12 = 96/12 = 8 s.",
+        "hi": "x = A sin(ωt) = A/2 से ωt = π/6, अतः t = T/12 = 8 s।"
+      },
+      "steps": {
+        "en": [
+          "From x = A sin(ωt) = A/2, ωt = π/6, so t = T/12 = 96/12 = 8 s."
+        ],
+        "hi": [
+          "x = A sin(ωt) = A/2 से ωt = π/6, अतः t = T/12 = 8 s।"
+        ]
+      }
+    },
+    "physics-oscillations_Q101": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Since T ∝ √L, multiplying L by 16 multiplies T by √(16) = 4, giving 12 s.",
+        "hi": "T ∝ √L होने से लंबाई 16 गुना करने पर आवर्तकाल 4 × 3 = 12 s हो जाता है।"
+      },
+      "steps": {
+        "en": [
+          "Since T ∝ √L, multiplying L by 16 multiplies T by √(16) = 4, giving 12 s."
+        ],
+        "hi": [
+          "T ∝ √L होने से लंबाई 16 गुना करने पर आवर्तकाल 4 × 3 = 12 s हो जाता है।"
+        ]
+      }
+    },
+    "physics-oscillations_Q102": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "For Δφ = π/2, A_res = √(A₁² + A₂²) = √(12² + 16²) = 20 cm.",
+        "hi": "Δφ = π/2 के लिए परिणामी आयाम A = √(12² + 16²) = 20 cm।"
+      },
+      "steps": {
+        "en": [
+          "For Δφ = π/2, A_res = √(A₁² + A₂²) = √(12² + 16²) = 20 cm."
+        ],
+        "hi": [
+          "Δφ = π/2 के लिए परिणामी आयाम A = √(12² + 16²) = 20 cm।"
+        ]
+      }
+    },
+    "physics-oscillations_Q103": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "With A = 0.20 m, total energy E = ½kA² = 0.5 × 600 × (0.20)² = 12 J.",
+        "hi": "A = 0.20 m रखने पर कुल ऊर्जा E = ½kA² = 12 J प्राप्त होती है।"
+      },
+      "steps": {
+        "en": [
+          "With A = 0.20 m, total energy E = ½kA² = 0.5 × 600 × (0.20)² = 12 J."
+        ],
+        "hi": [
+          "A = 0.20 m रखने पर कुल ऊर्जा E = ½kA² = 12 J प्राप्त होती है।"
+        ]
+      }
+    },
+    "physics-oscillations_Q104": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Reduced mass μ = m/2 = 3/2 kg, so ω = √(k/μ) = √(2×24/3) = 4 rad/s.",
+        "hi": "समानित द्रव्यमान μ = m/2 होने से ω = √(2k/m) = √(2×24/3) = 4 rad/s।"
+      },
+      "steps": {
+        "en": [
+          "Reduced mass μ = m/2 = 3/2 kg, so ω = √(k/μ) = √(2×24/3) = 4 rad/s."
+        ],
+        "hi": [
+          "समानित द्रव्यमान μ = m/2 होने से ω = √(2k/m) = √(2×24/3) = 4 rad/s।"
+        ]
+      }
+    },
+    "physics-oscillations_Q105": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Effective spring constant k_eff = d²U/dx² = 162 N/m, giving ω = √(k_eff/m) = √(162/2) = 9 rad/s.",
+        "hi": "प्रभावी बल नियतांक k_eff = d²U/dx² = 162 N/m, अतः ω = √(162/2) = 9 rad/s।"
+      },
+      "steps": {
+        "en": [
+          "Effective spring constant k_eff = d²U/dx² = 162 N/m, giving ω = √(k_eff/m) = √(162/2) = 9 rad/s."
+        ],
+        "hi": [
+          "प्रभावी बल नियतांक k_eff = d²U/dx² = 162 N/m, अतः ω = √(162/2) = 9 rad/s।"
+        ]
+      }
+    },
+    "physics-oscillations_Q106": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Comparing a = −100x with standard SHM a = −ω²x gives ω² = 100, hence ω = 10 rad/s.",
+        "hi": "a = −ω²x से तुलना करने पर ω² = 100, अतः ω = 10 rad/s।"
+      },
+      "steps": {
+        "en": [
+          "Comparing a = −100x with standard SHM a = −ω²x gives ω² = 100, hence ω = 10 rad/s."
+        ],
+        "hi": [
+          "a = −ω²x से तुलना करने पर ω² = 100, अतः ω = 10 rad/s।"
+        ]
+      }
+    },
+    "physics-oscillations_Q107": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Maximum speed in SHM is v_max = ωA = 5 × 6 = 30 cm/s.",
+        "hi": "अधिकतम चाल v_max = ωA = 5 × 6 = 30 cm/s।"
+      },
+      "steps": {
+        "en": [
+          "Maximum speed in SHM is v_max = ωA = 5 × 6 = 30 cm/s."
+        ],
+        "hi": [
+          "अधिकतम चाल v_max = ωA = 5 × 6 = 30 cm/s।"
+        ]
+      }
+    },
+    "physics-oscillations_Q108": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Natural angular frequency is ω = √(k/m) = √(45/5) = √9 = 3 rad/s.",
+        "hi": "प्राकृतिक कोणीय आवृत्ति ω = √(k/m) = √(45/5) = 3 rad/s।"
+      },
+      "steps": {
+        "en": [
+          "Natural angular frequency is ω = √(k/m) = √(45/5) = √9 = 3 rad/s."
+        ],
+        "hi": [
+          "प्राकृतिक कोणीय आवृत्ति ω = √(k/m) = √(45/5) = 3 rad/s।"
+        ]
+      }
+    },
+    "physics-oscillations_Q109": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "For springs in series, 1/k_eq = 1/100 + 1/400, yielding k_eq = (100×400)/(500) = 80 N/m.",
+        "hi": "श्रेणीक्रम में 1/k_eq = 1/100 + 1/400 से k_eq = 80 N/m प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "For springs in series, 1/k_eq = 1/100 + 1/400, yielding k_eq = (100×400)/(500) = 80 N/m."
+        ],
+        "hi": [
+          "श्रेणीक्रम में 1/k_eq = 1/100 + 1/400 से k_eq = 80 N/m प्राप्त होता है।"
+        ]
+      }
+    },
+    "physics-oscillations_Q110": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Using v = ω√(A² − x²) = 4√(15² − 9²) = 4 × 12 = 48 m/s.",
+        "hi": "v = ω√(A² − x²) = 4 × 12 = 48 m/s।"
+      },
+      "steps": {
+        "en": [
+          "Using v = ω√(A² − x²) = 4√(15² − 9²) = 4 × 12 = 48 m/s."
+        ],
+        "hi": [
+          "v = ω√(A² − x²) = 4 × 12 = 48 m/s।"
+        ]
+      }
+    },
+    "physics-oscillations_Q111": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Since U = ½k(A/4)² = E/16 and K = E − U = (15/16)E, the ratio K/U = 15.",
+        "hi": "U = E/16 तथा K = E − U होने से अनुपात K/U = 16 − 1 = 15।"
+      },
+      "steps": {
+        "en": [
+          "Since U = ½k(A/4)² = E/16 and K = E − U = (15/16)E, the ratio K/U = 15."
+        ],
+        "hi": [
+          "U = E/16 तथा K = E − U होने से अनुपात K/U = 16 − 1 = 15।"
+        ]
+      }
+    },
+    "physics-oscillations_Q112": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "From x = A sin(ωt) = A/2, ωt = π/6, so t = T/12 = 12/12 = 1 s.",
+        "hi": "x = A sin(ωt) = A/2 से ωt = π/6, अतः t = T/12 = 1 s।"
+      },
+      "steps": {
+        "en": [
+          "From x = A sin(ωt) = A/2, ωt = π/6, so t = T/12 = 12/12 = 1 s."
+        ],
+        "hi": [
+          "x = A sin(ωt) = A/2 से ωt = π/6, अतः t = T/12 = 1 s।"
+        ]
+      }
+    },
+    "physics-oscillations_Q113": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Since T ∝ √L, multiplying L by 25 multiplies T by √(25) = 5, giving 15 s.",
+        "hi": "T ∝ √L होने से लंबाई 25 गुना करने पर आवर्तकाल 5 × 3 = 15 s हो जाता है।"
+      },
+      "steps": {
+        "en": [
+          "Since T ∝ √L, multiplying L by 25 multiplies T by √(25) = 5, giving 15 s."
+        ],
+        "hi": [
+          "T ∝ √L होने से लंबाई 25 गुना करने पर आवर्तकाल 5 × 3 = 15 s हो जाता है।"
+        ]
+      }
+    },
+    "physics-oscillations_Q114": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "For Δφ = π/2, A_res = √(A₁² + A₂²) = √(9² + 12²) = 15 cm.",
+        "hi": "Δφ = π/2 के लिए परिणामी आयाम A = √(9² + 12²) = 15 cm।"
+      },
+      "steps": {
+        "en": [
+          "For Δφ = π/2, A_res = √(A₁² + A₂²) = √(9² + 12²) = 15 cm."
+        ],
+        "hi": [
+          "Δφ = π/2 के लिए परिणामी आयाम A = √(9² + 12²) = 15 cm।"
+        ]
+      }
+    },
+    "physics-oscillations_Q115": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "With A = 0.20 m, total energy E = ½kA² = 0.5 × 800 × (0.20)² = 16 J.",
+        "hi": "A = 0.20 m रखने पर कुल ऊर्जा E = ½kA² = 16 J प्राप्त होती है।"
+      },
+      "steps": {
+        "en": [
+          "With A = 0.20 m, total energy E = ½kA² = 0.5 × 800 × (0.20)² = 16 J."
+        ],
+        "hi": [
+          "A = 0.20 m रखने पर कुल ऊर्जा E = ½kA² = 16 J प्राप्त होती है।"
+        ]
+      }
+    },
+    "physics-oscillations_Q116": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Effective spring constant k_eff = d²U/dx² = 12 N/m, giving ω = √(k_eff/m) = √(12/3) = 2 rad/s.",
+        "hi": "प्रभावी बल नियतांक k_eff = d²U/dx² = 12 N/m, अतः ω = √(12/3) = 2 rad/s।"
+      },
+      "steps": {
+        "en": [
+          "Effective spring constant k_eff = d²U/dx² = 12 N/m, giving ω = √(k_eff/m) = √(12/3) = 2 rad/s."
+        ],
+        "hi": [
+          "प्रभावी बल नियतांक k_eff = d²U/dx² = 12 N/m, अतः ω = √(12/3) = 2 rad/s।"
+        ]
+      }
+    },
+    "physics-oscillations_Q117": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Comparing a = −121x with standard SHM a = −ω²x gives ω² = 121, hence ω = 11 rad/s.",
+        "hi": "a = −ω²x से तुलना करने पर ω² = 121, अतः ω = 11 rad/s।"
+      },
+      "steps": {
+        "en": [
+          "Comparing a = −121x with standard SHM a = −ω²x gives ω² = 121, hence ω = 11 rad/s."
+        ],
+        "hi": [
+          "a = −ω²x से तुलना करने पर ω² = 121, अतः ω = 11 rad/s।"
+        ]
+      }
+    },
+    "physics-oscillations_Q118": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Maximum speed in SHM is v_max = ωA = 6 × 8 = 48 cm/s.",
+        "hi": "अधिकतम चाल v_max = ωA = 6 × 8 = 48 cm/s।"
+      },
+      "steps": {
+        "en": [
+          "Maximum speed in SHM is v_max = ωA = 6 × 8 = 48 cm/s."
+        ],
+        "hi": [
+          "अधिकतम चाल v_max = ωA = 6 × 8 = 48 cm/s।"
+        ]
+      }
+    },
+    "physics-oscillations_Q119": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Natural angular frequency is ω = √(k/m) = √(54/6) = √9 = 3 rad/s.",
+        "hi": "प्राकृतिक कोणीय आवृत्ति ω = √(k/m) = √(54/6) = 3 rad/s।"
+      },
+      "steps": {
+        "en": [
+          "Natural angular frequency is ω = √(k/m) = √(54/6) = √9 = 3 rad/s."
+        ],
+        "hi": [
+          "प्राकृतिक कोणीय आवृत्ति ω = √(k/m) = √(54/6) = 3 rad/s।"
+        ]
+      }
+    },
+    "physics-oscillations_Q120": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "For springs in series, 1/k_eq = 1/200 + 1/400, yielding k_eq = (200×400)/(600) = 400/3 N/m.",
+        "hi": "श्रेणीक्रम में 1/k_eq = 1/200 + 1/400 से k_eq = 400/3 N/m प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "For springs in series, 1/k_eq = 1/200 + 1/400, yielding k_eq = (200×400)/(600) = 400/3 N/m."
+        ],
+        "hi": [
+          "श्रेणीक्रम में 1/k_eq = 1/200 + 1/400 से k_eq = 400/3 N/m प्राप्त होता है।"
+        ]
+      }
+    },
+    "physics-oscillations_Q121": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Using v = ω√(A² − x²) = 2√(39² − 15²) = 2 × 36 = 72 m/s.",
+        "hi": "v = ω√(A² − x²) = 2 × 36 = 72 m/s।"
+      },
+      "steps": {
+        "en": [
+          "Using v = ω√(A² − x²) = 2√(39² − 15²) = 2 × 36 = 72 m/s."
+        ],
+        "hi": [
+          "v = ω√(A² − x²) = 2 × 36 = 72 m/s।"
+        ]
+      }
+    },
+    "physics-oscillations_Q122": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Since U = ½k(A/5)² = E/25 and K = E − U = (24/25)E, the ratio K/U = 24.",
+        "hi": "U = E/25 तथा K = E − U होने से अनुपात K/U = 25 − 1 = 24।"
+      },
+      "steps": {
+        "en": [
+          "Since U = ½k(A/5)² = E/25 and K = E − U = (24/25)E, the ratio K/U = 24."
+        ],
+        "hi": [
+          "U = E/25 तथा K = E − U होने से अनुपात K/U = 25 − 1 = 24।"
+        ]
+      }
+    },
+    "physics-oscillations_Q123": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "From x = A sin(ωt) = A/2, ωt = π/6, so t = T/12 = 24/12 = 2 s.",
+        "hi": "x = A sin(ωt) = A/2 से ωt = π/6, अतः t = T/12 = 2 s।"
+      },
+      "steps": {
+        "en": [
+          "From x = A sin(ωt) = A/2, ωt = π/6, so t = T/12 = 24/12 = 2 s."
+        ],
+        "hi": [
+          "x = A sin(ωt) = A/2 से ωt = π/6, अतः t = T/12 = 2 s।"
+        ]
+      }
+    },
+    "physics-oscillations_Q124": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Since T ∝ √L, multiplying L by 36 multiplies T by √(36) = 6, giving 18 s.",
+        "hi": "T ∝ √L होने से लंबाई 36 गुना करने पर आवर्तकाल 6 × 3 = 18 s हो जाता है।"
+      },
+      "steps": {
+        "en": [
+          "Since T ∝ √L, multiplying L by 36 multiplies T by √(36) = 6, giving 18 s."
+        ],
+        "hi": [
+          "T ∝ √L होने से लंबाई 36 गुना करने पर आवर्तकाल 6 × 3 = 18 s हो जाता है।"
+        ]
+      }
+    },
+    "physics-oscillations_Q125": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "For Δφ = π/2, A_res = √(A₁² + A₂²) = √(15² + 36²) = 39 cm.",
+        "hi": "Δφ = π/2 के लिए परिणामी आयाम A = √(15² + 36²) = 39 cm।"
+      },
+      "steps": {
+        "en": [
+          "For Δφ = π/2, A_res = √(A₁² + A₂²) = √(15² + 36²) = 39 cm."
+        ],
+        "hi": [
+          "Δφ = π/2 के लिए परिणामी आयाम A = √(15² + 36²) = 39 cm।"
+        ]
+      }
+    },
+    "physics-oscillations_Q126": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "With A = 0.20 m, total energy E = ½kA² = 0.5 × 1000 × (0.20)² = 20 J.",
+        "hi": "A = 0.20 m रखने पर कुल ऊर्जा E = ½kA² = 20 J प्राप्त होती है।"
+      },
+      "steps": {
+        "en": [
+          "With A = 0.20 m, total energy E = ½kA² = 0.5 × 1000 × (0.20)² = 20 J."
+        ],
+        "hi": [
+          "A = 0.20 m रखने पर कुल ऊर्जा E = ½kA² = 20 J प्राप्त होती है।"
+        ]
+      }
+    },
+    "physics-oscillations_Q127": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Reduced mass μ = m/2 = 5/2 kg, so ω = √(k/μ) = √(2×40/5) = 4 rad/s.",
+        "hi": "समानित द्रव्यमान μ = m/2 होने से ω = √(2k/m) = √(2×40/5) = 4 rad/s।"
+      },
+      "steps": {
+        "en": [
+          "Reduced mass μ = m/2 = 5/2 kg, so ω = √(k/μ) = √(2×40/5) = 4 rad/s."
+        ],
+        "hi": [
+          "समानित द्रव्यमान μ = m/2 होने से ω = √(2k/m) = √(2×40/5) = 4 rad/s।"
+        ]
+      }
+    },
+    "physics-oscillations_Q128": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Effective spring constant k_eff = d²U/dx² = 27 N/m, giving ω = √(k_eff/m) = √(27/3) = 3 rad/s.",
+        "hi": "प्रभावी बल नियतांक k_eff = d²U/dx² = 27 N/m, अतः ω = √(27/3) = 3 rad/s।"
+      },
+      "steps": {
+        "en": [
+          "Effective spring constant k_eff = d²U/dx² = 27 N/m, giving ω = √(k_eff/m) = √(27/3) = 3 rad/s."
+        ],
+        "hi": [
+          "प्रभावी बल नियतांक k_eff = d²U/dx² = 27 N/m, अतः ω = √(27/3) = 3 rad/s।"
+        ]
+      }
+    },
+    "physics-oscillations_Q129": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Comparing a = −144x with standard SHM a = −ω²x gives ω² = 144, hence ω = 12 rad/s.",
+        "hi": "a = −ω²x से तुलना करने पर ω² = 144, अतः ω = 12 rad/s।"
+      },
+      "steps": {
+        "en": [
+          "Comparing a = −144x with standard SHM a = −ω²x gives ω² = 144, hence ω = 12 rad/s."
+        ],
+        "hi": [
+          "a = −ω²x से तुलना करने पर ω² = 144, अतः ω = 12 rad/s।"
+        ]
+      }
+    },
+    "physics-oscillations_Q130": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Maximum speed in SHM is v_max = ωA = 7 × 10 = 70 cm/s.",
+        "hi": "अधिकतम चाल v_max = ωA = 7 × 10 = 70 cm/s।"
+      },
+      "steps": {
+        "en": [
+          "Maximum speed in SHM is v_max = ωA = 7 × 10 = 70 cm/s."
+        ],
+        "hi": [
+          "अधिकतम चाल v_max = ωA = 7 × 10 = 70 cm/s।"
+        ]
+      }
+    },
+    "physics-oscillations_Q131": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Natural angular frequency is ω = √(k/m) = √(32/2) = √16 = 4 rad/s.",
+        "hi": "प्राकृतिक कोणीय आवृत्ति ω = √(k/m) = √(32/2) = 4 rad/s।"
+      },
+      "steps": {
+        "en": [
+          "Natural angular frequency is ω = √(k/m) = √(32/2) = √16 = 4 rad/s."
+        ],
+        "hi": [
+          "प्राकृतिक कोणीय आवृत्ति ω = √(k/m) = √(32/2) = 4 rad/s।"
+        ]
+      }
+    },
+    "physics-oscillations_Q132": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "For springs in series, 1/k_eq = 1/300 + 1/400, yielding k_eq = (300×400)/(700) = 1200/7 N/m.",
+        "hi": "श्रेणीक्रम में 1/k_eq = 1/300 + 1/400 से k_eq = 1200/7 N/m प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "For springs in series, 1/k_eq = 1/300 + 1/400, yielding k_eq = (300×400)/(700) = 1200/7 N/m."
+        ],
+        "hi": [
+          "श्रेणीक्रम में 1/k_eq = 1/300 + 1/400 से k_eq = 1200/7 N/m प्राप्त होता है।"
+        ]
+      }
+    },
+    "physics-oscillations_Q133": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Using v = ω√(A² − x²) = 3√(51² − 24²) = 3 × 45 = 135 m/s.",
+        "hi": "v = ω√(A² − x²) = 3 × 45 = 135 m/s।"
+      },
+      "steps": {
+        "en": [
+          "Using v = ω√(A² − x²) = 3√(51² − 24²) = 3 × 45 = 135 m/s."
+        ],
+        "hi": [
+          "v = ω√(A² − x²) = 3 × 45 = 135 m/s।"
+        ]
+      }
+    },
+    "physics-oscillations_Q134": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Since U = ½k(A/6)² = E/36 and K = E − U = (35/36)E, the ratio K/U = 35.",
+        "hi": "U = E/36 तथा K = E − U होने से अनुपात K/U = 36 − 1 = 35।"
+      },
+      "steps": {
+        "en": [
+          "Since U = ½k(A/6)² = E/36 and K = E − U = (35/36)E, the ratio K/U = 35."
+        ],
+        "hi": [
+          "U = E/36 तथा K = E − U होने से अनुपात K/U = 36 − 1 = 35।"
+        ]
+      }
+    },
+    "physics-oscillations_Q135": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "From x = A sin(ωt) = A/2, ωt = π/6, so t = T/12 = 36/12 = 3 s.",
+        "hi": "x = A sin(ωt) = A/2 से ωt = π/6, अतः t = T/12 = 3 s।"
+      },
+      "steps": {
+        "en": [
+          "From x = A sin(ωt) = A/2, ωt = π/6, so t = T/12 = 36/12 = 3 s."
+        ],
+        "hi": [
+          "x = A sin(ωt) = A/2 से ωt = π/6, अतः t = T/12 = 3 s।"
+        ]
+      }
+    },
+    "physics-oscillations_Q136": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Since T ∝ √L, multiplying L by 4 multiplies T by √(4) = 2, giving 8 s.",
+        "hi": "T ∝ √L होने से लंबाई 4 गुना करने पर आवर्तकाल 2 × 4 = 8 s हो जाता है।"
+      },
+      "steps": {
+        "en": [
+          "Since T ∝ √L, multiplying L by 4 multiplies T by √(4) = 2, giving 8 s."
+        ],
+        "hi": [
+          "T ∝ √L होने से लंबाई 4 गुना करने पर आवर्तकाल 2 × 4 = 8 s हो जाता है।"
+        ]
+      }
+    },
+    "physics-oscillations_Q137": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "For Δφ = π/2, A_res = √(A₁² + A₂²) = √(24² + 45²) = 51 cm.",
+        "hi": "Δφ = π/2 के लिए परिणामी आयाम A = √(24² + 45²) = 51 cm।"
+      },
+      "steps": {
+        "en": [
+          "For Δφ = π/2, A_res = √(A₁² + A₂²) = √(24² + 45²) = 51 cm."
+        ],
+        "hi": [
+          "Δφ = π/2 के लिए परिणामी आयाम A = √(24² + 45²) = 51 cm।"
+        ]
+      }
+    },
+    "physics-oscillations_Q138": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "With A = 0.30 m, total energy E = ½kA² = 0.5 × 200 × (0.30)² = 9 J.",
+        "hi": "A = 0.30 m रखने पर कुल ऊर्जा E = ½kA² = 9 J प्राप्त होती है।"
+      },
+      "steps": {
+        "en": [
+          "With A = 0.30 m, total energy E = ½kA² = 0.5 × 200 × (0.30)² = 9 J."
+        ],
+        "hi": [
+          "A = 0.30 m रखने पर कुल ऊर्जा E = ½kA² = 9 J प्राप्त होती है।"
+        ]
+      }
+    },
+    "physics-oscillations_Q139": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Reduced mass μ = m/2 = 6/2 kg, so ω = √(k/μ) = √(2×48/6) = 4 rad/s.",
+        "hi": "समानित द्रव्यमान μ = m/2 होने से ω = √(2k/m) = √(2×48/6) = 4 rad/s।"
+      },
+      "steps": {
+        "en": [
+          "Reduced mass μ = m/2 = 6/2 kg, so ω = √(k/μ) = √(2×48/6) = 4 rad/s."
+        ],
+        "hi": [
+          "समानित द्रव्यमान μ = m/2 होने से ω = √(2k/m) = √(2×48/6) = 4 rad/s।"
+        ]
+      }
+    },
+    "physics-oscillations_Q140": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Effective spring constant k_eff = d²U/dx² = 48 N/m, giving ω = √(k_eff/m) = √(48/3) = 4 rad/s.",
+        "hi": "प्रभावी बल नियतांक k_eff = d²U/dx² = 48 N/m, अतः ω = √(48/3) = 4 rad/s।"
+      },
+      "steps": {
+        "en": [
+          "Effective spring constant k_eff = d²U/dx² = 48 N/m, giving ω = √(k_eff/m) = √(48/3) = 4 rad/s."
+        ],
+        "hi": [
+          "प्रभावी बल नियतांक k_eff = d²U/dx² = 48 N/m, अतः ω = √(48/3) = 4 rad/s।"
+        ]
+      }
+    },
+    "physics-oscillations_Q141": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Comparing a = −169x with standard SHM a = −ω²x gives ω² = 169, hence ω = 13 rad/s.",
+        "hi": "a = −ω²x से तुलना करने पर ω² = 169, अतः ω = 13 rad/s।"
+      },
+      "steps": {
+        "en": [
+          "Comparing a = −169x with standard SHM a = −ω²x gives ω² = 169, hence ω = 13 rad/s."
+        ],
+        "hi": [
+          "a = −ω²x से तुलना करने पर ω² = 169, अतः ω = 13 rad/s।"
+        ]
+      }
+    },
+    "physics-oscillations_Q142": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Maximum speed in SHM is v_max = ωA = 8 × 12 = 96 cm/s.",
+        "hi": "अधिकतम चाल v_max = ωA = 8 × 12 = 96 cm/s।"
+      },
+      "steps": {
+        "en": [
+          "Maximum speed in SHM is v_max = ωA = 8 × 12 = 96 cm/s."
+        ],
+        "hi": [
+          "अधिकतम चाल v_max = ωA = 8 × 12 = 96 cm/s।"
+        ]
+      }
+    },
+    "physics-oscillations_Q143": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Natural angular frequency is ω = √(k/m) = √(48/3) = √16 = 4 rad/s.",
+        "hi": "प्राकृतिक कोणीय आवृत्ति ω = √(k/m) = √(48/3) = 4 rad/s।"
+      },
+      "steps": {
+        "en": [
+          "Natural angular frequency is ω = √(k/m) = √(48/3) = √16 = 4 rad/s."
+        ],
+        "hi": [
+          "प्राकृतिक कोणीय आवृत्ति ω = √(k/m) = √(48/3) = 4 rad/s।"
+        ]
+      }
+    },
+    "physics-oscillations_Q144": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "For springs in series, 1/k_eq = 1/400 + 1/400, yielding k_eq = (400×400)/(800) = 200 N/m.",
+        "hi": "श्रेणीक्रम में 1/k_eq = 1/400 + 1/400 से k_eq = 200 N/m प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "For springs in series, 1/k_eq = 1/400 + 1/400, yielding k_eq = (400×400)/(800) = 200 N/m."
+        ],
+        "hi": [
+          "श्रेणीक्रम में 1/k_eq = 1/400 + 1/400 से k_eq = 200 N/m प्राप्त होता है।"
+        ]
+      }
+    },
+    "physics-oscillations_Q145": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Using v = ω√(A² − x²) = 4√(75² − 21²) = 4 × 72 = 288 m/s.",
+        "hi": "v = ω√(A² − x²) = 4 × 72 = 288 m/s।"
+      },
+      "steps": {
+        "en": [
+          "Using v = ω√(A² − x²) = 4√(75² − 21²) = 4 × 72 = 288 m/s."
+        ],
+        "hi": [
+          "v = ω√(A² − x²) = 4 × 72 = 288 m/s।"
+        ]
+      }
+    },
+    "physics-oscillations_Q146": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Since U = ½k(A/7)² = E/49 and K = E − U = (48/49)E, the ratio K/U = 48.",
+        "hi": "U = E/49 तथा K = E − U होने से अनुपात K/U = 49 − 1 = 48।"
+      },
+      "steps": {
+        "en": [
+          "Since U = ½k(A/7)² = E/49 and K = E − U = (48/49)E, the ratio K/U = 48."
+        ],
+        "hi": [
+          "U = E/49 तथा K = E − U होने से अनुपात K/U = 49 − 1 = 48।"
+        ]
+      }
+    },
+    "physics-oscillations_Q147": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "From x = A sin(ωt) = A/2, ωt = π/6, so t = T/12 = 48/12 = 4 s.",
+        "hi": "x = A sin(ωt) = A/2 से ωt = π/6, अतः t = T/12 = 4 s।"
+      },
+      "steps": {
+        "en": [
+          "From x = A sin(ωt) = A/2, ωt = π/6, so t = T/12 = 48/12 = 4 s."
+        ],
+        "hi": [
+          "x = A sin(ωt) = A/2 से ωt = π/6, अतः t = T/12 = 4 s।"
+        ]
+      }
+    },
+    "physics-oscillations_Q148": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Since T ∝ √L, multiplying L by 9 multiplies T by √(9) = 3, giving 12 s.",
+        "hi": "T ∝ √L होने से लंबाई 9 गुना करने पर आवर्तकाल 3 × 4 = 12 s हो जाता है।"
+      },
+      "steps": {
+        "en": [
+          "Since T ∝ √L, multiplying L by 9 multiplies T by √(9) = 3, giving 12 s."
+        ],
+        "hi": [
+          "T ∝ √L होने से लंबाई 9 गुना करने पर आवर्तकाल 3 × 4 = 12 s हो जाता है।"
+        ]
+      }
+    },
+    "physics-oscillations_Q149": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "For Δφ = π/2, A_res = √(A₁² + A₂²) = √(18² + 24²) = 30 cm.",
+        "hi": "Δφ = π/2 के लिए परिणामी आयाम A = √(18² + 24²) = 30 cm।"
+      },
+      "steps": {
+        "en": [
+          "For Δφ = π/2, A_res = √(A₁² + A₂²) = √(18² + 24²) = 30 cm."
+        ],
+        "hi": [
+          "Δφ = π/2 के लिए परिणामी आयाम A = √(18² + 24²) = 30 cm।"
+        ]
+      }
+    },
+    "physics-oscillations_Q150": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "With A = 0.30 m, total energy E = ½kA² = 0.5 × 400 × (0.30)² = 18 J.",
+        "hi": "A = 0.30 m रखने पर कुल ऊर्जा E = ½kA² = 18 J प्राप्त होती है।"
+      },
+      "steps": {
+        "en": [
+          "With A = 0.30 m, total energy E = ½kA² = 0.5 × 400 × (0.30)² = 18 J."
+        ],
+        "hi": [
+          "A = 0.30 m रखने पर कुल ऊर्जा E = ½kA² = 18 J प्राप्त होती है।"
+        ]
+      }
+    },
+    "physics-oscillations_Q151": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "I_rim = mR² + mR² = 2mR² and d = R ⇒ l_eff = I/(md) = 2R = 2 m.",
+        "hi": "I_rim = mR² + mR² = 2mR² और d = R ⇒ l_eff = I/(md) = 2R = 2 m."
+      },
+      "steps": {
+        "en": [
+          "Use l_eff = I_pivot / (m d).",
+          "I_rim = mR² + mR² = 2mR² and d = R ⇒ l_eff = I/(md) = 2R = 2 m."
+        ],
+        "hi": [
+          "l_eff = I_pivot / (m d) का उपयोग करें।",
+          "I_rim = mR² + mR² = 2mR² and d = R ⇒ l_eff = I/(md) = 2R = 2 m."
+        ]
+      }
+    },
+    "physics-oscillations_Q152": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "A_net = √(A₁² + A₂² + 2A₁A₂ cos 60°) = √(3² + 5² + 3×5) = 7 cm.",
+        "hi": "परिणामी आयाम A_net = √(3² + 5² + 3×5) = 7 cm।"
+      },
+      "steps": {
+        "en": [
+          "Use phasor addition A_net² = A₁² + A₂² + 2A₁A₂ cos(π/3).",
+          "A_net = 7 cm."
+        ],
+        "hi": [
+          "सदिश योग नियम लागू करें।",
+          "A_net = 7 cm।"
+        ]
+      }
+    },
+    "physics-oscillations_Q153": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Reduced mass μ = m/2 = 7/2 kg, so ω = √(k/μ) = √(2×56/7) = 4 rad/s.",
+        "hi": "समानित द्रव्यमान μ = m/2 होने से ω = √(2k/m) = √(2×56/7) = 4 rad/s।"
+      },
+      "steps": {
+        "en": [
+          "Reduced mass μ = m/2 = 7/2 kg, so ω = √(k/μ) = √(2×56/7) = 4 rad/s."
+        ],
+        "hi": [
+          "समानित द्रव्यमान μ = m/2 होने से ω = √(2k/m) = √(2×56/7) = 4 rad/s।"
+        ]
+      }
+    },
+    "physics-oscillations_Q154": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Effective spring constant k_eff = d²U/dx² = 75 N/m, giving ω = √(k_eff/m) = √(75/3) = 5 rad/s.",
+        "hi": "प्रभावी बल नियतांक k_eff = d²U/dx² = 75 N/m, अतः ω = √(75/3) = 5 rad/s।"
+      },
+      "steps": {
+        "en": [
+          "Effective spring constant k_eff = d²U/dx² = 75 N/m, giving ω = √(k_eff/m) = √(75/3) = 5 rad/s."
+        ],
+        "hi": [
+          "प्रभावी बल नियतांक k_eff = d²U/dx² = 75 N/m, अतः ω = √(75/3) = 5 rad/s।"
+        ]
+      }
+    },
+    "physics-oscillations_Q155": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Comparing a = −196x with standard SHM a = −ω²x gives ω² = 196, hence ω = 14 rad/s.",
+        "hi": "a = −ω²x से तुलना करने पर ω² = 196, अतः ω = 14 rad/s।"
+      },
+      "steps": {
+        "en": [
+          "Comparing a = −196x with standard SHM a = −ω²x gives ω² = 196, hence ω = 14 rad/s."
+        ],
+        "hi": [
+          "a = −ω²x से तुलना करने पर ω² = 196, अतः ω = 14 rad/s।"
+        ]
+      }
+    },
+    "physics-oscillations_Q156": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Maximum speed in SHM is v_max = ωA = 3 × 14 = 42 cm/s.",
+        "hi": "अधिकतम चाल v_max = ωA = 3 × 14 = 42 cm/s।"
+      },
+      "steps": {
+        "en": [
+          "Maximum speed in SHM is v_max = ωA = 3 × 14 = 42 cm/s."
+        ],
+        "hi": [
+          "अधिकतम चाल v_max = ωA = 3 × 14 = 42 cm/s।"
+        ]
+      }
+    },
+    "physics-oscillations_Q157": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Natural angular frequency is ω = √(k/m) = √(64/4) = √16 = 4 rad/s.",
+        "hi": "प्राकृतिक कोणीय आवृत्ति ω = √(k/m) = √(64/4) = 4 rad/s।"
+      },
+      "steps": {
+        "en": [
+          "Natural angular frequency is ω = √(k/m) = √(64/4) = √16 = 4 rad/s."
+        ],
+        "hi": [
+          "प्राकृतिक कोणीय आवृत्ति ω = √(k/m) = √(64/4) = 4 rad/s।"
+        ]
+      }
+    },
+    "physics-oscillations_Q158": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "For springs in series, 1/k_eq = 1/100 + 1/500, yielding k_eq = (100×500)/(600) = 250/3 N/m.",
+        "hi": "श्रेणीक्रम में 1/k_eq = 1/100 + 1/500 से k_eq = 250/3 N/m प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "For springs in series, 1/k_eq = 1/100 + 1/500, yielding k_eq = (100×500)/(600) = 250/3 N/m."
+        ],
+        "hi": [
+          "श्रेणीक्रम में 1/k_eq = 1/100 + 1/500 से k_eq = 250/3 N/m प्राप्त होता है।"
+        ]
+      }
+    },
+    "physics-oscillations_Q159": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Using v = ω√(A² − x²) = 2√(20² − 12²) = 2 × 16 = 32 m/s.",
+        "hi": "v = ω√(A² − x²) = 2 × 16 = 32 m/s।"
+      },
+      "steps": {
+        "en": [
+          "Using v = ω√(A² − x²) = 2√(20² − 12²) = 2 × 16 = 32 m/s."
+        ],
+        "hi": [
+          "v = ω√(A² − x²) = 2 × 16 = 32 m/s।"
+        ]
+      }
+    },
+    "physics-oscillations_Q160": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Since U = ½k(A/2)² = E/4 and K = E − U = (3/4)E, the ratio K/U = 3.",
+        "hi": "U = E/4 तथा K = E − U होने से अनुपात K/U = 4 − 1 = 3।"
+      },
+      "steps": {
+        "en": [
+          "Since U = ½k(A/2)² = E/4 and K = E − U = (3/4)E, the ratio K/U = 3."
+        ],
+        "hi": [
+          "U = E/4 तथा K = E − U होने से अनुपात K/U = 4 − 1 = 3।"
+        ]
+      }
+    },
+    "physics-oscillations_Q161": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "From x = A sin(ωt) = A/2, ωt = π/6, so t = T/12 = 60/12 = 5 s.",
+        "hi": "x = A sin(ωt) = A/2 से ωt = π/6, अतः t = T/12 = 5 s।"
+      },
+      "steps": {
+        "en": [
+          "From x = A sin(ωt) = A/2, ωt = π/6, so t = T/12 = 60/12 = 5 s."
+        ],
+        "hi": [
+          "x = A sin(ωt) = A/2 से ωt = π/6, अतः t = T/12 = 5 s।"
+        ]
+      }
+    },
+    "physics-oscillations_Q162": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Since T ∝ √L, multiplying L by 16 multiplies T by √(16) = 4, giving 16 s.",
+        "hi": "T ∝ √L होने से लंबाई 16 गुना करने पर आवर्तकाल 4 × 4 = 16 s हो जाता है।"
+      },
+      "steps": {
+        "en": [
+          "Since T ∝ √L, multiplying L by 16 multiplies T by √(16) = 4, giving 16 s."
+        ],
+        "hi": [
+          "T ∝ √L होने से लंबाई 16 गुना करने पर आवर्तकाल 4 × 4 = 16 s हो जाता है।"
+        ]
+      }
+    },
+    "physics-oscillations_Q163": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "For Δφ = π/2, A_res = √(A₁² + A₂²) = √(12² + 16²) = 20 cm.",
+        "hi": "Δφ = π/2 के लिए परिणामी आयाम A = √(12² + 16²) = 20 cm।"
+      },
+      "steps": {
+        "en": [
+          "For Δφ = π/2, A_res = √(A₁² + A₂²) = √(12² + 16²) = 20 cm."
+        ],
+        "hi": [
+          "Δφ = π/2 के लिए परिणामी आयाम A = √(12² + 16²) = 20 cm।"
+        ]
+      }
+    },
+    "physics-oscillations_Q164": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "With A = 0.30 m, total energy E = ½kA² = 0.5 × 600 × (0.30)² = 27 J.",
+        "hi": "A = 0.30 m रखने पर कुल ऊर्जा E = ½kA² = 27 J प्राप्त होती है।"
+      },
+      "steps": {
+        "en": [
+          "With A = 0.30 m, total energy E = ½kA² = 0.5 × 600 × (0.30)² = 27 J."
+        ],
+        "hi": [
+          "A = 0.30 m रखने पर कुल ऊर्जा E = ½kA² = 27 J प्राप्त होती है।"
+        ]
+      }
+    },
+    "physics-oscillations_Q165": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Reduced mass μ = m/2 = 2/2 kg, so ω = √(k/μ) = √(2×25/2) = 5 rad/s.",
+        "hi": "समानित द्रव्यमान μ = m/2 होने से ω = √(2k/m) = √(2×25/2) = 5 rad/s।"
+      },
+      "steps": {
+        "en": [
+          "Reduced mass μ = m/2 = 2/2 kg, so ω = √(k/μ) = √(2×25/2) = 5 rad/s."
+        ],
+        "hi": [
+          "समानित द्रव्यमान μ = m/2 होने से ω = √(2k/m) = √(2×25/2) = 5 rad/s।"
+        ]
+      }
+    },
+    "physics-oscillations_Q166": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Effective spring constant k_eff = d²U/dx² = 108 N/m, giving ω = √(k_eff/m) = √(108/3) = 6 rad/s.",
+        "hi": "प्रभावी बल नियतांक k_eff = d²U/dx² = 108 N/m, अतः ω = √(108/3) = 6 rad/s।"
+      },
+      "steps": {
+        "en": [
+          "Effective spring constant k_eff = d²U/dx² = 108 N/m, giving ω = √(k_eff/m) = √(108/3) = 6 rad/s."
+        ],
+        "hi": [
+          "प्रभावी बल नियतांक k_eff = d²U/dx² = 108 N/m, अतः ω = √(108/3) = 6 rad/s।"
+        ]
+      }
+    },
+    "physics-oscillations_Q167": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Comparing a = −225x with standard SHM a = −ω²x gives ω² = 225, hence ω = 15 rad/s.",
+        "hi": "a = −ω²x से तुलना करने पर ω² = 225, अतः ω = 15 rad/s।"
+      },
+      "steps": {
+        "en": [
+          "Comparing a = −225x with standard SHM a = −ω²x gives ω² = 225, hence ω = 15 rad/s."
+        ],
+        "hi": [
+          "a = −ω²x से तुलना करने पर ω² = 225, अतः ω = 15 rad/s।"
+        ]
+      }
+    },
+    "physics-oscillations_Q168": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Maximum speed in SHM is v_max = ωA = 4 × 16 = 64 cm/s.",
+        "hi": "अधिकतम चाल v_max = ωA = 4 × 16 = 64 cm/s।"
+      },
+      "steps": {
+        "en": [
+          "Maximum speed in SHM is v_max = ωA = 4 × 16 = 64 cm/s."
+        ],
+        "hi": [
+          "अधिकतम चाल v_max = ωA = 4 × 16 = 64 cm/s।"
+        ]
+      }
+    },
+    "physics-oscillations_Q169": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Natural angular frequency is ω = √(k/m) = √(80/5) = √16 = 4 rad/s.",
+        "hi": "प्राकृतिक कोणीय आवृत्ति ω = √(k/m) = √(80/5) = 4 rad/s।"
+      },
+      "steps": {
+        "en": [
+          "Natural angular frequency is ω = √(k/m) = √(80/5) = √16 = 4 rad/s."
+        ],
+        "hi": [
+          "प्राकृतिक कोणीय आवृत्ति ω = √(k/m) = √(80/5) = 4 rad/s।"
+        ]
+      }
+    },
+    "physics-oscillations_Q170": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "For springs in series, 1/k_eq = 1/200 + 1/500, yielding k_eq = (200×500)/(700) = 1000/7 N/m.",
+        "hi": "श्रेणीक्रम में 1/k_eq = 1/200 + 1/500 से k_eq = 1000/7 N/m प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "For springs in series, 1/k_eq = 1/200 + 1/500, yielding k_eq = (200×500)/(700) = 1000/7 N/m."
+        ],
+        "hi": [
+          "श्रेणीक्रम में 1/k_eq = 1/200 + 1/500 से k_eq = 1000/7 N/m प्राप्त होता है।"
+        ]
+      }
+    },
+    "physics-oscillations_Q171": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Using v = ω√(A² − x²) = 3√(52² − 20²) = 3 × 48 = 144 m/s.",
+        "hi": "v = ω√(A² − x²) = 3 × 48 = 144 m/s।"
+      },
+      "steps": {
+        "en": [
+          "Using v = ω√(A² − x²) = 3√(52² − 20²) = 3 × 48 = 144 m/s."
+        ],
+        "hi": [
+          "v = ω√(A² − x²) = 3 × 48 = 144 m/s।"
+        ]
+      }
+    },
+    "physics-oscillations_Q172": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Since U = ½k(A/3)² = E/9 and K = E − U = (8/9)E, the ratio K/U = 8.",
+        "hi": "U = E/9 तथा K = E − U होने से अनुपात K/U = 9 − 1 = 8।"
+      },
+      "steps": {
+        "en": [
+          "Since U = ½k(A/3)² = E/9 and K = E − U = (8/9)E, the ratio K/U = 8."
+        ],
+        "hi": [
+          "U = E/9 तथा K = E − U होने से अनुपात K/U = 9 − 1 = 8।"
+        ]
+      }
+    },
+    "physics-oscillations_Q173": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "From x = A sin(ωt) = A/2, ωt = π/6, so t = T/12 = 72/12 = 6 s.",
+        "hi": "x = A sin(ωt) = A/2 से ωt = π/6, अतः t = T/12 = 6 s।"
+      },
+      "steps": {
+        "en": [
+          "From x = A sin(ωt) = A/2, ωt = π/6, so t = T/12 = 72/12 = 6 s."
+        ],
+        "hi": [
+          "x = A sin(ωt) = A/2 से ωt = π/6, अतः t = T/12 = 6 s।"
+        ]
+      }
+    },
+    "physics-oscillations_Q174": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Since T ∝ √L, multiplying L by 25 multiplies T by √(25) = 5, giving 20 s.",
+        "hi": "T ∝ √L होने से लंबाई 25 गुना करने पर आवर्तकाल 5 × 4 = 20 s हो जाता है।"
+      },
+      "steps": {
+        "en": [
+          "Since T ∝ √L, multiplying L by 25 multiplies T by √(25) = 5, giving 20 s."
+        ],
+        "hi": [
+          "T ∝ √L होने से लंबाई 25 गुना करने पर आवर्तकाल 5 × 4 = 20 s हो जाता है।"
+        ]
+      }
+    },
+    "physics-oscillations_Q175": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "For Δφ = π/2, A_res = √(A₁² + A₂²) = √(20² + 48²) = 52 cm.",
+        "hi": "Δφ = π/2 के लिए परिणामी आयाम A = √(20² + 48²) = 52 cm।"
+      },
+      "steps": {
+        "en": [
+          "For Δφ = π/2, A_res = √(A₁² + A₂²) = √(20² + 48²) = 52 cm."
+        ],
+        "hi": [
+          "Δφ = π/2 के लिए परिणामी आयाम A = √(20² + 48²) = 52 cm।"
+        ]
+      }
+    },
+    "physics-oscillations_Q176": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "With A = 0.30 m, total energy E = ½kA² = 0.5 × 800 × (0.30)² = 36 J.",
+        "hi": "A = 0.30 m रखने पर कुल ऊर्जा E = ½kA² = 36 J प्राप्त होती है।"
+      },
+      "steps": {
+        "en": [
+          "With A = 0.30 m, total energy E = ½kA² = 0.5 × 800 × (0.30)² = 36 J."
+        ],
+        "hi": [
+          "A = 0.30 m रखने पर कुल ऊर्जा E = ½kA² = 36 J प्राप्त होती है।"
+        ]
+      }
+    },
+    "physics-oscillations_Q177": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Effective spring constant k_eff = d²U/dx² = 147 N/m, giving ω = √(k_eff/m) = √(147/3) = 7 rad/s.",
+        "hi": "प्रभावी बल नियतांक k_eff = d²U/dx² = 147 N/m, अतः ω = √(147/3) = 7 rad/s।"
+      },
+      "steps": {
+        "en": [
+          "Effective spring constant k_eff = d²U/dx² = 147 N/m, giving ω = √(k_eff/m) = √(147/3) = 7 rad/s."
+        ],
+        "hi": [
+          "प्रभावी बल नियतांक k_eff = d²U/dx² = 147 N/m, अतः ω = √(147/3) = 7 rad/s।"
+        ]
+      }
+    },
+    "physics-oscillations_Q178": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Comparing a = −256x with standard SHM a = −ω²x gives ω² = 256, hence ω = 16 rad/s.",
+        "hi": "a = −ω²x से तुलना करने पर ω² = 256, अतः ω = 16 rad/s।"
+      },
+      "steps": {
+        "en": [
+          "Comparing a = −256x with standard SHM a = −ω²x gives ω² = 256, hence ω = 16 rad/s."
+        ],
+        "hi": [
+          "a = −ω²x से तुलना करने पर ω² = 256, अतः ω = 16 rad/s।"
+        ]
+      }
+    },
+    "physics-oscillations_Q179": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Maximum speed in SHM is v_max = ωA = 5 × 4 = 20 cm/s.",
+        "hi": "अधिकतम चाल v_max = ωA = 5 × 4 = 20 cm/s।"
+      },
+      "steps": {
+        "en": [
+          "Maximum speed in SHM is v_max = ωA = 5 × 4 = 20 cm/s."
+        ],
+        "hi": [
+          "अधिकतम चाल v_max = ωA = 5 × 4 = 20 cm/s।"
+        ]
+      }
+    },
+    "physics-oscillations_Q180": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Natural angular frequency is ω = √(k/m) = √(96/6) = √16 = 4 rad/s.",
+        "hi": "प्राकृतिक कोणीय आवृत्ति ω = √(k/m) = √(96/6) = 4 rad/s।"
+      },
+      "steps": {
+        "en": [
+          "Natural angular frequency is ω = √(k/m) = √(96/6) = √16 = 4 rad/s."
+        ],
+        "hi": [
+          "प्राकृतिक कोणीय आवृत्ति ω = √(k/m) = √(96/6) = 4 rad/s।"
+        ]
+      }
+    },
+    "physics-oscillations_Q181": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "For springs in series, 1/k_eq = 1/300 + 1/500, yielding k_eq = (300×500)/(800) = 375/2 N/m.",
+        "hi": "श्रेणीक्रम में 1/k_eq = 1/300 + 1/500 से k_eq = 375/2 N/m प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "For springs in series, 1/k_eq = 1/300 + 1/500, yielding k_eq = (300×500)/(800) = 375/2 N/m."
+        ],
+        "hi": [
+          "श्रेणीक्रम में 1/k_eq = 1/300 + 1/500 से k_eq = 375/2 N/m प्राप्त होता है।"
+        ]
+      }
+    },
+    "physics-oscillations_Q182": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Using v = ω√(A² − x²) = 4√(68² − 32²) = 4 × 60 = 240 m/s.",
+        "hi": "v = ω√(A² − x²) = 4 × 60 = 240 m/s।"
+      },
+      "steps": {
+        "en": [
+          "Using v = ω√(A² − x²) = 4√(68² − 32²) = 4 × 60 = 240 m/s."
+        ],
+        "hi": [
+          "v = ω√(A² − x²) = 4 × 60 = 240 m/s।"
+        ]
+      }
+    },
+    "physics-oscillations_Q183": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Since U = ½k(A/4)² = E/16 and K = E − U = (15/16)E, the ratio K/U = 15.",
+        "hi": "U = E/16 तथा K = E − U होने से अनुपात K/U = 16 − 1 = 15।"
+      },
+      "steps": {
+        "en": [
+          "Since U = ½k(A/4)² = E/16 and K = E − U = (15/16)E, the ratio K/U = 15."
+        ],
+        "hi": [
+          "U = E/16 तथा K = E − U होने से अनुपात K/U = 16 − 1 = 15।"
+        ]
+      }
+    },
+    "physics-oscillations_Q184": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "From x = A sin(ωt) = A/2, ωt = π/6, so t = T/12 = 84/12 = 7 s.",
+        "hi": "x = A sin(ωt) = A/2 से ωt = π/6, अतः t = T/12 = 7 s।"
+      },
+      "steps": {
+        "en": [
+          "From x = A sin(ωt) = A/2, ωt = π/6, so t = T/12 = 84/12 = 7 s."
+        ],
+        "hi": [
+          "x = A sin(ωt) = A/2 से ωt = π/6, अतः t = T/12 = 7 s।"
+        ]
+      }
+    },
+    "physics-oscillations_Q185": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Since T ∝ √L, multiplying L by 36 multiplies T by √(36) = 6, giving 24 s.",
+        "hi": "T ∝ √L होने से लंबाई 36 गुना करने पर आवर्तकाल 6 × 4 = 24 s हो जाता है।"
+      },
+      "steps": {
+        "en": [
+          "Since T ∝ √L, multiplying L by 36 multiplies T by √(36) = 6, giving 24 s."
+        ],
+        "hi": [
+          "T ∝ √L होने से लंबाई 36 गुना करने पर आवर्तकाल 6 × 4 = 24 s हो जाता है।"
+        ]
+      }
+    },
+    "physics-oscillations_Q186": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "For Δφ = π/2, A_res = √(A₁² + A₂²) = √(32² + 60²) = 68 cm.",
+        "hi": "Δφ = π/2 के लिए परिणामी आयाम A = √(32² + 60²) = 68 cm।"
+      },
+      "steps": {
+        "en": [
+          "For Δφ = π/2, A_res = √(A₁² + A₂²) = √(32² + 60²) = 68 cm."
+        ],
+        "hi": [
+          "Δφ = π/2 के लिए परिणामी आयाम A = √(32² + 60²) = 68 cm।"
+        ]
+      }
+    },
+    "physics-oscillations_Q187": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "With A = 0.30 m, total energy E = ½kA² = 0.5 × 1000 × (0.30)² = 45 J.",
+        "hi": "A = 0.30 m रखने पर कुल ऊर्जा E = ½kA² = 45 J प्राप्त होती है।"
+      },
+      "steps": {
+        "en": [
+          "With A = 0.30 m, total energy E = ½kA² = 0.5 × 1000 × (0.30)² = 45 J."
+        ],
+        "hi": [
+          "A = 0.30 m रखने पर कुल ऊर्जा E = ½kA² = 45 J प्राप्त होती है।"
+        ]
+      }
+    },
+    "physics-oscillations_Q188": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Reduced mass μ = m/2 = 4/2 kg, so ω = √(k/μ) = √(2×50/4) = 5 rad/s.",
+        "hi": "समानित द्रव्यमान μ = m/2 होने से ω = √(2k/m) = √(2×50/4) = 5 rad/s।"
+      },
+      "steps": {
+        "en": [
+          "Reduced mass μ = m/2 = 4/2 kg, so ω = √(k/μ) = √(2×50/4) = 5 rad/s."
+        ],
+        "hi": [
+          "समानित द्रव्यमान μ = m/2 होने से ω = √(2k/m) = √(2×50/4) = 5 rad/s।"
+        ]
+      }
+    },
+    "physics-oscillations_Q189": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Effective spring constant k_eff = d²U/dx² = 192 N/m, giving ω = √(k_eff/m) = √(192/3) = 8 rad/s.",
+        "hi": "प्रभावी बल नियतांक k_eff = d²U/dx² = 192 N/m, अतः ω = √(192/3) = 8 rad/s।"
+      },
+      "steps": {
+        "en": [
+          "Effective spring constant k_eff = d²U/dx² = 192 N/m, giving ω = √(k_eff/m) = √(192/3) = 8 rad/s."
+        ],
+        "hi": [
+          "प्रभावी बल नियतांक k_eff = d²U/dx² = 192 N/m, अतः ω = √(192/3) = 8 rad/s।"
+        ]
+      }
+    },
+    "physics-oscillations_Q190": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Comparing a = −289x with standard SHM a = −ω²x gives ω² = 289, hence ω = 17 rad/s.",
+        "hi": "a = −ω²x से तुलना करने पर ω² = 289, अतः ω = 17 rad/s।"
+      },
+      "steps": {
+        "en": [
+          "Comparing a = −289x with standard SHM a = −ω²x gives ω² = 289, hence ω = 17 rad/s."
+        ],
+        "hi": [
+          "a = −ω²x से तुलना करने पर ω² = 289, अतः ω = 17 rad/s।"
+        ]
+      }
+    },
+    "physics-oscillations_Q191": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Maximum speed in SHM is v_max = ωA = 6 × 6 = 36 cm/s.",
+        "hi": "अधिकतम चाल v_max = ωA = 6 × 6 = 36 cm/s।"
+      },
+      "steps": {
+        "en": [
+          "Maximum speed in SHM is v_max = ωA = 6 × 6 = 36 cm/s."
+        ],
+        "hi": [
+          "अधिकतम चाल v_max = ωA = 6 × 6 = 36 cm/s।"
+        ]
+      }
+    },
+    "physics-oscillations_Q192": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Natural angular frequency is ω = √(k/m) = √(50/2) = √25 = 5 rad/s.",
+        "hi": "प्राकृतिक कोणीय आवृत्ति ω = √(k/m) = √(50/2) = 5 rad/s।"
+      },
+      "steps": {
+        "en": [
+          "Natural angular frequency is ω = √(k/m) = √(50/2) = √25 = 5 rad/s."
+        ],
+        "hi": [
+          "प्राकृतिक कोणीय आवृत्ति ω = √(k/m) = √(50/2) = 5 rad/s।"
+        ]
+      }
+    },
+    "physics-oscillations_Q193": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "For springs in series, 1/k_eq = 1/400 + 1/500, yielding k_eq = (400×500)/(900) = 2000/9 N/m.",
+        "hi": "श्रेणीक्रम में 1/k_eq = 1/400 + 1/500 से k_eq = 2000/9 N/m प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "For springs in series, 1/k_eq = 1/400 + 1/500, yielding k_eq = (400×500)/(900) = 2000/9 N/m."
+        ],
+        "hi": [
+          "श्रेणीक्रम में 1/k_eq = 1/400 + 1/500 से k_eq = 2000/9 N/m प्राप्त होता है।"
+        ]
+      }
+    },
+    "physics-oscillations_Q194": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Using v = ω√(A² − x²) = 2√(100² − 28²) = 2 × 96 = 192 m/s.",
+        "hi": "v = ω√(A² − x²) = 2 × 96 = 192 m/s।"
+      },
+      "steps": {
+        "en": [
+          "Using v = ω√(A² − x²) = 2√(100² − 28²) = 2 × 96 = 192 m/s."
+        ],
+        "hi": [
+          "v = ω√(A² − x²) = 2 × 96 = 192 m/s।"
+        ]
+      }
+    },
+    "physics-oscillations_Q195": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Since U = ½k(A/5)² = E/25 and K = E − U = (24/25)E, the ratio K/U = 24.",
+        "hi": "U = E/25 तथा K = E − U होने से अनुपात K/U = 25 − 1 = 24।"
+      },
+      "steps": {
+        "en": [
+          "Since U = ½k(A/5)² = E/25 and K = E − U = (24/25)E, the ratio K/U = 24."
+        ],
+        "hi": [
+          "U = E/25 तथा K = E − U होने से अनुपात K/U = 25 − 1 = 24।"
+        ]
+      }
+    },
+    "physics-oscillations_Q196": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "From x = A sin(ωt) = A/2, ωt = π/6, so t = T/12 = 96/12 = 8 s.",
+        "hi": "x = A sin(ωt) = A/2 से ωt = π/6, अतः t = T/12 = 8 s।"
+      },
+      "steps": {
+        "en": [
+          "From x = A sin(ωt) = A/2, ωt = π/6, so t = T/12 = 96/12 = 8 s."
+        ],
+        "hi": [
+          "x = A sin(ωt) = A/2 से ωt = π/6, अतः t = T/12 = 8 s।"
+        ]
+      }
+    },
+    "physics-oscillations_Q197": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Since T ∝ √L, multiplying L by 4 multiplies T by √(4) = 2, giving 10 s.",
+        "hi": "T ∝ √L होने से लंबाई 4 गुना करने पर आवर्तकाल 2 × 5 = 10 s हो जाता है।"
+      },
+      "steps": {
+        "en": [
+          "Since T ∝ √L, multiplying L by 4 multiplies T by √(4) = 2, giving 10 s."
+        ],
+        "hi": [
+          "T ∝ √L होने से लंबाई 4 गुना करने पर आवर्तकाल 2 × 5 = 10 s हो जाता है।"
+        ]
+      }
+    },
+    "physics-oscillations_Q198": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "For Δφ = π/2, A_res = √(A₁² + A₂²) = √(24² + 32²) = 40 cm.",
+        "hi": "Δφ = π/2 के लिए परिणामी आयाम A = √(24² + 32²) = 40 cm।"
+      },
+      "steps": {
+        "en": [
+          "For Δφ = π/2, A_res = √(A₁² + A₂²) = √(24² + 32²) = 40 cm."
+        ],
+        "hi": [
+          "Δφ = π/2 के लिए परिणामी आयाम A = √(24² + 32²) = 40 cm।"
+        ]
+      }
+    },
+    "physics-oscillations_Q199": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "With A = 0.40 m, total energy E = ½kA² = 0.5 × 200 × (0.40)² = 16 J.",
+        "hi": "A = 0.40 m रखने पर कुल ऊर्जा E = ½kA² = 16 J प्राप्त होती है।"
+      },
+      "steps": {
+        "en": [
+          "With A = 0.40 m, total energy E = ½kA² = 0.5 × 200 × (0.40)² = 16 J."
+        ],
+        "hi": [
+          "A = 0.40 m रखने पर कुल ऊर्जा E = ½kA² = 16 J प्राप्त होती है।"
+        ]
+      }
+    },
+    "physics-oscillations_Q200": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Effective spring constant k_eff = d²U/dx² = 243 N/m, giving ω = √(k_eff/m) = √(243/3) = 9 rad/s.",
+        "hi": "प्रभावी बल नियतांक k_eff = d²U/dx² = 243 N/m, अतः ω = √(243/3) = 9 rad/s।"
+      },
+      "steps": {
+        "en": [
+          "Effective spring constant k_eff = d²U/dx² = 243 N/m, giving ω = √(k_eff/m) = √(243/3) = 9 rad/s."
+        ],
+        "hi": [
+          "प्रभावी बल नियतांक k_eff = d²U/dx² = 243 N/m, अतः ω = √(243/3) = 9 rad/s।"
+        ]
+      }
+    },
+    "physics-oscillations_Q201": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Comparing a = −324x with standard SHM a = −ω²x gives ω² = 324, hence ω = 18 rad/s.",
+        "hi": "a = −ω²x से तुलना करने पर ω² = 324, अतः ω = 18 rad/s।"
+      },
+      "steps": {
+        "en": [
+          "Comparing a = −324x with standard SHM a = −ω²x gives ω² = 324, hence ω = 18 rad/s."
+        ],
+        "hi": [
+          "a = −ω²x से तुलना करने पर ω² = 324, अतः ω = 18 rad/s।"
+        ]
+      }
+    },
+    "physics-oscillations_Q202": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Maximum speed in SHM is v_max = ωA = 7 × 8 = 56 cm/s.",
+        "hi": "अधिकतम चाल v_max = ωA = 7 × 8 = 56 cm/s।"
+      },
+      "steps": {
+        "en": [
+          "Maximum speed in SHM is v_max = ωA = 7 × 8 = 56 cm/s."
+        ],
+        "hi": [
+          "अधिकतम चाल v_max = ωA = 7 × 8 = 56 cm/s।"
+        ]
+      }
+    },
+    "physics-oscillations_Q203": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Natural angular frequency is ω = √(k/m) = √(75/3) = √25 = 5 rad/s.",
+        "hi": "प्राकृतिक कोणीय आवृत्ति ω = √(k/m) = √(75/3) = 5 rad/s।"
+      },
+      "steps": {
+        "en": [
+          "Natural angular frequency is ω = √(k/m) = √(75/3) = √25 = 5 rad/s."
+        ],
+        "hi": [
+          "प्राकृतिक कोणीय आवृत्ति ω = √(k/m) = √(75/3) = 5 rad/s।"
+        ]
+      }
+    },
+    "physics-oscillations_Q204": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "For springs in series, 1/k_eq = 1/100 + 1/200, yielding k_eq = (100×200)/(300) = 200/3 N/m.",
+        "hi": "श्रेणीक्रम में 1/k_eq = 1/100 + 1/200 से k_eq = 200/3 N/m प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "For springs in series, 1/k_eq = 1/100 + 1/200, yielding k_eq = (100×200)/(300) = 200/3 N/m."
+        ],
+        "hi": [
+          "श्रेणीक्रम में 1/k_eq = 1/100 + 1/200 से k_eq = 200/3 N/m प्राप्त होता है।"
+        ]
+      }
+    },
+    "physics-oscillations_Q205": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Using v = ω√(A² − x²) = 3√(25² − 15²) = 3 × 20 = 60 m/s.",
+        "hi": "v = ω√(A² − x²) = 3 × 20 = 60 m/s।"
+      },
+      "steps": {
+        "en": [
+          "Using v = ω√(A² − x²) = 3√(25² − 15²) = 3 × 20 = 60 m/s."
+        ],
+        "hi": [
+          "v = ω√(A² − x²) = 3 × 20 = 60 m/s।"
+        ]
+      }
+    },
+    "physics-oscillations_Q206": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Since U = ½k(A/6)² = E/36 and K = E − U = (35/36)E, the ratio K/U = 35.",
+        "hi": "U = E/36 तथा K = E − U होने से अनुपात K/U = 36 − 1 = 35।"
+      },
+      "steps": {
+        "en": [
+          "Since U = ½k(A/6)² = E/36 and K = E − U = (35/36)E, the ratio K/U = 35."
+        ],
+        "hi": [
+          "U = E/36 तथा K = E − U होने से अनुपात K/U = 36 − 1 = 35।"
+        ]
+      }
+    },
+    "physics-oscillations_Q207": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "From x = A sin(ωt) = A/2, ωt = π/6, so t = T/12 = 12/12 = 1 s.",
+        "hi": "x = A sin(ωt) = A/2 से ωt = π/6, अतः t = T/12 = 1 s।"
+      },
+      "steps": {
+        "en": [
+          "From x = A sin(ωt) = A/2, ωt = π/6, so t = T/12 = 12/12 = 1 s."
+        ],
+        "hi": [
+          "x = A sin(ωt) = A/2 से ωt = π/6, अतः t = T/12 = 1 s।"
+        ]
+      }
+    },
+    "physics-oscillations_Q208": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Since T ∝ √L, multiplying L by 9 multiplies T by √(9) = 3, giving 15 s.",
+        "hi": "T ∝ √L होने से लंबाई 9 गुना करने पर आवर्तकाल 3 × 5 = 15 s हो जाता है।"
+      },
+      "steps": {
+        "en": [
+          "Since T ∝ √L, multiplying L by 9 multiplies T by √(9) = 3, giving 15 s."
+        ],
+        "hi": [
+          "T ∝ √L होने से लंबाई 9 गुना करने पर आवर्तकाल 3 × 5 = 15 s हो जाता है।"
+        ]
+      }
+    },
+    "physics-oscillations_Q209": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "For Δφ = π/2, A_res = √(A₁² + A₂²) = √(15² + 20²) = 25 cm.",
+        "hi": "Δφ = π/2 के लिए परिणामी आयाम A = √(15² + 20²) = 25 cm।"
+      },
+      "steps": {
+        "en": [
+          "For Δφ = π/2, A_res = √(A₁² + A₂²) = √(15² + 20²) = 25 cm."
+        ],
+        "hi": [
+          "Δφ = π/2 के लिए परिणामी आयाम A = √(15² + 20²) = 25 cm।"
+        ]
+      }
+    },
+    "physics-oscillations_Q210": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "With A = 0.40 m, total energy E = ½kA² = 0.5 × 400 × (0.40)² = 32 J.",
+        "hi": "A = 0.40 m रखने पर कुल ऊर्जा E = ½kA² = 32 J प्राप्त होती है।"
+      },
+      "steps": {
+        "en": [
+          "With A = 0.40 m, total energy E = ½kA² = 0.5 × 400 × (0.40)² = 32 J."
+        ],
+        "hi": [
+          "A = 0.40 m रखने पर कुल ऊर्जा E = ½kA² = 32 J प्राप्त होती है।"
+        ]
+      }
+    },
+    "physics-oscillations_Q211": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Reduced mass μ = m/2 = 6/2 kg, so ω = √(k/μ) = √(2×75/6) = 5 rad/s.",
+        "hi": "समानित द्रव्यमान μ = m/2 होने से ω = √(2k/m) = √(2×75/6) = 5 rad/s।"
+      },
+      "steps": {
+        "en": [
+          "Reduced mass μ = m/2 = 6/2 kg, so ω = √(k/μ) = √(2×75/6) = 5 rad/s."
+        ],
+        "hi": [
+          "समानित द्रव्यमान μ = m/2 होने से ω = √(2k/m) = √(2×75/6) = 5 rad/s।"
+        ]
+      }
+    },
+    "physics-oscillations_Q212": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Effective spring constant k_eff = d²U/dx² = 16 N/m, giving ω = √(k_eff/m) = √(16/4) = 2 rad/s.",
+        "hi": "प्रभावी बल नियतांक k_eff = d²U/dx² = 16 N/m, अतः ω = √(16/4) = 2 rad/s।"
+      },
+      "steps": {
+        "en": [
+          "Effective spring constant k_eff = d²U/dx² = 16 N/m, giving ω = √(k_eff/m) = √(16/4) = 2 rad/s."
+        ],
+        "hi": [
+          "प्रभावी बल नियतांक k_eff = d²U/dx² = 16 N/m, अतः ω = √(16/4) = 2 rad/s।"
+        ]
+      }
+    },
+    "physics-oscillations_Q213": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Comparing a = −361x with standard SHM a = −ω²x gives ω² = 361, hence ω = 19 rad/s.",
+        "hi": "a = −ω²x से तुलना करने पर ω² = 361, अतः ω = 19 rad/s।"
+      },
+      "steps": {
+        "en": [
+          "Comparing a = −361x with standard SHM a = −ω²x gives ω² = 361, hence ω = 19 rad/s."
+        ],
+        "hi": [
+          "a = −ω²x से तुलना करने पर ω² = 361, अतः ω = 19 rad/s।"
+        ]
+      }
+    },
+    "physics-oscillations_Q214": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Maximum speed in SHM is v_max = ωA = 8 × 10 = 80 cm/s.",
+        "hi": "अधिकतम चाल v_max = ωA = 8 × 10 = 80 cm/s।"
+      },
+      "steps": {
+        "en": [
+          "Maximum speed in SHM is v_max = ωA = 8 × 10 = 80 cm/s."
+        ],
+        "hi": [
+          "अधिकतम चाल v_max = ωA = 8 × 10 = 80 cm/s।"
+        ]
+      }
+    },
+    "physics-oscillations_Q215": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Natural angular frequency is ω = √(k/m) = √(100/4) = √25 = 5 rad/s.",
+        "hi": "प्राकृतिक कोणीय आवृत्ति ω = √(k/m) = √(100/4) = 5 rad/s।"
+      },
+      "steps": {
+        "en": [
+          "Natural angular frequency is ω = √(k/m) = √(100/4) = √25 = 5 rad/s."
+        ],
+        "hi": [
+          "प्राकृतिक कोणीय आवृत्ति ω = √(k/m) = √(100/4) = 5 rad/s।"
+        ]
+      }
+    },
+    "physics-oscillations_Q216": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "For springs in series, 1/k_eq = 1/200 + 1/200, yielding k_eq = (200×200)/(400) = 100 N/m.",
+        "hi": "श्रेणीक्रम में 1/k_eq = 1/200 + 1/200 से k_eq = 100 N/m प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "For springs in series, 1/k_eq = 1/200 + 1/200, yielding k_eq = (200×200)/(400) = 100 N/m."
+        ],
+        "hi": [
+          "श्रेणीक्रम में 1/k_eq = 1/200 + 1/200 से k_eq = 100 N/m प्राप्त होता है।"
+        ]
+      }
+    },
+    "physics-oscillations_Q217": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Using v = ω√(A² − x²) = 4√(65² − 25²) = 4 × 60 = 240 m/s.",
+        "hi": "v = ω√(A² − x²) = 4 × 60 = 240 m/s।"
+      },
+      "steps": {
+        "en": [
+          "Using v = ω√(A² − x²) = 4√(65² − 25²) = 4 × 60 = 240 m/s."
+        ],
+        "hi": [
+          "v = ω√(A² − x²) = 4 × 60 = 240 m/s।"
+        ]
+      }
+    },
+    "physics-oscillations_Q218": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Since U = ½k(A/7)² = E/49 and K = E − U = (48/49)E, the ratio K/U = 48.",
+        "hi": "U = E/49 तथा K = E − U होने से अनुपात K/U = 49 − 1 = 48।"
+      },
+      "steps": {
+        "en": [
+          "Since U = ½k(A/7)² = E/49 and K = E − U = (48/49)E, the ratio K/U = 48."
+        ],
+        "hi": [
+          "U = E/49 तथा K = E − U होने से अनुपात K/U = 49 − 1 = 48।"
+        ]
+      }
+    },
+    "physics-oscillations_Q219": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "From x = A sin(ωt) = A/2, ωt = π/6, so t = T/12 = 24/12 = 2 s.",
+        "hi": "x = A sin(ωt) = A/2 से ωt = π/6, अतः t = T/12 = 2 s।"
+      },
+      "steps": {
+        "en": [
+          "From x = A sin(ωt) = A/2, ωt = π/6, so t = T/12 = 24/12 = 2 s."
+        ],
+        "hi": [
+          "x = A sin(ωt) = A/2 से ωt = π/6, अतः t = T/12 = 2 s।"
+        ]
+      }
+    },
+    "physics-oscillations_Q220": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Since T ∝ √L, multiplying L by 16 multiplies T by √(16) = 4, giving 20 s.",
+        "hi": "T ∝ √L होने से लंबाई 16 गुना करने पर आवर्तकाल 4 × 5 = 20 s हो जाता है।"
+      },
+      "steps": {
+        "en": [
+          "Since T ∝ √L, multiplying L by 16 multiplies T by √(16) = 4, giving 20 s."
+        ],
+        "hi": [
+          "T ∝ √L होने से लंबाई 16 गुना करने पर आवर्तकाल 4 × 5 = 20 s हो जाता है।"
+        ]
+      }
+    },
+    "physics-oscillations_Q221": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "For Δφ = π/2, A_res = √(A₁² + A₂²) = √(25² + 60²) = 65 cm.",
+        "hi": "Δφ = π/2 के लिए परिणामी आयाम A = √(25² + 60²) = 65 cm।"
+      },
+      "steps": {
+        "en": [
+          "For Δφ = π/2, A_res = √(A₁² + A₂²) = √(25² + 60²) = 65 cm."
+        ],
+        "hi": [
+          "Δφ = π/2 के लिए परिणामी आयाम A = √(25² + 60²) = 65 cm।"
+        ]
+      }
+    },
+    "physics-oscillations_Q222": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "With A = 0.40 m, total energy E = ½kA² = 0.5 × 600 × (0.40)² = 48 J.",
+        "hi": "A = 0.40 m रखने पर कुल ऊर्जा E = ½kA² = 48 J प्राप्त होती है।"
+      },
+      "steps": {
+        "en": [
+          "With A = 0.40 m, total energy E = ½kA² = 0.5 × 600 × (0.40)² = 48 J."
+        ],
+        "hi": [
+          "A = 0.40 m रखने पर कुल ऊर्जा E = ½kA² = 48 J प्राप्त होती है।"
+        ]
+      }
+    },
+    "physics-oscillations_Q223": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Effective spring constant k_eff = d²U/dx² = 36 N/m, giving ω = √(k_eff/m) = √(36/4) = 3 rad/s.",
+        "hi": "प्रभावी बल नियतांक k_eff = d²U/dx² = 36 N/m, अतः ω = √(36/4) = 3 rad/s।"
+      },
+      "steps": {
+        "en": [
+          "Effective spring constant k_eff = d²U/dx² = 36 N/m, giving ω = √(k_eff/m) = √(36/4) = 3 rad/s."
+        ],
+        "hi": [
+          "प्रभावी बल नियतांक k_eff = d²U/dx² = 36 N/m, अतः ω = √(36/4) = 3 rad/s।"
+        ]
+      }
+    },
+    "physics-oscillations_Q224": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Comparing a = −400x with standard SHM a = −ω²x gives ω² = 400, hence ω = 20 rad/s.",
+        "hi": "a = −ω²x से तुलना करने पर ω² = 400, अतः ω = 20 rad/s।"
+      },
+      "steps": {
+        "en": [
+          "Comparing a = −400x with standard SHM a = −ω²x gives ω² = 400, hence ω = 20 rad/s."
+        ],
+        "hi": [
+          "a = −ω²x से तुलना करने पर ω² = 400, अतः ω = 20 rad/s।"
+        ]
+      }
+    },
+    "physics-oscillations_Q225": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Maximum speed in SHM is v_max = ωA = 3 × 12 = 36 cm/s.",
+        "hi": "अधिकतम चाल v_max = ωA = 3 × 12 = 36 cm/s।"
+      },
+      "steps": {
+        "en": [
+          "Maximum speed in SHM is v_max = ωA = 3 × 12 = 36 cm/s."
+        ],
+        "hi": [
+          "अधिकतम चाल v_max = ωA = 3 × 12 = 36 cm/s।"
+        ]
+      }
+    },
+    "physics-oscillations_Q226": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Using reduced mass μ = m₁m₂/(m₁ + m₂) = 8/6 kg, ω = √(k/μ) = √(48/(8/6)) = 6 rad/s.",
+        "hi": "समानित द्रव्यमान μ = m₁m₂/(m₁ + m₂) से ω = √(k/μ) = 6 rad/s।"
+      },
+      "steps": {
+        "en": [
+          "Compute reduced mass μ = m₁m₂/(m₁ + m₂).",
+          "ω = √(k/μ) = 6 rad/s."
+        ],
+        "hi": [
+          "समानित द्रव्यमान μ निकालें।",
+          "ω = 6 rad/s।"
+        ]
+      }
+    },
+    "physics-oscillations_Q227": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Total energy E = ½Mv² + ½(½MR²)(v/R)² + ½kx² = (3/4)Mv² + ½kx². Differentiating gives (3/2)Ma + kx = 0 ⇒ ω = √(2k/3M) = 4 rad/s.",
+        "hi": "कुल ऊर्जा E = (3/4)Mv² + ½kx² से ω = √(2k/3M) = 4 rad/s।"
+      },
+      "steps": {
+        "en": [
+          "Write E = (3/4)Mv² + ½kx² for pure rolling solid cylinder.",
+          "ω = √(2k/3M) = 4 rad/s."
+        ],
+        "hi": [
+          "शुद्ध लोटनिक बेलन के लिए E = (3/4)Mv² + ½kx² लिखें।",
+          "ω = 4 rad/s।"
+        ]
+      }
+    },
+    "physics-oscillations_Q228": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Natural angular frequency is ω = √(k/m) = √(125/5) = √25 = 5 rad/s.",
+        "hi": "प्राकृतिक कोणीय आवृत्ति ω = √(k/m) = √(125/5) = 5 rad/s।"
+      },
+      "steps": {
+        "en": [
+          "Natural angular frequency is ω = √(k/m) = √(125/5) = √25 = 5 rad/s."
+        ],
+        "hi": [
+          "प्राकृतिक कोणीय आवृत्ति ω = √(k/m) = √(125/5) = 5 rad/s।"
+        ]
+      }
+    },
+    "physics-oscillations_Q229": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "For springs in series, 1/k_eq = 1/300 + 1/200, yielding k_eq = (300×200)/(500) = 120 N/m.",
+        "hi": "श्रेणीक्रम में 1/k_eq = 1/300 + 1/200 से k_eq = 120 N/m प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "For springs in series, 1/k_eq = 1/300 + 1/200, yielding k_eq = (300×200)/(500) = 120 N/m."
+        ],
+        "hi": [
+          "श्रेणीक्रम में 1/k_eq = 1/300 + 1/200 से k_eq = 120 N/m प्राप्त होता है।"
+        ]
+      }
+    },
+    "physics-oscillations_Q230": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Using v = ω√(A² − x²) = 2√(85² − 40²) = 2 × 75 = 150 m/s.",
+        "hi": "v = ω√(A² − x²) = 2 × 75 = 150 m/s।"
+      },
+      "steps": {
+        "en": [
+          "Using v = ω√(A² − x²) = 2√(85² − 40²) = 2 × 75 = 150 m/s."
+        ],
+        "hi": [
+          "v = ω√(A² − x²) = 2 × 75 = 150 m/s।"
+        ]
+      }
+    },
+    "physics-oscillations_Q231": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Since U = ½k(A/2)² = E/4 and K = E − U = (3/4)E, the ratio K/U = 3.",
+        "hi": "U = E/4 तथा K = E − U होने से अनुपात K/U = 4 − 1 = 3।"
+      },
+      "steps": {
+        "en": [
+          "Since U = ½k(A/2)² = E/4 and K = E − U = (3/4)E, the ratio K/U = 3."
+        ],
+        "hi": [
+          "U = E/4 तथा K = E − U होने से अनुपात K/U = 4 − 1 = 3।"
+        ]
+      }
+    },
+    "physics-oscillations_Q232": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "From x = A sin(ωt) = A/2, ωt = π/6, so t = T/12 = 36/12 = 3 s.",
+        "hi": "x = A sin(ωt) = A/2 से ωt = π/6, अतः t = T/12 = 3 s।"
+      },
+      "steps": {
+        "en": [
+          "From x = A sin(ωt) = A/2, ωt = π/6, so t = T/12 = 36/12 = 3 s."
+        ],
+        "hi": [
+          "x = A sin(ωt) = A/2 से ωt = π/6, अतः t = T/12 = 3 s।"
+        ]
+      }
+    },
+    "physics-oscillations_Q233": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Since T ∝ √L, multiplying L by 25 multiplies T by √(25) = 5, giving 25 s.",
+        "hi": "T ∝ √L होने से लंबाई 25 गुना करने पर आवर्तकाल 5 × 5 = 25 s हो जाता है।"
+      },
+      "steps": {
+        "en": [
+          "Since T ∝ √L, multiplying L by 25 multiplies T by √(25) = 5, giving 25 s."
+        ],
+        "hi": [
+          "T ∝ √L होने से लंबाई 25 गुना करने पर आवर्तकाल 5 × 5 = 25 s हो जाता है।"
+        ]
+      }
+    },
+    "physics-oscillations_Q234": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "For Δφ = π/2, A_res = √(A₁² + A₂²) = √(40² + 75²) = 85 cm.",
+        "hi": "Δφ = π/2 के लिए परिणामी आयाम A = √(40² + 75²) = 85 cm।"
+      },
+      "steps": {
+        "en": [
+          "For Δφ = π/2, A_res = √(A₁² + A₂²) = √(40² + 75²) = 85 cm."
+        ],
+        "hi": [
+          "Δφ = π/2 के लिए परिणामी आयाम A = √(40² + 75²) = 85 cm।"
+        ]
+      }
+    },
+    "physics-oscillations_Q235": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "With A = 0.40 m, total energy E = ½kA² = 0.5 × 800 × (0.40)² = 64 J.",
+        "hi": "A = 0.40 m रखने पर कुल ऊर्जा E = ½kA² = 64 J प्राप्त होती है।"
+      },
+      "steps": {
+        "en": [
+          "With A = 0.40 m, total energy E = ½kA² = 0.5 × 800 × (0.40)² = 64 J."
+        ],
+        "hi": [
+          "A = 0.40 m रखने पर कुल ऊर्जा E = ½kA² = 64 J प्राप्त होती है।"
+        ]
+      }
+    },
+    "physics-oscillations_Q236": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Reduced mass μ = m/2 = 2/2 kg, so ω = √(k/μ) = √(2×36/2) = 6 rad/s.",
+        "hi": "समानित द्रव्यमान μ = m/2 होने से ω = √(2k/m) = √(2×36/2) = 6 rad/s।"
+      },
+      "steps": {
+        "en": [
+          "Reduced mass μ = m/2 = 2/2 kg, so ω = √(k/μ) = √(2×36/2) = 6 rad/s."
+        ],
+        "hi": [
+          "समानित द्रव्यमान μ = m/2 होने से ω = √(2k/m) = √(2×36/2) = 6 rad/s।"
+        ]
+      }
+    },
+    "physics-oscillations_Q237": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Effective spring constant k_eff = d²U/dx² = 64 N/m, giving ω = √(k_eff/m) = √(64/4) = 4 rad/s.",
+        "hi": "प्रभावी बल नियतांक k_eff = d²U/dx² = 64 N/m, अतः ω = √(64/4) = 4 rad/s।"
+      },
+      "steps": {
+        "en": [
+          "Effective spring constant k_eff = d²U/dx² = 64 N/m, giving ω = √(k_eff/m) = √(64/4) = 4 rad/s."
+        ],
+        "hi": [
+          "प्रभावी बल नियतांक k_eff = d²U/dx² = 64 N/m, अतः ω = √(64/4) = 4 rad/s।"
+        ]
+      }
+    },
+    "physics-oscillations_Q238": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Comparing a = −441x with standard SHM a = −ω²x gives ω² = 441, hence ω = 21 rad/s.",
+        "hi": "a = −ω²x से तुलना करने पर ω² = 441, अतः ω = 21 rad/s।"
+      },
+      "steps": {
+        "en": [
+          "Comparing a = −441x with standard SHM a = −ω²x gives ω² = 441, hence ω = 21 rad/s."
+        ],
+        "hi": [
+          "a = −ω²x से तुलना करने पर ω² = 441, अतः ω = 21 rad/s।"
+        ]
+      }
+    },
+    "physics-oscillations_Q239": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Maximum speed in SHM is v_max = ωA = 4 × 14 = 56 cm/s.",
+        "hi": "अधिकतम चाल v_max = ωA = 4 × 14 = 56 cm/s।"
+      },
+      "steps": {
+        "en": [
+          "Maximum speed in SHM is v_max = ωA = 4 × 14 = 56 cm/s."
+        ],
+        "hi": [
+          "अधिकतम चाल v_max = ωA = 4 × 14 = 56 cm/s।"
+        ]
+      }
+    },
+    "physics-oscillations_Q240": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Natural angular frequency is ω = √(k/m) = √(150/6) = √25 = 5 rad/s.",
+        "hi": "प्राकृतिक कोणीय आवृत्ति ω = √(k/m) = √(150/6) = 5 rad/s।"
+      },
+      "steps": {
+        "en": [
+          "Natural angular frequency is ω = √(k/m) = √(150/6) = √25 = 5 rad/s."
+        ],
+        "hi": [
+          "प्राकृतिक कोणीय आवृत्ति ω = √(k/m) = √(150/6) = 5 rad/s।"
+        ]
+      }
+    },
+    "physics-oscillations_Q241": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "For springs in series, 1/k_eq = 1/400 + 1/200, yielding k_eq = (400×200)/(600) = 400/3 N/m.",
+        "hi": "श्रेणीक्रम में 1/k_eq = 1/400 + 1/200 से k_eq = 400/3 N/m प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "For springs in series, 1/k_eq = 1/400 + 1/200, yielding k_eq = (400×200)/(600) = 400/3 N/m."
+        ],
+        "hi": [
+          "श्रेणीक्रम में 1/k_eq = 1/400 + 1/200 से k_eq = 400/3 N/m प्राप्त होता है।"
+        ]
+      }
+    },
+    "physics-oscillations_Q242": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Using v = ω√(A² − x²) = 3√(125² − 35²) = 3 × 120 = 360 m/s.",
+        "hi": "v = ω√(A² − x²) = 3 × 120 = 360 m/s।"
+      },
+      "steps": {
+        "en": [
+          "Using v = ω√(A² − x²) = 3√(125² − 35²) = 3 × 120 = 360 m/s."
+        ],
+        "hi": [
+          "v = ω√(A² − x²) = 3 × 120 = 360 m/s।"
+        ]
+      }
+    },
+    "physics-oscillations_Q243": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Since U = ½k(A/3)² = E/9 and K = E − U = (8/9)E, the ratio K/U = 8.",
+        "hi": "U = E/9 तथा K = E − U होने से अनुपात K/U = 9 − 1 = 8।"
+      },
+      "steps": {
+        "en": [
+          "Since U = ½k(A/3)² = E/9 and K = E − U = (8/9)E, the ratio K/U = 8."
+        ],
+        "hi": [
+          "U = E/9 तथा K = E − U होने से अनुपात K/U = 9 − 1 = 8।"
+        ]
+      }
+    },
+    "physics-oscillations_Q244": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "From x = A sin(ωt) = A/2, ωt = π/6, so t = T/12 = 48/12 = 4 s.",
+        "hi": "x = A sin(ωt) = A/2 से ωt = π/6, अतः t = T/12 = 4 s।"
+      },
+      "steps": {
+        "en": [
+          "From x = A sin(ωt) = A/2, ωt = π/6, so t = T/12 = 48/12 = 4 s."
+        ],
+        "hi": [
+          "x = A sin(ωt) = A/2 से ωt = π/6, अतः t = T/12 = 4 s।"
+        ]
+      }
+    },
+    "physics-oscillations_Q245": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Since T ∝ √L, multiplying L by 36 multiplies T by √(36) = 6, giving 30 s.",
+        "hi": "T ∝ √L होने से लंबाई 36 गुना करने पर आवर्तकाल 6 × 5 = 30 s हो जाता है।"
+      },
+      "steps": {
+        "en": [
+          "Since T ∝ √L, multiplying L by 36 multiplies T by √(36) = 6, giving 30 s."
+        ],
+        "hi": [
+          "T ∝ √L होने से लंबाई 36 गुना करने पर आवर्तकाल 6 × 5 = 30 s हो जाता है।"
+        ]
+      }
+    },
+    "physics-oscillations_Q246": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "For Δφ = π/2, A_res = √(A₁² + A₂²) = √(30² + 40²) = 50 cm.",
+        "hi": "Δφ = π/2 के लिए परिणामी आयाम A = √(30² + 40²) = 50 cm।"
+      },
+      "steps": {
+        "en": [
+          "For Δφ = π/2, A_res = √(A₁² + A₂²) = √(30² + 40²) = 50 cm."
+        ],
+        "hi": [
+          "Δφ = π/2 के लिए परिणामी आयाम A = √(30² + 40²) = 50 cm।"
+        ]
+      }
+    },
+    "physics-oscillations_Q247": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "With A = 0.40 m, total energy E = ½kA² = 0.5 × 1000 × (0.40)² = 80 J.",
+        "hi": "A = 0.40 m रखने पर कुल ऊर्जा E = ½kA² = 80 J प्राप्त होती है।"
+      },
+      "steps": {
+        "en": [
+          "With A = 0.40 m, total energy E = ½kA² = 0.5 × 1000 × (0.40)² = 80 J."
+        ],
+        "hi": [
+          "A = 0.40 m रखने पर कुल ऊर्जा E = ½kA² = 80 J प्राप्त होती है।"
+        ]
+      }
+    },
+    "physics-oscillations_Q248": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Reduced mass μ = m/2 = 3/2 kg, so ω = √(k/μ) = √(2×54/3) = 6 rad/s.",
+        "hi": "समानित द्रव्यमान μ = m/2 होने से ω = √(2k/m) = √(2×54/3) = 6 rad/s।"
+      },
+      "steps": {
+        "en": [
+          "Reduced mass μ = m/2 = 3/2 kg, so ω = √(k/μ) = √(2×54/3) = 6 rad/s."
+        ],
+        "hi": [
+          "समानित द्रव्यमान μ = m/2 होने से ω = √(2k/m) = √(2×54/3) = 6 rad/s।"
+        ]
+      }
+    },
+    "physics-oscillations_Q249": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Effective spring constant k_eff = d²U/dx² = 100 N/m, giving ω = √(k_eff/m) = √(100/4) = 5 rad/s.",
+        "hi": "प्रभावी बल नियतांक k_eff = d²U/dx² = 100 N/m, अतः ω = √(100/4) = 5 rad/s।"
+      },
+      "steps": {
+        "en": [
+          "Effective spring constant k_eff = d²U/dx² = 100 N/m, giving ω = √(k_eff/m) = √(100/4) = 5 rad/s."
+        ],
+        "hi": [
+          "प्रभावी बल नियतांक k_eff = d²U/dx² = 100 N/m, अतः ω = √(100/4) = 5 rad/s।"
+        ]
+      }
+    },
+    "physics-oscillations_Q250": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Comparing a = −484x with standard SHM a = −ω²x gives ω² = 484, hence ω = 22 rad/s.",
+        "hi": "a = −ω²x से तुलना करने पर ω² = 484, अतः ω = 22 rad/s।"
+      },
+      "steps": {
+        "en": [
+          "Comparing a = −484x with standard SHM a = −ω²x gives ω² = 484, hence ω = 22 rad/s."
+        ],
+        "hi": [
+          "a = −ω²x से तुलना करने पर ω² = 484, अतः ω = 22 rad/s।"
+        ]
+      }
+    },
+    "physics-oscillations_Q251": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Maximum speed in SHM is v_max = ωA = 5 × 16 = 80 cm/s.",
+        "hi": "अधिकतम चाल v_max = ωA = 5 × 16 = 80 cm/s।"
+      },
+      "steps": {
+        "en": [
+          "Maximum speed in SHM is v_max = ωA = 5 × 16 = 80 cm/s."
+        ],
+        "hi": [
+          "अधिकतम चाल v_max = ωA = 5 × 16 = 80 cm/s।"
+        ]
+      }
+    },
+    "physics-oscillations_Q252": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Natural angular frequency is ω = √(k/m) = √(72/2) = √36 = 6 rad/s.",
+        "hi": "प्राकृतिक कोणीय आवृत्ति ω = √(k/m) = √(72/2) = 6 rad/s।"
+      },
+      "steps": {
+        "en": [
+          "Natural angular frequency is ω = √(k/m) = √(72/2) = √36 = 6 rad/s."
+        ],
+        "hi": [
+          "प्राकृतिक कोणीय आवृत्ति ω = √(k/m) = √(72/2) = 6 rad/s।"
+        ]
+      }
+    },
+    "physics-oscillations_Q253": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "For springs in series, 1/k_eq = 1/100 + 1/300, yielding k_eq = (100×300)/(400) = 75 N/m.",
+        "hi": "श्रेणीक्रम में 1/k_eq = 1/100 + 1/300 से k_eq = 75 N/m प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "For springs in series, 1/k_eq = 1/100 + 1/300, yielding k_eq = (100×300)/(400) = 75 N/m."
+        ],
+        "hi": [
+          "श्रेणीक्रम में 1/k_eq = 1/100 + 1/300 से k_eq = 75 N/m प्राप्त होता है।"
+        ]
+      }
+    },
+    "physics-oscillations_Q254": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Using v = ω√(A² − x²) = 4√(30² − 18²) = 4 × 24 = 96 m/s.",
+        "hi": "v = ω√(A² − x²) = 4 × 24 = 96 m/s।"
+      },
+      "steps": {
+        "en": [
+          "Using v = ω√(A² − x²) = 4√(30² − 18²) = 4 × 24 = 96 m/s."
+        ],
+        "hi": [
+          "v = ω√(A² − x²) = 4 × 24 = 96 m/s।"
+        ]
+      }
+    },
+    "physics-oscillations_Q255": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Since U = ½k(A/4)² = E/16 and K = E − U = (15/16)E, the ratio K/U = 15.",
+        "hi": "U = E/16 तथा K = E − U होने से अनुपात K/U = 16 − 1 = 15।"
+      },
+      "steps": {
+        "en": [
+          "Since U = ½k(A/4)² = E/16 and K = E − U = (15/16)E, the ratio K/U = 15."
+        ],
+        "hi": [
+          "U = E/16 तथा K = E − U होने से अनुपात K/U = 16 − 1 = 15।"
+        ]
+      }
+    },
+    "physics-oscillations_Q256": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "From x = A sin(ωt) = A/2, ωt = π/6, so t = T/12 = 60/12 = 5 s.",
+        "hi": "x = A sin(ωt) = A/2 से ωt = π/6, अतः t = T/12 = 5 s।"
+      },
+      "steps": {
+        "en": [
+          "From x = A sin(ωt) = A/2, ωt = π/6, so t = T/12 = 60/12 = 5 s."
+        ],
+        "hi": [
+          "x = A sin(ωt) = A/2 से ωt = π/6, अतः t = T/12 = 5 s।"
+        ]
+      }
+    },
+    "physics-oscillations_Q257": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Since T ∝ √L, multiplying L by 4 multiplies T by √(4) = 2, giving 12 s.",
+        "hi": "T ∝ √L होने से लंबाई 4 गुना करने पर आवर्तकाल 2 × 6 = 12 s हो जाता है।"
+      },
+      "steps": {
+        "en": [
+          "Since T ∝ √L, multiplying L by 4 multiplies T by √(4) = 2, giving 12 s."
+        ],
+        "hi": [
+          "T ∝ √L होने से लंबाई 4 गुना करने पर आवर्तकाल 2 × 6 = 12 s हो जाता है।"
+        ]
+      }
+    },
+    "physics-oscillations_Q258": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "For Δφ = π/2, A_res = √(A₁² + A₂²) = √(18² + 24²) = 30 cm.",
+        "hi": "Δφ = π/2 के लिए परिणामी आयाम A = √(18² + 24²) = 30 cm।"
+      },
+      "steps": {
+        "en": [
+          "For Δφ = π/2, A_res = √(A₁² + A₂²) = √(18² + 24²) = 30 cm."
+        ],
+        "hi": [
+          "Δφ = π/2 के लिए परिणामी आयाम A = √(18² + 24²) = 30 cm।"
+        ]
+      }
+    },
+    "physics-oscillations_Q259": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "With A = 0.50 m, total energy E = ½kA² = 0.5 × 200 × (0.50)² = 25 J.",
+        "hi": "A = 0.50 m रखने पर कुल ऊर्जा E = ½kA² = 25 J प्राप्त होती है।"
+      },
+      "steps": {
+        "en": [
+          "With A = 0.50 m, total energy E = ½kA² = 0.5 × 200 × (0.50)² = 25 J."
+        ],
+        "hi": [
+          "A = 0.50 m रखने पर कुल ऊर्जा E = ½kA² = 25 J प्राप्त होती है।"
+        ]
+      }
+    },
+    "physics-oscillations_Q260": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Reduced mass μ = m/2 = 4/2 kg, so ω = √(k/μ) = √(2×72/4) = 6 rad/s.",
+        "hi": "समानित द्रव्यमान μ = m/2 होने से ω = √(2k/m) = √(2×72/4) = 6 rad/s।"
+      },
+      "steps": {
+        "en": [
+          "Reduced mass μ = m/2 = 4/2 kg, so ω = √(k/μ) = √(2×72/4) = 6 rad/s."
+        ],
+        "hi": [
+          "समानित द्रव्यमान μ = m/2 होने से ω = √(2k/m) = √(2×72/4) = 6 rad/s।"
+        ]
+      }
+    },
+    "physics-oscillations_Q261": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Effective spring constant k_eff = d²U/dx² = 144 N/m, giving ω = √(k_eff/m) = √(144/4) = 6 rad/s.",
+        "hi": "प्रभावी बल नियतांक k_eff = d²U/dx² = 144 N/m, अतः ω = √(144/4) = 6 rad/s।"
+      },
+      "steps": {
+        "en": [
+          "Effective spring constant k_eff = d²U/dx² = 144 N/m, giving ω = √(k_eff/m) = √(144/4) = 6 rad/s."
+        ],
+        "hi": [
+          "प्रभावी बल नियतांक k_eff = d²U/dx² = 144 N/m, अतः ω = √(144/4) = 6 rad/s।"
+        ]
+      }
+    },
+    "physics-oscillations_Q262": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Comparing a = −529x with standard SHM a = −ω²x gives ω² = 529, hence ω = 23 rad/s.",
+        "hi": "a = −ω²x से तुलना करने पर ω² = 529, अतः ω = 23 rad/s।"
+      },
+      "steps": {
+        "en": [
+          "Comparing a = −529x with standard SHM a = −ω²x gives ω² = 529, hence ω = 23 rad/s."
+        ],
+        "hi": [
+          "a = −ω²x से तुलना करने पर ω² = 529, अतः ω = 23 rad/s।"
+        ]
+      }
+    },
+    "physics-oscillations_Q263": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Maximum speed in SHM is v_max = ωA = 6 × 4 = 24 cm/s.",
+        "hi": "अधिकतम चाल v_max = ωA = 6 × 4 = 24 cm/s।"
+      },
+      "steps": {
+        "en": [
+          "Maximum speed in SHM is v_max = ωA = 6 × 4 = 24 cm/s."
+        ],
+        "hi": [
+          "अधिकतम चाल v_max = ωA = 6 × 4 = 24 cm/s।"
+        ]
+      }
+    },
+    "physics-oscillations_Q264": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Natural angular frequency is ω = √(k/m) = √(108/3) = √36 = 6 rad/s.",
+        "hi": "प्राकृतिक कोणीय आवृत्ति ω = √(k/m) = √(108/3) = 6 rad/s।"
+      },
+      "steps": {
+        "en": [
+          "Natural angular frequency is ω = √(k/m) = √(108/3) = √36 = 6 rad/s."
+        ],
+        "hi": [
+          "प्राकृतिक कोणीय आवृत्ति ω = √(k/m) = √(108/3) = 6 rad/s।"
+        ]
+      }
+    },
+    "physics-oscillations_Q265": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "For springs in series, 1/k_eq = 1/200 + 1/300, yielding k_eq = (200×300)/(500) = 120 N/m.",
+        "hi": "श्रेणीक्रम में 1/k_eq = 1/200 + 1/300 से k_eq = 120 N/m प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "For springs in series, 1/k_eq = 1/200 + 1/300, yielding k_eq = (200×300)/(500) = 120 N/m."
+        ],
+        "hi": [
+          "श्रेणीक्रम में 1/k_eq = 1/200 + 1/300 से k_eq = 120 N/m प्राप्त होता है।"
+        ]
+      }
+    },
+    "physics-oscillations_Q266": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Using v = ω√(A² − x²) = 2√(78² − 30²) = 2 × 72 = 144 m/s.",
+        "hi": "v = ω√(A² − x²) = 2 × 72 = 144 m/s।"
+      },
+      "steps": {
+        "en": [
+          "Using v = ω√(A² − x²) = 2√(78² − 30²) = 2 × 72 = 144 m/s."
+        ],
+        "hi": [
+          "v = ω√(A² − x²) = 2 × 72 = 144 m/s।"
+        ]
+      }
+    },
+    "physics-oscillations_Q267": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Since U = ½k(A/5)² = E/25 and K = E − U = (24/25)E, the ratio K/U = 24.",
+        "hi": "U = E/25 तथा K = E − U होने से अनुपात K/U = 25 − 1 = 24।"
+      },
+      "steps": {
+        "en": [
+          "Since U = ½k(A/5)² = E/25 and K = E − U = (24/25)E, the ratio K/U = 24."
+        ],
+        "hi": [
+          "U = E/25 तथा K = E − U होने से अनुपात K/U = 25 − 1 = 24।"
+        ]
+      }
+    },
+    "physics-oscillations_Q268": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "From x = A sin(ωt) = A/2, ωt = π/6, so t = T/12 = 72/12 = 6 s.",
+        "hi": "x = A sin(ωt) = A/2 से ωt = π/6, अतः t = T/12 = 6 s।"
+      },
+      "steps": {
+        "en": [
+          "From x = A sin(ωt) = A/2, ωt = π/6, so t = T/12 = 72/12 = 6 s."
+        ],
+        "hi": [
+          "x = A sin(ωt) = A/2 से ωt = π/6, अतः t = T/12 = 6 s।"
+        ]
+      }
+    },
+    "physics-oscillations_Q269": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Since T ∝ √L, multiplying L by 9 multiplies T by √(9) = 3, giving 18 s.",
+        "hi": "T ∝ √L होने से लंबाई 9 गुना करने पर आवर्तकाल 3 × 6 = 18 s हो जाता है।"
+      },
+      "steps": {
+        "en": [
+          "Since T ∝ √L, multiplying L by 9 multiplies T by √(9) = 3, giving 18 s."
+        ],
+        "hi": [
+          "T ∝ √L होने से लंबाई 9 गुना करने पर आवर्तकाल 3 × 6 = 18 s हो जाता है।"
+        ]
+      }
+    },
+    "physics-oscillations_Q270": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "For Δφ = π/2, A_res = √(A₁² + A₂²) = √(30² + 72²) = 78 cm.",
+        "hi": "Δφ = π/2 के लिए परिणामी आयाम A = √(30² + 72²) = 78 cm।"
+      },
+      "steps": {
+        "en": [
+          "For Δφ = π/2, A_res = √(A₁² + A₂²) = √(30² + 72²) = 78 cm."
+        ],
+        "hi": [
+          "Δφ = π/2 के लिए परिणामी आयाम A = √(30² + 72²) = 78 cm।"
+        ]
+      }
+    },
+    "physics-oscillations_Q271": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "With A = 0.50 m, total energy E = ½kA² = 0.5 × 400 × (0.50)² = 50 J.",
+        "hi": "A = 0.50 m रखने पर कुल ऊर्जा E = ½kA² = 50 J प्राप्त होती है।"
+      },
+      "steps": {
+        "en": [
+          "With A = 0.50 m, total energy E = ½kA² = 0.5 × 400 × (0.50)² = 50 J."
+        ],
+        "hi": [
+          "A = 0.50 m रखने पर कुल ऊर्जा E = ½kA² = 50 J प्राप्त होती है।"
+        ]
+      }
+    },
+    "physics-oscillations_Q272": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Reduced mass μ = m/2 = 5/2 kg, so ω = √(k/μ) = √(2×90/5) = 6 rad/s.",
+        "hi": "समानित द्रव्यमान μ = m/2 होने से ω = √(2k/m) = √(2×90/5) = 6 rad/s।"
+      },
+      "steps": {
+        "en": [
+          "Reduced mass μ = m/2 = 5/2 kg, so ω = √(k/μ) = √(2×90/5) = 6 rad/s."
+        ],
+        "hi": [
+          "समानित द्रव्यमान μ = m/2 होने से ω = √(2k/m) = √(2×90/5) = 6 rad/s।"
+        ]
+      }
+    },
+    "physics-oscillations_Q273": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Effective spring constant k_eff = d²U/dx² = 196 N/m, giving ω = √(k_eff/m) = √(196/4) = 7 rad/s.",
+        "hi": "प्रभावी बल नियतांक k_eff = d²U/dx² = 196 N/m, अतः ω = √(196/4) = 7 rad/s।"
+      },
+      "steps": {
+        "en": [
+          "Effective spring constant k_eff = d²U/dx² = 196 N/m, giving ω = √(k_eff/m) = √(196/4) = 7 rad/s."
+        ],
+        "hi": [
+          "प्रभावी बल नियतांक k_eff = d²U/dx² = 196 N/m, अतः ω = √(196/4) = 7 rad/s।"
+        ]
+      }
+    },
+    "physics-oscillations_Q274": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Comparing a = −576x with standard SHM a = −ω²x gives ω² = 576, hence ω = 24 rad/s.",
+        "hi": "a = −ω²x से तुलना करने पर ω² = 576, अतः ω = 24 rad/s।"
+      },
+      "steps": {
+        "en": [
+          "Comparing a = −576x with standard SHM a = −ω²x gives ω² = 576, hence ω = 24 rad/s."
+        ],
+        "hi": [
+          "a = −ω²x से तुलना करने पर ω² = 576, अतः ω = 24 rad/s।"
+        ]
+      }
+    },
+    "physics-oscillations_Q275": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Maximum speed in SHM is v_max = ωA = 7 × 6 = 42 cm/s.",
+        "hi": "अधिकतम चाल v_max = ωA = 7 × 6 = 42 cm/s।"
+      },
+      "steps": {
+        "en": [
+          "Maximum speed in SHM is v_max = ωA = 7 × 6 = 42 cm/s."
+        ],
+        "hi": [
+          "अधिकतम चाल v_max = ωA = 7 × 6 = 42 cm/s।"
+        ]
+      }
+    },
+    "physics-oscillations_Q276": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Natural angular frequency is ω = √(k/m) = √(144/4) = √36 = 6 rad/s.",
+        "hi": "प्राकृतिक कोणीय आवृत्ति ω = √(k/m) = √(144/4) = 6 rad/s।"
+      },
+      "steps": {
+        "en": [
+          "Natural angular frequency is ω = √(k/m) = √(144/4) = √36 = 6 rad/s."
+        ],
+        "hi": [
+          "प्राकृतिक कोणीय आवृत्ति ω = √(k/m) = √(144/4) = 6 rad/s।"
+        ]
+      }
+    },
+    "physics-oscillations_Q277": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "For springs in series, 1/k_eq = 1/300 + 1/300, yielding k_eq = (300×300)/(600) = 150 N/m.",
+        "hi": "श्रेणीक्रम में 1/k_eq = 1/300 + 1/300 से k_eq = 150 N/m प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "For springs in series, 1/k_eq = 1/300 + 1/300, yielding k_eq = (300×300)/(600) = 150 N/m."
+        ],
+        "hi": [
+          "श्रेणीक्रम में 1/k_eq = 1/300 + 1/300 से k_eq = 150 N/m प्राप्त होता है।"
+        ]
+      }
+    },
+    "physics-oscillations_Q278": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Using v = ω√(A² − x²) = 3√(102² − 48²) = 3 × 90 = 270 m/s.",
+        "hi": "v = ω√(A² − x²) = 3 × 90 = 270 m/s।"
+      },
+      "steps": {
+        "en": [
+          "Using v = ω√(A² − x²) = 3√(102² − 48²) = 3 × 90 = 270 m/s."
+        ],
+        "hi": [
+          "v = ω√(A² − x²) = 3 × 90 = 270 m/s।"
+        ]
+      }
+    },
+    "physics-oscillations_Q279": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Since U = ½k(A/6)² = E/36 and K = E − U = (35/36)E, the ratio K/U = 35.",
+        "hi": "U = E/36 तथा K = E − U होने से अनुपात K/U = 36 − 1 = 35।"
+      },
+      "steps": {
+        "en": [
+          "Since U = ½k(A/6)² = E/36 and K = E − U = (35/36)E, the ratio K/U = 35."
+        ],
+        "hi": [
+          "U = E/36 तथा K = E − U होने से अनुपात K/U = 36 − 1 = 35।"
+        ]
+      }
+    },
+    "physics-oscillations_Q280": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "From x = A sin(ωt) = A/2, ωt = π/6, so t = T/12 = 84/12 = 7 s.",
+        "hi": "x = A sin(ωt) = A/2 से ωt = π/6, अतः t = T/12 = 7 s।"
+      },
+      "steps": {
+        "en": [
+          "From x = A sin(ωt) = A/2, ωt = π/6, so t = T/12 = 84/12 = 7 s."
+        ],
+        "hi": [
+          "x = A sin(ωt) = A/2 से ωt = π/6, अतः t = T/12 = 7 s।"
+        ]
+      }
+    },
+    "physics-oscillations_Q281": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Since T ∝ √L, multiplying L by 16 multiplies T by √(16) = 4, giving 24 s.",
+        "hi": "T ∝ √L होने से लंबाई 16 गुना करने पर आवर्तकाल 4 × 6 = 24 s हो जाता है।"
+      },
+      "steps": {
+        "en": [
+          "Since T ∝ √L, multiplying L by 16 multiplies T by √(16) = 4, giving 24 s."
+        ],
+        "hi": [
+          "T ∝ √L होने से लंबाई 16 गुना करने पर आवर्तकाल 4 × 6 = 24 s हो जाता है।"
+        ]
+      }
+    },
+    "physics-oscillations_Q282": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "For Δφ = π/2, A_res = √(A₁² + A₂²) = √(48² + 90²) = 102 cm.",
+        "hi": "Δφ = π/2 के लिए परिणामी आयाम A = √(48² + 90²) = 102 cm।"
+      },
+      "steps": {
+        "en": [
+          "For Δφ = π/2, A_res = √(A₁² + A₂²) = √(48² + 90²) = 102 cm."
+        ],
+        "hi": [
+          "Δφ = π/2 के लिए परिणामी आयाम A = √(48² + 90²) = 102 cm।"
+        ]
+      }
+    },
+    "physics-oscillations_Q283": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "With A = 0.50 m, total energy E = ½kA² = 0.5 × 600 × (0.50)² = 75 J.",
+        "hi": "A = 0.50 m रखने पर कुल ऊर्जा E = ½kA² = 75 J प्राप्त होती है।"
+      },
+      "steps": {
+        "en": [
+          "With A = 0.50 m, total energy E = ½kA² = 0.5 × 600 × (0.50)² = 75 J."
+        ],
+        "hi": [
+          "A = 0.50 m रखने पर कुल ऊर्जा E = ½kA² = 75 J प्राप्त होती है।"
+        ]
+      }
+    },
+    "physics-oscillations_Q284": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Reduced mass μ = m/2 = 6/2 kg, so ω = √(k/μ) = √(2×108/6) = 6 rad/s.",
+        "hi": "समानित द्रव्यमान μ = m/2 होने से ω = √(2k/m) = √(2×108/6) = 6 rad/s।"
+      },
+      "steps": {
+        "en": [
+          "Reduced mass μ = m/2 = 6/2 kg, so ω = √(k/μ) = √(2×108/6) = 6 rad/s."
+        ],
+        "hi": [
+          "समानित द्रव्यमान μ = m/2 होने से ω = √(2k/m) = √(2×108/6) = 6 rad/s।"
+        ]
+      }
+    },
+    "physics-oscillations_Q285": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Effective spring constant k_eff = d²U/dx² = 256 N/m, giving ω = √(k_eff/m) = √(256/4) = 8 rad/s.",
+        "hi": "प्रभावी बल नियतांक k_eff = d²U/dx² = 256 N/m, अतः ω = √(256/4) = 8 rad/s।"
+      },
+      "steps": {
+        "en": [
+          "Effective spring constant k_eff = d²U/dx² = 256 N/m, giving ω = √(k_eff/m) = √(256/4) = 8 rad/s."
+        ],
+        "hi": [
+          "प्रभावी बल नियतांक k_eff = d²U/dx² = 256 N/m, अतः ω = √(256/4) = 8 rad/s।"
+        ]
+      }
+    },
+    "physics-oscillations_Q286": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Comparing a = −625x with standard SHM a = −ω²x gives ω² = 625, hence ω = 25 rad/s.",
+        "hi": "a = −ω²x से तुलना करने पर ω² = 625, अतः ω = 25 rad/s।"
+      },
+      "steps": {
+        "en": [
+          "Comparing a = −625x with standard SHM a = −ω²x gives ω² = 625, hence ω = 25 rad/s."
+        ],
+        "hi": [
+          "a = −ω²x से तुलना करने पर ω² = 625, अतः ω = 25 rad/s।"
+        ]
+      }
+    },
+    "physics-oscillations_Q287": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Maximum speed in SHM is v_max = ωA = 8 × 8 = 64 cm/s.",
+        "hi": "अधिकतम चाल v_max = ωA = 8 × 8 = 64 cm/s।"
+      },
+      "steps": {
+        "en": [
+          "Maximum speed in SHM is v_max = ωA = 8 × 8 = 64 cm/s."
+        ],
+        "hi": [
+          "अधिकतम चाल v_max = ωA = 8 × 8 = 64 cm/s।"
+        ]
+      }
+    },
+    "physics-oscillations_Q288": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Natural angular frequency is ω = √(k/m) = √(180/5) = √36 = 6 rad/s.",
+        "hi": "प्राकृतिक कोणीय आवृत्ति ω = √(k/m) = √(180/5) = 6 rad/s।"
+      },
+      "steps": {
+        "en": [
+          "Natural angular frequency is ω = √(k/m) = √(180/5) = √36 = 6 rad/s."
+        ],
+        "hi": [
+          "प्राकृतिक कोणीय आवृत्ति ω = √(k/m) = √(180/5) = 6 rad/s।"
+        ]
+      }
+    },
+    "physics-oscillations_Q289": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "For springs in series, 1/k_eq = 1/400 + 1/300, yielding k_eq = (400×300)/(700) = 1200/7 N/m.",
+        "hi": "श्रेणीक्रम में 1/k_eq = 1/400 + 1/300 से k_eq = 1200/7 N/m प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "For springs in series, 1/k_eq = 1/400 + 1/300, yielding k_eq = (400×300)/(700) = 1200/7 N/m."
+        ],
+        "hi": [
+          "श्रेणीक्रम में 1/k_eq = 1/400 + 1/300 से k_eq = 1200/7 N/m प्राप्त होता है।"
+        ]
+      }
+    },
+    "physics-oscillations_Q290": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Using v = ω√(A² − x²) = 4√(150² − 42²) = 4 × 144 = 576 m/s.",
+        "hi": "v = ω√(A² − x²) = 4 × 144 = 576 m/s।"
+      },
+      "steps": {
+        "en": [
+          "Using v = ω√(A² − x²) = 4√(150² − 42²) = 4 × 144 = 576 m/s."
+        ],
+        "hi": [
+          "v = ω√(A² − x²) = 4 × 144 = 576 m/s।"
+        ]
+      }
+    },
+    "physics-oscillations_Q291": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Since U = ½k(A/7)² = E/49 and K = E − U = (48/49)E, the ratio K/U = 48.",
+        "hi": "U = E/49 तथा K = E − U होने से अनुपात K/U = 49 − 1 = 48।"
+      },
+      "steps": {
+        "en": [
+          "Since U = ½k(A/7)² = E/49 and K = E − U = (48/49)E, the ratio K/U = 48."
+        ],
+        "hi": [
+          "U = E/49 तथा K = E − U होने से अनुपात K/U = 49 − 1 = 48।"
+        ]
+      }
+    },
+    "physics-oscillations_Q292": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "From x = A sin(ωt) = A/2, ωt = π/6, so t = T/12 = 96/12 = 8 s.",
+        "hi": "x = A sin(ωt) = A/2 से ωt = π/6, अतः t = T/12 = 8 s।"
+      },
+      "steps": {
+        "en": [
+          "From x = A sin(ωt) = A/2, ωt = π/6, so t = T/12 = 96/12 = 8 s."
+        ],
+        "hi": [
+          "x = A sin(ωt) = A/2 से ωt = π/6, अतः t = T/12 = 8 s।"
+        ]
+      }
+    },
+    "physics-oscillations_Q293": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Since T ∝ √L, multiplying L by 25 multiplies T by √(25) = 5, giving 30 s.",
+        "hi": "T ∝ √L होने से लंबाई 25 गुना करने पर आवर्तकाल 5 × 6 = 30 s हो जाता है।"
+      },
+      "steps": {
+        "en": [
+          "Since T ∝ √L, multiplying L by 25 multiplies T by √(25) = 5, giving 30 s."
+        ],
+        "hi": [
+          "T ∝ √L होने से लंबाई 25 गुना करने पर आवर्तकाल 5 × 6 = 30 s हो जाता है।"
+        ]
+      }
+    },
+    "physics-oscillations_Q294": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "For Δφ = π/2, A_res = √(A₁² + A₂²) = √(36² + 48²) = 60 cm.",
+        "hi": "Δφ = π/2 के लिए परिणामी आयाम A = √(36² + 48²) = 60 cm।"
+      },
+      "steps": {
+        "en": [
+          "For Δφ = π/2, A_res = √(A₁² + A₂²) = √(36² + 48²) = 60 cm."
+        ],
+        "hi": [
+          "Δφ = π/2 के लिए परिणामी आयाम A = √(36² + 48²) = 60 cm।"
+        ]
+      }
+    },
+    "physics-oscillations_Q295": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "With A = 0.50 m, total energy E = ½kA² = 0.5 × 800 × (0.50)² = 100 J.",
+        "hi": "A = 0.50 m रखने पर कुल ऊर्जा E = ½kA² = 100 J प्राप्त होती है।"
+      },
+      "steps": {
+        "en": [
+          "With A = 0.50 m, total energy E = ½kA² = 0.5 × 800 × (0.50)² = 100 J."
+        ],
+        "hi": [
+          "A = 0.50 m रखने पर कुल ऊर्जा E = ½kA² = 100 J प्राप्त होती है।"
+        ]
+      }
+    },
+    "physics-oscillations_Q296": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Reduced mass μ = m/2 = 7/2 kg, so ω = √(k/μ) = √(2×126/7) = 6 rad/s.",
+        "hi": "समानित द्रव्यमान μ = m/2 होने से ω = √(2k/m) = √(2×126/7) = 6 rad/s।"
+      },
+      "steps": {
+        "en": [
+          "Reduced mass μ = m/2 = 7/2 kg, so ω = √(k/μ) = √(2×126/7) = 6 rad/s."
+        ],
+        "hi": [
+          "समानित द्रव्यमान μ = m/2 होने से ω = √(2k/m) = √(2×126/7) = 6 rad/s।"
+        ]
+      }
+    },
+    "physics-oscillations_Q297": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Effective spring constant k_eff = d²U/dx² = 324 N/m, giving ω = √(k_eff/m) = √(324/4) = 9 rad/s.",
+        "hi": "प्रभावी बल नियतांक k_eff = d²U/dx² = 324 N/m, अतः ω = √(324/4) = 9 rad/s।"
+      },
+      "steps": {
+        "en": [
+          "Effective spring constant k_eff = d²U/dx² = 324 N/m, giving ω = √(k_eff/m) = √(324/4) = 9 rad/s."
+        ],
+        "hi": [
+          "प्रभावी बल नियतांक k_eff = d²U/dx² = 324 N/m, अतः ω = √(324/4) = 9 rad/s।"
+        ]
+      }
+    },
+    "physics-oscillations_Q298": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Peak acceleration magnitude in SHM is a_max = ω²A = 4² × 2 = 32 m/s².",
+        "hi": "अधिकतम त्वरण a_max = ω²A = 4² × 2 = 32 m/s²।"
+      },
+      "steps": {
+        "en": [
+          "Peak acceleration magnitude in SHM is a_max = ω²A = 4² × 2 = 32 m/s²."
+        ],
+        "hi": [
+          "अधिकतम त्वरण a_max = ω²A = 4² × 2 = 32 m/s²।"
+        ]
+      }
+    },
+    "physics-oscillations_Q299": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "In parallel, both springs undergo identical extension, so k_eq = k₁ + k₂ = 150 + 250 = 400 N/m.",
+        "hi": "समानांतर क्रम में k_eq = k₁ + k₂ = 150 + 250 = 400 N/m।"
+      },
+      "steps": {
+        "en": [
+          "In parallel, both springs undergo identical extension, so k_eq = k₁ + k₂ = 150 + 250 = 400 N/m."
+        ],
+        "hi": [
+          "समानांतर क्रम में k_eq = k₁ + k₂ = 150 + 250 = 400 N/m।"
+        ]
+      }
+    },
+    "physics-oscillations_Q300": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "From T ∝ L^(1/2), fractional change ΔT/T ≈ ½(ΔL/L) = ½(2%) = 1%.",
+        "hi": "T ∝ L^(1/2) से ΔT/T ≈ ½(ΔL/L) = 1%।"
+      },
+      "steps": {
+        "en": [
+          "From T ∝ L^(1/2), fractional change ΔT/T ≈ ½(ΔL/L) = ½(2%) = 1%."
+        ],
+        "hi": [
+          "T ∝ L^(1/2) से ΔT/T ≈ ½(ΔL/L) = 1%।"
+        ]
+      }
+    }
+  }
+};
+})(window);

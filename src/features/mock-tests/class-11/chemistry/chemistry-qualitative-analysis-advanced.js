@@ -1,1 +1,12521 @@
-(function(w){'use strict';w.VENU_CHAPTER_MOCK_BANKS=w.VENU_CHAPTER_MOCK_BANKS||{};w.VENU_CHAPTER_MOCK_BANKS["chemistry-qualitative-analysis-advanced"]={"questions": [{"id": "chemistry-qualitative-analysis-advanced_Q001", "difficulty": "medium", "question": {"en": "[JEE Main] For an atomic orbital with principal quantum number n = 8 and azimuthal l = 2, radial and angular nodes are:", "hi": "[JEE Main] क्वांटम संख्या n = 8 और l = 2 वाले परमाणु कक्षक में त्रिज्यीय व कोणीय नोड्स हैं:"}, "options": [{"en": "6 radial, 2 angular", "hi": "6 radial, 2 angular"}, {"en": "8 radial, 2 angular", "hi": "8 radial, 2 angular"}, {"en": "2 radial, 5 angular", "hi": "2 radial, 5 angular"}, {"en": "5 radial, 2 angular", "hi": "5 radial, 2 angular"}]}, {"id": "chemistry-qualitative-analysis-advanced_Q002", "difficulty": "medium", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 4.69 and pK_a2 = 8.28. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 4.69 व pK_a2 = 8.28 है। विलयन का pH होगा:"}, "options": [{"en": "8.28", "hi": "8.28"}, {"en": "5.28", "hi": "5.28"}, {"en": "4.69", "hi": "4.69"}, {"en": "6.48", "hi": "6.48"}]}, {"id": "chemistry-qualitative-analysis-advanced_Q003", "difficulty": "medium", "question": {"en": "[JEE Adv] 4 mol monatomic ideal gas goes reversibly from 439 K to 897 K with volume expanding 4×. ΔS/R equals:", "hi": "[JEE Adv] 4 मोल एकपरमाण्विक आदर्श गैस 439 K से 897 K तक फैलती है (आयतन 4 गुना)। ΔS/R है:"}, "options": [{"en": "9.833", "hi": "9.833"}, {"en": "11.333", "hi": "11.333"}, {"en": "5.545", "hi": "5.545"}, {"en": "4.917", "hi": "4.917"}]}, {"id": "chemistry-qualitative-analysis-advanced_Q004", "difficulty": "medium", "question": {"en": "[JEE Adv] At 298 K, cell with n = 3 electrons has E° = 0.91 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 3 वाले सेल का E° = 0.91 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "92.6", "hi": "92.6"}, {"en": "46.3", "hi": "46.3"}, {"en": "23.1", "hi": "23.1"}, {"en": "50.8", "hi": "50.8"}]}, {"id": "chemistry-qualitative-analysis-advanced_Q005", "difficulty": "medium", "question": {"en": "[Olympiad] Electrolyte AB dissociates 68% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB जल में 68% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "1.28", "hi": "1.28"}, {"en": "2.0", "hi": "2.0"}, {"en": "1.68", "hi": "1.68"}, {"en": "2.36", "hi": "2.36"}]}, {"id": "chemistry-qualitative-analysis-advanced_Q006", "difficulty": "medium", "question": {"en": "[JEE Main] Mixing 145 mL of 1.98 M HCl with 368 mL of 2.24 M HCl yields final molarity:", "hi": "[JEE Main] 145 mL, 1.98 M HCl को 368 mL, 2.24 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "2.11 M", "hi": "2.11 M"}, {"en": "2.417 M", "hi": "2.417 M"}, {"en": "1.3 M", "hi": "1.3 M"}, {"en": "2.167 M", "hi": "2.167 M"}]}, {"id": "chemistry-qualitative-analysis-advanced_Q007", "difficulty": "medium", "question": {"en": "[JEE Main] For an atomic orbital with principal quantum number n = 2 and azimuthal l = 1, radial and angular nodes are:", "hi": "[JEE Main] क्वांटम संख्या n = 2 और l = 1 वाले परमाणु कक्षक में त्रिज्यीय व कोणीय नोड्स हैं:"}, "options": [{"en": "0 radial, 1 angular", "hi": "0 radial, 1 angular"}, {"en": "2 radial, 1 angular", "hi": "2 radial, 1 angular"}, {"en": "1 radial, 0 angular", "hi": "1 radial, 0 angular"}, {"en": "1 radial, 1 angular", "hi": "1 radial, 1 angular"}]}, {"id": "chemistry-qualitative-analysis-advanced_Q008", "difficulty": "medium", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 6.48 and pK_a2 = 9.77. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 6.48 व pK_a2 = 9.77 है। विलयन का pH होगा:"}, "options": [{"en": "8.12", "hi": "8.12"}, {"en": "9.77", "hi": "9.77"}, {"en": "6.48", "hi": "6.48"}, {"en": "6.92", "hi": "6.92"}]}, {"id": "chemistry-qualitative-analysis-advanced_Q009", "difficulty": "medium", "question": {"en": "[JEE Adv] 2 mol monatomic ideal gas goes reversibly from 425 K to 664 K with volume expanding 8×. ΔS/R equals:", "hi": "[JEE Adv] 2 मोल एकपरमाण्विक आदर्श गैस 425 K से 664 K तक फैलती है (आयतन 8 गुना)। ΔS/R है:"}, "options": [{"en": "4.159", "hi": "4.159"}, {"en": "5.497", "hi": "5.497"}, {"en": "6.997", "hi": "6.997"}, {"en": "2.748", "hi": "2.748"}]}, {"id": "chemistry-qualitative-analysis-advanced_Q010", "difficulty": "medium", "question": {"en": "[JEE Adv] At 298 K, cell with n = 3 electrons has E° = 1.32 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 3 वाले सेल का E° = 1.32 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "71.6", "hi": "71.6"}, {"en": "33.5", "hi": "33.5"}, {"en": "67.1", "hi": "67.1"}, {"en": "134.2", "hi": "134.2"}]}, {"id": "chemistry-qualitative-analysis-advanced_Q011", "difficulty": "medium", "question": {"en": "[Olympiad] Electrolyte AB₂ dissociates 27% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB₂ जल में 27% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "1.54", "hi": "1.54"}, {"en": "1.14", "hi": "1.14"}, {"en": "1.27", "hi": "1.27"}, {"en": "3.0", "hi": "3.0"}]}, {"id": "chemistry-qualitative-analysis-advanced_Q012", "difficulty": "medium", "question": {"en": "[JEE Main] Mixing 64 mL of 2.09 M HCl with 216 mL of 0.21 M HCl yields final molarity:", "hi": "[JEE Main] 64 mL, 2.09 M HCl को 216 mL, 0.21 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "0.384 M", "hi": "0.384 M"}, {"en": "0.89 M", "hi": "0.89 M"}, {"en": "1.15 M", "hi": "1.15 M"}, {"en": "0.64 M", "hi": "0.64 M"}]}, {"id": "chemistry-qualitative-analysis-advanced_Q013", "difficulty": "medium", "question": {"en": "[JEE Main] For an atomic orbital with principal quantum number n = 7 and azimuthal l = 5, radial and angular nodes are:", "hi": "[JEE Main] क्वांटम संख्या n = 7 और l = 5 वाले परमाणु कक्षक में त्रिज्यीय व कोणीय नोड्स हैं:"}, "options": [{"en": "2 radial, 5 angular", "hi": "2 radial, 5 angular"}, {"en": "1 radial, 5 angular", "hi": "1 radial, 5 angular"}, {"en": "5 radial, 1 angular", "hi": "5 radial, 1 angular"}, {"en": "7 radial, 5 angular", "hi": "7 radial, 5 angular"}]}, {"id": "chemistry-qualitative-analysis-advanced_Q014", "difficulty": "medium", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 3.56 and pK_a2 = 11.95. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 3.56 व pK_a2 = 11.95 है। विलयन का pH होगा:"}, "options": [{"en": "11.95", "hi": "11.95"}, {"en": "3.56", "hi": "3.56"}, {"en": "6.55", "hi": "6.55"}, {"en": "7.75", "hi": "7.75"}]}, {"id": "chemistry-qualitative-analysis-advanced_Q015", "difficulty": "medium", "question": {"en": "[JEE Adv] 5 mol monatomic ideal gas goes reversibly from 256 K to 753 K with volume expanding 3×. ΔS/R equals:", "hi": "[JEE Adv] 5 मोल एकपरमाण्विक आदर्श गैस 256 K से 753 K तक फैलती है (आयतन 3 गुना)। ΔS/R है:"}, "options": [{"en": "13.585", "hi": "13.585"}, {"en": "6.793", "hi": "6.793"}, {"en": "5.493", "hi": "5.493"}, {"en": "15.085", "hi": "15.085"}]}, {"id": "chemistry-qualitative-analysis-advanced_Q016", "difficulty": "medium", "question": {"en": "[JEE Adv] At 298 K, cell with n = 1 electrons has E° = 0.73 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 1 वाले सेल का E° = 0.73 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "6.2", "hi": "6.2"}, {"en": "24.8", "hi": "24.8"}, {"en": "12.4", "hi": "12.4"}, {"en": "16.9", "hi": "16.9"}]}, {"id": "chemistry-qualitative-analysis-advanced_Q017", "difficulty": "medium", "question": {"en": "[Olympiad] Electrolyte AB₂ dissociates 78% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB₂ जल में 78% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "1.78", "hi": "1.78"}, {"en": "3.0", "hi": "3.0"}, {"en": "2.56", "hi": "2.56"}, {"en": "2.16", "hi": "2.16"}]}, {"id": "chemistry-qualitative-analysis-advanced_Q018", "difficulty": "medium", "question": {"en": "[JEE Main] Mixing 50 mL of 1.4 M HCl with 471 mL of 0.24 M HCl yields final molarity:", "hi": "[JEE Main] 50 mL, 1.4 M HCl को 471 mL, 0.24 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "0.351 M", "hi": "0.351 M"}, {"en": "0.82 M", "hi": "0.82 M"}, {"en": "0.211 M", "hi": "0.211 M"}, {"en": "0.601 M", "hi": "0.601 M"}]}, {"id": "chemistry-qualitative-analysis-advanced_Q019", "difficulty": "medium", "question": {"en": "[JEE Main] For an atomic orbital with principal quantum number n = 7 and azimuthal l = 2, radial and angular nodes are:", "hi": "[JEE Main] क्वांटम संख्या n = 7 और l = 2 वाले परमाणु कक्षक में त्रिज्यीय व कोणीय नोड्स हैं:"}, "options": [{"en": "2 radial, 4 angular", "hi": "2 radial, 4 angular"}, {"en": "4 radial, 2 angular", "hi": "4 radial, 2 angular"}, {"en": "5 radial, 2 angular", "hi": "5 radial, 2 angular"}, {"en": "7 radial, 2 angular", "hi": "7 radial, 2 angular"}]}, {"id": "chemistry-qualitative-analysis-advanced_Q020", "difficulty": "medium", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 6.38 and pK_a2 = 11.67. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 6.38 व pK_a2 = 11.67 है। विलयन का pH होगा:"}, "options": [{"en": "9.03", "hi": "9.03"}, {"en": "7.83", "hi": "7.83"}, {"en": "11.67", "hi": "11.67"}, {"en": "6.38", "hi": "6.38"}]}, {"id": "chemistry-qualitative-analysis-advanced_Q021", "difficulty": "medium", "question": {"en": "[JEE Adv] 5 mol monatomic ideal gas goes reversibly from 430 K to 586 K with volume expanding 4×. ΔS/R equals:", "hi": "[JEE Adv] 5 मोल एकपरमाण्विक आदर्श गैस 430 K से 586 K तक फैलती है (आयतन 4 गुना)। ΔS/R है:"}, "options": [{"en": "6.931", "hi": "6.931"}, {"en": "4.627", "hi": "4.627"}, {"en": "9.253", "hi": "9.253"}, {"en": "10.753", "hi": "10.753"}]}, {"id": "chemistry-qualitative-analysis-advanced_Q022", "difficulty": "medium", "question": {"en": "[JEE Adv] At 298 K, cell with n = 3 electrons has E° = 0.21 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 3 वाले सेल का E° = 0.21 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "21.4", "hi": "21.4"}, {"en": "10.7", "hi": "10.7"}, {"en": "15.2", "hi": "15.2"}, {"en": "5.3", "hi": "5.3"}]}, {"id": "chemistry-qualitative-analysis-advanced_Q023", "difficulty": "medium", "question": {"en": "[Olympiad] Electrolyte AB₂ dissociates 34% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB₂ जल में 34% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "1.34", "hi": "1.34"}, {"en": "1.68", "hi": "1.68"}, {"en": "3.0", "hi": "3.0"}, {"en": "1.28", "hi": "1.28"}]}, {"id": "chemistry-qualitative-analysis-advanced_Q024", "difficulty": "medium", "question": {"en": "[JEE Main] Mixing 288 mL of 0.58 M HCl with 435 mL of 1.57 M HCl yields final molarity:", "hi": "[JEE Main] 288 mL, 0.58 M HCl को 435 mL, 1.57 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "1.176 M", "hi": "1.176 M"}, {"en": "0.706 M", "hi": "0.706 M"}, {"en": "1.426 M", "hi": "1.426 M"}, {"en": "1.075 M", "hi": "1.075 M"}]}, {"id": "chemistry-qualitative-analysis-advanced_Q025", "difficulty": "medium", "question": {"en": "[JEE Main] For an atomic orbital with principal quantum number n = 8 and azimuthal l = 6, radial and angular nodes are:", "hi": "[JEE Main] क्वांटम संख्या n = 8 और l = 6 वाले परमाणु कक्षक में त्रिज्यीय व कोणीय नोड्स हैं:"}, "options": [{"en": "8 radial, 6 angular", "hi": "8 radial, 6 angular"}, {"en": "2 radial, 6 angular", "hi": "2 radial, 6 angular"}, {"en": "6 radial, 1 angular", "hi": "6 radial, 1 angular"}, {"en": "1 radial, 6 angular", "hi": "1 radial, 6 angular"}]}, {"id": "chemistry-qualitative-analysis-advanced_Q026", "difficulty": "medium", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 3.64 and pK_a2 = 12.38. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 3.64 व pK_a2 = 12.38 है। विलयन का pH होगा:"}, "options": [{"en": "3.64", "hi": "3.64"}, {"en": "12.38", "hi": "12.38"}, {"en": "6.81", "hi": "6.81"}, {"en": "8.01", "hi": "8.01"}]}, {"id": "chemistry-qualitative-analysis-advanced_Q027", "difficulty": "medium", "question": {"en": "[JEE Adv] 6 mol monatomic ideal gas goes reversibly from 300 K to 568 K with volume expanding 4×. ΔS/R equals:", "hi": "[JEE Adv] 6 मोल एकपरमाण्विक आदर्श गैस 300 K से 568 K तक फैलती है (आयतन 4 गुना)। ΔS/R है:"}, "options": [{"en": "15.563", "hi": "15.563"}, {"en": "7.032", "hi": "7.032"}, {"en": "8.318", "hi": "8.318"}, {"en": "14.063", "hi": "14.063"}]}, {"id": "chemistry-qualitative-analysis-advanced_Q028", "difficulty": "medium", "question": {"en": "[JEE Adv] At 298 K, cell with n = 2 electrons has E° = 0.55 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 2 वाले सेल का E° = 0.55 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "23.1", "hi": "23.1"}, {"en": "37.2", "hi": "37.2"}, {"en": "18.6", "hi": "18.6"}, {"en": "9.3", "hi": "9.3"}]}, {"id": "chemistry-qualitative-analysis-advanced_Q029", "difficulty": "medium", "question": {"en": "[Olympiad] Electrolyte AB₂ dissociates 76% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB₂ जल में 76% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "2.12", "hi": "2.12"}, {"en": "2.52", "hi": "2.52"}, {"en": "3.0", "hi": "3.0"}, {"en": "1.76", "hi": "1.76"}]}, {"id": "chemistry-qualitative-analysis-advanced_Q030", "difficulty": "medium", "question": {"en": "[JEE Main] Mixing 477 mL of 1.38 M HCl with 146 mL of 0.26 M HCl yields final molarity:", "hi": "[JEE Main] 477 mL, 1.38 M HCl को 146 mL, 0.26 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "0.671 M", "hi": "0.671 M"}, {"en": "0.82 M", "hi": "0.82 M"}, {"en": "1.368 M", "hi": "1.368 M"}, {"en": "1.118 M", "hi": "1.118 M"}]}, {"id": "chemistry-qualitative-analysis-advanced_Q031", "difficulty": "medium", "question": {"en": "[JEE Main] For an atomic orbital with principal quantum number n = 3 and azimuthal l = 1, radial and angular nodes are:", "hi": "[JEE Main] क्वांटम संख्या n = 3 और l = 1 वाले परमाणु कक्षक में त्रिज्यीय व कोणीय नोड्स हैं:"}, "options": [{"en": "1 radial, 1 angular (alt 1)", "hi": "1 radial, 1 angular (alt 1)"}, {"en": "3 radial, 1 angular", "hi": "3 radial, 1 angular"}, {"en": "1 radial, 1 angular", "hi": "1 radial, 1 angular"}, {"en": "2 radial, 1 angular", "hi": "2 radial, 1 angular"}]}, {"id": "chemistry-qualitative-analysis-advanced_Q032", "difficulty": "medium", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 2.64 and pK_a2 = 12.37. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 2.64 व pK_a2 = 12.37 है। विलयन का pH होगा:"}, "options": [{"en": "7.5", "hi": "7.5"}, {"en": "6.3", "hi": "6.3"}, {"en": "12.37", "hi": "12.37"}, {"en": "2.64", "hi": "2.64"}]}, {"id": "chemistry-qualitative-analysis-advanced_Q033", "difficulty": "medium", "question": {"en": "[JEE Adv] 2 mol monatomic ideal gas goes reversibly from 361 K to 579 K with volume expanding 2×. ΔS/R equals:", "hi": "[JEE Adv] 2 मोल एकपरमाण्विक आदर्श गैस 361 K से 579 K तक फैलती है (आयतन 2 गुना)। ΔS/R है:"}, "options": [{"en": "2.804", "hi": "2.804"}, {"en": "1.386", "hi": "1.386"}, {"en": "4.304", "hi": "4.304"}, {"en": "1.402", "hi": "1.402"}]}, {"id": "chemistry-qualitative-analysis-advanced_Q034", "difficulty": "medium", "question": {"en": "[JEE Adv] At 298 K, cell with n = 1 electrons has E° = 0.25 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 1 वाले सेल का E° = 0.25 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "4.2", "hi": "4.2"}, {"en": "8.4", "hi": "8.4"}, {"en": "8.7", "hi": "8.7"}, {"en": "2.1", "hi": "2.1"}]}, {"id": "chemistry-qualitative-analysis-advanced_Q035", "difficulty": "medium", "question": {"en": "[Olympiad] Electrolyte AB dissociates 61% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB जल में 61% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "1.61", "hi": "1.61"}, {"en": "2.22", "hi": "2.22"}, {"en": "1.21", "hi": "1.21"}, {"en": "2.0", "hi": "2.0"}]}, {"id": "chemistry-qualitative-analysis-advanced_Q036", "difficulty": "medium", "question": {"en": "[JEE Main] Mixing 105 mL of 0.57 M HCl with 453 mL of 0.8 M HCl yields final molarity:", "hi": "[JEE Main] 105 mL, 0.57 M HCl को 453 mL, 0.8 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "0.685 M", "hi": "0.685 M"}, {"en": "0.757 M", "hi": "0.757 M"}, {"en": "0.454 M", "hi": "0.454 M"}, {"en": "1.007 M", "hi": "1.007 M"}]}, {"id": "chemistry-qualitative-analysis-advanced_Q037", "difficulty": "medium", "question": {"en": "[JEE Main] For an atomic orbital with principal quantum number n = 8 and azimuthal l = 0, radial and angular nodes are:", "hi": "[JEE Main] क्वांटम संख्या n = 8 और l = 0 वाले परमाणु कक्षक में त्रिज्यीय व कोणीय नोड्स हैं:"}, "options": [{"en": "0 radial, 7 angular", "hi": "0 radial, 7 angular"}, {"en": "7 radial, 0 angular", "hi": "7 radial, 0 angular"}, {"en": "7 radial, 0 angular (alt 1)", "hi": "7 radial, 0 angular (alt 1)"}, {"en": "8 radial, 0 angular", "hi": "8 radial, 0 angular"}]}, {"id": "chemistry-qualitative-analysis-advanced_Q038", "difficulty": "medium", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 3.01 and pK_a2 = 11.72. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 3.01 व pK_a2 = 11.72 है। विलयन का pH होगा:"}, "options": [{"en": "11.72", "hi": "11.72"}, {"en": "3.01", "hi": "3.01"}, {"en": "7.37", "hi": "7.37"}, {"en": "6.17", "hi": "6.17"}]}, {"id": "chemistry-qualitative-analysis-advanced_Q039", "difficulty": "medium", "question": {"en": "[JEE Adv] 6 mol monatomic ideal gas goes reversibly from 423 K to 537 K with volume expanding 4×. ΔS/R equals:", "hi": "[JEE Adv] 6 मोल एकपरमाण्विक आदर्श गैस 423 K से 537 K तक फैलती है (आयतन 4 गुना)। ΔS/R है:"}, "options": [{"en": "11.965", "hi": "11.965"}, {"en": "10.465", "hi": "10.465"}, {"en": "8.318", "hi": "8.318"}, {"en": "5.232", "hi": "5.232"}]}, {"id": "chemistry-qualitative-analysis-advanced_Q040", "difficulty": "medium", "question": {"en": "[JEE Adv] At 298 K, cell with n = 1 electrons has E° = 0.29 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 1 वाले सेल का E° = 0.29 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "4.9", "hi": "4.9"}, {"en": "9.8", "hi": "9.8"}, {"en": "2.5", "hi": "2.5"}, {"en": "9.4", "hi": "9.4"}]}, {"id": "chemistry-qualitative-analysis-advanced_Q041", "difficulty": "medium", "question": {"en": "[Olympiad] Electrolyte AB₃ dissociates 76% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB₃ जल में 76% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "3.28", "hi": "3.28"}, {"en": "4.0", "hi": "4.0"}, {"en": "2.88", "hi": "2.88"}, {"en": "1.76", "hi": "1.76"}]}, {"id": "chemistry-qualitative-analysis-advanced_Q042", "difficulty": "medium", "question": {"en": "[JEE Main] Mixing 375 mL of 1.17 M HCl with 251 mL of 0.59 M HCl yields final molarity:", "hi": "[JEE Main] 375 mL, 1.17 M HCl को 251 mL, 0.59 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "0.562 M", "hi": "0.562 M"}, {"en": "0.88 M", "hi": "0.88 M"}, {"en": "1.187 M", "hi": "1.187 M"}, {"en": "0.937 M", "hi": "0.937 M"}]}, {"id": "chemistry-qualitative-analysis-advanced_Q043", "difficulty": "medium", "question": {"en": "[JEE Main] For an atomic orbital with principal quantum number n = 8 and azimuthal l = 3, radial and angular nodes are:", "hi": "[JEE Main] क्वांटम संख्या n = 8 और l = 3 वाले परमाणु कक्षक में त्रिज्यीय व कोणीय नोड्स हैं:"}, "options": [{"en": "4 radial, 3 angular", "hi": "4 radial, 3 angular"}, {"en": "5 radial, 3 angular", "hi": "5 radial, 3 angular"}, {"en": "8 radial, 3 angular", "hi": "8 radial, 3 angular"}, {"en": "3 radial, 4 angular", "hi": "3 radial, 4 angular"}]}, {"id": "chemistry-qualitative-analysis-advanced_Q044", "difficulty": "medium", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 2.74 and pK_a2 = 8.89. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 2.74 व pK_a2 = 8.89 है। विलयन का pH होगा:"}, "options": [{"en": "8.89", "hi": "8.89"}, {"en": "4.62", "hi": "4.62"}, {"en": "5.82", "hi": "5.82"}, {"en": "2.74", "hi": "2.74"}]}, {"id": "chemistry-qualitative-analysis-advanced_Q045", "difficulty": "medium", "question": {"en": "[JEE Adv] 4 mol monatomic ideal gas goes reversibly from 354 K to 678 K with volume expanding 5×. ΔS/R equals:", "hi": "[JEE Adv] 4 मोल एकपरमाण्विक आदर्श गैस 354 K से 678 K तक फैलती है (आयतन 5 गुना)। ΔS/R है:"}, "options": [{"en": "11.837", "hi": "11.837"}, {"en": "5.168", "hi": "5.168"}, {"en": "6.438", "hi": "6.438"}, {"en": "10.337", "hi": "10.337"}]}, {"id": "chemistry-qualitative-analysis-advanced_Q046", "difficulty": "medium", "question": {"en": "[JEE Adv] At 298 K, cell with n = 1 electrons has E° = 1.43 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 1 वाले सेल का E° = 1.43 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "48.4", "hi": "48.4"}, {"en": "28.7", "hi": "28.7"}, {"en": "12.1", "hi": "12.1"}, {"en": "24.2", "hi": "24.2"}]}, {"id": "chemistry-qualitative-analysis-advanced_Q047", "difficulty": "medium", "question": {"en": "[Olympiad] Electrolyte AB₂ dissociates 54% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB₂ जल में 54% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "3.0", "hi": "3.0"}, {"en": "1.68", "hi": "1.68"}, {"en": "2.08", "hi": "2.08"}, {"en": "1.54", "hi": "1.54"}]}, {"id": "chemistry-qualitative-analysis-advanced_Q048", "difficulty": "medium", "question": {"en": "[JEE Main] Mixing 53 mL of 1.16 M HCl with 371 mL of 2.15 M HCl yields final molarity:", "hi": "[JEE Main] 53 mL, 1.16 M HCl को 371 mL, 2.15 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "1.216 M", "hi": "1.216 M"}, {"en": "2.276 M", "hi": "2.276 M"}, {"en": "1.655 M", "hi": "1.655 M"}, {"en": "2.026 M", "hi": "2.026 M"}]}, {"id": "chemistry-qualitative-analysis-advanced_Q049", "difficulty": "medium", "question": {"en": "[JEE Main] For an atomic orbital with principal quantum number n = 5 and azimuthal l = 1, radial and angular nodes are:", "hi": "[JEE Main] क्वांटम संख्या n = 5 और l = 1 वाले परमाणु कक्षक में त्रिज्यीय व कोणीय नोड्स हैं:"}, "options": [{"en": "4 radial, 1 angular", "hi": "4 radial, 1 angular"}, {"en": "5 radial, 1 angular", "hi": "5 radial, 1 angular"}, {"en": "1 radial, 3 angular", "hi": "1 radial, 3 angular"}, {"en": "3 radial, 1 angular", "hi": "3 radial, 1 angular"}]}, {"id": "chemistry-qualitative-analysis-advanced_Q050", "difficulty": "medium", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 2.55 and pK_a2 = 12.13. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 2.55 व pK_a2 = 12.13 है। विलयन का pH होगा:"}, "options": [{"en": "2.55", "hi": "2.55"}, {"en": "12.13", "hi": "12.13"}, {"en": "6.14", "hi": "6.14"}, {"en": "7.34", "hi": "7.34"}]}, {"id": "chemistry-qualitative-analysis-advanced_Q051", "difficulty": "medium", "question": {"en": "[JEE Adv] 3 mol monatomic ideal gas goes reversibly from 319 K to 589 K with volume expanding 6×. ΔS/R equals:", "hi": "[JEE Adv] 3 मोल एकपरमाण्विक आदर्श गैस 319 K से 589 K तक फैलती है (आयतन 6 गुना)। ΔS/R है:"}, "options": [{"en": "5.375", "hi": "5.375"}, {"en": "9.635", "hi": "9.635"}, {"en": "4.067", "hi": "4.067"}, {"en": "8.135", "hi": "8.135"}]}, {"id": "chemistry-qualitative-analysis-advanced_Q052", "difficulty": "medium", "question": {"en": "[JEE Adv] At 298 K, cell with n = 1 electrons has E° = 0.3 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 1 वाले सेल का E° = 0.3 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "9.6", "hi": "9.6"}, {"en": "10.2", "hi": "10.2"}, {"en": "2.5", "hi": "2.5"}, {"en": "5.1", "hi": "5.1"}]}, {"id": "chemistry-qualitative-analysis-advanced_Q053", "difficulty": "medium", "question": {"en": "[Olympiad] Electrolyte AB₂ dissociates 65% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB₂ जल में 65% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "1.65", "hi": "1.65"}, {"en": "1.9", "hi": "1.9"}, {"en": "3.0", "hi": "3.0"}, {"en": "2.3", "hi": "2.3"}]}, {"id": "chemistry-qualitative-analysis-advanced_Q054", "difficulty": "medium", "question": {"en": "[JEE Main] Mixing 278 mL of 1.57 M HCl with 241 mL of 2.0 M HCl yields final molarity:", "hi": "[JEE Main] 278 mL, 1.57 M HCl को 241 mL, 2.0 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "1.785 M", "hi": "1.785 M"}, {"en": "1.77 M", "hi": "1.77 M"}, {"en": "1.062 M", "hi": "1.062 M"}, {"en": "2.02 M", "hi": "2.02 M"}]}, {"id": "chemistry-qualitative-analysis-advanced_Q055", "difficulty": "medium", "question": {"en": "[JEE Main] For an atomic orbital with principal quantum number n = 5 and azimuthal l = 3, radial and angular nodes are:", "hi": "[JEE Main] क्वांटम संख्या n = 5 और l = 3 वाले परमाणु कक्षक में त्रिज्यीय व कोणीय नोड्स हैं:"}, "options": [{"en": "3 radial, 1 angular", "hi": "3 radial, 1 angular"}, {"en": "5 radial, 3 angular", "hi": "5 radial, 3 angular"}, {"en": "1 radial, 3 angular", "hi": "1 radial, 3 angular"}, {"en": "2 radial, 3 angular", "hi": "2 radial, 3 angular"}]}, {"id": "chemistry-qualitative-analysis-advanced_Q056", "difficulty": "medium", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 5.46 and pK_a2 = 11.91. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 5.46 व pK_a2 = 11.91 है। विलयन का pH होगा:"}, "options": [{"en": "7.49", "hi": "7.49"}, {"en": "5.46", "hi": "5.46"}, {"en": "8.69", "hi": "8.69"}, {"en": "11.91", "hi": "11.91"}]}, {"id": "chemistry-qualitative-analysis-advanced_Q057", "difficulty": "medium", "question": {"en": "[JEE Adv] 3 mol monatomic ideal gas goes reversibly from 295 K to 576 K with volume expanding 3×. ΔS/R equals:", "hi": "[JEE Adv] 3 मोल एकपरमाण्विक आदर्श गैस 295 K से 576 K तक फैलती है (आयतन 3 गुना)। ΔS/R है:"}, "options": [{"en": "6.307", "hi": "6.307"}, {"en": "7.807", "hi": "7.807"}, {"en": "3.154", "hi": "3.154"}, {"en": "3.296", "hi": "3.296"}]}, {"id": "chemistry-qualitative-analysis-advanced_Q058", "difficulty": "medium", "question": {"en": "[JEE Adv] At 298 K, cell with n = 1 electrons has E° = 1.35 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 1 वाले सेल का E° = 1.35 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "22.9", "hi": "22.9"}, {"en": "27.4", "hi": "27.4"}, {"en": "11.4", "hi": "11.4"}, {"en": "45.8", "hi": "45.8"}]}, {"id": "chemistry-qualitative-analysis-advanced_Q059", "difficulty": "medium", "question": {"en": "[Olympiad] Electrolyte AB₂ dissociates 62% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB₂ जल में 62% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "3.0", "hi": "3.0"}, {"en": "1.84", "hi": "1.84"}, {"en": "2.24", "hi": "2.24"}, {"en": "1.62", "hi": "1.62"}]}, {"id": "chemistry-qualitative-analysis-advanced_Q060", "difficulty": "medium", "question": {"en": "[JEE Main] Mixing 397 mL of 0.16 M HCl with 77 mL of 0.28 M HCl yields final molarity:", "hi": "[JEE Main] 397 mL, 0.16 M HCl को 77 mL, 0.28 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "0.22 M", "hi": "0.22 M"}, {"en": "0.429 M", "hi": "0.429 M"}, {"en": "0.107 M", "hi": "0.107 M"}, {"en": "0.179 M", "hi": "0.179 M"}]}, {"id": "chemistry-qualitative-analysis-advanced_Q061", "difficulty": "hard", "question": {"en": "[JEE Main] For an atomic orbital with principal quantum number n = 4 and azimuthal l = 2, radial and angular nodes are:", "hi": "[JEE Main] क्वांटम संख्या n = 4 और l = 2 वाले परमाणु कक्षक में त्रिज्यीय व कोणीय नोड्स हैं:"}, "options": [{"en": "2 radial, 1 angular", "hi": "2 radial, 1 angular"}, {"en": "2 radial, 2 angular", "hi": "2 radial, 2 angular"}, {"en": "4 radial, 2 angular", "hi": "4 radial, 2 angular"}, {"en": "1 radial, 2 angular", "hi": "1 radial, 2 angular"}]}, {"id": "chemistry-qualitative-analysis-advanced_Q062", "difficulty": "hard", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 6.7 and pK_a2 = 10.16. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 6.7 व pK_a2 = 10.16 है। विलयन का pH होगा:"}, "options": [{"en": "10.16", "hi": "10.16"}, {"en": "7.23", "hi": "7.23"}, {"en": "6.7", "hi": "6.7"}, {"en": "8.43", "hi": "8.43"}]}, {"id": "chemistry-qualitative-analysis-advanced_Q063", "difficulty": "hard", "question": {"en": "[JEE Adv] 1 mol monatomic ideal gas goes reversibly from 369 K to 688 K with volume expanding 7×. ΔS/R equals:", "hi": "[JEE Adv] 1 मोल एकपरमाण्विक आदर्श गैस 369 K से 688 K तक फैलती है (आयतन 7 गुना)। ΔS/R है:"}, "options": [{"en": "2.88", "hi": "2.88"}, {"en": "1.44", "hi": "1.44"}, {"en": "1.946", "hi": "1.946"}, {"en": "4.38", "hi": "4.38"}]}, {"id": "chemistry-qualitative-analysis-advanced_Q064", "difficulty": "hard", "question": {"en": "[JEE Adv] At 298 K, cell with n = 2 electrons has E° = 1.1 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 2 वाले सेल का E° = 1.1 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "37.3", "hi": "37.3"}, {"en": "18.6", "hi": "18.6"}, {"en": "41.8", "hi": "41.8"}, {"en": "74.6", "hi": "74.6"}]}, {"id": "chemistry-qualitative-analysis-advanced_Q065", "difficulty": "hard", "question": {"en": "[Olympiad] Electrolyte AB₂ dissociates 43% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB₂ जल में 43% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "3.0", "hi": "3.0"}, {"en": "1.86", "hi": "1.86"}, {"en": "1.43", "hi": "1.43"}, {"en": "1.46", "hi": "1.46"}]}, {"id": "chemistry-qualitative-analysis-advanced_Q066", "difficulty": "hard", "question": {"en": "[JEE Main] Mixing 374 mL of 0.98 M HCl with 165 mL of 1.66 M HCl yields final molarity:", "hi": "[JEE Main] 374 mL, 0.98 M HCl को 165 mL, 1.66 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "1.32 M", "hi": "1.32 M"}, {"en": "0.713 M", "hi": "0.713 M"}, {"en": "1.188 M", "hi": "1.188 M"}, {"en": "1.438 M", "hi": "1.438 M"}]}, {"id": "chemistry-qualitative-analysis-advanced_Q067", "difficulty": "hard", "question": {"en": "[JEE Main] For an atomic orbital with principal quantum number n = 5 and azimuthal l = 4, radial and angular nodes are:", "hi": "[JEE Main] क्वांटम संख्या n = 5 और l = 4 वाले परमाणु कक्षक में त्रिज्यीय व कोणीय नोड्स हैं:"}, "options": [{"en": "4 radial, 0 angular", "hi": "4 radial, 0 angular"}, {"en": "0 radial, 4 angular", "hi": "0 radial, 4 angular"}, {"en": "1 radial, 4 angular", "hi": "1 radial, 4 angular"}, {"en": "5 radial, 4 angular", "hi": "5 radial, 4 angular"}]}, {"id": "chemistry-qualitative-analysis-advanced_Q068", "difficulty": "hard", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 3.49 and pK_a2 = 9.27. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 3.49 व pK_a2 = 9.27 है। विलयन का pH होगा:"}, "options": [{"en": "9.27", "hi": "9.27"}, {"en": "3.49", "hi": "3.49"}, {"en": "5.18", "hi": "5.18"}, {"en": "6.38", "hi": "6.38"}]}, {"id": "chemistry-qualitative-analysis-advanced_Q069", "difficulty": "hard", "question": {"en": "[JEE Adv] 5 mol monatomic ideal gas goes reversibly from 390 K to 766 K with volume expanding 5×. ΔS/R equals:", "hi": "[JEE Adv] 5 मोल एकपरमाण्विक आदर्श गैस 390 K से 766 K तक फैलती है (आयतन 5 गुना)। ΔS/R है:"}, "options": [{"en": "6.555", "hi": "6.555"}, {"en": "8.047", "hi": "8.047"}, {"en": "13.11", "hi": "13.11"}, {"en": "14.61", "hi": "14.61"}]}, {"id": "chemistry-qualitative-analysis-advanced_Q070", "difficulty": "hard", "question": {"en": "[JEE Adv] At 298 K, cell with n = 2 electrons has E° = 0.56 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 2 वाले सेल का E° = 0.56 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "19.0", "hi": "19.0"}, {"en": "38.0", "hi": "38.0"}, {"en": "9.5", "hi": "9.5"}, {"en": "23.5", "hi": "23.5"}]}, {"id": "chemistry-qualitative-analysis-advanced_Q071", "difficulty": "hard", "question": {"en": "[Olympiad] Electrolyte AB₃ dissociates 83% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB₃ जल में 83% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "4.0", "hi": "4.0"}, {"en": "3.09", "hi": "3.09"}, {"en": "3.49", "hi": "3.49"}, {"en": "1.83", "hi": "1.83"}]}, {"id": "chemistry-qualitative-analysis-advanced_Q072", "difficulty": "hard", "question": {"en": "[JEE Main] Mixing 372 mL of 1.79 M HCl with 122 mL of 0.99 M HCl yields final molarity:", "hi": "[JEE Main] 372 mL, 1.79 M HCl को 122 mL, 0.99 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "1.39 M", "hi": "1.39 M"}, {"en": "1.842 M", "hi": "1.842 M"}, {"en": "1.592 M", "hi": "1.592 M"}, {"en": "0.955 M", "hi": "0.955 M"}]}, {"id": "chemistry-qualitative-analysis-advanced_Q073", "difficulty": "hard", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 3.56 and pK_a2 = 8.32. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 3.56 व pK_a2 = 8.32 है। विलयन का pH होगा:"}, "options": [{"en": "3.56", "hi": "3.56"}, {"en": "8.32", "hi": "8.32"}, {"en": "4.74", "hi": "4.74"}, {"en": "5.94", "hi": "5.94"}]}, {"id": "chemistry-qualitative-analysis-advanced_Q074", "difficulty": "hard", "question": {"en": "[JEE Adv] 6 mol monatomic ideal gas goes reversibly from 323 K to 790 K with volume expanding 7×. ΔS/R equals:", "hi": "[JEE Adv] 6 मोल एकपरमाण्विक आदर्श गैस 323 K से 790 K तक फैलती है (आयतन 7 गुना)। ΔS/R है:"}, "options": [{"en": "9.863", "hi": "9.863"}, {"en": "11.675", "hi": "11.675"}, {"en": "21.225", "hi": "21.225"}, {"en": "19.725", "hi": "19.725"}]}, {"id": "chemistry-qualitative-analysis-advanced_Q075", "difficulty": "hard", "question": {"en": "[JEE Adv] At 298 K, cell with n = 2 electrons has E° = 1.11 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 2 वाले सेल का E° = 1.11 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "42.1", "hi": "42.1"}, {"en": "75.2", "hi": "75.2"}, {"en": "37.6", "hi": "37.6"}, {"en": "18.8", "hi": "18.8"}]}, {"id": "chemistry-qualitative-analysis-advanced_Q076", "difficulty": "hard", "question": {"en": "[Olympiad] Electrolyte AB₃ dissociates 63% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB₃ जल में 63% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "1.63", "hi": "1.63"}, {"en": "4.0", "hi": "4.0"}, {"en": "2.89", "hi": "2.89"}, {"en": "2.49", "hi": "2.49"}]}, {"id": "chemistry-qualitative-analysis-advanced_Q077", "difficulty": "hard", "question": {"en": "[JEE Main] Mixing 50 mL of 2.07 M HCl with 232 mL of 0.93 M HCl yields final molarity:", "hi": "[JEE Main] 50 mL, 2.07 M HCl को 232 mL, 0.93 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "1.5 M", "hi": "1.5 M"}, {"en": "1.132 M", "hi": "1.132 M"}, {"en": "0.679 M", "hi": "0.679 M"}, {"en": "1.382 M", "hi": "1.382 M"}]}, {"id": "chemistry-qualitative-analysis-advanced_Q078", "difficulty": "hard", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 3.76 and pK_a2 = 12.13. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 3.76 व pK_a2 = 12.13 है। विलयन का pH होगा:"}, "options": [{"en": "6.75", "hi": "6.75"}, {"en": "7.95", "hi": "7.95"}, {"en": "12.13", "hi": "12.13"}, {"en": "3.76", "hi": "3.76"}]}, {"id": "chemistry-qualitative-analysis-advanced_Q079", "difficulty": "hard", "question": {"en": "[JEE Adv] 6 mol monatomic ideal gas goes reversibly from 406 K to 682 K with volume expanding 4×. ΔS/R equals:", "hi": "[JEE Adv] 6 मोल एकपरमाण्विक आदर्श गैस 406 K से 682 K तक फैलती है (आयतन 4 गुना)। ΔS/R है:"}, "options": [{"en": "8.318", "hi": "8.318"}, {"en": "14.486", "hi": "14.486"}, {"en": "12.986", "hi": "12.986"}, {"en": "6.493", "hi": "6.493"}]}, {"id": "chemistry-qualitative-analysis-advanced_Q080", "difficulty": "hard", "question": {"en": "[JEE Adv] At 298 K, cell with n = 1 electrons has E° = 0.81 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 1 वाले सेल का E° = 0.81 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "27.4", "hi": "27.4"}, {"en": "13.7", "hi": "13.7"}, {"en": "18.2", "hi": "18.2"}, {"en": "6.8", "hi": "6.8"}]}, {"id": "chemistry-qualitative-analysis-advanced_Q081", "difficulty": "hard", "question": {"en": "[Olympiad] Electrolyte AB₂ dissociates 24% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB₂ जल में 24% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "3.0", "hi": "3.0"}, {"en": "1.48", "hi": "1.48"}, {"en": "1.24", "hi": "1.24"}, {"en": "1.08", "hi": "1.08"}]}, {"id": "chemistry-qualitative-analysis-advanced_Q082", "difficulty": "hard", "question": {"en": "[JEE Main] Mixing 447 mL of 1.83 M HCl with 271 mL of 2.06 M HCl yields final molarity:", "hi": "[JEE Main] 447 mL, 1.83 M HCl को 271 mL, 2.06 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "2.167 M", "hi": "2.167 M"}, {"en": "1.945 M", "hi": "1.945 M"}, {"en": "1.15 M", "hi": "1.15 M"}, {"en": "1.917 M", "hi": "1.917 M"}]}, {"id": "chemistry-qualitative-analysis-advanced_Q083", "difficulty": "hard", "question": {"en": "[JEE Main] For an atomic orbital with principal quantum number n = 7 and azimuthal l = 3, radial and angular nodes are:", "hi": "[JEE Main] क्वांटम संख्या n = 7 और l = 3 वाले परमाणु कक्षक में त्रिज्यीय व कोणीय नोड्स हैं:"}, "options": [{"en": "4 radial, 3 angular", "hi": "4 radial, 3 angular"}, {"en": "3 radial, 3 angular (alt 1)", "hi": "3 radial, 3 angular (alt 1)"}, {"en": "7 radial, 3 angular", "hi": "7 radial, 3 angular"}, {"en": "3 radial, 3 angular", "hi": "3 radial, 3 angular"}]}, {"id": "chemistry-qualitative-analysis-advanced_Q084", "difficulty": "hard", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 2.74 and pK_a2 = 11.91. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 2.74 व pK_a2 = 11.91 है। विलयन का pH होगा:"}, "options": [{"en": "11.91", "hi": "11.91"}, {"en": "2.74", "hi": "2.74"}, {"en": "7.33", "hi": "7.33"}, {"en": "6.13", "hi": "6.13"}]}, {"id": "chemistry-qualitative-analysis-advanced_Q085", "difficulty": "hard", "question": {"en": "[JEE Adv] 2 mol monatomic ideal gas goes reversibly from 335 K to 704 K with volume expanding 8×. ΔS/R equals:", "hi": "[JEE Adv] 2 मोल एकपरमाण्विक आदर्श गैस 335 K से 704 K तक फैलती है (आयतन 8 गुना)। ΔS/R है:"}, "options": [{"en": "6.387", "hi": "6.387"}, {"en": "7.887", "hi": "7.887"}, {"en": "3.193", "hi": "3.193"}, {"en": "4.159", "hi": "4.159"}]}, {"id": "chemistry-qualitative-analysis-advanced_Q086", "difficulty": "hard", "question": {"en": "[JEE Adv] At 298 K, cell with n = 3 electrons has E° = 1.07 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 3 वाले सेल का E° = 1.07 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "58.9", "hi": "58.9"}, {"en": "54.4", "hi": "54.4"}, {"en": "27.2", "hi": "27.2"}, {"en": "108.8", "hi": "108.8"}]}, {"id": "chemistry-qualitative-analysis-advanced_Q087", "difficulty": "hard", "question": {"en": "[Olympiad] Electrolyte AB dissociates 53% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB जल में 53% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "1.13", "hi": "1.13"}, {"en": "2.06", "hi": "2.06"}, {"en": "2.0", "hi": "2.0"}, {"en": "1.53", "hi": "1.53"}]}, {"id": "chemistry-qualitative-analysis-advanced_Q088", "difficulty": "hard", "question": {"en": "[JEE Main] Mixing 486 mL of 2.06 M HCl with 312 mL of 1.51 M HCl yields final molarity:", "hi": "[JEE Main] 486 mL, 2.06 M HCl को 312 mL, 1.51 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "2.095 M", "hi": "2.095 M"}, {"en": "1.785 M", "hi": "1.785 M"}, {"en": "1.845 M", "hi": "1.845 M"}, {"en": "1.107 M", "hi": "1.107 M"}]}, {"id": "chemistry-qualitative-analysis-advanced_Q089", "difficulty": "hard", "question": {"en": "[JEE Main] For an atomic orbital with principal quantum number n = 7 and azimuthal l = 0, radial and angular nodes are:", "hi": "[JEE Main] क्वांटम संख्या n = 7 और l = 0 वाले परमाणु कक्षक में त्रिज्यीय व कोणीय नोड्स हैं:"}, "options": [{"en": "6 radial, 0 angular", "hi": "6 radial, 0 angular"}, {"en": "7 radial, 0 angular", "hi": "7 radial, 0 angular"}, {"en": "0 radial, 6 angular", "hi": "0 radial, 6 angular"}, {"en": "6 radial, 0 angular (alt 1)", "hi": "6 radial, 0 angular (alt 1)"}]}, {"id": "chemistry-qualitative-analysis-advanced_Q090", "difficulty": "hard", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 5.75 and pK_a2 = 11.18. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 5.75 व pK_a2 = 11.18 है। विलयन का pH होगा:"}, "options": [{"en": "5.75", "hi": "5.75"}, {"en": "11.18", "hi": "11.18"}, {"en": "7.26", "hi": "7.26"}, {"en": "8.46", "hi": "8.46"}]}, {"id": "chemistry-qualitative-analysis-advanced_Q091", "difficulty": "hard", "question": {"en": "[JEE Adv] 6 mol monatomic ideal gas goes reversibly from 269 K to 618 K with volume expanding 8×. ΔS/R equals:", "hi": "[JEE Adv] 6 मोल एकपरमाण्विक आदर्श गैस 269 K से 618 K तक फैलती है (आयतन 8 गुना)। ΔS/R है:"}, "options": [{"en": "12.477", "hi": "12.477"}, {"en": "9.982", "hi": "9.982"}, {"en": "21.463", "hi": "21.463"}, {"en": "19.963", "hi": "19.963"}]}, {"id": "chemistry-qualitative-analysis-advanced_Q092", "difficulty": "hard", "question": {"en": "[JEE Adv] At 298 K, cell with n = 3 electrons has E° = 1.58 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 3 वाले सेल का E° = 1.58 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "160.6", "hi": "160.6"}, {"en": "40.1", "hi": "40.1"}, {"en": "84.8", "hi": "84.8"}, {"en": "80.3", "hi": "80.3"}]}, {"id": "chemistry-qualitative-analysis-advanced_Q093", "difficulty": "hard", "question": {"en": "[Olympiad] Electrolyte AB₃ dissociates 25% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB₃ जल में 25% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "1.75", "hi": "1.75"}, {"en": "4.0", "hi": "4.0"}, {"en": "1.35", "hi": "1.35"}, {"en": "1.25", "hi": "1.25"}]}, {"id": "chemistry-qualitative-analysis-advanced_Q094", "difficulty": "hard", "question": {"en": "[JEE Main] Mixing 272 mL of 0.53 M HCl with 305 mL of 1.7 M HCl yields final molarity:", "hi": "[JEE Main] 272 mL, 0.53 M HCl को 305 mL, 1.7 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "1.148 M", "hi": "1.148 M"}, {"en": "0.689 M", "hi": "0.689 M"}, {"en": "1.398 M", "hi": "1.398 M"}, {"en": "1.115 M", "hi": "1.115 M"}]}, {"id": "chemistry-qualitative-analysis-advanced_Q095", "difficulty": "hard", "question": {"en": "[JEE Main] For an atomic orbital with principal quantum number n = 6 and azimuthal l = 5, radial and angular nodes are:", "hi": "[JEE Main] क्वांटम संख्या n = 6 और l = 5 वाले परमाणु कक्षक में त्रिज्यीय व कोणीय नोड्स हैं:"}, "options": [{"en": "6 radial, 5 angular", "hi": "6 radial, 5 angular"}, {"en": "1 radial, 5 angular", "hi": "1 radial, 5 angular"}, {"en": "5 radial, 0 angular", "hi": "5 radial, 0 angular"}, {"en": "0 radial, 5 angular", "hi": "0 radial, 5 angular"}]}, {"id": "chemistry-qualitative-analysis-advanced_Q096", "difficulty": "hard", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 6.24 and pK_a2 = 10.98. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 6.24 व pK_a2 = 10.98 है। विलयन का pH होगा:"}, "options": [{"en": "10.98", "hi": "10.98"}, {"en": "7.41", "hi": "7.41"}, {"en": "8.61", "hi": "8.61"}, {"en": "6.24", "hi": "6.24"}]}, {"id": "chemistry-qualitative-analysis-advanced_Q097", "difficulty": "hard", "question": {"en": "[JEE Adv] 2 mol monatomic ideal gas goes reversibly from 328 K to 895 K with volume expanding 3×. ΔS/R equals:", "hi": "[JEE Adv] 2 मोल एकपरमाण्विक आदर्श गैस 328 K से 895 K तक फैलती है (आयतन 3 गुना)। ΔS/R है:"}, "options": [{"en": "2.197", "hi": "2.197"}, {"en": "5.209", "hi": "5.209"}, {"en": "2.604", "hi": "2.604"}, {"en": "6.709", "hi": "6.709"}]}, {"id": "chemistry-qualitative-analysis-advanced_Q098", "difficulty": "hard", "question": {"en": "[JEE Adv] At 298 K, cell with n = 3 electrons has E° = 0.63 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 3 वाले सेल का E° = 0.63 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "16.0", "hi": "16.0"}, {"en": "32.0", "hi": "32.0"}, {"en": "36.5", "hi": "36.5"}, {"en": "64.0", "hi": "64.0"}]}, {"id": "chemistry-qualitative-analysis-advanced_Q099", "difficulty": "hard", "question": {"en": "[Olympiad] Electrolyte AB dissociates 57% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB जल में 57% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "2.0", "hi": "2.0"}, {"en": "1.17", "hi": "1.17"}, {"en": "1.57", "hi": "1.57"}, {"en": "2.14", "hi": "2.14"}]}, {"id": "chemistry-qualitative-analysis-advanced_Q100", "difficulty": "hard", "question": {"en": "[JEE Main] Mixing 160 mL of 1.48 M HCl with 286 mL of 1.39 M HCl yields final molarity:", "hi": "[JEE Main] 160 mL, 1.48 M HCl को 286 mL, 1.39 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "1.435 M", "hi": "1.435 M"}, {"en": "1.672 M", "hi": "1.672 M"}, {"en": "1.422 M", "hi": "1.422 M"}, {"en": "0.853 M", "hi": "0.853 M"}]}, {"id": "chemistry-qualitative-analysis-advanced_Q101", "difficulty": "hard", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 3.74 and pK_a2 = 8.63. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 3.74 व pK_a2 = 8.63 है। विलयन का pH होगा:"}, "options": [{"en": "3.74", "hi": "3.74"}, {"en": "4.99", "hi": "4.99"}, {"en": "6.19", "hi": "6.19"}, {"en": "8.63", "hi": "8.63"}]}, {"id": "chemistry-qualitative-analysis-advanced_Q102", "difficulty": "hard", "question": {"en": "[JEE Adv] 6 mol monatomic ideal gas goes reversibly from 443 K to 732 K with volume expanding 3×. ΔS/R equals:", "hi": "[JEE Adv] 6 मोल एकपरमाण्विक आदर्श गैस 443 K से 732 K तक फैलती है (आयतन 3 गुना)। ΔS/R है:"}, "options": [{"en": "5.556", "hi": "5.556"}, {"en": "12.612", "hi": "12.612"}, {"en": "11.112", "hi": "11.112"}, {"en": "6.592", "hi": "6.592"}]}, {"id": "chemistry-qualitative-analysis-advanced_Q103", "difficulty": "hard", "question": {"en": "[JEE Adv] At 298 K, cell with n = 3 electrons has E° = 0.76 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 3 वाले सेल का E° = 0.76 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "77.2", "hi": "77.2"}, {"en": "38.6", "hi": "38.6"}, {"en": "19.3", "hi": "19.3"}, {"en": "43.1", "hi": "43.1"}]}, {"id": "chemistry-qualitative-analysis-advanced_Q104", "difficulty": "hard", "question": {"en": "[Olympiad] Electrolyte AB dissociates 21% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB जल में 21% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "2.0", "hi": "2.0"}, {"en": "1.42", "hi": "1.42"}, {"en": "0.81", "hi": "0.81"}, {"en": "1.21", "hi": "1.21"}]}, {"id": "chemistry-qualitative-analysis-advanced_Q105", "difficulty": "hard", "question": {"en": "[JEE Main] Mixing 468 mL of 0.71 M HCl with 98 mL of 2.41 M HCl yields final molarity:", "hi": "[JEE Main] 468 mL, 0.71 M HCl को 98 mL, 2.41 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "1.004 M", "hi": "1.004 M"}, {"en": "1.56 M", "hi": "1.56 M"}, {"en": "1.254 M", "hi": "1.254 M"}, {"en": "0.602 M", "hi": "0.602 M"}]}, {"id": "chemistry-qualitative-analysis-advanced_Q106", "difficulty": "hard", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 3.35 and pK_a2 = 10.85. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 3.35 व pK_a2 = 10.85 है। विलयन का pH होगा:"}, "options": [{"en": "3.35", "hi": "3.35"}, {"en": "10.85", "hi": "10.85"}, {"en": "7.1", "hi": "7.1"}, {"en": "5.9", "hi": "5.9"}]}, {"id": "chemistry-qualitative-analysis-advanced_Q107", "difficulty": "hard", "question": {"en": "[JEE Adv] 3 mol monatomic ideal gas goes reversibly from 311 K to 661 K with volume expanding 5×. ΔS/R equals:", "hi": "[JEE Adv] 3 मोल एकपरमाण्विक आदर्श गैस 311 K से 661 K तक फैलती है (आयतन 5 गुना)। ΔS/R है:"}, "options": [{"en": "4.111", "hi": "4.111"}, {"en": "8.221", "hi": "8.221"}, {"en": "4.828", "hi": "4.828"}, {"en": "9.721", "hi": "9.721"}]}, {"id": "chemistry-qualitative-analysis-advanced_Q108", "difficulty": "hard", "question": {"en": "[JEE Adv] At 298 K, cell with n = 2 electrons has E° = 0.59 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 2 वाले सेल का E° = 0.59 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "40.0", "hi": "40.0"}, {"en": "20.0", "hi": "20.0"}, {"en": "24.5", "hi": "24.5"}, {"en": "10.0", "hi": "10.0"}]}, {"id": "chemistry-qualitative-analysis-advanced_Q109", "difficulty": "hard", "question": {"en": "[JEE Main] Mixing 171 mL of 2.19 M HCl with 270 mL of 1.69 M HCl yields final molarity:", "hi": "[JEE Main] 171 mL, 2.19 M HCl को 270 mL, 1.69 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "2.134 M", "hi": "2.134 M"}, {"en": "1.884 M", "hi": "1.884 M"}, {"en": "1.94 M", "hi": "1.94 M"}, {"en": "1.13 M", "hi": "1.13 M"}]}, {"id": "chemistry-qualitative-analysis-advanced_Q110", "difficulty": "hard", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 5.78 and pK_a2 = 10.92. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 5.78 व pK_a2 = 10.92 है। विलयन का pH होगा:"}, "options": [{"en": "5.78", "hi": "5.78"}, {"en": "7.15", "hi": "7.15"}, {"en": "10.92", "hi": "10.92"}, {"en": "8.35", "hi": "8.35"}]}, {"id": "chemistry-qualitative-analysis-advanced_Q111", "difficulty": "hard", "question": {"en": "[JEE Adv] 3 mol monatomic ideal gas goes reversibly from 429 K to 823 K with volume expanding 5×. ΔS/R equals:", "hi": "[JEE Adv] 3 मोल एकपरमाण्विक आदर्श गैस 429 K से 823 K तक फैलती है (आयतन 5 गुना)। ΔS/R है:"}, "options": [{"en": "9.26", "hi": "9.26"}, {"en": "7.76", "hi": "7.76"}, {"en": "3.88", "hi": "3.88"}, {"en": "4.828", "hi": "4.828"}]}, {"id": "chemistry-qualitative-analysis-advanced_Q112", "difficulty": "hard", "question": {"en": "[JEE Adv] At 298 K, cell with n = 2 electrons has E° = 1.43 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 2 वाले सेल का E° = 1.43 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "48.5", "hi": "48.5"}, {"en": "24.2", "hi": "24.2"}, {"en": "97.0", "hi": "97.0"}, {"en": "53.0", "hi": "53.0"}]}, {"id": "chemistry-qualitative-analysis-advanced_Q113", "difficulty": "hard", "question": {"en": "[Olympiad] Electrolyte AB₃ dissociates 53% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB₃ जल में 53% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "2.19", "hi": "2.19"}, {"en": "1.53", "hi": "1.53"}, {"en": "4.0", "hi": "4.0"}, {"en": "2.59", "hi": "2.59"}]}, {"id": "chemistry-qualitative-analysis-advanced_Q114", "difficulty": "hard", "question": {"en": "[JEE Main] Mixing 414 mL of 2.32 M HCl with 273 mL of 2.15 M HCl yields final molarity:", "hi": "[JEE Main] 414 mL, 2.32 M HCl को 273 mL, 2.15 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "2.502 M", "hi": "2.502 M"}, {"en": "1.351 M", "hi": "1.351 M"}, {"en": "2.235 M", "hi": "2.235 M"}, {"en": "2.252 M", "hi": "2.252 M"}]}, {"id": "chemistry-qualitative-analysis-advanced_Q115", "difficulty": "hard", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 4.55 and pK_a2 = 8.62. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 4.55 व pK_a2 = 8.62 है। विलयन का pH होगा:"}, "options": [{"en": "4.55", "hi": "4.55"}, {"en": "8.62", "hi": "8.62"}, {"en": "5.38", "hi": "5.38"}, {"en": "6.58", "hi": "6.58"}]}, {"id": "chemistry-qualitative-analysis-advanced_Q116", "difficulty": "hard", "question": {"en": "[JEE Adv] 4 mol monatomic ideal gas goes reversibly from 411 K to 710 K with volume expanding 6×. ΔS/R equals:", "hi": "[JEE Adv] 4 मोल एकपरमाण्विक आदर्श गैस 411 K से 710 K तक फैलती है (आयतन 6 गुना)। ΔS/R है:"}, "options": [{"en": "7.167", "hi": "7.167"}, {"en": "11.947", "hi": "11.947"}, {"en": "10.447", "hi": "10.447"}, {"en": "5.223", "hi": "5.223"}]}, {"id": "chemistry-qualitative-analysis-advanced_Q117", "difficulty": "hard", "question": {"en": "[JEE Adv] At 298 K, cell with n = 3 electrons has E° = 1.83 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 3 वाले सेल का E° = 1.83 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "93.1", "hi": "93.1"}, {"en": "46.5", "hi": "46.5"}, {"en": "97.6", "hi": "97.6"}, {"en": "186.2", "hi": "186.2"}]}, {"id": "chemistry-qualitative-analysis-advanced_Q118", "difficulty": "hard", "question": {"en": "[Olympiad] Electrolyte AB dissociates 63% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB जल में 63% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "2.0", "hi": "2.0"}, {"en": "1.23", "hi": "1.23"}, {"en": "2.26", "hi": "2.26"}, {"en": "1.63", "hi": "1.63"}]}, {"id": "chemistry-qualitative-analysis-advanced_Q119", "difficulty": "hard", "question": {"en": "[JEE Main] Mixing 497 mL of 0.95 M HCl with 151 mL of 2.28 M HCl yields final molarity:", "hi": "[JEE Main] 497 mL, 0.95 M HCl को 151 mL, 2.28 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "1.51 M", "hi": "1.51 M"}, {"en": "1.26 M", "hi": "1.26 M"}, {"en": "0.756 M", "hi": "0.756 M"}, {"en": "1.615 M", "hi": "1.615 M"}]}, {"id": "chemistry-qualitative-analysis-advanced_Q120", "difficulty": "hard", "question": {"en": "[JEE Main] For an atomic orbital with principal quantum number n = 7 and azimuthal l = 1, radial and angular nodes are:", "hi": "[JEE Main] क्वांटम संख्या n = 7 और l = 1 वाले परमाणु कक्षक में त्रिज्यीय व कोणीय नोड्स हैं:"}, "options": [{"en": "7 radial, 1 angular", "hi": "7 radial, 1 angular"}, {"en": "5 radial, 1 angular", "hi": "5 radial, 1 angular"}, {"en": "6 radial, 1 angular", "hi": "6 radial, 1 angular"}, {"en": "1 radial, 5 angular", "hi": "1 radial, 5 angular"}]}, {"id": "chemistry-qualitative-analysis-advanced_Q121", "difficulty": "hard", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 4.36 and pK_a2 = 9.7. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 4.36 व pK_a2 = 9.7 है। विलयन का pH होगा:"}, "options": [{"en": "5.83", "hi": "5.83"}, {"en": "7.03", "hi": "7.03"}, {"en": "4.36", "hi": "4.36"}, {"en": "9.7", "hi": "9.7"}]}, {"id": "chemistry-qualitative-analysis-advanced_Q122", "difficulty": "hard", "question": {"en": "[JEE Adv] 5 mol monatomic ideal gas goes reversibly from 400 K to 574 K with volume expanding 2×. ΔS/R equals:", "hi": "[JEE Adv] 5 मोल एकपरमाण्विक आदर्श गैस 400 K से 574 K तक फैलती है (आयतन 2 गुना)। ΔS/R है:"}, "options": [{"en": "7.674", "hi": "7.674"}, {"en": "6.174", "hi": "6.174"}, {"en": "3.087", "hi": "3.087"}, {"en": "3.466", "hi": "3.466"}]}, {"id": "chemistry-qualitative-analysis-advanced_Q123", "difficulty": "hard", "question": {"en": "[JEE Adv] At 298 K, cell with n = 3 electrons has E° = 1.24 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 3 वाले सेल का E° = 1.24 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "126.2", "hi": "126.2"}, {"en": "31.6", "hi": "31.6"}, {"en": "63.1", "hi": "63.1"}, {"en": "67.6", "hi": "67.6"}]}, {"id": "chemistry-qualitative-analysis-advanced_Q124", "difficulty": "hard", "question": {"en": "[Olympiad] Electrolyte AB dissociates 30% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB जल में 30% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "1.3", "hi": "1.3"}, {"en": "0.9", "hi": "0.9"}, {"en": "1.6", "hi": "1.6"}, {"en": "2.0", "hi": "2.0"}]}, {"id": "chemistry-qualitative-analysis-advanced_Q125", "difficulty": "hard", "question": {"en": "[JEE Main] Mixing 469 mL of 0.79 M HCl with 124 mL of 0.21 M HCl yields final molarity:", "hi": "[JEE Main] 469 mL, 0.79 M HCl को 124 mL, 0.21 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "0.401 M", "hi": "0.401 M"}, {"en": "0.669 M", "hi": "0.669 M"}, {"en": "0.919 M", "hi": "0.919 M"}, {"en": "0.5 M", "hi": "0.5 M"}]}, {"id": "chemistry-qualitative-analysis-advanced_Q126", "difficulty": "hard", "question": {"en": "[JEE Main] For an atomic orbital with principal quantum number n = 4 and azimuthal l = 0, radial and angular nodes are:", "hi": "[JEE Main] क्वांटम संख्या n = 4 और l = 0 वाले परमाणु कक्षक में त्रिज्यीय व कोणीय नोड्स हैं:"}, "options": [{"en": "4 radial, 0 angular", "hi": "4 radial, 0 angular"}, {"en": "0 radial, 3 angular", "hi": "0 radial, 3 angular"}, {"en": "3 radial, 0 angular", "hi": "3 radial, 0 angular"}, {"en": "3 radial, 0 angular (alt 1)", "hi": "3 radial, 0 angular (alt 1)"}]}, {"id": "chemistry-qualitative-analysis-advanced_Q127", "difficulty": "hard", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 6.17 and pK_a2 = 11.24. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 6.17 व pK_a2 = 11.24 है। विलयन का pH होगा:"}, "options": [{"en": "6.17", "hi": "6.17"}, {"en": "7.51", "hi": "7.51"}, {"en": "8.71", "hi": "8.71"}, {"en": "11.24", "hi": "11.24"}]}, {"id": "chemistry-qualitative-analysis-advanced_Q128", "difficulty": "hard", "question": {"en": "[JEE Adv] 3 mol monatomic ideal gas goes reversibly from 366 K to 536 K with volume expanding 3×. ΔS/R equals:", "hi": "[JEE Adv] 3 मोल एकपरमाण्विक आदर्श गैस 366 K से 536 K तक फैलती है (आयतन 3 गुना)। ΔS/R है:"}, "options": [{"en": "5.013", "hi": "5.013"}, {"en": "6.513", "hi": "6.513"}, {"en": "2.506", "hi": "2.506"}, {"en": "3.296", "hi": "3.296"}]}, {"id": "chemistry-qualitative-analysis-advanced_Q129", "difficulty": "hard", "question": {"en": "[JEE Adv] At 298 K, cell with n = 2 electrons has E° = 1.83 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 2 वाले सेल का E° = 1.83 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "124.0", "hi": "124.0"}, {"en": "66.5", "hi": "66.5"}, {"en": "62.0", "hi": "62.0"}, {"en": "31.0", "hi": "31.0"}]}, {"id": "chemistry-qualitative-analysis-advanced_Q130", "difficulty": "hard", "question": {"en": "[Olympiad] Electrolyte AB₂ dissociates 40% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB₂ जल में 40% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "1.8", "hi": "1.8"}, {"en": "1.8 (alt 1)", "hi": "1.8 (alt 1)"}, {"en": "3.0", "hi": "3.0"}, {"en": "1.4", "hi": "1.4"}]}, {"id": "chemistry-qualitative-analysis-advanced_Q131", "difficulty": "hard", "question": {"en": "[JEE Main] Mixing 443 mL of 1.04 M HCl with 166 mL of 1.4 M HCl yields final molarity:", "hi": "[JEE Main] 443 mL, 1.04 M HCl को 166 mL, 1.4 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "0.683 M", "hi": "0.683 M"}, {"en": "1.22 M", "hi": "1.22 M"}, {"en": "1.388 M", "hi": "1.388 M"}, {"en": "1.138 M", "hi": "1.138 M"}]}, {"id": "chemistry-qualitative-analysis-advanced_Q132", "difficulty": "hard", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 4.81 and pK_a2 = 10.47. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 4.81 व pK_a2 = 10.47 है। विलयन का pH होगा:"}, "options": [{"en": "4.81", "hi": "4.81"}, {"en": "10.47", "hi": "10.47"}, {"en": "6.44", "hi": "6.44"}, {"en": "7.64", "hi": "7.64"}]}, {"id": "chemistry-qualitative-analysis-advanced_Q133", "difficulty": "hard", "question": {"en": "[JEE Adv] 4 mol monatomic ideal gas goes reversibly from 266 K to 698 K with volume expanding 8×. ΔS/R equals:", "hi": "[JEE Adv] 4 मोल एकपरमाण्विक आदर्श गैस 266 K से 698 K तक फैलती है (आयतन 8 गुना)। ΔS/R है:"}, "options": [{"en": "14.106", "hi": "14.106"}, {"en": "7.053", "hi": "7.053"}, {"en": "15.606", "hi": "15.606"}, {"en": "8.318", "hi": "8.318"}]}, {"id": "chemistry-qualitative-analysis-advanced_Q134", "difficulty": "hard", "question": {"en": "[JEE Adv] At 298 K, cell with n = 2 electrons has E° = 1.42 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 2 वाले सेल का E° = 1.42 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "24.1", "hi": "24.1"}, {"en": "96.2", "hi": "96.2"}, {"en": "52.6", "hi": "52.6"}, {"en": "48.1", "hi": "48.1"}]}, {"id": "chemistry-qualitative-analysis-advanced_Q135", "difficulty": "hard", "question": {"en": "[Olympiad] Electrolyte AB dissociates 81% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB जल में 81% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "1.41", "hi": "1.41"}, {"en": "2.0", "hi": "2.0"}, {"en": "2.62", "hi": "2.62"}, {"en": "1.81", "hi": "1.81"}]}, {"id": "chemistry-qualitative-analysis-advanced_Q136", "difficulty": "hard", "question": {"en": "[JEE Main] Mixing 356 mL of 2.42 M HCl with 429 mL of 2.32 M HCl yields final molarity:", "hi": "[JEE Main] 356 mL, 2.42 M HCl को 429 mL, 2.32 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "2.365 M", "hi": "2.365 M"}, {"en": "1.419 M", "hi": "1.419 M"}, {"en": "2.37 M", "hi": "2.37 M"}, {"en": "2.615 M", "hi": "2.615 M"}]}, {"id": "chemistry-qualitative-analysis-advanced_Q137", "difficulty": "hard", "question": {"en": "[JEE Main] For an atomic orbital with principal quantum number n = 6 and azimuthal l = 0, radial and angular nodes are:", "hi": "[JEE Main] क्वांटम संख्या n = 6 और l = 0 वाले परमाणु कक्षक में त्रिज्यीय व कोणीय नोड्स हैं:"}, "options": [{"en": "6 radial, 0 angular", "hi": "6 radial, 0 angular"}, {"en": "5 radial, 0 angular (alt 1)", "hi": "5 radial, 0 angular (alt 1)"}, {"en": "0 radial, 5 angular", "hi": "0 radial, 5 angular"}, {"en": "5 radial, 0 angular", "hi": "5 radial, 0 angular"}]}, {"id": "chemistry-qualitative-analysis-advanced_Q138", "difficulty": "hard", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 6.35 and pK_a2 = 10.67. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 6.35 व pK_a2 = 10.67 है। विलयन का pH होगा:"}, "options": [{"en": "6.35", "hi": "6.35"}, {"en": "7.31", "hi": "7.31"}, {"en": "10.67", "hi": "10.67"}, {"en": "8.51", "hi": "8.51"}]}, {"id": "chemistry-qualitative-analysis-advanced_Q139", "difficulty": "hard", "question": {"en": "[JEE Adv] 6 mol monatomic ideal gas goes reversibly from 251 K to 660 K with volume expanding 2×. ΔS/R equals:", "hi": "[JEE Adv] 6 मोल एकपरमाण्विक आदर्श गैस 251 K से 660 K तक फैलती है (आयतन 2 गुना)। ΔS/R है:"}, "options": [{"en": "14.36", "hi": "14.36"}, {"en": "12.86", "hi": "12.86"}, {"en": "6.43", "hi": "6.43"}, {"en": "4.159", "hi": "4.159"}]}, {"id": "chemistry-qualitative-analysis-advanced_Q140", "difficulty": "hard", "question": {"en": "[JEE Adv] At 298 K, cell with n = 3 electrons has E° = 1.16 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 3 वाले सेल का E° = 1.16 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "29.5", "hi": "29.5"}, {"en": "118.0", "hi": "118.0"}, {"en": "59.0", "hi": "59.0"}, {"en": "63.5", "hi": "63.5"}]}, {"id": "chemistry-qualitative-analysis-advanced_Q141", "difficulty": "hard", "question": {"en": "[Olympiad] Electrolyte AB₂ dissociates 63% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB₂ जल में 63% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "1.86", "hi": "1.86"}, {"en": "3.0", "hi": "3.0"}, {"en": "2.26", "hi": "2.26"}, {"en": "1.63", "hi": "1.63"}]}, {"id": "chemistry-qualitative-analysis-advanced_Q142", "difficulty": "hard", "question": {"en": "[JEE Main] Mixing 430 mL of 0.75 M HCl with 148 mL of 0.76 M HCl yields final molarity:", "hi": "[JEE Main] 430 mL, 0.75 M HCl को 148 mL, 0.76 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "0.753 M", "hi": "0.753 M"}, {"en": "0.452 M", "hi": "0.452 M"}, {"en": "0.755 M", "hi": "0.755 M"}, {"en": "1.003 M", "hi": "1.003 M"}]}, {"id": "chemistry-qualitative-analysis-advanced_Q143", "difficulty": "hard", "question": {"en": "[JEE Main] For an atomic orbital with principal quantum number n = 4 and azimuthal l = 1, radial and angular nodes are:", "hi": "[JEE Main] क्वांटम संख्या n = 4 और l = 1 वाले परमाणु कक्षक में त्रिज्यीय व कोणीय नोड्स हैं:"}, "options": [{"en": "3 radial, 1 angular", "hi": "3 radial, 1 angular"}, {"en": "4 radial, 1 angular", "hi": "4 radial, 1 angular"}, {"en": "2 radial, 1 angular", "hi": "2 radial, 1 angular"}, {"en": "1 radial, 2 angular", "hi": "1 radial, 2 angular"}]}, {"id": "chemistry-qualitative-analysis-advanced_Q144", "difficulty": "hard", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 3.82 and pK_a2 = 10.7. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 3.82 व pK_a2 = 10.7 है। विलयन का pH होगा:"}, "options": [{"en": "10.7", "hi": "10.7"}, {"en": "7.26", "hi": "7.26"}, {"en": "3.82", "hi": "3.82"}, {"en": "6.06", "hi": "6.06"}]}, {"id": "chemistry-qualitative-analysis-advanced_Q145", "difficulty": "hard", "question": {"en": "[JEE Adv] 5 mol monatomic ideal gas goes reversibly from 323 K to 547 K with volume expanding 7×. ΔS/R equals:", "hi": "[JEE Adv] 5 मोल एकपरमाण्विक आदर्श गैस 323 K से 547 K तक फैलती है (आयतन 7 गुना)। ΔS/R है:"}, "options": [{"en": "6.84", "hi": "6.84"}, {"en": "13.681", "hi": "13.681"}, {"en": "15.181", "hi": "15.181"}, {"en": "9.73", "hi": "9.73"}]}, {"id": "chemistry-qualitative-analysis-advanced_Q146", "difficulty": "hard", "question": {"en": "[JEE Adv] At 298 K, cell with n = 3 electrons has E° = 1.79 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 3 वाले सेल का E° = 1.79 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "45.5", "hi": "45.5"}, {"en": "95.5", "hi": "95.5"}, {"en": "91.0", "hi": "91.0"}, {"en": "182.0", "hi": "182.0"}]}, {"id": "chemistry-qualitative-analysis-advanced_Q147", "difficulty": "hard", "question": {"en": "[Olympiad] Electrolyte AB₂ dissociates 87% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB₂ जल में 87% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "3.0", "hi": "3.0"}, {"en": "1.87", "hi": "1.87"}, {"en": "2.74", "hi": "2.74"}, {"en": "2.34", "hi": "2.34"}]}, {"id": "chemistry-qualitative-analysis-advanced_Q148", "difficulty": "hard", "question": {"en": "[JEE Main] Mixing 450 mL of 0.48 M HCl with 197 mL of 1.93 M HCl yields final molarity:", "hi": "[JEE Main] 450 mL, 0.48 M HCl को 197 mL, 1.93 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "1.205 M", "hi": "1.205 M"}, {"en": "0.553 M", "hi": "0.553 M"}, {"en": "0.921 M", "hi": "0.921 M"}, {"en": "1.171 M", "hi": "1.171 M"}]}, {"id": "chemistry-qualitative-analysis-advanced_Q149", "difficulty": "hard", "question": {"en": "[JEE Main] For an atomic orbital with principal quantum number n = 8 and azimuthal l = 7, radial and angular nodes are:", "hi": "[JEE Main] क्वांटम संख्या n = 8 और l = 7 वाले परमाणु कक्षक में त्रिज्यीय व कोणीय नोड्स हैं:"}, "options": [{"en": "8 radial, 7 angular", "hi": "8 radial, 7 angular"}, {"en": "7 radial, 0 angular", "hi": "7 radial, 0 angular"}, {"en": "0 radial, 7 angular", "hi": "0 radial, 7 angular"}, {"en": "1 radial, 7 angular", "hi": "1 radial, 7 angular"}]}, {"id": "chemistry-qualitative-analysis-advanced_Q150", "difficulty": "hard", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 2.73 and pK_a2 = 10.67. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 2.73 व pK_a2 = 10.67 है। विलयन का pH होगा:"}, "options": [{"en": "2.73", "hi": "2.73"}, {"en": "10.67", "hi": "10.67"}, {"en": "5.5", "hi": "5.5"}, {"en": "6.7", "hi": "6.7"}]}, {"id": "chemistry-qualitative-analysis-advanced_Q151", "difficulty": "hard", "question": {"en": "[JEE Adv] 3 mol monatomic ideal gas goes reversibly from 365 K to 752 K with volume expanding 6×. ΔS/R equals:", "hi": "[JEE Adv] 3 मोल एकपरमाण्विक आदर्श गैस 365 K से 752 K तक फैलती है (आयतन 6 गुना)। ΔS/R है:"}, "options": [{"en": "5.375", "hi": "5.375"}, {"en": "8.628", "hi": "8.628"}, {"en": "4.314", "hi": "4.314"}, {"en": "10.128", "hi": "10.128"}]}, {"id": "chemistry-qualitative-analysis-advanced_Q152", "difficulty": "hard", "question": {"en": "[JEE Adv] At 298 K, cell with n = 1 electrons has E° = 0.65 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 1 वाले सेल का E° = 0.65 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "11.0", "hi": "11.0"}, {"en": "15.5", "hi": "15.5"}, {"en": "22.0", "hi": "22.0"}, {"en": "5.5", "hi": "5.5"}]}, {"id": "chemistry-qualitative-analysis-advanced_Q153", "difficulty": "hard", "question": {"en": "[Olympiad] Electrolyte AB₂ dissociates 20% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB₂ जल में 20% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "1.4", "hi": "1.4"}, {"en": "1.2", "hi": "1.2"}, {"en": "3.0", "hi": "3.0"}, {"en": "1.0", "hi": "1.0"}]}, {"id": "chemistry-qualitative-analysis-advanced_Q154", "difficulty": "hard", "question": {"en": "[JEE Main] Mixing 182 mL of 2.28 M HCl with 424 mL of 2.25 M HCl yields final molarity:", "hi": "[JEE Main] 182 mL, 2.28 M HCl को 424 mL, 2.25 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "1.355 M", "hi": "1.355 M"}, {"en": "2.259 M", "hi": "2.259 M"}, {"en": "2.509 M", "hi": "2.509 M"}, {"en": "2.265 M", "hi": "2.265 M"}]}, {"id": "chemistry-qualitative-analysis-advanced_Q155", "difficulty": "hard", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 3.92 and pK_a2 = 11.26. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 3.92 व pK_a2 = 11.26 है। विलयन का pH होगा:"}, "options": [{"en": "6.39", "hi": "6.39"}, {"en": "3.92", "hi": "3.92"}, {"en": "7.59", "hi": "7.59"}, {"en": "11.26", "hi": "11.26"}]}, {"id": "chemistry-qualitative-analysis-advanced_Q156", "difficulty": "hard", "question": {"en": "[JEE Adv] 3 mol monatomic ideal gas goes reversibly from 337 K to 815 K with volume expanding 2×. ΔS/R equals:", "hi": "[JEE Adv] 3 मोल एकपरमाण्विक आदर्श गैस 337 K से 815 K तक फैलती है (आयतन 2 गुना)। ΔS/R है:"}, "options": [{"en": "7.553", "hi": "7.553"}, {"en": "2.079", "hi": "2.079"}, {"en": "3.026", "hi": "3.026"}, {"en": "6.053", "hi": "6.053"}]}, {"id": "chemistry-qualitative-analysis-advanced_Q157", "difficulty": "hard", "question": {"en": "[JEE Adv] At 298 K, cell with n = 3 electrons has E° = 1.21 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 3 वाले सेल का E° = 1.21 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "30.8", "hi": "30.8"}, {"en": "66.0", "hi": "66.0"}, {"en": "123.0", "hi": "123.0"}, {"en": "61.5", "hi": "61.5"}]}, {"id": "chemistry-qualitative-analysis-advanced_Q158", "difficulty": "hard", "question": {"en": "[Olympiad] Electrolyte AB₃ dissociates 27% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB₃ जल में 27% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "1.27", "hi": "1.27"}, {"en": "1.41", "hi": "1.41"}, {"en": "4.0", "hi": "4.0"}, {"en": "1.81", "hi": "1.81"}]}, {"id": "chemistry-qualitative-analysis-advanced_Q159", "difficulty": "hard", "question": {"en": "[JEE Main] Mixing 435 mL of 0.46 M HCl with 411 mL of 2.05 M HCl yields final molarity:", "hi": "[JEE Main] 435 mL, 0.46 M HCl को 411 mL, 2.05 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "0.739 M", "hi": "0.739 M"}, {"en": "1.255 M", "hi": "1.255 M"}, {"en": "1.232 M", "hi": "1.232 M"}, {"en": "1.482 M", "hi": "1.482 M"}]}, {"id": "chemistry-qualitative-analysis-advanced_Q160", "difficulty": "hard", "question": {"en": "[JEE Main] For an atomic orbital with principal quantum number n = 2 and azimuthal l = 0, radial and angular nodes are:", "hi": "[JEE Main] क्वांटम संख्या n = 2 और l = 0 वाले परमाणु कक्षक में त्रिज्यीय व कोणीय नोड्स हैं:"}, "options": [{"en": "1 radial, 0 angular (alt 1)", "hi": "1 radial, 0 angular (alt 1)"}, {"en": "2 radial, 0 angular", "hi": "2 radial, 0 angular"}, {"en": "1 radial, 0 angular", "hi": "1 radial, 0 angular"}, {"en": "0 radial, 1 angular", "hi": "0 radial, 1 angular"}]}, {"id": "chemistry-qualitative-analysis-advanced_Q161", "difficulty": "hard", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 6.56 and pK_a2 = 11.29. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 6.56 व pK_a2 = 11.29 है। विलयन का pH होगा:"}, "options": [{"en": "6.56", "hi": "6.56"}, {"en": "8.92", "hi": "8.92"}, {"en": "7.72", "hi": "7.72"}, {"en": "11.29", "hi": "11.29"}]}, {"id": "chemistry-qualitative-analysis-advanced_Q162", "difficulty": "hard", "question": {"en": "[JEE Adv] 3 mol monatomic ideal gas goes reversibly from 413 K to 571 K with volume expanding 6×. ΔS/R equals:", "hi": "[JEE Adv] 3 मोल एकपरमाण्विक आदर्श गैस 413 K से 571 K तक फैलती है (आयतन 6 गुना)। ΔS/R है:"}, "options": [{"en": "8.333", "hi": "8.333"}, {"en": "3.417", "hi": "3.417"}, {"en": "6.833", "hi": "6.833"}, {"en": "5.375", "hi": "5.375"}]}, {"id": "chemistry-qualitative-analysis-advanced_Q163", "difficulty": "hard", "question": {"en": "[JEE Adv] At 298 K, cell with n = 2 electrons has E° = 0.5 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 2 वाले सेल का E° = 0.5 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "33.8", "hi": "33.8"}, {"en": "21.4", "hi": "21.4"}, {"en": "8.4", "hi": "8.4"}, {"en": "16.9", "hi": "16.9"}]}, {"id": "chemistry-qualitative-analysis-advanced_Q164", "difficulty": "hard", "question": {"en": "[Olympiad] Electrolyte AB dissociates 49% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB जल में 49% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "1.98", "hi": "1.98"}, {"en": "1.49", "hi": "1.49"}, {"en": "2.0", "hi": "2.0"}, {"en": "1.09", "hi": "1.09"}]}, {"id": "chemistry-qualitative-analysis-advanced_Q165", "difficulty": "hard", "question": {"en": "[JEE Main] Mixing 255 mL of 1.56 M HCl with 447 mL of 1.95 M HCl yields final molarity:", "hi": "[JEE Main] 255 mL, 1.56 M HCl को 447 mL, 1.95 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "1.808 M", "hi": "1.808 M"}, {"en": "1.085 M", "hi": "1.085 M"}, {"en": "2.058 M", "hi": "2.058 M"}, {"en": "1.755 M", "hi": "1.755 M"}]}, {"id": "chemistry-qualitative-analysis-advanced_Q166", "difficulty": "hard", "question": {"en": "[JEE Main] For an atomic orbital with principal quantum number n = 5 and azimuthal l = 0, radial and angular nodes are:", "hi": "[JEE Main] क्वांटम संख्या n = 5 और l = 0 वाले परमाणु कक्षक में त्रिज्यीय व कोणीय नोड्स हैं:"}, "options": [{"en": "0 radial, 4 angular", "hi": "0 radial, 4 angular"}, {"en": "4 radial, 0 angular (alt 1)", "hi": "4 radial, 0 angular (alt 1)"}, {"en": "4 radial, 0 angular", "hi": "4 radial, 0 angular"}, {"en": "5 radial, 0 angular", "hi": "5 radial, 0 angular"}]}, {"id": "chemistry-qualitative-analysis-advanced_Q167", "difficulty": "hard", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 6.59 and pK_a2 = 8.24. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 6.59 व pK_a2 = 8.24 है। विलयन का pH होगा:"}, "options": [{"en": "6.22", "hi": "6.22"}, {"en": "8.24", "hi": "8.24"}, {"en": "7.42", "hi": "7.42"}, {"en": "6.59", "hi": "6.59"}]}, {"id": "chemistry-qualitative-analysis-advanced_Q168", "difficulty": "hard", "question": {"en": "[JEE Adv] 5 mol monatomic ideal gas goes reversibly from 375 K to 817 K with volume expanding 8×. ΔS/R equals:", "hi": "[JEE Adv] 5 मोल एकपरमाण्विक आदर्श गैस 375 K से 817 K तक फैलती है (आयतन 8 गुना)। ΔS/R है:"}, "options": [{"en": "17.738", "hi": "17.738"}, {"en": "10.397", "hi": "10.397"}, {"en": "16.238", "hi": "16.238"}, {"en": "8.119", "hi": "8.119"}]}, {"id": "chemistry-qualitative-analysis-advanced_Q169", "difficulty": "hard", "question": {"en": "[JEE Adv] At 298 K, cell with n = 1 electrons has E° = 1.58 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 1 वाले सेल का E° = 1.58 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "53.6", "hi": "53.6"}, {"en": "26.8", "hi": "26.8"}, {"en": "31.3", "hi": "31.3"}, {"en": "13.4", "hi": "13.4"}]}, {"id": "chemistry-qualitative-analysis-advanced_Q170", "difficulty": "hard", "question": {"en": "[JEE Main] Mixing 483 mL of 2.02 M HCl with 262 mL of 0.92 M HCl yields final molarity:", "hi": "[JEE Main] 483 mL, 2.02 M HCl को 262 mL, 0.92 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "1.633 M", "hi": "1.633 M"}, {"en": "1.883 M", "hi": "1.883 M"}, {"en": "0.98 M", "hi": "0.98 M"}, {"en": "1.47 M", "hi": "1.47 M"}]}, {"id": "chemistry-qualitative-analysis-advanced_Q171", "difficulty": "hard", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 6.52 and pK_a2 = 10.51. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 6.52 व pK_a2 = 10.51 है। विलयन का pH होगा:"}, "options": [{"en": "6.52", "hi": "6.52"}, {"en": "7.32", "hi": "7.32"}, {"en": "8.52", "hi": "8.52"}, {"en": "10.51", "hi": "10.51"}]}, {"id": "chemistry-qualitative-analysis-advanced_Q172", "difficulty": "hard", "question": {"en": "[JEE Adv] 2 mol monatomic ideal gas goes reversibly from 381 K to 895 K with volume expanding 7×. ΔS/R equals:", "hi": "[JEE Adv] 2 मोल एकपरमाण्विक आदर्श गैस 381 K से 895 K तक फैलती है (आयतन 7 गुना)। ΔS/R है:"}, "options": [{"en": "3.892", "hi": "3.892"}, {"en": "6.454", "hi": "6.454"}, {"en": "3.227", "hi": "3.227"}, {"en": "7.954", "hi": "7.954"}]}, {"id": "chemistry-qualitative-analysis-advanced_Q173", "difficulty": "hard", "question": {"en": "[JEE Adv] At 298 K, cell with n = 2 electrons has E° = 1.49 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 2 वाले सेल का E° = 1.49 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "101.0", "hi": "101.0"}, {"en": "50.5", "hi": "50.5"}, {"en": "55.0", "hi": "55.0"}, {"en": "25.2", "hi": "25.2"}]}, {"id": "chemistry-qualitative-analysis-advanced_Q174", "difficulty": "hard", "question": {"en": "[Olympiad] Electrolyte AB₃ dissociates 68% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB₃ जल में 68% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "2.64", "hi": "2.64"}, {"en": "4.0", "hi": "4.0"}, {"en": "3.04", "hi": "3.04"}, {"en": "1.68", "hi": "1.68"}]}, {"id": "chemistry-qualitative-analysis-advanced_Q175", "difficulty": "hard", "question": {"en": "[JEE Main] Mixing 336 mL of 0.78 M HCl with 471 mL of 0.21 M HCl yields final molarity:", "hi": "[JEE Main] 336 mL, 0.78 M HCl को 471 mL, 0.21 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "0.697 M", "hi": "0.697 M"}, {"en": "0.447 M", "hi": "0.447 M"}, {"en": "0.268 M", "hi": "0.268 M"}, {"en": "0.495 M", "hi": "0.495 M"}]}, {"id": "chemistry-qualitative-analysis-advanced_Q176", "difficulty": "hard", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 2.92 and pK_a2 = 11.04. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 2.92 व pK_a2 = 11.04 है। विलयन का pH होगा:"}, "options": [{"en": "5.78", "hi": "5.78"}, {"en": "6.98", "hi": "6.98"}, {"en": "11.04", "hi": "11.04"}, {"en": "2.92", "hi": "2.92"}]}, {"id": "chemistry-qualitative-analysis-advanced_Q177", "difficulty": "hard", "question": {"en": "[JEE Adv] 1 mol monatomic ideal gas goes reversibly from 288 K to 894 K with volume expanding 4×. ΔS/R equals:", "hi": "[JEE Adv] 1 मोल एकपरमाण्विक आदर्श गैस 288 K से 894 K तक फैलती है (आयतन 4 गुना)। ΔS/R है:"}, "options": [{"en": "3.085", "hi": "3.085"}, {"en": "4.585", "hi": "4.585"}, {"en": "1.542", "hi": "1.542"}, {"en": "1.386", "hi": "1.386"}]}, {"id": "chemistry-qualitative-analysis-advanced_Q178", "difficulty": "hard", "question": {"en": "[JEE Adv] At 298 K, cell with n = 1 electrons has E° = 1.11 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 1 वाले सेल का E° = 1.11 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "37.6", "hi": "37.6"}, {"en": "23.3", "hi": "23.3"}, {"en": "18.8", "hi": "18.8"}, {"en": "9.4", "hi": "9.4"}]}, {"id": "chemistry-qualitative-analysis-advanced_Q179", "difficulty": "hard", "question": {"en": "[Olympiad] Electrolyte AB dissociates 91% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB जल में 91% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "2.0", "hi": "2.0"}, {"en": "1.91", "hi": "1.91"}, {"en": "2.82", "hi": "2.82"}, {"en": "1.51", "hi": "1.51"}]}, {"id": "chemistry-qualitative-analysis-advanced_Q180", "difficulty": "hard", "question": {"en": "[JEE Main] Mixing 413 mL of 1.14 M HCl with 303 mL of 2.11 M HCl yields final molarity:", "hi": "[JEE Main] 413 mL, 1.14 M HCl को 303 mL, 2.11 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "1.8 M", "hi": "1.8 M"}, {"en": "0.93 M", "hi": "0.93 M"}, {"en": "1.625 M", "hi": "1.625 M"}, {"en": "1.55 M", "hi": "1.55 M"}]}, {"id": "chemistry-qualitative-analysis-advanced_Q181", "difficulty": "hard", "question": {"en": "[JEE Main] For an atomic orbital with principal quantum number n = 3 and azimuthal l = 0, radial and angular nodes are:", "hi": "[JEE Main] क्वांटम संख्या n = 3 और l = 0 वाले परमाणु कक्षक में त्रिज्यीय व कोणीय नोड्स हैं:"}, "options": [{"en": "2 radial, 0 angular (alt 1)", "hi": "2 radial, 0 angular (alt 1)"}, {"en": "3 radial, 0 angular", "hi": "3 radial, 0 angular"}, {"en": "2 radial, 0 angular", "hi": "2 radial, 0 angular"}, {"en": "0 radial, 2 angular", "hi": "0 radial, 2 angular"}]}, {"id": "chemistry-qualitative-analysis-advanced_Q182", "difficulty": "hard", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 5.03 and pK_a2 = 10.82. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 5.03 व pK_a2 = 10.82 है। विलयन का pH होगा:"}, "options": [{"en": "7.93", "hi": "7.93"}, {"en": "5.03", "hi": "5.03"}, {"en": "6.73", "hi": "6.73"}, {"en": "10.82", "hi": "10.82"}]}, {"id": "chemistry-qualitative-analysis-advanced_Q183", "difficulty": "hard", "question": {"en": "[JEE Adv] 5 mol monatomic ideal gas goes reversibly from 437 K to 842 K with volume expanding 6×. ΔS/R equals:", "hi": "[JEE Adv] 5 मोल एकपरमाण्विक आदर्श गैस 437 K से 842 K तक फैलती है (आयतन 6 गुना)। ΔS/R है:"}, "options": [{"en": "6.939", "hi": "6.939"}, {"en": "15.378", "hi": "15.378"}, {"en": "13.878", "hi": "13.878"}, {"en": "8.959", "hi": "8.959"}]}, {"id": "chemistry-qualitative-analysis-advanced_Q184", "difficulty": "hard", "question": {"en": "[JEE Adv] At 298 K, cell with n = 2 electrons has E° = 1.53 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 2 वाले सेल का E° = 1.53 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "103.8", "hi": "103.8"}, {"en": "25.9", "hi": "25.9"}, {"en": "51.9", "hi": "51.9"}, {"en": "56.4", "hi": "56.4"}]}, {"id": "chemistry-qualitative-analysis-advanced_Q185", "difficulty": "hard", "question": {"en": "[Olympiad] Electrolyte AB₃ dissociates 92% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB₃ जल में 92% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "1.92", "hi": "1.92"}, {"en": "4.0", "hi": "4.0"}, {"en": "3.36", "hi": "3.36"}, {"en": "3.76", "hi": "3.76"}]}, {"id": "chemistry-qualitative-analysis-advanced_Q186", "difficulty": "hard", "question": {"en": "[JEE Main] Mixing 263 mL of 1.93 M HCl with 304 mL of 1.15 M HCl yields final molarity:", "hi": "[JEE Main] 263 mL, 1.93 M HCl को 304 mL, 1.15 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "0.907 M", "hi": "0.907 M"}, {"en": "1.54 M", "hi": "1.54 M"}, {"en": "1.512 M", "hi": "1.512 M"}, {"en": "1.762 M", "hi": "1.762 M"}]}, {"id": "chemistry-qualitative-analysis-advanced_Q187", "difficulty": "hard", "question": {"en": "[JEE Main] For an atomic orbital with principal quantum number n = 8 and azimuthal l = 4, radial and angular nodes are:", "hi": "[JEE Main] क्वांटम संख्या n = 8 और l = 4 वाले परमाणु कक्षक में त्रिज्यीय व कोणीय नोड्स हैं:"}, "options": [{"en": "4 radial, 4 angular", "hi": "4 radial, 4 angular"}, {"en": "8 radial, 4 angular", "hi": "8 radial, 4 angular"}, {"en": "3 radial, 4 angular", "hi": "3 radial, 4 angular"}, {"en": "4 radial, 3 angular", "hi": "4 radial, 3 angular"}]}, {"id": "chemistry-qualitative-analysis-advanced_Q188", "difficulty": "hard", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 3.31 and pK_a2 = 10.23. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 3.31 व pK_a2 = 10.23 है। विलयन का pH होगा:"}, "options": [{"en": "10.23", "hi": "10.23"}, {"en": "3.31", "hi": "3.31"}, {"en": "5.57", "hi": "5.57"}, {"en": "6.77", "hi": "6.77"}]}, {"id": "chemistry-qualitative-analysis-advanced_Q189", "difficulty": "hard", "question": {"en": "[JEE Adv] 3 mol monatomic ideal gas goes reversibly from 417 K to 610 K with volume expanding 2×. ΔS/R equals:", "hi": "[JEE Adv] 3 मोल एकपरमाण्विक आदर्श गैस 417 K से 610 K तक फैलती है (आयतन 2 गुना)। ΔS/R है:"}, "options": [{"en": "1.895", "hi": "1.895"}, {"en": "3.791", "hi": "3.791"}, {"en": "5.291", "hi": "5.291"}, {"en": "2.079", "hi": "2.079"}]}, {"id": "chemistry-qualitative-analysis-advanced_Q190", "difficulty": "hard", "question": {"en": "[JEE Adv] At 298 K, cell with n = 2 electrons has E° = 0.41 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 2 वाले सेल का E° = 0.41 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "7.0", "hi": "7.0"}, {"en": "18.4", "hi": "18.4"}, {"en": "27.8", "hi": "27.8"}, {"en": "13.9", "hi": "13.9"}]}, {"id": "chemistry-qualitative-analysis-advanced_Q191", "difficulty": "hard", "question": {"en": "[Olympiad] Electrolyte AB₃ dissociates 71% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB₃ जल में 71% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "3.13", "hi": "3.13"}, {"en": "4.0", "hi": "4.0"}, {"en": "2.73", "hi": "2.73"}, {"en": "1.71", "hi": "1.71"}]}, {"id": "chemistry-qualitative-analysis-advanced_Q192", "difficulty": "hard", "question": {"en": "[JEE Main] Mixing 113 mL of 1.85 M HCl with 485 mL of 2.48 M HCl yields final molarity:", "hi": "[JEE Main] 113 mL, 1.85 M HCl को 485 mL, 2.48 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "1.417 M", "hi": "1.417 M"}, {"en": "2.165 M", "hi": "2.165 M"}, {"en": "2.611 M", "hi": "2.611 M"}, {"en": "2.361 M", "hi": "2.361 M"}]}, {"id": "chemistry-qualitative-analysis-advanced_Q193", "difficulty": "hard", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 5.35 and pK_a2 = 8.64. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 5.35 व pK_a2 = 8.64 है। विलयन का pH होगा:"}, "options": [{"en": "7.0", "hi": "7.0"}, {"en": "5.8", "hi": "5.8"}, {"en": "8.64", "hi": "8.64"}, {"en": "5.35", "hi": "5.35"}]}, {"id": "chemistry-qualitative-analysis-advanced_Q194", "difficulty": "hard", "question": {"en": "[JEE Adv] 6 mol monatomic ideal gas goes reversibly from 441 K to 568 K with volume expanding 4×. ΔS/R equals:", "hi": "[JEE Adv] 6 मोल एकपरमाण्विक आदर्श गैस 441 K से 568 K तक फैलती है (आयतन 4 गुना)। ΔS/R है:"}, "options": [{"en": "10.595", "hi": "10.595"}, {"en": "5.298", "hi": "5.298"}, {"en": "12.095", "hi": "12.095"}, {"en": "8.318", "hi": "8.318"}]}, {"id": "chemistry-qualitative-analysis-advanced_Q195", "difficulty": "hard", "question": {"en": "[JEE Adv] At 298 K, cell with n = 2 electrons has E° = 1.06 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 2 वाले सेल का E° = 1.06 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "17.9", "hi": "17.9"}, {"en": "35.9", "hi": "35.9"}, {"en": "40.4", "hi": "40.4"}, {"en": "71.8", "hi": "71.8"}]}, {"id": "chemistry-qualitative-analysis-advanced_Q196", "difficulty": "hard", "question": {"en": "[Olympiad] Electrolyte AB₃ dissociates 17% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB₃ जल में 17% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "1.51", "hi": "1.51"}, {"en": "1.11", "hi": "1.11"}, {"en": "1.17", "hi": "1.17"}, {"en": "4.0", "hi": "4.0"}]}, {"id": "chemistry-qualitative-analysis-advanced_Q197", "difficulty": "hard", "question": {"en": "[JEE Main] Mixing 92 mL of 0.19 M HCl with 90 mL of 2.2 M HCl yields final molarity:", "hi": "[JEE Main] 92 mL, 0.19 M HCl को 90 mL, 2.2 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "1.434 M", "hi": "1.434 M"}, {"en": "0.71 M", "hi": "0.71 M"}, {"en": "1.195 M", "hi": "1.195 M"}, {"en": "1.184 M", "hi": "1.184 M"}]}, {"id": "chemistry-qualitative-analysis-advanced_Q198", "difficulty": "hard", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 4.98 and pK_a2 = 8.58. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 4.98 व pK_a2 = 8.58 है। विलयन का pH होगा:"}, "options": [{"en": "8.58", "hi": "8.58"}, {"en": "4.98", "hi": "4.98"}, {"en": "6.78", "hi": "6.78"}, {"en": "5.58", "hi": "5.58"}]}, {"id": "chemistry-qualitative-analysis-advanced_Q199", "difficulty": "hard", "question": {"en": "[JEE Adv] 6 mol monatomic ideal gas goes reversibly from 389 K to 765 K with volume expanding 2×. ΔS/R equals:", "hi": "[JEE Adv] 6 मोल एकपरमाण्विक आदर्श गैस 389 K से 765 K तक फैलती है (आयतन 2 गुना)। ΔS/R है:"}, "options": [{"en": "4.159", "hi": "4.159"}, {"en": "10.246", "hi": "10.246"}, {"en": "5.123", "hi": "5.123"}, {"en": "11.746", "hi": "11.746"}]}, {"id": "chemistry-qualitative-analysis-advanced_Q200", "difficulty": "hard", "question": {"en": "[JEE Adv] At 298 K, cell with n = 3 electrons has E° = 1.44 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 3 वाले सेल का E° = 1.44 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "146.4", "hi": "146.4"}, {"en": "36.6", "hi": "36.6"}, {"en": "73.2", "hi": "73.2"}, {"en": "77.7", "hi": "77.7"}]}, {"id": "chemistry-qualitative-analysis-advanced_Q201", "difficulty": "hard", "question": {"en": "[JEE Main] Mixing 132 mL of 2.43 M HCl with 98 mL of 2.25 M HCl yields final molarity:", "hi": "[JEE Main] 132 mL, 2.43 M HCl को 98 mL, 2.25 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "1.412 M", "hi": "1.412 M"}, {"en": "2.34 M", "hi": "2.34 M"}, {"en": "2.603 M", "hi": "2.603 M"}, {"en": "2.353 M", "hi": "2.353 M"}]}, {"id": "chemistry-qualitative-analysis-advanced_Q202", "difficulty": "hard", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 2.61 and pK_a2 = 11.92. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 2.61 व pK_a2 = 11.92 है। विलयन का pH होगा:"}, "options": [{"en": "2.61", "hi": "2.61"}, {"en": "7.26", "hi": "7.26"}, {"en": "11.92", "hi": "11.92"}, {"en": "6.06", "hi": "6.06"}]}, {"id": "chemistry-qualitative-analysis-advanced_Q203", "difficulty": "hard", "question": {"en": "[JEE Adv] 5 mol monatomic ideal gas goes reversibly from 269 K to 566 K with volume expanding 5×. ΔS/R equals:", "hi": "[JEE Adv] 5 मोल एकपरमाण्विक आदर्श गैस 269 K से 566 K तक फैलती है (आयतन 5 गुना)। ΔS/R है:"}, "options": [{"en": "6.813", "hi": "6.813"}, {"en": "15.126", "hi": "15.126"}, {"en": "13.626", "hi": "13.626"}, {"en": "8.047", "hi": "8.047"}]}, {"id": "chemistry-qualitative-analysis-advanced_Q204", "difficulty": "hard", "question": {"en": "[JEE Adv] At 298 K, cell with n = 3 electrons has E° = 1.59 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 3 वाले सेल का E° = 1.59 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "161.6", "hi": "161.6"}, {"en": "80.8", "hi": "80.8"}, {"en": "40.4", "hi": "40.4"}, {"en": "85.3", "hi": "85.3"}]}, {"id": "chemistry-qualitative-analysis-advanced_Q205", "difficulty": "hard", "question": {"en": "[Olympiad] Electrolyte AB₂ dissociates 51% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB₂ जल में 51% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "1.51", "hi": "1.51"}, {"en": "1.62", "hi": "1.62"}, {"en": "2.02", "hi": "2.02"}, {"en": "3.0", "hi": "3.0"}]}, {"id": "chemistry-qualitative-analysis-advanced_Q206", "difficulty": "hard", "question": {"en": "[JEE Main] Mixing 486 mL of 0.24 M HCl with 457 mL of 1.14 M HCl yields final molarity:", "hi": "[JEE Main] 486 mL, 0.24 M HCl को 457 mL, 1.14 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "0.69 M", "hi": "0.69 M"}, {"en": "0.406 M", "hi": "0.406 M"}, {"en": "0.676 M", "hi": "0.676 M"}, {"en": "0.926 M", "hi": "0.926 M"}]}, {"id": "chemistry-qualitative-analysis-advanced_Q207", "difficulty": "hard", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 6.0 and pK_a2 = 10.33. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 6.0 व pK_a2 = 10.33 है। विलयन का pH होगा:"}, "options": [{"en": "6.96", "hi": "6.96"}, {"en": "10.33", "hi": "10.33"}, {"en": "8.16", "hi": "8.16"}, {"en": "6.0", "hi": "6.0"}]}, {"id": "chemistry-qualitative-analysis-advanced_Q208", "difficulty": "hard", "question": {"en": "[JEE Adv] 2 mol monatomic ideal gas goes reversibly from 445 K to 657 K with volume expanding 2×. ΔS/R equals:", "hi": "[JEE Adv] 2 मोल एकपरमाण्विक आदर्श गैस 445 K से 657 K तक फैलती है (आयतन 2 गुना)। ΔS/R है:"}, "options": [{"en": "1.278", "hi": "1.278"}, {"en": "4.055", "hi": "4.055"}, {"en": "2.555", "hi": "2.555"}, {"en": "1.386", "hi": "1.386"}]}, {"id": "chemistry-qualitative-analysis-advanced_Q209", "difficulty": "hard", "question": {"en": "[JEE Adv] At 298 K, cell with n = 3 electrons has E° = 1.52 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 3 वाले सेल का E° = 1.52 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "77.3", "hi": "77.3"}, {"en": "38.6", "hi": "38.6"}, {"en": "81.8", "hi": "81.8"}, {"en": "154.6", "hi": "154.6"}]}, {"id": "chemistry-qualitative-analysis-advanced_Q210", "difficulty": "hard", "question": {"en": "[Olympiad] Electrolyte AB dissociates 43% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB जल में 43% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "1.43", "hi": "1.43"}, {"en": "1.03", "hi": "1.03"}, {"en": "1.86", "hi": "1.86"}, {"en": "2.0", "hi": "2.0"}]}, {"id": "chemistry-qualitative-analysis-advanced_Q211", "difficulty": "olympiad", "question": {"en": "[JEE Main] Mixing 136 mL of 1.39 M HCl with 417 mL of 1.76 M HCl yields final molarity:", "hi": "[JEE Main] 136 mL, 1.39 M HCl को 417 mL, 1.76 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "1.669 M", "hi": "1.669 M"}, {"en": "1.001 M", "hi": "1.001 M"}, {"en": "1.575 M", "hi": "1.575 M"}, {"en": "1.919 M", "hi": "1.919 M"}]}, {"id": "chemistry-qualitative-analysis-advanced_Q212", "difficulty": "olympiad", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 6.02 and pK_a2 = 8.47. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 6.02 व pK_a2 = 8.47 है। विलयन का pH होगा:"}, "options": [{"en": "6.05", "hi": "6.05"}, {"en": "8.47", "hi": "8.47"}, {"en": "6.02", "hi": "6.02"}, {"en": "7.25", "hi": "7.25"}]}, {"id": "chemistry-qualitative-analysis-advanced_Q213", "difficulty": "olympiad", "question": {"en": "[JEE Adv] 5 mol monatomic ideal gas goes reversibly from 366 K to 846 K with volume expanding 3×. ΔS/R equals:", "hi": "[JEE Adv] 5 मोल एकपरमाण्विक आदर्श गैस 366 K से 846 K तक फैलती है (आयतन 3 गुना)। ΔS/R है:"}, "options": [{"en": "5.888", "hi": "5.888"}, {"en": "5.493", "hi": "5.493"}, {"en": "11.777", "hi": "11.777"}, {"en": "13.277", "hi": "13.277"}]}, {"id": "chemistry-qualitative-analysis-advanced_Q214", "difficulty": "olympiad", "question": {"en": "[JEE Adv] At 298 K, cell with n = 3 electrons has E° = 0.66 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 3 वाले सेल का E° = 0.66 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "38.1", "hi": "38.1"}, {"en": "16.8", "hi": "16.8"}, {"en": "33.6", "hi": "33.6"}, {"en": "67.2", "hi": "67.2"}]}, {"id": "chemistry-qualitative-analysis-advanced_Q215", "difficulty": "olympiad", "question": {"en": "[Olympiad] Electrolyte AB dissociates 51% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB जल में 51% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "1.51", "hi": "1.51"}, {"en": "2.0", "hi": "2.0"}, {"en": "1.11", "hi": "1.11"}, {"en": "2.02", "hi": "2.02"}]}, {"id": "chemistry-qualitative-analysis-advanced_Q216", "difficulty": "olympiad", "question": {"en": "[JEE Main] Mixing 89 mL of 1.57 M HCl with 279 mL of 0.33 M HCl yields final molarity:", "hi": "[JEE Main] 89 mL, 1.57 M HCl को 279 mL, 0.33 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "0.88 M", "hi": "0.88 M"}, {"en": "0.63 M", "hi": "0.63 M"}, {"en": "0.95 M", "hi": "0.95 M"}, {"en": "0.378 M", "hi": "0.378 M"}]}, {"id": "chemistry-qualitative-analysis-advanced_Q217", "difficulty": "olympiad", "question": {"en": "[JEE Main] For an atomic orbital with principal quantum number n = 4 and azimuthal l = 3, radial and angular nodes are:", "hi": "[JEE Main] क्वांटम संख्या n = 4 और l = 3 वाले परमाणु कक्षक में त्रिज्यीय व कोणीय नोड्स हैं:"}, "options": [{"en": "1 radial, 3 angular", "hi": "1 radial, 3 angular"}, {"en": "4 radial, 3 angular", "hi": "4 radial, 3 angular"}, {"en": "3 radial, 0 angular", "hi": "3 radial, 0 angular"}, {"en": "0 radial, 3 angular", "hi": "0 radial, 3 angular"}]}, {"id": "chemistry-qualitative-analysis-advanced_Q218", "difficulty": "olympiad", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 3.87 and pK_a2 = 8.64. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 3.87 व pK_a2 = 8.64 है। विलयन का pH होगा:"}, "options": [{"en": "8.64", "hi": "8.64"}, {"en": "3.87", "hi": "3.87"}, {"en": "6.26", "hi": "6.26"}, {"en": "5.06", "hi": "5.06"}]}, {"id": "chemistry-qualitative-analysis-advanced_Q219", "difficulty": "olympiad", "question": {"en": "[JEE Adv] 5 mol monatomic ideal gas goes reversibly from 447 K to 761 K with volume expanding 4×. ΔS/R equals:", "hi": "[JEE Adv] 5 मोल एकपरमाण्विक आदर्श गैस 447 K से 761 K तक फैलती है (आयतन 4 गुना)। ΔS/R है:"}, "options": [{"en": "12.422", "hi": "12.422"}, {"en": "6.931", "hi": "6.931"}, {"en": "5.461", "hi": "5.461"}, {"en": "10.922", "hi": "10.922"}]}, {"id": "chemistry-qualitative-analysis-advanced_Q220", "difficulty": "olympiad", "question": {"en": "[JEE Adv] At 298 K, cell with n = 1 electrons has E° = 1.18 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 1 वाले सेल का E° = 1.18 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "10.0", "hi": "10.0"}, {"en": "24.5", "hi": "24.5"}, {"en": "20.0", "hi": "20.0"}, {"en": "40.0", "hi": "40.0"}]}, {"id": "chemistry-qualitative-analysis-advanced_Q221", "difficulty": "olympiad", "question": {"en": "[Olympiad] Electrolyte AB₂ dissociates 72% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB₂ जल में 72% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "1.72", "hi": "1.72"}, {"en": "3.0", "hi": "3.0"}, {"en": "2.44", "hi": "2.44"}, {"en": "2.04", "hi": "2.04"}]}, {"id": "chemistry-qualitative-analysis-advanced_Q222", "difficulty": "olympiad", "question": {"en": "[JEE Main] Mixing 163 mL of 0.44 M HCl with 157 mL of 2.02 M HCl yields final molarity:", "hi": "[JEE Main] 163 mL, 0.44 M HCl को 157 mL, 2.02 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "1.23 M", "hi": "1.23 M"}, {"en": "1.465 M", "hi": "1.465 M"}, {"en": "1.215 M", "hi": "1.215 M"}, {"en": "0.729 M", "hi": "0.729 M"}]}, {"id": "chemistry-qualitative-analysis-advanced_Q223", "difficulty": "olympiad", "question": {"en": "[JEE Main] For an atomic orbital with principal quantum number n = 7 and azimuthal l = 4, radial and angular nodes are:", "hi": "[JEE Main] क्वांटम संख्या n = 7 और l = 4 वाले परमाणु कक्षक में त्रिज्यीय व कोणीय नोड्स हैं:"}, "options": [{"en": "7 radial, 4 angular", "hi": "7 radial, 4 angular"}, {"en": "2 radial, 4 angular", "hi": "2 radial, 4 angular"}, {"en": "3 radial, 4 angular", "hi": "3 radial, 4 angular"}, {"en": "4 radial, 2 angular", "hi": "4 radial, 2 angular"}]}, {"id": "chemistry-qualitative-analysis-advanced_Q224", "difficulty": "olympiad", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 5.62 and pK_a2 = 8.63. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 5.62 व pK_a2 = 8.63 है। विलयन का pH होगा:"}, "options": [{"en": "7.12", "hi": "7.12"}, {"en": "5.92", "hi": "5.92"}, {"en": "8.63", "hi": "8.63"}, {"en": "5.62", "hi": "5.62"}]}, {"id": "chemistry-qualitative-analysis-advanced_Q225", "difficulty": "olympiad", "question": {"en": "[JEE Adv] 1 mol monatomic ideal gas goes reversibly from 318 K to 778 K with volume expanding 6×. ΔS/R equals:", "hi": "[JEE Adv] 1 मोल एकपरमाण्विक आदर्श गैस 318 K से 778 K तक फैलती है (आयतन 6 गुना)। ΔS/R है:"}, "options": [{"en": "4.634", "hi": "4.634"}, {"en": "1.792", "hi": "1.792"}, {"en": "3.134", "hi": "3.134"}, {"en": "1.567", "hi": "1.567"}]}, {"id": "chemistry-qualitative-analysis-advanced_Q226", "difficulty": "olympiad", "question": {"en": "[JEE Adv] At 298 K, cell with n = 3 electrons has E° = 1.01 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 3 वाले सेल का E° = 1.01 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "55.9", "hi": "55.9"}, {"en": "51.4", "hi": "51.4"}, {"en": "25.7", "hi": "25.7"}, {"en": "102.8", "hi": "102.8"}]}, {"id": "chemistry-qualitative-analysis-advanced_Q227", "difficulty": "olympiad", "question": {"en": "[Olympiad] Electrolyte AB₃ dissociates 72% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB₃ जल में 72% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "2.76", "hi": "2.76"}, {"en": "3.16", "hi": "3.16"}, {"en": "1.72", "hi": "1.72"}, {"en": "4.0", "hi": "4.0"}]}, {"id": "chemistry-qualitative-analysis-advanced_Q228", "difficulty": "olympiad", "question": {"en": "[JEE Main] Mixing 268 mL of 0.36 M HCl with 147 mL of 0.19 M HCl yields final molarity:", "hi": "[JEE Main] 268 mL, 0.36 M HCl को 147 mL, 0.19 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "0.55 M", "hi": "0.55 M"}, {"en": "0.18 M", "hi": "0.18 M"}, {"en": "0.3 M", "hi": "0.3 M"}, {"en": "0.275 M", "hi": "0.275 M"}]}, {"id": "chemistry-qualitative-analysis-advanced_Q229", "difficulty": "olympiad", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 5.43 and pK_a2 = 9.68. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 5.43 व pK_a2 = 9.68 है। विलयन का pH होगा:"}, "options": [{"en": "9.68", "hi": "9.68"}, {"en": "7.55", "hi": "7.55"}, {"en": "6.35", "hi": "6.35"}, {"en": "5.43", "hi": "5.43"}]}, {"id": "chemistry-qualitative-analysis-advanced_Q230", "difficulty": "olympiad", "question": {"en": "[JEE Adv] 4 mol monatomic ideal gas goes reversibly from 432 K to 782 K with volume expanding 6×. ΔS/R equals:", "hi": "[JEE Adv] 4 मोल एकपरमाण्विक आदर्श गैस 432 K से 782 K तक फैलती है (आयतन 6 गुना)। ΔS/R है:"}, "options": [{"en": "5.364", "hi": "5.364"}, {"en": "10.728", "hi": "10.728"}, {"en": "7.167", "hi": "7.167"}, {"en": "12.228", "hi": "12.228"}]}, {"id": "chemistry-qualitative-analysis-advanced_Q231", "difficulty": "olympiad", "question": {"en": "[JEE Adv] At 298 K, cell with n = 1 electrons has E° = 1.64 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 1 वाले सेल का E° = 1.64 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "13.9", "hi": "13.9"}, {"en": "55.6", "hi": "55.6"}, {"en": "27.8", "hi": "27.8"}, {"en": "32.3", "hi": "32.3"}]}, {"id": "chemistry-qualitative-analysis-advanced_Q232", "difficulty": "olympiad", "question": {"en": "[Olympiad] Electrolyte AB₂ dissociates 33% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB₂ जल में 33% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "1.66", "hi": "1.66"}, {"en": "1.26", "hi": "1.26"}, {"en": "3.0", "hi": "3.0"}, {"en": "1.33", "hi": "1.33"}]}, {"id": "chemistry-qualitative-analysis-advanced_Q233", "difficulty": "olympiad", "question": {"en": "[JEE Main] Mixing 70 mL of 0.28 M HCl with 405 mL of 2.02 M HCl yields final molarity:", "hi": "[JEE Main] 70 mL, 0.28 M HCl को 405 mL, 2.02 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "1.058 M", "hi": "1.058 M"}, {"en": "2.014 M", "hi": "2.014 M"}, {"en": "1.15 M", "hi": "1.15 M"}, {"en": "1.764 M", "hi": "1.764 M"}]}, {"id": "chemistry-qualitative-analysis-advanced_Q234", "difficulty": "olympiad", "question": {"en": "[JEE Main] For an atomic orbital with principal quantum number n = 3 and azimuthal l = 2, radial and angular nodes are:", "hi": "[JEE Main] क्वांटम संख्या n = 3 और l = 2 वाले परमाणु कक्षक में त्रिज्यीय व कोणीय नोड्स हैं:"}, "options": [{"en": "0 radial, 2 angular", "hi": "0 radial, 2 angular"}, {"en": "2 radial, 0 angular", "hi": "2 radial, 0 angular"}, {"en": "1 radial, 2 angular", "hi": "1 radial, 2 angular"}, {"en": "3 radial, 2 angular", "hi": "3 radial, 2 angular"}]}, {"id": "chemistry-qualitative-analysis-advanced_Q235", "difficulty": "olympiad", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 3.76 and pK_a2 = 10.15. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 3.76 व pK_a2 = 10.15 है। विलयन का pH होगा:"}, "options": [{"en": "3.76", "hi": "3.76"}, {"en": "5.76", "hi": "5.76"}, {"en": "10.15", "hi": "10.15"}, {"en": "6.96", "hi": "6.96"}]}, {"id": "chemistry-qualitative-analysis-advanced_Q236", "difficulty": "olympiad", "question": {"en": "[JEE Adv] 4 mol monatomic ideal gas goes reversibly from 250 K to 591 K with volume expanding 5×. ΔS/R equals:", "hi": "[JEE Adv] 4 मोल एकपरमाण्विक आदर्श गैस 250 K से 591 K तक फैलती है (आयतन 5 गुना)। ΔS/R है:"}, "options": [{"en": "5.8", "hi": "5.8"}, {"en": "6.438", "hi": "6.438"}, {"en": "13.1", "hi": "13.1"}, {"en": "11.6", "hi": "11.6"}]}, {"id": "chemistry-qualitative-analysis-advanced_Q237", "difficulty": "olympiad", "question": {"en": "[JEE Adv] At 298 K, cell with n = 3 electrons has E° = 0.79 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 3 वाले सेल का E° = 0.79 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "44.7", "hi": "44.7"}, {"en": "80.4", "hi": "80.4"}, {"en": "40.2", "hi": "40.2"}, {"en": "20.1", "hi": "20.1"}]}, {"id": "chemistry-qualitative-analysis-advanced_Q238", "difficulty": "olympiad", "question": {"en": "[Olympiad] Electrolyte AB₃ dissociates 80% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB₃ जल में 80% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "3.0", "hi": "3.0"}, {"en": "1.8", "hi": "1.8"}, {"en": "4.0", "hi": "4.0"}, {"en": "3.4", "hi": "3.4"}]}, {"id": "chemistry-qualitative-analysis-advanced_Q239", "difficulty": "olympiad", "question": {"en": "[JEE Main] Mixing 442 mL of 0.25 M HCl with 338 mL of 1.59 M HCl yields final molarity:", "hi": "[JEE Main] 442 mL, 0.25 M HCl को 338 mL, 1.59 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "0.831 M", "hi": "0.831 M"}, {"en": "1.081 M", "hi": "1.081 M"}, {"en": "0.499 M", "hi": "0.499 M"}, {"en": "0.92 M", "hi": "0.92 M"}]}, {"id": "chemistry-qualitative-analysis-advanced_Q240", "difficulty": "olympiad", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 4.29 and pK_a2 = 9.7. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 4.29 व pK_a2 = 9.7 है। विलयन का pH होगा:"}, "options": [{"en": "4.29", "hi": "4.29"}, {"en": "5.79", "hi": "5.79"}, {"en": "9.7", "hi": "9.7"}, {"en": "6.99", "hi": "6.99"}]}, {"id": "chemistry-qualitative-analysis-advanced_Q241", "difficulty": "olympiad", "question": {"en": "[JEE Adv] 6 mol monatomic ideal gas goes reversibly from 345 K to 794 K with volume expanding 5×. ΔS/R equals:", "hi": "[JEE Adv] 6 मोल एकपरमाण्विक आदर्श गैस 345 K से 794 K तक फैलती है (आयतन 5 गुना)। ΔS/R है:"}, "options": [{"en": "9.657", "hi": "9.657"}, {"en": "8.579", "hi": "8.579"}, {"en": "17.158", "hi": "17.158"}, {"en": "18.658", "hi": "18.658"}]}, {"id": "chemistry-qualitative-analysis-advanced_Q242", "difficulty": "olympiad", "question": {"en": "[Olympiad] Electrolyte AB₂ dissociates 35% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB₂ जल में 35% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "3.0", "hi": "3.0"}, {"en": "1.35", "hi": "1.35"}, {"en": "1.3", "hi": "1.3"}, {"en": "1.7", "hi": "1.7"}]}, {"id": "chemistry-qualitative-analysis-advanced_Q243", "difficulty": "olympiad", "question": {"en": "[JEE Main] Mixing 144 mL of 0.47 M HCl with 243 mL of 1.02 M HCl yields final molarity:", "hi": "[JEE Main] 144 mL, 0.47 M HCl को 243 mL, 1.02 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "1.065 M", "hi": "1.065 M"}, {"en": "0.745 M", "hi": "0.745 M"}, {"en": "0.489 M", "hi": "0.489 M"}, {"en": "0.815 M", "hi": "0.815 M"}]}, {"id": "chemistry-qualitative-analysis-advanced_Q244", "difficulty": "olympiad", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 5.07 and pK_a2 = 10.86. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 5.07 व pK_a2 = 10.86 है। विलयन का pH होगा:"}, "options": [{"en": "7.96", "hi": "7.96"}, {"en": "6.76", "hi": "6.76"}, {"en": "10.86", "hi": "10.86"}, {"en": "5.07", "hi": "5.07"}]}, {"id": "chemistry-qualitative-analysis-advanced_Q245", "difficulty": "olympiad", "question": {"en": "[JEE Adv] 6 mol monatomic ideal gas goes reversibly from 365 K to 785 K with volume expanding 3×. ΔS/R equals:", "hi": "[JEE Adv] 6 मोल एकपरमाण्विक आदर्श गैस 365 K से 785 K तक फैलती है (आयतन 3 गुना)। ΔS/R है:"}, "options": [{"en": "6.592", "hi": "6.592"}, {"en": "14.984", "hi": "14.984"}, {"en": "13.484", "hi": "13.484"}, {"en": "6.742", "hi": "6.742"}]}, {"id": "chemistry-qualitative-analysis-advanced_Q246", "difficulty": "olympiad", "question": {"en": "[JEE Adv] At 298 K, cell with n = 3 electrons has E° = 0.84 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 3 वाले सेल का E° = 0.84 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "85.4", "hi": "85.4"}, {"en": "42.7", "hi": "42.7"}, {"en": "47.2", "hi": "47.2"}, {"en": "21.4", "hi": "21.4"}]}, {"id": "chemistry-qualitative-analysis-advanced_Q247", "difficulty": "olympiad", "question": {"en": "[Olympiad] Electrolyte AB₂ dissociates 60% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB₂ जल में 60% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "1.8", "hi": "1.8"}, {"en": "2.2", "hi": "2.2"}, {"en": "3.0", "hi": "3.0"}, {"en": "1.6", "hi": "1.6"}]}, {"id": "chemistry-qualitative-analysis-advanced_Q248", "difficulty": "olympiad", "question": {"en": "[JEE Main] Mixing 340 mL of 2.16 M HCl with 410 mL of 1.35 M HCl yields final molarity:", "hi": "[JEE Main] 340 mL, 2.16 M HCl को 410 mL, 1.35 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "1.717 M", "hi": "1.717 M"}, {"en": "1.967 M", "hi": "1.967 M"}, {"en": "1.755 M", "hi": "1.755 M"}, {"en": "1.03 M", "hi": "1.03 M"}]}, {"id": "chemistry-qualitative-analysis-advanced_Q249", "difficulty": "olympiad", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 6.17 and pK_a2 = 9.76. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 6.17 व pK_a2 = 9.76 है। विलयन का pH होगा:"}, "options": [{"en": "7.96", "hi": "7.96"}, {"en": "6.76", "hi": "6.76"}, {"en": "6.17", "hi": "6.17"}, {"en": "9.76", "hi": "9.76"}]}, {"id": "chemistry-qualitative-analysis-advanced_Q250", "difficulty": "olympiad", "question": {"en": "[JEE Adv] 1 mol monatomic ideal gas goes reversibly from 424 K to 745 K with volume expanding 3×. ΔS/R equals:", "hi": "[JEE Adv] 1 मोल एकपरमाण्विक आदर्श गैस 424 K से 745 K तक फैलती है (आयतन 3 गुना)। ΔS/R है:"}, "options": [{"en": "3.444", "hi": "3.444"}, {"en": "1.099", "hi": "1.099"}, {"en": "0.972", "hi": "0.972"}, {"en": "1.944", "hi": "1.944"}]}, {"id": "chemistry-qualitative-analysis-advanced_Q251", "difficulty": "olympiad", "question": {"en": "[JEE Adv] At 298 K, cell with n = 3 electrons has E° = 0.17 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 3 वाले सेल का E° = 0.17 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "17.2", "hi": "17.2"}, {"en": "13.1", "hi": "13.1"}, {"en": "4.3", "hi": "4.3"}, {"en": "8.6", "hi": "8.6"}]}, {"id": "chemistry-qualitative-analysis-advanced_Q252", "difficulty": "olympiad", "question": {"en": "[Olympiad] Electrolyte AB₂ dissociates 50% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB₂ जल में 50% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "2.0", "hi": "2.0"}, {"en": "1.5", "hi": "1.5"}, {"en": "1.6", "hi": "1.6"}, {"en": "3.0", "hi": "3.0"}]}, {"id": "chemistry-qualitative-analysis-advanced_Q253", "difficulty": "olympiad", "question": {"en": "[JEE Main] Mixing 325 mL of 0.55 M HCl with 304 mL of 0.62 M HCl yields final molarity:", "hi": "[JEE Main] 325 mL, 0.55 M HCl को 304 mL, 0.62 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "0.834 M", "hi": "0.834 M"}, {"en": "0.584 M", "hi": "0.584 M"}, {"en": "0.585 M", "hi": "0.585 M"}, {"en": "0.35 M", "hi": "0.35 M"}]}, {"id": "chemistry-qualitative-analysis-advanced_Q254", "difficulty": "olympiad", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 6.45 and pK_a2 = 9.53. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 6.45 व pK_a2 = 9.53 है। विलयन का pH होगा:"}, "options": [{"en": "6.45", "hi": "6.45"}, {"en": "7.99", "hi": "7.99"}, {"en": "9.53", "hi": "9.53"}, {"en": "6.79", "hi": "6.79"}]}, {"id": "chemistry-qualitative-analysis-advanced_Q255", "difficulty": "olympiad", "question": {"en": "[JEE Adv] 6 mol monatomic ideal gas goes reversibly from 300 K to 833 K with volume expanding 6×. ΔS/R equals:", "hi": "[JEE Adv] 6 मोल एकपरमाण्विक आदर्श गैस 300 K से 833 K तक फैलती है (आयतन 6 गुना)। ΔS/R है:"}, "options": [{"en": "9.971", "hi": "9.971"}, {"en": "10.751", "hi": "10.751"}, {"en": "19.942", "hi": "19.942"}, {"en": "21.442", "hi": "21.442"}]}, {"id": "chemistry-qualitative-analysis-advanced_Q256", "difficulty": "olympiad", "question": {"en": "[JEE Adv] At 298 K, cell with n = 1 electrons has E° = 0.98 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 1 वाले सेल का E° = 0.98 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "21.1", "hi": "21.1"}, {"en": "8.3", "hi": "8.3"}, {"en": "33.2", "hi": "33.2"}, {"en": "16.6", "hi": "16.6"}]}, {"id": "chemistry-qualitative-analysis-advanced_Q257", "difficulty": "olympiad", "question": {"en": "[Olympiad] Electrolyte AB dissociates 36% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB जल में 36% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "0.96", "hi": "0.96"}, {"en": "1.72", "hi": "1.72"}, {"en": "2.0", "hi": "2.0"}, {"en": "1.36", "hi": "1.36"}]}, {"id": "chemistry-qualitative-analysis-advanced_Q258", "difficulty": "olympiad", "question": {"en": "[JEE Main] Mixing 194 mL of 1.23 M HCl with 163 mL of 1.96 M HCl yields final molarity:", "hi": "[JEE Main] 194 mL, 1.23 M HCl को 163 mL, 1.96 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "1.563 M", "hi": "1.563 M"}, {"en": "1.595 M", "hi": "1.595 M"}, {"en": "1.813 M", "hi": "1.813 M"}, {"en": "0.938 M", "hi": "0.938 M"}]}, {"id": "chemistry-qualitative-analysis-advanced_Q259", "difficulty": "olympiad", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 4.38 and pK_a2 = 9.49. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 4.38 व pK_a2 = 9.49 है। विलयन का pH होगा:"}, "options": [{"en": "4.38", "hi": "4.38"}, {"en": "5.74", "hi": "5.74"}, {"en": "9.49", "hi": "9.49"}, {"en": "6.94", "hi": "6.94"}]}, {"id": "chemistry-qualitative-analysis-advanced_Q260", "difficulty": "olympiad", "question": {"en": "[JEE Adv] 6 mol monatomic ideal gas goes reversibly from 263 K to 666 K with volume expanding 8×. ΔS/R equals:", "hi": "[JEE Adv] 6 मोल एकपरमाण्विक आदर्श गैस 263 K से 666 K तक फैलती है (आयतन 8 गुना)। ΔS/R है:"}, "options": [{"en": "22.339", "hi": "22.339"}, {"en": "10.419", "hi": "10.419"}, {"en": "20.839", "hi": "20.839"}, {"en": "12.477", "hi": "12.477"}]}, {"id": "chemistry-qualitative-analysis-advanced_Q261", "difficulty": "olympiad", "question": {"en": "[JEE Adv] At 298 K, cell with n = 3 electrons has E° = 1.47 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 3 वाले सेल का E° = 1.47 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "37.4", "hi": "37.4"}, {"en": "149.4", "hi": "149.4"}, {"en": "74.7", "hi": "74.7"}, {"en": "79.2", "hi": "79.2"}]}, {"id": "chemistry-qualitative-analysis-advanced_Q262", "difficulty": "olympiad", "question": {"en": "[JEE Main] Mixing 118 mL of 2.1 M HCl with 108 mL of 1.4 M HCl yields final molarity:", "hi": "[JEE Main] 118 mL, 2.1 M HCl को 108 mL, 1.4 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "1.75 M", "hi": "1.75 M"}, {"en": "1.059 M", "hi": "1.059 M"}, {"en": "1.765 M", "hi": "1.765 M"}, {"en": "2.015 M", "hi": "2.015 M"}]}, {"id": "chemistry-qualitative-analysis-advanced_Q263", "difficulty": "olympiad", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 3.03 and pK_a2 = 8.56. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 3.03 व pK_a2 = 8.56 है। विलयन का pH होगा:"}, "options": [{"en": "4.59", "hi": "4.59"}, {"en": "5.79", "hi": "5.79"}, {"en": "3.03", "hi": "3.03"}, {"en": "8.56", "hi": "8.56"}]}, {"id": "chemistry-qualitative-analysis-advanced_Q264", "difficulty": "olympiad", "question": {"en": "[JEE Adv] 3 mol monatomic ideal gas goes reversibly from 370 K to 755 K with volume expanding 3×. ΔS/R equals:", "hi": "[JEE Adv] 3 मोल एकपरमाण्विक आदर्श गैस 370 K से 755 K तक फैलती है (आयतन 3 गुना)। ΔS/R है:"}, "options": [{"en": "3.296", "hi": "3.296"}, {"en": "3.252", "hi": "3.252"}, {"en": "8.005", "hi": "8.005"}, {"en": "6.505", "hi": "6.505"}]}, {"id": "chemistry-qualitative-analysis-advanced_Q265", "difficulty": "olympiad", "question": {"en": "[JEE Adv] At 298 K, cell with n = 2 electrons has E° = 0.29 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 2 वाले सेल का E° = 0.29 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "4.9", "hi": "4.9"}, {"en": "9.8", "hi": "9.8"}, {"en": "14.3", "hi": "14.3"}, {"en": "19.6", "hi": "19.6"}]}, {"id": "chemistry-qualitative-analysis-advanced_Q266", "difficulty": "olympiad", "question": {"en": "[Olympiad] Electrolyte AB₂ dissociates 83% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB₂ जल में 83% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "2.66", "hi": "2.66"}, {"en": "1.83", "hi": "1.83"}, {"en": "3.0", "hi": "3.0"}, {"en": "2.26", "hi": "2.26"}]}, {"id": "chemistry-qualitative-analysis-advanced_Q267", "difficulty": "olympiad", "question": {"en": "[JEE Main] Mixing 180 mL of 2.29 M HCl with 464 mL of 2.33 M HCl yields final molarity:", "hi": "[JEE Main] 180 mL, 2.29 M HCl को 464 mL, 2.33 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "1.391 M", "hi": "1.391 M"}, {"en": "2.569 M", "hi": "2.569 M"}, {"en": "2.319 M", "hi": "2.319 M"}, {"en": "2.31 M", "hi": "2.31 M"}]}, {"id": "chemistry-qualitative-analysis-advanced_Q268", "difficulty": "olympiad", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 3.78 and pK_a2 = 8.33. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 3.78 व pK_a2 = 8.33 है। विलयन का pH होगा:"}, "options": [{"en": "8.33", "hi": "8.33"}, {"en": "4.85", "hi": "4.85"}, {"en": "3.78", "hi": "3.78"}, {"en": "6.05", "hi": "6.05"}]}, {"id": "chemistry-qualitative-analysis-advanced_Q269", "difficulty": "olympiad", "question": {"en": "[JEE Adv] 6 mol monatomic ideal gas goes reversibly from 414 K to 728 K with volume expanding 4×. ΔS/R equals:", "hi": "[JEE Adv] 6 मोल एकपरमाण्विक आदर्श गैस 414 K से 728 K तक फैलती है (आयतन 4 गुना)। ΔS/R है:"}, "options": [{"en": "8.318", "hi": "8.318"}, {"en": "13.398", "hi": "13.398"}, {"en": "14.898", "hi": "14.898"}, {"en": "6.699", "hi": "6.699"}]}, {"id": "chemistry-qualitative-analysis-advanced_Q270", "difficulty": "olympiad", "question": {"en": "[JEE Adv] At 298 K, cell with n = 2 electrons has E° = 0.91 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 2 वाले सेल का E° = 0.91 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "61.6", "hi": "61.6"}, {"en": "35.3", "hi": "35.3"}, {"en": "30.8", "hi": "30.8"}, {"en": "15.4", "hi": "15.4"}]}, {"id": "chemistry-qualitative-analysis-advanced_Q271", "difficulty": "olympiad", "question": {"en": "[Olympiad] Electrolyte AB₃ dissociates 95% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB₃ जल में 95% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "4.0", "hi": "4.0"}, {"en": "3.45", "hi": "3.45"}, {"en": "1.95", "hi": "1.95"}, {"en": "3.85", "hi": "3.85"}]}, {"id": "chemistry-qualitative-analysis-advanced_Q272", "difficulty": "olympiad", "question": {"en": "[JEE Main] Mixing 465 mL of 2.44 M HCl with 326 mL of 2.03 M HCl yields final molarity:", "hi": "[JEE Main] 465 mL, 2.44 M HCl को 326 mL, 2.03 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "2.271 M", "hi": "2.271 M"}, {"en": "1.363 M", "hi": "1.363 M"}, {"en": "2.235 M", "hi": "2.235 M"}, {"en": "2.521 M", "hi": "2.521 M"}]}, {"id": "chemistry-qualitative-analysis-advanced_Q273", "difficulty": "olympiad", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 6.49 and pK_a2 = 12.12. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 6.49 व pK_a2 = 12.12 है। विलयन का pH होगा:"}, "options": [{"en": "9.3", "hi": "9.3"}, {"en": "6.49", "hi": "6.49"}, {"en": "8.1", "hi": "8.1"}, {"en": "12.12", "hi": "12.12"}]}, {"id": "chemistry-qualitative-analysis-advanced_Q274", "difficulty": "olympiad", "question": {"en": "[JEE Adv] 5 mol monatomic ideal gas goes reversibly from 446 K to 545 K with volume expanding 7×. ΔS/R equals:", "hi": "[JEE Adv] 5 मोल एकपरमाण्विक आदर्श गैस 446 K से 545 K तक फैलती है (आयतन 7 गुना)। ΔS/R है:"}, "options": [{"en": "9.73", "hi": "9.73"}, {"en": "12.733", "hi": "12.733"}, {"en": "5.617", "hi": "5.617"}, {"en": "11.233", "hi": "11.233"}]}, {"id": "chemistry-qualitative-analysis-advanced_Q275", "difficulty": "olympiad", "question": {"en": "[JEE Adv] At 298 K, cell with n = 2 electrons has E° = 1.16 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 2 वाले सेल का E° = 1.16 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "19.6", "hi": "19.6"}, {"en": "78.6", "hi": "78.6"}, {"en": "43.8", "hi": "43.8"}, {"en": "39.3", "hi": "39.3"}]}, {"id": "chemistry-qualitative-analysis-advanced_Q276", "difficulty": "olympiad", "question": {"en": "[Olympiad] Electrolyte AB₂ dissociates 75% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB₂ जल में 75% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "2.5", "hi": "2.5"}, {"en": "2.1", "hi": "2.1"}, {"en": "1.75", "hi": "1.75"}, {"en": "3.0", "hi": "3.0"}]}, {"id": "chemistry-qualitative-analysis-advanced_Q277", "difficulty": "olympiad", "question": {"en": "[JEE Main] Mixing 125 mL of 0.87 M HCl with 418 mL of 1.34 M HCl yields final molarity:", "hi": "[JEE Main] 125 mL, 0.87 M HCl को 418 mL, 1.34 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "1.482 M", "hi": "1.482 M"}, {"en": "1.232 M", "hi": "1.232 M"}, {"en": "1.105 M", "hi": "1.105 M"}, {"en": "0.739 M", "hi": "0.739 M"}]}, {"id": "chemistry-qualitative-analysis-advanced_Q278", "difficulty": "olympiad", "question": {"en": "[JEE Main] For an atomic orbital with principal quantum number n = 7 and azimuthal l = 6, radial and angular nodes are:", "hi": "[JEE Main] क्वांटम संख्या n = 7 और l = 6 वाले परमाणु कक्षक में त्रिज्यीय व कोणीय नोड्स हैं:"}, "options": [{"en": "1 radial, 6 angular", "hi": "1 radial, 6 angular"}, {"en": "7 radial, 6 angular", "hi": "7 radial, 6 angular"}, {"en": "0 radial, 6 angular", "hi": "0 radial, 6 angular"}, {"en": "6 radial, 0 angular", "hi": "6 radial, 0 angular"}]}, {"id": "chemistry-qualitative-analysis-advanced_Q279", "difficulty": "olympiad", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 5.79 and pK_a2 = 10.48. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 5.79 व pK_a2 = 10.48 है। विलयन का pH होगा:"}, "options": [{"en": "5.79", "hi": "5.79"}, {"en": "10.48", "hi": "10.48"}, {"en": "6.93", "hi": "6.93"}, {"en": "8.13", "hi": "8.13"}]}, {"id": "chemistry-qualitative-analysis-advanced_Q280", "difficulty": "olympiad", "question": {"en": "[JEE Adv] 3 mol monatomic ideal gas goes reversibly from 267 K to 768 K with volume expanding 2×. ΔS/R equals:", "hi": "[JEE Adv] 3 मोल एकपरमाण्विक आदर्श गैस 267 K से 768 K तक फैलती है (आयतन 2 गुना)। ΔS/R है:"}, "options": [{"en": "8.334", "hi": "8.334"}, {"en": "6.834", "hi": "6.834"}, {"en": "3.417", "hi": "3.417"}, {"en": "2.079", "hi": "2.079"}]}, {"id": "chemistry-qualitative-analysis-advanced_Q281", "difficulty": "olympiad", "question": {"en": "[JEE Adv] At 298 K, cell with n = 2 electrons has E° = 0.44 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 2 वाले सेल का E° = 0.44 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "7.5", "hi": "7.5"}, {"en": "19.4", "hi": "19.4"}, {"en": "14.9", "hi": "14.9"}, {"en": "29.8", "hi": "29.8"}]}, {"id": "chemistry-qualitative-analysis-advanced_Q282", "difficulty": "olympiad", "question": {"en": "[Olympiad] Electrolyte AB₃ dissociates 84% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB₃ जल में 84% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "1.84", "hi": "1.84"}, {"en": "3.12", "hi": "3.12"}, {"en": "4.0", "hi": "4.0"}, {"en": "3.52", "hi": "3.52"}]}, {"id": "chemistry-qualitative-analysis-advanced_Q283", "difficulty": "olympiad", "question": {"en": "[JEE Main] Mixing 85 mL of 1.44 M HCl with 371 mL of 1.37 M HCl yields final molarity:", "hi": "[JEE Main] 85 mL, 1.44 M HCl को 371 mL, 1.37 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "0.83 M", "hi": "0.83 M"}, {"en": "1.405 M", "hi": "1.405 M"}, {"en": "1.633 M", "hi": "1.633 M"}, {"en": "1.383 M", "hi": "1.383 M"}]}, {"id": "chemistry-qualitative-analysis-advanced_Q284", "difficulty": "olympiad", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 5.64 and pK_a2 = 8.79. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 5.64 व pK_a2 = 8.79 है। विलयन का pH होगा:"}, "options": [{"en": "8.79", "hi": "8.79"}, {"en": "7.21", "hi": "7.21"}, {"en": "5.64", "hi": "5.64"}, {"en": "6.01", "hi": "6.01"}]}, {"id": "chemistry-qualitative-analysis-advanced_Q285", "difficulty": "olympiad", "question": {"en": "[JEE Adv] 2 mol monatomic ideal gas goes reversibly from 302 K to 711 K with volume expanding 2×. ΔS/R equals:", "hi": "[JEE Adv] 2 मोल एकपरमाण्विक आदर्श गैस 302 K से 711 K तक फैलती है (आयतन 2 गुना)। ΔS/R है:"}, "options": [{"en": "1.978", "hi": "1.978"}, {"en": "1.386", "hi": "1.386"}, {"en": "3.955", "hi": "3.955"}, {"en": "5.455", "hi": "5.455"}]}, {"id": "chemistry-qualitative-analysis-advanced_Q286", "difficulty": "olympiad", "question": {"en": "[JEE Main] Mixing 457 mL of 1.49 M HCl with 445 mL of 0.43 M HCl yields final molarity:", "hi": "[JEE Main] 457 mL, 1.49 M HCl को 445 mL, 0.43 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "0.58 M", "hi": "0.58 M"}, {"en": "1.217 M", "hi": "1.217 M"}, {"en": "0.96 M", "hi": "0.96 M"}, {"en": "0.967 M", "hi": "0.967 M"}]}, {"id": "chemistry-qualitative-analysis-advanced_Q287", "difficulty": "olympiad", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 4.78 and pK_a2 = 11.85. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 4.78 व pK_a2 = 11.85 है। विलयन का pH होगा:"}, "options": [{"en": "11.85", "hi": "11.85"}, {"en": "8.31", "hi": "8.31"}, {"en": "7.11", "hi": "7.11"}, {"en": "4.78", "hi": "4.78"}]}, {"id": "chemistry-qualitative-analysis-advanced_Q288", "difficulty": "olympiad", "question": {"en": "[JEE Adv] 5 mol monatomic ideal gas goes reversibly from 276 K to 696 K with volume expanding 7×. ΔS/R equals:", "hi": "[JEE Adv] 5 मोल एकपरमाण्विक आदर्श गैस 276 K से 696 K तक फैलती है (आयतन 7 गुना)। ΔS/R है:"}, "options": [{"en": "8.334", "hi": "8.334"}, {"en": "18.167", "hi": "18.167"}, {"en": "9.73", "hi": "9.73"}, {"en": "16.667", "hi": "16.667"}]}, {"id": "chemistry-qualitative-analysis-advanced_Q289", "difficulty": "olympiad", "question": {"en": "[JEE Adv] At 298 K, cell with n = 2 electrons has E° = 0.88 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 2 वाले सेल का E° = 0.88 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "34.3", "hi": "34.3"}, {"en": "59.6", "hi": "59.6"}, {"en": "14.9", "hi": "14.9"}, {"en": "29.8", "hi": "29.8"}]}, {"id": "chemistry-qualitative-analysis-advanced_Q290", "difficulty": "olympiad", "question": {"en": "[Olympiad] Electrolyte AB₂ dissociates 53% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB₂ जल में 53% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "3.0", "hi": "3.0"}, {"en": "2.06", "hi": "2.06"}, {"en": "1.66", "hi": "1.66"}, {"en": "1.53", "hi": "1.53"}]}, {"id": "chemistry-qualitative-analysis-advanced_Q291", "difficulty": "olympiad", "question": {"en": "[JEE Main] Mixing 107 mL of 1.57 M HCl with 127 mL of 1.05 M HCl yields final molarity:", "hi": "[JEE Main] 107 mL, 1.57 M HCl को 127 mL, 1.05 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "0.773 M", "hi": "0.773 M"}, {"en": "1.538 M", "hi": "1.538 M"}, {"en": "1.288 M", "hi": "1.288 M"}, {"en": "1.31 M", "hi": "1.31 M"}]}, {"id": "chemistry-qualitative-analysis-advanced_Q292", "difficulty": "olympiad", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 2.92 and pK_a2 = 10.51. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 2.92 व pK_a2 = 10.51 है। विलयन का pH होगा:"}, "options": [{"en": "6.71", "hi": "6.71"}, {"en": "5.51", "hi": "5.51"}, {"en": "10.51", "hi": "10.51"}, {"en": "2.92", "hi": "2.92"}]}, {"id": "chemistry-qualitative-analysis-advanced_Q293", "difficulty": "olympiad", "question": {"en": "[JEE Adv] 5 mol monatomic ideal gas goes reversibly from 273 K to 685 K with volume expanding 7×. ΔS/R equals:", "hi": "[JEE Adv] 5 मोल एकपरमाण्विक आदर्श गैस 273 K से 685 K तक फैलती है (आयतन 7 गुना)। ΔS/R है:"}, "options": [{"en": "18.129", "hi": "18.129"}, {"en": "16.629", "hi": "16.629"}, {"en": "9.73", "hi": "9.73"}, {"en": "8.315", "hi": "8.315"}]}, {"id": "chemistry-qualitative-analysis-advanced_Q294", "difficulty": "olympiad", "question": {"en": "[JEE Adv] At 298 K, cell with n = 2 electrons has E° = 0.4 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 2 वाले सेल का E° = 0.4 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "27.2", "hi": "27.2"}, {"en": "6.8", "hi": "6.8"}, {"en": "13.6", "hi": "13.6"}, {"en": "18.1", "hi": "18.1"}]}, {"id": "chemistry-qualitative-analysis-advanced_Q295", "difficulty": "olympiad", "question": {"en": "[JEE Main] Mixing 147 mL of 1.95 M HCl with 426 mL of 1.77 M HCl yields final molarity:", "hi": "[JEE Main] 147 mL, 1.95 M HCl को 426 mL, 1.77 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "2.066 M", "hi": "2.066 M"}, {"en": "1.86 M", "hi": "1.86 M"}, {"en": "1.09 M", "hi": "1.09 M"}, {"en": "1.816 M", "hi": "1.816 M"}]}, {"id": "chemistry-qualitative-analysis-advanced_Q296", "difficulty": "olympiad", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 6.64 and pK_a2 = 11.37. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 6.64 व pK_a2 = 11.37 है। विलयन का pH होगा:"}, "options": [{"en": "6.64", "hi": "6.64"}, {"en": "9.0", "hi": "9.0"}, {"en": "11.37", "hi": "11.37"}, {"en": "7.8", "hi": "7.8"}]}, {"id": "chemistry-qualitative-analysis-advanced_Q297", "difficulty": "olympiad", "question": {"en": "[JEE Adv] 4 mol monatomic ideal gas goes reversibly from 321 K to 845 K with volume expanding 2×. ΔS/R equals:", "hi": "[JEE Adv] 4 मोल एकपरमाण्विक आदर्श गैस 321 K से 845 K तक फैलती है (आयतन 2 गुना)। ΔS/R है:"}, "options": [{"en": "8.58", "hi": "8.58"}, {"en": "4.29", "hi": "4.29"}, {"en": "10.08", "hi": "10.08"}, {"en": "2.773", "hi": "2.773"}]}, {"id": "chemistry-qualitative-analysis-advanced_Q298", "difficulty": "olympiad", "question": {"en": "[JEE Adv] At 298 K, cell with n = 2 electrons has E° = 0.57 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 2 वाले सेल का E° = 0.57 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "23.8", "hi": "23.8"}, {"en": "9.7", "hi": "9.7"}, {"en": "19.3", "hi": "19.3"}, {"en": "38.6", "hi": "38.6"}]}, {"id": "chemistry-qualitative-analysis-advanced_Q299", "difficulty": "olympiad", "question": {"en": "[Olympiad] Electrolyte AB dissociates 18% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB जल में 18% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "1.18", "hi": "1.18"}, {"en": "2.0", "hi": "2.0"}, {"en": "1.36", "hi": "1.36"}, {"en": "0.78", "hi": "0.78"}]}, {"id": "chemistry-qualitative-analysis-advanced_Q300", "difficulty": "olympiad", "question": {"en": "[JEE Main] Mixing 250 mL of 1.45 M HCl with 380 mL of 2.07 M HCl yields final molarity:", "hi": "[JEE Main] 250 mL, 1.45 M HCl को 380 mL, 2.07 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "1.76 M", "hi": "1.76 M"}, {"en": "2.074 M", "hi": "2.074 M"}, {"en": "1.094 M", "hi": "1.094 M"}, {"en": "1.824 M", "hi": "1.824 M"}]}], "answerKeys": {"chemistry-qualitative-analysis-advanced_Q001": {"correctOption": 3, "explanation": {"en": "Radial = n−l−1 = 5; Angular = l = 2.", "hi": "त्रिज्यीय = 5, कोणीय = 2।"}, "steps": {"en": ["Radial = n−l−1.", "Angular = l = 2."], "hi": ["त्रिज्यीय = n−l−1।", "कोणीय = 2।"]}}, "chemistry-qualitative-analysis-advanced_Q002": {"correctOption": 3, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 6.48.", "hi": "pH = (pK_a1 + pK_a2)/2 = 6.48।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 6.48."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 6.48।"]}}, "chemistry-qualitative-analysis-advanced_Q003": {"correctOption": 0, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(4) = 9.833.", "hi": "ΔS/R = 9.833।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 9.833."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 9.833।"]}}, "chemistry-qualitative-analysis-advanced_Q004": {"correctOption": 1, "explanation": {"en": "log₁₀K = nE°/0.059 = 46.3.", "hi": "log₁₀K = 46.3।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 46.3."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 46.3।"]}}, "chemistry-qualitative-analysis-advanced_Q005": {"correctOption": 2, "explanation": {"en": "n = 2 ions ⇒ i = 1 + (2−1)×0.68 = 1.68.", "hi": "i = 1 + (2−1)×0.68 = 1.68।"}, "steps": {"en": ["AB gives n = 2 ions.", "i = 1.68."], "hi": ["AB से n = 2 आयन बनते हैं।", "i = 1.68।"]}}, "chemistry-qualitative-analysis-advanced_Q006": {"correctOption": 3, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 2.167 M.", "hi": "M_mix = 2.167 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 2.167 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 2.167 M।"]}}, "chemistry-qualitative-analysis-advanced_Q007": {"correctOption": 0, "explanation": {"en": "Radial = n−l−1 = 0; Angular = l = 1.", "hi": "त्रिज्यीय = 0, कोणीय = 1।"}, "steps": {"en": ["Radial = n−l−1.", "Angular = l = 1."], "hi": ["त्रिज्यीय = n−l−1।", "कोणीय = 1।"]}}, "chemistry-qualitative-analysis-advanced_Q008": {"correctOption": 0, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 8.12.", "hi": "pH = (pK_a1 + pK_a2)/2 = 8.12।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 8.12."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 8.12।"]}}, "chemistry-qualitative-analysis-advanced_Q009": {"correctOption": 1, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(8) = 5.497.", "hi": "ΔS/R = 5.497।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 5.497."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 5.497।"]}}, "chemistry-qualitative-analysis-advanced_Q010": {"correctOption": 2, "explanation": {"en": "log₁₀K = nE°/0.059 = 67.1.", "hi": "log₁₀K = 67.1।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 67.1."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 67.1।"]}}, "chemistry-qualitative-analysis-advanced_Q011": {"correctOption": 0, "explanation": {"en": "n = 3 ions ⇒ i = 1 + (3−1)×0.27 = 1.54.", "hi": "i = 1 + (3−1)×0.27 = 1.54।"}, "steps": {"en": ["AB₂ gives n = 3 ions.", "i = 1.54."], "hi": ["AB₂ से n = 3 आयन बनते हैं।", "i = 1.54।"]}}, "chemistry-qualitative-analysis-advanced_Q012": {"correctOption": 3, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 0.64 M.", "hi": "M_mix = 0.64 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 0.64 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 0.64 M।"]}}, "chemistry-qualitative-analysis-advanced_Q013": {"correctOption": 1, "explanation": {"en": "Radial = n−l−1 = 1; Angular = l = 5.", "hi": "त्रिज्यीय = 1, कोणीय = 5।"}, "steps": {"en": ["Radial = n−l−1.", "Angular = l = 5."], "hi": ["त्रिज्यीय = n−l−1।", "कोणीय = 5।"]}}, "chemistry-qualitative-analysis-advanced_Q014": {"correctOption": 3, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 7.75.", "hi": "pH = (pK_a1 + pK_a2)/2 = 7.75।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 7.75."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 7.75।"]}}, "chemistry-qualitative-analysis-advanced_Q015": {"correctOption": 0, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(3) = 13.585.", "hi": "ΔS/R = 13.585।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 13.585."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 13.585।"]}}, "chemistry-qualitative-analysis-advanced_Q016": {"correctOption": 2, "explanation": {"en": "log₁₀K = nE°/0.059 = 12.4.", "hi": "log₁₀K = 12.4।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 12.4."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 12.4।"]}}, "chemistry-qualitative-analysis-advanced_Q017": {"correctOption": 2, "explanation": {"en": "n = 3 ions ⇒ i = 1 + (3−1)×0.78 = 2.56.", "hi": "i = 1 + (3−1)×0.78 = 2.56।"}, "steps": {"en": ["AB₂ gives n = 3 ions.", "i = 2.56."], "hi": ["AB₂ से n = 3 आयन बनते हैं।", "i = 2.56।"]}}, "chemistry-qualitative-analysis-advanced_Q018": {"correctOption": 0, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 0.351 M.", "hi": "M_mix = 0.351 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 0.351 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 0.351 M।"]}}, "chemistry-qualitative-analysis-advanced_Q019": {"correctOption": 1, "explanation": {"en": "Radial = n−l−1 = 4; Angular = l = 2.", "hi": "त्रिज्यीय = 4, कोणीय = 2।"}, "steps": {"en": ["Radial = n−l−1.", "Angular = l = 2."], "hi": ["त्रिज्यीय = n−l−1।", "कोणीय = 2।"]}}, "chemistry-qualitative-analysis-advanced_Q020": {"correctOption": 0, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 9.03.", "hi": "pH = (pK_a1 + pK_a2)/2 = 9.03।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 9.03."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 9.03।"]}}, "chemistry-qualitative-analysis-advanced_Q021": {"correctOption": 2, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(4) = 9.253.", "hi": "ΔS/R = 9.253।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 9.253."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 9.253।"]}}, "chemistry-qualitative-analysis-advanced_Q022": {"correctOption": 1, "explanation": {"en": "log₁₀K = nE°/0.059 = 10.7.", "hi": "log₁₀K = 10.7।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 10.7."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 10.7।"]}}, "chemistry-qualitative-analysis-advanced_Q023": {"correctOption": 1, "explanation": {"en": "n = 3 ions ⇒ i = 1 + (3−1)×0.34 = 1.68.", "hi": "i = 1 + (3−1)×0.34 = 1.68।"}, "steps": {"en": ["AB₂ gives n = 3 ions.", "i = 1.68."], "hi": ["AB₂ से n = 3 आयन बनते हैं।", "i = 1.68।"]}}, "chemistry-qualitative-analysis-advanced_Q024": {"correctOption": 0, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 1.176 M.", "hi": "M_mix = 1.176 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 1.176 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 1.176 M।"]}}, "chemistry-qualitative-analysis-advanced_Q025": {"correctOption": 3, "explanation": {"en": "Radial = n−l−1 = 1; Angular = l = 6.", "hi": "त्रिज्यीय = 1, कोणीय = 6।"}, "steps": {"en": ["Radial = n−l−1.", "Angular = l = 6."], "hi": ["त्रिज्यीय = n−l−1।", "कोणीय = 6।"]}}, "chemistry-qualitative-analysis-advanced_Q026": {"correctOption": 3, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 8.01.", "hi": "pH = (pK_a1 + pK_a2)/2 = 8.01।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 8.01."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 8.01।"]}}, "chemistry-qualitative-analysis-advanced_Q027": {"correctOption": 3, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(4) = 14.063.", "hi": "ΔS/R = 14.063।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 14.063."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 14.063।"]}}, "chemistry-qualitative-analysis-advanced_Q028": {"correctOption": 2, "explanation": {"en": "log₁₀K = nE°/0.059 = 18.6.", "hi": "log₁₀K = 18.6।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 18.6."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 18.6।"]}}, "chemistry-qualitative-analysis-advanced_Q029": {"correctOption": 1, "explanation": {"en": "n = 3 ions ⇒ i = 1 + (3−1)×0.76 = 2.52.", "hi": "i = 1 + (3−1)×0.76 = 2.52।"}, "steps": {"en": ["AB₂ gives n = 3 ions.", "i = 2.52."], "hi": ["AB₂ से n = 3 आयन बनते हैं।", "i = 2.52।"]}}, "chemistry-qualitative-analysis-advanced_Q030": {"correctOption": 3, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 1.118 M.", "hi": "M_mix = 1.118 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 1.118 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 1.118 M।"]}}, "chemistry-qualitative-analysis-advanced_Q031": {"correctOption": 2, "explanation": {"en": "Radial = n−l−1 = 1; Angular = l = 1.", "hi": "त्रिज्यीय = 1, कोणीय = 1।"}, "steps": {"en": ["Radial = n−l−1.", "Angular = l = 1."], "hi": ["त्रिज्यीय = n−l−1।", "कोणीय = 1।"]}}, "chemistry-qualitative-analysis-advanced_Q032": {"correctOption": 0, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 7.5.", "hi": "pH = (pK_a1 + pK_a2)/2 = 7.5।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 7.5."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 7.5।"]}}, "chemistry-qualitative-analysis-advanced_Q033": {"correctOption": 0, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(2) = 2.804.", "hi": "ΔS/R = 2.804।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 2.804."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 2.804।"]}}, "chemistry-qualitative-analysis-advanced_Q034": {"correctOption": 0, "explanation": {"en": "log₁₀K = nE°/0.059 = 4.2.", "hi": "log₁₀K = 4.2।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 4.2."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 4.2।"]}}, "chemistry-qualitative-analysis-advanced_Q035": {"correctOption": 0, "explanation": {"en": "n = 2 ions ⇒ i = 1 + (2−1)×0.61 = 1.61.", "hi": "i = 1 + (2−1)×0.61 = 1.61।"}, "steps": {"en": ["AB gives n = 2 ions.", "i = 1.61."], "hi": ["AB से n = 2 आयन बनते हैं।", "i = 1.61।"]}}, "chemistry-qualitative-analysis-advanced_Q036": {"correctOption": 1, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 0.757 M.", "hi": "M_mix = 0.757 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 0.757 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 0.757 M।"]}}, "chemistry-qualitative-analysis-advanced_Q037": {"correctOption": 1, "explanation": {"en": "Radial = n−l−1 = 7; Angular = l = 0.", "hi": "त्रिज्यीय = 7, कोणीय = 0।"}, "steps": {"en": ["Radial = n−l−1.", "Angular = l = 0."], "hi": ["त्रिज्यीय = n−l−1।", "कोणीय = 0।"]}}, "chemistry-qualitative-analysis-advanced_Q038": {"correctOption": 2, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 7.37.", "hi": "pH = (pK_a1 + pK_a2)/2 = 7.37।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 7.37."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 7.37।"]}}, "chemistry-qualitative-analysis-advanced_Q039": {"correctOption": 1, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(4) = 10.465.", "hi": "ΔS/R = 10.465।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 10.465."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 10.465।"]}}, "chemistry-qualitative-analysis-advanced_Q040": {"correctOption": 0, "explanation": {"en": "log₁₀K = nE°/0.059 = 4.9.", "hi": "log₁₀K = 4.9।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 4.9."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 4.9।"]}}, "chemistry-qualitative-analysis-advanced_Q041": {"correctOption": 0, "explanation": {"en": "n = 4 ions ⇒ i = 1 + (4−1)×0.76 = 3.28.", "hi": "i = 1 + (4−1)×0.76 = 3.28।"}, "steps": {"en": ["AB₃ gives n = 4 ions.", "i = 3.28."], "hi": ["AB₃ से n = 4 आयन बनते हैं।", "i = 3.28।"]}}, "chemistry-qualitative-analysis-advanced_Q042": {"correctOption": 3, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 0.937 M.", "hi": "M_mix = 0.937 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 0.937 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 0.937 M।"]}}, "chemistry-qualitative-analysis-advanced_Q043": {"correctOption": 0, "explanation": {"en": "Radial = n−l−1 = 4; Angular = l = 3.", "hi": "त्रिज्यीय = 4, कोणीय = 3।"}, "steps": {"en": ["Radial = n−l−1.", "Angular = l = 3."], "hi": ["त्रिज्यीय = n−l−1।", "कोणीय = 3।"]}}, "chemistry-qualitative-analysis-advanced_Q044": {"correctOption": 2, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 5.82.", "hi": "pH = (pK_a1 + pK_a2)/2 = 5.82।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 5.82."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 5.82।"]}}, "chemistry-qualitative-analysis-advanced_Q045": {"correctOption": 3, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(5) = 10.337.", "hi": "ΔS/R = 10.337।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 10.337."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 10.337।"]}}, "chemistry-qualitative-analysis-advanced_Q046": {"correctOption": 3, "explanation": {"en": "log₁₀K = nE°/0.059 = 24.2.", "hi": "log₁₀K = 24.2।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 24.2."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 24.2।"]}}, "chemistry-qualitative-analysis-advanced_Q047": {"correctOption": 2, "explanation": {"en": "n = 3 ions ⇒ i = 1 + (3−1)×0.54 = 2.08.", "hi": "i = 1 + (3−1)×0.54 = 2.08।"}, "steps": {"en": ["AB₂ gives n = 3 ions.", "i = 2.08."], "hi": ["AB₂ से n = 3 आयन बनते हैं।", "i = 2.08।"]}}, "chemistry-qualitative-analysis-advanced_Q048": {"correctOption": 3, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 2.026 M.", "hi": "M_mix = 2.026 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 2.026 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 2.026 M।"]}}, "chemistry-qualitative-analysis-advanced_Q049": {"correctOption": 3, "explanation": {"en": "Radial = n−l−1 = 3; Angular = l = 1.", "hi": "त्रिज्यीय = 3, कोणीय = 1।"}, "steps": {"en": ["Radial = n−l−1.", "Angular = l = 1."], "hi": ["त्रिज्यीय = n−l−1।", "कोणीय = 1।"]}}, "chemistry-qualitative-analysis-advanced_Q050": {"correctOption": 3, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 7.34.", "hi": "pH = (pK_a1 + pK_a2)/2 = 7.34।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 7.34."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 7.34।"]}}, "chemistry-qualitative-analysis-advanced_Q051": {"correctOption": 3, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(6) = 8.135.", "hi": "ΔS/R = 8.135।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 8.135."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 8.135।"]}}, "chemistry-qualitative-analysis-advanced_Q052": {"correctOption": 3, "explanation": {"en": "log₁₀K = nE°/0.059 = 5.1.", "hi": "log₁₀K = 5.1।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 5.1."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 5.1।"]}}, "chemistry-qualitative-analysis-advanced_Q053": {"correctOption": 3, "explanation": {"en": "n = 3 ions ⇒ i = 1 + (3−1)×0.65 = 2.3.", "hi": "i = 1 + (3−1)×0.65 = 2.3।"}, "steps": {"en": ["AB₂ gives n = 3 ions.", "i = 2.3."], "hi": ["AB₂ से n = 3 आयन बनते हैं।", "i = 2.3।"]}}, "chemistry-qualitative-analysis-advanced_Q054": {"correctOption": 1, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 1.77 M.", "hi": "M_mix = 1.77 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 1.77 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 1.77 M।"]}}, "chemistry-qualitative-analysis-advanced_Q055": {"correctOption": 2, "explanation": {"en": "Radial = n−l−1 = 1; Angular = l = 3.", "hi": "त्रिज्यीय = 1, कोणीय = 3।"}, "steps": {"en": ["Radial = n−l−1.", "Angular = l = 3."], "hi": ["त्रिज्यीय = n−l−1।", "कोणीय = 3।"]}}, "chemistry-qualitative-analysis-advanced_Q056": {"correctOption": 2, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 8.69.", "hi": "pH = (pK_a1 + pK_a2)/2 = 8.69।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 8.69."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 8.69।"]}}, "chemistry-qualitative-analysis-advanced_Q057": {"correctOption": 0, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(3) = 6.307.", "hi": "ΔS/R = 6.307।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 6.307."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 6.307।"]}}, "chemistry-qualitative-analysis-advanced_Q058": {"correctOption": 0, "explanation": {"en": "log₁₀K = nE°/0.059 = 22.9.", "hi": "log₁₀K = 22.9।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 22.9."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 22.9।"]}}, "chemistry-qualitative-analysis-advanced_Q059": {"correctOption": 2, "explanation": {"en": "n = 3 ions ⇒ i = 1 + (3−1)×0.62 = 2.24.", "hi": "i = 1 + (3−1)×0.62 = 2.24।"}, "steps": {"en": ["AB₂ gives n = 3 ions.", "i = 2.24."], "hi": ["AB₂ से n = 3 आयन बनते हैं।", "i = 2.24।"]}}, "chemistry-qualitative-analysis-advanced_Q060": {"correctOption": 3, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 0.179 M.", "hi": "M_mix = 0.179 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 0.179 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 0.179 M।"]}}, "chemistry-qualitative-analysis-advanced_Q061": {"correctOption": 3, "explanation": {"en": "Radial = n−l−1 = 1; Angular = l = 2.", "hi": "त्रिज्यीय = 1, कोणीय = 2।"}, "steps": {"en": ["Radial = n−l−1.", "Angular = l = 2."], "hi": ["त्रिज्यीय = n−l−1।", "कोणीय = 2।"]}}, "chemistry-qualitative-analysis-advanced_Q062": {"correctOption": 3, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 8.43.", "hi": "pH = (pK_a1 + pK_a2)/2 = 8.43।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 8.43."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 8.43।"]}}, "chemistry-qualitative-analysis-advanced_Q063": {"correctOption": 0, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(7) = 2.88.", "hi": "ΔS/R = 2.88।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 2.88."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 2.88।"]}}, "chemistry-qualitative-analysis-advanced_Q064": {"correctOption": 0, "explanation": {"en": "log₁₀K = nE°/0.059 = 37.3.", "hi": "log₁₀K = 37.3।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 37.3."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 37.3।"]}}, "chemistry-qualitative-analysis-advanced_Q065": {"correctOption": 1, "explanation": {"en": "n = 3 ions ⇒ i = 1 + (3−1)×0.43 = 1.86.", "hi": "i = 1 + (3−1)×0.43 = 1.86।"}, "steps": {"en": ["AB₂ gives n = 3 ions.", "i = 1.86."], "hi": ["AB₂ से n = 3 आयन बनते हैं।", "i = 1.86।"]}}, "chemistry-qualitative-analysis-advanced_Q066": {"correctOption": 2, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 1.188 M.", "hi": "M_mix = 1.188 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 1.188 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 1.188 M।"]}}, "chemistry-qualitative-analysis-advanced_Q067": {"correctOption": 1, "explanation": {"en": "Radial = n−l−1 = 0; Angular = l = 4.", "hi": "त्रिज्यीय = 0, कोणीय = 4।"}, "steps": {"en": ["Radial = n−l−1.", "Angular = l = 4."], "hi": ["त्रिज्यीय = n−l−1।", "कोणीय = 4।"]}}, "chemistry-qualitative-analysis-advanced_Q068": {"correctOption": 3, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 6.38.", "hi": "pH = (pK_a1 + pK_a2)/2 = 6.38।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 6.38."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 6.38।"]}}, "chemistry-qualitative-analysis-advanced_Q069": {"correctOption": 2, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(5) = 13.11.", "hi": "ΔS/R = 13.11।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 13.11."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 13.11।"]}}, "chemistry-qualitative-analysis-advanced_Q070": {"correctOption": 0, "explanation": {"en": "log₁₀K = nE°/0.059 = 19.0.", "hi": "log₁₀K = 19.0।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 19.0."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 19.0।"]}}, "chemistry-qualitative-analysis-advanced_Q071": {"correctOption": 2, "explanation": {"en": "n = 4 ions ⇒ i = 1 + (4−1)×0.83 = 3.49.", "hi": "i = 1 + (4−1)×0.83 = 3.49।"}, "steps": {"en": ["AB₃ gives n = 4 ions.", "i = 3.49."], "hi": ["AB₃ से n = 4 आयन बनते हैं।", "i = 3.49।"]}}, "chemistry-qualitative-analysis-advanced_Q072": {"correctOption": 2, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 1.592 M.", "hi": "M_mix = 1.592 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 1.592 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 1.592 M।"]}}, "chemistry-qualitative-analysis-advanced_Q073": {"correctOption": 3, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 5.94.", "hi": "pH = (pK_a1 + pK_a2)/2 = 5.94।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 5.94."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 5.94।"]}}, "chemistry-qualitative-analysis-advanced_Q074": {"correctOption": 3, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(7) = 19.725.", "hi": "ΔS/R = 19.725।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 19.725."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 19.725।"]}}, "chemistry-qualitative-analysis-advanced_Q075": {"correctOption": 2, "explanation": {"en": "log₁₀K = nE°/0.059 = 37.6.", "hi": "log₁₀K = 37.6।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 37.6."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 37.6।"]}}, "chemistry-qualitative-analysis-advanced_Q076": {"correctOption": 2, "explanation": {"en": "n = 4 ions ⇒ i = 1 + (4−1)×0.63 = 2.89.", "hi": "i = 1 + (4−1)×0.63 = 2.89।"}, "steps": {"en": ["AB₃ gives n = 4 ions.", "i = 2.89."], "hi": ["AB₃ से n = 4 आयन बनते हैं।", "i = 2.89।"]}}, "chemistry-qualitative-analysis-advanced_Q077": {"correctOption": 1, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 1.132 M.", "hi": "M_mix = 1.132 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 1.132 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 1.132 M।"]}}, "chemistry-qualitative-analysis-advanced_Q078": {"correctOption": 1, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 7.95.", "hi": "pH = (pK_a1 + pK_a2)/2 = 7.95।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 7.95."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 7.95।"]}}, "chemistry-qualitative-analysis-advanced_Q079": {"correctOption": 2, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(4) = 12.986.", "hi": "ΔS/R = 12.986।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 12.986."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 12.986।"]}}, "chemistry-qualitative-analysis-advanced_Q080": {"correctOption": 1, "explanation": {"en": "log₁₀K = nE°/0.059 = 13.7.", "hi": "log₁₀K = 13.7।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 13.7."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 13.7।"]}}, "chemistry-qualitative-analysis-advanced_Q081": {"correctOption": 1, "explanation": {"en": "n = 3 ions ⇒ i = 1 + (3−1)×0.24 = 1.48.", "hi": "i = 1 + (3−1)×0.24 = 1.48।"}, "steps": {"en": ["AB₂ gives n = 3 ions.", "i = 1.48."], "hi": ["AB₂ से n = 3 आयन बनते हैं।", "i = 1.48।"]}}, "chemistry-qualitative-analysis-advanced_Q082": {"correctOption": 3, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 1.917 M.", "hi": "M_mix = 1.917 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 1.917 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 1.917 M।"]}}, "chemistry-qualitative-analysis-advanced_Q083": {"correctOption": 3, "explanation": {"en": "Radial = n−l−1 = 3; Angular = l = 3.", "hi": "त्रिज्यीय = 3, कोणीय = 3।"}, "steps": {"en": ["Radial = n−l−1.", "Angular = l = 3."], "hi": ["त्रिज्यीय = n−l−1।", "कोणीय = 3।"]}}, "chemistry-qualitative-analysis-advanced_Q084": {"correctOption": 2, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 7.33.", "hi": "pH = (pK_a1 + pK_a2)/2 = 7.33।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 7.33."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 7.33।"]}}, "chemistry-qualitative-analysis-advanced_Q085": {"correctOption": 0, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(8) = 6.387.", "hi": "ΔS/R = 6.387।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 6.387."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 6.387।"]}}, "chemistry-qualitative-analysis-advanced_Q086": {"correctOption": 1, "explanation": {"en": "log₁₀K = nE°/0.059 = 54.4.", "hi": "log₁₀K = 54.4।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 54.4."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 54.4।"]}}, "chemistry-qualitative-analysis-advanced_Q087": {"correctOption": 3, "explanation": {"en": "n = 2 ions ⇒ i = 1 + (2−1)×0.53 = 1.53.", "hi": "i = 1 + (2−1)×0.53 = 1.53।"}, "steps": {"en": ["AB gives n = 2 ions.", "i = 1.53."], "hi": ["AB से n = 2 आयन बनते हैं।", "i = 1.53।"]}}, "chemistry-qualitative-analysis-advanced_Q088": {"correctOption": 2, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 1.845 M.", "hi": "M_mix = 1.845 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 1.845 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 1.845 M।"]}}, "chemistry-qualitative-analysis-advanced_Q089": {"correctOption": 0, "explanation": {"en": "Radial = n−l−1 = 6; Angular = l = 0.", "hi": "त्रिज्यीय = 6, कोणीय = 0।"}, "steps": {"en": ["Radial = n−l−1.", "Angular = l = 0."], "hi": ["त्रिज्यीय = n−l−1।", "कोणीय = 0।"]}}, "chemistry-qualitative-analysis-advanced_Q090": {"correctOption": 3, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 8.46.", "hi": "pH = (pK_a1 + pK_a2)/2 = 8.46।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 8.46."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 8.46।"]}}, "chemistry-qualitative-analysis-advanced_Q091": {"correctOption": 3, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(8) = 19.963.", "hi": "ΔS/R = 19.963।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 19.963."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 19.963।"]}}, "chemistry-qualitative-analysis-advanced_Q092": {"correctOption": 3, "explanation": {"en": "log₁₀K = nE°/0.059 = 80.3.", "hi": "log₁₀K = 80.3।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 80.3."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 80.3।"]}}, "chemistry-qualitative-analysis-advanced_Q093": {"correctOption": 0, "explanation": {"en": "n = 4 ions ⇒ i = 1 + (4−1)×0.25 = 1.75.", "hi": "i = 1 + (4−1)×0.25 = 1.75।"}, "steps": {"en": ["AB₃ gives n = 4 ions.", "i = 1.75."], "hi": ["AB₃ से n = 4 आयन बनते हैं।", "i = 1.75।"]}}, "chemistry-qualitative-analysis-advanced_Q094": {"correctOption": 0, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 1.148 M.", "hi": "M_mix = 1.148 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 1.148 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 1.148 M।"]}}, "chemistry-qualitative-analysis-advanced_Q095": {"correctOption": 3, "explanation": {"en": "Radial = n−l−1 = 0; Angular = l = 5.", "hi": "त्रिज्यीय = 0, कोणीय = 5।"}, "steps": {"en": ["Radial = n−l−1.", "Angular = l = 5."], "hi": ["त्रिज्यीय = n−l−1।", "कोणीय = 5।"]}}, "chemistry-qualitative-analysis-advanced_Q096": {"correctOption": 2, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 8.61.", "hi": "pH = (pK_a1 + pK_a2)/2 = 8.61।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 8.61."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 8.61।"]}}, "chemistry-qualitative-analysis-advanced_Q097": {"correctOption": 1, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(3) = 5.209.", "hi": "ΔS/R = 5.209।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 5.209."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 5.209।"]}}, "chemistry-qualitative-analysis-advanced_Q098": {"correctOption": 1, "explanation": {"en": "log₁₀K = nE°/0.059 = 32.0.", "hi": "log₁₀K = 32.0।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 32.0."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 32.0।"]}}, "chemistry-qualitative-analysis-advanced_Q099": {"correctOption": 2, "explanation": {"en": "n = 2 ions ⇒ i = 1 + (2−1)×0.57 = 1.57.", "hi": "i = 1 + (2−1)×0.57 = 1.57।"}, "steps": {"en": ["AB gives n = 2 ions.", "i = 1.57."], "hi": ["AB से n = 2 आयन बनते हैं।", "i = 1.57।"]}}, "chemistry-qualitative-analysis-advanced_Q100": {"correctOption": 2, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 1.422 M.", "hi": "M_mix = 1.422 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 1.422 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 1.422 M।"]}}, "chemistry-qualitative-analysis-advanced_Q101": {"correctOption": 2, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 6.19.", "hi": "pH = (pK_a1 + pK_a2)/2 = 6.19।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 6.19."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 6.19।"]}}, "chemistry-qualitative-analysis-advanced_Q102": {"correctOption": 2, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(3) = 11.112.", "hi": "ΔS/R = 11.112।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 11.112."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 11.112।"]}}, "chemistry-qualitative-analysis-advanced_Q103": {"correctOption": 1, "explanation": {"en": "log₁₀K = nE°/0.059 = 38.6.", "hi": "log₁₀K = 38.6।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 38.6."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 38.6।"]}}, "chemistry-qualitative-analysis-advanced_Q104": {"correctOption": 3, "explanation": {"en": "n = 2 ions ⇒ i = 1 + (2−1)×0.21 = 1.21.", "hi": "i = 1 + (2−1)×0.21 = 1.21।"}, "steps": {"en": ["AB gives n = 2 ions.", "i = 1.21."], "hi": ["AB से n = 2 आयन बनते हैं।", "i = 1.21।"]}}, "chemistry-qualitative-analysis-advanced_Q105": {"correctOption": 0, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 1.004 M.", "hi": "M_mix = 1.004 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 1.004 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 1.004 M।"]}}, "chemistry-qualitative-analysis-advanced_Q106": {"correctOption": 2, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 7.1.", "hi": "pH = (pK_a1 + pK_a2)/2 = 7.1।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 7.1."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 7.1।"]}}, "chemistry-qualitative-analysis-advanced_Q107": {"correctOption": 1, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(5) = 8.221.", "hi": "ΔS/R = 8.221।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 8.221."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 8.221।"]}}, "chemistry-qualitative-analysis-advanced_Q108": {"correctOption": 1, "explanation": {"en": "log₁₀K = nE°/0.059 = 20.0.", "hi": "log₁₀K = 20.0।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 20.0."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 20.0।"]}}, "chemistry-qualitative-analysis-advanced_Q109": {"correctOption": 1, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 1.884 M.", "hi": "M_mix = 1.884 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 1.884 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 1.884 M।"]}}, "chemistry-qualitative-analysis-advanced_Q110": {"correctOption": 3, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 8.35.", "hi": "pH = (pK_a1 + pK_a2)/2 = 8.35।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 8.35."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 8.35।"]}}, "chemistry-qualitative-analysis-advanced_Q111": {"correctOption": 1, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(5) = 7.76.", "hi": "ΔS/R = 7.76।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 7.76."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 7.76।"]}}, "chemistry-qualitative-analysis-advanced_Q112": {"correctOption": 0, "explanation": {"en": "log₁₀K = nE°/0.059 = 48.5.", "hi": "log₁₀K = 48.5।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 48.5."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 48.5।"]}}, "chemistry-qualitative-analysis-advanced_Q113": {"correctOption": 3, "explanation": {"en": "n = 4 ions ⇒ i = 1 + (4−1)×0.53 = 2.59.", "hi": "i = 1 + (4−1)×0.53 = 2.59।"}, "steps": {"en": ["AB₃ gives n = 4 ions.", "i = 2.59."], "hi": ["AB₃ से n = 4 आयन बनते हैं।", "i = 2.59।"]}}, "chemistry-qualitative-analysis-advanced_Q114": {"correctOption": 3, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 2.252 M.", "hi": "M_mix = 2.252 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 2.252 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 2.252 M।"]}}, "chemistry-qualitative-analysis-advanced_Q115": {"correctOption": 3, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 6.58.", "hi": "pH = (pK_a1 + pK_a2)/2 = 6.58।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 6.58."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 6.58।"]}}, "chemistry-qualitative-analysis-advanced_Q116": {"correctOption": 2, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(6) = 10.447.", "hi": "ΔS/R = 10.447।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 10.447."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 10.447।"]}}, "chemistry-qualitative-analysis-advanced_Q117": {"correctOption": 0, "explanation": {"en": "log₁₀K = nE°/0.059 = 93.1.", "hi": "log₁₀K = 93.1।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 93.1."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 93.1।"]}}, "chemistry-qualitative-analysis-advanced_Q118": {"correctOption": 3, "explanation": {"en": "n = 2 ions ⇒ i = 1 + (2−1)×0.63 = 1.63.", "hi": "i = 1 + (2−1)×0.63 = 1.63।"}, "steps": {"en": ["AB gives n = 2 ions.", "i = 1.63."], "hi": ["AB से n = 2 आयन बनते हैं।", "i = 1.63।"]}}, "chemistry-qualitative-analysis-advanced_Q119": {"correctOption": 1, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 1.26 M.", "hi": "M_mix = 1.26 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 1.26 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 1.26 M।"]}}, "chemistry-qualitative-analysis-advanced_Q120": {"correctOption": 1, "explanation": {"en": "Radial = n−l−1 = 5; Angular = l = 1.", "hi": "त्रिज्यीय = 5, कोणीय = 1।"}, "steps": {"en": ["Radial = n−l−1.", "Angular = l = 1."], "hi": ["त्रिज्यीय = n−l−1।", "कोणीय = 1।"]}}, "chemistry-qualitative-analysis-advanced_Q121": {"correctOption": 1, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 7.03.", "hi": "pH = (pK_a1 + pK_a2)/2 = 7.03।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 7.03."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 7.03।"]}}, "chemistry-qualitative-analysis-advanced_Q122": {"correctOption": 1, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(2) = 6.174.", "hi": "ΔS/R = 6.174।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 6.174."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 6.174।"]}}, "chemistry-qualitative-analysis-advanced_Q123": {"correctOption": 2, "explanation": {"en": "log₁₀K = nE°/0.059 = 63.1.", "hi": "log₁₀K = 63.1।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 63.1."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 63.1।"]}}, "chemistry-qualitative-analysis-advanced_Q124": {"correctOption": 0, "explanation": {"en": "n = 2 ions ⇒ i = 1 + (2−1)×0.3 = 1.3.", "hi": "i = 1 + (2−1)×0.3 = 1.3।"}, "steps": {"en": ["AB gives n = 2 ions.", "i = 1.3."], "hi": ["AB से n = 2 आयन बनते हैं।", "i = 1.3।"]}}, "chemistry-qualitative-analysis-advanced_Q125": {"correctOption": 1, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 0.669 M.", "hi": "M_mix = 0.669 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 0.669 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 0.669 M।"]}}, "chemistry-qualitative-analysis-advanced_Q126": {"correctOption": 2, "explanation": {"en": "Radial = n−l−1 = 3; Angular = l = 0.", "hi": "त्रिज्यीय = 3, कोणीय = 0।"}, "steps": {"en": ["Radial = n−l−1.", "Angular = l = 0."], "hi": ["त्रिज्यीय = n−l−1।", "कोणीय = 0।"]}}, "chemistry-qualitative-analysis-advanced_Q127": {"correctOption": 2, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 8.71.", "hi": "pH = (pK_a1 + pK_a2)/2 = 8.71।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 8.71."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 8.71।"]}}, "chemistry-qualitative-analysis-advanced_Q128": {"correctOption": 0, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(3) = 5.013.", "hi": "ΔS/R = 5.013।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 5.013."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 5.013।"]}}, "chemistry-qualitative-analysis-advanced_Q129": {"correctOption": 2, "explanation": {"en": "log₁₀K = nE°/0.059 = 62.0.", "hi": "log₁₀K = 62.0।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 62.0."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 62.0।"]}}, "chemistry-qualitative-analysis-advanced_Q130": {"correctOption": 0, "explanation": {"en": "n = 3 ions ⇒ i = 1 + (3−1)×0.4 = 1.8.", "hi": "i = 1 + (3−1)×0.4 = 1.8।"}, "steps": {"en": ["AB₂ gives n = 3 ions.", "i = 1.8."], "hi": ["AB₂ से n = 3 आयन बनते हैं।", "i = 1.8।"]}}, "chemistry-qualitative-analysis-advanced_Q131": {"correctOption": 3, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 1.138 M.", "hi": "M_mix = 1.138 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 1.138 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 1.138 M।"]}}, "chemistry-qualitative-analysis-advanced_Q132": {"correctOption": 3, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 7.64.", "hi": "pH = (pK_a1 + pK_a2)/2 = 7.64।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 7.64."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 7.64।"]}}, "chemistry-qualitative-analysis-advanced_Q133": {"correctOption": 0, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(8) = 14.106.", "hi": "ΔS/R = 14.106।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 14.106."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 14.106।"]}}, "chemistry-qualitative-analysis-advanced_Q134": {"correctOption": 3, "explanation": {"en": "log₁₀K = nE°/0.059 = 48.1.", "hi": "log₁₀K = 48.1।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 48.1."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 48.1।"]}}, "chemistry-qualitative-analysis-advanced_Q135": {"correctOption": 3, "explanation": {"en": "n = 2 ions ⇒ i = 1 + (2−1)×0.81 = 1.81.", "hi": "i = 1 + (2−1)×0.81 = 1.81।"}, "steps": {"en": ["AB gives n = 2 ions.", "i = 1.81."], "hi": ["AB से n = 2 आयन बनते हैं।", "i = 1.81।"]}}, "chemistry-qualitative-analysis-advanced_Q136": {"correctOption": 0, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 2.365 M.", "hi": "M_mix = 2.365 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 2.365 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 2.365 M।"]}}, "chemistry-qualitative-analysis-advanced_Q137": {"correctOption": 3, "explanation": {"en": "Radial = n−l−1 = 5; Angular = l = 0.", "hi": "त्रिज्यीय = 5, कोणीय = 0।"}, "steps": {"en": ["Radial = n−l−1.", "Angular = l = 0."], "hi": ["त्रिज्यीय = n−l−1।", "कोणीय = 0।"]}}, "chemistry-qualitative-analysis-advanced_Q138": {"correctOption": 3, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 8.51.", "hi": "pH = (pK_a1 + pK_a2)/2 = 8.51।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 8.51."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 8.51।"]}}, "chemistry-qualitative-analysis-advanced_Q139": {"correctOption": 1, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(2) = 12.86.", "hi": "ΔS/R = 12.86।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 12.86."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 12.86।"]}}, "chemistry-qualitative-analysis-advanced_Q140": {"correctOption": 2, "explanation": {"en": "log₁₀K = nE°/0.059 = 59.0.", "hi": "log₁₀K = 59.0।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 59.0."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 59.0।"]}}, "chemistry-qualitative-analysis-advanced_Q141": {"correctOption": 2, "explanation": {"en": "n = 3 ions ⇒ i = 1 + (3−1)×0.63 = 2.26.", "hi": "i = 1 + (3−1)×0.63 = 2.26।"}, "steps": {"en": ["AB₂ gives n = 3 ions.", "i = 2.26."], "hi": ["AB₂ से n = 3 आयन बनते हैं।", "i = 2.26।"]}}, "chemistry-qualitative-analysis-advanced_Q142": {"correctOption": 0, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 0.753 M.", "hi": "M_mix = 0.753 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 0.753 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 0.753 M।"]}}, "chemistry-qualitative-analysis-advanced_Q143": {"correctOption": 2, "explanation": {"en": "Radial = n−l−1 = 2; Angular = l = 1.", "hi": "त्रिज्यीय = 2, कोणीय = 1।"}, "steps": {"en": ["Radial = n−l−1.", "Angular = l = 1."], "hi": ["त्रिज्यीय = n−l−1।", "कोणीय = 1।"]}}, "chemistry-qualitative-analysis-advanced_Q144": {"correctOption": 1, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 7.26.", "hi": "pH = (pK_a1 + pK_a2)/2 = 7.26।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 7.26."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 7.26।"]}}, "chemistry-qualitative-analysis-advanced_Q145": {"correctOption": 1, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(7) = 13.681.", "hi": "ΔS/R = 13.681।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 13.681."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 13.681।"]}}, "chemistry-qualitative-analysis-advanced_Q146": {"correctOption": 2, "explanation": {"en": "log₁₀K = nE°/0.059 = 91.0.", "hi": "log₁₀K = 91.0।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 91.0."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 91.0।"]}}, "chemistry-qualitative-analysis-advanced_Q147": {"correctOption": 2, "explanation": {"en": "n = 3 ions ⇒ i = 1 + (3−1)×0.87 = 2.74.", "hi": "i = 1 + (3−1)×0.87 = 2.74।"}, "steps": {"en": ["AB₂ gives n = 3 ions.", "i = 2.74."], "hi": ["AB₂ से n = 3 आयन बनते हैं।", "i = 2.74।"]}}, "chemistry-qualitative-analysis-advanced_Q148": {"correctOption": 2, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 0.921 M.", "hi": "M_mix = 0.921 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 0.921 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 0.921 M।"]}}, "chemistry-qualitative-analysis-advanced_Q149": {"correctOption": 2, "explanation": {"en": "Radial = n−l−1 = 0; Angular = l = 7.", "hi": "त्रिज्यीय = 0, कोणीय = 7।"}, "steps": {"en": ["Radial = n−l−1.", "Angular = l = 7."], "hi": ["त्रिज्यीय = n−l−1।", "कोणीय = 7।"]}}, "chemistry-qualitative-analysis-advanced_Q150": {"correctOption": 3, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 6.7.", "hi": "pH = (pK_a1 + pK_a2)/2 = 6.7।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 6.7."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 6.7।"]}}, "chemistry-qualitative-analysis-advanced_Q151": {"correctOption": 1, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(6) = 8.628.", "hi": "ΔS/R = 8.628।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 8.628."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 8.628।"]}}, "chemistry-qualitative-analysis-advanced_Q152": {"correctOption": 0, "explanation": {"en": "log₁₀K = nE°/0.059 = 11.0.", "hi": "log₁₀K = 11.0।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 11.0."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 11.0।"]}}, "chemistry-qualitative-analysis-advanced_Q153": {"correctOption": 0, "explanation": {"en": "n = 3 ions ⇒ i = 1 + (3−1)×0.2 = 1.4.", "hi": "i = 1 + (3−1)×0.2 = 1.4।"}, "steps": {"en": ["AB₂ gives n = 3 ions.", "i = 1.4."], "hi": ["AB₂ से n = 3 आयन बनते हैं।", "i = 1.4।"]}}, "chemistry-qualitative-analysis-advanced_Q154": {"correctOption": 1, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 2.259 M.", "hi": "M_mix = 2.259 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 2.259 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 2.259 M।"]}}, "chemistry-qualitative-analysis-advanced_Q155": {"correctOption": 2, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 7.59.", "hi": "pH = (pK_a1 + pK_a2)/2 = 7.59।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 7.59."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 7.59।"]}}, "chemistry-qualitative-analysis-advanced_Q156": {"correctOption": 3, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(2) = 6.053.", "hi": "ΔS/R = 6.053।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 6.053."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 6.053।"]}}, "chemistry-qualitative-analysis-advanced_Q157": {"correctOption": 3, "explanation": {"en": "log₁₀K = nE°/0.059 = 61.5.", "hi": "log₁₀K = 61.5।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 61.5."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 61.5।"]}}, "chemistry-qualitative-analysis-advanced_Q158": {"correctOption": 3, "explanation": {"en": "n = 4 ions ⇒ i = 1 + (4−1)×0.27 = 1.81.", "hi": "i = 1 + (4−1)×0.27 = 1.81।"}, "steps": {"en": ["AB₃ gives n = 4 ions.", "i = 1.81."], "hi": ["AB₃ से n = 4 आयन बनते हैं।", "i = 1.81।"]}}, "chemistry-qualitative-analysis-advanced_Q159": {"correctOption": 2, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 1.232 M.", "hi": "M_mix = 1.232 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 1.232 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 1.232 M।"]}}, "chemistry-qualitative-analysis-advanced_Q160": {"correctOption": 2, "explanation": {"en": "Radial = n−l−1 = 1; Angular = l = 0.", "hi": "त्रिज्यीय = 1, कोणीय = 0।"}, "steps": {"en": ["Radial = n−l−1.", "Angular = l = 0."], "hi": ["त्रिज्यीय = n−l−1।", "कोणीय = 0।"]}}, "chemistry-qualitative-analysis-advanced_Q161": {"correctOption": 1, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 8.92.", "hi": "pH = (pK_a1 + pK_a2)/2 = 8.92।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 8.92."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 8.92।"]}}, "chemistry-qualitative-analysis-advanced_Q162": {"correctOption": 2, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(6) = 6.833.", "hi": "ΔS/R = 6.833।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 6.833."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 6.833।"]}}, "chemistry-qualitative-analysis-advanced_Q163": {"correctOption": 3, "explanation": {"en": "log₁₀K = nE°/0.059 = 16.9.", "hi": "log₁₀K = 16.9।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 16.9."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 16.9।"]}}, "chemistry-qualitative-analysis-advanced_Q164": {"correctOption": 1, "explanation": {"en": "n = 2 ions ⇒ i = 1 + (2−1)×0.49 = 1.49.", "hi": "i = 1 + (2−1)×0.49 = 1.49।"}, "steps": {"en": ["AB gives n = 2 ions.", "i = 1.49."], "hi": ["AB से n = 2 आयन बनते हैं।", "i = 1.49।"]}}, "chemistry-qualitative-analysis-advanced_Q165": {"correctOption": 0, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 1.808 M.", "hi": "M_mix = 1.808 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 1.808 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 1.808 M।"]}}, "chemistry-qualitative-analysis-advanced_Q166": {"correctOption": 2, "explanation": {"en": "Radial = n−l−1 = 4; Angular = l = 0.", "hi": "त्रिज्यीय = 4, कोणीय = 0।"}, "steps": {"en": ["Radial = n−l−1.", "Angular = l = 0."], "hi": ["त्रिज्यीय = n−l−1।", "कोणीय = 0।"]}}, "chemistry-qualitative-analysis-advanced_Q167": {"correctOption": 2, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 7.42.", "hi": "pH = (pK_a1 + pK_a2)/2 = 7.42।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 7.42."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 7.42।"]}}, "chemistry-qualitative-analysis-advanced_Q168": {"correctOption": 2, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(8) = 16.238.", "hi": "ΔS/R = 16.238।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 16.238."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 16.238।"]}}, "chemistry-qualitative-analysis-advanced_Q169": {"correctOption": 1, "explanation": {"en": "log₁₀K = nE°/0.059 = 26.8.", "hi": "log₁₀K = 26.8।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 26.8."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 26.8।"]}}, "chemistry-qualitative-analysis-advanced_Q170": {"correctOption": 0, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 1.633 M.", "hi": "M_mix = 1.633 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 1.633 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 1.633 M।"]}}, "chemistry-qualitative-analysis-advanced_Q171": {"correctOption": 2, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 8.52.", "hi": "pH = (pK_a1 + pK_a2)/2 = 8.52।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 8.52."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 8.52।"]}}, "chemistry-qualitative-analysis-advanced_Q172": {"correctOption": 1, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(7) = 6.454.", "hi": "ΔS/R = 6.454।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 6.454."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 6.454।"]}}, "chemistry-qualitative-analysis-advanced_Q173": {"correctOption": 1, "explanation": {"en": "log₁₀K = nE°/0.059 = 50.5.", "hi": "log₁₀K = 50.5।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 50.5."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 50.5।"]}}, "chemistry-qualitative-analysis-advanced_Q174": {"correctOption": 2, "explanation": {"en": "n = 4 ions ⇒ i = 1 + (4−1)×0.68 = 3.04.", "hi": "i = 1 + (4−1)×0.68 = 3.04।"}, "steps": {"en": ["AB₃ gives n = 4 ions.", "i = 3.04."], "hi": ["AB₃ से n = 4 आयन बनते हैं।", "i = 3.04।"]}}, "chemistry-qualitative-analysis-advanced_Q175": {"correctOption": 1, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 0.447 M.", "hi": "M_mix = 0.447 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 0.447 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 0.447 M।"]}}, "chemistry-qualitative-analysis-advanced_Q176": {"correctOption": 1, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 6.98.", "hi": "pH = (pK_a1 + pK_a2)/2 = 6.98।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 6.98."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 6.98।"]}}, "chemistry-qualitative-analysis-advanced_Q177": {"correctOption": 0, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(4) = 3.085.", "hi": "ΔS/R = 3.085।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 3.085."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 3.085।"]}}, "chemistry-qualitative-analysis-advanced_Q178": {"correctOption": 2, "explanation": {"en": "log₁₀K = nE°/0.059 = 18.8.", "hi": "log₁₀K = 18.8।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 18.8."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 18.8।"]}}, "chemistry-qualitative-analysis-advanced_Q179": {"correctOption": 1, "explanation": {"en": "n = 2 ions ⇒ i = 1 + (2−1)×0.91 = 1.91.", "hi": "i = 1 + (2−1)×0.91 = 1.91।"}, "steps": {"en": ["AB gives n = 2 ions.", "i = 1.91."], "hi": ["AB से n = 2 आयन बनते हैं।", "i = 1.91।"]}}, "chemistry-qualitative-analysis-advanced_Q180": {"correctOption": 3, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 1.55 M.", "hi": "M_mix = 1.55 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 1.55 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 1.55 M।"]}}, "chemistry-qualitative-analysis-advanced_Q181": {"correctOption": 2, "explanation": {"en": "Radial = n−l−1 = 2; Angular = l = 0.", "hi": "त्रिज्यीय = 2, कोणीय = 0।"}, "steps": {"en": ["Radial = n−l−1.", "Angular = l = 0."], "hi": ["त्रिज्यीय = n−l−1।", "कोणीय = 0।"]}}, "chemistry-qualitative-analysis-advanced_Q182": {"correctOption": 0, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 7.93.", "hi": "pH = (pK_a1 + pK_a2)/2 = 7.93।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 7.93."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 7.93।"]}}, "chemistry-qualitative-analysis-advanced_Q183": {"correctOption": 2, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(6) = 13.878.", "hi": "ΔS/R = 13.878।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 13.878."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 13.878।"]}}, "chemistry-qualitative-analysis-advanced_Q184": {"correctOption": 2, "explanation": {"en": "log₁₀K = nE°/0.059 = 51.9.", "hi": "log₁₀K = 51.9।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 51.9."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 51.9।"]}}, "chemistry-qualitative-analysis-advanced_Q185": {"correctOption": 3, "explanation": {"en": "n = 4 ions ⇒ i = 1 + (4−1)×0.92 = 3.76.", "hi": "i = 1 + (4−1)×0.92 = 3.76।"}, "steps": {"en": ["AB₃ gives n = 4 ions.", "i = 3.76."], "hi": ["AB₃ से n = 4 आयन बनते हैं।", "i = 3.76।"]}}, "chemistry-qualitative-analysis-advanced_Q186": {"correctOption": 2, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 1.512 M.", "hi": "M_mix = 1.512 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 1.512 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 1.512 M।"]}}, "chemistry-qualitative-analysis-advanced_Q187": {"correctOption": 2, "explanation": {"en": "Radial = n−l−1 = 3; Angular = l = 4.", "hi": "त्रिज्यीय = 3, कोणीय = 4।"}, "steps": {"en": ["Radial = n−l−1.", "Angular = l = 4."], "hi": ["त्रिज्यीय = n−l−1।", "कोणीय = 4।"]}}, "chemistry-qualitative-analysis-advanced_Q188": {"correctOption": 3, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 6.77.", "hi": "pH = (pK_a1 + pK_a2)/2 = 6.77।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 6.77."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 6.77।"]}}, "chemistry-qualitative-analysis-advanced_Q189": {"correctOption": 1, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(2) = 3.791.", "hi": "ΔS/R = 3.791।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 3.791."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 3.791।"]}}, "chemistry-qualitative-analysis-advanced_Q190": {"correctOption": 3, "explanation": {"en": "log₁₀K = nE°/0.059 = 13.9.", "hi": "log₁₀K = 13.9।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 13.9."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 13.9।"]}}, "chemistry-qualitative-analysis-advanced_Q191": {"correctOption": 0, "explanation": {"en": "n = 4 ions ⇒ i = 1 + (4−1)×0.71 = 3.13.", "hi": "i = 1 + (4−1)×0.71 = 3.13।"}, "steps": {"en": ["AB₃ gives n = 4 ions.", "i = 3.13."], "hi": ["AB₃ से n = 4 आयन बनते हैं।", "i = 3.13।"]}}, "chemistry-qualitative-analysis-advanced_Q192": {"correctOption": 3, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 2.361 M.", "hi": "M_mix = 2.361 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 2.361 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 2.361 M।"]}}, "chemistry-qualitative-analysis-advanced_Q193": {"correctOption": 0, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 7.0.", "hi": "pH = (pK_a1 + pK_a2)/2 = 7.0।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 7.0."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 7.0।"]}}, "chemistry-qualitative-analysis-advanced_Q194": {"correctOption": 0, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(4) = 10.595.", "hi": "ΔS/R = 10.595।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 10.595."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 10.595।"]}}, "chemistry-qualitative-analysis-advanced_Q195": {"correctOption": 1, "explanation": {"en": "log₁₀K = nE°/0.059 = 35.9.", "hi": "log₁₀K = 35.9।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 35.9."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 35.9।"]}}, "chemistry-qualitative-analysis-advanced_Q196": {"correctOption": 0, "explanation": {"en": "n = 4 ions ⇒ i = 1 + (4−1)×0.17 = 1.51.", "hi": "i = 1 + (4−1)×0.17 = 1.51।"}, "steps": {"en": ["AB₃ gives n = 4 ions.", "i = 1.51."], "hi": ["AB₃ से n = 4 आयन बनते हैं।", "i = 1.51।"]}}, "chemistry-qualitative-analysis-advanced_Q197": {"correctOption": 3, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 1.184 M.", "hi": "M_mix = 1.184 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 1.184 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 1.184 M।"]}}, "chemistry-qualitative-analysis-advanced_Q198": {"correctOption": 2, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 6.78.", "hi": "pH = (pK_a1 + pK_a2)/2 = 6.78।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 6.78."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 6.78।"]}}, "chemistry-qualitative-analysis-advanced_Q199": {"correctOption": 1, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(2) = 10.246.", "hi": "ΔS/R = 10.246।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 10.246."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 10.246।"]}}, "chemistry-qualitative-analysis-advanced_Q200": {"correctOption": 2, "explanation": {"en": "log₁₀K = nE°/0.059 = 73.2.", "hi": "log₁₀K = 73.2।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 73.2."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 73.2।"]}}, "chemistry-qualitative-analysis-advanced_Q201": {"correctOption": 3, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 2.353 M.", "hi": "M_mix = 2.353 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 2.353 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 2.353 M।"]}}, "chemistry-qualitative-analysis-advanced_Q202": {"correctOption": 1, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 7.26.", "hi": "pH = (pK_a1 + pK_a2)/2 = 7.26।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 7.26."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 7.26।"]}}, "chemistry-qualitative-analysis-advanced_Q203": {"correctOption": 2, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(5) = 13.626.", "hi": "ΔS/R = 13.626।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 13.626."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 13.626।"]}}, "chemistry-qualitative-analysis-advanced_Q204": {"correctOption": 1, "explanation": {"en": "log₁₀K = nE°/0.059 = 80.8.", "hi": "log₁₀K = 80.8।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 80.8."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 80.8।"]}}, "chemistry-qualitative-analysis-advanced_Q205": {"correctOption": 2, "explanation": {"en": "n = 3 ions ⇒ i = 1 + (3−1)×0.51 = 2.02.", "hi": "i = 1 + (3−1)×0.51 = 2.02।"}, "steps": {"en": ["AB₂ gives n = 3 ions.", "i = 2.02."], "hi": ["AB₂ से n = 3 आयन बनते हैं।", "i = 2.02।"]}}, "chemistry-qualitative-analysis-advanced_Q206": {"correctOption": 2, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 0.676 M.", "hi": "M_mix = 0.676 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 0.676 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 0.676 M।"]}}, "chemistry-qualitative-analysis-advanced_Q207": {"correctOption": 2, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 8.16.", "hi": "pH = (pK_a1 + pK_a2)/2 = 8.16।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 8.16."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 8.16।"]}}, "chemistry-qualitative-analysis-advanced_Q208": {"correctOption": 2, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(2) = 2.555.", "hi": "ΔS/R = 2.555।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 2.555."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 2.555।"]}}, "chemistry-qualitative-analysis-advanced_Q209": {"correctOption": 0, "explanation": {"en": "log₁₀K = nE°/0.059 = 77.3.", "hi": "log₁₀K = 77.3।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 77.3."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 77.3।"]}}, "chemistry-qualitative-analysis-advanced_Q210": {"correctOption": 0, "explanation": {"en": "n = 2 ions ⇒ i = 1 + (2−1)×0.43 = 1.43.", "hi": "i = 1 + (2−1)×0.43 = 1.43।"}, "steps": {"en": ["AB gives n = 2 ions.", "i = 1.43."], "hi": ["AB से n = 2 आयन बनते हैं।", "i = 1.43।"]}}, "chemistry-qualitative-analysis-advanced_Q211": {"correctOption": 0, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 1.669 M.", "hi": "M_mix = 1.669 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 1.669 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 1.669 M।"]}}, "chemistry-qualitative-analysis-advanced_Q212": {"correctOption": 3, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 7.25.", "hi": "pH = (pK_a1 + pK_a2)/2 = 7.25।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 7.25."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 7.25।"]}}, "chemistry-qualitative-analysis-advanced_Q213": {"correctOption": 2, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(3) = 11.777.", "hi": "ΔS/R = 11.777।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 11.777."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 11.777।"]}}, "chemistry-qualitative-analysis-advanced_Q214": {"correctOption": 2, "explanation": {"en": "log₁₀K = nE°/0.059 = 33.6.", "hi": "log₁₀K = 33.6।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 33.6."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 33.6।"]}}, "chemistry-qualitative-analysis-advanced_Q215": {"correctOption": 0, "explanation": {"en": "n = 2 ions ⇒ i = 1 + (2−1)×0.51 = 1.51.", "hi": "i = 1 + (2−1)×0.51 = 1.51।"}, "steps": {"en": ["AB gives n = 2 ions.", "i = 1.51."], "hi": ["AB से n = 2 आयन बनते हैं।", "i = 1.51।"]}}, "chemistry-qualitative-analysis-advanced_Q216": {"correctOption": 1, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 0.63 M.", "hi": "M_mix = 0.63 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 0.63 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 0.63 M।"]}}, "chemistry-qualitative-analysis-advanced_Q217": {"correctOption": 3, "explanation": {"en": "Radial = n−l−1 = 0; Angular = l = 3.", "hi": "त्रिज्यीय = 0, कोणीय = 3।"}, "steps": {"en": ["Radial = n−l−1.", "Angular = l = 3."], "hi": ["त्रिज्यीय = n−l−1।", "कोणीय = 3।"]}}, "chemistry-qualitative-analysis-advanced_Q218": {"correctOption": 2, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 6.26.", "hi": "pH = (pK_a1 + pK_a2)/2 = 6.26।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 6.26."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 6.26।"]}}, "chemistry-qualitative-analysis-advanced_Q219": {"correctOption": 3, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(4) = 10.922.", "hi": "ΔS/R = 10.922।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 10.922."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 10.922।"]}}, "chemistry-qualitative-analysis-advanced_Q220": {"correctOption": 2, "explanation": {"en": "log₁₀K = nE°/0.059 = 20.0.", "hi": "log₁₀K = 20.0।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 20.0."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 20.0।"]}}, "chemistry-qualitative-analysis-advanced_Q221": {"correctOption": 2, "explanation": {"en": "n = 3 ions ⇒ i = 1 + (3−1)×0.72 = 2.44.", "hi": "i = 1 + (3−1)×0.72 = 2.44।"}, "steps": {"en": ["AB₂ gives n = 3 ions.", "i = 2.44."], "hi": ["AB₂ से n = 3 आयन बनते हैं।", "i = 2.44।"]}}, "chemistry-qualitative-analysis-advanced_Q222": {"correctOption": 2, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 1.215 M.", "hi": "M_mix = 1.215 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 1.215 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 1.215 M।"]}}, "chemistry-qualitative-analysis-advanced_Q223": {"correctOption": 1, "explanation": {"en": "Radial = n−l−1 = 2; Angular = l = 4.", "hi": "त्रिज्यीय = 2, कोणीय = 4।"}, "steps": {"en": ["Radial = n−l−1.", "Angular = l = 4."], "hi": ["त्रिज्यीय = n−l−1।", "कोणीय = 4।"]}}, "chemistry-qualitative-analysis-advanced_Q224": {"correctOption": 0, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 7.12.", "hi": "pH = (pK_a1 + pK_a2)/2 = 7.12।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 7.12."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 7.12।"]}}, "chemistry-qualitative-analysis-advanced_Q225": {"correctOption": 2, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(6) = 3.134.", "hi": "ΔS/R = 3.134।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 3.134."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 3.134।"]}}, "chemistry-qualitative-analysis-advanced_Q226": {"correctOption": 1, "explanation": {"en": "log₁₀K = nE°/0.059 = 51.4.", "hi": "log₁₀K = 51.4।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 51.4."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 51.4।"]}}, "chemistry-qualitative-analysis-advanced_Q227": {"correctOption": 1, "explanation": {"en": "n = 4 ions ⇒ i = 1 + (4−1)×0.72 = 3.16.", "hi": "i = 1 + (4−1)×0.72 = 3.16।"}, "steps": {"en": ["AB₃ gives n = 4 ions.", "i = 3.16."], "hi": ["AB₃ से n = 4 आयन बनते हैं।", "i = 3.16।"]}}, "chemistry-qualitative-analysis-advanced_Q228": {"correctOption": 2, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 0.3 M.", "hi": "M_mix = 0.3 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 0.3 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 0.3 M।"]}}, "chemistry-qualitative-analysis-advanced_Q229": {"correctOption": 1, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 7.55.", "hi": "pH = (pK_a1 + pK_a2)/2 = 7.55।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 7.55."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 7.55।"]}}, "chemistry-qualitative-analysis-advanced_Q230": {"correctOption": 1, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(6) = 10.728.", "hi": "ΔS/R = 10.728।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 10.728."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 10.728।"]}}, "chemistry-qualitative-analysis-advanced_Q231": {"correctOption": 2, "explanation": {"en": "log₁₀K = nE°/0.059 = 27.8.", "hi": "log₁₀K = 27.8।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 27.8."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 27.8।"]}}, "chemistry-qualitative-analysis-advanced_Q232": {"correctOption": 0, "explanation": {"en": "n = 3 ions ⇒ i = 1 + (3−1)×0.33 = 1.66.", "hi": "i = 1 + (3−1)×0.33 = 1.66।"}, "steps": {"en": ["AB₂ gives n = 3 ions.", "i = 1.66."], "hi": ["AB₂ से n = 3 आयन बनते हैं।", "i = 1.66।"]}}, "chemistry-qualitative-analysis-advanced_Q233": {"correctOption": 3, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 1.764 M.", "hi": "M_mix = 1.764 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 1.764 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 1.764 M।"]}}, "chemistry-qualitative-analysis-advanced_Q234": {"correctOption": 0, "explanation": {"en": "Radial = n−l−1 = 0; Angular = l = 2.", "hi": "त्रिज्यीय = 0, कोणीय = 2।"}, "steps": {"en": ["Radial = n−l−1.", "Angular = l = 2."], "hi": ["त्रिज्यीय = n−l−1।", "कोणीय = 2।"]}}, "chemistry-qualitative-analysis-advanced_Q235": {"correctOption": 3, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 6.96.", "hi": "pH = (pK_a1 + pK_a2)/2 = 6.96।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 6.96."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 6.96।"]}}, "chemistry-qualitative-analysis-advanced_Q236": {"correctOption": 3, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(5) = 11.6.", "hi": "ΔS/R = 11.6।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 11.6."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 11.6।"]}}, "chemistry-qualitative-analysis-advanced_Q237": {"correctOption": 2, "explanation": {"en": "log₁₀K = nE°/0.059 = 40.2.", "hi": "log₁₀K = 40.2।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 40.2."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 40.2।"]}}, "chemistry-qualitative-analysis-advanced_Q238": {"correctOption": 3, "explanation": {"en": "n = 4 ions ⇒ i = 1 + (4−1)×0.8 = 3.4.", "hi": "i = 1 + (4−1)×0.8 = 3.4।"}, "steps": {"en": ["AB₃ gives n = 4 ions.", "i = 3.4."], "hi": ["AB₃ से n = 4 आयन बनते हैं।", "i = 3.4।"]}}, "chemistry-qualitative-analysis-advanced_Q239": {"correctOption": 0, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 0.831 M.", "hi": "M_mix = 0.831 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 0.831 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 0.831 M।"]}}, "chemistry-qualitative-analysis-advanced_Q240": {"correctOption": 3, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 6.99.", "hi": "pH = (pK_a1 + pK_a2)/2 = 6.99।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 6.99."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 6.99।"]}}, "chemistry-qualitative-analysis-advanced_Q241": {"correctOption": 2, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(5) = 17.158.", "hi": "ΔS/R = 17.158।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 17.158."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 17.158।"]}}, "chemistry-qualitative-analysis-advanced_Q242": {"correctOption": 3, "explanation": {"en": "n = 3 ions ⇒ i = 1 + (3−1)×0.35 = 1.7.", "hi": "i = 1 + (3−1)×0.35 = 1.7।"}, "steps": {"en": ["AB₂ gives n = 3 ions.", "i = 1.7."], "hi": ["AB₂ से n = 3 आयन बनते हैं।", "i = 1.7।"]}}, "chemistry-qualitative-analysis-advanced_Q243": {"correctOption": 3, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 0.815 M.", "hi": "M_mix = 0.815 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 0.815 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 0.815 M।"]}}, "chemistry-qualitative-analysis-advanced_Q244": {"correctOption": 0, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 7.96.", "hi": "pH = (pK_a1 + pK_a2)/2 = 7.96।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 7.96."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 7.96।"]}}, "chemistry-qualitative-analysis-advanced_Q245": {"correctOption": 2, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(3) = 13.484.", "hi": "ΔS/R = 13.484।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 13.484."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 13.484।"]}}, "chemistry-qualitative-analysis-advanced_Q246": {"correctOption": 1, "explanation": {"en": "log₁₀K = nE°/0.059 = 42.7.", "hi": "log₁₀K = 42.7।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 42.7."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 42.7।"]}}, "chemistry-qualitative-analysis-advanced_Q247": {"correctOption": 1, "explanation": {"en": "n = 3 ions ⇒ i = 1 + (3−1)×0.6 = 2.2.", "hi": "i = 1 + (3−1)×0.6 = 2.2।"}, "steps": {"en": ["AB₂ gives n = 3 ions.", "i = 2.2."], "hi": ["AB₂ से n = 3 आयन बनते हैं।", "i = 2.2।"]}}, "chemistry-qualitative-analysis-advanced_Q248": {"correctOption": 0, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 1.717 M.", "hi": "M_mix = 1.717 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 1.717 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 1.717 M।"]}}, "chemistry-qualitative-analysis-advanced_Q249": {"correctOption": 0, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 7.96.", "hi": "pH = (pK_a1 + pK_a2)/2 = 7.96।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 7.96."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 7.96।"]}}, "chemistry-qualitative-analysis-advanced_Q250": {"correctOption": 3, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(3) = 1.944.", "hi": "ΔS/R = 1.944।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 1.944."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 1.944।"]}}, "chemistry-qualitative-analysis-advanced_Q251": {"correctOption": 3, "explanation": {"en": "log₁₀K = nE°/0.059 = 8.6.", "hi": "log₁₀K = 8.6।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 8.6."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 8.6।"]}}, "chemistry-qualitative-analysis-advanced_Q252": {"correctOption": 0, "explanation": {"en": "n = 3 ions ⇒ i = 1 + (3−1)×0.5 = 2.0.", "hi": "i = 1 + (3−1)×0.5 = 2.0।"}, "steps": {"en": ["AB₂ gives n = 3 ions.", "i = 2.0."], "hi": ["AB₂ से n = 3 आयन बनते हैं।", "i = 2.0।"]}}, "chemistry-qualitative-analysis-advanced_Q253": {"correctOption": 1, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 0.584 M.", "hi": "M_mix = 0.584 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 0.584 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 0.584 M।"]}}, "chemistry-qualitative-analysis-advanced_Q254": {"correctOption": 1, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 7.99.", "hi": "pH = (pK_a1 + pK_a2)/2 = 7.99।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 7.99."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 7.99।"]}}, "chemistry-qualitative-analysis-advanced_Q255": {"correctOption": 2, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(6) = 19.942.", "hi": "ΔS/R = 19.942।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 19.942."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 19.942।"]}}, "chemistry-qualitative-analysis-advanced_Q256": {"correctOption": 3, "explanation": {"en": "log₁₀K = nE°/0.059 = 16.6.", "hi": "log₁₀K = 16.6।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 16.6."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 16.6।"]}}, "chemistry-qualitative-analysis-advanced_Q257": {"correctOption": 3, "explanation": {"en": "n = 2 ions ⇒ i = 1 + (2−1)×0.36 = 1.36.", "hi": "i = 1 + (2−1)×0.36 = 1.36।"}, "steps": {"en": ["AB gives n = 2 ions.", "i = 1.36."], "hi": ["AB से n = 2 आयन बनते हैं।", "i = 1.36।"]}}, "chemistry-qualitative-analysis-advanced_Q258": {"correctOption": 0, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 1.563 M.", "hi": "M_mix = 1.563 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 1.563 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 1.563 M।"]}}, "chemistry-qualitative-analysis-advanced_Q259": {"correctOption": 3, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 6.94.", "hi": "pH = (pK_a1 + pK_a2)/2 = 6.94।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 6.94."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 6.94।"]}}, "chemistry-qualitative-analysis-advanced_Q260": {"correctOption": 2, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(8) = 20.839.", "hi": "ΔS/R = 20.839।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 20.839."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 20.839।"]}}, "chemistry-qualitative-analysis-advanced_Q261": {"correctOption": 2, "explanation": {"en": "log₁₀K = nE°/0.059 = 74.7.", "hi": "log₁₀K = 74.7।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 74.7."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 74.7।"]}}, "chemistry-qualitative-analysis-advanced_Q262": {"correctOption": 2, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 1.765 M.", "hi": "M_mix = 1.765 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 1.765 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 1.765 M।"]}}, "chemistry-qualitative-analysis-advanced_Q263": {"correctOption": 1, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 5.79.", "hi": "pH = (pK_a1 + pK_a2)/2 = 5.79।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 5.79."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 5.79।"]}}, "chemistry-qualitative-analysis-advanced_Q264": {"correctOption": 3, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(3) = 6.505.", "hi": "ΔS/R = 6.505।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 6.505."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 6.505।"]}}, "chemistry-qualitative-analysis-advanced_Q265": {"correctOption": 1, "explanation": {"en": "log₁₀K = nE°/0.059 = 9.8.", "hi": "log₁₀K = 9.8।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 9.8."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 9.8।"]}}, "chemistry-qualitative-analysis-advanced_Q266": {"correctOption": 0, "explanation": {"en": "n = 3 ions ⇒ i = 1 + (3−1)×0.83 = 2.66.", "hi": "i = 1 + (3−1)×0.83 = 2.66।"}, "steps": {"en": ["AB₂ gives n = 3 ions.", "i = 2.66."], "hi": ["AB₂ से n = 3 आयन बनते हैं।", "i = 2.66।"]}}, "chemistry-qualitative-analysis-advanced_Q267": {"correctOption": 2, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 2.319 M.", "hi": "M_mix = 2.319 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 2.319 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 2.319 M।"]}}, "chemistry-qualitative-analysis-advanced_Q268": {"correctOption": 3, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 6.05.", "hi": "pH = (pK_a1 + pK_a2)/2 = 6.05।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 6.05."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 6.05।"]}}, "chemistry-qualitative-analysis-advanced_Q269": {"correctOption": 1, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(4) = 13.398.", "hi": "ΔS/R = 13.398।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 13.398."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 13.398।"]}}, "chemistry-qualitative-analysis-advanced_Q270": {"correctOption": 2, "explanation": {"en": "log₁₀K = nE°/0.059 = 30.8.", "hi": "log₁₀K = 30.8।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 30.8."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 30.8।"]}}, "chemistry-qualitative-analysis-advanced_Q271": {"correctOption": 3, "explanation": {"en": "n = 4 ions ⇒ i = 1 + (4−1)×0.95 = 3.85.", "hi": "i = 1 + (4−1)×0.95 = 3.85।"}, "steps": {"en": ["AB₃ gives n = 4 ions.", "i = 3.85."], "hi": ["AB₃ से n = 4 आयन बनते हैं।", "i = 3.85।"]}}, "chemistry-qualitative-analysis-advanced_Q272": {"correctOption": 0, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 2.271 M.", "hi": "M_mix = 2.271 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 2.271 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 2.271 M।"]}}, "chemistry-qualitative-analysis-advanced_Q273": {"correctOption": 0, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 9.3.", "hi": "pH = (pK_a1 + pK_a2)/2 = 9.3।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 9.3."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 9.3।"]}}, "chemistry-qualitative-analysis-advanced_Q274": {"correctOption": 3, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(7) = 11.233.", "hi": "ΔS/R = 11.233।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 11.233."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 11.233।"]}}, "chemistry-qualitative-analysis-advanced_Q275": {"correctOption": 3, "explanation": {"en": "log₁₀K = nE°/0.059 = 39.3.", "hi": "log₁₀K = 39.3।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 39.3."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 39.3।"]}}, "chemistry-qualitative-analysis-advanced_Q276": {"correctOption": 0, "explanation": {"en": "n = 3 ions ⇒ i = 1 + (3−1)×0.75 = 2.5.", "hi": "i = 1 + (3−1)×0.75 = 2.5।"}, "steps": {"en": ["AB₂ gives n = 3 ions.", "i = 2.5."], "hi": ["AB₂ से n = 3 आयन बनते हैं।", "i = 2.5।"]}}, "chemistry-qualitative-analysis-advanced_Q277": {"correctOption": 1, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 1.232 M.", "hi": "M_mix = 1.232 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 1.232 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 1.232 M।"]}}, "chemistry-qualitative-analysis-advanced_Q278": {"correctOption": 2, "explanation": {"en": "Radial = n−l−1 = 0; Angular = l = 6.", "hi": "त्रिज्यीय = 0, कोणीय = 6।"}, "steps": {"en": ["Radial = n−l−1.", "Angular = l = 6."], "hi": ["त्रिज्यीय = n−l−1।", "कोणीय = 6।"]}}, "chemistry-qualitative-analysis-advanced_Q279": {"correctOption": 3, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 8.13.", "hi": "pH = (pK_a1 + pK_a2)/2 = 8.13।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 8.13."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 8.13।"]}}, "chemistry-qualitative-analysis-advanced_Q280": {"correctOption": 1, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(2) = 6.834.", "hi": "ΔS/R = 6.834।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 6.834."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 6.834।"]}}, "chemistry-qualitative-analysis-advanced_Q281": {"correctOption": 2, "explanation": {"en": "log₁₀K = nE°/0.059 = 14.9.", "hi": "log₁₀K = 14.9।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 14.9."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 14.9।"]}}, "chemistry-qualitative-analysis-advanced_Q282": {"correctOption": 3, "explanation": {"en": "n = 4 ions ⇒ i = 1 + (4−1)×0.84 = 3.52.", "hi": "i = 1 + (4−1)×0.84 = 3.52।"}, "steps": {"en": ["AB₃ gives n = 4 ions.", "i = 3.52."], "hi": ["AB₃ से n = 4 आयन बनते हैं।", "i = 3.52।"]}}, "chemistry-qualitative-analysis-advanced_Q283": {"correctOption": 3, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 1.383 M.", "hi": "M_mix = 1.383 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 1.383 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 1.383 M।"]}}, "chemistry-qualitative-analysis-advanced_Q284": {"correctOption": 1, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 7.21.", "hi": "pH = (pK_a1 + pK_a2)/2 = 7.21।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 7.21."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 7.21।"]}}, "chemistry-qualitative-analysis-advanced_Q285": {"correctOption": 2, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(2) = 3.955.", "hi": "ΔS/R = 3.955।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 3.955."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 3.955।"]}}, "chemistry-qualitative-analysis-advanced_Q286": {"correctOption": 3, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 0.967 M.", "hi": "M_mix = 0.967 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 0.967 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 0.967 M।"]}}, "chemistry-qualitative-analysis-advanced_Q287": {"correctOption": 1, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 8.31.", "hi": "pH = (pK_a1 + pK_a2)/2 = 8.31।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 8.31."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 8.31।"]}}, "chemistry-qualitative-analysis-advanced_Q288": {"correctOption": 3, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(7) = 16.667.", "hi": "ΔS/R = 16.667।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 16.667."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 16.667।"]}}, "chemistry-qualitative-analysis-advanced_Q289": {"correctOption": 3, "explanation": {"en": "log₁₀K = nE°/0.059 = 29.8.", "hi": "log₁₀K = 29.8।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 29.8."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 29.8।"]}}, "chemistry-qualitative-analysis-advanced_Q290": {"correctOption": 1, "explanation": {"en": "n = 3 ions ⇒ i = 1 + (3−1)×0.53 = 2.06.", "hi": "i = 1 + (3−1)×0.53 = 2.06।"}, "steps": {"en": ["AB₂ gives n = 3 ions.", "i = 2.06."], "hi": ["AB₂ से n = 3 आयन बनते हैं।", "i = 2.06।"]}}, "chemistry-qualitative-analysis-advanced_Q291": {"correctOption": 2, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 1.288 M.", "hi": "M_mix = 1.288 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 1.288 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 1.288 M।"]}}, "chemistry-qualitative-analysis-advanced_Q292": {"correctOption": 0, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 6.71.", "hi": "pH = (pK_a1 + pK_a2)/2 = 6.71।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 6.71."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 6.71।"]}}, "chemistry-qualitative-analysis-advanced_Q293": {"correctOption": 1, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(7) = 16.629.", "hi": "ΔS/R = 16.629।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 16.629."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 16.629।"]}}, "chemistry-qualitative-analysis-advanced_Q294": {"correctOption": 2, "explanation": {"en": "log₁₀K = nE°/0.059 = 13.6.", "hi": "log₁₀K = 13.6।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 13.6."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 13.6।"]}}, "chemistry-qualitative-analysis-advanced_Q295": {"correctOption": 3, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 1.816 M.", "hi": "M_mix = 1.816 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 1.816 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 1.816 M।"]}}, "chemistry-qualitative-analysis-advanced_Q296": {"correctOption": 1, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 9.0.", "hi": "pH = (pK_a1 + pK_a2)/2 = 9.0।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 9.0."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 9.0।"]}}, "chemistry-qualitative-analysis-advanced_Q297": {"correctOption": 0, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(2) = 8.58.", "hi": "ΔS/R = 8.58।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 8.58."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 8.58।"]}}, "chemistry-qualitative-analysis-advanced_Q298": {"correctOption": 2, "explanation": {"en": "log₁₀K = nE°/0.059 = 19.3.", "hi": "log₁₀K = 19.3।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 19.3."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 19.3।"]}}, "chemistry-qualitative-analysis-advanced_Q299": {"correctOption": 0, "explanation": {"en": "n = 2 ions ⇒ i = 1 + (2−1)×0.18 = 1.18.", "hi": "i = 1 + (2−1)×0.18 = 1.18।"}, "steps": {"en": ["AB gives n = 2 ions.", "i = 1.18."], "hi": ["AB से n = 2 आयन बनते हैं।", "i = 1.18।"]}}, "chemistry-qualitative-analysis-advanced_Q300": {"correctOption": 3, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 1.824 M.", "hi": "M_mix = 1.824 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 1.824 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 1.824 M।"]}}}};})(window);
+(function(w){
+  w.VENU_CHAPTER_MOCK_BANKS = w.VENU_CHAPTER_MOCK_BANKS || {};
+  w.VENU_CHAPTER_MOCK_BANKS["chemistry-qualitative-analysis-advanced"] = {
+  "questions": [
+    {
+      "id": "chemistry-qualitative-analysis-advanced_Q001",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Identify the colored complex/compound formed in the Brown ring test for NO₃⁻:",
+        "hi": "Brown ring test for NO₃⁻ में बनने वाले रंगीन संकुल/यौगिक की पहचान कीजिए:"
+      },
+      "options": [
+        {
+          "en": "[Fe(SCN)(H₂O)₅]²⁺",
+          "hi": "[Fe(SCN)(H₂O)₅]²⁺"
+        },
+        {
+          "en": "Fe₄[Fe(CN)₆]₃",
+          "hi": "Fe₄[Fe(CN)₆]₃"
+        },
+        {
+          "en": "[Fe(H₂O)₅(NO)]²⁺",
+          "hi": "[Fe(H₂O)₅(NO)]²⁺"
+        },
+        {
+          "en": "[Fe(CN)₅NO]²⁻",
+          "hi": "[Fe(CN)₅NO]²⁻"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-qualitative-analysis-advanced_Q002",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Which group reagent is used to precipitate Group II cations (Cu²⁺, Pb²⁺, Bi³⁺, Cd²⁺) selectively without precipitating Group IV cations (Zn²⁺, Mn²⁺, Ni²⁺, Co²⁺)?",
+        "hi": "समूह IV धनायनों (Zn²⁺, Mn²⁺, Ni²⁺, Co²⁺) को अवक्षेपित किए बिना समूह II धनायनों को चयनात्मक रूप से अवक्षेपित करने हेतु किस अभिकर्मक का उपयोग किया जाता है?"
+      },
+      "options": [
+        {
+          "en": "H₂S gas in NH₄OH medium",
+          "hi": "H₂S गैस में NH₄OH medium"
+        },
+        {
+          "en": "(NH₄)₂CO₃",
+          "hi": "(NH₄)₂CO₃"
+        },
+        {
+          "en": "H₂S gas in dilute HCl medium",
+          "hi": "H₂S गैस में dilute HCl medium"
+        },
+        {
+          "en": "NH₄Cl + NH₄OH",
+          "hi": "NH₄Cl + NH₄OH"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-qualitative-analysis-advanced_Q003",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Identify the colored complex/compound formed in the Chromyl chloride test for Cl⁻ (red vapors):",
+        "hi": "Chromyl chloride test for Cl⁻ (red vapors) में बनने वाले रंगीन संकुल/यौगिक की पहचान कीजिए:"
+      },
+      "options": [
+        {
+          "en": "CrCl₃",
+          "hi": "CrCl₃"
+        },
+        {
+          "en": "CrO₂Cl₂",
+          "hi": "CrO₂Cl₂"
+        },
+        {
+          "en": "ClO₂",
+          "hi": "ClO₂"
+        },
+        {
+          "en": "Cr₂O₇²⁻",
+          "hi": "Cr₂O₇²⁻"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-qualitative-analysis-advanced_Q004",
+      "difficulty": "Easy",
+      "question": {
+        "en": "Calculate AgCl precipitate mass (m_AgCl) when chloride millimoles is 1 mmol and AgCl molar mass (approx) is 1 mg/mmol:",
+        "hi": "जब क्लोराइड मिलीमोल 1 mmol और AgCl मोलर द्रव्यमान 1 mg/mmol हो, तो AgCl अवक्षेप द्रव्यमान (m_AgCl) की गणना कीजिए:"
+      },
+      "options": [
+        {
+          "en": "144 mg",
+          "hi": "144 mg"
+        },
+        {
+          "en": "143 mg",
+          "hi": "143 mg"
+        },
+        {
+          "en": "286 mg",
+          "hi": "286 mg"
+        },
+        {
+          "en": "145 mg",
+          "hi": "145 mg"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-qualitative-analysis-advanced_Q005",
+      "difficulty": "Easy",
+      "question": {
+        "en": "Calculate AgCl precipitate mass (m_AgCl) when chloride millimoles is 2 mmol and AgCl molar mass (approx) is 1 mg/mmol:",
+        "hi": "जब क्लोराइड मिलीमोल 2 mmol और AgCl मोलर द्रव्यमान 1 mg/mmol हो, तो AgCl अवक्षेप द्रव्यमान (m_AgCl) की गणना कीजिए:"
+      },
+      "options": [
+        {
+          "en": "288 mg",
+          "hi": "288 mg"
+        },
+        {
+          "en": "286 mg",
+          "hi": "286 mg"
+        },
+        {
+          "en": "429 mg",
+          "hi": "429 mg"
+        },
+        {
+          "en": "572 mg",
+          "hi": "572 mg"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-qualitative-analysis-advanced_Q006",
+      "difficulty": "Very Hard",
+      "topic": "Chemistry Qualitative Analysis Advanced",
+      "subtopic": "Analytical Problem Solving",
+      "question": {
+        "en": "In a xenon fluorides hydrolysis pathway (thermo #1127), step enthalpies are ΔH₁ = 60 kJ, ΔH₂ = 20 kJ, and reverse step ΔH₃ = 14 kJ. Find ΔH_net = ΔH₁ + ΔH₂ − ΔH₃.",
+        "hi": "जीनॉन फ्लोराइड के जल-अपघटन मार्ग (ऊष्मागतिकी #1127) में पद एन्थैल्पी ΔH₁ = 60 kJ, ΔH₂ = 20 kJ तथा व्युत्क्रम पद ΔH₃ = 14 kJ हैं। ΔH_net = ΔH₁ + ΔH₂ − ΔH₃ ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "40 kJ",
+          "hi": "40 kJ"
+        },
+        {
+          "en": "71 kJ",
+          "hi": "71 kJ"
+        },
+        {
+          "en": "66 kJ",
+          "hi": "66 kJ"
+        },
+        {
+          "en": "94 kJ",
+          "hi": "94 kJ"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-qualitative-analysis-advanced_Q007",
+      "difficulty": "Easy",
+      "question": {
+        "en": "What chloride millimoles (n_Cl) yields AgCl precipitate mass of 572 mg if AgCl molar mass (approx) is 1 mg/mmol?",
+        "hi": "यदि AgCl मोलर द्रव्यमान 1 mg/mmol हो, तो 572 mg AgCl अवक्षेप द्रव्यमान प्राप्त करने के लिए क्लोराइड मिलीमोल (n_Cl) क्या होगा?"
+      },
+      "options": [
+        {
+          "en": "4 mmol",
+          "hi": "4 mmol"
+        },
+        {
+          "en": "5 mmol",
+          "hi": "5 mmol"
+        },
+        {
+          "en": "6 mmol",
+          "hi": "6 mmol"
+        },
+        {
+          "en": "3 mmol",
+          "hi": "3 mmol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-qualitative-analysis-advanced_Q008",
+      "difficulty": "Easy",
+      "question": {
+        "en": "What chloride millimoles (n_Cl) yields AgCl precipitate mass of 715 mg if AgCl molar mass (approx) is 1 mg/mmol?",
+        "hi": "यदि AgCl मोलर द्रव्यमान 1 mg/mmol हो, तो 715 mg AgCl अवक्षेप द्रव्यमान प्राप्त करने के लिए क्लोराइड मिलीमोल (n_Cl) क्या होगा?"
+      },
+      "options": [
+        {
+          "en": "6 mmol",
+          "hi": "6 mmol"
+        },
+        {
+          "en": "7 mmol",
+          "hi": "7 mmol"
+        },
+        {
+          "en": "4 mmol",
+          "hi": "4 mmol"
+        },
+        {
+          "en": "5 mmol",
+          "hi": "5 mmol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-qualitative-analysis-advanced_Q009",
+      "difficulty": "Hard",
+      "topic": "Chemistry Qualitative Analysis Advanced",
+      "subtopic": "Analytical Problem Solving",
+      "question": {
+        "en": "In a zone-refining metallurgical purification step (dilution #1128), 40 mL of 7 M solution is diluted to 70 mL. Calculate the final molarity.",
+        "hi": "क्षेत्र परिष्करण धातुकर्म शुद्धिकरण चरण (तनुकरण #1128) में 7 M विलयन के 40 mL को 70 mL तक तनु किया जाता है। अंतिम मोलरता ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "5 M",
+          "hi": "5 M"
+        },
+        {
+          "en": "8 M",
+          "hi": "8 M"
+        },
+        {
+          "en": "3 M",
+          "hi": "3 M"
+        },
+        {
+          "en": "4 M",
+          "hi": "4 M"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-qualitative-analysis-advanced_Q010",
+      "difficulty": "Easy",
+      "question": {
+        "en": "Determine AgCl molar mass (approx) (143) needed for AgCl precipitate mass = 1001 mg at chloride millimoles = 7 mmol:",
+        "hi": "क्लोराइड मिलीमोल = 7 mmol पर AgCl अवक्षेप द्रव्यमान = 1001 mg के लिए आवश्यक AgCl मोलर द्रव्यमान (143) ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "0 mg/mmol",
+          "hi": "0 mg/mmol"
+        },
+        {
+          "en": "1 mg/mmol",
+          "hi": "1 mg/mmol"
+        },
+        {
+          "en": "2 mg/mmol",
+          "hi": "2 mg/mmol"
+        },
+        {
+          "en": "3 mg/mmol",
+          "hi": "3 mg/mmol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-qualitative-analysis-advanced_Q011",
+      "difficulty": "Easy",
+      "question": {
+        "en": "Determine AgCl molar mass (approx) (143) needed for AgCl precipitate mass = 1144 mg at chloride millimoles = 8 mmol:",
+        "hi": "क्लोराइड मिलीमोल = 8 mmol पर AgCl अवक्षेप द्रव्यमान = 1144 mg के लिए आवश्यक AgCl मोलर द्रव्यमान (143) ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "1 mg/mmol",
+          "hi": "1 mg/mmol"
+        },
+        {
+          "en": "2 mg/mmol",
+          "hi": "2 mg/mmol"
+        },
+        {
+          "en": "3 mg/mmol",
+          "hi": "3 mg/mmol"
+        },
+        {
+          "en": "0 mg/mmol",
+          "hi": "0 mg/mmol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-qualitative-analysis-advanced_Q012",
+      "difficulty": "Very Hard",
+      "topic": "Chemistry Qualitative Analysis Advanced",
+      "subtopic": "Analytical Problem Solving",
+      "question": {
+        "en": "In an ideal gas sample at STP (case #1129) following A + 2B → C, 9 mol of A reacts with 16 mol of B. How many moles of C are formed?",
+        "hi": "STP पर एक आदर्श गैस नमूने (प्रकरण #1129) में अभिक्रिया A + 2B → C के लिए 9 mol A की 16 mol B से अभिक्रिया कराने पर C के कितने मोल बनेंगे?"
+      },
+      "options": [
+        {
+          "en": "8 mol",
+          "hi": "8 mol"
+        },
+        {
+          "en": "9 mol",
+          "hi": "9 mol"
+        },
+        {
+          "en": "10 mol",
+          "hi": "10 mol"
+        },
+        {
+          "en": "25 mol",
+          "hi": "25 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-qualitative-analysis-advanced_Q013",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Find the change in AgCl precipitate mass when chloride millimoles rises from 10 mmol to 12 mmol at AgCl molar mass (approx) = 1 mg/mmol:",
+        "hi": "AgCl मोलर द्रव्यमान = 1 mg/mmol पर क्लोराइड मिलीमोल के 10 mmol से 12 mmol तक बढ़ने पर AgCl अवक्षेप द्रव्यमान में परिवर्तन ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "286 mg",
+          "hi": "286 mg"
+        },
+        {
+          "en": "143 mg",
+          "hi": "143 mg"
+        },
+        {
+          "en": "429 mg",
+          "hi": "429 mg"
+        },
+        {
+          "en": "572 mg",
+          "hi": "572 mg"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-qualitative-analysis-advanced_Q014",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Find the change in AgCl precipitate mass when chloride millimoles rises from 11 mmol to 13 mmol at AgCl molar mass (approx) = 1 mg/mmol:",
+        "hi": "AgCl मोलर द्रव्यमान = 1 mg/mmol पर क्लोराइड मिलीमोल के 11 mmol से 13 mmol तक बढ़ने पर AgCl अवक्षेप द्रव्यमान में परिवर्तन ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "143 mg",
+          "hi": "143 mg"
+        },
+        {
+          "en": "429 mg",
+          "hi": "429 mg"
+        },
+        {
+          "en": "572 mg",
+          "hi": "572 mg"
+        },
+        {
+          "en": "286 mg",
+          "hi": "286 mg"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-qualitative-analysis-advanced_Q015",
+      "difficulty": "Hard",
+      "topic": "Chemistry Qualitative Analysis Advanced",
+      "subtopic": "Analytical Problem Solving",
+      "question": {
+        "en": "For a buffer solution of weak acid and conjugate base (kinetics #1130) with first-order half-life 13 min, calculate the time required for 87.5% completion.",
+        "hi": "दुर्बल अम्ल और संयुग्मी क्षार के बफर विलयन (बलगतिकी #1130) में प्रथम कोटि अभिक्रिया की अर्ध-आयु 13 min है। 87.5% पूर्ण होने में लगा समय ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "38 min",
+          "hi": "38 min"
+        },
+        {
+          "en": "39 min",
+          "hi": "39 min"
+        },
+        {
+          "en": "13 min",
+          "hi": "13 min"
+        },
+        {
+          "en": "52 min",
+          "hi": "52 min"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-qualitative-analysis-advanced_Q016",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Two setups have chloride millimoles values 13 mmol and 14 mmol with common AgCl molar mass (approx) 1 mg/mmol. Find total AgCl precipitate mass:",
+        "hi": "दो व्यवस्थाओं में क्लोराइड मिलीमोल के मान 13 mmol और 14 mmol तथा उभयनिष्ठ AgCl मोलर द्रव्यमान 1 mg/mmol है। कुल AgCl अवक्षेप द्रव्यमान ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "3861 mg",
+          "hi": "3861 mg"
+        },
+        {
+          "en": "1859 mg",
+          "hi": "1859 mg"
+        },
+        {
+          "en": "2002 mg",
+          "hi": "2002 mg"
+        },
+        {
+          "en": "4004 mg",
+          "hi": "4004 mg"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-qualitative-analysis-advanced_Q017",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Two setups have chloride millimoles values 14 mmol and 15 mmol with common AgCl molar mass (approx) 1 mg/mmol. Find total AgCl precipitate mass:",
+        "hi": "दो व्यवस्थाओं में क्लोराइड मिलीमोल के मान 14 mmol और 15 mmol तथा उभयनिष्ठ AgCl मोलर द्रव्यमान 1 mg/mmol है। कुल AgCl अवक्षेप द्रव्यमान ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "2145 mg",
+          "hi": "2145 mg"
+        },
+        {
+          "en": "4290 mg",
+          "hi": "4290 mg"
+        },
+        {
+          "en": "4147 mg",
+          "hi": "4147 mg"
+        },
+        {
+          "en": "2002 mg",
+          "hi": "2002 mg"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-qualitative-analysis-advanced_Q018",
+      "difficulty": "Very Hard",
+      "topic": "Chemistry Qualitative Analysis Advanced",
+      "subtopic": "Analytical Problem Solving",
+      "question": {
+        "en": "In a first-order decomposition reaction in a closed vessel (thermo #1131), step enthalpies are ΔH₁ = 100 kJ, ΔH₂ = 20 kJ, and reverse step ΔH₃ = 14 kJ. Find ΔH_net = ΔH₁ + ΔH₂ − ΔH₃.",
+        "hi": "बंद पात्र में प्रथम कोटि अपघटन अभिक्रिया (ऊष्मागतिकी #1131) में पद एन्थैल्पी ΔH₁ = 100 kJ, ΔH₂ = 20 kJ तथा व्युत्क्रम पद ΔH₃ = 14 kJ हैं। ΔH_net = ΔH₁ + ΔH₂ − ΔH₃ ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "80 kJ",
+          "hi": "80 kJ"
+        },
+        {
+          "en": "111 kJ",
+          "hi": "111 kJ"
+        },
+        {
+          "en": "106 kJ",
+          "hi": "106 kJ"
+        },
+        {
+          "en": "134 kJ",
+          "hi": "134 kJ"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-qualitative-analysis-advanced_Q019",
+      "difficulty": "Easy",
+      "question": {
+        "en": "If chloride millimoles is scaled by 2 and AgCl molar mass (approx) by 3, by what factor does AgCl precipitate mass multiply?",
+        "hi": "यदि क्लोराइड मिलीमोल को 2 गुना और AgCl मोलर द्रव्यमान को 3 गुना कर दिया जाए, तो AgCl अवक्षेप द्रव्यमान कितने गुना हो जाएगा?"
+      },
+      "options": [
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "7",
+          "hi": "7"
+        },
+        {
+          "en": "8",
+          "hi": "8"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-qualitative-analysis-advanced_Q020",
+      "difficulty": "Easy",
+      "question": {
+        "en": "If chloride millimoles is scaled by 3 and AgCl molar mass (approx) by 4, by what factor does AgCl precipitate mass multiply?",
+        "hi": "यदि क्लोराइड मिलीमोल को 3 गुना और AgCl मोलर द्रव्यमान को 4 गुना कर दिया जाए, तो AgCl अवक्षेप द्रव्यमान कितने गुना हो जाएगा?"
+      },
+      "options": [
+        {
+          "en": "7",
+          "hi": "7"
+        },
+        {
+          "en": "13",
+          "hi": "13"
+        },
+        {
+          "en": "11",
+          "hi": "11"
+        },
+        {
+          "en": "12",
+          "hi": "12"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-qualitative-analysis-advanced_Q021",
+      "difficulty": "Hard",
+      "topic": "Chemistry Qualitative Analysis Advanced",
+      "subtopic": "Analytical Problem Solving",
+      "question": {
+        "en": "In a Daniell galvanic cell with non-standard concentrations (dilution #1132), 40 mL of 11 M solution is diluted to 110 mL. Calculate the final molarity.",
+        "hi": "अमानक सांद्रता वाले डेनियल गैल्वेनिक सेल (तनुकरण #1132) में 11 M विलयन के 40 mL को 110 mL तक तनु किया जाता है। अंतिम मोलरता ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "5 M",
+          "hi": "5 M"
+        },
+        {
+          "en": "8 M",
+          "hi": "8 M"
+        },
+        {
+          "en": "3 M",
+          "hi": "3 M"
+        },
+        {
+          "en": "4 M",
+          "hi": "4 M"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-qualitative-analysis-advanced_Q022",
+      "difficulty": "Easy",
+      "question": {
+        "en": "Holding AgCl molar mass (approx) constant, chloride millimoles grows by 15%. What percentage rise occurs in AgCl precipitate mass?",
+        "hi": "AgCl मोलर द्रव्यमान को नियत रखते हुए क्लोराइड मिलीमोल में 15% वृद्धि होने पर AgCl अवक्षेप द्रव्यमान में कितने प्रतिशत वृद्धि होगी?"
+      },
+      "options": [
+        {
+          "en": "30 %",
+          "hi": "30 %"
+        },
+        {
+          "en": "25 %",
+          "hi": "25 %"
+        },
+        {
+          "en": "7 %",
+          "hi": "7 %"
+        },
+        {
+          "en": "15 %",
+          "hi": "15 %"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-qualitative-analysis-advanced_Q023",
+      "difficulty": "Easy",
+      "question": {
+        "en": "Holding AgCl molar mass (approx) constant, chloride millimoles grows by 25%. What percentage rise occurs in AgCl precipitate mass?",
+        "hi": "AgCl मोलर द्रव्यमान को नियत रखते हुए क्लोराइड मिलीमोल में 25% वृद्धि होने पर AgCl अवक्षेप द्रव्यमान में कितने प्रतिशत वृद्धि होगी?"
+      },
+      "options": [
+        {
+          "en": "25 %",
+          "hi": "25 %"
+        },
+        {
+          "en": "50 %",
+          "hi": "50 %"
+        },
+        {
+          "en": "35 %",
+          "hi": "35 %"
+        },
+        {
+          "en": "12 %",
+          "hi": "12 %"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-qualitative-analysis-advanced_Q024",
+      "difficulty": "Very Hard",
+      "topic": "Chemistry Qualitative Analysis Advanced",
+      "subtopic": "Analytical Problem Solving",
+      "question": {
+        "en": "In a dilute aqueous non-electrolyte solution (case #1133) following A + 2B → C, 13 mol of A reacts with 24 mol of B. How many moles of C are formed?",
+        "hi": "तनु जलीय अन-विद्युतअपघट्य विलयन (प्रकरण #1133) में अभिक्रिया A + 2B → C के लिए 13 mol A की 24 mol B से अभिक्रिया कराने पर C के कितने मोल बनेंगे?"
+      },
+      "options": [
+        {
+          "en": "12 mol",
+          "hi": "12 mol"
+        },
+        {
+          "en": "13 mol",
+          "hi": "13 mol"
+        },
+        {
+          "en": "14 mol",
+          "hi": "14 mol"
+        },
+        {
+          "en": "37 mol",
+          "hi": "37 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-qualitative-analysis-advanced_Q025",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "State 1 has chloride millimoles=1 mmol, AgCl molar mass (approx)=1 mg/mmol; State 2 has 2 mmol, 3 mg/mmol. Find AgCl precipitate mass gain:",
+        "hi": "अवस्था 1 में क्लोराइड मिलीमोल=1 mmol, AgCl मोलर द्रव्यमान=1 mg/mmol तथा अवस्था 2 में 2 mmol, 3 mg/mmol है। AgCl अवक्षेप द्रव्यमान में वृद्धि ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "858 mg",
+          "hi": "858 mg"
+        },
+        {
+          "en": "715 mg",
+          "hi": "715 mg"
+        },
+        {
+          "en": "143 mg",
+          "hi": "143 mg"
+        },
+        {
+          "en": "286 mg",
+          "hi": "286 mg"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-qualitative-analysis-advanced_Q026",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "State 1 has chloride millimoles=2 mmol, AgCl molar mass (approx)=1 mg/mmol; State 2 has 4 mmol, 3 mg/mmol. Find AgCl precipitate mass gain:",
+        "hi": "अवस्था 1 में क्लोराइड मिलीमोल=2 mmol, AgCl मोलर द्रव्यमान=1 mg/mmol तथा अवस्था 2 में 4 mmol, 3 mg/mmol है। AgCl अवक्षेप द्रव्यमान में वृद्धि ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "286 mg",
+          "hi": "286 mg"
+        },
+        {
+          "en": "572 mg",
+          "hi": "572 mg"
+        },
+        {
+          "en": "1716 mg",
+          "hi": "1716 mg"
+        },
+        {
+          "en": "1430 mg",
+          "hi": "1430 mg"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-qualitative-analysis-advanced_Q027",
+      "difficulty": "Hard",
+      "topic": "Chemistry Qualitative Analysis Advanced",
+      "subtopic": "Analytical Problem Solving",
+      "question": {
+        "en": "For an octahedral transition-metal complex (kinetics #1134) with first-order half-life 17 min, calculate the time required for 87.5% completion.",
+        "hi": "अष्टफलकीय संक्रमण-धातु संकुल (बलगतिकी #1134) में प्रथम कोटि अभिक्रिया की अर्ध-आयु 17 min है। 87.5% पूर्ण होने में लगा समय ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "50 min",
+          "hi": "50 min"
+        },
+        {
+          "en": "51 min",
+          "hi": "51 min"
+        },
+        {
+          "en": "17 min",
+          "hi": "17 min"
+        },
+        {
+          "en": "68 min",
+          "hi": "68 min"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-qualitative-analysis-advanced_Q028",
+      "difficulty": "Easy",
+      "question": {
+        "en": "Calculate BaSO4 precipitate mass (m_BaSO4) when sulfate millimoles is 1 mmol and BaSO4 molar mass is 1 mg/mmol:",
+        "hi": "जब सल्फेट मिलीमोल 1 mmol और BaSO4 मोलर द्रव्यमान 1 mg/mmol हो, तो BaSO4 अवक्षेप द्रव्यमान (m_BaSO4) की गणना कीजिए:"
+      },
+      "options": [
+        {
+          "en": "466 mg",
+          "hi": "466 mg"
+        },
+        {
+          "en": "235 mg",
+          "hi": "235 mg"
+        },
+        {
+          "en": "234 mg",
+          "hi": "234 mg"
+        },
+        {
+          "en": "233 mg",
+          "hi": "233 mg"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-qualitative-analysis-advanced_Q029",
+      "difficulty": "Easy",
+      "question": {
+        "en": "Calculate BaSO4 precipitate mass (m_BaSO4) when sulfate millimoles is 2 mmol and BaSO4 molar mass is 1 mg/mmol:",
+        "hi": "जब सल्फेट मिलीमोल 2 mmol और BaSO4 मोलर द्रव्यमान 1 mg/mmol हो, तो BaSO4 अवक्षेप द्रव्यमान (m_BaSO4) की गणना कीजिए:"
+      },
+      "options": [
+        {
+          "en": "468 mg",
+          "hi": "468 mg"
+        },
+        {
+          "en": "466 mg",
+          "hi": "466 mg"
+        },
+        {
+          "en": "699 mg",
+          "hi": "699 mg"
+        },
+        {
+          "en": "932 mg",
+          "hi": "932 mg"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-qualitative-analysis-advanced_Q030",
+      "difficulty": "Very Hard",
+      "topic": "Chemistry Qualitative Analysis Advanced",
+      "subtopic": "Analytical Problem Solving",
+      "question": {
+        "en": "In a cubic crystal lattice with tetrahedral and octahedral voids (thermo #1135), step enthalpies are ΔH₁ = 140 kJ, ΔH₂ = 20 kJ, and reverse step ΔH₃ = 14 kJ. Find ΔH_net = ΔH₁ + ΔH₂ − ΔH₃.",
+        "hi": "चतुष्फलकीय और अष्टफलकीय रिक्तियों वाले घनीय क्रिस्टल जालक (ऊष्मागतिकी #1135) में पद एन्थैल्पी ΔH₁ = 140 kJ, ΔH₂ = 20 kJ तथा व्युत्क्रम पद ΔH₃ = 14 kJ हैं। ΔH_net = ΔH₁ + ΔH₂ − ΔH₃ ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "120 kJ",
+          "hi": "120 kJ"
+        },
+        {
+          "en": "151 kJ",
+          "hi": "151 kJ"
+        },
+        {
+          "en": "146 kJ",
+          "hi": "146 kJ"
+        },
+        {
+          "en": "174 kJ",
+          "hi": "174 kJ"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-qualitative-analysis-advanced_Q031",
+      "difficulty": "Easy",
+      "question": {
+        "en": "What sulfate millimoles (n_SO4) yields BaSO4 precipitate mass of 932 mg if BaSO4 molar mass is 1 mg/mmol?",
+        "hi": "यदि BaSO4 मोलर द्रव्यमान 1 mg/mmol हो, तो 932 mg BaSO4 अवक्षेप द्रव्यमान प्राप्त करने के लिए सल्फेट मिलीमोल (n_SO4) क्या होगा?"
+      },
+      "options": [
+        {
+          "en": "6 mmol",
+          "hi": "6 mmol"
+        },
+        {
+          "en": "3 mmol",
+          "hi": "3 mmol"
+        },
+        {
+          "en": "4 mmol",
+          "hi": "4 mmol"
+        },
+        {
+          "en": "5 mmol",
+          "hi": "5 mmol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-qualitative-analysis-advanced_Q032",
+      "difficulty": "Easy",
+      "question": {
+        "en": "What sulfate millimoles (n_SO4) yields BaSO4 precipitate mass of 1165 mg if BaSO4 molar mass is 1 mg/mmol?",
+        "hi": "यदि BaSO4 मोलर द्रव्यमान 1 mg/mmol हो, तो 1165 mg BaSO4 अवक्षेप द्रव्यमान प्राप्त करने के लिए सल्फेट मिलीमोल (n_SO4) क्या होगा?"
+      },
+      "options": [
+        {
+          "en": "7 mmol",
+          "hi": "7 mmol"
+        },
+        {
+          "en": "4 mmol",
+          "hi": "4 mmol"
+        },
+        {
+          "en": "5 mmol",
+          "hi": "5 mmol"
+        },
+        {
+          "en": "6 mmol",
+          "hi": "6 mmol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-qualitative-analysis-advanced_Q033",
+      "difficulty": "Hard",
+      "topic": "Chemistry Qualitative Analysis Advanced",
+      "subtopic": "Analytical Problem Solving",
+      "question": {
+        "en": "In a Freundlich physisorption isotherm on activated charcoal (dilution #1136), 40 mL of 15 M solution is diluted to 150 mL. Calculate the final molarity.",
+        "hi": "सक्रिय चारकोल पर फ्रॉयंडलिक भौतिक अधिशोषण समतापी (तनुकरण #1136) में 15 M विलयन के 40 mL को 150 mL तक तनु किया जाता है। अंतिम मोलरता ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "5 M",
+          "hi": "5 M"
+        },
+        {
+          "en": "8 M",
+          "hi": "8 M"
+        },
+        {
+          "en": "3 M",
+          "hi": "3 M"
+        },
+        {
+          "en": "4 M",
+          "hi": "4 M"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-qualitative-analysis-advanced_Q034",
+      "difficulty": "Easy",
+      "question": {
+        "en": "Determine BaSO4 molar mass (233) needed for BaSO4 precipitate mass = 1631 mg at sulfate millimoles = 7 mmol:",
+        "hi": "सल्फेट मिलीमोल = 7 mmol पर BaSO4 अवक्षेप द्रव्यमान = 1631 mg के लिए आवश्यक BaSO4 मोलर द्रव्यमान (233) ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "3 mg/mmol",
+          "hi": "3 mg/mmol"
+        },
+        {
+          "en": "0 mg/mmol",
+          "hi": "0 mg/mmol"
+        },
+        {
+          "en": "1 mg/mmol",
+          "hi": "1 mg/mmol"
+        },
+        {
+          "en": "2 mg/mmol",
+          "hi": "2 mg/mmol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-qualitative-analysis-advanced_Q035",
+      "difficulty": "Easy",
+      "question": {
+        "en": "Determine BaSO4 molar mass (233) needed for BaSO4 precipitate mass = 1864 mg at sulfate millimoles = 8 mmol:",
+        "hi": "सल्फेट मिलीमोल = 8 mmol पर BaSO4 अवक्षेप द्रव्यमान = 1864 mg के लिए आवश्यक BaSO4 मोलर द्रव्यमान (233) ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "0 mg/mmol",
+          "hi": "0 mg/mmol"
+        },
+        {
+          "en": "1 mg/mmol",
+          "hi": "1 mg/mmol"
+        },
+        {
+          "en": "2 mg/mmol",
+          "hi": "2 mg/mmol"
+        },
+        {
+          "en": "3 mg/mmol",
+          "hi": "3 mg/mmol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-qualitative-analysis-advanced_Q036",
+      "difficulty": "Very Hard",
+      "topic": "Chemistry Qualitative Analysis Advanced",
+      "subtopic": "Analytical Problem Solving",
+      "question": {
+        "en": "In an SN2 nucleophilic substitution of an alkyl halide (case #1137) following A + 2B → C, 17 mol of A reacts with 32 mol of B. How many moles of C are formed?",
+        "hi": "ऐल्किल हैलाइड के SN2 नाभिकरागी प्रतिस्थापन (प्रकरण #1137) में अभिक्रिया A + 2B → C के लिए 17 mol A की 32 mol B से अभिक्रिया कराने पर C के कितने मोल बनेंगे?"
+      },
+      "options": [
+        {
+          "en": "16 mol",
+          "hi": "16 mol"
+        },
+        {
+          "en": "17 mol",
+          "hi": "17 mol"
+        },
+        {
+          "en": "18 mol",
+          "hi": "18 mol"
+        },
+        {
+          "en": "49 mol",
+          "hi": "49 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-qualitative-analysis-advanced_Q037",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Find the change in BaSO4 precipitate mass when sulfate millimoles rises from 10 mmol to 12 mmol at BaSO4 molar mass = 1 mg/mmol:",
+        "hi": "BaSO4 मोलर द्रव्यमान = 1 mg/mmol पर सल्फेट मिलीमोल के 10 mmol से 12 mmol तक बढ़ने पर BaSO4 अवक्षेप द्रव्यमान में परिवर्तन ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "932 mg",
+          "hi": "932 mg"
+        },
+        {
+          "en": "466 mg",
+          "hi": "466 mg"
+        },
+        {
+          "en": "233 mg",
+          "hi": "233 mg"
+        },
+        {
+          "en": "699 mg",
+          "hi": "699 mg"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-qualitative-analysis-advanced_Q038",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Find the change in BaSO4 precipitate mass when sulfate millimoles rises from 11 mmol to 13 mmol at BaSO4 molar mass = 1 mg/mmol:",
+        "hi": "BaSO4 मोलर द्रव्यमान = 1 mg/mmol पर सल्फेट मिलीमोल के 11 mmol से 13 mmol तक बढ़ने पर BaSO4 अवक्षेप द्रव्यमान में परिवर्तन ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "699 mg",
+          "hi": "699 mg"
+        },
+        {
+          "en": "932 mg",
+          "hi": "932 mg"
+        },
+        {
+          "en": "466 mg",
+          "hi": "466 mg"
+        },
+        {
+          "en": "233 mg",
+          "hi": "233 mg"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-qualitative-analysis-advanced_Q039",
+      "difficulty": "Hard",
+      "topic": "Chemistry Qualitative Analysis Advanced",
+      "subtopic": "Analytical Problem Solving",
+      "question": {
+        "en": "For an aldol condensation of an aliphatic aldehyde (kinetics #1138) with first-order half-life 21 min, calculate the time required for 87.5% completion.",
+        "hi": "ऐलिफैटिक ऐल्डिहाइड के ऐल्डोल संघनन (बलगतिकी #1138) में प्रथम कोटि अभिक्रिया की अर्ध-आयु 21 min है। 87.5% पूर्ण होने में लगा समय ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "62 min",
+          "hi": "62 min"
+        },
+        {
+          "en": "63 min",
+          "hi": "63 min"
+        },
+        {
+          "en": "21 min",
+          "hi": "21 min"
+        },
+        {
+          "en": "84 min",
+          "hi": "84 min"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-qualitative-analysis-advanced_Q040",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Two setups have sulfate millimoles values 13 mmol and 14 mmol with common BaSO4 molar mass 1 mg/mmol. Find total BaSO4 precipitate mass:",
+        "hi": "दो व्यवस्थाओं में सल्फेट मिलीमोल के मान 13 mmol और 14 mmol तथा उभयनिष्ठ BaSO4 मोलर द्रव्यमान 1 mg/mmol है। कुल BaSO4 अवक्षेप द्रव्यमान ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "6291 mg",
+          "hi": "6291 mg"
+        },
+        {
+          "en": "3029 mg",
+          "hi": "3029 mg"
+        },
+        {
+          "en": "3262 mg",
+          "hi": "3262 mg"
+        },
+        {
+          "en": "6524 mg",
+          "hi": "6524 mg"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-qualitative-analysis-advanced_Q041",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Two setups have sulfate millimoles values 14 mmol and 15 mmol with common BaSO4 molar mass 1 mg/mmol. Find total BaSO4 precipitate mass:",
+        "hi": "दो व्यवस्थाओं में सल्फेट मिलीमोल के मान 14 mmol और 15 mmol तथा उभयनिष्ठ BaSO4 मोलर द्रव्यमान 1 mg/mmol है। कुल BaSO4 अवक्षेप द्रव्यमान ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "3495 mg",
+          "hi": "3495 mg"
+        },
+        {
+          "en": "6990 mg",
+          "hi": "6990 mg"
+        },
+        {
+          "en": "6757 mg",
+          "hi": "6757 mg"
+        },
+        {
+          "en": "3262 mg",
+          "hi": "3262 mg"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-qualitative-analysis-advanced_Q042",
+      "difficulty": "Very Hard",
+      "topic": "Chemistry Qualitative Analysis Advanced",
+      "subtopic": "Analytical Problem Solving",
+      "question": {
+        "en": "In a xenon fluorides hydrolysis pathway (thermo #1139), step enthalpies are ΔH₁ = 180 kJ, ΔH₂ = 20 kJ, and reverse step ΔH₃ = 14 kJ. Find ΔH_net = ΔH₁ + ΔH₂ − ΔH₃.",
+        "hi": "जीनॉन फ्लोराइड के जल-अपघटन मार्ग (ऊष्मागतिकी #1139) में पद एन्थैल्पी ΔH₁ = 180 kJ, ΔH₂ = 20 kJ तथा व्युत्क्रम पद ΔH₃ = 14 kJ हैं। ΔH_net = ΔH₁ + ΔH₂ − ΔH₃ ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "160 kJ",
+          "hi": "160 kJ"
+        },
+        {
+          "en": "191 kJ",
+          "hi": "191 kJ"
+        },
+        {
+          "en": "186 kJ",
+          "hi": "186 kJ"
+        },
+        {
+          "en": "214 kJ",
+          "hi": "214 kJ"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-qualitative-analysis-advanced_Q043",
+      "difficulty": "Easy",
+      "question": {
+        "en": "If sulfate millimoles is scaled by 2 and BaSO4 molar mass by 3, by what factor does BaSO4 precipitate mass multiply?",
+        "hi": "यदि सल्फेट मिलीमोल को 2 गुना और BaSO4 मोलर द्रव्यमान को 3 गुना कर दिया जाए, तो BaSO4 अवक्षेप द्रव्यमान कितने गुना हो जाएगा?"
+      },
+      "options": [
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "7",
+          "hi": "7"
+        },
+        {
+          "en": "8",
+          "hi": "8"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-qualitative-analysis-advanced_Q044",
+      "difficulty": "Easy",
+      "question": {
+        "en": "If sulfate millimoles is scaled by 3 and BaSO4 molar mass by 4, by what factor does BaSO4 precipitate mass multiply?",
+        "hi": "यदि सल्फेट मिलीमोल को 3 गुना और BaSO4 मोलर द्रव्यमान को 4 गुना कर दिया जाए, तो BaSO4 अवक्षेप द्रव्यमान कितने गुना हो जाएगा?"
+      },
+      "options": [
+        {
+          "en": "12",
+          "hi": "12"
+        },
+        {
+          "en": "7",
+          "hi": "7"
+        },
+        {
+          "en": "13",
+          "hi": "13"
+        },
+        {
+          "en": "11",
+          "hi": "11"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-qualitative-analysis-advanced_Q045",
+      "difficulty": "Hard",
+      "topic": "Chemistry Qualitative Analysis Advanced",
+      "subtopic": "Analytical Problem Solving",
+      "question": {
+        "en": "In a zone-refining metallurgical purification step (dilution #1140), 50 mL of 2 M solution is diluted to 20 mL. Calculate the final molarity.",
+        "hi": "क्षेत्र परिष्करण धातुकर्म शुद्धिकरण चरण (तनुकरण #1140) में 2 M विलयन के 50 mL को 20 mL तक तनु किया जाता है। अंतिम मोलरता ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "6 M",
+          "hi": "6 M"
+        },
+        {
+          "en": "10 M",
+          "hi": "10 M"
+        },
+        {
+          "en": "4 M",
+          "hi": "4 M"
+        },
+        {
+          "en": "5 M",
+          "hi": "5 M"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-qualitative-analysis-advanced_Q046",
+      "difficulty": "Easy",
+      "question": {
+        "en": "Holding BaSO4 molar mass constant, sulfate millimoles grows by 15%. What percentage rise occurs in BaSO4 precipitate mass?",
+        "hi": "BaSO4 मोलर द्रव्यमान को नियत रखते हुए सल्फेट मिलीमोल में 15% वृद्धि होने पर BaSO4 अवक्षेप द्रव्यमान में कितने प्रतिशत वृद्धि होगी?"
+      },
+      "options": [
+        {
+          "en": "15 %",
+          "hi": "15 %"
+        },
+        {
+          "en": "30 %",
+          "hi": "30 %"
+        },
+        {
+          "en": "25 %",
+          "hi": "25 %"
+        },
+        {
+          "en": "7 %",
+          "hi": "7 %"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-qualitative-analysis-advanced_Q047",
+      "difficulty": "Easy",
+      "question": {
+        "en": "Holding BaSO4 molar mass constant, sulfate millimoles grows by 25%. What percentage rise occurs in BaSO4 precipitate mass?",
+        "hi": "BaSO4 मोलर द्रव्यमान को नियत रखते हुए सल्फेट मिलीमोल में 25% वृद्धि होने पर BaSO4 अवक्षेप द्रव्यमान में कितने प्रतिशत वृद्धि होगी?"
+      },
+      "options": [
+        {
+          "en": "25 %",
+          "hi": "25 %"
+        },
+        {
+          "en": "50 %",
+          "hi": "50 %"
+        },
+        {
+          "en": "35 %",
+          "hi": "35 %"
+        },
+        {
+          "en": "12 %",
+          "hi": "12 %"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-qualitative-analysis-advanced_Q048",
+      "difficulty": "Very Hard",
+      "topic": "Chemistry Qualitative Analysis Advanced",
+      "subtopic": "Analytical Problem Solving",
+      "question": {
+        "en": "In an ideal gas sample at STP (case #1141) following A + 2B → C, 4 mol of A reacts with 6 mol of B. How many moles of C are formed?",
+        "hi": "STP पर एक आदर्श गैस नमूने (प्रकरण #1141) में अभिक्रिया A + 2B → C के लिए 4 mol A की 6 mol B से अभिक्रिया कराने पर C के कितने मोल बनेंगे?"
+      },
+      "options": [
+        {
+          "en": "3 mol",
+          "hi": "3 mol"
+        },
+        {
+          "en": "4 mol",
+          "hi": "4 mol"
+        },
+        {
+          "en": "5 mol",
+          "hi": "5 mol"
+        },
+        {
+          "en": "10 mol",
+          "hi": "10 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-qualitative-analysis-advanced_Q049",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "State 1 has sulfate millimoles=1 mmol, BaSO4 molar mass=1 mg/mmol; State 2 has 2 mmol, 3 mg/mmol. Find BaSO4 precipitate mass gain:",
+        "hi": "अवस्था 1 में सल्फेट मिलीमोल=1 mmol, BaSO4 मोलर द्रव्यमान=1 mg/mmol तथा अवस्था 2 में 2 mmol, 3 mg/mmol है। BaSO4 अवक्षेप द्रव्यमान में वृद्धि ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "466 mg",
+          "hi": "466 mg"
+        },
+        {
+          "en": "1398 mg",
+          "hi": "1398 mg"
+        },
+        {
+          "en": "1165 mg",
+          "hi": "1165 mg"
+        },
+        {
+          "en": "233 mg",
+          "hi": "233 mg"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-qualitative-analysis-advanced_Q050",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "State 1 has sulfate millimoles=2 mmol, BaSO4 molar mass=1 mg/mmol; State 2 has 4 mmol, 3 mg/mmol. Find BaSO4 precipitate mass gain:",
+        "hi": "अवस्था 1 में सल्फेट मिलीमोल=2 mmol, BaSO4 मोलर द्रव्यमान=1 mg/mmol तथा अवस्था 2 में 4 mmol, 3 mg/mmol है। BaSO4 अवक्षेप द्रव्यमान में वृद्धि ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "932 mg",
+          "hi": "932 mg"
+        },
+        {
+          "en": "2796 mg",
+          "hi": "2796 mg"
+        },
+        {
+          "en": "2330 mg",
+          "hi": "2330 mg"
+        },
+        {
+          "en": "466 mg",
+          "hi": "466 mg"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-qualitative-analysis-advanced_Q051",
+      "difficulty": "Hard",
+      "topic": "Chemistry Qualitative Analysis Advanced",
+      "subtopic": "Analytical Problem Solving",
+      "question": {
+        "en": "For a buffer solution of weak acid and conjugate base (kinetics #1142) with first-order half-life 9 min, calculate the time required for 87.5% completion.",
+        "hi": "दुर्बल अम्ल और संयुग्मी क्षार के बफर विलयन (बलगतिकी #1142) में प्रथम कोटि अभिक्रिया की अर्ध-आयु 9 min है। 87.5% पूर्ण होने में लगा समय ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "26 min",
+          "hi": "26 min"
+        },
+        {
+          "en": "27 min",
+          "hi": "27 min"
+        },
+        {
+          "en": "9 min",
+          "hi": "9 min"
+        },
+        {
+          "en": "36 min",
+          "hi": "36 min"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-qualitative-analysis-advanced_Q052",
+      "difficulty": "Easy",
+      "question": {
+        "en": "Calculate ionic product [M+][X-] (Q_ip) when cation concentration is 2 mM and anion concentration is 3 mM:",
+        "hi": "जब धनायन सांद्रता 2 mM और ऋणायन सांद्रता 3 mM हो, तो आयनिक गुणनफल (Q_ip) की गणना कीजिए:"
+      },
+      "options": [
+        {
+          "en": "6 mM²",
+          "hi": "6 mM²"
+        },
+        {
+          "en": "9 mM²",
+          "hi": "9 mM²"
+        },
+        {
+          "en": "8 mM²",
+          "hi": "8 mM²"
+        },
+        {
+          "en": "7 mM²",
+          "hi": "7 mM²"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-qualitative-analysis-advanced_Q053",
+      "difficulty": "Easy",
+      "question": {
+        "en": "Calculate ionic product [M+][X-] (Q_ip) when cation concentration is 3 mM and anion concentration is 4 mM:",
+        "hi": "जब धनायन सांद्रता 3 mM और ऋणायन सांद्रता 4 mM हो, तो आयनिक गुणनफल (Q_ip) की गणना कीजिए:"
+      },
+      "options": [
+        {
+          "en": "12 mM²",
+          "hi": "12 mM²"
+        },
+        {
+          "en": "16 mM²",
+          "hi": "16 mM²"
+        },
+        {
+          "en": "15 mM²",
+          "hi": "15 mM²"
+        },
+        {
+          "en": "14 mM²",
+          "hi": "14 mM²"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-qualitative-analysis-advanced_Q054",
+      "difficulty": "Very Hard",
+      "topic": "Chemistry Qualitative Analysis Advanced",
+      "subtopic": "Analytical Problem Solving",
+      "question": {
+        "en": "In a first-order decomposition reaction in a closed vessel (thermo #1143), step enthalpies are ΔH₁ = 50 kJ, ΔH₂ = 25 kJ, and reverse step ΔH₃ = 14 kJ. Find ΔH_net = ΔH₁ + ΔH₂ − ΔH₃.",
+        "hi": "बंद पात्र में प्रथम कोटि अपघटन अभिक्रिया (ऊष्मागतिकी #1143) में पद एन्थैल्पी ΔH₁ = 50 kJ, ΔH₂ = 25 kJ तथा व्युत्क्रम पद ΔH₃ = 14 kJ हैं। ΔH_net = ΔH₁ + ΔH₂ − ΔH₃ ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "25 kJ",
+          "hi": "25 kJ"
+        },
+        {
+          "en": "66 kJ",
+          "hi": "66 kJ"
+        },
+        {
+          "en": "61 kJ",
+          "hi": "61 kJ"
+        },
+        {
+          "en": "89 kJ",
+          "hi": "89 kJ"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-qualitative-analysis-advanced_Q055",
+      "difficulty": "Easy",
+      "question": {
+        "en": "What cation concentration (c_M) yields ionic product [M+][X-] of 10 mM² if anion concentration is 2 mM?",
+        "hi": "यदि ऋणायन सांद्रता 2 mM हो, तो 10 mM² आयनिक गुणनफल प्राप्त करने के लिए धनायन सांद्रता (c_M) क्या होगा?"
+      },
+      "options": [
+        {
+          "en": "7 mM",
+          "hi": "7 mM"
+        },
+        {
+          "en": "4 mM",
+          "hi": "4 mM"
+        },
+        {
+          "en": "5 mM",
+          "hi": "5 mM"
+        },
+        {
+          "en": "6 mM",
+          "hi": "6 mM"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-qualitative-analysis-advanced_Q056",
+      "difficulty": "Easy",
+      "question": {
+        "en": "What cation concentration (c_M) yields ionic product [M+][X-] of 14 mM² if anion concentration is 7 mM?",
+        "hi": "यदि ऋणायन सांद्रता 7 mM हो, तो 14 mM² आयनिक गुणनफल प्राप्त करने के लिए धनायन सांद्रता (c_M) क्या होगा?"
+      },
+      "options": [
+        {
+          "en": "2 mM",
+          "hi": "2 mM"
+        },
+        {
+          "en": "3 mM",
+          "hi": "3 mM"
+        },
+        {
+          "en": "4 mM",
+          "hi": "4 mM"
+        },
+        {
+          "en": "1 mM",
+          "hi": "1 mM"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-qualitative-analysis-advanced_Q057",
+      "difficulty": "Hard",
+      "topic": "Chemistry Qualitative Analysis Advanced",
+      "subtopic": "Analytical Problem Solving",
+      "question": {
+        "en": "In a Daniell galvanic cell with non-standard concentrations (dilution #1144), 50 mL of 6 M solution is diluted to 60 mL. Calculate the final molarity.",
+        "hi": "अमानक सांद्रता वाले डेनियल गैल्वेनिक सेल (तनुकरण #1144) में 6 M विलयन के 50 mL को 60 mL तक तनु किया जाता है। अंतिम मोलरता ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "6 M",
+          "hi": "6 M"
+        },
+        {
+          "en": "10 M",
+          "hi": "10 M"
+        },
+        {
+          "en": "4 M",
+          "hi": "4 M"
+        },
+        {
+          "en": "5 M",
+          "hi": "5 M"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-qualitative-analysis-advanced_Q058",
+      "difficulty": "Easy",
+      "question": {
+        "en": "Determine anion concentration (c_X) needed for ionic product [M+][X-] = 12 mM² at cation concentration = 4 mM:",
+        "hi": "धनायन सांद्रता = 4 mM पर आयनिक गुणनफल = 12 mM² के लिए आवश्यक ऋणायन सांद्रता (c_X) ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "3 mM",
+          "hi": "3 mM"
+        },
+        {
+          "en": "4 mM",
+          "hi": "4 mM"
+        },
+        {
+          "en": "5 mM",
+          "hi": "5 mM"
+        },
+        {
+          "en": "2 mM",
+          "hi": "2 mM"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-qualitative-analysis-advanced_Q059",
+      "difficulty": "Easy",
+      "question": {
+        "en": "Determine anion concentration (c_X) needed for ionic product [M+][X-] = 20 mM² at cation concentration = 5 mM:",
+        "hi": "धनायन सांद्रता = 5 mM पर आयनिक गुणनफल = 20 mM² के लिए आवश्यक ऋणायन सांद्रता (c_X) ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "5 mM",
+          "hi": "5 mM"
+        },
+        {
+          "en": "6 mM",
+          "hi": "6 mM"
+        },
+        {
+          "en": "3 mM",
+          "hi": "3 mM"
+        },
+        {
+          "en": "4 mM",
+          "hi": "4 mM"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-qualitative-analysis-advanced_Q060",
+      "difficulty": "Very Hard",
+      "topic": "Chemistry Qualitative Analysis Advanced",
+      "subtopic": "Analytical Problem Solving",
+      "question": {
+        "en": "In a dilute aqueous non-electrolyte solution (case #1145) following A + 2B → C, 8 mol of A reacts with 14 mol of B. How many moles of C are formed?",
+        "hi": "तनु जलीय अन-विद्युतअपघट्य विलयन (प्रकरण #1145) में अभिक्रिया A + 2B → C के लिए 8 mol A की 14 mol B से अभिक्रिया कराने पर C के कितने मोल बनेंगे?"
+      },
+      "options": [
+        {
+          "en": "7 mol",
+          "hi": "7 mol"
+        },
+        {
+          "en": "8 mol",
+          "hi": "8 mol"
+        },
+        {
+          "en": "9 mol",
+          "hi": "9 mol"
+        },
+        {
+          "en": "22 mol",
+          "hi": "22 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-qualitative-analysis-advanced_Q061",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Find the change in ionic product [M+][X-] when cation concentration rises from 7 mM to 9 mM at anion concentration = 3 mM:",
+        "hi": "ऋणायन सांद्रता = 3 mM पर धनायन सांद्रता के 7 mM से 9 mM तक बढ़ने पर आयनिक गुणनफल में परिवर्तन ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "6 mM²",
+          "hi": "6 mM²"
+        },
+        {
+          "en": "3 mM²",
+          "hi": "3 mM²"
+        },
+        {
+          "en": "9 mM²",
+          "hi": "9 mM²"
+        },
+        {
+          "en": "12 mM²",
+          "hi": "12 mM²"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-qualitative-analysis-advanced_Q062",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Find the change in ionic product [M+][X-] when cation concentration rises from 8 mM to 10 mM at anion concentration = 2 mM:",
+        "hi": "ऋणायन सांद्रता = 2 mM पर धनायन सांद्रता के 8 mM से 10 mM तक बढ़ने पर आयनिक गुणनफल में परिवर्तन ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "2 mM²",
+          "hi": "2 mM²"
+        },
+        {
+          "en": "6 mM²",
+          "hi": "6 mM²"
+        },
+        {
+          "en": "8 mM²",
+          "hi": "8 mM²"
+        },
+        {
+          "en": "4 mM²",
+          "hi": "4 mM²"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-qualitative-analysis-advanced_Q063",
+      "difficulty": "Hard",
+      "topic": "Chemistry Qualitative Analysis Advanced",
+      "subtopic": "Analytical Problem Solving",
+      "question": {
+        "en": "For an octahedral transition-metal complex (kinetics #1146) with first-order half-life 13 min, calculate the time required for 87.5% completion.",
+        "hi": "अष्टफलकीय संक्रमण-धातु संकुल (बलगतिकी #1146) में प्रथम कोटि अभिक्रिया की अर्ध-आयु 13 min है। 87.5% पूर्ण होने में लगा समय ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "38 min",
+          "hi": "38 min"
+        },
+        {
+          "en": "39 min",
+          "hi": "39 min"
+        },
+        {
+          "en": "13 min",
+          "hi": "13 min"
+        },
+        {
+          "en": "52 min",
+          "hi": "52 min"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-qualitative-analysis-advanced_Q064",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Two setups have cation concentration values 2 mM and 3 mM with common anion concentration 9 mM. Find total ionic product [M+][X-]:",
+        "hi": "दो व्यवस्थाओं में धनायन सांद्रता के मान 2 mM और 3 mM तथा उभयनिष्ठ ऋणायन सांद्रता 9 mM है। कुल आयनिक गुणनफल ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "45 mM²",
+          "hi": "45 mM²"
+        },
+        {
+          "en": "18 mM²",
+          "hi": "18 mM²"
+        },
+        {
+          "en": "27 mM²",
+          "hi": "27 mM²"
+        },
+        {
+          "en": "54 mM²",
+          "hi": "54 mM²"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-qualitative-analysis-advanced_Q065",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Two setups have cation concentration values 3 mM and 4 mM with common anion concentration 5 mM. Find total ionic product [M+][X-]:",
+        "hi": "दो व्यवस्थाओं में धनायन सांद्रता के मान 3 mM और 4 mM तथा उभयनिष्ठ ऋणायन सांद्रता 5 mM है। कुल आयनिक गुणनफल ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "40 mM²",
+          "hi": "40 mM²"
+        },
+        {
+          "en": "35 mM²",
+          "hi": "35 mM²"
+        },
+        {
+          "en": "15 mM²",
+          "hi": "15 mM²"
+        },
+        {
+          "en": "20 mM²",
+          "hi": "20 mM²"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-qualitative-analysis-advanced_Q066",
+      "difficulty": "Very Hard",
+      "topic": "Chemistry Qualitative Analysis Advanced",
+      "subtopic": "Analytical Problem Solving",
+      "question": {
+        "en": "In a cubic crystal lattice with tetrahedral and octahedral voids (thermo #1147), step enthalpies are ΔH₁ = 90 kJ, ΔH₂ = 25 kJ, and reverse step ΔH₃ = 14 kJ. Find ΔH_net = ΔH₁ + ΔH₂ − ΔH₃.",
+        "hi": "चतुष्फलकीय और अष्टफलकीय रिक्तियों वाले घनीय क्रिस्टल जालक (ऊष्मागतिकी #1147) में पद एन्थैल्पी ΔH₁ = 90 kJ, ΔH₂ = 25 kJ तथा व्युत्क्रम पद ΔH₃ = 14 kJ हैं। ΔH_net = ΔH₁ + ΔH₂ − ΔH₃ ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "65 kJ",
+          "hi": "65 kJ"
+        },
+        {
+          "en": "106 kJ",
+          "hi": "106 kJ"
+        },
+        {
+          "en": "101 kJ",
+          "hi": "101 kJ"
+        },
+        {
+          "en": "129 kJ",
+          "hi": "129 kJ"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-qualitative-analysis-advanced_Q067",
+      "difficulty": "Easy",
+      "question": {
+        "en": "If cation concentration is scaled by 2 and anion concentration by 3, by what factor does ionic product [M+][X-] multiply?",
+        "hi": "यदि धनायन सांद्रता को 2 गुना और ऋणायन सांद्रता को 3 गुना कर दिया जाए, तो आयनिक गुणनफल कितने गुना हो जाएगा?"
+      },
+      "options": [
+        {
+          "en": "8",
+          "hi": "8"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "7",
+          "hi": "7"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-qualitative-analysis-advanced_Q068",
+      "difficulty": "Easy",
+      "question": {
+        "en": "If cation concentration is scaled by 3 and anion concentration by 4, by what factor does ionic product [M+][X-] multiply?",
+        "hi": "यदि धनायन सांद्रता को 3 गुना और ऋणायन सांद्रता को 4 गुना कर दिया जाए, तो आयनिक गुणनफल कितने गुना हो जाएगा?"
+      },
+      "options": [
+        {
+          "en": "13",
+          "hi": "13"
+        },
+        {
+          "en": "11",
+          "hi": "11"
+        },
+        {
+          "en": "12",
+          "hi": "12"
+        },
+        {
+          "en": "7",
+          "hi": "7"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-qualitative-analysis-advanced_Q069",
+      "difficulty": "Hard",
+      "topic": "Chemistry Qualitative Analysis Advanced",
+      "subtopic": "Analytical Problem Solving",
+      "question": {
+        "en": "In a Freundlich physisorption isotherm on activated charcoal (dilution #1148), 50 mL of 10 M solution is diluted to 100 mL. Calculate the final molarity.",
+        "hi": "सक्रिय चारकोल पर फ्रॉयंडलिक भौतिक अधिशोषण समतापी (तनुकरण #1148) में 10 M विलयन के 50 mL को 100 mL तक तनु किया जाता है। अंतिम मोलरता ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "6 M",
+          "hi": "6 M"
+        },
+        {
+          "en": "10 M",
+          "hi": "10 M"
+        },
+        {
+          "en": "4 M",
+          "hi": "4 M"
+        },
+        {
+          "en": "5 M",
+          "hi": "5 M"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-qualitative-analysis-advanced_Q070",
+      "difficulty": "Easy",
+      "question": {
+        "en": "Holding anion concentration constant, cation concentration grows by 15%. What percentage rise occurs in ionic product [M+][X-]?",
+        "hi": "ऋणायन सांद्रता को नियत रखते हुए धनायन सांद्रता में 15% वृद्धि होने पर आयनिक गुणनफल में कितने प्रतिशत वृद्धि होगी?"
+      },
+      "options": [
+        {
+          "en": "30 %",
+          "hi": "30 %"
+        },
+        {
+          "en": "25 %",
+          "hi": "25 %"
+        },
+        {
+          "en": "7 %",
+          "hi": "7 %"
+        },
+        {
+          "en": "15 %",
+          "hi": "15 %"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-qualitative-analysis-advanced_Q071",
+      "difficulty": "Easy",
+      "question": {
+        "en": "Holding anion concentration constant, cation concentration grows by 25%. What percentage rise occurs in ionic product [M+][X-]?",
+        "hi": "ऋणायन सांद्रता को नियत रखते हुए धनायन सांद्रता में 25% वृद्धि होने पर आयनिक गुणनफल में कितने प्रतिशत वृद्धि होगी?"
+      },
+      "options": [
+        {
+          "en": "12 %",
+          "hi": "12 %"
+        },
+        {
+          "en": "25 %",
+          "hi": "25 %"
+        },
+        {
+          "en": "50 %",
+          "hi": "50 %"
+        },
+        {
+          "en": "35 %",
+          "hi": "35 %"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-qualitative-analysis-advanced_Q072",
+      "difficulty": "Very Hard",
+      "topic": "Chemistry Qualitative Analysis Advanced",
+      "subtopic": "Analytical Problem Solving",
+      "question": {
+        "en": "In an SN2 nucleophilic substitution of an alkyl halide (case #1149) following A + 2B → C, 12 mol of A reacts with 22 mol of B. How many moles of C are formed?",
+        "hi": "ऐल्किल हैलाइड के SN2 नाभिकरागी प्रतिस्थापन (प्रकरण #1149) में अभिक्रिया A + 2B → C के लिए 12 mol A की 22 mol B से अभिक्रिया कराने पर C के कितने मोल बनेंगे?"
+      },
+      "options": [
+        {
+          "en": "11 mol",
+          "hi": "11 mol"
+        },
+        {
+          "en": "12 mol",
+          "hi": "12 mol"
+        },
+        {
+          "en": "13 mol",
+          "hi": "13 mol"
+        },
+        {
+          "en": "34 mol",
+          "hi": "34 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-qualitative-analysis-advanced_Q073",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "State 1 has cation concentration=2 mM, anion concentration=3 mM; State 2 has 4 mM, 9 mM. Find ionic product [M+][X-] gain:",
+        "hi": "अवस्था 1 में धनायन सांद्रता=2 mM, ऋणायन सांद्रता=3 mM तथा अवस्था 2 में 4 mM, 9 mM है। आयनिक गुणनफल में वृद्धि ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "12 mM²",
+          "hi": "12 mM²"
+        },
+        {
+          "en": "36 mM²",
+          "hi": "36 mM²"
+        },
+        {
+          "en": "30 mM²",
+          "hi": "30 mM²"
+        },
+        {
+          "en": "6 mM²",
+          "hi": "6 mM²"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-qualitative-analysis-advanced_Q074",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "State 1 has cation concentration=3 mM, anion concentration=4 mM; State 2 has 6 mM, 12 mM. Find ionic product [M+][X-] gain:",
+        "hi": "अवस्था 1 में धनायन सांद्रता=3 mM, ऋणायन सांद्रता=4 mM तथा अवस्था 2 में 6 mM, 12 mM है। आयनिक गुणनफल में वृद्धि ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "12 mM²",
+          "hi": "12 mM²"
+        },
+        {
+          "en": "24 mM²",
+          "hi": "24 mM²"
+        },
+        {
+          "en": "72 mM²",
+          "hi": "72 mM²"
+        },
+        {
+          "en": "60 mM²",
+          "hi": "60 mM²"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-qualitative-analysis-advanced_Q075",
+      "difficulty": "Hard",
+      "topic": "Chemistry Qualitative Analysis Advanced",
+      "subtopic": "Analytical Problem Solving",
+      "question": {
+        "en": "For an aldol condensation of an aliphatic aldehyde (kinetics #1150) with first-order half-life 17 min, calculate the time required for 87.5% completion.",
+        "hi": "ऐलिफैटिक ऐल्डिहाइड के ऐल्डोल संघनन (बलगतिकी #1150) में प्रथम कोटि अभिक्रिया की अर्ध-आयु 17 min है। 87.5% पूर्ण होने में लगा समय ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "50 min",
+          "hi": "50 min"
+        },
+        {
+          "en": "51 min",
+          "hi": "51 min"
+        },
+        {
+          "en": "17 min",
+          "hi": "17 min"
+        },
+        {
+          "en": "68 min",
+          "hi": "68 min"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-qualitative-analysis-advanced_Q076",
+      "difficulty": "Hard",
+      "question": {
+        "en": "Why does Br⁻ or I⁻ NOT give red vapors in the chromyl chloride test with K₂Cr₂O₇ and conc. H₂SO₄?",
+        "hi": "K₂Cr₂O₇ और सांद्र H₂SO₄ के साथ क्रोमिल क्लोराइड परीक्षण में Br⁻ या I⁻ लाल वाष्प क्यों नहीं देते?"
+      },
+      "options": [
+        {
+          "en": "CrO₂Br₂ is a blue solid",
+          "hi": "CrO₂Br₂ नीला ठोस है"
+        },
+        {
+          "en": "Br⁻ and I⁻ are oxidized to Br₂ and I₂ instead of forming volatile CrO₂Br₂/CrO₂I₂",
+          "hi": "Br⁻ और I⁻ वाष्पशील क्रोमिल हैलाइड के बजाय Br₂ और I₂ में ऑक्सीकृत हो जाते हैं"
+        },
+        {
+          "en": "F⁻ blocks the reaction",
+          "hi": "F⁻ अभिक्रिया रोकता है"
+        },
+        {
+          "en": "AgBr and AgI are insoluble in HNO₃",
+          "hi": "AgBr व AgI अविलेय हैं"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-qualitative-analysis-advanced_Q077",
+      "difficulty": "Hard",
+      "question": {
+        "en": "Which sulfide is YELLOW in color and soluble in yellow ammonium sulfide (NH₄)₂S₂?",
+        "hi": "कौन-सा सल्फाइड पीले रंग का होता है और पीले अमोनियम सल्फाइड (NH₄)₂S₂ में विलेय है?"
+      },
+      "options": [
+        {
+          "en": "CdS (insoluble in (NH₄)₂S₂)",
+          "hi": "CdS (insoluble में (NH₄)₂S₂)"
+        },
+        {
+          "en": "PbS (black)",
+          "hi": "PbS (black)"
+        },
+        {
+          "en": "CuS (black)",
+          "hi": "CuS (black)"
+        },
+        {
+          "en": "As₂S₃ (or SnS₂)",
+          "hi": "As₂S₃ (या SnS₂)"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-qualitative-analysis-advanced_Q078",
+      "difficulty": "Easy",
+      "question": {
+        "en": "Find maximum cation concentration (c_max) when solubility product Ksp is 20 μM² and common-ion concentration is 2 μM:",
+        "hi": "जब विलेयता गुणनफल Ksp 20 μM² और सम-आयन सांद्रता 2 μM हो, तो अधिकतम धनायन सांद्रता (c_max) ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "11 μM",
+          "hi": "11 μM"
+        },
+        {
+          "en": "20 μM",
+          "hi": "20 μM"
+        },
+        {
+          "en": "9 μM",
+          "hi": "9 μM"
+        },
+        {
+          "en": "10 μM",
+          "hi": "10 μM"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-qualitative-analysis-advanced_Q079",
+      "difficulty": "Easy",
+      "question": {
+        "en": "Find maximum cation concentration (c_max) when solubility product Ksp is 30 μM² and common-ion concentration is 3 μM:",
+        "hi": "जब विलेयता गुणनफल Ksp 30 μM² और सम-आयन सांद्रता 3 μM हो, तो अधिकतम धनायन सांद्रता (c_max) ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "11 μM",
+          "hi": "11 μM"
+        },
+        {
+          "en": "20 μM",
+          "hi": "20 μM"
+        },
+        {
+          "en": "9 μM",
+          "hi": "9 μM"
+        },
+        {
+          "en": "10 μM",
+          "hi": "10 μM"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-qualitative-analysis-advanced_Q080",
+      "difficulty": "Very Hard",
+      "topic": "Chemistry Qualitative Analysis Advanced",
+      "subtopic": "Analytical Problem Solving",
+      "question": {
+        "en": "In a xenon fluorides hydrolysis pathway (thermo #1151), step enthalpies are ΔH₁ = 130 kJ, ΔH₂ = 25 kJ, and reverse step ΔH₃ = 14 kJ. Find ΔH_net = ΔH₁ + ΔH₂ − ΔH₃.",
+        "hi": "जीनॉन फ्लोराइड के जल-अपघटन मार्ग (ऊष्मागतिकी #1151) में पद एन्थैल्पी ΔH₁ = 130 kJ, ΔH₂ = 25 kJ तथा व्युत्क्रम पद ΔH₃ = 14 kJ हैं। ΔH_net = ΔH₁ + ΔH₂ − ΔH₃ ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "105 kJ",
+          "hi": "105 kJ"
+        },
+        {
+          "en": "146 kJ",
+          "hi": "146 kJ"
+        },
+        {
+          "en": "141 kJ",
+          "hi": "141 kJ"
+        },
+        {
+          "en": "169 kJ",
+          "hi": "169 kJ"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-qualitative-analysis-advanced_Q081",
+      "difficulty": "Easy",
+      "question": {
+        "en": "Calculate solubility product Ksp (Ksp) required to produce maximum cation concentration = 12 μM with common-ion concentration = 2 μM:",
+        "hi": "सम-आयन सांद्रता = 2 μM के साथ अधिकतम धनायन सांद्रता = 12 μM प्राप्त करने के लिए आवश्यक विलेयता गुणनफल Ksp (Ksp) ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "22 μM²",
+          "hi": "22 μM²"
+        },
+        {
+          "en": "24 μM²",
+          "hi": "24 μM²"
+        },
+        {
+          "en": "26 μM²",
+          "hi": "26 μM²"
+        },
+        {
+          "en": "48 μM²",
+          "hi": "48 μM²"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-qualitative-analysis-advanced_Q082",
+      "difficulty": "Easy",
+      "question": {
+        "en": "Calculate solubility product Ksp (Ksp) required to produce maximum cation concentration = 12 μM with common-ion concentration = 3 μM:",
+        "hi": "सम-आयन सांद्रता = 3 μM के साथ अधिकतम धनायन सांद्रता = 12 μM प्राप्त करने के लिए आवश्यक विलेयता गुणनफल Ksp (Ksp) ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "36 μM²",
+          "hi": "36 μM²"
+        },
+        {
+          "en": "38 μM²",
+          "hi": "38 μM²"
+        },
+        {
+          "en": "72 μM²",
+          "hi": "72 μM²"
+        },
+        {
+          "en": "34 μM²",
+          "hi": "34 μM²"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-qualitative-analysis-advanced_Q083",
+      "difficulty": "Hard",
+      "topic": "Chemistry Qualitative Analysis Advanced",
+      "subtopic": "Analytical Problem Solving",
+      "question": {
+        "en": "In a zone-refining metallurgical purification step (dilution #1152), 50 mL of 14 M solution is diluted to 140 mL. Calculate the final molarity.",
+        "hi": "क्षेत्र परिष्करण धातुकर्म शुद्धिकरण चरण (तनुकरण #1152) में 14 M विलयन के 50 mL को 140 mL तक तनु किया जाता है। अंतिम मोलरता ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "6 M",
+          "hi": "6 M"
+        },
+        {
+          "en": "10 M",
+          "hi": "10 M"
+        },
+        {
+          "en": "4 M",
+          "hi": "4 M"
+        },
+        {
+          "en": "5 M",
+          "hi": "5 M"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-qualitative-analysis-advanced_Q084",
+      "difficulty": "Easy",
+      "question": {
+        "en": "For solubility product Ksp = 30 μM² and maximum cation concentration = 15 μM, determine common-ion concentration (c_ion):",
+        "hi": "विलेयता गुणनफल Ksp = 30 μM² और अधिकतम धनायन सांद्रता = 15 μM के लिए सम-आयन सांद्रता (c_ion) ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "2 μM",
+          "hi": "2 μM"
+        },
+        {
+          "en": "3 μM",
+          "hi": "3 μM"
+        },
+        {
+          "en": "4 μM",
+          "hi": "4 μM"
+        },
+        {
+          "en": "1 μM",
+          "hi": "1 μM"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-qualitative-analysis-advanced_Q085",
+      "difficulty": "Easy",
+      "question": {
+        "en": "For solubility product Ksp = 45 μM² and maximum cation concentration = 15 μM, determine common-ion concentration (c_ion):",
+        "hi": "विलेयता गुणनफल Ksp = 45 μM² और अधिकतम धनायन सांद्रता = 15 μM के लिए सम-आयन सांद्रता (c_ion) ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "6 μM",
+          "hi": "6 μM"
+        },
+        {
+          "en": "2 μM",
+          "hi": "2 μM"
+        },
+        {
+          "en": "3 μM",
+          "hi": "3 μM"
+        },
+        {
+          "en": "4 μM",
+          "hi": "4 μM"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-qualitative-analysis-advanced_Q086",
+      "difficulty": "Very Hard",
+      "topic": "Chemistry Qualitative Analysis Advanced",
+      "subtopic": "Analytical Problem Solving",
+      "question": {
+        "en": "In an ideal gas sample at STP (case #1153) following A + 2B → C, 16 mol of A reacts with 30 mol of B. How many moles of C are formed?",
+        "hi": "STP पर एक आदर्श गैस नमूने (प्रकरण #1153) में अभिक्रिया A + 2B → C के लिए 16 mol A की 30 mol B से अभिक्रिया कराने पर C के कितने मोल बनेंगे?"
+      },
+      "options": [
+        {
+          "en": "15 mol",
+          "hi": "15 mol"
+        },
+        {
+          "en": "16 mol",
+          "hi": "16 mol"
+        },
+        {
+          "en": "17 mol",
+          "hi": "17 mol"
+        },
+        {
+          "en": "46 mol",
+          "hi": "46 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-qualitative-analysis-advanced_Q087",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Initial maximum cation concentration is 40 μM. If common-ion concentration increases 2-fold at constant solubility product Ksp, find new maximum cation concentration:",
+        "hi": "प्रारंभिक अधिकतम धनायन सांद्रता 40 μM है। यदि नियत विलेयता गुणनफल Ksp पर सम-आयन सांद्रता 2 गुना हो जाए, तो नया अधिकतम धनायन सांद्रता ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "20 μM",
+          "hi": "20 μM"
+        },
+        {
+          "en": "80 μM",
+          "hi": "80 μM"
+        },
+        {
+          "en": "22 μM",
+          "hi": "22 μM"
+        },
+        {
+          "en": "40 μM",
+          "hi": "40 μM"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-qualitative-analysis-advanced_Q088",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Initial maximum cation concentration is 60 μM. If common-ion concentration increases 3-fold at constant solubility product Ksp, find new maximum cation concentration:",
+        "hi": "प्रारंभिक अधिकतम धनायन सांद्रता 60 μM है। यदि नियत विलेयता गुणनफल Ksp पर सम-आयन सांद्रता 3 गुना हो जाए, तो नया अधिकतम धनायन सांद्रता ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "40 μM",
+          "hi": "40 μM"
+        },
+        {
+          "en": "20 μM",
+          "hi": "20 μM"
+        },
+        {
+          "en": "180 μM",
+          "hi": "180 μM"
+        },
+        {
+          "en": "22 μM",
+          "hi": "22 μM"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-qualitative-analysis-advanced_Q089",
+      "difficulty": "Hard",
+      "topic": "Chemistry Qualitative Analysis Advanced",
+      "subtopic": "Analytical Problem Solving",
+      "question": {
+        "en": "For a buffer solution of weak acid and conjugate base (kinetics #1154) with first-order half-life 21 min, calculate the time required for 87.5% completion.",
+        "hi": "दुर्बल अम्ल और संयुग्मी क्षार के बफर विलयन (बलगतिकी #1154) में प्रथम कोटि अभिक्रिया की अर्ध-आयु 21 min है। 87.5% पूर्ण होने में लगा समय ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "62 min",
+          "hi": "62 min"
+        },
+        {
+          "en": "63 min",
+          "hi": "63 min"
+        },
+        {
+          "en": "21 min",
+          "hi": "21 min"
+        },
+        {
+          "en": "84 min",
+          "hi": "84 min"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-qualitative-analysis-advanced_Q090",
+      "difficulty": "Easy",
+      "question": {
+        "en": "Given maximum cation concentration = 10 μM, what happens to maximum cation concentration if solubility product Ksp becomes 2 times larger at fixed common-ion concentration?",
+        "hi": "दिया गया अधिकतम धनायन सांद्रता = 10 μM है। नियत सम-आयन सांद्रता पर विलेयता गुणनफल Ksp 2 गुना होने पर नया अधिकतम धनायन सांद्रता क्या होगा?"
+      },
+      "options": [
+        {
+          "en": "10 μM",
+          "hi": "10 μM"
+        },
+        {
+          "en": "5 μM",
+          "hi": "5 μM"
+        },
+        {
+          "en": "20 μM",
+          "hi": "20 μM"
+        },
+        {
+          "en": "23 μM",
+          "hi": "23 μM"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-qualitative-analysis-advanced_Q091",
+      "difficulty": "Easy",
+      "question": {
+        "en": "Given maximum cation concentration = 15 μM, what happens to maximum cation concentration if solubility product Ksp becomes 3 times larger at fixed common-ion concentration?",
+        "hi": "दिया गया अधिकतम धनायन सांद्रता = 15 μM है। नियत सम-आयन सांद्रता पर विलेयता गुणनफल Ksp 3 गुना होने पर नया अधिकतम धनायन सांद्रता क्या होगा?"
+      },
+      "options": [
+        {
+          "en": "48 μM",
+          "hi": "48 μM"
+        },
+        {
+          "en": "15 μM",
+          "hi": "15 μM"
+        },
+        {
+          "en": "5 μM",
+          "hi": "5 μM"
+        },
+        {
+          "en": "45 μM",
+          "hi": "45 μM"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-qualitative-analysis-advanced_Q092",
+      "difficulty": "Very Hard",
+      "topic": "Chemistry Qualitative Analysis Advanced",
+      "subtopic": "Analytical Problem Solving",
+      "question": {
+        "en": "In a first-order decomposition reaction in a closed vessel (thermo #1155), step enthalpies are ΔH₁ = 170 kJ, ΔH₂ = 25 kJ, and reverse step ΔH₃ = 14 kJ. Find ΔH_net = ΔH₁ + ΔH₂ − ΔH₃.",
+        "hi": "बंद पात्र में प्रथम कोटि अपघटन अभिक्रिया (ऊष्मागतिकी #1155) में पद एन्थैल्पी ΔH₁ = 170 kJ, ΔH₂ = 25 kJ तथा व्युत्क्रम पद ΔH₃ = 14 kJ हैं। ΔH_net = ΔH₁ + ΔH₂ − ΔH₃ ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "145 kJ",
+          "hi": "145 kJ"
+        },
+        {
+          "en": "186 kJ",
+          "hi": "186 kJ"
+        },
+        {
+          "en": "181 kJ",
+          "hi": "181 kJ"
+        },
+        {
+          "en": "209 kJ",
+          "hi": "209 kJ"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-qualitative-analysis-advanced_Q093",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "When solubility product Ksp doubles from 20 μM² to 40 μM² at common-ion concentration=2 μM, find the rise in maximum cation concentration:",
+        "hi": "सम-आयन सांद्रता=2 μM पर विलेयता गुणनफल Ksp के 20 μM² से 40 μM² तक दोगुना होने पर अधिकतम धनायन सांद्रता में वृद्धि ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "12 μM",
+          "hi": "12 μM"
+        },
+        {
+          "en": "5 μM",
+          "hi": "5 μM"
+        },
+        {
+          "en": "10 μM",
+          "hi": "10 μM"
+        },
+        {
+          "en": "20 μM",
+          "hi": "20 μM"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-qualitative-analysis-advanced_Q094",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "When solubility product Ksp doubles from 30 μM² to 60 μM² at common-ion concentration=3 μM, find the rise in maximum cation concentration:",
+        "hi": "सम-आयन सांद्रता=3 μM पर विलेयता गुणनफल Ksp के 30 μM² से 60 μM² तक दोगुना होने पर अधिकतम धनायन सांद्रता में वृद्धि ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "20 μM",
+          "hi": "20 μM"
+        },
+        {
+          "en": "12 μM",
+          "hi": "12 μM"
+        },
+        {
+          "en": "5 μM",
+          "hi": "5 μM"
+        },
+        {
+          "en": "10 μM",
+          "hi": "10 μM"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-qualitative-analysis-advanced_Q095",
+      "difficulty": "Hard",
+      "topic": "Chemistry Qualitative Analysis Advanced",
+      "subtopic": "Analytical Problem Solving",
+      "question": {
+        "en": "In a Daniell galvanic cell with non-standard concentrations (dilution #1156), 50 mL of 18 M solution is diluted to 180 mL. Calculate the final molarity.",
+        "hi": "अमानक सांद्रता वाले डेनियल गैल्वेनिक सेल (तनुकरण #1156) में 18 M विलयन के 50 mL को 180 mL तक तनु किया जाता है। अंतिम मोलरता ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "6 M",
+          "hi": "6 M"
+        },
+        {
+          "en": "10 M",
+          "hi": "10 M"
+        },
+        {
+          "en": "4 M",
+          "hi": "4 M"
+        },
+        {
+          "en": "5 M",
+          "hi": "5 M"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-qualitative-analysis-advanced_Q096",
+      "difficulty": "Easy",
+      "question": {
+        "en": "Calculate CuS precipitate formed (n_CuS) when Cu2+ millimoles is 2 mmol and 1:1 stoichiometry is 1:",
+        "hi": "जब Cu2+ मिलीमोल 2 mmol और 1:1 रससमीकरणमिति 1 हो, तो निर्मित CuS अवक्षेप (n_CuS) की गणना कीजिए:"
+      },
+      "options": [
+        {
+          "en": "1 mmol",
+          "hi": "1 mmol"
+        },
+        {
+          "en": "2 mmol",
+          "hi": "2 mmol"
+        },
+        {
+          "en": "3 mmol",
+          "hi": "3 mmol"
+        },
+        {
+          "en": "4 mmol",
+          "hi": "4 mmol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-qualitative-analysis-advanced_Q097",
+      "difficulty": "Easy",
+      "question": {
+        "en": "Calculate CuS precipitate formed (n_CuS) when Cu2+ millimoles is 3 mmol and 1:1 stoichiometry is 1:",
+        "hi": "जब Cu2+ मिलीमोल 3 mmol और 1:1 रससमीकरणमिति 1 हो, तो निर्मित CuS अवक्षेप (n_CuS) की गणना कीजिए:"
+      },
+      "options": [
+        {
+          "en": "5 mmol",
+          "hi": "5 mmol"
+        },
+        {
+          "en": "3 mmol",
+          "hi": "3 mmol"
+        },
+        {
+          "en": "4 mmol",
+          "hi": "4 mmol"
+        },
+        {
+          "en": "6 mmol",
+          "hi": "6 mmol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-qualitative-analysis-advanced_Q098",
+      "difficulty": "Very Hard",
+      "topic": "Chemistry Qualitative Analysis Advanced",
+      "subtopic": "Analytical Problem Solving",
+      "question": {
+        "en": "In a dilute aqueous non-electrolyte solution (case #1157) following A + 2B → C, 3 mol of A reacts with 4 mol of B. How many moles of C are formed?",
+        "hi": "तनु जलीय अन-विद्युतअपघट्य विलयन (प्रकरण #1157) में अभिक्रिया A + 2B → C के लिए 3 mol A की 4 mol B से अभिक्रिया कराने पर C के कितने मोल बनेंगे?"
+      },
+      "options": [
+        {
+          "en": "2 mol",
+          "hi": "2 mol"
+        },
+        {
+          "en": "3 mol",
+          "hi": "3 mol"
+        },
+        {
+          "en": "4 mol",
+          "hi": "4 mol"
+        },
+        {
+          "en": "7 mol",
+          "hi": "7 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-qualitative-analysis-advanced_Q099",
+      "difficulty": "Easy",
+      "question": {
+        "en": "What Cu2+ millimoles (n_Cu) yields CuS precipitate formed of 5 mmol if 1:1 stoichiometry is 1?",
+        "hi": "यदि 1:1 रससमीकरणमिति 1 हो, तो 5 mmol निर्मित CuS अवक्षेप प्राप्त करने के लिए Cu2+ मिलीमोल (n_Cu) क्या होगा?"
+      },
+      "options": [
+        {
+          "en": "7 mmol",
+          "hi": "7 mmol"
+        },
+        {
+          "en": "4 mmol",
+          "hi": "4 mmol"
+        },
+        {
+          "en": "5 mmol",
+          "hi": "5 mmol"
+        },
+        {
+          "en": "6 mmol",
+          "hi": "6 mmol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-qualitative-analysis-advanced_Q100",
+      "difficulty": "Easy",
+      "question": {
+        "en": "What Cu2+ millimoles (n_Cu) yields CuS precipitate formed of 6 mmol if 1:1 stoichiometry is 1?",
+        "hi": "यदि 1:1 रससमीकरणमिति 1 हो, तो 6 mmol निर्मित CuS अवक्षेप प्राप्त करने के लिए Cu2+ मिलीमोल (n_Cu) क्या होगा?"
+      },
+      "options": [
+        {
+          "en": "6 mmol",
+          "hi": "6 mmol"
+        },
+        {
+          "en": "7 mmol",
+          "hi": "7 mmol"
+        },
+        {
+          "en": "8 mmol",
+          "hi": "8 mmol"
+        },
+        {
+          "en": "5 mmol",
+          "hi": "5 mmol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-qualitative-analysis-advanced_Q101",
+      "difficulty": "Hard",
+      "topic": "Chemistry Qualitative Analysis Advanced",
+      "subtopic": "Analytical Problem Solving",
+      "question": {
+        "en": "For an octahedral transition-metal complex (kinetics #1158) with first-order half-life 9 min, calculate the time required for 87.5% completion.",
+        "hi": "अष्टफलकीय संक्रमण-धातु संकुल (बलगतिकी #1158) में प्रथम कोटि अभिक्रिया की अर्ध-आयु 9 min है। 87.5% पूर्ण होने में लगा समय ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "26 min",
+          "hi": "26 min"
+        },
+        {
+          "en": "27 min",
+          "hi": "27 min"
+        },
+        {
+          "en": "9 min",
+          "hi": "9 min"
+        },
+        {
+          "en": "36 min",
+          "hi": "36 min"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-qualitative-analysis-advanced_Q102",
+      "difficulty": "Easy",
+      "question": {
+        "en": "Determine 1:1 stoichiometry (1) needed for CuS precipitate formed = 8 mmol at Cu2+ millimoles = 8 mmol:",
+        "hi": "Cu2+ मिलीमोल = 8 mmol पर निर्मित CuS अवक्षेप = 8 mmol के लिए आवश्यक 1:1 रससमीकरणमिति (1) ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "0",
+          "hi": "0"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-qualitative-analysis-advanced_Q103",
+      "difficulty": "Easy",
+      "question": {
+        "en": "Determine 1:1 stoichiometry (1) needed for CuS precipitate formed = 9 mmol at Cu2+ millimoles = 9 mmol:",
+        "hi": "Cu2+ मिलीमोल = 9 mmol पर निर्मित CuS अवक्षेप = 9 mmol के लिए आवश्यक 1:1 रससमीकरणमिति (1) ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "1",
+          "hi": "1"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "0",
+          "hi": "0"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-qualitative-analysis-advanced_Q104",
+      "difficulty": "Very Hard",
+      "topic": "Chemistry Qualitative Analysis Advanced",
+      "subtopic": "Analytical Problem Solving",
+      "question": {
+        "en": "In a cubic crystal lattice with tetrahedral and octahedral voids (thermo #1159), step enthalpies are ΔH₁ = 40 kJ, ΔH₂ = 30 kJ, and reverse step ΔH₃ = 14 kJ. Find ΔH_net = ΔH₁ + ΔH₂ − ΔH₃.",
+        "hi": "चतुष्फलकीय और अष्टफलकीय रिक्तियों वाले घनीय क्रिस्टल जालक (ऊष्मागतिकी #1159) में पद एन्थैल्पी ΔH₁ = 40 kJ, ΔH₂ = 30 kJ तथा व्युत्क्रम पद ΔH₃ = 14 kJ हैं। ΔH_net = ΔH₁ + ΔH₂ − ΔH₃ ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "10 kJ",
+          "hi": "10 kJ"
+        },
+        {
+          "en": "61 kJ",
+          "hi": "61 kJ"
+        },
+        {
+          "en": "56 kJ",
+          "hi": "56 kJ"
+        },
+        {
+          "en": "84 kJ",
+          "hi": "84 kJ"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-qualitative-analysis-advanced_Q105",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Find the change in CuS precipitate formed when Cu2+ millimoles rises from 11 mmol to 13 mmol at 1:1 stoichiometry = 1:",
+        "hi": "1:1 रससमीकरणमिति = 1 पर Cu2+ मिलीमोल के 11 mmol से 13 mmol तक बढ़ने पर निर्मित CuS अवक्षेप में परिवर्तन ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "3 mmol",
+          "hi": "3 mmol"
+        },
+        {
+          "en": "4 mmol",
+          "hi": "4 mmol"
+        },
+        {
+          "en": "2 mmol",
+          "hi": "2 mmol"
+        },
+        {
+          "en": "1 mmol",
+          "hi": "1 mmol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-qualitative-analysis-advanced_Q106",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Find the change in CuS precipitate formed when Cu2+ millimoles rises from 12 mmol to 14 mmol at 1:1 stoichiometry = 1:",
+        "hi": "1:1 रससमीकरणमिति = 1 पर Cu2+ मिलीमोल के 12 mmol से 14 mmol तक बढ़ने पर निर्मित CuS अवक्षेप में परिवर्तन ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "1 mmol",
+          "hi": "1 mmol"
+        },
+        {
+          "en": "3 mmol",
+          "hi": "3 mmol"
+        },
+        {
+          "en": "4 mmol",
+          "hi": "4 mmol"
+        },
+        {
+          "en": "2 mmol",
+          "hi": "2 mmol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-qualitative-analysis-advanced_Q107",
+      "difficulty": "Hard",
+      "topic": "Chemistry Qualitative Analysis Advanced",
+      "subtopic": "Analytical Problem Solving",
+      "question": {
+        "en": "In a Freundlich physisorption isotherm on activated charcoal (dilution #1160), 60 mL of 5 M solution is diluted to 50 mL. Calculate the final molarity.",
+        "hi": "सक्रिय चारकोल पर फ्रॉयंडलिक भौतिक अधिशोषण समतापी (तनुकरण #1160) में 5 M विलयन के 60 mL को 50 mL तक तनु किया जाता है। अंतिम मोलरता ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "7 M",
+          "hi": "7 M"
+        },
+        {
+          "en": "12 M",
+          "hi": "12 M"
+        },
+        {
+          "en": "5 M",
+          "hi": "5 M"
+        },
+        {
+          "en": "6 M",
+          "hi": "6 M"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-qualitative-analysis-advanced_Q108",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Two setups have Cu2+ millimoles values 14 mmol and 15 mmol with common 1:1 stoichiometry 1. Find total CuS precipitate formed:",
+        "hi": "दो व्यवस्थाओं में Cu2+ मिलीमोल के मान 14 mmol और 15 mmol तथा उभयनिष्ठ 1:1 रससमीकरणमिति 1 है। कुल निर्मित CuS अवक्षेप ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "15 mmol",
+          "hi": "15 mmol"
+        },
+        {
+          "en": "30 mmol",
+          "hi": "30 mmol"
+        },
+        {
+          "en": "29 mmol",
+          "hi": "29 mmol"
+        },
+        {
+          "en": "14 mmol",
+          "hi": "14 mmol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-qualitative-analysis-advanced_Q109",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Two setups have Cu2+ millimoles values 15 mmol and 16 mmol with common 1:1 stoichiometry 1. Find total CuS precipitate formed:",
+        "hi": "दो व्यवस्थाओं में Cu2+ मिलीमोल के मान 15 mmol और 16 mmol तथा उभयनिष्ठ 1:1 रससमीकरणमिति 1 है। कुल निर्मित CuS अवक्षेप ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "15 mmol",
+          "hi": "15 mmol"
+        },
+        {
+          "en": "16 mmol",
+          "hi": "16 mmol"
+        },
+        {
+          "en": "32 mmol",
+          "hi": "32 mmol"
+        },
+        {
+          "en": "31 mmol",
+          "hi": "31 mmol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-qualitative-analysis-advanced_Q110",
+      "difficulty": "Very Hard",
+      "topic": "Chemistry Qualitative Analysis Advanced",
+      "subtopic": "Analytical Problem Solving",
+      "question": {
+        "en": "In an SN2 nucleophilic substitution of an alkyl halide (case #1161) following A + 2B → C, 7 mol of A reacts with 12 mol of B. How many moles of C are formed?",
+        "hi": "ऐल्किल हैलाइड के SN2 नाभिकरागी प्रतिस्थापन (प्रकरण #1161) में अभिक्रिया A + 2B → C के लिए 7 mol A की 12 mol B से अभिक्रिया कराने पर C के कितने मोल बनेंगे?"
+      },
+      "options": [
+        {
+          "en": "6 mol",
+          "hi": "6 mol"
+        },
+        {
+          "en": "7 mol",
+          "hi": "7 mol"
+        },
+        {
+          "en": "8 mol",
+          "hi": "8 mol"
+        },
+        {
+          "en": "19 mol",
+          "hi": "19 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-qualitative-analysis-advanced_Q111",
+      "difficulty": "Easy",
+      "question": {
+        "en": "If Cu2+ millimoles is scaled by 2 and 1:1 stoichiometry by 3, by what factor does CuS precipitate formed multiply?",
+        "hi": "यदि Cu2+ मिलीमोल को 2 गुना और 1:1 रससमीकरणमिति को 3 गुना कर दिया जाए, तो निर्मित CuS अवक्षेप कितने गुना हो जाएगा?"
+      },
+      "options": [
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "7",
+          "hi": "7"
+        },
+        {
+          "en": "8",
+          "hi": "8"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-qualitative-analysis-advanced_Q112",
+      "difficulty": "Easy",
+      "question": {
+        "en": "If Cu2+ millimoles is scaled by 3 and 1:1 stoichiometry by 4, by what factor does CuS precipitate formed multiply?",
+        "hi": "यदि Cu2+ मिलीमोल को 3 गुना और 1:1 रससमीकरणमिति को 4 गुना कर दिया जाए, तो निर्मित CuS अवक्षेप कितने गुना हो जाएगा?"
+      },
+      "options": [
+        {
+          "en": "7",
+          "hi": "7"
+        },
+        {
+          "en": "13",
+          "hi": "13"
+        },
+        {
+          "en": "11",
+          "hi": "11"
+        },
+        {
+          "en": "12",
+          "hi": "12"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-qualitative-analysis-advanced_Q113",
+      "difficulty": "Hard",
+      "topic": "Chemistry Qualitative Analysis Advanced",
+      "subtopic": "Analytical Problem Solving",
+      "question": {
+        "en": "For an aldol condensation of an aliphatic aldehyde (kinetics #1162) with first-order half-life 13 min, calculate the time required for 87.5% completion.",
+        "hi": "ऐलिफैटिक ऐल्डिहाइड के ऐल्डोल संघनन (बलगतिकी #1162) में प्रथम कोटि अभिक्रिया की अर्ध-आयु 13 min है। 87.5% पूर्ण होने में लगा समय ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "38 min",
+          "hi": "38 min"
+        },
+        {
+          "en": "39 min",
+          "hi": "39 min"
+        },
+        {
+          "en": "13 min",
+          "hi": "13 min"
+        },
+        {
+          "en": "52 min",
+          "hi": "52 min"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-qualitative-analysis-advanced_Q114",
+      "difficulty": "Easy",
+      "question": {
+        "en": "Holding 1:1 stoichiometry constant, Cu2+ millimoles grows by 15%. What percentage rise occurs in CuS precipitate formed?",
+        "hi": "1:1 रससमीकरणमिति को नियत रखते हुए Cu2+ मिलीमोल में 15% वृद्धि होने पर निर्मित CuS अवक्षेप में कितने प्रतिशत वृद्धि होगी?"
+      },
+      "options": [
+        {
+          "en": "15 %",
+          "hi": "15 %"
+        },
+        {
+          "en": "30 %",
+          "hi": "30 %"
+        },
+        {
+          "en": "25 %",
+          "hi": "25 %"
+        },
+        {
+          "en": "7 %",
+          "hi": "7 %"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-qualitative-analysis-advanced_Q115",
+      "difficulty": "Easy",
+      "question": {
+        "en": "Holding 1:1 stoichiometry constant, Cu2+ millimoles grows by 25%. What percentage rise occurs in CuS precipitate formed?",
+        "hi": "1:1 रससमीकरणमिति को नियत रखते हुए Cu2+ मिलीमोल में 25% वृद्धि होने पर निर्मित CuS अवक्षेप में कितने प्रतिशत वृद्धि होगी?"
+      },
+      "options": [
+        {
+          "en": "12 %",
+          "hi": "12 %"
+        },
+        {
+          "en": "25 %",
+          "hi": "25 %"
+        },
+        {
+          "en": "50 %",
+          "hi": "50 %"
+        },
+        {
+          "en": "35 %",
+          "hi": "35 %"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-qualitative-analysis-advanced_Q116",
+      "difficulty": "Very Hard",
+      "topic": "Chemistry Qualitative Analysis Advanced",
+      "subtopic": "Analytical Problem Solving",
+      "question": {
+        "en": "In a xenon fluorides hydrolysis pathway (thermo #1163), step enthalpies are ΔH₁ = 80 kJ, ΔH₂ = 30 kJ, and reverse step ΔH₃ = 14 kJ. Find ΔH_net = ΔH₁ + ΔH₂ − ΔH₃.",
+        "hi": "जीनॉन फ्लोराइड के जल-अपघटन मार्ग (ऊष्मागतिकी #1163) में पद एन्थैल्पी ΔH₁ = 80 kJ, ΔH₂ = 30 kJ तथा व्युत्क्रम पद ΔH₃ = 14 kJ हैं। ΔH_net = ΔH₁ + ΔH₂ − ΔH₃ ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "50 kJ",
+          "hi": "50 kJ"
+        },
+        {
+          "en": "101 kJ",
+          "hi": "101 kJ"
+        },
+        {
+          "en": "96 kJ",
+          "hi": "96 kJ"
+        },
+        {
+          "en": "124 kJ",
+          "hi": "124 kJ"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-qualitative-analysis-advanced_Q117",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "State 1 has Cu2+ millimoles=2 mmol, 1:1 stoichiometry=1; State 2 has 4 mmol, 3. Find CuS precipitate formed gain:",
+        "hi": "अवस्था 1 में Cu2+ मिलीमोल=2 mmol, 1:1 रससमीकरणमिति=1 तथा अवस्था 2 में 4 mmol, 3 है। निर्मित CuS अवक्षेप में वृद्धि ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "4 mmol",
+          "hi": "4 mmol"
+        },
+        {
+          "en": "12 mmol",
+          "hi": "12 mmol"
+        },
+        {
+          "en": "10 mmol",
+          "hi": "10 mmol"
+        },
+        {
+          "en": "2 mmol",
+          "hi": "2 mmol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-qualitative-analysis-advanced_Q118",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "State 1 has Cu2+ millimoles=3 mmol, 1:1 stoichiometry=1; State 2 has 6 mmol, 3. Find CuS precipitate formed gain:",
+        "hi": "अवस्था 1 में Cu2+ मिलीमोल=3 mmol, 1:1 रससमीकरणमिति=1 तथा अवस्था 2 में 6 mmol, 3 है। निर्मित CuS अवक्षेप में वृद्धि ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "15 mmol",
+          "hi": "15 mmol"
+        },
+        {
+          "en": "3 mmol",
+          "hi": "3 mmol"
+        },
+        {
+          "en": "6 mmol",
+          "hi": "6 mmol"
+        },
+        {
+          "en": "18 mmol",
+          "hi": "18 mmol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-qualitative-analysis-advanced_Q119",
+      "difficulty": "Hard",
+      "topic": "Chemistry Qualitative Analysis Advanced",
+      "subtopic": "Analytical Problem Solving",
+      "question": {
+        "en": "In a zone-refining metallurgical purification step (dilution #1164), 60 mL of 9 M solution is diluted to 90 mL. Calculate the final molarity.",
+        "hi": "क्षेत्र परिष्करण धातुकर्म शुद्धिकरण चरण (तनुकरण #1164) में 9 M विलयन के 60 mL को 90 mL तक तनु किया जाता है। अंतिम मोलरता ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "7 M",
+          "hi": "7 M"
+        },
+        {
+          "en": "12 M",
+          "hi": "12 M"
+        },
+        {
+          "en": "5 M",
+          "hi": "5 M"
+        },
+        {
+          "en": "6 M",
+          "hi": "6 M"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-qualitative-analysis-advanced_Q120",
+      "difficulty": "Easy",
+      "question": {
+        "en": "Calculate CrO2Cl2 formed (n_CrO2Cl2) when chloride pairs (2 Cl⁻) is 1 mmol and CrO2Cl2 factor is 1 :",
+        "hi": "जब क्लोराइड युग्म 1 mmol और CrO2Cl2 गुणक 1  हो, तो निर्मित CrO2Cl2 (n_CrO2Cl2) की गणना कीजिए:"
+      },
+      "options": [
+        {
+          "en": "4 mmol",
+          "hi": "4 mmol"
+        },
+        {
+          "en": "3 mmol",
+          "hi": "3 mmol"
+        },
+        {
+          "en": "1 mmol",
+          "hi": "1 mmol"
+        },
+        {
+          "en": "2 mmol",
+          "hi": "2 mmol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-qualitative-analysis-advanced_Q121",
+      "difficulty": "Easy",
+      "question": {
+        "en": "Calculate CrO2Cl2 formed (n_CrO2Cl2) when chloride pairs (2 Cl⁻) is 2 mmol and CrO2Cl2 factor is 1 :",
+        "hi": "जब क्लोराइड युग्म 2 mmol और CrO2Cl2 गुणक 1  हो, तो निर्मित CrO2Cl2 (n_CrO2Cl2) की गणना कीजिए:"
+      },
+      "options": [
+        {
+          "en": "5 mmol",
+          "hi": "5 mmol"
+        },
+        {
+          "en": "4 mmol",
+          "hi": "4 mmol"
+        },
+        {
+          "en": "6 mmol",
+          "hi": "6 mmol"
+        },
+        {
+          "en": "8 mmol",
+          "hi": "8 mmol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-qualitative-analysis-advanced_Q122",
+      "difficulty": "Very Hard",
+      "topic": "Chemistry Qualitative Analysis Advanced",
+      "subtopic": "Analytical Problem Solving",
+      "question": {
+        "en": "In an ideal gas sample at STP (case #1165) following A + 2B → C, 11 mol of A reacts with 20 mol of B. How many moles of C are formed?",
+        "hi": "STP पर एक आदर्श गैस नमूने (प्रकरण #1165) में अभिक्रिया A + 2B → C के लिए 11 mol A की 20 mol B से अभिक्रिया कराने पर C के कितने मोल बनेंगे?"
+      },
+      "options": [
+        {
+          "en": "10 mol",
+          "hi": "10 mol"
+        },
+        {
+          "en": "11 mol",
+          "hi": "11 mol"
+        },
+        {
+          "en": "12 mol",
+          "hi": "12 mol"
+        },
+        {
+          "en": "31 mol",
+          "hi": "31 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-qualitative-analysis-advanced_Q123",
+      "difficulty": "Easy",
+      "question": {
+        "en": "What chloride pairs (2 Cl⁻) (n_Cl) yields CrO2Cl2 formed of 8 mmol if CrO2Cl2 factor is 1?",
+        "hi": "यदि CrO2Cl2 गुणक 1 हो, तो 8 mmol निर्मित CrO2Cl2 प्राप्त करने के लिए क्लोराइड युग्म (n_Cl) क्या होगा?"
+      },
+      "options": [
+        {
+          "en": "6 mmol",
+          "hi": "6 mmol"
+        },
+        {
+          "en": "3 mmol",
+          "hi": "3 mmol"
+        },
+        {
+          "en": "4 mmol",
+          "hi": "4 mmol"
+        },
+        {
+          "en": "5 mmol",
+          "hi": "5 mmol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-qualitative-analysis-advanced_Q124",
+      "difficulty": "Easy",
+      "question": {
+        "en": "What chloride pairs (2 Cl⁻) (n_Cl) yields CrO2Cl2 formed of 10 mmol if CrO2Cl2 factor is 1?",
+        "hi": "यदि CrO2Cl2 गुणक 1 हो, तो 10 mmol निर्मित CrO2Cl2 प्राप्त करने के लिए क्लोराइड युग्म (n_Cl) क्या होगा?"
+      },
+      "options": [
+        {
+          "en": "4 mmol",
+          "hi": "4 mmol"
+        },
+        {
+          "en": "5 mmol",
+          "hi": "5 mmol"
+        },
+        {
+          "en": "6 mmol",
+          "hi": "6 mmol"
+        },
+        {
+          "en": "7 mmol",
+          "hi": "7 mmol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-qualitative-analysis-advanced_Q125",
+      "difficulty": "Hard",
+      "topic": "Chemistry Qualitative Analysis Advanced",
+      "subtopic": "Analytical Problem Solving",
+      "question": {
+        "en": "For a buffer solution of weak acid and conjugate base (kinetics #1166) with first-order half-life 17 min, calculate the time required for 87.5% completion.",
+        "hi": "दुर्बल अम्ल और संयुग्मी क्षार के बफर विलयन (बलगतिकी #1166) में प्रथम कोटि अभिक्रिया की अर्ध-आयु 17 min है। 87.5% पूर्ण होने में लगा समय ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "50 min",
+          "hi": "50 min"
+        },
+        {
+          "en": "51 min",
+          "hi": "51 min"
+        },
+        {
+          "en": "17 min",
+          "hi": "17 min"
+        },
+        {
+          "en": "68 min",
+          "hi": "68 min"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-qualitative-analysis-advanced_Q126",
+      "difficulty": "Easy",
+      "question": {
+        "en": "Determine CrO2Cl2 factor (2) needed for CrO2Cl2 formed = 14 mmol at chloride pairs (2 Cl⁻) = 7 mmol:",
+        "hi": "क्लोराइड युग्म = 7 mmol पर निर्मित CrO2Cl2 = 14 mmol के लिए आवश्यक CrO2Cl2 गुणक (2) ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "0",
+          "hi": "0"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-qualitative-analysis-advanced_Q127",
+      "difficulty": "Easy",
+      "question": {
+        "en": "Determine CrO2Cl2 factor (2) needed for CrO2Cl2 formed = 16 mmol at chloride pairs (2 Cl⁻) = 8 mmol:",
+        "hi": "क्लोराइड युग्म = 8 mmol पर निर्मित CrO2Cl2 = 16 mmol के लिए आवश्यक CrO2Cl2 गुणक (2) ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "0",
+          "hi": "0"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-qualitative-analysis-advanced_Q128",
+      "difficulty": "Very Hard",
+      "topic": "Chemistry Qualitative Analysis Advanced",
+      "subtopic": "Analytical Problem Solving",
+      "question": {
+        "en": "In a first-order decomposition reaction in a closed vessel (thermo #1167), step enthalpies are ΔH₁ = 120 kJ, ΔH₂ = 30 kJ, and reverse step ΔH₃ = 14 kJ. Find ΔH_net = ΔH₁ + ΔH₂ − ΔH₃.",
+        "hi": "बंद पात्र में प्रथम कोटि अपघटन अभिक्रिया (ऊष्मागतिकी #1167) में पद एन्थैल्पी ΔH₁ = 120 kJ, ΔH₂ = 30 kJ तथा व्युत्क्रम पद ΔH₃ = 14 kJ हैं। ΔH_net = ΔH₁ + ΔH₂ − ΔH₃ ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "90 kJ",
+          "hi": "90 kJ"
+        },
+        {
+          "en": "141 kJ",
+          "hi": "141 kJ"
+        },
+        {
+          "en": "136 kJ",
+          "hi": "136 kJ"
+        },
+        {
+          "en": "164 kJ",
+          "hi": "164 kJ"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-qualitative-analysis-advanced_Q129",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Find the change in CrO2Cl2 formed when chloride pairs (2 Cl⁻) rises from 10 mmol to 12 mmol at CrO2Cl2 factor = 1:",
+        "hi": "CrO2Cl2 गुणक = 1 पर क्लोराइड युग्म के 10 mmol से 12 mmol तक बढ़ने पर निर्मित CrO2Cl2 में परिवर्तन ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "8 mmol",
+          "hi": "8 mmol"
+        },
+        {
+          "en": "4 mmol",
+          "hi": "4 mmol"
+        },
+        {
+          "en": "2 mmol",
+          "hi": "2 mmol"
+        },
+        {
+          "en": "6 mmol",
+          "hi": "6 mmol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-qualitative-analysis-advanced_Q130",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Find the change in CrO2Cl2 formed when chloride pairs (2 Cl⁻) rises from 11 mmol to 13 mmol at CrO2Cl2 factor = 1:",
+        "hi": "CrO2Cl2 गुणक = 1 पर क्लोराइड युग्म के 11 mmol से 13 mmol तक बढ़ने पर निर्मित CrO2Cl2 में परिवर्तन ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "4 mmol",
+          "hi": "4 mmol"
+        },
+        {
+          "en": "2 mmol",
+          "hi": "2 mmol"
+        },
+        {
+          "en": "6 mmol",
+          "hi": "6 mmol"
+        },
+        {
+          "en": "8 mmol",
+          "hi": "8 mmol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-qualitative-analysis-advanced_Q131",
+      "difficulty": "Hard",
+      "topic": "Chemistry Qualitative Analysis Advanced",
+      "subtopic": "Analytical Problem Solving",
+      "question": {
+        "en": "In a Daniell galvanic cell with non-standard concentrations (dilution #1168), 60 mL of 13 M solution is diluted to 130 mL. Calculate the final molarity.",
+        "hi": "अमानक सांद्रता वाले डेनियल गैल्वेनिक सेल (तनुकरण #1168) में 13 M विलयन के 60 mL को 130 mL तक तनु किया जाता है। अंतिम मोलरता ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "7 M",
+          "hi": "7 M"
+        },
+        {
+          "en": "12 M",
+          "hi": "12 M"
+        },
+        {
+          "en": "5 M",
+          "hi": "5 M"
+        },
+        {
+          "en": "6 M",
+          "hi": "6 M"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-qualitative-analysis-advanced_Q132",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Two setups have chloride pairs (2 Cl⁻) values 13 mmol and 14 mmol with common CrO2Cl2 factor 1. Find total CrO2Cl2 formed:",
+        "hi": "दो व्यवस्थाओं में क्लोराइड युग्म के मान 13 mmol और 14 mmol तथा उभयनिष्ठ CrO2Cl2 गुणक 1 है। कुल निर्मित CrO2Cl2 ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "54 mmol",
+          "hi": "54 mmol"
+        },
+        {
+          "en": "26 mmol",
+          "hi": "26 mmol"
+        },
+        {
+          "en": "28 mmol",
+          "hi": "28 mmol"
+        },
+        {
+          "en": "56 mmol",
+          "hi": "56 mmol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-qualitative-analysis-advanced_Q133",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Two setups have chloride pairs (2 Cl⁻) values 14 mmol and 15 mmol with common CrO2Cl2 factor 1. Find total CrO2Cl2 formed:",
+        "hi": "दो व्यवस्थाओं में क्लोराइड युग्म के मान 14 mmol और 15 mmol तथा उभयनिष्ठ CrO2Cl2 गुणक 1 है। कुल निर्मित CrO2Cl2 ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "30 mmol",
+          "hi": "30 mmol"
+        },
+        {
+          "en": "60 mmol",
+          "hi": "60 mmol"
+        },
+        {
+          "en": "58 mmol",
+          "hi": "58 mmol"
+        },
+        {
+          "en": "28 mmol",
+          "hi": "28 mmol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-qualitative-analysis-advanced_Q134",
+      "difficulty": "Very Hard",
+      "topic": "Chemistry Qualitative Analysis Advanced",
+      "subtopic": "Analytical Problem Solving",
+      "question": {
+        "en": "In a dilute aqueous non-electrolyte solution (case #1169) following A + 2B → C, 15 mol of A reacts with 28 mol of B. How many moles of C are formed?",
+        "hi": "तनु जलीय अन-विद्युतअपघट्य विलयन (प्रकरण #1169) में अभिक्रिया A + 2B → C के लिए 15 mol A की 28 mol B से अभिक्रिया कराने पर C के कितने मोल बनेंगे?"
+      },
+      "options": [
+        {
+          "en": "14 mol",
+          "hi": "14 mol"
+        },
+        {
+          "en": "15 mol",
+          "hi": "15 mol"
+        },
+        {
+          "en": "16 mol",
+          "hi": "16 mol"
+        },
+        {
+          "en": "43 mol",
+          "hi": "43 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-qualitative-analysis-advanced_Q135",
+      "difficulty": "Easy",
+      "question": {
+        "en": "If chloride pairs (2 Cl⁻) is scaled by 2 and CrO2Cl2 factor by 3, by what factor does CrO2Cl2 formed multiply?",
+        "hi": "यदि क्लोराइड युग्म को 2 गुना और CrO2Cl2 गुणक को 3 गुना कर दिया जाए, तो निर्मित CrO2Cl2 कितने गुना हो जाएगा?"
+      },
+      "options": [
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "7",
+          "hi": "7"
+        },
+        {
+          "en": "8",
+          "hi": "8"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-qualitative-analysis-advanced_Q136",
+      "difficulty": "Easy",
+      "question": {
+        "en": "If chloride pairs (2 Cl⁻) is scaled by 3 and CrO2Cl2 factor by 4, by what factor does CrO2Cl2 formed multiply?",
+        "hi": "यदि क्लोराइड युग्म को 3 गुना और CrO2Cl2 गुणक को 4 गुना कर दिया जाए, तो निर्मित CrO2Cl2 कितने गुना हो जाएगा?"
+      },
+      "options": [
+        {
+          "en": "7",
+          "hi": "7"
+        },
+        {
+          "en": "13",
+          "hi": "13"
+        },
+        {
+          "en": "11",
+          "hi": "11"
+        },
+        {
+          "en": "12",
+          "hi": "12"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-qualitative-analysis-advanced_Q137",
+      "difficulty": "Hard",
+      "topic": "Chemistry Qualitative Analysis Advanced",
+      "subtopic": "Analytical Problem Solving",
+      "question": {
+        "en": "For an octahedral transition-metal complex (kinetics #1170) with first-order half-life 21 min, calculate the time required for 87.5% completion.",
+        "hi": "अष्टफलकीय संक्रमण-धातु संकुल (बलगतिकी #1170) में प्रथम कोटि अभिक्रिया की अर्ध-आयु 21 min है। 87.5% पूर्ण होने में लगा समय ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "62 min",
+          "hi": "62 min"
+        },
+        {
+          "en": "63 min",
+          "hi": "63 min"
+        },
+        {
+          "en": "21 min",
+          "hi": "21 min"
+        },
+        {
+          "en": "84 min",
+          "hi": "84 min"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-qualitative-analysis-advanced_Q138",
+      "difficulty": "Easy",
+      "question": {
+        "en": "Holding CrO2Cl2 factor constant, chloride pairs (2 Cl⁻) grows by 15%. What percentage rise occurs in CrO2Cl2 formed?",
+        "hi": "CrO2Cl2 गुणक को नियत रखते हुए क्लोराइड युग्म में 15% वृद्धि होने पर निर्मित CrO2Cl2 में कितने प्रतिशत वृद्धि होगी?"
+      },
+      "options": [
+        {
+          "en": "25 %",
+          "hi": "25 %"
+        },
+        {
+          "en": "7 %",
+          "hi": "7 %"
+        },
+        {
+          "en": "15 %",
+          "hi": "15 %"
+        },
+        {
+          "en": "30 %",
+          "hi": "30 %"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-qualitative-analysis-advanced_Q139",
+      "difficulty": "Easy",
+      "question": {
+        "en": "Holding CrO2Cl2 factor constant, chloride pairs (2 Cl⁻) grows by 25%. What percentage rise occurs in CrO2Cl2 formed?",
+        "hi": "CrO2Cl2 गुणक को नियत रखते हुए क्लोराइड युग्म में 25% वृद्धि होने पर निर्मित CrO2Cl2 में कितने प्रतिशत वृद्धि होगी?"
+      },
+      "options": [
+        {
+          "en": "35 %",
+          "hi": "35 %"
+        },
+        {
+          "en": "12 %",
+          "hi": "12 %"
+        },
+        {
+          "en": "25 %",
+          "hi": "25 %"
+        },
+        {
+          "en": "50 %",
+          "hi": "50 %"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-qualitative-analysis-advanced_Q140",
+      "difficulty": "Very Hard",
+      "topic": "Chemistry Qualitative Analysis Advanced",
+      "subtopic": "Analytical Problem Solving",
+      "question": {
+        "en": "In a cubic crystal lattice with tetrahedral and octahedral voids (thermo #1171), step enthalpies are ΔH₁ = 160 kJ, ΔH₂ = 30 kJ, and reverse step ΔH₃ = 14 kJ. Find ΔH_net = ΔH₁ + ΔH₂ − ΔH₃.",
+        "hi": "चतुष्फलकीय और अष्टफलकीय रिक्तियों वाले घनीय क्रिस्टल जालक (ऊष्मागतिकी #1171) में पद एन्थैल्पी ΔH₁ = 160 kJ, ΔH₂ = 30 kJ तथा व्युत्क्रम पद ΔH₃ = 14 kJ हैं। ΔH_net = ΔH₁ + ΔH₂ − ΔH₃ ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "130 kJ",
+          "hi": "130 kJ"
+        },
+        {
+          "en": "181 kJ",
+          "hi": "181 kJ"
+        },
+        {
+          "en": "176 kJ",
+          "hi": "176 kJ"
+        },
+        {
+          "en": "204 kJ",
+          "hi": "204 kJ"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-qualitative-analysis-advanced_Q141",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "State 1 has chloride pairs (2 Cl⁻)=1 mmol, CrO2Cl2 factor=1; State 2 has 2 mmol, 3. Find CrO2Cl2 formed gain:",
+        "hi": "अवस्था 1 में क्लोराइड युग्म=1 mmol, CrO2Cl2 गुणक=1 तथा अवस्था 2 में 2 mmol, 3 है। निर्मित CrO2Cl2 में वृद्धि ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "4 mmol",
+          "hi": "4 mmol"
+        },
+        {
+          "en": "12 mmol",
+          "hi": "12 mmol"
+        },
+        {
+          "en": "10 mmol",
+          "hi": "10 mmol"
+        },
+        {
+          "en": "2 mmol",
+          "hi": "2 mmol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-qualitative-analysis-advanced_Q142",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "State 1 has chloride pairs (2 Cl⁻)=2 mmol, CrO2Cl2 factor=1; State 2 has 4 mmol, 3. Find CrO2Cl2 formed gain:",
+        "hi": "अवस्था 1 में क्लोराइड युग्म=2 mmol, CrO2Cl2 गुणक=1 तथा अवस्था 2 में 4 mmol, 3 है। निर्मित CrO2Cl2 में वृद्धि ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "24 mmol",
+          "hi": "24 mmol"
+        },
+        {
+          "en": "20 mmol",
+          "hi": "20 mmol"
+        },
+        {
+          "en": "4 mmol",
+          "hi": "4 mmol"
+        },
+        {
+          "en": "8 mmol",
+          "hi": "8 mmol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-qualitative-analysis-advanced_Q143",
+      "difficulty": "Hard",
+      "topic": "Chemistry Qualitative Analysis Advanced",
+      "subtopic": "Analytical Problem Solving",
+      "question": {
+        "en": "In a Freundlich physisorption isotherm on activated charcoal (dilution #1172), 60 mL of 17 M solution is diluted to 170 mL. Calculate the final molarity.",
+        "hi": "सक्रिय चारकोल पर फ्रॉयंडलिक भौतिक अधिशोषण समतापी (तनुकरण #1172) में 17 M विलयन के 60 mL को 170 mL तक तनु किया जाता है। अंतिम मोलरता ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "7 M",
+          "hi": "7 M"
+        },
+        {
+          "en": "12 M",
+          "hi": "12 M"
+        },
+        {
+          "en": "5 M",
+          "hi": "5 M"
+        },
+        {
+          "en": "6 M",
+          "hi": "6 M"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-qualitative-analysis-advanced_Q144",
+      "difficulty": "Easy",
+      "question": {
+        "en": "Calculate CO2 evolved (m_CO2) when carbonate millimoles is 1 mmol and CO2 molar mass is 1 mg/mmol:",
+        "hi": "जब कार्बोनेट मिलीमोल 1 mmol और CO2 मोलर द्रव्यमान 1 mg/mmol हो, तो उत्सर्जित CO2 (m_CO2) की गणना कीजिए:"
+      },
+      "options": [
+        {
+          "en": "46 mg",
+          "hi": "46 mg"
+        },
+        {
+          "en": "45 mg",
+          "hi": "45 mg"
+        },
+        {
+          "en": "44 mg",
+          "hi": "44 mg"
+        },
+        {
+          "en": "88 mg",
+          "hi": "88 mg"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-qualitative-analysis-advanced_Q145",
+      "difficulty": "Easy",
+      "question": {
+        "en": "Calculate CO2 evolved (m_CO2) when carbonate millimoles is 2 mmol and CO2 molar mass is 1 mg/mmol:",
+        "hi": "जब कार्बोनेट मिलीमोल 2 mmol और CO2 मोलर द्रव्यमान 1 mg/mmol हो, तो उत्सर्जित CO2 (m_CO2) की गणना कीजिए:"
+      },
+      "options": [
+        {
+          "en": "132 mg",
+          "hi": "132 mg"
+        },
+        {
+          "en": "176 mg",
+          "hi": "176 mg"
+        },
+        {
+          "en": "90 mg",
+          "hi": "90 mg"
+        },
+        {
+          "en": "88 mg",
+          "hi": "88 mg"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-qualitative-analysis-advanced_Q146",
+      "difficulty": "Very Hard",
+      "topic": "Chemistry Qualitative Analysis Advanced",
+      "subtopic": "Analytical Problem Solving",
+      "question": {
+        "en": "In an SN2 nucleophilic substitution of an alkyl halide (case #1173) following A + 2B → C, 19 mol of A reacts with 36 mol of B. How many moles of C are formed?",
+        "hi": "ऐल्किल हैलाइड के SN2 नाभिकरागी प्रतिस्थापन (प्रकरण #1173) में अभिक्रिया A + 2B → C के लिए 19 mol A की 36 mol B से अभिक्रिया कराने पर C के कितने मोल बनेंगे?"
+      },
+      "options": [
+        {
+          "en": "18 mol",
+          "hi": "18 mol"
+        },
+        {
+          "en": "19 mol",
+          "hi": "19 mol"
+        },
+        {
+          "en": "20 mol",
+          "hi": "20 mol"
+        },
+        {
+          "en": "55 mol",
+          "hi": "55 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-qualitative-analysis-advanced_Q147",
+      "difficulty": "Easy",
+      "question": {
+        "en": "What carbonate millimoles (n_CO3) yields CO2 evolved of 176 mg if CO2 molar mass is 1 mg/mmol?",
+        "hi": "यदि CO2 मोलर द्रव्यमान 1 mg/mmol हो, तो 176 mg उत्सर्जित CO2 प्राप्त करने के लिए कार्बोनेट मिलीमोल (n_CO3) क्या होगा?"
+      },
+      "options": [
+        {
+          "en": "4 mmol",
+          "hi": "4 mmol"
+        },
+        {
+          "en": "5 mmol",
+          "hi": "5 mmol"
+        },
+        {
+          "en": "6 mmol",
+          "hi": "6 mmol"
+        },
+        {
+          "en": "3 mmol",
+          "hi": "3 mmol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-qualitative-analysis-advanced_Q148",
+      "difficulty": "Easy",
+      "question": {
+        "en": "What carbonate millimoles (n_CO3) yields CO2 evolved of 220 mg if CO2 molar mass is 1 mg/mmol?",
+        "hi": "यदि CO2 मोलर द्रव्यमान 1 mg/mmol हो, तो 220 mg उत्सर्जित CO2 प्राप्त करने के लिए कार्बोनेट मिलीमोल (n_CO3) क्या होगा?"
+      },
+      "options": [
+        {
+          "en": "4 mmol",
+          "hi": "4 mmol"
+        },
+        {
+          "en": "5 mmol",
+          "hi": "5 mmol"
+        },
+        {
+          "en": "6 mmol",
+          "hi": "6 mmol"
+        },
+        {
+          "en": "7 mmol",
+          "hi": "7 mmol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-qualitative-analysis-advanced_Q149",
+      "difficulty": "Hard",
+      "topic": "Chemistry Qualitative Analysis Advanced",
+      "subtopic": "Analytical Problem Solving",
+      "question": {
+        "en": "For an aldol condensation of an aliphatic aldehyde (kinetics #1174) with first-order half-life 9 min, calculate the time required for 87.5% completion.",
+        "hi": "ऐलिफैटिक ऐल्डिहाइड के ऐल्डोल संघनन (बलगतिकी #1174) में प्रथम कोटि अभिक्रिया की अर्ध-आयु 9 min है। 87.5% पूर्ण होने में लगा समय ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "26 min",
+          "hi": "26 min"
+        },
+        {
+          "en": "27 min",
+          "hi": "27 min"
+        },
+        {
+          "en": "9 min",
+          "hi": "9 min"
+        },
+        {
+          "en": "36 min",
+          "hi": "36 min"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-qualitative-analysis-advanced_Q150",
+      "difficulty": "Easy",
+      "question": {
+        "en": "Determine CO2 molar mass (44) needed for CO2 evolved = 308 mg at carbonate millimoles = 7 mmol:",
+        "hi": "कार्बोनेट मिलीमोल = 7 mmol पर उत्सर्जित CO2 = 308 mg के लिए आवश्यक CO2 मोलर द्रव्यमान (44) ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "0 mg/mmol",
+          "hi": "0 mg/mmol"
+        },
+        {
+          "en": "1 mg/mmol",
+          "hi": "1 mg/mmol"
+        },
+        {
+          "en": "2 mg/mmol",
+          "hi": "2 mg/mmol"
+        },
+        {
+          "en": "3 mg/mmol",
+          "hi": "3 mg/mmol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-qualitative-analysis-advanced_Q151",
+      "difficulty": "Very Hard",
+      "question": {
+        "en": "In Nessler's reagent (K₂[HgI₄] in KOH), ammonia produces a brown precipitate of:",
+        "hi": "नेसलर अभिकर्मक (KOH में K₂[HgI₄]) में अमोनिया किसका भूरा अवक्षेप देता है?"
+      },
+      "options": [
+        {
+          "en": "Hg₂Cl₂ + Hg",
+          "hi": "Hg₂Cl₂ + Hg"
+        },
+        {
+          "en": "NH₄[HgI₃]",
+          "hi": "NH₄[HgI₃]"
+        },
+        {
+          "en": "[Hg(NH₃)₂]Cl₂",
+          "hi": "[Hg(NH₃)₂]Cl₂"
+        },
+        {
+          "en": "Iodide of Millon's base: H₂N–Hg–O–Hg–I",
+          "hi": "मिलन क्षार का आयोडाइड: H₂N–Hg–O–Hg–I"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-qualitative-analysis-advanced_Q152",
+      "difficulty": "Very Hard",
+      "question": {
+        "en": "When aqueous CuSO₄ is treated with excess KCN, a colorless soluble complex is formed and H₂S fails to precipitate CuS from it. Identify the complex:",
+        "hi": "जलीय CuSO₄ को आधिक्य KCN से अभिकृत करने पर रंगहीन विलेय संकुल बनता है जिससे H₂S द्वारा CuS अवक्षेपित नहीं होता। संकुल की पहचान कीजिए:"
+      },
+      "options": [
+        {
+          "en": "K₃[Cu(CN)₄]",
+          "hi": "K₃[Cu(CN)₄]"
+        },
+        {
+          "en": "[Cu(NH₃)₄]SO₄",
+          "hi": "[Cu(NH₃)₄]SO₄"
+        },
+        {
+          "en": "Cu(CN)₂",
+          "hi": "Cu(CN)₂"
+        },
+        {
+          "en": "K₂[Cu(CN)₄]",
+          "hi": "K₂[Cu(CN)₄]"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-qualitative-analysis-advanced_Q153",
+      "difficulty": "Easy",
+      "question": {
+        "en": "Determine CO2 molar mass (44) needed for CO2 evolved = 352 mg at carbonate millimoles = 8 mmol:",
+        "hi": "कार्बोनेट मिलीमोल = 8 mmol पर उत्सर्जित CO2 = 352 mg के लिए आवश्यक CO2 मोलर द्रव्यमान (44) ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "0 mg/mmol",
+          "hi": "0 mg/mmol"
+        },
+        {
+          "en": "1 mg/mmol",
+          "hi": "1 mg/mmol"
+        },
+        {
+          "en": "2 mg/mmol",
+          "hi": "2 mg/mmol"
+        },
+        {
+          "en": "3 mg/mmol",
+          "hi": "3 mg/mmol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-qualitative-analysis-advanced_Q154",
+      "difficulty": "Very Hard",
+      "topic": "Chemistry Qualitative Analysis Advanced",
+      "subtopic": "Analytical Problem Solving",
+      "question": {
+        "en": "In a xenon fluorides hydrolysis pathway (thermo #1175), step enthalpies are ΔH₁ = 30 kJ, ΔH₂ = 35 kJ, and reverse step ΔH₃ = 14 kJ. Find ΔH_net = ΔH₁ + ΔH₂ − ΔH₃.",
+        "hi": "जीनॉन फ्लोराइड के जल-अपघटन मार्ग (ऊष्मागतिकी #1175) में पद एन्थैल्पी ΔH₁ = 30 kJ, ΔH₂ = 35 kJ तथा व्युत्क्रम पद ΔH₃ = 14 kJ हैं। ΔH_net = ΔH₁ + ΔH₂ − ΔH₃ ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "-5 kJ",
+          "hi": "-5 kJ"
+        },
+        {
+          "en": "56 kJ",
+          "hi": "56 kJ"
+        },
+        {
+          "en": "51 kJ",
+          "hi": "51 kJ"
+        },
+        {
+          "en": "79 kJ",
+          "hi": "79 kJ"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-qualitative-analysis-advanced_Q155",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Find the change in CO2 evolved when carbonate millimoles rises from 10 mmol to 12 mmol at CO2 molar mass = 1 mg/mmol:",
+        "hi": "CO2 मोलर द्रव्यमान = 1 mg/mmol पर कार्बोनेट मिलीमोल के 10 mmol से 12 mmol तक बढ़ने पर उत्सर्जित CO2 में परिवर्तन ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "132 mg",
+          "hi": "132 mg"
+        },
+        {
+          "en": "176 mg",
+          "hi": "176 mg"
+        },
+        {
+          "en": "88 mg",
+          "hi": "88 mg"
+        },
+        {
+          "en": "44 mg",
+          "hi": "44 mg"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-qualitative-analysis-advanced_Q156",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Find the change in CO2 evolved when carbonate millimoles rises from 11 mmol to 13 mmol at CO2 molar mass = 1 mg/mmol:",
+        "hi": "CO2 मोलर द्रव्यमान = 1 mg/mmol पर कार्बोनेट मिलीमोल के 11 mmol से 13 mmol तक बढ़ने पर उत्सर्जित CO2 में परिवर्तन ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "176 mg",
+          "hi": "176 mg"
+        },
+        {
+          "en": "88 mg",
+          "hi": "88 mg"
+        },
+        {
+          "en": "44 mg",
+          "hi": "44 mg"
+        },
+        {
+          "en": "132 mg",
+          "hi": "132 mg"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-qualitative-analysis-advanced_Q157",
+      "difficulty": "Hard",
+      "topic": "Chemistry Qualitative Analysis Advanced",
+      "subtopic": "Analytical Problem Solving",
+      "question": {
+        "en": "In a zone-refining metallurgical purification step (dilution #1176), 70 mL of 4 M solution is diluted to 40 mL. Calculate the final molarity.",
+        "hi": "क्षेत्र परिष्करण धातुकर्म शुद्धिकरण चरण (तनुकरण #1176) में 4 M विलयन के 70 mL को 40 mL तक तनु किया जाता है। अंतिम मोलरता ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "8 M",
+          "hi": "8 M"
+        },
+        {
+          "en": "14 M",
+          "hi": "14 M"
+        },
+        {
+          "en": "6 M",
+          "hi": "6 M"
+        },
+        {
+          "en": "7 M",
+          "hi": "7 M"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-qualitative-analysis-advanced_Q158",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Two setups have carbonate millimoles values 13 mmol and 14 mmol with common CO2 molar mass 1 mg/mmol. Find total CO2 evolved:",
+        "hi": "दो व्यवस्थाओं में कार्बोनेट मिलीमोल के मान 13 mmol और 14 mmol तथा उभयनिष्ठ CO2 मोलर द्रव्यमान 1 mg/mmol है। कुल उत्सर्जित CO2 ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "616 mg",
+          "hi": "616 mg"
+        },
+        {
+          "en": "1232 mg",
+          "hi": "1232 mg"
+        },
+        {
+          "en": "1188 mg",
+          "hi": "1188 mg"
+        },
+        {
+          "en": "572 mg",
+          "hi": "572 mg"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-qualitative-analysis-advanced_Q159",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Two setups have carbonate millimoles values 14 mmol and 15 mmol with common CO2 molar mass 1 mg/mmol. Find total CO2 evolved:",
+        "hi": "दो व्यवस्थाओं में कार्बोनेट मिलीमोल के मान 14 mmol और 15 mmol तथा उभयनिष्ठ CO2 मोलर द्रव्यमान 1 mg/mmol है। कुल उत्सर्जित CO2 ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "616 mg",
+          "hi": "616 mg"
+        },
+        {
+          "en": "660 mg",
+          "hi": "660 mg"
+        },
+        {
+          "en": "1320 mg",
+          "hi": "1320 mg"
+        },
+        {
+          "en": "1276 mg",
+          "hi": "1276 mg"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-qualitative-analysis-advanced_Q160",
+      "difficulty": "Very Hard",
+      "topic": "Chemistry Qualitative Analysis Advanced",
+      "subtopic": "Analytical Problem Solving",
+      "question": {
+        "en": "In an ideal gas sample at STP (case #1177) following A + 2B → C, 6 mol of A reacts with 10 mol of B. How many moles of C are formed?",
+        "hi": "STP पर एक आदर्श गैस नमूने (प्रकरण #1177) में अभिक्रिया A + 2B → C के लिए 6 mol A की 10 mol B से अभिक्रिया कराने पर C के कितने मोल बनेंगे?"
+      },
+      "options": [
+        {
+          "en": "5 mol",
+          "hi": "5 mol"
+        },
+        {
+          "en": "6 mol",
+          "hi": "6 mol"
+        },
+        {
+          "en": "7 mol",
+          "hi": "7 mol"
+        },
+        {
+          "en": "16 mol",
+          "hi": "16 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-qualitative-analysis-advanced_Q161",
+      "difficulty": "Easy",
+      "question": {
+        "en": "If carbonate millimoles is scaled by 2 and CO2 molar mass by 3, by what factor does CO2 evolved multiply?",
+        "hi": "यदि कार्बोनेट मिलीमोल को 2 गुना और CO2 मोलर द्रव्यमान को 3 गुना कर दिया जाए, तो उत्सर्जित CO2 कितने गुना हो जाएगा?"
+      },
+      "options": [
+        {
+          "en": "7",
+          "hi": "7"
+        },
+        {
+          "en": "8",
+          "hi": "8"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-qualitative-analysis-advanced_Q162",
+      "difficulty": "Easy",
+      "question": {
+        "en": "If carbonate millimoles is scaled by 3 and CO2 molar mass by 4, by what factor does CO2 evolved multiply?",
+        "hi": "यदि कार्बोनेट मिलीमोल को 3 गुना और CO2 मोलर द्रव्यमान को 4 गुना कर दिया जाए, तो उत्सर्जित CO2 कितने गुना हो जाएगा?"
+      },
+      "options": [
+        {
+          "en": "13",
+          "hi": "13"
+        },
+        {
+          "en": "11",
+          "hi": "11"
+        },
+        {
+          "en": "12",
+          "hi": "12"
+        },
+        {
+          "en": "7",
+          "hi": "7"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-qualitative-analysis-advanced_Q163",
+      "difficulty": "Hard",
+      "topic": "Chemistry Qualitative Analysis Advanced",
+      "subtopic": "Analytical Problem Solving",
+      "question": {
+        "en": "For a buffer solution of weak acid and conjugate base (kinetics #1178) with first-order half-life 13 min, calculate the time required for 87.5% completion.",
+        "hi": "दुर्बल अम्ल और संयुग्मी क्षार के बफर विलयन (बलगतिकी #1178) में प्रथम कोटि अभिक्रिया की अर्ध-आयु 13 min है। 87.5% पूर्ण होने में लगा समय ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "38 min",
+          "hi": "38 min"
+        },
+        {
+          "en": "39 min",
+          "hi": "39 min"
+        },
+        {
+          "en": "13 min",
+          "hi": "13 min"
+        },
+        {
+          "en": "52 min",
+          "hi": "52 min"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-qualitative-analysis-advanced_Q164",
+      "difficulty": "Easy",
+      "question": {
+        "en": "Holding CO2 molar mass constant, carbonate millimoles grows by 15%. What percentage rise occurs in CO2 evolved?",
+        "hi": "CO2 मोलर द्रव्यमान को नियत रखते हुए कार्बोनेट मिलीमोल में 15% वृद्धि होने पर उत्सर्जित CO2 में कितने प्रतिशत वृद्धि होगी?"
+      },
+      "options": [
+        {
+          "en": "15 %",
+          "hi": "15 %"
+        },
+        {
+          "en": "30 %",
+          "hi": "30 %"
+        },
+        {
+          "en": "25 %",
+          "hi": "25 %"
+        },
+        {
+          "en": "7 %",
+          "hi": "7 %"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-qualitative-analysis-advanced_Q165",
+      "difficulty": "Easy",
+      "question": {
+        "en": "Holding CO2 molar mass constant, carbonate millimoles grows by 25%. What percentage rise occurs in CO2 evolved?",
+        "hi": "CO2 मोलर द्रव्यमान को नियत रखते हुए कार्बोनेट मिलीमोल में 25% वृद्धि होने पर उत्सर्जित CO2 में कितने प्रतिशत वृद्धि होगी?"
+      },
+      "options": [
+        {
+          "en": "50 %",
+          "hi": "50 %"
+        },
+        {
+          "en": "35 %",
+          "hi": "35 %"
+        },
+        {
+          "en": "12 %",
+          "hi": "12 %"
+        },
+        {
+          "en": "25 %",
+          "hi": "25 %"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-qualitative-analysis-advanced_Q166",
+      "difficulty": "Very Hard",
+      "topic": "Chemistry Qualitative Analysis Advanced",
+      "subtopic": "Analytical Problem Solving",
+      "question": {
+        "en": "In a first-order decomposition reaction in a closed vessel (thermo #1179), step enthalpies are ΔH₁ = 70 kJ, ΔH₂ = 35 kJ, and reverse step ΔH₃ = 14 kJ. Find ΔH_net = ΔH₁ + ΔH₂ − ΔH₃.",
+        "hi": "बंद पात्र में प्रथम कोटि अपघटन अभिक्रिया (ऊष्मागतिकी #1179) में पद एन्थैल्पी ΔH₁ = 70 kJ, ΔH₂ = 35 kJ तथा व्युत्क्रम पद ΔH₃ = 14 kJ हैं। ΔH_net = ΔH₁ + ΔH₂ − ΔH₃ ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "35 kJ",
+          "hi": "35 kJ"
+        },
+        {
+          "en": "96 kJ",
+          "hi": "96 kJ"
+        },
+        {
+          "en": "91 kJ",
+          "hi": "91 kJ"
+        },
+        {
+          "en": "119 kJ",
+          "hi": "119 kJ"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-qualitative-analysis-advanced_Q167",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "State 1 has carbonate millimoles=1 mmol, CO2 molar mass=1 mg/mmol; State 2 has 2 mmol, 3 mg/mmol. Find CO2 evolved gain:",
+        "hi": "अवस्था 1 में कार्बोनेट मिलीमोल=1 mmol, CO2 मोलर द्रव्यमान=1 mg/mmol तथा अवस्था 2 में 2 mmol, 3 mg/mmol है। उत्सर्जित CO2 में वृद्धि ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "264 mg",
+          "hi": "264 mg"
+        },
+        {
+          "en": "220 mg",
+          "hi": "220 mg"
+        },
+        {
+          "en": "44 mg",
+          "hi": "44 mg"
+        },
+        {
+          "en": "88 mg",
+          "hi": "88 mg"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-qualitative-analysis-advanced_Q168",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "State 1 has carbonate millimoles=2 mmol, CO2 molar mass=1 mg/mmol; State 2 has 4 mmol, 3 mg/mmol. Find CO2 evolved gain:",
+        "hi": "अवस्था 1 में कार्बोनेट मिलीमोल=2 mmol, CO2 मोलर द्रव्यमान=1 mg/mmol तथा अवस्था 2 में 4 mmol, 3 mg/mmol है। उत्सर्जित CO2 में वृद्धि ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "528 mg",
+          "hi": "528 mg"
+        },
+        {
+          "en": "440 mg",
+          "hi": "440 mg"
+        },
+        {
+          "en": "88 mg",
+          "hi": "88 mg"
+        },
+        {
+          "en": "176 mg",
+          "hi": "176 mg"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-qualitative-analysis-advanced_Q169",
+      "difficulty": "Hard",
+      "topic": "Chemistry Qualitative Analysis Advanced",
+      "subtopic": "Analytical Problem Solving",
+      "question": {
+        "en": "In a Daniell galvanic cell with non-standard concentrations (dilution #1180), 70 mL of 8 M solution is diluted to 80 mL. Calculate the final molarity.",
+        "hi": "अमानक सांद्रता वाले डेनियल गैल्वेनिक सेल (तनुकरण #1180) में 8 M विलयन के 70 mL को 80 mL तक तनु किया जाता है। अंतिम मोलरता ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "8 M",
+          "hi": "8 M"
+        },
+        {
+          "en": "14 M",
+          "hi": "14 M"
+        },
+        {
+          "en": "6 M",
+          "hi": "6 M"
+        },
+        {
+          "en": "7 M",
+          "hi": "7 M"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-qualitative-analysis-advanced_Q170",
+      "difficulty": "Easy",
+      "question": {
+        "en": "Calculate NH3 needed for [Cu(NH3)4]2+ (n_NH3) when Cu2+ millimoles is 1 mmol and tetraammine ligand count is 1 :",
+        "hi": "जब Cu2+ मिलीमोल 1 mmol और टेट्राऐमीन लिगैंड संख्या 1  हो, तो [Cu(NH3)4]2+ हेतु आवश्यक NH3 (n_NH3) की गणना कीजिए:"
+      },
+      "options": [
+        {
+          "en": "8 mmol",
+          "hi": "8 mmol"
+        },
+        {
+          "en": "6 mmol",
+          "hi": "6 mmol"
+        },
+        {
+          "en": "5 mmol",
+          "hi": "5 mmol"
+        },
+        {
+          "en": "4 mmol",
+          "hi": "4 mmol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-qualitative-analysis-advanced_Q171",
+      "difficulty": "Easy",
+      "question": {
+        "en": "Calculate NH3 needed for [Cu(NH3)4]2+ (n_NH3) when Cu2+ millimoles is 2 mmol and tetraammine ligand count is 1 :",
+        "hi": "जब Cu2+ मिलीमोल 2 mmol और टेट्राऐमीन लिगैंड संख्या 1  हो, तो [Cu(NH3)4]2+ हेतु आवश्यक NH3 (n_NH3) की गणना कीजिए:"
+      },
+      "options": [
+        {
+          "en": "10 mmol",
+          "hi": "10 mmol"
+        },
+        {
+          "en": "8 mmol",
+          "hi": "8 mmol"
+        },
+        {
+          "en": "12 mmol",
+          "hi": "12 mmol"
+        },
+        {
+          "en": "16 mmol",
+          "hi": "16 mmol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-qualitative-analysis-advanced_Q172",
+      "difficulty": "Very Hard",
+      "topic": "Chemistry Qualitative Analysis Advanced",
+      "subtopic": "Analytical Problem Solving",
+      "question": {
+        "en": "In a dilute aqueous non-electrolyte solution (case #1181) following A + 2B → C, 10 mol of A reacts with 18 mol of B. How many moles of C are formed?",
+        "hi": "तनु जलीय अन-विद्युतअपघट्य विलयन (प्रकरण #1181) में अभिक्रिया A + 2B → C के लिए 10 mol A की 18 mol B से अभिक्रिया कराने पर C के कितने मोल बनेंगे?"
+      },
+      "options": [
+        {
+          "en": "9 mol",
+          "hi": "9 mol"
+        },
+        {
+          "en": "10 mol",
+          "hi": "10 mol"
+        },
+        {
+          "en": "11 mol",
+          "hi": "11 mol"
+        },
+        {
+          "en": "28 mol",
+          "hi": "28 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-qualitative-analysis-advanced_Q173",
+      "difficulty": "Easy",
+      "question": {
+        "en": "What Cu2+ millimoles (n_Cu2) yields NH3 needed for [Cu(NH3)4]2+ of 16 mmol if tetraammine ligand count is 1?",
+        "hi": "यदि टेट्राऐमीन लिगैंड संख्या 1 हो, तो 16 mmol [Cu(NH3)4]2+ हेतु आवश्यक NH3 प्राप्त करने के लिए Cu2+ मिलीमोल (n_Cu2) क्या होगा?"
+      },
+      "options": [
+        {
+          "en": "5 mmol",
+          "hi": "5 mmol"
+        },
+        {
+          "en": "6 mmol",
+          "hi": "6 mmol"
+        },
+        {
+          "en": "3 mmol",
+          "hi": "3 mmol"
+        },
+        {
+          "en": "4 mmol",
+          "hi": "4 mmol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-qualitative-analysis-advanced_Q174",
+      "difficulty": "Easy",
+      "question": {
+        "en": "What Cu2+ millimoles (n_Cu2) yields NH3 needed for [Cu(NH3)4]2+ of 20 mmol if tetraammine ligand count is 1?",
+        "hi": "यदि टेट्राऐमीन लिगैंड संख्या 1 हो, तो 20 mmol [Cu(NH3)4]2+ हेतु आवश्यक NH3 प्राप्त करने के लिए Cu2+ मिलीमोल (n_Cu2) क्या होगा?"
+      },
+      "options": [
+        {
+          "en": "5 mmol",
+          "hi": "5 mmol"
+        },
+        {
+          "en": "6 mmol",
+          "hi": "6 mmol"
+        },
+        {
+          "en": "7 mmol",
+          "hi": "7 mmol"
+        },
+        {
+          "en": "4 mmol",
+          "hi": "4 mmol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-qualitative-analysis-advanced_Q175",
+      "difficulty": "Hard",
+      "topic": "Chemistry Qualitative Analysis Advanced",
+      "subtopic": "Analytical Problem Solving",
+      "question": {
+        "en": "For an octahedral transition-metal complex (kinetics #1182) with first-order half-life 17 min, calculate the time required for 87.5% completion.",
+        "hi": "अष्टफलकीय संक्रमण-धातु संकुल (बलगतिकी #1182) में प्रथम कोटि अभिक्रिया की अर्ध-आयु 17 min है। 87.5% पूर्ण होने में लगा समय ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "50 min",
+          "hi": "50 min"
+        },
+        {
+          "en": "51 min",
+          "hi": "51 min"
+        },
+        {
+          "en": "17 min",
+          "hi": "17 min"
+        },
+        {
+          "en": "68 min",
+          "hi": "68 min"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-qualitative-analysis-advanced_Q176",
+      "difficulty": "Easy",
+      "question": {
+        "en": "Determine tetraammine ligand count (4) needed for NH3 needed for [Cu(NH3)4]2+ = 28 mmol at Cu2+ millimoles = 7 mmol:",
+        "hi": "Cu2+ मिलीमोल = 7 mmol पर [Cu(NH3)4]2+ हेतु आवश्यक NH3 = 28 mmol के लिए आवश्यक टेट्राऐमीन लिगैंड संख्या (4) ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "0",
+          "hi": "0"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-qualitative-analysis-advanced_Q177",
+      "difficulty": "Easy",
+      "question": {
+        "en": "Determine tetraammine ligand count (4) needed for NH3 needed for [Cu(NH3)4]2+ = 32 mmol at Cu2+ millimoles = 8 mmol:",
+        "hi": "Cu2+ मिलीमोल = 8 mmol पर [Cu(NH3)4]2+ हेतु आवश्यक NH3 = 32 mmol के लिए आवश्यक टेट्राऐमीन लिगैंड संख्या (4) ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "0",
+          "hi": "0"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-qualitative-analysis-advanced_Q178",
+      "difficulty": "Very Hard",
+      "topic": "Chemistry Qualitative Analysis Advanced",
+      "subtopic": "Analytical Problem Solving",
+      "question": {
+        "en": "In a cubic crystal lattice with tetrahedral and octahedral voids (thermo #1183), step enthalpies are ΔH₁ = 110 kJ, ΔH₂ = 35 kJ, and reverse step ΔH₃ = 14 kJ. Find ΔH_net = ΔH₁ + ΔH₂ − ΔH₃.",
+        "hi": "चतुष्फलकीय और अष्टफलकीय रिक्तियों वाले घनीय क्रिस्टल जालक (ऊष्मागतिकी #1183) में पद एन्थैल्पी ΔH₁ = 110 kJ, ΔH₂ = 35 kJ तथा व्युत्क्रम पद ΔH₃ = 14 kJ हैं। ΔH_net = ΔH₁ + ΔH₂ − ΔH₃ ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "75 kJ",
+          "hi": "75 kJ"
+        },
+        {
+          "en": "136 kJ",
+          "hi": "136 kJ"
+        },
+        {
+          "en": "131 kJ",
+          "hi": "131 kJ"
+        },
+        {
+          "en": "159 kJ",
+          "hi": "159 kJ"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-qualitative-analysis-advanced_Q179",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Find the change in NH3 needed for [Cu(NH3)4]2+ when Cu2+ millimoles rises from 10 mmol to 12 mmol at tetraammine ligand count = 1:",
+        "hi": "टेट्राऐमीन लिगैंड संख्या = 1 पर Cu2+ मिलीमोल के 10 mmol से 12 mmol तक बढ़ने पर [Cu(NH3)4]2+ हेतु आवश्यक NH3 में परिवर्तन ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "4 mmol",
+          "hi": "4 mmol"
+        },
+        {
+          "en": "12 mmol",
+          "hi": "12 mmol"
+        },
+        {
+          "en": "16 mmol",
+          "hi": "16 mmol"
+        },
+        {
+          "en": "8 mmol",
+          "hi": "8 mmol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-qualitative-analysis-advanced_Q180",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Find the change in NH3 needed for [Cu(NH3)4]2+ when Cu2+ millimoles rises from 11 mmol to 13 mmol at tetraammine ligand count = 1:",
+        "hi": "टेट्राऐमीन लिगैंड संख्या = 1 पर Cu2+ मिलीमोल के 11 mmol से 13 mmol तक बढ़ने पर [Cu(NH3)4]2+ हेतु आवश्यक NH3 में परिवर्तन ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "16 mmol",
+          "hi": "16 mmol"
+        },
+        {
+          "en": "8 mmol",
+          "hi": "8 mmol"
+        },
+        {
+          "en": "4 mmol",
+          "hi": "4 mmol"
+        },
+        {
+          "en": "12 mmol",
+          "hi": "12 mmol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-qualitative-analysis-advanced_Q181",
+      "difficulty": "Hard",
+      "topic": "Chemistry Qualitative Analysis Advanced",
+      "subtopic": "Analytical Problem Solving",
+      "question": {
+        "en": "In a Freundlich physisorption isotherm on activated charcoal (dilution #1184), 70 mL of 12 M solution is diluted to 120 mL. Calculate the final molarity.",
+        "hi": "सक्रिय चारकोल पर फ्रॉयंडलिक भौतिक अधिशोषण समतापी (तनुकरण #1184) में 12 M विलयन के 70 mL को 120 mL तक तनु किया जाता है। अंतिम मोलरता ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "8 M",
+          "hi": "8 M"
+        },
+        {
+          "en": "14 M",
+          "hi": "14 M"
+        },
+        {
+          "en": "6 M",
+          "hi": "6 M"
+        },
+        {
+          "en": "7 M",
+          "hi": "7 M"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-qualitative-analysis-advanced_Q182",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Two setups have Cu2+ millimoles values 13 mmol and 14 mmol with common tetraammine ligand count 1. Find total NH3 needed for [Cu(NH3)4]2+:",
+        "hi": "दो व्यवस्थाओं में Cu2+ मिलीमोल के मान 13 mmol और 14 mmol तथा उभयनिष्ठ टेट्राऐमीन लिगैंड संख्या 1 है। कुल [Cu(NH3)4]2+ हेतु आवश्यक NH3 ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "112 mmol",
+          "hi": "112 mmol"
+        },
+        {
+          "en": "108 mmol",
+          "hi": "108 mmol"
+        },
+        {
+          "en": "52 mmol",
+          "hi": "52 mmol"
+        },
+        {
+          "en": "56 mmol",
+          "hi": "56 mmol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-qualitative-analysis-advanced_Q183",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Two setups have Cu2+ millimoles values 14 mmol and 15 mmol with common tetraammine ligand count 1. Find total NH3 needed for [Cu(NH3)4]2+:",
+        "hi": "दो व्यवस्थाओं में Cu2+ मिलीमोल के मान 14 mmol और 15 mmol तथा उभयनिष्ठ टेट्राऐमीन लिगैंड संख्या 1 है। कुल [Cu(NH3)4]2+ हेतु आवश्यक NH3 ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "56 mmol",
+          "hi": "56 mmol"
+        },
+        {
+          "en": "60 mmol",
+          "hi": "60 mmol"
+        },
+        {
+          "en": "120 mmol",
+          "hi": "120 mmol"
+        },
+        {
+          "en": "116 mmol",
+          "hi": "116 mmol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-qualitative-analysis-advanced_Q184",
+      "difficulty": "Very Hard",
+      "topic": "Chemistry Qualitative Analysis Advanced",
+      "subtopic": "Analytical Problem Solving",
+      "question": {
+        "en": "In an SN2 nucleophilic substitution of an alkyl halide (case #1185) following A + 2B → C, 14 mol of A reacts with 26 mol of B. How many moles of C are formed?",
+        "hi": "ऐल्किल हैलाइड के SN2 नाभिकरागी प्रतिस्थापन (प्रकरण #1185) में अभिक्रिया A + 2B → C के लिए 14 mol A की 26 mol B से अभिक्रिया कराने पर C के कितने मोल बनेंगे?"
+      },
+      "options": [
+        {
+          "en": "13 mol",
+          "hi": "13 mol"
+        },
+        {
+          "en": "14 mol",
+          "hi": "14 mol"
+        },
+        {
+          "en": "15 mol",
+          "hi": "15 mol"
+        },
+        {
+          "en": "40 mol",
+          "hi": "40 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-qualitative-analysis-advanced_Q185",
+      "difficulty": "Easy",
+      "question": {
+        "en": "If Cu2+ millimoles is scaled by 2 and tetraammine ligand count by 3, by what factor does NH3 needed for [Cu(NH3)4]2+ multiply?",
+        "hi": "यदि Cu2+ मिलीमोल को 2 गुना और टेट्राऐमीन लिगैंड संख्या को 3 गुना कर दिया जाए, तो [Cu(NH3)4]2+ हेतु आवश्यक NH3 कितने गुना हो जाएगा?"
+      },
+      "options": [
+        {
+          "en": "8",
+          "hi": "8"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "7",
+          "hi": "7"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-qualitative-analysis-advanced_Q186",
+      "difficulty": "Easy",
+      "question": {
+        "en": "If Cu2+ millimoles is scaled by 3 and tetraammine ligand count by 4, by what factor does NH3 needed for [Cu(NH3)4]2+ multiply?",
+        "hi": "यदि Cu2+ मिलीमोल को 3 गुना और टेट्राऐमीन लिगैंड संख्या को 4 गुना कर दिया जाए, तो [Cu(NH3)4]2+ हेतु आवश्यक NH3 कितने गुना हो जाएगा?"
+      },
+      "options": [
+        {
+          "en": "7",
+          "hi": "7"
+        },
+        {
+          "en": "13",
+          "hi": "13"
+        },
+        {
+          "en": "11",
+          "hi": "11"
+        },
+        {
+          "en": "12",
+          "hi": "12"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-qualitative-analysis-advanced_Q187",
+      "difficulty": "Hard",
+      "topic": "Chemistry Qualitative Analysis Advanced",
+      "subtopic": "Analytical Problem Solving",
+      "question": {
+        "en": "For an aldol condensation of an aliphatic aldehyde (kinetics #1186) with first-order half-life 21 min, calculate the time required for 87.5% completion.",
+        "hi": "ऐलिफैटिक ऐल्डिहाइड के ऐल्डोल संघनन (बलगतिकी #1186) में प्रथम कोटि अभिक्रिया की अर्ध-आयु 21 min है। 87.5% पूर्ण होने में लगा समय ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "62 min",
+          "hi": "62 min"
+        },
+        {
+          "en": "63 min",
+          "hi": "63 min"
+        },
+        {
+          "en": "21 min",
+          "hi": "21 min"
+        },
+        {
+          "en": "84 min",
+          "hi": "84 min"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-qualitative-analysis-advanced_Q188",
+      "difficulty": "Easy",
+      "question": {
+        "en": "Holding tetraammine ligand count constant, Cu2+ millimoles grows by 15%. What percentage rise occurs in NH3 needed for [Cu(NH3)4]2+?",
+        "hi": "टेट्राऐमीन लिगैंड संख्या को नियत रखते हुए Cu2+ मिलीमोल में 15% वृद्धि होने पर [Cu(NH3)4]2+ हेतु आवश्यक NH3 में कितने प्रतिशत वृद्धि होगी?"
+      },
+      "options": [
+        {
+          "en": "25 %",
+          "hi": "25 %"
+        },
+        {
+          "en": "7 %",
+          "hi": "7 %"
+        },
+        {
+          "en": "15 %",
+          "hi": "15 %"
+        },
+        {
+          "en": "30 %",
+          "hi": "30 %"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-qualitative-analysis-advanced_Q189",
+      "difficulty": "Easy",
+      "question": {
+        "en": "Holding tetraammine ligand count constant, Cu2+ millimoles grows by 25%. What percentage rise occurs in NH3 needed for [Cu(NH3)4]2+?",
+        "hi": "टेट्राऐमीन लिगैंड संख्या को नियत रखते हुए Cu2+ मिलीमोल में 25% वृद्धि होने पर [Cu(NH3)4]2+ हेतु आवश्यक NH3 में कितने प्रतिशत वृद्धि होगी?"
+      },
+      "options": [
+        {
+          "en": "12 %",
+          "hi": "12 %"
+        },
+        {
+          "en": "25 %",
+          "hi": "25 %"
+        },
+        {
+          "en": "50 %",
+          "hi": "50 %"
+        },
+        {
+          "en": "35 %",
+          "hi": "35 %"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-qualitative-analysis-advanced_Q190",
+      "difficulty": "Very Hard",
+      "topic": "Chemistry Qualitative Analysis Advanced",
+      "subtopic": "Analytical Problem Solving",
+      "question": {
+        "en": "In a xenon fluorides hydrolysis pathway (thermo #1187), step enthalpies are ΔH₁ = 150 kJ, ΔH₂ = 35 kJ, and reverse step ΔH₃ = 14 kJ. Find ΔH_net = ΔH₁ + ΔH₂ − ΔH₃.",
+        "hi": "जीनॉन फ्लोराइड के जल-अपघटन मार्ग (ऊष्मागतिकी #1187) में पद एन्थैल्पी ΔH₁ = 150 kJ, ΔH₂ = 35 kJ तथा व्युत्क्रम पद ΔH₃ = 14 kJ हैं। ΔH_net = ΔH₁ + ΔH₂ − ΔH₃ ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "115 kJ",
+          "hi": "115 kJ"
+        },
+        {
+          "en": "176 kJ",
+          "hi": "176 kJ"
+        },
+        {
+          "en": "171 kJ",
+          "hi": "171 kJ"
+        },
+        {
+          "en": "199 kJ",
+          "hi": "199 kJ"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-qualitative-analysis-advanced_Q191",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "State 1 has Cu2+ millimoles=1 mmol, tetraammine ligand count=1; State 2 has 2 mmol, 3. Find NH3 needed for [Cu(NH3)4]2+ gain:",
+        "hi": "अवस्था 1 में Cu2+ मिलीमोल=1 mmol, टेट्राऐमीन लिगैंड संख्या=1 तथा अवस्था 2 में 2 mmol, 3 है। [Cu(NH3)4]2+ हेतु आवश्यक NH3 में वृद्धि ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "20 mmol",
+          "hi": "20 mmol"
+        },
+        {
+          "en": "4 mmol",
+          "hi": "4 mmol"
+        },
+        {
+          "en": "8 mmol",
+          "hi": "8 mmol"
+        },
+        {
+          "en": "24 mmol",
+          "hi": "24 mmol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-qualitative-analysis-advanced_Q192",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "State 1 has Cu2+ millimoles=2 mmol, tetraammine ligand count=1; State 2 has 4 mmol, 3. Find NH3 needed for [Cu(NH3)4]2+ gain:",
+        "hi": "अवस्था 1 में Cu2+ मिलीमोल=2 mmol, टेट्राऐमीन लिगैंड संख्या=1 तथा अवस्था 2 में 4 mmol, 3 है। [Cu(NH3)4]2+ हेतु आवश्यक NH3 में वृद्धि ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "40 mmol",
+          "hi": "40 mmol"
+        },
+        {
+          "en": "8 mmol",
+          "hi": "8 mmol"
+        },
+        {
+          "en": "16 mmol",
+          "hi": "16 mmol"
+        },
+        {
+          "en": "48 mmol",
+          "hi": "48 mmol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-qualitative-analysis-advanced_Q193",
+      "difficulty": "Hard",
+      "topic": "Chemistry Qualitative Analysis Advanced",
+      "subtopic": "Analytical Problem Solving",
+      "question": {
+        "en": "In a zone-refining metallurgical purification step (dilution #1188), 70 mL of 16 M solution is diluted to 160 mL. Calculate the final molarity.",
+        "hi": "क्षेत्र परिष्करण धातुकर्म शुद्धिकरण चरण (तनुकरण #1188) में 16 M विलयन के 70 mL को 160 mL तक तनु किया जाता है। अंतिम मोलरता ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "8 M",
+          "hi": "8 M"
+        },
+        {
+          "en": "14 M",
+          "hi": "14 M"
+        },
+        {
+          "en": "6 M",
+          "hi": "6 M"
+        },
+        {
+          "en": "7 M",
+          "hi": "7 M"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-qualitative-analysis-advanced_Q194",
+      "difficulty": "Easy",
+      "question": {
+        "en": "Find analyte mass (m_salt) when precipitate mass is 20 mg and gravimetric factor is 2:",
+        "hi": "जब अवक्षेप द्रव्यमान 20 mg और भारमितीय गुणक 2 हो, तो विश्लेष्य द्रव्यमान (m_salt) ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "20 mg",
+          "hi": "20 mg"
+        },
+        {
+          "en": "9 mg",
+          "hi": "9 mg"
+        },
+        {
+          "en": "10 mg",
+          "hi": "10 mg"
+        },
+        {
+          "en": "11 mg",
+          "hi": "11 mg"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-qualitative-analysis-advanced_Q195",
+      "difficulty": "Easy",
+      "question": {
+        "en": "Find analyte mass (m_salt) when precipitate mass is 30 mg and gravimetric factor is 3:",
+        "hi": "जब अवक्षेप द्रव्यमान 30 mg और भारमितीय गुणक 3 हो, तो विश्लेष्य द्रव्यमान (m_salt) ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "10 mg",
+          "hi": "10 mg"
+        },
+        {
+          "en": "11 mg",
+          "hi": "11 mg"
+        },
+        {
+          "en": "20 mg",
+          "hi": "20 mg"
+        },
+        {
+          "en": "9 mg",
+          "hi": "9 mg"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-qualitative-analysis-advanced_Q196",
+      "difficulty": "Very Hard",
+      "topic": "Chemistry Qualitative Analysis Advanced",
+      "subtopic": "Analytical Problem Solving",
+      "question": {
+        "en": "In an ideal gas sample at STP (case #1189) following A + 2B → C, 18 mol of A reacts with 34 mol of B. How many moles of C are formed?",
+        "hi": "STP पर एक आदर्श गैस नमूने (प्रकरण #1189) में अभिक्रिया A + 2B → C के लिए 18 mol A की 34 mol B से अभिक्रिया कराने पर C के कितने मोल बनेंगे?"
+      },
+      "options": [
+        {
+          "en": "17 mol",
+          "hi": "17 mol"
+        },
+        {
+          "en": "18 mol",
+          "hi": "18 mol"
+        },
+        {
+          "en": "19 mol",
+          "hi": "19 mol"
+        },
+        {
+          "en": "52 mol",
+          "hi": "52 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-qualitative-analysis-advanced_Q197",
+      "difficulty": "Easy",
+      "question": {
+        "en": "Calculate precipitate mass (m_ppt) required to produce analyte mass = 12 mg with gravimetric factor = 2:",
+        "hi": "भारमितीय गुणक = 2 के साथ विश्लेष्य द्रव्यमान = 12 mg प्राप्त करने के लिए आवश्यक अवक्षेप द्रव्यमान (m_ppt) ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "22 mg",
+          "hi": "22 mg"
+        },
+        {
+          "en": "24 mg",
+          "hi": "24 mg"
+        },
+        {
+          "en": "26 mg",
+          "hi": "26 mg"
+        },
+        {
+          "en": "48 mg",
+          "hi": "48 mg"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-qualitative-analysis-advanced_Q198",
+      "difficulty": "Easy",
+      "question": {
+        "en": "Calculate precipitate mass (m_ppt) required to produce analyte mass = 12 mg with gravimetric factor = 3:",
+        "hi": "भारमितीय गुणक = 3 के साथ विश्लेष्य द्रव्यमान = 12 mg प्राप्त करने के लिए आवश्यक अवक्षेप द्रव्यमान (m_ppt) ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "36 mg",
+          "hi": "36 mg"
+        },
+        {
+          "en": "38 mg",
+          "hi": "38 mg"
+        },
+        {
+          "en": "72 mg",
+          "hi": "72 mg"
+        },
+        {
+          "en": "34 mg",
+          "hi": "34 mg"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-qualitative-analysis-advanced_Q199",
+      "difficulty": "Hard",
+      "topic": "Chemistry Qualitative Analysis Advanced",
+      "subtopic": "Analytical Problem Solving",
+      "question": {
+        "en": "For a buffer solution of weak acid and conjugate base (kinetics #1190) with first-order half-life 25 min, calculate the time required for 87.5% completion.",
+        "hi": "दुर्बल अम्ल और संयुग्मी क्षार के बफर विलयन (बलगतिकी #1190) में प्रथम कोटि अभिक्रिया की अर्ध-आयु 25 min है। 87.5% पूर्ण होने में लगा समय ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "74 min",
+          "hi": "74 min"
+        },
+        {
+          "en": "75 min",
+          "hi": "75 min"
+        },
+        {
+          "en": "25 min",
+          "hi": "25 min"
+        },
+        {
+          "en": "100 min",
+          "hi": "100 min"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-qualitative-analysis-advanced_Q200",
+      "difficulty": "Easy",
+      "question": {
+        "en": "For precipitate mass = 30 mg and analyte mass = 15 mg, determine gravimetric factor (f_grav):",
+        "hi": "अवक्षेप द्रव्यमान = 30 mg और विश्लेष्य द्रव्यमान = 15 mg के लिए भारमितीय गुणक (f_grav) ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "1",
+          "hi": "1"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-qualitative-analysis-advanced_Q201",
+      "difficulty": "Easy",
+      "question": {
+        "en": "For precipitate mass = 45 mg and analyte mass = 15 mg, determine gravimetric factor (f_grav):",
+        "hi": "अवक्षेप द्रव्यमान = 45 mg और विश्लेष्य द्रव्यमान = 15 mg के लिए भारमितीय गुणक (f_grav) ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-qualitative-analysis-advanced_Q202",
+      "difficulty": "Very Hard",
+      "topic": "Chemistry Qualitative Analysis Advanced",
+      "subtopic": "Analytical Problem Solving",
+      "question": {
+        "en": "In a first-order decomposition reaction in a closed vessel (thermo #1191), step enthalpies are ΔH₁ = 20 kJ, ΔH₂ = 40 kJ, and reverse step ΔH₃ = 14 kJ. Find ΔH_net = ΔH₁ + ΔH₂ − ΔH₃.",
+        "hi": "बंद पात्र में प्रथम कोटि अपघटन अभिक्रिया (ऊष्मागतिकी #1191) में पद एन्थैल्पी ΔH₁ = 20 kJ, ΔH₂ = 40 kJ तथा व्युत्क्रम पद ΔH₃ = 14 kJ हैं। ΔH_net = ΔH₁ + ΔH₂ − ΔH₃ ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "-20 kJ",
+          "hi": "-20 kJ"
+        },
+        {
+          "en": "51 kJ",
+          "hi": "51 kJ"
+        },
+        {
+          "en": "46 kJ",
+          "hi": "46 kJ"
+        },
+        {
+          "en": "74 kJ",
+          "hi": "74 kJ"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-qualitative-analysis-advanced_Q203",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Initial analyte mass is 40 mg. If gravimetric factor increases 2-fold at constant precipitate mass, find new analyte mass:",
+        "hi": "प्रारंभिक विश्लेष्य द्रव्यमान 40 mg है। यदि नियत अवक्षेप द्रव्यमान पर भारमितीय गुणक 2 गुना हो जाए, तो नया विश्लेष्य द्रव्यमान ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "20 mg",
+          "hi": "20 mg"
+        },
+        {
+          "en": "80 mg",
+          "hi": "80 mg"
+        },
+        {
+          "en": "22 mg",
+          "hi": "22 mg"
+        },
+        {
+          "en": "40 mg",
+          "hi": "40 mg"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-qualitative-analysis-advanced_Q204",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Initial analyte mass is 60 mg. If gravimetric factor increases 3-fold at constant precipitate mass, find new analyte mass:",
+        "hi": "प्रारंभिक विश्लेष्य द्रव्यमान 60 mg है। यदि नियत अवक्षेप द्रव्यमान पर भारमितीय गुणक 3 गुना हो जाए, तो नया विश्लेष्य द्रव्यमान ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "180 mg",
+          "hi": "180 mg"
+        },
+        {
+          "en": "22 mg",
+          "hi": "22 mg"
+        },
+        {
+          "en": "40 mg",
+          "hi": "40 mg"
+        },
+        {
+          "en": "20 mg",
+          "hi": "20 mg"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-qualitative-analysis-advanced_Q205",
+      "difficulty": "Hard",
+      "topic": "Chemistry Qualitative Analysis Advanced",
+      "subtopic": "Analytical Problem Solving",
+      "question": {
+        "en": "In a Daniell galvanic cell with non-standard concentrations (dilution #1192), 80 mL of 3 M solution is diluted to 30 mL. Calculate the final molarity.",
+        "hi": "अमानक सांद्रता वाले डेनियल गैल्वेनिक सेल (तनुकरण #1192) में 3 M विलयन के 80 mL को 30 mL तक तनु किया जाता है। अंतिम मोलरता ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "9 M",
+          "hi": "9 M"
+        },
+        {
+          "en": "16 M",
+          "hi": "16 M"
+        },
+        {
+          "en": "7 M",
+          "hi": "7 M"
+        },
+        {
+          "en": "8 M",
+          "hi": "8 M"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-qualitative-analysis-advanced_Q206",
+      "difficulty": "Easy",
+      "question": {
+        "en": "Given analyte mass = 10 mg, what happens to analyte mass if precipitate mass becomes 2 times larger at fixed gravimetric factor?",
+        "hi": "दिया गया विश्लेष्य द्रव्यमान = 10 mg है। नियत भारमितीय गुणक पर अवक्षेप द्रव्यमान 2 गुना होने पर नया विश्लेष्य द्रव्यमान क्या होगा?"
+      },
+      "options": [
+        {
+          "en": "20 mg",
+          "hi": "20 mg"
+        },
+        {
+          "en": "23 mg",
+          "hi": "23 mg"
+        },
+        {
+          "en": "10 mg",
+          "hi": "10 mg"
+        },
+        {
+          "en": "5 mg",
+          "hi": "5 mg"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-qualitative-analysis-advanced_Q207",
+      "difficulty": "Easy",
+      "question": {
+        "en": "Given analyte mass = 15 mg, what happens to analyte mass if precipitate mass becomes 3 times larger at fixed gravimetric factor?",
+        "hi": "दिया गया विश्लेष्य द्रव्यमान = 15 mg है। नियत भारमितीय गुणक पर अवक्षेप द्रव्यमान 3 गुना होने पर नया विश्लेष्य द्रव्यमान क्या होगा?"
+      },
+      "options": [
+        {
+          "en": "15 mg",
+          "hi": "15 mg"
+        },
+        {
+          "en": "5 mg",
+          "hi": "5 mg"
+        },
+        {
+          "en": "45 mg",
+          "hi": "45 mg"
+        },
+        {
+          "en": "48 mg",
+          "hi": "48 mg"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-qualitative-analysis-advanced_Q208",
+      "difficulty": "Very Hard",
+      "topic": "Chemistry Qualitative Analysis Advanced",
+      "subtopic": "Analytical Problem Solving",
+      "question": {
+        "en": "In a dilute aqueous non-electrolyte solution (case #1193) following A + 2B → C, 5 mol of A reacts with 8 mol of B. How many moles of C are formed?",
+        "hi": "तनु जलीय अन-विद्युतअपघट्य विलयन (प्रकरण #1193) में अभिक्रिया A + 2B → C के लिए 5 mol A की 8 mol B से अभिक्रिया कराने पर C के कितने मोल बनेंगे?"
+      },
+      "options": [
+        {
+          "en": "4 mol",
+          "hi": "4 mol"
+        },
+        {
+          "en": "5 mol",
+          "hi": "5 mol"
+        },
+        {
+          "en": "6 mol",
+          "hi": "6 mol"
+        },
+        {
+          "en": "13 mol",
+          "hi": "13 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-qualitative-analysis-advanced_Q209",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "When precipitate mass doubles from 20 mg to 40 mg at gravimetric factor=2, find the rise in analyte mass:",
+        "hi": "भारमितीय गुणक=2 पर अवक्षेप द्रव्यमान के 20 mg से 40 mg तक दोगुना होने पर विश्लेष्य द्रव्यमान में वृद्धि ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "10 mg",
+          "hi": "10 mg"
+        },
+        {
+          "en": "20 mg",
+          "hi": "20 mg"
+        },
+        {
+          "en": "12 mg",
+          "hi": "12 mg"
+        },
+        {
+          "en": "5 mg",
+          "hi": "5 mg"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-qualitative-analysis-advanced_Q210",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "When precipitate mass doubles from 30 mg to 60 mg at gravimetric factor=3, find the rise in analyte mass:",
+        "hi": "भारमितीय गुणक=3 पर अवक्षेप द्रव्यमान के 30 mg से 60 mg तक दोगुना होने पर विश्लेष्य द्रव्यमान में वृद्धि ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "10 mg",
+          "hi": "10 mg"
+        },
+        {
+          "en": "20 mg",
+          "hi": "20 mg"
+        },
+        {
+          "en": "12 mg",
+          "hi": "12 mg"
+        },
+        {
+          "en": "5 mg",
+          "hi": "5 mg"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-qualitative-analysis-advanced_Q211",
+      "difficulty": "Hard",
+      "topic": "Chemistry Qualitative Analysis Advanced",
+      "subtopic": "Analytical Problem Solving",
+      "question": {
+        "en": "For an octahedral transition-metal complex (kinetics #1194) with first-order half-life 13 min, calculate the time required for 87.5% completion.",
+        "hi": "अष्टफलकीय संक्रमण-धातु संकुल (बलगतिकी #1194) में प्रथम कोटि अभिक्रिया की अर्ध-आयु 13 min है। 87.5% पूर्ण होने में लगा समय ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "38 min",
+          "hi": "38 min"
+        },
+        {
+          "en": "39 min",
+          "hi": "39 min"
+        },
+        {
+          "en": "13 min",
+          "hi": "13 min"
+        },
+        {
+          "en": "52 min",
+          "hi": "52 min"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-qualitative-analysis-advanced_Q212",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Compute sulfide solubility product (Ksp_S2) for S2- scale = 2 M and H+ inverse square factor = 10:",
+        "hi": "S2- गुणक = 2 M और H+ व्युत्क्रम वर्ग गुणक = 10 के लिए सल्फाइड विलेयता गुणनफल (Ksp_S2) की गणना कीजिए:"
+      },
+      "options": [
+        {
+          "en": "80 M³",
+          "hi": "80 M³"
+        },
+        {
+          "en": "44 M³",
+          "hi": "44 M³"
+        },
+        {
+          "en": "40 M³",
+          "hi": "40 M³"
+        },
+        {
+          "en": "20 M³",
+          "hi": "20 M³"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-qualitative-analysis-advanced_Q213",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Compute sulfide solubility product (Ksp_S2) for S2- scale = 3 M and H+ inverse square factor = 10:",
+        "hi": "S2- गुणक = 3 M और H+ व्युत्क्रम वर्ग गुणक = 10 के लिए सल्फाइड विलेयता गुणनफल (Ksp_S2) की गणना कीजिए:"
+      },
+      "options": [
+        {
+          "en": "90 M³",
+          "hi": "90 M³"
+        },
+        {
+          "en": "30 M³",
+          "hi": "30 M³"
+        },
+        {
+          "en": "180 M³",
+          "hi": "180 M³"
+        },
+        {
+          "en": "94 M³",
+          "hi": "94 M³"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-qualitative-analysis-advanced_Q214",
+      "difficulty": "Very Hard",
+      "topic": "Chemistry Qualitative Analysis Advanced",
+      "subtopic": "Analytical Problem Solving",
+      "question": {
+        "en": "In a cubic crystal lattice with tetrahedral and octahedral voids (thermo #1195), step enthalpies are ΔH₁ = 60 kJ, ΔH₂ = 40 kJ, and reverse step ΔH₃ = 14 kJ. Find ΔH_net = ΔH₁ + ΔH₂ − ΔH₃.",
+        "hi": "चतुष्फलकीय और अष्टफलकीय रिक्तियों वाले घनीय क्रिस्टल जालक (ऊष्मागतिकी #1195) में पद एन्थैल्पी ΔH₁ = 60 kJ, ΔH₂ = 40 kJ तथा व्युत्क्रम पद ΔH₃ = 14 kJ हैं। ΔH_net = ΔH₁ + ΔH₂ − ΔH₃ ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "20 kJ",
+          "hi": "20 kJ"
+        },
+        {
+          "en": "91 kJ",
+          "hi": "91 kJ"
+        },
+        {
+          "en": "86 kJ",
+          "hi": "86 kJ"
+        },
+        {
+          "en": "114 kJ",
+          "hi": "114 kJ"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-qualitative-analysis-advanced_Q215",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Find S2- scale (S_h2s) if sulfide solubility product = 60 M³ and H+ inverse square factor = 15:",
+        "hi": "यदि सल्फाइड विलेयता गुणनफल = 60 M³ और H+ व्युत्क्रम वर्ग गुणक = 15 हो, तो S2- गुणक (S_h2s) ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "1 M",
+          "hi": "1 M"
+        },
+        {
+          "en": "2 M",
+          "hi": "2 M"
+        },
+        {
+          "en": "4 M",
+          "hi": "4 M"
+        },
+        {
+          "en": "3 M",
+          "hi": "3 M"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-qualitative-analysis-advanced_Q216",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Find S2- scale (S_h2s) if sulfide solubility product = 135 M³ and H+ inverse square factor = 15:",
+        "hi": "यदि सल्फाइड विलेयता गुणनफल = 135 M³ और H+ व्युत्क्रम वर्ग गुणक = 15 हो, तो S2- गुणक (S_h2s) ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "3 M",
+          "hi": "3 M"
+        },
+        {
+          "en": "9 M",
+          "hi": "9 M"
+        },
+        {
+          "en": "4 M",
+          "hi": "4 M"
+        },
+        {
+          "en": "2 M",
+          "hi": "2 M"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-qualitative-analysis-advanced_Q217",
+      "difficulty": "Hard",
+      "topic": "Chemistry Qualitative Analysis Advanced",
+      "subtopic": "Analytical Problem Solving",
+      "question": {
+        "en": "In a Freundlich physisorption isotherm on activated charcoal (dilution #1196), 80 mL of 7 M solution is diluted to 70 mL. Calculate the final molarity.",
+        "hi": "सक्रिय चारकोल पर फ्रॉयंडलिक भौतिक अधिशोषण समतापी (तनुकरण #1196) में 7 M विलयन के 80 mL को 70 mL तक तनु किया जाता है। अंतिम मोलरता ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "9 M",
+          "hi": "9 M"
+        },
+        {
+          "en": "16 M",
+          "hi": "16 M"
+        },
+        {
+          "en": "7 M",
+          "hi": "7 M"
+        },
+        {
+          "en": "8 M",
+          "hi": "8 M"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-qualitative-analysis-advanced_Q218",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "What H+ inverse square factor (k_h) corresponds to sulfide solubility product = 80 M³ when S2- scale is 2 M?",
+        "hi": "जब S2- गुणक 2 M हो, तो सल्फाइड विलेयता गुणनफल = 80 M³ के संगत H+ व्युत्क्रम वर्ग गुणक (k_h) क्या होगा?"
+      },
+      "options": [
+        {
+          "en": "19",
+          "hi": "19"
+        },
+        {
+          "en": "20",
+          "hi": "20"
+        },
+        {
+          "en": "22",
+          "hi": "22"
+        },
+        {
+          "en": "40",
+          "hi": "40"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-qualitative-analysis-advanced_Q219",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "What H+ inverse square factor (k_h) corresponds to sulfide solubility product = 180 M³ when S2- scale is 3 M?",
+        "hi": "जब S2- गुणक 3 M हो, तो सल्फाइड विलेयता गुणनफल = 180 M³ के संगत H+ व्युत्क्रम वर्ग गुणक (k_h) क्या होगा?"
+      },
+      "options": [
+        {
+          "en": "20",
+          "hi": "20"
+        },
+        {
+          "en": "22",
+          "hi": "22"
+        },
+        {
+          "en": "40",
+          "hi": "40"
+        },
+        {
+          "en": "19",
+          "hi": "19"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-qualitative-analysis-advanced_Q220",
+      "difficulty": "Very Hard",
+      "topic": "Chemistry Qualitative Analysis Advanced",
+      "subtopic": "Analytical Problem Solving",
+      "question": {
+        "en": "In an SN2 nucleophilic substitution of an alkyl halide (case #1197) following A + 2B → C, 9 mol of A reacts with 16 mol of B. How many moles of C are formed?",
+        "hi": "ऐल्किल हैलाइड के SN2 नाभिकरागी प्रतिस्थापन (प्रकरण #1197) में अभिक्रिया A + 2B → C के लिए 9 mol A की 16 mol B से अभिक्रिया कराने पर C के कितने मोल बनेंगे?"
+      },
+      "options": [
+        {
+          "en": "8 mol",
+          "hi": "8 mol"
+        },
+        {
+          "en": "9 mol",
+          "hi": "9 mol"
+        },
+        {
+          "en": "10 mol",
+          "hi": "10 mol"
+        },
+        {
+          "en": "25 mol",
+          "hi": "25 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-qualitative-analysis-advanced_Q221",
+      "difficulty": "Easy",
+      "question": {
+        "en": "When S2- scale becomes 2 times its initial value at fixed H+ inverse square factor, by what factor does sulfide solubility product grow?",
+        "hi": "नियत H+ व्युत्क्रम वर्ग गुणक पर S2- गुणक को प्रारंभिक मान का 2 गुना करने पर सल्फाइड विलेयता गुणनफल कितने गुना हो जाएगा?"
+      },
+      "options": [
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-qualitative-analysis-advanced_Q222",
+      "difficulty": "Easy",
+      "question": {
+        "en": "When S2- scale becomes 3 times its initial value at fixed H+ inverse square factor, by what factor does sulfide solubility product grow?",
+        "hi": "नियत H+ व्युत्क्रम वर्ग गुणक पर S2- गुणक को प्रारंभिक मान का 3 गुना करने पर सल्फाइड विलेयता गुणनफल कितने गुना हो जाएगा?"
+      },
+      "options": [
+        {
+          "en": "9",
+          "hi": "9"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "10",
+          "hi": "10"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-qualitative-analysis-advanced_Q223",
+      "difficulty": "Hard",
+      "topic": "Chemistry Qualitative Analysis Advanced",
+      "subtopic": "Analytical Problem Solving",
+      "question": {
+        "en": "For an aldol condensation of an aliphatic aldehyde (kinetics #1198) with first-order half-life 17 min, calculate the time required for 87.5% completion.",
+        "hi": "ऐलिफैटिक ऐल्डिहाइड के ऐल्डोल संघनन (बलगतिकी #1198) में प्रथम कोटि अभिक्रिया की अर्ध-आयु 17 min है। 87.5% पूर्ण होने में लगा समय ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "50 min",
+          "hi": "50 min"
+        },
+        {
+          "en": "51 min",
+          "hi": "51 min"
+        },
+        {
+          "en": "17 min",
+          "hi": "17 min"
+        },
+        {
+          "en": "68 min",
+          "hi": "68 min"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-qualitative-analysis-advanced_Q224",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "If S2- scale increases by 10% while H+ inverse square factor remains unchanged, find the percentage increase in sulfide solubility product:",
+        "hi": "यदि H+ व्युत्क्रम वर्ग गुणक अपरिवर्तित रहे और S2- गुणक में 10% की वृद्धि हो, तो सल्फाइड विलेयता गुणनफल में प्रतिशत वृद्धि ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "21 %",
+          "hi": "21 %"
+        },
+        {
+          "en": "10 %",
+          "hi": "10 %"
+        },
+        {
+          "en": "20 %",
+          "hi": "20 %"
+        },
+        {
+          "en": "100 %",
+          "hi": "100 %"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-qualitative-analysis-advanced_Q225",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "If S2- scale increases by 20% while H+ inverse square factor remains unchanged, find the percentage increase in sulfide solubility product:",
+        "hi": "यदि H+ व्युत्क्रम वर्ग गुणक अपरिवर्तित रहे और S2- गुणक में 20% की वृद्धि हो, तो सल्फाइड विलेयता गुणनफल में प्रतिशत वृद्धि ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "40 %",
+          "hi": "40 %"
+        },
+        {
+          "en": "400 %",
+          "hi": "400 %"
+        },
+        {
+          "en": "44 %",
+          "hi": "44 %"
+        },
+        {
+          "en": "20 %",
+          "hi": "20 %"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-qualitative-analysis-advanced_Q226",
+      "difficulty": "Extreme",
+      "question": {
+        "en": "Olympiad-level: A solution contains 0.1 M Cu²⁺ (K_sp(CuS) = 10⁻³⁶) and 0.1 M Zn²⁺ (K_sp(ZnS) = 10⁻²²). What is the maximum [S²⁻] concentration allowed to precipitate CuS without precipitating ZnS?",
+        "hi": "ओलंपियाड स्तर: एक विलयन में 0.1 M Cu²⁺ (K_sp(CuS) = 10⁻³⁶) और 0.1 M Zn²⁺ (K_sp(ZnS) = 10⁻²²) हैं। ZnS को अवक्षेपित किए बिना CuS अवक्षेपित करने हेतु अधिकतम अनुमत [S²⁻] क्या है?"
+      },
+      "options": [
+        {
+          "en": "10⁻³⁵ M",
+          "hi": "10⁻³⁵ M"
+        },
+        {
+          "en": "10⁻²¹ M",
+          "hi": "10⁻²¹ M"
+        },
+        {
+          "en": "10⁻²² M",
+          "hi": "10⁻²² M"
+        },
+        {
+          "en": "10⁻¹¹ M",
+          "hi": "10⁻¹¹ M"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-qualitative-analysis-advanced_Q227",
+      "difficulty": "Extreme",
+      "question": {
+        "en": "Olympiad-level: In Group III cation analysis, why is NH₄Cl added BEFORE NH₄OH, and why is HNO₃ added before Group III?",
+        "hi": "ओलंपियाड स्तर: समूह III धनायन विश्लेषण में NH₄OH से पहले NH₄Cl और समूह III से पहले HNO₃ क्यों मिलाया जाता है?"
+      },
+      "options": [
+        {
+          "en": "NH₄Cl suppresses [OH⁻] via common-ion effect; HNO₃ oxidizes Fe²⁺ to Fe³⁺ (lower K_sp)",
+          "hi": "NH₄Cl सम-आयन प्रभाव से [OH⁻] घटाता है; HNO₃, Fe²⁺ को Fe³⁺ में ऑक्सीकृत करता है"
+        },
+        {
+          "en": "To dissolve Al(OH)₃",
+          "hi": "Al(OH)₃ घोलने हेतु"
+        },
+        {
+          "en": "NH₄Cl increases [OH⁻]; HNO₃ reduces Fe³⁺ to Fe²⁺",
+          "hi": "NH₄Cl [OH⁻] बढ़ाता है"
+        },
+        {
+          "en": "To precipitate Ca²⁺ and Ba²⁺ as chlorides",
+          "hi": "Ca²⁺/Ba²⁺ अवक्षेपण हेतु"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-qualitative-analysis-advanced_Q228",
+      "difficulty": "Very Hard",
+      "topic": "Chemistry Qualitative Analysis Advanced",
+      "subtopic": "Analytical Problem Solving",
+      "question": {
+        "en": "In a xenon fluorides hydrolysis pathway (thermo #1199), step enthalpies are ΔH₁ = 100 kJ, ΔH₂ = 40 kJ, and reverse step ΔH₃ = 14 kJ. Find ΔH_net = ΔH₁ + ΔH₂ − ΔH₃.",
+        "hi": "जीनॉन फ्लोराइड के जल-अपघटन मार्ग (ऊष्मागतिकी #1199) में पद एन्थैल्पी ΔH₁ = 100 kJ, ΔH₂ = 40 kJ तथा व्युत्क्रम पद ΔH₃ = 14 kJ हैं। ΔH_net = ΔH₁ + ΔH₂ − ΔH₃ ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "60 kJ",
+          "hi": "60 kJ"
+        },
+        {
+          "en": "131 kJ",
+          "hi": "131 kJ"
+        },
+        {
+          "en": "126 kJ",
+          "hi": "126 kJ"
+        },
+        {
+          "en": "154 kJ",
+          "hi": "154 kJ"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-qualitative-analysis-advanced_Q229",
+      "difficulty": "Easy",
+      "question": {
+        "en": "Calculate minimum oxalate scale (n_C2O4) when permanganate millimoles is 2 mmol and approx 2.5 factor is 1 :",
+        "hi": "जब परमैंगनेट मिलीमोल 2 mmol और लगभग 2.5 गुणक 1  हो, तो न्यूनतम ऑक्सैलेट गुणक (n_C2O4) की गणना कीजिए:"
+      },
+      "options": [
+        {
+          "en": "8 mmol",
+          "hi": "8 mmol"
+        },
+        {
+          "en": "5 mmol",
+          "hi": "5 mmol"
+        },
+        {
+          "en": "4 mmol",
+          "hi": "4 mmol"
+        },
+        {
+          "en": "6 mmol",
+          "hi": "6 mmol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-qualitative-analysis-advanced_Q230",
+      "difficulty": "Easy",
+      "question": {
+        "en": "Calculate minimum oxalate scale (n_C2O4) when permanganate millimoles is 3 mmol and approx 2.5 factor is 1 :",
+        "hi": "जब परमैंगनेट मिलीमोल 3 mmol और लगभग 2.5 गुणक 1  हो, तो न्यूनतम ऑक्सैलेट गुणक (n_C2O4) की गणना कीजिए:"
+      },
+      "options": [
+        {
+          "en": "7 mmol",
+          "hi": "7 mmol"
+        },
+        {
+          "en": "6 mmol",
+          "hi": "6 mmol"
+        },
+        {
+          "en": "8 mmol",
+          "hi": "8 mmol"
+        },
+        {
+          "en": "12 mmol",
+          "hi": "12 mmol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-qualitative-analysis-advanced_Q231",
+      "difficulty": "Hard",
+      "topic": "Chemistry Qualitative Analysis Advanced",
+      "subtopic": "Analytical Problem Solving",
+      "question": {
+        "en": "In a zone-refining metallurgical purification step (dilution #1200), 80 mL of 11 M solution is diluted to 110 mL. Calculate the final molarity.",
+        "hi": "क्षेत्र परिष्करण धातुकर्म शुद्धिकरण चरण (तनुकरण #1200) में 11 M विलयन के 80 mL को 110 mL तक तनु किया जाता है। अंतिम मोलरता ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "9 M",
+          "hi": "9 M"
+        },
+        {
+          "en": "16 M",
+          "hi": "16 M"
+        },
+        {
+          "en": "7 M",
+          "hi": "7 M"
+        },
+        {
+          "en": "8 M",
+          "hi": "8 M"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-qualitative-analysis-advanced_Q232",
+      "difficulty": "Easy",
+      "question": {
+        "en": "What permanganate millimoles (n_MnO4) yields minimum oxalate scale of 10 mmol if approx 2.5 factor is 1?",
+        "hi": "यदि लगभग 2.5 गुणक 1 हो, तो 10 mmol न्यूनतम ऑक्सैलेट गुणक प्राप्त करने के लिए परमैंगनेट मिलीमोल (n_MnO4) क्या होगा?"
+      },
+      "options": [
+        {
+          "en": "4 mmol",
+          "hi": "4 mmol"
+        },
+        {
+          "en": "5 mmol",
+          "hi": "5 mmol"
+        },
+        {
+          "en": "6 mmol",
+          "hi": "6 mmol"
+        },
+        {
+          "en": "7 mmol",
+          "hi": "7 mmol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-qualitative-analysis-advanced_Q233",
+      "difficulty": "Easy",
+      "question": {
+        "en": "What permanganate millimoles (n_MnO4) yields minimum oxalate scale of 12 mmol if approx 2.5 factor is 1?",
+        "hi": "यदि लगभग 2.5 गुणक 1 हो, तो 12 mmol न्यूनतम ऑक्सैलेट गुणक प्राप्त करने के लिए परमैंगनेट मिलीमोल (n_MnO4) क्या होगा?"
+      },
+      "options": [
+        {
+          "en": "8 mmol",
+          "hi": "8 mmol"
+        },
+        {
+          "en": "5 mmol",
+          "hi": "5 mmol"
+        },
+        {
+          "en": "6 mmol",
+          "hi": "6 mmol"
+        },
+        {
+          "en": "7 mmol",
+          "hi": "7 mmol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-qualitative-analysis-advanced_Q234",
+      "difficulty": "Very Hard",
+      "topic": "Chemistry Qualitative Analysis Advanced",
+      "subtopic": "Analytical Problem Solving",
+      "question": {
+        "en": "In an ideal gas sample at STP (case #1201) following A + 2B → C, 13 mol of A reacts with 24 mol of B. How many moles of C are formed?",
+        "hi": "STP पर एक आदर्श गैस नमूने (प्रकरण #1201) में अभिक्रिया A + 2B → C के लिए 13 mol A की 24 mol B से अभिक्रिया कराने पर C के कितने मोल बनेंगे?"
+      },
+      "options": [
+        {
+          "en": "12 mol",
+          "hi": "12 mol"
+        },
+        {
+          "en": "13 mol",
+          "hi": "13 mol"
+        },
+        {
+          "en": "14 mol",
+          "hi": "14 mol"
+        },
+        {
+          "en": "37 mol",
+          "hi": "37 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-qualitative-analysis-advanced_Q235",
+      "difficulty": "Easy",
+      "question": {
+        "en": "Determine approx 2.5 factor (2) needed for minimum oxalate scale = 16 mmol at permanganate millimoles = 8 mmol:",
+        "hi": "परमैंगनेट मिलीमोल = 8 mmol पर न्यूनतम ऑक्सैलेट गुणक = 16 mmol के लिए आवश्यक लगभग 2.5 गुणक (2) ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "1",
+          "hi": "1"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "0",
+          "hi": "0"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-qualitative-analysis-advanced_Q236",
+      "difficulty": "Easy",
+      "question": {
+        "en": "Determine approx 2.5 factor (2) needed for minimum oxalate scale = 18 mmol at permanganate millimoles = 9 mmol:",
+        "hi": "परमैंगनेट मिलीमोल = 9 mmol पर न्यूनतम ऑक्सैलेट गुणक = 18 mmol के लिए आवश्यक लगभग 2.5 गुणक (2) ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "1",
+          "hi": "1"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "0",
+          "hi": "0"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-qualitative-analysis-advanced_Q237",
+      "difficulty": "Hard",
+      "topic": "Chemistry Qualitative Analysis Advanced",
+      "subtopic": "Analytical Problem Solving",
+      "question": {
+        "en": "For a buffer solution of weak acid and conjugate base (kinetics #1202) with first-order half-life 21 min, calculate the time required for 87.5% completion.",
+        "hi": "दुर्बल अम्ल और संयुग्मी क्षार के बफर विलयन (बलगतिकी #1202) में प्रथम कोटि अभिक्रिया की अर्ध-आयु 21 min है। 87.5% पूर्ण होने में लगा समय ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "62 min",
+          "hi": "62 min"
+        },
+        {
+          "en": "63 min",
+          "hi": "63 min"
+        },
+        {
+          "en": "21 min",
+          "hi": "21 min"
+        },
+        {
+          "en": "84 min",
+          "hi": "84 min"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-qualitative-analysis-advanced_Q238",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Find the change in minimum oxalate scale when permanganate millimoles rises from 11 mmol to 13 mmol at approx 2.5 factor = 1:",
+        "hi": "लगभग 2.5 गुणक = 1 पर परमैंगनेट मिलीमोल के 11 mmol से 13 mmol तक बढ़ने पर न्यूनतम ऑक्सैलेट गुणक में परिवर्तन ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "4 mmol",
+          "hi": "4 mmol"
+        },
+        {
+          "en": "2 mmol",
+          "hi": "2 mmol"
+        },
+        {
+          "en": "6 mmol",
+          "hi": "6 mmol"
+        },
+        {
+          "en": "8 mmol",
+          "hi": "8 mmol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-qualitative-analysis-advanced_Q239",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Find the change in minimum oxalate scale when permanganate millimoles rises from 12 mmol to 14 mmol at approx 2.5 factor = 1:",
+        "hi": "लगभग 2.5 गुणक = 1 पर परमैंगनेट मिलीमोल के 12 mmol से 14 mmol तक बढ़ने पर न्यूनतम ऑक्सैलेट गुणक में परिवर्तन ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "8 mmol",
+          "hi": "8 mmol"
+        },
+        {
+          "en": "4 mmol",
+          "hi": "4 mmol"
+        },
+        {
+          "en": "2 mmol",
+          "hi": "2 mmol"
+        },
+        {
+          "en": "6 mmol",
+          "hi": "6 mmol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-qualitative-analysis-advanced_Q240",
+      "difficulty": "Very Hard",
+      "topic": "Chemistry Qualitative Analysis Advanced",
+      "subtopic": "Analytical Problem Solving",
+      "question": {
+        "en": "In a first-order decomposition reaction in a closed vessel (thermo #1203), step enthalpies are ΔH₁ = 140 kJ, ΔH₂ = 40 kJ, and reverse step ΔH₃ = 14 kJ. Find ΔH_net = ΔH₁ + ΔH₂ − ΔH₃.",
+        "hi": "बंद पात्र में प्रथम कोटि अपघटन अभिक्रिया (ऊष्मागतिकी #1203) में पद एन्थैल्पी ΔH₁ = 140 kJ, ΔH₂ = 40 kJ तथा व्युत्क्रम पद ΔH₃ = 14 kJ हैं। ΔH_net = ΔH₁ + ΔH₂ − ΔH₃ ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "100 kJ",
+          "hi": "100 kJ"
+        },
+        {
+          "en": "171 kJ",
+          "hi": "171 kJ"
+        },
+        {
+          "en": "166 kJ",
+          "hi": "166 kJ"
+        },
+        {
+          "en": "194 kJ",
+          "hi": "194 kJ"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-qualitative-analysis-advanced_Q241",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Two setups have permanganate millimoles values 14 mmol and 15 mmol with common approx 2.5 factor 1. Find total minimum oxalate scale:",
+        "hi": "दो व्यवस्थाओं में परमैंगनेट मिलीमोल के मान 14 mmol और 15 mmol तथा उभयनिष्ठ लगभग 2.5 गुणक 1 है। कुल न्यूनतम ऑक्सैलेट गुणक ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "30 mmol",
+          "hi": "30 mmol"
+        },
+        {
+          "en": "60 mmol",
+          "hi": "60 mmol"
+        },
+        {
+          "en": "58 mmol",
+          "hi": "58 mmol"
+        },
+        {
+          "en": "28 mmol",
+          "hi": "28 mmol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-qualitative-analysis-advanced_Q242",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Two setups have permanganate millimoles values 15 mmol and 16 mmol with common approx 2.5 factor 1. Find total minimum oxalate scale:",
+        "hi": "दो व्यवस्थाओं में परमैंगनेट मिलीमोल के मान 15 mmol और 16 mmol तथा उभयनिष्ठ लगभग 2.5 गुणक 1 है। कुल न्यूनतम ऑक्सैलेट गुणक ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "62 mmol",
+          "hi": "62 mmol"
+        },
+        {
+          "en": "30 mmol",
+          "hi": "30 mmol"
+        },
+        {
+          "en": "32 mmol",
+          "hi": "32 mmol"
+        },
+        {
+          "en": "64 mmol",
+          "hi": "64 mmol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-qualitative-analysis-advanced_Q243",
+      "difficulty": "Hard",
+      "topic": "Chemistry Qualitative Analysis Advanced",
+      "subtopic": "Analytical Problem Solving",
+      "question": {
+        "en": "In a Daniell galvanic cell with non-standard concentrations (dilution #1204), 80 mL of 15 M solution is diluted to 150 mL. Calculate the final molarity.",
+        "hi": "अमानक सांद्रता वाले डेनियल गैल्वेनिक सेल (तनुकरण #1204) में 15 M विलयन के 80 mL को 150 mL तक तनु किया जाता है। अंतिम मोलरता ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "9 M",
+          "hi": "9 M"
+        },
+        {
+          "en": "16 M",
+          "hi": "16 M"
+        },
+        {
+          "en": "7 M",
+          "hi": "7 M"
+        },
+        {
+          "en": "8 M",
+          "hi": "8 M"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-qualitative-analysis-advanced_Q244",
+      "difficulty": "Easy",
+      "question": {
+        "en": "If permanganate millimoles is scaled by 2 and approx 2.5 factor by 3, by what factor does minimum oxalate scale multiply?",
+        "hi": "यदि परमैंगनेट मिलीमोल को 2 गुना और लगभग 2.5 गुणक को 3 गुना कर दिया जाए, तो न्यूनतम ऑक्सैलेट गुणक कितने गुना हो जाएगा?"
+      },
+      "options": [
+        {
+          "en": "8",
+          "hi": "8"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "7",
+          "hi": "7"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-qualitative-analysis-advanced_Q245",
+      "difficulty": "Easy",
+      "question": {
+        "en": "If permanganate millimoles is scaled by 3 and approx 2.5 factor by 4, by what factor does minimum oxalate scale multiply?",
+        "hi": "यदि परमैंगनेट मिलीमोल को 3 गुना और लगभग 2.5 गुणक को 4 गुना कर दिया जाए, तो न्यूनतम ऑक्सैलेट गुणक कितने गुना हो जाएगा?"
+      },
+      "options": [
+        {
+          "en": "11",
+          "hi": "11"
+        },
+        {
+          "en": "12",
+          "hi": "12"
+        },
+        {
+          "en": "7",
+          "hi": "7"
+        },
+        {
+          "en": "13",
+          "hi": "13"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-qualitative-analysis-advanced_Q246",
+      "difficulty": "Very Hard",
+      "topic": "Chemistry Qualitative Analysis Advanced",
+      "subtopic": "Analytical Problem Solving",
+      "question": {
+        "en": "In a dilute aqueous non-electrolyte solution (case #1205) following A + 2B → C, 17 mol of A reacts with 32 mol of B. How many moles of C are formed?",
+        "hi": "तनु जलीय अन-विद्युतअपघट्य विलयन (प्रकरण #1205) में अभिक्रिया A + 2B → C के लिए 17 mol A की 32 mol B से अभिक्रिया कराने पर C के कितने मोल बनेंगे?"
+      },
+      "options": [
+        {
+          "en": "16 mol",
+          "hi": "16 mol"
+        },
+        {
+          "en": "17 mol",
+          "hi": "17 mol"
+        },
+        {
+          "en": "18 mol",
+          "hi": "18 mol"
+        },
+        {
+          "en": "49 mol",
+          "hi": "49 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-qualitative-analysis-advanced_Q247",
+      "difficulty": "Easy",
+      "question": {
+        "en": "Holding approx 2.5 factor constant, permanganate millimoles grows by 15%. What percentage rise occurs in minimum oxalate scale?",
+        "hi": "लगभग 2.5 गुणक को नियत रखते हुए परमैंगनेट मिलीमोल में 15% वृद्धि होने पर न्यूनतम ऑक्सैलेट गुणक में कितने प्रतिशत वृद्धि होगी?"
+      },
+      "options": [
+        {
+          "en": "30 %",
+          "hi": "30 %"
+        },
+        {
+          "en": "25 %",
+          "hi": "25 %"
+        },
+        {
+          "en": "7 %",
+          "hi": "7 %"
+        },
+        {
+          "en": "15 %",
+          "hi": "15 %"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-qualitative-analysis-advanced_Q248",
+      "difficulty": "Easy",
+      "question": {
+        "en": "Holding approx 2.5 factor constant, permanganate millimoles grows by 25%. What percentage rise occurs in minimum oxalate scale?",
+        "hi": "लगभग 2.5 गुणक को नियत रखते हुए परमैंगनेट मिलीमोल में 25% वृद्धि होने पर न्यूनतम ऑक्सैलेट गुणक में कितने प्रतिशत वृद्धि होगी?"
+      },
+      "options": [
+        {
+          "en": "35 %",
+          "hi": "35 %"
+        },
+        {
+          "en": "12 %",
+          "hi": "12 %"
+        },
+        {
+          "en": "25 %",
+          "hi": "25 %"
+        },
+        {
+          "en": "50 %",
+          "hi": "50 %"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-qualitative-analysis-advanced_Q249",
+      "difficulty": "Hard",
+      "topic": "Chemistry Qualitative Analysis Advanced",
+      "subtopic": "Analytical Problem Solving",
+      "question": {
+        "en": "For an octahedral transition-metal complex (kinetics #1206) with first-order half-life 25 min, calculate the time required for 87.5% completion.",
+        "hi": "अष्टफलकीय संक्रमण-धातु संकुल (बलगतिकी #1206) में प्रथम कोटि अभिक्रिया की अर्ध-आयु 25 min है। 87.5% पूर्ण होने में लगा समय ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "74 min",
+          "hi": "74 min"
+        },
+        {
+          "en": "75 min",
+          "hi": "75 min"
+        },
+        {
+          "en": "25 min",
+          "hi": "25 min"
+        },
+        {
+          "en": "100 min",
+          "hi": "100 min"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-qualitative-analysis-advanced_Q250",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "State 1 has permanganate millimoles=2 mmol, approx 2.5 factor=1; State 2 has 4 mmol, 3. Find minimum oxalate scale gain:",
+        "hi": "अवस्था 1 में परमैंगनेट मिलीमोल=2 mmol, लगभग 2.5 गुणक=1 तथा अवस्था 2 में 4 mmol, 3 है। न्यूनतम ऑक्सैलेट गुणक में वृद्धि ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "4 mmol",
+          "hi": "4 mmol"
+        },
+        {
+          "en": "8 mmol",
+          "hi": "8 mmol"
+        },
+        {
+          "en": "24 mmol",
+          "hi": "24 mmol"
+        },
+        {
+          "en": "20 mmol",
+          "hi": "20 mmol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-qualitative-analysis-advanced_Q251",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "State 1 has permanganate millimoles=3 mmol, approx 2.5 factor=1; State 2 has 6 mmol, 3. Find minimum oxalate scale gain:",
+        "hi": "अवस्था 1 में परमैंगनेट मिलीमोल=3 mmol, लगभग 2.5 गुणक=1 तथा अवस्था 2 में 6 mmol, 3 है। न्यूनतम ऑक्सैलेट गुणक में वृद्धि ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "6 mmol",
+          "hi": "6 mmol"
+        },
+        {
+          "en": "12 mmol",
+          "hi": "12 mmol"
+        },
+        {
+          "en": "36 mmol",
+          "hi": "36 mmol"
+        },
+        {
+          "en": "30 mmol",
+          "hi": "30 mmol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-qualitative-analysis-advanced_Q252",
+      "difficulty": "Very Hard",
+      "topic": "Chemistry Qualitative Analysis Advanced",
+      "subtopic": "Analytical Problem Solving",
+      "question": {
+        "en": "In a cubic crystal lattice with tetrahedral and octahedral voids (thermo #1207), step enthalpies are ΔH₁ = 180 kJ, ΔH₂ = 40 kJ, and reverse step ΔH₃ = 14 kJ. Find ΔH_net = ΔH₁ + ΔH₂ − ΔH₃.",
+        "hi": "चतुष्फलकीय और अष्टफलकीय रिक्तियों वाले घनीय क्रिस्टल जालक (ऊष्मागतिकी #1207) में पद एन्थैल्पी ΔH₁ = 180 kJ, ΔH₂ = 40 kJ तथा व्युत्क्रम पद ΔH₃ = 14 kJ हैं। ΔH_net = ΔH₁ + ΔH₂ − ΔH₃ ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "140 kJ",
+          "hi": "140 kJ"
+        },
+        {
+          "en": "211 kJ",
+          "hi": "211 kJ"
+        },
+        {
+          "en": "206 kJ",
+          "hi": "206 kJ"
+        },
+        {
+          "en": "234 kJ",
+          "hi": "234 kJ"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-qualitative-analysis-advanced_Q253",
+      "difficulty": "Easy",
+      "question": {
+        "en": "Calculate PbCrO4 precipitate mass (m_PbCr) when Pb2+ millimoles is 1 mmol and PbCrO4 molar mass is 1 mg/mmol:",
+        "hi": "जब Pb2+ मिलीमोल 1 mmol और PbCrO4 मोलर द्रव्यमान 1 mg/mmol हो, तो PbCrO4 अवक्षेप द्रव्यमान (m_PbCr) की गणना कीजिए:"
+      },
+      "options": [
+        {
+          "en": "325 mg",
+          "hi": "325 mg"
+        },
+        {
+          "en": "324 mg",
+          "hi": "324 mg"
+        },
+        {
+          "en": "323 mg",
+          "hi": "323 mg"
+        },
+        {
+          "en": "646 mg",
+          "hi": "646 mg"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-qualitative-analysis-advanced_Q254",
+      "difficulty": "Easy",
+      "question": {
+        "en": "Calculate PbCrO4 precipitate mass (m_PbCr) when Pb2+ millimoles is 2 mmol and PbCrO4 molar mass is 1 mg/mmol:",
+        "hi": "जब Pb2+ मिलीमोल 2 mmol और PbCrO4 मोलर द्रव्यमान 1 mg/mmol हो, तो PbCrO4 अवक्षेप द्रव्यमान (m_PbCr) की गणना कीजिए:"
+      },
+      "options": [
+        {
+          "en": "646 mg",
+          "hi": "646 mg"
+        },
+        {
+          "en": "969 mg",
+          "hi": "969 mg"
+        },
+        {
+          "en": "1292 mg",
+          "hi": "1292 mg"
+        },
+        {
+          "en": "648 mg",
+          "hi": "648 mg"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-qualitative-analysis-advanced_Q255",
+      "difficulty": "Hard",
+      "topic": "Chemistry Qualitative Analysis Advanced",
+      "subtopic": "Analytical Problem Solving",
+      "question": {
+        "en": "In a Freundlich physisorption isotherm on activated charcoal (dilution #1208), 90 mL of 2 M solution is diluted to 20 mL. Calculate the final molarity.",
+        "hi": "सक्रिय चारकोल पर फ्रॉयंडलिक भौतिक अधिशोषण समतापी (तनुकरण #1208) में 2 M विलयन के 90 mL को 20 mL तक तनु किया जाता है। अंतिम मोलरता ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "10 M",
+          "hi": "10 M"
+        },
+        {
+          "en": "18 M",
+          "hi": "18 M"
+        },
+        {
+          "en": "8 M",
+          "hi": "8 M"
+        },
+        {
+          "en": "9 M",
+          "hi": "9 M"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-qualitative-analysis-advanced_Q256",
+      "difficulty": "Easy",
+      "question": {
+        "en": "What Pb2+ millimoles (n_Pb) yields PbCrO4 precipitate mass of 1292 mg if PbCrO4 molar mass is 1 mg/mmol?",
+        "hi": "यदि PbCrO4 मोलर द्रव्यमान 1 mg/mmol हो, तो 1292 mg PbCrO4 अवक्षेप द्रव्यमान प्राप्त करने के लिए Pb2+ मिलीमोल (n_Pb) क्या होगा?"
+      },
+      "options": [
+        {
+          "en": "4 mmol",
+          "hi": "4 mmol"
+        },
+        {
+          "en": "5 mmol",
+          "hi": "5 mmol"
+        },
+        {
+          "en": "6 mmol",
+          "hi": "6 mmol"
+        },
+        {
+          "en": "3 mmol",
+          "hi": "3 mmol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-qualitative-analysis-advanced_Q257",
+      "difficulty": "Easy",
+      "question": {
+        "en": "What Pb2+ millimoles (n_Pb) yields PbCrO4 precipitate mass of 1615 mg if PbCrO4 molar mass is 1 mg/mmol?",
+        "hi": "यदि PbCrO4 मोलर द्रव्यमान 1 mg/mmol हो, तो 1615 mg PbCrO4 अवक्षेप द्रव्यमान प्राप्त करने के लिए Pb2+ मिलीमोल (n_Pb) क्या होगा?"
+      },
+      "options": [
+        {
+          "en": "4 mmol",
+          "hi": "4 mmol"
+        },
+        {
+          "en": "5 mmol",
+          "hi": "5 mmol"
+        },
+        {
+          "en": "6 mmol",
+          "hi": "6 mmol"
+        },
+        {
+          "en": "7 mmol",
+          "hi": "7 mmol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-qualitative-analysis-advanced_Q258",
+      "difficulty": "Very Hard",
+      "topic": "Chemistry Qualitative Analysis Advanced",
+      "subtopic": "Analytical Problem Solving",
+      "question": {
+        "en": "In an SN2 nucleophilic substitution of an alkyl halide (case #1209) following A + 2B → C, 4 mol of A reacts with 6 mol of B. How many moles of C are formed?",
+        "hi": "ऐल्किल हैलाइड के SN2 नाभिकरागी प्रतिस्थापन (प्रकरण #1209) में अभिक्रिया A + 2B → C के लिए 4 mol A की 6 mol B से अभिक्रिया कराने पर C के कितने मोल बनेंगे?"
+      },
+      "options": [
+        {
+          "en": "3 mol",
+          "hi": "3 mol"
+        },
+        {
+          "en": "4 mol",
+          "hi": "4 mol"
+        },
+        {
+          "en": "5 mol",
+          "hi": "5 mol"
+        },
+        {
+          "en": "10 mol",
+          "hi": "10 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-qualitative-analysis-advanced_Q259",
+      "difficulty": "Easy",
+      "question": {
+        "en": "Determine PbCrO4 molar mass (323) needed for PbCrO4 precipitate mass = 2261 mg at Pb2+ millimoles = 7 mmol:",
+        "hi": "Pb2+ मिलीमोल = 7 mmol पर PbCrO4 अवक्षेप द्रव्यमान = 2261 mg के लिए आवश्यक PbCrO4 मोलर द्रव्यमान (323) ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "1 mg/mmol",
+          "hi": "1 mg/mmol"
+        },
+        {
+          "en": "2 mg/mmol",
+          "hi": "2 mg/mmol"
+        },
+        {
+          "en": "3 mg/mmol",
+          "hi": "3 mg/mmol"
+        },
+        {
+          "en": "0 mg/mmol",
+          "hi": "0 mg/mmol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-qualitative-analysis-advanced_Q260",
+      "difficulty": "Easy",
+      "question": {
+        "en": "Determine PbCrO4 molar mass (323) needed for PbCrO4 precipitate mass = 2584 mg at Pb2+ millimoles = 8 mmol:",
+        "hi": "Pb2+ मिलीमोल = 8 mmol पर PbCrO4 अवक्षेप द्रव्यमान = 2584 mg के लिए आवश्यक PbCrO4 मोलर द्रव्यमान (323) ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "3 mg/mmol",
+          "hi": "3 mg/mmol"
+        },
+        {
+          "en": "0 mg/mmol",
+          "hi": "0 mg/mmol"
+        },
+        {
+          "en": "1 mg/mmol",
+          "hi": "1 mg/mmol"
+        },
+        {
+          "en": "2 mg/mmol",
+          "hi": "2 mg/mmol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-qualitative-analysis-advanced_Q261",
+      "difficulty": "Hard",
+      "topic": "Chemistry Qualitative Analysis Advanced",
+      "subtopic": "Analytical Problem Solving",
+      "question": {
+        "en": "For an aldol condensation of an aliphatic aldehyde (kinetics #1210) with first-order half-life 13 min, calculate the time required for 87.5% completion.",
+        "hi": "ऐलिफैटिक ऐल्डिहाइड के ऐल्डोल संघनन (बलगतिकी #1210) में प्रथम कोटि अभिक्रिया की अर्ध-आयु 13 min है। 87.5% पूर्ण होने में लगा समय ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "38 min",
+          "hi": "38 min"
+        },
+        {
+          "en": "39 min",
+          "hi": "39 min"
+        },
+        {
+          "en": "13 min",
+          "hi": "13 min"
+        },
+        {
+          "en": "52 min",
+          "hi": "52 min"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-qualitative-analysis-advanced_Q262",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Find the change in PbCrO4 precipitate mass when Pb2+ millimoles rises from 10 mmol to 12 mmol at PbCrO4 molar mass = 1 mg/mmol:",
+        "hi": "PbCrO4 मोलर द्रव्यमान = 1 mg/mmol पर Pb2+ मिलीमोल के 10 mmol से 12 mmol तक बढ़ने पर PbCrO4 अवक्षेप द्रव्यमान में परिवर्तन ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "1292 mg",
+          "hi": "1292 mg"
+        },
+        {
+          "en": "646 mg",
+          "hi": "646 mg"
+        },
+        {
+          "en": "323 mg",
+          "hi": "323 mg"
+        },
+        {
+          "en": "969 mg",
+          "hi": "969 mg"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-qualitative-analysis-advanced_Q263",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Find the change in PbCrO4 precipitate mass when Pb2+ millimoles rises from 11 mmol to 13 mmol at PbCrO4 molar mass = 1 mg/mmol:",
+        "hi": "PbCrO4 मोलर द्रव्यमान = 1 mg/mmol पर Pb2+ मिलीमोल के 11 mmol से 13 mmol तक बढ़ने पर PbCrO4 अवक्षेप द्रव्यमान में परिवर्तन ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "323 mg",
+          "hi": "323 mg"
+        },
+        {
+          "en": "969 mg",
+          "hi": "969 mg"
+        },
+        {
+          "en": "1292 mg",
+          "hi": "1292 mg"
+        },
+        {
+          "en": "646 mg",
+          "hi": "646 mg"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-qualitative-analysis-advanced_Q264",
+      "difficulty": "Very Hard",
+      "topic": "Chemistry Qualitative Analysis Advanced",
+      "subtopic": "Analytical Problem Solving",
+      "question": {
+        "en": "In a xenon fluorides hydrolysis pathway (thermo #1211), step enthalpies are ΔH₁ = 50 kJ, ΔH₂ = 45 kJ, and reverse step ΔH₃ = 14 kJ. Find ΔH_net = ΔH₁ + ΔH₂ − ΔH₃.",
+        "hi": "जीनॉन फ्लोराइड के जल-अपघटन मार्ग (ऊष्मागतिकी #1211) में पद एन्थैल्पी ΔH₁ = 50 kJ, ΔH₂ = 45 kJ तथा व्युत्क्रम पद ΔH₃ = 14 kJ हैं। ΔH_net = ΔH₁ + ΔH₂ − ΔH₃ ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "5 kJ",
+          "hi": "5 kJ"
+        },
+        {
+          "en": "86 kJ",
+          "hi": "86 kJ"
+        },
+        {
+          "en": "81 kJ",
+          "hi": "81 kJ"
+        },
+        {
+          "en": "109 kJ",
+          "hi": "109 kJ"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-qualitative-analysis-advanced_Q265",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Two setups have Pb2+ millimoles values 13 mmol and 14 mmol with common PbCrO4 molar mass 1 mg/mmol. Find total PbCrO4 precipitate mass:",
+        "hi": "दो व्यवस्थाओं में Pb2+ मिलीमोल के मान 13 mmol और 14 mmol तथा उभयनिष्ठ PbCrO4 मोलर द्रव्यमान 1 mg/mmol है। कुल PbCrO4 अवक्षेप द्रव्यमान ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "4199 mg",
+          "hi": "4199 mg"
+        },
+        {
+          "en": "4522 mg",
+          "hi": "4522 mg"
+        },
+        {
+          "en": "9044 mg",
+          "hi": "9044 mg"
+        },
+        {
+          "en": "8721 mg",
+          "hi": "8721 mg"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-qualitative-analysis-advanced_Q266",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Two setups have Pb2+ millimoles values 14 mmol and 15 mmol with common PbCrO4 molar mass 1 mg/mmol. Find total PbCrO4 precipitate mass:",
+        "hi": "दो व्यवस्थाओं में Pb2+ मिलीमोल के मान 14 mmol और 15 mmol तथा उभयनिष्ठ PbCrO4 मोलर द्रव्यमान 1 mg/mmol है। कुल PbCrO4 अवक्षेप द्रव्यमान ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "4845 mg",
+          "hi": "4845 mg"
+        },
+        {
+          "en": "9690 mg",
+          "hi": "9690 mg"
+        },
+        {
+          "en": "9367 mg",
+          "hi": "9367 mg"
+        },
+        {
+          "en": "4522 mg",
+          "hi": "4522 mg"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-qualitative-analysis-advanced_Q267",
+      "difficulty": "Hard",
+      "topic": "Chemistry Qualitative Analysis Advanced",
+      "subtopic": "Analytical Problem Solving",
+      "question": {
+        "en": "In a zone-refining metallurgical purification step (dilution #1212), 90 mL of 6 M solution is diluted to 60 mL. Calculate the final molarity.",
+        "hi": "क्षेत्र परिष्करण धातुकर्म शुद्धिकरण चरण (तनुकरण #1212) में 6 M विलयन के 90 mL को 60 mL तक तनु किया जाता है। अंतिम मोलरता ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "10 M",
+          "hi": "10 M"
+        },
+        {
+          "en": "18 M",
+          "hi": "18 M"
+        },
+        {
+          "en": "8 M",
+          "hi": "8 M"
+        },
+        {
+          "en": "9 M",
+          "hi": "9 M"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-qualitative-analysis-advanced_Q268",
+      "difficulty": "Easy",
+      "question": {
+        "en": "If Pb2+ millimoles is scaled by 2 and PbCrO4 molar mass by 3, by what factor does PbCrO4 precipitate mass multiply?",
+        "hi": "यदि Pb2+ मिलीमोल को 2 गुना और PbCrO4 मोलर द्रव्यमान को 3 गुना कर दिया जाए, तो PbCrO4 अवक्षेप द्रव्यमान कितने गुना हो जाएगा?"
+      },
+      "options": [
+        {
+          "en": "8",
+          "hi": "8"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "7",
+          "hi": "7"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-qualitative-analysis-advanced_Q269",
+      "difficulty": "Easy",
+      "question": {
+        "en": "If Pb2+ millimoles is scaled by 3 and PbCrO4 molar mass by 4, by what factor does PbCrO4 precipitate mass multiply?",
+        "hi": "यदि Pb2+ मिलीमोल को 3 गुना और PbCrO4 मोलर द्रव्यमान को 4 गुना कर दिया जाए, तो PbCrO4 अवक्षेप द्रव्यमान कितने गुना हो जाएगा?"
+      },
+      "options": [
+        {
+          "en": "7",
+          "hi": "7"
+        },
+        {
+          "en": "13",
+          "hi": "13"
+        },
+        {
+          "en": "11",
+          "hi": "11"
+        },
+        {
+          "en": "12",
+          "hi": "12"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-qualitative-analysis-advanced_Q270",
+      "difficulty": "Very Hard",
+      "topic": "Chemistry Qualitative Analysis Advanced",
+      "subtopic": "Analytical Problem Solving",
+      "question": {
+        "en": "In an ideal gas sample at STP (case #1213) following A + 2B → C, 8 mol of A reacts with 14 mol of B. How many moles of C are formed?",
+        "hi": "STP पर एक आदर्श गैस नमूने (प्रकरण #1213) में अभिक्रिया A + 2B → C के लिए 8 mol A की 14 mol B से अभिक्रिया कराने पर C के कितने मोल बनेंगे?"
+      },
+      "options": [
+        {
+          "en": "7 mol",
+          "hi": "7 mol"
+        },
+        {
+          "en": "8 mol",
+          "hi": "8 mol"
+        },
+        {
+          "en": "9 mol",
+          "hi": "9 mol"
+        },
+        {
+          "en": "22 mol",
+          "hi": "22 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-qualitative-analysis-advanced_Q271",
+      "difficulty": "Easy",
+      "question": {
+        "en": "Holding PbCrO4 molar mass constant, Pb2+ millimoles grows by 15%. What percentage rise occurs in PbCrO4 precipitate mass?",
+        "hi": "PbCrO4 मोलर द्रव्यमान को नियत रखते हुए Pb2+ मिलीमोल में 15% वृद्धि होने पर PbCrO4 अवक्षेप द्रव्यमान में कितने प्रतिशत वृद्धि होगी?"
+      },
+      "options": [
+        {
+          "en": "7 %",
+          "hi": "7 %"
+        },
+        {
+          "en": "15 %",
+          "hi": "15 %"
+        },
+        {
+          "en": "30 %",
+          "hi": "30 %"
+        },
+        {
+          "en": "25 %",
+          "hi": "25 %"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-qualitative-analysis-advanced_Q272",
+      "difficulty": "Easy",
+      "question": {
+        "en": "Holding PbCrO4 molar mass constant, Pb2+ millimoles grows by 25%. What percentage rise occurs in PbCrO4 precipitate mass?",
+        "hi": "PbCrO4 मोलर द्रव्यमान को नियत रखते हुए Pb2+ मिलीमोल में 25% वृद्धि होने पर PbCrO4 अवक्षेप द्रव्यमान में कितने प्रतिशत वृद्धि होगी?"
+      },
+      "options": [
+        {
+          "en": "50 %",
+          "hi": "50 %"
+        },
+        {
+          "en": "35 %",
+          "hi": "35 %"
+        },
+        {
+          "en": "12 %",
+          "hi": "12 %"
+        },
+        {
+          "en": "25 %",
+          "hi": "25 %"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-qualitative-analysis-advanced_Q273",
+      "difficulty": "Hard",
+      "topic": "Chemistry Qualitative Analysis Advanced",
+      "subtopic": "Analytical Problem Solving",
+      "question": {
+        "en": "For a buffer solution of weak acid and conjugate base (kinetics #1214) with first-order half-life 17 min, calculate the time required for 87.5% completion.",
+        "hi": "दुर्बल अम्ल और संयुग्मी क्षार के बफर विलयन (बलगतिकी #1214) में प्रथम कोटि अभिक्रिया की अर्ध-आयु 17 min है। 87.5% पूर्ण होने में लगा समय ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "50 min",
+          "hi": "50 min"
+        },
+        {
+          "en": "51 min",
+          "hi": "51 min"
+        },
+        {
+          "en": "17 min",
+          "hi": "17 min"
+        },
+        {
+          "en": "68 min",
+          "hi": "68 min"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-qualitative-analysis-advanced_Q274",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "State 1 has Pb2+ millimoles=1 mmol, PbCrO4 molar mass=1 mg/mmol; State 2 has 2 mmol, 3 mg/mmol. Find PbCrO4 precipitate mass gain:",
+        "hi": "अवस्था 1 में Pb2+ मिलीमोल=1 mmol, PbCrO4 मोलर द्रव्यमान=1 mg/mmol तथा अवस्था 2 में 2 mmol, 3 mg/mmol है। PbCrO4 अवक्षेप द्रव्यमान में वृद्धि ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "323 mg",
+          "hi": "323 mg"
+        },
+        {
+          "en": "646 mg",
+          "hi": "646 mg"
+        },
+        {
+          "en": "1938 mg",
+          "hi": "1938 mg"
+        },
+        {
+          "en": "1615 mg",
+          "hi": "1615 mg"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-qualitative-analysis-advanced_Q275",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "State 1 has Pb2+ millimoles=2 mmol, PbCrO4 molar mass=1 mg/mmol; State 2 has 4 mmol, 3 mg/mmol. Find PbCrO4 precipitate mass gain:",
+        "hi": "अवस्था 1 में Pb2+ मिलीमोल=2 mmol, PbCrO4 मोलर द्रव्यमान=1 mg/mmol तथा अवस्था 2 में 4 mmol, 3 mg/mmol है। PbCrO4 अवक्षेप द्रव्यमान में वृद्धि ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "646 mg",
+          "hi": "646 mg"
+        },
+        {
+          "en": "1292 mg",
+          "hi": "1292 mg"
+        },
+        {
+          "en": "3876 mg",
+          "hi": "3876 mg"
+        },
+        {
+          "en": "3230 mg",
+          "hi": "3230 mg"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-qualitative-analysis-advanced_Q276",
+      "difficulty": "Very Hard",
+      "topic": "Chemistry Qualitative Analysis Advanced",
+      "subtopic": "Analytical Problem Solving",
+      "question": {
+        "en": "In a first-order decomposition reaction in a closed vessel (thermo #1215), step enthalpies are ΔH₁ = 90 kJ, ΔH₂ = 45 kJ, and reverse step ΔH₃ = 14 kJ. Find ΔH_net = ΔH₁ + ΔH₂ − ΔH₃.",
+        "hi": "बंद पात्र में प्रथम कोटि अपघटन अभिक्रिया (ऊष्मागतिकी #1215) में पद एन्थैल्पी ΔH₁ = 90 kJ, ΔH₂ = 45 kJ तथा व्युत्क्रम पद ΔH₃ = 14 kJ हैं। ΔH_net = ΔH₁ + ΔH₂ − ΔH₃ ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "45 kJ",
+          "hi": "45 kJ"
+        },
+        {
+          "en": "126 kJ",
+          "hi": "126 kJ"
+        },
+        {
+          "en": "121 kJ",
+          "hi": "121 kJ"
+        },
+        {
+          "en": "149 kJ",
+          "hi": "149 kJ"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-qualitative-analysis-advanced_Q277",
+      "difficulty": "Easy",
+      "question": {
+        "en": "Calculate Fe(OH)3 mass (m_FeOH) when Fe3+ millimoles is 1 mmol and Fe(OH)3 molar mass is 1 mg/mmol:",
+        "hi": "जब Fe3+ मिलीमोल 1 mmol और Fe(OH)3 मोलर द्रव्यमान 1 mg/mmol हो, तो Fe(OH)3 द्रव्यमान (m_FeOH) की गणना कीजिए:"
+      },
+      "options": [
+        {
+          "en": "214 mg",
+          "hi": "214 mg"
+        },
+        {
+          "en": "109 mg",
+          "hi": "109 mg"
+        },
+        {
+          "en": "108 mg",
+          "hi": "108 mg"
+        },
+        {
+          "en": "107 mg",
+          "hi": "107 mg"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-qualitative-analysis-advanced_Q278",
+      "difficulty": "Easy",
+      "question": {
+        "en": "Calculate Fe(OH)3 mass (m_FeOH) when Fe3+ millimoles is 2 mmol and Fe(OH)3 molar mass is 1 mg/mmol:",
+        "hi": "जब Fe3+ मिलीमोल 2 mmol और Fe(OH)3 मोलर द्रव्यमान 1 mg/mmol हो, तो Fe(OH)3 द्रव्यमान (m_FeOH) की गणना कीजिए:"
+      },
+      "options": [
+        {
+          "en": "321 mg",
+          "hi": "321 mg"
+        },
+        {
+          "en": "428 mg",
+          "hi": "428 mg"
+        },
+        {
+          "en": "216 mg",
+          "hi": "216 mg"
+        },
+        {
+          "en": "214 mg",
+          "hi": "214 mg"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-qualitative-analysis-advanced_Q279",
+      "difficulty": "Hard",
+      "topic": "Chemistry Qualitative Analysis Advanced",
+      "subtopic": "Analytical Problem Solving",
+      "question": {
+        "en": "In a Daniell galvanic cell with non-standard concentrations (dilution #1216), 90 mL of 10 M solution is diluted to 100 mL. Calculate the final molarity.",
+        "hi": "अमानक सांद्रता वाले डेनियल गैल्वेनिक सेल (तनुकरण #1216) में 10 M विलयन के 90 mL को 100 mL तक तनु किया जाता है। अंतिम मोलरता ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "10 M",
+          "hi": "10 M"
+        },
+        {
+          "en": "18 M",
+          "hi": "18 M"
+        },
+        {
+          "en": "8 M",
+          "hi": "8 M"
+        },
+        {
+          "en": "9 M",
+          "hi": "9 M"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-qualitative-analysis-advanced_Q280",
+      "difficulty": "Easy",
+      "question": {
+        "en": "What Fe3+ millimoles (n_Fe3) yields Fe(OH)3 mass of 428 mg if Fe(OH)3 molar mass is 1 mg/mmol?",
+        "hi": "यदि Fe(OH)3 मोलर द्रव्यमान 1 mg/mmol हो, तो 428 mg Fe(OH)3 द्रव्यमान प्राप्त करने के लिए Fe3+ मिलीमोल (n_Fe3) क्या होगा?"
+      },
+      "options": [
+        {
+          "en": "4 mmol",
+          "hi": "4 mmol"
+        },
+        {
+          "en": "5 mmol",
+          "hi": "5 mmol"
+        },
+        {
+          "en": "6 mmol",
+          "hi": "6 mmol"
+        },
+        {
+          "en": "3 mmol",
+          "hi": "3 mmol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-qualitative-analysis-advanced_Q281",
+      "difficulty": "Easy",
+      "question": {
+        "en": "What Fe3+ millimoles (n_Fe3) yields Fe(OH)3 mass of 535 mg if Fe(OH)3 molar mass is 1 mg/mmol?",
+        "hi": "यदि Fe(OH)3 मोलर द्रव्यमान 1 mg/mmol हो, तो 535 mg Fe(OH)3 द्रव्यमान प्राप्त करने के लिए Fe3+ मिलीमोल (n_Fe3) क्या होगा?"
+      },
+      "options": [
+        {
+          "en": "4 mmol",
+          "hi": "4 mmol"
+        },
+        {
+          "en": "5 mmol",
+          "hi": "5 mmol"
+        },
+        {
+          "en": "6 mmol",
+          "hi": "6 mmol"
+        },
+        {
+          "en": "7 mmol",
+          "hi": "7 mmol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-qualitative-analysis-advanced_Q282",
+      "difficulty": "Very Hard",
+      "topic": "Chemistry Qualitative Analysis Advanced",
+      "subtopic": "Analytical Problem Solving",
+      "question": {
+        "en": "In a dilute aqueous non-electrolyte solution (case #1217) following A + 2B → C, 12 mol of A reacts with 22 mol of B. How many moles of C are formed?",
+        "hi": "तनु जलीय अन-विद्युतअपघट्य विलयन (प्रकरण #1217) में अभिक्रिया A + 2B → C के लिए 12 mol A की 22 mol B से अभिक्रिया कराने पर C के कितने मोल बनेंगे?"
+      },
+      "options": [
+        {
+          "en": "11 mol",
+          "hi": "11 mol"
+        },
+        {
+          "en": "12 mol",
+          "hi": "12 mol"
+        },
+        {
+          "en": "13 mol",
+          "hi": "13 mol"
+        },
+        {
+          "en": "34 mol",
+          "hi": "34 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-qualitative-analysis-advanced_Q283",
+      "difficulty": "Easy",
+      "question": {
+        "en": "Determine Fe(OH)3 molar mass (107) needed for Fe(OH)3 mass = 749 mg at Fe3+ millimoles = 7 mmol:",
+        "hi": "Fe3+ मिलीमोल = 7 mmol पर Fe(OH)3 द्रव्यमान = 749 mg के लिए आवश्यक Fe(OH)3 मोलर द्रव्यमान (107) ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "3 mg/mmol",
+          "hi": "3 mg/mmol"
+        },
+        {
+          "en": "0 mg/mmol",
+          "hi": "0 mg/mmol"
+        },
+        {
+          "en": "1 mg/mmol",
+          "hi": "1 mg/mmol"
+        },
+        {
+          "en": "2 mg/mmol",
+          "hi": "2 mg/mmol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-qualitative-analysis-advanced_Q284",
+      "difficulty": "Easy",
+      "question": {
+        "en": "Determine Fe(OH)3 molar mass (107) needed for Fe(OH)3 mass = 856 mg at Fe3+ millimoles = 8 mmol:",
+        "hi": "Fe3+ मिलीमोल = 8 mmol पर Fe(OH)3 द्रव्यमान = 856 mg के लिए आवश्यक Fe(OH)3 मोलर द्रव्यमान (107) ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "3 mg/mmol",
+          "hi": "3 mg/mmol"
+        },
+        {
+          "en": "0 mg/mmol",
+          "hi": "0 mg/mmol"
+        },
+        {
+          "en": "1 mg/mmol",
+          "hi": "1 mg/mmol"
+        },
+        {
+          "en": "2 mg/mmol",
+          "hi": "2 mg/mmol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-qualitative-analysis-advanced_Q285",
+      "difficulty": "Hard",
+      "topic": "Chemistry Qualitative Analysis Advanced",
+      "subtopic": "Analytical Problem Solving",
+      "question": {
+        "en": "For an octahedral transition-metal complex (kinetics #1218) with first-order half-life 21 min, calculate the time required for 87.5% completion.",
+        "hi": "अष्टफलकीय संक्रमण-धातु संकुल (बलगतिकी #1218) में प्रथम कोटि अभिक्रिया की अर्ध-आयु 21 min है। 87.5% पूर्ण होने में लगा समय ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "62 min",
+          "hi": "62 min"
+        },
+        {
+          "en": "63 min",
+          "hi": "63 min"
+        },
+        {
+          "en": "21 min",
+          "hi": "21 min"
+        },
+        {
+          "en": "84 min",
+          "hi": "84 min"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-qualitative-analysis-advanced_Q286",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Find the change in Fe(OH)3 mass when Fe3+ millimoles rises from 10 mmol to 12 mmol at Fe(OH)3 molar mass = 1 mg/mmol:",
+        "hi": "Fe(OH)3 मोलर द्रव्यमान = 1 mg/mmol पर Fe3+ मिलीमोल के 10 mmol से 12 mmol तक बढ़ने पर Fe(OH)3 द्रव्यमान में परिवर्तन ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "107 mg",
+          "hi": "107 mg"
+        },
+        {
+          "en": "321 mg",
+          "hi": "321 mg"
+        },
+        {
+          "en": "428 mg",
+          "hi": "428 mg"
+        },
+        {
+          "en": "214 mg",
+          "hi": "214 mg"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-qualitative-analysis-advanced_Q287",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Find the change in Fe(OH)3 mass when Fe3+ millimoles rises from 11 mmol to 13 mmol at Fe(OH)3 molar mass = 1 mg/mmol:",
+        "hi": "Fe(OH)3 मोलर द्रव्यमान = 1 mg/mmol पर Fe3+ मिलीमोल के 11 mmol से 13 mmol तक बढ़ने पर Fe(OH)3 द्रव्यमान में परिवर्तन ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "428 mg",
+          "hi": "428 mg"
+        },
+        {
+          "en": "214 mg",
+          "hi": "214 mg"
+        },
+        {
+          "en": "107 mg",
+          "hi": "107 mg"
+        },
+        {
+          "en": "321 mg",
+          "hi": "321 mg"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-qualitative-analysis-advanced_Q288",
+      "difficulty": "Very Hard",
+      "topic": "Chemistry Qualitative Analysis Advanced",
+      "subtopic": "Analytical Problem Solving",
+      "question": {
+        "en": "In a cubic crystal lattice with tetrahedral and octahedral voids (thermo #1219), step enthalpies are ΔH₁ = 130 kJ, ΔH₂ = 45 kJ, and reverse step ΔH₃ = 14 kJ. Find ΔH_net = ΔH₁ + ΔH₂ − ΔH₃.",
+        "hi": "चतुष्फलकीय और अष्टफलकीय रिक्तियों वाले घनीय क्रिस्टल जालक (ऊष्मागतिकी #1219) में पद एन्थैल्पी ΔH₁ = 130 kJ, ΔH₂ = 45 kJ तथा व्युत्क्रम पद ΔH₃ = 14 kJ हैं। ΔH_net = ΔH₁ + ΔH₂ − ΔH₃ ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "85 kJ",
+          "hi": "85 kJ"
+        },
+        {
+          "en": "166 kJ",
+          "hi": "166 kJ"
+        },
+        {
+          "en": "161 kJ",
+          "hi": "161 kJ"
+        },
+        {
+          "en": "189 kJ",
+          "hi": "189 kJ"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-qualitative-analysis-advanced_Q289",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Two setups have Fe3+ millimoles values 13 mmol and 14 mmol with common Fe(OH)3 molar mass 1 mg/mmol. Find total Fe(OH)3 mass:",
+        "hi": "दो व्यवस्थाओं में Fe3+ मिलीमोल के मान 13 mmol और 14 mmol तथा उभयनिष्ठ Fe(OH)3 मोलर द्रव्यमान 1 mg/mmol है। कुल Fe(OH)3 द्रव्यमान ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "2996 mg",
+          "hi": "2996 mg"
+        },
+        {
+          "en": "2889 mg",
+          "hi": "2889 mg"
+        },
+        {
+          "en": "1391 mg",
+          "hi": "1391 mg"
+        },
+        {
+          "en": "1498 mg",
+          "hi": "1498 mg"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-qualitative-analysis-advanced_Q290",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Two setups have Fe3+ millimoles values 14 mmol and 15 mmol with common Fe(OH)3 molar mass 1 mg/mmol. Find total Fe(OH)3 mass:",
+        "hi": "दो व्यवस्थाओं में Fe3+ मिलीमोल के मान 14 mmol और 15 mmol तथा उभयनिष्ठ Fe(OH)3 मोलर द्रव्यमान 1 mg/mmol है। कुल Fe(OH)3 द्रव्यमान ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "3210 mg",
+          "hi": "3210 mg"
+        },
+        {
+          "en": "3103 mg",
+          "hi": "3103 mg"
+        },
+        {
+          "en": "1498 mg",
+          "hi": "1498 mg"
+        },
+        {
+          "en": "1605 mg",
+          "hi": "1605 mg"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-qualitative-analysis-advanced_Q291",
+      "difficulty": "Hard",
+      "topic": "Chemistry Qualitative Analysis Advanced",
+      "subtopic": "Analytical Problem Solving",
+      "question": {
+        "en": "In a Freundlich physisorption isotherm on activated charcoal (dilution #1220), 90 mL of 14 M solution is diluted to 140 mL. Calculate the final molarity.",
+        "hi": "सक्रिय चारकोल पर फ्रॉयंडलिक भौतिक अधिशोषण समतापी (तनुकरण #1220) में 14 M विलयन के 90 mL को 140 mL तक तनु किया जाता है। अंतिम मोलरता ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "10 M",
+          "hi": "10 M"
+        },
+        {
+          "en": "18 M",
+          "hi": "18 M"
+        },
+        {
+          "en": "8 M",
+          "hi": "8 M"
+        },
+        {
+          "en": "9 M",
+          "hi": "9 M"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-qualitative-analysis-advanced_Q292",
+      "difficulty": "Easy",
+      "question": {
+        "en": "If Fe3+ millimoles is scaled by 2 and Fe(OH)3 molar mass by 3, by what factor does Fe(OH)3 mass multiply?",
+        "hi": "यदि Fe3+ मिलीमोल को 2 गुना और Fe(OH)3 मोलर द्रव्यमान को 3 गुना कर दिया जाए, तो Fe(OH)3 द्रव्यमान कितने गुना हो जाएगा?"
+      },
+      "options": [
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "7",
+          "hi": "7"
+        },
+        {
+          "en": "8",
+          "hi": "8"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-qualitative-analysis-advanced_Q293",
+      "difficulty": "Easy",
+      "question": {
+        "en": "If Fe3+ millimoles is scaled by 3 and Fe(OH)3 molar mass by 4, by what factor does Fe(OH)3 mass multiply?",
+        "hi": "यदि Fe3+ मिलीमोल को 3 गुना और Fe(OH)3 मोलर द्रव्यमान को 4 गुना कर दिया जाए, तो Fe(OH)3 द्रव्यमान कितने गुना हो जाएगा?"
+      },
+      "options": [
+        {
+          "en": "12",
+          "hi": "12"
+        },
+        {
+          "en": "7",
+          "hi": "7"
+        },
+        {
+          "en": "13",
+          "hi": "13"
+        },
+        {
+          "en": "11",
+          "hi": "11"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-qualitative-analysis-advanced_Q294",
+      "difficulty": "Very Hard",
+      "topic": "Chemistry Qualitative Analysis Advanced",
+      "subtopic": "Analytical Problem Solving",
+      "question": {
+        "en": "In an SN2 nucleophilic substitution of an alkyl halide (case #1221) following A + 2B → C, 16 mol of A reacts with 30 mol of B. How many moles of C are formed?",
+        "hi": "ऐल्किल हैलाइड के SN2 नाभिकरागी प्रतिस्थापन (प्रकरण #1221) में अभिक्रिया A + 2B → C के लिए 16 mol A की 30 mol B से अभिक्रिया कराने पर C के कितने मोल बनेंगे?"
+      },
+      "options": [
+        {
+          "en": "15 mol",
+          "hi": "15 mol"
+        },
+        {
+          "en": "16 mol",
+          "hi": "16 mol"
+        },
+        {
+          "en": "17 mol",
+          "hi": "17 mol"
+        },
+        {
+          "en": "46 mol",
+          "hi": "46 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-qualitative-analysis-advanced_Q295",
+      "difficulty": "Easy",
+      "question": {
+        "en": "Holding Fe(OH)3 molar mass constant, Fe3+ millimoles grows by 15%. What percentage rise occurs in Fe(OH)3 mass?",
+        "hi": "Fe(OH)3 मोलर द्रव्यमान को नियत रखते हुए Fe3+ मिलीमोल में 15% वृद्धि होने पर Fe(OH)3 द्रव्यमान में कितने प्रतिशत वृद्धि होगी?"
+      },
+      "options": [
+        {
+          "en": "15 %",
+          "hi": "15 %"
+        },
+        {
+          "en": "30 %",
+          "hi": "30 %"
+        },
+        {
+          "en": "25 %",
+          "hi": "25 %"
+        },
+        {
+          "en": "7 %",
+          "hi": "7 %"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-qualitative-analysis-advanced_Q296",
+      "difficulty": "Easy",
+      "question": {
+        "en": "Holding Fe(OH)3 molar mass constant, Fe3+ millimoles grows by 25%. What percentage rise occurs in Fe(OH)3 mass?",
+        "hi": "Fe(OH)3 मोलर द्रव्यमान को नियत रखते हुए Fe3+ मिलीमोल में 25% वृद्धि होने पर Fe(OH)3 द्रव्यमान में कितने प्रतिशत वृद्धि होगी?"
+      },
+      "options": [
+        {
+          "en": "12 %",
+          "hi": "12 %"
+        },
+        {
+          "en": "25 %",
+          "hi": "25 %"
+        },
+        {
+          "en": "50 %",
+          "hi": "50 %"
+        },
+        {
+          "en": "35 %",
+          "hi": "35 %"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-qualitative-analysis-advanced_Q297",
+      "difficulty": "Hard",
+      "topic": "Chemistry Qualitative Analysis Advanced",
+      "subtopic": "Analytical Problem Solving",
+      "question": {
+        "en": "For an aldol condensation of an aliphatic aldehyde (kinetics #1222) with first-order half-life 25 min, calculate the time required for 87.5% completion.",
+        "hi": "ऐलिफैटिक ऐल्डिहाइड के ऐल्डोल संघनन (बलगतिकी #1222) में प्रथम कोटि अभिक्रिया की अर्ध-आयु 25 min है। 87.5% पूर्ण होने में लगा समय ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "74 min",
+          "hi": "74 min"
+        },
+        {
+          "en": "75 min",
+          "hi": "75 min"
+        },
+        {
+          "en": "25 min",
+          "hi": "25 min"
+        },
+        {
+          "en": "100 min",
+          "hi": "100 min"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-qualitative-analysis-advanced_Q298",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "State 1 has Fe3+ millimoles=1 mmol, Fe(OH)3 molar mass=1 mg/mmol; State 2 has 2 mmol, 3 mg/mmol. Find Fe(OH)3 mass gain:",
+        "hi": "अवस्था 1 में Fe3+ मिलीमोल=1 mmol, Fe(OH)3 मोलर द्रव्यमान=1 mg/mmol तथा अवस्था 2 में 2 mmol, 3 mg/mmol है। Fe(OH)3 द्रव्यमान में वृद्धि ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "107 mg",
+          "hi": "107 mg"
+        },
+        {
+          "en": "214 mg",
+          "hi": "214 mg"
+        },
+        {
+          "en": "642 mg",
+          "hi": "642 mg"
+        },
+        {
+          "en": "535 mg",
+          "hi": "535 mg"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-qualitative-analysis-advanced_Q299",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "State 1 has Fe3+ millimoles=2 mmol, Fe(OH)3 molar mass=1 mg/mmol; State 2 has 4 mmol, 3 mg/mmol. Find Fe(OH)3 mass gain:",
+        "hi": "अवस्था 1 में Fe3+ मिलीमोल=2 mmol, Fe(OH)3 मोलर द्रव्यमान=1 mg/mmol तथा अवस्था 2 में 4 mmol, 3 mg/mmol है। Fe(OH)3 द्रव्यमान में वृद्धि ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "1070 mg",
+          "hi": "1070 mg"
+        },
+        {
+          "en": "214 mg",
+          "hi": "214 mg"
+        },
+        {
+          "en": "428 mg",
+          "hi": "428 mg"
+        },
+        {
+          "en": "1284 mg",
+          "hi": "1284 mg"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-qualitative-analysis-advanced_Q300",
+      "difficulty": "Very Hard",
+      "topic": "Chemistry Qualitative Analysis Advanced",
+      "subtopic": "Analytical Problem Solving",
+      "question": {
+        "en": "In a xenon fluorides hydrolysis pathway (thermo #1223), step enthalpies are ΔH₁ = 170 kJ, ΔH₂ = 45 kJ, and reverse step ΔH₃ = 14 kJ. Find ΔH_net = ΔH₁ + ΔH₂ − ΔH₃.",
+        "hi": "जीनॉन फ्लोराइड के जल-अपघटन मार्ग (ऊष्मागतिकी #1223) में पद एन्थैल्पी ΔH₁ = 170 kJ, ΔH₂ = 45 kJ तथा व्युत्क्रम पद ΔH₃ = 14 kJ हैं। ΔH_net = ΔH₁ + ΔH₂ − ΔH₃ ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "125 kJ",
+          "hi": "125 kJ"
+        },
+        {
+          "en": "206 kJ",
+          "hi": "206 kJ"
+        },
+        {
+          "en": "201 kJ",
+          "hi": "201 kJ"
+        },
+        {
+          "en": "229 kJ",
+          "hi": "229 kJ"
+        }
+      ]
+    }
+  ],
+  "answerKeys": {
+    "chemistry-qualitative-analysis-advanced_Q001": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "The Brown ring test for NO₃⁻ produces [Fe(H₂O)₅(NO)]²⁺.",
+        "hi": "इस परीक्षण में [Fe(H₂O)₅(NO)]²⁺ बनता है।"
+      },
+      "steps": {
+        "en": [
+          "Recall classic confirmatory anion test.",
+          "Product: [Fe(H₂O)₅(NO)]²⁺."
+        ],
+        "hi": [
+          "ऋणायन पुष्टिकारक परीक्षण याद करें।",
+          "उत्पाद: [Fe(H₂O)₅(NO)]²⁺।"
+        ]
+      }
+    },
+    "chemistry-qualitative-analysis-advanced_Q002": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Common-ion H⁺ from HCl suppresses [S²⁻] so only low-K_sp Group II sulfides precipitate.",
+        "hi": "HCl से प्राप्त सम-आयन H⁺, [S²⁻] को कम रखता है जिससे केवल निम्न-K_sp वाले समूह II सल्फाइड अवक्षेपित होते हैं।"
+      },
+      "steps": {
+        "en": [
+          "Apply common-ion suppression of H₂S.",
+          "H₂S in dil. HCl."
+        ],
+        "hi": [
+          "सम-आयन प्रभाव लागू करें।",
+          "तनु HCl में H₂S।"
+        ]
+      }
+    },
+    "chemistry-qualitative-analysis-advanced_Q003": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "The Chromyl chloride test for Cl⁻ (red vapors) produces CrO₂Cl₂.",
+        "hi": "इस परीक्षण में CrO₂Cl₂ बनता है।"
+      },
+      "steps": {
+        "en": [
+          "Recall classic confirmatory anion test.",
+          "Product: CrO₂Cl₂."
+        ],
+        "hi": [
+          "ऋणायन पुष्टिकारक परीक्षण याद करें।",
+          "उत्पाद: CrO₂Cl₂।"
+        ]
+      }
+    },
+    "chemistry-qualitative-analysis-advanced_Q004": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Using m_AgCl = 143·n_Cl·143 = 143×1×1 = 143 mg.",
+        "hi": "सूत्र m_AgCl = 143·n_Cl·143 से m_AgCl = 143×1×1 = 143 mg।"
+      },
+      "steps": {
+        "en": [
+          "Using m_AgCl = 143·n_Cl·143 = 143×1×1 = 143 mg."
+        ],
+        "hi": [
+          "सूत्र m_AgCl = 143·n_Cl·143 से m_AgCl = 143×1×1 = 143 mg।"
+        ]
+      }
+    },
+    "chemistry-qualitative-analysis-advanced_Q005": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Using m_AgCl = 143·n_Cl·143 = 143×2×1 = 286 mg.",
+        "hi": "सूत्र m_AgCl = 143·n_Cl·143 से m_AgCl = 143×2×1 = 286 mg।"
+      },
+      "steps": {
+        "en": [
+          "Using m_AgCl = 143·n_Cl·143 = 143×2×1 = 286 mg."
+        ],
+        "hi": [
+          "सूत्र m_AgCl = 143·n_Cl·143 से m_AgCl = 143×2×1 = 286 mg।"
+        ]
+      }
+    },
+    "chemistry-qualitative-analysis-advanced_Q006": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "By Hess's law, ΔH_net = 60 + 20 − 14 = 66 kJ.",
+        "hi": "हेस के नियम से ΔH_net = 60 + 20 − 14 = 66 kJ।"
+      },
+      "steps": {
+        "en": [
+          "By Hess's law, ΔH_net = 60 + 20 − 14 = 66 kJ."
+        ],
+        "hi": [
+          "हेस के नियम से ΔH_net = 60 + 20 − 14 = 66 kJ।"
+        ]
+      }
+    },
+    "chemistry-qualitative-analysis-advanced_Q007": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Rearranging gives n_Cl = m_AgCl/(143·143) = 572/(143×1) = 4 mmol.",
+        "hi": "पुनर्व्यवस्थित करने पर n_Cl = m_AgCl/(143·143) = 572/(143×1) = 4 mmol।"
+      },
+      "steps": {
+        "en": [
+          "Rearranging gives n_Cl = m_AgCl/(143·143) = 572/(143×1) = 4 mmol."
+        ],
+        "hi": [
+          "पुनर्व्यवस्थित करने पर n_Cl = m_AgCl/(143·143) = 572/(143×1) = 4 mmol।"
+        ]
+      }
+    },
+    "chemistry-qualitative-analysis-advanced_Q008": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Rearranging gives n_Cl = m_AgCl/(143·143) = 715/(143×1) = 5 mmol.",
+        "hi": "पुनर्व्यवस्थित करने पर n_Cl = m_AgCl/(143·143) = 715/(143×1) = 5 mmol।"
+      },
+      "steps": {
+        "en": [
+          "Rearranging gives n_Cl = m_AgCl/(143·143) = 715/(143×1) = 5 mmol."
+        ],
+        "hi": [
+          "पुनर्व्यवस्थित करने पर n_Cl = m_AgCl/(143·143) = 715/(143×1) = 5 mmol।"
+        ]
+      }
+    },
+    "chemistry-qualitative-analysis-advanced_Q009": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "M₂ = M₁V₁ / V₂ = (7 × 40) / 70 = 4 M.",
+        "hi": "M₂ = M₁V₁ / V₂ = (7 × 40) / 70 = 4 M।"
+      },
+      "steps": {
+        "en": [
+          "M₂ = M₁V₁ / V₂ = (7 × 40) / 70 = 4 M."
+        ],
+        "hi": [
+          "M₂ = M₁V₁ / V₂ = (7 × 40) / 70 = 4 M।"
+        ]
+      }
+    },
+    "chemistry-qualitative-analysis-advanced_Q010": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Solving 143 = m_AgCl/(143·n_Cl) = 1001/(143×7) = 1 mg/mmol.",
+        "hi": "हल करने पर 143 = m_AgCl/(143·n_Cl) = 1001/(143×7) = 1 mg/mmol।"
+      },
+      "steps": {
+        "en": [
+          "Solving 143 = m_AgCl/(143·n_Cl) = 1001/(143×7) = 1 mg/mmol."
+        ],
+        "hi": [
+          "हल करने पर 143 = m_AgCl/(143·n_Cl) = 1001/(143×7) = 1 mg/mmol।"
+        ]
+      }
+    },
+    "chemistry-qualitative-analysis-advanced_Q011": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Solving 143 = m_AgCl/(143·n_Cl) = 1144/(143×8) = 1 mg/mmol.",
+        "hi": "हल करने पर 143 = m_AgCl/(143·n_Cl) = 1144/(143×8) = 1 mg/mmol।"
+      },
+      "steps": {
+        "en": [
+          "Solving 143 = m_AgCl/(143·n_Cl) = 1144/(143×8) = 1 mg/mmol."
+        ],
+        "hi": [
+          "हल करने पर 143 = m_AgCl/(143·n_Cl) = 1144/(143×8) = 1 mg/mmol।"
+        ]
+      }
+    },
+    "chemistry-qualitative-analysis-advanced_Q012": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "B is the limiting reagent (16/2 = 8 < 9). Hence moles of C formed = 8 mol.",
+        "hi": "B सीमांत अभिकर्मक है (16/2 = 8 < 9)। अतः निर्मित C के मोल = 8 mol।"
+      },
+      "steps": {
+        "en": [
+          "B is the limiting reagent (16/2 = 8 < 9). Hence moles of C formed = 8 mol."
+        ],
+        "hi": [
+          "B सीमांत अभिकर्मक है (16/2 = 8 < 9)। अतः निर्मित C के मोल = 8 mol।"
+        ]
+      }
+    },
+    "chemistry-qualitative-analysis-advanced_Q013": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Δm_AgCl = 143·(12 - 10)·1 = 286 mg.",
+        "hi": "Δm_AgCl = 143·(12 - 10)·1 = 286 mg।"
+      },
+      "steps": {
+        "en": [
+          "Δm_AgCl = 143·(12 - 10)·1 = 286 mg."
+        ],
+        "hi": [
+          "Δm_AgCl = 143·(12 - 10)·1 = 286 mg।"
+        ]
+      }
+    },
+    "chemistry-qualitative-analysis-advanced_Q014": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Δm_AgCl = 143·(13 - 11)·1 = 286 mg.",
+        "hi": "Δm_AgCl = 143·(13 - 11)·1 = 286 mg।"
+      },
+      "steps": {
+        "en": [
+          "Δm_AgCl = 143·(13 - 11)·1 = 286 mg."
+        ],
+        "hi": [
+          "Δm_AgCl = 143·(13 - 11)·1 = 286 mg।"
+        ]
+      }
+    },
+    "chemistry-qualitative-analysis-advanced_Q015": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "For 87.5% completion, 3 half-lives elapse: t = 3 × 13 = 39 min.",
+        "hi": "87.5% पूर्ण होने में 3 अर्ध-आयु लगती हैं: t = 3 × 13 = 39 min।"
+      },
+      "steps": {
+        "en": [
+          "For 87.5% completion, 3 half-lives elapse: t = 3 × 13 = 39 min."
+        ],
+        "hi": [
+          "87.5% पूर्ण होने में 3 अर्ध-आयु लगती हैं: t = 3 × 13 = 39 min।"
+        ]
+      }
+    },
+    "chemistry-qualitative-analysis-advanced_Q016": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Sum m_AgCl_total = 143·(13 + 14)·1 = 3861 mg.",
+        "hi": "कुल m_AgCl_total = 143·(13 + 14)·1 = 3861 mg।"
+      },
+      "steps": {
+        "en": [
+          "Sum m_AgCl_total = 143·(13 + 14)·1 = 3861 mg."
+        ],
+        "hi": [
+          "कुल m_AgCl_total = 143·(13 + 14)·1 = 3861 mg।"
+        ]
+      }
+    },
+    "chemistry-qualitative-analysis-advanced_Q017": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Sum m_AgCl_total = 143·(14 + 15)·1 = 4147 mg.",
+        "hi": "कुल m_AgCl_total = 143·(14 + 15)·1 = 4147 mg।"
+      },
+      "steps": {
+        "en": [
+          "Sum m_AgCl_total = 143·(14 + 15)·1 = 4147 mg."
+        ],
+        "hi": [
+          "कुल m_AgCl_total = 143·(14 + 15)·1 = 4147 mg।"
+        ]
+      }
+    },
+    "chemistry-qualitative-analysis-advanced_Q018": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "By Hess's law, ΔH_net = 100 + 20 − 14 = 106 kJ.",
+        "hi": "हेस के नियम से ΔH_net = 100 + 20 − 14 = 106 kJ।"
+      },
+      "steps": {
+        "en": [
+          "By Hess's law, ΔH_net = 100 + 20 − 14 = 106 kJ."
+        ],
+        "hi": [
+          "हेस के नियम से ΔH_net = 100 + 20 − 14 = 106 kJ।"
+        ]
+      }
+    },
+    "chemistry-qualitative-analysis-advanced_Q019": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Ratio m_AgCl'/m_AgCl = 2 × 3 = 6.",
+        "hi": "अनुपात m_AgCl'/m_AgCl = 2 × 3 = 6।"
+      },
+      "steps": {
+        "en": [
+          "Ratio m_AgCl'/m_AgCl = 2 × 3 = 6."
+        ],
+        "hi": [
+          "अनुपात m_AgCl'/m_AgCl = 2 × 3 = 6।"
+        ]
+      }
+    },
+    "chemistry-qualitative-analysis-advanced_Q020": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Ratio m_AgCl'/m_AgCl = 3 × 4 = 12.",
+        "hi": "अनुपात m_AgCl'/m_AgCl = 3 × 4 = 12।"
+      },
+      "steps": {
+        "en": [
+          "Ratio m_AgCl'/m_AgCl = 3 × 4 = 12."
+        ],
+        "hi": [
+          "अनुपात m_AgCl'/m_AgCl = 3 × 4 = 12।"
+        ]
+      }
+    },
+    "chemistry-qualitative-analysis-advanced_Q021": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "M₂ = M₁V₁ / V₂ = (11 × 40) / 110 = 4 M.",
+        "hi": "M₂ = M₁V₁ / V₂ = (11 × 40) / 110 = 4 M।"
+      },
+      "steps": {
+        "en": [
+          "M₂ = M₁V₁ / V₂ = (11 × 40) / 110 = 4 M."
+        ],
+        "hi": [
+          "M₂ = M₁V₁ / V₂ = (11 × 40) / 110 = 4 M।"
+        ]
+      }
+    },
+    "chemistry-qualitative-analysis-advanced_Q022": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Linear dependence m_AgCl ∝ n_Cl gives Δm_AgCl/m_AgCl = 15%.",
+        "hi": "रेखीय निर्भरता m_AgCl ∝ n_Cl से Δm_AgCl/m_AgCl = 15%।"
+      },
+      "steps": {
+        "en": [
+          "Linear dependence m_AgCl ∝ n_Cl gives Δm_AgCl/m_AgCl = 15%."
+        ],
+        "hi": [
+          "रेखीय निर्भरता m_AgCl ∝ n_Cl से Δm_AgCl/m_AgCl = 15%।"
+        ]
+      }
+    },
+    "chemistry-qualitative-analysis-advanced_Q023": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Linear dependence m_AgCl ∝ n_Cl gives Δm_AgCl/m_AgCl = 25%.",
+        "hi": "रेखीय निर्भरता m_AgCl ∝ n_Cl से Δm_AgCl/m_AgCl = 25%।"
+      },
+      "steps": {
+        "en": [
+          "Linear dependence m_AgCl ∝ n_Cl gives Δm_AgCl/m_AgCl = 25%."
+        ],
+        "hi": [
+          "रेखीय निर्भरता m_AgCl ∝ n_Cl से Δm_AgCl/m_AgCl = 25%।"
+        ]
+      }
+    },
+    "chemistry-qualitative-analysis-advanced_Q024": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "B is the limiting reagent (24/2 = 12 < 13). Hence moles of C formed = 12 mol.",
+        "hi": "B सीमांत अभिकर्मक है (24/2 = 12 < 13)। अतः निर्मित C के मोल = 12 mol।"
+      },
+      "steps": {
+        "en": [
+          "B is the limiting reagent (24/2 = 12 < 13). Hence moles of C formed = 12 mol."
+        ],
+        "hi": [
+          "B सीमांत अभिकर्मक है (24/2 = 12 < 13)। अतः निर्मित C के मोल = 12 mol।"
+        ]
+      }
+    },
+    "chemistry-qualitative-analysis-advanced_Q025": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "m_AgCl₂ - m_AgCl₁ = 143·(2·3 - 1·1) = 715 mg.",
+        "hi": "m_AgCl₂ - m_AgCl₁ = 715 mg।"
+      },
+      "steps": {
+        "en": [
+          "m_AgCl₂ - m_AgCl₁ = 143·(2·3 - 1·1) = 715 mg."
+        ],
+        "hi": [
+          "m_AgCl₂ - m_AgCl₁ = 715 mg।"
+        ]
+      }
+    },
+    "chemistry-qualitative-analysis-advanced_Q026": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "m_AgCl₂ - m_AgCl₁ = 143·(4·3 - 2·1) = 1430 mg.",
+        "hi": "m_AgCl₂ - m_AgCl₁ = 1430 mg।"
+      },
+      "steps": {
+        "en": [
+          "m_AgCl₂ - m_AgCl₁ = 143·(4·3 - 2·1) = 1430 mg."
+        ],
+        "hi": [
+          "m_AgCl₂ - m_AgCl₁ = 1430 mg।"
+        ]
+      }
+    },
+    "chemistry-qualitative-analysis-advanced_Q027": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "For 87.5% completion, 3 half-lives elapse: t = 3 × 17 = 51 min.",
+        "hi": "87.5% पूर्ण होने में 3 अर्ध-आयु लगती हैं: t = 3 × 17 = 51 min।"
+      },
+      "steps": {
+        "en": [
+          "For 87.5% completion, 3 half-lives elapse: t = 3 × 17 = 51 min."
+        ],
+        "hi": [
+          "87.5% पूर्ण होने में 3 अर्ध-आयु लगती हैं: t = 3 × 17 = 51 min।"
+        ]
+      }
+    },
+    "chemistry-qualitative-analysis-advanced_Q028": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Using m_BaSO4 = 233·n_SO4·233 = 233×1×1 = 233 mg.",
+        "hi": "सूत्र m_BaSO4 = 233·n_SO4·233 से m_BaSO4 = 233×1×1 = 233 mg।"
+      },
+      "steps": {
+        "en": [
+          "Using m_BaSO4 = 233·n_SO4·233 = 233×1×1 = 233 mg."
+        ],
+        "hi": [
+          "सूत्र m_BaSO4 = 233·n_SO4·233 से m_BaSO4 = 233×1×1 = 233 mg।"
+        ]
+      }
+    },
+    "chemistry-qualitative-analysis-advanced_Q029": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Using m_BaSO4 = 233·n_SO4·233 = 233×2×1 = 466 mg.",
+        "hi": "सूत्र m_BaSO4 = 233·n_SO4·233 से m_BaSO4 = 233×2×1 = 466 mg।"
+      },
+      "steps": {
+        "en": [
+          "Using m_BaSO4 = 233·n_SO4·233 = 233×2×1 = 466 mg."
+        ],
+        "hi": [
+          "सूत्र m_BaSO4 = 233·n_SO4·233 से m_BaSO4 = 233×2×1 = 466 mg।"
+        ]
+      }
+    },
+    "chemistry-qualitative-analysis-advanced_Q030": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "By Hess's law, ΔH_net = 140 + 20 − 14 = 146 kJ.",
+        "hi": "हेस के नियम से ΔH_net = 140 + 20 − 14 = 146 kJ।"
+      },
+      "steps": {
+        "en": [
+          "By Hess's law, ΔH_net = 140 + 20 − 14 = 146 kJ."
+        ],
+        "hi": [
+          "हेस के नियम से ΔH_net = 140 + 20 − 14 = 146 kJ।"
+        ]
+      }
+    },
+    "chemistry-qualitative-analysis-advanced_Q031": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Rearranging gives n_SO4 = m_BaSO4/(233·233) = 932/(233×1) = 4 mmol.",
+        "hi": "पुनर्व्यवस्थित करने पर n_SO4 = m_BaSO4/(233·233) = 932/(233×1) = 4 mmol।"
+      },
+      "steps": {
+        "en": [
+          "Rearranging gives n_SO4 = m_BaSO4/(233·233) = 932/(233×1) = 4 mmol."
+        ],
+        "hi": [
+          "पुनर्व्यवस्थित करने पर n_SO4 = m_BaSO4/(233·233) = 932/(233×1) = 4 mmol।"
+        ]
+      }
+    },
+    "chemistry-qualitative-analysis-advanced_Q032": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Rearranging gives n_SO4 = m_BaSO4/(233·233) = 1165/(233×1) = 5 mmol.",
+        "hi": "पुनर्व्यवस्थित करने पर n_SO4 = m_BaSO4/(233·233) = 1165/(233×1) = 5 mmol।"
+      },
+      "steps": {
+        "en": [
+          "Rearranging gives n_SO4 = m_BaSO4/(233·233) = 1165/(233×1) = 5 mmol."
+        ],
+        "hi": [
+          "पुनर्व्यवस्थित करने पर n_SO4 = m_BaSO4/(233·233) = 1165/(233×1) = 5 mmol।"
+        ]
+      }
+    },
+    "chemistry-qualitative-analysis-advanced_Q033": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "M₂ = M₁V₁ / V₂ = (15 × 40) / 150 = 4 M.",
+        "hi": "M₂ = M₁V₁ / V₂ = (15 × 40) / 150 = 4 M।"
+      },
+      "steps": {
+        "en": [
+          "M₂ = M₁V₁ / V₂ = (15 × 40) / 150 = 4 M."
+        ],
+        "hi": [
+          "M₂ = M₁V₁ / V₂ = (15 × 40) / 150 = 4 M।"
+        ]
+      }
+    },
+    "chemistry-qualitative-analysis-advanced_Q034": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Solving 233 = m_BaSO4/(233·n_SO4) = 1631/(233×7) = 1 mg/mmol.",
+        "hi": "हल करने पर 233 = m_BaSO4/(233·n_SO4) = 1631/(233×7) = 1 mg/mmol।"
+      },
+      "steps": {
+        "en": [
+          "Solving 233 = m_BaSO4/(233·n_SO4) = 1631/(233×7) = 1 mg/mmol."
+        ],
+        "hi": [
+          "हल करने पर 233 = m_BaSO4/(233·n_SO4) = 1631/(233×7) = 1 mg/mmol।"
+        ]
+      }
+    },
+    "chemistry-qualitative-analysis-advanced_Q035": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Solving 233 = m_BaSO4/(233·n_SO4) = 1864/(233×8) = 1 mg/mmol.",
+        "hi": "हल करने पर 233 = m_BaSO4/(233·n_SO4) = 1864/(233×8) = 1 mg/mmol।"
+      },
+      "steps": {
+        "en": [
+          "Solving 233 = m_BaSO4/(233·n_SO4) = 1864/(233×8) = 1 mg/mmol."
+        ],
+        "hi": [
+          "हल करने पर 233 = m_BaSO4/(233·n_SO4) = 1864/(233×8) = 1 mg/mmol।"
+        ]
+      }
+    },
+    "chemistry-qualitative-analysis-advanced_Q036": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "B is the limiting reagent (32/2 = 16 < 17). Hence moles of C formed = 16 mol.",
+        "hi": "B सीमांत अभिकर्मक है (32/2 = 16 < 17)। अतः निर्मित C के मोल = 16 mol।"
+      },
+      "steps": {
+        "en": [
+          "B is the limiting reagent (32/2 = 16 < 17). Hence moles of C formed = 16 mol."
+        ],
+        "hi": [
+          "B सीमांत अभिकर्मक है (32/2 = 16 < 17)। अतः निर्मित C के मोल = 16 mol।"
+        ]
+      }
+    },
+    "chemistry-qualitative-analysis-advanced_Q037": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Δm_BaSO4 = 233·(12 - 10)·1 = 466 mg.",
+        "hi": "Δm_BaSO4 = 233·(12 - 10)·1 = 466 mg।"
+      },
+      "steps": {
+        "en": [
+          "Δm_BaSO4 = 233·(12 - 10)·1 = 466 mg."
+        ],
+        "hi": [
+          "Δm_BaSO4 = 233·(12 - 10)·1 = 466 mg।"
+        ]
+      }
+    },
+    "chemistry-qualitative-analysis-advanced_Q038": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Δm_BaSO4 = 233·(13 - 11)·1 = 466 mg.",
+        "hi": "Δm_BaSO4 = 233·(13 - 11)·1 = 466 mg।"
+      },
+      "steps": {
+        "en": [
+          "Δm_BaSO4 = 233·(13 - 11)·1 = 466 mg."
+        ],
+        "hi": [
+          "Δm_BaSO4 = 233·(13 - 11)·1 = 466 mg।"
+        ]
+      }
+    },
+    "chemistry-qualitative-analysis-advanced_Q039": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "For 87.5% completion, 3 half-lives elapse: t = 3 × 21 = 63 min.",
+        "hi": "87.5% पूर्ण होने में 3 अर्ध-आयु लगती हैं: t = 3 × 21 = 63 min।"
+      },
+      "steps": {
+        "en": [
+          "For 87.5% completion, 3 half-lives elapse: t = 3 × 21 = 63 min."
+        ],
+        "hi": [
+          "87.5% पूर्ण होने में 3 अर्ध-आयु लगती हैं: t = 3 × 21 = 63 min।"
+        ]
+      }
+    },
+    "chemistry-qualitative-analysis-advanced_Q040": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Sum m_BaSO4_total = 233·(13 + 14)·1 = 6291 mg.",
+        "hi": "कुल m_BaSO4_total = 233·(13 + 14)·1 = 6291 mg।"
+      },
+      "steps": {
+        "en": [
+          "Sum m_BaSO4_total = 233·(13 + 14)·1 = 6291 mg."
+        ],
+        "hi": [
+          "कुल m_BaSO4_total = 233·(13 + 14)·1 = 6291 mg।"
+        ]
+      }
+    },
+    "chemistry-qualitative-analysis-advanced_Q041": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Sum m_BaSO4_total = 233·(14 + 15)·1 = 6757 mg.",
+        "hi": "कुल m_BaSO4_total = 233·(14 + 15)·1 = 6757 mg।"
+      },
+      "steps": {
+        "en": [
+          "Sum m_BaSO4_total = 233·(14 + 15)·1 = 6757 mg."
+        ],
+        "hi": [
+          "कुल m_BaSO4_total = 233·(14 + 15)·1 = 6757 mg।"
+        ]
+      }
+    },
+    "chemistry-qualitative-analysis-advanced_Q042": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "By Hess's law, ΔH_net = 180 + 20 − 14 = 186 kJ.",
+        "hi": "हेस के नियम से ΔH_net = 180 + 20 − 14 = 186 kJ।"
+      },
+      "steps": {
+        "en": [
+          "By Hess's law, ΔH_net = 180 + 20 − 14 = 186 kJ."
+        ],
+        "hi": [
+          "हेस के नियम से ΔH_net = 180 + 20 − 14 = 186 kJ।"
+        ]
+      }
+    },
+    "chemistry-qualitative-analysis-advanced_Q043": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Ratio m_BaSO4'/m_BaSO4 = 2 × 3 = 6.",
+        "hi": "अनुपात m_BaSO4'/m_BaSO4 = 2 × 3 = 6।"
+      },
+      "steps": {
+        "en": [
+          "Ratio m_BaSO4'/m_BaSO4 = 2 × 3 = 6."
+        ],
+        "hi": [
+          "अनुपात m_BaSO4'/m_BaSO4 = 2 × 3 = 6।"
+        ]
+      }
+    },
+    "chemistry-qualitative-analysis-advanced_Q044": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Ratio m_BaSO4'/m_BaSO4 = 3 × 4 = 12.",
+        "hi": "अनुपात m_BaSO4'/m_BaSO4 = 3 × 4 = 12।"
+      },
+      "steps": {
+        "en": [
+          "Ratio m_BaSO4'/m_BaSO4 = 3 × 4 = 12."
+        ],
+        "hi": [
+          "अनुपात m_BaSO4'/m_BaSO4 = 3 × 4 = 12।"
+        ]
+      }
+    },
+    "chemistry-qualitative-analysis-advanced_Q045": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "M₂ = M₁V₁ / V₂ = (2 × 50) / 20 = 5 M.",
+        "hi": "M₂ = M₁V₁ / V₂ = (2 × 50) / 20 = 5 M।"
+      },
+      "steps": {
+        "en": [
+          "M₂ = M₁V₁ / V₂ = (2 × 50) / 20 = 5 M."
+        ],
+        "hi": [
+          "M₂ = M₁V₁ / V₂ = (2 × 50) / 20 = 5 M।"
+        ]
+      }
+    },
+    "chemistry-qualitative-analysis-advanced_Q046": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Linear dependence m_BaSO4 ∝ n_SO4 gives Δm_BaSO4/m_BaSO4 = 15%.",
+        "hi": "रेखीय निर्भरता m_BaSO4 ∝ n_SO4 से Δm_BaSO4/m_BaSO4 = 15%।"
+      },
+      "steps": {
+        "en": [
+          "Linear dependence m_BaSO4 ∝ n_SO4 gives Δm_BaSO4/m_BaSO4 = 15%."
+        ],
+        "hi": [
+          "रेखीय निर्भरता m_BaSO4 ∝ n_SO4 से Δm_BaSO4/m_BaSO4 = 15%।"
+        ]
+      }
+    },
+    "chemistry-qualitative-analysis-advanced_Q047": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Linear dependence m_BaSO4 ∝ n_SO4 gives Δm_BaSO4/m_BaSO4 = 25%.",
+        "hi": "रेखीय निर्भरता m_BaSO4 ∝ n_SO4 से Δm_BaSO4/m_BaSO4 = 25%।"
+      },
+      "steps": {
+        "en": [
+          "Linear dependence m_BaSO4 ∝ n_SO4 gives Δm_BaSO4/m_BaSO4 = 25%."
+        ],
+        "hi": [
+          "रेखीय निर्भरता m_BaSO4 ∝ n_SO4 से Δm_BaSO4/m_BaSO4 = 25%।"
+        ]
+      }
+    },
+    "chemistry-qualitative-analysis-advanced_Q048": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "B is the limiting reagent (6/2 = 3 < 4). Hence moles of C formed = 3 mol.",
+        "hi": "B सीमांत अभिकर्मक है (6/2 = 3 < 4)। अतः निर्मित C के मोल = 3 mol।"
+      },
+      "steps": {
+        "en": [
+          "B is the limiting reagent (6/2 = 3 < 4). Hence moles of C formed = 3 mol."
+        ],
+        "hi": [
+          "B सीमांत अभिकर्मक है (6/2 = 3 < 4)। अतः निर्मित C के मोल = 3 mol।"
+        ]
+      }
+    },
+    "chemistry-qualitative-analysis-advanced_Q049": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "m_BaSO4₂ - m_BaSO4₁ = 233·(2·3 - 1·1) = 1165 mg.",
+        "hi": "m_BaSO4₂ - m_BaSO4₁ = 1165 mg।"
+      },
+      "steps": {
+        "en": [
+          "m_BaSO4₂ - m_BaSO4₁ = 233·(2·3 - 1·1) = 1165 mg."
+        ],
+        "hi": [
+          "m_BaSO4₂ - m_BaSO4₁ = 1165 mg।"
+        ]
+      }
+    },
+    "chemistry-qualitative-analysis-advanced_Q050": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "m_BaSO4₂ - m_BaSO4₁ = 233·(4·3 - 2·1) = 2330 mg.",
+        "hi": "m_BaSO4₂ - m_BaSO4₁ = 2330 mg।"
+      },
+      "steps": {
+        "en": [
+          "m_BaSO4₂ - m_BaSO4₁ = 233·(4·3 - 2·1) = 2330 mg."
+        ],
+        "hi": [
+          "m_BaSO4₂ - m_BaSO4₁ = 2330 mg।"
+        ]
+      }
+    },
+    "chemistry-qualitative-analysis-advanced_Q051": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "For 87.5% completion, 3 half-lives elapse: t = 3 × 9 = 27 min.",
+        "hi": "87.5% पूर्ण होने में 3 अर्ध-आयु लगती हैं: t = 3 × 9 = 27 min।"
+      },
+      "steps": {
+        "en": [
+          "For 87.5% completion, 3 half-lives elapse: t = 3 × 9 = 27 min."
+        ],
+        "hi": [
+          "87.5% पूर्ण होने में 3 अर्ध-आयु लगती हैं: t = 3 × 9 = 27 min।"
+        ]
+      }
+    },
+    "chemistry-qualitative-analysis-advanced_Q052": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Using Q_ip = 1·c_M·c_X = 1×2×3 = 6 mM².",
+        "hi": "सूत्र Q_ip = 1·c_M·c_X से Q_ip = 1×2×3 = 6 mM²।"
+      },
+      "steps": {
+        "en": [
+          "Using Q_ip = 1·c_M·c_X = 1×2×3 = 6 mM²."
+        ],
+        "hi": [
+          "सूत्र Q_ip = 1·c_M·c_X से Q_ip = 1×2×3 = 6 mM²।"
+        ]
+      }
+    },
+    "chemistry-qualitative-analysis-advanced_Q053": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Using Q_ip = 1·c_M·c_X = 1×3×4 = 12 mM².",
+        "hi": "सूत्र Q_ip = 1·c_M·c_X से Q_ip = 1×3×4 = 12 mM²।"
+      },
+      "steps": {
+        "en": [
+          "Using Q_ip = 1·c_M·c_X = 1×3×4 = 12 mM²."
+        ],
+        "hi": [
+          "सूत्र Q_ip = 1·c_M·c_X से Q_ip = 1×3×4 = 12 mM²।"
+        ]
+      }
+    },
+    "chemistry-qualitative-analysis-advanced_Q054": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "By Hess's law, ΔH_net = 50 + 25 − 14 = 61 kJ.",
+        "hi": "हेस के नियम से ΔH_net = 50 + 25 − 14 = 61 kJ।"
+      },
+      "steps": {
+        "en": [
+          "By Hess's law, ΔH_net = 50 + 25 − 14 = 61 kJ."
+        ],
+        "hi": [
+          "हेस के नियम से ΔH_net = 50 + 25 − 14 = 61 kJ।"
+        ]
+      }
+    },
+    "chemistry-qualitative-analysis-advanced_Q055": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Rearranging gives c_M = Q_ip/(1·c_X) = 10/(1×2) = 5 mM.",
+        "hi": "पुनर्व्यवस्थित करने पर c_M = Q_ip/(1·c_X) = 10/(1×2) = 5 mM।"
+      },
+      "steps": {
+        "en": [
+          "Rearranging gives c_M = Q_ip/(1·c_X) = 10/(1×2) = 5 mM."
+        ],
+        "hi": [
+          "पुनर्व्यवस्थित करने पर c_M = Q_ip/(1·c_X) = 10/(1×2) = 5 mM।"
+        ]
+      }
+    },
+    "chemistry-qualitative-analysis-advanced_Q056": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Rearranging gives c_M = Q_ip/(1·c_X) = 14/(1×7) = 2 mM.",
+        "hi": "पुनर्व्यवस्थित करने पर c_M = Q_ip/(1·c_X) = 14/(1×7) = 2 mM।"
+      },
+      "steps": {
+        "en": [
+          "Rearranging gives c_M = Q_ip/(1·c_X) = 14/(1×7) = 2 mM."
+        ],
+        "hi": [
+          "पुनर्व्यवस्थित करने पर c_M = Q_ip/(1·c_X) = 14/(1×7) = 2 mM।"
+        ]
+      }
+    },
+    "chemistry-qualitative-analysis-advanced_Q057": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "M₂ = M₁V₁ / V₂ = (6 × 50) / 60 = 5 M.",
+        "hi": "M₂ = M₁V₁ / V₂ = (6 × 50) / 60 = 5 M।"
+      },
+      "steps": {
+        "en": [
+          "M₂ = M₁V₁ / V₂ = (6 × 50) / 60 = 5 M."
+        ],
+        "hi": [
+          "M₂ = M₁V₁ / V₂ = (6 × 50) / 60 = 5 M।"
+        ]
+      }
+    },
+    "chemistry-qualitative-analysis-advanced_Q058": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Solving c_X = Q_ip/(1·c_M) = 12/(1×4) = 3 mM.",
+        "hi": "हल करने पर c_X = Q_ip/(1·c_M) = 12/(1×4) = 3 mM।"
+      },
+      "steps": {
+        "en": [
+          "Solving c_X = Q_ip/(1·c_M) = 12/(1×4) = 3 mM."
+        ],
+        "hi": [
+          "हल करने पर c_X = Q_ip/(1·c_M) = 12/(1×4) = 3 mM।"
+        ]
+      }
+    },
+    "chemistry-qualitative-analysis-advanced_Q059": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Solving c_X = Q_ip/(1·c_M) = 20/(1×5) = 4 mM.",
+        "hi": "हल करने पर c_X = Q_ip/(1·c_M) = 20/(1×5) = 4 mM।"
+      },
+      "steps": {
+        "en": [
+          "Solving c_X = Q_ip/(1·c_M) = 20/(1×5) = 4 mM."
+        ],
+        "hi": [
+          "हल करने पर c_X = Q_ip/(1·c_M) = 20/(1×5) = 4 mM।"
+        ]
+      }
+    },
+    "chemistry-qualitative-analysis-advanced_Q060": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "B is the limiting reagent (14/2 = 7 < 8). Hence moles of C formed = 7 mol.",
+        "hi": "B सीमांत अभिकर्मक है (14/2 = 7 < 8)। अतः निर्मित C के मोल = 7 mol।"
+      },
+      "steps": {
+        "en": [
+          "B is the limiting reagent (14/2 = 7 < 8). Hence moles of C formed = 7 mol."
+        ],
+        "hi": [
+          "B सीमांत अभिकर्मक है (14/2 = 7 < 8)। अतः निर्मित C के मोल = 7 mol।"
+        ]
+      }
+    },
+    "chemistry-qualitative-analysis-advanced_Q061": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "ΔQ_ip = 1·(9 - 7)·3 = 6 mM².",
+        "hi": "ΔQ_ip = 1·(9 - 7)·3 = 6 mM²।"
+      },
+      "steps": {
+        "en": [
+          "ΔQ_ip = 1·(9 - 7)·3 = 6 mM²."
+        ],
+        "hi": [
+          "ΔQ_ip = 1·(9 - 7)·3 = 6 mM²।"
+        ]
+      }
+    },
+    "chemistry-qualitative-analysis-advanced_Q062": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "ΔQ_ip = 1·(10 - 8)·2 = 4 mM².",
+        "hi": "ΔQ_ip = 1·(10 - 8)·2 = 4 mM²।"
+      },
+      "steps": {
+        "en": [
+          "ΔQ_ip = 1·(10 - 8)·2 = 4 mM²."
+        ],
+        "hi": [
+          "ΔQ_ip = 1·(10 - 8)·2 = 4 mM²।"
+        ]
+      }
+    },
+    "chemistry-qualitative-analysis-advanced_Q063": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "For 87.5% completion, 3 half-lives elapse: t = 3 × 13 = 39 min.",
+        "hi": "87.5% पूर्ण होने में 3 अर्ध-आयु लगती हैं: t = 3 × 13 = 39 min।"
+      },
+      "steps": {
+        "en": [
+          "For 87.5% completion, 3 half-lives elapse: t = 3 × 13 = 39 min."
+        ],
+        "hi": [
+          "87.5% पूर्ण होने में 3 अर्ध-आयु लगती हैं: t = 3 × 13 = 39 min।"
+        ]
+      }
+    },
+    "chemistry-qualitative-analysis-advanced_Q064": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Sum Q_ip_total = 1·(2 + 3)·9 = 45 mM².",
+        "hi": "कुल Q_ip_total = 1·(2 + 3)·9 = 45 mM²।"
+      },
+      "steps": {
+        "en": [
+          "Sum Q_ip_total = 1·(2 + 3)·9 = 45 mM²."
+        ],
+        "hi": [
+          "कुल Q_ip_total = 1·(2 + 3)·9 = 45 mM²।"
+        ]
+      }
+    },
+    "chemistry-qualitative-analysis-advanced_Q065": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Sum Q_ip_total = 1·(3 + 4)·5 = 35 mM².",
+        "hi": "कुल Q_ip_total = 1·(3 + 4)·5 = 35 mM²।"
+      },
+      "steps": {
+        "en": [
+          "Sum Q_ip_total = 1·(3 + 4)·5 = 35 mM²."
+        ],
+        "hi": [
+          "कुल Q_ip_total = 1·(3 + 4)·5 = 35 mM²।"
+        ]
+      }
+    },
+    "chemistry-qualitative-analysis-advanced_Q066": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "By Hess's law, ΔH_net = 90 + 25 − 14 = 101 kJ.",
+        "hi": "हेस के नियम से ΔH_net = 90 + 25 − 14 = 101 kJ।"
+      },
+      "steps": {
+        "en": [
+          "By Hess's law, ΔH_net = 90 + 25 − 14 = 101 kJ."
+        ],
+        "hi": [
+          "हेस के नियम से ΔH_net = 90 + 25 − 14 = 101 kJ।"
+        ]
+      }
+    },
+    "chemistry-qualitative-analysis-advanced_Q067": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Ratio Q_ip'/Q_ip = 2 × 3 = 6.",
+        "hi": "अनुपात Q_ip'/Q_ip = 2 × 3 = 6।"
+      },
+      "steps": {
+        "en": [
+          "Ratio Q_ip'/Q_ip = 2 × 3 = 6."
+        ],
+        "hi": [
+          "अनुपात Q_ip'/Q_ip = 2 × 3 = 6।"
+        ]
+      }
+    },
+    "chemistry-qualitative-analysis-advanced_Q068": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Ratio Q_ip'/Q_ip = 3 × 4 = 12.",
+        "hi": "अनुपात Q_ip'/Q_ip = 3 × 4 = 12।"
+      },
+      "steps": {
+        "en": [
+          "Ratio Q_ip'/Q_ip = 3 × 4 = 12."
+        ],
+        "hi": [
+          "अनुपात Q_ip'/Q_ip = 3 × 4 = 12।"
+        ]
+      }
+    },
+    "chemistry-qualitative-analysis-advanced_Q069": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "M₂ = M₁V₁ / V₂ = (10 × 50) / 100 = 5 M.",
+        "hi": "M₂ = M₁V₁ / V₂ = (10 × 50) / 100 = 5 M।"
+      },
+      "steps": {
+        "en": [
+          "M₂ = M₁V₁ / V₂ = (10 × 50) / 100 = 5 M."
+        ],
+        "hi": [
+          "M₂ = M₁V₁ / V₂ = (10 × 50) / 100 = 5 M।"
+        ]
+      }
+    },
+    "chemistry-qualitative-analysis-advanced_Q070": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Linear dependence Q_ip ∝ c_M gives ΔQ_ip/Q_ip = 15%.",
+        "hi": "रेखीय निर्भरता Q_ip ∝ c_M से ΔQ_ip/Q_ip = 15%।"
+      },
+      "steps": {
+        "en": [
+          "Linear dependence Q_ip ∝ c_M gives ΔQ_ip/Q_ip = 15%."
+        ],
+        "hi": [
+          "रेखीय निर्भरता Q_ip ∝ c_M से ΔQ_ip/Q_ip = 15%।"
+        ]
+      }
+    },
+    "chemistry-qualitative-analysis-advanced_Q071": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Linear dependence Q_ip ∝ c_M gives ΔQ_ip/Q_ip = 25%.",
+        "hi": "रेखीय निर्भरता Q_ip ∝ c_M से ΔQ_ip/Q_ip = 25%।"
+      },
+      "steps": {
+        "en": [
+          "Linear dependence Q_ip ∝ c_M gives ΔQ_ip/Q_ip = 25%."
+        ],
+        "hi": [
+          "रेखीय निर्भरता Q_ip ∝ c_M से ΔQ_ip/Q_ip = 25%।"
+        ]
+      }
+    },
+    "chemistry-qualitative-analysis-advanced_Q072": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "B is the limiting reagent (22/2 = 11 < 12). Hence moles of C formed = 11 mol.",
+        "hi": "B सीमांत अभिकर्मक है (22/2 = 11 < 12)। अतः निर्मित C के मोल = 11 mol।"
+      },
+      "steps": {
+        "en": [
+          "B is the limiting reagent (22/2 = 11 < 12). Hence moles of C formed = 11 mol."
+        ],
+        "hi": [
+          "B सीमांत अभिकर्मक है (22/2 = 11 < 12)। अतः निर्मित C के मोल = 11 mol।"
+        ]
+      }
+    },
+    "chemistry-qualitative-analysis-advanced_Q073": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Q_ip₂ - Q_ip₁ = 1·(4·9 - 2·3) = 30 mM².",
+        "hi": "Q_ip₂ - Q_ip₁ = 30 mM²।"
+      },
+      "steps": {
+        "en": [
+          "Q_ip₂ - Q_ip₁ = 1·(4·9 - 2·3) = 30 mM²."
+        ],
+        "hi": [
+          "Q_ip₂ - Q_ip₁ = 30 mM²।"
+        ]
+      }
+    },
+    "chemistry-qualitative-analysis-advanced_Q074": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Q_ip₂ - Q_ip₁ = 1·(6·12 - 3·4) = 60 mM².",
+        "hi": "Q_ip₂ - Q_ip₁ = 60 mM²।"
+      },
+      "steps": {
+        "en": [
+          "Q_ip₂ - Q_ip₁ = 1·(6·12 - 3·4) = 60 mM²."
+        ],
+        "hi": [
+          "Q_ip₂ - Q_ip₁ = 60 mM²।"
+        ]
+      }
+    },
+    "chemistry-qualitative-analysis-advanced_Q075": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "For 87.5% completion, 3 half-lives elapse: t = 3 × 17 = 51 min.",
+        "hi": "87.5% पूर्ण होने में 3 अर्ध-आयु लगती हैं: t = 3 × 17 = 51 min।"
+      },
+      "steps": {
+        "en": [
+          "For 87.5% completion, 3 half-lives elapse: t = 3 × 17 = 51 min."
+        ],
+        "hi": [
+          "87.5% पूर्ण होने में 3 अर्ध-आयु लगती हैं: t = 3 × 17 = 51 min।"
+        ]
+      }
+    },
+    "chemistry-qualitative-analysis-advanced_Q076": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Cr(+6) oxidizes Br⁻ to Br₂ and I⁻ to I₂; only Cl⁻ forms volatile red CrO₂Cl₂.",
+        "hi": "Cr(+6), Br⁻ व I⁻ को Br₂ व I₂ में ऑक्सीकृत कर देता है; केवल Cl⁻ से CrO₂Cl₂ बनता है।"
+      },
+      "steps": {
+        "en": [
+          "Compare redox potentials of Cl⁻, Br⁻, I⁻ with Cr₂O₇²⁻.",
+          "Br₂/I₂ form instead."
+        ],
+        "hi": [
+          "ऑक्सीकरण विभव तुलना करें।",
+          "Br₂ व I₂ बनते हैं।"
+        ]
+      }
+    },
+    "chemistry-qualitative-analysis-advanced_Q077": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Both As₂S₃ and CdS are yellow, but only As₂S₃ (Group IIA/IIB distinction) dissolves in (NH₄)₂S₂ forming thioarsenate.",
+        "hi": "As₂S₃ और CdS दोनों पीले हैं, पर केवल As₂S₃, (NH₄)₂S₂ में घुलता है।"
+      },
+      "steps": {
+        "en": [
+          "Distinguish Group IIB (As, Sb, Sn) from Group IIA (Cu, Cd, Pb, Bi).",
+          "As₂S₃."
+        ],
+        "hi": [
+          "समूह IIA और IIB में अंतर करें।",
+          "As₂S₃।"
+        ]
+      }
+    },
+    "chemistry-qualitative-analysis-advanced_Q078": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "c_max = 20/2 = 10 μM.",
+        "hi": "c_max = 20/2 = 10 μM।"
+      },
+      "steps": {
+        "en": [
+          "c_max = 20/2 = 10 μM."
+        ],
+        "hi": [
+          "c_max = 20/2 = 10 μM।"
+        ]
+      }
+    },
+    "chemistry-qualitative-analysis-advanced_Q079": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "c_max = 30/3 = 10 μM.",
+        "hi": "c_max = 30/3 = 10 μM।"
+      },
+      "steps": {
+        "en": [
+          "c_max = 30/3 = 10 μM."
+        ],
+        "hi": [
+          "c_max = 30/3 = 10 μM।"
+        ]
+      }
+    },
+    "chemistry-qualitative-analysis-advanced_Q080": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "By Hess's law, ΔH_net = 130 + 25 − 14 = 141 kJ.",
+        "hi": "हेस के नियम से ΔH_net = 130 + 25 − 14 = 141 kJ।"
+      },
+      "steps": {
+        "en": [
+          "By Hess's law, ΔH_net = 130 + 25 − 14 = 141 kJ."
+        ],
+        "hi": [
+          "हेस के नियम से ΔH_net = 130 + 25 − 14 = 141 kJ।"
+        ]
+      }
+    },
+    "chemistry-qualitative-analysis-advanced_Q081": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "From Ksp = c_max·c_ion = 12×2 = 24 μM².",
+        "hi": "Ksp = c_max·c_ion = 24 μM²।"
+      },
+      "steps": {
+        "en": [
+          "From Ksp = c_max·c_ion = 12×2 = 24 μM²."
+        ],
+        "hi": [
+          "Ksp = c_max·c_ion = 24 μM²।"
+        ]
+      }
+    },
+    "chemistry-qualitative-analysis-advanced_Q082": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "From Ksp = c_max·c_ion = 12×3 = 36 μM².",
+        "hi": "Ksp = c_max·c_ion = 36 μM²।"
+      },
+      "steps": {
+        "en": [
+          "From Ksp = c_max·c_ion = 12×3 = 36 μM²."
+        ],
+        "hi": [
+          "Ksp = c_max·c_ion = 36 μM²।"
+        ]
+      }
+    },
+    "chemistry-qualitative-analysis-advanced_Q083": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "M₂ = M₁V₁ / V₂ = (14 × 50) / 140 = 5 M.",
+        "hi": "M₂ = M₁V₁ / V₂ = (14 × 50) / 140 = 5 M।"
+      },
+      "steps": {
+        "en": [
+          "M₂ = M₁V₁ / V₂ = (14 × 50) / 140 = 5 M."
+        ],
+        "hi": [
+          "M₂ = M₁V₁ / V₂ = (14 × 50) / 140 = 5 M।"
+        ]
+      }
+    },
+    "chemistry-qualitative-analysis-advanced_Q084": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Inverting gives c_ion = Ksp/c_max = 30/15 = 2 μM.",
+        "hi": "व्युत्क्रम से c_ion = 2 μM।"
+      },
+      "steps": {
+        "en": [
+          "Inverting gives c_ion = Ksp/c_max = 30/15 = 2 μM."
+        ],
+        "hi": [
+          "व्युत्क्रम से c_ion = 2 μM।"
+        ]
+      }
+    },
+    "chemistry-qualitative-analysis-advanced_Q085": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Inverting gives c_ion = Ksp/c_max = 45/15 = 3 μM.",
+        "hi": "व्युत्क्रम से c_ion = 3 μM।"
+      },
+      "steps": {
+        "en": [
+          "Inverting gives c_ion = Ksp/c_max = 45/15 = 3 μM."
+        ],
+        "hi": [
+          "व्युत्क्रम से c_ion = 3 μM।"
+        ]
+      }
+    },
+    "chemistry-qualitative-analysis-advanced_Q086": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "B is the limiting reagent (30/2 = 15 < 16). Hence moles of C formed = 15 mol.",
+        "hi": "B सीमांत अभिकर्मक है (30/2 = 15 < 16)। अतः निर्मित C के मोल = 15 mol।"
+      },
+      "steps": {
+        "en": [
+          "B is the limiting reagent (30/2 = 15 < 16). Hence moles of C formed = 15 mol."
+        ],
+        "hi": [
+          "B सीमांत अभिकर्मक है (30/2 = 15 < 16)। अतः निर्मित C के मोल = 15 mol।"
+        ]
+      }
+    },
+    "chemistry-qualitative-analysis-advanced_Q087": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Since c_max ∝ 1/c_ion, c_max' = 40/2 = 20 μM.",
+        "hi": "चूँकि c_max ∝ 1/c_ion, c_max' = 40/2 = 20 μM।"
+      },
+      "steps": {
+        "en": [
+          "Since c_max ∝ 1/c_ion, c_max' = 40/2 = 20 μM."
+        ],
+        "hi": [
+          "चूँकि c_max ∝ 1/c_ion, c_max' = 40/2 = 20 μM।"
+        ]
+      }
+    },
+    "chemistry-qualitative-analysis-advanced_Q088": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Since c_max ∝ 1/c_ion, c_max' = 60/3 = 20 μM.",
+        "hi": "चूँकि c_max ∝ 1/c_ion, c_max' = 60/3 = 20 μM।"
+      },
+      "steps": {
+        "en": [
+          "Since c_max ∝ 1/c_ion, c_max' = 60/3 = 20 μM."
+        ],
+        "hi": [
+          "चूँकि c_max ∝ 1/c_ion, c_max' = 60/3 = 20 μM।"
+        ]
+      }
+    },
+    "chemistry-qualitative-analysis-advanced_Q089": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "For 87.5% completion, 3 half-lives elapse: t = 3 × 21 = 63 min.",
+        "hi": "87.5% पूर्ण होने में 3 अर्ध-आयु लगती हैं: t = 3 × 21 = 63 min।"
+      },
+      "steps": {
+        "en": [
+          "For 87.5% completion, 3 half-lives elapse: t = 3 × 21 = 63 min."
+        ],
+        "hi": [
+          "87.5% पूर्ण होने में 3 अर्ध-आयु लगती हैं: t = 3 × 21 = 63 min।"
+        ]
+      }
+    },
+    "chemistry-qualitative-analysis-advanced_Q090": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Direct proportionality c_max ∝ Ksp gives c_max' = 2×10 = 20 μM.",
+        "hi": "समानुपातिता c_max ∝ Ksp से c_max' = 2×10 = 20 μM।"
+      },
+      "steps": {
+        "en": [
+          "Direct proportionality c_max ∝ Ksp gives c_max' = 2×10 = 20 μM."
+        ],
+        "hi": [
+          "समानुपातिता c_max ∝ Ksp से c_max' = 2×10 = 20 μM।"
+        ]
+      }
+    },
+    "chemistry-qualitative-analysis-advanced_Q091": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Direct proportionality c_max ∝ Ksp gives c_max' = 3×15 = 45 μM.",
+        "hi": "समानुपातिता c_max ∝ Ksp से c_max' = 3×15 = 45 μM।"
+      },
+      "steps": {
+        "en": [
+          "Direct proportionality c_max ∝ Ksp gives c_max' = 3×15 = 45 μM."
+        ],
+        "hi": [
+          "समानुपातिता c_max ∝ Ksp से c_max' = 3×15 = 45 μM।"
+        ]
+      }
+    },
+    "chemistry-qualitative-analysis-advanced_Q092": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "By Hess's law, ΔH_net = 170 + 25 − 14 = 181 kJ.",
+        "hi": "हेस के नियम से ΔH_net = 170 + 25 − 14 = 181 kJ।"
+      },
+      "steps": {
+        "en": [
+          "By Hess's law, ΔH_net = 170 + 25 − 14 = 181 kJ."
+        ],
+        "hi": [
+          "हेस के नियम से ΔH_net = 170 + 25 − 14 = 181 kJ।"
+        ]
+      }
+    },
+    "chemistry-qualitative-analysis-advanced_Q093": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Δc_max = 1·(40-20)/2 = 10 μM.",
+        "hi": "Δc_max = 10 μM।"
+      },
+      "steps": {
+        "en": [
+          "Δc_max = 1·(40-20)/2 = 10 μM."
+        ],
+        "hi": [
+          "Δc_max = 10 μM।"
+        ]
+      }
+    },
+    "chemistry-qualitative-analysis-advanced_Q094": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Δc_max = 1·(60-30)/3 = 10 μM.",
+        "hi": "Δc_max = 10 μM।"
+      },
+      "steps": {
+        "en": [
+          "Δc_max = 1·(60-30)/3 = 10 μM."
+        ],
+        "hi": [
+          "Δc_max = 10 μM।"
+        ]
+      }
+    },
+    "chemistry-qualitative-analysis-advanced_Q095": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "M₂ = M₁V₁ / V₂ = (18 × 50) / 180 = 5 M.",
+        "hi": "M₂ = M₁V₁ / V₂ = (18 × 50) / 180 = 5 M।"
+      },
+      "steps": {
+        "en": [
+          "M₂ = M₁V₁ / V₂ = (18 × 50) / 180 = 5 M."
+        ],
+        "hi": [
+          "M₂ = M₁V₁ / V₂ = (18 × 50) / 180 = 5 M।"
+        ]
+      }
+    },
+    "chemistry-qualitative-analysis-advanced_Q096": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Using n_CuS = 1·n_Cu·1 = 1×2×1 = 2 mmol.",
+        "hi": "सूत्र n_CuS = 1·n_Cu·1 से n_CuS = 1×2×1 = 2 mmol।"
+      },
+      "steps": {
+        "en": [
+          "Using n_CuS = 1·n_Cu·1 = 1×2×1 = 2 mmol."
+        ],
+        "hi": [
+          "सूत्र n_CuS = 1·n_Cu·1 से n_CuS = 1×2×1 = 2 mmol।"
+        ]
+      }
+    },
+    "chemistry-qualitative-analysis-advanced_Q097": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Using n_CuS = 1·n_Cu·1 = 1×3×1 = 3 mmol.",
+        "hi": "सूत्र n_CuS = 1·n_Cu·1 से n_CuS = 1×3×1 = 3 mmol।"
+      },
+      "steps": {
+        "en": [
+          "Using n_CuS = 1·n_Cu·1 = 1×3×1 = 3 mmol."
+        ],
+        "hi": [
+          "सूत्र n_CuS = 1·n_Cu·1 से n_CuS = 1×3×1 = 3 mmol।"
+        ]
+      }
+    },
+    "chemistry-qualitative-analysis-advanced_Q098": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "B is the limiting reagent (4/2 = 2 < 3). Hence moles of C formed = 2 mol.",
+        "hi": "B सीमांत अभिकर्मक है (4/2 = 2 < 3)। अतः निर्मित C के मोल = 2 mol।"
+      },
+      "steps": {
+        "en": [
+          "B is the limiting reagent (4/2 = 2 < 3). Hence moles of C formed = 2 mol."
+        ],
+        "hi": [
+          "B सीमांत अभिकर्मक है (4/2 = 2 < 3)। अतः निर्मित C के मोल = 2 mol।"
+        ]
+      }
+    },
+    "chemistry-qualitative-analysis-advanced_Q099": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Rearranging gives n_Cu = n_CuS/(1·1) = 5/(1×1) = 5 mmol.",
+        "hi": "पुनर्व्यवस्थित करने पर n_Cu = n_CuS/(1·1) = 5/(1×1) = 5 mmol।"
+      },
+      "steps": {
+        "en": [
+          "Rearranging gives n_Cu = n_CuS/(1·1) = 5/(1×1) = 5 mmol."
+        ],
+        "hi": [
+          "पुनर्व्यवस्थित करने पर n_Cu = n_CuS/(1·1) = 5/(1×1) = 5 mmol।"
+        ]
+      }
+    },
+    "chemistry-qualitative-analysis-advanced_Q100": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Rearranging gives n_Cu = n_CuS/(1·1) = 6/(1×1) = 6 mmol.",
+        "hi": "पुनर्व्यवस्थित करने पर n_Cu = n_CuS/(1·1) = 6/(1×1) = 6 mmol।"
+      },
+      "steps": {
+        "en": [
+          "Rearranging gives n_Cu = n_CuS/(1·1) = 6/(1×1) = 6 mmol."
+        ],
+        "hi": [
+          "पुनर्व्यवस्थित करने पर n_Cu = n_CuS/(1·1) = 6/(1×1) = 6 mmol।"
+        ]
+      }
+    },
+    "chemistry-qualitative-analysis-advanced_Q101": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "For 87.5% completion, 3 half-lives elapse: t = 3 × 9 = 27 min.",
+        "hi": "87.5% पूर्ण होने में 3 अर्ध-आयु लगती हैं: t = 3 × 9 = 27 min।"
+      },
+      "steps": {
+        "en": [
+          "For 87.5% completion, 3 half-lives elapse: t = 3 × 9 = 27 min."
+        ],
+        "hi": [
+          "87.5% पूर्ण होने में 3 अर्ध-आयु लगती हैं: t = 3 × 9 = 27 min।"
+        ]
+      }
+    },
+    "chemistry-qualitative-analysis-advanced_Q102": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Solving 1 = n_CuS/(1·n_Cu) = 8/(1×8) = 1 .",
+        "hi": "हल करने पर 1 = n_CuS/(1·n_Cu) = 8/(1×8) = 1 ।"
+      },
+      "steps": {
+        "en": [
+          "Solving 1 = n_CuS/(1·n_Cu) = 8/(1×8) = 1 ."
+        ],
+        "hi": [
+          "हल करने पर 1 = n_CuS/(1·n_Cu) = 8/(1×8) = 1 ।"
+        ]
+      }
+    },
+    "chemistry-qualitative-analysis-advanced_Q103": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Solving 1 = n_CuS/(1·n_Cu) = 9/(1×9) = 1 .",
+        "hi": "हल करने पर 1 = n_CuS/(1·n_Cu) = 9/(1×9) = 1 ।"
+      },
+      "steps": {
+        "en": [
+          "Solving 1 = n_CuS/(1·n_Cu) = 9/(1×9) = 1 ."
+        ],
+        "hi": [
+          "हल करने पर 1 = n_CuS/(1·n_Cu) = 9/(1×9) = 1 ।"
+        ]
+      }
+    },
+    "chemistry-qualitative-analysis-advanced_Q104": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "By Hess's law, ΔH_net = 40 + 30 − 14 = 56 kJ.",
+        "hi": "हेस के नियम से ΔH_net = 40 + 30 − 14 = 56 kJ।"
+      },
+      "steps": {
+        "en": [
+          "By Hess's law, ΔH_net = 40 + 30 − 14 = 56 kJ."
+        ],
+        "hi": [
+          "हेस के नियम से ΔH_net = 40 + 30 − 14 = 56 kJ।"
+        ]
+      }
+    },
+    "chemistry-qualitative-analysis-advanced_Q105": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Δn_CuS = 1·(13 - 11)·1 = 2 mmol.",
+        "hi": "Δn_CuS = 1·(13 - 11)·1 = 2 mmol।"
+      },
+      "steps": {
+        "en": [
+          "Δn_CuS = 1·(13 - 11)·1 = 2 mmol."
+        ],
+        "hi": [
+          "Δn_CuS = 1·(13 - 11)·1 = 2 mmol।"
+        ]
+      }
+    },
+    "chemistry-qualitative-analysis-advanced_Q106": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Δn_CuS = 1·(14 - 12)·1 = 2 mmol.",
+        "hi": "Δn_CuS = 1·(14 - 12)·1 = 2 mmol।"
+      },
+      "steps": {
+        "en": [
+          "Δn_CuS = 1·(14 - 12)·1 = 2 mmol."
+        ],
+        "hi": [
+          "Δn_CuS = 1·(14 - 12)·1 = 2 mmol।"
+        ]
+      }
+    },
+    "chemistry-qualitative-analysis-advanced_Q107": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "M₂ = M₁V₁ / V₂ = (5 × 60) / 50 = 6 M.",
+        "hi": "M₂ = M₁V₁ / V₂ = (5 × 60) / 50 = 6 M।"
+      },
+      "steps": {
+        "en": [
+          "M₂ = M₁V₁ / V₂ = (5 × 60) / 50 = 6 M."
+        ],
+        "hi": [
+          "M₂ = M₁V₁ / V₂ = (5 × 60) / 50 = 6 M।"
+        ]
+      }
+    },
+    "chemistry-qualitative-analysis-advanced_Q108": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Sum n_CuS_total = 1·(14 + 15)·1 = 29 mmol.",
+        "hi": "कुल n_CuS_total = 1·(14 + 15)·1 = 29 mmol।"
+      },
+      "steps": {
+        "en": [
+          "Sum n_CuS_total = 1·(14 + 15)·1 = 29 mmol."
+        ],
+        "hi": [
+          "कुल n_CuS_total = 1·(14 + 15)·1 = 29 mmol।"
+        ]
+      }
+    },
+    "chemistry-qualitative-analysis-advanced_Q109": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Sum n_CuS_total = 1·(15 + 16)·1 = 31 mmol.",
+        "hi": "कुल n_CuS_total = 1·(15 + 16)·1 = 31 mmol।"
+      },
+      "steps": {
+        "en": [
+          "Sum n_CuS_total = 1·(15 + 16)·1 = 31 mmol."
+        ],
+        "hi": [
+          "कुल n_CuS_total = 1·(15 + 16)·1 = 31 mmol।"
+        ]
+      }
+    },
+    "chemistry-qualitative-analysis-advanced_Q110": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "B is the limiting reagent (12/2 = 6 < 7). Hence moles of C formed = 6 mol.",
+        "hi": "B सीमांत अभिकर्मक है (12/2 = 6 < 7)। अतः निर्मित C के मोल = 6 mol।"
+      },
+      "steps": {
+        "en": [
+          "B is the limiting reagent (12/2 = 6 < 7). Hence moles of C formed = 6 mol."
+        ],
+        "hi": [
+          "B सीमांत अभिकर्मक है (12/2 = 6 < 7)। अतः निर्मित C के मोल = 6 mol।"
+        ]
+      }
+    },
+    "chemistry-qualitative-analysis-advanced_Q111": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Ratio n_CuS'/n_CuS = 2 × 3 = 6.",
+        "hi": "अनुपात n_CuS'/n_CuS = 2 × 3 = 6।"
+      },
+      "steps": {
+        "en": [
+          "Ratio n_CuS'/n_CuS = 2 × 3 = 6."
+        ],
+        "hi": [
+          "अनुपात n_CuS'/n_CuS = 2 × 3 = 6।"
+        ]
+      }
+    },
+    "chemistry-qualitative-analysis-advanced_Q112": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Ratio n_CuS'/n_CuS = 3 × 4 = 12.",
+        "hi": "अनुपात n_CuS'/n_CuS = 3 × 4 = 12।"
+      },
+      "steps": {
+        "en": [
+          "Ratio n_CuS'/n_CuS = 3 × 4 = 12."
+        ],
+        "hi": [
+          "अनुपात n_CuS'/n_CuS = 3 × 4 = 12।"
+        ]
+      }
+    },
+    "chemistry-qualitative-analysis-advanced_Q113": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "For 87.5% completion, 3 half-lives elapse: t = 3 × 13 = 39 min.",
+        "hi": "87.5% पूर्ण होने में 3 अर्ध-आयु लगती हैं: t = 3 × 13 = 39 min।"
+      },
+      "steps": {
+        "en": [
+          "For 87.5% completion, 3 half-lives elapse: t = 3 × 13 = 39 min."
+        ],
+        "hi": [
+          "87.5% पूर्ण होने में 3 अर्ध-आयु लगती हैं: t = 3 × 13 = 39 min।"
+        ]
+      }
+    },
+    "chemistry-qualitative-analysis-advanced_Q114": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Linear dependence n_CuS ∝ n_Cu gives Δn_CuS/n_CuS = 15%.",
+        "hi": "रेखीय निर्भरता n_CuS ∝ n_Cu से Δn_CuS/n_CuS = 15%।"
+      },
+      "steps": {
+        "en": [
+          "Linear dependence n_CuS ∝ n_Cu gives Δn_CuS/n_CuS = 15%."
+        ],
+        "hi": [
+          "रेखीय निर्भरता n_CuS ∝ n_Cu से Δn_CuS/n_CuS = 15%।"
+        ]
+      }
+    },
+    "chemistry-qualitative-analysis-advanced_Q115": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Linear dependence n_CuS ∝ n_Cu gives Δn_CuS/n_CuS = 25%.",
+        "hi": "रेखीय निर्भरता n_CuS ∝ n_Cu से Δn_CuS/n_CuS = 25%।"
+      },
+      "steps": {
+        "en": [
+          "Linear dependence n_CuS ∝ n_Cu gives Δn_CuS/n_CuS = 25%."
+        ],
+        "hi": [
+          "रेखीय निर्भरता n_CuS ∝ n_Cu से Δn_CuS/n_CuS = 25%।"
+        ]
+      }
+    },
+    "chemistry-qualitative-analysis-advanced_Q116": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "By Hess's law, ΔH_net = 80 + 30 − 14 = 96 kJ.",
+        "hi": "हेस के नियम से ΔH_net = 80 + 30 − 14 = 96 kJ।"
+      },
+      "steps": {
+        "en": [
+          "By Hess's law, ΔH_net = 80 + 30 − 14 = 96 kJ."
+        ],
+        "hi": [
+          "हेस के नियम से ΔH_net = 80 + 30 − 14 = 96 kJ।"
+        ]
+      }
+    },
+    "chemistry-qualitative-analysis-advanced_Q117": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "n_CuS₂ - n_CuS₁ = 1·(4·3 - 2·1) = 10 mmol.",
+        "hi": "n_CuS₂ - n_CuS₁ = 10 mmol।"
+      },
+      "steps": {
+        "en": [
+          "n_CuS₂ - n_CuS₁ = 1·(4·3 - 2·1) = 10 mmol."
+        ],
+        "hi": [
+          "n_CuS₂ - n_CuS₁ = 10 mmol।"
+        ]
+      }
+    },
+    "chemistry-qualitative-analysis-advanced_Q118": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "n_CuS₂ - n_CuS₁ = 1·(6·3 - 3·1) = 15 mmol.",
+        "hi": "n_CuS₂ - n_CuS₁ = 15 mmol।"
+      },
+      "steps": {
+        "en": [
+          "n_CuS₂ - n_CuS₁ = 1·(6·3 - 3·1) = 15 mmol."
+        ],
+        "hi": [
+          "n_CuS₂ - n_CuS₁ = 15 mmol।"
+        ]
+      }
+    },
+    "chemistry-qualitative-analysis-advanced_Q119": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "M₂ = M₁V₁ / V₂ = (9 × 60) / 90 = 6 M.",
+        "hi": "M₂ = M₁V₁ / V₂ = (9 × 60) / 90 = 6 M।"
+      },
+      "steps": {
+        "en": [
+          "M₂ = M₁V₁ / V₂ = (9 × 60) / 90 = 6 M."
+        ],
+        "hi": [
+          "M₂ = M₁V₁ / V₂ = (9 × 60) / 90 = 6 M।"
+        ]
+      }
+    },
+    "chemistry-qualitative-analysis-advanced_Q120": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Using n_CrO2Cl2 = 2·n_Cl·2 = 2×1×1 = 2 mmol.",
+        "hi": "सूत्र n_CrO2Cl2 = 2·n_Cl·2 से n_CrO2Cl2 = 2×1×1 = 2 mmol।"
+      },
+      "steps": {
+        "en": [
+          "Using n_CrO2Cl2 = 2·n_Cl·2 = 2×1×1 = 2 mmol."
+        ],
+        "hi": [
+          "सूत्र n_CrO2Cl2 = 2·n_Cl·2 से n_CrO2Cl2 = 2×1×1 = 2 mmol।"
+        ]
+      }
+    },
+    "chemistry-qualitative-analysis-advanced_Q121": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Using n_CrO2Cl2 = 2·n_Cl·2 = 2×2×1 = 4 mmol.",
+        "hi": "सूत्र n_CrO2Cl2 = 2·n_Cl·2 से n_CrO2Cl2 = 2×2×1 = 4 mmol।"
+      },
+      "steps": {
+        "en": [
+          "Using n_CrO2Cl2 = 2·n_Cl·2 = 2×2×1 = 4 mmol."
+        ],
+        "hi": [
+          "सूत्र n_CrO2Cl2 = 2·n_Cl·2 से n_CrO2Cl2 = 2×2×1 = 4 mmol।"
+        ]
+      }
+    },
+    "chemistry-qualitative-analysis-advanced_Q122": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "B is the limiting reagent (20/2 = 10 < 11). Hence moles of C formed = 10 mol.",
+        "hi": "B सीमांत अभिकर्मक है (20/2 = 10 < 11)। अतः निर्मित C के मोल = 10 mol।"
+      },
+      "steps": {
+        "en": [
+          "B is the limiting reagent (20/2 = 10 < 11). Hence moles of C formed = 10 mol."
+        ],
+        "hi": [
+          "B सीमांत अभिकर्मक है (20/2 = 10 < 11)। अतः निर्मित C के मोल = 10 mol।"
+        ]
+      }
+    },
+    "chemistry-qualitative-analysis-advanced_Q123": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Rearranging gives n_Cl = n_CrO2Cl2/(2·2) = 8/(2×1) = 4 mmol.",
+        "hi": "पुनर्व्यवस्थित करने पर n_Cl = n_CrO2Cl2/(2·2) = 8/(2×1) = 4 mmol।"
+      },
+      "steps": {
+        "en": [
+          "Rearranging gives n_Cl = n_CrO2Cl2/(2·2) = 8/(2×1) = 4 mmol."
+        ],
+        "hi": [
+          "पुनर्व्यवस्थित करने पर n_Cl = n_CrO2Cl2/(2·2) = 8/(2×1) = 4 mmol।"
+        ]
+      }
+    },
+    "chemistry-qualitative-analysis-advanced_Q124": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Rearranging gives n_Cl = n_CrO2Cl2/(2·2) = 10/(2×1) = 5 mmol.",
+        "hi": "पुनर्व्यवस्थित करने पर n_Cl = n_CrO2Cl2/(2·2) = 10/(2×1) = 5 mmol।"
+      },
+      "steps": {
+        "en": [
+          "Rearranging gives n_Cl = n_CrO2Cl2/(2·2) = 10/(2×1) = 5 mmol."
+        ],
+        "hi": [
+          "पुनर्व्यवस्थित करने पर n_Cl = n_CrO2Cl2/(2·2) = 10/(2×1) = 5 mmol।"
+        ]
+      }
+    },
+    "chemistry-qualitative-analysis-advanced_Q125": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "For 87.5% completion, 3 half-lives elapse: t = 3 × 17 = 51 min.",
+        "hi": "87.5% पूर्ण होने में 3 अर्ध-आयु लगती हैं: t = 3 × 17 = 51 min।"
+      },
+      "steps": {
+        "en": [
+          "For 87.5% completion, 3 half-lives elapse: t = 3 × 17 = 51 min."
+        ],
+        "hi": [
+          "87.5% पूर्ण होने में 3 अर्ध-आयु लगती हैं: t = 3 × 17 = 51 min।"
+        ]
+      }
+    },
+    "chemistry-qualitative-analysis-advanced_Q126": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Solving 2 = n_CrO2Cl2/(2·n_Cl) = 14/(2×7) = 1 .",
+        "hi": "हल करने पर 2 = n_CrO2Cl2/(2·n_Cl) = 14/(2×7) = 1 ।"
+      },
+      "steps": {
+        "en": [
+          "Solving 2 = n_CrO2Cl2/(2·n_Cl) = 14/(2×7) = 1 ."
+        ],
+        "hi": [
+          "हल करने पर 2 = n_CrO2Cl2/(2·n_Cl) = 14/(2×7) = 1 ।"
+        ]
+      }
+    },
+    "chemistry-qualitative-analysis-advanced_Q127": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Solving 2 = n_CrO2Cl2/(2·n_Cl) = 16/(2×8) = 1 .",
+        "hi": "हल करने पर 2 = n_CrO2Cl2/(2·n_Cl) = 16/(2×8) = 1 ।"
+      },
+      "steps": {
+        "en": [
+          "Solving 2 = n_CrO2Cl2/(2·n_Cl) = 16/(2×8) = 1 ."
+        ],
+        "hi": [
+          "हल करने पर 2 = n_CrO2Cl2/(2·n_Cl) = 16/(2×8) = 1 ।"
+        ]
+      }
+    },
+    "chemistry-qualitative-analysis-advanced_Q128": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "By Hess's law, ΔH_net = 120 + 30 − 14 = 136 kJ.",
+        "hi": "हेस के नियम से ΔH_net = 120 + 30 − 14 = 136 kJ।"
+      },
+      "steps": {
+        "en": [
+          "By Hess's law, ΔH_net = 120 + 30 − 14 = 136 kJ."
+        ],
+        "hi": [
+          "हेस के नियम से ΔH_net = 120 + 30 − 14 = 136 kJ।"
+        ]
+      }
+    },
+    "chemistry-qualitative-analysis-advanced_Q129": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Δn_CrO2Cl2 = 2·(12 - 10)·1 = 4 mmol.",
+        "hi": "Δn_CrO2Cl2 = 2·(12 - 10)·1 = 4 mmol।"
+      },
+      "steps": {
+        "en": [
+          "Δn_CrO2Cl2 = 2·(12 - 10)·1 = 4 mmol."
+        ],
+        "hi": [
+          "Δn_CrO2Cl2 = 2·(12 - 10)·1 = 4 mmol।"
+        ]
+      }
+    },
+    "chemistry-qualitative-analysis-advanced_Q130": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Δn_CrO2Cl2 = 2·(13 - 11)·1 = 4 mmol.",
+        "hi": "Δn_CrO2Cl2 = 2·(13 - 11)·1 = 4 mmol।"
+      },
+      "steps": {
+        "en": [
+          "Δn_CrO2Cl2 = 2·(13 - 11)·1 = 4 mmol."
+        ],
+        "hi": [
+          "Δn_CrO2Cl2 = 2·(13 - 11)·1 = 4 mmol।"
+        ]
+      }
+    },
+    "chemistry-qualitative-analysis-advanced_Q131": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "M₂ = M₁V₁ / V₂ = (13 × 60) / 130 = 6 M.",
+        "hi": "M₂ = M₁V₁ / V₂ = (13 × 60) / 130 = 6 M।"
+      },
+      "steps": {
+        "en": [
+          "M₂ = M₁V₁ / V₂ = (13 × 60) / 130 = 6 M."
+        ],
+        "hi": [
+          "M₂ = M₁V₁ / V₂ = (13 × 60) / 130 = 6 M।"
+        ]
+      }
+    },
+    "chemistry-qualitative-analysis-advanced_Q132": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Sum n_CrO2Cl2_total = 2·(13 + 14)·1 = 54 mmol.",
+        "hi": "कुल n_CrO2Cl2_total = 2·(13 + 14)·1 = 54 mmol।"
+      },
+      "steps": {
+        "en": [
+          "Sum n_CrO2Cl2_total = 2·(13 + 14)·1 = 54 mmol."
+        ],
+        "hi": [
+          "कुल n_CrO2Cl2_total = 2·(13 + 14)·1 = 54 mmol।"
+        ]
+      }
+    },
+    "chemistry-qualitative-analysis-advanced_Q133": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Sum n_CrO2Cl2_total = 2·(14 + 15)·1 = 58 mmol.",
+        "hi": "कुल n_CrO2Cl2_total = 2·(14 + 15)·1 = 58 mmol।"
+      },
+      "steps": {
+        "en": [
+          "Sum n_CrO2Cl2_total = 2·(14 + 15)·1 = 58 mmol."
+        ],
+        "hi": [
+          "कुल n_CrO2Cl2_total = 2·(14 + 15)·1 = 58 mmol।"
+        ]
+      }
+    },
+    "chemistry-qualitative-analysis-advanced_Q134": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "B is the limiting reagent (28/2 = 14 < 15). Hence moles of C formed = 14 mol.",
+        "hi": "B सीमांत अभिकर्मक है (28/2 = 14 < 15)। अतः निर्मित C के मोल = 14 mol।"
+      },
+      "steps": {
+        "en": [
+          "B is the limiting reagent (28/2 = 14 < 15). Hence moles of C formed = 14 mol."
+        ],
+        "hi": [
+          "B सीमांत अभिकर्मक है (28/2 = 14 < 15)। अतः निर्मित C के मोल = 14 mol।"
+        ]
+      }
+    },
+    "chemistry-qualitative-analysis-advanced_Q135": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Ratio n_CrO2Cl2'/n_CrO2Cl2 = 2 × 3 = 6.",
+        "hi": "अनुपात n_CrO2Cl2'/n_CrO2Cl2 = 2 × 3 = 6।"
+      },
+      "steps": {
+        "en": [
+          "Ratio n_CrO2Cl2'/n_CrO2Cl2 = 2 × 3 = 6."
+        ],
+        "hi": [
+          "अनुपात n_CrO2Cl2'/n_CrO2Cl2 = 2 × 3 = 6।"
+        ]
+      }
+    },
+    "chemistry-qualitative-analysis-advanced_Q136": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Ratio n_CrO2Cl2'/n_CrO2Cl2 = 3 × 4 = 12.",
+        "hi": "अनुपात n_CrO2Cl2'/n_CrO2Cl2 = 3 × 4 = 12।"
+      },
+      "steps": {
+        "en": [
+          "Ratio n_CrO2Cl2'/n_CrO2Cl2 = 3 × 4 = 12."
+        ],
+        "hi": [
+          "अनुपात n_CrO2Cl2'/n_CrO2Cl2 = 3 × 4 = 12।"
+        ]
+      }
+    },
+    "chemistry-qualitative-analysis-advanced_Q137": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "For 87.5% completion, 3 half-lives elapse: t = 3 × 21 = 63 min.",
+        "hi": "87.5% पूर्ण होने में 3 अर्ध-आयु लगती हैं: t = 3 × 21 = 63 min।"
+      },
+      "steps": {
+        "en": [
+          "For 87.5% completion, 3 half-lives elapse: t = 3 × 21 = 63 min."
+        ],
+        "hi": [
+          "87.5% पूर्ण होने में 3 अर्ध-आयु लगती हैं: t = 3 × 21 = 63 min।"
+        ]
+      }
+    },
+    "chemistry-qualitative-analysis-advanced_Q138": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Linear dependence n_CrO2Cl2 ∝ n_Cl gives Δn_CrO2Cl2/n_CrO2Cl2 = 15%.",
+        "hi": "रेखीय निर्भरता n_CrO2Cl2 ∝ n_Cl से Δn_CrO2Cl2/n_CrO2Cl2 = 15%।"
+      },
+      "steps": {
+        "en": [
+          "Linear dependence n_CrO2Cl2 ∝ n_Cl gives Δn_CrO2Cl2/n_CrO2Cl2 = 15%."
+        ],
+        "hi": [
+          "रेखीय निर्भरता n_CrO2Cl2 ∝ n_Cl से Δn_CrO2Cl2/n_CrO2Cl2 = 15%।"
+        ]
+      }
+    },
+    "chemistry-qualitative-analysis-advanced_Q139": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Linear dependence n_CrO2Cl2 ∝ n_Cl gives Δn_CrO2Cl2/n_CrO2Cl2 = 25%.",
+        "hi": "रेखीय निर्भरता n_CrO2Cl2 ∝ n_Cl से Δn_CrO2Cl2/n_CrO2Cl2 = 25%।"
+      },
+      "steps": {
+        "en": [
+          "Linear dependence n_CrO2Cl2 ∝ n_Cl gives Δn_CrO2Cl2/n_CrO2Cl2 = 25%."
+        ],
+        "hi": [
+          "रेखीय निर्भरता n_CrO2Cl2 ∝ n_Cl से Δn_CrO2Cl2/n_CrO2Cl2 = 25%।"
+        ]
+      }
+    },
+    "chemistry-qualitative-analysis-advanced_Q140": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "By Hess's law, ΔH_net = 160 + 30 − 14 = 176 kJ.",
+        "hi": "हेस के नियम से ΔH_net = 160 + 30 − 14 = 176 kJ।"
+      },
+      "steps": {
+        "en": [
+          "By Hess's law, ΔH_net = 160 + 30 − 14 = 176 kJ."
+        ],
+        "hi": [
+          "हेस के नियम से ΔH_net = 160 + 30 − 14 = 176 kJ।"
+        ]
+      }
+    },
+    "chemistry-qualitative-analysis-advanced_Q141": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "n_CrO2Cl2₂ - n_CrO2Cl2₁ = 2·(2·3 - 1·1) = 10 mmol.",
+        "hi": "n_CrO2Cl2₂ - n_CrO2Cl2₁ = 10 mmol।"
+      },
+      "steps": {
+        "en": [
+          "n_CrO2Cl2₂ - n_CrO2Cl2₁ = 2·(2·3 - 1·1) = 10 mmol."
+        ],
+        "hi": [
+          "n_CrO2Cl2₂ - n_CrO2Cl2₁ = 10 mmol।"
+        ]
+      }
+    },
+    "chemistry-qualitative-analysis-advanced_Q142": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "n_CrO2Cl2₂ - n_CrO2Cl2₁ = 2·(4·3 - 2·1) = 20 mmol.",
+        "hi": "n_CrO2Cl2₂ - n_CrO2Cl2₁ = 20 mmol।"
+      },
+      "steps": {
+        "en": [
+          "n_CrO2Cl2₂ - n_CrO2Cl2₁ = 2·(4·3 - 2·1) = 20 mmol."
+        ],
+        "hi": [
+          "n_CrO2Cl2₂ - n_CrO2Cl2₁ = 20 mmol।"
+        ]
+      }
+    },
+    "chemistry-qualitative-analysis-advanced_Q143": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "M₂ = M₁V₁ / V₂ = (17 × 60) / 170 = 6 M.",
+        "hi": "M₂ = M₁V₁ / V₂ = (17 × 60) / 170 = 6 M।"
+      },
+      "steps": {
+        "en": [
+          "M₂ = M₁V₁ / V₂ = (17 × 60) / 170 = 6 M."
+        ],
+        "hi": [
+          "M₂ = M₁V₁ / V₂ = (17 × 60) / 170 = 6 M।"
+        ]
+      }
+    },
+    "chemistry-qualitative-analysis-advanced_Q144": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Using m_CO2 = 44·n_CO3·44 = 44×1×1 = 44 mg.",
+        "hi": "सूत्र m_CO2 = 44·n_CO3·44 से m_CO2 = 44×1×1 = 44 mg।"
+      },
+      "steps": {
+        "en": [
+          "Using m_CO2 = 44·n_CO3·44 = 44×1×1 = 44 mg."
+        ],
+        "hi": [
+          "सूत्र m_CO2 = 44·n_CO3·44 से m_CO2 = 44×1×1 = 44 mg।"
+        ]
+      }
+    },
+    "chemistry-qualitative-analysis-advanced_Q145": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Using m_CO2 = 44·n_CO3·44 = 44×2×1 = 88 mg.",
+        "hi": "सूत्र m_CO2 = 44·n_CO3·44 से m_CO2 = 44×2×1 = 88 mg।"
+      },
+      "steps": {
+        "en": [
+          "Using m_CO2 = 44·n_CO3·44 = 44×2×1 = 88 mg."
+        ],
+        "hi": [
+          "सूत्र m_CO2 = 44·n_CO3·44 से m_CO2 = 44×2×1 = 88 mg।"
+        ]
+      }
+    },
+    "chemistry-qualitative-analysis-advanced_Q146": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "B is the limiting reagent (36/2 = 18 < 19). Hence moles of C formed = 18 mol.",
+        "hi": "B सीमांत अभिकर्मक है (36/2 = 18 < 19)। अतः निर्मित C के मोल = 18 mol।"
+      },
+      "steps": {
+        "en": [
+          "B is the limiting reagent (36/2 = 18 < 19). Hence moles of C formed = 18 mol."
+        ],
+        "hi": [
+          "B सीमांत अभिकर्मक है (36/2 = 18 < 19)। अतः निर्मित C के मोल = 18 mol।"
+        ]
+      }
+    },
+    "chemistry-qualitative-analysis-advanced_Q147": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Rearranging gives n_CO3 = m_CO2/(44·44) = 176/(44×1) = 4 mmol.",
+        "hi": "पुनर्व्यवस्थित करने पर n_CO3 = m_CO2/(44·44) = 176/(44×1) = 4 mmol।"
+      },
+      "steps": {
+        "en": [
+          "Rearranging gives n_CO3 = m_CO2/(44·44) = 176/(44×1) = 4 mmol."
+        ],
+        "hi": [
+          "पुनर्व्यवस्थित करने पर n_CO3 = m_CO2/(44·44) = 176/(44×1) = 4 mmol।"
+        ]
+      }
+    },
+    "chemistry-qualitative-analysis-advanced_Q148": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Rearranging gives n_CO3 = m_CO2/(44·44) = 220/(44×1) = 5 mmol.",
+        "hi": "पुनर्व्यवस्थित करने पर n_CO3 = m_CO2/(44·44) = 220/(44×1) = 5 mmol।"
+      },
+      "steps": {
+        "en": [
+          "Rearranging gives n_CO3 = m_CO2/(44·44) = 220/(44×1) = 5 mmol."
+        ],
+        "hi": [
+          "पुनर्व्यवस्थित करने पर n_CO3 = m_CO2/(44·44) = 220/(44×1) = 5 mmol।"
+        ]
+      }
+    },
+    "chemistry-qualitative-analysis-advanced_Q149": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "For 87.5% completion, 3 half-lives elapse: t = 3 × 9 = 27 min.",
+        "hi": "87.5% पूर्ण होने में 3 अर्ध-आयु लगती हैं: t = 3 × 9 = 27 min।"
+      },
+      "steps": {
+        "en": [
+          "For 87.5% completion, 3 half-lives elapse: t = 3 × 9 = 27 min."
+        ],
+        "hi": [
+          "87.5% पूर्ण होने में 3 अर्ध-आयु लगती हैं: t = 3 × 9 = 27 min।"
+        ]
+      }
+    },
+    "chemistry-qualitative-analysis-advanced_Q150": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Solving 44 = m_CO2/(44·n_CO3) = 308/(44×7) = 1 mg/mmol.",
+        "hi": "हल करने पर 44 = m_CO2/(44·n_CO3) = 308/(44×7) = 1 mg/mmol।"
+      },
+      "steps": {
+        "en": [
+          "Solving 44 = m_CO2/(44·n_CO3) = 308/(44×7) = 1 mg/mmol."
+        ],
+        "hi": [
+          "हल करने पर 44 = m_CO2/(44·n_CO3) = 308/(44×7) = 1 mg/mmol।"
+        ]
+      }
+    },
+    "chemistry-qualitative-analysis-advanced_Q151": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "2K₂[HgI₄] + NH₃ + 3KOH → H₂N–Hg–O–Hg–I↓ (brown) + 7KI + 2H₂O.",
+        "hi": "अमोनिया नेसलर अभिकर्मक के साथ मिलॉन क्षार का आयोडाइड H₂N–Hg–O–Hg–I (भूरा) देता है।"
+      },
+      "steps": {
+        "en": [
+          "Recall Nessler's test product formula.",
+          "H₂N–Hg–O–Hg–I."
+        ],
+        "hi": [
+          "नेसलर परीक्षण उत्पाद याद करें।",
+          "H₂N–Hg–O–Hg–I।"
+        ]
+      }
+    },
+    "chemistry-qualitative-analysis-advanced_Q152": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Cu²⁺ oxidizes CN⁻ to (CN)₂ and forms very stable d¹⁰ tetrahedral [Cu(CN)₄]³⁻, whose free [Cu⁺] is too low for Cu₂S precipitation.",
+        "hi": "Cu²⁺ अपचयित होकर अत्यंत स्थायी [Cu(CN)₄]³⁻ बनाता है।"
+      },
+      "steps": {
+        "en": [
+          "Account for Cu²⁺ → Cu⁺ reduction by CN⁻.",
+          "K₃[Cu(CN)₄]."
+        ],
+        "hi": [
+          "CN⁻ द्वारा Cu²⁺ का अपचयन देखें।",
+          "K₃[Cu(CN)₄]।"
+        ]
+      }
+    },
+    "chemistry-qualitative-analysis-advanced_Q153": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Solving 44 = m_CO2/(44·n_CO3) = 352/(44×8) = 1 mg/mmol.",
+        "hi": "हल करने पर 44 = m_CO2/(44·n_CO3) = 352/(44×8) = 1 mg/mmol।"
+      },
+      "steps": {
+        "en": [
+          "Solving 44 = m_CO2/(44·n_CO3) = 352/(44×8) = 1 mg/mmol."
+        ],
+        "hi": [
+          "हल करने पर 44 = m_CO2/(44·n_CO3) = 352/(44×8) = 1 mg/mmol।"
+        ]
+      }
+    },
+    "chemistry-qualitative-analysis-advanced_Q154": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "By Hess's law, ΔH_net = 30 + 35 − 14 = 51 kJ.",
+        "hi": "हेस के नियम से ΔH_net = 30 + 35 − 14 = 51 kJ।"
+      },
+      "steps": {
+        "en": [
+          "By Hess's law, ΔH_net = 30 + 35 − 14 = 51 kJ."
+        ],
+        "hi": [
+          "हेस के नियम से ΔH_net = 30 + 35 − 14 = 51 kJ।"
+        ]
+      }
+    },
+    "chemistry-qualitative-analysis-advanced_Q155": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Δm_CO2 = 44·(12 - 10)·1 = 88 mg.",
+        "hi": "Δm_CO2 = 44·(12 - 10)·1 = 88 mg।"
+      },
+      "steps": {
+        "en": [
+          "Δm_CO2 = 44·(12 - 10)·1 = 88 mg."
+        ],
+        "hi": [
+          "Δm_CO2 = 44·(12 - 10)·1 = 88 mg।"
+        ]
+      }
+    },
+    "chemistry-qualitative-analysis-advanced_Q156": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Δm_CO2 = 44·(13 - 11)·1 = 88 mg.",
+        "hi": "Δm_CO2 = 44·(13 - 11)·1 = 88 mg।"
+      },
+      "steps": {
+        "en": [
+          "Δm_CO2 = 44·(13 - 11)·1 = 88 mg."
+        ],
+        "hi": [
+          "Δm_CO2 = 44·(13 - 11)·1 = 88 mg।"
+        ]
+      }
+    },
+    "chemistry-qualitative-analysis-advanced_Q157": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "M₂ = M₁V₁ / V₂ = (4 × 70) / 40 = 7 M.",
+        "hi": "M₂ = M₁V₁ / V₂ = (4 × 70) / 40 = 7 M।"
+      },
+      "steps": {
+        "en": [
+          "M₂ = M₁V₁ / V₂ = (4 × 70) / 40 = 7 M."
+        ],
+        "hi": [
+          "M₂ = M₁V₁ / V₂ = (4 × 70) / 40 = 7 M।"
+        ]
+      }
+    },
+    "chemistry-qualitative-analysis-advanced_Q158": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Sum m_CO2_total = 44·(13 + 14)·1 = 1188 mg.",
+        "hi": "कुल m_CO2_total = 44·(13 + 14)·1 = 1188 mg।"
+      },
+      "steps": {
+        "en": [
+          "Sum m_CO2_total = 44·(13 + 14)·1 = 1188 mg."
+        ],
+        "hi": [
+          "कुल m_CO2_total = 44·(13 + 14)·1 = 1188 mg।"
+        ]
+      }
+    },
+    "chemistry-qualitative-analysis-advanced_Q159": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Sum m_CO2_total = 44·(14 + 15)·1 = 1276 mg.",
+        "hi": "कुल m_CO2_total = 44·(14 + 15)·1 = 1276 mg।"
+      },
+      "steps": {
+        "en": [
+          "Sum m_CO2_total = 44·(14 + 15)·1 = 1276 mg."
+        ],
+        "hi": [
+          "कुल m_CO2_total = 44·(14 + 15)·1 = 1276 mg।"
+        ]
+      }
+    },
+    "chemistry-qualitative-analysis-advanced_Q160": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "B is the limiting reagent (10/2 = 5 < 6). Hence moles of C formed = 5 mol.",
+        "hi": "B सीमांत अभिकर्मक है (10/2 = 5 < 6)। अतः निर्मित C के मोल = 5 mol।"
+      },
+      "steps": {
+        "en": [
+          "B is the limiting reagent (10/2 = 5 < 6). Hence moles of C formed = 5 mol."
+        ],
+        "hi": [
+          "B सीमांत अभिकर्मक है (10/2 = 5 < 6)। अतः निर्मित C के मोल = 5 mol।"
+        ]
+      }
+    },
+    "chemistry-qualitative-analysis-advanced_Q161": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Ratio m_CO2'/m_CO2 = 2 × 3 = 6.",
+        "hi": "अनुपात m_CO2'/m_CO2 = 2 × 3 = 6।"
+      },
+      "steps": {
+        "en": [
+          "Ratio m_CO2'/m_CO2 = 2 × 3 = 6."
+        ],
+        "hi": [
+          "अनुपात m_CO2'/m_CO2 = 2 × 3 = 6।"
+        ]
+      }
+    },
+    "chemistry-qualitative-analysis-advanced_Q162": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Ratio m_CO2'/m_CO2 = 3 × 4 = 12.",
+        "hi": "अनुपात m_CO2'/m_CO2 = 3 × 4 = 12।"
+      },
+      "steps": {
+        "en": [
+          "Ratio m_CO2'/m_CO2 = 3 × 4 = 12."
+        ],
+        "hi": [
+          "अनुपात m_CO2'/m_CO2 = 3 × 4 = 12।"
+        ]
+      }
+    },
+    "chemistry-qualitative-analysis-advanced_Q163": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "For 87.5% completion, 3 half-lives elapse: t = 3 × 13 = 39 min.",
+        "hi": "87.5% पूर्ण होने में 3 अर्ध-आयु लगती हैं: t = 3 × 13 = 39 min।"
+      },
+      "steps": {
+        "en": [
+          "For 87.5% completion, 3 half-lives elapse: t = 3 × 13 = 39 min."
+        ],
+        "hi": [
+          "87.5% पूर्ण होने में 3 अर्ध-आयु लगती हैं: t = 3 × 13 = 39 min।"
+        ]
+      }
+    },
+    "chemistry-qualitative-analysis-advanced_Q164": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Linear dependence m_CO2 ∝ n_CO3 gives Δm_CO2/m_CO2 = 15%.",
+        "hi": "रेखीय निर्भरता m_CO2 ∝ n_CO3 से Δm_CO2/m_CO2 = 15%।"
+      },
+      "steps": {
+        "en": [
+          "Linear dependence m_CO2 ∝ n_CO3 gives Δm_CO2/m_CO2 = 15%."
+        ],
+        "hi": [
+          "रेखीय निर्भरता m_CO2 ∝ n_CO3 से Δm_CO2/m_CO2 = 15%।"
+        ]
+      }
+    },
+    "chemistry-qualitative-analysis-advanced_Q165": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Linear dependence m_CO2 ∝ n_CO3 gives Δm_CO2/m_CO2 = 25%.",
+        "hi": "रेखीय निर्भरता m_CO2 ∝ n_CO3 से Δm_CO2/m_CO2 = 25%।"
+      },
+      "steps": {
+        "en": [
+          "Linear dependence m_CO2 ∝ n_CO3 gives Δm_CO2/m_CO2 = 25%."
+        ],
+        "hi": [
+          "रेखीय निर्भरता m_CO2 ∝ n_CO3 से Δm_CO2/m_CO2 = 25%।"
+        ]
+      }
+    },
+    "chemistry-qualitative-analysis-advanced_Q166": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "By Hess's law, ΔH_net = 70 + 35 − 14 = 91 kJ.",
+        "hi": "हेस के नियम से ΔH_net = 70 + 35 − 14 = 91 kJ।"
+      },
+      "steps": {
+        "en": [
+          "By Hess's law, ΔH_net = 70 + 35 − 14 = 91 kJ."
+        ],
+        "hi": [
+          "हेस के नियम से ΔH_net = 70 + 35 − 14 = 91 kJ।"
+        ]
+      }
+    },
+    "chemistry-qualitative-analysis-advanced_Q167": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "m_CO2₂ - m_CO2₁ = 44·(2·3 - 1·1) = 220 mg.",
+        "hi": "m_CO2₂ - m_CO2₁ = 220 mg।"
+      },
+      "steps": {
+        "en": [
+          "m_CO2₂ - m_CO2₁ = 44·(2·3 - 1·1) = 220 mg."
+        ],
+        "hi": [
+          "m_CO2₂ - m_CO2₁ = 220 mg।"
+        ]
+      }
+    },
+    "chemistry-qualitative-analysis-advanced_Q168": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "m_CO2₂ - m_CO2₁ = 44·(4·3 - 2·1) = 440 mg.",
+        "hi": "m_CO2₂ - m_CO2₁ = 440 mg।"
+      },
+      "steps": {
+        "en": [
+          "m_CO2₂ - m_CO2₁ = 44·(4·3 - 2·1) = 440 mg."
+        ],
+        "hi": [
+          "m_CO2₂ - m_CO2₁ = 440 mg।"
+        ]
+      }
+    },
+    "chemistry-qualitative-analysis-advanced_Q169": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "M₂ = M₁V₁ / V₂ = (8 × 70) / 80 = 7 M.",
+        "hi": "M₂ = M₁V₁ / V₂ = (8 × 70) / 80 = 7 M।"
+      },
+      "steps": {
+        "en": [
+          "M₂ = M₁V₁ / V₂ = (8 × 70) / 80 = 7 M."
+        ],
+        "hi": [
+          "M₂ = M₁V₁ / V₂ = (8 × 70) / 80 = 7 M।"
+        ]
+      }
+    },
+    "chemistry-qualitative-analysis-advanced_Q170": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Using n_NH3 = 4·n_Cu2·4 = 4×1×1 = 4 mmol.",
+        "hi": "सूत्र n_NH3 = 4·n_Cu2·4 से n_NH3 = 4×1×1 = 4 mmol।"
+      },
+      "steps": {
+        "en": [
+          "Using n_NH3 = 4·n_Cu2·4 = 4×1×1 = 4 mmol."
+        ],
+        "hi": [
+          "सूत्र n_NH3 = 4·n_Cu2·4 से n_NH3 = 4×1×1 = 4 mmol।"
+        ]
+      }
+    },
+    "chemistry-qualitative-analysis-advanced_Q171": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Using n_NH3 = 4·n_Cu2·4 = 4×2×1 = 8 mmol.",
+        "hi": "सूत्र n_NH3 = 4·n_Cu2·4 से n_NH3 = 4×2×1 = 8 mmol।"
+      },
+      "steps": {
+        "en": [
+          "Using n_NH3 = 4·n_Cu2·4 = 4×2×1 = 8 mmol."
+        ],
+        "hi": [
+          "सूत्र n_NH3 = 4·n_Cu2·4 से n_NH3 = 4×2×1 = 8 mmol।"
+        ]
+      }
+    },
+    "chemistry-qualitative-analysis-advanced_Q172": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "B is the limiting reagent (18/2 = 9 < 10). Hence moles of C formed = 9 mol.",
+        "hi": "B सीमांत अभिकर्मक है (18/2 = 9 < 10)। अतः निर्मित C के मोल = 9 mol।"
+      },
+      "steps": {
+        "en": [
+          "B is the limiting reagent (18/2 = 9 < 10). Hence moles of C formed = 9 mol."
+        ],
+        "hi": [
+          "B सीमांत अभिकर्मक है (18/2 = 9 < 10)। अतः निर्मित C के मोल = 9 mol।"
+        ]
+      }
+    },
+    "chemistry-qualitative-analysis-advanced_Q173": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Rearranging gives n_Cu2 = n_NH3/(4·4) = 16/(4×1) = 4 mmol.",
+        "hi": "पुनर्व्यवस्थित करने पर n_Cu2 = n_NH3/(4·4) = 16/(4×1) = 4 mmol।"
+      },
+      "steps": {
+        "en": [
+          "Rearranging gives n_Cu2 = n_NH3/(4·4) = 16/(4×1) = 4 mmol."
+        ],
+        "hi": [
+          "पुनर्व्यवस्थित करने पर n_Cu2 = n_NH3/(4·4) = 16/(4×1) = 4 mmol।"
+        ]
+      }
+    },
+    "chemistry-qualitative-analysis-advanced_Q174": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Rearranging gives n_Cu2 = n_NH3/(4·4) = 20/(4×1) = 5 mmol.",
+        "hi": "पुनर्व्यवस्थित करने पर n_Cu2 = n_NH3/(4·4) = 20/(4×1) = 5 mmol।"
+      },
+      "steps": {
+        "en": [
+          "Rearranging gives n_Cu2 = n_NH3/(4·4) = 20/(4×1) = 5 mmol."
+        ],
+        "hi": [
+          "पुनर्व्यवस्थित करने पर n_Cu2 = n_NH3/(4·4) = 20/(4×1) = 5 mmol।"
+        ]
+      }
+    },
+    "chemistry-qualitative-analysis-advanced_Q175": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "For 87.5% completion, 3 half-lives elapse: t = 3 × 17 = 51 min.",
+        "hi": "87.5% पूर्ण होने में 3 अर्ध-आयु लगती हैं: t = 3 × 17 = 51 min।"
+      },
+      "steps": {
+        "en": [
+          "For 87.5% completion, 3 half-lives elapse: t = 3 × 17 = 51 min."
+        ],
+        "hi": [
+          "87.5% पूर्ण होने में 3 अर्ध-आयु लगती हैं: t = 3 × 17 = 51 min।"
+        ]
+      }
+    },
+    "chemistry-qualitative-analysis-advanced_Q176": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Solving 4 = n_NH3/(4·n_Cu2) = 28/(4×7) = 1 .",
+        "hi": "हल करने पर 4 = n_NH3/(4·n_Cu2) = 28/(4×7) = 1 ।"
+      },
+      "steps": {
+        "en": [
+          "Solving 4 = n_NH3/(4·n_Cu2) = 28/(4×7) = 1 ."
+        ],
+        "hi": [
+          "हल करने पर 4 = n_NH3/(4·n_Cu2) = 28/(4×7) = 1 ।"
+        ]
+      }
+    },
+    "chemistry-qualitative-analysis-advanced_Q177": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Solving 4 = n_NH3/(4·n_Cu2) = 32/(4×8) = 1 .",
+        "hi": "हल करने पर 4 = n_NH3/(4·n_Cu2) = 32/(4×8) = 1 ।"
+      },
+      "steps": {
+        "en": [
+          "Solving 4 = n_NH3/(4·n_Cu2) = 32/(4×8) = 1 ."
+        ],
+        "hi": [
+          "हल करने पर 4 = n_NH3/(4·n_Cu2) = 32/(4×8) = 1 ।"
+        ]
+      }
+    },
+    "chemistry-qualitative-analysis-advanced_Q178": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "By Hess's law, ΔH_net = 110 + 35 − 14 = 131 kJ.",
+        "hi": "हेस के नियम से ΔH_net = 110 + 35 − 14 = 131 kJ।"
+      },
+      "steps": {
+        "en": [
+          "By Hess's law, ΔH_net = 110 + 35 − 14 = 131 kJ."
+        ],
+        "hi": [
+          "हेस के नियम से ΔH_net = 110 + 35 − 14 = 131 kJ।"
+        ]
+      }
+    },
+    "chemistry-qualitative-analysis-advanced_Q179": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Δn_NH3 = 4·(12 - 10)·1 = 8 mmol.",
+        "hi": "Δn_NH3 = 4·(12 - 10)·1 = 8 mmol।"
+      },
+      "steps": {
+        "en": [
+          "Δn_NH3 = 4·(12 - 10)·1 = 8 mmol."
+        ],
+        "hi": [
+          "Δn_NH3 = 4·(12 - 10)·1 = 8 mmol।"
+        ]
+      }
+    },
+    "chemistry-qualitative-analysis-advanced_Q180": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Δn_NH3 = 4·(13 - 11)·1 = 8 mmol.",
+        "hi": "Δn_NH3 = 4·(13 - 11)·1 = 8 mmol।"
+      },
+      "steps": {
+        "en": [
+          "Δn_NH3 = 4·(13 - 11)·1 = 8 mmol."
+        ],
+        "hi": [
+          "Δn_NH3 = 4·(13 - 11)·1 = 8 mmol।"
+        ]
+      }
+    },
+    "chemistry-qualitative-analysis-advanced_Q181": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "M₂ = M₁V₁ / V₂ = (12 × 70) / 120 = 7 M.",
+        "hi": "M₂ = M₁V₁ / V₂ = (12 × 70) / 120 = 7 M।"
+      },
+      "steps": {
+        "en": [
+          "M₂ = M₁V₁ / V₂ = (12 × 70) / 120 = 7 M."
+        ],
+        "hi": [
+          "M₂ = M₁V₁ / V₂ = (12 × 70) / 120 = 7 M।"
+        ]
+      }
+    },
+    "chemistry-qualitative-analysis-advanced_Q182": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Sum n_NH3_total = 4·(13 + 14)·1 = 108 mmol.",
+        "hi": "कुल n_NH3_total = 4·(13 + 14)·1 = 108 mmol।"
+      },
+      "steps": {
+        "en": [
+          "Sum n_NH3_total = 4·(13 + 14)·1 = 108 mmol."
+        ],
+        "hi": [
+          "कुल n_NH3_total = 4·(13 + 14)·1 = 108 mmol।"
+        ]
+      }
+    },
+    "chemistry-qualitative-analysis-advanced_Q183": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Sum n_NH3_total = 4·(14 + 15)·1 = 116 mmol.",
+        "hi": "कुल n_NH3_total = 4·(14 + 15)·1 = 116 mmol।"
+      },
+      "steps": {
+        "en": [
+          "Sum n_NH3_total = 4·(14 + 15)·1 = 116 mmol."
+        ],
+        "hi": [
+          "कुल n_NH3_total = 4·(14 + 15)·1 = 116 mmol।"
+        ]
+      }
+    },
+    "chemistry-qualitative-analysis-advanced_Q184": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "B is the limiting reagent (26/2 = 13 < 14). Hence moles of C formed = 13 mol.",
+        "hi": "B सीमांत अभिकर्मक है (26/2 = 13 < 14)। अतः निर्मित C के मोल = 13 mol।"
+      },
+      "steps": {
+        "en": [
+          "B is the limiting reagent (26/2 = 13 < 14). Hence moles of C formed = 13 mol."
+        ],
+        "hi": [
+          "B सीमांत अभिकर्मक है (26/2 = 13 < 14)। अतः निर्मित C के मोल = 13 mol।"
+        ]
+      }
+    },
+    "chemistry-qualitative-analysis-advanced_Q185": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Ratio n_NH3'/n_NH3 = 2 × 3 = 6.",
+        "hi": "अनुपात n_NH3'/n_NH3 = 2 × 3 = 6।"
+      },
+      "steps": {
+        "en": [
+          "Ratio n_NH3'/n_NH3 = 2 × 3 = 6."
+        ],
+        "hi": [
+          "अनुपात n_NH3'/n_NH3 = 2 × 3 = 6।"
+        ]
+      }
+    },
+    "chemistry-qualitative-analysis-advanced_Q186": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Ratio n_NH3'/n_NH3 = 3 × 4 = 12.",
+        "hi": "अनुपात n_NH3'/n_NH3 = 3 × 4 = 12।"
+      },
+      "steps": {
+        "en": [
+          "Ratio n_NH3'/n_NH3 = 3 × 4 = 12."
+        ],
+        "hi": [
+          "अनुपात n_NH3'/n_NH3 = 3 × 4 = 12।"
+        ]
+      }
+    },
+    "chemistry-qualitative-analysis-advanced_Q187": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "For 87.5% completion, 3 half-lives elapse: t = 3 × 21 = 63 min.",
+        "hi": "87.5% पूर्ण होने में 3 अर्ध-आयु लगती हैं: t = 3 × 21 = 63 min।"
+      },
+      "steps": {
+        "en": [
+          "For 87.5% completion, 3 half-lives elapse: t = 3 × 21 = 63 min."
+        ],
+        "hi": [
+          "87.5% पूर्ण होने में 3 अर्ध-आयु लगती हैं: t = 3 × 21 = 63 min।"
+        ]
+      }
+    },
+    "chemistry-qualitative-analysis-advanced_Q188": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Linear dependence n_NH3 ∝ n_Cu2 gives Δn_NH3/n_NH3 = 15%.",
+        "hi": "रेखीय निर्भरता n_NH3 ∝ n_Cu2 से Δn_NH3/n_NH3 = 15%।"
+      },
+      "steps": {
+        "en": [
+          "Linear dependence n_NH3 ∝ n_Cu2 gives Δn_NH3/n_NH3 = 15%."
+        ],
+        "hi": [
+          "रेखीय निर्भरता n_NH3 ∝ n_Cu2 से Δn_NH3/n_NH3 = 15%।"
+        ]
+      }
+    },
+    "chemistry-qualitative-analysis-advanced_Q189": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Linear dependence n_NH3 ∝ n_Cu2 gives Δn_NH3/n_NH3 = 25%.",
+        "hi": "रेखीय निर्भरता n_NH3 ∝ n_Cu2 से Δn_NH3/n_NH3 = 25%।"
+      },
+      "steps": {
+        "en": [
+          "Linear dependence n_NH3 ∝ n_Cu2 gives Δn_NH3/n_NH3 = 25%."
+        ],
+        "hi": [
+          "रेखीय निर्भरता n_NH3 ∝ n_Cu2 से Δn_NH3/n_NH3 = 25%।"
+        ]
+      }
+    },
+    "chemistry-qualitative-analysis-advanced_Q190": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "By Hess's law, ΔH_net = 150 + 35 − 14 = 171 kJ.",
+        "hi": "हेस के नियम से ΔH_net = 150 + 35 − 14 = 171 kJ।"
+      },
+      "steps": {
+        "en": [
+          "By Hess's law, ΔH_net = 150 + 35 − 14 = 171 kJ."
+        ],
+        "hi": [
+          "हेस के नियम से ΔH_net = 150 + 35 − 14 = 171 kJ।"
+        ]
+      }
+    },
+    "chemistry-qualitative-analysis-advanced_Q191": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "n_NH3₂ - n_NH3₁ = 4·(2·3 - 1·1) = 20 mmol.",
+        "hi": "n_NH3₂ - n_NH3₁ = 20 mmol।"
+      },
+      "steps": {
+        "en": [
+          "n_NH3₂ - n_NH3₁ = 4·(2·3 - 1·1) = 20 mmol."
+        ],
+        "hi": [
+          "n_NH3₂ - n_NH3₁ = 20 mmol।"
+        ]
+      }
+    },
+    "chemistry-qualitative-analysis-advanced_Q192": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "n_NH3₂ - n_NH3₁ = 4·(4·3 - 2·1) = 40 mmol.",
+        "hi": "n_NH3₂ - n_NH3₁ = 40 mmol।"
+      },
+      "steps": {
+        "en": [
+          "n_NH3₂ - n_NH3₁ = 4·(4·3 - 2·1) = 40 mmol."
+        ],
+        "hi": [
+          "n_NH3₂ - n_NH3₁ = 40 mmol।"
+        ]
+      }
+    },
+    "chemistry-qualitative-analysis-advanced_Q193": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "M₂ = M₁V₁ / V₂ = (16 × 70) / 160 = 7 M.",
+        "hi": "M₂ = M₁V₁ / V₂ = (16 × 70) / 160 = 7 M।"
+      },
+      "steps": {
+        "en": [
+          "M₂ = M₁V₁ / V₂ = (16 × 70) / 160 = 7 M."
+        ],
+        "hi": [
+          "M₂ = M₁V₁ / V₂ = (16 × 70) / 160 = 7 M।"
+        ]
+      }
+    },
+    "chemistry-qualitative-analysis-advanced_Q194": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "m_salt = 20/2 = 10 mg.",
+        "hi": "m_salt = 20/2 = 10 mg।"
+      },
+      "steps": {
+        "en": [
+          "m_salt = 20/2 = 10 mg."
+        ],
+        "hi": [
+          "m_salt = 20/2 = 10 mg।"
+        ]
+      }
+    },
+    "chemistry-qualitative-analysis-advanced_Q195": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "m_salt = 30/3 = 10 mg.",
+        "hi": "m_salt = 30/3 = 10 mg।"
+      },
+      "steps": {
+        "en": [
+          "m_salt = 30/3 = 10 mg."
+        ],
+        "hi": [
+          "m_salt = 30/3 = 10 mg।"
+        ]
+      }
+    },
+    "chemistry-qualitative-analysis-advanced_Q196": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "B is the limiting reagent (34/2 = 17 < 18). Hence moles of C formed = 17 mol.",
+        "hi": "B सीमांत अभिकर्मक है (34/2 = 17 < 18)। अतः निर्मित C के मोल = 17 mol।"
+      },
+      "steps": {
+        "en": [
+          "B is the limiting reagent (34/2 = 17 < 18). Hence moles of C formed = 17 mol."
+        ],
+        "hi": [
+          "B सीमांत अभिकर्मक है (34/2 = 17 < 18)। अतः निर्मित C के मोल = 17 mol।"
+        ]
+      }
+    },
+    "chemistry-qualitative-analysis-advanced_Q197": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "From m_ppt = m_salt·f_grav = 12×2 = 24 mg.",
+        "hi": "m_ppt = m_salt·f_grav = 24 mg।"
+      },
+      "steps": {
+        "en": [
+          "From m_ppt = m_salt·f_grav = 12×2 = 24 mg."
+        ],
+        "hi": [
+          "m_ppt = m_salt·f_grav = 24 mg।"
+        ]
+      }
+    },
+    "chemistry-qualitative-analysis-advanced_Q198": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "From m_ppt = m_salt·f_grav = 12×3 = 36 mg.",
+        "hi": "m_ppt = m_salt·f_grav = 36 mg।"
+      },
+      "steps": {
+        "en": [
+          "From m_ppt = m_salt·f_grav = 12×3 = 36 mg."
+        ],
+        "hi": [
+          "m_ppt = m_salt·f_grav = 36 mg।"
+        ]
+      }
+    },
+    "chemistry-qualitative-analysis-advanced_Q199": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "For 87.5% completion, 3 half-lives elapse: t = 3 × 25 = 75 min.",
+        "hi": "87.5% पूर्ण होने में 3 अर्ध-आयु लगती हैं: t = 3 × 25 = 75 min।"
+      },
+      "steps": {
+        "en": [
+          "For 87.5% completion, 3 half-lives elapse: t = 3 × 25 = 75 min."
+        ],
+        "hi": [
+          "87.5% पूर्ण होने में 3 अर्ध-आयु लगती हैं: t = 3 × 25 = 75 min।"
+        ]
+      }
+    },
+    "chemistry-qualitative-analysis-advanced_Q200": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Inverting gives f_grav = m_ppt/m_salt = 30/15 = 2 .",
+        "hi": "व्युत्क्रम से f_grav = 2 ।"
+      },
+      "steps": {
+        "en": [
+          "Inverting gives f_grav = m_ppt/m_salt = 30/15 = 2 ."
+        ],
+        "hi": [
+          "व्युत्क्रम से f_grav = 2 ।"
+        ]
+      }
+    },
+    "chemistry-qualitative-analysis-advanced_Q201": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Inverting gives f_grav = m_ppt/m_salt = 45/15 = 3 .",
+        "hi": "व्युत्क्रम से f_grav = 3 ।"
+      },
+      "steps": {
+        "en": [
+          "Inverting gives f_grav = m_ppt/m_salt = 45/15 = 3 ."
+        ],
+        "hi": [
+          "व्युत्क्रम से f_grav = 3 ।"
+        ]
+      }
+    },
+    "chemistry-qualitative-analysis-advanced_Q202": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "By Hess's law, ΔH_net = 20 + 40 − 14 = 46 kJ.",
+        "hi": "हेस के नियम से ΔH_net = 20 + 40 − 14 = 46 kJ।"
+      },
+      "steps": {
+        "en": [
+          "By Hess's law, ΔH_net = 20 + 40 − 14 = 46 kJ."
+        ],
+        "hi": [
+          "हेस के नियम से ΔH_net = 20 + 40 − 14 = 46 kJ।"
+        ]
+      }
+    },
+    "chemistry-qualitative-analysis-advanced_Q203": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Since m_salt ∝ 1/f_grav, m_salt' = 40/2 = 20 mg.",
+        "hi": "चूँकि m_salt ∝ 1/f_grav, m_salt' = 40/2 = 20 mg।"
+      },
+      "steps": {
+        "en": [
+          "Since m_salt ∝ 1/f_grav, m_salt' = 40/2 = 20 mg."
+        ],
+        "hi": [
+          "चूँकि m_salt ∝ 1/f_grav, m_salt' = 40/2 = 20 mg।"
+        ]
+      }
+    },
+    "chemistry-qualitative-analysis-advanced_Q204": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Since m_salt ∝ 1/f_grav, m_salt' = 60/3 = 20 mg.",
+        "hi": "चूँकि m_salt ∝ 1/f_grav, m_salt' = 60/3 = 20 mg।"
+      },
+      "steps": {
+        "en": [
+          "Since m_salt ∝ 1/f_grav, m_salt' = 60/3 = 20 mg."
+        ],
+        "hi": [
+          "चूँकि m_salt ∝ 1/f_grav, m_salt' = 60/3 = 20 mg।"
+        ]
+      }
+    },
+    "chemistry-qualitative-analysis-advanced_Q205": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "M₂ = M₁V₁ / V₂ = (3 × 80) / 30 = 8 M.",
+        "hi": "M₂ = M₁V₁ / V₂ = (3 × 80) / 30 = 8 M।"
+      },
+      "steps": {
+        "en": [
+          "M₂ = M₁V₁ / V₂ = (3 × 80) / 30 = 8 M."
+        ],
+        "hi": [
+          "M₂ = M₁V₁ / V₂ = (3 × 80) / 30 = 8 M।"
+        ]
+      }
+    },
+    "chemistry-qualitative-analysis-advanced_Q206": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Direct proportionality m_salt ∝ m_ppt gives m_salt' = 2×10 = 20 mg.",
+        "hi": "समानुपातिता m_salt ∝ m_ppt से m_salt' = 2×10 = 20 mg।"
+      },
+      "steps": {
+        "en": [
+          "Direct proportionality m_salt ∝ m_ppt gives m_salt' = 2×10 = 20 mg."
+        ],
+        "hi": [
+          "समानुपातिता m_salt ∝ m_ppt से m_salt' = 2×10 = 20 mg।"
+        ]
+      }
+    },
+    "chemistry-qualitative-analysis-advanced_Q207": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Direct proportionality m_salt ∝ m_ppt gives m_salt' = 3×15 = 45 mg.",
+        "hi": "समानुपातिता m_salt ∝ m_ppt से m_salt' = 3×15 = 45 mg।"
+      },
+      "steps": {
+        "en": [
+          "Direct proportionality m_salt ∝ m_ppt gives m_salt' = 3×15 = 45 mg."
+        ],
+        "hi": [
+          "समानुपातिता m_salt ∝ m_ppt से m_salt' = 3×15 = 45 mg।"
+        ]
+      }
+    },
+    "chemistry-qualitative-analysis-advanced_Q208": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "B is the limiting reagent (8/2 = 4 < 5). Hence moles of C formed = 4 mol.",
+        "hi": "B सीमांत अभिकर्मक है (8/2 = 4 < 5)। अतः निर्मित C के मोल = 4 mol।"
+      },
+      "steps": {
+        "en": [
+          "B is the limiting reagent (8/2 = 4 < 5). Hence moles of C formed = 4 mol."
+        ],
+        "hi": [
+          "B सीमांत अभिकर्मक है (8/2 = 4 < 5)। अतः निर्मित C के मोल = 4 mol।"
+        ]
+      }
+    },
+    "chemistry-qualitative-analysis-advanced_Q209": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Δm_salt = 1·(40-20)/2 = 10 mg.",
+        "hi": "Δm_salt = 10 mg।"
+      },
+      "steps": {
+        "en": [
+          "Δm_salt = 1·(40-20)/2 = 10 mg."
+        ],
+        "hi": [
+          "Δm_salt = 10 mg।"
+        ]
+      }
+    },
+    "chemistry-qualitative-analysis-advanced_Q210": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Δm_salt = 1·(60-30)/3 = 10 mg.",
+        "hi": "Δm_salt = 10 mg।"
+      },
+      "steps": {
+        "en": [
+          "Δm_salt = 1·(60-30)/3 = 10 mg."
+        ],
+        "hi": [
+          "Δm_salt = 10 mg।"
+        ]
+      }
+    },
+    "chemistry-qualitative-analysis-advanced_Q211": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "For 87.5% completion, 3 half-lives elapse: t = 3 × 13 = 39 min.",
+        "hi": "87.5% पूर्ण होने में 3 अर्ध-आयु लगती हैं: t = 3 × 13 = 39 min।"
+      },
+      "steps": {
+        "en": [
+          "For 87.5% completion, 3 half-lives elapse: t = 3 × 13 = 39 min."
+        ],
+        "hi": [
+          "87.5% पूर्ण होने में 3 अर्ध-आयु लगती हैं: t = 3 × 13 = 39 min।"
+        ]
+      }
+    },
+    "chemistry-qualitative-analysis-advanced_Q212": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Formula Ksp_S2 = 1·S_h2s²·k_h = 1×2²×10 = 40 M³.",
+        "hi": "सूत्र Ksp_S2 = 1·S_h2s²·k_h = 40 M³।"
+      },
+      "steps": {
+        "en": [
+          "Formula Ksp_S2 = 1·S_h2s²·k_h = 1×2²×10 = 40 M³."
+        ],
+        "hi": [
+          "सूत्र Ksp_S2 = 1·S_h2s²·k_h = 40 M³।"
+        ]
+      }
+    },
+    "chemistry-qualitative-analysis-advanced_Q213": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Formula Ksp_S2 = 1·S_h2s²·k_h = 1×3²×10 = 90 M³.",
+        "hi": "सूत्र Ksp_S2 = 1·S_h2s²·k_h = 90 M³।"
+      },
+      "steps": {
+        "en": [
+          "Formula Ksp_S2 = 1·S_h2s²·k_h = 1×3²×10 = 90 M³."
+        ],
+        "hi": [
+          "सूत्र Ksp_S2 = 1·S_h2s²·k_h = 90 M³।"
+        ]
+      }
+    },
+    "chemistry-qualitative-analysis-advanced_Q214": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "By Hess's law, ΔH_net = 60 + 40 − 14 = 86 kJ.",
+        "hi": "हेस के नियम से ΔH_net = 60 + 40 − 14 = 86 kJ।"
+      },
+      "steps": {
+        "en": [
+          "By Hess's law, ΔH_net = 60 + 40 − 14 = 86 kJ."
+        ],
+        "hi": [
+          "हेस के नियम से ΔH_net = 60 + 40 − 14 = 86 kJ।"
+        ]
+      }
+    },
+    "chemistry-qualitative-analysis-advanced_Q215": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Taking square root: S_h2s = √(Ksp_S2/(1·k_h)) = 2 M.",
+        "hi": "वर्गमूल लेने पर: S_h2s = √(Ksp_S2/(1·k_h)) = 2 M।"
+      },
+      "steps": {
+        "en": [
+          "Taking square root: S_h2s = √(Ksp_S2/(1·k_h)) = 2 M."
+        ],
+        "hi": [
+          "वर्गमूल लेने पर: S_h2s = √(Ksp_S2/(1·k_h)) = 2 M।"
+        ]
+      }
+    },
+    "chemistry-qualitative-analysis-advanced_Q216": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Taking square root: S_h2s = √(Ksp_S2/(1·k_h)) = 3 M.",
+        "hi": "वर्गमूल लेने पर: S_h2s = √(Ksp_S2/(1·k_h)) = 3 M।"
+      },
+      "steps": {
+        "en": [
+          "Taking square root: S_h2s = √(Ksp_S2/(1·k_h)) = 3 M."
+        ],
+        "hi": [
+          "वर्गमूल लेने पर: S_h2s = √(Ksp_S2/(1·k_h)) = 3 M।"
+        ]
+      }
+    },
+    "chemistry-qualitative-analysis-advanced_Q217": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "M₂ = M₁V₁ / V₂ = (7 × 80) / 70 = 8 M.",
+        "hi": "M₂ = M₁V₁ / V₂ = (7 × 80) / 70 = 8 M।"
+      },
+      "steps": {
+        "en": [
+          "M₂ = M₁V₁ / V₂ = (7 × 80) / 70 = 8 M."
+        ],
+        "hi": [
+          "M₂ = M₁V₁ / V₂ = (7 × 80) / 70 = 8 M।"
+        ]
+      }
+    },
+    "chemistry-qualitative-analysis-advanced_Q218": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Dividing gives k_h = Ksp_S2/(1·S_h2s²) = 20 .",
+        "hi": "भाग देने पर k_h = Ksp_S2/(1·S_h2s²) = 20 ।"
+      },
+      "steps": {
+        "en": [
+          "Dividing gives k_h = Ksp_S2/(1·S_h2s²) = 20 ."
+        ],
+        "hi": [
+          "भाग देने पर k_h = Ksp_S2/(1·S_h2s²) = 20 ।"
+        ]
+      }
+    },
+    "chemistry-qualitative-analysis-advanced_Q219": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Dividing gives k_h = Ksp_S2/(1·S_h2s²) = 20 .",
+        "hi": "भाग देने पर k_h = Ksp_S2/(1·S_h2s²) = 20 ।"
+      },
+      "steps": {
+        "en": [
+          "Dividing gives k_h = Ksp_S2/(1·S_h2s²) = 20 ."
+        ],
+        "hi": [
+          "भाग देने पर k_h = Ksp_S2/(1·S_h2s²) = 20 ।"
+        ]
+      }
+    },
+    "chemistry-qualitative-analysis-advanced_Q220": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "B is the limiting reagent (16/2 = 8 < 9). Hence moles of C formed = 8 mol.",
+        "hi": "B सीमांत अभिकर्मक है (16/2 = 8 < 9)। अतः निर्मित C के मोल = 8 mol।"
+      },
+      "steps": {
+        "en": [
+          "B is the limiting reagent (16/2 = 8 < 9). Hence moles of C formed = 8 mol."
+        ],
+        "hi": [
+          "B सीमांत अभिकर्मक है (16/2 = 8 < 9)। अतः निर्मित C के मोल = 8 mol।"
+        ]
+      }
+    },
+    "chemistry-qualitative-analysis-advanced_Q221": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Quadratic dependence Ksp_S2 ∝ S_h2s² gives factor 2² = 4.",
+        "hi": "द्विघात निर्भरता Ksp_S2 ∝ S_h2s² से गुणक 2² = 4।"
+      },
+      "steps": {
+        "en": [
+          "Quadratic dependence Ksp_S2 ∝ S_h2s² gives factor 2² = 4."
+        ],
+        "hi": [
+          "द्विघात निर्भरता Ksp_S2 ∝ S_h2s² से गुणक 2² = 4।"
+        ]
+      }
+    },
+    "chemistry-qualitative-analysis-advanced_Q222": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Quadratic dependence Ksp_S2 ∝ S_h2s² gives factor 3² = 9.",
+        "hi": "द्विघात निर्भरता Ksp_S2 ∝ S_h2s² से गुणक 3² = 9।"
+      },
+      "steps": {
+        "en": [
+          "Quadratic dependence Ksp_S2 ∝ S_h2s² gives factor 3² = 9."
+        ],
+        "hi": [
+          "द्विघात निर्भरता Ksp_S2 ∝ S_h2s² से गुणक 3² = 9।"
+        ]
+      }
+    },
+    "chemistry-qualitative-analysis-advanced_Q223": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "For 87.5% completion, 3 half-lives elapse: t = 3 × 17 = 51 min.",
+        "hi": "87.5% पूर्ण होने में 3 अर्ध-आयु लगती हैं: t = 3 × 17 = 51 min।"
+      },
+      "steps": {
+        "en": [
+          "For 87.5% completion, 3 half-lives elapse: t = 3 × 17 = 51 min."
+        ],
+        "hi": [
+          "87.5% पूर्ण होने में 3 अर्ध-आयु लगती हैं: t = 3 × 17 = 51 min।"
+        ]
+      }
+    },
+    "chemistry-qualitative-analysis-advanced_Q224": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Percentage change = (1 + 10/100)²×100 - 100 = 21%.",
+        "hi": "प्रतिशत परिवर्तन = (1 + 10/100)²×100 - 100 = 21%।"
+      },
+      "steps": {
+        "en": [
+          "Percentage change = (1 + 10/100)²×100 - 100 = 21%."
+        ],
+        "hi": [
+          "प्रतिशत परिवर्तन = (1 + 10/100)²×100 - 100 = 21%।"
+        ]
+      }
+    },
+    "chemistry-qualitative-analysis-advanced_Q225": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Percentage change = (1 + 20/100)²×100 - 100 = 44%.",
+        "hi": "प्रतिशत परिवर्तन = (1 + 20/100)²×100 - 100 = 44%।"
+      },
+      "steps": {
+        "en": [
+          "Percentage change = (1 + 20/100)²×100 - 100 = 44%."
+        ],
+        "hi": [
+          "प्रतिशत परिवर्तन = (1 + 20/100)²×100 - 100 = 44%।"
+        ]
+      }
+    },
+    "chemistry-qualitative-analysis-advanced_Q226": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "ZnS begins precipitating when [Zn²⁺][S²⁻] = 10⁻²² ⇒ [S²⁻]_max = 10⁻²² / 0.1 = 10⁻²¹ M.",
+        "hi": "ZnS के अवक्षेपण की सीमा [S²⁻]_max = K_sp(ZnS)/0.1 = 10⁻²¹ M है।"
+      },
+      "steps": {
+        "en": [
+          "Set [Zn²⁺][S²⁻] = K_sp(ZnS).",
+          "[S²⁻]_max = 10⁻²¹ M."
+        ],
+        "hi": [
+          "[Zn²⁺][S²⁻] = K_sp(ZnS) रखें।",
+          "[S²⁻]_max = 10⁻²¹ M।"
+        ]
+      }
+    },
+    "chemistry-qualitative-analysis-advanced_Q227": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Fe(OH)₃ (K_sp ≈ 10⁻³⁸) precipitates at low [OH⁻] regulated by NH₄Cl, whereas Fe(OH)₂ would escape into Group IV.",
+        "hi": "Fe(OH)₃ का K_sp बहुत कम होने से यह नियंत्रित [OH⁻] में पूर्णतः अवक्षेपित हो जाता है।"
+      },
+      "steps": {
+        "en": [
+          "Combine redox (Fe²⁺→Fe³⁺) and common-ion [OH⁻] control.",
+          "Suppress [OH⁻] + oxidize Fe²⁺→Fe³⁺."
+        ],
+        "hi": [
+          "ऑक्सीकरण व सम-आयन नियंत्रण जोड़ें।",
+          "सही कारण चुनें।"
+        ]
+      }
+    },
+    "chemistry-qualitative-analysis-advanced_Q228": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "By Hess's law, ΔH_net = 100 + 40 − 14 = 126 kJ.",
+        "hi": "हेस के नियम से ΔH_net = 100 + 40 − 14 = 126 kJ।"
+      },
+      "steps": {
+        "en": [
+          "By Hess's law, ΔH_net = 100 + 40 − 14 = 126 kJ."
+        ],
+        "hi": [
+          "हेस के नियम से ΔH_net = 100 + 40 − 14 = 126 kJ।"
+        ]
+      }
+    },
+    "chemistry-qualitative-analysis-advanced_Q229": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Using n_C2O4 = 2·n_MnO4·2 = 2×2×1 = 4 mmol.",
+        "hi": "सूत्र n_C2O4 = 2·n_MnO4·2 से n_C2O4 = 2×2×1 = 4 mmol।"
+      },
+      "steps": {
+        "en": [
+          "Using n_C2O4 = 2·n_MnO4·2 = 2×2×1 = 4 mmol."
+        ],
+        "hi": [
+          "सूत्र n_C2O4 = 2·n_MnO4·2 से n_C2O4 = 2×2×1 = 4 mmol।"
+        ]
+      }
+    },
+    "chemistry-qualitative-analysis-advanced_Q230": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Using n_C2O4 = 2·n_MnO4·2 = 2×3×1 = 6 mmol.",
+        "hi": "सूत्र n_C2O4 = 2·n_MnO4·2 से n_C2O4 = 2×3×1 = 6 mmol।"
+      },
+      "steps": {
+        "en": [
+          "Using n_C2O4 = 2·n_MnO4·2 = 2×3×1 = 6 mmol."
+        ],
+        "hi": [
+          "सूत्र n_C2O4 = 2·n_MnO4·2 से n_C2O4 = 2×3×1 = 6 mmol।"
+        ]
+      }
+    },
+    "chemistry-qualitative-analysis-advanced_Q231": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "M₂ = M₁V₁ / V₂ = (11 × 80) / 110 = 8 M.",
+        "hi": "M₂ = M₁V₁ / V₂ = (11 × 80) / 110 = 8 M।"
+      },
+      "steps": {
+        "en": [
+          "M₂ = M₁V₁ / V₂ = (11 × 80) / 110 = 8 M."
+        ],
+        "hi": [
+          "M₂ = M₁V₁ / V₂ = (11 × 80) / 110 = 8 M।"
+        ]
+      }
+    },
+    "chemistry-qualitative-analysis-advanced_Q232": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Rearranging gives n_MnO4 = n_C2O4/(2·2) = 10/(2×1) = 5 mmol.",
+        "hi": "पुनर्व्यवस्थित करने पर n_MnO4 = n_C2O4/(2·2) = 10/(2×1) = 5 mmol।"
+      },
+      "steps": {
+        "en": [
+          "Rearranging gives n_MnO4 = n_C2O4/(2·2) = 10/(2×1) = 5 mmol."
+        ],
+        "hi": [
+          "पुनर्व्यवस्थित करने पर n_MnO4 = n_C2O4/(2·2) = 10/(2×1) = 5 mmol।"
+        ]
+      }
+    },
+    "chemistry-qualitative-analysis-advanced_Q233": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Rearranging gives n_MnO4 = n_C2O4/(2·2) = 12/(2×1) = 6 mmol.",
+        "hi": "पुनर्व्यवस्थित करने पर n_MnO4 = n_C2O4/(2·2) = 12/(2×1) = 6 mmol।"
+      },
+      "steps": {
+        "en": [
+          "Rearranging gives n_MnO4 = n_C2O4/(2·2) = 12/(2×1) = 6 mmol."
+        ],
+        "hi": [
+          "पुनर्व्यवस्थित करने पर n_MnO4 = n_C2O4/(2·2) = 12/(2×1) = 6 mmol।"
+        ]
+      }
+    },
+    "chemistry-qualitative-analysis-advanced_Q234": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "B is the limiting reagent (24/2 = 12 < 13). Hence moles of C formed = 12 mol.",
+        "hi": "B सीमांत अभिकर्मक है (24/2 = 12 < 13)। अतः निर्मित C के मोल = 12 mol।"
+      },
+      "steps": {
+        "en": [
+          "B is the limiting reagent (24/2 = 12 < 13). Hence moles of C formed = 12 mol."
+        ],
+        "hi": [
+          "B सीमांत अभिकर्मक है (24/2 = 12 < 13)। अतः निर्मित C के मोल = 12 mol।"
+        ]
+      }
+    },
+    "chemistry-qualitative-analysis-advanced_Q235": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Solving 2 = n_C2O4/(2·n_MnO4) = 16/(2×8) = 1 .",
+        "hi": "हल करने पर 2 = n_C2O4/(2·n_MnO4) = 16/(2×8) = 1 ।"
+      },
+      "steps": {
+        "en": [
+          "Solving 2 = n_C2O4/(2·n_MnO4) = 16/(2×8) = 1 ."
+        ],
+        "hi": [
+          "हल करने पर 2 = n_C2O4/(2·n_MnO4) = 16/(2×8) = 1 ।"
+        ]
+      }
+    },
+    "chemistry-qualitative-analysis-advanced_Q236": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Solving 2 = n_C2O4/(2·n_MnO4) = 18/(2×9) = 1 .",
+        "hi": "हल करने पर 2 = n_C2O4/(2·n_MnO4) = 18/(2×9) = 1 ।"
+      },
+      "steps": {
+        "en": [
+          "Solving 2 = n_C2O4/(2·n_MnO4) = 18/(2×9) = 1 ."
+        ],
+        "hi": [
+          "हल करने पर 2 = n_C2O4/(2·n_MnO4) = 18/(2×9) = 1 ।"
+        ]
+      }
+    },
+    "chemistry-qualitative-analysis-advanced_Q237": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "For 87.5% completion, 3 half-lives elapse: t = 3 × 21 = 63 min.",
+        "hi": "87.5% पूर्ण होने में 3 अर्ध-आयु लगती हैं: t = 3 × 21 = 63 min।"
+      },
+      "steps": {
+        "en": [
+          "For 87.5% completion, 3 half-lives elapse: t = 3 × 21 = 63 min."
+        ],
+        "hi": [
+          "87.5% पूर्ण होने में 3 अर्ध-आयु लगती हैं: t = 3 × 21 = 63 min।"
+        ]
+      }
+    },
+    "chemistry-qualitative-analysis-advanced_Q238": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Δn_C2O4 = 2·(13 - 11)·1 = 4 mmol.",
+        "hi": "Δn_C2O4 = 2·(13 - 11)·1 = 4 mmol।"
+      },
+      "steps": {
+        "en": [
+          "Δn_C2O4 = 2·(13 - 11)·1 = 4 mmol."
+        ],
+        "hi": [
+          "Δn_C2O4 = 2·(13 - 11)·1 = 4 mmol।"
+        ]
+      }
+    },
+    "chemistry-qualitative-analysis-advanced_Q239": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Δn_C2O4 = 2·(14 - 12)·1 = 4 mmol.",
+        "hi": "Δn_C2O4 = 2·(14 - 12)·1 = 4 mmol।"
+      },
+      "steps": {
+        "en": [
+          "Δn_C2O4 = 2·(14 - 12)·1 = 4 mmol."
+        ],
+        "hi": [
+          "Δn_C2O4 = 2·(14 - 12)·1 = 4 mmol।"
+        ]
+      }
+    },
+    "chemistry-qualitative-analysis-advanced_Q240": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "By Hess's law, ΔH_net = 140 + 40 − 14 = 166 kJ.",
+        "hi": "हेस के नियम से ΔH_net = 140 + 40 − 14 = 166 kJ।"
+      },
+      "steps": {
+        "en": [
+          "By Hess's law, ΔH_net = 140 + 40 − 14 = 166 kJ."
+        ],
+        "hi": [
+          "हेस के नियम से ΔH_net = 140 + 40 − 14 = 166 kJ।"
+        ]
+      }
+    },
+    "chemistry-qualitative-analysis-advanced_Q241": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Sum n_C2O4_total = 2·(14 + 15)·1 = 58 mmol.",
+        "hi": "कुल n_C2O4_total = 2·(14 + 15)·1 = 58 mmol।"
+      },
+      "steps": {
+        "en": [
+          "Sum n_C2O4_total = 2·(14 + 15)·1 = 58 mmol."
+        ],
+        "hi": [
+          "कुल n_C2O4_total = 2·(14 + 15)·1 = 58 mmol।"
+        ]
+      }
+    },
+    "chemistry-qualitative-analysis-advanced_Q242": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Sum n_C2O4_total = 2·(15 + 16)·1 = 62 mmol.",
+        "hi": "कुल n_C2O4_total = 2·(15 + 16)·1 = 62 mmol।"
+      },
+      "steps": {
+        "en": [
+          "Sum n_C2O4_total = 2·(15 + 16)·1 = 62 mmol."
+        ],
+        "hi": [
+          "कुल n_C2O4_total = 2·(15 + 16)·1 = 62 mmol।"
+        ]
+      }
+    },
+    "chemistry-qualitative-analysis-advanced_Q243": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "M₂ = M₁V₁ / V₂ = (15 × 80) / 150 = 8 M.",
+        "hi": "M₂ = M₁V₁ / V₂ = (15 × 80) / 150 = 8 M।"
+      },
+      "steps": {
+        "en": [
+          "M₂ = M₁V₁ / V₂ = (15 × 80) / 150 = 8 M."
+        ],
+        "hi": [
+          "M₂ = M₁V₁ / V₂ = (15 × 80) / 150 = 8 M।"
+        ]
+      }
+    },
+    "chemistry-qualitative-analysis-advanced_Q244": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Ratio n_C2O4'/n_C2O4 = 2 × 3 = 6.",
+        "hi": "अनुपात n_C2O4'/n_C2O4 = 2 × 3 = 6।"
+      },
+      "steps": {
+        "en": [
+          "Ratio n_C2O4'/n_C2O4 = 2 × 3 = 6."
+        ],
+        "hi": [
+          "अनुपात n_C2O4'/n_C2O4 = 2 × 3 = 6।"
+        ]
+      }
+    },
+    "chemistry-qualitative-analysis-advanced_Q245": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Ratio n_C2O4'/n_C2O4 = 3 × 4 = 12.",
+        "hi": "अनुपात n_C2O4'/n_C2O4 = 3 × 4 = 12।"
+      },
+      "steps": {
+        "en": [
+          "Ratio n_C2O4'/n_C2O4 = 3 × 4 = 12."
+        ],
+        "hi": [
+          "अनुपात n_C2O4'/n_C2O4 = 3 × 4 = 12।"
+        ]
+      }
+    },
+    "chemistry-qualitative-analysis-advanced_Q246": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "B is the limiting reagent (32/2 = 16 < 17). Hence moles of C formed = 16 mol.",
+        "hi": "B सीमांत अभिकर्मक है (32/2 = 16 < 17)। अतः निर्मित C के मोल = 16 mol।"
+      },
+      "steps": {
+        "en": [
+          "B is the limiting reagent (32/2 = 16 < 17). Hence moles of C formed = 16 mol."
+        ],
+        "hi": [
+          "B सीमांत अभिकर्मक है (32/2 = 16 < 17)। अतः निर्मित C के मोल = 16 mol।"
+        ]
+      }
+    },
+    "chemistry-qualitative-analysis-advanced_Q247": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Linear dependence n_C2O4 ∝ n_MnO4 gives Δn_C2O4/n_C2O4 = 15%.",
+        "hi": "रेखीय निर्भरता n_C2O4 ∝ n_MnO4 से Δn_C2O4/n_C2O4 = 15%।"
+      },
+      "steps": {
+        "en": [
+          "Linear dependence n_C2O4 ∝ n_MnO4 gives Δn_C2O4/n_C2O4 = 15%."
+        ],
+        "hi": [
+          "रेखीय निर्भरता n_C2O4 ∝ n_MnO4 से Δn_C2O4/n_C2O4 = 15%।"
+        ]
+      }
+    },
+    "chemistry-qualitative-analysis-advanced_Q248": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Linear dependence n_C2O4 ∝ n_MnO4 gives Δn_C2O4/n_C2O4 = 25%.",
+        "hi": "रेखीय निर्भरता n_C2O4 ∝ n_MnO4 से Δn_C2O4/n_C2O4 = 25%।"
+      },
+      "steps": {
+        "en": [
+          "Linear dependence n_C2O4 ∝ n_MnO4 gives Δn_C2O4/n_C2O4 = 25%."
+        ],
+        "hi": [
+          "रेखीय निर्भरता n_C2O4 ∝ n_MnO4 से Δn_C2O4/n_C2O4 = 25%।"
+        ]
+      }
+    },
+    "chemistry-qualitative-analysis-advanced_Q249": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "For 87.5% completion, 3 half-lives elapse: t = 3 × 25 = 75 min.",
+        "hi": "87.5% पूर्ण होने में 3 अर्ध-आयु लगती हैं: t = 3 × 25 = 75 min।"
+      },
+      "steps": {
+        "en": [
+          "For 87.5% completion, 3 half-lives elapse: t = 3 × 25 = 75 min."
+        ],
+        "hi": [
+          "87.5% पूर्ण होने में 3 अर्ध-आयु लगती हैं: t = 3 × 25 = 75 min।"
+        ]
+      }
+    },
+    "chemistry-qualitative-analysis-advanced_Q250": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "n_C2O4₂ - n_C2O4₁ = 2·(4·3 - 2·1) = 20 mmol.",
+        "hi": "n_C2O4₂ - n_C2O4₁ = 20 mmol।"
+      },
+      "steps": {
+        "en": [
+          "n_C2O4₂ - n_C2O4₁ = 2·(4·3 - 2·1) = 20 mmol."
+        ],
+        "hi": [
+          "n_C2O4₂ - n_C2O4₁ = 20 mmol।"
+        ]
+      }
+    },
+    "chemistry-qualitative-analysis-advanced_Q251": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "n_C2O4₂ - n_C2O4₁ = 2·(6·3 - 3·1) = 30 mmol.",
+        "hi": "n_C2O4₂ - n_C2O4₁ = 30 mmol।"
+      },
+      "steps": {
+        "en": [
+          "n_C2O4₂ - n_C2O4₁ = 2·(6·3 - 3·1) = 30 mmol."
+        ],
+        "hi": [
+          "n_C2O4₂ - n_C2O4₁ = 30 mmol।"
+        ]
+      }
+    },
+    "chemistry-qualitative-analysis-advanced_Q252": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "By Hess's law, ΔH_net = 180 + 40 − 14 = 206 kJ.",
+        "hi": "हेस के नियम से ΔH_net = 180 + 40 − 14 = 206 kJ।"
+      },
+      "steps": {
+        "en": [
+          "By Hess's law, ΔH_net = 180 + 40 − 14 = 206 kJ."
+        ],
+        "hi": [
+          "हेस के नियम से ΔH_net = 180 + 40 − 14 = 206 kJ।"
+        ]
+      }
+    },
+    "chemistry-qualitative-analysis-advanced_Q253": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Using m_PbCr = 323·n_Pb·323 = 323×1×1 = 323 mg.",
+        "hi": "सूत्र m_PbCr = 323·n_Pb·323 से m_PbCr = 323×1×1 = 323 mg।"
+      },
+      "steps": {
+        "en": [
+          "Using m_PbCr = 323·n_Pb·323 = 323×1×1 = 323 mg."
+        ],
+        "hi": [
+          "सूत्र m_PbCr = 323·n_Pb·323 से m_PbCr = 323×1×1 = 323 mg।"
+        ]
+      }
+    },
+    "chemistry-qualitative-analysis-advanced_Q254": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Using m_PbCr = 323·n_Pb·323 = 323×2×1 = 646 mg.",
+        "hi": "सूत्र m_PbCr = 323·n_Pb·323 से m_PbCr = 323×2×1 = 646 mg।"
+      },
+      "steps": {
+        "en": [
+          "Using m_PbCr = 323·n_Pb·323 = 323×2×1 = 646 mg."
+        ],
+        "hi": [
+          "सूत्र m_PbCr = 323·n_Pb·323 से m_PbCr = 323×2×1 = 646 mg।"
+        ]
+      }
+    },
+    "chemistry-qualitative-analysis-advanced_Q255": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "M₂ = M₁V₁ / V₂ = (2 × 90) / 20 = 9 M.",
+        "hi": "M₂ = M₁V₁ / V₂ = (2 × 90) / 20 = 9 M।"
+      },
+      "steps": {
+        "en": [
+          "M₂ = M₁V₁ / V₂ = (2 × 90) / 20 = 9 M."
+        ],
+        "hi": [
+          "M₂ = M₁V₁ / V₂ = (2 × 90) / 20 = 9 M।"
+        ]
+      }
+    },
+    "chemistry-qualitative-analysis-advanced_Q256": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Rearranging gives n_Pb = m_PbCr/(323·323) = 1292/(323×1) = 4 mmol.",
+        "hi": "पुनर्व्यवस्थित करने पर n_Pb = m_PbCr/(323·323) = 1292/(323×1) = 4 mmol।"
+      },
+      "steps": {
+        "en": [
+          "Rearranging gives n_Pb = m_PbCr/(323·323) = 1292/(323×1) = 4 mmol."
+        ],
+        "hi": [
+          "पुनर्व्यवस्थित करने पर n_Pb = m_PbCr/(323·323) = 1292/(323×1) = 4 mmol।"
+        ]
+      }
+    },
+    "chemistry-qualitative-analysis-advanced_Q257": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Rearranging gives n_Pb = m_PbCr/(323·323) = 1615/(323×1) = 5 mmol.",
+        "hi": "पुनर्व्यवस्थित करने पर n_Pb = m_PbCr/(323·323) = 1615/(323×1) = 5 mmol।"
+      },
+      "steps": {
+        "en": [
+          "Rearranging gives n_Pb = m_PbCr/(323·323) = 1615/(323×1) = 5 mmol."
+        ],
+        "hi": [
+          "पुनर्व्यवस्थित करने पर n_Pb = m_PbCr/(323·323) = 1615/(323×1) = 5 mmol।"
+        ]
+      }
+    },
+    "chemistry-qualitative-analysis-advanced_Q258": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "B is the limiting reagent (6/2 = 3 < 4). Hence moles of C formed = 3 mol.",
+        "hi": "B सीमांत अभिकर्मक है (6/2 = 3 < 4)। अतः निर्मित C के मोल = 3 mol।"
+      },
+      "steps": {
+        "en": [
+          "B is the limiting reagent (6/2 = 3 < 4). Hence moles of C formed = 3 mol."
+        ],
+        "hi": [
+          "B सीमांत अभिकर्मक है (6/2 = 3 < 4)। अतः निर्मित C के मोल = 3 mol।"
+        ]
+      }
+    },
+    "chemistry-qualitative-analysis-advanced_Q259": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Solving 323 = m_PbCr/(323·n_Pb) = 2261/(323×7) = 1 mg/mmol.",
+        "hi": "हल करने पर 323 = m_PbCr/(323·n_Pb) = 2261/(323×7) = 1 mg/mmol।"
+      },
+      "steps": {
+        "en": [
+          "Solving 323 = m_PbCr/(323·n_Pb) = 2261/(323×7) = 1 mg/mmol."
+        ],
+        "hi": [
+          "हल करने पर 323 = m_PbCr/(323·n_Pb) = 2261/(323×7) = 1 mg/mmol।"
+        ]
+      }
+    },
+    "chemistry-qualitative-analysis-advanced_Q260": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Solving 323 = m_PbCr/(323·n_Pb) = 2584/(323×8) = 1 mg/mmol.",
+        "hi": "हल करने पर 323 = m_PbCr/(323·n_Pb) = 2584/(323×8) = 1 mg/mmol।"
+      },
+      "steps": {
+        "en": [
+          "Solving 323 = m_PbCr/(323·n_Pb) = 2584/(323×8) = 1 mg/mmol."
+        ],
+        "hi": [
+          "हल करने पर 323 = m_PbCr/(323·n_Pb) = 2584/(323×8) = 1 mg/mmol।"
+        ]
+      }
+    },
+    "chemistry-qualitative-analysis-advanced_Q261": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "For 87.5% completion, 3 half-lives elapse: t = 3 × 13 = 39 min.",
+        "hi": "87.5% पूर्ण होने में 3 अर्ध-आयु लगती हैं: t = 3 × 13 = 39 min।"
+      },
+      "steps": {
+        "en": [
+          "For 87.5% completion, 3 half-lives elapse: t = 3 × 13 = 39 min."
+        ],
+        "hi": [
+          "87.5% पूर्ण होने में 3 अर्ध-आयु लगती हैं: t = 3 × 13 = 39 min।"
+        ]
+      }
+    },
+    "chemistry-qualitative-analysis-advanced_Q262": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Δm_PbCr = 323·(12 - 10)·1 = 646 mg.",
+        "hi": "Δm_PbCr = 323·(12 - 10)·1 = 646 mg।"
+      },
+      "steps": {
+        "en": [
+          "Δm_PbCr = 323·(12 - 10)·1 = 646 mg."
+        ],
+        "hi": [
+          "Δm_PbCr = 323·(12 - 10)·1 = 646 mg।"
+        ]
+      }
+    },
+    "chemistry-qualitative-analysis-advanced_Q263": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Δm_PbCr = 323·(13 - 11)·1 = 646 mg.",
+        "hi": "Δm_PbCr = 323·(13 - 11)·1 = 646 mg।"
+      },
+      "steps": {
+        "en": [
+          "Δm_PbCr = 323·(13 - 11)·1 = 646 mg."
+        ],
+        "hi": [
+          "Δm_PbCr = 323·(13 - 11)·1 = 646 mg।"
+        ]
+      }
+    },
+    "chemistry-qualitative-analysis-advanced_Q264": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "By Hess's law, ΔH_net = 50 + 45 − 14 = 81 kJ.",
+        "hi": "हेस के नियम से ΔH_net = 50 + 45 − 14 = 81 kJ।"
+      },
+      "steps": {
+        "en": [
+          "By Hess's law, ΔH_net = 50 + 45 − 14 = 81 kJ."
+        ],
+        "hi": [
+          "हेस के नियम से ΔH_net = 50 + 45 − 14 = 81 kJ।"
+        ]
+      }
+    },
+    "chemistry-qualitative-analysis-advanced_Q265": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Sum m_PbCr_total = 323·(13 + 14)·1 = 8721 mg.",
+        "hi": "कुल m_PbCr_total = 323·(13 + 14)·1 = 8721 mg।"
+      },
+      "steps": {
+        "en": [
+          "Sum m_PbCr_total = 323·(13 + 14)·1 = 8721 mg."
+        ],
+        "hi": [
+          "कुल m_PbCr_total = 323·(13 + 14)·1 = 8721 mg।"
+        ]
+      }
+    },
+    "chemistry-qualitative-analysis-advanced_Q266": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Sum m_PbCr_total = 323·(14 + 15)·1 = 9367 mg.",
+        "hi": "कुल m_PbCr_total = 323·(14 + 15)·1 = 9367 mg।"
+      },
+      "steps": {
+        "en": [
+          "Sum m_PbCr_total = 323·(14 + 15)·1 = 9367 mg."
+        ],
+        "hi": [
+          "कुल m_PbCr_total = 323·(14 + 15)·1 = 9367 mg।"
+        ]
+      }
+    },
+    "chemistry-qualitative-analysis-advanced_Q267": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "M₂ = M₁V₁ / V₂ = (6 × 90) / 60 = 9 M.",
+        "hi": "M₂ = M₁V₁ / V₂ = (6 × 90) / 60 = 9 M।"
+      },
+      "steps": {
+        "en": [
+          "M₂ = M₁V₁ / V₂ = (6 × 90) / 60 = 9 M."
+        ],
+        "hi": [
+          "M₂ = M₁V₁ / V₂ = (6 × 90) / 60 = 9 M।"
+        ]
+      }
+    },
+    "chemistry-qualitative-analysis-advanced_Q268": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Ratio m_PbCr'/m_PbCr = 2 × 3 = 6.",
+        "hi": "अनुपात m_PbCr'/m_PbCr = 2 × 3 = 6।"
+      },
+      "steps": {
+        "en": [
+          "Ratio m_PbCr'/m_PbCr = 2 × 3 = 6."
+        ],
+        "hi": [
+          "अनुपात m_PbCr'/m_PbCr = 2 × 3 = 6।"
+        ]
+      }
+    },
+    "chemistry-qualitative-analysis-advanced_Q269": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Ratio m_PbCr'/m_PbCr = 3 × 4 = 12.",
+        "hi": "अनुपात m_PbCr'/m_PbCr = 3 × 4 = 12।"
+      },
+      "steps": {
+        "en": [
+          "Ratio m_PbCr'/m_PbCr = 3 × 4 = 12."
+        ],
+        "hi": [
+          "अनुपात m_PbCr'/m_PbCr = 3 × 4 = 12।"
+        ]
+      }
+    },
+    "chemistry-qualitative-analysis-advanced_Q270": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "B is the limiting reagent (14/2 = 7 < 8). Hence moles of C formed = 7 mol.",
+        "hi": "B सीमांत अभिकर्मक है (14/2 = 7 < 8)। अतः निर्मित C के मोल = 7 mol।"
+      },
+      "steps": {
+        "en": [
+          "B is the limiting reagent (14/2 = 7 < 8). Hence moles of C formed = 7 mol."
+        ],
+        "hi": [
+          "B सीमांत अभिकर्मक है (14/2 = 7 < 8)। अतः निर्मित C के मोल = 7 mol।"
+        ]
+      }
+    },
+    "chemistry-qualitative-analysis-advanced_Q271": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Linear dependence m_PbCr ∝ n_Pb gives Δm_PbCr/m_PbCr = 15%.",
+        "hi": "रेखीय निर्भरता m_PbCr ∝ n_Pb से Δm_PbCr/m_PbCr = 15%।"
+      },
+      "steps": {
+        "en": [
+          "Linear dependence m_PbCr ∝ n_Pb gives Δm_PbCr/m_PbCr = 15%."
+        ],
+        "hi": [
+          "रेखीय निर्भरता m_PbCr ∝ n_Pb से Δm_PbCr/m_PbCr = 15%।"
+        ]
+      }
+    },
+    "chemistry-qualitative-analysis-advanced_Q272": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Linear dependence m_PbCr ∝ n_Pb gives Δm_PbCr/m_PbCr = 25%.",
+        "hi": "रेखीय निर्भरता m_PbCr ∝ n_Pb से Δm_PbCr/m_PbCr = 25%।"
+      },
+      "steps": {
+        "en": [
+          "Linear dependence m_PbCr ∝ n_Pb gives Δm_PbCr/m_PbCr = 25%."
+        ],
+        "hi": [
+          "रेखीय निर्भरता m_PbCr ∝ n_Pb से Δm_PbCr/m_PbCr = 25%।"
+        ]
+      }
+    },
+    "chemistry-qualitative-analysis-advanced_Q273": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "For 87.5% completion, 3 half-lives elapse: t = 3 × 17 = 51 min.",
+        "hi": "87.5% पूर्ण होने में 3 अर्ध-आयु लगती हैं: t = 3 × 17 = 51 min।"
+      },
+      "steps": {
+        "en": [
+          "For 87.5% completion, 3 half-lives elapse: t = 3 × 17 = 51 min."
+        ],
+        "hi": [
+          "87.5% पूर्ण होने में 3 अर्ध-आयु लगती हैं: t = 3 × 17 = 51 min।"
+        ]
+      }
+    },
+    "chemistry-qualitative-analysis-advanced_Q274": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "m_PbCr₂ - m_PbCr₁ = 323·(2·3 - 1·1) = 1615 mg.",
+        "hi": "m_PbCr₂ - m_PbCr₁ = 1615 mg।"
+      },
+      "steps": {
+        "en": [
+          "m_PbCr₂ - m_PbCr₁ = 323·(2·3 - 1·1) = 1615 mg."
+        ],
+        "hi": [
+          "m_PbCr₂ - m_PbCr₁ = 1615 mg।"
+        ]
+      }
+    },
+    "chemistry-qualitative-analysis-advanced_Q275": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "m_PbCr₂ - m_PbCr₁ = 323·(4·3 - 2·1) = 3230 mg.",
+        "hi": "m_PbCr₂ - m_PbCr₁ = 3230 mg।"
+      },
+      "steps": {
+        "en": [
+          "m_PbCr₂ - m_PbCr₁ = 323·(4·3 - 2·1) = 3230 mg."
+        ],
+        "hi": [
+          "m_PbCr₂ - m_PbCr₁ = 3230 mg।"
+        ]
+      }
+    },
+    "chemistry-qualitative-analysis-advanced_Q276": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "By Hess's law, ΔH_net = 90 + 45 − 14 = 121 kJ.",
+        "hi": "हेस के नियम से ΔH_net = 90 + 45 − 14 = 121 kJ।"
+      },
+      "steps": {
+        "en": [
+          "By Hess's law, ΔH_net = 90 + 45 − 14 = 121 kJ."
+        ],
+        "hi": [
+          "हेस के नियम से ΔH_net = 90 + 45 − 14 = 121 kJ।"
+        ]
+      }
+    },
+    "chemistry-qualitative-analysis-advanced_Q277": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Using m_FeOH = 107·n_Fe3·107 = 107×1×1 = 107 mg.",
+        "hi": "सूत्र m_FeOH = 107·n_Fe3·107 से m_FeOH = 107×1×1 = 107 mg।"
+      },
+      "steps": {
+        "en": [
+          "Using m_FeOH = 107·n_Fe3·107 = 107×1×1 = 107 mg."
+        ],
+        "hi": [
+          "सूत्र m_FeOH = 107·n_Fe3·107 से m_FeOH = 107×1×1 = 107 mg।"
+        ]
+      }
+    },
+    "chemistry-qualitative-analysis-advanced_Q278": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Using m_FeOH = 107·n_Fe3·107 = 107×2×1 = 214 mg.",
+        "hi": "सूत्र m_FeOH = 107·n_Fe3·107 से m_FeOH = 107×2×1 = 214 mg।"
+      },
+      "steps": {
+        "en": [
+          "Using m_FeOH = 107·n_Fe3·107 = 107×2×1 = 214 mg."
+        ],
+        "hi": [
+          "सूत्र m_FeOH = 107·n_Fe3·107 से m_FeOH = 107×2×1 = 214 mg।"
+        ]
+      }
+    },
+    "chemistry-qualitative-analysis-advanced_Q279": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "M₂ = M₁V₁ / V₂ = (10 × 90) / 100 = 9 M.",
+        "hi": "M₂ = M₁V₁ / V₂ = (10 × 90) / 100 = 9 M।"
+      },
+      "steps": {
+        "en": [
+          "M₂ = M₁V₁ / V₂ = (10 × 90) / 100 = 9 M."
+        ],
+        "hi": [
+          "M₂ = M₁V₁ / V₂ = (10 × 90) / 100 = 9 M।"
+        ]
+      }
+    },
+    "chemistry-qualitative-analysis-advanced_Q280": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Rearranging gives n_Fe3 = m_FeOH/(107·107) = 428/(107×1) = 4 mmol.",
+        "hi": "पुनर्व्यवस्थित करने पर n_Fe3 = m_FeOH/(107·107) = 428/(107×1) = 4 mmol।"
+      },
+      "steps": {
+        "en": [
+          "Rearranging gives n_Fe3 = m_FeOH/(107·107) = 428/(107×1) = 4 mmol."
+        ],
+        "hi": [
+          "पुनर्व्यवस्थित करने पर n_Fe3 = m_FeOH/(107·107) = 428/(107×1) = 4 mmol।"
+        ]
+      }
+    },
+    "chemistry-qualitative-analysis-advanced_Q281": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Rearranging gives n_Fe3 = m_FeOH/(107·107) = 535/(107×1) = 5 mmol.",
+        "hi": "पुनर्व्यवस्थित करने पर n_Fe3 = m_FeOH/(107·107) = 535/(107×1) = 5 mmol।"
+      },
+      "steps": {
+        "en": [
+          "Rearranging gives n_Fe3 = m_FeOH/(107·107) = 535/(107×1) = 5 mmol."
+        ],
+        "hi": [
+          "पुनर्व्यवस्थित करने पर n_Fe3 = m_FeOH/(107·107) = 535/(107×1) = 5 mmol।"
+        ]
+      }
+    },
+    "chemistry-qualitative-analysis-advanced_Q282": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "B is the limiting reagent (22/2 = 11 < 12). Hence moles of C formed = 11 mol.",
+        "hi": "B सीमांत अभिकर्मक है (22/2 = 11 < 12)। अतः निर्मित C के मोल = 11 mol।"
+      },
+      "steps": {
+        "en": [
+          "B is the limiting reagent (22/2 = 11 < 12). Hence moles of C formed = 11 mol."
+        ],
+        "hi": [
+          "B सीमांत अभिकर्मक है (22/2 = 11 < 12)। अतः निर्मित C के मोल = 11 mol।"
+        ]
+      }
+    },
+    "chemistry-qualitative-analysis-advanced_Q283": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Solving 107 = m_FeOH/(107·n_Fe3) = 749/(107×7) = 1 mg/mmol.",
+        "hi": "हल करने पर 107 = m_FeOH/(107·n_Fe3) = 749/(107×7) = 1 mg/mmol।"
+      },
+      "steps": {
+        "en": [
+          "Solving 107 = m_FeOH/(107·n_Fe3) = 749/(107×7) = 1 mg/mmol."
+        ],
+        "hi": [
+          "हल करने पर 107 = m_FeOH/(107·n_Fe3) = 749/(107×7) = 1 mg/mmol।"
+        ]
+      }
+    },
+    "chemistry-qualitative-analysis-advanced_Q284": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Solving 107 = m_FeOH/(107·n_Fe3) = 856/(107×8) = 1 mg/mmol.",
+        "hi": "हल करने पर 107 = m_FeOH/(107·n_Fe3) = 856/(107×8) = 1 mg/mmol।"
+      },
+      "steps": {
+        "en": [
+          "Solving 107 = m_FeOH/(107·n_Fe3) = 856/(107×8) = 1 mg/mmol."
+        ],
+        "hi": [
+          "हल करने पर 107 = m_FeOH/(107·n_Fe3) = 856/(107×8) = 1 mg/mmol।"
+        ]
+      }
+    },
+    "chemistry-qualitative-analysis-advanced_Q285": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "For 87.5% completion, 3 half-lives elapse: t = 3 × 21 = 63 min.",
+        "hi": "87.5% पूर्ण होने में 3 अर्ध-आयु लगती हैं: t = 3 × 21 = 63 min।"
+      },
+      "steps": {
+        "en": [
+          "For 87.5% completion, 3 half-lives elapse: t = 3 × 21 = 63 min."
+        ],
+        "hi": [
+          "87.5% पूर्ण होने में 3 अर्ध-आयु लगती हैं: t = 3 × 21 = 63 min।"
+        ]
+      }
+    },
+    "chemistry-qualitative-analysis-advanced_Q286": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Δm_FeOH = 107·(12 - 10)·1 = 214 mg.",
+        "hi": "Δm_FeOH = 107·(12 - 10)·1 = 214 mg।"
+      },
+      "steps": {
+        "en": [
+          "Δm_FeOH = 107·(12 - 10)·1 = 214 mg."
+        ],
+        "hi": [
+          "Δm_FeOH = 107·(12 - 10)·1 = 214 mg।"
+        ]
+      }
+    },
+    "chemistry-qualitative-analysis-advanced_Q287": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Δm_FeOH = 107·(13 - 11)·1 = 214 mg.",
+        "hi": "Δm_FeOH = 107·(13 - 11)·1 = 214 mg।"
+      },
+      "steps": {
+        "en": [
+          "Δm_FeOH = 107·(13 - 11)·1 = 214 mg."
+        ],
+        "hi": [
+          "Δm_FeOH = 107·(13 - 11)·1 = 214 mg।"
+        ]
+      }
+    },
+    "chemistry-qualitative-analysis-advanced_Q288": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "By Hess's law, ΔH_net = 130 + 45 − 14 = 161 kJ.",
+        "hi": "हेस के नियम से ΔH_net = 130 + 45 − 14 = 161 kJ।"
+      },
+      "steps": {
+        "en": [
+          "By Hess's law, ΔH_net = 130 + 45 − 14 = 161 kJ."
+        ],
+        "hi": [
+          "हेस के नियम से ΔH_net = 130 + 45 − 14 = 161 kJ।"
+        ]
+      }
+    },
+    "chemistry-qualitative-analysis-advanced_Q289": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Sum m_FeOH_total = 107·(13 + 14)·1 = 2889 mg.",
+        "hi": "कुल m_FeOH_total = 107·(13 + 14)·1 = 2889 mg।"
+      },
+      "steps": {
+        "en": [
+          "Sum m_FeOH_total = 107·(13 + 14)·1 = 2889 mg."
+        ],
+        "hi": [
+          "कुल m_FeOH_total = 107·(13 + 14)·1 = 2889 mg।"
+        ]
+      }
+    },
+    "chemistry-qualitative-analysis-advanced_Q290": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Sum m_FeOH_total = 107·(14 + 15)·1 = 3103 mg.",
+        "hi": "कुल m_FeOH_total = 107·(14 + 15)·1 = 3103 mg।"
+      },
+      "steps": {
+        "en": [
+          "Sum m_FeOH_total = 107·(14 + 15)·1 = 3103 mg."
+        ],
+        "hi": [
+          "कुल m_FeOH_total = 107·(14 + 15)·1 = 3103 mg।"
+        ]
+      }
+    },
+    "chemistry-qualitative-analysis-advanced_Q291": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "M₂ = M₁V₁ / V₂ = (14 × 90) / 140 = 9 M.",
+        "hi": "M₂ = M₁V₁ / V₂ = (14 × 90) / 140 = 9 M।"
+      },
+      "steps": {
+        "en": [
+          "M₂ = M₁V₁ / V₂ = (14 × 90) / 140 = 9 M."
+        ],
+        "hi": [
+          "M₂ = M₁V₁ / V₂ = (14 × 90) / 140 = 9 M।"
+        ]
+      }
+    },
+    "chemistry-qualitative-analysis-advanced_Q292": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Ratio m_FeOH'/m_FeOH = 2 × 3 = 6.",
+        "hi": "अनुपात m_FeOH'/m_FeOH = 2 × 3 = 6।"
+      },
+      "steps": {
+        "en": [
+          "Ratio m_FeOH'/m_FeOH = 2 × 3 = 6."
+        ],
+        "hi": [
+          "अनुपात m_FeOH'/m_FeOH = 2 × 3 = 6।"
+        ]
+      }
+    },
+    "chemistry-qualitative-analysis-advanced_Q293": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Ratio m_FeOH'/m_FeOH = 3 × 4 = 12.",
+        "hi": "अनुपात m_FeOH'/m_FeOH = 3 × 4 = 12।"
+      },
+      "steps": {
+        "en": [
+          "Ratio m_FeOH'/m_FeOH = 3 × 4 = 12."
+        ],
+        "hi": [
+          "अनुपात m_FeOH'/m_FeOH = 3 × 4 = 12।"
+        ]
+      }
+    },
+    "chemistry-qualitative-analysis-advanced_Q294": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "B is the limiting reagent (30/2 = 15 < 16). Hence moles of C formed = 15 mol.",
+        "hi": "B सीमांत अभिकर्मक है (30/2 = 15 < 16)। अतः निर्मित C के मोल = 15 mol।"
+      },
+      "steps": {
+        "en": [
+          "B is the limiting reagent (30/2 = 15 < 16). Hence moles of C formed = 15 mol."
+        ],
+        "hi": [
+          "B सीमांत अभिकर्मक है (30/2 = 15 < 16)। अतः निर्मित C के मोल = 15 mol।"
+        ]
+      }
+    },
+    "chemistry-qualitative-analysis-advanced_Q295": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Linear dependence m_FeOH ∝ n_Fe3 gives Δm_FeOH/m_FeOH = 15%.",
+        "hi": "रेखीय निर्भरता m_FeOH ∝ n_Fe3 से Δm_FeOH/m_FeOH = 15%।"
+      },
+      "steps": {
+        "en": [
+          "Linear dependence m_FeOH ∝ n_Fe3 gives Δm_FeOH/m_FeOH = 15%."
+        ],
+        "hi": [
+          "रेखीय निर्भरता m_FeOH ∝ n_Fe3 से Δm_FeOH/m_FeOH = 15%।"
+        ]
+      }
+    },
+    "chemistry-qualitative-analysis-advanced_Q296": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Linear dependence m_FeOH ∝ n_Fe3 gives Δm_FeOH/m_FeOH = 25%.",
+        "hi": "रेखीय निर्भरता m_FeOH ∝ n_Fe3 से Δm_FeOH/m_FeOH = 25%।"
+      },
+      "steps": {
+        "en": [
+          "Linear dependence m_FeOH ∝ n_Fe3 gives Δm_FeOH/m_FeOH = 25%."
+        ],
+        "hi": [
+          "रेखीय निर्भरता m_FeOH ∝ n_Fe3 से Δm_FeOH/m_FeOH = 25%।"
+        ]
+      }
+    },
+    "chemistry-qualitative-analysis-advanced_Q297": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "For 87.5% completion, 3 half-lives elapse: t = 3 × 25 = 75 min.",
+        "hi": "87.5% पूर्ण होने में 3 अर्ध-आयु लगती हैं: t = 3 × 25 = 75 min।"
+      },
+      "steps": {
+        "en": [
+          "For 87.5% completion, 3 half-lives elapse: t = 3 × 25 = 75 min."
+        ],
+        "hi": [
+          "87.5% पूर्ण होने में 3 अर्ध-आयु लगती हैं: t = 3 × 25 = 75 min।"
+        ]
+      }
+    },
+    "chemistry-qualitative-analysis-advanced_Q298": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "m_FeOH₂ - m_FeOH₁ = 107·(2·3 - 1·1) = 535 mg.",
+        "hi": "m_FeOH₂ - m_FeOH₁ = 535 mg।"
+      },
+      "steps": {
+        "en": [
+          "m_FeOH₂ - m_FeOH₁ = 107·(2·3 - 1·1) = 535 mg."
+        ],
+        "hi": [
+          "m_FeOH₂ - m_FeOH₁ = 535 mg।"
+        ]
+      }
+    },
+    "chemistry-qualitative-analysis-advanced_Q299": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "m_FeOH₂ - m_FeOH₁ = 107·(4·3 - 2·1) = 1070 mg.",
+        "hi": "m_FeOH₂ - m_FeOH₁ = 1070 mg।"
+      },
+      "steps": {
+        "en": [
+          "m_FeOH₂ - m_FeOH₁ = 107·(4·3 - 2·1) = 1070 mg."
+        ],
+        "hi": [
+          "m_FeOH₂ - m_FeOH₁ = 1070 mg।"
+        ]
+      }
+    },
+    "chemistry-qualitative-analysis-advanced_Q300": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "By Hess's law, ΔH_net = 170 + 45 − 14 = 201 kJ.",
+        "hi": "हेस के नियम से ΔH_net = 170 + 45 − 14 = 201 kJ।"
+      },
+      "steps": {
+        "en": [
+          "By Hess's law, ΔH_net = 170 + 45 − 14 = 201 kJ."
+        ],
+        "hi": [
+          "हेस के नियम से ΔH_net = 170 + 45 − 14 = 201 kJ।"
+        ]
+      }
+    }
+  }
+};
+})(window);

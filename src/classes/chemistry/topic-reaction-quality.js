@@ -39,12 +39,12 @@ var rules=[
 ["CaCO₃ → CaO + CO₂","Thermal decomposition (calcination) of limestone.","चूना पत्थर का ऊष्मीय अपघटन (निस्तापन)।"],
 ["CaSO₄·½H₂O + 1½H₂O → CaSO₄·2H₂O","Plaster of Paris sets to gypsum by hydration.","जलयोजन से प्लास्टर ऑफ पेरिस जिप्सम बनकर जमता है।"]
 ]},
-{cls:11,id:"chemistry-p-block-advanced",re:/borax|boric acid|aluminium|ammonia|nitric acid|phosphorus|halogen|sulphur|sulfur|group 13|group 14|group 15|group 16|group 17|group 18/i,items:[
+{cls:12,id:"chemistry-p-block-advanced",re:/borax|boric acid|aluminium|ammonia|nitric acid|phosphorus|halogen|sulphur|sulfur|group 13|group 14|group 15|group 16|group 17|group 18/i,items:[
 ["NH₃ + HCl → NH₄Cl","White fumes of ammonium chloride; acid-base reaction.","अमोनियम क्लोराइड के सफेद धुएँ; अम्ल-क्षार अभिक्रिया।"],
 ["2Al + 6HCl → 2AlCl₃ + 3H₂↑","Aluminium reacts with dilute hydrochloric acid.","ऐलुमिनियम तनु हाइड्रोक्लोरिक अम्ल से अभिक्रिया करता है।"],
 ["Cl₂ + 2NaOH → NaCl + NaClO + H₂O","Cold, dilute alkali; hot concentrated alkali gives chlorate instead.","ठंडा, तनु क्षार; गर्म सान्द्र क्षार में क्लोरेट बनता है।"]
 ]},
-{cls:11,id:"chemistry-metallurgy-advanced",re:/metallurgy|roasting|calcination|reduction|extraction|thermite|flux|slag/i,items:[
+{cls:12,id:"chemistry-metallurgy-advanced",re:/metallurgy|roasting|calcination|reduction|extraction|thermite|flux|slag/i,items:[
 ["2ZnS + 3O₂ → 2ZnO + 2SO₂","Roasting of sulphide ore in excess air.","सल्फाइड अयस्क का अधिक वायु में भर्जन।"],
 ["ZnCO₃ → ZnO + CO₂","Calcination of carbonate ore in limited/no air.","कार्बोनेट अयस्क का सीमित/बिना वायु निस्तापन।"],
 ["Fe₂O₃ + 2Al → 2Fe + Al₂O₃","Thermite reduction; highly exothermic; used for rail welding.","थर्माइट अपचयन; अत्यधिक ऊष्माक्षेपी; रेल वेल्डिंग में उपयोग।"]
@@ -54,12 +54,12 @@ var rules=[
 ["Ba²⁺ + SO₄²⁻ → BaSO₄↓","White precipitate insoluble in dilute mineral acids.","सफेद अवक्षेप जो तनु खनिज अम्लों में अघुलनशील है।"],
 ["Fe³⁺ + SCN⁻ ⇌ [FeSCN]²⁺","Blood-red complex in the confirmatory test.","पुष्टिकरण परीक्षण में रक्त-लाल संकुल बनता है।"]
 ]},
-{cls:11,id:"chemistry-polymers-advanced",re:/polymer|addition polymer|condensation polymer|nylon|terylene|bakelite|polythene|PVC/i,items:[
+{cls:12,id:"chemistry-polymers-advanced",re:/polymer|addition polymer|condensation polymer|nylon|terylene|bakelite|polythene|PVC/i,items:[
 ["nCH₂=CH₂ → (−CH₂−CH₂−)ₙ","Polyethene by addition polymerisation; initiator/catalyst and pressure depend on process.","योगात्मक बहुलकीकरण से पॉलीएथीन; आरंभक/उत्प्रेरक और दाब प्रक्रिया पर निर्भर।"],
 ["nCH₂=CHCl → (−CH₂−CHCl−)ₙ","PVC from vinyl chloride by addition polymerisation.","विनाइल क्लोराइड के योगात्मक बहुलकीकरण से PVC।"],
 ["nH₂N(CH₂)₆NH₂ + nHOOC(CH₂)₄COOH → [−NH(CH₂)₆NHCO(CH₂)₄CO−]ₙ + 2nH₂O","Nylon-6,6 by condensation polymerisation; idealised repeat-unit equation.","संघनन बहुलकीकरण से नायलॉन-6,6; आदर्शीकृत पुनरावृत्ति-इकाई समीकरण।"]
 ]},
-{cls:11,id:"chemistry-everyday-life-advanced",re:/soap|detergent|saponification|drug|antacid|antibiotic|analgesic|food preservative/i,items:[
+{cls:12,id:"chemistry-everyday-life-advanced",re:/soap|detergent|saponification|drug|antacid|antibiotic|analgesic|food preservative/i,items:[
 ["C₃H₅(OOCR)₃ + 3NaOH → C₃H₅(OH)₃ + 3RCOONa","Saponification of a triglyceride; forms glycerol and sodium salts of fatty acids (soap).","ट्राइग्लिसराइड का साबुनीकरण; ग्लिसरॉल और वसीय अम्लों के सोडियम लवण (साबुन) बनते हैं।"],
 ["HCl + NaHCO₃ → NaCl + H₂O + CO₂","Representative antacid neutralisation reaction.","प्रतिनिधि एंटासिड उदासीनीकरण अभिक्रिया।"]
 ]},
@@ -290,7 +290,7 @@ q:["What products form in alkaline hydrolysis of a triglyceride?","ट्रा�
 a:["Glycerol and sodium/potassium salts of fatty acids (soap).","ग्लिसरॉल और वसीय अम्लों के सोडियम/पोटैशियम लवण (साबुन)।"]}
 };
 Object.keys(extensionSupport).forEach(function(id){
- var ch=CH.find(function(x){return x.cls===11&&x.subject==='chemistry'&&x.id===id;});
+ var ch=CH.find(function(x){return (x.cls===11||x.cls===12)&&x.subject==='chemistry'&&x.id===id;});
  if(!ch)return;
  var d=extensionSupport[id];
  ch.formulas=d.f.map(function(x){return [B(x[0],x[1]),x[2]];});

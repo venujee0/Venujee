@@ -120,18 +120,20 @@ function specificFor(n,p){
 
 function body(def,t){
  var g=guides[def.n-1],e=examples[def.n-1],p=t.parentEn||t.en,ph=t.parentHi||t.hi,f=t.facetEn||'concept and application',fh=t.facetHi||'अवधारणा एवं अनुप्रयोग',sp=specificFor(def.n,p);
- var intro='<p><b>Core idea.</b> '+esc(p)+'. '+g.en+'</p>';
- var introHi='<p><b>मुख्य विचार।</b> '+esc(ph)+'। '+g.hi+'</p>';
- var detail='<h3>Concept explained in depth</h3><p>'+esc(sp.en)+'</p><p>This topic focuses on '+esc(f)+' for '+esc(p)+'. Relate the definition to the microscopic cause, state the experimental or mathematical conditions, and explain why the observed trend or reaction follows.</p>';
- var detailHi='<h3>अवधारणा की गहरी व्याख्या</h3><p>'+esc(sp.hi)+'</p><p>यह टॉपिक '+esc(ph)+' के लिए '+esc(fh)+' पर केंद्रित है। परिभाषा को सूक्ष्म कारण से जोड़ें, प्रयोगात्मक/गणितीय शर्तें लिखें और बताएँ कि देखी गई प्रवृत्ति या अभिक्रिया क्यों होती है।</p>';
- var method='<h3>Step-by-step method</h3><ol><li>Write the exact species, structure, equation or thermodynamic state involved in '+esc(p)+'.</li><li>List the given data, charge, phase, medium, temperature and pressure wherever relevant.</li><li>Select the governing law or model and define every symbol with its unit.</li><li>Show the intermediate algebra, electron movement or structural reasoning; do not skip the coefficient or sign step.</li><li>Check atom/charge conservation, dimensions, assumptions and limiting cases.</li></ol>';
- var methodHi='<h3>चरणबद्ध हल-विधि</h3><ol><li>'+esc(ph)+' में शामिल कण, संरचना, समीकरण या ऊष्मागतिक अवस्था लिखें।</li><li>दिए आँकड़े, आवेश, अवस्था, माध्यम, ताप और दाब जहाँ लागू हों वहाँ लिखें।</li><li>लागू नियम/मॉडल चुनें और हर संकेत की इकाई सहित परिभाषा दें।</li><li>बीजगणित, इलेक्ट्रॉन गति या संरचनात्मक तर्क के मध्यवर्ती चरण दिखाएँ; गुणांक या चिह्न का चरण न छोड़ें।</li><li>परमाणु/आवेश संरक्षण, विमा, मान्यताएँ और सीमांत स्थितियाँ जाँचें।</li></ol>';
- var solved='<h3>Worked example and interpretation</h3><p><b>Example focus:</b> '+esc(p)+'. '+(sp.exampleEn||e.en)+'</p><p><b>How to transfer the method:</b> identify the same physical/chemical pattern in the question, substitute its data into the topic relation, retain units and verify the meaning of the result.</p>';
- var solvedHi='<h3>हल सहित उदाहरण एवं व्याख्या</h3><p><b>उदाहरण का केंद्र:</b> '+esc(ph)+'। '+(sp.exampleHi||e.hi)+'</p><p><b>विधि को नए प्रश्न में लागू करना:</b> प्रश्न में यही भौतिक/रासायनिक पैटर्न पहचानें, उसके आँकड़े टॉपिक के संबंध में रखें, इकाइयाँ बनाए रखें और परिणाम का अर्थ जाँचें।</p>';
- var formula='<h3>Topic formulae and conditions</h3><p>'+(sp.formula||g.formula)+'</p><p>Use the equation only after checking its definition, units, sign convention and stated assumptions. A formula is not a substitute for identifying the correct chemical species or reaction pathway.</p>';
- var formulaHi='<h3>इस टॉपिक के सूत्र एवं शर्तें</h3><p>'+(sp.formula||g.formula)+'</p><p>सूत्र लगाने से पहले उसकी परिभाषा, इकाइयाँ, चिह्न परिपाटी और मान्यताएँ जाँचें। सही रासायनिक प्रजाति या अभिक्रिया मार्ग पहचानने का स्थान सूत्र नहीं ले सकता।</p>';
- var traps='<h3>Common mistakes and exam depth</h3><ul><li>'+g.trapsEn+'</li><li>Do not round intermediate values too early; retain units through every line.</li><li>For a multi-concept question, state why each model is valid before combining results.</li></ul><p><b>Board:</b> definitions, labelled diagrams, balanced equations and reasoning. <b>JEE Main:</b> direct conceptual and numerical applications. <b>JEE Advanced:</b> linked concepts, exceptions, multiple steps and unfamiliar data. <b>Olympiad:</b> model assumptions, proof-like reasoning and interpretation of experimental evidence.</p>';
- var trapsHi='<h3>सामान्य गलतियाँ एवं परीक्षा स्तर</h3><ul><li>'+g.trapsHi+'</li><li>मध्यवर्ती मानों को जल्दी पूर्णांकित न करें; हर चरण में इकाई रखें।</li><li>बहु-अवधारणा प्रश्न में परिणाम जोड़ने से पहले हर मॉडल की वैधता बताएँ।</li></ul><p><b>Board:</b> परिभाषा, नामांकित चित्र, संतुलित समीकरण और तर्क। <b>JEE Main:</b> सीधा वैचारिक एवं संख्यात्मक अनुप्रयोग। <b>JEE Advanced:</b> जुड़ी अवधारणाएँ, अपवाद, बहु-चरण और नए आँकड़े। <b>Olympiad:</b> मॉडल की मान्यताएँ, प्रमाण-जैसा तर्क और प्रयोगात्मक साक्ष्य की व्याख्या।</p>';
+ var fxTxt=(sp.formula||g.formula);
+ var exEn=(sp.exampleEn||e.en),exHi=(sp.exampleHi||e.hi);
+ var intro='<p><b>Core idea — '+esc(p)+':</b> '+esc(sp.en)+'</p>';
+ var introHi='<p><b>मुख्य विचार — '+esc(ph)+':</b> '+esc(sp.hi)+'</p>';
+ var detail='<h3>Concept explained in depth ('+esc(f)+')</h3><p>'+esc(g.en)+'</p><p>In <b>'+esc(p)+'</b>, focus specifically on <i>'+esc(f)+'</i>: connect the microscopic cause (electronic/molecular interaction) to the macroscopic observable and boundary conditions.</p>';
+ var detailHi='<h3>अवधारणा की गहरी व्याख्या ('+esc(fh)+')</h3><p>'+esc(g.hi)+'</p><p><b>'+esc(ph)+'</b> में मुख्य रूप से <i>'+esc(fh)+'</i> पर ध्यान दें: सूक्ष्म आणविक कारण को प्रेक्षित रासायनिक व्यवहार और सीमा शर्तों से जोड़ें।</p>';
+ var method='<h3>Step-by-step method for '+esc(p)+'</h3><ol><li>Identify the chemical species, phase, and '+esc(f)+' conditions for '+esc(p)+'.</li><li>Apply the governing relation <code>'+esc(fxTxt)+'</code> with consistent SI/chemical units.</li><li>Verify atom/charge balance and limiting behaviour before concluding.</li></ol>';
+ var methodHi='<h3>'+esc(ph)+' के लिए चरणबद्ध विधि</h3><ol><li>'+esc(ph)+' हेतु रासायनिक प्रजाति, अवस्था और '+esc(fh)+' की शर्तें लिखें।</li><li>लागू संबंध <code>'+esc(fxTxt)+'</code> को संगत इकाइयों सहित उपयोग करें।</li><li>अंतिम उत्तर से पहले परमाणु/आवेश संतुलन और सीमांत स्थिति जाँचें।</li></ol>';
+ var solved='<h3>Worked example and interpretation</h3><p><b>'+esc(p)+':</b> '+exEn+'</p>';
+ var solvedHi='<h3>हल सहित उदाहरण एवं व्याख्या</h3><p><b>'+esc(ph)+':</b> '+exHi+'</p>';
+ var formula='<h3>Topic formulae and conditions</h3><p><code>'+esc(fxTxt)+'</code></p>';
+ var formulaHi='<h3>इस टॉपिक के सूत्र एवं शर्तें</h3><p><code>'+esc(fxTxt)+'</code></p>';
+ var traps='<h3>Common mistakes in '+esc(p)+'</h3><ul><li>'+g.trapsEn+'</li><li>When solving '+esc(f)+' problems in '+esc(p)+', verify assumptions and units of <code>'+esc(fxTxt.split(';')[0])+'</code>.</li></ul>';
+ var trapsHi='<h3>'+esc(ph)+' में सामान्य गलतियाँ</h3><ul><li>'+g.trapsHi+'</li><li>'+esc(ph)+' ('+esc(fh)+') के प्रश्नों में <code>'+esc(fxTxt.split(';')[0])+'</code> की मान्यताएँ व इकाइयाँ जाँचें।</li></ul>';
  return B(intro+detail+method+formula+solved+traps,introHi+detailHi+methodHi+formulaHi+solvedHi+trapsHi);
 }
 

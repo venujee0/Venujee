@@ -1,1 +1,12907 @@
-(function(w){'use strict';w.VENU_CHAPTER_MOCK_BANKS=w.VENU_CHAPTER_MOCK_BANKS||{};w.VENU_CHAPTER_MOCK_BANKS["physics-moving-charges-and-magnetism"]={"questions": [{"id": "physics-moving-charges-and-magnetism_Q001", "difficulty": "medium", "question": {"en": "[JEE Adv] A particle is launched at u = 22 m/s at θ = 75° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 22 m/s व θ = 75° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "48.4 m", "hi": "48.4 m"}, {"en": "6.48 m", "hi": "6.48 m"}, {"en": "1.62 m", "hi": "1.62 m"}, {"en": "3.24 m", "hi": "3.24 m"}]}, {"id": "physics-moving-charges-and-magnetism_Q002", "difficulty": "medium", "question": {"en": "[JEE Main] Masses 10 kg and 22 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 10 kg व 22 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "100 N", "hi": "100 N"}, {"en": "149.5 N", "hi": "149.5 N"}, {"en": "137.5 N", "hi": "137.5 N"}, {"en": "160 N", "hi": "160 N"}]}, {"id": "physics-moving-charges-and-magnetism_Q003", "difficulty": "medium", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 8 kg, R = 11 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 8 kg, R = 11 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "484.0 kg·m²", "hi": "484.0 kg·m²"}, {"en": "1210.0 kg·m²", "hi": "1210.0 kg·m²"}, {"en": "242.0 kg·m²", "hi": "242.0 kg·m²"}, {"en": "1452.0 kg·m²", "hi": "1452.0 kg·m²"}]}, {"id": "physics-moving-charges-and-magnetism_Q004", "difficulty": "medium", "question": {"en": "[JEE Main] A reversible Carnot engine works between 1056 K and 251 K. Its maximum efficiency is:", "hi": "[JEE Main] 1056 K व 251 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "23.77%", "hi": "23.77%"}, {"en": "88.73%", "hi": "88.73%"}, {"en": "57.17%", "hi": "57.17%"}, {"en": "76.23%", "hi": "76.23%"}]}, {"id": "physics-moving-charges-and-magnetism_Q005", "difficulty": "medium", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 38 Ω, L = 5 H, C = 8 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 38 Ω, L = 5 H, C = 8 μF) का गुणता कारक Q है:"}, "options": [{"en": "10.4", "hi": "10.4"}, {"en": "35.8", "hi": "35.8"}, {"en": "20.8", "hi": "20.8"}, {"en": "41.6", "hi": "41.6"}]}, {"id": "physics-moving-charges-and-magnetism_Q006", "difficulty": "medium", "question": {"en": "[JEE Main] Sound source (414 Hz) approaches a stationary listener at 70 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 414 Hz ध्वनि स्रोत 70 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "343.32 Hz", "hi": "343.32 Hz"}, {"en": "521.33 Hz", "hi": "521.33 Hz"}, {"en": "539.33 Hz", "hi": "539.33 Hz"}, {"en": "414 Hz", "hi": "414 Hz"}]}, {"id": "physics-moving-charges-and-magnetism_Q007", "difficulty": "medium", "question": {"en": "[Olympiad] Block (1 kg) slides on smooth wedge (3 kg, θ = 45°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 3 kg, 45° वेज पर 1 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "1.429 m/s²", "hi": "1.429 m/s²"}, {"en": "7.071 m/s²", "hi": "7.071 m/s²"}, {"en": "2.5 m/s²", "hi": "2.5 m/s²"}, {"en": "2.858 m/s²", "hi": "2.858 m/s²"}]}, {"id": "physics-moving-charges-and-magnetism_Q008", "difficulty": "medium", "question": {"en": "[JEE Main/Adv] For Moving Charges and Magnetism: if Z = A^5 B^3 / C^4 with % errors 2.7%, 2.7%, 0.5%, maximum % error in Z is:", "hi": "[JEE Main/Adv] गतिमान आवेश तथा चुंबकत्व: यदि Z = A^5 B^3 / C^4 में % त्रुटियाँ क्रमशः 2.7%, 2.7%, 0.5% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "7.4%", "hi": "7.4%"}, {"en": "5.9%", "hi": "5.9%"}, {"en": "25.0%", "hi": "25.0%"}, {"en": "23.6%", "hi": "23.6%"}]}, {"id": "physics-moving-charges-and-magnetism_Q009", "difficulty": "medium", "question": {"en": "[JEE Adv] A particle is launched at u = 47 m/s at θ = 53° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 47 m/s व θ = 53° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "160.02 m", "hi": "160.02 m"}, {"en": "40.01 m", "hi": "40.01 m"}, {"en": "80.01 m", "hi": "80.01 m"}, {"en": "220.9 m", "hi": "220.9 m"}]}, {"id": "physics-moving-charges-and-magnetism_Q010", "difficulty": "medium", "question": {"en": "[JEE Main] Masses 4 kg and 35 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 4 kg व 35 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "195 N", "hi": "195 N"}, {"en": "71.79 N", "hi": "71.79 N"}, {"en": "83.79 N", "hi": "83.79 N"}, {"en": "40 N", "hi": "40 N"}]}, {"id": "physics-moving-charges-and-magnetism_Q011", "difficulty": "medium", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 9 kg, R = 3 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 9 kg, R = 3 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "20.25 kg·m²", "hi": "20.25 kg·m²"}, {"en": "121.5 kg·m²", "hi": "121.5 kg·m²"}, {"en": "40.5 kg·m²", "hi": "40.5 kg·m²"}, {"en": "101.25 kg·m²", "hi": "101.25 kg·m²"}]}, {"id": "physics-moving-charges-and-magnetism_Q012", "difficulty": "medium", "question": {"en": "[JEE Main] A reversible Carnot engine works between 801 K and 352 K. Its maximum efficiency is:", "hi": "[JEE Main] 801 K व 352 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "43.95%", "hi": "43.95%"}, {"en": "56.05%", "hi": "56.05%"}, {"en": "42.04%", "hi": "42.04%"}, {"en": "68.55%", "hi": "68.55%"}]}, {"id": "physics-moving-charges-and-magnetism_Q013", "difficulty": "medium", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 78 Ω, L = 6 H, C = 4 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 78 Ω, L = 6 H, C = 4 μF) का गुणता कारक Q है:"}, "options": [{"en": "7.85", "hi": "7.85"}, {"en": "30.7", "hi": "30.7"}, {"en": "31.4", "hi": "31.4"}, {"en": "15.7", "hi": "15.7"}]}, {"id": "physics-moving-charges-and-magnetism_Q014", "difficulty": "medium", "question": {"en": "[JEE Main] Sound source (320 Hz) approaches a stationary listener at 25 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 320 Hz ध्वनि स्रोत 25 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "345.4 Hz", "hi": "345.4 Hz"}, {"en": "320 Hz", "hi": "320 Hz"}, {"en": "298.08 Hz", "hi": "298.08 Hz"}, {"en": "363.4 Hz", "hi": "363.4 Hz"}]}, {"id": "physics-moving-charges-and-magnetism_Q015", "difficulty": "medium", "question": {"en": "[Olympiad] Block (4 kg) slides on smooth wedge (11 kg, θ = 53°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 11 kg, 53° वेज पर 4 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "1.419 m/s²", "hi": "1.419 m/s²"}, {"en": "2.667 m/s²", "hi": "2.667 m/s²"}, {"en": "7.986 m/s²", "hi": "7.986 m/s²"}, {"en": "2.838 m/s²", "hi": "2.838 m/s²"}]}, {"id": "physics-moving-charges-and-magnetism_Q016", "difficulty": "medium", "question": {"en": "[JEE Main/Adv] For Moving Charges and Magnetism: if Z = A^2 B^4 / C^2 with % errors 2.7%, 1.3%, 0.4%, maximum % error in Z is:", "hi": "[JEE Main/Adv] गतिमान आवेश तथा चुंबकत्व: यदि Z = A^2 B^4 / C^2 में % त्रुटियाँ क्रमशः 2.7%, 1.3%, 0.4% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "1.0%", "hi": "1.0%"}, {"en": "11.4%", "hi": "11.4%"}, {"en": "4.4%", "hi": "4.4%"}, {"en": "12.8%", "hi": "12.8%"}]}, {"id": "physics-moving-charges-and-magnetism_Q017", "difficulty": "medium", "question": {"en": "[JEE Adv] A particle is launched at u = 52 m/s at θ = 37° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 52 m/s व θ = 37° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "344.94 m", "hi": "344.94 m"}, {"en": "172.47 m", "hi": "172.47 m"}, {"en": "270.4 m", "hi": "270.4 m"}, {"en": "86.23 m", "hi": "86.23 m"}]}, {"id": "physics-moving-charges-and-magnetism_Q018", "difficulty": "medium", "question": {"en": "[JEE Main] Masses 17 kg and 28 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 17 kg व 28 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "211.56 N", "hi": "211.56 N"}, {"en": "225 N", "hi": "225 N"}, {"en": "223.56 N", "hi": "223.56 N"}, {"en": "170 N", "hi": "170 N"}]}, {"id": "physics-moving-charges-and-magnetism_Q019", "difficulty": "medium", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 8 kg, R = 10 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 8 kg, R = 10 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "200.0 kg·m²", "hi": "200.0 kg·m²"}, {"en": "1000.0 kg·m²", "hi": "1000.0 kg·m²"}, {"en": "1200.0 kg·m²", "hi": "1200.0 kg·m²"}, {"en": "400.0 kg·m²", "hi": "400.0 kg·m²"}]}, {"id": "physics-moving-charges-and-magnetism_Q020", "difficulty": "medium", "question": {"en": "[JEE Main] A reversible Carnot engine works between 544 K and 337 K. Its maximum efficiency is:", "hi": "[JEE Main] 544 K व 337 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "61.95%", "hi": "61.95%"}, {"en": "50.55%", "hi": "50.55%"}, {"en": "38.05%", "hi": "38.05%"}, {"en": "28.54%", "hi": "28.54%"}]}, {"id": "physics-moving-charges-and-magnetism_Q021", "difficulty": "medium", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 14 Ω, L = 5 H, C = 10 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 14 Ω, L = 5 H, C = 10 μF) का गुणता कारक Q है:"}, "options": [{"en": "25.25", "hi": "25.25"}, {"en": "50.51", "hi": "50.51"}, {"en": "65.51", "hi": "65.51"}, {"en": "101.02", "hi": "101.02"}]}, {"id": "physics-moving-charges-and-magnetism_Q022", "difficulty": "medium", "question": {"en": "[JEE Main] Sound source (427 Hz) approaches a stationary listener at 19 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 427 Hz ध्वनि स्रोत 19 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "470.27 Hz", "hi": "470.27 Hz"}, {"en": "404.4 Hz", "hi": "404.4 Hz"}, {"en": "452.27 Hz", "hi": "452.27 Hz"}, {"en": "427 Hz", "hi": "427 Hz"}]}, {"id": "physics-moving-charges-and-magnetism_Q023", "difficulty": "medium", "question": {"en": "[Olympiad] Block (5 kg) slides on smooth wedge (14 kg, θ = 45°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 14 kg, 45° वेज पर 5 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "2.632 m/s²", "hi": "2.632 m/s²"}, {"en": "7.071 m/s²", "hi": "7.071 m/s²"}, {"en": "1.515 m/s²", "hi": "1.515 m/s²"}, {"en": "3.03 m/s²", "hi": "3.03 m/s²"}]}, {"id": "physics-moving-charges-and-magnetism_Q024", "difficulty": "medium", "question": {"en": "[JEE Main/Adv] For Moving Charges and Magnetism: if Z = A^6 B^3 / C^2 with % errors 0.7%, 0.7%, 2.8%, maximum % error in Z is:", "hi": "[JEE Main/Adv] गतिमान आवेश तथा चुंबकत्व: यदि Z = A^6 B^3 / C^2 में % त्रुटियाँ क्रमशः 0.7%, 0.7%, 2.8% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "13.3%", "hi": "13.3%"}, {"en": "4.2%", "hi": "4.2%"}, {"en": "7.7%", "hi": "7.7%"}, {"en": "11.9%", "hi": "11.9%"}]}, {"id": "physics-moving-charges-and-magnetism_Q025", "difficulty": "medium", "question": {"en": "[JEE Adv] A particle is launched at u = 14 m/s at θ = 37° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 14 m/s व θ = 37° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "19.6 m", "hi": "19.6 m"}, {"en": "25.0 m", "hi": "25.0 m"}, {"en": "6.25 m", "hi": "6.25 m"}, {"en": "12.5 m", "hi": "12.5 m"}]}, {"id": "physics-moving-charges-and-magnetism_Q026", "difficulty": "medium", "question": {"en": "[JEE Main] Masses 11 kg and 36 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 11 kg व 36 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "168.51 N", "hi": "168.51 N"}, {"en": "180.51 N", "hi": "180.51 N"}, {"en": "110 N", "hi": "110 N"}, {"en": "235 N", "hi": "235 N"}]}, {"id": "physics-moving-charges-and-magnetism_Q027", "difficulty": "medium", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 13 kg, R = 11 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 13 kg, R = 11 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "393.25 kg·m²", "hi": "393.25 kg·m²"}, {"en": "786.5 kg·m²", "hi": "786.5 kg·m²"}, {"en": "1966.25 kg·m²", "hi": "1966.25 kg·m²"}, {"en": "2359.5 kg·m²", "hi": "2359.5 kg·m²"}]}, {"id": "physics-moving-charges-and-magnetism_Q028", "difficulty": "medium", "question": {"en": "[JEE Main] A reversible Carnot engine works between 1175 K and 225 K. Its maximum efficiency is:", "hi": "[JEE Main] 1175 K व 225 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "19.15%", "hi": "19.15%"}, {"en": "80.85%", "hi": "80.85%"}, {"en": "93.35%", "hi": "93.35%"}, {"en": "60.64%", "hi": "60.64%"}]}, {"id": "physics-moving-charges-and-magnetism_Q029", "difficulty": "medium", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 41 Ω, L = 3 H, C = 4 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 41 Ω, L = 3 H, C = 4 μF) का गुणता कारक Q है:"}, "options": [{"en": "10.56", "hi": "10.56"}, {"en": "21.12", "hi": "21.12"}, {"en": "36.12", "hi": "36.12"}, {"en": "42.24", "hi": "42.24"}]}, {"id": "physics-moving-charges-and-magnetism_Q030", "difficulty": "medium", "question": {"en": "[JEE Main] Sound source (587 Hz) approaches a stationary listener at 55 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 587 Hz ध्वनि स्रोत 55 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "700.28 Hz", "hi": "700.28 Hz"}, {"en": "587 Hz", "hi": "587 Hz"}, {"en": "505.27 Hz", "hi": "505.27 Hz"}, {"en": "718.28 Hz", "hi": "718.28 Hz"}]}, {"id": "physics-moving-charges-and-magnetism_Q031", "difficulty": "medium", "question": {"en": "[Olympiad] Block (1 kg) slides on smooth wedge (4 kg, θ = 45°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 4 kg, 45° वेज पर 1 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "7.071 m/s²", "hi": "7.071 m/s²"}, {"en": "1.111 m/s²", "hi": "1.111 m/s²"}, {"en": "2.0 m/s²", "hi": "2.0 m/s²"}, {"en": "2.222 m/s²", "hi": "2.222 m/s²"}]}, {"id": "physics-moving-charges-and-magnetism_Q032", "difficulty": "medium", "question": {"en": "[JEE Main/Adv] For Moving Charges and Magnetism: if Z = A^5 B^4 / C^1 with % errors 1.6%, 0.9%, 0.5%, maximum % error in Z is:", "hi": "[JEE Main/Adv] गतिमान आवेश तथा चुंबकत्व: यदि Z = A^5 B^4 / C^1 में % त्रुटियाँ क्रमशः 1.6%, 0.9%, 0.5% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "12.1%", "hi": "12.1%"}, {"en": "13.5%", "hi": "13.5%"}, {"en": "4.9%", "hi": "4.9%"}, {"en": "3.0%", "hi": "3.0%"}]}, {"id": "physics-moving-charges-and-magnetism_Q033", "difficulty": "medium", "question": {"en": "[JEE Adv] A particle is launched at u = 41 m/s at θ = 53° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 41 m/s व θ = 53° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "60.88 m", "hi": "60.88 m"}, {"en": "30.44 m", "hi": "30.44 m"}, {"en": "121.76 m", "hi": "121.76 m"}, {"en": "168.1 m", "hi": "168.1 m"}]}, {"id": "physics-moving-charges-and-magnetism_Q034", "difficulty": "medium", "question": {"en": "[JEE Main] Masses 7 kg and 19 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 7 kg व 19 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "70 N", "hi": "70 N"}, {"en": "102.31 N", "hi": "102.31 N"}, {"en": "130 N", "hi": "130 N"}, {"en": "114.31 N", "hi": "114.31 N"}]}, {"id": "physics-moving-charges-and-magnetism_Q035", "difficulty": "medium", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 18 kg, R = 5 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 18 kg, R = 5 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "225.0 kg·m²", "hi": "225.0 kg·m²"}, {"en": "675.0 kg·m²", "hi": "675.0 kg·m²"}, {"en": "562.5 kg·m²", "hi": "562.5 kg·m²"}, {"en": "112.5 kg·m²", "hi": "112.5 kg·m²"}]}, {"id": "physics-moving-charges-and-magnetism_Q036", "difficulty": "medium", "question": {"en": "[JEE Main] A reversible Carnot engine works between 827 K and 209 K. Its maximum efficiency is:", "hi": "[JEE Main] 827 K व 209 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "74.73%", "hi": "74.73%"}, {"en": "87.23%", "hi": "87.23%"}, {"en": "56.05%", "hi": "56.05%"}, {"en": "25.27%", "hi": "25.27%"}]}, {"id": "physics-moving-charges-and-magnetism_Q037", "difficulty": "medium", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 33 Ω, L = 5 H, C = 1 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 33 Ω, L = 5 H, C = 1 μF) का गुणता कारक Q है:"}, "options": [{"en": "33.88", "hi": "33.88"}, {"en": "67.76", "hi": "67.76"}, {"en": "82.76", "hi": "82.76"}, {"en": "135.52", "hi": "135.52"}]}, {"id": "physics-moving-charges-and-magnetism_Q038", "difficulty": "medium", "question": {"en": "[JEE Main] Sound source (473 Hz) approaches a stationary listener at 72 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 473 Hz ध्वनि स्रोत 72 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "618.07 Hz", "hi": "618.07 Hz"}, {"en": "600.07 Hz", "hi": "600.07 Hz"}, {"en": "473 Hz", "hi": "473 Hz"}, {"en": "390.34 Hz", "hi": "390.34 Hz"}]}, {"id": "physics-moving-charges-and-magnetism_Q039", "difficulty": "medium", "question": {"en": "[Olympiad] Block (3 kg) slides on smooth wedge (12 kg, θ = 45°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 12 kg, 45° वेज पर 3 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "2.0 m/s²", "hi": "2.0 m/s²"}, {"en": "2.222 m/s²", "hi": "2.222 m/s²"}, {"en": "7.071 m/s²", "hi": "7.071 m/s²"}, {"en": "1.111 m/s²", "hi": "1.111 m/s²"}]}, {"id": "physics-moving-charges-and-magnetism_Q040", "difficulty": "medium", "question": {"en": "[JEE Main/Adv] For Moving Charges and Magnetism: if Z = A^2 B^1 / C^2 with % errors 2.0%, 2.2%, 0.3%, maximum % error in Z is:", "hi": "[JEE Main/Adv] गतिमान आवेश तथा चुंबकत्व: यदि Z = A^2 B^1 / C^2 में % त्रुटियाँ क्रमशः 2.0%, 2.2%, 0.3% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "4.5%", "hi": "4.5%"}, {"en": "8.2%", "hi": "8.2%"}, {"en": "6.8%", "hi": "6.8%"}, {"en": "2.4%", "hi": "2.4%"}]}, {"id": "physics-moving-charges-and-magnetism_Q041", "difficulty": "medium", "question": {"en": "[JEE Adv] A particle is launched at u = 52 m/s at θ = 30° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 52 m/s व θ = 30° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "101.4 m", "hi": "101.4 m"}, {"en": "270.4 m", "hi": "270.4 m"}, {"en": "202.8 m", "hi": "202.8 m"}, {"en": "405.6 m", "hi": "405.6 m"}]}, {"id": "physics-moving-charges-and-magnetism_Q042", "difficulty": "medium", "question": {"en": "[JEE Main] Masses 9 kg and 39 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 9 kg व 39 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "146.25 N", "hi": "146.25 N"}, {"en": "240 N", "hi": "240 N"}, {"en": "158.25 N", "hi": "158.25 N"}, {"en": "90 N", "hi": "90 N"}]}, {"id": "physics-moving-charges-and-magnetism_Q043", "difficulty": "medium", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 3 kg, R = 7 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 3 kg, R = 7 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "220.5 kg·m²", "hi": "220.5 kg·m²"}, {"en": "36.75 kg·m²", "hi": "36.75 kg·m²"}, {"en": "73.5 kg·m²", "hi": "73.5 kg·m²"}, {"en": "183.75 kg·m²", "hi": "183.75 kg·m²"}]}, {"id": "physics-moving-charges-and-magnetism_Q044", "difficulty": "medium", "question": {"en": "[JEE Main] A reversible Carnot engine works between 511 K and 398 K. Its maximum efficiency is:", "hi": "[JEE Main] 511 K व 398 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "77.89%", "hi": "77.89%"}, {"en": "22.11%", "hi": "22.11%"}, {"en": "16.58%", "hi": "16.58%"}, {"en": "34.61%", "hi": "34.61%"}]}, {"id": "physics-moving-charges-and-magnetism_Q045", "difficulty": "medium", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 58 Ω, L = 6 H, C = 16 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 58 Ω, L = 6 H, C = 16 μF) का गुणता कारक Q है:"}, "options": [{"en": "25.56", "hi": "25.56"}, {"en": "5.28", "hi": "5.28"}, {"en": "21.12", "hi": "21.12"}, {"en": "10.56", "hi": "10.56"}]}, {"id": "physics-moving-charges-and-magnetism_Q046", "difficulty": "medium", "question": {"en": "[JEE Main] Sound source (878 Hz) approaches a stationary listener at 16 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 878 Hz ध्वनि स्रोत 16 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "939.36 Hz", "hi": "939.36 Hz"}, {"en": "838.54 Hz", "hi": "838.54 Hz"}, {"en": "921.36 Hz", "hi": "921.36 Hz"}, {"en": "878 Hz", "hi": "878 Hz"}]}, {"id": "physics-moving-charges-and-magnetism_Q047", "difficulty": "medium", "question": {"en": "[Olympiad] Block (3 kg) slides on smooth wedge (9 kg, θ = 45°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 9 kg, 45° वेज पर 3 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "7.071 m/s²", "hi": "7.071 m/s²"}, {"en": "2.5 m/s²", "hi": "2.5 m/s²"}, {"en": "2.858 m/s²", "hi": "2.858 m/s²"}, {"en": "1.429 m/s²", "hi": "1.429 m/s²"}]}, {"id": "physics-moving-charges-and-magnetism_Q048", "difficulty": "medium", "question": {"en": "[JEE Main/Adv] For Moving Charges and Magnetism: if Z = A^4 B^3 / C^3 with % errors 3.4%, 3.5%, 1.4%, maximum % error in Z is:", "hi": "[JEE Main/Adv] गतिमान आवेश तथा चुंबकत्व: यदि Z = A^4 B^3 / C^3 में % त्रुटियाँ क्रमशः 3.4%, 3.5%, 1.4% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "7.3%", "hi": "7.3%"}, {"en": "28.3%", "hi": "28.3%"}, {"en": "29.7%", "hi": "29.7%"}, {"en": "8.3%", "hi": "8.3%"}]}, {"id": "physics-moving-charges-and-magnetism_Q049", "difficulty": "medium", "question": {"en": "[JEE Adv] A particle is launched at u = 65 m/s at θ = 53° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 65 m/s व θ = 53° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "76.51 m", "hi": "76.51 m"}, {"en": "422.5 m", "hi": "422.5 m"}, {"en": "153.02 m", "hi": "153.02 m"}, {"en": "306.04 m", "hi": "306.04 m"}]}, {"id": "physics-moving-charges-and-magnetism_Q050", "difficulty": "medium", "question": {"en": "[JEE Main] Masses 15 kg and 30 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 15 kg व 30 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "200.0 N", "hi": "200.0 N"}, {"en": "225 N", "hi": "225 N"}, {"en": "150 N", "hi": "150 N"}, {"en": "212.0 N", "hi": "212.0 N"}]}, {"id": "physics-moving-charges-and-magnetism_Q051", "difficulty": "medium", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 21 kg, R = 9 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 21 kg, R = 9 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "2126.25 kg·m²", "hi": "2126.25 kg·m²"}, {"en": "2551.5 kg·m²", "hi": "2551.5 kg·m²"}, {"en": "425.25 kg·m²", "hi": "425.25 kg·m²"}, {"en": "850.5 kg·m²", "hi": "850.5 kg·m²"}]}, {"id": "physics-moving-charges-and-magnetism_Q052", "difficulty": "medium", "question": {"en": "[JEE Main] A reversible Carnot engine works between 935 K and 397 K. Its maximum efficiency is:", "hi": "[JEE Main] 935 K व 397 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "42.46%", "hi": "42.46%"}, {"en": "43.16%", "hi": "43.16%"}, {"en": "70.04%", "hi": "70.04%"}, {"en": "57.54%", "hi": "57.54%"}]}, {"id": "physics-moving-charges-and-magnetism_Q053", "difficulty": "medium", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 38 Ω, L = 5 H, C = 1 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 38 Ω, L = 5 H, C = 1 μF) का गुणता कारक Q है:"}, "options": [{"en": "58.84", "hi": "58.84"}, {"en": "117.68", "hi": "117.68"}, {"en": "73.84", "hi": "73.84"}, {"en": "29.42", "hi": "29.42"}]}, {"id": "physics-moving-charges-and-magnetism_Q054", "difficulty": "medium", "question": {"en": "[JEE Main] Sound source (378 Hz) approaches a stationary listener at 10 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 378 Hz ध्वनि स्रोत 10 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "367.2 Hz", "hi": "367.2 Hz"}, {"en": "378 Hz", "hi": "378 Hz"}, {"en": "407.45 Hz", "hi": "407.45 Hz"}, {"en": "389.45 Hz", "hi": "389.45 Hz"}]}, {"id": "physics-moving-charges-and-magnetism_Q055", "difficulty": "medium", "question": {"en": "[Olympiad] Block (4 kg) slides on smooth wedge (15 kg, θ = 30°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 15 kg, 30° वेज पर 4 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "2.105 m/s²", "hi": "2.105 m/s²"}, {"en": "2.166 m/s²", "hi": "2.166 m/s²"}, {"en": "1.083 m/s²", "hi": "1.083 m/s²"}, {"en": "5.0 m/s²", "hi": "5.0 m/s²"}]}, {"id": "physics-moving-charges-and-magnetism_Q056", "difficulty": "medium", "question": {"en": "[JEE Main/Adv] For Moving Charges and Magnetism: if Z = A^2 B^1 / C^2 with % errors 0.3%, 2.0%, 0.5%, maximum % error in Z is:", "hi": "[JEE Main/Adv] गतिमान आवेश तथा चुंबकत्व: यदि Z = A^2 B^1 / C^2 में % त्रुटियाँ क्रमशः 0.3%, 2.0%, 0.5% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "2.8%", "hi": "2.8%"}, {"en": "0.4%", "hi": "0.4%"}, {"en": "3.6%", "hi": "3.6%"}, {"en": "5.0%", "hi": "5.0%"}]}, {"id": "physics-moving-charges-and-magnetism_Q057", "difficulty": "medium", "question": {"en": "[JEE Adv] A particle is launched at u = 30 m/s at θ = 30° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 30 m/s व θ = 30° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "33.75 m", "hi": "33.75 m"}, {"en": "90.0 m", "hi": "90.0 m"}, {"en": "135.0 m", "hi": "135.0 m"}, {"en": "67.5 m", "hi": "67.5 m"}]}, {"id": "physics-moving-charges-and-magnetism_Q058", "difficulty": "medium", "question": {"en": "[JEE Main] Masses 16 kg and 42 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 16 kg व 42 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "231.72 N", "hi": "231.72 N"}, {"en": "290 N", "hi": "290 N"}, {"en": "243.72 N", "hi": "243.72 N"}, {"en": "160 N", "hi": "160 N"}]}, {"id": "physics-moving-charges-and-magnetism_Q059", "difficulty": "medium", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 23 kg, R = 9 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 23 kg, R = 9 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "931.5 kg·m²", "hi": "931.5 kg·m²"}, {"en": "465.75 kg·m²", "hi": "465.75 kg·m²"}, {"en": "2328.75 kg·m²", "hi": "2328.75 kg·m²"}, {"en": "2794.5 kg·m²", "hi": "2794.5 kg·m²"}]}, {"id": "physics-moving-charges-and-magnetism_Q060", "difficulty": "medium", "question": {"en": "[JEE Main] A reversible Carnot engine works between 845 K and 245 K. Its maximum efficiency is:", "hi": "[JEE Main] 845 K व 245 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "28.99%", "hi": "28.99%"}, {"en": "83.51%", "hi": "83.51%"}, {"en": "53.26%", "hi": "53.26%"}, {"en": "71.01%", "hi": "71.01%"}]}, {"id": "physics-moving-charges-and-magnetism_Q061", "difficulty": "hard", "question": {"en": "[JEE Main] Sound source (577 Hz) approaches a stationary listener at 28 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 577 Hz ध्वनि स्रोत 28 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "577 Hz", "hi": "577 Hz"}, {"en": "646.78 Hz", "hi": "646.78 Hz"}, {"en": "628.78 Hz", "hi": "628.78 Hz"}, {"en": "533.1 Hz", "hi": "533.1 Hz"}]}, {"id": "physics-moving-charges-and-magnetism_Q062", "difficulty": "hard", "question": {"en": "[Olympiad] Block (4 kg) slides on smooth wedge (6 kg, θ = 30°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 6 kg, 30° वेज पर 4 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "4.948 m/s²", "hi": "4.948 m/s²"}, {"en": "4.0 m/s²", "hi": "4.0 m/s²"}, {"en": "2.474 m/s²", "hi": "2.474 m/s²"}, {"en": "5.0 m/s²", "hi": "5.0 m/s²"}]}, {"id": "physics-moving-charges-and-magnetism_Q063", "difficulty": "hard", "question": {"en": "[JEE Main/Adv] For Moving Charges and Magnetism: if Z = A^2 B^2 / C^3 with % errors 2.4%, 0.9%, 3.3%, maximum % error in Z is:", "hi": "[JEE Main/Adv] गतिमान आवेश तथा चुंबकत्व: यदि Z = A^2 B^2 / C^3 में % त्रुटियाँ क्रमशः 2.4%, 0.9%, 3.3% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "6.6%", "hi": "6.6%"}, {"en": "16.5%", "hi": "16.5%"}, {"en": "17.9%", "hi": "17.9%"}, {"en": "12.9%", "hi": "12.9%"}]}, {"id": "physics-moving-charges-and-magnetism_Q064", "difficulty": "hard", "question": {"en": "[JEE Adv] A particle is launched at u = 41 m/s at θ = 37° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 41 m/s व θ = 37° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "168.1 m", "hi": "168.1 m"}, {"en": "214.44 m", "hi": "214.44 m"}, {"en": "53.61 m", "hi": "53.61 m"}, {"en": "107.22 m", "hi": "107.22 m"}]}, {"id": "physics-moving-charges-and-magnetism_Q065", "difficulty": "hard", "question": {"en": "[JEE Main] Masses 16 kg and 40 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 16 kg व 40 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "160 N", "hi": "160 N"}, {"en": "240.57 N", "hi": "240.57 N"}, {"en": "280 N", "hi": "280 N"}, {"en": "228.57 N", "hi": "228.57 N"}]}, {"id": "physics-moving-charges-and-magnetism_Q066", "difficulty": "hard", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 5 kg, R = 12 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 5 kg, R = 12 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "360.0 kg·m²", "hi": "360.0 kg·m²"}, {"en": "180.0 kg·m²", "hi": "180.0 kg·m²"}, {"en": "1080.0 kg·m²", "hi": "1080.0 kg·m²"}, {"en": "900.0 kg·m²", "hi": "900.0 kg·m²"}]}, {"id": "physics-moving-charges-and-magnetism_Q067", "difficulty": "hard", "question": {"en": "[JEE Main] A reversible Carnot engine works between 892 K and 241 K. Its maximum efficiency is:", "hi": "[JEE Main] 892 K व 241 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "85.48%", "hi": "85.48%"}, {"en": "54.73%", "hi": "54.73%"}, {"en": "72.98%", "hi": "72.98%"}, {"en": "27.02%", "hi": "27.02%"}]}, {"id": "physics-moving-charges-and-magnetism_Q068", "difficulty": "hard", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 49 Ω, L = 1 H, C = 2 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 49 Ω, L = 1 H, C = 2 μF) का गुणता कारक Q है:"}, "options": [{"en": "14.43", "hi": "14.43"}, {"en": "29.43", "hi": "29.43"}, {"en": "7.21", "hi": "7.21"}, {"en": "28.86", "hi": "28.86"}]}, {"id": "physics-moving-charges-and-magnetism_Q069", "difficulty": "hard", "question": {"en": "[JEE Main] Sound source (896 Hz) approaches a stationary listener at 78 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 896 Hz ध्वनि स्रोत 78 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "896 Hz", "hi": "896 Hz"}, {"en": "728.8 Hz", "hi": "728.8 Hz"}, {"en": "1162.75 Hz", "hi": "1162.75 Hz"}, {"en": "1180.75 Hz", "hi": "1180.75 Hz"}]}, {"id": "physics-moving-charges-and-magnetism_Q070", "difficulty": "hard", "question": {"en": "[Olympiad] Block (1 kg) slides on smooth wedge (15 kg, θ = 60°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 15 kg, 60° वेज पर 1 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "0.55 m/s²", "hi": "0.55 m/s²"}, {"en": "0.625 m/s²", "hi": "0.625 m/s²"}, {"en": "8.66 m/s²", "hi": "8.66 m/s²"}, {"en": "0.275 m/s²", "hi": "0.275 m/s²"}]}, {"id": "physics-moving-charges-and-magnetism_Q071", "difficulty": "hard", "question": {"en": "[JEE Main/Adv] For Moving Charges and Magnetism: if Z = A^1 B^5 / C^2 with % errors 1.4%, 1.4%, 1.4%, maximum % error in Z is:", "hi": "[JEE Main/Adv] गतिमान आवेश तथा चुंबकत्व: यदि Z = A^1 B^5 / C^2 में % त्रुटियाँ क्रमशः 1.4%, 1.4%, 1.4% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "4.2%", "hi": "4.2%"}, {"en": "2.8%", "hi": "2.8%"}, {"en": "12.6%", "hi": "12.6%"}, {"en": "11.2%", "hi": "11.2%"}]}, {"id": "physics-moving-charges-and-magnetism_Q072", "difficulty": "hard", "question": {"en": "[JEE Adv] A particle is launched at u = 49 m/s at θ = 75° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 49 m/s व θ = 75° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "240.1 m", "hi": "240.1 m"}, {"en": "8.04 m", "hi": "8.04 m"}, {"en": "32.16 m", "hi": "32.16 m"}, {"en": "16.08 m", "hi": "16.08 m"}]}, {"id": "physics-moving-charges-and-magnetism_Q073", "difficulty": "hard", "question": {"en": "[JEE Main] Masses 5 kg and 37 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 5 kg व 37 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "100.1 N", "hi": "100.1 N"}, {"en": "50 N", "hi": "50 N"}, {"en": "210 N", "hi": "210 N"}, {"en": "88.1 N", "hi": "88.1 N"}]}, {"id": "physics-moving-charges-and-magnetism_Q074", "difficulty": "hard", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 2 kg, R = 6 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 2 kg, R = 6 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "90.0 kg·m²", "hi": "90.0 kg·m²"}, {"en": "108.0 kg·m²", "hi": "108.0 kg·m²"}, {"en": "36.0 kg·m²", "hi": "36.0 kg·m²"}, {"en": "18.0 kg·m²", "hi": "18.0 kg·m²"}]}, {"id": "physics-moving-charges-and-magnetism_Q075", "difficulty": "hard", "question": {"en": "[JEE Main] A reversible Carnot engine works between 469 K and 316 K. Its maximum efficiency is:", "hi": "[JEE Main] 469 K व 316 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "32.62%", "hi": "32.62%"}, {"en": "45.12%", "hi": "45.12%"}, {"en": "67.38%", "hi": "67.38%"}, {"en": "24.46%", "hi": "24.46%"}]}, {"id": "physics-moving-charges-and-magnetism_Q076", "difficulty": "hard", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 64 Ω, L = 9 H, C = 8 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 64 Ω, L = 9 H, C = 8 μF) का गुणता कारक Q है:"}, "options": [{"en": "16.57", "hi": "16.57"}, {"en": "8.29", "hi": "8.29"}, {"en": "33.14", "hi": "33.14"}, {"en": "31.57", "hi": "31.57"}]}, {"id": "physics-moving-charges-and-magnetism_Q077", "difficulty": "hard", "question": {"en": "[JEE Main] Sound source (534 Hz) approaches a stationary listener at 56 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 534 Hz ध्वनि स्रोत 56 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "657.3 Hz", "hi": "657.3 Hz"}, {"en": "639.3 Hz", "hi": "639.3 Hz"}, {"en": "458.48 Hz", "hi": "458.48 Hz"}, {"en": "534 Hz", "hi": "534 Hz"}]}, {"id": "physics-moving-charges-and-magnetism_Q078", "difficulty": "hard", "question": {"en": "[Olympiad] Block (2 kg) slides on smooth wedge (2 kg, θ = 45°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 2 kg, 45° वेज पर 2 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "5.0 m/s²", "hi": "5.0 m/s²"}, {"en": "3.333 m/s²", "hi": "3.333 m/s²"}, {"en": "6.666 m/s²", "hi": "6.666 m/s²"}, {"en": "7.071 m/s²", "hi": "7.071 m/s²"}]}, {"id": "physics-moving-charges-and-magnetism_Q079", "difficulty": "hard", "question": {"en": "[JEE Main/Adv] For Moving Charges and Magnetism: if Z = A^6 B^1 / C^1 with % errors 2.9%, 3.3%, 1.8%, maximum % error in Z is:", "hi": "[JEE Main/Adv] गतिमान आवेश तथा चुंबकत्व: यदि Z = A^6 B^1 / C^1 में % त्रुटियाँ क्रमशः 2.9%, 3.3%, 1.8% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "23.9%", "hi": "23.9%"}, {"en": "15.9%", "hi": "15.9%"}, {"en": "22.5%", "hi": "22.5%"}, {"en": "8.0%", "hi": "8.0%"}]}, {"id": "physics-moving-charges-and-magnetism_Q080", "difficulty": "hard", "question": {"en": "[JEE Adv] A particle is launched at u = 31 m/s at θ = 60° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 31 m/s व θ = 60° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "48.06 m", "hi": "48.06 m"}, {"en": "12.02 m", "hi": "12.02 m"}, {"en": "96.1 m", "hi": "96.1 m"}, {"en": "24.03 m", "hi": "24.03 m"}]}, {"id": "physics-moving-charges-and-magnetism_Q081", "difficulty": "hard", "question": {"en": "[JEE Main] Masses 10 kg and 33 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 10 kg व 33 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "100 N", "hi": "100 N"}, {"en": "153.49 N", "hi": "153.49 N"}, {"en": "165.49 N", "hi": "165.49 N"}, {"en": "215 N", "hi": "215 N"}]}, {"id": "physics-moving-charges-and-magnetism_Q082", "difficulty": "hard", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 2 kg, R = 5 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 2 kg, R = 5 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "75.0 kg·m²", "hi": "75.0 kg·m²"}, {"en": "12.5 kg·m²", "hi": "12.5 kg·m²"}, {"en": "62.5 kg·m²", "hi": "62.5 kg·m²"}, {"en": "25.0 kg·m²", "hi": "25.0 kg·m²"}]}, {"id": "physics-moving-charges-and-magnetism_Q083", "difficulty": "hard", "question": {"en": "[JEE Main] A reversible Carnot engine works between 682 K and 309 K. Its maximum efficiency is:", "hi": "[JEE Main] 682 K व 309 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "41.02%", "hi": "41.02%"}, {"en": "67.19%", "hi": "67.19%"}, {"en": "54.69%", "hi": "54.69%"}, {"en": "45.31%", "hi": "45.31%"}]}, {"id": "physics-moving-charges-and-magnetism_Q084", "difficulty": "hard", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 71 Ω, L = 6 H, C = 4 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 71 Ω, L = 6 H, C = 4 μF) का गुणता कारक Q है:"}, "options": [{"en": "32.25", "hi": "32.25"}, {"en": "17.25", "hi": "17.25"}, {"en": "8.62", "hi": "8.62"}, {"en": "34.5", "hi": "34.5"}]}, {"id": "physics-moving-charges-and-magnetism_Q085", "difficulty": "hard", "question": {"en": "[JEE Main] Sound source (829 Hz) approaches a stationary listener at 19 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 829 Hz ध्वनि स्रोत 19 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "878.07 Hz", "hi": "878.07 Hz"}, {"en": "896.07 Hz", "hi": "896.07 Hz"}, {"en": "829 Hz", "hi": "829 Hz"}, {"en": "785.13 Hz", "hi": "785.13 Hz"}]}, {"id": "physics-moving-charges-and-magnetism_Q086", "difficulty": "hard", "question": {"en": "[Olympiad] Block (5 kg) slides on smooth wedge (11 kg, θ = 53°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 11 kg, 53° वेज पर 5 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "3.388 m/s²", "hi": "3.388 m/s²"}, {"en": "7.986 m/s²", "hi": "7.986 m/s²"}, {"en": "1.694 m/s²", "hi": "1.694 m/s²"}, {"en": "3.125 m/s²", "hi": "3.125 m/s²"}]}, {"id": "physics-moving-charges-and-magnetism_Q087", "difficulty": "hard", "question": {"en": "[JEE Main/Adv] For Moving Charges and Magnetism: if Z = A^1 B^2 / C^1 with % errors 1.4%, 1.8%, 0.7%, maximum % error in Z is:", "hi": "[JEE Main/Adv] गतिमान आवेश तथा चुंबकत्व: यदि Z = A^1 B^2 / C^1 में % त्रुटियाँ क्रमशः 1.4%, 1.8%, 0.7% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "7.1%", "hi": "7.1%"}, {"en": "5.7%", "hi": "5.7%"}, {"en": "1.5%", "hi": "1.5%"}, {"en": "3.9%", "hi": "3.9%"}]}, {"id": "physics-moving-charges-and-magnetism_Q088", "difficulty": "hard", "question": {"en": "[JEE Main] Masses 2 kg and 22 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 2 kg व 22 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "36.67 N", "hi": "36.67 N"}, {"en": "120 N", "hi": "120 N"}, {"en": "48.67 N", "hi": "48.67 N"}, {"en": "20 N", "hi": "20 N"}]}, {"id": "physics-moving-charges-and-magnetism_Q089", "difficulty": "hard", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 16 kg, R = 10 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 16 kg, R = 10 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "800.0 kg·m²", "hi": "800.0 kg·m²"}, {"en": "2000.0 kg·m²", "hi": "2000.0 kg·m²"}, {"en": "400.0 kg·m²", "hi": "400.0 kg·m²"}, {"en": "2400.0 kg·m²", "hi": "2400.0 kg·m²"}]}, {"id": "physics-moving-charges-and-magnetism_Q090", "difficulty": "hard", "question": {"en": "[JEE Main] A reversible Carnot engine works between 555 K and 244 K. Its maximum efficiency is:", "hi": "[JEE Main] 555 K व 244 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "68.54%", "hi": "68.54%"}, {"en": "42.03%", "hi": "42.03%"}, {"en": "43.96%", "hi": "43.96%"}, {"en": "56.04%", "hi": "56.04%"}]}, {"id": "physics-moving-charges-and-magnetism_Q091", "difficulty": "hard", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 39 Ω, L = 4 H, C = 25 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 39 Ω, L = 4 H, C = 25 μF) का गुणता कारक Q है:"}, "options": [{"en": "25.26", "hi": "25.26"}, {"en": "5.13", "hi": "5.13"}, {"en": "20.52", "hi": "20.52"}, {"en": "10.26", "hi": "10.26"}]}, {"id": "physics-moving-charges-and-magnetism_Q092", "difficulty": "hard", "question": {"en": "[JEE Main] Sound source (351 Hz) approaches a stationary listener at 47 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 351 Hz ध्वनि स्रोत 47 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "407.3 Hz", "hi": "407.3 Hz"}, {"en": "351 Hz", "hi": "351 Hz"}, {"en": "425.3 Hz", "hi": "425.3 Hz"}, {"en": "308.37 Hz", "hi": "308.37 Hz"}]}, {"id": "physics-moving-charges-and-magnetism_Q093", "difficulty": "hard", "question": {"en": "[Olympiad] Block (2 kg) slides on smooth wedge (1 kg, θ = 30°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 1 kg, 30° वेज पर 2 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "11.548 m/s²", "hi": "11.548 m/s²"}, {"en": "5.0 m/s²", "hi": "5.0 m/s²"}, {"en": "6.667 m/s²", "hi": "6.667 m/s²"}, {"en": "5.774 m/s²", "hi": "5.774 m/s²"}]}, {"id": "physics-moving-charges-and-magnetism_Q094", "difficulty": "hard", "question": {"en": "[JEE Main/Adv] For Moving Charges and Magnetism: if Z = A^2 B^4 / C^2 with % errors 0.8%, 0.8%, 2.4%, maximum % error in Z is:", "hi": "[JEE Main/Adv] गतिमान आवेश तथा चुंबकत्व: यदि Z = A^2 B^4 / C^2 में % त्रुटियाँ क्रमशः 0.8%, 0.8%, 2.4% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "11.0%", "hi": "11.0%"}, {"en": "3.2%", "hi": "3.2%"}, {"en": "4.0%", "hi": "4.0%"}, {"en": "9.6%", "hi": "9.6%"}]}, {"id": "physics-moving-charges-and-magnetism_Q095", "difficulty": "hard", "question": {"en": "[JEE Adv] A particle is launched at u = 28 m/s at θ = 30° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 28 m/s व θ = 30° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "78.4 m", "hi": "78.4 m"}, {"en": "29.4 m", "hi": "29.4 m"}, {"en": "117.6 m", "hi": "117.6 m"}, {"en": "58.8 m", "hi": "58.8 m"}]}, {"id": "physics-moving-charges-and-magnetism_Q096", "difficulty": "hard", "question": {"en": "[JEE Main] Masses 6 kg and 33 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 6 kg व 33 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "60 N", "hi": "60 N"}, {"en": "101.54 N", "hi": "101.54 N"}, {"en": "113.54 N", "hi": "113.54 N"}, {"en": "195 N", "hi": "195 N"}]}, {"id": "physics-moving-charges-and-magnetism_Q097", "difficulty": "hard", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 8 kg, R = 4 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 8 kg, R = 4 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "32.0 kg·m²", "hi": "32.0 kg·m²"}, {"en": "64.0 kg·m²", "hi": "64.0 kg·m²"}, {"en": "160.0 kg·m²", "hi": "160.0 kg·m²"}, {"en": "192.0 kg·m²", "hi": "192.0 kg·m²"}]}, {"id": "physics-moving-charges-and-magnetism_Q098", "difficulty": "hard", "question": {"en": "[JEE Main] A reversible Carnot engine works between 609 K and 417 K. Its maximum efficiency is:", "hi": "[JEE Main] 609 K व 417 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "23.65%", "hi": "23.65%"}, {"en": "68.47%", "hi": "68.47%"}, {"en": "44.03%", "hi": "44.03%"}, {"en": "31.53%", "hi": "31.53%"}]}, {"id": "physics-moving-charges-and-magnetism_Q099", "difficulty": "hard", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 31 Ω, L = 9 H, C = 25 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 31 Ω, L = 9 H, C = 25 μF) का गुणता कारक Q है:"}, "options": [{"en": "19.35", "hi": "19.35"}, {"en": "38.7", "hi": "38.7"}, {"en": "34.35", "hi": "34.35"}, {"en": "9.68", "hi": "9.68"}]}, {"id": "physics-moving-charges-and-magnetism_Q100", "difficulty": "hard", "question": {"en": "[JEE Main] Sound source (418 Hz) approaches a stationary listener at 56 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 418 Hz ध्वनि स्रोत 56 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "358.89 Hz", "hi": "358.89 Hz"}, {"en": "500.42 Hz", "hi": "500.42 Hz"}, {"en": "418 Hz", "hi": "418 Hz"}, {"en": "518.42 Hz", "hi": "518.42 Hz"}]}, {"id": "physics-moving-charges-and-magnetism_Q101", "difficulty": "hard", "question": {"en": "[Olympiad] Block (4 kg) slides on smooth wedge (7 kg, θ = 45°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 7 kg, 45° वेज पर 4 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "7.071 m/s²", "hi": "7.071 m/s²"}, {"en": "2.222 m/s²", "hi": "2.222 m/s²"}, {"en": "3.636 m/s²", "hi": "3.636 m/s²"}, {"en": "4.444 m/s²", "hi": "4.444 m/s²"}]}, {"id": "physics-moving-charges-and-magnetism_Q102", "difficulty": "hard", "question": {"en": "[JEE Main/Adv] For Moving Charges and Magnetism: if Z = A^3 B^4 / C^1 with % errors 2.5%, 2.8%, 2.5%, maximum % error in Z is:", "hi": "[JEE Main/Adv] गतिमान आवेश तथा चुंबकत्व: यदि Z = A^3 B^4 / C^1 में % त्रुटियाँ क्रमशः 2.5%, 2.8%, 2.5% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "1.2%", "hi": "1.2%"}, {"en": "22.6%", "hi": "22.6%"}, {"en": "21.2%", "hi": "21.2%"}, {"en": "7.8%", "hi": "7.8%"}]}, {"id": "physics-moving-charges-and-magnetism_Q103", "difficulty": "hard", "question": {"en": "[JEE Adv] A particle is launched at u = 51 m/s at θ = 53° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 51 m/s व θ = 53° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "260.1 m", "hi": "260.1 m"}, {"en": "94.2 m", "hi": "94.2 m"}, {"en": "47.1 m", "hi": "47.1 m"}, {"en": "188.4 m", "hi": "188.4 m"}]}, {"id": "physics-moving-charges-and-magnetism_Q104", "difficulty": "hard", "question": {"en": "[JEE Main] Masses 7 kg and 28 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 7 kg व 28 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "175 N", "hi": "175 N"}, {"en": "124.0 N", "hi": "124.0 N"}, {"en": "112.0 N", "hi": "112.0 N"}, {"en": "70 N", "hi": "70 N"}]}, {"id": "physics-moving-charges-and-magnetism_Q105", "difficulty": "hard", "question": {"en": "[JEE Main] A reversible Carnot engine works between 928 K and 356 K. Its maximum efficiency is:", "hi": "[JEE Main] 928 K व 356 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "38.36%", "hi": "38.36%"}, {"en": "74.14%", "hi": "74.14%"}, {"en": "61.64%", "hi": "61.64%"}, {"en": "46.23%", "hi": "46.23%"}]}, {"id": "physics-moving-charges-and-magnetism_Q106", "difficulty": "hard", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 37 Ω, L = 5 H, C = 25 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 37 Ω, L = 5 H, C = 25 μF) का गुणता कारक Q है:"}, "options": [{"en": "24.18", "hi": "24.18"}, {"en": "27.09", "hi": "27.09"}, {"en": "12.09", "hi": "12.09"}, {"en": "6.04", "hi": "6.04"}]}, {"id": "physics-moving-charges-and-magnetism_Q107", "difficulty": "hard", "question": {"en": "[JEE Main] Sound source (300 Hz) approaches a stationary listener at 59 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 300 Hz ध्वनि स्रोत 59 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "255.64 Hz", "hi": "255.64 Hz"}, {"en": "362.99 Hz", "hi": "362.99 Hz"}, {"en": "380.99 Hz", "hi": "380.99 Hz"}, {"en": "300 Hz", "hi": "300 Hz"}]}, {"id": "physics-moving-charges-and-magnetism_Q108", "difficulty": "hard", "question": {"en": "[Olympiad] Block (4 kg) slides on smooth wedge (9 kg, θ = 53°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 9 kg, 53° वेज पर 4 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "7.986 m/s²", "hi": "7.986 m/s²"}, {"en": "3.328 m/s²", "hi": "3.328 m/s²"}, {"en": "3.077 m/s²", "hi": "3.077 m/s²"}, {"en": "1.664 m/s²", "hi": "1.664 m/s²"}]}, {"id": "physics-moving-charges-and-magnetism_Q109", "difficulty": "hard", "question": {"en": "[JEE Main/Adv] For Moving Charges and Magnetism: if Z = A^6 B^2 / C^4 with % errors 1.2%, 2.1%, 1.7%, maximum % error in Z is:", "hi": "[JEE Main/Adv] गतिमान आवेश तथा चुंबकत्व: यदि Z = A^6 B^2 / C^4 में % त्रुटियाँ क्रमशः 1.2%, 2.1%, 1.7% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "19.6%", "hi": "19.6%"}, {"en": "18.2%", "hi": "18.2%"}, {"en": "9.8%", "hi": "9.8%"}, {"en": "5.0%", "hi": "5.0%"}]}, {"id": "physics-moving-charges-and-magnetism_Q110", "difficulty": "hard", "question": {"en": "[JEE Adv] A particle is launched at u = 38 m/s at θ = 75° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 38 m/s व θ = 75° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "4.83 m", "hi": "4.83 m"}, {"en": "19.34 m", "hi": "19.34 m"}, {"en": "144.4 m", "hi": "144.4 m"}, {"en": "9.67 m", "hi": "9.67 m"}]}, {"id": "physics-moving-charges-and-magnetism_Q111", "difficulty": "hard", "question": {"en": "[JEE Main] Masses 8 kg and 19 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 8 kg व 19 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "112.59 N", "hi": "112.59 N"}, {"en": "80 N", "hi": "80 N"}, {"en": "135 N", "hi": "135 N"}, {"en": "124.59 N", "hi": "124.59 N"}]}, {"id": "physics-moving-charges-and-magnetism_Q112", "difficulty": "hard", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 3 kg, R = 6 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 3 kg, R = 6 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "135.0 kg·m²", "hi": "135.0 kg·m²"}, {"en": "27.0 kg·m²", "hi": "27.0 kg·m²"}, {"en": "54.0 kg·m²", "hi": "54.0 kg·m²"}, {"en": "162.0 kg·m²", "hi": "162.0 kg·m²"}]}, {"id": "physics-moving-charges-and-magnetism_Q113", "difficulty": "hard", "question": {"en": "[JEE Main] A reversible Carnot engine works between 584 K and 334 K. Its maximum efficiency is:", "hi": "[JEE Main] 584 K व 334 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "55.31%", "hi": "55.31%"}, {"en": "57.19%", "hi": "57.19%"}, {"en": "32.11%", "hi": "32.11%"}, {"en": "42.81%", "hi": "42.81%"}]}, {"id": "physics-moving-charges-and-magnetism_Q114", "difficulty": "hard", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 63 Ω, L = 9 H, C = 10 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 63 Ω, L = 9 H, C = 10 μF) का गुणता कारक Q है:"}, "options": [{"en": "7.53", "hi": "7.53"}, {"en": "30.12", "hi": "30.12"}, {"en": "15.06", "hi": "15.06"}, {"en": "30.06", "hi": "30.06"}]}, {"id": "physics-moving-charges-and-magnetism_Q115", "difficulty": "hard", "question": {"en": "[JEE Main] Sound source (260 Hz) approaches a stationary listener at 39 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 260 Hz ध्वनि स्रोत 39 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "293.69 Hz", "hi": "293.69 Hz"}, {"en": "311.69 Hz", "hi": "311.69 Hz"}, {"en": "233.25 Hz", "hi": "233.25 Hz"}, {"en": "260 Hz", "hi": "260 Hz"}]}, {"id": "physics-moving-charges-and-magnetism_Q116", "difficulty": "hard", "question": {"en": "[Olympiad] Block (2 kg) slides on smooth wedge (7 kg, θ = 37°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 7 kg, 37° वेज पर 2 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "2.488 m/s²", "hi": "2.488 m/s²"}, {"en": "1.244 m/s²", "hi": "1.244 m/s²"}, {"en": "6.018 m/s²", "hi": "6.018 m/s²"}, {"en": "2.222 m/s²", "hi": "2.222 m/s²"}]}, {"id": "physics-moving-charges-and-magnetism_Q117", "difficulty": "hard", "question": {"en": "[JEE Main/Adv] For Moving Charges and Magnetism: if Z = A^5 B^4 / C^3 with % errors 2.8%, 2.7%, 1.4%, maximum % error in Z is:", "hi": "[JEE Main/Adv] गतिमान आवेश तथा चुंबकत्व: यदि Z = A^5 B^4 / C^3 में % त्रुटियाँ क्रमशः 2.8%, 2.7%, 1.4% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "29.0%", "hi": "29.0%"}, {"en": "7.4%", "hi": "7.4%"}, {"en": "30.4%", "hi": "30.4%"}, {"en": "6.9%", "hi": "6.9%"}]}, {"id": "physics-moving-charges-and-magnetism_Q118", "difficulty": "hard", "question": {"en": "[JEE Adv] A particle is launched at u = 52 m/s at θ = 53° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 52 m/s व θ = 53° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "195.86 m", "hi": "195.86 m"}, {"en": "97.93 m", "hi": "97.93 m"}, {"en": "270.4 m", "hi": "270.4 m"}, {"en": "48.97 m", "hi": "48.97 m"}]}, {"id": "physics-moving-charges-and-magnetism_Q119", "difficulty": "hard", "question": {"en": "[JEE Main] Masses 8 kg and 20 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 8 kg व 20 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "80 N", "hi": "80 N"}, {"en": "114.29 N", "hi": "114.29 N"}, {"en": "140 N", "hi": "140 N"}, {"en": "126.29 N", "hi": "126.29 N"}]}, {"id": "physics-moving-charges-and-magnetism_Q120", "difficulty": "hard", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 8 kg, R = 7 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 8 kg, R = 7 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "98.0 kg·m²", "hi": "98.0 kg·m²"}, {"en": "490.0 kg·m²", "hi": "490.0 kg·m²"}, {"en": "588.0 kg·m²", "hi": "588.0 kg·m²"}, {"en": "196.0 kg·m²", "hi": "196.0 kg·m²"}]}, {"id": "physics-moving-charges-and-magnetism_Q121", "difficulty": "hard", "question": {"en": "[JEE Main] A reversible Carnot engine works between 1059 K and 319 K. Its maximum efficiency is:", "hi": "[JEE Main] 1059 K व 319 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "52.41%", "hi": "52.41%"}, {"en": "82.38%", "hi": "82.38%"}, {"en": "30.12%", "hi": "30.12%"}, {"en": "69.88%", "hi": "69.88%"}]}, {"id": "physics-moving-charges-and-magnetism_Q122", "difficulty": "hard", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 35 Ω, L = 8 H, C = 8 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 35 Ω, L = 8 H, C = 8 μF) का गुणता कारक Q है:"}, "options": [{"en": "14.29", "hi": "14.29"}, {"en": "28.57", "hi": "28.57"}, {"en": "43.57", "hi": "43.57"}, {"en": "57.14", "hi": "57.14"}]}, {"id": "physics-moving-charges-and-magnetism_Q123", "difficulty": "hard", "question": {"en": "[JEE Main] Sound source (400 Hz) approaches a stationary listener at 47 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 400 Hz ध्वनि स्रोत 47 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "464.16 Hz", "hi": "464.16 Hz"}, {"en": "351.42 Hz", "hi": "351.42 Hz"}, {"en": "482.16 Hz", "hi": "482.16 Hz"}, {"en": "400 Hz", "hi": "400 Hz"}]}, {"id": "physics-moving-charges-and-magnetism_Q124", "difficulty": "hard", "question": {"en": "[Olympiad] Block (2 kg) slides on smooth wedge (3 kg, θ = 30°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 3 kg, 30° वेज पर 2 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "4.948 m/s²", "hi": "4.948 m/s²"}, {"en": "4.0 m/s²", "hi": "4.0 m/s²"}, {"en": "5.0 m/s²", "hi": "5.0 m/s²"}, {"en": "2.474 m/s²", "hi": "2.474 m/s²"}]}, {"id": "physics-moving-charges-and-magnetism_Q125", "difficulty": "hard", "question": {"en": "[JEE Main/Adv] For Moving Charges and Magnetism: if Z = A^3 B^5 / C^3 with % errors 0.4%, 3.1%, 1.2%, maximum % error in Z is:", "hi": "[JEE Main/Adv] गतिमान आवेश तथा चुंबकत्व: यदि Z = A^3 B^5 / C^3 में % त्रुटियाँ क्रमशः 0.4%, 3.1%, 1.2% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "4.7%", "hi": "4.7%"}, {"en": "21.7%", "hi": "21.7%"}, {"en": "10.7%", "hi": "10.7%"}, {"en": "20.3%", "hi": "20.3%"}]}, {"id": "physics-moving-charges-and-magnetism_Q126", "difficulty": "hard", "question": {"en": "[JEE Adv] A particle is launched at u = 38 m/s at θ = 15° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 38 m/s व θ = 15° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "269.46 m", "hi": "269.46 m"}, {"en": "144.4 m", "hi": "144.4 m"}, {"en": "134.73 m", "hi": "134.73 m"}, {"en": "67.36 m", "hi": "67.36 m"}]}, {"id": "physics-moving-charges-and-magnetism_Q127", "difficulty": "hard", "question": {"en": "[JEE Main] Masses 12 kg and 29 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 12 kg व 29 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "120 N", "hi": "120 N"}, {"en": "181.76 N", "hi": "181.76 N"}, {"en": "205 N", "hi": "205 N"}, {"en": "169.76 N", "hi": "169.76 N"}]}, {"id": "physics-moving-charges-and-magnetism_Q128", "difficulty": "hard", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 5 kg, R = 10 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 5 kg, R = 10 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "250.0 kg·m²", "hi": "250.0 kg·m²"}, {"en": "750.0 kg·m²", "hi": "750.0 kg·m²"}, {"en": "125.0 kg·m²", "hi": "125.0 kg·m²"}, {"en": "625.0 kg·m²", "hi": "625.0 kg·m²"}]}, {"id": "physics-moving-charges-and-magnetism_Q129", "difficulty": "hard", "question": {"en": "[JEE Main] A reversible Carnot engine works between 730 K and 409 K. Its maximum efficiency is:", "hi": "[JEE Main] 730 K व 409 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "43.97%", "hi": "43.97%"}, {"en": "56.03%", "hi": "56.03%"}, {"en": "56.47%", "hi": "56.47%"}, {"en": "32.98%", "hi": "32.98%"}]}, {"id": "physics-moving-charges-and-magnetism_Q130", "difficulty": "hard", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 25 Ω, L = 3 H, C = 25 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 25 Ω, L = 3 H, C = 25 μF) का गुणता कारक Q है:"}, "options": [{"en": "28.86", "hi": "28.86"}, {"en": "13.86", "hi": "13.86"}, {"en": "6.93", "hi": "6.93"}, {"en": "27.72", "hi": "27.72"}]}, {"id": "physics-moving-charges-and-magnetism_Q131", "difficulty": "hard", "question": {"en": "[JEE Main] Sound source (258 Hz) approaches a stationary listener at 25 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 258 Hz ध्वनि स्रोत 25 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "240.33 Hz", "hi": "240.33 Hz"}, {"en": "258 Hz", "hi": "258 Hz"}, {"en": "278.48 Hz", "hi": "278.48 Hz"}, {"en": "296.48 Hz", "hi": "296.48 Hz"}]}, {"id": "physics-moving-charges-and-magnetism_Q132", "difficulty": "hard", "question": {"en": "[Olympiad] Block (1 kg) slides on smooth wedge (2 kg, θ = 45°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 2 kg, 45° वेज पर 1 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "3.333 m/s²", "hi": "3.333 m/s²"}, {"en": "7.071 m/s²", "hi": "7.071 m/s²"}, {"en": "2.0 m/s²", "hi": "2.0 m/s²"}, {"en": "4.0 m/s²", "hi": "4.0 m/s²"}]}, {"id": "physics-moving-charges-and-magnetism_Q133", "difficulty": "hard", "question": {"en": "[JEE Main/Adv] For Moving Charges and Magnetism: if Z = A^6 B^5 / C^2 with % errors 1.8%, 3.0%, 3.2%, maximum % error in Z is:", "hi": "[JEE Main/Adv] गतिमान आवेश तथा चुंबकत्व: यदि Z = A^6 B^5 / C^2 में % त्रुटियाँ क्रमशः 1.8%, 3.0%, 3.2% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "33.6%", "hi": "33.6%"}, {"en": "8.0%", "hi": "8.0%"}, {"en": "2.2%", "hi": "2.2%"}, {"en": "32.2%", "hi": "32.2%"}]}, {"id": "physics-moving-charges-and-magnetism_Q134", "difficulty": "hard", "question": {"en": "[JEE Main] Masses 13 kg and 38 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 13 kg व 38 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "130 N", "hi": "130 N"}, {"en": "205.73 N", "hi": "205.73 N"}, {"en": "193.73 N", "hi": "193.73 N"}, {"en": "255 N", "hi": "255 N"}]}, {"id": "physics-moving-charges-and-magnetism_Q135", "difficulty": "hard", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 11 kg, R = 5 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 11 kg, R = 5 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "68.75 kg·m²", "hi": "68.75 kg·m²"}, {"en": "343.75 kg·m²", "hi": "343.75 kg·m²"}, {"en": "412.5 kg·m²", "hi": "412.5 kg·m²"}, {"en": "137.5 kg·m²", "hi": "137.5 kg·m²"}]}, {"id": "physics-moving-charges-and-magnetism_Q136", "difficulty": "hard", "question": {"en": "[JEE Main] A reversible Carnot engine works between 1114 K and 256 K. Its maximum efficiency is:", "hi": "[JEE Main] 1114 K व 256 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "22.98%", "hi": "22.98%"}, {"en": "57.77%", "hi": "57.77%"}, {"en": "89.52%", "hi": "89.52%"}, {"en": "77.02%", "hi": "77.02%"}]}, {"id": "physics-moving-charges-and-magnetism_Q137", "difficulty": "hard", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 80 Ω, L = 3 H, C = 1 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 80 Ω, L = 3 H, C = 1 μF) का गुणता कारक Q है:"}, "options": [{"en": "43.3", "hi": "43.3"}, {"en": "21.65", "hi": "21.65"}, {"en": "36.65", "hi": "36.65"}, {"en": "10.82", "hi": "10.82"}]}, {"id": "physics-moving-charges-and-magnetism_Q138", "difficulty": "hard", "question": {"en": "[JEE Main] Sound source (531 Hz) approaches a stationary listener at 53 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 531 Hz ध्वनि स्रोत 53 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "647.06 Hz", "hi": "647.06 Hz"}, {"en": "629.06 Hz", "hi": "629.06 Hz"}, {"en": "531 Hz", "hi": "531 Hz"}, {"en": "459.39 Hz", "hi": "459.39 Hz"}]}, {"id": "physics-moving-charges-and-magnetism_Q139", "difficulty": "hard", "question": {"en": "[Olympiad] Block (5 kg) slides on smooth wedge (13 kg, θ = 37°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 13 kg, 37° वेज पर 5 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "3.246 m/s²", "hi": "3.246 m/s²"}, {"en": "1.623 m/s²", "hi": "1.623 m/s²"}, {"en": "2.778 m/s²", "hi": "2.778 m/s²"}, {"en": "6.018 m/s²", "hi": "6.018 m/s²"}]}, {"id": "physics-moving-charges-and-magnetism_Q140", "difficulty": "hard", "question": {"en": "[JEE Main/Adv] For Moving Charges and Magnetism: if Z = A^4 B^1 / C^2 with % errors 0.8%, 2.7%, 0.5%, maximum % error in Z is:", "hi": "[JEE Main/Adv] गतिमान आवेश तथा चुंबकत्व: यदि Z = A^4 B^1 / C^2 में % त्रुटियाँ क्रमशः 0.8%, 2.7%, 0.5% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "8.3%", "hi": "8.3%"}, {"en": "4.0%", "hi": "4.0%"}, {"en": "6.9%", "hi": "6.9%"}, {"en": "1.5%", "hi": "1.5%"}]}, {"id": "physics-moving-charges-and-magnetism_Q141", "difficulty": "hard", "question": {"en": "[JEE Adv] A particle is launched at u = 11 m/s at θ = 15° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 11 m/s व θ = 15° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "11.29 m", "hi": "11.29 m"}, {"en": "5.64 m", "hi": "5.64 m"}, {"en": "12.1 m", "hi": "12.1 m"}, {"en": "22.58 m", "hi": "22.58 m"}]}, {"id": "physics-moving-charges-and-magnetism_Q142", "difficulty": "hard", "question": {"en": "[JEE Main] Masses 15 kg and 33 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 15 kg व 33 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "240 N", "hi": "240 N"}, {"en": "206.25 N", "hi": "206.25 N"}, {"en": "218.25 N", "hi": "218.25 N"}, {"en": "150 N", "hi": "150 N"}]}, {"id": "physics-moving-charges-and-magnetism_Q143", "difficulty": "hard", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 19 kg, R = 11 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 19 kg, R = 11 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "3448.5 kg·m²", "hi": "3448.5 kg·m²"}, {"en": "2873.75 kg·m²", "hi": "2873.75 kg·m²"}, {"en": "1149.5 kg·m²", "hi": "1149.5 kg·m²"}, {"en": "574.75 kg·m²", "hi": "574.75 kg·m²"}]}, {"id": "physics-moving-charges-and-magnetism_Q144", "difficulty": "hard", "question": {"en": "[JEE Main] A reversible Carnot engine works between 849 K and 234 K. Its maximum efficiency is:", "hi": "[JEE Main] 849 K व 234 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "72.44%", "hi": "72.44%"}, {"en": "84.94%", "hi": "84.94%"}, {"en": "27.56%", "hi": "27.56%"}, {"en": "54.33%", "hi": "54.33%"}]}, {"id": "physics-moving-charges-and-magnetism_Q145", "difficulty": "hard", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 39 Ω, L = 2 H, C = 10 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 39 Ω, L = 2 H, C = 10 μF) का गुणता कारक Q है:"}, "options": [{"en": "5.74", "hi": "5.74"}, {"en": "11.47", "hi": "11.47"}, {"en": "26.47", "hi": "26.47"}, {"en": "22.94", "hi": "22.94"}]}, {"id": "physics-moving-charges-and-magnetism_Q146", "difficulty": "hard", "question": {"en": "[JEE Main] Sound source (534 Hz) approaches a stationary listener at 42 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 534 Hz ध्वनि स्रोत 42 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "534 Hz", "hi": "534 Hz"}, {"en": "475.29 Hz", "hi": "475.29 Hz"}, {"en": "627.26 Hz", "hi": "627.26 Hz"}, {"en": "609.26 Hz", "hi": "609.26 Hz"}]}, {"id": "physics-moving-charges-and-magnetism_Q147", "difficulty": "hard", "question": {"en": "[Olympiad] Block (1 kg) slides on smooth wedge (13 kg, θ = 30°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 13 kg, 30° वेज पर 1 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "0.714 m/s²", "hi": "0.714 m/s²"}, {"en": "0.327 m/s²", "hi": "0.327 m/s²"}, {"en": "0.654 m/s²", "hi": "0.654 m/s²"}, {"en": "5.0 m/s²", "hi": "5.0 m/s²"}]}, {"id": "physics-moving-charges-and-magnetism_Q148", "difficulty": "hard", "question": {"en": "[JEE Main/Adv] For Moving Charges and Magnetism: if Z = A^5 B^1 / C^4 with % errors 1.1%, 0.8%, 3.4%, maximum % error in Z is:", "hi": "[JEE Main/Adv] गतिमान आवेश तथा चुंबकत्व: यदि Z = A^5 B^1 / C^4 में % त्रुटियाँ क्रमशः 1.1%, 0.8%, 3.4% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "19.9%", "hi": "19.9%"}, {"en": "5.3%", "hi": "5.3%"}, {"en": "18.3%", "hi": "18.3%"}, {"en": "21.3%", "hi": "21.3%"}]}, {"id": "physics-moving-charges-and-magnetism_Q149", "difficulty": "hard", "question": {"en": "[JEE Adv] A particle is launched at u = 19 m/s at θ = 45° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 19 m/s व θ = 45° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "36.1 m", "hi": "36.1 m"}, {"en": "18.05 m", "hi": "18.05 m"}, {"en": "18.05 m (alt 1)", "hi": "18.05 m (alt 1)"}, {"en": "9.03 m", "hi": "9.03 m"}]}, {"id": "physics-moving-charges-and-magnetism_Q150", "difficulty": "hard", "question": {"en": "[JEE Main] Masses 7 kg and 21 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 7 kg व 21 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "140 N", "hi": "140 N"}, {"en": "117.0 N", "hi": "117.0 N"}, {"en": "70 N", "hi": "70 N"}, {"en": "105.0 N", "hi": "105.0 N"}]}, {"id": "physics-moving-charges-and-magnetism_Q151", "difficulty": "hard", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 23 kg, R = 2 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 23 kg, R = 2 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "23.0 kg·m²", "hi": "23.0 kg·m²"}, {"en": "46.0 kg·m²", "hi": "46.0 kg·m²"}, {"en": "115.0 kg·m²", "hi": "115.0 kg·m²"}, {"en": "138.0 kg·m²", "hi": "138.0 kg·m²"}]}, {"id": "physics-moving-charges-and-magnetism_Q152", "difficulty": "hard", "question": {"en": "[JEE Main] A reversible Carnot engine works between 604 K and 227 K. Its maximum efficiency is:", "hi": "[JEE Main] 604 K व 227 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "62.42%", "hi": "62.42%"}, {"en": "74.92%", "hi": "74.92%"}, {"en": "37.58%", "hi": "37.58%"}, {"en": "46.81%", "hi": "46.81%"}]}, {"id": "physics-moving-charges-and-magnetism_Q153", "difficulty": "hard", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 38 Ω, L = 4 H, C = 1 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 38 Ω, L = 4 H, C = 1 μF) का गुणता कारक Q है:"}, "options": [{"en": "105.26", "hi": "105.26"}, {"en": "67.63", "hi": "67.63"}, {"en": "26.32", "hi": "26.32"}, {"en": "52.63", "hi": "52.63"}]}, {"id": "physics-moving-charges-and-magnetism_Q154", "difficulty": "hard", "question": {"en": "[JEE Main] Sound source (881 Hz) approaches a stationary listener at 50 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 881 Hz ध्वनि स्रोत 50 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "768.05 Hz", "hi": "768.05 Hz"}, {"en": "1050.9 Hz", "hi": "1050.9 Hz"}, {"en": "881 Hz", "hi": "881 Hz"}, {"en": "1032.9 Hz", "hi": "1032.9 Hz"}]}, {"id": "physics-moving-charges-and-magnetism_Q155", "difficulty": "hard", "question": {"en": "[Olympiad] Block (1 kg) slides on smooth wedge (8 kg, θ = 45°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 8 kg, 45° वेज पर 1 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "1.176 m/s²", "hi": "1.176 m/s²"}, {"en": "1.111 m/s²", "hi": "1.111 m/s²"}, {"en": "7.071 m/s²", "hi": "7.071 m/s²"}, {"en": "0.588 m/s²", "hi": "0.588 m/s²"}]}, {"id": "physics-moving-charges-and-magnetism_Q156", "difficulty": "hard", "question": {"en": "[JEE Main/Adv] For Moving Charges and Magnetism: if Z = A^5 B^2 / C^1 with % errors 2.5%, 1.3%, 2.6%, maximum % error in Z is:", "hi": "[JEE Main/Adv] गतिमान आवेश तथा चुंबकत्व: यदि Z = A^5 B^2 / C^1 में % त्रुटियाँ क्रमशः 2.5%, 1.3%, 2.6% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "12.5%", "hi": "12.5%"}, {"en": "19.1%", "hi": "19.1%"}, {"en": "6.4%", "hi": "6.4%"}, {"en": "17.7%", "hi": "17.7%"}]}, {"id": "physics-moving-charges-and-magnetism_Q157", "difficulty": "hard", "question": {"en": "[JEE Adv] A particle is launched at u = 57 m/s at θ = 15° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 57 m/s व θ = 15° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "303.14 m", "hi": "303.14 m"}, {"en": "151.57 m", "hi": "151.57 m"}, {"en": "324.9 m", "hi": "324.9 m"}, {"en": "606.28 m", "hi": "606.28 m"}]}, {"id": "physics-moving-charges-and-magnetism_Q158", "difficulty": "hard", "question": {"en": "[JEE Main] Masses 16 kg and 23 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 16 kg व 23 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "160 N", "hi": "160 N"}, {"en": "195 N", "hi": "195 N"}, {"en": "200.72 N", "hi": "200.72 N"}, {"en": "188.72 N", "hi": "188.72 N"}]}, {"id": "physics-moving-charges-and-magnetism_Q159", "difficulty": "hard", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 11 kg, R = 6 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 11 kg, R = 6 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "495.0 kg·m²", "hi": "495.0 kg·m²"}, {"en": "198.0 kg·m²", "hi": "198.0 kg·m²"}, {"en": "99.0 kg·m²", "hi": "99.0 kg·m²"}, {"en": "594.0 kg·m²", "hi": "594.0 kg·m²"}]}, {"id": "physics-moving-charges-and-magnetism_Q160", "difficulty": "hard", "question": {"en": "[JEE Main] A reversible Carnot engine works between 695 K and 201 K. Its maximum efficiency is:", "hi": "[JEE Main] 695 K व 201 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "28.92%", "hi": "28.92%"}, {"en": "71.08%", "hi": "71.08%"}, {"en": "53.31%", "hi": "53.31%"}, {"en": "83.58%", "hi": "83.58%"}]}, {"id": "physics-moving-charges-and-magnetism_Q161", "difficulty": "hard", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 21 Ω, L = 3 H, C = 1 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 21 Ω, L = 3 H, C = 1 μF) का गुणता कारक Q है:"}, "options": [{"en": "97.48", "hi": "97.48"}, {"en": "82.48", "hi": "82.48"}, {"en": "41.24", "hi": "41.24"}, {"en": "164.96", "hi": "164.96"}]}, {"id": "physics-moving-charges-and-magnetism_Q162", "difficulty": "hard", "question": {"en": "[JEE Main] Sound source (292 Hz) approaches a stationary listener at 75 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 292 Hz ध्वनि स्रोत 75 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "239.23 Hz", "hi": "239.23 Hz"}, {"en": "392.64 Hz", "hi": "392.64 Hz"}, {"en": "374.64 Hz", "hi": "374.64 Hz"}, {"en": "292 Hz", "hi": "292 Hz"}]}, {"id": "physics-moving-charges-and-magnetism_Q163", "difficulty": "hard", "question": {"en": "[Olympiad] Block (3 kg) slides on smooth wedge (12 kg, θ = 37°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 12 kg, 37° वेज पर 3 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "2.204 m/s²", "hi": "2.204 m/s²"}, {"en": "1.102 m/s²", "hi": "1.102 m/s²"}, {"en": "2.0 m/s²", "hi": "2.0 m/s²"}, {"en": "6.018 m/s²", "hi": "6.018 m/s²"}]}, {"id": "physics-moving-charges-and-magnetism_Q164", "difficulty": "hard", "question": {"en": "[JEE Main/Adv] For Moving Charges and Magnetism: if Z = A^1 B^1 / C^4 with % errors 2.2%, 1.1%, 0.3%, maximum % error in Z is:", "hi": "[JEE Main/Adv] गतिमान आवेश तथा चुंबकत्व: यदि Z = A^1 B^1 / C^4 में % त्रुटियाँ क्रमशः 2.2%, 1.1%, 0.3% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "5.9%", "hi": "5.9%"}, {"en": "2.3%", "hi": "2.3%"}, {"en": "3.6%", "hi": "3.6%"}, {"en": "4.5%", "hi": "4.5%"}]}, {"id": "physics-moving-charges-and-magnetism_Q165", "difficulty": "hard", "question": {"en": "[JEE Adv] A particle is launched at u = 48 m/s at θ = 37° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 48 m/s व θ = 37° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "146.95 m", "hi": "146.95 m"}, {"en": "293.9 m", "hi": "293.9 m"}, {"en": "73.47 m", "hi": "73.47 m"}, {"en": "230.4 m", "hi": "230.4 m"}]}, {"id": "physics-moving-charges-and-magnetism_Q166", "difficulty": "hard", "question": {"en": "[JEE Main] Masses 3 kg and 20 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 3 kg व 20 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "64.17 N", "hi": "64.17 N"}, {"en": "30 N", "hi": "30 N"}, {"en": "115 N", "hi": "115 N"}, {"en": "52.17 N", "hi": "52.17 N"}]}, {"id": "physics-moving-charges-and-magnetism_Q167", "difficulty": "hard", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 16 kg, R = 6 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 16 kg, R = 6 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "144.0 kg·m²", "hi": "144.0 kg·m²"}, {"en": "720.0 kg·m²", "hi": "720.0 kg·m²"}, {"en": "864.0 kg·m²", "hi": "864.0 kg·m²"}, {"en": "288.0 kg·m²", "hi": "288.0 kg·m²"}]}, {"id": "physics-moving-charges-and-magnetism_Q168", "difficulty": "hard", "question": {"en": "[JEE Main] A reversible Carnot engine works between 1174 K and 276 K. Its maximum efficiency is:", "hi": "[JEE Main] 1174 K व 276 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "57.37%", "hi": "57.37%"}, {"en": "88.99%", "hi": "88.99%"}, {"en": "76.49%", "hi": "76.49%"}, {"en": "23.51%", "hi": "23.51%"}]}, {"id": "physics-moving-charges-and-magnetism_Q169", "difficulty": "hard", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 34 Ω, L = 4 H, C = 16 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 34 Ω, L = 4 H, C = 16 μF) का गुणता कारक Q है:"}, "options": [{"en": "7.36", "hi": "7.36"}, {"en": "29.71", "hi": "29.71"}, {"en": "14.71", "hi": "14.71"}, {"en": "29.42", "hi": "29.42"}]}, {"id": "physics-moving-charges-and-magnetism_Q170", "difficulty": "hard", "question": {"en": "[JEE Main] Sound source (272 Hz) approaches a stationary listener at 38 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 272 Hz ध्वनि स्रोत 38 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "244.66 Hz", "hi": "244.66 Hz"}, {"en": "272 Hz", "hi": "272 Hz"}, {"en": "306.23 Hz", "hi": "306.23 Hz"}, {"en": "324.23 Hz", "hi": "324.23 Hz"}]}, {"id": "physics-moving-charges-and-magnetism_Q171", "difficulty": "hard", "question": {"en": "[Olympiad] Block (4 kg) slides on smooth wedge (4 kg, θ = 30°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 4 kg, 30° वेज पर 4 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "3.464 m/s²", "hi": "3.464 m/s²"}, {"en": "3.464 m/s² (alt 1)", "hi": "3.464 m/s² (alt 1)"}, {"en": "5.0 m/s²", "hi": "5.0 m/s²"}, {"en": "6.928 m/s²", "hi": "6.928 m/s²"}]}, {"id": "physics-moving-charges-and-magnetism_Q172", "difficulty": "hard", "question": {"en": "[JEE Main/Adv] For Moving Charges and Magnetism: if Z = A^6 B^1 / C^4 with % errors 1.8%, 2.6%, 3.4%, maximum % error in Z is:", "hi": "[JEE Main/Adv] गतिमान आवेश तथा चुंबकत्व: यदि Z = A^6 B^1 / C^4 में % त्रुटियाँ क्रमशः 1.8%, 2.6%, 3.4% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "7.8%", "hi": "7.8%"}, {"en": "28.4%", "hi": "28.4%"}, {"en": "27.0%", "hi": "27.0%"}, {"en": "21.8%", "hi": "21.8%"}]}, {"id": "physics-moving-charges-and-magnetism_Q173", "difficulty": "hard", "question": {"en": "[JEE Adv] A particle is launched at u = 32 m/s at θ = 75° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 32 m/s व θ = 75° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "102.4 m", "hi": "102.4 m"}, {"en": "3.43 m", "hi": "3.43 m"}, {"en": "6.86 m", "hi": "6.86 m"}, {"en": "13.72 m", "hi": "13.72 m"}]}, {"id": "physics-moving-charges-and-magnetism_Q174", "difficulty": "hard", "question": {"en": "[JEE Main] Masses 12 kg and 27 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 12 kg व 27 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "195 N", "hi": "195 N"}, {"en": "120 N", "hi": "120 N"}, {"en": "178.15 N", "hi": "178.15 N"}, {"en": "166.15 N", "hi": "166.15 N"}]}, {"id": "physics-moving-charges-and-magnetism_Q175", "difficulty": "hard", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 7 kg, R = 3 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 7 kg, R = 3 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "31.5 kg·m²", "hi": "31.5 kg·m²"}, {"en": "78.75 kg·m²", "hi": "78.75 kg·m²"}, {"en": "94.5 kg·m²", "hi": "94.5 kg·m²"}, {"en": "15.75 kg·m²", "hi": "15.75 kg·m²"}]}, {"id": "physics-moving-charges-and-magnetism_Q176", "difficulty": "hard", "question": {"en": "[JEE Main] A reversible Carnot engine works between 882 K and 349 K. Its maximum efficiency is:", "hi": "[JEE Main] 882 K व 349 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "45.32%", "hi": "45.32%"}, {"en": "60.43%", "hi": "60.43%"}, {"en": "39.57%", "hi": "39.57%"}, {"en": "72.93%", "hi": "72.93%"}]}, {"id": "physics-moving-charges-and-magnetism_Q177", "difficulty": "hard", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 68 Ω, L = 3 H, C = 10 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 68 Ω, L = 3 H, C = 10 μF) का गुणता कारक Q है:"}, "options": [{"en": "23.05", "hi": "23.05"}, {"en": "4.03", "hi": "4.03"}, {"en": "8.05", "hi": "8.05"}, {"en": "16.1", "hi": "16.1"}]}, {"id": "physics-moving-charges-and-magnetism_Q178", "difficulty": "hard", "question": {"en": "[JEE Main] Sound source (327 Hz) approaches a stationary listener at 41 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 327 Hz ध्वनि स्रोत 41 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "389.84 Hz", "hi": "389.84 Hz"}, {"en": "371.84 Hz", "hi": "371.84 Hz"}, {"en": "291.81 Hz", "hi": "291.81 Hz"}, {"en": "327 Hz", "hi": "327 Hz"}]}, {"id": "physics-moving-charges-and-magnetism_Q179", "difficulty": "hard", "question": {"en": "[Olympiad] Block (3 kg) slides on smooth wedge (8 kg, θ = 60°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 8 kg, 60° वेज पर 3 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "1.267 m/s²", "hi": "1.267 m/s²"}, {"en": "2.727 m/s²", "hi": "2.727 m/s²"}, {"en": "2.534 m/s²", "hi": "2.534 m/s²"}, {"en": "8.66 m/s²", "hi": "8.66 m/s²"}]}, {"id": "physics-moving-charges-and-magnetism_Q180", "difficulty": "hard", "question": {"en": "[JEE Main/Adv] For Moving Charges and Magnetism: if Z = A^4 B^3 / C^3 with % errors 2.8%, 3.3%, 0.6%, maximum % error in Z is:", "hi": "[JEE Main/Adv] गतिमान आवेश तथा चुंबकत्व: यदि Z = A^4 B^3 / C^3 में % त्रुटियाँ क्रमशः 2.8%, 3.3%, 0.6% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "22.9%", "hi": "22.9%"}, {"en": "3.1%", "hi": "3.1%"}, {"en": "24.3%", "hi": "24.3%"}, {"en": "6.7%", "hi": "6.7%"}]}, {"id": "physics-moving-charges-and-magnetism_Q181", "difficulty": "hard", "question": {"en": "[JEE Adv] A particle is launched at u = 36 m/s at θ = 60° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 36 m/s व θ = 60° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "129.6 m", "hi": "129.6 m"}, {"en": "16.2 m", "hi": "16.2 m"}, {"en": "32.4 m", "hi": "32.4 m"}, {"en": "64.8 m", "hi": "64.8 m"}]}, {"id": "physics-moving-charges-and-magnetism_Q182", "difficulty": "hard", "question": {"en": "[JEE Main] Masses 12 kg and 43 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 12 kg व 43 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "187.64 N", "hi": "187.64 N"}, {"en": "275 N", "hi": "275 N"}, {"en": "199.64 N", "hi": "199.64 N"}, {"en": "120 N", "hi": "120 N"}]}, {"id": "physics-moving-charges-and-magnetism_Q183", "difficulty": "hard", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 20 kg, R = 3 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 20 kg, R = 3 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "45.0 kg·m²", "hi": "45.0 kg·m²"}, {"en": "225.0 kg·m²", "hi": "225.0 kg·m²"}, {"en": "270.0 kg·m²", "hi": "270.0 kg·m²"}, {"en": "90.0 kg·m²", "hi": "90.0 kg·m²"}]}, {"id": "physics-moving-charges-and-magnetism_Q184", "difficulty": "hard", "question": {"en": "[JEE Main] A reversible Carnot engine works between 1086 K and 225 K. Its maximum efficiency is:", "hi": "[JEE Main] 1086 K व 225 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "91.78%", "hi": "91.78%"}, {"en": "79.28%", "hi": "79.28%"}, {"en": "20.72%", "hi": "20.72%"}, {"en": "59.46%", "hi": "59.46%"}]}, {"id": "physics-moving-charges-and-magnetism_Q185", "difficulty": "hard", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 51 Ω, L = 2 H, C = 2 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 51 Ω, L = 2 H, C = 2 μF) का गुणता कारक Q है:"}, "options": [{"en": "9.8", "hi": "9.8"}, {"en": "19.61", "hi": "19.61"}, {"en": "39.22", "hi": "39.22"}, {"en": "34.61", "hi": "34.61"}]}, {"id": "physics-moving-charges-and-magnetism_Q186", "difficulty": "hard", "question": {"en": "[JEE Main] Sound source (280 Hz) approaches a stationary listener at 69 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 280 Hz ध्वनि स्रोत 69 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "369.29 Hz", "hi": "369.29 Hz"}, {"en": "232.76 Hz", "hi": "232.76 Hz"}, {"en": "351.29 Hz", "hi": "351.29 Hz"}, {"en": "280 Hz", "hi": "280 Hz"}]}, {"id": "physics-moving-charges-and-magnetism_Q187", "difficulty": "hard", "question": {"en": "[Olympiad] Block (5 kg) slides on smooth wedge (5 kg, θ = 30°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 5 kg, 30° वेज पर 5 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "3.464 m/s²", "hi": "3.464 m/s²"}, {"en": "5.0 m/s²", "hi": "5.0 m/s²"}, {"en": "6.928 m/s²", "hi": "6.928 m/s²"}, {"en": "3.464 m/s² (alt 1)", "hi": "3.464 m/s² (alt 1)"}]}, {"id": "physics-moving-charges-and-magnetism_Q188", "difficulty": "hard", "question": {"en": "[JEE Main/Adv] For Moving Charges and Magnetism: if Z = A^2 B^1 / C^3 with % errors 0.7%, 3.5%, 3.4%, maximum % error in Z is:", "hi": "[JEE Main/Adv] गतिमान आवेश तथा चुंबकत्व: यदि Z = A^2 B^1 / C^3 में % त्रुटियाँ क्रमशः 0.7%, 3.5%, 3.4% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "15.1%", "hi": "15.1%"}, {"en": "16.5%", "hi": "16.5%"}, {"en": "8.1%", "hi": "8.1%"}, {"en": "7.6%", "hi": "7.6%"}]}, {"id": "physics-moving-charges-and-magnetism_Q189", "difficulty": "hard", "question": {"en": "[JEE Adv] A particle is launched at u = 26 m/s at θ = 30° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 26 m/s व θ = 30° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "25.35 m", "hi": "25.35 m"}, {"en": "67.6 m", "hi": "67.6 m"}, {"en": "50.7 m", "hi": "50.7 m"}, {"en": "101.4 m", "hi": "101.4 m"}]}, {"id": "physics-moving-charges-and-magnetism_Q190", "difficulty": "hard", "question": {"en": "[JEE Main] Masses 6 kg and 36 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 6 kg व 36 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "210 N", "hi": "210 N"}, {"en": "102.86 N", "hi": "102.86 N"}, {"en": "60 N", "hi": "60 N"}, {"en": "114.86 N", "hi": "114.86 N"}]}, {"id": "physics-moving-charges-and-magnetism_Q191", "difficulty": "hard", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 19 kg, R = 10 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 19 kg, R = 10 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "2850.0 kg·m²", "hi": "2850.0 kg·m²"}, {"en": "475.0 kg·m²", "hi": "475.0 kg·m²"}, {"en": "950.0 kg·m²", "hi": "950.0 kg·m²"}, {"en": "2375.0 kg·m²", "hi": "2375.0 kg·m²"}]}, {"id": "physics-moving-charges-and-magnetism_Q192", "difficulty": "hard", "question": {"en": "[JEE Main] A reversible Carnot engine works between 834 K and 307 K. Its maximum efficiency is:", "hi": "[JEE Main] 834 K व 307 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "63.19%", "hi": "63.19%"}, {"en": "47.39%", "hi": "47.39%"}, {"en": "75.69%", "hi": "75.69%"}, {"en": "36.81%", "hi": "36.81%"}]}, {"id": "physics-moving-charges-and-magnetism_Q193", "difficulty": "hard", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 6 Ω, L = 5 H, C = 8 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 6 Ω, L = 5 H, C = 8 μF) का गुणता कारक Q है:"}, "options": [{"en": "263.52", "hi": "263.52"}, {"en": "65.88", "hi": "65.88"}, {"en": "131.76", "hi": "131.76"}, {"en": "146.76", "hi": "146.76"}]}, {"id": "physics-moving-charges-and-magnetism_Q194", "difficulty": "hard", "question": {"en": "[JEE Main] Sound source (475 Hz) approaches a stationary listener at 18 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 475 Hz ध्वनि स्रोत 18 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "451.12 Hz", "hi": "451.12 Hz"}, {"en": "501.55 Hz", "hi": "501.55 Hz"}, {"en": "475 Hz", "hi": "475 Hz"}, {"en": "519.55 Hz", "hi": "519.55 Hz"}]}, {"id": "physics-moving-charges-and-magnetism_Q195", "difficulty": "hard", "question": {"en": "[Olympiad] Block (4 kg) slides on smooth wedge (5 kg, θ = 45°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 5 kg, 45° वेज पर 4 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "7.071 m/s²", "hi": "7.071 m/s²"}, {"en": "2.857 m/s²", "hi": "2.857 m/s²"}, {"en": "4.444 m/s²", "hi": "4.444 m/s²"}, {"en": "5.714 m/s²", "hi": "5.714 m/s²"}]}, {"id": "physics-moving-charges-and-magnetism_Q196", "difficulty": "hard", "question": {"en": "[JEE Main/Adv] For Moving Charges and Magnetism: if Z = A^3 B^3 / C^3 with % errors 3.4%, 0.7%, 1.3%, maximum % error in Z is:", "hi": "[JEE Main/Adv] गतिमान आवेश तथा चुंबकत्व: यदि Z = A^3 B^3 / C^3 में % त्रुटियाँ क्रमशः 3.4%, 0.7%, 1.3% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "5.4%", "hi": "5.4%"}, {"en": "16.2%", "hi": "16.2%"}, {"en": "17.6%", "hi": "17.6%"}, {"en": "12.0%", "hi": "12.0%"}]}, {"id": "physics-moving-charges-and-magnetism_Q197", "difficulty": "hard", "question": {"en": "[JEE Adv] A particle is launched at u = 49 m/s at θ = 37° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 49 m/s व θ = 37° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "240.1 m", "hi": "240.1 m"}, {"en": "306.28 m", "hi": "306.28 m"}, {"en": "153.14 m", "hi": "153.14 m"}, {"en": "76.57 m", "hi": "76.57 m"}]}, {"id": "physics-moving-charges-and-magnetism_Q198", "difficulty": "hard", "question": {"en": "[JEE Main] Masses 12 kg and 30 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 12 kg व 30 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "120 N", "hi": "120 N"}, {"en": "210 N", "hi": "210 N"}, {"en": "171.43 N", "hi": "171.43 N"}, {"en": "183.43 N", "hi": "183.43 N"}]}, {"id": "physics-moving-charges-and-magnetism_Q199", "difficulty": "hard", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 12 kg, R = 6 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 12 kg, R = 6 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "216.0 kg·m²", "hi": "216.0 kg·m²"}, {"en": "648.0 kg·m²", "hi": "648.0 kg·m²"}, {"en": "108.0 kg·m²", "hi": "108.0 kg·m²"}, {"en": "540.0 kg·m²", "hi": "540.0 kg·m²"}]}, {"id": "physics-moving-charges-and-magnetism_Q200", "difficulty": "hard", "question": {"en": "[JEE Main] A reversible Carnot engine works between 1163 K and 272 K. Its maximum efficiency is:", "hi": "[JEE Main] 1163 K व 272 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "23.39%", "hi": "23.39%"}, {"en": "89.11%", "hi": "89.11%"}, {"en": "76.61%", "hi": "76.61%"}, {"en": "57.46%", "hi": "57.46%"}]}, {"id": "physics-moving-charges-and-magnetism_Q201", "difficulty": "hard", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 76 Ω, L = 5 H, C = 2 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 76 Ω, L = 5 H, C = 2 μF) का गुणता कारक Q है:"}, "options": [{"en": "35.8", "hi": "35.8"}, {"en": "20.8", "hi": "20.8"}, {"en": "41.6", "hi": "41.6"}, {"en": "10.4", "hi": "10.4"}]}, {"id": "physics-moving-charges-and-magnetism_Q202", "difficulty": "hard", "question": {"en": "[JEE Main] Sound source (682 Hz) approaches a stationary listener at 12 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 682 Hz ध्वनि स्रोत 12 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "724.95 Hz", "hi": "724.95 Hz"}, {"en": "658.75 Hz", "hi": "658.75 Hz"}, {"en": "706.95 Hz", "hi": "706.95 Hz"}, {"en": "682 Hz", "hi": "682 Hz"}]}, {"id": "physics-moving-charges-and-magnetism_Q203", "difficulty": "hard", "question": {"en": "[Olympiad] Block (5 kg) slides on smooth wedge (4 kg, θ = 53°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 4 kg, 53° वेज पर 5 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "7.986 m/s²", "hi": "7.986 m/s²"}, {"en": "3.343 m/s²", "hi": "3.343 m/s²"}, {"en": "6.686 m/s²", "hi": "6.686 m/s²"}, {"en": "5.556 m/s²", "hi": "5.556 m/s²"}]}, {"id": "physics-moving-charges-and-magnetism_Q204", "difficulty": "hard", "question": {"en": "[JEE Main/Adv] For Moving Charges and Magnetism: if Z = A^4 B^5 / C^2 with % errors 0.7%, 1.6%, 0.6%, maximum % error in Z is:", "hi": "[JEE Main/Adv] गतिमान आवेश तथा चुंबकत्व: यदि Z = A^4 B^5 / C^2 में % त्रुटियाँ क्रमशः 0.7%, 1.6%, 0.6% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "12.0%", "hi": "12.0%"}, {"en": "4.0%", "hi": "4.0%"}, {"en": "13.4%", "hi": "13.4%"}, {"en": "2.9%", "hi": "2.9%"}]}, {"id": "physics-moving-charges-and-magnetism_Q205", "difficulty": "hard", "question": {"en": "[JEE Adv] A particle is launched at u = 33 m/s at θ = 53° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 33 m/s व θ = 53° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "39.44 m", "hi": "39.44 m"}, {"en": "78.88 m", "hi": "78.88 m"}, {"en": "108.9 m", "hi": "108.9 m"}, {"en": "19.72 m", "hi": "19.72 m"}]}, {"id": "physics-moving-charges-and-magnetism_Q206", "difficulty": "hard", "question": {"en": "[JEE Main] Masses 4 kg and 42 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 4 kg व 42 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "85.04 N", "hi": "85.04 N"}, {"en": "40 N", "hi": "40 N"}, {"en": "230 N", "hi": "230 N"}, {"en": "73.04 N", "hi": "73.04 N"}]}, {"id": "physics-moving-charges-and-magnetism_Q207", "difficulty": "hard", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 23 kg, R = 5 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 23 kg, R = 5 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "718.75 kg·m²", "hi": "718.75 kg·m²"}, {"en": "287.5 kg·m²", "hi": "287.5 kg·m²"}, {"en": "862.5 kg·m²", "hi": "862.5 kg·m²"}, {"en": "143.75 kg·m²", "hi": "143.75 kg·m²"}]}, {"id": "physics-moving-charges-and-magnetism_Q208", "difficulty": "hard", "question": {"en": "[JEE Main] A reversible Carnot engine works between 1050 K and 202 K. Its maximum efficiency is:", "hi": "[JEE Main] 1050 K व 202 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "60.57%", "hi": "60.57%"}, {"en": "93.26%", "hi": "93.26%"}, {"en": "80.76%", "hi": "80.76%"}, {"en": "19.24%", "hi": "19.24%"}]}, {"id": "physics-moving-charges-and-magnetism_Q209", "difficulty": "hard", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 55 Ω, L = 2 H, C = 2 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 55 Ω, L = 2 H, C = 2 μF) का गुणता कारक Q है:"}, "options": [{"en": "9.09", "hi": "9.09"}, {"en": "33.18", "hi": "33.18"}, {"en": "36.36", "hi": "36.36"}, {"en": "18.18", "hi": "18.18"}]}, {"id": "physics-moving-charges-and-magnetism_Q210", "difficulty": "hard", "question": {"en": "[JEE Main] Sound source (809 Hz) approaches a stationary listener at 74 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 809 Hz ध्वनि स्रोत 74 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "1052.06 Hz", "hi": "1052.06 Hz"}, {"en": "1034.06 Hz", "hi": "1034.06 Hz"}, {"en": "664.4 Hz", "hi": "664.4 Hz"}, {"en": "809 Hz", "hi": "809 Hz"}]}, {"id": "physics-moving-charges-and-magnetism_Q211", "difficulty": "olympiad", "question": {"en": "[Olympiad] Block (4 kg) slides on smooth wedge (12 kg, θ = 45°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 12 kg, 45° वेज पर 4 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "2.858 m/s²", "hi": "2.858 m/s²"}, {"en": "2.5 m/s²", "hi": "2.5 m/s²"}, {"en": "1.429 m/s²", "hi": "1.429 m/s²"}, {"en": "7.071 m/s²", "hi": "7.071 m/s²"}]}, {"id": "physics-moving-charges-and-magnetism_Q212", "difficulty": "olympiad", "question": {"en": "[JEE Main/Adv] For Moving Charges and Magnetism: if Z = A^4 B^3 / C^2 with % errors 1.8%, 3.5%, 2.1%, maximum % error in Z is:", "hi": "[JEE Main/Adv] गतिमान आवेश तथा चुंबकत्व: यदि Z = A^4 B^3 / C^2 में % त्रुटियाँ क्रमशः 1.8%, 3.5%, 2.1% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "21.9%", "hi": "21.9%"}, {"en": "0.9%", "hi": "0.9%"}, {"en": "7.4%", "hi": "7.4%"}, {"en": "23.3%", "hi": "23.3%"}]}, {"id": "physics-moving-charges-and-magnetism_Q213", "difficulty": "olympiad", "question": {"en": "[JEE Adv] A particle is launched at u = 38 m/s at θ = 60° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 38 m/s व θ = 60° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "72.2 m", "hi": "72.2 m"}, {"en": "144.4 m", "hi": "144.4 m"}, {"en": "36.1 m", "hi": "36.1 m"}, {"en": "18.05 m", "hi": "18.05 m"}]}, {"id": "physics-moving-charges-and-magnetism_Q214", "difficulty": "olympiad", "question": {"en": "[JEE Main] Masses 4 kg and 41 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 4 kg व 41 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "225 N", "hi": "225 N"}, {"en": "72.89 N", "hi": "72.89 N"}, {"en": "84.89 N", "hi": "84.89 N"}, {"en": "40 N", "hi": "40 N"}]}, {"id": "physics-moving-charges-and-magnetism_Q215", "difficulty": "olympiad", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 25 kg, R = 9 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 25 kg, R = 9 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "1012.5 kg·m²", "hi": "1012.5 kg·m²"}, {"en": "2531.25 kg·m²", "hi": "2531.25 kg·m²"}, {"en": "3037.5 kg·m²", "hi": "3037.5 kg·m²"}, {"en": "506.25 kg·m²", "hi": "506.25 kg·m²"}]}, {"id": "physics-moving-charges-and-magnetism_Q216", "difficulty": "olympiad", "question": {"en": "[JEE Main] A reversible Carnot engine works between 655 K and 344 K. Its maximum efficiency is:", "hi": "[JEE Main] 655 K व 344 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "52.52%", "hi": "52.52%"}, {"en": "47.48%", "hi": "47.48%"}, {"en": "35.61%", "hi": "35.61%"}, {"en": "59.98%", "hi": "59.98%"}]}, {"id": "physics-moving-charges-and-magnetism_Q217", "difficulty": "olympiad", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 6 Ω, L = 8 H, C = 2 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 6 Ω, L = 8 H, C = 2 μF) का गुणता कारक Q है:"}, "options": [{"en": "166.66", "hi": "166.66"}, {"en": "666.66", "hi": "666.66"}, {"en": "333.33", "hi": "333.33"}, {"en": "348.33", "hi": "348.33"}]}, {"id": "physics-moving-charges-and-magnetism_Q218", "difficulty": "olympiad", "question": {"en": "[JEE Main] Sound source (766 Hz) approaches a stationary listener at 35 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 766 Hz ध्वनि स्रोत 35 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "871.9 Hz", "hi": "871.9 Hz"}, {"en": "766 Hz", "hi": "766 Hz"}, {"en": "694.51 Hz", "hi": "694.51 Hz"}, {"en": "853.9 Hz", "hi": "853.9 Hz"}]}, {"id": "physics-moving-charges-and-magnetism_Q219", "difficulty": "olympiad", "question": {"en": "[Olympiad] Block (3 kg) slides on smooth wedge (12 kg, θ = 53°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 12 kg, 53° वेज पर 3 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "2.072 m/s²", "hi": "2.072 m/s²"}, {"en": "7.986 m/s²", "hi": "7.986 m/s²"}, {"en": "1.036 m/s²", "hi": "1.036 m/s²"}, {"en": "2.0 m/s²", "hi": "2.0 m/s²"}]}, {"id": "physics-moving-charges-and-magnetism_Q220", "difficulty": "olympiad", "question": {"en": "[JEE Main/Adv] For Moving Charges and Magnetism: if Z = A^5 B^2 / C^2 with % errors 3.5%, 1.5%, 3.0%, maximum % error in Z is:", "hi": "[JEE Main/Adv] गतिमान आवेश तथा चुंबकत्व: यदि Z = A^5 B^2 / C^2 में % त्रुटियाँ क्रमशः 3.5%, 1.5%, 3.0% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "20.5%", "hi": "20.5%"}, {"en": "27.9%", "hi": "27.9%"}, {"en": "8.0%", "hi": "8.0%"}, {"en": "26.5%", "hi": "26.5%"}]}, {"id": "physics-moving-charges-and-magnetism_Q221", "difficulty": "olympiad", "question": {"en": "[JEE Adv] A particle is launched at u = 10 m/s at θ = 45° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 10 m/s व θ = 45° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "10.0 m", "hi": "10.0 m"}, {"en": "5.0 m", "hi": "5.0 m"}, {"en": "2.5 m", "hi": "2.5 m"}, {"en": "5.0 m (alt 1)", "hi": "5.0 m (alt 1)"}]}, {"id": "physics-moving-charges-and-magnetism_Q222", "difficulty": "olympiad", "question": {"en": "[JEE Main] Masses 10 kg and 26 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 10 kg व 26 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "144.44 N", "hi": "144.44 N"}, {"en": "156.44 N", "hi": "156.44 N"}, {"en": "100 N", "hi": "100 N"}, {"en": "180 N", "hi": "180 N"}]}, {"id": "physics-moving-charges-and-magnetism_Q223", "difficulty": "olympiad", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 9 kg, R = 9 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 9 kg, R = 9 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "911.25 kg·m²", "hi": "911.25 kg·m²"}, {"en": "182.25 kg·m²", "hi": "182.25 kg·m²"}, {"en": "364.5 kg·m²", "hi": "364.5 kg·m²"}, {"en": "1093.5 kg·m²", "hi": "1093.5 kg·m²"}]}, {"id": "physics-moving-charges-and-magnetism_Q224", "difficulty": "olympiad", "question": {"en": "[JEE Main] A reversible Carnot engine works between 1151 K and 217 K. Its maximum efficiency is:", "hi": "[JEE Main] 1151 K व 217 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "81.15%", "hi": "81.15%"}, {"en": "93.65%", "hi": "93.65%"}, {"en": "18.85%", "hi": "18.85%"}, {"en": "60.86%", "hi": "60.86%"}]}, {"id": "physics-moving-charges-and-magnetism_Q225", "difficulty": "olympiad", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 25 Ω, L = 3 H, C = 1 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 25 Ω, L = 3 H, C = 1 μF) का गुणता कारक Q है:"}, "options": [{"en": "34.64", "hi": "34.64"}, {"en": "84.28", "hi": "84.28"}, {"en": "69.28", "hi": "69.28"}, {"en": "138.56", "hi": "138.56"}]}, {"id": "physics-moving-charges-and-magnetism_Q226", "difficulty": "olympiad", "question": {"en": "[JEE Main] Sound source (689 Hz) approaches a stationary listener at 74 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 689 Hz ध्वनि स्रोत 74 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "689 Hz", "hi": "689 Hz"}, {"en": "565.85 Hz", "hi": "565.85 Hz"}, {"en": "880.68 Hz", "hi": "880.68 Hz"}, {"en": "898.68 Hz", "hi": "898.68 Hz"}]}, {"id": "physics-moving-charges-and-magnetism_Q227", "difficulty": "olympiad", "question": {"en": "[Olympiad] Block (2 kg) slides on smooth wedge (14 kg, θ = 37°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 14 kg, 37° वेज पर 2 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "1.25 m/s²", "hi": "1.25 m/s²"}, {"en": "6.018 m/s²", "hi": "6.018 m/s²"}, {"en": "1.306 m/s²", "hi": "1.306 m/s²"}, {"en": "0.653 m/s²", "hi": "0.653 m/s²"}]}, {"id": "physics-moving-charges-and-magnetism_Q228", "difficulty": "olympiad", "question": {"en": "[JEE Main/Adv] For Moving Charges and Magnetism: if Z = A^3 B^4 / C^4 with % errors 2.2%, 1.6%, 2.3%, maximum % error in Z is:", "hi": "[JEE Main/Adv] गतिमान आवेश तथा चुंबकत्व: यदि Z = A^3 B^4 / C^4 में % त्रुटियाँ क्रमशः 2.2%, 1.6%, 2.3% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "23.6%", "hi": "23.6%"}, {"en": "9.4%", "hi": "9.4%"}, {"en": "6.1%", "hi": "6.1%"}, {"en": "22.2%", "hi": "22.2%"}]}, {"id": "physics-moving-charges-and-magnetism_Q229", "difficulty": "olympiad", "question": {"en": "[JEE Adv] A particle is launched at u = 16 m/s at θ = 45° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 16 m/s व θ = 45° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "12.8 m (alt 1)", "hi": "12.8 m (alt 1)"}, {"en": "25.6 m", "hi": "25.6 m"}, {"en": "6.4 m", "hi": "6.4 m"}, {"en": "12.8 m", "hi": "12.8 m"}]}, {"id": "physics-moving-charges-and-magnetism_Q230", "difficulty": "olympiad", "question": {"en": "[JEE Main] Masses 17 kg and 36 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 17 kg व 36 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "230.94 N", "hi": "230.94 N"}, {"en": "265 N", "hi": "265 N"}, {"en": "242.94 N", "hi": "242.94 N"}, {"en": "170 N", "hi": "170 N"}]}, {"id": "physics-moving-charges-and-magnetism_Q231", "difficulty": "olympiad", "question": {"en": "[JEE Main] A reversible Carnot engine works between 822 K and 230 K. Its maximum efficiency is:", "hi": "[JEE Main] 822 K व 230 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "84.52%", "hi": "84.52%"}, {"en": "72.02%", "hi": "72.02%"}, {"en": "27.98%", "hi": "27.98%"}, {"en": "54.02%", "hi": "54.02%"}]}, {"id": "physics-moving-charges-and-magnetism_Q232", "difficulty": "olympiad", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 54 Ω, L = 1 H, C = 25 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 54 Ω, L = 1 H, C = 25 μF) का गुणता कारक Q है:"}, "options": [{"en": "18.7", "hi": "18.7"}, {"en": "1.85", "hi": "1.85"}, {"en": "3.7", "hi": "3.7"}, {"en": "7.4", "hi": "7.4"}]}, {"id": "physics-moving-charges-and-magnetism_Q233", "difficulty": "olympiad", "question": {"en": "[JEE Main] Sound source (392 Hz) approaches a stationary listener at 29 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 392 Hz ध्वनि स्रोत 29 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "392 Hz", "hi": "392 Hz"}, {"en": "361.19 Hz", "hi": "361.19 Hz"}, {"en": "446.55 Hz", "hi": "446.55 Hz"}, {"en": "428.55 Hz", "hi": "428.55 Hz"}]}, {"id": "physics-moving-charges-and-magnetism_Q234", "difficulty": "olympiad", "question": {"en": "[JEE Main/Adv] For Moving Charges and Magnetism: if Z = A^2 B^2 / C^4 with % errors 3.3%, 1.4%, 3.0%, maximum % error in Z is:", "hi": "[JEE Main/Adv] गतिमान आवेश तथा चुंबकत्व: यदि Z = A^2 B^2 / C^4 में % त्रुटियाँ क्रमशः 3.3%, 1.4%, 3.0% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "7.7%", "hi": "7.7%"}, {"en": "15.8%", "hi": "15.8%"}, {"en": "22.8%", "hi": "22.8%"}, {"en": "21.4%", "hi": "21.4%"}]}, {"id": "physics-moving-charges-and-magnetism_Q235", "difficulty": "olympiad", "question": {"en": "[JEE Adv] A particle is launched at u = 42 m/s at θ = 75° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 42 m/s व θ = 75° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "11.82 m", "hi": "11.82 m"}, {"en": "5.91 m", "hi": "5.91 m"}, {"en": "176.4 m", "hi": "176.4 m"}, {"en": "23.64 m", "hi": "23.64 m"}]}, {"id": "physics-moving-charges-and-magnetism_Q236", "difficulty": "olympiad", "question": {"en": "[JEE Main] Masses 2 kg and 38 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 2 kg व 38 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "20 N", "hi": "20 N"}, {"en": "50.0 N", "hi": "50.0 N"}, {"en": "200 N", "hi": "200 N"}, {"en": "38.0 N", "hi": "38.0 N"}]}, {"id": "physics-moving-charges-and-magnetism_Q237", "difficulty": "olympiad", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 4 kg, R = 4 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 4 kg, R = 4 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "96.0 kg·m²", "hi": "96.0 kg·m²"}, {"en": "16.0 kg·m²", "hi": "16.0 kg·m²"}, {"en": "32.0 kg·m²", "hi": "32.0 kg·m²"}, {"en": "80.0 kg·m²", "hi": "80.0 kg·m²"}]}, {"id": "physics-moving-charges-and-magnetism_Q238", "difficulty": "olympiad", "question": {"en": "[JEE Main] A reversible Carnot engine works between 481 K and 269 K. Its maximum efficiency is:", "hi": "[JEE Main] 481 K व 269 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "33.05%", "hi": "33.05%"}, {"en": "56.57%", "hi": "56.57%"}, {"en": "55.93%", "hi": "55.93%"}, {"en": "44.07%", "hi": "44.07%"}]}, {"id": "physics-moving-charges-and-magnetism_Q239", "difficulty": "olympiad", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 36 Ω, L = 5 H, C = 16 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 36 Ω, L = 5 H, C = 16 μF) का गुणता कारक Q है:"}, "options": [{"en": "30.53", "hi": "30.53"}, {"en": "15.53", "hi": "15.53"}, {"en": "31.06", "hi": "31.06"}, {"en": "7.76", "hi": "7.76"}]}, {"id": "physics-moving-charges-and-magnetism_Q240", "difficulty": "olympiad", "question": {"en": "[JEE Main] Sound source (395 Hz) approaches a stationary listener at 17 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 395 Hz ध्वनि स्रोत 17 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "415.79 Hz", "hi": "415.79 Hz"}, {"en": "376.19 Hz", "hi": "376.19 Hz"}, {"en": "395 Hz", "hi": "395 Hz"}, {"en": "433.79 Hz", "hi": "433.79 Hz"}]}, {"id": "physics-moving-charges-and-magnetism_Q241", "difficulty": "olympiad", "question": {"en": "[Olympiad] Block (1 kg) slides on smooth wedge (4 kg, θ = 37°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 4 kg, 37° वेज पर 1 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "1.102 m/s²", "hi": "1.102 m/s²"}, {"en": "2.0 m/s²", "hi": "2.0 m/s²"}, {"en": "6.018 m/s²", "hi": "6.018 m/s²"}, {"en": "2.204 m/s²", "hi": "2.204 m/s²"}]}, {"id": "physics-moving-charges-and-magnetism_Q242", "difficulty": "olympiad", "question": {"en": "[JEE Main/Adv] For Moving Charges and Magnetism: if Z = A^1 B^4 / C^4 with % errors 1.4%, 3.2%, 1.7%, maximum % error in Z is:", "hi": "[JEE Main/Adv] गतिमान आवेश तथा चुंबकत्व: यदि Z = A^1 B^4 / C^4 में % त्रुटियाँ क्रमशः 1.4%, 3.2%, 1.7% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "22.4%", "hi": "22.4%"}, {"en": "4.6%", "hi": "4.6%"}, {"en": "21.0%", "hi": "21.0%"}, {"en": "6.3%", "hi": "6.3%"}]}, {"id": "physics-moving-charges-and-magnetism_Q243", "difficulty": "olympiad", "question": {"en": "[JEE Adv] A particle is launched at u = 15 m/s at θ = 60° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 15 m/s व θ = 60° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "22.5 m", "hi": "22.5 m"}, {"en": "2.81 m", "hi": "2.81 m"}, {"en": "11.26 m", "hi": "11.26 m"}, {"en": "5.63 m", "hi": "5.63 m"}]}, {"id": "physics-moving-charges-and-magnetism_Q244", "difficulty": "olympiad", "question": {"en": "[JEE Main] Masses 6 kg and 38 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 6 kg व 38 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "115.64 N", "hi": "115.64 N"}, {"en": "60 N", "hi": "60 N"}, {"en": "103.64 N", "hi": "103.64 N"}, {"en": "220 N", "hi": "220 N"}]}, {"id": "physics-moving-charges-and-magnetism_Q245", "difficulty": "olympiad", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 15 kg, R = 6 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 15 kg, R = 6 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "270.0 kg·m²", "hi": "270.0 kg·m²"}, {"en": "675.0 kg·m²", "hi": "675.0 kg·m²"}, {"en": "135.0 kg·m²", "hi": "135.0 kg·m²"}, {"en": "810.0 kg·m²", "hi": "810.0 kg·m²"}]}, {"id": "physics-moving-charges-and-magnetism_Q246", "difficulty": "olympiad", "question": {"en": "[JEE Main] A reversible Carnot engine works between 807 K and 347 K. Its maximum efficiency is:", "hi": "[JEE Main] 807 K व 347 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "69.5%", "hi": "69.5%"}, {"en": "43.0%", "hi": "43.0%"}, {"en": "57.0%", "hi": "57.0%"}, {"en": "42.75%", "hi": "42.75%"}]}, {"id": "physics-moving-charges-and-magnetism_Q247", "difficulty": "olympiad", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 68 Ω, L = 2 H, C = 10 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 68 Ω, L = 2 H, C = 10 μF) का गुणता कारक Q है:"}, "options": [{"en": "6.58", "hi": "6.58"}, {"en": "3.29", "hi": "3.29"}, {"en": "13.16", "hi": "13.16"}, {"en": "21.58", "hi": "21.58"}]}, {"id": "physics-moving-charges-and-magnetism_Q248", "difficulty": "olympiad", "question": {"en": "[JEE Main] Sound source (494 Hz) approaches a stationary listener at 61 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 494 Hz ध्वनि स्रोत 61 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "494 Hz", "hi": "494 Hz"}, {"en": "620.01 Hz", "hi": "620.01 Hz"}, {"en": "418.85 Hz", "hi": "418.85 Hz"}, {"en": "602.01 Hz", "hi": "602.01 Hz"}]}, {"id": "physics-moving-charges-and-magnetism_Q249", "difficulty": "olympiad", "question": {"en": "[Olympiad] Block (2 kg) slides on smooth wedge (10 kg, θ = 37°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 10 kg, 37° वेज पर 2 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "6.018 m/s²", "hi": "6.018 m/s²"}, {"en": "1.667 m/s²", "hi": "1.667 m/s²"}, {"en": "0.896 m/s²", "hi": "0.896 m/s²"}, {"en": "1.792 m/s²", "hi": "1.792 m/s²"}]}, {"id": "physics-moving-charges-and-magnetism_Q250", "difficulty": "olympiad", "question": {"en": "[JEE Main/Adv] For Moving Charges and Magnetism: if Z = A^3 B^2 / C^2 with % errors 0.3%, 1.0%, 2.8%, maximum % error in Z is:", "hi": "[JEE Main/Adv] गतिमान आवेश तथा चुंबकत्व: यदि Z = A^3 B^2 / C^2 में % त्रुटियाँ क्रमशः 0.3%, 1.0%, 2.8% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "4.1%", "hi": "4.1%"}, {"en": "4.5%", "hi": "4.5%"}, {"en": "8.5%", "hi": "8.5%"}, {"en": "9.9%", "hi": "9.9%"}]}, {"id": "physics-moving-charges-and-magnetism_Q251", "difficulty": "olympiad", "question": {"en": "[JEE Adv] A particle is launched at u = 46 m/s at θ = 37° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 46 m/s व θ = 37° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "134.96 m", "hi": "134.96 m"}, {"en": "67.48 m", "hi": "67.48 m"}, {"en": "269.92 m", "hi": "269.92 m"}, {"en": "211.6 m", "hi": "211.6 m"}]}, {"id": "physics-moving-charges-and-magnetism_Q252", "difficulty": "olympiad", "question": {"en": "[JEE Main] Masses 11 kg and 25 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 11 kg व 25 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "110 N", "hi": "110 N"}, {"en": "152.78 N", "hi": "152.78 N"}, {"en": "164.78 N", "hi": "164.78 N"}, {"en": "180 N", "hi": "180 N"}]}, {"id": "physics-moving-charges-and-magnetism_Q253", "difficulty": "olympiad", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 21 kg, R = 3 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 21 kg, R = 3 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "236.25 kg·m²", "hi": "236.25 kg·m²"}, {"en": "94.5 kg·m²", "hi": "94.5 kg·m²"}, {"en": "283.5 kg·m²", "hi": "283.5 kg·m²"}, {"en": "47.25 kg·m²", "hi": "47.25 kg·m²"}]}, {"id": "physics-moving-charges-and-magnetism_Q254", "difficulty": "olympiad", "question": {"en": "[JEE Main] A reversible Carnot engine works between 608 K and 378 K. Its maximum efficiency is:", "hi": "[JEE Main] 608 K व 378 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "50.33%", "hi": "50.33%"}, {"en": "62.17%", "hi": "62.17%"}, {"en": "28.37%", "hi": "28.37%"}, {"en": "37.83%", "hi": "37.83%"}]}, {"id": "physics-moving-charges-and-magnetism_Q255", "difficulty": "olympiad", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 12 Ω, L = 2 H, C = 16 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 12 Ω, L = 2 H, C = 16 μF) का गुणता कारक Q है:"}, "options": [{"en": "58.92", "hi": "58.92"}, {"en": "44.46", "hi": "44.46"}, {"en": "14.73", "hi": "14.73"}, {"en": "29.46", "hi": "29.46"}]}, {"id": "physics-moving-charges-and-magnetism_Q256", "difficulty": "olympiad", "question": {"en": "[JEE Main] Sound source (627 Hz) approaches a stationary listener at 11 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 627 Hz ध्वनि स्रोत 11 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "627 Hz", "hi": "627 Hz"}, {"en": "607.35 Hz", "hi": "607.35 Hz"}, {"en": "647.96 Hz", "hi": "647.96 Hz"}, {"en": "665.96 Hz", "hi": "665.96 Hz"}]}, {"id": "physics-moving-charges-and-magnetism_Q257", "difficulty": "olympiad", "question": {"en": "[Olympiad] Block (2 kg) slides on smooth wedge (15 kg, θ = 30°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 15 kg, 30° वेज पर 2 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "5.0 m/s²", "hi": "5.0 m/s²"}, {"en": "1.118 m/s²", "hi": "1.118 m/s²"}, {"en": "1.176 m/s²", "hi": "1.176 m/s²"}, {"en": "0.559 m/s²", "hi": "0.559 m/s²"}]}, {"id": "physics-moving-charges-and-magnetism_Q258", "difficulty": "olympiad", "question": {"en": "[JEE Main/Adv] For Moving Charges and Magnetism: if Z = A^1 B^3 / C^3 with % errors 0.5%, 2.7%, 1.5%, maximum % error in Z is:", "hi": "[JEE Main/Adv] गतिमान आवेश तथा चुंबकत्व: यदि Z = A^1 B^3 / C^3 में % त्रुटियाँ क्रमशः 0.5%, 2.7%, 1.5% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "4.7%", "hi": "4.7%"}, {"en": "3.1%", "hi": "3.1%"}, {"en": "13.1%", "hi": "13.1%"}, {"en": "14.5%", "hi": "14.5%"}]}, {"id": "physics-moving-charges-and-magnetism_Q259", "difficulty": "olympiad", "question": {"en": "[JEE Adv] A particle is launched at u = 61 m/s at θ = 15° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 61 m/s व θ = 15° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "372.1 m", "hi": "372.1 m"}, {"en": "173.59 m", "hi": "173.59 m"}, {"en": "347.17 m", "hi": "347.17 m"}, {"en": "694.34 m", "hi": "694.34 m"}]}, {"id": "physics-moving-charges-and-magnetism_Q260", "difficulty": "olympiad", "question": {"en": "[JEE Main] Masses 14 kg and 33 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 14 kg व 33 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "235 N", "hi": "235 N"}, {"en": "196.6 N", "hi": "196.6 N"}, {"en": "208.6 N", "hi": "208.6 N"}, {"en": "140 N", "hi": "140 N"}]}, {"id": "physics-moving-charges-and-magnetism_Q261", "difficulty": "olympiad", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 15 kg, R = 11 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 15 kg, R = 11 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "2722.5 kg·m²", "hi": "2722.5 kg·m²"}, {"en": "453.75 kg·m²", "hi": "453.75 kg·m²"}, {"en": "907.5 kg·m²", "hi": "907.5 kg·m²"}, {"en": "2268.75 kg·m²", "hi": "2268.75 kg·m²"}]}, {"id": "physics-moving-charges-and-magnetism_Q262", "difficulty": "olympiad", "question": {"en": "[JEE Main] A reversible Carnot engine works between 938 K and 347 K. Its maximum efficiency is:", "hi": "[JEE Main] 938 K व 347 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "36.99%", "hi": "36.99%"}, {"en": "47.26%", "hi": "47.26%"}, {"en": "75.51%", "hi": "75.51%"}, {"en": "63.01%", "hi": "63.01%"}]}, {"id": "physics-moving-charges-and-magnetism_Q263", "difficulty": "olympiad", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 63 Ω, L = 5 H, C = 16 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 63 Ω, L = 5 H, C = 16 μF) का गुणता कारक Q है:"}, "options": [{"en": "23.87", "hi": "23.87"}, {"en": "17.74", "hi": "17.74"}, {"en": "4.43", "hi": "4.43"}, {"en": "8.87", "hi": "8.87"}]}, {"id": "physics-moving-charges-and-magnetism_Q264", "difficulty": "olympiad", "question": {"en": "[JEE Main] Sound source (274 Hz) approaches a stationary listener at 31 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 274 Hz ध्वनि स्रोत 31 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "301.49 Hz", "hi": "301.49 Hz"}, {"en": "274 Hz", "hi": "274 Hz"}, {"en": "251.11 Hz", "hi": "251.11 Hz"}, {"en": "319.49 Hz", "hi": "319.49 Hz"}]}, {"id": "physics-moving-charges-and-magnetism_Q265", "difficulty": "olympiad", "question": {"en": "[Olympiad] Block (3 kg) slides on smooth wedge (13 kg, θ = 45°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 13 kg, 45° वेज पर 3 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "1.034 m/s²", "hi": "1.034 m/s²"}, {"en": "7.071 m/s²", "hi": "7.071 m/s²"}, {"en": "1.875 m/s²", "hi": "1.875 m/s²"}, {"en": "2.068 m/s²", "hi": "2.068 m/s²"}]}, {"id": "physics-moving-charges-and-magnetism_Q266", "difficulty": "olympiad", "question": {"en": "[JEE Main/Adv] For Moving Charges and Magnetism: if Z = A^3 B^3 / C^2 with % errors 1.5%, 1.5%, 2.9%, maximum % error in Z is:", "hi": "[JEE Main/Adv] गतिमान आवेश तथा चुंबकत्व: यदि Z = A^3 B^3 / C^2 में % त्रुटियाँ क्रमशः 1.5%, 1.5%, 2.9% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "16.2%", "hi": "16.2%"}, {"en": "5.8%", "hi": "5.8%"}, {"en": "5.9%", "hi": "5.9%"}, {"en": "14.8%", "hi": "14.8%"}]}, {"id": "physics-moving-charges-and-magnetism_Q267", "difficulty": "olympiad", "question": {"en": "[JEE Adv] A particle is launched at u = 14 m/s at θ = 30° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 14 m/s व θ = 30° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "19.6 m", "hi": "19.6 m"}, {"en": "7.35 m", "hi": "7.35 m"}, {"en": "29.4 m", "hi": "29.4 m"}, {"en": "14.7 m", "hi": "14.7 m"}]}, {"id": "physics-moving-charges-and-magnetism_Q268", "difficulty": "olympiad", "question": {"en": "[JEE Main] Masses 14 kg and 41 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 14 kg व 41 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "220.73 N", "hi": "220.73 N"}, {"en": "275 N", "hi": "275 N"}, {"en": "208.73 N", "hi": "208.73 N"}, {"en": "140 N", "hi": "140 N"}]}, {"id": "physics-moving-charges-and-magnetism_Q269", "difficulty": "olympiad", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 12 kg, R = 10 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 12 kg, R = 10 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "300.0 kg·m²", "hi": "300.0 kg·m²"}, {"en": "600.0 kg·m²", "hi": "600.0 kg·m²"}, {"en": "1500.0 kg·m²", "hi": "1500.0 kg·m²"}, {"en": "1800.0 kg·m²", "hi": "1800.0 kg·m²"}]}, {"id": "physics-moving-charges-and-magnetism_Q270", "difficulty": "olympiad", "question": {"en": "[JEE Main] A reversible Carnot engine works between 631 K and 315 K. Its maximum efficiency is:", "hi": "[JEE Main] 631 K व 315 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "37.56%", "hi": "37.56%"}, {"en": "62.58%", "hi": "62.58%"}, {"en": "49.92%", "hi": "49.92%"}, {"en": "50.08%", "hi": "50.08%"}]}, {"id": "physics-moving-charges-and-magnetism_Q271", "difficulty": "olympiad", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 64 Ω, L = 5 H, C = 10 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 64 Ω, L = 5 H, C = 10 μF) का गुणता कारक Q है:"}, "options": [{"en": "22.1", "hi": "22.1"}, {"en": "5.53", "hi": "5.53"}, {"en": "26.05", "hi": "26.05"}, {"en": "11.05", "hi": "11.05"}]}, {"id": "physics-moving-charges-and-magnetism_Q272", "difficulty": "olympiad", "question": {"en": "[JEE Main] Sound source (468 Hz) approaches a stationary listener at 15 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 468 Hz ध्वनि स्रोत 15 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "489.6 Hz", "hi": "489.6 Hz"}, {"en": "507.6 Hz", "hi": "507.6 Hz"}, {"en": "468 Hz", "hi": "468 Hz"}, {"en": "448.23 Hz", "hi": "448.23 Hz"}]}, {"id": "physics-moving-charges-and-magnetism_Q273", "difficulty": "olympiad", "question": {"en": "[Olympiad] Block (1 kg) slides on smooth wedge (5 kg, θ = 45°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 5 kg, 45° वेज पर 1 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "7.071 m/s²", "hi": "7.071 m/s²"}, {"en": "1.818 m/s²", "hi": "1.818 m/s²"}, {"en": "1.667 m/s²", "hi": "1.667 m/s²"}, {"en": "0.909 m/s²", "hi": "0.909 m/s²"}]}, {"id": "physics-moving-charges-and-magnetism_Q274", "difficulty": "olympiad", "question": {"en": "[JEE Main/Adv] For Moving Charges and Magnetism: if Z = A^4 B^2 / C^4 with % errors 0.6%, 2.6%, 3.2%, maximum % error in Z is:", "hi": "[JEE Main/Adv] गतिमान आवेश तथा चुंबकत्व: यदि Z = A^4 B^2 / C^4 में % त्रुटियाँ क्रमशः 0.6%, 2.6%, 3.2% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "21.8%", "hi": "21.8%"}, {"en": "20.4%", "hi": "20.4%"}, {"en": "6.4%", "hi": "6.4%"}, {"en": "10.0%", "hi": "10.0%"}]}, {"id": "physics-moving-charges-and-magnetism_Q275", "difficulty": "olympiad", "question": {"en": "[JEE Adv] A particle is launched at u = 58 m/s at θ = 53° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 58 m/s व θ = 53° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "60.92 m", "hi": "60.92 m"}, {"en": "336.4 m", "hi": "336.4 m"}, {"en": "121.84 m", "hi": "121.84 m"}, {"en": "243.68 m", "hi": "243.68 m"}]}, {"id": "physics-moving-charges-and-magnetism_Q276", "difficulty": "olympiad", "question": {"en": "[JEE Main] Masses 4 kg and 28 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 4 kg व 28 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "82.0 N", "hi": "82.0 N"}, {"en": "160 N", "hi": "160 N"}, {"en": "70.0 N", "hi": "70.0 N"}, {"en": "40 N", "hi": "40 N"}]}, {"id": "physics-moving-charges-and-magnetism_Q277", "difficulty": "olympiad", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 17 kg, R = 6 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 17 kg, R = 6 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "765.0 kg·m²", "hi": "765.0 kg·m²"}, {"en": "306.0 kg·m²", "hi": "306.0 kg·m²"}, {"en": "918.0 kg·m²", "hi": "918.0 kg·m²"}, {"en": "153.0 kg·m²", "hi": "153.0 kg·m²"}]}, {"id": "physics-moving-charges-and-magnetism_Q278", "difficulty": "olympiad", "question": {"en": "[JEE Main] A reversible Carnot engine works between 577 K and 328 K. Its maximum efficiency is:", "hi": "[JEE Main] 577 K व 328 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "56.85%", "hi": "56.85%"}, {"en": "55.65%", "hi": "55.65%"}, {"en": "43.15%", "hi": "43.15%"}, {"en": "32.36%", "hi": "32.36%"}]}, {"id": "physics-moving-charges-and-magnetism_Q279", "difficulty": "olympiad", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 57 Ω, L = 5 H, C = 16 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 57 Ω, L = 5 H, C = 16 μF) का गुणता कारक Q है:"}, "options": [{"en": "4.91", "hi": "4.91"}, {"en": "9.81", "hi": "9.81"}, {"en": "19.62", "hi": "19.62"}, {"en": "24.81", "hi": "24.81"}]}, {"id": "physics-moving-charges-and-magnetism_Q280", "difficulty": "olympiad", "question": {"en": "[JEE Main] Sound source (716 Hz) approaches a stationary listener at 76 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 716 Hz ध्वनि स्रोत 76 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "940.12 Hz", "hi": "940.12 Hz"}, {"en": "716 Hz", "hi": "716 Hz"}, {"en": "585.19 Hz", "hi": "585.19 Hz"}, {"en": "922.12 Hz", "hi": "922.12 Hz"}]}, {"id": "physics-moving-charges-and-magnetism_Q281", "difficulty": "olympiad", "question": {"en": "[Olympiad] Block (3 kg) slides on smooth wedge (4 kg, θ = 45°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 4 kg, 45° वेज पर 3 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "5.454 m/s²", "hi": "5.454 m/s²"}, {"en": "2.727 m/s²", "hi": "2.727 m/s²"}, {"en": "4.286 m/s²", "hi": "4.286 m/s²"}, {"en": "7.071 m/s²", "hi": "7.071 m/s²"}]}, {"id": "physics-moving-charges-and-magnetism_Q282", "difficulty": "olympiad", "question": {"en": "[JEE Main/Adv] For Moving Charges and Magnetism: if Z = A^5 B^3 / C^4 with % errors 0.7%, 2.0%, 0.6%, maximum % error in Z is:", "hi": "[JEE Main/Adv] गतिमान आवेश तथा चुंबकत्व: यदि Z = A^5 B^3 / C^4 में % त्रुटियाँ क्रमशः 0.7%, 2.0%, 0.6% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "13.3%", "hi": "13.3%"}, {"en": "11.9%", "hi": "11.9%"}, {"en": "0.1%", "hi": "0.1%"}, {"en": "3.3%", "hi": "3.3%"}]}, {"id": "physics-moving-charges-and-magnetism_Q283", "difficulty": "olympiad", "question": {"en": "[JEE Adv] A particle is launched at u = 10 m/s at θ = 53° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 10 m/s व θ = 53° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "10.0 m", "hi": "10.0 m"}, {"en": "1.81 m", "hi": "1.81 m"}, {"en": "7.24 m", "hi": "7.24 m"}, {"en": "3.62 m", "hi": "3.62 m"}]}, {"id": "physics-moving-charges-and-magnetism_Q284", "difficulty": "olympiad", "question": {"en": "[JEE Main] Masses 5 kg and 35 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 5 kg व 35 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "87.5 N", "hi": "87.5 N"}, {"en": "99.5 N", "hi": "99.5 N"}, {"en": "50 N", "hi": "50 N"}, {"en": "200 N", "hi": "200 N"}]}, {"id": "physics-moving-charges-and-magnetism_Q285", "difficulty": "olympiad", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 24 kg, R = 4 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 24 kg, R = 4 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "96.0 kg·m²", "hi": "96.0 kg·m²"}, {"en": "576.0 kg·m²", "hi": "576.0 kg·m²"}, {"en": "480.0 kg·m²", "hi": "480.0 kg·m²"}, {"en": "192.0 kg·m²", "hi": "192.0 kg·m²"}]}, {"id": "physics-moving-charges-and-magnetism_Q286", "difficulty": "olympiad", "question": {"en": "[JEE Main] A reversible Carnot engine works between 854 K and 220 K. Its maximum efficiency is:", "hi": "[JEE Main] 854 K व 220 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "74.24%", "hi": "74.24%"}, {"en": "55.68%", "hi": "55.68%"}, {"en": "86.74%", "hi": "86.74%"}, {"en": "25.76%", "hi": "25.76%"}]}, {"id": "physics-moving-charges-and-magnetism_Q287", "difficulty": "olympiad", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 45 Ω, L = 1 H, C = 1 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 45 Ω, L = 1 H, C = 1 μF) का गुणता कारक Q है:"}, "options": [{"en": "22.22", "hi": "22.22"}, {"en": "11.11", "hi": "11.11"}, {"en": "37.22", "hi": "37.22"}, {"en": "44.44", "hi": "44.44"}]}, {"id": "physics-moving-charges-and-magnetism_Q288", "difficulty": "olympiad", "question": {"en": "[JEE Main] Sound source (811 Hz) approaches a stationary listener at 58 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 811 Hz ध्वनि स्रोत 58 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "995.8 Hz", "hi": "995.8 Hz"}, {"en": "811 Hz", "hi": "811 Hz"}, {"en": "977.8 Hz", "hi": "977.8 Hz"}, {"en": "692.81 Hz", "hi": "692.81 Hz"}]}, {"id": "physics-moving-charges-and-magnetism_Q289", "difficulty": "olympiad", "question": {"en": "[Olympiad] Block (5 kg) slides on smooth wedge (1 kg, θ = 37°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 1 kg, 37° वेज पर 5 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "8.333 m/s²", "hi": "8.333 m/s²"}, {"en": "17.098 m/s²", "hi": "17.098 m/s²"}, {"en": "8.549 m/s²", "hi": "8.549 m/s²"}, {"en": "6.018 m/s²", "hi": "6.018 m/s²"}]}, {"id": "physics-moving-charges-and-magnetism_Q290", "difficulty": "olympiad", "question": {"en": "[JEE Main/Adv] For Moving Charges and Magnetism: if Z = A^6 B^2 / C^1 with % errors 3.4%, 0.6%, 0.6%, maximum % error in Z is:", "hi": "[JEE Main/Adv] गतिमान आवेश तथा चुंबकत्व: यदि Z = A^6 B^2 / C^1 में % त्रुटियाँ क्रमशः 3.4%, 0.6%, 0.6% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "4.6%", "hi": "4.6%"}, {"en": "22.2%", "hi": "22.2%"}, {"en": "19.8%", "hi": "19.8%"}, {"en": "23.6%", "hi": "23.6%"}]}, {"id": "physics-moving-charges-and-magnetism_Q291", "difficulty": "olympiad", "question": {"en": "[JEE Adv] A particle is launched at u = 22 m/s at θ = 45° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 22 m/s व θ = 45° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "24.2 m (alt 1)", "hi": "24.2 m (alt 1)"}, {"en": "24.2 m", "hi": "24.2 m"}, {"en": "48.4 m", "hi": "48.4 m"}, {"en": "12.1 m", "hi": "12.1 m"}]}, {"id": "physics-moving-charges-and-magnetism_Q292", "difficulty": "olympiad", "question": {"en": "[JEE Main] Masses 16 kg and 22 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 16 kg व 22 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "190 N", "hi": "190 N"}, {"en": "197.26 N", "hi": "197.26 N"}, {"en": "160 N", "hi": "160 N"}, {"en": "185.26 N", "hi": "185.26 N"}]}, {"id": "physics-moving-charges-and-magnetism_Q293", "difficulty": "olympiad", "question": {"en": "[JEE Main] A reversible Carnot engine works between 1041 K and 325 K. Its maximum efficiency is:", "hi": "[JEE Main] 1041 K व 325 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "31.22%", "hi": "31.22%"}, {"en": "51.59%", "hi": "51.59%"}, {"en": "81.28%", "hi": "81.28%"}, {"en": "68.78%", "hi": "68.78%"}]}, {"id": "physics-moving-charges-and-magnetism_Q294", "difficulty": "olympiad", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 27 Ω, L = 9 H, C = 16 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 27 Ω, L = 9 H, C = 16 μF) का गुणता कारक Q है:"}, "options": [{"en": "27.78", "hi": "27.78"}, {"en": "42.78", "hi": "42.78"}, {"en": "55.56", "hi": "55.56"}, {"en": "13.89", "hi": "13.89"}]}, {"id": "physics-moving-charges-and-magnetism_Q295", "difficulty": "olympiad", "question": {"en": "[JEE Main] Sound source (585 Hz) approaches a stationary listener at 34 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 585 Hz ध्वनि स्रोत 34 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "650.0 Hz", "hi": "650.0 Hz"}, {"en": "531.82 Hz", "hi": "531.82 Hz"}, {"en": "668.0 Hz", "hi": "668.0 Hz"}, {"en": "585 Hz", "hi": "585 Hz"}]}, {"id": "physics-moving-charges-and-magnetism_Q296", "difficulty": "olympiad", "question": {"en": "[JEE Main/Adv] For Moving Charges and Magnetism: if Z = A^6 B^4 / C^4 with % errors 3.4%, 1.4%, 3.2%, maximum % error in Z is:", "hi": "[JEE Main/Adv] गतिमान आवेश तथा चुंबकत्व: यदि Z = A^6 B^4 / C^4 में % त्रुटियाँ क्रमशः 3.4%, 1.4%, 3.2% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "8.0%", "hi": "8.0%"}, {"en": "38.8%", "hi": "38.8%"}, {"en": "27.6%", "hi": "27.6%"}, {"en": "40.2%", "hi": "40.2%"}]}, {"id": "physics-moving-charges-and-magnetism_Q297", "difficulty": "olympiad", "question": {"en": "[JEE Adv] A particle is launched at u = 32 m/s at θ = 60° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 32 m/s व θ = 60° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "51.2 m", "hi": "51.2 m"}, {"en": "25.6 m", "hi": "25.6 m"}, {"en": "12.8 m", "hi": "12.8 m"}, {"en": "102.4 m", "hi": "102.4 m"}]}, {"id": "physics-moving-charges-and-magnetism_Q298", "difficulty": "olympiad", "question": {"en": "[JEE Main] Masses 16 kg and 25 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 16 kg व 25 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "207.12 N", "hi": "207.12 N"}, {"en": "195.12 N", "hi": "195.12 N"}, {"en": "205 N", "hi": "205 N"}, {"en": "160 N", "hi": "160 N"}]}, {"id": "physics-moving-charges-and-magnetism_Q299", "difficulty": "olympiad", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 24 kg, R = 5 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 24 kg, R = 5 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "750.0 kg·m²", "hi": "750.0 kg·m²"}, {"en": "300.0 kg·m²", "hi": "300.0 kg·m²"}, {"en": "150.0 kg·m²", "hi": "150.0 kg·m²"}, {"en": "900.0 kg·m²", "hi": "900.0 kg·m²"}]}, {"id": "physics-moving-charges-and-magnetism_Q300", "difficulty": "olympiad", "question": {"en": "[JEE Main] A reversible Carnot engine works between 480 K and 361 K. Its maximum efficiency is:", "hi": "[JEE Main] 480 K व 361 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "75.21%", "hi": "75.21%"}, {"en": "24.79%", "hi": "24.79%"}, {"en": "37.29%", "hi": "37.29%"}, {"en": "18.59%", "hi": "18.59%"}]}], "answerKeys": {"physics-moving-charges-and-magnetism_Q001": {"correctOption": 3, "explanation": {"en": "v_top = 22 cos75°, R = v_top²/g = 3.24 m.", "hi": "R = (u cos75°)²/g = 3.24 m।"}, "steps": {"en": ["At peak, v = 22 cos75°.", "R = v²/10 = 3.24 m."], "hi": ["शीर्ष पर v = 22 cos75°।", "R = 3.24 m।"]}}, "physics-moving-charges-and-magnetism_Q002": {"correctOption": 2, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 137.5 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 137.5 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 137.5 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 137.5 N।"]}}, "physics-moving-charges-and-magnetism_Q003": {"correctOption": 1, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 1210.0 kg·m².", "hi": "I = 1.25 MR² = 1210.0 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 1210.0 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 1210.0 kg·m²।"]}}, "physics-moving-charges-and-magnetism_Q004": {"correctOption": 3, "explanation": {"en": "η = (1 − 251/1056)×100% = 76.23%.", "hi": "η = (1 − 251/1056)×100% = 76.23%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 76.23%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 76.23%।"]}}, "physics-moving-charges-and-magnetism_Q005": {"correctOption": 2, "explanation": {"en": "Q = (1/R)√(L/C) = 20.8.", "hi": "Q = (1/R)√(L/C) = 20.8।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 20.8."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 20.8।"]}}, "physics-moving-charges-and-magnetism_Q006": {"correctOption": 1, "explanation": {"en": "f′ = f·v/(v − v_s) = 521.33 Hz.", "hi": "f′ = 521.33 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 521.33 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 521.33 Hz।"]}}, "physics-moving-charges-and-magnetism_Q007": {"correctOption": 0, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 1.429 m/s².", "hi": "a_w = 1.429 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 1.429 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 1.429 m/s²।"]}}, "physics-moving-charges-and-magnetism_Q008": {"correctOption": 3, "explanation": {"en": "ΔZ/Z = 5(2.7%) + 3(2.7%) + 4(0.5%) = 23.6%.", "hi": "ΔZ/Z = 23.6%।"}, "steps": {"en": ["Sum weighted % errors: 5(2.7)+3(2.7)+4(0.5).", "Total = 23.6%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 23.6%।"]}}, "physics-moving-charges-and-magnetism_Q009": {"correctOption": 2, "explanation": {"en": "v_top = 47 cos53°, R = v_top²/g = 80.01 m.", "hi": "R = (u cos53°)²/g = 80.01 m।"}, "steps": {"en": ["At peak, v = 47 cos53°.", "R = v²/10 = 80.01 m."], "hi": ["शीर्ष पर v = 47 cos53°।", "R = 80.01 m।"]}}, "physics-moving-charges-and-magnetism_Q010": {"correctOption": 1, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 71.79 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 71.79 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 71.79 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 71.79 N।"]}}, "physics-moving-charges-and-magnetism_Q011": {"correctOption": 3, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 101.25 kg·m².", "hi": "I = 1.25 MR² = 101.25 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 101.25 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 101.25 kg·m²।"]}}, "physics-moving-charges-and-magnetism_Q012": {"correctOption": 1, "explanation": {"en": "η = (1 − 352/801)×100% = 56.05%.", "hi": "η = (1 − 352/801)×100% = 56.05%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 56.05%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 56.05%।"]}}, "physics-moving-charges-and-magnetism_Q013": {"correctOption": 3, "explanation": {"en": "Q = (1/R)√(L/C) = 15.7.", "hi": "Q = (1/R)√(L/C) = 15.7।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 15.7."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 15.7।"]}}, "physics-moving-charges-and-magnetism_Q014": {"correctOption": 0, "explanation": {"en": "f′ = f·v/(v − v_s) = 345.4 Hz.", "hi": "f′ = 345.4 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 345.4 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 345.4 Hz।"]}}, "physics-moving-charges-and-magnetism_Q015": {"correctOption": 0, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 1.419 m/s².", "hi": "a_w = 1.419 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 1.419 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 1.419 m/s²।"]}}, "physics-moving-charges-and-magnetism_Q016": {"correctOption": 1, "explanation": {"en": "ΔZ/Z = 2(2.7%) + 4(1.3%) + 2(0.4%) = 11.4%.", "hi": "ΔZ/Z = 11.4%।"}, "steps": {"en": ["Sum weighted % errors: 2(2.7)+4(1.3)+2(0.4).", "Total = 11.4%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 11.4%।"]}}, "physics-moving-charges-and-magnetism_Q017": {"correctOption": 1, "explanation": {"en": "v_top = 52 cos37°, R = v_top²/g = 172.47 m.", "hi": "R = (u cos37°)²/g = 172.47 m।"}, "steps": {"en": ["At peak, v = 52 cos37°.", "R = v²/10 = 172.47 m."], "hi": ["शीर्ष पर v = 52 cos37°।", "R = 172.47 m।"]}}, "physics-moving-charges-and-magnetism_Q018": {"correctOption": 0, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 211.56 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 211.56 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 211.56 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 211.56 N।"]}}, "physics-moving-charges-and-magnetism_Q019": {"correctOption": 1, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 1000.0 kg·m².", "hi": "I = 1.25 MR² = 1000.0 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 1000.0 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 1000.0 kg·m²।"]}}, "physics-moving-charges-and-magnetism_Q020": {"correctOption": 2, "explanation": {"en": "η = (1 − 337/544)×100% = 38.05%.", "hi": "η = (1 − 337/544)×100% = 38.05%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 38.05%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 38.05%।"]}}, "physics-moving-charges-and-magnetism_Q021": {"correctOption": 1, "explanation": {"en": "Q = (1/R)√(L/C) = 50.51.", "hi": "Q = (1/R)√(L/C) = 50.51।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 50.51."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 50.51।"]}}, "physics-moving-charges-and-magnetism_Q022": {"correctOption": 2, "explanation": {"en": "f′ = f·v/(v − v_s) = 452.27 Hz.", "hi": "f′ = 452.27 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 452.27 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 452.27 Hz।"]}}, "physics-moving-charges-and-magnetism_Q023": {"correctOption": 2, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 1.515 m/s².", "hi": "a_w = 1.515 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 1.515 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 1.515 m/s²।"]}}, "physics-moving-charges-and-magnetism_Q024": {"correctOption": 3, "explanation": {"en": "ΔZ/Z = 6(0.7%) + 3(0.7%) + 2(2.8%) = 11.9%.", "hi": "ΔZ/Z = 11.9%।"}, "steps": {"en": ["Sum weighted % errors: 6(0.7)+3(0.7)+2(2.8).", "Total = 11.9%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 11.9%।"]}}, "physics-moving-charges-and-magnetism_Q025": {"correctOption": 3, "explanation": {"en": "v_top = 14 cos37°, R = v_top²/g = 12.5 m.", "hi": "R = (u cos37°)²/g = 12.5 m।"}, "steps": {"en": ["At peak, v = 14 cos37°.", "R = v²/10 = 12.5 m."], "hi": ["शीर्ष पर v = 14 cos37°।", "R = 12.5 m।"]}}, "physics-moving-charges-and-magnetism_Q026": {"correctOption": 0, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 168.51 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 168.51 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 168.51 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 168.51 N।"]}}, "physics-moving-charges-and-magnetism_Q027": {"correctOption": 2, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 1966.25 kg·m².", "hi": "I = 1.25 MR² = 1966.25 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 1966.25 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 1966.25 kg·m²।"]}}, "physics-moving-charges-and-magnetism_Q028": {"correctOption": 1, "explanation": {"en": "η = (1 − 225/1175)×100% = 80.85%.", "hi": "η = (1 − 225/1175)×100% = 80.85%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 80.85%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 80.85%।"]}}, "physics-moving-charges-and-magnetism_Q029": {"correctOption": 1, "explanation": {"en": "Q = (1/R)√(L/C) = 21.12.", "hi": "Q = (1/R)√(L/C) = 21.12।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 21.12."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 21.12।"]}}, "physics-moving-charges-and-magnetism_Q030": {"correctOption": 0, "explanation": {"en": "f′ = f·v/(v − v_s) = 700.28 Hz.", "hi": "f′ = 700.28 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 700.28 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 700.28 Hz।"]}}, "physics-moving-charges-and-magnetism_Q031": {"correctOption": 1, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 1.111 m/s².", "hi": "a_w = 1.111 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 1.111 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 1.111 m/s²।"]}}, "physics-moving-charges-and-magnetism_Q032": {"correctOption": 0, "explanation": {"en": "ΔZ/Z = 5(1.6%) + 4(0.9%) + 1(0.5%) = 12.1%.", "hi": "ΔZ/Z = 12.1%।"}, "steps": {"en": ["Sum weighted % errors: 5(1.6)+4(0.9)+1(0.5).", "Total = 12.1%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 12.1%।"]}}, "physics-moving-charges-and-magnetism_Q033": {"correctOption": 0, "explanation": {"en": "v_top = 41 cos53°, R = v_top²/g = 60.88 m.", "hi": "R = (u cos53°)²/g = 60.88 m।"}, "steps": {"en": ["At peak, v = 41 cos53°.", "R = v²/10 = 60.88 m."], "hi": ["शीर्ष पर v = 41 cos53°।", "R = 60.88 m।"]}}, "physics-moving-charges-and-magnetism_Q034": {"correctOption": 1, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 102.31 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 102.31 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 102.31 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 102.31 N।"]}}, "physics-moving-charges-and-magnetism_Q035": {"correctOption": 2, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 562.5 kg·m².", "hi": "I = 1.25 MR² = 562.5 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 562.5 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 562.5 kg·m²।"]}}, "physics-moving-charges-and-magnetism_Q036": {"correctOption": 0, "explanation": {"en": "η = (1 − 209/827)×100% = 74.73%.", "hi": "η = (1 − 209/827)×100% = 74.73%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 74.73%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 74.73%।"]}}, "physics-moving-charges-and-magnetism_Q037": {"correctOption": 1, "explanation": {"en": "Q = (1/R)√(L/C) = 67.76.", "hi": "Q = (1/R)√(L/C) = 67.76।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 67.76."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 67.76।"]}}, "physics-moving-charges-and-magnetism_Q038": {"correctOption": 1, "explanation": {"en": "f′ = f·v/(v − v_s) = 600.07 Hz.", "hi": "f′ = 600.07 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 600.07 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 600.07 Hz।"]}}, "physics-moving-charges-and-magnetism_Q039": {"correctOption": 3, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 1.111 m/s².", "hi": "a_w = 1.111 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 1.111 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 1.111 m/s²।"]}}, "physics-moving-charges-and-magnetism_Q040": {"correctOption": 2, "explanation": {"en": "ΔZ/Z = 2(2.0%) + 1(2.2%) + 2(0.3%) = 6.8%.", "hi": "ΔZ/Z = 6.8%।"}, "steps": {"en": ["Sum weighted % errors: 2(2.0)+1(2.2)+2(0.3).", "Total = 6.8%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 6.8%।"]}}, "physics-moving-charges-and-magnetism_Q041": {"correctOption": 2, "explanation": {"en": "v_top = 52 cos30°, R = v_top²/g = 202.8 m.", "hi": "R = (u cos30°)²/g = 202.8 m।"}, "steps": {"en": ["At peak, v = 52 cos30°.", "R = v²/10 = 202.8 m."], "hi": ["शीर्ष पर v = 52 cos30°।", "R = 202.8 m।"]}}, "physics-moving-charges-and-magnetism_Q042": {"correctOption": 0, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 146.25 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 146.25 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 146.25 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 146.25 N।"]}}, "physics-moving-charges-and-magnetism_Q043": {"correctOption": 3, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 183.75 kg·m².", "hi": "I = 1.25 MR² = 183.75 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 183.75 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 183.75 kg·m²।"]}}, "physics-moving-charges-and-magnetism_Q044": {"correctOption": 1, "explanation": {"en": "η = (1 − 398/511)×100% = 22.11%.", "hi": "η = (1 − 398/511)×100% = 22.11%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 22.11%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 22.11%।"]}}, "physics-moving-charges-and-magnetism_Q045": {"correctOption": 3, "explanation": {"en": "Q = (1/R)√(L/C) = 10.56.", "hi": "Q = (1/R)√(L/C) = 10.56।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 10.56."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 10.56।"]}}, "physics-moving-charges-and-magnetism_Q046": {"correctOption": 2, "explanation": {"en": "f′ = f·v/(v − v_s) = 921.36 Hz.", "hi": "f′ = 921.36 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 921.36 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 921.36 Hz।"]}}, "physics-moving-charges-and-magnetism_Q047": {"correctOption": 3, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 1.429 m/s².", "hi": "a_w = 1.429 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 1.429 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 1.429 m/s²।"]}}, "physics-moving-charges-and-magnetism_Q048": {"correctOption": 1, "explanation": {"en": "ΔZ/Z = 4(3.4%) + 3(3.5%) + 3(1.4%) = 28.3%.", "hi": "ΔZ/Z = 28.3%।"}, "steps": {"en": ["Sum weighted % errors: 4(3.4)+3(3.5)+3(1.4).", "Total = 28.3%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 28.3%।"]}}, "physics-moving-charges-and-magnetism_Q049": {"correctOption": 2, "explanation": {"en": "v_top = 65 cos53°, R = v_top²/g = 153.02 m.", "hi": "R = (u cos53°)²/g = 153.02 m।"}, "steps": {"en": ["At peak, v = 65 cos53°.", "R = v²/10 = 153.02 m."], "hi": ["शीर्ष पर v = 65 cos53°।", "R = 153.02 m।"]}}, "physics-moving-charges-and-magnetism_Q050": {"correctOption": 0, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 200.0 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 200.0 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 200.0 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 200.0 N।"]}}, "physics-moving-charges-and-magnetism_Q051": {"correctOption": 0, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 2126.25 kg·m².", "hi": "I = 1.25 MR² = 2126.25 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 2126.25 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 2126.25 kg·m²।"]}}, "physics-moving-charges-and-magnetism_Q052": {"correctOption": 3, "explanation": {"en": "η = (1 − 397/935)×100% = 57.54%.", "hi": "η = (1 − 397/935)×100% = 57.54%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 57.54%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 57.54%।"]}}, "physics-moving-charges-and-magnetism_Q053": {"correctOption": 0, "explanation": {"en": "Q = (1/R)√(L/C) = 58.84.", "hi": "Q = (1/R)√(L/C) = 58.84।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 58.84."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 58.84।"]}}, "physics-moving-charges-and-magnetism_Q054": {"correctOption": 3, "explanation": {"en": "f′ = f·v/(v − v_s) = 389.45 Hz.", "hi": "f′ = 389.45 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 389.45 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 389.45 Hz।"]}}, "physics-moving-charges-and-magnetism_Q055": {"correctOption": 2, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 1.083 m/s².", "hi": "a_w = 1.083 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 1.083 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 1.083 m/s²।"]}}, "physics-moving-charges-and-magnetism_Q056": {"correctOption": 2, "explanation": {"en": "ΔZ/Z = 2(0.3%) + 1(2.0%) + 2(0.5%) = 3.6%.", "hi": "ΔZ/Z = 3.6%।"}, "steps": {"en": ["Sum weighted % errors: 2(0.3)+1(2.0)+2(0.5).", "Total = 3.6%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 3.6%।"]}}, "physics-moving-charges-and-magnetism_Q057": {"correctOption": 3, "explanation": {"en": "v_top = 30 cos30°, R = v_top²/g = 67.5 m.", "hi": "R = (u cos30°)²/g = 67.5 m।"}, "steps": {"en": ["At peak, v = 30 cos30°.", "R = v²/10 = 67.5 m."], "hi": ["शीर्ष पर v = 30 cos30°।", "R = 67.5 m।"]}}, "physics-moving-charges-and-magnetism_Q058": {"correctOption": 0, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 231.72 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 231.72 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 231.72 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 231.72 N।"]}}, "physics-moving-charges-and-magnetism_Q059": {"correctOption": 2, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 2328.75 kg·m².", "hi": "I = 1.25 MR² = 2328.75 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 2328.75 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 2328.75 kg·m²।"]}}, "physics-moving-charges-and-magnetism_Q060": {"correctOption": 3, "explanation": {"en": "η = (1 − 245/845)×100% = 71.01%.", "hi": "η = (1 − 245/845)×100% = 71.01%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 71.01%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 71.01%।"]}}, "physics-moving-charges-and-magnetism_Q061": {"correctOption": 2, "explanation": {"en": "f′ = f·v/(v − v_s) = 628.78 Hz.", "hi": "f′ = 628.78 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 628.78 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 628.78 Hz।"]}}, "physics-moving-charges-and-magnetism_Q062": {"correctOption": 2, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 2.474 m/s².", "hi": "a_w = 2.474 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 2.474 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 2.474 m/s²।"]}}, "physics-moving-charges-and-magnetism_Q063": {"correctOption": 1, "explanation": {"en": "ΔZ/Z = 2(2.4%) + 2(0.9%) + 3(3.3%) = 16.5%.", "hi": "ΔZ/Z = 16.5%।"}, "steps": {"en": ["Sum weighted % errors: 2(2.4)+2(0.9)+3(3.3).", "Total = 16.5%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 16.5%।"]}}, "physics-moving-charges-and-magnetism_Q064": {"correctOption": 3, "explanation": {"en": "v_top = 41 cos37°, R = v_top²/g = 107.22 m.", "hi": "R = (u cos37°)²/g = 107.22 m।"}, "steps": {"en": ["At peak, v = 41 cos37°.", "R = v²/10 = 107.22 m."], "hi": ["शीर्ष पर v = 41 cos37°।", "R = 107.22 m।"]}}, "physics-moving-charges-and-magnetism_Q065": {"correctOption": 3, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 228.57 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 228.57 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 228.57 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 228.57 N।"]}}, "physics-moving-charges-and-magnetism_Q066": {"correctOption": 3, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 900.0 kg·m².", "hi": "I = 1.25 MR² = 900.0 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 900.0 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 900.0 kg·m²।"]}}, "physics-moving-charges-and-magnetism_Q067": {"correctOption": 2, "explanation": {"en": "η = (1 − 241/892)×100% = 72.98%.", "hi": "η = (1 − 241/892)×100% = 72.98%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 72.98%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 72.98%।"]}}, "physics-moving-charges-and-magnetism_Q068": {"correctOption": 0, "explanation": {"en": "Q = (1/R)√(L/C) = 14.43.", "hi": "Q = (1/R)√(L/C) = 14.43।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 14.43."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 14.43।"]}}, "physics-moving-charges-and-magnetism_Q069": {"correctOption": 2, "explanation": {"en": "f′ = f·v/(v − v_s) = 1162.75 Hz.", "hi": "f′ = 1162.75 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 1162.75 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 1162.75 Hz।"]}}, "physics-moving-charges-and-magnetism_Q070": {"correctOption": 3, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 0.275 m/s².", "hi": "a_w = 0.275 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 0.275 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 0.275 m/s²।"]}}, "physics-moving-charges-and-magnetism_Q071": {"correctOption": 3, "explanation": {"en": "ΔZ/Z = 1(1.4%) + 5(1.4%) + 2(1.4%) = 11.2%.", "hi": "ΔZ/Z = 11.2%।"}, "steps": {"en": ["Sum weighted % errors: 1(1.4)+5(1.4)+2(1.4).", "Total = 11.2%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 11.2%।"]}}, "physics-moving-charges-and-magnetism_Q072": {"correctOption": 3, "explanation": {"en": "v_top = 49 cos75°, R = v_top²/g = 16.08 m.", "hi": "R = (u cos75°)²/g = 16.08 m।"}, "steps": {"en": ["At peak, v = 49 cos75°.", "R = v²/10 = 16.08 m."], "hi": ["शीर्ष पर v = 49 cos75°।", "R = 16.08 m।"]}}, "physics-moving-charges-and-magnetism_Q073": {"correctOption": 3, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 88.1 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 88.1 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 88.1 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 88.1 N।"]}}, "physics-moving-charges-and-magnetism_Q074": {"correctOption": 0, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 90.0 kg·m².", "hi": "I = 1.25 MR² = 90.0 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 90.0 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 90.0 kg·m²।"]}}, "physics-moving-charges-and-magnetism_Q075": {"correctOption": 0, "explanation": {"en": "η = (1 − 316/469)×100% = 32.62%.", "hi": "η = (1 − 316/469)×100% = 32.62%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 32.62%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 32.62%।"]}}, "physics-moving-charges-and-magnetism_Q076": {"correctOption": 0, "explanation": {"en": "Q = (1/R)√(L/C) = 16.57.", "hi": "Q = (1/R)√(L/C) = 16.57।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 16.57."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 16.57।"]}}, "physics-moving-charges-and-magnetism_Q077": {"correctOption": 1, "explanation": {"en": "f′ = f·v/(v − v_s) = 639.3 Hz.", "hi": "f′ = 639.3 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 639.3 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 639.3 Hz।"]}}, "physics-moving-charges-and-magnetism_Q078": {"correctOption": 1, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 3.333 m/s².", "hi": "a_w = 3.333 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 3.333 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 3.333 m/s²।"]}}, "physics-moving-charges-and-magnetism_Q079": {"correctOption": 2, "explanation": {"en": "ΔZ/Z = 6(2.9%) + 1(3.3%) + 1(1.8%) = 22.5%.", "hi": "ΔZ/Z = 22.5%।"}, "steps": {"en": ["Sum weighted % errors: 6(2.9)+1(3.3)+1(1.8).", "Total = 22.5%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 22.5%।"]}}, "physics-moving-charges-and-magnetism_Q080": {"correctOption": 3, "explanation": {"en": "v_top = 31 cos60°, R = v_top²/g = 24.03 m.", "hi": "R = (u cos60°)²/g = 24.03 m।"}, "steps": {"en": ["At peak, v = 31 cos60°.", "R = v²/10 = 24.03 m."], "hi": ["शीर्ष पर v = 31 cos60°।", "R = 24.03 m।"]}}, "physics-moving-charges-and-magnetism_Q081": {"correctOption": 1, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 153.49 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 153.49 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 153.49 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 153.49 N।"]}}, "physics-moving-charges-and-magnetism_Q082": {"correctOption": 2, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 62.5 kg·m².", "hi": "I = 1.25 MR² = 62.5 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 62.5 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 62.5 kg·m²।"]}}, "physics-moving-charges-and-magnetism_Q083": {"correctOption": 2, "explanation": {"en": "η = (1 − 309/682)×100% = 54.69%.", "hi": "η = (1 − 309/682)×100% = 54.69%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 54.69%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 54.69%।"]}}, "physics-moving-charges-and-magnetism_Q084": {"correctOption": 1, "explanation": {"en": "Q = (1/R)√(L/C) = 17.25.", "hi": "Q = (1/R)√(L/C) = 17.25।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 17.25."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 17.25।"]}}, "physics-moving-charges-and-magnetism_Q085": {"correctOption": 0, "explanation": {"en": "f′ = f·v/(v − v_s) = 878.07 Hz.", "hi": "f′ = 878.07 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 878.07 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 878.07 Hz।"]}}, "physics-moving-charges-and-magnetism_Q086": {"correctOption": 2, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 1.694 m/s².", "hi": "a_w = 1.694 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 1.694 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 1.694 m/s²।"]}}, "physics-moving-charges-and-magnetism_Q087": {"correctOption": 1, "explanation": {"en": "ΔZ/Z = 1(1.4%) + 2(1.8%) + 1(0.7%) = 5.7%.", "hi": "ΔZ/Z = 5.7%।"}, "steps": {"en": ["Sum weighted % errors: 1(1.4)+2(1.8)+1(0.7).", "Total = 5.7%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 5.7%।"]}}, "physics-moving-charges-and-magnetism_Q088": {"correctOption": 0, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 36.67 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 36.67 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 36.67 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 36.67 N।"]}}, "physics-moving-charges-and-magnetism_Q089": {"correctOption": 1, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 2000.0 kg·m².", "hi": "I = 1.25 MR² = 2000.0 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 2000.0 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 2000.0 kg·m²।"]}}, "physics-moving-charges-and-magnetism_Q090": {"correctOption": 3, "explanation": {"en": "η = (1 − 244/555)×100% = 56.04%.", "hi": "η = (1 − 244/555)×100% = 56.04%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 56.04%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 56.04%।"]}}, "physics-moving-charges-and-magnetism_Q091": {"correctOption": 3, "explanation": {"en": "Q = (1/R)√(L/C) = 10.26.", "hi": "Q = (1/R)√(L/C) = 10.26।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 10.26."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 10.26।"]}}, "physics-moving-charges-and-magnetism_Q092": {"correctOption": 0, "explanation": {"en": "f′ = f·v/(v − v_s) = 407.3 Hz.", "hi": "f′ = 407.3 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 407.3 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 407.3 Hz।"]}}, "physics-moving-charges-and-magnetism_Q093": {"correctOption": 3, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 5.774 m/s².", "hi": "a_w = 5.774 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 5.774 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 5.774 m/s²।"]}}, "physics-moving-charges-and-magnetism_Q094": {"correctOption": 3, "explanation": {"en": "ΔZ/Z = 2(0.8%) + 4(0.8%) + 2(2.4%) = 9.6%.", "hi": "ΔZ/Z = 9.6%।"}, "steps": {"en": ["Sum weighted % errors: 2(0.8)+4(0.8)+2(2.4).", "Total = 9.6%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 9.6%।"]}}, "physics-moving-charges-and-magnetism_Q095": {"correctOption": 3, "explanation": {"en": "v_top = 28 cos30°, R = v_top²/g = 58.8 m.", "hi": "R = (u cos30°)²/g = 58.8 m।"}, "steps": {"en": ["At peak, v = 28 cos30°.", "R = v²/10 = 58.8 m."], "hi": ["शीर्ष पर v = 28 cos30°।", "R = 58.8 m।"]}}, "physics-moving-charges-and-magnetism_Q096": {"correctOption": 1, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 101.54 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 101.54 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 101.54 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 101.54 N।"]}}, "physics-moving-charges-and-magnetism_Q097": {"correctOption": 2, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 160.0 kg·m².", "hi": "I = 1.25 MR² = 160.0 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 160.0 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 160.0 kg·m²।"]}}, "physics-moving-charges-and-magnetism_Q098": {"correctOption": 3, "explanation": {"en": "η = (1 − 417/609)×100% = 31.53%.", "hi": "η = (1 − 417/609)×100% = 31.53%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 31.53%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 31.53%।"]}}, "physics-moving-charges-and-magnetism_Q099": {"correctOption": 0, "explanation": {"en": "Q = (1/R)√(L/C) = 19.35.", "hi": "Q = (1/R)√(L/C) = 19.35।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 19.35."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 19.35।"]}}, "physics-moving-charges-and-magnetism_Q100": {"correctOption": 1, "explanation": {"en": "f′ = f·v/(v − v_s) = 500.42 Hz.", "hi": "f′ = 500.42 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 500.42 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 500.42 Hz।"]}}, "physics-moving-charges-and-magnetism_Q101": {"correctOption": 1, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 2.222 m/s².", "hi": "a_w = 2.222 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 2.222 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 2.222 m/s²।"]}}, "physics-moving-charges-and-magnetism_Q102": {"correctOption": 2, "explanation": {"en": "ΔZ/Z = 3(2.5%) + 4(2.8%) + 1(2.5%) = 21.2%.", "hi": "ΔZ/Z = 21.2%।"}, "steps": {"en": ["Sum weighted % errors: 3(2.5)+4(2.8)+1(2.5).", "Total = 21.2%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 21.2%।"]}}, "physics-moving-charges-and-magnetism_Q103": {"correctOption": 1, "explanation": {"en": "v_top = 51 cos53°, R = v_top²/g = 94.2 m.", "hi": "R = (u cos53°)²/g = 94.2 m।"}, "steps": {"en": ["At peak, v = 51 cos53°.", "R = v²/10 = 94.2 m."], "hi": ["शीर्ष पर v = 51 cos53°।", "R = 94.2 m।"]}}, "physics-moving-charges-and-magnetism_Q104": {"correctOption": 2, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 112.0 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 112.0 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 112.0 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 112.0 N।"]}}, "physics-moving-charges-and-magnetism_Q105": {"correctOption": 2, "explanation": {"en": "η = (1 − 356/928)×100% = 61.64%.", "hi": "η = (1 − 356/928)×100% = 61.64%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 61.64%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 61.64%।"]}}, "physics-moving-charges-and-magnetism_Q106": {"correctOption": 2, "explanation": {"en": "Q = (1/R)√(L/C) = 12.09.", "hi": "Q = (1/R)√(L/C) = 12.09।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 12.09."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 12.09।"]}}, "physics-moving-charges-and-magnetism_Q107": {"correctOption": 1, "explanation": {"en": "f′ = f·v/(v − v_s) = 362.99 Hz.", "hi": "f′ = 362.99 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 362.99 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 362.99 Hz।"]}}, "physics-moving-charges-and-magnetism_Q108": {"correctOption": 3, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 1.664 m/s².", "hi": "a_w = 1.664 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 1.664 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 1.664 m/s²।"]}}, "physics-moving-charges-and-magnetism_Q109": {"correctOption": 1, "explanation": {"en": "ΔZ/Z = 6(1.2%) + 2(2.1%) + 4(1.7%) = 18.2%.", "hi": "ΔZ/Z = 18.2%।"}, "steps": {"en": ["Sum weighted % errors: 6(1.2)+2(2.1)+4(1.7).", "Total = 18.2%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 18.2%।"]}}, "physics-moving-charges-and-magnetism_Q110": {"correctOption": 3, "explanation": {"en": "v_top = 38 cos75°, R = v_top²/g = 9.67 m.", "hi": "R = (u cos75°)²/g = 9.67 m।"}, "steps": {"en": ["At peak, v = 38 cos75°.", "R = v²/10 = 9.67 m."], "hi": ["शीर्ष पर v = 38 cos75°।", "R = 9.67 m।"]}}, "physics-moving-charges-and-magnetism_Q111": {"correctOption": 0, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 112.59 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 112.59 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 112.59 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 112.59 N।"]}}, "physics-moving-charges-and-magnetism_Q112": {"correctOption": 0, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 135.0 kg·m².", "hi": "I = 1.25 MR² = 135.0 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 135.0 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 135.0 kg·m²।"]}}, "physics-moving-charges-and-magnetism_Q113": {"correctOption": 3, "explanation": {"en": "η = (1 − 334/584)×100% = 42.81%.", "hi": "η = (1 − 334/584)×100% = 42.81%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 42.81%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 42.81%।"]}}, "physics-moving-charges-and-magnetism_Q114": {"correctOption": 2, "explanation": {"en": "Q = (1/R)√(L/C) = 15.06.", "hi": "Q = (1/R)√(L/C) = 15.06।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 15.06."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 15.06।"]}}, "physics-moving-charges-and-magnetism_Q115": {"correctOption": 0, "explanation": {"en": "f′ = f·v/(v − v_s) = 293.69 Hz.", "hi": "f′ = 293.69 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 293.69 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 293.69 Hz।"]}}, "physics-moving-charges-and-magnetism_Q116": {"correctOption": 1, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 1.244 m/s².", "hi": "a_w = 1.244 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 1.244 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 1.244 m/s²।"]}}, "physics-moving-charges-and-magnetism_Q117": {"correctOption": 0, "explanation": {"en": "ΔZ/Z = 5(2.8%) + 4(2.7%) + 3(1.4%) = 29.0%.", "hi": "ΔZ/Z = 29.0%।"}, "steps": {"en": ["Sum weighted % errors: 5(2.8)+4(2.7)+3(1.4).", "Total = 29.0%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 29.0%।"]}}, "physics-moving-charges-and-magnetism_Q118": {"correctOption": 1, "explanation": {"en": "v_top = 52 cos53°, R = v_top²/g = 97.93 m.", "hi": "R = (u cos53°)²/g = 97.93 m।"}, "steps": {"en": ["At peak, v = 52 cos53°.", "R = v²/10 = 97.93 m."], "hi": ["शीर्ष पर v = 52 cos53°।", "R = 97.93 m।"]}}, "physics-moving-charges-and-magnetism_Q119": {"correctOption": 1, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 114.29 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 114.29 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 114.29 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 114.29 N।"]}}, "physics-moving-charges-and-magnetism_Q120": {"correctOption": 1, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 490.0 kg·m².", "hi": "I = 1.25 MR² = 490.0 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 490.0 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 490.0 kg·m²।"]}}, "physics-moving-charges-and-magnetism_Q121": {"correctOption": 3, "explanation": {"en": "η = (1 − 319/1059)×100% = 69.88%.", "hi": "η = (1 − 319/1059)×100% = 69.88%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 69.88%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 69.88%।"]}}, "physics-moving-charges-and-magnetism_Q122": {"correctOption": 1, "explanation": {"en": "Q = (1/R)√(L/C) = 28.57.", "hi": "Q = (1/R)√(L/C) = 28.57।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 28.57."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 28.57।"]}}, "physics-moving-charges-and-magnetism_Q123": {"correctOption": 0, "explanation": {"en": "f′ = f·v/(v − v_s) = 464.16 Hz.", "hi": "f′ = 464.16 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 464.16 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 464.16 Hz।"]}}, "physics-moving-charges-and-magnetism_Q124": {"correctOption": 3, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 2.474 m/s².", "hi": "a_w = 2.474 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 2.474 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 2.474 m/s²।"]}}, "physics-moving-charges-and-magnetism_Q125": {"correctOption": 3, "explanation": {"en": "ΔZ/Z = 3(0.4%) + 5(3.1%) + 3(1.2%) = 20.3%.", "hi": "ΔZ/Z = 20.3%।"}, "steps": {"en": ["Sum weighted % errors: 3(0.4)+5(3.1)+3(1.2).", "Total = 20.3%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 20.3%।"]}}, "physics-moving-charges-and-magnetism_Q126": {"correctOption": 2, "explanation": {"en": "v_top = 38 cos15°, R = v_top²/g = 134.73 m.", "hi": "R = (u cos15°)²/g = 134.73 m।"}, "steps": {"en": ["At peak, v = 38 cos15°.", "R = v²/10 = 134.73 m."], "hi": ["शीर्ष पर v = 38 cos15°।", "R = 134.73 m।"]}}, "physics-moving-charges-and-magnetism_Q127": {"correctOption": 3, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 169.76 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 169.76 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 169.76 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 169.76 N।"]}}, "physics-moving-charges-and-magnetism_Q128": {"correctOption": 3, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 625.0 kg·m².", "hi": "I = 1.25 MR² = 625.0 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 625.0 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 625.0 kg·m²।"]}}, "physics-moving-charges-and-magnetism_Q129": {"correctOption": 0, "explanation": {"en": "η = (1 − 409/730)×100% = 43.97%.", "hi": "η = (1 − 409/730)×100% = 43.97%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 43.97%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 43.97%।"]}}, "physics-moving-charges-and-magnetism_Q130": {"correctOption": 1, "explanation": {"en": "Q = (1/R)√(L/C) = 13.86.", "hi": "Q = (1/R)√(L/C) = 13.86।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 13.86."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 13.86।"]}}, "physics-moving-charges-and-magnetism_Q131": {"correctOption": 2, "explanation": {"en": "f′ = f·v/(v − v_s) = 278.48 Hz.", "hi": "f′ = 278.48 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 278.48 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 278.48 Hz।"]}}, "physics-moving-charges-and-magnetism_Q132": {"correctOption": 2, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 2.0 m/s².", "hi": "a_w = 2.0 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 2.0 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 2.0 m/s²।"]}}, "physics-moving-charges-and-magnetism_Q133": {"correctOption": 3, "explanation": {"en": "ΔZ/Z = 6(1.8%) + 5(3.0%) + 2(3.2%) = 32.2%.", "hi": "ΔZ/Z = 32.2%।"}, "steps": {"en": ["Sum weighted % errors: 6(1.8)+5(3.0)+2(3.2).", "Total = 32.2%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 32.2%।"]}}, "physics-moving-charges-and-magnetism_Q134": {"correctOption": 2, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 193.73 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 193.73 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 193.73 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 193.73 N।"]}}, "physics-moving-charges-and-magnetism_Q135": {"correctOption": 1, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 343.75 kg·m².", "hi": "I = 1.25 MR² = 343.75 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 343.75 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 343.75 kg·m²।"]}}, "physics-moving-charges-and-magnetism_Q136": {"correctOption": 3, "explanation": {"en": "η = (1 − 256/1114)×100% = 77.02%.", "hi": "η = (1 − 256/1114)×100% = 77.02%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 77.02%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 77.02%।"]}}, "physics-moving-charges-and-magnetism_Q137": {"correctOption": 1, "explanation": {"en": "Q = (1/R)√(L/C) = 21.65.", "hi": "Q = (1/R)√(L/C) = 21.65।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 21.65."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 21.65।"]}}, "physics-moving-charges-and-magnetism_Q138": {"correctOption": 1, "explanation": {"en": "f′ = f·v/(v − v_s) = 629.06 Hz.", "hi": "f′ = 629.06 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 629.06 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 629.06 Hz।"]}}, "physics-moving-charges-and-magnetism_Q139": {"correctOption": 1, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 1.623 m/s².", "hi": "a_w = 1.623 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 1.623 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 1.623 m/s²।"]}}, "physics-moving-charges-and-magnetism_Q140": {"correctOption": 2, "explanation": {"en": "ΔZ/Z = 4(0.8%) + 1(2.7%) + 2(0.5%) = 6.9%.", "hi": "ΔZ/Z = 6.9%।"}, "steps": {"en": ["Sum weighted % errors: 4(0.8)+1(2.7)+2(0.5).", "Total = 6.9%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 6.9%।"]}}, "physics-moving-charges-and-magnetism_Q141": {"correctOption": 0, "explanation": {"en": "v_top = 11 cos15°, R = v_top²/g = 11.29 m.", "hi": "R = (u cos15°)²/g = 11.29 m।"}, "steps": {"en": ["At peak, v = 11 cos15°.", "R = v²/10 = 11.29 m."], "hi": ["शीर्ष पर v = 11 cos15°।", "R = 11.29 m।"]}}, "physics-moving-charges-and-magnetism_Q142": {"correctOption": 1, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 206.25 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 206.25 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 206.25 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 206.25 N।"]}}, "physics-moving-charges-and-magnetism_Q143": {"correctOption": 1, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 2873.75 kg·m².", "hi": "I = 1.25 MR² = 2873.75 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 2873.75 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 2873.75 kg·m²।"]}}, "physics-moving-charges-and-magnetism_Q144": {"correctOption": 0, "explanation": {"en": "η = (1 − 234/849)×100% = 72.44%.", "hi": "η = (1 − 234/849)×100% = 72.44%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 72.44%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 72.44%।"]}}, "physics-moving-charges-and-magnetism_Q145": {"correctOption": 1, "explanation": {"en": "Q = (1/R)√(L/C) = 11.47.", "hi": "Q = (1/R)√(L/C) = 11.47।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 11.47."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 11.47।"]}}, "physics-moving-charges-and-magnetism_Q146": {"correctOption": 3, "explanation": {"en": "f′ = f·v/(v − v_s) = 609.26 Hz.", "hi": "f′ = 609.26 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 609.26 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 609.26 Hz।"]}}, "physics-moving-charges-and-magnetism_Q147": {"correctOption": 1, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 0.327 m/s².", "hi": "a_w = 0.327 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 0.327 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 0.327 m/s²।"]}}, "physics-moving-charges-and-magnetism_Q148": {"correctOption": 0, "explanation": {"en": "ΔZ/Z = 5(1.1%) + 1(0.8%) + 4(3.4%) = 19.9%.", "hi": "ΔZ/Z = 19.9%।"}, "steps": {"en": ["Sum weighted % errors: 5(1.1)+1(0.8)+4(3.4).", "Total = 19.9%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 19.9%।"]}}, "physics-moving-charges-and-magnetism_Q149": {"correctOption": 1, "explanation": {"en": "v_top = 19 cos45°, R = v_top²/g = 18.05 m.", "hi": "R = (u cos45°)²/g = 18.05 m।"}, "steps": {"en": ["At peak, v = 19 cos45°.", "R = v²/10 = 18.05 m."], "hi": ["शीर्ष पर v = 19 cos45°।", "R = 18.05 m।"]}}, "physics-moving-charges-and-magnetism_Q150": {"correctOption": 3, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 105.0 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 105.0 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 105.0 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 105.0 N।"]}}, "physics-moving-charges-and-magnetism_Q151": {"correctOption": 2, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 115.0 kg·m².", "hi": "I = 1.25 MR² = 115.0 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 115.0 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 115.0 kg·m²।"]}}, "physics-moving-charges-and-magnetism_Q152": {"correctOption": 0, "explanation": {"en": "η = (1 − 227/604)×100% = 62.42%.", "hi": "η = (1 − 227/604)×100% = 62.42%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 62.42%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 62.42%।"]}}, "physics-moving-charges-and-magnetism_Q153": {"correctOption": 3, "explanation": {"en": "Q = (1/R)√(L/C) = 52.63.", "hi": "Q = (1/R)√(L/C) = 52.63।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 52.63."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 52.63।"]}}, "physics-moving-charges-and-magnetism_Q154": {"correctOption": 3, "explanation": {"en": "f′ = f·v/(v − v_s) = 1032.9 Hz.", "hi": "f′ = 1032.9 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 1032.9 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 1032.9 Hz।"]}}, "physics-moving-charges-and-magnetism_Q155": {"correctOption": 3, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 0.588 m/s².", "hi": "a_w = 0.588 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 0.588 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 0.588 m/s²।"]}}, "physics-moving-charges-and-magnetism_Q156": {"correctOption": 3, "explanation": {"en": "ΔZ/Z = 5(2.5%) + 2(1.3%) + 1(2.6%) = 17.7%.", "hi": "ΔZ/Z = 17.7%।"}, "steps": {"en": ["Sum weighted % errors: 5(2.5)+2(1.3)+1(2.6).", "Total = 17.7%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 17.7%।"]}}, "physics-moving-charges-and-magnetism_Q157": {"correctOption": 0, "explanation": {"en": "v_top = 57 cos15°, R = v_top²/g = 303.14 m.", "hi": "R = (u cos15°)²/g = 303.14 m।"}, "steps": {"en": ["At peak, v = 57 cos15°.", "R = v²/10 = 303.14 m."], "hi": ["शीर्ष पर v = 57 cos15°।", "R = 303.14 m।"]}}, "physics-moving-charges-and-magnetism_Q158": {"correctOption": 3, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 188.72 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 188.72 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 188.72 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 188.72 N।"]}}, "physics-moving-charges-and-magnetism_Q159": {"correctOption": 0, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 495.0 kg·m².", "hi": "I = 1.25 MR² = 495.0 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 495.0 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 495.0 kg·m²।"]}}, "physics-moving-charges-and-magnetism_Q160": {"correctOption": 1, "explanation": {"en": "η = (1 − 201/695)×100% = 71.08%.", "hi": "η = (1 − 201/695)×100% = 71.08%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 71.08%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 71.08%।"]}}, "physics-moving-charges-and-magnetism_Q161": {"correctOption": 1, "explanation": {"en": "Q = (1/R)√(L/C) = 82.48.", "hi": "Q = (1/R)√(L/C) = 82.48।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 82.48."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 82.48।"]}}, "physics-moving-charges-and-magnetism_Q162": {"correctOption": 2, "explanation": {"en": "f′ = f·v/(v − v_s) = 374.64 Hz.", "hi": "f′ = 374.64 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 374.64 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 374.64 Hz।"]}}, "physics-moving-charges-and-magnetism_Q163": {"correctOption": 1, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 1.102 m/s².", "hi": "a_w = 1.102 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 1.102 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 1.102 m/s²।"]}}, "physics-moving-charges-and-magnetism_Q164": {"correctOption": 3, "explanation": {"en": "ΔZ/Z = 1(2.2%) + 1(1.1%) + 4(0.3%) = 4.5%.", "hi": "ΔZ/Z = 4.5%।"}, "steps": {"en": ["Sum weighted % errors: 1(2.2)+1(1.1)+4(0.3).", "Total = 4.5%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 4.5%।"]}}, "physics-moving-charges-and-magnetism_Q165": {"correctOption": 0, "explanation": {"en": "v_top = 48 cos37°, R = v_top²/g = 146.95 m.", "hi": "R = (u cos37°)²/g = 146.95 m।"}, "steps": {"en": ["At peak, v = 48 cos37°.", "R = v²/10 = 146.95 m."], "hi": ["शीर्ष पर v = 48 cos37°।", "R = 146.95 m।"]}}, "physics-moving-charges-and-magnetism_Q166": {"correctOption": 3, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 52.17 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 52.17 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 52.17 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 52.17 N।"]}}, "physics-moving-charges-and-magnetism_Q167": {"correctOption": 1, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 720.0 kg·m².", "hi": "I = 1.25 MR² = 720.0 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 720.0 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 720.0 kg·m²।"]}}, "physics-moving-charges-and-magnetism_Q168": {"correctOption": 2, "explanation": {"en": "η = (1 − 276/1174)×100% = 76.49%.", "hi": "η = (1 − 276/1174)×100% = 76.49%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 76.49%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 76.49%।"]}}, "physics-moving-charges-and-magnetism_Q169": {"correctOption": 2, "explanation": {"en": "Q = (1/R)√(L/C) = 14.71.", "hi": "Q = (1/R)√(L/C) = 14.71।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 14.71."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 14.71।"]}}, "physics-moving-charges-and-magnetism_Q170": {"correctOption": 2, "explanation": {"en": "f′ = f·v/(v − v_s) = 306.23 Hz.", "hi": "f′ = 306.23 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 306.23 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 306.23 Hz।"]}}, "physics-moving-charges-and-magnetism_Q171": {"correctOption": 0, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 3.464 m/s².", "hi": "a_w = 3.464 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 3.464 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 3.464 m/s²।"]}}, "physics-moving-charges-and-magnetism_Q172": {"correctOption": 2, "explanation": {"en": "ΔZ/Z = 6(1.8%) + 1(2.6%) + 4(3.4%) = 27.0%.", "hi": "ΔZ/Z = 27.0%।"}, "steps": {"en": ["Sum weighted % errors: 6(1.8)+1(2.6)+4(3.4).", "Total = 27.0%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 27.0%।"]}}, "physics-moving-charges-and-magnetism_Q173": {"correctOption": 2, "explanation": {"en": "v_top = 32 cos75°, R = v_top²/g = 6.86 m.", "hi": "R = (u cos75°)²/g = 6.86 m।"}, "steps": {"en": ["At peak, v = 32 cos75°.", "R = v²/10 = 6.86 m."], "hi": ["शीर्ष पर v = 32 cos75°।", "R = 6.86 m।"]}}, "physics-moving-charges-and-magnetism_Q174": {"correctOption": 3, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 166.15 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 166.15 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 166.15 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 166.15 N।"]}}, "physics-moving-charges-and-magnetism_Q175": {"correctOption": 1, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 78.75 kg·m².", "hi": "I = 1.25 MR² = 78.75 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 78.75 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 78.75 kg·m²।"]}}, "physics-moving-charges-and-magnetism_Q176": {"correctOption": 1, "explanation": {"en": "η = (1 − 349/882)×100% = 60.43%.", "hi": "η = (1 − 349/882)×100% = 60.43%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 60.43%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 60.43%।"]}}, "physics-moving-charges-and-magnetism_Q177": {"correctOption": 2, "explanation": {"en": "Q = (1/R)√(L/C) = 8.05.", "hi": "Q = (1/R)√(L/C) = 8.05।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 8.05."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 8.05।"]}}, "physics-moving-charges-and-magnetism_Q178": {"correctOption": 1, "explanation": {"en": "f′ = f·v/(v − v_s) = 371.84 Hz.", "hi": "f′ = 371.84 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 371.84 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 371.84 Hz।"]}}, "physics-moving-charges-and-magnetism_Q179": {"correctOption": 0, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 1.267 m/s².", "hi": "a_w = 1.267 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 1.267 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 1.267 m/s²।"]}}, "physics-moving-charges-and-magnetism_Q180": {"correctOption": 0, "explanation": {"en": "ΔZ/Z = 4(2.8%) + 3(3.3%) + 3(0.6%) = 22.9%.", "hi": "ΔZ/Z = 22.9%।"}, "steps": {"en": ["Sum weighted % errors: 4(2.8)+3(3.3)+3(0.6).", "Total = 22.9%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 22.9%।"]}}, "physics-moving-charges-and-magnetism_Q181": {"correctOption": 2, "explanation": {"en": "v_top = 36 cos60°, R = v_top²/g = 32.4 m.", "hi": "R = (u cos60°)²/g = 32.4 m।"}, "steps": {"en": ["At peak, v = 36 cos60°.", "R = v²/10 = 32.4 m."], "hi": ["शीर्ष पर v = 36 cos60°।", "R = 32.4 m।"]}}, "physics-moving-charges-and-magnetism_Q182": {"correctOption": 0, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 187.64 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 187.64 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 187.64 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 187.64 N।"]}}, "physics-moving-charges-and-magnetism_Q183": {"correctOption": 1, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 225.0 kg·m².", "hi": "I = 1.25 MR² = 225.0 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 225.0 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 225.0 kg·m²।"]}}, "physics-moving-charges-and-magnetism_Q184": {"correctOption": 1, "explanation": {"en": "η = (1 − 225/1086)×100% = 79.28%.", "hi": "η = (1 − 225/1086)×100% = 79.28%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 79.28%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 79.28%।"]}}, "physics-moving-charges-and-magnetism_Q185": {"correctOption": 1, "explanation": {"en": "Q = (1/R)√(L/C) = 19.61.", "hi": "Q = (1/R)√(L/C) = 19.61।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 19.61."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 19.61।"]}}, "physics-moving-charges-and-magnetism_Q186": {"correctOption": 2, "explanation": {"en": "f′ = f·v/(v − v_s) = 351.29 Hz.", "hi": "f′ = 351.29 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 351.29 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 351.29 Hz।"]}}, "physics-moving-charges-and-magnetism_Q187": {"correctOption": 0, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 3.464 m/s².", "hi": "a_w = 3.464 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 3.464 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 3.464 m/s²।"]}}, "physics-moving-charges-and-magnetism_Q188": {"correctOption": 0, "explanation": {"en": "ΔZ/Z = 2(0.7%) + 1(3.5%) + 3(3.4%) = 15.1%.", "hi": "ΔZ/Z = 15.1%।"}, "steps": {"en": ["Sum weighted % errors: 2(0.7)+1(3.5)+3(3.4).", "Total = 15.1%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 15.1%।"]}}, "physics-moving-charges-and-magnetism_Q189": {"correctOption": 2, "explanation": {"en": "v_top = 26 cos30°, R = v_top²/g = 50.7 m.", "hi": "R = (u cos30°)²/g = 50.7 m।"}, "steps": {"en": ["At peak, v = 26 cos30°.", "R = v²/10 = 50.7 m."], "hi": ["शीर्ष पर v = 26 cos30°।", "R = 50.7 m।"]}}, "physics-moving-charges-and-magnetism_Q190": {"correctOption": 1, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 102.86 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 102.86 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 102.86 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 102.86 N।"]}}, "physics-moving-charges-and-magnetism_Q191": {"correctOption": 3, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 2375.0 kg·m².", "hi": "I = 1.25 MR² = 2375.0 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 2375.0 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 2375.0 kg·m²।"]}}, "physics-moving-charges-and-magnetism_Q192": {"correctOption": 0, "explanation": {"en": "η = (1 − 307/834)×100% = 63.19%.", "hi": "η = (1 − 307/834)×100% = 63.19%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 63.19%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 63.19%।"]}}, "physics-moving-charges-and-magnetism_Q193": {"correctOption": 2, "explanation": {"en": "Q = (1/R)√(L/C) = 131.76.", "hi": "Q = (1/R)√(L/C) = 131.76।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 131.76."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 131.76।"]}}, "physics-moving-charges-and-magnetism_Q194": {"correctOption": 1, "explanation": {"en": "f′ = f·v/(v − v_s) = 501.55 Hz.", "hi": "f′ = 501.55 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 501.55 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 501.55 Hz।"]}}, "physics-moving-charges-and-magnetism_Q195": {"correctOption": 1, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 2.857 m/s².", "hi": "a_w = 2.857 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 2.857 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 2.857 m/s²।"]}}, "physics-moving-charges-and-magnetism_Q196": {"correctOption": 1, "explanation": {"en": "ΔZ/Z = 3(3.4%) + 3(0.7%) + 3(1.3%) = 16.2%.", "hi": "ΔZ/Z = 16.2%।"}, "steps": {"en": ["Sum weighted % errors: 3(3.4)+3(0.7)+3(1.3).", "Total = 16.2%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 16.2%।"]}}, "physics-moving-charges-and-magnetism_Q197": {"correctOption": 2, "explanation": {"en": "v_top = 49 cos37°, R = v_top²/g = 153.14 m.", "hi": "R = (u cos37°)²/g = 153.14 m।"}, "steps": {"en": ["At peak, v = 49 cos37°.", "R = v²/10 = 153.14 m."], "hi": ["शीर्ष पर v = 49 cos37°।", "R = 153.14 m।"]}}, "physics-moving-charges-and-magnetism_Q198": {"correctOption": 2, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 171.43 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 171.43 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 171.43 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 171.43 N।"]}}, "physics-moving-charges-and-magnetism_Q199": {"correctOption": 3, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 540.0 kg·m².", "hi": "I = 1.25 MR² = 540.0 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 540.0 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 540.0 kg·m²।"]}}, "physics-moving-charges-and-magnetism_Q200": {"correctOption": 2, "explanation": {"en": "η = (1 − 272/1163)×100% = 76.61%.", "hi": "η = (1 − 272/1163)×100% = 76.61%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 76.61%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 76.61%।"]}}, "physics-moving-charges-and-magnetism_Q201": {"correctOption": 1, "explanation": {"en": "Q = (1/R)√(L/C) = 20.8.", "hi": "Q = (1/R)√(L/C) = 20.8।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 20.8."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 20.8।"]}}, "physics-moving-charges-and-magnetism_Q202": {"correctOption": 2, "explanation": {"en": "f′ = f·v/(v − v_s) = 706.95 Hz.", "hi": "f′ = 706.95 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 706.95 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 706.95 Hz।"]}}, "physics-moving-charges-and-magnetism_Q203": {"correctOption": 1, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 3.343 m/s².", "hi": "a_w = 3.343 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 3.343 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 3.343 m/s²।"]}}, "physics-moving-charges-and-magnetism_Q204": {"correctOption": 0, "explanation": {"en": "ΔZ/Z = 4(0.7%) + 5(1.6%) + 2(0.6%) = 12.0%.", "hi": "ΔZ/Z = 12.0%।"}, "steps": {"en": ["Sum weighted % errors: 4(0.7)+5(1.6)+2(0.6).", "Total = 12.0%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 12.0%।"]}}, "physics-moving-charges-and-magnetism_Q205": {"correctOption": 0, "explanation": {"en": "v_top = 33 cos53°, R = v_top²/g = 39.44 m.", "hi": "R = (u cos53°)²/g = 39.44 m।"}, "steps": {"en": ["At peak, v = 33 cos53°.", "R = v²/10 = 39.44 m."], "hi": ["शीर्ष पर v = 33 cos53°।", "R = 39.44 m।"]}}, "physics-moving-charges-and-magnetism_Q206": {"correctOption": 3, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 73.04 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 73.04 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 73.04 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 73.04 N।"]}}, "physics-moving-charges-and-magnetism_Q207": {"correctOption": 0, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 718.75 kg·m².", "hi": "I = 1.25 MR² = 718.75 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 718.75 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 718.75 kg·m²।"]}}, "physics-moving-charges-and-magnetism_Q208": {"correctOption": 2, "explanation": {"en": "η = (1 − 202/1050)×100% = 80.76%.", "hi": "η = (1 − 202/1050)×100% = 80.76%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 80.76%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 80.76%।"]}}, "physics-moving-charges-and-magnetism_Q209": {"correctOption": 3, "explanation": {"en": "Q = (1/R)√(L/C) = 18.18.", "hi": "Q = (1/R)√(L/C) = 18.18।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 18.18."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 18.18।"]}}, "physics-moving-charges-and-magnetism_Q210": {"correctOption": 1, "explanation": {"en": "f′ = f·v/(v − v_s) = 1034.06 Hz.", "hi": "f′ = 1034.06 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 1034.06 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 1034.06 Hz।"]}}, "physics-moving-charges-and-magnetism_Q211": {"correctOption": 2, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 1.429 m/s².", "hi": "a_w = 1.429 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 1.429 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 1.429 m/s²।"]}}, "physics-moving-charges-and-magnetism_Q212": {"correctOption": 0, "explanation": {"en": "ΔZ/Z = 4(1.8%) + 3(3.5%) + 2(2.1%) = 21.9%.", "hi": "ΔZ/Z = 21.9%।"}, "steps": {"en": ["Sum weighted % errors: 4(1.8)+3(3.5)+2(2.1).", "Total = 21.9%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 21.9%।"]}}, "physics-moving-charges-and-magnetism_Q213": {"correctOption": 2, "explanation": {"en": "v_top = 38 cos60°, R = v_top²/g = 36.1 m.", "hi": "R = (u cos60°)²/g = 36.1 m।"}, "steps": {"en": ["At peak, v = 38 cos60°.", "R = v²/10 = 36.1 m."], "hi": ["शीर्ष पर v = 38 cos60°।", "R = 36.1 m।"]}}, "physics-moving-charges-and-magnetism_Q214": {"correctOption": 1, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 72.89 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 72.89 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 72.89 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 72.89 N।"]}}, "physics-moving-charges-and-magnetism_Q215": {"correctOption": 1, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 2531.25 kg·m².", "hi": "I = 1.25 MR² = 2531.25 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 2531.25 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 2531.25 kg·m²।"]}}, "physics-moving-charges-and-magnetism_Q216": {"correctOption": 1, "explanation": {"en": "η = (1 − 344/655)×100% = 47.48%.", "hi": "η = (1 − 344/655)×100% = 47.48%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 47.48%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 47.48%।"]}}, "physics-moving-charges-and-magnetism_Q217": {"correctOption": 2, "explanation": {"en": "Q = (1/R)√(L/C) = 333.33.", "hi": "Q = (1/R)√(L/C) = 333.33।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 333.33."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 333.33।"]}}, "physics-moving-charges-and-magnetism_Q218": {"correctOption": 3, "explanation": {"en": "f′ = f·v/(v − v_s) = 853.9 Hz.", "hi": "f′ = 853.9 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 853.9 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 853.9 Hz।"]}}, "physics-moving-charges-and-magnetism_Q219": {"correctOption": 2, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 1.036 m/s².", "hi": "a_w = 1.036 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 1.036 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 1.036 m/s²।"]}}, "physics-moving-charges-and-magnetism_Q220": {"correctOption": 3, "explanation": {"en": "ΔZ/Z = 5(3.5%) + 2(1.5%) + 2(3.0%) = 26.5%.", "hi": "ΔZ/Z = 26.5%।"}, "steps": {"en": ["Sum weighted % errors: 5(3.5)+2(1.5)+2(3.0).", "Total = 26.5%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 26.5%।"]}}, "physics-moving-charges-and-magnetism_Q221": {"correctOption": 1, "explanation": {"en": "v_top = 10 cos45°, R = v_top²/g = 5.0 m.", "hi": "R = (u cos45°)²/g = 5.0 m।"}, "steps": {"en": ["At peak, v = 10 cos45°.", "R = v²/10 = 5.0 m."], "hi": ["शीर्ष पर v = 10 cos45°।", "R = 5.0 m।"]}}, "physics-moving-charges-and-magnetism_Q222": {"correctOption": 0, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 144.44 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 144.44 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 144.44 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 144.44 N।"]}}, "physics-moving-charges-and-magnetism_Q223": {"correctOption": 0, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 911.25 kg·m².", "hi": "I = 1.25 MR² = 911.25 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 911.25 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 911.25 kg·m²।"]}}, "physics-moving-charges-and-magnetism_Q224": {"correctOption": 0, "explanation": {"en": "η = (1 − 217/1151)×100% = 81.15%.", "hi": "η = (1 − 217/1151)×100% = 81.15%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 81.15%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 81.15%।"]}}, "physics-moving-charges-and-magnetism_Q225": {"correctOption": 2, "explanation": {"en": "Q = (1/R)√(L/C) = 69.28.", "hi": "Q = (1/R)√(L/C) = 69.28।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 69.28."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 69.28।"]}}, "physics-moving-charges-and-magnetism_Q226": {"correctOption": 2, "explanation": {"en": "f′ = f·v/(v − v_s) = 880.68 Hz.", "hi": "f′ = 880.68 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 880.68 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 880.68 Hz।"]}}, "physics-moving-charges-and-magnetism_Q227": {"correctOption": 3, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 0.653 m/s².", "hi": "a_w = 0.653 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 0.653 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 0.653 m/s²।"]}}, "physics-moving-charges-and-magnetism_Q228": {"correctOption": 3, "explanation": {"en": "ΔZ/Z = 3(2.2%) + 4(1.6%) + 4(2.3%) = 22.2%.", "hi": "ΔZ/Z = 22.2%।"}, "steps": {"en": ["Sum weighted % errors: 3(2.2)+4(1.6)+4(2.3).", "Total = 22.2%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 22.2%।"]}}, "physics-moving-charges-and-magnetism_Q229": {"correctOption": 3, "explanation": {"en": "v_top = 16 cos45°, R = v_top²/g = 12.8 m.", "hi": "R = (u cos45°)²/g = 12.8 m।"}, "steps": {"en": ["At peak, v = 16 cos45°.", "R = v²/10 = 12.8 m."], "hi": ["शीर्ष पर v = 16 cos45°।", "R = 12.8 m।"]}}, "physics-moving-charges-and-magnetism_Q230": {"correctOption": 0, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 230.94 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 230.94 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 230.94 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 230.94 N।"]}}, "physics-moving-charges-and-magnetism_Q231": {"correctOption": 1, "explanation": {"en": "η = (1 − 230/822)×100% = 72.02%.", "hi": "η = (1 − 230/822)×100% = 72.02%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 72.02%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 72.02%।"]}}, "physics-moving-charges-and-magnetism_Q232": {"correctOption": 2, "explanation": {"en": "Q = (1/R)√(L/C) = 3.7.", "hi": "Q = (1/R)√(L/C) = 3.7।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 3.7."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 3.7।"]}}, "physics-moving-charges-and-magnetism_Q233": {"correctOption": 3, "explanation": {"en": "f′ = f·v/(v − v_s) = 428.55 Hz.", "hi": "f′ = 428.55 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 428.55 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 428.55 Hz।"]}}, "physics-moving-charges-and-magnetism_Q234": {"correctOption": 3, "explanation": {"en": "ΔZ/Z = 2(3.3%) + 2(1.4%) + 4(3.0%) = 21.4%.", "hi": "ΔZ/Z = 21.4%।"}, "steps": {"en": ["Sum weighted % errors: 2(3.3)+2(1.4)+4(3.0).", "Total = 21.4%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 21.4%।"]}}, "physics-moving-charges-and-magnetism_Q235": {"correctOption": 0, "explanation": {"en": "v_top = 42 cos75°, R = v_top²/g = 11.82 m.", "hi": "R = (u cos75°)²/g = 11.82 m।"}, "steps": {"en": ["At peak, v = 42 cos75°.", "R = v²/10 = 11.82 m."], "hi": ["शीर्ष पर v = 42 cos75°।", "R = 11.82 m।"]}}, "physics-moving-charges-and-magnetism_Q236": {"correctOption": 3, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 38.0 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 38.0 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 38.0 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 38.0 N।"]}}, "physics-moving-charges-and-magnetism_Q237": {"correctOption": 3, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 80.0 kg·m².", "hi": "I = 1.25 MR² = 80.0 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 80.0 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 80.0 kg·m²।"]}}, "physics-moving-charges-and-magnetism_Q238": {"correctOption": 3, "explanation": {"en": "η = (1 − 269/481)×100% = 44.07%.", "hi": "η = (1 − 269/481)×100% = 44.07%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 44.07%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 44.07%।"]}}, "physics-moving-charges-and-magnetism_Q239": {"correctOption": 1, "explanation": {"en": "Q = (1/R)√(L/C) = 15.53.", "hi": "Q = (1/R)√(L/C) = 15.53।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 15.53."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 15.53।"]}}, "physics-moving-charges-and-magnetism_Q240": {"correctOption": 0, "explanation": {"en": "f′ = f·v/(v − v_s) = 415.79 Hz.", "hi": "f′ = 415.79 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 415.79 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 415.79 Hz।"]}}, "physics-moving-charges-and-magnetism_Q241": {"correctOption": 0, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 1.102 m/s².", "hi": "a_w = 1.102 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 1.102 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 1.102 m/s²।"]}}, "physics-moving-charges-and-magnetism_Q242": {"correctOption": 2, "explanation": {"en": "ΔZ/Z = 1(1.4%) + 4(3.2%) + 4(1.7%) = 21.0%.", "hi": "ΔZ/Z = 21.0%।"}, "steps": {"en": ["Sum weighted % errors: 1(1.4)+4(3.2)+4(1.7).", "Total = 21.0%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 21.0%।"]}}, "physics-moving-charges-and-magnetism_Q243": {"correctOption": 3, "explanation": {"en": "v_top = 15 cos60°, R = v_top²/g = 5.63 m.", "hi": "R = (u cos60°)²/g = 5.63 m।"}, "steps": {"en": ["At peak, v = 15 cos60°.", "R = v²/10 = 5.63 m."], "hi": ["शीर्ष पर v = 15 cos60°।", "R = 5.63 m।"]}}, "physics-moving-charges-and-magnetism_Q244": {"correctOption": 2, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 103.64 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 103.64 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 103.64 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 103.64 N।"]}}, "physics-moving-charges-and-magnetism_Q245": {"correctOption": 1, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 675.0 kg·m².", "hi": "I = 1.25 MR² = 675.0 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 675.0 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 675.0 kg·m²।"]}}, "physics-moving-charges-and-magnetism_Q246": {"correctOption": 2, "explanation": {"en": "η = (1 − 347/807)×100% = 57.0%.", "hi": "η = (1 − 347/807)×100% = 57.0%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 57.0%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 57.0%।"]}}, "physics-moving-charges-and-magnetism_Q247": {"correctOption": 0, "explanation": {"en": "Q = (1/R)√(L/C) = 6.58.", "hi": "Q = (1/R)√(L/C) = 6.58।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 6.58."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 6.58।"]}}, "physics-moving-charges-and-magnetism_Q248": {"correctOption": 3, "explanation": {"en": "f′ = f·v/(v − v_s) = 602.01 Hz.", "hi": "f′ = 602.01 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 602.01 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 602.01 Hz।"]}}, "physics-moving-charges-and-magnetism_Q249": {"correctOption": 2, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 0.896 m/s².", "hi": "a_w = 0.896 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 0.896 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 0.896 m/s²।"]}}, "physics-moving-charges-and-magnetism_Q250": {"correctOption": 2, "explanation": {"en": "ΔZ/Z = 3(0.3%) + 2(1.0%) + 2(2.8%) = 8.5%.", "hi": "ΔZ/Z = 8.5%।"}, "steps": {"en": ["Sum weighted % errors: 3(0.3)+2(1.0)+2(2.8).", "Total = 8.5%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 8.5%।"]}}, "physics-moving-charges-and-magnetism_Q251": {"correctOption": 0, "explanation": {"en": "v_top = 46 cos37°, R = v_top²/g = 134.96 m.", "hi": "R = (u cos37°)²/g = 134.96 m।"}, "steps": {"en": ["At peak, v = 46 cos37°.", "R = v²/10 = 134.96 m."], "hi": ["शीर्ष पर v = 46 cos37°।", "R = 134.96 m।"]}}, "physics-moving-charges-and-magnetism_Q252": {"correctOption": 1, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 152.78 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 152.78 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 152.78 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 152.78 N।"]}}, "physics-moving-charges-and-magnetism_Q253": {"correctOption": 0, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 236.25 kg·m².", "hi": "I = 1.25 MR² = 236.25 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 236.25 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 236.25 kg·m²।"]}}, "physics-moving-charges-and-magnetism_Q254": {"correctOption": 3, "explanation": {"en": "η = (1 − 378/608)×100% = 37.83%.", "hi": "η = (1 − 378/608)×100% = 37.83%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 37.83%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 37.83%।"]}}, "physics-moving-charges-and-magnetism_Q255": {"correctOption": 3, "explanation": {"en": "Q = (1/R)√(L/C) = 29.46.", "hi": "Q = (1/R)√(L/C) = 29.46।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 29.46."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 29.46।"]}}, "physics-moving-charges-and-magnetism_Q256": {"correctOption": 2, "explanation": {"en": "f′ = f·v/(v − v_s) = 647.96 Hz.", "hi": "f′ = 647.96 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 647.96 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 647.96 Hz।"]}}, "physics-moving-charges-and-magnetism_Q257": {"correctOption": 3, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 0.559 m/s².", "hi": "a_w = 0.559 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 0.559 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 0.559 m/s²।"]}}, "physics-moving-charges-and-magnetism_Q258": {"correctOption": 2, "explanation": {"en": "ΔZ/Z = 1(0.5%) + 3(2.7%) + 3(1.5%) = 13.1%.", "hi": "ΔZ/Z = 13.1%।"}, "steps": {"en": ["Sum weighted % errors: 1(0.5)+3(2.7)+3(1.5).", "Total = 13.1%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 13.1%।"]}}, "physics-moving-charges-and-magnetism_Q259": {"correctOption": 2, "explanation": {"en": "v_top = 61 cos15°, R = v_top²/g = 347.17 m.", "hi": "R = (u cos15°)²/g = 347.17 m।"}, "steps": {"en": ["At peak, v = 61 cos15°.", "R = v²/10 = 347.17 m."], "hi": ["शीर्ष पर v = 61 cos15°।", "R = 347.17 m।"]}}, "physics-moving-charges-and-magnetism_Q260": {"correctOption": 1, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 196.6 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 196.6 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 196.6 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 196.6 N।"]}}, "physics-moving-charges-and-magnetism_Q261": {"correctOption": 3, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 2268.75 kg·m².", "hi": "I = 1.25 MR² = 2268.75 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 2268.75 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 2268.75 kg·m²।"]}}, "physics-moving-charges-and-magnetism_Q262": {"correctOption": 3, "explanation": {"en": "η = (1 − 347/938)×100% = 63.01%.", "hi": "η = (1 − 347/938)×100% = 63.01%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 63.01%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 63.01%।"]}}, "physics-moving-charges-and-magnetism_Q263": {"correctOption": 3, "explanation": {"en": "Q = (1/R)√(L/C) = 8.87.", "hi": "Q = (1/R)√(L/C) = 8.87।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 8.87."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 8.87।"]}}, "physics-moving-charges-and-magnetism_Q264": {"correctOption": 0, "explanation": {"en": "f′ = f·v/(v − v_s) = 301.49 Hz.", "hi": "f′ = 301.49 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 301.49 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 301.49 Hz।"]}}, "physics-moving-charges-and-magnetism_Q265": {"correctOption": 0, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 1.034 m/s².", "hi": "a_w = 1.034 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 1.034 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 1.034 m/s²।"]}}, "physics-moving-charges-and-magnetism_Q266": {"correctOption": 3, "explanation": {"en": "ΔZ/Z = 3(1.5%) + 3(1.5%) + 2(2.9%) = 14.8%.", "hi": "ΔZ/Z = 14.8%।"}, "steps": {"en": ["Sum weighted % errors: 3(1.5)+3(1.5)+2(2.9).", "Total = 14.8%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 14.8%।"]}}, "physics-moving-charges-and-magnetism_Q267": {"correctOption": 3, "explanation": {"en": "v_top = 14 cos30°, R = v_top²/g = 14.7 m.", "hi": "R = (u cos30°)²/g = 14.7 m।"}, "steps": {"en": ["At peak, v = 14 cos30°.", "R = v²/10 = 14.7 m."], "hi": ["शीर्ष पर v = 14 cos30°।", "R = 14.7 m।"]}}, "physics-moving-charges-and-magnetism_Q268": {"correctOption": 2, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 208.73 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 208.73 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 208.73 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 208.73 N।"]}}, "physics-moving-charges-and-magnetism_Q269": {"correctOption": 2, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 1500.0 kg·m².", "hi": "I = 1.25 MR² = 1500.0 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 1500.0 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 1500.0 kg·m²।"]}}, "physics-moving-charges-and-magnetism_Q270": {"correctOption": 3, "explanation": {"en": "η = (1 − 315/631)×100% = 50.08%.", "hi": "η = (1 − 315/631)×100% = 50.08%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 50.08%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 50.08%।"]}}, "physics-moving-charges-and-magnetism_Q271": {"correctOption": 3, "explanation": {"en": "Q = (1/R)√(L/C) = 11.05.", "hi": "Q = (1/R)√(L/C) = 11.05।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 11.05."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 11.05।"]}}, "physics-moving-charges-and-magnetism_Q272": {"correctOption": 0, "explanation": {"en": "f′ = f·v/(v − v_s) = 489.6 Hz.", "hi": "f′ = 489.6 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 489.6 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 489.6 Hz।"]}}, "physics-moving-charges-and-magnetism_Q273": {"correctOption": 3, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 0.909 m/s².", "hi": "a_w = 0.909 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 0.909 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 0.909 m/s²।"]}}, "physics-moving-charges-and-magnetism_Q274": {"correctOption": 1, "explanation": {"en": "ΔZ/Z = 4(0.6%) + 2(2.6%) + 4(3.2%) = 20.4%.", "hi": "ΔZ/Z = 20.4%।"}, "steps": {"en": ["Sum weighted % errors: 4(0.6)+2(2.6)+4(3.2).", "Total = 20.4%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 20.4%।"]}}, "physics-moving-charges-and-magnetism_Q275": {"correctOption": 2, "explanation": {"en": "v_top = 58 cos53°, R = v_top²/g = 121.84 m.", "hi": "R = (u cos53°)²/g = 121.84 m।"}, "steps": {"en": ["At peak, v = 58 cos53°.", "R = v²/10 = 121.84 m."], "hi": ["शीर्ष पर v = 58 cos53°।", "R = 121.84 m।"]}}, "physics-moving-charges-and-magnetism_Q276": {"correctOption": 2, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 70.0 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 70.0 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 70.0 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 70.0 N।"]}}, "physics-moving-charges-and-magnetism_Q277": {"correctOption": 0, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 765.0 kg·m².", "hi": "I = 1.25 MR² = 765.0 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 765.0 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 765.0 kg·m²।"]}}, "physics-moving-charges-and-magnetism_Q278": {"correctOption": 2, "explanation": {"en": "η = (1 − 328/577)×100% = 43.15%.", "hi": "η = (1 − 328/577)×100% = 43.15%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 43.15%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 43.15%।"]}}, "physics-moving-charges-and-magnetism_Q279": {"correctOption": 1, "explanation": {"en": "Q = (1/R)√(L/C) = 9.81.", "hi": "Q = (1/R)√(L/C) = 9.81।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 9.81."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 9.81।"]}}, "physics-moving-charges-and-magnetism_Q280": {"correctOption": 3, "explanation": {"en": "f′ = f·v/(v − v_s) = 922.12 Hz.", "hi": "f′ = 922.12 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 922.12 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 922.12 Hz।"]}}, "physics-moving-charges-and-magnetism_Q281": {"correctOption": 1, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 2.727 m/s².", "hi": "a_w = 2.727 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 2.727 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 2.727 m/s²।"]}}, "physics-moving-charges-and-magnetism_Q282": {"correctOption": 1, "explanation": {"en": "ΔZ/Z = 5(0.7%) + 3(2.0%) + 4(0.6%) = 11.9%.", "hi": "ΔZ/Z = 11.9%।"}, "steps": {"en": ["Sum weighted % errors: 5(0.7)+3(2.0)+4(0.6).", "Total = 11.9%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 11.9%।"]}}, "physics-moving-charges-and-magnetism_Q283": {"correctOption": 3, "explanation": {"en": "v_top = 10 cos53°, R = v_top²/g = 3.62 m.", "hi": "R = (u cos53°)²/g = 3.62 m।"}, "steps": {"en": ["At peak, v = 10 cos53°.", "R = v²/10 = 3.62 m."], "hi": ["शीर्ष पर v = 10 cos53°।", "R = 3.62 m।"]}}, "physics-moving-charges-and-magnetism_Q284": {"correctOption": 0, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 87.5 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 87.5 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 87.5 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 87.5 N।"]}}, "physics-moving-charges-and-magnetism_Q285": {"correctOption": 2, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 480.0 kg·m².", "hi": "I = 1.25 MR² = 480.0 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 480.0 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 480.0 kg·m²।"]}}, "physics-moving-charges-and-magnetism_Q286": {"correctOption": 0, "explanation": {"en": "η = (1 − 220/854)×100% = 74.24%.", "hi": "η = (1 − 220/854)×100% = 74.24%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 74.24%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 74.24%।"]}}, "physics-moving-charges-and-magnetism_Q287": {"correctOption": 0, "explanation": {"en": "Q = (1/R)√(L/C) = 22.22.", "hi": "Q = (1/R)√(L/C) = 22.22।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 22.22."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 22.22।"]}}, "physics-moving-charges-and-magnetism_Q288": {"correctOption": 2, "explanation": {"en": "f′ = f·v/(v − v_s) = 977.8 Hz.", "hi": "f′ = 977.8 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 977.8 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 977.8 Hz।"]}}, "physics-moving-charges-and-magnetism_Q289": {"correctOption": 2, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 8.549 m/s².", "hi": "a_w = 8.549 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 8.549 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 8.549 m/s²।"]}}, "physics-moving-charges-and-magnetism_Q290": {"correctOption": 1, "explanation": {"en": "ΔZ/Z = 6(3.4%) + 2(0.6%) + 1(0.6%) = 22.2%.", "hi": "ΔZ/Z = 22.2%।"}, "steps": {"en": ["Sum weighted % errors: 6(3.4)+2(0.6)+1(0.6).", "Total = 22.2%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 22.2%।"]}}, "physics-moving-charges-and-magnetism_Q291": {"correctOption": 1, "explanation": {"en": "v_top = 22 cos45°, R = v_top²/g = 24.2 m.", "hi": "R = (u cos45°)²/g = 24.2 m।"}, "steps": {"en": ["At peak, v = 22 cos45°.", "R = v²/10 = 24.2 m."], "hi": ["शीर्ष पर v = 22 cos45°।", "R = 24.2 m।"]}}, "physics-moving-charges-and-magnetism_Q292": {"correctOption": 3, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 185.26 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 185.26 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 185.26 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 185.26 N।"]}}, "physics-moving-charges-and-magnetism_Q293": {"correctOption": 3, "explanation": {"en": "η = (1 − 325/1041)×100% = 68.78%.", "hi": "η = (1 − 325/1041)×100% = 68.78%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 68.78%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 68.78%।"]}}, "physics-moving-charges-and-magnetism_Q294": {"correctOption": 0, "explanation": {"en": "Q = (1/R)√(L/C) = 27.78.", "hi": "Q = (1/R)√(L/C) = 27.78।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 27.78."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 27.78।"]}}, "physics-moving-charges-and-magnetism_Q295": {"correctOption": 0, "explanation": {"en": "f′ = f·v/(v − v_s) = 650.0 Hz.", "hi": "f′ = 650.0 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 650.0 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 650.0 Hz।"]}}, "physics-moving-charges-and-magnetism_Q296": {"correctOption": 1, "explanation": {"en": "ΔZ/Z = 6(3.4%) + 4(1.4%) + 4(3.2%) = 38.8%.", "hi": "ΔZ/Z = 38.8%।"}, "steps": {"en": ["Sum weighted % errors: 6(3.4)+4(1.4)+4(3.2).", "Total = 38.8%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 38.8%।"]}}, "physics-moving-charges-and-magnetism_Q297": {"correctOption": 1, "explanation": {"en": "v_top = 32 cos60°, R = v_top²/g = 25.6 m.", "hi": "R = (u cos60°)²/g = 25.6 m।"}, "steps": {"en": ["At peak, v = 32 cos60°.", "R = v²/10 = 25.6 m."], "hi": ["शीर्ष पर v = 32 cos60°।", "R = 25.6 m।"]}}, "physics-moving-charges-and-magnetism_Q298": {"correctOption": 1, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 195.12 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 195.12 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 195.12 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 195.12 N।"]}}, "physics-moving-charges-and-magnetism_Q299": {"correctOption": 0, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 750.0 kg·m².", "hi": "I = 1.25 MR² = 750.0 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 750.0 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 750.0 kg·m²।"]}}, "physics-moving-charges-and-magnetism_Q300": {"correctOption": 1, "explanation": {"en": "η = (1 − 361/480)×100% = 24.79%.", "hi": "η = (1 − 361/480)×100% = 24.79%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 24.79%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 24.79%।"]}}}};})(window);
+window.VENU_CHAPTER_MOCK_BANKS = window.VENU_CHAPTER_MOCK_BANKS || {};
+window.VENU_CHAPTER_MOCK_BANKS["physics-moving-charges-and-magnetism"] = {
+  "questions": [
+    {
+      "id": "physics-moving-charges-and-magnetism_Q001",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "A proton and an α-particle enter a uniform perpendicular magnetic field with the same kinetic energy. Find the ratio of their circular path radii r_α / r_p.",
+        "hi": "एक प्रोटॉन और एक α-कण समान गतिज ऊर्जा के साथ एकसमान लंबवत चुंबकीय क्षेत्र में प्रवेश करते हैं। उनके वृत्ताकार पथ की त्रिज्याओं का अनुपात r_α / r_p ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "1/2",
+          "hi": "1/2"
+        }
+      ]
+    },
+    {
+      "id": "physics-moving-charges-and-magnetism_Q002",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "A circular wire arc of radius R subtends an angle of 60° at its center and carries steady current I. What fraction of a complete circular loop's central magnetic field (μ₀I/2R) does this arc produce at the center?",
+        "hi": "R त्रिज्या का एक वृत्ताकार तार चाप केंद्र पर 60° का कोण बनाता है और इसमें I धारा प्रवाहित होती है। यह चाप केंद्र पर पूर्ण वृत्ताकार लूप के चुंबकीय क्षेत्र (μ₀I/2R) का कितना अंश उत्पन्न करता है?"
+      },
+      "options": [
+        {
+          "en": "1/6",
+          "hi": "1/6"
+        },
+        {
+          "en": "1/3",
+          "hi": "1/3"
+        },
+        {
+          "en": "1/12",
+          "hi": "1/12"
+        },
+        {
+          "en": "1/2",
+          "hi": "1/2"
+        }
+      ]
+    },
+    {
+      "id": "physics-moving-charges-and-magnetism_Q003",
+      "difficulty": "Easy",
+      "topic": "Lorentz Force",
+      "subtopic": "Magnetic Work Done",
+      "question": {
+        "en": "Why does a static magnetic field never change the kinetic energy or speed of a moving charged particle?",
+        "hi": "स्थिर चुंबकीय क्षेत्र गतिमान आवेशित कण की गतिज ऊर्जा या चाल को कभी क्यों नहीं बदलता?"
+      },
+      "options": [
+        {
+          "en": "Magnetic force acts only on stationary charges",
+          "hi": "चुंबकीय बल केवल स्थिर आवेशों पर लगता है"
+        },
+        {
+          "en": "Magnetic field has zero energy density",
+          "hi": "चुंबकीय क्षेत्र का ऊर्जा घनत्व शून्य होता है"
+        },
+        {
+          "en": "Magnetic force F = q(v × B) is always perpendicular to velocity v, so instantaneous power F · v = 0",
+          "hi": "चुंबकीय बल F = q(v × B) सदैव वेग v के लंबवत होता है, अतः तात्क्षणिक शक्ति F · v = 0 होती है"
+        },
+        {
+          "en": "The Lorentz force cancels electric charge",
+          "hi": "लॉरेंत्ज़ बल विद्युत आवेश को निरस्त कर देता है"
+        }
+      ]
+    },
+    {
+      "id": "physics-moving-charges-and-magnetism_Q004",
+      "difficulty": "Easy",
+      "topic": "Cyclotron Motion",
+      "subtopic": "Frequency Independence",
+      "question": {
+        "en": "In a uniform magnetic field B, how does the cyclotron angular frequency ω of a non-relativistic ion depend on its orbital radius r?",
+        "hi": "समरूप चुंबकीय क्षेत्र B में अन-आपेक्षिकीय आयन की साइक्लोट्रॉन कोणीय आवृत्ति ω उसकी कक्षीय त्रिज्या r पर किस प्रकार निर्भर करती है?"
+      },
+      "options": [
+        {
+          "en": "Independent of radius r and speed v (ω = qB / m)",
+          "hi": "त्रिज्या r और चाल v से स्वतंत्र होती है (ω = qB / m)"
+        },
+        {
+          "en": "Directly proportional to r",
+          "hi": "r के अनुक्रमानुपाती"
+        },
+        {
+          "en": "Inversely proportional to r²",
+          "hi": "r² के व्युत्क्रमानुपाती"
+        },
+        {
+          "en": "Directly proportional to v²",
+          "hi": "v² के अनुक्रमानुपाती"
+        }
+      ]
+    },
+    {
+      "id": "physics-moving-charges-and-magnetism_Q005",
+      "difficulty": "Medium",
+      "topic": "Galvanometer Conversion",
+      "subtopic": "Ammeter vs Voltmeter",
+      "question": {
+        "en": "How is a moving-coil galvanometer converted into an ammeter and into a voltmeter respectively?",
+        "hi": "चल-कुंडली धारामापी को क्रमशः अमीटर और वोल्टमीटर में कैसे परिवर्तित किया जाता है?"
+      },
+      "options": [
+        {
+          "en": "High resistance in parallel for ammeter; low resistance in series for voltmeter",
+          "hi": "अमीटर हेतु समानांतर में उच्च प्रतिरोध; वोल्टमीटर हेतु श्रेणी में निम्न प्रतिरोध"
+        },
+        {
+          "en": "Low-resistance shunt in parallel for ammeter; high-resistance multiplier in series for voltmeter",
+          "hi": "अमीटर हेतु समानांतर में निम्न प्रतिरोध शंट; वोल्टमीटर हेतु श्रेणी में उच्च प्रतिरोध"
+        },
+        {
+          "en": "Low resistance in series for both instruments",
+          "hi": "दोनों के लिए श्रेणी में निम्न प्रतिरोध"
+        },
+        {
+          "en": "High resistance in parallel for both instruments",
+          "hi": "दोनों के लिए समानांतर में उच्च प्रतिरोध"
+        }
+      ]
+    },
+    {
+      "id": "physics-moving-charges-and-magnetism_Q006",
+      "difficulty": "Medium",
+      "topic": "Ampere's Law",
+      "subtopic": "Solenoid Interior Field",
+      "question": {
+        "en": "Inside a long ideal solenoid carrying steady current I with n turns per unit length, where is the magnetic field strongest?",
+        "hi": "इकाई लंबाई में n फेरों और स्थिर धारा I वाली लंबी आदर्श परिनालिका के भीतर चुंबकीय क्षेत्र कहाँ सर्वाधिक होता है?"
+      },
+      "options": [
+        {
+          "en": "Zero along the central axis and maximum near the windings",
+          "hi": "केंद्रीय अक्ष पर शून्य और कुंडलियों के पास अधिकतम"
+        },
+        {
+          "en": "Inversely proportional to radial distance from the axis",
+          "hi": "अक्ष से त्रिज्य दूरी के व्युत्क्रमानुपाती"
+        },
+        {
+          "en": "Uniform (μ₀ n I) everywhere inside far from the ends",
+          "hi": "सिरों से दूर आंतरिक भाग में सर्वत्र एकसमान (μ₀ n I)"
+        },
+        {
+          "en": "Directly proportional to the cross-sectional radius",
+          "hi": "अनुप्रस्थ काट की त्रिज्या के अनुक्रमानुपाती"
+        }
+      ]
+    },
+    {
+      "id": "physics-moving-charges-and-magnetism_Q007",
+      "difficulty": "Hard",
+      "topic": "Parallel Currents",
+      "subtopic": "Force Between Conductors",
+      "question": {
+        "en": "Two long parallel straight wires carry steady currents in the same direction. What is the nature of the magnetic force between them?",
+        "hi": "दो लंबे समानांतर सीधे तारों में समान दिशा में स्थिर धाराएँ प्रवाहित हो रही हैं। उनके बीच लगने वाले चुंबकीय बल की प्रकृति क्या होगी?"
+      },
+      "options": [
+        {
+          "en": "Repulsive force per unit length μ₀ I₁ I₂ / (2π d)",
+          "hi": "प्रतिकर्षी बल, प्रति इकाई लंबाई परिमाण μ₀ I₁ I₂ / (2π d)"
+        },
+        {
+          "en": "Attractive force per unit length μ₀ I₁ I₂ / (2π d)",
+          "hi": "आकर्षी बल, प्रति इकाई लंबाई परिमाण μ₀ I₁ I₂ / (2π d)"
+        },
+        {
+          "en": "Zero force because parallel currents produce parallel fields",
+          "hi": "शून्य बल क्योंकि समानांतर धाराएँ समानांतर क्षेत्र बनाती हैं"
+        },
+        {
+          "en": "Torque tending to align them perpendicularly",
+          "hi": "उन्हें लंबवत करने वाला बल-आघूर्ण"
+        }
+      ]
+    },
+    {
+      "id": "physics-moving-charges-and-magnetism_Q008",
+      "difficulty": "Pro Max",
+      "topic": "Helical Trajectory",
+      "subtopic": "Pitch of Helix",
+      "question": {
+        "en": "A charge q of mass m enters a uniform magnetic field B at speed v making an angle θ with B. What is the pitch p of its helical path?",
+        "hi": "m द्रव्यमान और q आवेश का कण समरूप चुंबकीय क्षेत्र B में B से θ कोण पर v चाल से प्रवेश करता है। इसके कुंडलिनी (helical) पथ का पिच p क्या होगा?"
+      },
+      "options": [
+        {
+          "en": "(2π m v sin θ) / (q B)",
+          "hi": "(2π m v sin θ) / (q B)"
+        },
+        {
+          "en": "(2π m v cos θ) / (q B)",
+          "hi": "(2π m v cos θ) / (q B)"
+        },
+        {
+          "en": "(m v cos θ) / (q B)",
+          "hi": "(m v cos θ) / (q B)"
+        },
+        {
+          "en": "(π m v tan θ) / (q B)",
+          "hi": "(π m v tan θ) / (q B)"
+        }
+      ]
+    },
+    {
+      "id": "physics-moving-charges-and-magnetism_Q009",
+      "difficulty": "Easy",
+      "topic": "Magnetic Force",
+      "subtopic": "Current-Carrying Wire",
+      "question": {
+        "en": "A straight wire of length 0.5 m carrying 5 A sits perpendicular to a 0.2 T uniform magnetic field in a kinematics lab apparatus. Find the magnetic force on the wire.",
+        "hi": "एक गतिकी प्रयोगशाला उपकरण में 0.5 m लंबाई का सीधा तार जिसमें 5 A धारा बह रही है, 0.2 T समरूप चुंबकीय क्षेत्र के लंबवत रखा है। तार पर चुंबकीय बल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "1.00 N",
+          "hi": "1.00 N"
+        },
+        {
+          "en": "0.25 N",
+          "hi": "0.25 N"
+        },
+        {
+          "en": "0.50 N",
+          "hi": "0.50 N"
+        },
+        {
+          "en": "1.50 N",
+          "hi": "1.50 N"
+        }
+      ]
+    },
+    {
+      "id": "physics-moving-charges-and-magnetism_Q010",
+      "difficulty": "Easy",
+      "topic": "Lorentz Force",
+      "subtopic": "Velocity Selector",
+      "question": {
+        "en": "In a crossed-field velocity selector during a ballistic range measurement with E = 900 V/m and B = 0.3 T, what speed passes undeflected?",
+        "hi": "एक प्रक्षेप्य परास मापन के दौरान लंबवत विद्युत व चुंबकीय क्षेत्र वाले वेग चयनक में E = 900 V/m और B = 0.3 T है। बिना विक्षेपित हुए कौन सी चाल पार निकलेगी?"
+      },
+      "options": [
+        {
+          "en": "1500 m/s",
+          "hi": "1500 m/s"
+        },
+        {
+          "en": "6000 m/s",
+          "hi": "6000 m/s"
+        },
+        {
+          "en": "3000 m/s",
+          "hi": "3000 m/s"
+        },
+        {
+          "en": "3500 m/s",
+          "hi": "3500 m/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-moving-charges-and-magnetism_Q011",
+      "difficulty": "Medium",
+      "topic": "Biot-Savart Law",
+      "subtopic": "Circular Loop Center",
+      "question": {
+        "en": "A circular coil of 1 turn and radius 3 m carries a steady current of 10 A on a frictionless horizontal bench. Express the magnetic field at its center in terms of μ₀.",
+        "hi": "एक घर्षणरहित क्षैतिज बेंच पर 3 m त्रिज्या की एक फेरे वाली वृत्ताकार कुंडली में 10 A धारा प्रवाहित हो रही है। केंद्र पर चुंबकीय क्षेत्र μ₀ के पदों में ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "10/3 μ₀ T",
+          "hi": "10/3 μ₀ T"
+        },
+        {
+          "en": "5/6 μ₀ T",
+          "hi": "5/6 μ₀ T"
+        },
+        {
+          "en": "5/3 μ₀ T",
+          "hi": "5/3 μ₀ T"
+        },
+        {
+          "en": "8/3 μ₀ T",
+          "hi": "8/3 μ₀ T"
+        }
+      ]
+    },
+    {
+      "id": "physics-moving-charges-and-magnetism_Q012",
+      "difficulty": "Medium",
+      "topic": "Magnetic Dipole",
+      "subtopic": "Coil Dipole Moment",
+      "question": {
+        "en": "A planar coil of 50 turns and area 5 × 10⁻² m² carries 3 A in an aerospace trajectory simulation. Calculate the magnitude of its magnetic dipole moment.",
+        "hi": "एक एयरोस्पेस प्रक्षेपवक्र सिमुलेशन में 50 फेरों और 5 × 10⁻² m² क्षेत्रफल वाली समतल कुंडली में 3 A धारा बहती है। इसका चुंबकीय द्विध्रुव आघूर्ण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "7.50 A·m²",
+          "hi": "7.50 A·m²"
+        },
+        {
+          "en": "15.00 A·m²",
+          "hi": "15.00 A·m²"
+        },
+        {
+          "en": "3.75 A·m²",
+          "hi": "3.75 A·m²"
+        },
+        {
+          "en": "8.50 A·m²",
+          "hi": "8.50 A·m²"
+        }
+      ]
+    },
+    {
+      "id": "physics-moving-charges-and-magnetism_Q013",
+      "difficulty": "Medium",
+      "topic": "Magnetic Torque",
+      "subtopic": "Coil in Uniform Field",
+      "question": {
+        "en": "A coil of magnetic moment 12 A·m² is oriented at 30° to a uniform 0.3 T field within a vacuum chamber setup. Find the restoring torque acting on it.",
+        "hi": "एक निर्वात कक्ष व्यवस्था के भीतर 12 A·m² चुंबकीय आघूर्ण वाली कुंडली 0.3 T के समरूप क्षेत्र से 30° कोण पर रखी है। इस पर लगने वाला बल-आघूर्ण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "3.60 N·m",
+          "hi": "3.60 N·m"
+        },
+        {
+          "en": "5.40 N·m",
+          "hi": "5.40 N·m"
+        },
+        {
+          "en": "2.30 N·m",
+          "hi": "2.30 N·m"
+        },
+        {
+          "en": "1.80 N·m",
+          "hi": "1.80 N·m"
+        }
+      ]
+    },
+    {
+      "id": "physics-moving-charges-and-magnetism_Q014",
+      "difficulty": "Hard",
+      "topic": "Galvanometer",
+      "subtopic": "Ammeter Shunt",
+      "question": {
+        "en": "A galvanometer of resistance 12 Ω gives full-scale deflection at 10 mA. What shunt resistance converts it into an ammeter of range 40 mA during a rigid-body dynamics trial?",
+        "hi": "एक दृढ़-पिंड गतिकी परीक्षण के दौरान 12 Ω प्रतिरोध का धारामापी 10 mA पर पूर्ण विक्षेप देता है। इसे 40 mA परास के अमीटर में बदलने हेतु कितना शंट प्रतिरोध चाहिए?"
+      },
+      "options": [
+        {
+          "en": "12 Ω",
+          "hi": "12 Ω"
+        },
+        {
+          "en": "4 Ω",
+          "hi": "4 Ω"
+        },
+        {
+          "en": "8 Ω",
+          "hi": "8 Ω"
+        },
+        {
+          "en": "6 Ω",
+          "hi": "6 Ω"
+        }
+      ]
+    },
+    {
+      "id": "physics-moving-charges-and-magnetism_Q015",
+      "difficulty": "Medium",
+      "topic": "Cyclotron Motion",
+      "subtopic": "Radius Velocity Scaling",
+      "question": {
+        "en": "A charged particle enters a uniform magnetic field with radius 11 cm in a precision calorimetry rig. If its speed is multiplied by 3 at the same field B, what is the new radius?",
+        "hi": "एक सटीक ऊष्मामिति रिग में एक आवेशित कण समरूप चुंबकीय क्षेत्र में 11 cm त्रिज्या का वृत्त बनाता है। समान क्षेत्र B में इसकी चाल 3 गुनी करने पर नई त्रिज्या क्या होगी?"
+      },
+      "options": [
+        {
+          "en": "11 cm",
+          "hi": "11 cm"
+        },
+        {
+          "en": "33 cm",
+          "hi": "33 cm"
+        },
+        {
+          "en": "14 cm",
+          "hi": "14 cm"
+        },
+        {
+          "en": "99 cm",
+          "hi": "99 cm"
+        }
+      ]
+    },
+    {
+      "id": "physics-moving-charges-and-magnetism_Q016",
+      "difficulty": "Pro Max",
+      "topic": "Galvanometer",
+      "subtopic": "Voltmeter Multiplier",
+      "question": {
+        "en": "A galvanometer (G = 30 Ω, I_g = 3 mA) is converted into a 12 V voltmeter across an electromagnetic test bench. What series resistance is required?",
+        "hi": "एक विद्युत-चुंबकीय परीक्षण बेंच पर एक धारामापी (G = 30 Ω, I_g = 3 mA) को 12 V के वोल्टमीटर में बदलना है। आवश्यक श्रेणी प्रतिरोध ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "4000 Ω",
+          "hi": "4000 Ω"
+        },
+        {
+          "en": "3870 Ω",
+          "hi": "3870 Ω"
+        },
+        {
+          "en": "3970 Ω",
+          "hi": "3970 Ω"
+        },
+        {
+          "en": "120 Ω",
+          "hi": "120 Ω"
+        }
+      ]
+    },
+    {
+      "id": "physics-moving-charges-and-magnetism_Q017",
+      "difficulty": "Easy",
+      "topic": "Magnetic Force",
+      "subtopic": "Current-Carrying Wire",
+      "question": {
+        "en": "A straight wire of length 0.7 m carrying 5 A sits perpendicular to a 0.5 T uniform magnetic field on an optical bench alignment. Find the magnetic force on the wire.",
+        "hi": "एक प्रकाशिक बेंच संरेखण पर 0.7 m लंबाई का सीधा तार जिसमें 5 A धारा बह रही है, 0.5 T समरूप चुंबकीय क्षेत्र के लंबवत रखा है। तार पर चुंबकीय बल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "3.50 N",
+          "hi": "3.50 N"
+        },
+        {
+          "en": "0.88 N",
+          "hi": "0.88 N"
+        },
+        {
+          "en": "1.75 N",
+          "hi": "1.75 N"
+        },
+        {
+          "en": "2.75 N",
+          "hi": "2.75 N"
+        }
+      ]
+    },
+    {
+      "id": "physics-moving-charges-and-magnetism_Q018",
+      "difficulty": "Easy",
+      "topic": "Lorentz Force",
+      "subtopic": "Velocity Selector",
+      "question": {
+        "en": "In a crossed-field velocity selector in a rotational inertia experiment with E = 1500 V/m and B = 0.5 T, what speed passes undeflected?",
+        "hi": "एक घूर्णी जड़त्व प्रयोग में लंबवत विद्युत व चुंबकीय क्षेत्र वाले वेग चयनक में E = 1500 V/m और B = 0.5 T है। बिना विक्षेपित हुए कौन सी चाल पार निकलेगी?"
+      },
+      "options": [
+        {
+          "en": "3000 m/s",
+          "hi": "3000 m/s"
+        },
+        {
+          "en": "1500 m/s",
+          "hi": "1500 m/s"
+        },
+        {
+          "en": "6000 m/s",
+          "hi": "6000 m/s"
+        },
+        {
+          "en": "3500 m/s",
+          "hi": "3500 m/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-moving-charges-and-magnetism_Q019",
+      "difficulty": "Medium",
+      "topic": "Biot-Savart Law",
+      "subtopic": "Circular Loop Center",
+      "question": {
+        "en": "A circular coil of 1 turn and radius 1 m carries a steady current of 12 A during a thermodynamic cycle run. Express the magnetic field at its center in terms of μ₀.",
+        "hi": "एक ऊष्मागतिक चक्र संचालन के दौरान 1 m त्रिज्या की एक फेरे वाली वृत्ताकार कुंडली में 12 A धारा प्रवाहित हो रही है। केंद्र पर चुंबकीय क्षेत्र μ₀ के पदों में ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "12 μ₀ T",
+          "hi": "12 μ₀ T"
+        },
+        {
+          "en": "6 μ₀ T",
+          "hi": "6 μ₀ T"
+        },
+        {
+          "en": "3 μ₀ T",
+          "hi": "3 μ₀ T"
+        },
+        {
+          "en": "7 μ₀ T",
+          "hi": "7 μ₀ T"
+        }
+      ]
+    },
+    {
+      "id": "physics-moving-charges-and-magnetism_Q020",
+      "difficulty": "Medium",
+      "topic": "Magnetic Dipole",
+      "subtopic": "Coil Dipole Moment",
+      "question": {
+        "en": "A planar coil of 70 turns and area 5 × 10⁻² m² carries 3 A inside a Helmholtz coil assembly. Calculate the magnitude of its magnetic dipole moment.",
+        "hi": "एक हेल्महोल्ट्ज़ कुंडली असेंबली के अंदर 70 फेरों और 5 × 10⁻² m² क्षेत्रफल वाली समतल कुंडली में 3 A धारा बहती है। इसका चुंबकीय द्विध्रुव आघूर्ण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "21.00 A·m²",
+          "hi": "21.00 A·m²"
+        },
+        {
+          "en": "5.25 A·m²",
+          "hi": "5.25 A·m²"
+        },
+        {
+          "en": "10.50 A·m²",
+          "hi": "10.50 A·m²"
+        },
+        {
+          "en": "11.50 A·m²",
+          "hi": "11.50 A·m²"
+        }
+      ]
+    },
+    {
+      "id": "physics-moving-charges-and-magnetism_Q021",
+      "difficulty": "Medium",
+      "topic": "Magnetic Torque",
+      "subtopic": "Coil in Uniform Field",
+      "question": {
+        "en": "A coil of magnetic moment 14 A·m² is oriented at 30° to a uniform 0.3 T field in a Faraday induction demonstration. Find the restoring torque acting on it.",
+        "hi": "एक फैराडे प्रेरण प्रदर्शन में 14 A·m² चुंबकीय आघूर्ण वाली कुंडली 0.3 T के समरूप क्षेत्र से 30° कोण पर रखी है। इस पर लगने वाला बल-आघूर्ण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "4.20 N·m",
+          "hi": "4.20 N·m"
+        },
+        {
+          "en": "2.10 N·m",
+          "hi": "2.10 N·m"
+        },
+        {
+          "en": "6.30 N·m",
+          "hi": "6.30 N·m"
+        },
+        {
+          "en": "2.60 N·m",
+          "hi": "2.60 N·m"
+        }
+      ]
+    },
+    {
+      "id": "physics-moving-charges-and-magnetism_Q022",
+      "difficulty": "Hard",
+      "topic": "Galvanometer",
+      "subtopic": "Ammeter Shunt",
+      "question": {
+        "en": "A galvanometer of resistance 21 Ω gives full-scale deflection at 10 mA. What shunt resistance converts it into an ammeter of range 40 mA with a thin glass lens system?",
+        "hi": "एक पतले कांच के लेंस तंत्र के साथ 21 Ω प्रतिरोध का धारामापी 10 mA पर पूर्ण विक्षेप देता है। इसे 40 mA परास के अमीटर में बदलने हेतु कितना शंट प्रतिरोध चाहिए?"
+      },
+      "options": [
+        {
+          "en": "7 Ω",
+          "hi": "7 Ω"
+        },
+        {
+          "en": "21 Ω",
+          "hi": "21 Ω"
+        },
+        {
+          "en": "14 Ω",
+          "hi": "14 Ω"
+        },
+        {
+          "en": "9 Ω",
+          "hi": "9 Ω"
+        }
+      ]
+    },
+    {
+      "id": "physics-moving-charges-and-magnetism_Q023",
+      "difficulty": "Medium",
+      "topic": "Cyclotron Motion",
+      "subtopic": "Radius Velocity Scaling",
+      "question": {
+        "en": "A charged particle enters a uniform magnetic field with radius 11 cm under steady-state laboratory conditions. If its speed is multiplied by 3 at the same field B, what is the new radius?",
+        "hi": "स्थिर-अवस्था प्रयोगशाला परिस्थितियों में एक आवेशित कण समरूप चुंबकीय क्षेत्र में 11 cm त्रिज्या का वृत्त बनाता है। समान क्षेत्र B में इसकी चाल 3 गुनी करने पर नई त्रिज्या क्या होगी?"
+      },
+      "options": [
+        {
+          "en": "11 cm",
+          "hi": "11 cm"
+        },
+        {
+          "en": "14 cm",
+          "hi": "14 cm"
+        },
+        {
+          "en": "99 cm",
+          "hi": "99 cm"
+        },
+        {
+          "en": "33 cm",
+          "hi": "33 cm"
+        }
+      ]
+    },
+    {
+      "id": "physics-moving-charges-and-magnetism_Q024",
+      "difficulty": "Pro Max",
+      "topic": "Galvanometer",
+      "subtopic": "Voltmeter Multiplier",
+      "question": {
+        "en": "A galvanometer (G = 40 Ω, I_g = 3 mA) is converted into a 6 V voltmeter for an Olympiad physics problem. What series resistance is required?",
+        "hi": "एक ओलंपियाड भौतिकी प्रश्न के लिए एक धारामापी (G = 40 Ω, I_g = 3 mA) को 6 V के वोल्टमीटर में बदलना है। आवश्यक श्रेणी प्रतिरोध ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "2000 Ω",
+          "hi": "2000 Ω"
+        },
+        {
+          "en": "1860 Ω",
+          "hi": "1860 Ω"
+        },
+        {
+          "en": "80 Ω",
+          "hi": "80 Ω"
+        },
+        {
+          "en": "1960 Ω",
+          "hi": "1960 Ω"
+        }
+      ]
+    },
+    {
+      "id": "physics-moving-charges-and-magnetism_Q025",
+      "difficulty": "Easy",
+      "topic": "Magnetic Force",
+      "subtopic": "Current-Carrying Wire",
+      "question": {
+        "en": "A straight wire of length 0.9 m carrying 5 A sits perpendicular to a 0.3 T uniform magnetic field in a JEE Main mechanics setup. Find the magnetic force on the wire.",
+        "hi": "एक JEE Main यांत्रिकी व्यवस्था में 0.9 m लंबाई का सीधा तार जिसमें 5 A धारा बह रही है, 0.3 T समरूप चुंबकीय क्षेत्र के लंबवत रखा है। तार पर चुंबकीय बल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "2.70 N",
+          "hi": "2.70 N"
+        },
+        {
+          "en": "0.68 N",
+          "hi": "0.68 N"
+        },
+        {
+          "en": "1.35 N",
+          "hi": "1.35 N"
+        },
+        {
+          "en": "2.35 N",
+          "hi": "2.35 N"
+        }
+      ]
+    },
+    {
+      "id": "physics-moving-charges-and-magnetism_Q026",
+      "difficulty": "Easy",
+      "topic": "Lorentz Force",
+      "subtopic": "Velocity Selector",
+      "question": {
+        "en": "In a crossed-field velocity selector during a high-precision sensor calibration with E = 2100 V/m and B = 0.7 T, what speed passes undeflected?",
+        "hi": "एक उच्च-सटीकता संवेदक अंशांकन के दौरान लंबवत विद्युत व चुंबकीय क्षेत्र वाले वेग चयनक में E = 2100 V/m और B = 0.7 T है। बिना विक्षेपित हुए कौन सी चाल पार निकलेगी?"
+      },
+      "options": [
+        {
+          "en": "1500 m/s",
+          "hi": "1500 m/s"
+        },
+        {
+          "en": "3000 m/s",
+          "hi": "3000 m/s"
+        },
+        {
+          "en": "6000 m/s",
+          "hi": "6000 m/s"
+        },
+        {
+          "en": "3500 m/s",
+          "hi": "3500 m/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-moving-charges-and-magnetism_Q027",
+      "difficulty": "Medium",
+      "topic": "Biot-Savart Law",
+      "subtopic": "Circular Loop Center",
+      "question": {
+        "en": "A circular coil of 1 turn and radius 4 m carries a steady current of 14 A on a low-friction air track. Express the magnetic field at its center in terms of μ₀.",
+        "hi": "एक अल्प-घर्षण वायु पथ पर 4 m त्रिज्या की एक फेरे वाली वृत्ताकार कुंडली में 14 A धारा प्रवाहित हो रही है। केंद्र पर चुंबकीय क्षेत्र μ₀ के पदों में ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "7/4 μ₀ T",
+          "hi": "7/4 μ₀ T"
+        },
+        {
+          "en": "7/2 μ₀ T",
+          "hi": "7/2 μ₀ T"
+        },
+        {
+          "en": "7/8 μ₀ T",
+          "hi": "7/8 μ₀ T"
+        },
+        {
+          "en": "11/4 μ₀ T",
+          "hi": "11/4 μ₀ T"
+        }
+      ]
+    },
+    {
+      "id": "physics-moving-charges-and-magnetism_Q028",
+      "difficulty": "Medium",
+      "topic": "Magnetic Dipole",
+      "subtopic": "Coil Dipole Moment",
+      "question": {
+        "en": "A planar coil of 30 turns and area 5 × 10⁻² m² carries 3 A in an evacuated glass tube. Calculate the magnitude of its magnetic dipole moment.",
+        "hi": "एक निर्वातित कांच की नली में 30 फेरों और 5 × 10⁻² m² क्षेत्रफल वाली समतल कुंडली में 3 A धारा बहती है। इसका चुंबकीय द्विध्रुव आघूर्ण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "9.00 A·m²",
+          "hi": "9.00 A·m²"
+        },
+        {
+          "en": "4.50 A·m²",
+          "hi": "4.50 A·m²"
+        },
+        {
+          "en": "2.25 A·m²",
+          "hi": "2.25 A·m²"
+        },
+        {
+          "en": "5.50 A·m²",
+          "hi": "5.50 A·m²"
+        }
+      ]
+    },
+    {
+      "id": "physics-moving-charges-and-magnetism_Q029",
+      "difficulty": "Medium",
+      "topic": "Magnetic Torque",
+      "subtopic": "Coil in Uniform Field",
+      "question": {
+        "en": "A coil of magnetic moment 16 A·m² is oriented at 30° to a uniform 0.3 T field across a uniform field region. Find the restoring torque acting on it.",
+        "hi": "एक समरूप क्षेत्र प्रदेश में 16 A·m² चुंबकीय आघूर्ण वाली कुंडली 0.3 T के समरूप क्षेत्र से 30° कोण पर रखी है। इस पर लगने वाला बल-आघूर्ण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "4.80 N·m",
+          "hi": "4.80 N·m"
+        },
+        {
+          "en": "7.20 N·m",
+          "hi": "7.20 N·m"
+        },
+        {
+          "en": "2.40 N·m",
+          "hi": "2.40 N·m"
+        },
+        {
+          "en": "2.90 N·m",
+          "hi": "2.90 N·m"
+        }
+      ]
+    },
+    {
+      "id": "physics-moving-charges-and-magnetism_Q030",
+      "difficulty": "Hard",
+      "topic": "Galvanometer",
+      "subtopic": "Ammeter Shunt",
+      "question": {
+        "en": "A galvanometer of resistance 15 Ω gives full-scale deflection at 10 mA. What shunt resistance converts it into an ammeter of range 40 mA at a standard reference temperature?",
+        "hi": "एक मानक संदर्भ ताप पर 15 Ω प्रतिरोध का धारामापी 10 mA पर पूर्ण विक्षेप देता है। इसे 40 mA परास के अमीटर में बदलने हेतु कितना शंट प्रतिरोध चाहिए?"
+      },
+      "options": [
+        {
+          "en": "15 Ω",
+          "hi": "15 Ω"
+        },
+        {
+          "en": "5 Ω",
+          "hi": "5 Ω"
+        },
+        {
+          "en": "10 Ω",
+          "hi": "10 Ω"
+        },
+        {
+          "en": "7 Ω",
+          "hi": "7 Ω"
+        }
+      ]
+    },
+    {
+      "id": "physics-moving-charges-and-magnetism_Q031",
+      "difficulty": "Medium",
+      "topic": "Cyclotron Motion",
+      "subtopic": "Radius Velocity Scaling",
+      "question": {
+        "en": "A charged particle enters a uniform magnetic field with radius 11 cm in a multi-stage experimental setup. If its speed is multiplied by 3 at the same field B, what is the new radius?",
+        "hi": "एक बहु-चरणीय प्रायोगिक व्यवस्था में एक आवेशित कण समरूप चुंबकीय क्षेत्र में 11 cm त्रिज्या का वृत्त बनाता है। समान क्षेत्र B में इसकी चाल 3 गुनी करने पर नई त्रिज्या क्या होगी?"
+      },
+      "options": [
+        {
+          "en": "11 cm",
+          "hi": "11 cm"
+        },
+        {
+          "en": "14 cm",
+          "hi": "14 cm"
+        },
+        {
+          "en": "33 cm",
+          "hi": "33 cm"
+        },
+        {
+          "en": "99 cm",
+          "hi": "99 cm"
+        }
+      ]
+    },
+    {
+      "id": "physics-moving-charges-and-magnetism_Q032",
+      "difficulty": "Pro Max",
+      "topic": "Galvanometer",
+      "subtopic": "Voltmeter Multiplier",
+      "question": {
+        "en": "A galvanometer (G = 50 Ω, I_g = 3 mA) is converted into a 15 V voltmeter for a benchmark theoretical check. What series resistance is required?",
+        "hi": "एक मानक सैद्धांतिक जाँच के लिए एक धारामापी (G = 50 Ω, I_g = 3 mA) को 15 V के वोल्टमीटर में बदलना है। आवश्यक श्रेणी प्रतिरोध ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "4950 Ω",
+          "hi": "4950 Ω"
+        },
+        {
+          "en": "5000 Ω",
+          "hi": "5000 Ω"
+        },
+        {
+          "en": "4850 Ω",
+          "hi": "4850 Ω"
+        },
+        {
+          "en": "250 Ω",
+          "hi": "250 Ω"
+        }
+      ]
+    },
+    {
+      "id": "physics-moving-charges-and-magnetism_Q033",
+      "difficulty": "Easy",
+      "topic": "Magnetic Force",
+      "subtopic": "Current-Carrying Wire",
+      "question": {
+        "en": "A straight wire of length 0.5 m carrying 5 A sits perpendicular to a 0.6 T uniform magnetic field within a shielded copper enclosure. Find the magnetic force on the wire.",
+        "hi": "एक परिरक्षित तांबे के आवरण के भीतर 0.5 m लंबाई का सीधा तार जिसमें 5 A धारा बह रही है, 0.6 T समरूप चुंबकीय क्षेत्र के लंबवत रखा है। तार पर चुंबकीय बल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "1.50 N",
+          "hi": "1.50 N"
+        },
+        {
+          "en": "3.00 N",
+          "hi": "3.00 N"
+        },
+        {
+          "en": "0.75 N",
+          "hi": "0.75 N"
+        },
+        {
+          "en": "2.50 N",
+          "hi": "2.50 N"
+        }
+      ]
+    },
+    {
+      "id": "physics-moving-charges-and-magnetism_Q034",
+      "difficulty": "Easy",
+      "topic": "Lorentz Force",
+      "subtopic": "Velocity Selector",
+      "question": {
+        "en": "In a crossed-field velocity selector along a calibrated metric scale with E = 900 V/m and B = 0.3 T, what speed passes undeflected?",
+        "hi": "एक अंशांकित मीट्रिक पैमाने के अनुदिश लंबवत विद्युत व चुंबकीय क्षेत्र वाले वेग चयनक में E = 900 V/m और B = 0.3 T है। बिना विक्षेपित हुए कौन सी चाल पार निकलेगी?"
+      },
+      "options": [
+        {
+          "en": "3000 m/s",
+          "hi": "3000 m/s"
+        },
+        {
+          "en": "1500 m/s",
+          "hi": "1500 m/s"
+        },
+        {
+          "en": "6000 m/s",
+          "hi": "6000 m/s"
+        },
+        {
+          "en": "3500 m/s",
+          "hi": "3500 m/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-moving-charges-and-magnetism_Q035",
+      "difficulty": "Medium",
+      "topic": "Biot-Savart Law",
+      "subtopic": "Circular Loop Center",
+      "question": {
+        "en": "A circular coil of 1 turn and radius 2 m carries a steady current of 16 A in a university physics demonstration. Express the magnetic field at its center in terms of μ₀.",
+        "hi": "एक विश्वविद्यालय भौतिकी प्रदर्शन में 2 m त्रिज्या की एक फेरे वाली वृत्ताकार कुंडली में 16 A धारा प्रवाहित हो रही है। केंद्र पर चुंबकीय क्षेत्र μ₀ के पदों में ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "4 μ₀ T",
+          "hi": "4 μ₀ T"
+        },
+        {
+          "en": "8 μ₀ T",
+          "hi": "8 μ₀ T"
+        },
+        {
+          "en": "2 μ₀ T",
+          "hi": "2 μ₀ T"
+        },
+        {
+          "en": "5 μ₀ T",
+          "hi": "5 μ₀ T"
+        }
+      ]
+    },
+    {
+      "id": "physics-moving-charges-and-magnetism_Q036",
+      "difficulty": "Medium",
+      "topic": "Magnetic Dipole",
+      "subtopic": "Coil Dipole Moment",
+      "question": {
+        "en": "A planar coil of 50 turns and area 5 × 10⁻² m² carries 3 A during a controlled laboratory run. Calculate the magnitude of its magnetic dipole moment.",
+        "hi": "एक नियंत्रित प्रयोगशाला परीक्षण के दौरान 50 फेरों और 5 × 10⁻² m² क्षेत्रफल वाली समतल कुंडली में 3 A धारा बहती है। इसका चुंबकीय द्विध्रुव आघूर्ण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "15.00 A·m²",
+          "hi": "15.00 A·m²"
+        },
+        {
+          "en": "3.75 A·m²",
+          "hi": "3.75 A·m²"
+        },
+        {
+          "en": "8.50 A·m²",
+          "hi": "8.50 A·m²"
+        },
+        {
+          "en": "7.50 A·m²",
+          "hi": "7.50 A·m²"
+        }
+      ]
+    },
+    {
+      "id": "physics-moving-charges-and-magnetism_Q037",
+      "difficulty": "Medium",
+      "topic": "Magnetic Torque",
+      "subtopic": "Coil in Uniform Field",
+      "question": {
+        "en": "A coil of magnetic moment 4 A·m² is oriented at 30° to a uniform 0.3 T field inside an acoustic-isolated bay. Find the restoring torque acting on it.",
+        "hi": "एक ध्वनि-रोधित कक्ष के भीतर 4 A·m² चुंबकीय आघूर्ण वाली कुंडली 0.3 T के समरूप क्षेत्र से 30° कोण पर रखी है। इस पर लगने वाला बल-आघूर्ण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "1.20 N·m",
+          "hi": "1.20 N·m"
+        },
+        {
+          "en": "1.80 N·m",
+          "hi": "1.80 N·m"
+        },
+        {
+          "en": "1.10 N·m",
+          "hi": "1.10 N·m"
+        },
+        {
+          "en": "0.60 N·m",
+          "hi": "0.60 N·m"
+        }
+      ]
+    },
+    {
+      "id": "physics-moving-charges-and-magnetism_Q038",
+      "difficulty": "Hard",
+      "topic": "Galvanometer",
+      "subtopic": "Ammeter Shunt",
+      "question": {
+        "en": "A galvanometer of resistance 24 Ω gives full-scale deflection at 10 mA. What shunt resistance converts it into an ammeter of range 40 mA for a quantitative verification check?",
+        "hi": "एक मात्रात्मक सत्यापन जाँच के लिए 24 Ω प्रतिरोध का धारामापी 10 mA पर पूर्ण विक्षेप देता है। इसे 40 mA परास के अमीटर में बदलने हेतु कितना शंट प्रतिरोध चाहिए?"
+      },
+      "options": [
+        {
+          "en": "24 Ω",
+          "hi": "24 Ω"
+        },
+        {
+          "en": "8 Ω",
+          "hi": "8 Ω"
+        },
+        {
+          "en": "16 Ω",
+          "hi": "16 Ω"
+        },
+        {
+          "en": "10 Ω",
+          "hi": "10 Ω"
+        }
+      ]
+    },
+    {
+      "id": "physics-moving-charges-and-magnetism_Q039",
+      "difficulty": "Pro Max",
+      "topic": "Galvanometer",
+      "subtopic": "Voltmeter Multiplier",
+      "question": {
+        "en": "A galvanometer (G = 30 Ω, I_g = 3 mA) is converted into a 9 V voltmeter within a shielded experimental rig. What series resistance is required?",
+        "hi": "एक परिरक्षित प्रायोगिक रिग के भीतर एक धारामापी (G = 30 Ω, I_g = 3 mA) को 9 V के वोल्टमीटर में बदलना है। आवश्यक श्रेणी प्रतिरोध ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "3000 Ω",
+          "hi": "3000 Ω"
+        },
+        {
+          "en": "2970 Ω",
+          "hi": "2970 Ω"
+        },
+        {
+          "en": "2870 Ω",
+          "hi": "2870 Ω"
+        },
+        {
+          "en": "90 Ω",
+          "hi": "90 Ω"
+        }
+      ]
+    },
+    {
+      "id": "physics-moving-charges-and-magnetism_Q040",
+      "difficulty": "Easy",
+      "topic": "Magnetic Force",
+      "subtopic": "Current-Carrying Wire",
+      "question": {
+        "en": "A straight wire of length 0.7 m carrying 5 A sits perpendicular to a 0.4 T uniform magnetic field during a textbook benchmark exercise. Find the magnetic force on the wire.",
+        "hi": "एक पाठ्यपुस्तक मानक अभ्यास के दौरान 0.7 m लंबाई का सीधा तार जिसमें 5 A धारा बह रही है, 0.4 T समरूप चुंबकीय क्षेत्र के लंबवत रखा है। तार पर चुंबकीय बल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "2.80 N",
+          "hi": "2.80 N"
+        },
+        {
+          "en": "0.70 N",
+          "hi": "0.70 N"
+        },
+        {
+          "en": "2.40 N",
+          "hi": "2.40 N"
+        },
+        {
+          "en": "1.40 N",
+          "hi": "1.40 N"
+        }
+      ]
+    },
+    {
+      "id": "physics-moving-charges-and-magnetism_Q041",
+      "difficulty": "Easy",
+      "topic": "Lorentz Force",
+      "subtopic": "Velocity Selector",
+      "question": {
+        "en": "In a crossed-field velocity selector in a diagnostic sensor test with E = 1500 V/m and B = 0.5 T, what speed passes undeflected?",
+        "hi": "एक नैदानिक संवेदक परीक्षण में लंबवत विद्युत व चुंबकीय क्षेत्र वाले वेग चयनक में E = 1500 V/m और B = 0.5 T है। बिना विक्षेपित हुए कौन सी चाल पार निकलेगी?"
+      },
+      "options": [
+        {
+          "en": "3000 m/s",
+          "hi": "3000 m/s"
+        },
+        {
+          "en": "1500 m/s",
+          "hi": "1500 m/s"
+        },
+        {
+          "en": "6000 m/s",
+          "hi": "6000 m/s"
+        },
+        {
+          "en": "3500 m/s",
+          "hi": "3500 m/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-moving-charges-and-magnetism_Q042",
+      "difficulty": "Medium",
+      "topic": "Biot-Savart Law",
+      "subtopic": "Circular Loop Center",
+      "question": {
+        "en": "A circular coil of 1 turn and radius 5 m carries a steady current of 18 A across a calibrated measurement zone. Express the magnetic field at its center in terms of μ₀.",
+        "hi": "एक अंशांकित मापन क्षेत्र में 5 m त्रिज्या की एक फेरे वाली वृत्ताकार कुंडली में 18 A धारा प्रवाहित हो रही है। केंद्र पर चुंबकीय क्षेत्र μ₀ के पदों में ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "18/5 μ₀ T",
+          "hi": "18/5 μ₀ T"
+        },
+        {
+          "en": "9/10 μ₀ T",
+          "hi": "9/10 μ₀ T"
+        },
+        {
+          "en": "9/5 μ₀ T",
+          "hi": "9/5 μ₀ T"
+        },
+        {
+          "en": "14/5 μ₀ T",
+          "hi": "14/5 μ₀ T"
+        }
+      ]
+    },
+    {
+      "id": "physics-moving-charges-and-magnetism_Q043",
+      "difficulty": "Medium",
+      "topic": "Magnetic Dipole",
+      "subtopic": "Coil Dipole Moment",
+      "question": {
+        "en": "A planar coil of 70 turns and area 5 × 10⁻² m² carries 3 A under ambient laboratory conditions. Calculate the magnitude of its magnetic dipole moment.",
+        "hi": "परिवेशी प्रयोगशाला परिस्थितियों में 70 फेरों और 5 × 10⁻² m² क्षेत्रफल वाली समतल कुंडली में 3 A धारा बहती है। इसका चुंबकीय द्विध्रुव आघूर्ण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "21.00 A·m²",
+          "hi": "21.00 A·m²"
+        },
+        {
+          "en": "5.25 A·m²",
+          "hi": "5.25 A·m²"
+        },
+        {
+          "en": "11.50 A·m²",
+          "hi": "11.50 A·m²"
+        },
+        {
+          "en": "10.50 A·m²",
+          "hi": "10.50 A·m²"
+        }
+      ]
+    },
+    {
+      "id": "physics-moving-charges-and-magnetism_Q044",
+      "difficulty": "Medium",
+      "topic": "Magnetic Torque",
+      "subtopic": "Coil in Uniform Field",
+      "question": {
+        "en": "A coil of magnetic moment 6 A·m² is oriented at 30° to a uniform 0.3 T field during a standard NCERT verification. Find the restoring torque acting on it.",
+        "hi": "एक मानक NCERT सत्यापन के दौरान 6 A·m² चुंबकीय आघूर्ण वाली कुंडली 0.3 T के समरूप क्षेत्र से 30° कोण पर रखी है। इस पर लगने वाला बल-आघूर्ण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "1.80 N·m",
+          "hi": "1.80 N·m"
+        },
+        {
+          "en": "2.70 N·m",
+          "hi": "2.70 N·m"
+        },
+        {
+          "en": "1.40 N·m",
+          "hi": "1.40 N·m"
+        },
+        {
+          "en": "0.90 N·m",
+          "hi": "0.90 N·m"
+        }
+      ]
+    },
+    {
+      "id": "physics-moving-charges-and-magnetism_Q045",
+      "difficulty": "Hard",
+      "topic": "Galvanometer",
+      "subtopic": "Ammeter Shunt",
+      "question": {
+        "en": "A galvanometer of resistance 18 Ω gives full-scale deflection at 10 mA. What shunt resistance converts it into an ammeter of range 40 mA on a rigid steel mounting frame?",
+        "hi": "एक दृढ़ इस्पात माउंटिंग फ्रेम पर 18 Ω प्रतिरोध का धारामापी 10 mA पर पूर्ण विक्षेप देता है। इसे 40 mA परास के अमीटर में बदलने हेतु कितना शंट प्रतिरोध चाहिए?"
+      },
+      "options": [
+        {
+          "en": "18 Ω",
+          "hi": "18 Ω"
+        },
+        {
+          "en": "12 Ω",
+          "hi": "12 Ω"
+        },
+        {
+          "en": "6 Ω",
+          "hi": "6 Ω"
+        },
+        {
+          "en": "8 Ω",
+          "hi": "8 Ω"
+        }
+      ]
+    },
+    {
+      "id": "physics-moving-charges-and-magnetism_Q046",
+      "difficulty": "Medium",
+      "topic": "Cyclotron Motion",
+      "subtopic": "Radius Velocity Scaling",
+      "question": {
+        "en": "A charged particle enters a uniform magnetic field with radius 11 cm inside a temperature-regulated hood. If its speed is multiplied by 3 at the same field B, what is the new radius?",
+        "hi": "एक ताप-नियंत्रित हुड के भीतर एक आवेशित कण समरूप चुंबकीय क्षेत्र में 11 cm त्रिज्या का वृत्त बनाता है। समान क्षेत्र B में इसकी चाल 3 गुनी करने पर नई त्रिज्या क्या होगी?"
+      },
+      "options": [
+        {
+          "en": "11 cm",
+          "hi": "11 cm"
+        },
+        {
+          "en": "14 cm",
+          "hi": "14 cm"
+        },
+        {
+          "en": "99 cm",
+          "hi": "99 cm"
+        },
+        {
+          "en": "33 cm",
+          "hi": "33 cm"
+        }
+      ]
+    },
+    {
+      "id": "physics-moving-charges-and-magnetism_Q047",
+      "difficulty": "Pro Max",
+      "topic": "Galvanometer",
+      "subtopic": "Voltmeter Multiplier",
+      "question": {
+        "en": "A galvanometer (G = 40 Ω, I_g = 3 mA) is converted into a 18 V voltmeter using an automated optical tracker. What series resistance is required?",
+        "hi": "एक स्वचालित प्रकाशिक ट्रैकर का उपयोग करके एक धारामापी (G = 40 Ω, I_g = 3 mA) को 18 V के वोल्टमीटर में बदलना है। आवश्यक श्रेणी प्रतिरोध ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "6000 Ω",
+          "hi": "6000 Ω"
+        },
+        {
+          "en": "5960 Ω",
+          "hi": "5960 Ω"
+        },
+        {
+          "en": "5860 Ω",
+          "hi": "5860 Ω"
+        },
+        {
+          "en": "240 Ω",
+          "hi": "240 Ω"
+        }
+      ]
+    },
+    {
+      "id": "physics-moving-charges-and-magnetism_Q048",
+      "difficulty": "Easy",
+      "topic": "Magnetic Force",
+      "subtopic": "Current-Carrying Wire",
+      "question": {
+        "en": "A straight wire of length 0.9 m carrying 5 A sits perpendicular to a 0.2 T uniform magnetic field along a smooth parabolic guideway. Find the magnetic force on the wire.",
+        "hi": "एक चिकने परवलयाकार गाइडवे के अनुदिश 0.9 m लंबाई का सीधा तार जिसमें 5 A धारा बह रही है, 0.2 T समरूप चुंबकीय क्षेत्र के लंबवत रखा है। तार पर चुंबकीय बल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "1.80 N",
+          "hi": "1.80 N"
+        },
+        {
+          "en": "0.90 N",
+          "hi": "0.90 N"
+        },
+        {
+          "en": "0.45 N",
+          "hi": "0.45 N"
+        },
+        {
+          "en": "1.90 N",
+          "hi": "1.90 N"
+        }
+      ]
+    },
+    {
+      "id": "physics-moving-charges-and-magnetism_Q049",
+      "difficulty": "Easy",
+      "topic": "Lorentz Force",
+      "subtopic": "Velocity Selector",
+      "question": {
+        "en": "In a crossed-field velocity selector within an undergraduate mechanics lab with E = 2100 V/m and B = 0.7 T, what speed passes undeflected?",
+        "hi": "एक स्नातक यांत्रिकी प्रयोगशाला के भीतर लंबवत विद्युत व चुंबकीय क्षेत्र वाले वेग चयनक में E = 2100 V/m और B = 0.7 T है। बिना विक्षेपित हुए कौन सी चाल पार निकलेगी?"
+      },
+      "options": [
+        {
+          "en": "1500 m/s",
+          "hi": "1500 m/s"
+        },
+        {
+          "en": "6000 m/s",
+          "hi": "6000 m/s"
+        },
+        {
+          "en": "3000 m/s",
+          "hi": "3000 m/s"
+        },
+        {
+          "en": "3500 m/s",
+          "hi": "3500 m/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-moving-charges-and-magnetism_Q050",
+      "difficulty": "Medium",
+      "topic": "Biot-Savart Law",
+      "subtopic": "Circular Loop Center",
+      "question": {
+        "en": "A circular coil of 1 turn and radius 3 m carries a steady current of 6 A during a competitive mock drill. Express the magnetic field at its center in terms of μ₀.",
+        "hi": "एक प्रतियोगी मॉक अभ्यास के दौरान 3 m त्रिज्या की एक फेरे वाली वृत्ताकार कुंडली में 6 A धारा प्रवाहित हो रही है। केंद्र पर चुंबकीय क्षेत्र μ₀ के पदों में ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "2 μ₀ T",
+          "hi": "2 μ₀ T"
+        },
+        {
+          "en": "1 μ₀ T",
+          "hi": "1 μ₀ T"
+        },
+        {
+          "en": "1/2 μ₀ T",
+          "hi": "1/2 μ₀ T"
+        },
+        {
+          "en": "4 μ₀ T",
+          "hi": "4 μ₀ T"
+        }
+      ]
+    },
+    {
+      "id": "physics-moving-charges-and-magnetism_Q051",
+      "difficulty": "Medium",
+      "topic": "Magnetic Dipole",
+      "subtopic": "Coil Dipole Moment",
+      "question": {
+        "en": "A planar coil of 30 turns and area 5 × 10⁻² m² carries 3 A with a digital strobe timer. Calculate the magnitude of its magnetic dipole moment.",
+        "hi": "एक डिजिटल स्ट्रोब टाइमर के साथ 30 फेरों और 5 × 10⁻² m² क्षेत्रफल वाली समतल कुंडली में 3 A धारा बहती है। इसका चुंबकीय द्विध्रुव आघूर्ण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "9.00 A·m²",
+          "hi": "9.00 A·m²"
+        },
+        {
+          "en": "4.50 A·m²",
+          "hi": "4.50 A·m²"
+        },
+        {
+          "en": "2.25 A·m²",
+          "hi": "2.25 A·m²"
+        },
+        {
+          "en": "5.50 A·m²",
+          "hi": "5.50 A·m²"
+        }
+      ]
+    },
+    {
+      "id": "physics-moving-charges-and-magnetism_Q052",
+      "difficulty": "Hard",
+      "topic": "Galvanometer",
+      "subtopic": "Ammeter Shunt",
+      "question": {
+        "en": "A galvanometer of resistance 12 Ω gives full-scale deflection at 10 mA. What shunt resistance converts it into an ammeter of range 40 mA in a closed cylindrical vessel?",
+        "hi": "एक बंद बेलनाकार पात्र में 12 Ω प्रतिरोध का धारामापी 10 mA पर पूर्ण विक्षेप देता है। इसे 40 mA परास के अमीटर में बदलने हेतु कितना शंट प्रतिरोध चाहिए?"
+      },
+      "options": [
+        {
+          "en": "4 Ω",
+          "hi": "4 Ω"
+        },
+        {
+          "en": "12 Ω",
+          "hi": "12 Ω"
+        },
+        {
+          "en": "8 Ω",
+          "hi": "8 Ω"
+        },
+        {
+          "en": "6 Ω",
+          "hi": "6 Ω"
+        }
+      ]
+    },
+    {
+      "id": "physics-moving-charges-and-magnetism_Q053",
+      "difficulty": "Medium",
+      "topic": "Cyclotron Motion",
+      "subtopic": "Radius Velocity Scaling",
+      "question": {
+        "en": "A charged particle enters a uniform magnetic field with radius 11 cm on a friction-compensated track. If its speed is multiplied by 3 at the same field B, what is the new radius?",
+        "hi": "एक घर्षण-क्षतिपूर्त पथ पर एक आवेशित कण समरूप चुंबकीय क्षेत्र में 11 cm त्रिज्या का वृत्त बनाता है। समान क्षेत्र B में इसकी चाल 3 गुनी करने पर नई त्रिज्या क्या होगी?"
+      },
+      "options": [
+        {
+          "en": "33 cm",
+          "hi": "33 cm"
+        },
+        {
+          "en": "11 cm",
+          "hi": "11 cm"
+        },
+        {
+          "en": "14 cm",
+          "hi": "14 cm"
+        },
+        {
+          "en": "99 cm",
+          "hi": "99 cm"
+        }
+      ]
+    },
+    {
+      "id": "physics-moving-charges-and-magnetism_Q054",
+      "difficulty": "Pro Max",
+      "topic": "Galvanometer",
+      "subtopic": "Voltmeter Multiplier",
+      "question": {
+        "en": "A galvanometer (G = 50 Ω, I_g = 4 mA) is converted into a 20 V voltmeter in a kinematics lab apparatus. What series resistance is required?",
+        "hi": "एक गतिकी प्रयोगशाला उपकरण में एक धारामापी (G = 50 Ω, I_g = 4 mA) को 20 V के वोल्टमीटर में बदलना है। आवश्यक श्रेणी प्रतिरोध ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "5000 Ω",
+          "hi": "5000 Ω"
+        },
+        {
+          "en": "4850 Ω",
+          "hi": "4850 Ω"
+        },
+        {
+          "en": "4950 Ω",
+          "hi": "4950 Ω"
+        },
+        {
+          "en": "250 Ω",
+          "hi": "250 Ω"
+        }
+      ]
+    },
+    {
+      "id": "physics-moving-charges-and-magnetism_Q055",
+      "difficulty": "Easy",
+      "topic": "Magnetic Force",
+      "subtopic": "Current-Carrying Wire",
+      "question": {
+        "en": "A straight wire of length 0.5 m carrying 6 A sits perpendicular to a 0.5 T uniform magnetic field during a ballistic range measurement. Find the magnetic force on the wire.",
+        "hi": "एक प्रक्षेप्य परास मापन के दौरान 0.5 m लंबाई का सीधा तार जिसमें 6 A धारा बह रही है, 0.5 T समरूप चुंबकीय क्षेत्र के लंबवत रखा है। तार पर चुंबकीय बल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "1.50 N",
+          "hi": "1.50 N"
+        },
+        {
+          "en": "3.00 N",
+          "hi": "3.00 N"
+        },
+        {
+          "en": "0.75 N",
+          "hi": "0.75 N"
+        },
+        {
+          "en": "2.50 N",
+          "hi": "2.50 N"
+        }
+      ]
+    },
+    {
+      "id": "physics-moving-charges-and-magnetism_Q056",
+      "difficulty": "Easy",
+      "topic": "Lorentz Force",
+      "subtopic": "Velocity Selector",
+      "question": {
+        "en": "In a crossed-field velocity selector on a frictionless horizontal bench with E = 1200 V/m and B = 0.3 T, what speed passes undeflected?",
+        "hi": "एक घर्षणरहित क्षैतिज बेंच पर लंबवत विद्युत व चुंबकीय क्षेत्र वाले वेग चयनक में E = 1200 V/m और B = 0.3 T है। बिना विक्षेपित हुए कौन सी चाल पार निकलेगी?"
+      },
+      "options": [
+        {
+          "en": "2000 m/s",
+          "hi": "2000 m/s"
+        },
+        {
+          "en": "8000 m/s",
+          "hi": "8000 m/s"
+        },
+        {
+          "en": "4500 m/s",
+          "hi": "4500 m/s"
+        },
+        {
+          "en": "4000 m/s",
+          "hi": "4000 m/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-moving-charges-and-magnetism_Q057",
+      "difficulty": "Medium",
+      "topic": "Biot-Savart Law",
+      "subtopic": "Circular Loop Center",
+      "question": {
+        "en": "A circular coil of 1 turn and radius 1 m carries a steady current of 10 A in an aerospace trajectory simulation. Express the magnetic field at its center in terms of μ₀.",
+        "hi": "एक एयरोस्पेस प्रक्षेपवक्र सिमुलेशन में 1 m त्रिज्या की एक फेरे वाली वृत्ताकार कुंडली में 10 A धारा प्रवाहित हो रही है। केंद्र पर चुंबकीय क्षेत्र μ₀ के पदों में ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "5 μ₀ T",
+          "hi": "5 μ₀ T"
+        },
+        {
+          "en": "10 μ₀ T",
+          "hi": "10 μ₀ T"
+        },
+        {
+          "en": "5/2 μ₀ T",
+          "hi": "5/2 μ₀ T"
+        },
+        {
+          "en": "6 μ₀ T",
+          "hi": "6 μ₀ T"
+        }
+      ]
+    },
+    {
+      "id": "physics-moving-charges-and-magnetism_Q058",
+      "difficulty": "Medium",
+      "topic": "Magnetic Dipole",
+      "subtopic": "Coil Dipole Moment",
+      "question": {
+        "en": "A planar coil of 50 turns and area 5 × 10⁻² m² carries 4 A within a vacuum chamber setup. Calculate the magnitude of its magnetic dipole moment.",
+        "hi": "एक निर्वात कक्ष व्यवस्था के भीतर 50 फेरों और 5 × 10⁻² m² क्षेत्रफल वाली समतल कुंडली में 4 A धारा बहती है। इसका चुंबकीय द्विध्रुव आघूर्ण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "10.00 A·m²",
+          "hi": "10.00 A·m²"
+        },
+        {
+          "en": "20.00 A·m²",
+          "hi": "20.00 A·m²"
+        },
+        {
+          "en": "5.00 A·m²",
+          "hi": "5.00 A·m²"
+        },
+        {
+          "en": "11.00 A·m²",
+          "hi": "11.00 A·m²"
+        }
+      ]
+    },
+    {
+      "id": "physics-moving-charges-and-magnetism_Q059",
+      "difficulty": "Medium",
+      "topic": "Magnetic Torque",
+      "subtopic": "Coil in Uniform Field",
+      "question": {
+        "en": "A coil of magnetic moment 10 A·m² is oriented at 30° to a uniform 0.4 T field during a rigid-body dynamics trial. Find the restoring torque acting on it.",
+        "hi": "एक दृढ़-पिंड गतिकी परीक्षण के दौरान 10 A·m² चुंबकीय आघूर्ण वाली कुंडली 0.4 T के समरूप क्षेत्र से 30° कोण पर रखी है। इस पर लगने वाला बल-आघूर्ण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "4.00 N·m",
+          "hi": "4.00 N·m"
+        },
+        {
+          "en": "6.00 N·m",
+          "hi": "6.00 N·m"
+        },
+        {
+          "en": "2.00 N·m",
+          "hi": "2.00 N·m"
+        },
+        {
+          "en": "2.50 N·m",
+          "hi": "2.50 N·m"
+        }
+      ]
+    },
+    {
+      "id": "physics-moving-charges-and-magnetism_Q060",
+      "difficulty": "Hard",
+      "topic": "Galvanometer",
+      "subtopic": "Ammeter Shunt",
+      "question": {
+        "en": "A galvanometer of resistance 28 Ω gives full-scale deflection at 10 mA. What shunt resistance converts it into an ammeter of range 50 mA in a precision calorimetry rig?",
+        "hi": "एक सटीक ऊष्मामिति रिग में 28 Ω प्रतिरोध का धारामापी 10 mA पर पूर्ण विक्षेप देता है। इसे 50 mA परास के अमीटर में बदलने हेतु कितना शंट प्रतिरोध चाहिए?"
+      },
+      "options": [
+        {
+          "en": "28 Ω",
+          "hi": "28 Ω"
+        },
+        {
+          "en": "14 Ω",
+          "hi": "14 Ω"
+        },
+        {
+          "en": "9 Ω",
+          "hi": "9 Ω"
+        },
+        {
+          "en": "7 Ω",
+          "hi": "7 Ω"
+        }
+      ]
+    },
+    {
+      "id": "physics-moving-charges-and-magnetism_Q061",
+      "difficulty": "Medium",
+      "topic": "Cyclotron Motion",
+      "subtopic": "Radius Velocity Scaling",
+      "question": {
+        "en": "A charged particle enters a uniform magnetic field with radius 12 cm across an electromagnetic test bench. If its speed is multiplied by 4 at the same field B, what is the new radius?",
+        "hi": "एक विद्युत-चुंबकीय परीक्षण बेंच पर एक आवेशित कण समरूप चुंबकीय क्षेत्र में 12 cm त्रिज्या का वृत्त बनाता है। समान क्षेत्र B में इसकी चाल 4 गुनी करने पर नई त्रिज्या क्या होगी?"
+      },
+      "options": [
+        {
+          "en": "12 cm",
+          "hi": "12 cm"
+        },
+        {
+          "en": "3 cm",
+          "hi": "3 cm"
+        },
+        {
+          "en": "48 cm",
+          "hi": "48 cm"
+        },
+        {
+          "en": "192 cm",
+          "hi": "192 cm"
+        }
+      ]
+    },
+    {
+      "id": "physics-moving-charges-and-magnetism_Q062",
+      "difficulty": "Pro Max",
+      "topic": "Galvanometer",
+      "subtopic": "Voltmeter Multiplier",
+      "question": {
+        "en": "A galvanometer (G = 30 Ω, I_g = 4 mA) is converted into a 12 V voltmeter on an optical bench alignment. What series resistance is required?",
+        "hi": "एक प्रकाशिक बेंच संरेखण पर एक धारामापी (G = 30 Ω, I_g = 4 mA) को 12 V के वोल्टमीटर में बदलना है। आवश्यक श्रेणी प्रतिरोध ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "2970 Ω",
+          "hi": "2970 Ω"
+        },
+        {
+          "en": "3000 Ω",
+          "hi": "3000 Ω"
+        },
+        {
+          "en": "2870 Ω",
+          "hi": "2870 Ω"
+        },
+        {
+          "en": "90 Ω",
+          "hi": "90 Ω"
+        }
+      ]
+    },
+    {
+      "id": "physics-moving-charges-and-magnetism_Q063",
+      "difficulty": "Easy",
+      "topic": "Magnetic Force",
+      "subtopic": "Current-Carrying Wire",
+      "question": {
+        "en": "A straight wire of length 0.7 m carrying 6 A sits perpendicular to a 0.3 T uniform magnetic field in a rotational inertia experiment. Find the magnetic force on the wire.",
+        "hi": "एक घूर्णी जड़त्व प्रयोग में 0.7 m लंबाई का सीधा तार जिसमें 6 A धारा बह रही है, 0.3 T समरूप चुंबकीय क्षेत्र के लंबवत रखा है। तार पर चुंबकीय बल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "2.52 N",
+          "hi": "2.52 N"
+        },
+        {
+          "en": "1.26 N",
+          "hi": "1.26 N"
+        },
+        {
+          "en": "0.63 N",
+          "hi": "0.63 N"
+        },
+        {
+          "en": "2.26 N",
+          "hi": "2.26 N"
+        }
+      ]
+    },
+    {
+      "id": "physics-moving-charges-and-magnetism_Q064",
+      "difficulty": "Easy",
+      "topic": "Lorentz Force",
+      "subtopic": "Velocity Selector",
+      "question": {
+        "en": "In a crossed-field velocity selector during a thermodynamic cycle run with E = 2000 V/m and B = 0.5 T, what speed passes undeflected?",
+        "hi": "एक ऊष्मागतिक चक्र संचालन के दौरान लंबवत विद्युत व चुंबकीय क्षेत्र वाले वेग चयनक में E = 2000 V/m और B = 0.5 T है। बिना विक्षेपित हुए कौन सी चाल पार निकलेगी?"
+      },
+      "options": [
+        {
+          "en": "2000 m/s",
+          "hi": "2000 m/s"
+        },
+        {
+          "en": "4000 m/s",
+          "hi": "4000 m/s"
+        },
+        {
+          "en": "8000 m/s",
+          "hi": "8000 m/s"
+        },
+        {
+          "en": "4500 m/s",
+          "hi": "4500 m/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-moving-charges-and-magnetism_Q065",
+      "difficulty": "Medium",
+      "topic": "Biot-Savart Law",
+      "subtopic": "Circular Loop Center",
+      "question": {
+        "en": "A circular coil of 1 turn and radius 4 m carries a steady current of 12 A inside a Helmholtz coil assembly. Express the magnetic field at its center in terms of μ₀.",
+        "hi": "एक हेल्महोल्ट्ज़ कुंडली असेंबली के अंदर 4 m त्रिज्या की एक फेरे वाली वृत्ताकार कुंडली में 12 A धारा प्रवाहित हो रही है। केंद्र पर चुंबकीय क्षेत्र μ₀ के पदों में ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "3 μ₀ T",
+          "hi": "3 μ₀ T"
+        },
+        {
+          "en": "3/4 μ₀ T",
+          "hi": "3/4 μ₀ T"
+        },
+        {
+          "en": "3/2 μ₀ T",
+          "hi": "3/2 μ₀ T"
+        },
+        {
+          "en": "5/2 μ₀ T",
+          "hi": "5/2 μ₀ T"
+        }
+      ]
+    },
+    {
+      "id": "physics-moving-charges-and-magnetism_Q066",
+      "difficulty": "Medium",
+      "topic": "Magnetic Dipole",
+      "subtopic": "Coil Dipole Moment",
+      "question": {
+        "en": "A planar coil of 70 turns and area 5 × 10⁻² m² carries 4 A in a Faraday induction demonstration. Calculate the magnitude of its magnetic dipole moment.",
+        "hi": "एक फैराडे प्रेरण प्रदर्शन में 70 फेरों और 5 × 10⁻² m² क्षेत्रफल वाली समतल कुंडली में 4 A धारा बहती है। इसका चुंबकीय द्विध्रुव आघूर्ण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "28.00 A·m²",
+          "hi": "28.00 A·m²"
+        },
+        {
+          "en": "7.00 A·m²",
+          "hi": "7.00 A·m²"
+        },
+        {
+          "en": "15.00 A·m²",
+          "hi": "15.00 A·m²"
+        },
+        {
+          "en": "14.00 A·m²",
+          "hi": "14.00 A·m²"
+        }
+      ]
+    },
+    {
+      "id": "physics-moving-charges-and-magnetism_Q067",
+      "difficulty": "Medium",
+      "topic": "Magnetic Torque",
+      "subtopic": "Coil in Uniform Field",
+      "question": {
+        "en": "A coil of magnetic moment 12 A·m² is oriented at 30° to a uniform 0.4 T field with a thin glass lens system. Find the restoring torque acting on it.",
+        "hi": "एक पतले कांच के लेंस तंत्र के साथ 12 A·m² चुंबकीय आघूर्ण वाली कुंडली 0.4 T के समरूप क्षेत्र से 30° कोण पर रखी है। इस पर लगने वाला बल-आघूर्ण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "4.80 N·m",
+          "hi": "4.80 N·m"
+        },
+        {
+          "en": "2.40 N·m",
+          "hi": "2.40 N·m"
+        },
+        {
+          "en": "7.20 N·m",
+          "hi": "7.20 N·m"
+        },
+        {
+          "en": "2.90 N·m",
+          "hi": "2.90 N·m"
+        }
+      ]
+    },
+    {
+      "id": "physics-moving-charges-and-magnetism_Q068",
+      "difficulty": "Hard",
+      "topic": "Galvanometer",
+      "subtopic": "Ammeter Shunt",
+      "question": {
+        "en": "A galvanometer of resistance 20 Ω gives full-scale deflection at 10 mA. What shunt resistance converts it into an ammeter of range 50 mA under steady-state laboratory conditions?",
+        "hi": "स्थिर-अवस्था प्रयोगशाला परिस्थितियों में 20 Ω प्रतिरोध का धारामापी 10 mA पर पूर्ण विक्षेप देता है। इसे 50 mA परास के अमीटर में बदलने हेतु कितना शंट प्रतिरोध चाहिए?"
+      },
+      "options": [
+        {
+          "en": "20 Ω",
+          "hi": "20 Ω"
+        },
+        {
+          "en": "10 Ω",
+          "hi": "10 Ω"
+        },
+        {
+          "en": "7 Ω",
+          "hi": "7 Ω"
+        },
+        {
+          "en": "5 Ω",
+          "hi": "5 Ω"
+        }
+      ]
+    },
+    {
+      "id": "physics-moving-charges-and-magnetism_Q069",
+      "difficulty": "Medium",
+      "topic": "Cyclotron Motion",
+      "subtopic": "Radius Velocity Scaling",
+      "question": {
+        "en": "A charged particle enters a uniform magnetic field with radius 12 cm for an Olympiad physics problem. If its speed is multiplied by 4 at the same field B, what is the new radius?",
+        "hi": "एक ओलंपियाड भौतिकी प्रश्न के लिए एक आवेशित कण समरूप चुंबकीय क्षेत्र में 12 cm त्रिज्या का वृत्त बनाता है। समान क्षेत्र B में इसकी चाल 4 गुनी करने पर नई त्रिज्या क्या होगी?"
+      },
+      "options": [
+        {
+          "en": "48 cm",
+          "hi": "48 cm"
+        },
+        {
+          "en": "12 cm",
+          "hi": "12 cm"
+        },
+        {
+          "en": "3 cm",
+          "hi": "3 cm"
+        },
+        {
+          "en": "192 cm",
+          "hi": "192 cm"
+        }
+      ]
+    },
+    {
+      "id": "physics-moving-charges-and-magnetism_Q070",
+      "difficulty": "Pro Max",
+      "topic": "Galvanometer",
+      "subtopic": "Voltmeter Multiplier",
+      "question": {
+        "en": "A galvanometer (G = 40 Ω, I_g = 4 mA) is converted into a 24 V voltmeter in a JEE Main mechanics setup. What series resistance is required?",
+        "hi": "एक JEE Main यांत्रिकी व्यवस्था में एक धारामापी (G = 40 Ω, I_g = 4 mA) को 24 V के वोल्टमीटर में बदलना है। आवश्यक श्रेणी प्रतिरोध ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "6000 Ω",
+          "hi": "6000 Ω"
+        },
+        {
+          "en": "5860 Ω",
+          "hi": "5860 Ω"
+        },
+        {
+          "en": "240 Ω",
+          "hi": "240 Ω"
+        },
+        {
+          "en": "5960 Ω",
+          "hi": "5960 Ω"
+        }
+      ]
+    },
+    {
+      "id": "physics-moving-charges-and-magnetism_Q071",
+      "difficulty": "Easy",
+      "topic": "Magnetic Force",
+      "subtopic": "Current-Carrying Wire",
+      "question": {
+        "en": "A straight wire of length 0.9 m carrying 6 A sits perpendicular to a 0.6 T uniform magnetic field during a high-precision sensor calibration. Find the magnetic force on the wire.",
+        "hi": "एक उच्च-सटीकता संवेदक अंशांकन के दौरान 0.9 m लंबाई का सीधा तार जिसमें 6 A धारा बह रही है, 0.6 T समरूप चुंबकीय क्षेत्र के लंबवत रखा है। तार पर चुंबकीय बल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "6.48 N",
+          "hi": "6.48 N"
+        },
+        {
+          "en": "1.62 N",
+          "hi": "1.62 N"
+        },
+        {
+          "en": "4.24 N",
+          "hi": "4.24 N"
+        },
+        {
+          "en": "3.24 N",
+          "hi": "3.24 N"
+        }
+      ]
+    },
+    {
+      "id": "physics-moving-charges-and-magnetism_Q072",
+      "difficulty": "Easy",
+      "topic": "Lorentz Force",
+      "subtopic": "Velocity Selector",
+      "question": {
+        "en": "In a crossed-field velocity selector on a low-friction air track with E = 2800 V/m and B = 0.7 T, what speed passes undeflected?",
+        "hi": "एक अल्प-घर्षण वायु पथ पर लंबवत विद्युत व चुंबकीय क्षेत्र वाले वेग चयनक में E = 2800 V/m और B = 0.7 T है। बिना विक्षेपित हुए कौन सी चाल पार निकलेगी?"
+      },
+      "options": [
+        {
+          "en": "2000 m/s",
+          "hi": "2000 m/s"
+        },
+        {
+          "en": "8000 m/s",
+          "hi": "8000 m/s"
+        },
+        {
+          "en": "4500 m/s",
+          "hi": "4500 m/s"
+        },
+        {
+          "en": "4000 m/s",
+          "hi": "4000 m/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-moving-charges-and-magnetism_Q073",
+      "difficulty": "Medium",
+      "topic": "Biot-Savart Law",
+      "subtopic": "Circular Loop Center",
+      "question": {
+        "en": "A circular coil of 1 turn and radius 2 m carries a steady current of 14 A in an evacuated glass tube. Express the magnetic field at its center in terms of μ₀.",
+        "hi": "एक निर्वातित कांच की नली में 2 m त्रिज्या की एक फेरे वाली वृत्ताकार कुंडली में 14 A धारा प्रवाहित हो रही है। केंद्र पर चुंबकीय क्षेत्र μ₀ के पदों में ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "7 μ₀ T",
+          "hi": "7 μ₀ T"
+        },
+        {
+          "en": "7/4 μ₀ T",
+          "hi": "7/4 μ₀ T"
+        },
+        {
+          "en": "7/2 μ₀ T",
+          "hi": "7/2 μ₀ T"
+        },
+        {
+          "en": "9/2 μ₀ T",
+          "hi": "9/2 μ₀ T"
+        }
+      ]
+    },
+    {
+      "id": "physics-moving-charges-and-magnetism_Q074",
+      "difficulty": "Medium",
+      "topic": "Magnetic Dipole",
+      "subtopic": "Coil Dipole Moment",
+      "question": {
+        "en": "A planar coil of 30 turns and area 5 × 10⁻² m² carries 4 A across a uniform field region. Calculate the magnitude of its magnetic dipole moment.",
+        "hi": "एक समरूप क्षेत्र प्रदेश में 30 फेरों और 5 × 10⁻² m² क्षेत्रफल वाली समतल कुंडली में 4 A धारा बहती है। इसका चुंबकीय द्विध्रुव आघूर्ण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "12.00 A·m²",
+          "hi": "12.00 A·m²"
+        },
+        {
+          "en": "6.00 A·m²",
+          "hi": "6.00 A·m²"
+        },
+        {
+          "en": "3.00 A·m²",
+          "hi": "3.00 A·m²"
+        },
+        {
+          "en": "7.00 A·m²",
+          "hi": "7.00 A·m²"
+        }
+      ]
+    },
+    {
+      "id": "physics-moving-charges-and-magnetism_Q075",
+      "difficulty": "Medium",
+      "topic": "Magnetic Torque",
+      "subtopic": "Coil in Uniform Field",
+      "question": {
+        "en": "A coil of magnetic moment 14 A·m² is oriented at 30° to a uniform 0.4 T field at a standard reference temperature. Find the restoring torque acting on it.",
+        "hi": "एक मानक संदर्भ ताप पर 14 A·m² चुंबकीय आघूर्ण वाली कुंडली 0.4 T के समरूप क्षेत्र से 30° कोण पर रखी है। इस पर लगने वाला बल-आघूर्ण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "5.60 N·m",
+          "hi": "5.60 N·m"
+        },
+        {
+          "en": "8.40 N·m",
+          "hi": "8.40 N·m"
+        },
+        {
+          "en": "2.80 N·m",
+          "hi": "2.80 N·m"
+        },
+        {
+          "en": "3.30 N·m",
+          "hi": "3.30 N·m"
+        }
+      ]
+    },
+    {
+      "id": "physics-moving-charges-and-magnetism_Q076",
+      "difficulty": "Hard",
+      "question": {
+        "en": "A long solid cylindrical conductor of radius R carries uniform current density J (producing surface field B_s = μ₀JR/2). A long cylindrical hole of radius R/4 is drilled parallel to the axis at offset distance R/2. Find the uniform magnetic field inside the hole in units of B_s.",
+        "hi": "R त्रिज्या का एक लंबा ठोस बेलनाकार चालक एकसमान धारा घनत्व J वहन करता है (सतह क्षेत्र B_s = μ₀JR/2)। अक्ष के समानांतर R/2 दूरी पर R/4 त्रिज्या का बेलनाकार छिद्र किया जाता है। छिद्र के भीतर एकसमान चुंबकीय क्षेत्र B_s के मात्रक में ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "1/2",
+          "hi": "1/2"
+        },
+        {
+          "en": "5/4",
+          "hi": "5/4"
+        },
+        {
+          "en": "1/4",
+          "hi": "1/4"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        }
+      ]
+    },
+    {
+      "id": "physics-moving-charges-and-magnetism_Q077",
+      "difficulty": "Hard",
+      "question": {
+        "en": "A galvanometer of coil resistance 99 Ω gives full-scale deflection for a current I_g. What shunt resistance is needed to convert it into an ammeter of range 100 I_g?",
+        "hi": "99 Ω कुंडली प्रतिरोध वाला एक धारामापी I_g धारा पर पूर्ण पैमाना विक्षेप देता है। इसे 100 I_g परास के अमीटर में बदलने के लिए कितना शंट प्रतिरोध आवश्यक होगा?"
+      },
+      "options": [
+        {
+          "en": "1 Ω",
+          "hi": "1 Ω"
+        },
+        {
+          "en": "4 Ω",
+          "hi": "4 Ω"
+        },
+        {
+          "en": "3 Ω",
+          "hi": "3 Ω"
+        },
+        {
+          "en": "2 Ω",
+          "hi": "2 Ω"
+        }
+      ]
+    },
+    {
+      "id": "physics-moving-charges-and-magnetism_Q078",
+      "difficulty": "Hard",
+      "topic": "Galvanometer",
+      "subtopic": "Ammeter Shunt",
+      "question": {
+        "en": "A galvanometer of resistance 32 Ω gives full-scale deflection at 10 mA. What shunt resistance converts it into an ammeter of range 50 mA in a multi-stage experimental setup?",
+        "hi": "एक बहु-चरणीय प्रायोगिक व्यवस्था में 32 Ω प्रतिरोध का धारामापी 10 mA पर पूर्ण विक्षेप देता है। इसे 50 mA परास के अमीटर में बदलने हेतु कितना शंट प्रतिरोध चाहिए?"
+      },
+      "options": [
+        {
+          "en": "32 Ω",
+          "hi": "32 Ω"
+        },
+        {
+          "en": "8 Ω",
+          "hi": "8 Ω"
+        },
+        {
+          "en": "16 Ω",
+          "hi": "16 Ω"
+        },
+        {
+          "en": "10 Ω",
+          "hi": "10 Ω"
+        }
+      ]
+    },
+    {
+      "id": "physics-moving-charges-and-magnetism_Q079",
+      "difficulty": "Medium",
+      "topic": "Cyclotron Motion",
+      "subtopic": "Radius Velocity Scaling",
+      "question": {
+        "en": "A charged particle enters a uniform magnetic field with radius 12 cm for a benchmark theoretical check. If its speed is multiplied by 4 at the same field B, what is the new radius?",
+        "hi": "एक मानक सैद्धांतिक जाँच के लिए एक आवेशित कण समरूप चुंबकीय क्षेत्र में 12 cm त्रिज्या का वृत्त बनाता है। समान क्षेत्र B में इसकी चाल 4 गुनी करने पर नई त्रिज्या क्या होगी?"
+      },
+      "options": [
+        {
+          "en": "12 cm",
+          "hi": "12 cm"
+        },
+        {
+          "en": "3 cm",
+          "hi": "3 cm"
+        },
+        {
+          "en": "192 cm",
+          "hi": "192 cm"
+        },
+        {
+          "en": "48 cm",
+          "hi": "48 cm"
+        }
+      ]
+    },
+    {
+      "id": "physics-moving-charges-and-magnetism_Q080",
+      "difficulty": "Pro Max",
+      "topic": "Galvanometer",
+      "subtopic": "Voltmeter Multiplier",
+      "question": {
+        "en": "A galvanometer (G = 50 Ω, I_g = 4 mA) is converted into a 16 V voltmeter within a shielded copper enclosure. What series resistance is required?",
+        "hi": "एक परिरक्षित तांबे के आवरण के भीतर एक धारामापी (G = 50 Ω, I_g = 4 mA) को 16 V के वोल्टमीटर में बदलना है। आवश्यक श्रेणी प्रतिरोध ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "4000 Ω",
+          "hi": "4000 Ω"
+        },
+        {
+          "en": "3850 Ω",
+          "hi": "3850 Ω"
+        },
+        {
+          "en": "3950 Ω",
+          "hi": "3950 Ω"
+        },
+        {
+          "en": "200 Ω",
+          "hi": "200 Ω"
+        }
+      ]
+    },
+    {
+      "id": "physics-moving-charges-and-magnetism_Q081",
+      "difficulty": "Easy",
+      "topic": "Magnetic Force",
+      "subtopic": "Current-Carrying Wire",
+      "question": {
+        "en": "A straight wire of length 0.5 m carrying 6 A sits perpendicular to a 0.4 T uniform magnetic field along a calibrated metric scale. Find the magnetic force on the wire.",
+        "hi": "एक अंशांकित मीट्रिक पैमाने के अनुदिश 0.5 m लंबाई का सीधा तार जिसमें 6 A धारा बह रही है, 0.4 T समरूप चुंबकीय क्षेत्र के लंबवत रखा है। तार पर चुंबकीय बल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "1.20 N",
+          "hi": "1.20 N"
+        },
+        {
+          "en": "2.40 N",
+          "hi": "2.40 N"
+        },
+        {
+          "en": "0.60 N",
+          "hi": "0.60 N"
+        },
+        {
+          "en": "2.20 N",
+          "hi": "2.20 N"
+        }
+      ]
+    },
+    {
+      "id": "physics-moving-charges-and-magnetism_Q082",
+      "difficulty": "Easy",
+      "topic": "Lorentz Force",
+      "subtopic": "Velocity Selector",
+      "question": {
+        "en": "In a crossed-field velocity selector in a university physics demonstration with E = 1200 V/m and B = 0.3 T, what speed passes undeflected?",
+        "hi": "एक विश्वविद्यालय भौतिकी प्रदर्शन में लंबवत विद्युत व चुंबकीय क्षेत्र वाले वेग चयनक में E = 1200 V/m और B = 0.3 T है। बिना विक्षेपित हुए कौन सी चाल पार निकलेगी?"
+      },
+      "options": [
+        {
+          "en": "4000 m/s",
+          "hi": "4000 m/s"
+        },
+        {
+          "en": "2000 m/s",
+          "hi": "2000 m/s"
+        },
+        {
+          "en": "8000 m/s",
+          "hi": "8000 m/s"
+        },
+        {
+          "en": "4500 m/s",
+          "hi": "4500 m/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-moving-charges-and-magnetism_Q083",
+      "difficulty": "Medium",
+      "topic": "Magnetic Dipole",
+      "subtopic": "Coil Dipole Moment",
+      "question": {
+        "en": "A planar coil of 50 turns and area 5 × 10⁻² m² carries 4 A inside an acoustic-isolated bay. Calculate the magnitude of its magnetic dipole moment.",
+        "hi": "एक ध्वनि-रोधित कक्ष के भीतर 50 फेरों और 5 × 10⁻² m² क्षेत्रफल वाली समतल कुंडली में 4 A धारा बहती है। इसका चुंबकीय द्विध्रुव आघूर्ण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "20.00 A·m²",
+          "hi": "20.00 A·m²"
+        },
+        {
+          "en": "10.00 A·m²",
+          "hi": "10.00 A·m²"
+        },
+        {
+          "en": "5.00 A·m²",
+          "hi": "5.00 A·m²"
+        },
+        {
+          "en": "11.00 A·m²",
+          "hi": "11.00 A·m²"
+        }
+      ]
+    },
+    {
+      "id": "physics-moving-charges-and-magnetism_Q084",
+      "difficulty": "Medium",
+      "topic": "Magnetic Torque",
+      "subtopic": "Coil in Uniform Field",
+      "question": {
+        "en": "A coil of magnetic moment 16 A·m² is oriented at 30° to a uniform 0.4 T field for a quantitative verification check. Find the restoring torque acting on it.",
+        "hi": "एक मात्रात्मक सत्यापन जाँच के लिए 16 A·m² चुंबकीय आघूर्ण वाली कुंडली 0.4 T के समरूप क्षेत्र से 30° कोण पर रखी है। इस पर लगने वाला बल-आघूर्ण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "6.40 N·m",
+          "hi": "6.40 N·m"
+        },
+        {
+          "en": "9.60 N·m",
+          "hi": "9.60 N·m"
+        },
+        {
+          "en": "3.20 N·m",
+          "hi": "3.20 N·m"
+        },
+        {
+          "en": "3.70 N·m",
+          "hi": "3.70 N·m"
+        }
+      ]
+    },
+    {
+      "id": "physics-moving-charges-and-magnetism_Q085",
+      "difficulty": "Pro Max",
+      "topic": "Galvanometer",
+      "subtopic": "Voltmeter Multiplier",
+      "question": {
+        "en": "A galvanometer (G = 30 Ω, I_g = 4 mA) is converted into a 28 V voltmeter during a textbook benchmark exercise. What series resistance is required?",
+        "hi": "एक पाठ्यपुस्तक मानक अभ्यास के दौरान एक धारामापी (G = 30 Ω, I_g = 4 mA) को 28 V के वोल्टमीटर में बदलना है। आवश्यक श्रेणी प्रतिरोध ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "7000 Ω",
+          "hi": "7000 Ω"
+        },
+        {
+          "en": "6870 Ω",
+          "hi": "6870 Ω"
+        },
+        {
+          "en": "6970 Ω",
+          "hi": "6970 Ω"
+        },
+        {
+          "en": "210 Ω",
+          "hi": "210 Ω"
+        }
+      ]
+    },
+    {
+      "id": "physics-moving-charges-and-magnetism_Q086",
+      "difficulty": "Easy",
+      "topic": "Magnetic Force",
+      "subtopic": "Current-Carrying Wire",
+      "question": {
+        "en": "A straight wire of length 0.7 m carrying 6 A sits perpendicular to a 0.2 T uniform magnetic field in a diagnostic sensor test. Find the magnetic force on the wire.",
+        "hi": "एक नैदानिक संवेदक परीक्षण में 0.7 m लंबाई का सीधा तार जिसमें 6 A धारा बह रही है, 0.2 T समरूप चुंबकीय क्षेत्र के लंबवत रखा है। तार पर चुंबकीय बल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "1.68 N",
+          "hi": "1.68 N"
+        },
+        {
+          "en": "0.84 N",
+          "hi": "0.84 N"
+        },
+        {
+          "en": "0.42 N",
+          "hi": "0.42 N"
+        },
+        {
+          "en": "1.84 N",
+          "hi": "1.84 N"
+        }
+      ]
+    },
+    {
+      "id": "physics-moving-charges-and-magnetism_Q087",
+      "difficulty": "Easy",
+      "topic": "Lorentz Force",
+      "subtopic": "Velocity Selector",
+      "question": {
+        "en": "In a crossed-field velocity selector across a calibrated measurement zone with E = 2000 V/m and B = 0.5 T, what speed passes undeflected?",
+        "hi": "एक अंशांकित मापन क्षेत्र में लंबवत विद्युत व चुंबकीय क्षेत्र वाले वेग चयनक में E = 2000 V/m और B = 0.5 T है। बिना विक्षेपित हुए कौन सी चाल पार निकलेगी?"
+      },
+      "options": [
+        {
+          "en": "2000 m/s",
+          "hi": "2000 m/s"
+        },
+        {
+          "en": "4000 m/s",
+          "hi": "4000 m/s"
+        },
+        {
+          "en": "8000 m/s",
+          "hi": "8000 m/s"
+        },
+        {
+          "en": "4500 m/s",
+          "hi": "4500 m/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-moving-charges-and-magnetism_Q088",
+      "difficulty": "Medium",
+      "topic": "Biot-Savart Law",
+      "subtopic": "Circular Loop Center",
+      "question": {
+        "en": "A circular coil of 1 turn and radius 3 m carries a steady current of 18 A under ambient laboratory conditions. Express the magnetic field at its center in terms of μ₀.",
+        "hi": "परिवेशी प्रयोगशाला परिस्थितियों में 3 m त्रिज्या की एक फेरे वाली वृत्ताकार कुंडली में 18 A धारा प्रवाहित हो रही है। केंद्र पर चुंबकीय क्षेत्र μ₀ के पदों में ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "3 μ₀ T",
+          "hi": "3 μ₀ T"
+        },
+        {
+          "en": "6 μ₀ T",
+          "hi": "6 μ₀ T"
+        },
+        {
+          "en": "3/2 μ₀ T",
+          "hi": "3/2 μ₀ T"
+        },
+        {
+          "en": "4 μ₀ T",
+          "hi": "4 μ₀ T"
+        }
+      ]
+    },
+    {
+      "id": "physics-moving-charges-and-magnetism_Q089",
+      "difficulty": "Medium",
+      "topic": "Magnetic Dipole",
+      "subtopic": "Coil Dipole Moment",
+      "question": {
+        "en": "A planar coil of 70 turns and area 5 × 10⁻² m² carries 4 A during a standard NCERT verification. Calculate the magnitude of its magnetic dipole moment.",
+        "hi": "एक मानक NCERT सत्यापन के दौरान 70 फेरों और 5 × 10⁻² m² क्षेत्रफल वाली समतल कुंडली में 4 A धारा बहती है। इसका चुंबकीय द्विध्रुव आघूर्ण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "28.00 A·m²",
+          "hi": "28.00 A·m²"
+        },
+        {
+          "en": "7.00 A·m²",
+          "hi": "7.00 A·m²"
+        },
+        {
+          "en": "15.00 A·m²",
+          "hi": "15.00 A·m²"
+        },
+        {
+          "en": "14.00 A·m²",
+          "hi": "14.00 A·m²"
+        }
+      ]
+    },
+    {
+      "id": "physics-moving-charges-and-magnetism_Q090",
+      "difficulty": "Medium",
+      "topic": "Magnetic Torque",
+      "subtopic": "Coil in Uniform Field",
+      "question": {
+        "en": "A coil of magnetic moment 4 A·m² is oriented at 30° to a uniform 0.4 T field on a rigid steel mounting frame. Find the restoring torque acting on it.",
+        "hi": "एक दृढ़ इस्पात माउंटिंग फ्रेम पर 4 A·m² चुंबकीय आघूर्ण वाली कुंडली 0.4 T के समरूप क्षेत्र से 30° कोण पर रखी है। इस पर लगने वाला बल-आघूर्ण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "0.80 N·m",
+          "hi": "0.80 N·m"
+        },
+        {
+          "en": "1.60 N·m",
+          "hi": "1.60 N·m"
+        },
+        {
+          "en": "2.40 N·m",
+          "hi": "2.40 N·m"
+        },
+        {
+          "en": "1.30 N·m",
+          "hi": "1.30 N·m"
+        }
+      ]
+    },
+    {
+      "id": "physics-moving-charges-and-magnetism_Q091",
+      "difficulty": "Hard",
+      "topic": "Galvanometer",
+      "subtopic": "Ammeter Shunt",
+      "question": {
+        "en": "A galvanometer of resistance 16 Ω gives full-scale deflection at 10 mA. What shunt resistance converts it into an ammeter of range 50 mA inside a temperature-regulated hood?",
+        "hi": "एक ताप-नियंत्रित हुड के भीतर 16 Ω प्रतिरोध का धारामापी 10 mA पर पूर्ण विक्षेप देता है। इसे 50 mA परास के अमीटर में बदलने हेतु कितना शंट प्रतिरोध चाहिए?"
+      },
+      "options": [
+        {
+          "en": "16 Ω",
+          "hi": "16 Ω"
+        },
+        {
+          "en": "8 Ω",
+          "hi": "8 Ω"
+        },
+        {
+          "en": "4 Ω",
+          "hi": "4 Ω"
+        },
+        {
+          "en": "6 Ω",
+          "hi": "6 Ω"
+        }
+      ]
+    },
+    {
+      "id": "physics-moving-charges-and-magnetism_Q092",
+      "difficulty": "Medium",
+      "topic": "Cyclotron Motion",
+      "subtopic": "Radius Velocity Scaling",
+      "question": {
+        "en": "A charged particle enters a uniform magnetic field with radius 12 cm using an automated optical tracker. If its speed is multiplied by 4 at the same field B, what is the new radius?",
+        "hi": "एक स्वचालित प्रकाशिक ट्रैकर का उपयोग करके एक आवेशित कण समरूप चुंबकीय क्षेत्र में 12 cm त्रिज्या का वृत्त बनाता है। समान क्षेत्र B में इसकी चाल 4 गुनी करने पर नई त्रिज्या क्या होगी?"
+      },
+      "options": [
+        {
+          "en": "48 cm",
+          "hi": "48 cm"
+        },
+        {
+          "en": "12 cm",
+          "hi": "12 cm"
+        },
+        {
+          "en": "3 cm",
+          "hi": "3 cm"
+        },
+        {
+          "en": "192 cm",
+          "hi": "192 cm"
+        }
+      ]
+    },
+    {
+      "id": "physics-moving-charges-and-magnetism_Q093",
+      "difficulty": "Pro Max",
+      "topic": "Galvanometer",
+      "subtopic": "Voltmeter Multiplier",
+      "question": {
+        "en": "A galvanometer (G = 40 Ω, I_g = 4 mA) is converted into a 20 V voltmeter along a smooth parabolic guideway. What series resistance is required?",
+        "hi": "एक चिकने परवलयाकार गाइडवे के अनुदिश एक धारामापी (G = 40 Ω, I_g = 4 mA) को 20 V के वोल्टमीटर में बदलना है। आवश्यक श्रेणी प्रतिरोध ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "4960 Ω",
+          "hi": "4960 Ω"
+        },
+        {
+          "en": "5000 Ω",
+          "hi": "5000 Ω"
+        },
+        {
+          "en": "4860 Ω",
+          "hi": "4860 Ω"
+        },
+        {
+          "en": "200 Ω",
+          "hi": "200 Ω"
+        }
+      ]
+    },
+    {
+      "id": "physics-moving-charges-and-magnetism_Q094",
+      "difficulty": "Easy",
+      "topic": "Magnetic Force",
+      "subtopic": "Current-Carrying Wire",
+      "question": {
+        "en": "A straight wire of length 0.9 m carrying 6 A sits perpendicular to a 0.5 T uniform magnetic field within an undergraduate mechanics lab. Find the magnetic force on the wire.",
+        "hi": "एक स्नातक यांत्रिकी प्रयोगशाला के भीतर 0.9 m लंबाई का सीधा तार जिसमें 6 A धारा बह रही है, 0.5 T समरूप चुंबकीय क्षेत्र के लंबवत रखा है। तार पर चुंबकीय बल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "5.40 N",
+          "hi": "5.40 N"
+        },
+        {
+          "en": "2.70 N",
+          "hi": "2.70 N"
+        },
+        {
+          "en": "1.35 N",
+          "hi": "1.35 N"
+        },
+        {
+          "en": "3.70 N",
+          "hi": "3.70 N"
+        }
+      ]
+    },
+    {
+      "id": "physics-moving-charges-and-magnetism_Q095",
+      "difficulty": "Easy",
+      "topic": "Lorentz Force",
+      "subtopic": "Velocity Selector",
+      "question": {
+        "en": "In a crossed-field velocity selector during a competitive mock drill with E = 2800 V/m and B = 0.7 T, what speed passes undeflected?",
+        "hi": "एक प्रतियोगी मॉक अभ्यास के दौरान लंबवत विद्युत व चुंबकीय क्षेत्र वाले वेग चयनक में E = 2800 V/m और B = 0.7 T है। बिना विक्षेपित हुए कौन सी चाल पार निकलेगी?"
+      },
+      "options": [
+        {
+          "en": "4000 m/s",
+          "hi": "4000 m/s"
+        },
+        {
+          "en": "2000 m/s",
+          "hi": "2000 m/s"
+        },
+        {
+          "en": "8000 m/s",
+          "hi": "8000 m/s"
+        },
+        {
+          "en": "4500 m/s",
+          "hi": "4500 m/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-moving-charges-and-magnetism_Q096",
+      "difficulty": "Medium",
+      "topic": "Biot-Savart Law",
+      "subtopic": "Circular Loop Center",
+      "question": {
+        "en": "A circular coil of 1 turn and radius 1 m carries a steady current of 20 A with a digital strobe timer. Express the magnetic field at its center in terms of μ₀.",
+        "hi": "एक डिजिटल स्ट्रोब टाइमर के साथ 1 m त्रिज्या की एक फेरे वाली वृत्ताकार कुंडली में 20 A धारा प्रवाहित हो रही है। केंद्र पर चुंबकीय क्षेत्र μ₀ के पदों में ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "10 μ₀ T",
+          "hi": "10 μ₀ T"
+        },
+        {
+          "en": "20 μ₀ T",
+          "hi": "20 μ₀ T"
+        },
+        {
+          "en": "5 μ₀ T",
+          "hi": "5 μ₀ T"
+        },
+        {
+          "en": "11 μ₀ T",
+          "hi": "11 μ₀ T"
+        }
+      ]
+    },
+    {
+      "id": "physics-moving-charges-and-magnetism_Q097",
+      "difficulty": "Medium",
+      "topic": "Magnetic Dipole",
+      "subtopic": "Coil Dipole Moment",
+      "question": {
+        "en": "A planar coil of 30 turns and area 5 × 10⁻² m² carries 4 A across a horizontal marble slab. Calculate the magnitude of its magnetic dipole moment.",
+        "hi": "एक क्षैतिज संगमरमर की पट्टिका पर 30 फेरों और 5 × 10⁻² m² क्षेत्रफल वाली समतल कुंडली में 4 A धारा बहती है। इसका चुंबकीय द्विध्रुव आघूर्ण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "6.00 A·m²",
+          "hi": "6.00 A·m²"
+        },
+        {
+          "en": "12.00 A·m²",
+          "hi": "12.00 A·m²"
+        },
+        {
+          "en": "3.00 A·m²",
+          "hi": "3.00 A·m²"
+        },
+        {
+          "en": "7.00 A·m²",
+          "hi": "7.00 A·m²"
+        }
+      ]
+    },
+    {
+      "id": "physics-moving-charges-and-magnetism_Q098",
+      "difficulty": "Medium",
+      "topic": "Magnetic Torque",
+      "subtopic": "Coil in Uniform Field",
+      "question": {
+        "en": "A coil of magnetic moment 6 A·m² is oriented at 30° to a uniform 0.4 T field in a closed cylindrical vessel. Find the restoring torque acting on it.",
+        "hi": "एक बंद बेलनाकार पात्र में 6 A·m² चुंबकीय आघूर्ण वाली कुंडली 0.4 T के समरूप क्षेत्र से 30° कोण पर रखी है। इस पर लगने वाला बल-आघूर्ण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "2.40 N·m",
+          "hi": "2.40 N·m"
+        },
+        {
+          "en": "3.60 N·m",
+          "hi": "3.60 N·m"
+        },
+        {
+          "en": "1.70 N·m",
+          "hi": "1.70 N·m"
+        },
+        {
+          "en": "1.20 N·m",
+          "hi": "1.20 N·m"
+        }
+      ]
+    },
+    {
+      "id": "physics-moving-charges-and-magnetism_Q099",
+      "difficulty": "Hard",
+      "topic": "Galvanometer",
+      "subtopic": "Ammeter Shunt",
+      "question": {
+        "en": "A galvanometer of resistance 28 Ω gives full-scale deflection at 10 mA. What shunt resistance converts it into an ammeter of range 50 mA on a friction-compensated track?",
+        "hi": "एक घर्षण-क्षतिपूर्त पथ पर 28 Ω प्रतिरोध का धारामापी 10 mA पर पूर्ण विक्षेप देता है। इसे 50 mA परास के अमीटर में बदलने हेतु कितना शंट प्रतिरोध चाहिए?"
+      },
+      "options": [
+        {
+          "en": "28 Ω",
+          "hi": "28 Ω"
+        },
+        {
+          "en": "7 Ω",
+          "hi": "7 Ω"
+        },
+        {
+          "en": "14 Ω",
+          "hi": "14 Ω"
+        },
+        {
+          "en": "9 Ω",
+          "hi": "9 Ω"
+        }
+      ]
+    },
+    {
+      "id": "physics-moving-charges-and-magnetism_Q100",
+      "difficulty": "Medium",
+      "topic": "Cyclotron Motion",
+      "subtopic": "Radius Velocity Scaling",
+      "question": {
+        "en": "A charged particle enters a uniform magnetic field with radius 13 cm in a kinematics lab apparatus. If its speed is multiplied by 5 at the same field B, what is the new radius?",
+        "hi": "एक गतिकी प्रयोगशाला उपकरण में एक आवेशित कण समरूप चुंबकीय क्षेत्र में 13 cm त्रिज्या का वृत्त बनाता है। समान क्षेत्र B में इसकी चाल 5 गुनी करने पर नई त्रिज्या क्या होगी?"
+      },
+      "options": [
+        {
+          "en": "65 cm",
+          "hi": "65 cm"
+        },
+        {
+          "en": "13 cm",
+          "hi": "13 cm"
+        },
+        {
+          "en": "18 cm",
+          "hi": "18 cm"
+        },
+        {
+          "en": "325 cm",
+          "hi": "325 cm"
+        }
+      ]
+    },
+    {
+      "id": "physics-moving-charges-and-magnetism_Q101",
+      "difficulty": "Pro Max",
+      "topic": "Galvanometer",
+      "subtopic": "Voltmeter Multiplier",
+      "question": {
+        "en": "A galvanometer (G = 50 Ω, I_g = 5 mA) is converted into a 5 V voltmeter during a ballistic range measurement. What series resistance is required?",
+        "hi": "एक प्रक्षेप्य परास मापन के दौरान एक धारामापी (G = 50 Ω, I_g = 5 mA) को 5 V के वोल्टमीटर में बदलना है। आवश्यक श्रेणी प्रतिरोध ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "1000 Ω",
+          "hi": "1000 Ω"
+        },
+        {
+          "en": "850 Ω",
+          "hi": "850 Ω"
+        },
+        {
+          "en": "950 Ω",
+          "hi": "950 Ω"
+        },
+        {
+          "en": "50 Ω",
+          "hi": "50 Ω"
+        }
+      ]
+    },
+    {
+      "id": "physics-moving-charges-and-magnetism_Q102",
+      "difficulty": "Easy",
+      "topic": "Lorentz Force",
+      "subtopic": "Velocity Selector",
+      "question": {
+        "en": "In a crossed-field velocity selector in an aerospace trajectory simulation with E = 1500 V/m and B = 0.3 T, what speed passes undeflected?",
+        "hi": "एक एयरोस्पेस प्रक्षेपवक्र सिमुलेशन में लंबवत विद्युत व चुंबकीय क्षेत्र वाले वेग चयनक में E = 1500 V/m और B = 0.3 T है। बिना विक्षेपित हुए कौन सी चाल पार निकलेगी?"
+      },
+      "options": [
+        {
+          "en": "2500 m/s",
+          "hi": "2500 m/s"
+        },
+        {
+          "en": "10000 m/s",
+          "hi": "10000 m/s"
+        },
+        {
+          "en": "5000 m/s",
+          "hi": "5000 m/s"
+        },
+        {
+          "en": "5500 m/s",
+          "hi": "5500 m/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-moving-charges-and-magnetism_Q103",
+      "difficulty": "Medium",
+      "topic": "Biot-Savart Law",
+      "subtopic": "Circular Loop Center",
+      "question": {
+        "en": "A circular coil of 1 turn and radius 4 m carries a steady current of 4 A within a vacuum chamber setup. Express the magnetic field at its center in terms of μ₀.",
+        "hi": "एक निर्वात कक्ष व्यवस्था के भीतर 4 m त्रिज्या की एक फेरे वाली वृत्ताकार कुंडली में 4 A धारा प्रवाहित हो रही है। केंद्र पर चुंबकीय क्षेत्र μ₀ के पदों में ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "1 μ₀ T",
+          "hi": "1 μ₀ T"
+        },
+        {
+          "en": "1/4 μ₀ T",
+          "hi": "1/4 μ₀ T"
+        },
+        {
+          "en": "1/2 μ₀ T",
+          "hi": "1/2 μ₀ T"
+        },
+        {
+          "en": "3/2 μ₀ T",
+          "hi": "3/2 μ₀ T"
+        }
+      ]
+    },
+    {
+      "id": "physics-moving-charges-and-magnetism_Q104",
+      "difficulty": "Medium",
+      "topic": "Magnetic Dipole",
+      "subtopic": "Coil Dipole Moment",
+      "question": {
+        "en": "A planar coil of 50 turns and area 5 × 10⁻² m² carries 5 A during a rigid-body dynamics trial. Calculate the magnitude of its magnetic dipole moment.",
+        "hi": "एक दृढ़-पिंड गतिकी परीक्षण के दौरान 50 फेरों और 5 × 10⁻² m² क्षेत्रफल वाली समतल कुंडली में 5 A धारा बहती है। इसका चुंबकीय द्विध्रुव आघूर्ण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "25.00 A·m²",
+          "hi": "25.00 A·m²"
+        },
+        {
+          "en": "6.25 A·m²",
+          "hi": "6.25 A·m²"
+        },
+        {
+          "en": "13.50 A·m²",
+          "hi": "13.50 A·m²"
+        },
+        {
+          "en": "12.50 A·m²",
+          "hi": "12.50 A·m²"
+        }
+      ]
+    },
+    {
+      "id": "physics-moving-charges-and-magnetism_Q105",
+      "difficulty": "Medium",
+      "topic": "Magnetic Torque",
+      "subtopic": "Coil in Uniform Field",
+      "question": {
+        "en": "A coil of magnetic moment 8 A·m² is oriented at 30° to a uniform 0.5 T field in a precision calorimetry rig. Find the restoring torque acting on it.",
+        "hi": "एक सटीक ऊष्मामिति रिग में 8 A·m² चुंबकीय आघूर्ण वाली कुंडली 0.5 T के समरूप क्षेत्र से 30° कोण पर रखी है। इस पर लगने वाला बल-आघूर्ण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "4.00 N·m",
+          "hi": "4.00 N·m"
+        },
+        {
+          "en": "6.00 N·m",
+          "hi": "6.00 N·m"
+        },
+        {
+          "en": "2.50 N·m",
+          "hi": "2.50 N·m"
+        },
+        {
+          "en": "2.00 N·m",
+          "hi": "2.00 N·m"
+        }
+      ]
+    },
+    {
+      "id": "physics-moving-charges-and-magnetism_Q106",
+      "difficulty": "Hard",
+      "topic": "Galvanometer",
+      "subtopic": "Ammeter Shunt",
+      "question": {
+        "en": "A galvanometer of resistance 25 Ω gives full-scale deflection at 10 mA. What shunt resistance converts it into an ammeter of range 60 mA across an electromagnetic test bench?",
+        "hi": "एक विद्युत-चुंबकीय परीक्षण बेंच पर 25 Ω प्रतिरोध का धारामापी 10 mA पर पूर्ण विक्षेप देता है। इसे 60 mA परास के अमीटर में बदलने हेतु कितना शंट प्रतिरोध चाहिए?"
+      },
+      "options": [
+        {
+          "en": "25 Ω",
+          "hi": "25 Ω"
+        },
+        {
+          "en": "5 Ω",
+          "hi": "5 Ω"
+        },
+        {
+          "en": "10 Ω",
+          "hi": "10 Ω"
+        },
+        {
+          "en": "7 Ω",
+          "hi": "7 Ω"
+        }
+      ]
+    },
+    {
+      "id": "physics-moving-charges-and-magnetism_Q107",
+      "difficulty": "Pro Max",
+      "topic": "Galvanometer",
+      "subtopic": "Voltmeter Multiplier",
+      "question": {
+        "en": "A galvanometer (G = 30 Ω, I_g = 5 mA) is converted into a 20 V voltmeter in a rotational inertia experiment. What series resistance is required?",
+        "hi": "एक घूर्णी जड़त्व प्रयोग में एक धारामापी (G = 30 Ω, I_g = 5 mA) को 20 V के वोल्टमीटर में बदलना है। आवश्यक श्रेणी प्रतिरोध ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "4000 Ω",
+          "hi": "4000 Ω"
+        },
+        {
+          "en": "3970 Ω",
+          "hi": "3970 Ω"
+        },
+        {
+          "en": "3870 Ω",
+          "hi": "3870 Ω"
+        },
+        {
+          "en": "120 Ω",
+          "hi": "120 Ω"
+        }
+      ]
+    },
+    {
+      "id": "physics-moving-charges-and-magnetism_Q108",
+      "difficulty": "Easy",
+      "topic": "Magnetic Force",
+      "subtopic": "Current-Carrying Wire",
+      "question": {
+        "en": "A straight wire of length 0.7 m carrying 7 A sits perpendicular to a 0.6 T uniform magnetic field during a thermodynamic cycle run. Find the magnetic force on the wire.",
+        "hi": "एक ऊष्मागतिक चक्र संचालन के दौरान 0.7 m लंबाई का सीधा तार जिसमें 7 A धारा बह रही है, 0.6 T समरूप चुंबकीय क्षेत्र के लंबवत रखा है। तार पर चुंबकीय बल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "5.88 N",
+          "hi": "5.88 N"
+        },
+        {
+          "en": "1.47 N",
+          "hi": "1.47 N"
+        },
+        {
+          "en": "2.94 N",
+          "hi": "2.94 N"
+        },
+        {
+          "en": "3.94 N",
+          "hi": "3.94 N"
+        }
+      ]
+    },
+    {
+      "id": "physics-moving-charges-and-magnetism_Q109",
+      "difficulty": "Easy",
+      "topic": "Lorentz Force",
+      "subtopic": "Velocity Selector",
+      "question": {
+        "en": "In a crossed-field velocity selector inside a Helmholtz coil assembly with E = 2500 V/m and B = 0.5 T, what speed passes undeflected?",
+        "hi": "एक हेल्महोल्ट्ज़ कुंडली असेंबली के अंदर लंबवत विद्युत व चुंबकीय क्षेत्र वाले वेग चयनक में E = 2500 V/m और B = 0.5 T है। बिना विक्षेपित हुए कौन सी चाल पार निकलेगी?"
+      },
+      "options": [
+        {
+          "en": "2500 m/s",
+          "hi": "2500 m/s"
+        },
+        {
+          "en": "10000 m/s",
+          "hi": "10000 m/s"
+        },
+        {
+          "en": "5500 m/s",
+          "hi": "5500 m/s"
+        },
+        {
+          "en": "5000 m/s",
+          "hi": "5000 m/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-moving-charges-and-magnetism_Q110",
+      "difficulty": "Medium",
+      "topic": "Magnetic Dipole",
+      "subtopic": "Coil Dipole Moment",
+      "question": {
+        "en": "A planar coil of 70 turns and area 5 × 10⁻² m² carries 5 A with a thin glass lens system. Calculate the magnitude of its magnetic dipole moment.",
+        "hi": "एक पतले कांच के लेंस तंत्र के साथ 70 फेरों और 5 × 10⁻² m² क्षेत्रफल वाली समतल कुंडली में 5 A धारा बहती है। इसका चुंबकीय द्विध्रुव आघूर्ण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "35.00 A·m²",
+          "hi": "35.00 A·m²"
+        },
+        {
+          "en": "8.75 A·m²",
+          "hi": "8.75 A·m²"
+        },
+        {
+          "en": "18.50 A·m²",
+          "hi": "18.50 A·m²"
+        },
+        {
+          "en": "17.50 A·m²",
+          "hi": "17.50 A·m²"
+        }
+      ]
+    },
+    {
+      "id": "physics-moving-charges-and-magnetism_Q111",
+      "difficulty": "Medium",
+      "topic": "Magnetic Torque",
+      "subtopic": "Coil in Uniform Field",
+      "question": {
+        "en": "A coil of magnetic moment 10 A·m² is oriented at 30° to a uniform 0.5 T field under steady-state laboratory conditions. Find the restoring torque acting on it.",
+        "hi": "स्थिर-अवस्था प्रयोगशाला परिस्थितियों में 10 A·m² चुंबकीय आघूर्ण वाली कुंडली 0.5 T के समरूप क्षेत्र से 30° कोण पर रखी है। इस पर लगने वाला बल-आघूर्ण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "5.00 N·m",
+          "hi": "5.00 N·m"
+        },
+        {
+          "en": "2.50 N·m",
+          "hi": "2.50 N·m"
+        },
+        {
+          "en": "7.50 N·m",
+          "hi": "7.50 N·m"
+        },
+        {
+          "en": "3.00 N·m",
+          "hi": "3.00 N·m"
+        }
+      ]
+    },
+    {
+      "id": "physics-moving-charges-and-magnetism_Q112",
+      "difficulty": "Hard",
+      "topic": "Galvanometer",
+      "subtopic": "Ammeter Shunt",
+      "question": {
+        "en": "A galvanometer of resistance 40 Ω gives full-scale deflection at 10 mA. What shunt resistance converts it into an ammeter of range 60 mA for an Olympiad physics problem?",
+        "hi": "एक ओलंपियाड भौतिकी प्रश्न के लिए 40 Ω प्रतिरोध का धारामापी 10 mA पर पूर्ण विक्षेप देता है। इसे 60 mA परास के अमीटर में बदलने हेतु कितना शंट प्रतिरोध चाहिए?"
+      },
+      "options": [
+        {
+          "en": "40 Ω",
+          "hi": "40 Ω"
+        },
+        {
+          "en": "8 Ω",
+          "hi": "8 Ω"
+        },
+        {
+          "en": "16 Ω",
+          "hi": "16 Ω"
+        },
+        {
+          "en": "10 Ω",
+          "hi": "10 Ω"
+        }
+      ]
+    },
+    {
+      "id": "physics-moving-charges-and-magnetism_Q113",
+      "difficulty": "Medium",
+      "topic": "Cyclotron Motion",
+      "subtopic": "Radius Velocity Scaling",
+      "question": {
+        "en": "A charged particle enters a uniform magnetic field with radius 13 cm in a JEE Main mechanics setup. If its speed is multiplied by 5 at the same field B, what is the new radius?",
+        "hi": "एक JEE Main यांत्रिकी व्यवस्था में एक आवेशित कण समरूप चुंबकीय क्षेत्र में 13 cm त्रिज्या का वृत्त बनाता है। समान क्षेत्र B में इसकी चाल 5 गुनी करने पर नई त्रिज्या क्या होगी?"
+      },
+      "options": [
+        {
+          "en": "65 cm",
+          "hi": "65 cm"
+        },
+        {
+          "en": "13 cm",
+          "hi": "13 cm"
+        },
+        {
+          "en": "18 cm",
+          "hi": "18 cm"
+        },
+        {
+          "en": "325 cm",
+          "hi": "325 cm"
+        }
+      ]
+    },
+    {
+      "id": "physics-moving-charges-and-magnetism_Q114",
+      "difficulty": "Pro Max",
+      "topic": "Galvanometer",
+      "subtopic": "Voltmeter Multiplier",
+      "question": {
+        "en": "A galvanometer (G = 40 Ω, I_g = 5 mA) is converted into a 10 V voltmeter during a high-precision sensor calibration. What series resistance is required?",
+        "hi": "एक उच्च-सटीकता संवेदक अंशांकन के दौरान एक धारामापी (G = 40 Ω, I_g = 5 mA) को 10 V के वोल्टमीटर में बदलना है। आवश्यक श्रेणी प्रतिरोध ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "2000 Ω",
+          "hi": "2000 Ω"
+        },
+        {
+          "en": "1860 Ω",
+          "hi": "1860 Ω"
+        },
+        {
+          "en": "80 Ω",
+          "hi": "80 Ω"
+        },
+        {
+          "en": "1960 Ω",
+          "hi": "1960 Ω"
+        }
+      ]
+    },
+    {
+      "id": "physics-moving-charges-and-magnetism_Q115",
+      "difficulty": "Easy",
+      "topic": "Magnetic Force",
+      "subtopic": "Current-Carrying Wire",
+      "question": {
+        "en": "A straight wire of length 0.9 m carrying 7 A sits perpendicular to a 0.4 T uniform magnetic field on a low-friction air track. Find the magnetic force on the wire.",
+        "hi": "एक अल्प-घर्षण वायु पथ पर 0.9 m लंबाई का सीधा तार जिसमें 7 A धारा बह रही है, 0.4 T समरूप चुंबकीय क्षेत्र के लंबवत रखा है। तार पर चुंबकीय बल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "5.04 N",
+          "hi": "5.04 N"
+        },
+        {
+          "en": "1.26 N",
+          "hi": "1.26 N"
+        },
+        {
+          "en": "3.52 N",
+          "hi": "3.52 N"
+        },
+        {
+          "en": "2.52 N",
+          "hi": "2.52 N"
+        }
+      ]
+    },
+    {
+      "id": "physics-moving-charges-and-magnetism_Q116",
+      "difficulty": "Easy",
+      "topic": "Lorentz Force",
+      "subtopic": "Velocity Selector",
+      "question": {
+        "en": "In a crossed-field velocity selector in an evacuated glass tube with E = 3500 V/m and B = 0.7 T, what speed passes undeflected?",
+        "hi": "एक निर्वातित कांच की नली में लंबवत विद्युत व चुंबकीय क्षेत्र वाले वेग चयनक में E = 3500 V/m और B = 0.7 T है। बिना विक्षेपित हुए कौन सी चाल पार निकलेगी?"
+      },
+      "options": [
+        {
+          "en": "2500 m/s",
+          "hi": "2500 m/s"
+        },
+        {
+          "en": "10000 m/s",
+          "hi": "10000 m/s"
+        },
+        {
+          "en": "5000 m/s",
+          "hi": "5000 m/s"
+        },
+        {
+          "en": "5500 m/s",
+          "hi": "5500 m/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-moving-charges-and-magnetism_Q117",
+      "difficulty": "Medium",
+      "topic": "Magnetic Dipole",
+      "subtopic": "Coil Dipole Moment",
+      "question": {
+        "en": "A planar coil of 30 turns and area 5 × 10⁻² m² carries 5 A at a standard reference temperature. Calculate the magnitude of its magnetic dipole moment.",
+        "hi": "एक मानक संदर्भ ताप पर 30 फेरों और 5 × 10⁻² m² क्षेत्रफल वाली समतल कुंडली में 5 A धारा बहती है। इसका चुंबकीय द्विध्रुव आघूर्ण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "15.00 A·m²",
+          "hi": "15.00 A·m²"
+        },
+        {
+          "en": "3.75 A·m²",
+          "hi": "3.75 A·m²"
+        },
+        {
+          "en": "8.50 A·m²",
+          "hi": "8.50 A·m²"
+        },
+        {
+          "en": "7.50 A·m²",
+          "hi": "7.50 A·m²"
+        }
+      ]
+    },
+    {
+      "id": "physics-moving-charges-and-magnetism_Q118",
+      "difficulty": "Medium",
+      "topic": "Magnetic Torque",
+      "subtopic": "Coil in Uniform Field",
+      "question": {
+        "en": "A coil of magnetic moment 12 A·m² is oriented at 30° to a uniform 0.5 T field in a multi-stage experimental setup. Find the restoring torque acting on it.",
+        "hi": "एक बहु-चरणीय प्रायोगिक व्यवस्था में 12 A·m² चुंबकीय आघूर्ण वाली कुंडली 0.5 T के समरूप क्षेत्र से 30° कोण पर रखी है। इस पर लगने वाला बल-आघूर्ण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "6.00 N·m",
+          "hi": "6.00 N·m"
+        },
+        {
+          "en": "9.00 N·m",
+          "hi": "9.00 N·m"
+        },
+        {
+          "en": "3.50 N·m",
+          "hi": "3.50 N·m"
+        },
+        {
+          "en": "3.00 N·m",
+          "hi": "3.00 N·m"
+        }
+      ]
+    },
+    {
+      "id": "physics-moving-charges-and-magnetism_Q119",
+      "difficulty": "Medium",
+      "topic": "Cyclotron Motion",
+      "subtopic": "Radius Velocity Scaling",
+      "question": {
+        "en": "A charged particle enters a uniform magnetic field with radius 13 cm within a shielded copper enclosure. If its speed is multiplied by 5 at the same field B, what is the new radius?",
+        "hi": "एक परिरक्षित तांबे के आवरण के भीतर एक आवेशित कण समरूप चुंबकीय क्षेत्र में 13 cm त्रिज्या का वृत्त बनाता है। समान क्षेत्र B में इसकी चाल 5 गुनी करने पर नई त्रिज्या क्या होगी?"
+      },
+      "options": [
+        {
+          "en": "13 cm",
+          "hi": "13 cm"
+        },
+        {
+          "en": "18 cm",
+          "hi": "18 cm"
+        },
+        {
+          "en": "325 cm",
+          "hi": "325 cm"
+        },
+        {
+          "en": "65 cm",
+          "hi": "65 cm"
+        }
+      ]
+    },
+    {
+      "id": "physics-moving-charges-and-magnetism_Q120",
+      "difficulty": "Pro Max",
+      "topic": "Galvanometer",
+      "subtopic": "Voltmeter Multiplier",
+      "question": {
+        "en": "A galvanometer (G = 50 Ω, I_g = 5 mA) is converted into a 25 V voltmeter along a calibrated metric scale. What series resistance is required?",
+        "hi": "एक अंशांकित मीट्रिक पैमाने के अनुदिश एक धारामापी (G = 50 Ω, I_g = 5 mA) को 25 V के वोल्टमीटर में बदलना है। आवश्यक श्रेणी प्रतिरोध ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "5000 Ω",
+          "hi": "5000 Ω"
+        },
+        {
+          "en": "4850 Ω",
+          "hi": "4850 Ω"
+        },
+        {
+          "en": "250 Ω",
+          "hi": "250 Ω"
+        },
+        {
+          "en": "4950 Ω",
+          "hi": "4950 Ω"
+        }
+      ]
+    },
+    {
+      "id": "physics-moving-charges-and-magnetism_Q121",
+      "difficulty": "Easy",
+      "topic": "Magnetic Force",
+      "subtopic": "Current-Carrying Wire",
+      "question": {
+        "en": "A straight wire of length 0.5 m carrying 7 A sits perpendicular to a 0.2 T uniform magnetic field in a university physics demonstration. Find the magnetic force on the wire.",
+        "hi": "एक विश्वविद्यालय भौतिकी प्रदर्शन में 0.5 m लंबाई का सीधा तार जिसमें 7 A धारा बह रही है, 0.2 T समरूप चुंबकीय क्षेत्र के लंबवत रखा है। तार पर चुंबकीय बल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "0.70 N",
+          "hi": "0.70 N"
+        },
+        {
+          "en": "1.40 N",
+          "hi": "1.40 N"
+        },
+        {
+          "en": "0.35 N",
+          "hi": "0.35 N"
+        },
+        {
+          "en": "1.70 N",
+          "hi": "1.70 N"
+        }
+      ]
+    },
+    {
+      "id": "physics-moving-charges-and-magnetism_Q122",
+      "difficulty": "Easy",
+      "topic": "Lorentz Force",
+      "subtopic": "Velocity Selector",
+      "question": {
+        "en": "In a crossed-field velocity selector during a controlled laboratory run with E = 1500 V/m and B = 0.3 T, what speed passes undeflected?",
+        "hi": "एक नियंत्रित प्रयोगशाला परीक्षण के दौरान लंबवत विद्युत व चुंबकीय क्षेत्र वाले वेग चयनक में E = 1500 V/m और B = 0.3 T है। बिना विक्षेपित हुए कौन सी चाल पार निकलेगी?"
+      },
+      "options": [
+        {
+          "en": "2500 m/s",
+          "hi": "2500 m/s"
+        },
+        {
+          "en": "5000 m/s",
+          "hi": "5000 m/s"
+        },
+        {
+          "en": "10000 m/s",
+          "hi": "10000 m/s"
+        },
+        {
+          "en": "5500 m/s",
+          "hi": "5500 m/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-moving-charges-and-magnetism_Q123",
+      "difficulty": "Medium",
+      "topic": "Magnetic Dipole",
+      "subtopic": "Coil Dipole Moment",
+      "question": {
+        "en": "A planar coil of 50 turns and area 5 × 10⁻² m² carries 5 A for a quantitative verification check. Calculate the magnitude of its magnetic dipole moment.",
+        "hi": "एक मात्रात्मक सत्यापन जाँच के लिए 50 फेरों और 5 × 10⁻² m² क्षेत्रफल वाली समतल कुंडली में 5 A धारा बहती है। इसका चुंबकीय द्विध्रुव आघूर्ण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "25.00 A·m²",
+          "hi": "25.00 A·m²"
+        },
+        {
+          "en": "12.50 A·m²",
+          "hi": "12.50 A·m²"
+        },
+        {
+          "en": "6.25 A·m²",
+          "hi": "6.25 A·m²"
+        },
+        {
+          "en": "13.50 A·m²",
+          "hi": "13.50 A·m²"
+        }
+      ]
+    },
+    {
+      "id": "physics-moving-charges-and-magnetism_Q124",
+      "difficulty": "Hard",
+      "topic": "Galvanometer",
+      "subtopic": "Ammeter Shunt",
+      "question": {
+        "en": "A galvanometer of resistance 20 Ω gives full-scale deflection at 10 mA. What shunt resistance converts it into an ammeter of range 60 mA within a shielded experimental rig?",
+        "hi": "एक परिरक्षित प्रायोगिक रिग के भीतर 20 Ω प्रतिरोध का धारामापी 10 mA पर पूर्ण विक्षेप देता है। इसे 60 mA परास के अमीटर में बदलने हेतु कितना शंट प्रतिरोध चाहिए?"
+      },
+      "options": [
+        {
+          "en": "20 Ω",
+          "hi": "20 Ω"
+        },
+        {
+          "en": "8 Ω",
+          "hi": "8 Ω"
+        },
+        {
+          "en": "6 Ω",
+          "hi": "6 Ω"
+        },
+        {
+          "en": "4 Ω",
+          "hi": "4 Ω"
+        }
+      ]
+    },
+    {
+      "id": "physics-moving-charges-and-magnetism_Q125",
+      "difficulty": "Medium",
+      "topic": "Cyclotron Motion",
+      "subtopic": "Radius Velocity Scaling",
+      "question": {
+        "en": "A charged particle enters a uniform magnetic field with radius 13 cm during a textbook benchmark exercise. If its speed is multiplied by 5 at the same field B, what is the new radius?",
+        "hi": "एक पाठ्यपुस्तक मानक अभ्यास के दौरान एक आवेशित कण समरूप चुंबकीय क्षेत्र में 13 cm त्रिज्या का वृत्त बनाता है। समान क्षेत्र B में इसकी चाल 5 गुनी करने पर नई त्रिज्या क्या होगी?"
+      },
+      "options": [
+        {
+          "en": "65 cm",
+          "hi": "65 cm"
+        },
+        {
+          "en": "13 cm",
+          "hi": "13 cm"
+        },
+        {
+          "en": "18 cm",
+          "hi": "18 cm"
+        },
+        {
+          "en": "325 cm",
+          "hi": "325 cm"
+        }
+      ]
+    },
+    {
+      "id": "physics-moving-charges-and-magnetism_Q126",
+      "difficulty": "Pro Max",
+      "topic": "Galvanometer",
+      "subtopic": "Voltmeter Multiplier",
+      "question": {
+        "en": "A galvanometer (G = 30 Ω, I_g = 5 mA) is converted into a 15 V voltmeter in a diagnostic sensor test. What series resistance is required?",
+        "hi": "एक नैदानिक संवेदक परीक्षण में एक धारामापी (G = 30 Ω, I_g = 5 mA) को 15 V के वोल्टमीटर में बदलना है। आवश्यक श्रेणी प्रतिरोध ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "3000 Ω",
+          "hi": "3000 Ω"
+        },
+        {
+          "en": "2870 Ω",
+          "hi": "2870 Ω"
+        },
+        {
+          "en": "90 Ω",
+          "hi": "90 Ω"
+        },
+        {
+          "en": "2970 Ω",
+          "hi": "2970 Ω"
+        }
+      ]
+    },
+    {
+      "id": "physics-moving-charges-and-magnetism_Q127",
+      "difficulty": "Easy",
+      "topic": "Magnetic Force",
+      "subtopic": "Current-Carrying Wire",
+      "question": {
+        "en": "A straight wire of length 0.7 m carrying 7 A sits perpendicular to a 0.5 T uniform magnetic field across a calibrated measurement zone. Find the magnetic force on the wire.",
+        "hi": "एक अंशांकित मापन क्षेत्र में 0.7 m लंबाई का सीधा तार जिसमें 7 A धारा बह रही है, 0.5 T समरूप चुंबकीय क्षेत्र के लंबवत रखा है। तार पर चुंबकीय बल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "4.90 N",
+          "hi": "4.90 N"
+        },
+        {
+          "en": "2.45 N",
+          "hi": "2.45 N"
+        },
+        {
+          "en": "1.23 N",
+          "hi": "1.23 N"
+        },
+        {
+          "en": "3.45 N",
+          "hi": "3.45 N"
+        }
+      ]
+    },
+    {
+      "id": "physics-moving-charges-and-magnetism_Q128",
+      "difficulty": "Easy",
+      "topic": "Lorentz Force",
+      "subtopic": "Velocity Selector",
+      "question": {
+        "en": "In a crossed-field velocity selector under ambient laboratory conditions with E = 2500 V/m and B = 0.5 T, what speed passes undeflected?",
+        "hi": "परिवेशी प्रयोगशाला परिस्थितियों में लंबवत विद्युत व चुंबकीय क्षेत्र वाले वेग चयनक में E = 2500 V/m और B = 0.5 T है। बिना विक्षेपित हुए कौन सी चाल पार निकलेगी?"
+      },
+      "options": [
+        {
+          "en": "2500 m/s",
+          "hi": "2500 m/s"
+        },
+        {
+          "en": "10000 m/s",
+          "hi": "10000 m/s"
+        },
+        {
+          "en": "5000 m/s",
+          "hi": "5000 m/s"
+        },
+        {
+          "en": "5500 m/s",
+          "hi": "5500 m/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-moving-charges-and-magnetism_Q129",
+      "difficulty": "Medium",
+      "topic": "Biot-Savart Law",
+      "subtopic": "Circular Loop Center",
+      "question": {
+        "en": "A circular coil of 1 turn and radius 1 m carries a steady current of 12 A during a standard NCERT verification. Express the magnetic field at its center in terms of μ₀.",
+        "hi": "एक मानक NCERT सत्यापन के दौरान 1 m त्रिज्या की एक फेरे वाली वृत्ताकार कुंडली में 12 A धारा प्रवाहित हो रही है। केंद्र पर चुंबकीय क्षेत्र μ₀ के पदों में ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "12 μ₀ T",
+          "hi": "12 μ₀ T"
+        },
+        {
+          "en": "6 μ₀ T",
+          "hi": "6 μ₀ T"
+        },
+        {
+          "en": "3 μ₀ T",
+          "hi": "3 μ₀ T"
+        },
+        {
+          "en": "7 μ₀ T",
+          "hi": "7 μ₀ T"
+        }
+      ]
+    },
+    {
+      "id": "physics-moving-charges-and-magnetism_Q130",
+      "difficulty": "Medium",
+      "topic": "Magnetic Dipole",
+      "subtopic": "Coil Dipole Moment",
+      "question": {
+        "en": "A planar coil of 70 turns and area 5 × 10⁻² m² carries 5 A on a rigid steel mounting frame. Calculate the magnitude of its magnetic dipole moment.",
+        "hi": "एक दृढ़ इस्पात माउंटिंग फ्रेम पर 70 फेरों और 5 × 10⁻² m² क्षेत्रफल वाली समतल कुंडली में 5 A धारा बहती है। इसका चुंबकीय द्विध्रुव आघूर्ण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "35.00 A·m²",
+          "hi": "35.00 A·m²"
+        },
+        {
+          "en": "17.50 A·m²",
+          "hi": "17.50 A·m²"
+        },
+        {
+          "en": "8.75 A·m²",
+          "hi": "8.75 A·m²"
+        },
+        {
+          "en": "18.50 A·m²",
+          "hi": "18.50 A·m²"
+        }
+      ]
+    },
+    {
+      "id": "physics-moving-charges-and-magnetism_Q131",
+      "difficulty": "Medium",
+      "topic": "Magnetic Torque",
+      "subtopic": "Coil in Uniform Field",
+      "question": {
+        "en": "A coil of magnetic moment 16 A·m² is oriented at 30° to a uniform 0.5 T field inside a temperature-regulated hood. Find the restoring torque acting on it.",
+        "hi": "एक ताप-नियंत्रित हुड के भीतर 16 A·m² चुंबकीय आघूर्ण वाली कुंडली 0.5 T के समरूप क्षेत्र से 30° कोण पर रखी है। इस पर लगने वाला बल-आघूर्ण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "8.00 N·m",
+          "hi": "8.00 N·m"
+        },
+        {
+          "en": "4.00 N·m",
+          "hi": "4.00 N·m"
+        },
+        {
+          "en": "12.00 N·m",
+          "hi": "12.00 N·m"
+        },
+        {
+          "en": "4.50 N·m",
+          "hi": "4.50 N·m"
+        }
+      ]
+    },
+    {
+      "id": "physics-moving-charges-and-magnetism_Q132",
+      "difficulty": "Hard",
+      "topic": "Galvanometer",
+      "subtopic": "Ammeter Shunt",
+      "question": {
+        "en": "A galvanometer of resistance 35 Ω gives full-scale deflection at 10 mA. What shunt resistance converts it into an ammeter of range 60 mA using an automated optical tracker?",
+        "hi": "एक स्वचालित प्रकाशिक ट्रैकर का उपयोग करके 35 Ω प्रतिरोध का धारामापी 10 mA पर पूर्ण विक्षेप देता है। इसे 60 mA परास के अमीटर में बदलने हेतु कितना शंट प्रतिरोध चाहिए?"
+      },
+      "options": [
+        {
+          "en": "35 Ω",
+          "hi": "35 Ω"
+        },
+        {
+          "en": "7 Ω",
+          "hi": "7 Ω"
+        },
+        {
+          "en": "14 Ω",
+          "hi": "14 Ω"
+        },
+        {
+          "en": "9 Ω",
+          "hi": "9 Ω"
+        }
+      ]
+    },
+    {
+      "id": "physics-moving-charges-and-magnetism_Q133",
+      "difficulty": "Medium",
+      "topic": "Cyclotron Motion",
+      "subtopic": "Radius Velocity Scaling",
+      "question": {
+        "en": "A charged particle enters a uniform magnetic field with radius 13 cm along a smooth parabolic guideway. If its speed is multiplied by 5 at the same field B, what is the new radius?",
+        "hi": "एक चिकने परवलयाकार गाइडवे के अनुदिश एक आवेशित कण समरूप चुंबकीय क्षेत्र में 13 cm त्रिज्या का वृत्त बनाता है। समान क्षेत्र B में इसकी चाल 5 गुनी करने पर नई त्रिज्या क्या होगी?"
+      },
+      "options": [
+        {
+          "en": "65 cm",
+          "hi": "65 cm"
+        },
+        {
+          "en": "13 cm",
+          "hi": "13 cm"
+        },
+        {
+          "en": "18 cm",
+          "hi": "18 cm"
+        },
+        {
+          "en": "325 cm",
+          "hi": "325 cm"
+        }
+      ]
+    },
+    {
+      "id": "physics-moving-charges-and-magnetism_Q134",
+      "difficulty": "Pro Max",
+      "topic": "Galvanometer",
+      "subtopic": "Voltmeter Multiplier",
+      "question": {
+        "en": "A galvanometer (G = 40 Ω, I_g = 5 mA) is converted into a 5 V voltmeter within an undergraduate mechanics lab. What series resistance is required?",
+        "hi": "एक स्नातक यांत्रिकी प्रयोगशाला के भीतर एक धारामापी (G = 40 Ω, I_g = 5 mA) को 5 V के वोल्टमीटर में बदलना है। आवश्यक श्रेणी प्रतिरोध ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "960 Ω",
+          "hi": "960 Ω"
+        },
+        {
+          "en": "1000 Ω",
+          "hi": "1000 Ω"
+        },
+        {
+          "en": "860 Ω",
+          "hi": "860 Ω"
+        },
+        {
+          "en": "40 Ω",
+          "hi": "40 Ω"
+        }
+      ]
+    },
+    {
+      "id": "physics-moving-charges-and-magnetism_Q135",
+      "difficulty": "Easy",
+      "topic": "Magnetic Force",
+      "subtopic": "Current-Carrying Wire",
+      "question": {
+        "en": "A straight wire of length 0.9 m carrying 7 A sits perpendicular to a 0.3 T uniform magnetic field during a competitive mock drill. Find the magnetic force on the wire.",
+        "hi": "एक प्रतियोगी मॉक अभ्यास के दौरान 0.9 m लंबाई का सीधा तार जिसमें 7 A धारा बह रही है, 0.3 T समरूप चुंबकीय क्षेत्र के लंबवत रखा है। तार पर चुंबकीय बल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "1.89 N",
+          "hi": "1.89 N"
+        },
+        {
+          "en": "3.78 N",
+          "hi": "3.78 N"
+        },
+        {
+          "en": "0.94 N",
+          "hi": "0.94 N"
+        },
+        {
+          "en": "2.89 N",
+          "hi": "2.89 N"
+        }
+      ]
+    },
+    {
+      "id": "physics-moving-charges-and-magnetism_Q136",
+      "difficulty": "Easy",
+      "topic": "Lorentz Force",
+      "subtopic": "Velocity Selector",
+      "question": {
+        "en": "In a crossed-field velocity selector with a digital strobe timer with E = 3500 V/m and B = 0.7 T, what speed passes undeflected?",
+        "hi": "एक डिजिटल स्ट्रोब टाइमर के साथ लंबवत विद्युत व चुंबकीय क्षेत्र वाले वेग चयनक में E = 3500 V/m और B = 0.7 T है। बिना विक्षेपित हुए कौन सी चाल पार निकलेगी?"
+      },
+      "options": [
+        {
+          "en": "2500 m/s",
+          "hi": "2500 m/s"
+        },
+        {
+          "en": "10000 m/s",
+          "hi": "10000 m/s"
+        },
+        {
+          "en": "5000 m/s",
+          "hi": "5000 m/s"
+        },
+        {
+          "en": "5500 m/s",
+          "hi": "5500 m/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-moving-charges-and-magnetism_Q137",
+      "difficulty": "Medium",
+      "topic": "Magnetic Dipole",
+      "subtopic": "Coil Dipole Moment",
+      "question": {
+        "en": "A planar coil of 30 turns and area 5 × 10⁻² m² carries 5 A in a closed cylindrical vessel. Calculate the magnitude of its magnetic dipole moment.",
+        "hi": "एक बंद बेलनाकार पात्र में 30 फेरों और 5 × 10⁻² m² क्षेत्रफल वाली समतल कुंडली में 5 A धारा बहती है। इसका चुंबकीय द्विध्रुव आघूर्ण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "15.00 A·m²",
+          "hi": "15.00 A·m²"
+        },
+        {
+          "en": "7.50 A·m²",
+          "hi": "7.50 A·m²"
+        },
+        {
+          "en": "3.75 A·m²",
+          "hi": "3.75 A·m²"
+        },
+        {
+          "en": "8.50 A·m²",
+          "hi": "8.50 A·m²"
+        }
+      ]
+    },
+    {
+      "id": "physics-moving-charges-and-magnetism_Q138",
+      "difficulty": "Medium",
+      "topic": "Magnetic Torque",
+      "subtopic": "Coil in Uniform Field",
+      "question": {
+        "en": "A coil of magnetic moment 4 A·m² is oriented at 30° to a uniform 0.5 T field on a friction-compensated track. Find the restoring torque acting on it.",
+        "hi": "एक घर्षण-क्षतिपूर्त पथ पर 4 A·m² चुंबकीय आघूर्ण वाली कुंडली 0.5 T के समरूप क्षेत्र से 30° कोण पर रखी है। इस पर लगने वाला बल-आघूर्ण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "2.00 N·m",
+          "hi": "2.00 N·m"
+        },
+        {
+          "en": "3.00 N·m",
+          "hi": "3.00 N·m"
+        },
+        {
+          "en": "1.50 N·m",
+          "hi": "1.50 N·m"
+        },
+        {
+          "en": "1.00 N·m",
+          "hi": "1.00 N·m"
+        }
+      ]
+    },
+    {
+      "id": "physics-moving-charges-and-magnetism_Q139",
+      "difficulty": "Hard",
+      "topic": "Galvanometer",
+      "subtopic": "Ammeter Shunt",
+      "question": {
+        "en": "A galvanometer of resistance 30 Ω gives full-scale deflection at 10 mA. What shunt resistance converts it into an ammeter of range 70 mA in a kinematics lab apparatus?",
+        "hi": "एक गतिकी प्रयोगशाला उपकरण में 30 Ω प्रतिरोध का धारामापी 10 mA पर पूर्ण विक्षेप देता है। इसे 70 mA परास के अमीटर में बदलने हेतु कितना शंट प्रतिरोध चाहिए?"
+      },
+      "options": [
+        {
+          "en": "5 Ω",
+          "hi": "5 Ω"
+        },
+        {
+          "en": "30 Ω",
+          "hi": "30 Ω"
+        },
+        {
+          "en": "10 Ω",
+          "hi": "10 Ω"
+        },
+        {
+          "en": "7 Ω",
+          "hi": "7 Ω"
+        }
+      ]
+    },
+    {
+      "id": "physics-moving-charges-and-magnetism_Q140",
+      "difficulty": "Medium",
+      "topic": "Cyclotron Motion",
+      "subtopic": "Radius Velocity Scaling",
+      "question": {
+        "en": "A charged particle enters a uniform magnetic field with radius 14 cm during a ballistic range measurement. If its speed is multiplied by 2 at the same field B, what is the new radius?",
+        "hi": "एक प्रक्षेप्य परास मापन के दौरान एक आवेशित कण समरूप चुंबकीय क्षेत्र में 14 cm त्रिज्या का वृत्त बनाता है। समान क्षेत्र B में इसकी चाल 2 गुनी करने पर नई त्रिज्या क्या होगी?"
+      },
+      "options": [
+        {
+          "en": "14 cm",
+          "hi": "14 cm"
+        },
+        {
+          "en": "7 cm",
+          "hi": "7 cm"
+        },
+        {
+          "en": "28 cm",
+          "hi": "28 cm"
+        },
+        {
+          "en": "56 cm",
+          "hi": "56 cm"
+        }
+      ]
+    },
+    {
+      "id": "physics-moving-charges-and-magnetism_Q141",
+      "difficulty": "Pro Max",
+      "topic": "Galvanometer",
+      "subtopic": "Voltmeter Multiplier",
+      "question": {
+        "en": "A galvanometer (G = 50 Ω, I_g = 2 mA) is converted into a 10 V voltmeter on a frictionless horizontal bench. What series resistance is required?",
+        "hi": "एक घर्षणरहित क्षैतिज बेंच पर एक धारामापी (G = 50 Ω, I_g = 2 mA) को 10 V के वोल्टमीटर में बदलना है। आवश्यक श्रेणी प्रतिरोध ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "4950 Ω",
+          "hi": "4950 Ω"
+        },
+        {
+          "en": "5000 Ω",
+          "hi": "5000 Ω"
+        },
+        {
+          "en": "4850 Ω",
+          "hi": "4850 Ω"
+        },
+        {
+          "en": "250 Ω",
+          "hi": "250 Ω"
+        }
+      ]
+    },
+    {
+      "id": "physics-moving-charges-and-magnetism_Q142",
+      "difficulty": "Easy",
+      "topic": "Magnetic Force",
+      "subtopic": "Current-Carrying Wire",
+      "question": {
+        "en": "A straight wire of length 0.5 m carrying 8 A sits perpendicular to a 0.6 T uniform magnetic field in an aerospace trajectory simulation. Find the magnetic force on the wire.",
+        "hi": "एक एयरोस्पेस प्रक्षेपवक्र सिमुलेशन में 0.5 m लंबाई का सीधा तार जिसमें 8 A धारा बह रही है, 0.6 T समरूप चुंबकीय क्षेत्र के लंबवत रखा है। तार पर चुंबकीय बल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "4.80 N",
+          "hi": "4.80 N"
+        },
+        {
+          "en": "2.40 N",
+          "hi": "2.40 N"
+        },
+        {
+          "en": "1.20 N",
+          "hi": "1.20 N"
+        },
+        {
+          "en": "3.40 N",
+          "hi": "3.40 N"
+        }
+      ]
+    },
+    {
+      "id": "physics-moving-charges-and-magnetism_Q143",
+      "difficulty": "Easy",
+      "topic": "Lorentz Force",
+      "subtopic": "Velocity Selector",
+      "question": {
+        "en": "In a crossed-field velocity selector within a vacuum chamber setup with E = 1800 V/m and B = 0.3 T, what speed passes undeflected?",
+        "hi": "एक निर्वात कक्ष व्यवस्था के भीतर लंबवत विद्युत व चुंबकीय क्षेत्र वाले वेग चयनक में E = 1800 V/m और B = 0.3 T है। बिना विक्षेपित हुए कौन सी चाल पार निकलेगी?"
+      },
+      "options": [
+        {
+          "en": "3000 m/s",
+          "hi": "3000 m/s"
+        },
+        {
+          "en": "12000 m/s",
+          "hi": "12000 m/s"
+        },
+        {
+          "en": "6000 m/s",
+          "hi": "6000 m/s"
+        },
+        {
+          "en": "6500 m/s",
+          "hi": "6500 m/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-moving-charges-and-magnetism_Q144",
+      "difficulty": "Medium",
+      "topic": "Biot-Savart Law",
+      "subtopic": "Circular Loop Center",
+      "question": {
+        "en": "A circular coil of 1 turn and radius 2 m carries a steady current of 18 A during a rigid-body dynamics trial. Express the magnetic field at its center in terms of μ₀.",
+        "hi": "एक दृढ़-पिंड गतिकी परीक्षण के दौरान 2 m त्रिज्या की एक फेरे वाली वृत्ताकार कुंडली में 18 A धारा प्रवाहित हो रही है। केंद्र पर चुंबकीय क्षेत्र μ₀ के पदों में ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "9/2 μ₀ T",
+          "hi": "9/2 μ₀ T"
+        },
+        {
+          "en": "9 μ₀ T",
+          "hi": "9 μ₀ T"
+        },
+        {
+          "en": "9/4 μ₀ T",
+          "hi": "9/4 μ₀ T"
+        },
+        {
+          "en": "11/2 μ₀ T",
+          "hi": "11/2 μ₀ T"
+        }
+      ]
+    },
+    {
+      "id": "physics-moving-charges-and-magnetism_Q145",
+      "difficulty": "Medium",
+      "topic": "Magnetic Dipole",
+      "subtopic": "Coil Dipole Moment",
+      "question": {
+        "en": "A planar coil of 50 turns and area 5 × 10⁻² m² carries 6 A in a precision calorimetry rig. Calculate the magnitude of its magnetic dipole moment.",
+        "hi": "एक सटीक ऊष्मामिति रिग में 50 फेरों और 5 × 10⁻² m² क्षेत्रफल वाली समतल कुंडली में 6 A धारा बहती है। इसका चुंबकीय द्विध्रुव आघूर्ण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "30.00 A·m²",
+          "hi": "30.00 A·m²"
+        },
+        {
+          "en": "7.50 A·m²",
+          "hi": "7.50 A·m²"
+        },
+        {
+          "en": "15.00 A·m²",
+          "hi": "15.00 A·m²"
+        },
+        {
+          "en": "16.00 A·m²",
+          "hi": "16.00 A·m²"
+        }
+      ]
+    },
+    {
+      "id": "physics-moving-charges-and-magnetism_Q146",
+      "difficulty": "Hard",
+      "topic": "Galvanometer",
+      "subtopic": "Ammeter Shunt",
+      "question": {
+        "en": "A galvanometer of resistance 48 Ω gives full-scale deflection at 10 mA. What shunt resistance converts it into an ammeter of range 70 mA on an optical bench alignment?",
+        "hi": "एक प्रकाशिक बेंच संरेखण पर 48 Ω प्रतिरोध का धारामापी 10 mA पर पूर्ण विक्षेप देता है। इसे 70 mA परास के अमीटर में बदलने हेतु कितना शंट प्रतिरोध चाहिए?"
+      },
+      "options": [
+        {
+          "en": "8 Ω",
+          "hi": "8 Ω"
+        },
+        {
+          "en": "48 Ω",
+          "hi": "48 Ω"
+        },
+        {
+          "en": "16 Ω",
+          "hi": "16 Ω"
+        },
+        {
+          "en": "10 Ω",
+          "hi": "10 Ω"
+        }
+      ]
+    },
+    {
+      "id": "physics-moving-charges-and-magnetism_Q147",
+      "difficulty": "Medium",
+      "topic": "Cyclotron Motion",
+      "subtopic": "Radius Velocity Scaling",
+      "question": {
+        "en": "A charged particle enters a uniform magnetic field with radius 14 cm in a rotational inertia experiment. If its speed is multiplied by 2 at the same field B, what is the new radius?",
+        "hi": "एक घूर्णी जड़त्व प्रयोग में एक आवेशित कण समरूप चुंबकीय क्षेत्र में 14 cm त्रिज्या का वृत्त बनाता है। समान क्षेत्र B में इसकी चाल 2 गुनी करने पर नई त्रिज्या क्या होगी?"
+      },
+      "options": [
+        {
+          "en": "14 cm",
+          "hi": "14 cm"
+        },
+        {
+          "en": "28 cm",
+          "hi": "28 cm"
+        },
+        {
+          "en": "7 cm",
+          "hi": "7 cm"
+        },
+        {
+          "en": "56 cm",
+          "hi": "56 cm"
+        }
+      ]
+    },
+    {
+      "id": "physics-moving-charges-and-magnetism_Q148",
+      "difficulty": "Pro Max",
+      "topic": "Galvanometer",
+      "subtopic": "Voltmeter Multiplier",
+      "question": {
+        "en": "A galvanometer (G = 30 Ω, I_g = 2 mA) is converted into a 6 V voltmeter during a thermodynamic cycle run. What series resistance is required?",
+        "hi": "एक ऊष्मागतिक चक्र संचालन के दौरान एक धारामापी (G = 30 Ω, I_g = 2 mA) को 6 V के वोल्टमीटर में बदलना है। आवश्यक श्रेणी प्रतिरोध ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "3000 Ω",
+          "hi": "3000 Ω"
+        },
+        {
+          "en": "2870 Ω",
+          "hi": "2870 Ω"
+        },
+        {
+          "en": "2970 Ω",
+          "hi": "2970 Ω"
+        },
+        {
+          "en": "90 Ω",
+          "hi": "90 Ω"
+        }
+      ]
+    },
+    {
+      "id": "physics-moving-charges-and-magnetism_Q149",
+      "difficulty": "Easy",
+      "topic": "Magnetic Force",
+      "subtopic": "Current-Carrying Wire",
+      "question": {
+        "en": "A straight wire of length 0.7 m carrying 8 A sits perpendicular to a 0.4 T uniform magnetic field inside a Helmholtz coil assembly. Find the magnetic force on the wire.",
+        "hi": "एक हेल्महोल्ट्ज़ कुंडली असेंबली के अंदर 0.7 m लंबाई का सीधा तार जिसमें 8 A धारा बह रही है, 0.4 T समरूप चुंबकीय क्षेत्र के लंबवत रखा है। तार पर चुंबकीय बल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "4.48 N",
+          "hi": "4.48 N"
+        },
+        {
+          "en": "1.12 N",
+          "hi": "1.12 N"
+        },
+        {
+          "en": "3.24 N",
+          "hi": "3.24 N"
+        },
+        {
+          "en": "2.24 N",
+          "hi": "2.24 N"
+        }
+      ]
+    },
+    {
+      "id": "physics-moving-charges-and-magnetism_Q150",
+      "difficulty": "Easy",
+      "topic": "Lorentz Force",
+      "subtopic": "Velocity Selector",
+      "question": {
+        "en": "In a crossed-field velocity selector in a Faraday induction demonstration with E = 3000 V/m and B = 0.5 T, what speed passes undeflected?",
+        "hi": "एक फैराडे प्रेरण प्रदर्शन में लंबवत विद्युत व चुंबकीय क्षेत्र वाले वेग चयनक में E = 3000 V/m और B = 0.5 T है। बिना विक्षेपित हुए कौन सी चाल पार निकलेगी?"
+      },
+      "options": [
+        {
+          "en": "3000 m/s",
+          "hi": "3000 m/s"
+        },
+        {
+          "en": "12000 m/s",
+          "hi": "12000 m/s"
+        },
+        {
+          "en": "6000 m/s",
+          "hi": "6000 m/s"
+        },
+        {
+          "en": "6500 m/s",
+          "hi": "6500 m/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-moving-charges-and-magnetism_Q151",
+      "difficulty": "Very Hard",
+      "question": {
+        "en": "A charged particle enters a uniform magnetic field B at an angle of 60° to the field direction, tracing a helix of radius r and pitch p. Find the ratio p/r.",
+        "hi": "एक आवेशित कण एकसमान चुंबकीय क्षेत्र B में क्षेत्र की दिशा से 60° कोण पर प्रवेश कर r त्रिज्या और p पिच का कुंडलिनी (helix) पथ बनाता है। अनुपात p/r ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "π/√3",
+          "hi": "π/√3"
+        },
+        {
+          "en": "2π",
+          "hi": "2π"
+        },
+        {
+          "en": "2π√3",
+          "hi": "2π√3"
+        },
+        {
+          "en": "2π/√3",
+          "hi": "2π/√3"
+        }
+      ]
+    },
+    {
+      "id": "physics-moving-charges-and-magnetism_Q152",
+      "difficulty": "Very Hard",
+      "question": {
+        "en": "A long straight wire carrying 100 A is fixed horizontally. Another parallel wire of linear mass density 0.01 kg/m is suspended 2 cm directly above it by magnetic repulsion (g = 10 m/s²). Find the current in the upper wire.",
+        "hi": "100 A धारा वाला एक लंबा सीधा तार क्षैतिज रूप से स्थिर है। इसके ठीक 2 cm ऊपर 0.01 kg/m रैखिक द्रव्यमान घनत्व वाला एक अन्य समानांतर तार चुंबकीय प्रतिकर्षण द्वारा संतुलित है (g = 10 m/s²)। ऊपरी तार में धारा ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "75 A",
+          "hi": "75 A"
+        },
+        {
+          "en": "50 A",
+          "hi": "50 A"
+        },
+        {
+          "en": "100 A",
+          "hi": "100 A"
+        },
+        {
+          "en": "125 A",
+          "hi": "125 A"
+        }
+      ]
+    },
+    {
+      "id": "physics-moving-charges-and-magnetism_Q153",
+      "difficulty": "Medium",
+      "topic": "Biot-Savart Law",
+      "subtopic": "Circular Loop Center",
+      "question": {
+        "en": "A circular coil of 1 turn and radius 5 m carries a steady current of 6 A with a thin glass lens system. Express the magnetic field at its center in terms of μ₀.",
+        "hi": "एक पतले कांच के लेंस तंत्र के साथ 5 m त्रिज्या की एक फेरे वाली वृत्ताकार कुंडली में 6 A धारा प्रवाहित हो रही है। केंद्र पर चुंबकीय क्षेत्र μ₀ के पदों में ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "6/5 μ₀ T",
+          "hi": "6/5 μ₀ T"
+        },
+        {
+          "en": "3/10 μ₀ T",
+          "hi": "3/10 μ₀ T"
+        },
+        {
+          "en": "8/5 μ₀ T",
+          "hi": "8/5 μ₀ T"
+        },
+        {
+          "en": "3/5 μ₀ T",
+          "hi": "3/5 μ₀ T"
+        }
+      ]
+    },
+    {
+      "id": "physics-moving-charges-and-magnetism_Q154",
+      "difficulty": "Medium",
+      "topic": "Magnetic Torque",
+      "subtopic": "Coil in Uniform Field",
+      "question": {
+        "en": "A coil of magnetic moment 8 A·m² is oriented at 30° to a uniform 0.6 T field for an Olympiad physics problem. Find the restoring torque acting on it.",
+        "hi": "एक ओलंपियाड भौतिकी प्रश्न के लिए 8 A·m² चुंबकीय आघूर्ण वाली कुंडली 0.6 T के समरूप क्षेत्र से 30° कोण पर रखी है। इस पर लगने वाला बल-आघूर्ण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "2.40 N·m",
+          "hi": "2.40 N·m"
+        },
+        {
+          "en": "4.80 N·m",
+          "hi": "4.80 N·m"
+        },
+        {
+          "en": "7.20 N·m",
+          "hi": "7.20 N·m"
+        },
+        {
+          "en": "2.90 N·m",
+          "hi": "2.90 N·m"
+        }
+      ]
+    },
+    {
+      "id": "physics-moving-charges-and-magnetism_Q155",
+      "difficulty": "Hard",
+      "topic": "Galvanometer",
+      "subtopic": "Ammeter Shunt",
+      "question": {
+        "en": "A galvanometer of resistance 36 Ω gives full-scale deflection at 10 mA. What shunt resistance converts it into an ammeter of range 70 mA in a JEE Main mechanics setup?",
+        "hi": "एक JEE Main यांत्रिकी व्यवस्था में 36 Ω प्रतिरोध का धारामापी 10 mA पर पूर्ण विक्षेप देता है। इसे 70 mA परास के अमीटर में बदलने हेतु कितना शंट प्रतिरोध चाहिए?"
+      },
+      "options": [
+        {
+          "en": "36 Ω",
+          "hi": "36 Ω"
+        },
+        {
+          "en": "12 Ω",
+          "hi": "12 Ω"
+        },
+        {
+          "en": "6 Ω",
+          "hi": "6 Ω"
+        },
+        {
+          "en": "8 Ω",
+          "hi": "8 Ω"
+        }
+      ]
+    },
+    {
+      "id": "physics-moving-charges-and-magnetism_Q156",
+      "difficulty": "Medium",
+      "topic": "Cyclotron Motion",
+      "subtopic": "Radius Velocity Scaling",
+      "question": {
+        "en": "A charged particle enters a uniform magnetic field with radius 14 cm during a high-precision sensor calibration. If its speed is multiplied by 2 at the same field B, what is the new radius?",
+        "hi": "एक उच्च-सटीकता संवेदक अंशांकन के दौरान एक आवेशित कण समरूप चुंबकीय क्षेत्र में 14 cm त्रिज्या का वृत्त बनाता है। समान क्षेत्र B में इसकी चाल 2 गुनी करने पर नई त्रिज्या क्या होगी?"
+      },
+      "options": [
+        {
+          "en": "28 cm",
+          "hi": "28 cm"
+        },
+        {
+          "en": "14 cm",
+          "hi": "14 cm"
+        },
+        {
+          "en": "7 cm",
+          "hi": "7 cm"
+        },
+        {
+          "en": "56 cm",
+          "hi": "56 cm"
+        }
+      ]
+    },
+    {
+      "id": "physics-moving-charges-and-magnetism_Q157",
+      "difficulty": "Pro Max",
+      "topic": "Galvanometer",
+      "subtopic": "Voltmeter Multiplier",
+      "question": {
+        "en": "A galvanometer (G = 40 Ω, I_g = 2 mA) is converted into a 12 V voltmeter on a low-friction air track. What series resistance is required?",
+        "hi": "एक अल्प-घर्षण वायु पथ पर एक धारामापी (G = 40 Ω, I_g = 2 mA) को 12 V के वोल्टमीटर में बदलना है। आवश्यक श्रेणी प्रतिरोध ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "6000 Ω",
+          "hi": "6000 Ω"
+        },
+        {
+          "en": "5960 Ω",
+          "hi": "5960 Ω"
+        },
+        {
+          "en": "5860 Ω",
+          "hi": "5860 Ω"
+        },
+        {
+          "en": "240 Ω",
+          "hi": "240 Ω"
+        }
+      ]
+    },
+    {
+      "id": "physics-moving-charges-and-magnetism_Q158",
+      "difficulty": "Easy",
+      "topic": "Magnetic Force",
+      "subtopic": "Current-Carrying Wire",
+      "question": {
+        "en": "A straight wire of length 0.9 m carrying 8 A sits perpendicular to a 0.2 T uniform magnetic field in an evacuated glass tube. Find the magnetic force on the wire.",
+        "hi": "एक निर्वातित कांच की नली में 0.9 m लंबाई का सीधा तार जिसमें 8 A धारा बह रही है, 0.2 T समरूप चुंबकीय क्षेत्र के लंबवत रखा है। तार पर चुंबकीय बल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "2.88 N",
+          "hi": "2.88 N"
+        },
+        {
+          "en": "1.44 N",
+          "hi": "1.44 N"
+        },
+        {
+          "en": "0.72 N",
+          "hi": "0.72 N"
+        },
+        {
+          "en": "2.44 N",
+          "hi": "2.44 N"
+        }
+      ]
+    },
+    {
+      "id": "physics-moving-charges-and-magnetism_Q159",
+      "difficulty": "Easy",
+      "topic": "Lorentz Force",
+      "subtopic": "Velocity Selector",
+      "question": {
+        "en": "In a crossed-field velocity selector across a uniform field region with E = 4200 V/m and B = 0.7 T, what speed passes undeflected?",
+        "hi": "एक समरूप क्षेत्र प्रदेश में लंबवत विद्युत व चुंबकीय क्षेत्र वाले वेग चयनक में E = 4200 V/m और B = 0.7 T है। बिना विक्षेपित हुए कौन सी चाल पार निकलेगी?"
+      },
+      "options": [
+        {
+          "en": "3000 m/s",
+          "hi": "3000 m/s"
+        },
+        {
+          "en": "6000 m/s",
+          "hi": "6000 m/s"
+        },
+        {
+          "en": "12000 m/s",
+          "hi": "12000 m/s"
+        },
+        {
+          "en": "6500 m/s",
+          "hi": "6500 m/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-moving-charges-and-magnetism_Q160",
+      "difficulty": "Medium",
+      "topic": "Magnetic Dipole",
+      "subtopic": "Coil Dipole Moment",
+      "question": {
+        "en": "A planar coil of 30 turns and area 5 × 10⁻² m² carries 6 A in a multi-stage experimental setup. Calculate the magnitude of its magnetic dipole moment.",
+        "hi": "एक बहु-चरणीय प्रायोगिक व्यवस्था में 30 फेरों और 5 × 10⁻² m² क्षेत्रफल वाली समतल कुंडली में 6 A धारा बहती है। इसका चुंबकीय द्विध्रुव आघूर्ण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "18.00 A·m²",
+          "hi": "18.00 A·m²"
+        },
+        {
+          "en": "4.50 A·m²",
+          "hi": "4.50 A·m²"
+        },
+        {
+          "en": "9.00 A·m²",
+          "hi": "9.00 A·m²"
+        },
+        {
+          "en": "10.00 A·m²",
+          "hi": "10.00 A·m²"
+        }
+      ]
+    },
+    {
+      "id": "physics-moving-charges-and-magnetism_Q161",
+      "difficulty": "Medium",
+      "topic": "Cyclotron Motion",
+      "subtopic": "Radius Velocity Scaling",
+      "question": {
+        "en": "A charged particle enters a uniform magnetic field with radius 14 cm along a calibrated metric scale. If its speed is multiplied by 2 at the same field B, what is the new radius?",
+        "hi": "एक अंशांकित मीट्रिक पैमाने के अनुदिश एक आवेशित कण समरूप चुंबकीय क्षेत्र में 14 cm त्रिज्या का वृत्त बनाता है। समान क्षेत्र B में इसकी चाल 2 गुनी करने पर नई त्रिज्या क्या होगी?"
+      },
+      "options": [
+        {
+          "en": "14 cm",
+          "hi": "14 cm"
+        },
+        {
+          "en": "7 cm",
+          "hi": "7 cm"
+        },
+        {
+          "en": "56 cm",
+          "hi": "56 cm"
+        },
+        {
+          "en": "28 cm",
+          "hi": "28 cm"
+        }
+      ]
+    },
+    {
+      "id": "physics-moving-charges-and-magnetism_Q162",
+      "difficulty": "Pro Max",
+      "topic": "Galvanometer",
+      "subtopic": "Voltmeter Multiplier",
+      "question": {
+        "en": "A galvanometer (G = 50 Ω, I_g = 2 mA) is converted into a 8 V voltmeter in a university physics demonstration. What series resistance is required?",
+        "hi": "एक विश्वविद्यालय भौतिकी प्रदर्शन में एक धारामापी (G = 50 Ω, I_g = 2 mA) को 8 V के वोल्टमीटर में बदलना है। आवश्यक श्रेणी प्रतिरोध ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "4000 Ω",
+          "hi": "4000 Ω"
+        },
+        {
+          "en": "3850 Ω",
+          "hi": "3850 Ω"
+        },
+        {
+          "en": "3950 Ω",
+          "hi": "3950 Ω"
+        },
+        {
+          "en": "200 Ω",
+          "hi": "200 Ω"
+        }
+      ]
+    },
+    {
+      "id": "physics-moving-charges-and-magnetism_Q163",
+      "difficulty": "Easy",
+      "topic": "Lorentz Force",
+      "subtopic": "Velocity Selector",
+      "question": {
+        "en": "In a crossed-field velocity selector inside an acoustic-isolated bay with E = 1800 V/m and B = 0.3 T, what speed passes undeflected?",
+        "hi": "एक ध्वनि-रोधित कक्ष के भीतर लंबवत विद्युत व चुंबकीय क्षेत्र वाले वेग चयनक में E = 1800 V/m और B = 0.3 T है। बिना विक्षेपित हुए कौन सी चाल पार निकलेगी?"
+      },
+      "options": [
+        {
+          "en": "6000 m/s",
+          "hi": "6000 m/s"
+        },
+        {
+          "en": "3000 m/s",
+          "hi": "3000 m/s"
+        },
+        {
+          "en": "12000 m/s",
+          "hi": "12000 m/s"
+        },
+        {
+          "en": "6500 m/s",
+          "hi": "6500 m/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-moving-charges-and-magnetism_Q164",
+      "difficulty": "Medium",
+      "topic": "Biot-Savart Law",
+      "subtopic": "Circular Loop Center",
+      "question": {
+        "en": "A circular coil of 1 turn and radius 1 m carries a steady current of 10 A for a quantitative verification check. Express the magnetic field at its center in terms of μ₀.",
+        "hi": "एक मात्रात्मक सत्यापन जाँच के लिए 1 m त्रिज्या की एक फेरे वाली वृत्ताकार कुंडली में 10 A धारा प्रवाहित हो रही है। केंद्र पर चुंबकीय क्षेत्र μ₀ के पदों में ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "10 μ₀ T",
+          "hi": "10 μ₀ T"
+        },
+        {
+          "en": "5 μ₀ T",
+          "hi": "5 μ₀ T"
+        },
+        {
+          "en": "5/2 μ₀ T",
+          "hi": "5/2 μ₀ T"
+        },
+        {
+          "en": "6 μ₀ T",
+          "hi": "6 μ₀ T"
+        }
+      ]
+    },
+    {
+      "id": "physics-moving-charges-and-magnetism_Q165",
+      "difficulty": "Medium",
+      "topic": "Magnetic Torque",
+      "subtopic": "Coil in Uniform Field",
+      "question": {
+        "en": "A coil of magnetic moment 12 A·m² is oriented at 30° to a uniform 0.6 T field within a shielded experimental rig. Find the restoring torque acting on it.",
+        "hi": "एक परिरक्षित प्रायोगिक रिग के भीतर 12 A·m² चुंबकीय आघूर्ण वाली कुंडली 0.6 T के समरूप क्षेत्र से 30° कोण पर रखी है। इस पर लगने वाला बल-आघूर्ण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "7.20 N·m",
+          "hi": "7.20 N·m"
+        },
+        {
+          "en": "10.80 N·m",
+          "hi": "10.80 N·m"
+        },
+        {
+          "en": "3.60 N·m",
+          "hi": "3.60 N·m"
+        },
+        {
+          "en": "4.10 N·m",
+          "hi": "4.10 N·m"
+        }
+      ]
+    },
+    {
+      "id": "physics-moving-charges-and-magnetism_Q166",
+      "difficulty": "Hard",
+      "topic": "Galvanometer",
+      "subtopic": "Ammeter Shunt",
+      "question": {
+        "en": "A galvanometer of resistance 42 Ω gives full-scale deflection at 10 mA. What shunt resistance converts it into an ammeter of range 70 mA during a textbook benchmark exercise?",
+        "hi": "एक पाठ्यपुस्तक मानक अभ्यास के दौरान 42 Ω प्रतिरोध का धारामापी 10 mA पर पूर्ण विक्षेप देता है। इसे 70 mA परास के अमीटर में बदलने हेतु कितना शंट प्रतिरोध चाहिए?"
+      },
+      "options": [
+        {
+          "en": "42 Ω",
+          "hi": "42 Ω"
+        },
+        {
+          "en": "14 Ω",
+          "hi": "14 Ω"
+        },
+        {
+          "en": "7 Ω",
+          "hi": "7 Ω"
+        },
+        {
+          "en": "9 Ω",
+          "hi": "9 Ω"
+        }
+      ]
+    },
+    {
+      "id": "physics-moving-charges-and-magnetism_Q167",
+      "difficulty": "Pro Max",
+      "topic": "Galvanometer",
+      "subtopic": "Voltmeter Multiplier",
+      "question": {
+        "en": "A galvanometer (G = 30 Ω, I_g = 2 mA) is converted into a 4 V voltmeter across a calibrated measurement zone. What series resistance is required?",
+        "hi": "एक अंशांकित मापन क्षेत्र में एक धारामापी (G = 30 Ω, I_g = 2 mA) को 4 V के वोल्टमीटर में बदलना है। आवश्यक श्रेणी प्रतिरोध ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "2000 Ω",
+          "hi": "2000 Ω"
+        },
+        {
+          "en": "1870 Ω",
+          "hi": "1870 Ω"
+        },
+        {
+          "en": "1970 Ω",
+          "hi": "1970 Ω"
+        },
+        {
+          "en": "60 Ω",
+          "hi": "60 Ω"
+        }
+      ]
+    },
+    {
+      "id": "physics-moving-charges-and-magnetism_Q168",
+      "difficulty": "Easy",
+      "topic": "Magnetic Force",
+      "subtopic": "Current-Carrying Wire",
+      "question": {
+        "en": "A straight wire of length 0.7 m carrying 8 A sits perpendicular to a 0.3 T uniform magnetic field under ambient laboratory conditions. Find the magnetic force on the wire.",
+        "hi": "परिवेशी प्रयोगशाला परिस्थितियों में 0.7 m लंबाई का सीधा तार जिसमें 8 A धारा बह रही है, 0.3 T समरूप चुंबकीय क्षेत्र के लंबवत रखा है। तार पर चुंबकीय बल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "1.68 N",
+          "hi": "1.68 N"
+        },
+        {
+          "en": "3.36 N",
+          "hi": "3.36 N"
+        },
+        {
+          "en": "0.84 N",
+          "hi": "0.84 N"
+        },
+        {
+          "en": "2.68 N",
+          "hi": "2.68 N"
+        }
+      ]
+    },
+    {
+      "id": "physics-moving-charges-and-magnetism_Q169",
+      "difficulty": "Easy",
+      "topic": "Lorentz Force",
+      "subtopic": "Velocity Selector",
+      "question": {
+        "en": "In a crossed-field velocity selector during a standard NCERT verification with E = 3000 V/m and B = 0.5 T, what speed passes undeflected?",
+        "hi": "एक मानक NCERT सत्यापन के दौरान लंबवत विद्युत व चुंबकीय क्षेत्र वाले वेग चयनक में E = 3000 V/m और B = 0.5 T है। बिना विक्षेपित हुए कौन सी चाल पार निकलेगी?"
+      },
+      "options": [
+        {
+          "en": "3000 m/s",
+          "hi": "3000 m/s"
+        },
+        {
+          "en": "12000 m/s",
+          "hi": "12000 m/s"
+        },
+        {
+          "en": "6000 m/s",
+          "hi": "6000 m/s"
+        },
+        {
+          "en": "6500 m/s",
+          "hi": "6500 m/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-moving-charges-and-magnetism_Q170",
+      "difficulty": "Medium",
+      "topic": "Biot-Savart Law",
+      "subtopic": "Circular Loop Center",
+      "question": {
+        "en": "A circular coil of 1 turn and radius 4 m carries a steady current of 12 A on a rigid steel mounting frame. Express the magnetic field at its center in terms of μ₀.",
+        "hi": "एक दृढ़ इस्पात माउंटिंग फ्रेम पर 4 m त्रिज्या की एक फेरे वाली वृत्ताकार कुंडली में 12 A धारा प्रवाहित हो रही है। केंद्र पर चुंबकीय क्षेत्र μ₀ के पदों में ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "3 μ₀ T",
+          "hi": "3 μ₀ T"
+        },
+        {
+          "en": "3/2 μ₀ T",
+          "hi": "3/2 μ₀ T"
+        },
+        {
+          "en": "3/4 μ₀ T",
+          "hi": "3/4 μ₀ T"
+        },
+        {
+          "en": "5/2 μ₀ T",
+          "hi": "5/2 μ₀ T"
+        }
+      ]
+    },
+    {
+      "id": "physics-moving-charges-and-magnetism_Q171",
+      "difficulty": "Medium",
+      "topic": "Magnetic Dipole",
+      "subtopic": "Coil Dipole Moment",
+      "question": {
+        "en": "A planar coil of 70 turns and area 5 × 10⁻² m² carries 6 A inside a temperature-regulated hood. Calculate the magnitude of its magnetic dipole moment.",
+        "hi": "एक ताप-नियंत्रित हुड के भीतर 70 फेरों और 5 × 10⁻² m² क्षेत्रफल वाली समतल कुंडली में 6 A धारा बहती है। इसका चुंबकीय द्विध्रुव आघूर्ण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "21.00 A·m²",
+          "hi": "21.00 A·m²"
+        },
+        {
+          "en": "42.00 A·m²",
+          "hi": "42.00 A·m²"
+        },
+        {
+          "en": "10.50 A·m²",
+          "hi": "10.50 A·m²"
+        },
+        {
+          "en": "22.00 A·m²",
+          "hi": "22.00 A·m²"
+        }
+      ]
+    },
+    {
+      "id": "physics-moving-charges-and-magnetism_Q172",
+      "difficulty": "Medium",
+      "topic": "Magnetic Torque",
+      "subtopic": "Coil in Uniform Field",
+      "question": {
+        "en": "A coil of magnetic moment 14 A·m² is oriented at 30° to a uniform 0.6 T field using an automated optical tracker. Find the restoring torque acting on it.",
+        "hi": "एक स्वचालित प्रकाशिक ट्रैकर का उपयोग करके 14 A·m² चुंबकीय आघूर्ण वाली कुंडली 0.6 T के समरूप क्षेत्र से 30° कोण पर रखी है। इस पर लगने वाला बल-आघूर्ण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "8.40 N·m",
+          "hi": "8.40 N·m"
+        },
+        {
+          "en": "4.20 N·m",
+          "hi": "4.20 N·m"
+        },
+        {
+          "en": "12.60 N·m",
+          "hi": "12.60 N·m"
+        },
+        {
+          "en": "4.70 N·m",
+          "hi": "4.70 N·m"
+        }
+      ]
+    },
+    {
+      "id": "physics-moving-charges-and-magnetism_Q173",
+      "difficulty": "Hard",
+      "topic": "Galvanometer",
+      "subtopic": "Ammeter Shunt",
+      "question": {
+        "en": "A galvanometer of resistance 30 Ω gives full-scale deflection at 10 mA. What shunt resistance converts it into an ammeter of range 70 mA along a smooth parabolic guideway?",
+        "hi": "एक चिकने परवलयाकार गाइडवे के अनुदिश 30 Ω प्रतिरोध का धारामापी 10 mA पर पूर्ण विक्षेप देता है। इसे 70 mA परास के अमीटर में बदलने हेतु कितना शंट प्रतिरोध चाहिए?"
+      },
+      "options": [
+        {
+          "en": "30 Ω",
+          "hi": "30 Ω"
+        },
+        {
+          "en": "10 Ω",
+          "hi": "10 Ω"
+        },
+        {
+          "en": "5 Ω",
+          "hi": "5 Ω"
+        },
+        {
+          "en": "7 Ω",
+          "hi": "7 Ω"
+        }
+      ]
+    },
+    {
+      "id": "physics-moving-charges-and-magnetism_Q174",
+      "difficulty": "Pro Max",
+      "topic": "Galvanometer",
+      "subtopic": "Voltmeter Multiplier",
+      "question": {
+        "en": "A galvanometer (G = 40 Ω, I_g = 2 mA) is converted into a 10 V voltmeter during a competitive mock drill. What series resistance is required?",
+        "hi": "एक प्रतियोगी मॉक अभ्यास के दौरान एक धारामापी (G = 40 Ω, I_g = 2 mA) को 10 V के वोल्टमीटर में बदलना है। आवश्यक श्रेणी प्रतिरोध ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "5000 Ω",
+          "hi": "5000 Ω"
+        },
+        {
+          "en": "4860 Ω",
+          "hi": "4860 Ω"
+        },
+        {
+          "en": "4960 Ω",
+          "hi": "4960 Ω"
+        },
+        {
+          "en": "200 Ω",
+          "hi": "200 Ω"
+        }
+      ]
+    },
+    {
+      "id": "physics-moving-charges-and-magnetism_Q175",
+      "difficulty": "Easy",
+      "topic": "Magnetic Force",
+      "subtopic": "Current-Carrying Wire",
+      "question": {
+        "en": "A straight wire of length 0.9 m carrying 8 A sits perpendicular to a 0.6 T uniform magnetic field with a digital strobe timer. Find the magnetic force on the wire.",
+        "hi": "एक डिजिटल स्ट्रोब टाइमर के साथ 0.9 m लंबाई का सीधा तार जिसमें 8 A धारा बह रही है, 0.6 T समरूप चुंबकीय क्षेत्र के लंबवत रखा है। तार पर चुंबकीय बल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "8.64 N",
+          "hi": "8.64 N"
+        },
+        {
+          "en": "4.32 N",
+          "hi": "4.32 N"
+        },
+        {
+          "en": "2.16 N",
+          "hi": "2.16 N"
+        },
+        {
+          "en": "5.32 N",
+          "hi": "5.32 N"
+        }
+      ]
+    },
+    {
+      "id": "physics-moving-charges-and-magnetism_Q176",
+      "difficulty": "Easy",
+      "topic": "Lorentz Force",
+      "subtopic": "Velocity Selector",
+      "question": {
+        "en": "In a crossed-field velocity selector across a horizontal marble slab with E = 4200 V/m and B = 0.7 T, what speed passes undeflected?",
+        "hi": "एक क्षैतिज संगमरमर की पट्टिका पर लंबवत विद्युत व चुंबकीय क्षेत्र वाले वेग चयनक में E = 4200 V/m और B = 0.7 T है। बिना विक्षेपित हुए कौन सी चाल पार निकलेगी?"
+      },
+      "options": [
+        {
+          "en": "6000 m/s",
+          "hi": "6000 m/s"
+        },
+        {
+          "en": "3000 m/s",
+          "hi": "3000 m/s"
+        },
+        {
+          "en": "12000 m/s",
+          "hi": "12000 m/s"
+        },
+        {
+          "en": "6500 m/s",
+          "hi": "6500 m/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-moving-charges-and-magnetism_Q177",
+      "difficulty": "Medium",
+      "topic": "Biot-Savart Law",
+      "subtopic": "Circular Loop Center",
+      "question": {
+        "en": "A circular coil of 1 turn and radius 2 m carries a steady current of 14 A in a closed cylindrical vessel. Express the magnetic field at its center in terms of μ₀.",
+        "hi": "एक बंद बेलनाकार पात्र में 2 m त्रिज्या की एक फेरे वाली वृत्ताकार कुंडली में 14 A धारा प्रवाहित हो रही है। केंद्र पर चुंबकीय क्षेत्र μ₀ के पदों में ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "7 μ₀ T",
+          "hi": "7 μ₀ T"
+        },
+        {
+          "en": "7/4 μ₀ T",
+          "hi": "7/4 μ₀ T"
+        },
+        {
+          "en": "7/2 μ₀ T",
+          "hi": "7/2 μ₀ T"
+        },
+        {
+          "en": "9/2 μ₀ T",
+          "hi": "9/2 μ₀ T"
+        }
+      ]
+    },
+    {
+      "id": "physics-moving-charges-and-magnetism_Q178",
+      "difficulty": "Medium",
+      "topic": "Magnetic Dipole",
+      "subtopic": "Coil Dipole Moment",
+      "question": {
+        "en": "A planar coil of 30 turns and area 5 × 10⁻² m² carries 6 A on a friction-compensated track. Calculate the magnitude of its magnetic dipole moment.",
+        "hi": "एक घर्षण-क्षतिपूर्त पथ पर 30 फेरों और 5 × 10⁻² m² क्षेत्रफल वाली समतल कुंडली में 6 A धारा बहती है। इसका चुंबकीय द्विध्रुव आघूर्ण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "18.00 A·m²",
+          "hi": "18.00 A·m²"
+        },
+        {
+          "en": "4.50 A·m²",
+          "hi": "4.50 A·m²"
+        },
+        {
+          "en": "9.00 A·m²",
+          "hi": "9.00 A·m²"
+        },
+        {
+          "en": "10.00 A·m²",
+          "hi": "10.00 A·m²"
+        }
+      ]
+    },
+    {
+      "id": "physics-moving-charges-and-magnetism_Q179",
+      "difficulty": "Medium",
+      "topic": "Magnetic Torque",
+      "subtopic": "Coil in Uniform Field",
+      "question": {
+        "en": "A coil of magnetic moment 16 A·m² is oriented at 30° to a uniform 0.7 T field in a kinematics lab apparatus. Find the restoring torque acting on it.",
+        "hi": "एक गतिकी प्रयोगशाला उपकरण में 16 A·m² चुंबकीय आघूर्ण वाली कुंडली 0.7 T के समरूप क्षेत्र से 30° कोण पर रखी है। इस पर लगने वाला बल-आघूर्ण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "11.20 N·m",
+          "hi": "11.20 N·m"
+        },
+        {
+          "en": "16.80 N·m",
+          "hi": "16.80 N·m"
+        },
+        {
+          "en": "5.60 N·m",
+          "hi": "5.60 N·m"
+        },
+        {
+          "en": "6.10 N·m",
+          "hi": "6.10 N·m"
+        }
+      ]
+    },
+    {
+      "id": "physics-moving-charges-and-magnetism_Q180",
+      "difficulty": "Hard",
+      "topic": "Galvanometer",
+      "subtopic": "Ammeter Shunt",
+      "question": {
+        "en": "A galvanometer of resistance 56 Ω gives full-scale deflection at 10 mA. What shunt resistance converts it into an ammeter of range 80 mA during a ballistic range measurement?",
+        "hi": "एक प्रक्षेप्य परास मापन के दौरान 56 Ω प्रतिरोध का धारामापी 10 mA पर पूर्ण विक्षेप देता है। इसे 80 mA परास के अमीटर में बदलने हेतु कितना शंट प्रतिरोध चाहिए?"
+      },
+      "options": [
+        {
+          "en": "56 Ω",
+          "hi": "56 Ω"
+        },
+        {
+          "en": "16 Ω",
+          "hi": "16 Ω"
+        },
+        {
+          "en": "10 Ω",
+          "hi": "10 Ω"
+        },
+        {
+          "en": "8 Ω",
+          "hi": "8 Ω"
+        }
+      ]
+    },
+    {
+      "id": "physics-moving-charges-and-magnetism_Q181",
+      "difficulty": "Pro Max",
+      "topic": "Galvanometer",
+      "subtopic": "Voltmeter Multiplier",
+      "question": {
+        "en": "A galvanometer (G = 50 Ω, I_g = 3 mA) is converted into a 12 V voltmeter in an aerospace trajectory simulation. What series resistance is required?",
+        "hi": "एक एयरोस्पेस प्रक्षेपवक्र सिमुलेशन में एक धारामापी (G = 50 Ω, I_g = 3 mA) को 12 V के वोल्टमीटर में बदलना है। आवश्यक श्रेणी प्रतिरोध ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "4000 Ω",
+          "hi": "4000 Ω"
+        },
+        {
+          "en": "3850 Ω",
+          "hi": "3850 Ω"
+        },
+        {
+          "en": "200 Ω",
+          "hi": "200 Ω"
+        },
+        {
+          "en": "3950 Ω",
+          "hi": "3950 Ω"
+        }
+      ]
+    },
+    {
+      "id": "physics-moving-charges-and-magnetism_Q182",
+      "difficulty": "Easy",
+      "topic": "Magnetic Force",
+      "subtopic": "Current-Carrying Wire",
+      "question": {
+        "en": "A straight wire of length 0.5 m carrying 9 A sits perpendicular to a 0.4 T uniform magnetic field within a vacuum chamber setup. Find the magnetic force on the wire.",
+        "hi": "एक निर्वात कक्ष व्यवस्था के भीतर 0.5 m लंबाई का सीधा तार जिसमें 9 A धारा बह रही है, 0.4 T समरूप चुंबकीय क्षेत्र के लंबवत रखा है। तार पर चुंबकीय बल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "3.60 N",
+          "hi": "3.60 N"
+        },
+        {
+          "en": "0.90 N",
+          "hi": "0.90 N"
+        },
+        {
+          "en": "1.80 N",
+          "hi": "1.80 N"
+        },
+        {
+          "en": "2.80 N",
+          "hi": "2.80 N"
+        }
+      ]
+    },
+    {
+      "id": "physics-moving-charges-and-magnetism_Q183",
+      "difficulty": "Easy",
+      "topic": "Lorentz Force",
+      "subtopic": "Velocity Selector",
+      "question": {
+        "en": "In a crossed-field velocity selector during a rigid-body dynamics trial with E = 2100 V/m and B = 0.3 T, what speed passes undeflected?",
+        "hi": "एक दृढ़-पिंड गतिकी परीक्षण के दौरान लंबवत विद्युत व चुंबकीय क्षेत्र वाले वेग चयनक में E = 2100 V/m और B = 0.3 T है। बिना विक्षेपित हुए कौन सी चाल पार निकलेगी?"
+      },
+      "options": [
+        {
+          "en": "3500 m/s",
+          "hi": "3500 m/s"
+        },
+        {
+          "en": "7000 m/s",
+          "hi": "7000 m/s"
+        },
+        {
+          "en": "14000 m/s",
+          "hi": "14000 m/s"
+        },
+        {
+          "en": "7500 m/s",
+          "hi": "7500 m/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-moving-charges-and-magnetism_Q184",
+      "difficulty": "Medium",
+      "topic": "Biot-Savart Law",
+      "subtopic": "Circular Loop Center",
+      "question": {
+        "en": "A circular coil of 1 turn and radius 5 m carries a steady current of 18 A in a precision calorimetry rig. Express the magnetic field at its center in terms of μ₀.",
+        "hi": "एक सटीक ऊष्मामिति रिग में 5 m त्रिज्या की एक फेरे वाली वृत्ताकार कुंडली में 18 A धारा प्रवाहित हो रही है। केंद्र पर चुंबकीय क्षेत्र μ₀ के पदों में ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "9/5 μ₀ T",
+          "hi": "9/5 μ₀ T"
+        },
+        {
+          "en": "18/5 μ₀ T",
+          "hi": "18/5 μ₀ T"
+        },
+        {
+          "en": "9/10 μ₀ T",
+          "hi": "9/10 μ₀ T"
+        },
+        {
+          "en": "14/5 μ₀ T",
+          "hi": "14/5 μ₀ T"
+        }
+      ]
+    },
+    {
+      "id": "physics-moving-charges-and-magnetism_Q185",
+      "difficulty": "Medium",
+      "topic": "Magnetic Dipole",
+      "subtopic": "Coil Dipole Moment",
+      "question": {
+        "en": "A planar coil of 50 turns and area 5 × 10⁻² m² carries 2 A across an electromagnetic test bench. Calculate the magnitude of its magnetic dipole moment.",
+        "hi": "एक विद्युत-चुंबकीय परीक्षण बेंच पर 50 फेरों और 5 × 10⁻² m² क्षेत्रफल वाली समतल कुंडली में 2 A धारा बहती है। इसका चुंबकीय द्विध्रुव आघूर्ण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "10.00 A·m²",
+          "hi": "10.00 A·m²"
+        },
+        {
+          "en": "2.50 A·m²",
+          "hi": "2.50 A·m²"
+        },
+        {
+          "en": "6.00 A·m²",
+          "hi": "6.00 A·m²"
+        },
+        {
+          "en": "5.00 A·m²",
+          "hi": "5.00 A·m²"
+        }
+      ]
+    },
+    {
+      "id": "physics-moving-charges-and-magnetism_Q186",
+      "difficulty": "Medium",
+      "topic": "Magnetic Torque",
+      "subtopic": "Coil in Uniform Field",
+      "question": {
+        "en": "A coil of magnetic moment 4 A·m² is oriented at 30° to a uniform 0.7 T field on an optical bench alignment. Find the restoring torque acting on it.",
+        "hi": "एक प्रकाशिक बेंच संरेखण पर 4 A·m² चुंबकीय आघूर्ण वाली कुंडली 0.7 T के समरूप क्षेत्र से 30° कोण पर रखी है। इस पर लगने वाला बल-आघूर्ण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "2.80 N·m",
+          "hi": "2.80 N·m"
+        },
+        {
+          "en": "4.20 N·m",
+          "hi": "4.20 N·m"
+        },
+        {
+          "en": "1.90 N·m",
+          "hi": "1.90 N·m"
+        },
+        {
+          "en": "1.40 N·m",
+          "hi": "1.40 N·m"
+        }
+      ]
+    },
+    {
+      "id": "physics-moving-charges-and-magnetism_Q187",
+      "difficulty": "Hard",
+      "topic": "Galvanometer",
+      "subtopic": "Ammeter Shunt",
+      "question": {
+        "en": "A galvanometer of resistance 42 Ω gives full-scale deflection at 10 mA. What shunt resistance converts it into an ammeter of range 80 mA in a rotational inertia experiment?",
+        "hi": "एक घूर्णी जड़त्व प्रयोग में 42 Ω प्रतिरोध का धारामापी 10 mA पर पूर्ण विक्षेप देता है। इसे 80 mA परास के अमीटर में बदलने हेतु कितना शंट प्रतिरोध चाहिए?"
+      },
+      "options": [
+        {
+          "en": "42 Ω",
+          "hi": "42 Ω"
+        },
+        {
+          "en": "12 Ω",
+          "hi": "12 Ω"
+        },
+        {
+          "en": "6 Ω",
+          "hi": "6 Ω"
+        },
+        {
+          "en": "8 Ω",
+          "hi": "8 Ω"
+        }
+      ]
+    },
+    {
+      "id": "physics-moving-charges-and-magnetism_Q188",
+      "difficulty": "Medium",
+      "topic": "Cyclotron Motion",
+      "subtopic": "Radius Velocity Scaling",
+      "question": {
+        "en": "A charged particle enters a uniform magnetic field with radius 15 cm during a thermodynamic cycle run. If its speed is multiplied by 3 at the same field B, what is the new radius?",
+        "hi": "एक ऊष्मागतिक चक्र संचालन के दौरान एक आवेशित कण समरूप चुंबकीय क्षेत्र में 15 cm त्रिज्या का वृत्त बनाता है। समान क्षेत्र B में इसकी चाल 3 गुनी करने पर नई त्रिज्या क्या होगी?"
+      },
+      "options": [
+        {
+          "en": "15 cm",
+          "hi": "15 cm"
+        },
+        {
+          "en": "45 cm",
+          "hi": "45 cm"
+        },
+        {
+          "en": "5 cm",
+          "hi": "5 cm"
+        },
+        {
+          "en": "135 cm",
+          "hi": "135 cm"
+        }
+      ]
+    },
+    {
+      "id": "physics-moving-charges-and-magnetism_Q189",
+      "difficulty": "Pro Max",
+      "topic": "Galvanometer",
+      "subtopic": "Voltmeter Multiplier",
+      "question": {
+        "en": "A galvanometer (G = 30 Ω, I_g = 3 mA) is converted into a 21 V voltmeter inside a Helmholtz coil assembly. What series resistance is required?",
+        "hi": "एक हेल्महोल्ट्ज़ कुंडली असेंबली के अंदर एक धारामापी (G = 30 Ω, I_g = 3 mA) को 21 V के वोल्टमीटर में बदलना है। आवश्यक श्रेणी प्रतिरोध ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "7000 Ω",
+          "hi": "7000 Ω"
+        },
+        {
+          "en": "6870 Ω",
+          "hi": "6870 Ω"
+        },
+        {
+          "en": "6970 Ω",
+          "hi": "6970 Ω"
+        },
+        {
+          "en": "210 Ω",
+          "hi": "210 Ω"
+        }
+      ]
+    },
+    {
+      "id": "physics-moving-charges-and-magnetism_Q190",
+      "difficulty": "Easy",
+      "topic": "Lorentz Force",
+      "subtopic": "Velocity Selector",
+      "question": {
+        "en": "In a crossed-field velocity selector with a thin glass lens system with E = 3500 V/m and B = 0.5 T, what speed passes undeflected?",
+        "hi": "एक पतले कांच के लेंस तंत्र के साथ लंबवत विद्युत व चुंबकीय क्षेत्र वाले वेग चयनक में E = 3500 V/m और B = 0.5 T है। बिना विक्षेपित हुए कौन सी चाल पार निकलेगी?"
+      },
+      "options": [
+        {
+          "en": "3500 m/s",
+          "hi": "3500 m/s"
+        },
+        {
+          "en": "14000 m/s",
+          "hi": "14000 m/s"
+        },
+        {
+          "en": "7000 m/s",
+          "hi": "7000 m/s"
+        },
+        {
+          "en": "7500 m/s",
+          "hi": "7500 m/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-moving-charges-and-magnetism_Q191",
+      "difficulty": "Medium",
+      "topic": "Magnetic Dipole",
+      "subtopic": "Coil Dipole Moment",
+      "question": {
+        "en": "A planar coil of 70 turns and area 5 × 10⁻² m² carries 2 A for an Olympiad physics problem. Calculate the magnitude of its magnetic dipole moment.",
+        "hi": "एक ओलंपियाड भौतिकी प्रश्न के लिए 70 फेरों और 5 × 10⁻² m² क्षेत्रफल वाली समतल कुंडली में 2 A धारा बहती है। इसका चुंबकीय द्विध्रुव आघूर्ण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "14.00 A·m²",
+          "hi": "14.00 A·m²"
+        },
+        {
+          "en": "3.50 A·m²",
+          "hi": "3.50 A·m²"
+        },
+        {
+          "en": "7.00 A·m²",
+          "hi": "7.00 A·m²"
+        },
+        {
+          "en": "8.00 A·m²",
+          "hi": "8.00 A·m²"
+        }
+      ]
+    },
+    {
+      "id": "physics-moving-charges-and-magnetism_Q192",
+      "difficulty": "Medium",
+      "topic": "Magnetic Torque",
+      "subtopic": "Coil in Uniform Field",
+      "question": {
+        "en": "A coil of magnetic moment 6 A·m² is oriented at 30° to a uniform 0.7 T field in a JEE Main mechanics setup. Find the restoring torque acting on it.",
+        "hi": "एक JEE Main यांत्रिकी व्यवस्था में 6 A·m² चुंबकीय आघूर्ण वाली कुंडली 0.7 T के समरूप क्षेत्र से 30° कोण पर रखी है। इस पर लगने वाला बल-आघूर्ण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "2.10 N·m",
+          "hi": "2.10 N·m"
+        },
+        {
+          "en": "4.20 N·m",
+          "hi": "4.20 N·m"
+        },
+        {
+          "en": "6.30 N·m",
+          "hi": "6.30 N·m"
+        },
+        {
+          "en": "2.60 N·m",
+          "hi": "2.60 N·m"
+        }
+      ]
+    },
+    {
+      "id": "physics-moving-charges-and-magnetism_Q193",
+      "difficulty": "Hard",
+      "topic": "Galvanometer",
+      "subtopic": "Ammeter Shunt",
+      "question": {
+        "en": "A galvanometer of resistance 28 Ω gives full-scale deflection at 10 mA. What shunt resistance converts it into an ammeter of range 80 mA during a high-precision sensor calibration?",
+        "hi": "एक उच्च-सटीकता संवेदक अंशांकन के दौरान 28 Ω प्रतिरोध का धारामापी 10 mA पर पूर्ण विक्षेप देता है। इसे 80 mA परास के अमीटर में बदलने हेतु कितना शंट प्रतिरोध चाहिए?"
+      },
+      "options": [
+        {
+          "en": "28 Ω",
+          "hi": "28 Ω"
+        },
+        {
+          "en": "8 Ω",
+          "hi": "8 Ω"
+        },
+        {
+          "en": "4 Ω",
+          "hi": "4 Ω"
+        },
+        {
+          "en": "6 Ω",
+          "hi": "6 Ω"
+        }
+      ]
+    },
+    {
+      "id": "physics-moving-charges-and-magnetism_Q194",
+      "difficulty": "Pro Max",
+      "topic": "Galvanometer",
+      "subtopic": "Voltmeter Multiplier",
+      "question": {
+        "en": "A galvanometer (G = 40 Ω, I_g = 3 mA) is converted into a 15 V voltmeter in an evacuated glass tube. What series resistance is required?",
+        "hi": "एक निर्वातित कांच की नली में एक धारामापी (G = 40 Ω, I_g = 3 mA) को 15 V के वोल्टमीटर में बदलना है। आवश्यक श्रेणी प्रतिरोध ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "4960 Ω",
+          "hi": "4960 Ω"
+        },
+        {
+          "en": "5000 Ω",
+          "hi": "5000 Ω"
+        },
+        {
+          "en": "4860 Ω",
+          "hi": "4860 Ω"
+        },
+        {
+          "en": "200 Ω",
+          "hi": "200 Ω"
+        }
+      ]
+    },
+    {
+      "id": "physics-moving-charges-and-magnetism_Q195",
+      "difficulty": "Easy",
+      "topic": "Lorentz Force",
+      "subtopic": "Velocity Selector",
+      "question": {
+        "en": "In a crossed-field velocity selector at a standard reference temperature with E = 4900 V/m and B = 0.7 T, what speed passes undeflected?",
+        "hi": "एक मानक संदर्भ ताप पर लंबवत विद्युत व चुंबकीय क्षेत्र वाले वेग चयनक में E = 4900 V/m और B = 0.7 T है। बिना विक्षेपित हुए कौन सी चाल पार निकलेगी?"
+      },
+      "options": [
+        {
+          "en": "3500 m/s",
+          "hi": "3500 m/s"
+        },
+        {
+          "en": "7000 m/s",
+          "hi": "7000 m/s"
+        },
+        {
+          "en": "14000 m/s",
+          "hi": "14000 m/s"
+        },
+        {
+          "en": "7500 m/s",
+          "hi": "7500 m/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-moving-charges-and-magnetism_Q196",
+      "difficulty": "Medium",
+      "topic": "Biot-Savart Law",
+      "subtopic": "Circular Loop Center",
+      "question": {
+        "en": "A circular coil of 1 turn and radius 1 m carries a steady current of 8 A in a multi-stage experimental setup. Express the magnetic field at its center in terms of μ₀.",
+        "hi": "एक बहु-चरणीय प्रायोगिक व्यवस्था में 1 m त्रिज्या की एक फेरे वाली वृत्ताकार कुंडली में 8 A धारा प्रवाहित हो रही है। केंद्र पर चुंबकीय क्षेत्र μ₀ के पदों में ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "8 μ₀ T",
+          "hi": "8 μ₀ T"
+        },
+        {
+          "en": "2 μ₀ T",
+          "hi": "2 μ₀ T"
+        },
+        {
+          "en": "4 μ₀ T",
+          "hi": "4 μ₀ T"
+        },
+        {
+          "en": "5 μ₀ T",
+          "hi": "5 μ₀ T"
+        }
+      ]
+    },
+    {
+      "id": "physics-moving-charges-and-magnetism_Q197",
+      "difficulty": "Hard",
+      "topic": "Galvanometer",
+      "subtopic": "Ammeter Shunt",
+      "question": {
+        "en": "A galvanometer of resistance 49 Ω gives full-scale deflection at 10 mA. What shunt resistance converts it into an ammeter of range 80 mA along a calibrated metric scale?",
+        "hi": "एक अंशांकित मीट्रिक पैमाने के अनुदिश 49 Ω प्रतिरोध का धारामापी 10 mA पर पूर्ण विक्षेप देता है। इसे 80 mA परास के अमीटर में बदलने हेतु कितना शंट प्रतिरोध चाहिए?"
+      },
+      "options": [
+        {
+          "en": "49 Ω",
+          "hi": "49 Ω"
+        },
+        {
+          "en": "14 Ω",
+          "hi": "14 Ω"
+        },
+        {
+          "en": "9 Ω",
+          "hi": "9 Ω"
+        },
+        {
+          "en": "7 Ω",
+          "hi": "7 Ω"
+        }
+      ]
+    },
+    {
+      "id": "physics-moving-charges-and-magnetism_Q198",
+      "difficulty": "Pro Max",
+      "topic": "Galvanometer",
+      "subtopic": "Voltmeter Multiplier",
+      "question": {
+        "en": "A galvanometer (G = 50 Ω, I_g = 3 mA) is converted into a 9 V voltmeter during a controlled laboratory run. What series resistance is required?",
+        "hi": "एक नियंत्रित प्रयोगशाला परीक्षण के दौरान एक धारामापी (G = 50 Ω, I_g = 3 mA) को 9 V के वोल्टमीटर में बदलना है। आवश्यक श्रेणी प्रतिरोध ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "3000 Ω",
+          "hi": "3000 Ω"
+        },
+        {
+          "en": "2850 Ω",
+          "hi": "2850 Ω"
+        },
+        {
+          "en": "2950 Ω",
+          "hi": "2950 Ω"
+        },
+        {
+          "en": "150 Ω",
+          "hi": "150 Ω"
+        }
+      ]
+    },
+    {
+      "id": "physics-moving-charges-and-magnetism_Q199",
+      "difficulty": "Easy",
+      "topic": "Magnetic Force",
+      "subtopic": "Current-Carrying Wire",
+      "question": {
+        "en": "A straight wire of length 0.5 m carrying 9 A sits perpendicular to a 0.3 T uniform magnetic field inside an acoustic-isolated bay. Find the magnetic force on the wire.",
+        "hi": "एक ध्वनि-रोधित कक्ष के भीतर 0.5 m लंबाई का सीधा तार जिसमें 9 A धारा बह रही है, 0.3 T समरूप चुंबकीय क्षेत्र के लंबवत रखा है। तार पर चुंबकीय बल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "1.35 N",
+          "hi": "1.35 N"
+        },
+        {
+          "en": "2.70 N",
+          "hi": "2.70 N"
+        },
+        {
+          "en": "0.68 N",
+          "hi": "0.68 N"
+        },
+        {
+          "en": "2.35 N",
+          "hi": "2.35 N"
+        }
+      ]
+    },
+    {
+      "id": "physics-moving-charges-and-magnetism_Q200",
+      "difficulty": "Easy",
+      "topic": "Lorentz Force",
+      "subtopic": "Velocity Selector",
+      "question": {
+        "en": "In a crossed-field velocity selector for a quantitative verification check with E = 2100 V/m and B = 0.3 T, what speed passes undeflected?",
+        "hi": "एक मात्रात्मक सत्यापन जाँच के लिए लंबवत विद्युत व चुंबकीय क्षेत्र वाले वेग चयनक में E = 2100 V/m और B = 0.3 T है। बिना विक्षेपित हुए कौन सी चाल पार निकलेगी?"
+      },
+      "options": [
+        {
+          "en": "3500 m/s",
+          "hi": "3500 m/s"
+        },
+        {
+          "en": "7000 m/s",
+          "hi": "7000 m/s"
+        },
+        {
+          "en": "14000 m/s",
+          "hi": "14000 m/s"
+        },
+        {
+          "en": "7500 m/s",
+          "hi": "7500 m/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-moving-charges-and-magnetism_Q201",
+      "difficulty": "Medium",
+      "topic": "Magnetic Dipole",
+      "subtopic": "Coil Dipole Moment",
+      "question": {
+        "en": "A planar coil of 50 turns and area 5 × 10⁻² m² carries 2 A within a shielded experimental rig. Calculate the magnitude of its magnetic dipole moment.",
+        "hi": "एक परिरक्षित प्रायोगिक रिग के भीतर 50 फेरों और 5 × 10⁻² m² क्षेत्रफल वाली समतल कुंडली में 2 A धारा बहती है। इसका चुंबकीय द्विध्रुव आघूर्ण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "10.00 A·m²",
+          "hi": "10.00 A·m²"
+        },
+        {
+          "en": "2.50 A·m²",
+          "hi": "2.50 A·m²"
+        },
+        {
+          "en": "5.00 A·m²",
+          "hi": "5.00 A·m²"
+        },
+        {
+          "en": "6.00 A·m²",
+          "hi": "6.00 A·m²"
+        }
+      ]
+    },
+    {
+      "id": "physics-moving-charges-and-magnetism_Q202",
+      "difficulty": "Medium",
+      "topic": "Magnetic Torque",
+      "subtopic": "Coil in Uniform Field",
+      "question": {
+        "en": "A coil of magnetic moment 10 A·m² is oriented at 30° to a uniform 0.7 T field during a textbook benchmark exercise. Find the restoring torque acting on it.",
+        "hi": "एक पाठ्यपुस्तक मानक अभ्यास के दौरान 10 A·m² चुंबकीय आघूर्ण वाली कुंडली 0.7 T के समरूप क्षेत्र से 30° कोण पर रखी है। इस पर लगने वाला बल-आघूर्ण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "7.00 N·m",
+          "hi": "7.00 N·m"
+        },
+        {
+          "en": "3.50 N·m",
+          "hi": "3.50 N·m"
+        },
+        {
+          "en": "10.50 N·m",
+          "hi": "10.50 N·m"
+        },
+        {
+          "en": "4.00 N·m",
+          "hi": "4.00 N·m"
+        }
+      ]
+    },
+    {
+      "id": "physics-moving-charges-and-magnetism_Q203",
+      "difficulty": "Hard",
+      "topic": "Galvanometer",
+      "subtopic": "Ammeter Shunt",
+      "question": {
+        "en": "A galvanometer of resistance 35 Ω gives full-scale deflection at 10 mA. What shunt resistance converts it into an ammeter of range 80 mA in a diagnostic sensor test?",
+        "hi": "एक नैदानिक संवेदक परीक्षण में 35 Ω प्रतिरोध का धारामापी 10 mA पर पूर्ण विक्षेप देता है। इसे 80 mA परास के अमीटर में बदलने हेतु कितना शंट प्रतिरोध चाहिए?"
+      },
+      "options": [
+        {
+          "en": "35 Ω",
+          "hi": "35 Ω"
+        },
+        {
+          "en": "10 Ω",
+          "hi": "10 Ω"
+        },
+        {
+          "en": "7 Ω",
+          "hi": "7 Ω"
+        },
+        {
+          "en": "5 Ω",
+          "hi": "5 Ω"
+        }
+      ]
+    },
+    {
+      "id": "physics-moving-charges-and-magnetism_Q204",
+      "difficulty": "Medium",
+      "topic": "Cyclotron Motion",
+      "subtopic": "Radius Velocity Scaling",
+      "question": {
+        "en": "A charged particle enters a uniform magnetic field with radius 15 cm across a calibrated measurement zone. If its speed is multiplied by 3 at the same field B, what is the new radius?",
+        "hi": "एक अंशांकित मापन क्षेत्र में एक आवेशित कण समरूप चुंबकीय क्षेत्र में 15 cm त्रिज्या का वृत्त बनाता है। समान क्षेत्र B में इसकी चाल 3 गुनी करने पर नई त्रिज्या क्या होगी?"
+      },
+      "options": [
+        {
+          "en": "15 cm",
+          "hi": "15 cm"
+        },
+        {
+          "en": "5 cm",
+          "hi": "5 cm"
+        },
+        {
+          "en": "45 cm",
+          "hi": "45 cm"
+        },
+        {
+          "en": "135 cm",
+          "hi": "135 cm"
+        }
+      ]
+    },
+    {
+      "id": "physics-moving-charges-and-magnetism_Q205",
+      "difficulty": "Pro Max",
+      "topic": "Galvanometer",
+      "subtopic": "Voltmeter Multiplier",
+      "question": {
+        "en": "A galvanometer (G = 30 Ω, I_g = 3 mA) is converted into a 18 V voltmeter under ambient laboratory conditions. What series resistance is required?",
+        "hi": "परिवेशी प्रयोगशाला परिस्थितियों में एक धारामापी (G = 30 Ω, I_g = 3 mA) को 18 V के वोल्टमीटर में बदलना है। आवश्यक श्रेणी प्रतिरोध ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "6000 Ω",
+          "hi": "6000 Ω"
+        },
+        {
+          "en": "5970 Ω",
+          "hi": "5970 Ω"
+        },
+        {
+          "en": "5870 Ω",
+          "hi": "5870 Ω"
+        },
+        {
+          "en": "180 Ω",
+          "hi": "180 Ω"
+        }
+      ]
+    },
+    {
+      "id": "physics-moving-charges-and-magnetism_Q206",
+      "difficulty": "Easy",
+      "topic": "Magnetic Force",
+      "subtopic": "Current-Carrying Wire",
+      "question": {
+        "en": "A straight wire of length 0.7 m carrying 9 A sits perpendicular to a 0.6 T uniform magnetic field during a standard NCERT verification. Find the magnetic force on the wire.",
+        "hi": "एक मानक NCERT सत्यापन के दौरान 0.7 m लंबाई का सीधा तार जिसमें 9 A धारा बह रही है, 0.6 T समरूप चुंबकीय क्षेत्र के लंबवत रखा है। तार पर चुंबकीय बल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "7.56 N",
+          "hi": "7.56 N"
+        },
+        {
+          "en": "1.89 N",
+          "hi": "1.89 N"
+        },
+        {
+          "en": "4.78 N",
+          "hi": "4.78 N"
+        },
+        {
+          "en": "3.78 N",
+          "hi": "3.78 N"
+        }
+      ]
+    },
+    {
+      "id": "physics-moving-charges-and-magnetism_Q207",
+      "difficulty": "Easy",
+      "topic": "Lorentz Force",
+      "subtopic": "Velocity Selector",
+      "question": {
+        "en": "In a crossed-field velocity selector on a rigid steel mounting frame with E = 3500 V/m and B = 0.5 T, what speed passes undeflected?",
+        "hi": "एक दृढ़ इस्पात माउंटिंग फ्रेम पर लंबवत विद्युत व चुंबकीय क्षेत्र वाले वेग चयनक में E = 3500 V/m और B = 0.5 T है। बिना विक्षेपित हुए कौन सी चाल पार निकलेगी?"
+      },
+      "options": [
+        {
+          "en": "3500 m/s",
+          "hi": "3500 m/s"
+        },
+        {
+          "en": "14000 m/s",
+          "hi": "14000 m/s"
+        },
+        {
+          "en": "7000 m/s",
+          "hi": "7000 m/s"
+        },
+        {
+          "en": "7500 m/s",
+          "hi": "7500 m/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-moving-charges-and-magnetism_Q208",
+      "difficulty": "Medium",
+      "topic": "Magnetic Dipole",
+      "subtopic": "Coil Dipole Moment",
+      "question": {
+        "en": "A planar coil of 70 turns and area 5 × 10⁻² m² carries 2 A using an automated optical tracker. Calculate the magnitude of its magnetic dipole moment.",
+        "hi": "एक स्वचालित प्रकाशिक ट्रैकर का उपयोग करके 70 फेरों और 5 × 10⁻² m² क्षेत्रफल वाली समतल कुंडली में 2 A धारा बहती है। इसका चुंबकीय द्विध्रुव आघूर्ण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "14.00 A·m²",
+          "hi": "14.00 A·m²"
+        },
+        {
+          "en": "3.50 A·m²",
+          "hi": "3.50 A·m²"
+        },
+        {
+          "en": "7.00 A·m²",
+          "hi": "7.00 A·m²"
+        },
+        {
+          "en": "8.00 A·m²",
+          "hi": "8.00 A·m²"
+        }
+      ]
+    },
+    {
+      "id": "physics-moving-charges-and-magnetism_Q209",
+      "difficulty": "Medium",
+      "topic": "Magnetic Torque",
+      "subtopic": "Coil in Uniform Field",
+      "question": {
+        "en": "A coil of magnetic moment 12 A·m² is oriented at 30° to a uniform 0.7 T field along a smooth parabolic guideway. Find the restoring torque acting on it.",
+        "hi": "एक चिकने परवलयाकार गाइडवे के अनुदिश 12 A·m² चुंबकीय आघूर्ण वाली कुंडली 0.7 T के समरूप क्षेत्र से 30° कोण पर रखी है। इस पर लगने वाला बल-आघूर्ण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "4.20 N·m",
+          "hi": "4.20 N·m"
+        },
+        {
+          "en": "8.40 N·m",
+          "hi": "8.40 N·m"
+        },
+        {
+          "en": "12.60 N·m",
+          "hi": "12.60 N·m"
+        },
+        {
+          "en": "4.70 N·m",
+          "hi": "4.70 N·m"
+        }
+      ]
+    },
+    {
+      "id": "physics-moving-charges-and-magnetism_Q210",
+      "difficulty": "Hard",
+      "topic": "Galvanometer",
+      "subtopic": "Ammeter Shunt",
+      "question": {
+        "en": "A galvanometer of resistance 56 Ω gives full-scale deflection at 10 mA. What shunt resistance converts it into an ammeter of range 80 mA within an undergraduate mechanics lab?",
+        "hi": "एक स्नातक यांत्रिकी प्रयोगशाला के भीतर 56 Ω प्रतिरोध का धारामापी 10 mA पर पूर्ण विक्षेप देता है। इसे 80 mA परास के अमीटर में बदलने हेतु कितना शंट प्रतिरोध चाहिए?"
+      },
+      "options": [
+        {
+          "en": "56 Ω",
+          "hi": "56 Ω"
+        },
+        {
+          "en": "16 Ω",
+          "hi": "16 Ω"
+        },
+        {
+          "en": "8 Ω",
+          "hi": "8 Ω"
+        },
+        {
+          "en": "10 Ω",
+          "hi": "10 Ω"
+        }
+      ]
+    },
+    {
+      "id": "physics-moving-charges-and-magnetism_Q211",
+      "difficulty": "Medium",
+      "topic": "Cyclotron Motion",
+      "subtopic": "Radius Velocity Scaling",
+      "question": {
+        "en": "A charged particle enters a uniform magnetic field with radius 15 cm during a competitive mock drill. If its speed is multiplied by 3 at the same field B, what is the new radius?",
+        "hi": "एक प्रतियोगी मॉक अभ्यास के दौरान एक आवेशित कण समरूप चुंबकीय क्षेत्र में 15 cm त्रिज्या का वृत्त बनाता है। समान क्षेत्र B में इसकी चाल 3 गुनी करने पर नई त्रिज्या क्या होगी?"
+      },
+      "options": [
+        {
+          "en": "15 cm",
+          "hi": "15 cm"
+        },
+        {
+          "en": "45 cm",
+          "hi": "45 cm"
+        },
+        {
+          "en": "5 cm",
+          "hi": "5 cm"
+        },
+        {
+          "en": "135 cm",
+          "hi": "135 cm"
+        }
+      ]
+    },
+    {
+      "id": "physics-moving-charges-and-magnetism_Q212",
+      "difficulty": "Pro Max",
+      "topic": "Galvanometer",
+      "subtopic": "Voltmeter Multiplier",
+      "question": {
+        "en": "A galvanometer (G = 40 Ω, I_g = 3 mA) is converted into a 12 V voltmeter with a digital strobe timer. What series resistance is required?",
+        "hi": "एक डिजिटल स्ट्रोब टाइमर के साथ एक धारामापी (G = 40 Ω, I_g = 3 mA) को 12 V के वोल्टमीटर में बदलना है। आवश्यक श्रेणी प्रतिरोध ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "4000 Ω",
+          "hi": "4000 Ω"
+        },
+        {
+          "en": "3860 Ω",
+          "hi": "3860 Ω"
+        },
+        {
+          "en": "160 Ω",
+          "hi": "160 Ω"
+        },
+        {
+          "en": "3960 Ω",
+          "hi": "3960 Ω"
+        }
+      ]
+    },
+    {
+      "id": "physics-moving-charges-and-magnetism_Q213",
+      "difficulty": "Easy",
+      "topic": "Magnetic Force",
+      "subtopic": "Current-Carrying Wire",
+      "question": {
+        "en": "A straight wire of length 0.9 m carrying 9 A sits perpendicular to a 0.4 T uniform magnetic field across a horizontal marble slab. Find the magnetic force on the wire.",
+        "hi": "एक क्षैतिज संगमरमर की पट्टिका पर 0.9 m लंबाई का सीधा तार जिसमें 9 A धारा बह रही है, 0.4 T समरूप चुंबकीय क्षेत्र के लंबवत रखा है। तार पर चुंबकीय बल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "6.48 N",
+          "hi": "6.48 N"
+        },
+        {
+          "en": "1.62 N",
+          "hi": "1.62 N"
+        },
+        {
+          "en": "3.24 N",
+          "hi": "3.24 N"
+        },
+        {
+          "en": "4.24 N",
+          "hi": "4.24 N"
+        }
+      ]
+    },
+    {
+      "id": "physics-moving-charges-and-magnetism_Q214",
+      "difficulty": "Easy",
+      "topic": "Lorentz Force",
+      "subtopic": "Velocity Selector",
+      "question": {
+        "en": "In a crossed-field velocity selector in a closed cylindrical vessel with E = 4900 V/m and B = 0.7 T, what speed passes undeflected?",
+        "hi": "एक बंद बेलनाकार पात्र में लंबवत विद्युत व चुंबकीय क्षेत्र वाले वेग चयनक में E = 4900 V/m और B = 0.7 T है। बिना विक्षेपित हुए कौन सी चाल पार निकलेगी?"
+      },
+      "options": [
+        {
+          "en": "3500 m/s",
+          "hi": "3500 m/s"
+        },
+        {
+          "en": "14000 m/s",
+          "hi": "14000 m/s"
+        },
+        {
+          "en": "7000 m/s",
+          "hi": "7000 m/s"
+        },
+        {
+          "en": "7500 m/s",
+          "hi": "7500 m/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-moving-charges-and-magnetism_Q215",
+      "difficulty": "Medium",
+      "topic": "Magnetic Dipole",
+      "subtopic": "Coil Dipole Moment",
+      "question": {
+        "en": "A planar coil of 30 turns and area 5 × 10⁻² m² carries 3 A in a kinematics lab apparatus. Calculate the magnitude of its magnetic dipole moment.",
+        "hi": "एक गतिकी प्रयोगशाला उपकरण में 30 फेरों और 5 × 10⁻² m² क्षेत्रफल वाली समतल कुंडली में 3 A धारा बहती है। इसका चुंबकीय द्विध्रुव आघूर्ण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "9.00 A·m²",
+          "hi": "9.00 A·m²"
+        },
+        {
+          "en": "4.50 A·m²",
+          "hi": "4.50 A·m²"
+        },
+        {
+          "en": "2.25 A·m²",
+          "hi": "2.25 A·m²"
+        },
+        {
+          "en": "5.50 A·m²",
+          "hi": "5.50 A·m²"
+        }
+      ]
+    },
+    {
+      "id": "physics-moving-charges-and-magnetism_Q216",
+      "difficulty": "Medium",
+      "topic": "Magnetic Torque",
+      "subtopic": "Coil in Uniform Field",
+      "question": {
+        "en": "A coil of magnetic moment 14 A·m² is oriented at 30° to a uniform 0.2 T field during a ballistic range measurement. Find the restoring torque acting on it.",
+        "hi": "एक प्रक्षेप्य परास मापन के दौरान 14 A·m² चुंबकीय आघूर्ण वाली कुंडली 0.2 T के समरूप क्षेत्र से 30° कोण पर रखी है। इस पर लगने वाला बल-आघूर्ण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "2.80 N·m",
+          "hi": "2.80 N·m"
+        },
+        {
+          "en": "4.20 N·m",
+          "hi": "4.20 N·m"
+        },
+        {
+          "en": "1.40 N·m",
+          "hi": "1.40 N·m"
+        },
+        {
+          "en": "1.90 N·m",
+          "hi": "1.90 N·m"
+        }
+      ]
+    },
+    {
+      "id": "physics-moving-charges-and-magnetism_Q217",
+      "difficulty": "Medium",
+      "topic": "Cyclotron Motion",
+      "subtopic": "Radius Velocity Scaling",
+      "question": {
+        "en": "A charged particle enters a uniform magnetic field with radius 16 cm in an aerospace trajectory simulation. If its speed is multiplied by 4 at the same field B, what is the new radius?",
+        "hi": "एक एयरोस्पेस प्रक्षेपवक्र सिमुलेशन में एक आवेशित कण समरूप चुंबकीय क्षेत्र में 16 cm त्रिज्या का वृत्त बनाता है। समान क्षेत्र B में इसकी चाल 4 गुनी करने पर नई त्रिज्या क्या होगी?"
+      },
+      "options": [
+        {
+          "en": "16 cm",
+          "hi": "16 cm"
+        },
+        {
+          "en": "4 cm",
+          "hi": "4 cm"
+        },
+        {
+          "en": "64 cm",
+          "hi": "64 cm"
+        },
+        {
+          "en": "256 cm",
+          "hi": "256 cm"
+        }
+      ]
+    },
+    {
+      "id": "physics-moving-charges-and-magnetism_Q218",
+      "difficulty": "Pro Max",
+      "topic": "Galvanometer",
+      "subtopic": "Voltmeter Multiplier",
+      "question": {
+        "en": "A galvanometer (G = 50 Ω, I_g = 4 mA) is converted into a 20 V voltmeter within a vacuum chamber setup. What series resistance is required?",
+        "hi": "एक निर्वात कक्ष व्यवस्था के भीतर एक धारामापी (G = 50 Ω, I_g = 4 mA) को 20 V के वोल्टमीटर में बदलना है। आवश्यक श्रेणी प्रतिरोध ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "5000 Ω",
+          "hi": "5000 Ω"
+        },
+        {
+          "en": "4850 Ω",
+          "hi": "4850 Ω"
+        },
+        {
+          "en": "250 Ω",
+          "hi": "250 Ω"
+        },
+        {
+          "en": "4950 Ω",
+          "hi": "4950 Ω"
+        }
+      ]
+    },
+    {
+      "id": "physics-moving-charges-and-magnetism_Q219",
+      "difficulty": "Easy",
+      "topic": "Magnetic Force",
+      "subtopic": "Current-Carrying Wire",
+      "question": {
+        "en": "A straight wire of length 0.5 m carrying 10 A sits perpendicular to a 0.2 T uniform magnetic field during a rigid-body dynamics trial. Find the magnetic force on the wire.",
+        "hi": "एक दृढ़-पिंड गतिकी परीक्षण के दौरान 0.5 m लंबाई का सीधा तार जिसमें 10 A धारा बह रही है, 0.2 T समरूप चुंबकीय क्षेत्र के लंबवत रखा है। तार पर चुंबकीय बल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "1.00 N",
+          "hi": "1.00 N"
+        },
+        {
+          "en": "2.00 N",
+          "hi": "2.00 N"
+        },
+        {
+          "en": "0.50 N",
+          "hi": "0.50 N"
+        },
+        {
+          "en": "2.50 N",
+          "hi": "2.50 N"
+        }
+      ]
+    },
+    {
+      "id": "physics-moving-charges-and-magnetism_Q220",
+      "difficulty": "Easy",
+      "topic": "Lorentz Force",
+      "subtopic": "Velocity Selector",
+      "question": {
+        "en": "In a crossed-field velocity selector in a precision calorimetry rig with E = 2400 V/m and B = 0.3 T, what speed passes undeflected?",
+        "hi": "एक सटीक ऊष्मामिति रिग में लंबवत विद्युत व चुंबकीय क्षेत्र वाले वेग चयनक में E = 2400 V/m और B = 0.3 T है। बिना विक्षेपित हुए कौन सी चाल पार निकलेगी?"
+      },
+      "options": [
+        {
+          "en": "4000 m/s",
+          "hi": "4000 m/s"
+        },
+        {
+          "en": "8000 m/s",
+          "hi": "8000 m/s"
+        },
+        {
+          "en": "16000 m/s",
+          "hi": "16000 m/s"
+        },
+        {
+          "en": "8500 m/s",
+          "hi": "8500 m/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-moving-charges-and-magnetism_Q221",
+      "difficulty": "Medium",
+      "topic": "Magnetic Dipole",
+      "subtopic": "Coil Dipole Moment",
+      "question": {
+        "en": "A planar coil of 50 turns and area 5 × 10⁻² m² carries 3 A on an optical bench alignment. Calculate the magnitude of its magnetic dipole moment.",
+        "hi": "एक प्रकाशिक बेंच संरेखण पर 50 फेरों और 5 × 10⁻² m² क्षेत्रफल वाली समतल कुंडली में 3 A धारा बहती है। इसका चुंबकीय द्विध्रुव आघूर्ण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "15.00 A·m²",
+          "hi": "15.00 A·m²"
+        },
+        {
+          "en": "7.50 A·m²",
+          "hi": "7.50 A·m²"
+        },
+        {
+          "en": "3.75 A·m²",
+          "hi": "3.75 A·m²"
+        },
+        {
+          "en": "8.50 A·m²",
+          "hi": "8.50 A·m²"
+        }
+      ]
+    },
+    {
+      "id": "physics-moving-charges-and-magnetism_Q222",
+      "difficulty": "Medium",
+      "topic": "Magnetic Torque",
+      "subtopic": "Coil in Uniform Field",
+      "question": {
+        "en": "A coil of magnetic moment 16 A·m² is oriented at 30° to a uniform 0.2 T field in a rotational inertia experiment. Find the restoring torque acting on it.",
+        "hi": "एक घूर्णी जड़त्व प्रयोग में 16 A·m² चुंबकीय आघूर्ण वाली कुंडली 0.2 T के समरूप क्षेत्र से 30° कोण पर रखी है। इस पर लगने वाला बल-आघूर्ण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "1.60 N·m",
+          "hi": "1.60 N·m"
+        },
+        {
+          "en": "3.20 N·m",
+          "hi": "3.20 N·m"
+        },
+        {
+          "en": "4.80 N·m",
+          "hi": "4.80 N·m"
+        },
+        {
+          "en": "2.10 N·m",
+          "hi": "2.10 N·m"
+        }
+      ]
+    },
+    {
+      "id": "physics-moving-charges-and-magnetism_Q223",
+      "difficulty": "Hard",
+      "topic": "Galvanometer",
+      "subtopic": "Ammeter Shunt",
+      "question": {
+        "en": "A galvanometer of resistance 8 Ω gives full-scale deflection at 10 mA. What shunt resistance converts it into an ammeter of range 30 mA during a thermodynamic cycle run?",
+        "hi": "एक ऊष्मागतिक चक्र संचालन के दौरान 8 Ω प्रतिरोध का धारामापी 10 mA पर पूर्ण विक्षेप देता है। इसे 30 mA परास के अमीटर में बदलने हेतु कितना शंट प्रतिरोध चाहिए?"
+      },
+      "options": [
+        {
+          "en": "8 Ω",
+          "hi": "8 Ω"
+        },
+        {
+          "en": "4 Ω",
+          "hi": "4 Ω"
+        },
+        {
+          "en": "6 Ω",
+          "hi": "6 Ω"
+        },
+        {
+          "en": "9 Ω",
+          "hi": "9 Ω"
+        }
+      ]
+    },
+    {
+      "id": "physics-moving-charges-and-magnetism_Q224",
+      "difficulty": "Medium",
+      "topic": "Cyclotron Motion",
+      "subtopic": "Radius Velocity Scaling",
+      "question": {
+        "en": "A charged particle enters a uniform magnetic field with radius 16 cm inside a Helmholtz coil assembly. If its speed is multiplied by 4 at the same field B, what is the new radius?",
+        "hi": "एक हेल्महोल्ट्ज़ कुंडली असेंबली के अंदर एक आवेशित कण समरूप चुंबकीय क्षेत्र में 16 cm त्रिज्या का वृत्त बनाता है। समान क्षेत्र B में इसकी चाल 4 गुनी करने पर नई त्रिज्या क्या होगी?"
+      },
+      "options": [
+        {
+          "en": "16 cm",
+          "hi": "16 cm"
+        },
+        {
+          "en": "64 cm",
+          "hi": "64 cm"
+        },
+        {
+          "en": "4 cm",
+          "hi": "4 cm"
+        },
+        {
+          "en": "256 cm",
+          "hi": "256 cm"
+        }
+      ]
+    },
+    {
+      "id": "physics-moving-charges-and-magnetism_Q225",
+      "difficulty": "Pro Max",
+      "topic": "Galvanometer",
+      "subtopic": "Voltmeter Multiplier",
+      "question": {
+        "en": "A galvanometer (G = 30 Ω, I_g = 4 mA) is converted into a 12 V voltmeter in a Faraday induction demonstration. What series resistance is required?",
+        "hi": "एक फैराडे प्रेरण प्रदर्शन में एक धारामापी (G = 30 Ω, I_g = 4 mA) को 12 V के वोल्टमीटर में बदलना है। आवश्यक श्रेणी प्रतिरोध ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "3000 Ω",
+          "hi": "3000 Ω"
+        },
+        {
+          "en": "2970 Ω",
+          "hi": "2970 Ω"
+        },
+        {
+          "en": "2870 Ω",
+          "hi": "2870 Ω"
+        },
+        {
+          "en": "90 Ω",
+          "hi": "90 Ω"
+        }
+      ]
+    },
+    {
+      "id": "physics-moving-charges-and-magnetism_Q226",
+      "difficulty": "Extreme",
+      "question": {
+        "en": "Olympiad-level: A particle of mass m and charge q enters a uniform transverse magnetic field B occupying a slab of width d = (1/2)(mv/qB) perpendicularly with speed v. Find the angle of deviation of the particle as it exits the slab.",
+        "hi": "ओलंपियाड स्तर: m द्रव्यमान और q आवेश का कण v चाल से d = (1/2)(mv/qB) चौड़ाई के अनुप्रस्थ चुंबकीय क्षेत्र B में अभिलंबवत प्रवेश करता है। पट्टिका से बाहर निकलते समय कण का विचलन कोण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "60°",
+          "hi": "60°"
+        },
+        {
+          "en": "15°",
+          "hi": "15°"
+        },
+        {
+          "en": "30°",
+          "hi": "30°"
+        },
+        {
+          "en": "45°",
+          "hi": "45°"
+        }
+      ]
+    },
+    {
+      "id": "physics-moving-charges-and-magnetism_Q227",
+      "difficulty": "Extreme",
+      "question": {
+        "en": "Olympiad-level: A thin non-conducting circular disc of radius R with uniform surface charge density σ rotates about its symmetry axis at angular velocity ω. Find the magnetic field at its center.",
+        "hi": "ओलंपियाड स्तर: एकसमान पृष्ठ आवेश घनत्व σ वाली R त्रिज्या की पतली कुचालक चकती अपने सममिति अक्ष के परितः ω कोणीय वेग से घूम रही है। इसके केंद्र पर चुंबकीय क्षेत्र ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "μ₀σωR/2",
+          "hi": "μ₀σωR/2"
+        },
+        {
+          "en": "2μ₀σωR",
+          "hi": "2μ₀σωR"
+        },
+        {
+          "en": "μ₀σωR/4",
+          "hi": "μ₀σωR/4"
+        },
+        {
+          "en": "μ₀σωR",
+          "hi": "μ₀σωR"
+        }
+      ]
+    },
+    {
+      "id": "physics-moving-charges-and-magnetism_Q228",
+      "difficulty": "Easy",
+      "topic": "Magnetic Force",
+      "subtopic": "Current-Carrying Wire",
+      "question": {
+        "en": "A straight wire of length 0.7 m carrying 10 A sits perpendicular to a 0.5 T uniform magnetic field with a thin glass lens system. Find the magnetic force on the wire.",
+        "hi": "एक पतले कांच के लेंस तंत्र के साथ 0.7 m लंबाई का सीधा तार जिसमें 10 A धारा बह रही है, 0.5 T समरूप चुंबकीय क्षेत्र के लंबवत रखा है। तार पर चुंबकीय बल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "3.50 N",
+          "hi": "3.50 N"
+        },
+        {
+          "en": "7.00 N",
+          "hi": "7.00 N"
+        },
+        {
+          "en": "1.75 N",
+          "hi": "1.75 N"
+        },
+        {
+          "en": "4.50 N",
+          "hi": "4.50 N"
+        }
+      ]
+    },
+    {
+      "id": "physics-moving-charges-and-magnetism_Q229",
+      "difficulty": "Extreme",
+      "question": {
+        "en": "Olympiad-level: A thin non-conducting circular disc of radius R with uniform surface charge density σ rotates about its symmetry axis at angular velocity ω. Find its magnetic dipole moment.",
+        "hi": "ओलंपियाड स्तर: एकसमान पृष्ठ आवेश घनत्व σ वाली R त्रिज्या की पतली कुचालक चकती अपने अक्ष के परितः ω कोणीय वेग से घूम रही है। इसका चुंबकीय द्विध्रुव आघूर्ण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "πσωR⁴/2",
+          "hi": "πσωR⁴/2"
+        },
+        {
+          "en": "πσωR⁴/4",
+          "hi": "πσωR⁴/4"
+        },
+        {
+          "en": "πσωR³",
+          "hi": "πσωR³"
+        },
+        {
+          "en": "πσωR⁴/8",
+          "hi": "πσωR⁴/8"
+        }
+      ]
+    },
+    {
+      "id": "physics-moving-charges-and-magnetism_Q230",
+      "difficulty": "Easy",
+      "topic": "Lorentz Force",
+      "subtopic": "Velocity Selector",
+      "question": {
+        "en": "In a crossed-field velocity selector under steady-state laboratory conditions with E = 4000 V/m and B = 0.5 T, what speed passes undeflected?",
+        "hi": "स्थिर-अवस्था प्रयोगशाला परिस्थितियों में लंबवत विद्युत व चुंबकीय क्षेत्र वाले वेग चयनक में E = 4000 V/m और B = 0.5 T है। बिना विक्षेपित हुए कौन सी चाल पार निकलेगी?"
+      },
+      "options": [
+        {
+          "en": "8000 m/s",
+          "hi": "8000 m/s"
+        },
+        {
+          "en": "4000 m/s",
+          "hi": "4000 m/s"
+        },
+        {
+          "en": "16000 m/s",
+          "hi": "16000 m/s"
+        },
+        {
+          "en": "8500 m/s",
+          "hi": "8500 m/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-moving-charges-and-magnetism_Q231",
+      "difficulty": "Medium",
+      "topic": "Magnetic Dipole",
+      "subtopic": "Coil Dipole Moment",
+      "question": {
+        "en": "A planar coil of 70 turns and area 5 × 10⁻² m² carries 3 A in a JEE Main mechanics setup. Calculate the magnitude of its magnetic dipole moment.",
+        "hi": "एक JEE Main यांत्रिकी व्यवस्था में 70 फेरों और 5 × 10⁻² m² क्षेत्रफल वाली समतल कुंडली में 3 A धारा बहती है। इसका चुंबकीय द्विध्रुव आघूर्ण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "10.50 A·m²",
+          "hi": "10.50 A·m²"
+        },
+        {
+          "en": "21.00 A·m²",
+          "hi": "21.00 A·m²"
+        },
+        {
+          "en": "5.25 A·m²",
+          "hi": "5.25 A·m²"
+        },
+        {
+          "en": "11.50 A·m²",
+          "hi": "11.50 A·m²"
+        }
+      ]
+    },
+    {
+      "id": "physics-moving-charges-and-magnetism_Q232",
+      "difficulty": "Medium",
+      "topic": "Magnetic Torque",
+      "subtopic": "Coil in Uniform Field",
+      "question": {
+        "en": "A coil of magnetic moment 4 A·m² is oriented at 30° to a uniform 0.2 T field during a high-precision sensor calibration. Find the restoring torque acting on it.",
+        "hi": "एक उच्च-सटीकता संवेदक अंशांकन के दौरान 4 A·m² चुंबकीय आघूर्ण वाली कुंडली 0.2 T के समरूप क्षेत्र से 30° कोण पर रखी है। इस पर लगने वाला बल-आघूर्ण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "0.80 N·m",
+          "hi": "0.80 N·m"
+        },
+        {
+          "en": "1.20 N·m",
+          "hi": "1.20 N·m"
+        },
+        {
+          "en": "0.40 N·m",
+          "hi": "0.40 N·m"
+        },
+        {
+          "en": "0.90 N·m",
+          "hi": "0.90 N·m"
+        }
+      ]
+    },
+    {
+      "id": "physics-moving-charges-and-magnetism_Q233",
+      "difficulty": "Medium",
+      "topic": "Cyclotron Motion",
+      "subtopic": "Radius Velocity Scaling",
+      "question": {
+        "en": "A charged particle enters a uniform magnetic field with radius 16 cm in an evacuated glass tube. If its speed is multiplied by 4 at the same field B, what is the new radius?",
+        "hi": "एक निर्वातित कांच की नली में एक आवेशित कण समरूप चुंबकीय क्षेत्र में 16 cm त्रिज्या का वृत्त बनाता है। समान क्षेत्र B में इसकी चाल 4 गुनी करने पर नई त्रिज्या क्या होगी?"
+      },
+      "options": [
+        {
+          "en": "16 cm",
+          "hi": "16 cm"
+        },
+        {
+          "en": "64 cm",
+          "hi": "64 cm"
+        },
+        {
+          "en": "4 cm",
+          "hi": "4 cm"
+        },
+        {
+          "en": "256 cm",
+          "hi": "256 cm"
+        }
+      ]
+    },
+    {
+      "id": "physics-moving-charges-and-magnetism_Q234",
+      "difficulty": "Pro Max",
+      "topic": "Galvanometer",
+      "subtopic": "Voltmeter Multiplier",
+      "question": {
+        "en": "A galvanometer (G = 40 Ω, I_g = 4 mA) is converted into a 4 V voltmeter across a uniform field region. What series resistance is required?",
+        "hi": "एक समरूप क्षेत्र प्रदेश में एक धारामापी (G = 40 Ω, I_g = 4 mA) को 4 V के वोल्टमीटर में बदलना है। आवश्यक श्रेणी प्रतिरोध ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "1000 Ω",
+          "hi": "1000 Ω"
+        },
+        {
+          "en": "860 Ω",
+          "hi": "860 Ω"
+        },
+        {
+          "en": "960 Ω",
+          "hi": "960 Ω"
+        },
+        {
+          "en": "40 Ω",
+          "hi": "40 Ω"
+        }
+      ]
+    },
+    {
+      "id": "physics-moving-charges-and-magnetism_Q235",
+      "difficulty": "Easy",
+      "topic": "Magnetic Force",
+      "subtopic": "Current-Carrying Wire",
+      "question": {
+        "en": "A straight wire of length 0.9 m carrying 10 A sits perpendicular to a 0.3 T uniform magnetic field at a standard reference temperature. Find the magnetic force on the wire.",
+        "hi": "एक मानक संदर्भ ताप पर 0.9 m लंबाई का सीधा तार जिसमें 10 A धारा बह रही है, 0.3 T समरूप चुंबकीय क्षेत्र के लंबवत रखा है। तार पर चुंबकीय बल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "5.40 N",
+          "hi": "5.40 N"
+        },
+        {
+          "en": "1.35 N",
+          "hi": "1.35 N"
+        },
+        {
+          "en": "2.70 N",
+          "hi": "2.70 N"
+        },
+        {
+          "en": "3.70 N",
+          "hi": "3.70 N"
+        }
+      ]
+    },
+    {
+      "id": "physics-moving-charges-and-magnetism_Q236",
+      "difficulty": "Easy",
+      "topic": "Lorentz Force",
+      "subtopic": "Velocity Selector",
+      "question": {
+        "en": "In a crossed-field velocity selector in a multi-stage experimental setup with E = 5600 V/m and B = 0.7 T, what speed passes undeflected?",
+        "hi": "एक बहु-चरणीय प्रायोगिक व्यवस्था में लंबवत विद्युत व चुंबकीय क्षेत्र वाले वेग चयनक में E = 5600 V/m और B = 0.7 T है। बिना विक्षेपित हुए कौन सी चाल पार निकलेगी?"
+      },
+      "options": [
+        {
+          "en": "4000 m/s",
+          "hi": "4000 m/s"
+        },
+        {
+          "en": "16000 m/s",
+          "hi": "16000 m/s"
+        },
+        {
+          "en": "8500 m/s",
+          "hi": "8500 m/s"
+        },
+        {
+          "en": "8000 m/s",
+          "hi": "8000 m/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-moving-charges-and-magnetism_Q237",
+      "difficulty": "Medium",
+      "topic": "Magnetic Torque",
+      "subtopic": "Coil in Uniform Field",
+      "question": {
+        "en": "A coil of magnetic moment 6 A·m² is oriented at 30° to a uniform 0.2 T field along a calibrated metric scale. Find the restoring torque acting on it.",
+        "hi": "एक अंशांकित मीट्रिक पैमाने के अनुदिश 6 A·m² चुंबकीय आघूर्ण वाली कुंडली 0.2 T के समरूप क्षेत्र से 30° कोण पर रखी है। इस पर लगने वाला बल-आघूर्ण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "1.20 N·m",
+          "hi": "1.20 N·m"
+        },
+        {
+          "en": "1.80 N·m",
+          "hi": "1.80 N·m"
+        },
+        {
+          "en": "0.60 N·m",
+          "hi": "0.60 N·m"
+        },
+        {
+          "en": "1.10 N·m",
+          "hi": "1.10 N·m"
+        }
+      ]
+    },
+    {
+      "id": "physics-moving-charges-and-magnetism_Q238",
+      "difficulty": "Hard",
+      "topic": "Galvanometer",
+      "subtopic": "Ammeter Shunt",
+      "question": {
+        "en": "A galvanometer of resistance 10 Ω gives full-scale deflection at 10 mA. What shunt resistance converts it into an ammeter of range 30 mA in a university physics demonstration?",
+        "hi": "एक विश्वविद्यालय भौतिकी प्रदर्शन में 10 Ω प्रतिरोध का धारामापी 10 mA पर पूर्ण विक्षेप देता है। इसे 30 mA परास के अमीटर में बदलने हेतु कितना शंट प्रतिरोध चाहिए?"
+      },
+      "options": [
+        {
+          "en": "10 Ω",
+          "hi": "10 Ω"
+        },
+        {
+          "en": "5 Ω",
+          "hi": "5 Ω"
+        },
+        {
+          "en": "7 Ω",
+          "hi": "7 Ω"
+        },
+        {
+          "en": "14 Ω",
+          "hi": "14 Ω"
+        }
+      ]
+    },
+    {
+      "id": "physics-moving-charges-and-magnetism_Q239",
+      "difficulty": "Pro Max",
+      "topic": "Galvanometer",
+      "subtopic": "Voltmeter Multiplier",
+      "question": {
+        "en": "A galvanometer (G = 50 Ω, I_g = 4 mA) is converted into a 16 V voltmeter inside an acoustic-isolated bay. What series resistance is required?",
+        "hi": "एक ध्वनि-रोधित कक्ष के भीतर एक धारामापी (G = 50 Ω, I_g = 4 mA) को 16 V के वोल्टमीटर में बदलना है। आवश्यक श्रेणी प्रतिरोध ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "4000 Ω",
+          "hi": "4000 Ω"
+        },
+        {
+          "en": "3850 Ω",
+          "hi": "3850 Ω"
+        },
+        {
+          "en": "200 Ω",
+          "hi": "200 Ω"
+        },
+        {
+          "en": "3950 Ω",
+          "hi": "3950 Ω"
+        }
+      ]
+    },
+    {
+      "id": "physics-moving-charges-and-magnetism_Q240",
+      "difficulty": "Easy",
+      "topic": "Magnetic Force",
+      "subtopic": "Current-Carrying Wire",
+      "question": {
+        "en": "A straight wire of length 0.5 m carrying 10 A sits perpendicular to a 0.6 T uniform magnetic field for a quantitative verification check. Find the magnetic force on the wire.",
+        "hi": "एक मात्रात्मक सत्यापन जाँच के लिए 0.5 m लंबाई का सीधा तार जिसमें 10 A धारा बह रही है, 0.6 T समरूप चुंबकीय क्षेत्र के लंबवत रखा है। तार पर चुंबकीय बल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "6.00 N",
+          "hi": "6.00 N"
+        },
+        {
+          "en": "3.00 N",
+          "hi": "3.00 N"
+        },
+        {
+          "en": "1.50 N",
+          "hi": "1.50 N"
+        },
+        {
+          "en": "4.00 N",
+          "hi": "4.00 N"
+        }
+      ]
+    },
+    {
+      "id": "physics-moving-charges-and-magnetism_Q241",
+      "difficulty": "Medium",
+      "topic": "Magnetic Dipole",
+      "subtopic": "Coil Dipole Moment",
+      "question": {
+        "en": "A planar coil of 50 turns and area 5 × 10⁻² m² carries 3 A during a textbook benchmark exercise. Calculate the magnitude of its magnetic dipole moment.",
+        "hi": "एक पाठ्यपुस्तक मानक अभ्यास के दौरान 50 फेरों और 5 × 10⁻² m² क्षेत्रफल वाली समतल कुंडली में 3 A धारा बहती है। इसका चुंबकीय द्विध्रुव आघूर्ण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "7.50 A·m²",
+          "hi": "7.50 A·m²"
+        },
+        {
+          "en": "15.00 A·m²",
+          "hi": "15.00 A·m²"
+        },
+        {
+          "en": "3.75 A·m²",
+          "hi": "3.75 A·m²"
+        },
+        {
+          "en": "8.50 A·m²",
+          "hi": "8.50 A·m²"
+        }
+      ]
+    },
+    {
+      "id": "physics-moving-charges-and-magnetism_Q242",
+      "difficulty": "Medium",
+      "topic": "Magnetic Torque",
+      "subtopic": "Coil in Uniform Field",
+      "question": {
+        "en": "A coil of magnetic moment 8 A·m² is oriented at 30° to a uniform 0.2 T field in a diagnostic sensor test. Find the restoring torque acting on it.",
+        "hi": "एक नैदानिक संवेदक परीक्षण में 8 A·m² चुंबकीय आघूर्ण वाली कुंडली 0.2 T के समरूप क्षेत्र से 30° कोण पर रखी है। इस पर लगने वाला बल-आघूर्ण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "1.60 N·m",
+          "hi": "1.60 N·m"
+        },
+        {
+          "en": "2.40 N·m",
+          "hi": "2.40 N·m"
+        },
+        {
+          "en": "1.30 N·m",
+          "hi": "1.30 N·m"
+        },
+        {
+          "en": "0.80 N·m",
+          "hi": "0.80 N·m"
+        }
+      ]
+    },
+    {
+      "id": "physics-moving-charges-and-magnetism_Q243",
+      "difficulty": "Hard",
+      "topic": "Galvanometer",
+      "subtopic": "Ammeter Shunt",
+      "question": {
+        "en": "A galvanometer of resistance 16 Ω gives full-scale deflection at 10 mA. What shunt resistance converts it into an ammeter of range 30 mA across a calibrated measurement zone?",
+        "hi": "एक अंशांकित मापन क्षेत्र में 16 Ω प्रतिरोध का धारामापी 10 mA पर पूर्ण विक्षेप देता है। इसे 30 mA परास के अमीटर में बदलने हेतु कितना शंट प्रतिरोध चाहिए?"
+      },
+      "options": [
+        {
+          "en": "16 Ω",
+          "hi": "16 Ω"
+        },
+        {
+          "en": "8 Ω",
+          "hi": "8 Ω"
+        },
+        {
+          "en": "10 Ω",
+          "hi": "10 Ω"
+        },
+        {
+          "en": "13 Ω",
+          "hi": "13 Ω"
+        }
+      ]
+    },
+    {
+      "id": "physics-moving-charges-and-magnetism_Q244",
+      "difficulty": "Pro Max",
+      "topic": "Galvanometer",
+      "subtopic": "Voltmeter Multiplier",
+      "question": {
+        "en": "A galvanometer (G = 30 Ω, I_g = 4 mA) is converted into a 8 V voltmeter during a standard NCERT verification. What series resistance is required?",
+        "hi": "एक मानक NCERT सत्यापन के दौरान एक धारामापी (G = 30 Ω, I_g = 4 mA) को 8 V के वोल्टमीटर में बदलना है। आवश्यक श्रेणी प्रतिरोध ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "2000 Ω",
+          "hi": "2000 Ω"
+        },
+        {
+          "en": "1870 Ω",
+          "hi": "1870 Ω"
+        },
+        {
+          "en": "1970 Ω",
+          "hi": "1970 Ω"
+        },
+        {
+          "en": "60 Ω",
+          "hi": "60 Ω"
+        }
+      ]
+    },
+    {
+      "id": "physics-moving-charges-and-magnetism_Q245",
+      "difficulty": "Easy",
+      "topic": "Magnetic Force",
+      "subtopic": "Current-Carrying Wire",
+      "question": {
+        "en": "A straight wire of length 0.7 m carrying 10 A sits perpendicular to a 0.4 T uniform magnetic field on a rigid steel mounting frame. Find the magnetic force on the wire.",
+        "hi": "एक दृढ़ इस्पात माउंटिंग फ्रेम पर 0.7 m लंबाई का सीधा तार जिसमें 10 A धारा बह रही है, 0.4 T समरूप चुंबकीय क्षेत्र के लंबवत रखा है। तार पर चुंबकीय बल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "5.60 N",
+          "hi": "5.60 N"
+        },
+        {
+          "en": "1.40 N",
+          "hi": "1.40 N"
+        },
+        {
+          "en": "3.80 N",
+          "hi": "3.80 N"
+        },
+        {
+          "en": "2.80 N",
+          "hi": "2.80 N"
+        }
+      ]
+    },
+    {
+      "id": "physics-moving-charges-and-magnetism_Q246",
+      "difficulty": "Easy",
+      "topic": "Lorentz Force",
+      "subtopic": "Velocity Selector",
+      "question": {
+        "en": "In a crossed-field velocity selector inside a temperature-regulated hood with E = 4000 V/m and B = 0.5 T, what speed passes undeflected?",
+        "hi": "एक ताप-नियंत्रित हुड के भीतर लंबवत विद्युत व चुंबकीय क्षेत्र वाले वेग चयनक में E = 4000 V/m और B = 0.5 T है। बिना विक्षेपित हुए कौन सी चाल पार निकलेगी?"
+      },
+      "options": [
+        {
+          "en": "4000 m/s",
+          "hi": "4000 m/s"
+        },
+        {
+          "en": "16000 m/s",
+          "hi": "16000 m/s"
+        },
+        {
+          "en": "8500 m/s",
+          "hi": "8500 m/s"
+        },
+        {
+          "en": "8000 m/s",
+          "hi": "8000 m/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-moving-charges-and-magnetism_Q247",
+      "difficulty": "Medium",
+      "topic": "Biot-Savart Law",
+      "subtopic": "Circular Loop Center",
+      "question": {
+        "en": "A circular coil of 1 turn and radius 5 m carries a steady current of 6 A using an automated optical tracker. Express the magnetic field at its center in terms of μ₀.",
+        "hi": "एक स्वचालित प्रकाशिक ट्रैकर का उपयोग करके 5 m त्रिज्या की एक फेरे वाली वृत्ताकार कुंडली में 6 A धारा प्रवाहित हो रही है। केंद्र पर चुंबकीय क्षेत्र μ₀ के पदों में ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "6/5 μ₀ T",
+          "hi": "6/5 μ₀ T"
+        },
+        {
+          "en": "3/5 μ₀ T",
+          "hi": "3/5 μ₀ T"
+        },
+        {
+          "en": "3/10 μ₀ T",
+          "hi": "3/10 μ₀ T"
+        },
+        {
+          "en": "8/5 μ₀ T",
+          "hi": "8/5 μ₀ T"
+        }
+      ]
+    },
+    {
+      "id": "physics-moving-charges-and-magnetism_Q248",
+      "difficulty": "Medium",
+      "topic": "Magnetic Dipole",
+      "subtopic": "Coil Dipole Moment",
+      "question": {
+        "en": "A planar coil of 70 turns and area 5 × 10⁻² m² carries 3 A along a smooth parabolic guideway. Calculate the magnitude of its magnetic dipole moment.",
+        "hi": "एक चिकने परवलयाकार गाइडवे के अनुदिश 70 फेरों और 5 × 10⁻² m² क्षेत्रफल वाली समतल कुंडली में 3 A धारा बहती है। इसका चुंबकीय द्विध्रुव आघूर्ण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "21.00 A·m²",
+          "hi": "21.00 A·m²"
+        },
+        {
+          "en": "5.25 A·m²",
+          "hi": "5.25 A·m²"
+        },
+        {
+          "en": "10.50 A·m²",
+          "hi": "10.50 A·m²"
+        },
+        {
+          "en": "11.50 A·m²",
+          "hi": "11.50 A·m²"
+        }
+      ]
+    },
+    {
+      "id": "physics-moving-charges-and-magnetism_Q249",
+      "difficulty": "Medium",
+      "topic": "Magnetic Torque",
+      "subtopic": "Coil in Uniform Field",
+      "question": {
+        "en": "A coil of magnetic moment 10 A·m² is oriented at 30° to a uniform 0.2 T field within an undergraduate mechanics lab. Find the restoring torque acting on it.",
+        "hi": "एक स्नातक यांत्रिकी प्रयोगशाला के भीतर 10 A·m² चुंबकीय आघूर्ण वाली कुंडली 0.2 T के समरूप क्षेत्र से 30° कोण पर रखी है। इस पर लगने वाला बल-आघूर्ण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "2.00 N·m",
+          "hi": "2.00 N·m"
+        },
+        {
+          "en": "3.00 N·m",
+          "hi": "3.00 N·m"
+        },
+        {
+          "en": "1.00 N·m",
+          "hi": "1.00 N·m"
+        },
+        {
+          "en": "1.50 N·m",
+          "hi": "1.50 N·m"
+        }
+      ]
+    },
+    {
+      "id": "physics-moving-charges-and-magnetism_Q250",
+      "difficulty": "Hard",
+      "topic": "Galvanometer",
+      "subtopic": "Ammeter Shunt",
+      "question": {
+        "en": "A galvanometer of resistance 12 Ω gives full-scale deflection at 10 mA. What shunt resistance converts it into an ammeter of range 30 mA during a competitive mock drill?",
+        "hi": "एक प्रतियोगी मॉक अभ्यास के दौरान 12 Ω प्रतिरोध का धारामापी 10 mA पर पूर्ण विक्षेप देता है। इसे 30 mA परास के अमीटर में बदलने हेतु कितना शंट प्रतिरोध चाहिए?"
+      },
+      "options": [
+        {
+          "en": "12 Ω",
+          "hi": "12 Ω"
+        },
+        {
+          "en": "8 Ω",
+          "hi": "8 Ω"
+        },
+        {
+          "en": "11 Ω",
+          "hi": "11 Ω"
+        },
+        {
+          "en": "6 Ω",
+          "hi": "6 Ω"
+        }
+      ]
+    },
+    {
+      "id": "physics-moving-charges-and-magnetism_Q251",
+      "difficulty": "Medium",
+      "topic": "Cyclotron Motion",
+      "subtopic": "Radius Velocity Scaling",
+      "question": {
+        "en": "A charged particle enters a uniform magnetic field with radius 16 cm with a digital strobe timer. If its speed is multiplied by 4 at the same field B, what is the new radius?",
+        "hi": "एक डिजिटल स्ट्रोब टाइमर के साथ एक आवेशित कण समरूप चुंबकीय क्षेत्र में 16 cm त्रिज्या का वृत्त बनाता है। समान क्षेत्र B में इसकी चाल 4 गुनी करने पर नई त्रिज्या क्या होगी?"
+      },
+      "options": [
+        {
+          "en": "16 cm",
+          "hi": "16 cm"
+        },
+        {
+          "en": "4 cm",
+          "hi": "4 cm"
+        },
+        {
+          "en": "256 cm",
+          "hi": "256 cm"
+        },
+        {
+          "en": "64 cm",
+          "hi": "64 cm"
+        }
+      ]
+    },
+    {
+      "id": "physics-moving-charges-and-magnetism_Q252",
+      "difficulty": "Pro Max",
+      "topic": "Galvanometer",
+      "subtopic": "Voltmeter Multiplier",
+      "question": {
+        "en": "A galvanometer (G = 40 Ω, I_g = 4 mA) is converted into a 20 V voltmeter across a horizontal marble slab. What series resistance is required?",
+        "hi": "एक क्षैतिज संगमरमर की पट्टिका पर एक धारामापी (G = 40 Ω, I_g = 4 mA) को 20 V के वोल्टमीटर में बदलना है। आवश्यक श्रेणी प्रतिरोध ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "4960 Ω",
+          "hi": "4960 Ω"
+        },
+        {
+          "en": "5000 Ω",
+          "hi": "5000 Ω"
+        },
+        {
+          "en": "4860 Ω",
+          "hi": "4860 Ω"
+        },
+        {
+          "en": "200 Ω",
+          "hi": "200 Ω"
+        }
+      ]
+    },
+    {
+      "id": "physics-moving-charges-and-magnetism_Q253",
+      "difficulty": "Easy",
+      "topic": "Magnetic Force",
+      "subtopic": "Current-Carrying Wire",
+      "question": {
+        "en": "A straight wire of length 0.9 m carrying 10 A sits perpendicular to a 0.2 T uniform magnetic field in a closed cylindrical vessel. Find the magnetic force on the wire.",
+        "hi": "एक बंद बेलनाकार पात्र में 0.9 m लंबाई का सीधा तार जिसमें 10 A धारा बह रही है, 0.2 T समरूप चुंबकीय क्षेत्र के लंबवत रखा है। तार पर चुंबकीय बल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "3.60 N",
+          "hi": "3.60 N"
+        },
+        {
+          "en": "0.90 N",
+          "hi": "0.90 N"
+        },
+        {
+          "en": "2.80 N",
+          "hi": "2.80 N"
+        },
+        {
+          "en": "1.80 N",
+          "hi": "1.80 N"
+        }
+      ]
+    },
+    {
+      "id": "physics-moving-charges-and-magnetism_Q254",
+      "difficulty": "Easy",
+      "topic": "Lorentz Force",
+      "subtopic": "Velocity Selector",
+      "question": {
+        "en": "In a crossed-field velocity selector on a friction-compensated track with E = 5600 V/m and B = 0.7 T, what speed passes undeflected?",
+        "hi": "एक घर्षण-क्षतिपूर्त पथ पर लंबवत विद्युत व चुंबकीय क्षेत्र वाले वेग चयनक में E = 5600 V/m और B = 0.7 T है। बिना विक्षेपित हुए कौन सी चाल पार निकलेगी?"
+      },
+      "options": [
+        {
+          "en": "4000 m/s",
+          "hi": "4000 m/s"
+        },
+        {
+          "en": "8000 m/s",
+          "hi": "8000 m/s"
+        },
+        {
+          "en": "16000 m/s",
+          "hi": "16000 m/s"
+        },
+        {
+          "en": "8500 m/s",
+          "hi": "8500 m/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-moving-charges-and-magnetism_Q255",
+      "difficulty": "Medium",
+      "topic": "Biot-Savart Law",
+      "subtopic": "Circular Loop Center",
+      "question": {
+        "en": "A circular coil of 1 turn and radius 3 m carries a steady current of 10 A in a kinematics lab apparatus. Express the magnetic field at its center in terms of μ₀.",
+        "hi": "एक गतिकी प्रयोगशाला उपकरण में 3 m त्रिज्या की एक फेरे वाली वृत्ताकार कुंडली में 10 A धारा प्रवाहित हो रही है। केंद्र पर चुंबकीय क्षेत्र μ₀ के पदों में ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "10/3 μ₀ T",
+          "hi": "10/3 μ₀ T"
+        },
+        {
+          "en": "5/6 μ₀ T",
+          "hi": "5/6 μ₀ T"
+        },
+        {
+          "en": "5/3 μ₀ T",
+          "hi": "5/3 μ₀ T"
+        },
+        {
+          "en": "8/3 μ₀ T",
+          "hi": "8/3 μ₀ T"
+        }
+      ]
+    },
+    {
+      "id": "physics-moving-charges-and-magnetism_Q256",
+      "difficulty": "Medium",
+      "topic": "Magnetic Dipole",
+      "subtopic": "Coil Dipole Moment",
+      "question": {
+        "en": "A planar coil of 30 turns and area 5 × 10⁻² m² carries 4 A during a ballistic range measurement. Calculate the magnitude of its magnetic dipole moment.",
+        "hi": "एक प्रक्षेप्य परास मापन के दौरान 30 फेरों और 5 × 10⁻² m² क्षेत्रफल वाली समतल कुंडली में 4 A धारा बहती है। इसका चुंबकीय द्विध्रुव आघूर्ण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "12.00 A·m²",
+          "hi": "12.00 A·m²"
+        },
+        {
+          "en": "3.00 A·m²",
+          "hi": "3.00 A·m²"
+        },
+        {
+          "en": "7.00 A·m²",
+          "hi": "7.00 A·m²"
+        },
+        {
+          "en": "6.00 A·m²",
+          "hi": "6.00 A·m²"
+        }
+      ]
+    },
+    {
+      "id": "physics-moving-charges-and-magnetism_Q257",
+      "difficulty": "Hard",
+      "topic": "Galvanometer",
+      "subtopic": "Ammeter Shunt",
+      "question": {
+        "en": "A galvanometer of resistance 12 Ω gives full-scale deflection at 10 mA. What shunt resistance converts it into an ammeter of range 40 mA in an aerospace trajectory simulation?",
+        "hi": "एक एयरोस्पेस प्रक्षेपवक्र सिमुलेशन में 12 Ω प्रतिरोध का धारामापी 10 mA पर पूर्ण विक्षेप देता है। इसे 40 mA परास के अमीटर में बदलने हेतु कितना शंट प्रतिरोध चाहिए?"
+      },
+      "options": [
+        {
+          "en": "12 Ω",
+          "hi": "12 Ω"
+        },
+        {
+          "en": "4 Ω",
+          "hi": "4 Ω"
+        },
+        {
+          "en": "8 Ω",
+          "hi": "8 Ω"
+        },
+        {
+          "en": "6 Ω",
+          "hi": "6 Ω"
+        }
+      ]
+    },
+    {
+      "id": "physics-moving-charges-and-magnetism_Q258",
+      "difficulty": "Medium",
+      "topic": "Cyclotron Motion",
+      "subtopic": "Radius Velocity Scaling",
+      "question": {
+        "en": "A charged particle enters a uniform magnetic field with radius 17 cm within a vacuum chamber setup. If its speed is multiplied by 5 at the same field B, what is the new radius?",
+        "hi": "एक निर्वात कक्ष व्यवस्था के भीतर एक आवेशित कण समरूप चुंबकीय क्षेत्र में 17 cm त्रिज्या का वृत्त बनाता है। समान क्षेत्र B में इसकी चाल 5 गुनी करने पर नई त्रिज्या क्या होगी?"
+      },
+      "options": [
+        {
+          "en": "17 cm",
+          "hi": "17 cm"
+        },
+        {
+          "en": "85 cm",
+          "hi": "85 cm"
+        },
+        {
+          "en": "22 cm",
+          "hi": "22 cm"
+        },
+        {
+          "en": "425 cm",
+          "hi": "425 cm"
+        }
+      ]
+    },
+    {
+      "id": "physics-moving-charges-and-magnetism_Q259",
+      "difficulty": "Pro Max",
+      "topic": "Galvanometer",
+      "subtopic": "Voltmeter Multiplier",
+      "question": {
+        "en": "A galvanometer (G = 50 Ω, I_g = 5 mA) is converted into a 20 V voltmeter during a rigid-body dynamics trial. What series resistance is required?",
+        "hi": "एक दृढ़-पिंड गतिकी परीक्षण के दौरान एक धारामापी (G = 50 Ω, I_g = 5 mA) को 20 V के वोल्टमीटर में बदलना है। आवश्यक श्रेणी प्रतिरोध ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "4000 Ω",
+          "hi": "4000 Ω"
+        },
+        {
+          "en": "3850 Ω",
+          "hi": "3850 Ω"
+        },
+        {
+          "en": "3950 Ω",
+          "hi": "3950 Ω"
+        },
+        {
+          "en": "200 Ω",
+          "hi": "200 Ω"
+        }
+      ]
+    },
+    {
+      "id": "physics-moving-charges-and-magnetism_Q260",
+      "difficulty": "Easy",
+      "topic": "Magnetic Force",
+      "subtopic": "Current-Carrying Wire",
+      "question": {
+        "en": "A straight wire of length 0.5 m carrying 11 A sits perpendicular to a 0.5 T uniform magnetic field in a precision calorimetry rig. Find the magnetic force on the wire.",
+        "hi": "एक सटीक ऊष्मामिति रिग में 0.5 m लंबाई का सीधा तार जिसमें 11 A धारा बह रही है, 0.5 T समरूप चुंबकीय क्षेत्र के लंबवत रखा है। तार पर चुंबकीय बल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "5.50 N",
+          "hi": "5.50 N"
+        },
+        {
+          "en": "1.38 N",
+          "hi": "1.38 N"
+        },
+        {
+          "en": "3.75 N",
+          "hi": "3.75 N"
+        },
+        {
+          "en": "2.75 N",
+          "hi": "2.75 N"
+        }
+      ]
+    },
+    {
+      "id": "physics-moving-charges-and-magnetism_Q261",
+      "difficulty": "Easy",
+      "topic": "Lorentz Force",
+      "subtopic": "Velocity Selector",
+      "question": {
+        "en": "In a crossed-field velocity selector across an electromagnetic test bench with E = 2700 V/m and B = 0.3 T, what speed passes undeflected?",
+        "hi": "एक विद्युत-चुंबकीय परीक्षण बेंच पर लंबवत विद्युत व चुंबकीय क्षेत्र वाले वेग चयनक में E = 2700 V/m और B = 0.3 T है। बिना विक्षेपित हुए कौन सी चाल पार निकलेगी?"
+      },
+      "options": [
+        {
+          "en": "4500 m/s",
+          "hi": "4500 m/s"
+        },
+        {
+          "en": "18000 m/s",
+          "hi": "18000 m/s"
+        },
+        {
+          "en": "9500 m/s",
+          "hi": "9500 m/s"
+        },
+        {
+          "en": "9000 m/s",
+          "hi": "9000 m/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-moving-charges-and-magnetism_Q262",
+      "difficulty": "Medium",
+      "topic": "Magnetic Dipole",
+      "subtopic": "Coil Dipole Moment",
+      "question": {
+        "en": "A planar coil of 50 turns and area 5 × 10⁻² m² carries 4 A in a rotational inertia experiment. Calculate the magnitude of its magnetic dipole moment.",
+        "hi": "एक घूर्णी जड़त्व प्रयोग में 50 फेरों और 5 × 10⁻² m² क्षेत्रफल वाली समतल कुंडली में 4 A धारा बहती है। इसका चुंबकीय द्विध्रुव आघूर्ण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "20.00 A·m²",
+          "hi": "20.00 A·m²"
+        },
+        {
+          "en": "5.00 A·m²",
+          "hi": "5.00 A·m²"
+        },
+        {
+          "en": "10.00 A·m²",
+          "hi": "10.00 A·m²"
+        },
+        {
+          "en": "11.00 A·m²",
+          "hi": "11.00 A·m²"
+        }
+      ]
+    },
+    {
+      "id": "physics-moving-charges-and-magnetism_Q263",
+      "difficulty": "Medium",
+      "topic": "Magnetic Torque",
+      "subtopic": "Coil in Uniform Field",
+      "question": {
+        "en": "A coil of magnetic moment 14 A·m² is oriented at 30° to a uniform 0.3 T field during a thermodynamic cycle run. Find the restoring torque acting on it.",
+        "hi": "एक ऊष्मागतिक चक्र संचालन के दौरान 14 A·m² चुंबकीय आघूर्ण वाली कुंडली 0.3 T के समरूप क्षेत्र से 30° कोण पर रखी है। इस पर लगने वाला बल-आघूर्ण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "2.10 N·m",
+          "hi": "2.10 N·m"
+        },
+        {
+          "en": "4.20 N·m",
+          "hi": "4.20 N·m"
+        },
+        {
+          "en": "6.30 N·m",
+          "hi": "6.30 N·m"
+        },
+        {
+          "en": "2.60 N·m",
+          "hi": "2.60 N·m"
+        }
+      ]
+    },
+    {
+      "id": "physics-moving-charges-and-magnetism_Q264",
+      "difficulty": "Hard",
+      "topic": "Galvanometer",
+      "subtopic": "Ammeter Shunt",
+      "question": {
+        "en": "A galvanometer of resistance 21 Ω gives full-scale deflection at 10 mA. What shunt resistance converts it into an ammeter of range 40 mA inside a Helmholtz coil assembly?",
+        "hi": "एक हेल्महोल्ट्ज़ कुंडली असेंबली के अंदर 21 Ω प्रतिरोध का धारामापी 10 mA पर पूर्ण विक्षेप देता है। इसे 40 mA परास के अमीटर में बदलने हेतु कितना शंट प्रतिरोध चाहिए?"
+      },
+      "options": [
+        {
+          "en": "21 Ω",
+          "hi": "21 Ω"
+        },
+        {
+          "en": "7 Ω",
+          "hi": "7 Ω"
+        },
+        {
+          "en": "14 Ω",
+          "hi": "14 Ω"
+        },
+        {
+          "en": "9 Ω",
+          "hi": "9 Ω"
+        }
+      ]
+    },
+    {
+      "id": "physics-moving-charges-and-magnetism_Q265",
+      "difficulty": "Medium",
+      "topic": "Cyclotron Motion",
+      "subtopic": "Radius Velocity Scaling",
+      "question": {
+        "en": "A charged particle enters a uniform magnetic field with radius 17 cm in a Faraday induction demonstration. If its speed is multiplied by 5 at the same field B, what is the new radius?",
+        "hi": "एक फैराडे प्रेरण प्रदर्शन में एक आवेशित कण समरूप चुंबकीय क्षेत्र में 17 cm त्रिज्या का वृत्त बनाता है। समान क्षेत्र B में इसकी चाल 5 गुनी करने पर नई त्रिज्या क्या होगी?"
+      },
+      "options": [
+        {
+          "en": "17 cm",
+          "hi": "17 cm"
+        },
+        {
+          "en": "22 cm",
+          "hi": "22 cm"
+        },
+        {
+          "en": "425 cm",
+          "hi": "425 cm"
+        },
+        {
+          "en": "85 cm",
+          "hi": "85 cm"
+        }
+      ]
+    },
+    {
+      "id": "physics-moving-charges-and-magnetism_Q266",
+      "difficulty": "Pro Max",
+      "topic": "Galvanometer",
+      "subtopic": "Voltmeter Multiplier",
+      "question": {
+        "en": "A galvanometer (G = 30 Ω, I_g = 5 mA) is converted into a 10 V voltmeter with a thin glass lens system. What series resistance is required?",
+        "hi": "एक पतले कांच के लेंस तंत्र के साथ एक धारामापी (G = 30 Ω, I_g = 5 mA) को 10 V के वोल्टमीटर में बदलना है। आवश्यक श्रेणी प्रतिरोध ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "1970 Ω",
+          "hi": "1970 Ω"
+        },
+        {
+          "en": "2000 Ω",
+          "hi": "2000 Ω"
+        },
+        {
+          "en": "1870 Ω",
+          "hi": "1870 Ω"
+        },
+        {
+          "en": "60 Ω",
+          "hi": "60 Ω"
+        }
+      ]
+    },
+    {
+      "id": "physics-moving-charges-and-magnetism_Q267",
+      "difficulty": "Easy",
+      "topic": "Lorentz Force",
+      "subtopic": "Velocity Selector",
+      "question": {
+        "en": "In a crossed-field velocity selector for an Olympiad physics problem with E = 4500 V/m and B = 0.5 T, what speed passes undeflected?",
+        "hi": "एक ओलंपियाड भौतिकी प्रश्न के लिए लंबवत विद्युत व चुंबकीय क्षेत्र वाले वेग चयनक में E = 4500 V/m और B = 0.5 T है। बिना विक्षेपित हुए कौन सी चाल पार निकलेगी?"
+      },
+      "options": [
+        {
+          "en": "4500 m/s",
+          "hi": "4500 m/s"
+        },
+        {
+          "en": "18000 m/s",
+          "hi": "18000 m/s"
+        },
+        {
+          "en": "9500 m/s",
+          "hi": "9500 m/s"
+        },
+        {
+          "en": "9000 m/s",
+          "hi": "9000 m/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-moving-charges-and-magnetism_Q268",
+      "difficulty": "Medium",
+      "topic": "Biot-Savart Law",
+      "subtopic": "Circular Loop Center",
+      "question": {
+        "en": "A circular coil of 1 turn and radius 4 m carries a steady current of 14 A in a JEE Main mechanics setup. Express the magnetic field at its center in terms of μ₀.",
+        "hi": "एक JEE Main यांत्रिकी व्यवस्था में 4 m त्रिज्या की एक फेरे वाली वृत्ताकार कुंडली में 14 A धारा प्रवाहित हो रही है। केंद्र पर चुंबकीय क्षेत्र μ₀ के पदों में ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "7/2 μ₀ T",
+          "hi": "7/2 μ₀ T"
+        },
+        {
+          "en": "7/8 μ₀ T",
+          "hi": "7/8 μ₀ T"
+        },
+        {
+          "en": "11/4 μ₀ T",
+          "hi": "11/4 μ₀ T"
+        },
+        {
+          "en": "7/4 μ₀ T",
+          "hi": "7/4 μ₀ T"
+        }
+      ]
+    },
+    {
+      "id": "physics-moving-charges-and-magnetism_Q269",
+      "difficulty": "Medium",
+      "topic": "Magnetic Dipole",
+      "subtopic": "Coil Dipole Moment",
+      "question": {
+        "en": "A planar coil of 70 turns and area 5 × 10⁻² m² carries 4 A during a high-precision sensor calibration. Calculate the magnitude of its magnetic dipole moment.",
+        "hi": "एक उच्च-सटीकता संवेदक अंशांकन के दौरान 70 फेरों और 5 × 10⁻² m² क्षेत्रफल वाली समतल कुंडली में 4 A धारा बहती है। इसका चुंबकीय द्विध्रुव आघूर्ण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "28.00 A·m²",
+          "hi": "28.00 A·m²"
+        },
+        {
+          "en": "7.00 A·m²",
+          "hi": "7.00 A·m²"
+        },
+        {
+          "en": "15.00 A·m²",
+          "hi": "15.00 A·m²"
+        },
+        {
+          "en": "14.00 A·m²",
+          "hi": "14.00 A·m²"
+        }
+      ]
+    },
+    {
+      "id": "physics-moving-charges-and-magnetism_Q270",
+      "difficulty": "Hard",
+      "topic": "Galvanometer",
+      "subtopic": "Ammeter Shunt",
+      "question": {
+        "en": "A galvanometer of resistance 15 Ω gives full-scale deflection at 10 mA. What shunt resistance converts it into an ammeter of range 40 mA in an evacuated glass tube?",
+        "hi": "एक निर्वातित कांच की नली में 15 Ω प्रतिरोध का धारामापी 10 mA पर पूर्ण विक्षेप देता है। इसे 40 mA परास के अमीटर में बदलने हेतु कितना शंट प्रतिरोध चाहिए?"
+      },
+      "options": [
+        {
+          "en": "15 Ω",
+          "hi": "15 Ω"
+        },
+        {
+          "en": "10 Ω",
+          "hi": "10 Ω"
+        },
+        {
+          "en": "7 Ω",
+          "hi": "7 Ω"
+        },
+        {
+          "en": "5 Ω",
+          "hi": "5 Ω"
+        }
+      ]
+    },
+    {
+      "id": "physics-moving-charges-and-magnetism_Q271",
+      "difficulty": "Pro Max",
+      "topic": "Galvanometer",
+      "subtopic": "Voltmeter Multiplier",
+      "question": {
+        "en": "A galvanometer (G = 40 Ω, I_g = 5 mA) is converted into a 25 V voltmeter at a standard reference temperature. What series resistance is required?",
+        "hi": "एक मानक संदर्भ ताप पर एक धारामापी (G = 40 Ω, I_g = 5 mA) को 25 V के वोल्टमीटर में बदलना है। आवश्यक श्रेणी प्रतिरोध ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "5000 Ω",
+          "hi": "5000 Ω"
+        },
+        {
+          "en": "4960 Ω",
+          "hi": "4960 Ω"
+        },
+        {
+          "en": "4860 Ω",
+          "hi": "4860 Ω"
+        },
+        {
+          "en": "200 Ω",
+          "hi": "200 Ω"
+        }
+      ]
+    },
+    {
+      "id": "physics-moving-charges-and-magnetism_Q272",
+      "difficulty": "Easy",
+      "topic": "Magnetic Force",
+      "subtopic": "Current-Carrying Wire",
+      "question": {
+        "en": "A straight wire of length 0.9 m carrying 11 A sits perpendicular to a 0.6 T uniform magnetic field in a multi-stage experimental setup. Find the magnetic force on the wire.",
+        "hi": "एक बहु-चरणीय प्रायोगिक व्यवस्था में 0.9 m लंबाई का सीधा तार जिसमें 11 A धारा बह रही है, 0.6 T समरूप चुंबकीय क्षेत्र के लंबवत रखा है। तार पर चुंबकीय बल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "11.88 N",
+          "hi": "11.88 N"
+        },
+        {
+          "en": "2.97 N",
+          "hi": "2.97 N"
+        },
+        {
+          "en": "6.94 N",
+          "hi": "6.94 N"
+        },
+        {
+          "en": "5.94 N",
+          "hi": "5.94 N"
+        }
+      ]
+    },
+    {
+      "id": "physics-moving-charges-and-magnetism_Q273",
+      "difficulty": "Easy",
+      "topic": "Lorentz Force",
+      "subtopic": "Velocity Selector",
+      "question": {
+        "en": "In a crossed-field velocity selector for a benchmark theoretical check with E = 6300 V/m and B = 0.7 T, what speed passes undeflected?",
+        "hi": "एक मानक सैद्धांतिक जाँच के लिए लंबवत विद्युत व चुंबकीय क्षेत्र वाले वेग चयनक में E = 6300 V/m और B = 0.7 T है। बिना विक्षेपित हुए कौन सी चाल पार निकलेगी?"
+      },
+      "options": [
+        {
+          "en": "4500 m/s",
+          "hi": "4500 m/s"
+        },
+        {
+          "en": "9000 m/s",
+          "hi": "9000 m/s"
+        },
+        {
+          "en": "18000 m/s",
+          "hi": "18000 m/s"
+        },
+        {
+          "en": "9500 m/s",
+          "hi": "9500 m/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-moving-charges-and-magnetism_Q274",
+      "difficulty": "Medium",
+      "topic": "Biot-Savart Law",
+      "subtopic": "Circular Loop Center",
+      "question": {
+        "en": "A circular coil of 1 turn and radius 2 m carries a steady current of 16 A within a shielded copper enclosure. Express the magnetic field at its center in terms of μ₀.",
+        "hi": "एक परिरक्षित तांबे के आवरण के भीतर 2 m त्रिज्या की एक फेरे वाली वृत्ताकार कुंडली में 16 A धारा प्रवाहित हो रही है। केंद्र पर चुंबकीय क्षेत्र μ₀ के पदों में ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "4 μ₀ T",
+          "hi": "4 μ₀ T"
+        },
+        {
+          "en": "8 μ₀ T",
+          "hi": "8 μ₀ T"
+        },
+        {
+          "en": "2 μ₀ T",
+          "hi": "2 μ₀ T"
+        },
+        {
+          "en": "5 μ₀ T",
+          "hi": "5 μ₀ T"
+        }
+      ]
+    },
+    {
+      "id": "physics-moving-charges-and-magnetism_Q275",
+      "difficulty": "Medium",
+      "topic": "Magnetic Dipole",
+      "subtopic": "Coil Dipole Moment",
+      "question": {
+        "en": "A planar coil of 30 turns and area 5 × 10⁻² m² carries 4 A along a calibrated metric scale. Calculate the magnitude of its magnetic dipole moment.",
+        "hi": "एक अंशांकित मीट्रिक पैमाने के अनुदिश 30 फेरों और 5 × 10⁻² m² क्षेत्रफल वाली समतल कुंडली में 4 A धारा बहती है। इसका चुंबकीय द्विध्रुव आघूर्ण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "6.00 A·m²",
+          "hi": "6.00 A·m²"
+        },
+        {
+          "en": "12.00 A·m²",
+          "hi": "12.00 A·m²"
+        },
+        {
+          "en": "3.00 A·m²",
+          "hi": "3.00 A·m²"
+        },
+        {
+          "en": "7.00 A·m²",
+          "hi": "7.00 A·m²"
+        }
+      ]
+    },
+    {
+      "id": "physics-moving-charges-and-magnetism_Q276",
+      "difficulty": "Medium",
+      "topic": "Cyclotron Motion",
+      "subtopic": "Radius Velocity Scaling",
+      "question": {
+        "en": "A charged particle enters a uniform magnetic field with radius 17 cm inside an acoustic-isolated bay. If its speed is multiplied by 5 at the same field B, what is the new radius?",
+        "hi": "एक ध्वनि-रोधित कक्ष के भीतर एक आवेशित कण समरूप चुंबकीय क्षेत्र में 17 cm त्रिज्या का वृत्त बनाता है। समान क्षेत्र B में इसकी चाल 5 गुनी करने पर नई त्रिज्या क्या होगी?"
+      },
+      "options": [
+        {
+          "en": "85 cm",
+          "hi": "85 cm"
+        },
+        {
+          "en": "17 cm",
+          "hi": "17 cm"
+        },
+        {
+          "en": "22 cm",
+          "hi": "22 cm"
+        },
+        {
+          "en": "425 cm",
+          "hi": "425 cm"
+        }
+      ]
+    },
+    {
+      "id": "physics-moving-charges-and-magnetism_Q277",
+      "difficulty": "Pro Max",
+      "topic": "Galvanometer",
+      "subtopic": "Voltmeter Multiplier",
+      "question": {
+        "en": "A galvanometer (G = 50 Ω, I_g = 5 mA) is converted into a 15 V voltmeter for a quantitative verification check. What series resistance is required?",
+        "hi": "एक मात्रात्मक सत्यापन जाँच के लिए एक धारामापी (G = 50 Ω, I_g = 5 mA) को 15 V के वोल्टमीटर में बदलना है। आवश्यक श्रेणी प्रतिरोध ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "2950 Ω",
+          "hi": "2950 Ω"
+        },
+        {
+          "en": "3000 Ω",
+          "hi": "3000 Ω"
+        },
+        {
+          "en": "2850 Ω",
+          "hi": "2850 Ω"
+        },
+        {
+          "en": "150 Ω",
+          "hi": "150 Ω"
+        }
+      ]
+    },
+    {
+      "id": "physics-moving-charges-and-magnetism_Q278",
+      "difficulty": "Easy",
+      "topic": "Lorentz Force",
+      "subtopic": "Velocity Selector",
+      "question": {
+        "en": "In a crossed-field velocity selector within a shielded experimental rig with E = 2700 V/m and B = 0.3 T, what speed passes undeflected?",
+        "hi": "एक परिरक्षित प्रायोगिक रिग के भीतर लंबवत विद्युत व चुंबकीय क्षेत्र वाले वेग चयनक में E = 2700 V/m और B = 0.3 T है। बिना विक्षेपित हुए कौन सी चाल पार निकलेगी?"
+      },
+      "options": [
+        {
+          "en": "4500 m/s",
+          "hi": "4500 m/s"
+        },
+        {
+          "en": "18000 m/s",
+          "hi": "18000 m/s"
+        },
+        {
+          "en": "9000 m/s",
+          "hi": "9000 m/s"
+        },
+        {
+          "en": "9500 m/s",
+          "hi": "9500 m/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-moving-charges-and-magnetism_Q279",
+      "difficulty": "Medium",
+      "topic": "Biot-Savart Law",
+      "subtopic": "Circular Loop Center",
+      "question": {
+        "en": "A circular coil of 1 turn and radius 5 m carries a steady current of 18 A during a textbook benchmark exercise. Express the magnetic field at its center in terms of μ₀.",
+        "hi": "एक पाठ्यपुस्तक मानक अभ्यास के दौरान 5 m त्रिज्या की एक फेरे वाली वृत्ताकार कुंडली में 18 A धारा प्रवाहित हो रही है। केंद्र पर चुंबकीय क्षेत्र μ₀ के पदों में ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "18/5 μ₀ T",
+          "hi": "18/5 μ₀ T"
+        },
+        {
+          "en": "9/5 μ₀ T",
+          "hi": "9/5 μ₀ T"
+        },
+        {
+          "en": "9/10 μ₀ T",
+          "hi": "9/10 μ₀ T"
+        },
+        {
+          "en": "14/5 μ₀ T",
+          "hi": "14/5 μ₀ T"
+        }
+      ]
+    },
+    {
+      "id": "physics-moving-charges-and-magnetism_Q280",
+      "difficulty": "Medium",
+      "topic": "Magnetic Dipole",
+      "subtopic": "Coil Dipole Moment",
+      "question": {
+        "en": "A planar coil of 50 turns and area 5 × 10⁻² m² carries 4 A in a diagnostic sensor test. Calculate the magnitude of its magnetic dipole moment.",
+        "hi": "एक नैदानिक संवेदक परीक्षण में 50 फेरों और 5 × 10⁻² m² क्षेत्रफल वाली समतल कुंडली में 4 A धारा बहती है। इसका चुंबकीय द्विध्रुव आघूर्ण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "10.00 A·m²",
+          "hi": "10.00 A·m²"
+        },
+        {
+          "en": "20.00 A·m²",
+          "hi": "20.00 A·m²"
+        },
+        {
+          "en": "5.00 A·m²",
+          "hi": "5.00 A·m²"
+        },
+        {
+          "en": "11.00 A·m²",
+          "hi": "11.00 A·m²"
+        }
+      ]
+    },
+    {
+      "id": "physics-moving-charges-and-magnetism_Q281",
+      "difficulty": "Medium",
+      "topic": "Cyclotron Motion",
+      "subtopic": "Radius Velocity Scaling",
+      "question": {
+        "en": "A charged particle enters a uniform magnetic field with radius 17 cm during a standard NCERT verification. If its speed is multiplied by 5 at the same field B, what is the new radius?",
+        "hi": "एक मानक NCERT सत्यापन के दौरान एक आवेशित कण समरूप चुंबकीय क्षेत्र में 17 cm त्रिज्या का वृत्त बनाता है। समान क्षेत्र B में इसकी चाल 5 गुनी करने पर नई त्रिज्या क्या होगी?"
+      },
+      "options": [
+        {
+          "en": "17 cm",
+          "hi": "17 cm"
+        },
+        {
+          "en": "22 cm",
+          "hi": "22 cm"
+        },
+        {
+          "en": "425 cm",
+          "hi": "425 cm"
+        },
+        {
+          "en": "85 cm",
+          "hi": "85 cm"
+        }
+      ]
+    },
+    {
+      "id": "physics-moving-charges-and-magnetism_Q282",
+      "difficulty": "Pro Max",
+      "topic": "Galvanometer",
+      "subtopic": "Voltmeter Multiplier",
+      "question": {
+        "en": "A galvanometer (G = 30 Ω, I_g = 5 mA) is converted into a 30 V voltmeter on a rigid steel mounting frame. What series resistance is required?",
+        "hi": "एक दृढ़ इस्पात माउंटिंग फ्रेम पर एक धारामापी (G = 30 Ω, I_g = 5 mA) को 30 V के वोल्टमीटर में बदलना है। आवश्यक श्रेणी प्रतिरोध ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "5970 Ω",
+          "hi": "5970 Ω"
+        },
+        {
+          "en": "6000 Ω",
+          "hi": "6000 Ω"
+        },
+        {
+          "en": "5870 Ω",
+          "hi": "5870 Ω"
+        },
+        {
+          "en": "180 Ω",
+          "hi": "180 Ω"
+        }
+      ]
+    },
+    {
+      "id": "physics-moving-charges-and-magnetism_Q283",
+      "difficulty": "Easy",
+      "topic": "Magnetic Force",
+      "subtopic": "Current-Carrying Wire",
+      "question": {
+        "en": "A straight wire of length 0.7 m carrying 11 A sits perpendicular to a 0.2 T uniform magnetic field inside a temperature-regulated hood. Find the magnetic force on the wire.",
+        "hi": "एक ताप-नियंत्रित हुड के भीतर 0.7 m लंबाई का सीधा तार जिसमें 11 A धारा बह रही है, 0.2 T समरूप चुंबकीय क्षेत्र के लंबवत रखा है। तार पर चुंबकीय बल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "3.08 N",
+          "hi": "3.08 N"
+        },
+        {
+          "en": "1.54 N",
+          "hi": "1.54 N"
+        },
+        {
+          "en": "0.77 N",
+          "hi": "0.77 N"
+        },
+        {
+          "en": "2.54 N",
+          "hi": "2.54 N"
+        }
+      ]
+    },
+    {
+      "id": "physics-moving-charges-and-magnetism_Q284",
+      "difficulty": "Easy",
+      "topic": "Lorentz Force",
+      "subtopic": "Velocity Selector",
+      "question": {
+        "en": "In a crossed-field velocity selector using an automated optical tracker with E = 4500 V/m and B = 0.5 T, what speed passes undeflected?",
+        "hi": "एक स्वचालित प्रकाशिक ट्रैकर का उपयोग करके लंबवत विद्युत व चुंबकीय क्षेत्र वाले वेग चयनक में E = 4500 V/m और B = 0.5 T है। बिना विक्षेपित हुए कौन सी चाल पार निकलेगी?"
+      },
+      "options": [
+        {
+          "en": "4500 m/s",
+          "hi": "4500 m/s"
+        },
+        {
+          "en": "9000 m/s",
+          "hi": "9000 m/s"
+        },
+        {
+          "en": "18000 m/s",
+          "hi": "18000 m/s"
+        },
+        {
+          "en": "9500 m/s",
+          "hi": "9500 m/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-moving-charges-and-magnetism_Q285",
+      "difficulty": "Medium",
+      "topic": "Biot-Savart Law",
+      "subtopic": "Circular Loop Center",
+      "question": {
+        "en": "A circular coil of 1 turn and radius 3 m carries a steady current of 6 A along a smooth parabolic guideway. Express the magnetic field at its center in terms of μ₀.",
+        "hi": "एक चिकने परवलयाकार गाइडवे के अनुदिश 3 m त्रिज्या की एक फेरे वाली वृत्ताकार कुंडली में 6 A धारा प्रवाहित हो रही है। केंद्र पर चुंबकीय क्षेत्र μ₀ के पदों में ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "2 μ₀ T",
+          "hi": "2 μ₀ T"
+        },
+        {
+          "en": "1 μ₀ T",
+          "hi": "1 μ₀ T"
+        },
+        {
+          "en": "1/2 μ₀ T",
+          "hi": "1/2 μ₀ T"
+        },
+        {
+          "en": "4 μ₀ T",
+          "hi": "4 μ₀ T"
+        }
+      ]
+    },
+    {
+      "id": "physics-moving-charges-and-magnetism_Q286",
+      "difficulty": "Medium",
+      "topic": "Magnetic Dipole",
+      "subtopic": "Coil Dipole Moment",
+      "question": {
+        "en": "A planar coil of 70 turns and area 5 × 10⁻² m² carries 4 A within an undergraduate mechanics lab. Calculate the magnitude of its magnetic dipole moment.",
+        "hi": "एक स्नातक यांत्रिकी प्रयोगशाला के भीतर 70 फेरों और 5 × 10⁻² m² क्षेत्रफल वाली समतल कुंडली में 4 A धारा बहती है। इसका चुंबकीय द्विध्रुव आघूर्ण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "28.00 A·m²",
+          "hi": "28.00 A·m²"
+        },
+        {
+          "en": "7.00 A·m²",
+          "hi": "7.00 A·m²"
+        },
+        {
+          "en": "15.00 A·m²",
+          "hi": "15.00 A·m²"
+        },
+        {
+          "en": "14.00 A·m²",
+          "hi": "14.00 A·m²"
+        }
+      ]
+    },
+    {
+      "id": "physics-moving-charges-and-magnetism_Q287",
+      "difficulty": "Medium",
+      "topic": "Magnetic Torque",
+      "subtopic": "Coil in Uniform Field",
+      "question": {
+        "en": "A coil of magnetic moment 8 A·m² is oriented at 30° to a uniform 0.3 T field during a competitive mock drill. Find the restoring torque acting on it.",
+        "hi": "एक प्रतियोगी मॉक अभ्यास के दौरान 8 A·m² चुंबकीय आघूर्ण वाली कुंडली 0.3 T के समरूप क्षेत्र से 30° कोण पर रखी है। इस पर लगने वाला बल-आघूर्ण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "2.40 N·m",
+          "hi": "2.40 N·m"
+        },
+        {
+          "en": "1.20 N·m",
+          "hi": "1.20 N·m"
+        },
+        {
+          "en": "3.60 N·m",
+          "hi": "3.60 N·m"
+        },
+        {
+          "en": "1.70 N·m",
+          "hi": "1.70 N·m"
+        }
+      ]
+    },
+    {
+      "id": "physics-moving-charges-and-magnetism_Q288",
+      "difficulty": "Hard",
+      "topic": "Galvanometer",
+      "subtopic": "Ammeter Shunt",
+      "question": {
+        "en": "A galvanometer of resistance 12 Ω gives full-scale deflection at 10 mA. What shunt resistance converts it into an ammeter of range 40 mA with a digital strobe timer?",
+        "hi": "एक डिजिटल स्ट्रोब टाइमर के साथ 12 Ω प्रतिरोध का धारामापी 10 mA पर पूर्ण विक्षेप देता है। इसे 40 mA परास के अमीटर में बदलने हेतु कितना शंट प्रतिरोध चाहिए?"
+      },
+      "options": [
+        {
+          "en": "12 Ω",
+          "hi": "12 Ω"
+        },
+        {
+          "en": "8 Ω",
+          "hi": "8 Ω"
+        },
+        {
+          "en": "6 Ω",
+          "hi": "6 Ω"
+        },
+        {
+          "en": "4 Ω",
+          "hi": "4 Ω"
+        }
+      ]
+    },
+    {
+      "id": "physics-moving-charges-and-magnetism_Q289",
+      "difficulty": "Medium",
+      "topic": "Cyclotron Motion",
+      "subtopic": "Radius Velocity Scaling",
+      "question": {
+        "en": "A charged particle enters a uniform magnetic field with radius 17 cm across a horizontal marble slab. If its speed is multiplied by 5 at the same field B, what is the new radius?",
+        "hi": "एक क्षैतिज संगमरमर की पट्टिका पर एक आवेशित कण समरूप चुंबकीय क्षेत्र में 17 cm त्रिज्या का वृत्त बनाता है। समान क्षेत्र B में इसकी चाल 5 गुनी करने पर नई त्रिज्या क्या होगी?"
+      },
+      "options": [
+        {
+          "en": "85 cm",
+          "hi": "85 cm"
+        },
+        {
+          "en": "17 cm",
+          "hi": "17 cm"
+        },
+        {
+          "en": "22 cm",
+          "hi": "22 cm"
+        },
+        {
+          "en": "425 cm",
+          "hi": "425 cm"
+        }
+      ]
+    },
+    {
+      "id": "physics-moving-charges-and-magnetism_Q290",
+      "difficulty": "Pro Max",
+      "topic": "Galvanometer",
+      "subtopic": "Voltmeter Multiplier",
+      "question": {
+        "en": "A galvanometer (G = 40 Ω, I_g = 5 mA) is converted into a 20 V voltmeter in a closed cylindrical vessel. What series resistance is required?",
+        "hi": "एक बंद बेलनाकार पात्र में एक धारामापी (G = 40 Ω, I_g = 5 mA) को 20 V के वोल्टमीटर में बदलना है। आवश्यक श्रेणी प्रतिरोध ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "3960 Ω",
+          "hi": "3960 Ω"
+        },
+        {
+          "en": "4000 Ω",
+          "hi": "4000 Ω"
+        },
+        {
+          "en": "3860 Ω",
+          "hi": "3860 Ω"
+        },
+        {
+          "en": "160 Ω",
+          "hi": "160 Ω"
+        }
+      ]
+    },
+    {
+      "id": "physics-moving-charges-and-magnetism_Q291",
+      "difficulty": "Easy",
+      "topic": "Lorentz Force",
+      "subtopic": "Velocity Selector",
+      "question": {
+        "en": "In a crossed-field velocity selector in a kinematics lab apparatus with E = 7000 V/m and B = 0.7 T, what speed passes undeflected?",
+        "hi": "एक गतिकी प्रयोगशाला उपकरण में लंबवत विद्युत व चुंबकीय क्षेत्र वाले वेग चयनक में E = 7000 V/m और B = 0.7 T है। बिना विक्षेपित हुए कौन सी चाल पार निकलेगी?"
+      },
+      "options": [
+        {
+          "en": "5000 m/s",
+          "hi": "5000 m/s"
+        },
+        {
+          "en": "10000 m/s",
+          "hi": "10000 m/s"
+        },
+        {
+          "en": "20000 m/s",
+          "hi": "20000 m/s"
+        },
+        {
+          "en": "10500 m/s",
+          "hi": "10500 m/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-moving-charges-and-magnetism_Q292",
+      "difficulty": "Medium",
+      "topic": "Biot-Savart Law",
+      "subtopic": "Circular Loop Center",
+      "question": {
+        "en": "A circular coil of 1 turn and radius 1 m carries a steady current of 10 A during a ballistic range measurement. Express the magnetic field at its center in terms of μ₀.",
+        "hi": "एक प्रक्षेप्य परास मापन के दौरान 1 m त्रिज्या की एक फेरे वाली वृत्ताकार कुंडली में 10 A धारा प्रवाहित हो रही है। केंद्र पर चुंबकीय क्षेत्र μ₀ के पदों में ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "10 μ₀ T",
+          "hi": "10 μ₀ T"
+        },
+        {
+          "en": "5/2 μ₀ T",
+          "hi": "5/2 μ₀ T"
+        },
+        {
+          "en": "5 μ₀ T",
+          "hi": "5 μ₀ T"
+        },
+        {
+          "en": "6 μ₀ T",
+          "hi": "6 μ₀ T"
+        }
+      ]
+    },
+    {
+      "id": "physics-moving-charges-and-magnetism_Q293",
+      "difficulty": "Medium",
+      "topic": "Magnetic Torque",
+      "subtopic": "Coil in Uniform Field",
+      "question": {
+        "en": "A coil of magnetic moment 10 A·m² is oriented at 30° to a uniform 0.4 T field in an aerospace trajectory simulation. Find the restoring torque acting on it.",
+        "hi": "एक एयरोस्पेस प्रक्षेपवक्र सिमुलेशन में 10 A·m² चुंबकीय आघूर्ण वाली कुंडली 0.4 T के समरूप क्षेत्र से 30° कोण पर रखी है। इस पर लगने वाला बल-आघूर्ण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "4.00 N·m",
+          "hi": "4.00 N·m"
+        },
+        {
+          "en": "6.00 N·m",
+          "hi": "6.00 N·m"
+        },
+        {
+          "en": "2.00 N·m",
+          "hi": "2.00 N·m"
+        },
+        {
+          "en": "2.50 N·m",
+          "hi": "2.50 N·m"
+        }
+      ]
+    },
+    {
+      "id": "physics-moving-charges-and-magnetism_Q294",
+      "difficulty": "Hard",
+      "topic": "Galvanometer",
+      "subtopic": "Ammeter Shunt",
+      "question": {
+        "en": "A galvanometer of resistance 28 Ω gives full-scale deflection at 10 mA. What shunt resistance converts it into an ammeter of range 50 mA within a vacuum chamber setup?",
+        "hi": "एक निर्वात कक्ष व्यवस्था के भीतर 28 Ω प्रतिरोध का धारामापी 10 mA पर पूर्ण विक्षेप देता है। इसे 50 mA परास के अमीटर में बदलने हेतु कितना शंट प्रतिरोध चाहिए?"
+      },
+      "options": [
+        {
+          "en": "28 Ω",
+          "hi": "28 Ω"
+        },
+        {
+          "en": "14 Ω",
+          "hi": "14 Ω"
+        },
+        {
+          "en": "9 Ω",
+          "hi": "9 Ω"
+        },
+        {
+          "en": "7 Ω",
+          "hi": "7 Ω"
+        }
+      ]
+    },
+    {
+      "id": "physics-moving-charges-and-magnetism_Q295",
+      "difficulty": "Medium",
+      "topic": "Cyclotron Motion",
+      "subtopic": "Radius Velocity Scaling",
+      "question": {
+        "en": "A charged particle enters a uniform magnetic field with radius 18 cm during a rigid-body dynamics trial. If its speed is multiplied by 2 at the same field B, what is the new radius?",
+        "hi": "एक दृढ़-पिंड गतिकी परीक्षण के दौरान एक आवेशित कण समरूप चुंबकीय क्षेत्र में 18 cm त्रिज्या का वृत्त बनाता है। समान क्षेत्र B में इसकी चाल 2 गुनी करने पर नई त्रिज्या क्या होगी?"
+      },
+      "options": [
+        {
+          "en": "18 cm",
+          "hi": "18 cm"
+        },
+        {
+          "en": "36 cm",
+          "hi": "36 cm"
+        },
+        {
+          "en": "9 cm",
+          "hi": "9 cm"
+        },
+        {
+          "en": "72 cm",
+          "hi": "72 cm"
+        }
+      ]
+    },
+    {
+      "id": "physics-moving-charges-and-magnetism_Q296",
+      "difficulty": "Pro Max",
+      "topic": "Galvanometer",
+      "subtopic": "Voltmeter Multiplier",
+      "question": {
+        "en": "A galvanometer (G = 50 Ω, I_g = 2 mA) is converted into a 6 V voltmeter in a precision calorimetry rig. What series resistance is required?",
+        "hi": "एक सटीक ऊष्मामिति रिग में एक धारामापी (G = 50 Ω, I_g = 2 mA) को 6 V के वोल्टमीटर में बदलना है। आवश्यक श्रेणी प्रतिरोध ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "3000 Ω",
+          "hi": "3000 Ω"
+        },
+        {
+          "en": "2850 Ω",
+          "hi": "2850 Ω"
+        },
+        {
+          "en": "150 Ω",
+          "hi": "150 Ω"
+        },
+        {
+          "en": "2950 Ω",
+          "hi": "2950 Ω"
+        }
+      ]
+    },
+    {
+      "id": "physics-moving-charges-and-magnetism_Q297",
+      "difficulty": "Easy",
+      "topic": "Magnetic Force",
+      "subtopic": "Current-Carrying Wire",
+      "question": {
+        "en": "A straight wire of length 0.5 m carrying 4 A sits perpendicular to a 0.3 T uniform magnetic field across an electromagnetic test bench. Find the magnetic force on the wire.",
+        "hi": "एक विद्युत-चुंबकीय परीक्षण बेंच पर 0.5 m लंबाई का सीधा तार जिसमें 4 A धारा बह रही है, 0.3 T समरूप चुंबकीय क्षेत्र के लंबवत रखा है। तार पर चुंबकीय बल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "1.20 N",
+          "hi": "1.20 N"
+        },
+        {
+          "en": "0.30 N",
+          "hi": "0.30 N"
+        },
+        {
+          "en": "1.60 N",
+          "hi": "1.60 N"
+        },
+        {
+          "en": "0.60 N",
+          "hi": "0.60 N"
+        }
+      ]
+    },
+    {
+      "id": "physics-moving-charges-and-magnetism_Q298",
+      "difficulty": "Easy",
+      "topic": "Lorentz Force",
+      "subtopic": "Velocity Selector",
+      "question": {
+        "en": "In a crossed-field velocity selector on an optical bench alignment with E = 3000 V/m and B = 0.3 T, what speed passes undeflected?",
+        "hi": "एक प्रकाशिक बेंच संरेखण पर लंबवत विद्युत व चुंबकीय क्षेत्र वाले वेग चयनक में E = 3000 V/m और B = 0.3 T है। बिना विक्षेपित हुए कौन सी चाल पार निकलेगी?"
+      },
+      "options": [
+        {
+          "en": "5000 m/s",
+          "hi": "5000 m/s"
+        },
+        {
+          "en": "20000 m/s",
+          "hi": "20000 m/s"
+        },
+        {
+          "en": "10500 m/s",
+          "hi": "10500 m/s"
+        },
+        {
+          "en": "10000 m/s",
+          "hi": "10000 m/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-moving-charges-and-magnetism_Q299",
+      "difficulty": "Medium",
+      "topic": "Biot-Savart Law",
+      "subtopic": "Circular Loop Center",
+      "question": {
+        "en": "A circular coil of 1 turn and radius 4 m carries a steady current of 12 A in a rotational inertia experiment. Express the magnetic field at its center in terms of μ₀.",
+        "hi": "एक घूर्णी जड़त्व प्रयोग में 4 m त्रिज्या की एक फेरे वाली वृत्ताकार कुंडली में 12 A धारा प्रवाहित हो रही है। केंद्र पर चुंबकीय क्षेत्र μ₀ के पदों में ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "3/2 μ₀ T",
+          "hi": "3/2 μ₀ T"
+        },
+        {
+          "en": "3 μ₀ T",
+          "hi": "3 μ₀ T"
+        },
+        {
+          "en": "3/4 μ₀ T",
+          "hi": "3/4 μ₀ T"
+        },
+        {
+          "en": "5/2 μ₀ T",
+          "hi": "5/2 μ₀ T"
+        }
+      ]
+    },
+    {
+      "id": "physics-moving-charges-and-magnetism_Q300",
+      "difficulty": "Medium",
+      "topic": "Magnetic Torque",
+      "subtopic": "Coil in Uniform Field",
+      "question": {
+        "en": "A coil of magnetic moment 12 A·m² is oriented at 30° to a uniform 0.4 T field inside a Helmholtz coil assembly. Find the restoring torque acting on it.",
+        "hi": "एक हेल्महोल्ट्ज़ कुंडली असेंबली के अंदर 12 A·m² चुंबकीय आघूर्ण वाली कुंडली 0.4 T के समरूप क्षेत्र से 30° कोण पर रखी है। इस पर लगने वाला बल-आघूर्ण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "2.40 N·m",
+          "hi": "2.40 N·m"
+        },
+        {
+          "en": "4.80 N·m",
+          "hi": "4.80 N·m"
+        },
+        {
+          "en": "7.20 N·m",
+          "hi": "7.20 N·m"
+        },
+        {
+          "en": "2.90 N·m",
+          "hi": "2.90 N·m"
+        }
+      ]
+    }
+  ],
+  "answerKeys": {
+    "physics-moving-charges-and-magnetism_Q001": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "r = mv/(qB) = √(2mK)/(qB) = p/(qB). For α-particle, m_α = 4m_p and q_α = 2q_p, giving r_α/r_p = 1.",
+        "hi": "r = mv/(qB) = √(2mK)/(qB) = p/(qB) में m_α = 4m_p और q_α = 2q_p रखने पर r_α/r_p = 1।"
+      },
+      "steps": {
+        "en": [
+          "Write r in terms of the conserved quantity.",
+          "Substitute m_α/m_p = 4, q_α/q_p = 2 to get 1."
+        ],
+        "hi": [
+          "संरक्षित राशि के पदों में r लिखें।",
+          "अनुपात = 1।"
+        ]
+      }
+    },
+    "physics-moving-charges-and-magnetism_Q002": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "B_arc = (μ₀I/2R)×(60°/360°) = 1/6 B_circle.",
+        "hi": "चाप का क्षेत्र B_arc = (μ₀I/2R)×(60°/360°) = 1/6 B_circle।"
+      },
+      "steps": {
+        "en": [
+          "Use B_arc = (μ₀I θ)/(4πR).",
+          "Divide by μ₀I/(2R) to get 1/6."
+        ],
+        "hi": [
+          "B_arc = (μ₀I θ)/(4πR) का उपयोग करें।",
+          "अंश = 1/6।"
+        ]
+      }
+    },
+    "physics-moving-charges-and-magnetism_Q003": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Because q(v × B) ⊥ v, the magnetic force does zero work (dW = F · ds = 0), altering only direction of motion.",
+        "hi": "q(v × B) ⊥ v होने के कारण चुंबकीय बल द्वारा किया गया कार्य शून्य होता है; यह केवल वेग की दिशा बदलता है।"
+      },
+      "steps": {
+        "en": [
+          "Because q(v × B) ⊥ v, the magnetic force does zero work (dW = F · ds = 0), altering only direction of motion."
+        ],
+        "hi": [
+          "q(v × B) ⊥ v होने के कारण चुंबकीय बल द्वारा किया गया कार्य शून्य होता है; यह केवल वेग की दिशा बदलता है।"
+        ]
+      }
+    },
+    "physics-moving-charges-and-magnetism_Q004": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Since r = mv/(qB), angular frequency ω = v/r = qB/m depends only on charge-to-mass ratio and field B.",
+        "hi": "r = mv/(qB) होने से कोणीय आवृत्ति ω = v/r = qB/m त्रिज्या और चाल से स्वतंत्र होती है।"
+      },
+      "steps": {
+        "en": [
+          "Since r = mv/(qB), angular frequency ω = v/r = qB/m depends only on charge-to-mass ratio and field B."
+        ],
+        "hi": [
+          "r = mv/(qB) होने से कोणीय आवृत्ति ω = v/r = qB/m त्रिज्या और चाल से स्वतंत्र होती है।"
+        ]
+      }
+    },
+    "physics-moving-charges-and-magnetism_Q005": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "An ammeter requires minimal series resistance (low parallel shunt), whereas a voltmeter requires very high series resistance.",
+        "hi": "अमीटर का कुल प्रतिरोध न्यूनतम (समानांतर शंट) और वोल्टमीटर का कुल प्रतिरोध अधिकतम (श्रेणी उच्च प्रतिरोध) रखा जाता है।"
+      },
+      "steps": {
+        "en": [
+          "An ammeter requires minimal series resistance (low parallel shunt), whereas a voltmeter requires very high series resistance."
+        ],
+        "hi": [
+          "अमीटर का कुल प्रतिरोध न्यूनतम (समानांतर शंट) और वोल्टमीटर का कुल प्रतिरोध अधिकतम (श्रेणी उच्च प्रतिरोध) रखा जाता है।"
+        ]
+      }
+    },
+    "physics-moving-charges-and-magnetism_Q006": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "By Ampere's circuital law, the interior field of a long solenoid is uniform B = μ₀ n I, independent of radial position or radius.",
+        "hi": "ऐम्पियर के परिपथीय नियम से लंबी परिनालिका के भीतर चुंबकीय क्षेत्र B = μ₀ n I सर्वत्र एकसमान होता है।"
+      },
+      "steps": {
+        "en": [
+          "By Ampere's circuital law, the interior field of a long solenoid is uniform B = μ₀ n I, independent of radial position or radius."
+        ],
+        "hi": [
+          "ऐम्पियर के परिपथीय नियम से लंबी परिनालिका के भीतर चुंबकीय क्षेत्र B = μ₀ n I सर्वत्र एकसमान होता है।"
+        ]
+      }
+    },
+    "physics-moving-charges-and-magnetism_Q007": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "By the right-hand rule and I(L × B), parallel currents in the same direction attract each other.",
+        "hi": "दाएँ हाथ के नियम से समान दिशा में प्रवाहित समानांतर धाराएँ एक-दूसरे को आकर्षित करती हैं।"
+      },
+      "steps": {
+        "en": [
+          "By the right-hand rule and I(L × B), parallel currents in the same direction attract each other."
+        ],
+        "hi": [
+          "दाएँ हाथ के नियम से समान दिशा में प्रवाहित समानांतर धाराएँ एक-दूसरे को आकर्षित करती हैं।"
+        ]
+      }
+    },
+    "physics-moving-charges-and-magnetism_Q008": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Pitch equals parallel velocity v cos θ times one cyclotron period T = 2πm/(qB), giving p = (2π m v cos θ)/(qB).",
+        "hi": "पिच = समानांतर वेग (v cos θ) × आवर्तकाल (2πm/qB) = (2π m v cos θ)/(qB)।"
+      },
+      "steps": {
+        "en": [
+          "Pitch equals parallel velocity v cos θ times one cyclotron period T = 2πm/(qB), giving p = (2π m v cos θ)/(qB)."
+        ],
+        "hi": [
+          "पिच = समानांतर वेग (v cos θ) × आवर्तकाल (2πm/qB) = (2π m v cos θ)/(qB)।"
+        ]
+      }
+    },
+    "physics-moving-charges-and-magnetism_Q009": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Magnetic force on perpendicular wire F = B I L = (0.2)(5)(0.5) = 0.50 N.",
+        "hi": "लंबवत तार पर चुंबकीय बल F = B I L = 0.50 N प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Magnetic force on perpendicular wire F = B I L = (0.2)(5)(0.5) = 0.50 N."
+        ],
+        "hi": [
+          "लंबवत तार पर चुंबकीय बल F = B I L = 0.50 N प्राप्त होता है।"
+        ]
+      }
+    },
+    "physics-moving-charges-and-magnetism_Q010": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Undeflected condition qE = qvB gives v = E/B = 900/0.3 = 3000 m/s.",
+        "hi": "अविक्षेपित गति के लिए v = E/B = 900/0.3 = 3000 m/s।"
+      },
+      "steps": {
+        "en": [
+          "Undeflected condition qE = qvB gives v = E/B = 900/0.3 = 3000 m/s."
+        ],
+        "hi": [
+          "अविक्षेपित गति के लिए v = E/B = 900/0.3 = 3000 m/s।"
+        ]
+      }
+    },
+    "physics-moving-charges-and-magnetism_Q011": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "B = μ₀ I / (2R) = μ₀(10)/(2×3) = 5/3 μ₀ T.",
+        "hi": "B = μ₀ I / (2R) = 5/3 μ₀ T।"
+      },
+      "steps": {
+        "en": [
+          "B = μ₀ I / (2R) = μ₀(10)/(2×3) = 5/3 μ₀ T."
+        ],
+        "hi": [
+          "B = μ₀ I / (2R) = 5/3 μ₀ T।"
+        ]
+      }
+    },
+    "physics-moving-charges-and-magnetism_Q012": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "M = N I A = 50 × 3 × 5×10⁻² = 7.50 A·m².",
+        "hi": "कुंडली का चुंबकीय आघूर्ण M = N I A = 7.50 A·m² प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "M = N I A = 50 × 3 × 5×10⁻² = 7.50 A·m²."
+        ],
+        "hi": [
+          "कुंडली का चुंबकीय आघूर्ण M = N I A = 7.50 A·m² प्राप्त होता है।"
+        ]
+      }
+    },
+    "physics-moving-charges-and-magnetism_Q013": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "τ = M B sin 30° = (12)(0.3)(0.5) = 1.80 N·m.",
+        "hi": "द्विध्रुव पर बल-आघूर्ण τ = M B sin 30° = 1.80 N·m प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "τ = M B sin 30° = (12)(0.3)(0.5) = 1.80 N·m."
+        ],
+        "hi": [
+          "द्विध्रुव पर बल-आघूर्ण τ = M B sin 30° = 1.80 N·m प्राप्त होता है।"
+        ]
+      }
+    },
+    "physics-moving-charges-and-magnetism_Q014": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "S = I_g G / (I − I_g) = 10×12 / (40 − 10) = 12/3 = 4 Ω.",
+        "hi": "S = I_g G / (I − I_g) = 12/3 = 4 Ω।"
+      },
+      "steps": {
+        "en": [
+          "S = I_g G / (I − I_g) = 10×12 / (40 − 10) = 12/3 = 4 Ω."
+        ],
+        "hi": [
+          "S = I_g G / (I − I_g) = 12/3 = 4 Ω।"
+        ]
+      }
+    },
+    "physics-moving-charges-and-magnetism_Q015": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Since r = mv/(qB) ∝ v for fixed q, m, B, multiplying v by 3 gives r₂ = 3 × 11 = 33 cm.",
+        "hi": "r = mv/(qB) ∝ v होने से चाल 3 गुनी करने पर त्रिज्या 33 cm हो जाती है।"
+      },
+      "steps": {
+        "en": [
+          "Since r = mv/(qB) ∝ v for fixed q, m, B, multiplying v by 3 gives r₂ = 3 × 11 = 33 cm."
+        ],
+        "hi": [
+          "r = mv/(qB) ∝ v होने से चाल 3 गुनी करने पर त्रिज्या 33 cm हो जाती है।"
+        ]
+      }
+    },
+    "physics-moving-charges-and-magnetism_Q016": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "R = V/I_g − G = 12/(3×10⁻³) − 30 = 4000 − 30 = 3970 Ω.",
+        "hi": "R = V/I_g − G = 4000 − 30 = 3970 Ω।"
+      },
+      "steps": {
+        "en": [
+          "R = V/I_g − G = 12/(3×10⁻³) − 30 = 4000 − 30 = 3970 Ω."
+        ],
+        "hi": [
+          "R = V/I_g − G = 4000 − 30 = 3970 Ω।"
+        ]
+      }
+    },
+    "physics-moving-charges-and-magnetism_Q017": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Magnetic force on perpendicular wire F = B I L = (0.5)(5)(0.7) = 1.75 N.",
+        "hi": "लंबवत तार पर चुंबकीय बल F = B I L = 1.75 N प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Magnetic force on perpendicular wire F = B I L = (0.5)(5)(0.7) = 1.75 N."
+        ],
+        "hi": [
+          "लंबवत तार पर चुंबकीय बल F = B I L = 1.75 N प्राप्त होता है।"
+        ]
+      }
+    },
+    "physics-moving-charges-and-magnetism_Q018": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Undeflected condition qE = qvB gives v = E/B = 1500/0.5 = 3000 m/s.",
+        "hi": "अविक्षेपित गति के लिए v = E/B = 1500/0.5 = 3000 m/s।"
+      },
+      "steps": {
+        "en": [
+          "Undeflected condition qE = qvB gives v = E/B = 1500/0.5 = 3000 m/s."
+        ],
+        "hi": [
+          "अविक्षेपित गति के लिए v = E/B = 1500/0.5 = 3000 m/s।"
+        ]
+      }
+    },
+    "physics-moving-charges-and-magnetism_Q019": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "B = μ₀ I / (2R) = μ₀(12)/(2×1) = 6 μ₀ T.",
+        "hi": "B = μ₀ I / (2R) = 6 μ₀ T।"
+      },
+      "steps": {
+        "en": [
+          "B = μ₀ I / (2R) = μ₀(12)/(2×1) = 6 μ₀ T."
+        ],
+        "hi": [
+          "B = μ₀ I / (2R) = 6 μ₀ T।"
+        ]
+      }
+    },
+    "physics-moving-charges-and-magnetism_Q020": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "M = N I A = 70 × 3 × 5×10⁻² = 10.50 A·m².",
+        "hi": "कुंडली का चुंबकीय आघूर्ण M = N I A = 10.50 A·m² प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "M = N I A = 70 × 3 × 5×10⁻² = 10.50 A·m²."
+        ],
+        "hi": [
+          "कुंडली का चुंबकीय आघूर्ण M = N I A = 10.50 A·m² प्राप्त होता है।"
+        ]
+      }
+    },
+    "physics-moving-charges-and-magnetism_Q021": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "τ = M B sin 30° = (14)(0.3)(0.5) = 2.10 N·m.",
+        "hi": "द्विध्रुव पर बल-आघूर्ण τ = M B sin 30° = 2.10 N·m प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "τ = M B sin 30° = (14)(0.3)(0.5) = 2.10 N·m."
+        ],
+        "hi": [
+          "द्विध्रुव पर बल-आघूर्ण τ = M B sin 30° = 2.10 N·m प्राप्त होता है।"
+        ]
+      }
+    },
+    "physics-moving-charges-and-magnetism_Q022": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "S = I_g G / (I − I_g) = 10×21 / (40 − 10) = 21/3 = 7 Ω.",
+        "hi": "S = I_g G / (I − I_g) = 21/3 = 7 Ω।"
+      },
+      "steps": {
+        "en": [
+          "S = I_g G / (I − I_g) = 10×21 / (40 − 10) = 21/3 = 7 Ω."
+        ],
+        "hi": [
+          "S = I_g G / (I − I_g) = 21/3 = 7 Ω।"
+        ]
+      }
+    },
+    "physics-moving-charges-and-magnetism_Q023": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Since r = mv/(qB) ∝ v for fixed q, m, B, multiplying v by 3 gives r₂ = 3 × 11 = 33 cm.",
+        "hi": "r = mv/(qB) ∝ v होने से चाल 3 गुनी करने पर त्रिज्या 33 cm हो जाती है।"
+      },
+      "steps": {
+        "en": [
+          "Since r = mv/(qB) ∝ v for fixed q, m, B, multiplying v by 3 gives r₂ = 3 × 11 = 33 cm."
+        ],
+        "hi": [
+          "r = mv/(qB) ∝ v होने से चाल 3 गुनी करने पर त्रिज्या 33 cm हो जाती है।"
+        ]
+      }
+    },
+    "physics-moving-charges-and-magnetism_Q024": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "R = V/I_g − G = 6/(3×10⁻³) − 40 = 2000 − 40 = 1960 Ω.",
+        "hi": "R = V/I_g − G = 2000 − 40 = 1960 Ω।"
+      },
+      "steps": {
+        "en": [
+          "R = V/I_g − G = 6/(3×10⁻³) − 40 = 2000 − 40 = 1960 Ω."
+        ],
+        "hi": [
+          "R = V/I_g − G = 2000 − 40 = 1960 Ω।"
+        ]
+      }
+    },
+    "physics-moving-charges-and-magnetism_Q025": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Magnetic force on perpendicular wire F = B I L = (0.3)(5)(0.9) = 1.35 N.",
+        "hi": "लंबवत तार पर चुंबकीय बल F = B I L = 1.35 N प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Magnetic force on perpendicular wire F = B I L = (0.3)(5)(0.9) = 1.35 N."
+        ],
+        "hi": [
+          "लंबवत तार पर चुंबकीय बल F = B I L = 1.35 N प्राप्त होता है।"
+        ]
+      }
+    },
+    "physics-moving-charges-and-magnetism_Q026": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Undeflected condition qE = qvB gives v = E/B = 2100/0.7 = 3000 m/s.",
+        "hi": "अविक्षेपित गति के लिए v = E/B = 2100/0.7 = 3000 m/s।"
+      },
+      "steps": {
+        "en": [
+          "Undeflected condition qE = qvB gives v = E/B = 2100/0.7 = 3000 m/s."
+        ],
+        "hi": [
+          "अविक्षेपित गति के लिए v = E/B = 2100/0.7 = 3000 m/s।"
+        ]
+      }
+    },
+    "physics-moving-charges-and-magnetism_Q027": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "B = μ₀ I / (2R) = μ₀(14)/(2×4) = 7/4 μ₀ T.",
+        "hi": "B = μ₀ I / (2R) = 7/4 μ₀ T।"
+      },
+      "steps": {
+        "en": [
+          "B = μ₀ I / (2R) = μ₀(14)/(2×4) = 7/4 μ₀ T."
+        ],
+        "hi": [
+          "B = μ₀ I / (2R) = 7/4 μ₀ T।"
+        ]
+      }
+    },
+    "physics-moving-charges-and-magnetism_Q028": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "M = N I A = 30 × 3 × 5×10⁻² = 4.50 A·m².",
+        "hi": "कुंडली का चुंबकीय आघूर्ण M = N I A = 4.50 A·m² प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "M = N I A = 30 × 3 × 5×10⁻² = 4.50 A·m²."
+        ],
+        "hi": [
+          "कुंडली का चुंबकीय आघूर्ण M = N I A = 4.50 A·m² प्राप्त होता है।"
+        ]
+      }
+    },
+    "physics-moving-charges-and-magnetism_Q029": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "τ = M B sin 30° = (16)(0.3)(0.5) = 2.40 N·m.",
+        "hi": "द्विध्रुव पर बल-आघूर्ण τ = M B sin 30° = 2.40 N·m प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "τ = M B sin 30° = (16)(0.3)(0.5) = 2.40 N·m."
+        ],
+        "hi": [
+          "द्विध्रुव पर बल-आघूर्ण τ = M B sin 30° = 2.40 N·m प्राप्त होता है।"
+        ]
+      }
+    },
+    "physics-moving-charges-and-magnetism_Q030": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "S = I_g G / (I − I_g) = 10×15 / (40 − 10) = 15/3 = 5 Ω.",
+        "hi": "S = I_g G / (I − I_g) = 15/3 = 5 Ω।"
+      },
+      "steps": {
+        "en": [
+          "S = I_g G / (I − I_g) = 10×15 / (40 − 10) = 15/3 = 5 Ω."
+        ],
+        "hi": [
+          "S = I_g G / (I − I_g) = 15/3 = 5 Ω।"
+        ]
+      }
+    },
+    "physics-moving-charges-and-magnetism_Q031": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Since r = mv/(qB) ∝ v for fixed q, m, B, multiplying v by 3 gives r₂ = 3 × 11 = 33 cm.",
+        "hi": "r = mv/(qB) ∝ v होने से चाल 3 गुनी करने पर त्रिज्या 33 cm हो जाती है।"
+      },
+      "steps": {
+        "en": [
+          "Since r = mv/(qB) ∝ v for fixed q, m, B, multiplying v by 3 gives r₂ = 3 × 11 = 33 cm."
+        ],
+        "hi": [
+          "r = mv/(qB) ∝ v होने से चाल 3 गुनी करने पर त्रिज्या 33 cm हो जाती है।"
+        ]
+      }
+    },
+    "physics-moving-charges-and-magnetism_Q032": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "R = V/I_g − G = 15/(3×10⁻³) − 50 = 5000 − 50 = 4950 Ω.",
+        "hi": "R = V/I_g − G = 5000 − 50 = 4950 Ω।"
+      },
+      "steps": {
+        "en": [
+          "R = V/I_g − G = 15/(3×10⁻³) − 50 = 5000 − 50 = 4950 Ω."
+        ],
+        "hi": [
+          "R = V/I_g − G = 5000 − 50 = 4950 Ω।"
+        ]
+      }
+    },
+    "physics-moving-charges-and-magnetism_Q033": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Magnetic force on perpendicular wire F = B I L = (0.6)(5)(0.5) = 1.50 N.",
+        "hi": "लंबवत तार पर चुंबकीय बल F = B I L = 1.50 N प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Magnetic force on perpendicular wire F = B I L = (0.6)(5)(0.5) = 1.50 N."
+        ],
+        "hi": [
+          "लंबवत तार पर चुंबकीय बल F = B I L = 1.50 N प्राप्त होता है।"
+        ]
+      }
+    },
+    "physics-moving-charges-and-magnetism_Q034": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Undeflected condition qE = qvB gives v = E/B = 900/0.3 = 3000 m/s.",
+        "hi": "अविक्षेपित गति के लिए v = E/B = 900/0.3 = 3000 m/s।"
+      },
+      "steps": {
+        "en": [
+          "Undeflected condition qE = qvB gives v = E/B = 900/0.3 = 3000 m/s."
+        ],
+        "hi": [
+          "अविक्षेपित गति के लिए v = E/B = 900/0.3 = 3000 m/s।"
+        ]
+      }
+    },
+    "physics-moving-charges-and-magnetism_Q035": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "B = μ₀ I / (2R) = μ₀(16)/(2×2) = 4 μ₀ T.",
+        "hi": "B = μ₀ I / (2R) = 4 μ₀ T।"
+      },
+      "steps": {
+        "en": [
+          "B = μ₀ I / (2R) = μ₀(16)/(2×2) = 4 μ₀ T."
+        ],
+        "hi": [
+          "B = μ₀ I / (2R) = 4 μ₀ T।"
+        ]
+      }
+    },
+    "physics-moving-charges-and-magnetism_Q036": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "M = N I A = 50 × 3 × 5×10⁻² = 7.50 A·m².",
+        "hi": "कुंडली का चुंबकीय आघूर्ण M = N I A = 7.50 A·m² प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "M = N I A = 50 × 3 × 5×10⁻² = 7.50 A·m²."
+        ],
+        "hi": [
+          "कुंडली का चुंबकीय आघूर्ण M = N I A = 7.50 A·m² प्राप्त होता है।"
+        ]
+      }
+    },
+    "physics-moving-charges-and-magnetism_Q037": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "τ = M B sin 30° = (4)(0.3)(0.5) = 0.60 N·m.",
+        "hi": "द्विध्रुव पर बल-आघूर्ण τ = M B sin 30° = 0.60 N·m प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "τ = M B sin 30° = (4)(0.3)(0.5) = 0.60 N·m."
+        ],
+        "hi": [
+          "द्विध्रुव पर बल-आघूर्ण τ = M B sin 30° = 0.60 N·m प्राप्त होता है।"
+        ]
+      }
+    },
+    "physics-moving-charges-and-magnetism_Q038": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "S = I_g G / (I − I_g) = 10×24 / (40 − 10) = 24/3 = 8 Ω.",
+        "hi": "S = I_g G / (I − I_g) = 24/3 = 8 Ω।"
+      },
+      "steps": {
+        "en": [
+          "S = I_g G / (I − I_g) = 10×24 / (40 − 10) = 24/3 = 8 Ω."
+        ],
+        "hi": [
+          "S = I_g G / (I − I_g) = 24/3 = 8 Ω।"
+        ]
+      }
+    },
+    "physics-moving-charges-and-magnetism_Q039": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "R = V/I_g − G = 9/(3×10⁻³) − 30 = 3000 − 30 = 2970 Ω.",
+        "hi": "R = V/I_g − G = 3000 − 30 = 2970 Ω।"
+      },
+      "steps": {
+        "en": [
+          "R = V/I_g − G = 9/(3×10⁻³) − 30 = 3000 − 30 = 2970 Ω."
+        ],
+        "hi": [
+          "R = V/I_g − G = 3000 − 30 = 2970 Ω।"
+        ]
+      }
+    },
+    "physics-moving-charges-and-magnetism_Q040": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Magnetic force on perpendicular wire F = B I L = (0.4)(5)(0.7) = 1.40 N.",
+        "hi": "लंबवत तार पर चुंबकीय बल F = B I L = 1.40 N प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Magnetic force on perpendicular wire F = B I L = (0.4)(5)(0.7) = 1.40 N."
+        ],
+        "hi": [
+          "लंबवत तार पर चुंबकीय बल F = B I L = 1.40 N प्राप्त होता है।"
+        ]
+      }
+    },
+    "physics-moving-charges-and-magnetism_Q041": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Undeflected condition qE = qvB gives v = E/B = 1500/0.5 = 3000 m/s.",
+        "hi": "अविक्षेपित गति के लिए v = E/B = 1500/0.5 = 3000 m/s।"
+      },
+      "steps": {
+        "en": [
+          "Undeflected condition qE = qvB gives v = E/B = 1500/0.5 = 3000 m/s."
+        ],
+        "hi": [
+          "अविक्षेपित गति के लिए v = E/B = 1500/0.5 = 3000 m/s।"
+        ]
+      }
+    },
+    "physics-moving-charges-and-magnetism_Q042": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "B = μ₀ I / (2R) = μ₀(18)/(2×5) = 9/5 μ₀ T.",
+        "hi": "B = μ₀ I / (2R) = 9/5 μ₀ T।"
+      },
+      "steps": {
+        "en": [
+          "B = μ₀ I / (2R) = μ₀(18)/(2×5) = 9/5 μ₀ T."
+        ],
+        "hi": [
+          "B = μ₀ I / (2R) = 9/5 μ₀ T।"
+        ]
+      }
+    },
+    "physics-moving-charges-and-magnetism_Q043": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "M = N I A = 70 × 3 × 5×10⁻² = 10.50 A·m².",
+        "hi": "कुंडली का चुंबकीय आघूर्ण M = N I A = 10.50 A·m² प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "M = N I A = 70 × 3 × 5×10⁻² = 10.50 A·m²."
+        ],
+        "hi": [
+          "कुंडली का चुंबकीय आघूर्ण M = N I A = 10.50 A·m² प्राप्त होता है।"
+        ]
+      }
+    },
+    "physics-moving-charges-and-magnetism_Q044": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "τ = M B sin 30° = (6)(0.3)(0.5) = 0.90 N·m.",
+        "hi": "द्विध्रुव पर बल-आघूर्ण τ = M B sin 30° = 0.90 N·m प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "τ = M B sin 30° = (6)(0.3)(0.5) = 0.90 N·m."
+        ],
+        "hi": [
+          "द्विध्रुव पर बल-आघूर्ण τ = M B sin 30° = 0.90 N·m प्राप्त होता है।"
+        ]
+      }
+    },
+    "physics-moving-charges-and-magnetism_Q045": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "S = I_g G / (I − I_g) = 10×18 / (40 − 10) = 18/3 = 6 Ω.",
+        "hi": "S = I_g G / (I − I_g) = 18/3 = 6 Ω।"
+      },
+      "steps": {
+        "en": [
+          "S = I_g G / (I − I_g) = 10×18 / (40 − 10) = 18/3 = 6 Ω."
+        ],
+        "hi": [
+          "S = I_g G / (I − I_g) = 18/3 = 6 Ω।"
+        ]
+      }
+    },
+    "physics-moving-charges-and-magnetism_Q046": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Since r = mv/(qB) ∝ v for fixed q, m, B, multiplying v by 3 gives r₂ = 3 × 11 = 33 cm.",
+        "hi": "r = mv/(qB) ∝ v होने से चाल 3 गुनी करने पर त्रिज्या 33 cm हो जाती है।"
+      },
+      "steps": {
+        "en": [
+          "Since r = mv/(qB) ∝ v for fixed q, m, B, multiplying v by 3 gives r₂ = 3 × 11 = 33 cm."
+        ],
+        "hi": [
+          "r = mv/(qB) ∝ v होने से चाल 3 गुनी करने पर त्रिज्या 33 cm हो जाती है।"
+        ]
+      }
+    },
+    "physics-moving-charges-and-magnetism_Q047": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "R = V/I_g − G = 18/(3×10⁻³) − 40 = 6000 − 40 = 5960 Ω.",
+        "hi": "R = V/I_g − G = 6000 − 40 = 5960 Ω।"
+      },
+      "steps": {
+        "en": [
+          "R = V/I_g − G = 18/(3×10⁻³) − 40 = 6000 − 40 = 5960 Ω."
+        ],
+        "hi": [
+          "R = V/I_g − G = 6000 − 40 = 5960 Ω।"
+        ]
+      }
+    },
+    "physics-moving-charges-and-magnetism_Q048": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Magnetic force on perpendicular wire F = B I L = (0.2)(5)(0.9) = 0.90 N.",
+        "hi": "लंबवत तार पर चुंबकीय बल F = B I L = 0.90 N प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Magnetic force on perpendicular wire F = B I L = (0.2)(5)(0.9) = 0.90 N."
+        ],
+        "hi": [
+          "लंबवत तार पर चुंबकीय बल F = B I L = 0.90 N प्राप्त होता है।"
+        ]
+      }
+    },
+    "physics-moving-charges-and-magnetism_Q049": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Undeflected condition qE = qvB gives v = E/B = 2100/0.7 = 3000 m/s.",
+        "hi": "अविक्षेपित गति के लिए v = E/B = 2100/0.7 = 3000 m/s।"
+      },
+      "steps": {
+        "en": [
+          "Undeflected condition qE = qvB gives v = E/B = 2100/0.7 = 3000 m/s."
+        ],
+        "hi": [
+          "अविक्षेपित गति के लिए v = E/B = 2100/0.7 = 3000 m/s।"
+        ]
+      }
+    },
+    "physics-moving-charges-and-magnetism_Q050": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "B = μ₀ I / (2R) = μ₀(6)/(2×3) = 1 μ₀ T.",
+        "hi": "B = μ₀ I / (2R) = 1 μ₀ T।"
+      },
+      "steps": {
+        "en": [
+          "B = μ₀ I / (2R) = μ₀(6)/(2×3) = 1 μ₀ T."
+        ],
+        "hi": [
+          "B = μ₀ I / (2R) = 1 μ₀ T।"
+        ]
+      }
+    },
+    "physics-moving-charges-and-magnetism_Q051": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "M = N I A = 30 × 3 × 5×10⁻² = 4.50 A·m².",
+        "hi": "कुंडली का चुंबकीय आघूर्ण M = N I A = 4.50 A·m² प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "M = N I A = 30 × 3 × 5×10⁻² = 4.50 A·m²."
+        ],
+        "hi": [
+          "कुंडली का चुंबकीय आघूर्ण M = N I A = 4.50 A·m² प्राप्त होता है।"
+        ]
+      }
+    },
+    "physics-moving-charges-and-magnetism_Q052": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "S = I_g G / (I − I_g) = 10×12 / (40 − 10) = 12/3 = 4 Ω.",
+        "hi": "S = I_g G / (I − I_g) = 12/3 = 4 Ω।"
+      },
+      "steps": {
+        "en": [
+          "S = I_g G / (I − I_g) = 10×12 / (40 − 10) = 12/3 = 4 Ω."
+        ],
+        "hi": [
+          "S = I_g G / (I − I_g) = 12/3 = 4 Ω।"
+        ]
+      }
+    },
+    "physics-moving-charges-and-magnetism_Q053": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Since r = mv/(qB) ∝ v for fixed q, m, B, multiplying v by 3 gives r₂ = 3 × 11 = 33 cm.",
+        "hi": "r = mv/(qB) ∝ v होने से चाल 3 गुनी करने पर त्रिज्या 33 cm हो जाती है।"
+      },
+      "steps": {
+        "en": [
+          "Since r = mv/(qB) ∝ v for fixed q, m, B, multiplying v by 3 gives r₂ = 3 × 11 = 33 cm."
+        ],
+        "hi": [
+          "r = mv/(qB) ∝ v होने से चाल 3 गुनी करने पर त्रिज्या 33 cm हो जाती है।"
+        ]
+      }
+    },
+    "physics-moving-charges-and-magnetism_Q054": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "R = V/I_g − G = 20/(4×10⁻³) − 50 = 5000 − 50 = 4950 Ω.",
+        "hi": "R = V/I_g − G = 5000 − 50 = 4950 Ω।"
+      },
+      "steps": {
+        "en": [
+          "R = V/I_g − G = 20/(4×10⁻³) − 50 = 5000 − 50 = 4950 Ω."
+        ],
+        "hi": [
+          "R = V/I_g − G = 5000 − 50 = 4950 Ω।"
+        ]
+      }
+    },
+    "physics-moving-charges-and-magnetism_Q055": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Magnetic force on perpendicular wire F = B I L = (0.5)(6)(0.5) = 1.50 N.",
+        "hi": "लंबवत तार पर चुंबकीय बल F = B I L = 1.50 N प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Magnetic force on perpendicular wire F = B I L = (0.5)(6)(0.5) = 1.50 N."
+        ],
+        "hi": [
+          "लंबवत तार पर चुंबकीय बल F = B I L = 1.50 N प्राप्त होता है।"
+        ]
+      }
+    },
+    "physics-moving-charges-and-magnetism_Q056": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Undeflected condition qE = qvB gives v = E/B = 1200/0.3 = 4000 m/s.",
+        "hi": "अविक्षेपित गति के लिए v = E/B = 1200/0.3 = 4000 m/s।"
+      },
+      "steps": {
+        "en": [
+          "Undeflected condition qE = qvB gives v = E/B = 1200/0.3 = 4000 m/s."
+        ],
+        "hi": [
+          "अविक्षेपित गति के लिए v = E/B = 1200/0.3 = 4000 m/s।"
+        ]
+      }
+    },
+    "physics-moving-charges-and-magnetism_Q057": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "B = μ₀ I / (2R) = μ₀(10)/(2×1) = 5 μ₀ T.",
+        "hi": "B = μ₀ I / (2R) = 5 μ₀ T।"
+      },
+      "steps": {
+        "en": [
+          "B = μ₀ I / (2R) = μ₀(10)/(2×1) = 5 μ₀ T."
+        ],
+        "hi": [
+          "B = μ₀ I / (2R) = 5 μ₀ T।"
+        ]
+      }
+    },
+    "physics-moving-charges-and-magnetism_Q058": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "M = N I A = 50 × 4 × 5×10⁻² = 10.00 A·m².",
+        "hi": "कुंडली का चुंबकीय आघूर्ण M = N I A = 10.00 A·m² प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "M = N I A = 50 × 4 × 5×10⁻² = 10.00 A·m²."
+        ],
+        "hi": [
+          "कुंडली का चुंबकीय आघूर्ण M = N I A = 10.00 A·m² प्राप्त होता है।"
+        ]
+      }
+    },
+    "physics-moving-charges-and-magnetism_Q059": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "τ = M B sin 30° = (10)(0.4)(0.5) = 2.00 N·m.",
+        "hi": "द्विध्रुव पर बल-आघूर्ण τ = M B sin 30° = 2.00 N·m प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "τ = M B sin 30° = (10)(0.4)(0.5) = 2.00 N·m."
+        ],
+        "hi": [
+          "द्विध्रुव पर बल-आघूर्ण τ = M B sin 30° = 2.00 N·m प्राप्त होता है।"
+        ]
+      }
+    },
+    "physics-moving-charges-and-magnetism_Q060": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "S = I_g G / (I − I_g) = 10×28 / (50 − 10) = 28/4 = 7 Ω.",
+        "hi": "S = I_g G / (I − I_g) = 28/4 = 7 Ω।"
+      },
+      "steps": {
+        "en": [
+          "S = I_g G / (I − I_g) = 10×28 / (50 − 10) = 28/4 = 7 Ω."
+        ],
+        "hi": [
+          "S = I_g G / (I − I_g) = 28/4 = 7 Ω।"
+        ]
+      }
+    },
+    "physics-moving-charges-and-magnetism_Q061": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Since r = mv/(qB) ∝ v for fixed q, m, B, multiplying v by 4 gives r₂ = 4 × 12 = 48 cm.",
+        "hi": "r = mv/(qB) ∝ v होने से चाल 4 गुनी करने पर त्रिज्या 48 cm हो जाती है।"
+      },
+      "steps": {
+        "en": [
+          "Since r = mv/(qB) ∝ v for fixed q, m, B, multiplying v by 4 gives r₂ = 4 × 12 = 48 cm."
+        ],
+        "hi": [
+          "r = mv/(qB) ∝ v होने से चाल 4 गुनी करने पर त्रिज्या 48 cm हो जाती है।"
+        ]
+      }
+    },
+    "physics-moving-charges-and-magnetism_Q062": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "R = V/I_g − G = 12/(4×10⁻³) − 30 = 3000 − 30 = 2970 Ω.",
+        "hi": "R = V/I_g − G = 3000 − 30 = 2970 Ω।"
+      },
+      "steps": {
+        "en": [
+          "R = V/I_g − G = 12/(4×10⁻³) − 30 = 3000 − 30 = 2970 Ω."
+        ],
+        "hi": [
+          "R = V/I_g − G = 3000 − 30 = 2970 Ω।"
+        ]
+      }
+    },
+    "physics-moving-charges-and-magnetism_Q063": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Magnetic force on perpendicular wire F = B I L = (0.3)(6)(0.7) = 1.26 N.",
+        "hi": "लंबवत तार पर चुंबकीय बल F = B I L = 1.26 N प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Magnetic force on perpendicular wire F = B I L = (0.3)(6)(0.7) = 1.26 N."
+        ],
+        "hi": [
+          "लंबवत तार पर चुंबकीय बल F = B I L = 1.26 N प्राप्त होता है।"
+        ]
+      }
+    },
+    "physics-moving-charges-and-magnetism_Q064": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Undeflected condition qE = qvB gives v = E/B = 2000/0.5 = 4000 m/s.",
+        "hi": "अविक्षेपित गति के लिए v = E/B = 2000/0.5 = 4000 m/s।"
+      },
+      "steps": {
+        "en": [
+          "Undeflected condition qE = qvB gives v = E/B = 2000/0.5 = 4000 m/s."
+        ],
+        "hi": [
+          "अविक्षेपित गति के लिए v = E/B = 2000/0.5 = 4000 m/s।"
+        ]
+      }
+    },
+    "physics-moving-charges-and-magnetism_Q065": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "B = μ₀ I / (2R) = μ₀(12)/(2×4) = 3/2 μ₀ T.",
+        "hi": "B = μ₀ I / (2R) = 3/2 μ₀ T।"
+      },
+      "steps": {
+        "en": [
+          "B = μ₀ I / (2R) = μ₀(12)/(2×4) = 3/2 μ₀ T."
+        ],
+        "hi": [
+          "B = μ₀ I / (2R) = 3/2 μ₀ T।"
+        ]
+      }
+    },
+    "physics-moving-charges-and-magnetism_Q066": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "M = N I A = 70 × 4 × 5×10⁻² = 14.00 A·m².",
+        "hi": "कुंडली का चुंबकीय आघूर्ण M = N I A = 14.00 A·m² प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "M = N I A = 70 × 4 × 5×10⁻² = 14.00 A·m²."
+        ],
+        "hi": [
+          "कुंडली का चुंबकीय आघूर्ण M = N I A = 14.00 A·m² प्राप्त होता है।"
+        ]
+      }
+    },
+    "physics-moving-charges-and-magnetism_Q067": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "τ = M B sin 30° = (12)(0.4)(0.5) = 2.40 N·m.",
+        "hi": "द्विध्रुव पर बल-आघूर्ण τ = M B sin 30° = 2.40 N·m प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "τ = M B sin 30° = (12)(0.4)(0.5) = 2.40 N·m."
+        ],
+        "hi": [
+          "द्विध्रुव पर बल-आघूर्ण τ = M B sin 30° = 2.40 N·m प्राप्त होता है।"
+        ]
+      }
+    },
+    "physics-moving-charges-and-magnetism_Q068": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "S = I_g G / (I − I_g) = 10×20 / (50 − 10) = 20/4 = 5 Ω.",
+        "hi": "S = I_g G / (I − I_g) = 20/4 = 5 Ω।"
+      },
+      "steps": {
+        "en": [
+          "S = I_g G / (I − I_g) = 10×20 / (50 − 10) = 20/4 = 5 Ω."
+        ],
+        "hi": [
+          "S = I_g G / (I − I_g) = 20/4 = 5 Ω।"
+        ]
+      }
+    },
+    "physics-moving-charges-and-magnetism_Q069": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Since r = mv/(qB) ∝ v for fixed q, m, B, multiplying v by 4 gives r₂ = 4 × 12 = 48 cm.",
+        "hi": "r = mv/(qB) ∝ v होने से चाल 4 गुनी करने पर त्रिज्या 48 cm हो जाती है।"
+      },
+      "steps": {
+        "en": [
+          "Since r = mv/(qB) ∝ v for fixed q, m, B, multiplying v by 4 gives r₂ = 4 × 12 = 48 cm."
+        ],
+        "hi": [
+          "r = mv/(qB) ∝ v होने से चाल 4 गुनी करने पर त्रिज्या 48 cm हो जाती है।"
+        ]
+      }
+    },
+    "physics-moving-charges-and-magnetism_Q070": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "R = V/I_g − G = 24/(4×10⁻³) − 40 = 6000 − 40 = 5960 Ω.",
+        "hi": "R = V/I_g − G = 6000 − 40 = 5960 Ω।"
+      },
+      "steps": {
+        "en": [
+          "R = V/I_g − G = 24/(4×10⁻³) − 40 = 6000 − 40 = 5960 Ω."
+        ],
+        "hi": [
+          "R = V/I_g − G = 6000 − 40 = 5960 Ω।"
+        ]
+      }
+    },
+    "physics-moving-charges-and-magnetism_Q071": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Magnetic force on perpendicular wire F = B I L = (0.6)(6)(0.9) = 3.24 N.",
+        "hi": "लंबवत तार पर चुंबकीय बल F = B I L = 3.24 N प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Magnetic force on perpendicular wire F = B I L = (0.6)(6)(0.9) = 3.24 N."
+        ],
+        "hi": [
+          "लंबवत तार पर चुंबकीय बल F = B I L = 3.24 N प्राप्त होता है।"
+        ]
+      }
+    },
+    "physics-moving-charges-and-magnetism_Q072": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Undeflected condition qE = qvB gives v = E/B = 2800/0.7 = 4000 m/s.",
+        "hi": "अविक्षेपित गति के लिए v = E/B = 2800/0.7 = 4000 m/s।"
+      },
+      "steps": {
+        "en": [
+          "Undeflected condition qE = qvB gives v = E/B = 2800/0.7 = 4000 m/s."
+        ],
+        "hi": [
+          "अविक्षेपित गति के लिए v = E/B = 2800/0.7 = 4000 m/s।"
+        ]
+      }
+    },
+    "physics-moving-charges-and-magnetism_Q073": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "B = μ₀ I / (2R) = μ₀(14)/(2×2) = 7/2 μ₀ T.",
+        "hi": "B = μ₀ I / (2R) = 7/2 μ₀ T।"
+      },
+      "steps": {
+        "en": [
+          "B = μ₀ I / (2R) = μ₀(14)/(2×2) = 7/2 μ₀ T."
+        ],
+        "hi": [
+          "B = μ₀ I / (2R) = 7/2 μ₀ T।"
+        ]
+      }
+    },
+    "physics-moving-charges-and-magnetism_Q074": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "M = N I A = 30 × 4 × 5×10⁻² = 6.00 A·m².",
+        "hi": "कुंडली का चुंबकीय आघूर्ण M = N I A = 6.00 A·m² प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "M = N I A = 30 × 4 × 5×10⁻² = 6.00 A·m²."
+        ],
+        "hi": [
+          "कुंडली का चुंबकीय आघूर्ण M = N I A = 6.00 A·m² प्राप्त होता है।"
+        ]
+      }
+    },
+    "physics-moving-charges-and-magnetism_Q075": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "τ = M B sin 30° = (14)(0.4)(0.5) = 2.80 N·m.",
+        "hi": "द्विध्रुव पर बल-आघूर्ण τ = M B sin 30° = 2.80 N·m प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "τ = M B sin 30° = (14)(0.4)(0.5) = 2.80 N·m."
+        ],
+        "hi": [
+          "द्विध्रुव पर बल-आघूर्ण τ = M B sin 30° = 2.80 N·m प्राप्त होता है।"
+        ]
+      }
+    },
+    "physics-moving-charges-and-magnetism_Q076": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "By Ampere's law and superposition (+J and −J), B_hole = μ₀(J × a⃗)/2, so B_hole/B_s = a/R = 1/2.",
+        "hi": "एम्पीयर नियम व अध्यारोपण से B_hole = μ₀Ja/2 ⇒ B_hole/B_s = a/R = 1/2।"
+      },
+      "steps": {
+        "en": [
+          "Superpose +J full cylinder and −J hole cylinder.",
+          "B_hole/B_s = 1/2."
+        ],
+        "hi": [
+          "+J और −J का अध्यारोपण करें।",
+          "अनुपात = 1/2।"
+        ]
+      }
+    },
+    "physics-moving-charges-and-magnetism_Q077": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "S = I_g G / (I − I_g) = 99 / (100 − 1) = 1 Ω.",
+        "hi": "शंट S = I_g G / (I − I_g) = 99 / 99 = 1 Ω।"
+      },
+      "steps": {
+        "en": [
+          "Equate potential drops I_g G = (I − I_g)S.",
+          "S = 99/99 = 1 Ω."
+        ],
+        "hi": [
+          "I_g G = (I − I_g)S लिखें।",
+          "S = 1 Ω।"
+        ]
+      }
+    },
+    "physics-moving-charges-and-magnetism_Q078": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "S = I_g G / (I − I_g) = 10×32 / (50 − 10) = 32/4 = 8 Ω.",
+        "hi": "S = I_g G / (I − I_g) = 32/4 = 8 Ω।"
+      },
+      "steps": {
+        "en": [
+          "S = I_g G / (I − I_g) = 10×32 / (50 − 10) = 32/4 = 8 Ω."
+        ],
+        "hi": [
+          "S = I_g G / (I − I_g) = 32/4 = 8 Ω।"
+        ]
+      }
+    },
+    "physics-moving-charges-and-magnetism_Q079": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Since r = mv/(qB) ∝ v for fixed q, m, B, multiplying v by 4 gives r₂ = 4 × 12 = 48 cm.",
+        "hi": "r = mv/(qB) ∝ v होने से चाल 4 गुनी करने पर त्रिज्या 48 cm हो जाती है।"
+      },
+      "steps": {
+        "en": [
+          "Since r = mv/(qB) ∝ v for fixed q, m, B, multiplying v by 4 gives r₂ = 4 × 12 = 48 cm."
+        ],
+        "hi": [
+          "r = mv/(qB) ∝ v होने से चाल 4 गुनी करने पर त्रिज्या 48 cm हो जाती है।"
+        ]
+      }
+    },
+    "physics-moving-charges-and-magnetism_Q080": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "R = V/I_g − G = 16/(4×10⁻³) − 50 = 4000 − 50 = 3950 Ω.",
+        "hi": "R = V/I_g − G = 4000 − 50 = 3950 Ω।"
+      },
+      "steps": {
+        "en": [
+          "R = V/I_g − G = 16/(4×10⁻³) − 50 = 4000 − 50 = 3950 Ω."
+        ],
+        "hi": [
+          "R = V/I_g − G = 4000 − 50 = 3950 Ω।"
+        ]
+      }
+    },
+    "physics-moving-charges-and-magnetism_Q081": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Magnetic force on perpendicular wire F = B I L = (0.4)(6)(0.5) = 1.20 N.",
+        "hi": "लंबवत तार पर चुंबकीय बल F = B I L = 1.20 N प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Magnetic force on perpendicular wire F = B I L = (0.4)(6)(0.5) = 1.20 N."
+        ],
+        "hi": [
+          "लंबवत तार पर चुंबकीय बल F = B I L = 1.20 N प्राप्त होता है।"
+        ]
+      }
+    },
+    "physics-moving-charges-and-magnetism_Q082": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Undeflected condition qE = qvB gives v = E/B = 1200/0.3 = 4000 m/s.",
+        "hi": "अविक्षेपित गति के लिए v = E/B = 1200/0.3 = 4000 m/s।"
+      },
+      "steps": {
+        "en": [
+          "Undeflected condition qE = qvB gives v = E/B = 1200/0.3 = 4000 m/s."
+        ],
+        "hi": [
+          "अविक्षेपित गति के लिए v = E/B = 1200/0.3 = 4000 m/s।"
+        ]
+      }
+    },
+    "physics-moving-charges-and-magnetism_Q083": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "M = N I A = 50 × 4 × 5×10⁻² = 10.00 A·m².",
+        "hi": "कुंडली का चुंबकीय आघूर्ण M = N I A = 10.00 A·m² प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "M = N I A = 50 × 4 × 5×10⁻² = 10.00 A·m²."
+        ],
+        "hi": [
+          "कुंडली का चुंबकीय आघूर्ण M = N I A = 10.00 A·m² प्राप्त होता है।"
+        ]
+      }
+    },
+    "physics-moving-charges-and-magnetism_Q084": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "τ = M B sin 30° = (16)(0.4)(0.5) = 3.20 N·m.",
+        "hi": "द्विध्रुव पर बल-आघूर्ण τ = M B sin 30° = 3.20 N·m प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "τ = M B sin 30° = (16)(0.4)(0.5) = 3.20 N·m."
+        ],
+        "hi": [
+          "द्विध्रुव पर बल-आघूर्ण τ = M B sin 30° = 3.20 N·m प्राप्त होता है।"
+        ]
+      }
+    },
+    "physics-moving-charges-and-magnetism_Q085": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "R = V/I_g − G = 28/(4×10⁻³) − 30 = 7000 − 30 = 6970 Ω.",
+        "hi": "R = V/I_g − G = 7000 − 30 = 6970 Ω।"
+      },
+      "steps": {
+        "en": [
+          "R = V/I_g − G = 28/(4×10⁻³) − 30 = 7000 − 30 = 6970 Ω."
+        ],
+        "hi": [
+          "R = V/I_g − G = 7000 − 30 = 6970 Ω।"
+        ]
+      }
+    },
+    "physics-moving-charges-and-magnetism_Q086": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Magnetic force on perpendicular wire F = B I L = (0.2)(6)(0.7) = 0.84 N.",
+        "hi": "लंबवत तार पर चुंबकीय बल F = B I L = 0.84 N प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Magnetic force on perpendicular wire F = B I L = (0.2)(6)(0.7) = 0.84 N."
+        ],
+        "hi": [
+          "लंबवत तार पर चुंबकीय बल F = B I L = 0.84 N प्राप्त होता है।"
+        ]
+      }
+    },
+    "physics-moving-charges-and-magnetism_Q087": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Undeflected condition qE = qvB gives v = E/B = 2000/0.5 = 4000 m/s.",
+        "hi": "अविक्षेपित गति के लिए v = E/B = 2000/0.5 = 4000 m/s।"
+      },
+      "steps": {
+        "en": [
+          "Undeflected condition qE = qvB gives v = E/B = 2000/0.5 = 4000 m/s."
+        ],
+        "hi": [
+          "अविक्षेपित गति के लिए v = E/B = 2000/0.5 = 4000 m/s।"
+        ]
+      }
+    },
+    "physics-moving-charges-and-magnetism_Q088": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "B = μ₀ I / (2R) = μ₀(18)/(2×3) = 3 μ₀ T.",
+        "hi": "B = μ₀ I / (2R) = 3 μ₀ T।"
+      },
+      "steps": {
+        "en": [
+          "B = μ₀ I / (2R) = μ₀(18)/(2×3) = 3 μ₀ T."
+        ],
+        "hi": [
+          "B = μ₀ I / (2R) = 3 μ₀ T।"
+        ]
+      }
+    },
+    "physics-moving-charges-and-magnetism_Q089": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "M = N I A = 70 × 4 × 5×10⁻² = 14.00 A·m².",
+        "hi": "कुंडली का चुंबकीय आघूर्ण M = N I A = 14.00 A·m² प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "M = N I A = 70 × 4 × 5×10⁻² = 14.00 A·m²."
+        ],
+        "hi": [
+          "कुंडली का चुंबकीय आघूर्ण M = N I A = 14.00 A·m² प्राप्त होता है।"
+        ]
+      }
+    },
+    "physics-moving-charges-and-magnetism_Q090": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "τ = M B sin 30° = (4)(0.4)(0.5) = 0.80 N·m.",
+        "hi": "द्विध्रुव पर बल-आघूर्ण τ = M B sin 30° = 0.80 N·m प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "τ = M B sin 30° = (4)(0.4)(0.5) = 0.80 N·m."
+        ],
+        "hi": [
+          "द्विध्रुव पर बल-आघूर्ण τ = M B sin 30° = 0.80 N·m प्राप्त होता है।"
+        ]
+      }
+    },
+    "physics-moving-charges-and-magnetism_Q091": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "S = I_g G / (I − I_g) = 10×16 / (50 − 10) = 16/4 = 4 Ω.",
+        "hi": "S = I_g G / (I − I_g) = 16/4 = 4 Ω।"
+      },
+      "steps": {
+        "en": [
+          "S = I_g G / (I − I_g) = 10×16 / (50 − 10) = 16/4 = 4 Ω."
+        ],
+        "hi": [
+          "S = I_g G / (I − I_g) = 16/4 = 4 Ω।"
+        ]
+      }
+    },
+    "physics-moving-charges-and-magnetism_Q092": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Since r = mv/(qB) ∝ v for fixed q, m, B, multiplying v by 4 gives r₂ = 4 × 12 = 48 cm.",
+        "hi": "r = mv/(qB) ∝ v होने से चाल 4 गुनी करने पर त्रिज्या 48 cm हो जाती है।"
+      },
+      "steps": {
+        "en": [
+          "Since r = mv/(qB) ∝ v for fixed q, m, B, multiplying v by 4 gives r₂ = 4 × 12 = 48 cm."
+        ],
+        "hi": [
+          "r = mv/(qB) ∝ v होने से चाल 4 गुनी करने पर त्रिज्या 48 cm हो जाती है।"
+        ]
+      }
+    },
+    "physics-moving-charges-and-magnetism_Q093": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "R = V/I_g − G = 20/(4×10⁻³) − 40 = 5000 − 40 = 4960 Ω.",
+        "hi": "R = V/I_g − G = 5000 − 40 = 4960 Ω।"
+      },
+      "steps": {
+        "en": [
+          "R = V/I_g − G = 20/(4×10⁻³) − 40 = 5000 − 40 = 4960 Ω."
+        ],
+        "hi": [
+          "R = V/I_g − G = 5000 − 40 = 4960 Ω।"
+        ]
+      }
+    },
+    "physics-moving-charges-and-magnetism_Q094": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Magnetic force on perpendicular wire F = B I L = (0.5)(6)(0.9) = 2.70 N.",
+        "hi": "लंबवत तार पर चुंबकीय बल F = B I L = 2.70 N प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Magnetic force on perpendicular wire F = B I L = (0.5)(6)(0.9) = 2.70 N."
+        ],
+        "hi": [
+          "लंबवत तार पर चुंबकीय बल F = B I L = 2.70 N प्राप्त होता है।"
+        ]
+      }
+    },
+    "physics-moving-charges-and-magnetism_Q095": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Undeflected condition qE = qvB gives v = E/B = 2800/0.7 = 4000 m/s.",
+        "hi": "अविक्षेपित गति के लिए v = E/B = 2800/0.7 = 4000 m/s।"
+      },
+      "steps": {
+        "en": [
+          "Undeflected condition qE = qvB gives v = E/B = 2800/0.7 = 4000 m/s."
+        ],
+        "hi": [
+          "अविक्षेपित गति के लिए v = E/B = 2800/0.7 = 4000 m/s।"
+        ]
+      }
+    },
+    "physics-moving-charges-and-magnetism_Q096": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "B = μ₀ I / (2R) = μ₀(20)/(2×1) = 10 μ₀ T.",
+        "hi": "B = μ₀ I / (2R) = 10 μ₀ T।"
+      },
+      "steps": {
+        "en": [
+          "B = μ₀ I / (2R) = μ₀(20)/(2×1) = 10 μ₀ T."
+        ],
+        "hi": [
+          "B = μ₀ I / (2R) = 10 μ₀ T।"
+        ]
+      }
+    },
+    "physics-moving-charges-and-magnetism_Q097": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "M = N I A = 30 × 4 × 5×10⁻² = 6.00 A·m².",
+        "hi": "कुंडली का चुंबकीय आघूर्ण M = N I A = 6.00 A·m² प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "M = N I A = 30 × 4 × 5×10⁻² = 6.00 A·m²."
+        ],
+        "hi": [
+          "कुंडली का चुंबकीय आघूर्ण M = N I A = 6.00 A·m² प्राप्त होता है।"
+        ]
+      }
+    },
+    "physics-moving-charges-and-magnetism_Q098": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "τ = M B sin 30° = (6)(0.4)(0.5) = 1.20 N·m.",
+        "hi": "द्विध्रुव पर बल-आघूर्ण τ = M B sin 30° = 1.20 N·m प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "τ = M B sin 30° = (6)(0.4)(0.5) = 1.20 N·m."
+        ],
+        "hi": [
+          "द्विध्रुव पर बल-आघूर्ण τ = M B sin 30° = 1.20 N·m प्राप्त होता है।"
+        ]
+      }
+    },
+    "physics-moving-charges-and-magnetism_Q099": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "S = I_g G / (I − I_g) = 10×28 / (50 − 10) = 28/4 = 7 Ω.",
+        "hi": "S = I_g G / (I − I_g) = 28/4 = 7 Ω।"
+      },
+      "steps": {
+        "en": [
+          "S = I_g G / (I − I_g) = 10×28 / (50 − 10) = 28/4 = 7 Ω."
+        ],
+        "hi": [
+          "S = I_g G / (I − I_g) = 28/4 = 7 Ω।"
+        ]
+      }
+    },
+    "physics-moving-charges-and-magnetism_Q100": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Since r = mv/(qB) ∝ v for fixed q, m, B, multiplying v by 5 gives r₂ = 5 × 13 = 65 cm.",
+        "hi": "r = mv/(qB) ∝ v होने से चाल 5 गुनी करने पर त्रिज्या 65 cm हो जाती है।"
+      },
+      "steps": {
+        "en": [
+          "Since r = mv/(qB) ∝ v for fixed q, m, B, multiplying v by 5 gives r₂ = 5 × 13 = 65 cm."
+        ],
+        "hi": [
+          "r = mv/(qB) ∝ v होने से चाल 5 गुनी करने पर त्रिज्या 65 cm हो जाती है।"
+        ]
+      }
+    },
+    "physics-moving-charges-and-magnetism_Q101": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "R = V/I_g − G = 5/(5×10⁻³) − 50 = 1000 − 50 = 950 Ω.",
+        "hi": "R = V/I_g − G = 1000 − 50 = 950 Ω।"
+      },
+      "steps": {
+        "en": [
+          "R = V/I_g − G = 5/(5×10⁻³) − 50 = 1000 − 50 = 950 Ω."
+        ],
+        "hi": [
+          "R = V/I_g − G = 1000 − 50 = 950 Ω।"
+        ]
+      }
+    },
+    "physics-moving-charges-and-magnetism_Q102": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Undeflected condition qE = qvB gives v = E/B = 1500/0.3 = 5000 m/s.",
+        "hi": "अविक्षेपित गति के लिए v = E/B = 1500/0.3 = 5000 m/s।"
+      },
+      "steps": {
+        "en": [
+          "Undeflected condition qE = qvB gives v = E/B = 1500/0.3 = 5000 m/s."
+        ],
+        "hi": [
+          "अविक्षेपित गति के लिए v = E/B = 1500/0.3 = 5000 m/s।"
+        ]
+      }
+    },
+    "physics-moving-charges-and-magnetism_Q103": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "B = μ₀ I / (2R) = μ₀(4)/(2×4) = 1/2 μ₀ T.",
+        "hi": "B = μ₀ I / (2R) = 1/2 μ₀ T।"
+      },
+      "steps": {
+        "en": [
+          "B = μ₀ I / (2R) = μ₀(4)/(2×4) = 1/2 μ₀ T."
+        ],
+        "hi": [
+          "B = μ₀ I / (2R) = 1/2 μ₀ T।"
+        ]
+      }
+    },
+    "physics-moving-charges-and-magnetism_Q104": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "M = N I A = 50 × 5 × 5×10⁻² = 12.50 A·m².",
+        "hi": "कुंडली का चुंबकीय आघूर्ण M = N I A = 12.50 A·m² प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "M = N I A = 50 × 5 × 5×10⁻² = 12.50 A·m²."
+        ],
+        "hi": [
+          "कुंडली का चुंबकीय आघूर्ण M = N I A = 12.50 A·m² प्राप्त होता है।"
+        ]
+      }
+    },
+    "physics-moving-charges-and-magnetism_Q105": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "τ = M B sin 30° = (8)(0.5)(0.5) = 2.00 N·m.",
+        "hi": "द्विध्रुव पर बल-आघूर्ण τ = M B sin 30° = 2.00 N·m प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "τ = M B sin 30° = (8)(0.5)(0.5) = 2.00 N·m."
+        ],
+        "hi": [
+          "द्विध्रुव पर बल-आघूर्ण τ = M B sin 30° = 2.00 N·m प्राप्त होता है।"
+        ]
+      }
+    },
+    "physics-moving-charges-and-magnetism_Q106": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "S = I_g G / (I − I_g) = 10×25 / (60 − 10) = 25/5 = 5 Ω.",
+        "hi": "S = I_g G / (I − I_g) = 25/5 = 5 Ω।"
+      },
+      "steps": {
+        "en": [
+          "S = I_g G / (I − I_g) = 10×25 / (60 − 10) = 25/5 = 5 Ω."
+        ],
+        "hi": [
+          "S = I_g G / (I − I_g) = 25/5 = 5 Ω।"
+        ]
+      }
+    },
+    "physics-moving-charges-and-magnetism_Q107": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "R = V/I_g − G = 20/(5×10⁻³) − 30 = 4000 − 30 = 3970 Ω.",
+        "hi": "R = V/I_g − G = 4000 − 30 = 3970 Ω।"
+      },
+      "steps": {
+        "en": [
+          "R = V/I_g − G = 20/(5×10⁻³) − 30 = 4000 − 30 = 3970 Ω."
+        ],
+        "hi": [
+          "R = V/I_g − G = 4000 − 30 = 3970 Ω।"
+        ]
+      }
+    },
+    "physics-moving-charges-and-magnetism_Q108": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Magnetic force on perpendicular wire F = B I L = (0.6)(7)(0.7) = 2.94 N.",
+        "hi": "लंबवत तार पर चुंबकीय बल F = B I L = 2.94 N प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Magnetic force on perpendicular wire F = B I L = (0.6)(7)(0.7) = 2.94 N."
+        ],
+        "hi": [
+          "लंबवत तार पर चुंबकीय बल F = B I L = 2.94 N प्राप्त होता है।"
+        ]
+      }
+    },
+    "physics-moving-charges-and-magnetism_Q109": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Undeflected condition qE = qvB gives v = E/B = 2500/0.5 = 5000 m/s.",
+        "hi": "अविक्षेपित गति के लिए v = E/B = 2500/0.5 = 5000 m/s।"
+      },
+      "steps": {
+        "en": [
+          "Undeflected condition qE = qvB gives v = E/B = 2500/0.5 = 5000 m/s."
+        ],
+        "hi": [
+          "अविक्षेपित गति के लिए v = E/B = 2500/0.5 = 5000 m/s।"
+        ]
+      }
+    },
+    "physics-moving-charges-and-magnetism_Q110": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "M = N I A = 70 × 5 × 5×10⁻² = 17.50 A·m².",
+        "hi": "कुंडली का चुंबकीय आघूर्ण M = N I A = 17.50 A·m² प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "M = N I A = 70 × 5 × 5×10⁻² = 17.50 A·m²."
+        ],
+        "hi": [
+          "कुंडली का चुंबकीय आघूर्ण M = N I A = 17.50 A·m² प्राप्त होता है।"
+        ]
+      }
+    },
+    "physics-moving-charges-and-magnetism_Q111": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "τ = M B sin 30° = (10)(0.5)(0.5) = 2.50 N·m.",
+        "hi": "द्विध्रुव पर बल-आघूर्ण τ = M B sin 30° = 2.50 N·m प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "τ = M B sin 30° = (10)(0.5)(0.5) = 2.50 N·m."
+        ],
+        "hi": [
+          "द्विध्रुव पर बल-आघूर्ण τ = M B sin 30° = 2.50 N·m प्राप्त होता है।"
+        ]
+      }
+    },
+    "physics-moving-charges-and-magnetism_Q112": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "S = I_g G / (I − I_g) = 10×40 / (60 − 10) = 40/5 = 8 Ω.",
+        "hi": "S = I_g G / (I − I_g) = 40/5 = 8 Ω।"
+      },
+      "steps": {
+        "en": [
+          "S = I_g G / (I − I_g) = 10×40 / (60 − 10) = 40/5 = 8 Ω."
+        ],
+        "hi": [
+          "S = I_g G / (I − I_g) = 40/5 = 8 Ω।"
+        ]
+      }
+    },
+    "physics-moving-charges-and-magnetism_Q113": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Since r = mv/(qB) ∝ v for fixed q, m, B, multiplying v by 5 gives r₂ = 5 × 13 = 65 cm.",
+        "hi": "r = mv/(qB) ∝ v होने से चाल 5 गुनी करने पर त्रिज्या 65 cm हो जाती है।"
+      },
+      "steps": {
+        "en": [
+          "Since r = mv/(qB) ∝ v for fixed q, m, B, multiplying v by 5 gives r₂ = 5 × 13 = 65 cm."
+        ],
+        "hi": [
+          "r = mv/(qB) ∝ v होने से चाल 5 गुनी करने पर त्रिज्या 65 cm हो जाती है।"
+        ]
+      }
+    },
+    "physics-moving-charges-and-magnetism_Q114": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "R = V/I_g − G = 10/(5×10⁻³) − 40 = 2000 − 40 = 1960 Ω.",
+        "hi": "R = V/I_g − G = 2000 − 40 = 1960 Ω।"
+      },
+      "steps": {
+        "en": [
+          "R = V/I_g − G = 10/(5×10⁻³) − 40 = 2000 − 40 = 1960 Ω."
+        ],
+        "hi": [
+          "R = V/I_g − G = 2000 − 40 = 1960 Ω।"
+        ]
+      }
+    },
+    "physics-moving-charges-and-magnetism_Q115": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Magnetic force on perpendicular wire F = B I L = (0.4)(7)(0.9) = 2.52 N.",
+        "hi": "लंबवत तार पर चुंबकीय बल F = B I L = 2.52 N प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Magnetic force on perpendicular wire F = B I L = (0.4)(7)(0.9) = 2.52 N."
+        ],
+        "hi": [
+          "लंबवत तार पर चुंबकीय बल F = B I L = 2.52 N प्राप्त होता है।"
+        ]
+      }
+    },
+    "physics-moving-charges-and-magnetism_Q116": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Undeflected condition qE = qvB gives v = E/B = 3500/0.7 = 5000 m/s.",
+        "hi": "अविक्षेपित गति के लिए v = E/B = 3500/0.7 = 5000 m/s।"
+      },
+      "steps": {
+        "en": [
+          "Undeflected condition qE = qvB gives v = E/B = 3500/0.7 = 5000 m/s."
+        ],
+        "hi": [
+          "अविक्षेपित गति के लिए v = E/B = 3500/0.7 = 5000 m/s।"
+        ]
+      }
+    },
+    "physics-moving-charges-and-magnetism_Q117": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "M = N I A = 30 × 5 × 5×10⁻² = 7.50 A·m².",
+        "hi": "कुंडली का चुंबकीय आघूर्ण M = N I A = 7.50 A·m² प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "M = N I A = 30 × 5 × 5×10⁻² = 7.50 A·m²."
+        ],
+        "hi": [
+          "कुंडली का चुंबकीय आघूर्ण M = N I A = 7.50 A·m² प्राप्त होता है।"
+        ]
+      }
+    },
+    "physics-moving-charges-and-magnetism_Q118": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "τ = M B sin 30° = (12)(0.5)(0.5) = 3.00 N·m.",
+        "hi": "द्विध्रुव पर बल-आघूर्ण τ = M B sin 30° = 3.00 N·m प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "τ = M B sin 30° = (12)(0.5)(0.5) = 3.00 N·m."
+        ],
+        "hi": [
+          "द्विध्रुव पर बल-आघूर्ण τ = M B sin 30° = 3.00 N·m प्राप्त होता है।"
+        ]
+      }
+    },
+    "physics-moving-charges-and-magnetism_Q119": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Since r = mv/(qB) ∝ v for fixed q, m, B, multiplying v by 5 gives r₂ = 5 × 13 = 65 cm.",
+        "hi": "r = mv/(qB) ∝ v होने से चाल 5 गुनी करने पर त्रिज्या 65 cm हो जाती है।"
+      },
+      "steps": {
+        "en": [
+          "Since r = mv/(qB) ∝ v for fixed q, m, B, multiplying v by 5 gives r₂ = 5 × 13 = 65 cm."
+        ],
+        "hi": [
+          "r = mv/(qB) ∝ v होने से चाल 5 गुनी करने पर त्रिज्या 65 cm हो जाती है।"
+        ]
+      }
+    },
+    "physics-moving-charges-and-magnetism_Q120": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "R = V/I_g − G = 25/(5×10⁻³) − 50 = 5000 − 50 = 4950 Ω.",
+        "hi": "R = V/I_g − G = 5000 − 50 = 4950 Ω।"
+      },
+      "steps": {
+        "en": [
+          "R = V/I_g − G = 25/(5×10⁻³) − 50 = 5000 − 50 = 4950 Ω."
+        ],
+        "hi": [
+          "R = V/I_g − G = 5000 − 50 = 4950 Ω।"
+        ]
+      }
+    },
+    "physics-moving-charges-and-magnetism_Q121": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Magnetic force on perpendicular wire F = B I L = (0.2)(7)(0.5) = 0.70 N.",
+        "hi": "लंबवत तार पर चुंबकीय बल F = B I L = 0.70 N प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Magnetic force on perpendicular wire F = B I L = (0.2)(7)(0.5) = 0.70 N."
+        ],
+        "hi": [
+          "लंबवत तार पर चुंबकीय बल F = B I L = 0.70 N प्राप्त होता है।"
+        ]
+      }
+    },
+    "physics-moving-charges-and-magnetism_Q122": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Undeflected condition qE = qvB gives v = E/B = 1500/0.3 = 5000 m/s.",
+        "hi": "अविक्षेपित गति के लिए v = E/B = 1500/0.3 = 5000 m/s।"
+      },
+      "steps": {
+        "en": [
+          "Undeflected condition qE = qvB gives v = E/B = 1500/0.3 = 5000 m/s."
+        ],
+        "hi": [
+          "अविक्षेपित गति के लिए v = E/B = 1500/0.3 = 5000 m/s।"
+        ]
+      }
+    },
+    "physics-moving-charges-and-magnetism_Q123": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "M = N I A = 50 × 5 × 5×10⁻² = 12.50 A·m².",
+        "hi": "कुंडली का चुंबकीय आघूर्ण M = N I A = 12.50 A·m² प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "M = N I A = 50 × 5 × 5×10⁻² = 12.50 A·m²."
+        ],
+        "hi": [
+          "कुंडली का चुंबकीय आघूर्ण M = N I A = 12.50 A·m² प्राप्त होता है।"
+        ]
+      }
+    },
+    "physics-moving-charges-and-magnetism_Q124": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "S = I_g G / (I − I_g) = 10×20 / (60 − 10) = 20/5 = 4 Ω.",
+        "hi": "S = I_g G / (I − I_g) = 20/5 = 4 Ω।"
+      },
+      "steps": {
+        "en": [
+          "S = I_g G / (I − I_g) = 10×20 / (60 − 10) = 20/5 = 4 Ω."
+        ],
+        "hi": [
+          "S = I_g G / (I − I_g) = 20/5 = 4 Ω।"
+        ]
+      }
+    },
+    "physics-moving-charges-and-magnetism_Q125": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Since r = mv/(qB) ∝ v for fixed q, m, B, multiplying v by 5 gives r₂ = 5 × 13 = 65 cm.",
+        "hi": "r = mv/(qB) ∝ v होने से चाल 5 गुनी करने पर त्रिज्या 65 cm हो जाती है।"
+      },
+      "steps": {
+        "en": [
+          "Since r = mv/(qB) ∝ v for fixed q, m, B, multiplying v by 5 gives r₂ = 5 × 13 = 65 cm."
+        ],
+        "hi": [
+          "r = mv/(qB) ∝ v होने से चाल 5 गुनी करने पर त्रिज्या 65 cm हो जाती है।"
+        ]
+      }
+    },
+    "physics-moving-charges-and-magnetism_Q126": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "R = V/I_g − G = 15/(5×10⁻³) − 30 = 3000 − 30 = 2970 Ω.",
+        "hi": "R = V/I_g − G = 3000 − 30 = 2970 Ω।"
+      },
+      "steps": {
+        "en": [
+          "R = V/I_g − G = 15/(5×10⁻³) − 30 = 3000 − 30 = 2970 Ω."
+        ],
+        "hi": [
+          "R = V/I_g − G = 3000 − 30 = 2970 Ω।"
+        ]
+      }
+    },
+    "physics-moving-charges-and-magnetism_Q127": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Magnetic force on perpendicular wire F = B I L = (0.5)(7)(0.7) = 2.45 N.",
+        "hi": "लंबवत तार पर चुंबकीय बल F = B I L = 2.45 N प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Magnetic force on perpendicular wire F = B I L = (0.5)(7)(0.7) = 2.45 N."
+        ],
+        "hi": [
+          "लंबवत तार पर चुंबकीय बल F = B I L = 2.45 N प्राप्त होता है।"
+        ]
+      }
+    },
+    "physics-moving-charges-and-magnetism_Q128": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Undeflected condition qE = qvB gives v = E/B = 2500/0.5 = 5000 m/s.",
+        "hi": "अविक्षेपित गति के लिए v = E/B = 2500/0.5 = 5000 m/s।"
+      },
+      "steps": {
+        "en": [
+          "Undeflected condition qE = qvB gives v = E/B = 2500/0.5 = 5000 m/s."
+        ],
+        "hi": [
+          "अविक्षेपित गति के लिए v = E/B = 2500/0.5 = 5000 m/s।"
+        ]
+      }
+    },
+    "physics-moving-charges-and-magnetism_Q129": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "B = μ₀ I / (2R) = μ₀(12)/(2×1) = 6 μ₀ T.",
+        "hi": "B = μ₀ I / (2R) = 6 μ₀ T।"
+      },
+      "steps": {
+        "en": [
+          "B = μ₀ I / (2R) = μ₀(12)/(2×1) = 6 μ₀ T."
+        ],
+        "hi": [
+          "B = μ₀ I / (2R) = 6 μ₀ T।"
+        ]
+      }
+    },
+    "physics-moving-charges-and-magnetism_Q130": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "M = N I A = 70 × 5 × 5×10⁻² = 17.50 A·m².",
+        "hi": "कुंडली का चुंबकीय आघूर्ण M = N I A = 17.50 A·m² प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "M = N I A = 70 × 5 × 5×10⁻² = 17.50 A·m²."
+        ],
+        "hi": [
+          "कुंडली का चुंबकीय आघूर्ण M = N I A = 17.50 A·m² प्राप्त होता है।"
+        ]
+      }
+    },
+    "physics-moving-charges-and-magnetism_Q131": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "τ = M B sin 30° = (16)(0.5)(0.5) = 4.00 N·m.",
+        "hi": "द्विध्रुव पर बल-आघूर्ण τ = M B sin 30° = 4.00 N·m प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "τ = M B sin 30° = (16)(0.5)(0.5) = 4.00 N·m."
+        ],
+        "hi": [
+          "द्विध्रुव पर बल-आघूर्ण τ = M B sin 30° = 4.00 N·m प्राप्त होता है।"
+        ]
+      }
+    },
+    "physics-moving-charges-and-magnetism_Q132": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "S = I_g G / (I − I_g) = 10×35 / (60 − 10) = 35/5 = 7 Ω.",
+        "hi": "S = I_g G / (I − I_g) = 35/5 = 7 Ω।"
+      },
+      "steps": {
+        "en": [
+          "S = I_g G / (I − I_g) = 10×35 / (60 − 10) = 35/5 = 7 Ω."
+        ],
+        "hi": [
+          "S = I_g G / (I − I_g) = 35/5 = 7 Ω।"
+        ]
+      }
+    },
+    "physics-moving-charges-and-magnetism_Q133": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Since r = mv/(qB) ∝ v for fixed q, m, B, multiplying v by 5 gives r₂ = 5 × 13 = 65 cm.",
+        "hi": "r = mv/(qB) ∝ v होने से चाल 5 गुनी करने पर त्रिज्या 65 cm हो जाती है।"
+      },
+      "steps": {
+        "en": [
+          "Since r = mv/(qB) ∝ v for fixed q, m, B, multiplying v by 5 gives r₂ = 5 × 13 = 65 cm."
+        ],
+        "hi": [
+          "r = mv/(qB) ∝ v होने से चाल 5 गुनी करने पर त्रिज्या 65 cm हो जाती है।"
+        ]
+      }
+    },
+    "physics-moving-charges-and-magnetism_Q134": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "R = V/I_g − G = 5/(5×10⁻³) − 40 = 1000 − 40 = 960 Ω.",
+        "hi": "R = V/I_g − G = 1000 − 40 = 960 Ω।"
+      },
+      "steps": {
+        "en": [
+          "R = V/I_g − G = 5/(5×10⁻³) − 40 = 1000 − 40 = 960 Ω."
+        ],
+        "hi": [
+          "R = V/I_g − G = 1000 − 40 = 960 Ω।"
+        ]
+      }
+    },
+    "physics-moving-charges-and-magnetism_Q135": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Magnetic force on perpendicular wire F = B I L = (0.3)(7)(0.9) = 1.89 N.",
+        "hi": "लंबवत तार पर चुंबकीय बल F = B I L = 1.89 N प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Magnetic force on perpendicular wire F = B I L = (0.3)(7)(0.9) = 1.89 N."
+        ],
+        "hi": [
+          "लंबवत तार पर चुंबकीय बल F = B I L = 1.89 N प्राप्त होता है।"
+        ]
+      }
+    },
+    "physics-moving-charges-and-magnetism_Q136": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Undeflected condition qE = qvB gives v = E/B = 3500/0.7 = 5000 m/s.",
+        "hi": "अविक्षेपित गति के लिए v = E/B = 3500/0.7 = 5000 m/s।"
+      },
+      "steps": {
+        "en": [
+          "Undeflected condition qE = qvB gives v = E/B = 3500/0.7 = 5000 m/s."
+        ],
+        "hi": [
+          "अविक्षेपित गति के लिए v = E/B = 3500/0.7 = 5000 m/s।"
+        ]
+      }
+    },
+    "physics-moving-charges-and-magnetism_Q137": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "M = N I A = 30 × 5 × 5×10⁻² = 7.50 A·m².",
+        "hi": "कुंडली का चुंबकीय आघूर्ण M = N I A = 7.50 A·m² प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "M = N I A = 30 × 5 × 5×10⁻² = 7.50 A·m²."
+        ],
+        "hi": [
+          "कुंडली का चुंबकीय आघूर्ण M = N I A = 7.50 A·m² प्राप्त होता है।"
+        ]
+      }
+    },
+    "physics-moving-charges-and-magnetism_Q138": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "τ = M B sin 30° = (4)(0.5)(0.5) = 1.00 N·m.",
+        "hi": "द्विध्रुव पर बल-आघूर्ण τ = M B sin 30° = 1.00 N·m प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "τ = M B sin 30° = (4)(0.5)(0.5) = 1.00 N·m."
+        ],
+        "hi": [
+          "द्विध्रुव पर बल-आघूर्ण τ = M B sin 30° = 1.00 N·m प्राप्त होता है।"
+        ]
+      }
+    },
+    "physics-moving-charges-and-magnetism_Q139": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "S = I_g G / (I − I_g) = 10×30 / (70 − 10) = 30/6 = 5 Ω.",
+        "hi": "S = I_g G / (I − I_g) = 30/6 = 5 Ω।"
+      },
+      "steps": {
+        "en": [
+          "S = I_g G / (I − I_g) = 10×30 / (70 − 10) = 30/6 = 5 Ω."
+        ],
+        "hi": [
+          "S = I_g G / (I − I_g) = 30/6 = 5 Ω।"
+        ]
+      }
+    },
+    "physics-moving-charges-and-magnetism_Q140": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Since r = mv/(qB) ∝ v for fixed q, m, B, multiplying v by 2 gives r₂ = 2 × 14 = 28 cm.",
+        "hi": "r = mv/(qB) ∝ v होने से चाल 2 गुनी करने पर त्रिज्या 28 cm हो जाती है।"
+      },
+      "steps": {
+        "en": [
+          "Since r = mv/(qB) ∝ v for fixed q, m, B, multiplying v by 2 gives r₂ = 2 × 14 = 28 cm."
+        ],
+        "hi": [
+          "r = mv/(qB) ∝ v होने से चाल 2 गुनी करने पर त्रिज्या 28 cm हो जाती है।"
+        ]
+      }
+    },
+    "physics-moving-charges-and-magnetism_Q141": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "R = V/I_g − G = 10/(2×10⁻³) − 50 = 5000 − 50 = 4950 Ω.",
+        "hi": "R = V/I_g − G = 5000 − 50 = 4950 Ω।"
+      },
+      "steps": {
+        "en": [
+          "R = V/I_g − G = 10/(2×10⁻³) − 50 = 5000 − 50 = 4950 Ω."
+        ],
+        "hi": [
+          "R = V/I_g − G = 5000 − 50 = 4950 Ω।"
+        ]
+      }
+    },
+    "physics-moving-charges-and-magnetism_Q142": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Magnetic force on perpendicular wire F = B I L = (0.6)(8)(0.5) = 2.40 N.",
+        "hi": "लंबवत तार पर चुंबकीय बल F = B I L = 2.40 N प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Magnetic force on perpendicular wire F = B I L = (0.6)(8)(0.5) = 2.40 N."
+        ],
+        "hi": [
+          "लंबवत तार पर चुंबकीय बल F = B I L = 2.40 N प्राप्त होता है।"
+        ]
+      }
+    },
+    "physics-moving-charges-and-magnetism_Q143": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Undeflected condition qE = qvB gives v = E/B = 1800/0.3 = 6000 m/s.",
+        "hi": "अविक्षेपित गति के लिए v = E/B = 1800/0.3 = 6000 m/s।"
+      },
+      "steps": {
+        "en": [
+          "Undeflected condition qE = qvB gives v = E/B = 1800/0.3 = 6000 m/s."
+        ],
+        "hi": [
+          "अविक्षेपित गति के लिए v = E/B = 1800/0.3 = 6000 m/s।"
+        ]
+      }
+    },
+    "physics-moving-charges-and-magnetism_Q144": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "B = μ₀ I / (2R) = μ₀(18)/(2×2) = 9/2 μ₀ T.",
+        "hi": "B = μ₀ I / (2R) = 9/2 μ₀ T।"
+      },
+      "steps": {
+        "en": [
+          "B = μ₀ I / (2R) = μ₀(18)/(2×2) = 9/2 μ₀ T."
+        ],
+        "hi": [
+          "B = μ₀ I / (2R) = 9/2 μ₀ T।"
+        ]
+      }
+    },
+    "physics-moving-charges-and-magnetism_Q145": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "M = N I A = 50 × 6 × 5×10⁻² = 15.00 A·m².",
+        "hi": "कुंडली का चुंबकीय आघूर्ण M = N I A = 15.00 A·m² प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "M = N I A = 50 × 6 × 5×10⁻² = 15.00 A·m²."
+        ],
+        "hi": [
+          "कुंडली का चुंबकीय आघूर्ण M = N I A = 15.00 A·m² प्राप्त होता है।"
+        ]
+      }
+    },
+    "physics-moving-charges-and-magnetism_Q146": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "S = I_g G / (I − I_g) = 10×48 / (70 − 10) = 48/6 = 8 Ω.",
+        "hi": "S = I_g G / (I − I_g) = 48/6 = 8 Ω।"
+      },
+      "steps": {
+        "en": [
+          "S = I_g G / (I − I_g) = 10×48 / (70 − 10) = 48/6 = 8 Ω."
+        ],
+        "hi": [
+          "S = I_g G / (I − I_g) = 48/6 = 8 Ω।"
+        ]
+      }
+    },
+    "physics-moving-charges-and-magnetism_Q147": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Since r = mv/(qB) ∝ v for fixed q, m, B, multiplying v by 2 gives r₂ = 2 × 14 = 28 cm.",
+        "hi": "r = mv/(qB) ∝ v होने से चाल 2 गुनी करने पर त्रिज्या 28 cm हो जाती है।"
+      },
+      "steps": {
+        "en": [
+          "Since r = mv/(qB) ∝ v for fixed q, m, B, multiplying v by 2 gives r₂ = 2 × 14 = 28 cm."
+        ],
+        "hi": [
+          "r = mv/(qB) ∝ v होने से चाल 2 गुनी करने पर त्रिज्या 28 cm हो जाती है।"
+        ]
+      }
+    },
+    "physics-moving-charges-and-magnetism_Q148": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "R = V/I_g − G = 6/(2×10⁻³) − 30 = 3000 − 30 = 2970 Ω.",
+        "hi": "R = V/I_g − G = 3000 − 30 = 2970 Ω।"
+      },
+      "steps": {
+        "en": [
+          "R = V/I_g − G = 6/(2×10⁻³) − 30 = 3000 − 30 = 2970 Ω."
+        ],
+        "hi": [
+          "R = V/I_g − G = 3000 − 30 = 2970 Ω।"
+        ]
+      }
+    },
+    "physics-moving-charges-and-magnetism_Q149": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Magnetic force on perpendicular wire F = B I L = (0.4)(8)(0.7) = 2.24 N.",
+        "hi": "लंबवत तार पर चुंबकीय बल F = B I L = 2.24 N प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Magnetic force on perpendicular wire F = B I L = (0.4)(8)(0.7) = 2.24 N."
+        ],
+        "hi": [
+          "लंबवत तार पर चुंबकीय बल F = B I L = 2.24 N प्राप्त होता है।"
+        ]
+      }
+    },
+    "physics-moving-charges-and-magnetism_Q150": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Undeflected condition qE = qvB gives v = E/B = 3000/0.5 = 6000 m/s.",
+        "hi": "अविक्षेपित गति के लिए v = E/B = 3000/0.5 = 6000 m/s।"
+      },
+      "steps": {
+        "en": [
+          "Undeflected condition qE = qvB gives v = E/B = 3000/0.5 = 6000 m/s."
+        ],
+        "hi": [
+          "अविक्षेपित गति के लिए v = E/B = 3000/0.5 = 6000 m/s।"
+        ]
+      }
+    },
+    "physics-moving-charges-and-magnetism_Q151": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "p = v cos(60°)·(2πm/qB) and r = mv sin(60°)/(qB) ⇒ p/r = 2π cot(60°) = 2π/√3.",
+        "hi": "p/r = 2π cot(60°) = 2π/√3।"
+      },
+      "steps": {
+        "en": [
+          "Write p = v_∥ T and r = mv_⊥/(qB).",
+          "Divide to get p/r = 2π cot(60°) = 2π/√3."
+        ],
+        "hi": [
+          "p = v_∥ T और r = mv_⊥/(qB) लिखें।",
+          "p/r = 2π/√3।"
+        ]
+      }
+    },
+    "physics-moving-charges-and-magnetism_Q152": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "μ₀I₁I₂/(2πd) = λg ⇒ (2×10⁻⁷×100×I₂)/0.02 = 0.10 ⇒ I₂ = 100 A.",
+        "hi": "चुंबकीय प्रतिकर्षण को भार से संतुलित करने पर μ₀I₁I₂/(2πd) = λg ⇒ I₂ = 100 A।"
+      },
+      "steps": {
+        "en": [
+          "Equate magnetic force per unit length μ₀I₁I₂/(2πd) to λg.",
+          "Solve I₂ = 100 A."
+        ],
+        "hi": [
+          "प्रति एकांक लंबाई चुंबकीय बल को λg के बराबर करें।",
+          "I₂ = 100 A।"
+        ]
+      }
+    },
+    "physics-moving-charges-and-magnetism_Q153": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "B = μ₀ I / (2R) = μ₀(6)/(2×5) = 3/5 μ₀ T.",
+        "hi": "B = μ₀ I / (2R) = 3/5 μ₀ T।"
+      },
+      "steps": {
+        "en": [
+          "B = μ₀ I / (2R) = μ₀(6)/(2×5) = 3/5 μ₀ T."
+        ],
+        "hi": [
+          "B = μ₀ I / (2R) = 3/5 μ₀ T।"
+        ]
+      }
+    },
+    "physics-moving-charges-and-magnetism_Q154": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "τ = M B sin 30° = (8)(0.6)(0.5) = 2.40 N·m.",
+        "hi": "द्विध्रुव पर बल-आघूर्ण τ = M B sin 30° = 2.40 N·m प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "τ = M B sin 30° = (8)(0.6)(0.5) = 2.40 N·m."
+        ],
+        "hi": [
+          "द्विध्रुव पर बल-आघूर्ण τ = M B sin 30° = 2.40 N·m प्राप्त होता है।"
+        ]
+      }
+    },
+    "physics-moving-charges-and-magnetism_Q155": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "S = I_g G / (I − I_g) = 10×36 / (70 − 10) = 36/6 = 6 Ω.",
+        "hi": "S = I_g G / (I − I_g) = 36/6 = 6 Ω।"
+      },
+      "steps": {
+        "en": [
+          "S = I_g G / (I − I_g) = 10×36 / (70 − 10) = 36/6 = 6 Ω."
+        ],
+        "hi": [
+          "S = I_g G / (I − I_g) = 36/6 = 6 Ω।"
+        ]
+      }
+    },
+    "physics-moving-charges-and-magnetism_Q156": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Since r = mv/(qB) ∝ v for fixed q, m, B, multiplying v by 2 gives r₂ = 2 × 14 = 28 cm.",
+        "hi": "r = mv/(qB) ∝ v होने से चाल 2 गुनी करने पर त्रिज्या 28 cm हो जाती है।"
+      },
+      "steps": {
+        "en": [
+          "Since r = mv/(qB) ∝ v for fixed q, m, B, multiplying v by 2 gives r₂ = 2 × 14 = 28 cm."
+        ],
+        "hi": [
+          "r = mv/(qB) ∝ v होने से चाल 2 गुनी करने पर त्रिज्या 28 cm हो जाती है।"
+        ]
+      }
+    },
+    "physics-moving-charges-and-magnetism_Q157": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "R = V/I_g − G = 12/(2×10⁻³) − 40 = 6000 − 40 = 5960 Ω.",
+        "hi": "R = V/I_g − G = 6000 − 40 = 5960 Ω।"
+      },
+      "steps": {
+        "en": [
+          "R = V/I_g − G = 12/(2×10⁻³) − 40 = 6000 − 40 = 5960 Ω."
+        ],
+        "hi": [
+          "R = V/I_g − G = 6000 − 40 = 5960 Ω।"
+        ]
+      }
+    },
+    "physics-moving-charges-and-magnetism_Q158": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Magnetic force on perpendicular wire F = B I L = (0.2)(8)(0.9) = 1.44 N.",
+        "hi": "लंबवत तार पर चुंबकीय बल F = B I L = 1.44 N प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Magnetic force on perpendicular wire F = B I L = (0.2)(8)(0.9) = 1.44 N."
+        ],
+        "hi": [
+          "लंबवत तार पर चुंबकीय बल F = B I L = 1.44 N प्राप्त होता है।"
+        ]
+      }
+    },
+    "physics-moving-charges-and-magnetism_Q159": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Undeflected condition qE = qvB gives v = E/B = 4200/0.7 = 6000 m/s.",
+        "hi": "अविक्षेपित गति के लिए v = E/B = 4200/0.7 = 6000 m/s।"
+      },
+      "steps": {
+        "en": [
+          "Undeflected condition qE = qvB gives v = E/B = 4200/0.7 = 6000 m/s."
+        ],
+        "hi": [
+          "अविक्षेपित गति के लिए v = E/B = 4200/0.7 = 6000 m/s।"
+        ]
+      }
+    },
+    "physics-moving-charges-and-magnetism_Q160": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "M = N I A = 30 × 6 × 5×10⁻² = 9.00 A·m².",
+        "hi": "कुंडली का चुंबकीय आघूर्ण M = N I A = 9.00 A·m² प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "M = N I A = 30 × 6 × 5×10⁻² = 9.00 A·m²."
+        ],
+        "hi": [
+          "कुंडली का चुंबकीय आघूर्ण M = N I A = 9.00 A·m² प्राप्त होता है।"
+        ]
+      }
+    },
+    "physics-moving-charges-and-magnetism_Q161": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Since r = mv/(qB) ∝ v for fixed q, m, B, multiplying v by 2 gives r₂ = 2 × 14 = 28 cm.",
+        "hi": "r = mv/(qB) ∝ v होने से चाल 2 गुनी करने पर त्रिज्या 28 cm हो जाती है।"
+      },
+      "steps": {
+        "en": [
+          "Since r = mv/(qB) ∝ v for fixed q, m, B, multiplying v by 2 gives r₂ = 2 × 14 = 28 cm."
+        ],
+        "hi": [
+          "r = mv/(qB) ∝ v होने से चाल 2 गुनी करने पर त्रिज्या 28 cm हो जाती है।"
+        ]
+      }
+    },
+    "physics-moving-charges-and-magnetism_Q162": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "R = V/I_g − G = 8/(2×10⁻³) − 50 = 4000 − 50 = 3950 Ω.",
+        "hi": "R = V/I_g − G = 4000 − 50 = 3950 Ω।"
+      },
+      "steps": {
+        "en": [
+          "R = V/I_g − G = 8/(2×10⁻³) − 50 = 4000 − 50 = 3950 Ω."
+        ],
+        "hi": [
+          "R = V/I_g − G = 4000 − 50 = 3950 Ω।"
+        ]
+      }
+    },
+    "physics-moving-charges-and-magnetism_Q163": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Undeflected condition qE = qvB gives v = E/B = 1800/0.3 = 6000 m/s.",
+        "hi": "अविक्षेपित गति के लिए v = E/B = 1800/0.3 = 6000 m/s।"
+      },
+      "steps": {
+        "en": [
+          "Undeflected condition qE = qvB gives v = E/B = 1800/0.3 = 6000 m/s."
+        ],
+        "hi": [
+          "अविक्षेपित गति के लिए v = E/B = 1800/0.3 = 6000 m/s।"
+        ]
+      }
+    },
+    "physics-moving-charges-and-magnetism_Q164": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "B = μ₀ I / (2R) = μ₀(10)/(2×1) = 5 μ₀ T.",
+        "hi": "B = μ₀ I / (2R) = 5 μ₀ T।"
+      },
+      "steps": {
+        "en": [
+          "B = μ₀ I / (2R) = μ₀(10)/(2×1) = 5 μ₀ T."
+        ],
+        "hi": [
+          "B = μ₀ I / (2R) = 5 μ₀ T।"
+        ]
+      }
+    },
+    "physics-moving-charges-and-magnetism_Q165": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "τ = M B sin 30° = (12)(0.6)(0.5) = 3.60 N·m.",
+        "hi": "द्विध्रुव पर बल-आघूर्ण τ = M B sin 30° = 3.60 N·m प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "τ = M B sin 30° = (12)(0.6)(0.5) = 3.60 N·m."
+        ],
+        "hi": [
+          "द्विध्रुव पर बल-आघूर्ण τ = M B sin 30° = 3.60 N·m प्राप्त होता है।"
+        ]
+      }
+    },
+    "physics-moving-charges-and-magnetism_Q166": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "S = I_g G / (I − I_g) = 10×42 / (70 − 10) = 42/6 = 7 Ω.",
+        "hi": "S = I_g G / (I − I_g) = 42/6 = 7 Ω।"
+      },
+      "steps": {
+        "en": [
+          "S = I_g G / (I − I_g) = 10×42 / (70 − 10) = 42/6 = 7 Ω."
+        ],
+        "hi": [
+          "S = I_g G / (I − I_g) = 42/6 = 7 Ω।"
+        ]
+      }
+    },
+    "physics-moving-charges-and-magnetism_Q167": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "R = V/I_g − G = 4/(2×10⁻³) − 30 = 2000 − 30 = 1970 Ω.",
+        "hi": "R = V/I_g − G = 2000 − 30 = 1970 Ω।"
+      },
+      "steps": {
+        "en": [
+          "R = V/I_g − G = 4/(2×10⁻³) − 30 = 2000 − 30 = 1970 Ω."
+        ],
+        "hi": [
+          "R = V/I_g − G = 2000 − 30 = 1970 Ω।"
+        ]
+      }
+    },
+    "physics-moving-charges-and-magnetism_Q168": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Magnetic force on perpendicular wire F = B I L = (0.3)(8)(0.7) = 1.68 N.",
+        "hi": "लंबवत तार पर चुंबकीय बल F = B I L = 1.68 N प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Magnetic force on perpendicular wire F = B I L = (0.3)(8)(0.7) = 1.68 N."
+        ],
+        "hi": [
+          "लंबवत तार पर चुंबकीय बल F = B I L = 1.68 N प्राप्त होता है।"
+        ]
+      }
+    },
+    "physics-moving-charges-and-magnetism_Q169": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Undeflected condition qE = qvB gives v = E/B = 3000/0.5 = 6000 m/s.",
+        "hi": "अविक्षेपित गति के लिए v = E/B = 3000/0.5 = 6000 m/s।"
+      },
+      "steps": {
+        "en": [
+          "Undeflected condition qE = qvB gives v = E/B = 3000/0.5 = 6000 m/s."
+        ],
+        "hi": [
+          "अविक्षेपित गति के लिए v = E/B = 3000/0.5 = 6000 m/s।"
+        ]
+      }
+    },
+    "physics-moving-charges-and-magnetism_Q170": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "B = μ₀ I / (2R) = μ₀(12)/(2×4) = 3/2 μ₀ T.",
+        "hi": "B = μ₀ I / (2R) = 3/2 μ₀ T।"
+      },
+      "steps": {
+        "en": [
+          "B = μ₀ I / (2R) = μ₀(12)/(2×4) = 3/2 μ₀ T."
+        ],
+        "hi": [
+          "B = μ₀ I / (2R) = 3/2 μ₀ T।"
+        ]
+      }
+    },
+    "physics-moving-charges-and-magnetism_Q171": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "M = N I A = 70 × 6 × 5×10⁻² = 21.00 A·m².",
+        "hi": "कुंडली का चुंबकीय आघूर्ण M = N I A = 21.00 A·m² प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "M = N I A = 70 × 6 × 5×10⁻² = 21.00 A·m²."
+        ],
+        "hi": [
+          "कुंडली का चुंबकीय आघूर्ण M = N I A = 21.00 A·m² प्राप्त होता है।"
+        ]
+      }
+    },
+    "physics-moving-charges-and-magnetism_Q172": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "τ = M B sin 30° = (14)(0.6)(0.5) = 4.20 N·m.",
+        "hi": "द्विध्रुव पर बल-आघूर्ण τ = M B sin 30° = 4.20 N·m प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "τ = M B sin 30° = (14)(0.6)(0.5) = 4.20 N·m."
+        ],
+        "hi": [
+          "द्विध्रुव पर बल-आघूर्ण τ = M B sin 30° = 4.20 N·m प्राप्त होता है।"
+        ]
+      }
+    },
+    "physics-moving-charges-and-magnetism_Q173": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "S = I_g G / (I − I_g) = 10×30 / (70 − 10) = 30/6 = 5 Ω.",
+        "hi": "S = I_g G / (I − I_g) = 30/6 = 5 Ω।"
+      },
+      "steps": {
+        "en": [
+          "S = I_g G / (I − I_g) = 10×30 / (70 − 10) = 30/6 = 5 Ω."
+        ],
+        "hi": [
+          "S = I_g G / (I − I_g) = 30/6 = 5 Ω।"
+        ]
+      }
+    },
+    "physics-moving-charges-and-magnetism_Q174": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "R = V/I_g − G = 10/(2×10⁻³) − 40 = 5000 − 40 = 4960 Ω.",
+        "hi": "R = V/I_g − G = 5000 − 40 = 4960 Ω।"
+      },
+      "steps": {
+        "en": [
+          "R = V/I_g − G = 10/(2×10⁻³) − 40 = 5000 − 40 = 4960 Ω."
+        ],
+        "hi": [
+          "R = V/I_g − G = 5000 − 40 = 4960 Ω।"
+        ]
+      }
+    },
+    "physics-moving-charges-and-magnetism_Q175": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Magnetic force on perpendicular wire F = B I L = (0.6)(8)(0.9) = 4.32 N.",
+        "hi": "लंबवत तार पर चुंबकीय बल F = B I L = 4.32 N प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Magnetic force on perpendicular wire F = B I L = (0.6)(8)(0.9) = 4.32 N."
+        ],
+        "hi": [
+          "लंबवत तार पर चुंबकीय बल F = B I L = 4.32 N प्राप्त होता है।"
+        ]
+      }
+    },
+    "physics-moving-charges-and-magnetism_Q176": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Undeflected condition qE = qvB gives v = E/B = 4200/0.7 = 6000 m/s.",
+        "hi": "अविक्षेपित गति के लिए v = E/B = 4200/0.7 = 6000 m/s।"
+      },
+      "steps": {
+        "en": [
+          "Undeflected condition qE = qvB gives v = E/B = 4200/0.7 = 6000 m/s."
+        ],
+        "hi": [
+          "अविक्षेपित गति के लिए v = E/B = 4200/0.7 = 6000 m/s।"
+        ]
+      }
+    },
+    "physics-moving-charges-and-magnetism_Q177": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "B = μ₀ I / (2R) = μ₀(14)/(2×2) = 7/2 μ₀ T.",
+        "hi": "B = μ₀ I / (2R) = 7/2 μ₀ T।"
+      },
+      "steps": {
+        "en": [
+          "B = μ₀ I / (2R) = μ₀(14)/(2×2) = 7/2 μ₀ T."
+        ],
+        "hi": [
+          "B = μ₀ I / (2R) = 7/2 μ₀ T।"
+        ]
+      }
+    },
+    "physics-moving-charges-and-magnetism_Q178": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "M = N I A = 30 × 6 × 5×10⁻² = 9.00 A·m².",
+        "hi": "कुंडली का चुंबकीय आघूर्ण M = N I A = 9.00 A·m² प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "M = N I A = 30 × 6 × 5×10⁻² = 9.00 A·m²."
+        ],
+        "hi": [
+          "कुंडली का चुंबकीय आघूर्ण M = N I A = 9.00 A·m² प्राप्त होता है।"
+        ]
+      }
+    },
+    "physics-moving-charges-and-magnetism_Q179": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "τ = M B sin 30° = (16)(0.7)(0.5) = 5.60 N·m.",
+        "hi": "द्विध्रुव पर बल-आघूर्ण τ = M B sin 30° = 5.60 N·m प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "τ = M B sin 30° = (16)(0.7)(0.5) = 5.60 N·m."
+        ],
+        "hi": [
+          "द्विध्रुव पर बल-आघूर्ण τ = M B sin 30° = 5.60 N·m प्राप्त होता है।"
+        ]
+      }
+    },
+    "physics-moving-charges-and-magnetism_Q180": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "S = I_g G / (I − I_g) = 10×56 / (80 − 10) = 56/7 = 8 Ω.",
+        "hi": "S = I_g G / (I − I_g) = 56/7 = 8 Ω।"
+      },
+      "steps": {
+        "en": [
+          "S = I_g G / (I − I_g) = 10×56 / (80 − 10) = 56/7 = 8 Ω."
+        ],
+        "hi": [
+          "S = I_g G / (I − I_g) = 56/7 = 8 Ω।"
+        ]
+      }
+    },
+    "physics-moving-charges-and-magnetism_Q181": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "R = V/I_g − G = 12/(3×10⁻³) − 50 = 4000 − 50 = 3950 Ω.",
+        "hi": "R = V/I_g − G = 4000 − 50 = 3950 Ω।"
+      },
+      "steps": {
+        "en": [
+          "R = V/I_g − G = 12/(3×10⁻³) − 50 = 4000 − 50 = 3950 Ω."
+        ],
+        "hi": [
+          "R = V/I_g − G = 4000 − 50 = 3950 Ω।"
+        ]
+      }
+    },
+    "physics-moving-charges-and-magnetism_Q182": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Magnetic force on perpendicular wire F = B I L = (0.4)(9)(0.5) = 1.80 N.",
+        "hi": "लंबवत तार पर चुंबकीय बल F = B I L = 1.80 N प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Magnetic force on perpendicular wire F = B I L = (0.4)(9)(0.5) = 1.80 N."
+        ],
+        "hi": [
+          "लंबवत तार पर चुंबकीय बल F = B I L = 1.80 N प्राप्त होता है।"
+        ]
+      }
+    },
+    "physics-moving-charges-and-magnetism_Q183": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Undeflected condition qE = qvB gives v = E/B = 2100/0.3 = 7000 m/s.",
+        "hi": "अविक्षेपित गति के लिए v = E/B = 2100/0.3 = 7000 m/s।"
+      },
+      "steps": {
+        "en": [
+          "Undeflected condition qE = qvB gives v = E/B = 2100/0.3 = 7000 m/s."
+        ],
+        "hi": [
+          "अविक्षेपित गति के लिए v = E/B = 2100/0.3 = 7000 m/s।"
+        ]
+      }
+    },
+    "physics-moving-charges-and-magnetism_Q184": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "B = μ₀ I / (2R) = μ₀(18)/(2×5) = 9/5 μ₀ T.",
+        "hi": "B = μ₀ I / (2R) = 9/5 μ₀ T।"
+      },
+      "steps": {
+        "en": [
+          "B = μ₀ I / (2R) = μ₀(18)/(2×5) = 9/5 μ₀ T."
+        ],
+        "hi": [
+          "B = μ₀ I / (2R) = 9/5 μ₀ T।"
+        ]
+      }
+    },
+    "physics-moving-charges-and-magnetism_Q185": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "M = N I A = 50 × 2 × 5×10⁻² = 5.00 A·m².",
+        "hi": "कुंडली का चुंबकीय आघूर्ण M = N I A = 5.00 A·m² प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "M = N I A = 50 × 2 × 5×10⁻² = 5.00 A·m²."
+        ],
+        "hi": [
+          "कुंडली का चुंबकीय आघूर्ण M = N I A = 5.00 A·m² प्राप्त होता है।"
+        ]
+      }
+    },
+    "physics-moving-charges-and-magnetism_Q186": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "τ = M B sin 30° = (4)(0.7)(0.5) = 1.40 N·m.",
+        "hi": "द्विध्रुव पर बल-आघूर्ण τ = M B sin 30° = 1.40 N·m प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "τ = M B sin 30° = (4)(0.7)(0.5) = 1.40 N·m."
+        ],
+        "hi": [
+          "द्विध्रुव पर बल-आघूर्ण τ = M B sin 30° = 1.40 N·m प्राप्त होता है।"
+        ]
+      }
+    },
+    "physics-moving-charges-and-magnetism_Q187": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "S = I_g G / (I − I_g) = 10×42 / (80 − 10) = 42/7 = 6 Ω.",
+        "hi": "S = I_g G / (I − I_g) = 42/7 = 6 Ω।"
+      },
+      "steps": {
+        "en": [
+          "S = I_g G / (I − I_g) = 10×42 / (80 − 10) = 42/7 = 6 Ω."
+        ],
+        "hi": [
+          "S = I_g G / (I − I_g) = 42/7 = 6 Ω।"
+        ]
+      }
+    },
+    "physics-moving-charges-and-magnetism_Q188": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Since r = mv/(qB) ∝ v for fixed q, m, B, multiplying v by 3 gives r₂ = 3 × 15 = 45 cm.",
+        "hi": "r = mv/(qB) ∝ v होने से चाल 3 गुनी करने पर त्रिज्या 45 cm हो जाती है।"
+      },
+      "steps": {
+        "en": [
+          "Since r = mv/(qB) ∝ v for fixed q, m, B, multiplying v by 3 gives r₂ = 3 × 15 = 45 cm."
+        ],
+        "hi": [
+          "r = mv/(qB) ∝ v होने से चाल 3 गुनी करने पर त्रिज्या 45 cm हो जाती है।"
+        ]
+      }
+    },
+    "physics-moving-charges-and-magnetism_Q189": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "R = V/I_g − G = 21/(3×10⁻³) − 30 = 7000 − 30 = 6970 Ω.",
+        "hi": "R = V/I_g − G = 7000 − 30 = 6970 Ω।"
+      },
+      "steps": {
+        "en": [
+          "R = V/I_g − G = 21/(3×10⁻³) − 30 = 7000 − 30 = 6970 Ω."
+        ],
+        "hi": [
+          "R = V/I_g − G = 7000 − 30 = 6970 Ω।"
+        ]
+      }
+    },
+    "physics-moving-charges-and-magnetism_Q190": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Undeflected condition qE = qvB gives v = E/B = 3500/0.5 = 7000 m/s.",
+        "hi": "अविक्षेपित गति के लिए v = E/B = 3500/0.5 = 7000 m/s।"
+      },
+      "steps": {
+        "en": [
+          "Undeflected condition qE = qvB gives v = E/B = 3500/0.5 = 7000 m/s."
+        ],
+        "hi": [
+          "अविक्षेपित गति के लिए v = E/B = 3500/0.5 = 7000 m/s।"
+        ]
+      }
+    },
+    "physics-moving-charges-and-magnetism_Q191": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "M = N I A = 70 × 2 × 5×10⁻² = 7.00 A·m².",
+        "hi": "कुंडली का चुंबकीय आघूर्ण M = N I A = 7.00 A·m² प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "M = N I A = 70 × 2 × 5×10⁻² = 7.00 A·m²."
+        ],
+        "hi": [
+          "कुंडली का चुंबकीय आघूर्ण M = N I A = 7.00 A·m² प्राप्त होता है।"
+        ]
+      }
+    },
+    "physics-moving-charges-and-magnetism_Q192": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "τ = M B sin 30° = (6)(0.7)(0.5) = 2.10 N·m.",
+        "hi": "द्विध्रुव पर बल-आघूर्ण τ = M B sin 30° = 2.10 N·m प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "τ = M B sin 30° = (6)(0.7)(0.5) = 2.10 N·m."
+        ],
+        "hi": [
+          "द्विध्रुव पर बल-आघूर्ण τ = M B sin 30° = 2.10 N·m प्राप्त होता है।"
+        ]
+      }
+    },
+    "physics-moving-charges-and-magnetism_Q193": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "S = I_g G / (I − I_g) = 10×28 / (80 − 10) = 28/7 = 4 Ω.",
+        "hi": "S = I_g G / (I − I_g) = 28/7 = 4 Ω।"
+      },
+      "steps": {
+        "en": [
+          "S = I_g G / (I − I_g) = 10×28 / (80 − 10) = 28/7 = 4 Ω."
+        ],
+        "hi": [
+          "S = I_g G / (I − I_g) = 28/7 = 4 Ω।"
+        ]
+      }
+    },
+    "physics-moving-charges-and-magnetism_Q194": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "R = V/I_g − G = 15/(3×10⁻³) − 40 = 5000 − 40 = 4960 Ω.",
+        "hi": "R = V/I_g − G = 5000 − 40 = 4960 Ω।"
+      },
+      "steps": {
+        "en": [
+          "R = V/I_g − G = 15/(3×10⁻³) − 40 = 5000 − 40 = 4960 Ω."
+        ],
+        "hi": [
+          "R = V/I_g − G = 5000 − 40 = 4960 Ω।"
+        ]
+      }
+    },
+    "physics-moving-charges-and-magnetism_Q195": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Undeflected condition qE = qvB gives v = E/B = 4900/0.7 = 7000 m/s.",
+        "hi": "अविक्षेपित गति के लिए v = E/B = 4900/0.7 = 7000 m/s।"
+      },
+      "steps": {
+        "en": [
+          "Undeflected condition qE = qvB gives v = E/B = 4900/0.7 = 7000 m/s."
+        ],
+        "hi": [
+          "अविक्षेपित गति के लिए v = E/B = 4900/0.7 = 7000 m/s।"
+        ]
+      }
+    },
+    "physics-moving-charges-and-magnetism_Q196": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "B = μ₀ I / (2R) = μ₀(8)/(2×1) = 4 μ₀ T.",
+        "hi": "B = μ₀ I / (2R) = 4 μ₀ T।"
+      },
+      "steps": {
+        "en": [
+          "B = μ₀ I / (2R) = μ₀(8)/(2×1) = 4 μ₀ T."
+        ],
+        "hi": [
+          "B = μ₀ I / (2R) = 4 μ₀ T।"
+        ]
+      }
+    },
+    "physics-moving-charges-and-magnetism_Q197": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "S = I_g G / (I − I_g) = 10×49 / (80 − 10) = 49/7 = 7 Ω.",
+        "hi": "S = I_g G / (I − I_g) = 49/7 = 7 Ω।"
+      },
+      "steps": {
+        "en": [
+          "S = I_g G / (I − I_g) = 10×49 / (80 − 10) = 49/7 = 7 Ω."
+        ],
+        "hi": [
+          "S = I_g G / (I − I_g) = 49/7 = 7 Ω।"
+        ]
+      }
+    },
+    "physics-moving-charges-and-magnetism_Q198": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "R = V/I_g − G = 9/(3×10⁻³) − 50 = 3000 − 50 = 2950 Ω.",
+        "hi": "R = V/I_g − G = 3000 − 50 = 2950 Ω।"
+      },
+      "steps": {
+        "en": [
+          "R = V/I_g − G = 9/(3×10⁻³) − 50 = 3000 − 50 = 2950 Ω."
+        ],
+        "hi": [
+          "R = V/I_g − G = 3000 − 50 = 2950 Ω।"
+        ]
+      }
+    },
+    "physics-moving-charges-and-magnetism_Q199": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Magnetic force on perpendicular wire F = B I L = (0.3)(9)(0.5) = 1.35 N.",
+        "hi": "लंबवत तार पर चुंबकीय बल F = B I L = 1.35 N प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Magnetic force on perpendicular wire F = B I L = (0.3)(9)(0.5) = 1.35 N."
+        ],
+        "hi": [
+          "लंबवत तार पर चुंबकीय बल F = B I L = 1.35 N प्राप्त होता है।"
+        ]
+      }
+    },
+    "physics-moving-charges-and-magnetism_Q200": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Undeflected condition qE = qvB gives v = E/B = 2100/0.3 = 7000 m/s.",
+        "hi": "अविक्षेपित गति के लिए v = E/B = 2100/0.3 = 7000 m/s।"
+      },
+      "steps": {
+        "en": [
+          "Undeflected condition qE = qvB gives v = E/B = 2100/0.3 = 7000 m/s."
+        ],
+        "hi": [
+          "अविक्षेपित गति के लिए v = E/B = 2100/0.3 = 7000 m/s।"
+        ]
+      }
+    },
+    "physics-moving-charges-and-magnetism_Q201": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "M = N I A = 50 × 2 × 5×10⁻² = 5.00 A·m².",
+        "hi": "कुंडली का चुंबकीय आघूर्ण M = N I A = 5.00 A·m² प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "M = N I A = 50 × 2 × 5×10⁻² = 5.00 A·m²."
+        ],
+        "hi": [
+          "कुंडली का चुंबकीय आघूर्ण M = N I A = 5.00 A·m² प्राप्त होता है।"
+        ]
+      }
+    },
+    "physics-moving-charges-and-magnetism_Q202": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "τ = M B sin 30° = (10)(0.7)(0.5) = 3.50 N·m.",
+        "hi": "द्विध्रुव पर बल-आघूर्ण τ = M B sin 30° = 3.50 N·m प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "τ = M B sin 30° = (10)(0.7)(0.5) = 3.50 N·m."
+        ],
+        "hi": [
+          "द्विध्रुव पर बल-आघूर्ण τ = M B sin 30° = 3.50 N·m प्राप्त होता है।"
+        ]
+      }
+    },
+    "physics-moving-charges-and-magnetism_Q203": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "S = I_g G / (I − I_g) = 10×35 / (80 − 10) = 35/7 = 5 Ω.",
+        "hi": "S = I_g G / (I − I_g) = 35/7 = 5 Ω।"
+      },
+      "steps": {
+        "en": [
+          "S = I_g G / (I − I_g) = 10×35 / (80 − 10) = 35/7 = 5 Ω."
+        ],
+        "hi": [
+          "S = I_g G / (I − I_g) = 35/7 = 5 Ω।"
+        ]
+      }
+    },
+    "physics-moving-charges-and-magnetism_Q204": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Since r = mv/(qB) ∝ v for fixed q, m, B, multiplying v by 3 gives r₂ = 3 × 15 = 45 cm.",
+        "hi": "r = mv/(qB) ∝ v होने से चाल 3 गुनी करने पर त्रिज्या 45 cm हो जाती है।"
+      },
+      "steps": {
+        "en": [
+          "Since r = mv/(qB) ∝ v for fixed q, m, B, multiplying v by 3 gives r₂ = 3 × 15 = 45 cm."
+        ],
+        "hi": [
+          "r = mv/(qB) ∝ v होने से चाल 3 गुनी करने पर त्रिज्या 45 cm हो जाती है।"
+        ]
+      }
+    },
+    "physics-moving-charges-and-magnetism_Q205": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "R = V/I_g − G = 18/(3×10⁻³) − 30 = 6000 − 30 = 5970 Ω.",
+        "hi": "R = V/I_g − G = 6000 − 30 = 5970 Ω।"
+      },
+      "steps": {
+        "en": [
+          "R = V/I_g − G = 18/(3×10⁻³) − 30 = 6000 − 30 = 5970 Ω."
+        ],
+        "hi": [
+          "R = V/I_g − G = 6000 − 30 = 5970 Ω।"
+        ]
+      }
+    },
+    "physics-moving-charges-and-magnetism_Q206": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Magnetic force on perpendicular wire F = B I L = (0.6)(9)(0.7) = 3.78 N.",
+        "hi": "लंबवत तार पर चुंबकीय बल F = B I L = 3.78 N प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Magnetic force on perpendicular wire F = B I L = (0.6)(9)(0.7) = 3.78 N."
+        ],
+        "hi": [
+          "लंबवत तार पर चुंबकीय बल F = B I L = 3.78 N प्राप्त होता है।"
+        ]
+      }
+    },
+    "physics-moving-charges-and-magnetism_Q207": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Undeflected condition qE = qvB gives v = E/B = 3500/0.5 = 7000 m/s.",
+        "hi": "अविक्षेपित गति के लिए v = E/B = 3500/0.5 = 7000 m/s।"
+      },
+      "steps": {
+        "en": [
+          "Undeflected condition qE = qvB gives v = E/B = 3500/0.5 = 7000 m/s."
+        ],
+        "hi": [
+          "अविक्षेपित गति के लिए v = E/B = 3500/0.5 = 7000 m/s।"
+        ]
+      }
+    },
+    "physics-moving-charges-and-magnetism_Q208": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "M = N I A = 70 × 2 × 5×10⁻² = 7.00 A·m².",
+        "hi": "कुंडली का चुंबकीय आघूर्ण M = N I A = 7.00 A·m² प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "M = N I A = 70 × 2 × 5×10⁻² = 7.00 A·m²."
+        ],
+        "hi": [
+          "कुंडली का चुंबकीय आघूर्ण M = N I A = 7.00 A·m² प्राप्त होता है।"
+        ]
+      }
+    },
+    "physics-moving-charges-and-magnetism_Q209": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "τ = M B sin 30° = (12)(0.7)(0.5) = 4.20 N·m.",
+        "hi": "द्विध्रुव पर बल-आघूर्ण τ = M B sin 30° = 4.20 N·m प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "τ = M B sin 30° = (12)(0.7)(0.5) = 4.20 N·m."
+        ],
+        "hi": [
+          "द्विध्रुव पर बल-आघूर्ण τ = M B sin 30° = 4.20 N·m प्राप्त होता है।"
+        ]
+      }
+    },
+    "physics-moving-charges-and-magnetism_Q210": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "S = I_g G / (I − I_g) = 10×56 / (80 − 10) = 56/7 = 8 Ω.",
+        "hi": "S = I_g G / (I − I_g) = 56/7 = 8 Ω।"
+      },
+      "steps": {
+        "en": [
+          "S = I_g G / (I − I_g) = 10×56 / (80 − 10) = 56/7 = 8 Ω."
+        ],
+        "hi": [
+          "S = I_g G / (I − I_g) = 56/7 = 8 Ω।"
+        ]
+      }
+    },
+    "physics-moving-charges-and-magnetism_Q211": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Since r = mv/(qB) ∝ v for fixed q, m, B, multiplying v by 3 gives r₂ = 3 × 15 = 45 cm.",
+        "hi": "r = mv/(qB) ∝ v होने से चाल 3 गुनी करने पर त्रिज्या 45 cm हो जाती है।"
+      },
+      "steps": {
+        "en": [
+          "Since r = mv/(qB) ∝ v for fixed q, m, B, multiplying v by 3 gives r₂ = 3 × 15 = 45 cm."
+        ],
+        "hi": [
+          "r = mv/(qB) ∝ v होने से चाल 3 गुनी करने पर त्रिज्या 45 cm हो जाती है।"
+        ]
+      }
+    },
+    "physics-moving-charges-and-magnetism_Q212": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "R = V/I_g − G = 12/(3×10⁻³) − 40 = 4000 − 40 = 3960 Ω.",
+        "hi": "R = V/I_g − G = 4000 − 40 = 3960 Ω।"
+      },
+      "steps": {
+        "en": [
+          "R = V/I_g − G = 12/(3×10⁻³) − 40 = 4000 − 40 = 3960 Ω."
+        ],
+        "hi": [
+          "R = V/I_g − G = 4000 − 40 = 3960 Ω।"
+        ]
+      }
+    },
+    "physics-moving-charges-and-magnetism_Q213": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Magnetic force on perpendicular wire F = B I L = (0.4)(9)(0.9) = 3.24 N.",
+        "hi": "लंबवत तार पर चुंबकीय बल F = B I L = 3.24 N प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Magnetic force on perpendicular wire F = B I L = (0.4)(9)(0.9) = 3.24 N."
+        ],
+        "hi": [
+          "लंबवत तार पर चुंबकीय बल F = B I L = 3.24 N प्राप्त होता है।"
+        ]
+      }
+    },
+    "physics-moving-charges-and-magnetism_Q214": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Undeflected condition qE = qvB gives v = E/B = 4900/0.7 = 7000 m/s.",
+        "hi": "अविक्षेपित गति के लिए v = E/B = 4900/0.7 = 7000 m/s।"
+      },
+      "steps": {
+        "en": [
+          "Undeflected condition qE = qvB gives v = E/B = 4900/0.7 = 7000 m/s."
+        ],
+        "hi": [
+          "अविक्षेपित गति के लिए v = E/B = 4900/0.7 = 7000 m/s।"
+        ]
+      }
+    },
+    "physics-moving-charges-and-magnetism_Q215": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "M = N I A = 30 × 3 × 5×10⁻² = 4.50 A·m².",
+        "hi": "कुंडली का चुंबकीय आघूर्ण M = N I A = 4.50 A·m² प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "M = N I A = 30 × 3 × 5×10⁻² = 4.50 A·m²."
+        ],
+        "hi": [
+          "कुंडली का चुंबकीय आघूर्ण M = N I A = 4.50 A·m² प्राप्त होता है।"
+        ]
+      }
+    },
+    "physics-moving-charges-and-magnetism_Q216": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "τ = M B sin 30° = (14)(0.2)(0.5) = 1.40 N·m.",
+        "hi": "द्विध्रुव पर बल-आघूर्ण τ = M B sin 30° = 1.40 N·m प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "τ = M B sin 30° = (14)(0.2)(0.5) = 1.40 N·m."
+        ],
+        "hi": [
+          "द्विध्रुव पर बल-आघूर्ण τ = M B sin 30° = 1.40 N·m प्राप्त होता है।"
+        ]
+      }
+    },
+    "physics-moving-charges-and-magnetism_Q217": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Since r = mv/(qB) ∝ v for fixed q, m, B, multiplying v by 4 gives r₂ = 4 × 16 = 64 cm.",
+        "hi": "r = mv/(qB) ∝ v होने से चाल 4 गुनी करने पर त्रिज्या 64 cm हो जाती है।"
+      },
+      "steps": {
+        "en": [
+          "Since r = mv/(qB) ∝ v for fixed q, m, B, multiplying v by 4 gives r₂ = 4 × 16 = 64 cm."
+        ],
+        "hi": [
+          "r = mv/(qB) ∝ v होने से चाल 4 गुनी करने पर त्रिज्या 64 cm हो जाती है।"
+        ]
+      }
+    },
+    "physics-moving-charges-and-magnetism_Q218": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "R = V/I_g − G = 20/(4×10⁻³) − 50 = 5000 − 50 = 4950 Ω.",
+        "hi": "R = V/I_g − G = 5000 − 50 = 4950 Ω।"
+      },
+      "steps": {
+        "en": [
+          "R = V/I_g − G = 20/(4×10⁻³) − 50 = 5000 − 50 = 4950 Ω."
+        ],
+        "hi": [
+          "R = V/I_g − G = 5000 − 50 = 4950 Ω।"
+        ]
+      }
+    },
+    "physics-moving-charges-and-magnetism_Q219": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Magnetic force on perpendicular wire F = B I L = (0.2)(10)(0.5) = 1.00 N.",
+        "hi": "लंबवत तार पर चुंबकीय बल F = B I L = 1.00 N प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Magnetic force on perpendicular wire F = B I L = (0.2)(10)(0.5) = 1.00 N."
+        ],
+        "hi": [
+          "लंबवत तार पर चुंबकीय बल F = B I L = 1.00 N प्राप्त होता है।"
+        ]
+      }
+    },
+    "physics-moving-charges-and-magnetism_Q220": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Undeflected condition qE = qvB gives v = E/B = 2400/0.3 = 8000 m/s.",
+        "hi": "अविक्षेपित गति के लिए v = E/B = 2400/0.3 = 8000 m/s।"
+      },
+      "steps": {
+        "en": [
+          "Undeflected condition qE = qvB gives v = E/B = 2400/0.3 = 8000 m/s."
+        ],
+        "hi": [
+          "अविक्षेपित गति के लिए v = E/B = 2400/0.3 = 8000 m/s।"
+        ]
+      }
+    },
+    "physics-moving-charges-and-magnetism_Q221": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "M = N I A = 50 × 3 × 5×10⁻² = 7.50 A·m².",
+        "hi": "कुंडली का चुंबकीय आघूर्ण M = N I A = 7.50 A·m² प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "M = N I A = 50 × 3 × 5×10⁻² = 7.50 A·m²."
+        ],
+        "hi": [
+          "कुंडली का चुंबकीय आघूर्ण M = N I A = 7.50 A·m² प्राप्त होता है।"
+        ]
+      }
+    },
+    "physics-moving-charges-and-magnetism_Q222": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "τ = M B sin 30° = (16)(0.2)(0.5) = 1.60 N·m.",
+        "hi": "द्विध्रुव पर बल-आघूर्ण τ = M B sin 30° = 1.60 N·m प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "τ = M B sin 30° = (16)(0.2)(0.5) = 1.60 N·m."
+        ],
+        "hi": [
+          "द्विध्रुव पर बल-आघूर्ण τ = M B sin 30° = 1.60 N·m प्राप्त होता है।"
+        ]
+      }
+    },
+    "physics-moving-charges-and-magnetism_Q223": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "S = I_g G / (I − I_g) = 10×8 / (30 − 10) = 8/2 = 4 Ω.",
+        "hi": "S = I_g G / (I − I_g) = 8/2 = 4 Ω।"
+      },
+      "steps": {
+        "en": [
+          "S = I_g G / (I − I_g) = 10×8 / (30 − 10) = 8/2 = 4 Ω."
+        ],
+        "hi": [
+          "S = I_g G / (I − I_g) = 8/2 = 4 Ω।"
+        ]
+      }
+    },
+    "physics-moving-charges-and-magnetism_Q224": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Since r = mv/(qB) ∝ v for fixed q, m, B, multiplying v by 4 gives r₂ = 4 × 16 = 64 cm.",
+        "hi": "r = mv/(qB) ∝ v होने से चाल 4 गुनी करने पर त्रिज्या 64 cm हो जाती है।"
+      },
+      "steps": {
+        "en": [
+          "Since r = mv/(qB) ∝ v for fixed q, m, B, multiplying v by 4 gives r₂ = 4 × 16 = 64 cm."
+        ],
+        "hi": [
+          "r = mv/(qB) ∝ v होने से चाल 4 गुनी करने पर त्रिज्या 64 cm हो जाती है।"
+        ]
+      }
+    },
+    "physics-moving-charges-and-magnetism_Q225": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "R = V/I_g − G = 12/(4×10⁻³) − 30 = 3000 − 30 = 2970 Ω.",
+        "hi": "R = V/I_g − G = 3000 − 30 = 2970 Ω।"
+      },
+      "steps": {
+        "en": [
+          "R = V/I_g − G = 12/(4×10⁻³) − 30 = 3000 − 30 = 2970 Ω."
+        ],
+        "hi": [
+          "R = V/I_g − G = 3000 − 30 = 2970 Ω।"
+        ]
+      }
+    },
+    "physics-moving-charges-and-magnetism_Q226": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Cyclotron radius r = mv/(qB). Geometry gives sin θ = d/r = 1/2 ⇒ θ = 30°.",
+        "hi": "वृत्ताकार पथ की त्रिज्या r = mv/(qB) से sin θ = d/r = 1/2 ⇒ θ = 30°।"
+      },
+      "steps": {
+        "en": [
+          "Use sin θ = d / r.",
+          "θ = arcsin(1/2) = 30°."
+        ],
+        "hi": [
+          "sin θ = d / r का उपयोग करें।",
+          "θ = 30°।"
+        ]
+      }
+    },
+    "physics-moving-charges-and-magnetism_Q227": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Ring element dI = σ(ω/2π)(2πr dr) = σωr dr gives dB = μ₀dI/(2r) = μ₀σω dr/2 ⇒ B = ∫₀^R dB = μ₀σωR/2.",
+        "hi": "वलय अल्पांश dI = σ(ω/2π)(2πr dr) = σωr dr से dB = μ₀dI/(2r) = μ₀σω dr/2 प्राप्त होता है ⇒ B = ∫₀^R dB = μ₀σωR/2।"
+      },
+      "steps": {
+        "en": [
+          "Integrate over concentric rings of radius r.",
+          "Ring element dI = σ(ω/2π)(2πr dr) = σωr dr gives dB = μ₀dI/(2r) = μ₀σω dr/2 ⇒ B = ∫₀^R dB = μ₀σωR/2."
+        ],
+        "hi": [
+          "r त्रिज्या के संकेंद्री वलयों पर समाकलन करें।",
+          "Ring element dI = σ(ω/2π)(2πr dr) = σωr dr gives dB = μ₀dI/(2r) = μ₀σω dr/2 ⇒ B = ∫₀^R dB = μ₀σωR/2."
+        ]
+      }
+    },
+    "physics-moving-charges-and-magnetism_Q228": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Magnetic force on perpendicular wire F = B I L = (0.5)(10)(0.7) = 3.50 N.",
+        "hi": "लंबवत तार पर चुंबकीय बल F = B I L = 3.50 N प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Magnetic force on perpendicular wire F = B I L = (0.5)(10)(0.7) = 3.50 N."
+        ],
+        "hi": [
+          "लंबवत तार पर चुंबकीय बल F = B I L = 3.50 N प्राप्त होता है।"
+        ]
+      }
+    },
+    "physics-moving-charges-and-magnetism_Q229": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "dM = dI·(πr²) = (σωr dr)(πr²) ⇒ M = πσω ∫₀^R r³ dr = πσωR⁴/4.",
+        "hi": "dM = dI·(πr²) = (σωr dr)(πr²) ⇒ M = πσω ∫₀^R r³ dr = πσωR⁴/4।"
+      },
+      "steps": {
+        "en": [
+          "Integrate over concentric rings of radius r.",
+          "dM = dI·(πr²) = (σωr dr)(πr²) ⇒ M = πσω ∫₀^R r³ dr = πσωR⁴/4."
+        ],
+        "hi": [
+          "r त्रिज्या के संकेंद्री वलयों पर समाकलन करें।",
+          "dM = dI·(πr²) = (σωr dr)(πr²) ⇒ M = πσω ∫₀^R r³ dr = πσωR⁴/4."
+        ]
+      }
+    },
+    "physics-moving-charges-and-magnetism_Q230": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Undeflected condition qE = qvB gives v = E/B = 4000/0.5 = 8000 m/s.",
+        "hi": "अविक्षेपित गति के लिए v = E/B = 4000/0.5 = 8000 m/s।"
+      },
+      "steps": {
+        "en": [
+          "Undeflected condition qE = qvB gives v = E/B = 4000/0.5 = 8000 m/s."
+        ],
+        "hi": [
+          "अविक्षेपित गति के लिए v = E/B = 4000/0.5 = 8000 m/s।"
+        ]
+      }
+    },
+    "physics-moving-charges-and-magnetism_Q231": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "M = N I A = 70 × 3 × 5×10⁻² = 10.50 A·m².",
+        "hi": "कुंडली का चुंबकीय आघूर्ण M = N I A = 10.50 A·m² प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "M = N I A = 70 × 3 × 5×10⁻² = 10.50 A·m²."
+        ],
+        "hi": [
+          "कुंडली का चुंबकीय आघूर्ण M = N I A = 10.50 A·m² प्राप्त होता है।"
+        ]
+      }
+    },
+    "physics-moving-charges-and-magnetism_Q232": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "τ = M B sin 30° = (4)(0.2)(0.5) = 0.40 N·m.",
+        "hi": "द्विध्रुव पर बल-आघूर्ण τ = M B sin 30° = 0.40 N·m प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "τ = M B sin 30° = (4)(0.2)(0.5) = 0.40 N·m."
+        ],
+        "hi": [
+          "द्विध्रुव पर बल-आघूर्ण τ = M B sin 30° = 0.40 N·m प्राप्त होता है।"
+        ]
+      }
+    },
+    "physics-moving-charges-and-magnetism_Q233": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Since r = mv/(qB) ∝ v for fixed q, m, B, multiplying v by 4 gives r₂ = 4 × 16 = 64 cm.",
+        "hi": "r = mv/(qB) ∝ v होने से चाल 4 गुनी करने पर त्रिज्या 64 cm हो जाती है।"
+      },
+      "steps": {
+        "en": [
+          "Since r = mv/(qB) ∝ v for fixed q, m, B, multiplying v by 4 gives r₂ = 4 × 16 = 64 cm."
+        ],
+        "hi": [
+          "r = mv/(qB) ∝ v होने से चाल 4 गुनी करने पर त्रिज्या 64 cm हो जाती है।"
+        ]
+      }
+    },
+    "physics-moving-charges-and-magnetism_Q234": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "R = V/I_g − G = 4/(4×10⁻³) − 40 = 1000 − 40 = 960 Ω.",
+        "hi": "R = V/I_g − G = 1000 − 40 = 960 Ω।"
+      },
+      "steps": {
+        "en": [
+          "R = V/I_g − G = 4/(4×10⁻³) − 40 = 1000 − 40 = 960 Ω."
+        ],
+        "hi": [
+          "R = V/I_g − G = 1000 − 40 = 960 Ω।"
+        ]
+      }
+    },
+    "physics-moving-charges-and-magnetism_Q235": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Magnetic force on perpendicular wire F = B I L = (0.3)(10)(0.9) = 2.70 N.",
+        "hi": "लंबवत तार पर चुंबकीय बल F = B I L = 2.70 N प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Magnetic force on perpendicular wire F = B I L = (0.3)(10)(0.9) = 2.70 N."
+        ],
+        "hi": [
+          "लंबवत तार पर चुंबकीय बल F = B I L = 2.70 N प्राप्त होता है।"
+        ]
+      }
+    },
+    "physics-moving-charges-and-magnetism_Q236": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Undeflected condition qE = qvB gives v = E/B = 5600/0.7 = 8000 m/s.",
+        "hi": "अविक्षेपित गति के लिए v = E/B = 5600/0.7 = 8000 m/s।"
+      },
+      "steps": {
+        "en": [
+          "Undeflected condition qE = qvB gives v = E/B = 5600/0.7 = 8000 m/s."
+        ],
+        "hi": [
+          "अविक्षेपित गति के लिए v = E/B = 5600/0.7 = 8000 m/s।"
+        ]
+      }
+    },
+    "physics-moving-charges-and-magnetism_Q237": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "τ = M B sin 30° = (6)(0.2)(0.5) = 0.60 N·m.",
+        "hi": "द्विध्रुव पर बल-आघूर्ण τ = M B sin 30° = 0.60 N·m प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "τ = M B sin 30° = (6)(0.2)(0.5) = 0.60 N·m."
+        ],
+        "hi": [
+          "द्विध्रुव पर बल-आघूर्ण τ = M B sin 30° = 0.60 N·m प्राप्त होता है।"
+        ]
+      }
+    },
+    "physics-moving-charges-and-magnetism_Q238": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "S = I_g G / (I − I_g) = 10×10 / (30 − 10) = 10/2 = 5 Ω.",
+        "hi": "S = I_g G / (I − I_g) = 10/2 = 5 Ω।"
+      },
+      "steps": {
+        "en": [
+          "S = I_g G / (I − I_g) = 10×10 / (30 − 10) = 10/2 = 5 Ω."
+        ],
+        "hi": [
+          "S = I_g G / (I − I_g) = 10/2 = 5 Ω।"
+        ]
+      }
+    },
+    "physics-moving-charges-and-magnetism_Q239": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "R = V/I_g − G = 16/(4×10⁻³) − 50 = 4000 − 50 = 3950 Ω.",
+        "hi": "R = V/I_g − G = 4000 − 50 = 3950 Ω।"
+      },
+      "steps": {
+        "en": [
+          "R = V/I_g − G = 16/(4×10⁻³) − 50 = 4000 − 50 = 3950 Ω."
+        ],
+        "hi": [
+          "R = V/I_g − G = 4000 − 50 = 3950 Ω।"
+        ]
+      }
+    },
+    "physics-moving-charges-and-magnetism_Q240": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Magnetic force on perpendicular wire F = B I L = (0.6)(10)(0.5) = 3.00 N.",
+        "hi": "लंबवत तार पर चुंबकीय बल F = B I L = 3.00 N प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Magnetic force on perpendicular wire F = B I L = (0.6)(10)(0.5) = 3.00 N."
+        ],
+        "hi": [
+          "लंबवत तार पर चुंबकीय बल F = B I L = 3.00 N प्राप्त होता है।"
+        ]
+      }
+    },
+    "physics-moving-charges-and-magnetism_Q241": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "M = N I A = 50 × 3 × 5×10⁻² = 7.50 A·m².",
+        "hi": "कुंडली का चुंबकीय आघूर्ण M = N I A = 7.50 A·m² प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "M = N I A = 50 × 3 × 5×10⁻² = 7.50 A·m²."
+        ],
+        "hi": [
+          "कुंडली का चुंबकीय आघूर्ण M = N I A = 7.50 A·m² प्राप्त होता है।"
+        ]
+      }
+    },
+    "physics-moving-charges-and-magnetism_Q242": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "τ = M B sin 30° = (8)(0.2)(0.5) = 0.80 N·m.",
+        "hi": "द्विध्रुव पर बल-आघूर्ण τ = M B sin 30° = 0.80 N·m प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "τ = M B sin 30° = (8)(0.2)(0.5) = 0.80 N·m."
+        ],
+        "hi": [
+          "द्विध्रुव पर बल-आघूर्ण τ = M B sin 30° = 0.80 N·m प्राप्त होता है।"
+        ]
+      }
+    },
+    "physics-moving-charges-and-magnetism_Q243": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "S = I_g G / (I − I_g) = 10×16 / (30 − 10) = 16/2 = 8 Ω.",
+        "hi": "S = I_g G / (I − I_g) = 16/2 = 8 Ω।"
+      },
+      "steps": {
+        "en": [
+          "S = I_g G / (I − I_g) = 10×16 / (30 − 10) = 16/2 = 8 Ω."
+        ],
+        "hi": [
+          "S = I_g G / (I − I_g) = 16/2 = 8 Ω।"
+        ]
+      }
+    },
+    "physics-moving-charges-and-magnetism_Q244": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "R = V/I_g − G = 8/(4×10⁻³) − 30 = 2000 − 30 = 1970 Ω.",
+        "hi": "R = V/I_g − G = 2000 − 30 = 1970 Ω।"
+      },
+      "steps": {
+        "en": [
+          "R = V/I_g − G = 8/(4×10⁻³) − 30 = 2000 − 30 = 1970 Ω."
+        ],
+        "hi": [
+          "R = V/I_g − G = 2000 − 30 = 1970 Ω।"
+        ]
+      }
+    },
+    "physics-moving-charges-and-magnetism_Q245": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Magnetic force on perpendicular wire F = B I L = (0.4)(10)(0.7) = 2.80 N.",
+        "hi": "लंबवत तार पर चुंबकीय बल F = B I L = 2.80 N प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Magnetic force on perpendicular wire F = B I L = (0.4)(10)(0.7) = 2.80 N."
+        ],
+        "hi": [
+          "लंबवत तार पर चुंबकीय बल F = B I L = 2.80 N प्राप्त होता है।"
+        ]
+      }
+    },
+    "physics-moving-charges-and-magnetism_Q246": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Undeflected condition qE = qvB gives v = E/B = 4000/0.5 = 8000 m/s.",
+        "hi": "अविक्षेपित गति के लिए v = E/B = 4000/0.5 = 8000 m/s।"
+      },
+      "steps": {
+        "en": [
+          "Undeflected condition qE = qvB gives v = E/B = 4000/0.5 = 8000 m/s."
+        ],
+        "hi": [
+          "अविक्षेपित गति के लिए v = E/B = 4000/0.5 = 8000 m/s।"
+        ]
+      }
+    },
+    "physics-moving-charges-and-magnetism_Q247": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "B = μ₀ I / (2R) = μ₀(6)/(2×5) = 3/5 μ₀ T.",
+        "hi": "B = μ₀ I / (2R) = 3/5 μ₀ T।"
+      },
+      "steps": {
+        "en": [
+          "B = μ₀ I / (2R) = μ₀(6)/(2×5) = 3/5 μ₀ T."
+        ],
+        "hi": [
+          "B = μ₀ I / (2R) = 3/5 μ₀ T।"
+        ]
+      }
+    },
+    "physics-moving-charges-and-magnetism_Q248": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "M = N I A = 70 × 3 × 5×10⁻² = 10.50 A·m².",
+        "hi": "कुंडली का चुंबकीय आघूर्ण M = N I A = 10.50 A·m² प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "M = N I A = 70 × 3 × 5×10⁻² = 10.50 A·m²."
+        ],
+        "hi": [
+          "कुंडली का चुंबकीय आघूर्ण M = N I A = 10.50 A·m² प्राप्त होता है।"
+        ]
+      }
+    },
+    "physics-moving-charges-and-magnetism_Q249": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "τ = M B sin 30° = (10)(0.2)(0.5) = 1.00 N·m.",
+        "hi": "द्विध्रुव पर बल-आघूर्ण τ = M B sin 30° = 1.00 N·m प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "τ = M B sin 30° = (10)(0.2)(0.5) = 1.00 N·m."
+        ],
+        "hi": [
+          "द्विध्रुव पर बल-आघूर्ण τ = M B sin 30° = 1.00 N·m प्राप्त होता है।"
+        ]
+      }
+    },
+    "physics-moving-charges-and-magnetism_Q250": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "S = I_g G / (I − I_g) = 10×12 / (30 − 10) = 12/2 = 6 Ω.",
+        "hi": "S = I_g G / (I − I_g) = 12/2 = 6 Ω।"
+      },
+      "steps": {
+        "en": [
+          "S = I_g G / (I − I_g) = 10×12 / (30 − 10) = 12/2 = 6 Ω."
+        ],
+        "hi": [
+          "S = I_g G / (I − I_g) = 12/2 = 6 Ω।"
+        ]
+      }
+    },
+    "physics-moving-charges-and-magnetism_Q251": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Since r = mv/(qB) ∝ v for fixed q, m, B, multiplying v by 4 gives r₂ = 4 × 16 = 64 cm.",
+        "hi": "r = mv/(qB) ∝ v होने से चाल 4 गुनी करने पर त्रिज्या 64 cm हो जाती है।"
+      },
+      "steps": {
+        "en": [
+          "Since r = mv/(qB) ∝ v for fixed q, m, B, multiplying v by 4 gives r₂ = 4 × 16 = 64 cm."
+        ],
+        "hi": [
+          "r = mv/(qB) ∝ v होने से चाल 4 गुनी करने पर त्रिज्या 64 cm हो जाती है।"
+        ]
+      }
+    },
+    "physics-moving-charges-and-magnetism_Q252": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "R = V/I_g − G = 20/(4×10⁻³) − 40 = 5000 − 40 = 4960 Ω.",
+        "hi": "R = V/I_g − G = 5000 − 40 = 4960 Ω।"
+      },
+      "steps": {
+        "en": [
+          "R = V/I_g − G = 20/(4×10⁻³) − 40 = 5000 − 40 = 4960 Ω."
+        ],
+        "hi": [
+          "R = V/I_g − G = 5000 − 40 = 4960 Ω।"
+        ]
+      }
+    },
+    "physics-moving-charges-and-magnetism_Q253": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Magnetic force on perpendicular wire F = B I L = (0.2)(10)(0.9) = 1.80 N.",
+        "hi": "लंबवत तार पर चुंबकीय बल F = B I L = 1.80 N प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Magnetic force on perpendicular wire F = B I L = (0.2)(10)(0.9) = 1.80 N."
+        ],
+        "hi": [
+          "लंबवत तार पर चुंबकीय बल F = B I L = 1.80 N प्राप्त होता है।"
+        ]
+      }
+    },
+    "physics-moving-charges-and-magnetism_Q254": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Undeflected condition qE = qvB gives v = E/B = 5600/0.7 = 8000 m/s.",
+        "hi": "अविक्षेपित गति के लिए v = E/B = 5600/0.7 = 8000 m/s।"
+      },
+      "steps": {
+        "en": [
+          "Undeflected condition qE = qvB gives v = E/B = 5600/0.7 = 8000 m/s."
+        ],
+        "hi": [
+          "अविक्षेपित गति के लिए v = E/B = 5600/0.7 = 8000 m/s।"
+        ]
+      }
+    },
+    "physics-moving-charges-and-magnetism_Q255": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "B = μ₀ I / (2R) = μ₀(10)/(2×3) = 5/3 μ₀ T.",
+        "hi": "B = μ₀ I / (2R) = 5/3 μ₀ T।"
+      },
+      "steps": {
+        "en": [
+          "B = μ₀ I / (2R) = μ₀(10)/(2×3) = 5/3 μ₀ T."
+        ],
+        "hi": [
+          "B = μ₀ I / (2R) = 5/3 μ₀ T।"
+        ]
+      }
+    },
+    "physics-moving-charges-and-magnetism_Q256": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "M = N I A = 30 × 4 × 5×10⁻² = 6.00 A·m².",
+        "hi": "कुंडली का चुंबकीय आघूर्ण M = N I A = 6.00 A·m² प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "M = N I A = 30 × 4 × 5×10⁻² = 6.00 A·m²."
+        ],
+        "hi": [
+          "कुंडली का चुंबकीय आघूर्ण M = N I A = 6.00 A·m² प्राप्त होता है।"
+        ]
+      }
+    },
+    "physics-moving-charges-and-magnetism_Q257": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "S = I_g G / (I − I_g) = 10×12 / (40 − 10) = 12/3 = 4 Ω.",
+        "hi": "S = I_g G / (I − I_g) = 12/3 = 4 Ω।"
+      },
+      "steps": {
+        "en": [
+          "S = I_g G / (I − I_g) = 10×12 / (40 − 10) = 12/3 = 4 Ω."
+        ],
+        "hi": [
+          "S = I_g G / (I − I_g) = 12/3 = 4 Ω।"
+        ]
+      }
+    },
+    "physics-moving-charges-and-magnetism_Q258": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Since r = mv/(qB) ∝ v for fixed q, m, B, multiplying v by 5 gives r₂ = 5 × 17 = 85 cm.",
+        "hi": "r = mv/(qB) ∝ v होने से चाल 5 गुनी करने पर त्रिज्या 85 cm हो जाती है।"
+      },
+      "steps": {
+        "en": [
+          "Since r = mv/(qB) ∝ v for fixed q, m, B, multiplying v by 5 gives r₂ = 5 × 17 = 85 cm."
+        ],
+        "hi": [
+          "r = mv/(qB) ∝ v होने से चाल 5 गुनी करने पर त्रिज्या 85 cm हो जाती है।"
+        ]
+      }
+    },
+    "physics-moving-charges-and-magnetism_Q259": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "R = V/I_g − G = 20/(5×10⁻³) − 50 = 4000 − 50 = 3950 Ω.",
+        "hi": "R = V/I_g − G = 4000 − 50 = 3950 Ω।"
+      },
+      "steps": {
+        "en": [
+          "R = V/I_g − G = 20/(5×10⁻³) − 50 = 4000 − 50 = 3950 Ω."
+        ],
+        "hi": [
+          "R = V/I_g − G = 4000 − 50 = 3950 Ω।"
+        ]
+      }
+    },
+    "physics-moving-charges-and-magnetism_Q260": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Magnetic force on perpendicular wire F = B I L = (0.5)(11)(0.5) = 2.75 N.",
+        "hi": "लंबवत तार पर चुंबकीय बल F = B I L = 2.75 N प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Magnetic force on perpendicular wire F = B I L = (0.5)(11)(0.5) = 2.75 N."
+        ],
+        "hi": [
+          "लंबवत तार पर चुंबकीय बल F = B I L = 2.75 N प्राप्त होता है।"
+        ]
+      }
+    },
+    "physics-moving-charges-and-magnetism_Q261": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Undeflected condition qE = qvB gives v = E/B = 2700/0.3 = 9000 m/s.",
+        "hi": "अविक्षेपित गति के लिए v = E/B = 2700/0.3 = 9000 m/s।"
+      },
+      "steps": {
+        "en": [
+          "Undeflected condition qE = qvB gives v = E/B = 2700/0.3 = 9000 m/s."
+        ],
+        "hi": [
+          "अविक्षेपित गति के लिए v = E/B = 2700/0.3 = 9000 m/s।"
+        ]
+      }
+    },
+    "physics-moving-charges-and-magnetism_Q262": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "M = N I A = 50 × 4 × 5×10⁻² = 10.00 A·m².",
+        "hi": "कुंडली का चुंबकीय आघूर्ण M = N I A = 10.00 A·m² प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "M = N I A = 50 × 4 × 5×10⁻² = 10.00 A·m²."
+        ],
+        "hi": [
+          "कुंडली का चुंबकीय आघूर्ण M = N I A = 10.00 A·m² प्राप्त होता है।"
+        ]
+      }
+    },
+    "physics-moving-charges-and-magnetism_Q263": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "τ = M B sin 30° = (14)(0.3)(0.5) = 2.10 N·m.",
+        "hi": "द्विध्रुव पर बल-आघूर्ण τ = M B sin 30° = 2.10 N·m प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "τ = M B sin 30° = (14)(0.3)(0.5) = 2.10 N·m."
+        ],
+        "hi": [
+          "द्विध्रुव पर बल-आघूर्ण τ = M B sin 30° = 2.10 N·m प्राप्त होता है।"
+        ]
+      }
+    },
+    "physics-moving-charges-and-magnetism_Q264": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "S = I_g G / (I − I_g) = 10×21 / (40 − 10) = 21/3 = 7 Ω.",
+        "hi": "S = I_g G / (I − I_g) = 21/3 = 7 Ω।"
+      },
+      "steps": {
+        "en": [
+          "S = I_g G / (I − I_g) = 10×21 / (40 − 10) = 21/3 = 7 Ω."
+        ],
+        "hi": [
+          "S = I_g G / (I − I_g) = 21/3 = 7 Ω।"
+        ]
+      }
+    },
+    "physics-moving-charges-and-magnetism_Q265": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Since r = mv/(qB) ∝ v for fixed q, m, B, multiplying v by 5 gives r₂ = 5 × 17 = 85 cm.",
+        "hi": "r = mv/(qB) ∝ v होने से चाल 5 गुनी करने पर त्रिज्या 85 cm हो जाती है।"
+      },
+      "steps": {
+        "en": [
+          "Since r = mv/(qB) ∝ v for fixed q, m, B, multiplying v by 5 gives r₂ = 5 × 17 = 85 cm."
+        ],
+        "hi": [
+          "r = mv/(qB) ∝ v होने से चाल 5 गुनी करने पर त्रिज्या 85 cm हो जाती है।"
+        ]
+      }
+    },
+    "physics-moving-charges-and-magnetism_Q266": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "R = V/I_g − G = 10/(5×10⁻³) − 30 = 2000 − 30 = 1970 Ω.",
+        "hi": "R = V/I_g − G = 2000 − 30 = 1970 Ω।"
+      },
+      "steps": {
+        "en": [
+          "R = V/I_g − G = 10/(5×10⁻³) − 30 = 2000 − 30 = 1970 Ω."
+        ],
+        "hi": [
+          "R = V/I_g − G = 2000 − 30 = 1970 Ω।"
+        ]
+      }
+    },
+    "physics-moving-charges-and-magnetism_Q267": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Undeflected condition qE = qvB gives v = E/B = 4500/0.5 = 9000 m/s.",
+        "hi": "अविक्षेपित गति के लिए v = E/B = 4500/0.5 = 9000 m/s।"
+      },
+      "steps": {
+        "en": [
+          "Undeflected condition qE = qvB gives v = E/B = 4500/0.5 = 9000 m/s."
+        ],
+        "hi": [
+          "अविक्षेपित गति के लिए v = E/B = 4500/0.5 = 9000 m/s।"
+        ]
+      }
+    },
+    "physics-moving-charges-and-magnetism_Q268": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "B = μ₀ I / (2R) = μ₀(14)/(2×4) = 7/4 μ₀ T.",
+        "hi": "B = μ₀ I / (2R) = 7/4 μ₀ T।"
+      },
+      "steps": {
+        "en": [
+          "B = μ₀ I / (2R) = μ₀(14)/(2×4) = 7/4 μ₀ T."
+        ],
+        "hi": [
+          "B = μ₀ I / (2R) = 7/4 μ₀ T।"
+        ]
+      }
+    },
+    "physics-moving-charges-and-magnetism_Q269": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "M = N I A = 70 × 4 × 5×10⁻² = 14.00 A·m².",
+        "hi": "कुंडली का चुंबकीय आघूर्ण M = N I A = 14.00 A·m² प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "M = N I A = 70 × 4 × 5×10⁻² = 14.00 A·m²."
+        ],
+        "hi": [
+          "कुंडली का चुंबकीय आघूर्ण M = N I A = 14.00 A·m² प्राप्त होता है।"
+        ]
+      }
+    },
+    "physics-moving-charges-and-magnetism_Q270": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "S = I_g G / (I − I_g) = 10×15 / (40 − 10) = 15/3 = 5 Ω.",
+        "hi": "S = I_g G / (I − I_g) = 15/3 = 5 Ω।"
+      },
+      "steps": {
+        "en": [
+          "S = I_g G / (I − I_g) = 10×15 / (40 − 10) = 15/3 = 5 Ω."
+        ],
+        "hi": [
+          "S = I_g G / (I − I_g) = 15/3 = 5 Ω।"
+        ]
+      }
+    },
+    "physics-moving-charges-and-magnetism_Q271": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "R = V/I_g − G = 25/(5×10⁻³) − 40 = 5000 − 40 = 4960 Ω.",
+        "hi": "R = V/I_g − G = 5000 − 40 = 4960 Ω।"
+      },
+      "steps": {
+        "en": [
+          "R = V/I_g − G = 25/(5×10⁻³) − 40 = 5000 − 40 = 4960 Ω."
+        ],
+        "hi": [
+          "R = V/I_g − G = 5000 − 40 = 4960 Ω।"
+        ]
+      }
+    },
+    "physics-moving-charges-and-magnetism_Q272": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Magnetic force on perpendicular wire F = B I L = (0.6)(11)(0.9) = 5.94 N.",
+        "hi": "लंबवत तार पर चुंबकीय बल F = B I L = 5.94 N प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Magnetic force on perpendicular wire F = B I L = (0.6)(11)(0.9) = 5.94 N."
+        ],
+        "hi": [
+          "लंबवत तार पर चुंबकीय बल F = B I L = 5.94 N प्राप्त होता है।"
+        ]
+      }
+    },
+    "physics-moving-charges-and-magnetism_Q273": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Undeflected condition qE = qvB gives v = E/B = 6300/0.7 = 9000 m/s.",
+        "hi": "अविक्षेपित गति के लिए v = E/B = 6300/0.7 = 9000 m/s।"
+      },
+      "steps": {
+        "en": [
+          "Undeflected condition qE = qvB gives v = E/B = 6300/0.7 = 9000 m/s."
+        ],
+        "hi": [
+          "अविक्षेपित गति के लिए v = E/B = 6300/0.7 = 9000 m/s।"
+        ]
+      }
+    },
+    "physics-moving-charges-and-magnetism_Q274": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "B = μ₀ I / (2R) = μ₀(16)/(2×2) = 4 μ₀ T.",
+        "hi": "B = μ₀ I / (2R) = 4 μ₀ T।"
+      },
+      "steps": {
+        "en": [
+          "B = μ₀ I / (2R) = μ₀(16)/(2×2) = 4 μ₀ T."
+        ],
+        "hi": [
+          "B = μ₀ I / (2R) = 4 μ₀ T।"
+        ]
+      }
+    },
+    "physics-moving-charges-and-magnetism_Q275": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "M = N I A = 30 × 4 × 5×10⁻² = 6.00 A·m².",
+        "hi": "कुंडली का चुंबकीय आघूर्ण M = N I A = 6.00 A·m² प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "M = N I A = 30 × 4 × 5×10⁻² = 6.00 A·m²."
+        ],
+        "hi": [
+          "कुंडली का चुंबकीय आघूर्ण M = N I A = 6.00 A·m² प्राप्त होता है।"
+        ]
+      }
+    },
+    "physics-moving-charges-and-magnetism_Q276": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Since r = mv/(qB) ∝ v for fixed q, m, B, multiplying v by 5 gives r₂ = 5 × 17 = 85 cm.",
+        "hi": "r = mv/(qB) ∝ v होने से चाल 5 गुनी करने पर त्रिज्या 85 cm हो जाती है।"
+      },
+      "steps": {
+        "en": [
+          "Since r = mv/(qB) ∝ v for fixed q, m, B, multiplying v by 5 gives r₂ = 5 × 17 = 85 cm."
+        ],
+        "hi": [
+          "r = mv/(qB) ∝ v होने से चाल 5 गुनी करने पर त्रिज्या 85 cm हो जाती है।"
+        ]
+      }
+    },
+    "physics-moving-charges-and-magnetism_Q277": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "R = V/I_g − G = 15/(5×10⁻³) − 50 = 3000 − 50 = 2950 Ω.",
+        "hi": "R = V/I_g − G = 3000 − 50 = 2950 Ω।"
+      },
+      "steps": {
+        "en": [
+          "R = V/I_g − G = 15/(5×10⁻³) − 50 = 3000 − 50 = 2950 Ω."
+        ],
+        "hi": [
+          "R = V/I_g − G = 3000 − 50 = 2950 Ω।"
+        ]
+      }
+    },
+    "physics-moving-charges-and-magnetism_Q278": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Undeflected condition qE = qvB gives v = E/B = 2700/0.3 = 9000 m/s.",
+        "hi": "अविक्षेपित गति के लिए v = E/B = 2700/0.3 = 9000 m/s।"
+      },
+      "steps": {
+        "en": [
+          "Undeflected condition qE = qvB gives v = E/B = 2700/0.3 = 9000 m/s."
+        ],
+        "hi": [
+          "अविक्षेपित गति के लिए v = E/B = 2700/0.3 = 9000 m/s।"
+        ]
+      }
+    },
+    "physics-moving-charges-and-magnetism_Q279": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "B = μ₀ I / (2R) = μ₀(18)/(2×5) = 9/5 μ₀ T.",
+        "hi": "B = μ₀ I / (2R) = 9/5 μ₀ T।"
+      },
+      "steps": {
+        "en": [
+          "B = μ₀ I / (2R) = μ₀(18)/(2×5) = 9/5 μ₀ T."
+        ],
+        "hi": [
+          "B = μ₀ I / (2R) = 9/5 μ₀ T।"
+        ]
+      }
+    },
+    "physics-moving-charges-and-magnetism_Q280": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "M = N I A = 50 × 4 × 5×10⁻² = 10.00 A·m².",
+        "hi": "कुंडली का चुंबकीय आघूर्ण M = N I A = 10.00 A·m² प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "M = N I A = 50 × 4 × 5×10⁻² = 10.00 A·m²."
+        ],
+        "hi": [
+          "कुंडली का चुंबकीय आघूर्ण M = N I A = 10.00 A·m² प्राप्त होता है।"
+        ]
+      }
+    },
+    "physics-moving-charges-and-magnetism_Q281": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Since r = mv/(qB) ∝ v for fixed q, m, B, multiplying v by 5 gives r₂ = 5 × 17 = 85 cm.",
+        "hi": "r = mv/(qB) ∝ v होने से चाल 5 गुनी करने पर त्रिज्या 85 cm हो जाती है।"
+      },
+      "steps": {
+        "en": [
+          "Since r = mv/(qB) ∝ v for fixed q, m, B, multiplying v by 5 gives r₂ = 5 × 17 = 85 cm."
+        ],
+        "hi": [
+          "r = mv/(qB) ∝ v होने से चाल 5 गुनी करने पर त्रिज्या 85 cm हो जाती है।"
+        ]
+      }
+    },
+    "physics-moving-charges-and-magnetism_Q282": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "R = V/I_g − G = 30/(5×10⁻³) − 30 = 6000 − 30 = 5970 Ω.",
+        "hi": "R = V/I_g − G = 6000 − 30 = 5970 Ω।"
+      },
+      "steps": {
+        "en": [
+          "R = V/I_g − G = 30/(5×10⁻³) − 30 = 6000 − 30 = 5970 Ω."
+        ],
+        "hi": [
+          "R = V/I_g − G = 6000 − 30 = 5970 Ω।"
+        ]
+      }
+    },
+    "physics-moving-charges-and-magnetism_Q283": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Magnetic force on perpendicular wire F = B I L = (0.2)(11)(0.7) = 1.54 N.",
+        "hi": "लंबवत तार पर चुंबकीय बल F = B I L = 1.54 N प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Magnetic force on perpendicular wire F = B I L = (0.2)(11)(0.7) = 1.54 N."
+        ],
+        "hi": [
+          "लंबवत तार पर चुंबकीय बल F = B I L = 1.54 N प्राप्त होता है।"
+        ]
+      }
+    },
+    "physics-moving-charges-and-magnetism_Q284": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Undeflected condition qE = qvB gives v = E/B = 4500/0.5 = 9000 m/s.",
+        "hi": "अविक्षेपित गति के लिए v = E/B = 4500/0.5 = 9000 m/s।"
+      },
+      "steps": {
+        "en": [
+          "Undeflected condition qE = qvB gives v = E/B = 4500/0.5 = 9000 m/s."
+        ],
+        "hi": [
+          "अविक्षेपित गति के लिए v = E/B = 4500/0.5 = 9000 m/s।"
+        ]
+      }
+    },
+    "physics-moving-charges-and-magnetism_Q285": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "B = μ₀ I / (2R) = μ₀(6)/(2×3) = 1 μ₀ T.",
+        "hi": "B = μ₀ I / (2R) = 1 μ₀ T।"
+      },
+      "steps": {
+        "en": [
+          "B = μ₀ I / (2R) = μ₀(6)/(2×3) = 1 μ₀ T."
+        ],
+        "hi": [
+          "B = μ₀ I / (2R) = 1 μ₀ T।"
+        ]
+      }
+    },
+    "physics-moving-charges-and-magnetism_Q286": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "M = N I A = 70 × 4 × 5×10⁻² = 14.00 A·m².",
+        "hi": "कुंडली का चुंबकीय आघूर्ण M = N I A = 14.00 A·m² प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "M = N I A = 70 × 4 × 5×10⁻² = 14.00 A·m²."
+        ],
+        "hi": [
+          "कुंडली का चुंबकीय आघूर्ण M = N I A = 14.00 A·m² प्राप्त होता है।"
+        ]
+      }
+    },
+    "physics-moving-charges-and-magnetism_Q287": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "τ = M B sin 30° = (8)(0.3)(0.5) = 1.20 N·m.",
+        "hi": "द्विध्रुव पर बल-आघूर्ण τ = M B sin 30° = 1.20 N·m प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "τ = M B sin 30° = (8)(0.3)(0.5) = 1.20 N·m."
+        ],
+        "hi": [
+          "द्विध्रुव पर बल-आघूर्ण τ = M B sin 30° = 1.20 N·m प्राप्त होता है।"
+        ]
+      }
+    },
+    "physics-moving-charges-and-magnetism_Q288": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "S = I_g G / (I − I_g) = 10×12 / (40 − 10) = 12/3 = 4 Ω.",
+        "hi": "S = I_g G / (I − I_g) = 12/3 = 4 Ω।"
+      },
+      "steps": {
+        "en": [
+          "S = I_g G / (I − I_g) = 10×12 / (40 − 10) = 12/3 = 4 Ω."
+        ],
+        "hi": [
+          "S = I_g G / (I − I_g) = 12/3 = 4 Ω।"
+        ]
+      }
+    },
+    "physics-moving-charges-and-magnetism_Q289": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Since r = mv/(qB) ∝ v for fixed q, m, B, multiplying v by 5 gives r₂ = 5 × 17 = 85 cm.",
+        "hi": "r = mv/(qB) ∝ v होने से चाल 5 गुनी करने पर त्रिज्या 85 cm हो जाती है।"
+      },
+      "steps": {
+        "en": [
+          "Since r = mv/(qB) ∝ v for fixed q, m, B, multiplying v by 5 gives r₂ = 5 × 17 = 85 cm."
+        ],
+        "hi": [
+          "r = mv/(qB) ∝ v होने से चाल 5 गुनी करने पर त्रिज्या 85 cm हो जाती है।"
+        ]
+      }
+    },
+    "physics-moving-charges-and-magnetism_Q290": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "R = V/I_g − G = 20/(5×10⁻³) − 40 = 4000 − 40 = 3960 Ω.",
+        "hi": "R = V/I_g − G = 4000 − 40 = 3960 Ω।"
+      },
+      "steps": {
+        "en": [
+          "R = V/I_g − G = 20/(5×10⁻³) − 40 = 4000 − 40 = 3960 Ω."
+        ],
+        "hi": [
+          "R = V/I_g − G = 4000 − 40 = 3960 Ω।"
+        ]
+      }
+    },
+    "physics-moving-charges-and-magnetism_Q291": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Undeflected condition qE = qvB gives v = E/B = 7000/0.7 = 10000 m/s.",
+        "hi": "अविक्षेपित गति के लिए v = E/B = 7000/0.7 = 10000 m/s।"
+      },
+      "steps": {
+        "en": [
+          "Undeflected condition qE = qvB gives v = E/B = 7000/0.7 = 10000 m/s."
+        ],
+        "hi": [
+          "अविक्षेपित गति के लिए v = E/B = 7000/0.7 = 10000 m/s।"
+        ]
+      }
+    },
+    "physics-moving-charges-and-magnetism_Q292": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "B = μ₀ I / (2R) = μ₀(10)/(2×1) = 5 μ₀ T.",
+        "hi": "B = μ₀ I / (2R) = 5 μ₀ T।"
+      },
+      "steps": {
+        "en": [
+          "B = μ₀ I / (2R) = μ₀(10)/(2×1) = 5 μ₀ T."
+        ],
+        "hi": [
+          "B = μ₀ I / (2R) = 5 μ₀ T।"
+        ]
+      }
+    },
+    "physics-moving-charges-and-magnetism_Q293": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "τ = M B sin 30° = (10)(0.4)(0.5) = 2.00 N·m.",
+        "hi": "द्विध्रुव पर बल-आघूर्ण τ = M B sin 30° = 2.00 N·m प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "τ = M B sin 30° = (10)(0.4)(0.5) = 2.00 N·m."
+        ],
+        "hi": [
+          "द्विध्रुव पर बल-आघूर्ण τ = M B sin 30° = 2.00 N·m प्राप्त होता है।"
+        ]
+      }
+    },
+    "physics-moving-charges-and-magnetism_Q294": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "S = I_g G / (I − I_g) = 10×28 / (50 − 10) = 28/4 = 7 Ω.",
+        "hi": "S = I_g G / (I − I_g) = 28/4 = 7 Ω।"
+      },
+      "steps": {
+        "en": [
+          "S = I_g G / (I − I_g) = 10×28 / (50 − 10) = 28/4 = 7 Ω."
+        ],
+        "hi": [
+          "S = I_g G / (I − I_g) = 28/4 = 7 Ω।"
+        ]
+      }
+    },
+    "physics-moving-charges-and-magnetism_Q295": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Since r = mv/(qB) ∝ v for fixed q, m, B, multiplying v by 2 gives r₂ = 2 × 18 = 36 cm.",
+        "hi": "r = mv/(qB) ∝ v होने से चाल 2 गुनी करने पर त्रिज्या 36 cm हो जाती है।"
+      },
+      "steps": {
+        "en": [
+          "Since r = mv/(qB) ∝ v for fixed q, m, B, multiplying v by 2 gives r₂ = 2 × 18 = 36 cm."
+        ],
+        "hi": [
+          "r = mv/(qB) ∝ v होने से चाल 2 गुनी करने पर त्रिज्या 36 cm हो जाती है।"
+        ]
+      }
+    },
+    "physics-moving-charges-and-magnetism_Q296": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "R = V/I_g − G = 6/(2×10⁻³) − 50 = 3000 − 50 = 2950 Ω.",
+        "hi": "R = V/I_g − G = 3000 − 50 = 2950 Ω।"
+      },
+      "steps": {
+        "en": [
+          "R = V/I_g − G = 6/(2×10⁻³) − 50 = 3000 − 50 = 2950 Ω."
+        ],
+        "hi": [
+          "R = V/I_g − G = 3000 − 50 = 2950 Ω।"
+        ]
+      }
+    },
+    "physics-moving-charges-and-magnetism_Q297": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Magnetic force on perpendicular wire F = B I L = (0.3)(4)(0.5) = 0.60 N.",
+        "hi": "लंबवत तार पर चुंबकीय बल F = B I L = 0.60 N प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Magnetic force on perpendicular wire F = B I L = (0.3)(4)(0.5) = 0.60 N."
+        ],
+        "hi": [
+          "लंबवत तार पर चुंबकीय बल F = B I L = 0.60 N प्राप्त होता है।"
+        ]
+      }
+    },
+    "physics-moving-charges-and-magnetism_Q298": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Undeflected condition qE = qvB gives v = E/B = 3000/0.3 = 10000 m/s.",
+        "hi": "अविक्षेपित गति के लिए v = E/B = 3000/0.3 = 10000 m/s।"
+      },
+      "steps": {
+        "en": [
+          "Undeflected condition qE = qvB gives v = E/B = 3000/0.3 = 10000 m/s."
+        ],
+        "hi": [
+          "अविक्षेपित गति के लिए v = E/B = 3000/0.3 = 10000 m/s।"
+        ]
+      }
+    },
+    "physics-moving-charges-and-magnetism_Q299": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "B = μ₀ I / (2R) = μ₀(12)/(2×4) = 3/2 μ₀ T.",
+        "hi": "B = μ₀ I / (2R) = 3/2 μ₀ T।"
+      },
+      "steps": {
+        "en": [
+          "B = μ₀ I / (2R) = μ₀(12)/(2×4) = 3/2 μ₀ T."
+        ],
+        "hi": [
+          "B = μ₀ I / (2R) = 3/2 μ₀ T।"
+        ]
+      }
+    },
+    "physics-moving-charges-and-magnetism_Q300": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "τ = M B sin 30° = (12)(0.4)(0.5) = 2.40 N·m.",
+        "hi": "द्विध्रुव पर बल-आघूर्ण τ = M B sin 30° = 2.40 N·m प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "τ = M B sin 30° = (12)(0.4)(0.5) = 2.40 N·m."
+        ],
+        "hi": [
+          "द्विध्रुव पर बल-आघूर्ण τ = M B sin 30° = 2.40 N·m प्राप्त होता है।"
+        ]
+      }
+    }
+  }
+};

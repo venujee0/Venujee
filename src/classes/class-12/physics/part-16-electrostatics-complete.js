@@ -3,7 +3,7 @@
   'use strict';
   var CH = window.VENU_CHAPTERS_DATA || [];
   var DG = window.VENU_DG || {};
-  DG['phys12_c1_i2d'] = window.VENU_I2D_SVG('coulomb_dipole_2d');
+  DG['phys12_c1_i2d'] = '<div class="i2d" data-i2d="coulomb_dipole_2d"></div>';
 
   function cleanTitle(str) {
     return String(str || '').replace(/^\d+(?:\.\d+)*\.?\s*/, '').replace(/[.;]+$/, '').trim();
@@ -72,7 +72,7 @@
       trapHi: 'द्विध्रुव आघूर्ण की दिशा +q से −q मान लेना—भौतिकी में यह हमेशा −q से +q होती है!',
       qEn: '[JEE Adv] A small electric dipole of dipole moment p is placed at distance r from an infinitely long uniformly charged wire of linear charge density λ, with p pointing radially toward the wire. Find the magnitude and direction of the net force on the dipole.',
       qHi: '[JEE Adv] λ रेखीय आवेश घनत्व वाले अनंत लंबे तार से r दूरी पर p द्विध्रुव आघूर्ण का छोटा द्विध्रुव तार की ओर त्रिज्य रूप से रखा है। द्विध्रुव पर नेट बल ज्ञात करें।',
-      sEn: 'Field of wire E(r) = λ / (2πε₀ r) radially outward. Since p points radially inward (−r̂), U = −p·E = +p λ / (2πε₀ r). Force F = −dU/dr = +p λ / (2πε₀ r²) (repulsive? Wait: +q is closer to wire where E is stronger? Wait: p points TOWARD wire means +q is closer to wire, −q is farther! Wait: +q feels stronger outward push ⇒ net force is AWAY from wire, F = p λ / (2πε₀ r²) outward!).',
+      sEn: 'Field of wire E(r) = λ / (2πε₀ r) radially outward. Since p points radially inward (−r̂), U = −p·E = +p λ / (2πε₀ r). Force F = −dU/dr = +p λ / (2πε₀ r²) (repulsive: since p points toward the wire, +q is closer where E is stronger and feels a stronger outward push ⇒ net force is AWAY from the wire, F = p λ / (2πε₀ r²) outward!).',
       sHi: 'तार का क्षेत्र E(r) = λ/(2πε₀r) बाहर की ओर है। चूँकि p तार की ओर है, +q तार के पास (अधिक बल बाहर) और −q दूर है, अतः परिणामी बल F = p|dE/dr| = pλ/(2πε₀r²) तार से दूर (प्रतिकर्षी) होगा!'
     },
     {
@@ -144,7 +144,7 @@
       return out;
     }
 
-    return { h: sec.h, dg: info.dgOverride || sec.dg || null, d3: (use3D ? info.d3Key : null) || sec.d3 || null, cap: sec.cap || { en: tEn, hi: tHi }, cap3: (use3D ? (sec.cap || { en: tEn, hi: tHi }) : null) || sec.cap3 || null, visualPlan: sec.visualPlan || null, photo: sec.photo || null, body: { en: buildBody(false), hi: buildBody(true) } };
+    return { h: sec.h, dg: info.dgOverride || sec.dg || null, d3: use3D ? info.d3Key : null, cap: sec.cap || { en: tEn, hi: tHi }, cap3: use3D ? (sec.cap || { en: tEn, hi: tHi }) : null, body: { en: buildBody(false), hi: buildBody(true) } };
   }
 
   var ch = CH.filter(function (c) { return c.id === 'physics-electric-charges-and-fields'; })[0];

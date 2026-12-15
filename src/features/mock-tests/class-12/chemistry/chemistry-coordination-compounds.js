@@ -1,1 +1,12907 @@
-(function(w){'use strict';w.VENU_CHAPTER_MOCK_BANKS=w.VENU_CHAPTER_MOCK_BANKS||{};w.VENU_CHAPTER_MOCK_BANKS["chemistry-coordination-compounds"]={"questions": [{"id": "chemistry-coordination-compounds_Q001", "difficulty": "medium", "question": {"en": "[JEE Main] For an atomic orbital with principal quantum number n = 4 and azimuthal l = 1, radial and angular nodes are:", "hi": "[JEE Main] क्वांटम संख्या n = 4 और l = 1 वाले परमाणु कक्षक में त्रिज्यीय व कोणीय नोड्स हैं:"}, "options": [{"en": "4 radial, 1 angular", "hi": "4 radial, 1 angular"}, {"en": "2 radial, 1 angular", "hi": "2 radial, 1 angular"}, {"en": "1 radial, 2 angular", "hi": "1 radial, 2 angular"}, {"en": "3 radial, 1 angular", "hi": "3 radial, 1 angular"}]}, {"id": "chemistry-coordination-compounds_Q002", "difficulty": "medium", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 4.31 and pK_a2 = 9.58. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 4.31 व pK_a2 = 9.58 है। विलयन का pH होगा:"}, "options": [{"en": "4.31", "hi": "4.31"}, {"en": "5.75", "hi": "5.75"}, {"en": "9.58", "hi": "9.58"}, {"en": "6.95", "hi": "6.95"}]}, {"id": "chemistry-coordination-compounds_Q003", "difficulty": "medium", "question": {"en": "[JEE Adv] 6 mol monatomic ideal gas goes reversibly from 413 K to 766 K with volume expanding 7×. ΔS/R equals:", "hi": "[JEE Adv] 6 मोल एकपरमाण्विक आदर्श गैस 413 K से 766 K तक फैलती है (आयतन 7 गुना)। ΔS/R है:"}, "options": [{"en": "8.617", "hi": "8.617"}, {"en": "11.675", "hi": "11.675"}, {"en": "18.735", "hi": "18.735"}, {"en": "17.235", "hi": "17.235"}]}, {"id": "chemistry-coordination-compounds_Q004", "difficulty": "medium", "question": {"en": "[JEE Adv] At 298 K, cell with n = 2 electrons has E° = 0.36 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 2 वाले सेल का E° = 0.36 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "6.1", "hi": "6.1"}, {"en": "24.4", "hi": "24.4"}, {"en": "12.2", "hi": "12.2"}, {"en": "16.7", "hi": "16.7"}]}, {"id": "chemistry-coordination-compounds_Q005", "difficulty": "medium", "question": {"en": "[Olympiad] Electrolyte AB dissociates 61% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB जल में 61% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "1.21", "hi": "1.21"}, {"en": "1.61", "hi": "1.61"}, {"en": "2.22", "hi": "2.22"}, {"en": "2.0", "hi": "2.0"}]}, {"id": "chemistry-coordination-compounds_Q006", "difficulty": "medium", "question": {"en": "[JEE Main] Mixing 82 mL of 0.64 M HCl with 464 mL of 0.48 M HCl yields final molarity:", "hi": "[JEE Main] 82 mL, 0.64 M HCl को 464 mL, 0.48 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "0.504 M", "hi": "0.504 M"}, {"en": "0.754 M", "hi": "0.754 M"}, {"en": "0.56 M", "hi": "0.56 M"}, {"en": "0.302 M", "hi": "0.302 M"}]}, {"id": "chemistry-coordination-compounds_Q007", "difficulty": "medium", "question": {"en": "[JEE Main] For an atomic orbital with principal quantum number n = 8 and azimuthal l = 0, radial and angular nodes are:", "hi": "[JEE Main] क्वांटम संख्या n = 8 और l = 0 वाले परमाणु कक्षक में त्रिज्यीय व कोणीय नोड्स हैं:"}, "options": [{"en": "7 radial, 0 angular (alt 1)", "hi": "7 radial, 0 angular (alt 1)"}, {"en": "8 radial, 0 angular", "hi": "8 radial, 0 angular"}, {"en": "0 radial, 7 angular", "hi": "0 radial, 7 angular"}, {"en": "7 radial, 0 angular", "hi": "7 radial, 0 angular"}]}, {"id": "chemistry-coordination-compounds_Q008", "difficulty": "medium", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 2.79 and pK_a2 = 8.27. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 2.79 व pK_a2 = 8.27 है। विलयन का pH होगा:"}, "options": [{"en": "5.53", "hi": "5.53"}, {"en": "2.79", "hi": "2.79"}, {"en": "4.33", "hi": "4.33"}, {"en": "8.27", "hi": "8.27"}]}, {"id": "chemistry-coordination-compounds_Q009", "difficulty": "medium", "question": {"en": "[JEE Adv] 4 mol monatomic ideal gas goes reversibly from 333 K to 576 K with volume expanding 7×. ΔS/R equals:", "hi": "[JEE Adv] 4 मोल एकपरमाण्विक आदर्श गैस 333 K से 576 K तक फैलती है (आयतन 7 गुना)। ΔS/R है:"}, "options": [{"en": "5.535", "hi": "5.535"}, {"en": "7.784", "hi": "7.784"}, {"en": "11.071", "hi": "11.071"}, {"en": "12.571", "hi": "12.571"}]}, {"id": "chemistry-coordination-compounds_Q010", "difficulty": "medium", "question": {"en": "[JEE Adv] At 298 K, cell with n = 1 electrons has E° = 1.76 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 1 वाले सेल का E° = 1.76 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "29.8", "hi": "29.8"}, {"en": "59.6", "hi": "59.6"}, {"en": "14.9", "hi": "14.9"}, {"en": "34.3", "hi": "34.3"}]}, {"id": "chemistry-coordination-compounds_Q011", "difficulty": "medium", "question": {"en": "[Olympiad] Electrolyte AB dissociates 73% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB जल में 73% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "2.0", "hi": "2.0"}, {"en": "1.73", "hi": "1.73"}, {"en": "1.33", "hi": "1.33"}, {"en": "2.46", "hi": "2.46"}]}, {"id": "chemistry-coordination-compounds_Q012", "difficulty": "medium", "question": {"en": "[JEE Main] Mixing 467 mL of 0.38 M HCl with 101 mL of 1.02 M HCl yields final molarity:", "hi": "[JEE Main] 467 mL, 0.38 M HCl को 101 mL, 1.02 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "0.296 M", "hi": "0.296 M"}, {"en": "0.494 M", "hi": "0.494 M"}, {"en": "0.7 M", "hi": "0.7 M"}, {"en": "0.744 M", "hi": "0.744 M"}]}, {"id": "chemistry-coordination-compounds_Q013", "difficulty": "medium", "question": {"en": "[JEE Main] For an atomic orbital with principal quantum number n = 2 and azimuthal l = 1, radial and angular nodes are:", "hi": "[JEE Main] क्वांटम संख्या n = 2 और l = 1 वाले परमाणु कक्षक में त्रिज्यीय व कोणीय नोड्स हैं:"}, "options": [{"en": "0 radial, 1 angular", "hi": "0 radial, 1 angular"}, {"en": "1 radial, 1 angular", "hi": "1 radial, 1 angular"}, {"en": "2 radial, 1 angular", "hi": "2 radial, 1 angular"}, {"en": "1 radial, 0 angular", "hi": "1 radial, 0 angular"}]}, {"id": "chemistry-coordination-compounds_Q014", "difficulty": "medium", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 3.68 and pK_a2 = 8.54. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 3.68 व pK_a2 = 8.54 है। विलयन का pH होगा:"}, "options": [{"en": "4.91", "hi": "4.91"}, {"en": "6.11", "hi": "6.11"}, {"en": "8.54", "hi": "8.54"}, {"en": "3.68", "hi": "3.68"}]}, {"id": "chemistry-coordination-compounds_Q015", "difficulty": "medium", "question": {"en": "[JEE Adv] 4 mol monatomic ideal gas goes reversibly from 310 K to 854 K with volume expanding 4×. ΔS/R equals:", "hi": "[JEE Adv] 4 मोल एकपरमाण्विक आदर्श गैस 310 K से 854 K तक फैलती है (आयतन 4 गुना)। ΔS/R है:"}, "options": [{"en": "11.625", "hi": "11.625"}, {"en": "5.812", "hi": "5.812"}, {"en": "5.545", "hi": "5.545"}, {"en": "13.125", "hi": "13.125"}]}, {"id": "chemistry-coordination-compounds_Q016", "difficulty": "medium", "question": {"en": "[JEE Adv] At 298 K, cell with n = 2 electrons has E° = 1.59 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 2 वाले सेल का E° = 1.59 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "53.9", "hi": "53.9"}, {"en": "26.9", "hi": "26.9"}, {"en": "107.8", "hi": "107.8"}, {"en": "58.4", "hi": "58.4"}]}, {"id": "chemistry-coordination-compounds_Q017", "difficulty": "medium", "question": {"en": "[Olympiad] Electrolyte AB₃ dissociates 61% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB₃ जल में 61% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "4.0", "hi": "4.0"}, {"en": "2.83", "hi": "2.83"}, {"en": "1.61", "hi": "1.61"}, {"en": "2.43", "hi": "2.43"}]}, {"id": "chemistry-coordination-compounds_Q018", "difficulty": "medium", "question": {"en": "[JEE Main] Mixing 56 mL of 1.79 M HCl with 177 mL of 1.7 M HCl yields final molarity:", "hi": "[JEE Main] 56 mL, 1.79 M HCl को 177 mL, 1.7 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "1.745 M", "hi": "1.745 M"}, {"en": "1.722 M", "hi": "1.722 M"}, {"en": "1.033 M", "hi": "1.033 M"}, {"en": "1.972 M", "hi": "1.972 M"}]}, {"id": "chemistry-coordination-compounds_Q019", "difficulty": "medium", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 5.78 and pK_a2 = 8.65. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 5.78 व pK_a2 = 8.65 है। विलयन का pH होगा:"}, "options": [{"en": "6.01", "hi": "6.01"}, {"en": "8.65", "hi": "8.65"}, {"en": "5.78", "hi": "5.78"}, {"en": "7.21", "hi": "7.21"}]}, {"id": "chemistry-coordination-compounds_Q020", "difficulty": "medium", "question": {"en": "[JEE Adv] 2 mol monatomic ideal gas goes reversibly from 430 K to 604 K with volume expanding 5×. ΔS/R equals:", "hi": "[JEE Adv] 2 मोल एकपरमाण्विक आदर्श गैस 430 K से 604 K तक फैलती है (आयतन 5 गुना)। ΔS/R है:"}, "options": [{"en": "2.119", "hi": "2.119"}, {"en": "3.219", "hi": "3.219"}, {"en": "5.738", "hi": "5.738"}, {"en": "4.238", "hi": "4.238"}]}, {"id": "chemistry-coordination-compounds_Q021", "difficulty": "medium", "question": {"en": "[JEE Adv] At 298 K, cell with n = 3 electrons has E° = 1.28 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 3 वाले सेल का E° = 1.28 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "65.1", "hi": "65.1"}, {"en": "32.5", "hi": "32.5"}, {"en": "69.6", "hi": "69.6"}, {"en": "130.2", "hi": "130.2"}]}, {"id": "chemistry-coordination-compounds_Q022", "difficulty": "medium", "question": {"en": "[Olympiad] Electrolyte AB₃ dissociates 70% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB₃ जल में 70% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "4.0", "hi": "4.0"}, {"en": "1.7", "hi": "1.7"}, {"en": "2.7", "hi": "2.7"}, {"en": "3.1", "hi": "3.1"}]}, {"id": "chemistry-coordination-compounds_Q023", "difficulty": "medium", "question": {"en": "[JEE Main] Mixing 225 mL of 2.25 M HCl with 320 mL of 0.45 M HCl yields final molarity:", "hi": "[JEE Main] 225 mL, 2.25 M HCl को 320 mL, 0.45 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "0.716 M", "hi": "0.716 M"}, {"en": "1.35 M", "hi": "1.35 M"}, {"en": "1.443 M", "hi": "1.443 M"}, {"en": "1.193 M", "hi": "1.193 M"}]}, {"id": "chemistry-coordination-compounds_Q024", "difficulty": "medium", "question": {"en": "[JEE Main] For an atomic orbital with principal quantum number n = 7 and azimuthal l = 6, radial and angular nodes are:", "hi": "[JEE Main] क्वांटम संख्या n = 7 और l = 6 वाले परमाणु कक्षक में त्रिज्यीय व कोणीय नोड्स हैं:"}, "options": [{"en": "0 radial, 6 angular", "hi": "0 radial, 6 angular"}, {"en": "6 radial, 0 angular", "hi": "6 radial, 0 angular"}, {"en": "7 radial, 6 angular", "hi": "7 radial, 6 angular"}, {"en": "1 radial, 6 angular", "hi": "1 radial, 6 angular"}]}, {"id": "chemistry-coordination-compounds_Q025", "difficulty": "medium", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 3.75 and pK_a2 = 9.36. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 3.75 व pK_a2 = 9.36 है। विलयन का pH होगा:"}, "options": [{"en": "5.35", "hi": "5.35"}, {"en": "3.75", "hi": "3.75"}, {"en": "9.36", "hi": "9.36"}, {"en": "6.55", "hi": "6.55"}]}, {"id": "chemistry-coordination-compounds_Q026", "difficulty": "medium", "question": {"en": "[JEE Adv] 1 mol monatomic ideal gas goes reversibly from 356 K to 769 K with volume expanding 3×. ΔS/R equals:", "hi": "[JEE Adv] 1 मोल एकपरमाण्विक आदर्श गैस 356 K से 769 K तक फैलती है (आयतन 3 गुना)। ΔS/R है:"}, "options": [{"en": "1.127", "hi": "1.127"}, {"en": "1.099", "hi": "1.099"}, {"en": "2.254", "hi": "2.254"}, {"en": "3.754", "hi": "3.754"}]}, {"id": "chemistry-coordination-compounds_Q027", "difficulty": "medium", "question": {"en": "[JEE Adv] At 298 K, cell with n = 2 electrons has E° = 0.45 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 2 वाले सेल का E° = 0.45 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "19.8", "hi": "19.8"}, {"en": "15.3", "hi": "15.3"}, {"en": "30.6", "hi": "30.6"}, {"en": "7.7", "hi": "7.7"}]}, {"id": "chemistry-coordination-compounds_Q028", "difficulty": "medium", "question": {"en": "[Olympiad] Electrolyte AB₃ dissociates 45% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB₃ जल में 45% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "1.45", "hi": "1.45"}, {"en": "2.35", "hi": "2.35"}, {"en": "4.0", "hi": "4.0"}, {"en": "1.95", "hi": "1.95"}]}, {"id": "chemistry-coordination-compounds_Q029", "difficulty": "medium", "question": {"en": "[JEE Main] Mixing 148 mL of 1.72 M HCl with 151 mL of 1.96 M HCl yields final molarity:", "hi": "[JEE Main] 148 mL, 1.72 M HCl को 151 mL, 1.96 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "1.841 M", "hi": "1.841 M"}, {"en": "1.84 M", "hi": "1.84 M"}, {"en": "2.091 M", "hi": "2.091 M"}, {"en": "1.105 M", "hi": "1.105 M"}]}, {"id": "chemistry-coordination-compounds_Q030", "difficulty": "medium", "question": {"en": "[JEE Main] For an atomic orbital with principal quantum number n = 5 and azimuthal l = 2, radial and angular nodes are:", "hi": "[JEE Main] क्वांटम संख्या n = 5 और l = 2 वाले परमाणु कक्षक में त्रिज्यीय व कोणीय नोड्स हैं:"}, "options": [{"en": "2 radial, 2 angular (alt 1)", "hi": "2 radial, 2 angular (alt 1)"}, {"en": "5 radial, 2 angular", "hi": "5 radial, 2 angular"}, {"en": "2 radial, 2 angular", "hi": "2 radial, 2 angular"}, {"en": "3 radial, 2 angular", "hi": "3 radial, 2 angular"}]}, {"id": "chemistry-coordination-compounds_Q031", "difficulty": "medium", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 5.23 and pK_a2 = 12.3. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 5.23 व pK_a2 = 12.3 है। विलयन का pH होगा:"}, "options": [{"en": "8.77", "hi": "8.77"}, {"en": "12.3", "hi": "12.3"}, {"en": "7.57", "hi": "7.57"}, {"en": "5.23", "hi": "5.23"}]}, {"id": "chemistry-coordination-compounds_Q032", "difficulty": "medium", "question": {"en": "[JEE Adv] 5 mol monatomic ideal gas goes reversibly from 396 K to 731 K with volume expanding 2×. ΔS/R equals:", "hi": "[JEE Adv] 5 मोल एकपरमाण्विक आदर्श गैस 396 K से 731 K तक फैलती है (आयतन 2 गुना)। ΔS/R है:"}, "options": [{"en": "8.063", "hi": "8.063"}, {"en": "4.032", "hi": "4.032"}, {"en": "3.466", "hi": "3.466"}, {"en": "9.563", "hi": "9.563"}]}, {"id": "chemistry-coordination-compounds_Q033", "difficulty": "medium", "question": {"en": "[JEE Adv] At 298 K, cell with n = 2 electrons has E° = 1.42 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 2 वाले सेल का E° = 1.42 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "24.1", "hi": "24.1"}, {"en": "48.1", "hi": "48.1"}, {"en": "52.6", "hi": "52.6"}, {"en": "96.2", "hi": "96.2"}]}, {"id": "chemistry-coordination-compounds_Q034", "difficulty": "medium", "question": {"en": "[Olympiad] Electrolyte AB dissociates 36% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB जल में 36% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "0.96", "hi": "0.96"}, {"en": "1.72", "hi": "1.72"}, {"en": "1.36", "hi": "1.36"}, {"en": "2.0", "hi": "2.0"}]}, {"id": "chemistry-coordination-compounds_Q035", "difficulty": "medium", "question": {"en": "[JEE Main] Mixing 380 mL of 0.98 M HCl with 362 mL of 1.43 M HCl yields final molarity:", "hi": "[JEE Main] 380 mL, 0.98 M HCl को 362 mL, 1.43 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "1.205 M", "hi": "1.205 M"}, {"en": "0.72 M", "hi": "0.72 M"}, {"en": "1.45 M", "hi": "1.45 M"}, {"en": "1.2 M", "hi": "1.2 M"}]}, {"id": "chemistry-coordination-compounds_Q036", "difficulty": "medium", "question": {"en": "[JEE Main] For an atomic orbital with principal quantum number n = 6 and azimuthal l = 1, radial and angular nodes are:", "hi": "[JEE Main] क्वांटम संख्या n = 6 और l = 1 वाले परमाणु कक्षक में त्रिज्यीय व कोणीय नोड्स हैं:"}, "options": [{"en": "4 radial, 1 angular", "hi": "4 radial, 1 angular"}, {"en": "1 radial, 4 angular", "hi": "1 radial, 4 angular"}, {"en": "6 radial, 1 angular", "hi": "6 radial, 1 angular"}, {"en": "5 radial, 1 angular", "hi": "5 radial, 1 angular"}]}, {"id": "chemistry-coordination-compounds_Q037", "difficulty": "medium", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 4.59 and pK_a2 = 11.89. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 4.59 व pK_a2 = 11.89 है। विलयन का pH होगा:"}, "options": [{"en": "8.24", "hi": "8.24"}, {"en": "11.89", "hi": "11.89"}, {"en": "4.59", "hi": "4.59"}, {"en": "7.04", "hi": "7.04"}]}, {"id": "chemistry-coordination-compounds_Q038", "difficulty": "medium", "question": {"en": "[JEE Adv] 2 mol monatomic ideal gas goes reversibly from 404 K to 582 K with volume expanding 5×. ΔS/R equals:", "hi": "[JEE Adv] 2 मोल एकपरमाण्विक आदर्श गैस 404 K से 582 K तक फैलती है (आयतन 5 गुना)। ΔS/R है:"}, "options": [{"en": "5.814", "hi": "5.814"}, {"en": "3.219", "hi": "3.219"}, {"en": "4.314", "hi": "4.314"}, {"en": "2.157", "hi": "2.157"}]}, {"id": "chemistry-coordination-compounds_Q039", "difficulty": "medium", "question": {"en": "[JEE Adv] At 298 K, cell with n = 1 electrons has E° = 1.31 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 1 वाले सेल का E° = 1.31 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "44.4", "hi": "44.4"}, {"en": "26.7", "hi": "26.7"}, {"en": "11.1", "hi": "11.1"}, {"en": "22.2", "hi": "22.2"}]}, {"id": "chemistry-coordination-compounds_Q040", "difficulty": "medium", "question": {"en": "[Olympiad] Electrolyte AB dissociates 23% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB जल में 23% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "1.46", "hi": "1.46"}, {"en": "1.23", "hi": "1.23"}, {"en": "0.83", "hi": "0.83"}, {"en": "2.0", "hi": "2.0"}]}, {"id": "chemistry-coordination-compounds_Q041", "difficulty": "medium", "question": {"en": "[JEE Main] Mixing 185 mL of 2.33 M HCl with 338 mL of 1.93 M HCl yields final molarity:", "hi": "[JEE Main] 185 mL, 2.33 M HCl को 338 mL, 1.93 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "2.321 M", "hi": "2.321 M"}, {"en": "2.13 M", "hi": "2.13 M"}, {"en": "2.071 M", "hi": "2.071 M"}, {"en": "1.243 M", "hi": "1.243 M"}]}, {"id": "chemistry-coordination-compounds_Q042", "difficulty": "medium", "question": {"en": "[JEE Main] For an atomic orbital with principal quantum number n = 4 and azimuthal l = 0, radial and angular nodes are:", "hi": "[JEE Main] क्वांटम संख्या n = 4 और l = 0 वाले परमाणु कक्षक में त्रिज्यीय व कोणीय नोड्स हैं:"}, "options": [{"en": "3 radial, 0 angular (alt 1)", "hi": "3 radial, 0 angular (alt 1)"}, {"en": "4 radial, 0 angular", "hi": "4 radial, 0 angular"}, {"en": "3 radial, 0 angular", "hi": "3 radial, 0 angular"}, {"en": "0 radial, 3 angular", "hi": "0 radial, 3 angular"}]}, {"id": "chemistry-coordination-compounds_Q043", "difficulty": "medium", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 6.53 and pK_a2 = 12.4. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 6.53 व pK_a2 = 12.4 है। विलयन का pH होगा:"}, "options": [{"en": "12.4", "hi": "12.4"}, {"en": "6.53", "hi": "6.53"}, {"en": "9.46", "hi": "9.46"}, {"en": "8.26", "hi": "8.26"}]}, {"id": "chemistry-coordination-compounds_Q044", "difficulty": "medium", "question": {"en": "[JEE Adv] 1 mol monatomic ideal gas goes reversibly from 324 K to 776 K with volume expanding 8×. ΔS/R equals:", "hi": "[JEE Adv] 1 मोल एकपरमाण्विक आदर्श गैस 324 K से 776 K तक फैलती है (आयतन 8 गुना)। ΔS/R है:"}, "options": [{"en": "2.079", "hi": "2.079"}, {"en": "1.695", "hi": "1.695"}, {"en": "3.39", "hi": "3.39"}, {"en": "4.89", "hi": "4.89"}]}, {"id": "chemistry-coordination-compounds_Q045", "difficulty": "medium", "question": {"en": "[JEE Adv] At 298 K, cell with n = 1 electrons has E° = 1.62 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 1 वाले सेल का E° = 1.62 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "27.5", "hi": "27.5"}, {"en": "32.0", "hi": "32.0"}, {"en": "13.8", "hi": "13.8"}, {"en": "55.0", "hi": "55.0"}]}, {"id": "chemistry-coordination-compounds_Q046", "difficulty": "medium", "question": {"en": "[Olympiad] Electrolyte AB dissociates 20% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB जल में 20% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "1.2", "hi": "1.2"}, {"en": "2.0", "hi": "2.0"}, {"en": "0.8", "hi": "0.8"}, {"en": "1.4", "hi": "1.4"}]}, {"id": "chemistry-coordination-compounds_Q047", "difficulty": "medium", "question": {"en": "[JEE Main] Mixing 196 mL of 2.06 M HCl with 143 mL of 1.11 M HCl yields final molarity:", "hi": "[JEE Main] 196 mL, 2.06 M HCl को 143 mL, 1.11 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "0.995 M", "hi": "0.995 M"}, {"en": "1.909 M", "hi": "1.909 M"}, {"en": "1.585 M", "hi": "1.585 M"}, {"en": "1.659 M", "hi": "1.659 M"}]}, {"id": "chemistry-coordination-compounds_Q048", "difficulty": "medium", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 3.63 and pK_a2 = 11.77. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 3.63 व pK_a2 = 11.77 है। विलयन का pH होगा:"}, "options": [{"en": "7.7", "hi": "7.7"}, {"en": "3.63", "hi": "3.63"}, {"en": "6.5", "hi": "6.5"}, {"en": "11.77", "hi": "11.77"}]}, {"id": "chemistry-coordination-compounds_Q049", "difficulty": "medium", "question": {"en": "[JEE Adv] 2 mol monatomic ideal gas goes reversibly from 385 K to 669 K with volume expanding 3×. ΔS/R equals:", "hi": "[JEE Adv] 2 मोल एकपरमाण्विक आदर्श गैस 385 K से 669 K तक फैलती है (आयतन 3 गुना)। ΔS/R है:"}, "options": [{"en": "5.355", "hi": "5.355"}, {"en": "2.197", "hi": "2.197"}, {"en": "1.927", "hi": "1.927"}, {"en": "3.855", "hi": "3.855"}]}, {"id": "chemistry-coordination-compounds_Q050", "difficulty": "medium", "question": {"en": "[JEE Adv] At 298 K, cell with n = 3 electrons has E° = 1.53 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 3 वाले सेल का E° = 1.53 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "155.6", "hi": "155.6"}, {"en": "38.9", "hi": "38.9"}, {"en": "77.8", "hi": "77.8"}, {"en": "82.3", "hi": "82.3"}]}, {"id": "chemistry-coordination-compounds_Q051", "difficulty": "medium", "question": {"en": "[Olympiad] Electrolyte AB₂ dissociates 53% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB₂ जल में 53% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "1.66", "hi": "1.66"}, {"en": "3.0", "hi": "3.0"}, {"en": "2.06", "hi": "2.06"}, {"en": "1.53", "hi": "1.53"}]}, {"id": "chemistry-coordination-compounds_Q052", "difficulty": "medium", "question": {"en": "[JEE Main] Mixing 414 mL of 2.35 M HCl with 356 mL of 0.2 M HCl yields final molarity:", "hi": "[JEE Main] 414 mL, 2.35 M HCl को 356 mL, 0.2 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "1.356 M", "hi": "1.356 M"}, {"en": "1.275 M", "hi": "1.275 M"}, {"en": "1.606 M", "hi": "1.606 M"}, {"en": "0.814 M", "hi": "0.814 M"}]}, {"id": "chemistry-coordination-compounds_Q053", "difficulty": "medium", "question": {"en": "[JEE Main] For an atomic orbital with principal quantum number n = 8 and azimuthal l = 6, radial and angular nodes are:", "hi": "[JEE Main] क्वांटम संख्या n = 8 और l = 6 वाले परमाणु कक्षक में त्रिज्यीय व कोणीय नोड्स हैं:"}, "options": [{"en": "8 radial, 6 angular", "hi": "8 radial, 6 angular"}, {"en": "2 radial, 6 angular", "hi": "2 radial, 6 angular"}, {"en": "1 radial, 6 angular", "hi": "1 radial, 6 angular"}, {"en": "6 radial, 1 angular", "hi": "6 radial, 1 angular"}]}, {"id": "chemistry-coordination-compounds_Q054", "difficulty": "medium", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 3.21 and pK_a2 = 8.58. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 3.21 व pK_a2 = 8.58 है। विलयन का pH होगा:"}, "options": [{"en": "5.89", "hi": "5.89"}, {"en": "4.69", "hi": "4.69"}, {"en": "3.21", "hi": "3.21"}, {"en": "8.58", "hi": "8.58"}]}, {"id": "chemistry-coordination-compounds_Q055", "difficulty": "medium", "question": {"en": "[JEE Adv] 6 mol monatomic ideal gas goes reversibly from 397 K to 644 K with volume expanding 2×. ΔS/R equals:", "hi": "[JEE Adv] 6 मोल एकपरमाण्विक आदर्श गैस 397 K से 644 K तक फैलती है (आयतन 2 गुना)। ΔS/R है:"}, "options": [{"en": "8.513", "hi": "8.513"}, {"en": "4.256", "hi": "4.256"}, {"en": "10.013", "hi": "10.013"}, {"en": "4.159", "hi": "4.159"}]}, {"id": "chemistry-coordination-compounds_Q056", "difficulty": "medium", "question": {"en": "[JEE Adv] At 298 K, cell with n = 1 electrons has E° = 0.73 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 1 वाले सेल का E° = 0.73 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "16.9", "hi": "16.9"}, {"en": "12.4", "hi": "12.4"}, {"en": "24.8", "hi": "24.8"}, {"en": "6.2", "hi": "6.2"}]}, {"id": "chemistry-coordination-compounds_Q057", "difficulty": "medium", "question": {"en": "[Olympiad] Electrolyte AB₃ dissociates 48% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB₃ जल में 48% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "2.04", "hi": "2.04"}, {"en": "4.0", "hi": "4.0"}, {"en": "1.48", "hi": "1.48"}, {"en": "2.44", "hi": "2.44"}]}, {"id": "chemistry-coordination-compounds_Q058", "difficulty": "medium", "question": {"en": "[JEE Main] Mixing 331 mL of 0.55 M HCl with 363 mL of 0.82 M HCl yields final molarity:", "hi": "[JEE Main] 331 mL, 0.55 M HCl को 363 mL, 0.82 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "0.415 M", "hi": "0.415 M"}, {"en": "0.691 M", "hi": "0.691 M"}, {"en": "0.941 M", "hi": "0.941 M"}, {"en": "0.685 M", "hi": "0.685 M"}]}, {"id": "chemistry-coordination-compounds_Q059", "difficulty": "medium", "question": {"en": "[JEE Main] For an atomic orbital with principal quantum number n = 5 and azimuthal l = 1, radial and angular nodes are:", "hi": "[JEE Main] क्वांटम संख्या n = 5 और l = 1 वाले परमाणु कक्षक में त्रिज्यीय व कोणीय नोड्स हैं:"}, "options": [{"en": "3 radial, 1 angular", "hi": "3 radial, 1 angular"}, {"en": "4 radial, 1 angular", "hi": "4 radial, 1 angular"}, {"en": "5 radial, 1 angular", "hi": "5 radial, 1 angular"}, {"en": "1 radial, 3 angular", "hi": "1 radial, 3 angular"}]}, {"id": "chemistry-coordination-compounds_Q060", "difficulty": "medium", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 4.74 and pK_a2 = 9.16. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 4.74 व pK_a2 = 9.16 है। विलयन का pH होगा:"}, "options": [{"en": "6.95", "hi": "6.95"}, {"en": "9.16", "hi": "9.16"}, {"en": "4.74", "hi": "4.74"}, {"en": "5.75", "hi": "5.75"}]}, {"id": "chemistry-coordination-compounds_Q061", "difficulty": "hard", "question": {"en": "[JEE Adv] 4 mol monatomic ideal gas goes reversibly from 383 K to 846 K with volume expanding 2×. ΔS/R equals:", "hi": "[JEE Adv] 4 मोल एकपरमाण्विक आदर्श गैस 383 K से 846 K तक फैलती है (आयतन 2 गुना)। ΔS/R है:"}, "options": [{"en": "2.773", "hi": "2.773"}, {"en": "9.027", "hi": "9.027"}, {"en": "3.764", "hi": "3.764"}, {"en": "7.527", "hi": "7.527"}]}, {"id": "chemistry-coordination-compounds_Q062", "difficulty": "hard", "question": {"en": "[JEE Adv] At 298 K, cell with n = 1 electrons has E° = 1.13 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 1 वाले सेल का E° = 1.13 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "38.4", "hi": "38.4"}, {"en": "19.2", "hi": "19.2"}, {"en": "9.6", "hi": "9.6"}, {"en": "23.7", "hi": "23.7"}]}, {"id": "chemistry-coordination-compounds_Q063", "difficulty": "hard", "question": {"en": "[Olympiad] Electrolyte AB₂ dissociates 94% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB₂ जल में 94% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "2.48", "hi": "2.48"}, {"en": "1.94", "hi": "1.94"}, {"en": "2.88", "hi": "2.88"}, {"en": "3.0", "hi": "3.0"}]}, {"id": "chemistry-coordination-compounds_Q064", "difficulty": "hard", "question": {"en": "[JEE Main] Mixing 253 mL of 1.53 M HCl with 473 mL of 1.55 M HCl yields final molarity:", "hi": "[JEE Main] 253 mL, 1.53 M HCl को 473 mL, 1.55 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "0.926 M", "hi": "0.926 M"}, {"en": "1.543 M", "hi": "1.543 M"}, {"en": "1.54 M", "hi": "1.54 M"}, {"en": "1.793 M", "hi": "1.793 M"}]}, {"id": "chemistry-coordination-compounds_Q065", "difficulty": "hard", "question": {"en": "[JEE Main] For an atomic orbital with principal quantum number n = 4 and azimuthal l = 2, radial and angular nodes are:", "hi": "[JEE Main] क्वांटम संख्या n = 4 और l = 2 वाले परमाणु कक्षक में त्रिज्यीय व कोणीय नोड्स हैं:"}, "options": [{"en": "2 radial, 1 angular", "hi": "2 radial, 1 angular"}, {"en": "1 radial, 2 angular", "hi": "1 radial, 2 angular"}, {"en": "2 radial, 2 angular", "hi": "2 radial, 2 angular"}, {"en": "4 radial, 2 angular", "hi": "4 radial, 2 angular"}]}, {"id": "chemistry-coordination-compounds_Q066", "difficulty": "hard", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 5.35 and pK_a2 = 10.97. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 5.35 व pK_a2 = 10.97 है। विलयन का pH होगा:"}, "options": [{"en": "5.35", "hi": "5.35"}, {"en": "8.16", "hi": "8.16"}, {"en": "6.96", "hi": "6.96"}, {"en": "10.97", "hi": "10.97"}]}, {"id": "chemistry-coordination-compounds_Q067", "difficulty": "hard", "question": {"en": "[JEE Adv] 6 mol monatomic ideal gas goes reversibly from 359 K to 784 K with volume expanding 2×. ΔS/R equals:", "hi": "[JEE Adv] 6 मोल एकपरमाण्विक आदर्श गैस 359 K से 784 K तक फैलती है (आयतन 2 गुना)। ΔS/R है:"}, "options": [{"en": "5.595", "hi": "5.595"}, {"en": "12.689", "hi": "12.689"}, {"en": "11.189", "hi": "11.189"}, {"en": "4.159", "hi": "4.159"}]}, {"id": "chemistry-coordination-compounds_Q068", "difficulty": "hard", "question": {"en": "[JEE Adv] At 298 K, cell with n = 3 electrons has E° = 1.83 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 3 वाले सेल का E° = 1.83 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "46.5", "hi": "46.5"}, {"en": "97.6", "hi": "97.6"}, {"en": "186.2", "hi": "186.2"}, {"en": "93.1", "hi": "93.1"}]}, {"id": "chemistry-coordination-compounds_Q069", "difficulty": "hard", "question": {"en": "[Olympiad] Electrolyte AB₂ dissociates 90% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB₂ जल में 90% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "2.8", "hi": "2.8"}, {"en": "1.9", "hi": "1.9"}, {"en": "2.4", "hi": "2.4"}, {"en": "3.0", "hi": "3.0"}]}, {"id": "chemistry-coordination-compounds_Q070", "difficulty": "hard", "question": {"en": "[JEE Main] Mixing 283 mL of 2.13 M HCl with 401 mL of 0.78 M HCl yields final molarity:", "hi": "[JEE Main] 283 mL, 2.13 M HCl को 401 mL, 0.78 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "1.589 M", "hi": "1.589 M"}, {"en": "1.339 M", "hi": "1.339 M"}, {"en": "1.455 M", "hi": "1.455 M"}, {"en": "0.803 M", "hi": "0.803 M"}]}, {"id": "chemistry-coordination-compounds_Q071", "difficulty": "hard", "question": {"en": "[JEE Main] For an atomic orbital with principal quantum number n = 3 and azimuthal l = 1, radial and angular nodes are:", "hi": "[JEE Main] क्वांटम संख्या n = 3 और l = 1 वाले परमाणु कक्षक में त्रिज्यीय व कोणीय नोड्स हैं:"}, "options": [{"en": "1 radial, 1 angular", "hi": "1 radial, 1 angular"}, {"en": "2 radial, 1 angular", "hi": "2 radial, 1 angular"}, {"en": "3 radial, 1 angular", "hi": "3 radial, 1 angular"}, {"en": "1 radial, 1 angular (alt 1)", "hi": "1 radial, 1 angular (alt 1)"}]}, {"id": "chemistry-coordination-compounds_Q072", "difficulty": "hard", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 6.13 and pK_a2 = 8.63. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 6.13 व pK_a2 = 8.63 है। विलयन का pH होगा:"}, "options": [{"en": "8.63", "hi": "8.63"}, {"en": "6.18", "hi": "6.18"}, {"en": "6.13", "hi": "6.13"}, {"en": "7.38", "hi": "7.38"}]}, {"id": "chemistry-coordination-compounds_Q073", "difficulty": "hard", "question": {"en": "[JEE Adv] 2 mol monatomic ideal gas goes reversibly from 443 K to 871 K with volume expanding 4×. ΔS/R equals:", "hi": "[JEE Adv] 2 मोल एकपरमाण्विक आदर्श गैस 443 K से 871 K तक फैलती है (आयतन 4 गुना)। ΔS/R है:"}, "options": [{"en": "4.801", "hi": "4.801"}, {"en": "2.401", "hi": "2.401"}, {"en": "6.301", "hi": "6.301"}, {"en": "2.773", "hi": "2.773"}]}, {"id": "chemistry-coordination-compounds_Q074", "difficulty": "hard", "question": {"en": "[JEE Adv] At 298 K, cell with n = 3 electrons has E° = 1.71 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 3 वाले सेल का E° = 1.71 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "43.5", "hi": "43.5"}, {"en": "91.4", "hi": "91.4"}, {"en": "86.9", "hi": "86.9"}, {"en": "173.8", "hi": "173.8"}]}, {"id": "chemistry-coordination-compounds_Q075", "difficulty": "hard", "question": {"en": "[Olympiad] Electrolyte AB₂ dissociates 80% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB₂ जल में 80% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "2.6", "hi": "2.6"}, {"en": "2.2", "hi": "2.2"}, {"en": "3.0", "hi": "3.0"}, {"en": "1.8", "hi": "1.8"}]}, {"id": "chemistry-coordination-compounds_Q076", "difficulty": "hard", "question": {"en": "[JEE Main] Mixing 73 mL of 0.54 M HCl with 195 mL of 1.93 M HCl yields final molarity:", "hi": "[JEE Main] 73 mL, 0.54 M HCl को 195 mL, 1.93 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "1.235 M", "hi": "1.235 M"}, {"en": "1.551 M", "hi": "1.551 M"}, {"en": "0.931 M", "hi": "0.931 M"}, {"en": "1.801 M", "hi": "1.801 M"}]}, {"id": "chemistry-coordination-compounds_Q077", "difficulty": "hard", "question": {"en": "[JEE Main] For an atomic orbital with principal quantum number n = 3 and azimuthal l = 0, radial and angular nodes are:", "hi": "[JEE Main] क्वांटम संख्या n = 3 और l = 0 वाले परमाणु कक्षक में त्रिज्यीय व कोणीय नोड्स हैं:"}, "options": [{"en": "3 radial, 0 angular", "hi": "3 radial, 0 angular"}, {"en": "0 radial, 2 angular", "hi": "0 radial, 2 angular"}, {"en": "2 radial, 0 angular (alt 1)", "hi": "2 radial, 0 angular (alt 1)"}, {"en": "2 radial, 0 angular", "hi": "2 radial, 0 angular"}]}, {"id": "chemistry-coordination-compounds_Q078", "difficulty": "hard", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 5.28 and pK_a2 = 12.42. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 5.28 व pK_a2 = 12.42 है। विलयन का pH होगा:"}, "options": [{"en": "8.85", "hi": "8.85"}, {"en": "7.65", "hi": "7.65"}, {"en": "12.42", "hi": "12.42"}, {"en": "5.28", "hi": "5.28"}]}, {"id": "chemistry-coordination-compounds_Q079", "difficulty": "hard", "question": {"en": "[JEE Adv] 5 mol monatomic ideal gas goes reversibly from 364 K to 878 K with volume expanding 2×. ΔS/R equals:", "hi": "[JEE Adv] 5 मोल एकपरमाण्विक आदर्श गैस 364 K से 878 K तक फैलती है (आयतन 2 गुना)। ΔS/R है:"}, "options": [{"en": "5.035", "hi": "5.035"}, {"en": "3.466", "hi": "3.466"}, {"en": "11.569", "hi": "11.569"}, {"en": "10.069", "hi": "10.069"}]}, {"id": "chemistry-coordination-compounds_Q080", "difficulty": "hard", "question": {"en": "[JEE Adv] At 298 K, cell with n = 3 electrons has E° = 0.85 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 3 वाले सेल का E° = 0.85 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "47.7", "hi": "47.7"}, {"en": "43.2", "hi": "43.2"}, {"en": "21.6", "hi": "21.6"}, {"en": "86.4", "hi": "86.4"}]}, {"id": "chemistry-coordination-compounds_Q081", "difficulty": "hard", "question": {"en": "[Olympiad] Electrolyte AB dissociates 45% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB जल में 45% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "1.45", "hi": "1.45"}, {"en": "1.9", "hi": "1.9"}, {"en": "2.0", "hi": "2.0"}, {"en": "1.05", "hi": "1.05"}]}, {"id": "chemistry-coordination-compounds_Q082", "difficulty": "hard", "question": {"en": "[JEE Main] Mixing 237 mL of 1.84 M HCl with 411 mL of 0.45 M HCl yields final molarity:", "hi": "[JEE Main] 237 mL, 1.84 M HCl को 411 mL, 0.45 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "1.208 M", "hi": "1.208 M"}, {"en": "0.958 M", "hi": "0.958 M"}, {"en": "1.145 M", "hi": "1.145 M"}, {"en": "0.575 M", "hi": "0.575 M"}]}, {"id": "chemistry-coordination-compounds_Q083", "difficulty": "hard", "question": {"en": "[JEE Main] For an atomic orbital with principal quantum number n = 4 and azimuthal l = 3, radial and angular nodes are:", "hi": "[JEE Main] क्वांटम संख्या n = 4 और l = 3 वाले परमाणु कक्षक में त्रिज्यीय व कोणीय नोड्स हैं:"}, "options": [{"en": "1 radial, 3 angular", "hi": "1 radial, 3 angular"}, {"en": "4 radial, 3 angular", "hi": "4 radial, 3 angular"}, {"en": "3 radial, 0 angular", "hi": "3 radial, 0 angular"}, {"en": "0 radial, 3 angular", "hi": "0 radial, 3 angular"}]}, {"id": "chemistry-coordination-compounds_Q084", "difficulty": "hard", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 4.26 and pK_a2 = 12.4. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 4.26 व pK_a2 = 12.4 है। विलयन का pH होगा:"}, "options": [{"en": "4.26", "hi": "4.26"}, {"en": "7.13", "hi": "7.13"}, {"en": "12.4", "hi": "12.4"}, {"en": "8.33", "hi": "8.33"}]}, {"id": "chemistry-coordination-compounds_Q085", "difficulty": "hard", "question": {"en": "[JEE Adv] 2 mol monatomic ideal gas goes reversibly from 253 K to 632 K with volume expanding 5×. ΔS/R equals:", "hi": "[JEE Adv] 2 मोल एकपरमाण्विक आदर्श गैस 253 K से 632 K तक फैलती है (आयतन 5 गुना)। ΔS/R है:"}, "options": [{"en": "5.965", "hi": "5.965"}, {"en": "3.219", "hi": "3.219"}, {"en": "2.982", "hi": "2.982"}, {"en": "7.465", "hi": "7.465"}]}, {"id": "chemistry-coordination-compounds_Q086", "difficulty": "hard", "question": {"en": "[JEE Adv] At 298 K, cell with n = 2 electrons has E° = 1.35 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 2 वाले सेल का E° = 1.35 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "91.6", "hi": "91.6"}, {"en": "50.3", "hi": "50.3"}, {"en": "22.9", "hi": "22.9"}, {"en": "45.8", "hi": "45.8"}]}, {"id": "chemistry-coordination-compounds_Q087", "difficulty": "hard", "question": {"en": "[Olympiad] Electrolyte AB dissociates 75% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB जल में 75% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "1.75", "hi": "1.75"}, {"en": "2.0", "hi": "2.0"}, {"en": "2.5", "hi": "2.5"}, {"en": "1.35", "hi": "1.35"}]}, {"id": "chemistry-coordination-compounds_Q088", "difficulty": "hard", "question": {"en": "[JEE Main] Mixing 135 mL of 0.88 M HCl with 416 mL of 0.66 M HCl yields final molarity:", "hi": "[JEE Main] 135 mL, 0.88 M HCl को 416 mL, 0.66 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "0.428 M", "hi": "0.428 M"}, {"en": "0.714 M", "hi": "0.714 M"}, {"en": "0.964 M", "hi": "0.964 M"}, {"en": "0.77 M", "hi": "0.77 M"}]}, {"id": "chemistry-coordination-compounds_Q089", "difficulty": "hard", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 3.0 and pK_a2 = 9.25. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 3.0 व pK_a2 = 9.25 है। विलयन का pH होगा:"}, "options": [{"en": "6.12", "hi": "6.12"}, {"en": "3.0", "hi": "3.0"}, {"en": "4.92", "hi": "4.92"}, {"en": "9.25", "hi": "9.25"}]}, {"id": "chemistry-coordination-compounds_Q090", "difficulty": "hard", "question": {"en": "[JEE Adv] 4 mol monatomic ideal gas goes reversibly from 332 K to 718 K with volume expanding 4×. ΔS/R equals:", "hi": "[JEE Adv] 4 मोल एकपरमाण्विक आदर्श गैस 332 K से 718 K तक फैलती है (आयतन 4 गुना)। ΔS/R है:"}, "options": [{"en": "10.173", "hi": "10.173"}, {"en": "11.673", "hi": "11.673"}, {"en": "5.087", "hi": "5.087"}, {"en": "5.545", "hi": "5.545"}]}, {"id": "chemistry-coordination-compounds_Q091", "difficulty": "hard", "question": {"en": "[JEE Adv] At 298 K, cell with n = 2 electrons has E° = 0.41 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 2 वाले सेल का E° = 0.41 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "18.4", "hi": "18.4"}, {"en": "13.9", "hi": "13.9"}, {"en": "7.0", "hi": "7.0"}, {"en": "27.8", "hi": "27.8"}]}, {"id": "chemistry-coordination-compounds_Q092", "difficulty": "hard", "question": {"en": "[Olympiad] Electrolyte AB dissociates 29% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB जल में 29% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "1.58", "hi": "1.58"}, {"en": "2.0", "hi": "2.0"}, {"en": "0.89", "hi": "0.89"}, {"en": "1.29", "hi": "1.29"}]}, {"id": "chemistry-coordination-compounds_Q093", "difficulty": "hard", "question": {"en": "[JEE Main] Mixing 123 mL of 2.13 M HCl with 464 mL of 0.73 M HCl yields final molarity:", "hi": "[JEE Main] 123 mL, 2.13 M HCl को 464 mL, 0.73 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "0.614 M", "hi": "0.614 M"}, {"en": "1.023 M", "hi": "1.023 M"}, {"en": "1.43 M", "hi": "1.43 M"}, {"en": "1.273 M", "hi": "1.273 M"}]}, {"id": "chemistry-coordination-compounds_Q094", "difficulty": "hard", "question": {"en": "[JEE Main] For an atomic orbital with principal quantum number n = 6 and azimuthal l = 5, radial and angular nodes are:", "hi": "[JEE Main] क्वांटम संख्या n = 6 और l = 5 वाले परमाणु कक्षक में त्रिज्यीय व कोणीय नोड्स हैं:"}, "options": [{"en": "6 radial, 5 angular", "hi": "6 radial, 5 angular"}, {"en": "0 radial, 5 angular", "hi": "0 radial, 5 angular"}, {"en": "5 radial, 0 angular", "hi": "5 radial, 0 angular"}, {"en": "1 radial, 5 angular", "hi": "1 radial, 5 angular"}]}, {"id": "chemistry-coordination-compounds_Q095", "difficulty": "hard", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 3.74 and pK_a2 = 10.71. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 3.74 व pK_a2 = 10.71 है। विलयन का pH होगा:"}, "options": [{"en": "7.23", "hi": "7.23"}, {"en": "3.74", "hi": "3.74"}, {"en": "10.71", "hi": "10.71"}, {"en": "6.03", "hi": "6.03"}]}, {"id": "chemistry-coordination-compounds_Q096", "difficulty": "hard", "question": {"en": "[JEE Adv] 5 mol monatomic ideal gas goes reversibly from 374 K to 780 K with volume expanding 7×. ΔS/R equals:", "hi": "[JEE Adv] 5 मोल एकपरमाण्विक आदर्श गैस 374 K से 780 K तक फैलती है (आयतन 7 गुना)। ΔS/R है:"}, "options": [{"en": "15.242", "hi": "15.242"}, {"en": "7.621", "hi": "7.621"}, {"en": "16.742", "hi": "16.742"}, {"en": "9.73", "hi": "9.73"}]}, {"id": "chemistry-coordination-compounds_Q097", "difficulty": "hard", "question": {"en": "[JEE Adv] At 298 K, cell with n = 2 electrons has E° = 0.46 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 2 वाले सेल का E° = 0.46 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "15.6", "hi": "15.6"}, {"en": "31.2", "hi": "31.2"}, {"en": "20.1", "hi": "20.1"}, {"en": "7.8", "hi": "7.8"}]}, {"id": "chemistry-coordination-compounds_Q098", "difficulty": "hard", "question": {"en": "[Olympiad] Electrolyte AB₃ dissociates 35% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB₃ जल में 35% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "1.65", "hi": "1.65"}, {"en": "2.05", "hi": "2.05"}, {"en": "4.0", "hi": "4.0"}, {"en": "1.35", "hi": "1.35"}]}, {"id": "chemistry-coordination-compounds_Q099", "difficulty": "hard", "question": {"en": "[JEE Main] Mixing 449 mL of 0.84 M HCl with 315 mL of 1.66 M HCl yields final molarity:", "hi": "[JEE Main] 449 mL, 0.84 M HCl को 315 mL, 1.66 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "1.428 M", "hi": "1.428 M"}, {"en": "1.25 M", "hi": "1.25 M"}, {"en": "0.707 M", "hi": "0.707 M"}, {"en": "1.178 M", "hi": "1.178 M"}]}, {"id": "chemistry-coordination-compounds_Q100", "difficulty": "hard", "question": {"en": "[JEE Main] For an atomic orbital with principal quantum number n = 2 and azimuthal l = 0, radial and angular nodes are:", "hi": "[JEE Main] क्वांटम संख्या n = 2 और l = 0 वाले परमाणु कक्षक में त्रिज्यीय व कोणीय नोड्स हैं:"}, "options": [{"en": "1 radial, 0 angular", "hi": "1 radial, 0 angular"}, {"en": "1 radial, 0 angular (alt 1)", "hi": "1 radial, 0 angular (alt 1)"}, {"en": "2 radial, 0 angular", "hi": "2 radial, 0 angular"}, {"en": "0 radial, 1 angular", "hi": "0 radial, 1 angular"}]}, {"id": "chemistry-coordination-compounds_Q101", "difficulty": "hard", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 3.68 and pK_a2 = 12.26. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 3.68 व pK_a2 = 12.26 है। विलयन का pH होगा:"}, "options": [{"en": "7.97", "hi": "7.97"}, {"en": "12.26", "hi": "12.26"}, {"en": "6.77", "hi": "6.77"}, {"en": "3.68", "hi": "3.68"}]}, {"id": "chemistry-coordination-compounds_Q102", "difficulty": "hard", "question": {"en": "[JEE Adv] 2 mol monatomic ideal gas goes reversibly from 347 K to 790 K with volume expanding 6×. ΔS/R equals:", "hi": "[JEE Adv] 2 मोल एकपरमाण्विक आदर्श गैस 347 K से 790 K तक फैलती है (आयतन 6 गुना)। ΔS/R है:"}, "options": [{"en": "3.026", "hi": "3.026"}, {"en": "3.584", "hi": "3.584"}, {"en": "6.052", "hi": "6.052"}, {"en": "7.552", "hi": "7.552"}]}, {"id": "chemistry-coordination-compounds_Q103", "difficulty": "hard", "question": {"en": "[JEE Adv] At 298 K, cell with n = 1 electrons has E° = 1.49 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 1 वाले सेल का E° = 1.49 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "50.6", "hi": "50.6"}, {"en": "29.8", "hi": "29.8"}, {"en": "25.3", "hi": "25.3"}, {"en": "12.7", "hi": "12.7"}]}, {"id": "chemistry-coordination-compounds_Q104", "difficulty": "hard", "question": {"en": "[Olympiad] Electrolyte AB₂ dissociates 55% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB₂ जल में 55% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "3.0", "hi": "3.0"}, {"en": "1.7", "hi": "1.7"}, {"en": "2.1", "hi": "2.1"}, {"en": "1.55", "hi": "1.55"}]}, {"id": "chemistry-coordination-compounds_Q105", "difficulty": "hard", "question": {"en": "[JEE Main] Mixing 346 mL of 2.37 M HCl with 370 mL of 0.7 M HCl yields final molarity:", "hi": "[JEE Main] 346 mL, 2.37 M HCl को 370 mL, 0.7 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "1.757 M", "hi": "1.757 M"}, {"en": "1.507 M", "hi": "1.507 M"}, {"en": "1.535 M", "hi": "1.535 M"}, {"en": "0.904 M", "hi": "0.904 M"}]}, {"id": "chemistry-coordination-compounds_Q106", "difficulty": "hard", "question": {"en": "[JEE Main] For an atomic orbital with principal quantum number n = 8 and azimuthal l = 2, radial and angular nodes are:", "hi": "[JEE Main] क्वांटम संख्या n = 8 और l = 2 वाले परमाणु कक्षक में त्रिज्यीय व कोणीय नोड्स हैं:"}, "options": [{"en": "8 radial, 2 angular", "hi": "8 radial, 2 angular"}, {"en": "6 radial, 2 angular", "hi": "6 radial, 2 angular"}, {"en": "2 radial, 5 angular", "hi": "2 radial, 5 angular"}, {"en": "5 radial, 2 angular", "hi": "5 radial, 2 angular"}]}, {"id": "chemistry-coordination-compounds_Q107", "difficulty": "hard", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 6.5 and pK_a2 = 8.22. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 6.5 व pK_a2 = 8.22 है। विलयन का pH होगा:"}, "options": [{"en": "8.22", "hi": "8.22"}, {"en": "7.36", "hi": "7.36"}, {"en": "6.5", "hi": "6.5"}, {"en": "6.16", "hi": "6.16"}]}, {"id": "chemistry-coordination-compounds_Q108", "difficulty": "hard", "question": {"en": "[JEE Adv] 6 mol monatomic ideal gas goes reversibly from 346 K to 538 K with volume expanding 6×. ΔS/R equals:", "hi": "[JEE Adv] 6 मोल एकपरमाण्विक आदर्श गैस 346 K से 538 K तक फैलती है (आयतन 6 गुना)। ΔS/R है:"}, "options": [{"en": "14.723", "hi": "14.723"}, {"en": "16.223", "hi": "16.223"}, {"en": "10.751", "hi": "10.751"}, {"en": "7.362", "hi": "7.362"}]}, {"id": "chemistry-coordination-compounds_Q109", "difficulty": "hard", "question": {"en": "[JEE Adv] At 298 K, cell with n = 1 electrons has E° = 0.88 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 1 वाले सेल का E° = 0.88 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "7.5", "hi": "7.5"}, {"en": "29.8", "hi": "29.8"}, {"en": "19.4", "hi": "19.4"}, {"en": "14.9", "hi": "14.9"}]}, {"id": "chemistry-coordination-compounds_Q110", "difficulty": "hard", "question": {"en": "[Olympiad] Electrolyte AB₃ dissociates 63% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB₃ जल में 63% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "1.63", "hi": "1.63"}, {"en": "4.0", "hi": "4.0"}, {"en": "2.89", "hi": "2.89"}, {"en": "2.49", "hi": "2.49"}]}, {"id": "chemistry-coordination-compounds_Q111", "difficulty": "hard", "question": {"en": "[JEE Main] Mixing 355 mL of 1.57 M HCl with 75 mL of 2.13 M HCl yields final molarity:", "hi": "[JEE Main] 355 mL, 1.57 M HCl को 75 mL, 2.13 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "1.918 M", "hi": "1.918 M"}, {"en": "1.668 M", "hi": "1.668 M"}, {"en": "1.001 M", "hi": "1.001 M"}, {"en": "1.85 M", "hi": "1.85 M"}]}, {"id": "chemistry-coordination-compounds_Q112", "difficulty": "hard", "question": {"en": "[JEE Main] For an atomic orbital with principal quantum number n = 5 and azimuthal l = 0, radial and angular nodes are:", "hi": "[JEE Main] क्वांटम संख्या n = 5 और l = 0 वाले परमाणु कक्षक में त्रिज्यीय व कोणीय नोड्स हैं:"}, "options": [{"en": "4 radial, 0 angular (alt 1)", "hi": "4 radial, 0 angular (alt 1)"}, {"en": "0 radial, 4 angular", "hi": "0 radial, 4 angular"}, {"en": "5 radial, 0 angular", "hi": "5 radial, 0 angular"}, {"en": "4 radial, 0 angular", "hi": "4 radial, 0 angular"}]}, {"id": "chemistry-coordination-compounds_Q113", "difficulty": "hard", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 6.57 and pK_a2 = 11.74. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 6.57 व pK_a2 = 11.74 है। विलयन का pH होगा:"}, "options": [{"en": "9.16", "hi": "9.16"}, {"en": "7.96", "hi": "7.96"}, {"en": "6.57", "hi": "6.57"}, {"en": "11.74", "hi": "11.74"}]}, {"id": "chemistry-coordination-compounds_Q114", "difficulty": "hard", "question": {"en": "[JEE Adv] 1 mol monatomic ideal gas goes reversibly from 311 K to 707 K with volume expanding 3×. ΔS/R equals:", "hi": "[JEE Adv] 1 मोल एकपरमाण्विक आदर्श गैस 311 K से 707 K तक फैलती है (आयतन 3 गुना)। ΔS/R है:"}, "options": [{"en": "1.099", "hi": "1.099"}, {"en": "1.165", "hi": "1.165"}, {"en": "2.33", "hi": "2.33"}, {"en": "3.83", "hi": "3.83"}]}, {"id": "chemistry-coordination-compounds_Q115", "difficulty": "hard", "question": {"en": "[JEE Adv] At 298 K, cell with n = 3 electrons has E° = 0.94 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 3 वाले सेल का E° = 0.94 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "52.3", "hi": "52.3"}, {"en": "95.6", "hi": "95.6"}, {"en": "23.9", "hi": "23.9"}, {"en": "47.8", "hi": "47.8"}]}, {"id": "chemistry-coordination-compounds_Q116", "difficulty": "hard", "question": {"en": "[Olympiad] Electrolyte AB dissociates 71% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB जल में 71% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "1.31", "hi": "1.31"}, {"en": "1.71", "hi": "1.71"}, {"en": "2.0", "hi": "2.0"}, {"en": "2.42", "hi": "2.42"}]}, {"id": "chemistry-coordination-compounds_Q117", "difficulty": "hard", "question": {"en": "[JEE Main] Mixing 472 mL of 2.33 M HCl with 60 mL of 0.89 M HCl yields final molarity:", "hi": "[JEE Main] 472 mL, 2.33 M HCl को 60 mL, 0.89 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "2.418 M", "hi": "2.418 M"}, {"en": "2.168 M", "hi": "2.168 M"}, {"en": "1.301 M", "hi": "1.301 M"}, {"en": "1.61 M", "hi": "1.61 M"}]}, {"id": "chemistry-coordination-compounds_Q118", "difficulty": "hard", "question": {"en": "[JEE Main] For an atomic orbital with principal quantum number n = 5 and azimuthal l = 3, radial and angular nodes are:", "hi": "[JEE Main] क्वांटम संख्या n = 5 और l = 3 वाले परमाणु कक्षक में त्रिज्यीय व कोणीय नोड्स हैं:"}, "options": [{"en": "2 radial, 3 angular", "hi": "2 radial, 3 angular"}, {"en": "3 radial, 1 angular", "hi": "3 radial, 1 angular"}, {"en": "1 radial, 3 angular", "hi": "1 radial, 3 angular"}, {"en": "5 radial, 3 angular", "hi": "5 radial, 3 angular"}]}, {"id": "chemistry-coordination-compounds_Q119", "difficulty": "hard", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 5.82 and pK_a2 = 10.54. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 5.82 व pK_a2 = 10.54 है। विलयन का pH होगा:"}, "options": [{"en": "10.54", "hi": "10.54"}, {"en": "5.82", "hi": "5.82"}, {"en": "6.98", "hi": "6.98"}, {"en": "8.18", "hi": "8.18"}]}, {"id": "chemistry-coordination-compounds_Q120", "difficulty": "hard", "question": {"en": "[JEE Adv] 1 mol monatomic ideal gas goes reversibly from 396 K to 645 K with volume expanding 4×. ΔS/R equals:", "hi": "[JEE Adv] 1 मोल एकपरमाण्विक आदर्श गैस 396 K से 645 K तक फैलती है (आयतन 4 गुना)। ΔS/R है:"}, "options": [{"en": "2.118", "hi": "2.118"}, {"en": "1.059", "hi": "1.059"}, {"en": "3.618", "hi": "3.618"}, {"en": "1.386", "hi": "1.386"}]}, {"id": "chemistry-coordination-compounds_Q121", "difficulty": "hard", "question": {"en": "[JEE Adv] At 298 K, cell with n = 1 electrons has E° = 1.68 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 1 वाले सेल का E° = 1.68 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "57.0", "hi": "57.0"}, {"en": "33.0", "hi": "33.0"}, {"en": "14.2", "hi": "14.2"}, {"en": "28.5", "hi": "28.5"}]}, {"id": "chemistry-coordination-compounds_Q122", "difficulty": "hard", "question": {"en": "[Olympiad] Electrolyte AB₃ dissociates 32% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB₃ जल में 32% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "1.56", "hi": "1.56"}, {"en": "1.96", "hi": "1.96"}, {"en": "4.0", "hi": "4.0"}, {"en": "1.32", "hi": "1.32"}]}, {"id": "chemistry-coordination-compounds_Q123", "difficulty": "hard", "question": {"en": "[JEE Main] Mixing 451 mL of 0.96 M HCl with 419 mL of 0.9 M HCl yields final molarity:", "hi": "[JEE Main] 451 mL, 0.96 M HCl को 419 mL, 0.9 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "0.93 M", "hi": "0.93 M"}, {"en": "0.931 M", "hi": "0.931 M"}, {"en": "0.559 M", "hi": "0.559 M"}, {"en": "1.181 M", "hi": "1.181 M"}]}, {"id": "chemistry-coordination-compounds_Q124", "difficulty": "hard", "question": {"en": "[JEE Main] For an atomic orbital with principal quantum number n = 6 and azimuthal l = 2, radial and angular nodes are:", "hi": "[JEE Main] क्वांटम संख्या n = 6 और l = 2 वाले परमाणु कक्षक में त्रिज्यीय व कोणीय नोड्स हैं:"}, "options": [{"en": "6 radial, 2 angular", "hi": "6 radial, 2 angular"}, {"en": "2 radial, 3 angular", "hi": "2 radial, 3 angular"}, {"en": "4 radial, 2 angular", "hi": "4 radial, 2 angular"}, {"en": "3 radial, 2 angular", "hi": "3 radial, 2 angular"}]}, {"id": "chemistry-coordination-compounds_Q125", "difficulty": "hard", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 5.84 and pK_a2 = 10.02. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 5.84 व pK_a2 = 10.02 है। विलयन का pH होगा:"}, "options": [{"en": "7.93", "hi": "7.93"}, {"en": "10.02", "hi": "10.02"}, {"en": "6.73", "hi": "6.73"}, {"en": "5.84", "hi": "5.84"}]}, {"id": "chemistry-coordination-compounds_Q126", "difficulty": "hard", "question": {"en": "[JEE Adv] 3 mol monatomic ideal gas goes reversibly from 365 K to 853 K with volume expanding 5×. ΔS/R equals:", "hi": "[JEE Adv] 3 मोल एकपरमाण्विक आदर्श गैस 365 K से 853 K तक फैलती है (आयतन 5 गुना)। ΔS/R है:"}, "options": [{"en": "8.648", "hi": "8.648"}, {"en": "4.324", "hi": "4.324"}, {"en": "4.828", "hi": "4.828"}, {"en": "10.148", "hi": "10.148"}]}, {"id": "chemistry-coordination-compounds_Q127", "difficulty": "hard", "question": {"en": "[JEE Adv] At 298 K, cell with n = 3 electrons has E° = 1.23 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 3 वाले सेल का E° = 1.23 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "62.5", "hi": "62.5"}, {"en": "67.0", "hi": "67.0"}, {"en": "31.2", "hi": "31.2"}, {"en": "125.0", "hi": "125.0"}]}, {"id": "chemistry-coordination-compounds_Q128", "difficulty": "hard", "question": {"en": "[Olympiad] Electrolyte AB₃ dissociates 34% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB₃ जल में 34% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "2.02", "hi": "2.02"}, {"en": "4.0", "hi": "4.0"}, {"en": "1.34", "hi": "1.34"}, {"en": "1.62", "hi": "1.62"}]}, {"id": "chemistry-coordination-compounds_Q129", "difficulty": "hard", "question": {"en": "[JEE Main] Mixing 93 mL of 1.36 M HCl with 287 mL of 2.2 M HCl yields final molarity:", "hi": "[JEE Main] 93 mL, 1.36 M HCl को 287 mL, 2.2 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "1.994 M", "hi": "1.994 M"}, {"en": "1.78 M", "hi": "1.78 M"}, {"en": "1.196 M", "hi": "1.196 M"}, {"en": "2.244 M", "hi": "2.244 M"}]}, {"id": "chemistry-coordination-compounds_Q130", "difficulty": "hard", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 3.11 and pK_a2 = 11.15. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 3.11 व pK_a2 = 11.15 है। विलयन का pH होगा:"}, "options": [{"en": "7.13", "hi": "7.13"}, {"en": "3.11", "hi": "3.11"}, {"en": "11.15", "hi": "11.15"}, {"en": "5.93", "hi": "5.93"}]}, {"id": "chemistry-coordination-compounds_Q131", "difficulty": "hard", "question": {"en": "[JEE Adv] 4 mol monatomic ideal gas goes reversibly from 338 K to 530 K with volume expanding 4×. ΔS/R equals:", "hi": "[JEE Adv] 4 मोल एकपरमाण्विक आदर्श गैस 338 K से 530 K तक फैलती है (आयतन 4 गुना)। ΔS/R है:"}, "options": [{"en": "5.545", "hi": "5.545"}, {"en": "8.244", "hi": "8.244"}, {"en": "4.122", "hi": "4.122"}, {"en": "9.744", "hi": "9.744"}]}, {"id": "chemistry-coordination-compounds_Q132", "difficulty": "hard", "question": {"en": "[JEE Adv] At 298 K, cell with n = 2 electrons has E° = 0.31 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 2 वाले सेल का E° = 0.31 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "21.0", "hi": "21.0"}, {"en": "5.2", "hi": "5.2"}, {"en": "15.0", "hi": "15.0"}, {"en": "10.5", "hi": "10.5"}]}, {"id": "chemistry-coordination-compounds_Q133", "difficulty": "hard", "question": {"en": "[Olympiad] Electrolyte AB₂ dissociates 23% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB₂ जल में 23% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "1.06", "hi": "1.06"}, {"en": "3.0", "hi": "3.0"}, {"en": "1.23", "hi": "1.23"}, {"en": "1.46", "hi": "1.46"}]}, {"id": "chemistry-coordination-compounds_Q134", "difficulty": "hard", "question": {"en": "[JEE Main] Mixing 425 mL of 2.22 M HCl with 465 mL of 2.3 M HCl yields final molarity:", "hi": "[JEE Main] 425 mL, 2.22 M HCl को 465 mL, 2.3 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "2.512 M", "hi": "2.512 M"}, {"en": "2.26 M", "hi": "2.26 M"}, {"en": "1.357 M", "hi": "1.357 M"}, {"en": "2.262 M", "hi": "2.262 M"}]}, {"id": "chemistry-coordination-compounds_Q135", "difficulty": "hard", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 5.21 and pK_a2 = 10.51. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 5.21 व pK_a2 = 10.51 है। विलयन का pH होगा:"}, "options": [{"en": "5.21", "hi": "5.21"}, {"en": "7.86", "hi": "7.86"}, {"en": "6.66", "hi": "6.66"}, {"en": "10.51", "hi": "10.51"}]}, {"id": "chemistry-coordination-compounds_Q136", "difficulty": "hard", "question": {"en": "[JEE Adv] 2 mol monatomic ideal gas goes reversibly from 345 K to 880 K with volume expanding 4×. ΔS/R equals:", "hi": "[JEE Adv] 2 मोल एकपरमाण्विक आदर्श गैस 345 K से 880 K तक फैलती है (आयतन 4 गुना)। ΔS/R है:"}, "options": [{"en": "7.082", "hi": "7.082"}, {"en": "5.582", "hi": "5.582"}, {"en": "2.791", "hi": "2.791"}, {"en": "2.773", "hi": "2.773"}]}, {"id": "chemistry-coordination-compounds_Q137", "difficulty": "hard", "question": {"en": "[JEE Adv] At 298 K, cell with n = 3 electrons has E° = 1.15 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 3 वाले सेल का E° = 1.15 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "58.5", "hi": "58.5"}, {"en": "117.0", "hi": "117.0"}, {"en": "63.0", "hi": "63.0"}, {"en": "29.2", "hi": "29.2"}]}, {"id": "chemistry-coordination-compounds_Q138", "difficulty": "hard", "question": {"en": "[Olympiad] Electrolyte AB dissociates 42% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB जल में 42% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "1.84", "hi": "1.84"}, {"en": "1.42", "hi": "1.42"}, {"en": "1.02", "hi": "1.02"}, {"en": "2.0", "hi": "2.0"}]}, {"id": "chemistry-coordination-compounds_Q139", "difficulty": "hard", "question": {"en": "[JEE Main] Mixing 450 mL of 0.36 M HCl with 309 mL of 1.5 M HCl yields final molarity:", "hi": "[JEE Main] 450 mL, 0.36 M HCl को 309 mL, 1.5 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "0.824 M", "hi": "0.824 M"}, {"en": "0.494 M", "hi": "0.494 M"}, {"en": "1.074 M", "hi": "1.074 M"}, {"en": "0.93 M", "hi": "0.93 M"}]}, {"id": "chemistry-coordination-compounds_Q140", "difficulty": "hard", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 2.72 and pK_a2 = 8.88. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 2.72 व pK_a2 = 8.88 है। विलयन का pH होगा:"}, "options": [{"en": "2.72", "hi": "2.72"}, {"en": "5.8", "hi": "5.8"}, {"en": "8.88", "hi": "8.88"}, {"en": "4.6", "hi": "4.6"}]}, {"id": "chemistry-coordination-compounds_Q141", "difficulty": "hard", "question": {"en": "[JEE Adv] 3 mol monatomic ideal gas goes reversibly from 306 K to 868 K with volume expanding 2×. ΔS/R equals:", "hi": "[JEE Adv] 3 मोल एकपरमाण्विक आदर्श गैस 306 K से 868 K तक फैलती है (आयतन 2 गुना)। ΔS/R है:"}, "options": [{"en": "6.771", "hi": "6.771"}, {"en": "3.385", "hi": "3.385"}, {"en": "8.271", "hi": "8.271"}, {"en": "2.079", "hi": "2.079"}]}, {"id": "chemistry-coordination-compounds_Q142", "difficulty": "hard", "question": {"en": "[JEE Adv] At 298 K, cell with n = 2 electrons has E° = 1.64 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 2 वाले सेल का E° = 1.64 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "55.6", "hi": "55.6"}, {"en": "111.2", "hi": "111.2"}, {"en": "60.1", "hi": "60.1"}, {"en": "27.8", "hi": "27.8"}]}, {"id": "chemistry-coordination-compounds_Q143", "difficulty": "hard", "question": {"en": "[Olympiad] Electrolyte AB₃ dissociates 23% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB₃ जल में 23% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "4.0", "hi": "4.0"}, {"en": "1.29", "hi": "1.29"}, {"en": "1.69", "hi": "1.69"}, {"en": "1.23", "hi": "1.23"}]}, {"id": "chemistry-coordination-compounds_Q144", "difficulty": "hard", "question": {"en": "[JEE Main] Mixing 110 mL of 1.47 M HCl with 185 mL of 1.32 M HCl yields final molarity:", "hi": "[JEE Main] 110 mL, 1.47 M HCl को 185 mL, 1.32 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "1.395 M", "hi": "1.395 M"}, {"en": "1.626 M", "hi": "1.626 M"}, {"en": "0.826 M", "hi": "0.826 M"}, {"en": "1.376 M", "hi": "1.376 M"}]}, {"id": "chemistry-coordination-compounds_Q145", "difficulty": "hard", "question": {"en": "[JEE Main] For an atomic orbital with principal quantum number n = 7 and azimuthal l = 5, radial and angular nodes are:", "hi": "[JEE Main] क्वांटम संख्या n = 7 और l = 5 वाले परमाणु कक्षक में त्रिज्यीय व कोणीय नोड्स हैं:"}, "options": [{"en": "2 radial, 5 angular", "hi": "2 radial, 5 angular"}, {"en": "7 radial, 5 angular", "hi": "7 radial, 5 angular"}, {"en": "5 radial, 1 angular", "hi": "5 radial, 1 angular"}, {"en": "1 radial, 5 angular", "hi": "1 radial, 5 angular"}]}, {"id": "chemistry-coordination-compounds_Q146", "difficulty": "hard", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 4.54 and pK_a2 = 10.97. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 4.54 व pK_a2 = 10.97 है। विलयन का pH होगा:"}, "options": [{"en": "4.54", "hi": "4.54"}, {"en": "7.76", "hi": "7.76"}, {"en": "6.56", "hi": "6.56"}, {"en": "10.97", "hi": "10.97"}]}, {"id": "chemistry-coordination-compounds_Q147", "difficulty": "hard", "question": {"en": "[JEE Adv] 5 mol monatomic ideal gas goes reversibly from 428 K to 502 K with volume expanding 7×. ΔS/R equals:", "hi": "[JEE Adv] 5 मोल एकपरमाण्विक आदर्श गैस 428 K से 502 K तक फैलती है (आयतन 7 गुना)। ΔS/R है:"}, "options": [{"en": "5.463", "hi": "5.463"}, {"en": "12.426", "hi": "12.426"}, {"en": "10.926", "hi": "10.926"}, {"en": "9.73", "hi": "9.73"}]}, {"id": "chemistry-coordination-compounds_Q148", "difficulty": "hard", "question": {"en": "[JEE Adv] At 298 K, cell with n = 1 electrons has E° = 0.39 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 1 वाले सेल का E° = 0.39 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "13.2", "hi": "13.2"}, {"en": "3.3", "hi": "3.3"}, {"en": "11.1", "hi": "11.1"}, {"en": "6.6", "hi": "6.6"}]}, {"id": "chemistry-coordination-compounds_Q149", "difficulty": "hard", "question": {"en": "[Olympiad] Electrolyte AB₃ dissociates 52% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB₃ जल में 52% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "2.56", "hi": "2.56"}, {"en": "4.0", "hi": "4.0"}, {"en": "2.16", "hi": "2.16"}, {"en": "1.52", "hi": "1.52"}]}, {"id": "chemistry-coordination-compounds_Q150", "difficulty": "hard", "question": {"en": "[JEE Main] Mixing 267 mL of 1.42 M HCl with 190 mL of 1.13 M HCl yields final molarity:", "hi": "[JEE Main] 267 mL, 1.42 M HCl को 190 mL, 1.13 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "1.275 M", "hi": "1.275 M"}, {"en": "0.779 M", "hi": "0.779 M"}, {"en": "1.299 M", "hi": "1.299 M"}, {"en": "1.549 M", "hi": "1.549 M"}]}, {"id": "chemistry-coordination-compounds_Q151", "difficulty": "hard", "question": {"en": "[JEE Main] For an atomic orbital with principal quantum number n = 6 and azimuthal l = 4, radial and angular nodes are:", "hi": "[JEE Main] क्वांटम संख्या n = 6 और l = 4 वाले परमाणु कक्षक में त्रिज्यीय व कोणीय नोड्स हैं:"}, "options": [{"en": "4 radial, 1 angular", "hi": "4 radial, 1 angular"}, {"en": "6 radial, 4 angular", "hi": "6 radial, 4 angular"}, {"en": "1 radial, 4 angular", "hi": "1 radial, 4 angular"}, {"en": "2 radial, 4 angular", "hi": "2 radial, 4 angular"}]}, {"id": "chemistry-coordination-compounds_Q152", "difficulty": "hard", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 6.02 and pK_a2 = 9.99. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 6.02 व pK_a2 = 9.99 है। विलयन का pH होगा:"}, "options": [{"en": "9.99", "hi": "9.99"}, {"en": "6.8", "hi": "6.8"}, {"en": "6.02", "hi": "6.02"}, {"en": "8.0", "hi": "8.0"}]}, {"id": "chemistry-coordination-compounds_Q153", "difficulty": "hard", "question": {"en": "[JEE Adv] 6 mol monatomic ideal gas goes reversibly from 251 K to 625 K with volume expanding 3×. ΔS/R equals:", "hi": "[JEE Adv] 6 मोल एकपरमाण्विक आदर्श गैस 251 K से 625 K तक फैलती है (आयतन 3 गुना)। ΔS/R है:"}, "options": [{"en": "7.401", "hi": "7.401"}, {"en": "14.802", "hi": "14.802"}, {"en": "6.592", "hi": "6.592"}, {"en": "16.302", "hi": "16.302"}]}, {"id": "chemistry-coordination-compounds_Q154", "difficulty": "hard", "question": {"en": "[JEE Adv] At 298 K, cell with n = 1 electrons has E° = 1.71 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 1 वाले सेल का E° = 1.71 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "14.5", "hi": "14.5"}, {"en": "33.5", "hi": "33.5"}, {"en": "58.0", "hi": "58.0"}, {"en": "29.0", "hi": "29.0"}]}, {"id": "chemistry-coordination-compounds_Q155", "difficulty": "hard", "question": {"en": "[JEE Main] Mixing 259 mL of 0.22 M HCl with 271 mL of 0.63 M HCl yields final molarity:", "hi": "[JEE Main] 259 mL, 0.22 M HCl को 271 mL, 0.63 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "0.258 M", "hi": "0.258 M"}, {"en": "0.425 M", "hi": "0.425 M"}, {"en": "0.68 M", "hi": "0.68 M"}, {"en": "0.43 M", "hi": "0.43 M"}]}, {"id": "chemistry-coordination-compounds_Q156", "difficulty": "hard", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 3.98 and pK_a2 = 8.65. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 3.98 व pK_a2 = 8.65 है। विलयन का pH होगा:"}, "options": [{"en": "6.32", "hi": "6.32"}, {"en": "5.12", "hi": "5.12"}, {"en": "8.65", "hi": "8.65"}, {"en": "3.98", "hi": "3.98"}]}, {"id": "chemistry-coordination-compounds_Q157", "difficulty": "hard", "question": {"en": "[JEE Adv] 3 mol monatomic ideal gas goes reversibly from 421 K to 560 K with volume expanding 4×. ΔS/R equals:", "hi": "[JEE Adv] 3 मोल एकपरमाण्विक आदर्श गैस 421 K से 560 K तक फैलती है (आयतन 4 गुना)। ΔS/R है:"}, "options": [{"en": "2.721", "hi": "2.721"}, {"en": "6.943", "hi": "6.943"}, {"en": "4.159", "hi": "4.159"}, {"en": "5.443", "hi": "5.443"}]}, {"id": "chemistry-coordination-compounds_Q158", "difficulty": "hard", "question": {"en": "[JEE Adv] At 298 K, cell with n = 3 electrons has E° = 1.44 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 3 वाले सेल का E° = 1.44 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "73.2", "hi": "73.2"}, {"en": "77.7", "hi": "77.7"}, {"en": "36.6", "hi": "36.6"}, {"en": "146.4", "hi": "146.4"}]}, {"id": "chemistry-coordination-compounds_Q159", "difficulty": "hard", "question": {"en": "[Olympiad] Electrolyte AB₃ dissociates 86% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB₃ जल में 86% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "3.58", "hi": "3.58"}, {"en": "1.86", "hi": "1.86"}, {"en": "4.0", "hi": "4.0"}, {"en": "3.18", "hi": "3.18"}]}, {"id": "chemistry-coordination-compounds_Q160", "difficulty": "hard", "question": {"en": "[JEE Main] Mixing 166 mL of 1.84 M HCl with 167 mL of 1.32 M HCl yields final molarity:", "hi": "[JEE Main] 166 mL, 1.84 M HCl को 167 mL, 1.32 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "1.579 M", "hi": "1.579 M"}, {"en": "1.58 M", "hi": "1.58 M"}, {"en": "1.829 M", "hi": "1.829 M"}, {"en": "0.947 M", "hi": "0.947 M"}]}, {"id": "chemistry-coordination-compounds_Q161", "difficulty": "hard", "question": {"en": "[JEE Main] For an atomic orbital with principal quantum number n = 5 and azimuthal l = 4, radial and angular nodes are:", "hi": "[JEE Main] क्वांटम संख्या n = 5 और l = 4 वाले परमाणु कक्षक में त्रिज्यीय व कोणीय नोड्स हैं:"}, "options": [{"en": "1 radial, 4 angular", "hi": "1 radial, 4 angular"}, {"en": "4 radial, 0 angular", "hi": "4 radial, 0 angular"}, {"en": "5 radial, 4 angular", "hi": "5 radial, 4 angular"}, {"en": "0 radial, 4 angular", "hi": "0 radial, 4 angular"}]}, {"id": "chemistry-coordination-compounds_Q162", "difficulty": "hard", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 4.87 and pK_a2 = 9.29. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 4.87 व pK_a2 = 9.29 है। विलयन का pH होगा:"}, "options": [{"en": "5.88", "hi": "5.88"}, {"en": "7.08", "hi": "7.08"}, {"en": "4.87", "hi": "4.87"}, {"en": "9.29", "hi": "9.29"}]}, {"id": "chemistry-coordination-compounds_Q163", "difficulty": "hard", "question": {"en": "[JEE Adv] 4 mol monatomic ideal gas goes reversibly from 439 K to 867 K with volume expanding 6×. ΔS/R equals:", "hi": "[JEE Adv] 4 मोल एकपरमाण्विक आदर्श गैस 439 K से 867 K तक फैलती है (आयतन 6 गुना)। ΔS/R है:"}, "options": [{"en": "5.625", "hi": "5.625"}, {"en": "12.75", "hi": "12.75"}, {"en": "11.25", "hi": "11.25"}, {"en": "7.167", "hi": "7.167"}]}, {"id": "chemistry-coordination-compounds_Q164", "difficulty": "hard", "question": {"en": "[JEE Adv] At 298 K, cell with n = 2 electrons has E° = 1.85 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 2 वाले सेल का E° = 1.85 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "31.4", "hi": "31.4"}, {"en": "62.7", "hi": "62.7"}, {"en": "125.4", "hi": "125.4"}, {"en": "67.2", "hi": "67.2"}]}, {"id": "chemistry-coordination-compounds_Q165", "difficulty": "hard", "question": {"en": "[Olympiad] Electrolyte AB₂ dissociates 59% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB₂ जल में 59% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "1.78", "hi": "1.78"}, {"en": "2.18", "hi": "2.18"}, {"en": "1.59", "hi": "1.59"}, {"en": "3.0", "hi": "3.0"}]}, {"id": "chemistry-coordination-compounds_Q166", "difficulty": "hard", "question": {"en": "[JEE Main] Mixing 421 mL of 0.95 M HCl with 141 mL of 2.2 M HCl yields final molarity:", "hi": "[JEE Main] 421 mL, 0.95 M HCl को 141 mL, 2.2 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "1.575 M", "hi": "1.575 M"}, {"en": "1.264 M", "hi": "1.264 M"}, {"en": "0.758 M", "hi": "0.758 M"}, {"en": "1.514 M", "hi": "1.514 M"}]}, {"id": "chemistry-coordination-compounds_Q167", "difficulty": "hard", "question": {"en": "[JEE Main] For an atomic orbital with principal quantum number n = 7 and azimuthal l = 1, radial and angular nodes are:", "hi": "[JEE Main] क्वांटम संख्या n = 7 और l = 1 वाले परमाणु कक्षक में त्रिज्यीय व कोणीय नोड्स हैं:"}, "options": [{"en": "1 radial, 5 angular", "hi": "1 radial, 5 angular"}, {"en": "5 radial, 1 angular", "hi": "5 radial, 1 angular"}, {"en": "7 radial, 1 angular", "hi": "7 radial, 1 angular"}, {"en": "6 radial, 1 angular", "hi": "6 radial, 1 angular"}]}, {"id": "chemistry-coordination-compounds_Q168", "difficulty": "hard", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 3.59 and pK_a2 = 10.41. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 3.59 व pK_a2 = 10.41 है। विलयन का pH होगा:"}, "options": [{"en": "5.8", "hi": "5.8"}, {"en": "7.0", "hi": "7.0"}, {"en": "3.59", "hi": "3.59"}, {"en": "10.41", "hi": "10.41"}]}, {"id": "chemistry-coordination-compounds_Q169", "difficulty": "hard", "question": {"en": "[JEE Adv] 6 mol monatomic ideal gas goes reversibly from 404 K to 742 K with volume expanding 3×. ΔS/R equals:", "hi": "[JEE Adv] 6 मोल एकपरमाण्विक आदर्श गैस 404 K से 742 K तक फैलती है (आयतन 3 गुना)। ΔS/R है:"}, "options": [{"en": "13.563", "hi": "13.563"}, {"en": "12.063", "hi": "12.063"}, {"en": "6.032", "hi": "6.032"}, {"en": "6.592", "hi": "6.592"}]}, {"id": "chemistry-coordination-compounds_Q170", "difficulty": "hard", "question": {"en": "[JEE Adv] At 298 K, cell with n = 3 electrons has E° = 1.31 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 3 वाले सेल का E° = 1.31 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "133.2", "hi": "133.2"}, {"en": "66.6", "hi": "66.6"}, {"en": "71.1", "hi": "71.1"}, {"en": "33.3", "hi": "33.3"}]}, {"id": "chemistry-coordination-compounds_Q171", "difficulty": "hard", "question": {"en": "[Olympiad] Electrolyte AB₂ dissociates 82% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB₂ जल में 82% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "1.82", "hi": "1.82"}, {"en": "3.0", "hi": "3.0"}, {"en": "2.64", "hi": "2.64"}, {"en": "2.24", "hi": "2.24"}]}, {"id": "chemistry-coordination-compounds_Q172", "difficulty": "hard", "question": {"en": "[JEE Main] Mixing 419 mL of 0.67 M HCl with 433 mL of 1.95 M HCl yields final molarity:", "hi": "[JEE Main] 419 mL, 0.67 M HCl को 433 mL, 1.95 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "1.31 M", "hi": "1.31 M"}, {"en": "1.321 M", "hi": "1.321 M"}, {"en": "1.571 M", "hi": "1.571 M"}, {"en": "0.793 M", "hi": "0.793 M"}]}, {"id": "chemistry-coordination-compounds_Q173", "difficulty": "hard", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 4.85 and pK_a2 = 11.08. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 4.85 व pK_a2 = 11.08 है। विलयन का pH होगा:"}, "options": [{"en": "6.76", "hi": "6.76"}, {"en": "4.85", "hi": "4.85"}, {"en": "7.96", "hi": "7.96"}, {"en": "11.08", "hi": "11.08"}]}, {"id": "chemistry-coordination-compounds_Q174", "difficulty": "hard", "question": {"en": "[JEE Adv] 4 mol monatomic ideal gas goes reversibly from 293 K to 816 K with volume expanding 5×. ΔS/R equals:", "hi": "[JEE Adv] 4 मोल एकपरमाण्विक आदर्श गैस 293 K से 816 K तक फैलती है (आयतन 5 गुना)। ΔS/R है:"}, "options": [{"en": "14.083", "hi": "14.083"}, {"en": "6.438", "hi": "6.438"}, {"en": "6.292", "hi": "6.292"}, {"en": "12.583", "hi": "12.583"}]}, {"id": "chemistry-coordination-compounds_Q175", "difficulty": "hard", "question": {"en": "[JEE Adv] At 298 K, cell with n = 1 electrons has E° = 0.26 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 1 वाले सेल का E° = 0.26 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "4.4", "hi": "4.4"}, {"en": "2.2", "hi": "2.2"}, {"en": "8.8", "hi": "8.8"}, {"en": "8.9", "hi": "8.9"}]}, {"id": "chemistry-coordination-compounds_Q176", "difficulty": "hard", "question": {"en": "[JEE Main] Mixing 138 mL of 0.5 M HCl with 213 mL of 0.3 M HCl yields final molarity:", "hi": "[JEE Main] 138 mL, 0.5 M HCl को 213 mL, 0.3 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "0.629 M", "hi": "0.629 M"}, {"en": "0.4 M", "hi": "0.4 M"}, {"en": "0.227 M", "hi": "0.227 M"}, {"en": "0.379 M", "hi": "0.379 M"}]}, {"id": "chemistry-coordination-compounds_Q177", "difficulty": "hard", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 3.17 and pK_a2 = 12.39. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 3.17 व pK_a2 = 12.39 है। विलयन का pH होगा:"}, "options": [{"en": "12.39", "hi": "12.39"}, {"en": "3.17", "hi": "3.17"}, {"en": "6.58", "hi": "6.58"}, {"en": "7.78", "hi": "7.78"}]}, {"id": "chemistry-coordination-compounds_Q178", "difficulty": "hard", "question": {"en": "[JEE Adv] 2 mol monatomic ideal gas goes reversibly from 437 K to 790 K with volume expanding 5×. ΔS/R equals:", "hi": "[JEE Adv] 2 मोल एकपरमाण्विक आदर्श गैस 437 K से 790 K तक फैलती है (आयतन 5 गुना)। ΔS/R है:"}, "options": [{"en": "6.495", "hi": "6.495"}, {"en": "2.498", "hi": "2.498"}, {"en": "3.219", "hi": "3.219"}, {"en": "4.995", "hi": "4.995"}]}, {"id": "chemistry-coordination-compounds_Q179", "difficulty": "hard", "question": {"en": "[JEE Adv] At 298 K, cell with n = 2 electrons has E° = 1.7 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 2 वाले सेल का E° = 1.7 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "57.6", "hi": "57.6"}, {"en": "28.8", "hi": "28.8"}, {"en": "62.1", "hi": "62.1"}, {"en": "115.2", "hi": "115.2"}]}, {"id": "chemistry-coordination-compounds_Q180", "difficulty": "hard", "question": {"en": "[Olympiad] Electrolyte AB dissociates 40% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB जल में 40% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "1.0", "hi": "1.0"}, {"en": "1.8", "hi": "1.8"}, {"en": "1.4", "hi": "1.4"}, {"en": "2.0", "hi": "2.0"}]}, {"id": "chemistry-coordination-compounds_Q181", "difficulty": "hard", "question": {"en": "[JEE Main] Mixing 329 mL of 2.41 M HCl with 384 mL of 2.26 M HCl yields final molarity:", "hi": "[JEE Main] 329 mL, 2.41 M HCl को 384 mL, 2.26 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "2.329 M", "hi": "2.329 M"}, {"en": "2.579 M", "hi": "2.579 M"}, {"en": "1.397 M", "hi": "1.397 M"}, {"en": "2.335 M", "hi": "2.335 M"}]}, {"id": "chemistry-coordination-compounds_Q182", "difficulty": "hard", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 6.07 and pK_a2 = 8.94. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 6.07 व pK_a2 = 8.94 है। विलयन का pH होगा:"}, "options": [{"en": "6.3", "hi": "6.3"}, {"en": "6.07", "hi": "6.07"}, {"en": "7.5", "hi": "7.5"}, {"en": "8.94", "hi": "8.94"}]}, {"id": "chemistry-coordination-compounds_Q183", "difficulty": "hard", "question": {"en": "[JEE Adv] 2 mol monatomic ideal gas goes reversibly from 405 K to 557 K with volume expanding 5×. ΔS/R equals:", "hi": "[JEE Adv] 2 मोल एकपरमाण्विक आदर्श गैस 405 K से 557 K तक फैलती है (आयतन 5 गुना)। ΔS/R है:"}, "options": [{"en": "2.087", "hi": "2.087"}, {"en": "5.675", "hi": "5.675"}, {"en": "4.175", "hi": "4.175"}, {"en": "3.219", "hi": "3.219"}]}, {"id": "chemistry-coordination-compounds_Q184", "difficulty": "hard", "question": {"en": "[JEE Adv] At 298 K, cell with n = 1 electrons has E° = 0.46 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 1 वाले सेल का E° = 0.46 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "7.8", "hi": "7.8"}, {"en": "12.3", "hi": "12.3"}, {"en": "15.6", "hi": "15.6"}, {"en": "3.9", "hi": "3.9"}]}, {"id": "chemistry-coordination-compounds_Q185", "difficulty": "hard", "question": {"en": "[Olympiad] Electrolyte AB₃ dissociates 62% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB₃ जल में 62% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "4.0", "hi": "4.0"}, {"en": "2.86", "hi": "2.86"}, {"en": "2.46", "hi": "2.46"}, {"en": "1.62", "hi": "1.62"}]}, {"id": "chemistry-coordination-compounds_Q186", "difficulty": "hard", "question": {"en": "[JEE Main] Mixing 316 mL of 0.97 M HCl with 121 mL of 1.56 M HCl yields final molarity:", "hi": "[JEE Main] 316 mL, 0.97 M HCl को 121 mL, 1.56 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "1.265 M", "hi": "1.265 M"}, {"en": "0.68 M", "hi": "0.68 M"}, {"en": "1.133 M", "hi": "1.133 M"}, {"en": "1.383 M", "hi": "1.383 M"}]}, {"id": "chemistry-coordination-compounds_Q187", "difficulty": "hard", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 3.03 and pK_a2 = 10.99. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 3.03 व pK_a2 = 10.99 है। विलयन का pH होगा:"}, "options": [{"en": "5.81", "hi": "5.81"}, {"en": "7.01", "hi": "7.01"}, {"en": "3.03", "hi": "3.03"}, {"en": "10.99", "hi": "10.99"}]}, {"id": "chemistry-coordination-compounds_Q188", "difficulty": "hard", "question": {"en": "[JEE Adv] 6 mol monatomic ideal gas goes reversibly from 361 K to 548 K with volume expanding 8×. ΔS/R equals:", "hi": "[JEE Adv] 6 मोल एकपरमाण्विक आदर्श गैस 361 K से 548 K तक फैलती है (आयतन 8 गुना)। ΔS/R है:"}, "options": [{"en": "12.477", "hi": "12.477"}, {"en": "17.733", "hi": "17.733"}, {"en": "8.117", "hi": "8.117"}, {"en": "16.233", "hi": "16.233"}]}, {"id": "chemistry-coordination-compounds_Q189", "difficulty": "hard", "question": {"en": "[JEE Adv] At 298 K, cell with n = 3 electrons has E° = 1.77 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 3 वाले सेल का E° = 1.77 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "90.0", "hi": "90.0"}, {"en": "45.0", "hi": "45.0"}, {"en": "180.0", "hi": "180.0"}, {"en": "94.5", "hi": "94.5"}]}, {"id": "chemistry-coordination-compounds_Q190", "difficulty": "hard", "question": {"en": "[JEE Main] Mixing 196 mL of 2.47 M HCl with 466 mL of 0.43 M HCl yields final molarity:", "hi": "[JEE Main] 196 mL, 2.47 M HCl को 466 mL, 0.43 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "1.45 M", "hi": "1.45 M"}, {"en": "0.62 M", "hi": "0.62 M"}, {"en": "1.034 M", "hi": "1.034 M"}, {"en": "1.284 M", "hi": "1.284 M"}]}, {"id": "chemistry-coordination-compounds_Q191", "difficulty": "hard", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 4.65 and pK_a2 = 12.2. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 4.65 व pK_a2 = 12.2 है। विलयन का pH होगा:"}, "options": [{"en": "8.43", "hi": "8.43"}, {"en": "4.65", "hi": "4.65"}, {"en": "12.2", "hi": "12.2"}, {"en": "7.23", "hi": "7.23"}]}, {"id": "chemistry-coordination-compounds_Q192", "difficulty": "hard", "question": {"en": "[JEE Adv] 1 mol monatomic ideal gas goes reversibly from 390 K to 565 K with volume expanding 2×. ΔS/R equals:", "hi": "[JEE Adv] 1 मोल एकपरमाण्विक आदर्श गैस 390 K से 565 K तक फैलती है (आयतन 2 गुना)। ΔS/R है:"}, "options": [{"en": "0.693", "hi": "0.693"}, {"en": "0.625", "hi": "0.625"}, {"en": "2.749", "hi": "2.749"}, {"en": "1.249", "hi": "1.249"}]}, {"id": "chemistry-coordination-compounds_Q193", "difficulty": "hard", "question": {"en": "[JEE Main] Mixing 414 mL of 0.89 M HCl with 377 mL of 0.39 M HCl yields final molarity:", "hi": "[JEE Main] 414 mL, 0.89 M HCl को 377 mL, 0.39 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "0.652 M", "hi": "0.652 M"}, {"en": "0.391 M", "hi": "0.391 M"}, {"en": "0.64 M", "hi": "0.64 M"}, {"en": "0.902 M", "hi": "0.902 M"}]}, {"id": "chemistry-coordination-compounds_Q194", "difficulty": "hard", "question": {"en": "[JEE Main] For an atomic orbital with principal quantum number n = 8 and azimuthal l = 7, radial and angular nodes are:", "hi": "[JEE Main] क्वांटम संख्या n = 8 और l = 7 वाले परमाणु कक्षक में त्रिज्यीय व कोणीय नोड्स हैं:"}, "options": [{"en": "8 radial, 7 angular", "hi": "8 radial, 7 angular"}, {"en": "7 radial, 0 angular", "hi": "7 radial, 0 angular"}, {"en": "1 radial, 7 angular", "hi": "1 radial, 7 angular"}, {"en": "0 radial, 7 angular", "hi": "0 radial, 7 angular"}]}, {"id": "chemistry-coordination-compounds_Q195", "difficulty": "hard", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 5.72 and pK_a2 = 9.37. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 5.72 व pK_a2 = 9.37 है। विलयन का pH होगा:"}, "options": [{"en": "6.34", "hi": "6.34"}, {"en": "5.72", "hi": "5.72"}, {"en": "7.54", "hi": "7.54"}, {"en": "9.37", "hi": "9.37"}]}, {"id": "chemistry-coordination-compounds_Q196", "difficulty": "hard", "question": {"en": "[JEE Adv] 4 mol monatomic ideal gas goes reversibly from 417 K to 756 K with volume expanding 2×. ΔS/R equals:", "hi": "[JEE Adv] 4 मोल एकपरमाण्विक आदर्श गैस 417 K से 756 K तक फैलती है (आयतन 2 गुना)। ΔS/R है:"}, "options": [{"en": "7.842", "hi": "7.842"}, {"en": "3.171", "hi": "3.171"}, {"en": "6.342", "hi": "6.342"}, {"en": "2.773", "hi": "2.773"}]}, {"id": "chemistry-coordination-compounds_Q197", "difficulty": "hard", "question": {"en": "[JEE Adv] At 298 K, cell with n = 2 electrons has E° = 0.47 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 2 वाले सेल का E° = 0.47 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "8.0", "hi": "8.0"}, {"en": "20.4", "hi": "20.4"}, {"en": "31.8", "hi": "31.8"}, {"en": "15.9", "hi": "15.9"}]}, {"id": "chemistry-coordination-compounds_Q198", "difficulty": "hard", "question": {"en": "[Olympiad] Electrolyte AB₃ dissociates 25% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB₃ जल में 25% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "1.25", "hi": "1.25"}, {"en": "4.0", "hi": "4.0"}, {"en": "1.75", "hi": "1.75"}, {"en": "1.35", "hi": "1.35"}]}, {"id": "chemistry-coordination-compounds_Q199", "difficulty": "hard", "question": {"en": "[JEE Main] Mixing 129 mL of 0.49 M HCl with 452 mL of 0.84 M HCl yields final molarity:", "hi": "[JEE Main] 129 mL, 0.49 M HCl को 452 mL, 0.84 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "0.665 M", "hi": "0.665 M"}, {"en": "0.762 M", "hi": "0.762 M"}, {"en": "1.012 M", "hi": "1.012 M"}, {"en": "0.457 M", "hi": "0.457 M"}]}, {"id": "chemistry-coordination-compounds_Q200", "difficulty": "hard", "question": {"en": "[JEE Main] For an atomic orbital with principal quantum number n = 6 and azimuthal l = 0, radial and angular nodes are:", "hi": "[JEE Main] क्वांटम संख्या n = 6 और l = 0 वाले परमाणु कक्षक में त्रिज्यीय व कोणीय नोड्स हैं:"}, "options": [{"en": "6 radial, 0 angular", "hi": "6 radial, 0 angular"}, {"en": "5 radial, 0 angular (alt 1)", "hi": "5 radial, 0 angular (alt 1)"}, {"en": "5 radial, 0 angular", "hi": "5 radial, 0 angular"}, {"en": "0 radial, 5 angular", "hi": "0 radial, 5 angular"}]}, {"id": "chemistry-coordination-compounds_Q201", "difficulty": "hard", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 4.86 and pK_a2 = 8.27. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 4.86 व pK_a2 = 8.27 है। विलयन का pH होगा:"}, "options": [{"en": "5.36", "hi": "5.36"}, {"en": "4.86", "hi": "4.86"}, {"en": "6.56", "hi": "6.56"}, {"en": "8.27", "hi": "8.27"}]}, {"id": "chemistry-coordination-compounds_Q202", "difficulty": "hard", "question": {"en": "[JEE Adv] 6 mol monatomic ideal gas goes reversibly from 329 K to 889 K with volume expanding 4×. ΔS/R equals:", "hi": "[JEE Adv] 6 मोल एकपरमाण्विक आदर्श गैस 329 K से 889 K तक फैलती है (आयतन 4 गुना)। ΔS/R है:"}, "options": [{"en": "17.264", "hi": "17.264"}, {"en": "8.318", "hi": "8.318"}, {"en": "18.764", "hi": "18.764"}, {"en": "8.632", "hi": "8.632"}]}, {"id": "chemistry-coordination-compounds_Q203", "difficulty": "hard", "question": {"en": "[JEE Adv] At 298 K, cell with n = 2 electrons has E° = 1.07 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 2 वाले सेल का E° = 1.07 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "36.3", "hi": "36.3"}, {"en": "40.8", "hi": "40.8"}, {"en": "18.1", "hi": "18.1"}, {"en": "72.6", "hi": "72.6"}]}, {"id": "chemistry-coordination-compounds_Q204", "difficulty": "hard", "question": {"en": "[Olympiad] Electrolyte AB₃ dissociates 29% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB₃ जल में 29% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "1.87", "hi": "1.87"}, {"en": "4.0", "hi": "4.0"}, {"en": "1.47", "hi": "1.47"}, {"en": "1.29", "hi": "1.29"}]}, {"id": "chemistry-coordination-compounds_Q205", "difficulty": "hard", "question": {"en": "[JEE Main] Mixing 162 mL of 1.51 M HCl with 86 mL of 0.89 M HCl yields final molarity:", "hi": "[JEE Main] 162 mL, 1.51 M HCl को 86 mL, 0.89 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "1.545 M", "hi": "1.545 M"}, {"en": "0.777 M", "hi": "0.777 M"}, {"en": "1.295 M", "hi": "1.295 M"}, {"en": "1.2 M", "hi": "1.2 M"}]}, {"id": "chemistry-coordination-compounds_Q206", "difficulty": "hard", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 2.6 and pK_a2 = 10.24. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 2.6 व pK_a2 = 10.24 है। विलयन का pH होगा:"}, "options": [{"en": "6.42", "hi": "6.42"}, {"en": "10.24", "hi": "10.24"}, {"en": "5.22", "hi": "5.22"}, {"en": "2.6", "hi": "2.6"}]}, {"id": "chemistry-coordination-compounds_Q207", "difficulty": "hard", "question": {"en": "[JEE Adv] 6 mol monatomic ideal gas goes reversibly from 393 K to 586 K with volume expanding 6×. ΔS/R equals:", "hi": "[JEE Adv] 6 मोल एकपरमाण्विक आदर्श गैस 393 K से 586 K तक फैलती है (आयतन 6 गुना)। ΔS/R है:"}, "options": [{"en": "15.846", "hi": "15.846"}, {"en": "7.173", "hi": "7.173"}, {"en": "14.346", "hi": "14.346"}, {"en": "10.751", "hi": "10.751"}]}, {"id": "chemistry-coordination-compounds_Q208", "difficulty": "hard", "question": {"en": "[JEE Adv] At 298 K, cell with n = 2 electrons has E° = 1.26 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 2 वाले सेल का E° = 1.26 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "21.4", "hi": "21.4"}, {"en": "42.7", "hi": "42.7"}, {"en": "47.2", "hi": "47.2"}, {"en": "85.4", "hi": "85.4"}]}, {"id": "chemistry-coordination-compounds_Q209", "difficulty": "hard", "question": {"en": "[Olympiad] Electrolyte AB₂ dissociates 36% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB₂ जल में 36% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "1.32", "hi": "1.32"}, {"en": "3.0", "hi": "3.0"}, {"en": "1.36", "hi": "1.36"}, {"en": "1.72", "hi": "1.72"}]}, {"id": "chemistry-coordination-compounds_Q210", "difficulty": "hard", "question": {"en": "[JEE Main] Mixing 81 mL of 0.5 M HCl with 387 mL of 0.27 M HCl yields final molarity:", "hi": "[JEE Main] 81 mL, 0.5 M HCl को 387 mL, 0.27 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "0.385 M", "hi": "0.385 M"}, {"en": "0.186 M", "hi": "0.186 M"}, {"en": "0.56 M", "hi": "0.56 M"}, {"en": "0.31 M", "hi": "0.31 M"}]}, {"id": "chemistry-coordination-compounds_Q211", "difficulty": "olympiad", "question": {"en": "[JEE Main] For an atomic orbital with principal quantum number n = 7 and azimuthal l = 2, radial and angular nodes are:", "hi": "[JEE Main] क्वांटम संख्या n = 7 और l = 2 वाले परमाणु कक्षक में त्रिज्यीय व कोणीय नोड्स हैं:"}, "options": [{"en": "2 radial, 4 angular", "hi": "2 radial, 4 angular"}, {"en": "5 radial, 2 angular", "hi": "5 radial, 2 angular"}, {"en": "4 radial, 2 angular", "hi": "4 radial, 2 angular"}, {"en": "7 radial, 2 angular", "hi": "7 radial, 2 angular"}]}, {"id": "chemistry-coordination-compounds_Q212", "difficulty": "olympiad", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 5.0 and pK_a2 = 10.16. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 5.0 व pK_a2 = 10.16 है। विलयन का pH होगा:"}, "options": [{"en": "6.38", "hi": "6.38"}, {"en": "10.16", "hi": "10.16"}, {"en": "7.58", "hi": "7.58"}, {"en": "5.0", "hi": "5.0"}]}, {"id": "chemistry-coordination-compounds_Q213", "difficulty": "olympiad", "question": {"en": "[JEE Adv] 5 mol monatomic ideal gas goes reversibly from 271 K to 894 K with volume expanding 7×. ΔS/R equals:", "hi": "[JEE Adv] 5 मोल एकपरमाण्विक आदर्श गैस 271 K से 894 K तक फैलती है (आयतन 7 गुना)। ΔS/R है:"}, "options": [{"en": "9.73", "hi": "9.73"}, {"en": "9.341", "hi": "9.341"}, {"en": "20.181", "hi": "20.181"}, {"en": "18.681", "hi": "18.681"}]}, {"id": "chemistry-coordination-compounds_Q214", "difficulty": "olympiad", "question": {"en": "[JEE Adv] At 298 K, cell with n = 2 electrons has E° = 0.9 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 2 वाले सेल का E° = 0.9 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "15.2", "hi": "15.2"}, {"en": "35.0", "hi": "35.0"}, {"en": "61.0", "hi": "61.0"}, {"en": "30.5", "hi": "30.5"}]}, {"id": "chemistry-coordination-compounds_Q215", "difficulty": "olympiad", "question": {"en": "[Olympiad] Electrolyte AB₃ dissociates 22% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB₃ जल में 22% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "4.0", "hi": "4.0"}, {"en": "1.66", "hi": "1.66"}, {"en": "1.22", "hi": "1.22"}, {"en": "1.26", "hi": "1.26"}]}, {"id": "chemistry-coordination-compounds_Q216", "difficulty": "olympiad", "question": {"en": "[JEE Main] Mixing 185 mL of 1.31 M HCl with 197 mL of 1.11 M HCl yields final molarity:", "hi": "[JEE Main] 185 mL, 1.31 M HCl को 197 mL, 1.11 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "1.21 M", "hi": "1.21 M"}, {"en": "1.207 M", "hi": "1.207 M"}, {"en": "1.457 M", "hi": "1.457 M"}, {"en": "0.724 M", "hi": "0.724 M"}]}, {"id": "chemistry-coordination-compounds_Q217", "difficulty": "olympiad", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 5.78 and pK_a2 = 9.59. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 5.78 व pK_a2 = 9.59 है। विलयन का pH होगा:"}, "options": [{"en": "7.69", "hi": "7.69"}, {"en": "6.49", "hi": "6.49"}, {"en": "9.59", "hi": "9.59"}, {"en": "5.78", "hi": "5.78"}]}, {"id": "chemistry-coordination-compounds_Q218", "difficulty": "olympiad", "question": {"en": "[JEE Adv] 4 mol monatomic ideal gas goes reversibly from 338 K to 795 K with volume expanding 5×. ΔS/R equals:", "hi": "[JEE Adv] 4 मोल एकपरमाण्विक आदर्श गैस 338 K से 795 K तक फैलती है (आयतन 5 गुना)। ΔS/R है:"}, "options": [{"en": "11.57", "hi": "11.57"}, {"en": "5.785", "hi": "5.785"}, {"en": "13.07", "hi": "13.07"}, {"en": "6.438", "hi": "6.438"}]}, {"id": "chemistry-coordination-compounds_Q219", "difficulty": "olympiad", "question": {"en": "[JEE Adv] At 298 K, cell with n = 1 electrons has E° = 1.08 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 1 वाले सेल का E° = 1.08 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "9.2", "hi": "9.2"}, {"en": "18.3", "hi": "18.3"}, {"en": "36.6", "hi": "36.6"}, {"en": "22.8", "hi": "22.8"}]}, {"id": "chemistry-coordination-compounds_Q220", "difficulty": "olympiad", "question": {"en": "[Olympiad] Electrolyte AB dissociates 30% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB जल में 30% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "0.9", "hi": "0.9"}, {"en": "2.0", "hi": "2.0"}, {"en": "1.6", "hi": "1.6"}, {"en": "1.3", "hi": "1.3"}]}, {"id": "chemistry-coordination-compounds_Q221", "difficulty": "olympiad", "question": {"en": "[JEE Main] Mixing 128 mL of 0.37 M HCl with 500 mL of 1.07 M HCl yields final molarity:", "hi": "[JEE Main] 128 mL, 0.37 M HCl को 500 mL, 1.07 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "0.927 M", "hi": "0.927 M"}, {"en": "1.177 M", "hi": "1.177 M"}, {"en": "0.72 M", "hi": "0.72 M"}, {"en": "0.556 M", "hi": "0.556 M"}]}, {"id": "chemistry-coordination-compounds_Q222", "difficulty": "olympiad", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 4.6 and pK_a2 = 11.93. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 4.6 व pK_a2 = 11.93 है। विलयन का pH होगा:"}, "options": [{"en": "8.27", "hi": "8.27"}, {"en": "4.6", "hi": "4.6"}, {"en": "11.93", "hi": "11.93"}, {"en": "7.07", "hi": "7.07"}]}, {"id": "chemistry-coordination-compounds_Q223", "difficulty": "olympiad", "question": {"en": "[JEE Adv] 6 mol monatomic ideal gas goes reversibly from 433 K to 704 K with volume expanding 3×. ΔS/R equals:", "hi": "[JEE Adv] 6 मोल एकपरमाण्विक आदर्श गैस 433 K से 704 K तक फैलती है (आयतन 3 गुना)। ΔS/R है:"}, "options": [{"en": "6.592", "hi": "6.592"}, {"en": "10.966", "hi": "10.966"}, {"en": "5.483", "hi": "5.483"}, {"en": "12.466", "hi": "12.466"}]}, {"id": "chemistry-coordination-compounds_Q224", "difficulty": "olympiad", "question": {"en": "[Olympiad] Electrolyte AB dissociates 56% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB जल में 56% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "1.56", "hi": "1.56"}, {"en": "1.16", "hi": "1.16"}, {"en": "2.0", "hi": "2.0"}, {"en": "2.12", "hi": "2.12"}]}, {"id": "chemistry-coordination-compounds_Q225", "difficulty": "olympiad", "question": {"en": "[JEE Main] Mixing 74 mL of 1.34 M HCl with 249 mL of 0.85 M HCl yields final molarity:", "hi": "[JEE Main] 74 mL, 1.34 M HCl को 249 mL, 0.85 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "0.577 M", "hi": "0.577 M"}, {"en": "1.095 M", "hi": "1.095 M"}, {"en": "0.962 M", "hi": "0.962 M"}, {"en": "1.212 M", "hi": "1.212 M"}]}, {"id": "chemistry-coordination-compounds_Q226", "difficulty": "olympiad", "question": {"en": "[JEE Main] For an atomic orbital with principal quantum number n = 3 and azimuthal l = 2, radial and angular nodes are:", "hi": "[JEE Main] क्वांटम संख्या n = 3 और l = 2 वाले परमाणु कक्षक में त्रिज्यीय व कोणीय नोड्स हैं:"}, "options": [{"en": "1 radial, 2 angular", "hi": "1 radial, 2 angular"}, {"en": "3 radial, 2 angular", "hi": "3 radial, 2 angular"}, {"en": "0 radial, 2 angular", "hi": "0 radial, 2 angular"}, {"en": "2 radial, 0 angular", "hi": "2 radial, 0 angular"}]}, {"id": "chemistry-coordination-compounds_Q227", "difficulty": "olympiad", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 5.24 and pK_a2 = 10.54. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 5.24 व pK_a2 = 10.54 है। विलयन का pH होगा:"}, "options": [{"en": "5.24", "hi": "5.24"}, {"en": "7.89", "hi": "7.89"}, {"en": "6.69", "hi": "6.69"}, {"en": "10.54", "hi": "10.54"}]}, {"id": "chemistry-coordination-compounds_Q228", "difficulty": "olympiad", "question": {"en": "[JEE Adv] 2 mol monatomic ideal gas goes reversibly from 326 K to 543 K with volume expanding 6×. ΔS/R equals:", "hi": "[JEE Adv] 2 मोल एकपरमाण्विक आदर्श गैस 326 K से 543 K तक फैलती है (आयतन 6 गुना)। ΔS/R है:"}, "options": [{"en": "2.557", "hi": "2.557"}, {"en": "6.614", "hi": "6.614"}, {"en": "5.114", "hi": "5.114"}, {"en": "3.584", "hi": "3.584"}]}, {"id": "chemistry-coordination-compounds_Q229", "difficulty": "olympiad", "question": {"en": "[Olympiad] Electrolyte AB₂ dissociates 15% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB₂ जल में 15% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "3.0", "hi": "3.0"}, {"en": "1.15", "hi": "1.15"}, {"en": "1.3", "hi": "1.3"}, {"en": "0.9", "hi": "0.9"}]}, {"id": "chemistry-coordination-compounds_Q230", "difficulty": "olympiad", "question": {"en": "[JEE Main] Mixing 171 mL of 0.27 M HCl with 288 mL of 2.16 M HCl yields final molarity:", "hi": "[JEE Main] 171 mL, 0.27 M HCl को 288 mL, 2.16 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "0.874 M", "hi": "0.874 M"}, {"en": "1.706 M", "hi": "1.706 M"}, {"en": "1.215 M", "hi": "1.215 M"}, {"en": "1.456 M", "hi": "1.456 M"}]}, {"id": "chemistry-coordination-compounds_Q231", "difficulty": "olympiad", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 5.66 and pK_a2 = 10.03. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 5.66 व pK_a2 = 10.03 है। विलयन का pH होगा:"}, "options": [{"en": "5.66", "hi": "5.66"}, {"en": "10.03", "hi": "10.03"}, {"en": "6.64", "hi": "6.64"}, {"en": "7.84", "hi": "7.84"}]}, {"id": "chemistry-coordination-compounds_Q232", "difficulty": "olympiad", "question": {"en": "[JEE Adv] 3 mol monatomic ideal gas goes reversibly from 272 K to 850 K with volume expanding 4×. ΔS/R equals:", "hi": "[JEE Adv] 3 मोल एकपरमाण्विक आदर्श गैस 272 K से 850 K तक फैलती है (आयतन 4 गुना)। ΔS/R है:"}, "options": [{"en": "9.286", "hi": "9.286"}, {"en": "4.159", "hi": "4.159"}, {"en": "10.786", "hi": "10.786"}, {"en": "4.643", "hi": "4.643"}]}, {"id": "chemistry-coordination-compounds_Q233", "difficulty": "olympiad", "question": {"en": "[JEE Adv] At 298 K, cell with n = 1 electrons has E° = 0.25 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 1 वाले सेल का E° = 0.25 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "8.4", "hi": "8.4"}, {"en": "2.1", "hi": "2.1"}, {"en": "4.2", "hi": "4.2"}, {"en": "8.7", "hi": "8.7"}]}, {"id": "chemistry-coordination-compounds_Q234", "difficulty": "olympiad", "question": {"en": "[Olympiad] Electrolyte AB dissociates 59% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB जल में 59% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "2.18", "hi": "2.18"}, {"en": "1.19", "hi": "1.19"}, {"en": "1.59", "hi": "1.59"}, {"en": "2.0", "hi": "2.0"}]}, {"id": "chemistry-coordination-compounds_Q235", "difficulty": "olympiad", "question": {"en": "[JEE Main] Mixing 272 mL of 0.35 M HCl with 118 mL of 1.54 M HCl yields final molarity:", "hi": "[JEE Main] 272 mL, 0.35 M HCl को 118 mL, 1.54 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "0.945 M", "hi": "0.945 M"}, {"en": "0.426 M", "hi": "0.426 M"}, {"en": "0.96 M", "hi": "0.96 M"}, {"en": "0.71 M", "hi": "0.71 M"}]}, {"id": "chemistry-coordination-compounds_Q236", "difficulty": "olympiad", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 5.88 and pK_a2 = 9.54. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 5.88 व pK_a2 = 9.54 है। विलयन का pH होगा:"}, "options": [{"en": "9.54", "hi": "9.54"}, {"en": "5.88", "hi": "5.88"}, {"en": "6.51", "hi": "6.51"}, {"en": "7.71", "hi": "7.71"}]}, {"id": "chemistry-coordination-compounds_Q237", "difficulty": "olympiad", "question": {"en": "[JEE Adv] 2 mol monatomic ideal gas goes reversibly from 258 K to 879 K with volume expanding 8×. ΔS/R equals:", "hi": "[JEE Adv] 2 मोल एकपरमाण्विक आदर्श गैस 258 K से 879 K तक फैलती है (आयतन 8 गुना)। ΔS/R है:"}, "options": [{"en": "9.336", "hi": "9.336"}, {"en": "4.159", "hi": "4.159"}, {"en": "7.836", "hi": "7.836"}, {"en": "3.918", "hi": "3.918"}]}, {"id": "chemistry-coordination-compounds_Q238", "difficulty": "olympiad", "question": {"en": "[JEE Adv] At 298 K, cell with n = 1 electrons has E° = 1.01 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 1 वाले सेल का E° = 1.01 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "21.6", "hi": "21.6"}, {"en": "34.2", "hi": "34.2"}, {"en": "8.6", "hi": "8.6"}, {"en": "17.1", "hi": "17.1"}]}, {"id": "chemistry-coordination-compounds_Q239", "difficulty": "olympiad", "question": {"en": "[Olympiad] Electrolyte AB₃ dissociates 42% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB₃ जल में 42% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "1.42", "hi": "1.42"}, {"en": "1.86", "hi": "1.86"}, {"en": "4.0", "hi": "4.0"}, {"en": "2.26", "hi": "2.26"}]}, {"id": "chemistry-coordination-compounds_Q240", "difficulty": "olympiad", "question": {"en": "[JEE Main] Mixing 450 mL of 0.84 M HCl with 77 mL of 0.81 M HCl yields final molarity:", "hi": "[JEE Main] 450 mL, 0.84 M HCl को 77 mL, 0.81 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "0.825 M", "hi": "0.825 M"}, {"en": "0.836 M", "hi": "0.836 M"}, {"en": "0.502 M", "hi": "0.502 M"}, {"en": "1.086 M", "hi": "1.086 M"}]}, {"id": "chemistry-coordination-compounds_Q241", "difficulty": "olympiad", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 4.99 and pK_a2 = 8.61. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 4.99 व pK_a2 = 8.61 है। विलयन का pH होगा:"}, "options": [{"en": "8.61", "hi": "8.61"}, {"en": "5.6", "hi": "5.6"}, {"en": "6.8", "hi": "6.8"}, {"en": "4.99", "hi": "4.99"}]}, {"id": "chemistry-coordination-compounds_Q242", "difficulty": "olympiad", "question": {"en": "[JEE Adv] 1 mol monatomic ideal gas goes reversibly from 444 K to 610 K with volume expanding 3×. ΔS/R equals:", "hi": "[JEE Adv] 1 मोल एकपरमाण्विक आदर्श गैस 444 K से 610 K तक फैलती है (आयतन 3 गुना)। ΔS/R है:"}, "options": [{"en": "1.099", "hi": "1.099"}, {"en": "0.787", "hi": "0.787"}, {"en": "1.575", "hi": "1.575"}, {"en": "3.075", "hi": "3.075"}]}, {"id": "chemistry-coordination-compounds_Q243", "difficulty": "olympiad", "question": {"en": "[JEE Adv] At 298 K, cell with n = 3 electrons has E° = 1.69 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 3 वाले सेल का E° = 1.69 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "43.0", "hi": "43.0"}, {"en": "85.9", "hi": "85.9"}, {"en": "171.8", "hi": "171.8"}, {"en": "90.4", "hi": "90.4"}]}, {"id": "chemistry-coordination-compounds_Q244", "difficulty": "olympiad", "question": {"en": "[Olympiad] Electrolyte AB₃ dissociates 28% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB₃ जल में 28% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "1.28", "hi": "1.28"}, {"en": "1.44", "hi": "1.44"}, {"en": "1.84", "hi": "1.84"}, {"en": "4.0", "hi": "4.0"}]}, {"id": "chemistry-coordination-compounds_Q245", "difficulty": "olympiad", "question": {"en": "[JEE Main] Mixing 248 mL of 1.92 M HCl with 282 mL of 2.06 M HCl yields final molarity:", "hi": "[JEE Main] 248 mL, 1.92 M HCl को 282 mL, 2.06 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "1.196 M", "hi": "1.196 M"}, {"en": "2.244 M", "hi": "2.244 M"}, {"en": "1.994 M", "hi": "1.994 M"}, {"en": "1.99 M", "hi": "1.99 M"}]}, {"id": "chemistry-coordination-compounds_Q246", "difficulty": "olympiad", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 2.84 and pK_a2 = 11.34. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 2.84 व pK_a2 = 11.34 है। विलयन का pH होगा:"}, "options": [{"en": "7.09", "hi": "7.09"}, {"en": "11.34", "hi": "11.34"}, {"en": "5.89", "hi": "5.89"}, {"en": "2.84", "hi": "2.84"}]}, {"id": "chemistry-coordination-compounds_Q247", "difficulty": "olympiad", "question": {"en": "[JEE Adv] 1 mol monatomic ideal gas goes reversibly from 377 K to 680 K with volume expanding 6×. ΔS/R equals:", "hi": "[JEE Adv] 1 मोल एकपरमाण्विक आदर्श गैस 377 K से 680 K तक फैलती है (आयतन 6 गुना)। ΔS/R है:"}, "options": [{"en": "2.677", "hi": "2.677"}, {"en": "1.339", "hi": "1.339"}, {"en": "4.177", "hi": "4.177"}, {"en": "1.792", "hi": "1.792"}]}, {"id": "chemistry-coordination-compounds_Q248", "difficulty": "olympiad", "question": {"en": "[JEE Adv] At 298 K, cell with n = 1 electrons has E° = 1.55 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 1 वाले सेल का E° = 1.55 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "52.6", "hi": "52.6"}, {"en": "26.3", "hi": "26.3"}, {"en": "30.8", "hi": "30.8"}, {"en": "13.2", "hi": "13.2"}]}, {"id": "chemistry-coordination-compounds_Q249", "difficulty": "olympiad", "question": {"en": "[Olympiad] Electrolyte AB dissociates 62% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB जल में 62% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "1.62", "hi": "1.62"}, {"en": "2.0", "hi": "2.0"}, {"en": "2.24", "hi": "2.24"}, {"en": "1.22", "hi": "1.22"}]}, {"id": "chemistry-coordination-compounds_Q250", "difficulty": "olympiad", "question": {"en": "[JEE Main] Mixing 272 mL of 0.81 M HCl with 116 mL of 0.88 M HCl yields final molarity:", "hi": "[JEE Main] 272 mL, 0.81 M HCl को 116 mL, 0.88 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "1.081 M", "hi": "1.081 M"}, {"en": "0.831 M", "hi": "0.831 M"}, {"en": "0.499 M", "hi": "0.499 M"}, {"en": "0.845 M", "hi": "0.845 M"}]}, {"id": "chemistry-coordination-compounds_Q251", "difficulty": "olympiad", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 4.62 and pK_a2 = 8.28. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 4.62 व pK_a2 = 8.28 है। विलयन का pH होगा:"}, "options": [{"en": "4.62", "hi": "4.62"}, {"en": "8.28", "hi": "8.28"}, {"en": "6.45", "hi": "6.45"}, {"en": "5.25", "hi": "5.25"}]}, {"id": "chemistry-coordination-compounds_Q252", "difficulty": "olympiad", "question": {"en": "[JEE Adv] 1 mol monatomic ideal gas goes reversibly from 357 K to 859 K with volume expanding 6×. ΔS/R equals:", "hi": "[JEE Adv] 1 मोल एकपरमाण्विक आदर्श गैस 357 K से 859 K तक फैलती है (आयतन 6 गुना)। ΔS/R है:"}, "options": [{"en": "1.792", "hi": "1.792"}, {"en": "1.554", "hi": "1.554"}, {"en": "4.609", "hi": "4.609"}, {"en": "3.109", "hi": "3.109"}]}, {"id": "chemistry-coordination-compounds_Q253", "difficulty": "olympiad", "question": {"en": "[JEE Adv] At 298 K, cell with n = 3 electrons has E° = 0.59 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 3 वाले सेल का E° = 0.59 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "30.0", "hi": "30.0"}, {"en": "34.5", "hi": "34.5"}, {"en": "60.0", "hi": "60.0"}, {"en": "15.0", "hi": "15.0"}]}, {"id": "chemistry-coordination-compounds_Q254", "difficulty": "olympiad", "question": {"en": "[Olympiad] Electrolyte AB dissociates 58% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB जल में 58% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "2.16", "hi": "2.16"}, {"en": "2.0", "hi": "2.0"}, {"en": "1.18", "hi": "1.18"}, {"en": "1.58", "hi": "1.58"}]}, {"id": "chemistry-coordination-compounds_Q255", "difficulty": "olympiad", "question": {"en": "[JEE Main] Mixing 96 mL of 1.53 M HCl with 311 mL of 1.89 M HCl yields final molarity:", "hi": "[JEE Main] 96 mL, 1.53 M HCl को 311 mL, 1.89 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "1.71 M", "hi": "1.71 M"}, {"en": "1.083 M", "hi": "1.083 M"}, {"en": "2.055 M", "hi": "2.055 M"}, {"en": "1.805 M", "hi": "1.805 M"}]}, {"id": "chemistry-coordination-compounds_Q256", "difficulty": "olympiad", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 4.78 and pK_a2 = 10.7. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 4.78 व pK_a2 = 10.7 है। विलयन का pH होगा:"}, "options": [{"en": "10.7", "hi": "10.7"}, {"en": "4.78", "hi": "4.78"}, {"en": "6.54", "hi": "6.54"}, {"en": "7.74", "hi": "7.74"}]}, {"id": "chemistry-coordination-compounds_Q257", "difficulty": "olympiad", "question": {"en": "[JEE Adv] 1 mol monatomic ideal gas goes reversibly from 371 K to 689 K with volume expanding 5×. ΔS/R equals:", "hi": "[JEE Adv] 1 मोल एकपरमाण्विक आदर्श गैस 371 K से 689 K तक फैलती है (आयतन 5 गुना)। ΔS/R है:"}, "options": [{"en": "4.038", "hi": "4.038"}, {"en": "1.269", "hi": "1.269"}, {"en": "2.538", "hi": "2.538"}, {"en": "1.609", "hi": "1.609"}]}, {"id": "chemistry-coordination-compounds_Q258", "difficulty": "olympiad", "question": {"en": "[JEE Adv] At 298 K, cell with n = 3 electrons has E° = 1.26 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 3 वाले सेल का E° = 1.26 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "32.0", "hi": "32.0"}, {"en": "64.1", "hi": "64.1"}, {"en": "68.6", "hi": "68.6"}, {"en": "128.2", "hi": "128.2"}]}, {"id": "chemistry-coordination-compounds_Q259", "difficulty": "olympiad", "question": {"en": "[JEE Main] Mixing 58 mL of 1.84 M HCl with 177 mL of 1.48 M HCl yields final molarity:", "hi": "[JEE Main] 58 mL, 1.84 M HCl को 177 mL, 1.48 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "1.66 M", "hi": "1.66 M"}, {"en": "0.941 M", "hi": "0.941 M"}, {"en": "1.569 M", "hi": "1.569 M"}, {"en": "1.819 M", "hi": "1.819 M"}]}, {"id": "chemistry-coordination-compounds_Q260", "difficulty": "olympiad", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 6.08 and pK_a2 = 10.36. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 6.08 व pK_a2 = 10.36 है। विलयन का pH होगा:"}, "options": [{"en": "7.02", "hi": "7.02"}, {"en": "8.22", "hi": "8.22"}, {"en": "10.36", "hi": "10.36"}, {"en": "6.08", "hi": "6.08"}]}, {"id": "chemistry-coordination-compounds_Q261", "difficulty": "olympiad", "question": {"en": "[JEE Adv] 5 mol monatomic ideal gas goes reversibly from 281 K to 835 K with volume expanding 5×. ΔS/R equals:", "hi": "[JEE Adv] 5 मोल एकपरमाण्विक आदर्श गैस 281 K से 835 K तक फैलती है (आयतन 5 गुना)। ΔS/R है:"}, "options": [{"en": "8.107", "hi": "8.107"}, {"en": "17.715", "hi": "17.715"}, {"en": "16.215", "hi": "16.215"}, {"en": "8.047", "hi": "8.047"}]}, {"id": "chemistry-coordination-compounds_Q262", "difficulty": "olympiad", "question": {"en": "[JEE Adv] At 298 K, cell with n = 1 electrons has E° = 1.4 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 1 वाले सेल का E° = 1.4 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "23.7", "hi": "23.7"}, {"en": "11.8", "hi": "11.8"}, {"en": "28.2", "hi": "28.2"}, {"en": "47.4", "hi": "47.4"}]}, {"id": "chemistry-coordination-compounds_Q263", "difficulty": "olympiad", "question": {"en": "[Olympiad] Electrolyte AB₃ dissociates 58% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB₃ जल में 58% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "2.74", "hi": "2.74"}, {"en": "2.34", "hi": "2.34"}, {"en": "1.58", "hi": "1.58"}, {"en": "4.0", "hi": "4.0"}]}, {"id": "chemistry-coordination-compounds_Q264", "difficulty": "olympiad", "question": {"en": "[JEE Main] Mixing 220 mL of 1.85 M HCl with 130 mL of 0.52 M HCl yields final molarity:", "hi": "[JEE Main] 220 mL, 1.85 M HCl को 130 mL, 0.52 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "0.814 M", "hi": "0.814 M"}, {"en": "1.606 M", "hi": "1.606 M"}, {"en": "1.185 M", "hi": "1.185 M"}, {"en": "1.356 M", "hi": "1.356 M"}]}, {"id": "chemistry-coordination-compounds_Q265", "difficulty": "olympiad", "question": {"en": "[JEE Main] For an atomic orbital with principal quantum number n = 8 and azimuthal l = 4, radial and angular nodes are:", "hi": "[JEE Main] क्वांटम संख्या n = 8 और l = 4 वाले परमाणु कक्षक में त्रिज्यीय व कोणीय नोड्स हैं:"}, "options": [{"en": "3 radial, 4 angular", "hi": "3 radial, 4 angular"}, {"en": "4 radial, 3 angular", "hi": "4 radial, 3 angular"}, {"en": "8 radial, 4 angular", "hi": "8 radial, 4 angular"}, {"en": "4 radial, 4 angular", "hi": "4 radial, 4 angular"}]}, {"id": "chemistry-coordination-compounds_Q266", "difficulty": "olympiad", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 6.62 and pK_a2 = 10.99. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 6.62 व pK_a2 = 10.99 है। विलयन का pH होगा:"}, "options": [{"en": "8.8", "hi": "8.8"}, {"en": "7.6", "hi": "7.6"}, {"en": "6.62", "hi": "6.62"}, {"en": "10.99", "hi": "10.99"}]}, {"id": "chemistry-coordination-compounds_Q267", "difficulty": "olympiad", "question": {"en": "[JEE Adv] 3 mol monatomic ideal gas goes reversibly from 312 K to 840 K with volume expanding 7×. ΔS/R equals:", "hi": "[JEE Adv] 3 मोल एकपरमाण्विक आदर्श गैस 312 K से 840 K तक फैलती है (आयतन 7 गुना)। ΔS/R है:"}, "options": [{"en": "5.147", "hi": "5.147"}, {"en": "11.795", "hi": "11.795"}, {"en": "10.295", "hi": "10.295"}, {"en": "5.838", "hi": "5.838"}]}, {"id": "chemistry-coordination-compounds_Q268", "difficulty": "olympiad", "question": {"en": "[JEE Adv] At 298 K, cell with n = 1 electrons has E° = 1.74 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 1 वाले सेल का E° = 1.74 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "29.5", "hi": "29.5"}, {"en": "34.0", "hi": "34.0"}, {"en": "14.8", "hi": "14.8"}, {"en": "59.0", "hi": "59.0"}]}, {"id": "chemistry-coordination-compounds_Q269", "difficulty": "olympiad", "question": {"en": "[Olympiad] Electrolyte AB₃ dissociates 44% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB₃ जल में 44% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "1.92", "hi": "1.92"}, {"en": "4.0", "hi": "4.0"}, {"en": "2.32", "hi": "2.32"}, {"en": "1.44", "hi": "1.44"}]}, {"id": "chemistry-coordination-compounds_Q270", "difficulty": "olympiad", "question": {"en": "[JEE Main] Mixing 153 mL of 1.41 M HCl with 166 mL of 1.67 M HCl yields final molarity:", "hi": "[JEE Main] 153 mL, 1.41 M HCl को 166 mL, 1.67 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "1.54 M", "hi": "1.54 M"}, {"en": "0.927 M", "hi": "0.927 M"}, {"en": "1.545 M", "hi": "1.545 M"}, {"en": "1.795 M", "hi": "1.795 M"}]}, {"id": "chemistry-coordination-compounds_Q271", "difficulty": "olympiad", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 5.83 and pK_a2 = 8.36. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 5.83 व pK_a2 = 8.36 है। विलयन का pH होगा:"}, "options": [{"en": "7.09", "hi": "7.09"}, {"en": "5.83", "hi": "5.83"}, {"en": "5.89", "hi": "5.89"}, {"en": "8.36", "hi": "8.36"}]}, {"id": "chemistry-coordination-compounds_Q272", "difficulty": "olympiad", "question": {"en": "[JEE Adv] 5 mol monatomic ideal gas goes reversibly from 364 K to 500 K with volume expanding 3×. ΔS/R equals:", "hi": "[JEE Adv] 5 मोल एकपरमाण्विक आदर्श गैस 364 K से 500 K तक फैलती है (आयतन 3 गुना)। ΔS/R है:"}, "options": [{"en": "7.874", "hi": "7.874"}, {"en": "3.937", "hi": "3.937"}, {"en": "5.493", "hi": "5.493"}, {"en": "9.374", "hi": "9.374"}]}, {"id": "chemistry-coordination-compounds_Q273", "difficulty": "olympiad", "question": {"en": "[JEE Adv] At 298 K, cell with n = 3 electrons has E° = 1.0 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 3 वाले सेल का E° = 1.0 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "55.3", "hi": "55.3"}, {"en": "50.8", "hi": "50.8"}, {"en": "101.6", "hi": "101.6"}, {"en": "25.4", "hi": "25.4"}]}, {"id": "chemistry-coordination-compounds_Q274", "difficulty": "olympiad", "question": {"en": "[Olympiad] Electrolyte AB₃ dissociates 68% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB₃ जल में 68% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "4.0", "hi": "4.0"}, {"en": "1.68", "hi": "1.68"}, {"en": "2.64", "hi": "2.64"}, {"en": "3.04", "hi": "3.04"}]}, {"id": "chemistry-coordination-compounds_Q275", "difficulty": "olympiad", "question": {"en": "[JEE Main] Mixing 206 mL of 1.83 M HCl with 184 mL of 2.42 M HCl yields final molarity:", "hi": "[JEE Main] 206 mL, 1.83 M HCl को 184 mL, 2.42 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "1.265 M", "hi": "1.265 M"}, {"en": "2.358 M", "hi": "2.358 M"}, {"en": "2.125 M", "hi": "2.125 M"}, {"en": "2.108 M", "hi": "2.108 M"}]}, {"id": "chemistry-coordination-compounds_Q276", "difficulty": "olympiad", "question": {"en": "[JEE Main] For an atomic orbital with principal quantum number n = 7 and azimuthal l = 3, radial and angular nodes are:", "hi": "[JEE Main] क्वांटम संख्या n = 7 और l = 3 वाले परमाणु कक्षक में त्रिज्यीय व कोणीय नोड्स हैं:"}, "options": [{"en": "7 radial, 3 angular", "hi": "7 radial, 3 angular"}, {"en": "3 radial, 3 angular", "hi": "3 radial, 3 angular"}, {"en": "3 radial, 3 angular (alt 1)", "hi": "3 radial, 3 angular (alt 1)"}, {"en": "4 radial, 3 angular", "hi": "4 radial, 3 angular"}]}, {"id": "chemistry-coordination-compounds_Q277", "difficulty": "olympiad", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 4.47 and pK_a2 = 12.37. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 4.47 व pK_a2 = 12.37 है। विलयन का pH होगा:"}, "options": [{"en": "4.47", "hi": "4.47"}, {"en": "7.22", "hi": "7.22"}, {"en": "8.42", "hi": "8.42"}, {"en": "12.37", "hi": "12.37"}]}, {"id": "chemistry-coordination-compounds_Q278", "difficulty": "olympiad", "question": {"en": "[JEE Adv] 5 mol monatomic ideal gas goes reversibly from 425 K to 639 K with volume expanding 4×. ΔS/R equals:", "hi": "[JEE Adv] 5 मोल एकपरमाण्विक आदर्श गैस 425 K से 639 K तक फैलती है (आयतन 4 गुना)। ΔS/R है:"}, "options": [{"en": "9.99", "hi": "9.99"}, {"en": "11.49", "hi": "11.49"}, {"en": "6.931", "hi": "6.931"}, {"en": "4.995", "hi": "4.995"}]}, {"id": "chemistry-coordination-compounds_Q279", "difficulty": "olympiad", "question": {"en": "[JEE Adv] At 298 K, cell with n = 1 electrons has E° = 1.82 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 1 वाले सेल का E° = 1.82 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "35.3", "hi": "35.3"}, {"en": "15.4", "hi": "15.4"}, {"en": "61.6", "hi": "61.6"}, {"en": "30.8", "hi": "30.8"}]}, {"id": "chemistry-coordination-compounds_Q280", "difficulty": "olympiad", "question": {"en": "[Olympiad] Electrolyte AB dissociates 88% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB जल में 88% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "1.88", "hi": "1.88"}, {"en": "2.76", "hi": "2.76"}, {"en": "1.48", "hi": "1.48"}, {"en": "2.0", "hi": "2.0"}]}, {"id": "chemistry-coordination-compounds_Q281", "difficulty": "olympiad", "question": {"en": "[JEE Main] Mixing 369 mL of 0.35 M HCl with 160 mL of 2.48 M HCl yields final molarity:", "hi": "[JEE Main] 369 mL, 0.35 M HCl को 160 mL, 2.48 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "1.415 M", "hi": "1.415 M"}, {"en": "1.244 M", "hi": "1.244 M"}, {"en": "0.994 M", "hi": "0.994 M"}, {"en": "0.596 M", "hi": "0.596 M"}]}, {"id": "chemistry-coordination-compounds_Q282", "difficulty": "olympiad", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 4.4 and pK_a2 = 9.58. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 4.4 व pK_a2 = 9.58 है। विलयन का pH होगा:"}, "options": [{"en": "5.79", "hi": "5.79"}, {"en": "4.4", "hi": "4.4"}, {"en": "6.99", "hi": "6.99"}, {"en": "9.58", "hi": "9.58"}]}, {"id": "chemistry-coordination-compounds_Q283", "difficulty": "olympiad", "question": {"en": "[JEE Adv] 4 mol monatomic ideal gas goes reversibly from 315 K to 817 K with volume expanding 5×. ΔS/R equals:", "hi": "[JEE Adv] 4 मोल एकपरमाण्विक आदर्श गैस 315 K से 817 K तक फैलती है (आयतन 5 गुना)। ΔS/R है:"}, "options": [{"en": "6.078", "hi": "6.078"}, {"en": "13.656", "hi": "13.656"}, {"en": "6.438", "hi": "6.438"}, {"en": "12.156", "hi": "12.156"}]}, {"id": "chemistry-coordination-compounds_Q284", "difficulty": "olympiad", "question": {"en": "[JEE Adv] At 298 K, cell with n = 3 electrons has E° = 0.27 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 3 वाले सेल का E° = 0.27 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "13.7", "hi": "13.7"}, {"en": "27.4", "hi": "27.4"}, {"en": "18.2", "hi": "18.2"}, {"en": "6.8", "hi": "6.8"}]}, {"id": "chemistry-coordination-compounds_Q285", "difficulty": "olympiad", "question": {"en": "[JEE Main] Mixing 215 mL of 1.81 M HCl with 50 mL of 0.51 M HCl yields final molarity:", "hi": "[JEE Main] 215 mL, 1.81 M HCl को 50 mL, 0.51 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "1.16 M", "hi": "1.16 M"}, {"en": "1.565 M", "hi": "1.565 M"}, {"en": "0.939 M", "hi": "0.939 M"}, {"en": "1.815 M", "hi": "1.815 M"}]}, {"id": "chemistry-coordination-compounds_Q286", "difficulty": "olympiad", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 2.98 and pK_a2 = 10.47. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 2.98 व pK_a2 = 10.47 है। विलयन का pH होगा:"}, "options": [{"en": "10.47", "hi": "10.47"}, {"en": "5.53", "hi": "5.53"}, {"en": "2.98", "hi": "2.98"}, {"en": "6.73", "hi": "6.73"}]}, {"id": "chemistry-coordination-compounds_Q287", "difficulty": "olympiad", "question": {"en": "[JEE Adv] 3 mol monatomic ideal gas goes reversibly from 336 K to 855 K with volume expanding 8×. ΔS/R equals:", "hi": "[JEE Adv] 3 मोल एकपरमाण्विक आदर्श गैस 336 K से 855 K तक फैलती है (आयतन 8 गुना)। ΔS/R है:"}, "options": [{"en": "10.441", "hi": "10.441"}, {"en": "6.238", "hi": "6.238"}, {"en": "5.221", "hi": "5.221"}, {"en": "11.941", "hi": "11.941"}]}, {"id": "chemistry-coordination-compounds_Q288", "difficulty": "olympiad", "question": {"en": "[JEE Adv] At 298 K, cell with n = 1 electrons has E° = 0.31 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 1 वाले सेल का E° = 0.31 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "2.6", "hi": "2.6"}, {"en": "10.6", "hi": "10.6"}, {"en": "9.8", "hi": "9.8"}, {"en": "5.3", "hi": "5.3"}]}, {"id": "chemistry-coordination-compounds_Q289", "difficulty": "olympiad", "question": {"en": "[Olympiad] Electrolyte AB dissociates 38% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB जल में 38% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "1.38", "hi": "1.38"}, {"en": "0.98", "hi": "0.98"}, {"en": "1.76", "hi": "1.76"}, {"en": "2.0", "hi": "2.0"}]}, {"id": "chemistry-coordination-compounds_Q290", "difficulty": "olympiad", "question": {"en": "[JEE Main] Mixing 94 mL of 1.5 M HCl with 193 mL of 0.39 M HCl yields final molarity:", "hi": "[JEE Main] 94 mL, 1.5 M HCl को 193 mL, 0.39 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "0.452 M", "hi": "0.452 M"}, {"en": "0.754 M", "hi": "0.754 M"}, {"en": "0.945 M", "hi": "0.945 M"}, {"en": "1.004 M", "hi": "1.004 M"}]}, {"id": "chemistry-coordination-compounds_Q291", "difficulty": "olympiad", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 4.78 and pK_a2 = 10.8. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 4.78 व pK_a2 = 10.8 है। विलयन का pH होगा:"}, "options": [{"en": "7.79", "hi": "7.79"}, {"en": "10.8", "hi": "10.8"}, {"en": "4.78", "hi": "4.78"}, {"en": "6.59", "hi": "6.59"}]}, {"id": "chemistry-coordination-compounds_Q292", "difficulty": "olympiad", "question": {"en": "[JEE Adv] 2 mol monatomic ideal gas goes reversibly from 394 K to 828 K with volume expanding 2×. ΔS/R equals:", "hi": "[JEE Adv] 2 मोल एकपरमाण्विक आदर्श गैस 394 K से 828 K तक फैलती है (आयतन 2 गुना)। ΔS/R है:"}, "options": [{"en": "1.807", "hi": "1.807"}, {"en": "5.114", "hi": "5.114"}, {"en": "1.386", "hi": "1.386"}, {"en": "3.614", "hi": "3.614"}]}, {"id": "chemistry-coordination-compounds_Q293", "difficulty": "olympiad", "question": {"en": "[JEE Main] Mixing 488 mL of 1.31 M HCl with 478 mL of 1.85 M HCl yields final molarity:", "hi": "[JEE Main] 488 mL, 1.31 M HCl को 478 mL, 1.85 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "1.58 M", "hi": "1.58 M"}, {"en": "0.946 M", "hi": "0.946 M"}, {"en": "1.827 M", "hi": "1.827 M"}, {"en": "1.577 M", "hi": "1.577 M"}]}, {"id": "chemistry-coordination-compounds_Q294", "difficulty": "olympiad", "question": {"en": "[JEE Main] For an atomic orbital with principal quantum number n = 6 and azimuthal l = 3, radial and angular nodes are:", "hi": "[JEE Main] क्वांटम संख्या n = 6 और l = 3 वाले परमाणु कक्षक में त्रिज्यीय व कोणीय नोड्स हैं:"}, "options": [{"en": "6 radial, 3 angular", "hi": "6 radial, 3 angular"}, {"en": "3 radial, 3 angular", "hi": "3 radial, 3 angular"}, {"en": "3 radial, 2 angular", "hi": "3 radial, 2 angular"}, {"en": "2 radial, 3 angular", "hi": "2 radial, 3 angular"}]}, {"id": "chemistry-coordination-compounds_Q295", "difficulty": "olympiad", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 4.58 and pK_a2 = 12.48. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 4.58 व pK_a2 = 12.48 है। विलयन का pH होगा:"}, "options": [{"en": "4.58", "hi": "4.58"}, {"en": "8.53", "hi": "8.53"}, {"en": "12.48", "hi": "12.48"}, {"en": "7.33", "hi": "7.33"}]}, {"id": "chemistry-coordination-compounds_Q296", "difficulty": "olympiad", "question": {"en": "[JEE Adv] 6 mol monatomic ideal gas goes reversibly from 351 K to 674 K with volume expanding 5×. ΔS/R equals:", "hi": "[JEE Adv] 6 मोल एकपरमाण्विक आदर्श गैस 351 K से 674 K तक फैलती है (आयतन 5 गुना)। ΔS/R है:"}, "options": [{"en": "15.529", "hi": "15.529"}, {"en": "17.029", "hi": "17.029"}, {"en": "7.764", "hi": "7.764"}, {"en": "9.657", "hi": "9.657"}]}, {"id": "chemistry-coordination-compounds_Q297", "difficulty": "olympiad", "question": {"en": "[JEE Main] Mixing 490 mL of 0.34 M HCl with 403 mL of 0.47 M HCl yields final molarity:", "hi": "[JEE Main] 490 mL, 0.34 M HCl को 403 mL, 0.47 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "0.649 M", "hi": "0.649 M"}, {"en": "0.399 M", "hi": "0.399 M"}, {"en": "0.405 M", "hi": "0.405 M"}, {"en": "0.239 M", "hi": "0.239 M"}]}, {"id": "chemistry-coordination-compounds_Q298", "difficulty": "olympiad", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 6.26 and pK_a2 = 12.48. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 6.26 व pK_a2 = 12.48 है। विलयन का pH होगा:"}, "options": [{"en": "8.17", "hi": "8.17"}, {"en": "6.26", "hi": "6.26"}, {"en": "12.48", "hi": "12.48"}, {"en": "9.37", "hi": "9.37"}]}, {"id": "chemistry-coordination-compounds_Q299", "difficulty": "olympiad", "question": {"en": "[JEE Adv] 5 mol monatomic ideal gas goes reversibly from 281 K to 660 K with volume expanding 6×. ΔS/R equals:", "hi": "[JEE Adv] 5 मोल एकपरमाण्विक आदर्श गैस 281 K से 660 K तक फैलती है (आयतन 6 गुना)। ΔS/R है:"}, "options": [{"en": "7.681", "hi": "7.681"}, {"en": "8.959", "hi": "8.959"}, {"en": "15.363", "hi": "15.363"}, {"en": "16.863", "hi": "16.863"}]}, {"id": "chemistry-coordination-compounds_Q300", "difficulty": "olympiad", "question": {"en": "[JEE Adv] At 298 K, cell with n = 2 electrons has E° = 1.84 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 2 वाले सेल का E° = 1.84 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "124.8", "hi": "124.8"}, {"en": "31.2", "hi": "31.2"}, {"en": "62.4", "hi": "62.4"}, {"en": "66.9", "hi": "66.9"}]}], "answerKeys": {"chemistry-coordination-compounds_Q001": {"correctOption": 1, "explanation": {"en": "Radial = n−l−1 = 2; Angular = l = 1.", "hi": "त्रिज्यीय = 2, कोणीय = 1।"}, "steps": {"en": ["Radial = n−l−1.", "Angular = l = 1."], "hi": ["त्रिज्यीय = n−l−1।", "कोणीय = 1।"]}}, "chemistry-coordination-compounds_Q002": {"correctOption": 3, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 6.95.", "hi": "pH = (pK_a1 + pK_a2)/2 = 6.95।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 6.95."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 6.95।"]}}, "chemistry-coordination-compounds_Q003": {"correctOption": 3, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(7) = 17.235.", "hi": "ΔS/R = 17.235।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 17.235."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 17.235।"]}}, "chemistry-coordination-compounds_Q004": {"correctOption": 2, "explanation": {"en": "log₁₀K = nE°/0.059 = 12.2.", "hi": "log₁₀K = 12.2।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 12.2."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 12.2।"]}}, "chemistry-coordination-compounds_Q005": {"correctOption": 1, "explanation": {"en": "n = 2 ions ⇒ i = 1 + (2−1)×0.61 = 1.61.", "hi": "i = 1 + (2−1)×0.61 = 1.61।"}, "steps": {"en": ["AB gives n = 2 ions.", "i = 1.61."], "hi": ["AB से n = 2 आयन बनते हैं।", "i = 1.61।"]}}, "chemistry-coordination-compounds_Q006": {"correctOption": 0, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 0.504 M.", "hi": "M_mix = 0.504 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 0.504 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 0.504 M।"]}}, "chemistry-coordination-compounds_Q007": {"correctOption": 3, "explanation": {"en": "Radial = n−l−1 = 7; Angular = l = 0.", "hi": "त्रिज्यीय = 7, कोणीय = 0।"}, "steps": {"en": ["Radial = n−l−1.", "Angular = l = 0."], "hi": ["त्रिज्यीय = n−l−1।", "कोणीय = 0।"]}}, "chemistry-coordination-compounds_Q008": {"correctOption": 0, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 5.53.", "hi": "pH = (pK_a1 + pK_a2)/2 = 5.53।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 5.53."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 5.53।"]}}, "chemistry-coordination-compounds_Q009": {"correctOption": 2, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(7) = 11.071.", "hi": "ΔS/R = 11.071।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 11.071."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 11.071।"]}}, "chemistry-coordination-compounds_Q010": {"correctOption": 0, "explanation": {"en": "log₁₀K = nE°/0.059 = 29.8.", "hi": "log₁₀K = 29.8।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 29.8."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 29.8।"]}}, "chemistry-coordination-compounds_Q011": {"correctOption": 1, "explanation": {"en": "n = 2 ions ⇒ i = 1 + (2−1)×0.73 = 1.73.", "hi": "i = 1 + (2−1)×0.73 = 1.73।"}, "steps": {"en": ["AB gives n = 2 ions.", "i = 1.73."], "hi": ["AB से n = 2 आयन बनते हैं।", "i = 1.73।"]}}, "chemistry-coordination-compounds_Q012": {"correctOption": 1, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 0.494 M.", "hi": "M_mix = 0.494 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 0.494 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 0.494 M।"]}}, "chemistry-coordination-compounds_Q013": {"correctOption": 0, "explanation": {"en": "Radial = n−l−1 = 0; Angular = l = 1.", "hi": "त्रिज्यीय = 0, कोणीय = 1।"}, "steps": {"en": ["Radial = n−l−1.", "Angular = l = 1."], "hi": ["त्रिज्यीय = n−l−1।", "कोणीय = 1।"]}}, "chemistry-coordination-compounds_Q014": {"correctOption": 1, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 6.11.", "hi": "pH = (pK_a1 + pK_a2)/2 = 6.11।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 6.11."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 6.11।"]}}, "chemistry-coordination-compounds_Q015": {"correctOption": 0, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(4) = 11.625.", "hi": "ΔS/R = 11.625।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 11.625."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 11.625।"]}}, "chemistry-coordination-compounds_Q016": {"correctOption": 0, "explanation": {"en": "log₁₀K = nE°/0.059 = 53.9.", "hi": "log₁₀K = 53.9।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 53.9."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 53.9।"]}}, "chemistry-coordination-compounds_Q017": {"correctOption": 1, "explanation": {"en": "n = 4 ions ⇒ i = 1 + (4−1)×0.61 = 2.83.", "hi": "i = 1 + (4−1)×0.61 = 2.83।"}, "steps": {"en": ["AB₃ gives n = 4 ions.", "i = 2.83."], "hi": ["AB₃ से n = 4 आयन बनते हैं।", "i = 2.83।"]}}, "chemistry-coordination-compounds_Q018": {"correctOption": 1, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 1.722 M.", "hi": "M_mix = 1.722 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 1.722 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 1.722 M।"]}}, "chemistry-coordination-compounds_Q019": {"correctOption": 3, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 7.21.", "hi": "pH = (pK_a1 + pK_a2)/2 = 7.21।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 7.21."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 7.21।"]}}, "chemistry-coordination-compounds_Q020": {"correctOption": 3, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(5) = 4.238.", "hi": "ΔS/R = 4.238।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 4.238."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 4.238।"]}}, "chemistry-coordination-compounds_Q021": {"correctOption": 0, "explanation": {"en": "log₁₀K = nE°/0.059 = 65.1.", "hi": "log₁₀K = 65.1।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 65.1."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 65.1।"]}}, "chemistry-coordination-compounds_Q022": {"correctOption": 3, "explanation": {"en": "n = 4 ions ⇒ i = 1 + (4−1)×0.7 = 3.1.", "hi": "i = 1 + (4−1)×0.7 = 3.1।"}, "steps": {"en": ["AB₃ gives n = 4 ions.", "i = 3.1."], "hi": ["AB₃ से n = 4 आयन बनते हैं।", "i = 3.1।"]}}, "chemistry-coordination-compounds_Q023": {"correctOption": 3, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 1.193 M.", "hi": "M_mix = 1.193 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 1.193 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 1.193 M।"]}}, "chemistry-coordination-compounds_Q024": {"correctOption": 0, "explanation": {"en": "Radial = n−l−1 = 0; Angular = l = 6.", "hi": "त्रिज्यीय = 0, कोणीय = 6।"}, "steps": {"en": ["Radial = n−l−1.", "Angular = l = 6."], "hi": ["त्रिज्यीय = n−l−1।", "कोणीय = 6।"]}}, "chemistry-coordination-compounds_Q025": {"correctOption": 3, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 6.55.", "hi": "pH = (pK_a1 + pK_a2)/2 = 6.55।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 6.55."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 6.55।"]}}, "chemistry-coordination-compounds_Q026": {"correctOption": 2, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(3) = 2.254.", "hi": "ΔS/R = 2.254।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 2.254."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 2.254।"]}}, "chemistry-coordination-compounds_Q027": {"correctOption": 1, "explanation": {"en": "log₁₀K = nE°/0.059 = 15.3.", "hi": "log₁₀K = 15.3।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 15.3."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 15.3।"]}}, "chemistry-coordination-compounds_Q028": {"correctOption": 1, "explanation": {"en": "n = 4 ions ⇒ i = 1 + (4−1)×0.45 = 2.35.", "hi": "i = 1 + (4−1)×0.45 = 2.35।"}, "steps": {"en": ["AB₃ gives n = 4 ions.", "i = 2.35."], "hi": ["AB₃ से n = 4 आयन बनते हैं।", "i = 2.35।"]}}, "chemistry-coordination-compounds_Q029": {"correctOption": 0, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 1.841 M.", "hi": "M_mix = 1.841 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 1.841 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 1.841 M।"]}}, "chemistry-coordination-compounds_Q030": {"correctOption": 2, "explanation": {"en": "Radial = n−l−1 = 2; Angular = l = 2.", "hi": "त्रिज्यीय = 2, कोणीय = 2।"}, "steps": {"en": ["Radial = n−l−1.", "Angular = l = 2."], "hi": ["त्रिज्यीय = n−l−1।", "कोणीय = 2।"]}}, "chemistry-coordination-compounds_Q031": {"correctOption": 0, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 8.77.", "hi": "pH = (pK_a1 + pK_a2)/2 = 8.77।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 8.77."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 8.77।"]}}, "chemistry-coordination-compounds_Q032": {"correctOption": 0, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(2) = 8.063.", "hi": "ΔS/R = 8.063।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 8.063."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 8.063।"]}}, "chemistry-coordination-compounds_Q033": {"correctOption": 1, "explanation": {"en": "log₁₀K = nE°/0.059 = 48.1.", "hi": "log₁₀K = 48.1।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 48.1."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 48.1।"]}}, "chemistry-coordination-compounds_Q034": {"correctOption": 2, "explanation": {"en": "n = 2 ions ⇒ i = 1 + (2−1)×0.36 = 1.36.", "hi": "i = 1 + (2−1)×0.36 = 1.36।"}, "steps": {"en": ["AB gives n = 2 ions.", "i = 1.36."], "hi": ["AB से n = 2 आयन बनते हैं।", "i = 1.36।"]}}, "chemistry-coordination-compounds_Q035": {"correctOption": 3, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 1.2 M.", "hi": "M_mix = 1.2 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 1.2 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 1.2 M।"]}}, "chemistry-coordination-compounds_Q036": {"correctOption": 0, "explanation": {"en": "Radial = n−l−1 = 4; Angular = l = 1.", "hi": "त्रिज्यीय = 4, कोणीय = 1।"}, "steps": {"en": ["Radial = n−l−1.", "Angular = l = 1."], "hi": ["त्रिज्यीय = n−l−1।", "कोणीय = 1।"]}}, "chemistry-coordination-compounds_Q037": {"correctOption": 0, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 8.24.", "hi": "pH = (pK_a1 + pK_a2)/2 = 8.24।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 8.24."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 8.24।"]}}, "chemistry-coordination-compounds_Q038": {"correctOption": 2, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(5) = 4.314.", "hi": "ΔS/R = 4.314।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 4.314."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 4.314।"]}}, "chemistry-coordination-compounds_Q039": {"correctOption": 3, "explanation": {"en": "log₁₀K = nE°/0.059 = 22.2.", "hi": "log₁₀K = 22.2।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 22.2."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 22.2।"]}}, "chemistry-coordination-compounds_Q040": {"correctOption": 1, "explanation": {"en": "n = 2 ions ⇒ i = 1 + (2−1)×0.23 = 1.23.", "hi": "i = 1 + (2−1)×0.23 = 1.23।"}, "steps": {"en": ["AB gives n = 2 ions.", "i = 1.23."], "hi": ["AB से n = 2 आयन बनते हैं।", "i = 1.23।"]}}, "chemistry-coordination-compounds_Q041": {"correctOption": 2, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 2.071 M.", "hi": "M_mix = 2.071 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 2.071 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 2.071 M।"]}}, "chemistry-coordination-compounds_Q042": {"correctOption": 2, "explanation": {"en": "Radial = n−l−1 = 3; Angular = l = 0.", "hi": "त्रिज्यीय = 3, कोणीय = 0।"}, "steps": {"en": ["Radial = n−l−1.", "Angular = l = 0."], "hi": ["त्रिज्यीय = n−l−1।", "कोणीय = 0।"]}}, "chemistry-coordination-compounds_Q043": {"correctOption": 2, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 9.46.", "hi": "pH = (pK_a1 + pK_a2)/2 = 9.46।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 9.46."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 9.46।"]}}, "chemistry-coordination-compounds_Q044": {"correctOption": 2, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(8) = 3.39.", "hi": "ΔS/R = 3.39।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 3.39."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 3.39।"]}}, "chemistry-coordination-compounds_Q045": {"correctOption": 0, "explanation": {"en": "log₁₀K = nE°/0.059 = 27.5.", "hi": "log₁₀K = 27.5।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 27.5."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 27.5।"]}}, "chemistry-coordination-compounds_Q046": {"correctOption": 0, "explanation": {"en": "n = 2 ions ⇒ i = 1 + (2−1)×0.2 = 1.2.", "hi": "i = 1 + (2−1)×0.2 = 1.2।"}, "steps": {"en": ["AB gives n = 2 ions.", "i = 1.2."], "hi": ["AB से n = 2 आयन बनते हैं।", "i = 1.2।"]}}, "chemistry-coordination-compounds_Q047": {"correctOption": 3, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 1.659 M.", "hi": "M_mix = 1.659 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 1.659 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 1.659 M।"]}}, "chemistry-coordination-compounds_Q048": {"correctOption": 0, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 7.7.", "hi": "pH = (pK_a1 + pK_a2)/2 = 7.7।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 7.7."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 7.7।"]}}, "chemistry-coordination-compounds_Q049": {"correctOption": 3, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(3) = 3.855.", "hi": "ΔS/R = 3.855।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 3.855."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 3.855।"]}}, "chemistry-coordination-compounds_Q050": {"correctOption": 2, "explanation": {"en": "log₁₀K = nE°/0.059 = 77.8.", "hi": "log₁₀K = 77.8।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 77.8."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 77.8।"]}}, "chemistry-coordination-compounds_Q051": {"correctOption": 2, "explanation": {"en": "n = 3 ions ⇒ i = 1 + (3−1)×0.53 = 2.06.", "hi": "i = 1 + (3−1)×0.53 = 2.06।"}, "steps": {"en": ["AB₂ gives n = 3 ions.", "i = 2.06."], "hi": ["AB₂ से n = 3 आयन बनते हैं।", "i = 2.06।"]}}, "chemistry-coordination-compounds_Q052": {"correctOption": 0, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 1.356 M.", "hi": "M_mix = 1.356 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 1.356 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 1.356 M।"]}}, "chemistry-coordination-compounds_Q053": {"correctOption": 2, "explanation": {"en": "Radial = n−l−1 = 1; Angular = l = 6.", "hi": "त्रिज्यीय = 1, कोणीय = 6।"}, "steps": {"en": ["Radial = n−l−1.", "Angular = l = 6."], "hi": ["त्रिज्यीय = n−l−1।", "कोणीय = 6।"]}}, "chemistry-coordination-compounds_Q054": {"correctOption": 0, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 5.89.", "hi": "pH = (pK_a1 + pK_a2)/2 = 5.89।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 5.89."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 5.89।"]}}, "chemistry-coordination-compounds_Q055": {"correctOption": 0, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(2) = 8.513.", "hi": "ΔS/R = 8.513।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 8.513."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 8.513।"]}}, "chemistry-coordination-compounds_Q056": {"correctOption": 1, "explanation": {"en": "log₁₀K = nE°/0.059 = 12.4.", "hi": "log₁₀K = 12.4।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 12.4."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 12.4।"]}}, "chemistry-coordination-compounds_Q057": {"correctOption": 3, "explanation": {"en": "n = 4 ions ⇒ i = 1 + (4−1)×0.48 = 2.44.", "hi": "i = 1 + (4−1)×0.48 = 2.44।"}, "steps": {"en": ["AB₃ gives n = 4 ions.", "i = 2.44."], "hi": ["AB₃ से n = 4 आयन बनते हैं।", "i = 2.44।"]}}, "chemistry-coordination-compounds_Q058": {"correctOption": 1, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 0.691 M.", "hi": "M_mix = 0.691 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 0.691 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 0.691 M।"]}}, "chemistry-coordination-compounds_Q059": {"correctOption": 0, "explanation": {"en": "Radial = n−l−1 = 3; Angular = l = 1.", "hi": "त्रिज्यीय = 3, कोणीय = 1।"}, "steps": {"en": ["Radial = n−l−1.", "Angular = l = 1."], "hi": ["त्रिज्यीय = n−l−1।", "कोणीय = 1।"]}}, "chemistry-coordination-compounds_Q060": {"correctOption": 0, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 6.95.", "hi": "pH = (pK_a1 + pK_a2)/2 = 6.95।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 6.95."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 6.95।"]}}, "chemistry-coordination-compounds_Q061": {"correctOption": 3, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(2) = 7.527.", "hi": "ΔS/R = 7.527।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 7.527."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 7.527।"]}}, "chemistry-coordination-compounds_Q062": {"correctOption": 1, "explanation": {"en": "log₁₀K = nE°/0.059 = 19.2.", "hi": "log₁₀K = 19.2।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 19.2."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 19.2।"]}}, "chemistry-coordination-compounds_Q063": {"correctOption": 2, "explanation": {"en": "n = 3 ions ⇒ i = 1 + (3−1)×0.94 = 2.88.", "hi": "i = 1 + (3−1)×0.94 = 2.88।"}, "steps": {"en": ["AB₂ gives n = 3 ions.", "i = 2.88."], "hi": ["AB₂ से n = 3 आयन बनते हैं।", "i = 2.88।"]}}, "chemistry-coordination-compounds_Q064": {"correctOption": 1, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 1.543 M.", "hi": "M_mix = 1.543 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 1.543 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 1.543 M।"]}}, "chemistry-coordination-compounds_Q065": {"correctOption": 1, "explanation": {"en": "Radial = n−l−1 = 1; Angular = l = 2.", "hi": "त्रिज्यीय = 1, कोणीय = 2।"}, "steps": {"en": ["Radial = n−l−1.", "Angular = l = 2."], "hi": ["त्रिज्यीय = n−l−1।", "कोणीय = 2।"]}}, "chemistry-coordination-compounds_Q066": {"correctOption": 1, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 8.16.", "hi": "pH = (pK_a1 + pK_a2)/2 = 8.16।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 8.16."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 8.16।"]}}, "chemistry-coordination-compounds_Q067": {"correctOption": 2, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(2) = 11.189.", "hi": "ΔS/R = 11.189।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 11.189."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 11.189।"]}}, "chemistry-coordination-compounds_Q068": {"correctOption": 3, "explanation": {"en": "log₁₀K = nE°/0.059 = 93.1.", "hi": "log₁₀K = 93.1।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 93.1."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 93.1।"]}}, "chemistry-coordination-compounds_Q069": {"correctOption": 0, "explanation": {"en": "n = 3 ions ⇒ i = 1 + (3−1)×0.9 = 2.8.", "hi": "i = 1 + (3−1)×0.9 = 2.8।"}, "steps": {"en": ["AB₂ gives n = 3 ions.", "i = 2.8."], "hi": ["AB₂ से n = 3 आयन बनते हैं।", "i = 2.8।"]}}, "chemistry-coordination-compounds_Q070": {"correctOption": 1, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 1.339 M.", "hi": "M_mix = 1.339 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 1.339 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 1.339 M।"]}}, "chemistry-coordination-compounds_Q071": {"correctOption": 0, "explanation": {"en": "Radial = n−l−1 = 1; Angular = l = 1.", "hi": "त्रिज्यीय = 1, कोणीय = 1।"}, "steps": {"en": ["Radial = n−l−1.", "Angular = l = 1."], "hi": ["त्रिज्यीय = n−l−1।", "कोणीय = 1।"]}}, "chemistry-coordination-compounds_Q072": {"correctOption": 3, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 7.38.", "hi": "pH = (pK_a1 + pK_a2)/2 = 7.38।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 7.38."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 7.38।"]}}, "chemistry-coordination-compounds_Q073": {"correctOption": 0, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(4) = 4.801.", "hi": "ΔS/R = 4.801।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 4.801."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 4.801।"]}}, "chemistry-coordination-compounds_Q074": {"correctOption": 2, "explanation": {"en": "log₁₀K = nE°/0.059 = 86.9.", "hi": "log₁₀K = 86.9।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 86.9."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 86.9।"]}}, "chemistry-coordination-compounds_Q075": {"correctOption": 0, "explanation": {"en": "n = 3 ions ⇒ i = 1 + (3−1)×0.8 = 2.6.", "hi": "i = 1 + (3−1)×0.8 = 2.6।"}, "steps": {"en": ["AB₂ gives n = 3 ions.", "i = 2.6."], "hi": ["AB₂ से n = 3 आयन बनते हैं।", "i = 2.6।"]}}, "chemistry-coordination-compounds_Q076": {"correctOption": 1, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 1.551 M.", "hi": "M_mix = 1.551 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 1.551 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 1.551 M।"]}}, "chemistry-coordination-compounds_Q077": {"correctOption": 3, "explanation": {"en": "Radial = n−l−1 = 2; Angular = l = 0.", "hi": "त्रिज्यीय = 2, कोणीय = 0।"}, "steps": {"en": ["Radial = n−l−1.", "Angular = l = 0."], "hi": ["त्रिज्यीय = n−l−1।", "कोणीय = 0।"]}}, "chemistry-coordination-compounds_Q078": {"correctOption": 0, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 8.85.", "hi": "pH = (pK_a1 + pK_a2)/2 = 8.85।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 8.85."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 8.85।"]}}, "chemistry-coordination-compounds_Q079": {"correctOption": 3, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(2) = 10.069.", "hi": "ΔS/R = 10.069।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 10.069."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 10.069।"]}}, "chemistry-coordination-compounds_Q080": {"correctOption": 1, "explanation": {"en": "log₁₀K = nE°/0.059 = 43.2.", "hi": "log₁₀K = 43.2।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 43.2."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 43.2।"]}}, "chemistry-coordination-compounds_Q081": {"correctOption": 0, "explanation": {"en": "n = 2 ions ⇒ i = 1 + (2−1)×0.45 = 1.45.", "hi": "i = 1 + (2−1)×0.45 = 1.45।"}, "steps": {"en": ["AB gives n = 2 ions.", "i = 1.45."], "hi": ["AB से n = 2 आयन बनते हैं।", "i = 1.45।"]}}, "chemistry-coordination-compounds_Q082": {"correctOption": 1, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 0.958 M.", "hi": "M_mix = 0.958 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 0.958 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 0.958 M।"]}}, "chemistry-coordination-compounds_Q083": {"correctOption": 3, "explanation": {"en": "Radial = n−l−1 = 0; Angular = l = 3.", "hi": "त्रिज्यीय = 0, कोणीय = 3।"}, "steps": {"en": ["Radial = n−l−1.", "Angular = l = 3."], "hi": ["त्रिज्यीय = n−l−1।", "कोणीय = 3।"]}}, "chemistry-coordination-compounds_Q084": {"correctOption": 3, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 8.33.", "hi": "pH = (pK_a1 + pK_a2)/2 = 8.33।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 8.33."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 8.33।"]}}, "chemistry-coordination-compounds_Q085": {"correctOption": 0, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(5) = 5.965.", "hi": "ΔS/R = 5.965।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 5.965."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 5.965।"]}}, "chemistry-coordination-compounds_Q086": {"correctOption": 3, "explanation": {"en": "log₁₀K = nE°/0.059 = 45.8.", "hi": "log₁₀K = 45.8।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 45.8."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 45.8।"]}}, "chemistry-coordination-compounds_Q087": {"correctOption": 0, "explanation": {"en": "n = 2 ions ⇒ i = 1 + (2−1)×0.75 = 1.75.", "hi": "i = 1 + (2−1)×0.75 = 1.75।"}, "steps": {"en": ["AB gives n = 2 ions.", "i = 1.75."], "hi": ["AB से n = 2 आयन बनते हैं।", "i = 1.75।"]}}, "chemistry-coordination-compounds_Q088": {"correctOption": 1, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 0.714 M.", "hi": "M_mix = 0.714 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 0.714 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 0.714 M।"]}}, "chemistry-coordination-compounds_Q089": {"correctOption": 0, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 6.12.", "hi": "pH = (pK_a1 + pK_a2)/2 = 6.12।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 6.12."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 6.12।"]}}, "chemistry-coordination-compounds_Q090": {"correctOption": 0, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(4) = 10.173.", "hi": "ΔS/R = 10.173।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 10.173."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 10.173।"]}}, "chemistry-coordination-compounds_Q091": {"correctOption": 1, "explanation": {"en": "log₁₀K = nE°/0.059 = 13.9.", "hi": "log₁₀K = 13.9।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 13.9."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 13.9।"]}}, "chemistry-coordination-compounds_Q092": {"correctOption": 3, "explanation": {"en": "n = 2 ions ⇒ i = 1 + (2−1)×0.29 = 1.29.", "hi": "i = 1 + (2−1)×0.29 = 1.29।"}, "steps": {"en": ["AB gives n = 2 ions.", "i = 1.29."], "hi": ["AB से n = 2 आयन बनते हैं।", "i = 1.29।"]}}, "chemistry-coordination-compounds_Q093": {"correctOption": 1, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 1.023 M.", "hi": "M_mix = 1.023 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 1.023 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 1.023 M।"]}}, "chemistry-coordination-compounds_Q094": {"correctOption": 1, "explanation": {"en": "Radial = n−l−1 = 0; Angular = l = 5.", "hi": "त्रिज्यीय = 0, कोणीय = 5।"}, "steps": {"en": ["Radial = n−l−1.", "Angular = l = 5."], "hi": ["त्रिज्यीय = n−l−1।", "कोणीय = 5।"]}}, "chemistry-coordination-compounds_Q095": {"correctOption": 0, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 7.23.", "hi": "pH = (pK_a1 + pK_a2)/2 = 7.23।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 7.23."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 7.23।"]}}, "chemistry-coordination-compounds_Q096": {"correctOption": 0, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(7) = 15.242.", "hi": "ΔS/R = 15.242।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 15.242."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 15.242।"]}}, "chemistry-coordination-compounds_Q097": {"correctOption": 0, "explanation": {"en": "log₁₀K = nE°/0.059 = 15.6.", "hi": "log₁₀K = 15.6।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 15.6."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 15.6।"]}}, "chemistry-coordination-compounds_Q098": {"correctOption": 1, "explanation": {"en": "n = 4 ions ⇒ i = 1 + (4−1)×0.35 = 2.05.", "hi": "i = 1 + (4−1)×0.35 = 2.05।"}, "steps": {"en": ["AB₃ gives n = 4 ions.", "i = 2.05."], "hi": ["AB₃ से n = 4 आयन बनते हैं।", "i = 2.05।"]}}, "chemistry-coordination-compounds_Q099": {"correctOption": 3, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 1.178 M.", "hi": "M_mix = 1.178 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 1.178 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 1.178 M।"]}}, "chemistry-coordination-compounds_Q100": {"correctOption": 0, "explanation": {"en": "Radial = n−l−1 = 1; Angular = l = 0.", "hi": "त्रिज्यीय = 1, कोणीय = 0।"}, "steps": {"en": ["Radial = n−l−1.", "Angular = l = 0."], "hi": ["त्रिज्यीय = n−l−1।", "कोणीय = 0।"]}}, "chemistry-coordination-compounds_Q101": {"correctOption": 0, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 7.97.", "hi": "pH = (pK_a1 + pK_a2)/2 = 7.97।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 7.97."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 7.97।"]}}, "chemistry-coordination-compounds_Q102": {"correctOption": 2, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(6) = 6.052.", "hi": "ΔS/R = 6.052।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 6.052."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 6.052।"]}}, "chemistry-coordination-compounds_Q103": {"correctOption": 2, "explanation": {"en": "log₁₀K = nE°/0.059 = 25.3.", "hi": "log₁₀K = 25.3।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 25.3."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 25.3।"]}}, "chemistry-coordination-compounds_Q104": {"correctOption": 2, "explanation": {"en": "n = 3 ions ⇒ i = 1 + (3−1)×0.55 = 2.1.", "hi": "i = 1 + (3−1)×0.55 = 2.1।"}, "steps": {"en": ["AB₂ gives n = 3 ions.", "i = 2.1."], "hi": ["AB₂ से n = 3 आयन बनते हैं।", "i = 2.1।"]}}, "chemistry-coordination-compounds_Q105": {"correctOption": 1, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 1.507 M.", "hi": "M_mix = 1.507 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 1.507 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 1.507 M।"]}}, "chemistry-coordination-compounds_Q106": {"correctOption": 3, "explanation": {"en": "Radial = n−l−1 = 5; Angular = l = 2.", "hi": "त्रिज्यीय = 5, कोणीय = 2।"}, "steps": {"en": ["Radial = n−l−1.", "Angular = l = 2."], "hi": ["त्रिज्यीय = n−l−1।", "कोणीय = 2।"]}}, "chemistry-coordination-compounds_Q107": {"correctOption": 1, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 7.36.", "hi": "pH = (pK_a1 + pK_a2)/2 = 7.36।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 7.36."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 7.36।"]}}, "chemistry-coordination-compounds_Q108": {"correctOption": 0, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(6) = 14.723.", "hi": "ΔS/R = 14.723।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 14.723."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 14.723।"]}}, "chemistry-coordination-compounds_Q109": {"correctOption": 3, "explanation": {"en": "log₁₀K = nE°/0.059 = 14.9.", "hi": "log₁₀K = 14.9।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 14.9."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 14.9।"]}}, "chemistry-coordination-compounds_Q110": {"correctOption": 2, "explanation": {"en": "n = 4 ions ⇒ i = 1 + (4−1)×0.63 = 2.89.", "hi": "i = 1 + (4−1)×0.63 = 2.89।"}, "steps": {"en": ["AB₃ gives n = 4 ions.", "i = 2.89."], "hi": ["AB₃ से n = 4 आयन बनते हैं।", "i = 2.89।"]}}, "chemistry-coordination-compounds_Q111": {"correctOption": 1, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 1.668 M.", "hi": "M_mix = 1.668 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 1.668 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 1.668 M।"]}}, "chemistry-coordination-compounds_Q112": {"correctOption": 3, "explanation": {"en": "Radial = n−l−1 = 4; Angular = l = 0.", "hi": "त्रिज्यीय = 4, कोणीय = 0।"}, "steps": {"en": ["Radial = n−l−1.", "Angular = l = 0."], "hi": ["त्रिज्यीय = n−l−1।", "कोणीय = 0।"]}}, "chemistry-coordination-compounds_Q113": {"correctOption": 0, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 9.16.", "hi": "pH = (pK_a1 + pK_a2)/2 = 9.16।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 9.16."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 9.16।"]}}, "chemistry-coordination-compounds_Q114": {"correctOption": 2, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(3) = 2.33.", "hi": "ΔS/R = 2.33।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 2.33."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 2.33।"]}}, "chemistry-coordination-compounds_Q115": {"correctOption": 3, "explanation": {"en": "log₁₀K = nE°/0.059 = 47.8.", "hi": "log₁₀K = 47.8।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 47.8."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 47.8।"]}}, "chemistry-coordination-compounds_Q116": {"correctOption": 1, "explanation": {"en": "n = 2 ions ⇒ i = 1 + (2−1)×0.71 = 1.71.", "hi": "i = 1 + (2−1)×0.71 = 1.71।"}, "steps": {"en": ["AB gives n = 2 ions.", "i = 1.71."], "hi": ["AB से n = 2 आयन बनते हैं।", "i = 1.71।"]}}, "chemistry-coordination-compounds_Q117": {"correctOption": 1, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 2.168 M.", "hi": "M_mix = 2.168 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 2.168 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 2.168 M।"]}}, "chemistry-coordination-compounds_Q118": {"correctOption": 2, "explanation": {"en": "Radial = n−l−1 = 1; Angular = l = 3.", "hi": "त्रिज्यीय = 1, कोणीय = 3।"}, "steps": {"en": ["Radial = n−l−1.", "Angular = l = 3."], "hi": ["त्रिज्यीय = n−l−1।", "कोणीय = 3।"]}}, "chemistry-coordination-compounds_Q119": {"correctOption": 3, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 8.18.", "hi": "pH = (pK_a1 + pK_a2)/2 = 8.18।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 8.18."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 8.18।"]}}, "chemistry-coordination-compounds_Q120": {"correctOption": 0, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(4) = 2.118.", "hi": "ΔS/R = 2.118।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 2.118."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 2.118।"]}}, "chemistry-coordination-compounds_Q121": {"correctOption": 3, "explanation": {"en": "log₁₀K = nE°/0.059 = 28.5.", "hi": "log₁₀K = 28.5।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 28.5."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 28.5।"]}}, "chemistry-coordination-compounds_Q122": {"correctOption": 1, "explanation": {"en": "n = 4 ions ⇒ i = 1 + (4−1)×0.32 = 1.96.", "hi": "i = 1 + (4−1)×0.32 = 1.96।"}, "steps": {"en": ["AB₃ gives n = 4 ions.", "i = 1.96."], "hi": ["AB₃ से n = 4 आयन बनते हैं।", "i = 1.96।"]}}, "chemistry-coordination-compounds_Q123": {"correctOption": 1, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 0.931 M.", "hi": "M_mix = 0.931 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 0.931 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 0.931 M।"]}}, "chemistry-coordination-compounds_Q124": {"correctOption": 3, "explanation": {"en": "Radial = n−l−1 = 3; Angular = l = 2.", "hi": "त्रिज्यीय = 3, कोणीय = 2।"}, "steps": {"en": ["Radial = n−l−1.", "Angular = l = 2."], "hi": ["त्रिज्यीय = n−l−1।", "कोणीय = 2।"]}}, "chemistry-coordination-compounds_Q125": {"correctOption": 0, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 7.93.", "hi": "pH = (pK_a1 + pK_a2)/2 = 7.93।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 7.93."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 7.93।"]}}, "chemistry-coordination-compounds_Q126": {"correctOption": 0, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(5) = 8.648.", "hi": "ΔS/R = 8.648।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 8.648."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 8.648।"]}}, "chemistry-coordination-compounds_Q127": {"correctOption": 0, "explanation": {"en": "log₁₀K = nE°/0.059 = 62.5.", "hi": "log₁₀K = 62.5।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 62.5."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 62.5।"]}}, "chemistry-coordination-compounds_Q128": {"correctOption": 0, "explanation": {"en": "n = 4 ions ⇒ i = 1 + (4−1)×0.34 = 2.02.", "hi": "i = 1 + (4−1)×0.34 = 2.02।"}, "steps": {"en": ["AB₃ gives n = 4 ions.", "i = 2.02."], "hi": ["AB₃ से n = 4 आयन बनते हैं।", "i = 2.02।"]}}, "chemistry-coordination-compounds_Q129": {"correctOption": 0, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 1.994 M.", "hi": "M_mix = 1.994 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 1.994 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 1.994 M।"]}}, "chemistry-coordination-compounds_Q130": {"correctOption": 0, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 7.13.", "hi": "pH = (pK_a1 + pK_a2)/2 = 7.13।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 7.13."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 7.13।"]}}, "chemistry-coordination-compounds_Q131": {"correctOption": 1, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(4) = 8.244.", "hi": "ΔS/R = 8.244।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 8.244."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 8.244।"]}}, "chemistry-coordination-compounds_Q132": {"correctOption": 3, "explanation": {"en": "log₁₀K = nE°/0.059 = 10.5.", "hi": "log₁₀K = 10.5।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 10.5."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 10.5।"]}}, "chemistry-coordination-compounds_Q133": {"correctOption": 3, "explanation": {"en": "n = 3 ions ⇒ i = 1 + (3−1)×0.23 = 1.46.", "hi": "i = 1 + (3−1)×0.23 = 1.46।"}, "steps": {"en": ["AB₂ gives n = 3 ions.", "i = 1.46."], "hi": ["AB₂ से n = 3 आयन बनते हैं।", "i = 1.46।"]}}, "chemistry-coordination-compounds_Q134": {"correctOption": 3, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 2.262 M.", "hi": "M_mix = 2.262 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 2.262 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 2.262 M।"]}}, "chemistry-coordination-compounds_Q135": {"correctOption": 1, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 7.86.", "hi": "pH = (pK_a1 + pK_a2)/2 = 7.86।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 7.86."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 7.86।"]}}, "chemistry-coordination-compounds_Q136": {"correctOption": 1, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(4) = 5.582.", "hi": "ΔS/R = 5.582।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 5.582."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 5.582।"]}}, "chemistry-coordination-compounds_Q137": {"correctOption": 0, "explanation": {"en": "log₁₀K = nE°/0.059 = 58.5.", "hi": "log₁₀K = 58.5।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 58.5."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 58.5।"]}}, "chemistry-coordination-compounds_Q138": {"correctOption": 1, "explanation": {"en": "n = 2 ions ⇒ i = 1 + (2−1)×0.42 = 1.42.", "hi": "i = 1 + (2−1)×0.42 = 1.42।"}, "steps": {"en": ["AB gives n = 2 ions.", "i = 1.42."], "hi": ["AB से n = 2 आयन बनते हैं।", "i = 1.42।"]}}, "chemistry-coordination-compounds_Q139": {"correctOption": 0, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 0.824 M.", "hi": "M_mix = 0.824 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 0.824 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 0.824 M।"]}}, "chemistry-coordination-compounds_Q140": {"correctOption": 1, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 5.8.", "hi": "pH = (pK_a1 + pK_a2)/2 = 5.8।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 5.8."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 5.8।"]}}, "chemistry-coordination-compounds_Q141": {"correctOption": 0, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(2) = 6.771.", "hi": "ΔS/R = 6.771।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 6.771."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 6.771।"]}}, "chemistry-coordination-compounds_Q142": {"correctOption": 0, "explanation": {"en": "log₁₀K = nE°/0.059 = 55.6.", "hi": "log₁₀K = 55.6।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 55.6."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 55.6।"]}}, "chemistry-coordination-compounds_Q143": {"correctOption": 2, "explanation": {"en": "n = 4 ions ⇒ i = 1 + (4−1)×0.23 = 1.69.", "hi": "i = 1 + (4−1)×0.23 = 1.69।"}, "steps": {"en": ["AB₃ gives n = 4 ions.", "i = 1.69."], "hi": ["AB₃ से n = 4 आयन बनते हैं।", "i = 1.69।"]}}, "chemistry-coordination-compounds_Q144": {"correctOption": 3, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 1.376 M.", "hi": "M_mix = 1.376 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 1.376 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 1.376 M।"]}}, "chemistry-coordination-compounds_Q145": {"correctOption": 3, "explanation": {"en": "Radial = n−l−1 = 1; Angular = l = 5.", "hi": "त्रिज्यीय = 1, कोणीय = 5।"}, "steps": {"en": ["Radial = n−l−1.", "Angular = l = 5."], "hi": ["त्रिज्यीय = n−l−1।", "कोणीय = 5।"]}}, "chemistry-coordination-compounds_Q146": {"correctOption": 1, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 7.76.", "hi": "pH = (pK_a1 + pK_a2)/2 = 7.76।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 7.76."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 7.76।"]}}, "chemistry-coordination-compounds_Q147": {"correctOption": 2, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(7) = 10.926.", "hi": "ΔS/R = 10.926।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 10.926."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 10.926।"]}}, "chemistry-coordination-compounds_Q148": {"correctOption": 3, "explanation": {"en": "log₁₀K = nE°/0.059 = 6.6.", "hi": "log₁₀K = 6.6।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 6.6."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 6.6।"]}}, "chemistry-coordination-compounds_Q149": {"correctOption": 0, "explanation": {"en": "n = 4 ions ⇒ i = 1 + (4−1)×0.52 = 2.56.", "hi": "i = 1 + (4−1)×0.52 = 2.56।"}, "steps": {"en": ["AB₃ gives n = 4 ions.", "i = 2.56."], "hi": ["AB₃ से n = 4 आयन बनते हैं।", "i = 2.56।"]}}, "chemistry-coordination-compounds_Q150": {"correctOption": 2, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 1.299 M.", "hi": "M_mix = 1.299 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 1.299 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 1.299 M।"]}}, "chemistry-coordination-compounds_Q151": {"correctOption": 2, "explanation": {"en": "Radial = n−l−1 = 1; Angular = l = 4.", "hi": "त्रिज्यीय = 1, कोणीय = 4।"}, "steps": {"en": ["Radial = n−l−1.", "Angular = l = 4."], "hi": ["त्रिज्यीय = n−l−1।", "कोणीय = 4।"]}}, "chemistry-coordination-compounds_Q152": {"correctOption": 3, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 8.0.", "hi": "pH = (pK_a1 + pK_a2)/2 = 8.0।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 8.0."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 8.0।"]}}, "chemistry-coordination-compounds_Q153": {"correctOption": 1, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(3) = 14.802.", "hi": "ΔS/R = 14.802।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 14.802."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 14.802।"]}}, "chemistry-coordination-compounds_Q154": {"correctOption": 3, "explanation": {"en": "log₁₀K = nE°/0.059 = 29.0.", "hi": "log₁₀K = 29.0।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 29.0."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 29.0।"]}}, "chemistry-coordination-compounds_Q155": {"correctOption": 3, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 0.43 M.", "hi": "M_mix = 0.43 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 0.43 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 0.43 M।"]}}, "chemistry-coordination-compounds_Q156": {"correctOption": 0, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 6.32.", "hi": "pH = (pK_a1 + pK_a2)/2 = 6.32।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 6.32."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 6.32।"]}}, "chemistry-coordination-compounds_Q157": {"correctOption": 3, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(4) = 5.443.", "hi": "ΔS/R = 5.443।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 5.443."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 5.443।"]}}, "chemistry-coordination-compounds_Q158": {"correctOption": 0, "explanation": {"en": "log₁₀K = nE°/0.059 = 73.2.", "hi": "log₁₀K = 73.2।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 73.2."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 73.2।"]}}, "chemistry-coordination-compounds_Q159": {"correctOption": 0, "explanation": {"en": "n = 4 ions ⇒ i = 1 + (4−1)×0.86 = 3.58.", "hi": "i = 1 + (4−1)×0.86 = 3.58।"}, "steps": {"en": ["AB₃ gives n = 4 ions.", "i = 3.58."], "hi": ["AB₃ से n = 4 आयन बनते हैं।", "i = 3.58।"]}}, "chemistry-coordination-compounds_Q160": {"correctOption": 0, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 1.579 M.", "hi": "M_mix = 1.579 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 1.579 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 1.579 M।"]}}, "chemistry-coordination-compounds_Q161": {"correctOption": 3, "explanation": {"en": "Radial = n−l−1 = 0; Angular = l = 4.", "hi": "त्रिज्यीय = 0, कोणीय = 4।"}, "steps": {"en": ["Radial = n−l−1.", "Angular = l = 4."], "hi": ["त्रिज्यीय = n−l−1।", "कोणीय = 4।"]}}, "chemistry-coordination-compounds_Q162": {"correctOption": 1, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 7.08.", "hi": "pH = (pK_a1 + pK_a2)/2 = 7.08।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 7.08."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 7.08।"]}}, "chemistry-coordination-compounds_Q163": {"correctOption": 2, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(6) = 11.25.", "hi": "ΔS/R = 11.25।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 11.25."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 11.25।"]}}, "chemistry-coordination-compounds_Q164": {"correctOption": 1, "explanation": {"en": "log₁₀K = nE°/0.059 = 62.7.", "hi": "log₁₀K = 62.7।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 62.7."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 62.7।"]}}, "chemistry-coordination-compounds_Q165": {"correctOption": 1, "explanation": {"en": "n = 3 ions ⇒ i = 1 + (3−1)×0.59 = 2.18.", "hi": "i = 1 + (3−1)×0.59 = 2.18।"}, "steps": {"en": ["AB₂ gives n = 3 ions.", "i = 2.18."], "hi": ["AB₂ से n = 3 आयन बनते हैं।", "i = 2.18।"]}}, "chemistry-coordination-compounds_Q166": {"correctOption": 1, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 1.264 M.", "hi": "M_mix = 1.264 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 1.264 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 1.264 M।"]}}, "chemistry-coordination-compounds_Q167": {"correctOption": 1, "explanation": {"en": "Radial = n−l−1 = 5; Angular = l = 1.", "hi": "त्रिज्यीय = 5, कोणीय = 1।"}, "steps": {"en": ["Radial = n−l−1.", "Angular = l = 1."], "hi": ["त्रिज्यीय = n−l−1।", "कोणीय = 1।"]}}, "chemistry-coordination-compounds_Q168": {"correctOption": 1, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 7.0.", "hi": "pH = (pK_a1 + pK_a2)/2 = 7.0।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 7.0."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 7.0।"]}}, "chemistry-coordination-compounds_Q169": {"correctOption": 1, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(3) = 12.063.", "hi": "ΔS/R = 12.063।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 12.063."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 12.063।"]}}, "chemistry-coordination-compounds_Q170": {"correctOption": 1, "explanation": {"en": "log₁₀K = nE°/0.059 = 66.6.", "hi": "log₁₀K = 66.6।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 66.6."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 66.6।"]}}, "chemistry-coordination-compounds_Q171": {"correctOption": 2, "explanation": {"en": "n = 3 ions ⇒ i = 1 + (3−1)×0.82 = 2.64.", "hi": "i = 1 + (3−1)×0.82 = 2.64।"}, "steps": {"en": ["AB₂ gives n = 3 ions.", "i = 2.64."], "hi": ["AB₂ से n = 3 आयन बनते हैं।", "i = 2.64।"]}}, "chemistry-coordination-compounds_Q172": {"correctOption": 1, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 1.321 M.", "hi": "M_mix = 1.321 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 1.321 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 1.321 M।"]}}, "chemistry-coordination-compounds_Q173": {"correctOption": 2, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 7.96.", "hi": "pH = (pK_a1 + pK_a2)/2 = 7.96।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 7.96."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 7.96।"]}}, "chemistry-coordination-compounds_Q174": {"correctOption": 3, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(5) = 12.583.", "hi": "ΔS/R = 12.583।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 12.583."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 12.583।"]}}, "chemistry-coordination-compounds_Q175": {"correctOption": 0, "explanation": {"en": "log₁₀K = nE°/0.059 = 4.4.", "hi": "log₁₀K = 4.4।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 4.4."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 4.4।"]}}, "chemistry-coordination-compounds_Q176": {"correctOption": 3, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 0.379 M.", "hi": "M_mix = 0.379 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 0.379 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 0.379 M।"]}}, "chemistry-coordination-compounds_Q177": {"correctOption": 3, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 7.78.", "hi": "pH = (pK_a1 + pK_a2)/2 = 7.78।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 7.78."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 7.78।"]}}, "chemistry-coordination-compounds_Q178": {"correctOption": 3, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(5) = 4.995.", "hi": "ΔS/R = 4.995।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 4.995."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 4.995।"]}}, "chemistry-coordination-compounds_Q179": {"correctOption": 0, "explanation": {"en": "log₁₀K = nE°/0.059 = 57.6.", "hi": "log₁₀K = 57.6।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 57.6."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 57.6।"]}}, "chemistry-coordination-compounds_Q180": {"correctOption": 2, "explanation": {"en": "n = 2 ions ⇒ i = 1 + (2−1)×0.4 = 1.4.", "hi": "i = 1 + (2−1)×0.4 = 1.4।"}, "steps": {"en": ["AB gives n = 2 ions.", "i = 1.4."], "hi": ["AB से n = 2 आयन बनते हैं।", "i = 1.4।"]}}, "chemistry-coordination-compounds_Q181": {"correctOption": 0, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 2.329 M.", "hi": "M_mix = 2.329 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 2.329 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 2.329 M।"]}}, "chemistry-coordination-compounds_Q182": {"correctOption": 2, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 7.5.", "hi": "pH = (pK_a1 + pK_a2)/2 = 7.5।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 7.5."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 7.5।"]}}, "chemistry-coordination-compounds_Q183": {"correctOption": 2, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(5) = 4.175.", "hi": "ΔS/R = 4.175।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 4.175."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 4.175।"]}}, "chemistry-coordination-compounds_Q184": {"correctOption": 0, "explanation": {"en": "log₁₀K = nE°/0.059 = 7.8.", "hi": "log₁₀K = 7.8।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 7.8."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 7.8।"]}}, "chemistry-coordination-compounds_Q185": {"correctOption": 1, "explanation": {"en": "n = 4 ions ⇒ i = 1 + (4−1)×0.62 = 2.86.", "hi": "i = 1 + (4−1)×0.62 = 2.86।"}, "steps": {"en": ["AB₃ gives n = 4 ions.", "i = 2.86."], "hi": ["AB₃ से n = 4 आयन बनते हैं।", "i = 2.86।"]}}, "chemistry-coordination-compounds_Q186": {"correctOption": 2, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 1.133 M.", "hi": "M_mix = 1.133 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 1.133 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 1.133 M।"]}}, "chemistry-coordination-compounds_Q187": {"correctOption": 1, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 7.01.", "hi": "pH = (pK_a1 + pK_a2)/2 = 7.01।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 7.01."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 7.01।"]}}, "chemistry-coordination-compounds_Q188": {"correctOption": 3, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(8) = 16.233.", "hi": "ΔS/R = 16.233।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 16.233."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 16.233।"]}}, "chemistry-coordination-compounds_Q189": {"correctOption": 0, "explanation": {"en": "log₁₀K = nE°/0.059 = 90.0.", "hi": "log₁₀K = 90.0।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 90.0."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 90.0।"]}}, "chemistry-coordination-compounds_Q190": {"correctOption": 2, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 1.034 M.", "hi": "M_mix = 1.034 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 1.034 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 1.034 M।"]}}, "chemistry-coordination-compounds_Q191": {"correctOption": 0, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 8.43.", "hi": "pH = (pK_a1 + pK_a2)/2 = 8.43।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 8.43."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 8.43।"]}}, "chemistry-coordination-compounds_Q192": {"correctOption": 3, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(2) = 1.249.", "hi": "ΔS/R = 1.249।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 1.249."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 1.249।"]}}, "chemistry-coordination-compounds_Q193": {"correctOption": 0, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 0.652 M.", "hi": "M_mix = 0.652 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 0.652 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 0.652 M।"]}}, "chemistry-coordination-compounds_Q194": {"correctOption": 3, "explanation": {"en": "Radial = n−l−1 = 0; Angular = l = 7.", "hi": "त्रिज्यीय = 0, कोणीय = 7।"}, "steps": {"en": ["Radial = n−l−1.", "Angular = l = 7."], "hi": ["त्रिज्यीय = n−l−1।", "कोणीय = 7।"]}}, "chemistry-coordination-compounds_Q195": {"correctOption": 2, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 7.54.", "hi": "pH = (pK_a1 + pK_a2)/2 = 7.54।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 7.54."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 7.54।"]}}, "chemistry-coordination-compounds_Q196": {"correctOption": 2, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(2) = 6.342.", "hi": "ΔS/R = 6.342।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 6.342."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 6.342।"]}}, "chemistry-coordination-compounds_Q197": {"correctOption": 3, "explanation": {"en": "log₁₀K = nE°/0.059 = 15.9.", "hi": "log₁₀K = 15.9।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 15.9."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 15.9।"]}}, "chemistry-coordination-compounds_Q198": {"correctOption": 2, "explanation": {"en": "n = 4 ions ⇒ i = 1 + (4−1)×0.25 = 1.75.", "hi": "i = 1 + (4−1)×0.25 = 1.75।"}, "steps": {"en": ["AB₃ gives n = 4 ions.", "i = 1.75."], "hi": ["AB₃ से n = 4 आयन बनते हैं।", "i = 1.75।"]}}, "chemistry-coordination-compounds_Q199": {"correctOption": 1, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 0.762 M.", "hi": "M_mix = 0.762 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 0.762 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 0.762 M।"]}}, "chemistry-coordination-compounds_Q200": {"correctOption": 2, "explanation": {"en": "Radial = n−l−1 = 5; Angular = l = 0.", "hi": "त्रिज्यीय = 5, कोणीय = 0।"}, "steps": {"en": ["Radial = n−l−1.", "Angular = l = 0."], "hi": ["त्रिज्यीय = n−l−1।", "कोणीय = 0।"]}}, "chemistry-coordination-compounds_Q201": {"correctOption": 2, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 6.56.", "hi": "pH = (pK_a1 + pK_a2)/2 = 6.56।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 6.56."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 6.56।"]}}, "chemistry-coordination-compounds_Q202": {"correctOption": 0, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(4) = 17.264.", "hi": "ΔS/R = 17.264।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 17.264."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 17.264।"]}}, "chemistry-coordination-compounds_Q203": {"correctOption": 0, "explanation": {"en": "log₁₀K = nE°/0.059 = 36.3.", "hi": "log₁₀K = 36.3।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 36.3."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 36.3।"]}}, "chemistry-coordination-compounds_Q204": {"correctOption": 0, "explanation": {"en": "n = 4 ions ⇒ i = 1 + (4−1)×0.29 = 1.87.", "hi": "i = 1 + (4−1)×0.29 = 1.87।"}, "steps": {"en": ["AB₃ gives n = 4 ions.", "i = 1.87."], "hi": ["AB₃ से n = 4 आयन बनते हैं।", "i = 1.87।"]}}, "chemistry-coordination-compounds_Q205": {"correctOption": 2, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 1.295 M.", "hi": "M_mix = 1.295 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 1.295 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 1.295 M।"]}}, "chemistry-coordination-compounds_Q206": {"correctOption": 0, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 6.42.", "hi": "pH = (pK_a1 + pK_a2)/2 = 6.42।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 6.42."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 6.42।"]}}, "chemistry-coordination-compounds_Q207": {"correctOption": 2, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(6) = 14.346.", "hi": "ΔS/R = 14.346।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 14.346."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 14.346।"]}}, "chemistry-coordination-compounds_Q208": {"correctOption": 1, "explanation": {"en": "log₁₀K = nE°/0.059 = 42.7.", "hi": "log₁₀K = 42.7।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 42.7."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 42.7।"]}}, "chemistry-coordination-compounds_Q209": {"correctOption": 3, "explanation": {"en": "n = 3 ions ⇒ i = 1 + (3−1)×0.36 = 1.72.", "hi": "i = 1 + (3−1)×0.36 = 1.72।"}, "steps": {"en": ["AB₂ gives n = 3 ions.", "i = 1.72."], "hi": ["AB₂ से n = 3 आयन बनते हैं।", "i = 1.72।"]}}, "chemistry-coordination-compounds_Q210": {"correctOption": 3, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 0.31 M.", "hi": "M_mix = 0.31 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 0.31 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 0.31 M।"]}}, "chemistry-coordination-compounds_Q211": {"correctOption": 2, "explanation": {"en": "Radial = n−l−1 = 4; Angular = l = 2.", "hi": "त्रिज्यीय = 4, कोणीय = 2।"}, "steps": {"en": ["Radial = n−l−1.", "Angular = l = 2."], "hi": ["त्रिज्यीय = n−l−1।", "कोणीय = 2।"]}}, "chemistry-coordination-compounds_Q212": {"correctOption": 2, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 7.58.", "hi": "pH = (pK_a1 + pK_a2)/2 = 7.58।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 7.58."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 7.58।"]}}, "chemistry-coordination-compounds_Q213": {"correctOption": 3, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(7) = 18.681.", "hi": "ΔS/R = 18.681।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 18.681."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 18.681।"]}}, "chemistry-coordination-compounds_Q214": {"correctOption": 3, "explanation": {"en": "log₁₀K = nE°/0.059 = 30.5.", "hi": "log₁₀K = 30.5।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 30.5."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 30.5।"]}}, "chemistry-coordination-compounds_Q215": {"correctOption": 1, "explanation": {"en": "n = 4 ions ⇒ i = 1 + (4−1)×0.22 = 1.66.", "hi": "i = 1 + (4−1)×0.22 = 1.66।"}, "steps": {"en": ["AB₃ gives n = 4 ions.", "i = 1.66."], "hi": ["AB₃ से n = 4 आयन बनते हैं।", "i = 1.66।"]}}, "chemistry-coordination-compounds_Q216": {"correctOption": 1, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 1.207 M.", "hi": "M_mix = 1.207 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 1.207 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 1.207 M।"]}}, "chemistry-coordination-compounds_Q217": {"correctOption": 0, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 7.69.", "hi": "pH = (pK_a1 + pK_a2)/2 = 7.69।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 7.69."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 7.69।"]}}, "chemistry-coordination-compounds_Q218": {"correctOption": 0, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(5) = 11.57.", "hi": "ΔS/R = 11.57।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 11.57."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 11.57।"]}}, "chemistry-coordination-compounds_Q219": {"correctOption": 1, "explanation": {"en": "log₁₀K = nE°/0.059 = 18.3.", "hi": "log₁₀K = 18.3।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 18.3."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 18.3।"]}}, "chemistry-coordination-compounds_Q220": {"correctOption": 3, "explanation": {"en": "n = 2 ions ⇒ i = 1 + (2−1)×0.3 = 1.3.", "hi": "i = 1 + (2−1)×0.3 = 1.3।"}, "steps": {"en": ["AB gives n = 2 ions.", "i = 1.3."], "hi": ["AB से n = 2 आयन बनते हैं।", "i = 1.3।"]}}, "chemistry-coordination-compounds_Q221": {"correctOption": 0, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 0.927 M.", "hi": "M_mix = 0.927 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 0.927 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 0.927 M।"]}}, "chemistry-coordination-compounds_Q222": {"correctOption": 0, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 8.27.", "hi": "pH = (pK_a1 + pK_a2)/2 = 8.27।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 8.27."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 8.27।"]}}, "chemistry-coordination-compounds_Q223": {"correctOption": 1, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(3) = 10.966.", "hi": "ΔS/R = 10.966।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 10.966."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 10.966।"]}}, "chemistry-coordination-compounds_Q224": {"correctOption": 0, "explanation": {"en": "n = 2 ions ⇒ i = 1 + (2−1)×0.56 = 1.56.", "hi": "i = 1 + (2−1)×0.56 = 1.56।"}, "steps": {"en": ["AB gives n = 2 ions.", "i = 1.56."], "hi": ["AB से n = 2 आयन बनते हैं।", "i = 1.56।"]}}, "chemistry-coordination-compounds_Q225": {"correctOption": 2, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 0.962 M.", "hi": "M_mix = 0.962 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 0.962 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 0.962 M।"]}}, "chemistry-coordination-compounds_Q226": {"correctOption": 2, "explanation": {"en": "Radial = n−l−1 = 0; Angular = l = 2.", "hi": "त्रिज्यीय = 0, कोणीय = 2।"}, "steps": {"en": ["Radial = n−l−1.", "Angular = l = 2."], "hi": ["त्रिज्यीय = n−l−1।", "कोणीय = 2।"]}}, "chemistry-coordination-compounds_Q227": {"correctOption": 1, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 7.89.", "hi": "pH = (pK_a1 + pK_a2)/2 = 7.89।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 7.89."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 7.89।"]}}, "chemistry-coordination-compounds_Q228": {"correctOption": 2, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(6) = 5.114.", "hi": "ΔS/R = 5.114।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 5.114."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 5.114।"]}}, "chemistry-coordination-compounds_Q229": {"correctOption": 2, "explanation": {"en": "n = 3 ions ⇒ i = 1 + (3−1)×0.15 = 1.3.", "hi": "i = 1 + (3−1)×0.15 = 1.3।"}, "steps": {"en": ["AB₂ gives n = 3 ions.", "i = 1.3."], "hi": ["AB₂ से n = 3 आयन बनते हैं।", "i = 1.3।"]}}, "chemistry-coordination-compounds_Q230": {"correctOption": 3, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 1.456 M.", "hi": "M_mix = 1.456 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 1.456 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 1.456 M।"]}}, "chemistry-coordination-compounds_Q231": {"correctOption": 3, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 7.84.", "hi": "pH = (pK_a1 + pK_a2)/2 = 7.84।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 7.84."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 7.84।"]}}, "chemistry-coordination-compounds_Q232": {"correctOption": 0, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(4) = 9.286.", "hi": "ΔS/R = 9.286।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 9.286."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 9.286।"]}}, "chemistry-coordination-compounds_Q233": {"correctOption": 2, "explanation": {"en": "log₁₀K = nE°/0.059 = 4.2.", "hi": "log₁₀K = 4.2।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 4.2."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 4.2।"]}}, "chemistry-coordination-compounds_Q234": {"correctOption": 2, "explanation": {"en": "n = 2 ions ⇒ i = 1 + (2−1)×0.59 = 1.59.", "hi": "i = 1 + (2−1)×0.59 = 1.59।"}, "steps": {"en": ["AB gives n = 2 ions.", "i = 1.59."], "hi": ["AB से n = 2 आयन बनते हैं।", "i = 1.59।"]}}, "chemistry-coordination-compounds_Q235": {"correctOption": 3, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 0.71 M.", "hi": "M_mix = 0.71 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 0.71 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 0.71 M।"]}}, "chemistry-coordination-compounds_Q236": {"correctOption": 3, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 7.71.", "hi": "pH = (pK_a1 + pK_a2)/2 = 7.71।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 7.71."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 7.71।"]}}, "chemistry-coordination-compounds_Q237": {"correctOption": 2, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(8) = 7.836.", "hi": "ΔS/R = 7.836।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 7.836."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 7.836।"]}}, "chemistry-coordination-compounds_Q238": {"correctOption": 3, "explanation": {"en": "log₁₀K = nE°/0.059 = 17.1.", "hi": "log₁₀K = 17.1।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 17.1."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 17.1।"]}}, "chemistry-coordination-compounds_Q239": {"correctOption": 3, "explanation": {"en": "n = 4 ions ⇒ i = 1 + (4−1)×0.42 = 2.26.", "hi": "i = 1 + (4−1)×0.42 = 2.26।"}, "steps": {"en": ["AB₃ gives n = 4 ions.", "i = 2.26."], "hi": ["AB₃ से n = 4 आयन बनते हैं।", "i = 2.26।"]}}, "chemistry-coordination-compounds_Q240": {"correctOption": 1, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 0.836 M.", "hi": "M_mix = 0.836 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 0.836 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 0.836 M।"]}}, "chemistry-coordination-compounds_Q241": {"correctOption": 2, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 6.8.", "hi": "pH = (pK_a1 + pK_a2)/2 = 6.8।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 6.8."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 6.8।"]}}, "chemistry-coordination-compounds_Q242": {"correctOption": 2, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(3) = 1.575.", "hi": "ΔS/R = 1.575।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 1.575."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 1.575।"]}}, "chemistry-coordination-compounds_Q243": {"correctOption": 1, "explanation": {"en": "log₁₀K = nE°/0.059 = 85.9.", "hi": "log₁₀K = 85.9।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 85.9."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 85.9।"]}}, "chemistry-coordination-compounds_Q244": {"correctOption": 2, "explanation": {"en": "n = 4 ions ⇒ i = 1 + (4−1)×0.28 = 1.84.", "hi": "i = 1 + (4−1)×0.28 = 1.84।"}, "steps": {"en": ["AB₃ gives n = 4 ions.", "i = 1.84."], "hi": ["AB₃ से n = 4 आयन बनते हैं।", "i = 1.84।"]}}, "chemistry-coordination-compounds_Q245": {"correctOption": 2, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 1.994 M.", "hi": "M_mix = 1.994 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 1.994 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 1.994 M।"]}}, "chemistry-coordination-compounds_Q246": {"correctOption": 0, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 7.09.", "hi": "pH = (pK_a1 + pK_a2)/2 = 7.09।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 7.09."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 7.09।"]}}, "chemistry-coordination-compounds_Q247": {"correctOption": 0, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(6) = 2.677.", "hi": "ΔS/R = 2.677।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 2.677."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 2.677।"]}}, "chemistry-coordination-compounds_Q248": {"correctOption": 1, "explanation": {"en": "log₁₀K = nE°/0.059 = 26.3.", "hi": "log₁₀K = 26.3।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 26.3."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 26.3।"]}}, "chemistry-coordination-compounds_Q249": {"correctOption": 0, "explanation": {"en": "n = 2 ions ⇒ i = 1 + (2−1)×0.62 = 1.62.", "hi": "i = 1 + (2−1)×0.62 = 1.62।"}, "steps": {"en": ["AB gives n = 2 ions.", "i = 1.62."], "hi": ["AB से n = 2 आयन बनते हैं।", "i = 1.62।"]}}, "chemistry-coordination-compounds_Q250": {"correctOption": 1, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 0.831 M.", "hi": "M_mix = 0.831 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 0.831 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 0.831 M।"]}}, "chemistry-coordination-compounds_Q251": {"correctOption": 2, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 6.45.", "hi": "pH = (pK_a1 + pK_a2)/2 = 6.45।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 6.45."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 6.45।"]}}, "chemistry-coordination-compounds_Q252": {"correctOption": 3, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(6) = 3.109.", "hi": "ΔS/R = 3.109।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 3.109."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 3.109।"]}}, "chemistry-coordination-compounds_Q253": {"correctOption": 0, "explanation": {"en": "log₁₀K = nE°/0.059 = 30.0.", "hi": "log₁₀K = 30.0।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 30.0."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 30.0।"]}}, "chemistry-coordination-compounds_Q254": {"correctOption": 3, "explanation": {"en": "n = 2 ions ⇒ i = 1 + (2−1)×0.58 = 1.58.", "hi": "i = 1 + (2−1)×0.58 = 1.58।"}, "steps": {"en": ["AB gives n = 2 ions.", "i = 1.58."], "hi": ["AB से n = 2 आयन बनते हैं।", "i = 1.58।"]}}, "chemistry-coordination-compounds_Q255": {"correctOption": 3, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 1.805 M.", "hi": "M_mix = 1.805 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 1.805 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 1.805 M।"]}}, "chemistry-coordination-compounds_Q256": {"correctOption": 3, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 7.74.", "hi": "pH = (pK_a1 + pK_a2)/2 = 7.74।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 7.74."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 7.74।"]}}, "chemistry-coordination-compounds_Q257": {"correctOption": 2, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(5) = 2.538.", "hi": "ΔS/R = 2.538।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 2.538."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 2.538।"]}}, "chemistry-coordination-compounds_Q258": {"correctOption": 1, "explanation": {"en": "log₁₀K = nE°/0.059 = 64.1.", "hi": "log₁₀K = 64.1।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 64.1."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 64.1।"]}}, "chemistry-coordination-compounds_Q259": {"correctOption": 2, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 1.569 M.", "hi": "M_mix = 1.569 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 1.569 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 1.569 M।"]}}, "chemistry-coordination-compounds_Q260": {"correctOption": 1, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 8.22.", "hi": "pH = (pK_a1 + pK_a2)/2 = 8.22।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 8.22."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 8.22।"]}}, "chemistry-coordination-compounds_Q261": {"correctOption": 2, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(5) = 16.215.", "hi": "ΔS/R = 16.215।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 16.215."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 16.215।"]}}, "chemistry-coordination-compounds_Q262": {"correctOption": 0, "explanation": {"en": "log₁₀K = nE°/0.059 = 23.7.", "hi": "log₁₀K = 23.7।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 23.7."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 23.7।"]}}, "chemistry-coordination-compounds_Q263": {"correctOption": 0, "explanation": {"en": "n = 4 ions ⇒ i = 1 + (4−1)×0.58 = 2.74.", "hi": "i = 1 + (4−1)×0.58 = 2.74।"}, "steps": {"en": ["AB₃ gives n = 4 ions.", "i = 2.74."], "hi": ["AB₃ से n = 4 आयन बनते हैं।", "i = 2.74।"]}}, "chemistry-coordination-compounds_Q264": {"correctOption": 3, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 1.356 M.", "hi": "M_mix = 1.356 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 1.356 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 1.356 M।"]}}, "chemistry-coordination-compounds_Q265": {"correctOption": 0, "explanation": {"en": "Radial = n−l−1 = 3; Angular = l = 4.", "hi": "त्रिज्यीय = 3, कोणीय = 4।"}, "steps": {"en": ["Radial = n−l−1.", "Angular = l = 4."], "hi": ["त्रिज्यीय = n−l−1।", "कोणीय = 4।"]}}, "chemistry-coordination-compounds_Q266": {"correctOption": 0, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 8.8.", "hi": "pH = (pK_a1 + pK_a2)/2 = 8.8।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 8.8."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 8.8।"]}}, "chemistry-coordination-compounds_Q267": {"correctOption": 2, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(7) = 10.295.", "hi": "ΔS/R = 10.295।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 10.295."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 10.295।"]}}, "chemistry-coordination-compounds_Q268": {"correctOption": 0, "explanation": {"en": "log₁₀K = nE°/0.059 = 29.5.", "hi": "log₁₀K = 29.5।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 29.5."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 29.5।"]}}, "chemistry-coordination-compounds_Q269": {"correctOption": 2, "explanation": {"en": "n = 4 ions ⇒ i = 1 + (4−1)×0.44 = 2.32.", "hi": "i = 1 + (4−1)×0.44 = 2.32।"}, "steps": {"en": ["AB₃ gives n = 4 ions.", "i = 2.32."], "hi": ["AB₃ से n = 4 आयन बनते हैं।", "i = 2.32।"]}}, "chemistry-coordination-compounds_Q270": {"correctOption": 2, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 1.545 M.", "hi": "M_mix = 1.545 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 1.545 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 1.545 M।"]}}, "chemistry-coordination-compounds_Q271": {"correctOption": 0, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 7.09.", "hi": "pH = (pK_a1 + pK_a2)/2 = 7.09।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 7.09."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 7.09।"]}}, "chemistry-coordination-compounds_Q272": {"correctOption": 0, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(3) = 7.874.", "hi": "ΔS/R = 7.874।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 7.874."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 7.874।"]}}, "chemistry-coordination-compounds_Q273": {"correctOption": 1, "explanation": {"en": "log₁₀K = nE°/0.059 = 50.8.", "hi": "log₁₀K = 50.8।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 50.8."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 50.8।"]}}, "chemistry-coordination-compounds_Q274": {"correctOption": 3, "explanation": {"en": "n = 4 ions ⇒ i = 1 + (4−1)×0.68 = 3.04.", "hi": "i = 1 + (4−1)×0.68 = 3.04।"}, "steps": {"en": ["AB₃ gives n = 4 ions.", "i = 3.04."], "hi": ["AB₃ से n = 4 आयन बनते हैं।", "i = 3.04।"]}}, "chemistry-coordination-compounds_Q275": {"correctOption": 3, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 2.108 M.", "hi": "M_mix = 2.108 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 2.108 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 2.108 M।"]}}, "chemistry-coordination-compounds_Q276": {"correctOption": 1, "explanation": {"en": "Radial = n−l−1 = 3; Angular = l = 3.", "hi": "त्रिज्यीय = 3, कोणीय = 3।"}, "steps": {"en": ["Radial = n−l−1.", "Angular = l = 3."], "hi": ["त्रिज्यीय = n−l−1।", "कोणीय = 3।"]}}, "chemistry-coordination-compounds_Q277": {"correctOption": 2, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 8.42.", "hi": "pH = (pK_a1 + pK_a2)/2 = 8.42।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 8.42."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 8.42।"]}}, "chemistry-coordination-compounds_Q278": {"correctOption": 0, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(4) = 9.99.", "hi": "ΔS/R = 9.99।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 9.99."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 9.99।"]}}, "chemistry-coordination-compounds_Q279": {"correctOption": 3, "explanation": {"en": "log₁₀K = nE°/0.059 = 30.8.", "hi": "log₁₀K = 30.8।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 30.8."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 30.8।"]}}, "chemistry-coordination-compounds_Q280": {"correctOption": 0, "explanation": {"en": "n = 2 ions ⇒ i = 1 + (2−1)×0.88 = 1.88.", "hi": "i = 1 + (2−1)×0.88 = 1.88।"}, "steps": {"en": ["AB gives n = 2 ions.", "i = 1.88."], "hi": ["AB से n = 2 आयन बनते हैं।", "i = 1.88।"]}}, "chemistry-coordination-compounds_Q281": {"correctOption": 2, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 0.994 M.", "hi": "M_mix = 0.994 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 0.994 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 0.994 M।"]}}, "chemistry-coordination-compounds_Q282": {"correctOption": 2, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 6.99.", "hi": "pH = (pK_a1 + pK_a2)/2 = 6.99।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 6.99."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 6.99।"]}}, "chemistry-coordination-compounds_Q283": {"correctOption": 3, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(5) = 12.156.", "hi": "ΔS/R = 12.156।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 12.156."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 12.156।"]}}, "chemistry-coordination-compounds_Q284": {"correctOption": 0, "explanation": {"en": "log₁₀K = nE°/0.059 = 13.7.", "hi": "log₁₀K = 13.7।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 13.7."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 13.7।"]}}, "chemistry-coordination-compounds_Q285": {"correctOption": 1, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 1.565 M.", "hi": "M_mix = 1.565 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 1.565 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 1.565 M।"]}}, "chemistry-coordination-compounds_Q286": {"correctOption": 3, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 6.73.", "hi": "pH = (pK_a1 + pK_a2)/2 = 6.73।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 6.73."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 6.73।"]}}, "chemistry-coordination-compounds_Q287": {"correctOption": 0, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(8) = 10.441.", "hi": "ΔS/R = 10.441।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 10.441."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 10.441।"]}}, "chemistry-coordination-compounds_Q288": {"correctOption": 3, "explanation": {"en": "log₁₀K = nE°/0.059 = 5.3.", "hi": "log₁₀K = 5.3।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 5.3."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 5.3।"]}}, "chemistry-coordination-compounds_Q289": {"correctOption": 0, "explanation": {"en": "n = 2 ions ⇒ i = 1 + (2−1)×0.38 = 1.38.", "hi": "i = 1 + (2−1)×0.38 = 1.38।"}, "steps": {"en": ["AB gives n = 2 ions.", "i = 1.38."], "hi": ["AB से n = 2 आयन बनते हैं।", "i = 1.38।"]}}, "chemistry-coordination-compounds_Q290": {"correctOption": 1, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 0.754 M.", "hi": "M_mix = 0.754 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 0.754 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 0.754 M।"]}}, "chemistry-coordination-compounds_Q291": {"correctOption": 0, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 7.79.", "hi": "pH = (pK_a1 + pK_a2)/2 = 7.79।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 7.79."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 7.79।"]}}, "chemistry-coordination-compounds_Q292": {"correctOption": 3, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(2) = 3.614.", "hi": "ΔS/R = 3.614।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 3.614."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 3.614।"]}}, "chemistry-coordination-compounds_Q293": {"correctOption": 3, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 1.577 M.", "hi": "M_mix = 1.577 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 1.577 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 1.577 M।"]}}, "chemistry-coordination-compounds_Q294": {"correctOption": 3, "explanation": {"en": "Radial = n−l−1 = 2; Angular = l = 3.", "hi": "त्रिज्यीय = 2, कोणीय = 3।"}, "steps": {"en": ["Radial = n−l−1.", "Angular = l = 3."], "hi": ["त्रिज्यीय = n−l−1।", "कोणीय = 3।"]}}, "chemistry-coordination-compounds_Q295": {"correctOption": 1, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 8.53.", "hi": "pH = (pK_a1 + pK_a2)/2 = 8.53।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 8.53."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 8.53।"]}}, "chemistry-coordination-compounds_Q296": {"correctOption": 0, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(5) = 15.529.", "hi": "ΔS/R = 15.529।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 15.529."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 15.529।"]}}, "chemistry-coordination-compounds_Q297": {"correctOption": 1, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 0.399 M.", "hi": "M_mix = 0.399 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 0.399 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 0.399 M।"]}}, "chemistry-coordination-compounds_Q298": {"correctOption": 3, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 9.37.", "hi": "pH = (pK_a1 + pK_a2)/2 = 9.37।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 9.37."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 9.37।"]}}, "chemistry-coordination-compounds_Q299": {"correctOption": 2, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(6) = 15.363.", "hi": "ΔS/R = 15.363।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 15.363."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 15.363।"]}}, "chemistry-coordination-compounds_Q300": {"correctOption": 2, "explanation": {"en": "log₁₀K = nE°/0.059 = 62.4.", "hi": "log₁₀K = 62.4।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 62.4."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 62.4।"]}}}};})(window);
+window.VENU_CHAPTER_MOCK_BANKS = window.VENU_CHAPTER_MOCK_BANKS || {};
+window.VENU_CHAPTER_MOCK_BANKS["chemistry-coordination-compounds"] = {
+  "questions": [
+    {
+      "id": "chemistry-coordination-compounds_Q001",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Calculate the Effective Atomic Number (EAN) of the central metal atom in [Fe(CN)₆]⁴⁻ (Atomic numbers: Cr=24, Fe=26, Co=27, Ni=28).",
+        "hi": "[Fe(CN)₆]⁴⁻ में केंद्रीय धातु परमाणु का प्रभावी परमाणु क्रमांक (EAN) ज्ञात कीजिए (परमाणु क्रमांक: Cr=24, Fe=26, Co=27, Ni=28)।"
+      },
+      "options": [
+        {
+          "en": "34",
+          "hi": "34"
+        },
+        {
+          "en": "36",
+          "hi": "36"
+        },
+        {
+          "en": "38",
+          "hi": "38"
+        },
+        {
+          "en": "35",
+          "hi": "35"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-coordination-compounds_Q002",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Identify the hybridization, geometry, and magnetic behavior of [Ni(CN)₄]²⁻.",
+        "hi": "[Ni(CN)₄]²⁻ का संकरण, ज्यामिति और चुंबकीय व्यवहार बताइए।"
+      },
+      "options": [
+        {
+          "en": "sp³, tetrahedral, paramagnetic",
+          "hi": "sp³, चतुष्फलकीय, अनुचुंबकीय"
+        },
+        {
+          "en": "dsp², tetrahedral, paramagnetic",
+          "hi": "dsp², चतुष्फलकीय, अनुचुंबकीय"
+        },
+        {
+          "en": "sp³, tetrahedral, diamagnetic",
+          "hi": "sp³, चतुष्फलकीय, प्रतिचुंबकीय"
+        },
+        {
+          "en": "dsp², square planar, diamagnetic",
+          "hi": "dsp², वर्ग समतलीय, प्रतिचुंबकीय"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-coordination-compounds_Q003",
+      "difficulty": "Easy",
+      "topic": "Ligand Classification",
+      "subtopic": "Ambidentate Ligands",
+      "question": {
+        "en": "Which of the following is an ambidentate ligand capable of coordinating through two different donor atoms?",
+        "hi": "निम्नलिखित में से कौन सा एक उभयदंती (ambidentate) लिगैंड है जो दो भिन्न दाता परमाणुओं से जुड़ सकता है?"
+      },
+      "options": [
+        {
+          "en": "NH₃",
+          "hi": "NH₃"
+        },
+        {
+          "en": "en (ethylenediamine)",
+          "hi": "en (एथिलीनडाइऐमीन)"
+        },
+        {
+          "en": "NO₂⁻ (nitro / nitrito)",
+          "hi": "NO₂⁻ (नाइट्रो / नाइट्राइटो)"
+        },
+        {
+          "en": "C₂O₄²⁻ (oxalate)",
+          "hi": "C₂O₄²⁻ (ऑक्सैलेट)"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-coordination-compounds_Q004",
+      "difficulty": "Easy",
+      "topic": "Chelates",
+      "subtopic": "Chelate Effect",
+      "question": {
+        "en": "Why are complexes containing polydentate chelating ligands thermodynamically more stable than analogous monodentate complexes?",
+        "hi": "बहुदंती कीलेट लिगैंड वाले संकुल समान एकदंती संकुलों की तुलना में ऊष्मागतिक रूप से अधिक स्थायी क्यों होते हैं?"
+      },
+      "options": [
+        {
+          "en": "Chelation increases entropy (ΔS > 0) by releasing more solvent/monodentate ligands",
+          "hi": "कीलेटीकरण अधिक अणुओं को मुक्त करके एन्ट्रॉपी (ΔS > 0) बढ़ाता है"
+        },
+        {
+          "en": "Chelate ligands always have zero steric strain",
+          "hi": "कीलेट लिगैंडों में त्रिविम तनाव शून्य होता है"
+        },
+        {
+          "en": "Monodentate ligands cannot form σ-bonds",
+          "hi": "एकदंती लिगैंड σ-बंध नहीं बना सकते"
+        },
+        {
+          "en": "Chelation makes ΔH positive",
+          "hi": "कीलेटीकरण ΔH को धनात्मक बनाता है"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-coordination-compounds_Q005",
+      "difficulty": "Medium",
+      "topic": "Crystal Field Theory",
+      "subtopic": "Tetrahedral vs Octahedral Splitting",
+      "question": {
+        "en": "For the same metal ion and ligands at equal metal-ligand distance, how is tetrahedral splitting Δt related to octahedral splitting Δo?",
+        "hi": "समान धातु आयन और लिगैंडों के लिए चतुष्फलकीय विपाटन ऊर्जा Δt और अष्टफलकीय विपाटन ऊर्जा Δo में क्या संबंध है?"
+      },
+      "options": [
+        {
+          "en": "Δt ≈ (4/9) Δo",
+          "hi": "Δt ≈ (4/9) Δo"
+        },
+        {
+          "en": "Δt ≈ (9/4) Δo",
+          "hi": "Δt ≈ (9/4) Δo"
+        },
+        {
+          "en": "Δt = Δo",
+          "hi": "Δt = Δo"
+        },
+        {
+          "en": "Δt ≈ (1/2) Δo",
+          "hi": "Δt ≈ (1/2) Δo"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-coordination-compounds_Q006",
+      "difficulty": "Medium",
+      "topic": "Isomerism",
+      "subtopic": "Square Planar Cis-Trans",
+      "question": {
+        "en": "Why does a tetrahedral [MA₂B₂] complex NOT show geometrical (cis–trans) isomerism whereas square planar [MA₂B₂] does?",
+        "hi": "चतुष्फलकीय [MA₂B₂] संकुल ज्यामितीय (सिस-ट्रांस) समावयवता क्यों नहीं दर्शाता, जबकि वर्ग समतलीय [MA₂B₂] दर्शाता है?"
+      },
+      "options": [
+        {
+          "en": "Tetrahedral complexes have no metal-ligand bonds",
+          "hi": "चतुष्फलकीय संकुलों में धातु-लिगैंड बंध नहीं होते"
+        },
+        {
+          "en": "Square planar complexes are always paramagnetic",
+          "hi": "वर्ग समतलीय संकुल सदैव अनुचुंबकीय होते हैं"
+        },
+        {
+          "en": "All four positions in a tetrahedron are mutually adjacent (109.5° apart)",
+          "hi": "चतुष्फलक में चारों स्थितियाँ परस्पर संलग्न (109.5° पर) और समतुल्य होती हैं"
+        },
+        {
+          "en": "Tetrahedral [MA₂B₂] is always optically active",
+          "hi": "चतुष्फलकीय [MA₂B₂] सदैव प्रकाशिक सक्रिय होता है"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-coordination-compounds_Q007",
+      "difficulty": "Hard",
+      "topic": "Metal Carbonyls",
+      "subtopic": "Synergic Bonding",
+      "question": {
+        "en": "In metal carbonyls like [Ni(CO)₄], how does π-back bonding from metal d-orbitals into CO π* orbitals affect bond lengths?",
+        "hi": "[Ni(CO)₄] जैसे धातु कार्बोनिलों में धातु d-कक्षकों से CO के π* कक्षकों में पश्च-बंधन बंध लंबाइयों को कैसे प्रभावित करता है?"
+      },
+      "options": [
+        {
+          "en": "Weakens M–C bond and strengthens C–O bond",
+          "hi": "M–C बंध को दुर्बल और C–O बंध को प्रबल करता है"
+        },
+        {
+          "en": "Lengthens both M–C and C–O bonds",
+          "hi": "M–C और C–O दोनों बंधों को लंबा करता है"
+        },
+        {
+          "en": "Strengthens/shortens M–C bond and weakens/lengthens C–O bond",
+          "hi": "M–C बंध को प्रबल/छोटा तथा C–O बंध को दुर्बल/लंबा करता है"
+        },
+        {
+          "en": "Has no effect on either bond",
+          "hi": "दोनों बंधों पर कोई प्रभाव नहीं पड़ता"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-coordination-compounds_Q008",
+      "difficulty": "Pro Max",
+      "topic": "Jahn-Teller Distortion",
+      "subtopic": "Strongest Octahedral Distortion",
+      "question": {
+        "en": "Which octahedral d-electron configuration exhibits the strongest static Jahn–Teller distortion (z-out/z-in)?",
+        "hi": "निम्नलिखित में से कौन सा अष्टफलकीय d-इलेक्ट्रॉन विन्यास सबसे प्रबल जॉन-टेलर विरूपण दर्शाता है?"
+      },
+      "options": [
+        {
+          "en": "d⁰ and d¹⁰",
+          "hi": "d⁰ और d¹⁰"
+        },
+        {
+          "en": "High-spin d⁵",
+          "hi": "उच्च-चक्रण d⁵"
+        },
+        {
+          "en": "Low-spin d⁶ (t₂g⁶)",
+          "hi": "निम्न-चक्रण d⁶ (t₂g⁶)"
+        },
+        {
+          "en": "d⁹ (e.g., Cu²⁺) and high-spin d⁴ (eg¹)",
+          "hi": "d⁹ (जैसे Cu²⁺) और उच्च-चक्रण d⁴ (eg¹)"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-coordination-compounds_Q009",
+      "difficulty": "Easy",
+      "topic": "Coordination Numbers",
+      "subtopic": "Metal Oxidation State",
+      "question": {
+        "en": "Determine the oxidation state of Co in the complex [Co(NH₃)₆]Cl₃ in a standard analytical lab trial.",
+        "hi": "एक मानक विश्लेषणात्मक प्रयोग में संकुल [Co(NH₃)₆]Cl₃ में Co की ऑक्सीकरण अवस्था ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "0",
+          "hi": "0"
+        },
+        {
+          "en": "+1",
+          "hi": "+1"
+        },
+        {
+          "en": "+3",
+          "hi": "+3"
+        },
+        {
+          "en": "+2",
+          "hi": "+2"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-coordination-compounds_Q010",
+      "difficulty": "Medium",
+      "topic": "Magnetism in Complexes",
+      "subtopic": "Spin-Only Magnetic Moment",
+      "question": {
+        "en": "Calculate the spin-only magnetic moment of [Co(NH₃)₆]Cl₃ in a standard analytical lab trial (3 unpaired electrons).",
+        "hi": "एक मानक विश्लेषणात्मक प्रयोग में [Co(NH₃)₆]Cl₃ (3 अयुग्मित इलेक्ट्रॉन) का केवल-चक्रण चुंबकीय आघूर्ण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "1.73 BM",
+          "hi": "1.73 BM"
+        },
+        {
+          "en": "2.83 BM",
+          "hi": "2.83 BM"
+        },
+        {
+          "en": "0 BM",
+          "hi": "0 BM"
+        },
+        {
+          "en": "3.87 BM",
+          "hi": "3.87 BM"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-coordination-compounds_Q011",
+      "difficulty": "Easy",
+      "topic": "Coordination Numbers",
+      "subtopic": "Metal Oxidation State",
+      "question": {
+        "en": "Determine the oxidation state of Pt in the complex [Pt(NH₃)₂Cl₂] during a quantitative titration study.",
+        "hi": "एक मात्रात्मक अनुमापन अध्ययन के दौरान संकुल [Pt(NH₃)₂Cl₂] में Pt की ऑक्सीकरण अवस्था ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "0",
+          "hi": "0"
+        },
+        {
+          "en": "+1",
+          "hi": "+1"
+        },
+        {
+          "en": "+3",
+          "hi": "+3"
+        },
+        {
+          "en": "+2",
+          "hi": "+2"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-coordination-compounds_Q012",
+      "difficulty": "Medium",
+      "topic": "Magnetism in Complexes",
+      "subtopic": "Spin-Only Magnetic Moment",
+      "question": {
+        "en": "Calculate the spin-only magnetic moment of [Pt(NH₃)₂Cl₂] during a quantitative titration study (0 unpaired electrons).",
+        "hi": "एक मात्रात्मक अनुमापन अध्ययन के दौरान [Pt(NH₃)₂Cl₂] (0 अयुग्मित इलेक्ट्रॉन) का केवल-चक्रण चुंबकीय आघूर्ण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "1.73 BM",
+          "hi": "1.73 BM"
+        },
+        {
+          "en": "2.83 BM",
+          "hi": "2.83 BM"
+        },
+        {
+          "en": "3.87 BM",
+          "hi": "3.87 BM"
+        },
+        {
+          "en": "0 BM",
+          "hi": "0 BM"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-coordination-compounds_Q013",
+      "difficulty": "Easy",
+      "topic": "Coordination Numbers",
+      "subtopic": "Metal Oxidation State",
+      "question": {
+        "en": "Determine the oxidation state of Fe in the complex K₄[Fe(CN)₆] in an aqueous reaction vessel.",
+        "hi": "एक जलीय अभिक्रिया पात्र में संकुल K₄[Fe(CN)₆] में Fe की ऑक्सीकरण अवस्था ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "0",
+          "hi": "0"
+        },
+        {
+          "en": "+2",
+          "hi": "+2"
+        },
+        {
+          "en": "+1",
+          "hi": "+1"
+        },
+        {
+          "en": "+3",
+          "hi": "+3"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-coordination-compounds_Q014",
+      "difficulty": "Medium",
+      "topic": "Magnetism in Complexes",
+      "subtopic": "Spin-Only Magnetic Moment",
+      "question": {
+        "en": "Calculate the spin-only magnetic moment of K₄[Fe(CN)₆] in an aqueous reaction vessel (0 unpaired electrons).",
+        "hi": "एक जलीय अभिक्रिया पात्र में K₄[Fe(CN)₆] (0 अयुग्मित इलेक्ट्रॉन) का केवल-चक्रण चुंबकीय आघूर्ण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "0 BM",
+          "hi": "0 BM"
+        },
+        {
+          "en": "1.73 BM",
+          "hi": "1.73 BM"
+        },
+        {
+          "en": "2.83 BM",
+          "hi": "2.83 BM"
+        },
+        {
+          "en": "3.87 BM",
+          "hi": "3.87 BM"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-coordination-compounds_Q015",
+      "difficulty": "Easy",
+      "topic": "Coordination Numbers",
+      "subtopic": "Metal Oxidation State",
+      "question": {
+        "en": "Determine the oxidation state of Fe in the complex K₃[Fe(CN)₆] under controlled isothermal conditions.",
+        "hi": "नियंत्रित समतापीय परिस्थितियों में संकुल K₃[Fe(CN)₆] में Fe की ऑक्सीकरण अवस्था ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "+3",
+          "hi": "+3"
+        },
+        {
+          "en": "0",
+          "hi": "0"
+        },
+        {
+          "en": "+1",
+          "hi": "+1"
+        },
+        {
+          "en": "+2",
+          "hi": "+2"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-coordination-compounds_Q016",
+      "difficulty": "Medium",
+      "topic": "Magnetism in Complexes",
+      "subtopic": "Spin-Only Magnetic Moment",
+      "question": {
+        "en": "Calculate the spin-only magnetic moment of K₃[Fe(CN)₆] under controlled isothermal conditions (1 unpaired electrons).",
+        "hi": "नियंत्रित समतापीय परिस्थितियों में K₃[Fe(CN)₆] (1 अयुग्मित इलेक्ट्रॉन) का केवल-चक्रण चुंबकीय आघूर्ण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "0 BM",
+          "hi": "0 BM"
+        },
+        {
+          "en": "2.83 BM",
+          "hi": "2.83 BM"
+        },
+        {
+          "en": "3.87 BM",
+          "hi": "3.87 BM"
+        },
+        {
+          "en": "1.73 BM",
+          "hi": "1.73 BM"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-coordination-compounds_Q017",
+      "difficulty": "Easy",
+      "topic": "Coordination Numbers",
+      "subtopic": "Metal Oxidation State",
+      "question": {
+        "en": "Determine the oxidation state of Ni in the complex [Ni(CO)₄] within a sealed equilibrium flask.",
+        "hi": "एक बंद साम्यावस्था फ्लास्क के भीतर संकुल [Ni(CO)₄] में Ni की ऑक्सीकरण अवस्था ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "0",
+          "hi": "0"
+        },
+        {
+          "en": "+1",
+          "hi": "+1"
+        },
+        {
+          "en": "+2",
+          "hi": "+2"
+        },
+        {
+          "en": "+3",
+          "hi": "+3"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-coordination-compounds_Q018",
+      "difficulty": "Medium",
+      "topic": "Magnetism in Complexes",
+      "subtopic": "Spin-Only Magnetic Moment",
+      "question": {
+        "en": "Calculate the spin-only magnetic moment of [Ni(CO)₄] within a sealed equilibrium flask (0 unpaired electrons).",
+        "hi": "एक बंद साम्यावस्था फ्लास्क के भीतर [Ni(CO)₄] (0 अयुग्मित इलेक्ट्रॉन) का केवल-चक्रण चुंबकीय आघूर्ण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "1.73 BM",
+          "hi": "1.73 BM"
+        },
+        {
+          "en": "2.83 BM",
+          "hi": "2.83 BM"
+        },
+        {
+          "en": "0 BM",
+          "hi": "0 BM"
+        },
+        {
+          "en": "3.87 BM",
+          "hi": "3.87 BM"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-coordination-compounds_Q019",
+      "difficulty": "Easy",
+      "topic": "Coordination Numbers",
+      "subtopic": "Metal Oxidation State",
+      "question": {
+        "en": "Determine the oxidation state of Ni in the complex [NiCl₄]²⁻ during a spectroscopy verification run.",
+        "hi": "एक स्पेक्ट्रोस्कोपी सत्यापन परीक्षण के दौरान संकुल [NiCl₄]²⁻ में Ni की ऑक्सीकरण अवस्था ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "0",
+          "hi": "0"
+        },
+        {
+          "en": "+1",
+          "hi": "+1"
+        },
+        {
+          "en": "+2",
+          "hi": "+2"
+        },
+        {
+          "en": "+3",
+          "hi": "+3"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-coordination-compounds_Q020",
+      "difficulty": "Medium",
+      "topic": "Magnetism in Complexes",
+      "subtopic": "Spin-Only Magnetic Moment",
+      "question": {
+        "en": "Calculate the spin-only magnetic moment of [NiCl₄]²⁻ during a spectroscopy verification run (2 unpaired electrons).",
+        "hi": "एक स्पेक्ट्रोस्कोपी सत्यापन परीक्षण के दौरान [NiCl₄]²⁻ (2 अयुग्मित इलेक्ट्रॉन) का केवल-चक्रण चुंबकीय आघूर्ण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "2.83 BM",
+          "hi": "2.83 BM"
+        },
+        {
+          "en": "0 BM",
+          "hi": "0 BM"
+        },
+        {
+          "en": "1.73 BM",
+          "hi": "1.73 BM"
+        },
+        {
+          "en": "3.87 BM",
+          "hi": "3.87 BM"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-coordination-compounds_Q021",
+      "difficulty": "Easy",
+      "topic": "Coordination Numbers",
+      "subtopic": "Metal Oxidation State",
+      "question": {
+        "en": "Determine the oxidation state of Fe in the complex [Fe(H₂O)₆]³⁺ in a dilute solution preparation.",
+        "hi": "एक तनु विलयन निर्माण में संकुल [Fe(H₂O)₆]³⁺ में Fe की ऑक्सीकरण अवस्था ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "+3",
+          "hi": "+3"
+        },
+        {
+          "en": "0",
+          "hi": "0"
+        },
+        {
+          "en": "+1",
+          "hi": "+1"
+        },
+        {
+          "en": "+2",
+          "hi": "+2"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-coordination-compounds_Q022",
+      "difficulty": "Medium",
+      "topic": "Magnetism in Complexes",
+      "subtopic": "Spin-Only Magnetic Moment",
+      "question": {
+        "en": "Calculate the spin-only magnetic moment of [Fe(H₂O)₆]³⁺ in a dilute solution preparation (5 unpaired electrons).",
+        "hi": "एक तनु विलयन निर्माण में [Fe(H₂O)₆]³⁺ (5 अयुग्मित इलेक्ट्रॉन) का केवल-चक्रण चुंबकीय आघूर्ण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "0 BM",
+          "hi": "0 BM"
+        },
+        {
+          "en": "1.73 BM",
+          "hi": "1.73 BM"
+        },
+        {
+          "en": "2.83 BM",
+          "hi": "2.83 BM"
+        },
+        {
+          "en": "5.92 BM",
+          "hi": "5.92 BM"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-coordination-compounds_Q023",
+      "difficulty": "Easy",
+      "topic": "Coordination Numbers",
+      "subtopic": "Metal Oxidation State",
+      "question": {
+        "en": "Determine the oxidation state of Cr in the complex [Cr(NH₃)₆]³⁺ for a reference stoichiometric sample.",
+        "hi": "एक संदर्भ रससमीकरणमितीय नमूने के लिए संकुल [Cr(NH₃)₆]³⁺ में Cr की ऑक्सीकरण अवस्था ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "0",
+          "hi": "0"
+        },
+        {
+          "en": "+1",
+          "hi": "+1"
+        },
+        {
+          "en": "+3",
+          "hi": "+3"
+        },
+        {
+          "en": "+2",
+          "hi": "+2"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-coordination-compounds_Q024",
+      "difficulty": "Medium",
+      "topic": "Magnetism in Complexes",
+      "subtopic": "Spin-Only Magnetic Moment",
+      "question": {
+        "en": "Calculate the spin-only magnetic moment of [Cr(NH₃)₆]³⁺ for a reference stoichiometric sample (3 unpaired electrons).",
+        "hi": "एक संदर्भ रससमीकरणमितीय नमूने के लिए [Cr(NH₃)₆]³⁺ (3 अयुग्मित इलेक्ट्रॉन) का केवल-चक्रण चुंबकीय आघूर्ण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "0 BM",
+          "hi": "0 BM"
+        },
+        {
+          "en": "3.87 BM",
+          "hi": "3.87 BM"
+        },
+        {
+          "en": "1.73 BM",
+          "hi": "1.73 BM"
+        },
+        {
+          "en": "2.83 BM",
+          "hi": "2.83 BM"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-coordination-compounds_Q025",
+      "difficulty": "Easy",
+      "topic": "Coordination Numbers",
+      "subtopic": "Metal Oxidation State",
+      "question": {
+        "en": "Determine the oxidation state of Co in the complex [CoF₆]³⁻ across a buffered chemical medium.",
+        "hi": "एक बफर रासायनिक माध्यम में संकुल [CoF₆]³⁻ में Co की ऑक्सीकरण अवस्था ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "0",
+          "hi": "0"
+        },
+        {
+          "en": "+1",
+          "hi": "+1"
+        },
+        {
+          "en": "+2",
+          "hi": "+2"
+        },
+        {
+          "en": "+3",
+          "hi": "+3"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-coordination-compounds_Q026",
+      "difficulty": "Medium",
+      "topic": "Magnetism in Complexes",
+      "subtopic": "Spin-Only Magnetic Moment",
+      "question": {
+        "en": "Calculate the spin-only magnetic moment of [CoF₆]³⁻ across a buffered chemical medium (4 unpaired electrons).",
+        "hi": "एक बफर रासायनिक माध्यम में [CoF₆]³⁻ (4 अयुग्मित इलेक्ट्रॉन) का केवल-चक्रण चुंबकीय आघूर्ण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "0 BM",
+          "hi": "0 BM"
+        },
+        {
+          "en": "4.90 BM",
+          "hi": "4.90 BM"
+        },
+        {
+          "en": "1.73 BM",
+          "hi": "1.73 BM"
+        },
+        {
+          "en": "2.83 BM",
+          "hi": "2.83 BM"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-coordination-compounds_Q027",
+      "difficulty": "Easy",
+      "topic": "Coordination Numbers",
+      "subtopic": "Metal Oxidation State",
+      "question": {
+        "en": "Determine the oxidation state of Mn in the complex [Mn(H₂O)₆]²⁺ in an inert nitrogen atmosphere.",
+        "hi": "एक अक्रिय नाइट्रोजन वातावरण में संकुल [Mn(H₂O)₆]²⁺ में Mn की ऑक्सीकरण अवस्था ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "0",
+          "hi": "0"
+        },
+        {
+          "en": "+1",
+          "hi": "+1"
+        },
+        {
+          "en": "+3",
+          "hi": "+3"
+        },
+        {
+          "en": "+2",
+          "hi": "+2"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-coordination-compounds_Q028",
+      "difficulty": "Medium",
+      "topic": "Magnetism in Complexes",
+      "subtopic": "Spin-Only Magnetic Moment",
+      "question": {
+        "en": "Calculate the spin-only magnetic moment of [Mn(H₂O)₆]²⁺ in an inert nitrogen atmosphere (5 unpaired electrons).",
+        "hi": "एक अक्रिय नाइट्रोजन वातावरण में [Mn(H₂O)₆]²⁺ (5 अयुग्मित इलेक्ट्रॉन) का केवल-चक्रण चुंबकीय आघूर्ण ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "0 BM",
+          "hi": "0 BM"
+        },
+        {
+          "en": "5.92 BM",
+          "hi": "5.92 BM"
+        },
+        {
+          "en": "1.73 BM",
+          "hi": "1.73 BM"
+        },
+        {
+          "en": "2.83 BM",
+          "hi": "2.83 BM"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-coordination-compounds_Q029",
+      "difficulty": "Easy",
+      "topic": "Magnetic Properties",
+      "subtopic": "Unpaired Spin Moment",
+      "question": {
+        "en": "A coordination ion in a standard analytical lab trial has 1 unpaired d-electron(s). Express its spin-only magnetic moment in Bohr magnetons.",
+        "hi": "एक मानक विश्लेषणात्मक प्रयोग में एक उपसहसंयोजन आयन में 1 अयुग्मित d-इलेक्ट्रॉन हैं। इसका केवल-चक्रण चुंबकीय आघूर्ण BM में बताइए।"
+      },
+      "options": [
+        {
+          "en": "√3 BM",
+          "hi": "√3 BM"
+        },
+        {
+          "en": "√1 BM",
+          "hi": "√1 BM"
+        },
+        {
+          "en": "√5 BM",
+          "hi": "√5 BM"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-coordination-compounds_Q030",
+      "difficulty": "Medium",
+      "topic": "EAN Rule",
+      "subtopic": "Effective Atomic Number",
+      "question": {
+        "en": "A metal of atomic number 24 in oxidation state +2 coordinates with 6 monodentate ligands in a standard analytical lab trial. Find its EAN.",
+        "hi": "एक मानक विश्लेषणात्मक प्रयोग में +2 ऑक्सीकरण अवस्था में परमाणु क्रमांक 24 की धातु 6 एकदंती लिगैंडों से जुड़ती है। इसका प्रभावी परमाणु क्रमांक (EAN) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "36",
+          "hi": "36"
+        },
+        {
+          "en": "32",
+          "hi": "32"
+        },
+        {
+          "en": "34",
+          "hi": "34"
+        },
+        {
+          "en": "38",
+          "hi": "38"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-coordination-compounds_Q031",
+      "difficulty": "Medium",
+      "topic": "Werner Theory",
+      "subtopic": "AgNO₃ Precipitation Assay",
+      "question": {
+        "en": "Treating 1 mol of [Co(NH₃)_6Cl_0]Cl_3 with excess AgNO₃ in a standard analytical lab trial precipitates how many moles of AgCl?",
+        "hi": "एक मानक विश्लेषणात्मक प्रयोग में 1 मोल [Co(NH₃)_6Cl_0]Cl_3 की अधिक AgNO₃ से अभिक्रिया कराने पर कितने मोल AgCl अवक्षेपित होगा?"
+      },
+      "options": [
+        {
+          "en": "4 mol",
+          "hi": "4 mol"
+        },
+        {
+          "en": "5 mol",
+          "hi": "5 mol"
+        },
+        {
+          "en": "2 mol",
+          "hi": "2 mol"
+        },
+        {
+          "en": "3 mol",
+          "hi": "3 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-coordination-compounds_Q032",
+      "difficulty": "Hard",
+      "topic": "Crystal Field Theory",
+      "subtopic": "Octahedral CFSE",
+      "question": {
+        "en": "Compute the Crystal Field Stabilization Energy (CFSE, neglecting pairing energy) for an octahedral any d³ complex in a standard analytical lab trial.",
+        "hi": "एक मानक विश्लेषणात्मक प्रयोग में एक अष्टफलकीय any d³ संकुल की क्रिस्टल क्षेत्र स्थायीकरण ऊर्जा (CFSE) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "0.0 Δ₀",
+          "hi": "0.0 Δ₀"
+        },
+        {
+          "en": "−1.2 Δ₀",
+          "hi": "−1.2 Δ₀"
+        },
+        {
+          "en": "−0.4 Δ₀",
+          "hi": "−0.4 Δ₀"
+        },
+        {
+          "en": "−0.8 Δ₀",
+          "hi": "−0.8 Δ₀"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-coordination-compounds_Q033",
+      "difficulty": "Hard",
+      "topic": "Spectrochemical Series",
+      "subtopic": "Absorption Wavelength",
+      "question": {
+        "en": "An octahedral complex in a standard analytical lab trial has crystal field splitting Δ₀ = 10000 cm⁻¹. What wavelength of light triggers the d–d transition?",
+        "hi": "एक मानक विश्लेषणात्मक प्रयोग में एक अष्टफलकीय संकुल का क्रिस्टल क्षेत्र विपाटन Δ₀ = 10000 cm⁻¹ है। d–d संक्रमण हेतु किस तरंगदैर्ध्य का प्रकाश अवशोषित होगा?"
+      },
+      "options": [
+        {
+          "en": "1000 nm",
+          "hi": "1000 nm"
+        },
+        {
+          "en": "2000 nm",
+          "hi": "2000 nm"
+        },
+        {
+          "en": "500 nm",
+          "hi": "500 nm"
+        },
+        {
+          "en": "1150 nm",
+          "hi": "1150 nm"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-coordination-compounds_Q034",
+      "difficulty": "Hard",
+      "topic": "Stereoisomerism",
+      "subtopic": "Total Stereoisomer Count",
+      "question": {
+        "en": "How many total stereoisomers exist for the coordination complex [Co(en)₂Cl₂]⁺?",
+        "hi": "उपसहसंयोजन संकुल [Co(en)₂Cl₂]⁺ के कुल कितने त्रिविम समावयवी संभव हैं?"
+      },
+      "options": [
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "3 (trans + d/l cis)",
+          "hi": "3 (trans + d/l cis)"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-coordination-compounds_Q035",
+      "difficulty": "Medium",
+      "topic": "Organometallics",
+      "subtopic": "18-Electron Carbonyls",
+      "question": {
+        "en": "Applying the 18-electron rule to neutral mononuclear carbonyl [M(CO)_x] where M is Cr (Group 6), find x.",
+        "hi": "उदासीन एकनाभिकीय कार्बोनिल [M(CO)_x] (जहाँ M = Cr (Group 6)) पर 18-इलेक्ट्रॉन नियम लागू करके x ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "7",
+          "hi": "7"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "8",
+          "hi": "8"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-coordination-compounds_Q036",
+      "difficulty": "Easy",
+      "topic": "Werner Conductivity",
+      "subtopic": "Electrolyte Ion Count",
+      "question": {
+        "en": "An aqueous complex salt in a standard analytical lab trial dissociates cleanly into 1 complex cation(s) and 1 simple anion(s) per formula unit. How many ions form per mole?",
+        "hi": "एक मानक विश्लेषणात्मक प्रयोग में एक जटिल लवण प्रति सूत्र इकाई 1 जटिल धनायन और 1 सरल ऋणायन में वियोजित होता है। प्रति मोल कितने मोल आयन बनेंगे?"
+      },
+      "options": [
+        {
+          "en": "3 ions",
+          "hi": "3 आयन"
+        },
+        {
+          "en": "2 ions",
+          "hi": "2 आयन"
+        },
+        {
+          "en": "1 ions",
+          "hi": "1 आयन"
+        },
+        {
+          "en": "4 ions",
+          "hi": "4 आयन"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-coordination-compounds_Q037",
+      "difficulty": "Medium",
+      "topic": "Werner Theory",
+      "subtopic": "Molar Conductance Ion Count",
+      "question": {
+        "en": "How many total ions per formula unit are produced in water by [Cr(NH₃)_6Cl_0]Cl_3 in a standard analytical lab trial?",
+        "hi": "एक मानक विश्लेषणात्मक प्रयोग में जल में [Cr(NH₃)_6Cl_0]Cl_3 के प्रति सूत्र इकाई कुल कितने आयन बनते हैं?"
+      },
+      "options": [
+        {
+          "en": "5 ions",
+          "hi": "5 आयन"
+        },
+        {
+          "en": "3 ions",
+          "hi": "3 आयन"
+        },
+        {
+          "en": "4 ions",
+          "hi": "4 आयन"
+        },
+        {
+          "en": "6 ions",
+          "hi": "6 आयन"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-coordination-compounds_Q038",
+      "difficulty": "Easy",
+      "topic": "Magnetic Properties",
+      "subtopic": "Unpaired Spin Moment",
+      "question": {
+        "en": "A coordination ion during a quantitative titration study has 2 unpaired d-electron(s). Express its spin-only magnetic moment in Bohr magnetons.",
+        "hi": "एक मात्रात्मक अनुमापन अध्ययन के दौरान एक उपसहसंयोजन आयन में 2 अयुग्मित d-इलेक्ट्रॉन हैं। इसका केवल-चक्रण चुंबकीय आघूर्ण BM में बताइए।"
+      },
+      "options": [
+        {
+          "en": "√8 BM",
+          "hi": "√8 BM"
+        },
+        {
+          "en": "√2 BM",
+          "hi": "√2 BM"
+        },
+        {
+          "en": "√10 BM",
+          "hi": "√10 BM"
+        },
+        {
+          "en": "√6 BM",
+          "hi": "√6 BM"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-coordination-compounds_Q039",
+      "difficulty": "Medium",
+      "topic": "EAN Rule",
+      "subtopic": "Effective Atomic Number",
+      "question": {
+        "en": "A metal of atomic number 25 in oxidation state +2 coordinates with 4 monodentate ligands during a quantitative titration study. Find its EAN.",
+        "hi": "एक मात्रात्मक अनुमापन अध्ययन के दौरान +2 ऑक्सीकरण अवस्था में परमाणु क्रमांक 25 की धातु 4 एकदंती लिगैंडों से जुड़ती है। इसका प्रभावी परमाणु क्रमांक (EAN) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "33",
+          "hi": "33"
+        },
+        {
+          "en": "31",
+          "hi": "31"
+        },
+        {
+          "en": "29",
+          "hi": "29"
+        },
+        {
+          "en": "35",
+          "hi": "35"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-coordination-compounds_Q040",
+      "difficulty": "Medium",
+      "topic": "Werner Theory",
+      "subtopic": "AgNO₃ Precipitation Assay",
+      "question": {
+        "en": "Treating 1 mol of [Co(NH₃)_5Cl_1]Cl_2 with excess AgNO₃ during a quantitative titration study precipitates how many moles of AgCl?",
+        "hi": "एक मात्रात्मक अनुमापन अध्ययन के दौरान 1 मोल [Co(NH₃)_5Cl_1]Cl_2 की अधिक AgNO₃ से अभिक्रिया कराने पर कितने मोल AgCl अवक्षेपित होगा?"
+      },
+      "options": [
+        {
+          "en": "3 mol",
+          "hi": "3 mol"
+        },
+        {
+          "en": "4 mol",
+          "hi": "4 mol"
+        },
+        {
+          "en": "2 mol",
+          "hi": "2 mol"
+        },
+        {
+          "en": "1 mol",
+          "hi": "1 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-coordination-compounds_Q041",
+      "difficulty": "Hard",
+      "topic": "Crystal Field Theory",
+      "subtopic": "Octahedral CFSE",
+      "question": {
+        "en": "Compute the Crystal Field Stabilization Energy (CFSE, neglecting pairing energy) for an octahedral high-spin d⁴ complex during a quantitative titration study.",
+        "hi": "एक मात्रात्मक अनुमापन अध्ययन के दौरान एक अष्टफलकीय high-spin d⁴ संकुल की क्रिस्टल क्षेत्र स्थायीकरण ऊर्जा (CFSE) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "0.0 Δ₀",
+          "hi": "0.0 Δ₀"
+        },
+        {
+          "en": "−0.4 Δ₀",
+          "hi": "−0.4 Δ₀"
+        },
+        {
+          "en": "−0.8 Δ₀",
+          "hi": "−0.8 Δ₀"
+        },
+        {
+          "en": "−0.6 Δ₀",
+          "hi": "−0.6 Δ₀"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-coordination-compounds_Q042",
+      "difficulty": "Easy",
+      "topic": "Coordination Number",
+      "subtopic": "Bidentate Ligand Count",
+      "question": {
+        "en": "A metal center during a quantitative titration study binds to 2 bidentate (en) and 0 monodentate (Cl⁻) ligands. What is its coordination number?",
+        "hi": "एक मात्रात्मक अनुमापन अध्ययन के दौरान एक धातु केंद्र 2 द्विदंती (en) तथा 0 एकदंती (Cl⁻) लिगैंडों से जुड़ा है। इसकी उपसहसंयोजन संख्या क्या है?"
+      },
+      "options": [
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-coordination-compounds_Q043",
+      "difficulty": "Hard",
+      "topic": "Spectrochemical Series",
+      "subtopic": "Absorption Wavelength",
+      "question": {
+        "en": "An octahedral complex during a quantitative titration study has crystal field splitting Δ₀ = 12500 cm⁻¹. What wavelength of light triggers the d–d transition?",
+        "hi": "एक मात्रात्मक अनुमापन अध्ययन के दौरान एक अष्टफलकीय संकुल का क्रिस्टल क्षेत्र विपाटन Δ₀ = 12500 cm⁻¹ है। d–d संक्रमण हेतु किस तरंगदैर्ध्य का प्रकाश अवशोषित होगा?"
+      },
+      "options": [
+        {
+          "en": "1600 nm",
+          "hi": "1600 nm"
+        },
+        {
+          "en": "400 nm",
+          "hi": "400 nm"
+        },
+        {
+          "en": "800 nm",
+          "hi": "800 nm"
+        },
+        {
+          "en": "950 nm",
+          "hi": "950 nm"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-coordination-compounds_Q044",
+      "difficulty": "Easy",
+      "topic": "Werner Conductivity",
+      "subtopic": "Electrolyte Ion Count",
+      "question": {
+        "en": "An aqueous complex salt during a quantitative titration study dissociates cleanly into 2 complex cation(s) and 1 simple anion(s) per formula unit. How many ions form per mole?",
+        "hi": "एक मात्रात्मक अनुमापन अध्ययन के दौरान एक जटिल लवण प्रति सूत्र इकाई 2 जटिल धनायन और 1 सरल ऋणायन में वियोजित होता है। प्रति मोल कितने मोल आयन बनेंगे?"
+      },
+      "options": [
+        {
+          "en": "3 ions",
+          "hi": "3 आयन"
+        },
+        {
+          "en": "4 ions",
+          "hi": "4 आयन"
+        },
+        {
+          "en": "2 ions",
+          "hi": "2 आयन"
+        },
+        {
+          "en": "5 ions",
+          "hi": "5 आयन"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-coordination-compounds_Q045",
+      "difficulty": "Medium",
+      "topic": "Werner Theory",
+      "subtopic": "Molar Conductance Ion Count",
+      "question": {
+        "en": "How many total ions per formula unit are produced in water by [Cr(NH₃)_5Cl_1]Cl_2 during a quantitative titration study?",
+        "hi": "एक मात्रात्मक अनुमापन अध्ययन के दौरान जल में [Cr(NH₃)_5Cl_1]Cl_2 के प्रति सूत्र इकाई कुल कितने आयन बनते हैं?"
+      },
+      "options": [
+        {
+          "en": "3 ions",
+          "hi": "3 आयन"
+        },
+        {
+          "en": "4 ions",
+          "hi": "4 आयन"
+        },
+        {
+          "en": "2 ions",
+          "hi": "2 आयन"
+        },
+        {
+          "en": "6 ions",
+          "hi": "6 आयन"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-coordination-compounds_Q046",
+      "difficulty": "Easy",
+      "topic": "Magnetic Properties",
+      "subtopic": "Unpaired Spin Moment",
+      "question": {
+        "en": "A coordination ion in an aqueous reaction vessel has 3 unpaired d-electron(s). Express its spin-only magnetic moment in Bohr magnetons.",
+        "hi": "एक जलीय अभिक्रिया पात्र में एक उपसहसंयोजन आयन में 3 अयुग्मित d-इलेक्ट्रॉन हैं। इसका केवल-चक्रण चुंबकीय आघूर्ण BM में बताइए।"
+      },
+      "options": [
+        {
+          "en": "√15 BM",
+          "hi": "√15 BM"
+        },
+        {
+          "en": "√3 BM",
+          "hi": "√3 BM"
+        },
+        {
+          "en": "√17 BM",
+          "hi": "√17 BM"
+        },
+        {
+          "en": "√13 BM",
+          "hi": "√13 BM"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-coordination-compounds_Q047",
+      "difficulty": "Medium",
+      "topic": "EAN Rule",
+      "subtopic": "Effective Atomic Number",
+      "question": {
+        "en": "A metal of atomic number 26 in oxidation state +2 coordinates with 6 monodentate ligands in an aqueous reaction vessel. Find its EAN.",
+        "hi": "एक जलीय अभिक्रिया पात्र में +2 ऑक्सीकरण अवस्था में परमाणु क्रमांक 26 की धातु 6 एकदंती लिगैंडों से जुड़ती है। इसका प्रभावी परमाणु क्रमांक (EAN) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "38",
+          "hi": "38"
+        },
+        {
+          "en": "34",
+          "hi": "34"
+        },
+        {
+          "en": "40",
+          "hi": "40"
+        },
+        {
+          "en": "36",
+          "hi": "36"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-coordination-compounds_Q048",
+      "difficulty": "Medium",
+      "topic": "Werner Theory",
+      "subtopic": "AgNO₃ Precipitation Assay",
+      "question": {
+        "en": "Treating 1 mol of [Co(NH₃)_4Cl_2]Cl_1 with excess AgNO₃ in an aqueous reaction vessel precipitates how many moles of AgCl?",
+        "hi": "एक जलीय अभिक्रिया पात्र में 1 मोल [Co(NH₃)_4Cl_2]Cl_1 की अधिक AgNO₃ से अभिक्रिया कराने पर कितने मोल AgCl अवक्षेपित होगा?"
+      },
+      "options": [
+        {
+          "en": "3 mol",
+          "hi": "3 mol"
+        },
+        {
+          "en": "2 mol",
+          "hi": "2 mol"
+        },
+        {
+          "en": "1 mol",
+          "hi": "1 mol"
+        },
+        {
+          "en": "4 mol",
+          "hi": "4 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-coordination-compounds_Q049",
+      "difficulty": "Hard",
+      "topic": "Crystal Field Theory",
+      "subtopic": "Octahedral CFSE",
+      "question": {
+        "en": "Compute the Crystal Field Stabilization Energy (CFSE, neglecting pairing energy) for an octahedral low-spin d⁴ complex in an aqueous reaction vessel.",
+        "hi": "एक जलीय अभिक्रिया पात्र में एक अष्टफलकीय low-spin d⁴ संकुल की क्रिस्टल क्षेत्र स्थायीकरण ऊर्जा (CFSE) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "0.0 Δ₀",
+          "hi": "0.0 Δ₀"
+        },
+        {
+          "en": "−0.4 Δ₀",
+          "hi": "−0.4 Δ₀"
+        },
+        {
+          "en": "−0.8 Δ₀",
+          "hi": "−0.8 Δ₀"
+        },
+        {
+          "en": "−1.6 Δ₀",
+          "hi": "−1.6 Δ₀"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-coordination-compounds_Q050",
+      "difficulty": "Easy",
+      "topic": "Coordination Number",
+      "subtopic": "Bidentate Ligand Count",
+      "question": {
+        "en": "A metal center in an aqueous reaction vessel binds to 3 bidentate (en) and 0 monodentate (Cl⁻) ligands. What is its coordination number?",
+        "hi": "एक जलीय अभिक्रिया पात्र में एक धातु केंद्र 3 द्विदंती (en) तथा 0 एकदंती (Cl⁻) लिगैंडों से जुड़ा है। इसकी उपसहसंयोजन संख्या क्या है?"
+      },
+      "options": [
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "8",
+          "hi": "8"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-coordination-compounds_Q051",
+      "difficulty": "Hard",
+      "topic": "Spectrochemical Series",
+      "subtopic": "Absorption Wavelength",
+      "question": {
+        "en": "An octahedral complex in an aqueous reaction vessel has crystal field splitting Δ₀ = 20000 cm⁻¹. What wavelength of light triggers the d–d transition?",
+        "hi": "एक जलीय अभिक्रिया पात्र में एक अष्टफलकीय संकुल का क्रिस्टल क्षेत्र विपाटन Δ₀ = 20000 cm⁻¹ है। d–d संक्रमण हेतु किस तरंगदैर्ध्य का प्रकाश अवशोषित होगा?"
+      },
+      "options": [
+        {
+          "en": "1000 nm",
+          "hi": "1000 nm"
+        },
+        {
+          "en": "250 nm",
+          "hi": "250 nm"
+        },
+        {
+          "en": "650 nm",
+          "hi": "650 nm"
+        },
+        {
+          "en": "500 nm",
+          "hi": "500 nm"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-coordination-compounds_Q052",
+      "difficulty": "Easy",
+      "topic": "Werner Conductivity",
+      "subtopic": "Electrolyte Ion Count",
+      "question": {
+        "en": "An aqueous complex salt in an aqueous reaction vessel dissociates cleanly into 3 complex cation(s) and 1 simple anion(s) per formula unit. How many ions form per mole?",
+        "hi": "एक जलीय अभिक्रिया पात्र में एक जटिल लवण प्रति सूत्र इकाई 3 जटिल धनायन और 1 सरल ऋणायन में वियोजित होता है। प्रति मोल कितने मोल आयन बनेंगे?"
+      },
+      "options": [
+        {
+          "en": "5 ions",
+          "hi": "5 आयन"
+        },
+        {
+          "en": "4 ions",
+          "hi": "4 आयन"
+        },
+        {
+          "en": "3 ions",
+          "hi": "3 आयन"
+        },
+        {
+          "en": "6 ions",
+          "hi": "6 आयन"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-coordination-compounds_Q053",
+      "difficulty": "Medium",
+      "topic": "Werner Theory",
+      "subtopic": "Molar Conductance Ion Count",
+      "question": {
+        "en": "How many total ions per formula unit are produced in water by [Cr(NH₃)_4Cl_2]Cl_1 in an aqueous reaction vessel?",
+        "hi": "एक जलीय अभिक्रिया पात्र में जल में [Cr(NH₃)_4Cl_2]Cl_1 के प्रति सूत्र इकाई कुल कितने आयन बनते हैं?"
+      },
+      "options": [
+        {
+          "en": "2 ions",
+          "hi": "2 आयन"
+        },
+        {
+          "en": "3 ions",
+          "hi": "3 आयन"
+        },
+        {
+          "en": "1 ions",
+          "hi": "1 आयन"
+        },
+        {
+          "en": "6 ions",
+          "hi": "6 आयन"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-coordination-compounds_Q054",
+      "difficulty": "Easy",
+      "topic": "Magnetic Properties",
+      "subtopic": "Unpaired Spin Moment",
+      "question": {
+        "en": "A coordination ion under controlled isothermal conditions has 4 unpaired d-electron(s). Express its spin-only magnetic moment in Bohr magnetons.",
+        "hi": "नियंत्रित समतापीय परिस्थितियों में एक उपसहसंयोजन आयन में 4 अयुग्मित d-इलेक्ट्रॉन हैं। इसका केवल-चक्रण चुंबकीय आघूर्ण BM में बताइए।"
+      },
+      "options": [
+        {
+          "en": "√24 BM",
+          "hi": "√24 BM"
+        },
+        {
+          "en": "√4 BM",
+          "hi": "√4 BM"
+        },
+        {
+          "en": "√26 BM",
+          "hi": "√26 BM"
+        },
+        {
+          "en": "√22 BM",
+          "hi": "√22 BM"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-coordination-compounds_Q055",
+      "difficulty": "Medium",
+      "topic": "EAN Rule",
+      "subtopic": "Effective Atomic Number",
+      "question": {
+        "en": "A metal of atomic number 27 in oxidation state +2 coordinates with 4 monodentate ligands under controlled isothermal conditions. Find its EAN.",
+        "hi": "नियंत्रित समतापीय परिस्थितियों में +2 ऑक्सीकरण अवस्था में परमाणु क्रमांक 27 की धातु 4 एकदंती लिगैंडों से जुड़ती है। इसका प्रभावी परमाणु क्रमांक (EAN) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "33",
+          "hi": "33"
+        },
+        {
+          "en": "35",
+          "hi": "35"
+        },
+        {
+          "en": "31",
+          "hi": "31"
+        },
+        {
+          "en": "37",
+          "hi": "37"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-coordination-compounds_Q056",
+      "difficulty": "Medium",
+      "topic": "Werner Theory",
+      "subtopic": "AgNO₃ Precipitation Assay",
+      "question": {
+        "en": "Treating 2 mol of [Co(NH₃)_6Cl_0]Cl_3 with excess AgNO₃ under controlled isothermal conditions precipitates how many moles of AgCl?",
+        "hi": "नियंत्रित समतापीय परिस्थितियों में 2 मोल [Co(NH₃)_6Cl_0]Cl_3 की अधिक AgNO₃ से अभिक्रिया कराने पर कितने मोल AgCl अवक्षेपित होगा?"
+      },
+      "options": [
+        {
+          "en": "6 mol",
+          "hi": "6 mol"
+        },
+        {
+          "en": "8 mol",
+          "hi": "8 mol"
+        },
+        {
+          "en": "5 mol",
+          "hi": "5 mol"
+        },
+        {
+          "en": "1 mol",
+          "hi": "1 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-coordination-compounds_Q057",
+      "difficulty": "Hard",
+      "topic": "Crystal Field Theory",
+      "subtopic": "Octahedral CFSE",
+      "question": {
+        "en": "Compute the Crystal Field Stabilization Energy (CFSE, neglecting pairing energy) for an octahedral high-spin d⁵ complex under controlled isothermal conditions.",
+        "hi": "नियंत्रित समतापीय परिस्थितियों में एक अष्टफलकीय high-spin d⁵ संकुल की क्रिस्टल क्षेत्र स्थायीकरण ऊर्जा (CFSE) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "−0.4 Δ₀",
+          "hi": "−0.4 Δ₀"
+        },
+        {
+          "en": "0.0 Δ₀",
+          "hi": "0.0 Δ₀"
+        },
+        {
+          "en": "−0.8 Δ₀",
+          "hi": "−0.8 Δ₀"
+        },
+        {
+          "en": "−1.2 Δ₀",
+          "hi": "−1.2 Δ₀"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-coordination-compounds_Q058",
+      "difficulty": "Easy",
+      "topic": "Coordination Number",
+      "subtopic": "Bidentate Ligand Count",
+      "question": {
+        "en": "A metal center under controlled isothermal conditions binds to 1 bidentate (en) and 2 monodentate (Cl⁻) ligands. What is its coordination number?",
+        "hi": "नियंत्रित समतापीय परिस्थितियों में एक धातु केंद्र 1 द्विदंती (en) तथा 2 एकदंती (Cl⁻) लिगैंडों से जुड़ा है। इसकी उपसहसंयोजन संख्या क्या है?"
+      },
+      "options": [
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-coordination-compounds_Q059",
+      "difficulty": "Hard",
+      "topic": "Spectrochemical Series",
+      "subtopic": "Absorption Wavelength",
+      "question": {
+        "en": "An octahedral complex under controlled isothermal conditions has crystal field splitting Δ₀ = 25000 cm⁻¹. What wavelength of light triggers the d–d transition?",
+        "hi": "नियंत्रित समतापीय परिस्थितियों में एक अष्टफलकीय संकुल का क्रिस्टल क्षेत्र विपाटन Δ₀ = 25000 cm⁻¹ है। d–d संक्रमण हेतु किस तरंगदैर्ध्य का प्रकाश अवशोषित होगा?"
+      },
+      "options": [
+        {
+          "en": "800 nm",
+          "hi": "800 nm"
+        },
+        {
+          "en": "200 nm",
+          "hi": "200 nm"
+        },
+        {
+          "en": "400 nm",
+          "hi": "400 nm"
+        },
+        {
+          "en": "550 nm",
+          "hi": "550 nm"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-coordination-compounds_Q060",
+      "difficulty": "Easy",
+      "topic": "Werner Conductivity",
+      "subtopic": "Electrolyte Ion Count",
+      "question": {
+        "en": "An aqueous complex salt under controlled isothermal conditions dissociates cleanly into 4 complex cation(s) and 1 simple anion(s) per formula unit. How many ions form per mole?",
+        "hi": "नियंत्रित समतापीय परिस्थितियों में एक जटिल लवण प्रति सूत्र इकाई 4 जटिल धनायन और 1 सरल ऋणायन में वियोजित होता है। प्रति मोल कितने मोल आयन बनेंगे?"
+      },
+      "options": [
+        {
+          "en": "6 ions",
+          "hi": "6 आयन"
+        },
+        {
+          "en": "4 ions",
+          "hi": "4 आयन"
+        },
+        {
+          "en": "5 ions",
+          "hi": "5 आयन"
+        },
+        {
+          "en": "7 ions",
+          "hi": "7 आयन"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-coordination-compounds_Q061",
+      "difficulty": "Medium",
+      "topic": "Werner Theory",
+      "subtopic": "Molar Conductance Ion Count",
+      "question": {
+        "en": "How many total ions per formula unit are produced in water by [Cr(NH₃)_6Cl_0]Cl_3 under controlled isothermal conditions?",
+        "hi": "नियंत्रित समतापीय परिस्थितियों में जल में [Cr(NH₃)_6Cl_0]Cl_3 के प्रति सूत्र इकाई कुल कितने आयन बनते हैं?"
+      },
+      "options": [
+        {
+          "en": "5 ions",
+          "hi": "5 आयन"
+        },
+        {
+          "en": "4 ions",
+          "hi": "4 आयन"
+        },
+        {
+          "en": "3 ions",
+          "hi": "3 आयन"
+        },
+        {
+          "en": "6 ions",
+          "hi": "6 आयन"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-coordination-compounds_Q062",
+      "difficulty": "Easy",
+      "topic": "Magnetic Properties",
+      "subtopic": "Unpaired Spin Moment",
+      "question": {
+        "en": "A coordination ion within a sealed equilibrium flask has 5 unpaired d-electron(s). Express its spin-only magnetic moment in Bohr magnetons.",
+        "hi": "एक बंद साम्यावस्था फ्लास्क के भीतर एक उपसहसंयोजन आयन में 5 अयुग्मित d-इलेक्ट्रॉन हैं। इसका केवल-चक्रण चुंबकीय आघूर्ण BM में बताइए।"
+      },
+      "options": [
+        {
+          "en": "√5 BM",
+          "hi": "√5 BM"
+        },
+        {
+          "en": "√37 BM",
+          "hi": "√37 BM"
+        },
+        {
+          "en": "√33 BM",
+          "hi": "√33 BM"
+        },
+        {
+          "en": "√35 BM",
+          "hi": "√35 BM"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-coordination-compounds_Q063",
+      "difficulty": "Medium",
+      "topic": "EAN Rule",
+      "subtopic": "Effective Atomic Number",
+      "question": {
+        "en": "A metal of atomic number 28 in oxidation state +2 coordinates with 6 monodentate ligands within a sealed equilibrium flask. Find its EAN.",
+        "hi": "एक बंद साम्यावस्था फ्लास्क के भीतर +2 ऑक्सीकरण अवस्था में परमाणु क्रमांक 28 की धातु 6 एकदंती लिगैंडों से जुड़ती है। इसका प्रभावी परमाणु क्रमांक (EAN) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "38",
+          "hi": "38"
+        },
+        {
+          "en": "40",
+          "hi": "40"
+        },
+        {
+          "en": "36",
+          "hi": "36"
+        },
+        {
+          "en": "42",
+          "hi": "42"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-coordination-compounds_Q064",
+      "difficulty": "Medium",
+      "topic": "Werner Theory",
+      "subtopic": "AgNO₃ Precipitation Assay",
+      "question": {
+        "en": "Treating 2 mol of [Co(NH₃)_5Cl_1]Cl_2 with excess AgNO₃ within a sealed equilibrium flask precipitates how many moles of AgCl?",
+        "hi": "एक बंद साम्यावस्था फ्लास्क के भीतर 2 मोल [Co(NH₃)_5Cl_1]Cl_2 की अधिक AgNO₃ से अभिक्रिया कराने पर कितने मोल AgCl अवक्षेपित होगा?"
+      },
+      "options": [
+        {
+          "en": "6 mol",
+          "hi": "6 mol"
+        },
+        {
+          "en": "4 mol",
+          "hi": "4 mol"
+        },
+        {
+          "en": "3 mol",
+          "hi": "3 mol"
+        },
+        {
+          "en": "1 mol",
+          "hi": "1 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-coordination-compounds_Q065",
+      "difficulty": "Hard",
+      "topic": "Crystal Field Theory",
+      "subtopic": "Octahedral CFSE",
+      "question": {
+        "en": "Compute the Crystal Field Stabilization Energy (CFSE, neglecting pairing energy) for an octahedral low-spin d⁵ complex within a sealed equilibrium flask.",
+        "hi": "एक बंद साम्यावस्था फ्लास्क के भीतर एक अष्टफलकीय low-spin d⁵ संकुल की क्रिस्टल क्षेत्र स्थायीकरण ऊर्जा (CFSE) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "0.0 Δ₀",
+          "hi": "0.0 Δ₀"
+        },
+        {
+          "en": "−0.4 Δ₀",
+          "hi": "−0.4 Δ₀"
+        },
+        {
+          "en": "−2.0 Δ₀",
+          "hi": "−2.0 Δ₀"
+        },
+        {
+          "en": "−0.8 Δ₀",
+          "hi": "−0.8 Δ₀"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-coordination-compounds_Q066",
+      "difficulty": "Easy",
+      "topic": "Coordination Number",
+      "subtopic": "Bidentate Ligand Count",
+      "question": {
+        "en": "A metal center within a sealed equilibrium flask binds to 2 bidentate (en) and 2 monodentate (Cl⁻) ligands. What is its coordination number?",
+        "hi": "एक बंद साम्यावस्था फ्लास्क के भीतर एक धातु केंद्र 2 द्विदंती (en) तथा 2 एकदंती (Cl⁻) लिगैंडों से जुड़ा है। इसकी उपसहसंयोजन संख्या क्या है?"
+      },
+      "options": [
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "8",
+          "hi": "8"
+        },
+        {
+          "en": "7",
+          "hi": "7"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-coordination-compounds_Q067",
+      "difficulty": "Easy",
+      "topic": "Werner Conductivity",
+      "subtopic": "Electrolyte Ion Count",
+      "question": {
+        "en": "An aqueous complex salt within a sealed equilibrium flask dissociates cleanly into 1 complex cation(s) and 2 simple anion(s) per formula unit. How many ions form per mole?",
+        "hi": "एक बंद साम्यावस्था फ्लास्क के भीतर एक जटिल लवण प्रति सूत्र इकाई 1 जटिल धनायन और 2 सरल ऋणायन में वियोजित होता है। प्रति मोल कितने मोल आयन बनेंगे?"
+      },
+      "options": [
+        {
+          "en": "4 ions",
+          "hi": "4 आयन"
+        },
+        {
+          "en": "2 ions",
+          "hi": "2 आयन"
+        },
+        {
+          "en": "5 ions",
+          "hi": "5 आयन"
+        },
+        {
+          "en": "3 ions",
+          "hi": "3 आयन"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-coordination-compounds_Q068",
+      "difficulty": "Medium",
+      "topic": "Werner Theory",
+      "subtopic": "Molar Conductance Ion Count",
+      "question": {
+        "en": "How many total ions per formula unit are produced in water by [Cr(NH₃)_5Cl_1]Cl_2 within a sealed equilibrium flask?",
+        "hi": "एक बंद साम्यावस्था फ्लास्क के भीतर जल में [Cr(NH₃)_5Cl_1]Cl_2 के प्रति सूत्र इकाई कुल कितने आयन बनते हैं?"
+      },
+      "options": [
+        {
+          "en": "4 ions",
+          "hi": "4 आयन"
+        },
+        {
+          "en": "2 ions",
+          "hi": "2 आयन"
+        },
+        {
+          "en": "6 ions",
+          "hi": "6 आयन"
+        },
+        {
+          "en": "3 ions",
+          "hi": "3 आयन"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-coordination-compounds_Q069",
+      "difficulty": "Easy",
+      "topic": "Magnetic Properties",
+      "subtopic": "Unpaired Spin Moment",
+      "question": {
+        "en": "A coordination ion during a spectroscopy verification run has 1 unpaired d-electron(s). Express its spin-only magnetic moment in Bohr magnetons.",
+        "hi": "एक स्पेक्ट्रोस्कोपी सत्यापन परीक्षण के दौरान एक उपसहसंयोजन आयन में 1 अयुग्मित d-इलेक्ट्रॉन हैं। इसका केवल-चक्रण चुंबकीय आघूर्ण BM में बताइए।"
+      },
+      "options": [
+        {
+          "en": "√1 BM",
+          "hi": "√1 BM"
+        },
+        {
+          "en": "√5 BM",
+          "hi": "√5 BM"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        },
+        {
+          "en": "√3 BM",
+          "hi": "√3 BM"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-coordination-compounds_Q070",
+      "difficulty": "Medium",
+      "topic": "EAN Rule",
+      "subtopic": "Effective Atomic Number",
+      "question": {
+        "en": "A metal of atomic number 29 in oxidation state +2 coordinates with 4 monodentate ligands during a spectroscopy verification run. Find its EAN.",
+        "hi": "एक स्पेक्ट्रोस्कोपी सत्यापन परीक्षण के दौरान +2 ऑक्सीकरण अवस्था में परमाणु क्रमांक 29 की धातु 4 एकदंती लिगैंडों से जुड़ती है। इसका प्रभावी परमाणु क्रमांक (EAN) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "35",
+          "hi": "35"
+        },
+        {
+          "en": "37",
+          "hi": "37"
+        },
+        {
+          "en": "33",
+          "hi": "33"
+        },
+        {
+          "en": "39",
+          "hi": "39"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-coordination-compounds_Q071",
+      "difficulty": "Medium",
+      "topic": "Werner Theory",
+      "subtopic": "AgNO₃ Precipitation Assay",
+      "question": {
+        "en": "Treating 2 mol of [Co(NH₃)_4Cl_2]Cl_1 with excess AgNO₃ during a spectroscopy verification run precipitates how many moles of AgCl?",
+        "hi": "एक स्पेक्ट्रोस्कोपी सत्यापन परीक्षण के दौरान 2 मोल [Co(NH₃)_4Cl_2]Cl_1 की अधिक AgNO₃ से अभिक्रिया कराने पर कितने मोल AgCl अवक्षेपित होगा?"
+      },
+      "options": [
+        {
+          "en": "2 mol",
+          "hi": "2 mol"
+        },
+        {
+          "en": "6 mol",
+          "hi": "6 mol"
+        },
+        {
+          "en": "4 mol",
+          "hi": "4 mol"
+        },
+        {
+          "en": "1 mol",
+          "hi": "1 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-coordination-compounds_Q072",
+      "difficulty": "Hard",
+      "topic": "Crystal Field Theory",
+      "subtopic": "Octahedral CFSE",
+      "question": {
+        "en": "Compute the Crystal Field Stabilization Energy (CFSE, neglecting pairing energy) for an octahedral high-spin d⁶ complex during a spectroscopy verification run.",
+        "hi": "एक स्पेक्ट्रोस्कोपी सत्यापन परीक्षण के दौरान एक अष्टफलकीय high-spin d⁶ संकुल की क्रिस्टल क्षेत्र स्थायीकरण ऊर्जा (CFSE) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "0.0 Δ₀",
+          "hi": "0.0 Δ₀"
+        },
+        {
+          "en": "−0.4 Δ₀",
+          "hi": "−0.4 Δ₀"
+        },
+        {
+          "en": "−0.8 Δ₀",
+          "hi": "−0.8 Δ₀"
+        },
+        {
+          "en": "−1.2 Δ₀",
+          "hi": "−1.2 Δ₀"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-coordination-compounds_Q073",
+      "difficulty": "Easy",
+      "topic": "Werner Conductivity",
+      "subtopic": "Electrolyte Ion Count",
+      "question": {
+        "en": "An aqueous complex salt during a spectroscopy verification run dissociates cleanly into 2 complex cation(s) and 2 simple anion(s) per formula unit. How many ions form per mole?",
+        "hi": "एक स्पेक्ट्रोस्कोपी सत्यापन परीक्षण के दौरान एक जटिल लवण प्रति सूत्र इकाई 2 जटिल धनायन और 2 सरल ऋणायन में वियोजित होता है। प्रति मोल कितने मोल आयन बनेंगे?"
+      },
+      "options": [
+        {
+          "en": "5 ions",
+          "hi": "5 आयन"
+        },
+        {
+          "en": "3 ions",
+          "hi": "3 आयन"
+        },
+        {
+          "en": "6 ions",
+          "hi": "6 आयन"
+        },
+        {
+          "en": "4 ions",
+          "hi": "4 आयन"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-coordination-compounds_Q074",
+      "difficulty": "Medium",
+      "topic": "Werner Theory",
+      "subtopic": "Molar Conductance Ion Count",
+      "question": {
+        "en": "How many total ions per formula unit are produced in water by [Cr(NH₃)_4Cl_2]Cl_1 during a spectroscopy verification run?",
+        "hi": "एक स्पेक्ट्रोस्कोपी सत्यापन परीक्षण के दौरान जल में [Cr(NH₃)_4Cl_2]Cl_1 के प्रति सूत्र इकाई कुल कितने आयन बनते हैं?"
+      },
+      "options": [
+        {
+          "en": "3 ions",
+          "hi": "3 आयन"
+        },
+        {
+          "en": "1 ions",
+          "hi": "1 आयन"
+        },
+        {
+          "en": "2 ions",
+          "hi": "2 आयन"
+        },
+        {
+          "en": "6 ions",
+          "hi": "6 आयन"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-coordination-compounds_Q075",
+      "difficulty": "Easy",
+      "topic": "Magnetic Properties",
+      "subtopic": "Unpaired Spin Moment",
+      "question": {
+        "en": "A coordination ion in a dilute solution preparation has 2 unpaired d-electron(s). Express its spin-only magnetic moment in Bohr magnetons.",
+        "hi": "एक तनु विलयन निर्माण में एक उपसहसंयोजन आयन में 2 अयुग्मित d-इलेक्ट्रॉन हैं। इसका केवल-चक्रण चुंबकीय आघूर्ण BM में बताइए।"
+      },
+      "options": [
+        {
+          "en": "√2 BM",
+          "hi": "√2 BM"
+        },
+        {
+          "en": "√10 BM",
+          "hi": "√10 BM"
+        },
+        {
+          "en": "√6 BM",
+          "hi": "√6 BM"
+        },
+        {
+          "en": "√8 BM",
+          "hi": "√8 BM"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-coordination-compounds_Q076",
+      "difficulty": "Hard",
+      "question": {
+        "en": "What is the Crystal Field Stabilization Energy (CFSE) for an octahedral d⁴ high-spin complex (where P is pairing energy, ignoring P in high-spin)?",
+        "hi": "अष्टफलकीय d⁴ high-spin संकुल के लिए क्रिस्टल क्षेत्र स्थायीकरण ऊर्जा (CFSE) क्या होगी (जहाँ P युग्मन ऊर्जा है)?"
+      },
+      "options": [
+        {
+          "en": "-0.4 Δ₀",
+          "hi": "-0.4 Δ₀"
+        },
+        {
+          "en": "0 Δ₀",
+          "hi": "0 Δ₀"
+        },
+        {
+          "en": "-0.6 Δ₀",
+          "hi": "-0.6 Δ₀"
+        },
+        {
+          "en": "-1.6 Δ₀",
+          "hi": "-1.6 Δ₀"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-coordination-compounds_Q077",
+      "difficulty": "Hard",
+      "question": {
+        "en": "Determine the stereoisomerism count for [Co(en)₂Cl₂]⁺.",
+        "hi": "[Co(en)₂Cl₂]⁺ के लिए त्रिविम समावयवता की संख्या ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "2 geometrical; trans is optically active",
+          "hi": "2 ज्यामितीय; trans प्रकाशिक सक्रिय है"
+        },
+        {
+          "en": "2 geometrical (cis, trans); cis is optically active (total 3 stereoisomers)",
+          "hi": "2 ज्यामितीय (cis, trans); cis प्रकाशिक सक्रिय है (कुल 3 त्रिविम समावयवी)"
+        },
+        {
+          "en": "3 geometrical; all optically inactive",
+          "hi": "3 ज्यामितीय; सभी प्रकाशिक निष्क्रिय"
+        },
+        {
+          "en": "1 geometrical; 2 optical",
+          "hi": "1 ज्यामितीय; 2 प्रकाशिक"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-coordination-compounds_Q078",
+      "difficulty": "Medium",
+      "topic": "EAN Rule",
+      "subtopic": "Effective Atomic Number",
+      "question": {
+        "en": "A metal of atomic number 24 in oxidation state +3 coordinates with 6 monodentate ligands in a dilute solution preparation. Find its EAN.",
+        "hi": "एक तनु विलयन निर्माण में +3 ऑक्सीकरण अवस्था में परमाणु क्रमांक 24 की धातु 6 एकदंती लिगैंडों से जुड़ती है। इसका प्रभावी परमाणु क्रमांक (EAN) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "35",
+          "hi": "35"
+        },
+        {
+          "en": "31",
+          "hi": "31"
+        },
+        {
+          "en": "37",
+          "hi": "37"
+        },
+        {
+          "en": "33",
+          "hi": "33"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-coordination-compounds_Q079",
+      "difficulty": "Medium",
+      "topic": "Werner Theory",
+      "subtopic": "AgNO₃ Precipitation Assay",
+      "question": {
+        "en": "Treating 3 mol of [Co(NH₃)_6Cl_0]Cl_3 with excess AgNO₃ in a dilute solution preparation precipitates how many moles of AgCl?",
+        "hi": "एक तनु विलयन निर्माण में 3 मोल [Co(NH₃)_6Cl_0]Cl_3 की अधिक AgNO₃ से अभिक्रिया कराने पर कितने मोल AgCl अवक्षेपित होगा?"
+      },
+      "options": [
+        {
+          "en": "12 mol",
+          "hi": "12 mol"
+        },
+        {
+          "en": "11 mol",
+          "hi": "11 mol"
+        },
+        {
+          "en": "8 mol",
+          "hi": "8 mol"
+        },
+        {
+          "en": "9 mol",
+          "hi": "9 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-coordination-compounds_Q080",
+      "difficulty": "Hard",
+      "topic": "Crystal Field Theory",
+      "subtopic": "Octahedral CFSE",
+      "question": {
+        "en": "Compute the Crystal Field Stabilization Energy (CFSE, neglecting pairing energy) for an octahedral low-spin d⁶ complex in a dilute solution preparation.",
+        "hi": "एक तनु विलयन निर्माण में एक अष्टफलकीय low-spin d⁶ संकुल की क्रिस्टल क्षेत्र स्थायीकरण ऊर्जा (CFSE) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "−2.4 Δ₀",
+          "hi": "−2.4 Δ₀"
+        },
+        {
+          "en": "0.0 Δ₀",
+          "hi": "0.0 Δ₀"
+        },
+        {
+          "en": "−0.4 Δ₀",
+          "hi": "−0.4 Δ₀"
+        },
+        {
+          "en": "−0.8 Δ₀",
+          "hi": "−0.8 Δ₀"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-coordination-compounds_Q081",
+      "difficulty": "Easy",
+      "topic": "Coordination Number",
+      "subtopic": "Bidentate Ligand Count",
+      "question": {
+        "en": "A metal center in a dilute solution preparation binds to 1 bidentate (en) and 4 monodentate (Cl⁻) ligands. What is its coordination number?",
+        "hi": "एक तनु विलयन निर्माण में एक धातु केंद्र 1 द्विदंती (en) तथा 4 एकदंती (Cl⁻) लिगैंडों से जुड़ा है। इसकी उपसहसंयोजन संख्या क्या है?"
+      },
+      "options": [
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "8",
+          "hi": "8"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-coordination-compounds_Q082",
+      "difficulty": "Medium",
+      "topic": "Werner Theory",
+      "subtopic": "Molar Conductance Ion Count",
+      "question": {
+        "en": "How many total ions per formula unit are produced in water by [Cr(NH₃)_6Cl_0]Cl_3 in a dilute solution preparation?",
+        "hi": "एक तनु विलयन निर्माण में जल में [Cr(NH₃)_6Cl_0]Cl_3 के प्रति सूत्र इकाई कुल कितने आयन बनते हैं?"
+      },
+      "options": [
+        {
+          "en": "5 ions",
+          "hi": "5 आयन"
+        },
+        {
+          "en": "3 ions",
+          "hi": "3 आयन"
+        },
+        {
+          "en": "4 ions",
+          "hi": "4 आयन"
+        },
+        {
+          "en": "6 ions",
+          "hi": "6 आयन"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-coordination-compounds_Q083",
+      "difficulty": "Easy",
+      "topic": "Magnetic Properties",
+      "subtopic": "Unpaired Spin Moment",
+      "question": {
+        "en": "A coordination ion for a reference stoichiometric sample has 3 unpaired d-electron(s). Express its spin-only magnetic moment in Bohr magnetons.",
+        "hi": "एक संदर्भ रससमीकरणमितीय नमूने के लिए एक उपसहसंयोजन आयन में 3 अयुग्मित d-इलेक्ट्रॉन हैं। इसका केवल-चक्रण चुंबकीय आघूर्ण BM में बताइए।"
+      },
+      "options": [
+        {
+          "en": "√3 BM",
+          "hi": "√3 BM"
+        },
+        {
+          "en": "√15 BM",
+          "hi": "√15 BM"
+        },
+        {
+          "en": "√17 BM",
+          "hi": "√17 BM"
+        },
+        {
+          "en": "√13 BM",
+          "hi": "√13 BM"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-coordination-compounds_Q084",
+      "difficulty": "Medium",
+      "topic": "EAN Rule",
+      "subtopic": "Effective Atomic Number",
+      "question": {
+        "en": "A metal of atomic number 25 in oxidation state +3 coordinates with 4 monodentate ligands for a reference stoichiometric sample. Find its EAN.",
+        "hi": "एक संदर्भ रससमीकरणमितीय नमूने के लिए +3 ऑक्सीकरण अवस्था में परमाणु क्रमांक 25 की धातु 4 एकदंती लिगैंडों से जुड़ती है। इसका प्रभावी परमाणु क्रमांक (EAN) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "32",
+          "hi": "32"
+        },
+        {
+          "en": "28",
+          "hi": "28"
+        },
+        {
+          "en": "30",
+          "hi": "30"
+        },
+        {
+          "en": "34",
+          "hi": "34"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-coordination-compounds_Q085",
+      "difficulty": "Medium",
+      "topic": "Werner Theory",
+      "subtopic": "AgNO₃ Precipitation Assay",
+      "question": {
+        "en": "Treating 3 mol of [Co(NH₃)_5Cl_1]Cl_2 with excess AgNO₃ for a reference stoichiometric sample precipitates how many moles of AgCl?",
+        "hi": "एक संदर्भ रससमीकरणमितीय नमूने के लिए 3 मोल [Co(NH₃)_5Cl_1]Cl_2 की अधिक AgNO₃ से अभिक्रिया कराने पर कितने मोल AgCl अवक्षेपित होगा?"
+      },
+      "options": [
+        {
+          "en": "9 mol",
+          "hi": "9 mol"
+        },
+        {
+          "en": "6 mol",
+          "hi": "6 mol"
+        },
+        {
+          "en": "8 mol",
+          "hi": "8 mol"
+        },
+        {
+          "en": "5 mol",
+          "hi": "5 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-coordination-compounds_Q086",
+      "difficulty": "Hard",
+      "topic": "Crystal Field Theory",
+      "subtopic": "Octahedral CFSE",
+      "question": {
+        "en": "Compute the Crystal Field Stabilization Energy (CFSE, neglecting pairing energy) for an octahedral high-spin d⁷ complex for a reference stoichiometric sample.",
+        "hi": "एक संदर्भ रससमीकरणमितीय नमूने के लिए एक अष्टफलकीय high-spin d⁷ संकुल की क्रिस्टल क्षेत्र स्थायीकरण ऊर्जा (CFSE) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "0.0 Δ₀",
+          "hi": "0.0 Δ₀"
+        },
+        {
+          "en": "−0.4 Δ₀",
+          "hi": "−0.4 Δ₀"
+        },
+        {
+          "en": "−0.8 Δ₀",
+          "hi": "−0.8 Δ₀"
+        },
+        {
+          "en": "−1.2 Δ₀",
+          "hi": "−1.2 Δ₀"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-coordination-compounds_Q087",
+      "difficulty": "Easy",
+      "topic": "Werner Conductivity",
+      "subtopic": "Electrolyte Ion Count",
+      "question": {
+        "en": "An aqueous complex salt for a reference stoichiometric sample dissociates cleanly into 4 complex cation(s) and 2 simple anion(s) per formula unit. How many ions form per mole?",
+        "hi": "एक संदर्भ रससमीकरणमितीय नमूने के लिए एक जटिल लवण प्रति सूत्र इकाई 4 जटिल धनायन और 2 सरल ऋणायन में वियोजित होता है। प्रति मोल कितने मोल आयन बनेंगे?"
+      },
+      "options": [
+        {
+          "en": "7 ions",
+          "hi": "7 आयन"
+        },
+        {
+          "en": "6 ions",
+          "hi": "6 आयन"
+        },
+        {
+          "en": "5 ions",
+          "hi": "5 आयन"
+        },
+        {
+          "en": "8 ions",
+          "hi": "8 आयन"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-coordination-compounds_Q088",
+      "difficulty": "Medium",
+      "topic": "Werner Theory",
+      "subtopic": "Molar Conductance Ion Count",
+      "question": {
+        "en": "How many total ions per formula unit are produced in water by [Cr(NH₃)_5Cl_1]Cl_2 for a reference stoichiometric sample?",
+        "hi": "एक संदर्भ रससमीकरणमितीय नमूने के लिए जल में [Cr(NH₃)_5Cl_1]Cl_2 के प्रति सूत्र इकाई कुल कितने आयन बनते हैं?"
+      },
+      "options": [
+        {
+          "en": "4 ions",
+          "hi": "4 आयन"
+        },
+        {
+          "en": "2 ions",
+          "hi": "2 आयन"
+        },
+        {
+          "en": "6 ions",
+          "hi": "6 आयन"
+        },
+        {
+          "en": "3 ions",
+          "hi": "3 आयन"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-coordination-compounds_Q089",
+      "difficulty": "Easy",
+      "topic": "Magnetic Properties",
+      "subtopic": "Unpaired Spin Moment",
+      "question": {
+        "en": "A coordination ion across a buffered chemical medium has 4 unpaired d-electron(s). Express its spin-only magnetic moment in Bohr magnetons.",
+        "hi": "एक बफर रासायनिक माध्यम में एक उपसहसंयोजन आयन में 4 अयुग्मित d-इलेक्ट्रॉन हैं। इसका केवल-चक्रण चुंबकीय आघूर्ण BM में बताइए।"
+      },
+      "options": [
+        {
+          "en": "√4 BM",
+          "hi": "√4 BM"
+        },
+        {
+          "en": "√24 BM",
+          "hi": "√24 BM"
+        },
+        {
+          "en": "√26 BM",
+          "hi": "√26 BM"
+        },
+        {
+          "en": "√22 BM",
+          "hi": "√22 BM"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-coordination-compounds_Q090",
+      "difficulty": "Medium",
+      "topic": "EAN Rule",
+      "subtopic": "Effective Atomic Number",
+      "question": {
+        "en": "A metal of atomic number 26 in oxidation state +3 coordinates with 6 monodentate ligands across a buffered chemical medium. Find its EAN.",
+        "hi": "एक बफर रासायनिक माध्यम में +3 ऑक्सीकरण अवस्था में परमाणु क्रमांक 26 की धातु 6 एकदंती लिगैंडों से जुड़ती है। इसका प्रभावी परमाणु क्रमांक (EAN) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "35",
+          "hi": "35"
+        },
+        {
+          "en": "37",
+          "hi": "37"
+        },
+        {
+          "en": "33",
+          "hi": "33"
+        },
+        {
+          "en": "39",
+          "hi": "39"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-coordination-compounds_Q091",
+      "difficulty": "Medium",
+      "topic": "Werner Theory",
+      "subtopic": "AgNO₃ Precipitation Assay",
+      "question": {
+        "en": "Treating 3 mol of [Co(NH₃)_4Cl_2]Cl_1 with excess AgNO₃ across a buffered chemical medium precipitates how many moles of AgCl?",
+        "hi": "एक बफर रासायनिक माध्यम में 3 मोल [Co(NH₃)_4Cl_2]Cl_1 की अधिक AgNO₃ से अभिक्रिया कराने पर कितने मोल AgCl अवक्षेपित होगा?"
+      },
+      "options": [
+        {
+          "en": "9 mol",
+          "hi": "9 mol"
+        },
+        {
+          "en": "6 mol",
+          "hi": "6 mol"
+        },
+        {
+          "en": "3 mol",
+          "hi": "3 mol"
+        },
+        {
+          "en": "5 mol",
+          "hi": "5 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-coordination-compounds_Q092",
+      "difficulty": "Hard",
+      "topic": "Crystal Field Theory",
+      "subtopic": "Octahedral CFSE",
+      "question": {
+        "en": "Compute the Crystal Field Stabilization Energy (CFSE, neglecting pairing energy) for an octahedral any d⁸ complex across a buffered chemical medium.",
+        "hi": "एक बफर रासायनिक माध्यम में एक अष्टफलकीय any d⁸ संकुल की क्रिस्टल क्षेत्र स्थायीकरण ऊर्जा (CFSE) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "−1.2 Δ₀",
+          "hi": "−1.2 Δ₀"
+        },
+        {
+          "en": "0.0 Δ₀",
+          "hi": "0.0 Δ₀"
+        },
+        {
+          "en": "−0.4 Δ₀",
+          "hi": "−0.4 Δ₀"
+        },
+        {
+          "en": "−0.8 Δ₀",
+          "hi": "−0.8 Δ₀"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-coordination-compounds_Q093",
+      "difficulty": "Easy",
+      "topic": "Werner Conductivity",
+      "subtopic": "Electrolyte Ion Count",
+      "question": {
+        "en": "An aqueous complex salt across a buffered chemical medium dissociates cleanly into 1 complex cation(s) and 3 simple anion(s) per formula unit. How many ions form per mole?",
+        "hi": "एक बफर रासायनिक माध्यम में एक जटिल लवण प्रति सूत्र इकाई 1 जटिल धनायन और 3 सरल ऋणायन में वियोजित होता है। प्रति मोल कितने मोल आयन बनेंगे?"
+      },
+      "options": [
+        {
+          "en": "4 ions",
+          "hi": "4 आयन"
+        },
+        {
+          "en": "5 ions",
+          "hi": "5 आयन"
+        },
+        {
+          "en": "3 ions",
+          "hi": "3 आयन"
+        },
+        {
+          "en": "6 ions",
+          "hi": "6 आयन"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-coordination-compounds_Q094",
+      "difficulty": "Medium",
+      "topic": "Werner Theory",
+      "subtopic": "Molar Conductance Ion Count",
+      "question": {
+        "en": "How many total ions per formula unit are produced in water by [Cr(NH₃)_4Cl_2]Cl_1 across a buffered chemical medium?",
+        "hi": "एक बफर रासायनिक माध्यम में जल में [Cr(NH₃)_4Cl_2]Cl_1 के प्रति सूत्र इकाई कुल कितने आयन बनते हैं?"
+      },
+      "options": [
+        {
+          "en": "3 ions",
+          "hi": "3 आयन"
+        },
+        {
+          "en": "2 ions",
+          "hi": "2 आयन"
+        },
+        {
+          "en": "1 ions",
+          "hi": "1 आयन"
+        },
+        {
+          "en": "6 ions",
+          "hi": "6 आयन"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-coordination-compounds_Q095",
+      "difficulty": "Easy",
+      "topic": "Magnetic Properties",
+      "subtopic": "Unpaired Spin Moment",
+      "question": {
+        "en": "A coordination ion in an inert nitrogen atmosphere has 5 unpaired d-electron(s). Express its spin-only magnetic moment in Bohr magnetons.",
+        "hi": "एक अक्रिय नाइट्रोजन वातावरण में एक उपसहसंयोजन आयन में 5 अयुग्मित d-इलेक्ट्रॉन हैं। इसका केवल-चक्रण चुंबकीय आघूर्ण BM में बताइए।"
+      },
+      "options": [
+        {
+          "en": "√5 BM",
+          "hi": "√5 BM"
+        },
+        {
+          "en": "√37 BM",
+          "hi": "√37 BM"
+        },
+        {
+          "en": "√33 BM",
+          "hi": "√33 BM"
+        },
+        {
+          "en": "√35 BM",
+          "hi": "√35 BM"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-coordination-compounds_Q096",
+      "difficulty": "Medium",
+      "topic": "EAN Rule",
+      "subtopic": "Effective Atomic Number",
+      "question": {
+        "en": "A metal of atomic number 27 in oxidation state +3 coordinates with 4 monodentate ligands in an inert nitrogen atmosphere. Find its EAN.",
+        "hi": "एक अक्रिय नाइट्रोजन वातावरण में +3 ऑक्सीकरण अवस्था में परमाणु क्रमांक 27 की धातु 4 एकदंती लिगैंडों से जुड़ती है। इसका प्रभावी परमाणु क्रमांक (EAN) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "32",
+          "hi": "32"
+        },
+        {
+          "en": "34",
+          "hi": "34"
+        },
+        {
+          "en": "30",
+          "hi": "30"
+        },
+        {
+          "en": "36",
+          "hi": "36"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-coordination-compounds_Q097",
+      "difficulty": "Medium",
+      "topic": "Werner Theory",
+      "subtopic": "AgNO₃ Precipitation Assay",
+      "question": {
+        "en": "Treating 4 mol of [Co(NH₃)_6Cl_0]Cl_3 with excess AgNO₃ in an inert nitrogen atmosphere precipitates how many moles of AgCl?",
+        "hi": "एक अक्रिय नाइट्रोजन वातावरण में 4 मोल [Co(NH₃)_6Cl_0]Cl_3 की अधिक AgNO₃ से अभिक्रिया कराने पर कितने मोल AgCl अवक्षेपित होगा?"
+      },
+      "options": [
+        {
+          "en": "12 mol",
+          "hi": "12 mol"
+        },
+        {
+          "en": "16 mol",
+          "hi": "16 mol"
+        },
+        {
+          "en": "14 mol",
+          "hi": "14 mol"
+        },
+        {
+          "en": "11 mol",
+          "hi": "11 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-coordination-compounds_Q098",
+      "difficulty": "Hard",
+      "topic": "Crystal Field Theory",
+      "subtopic": "Octahedral CFSE",
+      "question": {
+        "en": "Compute the Crystal Field Stabilization Energy (CFSE, neglecting pairing energy) for an octahedral any d⁹ complex in an inert nitrogen atmosphere.",
+        "hi": "एक अक्रिय नाइट्रोजन वातावरण में एक अष्टफलकीय any d⁹ संकुल की क्रिस्टल क्षेत्र स्थायीकरण ऊर्जा (CFSE) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "0.0 Δ₀",
+          "hi": "0.0 Δ₀"
+        },
+        {
+          "en": "−0.6 Δ₀",
+          "hi": "−0.6 Δ₀"
+        },
+        {
+          "en": "−0.4 Δ₀",
+          "hi": "−0.4 Δ₀"
+        },
+        {
+          "en": "−0.8 Δ₀",
+          "hi": "−0.8 Δ₀"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-coordination-compounds_Q099",
+      "difficulty": "Medium",
+      "topic": "Werner Theory",
+      "subtopic": "Molar Conductance Ion Count",
+      "question": {
+        "en": "How many total ions per formula unit are produced in water by [Cr(NH₃)_6Cl_0]Cl_3 in an inert nitrogen atmosphere?",
+        "hi": "एक अक्रिय नाइट्रोजन वातावरण में जल में [Cr(NH₃)_6Cl_0]Cl_3 के प्रति सूत्र इकाई कुल कितने आयन बनते हैं?"
+      },
+      "options": [
+        {
+          "en": "4 ions",
+          "hi": "4 आयन"
+        },
+        {
+          "en": "5 ions",
+          "hi": "5 आयन"
+        },
+        {
+          "en": "3 ions",
+          "hi": "3 आयन"
+        },
+        {
+          "en": "6 ions",
+          "hi": "6 आयन"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-coordination-compounds_Q100",
+      "difficulty": "Easy",
+      "topic": "Magnetic Properties",
+      "subtopic": "Unpaired Spin Moment",
+      "question": {
+        "en": "A coordination ion during a benchtop synthesis check has 1 unpaired d-electron(s). Express its spin-only magnetic moment in Bohr magnetons.",
+        "hi": "एक बेंचटॉप संश्लेषण जाँच के दौरान एक उपसहसंयोजन आयन में 1 अयुग्मित d-इलेक्ट्रॉन हैं। इसका केवल-चक्रण चुंबकीय आघूर्ण BM में बताइए।"
+      },
+      "options": [
+        {
+          "en": "√3 BM",
+          "hi": "√3 BM"
+        },
+        {
+          "en": "√1 BM",
+          "hi": "√1 BM"
+        },
+        {
+          "en": "√5 BM",
+          "hi": "√5 BM"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-coordination-compounds_Q101",
+      "difficulty": "Medium",
+      "topic": "EAN Rule",
+      "subtopic": "Effective Atomic Number",
+      "question": {
+        "en": "A metal of atomic number 28 in oxidation state +3 coordinates with 6 monodentate ligands during a benchtop synthesis check. Find its EAN.",
+        "hi": "एक बेंचटॉप संश्लेषण जाँच के दौरान +3 ऑक्सीकरण अवस्था में परमाणु क्रमांक 28 की धातु 6 एकदंती लिगैंडों से जुड़ती है। इसका प्रभावी परमाणु क्रमांक (EAN) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "39",
+          "hi": "39"
+        },
+        {
+          "en": "37",
+          "hi": "37"
+        },
+        {
+          "en": "35",
+          "hi": "35"
+        },
+        {
+          "en": "41",
+          "hi": "41"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-coordination-compounds_Q102",
+      "difficulty": "Medium",
+      "topic": "Werner Theory",
+      "subtopic": "AgNO₃ Precipitation Assay",
+      "question": {
+        "en": "Treating 4 mol of [Co(NH₃)_5Cl_1]Cl_2 with excess AgNO₃ during a benchtop synthesis check precipitates how many moles of AgCl?",
+        "hi": "एक बेंचटॉप संश्लेषण जाँच के दौरान 4 मोल [Co(NH₃)_5Cl_1]Cl_2 की अधिक AgNO₃ से अभिक्रिया कराने पर कितने मोल AgCl अवक्षेपित होगा?"
+      },
+      "options": [
+        {
+          "en": "12 mol",
+          "hi": "12 mol"
+        },
+        {
+          "en": "8 mol",
+          "hi": "8 mol"
+        },
+        {
+          "en": "10 mol",
+          "hi": "10 mol"
+        },
+        {
+          "en": "7 mol",
+          "hi": "7 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-coordination-compounds_Q103",
+      "difficulty": "Easy",
+      "topic": "Coordination Number",
+      "subtopic": "Bidentate Ligand Count",
+      "question": {
+        "en": "A metal center during a benchtop synthesis check binds to 2 bidentate (en) and 0 monodentate (Cl⁻) ligands. What is its coordination number?",
+        "hi": "एक बेंचटॉप संश्लेषण जाँच के दौरान एक धातु केंद्र 2 द्विदंती (en) तथा 0 एकदंती (Cl⁻) लिगैंडों से जुड़ा है। इसकी उपसहसंयोजन संख्या क्या है?"
+      },
+      "options": [
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-coordination-compounds_Q104",
+      "difficulty": "Easy",
+      "topic": "Werner Conductivity",
+      "subtopic": "Electrolyte Ion Count",
+      "question": {
+        "en": "An aqueous complex salt during a benchtop synthesis check dissociates cleanly into 3 complex cation(s) and 3 simple anion(s) per formula unit. How many ions form per mole?",
+        "hi": "एक बेंचटॉप संश्लेषण जाँच के दौरान एक जटिल लवण प्रति सूत्र इकाई 3 जटिल धनायन और 3 सरल ऋणायन में वियोजित होता है। प्रति मोल कितने मोल आयन बनेंगे?"
+      },
+      "options": [
+        {
+          "en": "7 ions",
+          "hi": "7 आयन"
+        },
+        {
+          "en": "5 ions",
+          "hi": "5 आयन"
+        },
+        {
+          "en": "8 ions",
+          "hi": "8 आयन"
+        },
+        {
+          "en": "6 ions",
+          "hi": "6 आयन"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-coordination-compounds_Q105",
+      "difficulty": "Medium",
+      "topic": "Werner Theory",
+      "subtopic": "Molar Conductance Ion Count",
+      "question": {
+        "en": "How many total ions per formula unit are produced in water by [Cr(NH₃)_5Cl_1]Cl_2 during a benchtop synthesis check?",
+        "hi": "एक बेंचटॉप संश्लेषण जाँच के दौरान जल में [Cr(NH₃)_5Cl_1]Cl_2 के प्रति सूत्र इकाई कुल कितने आयन बनते हैं?"
+      },
+      "options": [
+        {
+          "en": "3 ions",
+          "hi": "3 आयन"
+        },
+        {
+          "en": "4 ions",
+          "hi": "4 आयन"
+        },
+        {
+          "en": "2 ions",
+          "hi": "2 आयन"
+        },
+        {
+          "en": "6 ions",
+          "hi": "6 आयन"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-coordination-compounds_Q106",
+      "difficulty": "Easy",
+      "topic": "Magnetic Properties",
+      "subtopic": "Unpaired Spin Moment",
+      "question": {
+        "en": "A coordination ion for a calibrated electrochemical cell has 2 unpaired d-electron(s). Express its spin-only magnetic moment in Bohr magnetons.",
+        "hi": "एक अंशांकित विद्युत-रासायनिक सेल के लिए एक उपसहसंयोजन आयन में 2 अयुग्मित d-इलेक्ट्रॉन हैं। इसका केवल-चक्रण चुंबकीय आघूर्ण BM में बताइए।"
+      },
+      "options": [
+        {
+          "en": "√2 BM",
+          "hi": "√2 BM"
+        },
+        {
+          "en": "√10 BM",
+          "hi": "√10 BM"
+        },
+        {
+          "en": "√6 BM",
+          "hi": "√6 BM"
+        },
+        {
+          "en": "√8 BM",
+          "hi": "√8 BM"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-coordination-compounds_Q107",
+      "difficulty": "Medium",
+      "topic": "EAN Rule",
+      "subtopic": "Effective Atomic Number",
+      "question": {
+        "en": "A metal of atomic number 29 in oxidation state +3 coordinates with 4 monodentate ligands for a calibrated electrochemical cell. Find its EAN.",
+        "hi": "एक अंशांकित विद्युत-रासायनिक सेल के लिए +3 ऑक्सीकरण अवस्था में परमाणु क्रमांक 29 की धातु 4 एकदंती लिगैंडों से जुड़ती है। इसका प्रभावी परमाणु क्रमांक (EAN) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "36",
+          "hi": "36"
+        },
+        {
+          "en": "32",
+          "hi": "32"
+        },
+        {
+          "en": "34",
+          "hi": "34"
+        },
+        {
+          "en": "38",
+          "hi": "38"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-coordination-compounds_Q108",
+      "difficulty": "Medium",
+      "topic": "Werner Theory",
+      "subtopic": "AgNO₃ Precipitation Assay",
+      "question": {
+        "en": "Treating 4 mol of [Co(NH₃)_4Cl_2]Cl_1 with excess AgNO₃ for a calibrated electrochemical cell precipitates how many moles of AgCl?",
+        "hi": "एक अंशांकित विद्युत-रासायनिक सेल के लिए 4 मोल [Co(NH₃)_4Cl_2]Cl_1 की अधिक AgNO₃ से अभिक्रिया कराने पर कितने मोल AgCl अवक्षेपित होगा?"
+      },
+      "options": [
+        {
+          "en": "4 mol",
+          "hi": "4 mol"
+        },
+        {
+          "en": "12 mol",
+          "hi": "12 mol"
+        },
+        {
+          "en": "8 mol",
+          "hi": "8 mol"
+        },
+        {
+          "en": "6 mol",
+          "hi": "6 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-coordination-compounds_Q109",
+      "difficulty": "Easy",
+      "topic": "Coordination Number",
+      "subtopic": "Bidentate Ligand Count",
+      "question": {
+        "en": "A metal center for a calibrated electrochemical cell binds to 3 bidentate (en) and 0 monodentate (Cl⁻) ligands. What is its coordination number?",
+        "hi": "एक अंशांकित विद्युत-रासायनिक सेल के लिए एक धातु केंद्र 3 द्विदंती (en) तथा 0 एकदंती (Cl⁻) लिगैंडों से जुड़ा है। इसकी उपसहसंयोजन संख्या क्या है?"
+      },
+      "options": [
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "8",
+          "hi": "8"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-coordination-compounds_Q110",
+      "difficulty": "Easy",
+      "topic": "Werner Conductivity",
+      "subtopic": "Electrolyte Ion Count",
+      "question": {
+        "en": "An aqueous complex salt for a calibrated electrochemical cell dissociates cleanly into 4 complex cation(s) and 3 simple anion(s) per formula unit. How many ions form per mole?",
+        "hi": "एक अंशांकित विद्युत-रासायनिक सेल के लिए एक जटिल लवण प्रति सूत्र इकाई 4 जटिल धनायन और 3 सरल ऋणायन में वियोजित होता है। प्रति मोल कितने मोल आयन बनेंगे?"
+      },
+      "options": [
+        {
+          "en": "7 ions",
+          "hi": "7 आयन"
+        },
+        {
+          "en": "8 ions",
+          "hi": "8 आयन"
+        },
+        {
+          "en": "6 ions",
+          "hi": "6 आयन"
+        },
+        {
+          "en": "9 ions",
+          "hi": "9 आयन"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-coordination-compounds_Q111",
+      "difficulty": "Medium",
+      "topic": "Werner Theory",
+      "subtopic": "Molar Conductance Ion Count",
+      "question": {
+        "en": "How many total ions per formula unit are produced in water by [Cr(NH₃)_4Cl_2]Cl_1 for a calibrated electrochemical cell?",
+        "hi": "एक अंशांकित विद्युत-रासायनिक सेल के लिए जल में [Cr(NH₃)_4Cl_2]Cl_1 के प्रति सूत्र इकाई कुल कितने आयन बनते हैं?"
+      },
+      "options": [
+        {
+          "en": "3 ions",
+          "hi": "3 आयन"
+        },
+        {
+          "en": "1 ions",
+          "hi": "1 आयन"
+        },
+        {
+          "en": "6 ions",
+          "hi": "6 आयन"
+        },
+        {
+          "en": "2 ions",
+          "hi": "2 आयन"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-coordination-compounds_Q112",
+      "difficulty": "Easy",
+      "topic": "Magnetic Properties",
+      "subtopic": "Unpaired Spin Moment",
+      "question": {
+        "en": "A coordination ion within a thermostated reaction bath has 3 unpaired d-electron(s). Express its spin-only magnetic moment in Bohr magnetons.",
+        "hi": "एक ताप-नियंत्रित अभिक्रिया कुंड में एक उपसहसंयोजन आयन में 3 अयुग्मित d-इलेक्ट्रॉन हैं। इसका केवल-चक्रण चुंबकीय आघूर्ण BM में बताइए।"
+      },
+      "options": [
+        {
+          "en": "√15 BM",
+          "hi": "√15 BM"
+        },
+        {
+          "en": "√3 BM",
+          "hi": "√3 BM"
+        },
+        {
+          "en": "√17 BM",
+          "hi": "√17 BM"
+        },
+        {
+          "en": "√13 BM",
+          "hi": "√13 BM"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-coordination-compounds_Q113",
+      "difficulty": "Medium",
+      "topic": "EAN Rule",
+      "subtopic": "Effective Atomic Number",
+      "question": {
+        "en": "A metal of atomic number 24 in oxidation state +2 coordinates with 6 monodentate ligands within a thermostated reaction bath. Find its EAN.",
+        "hi": "एक ताप-नियंत्रित अभिक्रिया कुंड में +2 ऑक्सीकरण अवस्था में परमाणु क्रमांक 24 की धातु 6 एकदंती लिगैंडों से जुड़ती है। इसका प्रभावी परमाणु क्रमांक (EAN) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "34",
+          "hi": "34"
+        },
+        {
+          "en": "36",
+          "hi": "36"
+        },
+        {
+          "en": "32",
+          "hi": "32"
+        },
+        {
+          "en": "38",
+          "hi": "38"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-coordination-compounds_Q114",
+      "difficulty": "Medium",
+      "topic": "Werner Theory",
+      "subtopic": "AgNO₃ Precipitation Assay",
+      "question": {
+        "en": "Treating 5 mol of [Co(NH₃)_6Cl_0]Cl_3 with excess AgNO₃ within a thermostated reaction bath precipitates how many moles of AgCl?",
+        "hi": "एक ताप-नियंत्रित अभिक्रिया कुंड में 5 मोल [Co(NH₃)_6Cl_0]Cl_3 की अधिक AgNO₃ से अभिक्रिया कराने पर कितने मोल AgCl अवक्षेपित होगा?"
+      },
+      "options": [
+        {
+          "en": "20 mol",
+          "hi": "20 mol"
+        },
+        {
+          "en": "15 mol",
+          "hi": "15 mol"
+        },
+        {
+          "en": "17 mol",
+          "hi": "17 mol"
+        },
+        {
+          "en": "14 mol",
+          "hi": "14 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-coordination-compounds_Q115",
+      "difficulty": "Easy",
+      "topic": "Coordination Number",
+      "subtopic": "Bidentate Ligand Count",
+      "question": {
+        "en": "A metal center within a thermostated reaction bath binds to 1 bidentate (en) and 2 monodentate (Cl⁻) ligands. What is its coordination number?",
+        "hi": "एक ताप-नियंत्रित अभिक्रिया कुंड में एक धातु केंद्र 1 द्विदंती (en) तथा 2 एकदंती (Cl⁻) लिगैंडों से जुड़ा है। इसकी उपसहसंयोजन संख्या क्या है?"
+      },
+      "options": [
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-coordination-compounds_Q116",
+      "difficulty": "Medium",
+      "topic": "Werner Theory",
+      "subtopic": "Molar Conductance Ion Count",
+      "question": {
+        "en": "How many total ions per formula unit are produced in water by [Cr(NH₃)_6Cl_0]Cl_3 within a thermostated reaction bath?",
+        "hi": "एक ताप-नियंत्रित अभिक्रिया कुंड में जल में [Cr(NH₃)_6Cl_0]Cl_3 के प्रति सूत्र इकाई कुल कितने आयन बनते हैं?"
+      },
+      "options": [
+        {
+          "en": "5 ions",
+          "hi": "5 आयन"
+        },
+        {
+          "en": "3 ions",
+          "hi": "3 आयन"
+        },
+        {
+          "en": "4 ions",
+          "hi": "4 आयन"
+        },
+        {
+          "en": "6 ions",
+          "hi": "6 आयन"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-coordination-compounds_Q117",
+      "difficulty": "Easy",
+      "topic": "Magnetic Properties",
+      "subtopic": "Unpaired Spin Moment",
+      "question": {
+        "en": "A coordination ion in a pure crystalline salt sample has 4 unpaired d-electron(s). Express its spin-only magnetic moment in Bohr magnetons.",
+        "hi": "एक शुद्ध क्रिस्टलीय लवण नमूने में एक उपसहसंयोजन आयन में 4 अयुग्मित d-इलेक्ट्रॉन हैं। इसका केवल-चक्रण चुंबकीय आघूर्ण BM में बताइए।"
+      },
+      "options": [
+        {
+          "en": "√4 BM",
+          "hi": "√4 BM"
+        },
+        {
+          "en": "√26 BM",
+          "hi": "√26 BM"
+        },
+        {
+          "en": "√24 BM",
+          "hi": "√24 BM"
+        },
+        {
+          "en": "√22 BM",
+          "hi": "√22 BM"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-coordination-compounds_Q118",
+      "difficulty": "Medium",
+      "topic": "EAN Rule",
+      "subtopic": "Effective Atomic Number",
+      "question": {
+        "en": "A metal of atomic number 25 in oxidation state +2 coordinates with 4 monodentate ligands in a pure crystalline salt sample. Find its EAN.",
+        "hi": "एक शुद्ध क्रिस्टलीय लवण नमूने में +2 ऑक्सीकरण अवस्था में परमाणु क्रमांक 25 की धातु 4 एकदंती लिगैंडों से जुड़ती है। इसका प्रभावी परमाणु क्रमांक (EAN) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "31",
+          "hi": "31"
+        },
+        {
+          "en": "33",
+          "hi": "33"
+        },
+        {
+          "en": "29",
+          "hi": "29"
+        },
+        {
+          "en": "35",
+          "hi": "35"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-coordination-compounds_Q119",
+      "difficulty": "Medium",
+      "topic": "Werner Theory",
+      "subtopic": "AgNO₃ Precipitation Assay",
+      "question": {
+        "en": "Treating 5 mol of [Co(NH₃)_5Cl_1]Cl_2 with excess AgNO₃ in a pure crystalline salt sample precipitates how many moles of AgCl?",
+        "hi": "एक शुद्ध क्रिस्टलीय लवण नमूने में 5 मोल [Co(NH₃)_5Cl_1]Cl_2 की अधिक AgNO₃ से अभिक्रिया कराने पर कितने मोल AgCl अवक्षेपित होगा?"
+      },
+      "options": [
+        {
+          "en": "15 mol",
+          "hi": "15 mol"
+        },
+        {
+          "en": "12 mol",
+          "hi": "12 mol"
+        },
+        {
+          "en": "10 mol",
+          "hi": "10 mol"
+        },
+        {
+          "en": "9 mol",
+          "hi": "9 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-coordination-compounds_Q120",
+      "difficulty": "Easy",
+      "topic": "Coordination Number",
+      "subtopic": "Bidentate Ligand Count",
+      "question": {
+        "en": "A metal center in a pure crystalline salt sample binds to 2 bidentate (en) and 2 monodentate (Cl⁻) ligands. What is its coordination number?",
+        "hi": "एक शुद्ध क्रिस्टलीय लवण नमूने में एक धातु केंद्र 2 द्विदंती (en) तथा 2 एकदंती (Cl⁻) लिगैंडों से जुड़ा है। इसकी उपसहसंयोजन संख्या क्या है?"
+      },
+      "options": [
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "8",
+          "hi": "8"
+        },
+        {
+          "en": "7",
+          "hi": "7"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-coordination-compounds_Q121",
+      "difficulty": "Medium",
+      "topic": "Werner Theory",
+      "subtopic": "Molar Conductance Ion Count",
+      "question": {
+        "en": "How many total ions per formula unit are produced in water by [Cr(NH₃)_5Cl_1]Cl_2 in a pure crystalline salt sample?",
+        "hi": "एक शुद्ध क्रिस्टलीय लवण नमूने में जल में [Cr(NH₃)_5Cl_1]Cl_2 के प्रति सूत्र इकाई कुल कितने आयन बनते हैं?"
+      },
+      "options": [
+        {
+          "en": "4 ions",
+          "hi": "4 आयन"
+        },
+        {
+          "en": "2 ions",
+          "hi": "2 आयन"
+        },
+        {
+          "en": "6 ions",
+          "hi": "6 आयन"
+        },
+        {
+          "en": "3 ions",
+          "hi": "3 आयन"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-coordination-compounds_Q122",
+      "difficulty": "Easy",
+      "topic": "Magnetic Properties",
+      "subtopic": "Unpaired Spin Moment",
+      "question": {
+        "en": "A coordination ion during a qualitative reagent test has 5 unpaired d-electron(s). Express its spin-only magnetic moment in Bohr magnetons.",
+        "hi": "एक गुणात्मक अभिकर्मक परीक्षण के दौरान एक उपसहसंयोजन आयन में 5 अयुग्मित d-इलेक्ट्रॉन हैं। इसका केवल-चक्रण चुंबकीय आघूर्ण BM में बताइए।"
+      },
+      "options": [
+        {
+          "en": "√5 BM",
+          "hi": "√5 BM"
+        },
+        {
+          "en": "√35 BM",
+          "hi": "√35 BM"
+        },
+        {
+          "en": "√37 BM",
+          "hi": "√37 BM"
+        },
+        {
+          "en": "√33 BM",
+          "hi": "√33 BM"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-coordination-compounds_Q123",
+      "difficulty": "Medium",
+      "topic": "EAN Rule",
+      "subtopic": "Effective Atomic Number",
+      "question": {
+        "en": "A metal of atomic number 26 in oxidation state +2 coordinates with 6 monodentate ligands during a qualitative reagent test. Find its EAN.",
+        "hi": "एक गुणात्मक अभिकर्मक परीक्षण के दौरान +2 ऑक्सीकरण अवस्था में परमाणु क्रमांक 26 की धातु 6 एकदंती लिगैंडों से जुड़ती है। इसका प्रभावी परमाणु क्रमांक (EAN) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "38",
+          "hi": "38"
+        },
+        {
+          "en": "36",
+          "hi": "36"
+        },
+        {
+          "en": "34",
+          "hi": "34"
+        },
+        {
+          "en": "40",
+          "hi": "40"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-coordination-compounds_Q124",
+      "difficulty": "Medium",
+      "topic": "Werner Theory",
+      "subtopic": "AgNO₃ Precipitation Assay",
+      "question": {
+        "en": "Treating 5 mol of [Co(NH₃)_4Cl_2]Cl_1 with excess AgNO₃ during a qualitative reagent test precipitates how many moles of AgCl?",
+        "hi": "एक गुणात्मक अभिकर्मक परीक्षण के दौरान 5 मोल [Co(NH₃)_4Cl_2]Cl_1 की अधिक AgNO₃ से अभिक्रिया कराने पर कितने मोल AgCl अवक्षेपित होगा?"
+      },
+      "options": [
+        {
+          "en": "15 mol",
+          "hi": "15 mol"
+        },
+        {
+          "en": "10 mol",
+          "hi": "10 mol"
+        },
+        {
+          "en": "5 mol",
+          "hi": "5 mol"
+        },
+        {
+          "en": "7 mol",
+          "hi": "7 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-coordination-compounds_Q125",
+      "difficulty": "Medium",
+      "topic": "Isomerism in Complexes",
+      "subtopic": "Linkage Isomerism",
+      "question": {
+        "en": "Which ligand pair can exhibit linkage isomerism in transition metal coordination complexes?",
+        "hi": "संक्रमण धातु उपसहसंयोजन संकुलों में कौन सा लिगैंड युग्म बंधनी समावयवता (linkage isomerism) प्रदर्शित कर सकता है?"
+      },
+      "options": [
+        {
+          "en": "Bidentate symmetrical ligands like ethylenediamine (en)",
+          "hi": "द्विदंती सममित लिगैंड जैसे एथिलीनडाइऐमीन (en)"
+        },
+        {
+          "en": "Monodentate ligands like NH₃ and H₂O",
+          "hi": "एकदंती लिगैंड जैसे NH₃ और H₂O"
+        },
+        {
+          "en": "Hexadentate ligands like EDTA⁴⁻",
+          "hi": "षट्दंती लिगैंड जैसे EDTA⁴⁻"
+        },
+        {
+          "en": "Ambidentate ligands such as NO₂⁻ (nitro vs nitrito) and SCN⁻ (thiocyanato vs isothiocyanato)",
+          "hi": "उभयदंती लिगैंड जैसे NO₂⁻ (नाइट्रो बनाम नाइट्रिटो) और SCN⁻ (थायोसायनेटो बनाम आइसोथायोसायनेटो)"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-coordination-compounds_Q126",
+      "difficulty": "Medium",
+      "topic": "Werner Theory",
+      "subtopic": "Molar Conductance Ion Count",
+      "question": {
+        "en": "How many total ions per formula unit are produced in water by [Cr(NH₃)_4Cl_2]Cl_1 during a qualitative reagent test?",
+        "hi": "एक गुणात्मक अभिकर्मक परीक्षण के दौरान जल में [Cr(NH₃)_4Cl_2]Cl_1 के प्रति सूत्र इकाई कुल कितने आयन बनते हैं?"
+      },
+      "options": [
+        {
+          "en": "2 ions",
+          "hi": "2 आयन"
+        },
+        {
+          "en": "3 ions",
+          "hi": "3 आयन"
+        },
+        {
+          "en": "1 ions",
+          "hi": "1 आयन"
+        },
+        {
+          "en": "6 ions",
+          "hi": "6 आयन"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-coordination-compounds_Q127",
+      "difficulty": "Easy",
+      "topic": "Magnetic Properties",
+      "subtopic": "Unpaired Spin Moment",
+      "question": {
+        "en": "A coordination ion for an anhydrous organic mixture has 1 unpaired d-electron(s). Express its spin-only magnetic moment in Bohr magnetons.",
+        "hi": "एक निर्जल कार्बनिक मिश्रण के लिए एक उपसहसंयोजन आयन में 1 अयुग्मित d-इलेक्ट्रॉन हैं। इसका केवल-चक्रण चुंबकीय आघूर्ण BM में बताइए।"
+      },
+      "options": [
+        {
+          "en": "√1 BM",
+          "hi": "√1 BM"
+        },
+        {
+          "en": "√5 BM",
+          "hi": "√5 BM"
+        },
+        {
+          "en": "√3 BM",
+          "hi": "√3 BM"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-coordination-compounds_Q128",
+      "difficulty": "Medium",
+      "topic": "EAN Rule",
+      "subtopic": "Effective Atomic Number",
+      "question": {
+        "en": "A metal of atomic number 27 in oxidation state +2 coordinates with 4 monodentate ligands for an anhydrous organic mixture. Find its EAN.",
+        "hi": "एक निर्जल कार्बनिक मिश्रण के लिए +2 ऑक्सीकरण अवस्था में परमाणु क्रमांक 27 की धातु 4 एकदंती लिगैंडों से जुड़ती है। इसका प्रभावी परमाणु क्रमांक (EAN) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "35",
+          "hi": "35"
+        },
+        {
+          "en": "31",
+          "hi": "31"
+        },
+        {
+          "en": "33",
+          "hi": "33"
+        },
+        {
+          "en": "37",
+          "hi": "37"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-coordination-compounds_Q129",
+      "difficulty": "Medium",
+      "topic": "Werner Theory",
+      "subtopic": "AgNO₃ Precipitation Assay",
+      "question": {
+        "en": "Treating 6 mol of [Co(NH₃)_6Cl_0]Cl_3 with excess AgNO₃ for an anhydrous organic mixture precipitates how many moles of AgCl?",
+        "hi": "एक निर्जल कार्बनिक मिश्रण के लिए 6 मोल [Co(NH₃)_6Cl_0]Cl_3 की अधिक AgNO₃ से अभिक्रिया कराने पर कितने मोल AgCl अवक्षेपित होगा?"
+      },
+      "options": [
+        {
+          "en": "24 mol",
+          "hi": "24 mol"
+        },
+        {
+          "en": "20 mol",
+          "hi": "20 mol"
+        },
+        {
+          "en": "17 mol",
+          "hi": "17 mol"
+        },
+        {
+          "en": "18 mol",
+          "hi": "18 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-coordination-compounds_Q130",
+      "difficulty": "Easy",
+      "topic": "Coordination Number",
+      "subtopic": "Bidentate Ligand Count",
+      "question": {
+        "en": "A metal center for an anhydrous organic mixture binds to 1 bidentate (en) and 4 monodentate (Cl⁻) ligands. What is its coordination number?",
+        "hi": "एक निर्जल कार्बनिक मिश्रण के लिए एक धातु केंद्र 1 द्विदंती (en) तथा 4 एकदंती (Cl⁻) लिगैंडों से जुड़ा है। इसकी उपसहसंयोजन संख्या क्या है?"
+      },
+      "options": [
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "8",
+          "hi": "8"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-coordination-compounds_Q131",
+      "difficulty": "Easy",
+      "topic": "Werner Conductivity",
+      "subtopic": "Electrolyte Ion Count",
+      "question": {
+        "en": "An aqueous complex salt for an anhydrous organic mixture dissociates cleanly into 4 complex cation(s) and 1 simple anion(s) per formula unit. How many ions form per mole?",
+        "hi": "एक निर्जल कार्बनिक मिश्रण के लिए एक जटिल लवण प्रति सूत्र इकाई 4 जटिल धनायन और 1 सरल ऋणायन में वियोजित होता है। प्रति मोल कितने मोल आयन बनेंगे?"
+      },
+      "options": [
+        {
+          "en": "6 ions",
+          "hi": "6 आयन"
+        },
+        {
+          "en": "4 ions",
+          "hi": "4 आयन"
+        },
+        {
+          "en": "7 ions",
+          "hi": "7 आयन"
+        },
+        {
+          "en": "5 ions",
+          "hi": "5 आयन"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-coordination-compounds_Q132",
+      "difficulty": "Medium",
+      "topic": "Werner Theory",
+      "subtopic": "Molar Conductance Ion Count",
+      "question": {
+        "en": "How many total ions per formula unit are produced in water by [Cr(NH₃)_6Cl_0]Cl_3 for an anhydrous organic mixture?",
+        "hi": "एक निर्जल कार्बनिक मिश्रण के लिए जल में [Cr(NH₃)_6Cl_0]Cl_3 के प्रति सूत्र इकाई कुल कितने आयन बनते हैं?"
+      },
+      "options": [
+        {
+          "en": "4 ions",
+          "hi": "4 आयन"
+        },
+        {
+          "en": "5 ions",
+          "hi": "5 आयन"
+        },
+        {
+          "en": "3 ions",
+          "hi": "3 आयन"
+        },
+        {
+          "en": "6 ions",
+          "hi": "6 आयन"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-coordination-compounds_Q133",
+      "difficulty": "Easy",
+      "topic": "Magnetic Properties",
+      "subtopic": "Unpaired Spin Moment",
+      "question": {
+        "en": "A coordination ion in a high-purity solvent system has 2 unpaired d-electron(s). Express its spin-only magnetic moment in Bohr magnetons.",
+        "hi": "एक उच्च-शुद्धता विलायक तंत्र में एक उपसहसंयोजन आयन में 2 अयुग्मित d-इलेक्ट्रॉन हैं। इसका केवल-चक्रण चुंबकीय आघूर्ण BM में बताइए।"
+      },
+      "options": [
+        {
+          "en": "√2 BM",
+          "hi": "√2 BM"
+        },
+        {
+          "en": "√8 BM",
+          "hi": "√8 BM"
+        },
+        {
+          "en": "√10 BM",
+          "hi": "√10 BM"
+        },
+        {
+          "en": "√6 BM",
+          "hi": "√6 BM"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-coordination-compounds_Q134",
+      "difficulty": "Medium",
+      "topic": "EAN Rule",
+      "subtopic": "Effective Atomic Number",
+      "question": {
+        "en": "A metal of atomic number 28 in oxidation state +2 coordinates with 6 monodentate ligands in a high-purity solvent system. Find its EAN.",
+        "hi": "एक उच्च-शुद्धता विलायक तंत्र में +2 ऑक्सीकरण अवस्था में परमाणु क्रमांक 28 की धातु 6 एकदंती लिगैंडों से जुड़ती है। इसका प्रभावी परमाणु क्रमांक (EAN) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "40",
+          "hi": "40"
+        },
+        {
+          "en": "36",
+          "hi": "36"
+        },
+        {
+          "en": "38",
+          "hi": "38"
+        },
+        {
+          "en": "42",
+          "hi": "42"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-coordination-compounds_Q135",
+      "difficulty": "Medium",
+      "topic": "Werner Theory",
+      "subtopic": "AgNO₃ Precipitation Assay",
+      "question": {
+        "en": "Treating 6 mol of [Co(NH₃)_5Cl_1]Cl_2 with excess AgNO₃ in a high-purity solvent system precipitates how many moles of AgCl?",
+        "hi": "एक उच्च-शुद्धता विलायक तंत्र में 6 मोल [Co(NH₃)_5Cl_1]Cl_2 की अधिक AgNO₃ से अभिक्रिया कराने पर कितने मोल AgCl अवक्षेपित होगा?"
+      },
+      "options": [
+        {
+          "en": "18 mol",
+          "hi": "18 mol"
+        },
+        {
+          "en": "14 mol",
+          "hi": "14 mol"
+        },
+        {
+          "en": "12 mol",
+          "hi": "12 mol"
+        },
+        {
+          "en": "11 mol",
+          "hi": "11 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-coordination-compounds_Q136",
+      "difficulty": "Easy",
+      "topic": "Werner Conductivity",
+      "subtopic": "Electrolyte Ion Count",
+      "question": {
+        "en": "An aqueous complex salt in a high-purity solvent system dissociates cleanly into 1 complex cation(s) and 2 simple anion(s) per formula unit. How many ions form per mole?",
+        "hi": "एक उच्च-शुद्धता विलायक तंत्र में एक जटिल लवण प्रति सूत्र इकाई 1 जटिल धनायन और 2 सरल ऋणायन में वियोजित होता है। प्रति मोल कितने मोल आयन बनेंगे?"
+      },
+      "options": [
+        {
+          "en": "4 ions",
+          "hi": "4 आयन"
+        },
+        {
+          "en": "2 ions",
+          "hi": "2 आयन"
+        },
+        {
+          "en": "3 ions",
+          "hi": "3 आयन"
+        },
+        {
+          "en": "5 ions",
+          "hi": "5 आयन"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-coordination-compounds_Q137",
+      "difficulty": "Medium",
+      "topic": "Werner Theory",
+      "subtopic": "Molar Conductance Ion Count",
+      "question": {
+        "en": "How many total ions per formula unit are produced in water by [Cr(NH₃)_5Cl_1]Cl_2 in a high-purity solvent system?",
+        "hi": "एक उच्च-शुद्धता विलायक तंत्र में जल में [Cr(NH₃)_5Cl_1]Cl_2 के प्रति सूत्र इकाई कुल कितने आयन बनते हैं?"
+      },
+      "options": [
+        {
+          "en": "3 ions",
+          "hi": "3 आयन"
+        },
+        {
+          "en": "4 ions",
+          "hi": "4 आयन"
+        },
+        {
+          "en": "2 ions",
+          "hi": "2 आयन"
+        },
+        {
+          "en": "6 ions",
+          "hi": "6 आयन"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-coordination-compounds_Q138",
+      "difficulty": "Medium",
+      "topic": "Werner Theory",
+      "subtopic": "AgNO₃ Precipitation Assay",
+      "question": {
+        "en": "Treating 6 mol of [Co(NH₃)_4Cl_2]Cl_1 with excess AgNO₃ during a catalytic conversion run precipitates how many moles of AgCl?",
+        "hi": "एक उत्प्रेरकीय रूपांतरण परीक्षण के दौरान 6 मोल [Co(NH₃)_4Cl_2]Cl_1 की अधिक AgNO₃ से अभिक्रिया कराने पर कितने मोल AgCl अवक्षेपित होगा?"
+      },
+      "options": [
+        {
+          "en": "18 mol",
+          "hi": "18 mol"
+        },
+        {
+          "en": "6 mol",
+          "hi": "6 mol"
+        },
+        {
+          "en": "12 mol",
+          "hi": "12 mol"
+        },
+        {
+          "en": "8 mol",
+          "hi": "8 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-coordination-compounds_Q139",
+      "difficulty": "Hard",
+      "topic": "Crystal Field Theory",
+      "subtopic": "Jahn-Teller Distortion",
+      "question": {
+        "en": "Which octahedral electronic configuration exhibits the strongest Jahn-Teller tetragonal distortion?",
+        "hi": "निम्नलिखित में से किस अष्टफलकीय इलेक्ट्रॉनिक विन्यास में प्रबलतम जॉन-टेलर चतुष्कोणीय विरूपण (distortion) होता है?"
+      },
+      "options": [
+        {
+          "en": "d³ (t₂g³ eg⁰) such as [Cr(H₂O)₆]³⁺",
+          "hi": "d³ (t₂g³ eg⁰) जैसे [Cr(H₂O)₆]³⁺"
+        },
+        {
+          "en": "Low-spin d⁶ (t₂g⁶ eg⁰) such as [Co(NH₃)₆]³⁺",
+          "hi": "निम्न-चक्रण d⁶ (t₂g⁶ eg⁰) जैसे [Co(NH₃)₆]³⁺"
+        },
+        {
+          "en": "High-spin d⁹ (t₂g⁶ eg³) such as [Cu(H₂O)₆]²⁺",
+          "hi": "उच्च-चक्रण d⁹ (t₂g⁶ eg³) जैसे [Cu(H₂O)₆]²⁺"
+        },
+        {
+          "en": "High-spin d⁵ (t₂g³ eg²) such as [Mn(H₂O)₆]²⁺",
+          "hi": "उच्च-चक्रण d⁵ (t₂g³ eg²) जैसे [Mn(H₂O)₆]²⁺"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-coordination-compounds_Q140",
+      "difficulty": "Easy",
+      "topic": "Magnetic Properties",
+      "subtopic": "Unpaired Spin Moment",
+      "question": {
+        "en": "A coordination ion within a vacuum distillation unit has 4 unpaired d-electron(s). Express its spin-only magnetic moment in Bohr magnetons.",
+        "hi": "एक निर्वात आसवन इकाई में एक उपसहसंयोजन आयन में 4 अयुग्मित d-इलेक्ट्रॉन हैं। इसका केवल-चक्रण चुंबकीय आघूर्ण BM में बताइए।"
+      },
+      "options": [
+        {
+          "en": "√4 BM",
+          "hi": "√4 BM"
+        },
+        {
+          "en": "√26 BM",
+          "hi": "√26 BM"
+        },
+        {
+          "en": "√24 BM",
+          "hi": "√24 BM"
+        },
+        {
+          "en": "√22 BM",
+          "hi": "√22 BM"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-coordination-compounds_Q141",
+      "difficulty": "Medium",
+      "topic": "EAN Rule",
+      "subtopic": "Effective Atomic Number",
+      "question": {
+        "en": "A metal of atomic number 24 in oxidation state +3 coordinates with 6 monodentate ligands within a vacuum distillation unit. Find its EAN.",
+        "hi": "एक निर्वात आसवन इकाई में +3 ऑक्सीकरण अवस्था में परमाणु क्रमांक 24 की धातु 6 एकदंती लिगैंडों से जुड़ती है। इसका प्रभावी परमाणु क्रमांक (EAN) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "35",
+          "hi": "35"
+        },
+        {
+          "en": "31",
+          "hi": "31"
+        },
+        {
+          "en": "37",
+          "hi": "37"
+        },
+        {
+          "en": "33",
+          "hi": "33"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-coordination-compounds_Q142",
+      "difficulty": "Medium",
+      "topic": "Werner Theory",
+      "subtopic": "AgNO₃ Precipitation Assay",
+      "question": {
+        "en": "Treating 7 mol of [Co(NH₃)_6Cl_0]Cl_3 with excess AgNO₃ within a vacuum distillation unit precipitates how many moles of AgCl?",
+        "hi": "एक निर्वात आसवन इकाई में 7 मोल [Co(NH₃)_6Cl_0]Cl_3 की अधिक AgNO₃ से अभिक्रिया कराने पर कितने मोल AgCl अवक्षेपित होगा?"
+      },
+      "options": [
+        {
+          "en": "28 mol",
+          "hi": "28 mol"
+        },
+        {
+          "en": "21 mol",
+          "hi": "21 mol"
+        },
+        {
+          "en": "23 mol",
+          "hi": "23 mol"
+        },
+        {
+          "en": "20 mol",
+          "hi": "20 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-coordination-compounds_Q143",
+      "difficulty": "Medium",
+      "topic": "Werner Theory",
+      "subtopic": "Molar Conductance Ion Count",
+      "question": {
+        "en": "How many total ions per formula unit are produced in water by [Cr(NH₃)_6Cl_0]Cl_3 within a vacuum distillation unit?",
+        "hi": "एक निर्वात आसवन इकाई में जल में [Cr(NH₃)_6Cl_0]Cl_3 के प्रति सूत्र इकाई कुल कितने आयन बनते हैं?"
+      },
+      "options": [
+        {
+          "en": "4 ions",
+          "hi": "4 आयन"
+        },
+        {
+          "en": "5 ions",
+          "hi": "5 आयन"
+        },
+        {
+          "en": "3 ions",
+          "hi": "3 आयन"
+        },
+        {
+          "en": "6 ions",
+          "hi": "6 आयन"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-coordination-compounds_Q144",
+      "difficulty": "Easy",
+      "topic": "Magnetic Properties",
+      "subtopic": "Unpaired Spin Moment",
+      "question": {
+        "en": "A coordination ion for a standard molarity assay has 5 unpaired d-electron(s). Express its spin-only magnetic moment in Bohr magnetons.",
+        "hi": "एक मानक मोलरता परीक्षण के लिए एक उपसहसंयोजन आयन में 5 अयुग्मित d-इलेक्ट्रॉन हैं। इसका केवल-चक्रण चुंबकीय आघूर्ण BM में बताइए।"
+      },
+      "options": [
+        {
+          "en": "√35 BM",
+          "hi": "√35 BM"
+        },
+        {
+          "en": "√5 BM",
+          "hi": "√5 BM"
+        },
+        {
+          "en": "√37 BM",
+          "hi": "√37 BM"
+        },
+        {
+          "en": "√33 BM",
+          "hi": "√33 BM"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-coordination-compounds_Q145",
+      "difficulty": "Medium",
+      "topic": "EAN Rule",
+      "subtopic": "Effective Atomic Number",
+      "question": {
+        "en": "A metal of atomic number 25 in oxidation state +3 coordinates with 4 monodentate ligands for a standard molarity assay. Find its EAN.",
+        "hi": "एक मानक मोलरता परीक्षण के लिए +3 ऑक्सीकरण अवस्था में परमाणु क्रमांक 25 की धातु 4 एकदंती लिगैंडों से जुड़ती है। इसका प्रभावी परमाणु क्रमांक (EAN) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "30",
+          "hi": "30"
+        },
+        {
+          "en": "32",
+          "hi": "32"
+        },
+        {
+          "en": "28",
+          "hi": "28"
+        },
+        {
+          "en": "34",
+          "hi": "34"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-coordination-compounds_Q146",
+      "difficulty": "Medium",
+      "topic": "Werner Theory",
+      "subtopic": "AgNO₃ Precipitation Assay",
+      "question": {
+        "en": "Treating 7 mol of [Co(NH₃)_5Cl_1]Cl_2 with excess AgNO₃ for a standard molarity assay precipitates how many moles of AgCl?",
+        "hi": "एक मानक मोलरता परीक्षण के लिए 7 मोल [Co(NH₃)_5Cl_1]Cl_2 की अधिक AgNO₃ से अभिक्रिया कराने पर कितने मोल AgCl अवक्षेपित होगा?"
+      },
+      "options": [
+        {
+          "en": "14 mol",
+          "hi": "14 mol"
+        },
+        {
+          "en": "21 mol",
+          "hi": "21 mol"
+        },
+        {
+          "en": "16 mol",
+          "hi": "16 mol"
+        },
+        {
+          "en": "13 mol",
+          "hi": "13 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-coordination-compounds_Q147",
+      "difficulty": "Easy",
+      "topic": "Coordination Number",
+      "subtopic": "Bidentate Ligand Count",
+      "question": {
+        "en": "A metal center for a standard molarity assay binds to 2 bidentate (en) and 0 monodentate (Cl⁻) ligands. What is its coordination number?",
+        "hi": "एक मानक मोलरता परीक्षण के लिए एक धातु केंद्र 2 द्विदंती (en) तथा 0 एकदंती (Cl⁻) लिगैंडों से जुड़ा है। इसकी उपसहसंयोजन संख्या क्या है?"
+      },
+      "options": [
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-coordination-compounds_Q148",
+      "difficulty": "Medium",
+      "topic": "Metal Carbonyls",
+      "subtopic": "Synergic Bonding",
+      "question": {
+        "en": "In metal carbonyls like Ni(CO)₄, what happens to the C–O bond strength due to metal-to-ligand π-backbonding?",
+        "hi": "Ni(CO)₄ जैसे धातु कार्बोनिलों में धातु-से-लिगैंड π-पश्च आबंधन (backbonding) के कारण C–O बंध की प्रबलता पर क्या प्रभाव पड़ता है?"
+      },
+      "options": [
+        {
+          "en": "M–C bond strengthens while C–O bond weakens (stretching frequency decreases)",
+          "hi": "M–C बंध प्रबल होता है जबकि C–O बंध दुर्बल होता है (कंपन आवृत्ति घटती है)"
+        },
+        {
+          "en": "Both M–C and C–O bonds strengthen simultaneously",
+          "hi": "M–C और C–O दोनों बंध एक साथ प्रबल होते हैं"
+        },
+        {
+          "en": "C–O bond strengthens while M–C bond weakens",
+          "hi": "C–O बंध प्रबल होता है जबकि M–C बंध दुर्बल होता है"
+        },
+        {
+          "en": "Neither bond order changes relative to free CO",
+          "hi": "मुक्त CO की तुलना में किसी भी बंध की कोटि नहीं बदलती"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-coordination-compounds_Q149",
+      "difficulty": "Medium",
+      "topic": "Werner Theory",
+      "subtopic": "Molar Conductance Ion Count",
+      "question": {
+        "en": "How many total ions per formula unit are produced in water by [Cr(NH₃)_5Cl_1]Cl_2 for a standard molarity assay?",
+        "hi": "एक मानक मोलरता परीक्षण के लिए जल में [Cr(NH₃)_5Cl_1]Cl_2 के प्रति सूत्र इकाई कुल कितने आयन बनते हैं?"
+      },
+      "options": [
+        {
+          "en": "3 ions",
+          "hi": "3 आयन"
+        },
+        {
+          "en": "4 ions",
+          "hi": "4 आयन"
+        },
+        {
+          "en": "2 ions",
+          "hi": "2 आयन"
+        },
+        {
+          "en": "6 ions",
+          "hi": "6 आयन"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-coordination-compounds_Q150",
+      "difficulty": "Easy",
+      "topic": "Magnetic Properties",
+      "subtopic": "Unpaired Spin Moment",
+      "question": {
+        "en": "A coordination ion in a volumetric flask calibration has 1 unpaired d-electron(s). Express its spin-only magnetic moment in Bohr magnetons.",
+        "hi": "एक आयतनमितीय फ्लास्क अंशांकन में एक उपसहसंयोजन आयन में 1 अयुग्मित d-इलेक्ट्रॉन हैं। इसका केवल-चक्रण चुंबकीय आघूर्ण BM में बताइए।"
+      },
+      "options": [
+        {
+          "en": "√1 BM",
+          "hi": "√1 BM"
+        },
+        {
+          "en": "√5 BM",
+          "hi": "√5 BM"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        },
+        {
+          "en": "√3 BM",
+          "hi": "√3 BM"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-coordination-compounds_Q151",
+      "difficulty": "Very Hard",
+      "question": {
+        "en": "According to Werner's theory, 1 mole of CoCl₃·6NH₃ treated with excess AgNO₃ precipitates how many moles of AgCl, and how many total ions does one formula unit produce in aqueous solution?",
+        "hi": "वर्नर के सिद्धांत के अनुसार, 1 मोल CoCl₃·6NH₃ की अधिक AgNO₃ से अभिक्रिया पर कितने मोल AgCl अवक्षेपित होते हैं तथा विलयन में कुल कितने आयन बनते हैं?"
+      },
+      "options": [
+        {
+          "en": "3 mol AgCl, 4 ions",
+          "hi": "3 मोल AgCl, 4 आयन"
+        },
+        {
+          "en": "0 mol AgCl, 1 ion",
+          "hi": "0 मोल AgCl, 1 आयन"
+        },
+        {
+          "en": "2 mol AgCl, 3 ions",
+          "hi": "2 मोल AgCl, 3 आयन"
+        },
+        {
+          "en": "1 mol AgCl, 2 ions",
+          "hi": "1 मोल AgCl, 2 आयन"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-coordination-compounds_Q152",
+      "difficulty": "Very Hard",
+      "question": {
+        "en": "Which octahedral aqua complex exhibits the strongest static Jahn-Teller tetragonal distortion?",
+        "hi": "निम्नलिखित में से कौन-सा अष्टफलकीय जलीय संकुल सबसे प्रबल स्थैतिक जॉन-टेलर चतुष्कोणीय विरूपण दर्शाता है?"
+      },
+      "options": [
+        {
+          "en": "[Cr(H₂O)₆]³⁺ (d³)",
+          "hi": "[Cr(H₂O)₆]³⁺ (d³)"
+        },
+        {
+          "en": "[Ni(H₂O)₆]²⁺ (d⁸)",
+          "hi": "[Ni(H₂O)₆]²⁺ (d⁸)"
+        },
+        {
+          "en": "[Fe(H₂O)₆]³⁺ (d⁵, high-spin)",
+          "hi": "[Fe(H₂O)₆]³⁺ (d⁵, उच्च-चक्रण)"
+        },
+        {
+          "en": "[Cu(H₂O)₆]²⁺ (d⁹)",
+          "hi": "[Cu(H₂O)₆]²⁺ (d⁹)"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-coordination-compounds_Q153",
+      "difficulty": "Medium",
+      "topic": "EAN Rule",
+      "subtopic": "Effective Atomic Number",
+      "question": {
+        "en": "A metal of atomic number 26 in oxidation state +3 coordinates with 6 monodentate ligands in a volumetric flask calibration. Find its EAN.",
+        "hi": "एक आयतनमितीय फ्लास्क अंशांकन में +3 ऑक्सीकरण अवस्था में परमाणु क्रमांक 26 की धातु 6 एकदंती लिगैंडों से जुड़ती है। इसका प्रभावी परमाणु क्रमांक (EAN) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "37",
+          "hi": "37"
+        },
+        {
+          "en": "35",
+          "hi": "35"
+        },
+        {
+          "en": "33",
+          "hi": "33"
+        },
+        {
+          "en": "39",
+          "hi": "39"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-coordination-compounds_Q154",
+      "difficulty": "Medium",
+      "topic": "Werner Theory",
+      "subtopic": "AgNO₃ Precipitation Assay",
+      "question": {
+        "en": "Treating 7 mol of [Co(NH₃)_4Cl_2]Cl_1 with excess AgNO₃ in a volumetric flask calibration precipitates how many moles of AgCl?",
+        "hi": "एक आयतनमितीय फ्लास्क अंशांकन में 7 मोल [Co(NH₃)_4Cl_2]Cl_1 की अधिक AgNO₃ से अभिक्रिया कराने पर कितने मोल AgCl अवक्षेपित होगा?"
+      },
+      "options": [
+        {
+          "en": "7 mol",
+          "hi": "7 mol"
+        },
+        {
+          "en": "21 mol",
+          "hi": "21 mol"
+        },
+        {
+          "en": "14 mol",
+          "hi": "14 mol"
+        },
+        {
+          "en": "9 mol",
+          "hi": "9 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-coordination-compounds_Q155",
+      "difficulty": "Easy",
+      "topic": "Coordination Number",
+      "subtopic": "Bidentate Ligand Count",
+      "question": {
+        "en": "A metal center in a volumetric flask calibration binds to 3 bidentate (en) and 0 monodentate (Cl⁻) ligands. What is its coordination number?",
+        "hi": "एक आयतनमितीय फ्लास्क अंशांकन में एक धातु केंद्र 3 द्विदंती (en) तथा 0 एकदंती (Cl⁻) लिगैंडों से जुड़ा है। इसकी उपसहसंयोजन संख्या क्या है?"
+      },
+      "options": [
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "8",
+          "hi": "8"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-coordination-compounds_Q156",
+      "difficulty": "Medium",
+      "topic": "Werner Theory",
+      "subtopic": "Molar Conductance Ion Count",
+      "question": {
+        "en": "How many total ions per formula unit are produced in water by [Cr(NH₃)_4Cl_2]Cl_1 in a volumetric flask calibration?",
+        "hi": "एक आयतनमितीय फ्लास्क अंशांकन में जल में [Cr(NH₃)_4Cl_2]Cl_1 के प्रति सूत्र इकाई कुल कितने आयन बनते हैं?"
+      },
+      "options": [
+        {
+          "en": "3 ions",
+          "hi": "3 आयन"
+        },
+        {
+          "en": "1 ions",
+          "hi": "1 आयन"
+        },
+        {
+          "en": "6 ions",
+          "hi": "6 आयन"
+        },
+        {
+          "en": "2 ions",
+          "hi": "2 आयन"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-coordination-compounds_Q157",
+      "difficulty": "Easy",
+      "topic": "Magnetic Properties",
+      "subtopic": "Unpaired Spin Moment",
+      "question": {
+        "en": "A coordination ion during a kinetic rate measurement has 2 unpaired d-electron(s). Express its spin-only magnetic moment in Bohr magnetons.",
+        "hi": "एक बलगतिकी दर मापन के दौरान एक उपसहसंयोजन आयन में 2 अयुग्मित d-इलेक्ट्रॉन हैं। इसका केवल-चक्रण चुंबकीय आघूर्ण BM में बताइए।"
+      },
+      "options": [
+        {
+          "en": "√2 BM",
+          "hi": "√2 BM"
+        },
+        {
+          "en": "√10 BM",
+          "hi": "√10 BM"
+        },
+        {
+          "en": "√8 BM",
+          "hi": "√8 BM"
+        },
+        {
+          "en": "√6 BM",
+          "hi": "√6 BM"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-coordination-compounds_Q158",
+      "difficulty": "Medium",
+      "topic": "EAN Rule",
+      "subtopic": "Effective Atomic Number",
+      "question": {
+        "en": "A metal of atomic number 27 in oxidation state +3 coordinates with 4 monodentate ligands during a kinetic rate measurement. Find its EAN.",
+        "hi": "एक बलगतिकी दर मापन के दौरान +3 ऑक्सीकरण अवस्था में परमाणु क्रमांक 27 की धातु 4 एकदंती लिगैंडों से जुड़ती है। इसका प्रभावी परमाणु क्रमांक (EAN) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "34",
+          "hi": "34"
+        },
+        {
+          "en": "30",
+          "hi": "30"
+        },
+        {
+          "en": "32",
+          "hi": "32"
+        },
+        {
+          "en": "36",
+          "hi": "36"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-coordination-compounds_Q159",
+      "difficulty": "Medium",
+      "topic": "Werner Theory",
+      "subtopic": "AgNO₃ Precipitation Assay",
+      "question": {
+        "en": "Treating 8 mol of [Co(NH₃)_6Cl_0]Cl_3 with excess AgNO₃ during a kinetic rate measurement precipitates how many moles of AgCl?",
+        "hi": "एक बलगतिकी दर मापन के दौरान 8 मोल [Co(NH₃)_6Cl_0]Cl_3 की अधिक AgNO₃ से अभिक्रिया कराने पर कितने मोल AgCl अवक्षेपित होगा?"
+      },
+      "options": [
+        {
+          "en": "32 mol",
+          "hi": "32 mol"
+        },
+        {
+          "en": "24 mol",
+          "hi": "24 mol"
+        },
+        {
+          "en": "26 mol",
+          "hi": "26 mol"
+        },
+        {
+          "en": "23 mol",
+          "hi": "23 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-coordination-compounds_Q160",
+      "difficulty": "Easy",
+      "topic": "Coordination Number",
+      "subtopic": "Bidentate Ligand Count",
+      "question": {
+        "en": "A metal center during a kinetic rate measurement binds to 1 bidentate (en) and 2 monodentate (Cl⁻) ligands. What is its coordination number?",
+        "hi": "एक बलगतिकी दर मापन के दौरान एक धातु केंद्र 1 द्विदंती (en) तथा 2 एकदंती (Cl⁻) लिगैंडों से जुड़ा है। इसकी उपसहसंयोजन संख्या क्या है?"
+      },
+      "options": [
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-coordination-compounds_Q161",
+      "difficulty": "Easy",
+      "topic": "Werner Conductivity",
+      "subtopic": "Electrolyte Ion Count",
+      "question": {
+        "en": "An aqueous complex salt during a kinetic rate measurement dissociates cleanly into 2 complex cation(s) and 3 simple anion(s) per formula unit. How many ions form per mole?",
+        "hi": "एक बलगतिकी दर मापन के दौरान एक जटिल लवण प्रति सूत्र इकाई 2 जटिल धनायन और 3 सरल ऋणायन में वियोजित होता है। प्रति मोल कितने मोल आयन बनेंगे?"
+      },
+      "options": [
+        {
+          "en": "6 ions",
+          "hi": "6 आयन"
+        },
+        {
+          "en": "4 ions",
+          "hi": "4 आयन"
+        },
+        {
+          "en": "5 ions",
+          "hi": "5 आयन"
+        },
+        {
+          "en": "7 ions",
+          "hi": "7 आयन"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-coordination-compounds_Q162",
+      "difficulty": "Medium",
+      "topic": "Werner Theory",
+      "subtopic": "Molar Conductance Ion Count",
+      "question": {
+        "en": "How many total ions per formula unit are produced in water by [Cr(NH₃)_6Cl_0]Cl_3 during a kinetic rate measurement?",
+        "hi": "एक बलगतिकी दर मापन के दौरान जल में [Cr(NH₃)_6Cl_0]Cl_3 के प्रति सूत्र इकाई कुल कितने आयन बनते हैं?"
+      },
+      "options": [
+        {
+          "en": "4 ions",
+          "hi": "4 आयन"
+        },
+        {
+          "en": "5 ions",
+          "hi": "5 आयन"
+        },
+        {
+          "en": "3 ions",
+          "hi": "3 आयन"
+        },
+        {
+          "en": "6 ions",
+          "hi": "6 आयन"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-coordination-compounds_Q163",
+      "difficulty": "Medium",
+      "topic": "Werner Theory",
+      "subtopic": "AgNO₃ Precipitation Assay",
+      "question": {
+        "en": "Treating 8 mol of [Co(NH₃)_5Cl_1]Cl_2 with excess AgNO₃ under standard 298 K conditions precipitates how many moles of AgCl?",
+        "hi": "मानक 298 K परिस्थितियों में 8 मोल [Co(NH₃)_5Cl_1]Cl_2 की अधिक AgNO₃ से अभिक्रिया कराने पर कितने मोल AgCl अवक्षेपित होगा?"
+      },
+      "options": [
+        {
+          "en": "16 mol",
+          "hi": "16 mol"
+        },
+        {
+          "en": "24 mol",
+          "hi": "24 mol"
+        },
+        {
+          "en": "18 mol",
+          "hi": "18 mol"
+        },
+        {
+          "en": "15 mol",
+          "hi": "15 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-coordination-compounds_Q164",
+      "difficulty": "Easy",
+      "topic": "Coordination Number",
+      "subtopic": "Bidentate Ligand Count",
+      "question": {
+        "en": "A metal center under standard 298 K conditions binds to 2 bidentate (en) and 2 monodentate (Cl⁻) ligands. What is its coordination number?",
+        "hi": "मानक 298 K परिस्थितियों में एक धातु केंद्र 2 द्विदंती (en) तथा 2 एकदंती (Cl⁻) लिगैंडों से जुड़ा है। इसकी उपसहसंयोजन संख्या क्या है?"
+      },
+      "options": [
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "8",
+          "hi": "8"
+        },
+        {
+          "en": "7",
+          "hi": "7"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-coordination-compounds_Q165",
+      "difficulty": "Medium",
+      "topic": "Werner Theory",
+      "subtopic": "Molar Conductance Ion Count",
+      "question": {
+        "en": "How many total ions per formula unit are produced in water by [Cr(NH₃)_5Cl_1]Cl_2 under standard 298 K conditions?",
+        "hi": "मानक 298 K परिस्थितियों में जल में [Cr(NH₃)_5Cl_1]Cl_2 के प्रति सूत्र इकाई कुल कितने आयन बनते हैं?"
+      },
+      "options": [
+        {
+          "en": "4 ions",
+          "hi": "4 आयन"
+        },
+        {
+          "en": "2 ions",
+          "hi": "2 आयन"
+        },
+        {
+          "en": "3 ions",
+          "hi": "3 आयन"
+        },
+        {
+          "en": "6 ions",
+          "hi": "6 आयन"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-coordination-compounds_Q166",
+      "difficulty": "Medium",
+      "topic": "EAN Rule",
+      "subtopic": "Effective Atomic Number",
+      "question": {
+        "en": "A metal of atomic number 29 in oxidation state +3 coordinates with 4 monodentate ligands in a coordination complex study. Find its EAN.",
+        "hi": "एक उपसहसंयोजन संकुल अध्ययन में +3 ऑक्सीकरण अवस्था में परमाणु क्रमांक 29 की धातु 4 एकदंती लिगैंडों से जुड़ती है। इसका प्रभावी परमाणु क्रमांक (EAN) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "36",
+          "hi": "36"
+        },
+        {
+          "en": "34",
+          "hi": "34"
+        },
+        {
+          "en": "32",
+          "hi": "32"
+        },
+        {
+          "en": "38",
+          "hi": "38"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-coordination-compounds_Q167",
+      "difficulty": "Medium",
+      "topic": "Werner Theory",
+      "subtopic": "AgNO₃ Precipitation Assay",
+      "question": {
+        "en": "Treating 8 mol of [Co(NH₃)_4Cl_2]Cl_1 with excess AgNO₃ in a coordination complex study precipitates how many moles of AgCl?",
+        "hi": "एक उपसहसंयोजन संकुल अध्ययन में 8 मोल [Co(NH₃)_4Cl_2]Cl_1 की अधिक AgNO₃ से अभिक्रिया कराने पर कितने मोल AgCl अवक्षेपित होगा?"
+      },
+      "options": [
+        {
+          "en": "24 mol",
+          "hi": "24 mol"
+        },
+        {
+          "en": "16 mol",
+          "hi": "16 mol"
+        },
+        {
+          "en": "10 mol",
+          "hi": "10 mol"
+        },
+        {
+          "en": "8 mol",
+          "hi": "8 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-coordination-compounds_Q168",
+      "difficulty": "Medium",
+      "topic": "Werner Theory",
+      "subtopic": "Molar Conductance Ion Count",
+      "question": {
+        "en": "How many total ions per formula unit are produced in water by [Cr(NH₃)_4Cl_2]Cl_1 in a coordination complex study?",
+        "hi": "एक उपसहसंयोजन संकुल अध्ययन में जल में [Cr(NH₃)_4Cl_2]Cl_1 के प्रति सूत्र इकाई कुल कितने आयन बनते हैं?"
+      },
+      "options": [
+        {
+          "en": "3 ions",
+          "hi": "3 आयन"
+        },
+        {
+          "en": "1 ions",
+          "hi": "1 आयन"
+        },
+        {
+          "en": "6 ions",
+          "hi": "6 आयन"
+        },
+        {
+          "en": "2 ions",
+          "hi": "2 आयन"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-coordination-compounds_Q169",
+      "difficulty": "Easy",
+      "topic": "Transition Metal Ions",
+      "subtopic": "d-Electron Configuration",
+      "question": {
+        "en": "How many 3d electrons remain in a metal ion M^2+ of atomic number Z = 22 in a standard analytical lab trial?",
+        "hi": "एक मानक विश्लेषणात्मक प्रयोग में परमाणु क्रमांक Z = 22 वाले धातु आयन M^2+ में कितने 3d इलेक्ट्रॉन शेष रहते हैं?"
+      },
+      "options": [
+        {
+          "en": "d^3",
+          "hi": "d^3"
+        },
+        {
+          "en": "d^1",
+          "hi": "d^1"
+        },
+        {
+          "en": "d^4",
+          "hi": "d^4"
+        },
+        {
+          "en": "d^2",
+          "hi": "d^2"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-coordination-compounds_Q170",
+      "difficulty": "Medium",
+      "topic": "Crystal Field Theory",
+      "subtopic": "Tetrahedral Splitting Magnitude",
+      "question": {
+        "en": "An octahedral complex in a standard analytical lab trial shows Δ₀ = 9000 cm⁻¹. Estimate Δ_t for the corresponding tetrahedral complex.",
+        "hi": "एक मानक विश्लेषणात्मक प्रयोग में एक अष्टफलकीय संकुल में Δ₀ = 9000 cm⁻¹ है। संगत चतुष्फलकीय संकुल हेतु Δ_t का अनुमान लगाइए।"
+      },
+      "options": [
+        {
+          "en": "4000 cm⁻¹",
+          "hi": "4000 cm⁻¹"
+        },
+        {
+          "en": "9000 cm⁻¹",
+          "hi": "9000 cm⁻¹"
+        },
+        {
+          "en": "20250 cm⁻¹",
+          "hi": "20250 cm⁻¹"
+        },
+        {
+          "en": "6000 cm⁻¹",
+          "hi": "6000 cm⁻¹"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-coordination-compounds_Q171",
+      "difficulty": "Easy",
+      "topic": "Werner Theory",
+      "subtopic": "Sum of Primary and Secondary Valencies",
+      "question": {
+        "en": "A transition metal complex in a standard analytical lab trial has oxidation state +2 and coordination number 4. Find the sum of primary and secondary valencies.",
+        "hi": "एक मानक विश्लेषणात्मक प्रयोग में एक संक्रमण धातु संकुल में ऑक्सीकरण अवस्था +2 और उपसहसंयोजन संख्या 4 है। प्राथमिक और द्वितीयक संयोजकताओं का योग ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "8",
+          "hi": "8"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-coordination-compounds_Q172",
+      "difficulty": "Medium",
+      "topic": "Chelate Complexes",
+      "subtopic": "Chelate Ring Count",
+      "question": {
+        "en": "How many 5-membered chelate rings are formed in an octahedral complex containing 1 ethylenediamine (en) ligand(s) in a standard analytical lab trial?",
+        "hi": "एक मानक विश्लेषणात्मक प्रयोग में 1 एथिलीनडाइऐमीन (en) लिगैंड युक्त अष्टफलकीय संकुल में कितने 5-सदस्यीय कीलेट वलय बनते हैं?"
+      },
+      "options": [
+        {
+          "en": "1 ring(s)",
+          "hi": "1 वलय"
+        },
+        {
+          "en": "2 ring(s)",
+          "hi": "2 वलय"
+        },
+        {
+          "en": "6 ring(s)",
+          "hi": "6 वलय"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-coordination-compounds_Q173",
+      "difficulty": "Hard",
+      "topic": "Colligative Assay",
+      "subtopic": "Cryoscopic Van 't Hoff Factor",
+      "question": {
+        "en": "An aqueous 0.1 m solution of a complex yielding 2 ions per formula unit in a standard analytical lab trial freezes with Kf = 2.0 K·kg/mol. Find ΔTf.",
+        "hi": "एक मानक विश्लेषणात्मक प्रयोग में प्रति सूत्र इकाई 2 आयन देने वाले संकुल के 0.1 m विलयन का हिमांक अवनमन ΔTf ज्ञात कीजिए (Kf = 2.0)।"
+      },
+      "options": [
+        {
+          "en": "0.4 K",
+          "hi": "0.4 K"
+        },
+        {
+          "en": "0.2 K",
+          "hi": "0.2 K"
+        },
+        {
+          "en": "0.8 K",
+          "hi": "0.8 K"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-coordination-compounds_Q174",
+      "difficulty": "Easy",
+      "topic": "Polydentate Ligands",
+      "subtopic": "EDTA Donor Atoms",
+      "question": {
+        "en": "How many total coordinate donor atoms are provided by 1 hexadentate EDTA⁴⁻ ligand(s) in a standard analytical lab trial?",
+        "hi": "एक मानक विश्लेषणात्मक प्रयोग में 1 षट्दंती EDTA⁴⁻ लिगैंडों द्वारा कुल कितने उपसहसंयोजक दाता परमाणु प्रदान किए जाते हैं?"
+      },
+      "options": [
+        {
+          "en": "6 donor atoms",
+          "hi": "6 दाता परमाणु"
+        },
+        {
+          "en": "4 donor atoms",
+          "hi": "4 दाता परमाणु"
+        },
+        {
+          "en": "2 donor atoms",
+          "hi": "2 दाता परमाणु"
+        },
+        {
+          "en": "8 donor atoms",
+          "hi": "8 दाता परमाणु"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-coordination-compounds_Q175",
+      "difficulty": "Medium",
+      "topic": "Crystal Field Theory",
+      "subtopic": "Spin-State Criterion",
+      "question": {
+        "en": "For an octahedral d⁶ ion in a standard analytical lab trial with Δ₀ = 15000 cm⁻¹ and pairing energy P = 18000 cm⁻¹, predict the ground spin state.",
+        "hi": "एक मानक विश्लेषणात्मक प्रयोग में Δ₀ = 15000 cm⁻¹ और युग्मन ऊर्जा P = 18000 cm⁻¹ वाले अष्टफलकीय d⁶ आयन की चक्रण अवस्था बताइए।"
+      },
+      "options": [
+        {
+          "en": "Low-spin (strong-field)",
+          "hi": "निम्न-चक्रण (प्रबल क्षेत्र)"
+        },
+        {
+          "en": "High-spin (weak-field)",
+          "hi": "उच्च-चक्रण (दुर्बल क्षेत्र)"
+        },
+        {
+          "en": "Diamagnetic square planar",
+          "hi": "प्रतिचुंबकीय वर्ग समतलीय"
+        },
+        {
+          "en": "Paramagnetic tetrahedral",
+          "hi": "अनुचुंबकीय चतुष्फलकीय"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-coordination-compounds_Q176",
+      "difficulty": "Easy",
+      "topic": "Transition Metal Ions",
+      "subtopic": "d-Electron Configuration",
+      "question": {
+        "en": "How many 3d electrons remain in a metal ion M^2+ of atomic number Z = 23 during a quantitative titration study?",
+        "hi": "एक मात्रात्मक अनुमापन अध्ययन के दौरान परमाणु क्रमांक Z = 23 वाले धातु आयन M^2+ में कितने 3d इलेक्ट्रॉन शेष रहते हैं?"
+      },
+      "options": [
+        {
+          "en": "d^3",
+          "hi": "d^3"
+        },
+        {
+          "en": "d^4",
+          "hi": "d^4"
+        },
+        {
+          "en": "d^2",
+          "hi": "d^2"
+        },
+        {
+          "en": "d^5",
+          "hi": "d^5"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-coordination-compounds_Q177",
+      "difficulty": "Medium",
+      "topic": "Crystal Field Theory",
+      "subtopic": "Tetrahedral Splitting Magnitude",
+      "question": {
+        "en": "An octahedral complex during a quantitative titration study shows Δ₀ = 18000 cm⁻¹. Estimate Δ_t for the corresponding tetrahedral complex.",
+        "hi": "एक मात्रात्मक अनुमापन अध्ययन के दौरान एक अष्टफलकीय संकुल में Δ₀ = 18000 cm⁻¹ है। संगत चतुष्फलकीय संकुल हेतु Δ_t का अनुमान लगाइए।"
+      },
+      "options": [
+        {
+          "en": "18000 cm⁻¹",
+          "hi": "18000 cm⁻¹"
+        },
+        {
+          "en": "40500 cm⁻¹",
+          "hi": "40500 cm⁻¹"
+        },
+        {
+          "en": "10000 cm⁻¹",
+          "hi": "10000 cm⁻¹"
+        },
+        {
+          "en": "8000 cm⁻¹",
+          "hi": "8000 cm⁻¹"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-coordination-compounds_Q178",
+      "difficulty": "Easy",
+      "topic": "Werner Theory",
+      "subtopic": "Sum of Primary and Secondary Valencies",
+      "question": {
+        "en": "A transition metal complex during a quantitative titration study has oxidation state +3 and coordination number 6. Find the sum of primary and secondary valencies.",
+        "hi": "एक मात्रात्मक अनुमापन अध्ययन के दौरान एक संक्रमण धातु संकुल में ऑक्सीकरण अवस्था +3 और उपसहसंयोजन संख्या 6 है। प्राथमिक और द्वितीयक संयोजकताओं का योग ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "9",
+          "hi": "9"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "11",
+          "hi": "11"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-coordination-compounds_Q179",
+      "difficulty": "Medium",
+      "topic": "Chelate Complexes",
+      "subtopic": "Chelate Ring Count",
+      "question": {
+        "en": "How many 5-membered chelate rings are formed in an octahedral complex containing 2 ethylenediamine (en) ligand(s) during a quantitative titration study?",
+        "hi": "एक मात्रात्मक अनुमापन अध्ययन के दौरान 2 एथिलीनडाइऐमीन (en) लिगैंड युक्त अष्टफलकीय संकुल में कितने 5-सदस्यीय कीलेट वलय बनते हैं?"
+      },
+      "options": [
+        {
+          "en": "3 ring(s)",
+          "hi": "3 वलय"
+        },
+        {
+          "en": "4 ring(s)",
+          "hi": "4 वलय"
+        },
+        {
+          "en": "6 ring(s)",
+          "hi": "6 वलय"
+        },
+        {
+          "en": "2 ring(s)",
+          "hi": "2 वलय"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-coordination-compounds_Q180",
+      "difficulty": "Hard",
+      "topic": "Colligative Assay",
+      "subtopic": "Cryoscopic Van 't Hoff Factor",
+      "question": {
+        "en": "An aqueous 0.1 m solution of a complex yielding 3 ions per formula unit during a quantitative titration study freezes with Kf = 2.0 K·kg/mol. Find ΔTf.",
+        "hi": "एक मात्रात्मक अनुमापन अध्ययन के दौरान प्रति सूत्र इकाई 3 आयन देने वाले संकुल के 0.1 m विलयन का हिमांक अवनमन ΔTf ज्ञात कीजिए (Kf = 2.0)।"
+      },
+      "options": [
+        {
+          "en": "0.6 K",
+          "hi": "0.6 K"
+        },
+        {
+          "en": "0.2 K",
+          "hi": "0.2 K"
+        },
+        {
+          "en": "1.2 K",
+          "hi": "1.2 K"
+        },
+        {
+          "en": "1.0 K",
+          "hi": "1.0 K"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-coordination-compounds_Q181",
+      "difficulty": "Easy",
+      "topic": "Polydentate Ligands",
+      "subtopic": "EDTA Donor Atoms",
+      "question": {
+        "en": "How many total coordinate donor atoms are provided by 2 hexadentate EDTA⁴⁻ ligand(s) during a quantitative titration study?",
+        "hi": "एक मात्रात्मक अनुमापन अध्ययन के दौरान 2 षट्दंती EDTA⁴⁻ लिगैंडों द्वारा कुल कितने उपसहसंयोजक दाता परमाणु प्रदान किए जाते हैं?"
+      },
+      "options": [
+        {
+          "en": "12 donor atoms",
+          "hi": "12 दाता परमाणु"
+        },
+        {
+          "en": "8 donor atoms",
+          "hi": "8 दाता परमाणु"
+        },
+        {
+          "en": "4 donor atoms",
+          "hi": "4 दाता परमाणु"
+        },
+        {
+          "en": "14 donor atoms",
+          "hi": "14 दाता परमाणु"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-coordination-compounds_Q182",
+      "difficulty": "Medium",
+      "topic": "Crystal Field Theory",
+      "subtopic": "Spin-State Criterion",
+      "question": {
+        "en": "For an octahedral d⁶ ion during a quantitative titration study with Δ₀ = 17000 cm⁻¹ and pairing energy P = 12000 cm⁻¹, predict the ground spin state.",
+        "hi": "एक मात्रात्मक अनुमापन अध्ययन के दौरान Δ₀ = 17000 cm⁻¹ और युग्मन ऊर्जा P = 12000 cm⁻¹ वाले अष्टफलकीय d⁶ आयन की चक्रण अवस्था बताइए।"
+      },
+      "options": [
+        {
+          "en": "High-spin (weak-field)",
+          "hi": "उच्च-चक्रण (दुर्बल क्षेत्र)"
+        },
+        {
+          "en": "Diamagnetic square planar",
+          "hi": "प्रतिचुंबकीय वर्ग समतलीय"
+        },
+        {
+          "en": "Low-spin (strong-field)",
+          "hi": "निम्न-चक्रण (प्रबल क्षेत्र)"
+        },
+        {
+          "en": "Paramagnetic tetrahedral",
+          "hi": "अनुचुंबकीय चतुष्फलकीय"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-coordination-compounds_Q183",
+      "difficulty": "Easy",
+      "topic": "Transition Metal Ions",
+      "subtopic": "d-Electron Configuration",
+      "question": {
+        "en": "How many 3d electrons remain in a metal ion M^2+ of atomic number Z = 24 in an aqueous reaction vessel?",
+        "hi": "एक जलीय अभिक्रिया पात्र में परमाणु क्रमांक Z = 24 वाले धातु आयन M^2+ में कितने 3d इलेक्ट्रॉन शेष रहते हैं?"
+      },
+      "options": [
+        {
+          "en": "d^5",
+          "hi": "d^5"
+        },
+        {
+          "en": "d^3",
+          "hi": "d^3"
+        },
+        {
+          "en": "d^6",
+          "hi": "d^6"
+        },
+        {
+          "en": "d^4",
+          "hi": "d^4"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-coordination-compounds_Q184",
+      "difficulty": "Medium",
+      "topic": "Crystal Field Theory",
+      "subtopic": "Tetrahedral Splitting Magnitude",
+      "question": {
+        "en": "An octahedral complex in an aqueous reaction vessel shows Δ₀ = 27000 cm⁻¹. Estimate Δ_t for the corresponding tetrahedral complex.",
+        "hi": "एक जलीय अभिक्रिया पात्र में एक अष्टफलकीय संकुल में Δ₀ = 27000 cm⁻¹ है। संगत चतुष्फलकीय संकुल हेतु Δ_t का अनुमान लगाइए।"
+      },
+      "options": [
+        {
+          "en": "27000 cm⁻¹",
+          "hi": "27000 cm⁻¹"
+        },
+        {
+          "en": "12000 cm⁻¹",
+          "hi": "12000 cm⁻¹"
+        },
+        {
+          "en": "60750 cm⁻¹",
+          "hi": "60750 cm⁻¹"
+        },
+        {
+          "en": "14000 cm⁻¹",
+          "hi": "14000 cm⁻¹"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-coordination-compounds_Q185",
+      "difficulty": "Easy",
+      "topic": "Werner Theory",
+      "subtopic": "Sum of Primary and Secondary Valencies",
+      "question": {
+        "en": "A transition metal complex in an aqueous reaction vessel has oxidation state +4 and coordination number 4. Find the sum of primary and secondary valencies.",
+        "hi": "एक जलीय अभिक्रिया पात्र में एक संक्रमण धातु संकुल में ऑक्सीकरण अवस्था +4 और उपसहसंयोजन संख्या 4 है। प्राथमिक और द्वितीयक संयोजकताओं का योग ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "10",
+          "hi": "10"
+        },
+        {
+          "en": "7",
+          "hi": "7"
+        },
+        {
+          "en": "8",
+          "hi": "8"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-coordination-compounds_Q186",
+      "difficulty": "Medium",
+      "topic": "Chelate Complexes",
+      "subtopic": "Chelate Ring Count",
+      "question": {
+        "en": "How many 5-membered chelate rings are formed in an octahedral complex containing 3 ethylenediamine (en) ligand(s) in an aqueous reaction vessel?",
+        "hi": "एक जलीय अभिक्रिया पात्र में 3 एथिलीनडाइऐमीन (en) लिगैंड युक्त अष्टफलकीय संकुल में कितने 5-सदस्यीय कीलेट वलय बनते हैं?"
+      },
+      "options": [
+        {
+          "en": "4 ring(s)",
+          "hi": "4 वलय"
+        },
+        {
+          "en": "6 ring(s)",
+          "hi": "6 वलय"
+        },
+        {
+          "en": "3 ring(s)",
+          "hi": "3 वलय"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-coordination-compounds_Q187",
+      "difficulty": "Hard",
+      "topic": "Colligative Assay",
+      "subtopic": "Cryoscopic Van 't Hoff Factor",
+      "question": {
+        "en": "An aqueous 0.1 m solution of a complex yielding 4 ions per formula unit in an aqueous reaction vessel freezes with Kf = 2.0 K·kg/mol. Find ΔTf.",
+        "hi": "एक जलीय अभिक्रिया पात्र में प्रति सूत्र इकाई 4 आयन देने वाले संकुल के 0.1 m विलयन का हिमांक अवनमन ΔTf ज्ञात कीजिए (Kf = 2.0)।"
+      },
+      "options": [
+        {
+          "en": "0.2 K",
+          "hi": "0.2 K"
+        },
+        {
+          "en": "0.8 K",
+          "hi": "0.8 K"
+        },
+        {
+          "en": "1.6 K",
+          "hi": "1.6 K"
+        },
+        {
+          "en": "1.2 K",
+          "hi": "1.2 K"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-coordination-compounds_Q188",
+      "difficulty": "Easy",
+      "topic": "Polydentate Ligands",
+      "subtopic": "EDTA Donor Atoms",
+      "question": {
+        "en": "How many total coordinate donor atoms are provided by 3 hexadentate EDTA⁴⁻ ligand(s) in an aqueous reaction vessel?",
+        "hi": "एक जलीय अभिक्रिया पात्र में 3 षट्दंती EDTA⁴⁻ लिगैंडों द्वारा कुल कितने उपसहसंयोजक दाता परमाणु प्रदान किए जाते हैं?"
+      },
+      "options": [
+        {
+          "en": "12 donor atoms",
+          "hi": "12 दाता परमाणु"
+        },
+        {
+          "en": "18 donor atoms",
+          "hi": "18 दाता परमाणु"
+        },
+        {
+          "en": "6 donor atoms",
+          "hi": "6 दाता परमाणु"
+        },
+        {
+          "en": "20 donor atoms",
+          "hi": "20 दाता परमाणु"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-coordination-compounds_Q189",
+      "difficulty": "Medium",
+      "topic": "Crystal Field Theory",
+      "subtopic": "Spin-State Criterion",
+      "question": {
+        "en": "For an octahedral d⁶ ion in an aqueous reaction vessel with Δ₀ = 19000 cm⁻¹ and pairing energy P = 18000 cm⁻¹, predict the ground spin state.",
+        "hi": "एक जलीय अभिक्रिया पात्र में Δ₀ = 19000 cm⁻¹ और युग्मन ऊर्जा P = 18000 cm⁻¹ वाले अष्टफलकीय d⁶ आयन की चक्रण अवस्था बताइए।"
+      },
+      "options": [
+        {
+          "en": "High-spin (weak-field)",
+          "hi": "उच्च-चक्रण (दुर्बल क्षेत्र)"
+        },
+        {
+          "en": "Low-spin (strong-field)",
+          "hi": "निम्न-चक्रण (प्रबल क्षेत्र)"
+        },
+        {
+          "en": "Diamagnetic square planar",
+          "hi": "प्रतिचुंबकीय वर्ग समतलीय"
+        },
+        {
+          "en": "Paramagnetic tetrahedral",
+          "hi": "अनुचुंबकीय चतुष्फलकीय"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-coordination-compounds_Q190",
+      "difficulty": "Easy",
+      "topic": "Transition Metal Ions",
+      "subtopic": "d-Electron Configuration",
+      "question": {
+        "en": "How many 3d electrons remain in a metal ion M^2+ of atomic number Z = 25 under controlled isothermal conditions?",
+        "hi": "नियंत्रित समतापीय परिस्थितियों में परमाणु क्रमांक Z = 25 वाले धातु आयन M^2+ में कितने 3d इलेक्ट्रॉन शेष रहते हैं?"
+      },
+      "options": [
+        {
+          "en": "d^6",
+          "hi": "d^6"
+        },
+        {
+          "en": "d^5",
+          "hi": "d^5"
+        },
+        {
+          "en": "d^4",
+          "hi": "d^4"
+        },
+        {
+          "en": "d^7",
+          "hi": "d^7"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-coordination-compounds_Q191",
+      "difficulty": "Medium",
+      "topic": "Crystal Field Theory",
+      "subtopic": "Tetrahedral Splitting Magnitude",
+      "question": {
+        "en": "An octahedral complex under controlled isothermal conditions shows Δ₀ = 36000 cm⁻¹. Estimate Δ_t for the corresponding tetrahedral complex.",
+        "hi": "नियंत्रित समतापीय परिस्थितियों में एक अष्टफलकीय संकुल में Δ₀ = 36000 cm⁻¹ है। संगत चतुष्फलकीय संकुल हेतु Δ_t का अनुमान लगाइए।"
+      },
+      "options": [
+        {
+          "en": "36000 cm⁻¹",
+          "hi": "36000 cm⁻¹"
+        },
+        {
+          "en": "81000 cm⁻¹",
+          "hi": "81000 cm⁻¹"
+        },
+        {
+          "en": "16000 cm⁻¹",
+          "hi": "16000 cm⁻¹"
+        },
+        {
+          "en": "18000 cm⁻¹",
+          "hi": "18000 cm⁻¹"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-coordination-compounds_Q192",
+      "difficulty": "Easy",
+      "topic": "Werner Theory",
+      "subtopic": "Sum of Primary and Secondary Valencies",
+      "question": {
+        "en": "A transition metal complex under controlled isothermal conditions has oxidation state +2 and coordination number 6. Find the sum of primary and secondary valencies.",
+        "hi": "नियंत्रित समतापीय परिस्थितियों में एक संक्रमण धातु संकुल में ऑक्सीकरण अवस्था +2 और उपसहसंयोजन संख्या 6 है। प्राथमिक और द्वितीयक संयोजकताओं का योग ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "10",
+          "hi": "10"
+        },
+        {
+          "en": "8",
+          "hi": "8"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-coordination-compounds_Q193",
+      "difficulty": "Medium",
+      "topic": "Chelate Complexes",
+      "subtopic": "Chelate Ring Count",
+      "question": {
+        "en": "How many 5-membered chelate rings are formed in an octahedral complex containing 1 ethylenediamine (en) ligand(s) under controlled isothermal conditions?",
+        "hi": "नियंत्रित समतापीय परिस्थितियों में 1 एथिलीनडाइऐमीन (en) लिगैंड युक्त अष्टफलकीय संकुल में कितने 5-सदस्यीय कीलेट वलय बनते हैं?"
+      },
+      "options": [
+        {
+          "en": "2 ring(s)",
+          "hi": "2 वलय"
+        },
+        {
+          "en": "6 ring(s)",
+          "hi": "6 वलय"
+        },
+        {
+          "en": "1 ring(s)",
+          "hi": "1 वलय"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-coordination-compounds_Q194",
+      "difficulty": "Hard",
+      "topic": "Colligative Assay",
+      "subtopic": "Cryoscopic Van 't Hoff Factor",
+      "question": {
+        "en": "An aqueous 0.1 m solution of a complex yielding 5 ions per formula unit under controlled isothermal conditions freezes with Kf = 2.0 K·kg/mol. Find ΔTf.",
+        "hi": "नियंत्रित समतापीय परिस्थितियों में प्रति सूत्र इकाई 5 आयन देने वाले संकुल के 0.1 m विलयन का हिमांक अवनमन ΔTf ज्ञात कीजिए (Kf = 2.0)।"
+      },
+      "options": [
+        {
+          "en": "0.2 K",
+          "hi": "0.2 K"
+        },
+        {
+          "en": "2.0 K",
+          "hi": "2.0 K"
+        },
+        {
+          "en": "1.4 K",
+          "hi": "1.4 K"
+        },
+        {
+          "en": "1.0 K",
+          "hi": "1.0 K"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-coordination-compounds_Q195",
+      "difficulty": "Easy",
+      "topic": "Polydentate Ligands",
+      "subtopic": "EDTA Donor Atoms",
+      "question": {
+        "en": "How many total coordinate donor atoms are provided by 1 hexadentate EDTA⁴⁻ ligand(s) under controlled isothermal conditions?",
+        "hi": "नियंत्रित समतापीय परिस्थितियों में 1 षट्दंती EDTA⁴⁻ लिगैंडों द्वारा कुल कितने उपसहसंयोजक दाता परमाणु प्रदान किए जाते हैं?"
+      },
+      "options": [
+        {
+          "en": "4 donor atoms",
+          "hi": "4 दाता परमाणु"
+        },
+        {
+          "en": "2 donor atoms",
+          "hi": "2 दाता परमाणु"
+        },
+        {
+          "en": "6 donor atoms",
+          "hi": "6 दाता परमाणु"
+        },
+        {
+          "en": "8 donor atoms",
+          "hi": "8 दाता परमाणु"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-coordination-compounds_Q196",
+      "difficulty": "Medium",
+      "topic": "Crystal Field Theory",
+      "subtopic": "Spin-State Criterion",
+      "question": {
+        "en": "For an octahedral d⁶ ion under controlled isothermal conditions with Δ₀ = 21000 cm⁻¹ and pairing energy P = 12000 cm⁻¹, predict the ground spin state.",
+        "hi": "नियंत्रित समतापीय परिस्थितियों में Δ₀ = 21000 cm⁻¹ और युग्मन ऊर्जा P = 12000 cm⁻¹ वाले अष्टफलकीय d⁶ आयन की चक्रण अवस्था बताइए।"
+      },
+      "options": [
+        {
+          "en": "High-spin (weak-field)",
+          "hi": "उच्च-चक्रण (दुर्बल क्षेत्र)"
+        },
+        {
+          "en": "Diamagnetic square planar",
+          "hi": "प्रतिचुंबकीय वर्ग समतलीय"
+        },
+        {
+          "en": "Paramagnetic tetrahedral",
+          "hi": "अनुचुंबकीय चतुष्फलकीय"
+        },
+        {
+          "en": "Low-spin (strong-field)",
+          "hi": "निम्न-चक्रण (प्रबल क्षेत्र)"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-coordination-compounds_Q197",
+      "difficulty": "Easy",
+      "topic": "Transition Metal Ions",
+      "subtopic": "d-Electron Configuration",
+      "question": {
+        "en": "How many 3d electrons remain in a metal ion M^2+ of atomic number Z = 26 within a sealed equilibrium flask?",
+        "hi": "एक बंद साम्यावस्था फ्लास्क के भीतर परमाणु क्रमांक Z = 26 वाले धातु आयन M^2+ में कितने 3d इलेक्ट्रॉन शेष रहते हैं?"
+      },
+      "options": [
+        {
+          "en": "d^7",
+          "hi": "d^7"
+        },
+        {
+          "en": "d^6",
+          "hi": "d^6"
+        },
+        {
+          "en": "d^5",
+          "hi": "d^5"
+        },
+        {
+          "en": "d^8",
+          "hi": "d^8"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-coordination-compounds_Q198",
+      "difficulty": "Medium",
+      "topic": "Crystal Field Theory",
+      "subtopic": "Tetrahedral Splitting Magnitude",
+      "question": {
+        "en": "An octahedral complex within a sealed equilibrium flask shows Δ₀ = 45000 cm⁻¹. Estimate Δ_t for the corresponding tetrahedral complex.",
+        "hi": "एक बंद साम्यावस्था फ्लास्क के भीतर एक अष्टफलकीय संकुल में Δ₀ = 45000 cm⁻¹ है। संगत चतुष्फलकीय संकुल हेतु Δ_t का अनुमान लगाइए।"
+      },
+      "options": [
+        {
+          "en": "45000 cm⁻¹",
+          "hi": "45000 cm⁻¹"
+        },
+        {
+          "en": "101250 cm⁻¹",
+          "hi": "101250 cm⁻¹"
+        },
+        {
+          "en": "22000 cm⁻¹",
+          "hi": "22000 cm⁻¹"
+        },
+        {
+          "en": "20000 cm⁻¹",
+          "hi": "20000 cm⁻¹"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-coordination-compounds_Q199",
+      "difficulty": "Easy",
+      "topic": "Werner Theory",
+      "subtopic": "Sum of Primary and Secondary Valencies",
+      "question": {
+        "en": "A transition metal complex within a sealed equilibrium flask has oxidation state +3 and coordination number 4. Find the sum of primary and secondary valencies.",
+        "hi": "एक बंद साम्यावस्था फ्लास्क के भीतर एक संक्रमण धातु संकुल में ऑक्सीकरण अवस्था +3 और उपसहसंयोजन संख्या 4 है। प्राथमिक और द्वितीयक संयोजकताओं का योग ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "7",
+          "hi": "7"
+        },
+        {
+          "en": "9",
+          "hi": "9"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-coordination-compounds_Q200",
+      "difficulty": "Medium",
+      "topic": "Chelate Complexes",
+      "subtopic": "Chelate Ring Count",
+      "question": {
+        "en": "How many 5-membered chelate rings are formed in an octahedral complex containing 2 ethylenediamine (en) ligand(s) within a sealed equilibrium flask?",
+        "hi": "एक बंद साम्यावस्था फ्लास्क के भीतर 2 एथिलीनडाइऐमीन (en) लिगैंड युक्त अष्टफलकीय संकुल में कितने 5-सदस्यीय कीलेट वलय बनते हैं?"
+      },
+      "options": [
+        {
+          "en": "3 ring(s)",
+          "hi": "3 वलय"
+        },
+        {
+          "en": "2 ring(s)",
+          "hi": "2 वलय"
+        },
+        {
+          "en": "4 ring(s)",
+          "hi": "4 वलय"
+        },
+        {
+          "en": "6 ring(s)",
+          "hi": "6 वलय"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-coordination-compounds_Q201",
+      "difficulty": "Hard",
+      "topic": "Colligative Assay",
+      "subtopic": "Cryoscopic Van 't Hoff Factor",
+      "question": {
+        "en": "An aqueous 0.2 m solution of a complex yielding 2 ions per formula unit within a sealed equilibrium flask freezes with Kf = 2.0 K·kg/mol. Find ΔTf.",
+        "hi": "एक बंद साम्यावस्था फ्लास्क के भीतर प्रति सूत्र इकाई 2 आयन देने वाले संकुल के 0.2 m विलयन का हिमांक अवनमन ΔTf ज्ञात कीजिए (Kf = 2.0)।"
+      },
+      "options": [
+        {
+          "en": "0.4 K",
+          "hi": "0.4 K"
+        },
+        {
+          "en": "1.6 K",
+          "hi": "1.6 K"
+        },
+        {
+          "en": "0.8 K",
+          "hi": "0.8 K"
+        },
+        {
+          "en": "1.2 K",
+          "hi": "1.2 K"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-coordination-compounds_Q202",
+      "difficulty": "Easy",
+      "topic": "Polydentate Ligands",
+      "subtopic": "EDTA Donor Atoms",
+      "question": {
+        "en": "How many total coordinate donor atoms are provided by 2 hexadentate EDTA⁴⁻ ligand(s) within a sealed equilibrium flask?",
+        "hi": "एक बंद साम्यावस्था फ्लास्क के भीतर 2 षट्दंती EDTA⁴⁻ लिगैंडों द्वारा कुल कितने उपसहसंयोजक दाता परमाणु प्रदान किए जाते हैं?"
+      },
+      "options": [
+        {
+          "en": "12 donor atoms",
+          "hi": "12 दाता परमाणु"
+        },
+        {
+          "en": "8 donor atoms",
+          "hi": "8 दाता परमाणु"
+        },
+        {
+          "en": "4 donor atoms",
+          "hi": "4 दाता परमाणु"
+        },
+        {
+          "en": "14 donor atoms",
+          "hi": "14 दाता परमाणु"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-coordination-compounds_Q203",
+      "difficulty": "Medium",
+      "topic": "Crystal Field Theory",
+      "subtopic": "Spin-State Criterion",
+      "question": {
+        "en": "For an octahedral d⁶ ion within a sealed equilibrium flask with Δ₀ = 23000 cm⁻¹ and pairing energy P = 18000 cm⁻¹, predict the ground spin state.",
+        "hi": "एक बंद साम्यावस्था फ्लास्क के भीतर Δ₀ = 23000 cm⁻¹ और युग्मन ऊर्जा P = 18000 cm⁻¹ वाले अष्टफलकीय d⁶ आयन की चक्रण अवस्था बताइए।"
+      },
+      "options": [
+        {
+          "en": "Low-spin (strong-field)",
+          "hi": "निम्न-चक्रण (प्रबल क्षेत्र)"
+        },
+        {
+          "en": "High-spin (weak-field)",
+          "hi": "उच्च-चक्रण (दुर्बल क्षेत्र)"
+        },
+        {
+          "en": "Diamagnetic square planar",
+          "hi": "प्रतिचुंबकीय वर्ग समतलीय"
+        },
+        {
+          "en": "Paramagnetic tetrahedral",
+          "hi": "अनुचुंबकीय चतुष्फलकीय"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-coordination-compounds_Q204",
+      "difficulty": "Easy",
+      "topic": "Transition Metal Ions",
+      "subtopic": "d-Electron Configuration",
+      "question": {
+        "en": "How many 3d electrons remain in a metal ion M^2+ of atomic number Z = 27 during a spectroscopy verification run?",
+        "hi": "एक स्पेक्ट्रोस्कोपी सत्यापन परीक्षण के दौरान परमाणु क्रमांक Z = 27 वाले धातु आयन M^2+ में कितने 3d इलेक्ट्रॉन शेष रहते हैं?"
+      },
+      "options": [
+        {
+          "en": "d^8",
+          "hi": "d^8"
+        },
+        {
+          "en": "d^6",
+          "hi": "d^6"
+        },
+        {
+          "en": "d^9",
+          "hi": "d^9"
+        },
+        {
+          "en": "d^7",
+          "hi": "d^7"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-coordination-compounds_Q205",
+      "difficulty": "Medium",
+      "topic": "Crystal Field Theory",
+      "subtopic": "Tetrahedral Splitting Magnitude",
+      "question": {
+        "en": "An octahedral complex during a spectroscopy verification run shows Δ₀ = 9000 cm⁻¹. Estimate Δ_t for the corresponding tetrahedral complex.",
+        "hi": "एक स्पेक्ट्रोस्कोपी सत्यापन परीक्षण के दौरान एक अष्टफलकीय संकुल में Δ₀ = 9000 cm⁻¹ है। संगत चतुष्फलकीय संकुल हेतु Δ_t का अनुमान लगाइए।"
+      },
+      "options": [
+        {
+          "en": "9000 cm⁻¹",
+          "hi": "9000 cm⁻¹"
+        },
+        {
+          "en": "20250 cm⁻¹",
+          "hi": "20250 cm⁻¹"
+        },
+        {
+          "en": "4000 cm⁻¹",
+          "hi": "4000 cm⁻¹"
+        },
+        {
+          "en": "6000 cm⁻¹",
+          "hi": "6000 cm⁻¹"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-coordination-compounds_Q206",
+      "difficulty": "Easy",
+      "topic": "Werner Theory",
+      "subtopic": "Sum of Primary and Secondary Valencies",
+      "question": {
+        "en": "A transition metal complex during a spectroscopy verification run has oxidation state +4 and coordination number 6. Find the sum of primary and secondary valencies.",
+        "hi": "एक स्पेक्ट्रोस्कोपी सत्यापन परीक्षण के दौरान एक संक्रमण धातु संकुल में ऑक्सीकरण अवस्था +4 और उपसहसंयोजन संख्या 6 है। प्राथमिक और द्वितीयक संयोजकताओं का योग ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "10",
+          "hi": "10"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "12",
+          "hi": "12"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-coordination-compounds_Q207",
+      "difficulty": "Medium",
+      "topic": "Chelate Complexes",
+      "subtopic": "Chelate Ring Count",
+      "question": {
+        "en": "How many 5-membered chelate rings are formed in an octahedral complex containing 3 ethylenediamine (en) ligand(s) during a spectroscopy verification run?",
+        "hi": "एक स्पेक्ट्रोस्कोपी सत्यापन परीक्षण के दौरान 3 एथिलीनडाइऐमीन (en) लिगैंड युक्त अष्टफलकीय संकुल में कितने 5-सदस्यीय कीलेट वलय बनते हैं?"
+      },
+      "options": [
+        {
+          "en": "4 ring(s)",
+          "hi": "4 वलय"
+        },
+        {
+          "en": "3 ring(s)",
+          "hi": "3 वलय"
+        },
+        {
+          "en": "6 ring(s)",
+          "hi": "6 वलय"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-coordination-compounds_Q208",
+      "difficulty": "Hard",
+      "topic": "Colligative Assay",
+      "subtopic": "Cryoscopic Van 't Hoff Factor",
+      "question": {
+        "en": "An aqueous 0.2 m solution of a complex yielding 3 ions per formula unit during a spectroscopy verification run freezes with Kf = 2.0 K·kg/mol. Find ΔTf.",
+        "hi": "एक स्पेक्ट्रोस्कोपी सत्यापन परीक्षण के दौरान प्रति सूत्र इकाई 3 आयन देने वाले संकुल के 0.2 m विलयन का हिमांक अवनमन ΔTf ज्ञात कीजिए (Kf = 2.0)।"
+      },
+      "options": [
+        {
+          "en": "0.4 K",
+          "hi": "0.4 K"
+        },
+        {
+          "en": "2.4 K",
+          "hi": "2.4 K"
+        },
+        {
+          "en": "1.2 K",
+          "hi": "1.2 K"
+        },
+        {
+          "en": "1.6 K",
+          "hi": "1.6 K"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-coordination-compounds_Q209",
+      "difficulty": "Easy",
+      "topic": "Polydentate Ligands",
+      "subtopic": "EDTA Donor Atoms",
+      "question": {
+        "en": "How many total coordinate donor atoms are provided by 3 hexadentate EDTA⁴⁻ ligand(s) during a spectroscopy verification run?",
+        "hi": "एक स्पेक्ट्रोस्कोपी सत्यापन परीक्षण के दौरान 3 षट्दंती EDTA⁴⁻ लिगैंडों द्वारा कुल कितने उपसहसंयोजक दाता परमाणु प्रदान किए जाते हैं?"
+      },
+      "options": [
+        {
+          "en": "18 donor atoms",
+          "hi": "18 दाता परमाणु"
+        },
+        {
+          "en": "12 donor atoms",
+          "hi": "12 दाता परमाणु"
+        },
+        {
+          "en": "6 donor atoms",
+          "hi": "6 दाता परमाणु"
+        },
+        {
+          "en": "20 donor atoms",
+          "hi": "20 दाता परमाणु"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-coordination-compounds_Q210",
+      "difficulty": "Medium",
+      "topic": "Crystal Field Theory",
+      "subtopic": "Spin-State Criterion",
+      "question": {
+        "en": "For an octahedral d⁶ ion during a spectroscopy verification run with Δ₀ = 25000 cm⁻¹ and pairing energy P = 12000 cm⁻¹, predict the ground spin state.",
+        "hi": "एक स्पेक्ट्रोस्कोपी सत्यापन परीक्षण के दौरान Δ₀ = 25000 cm⁻¹ और युग्मन ऊर्जा P = 12000 cm⁻¹ वाले अष्टफलकीय d⁶ आयन की चक्रण अवस्था बताइए।"
+      },
+      "options": [
+        {
+          "en": "Low-spin (strong-field)",
+          "hi": "निम्न-चक्रण (प्रबल क्षेत्र)"
+        },
+        {
+          "en": "High-spin (weak-field)",
+          "hi": "उच्च-चक्रण (दुर्बल क्षेत्र)"
+        },
+        {
+          "en": "Diamagnetic square planar",
+          "hi": "प्रतिचुंबकीय वर्ग समतलीय"
+        },
+        {
+          "en": "Paramagnetic tetrahedral",
+          "hi": "अनुचुंबकीय चतुष्फलकीय"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-coordination-compounds_Q211",
+      "difficulty": "Easy",
+      "topic": "Transition Metal Ions",
+      "subtopic": "d-Electron Configuration",
+      "question": {
+        "en": "How many 3d electrons remain in a metal ion M^2+ of atomic number Z = 28 in a dilute solution preparation?",
+        "hi": "एक तनु विलयन निर्माण में परमाणु क्रमांक Z = 28 वाले धातु आयन M^2+ में कितने 3d इलेक्ट्रॉन शेष रहते हैं?"
+      },
+      "options": [
+        {
+          "en": "d^9",
+          "hi": "d^9"
+        },
+        {
+          "en": "d^7",
+          "hi": "d^7"
+        },
+        {
+          "en": "d^8",
+          "hi": "d^8"
+        },
+        {
+          "en": "d^10",
+          "hi": "d^10"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-coordination-compounds_Q212",
+      "difficulty": "Medium",
+      "topic": "Crystal Field Theory",
+      "subtopic": "Tetrahedral Splitting Magnitude",
+      "question": {
+        "en": "An octahedral complex in a dilute solution preparation shows Δ₀ = 18000 cm⁻¹. Estimate Δ_t for the corresponding tetrahedral complex.",
+        "hi": "एक तनु विलयन निर्माण में एक अष्टफलकीय संकुल में Δ₀ = 18000 cm⁻¹ है। संगत चतुष्फलकीय संकुल हेतु Δ_t का अनुमान लगाइए।"
+      },
+      "options": [
+        {
+          "en": "18000 cm⁻¹",
+          "hi": "18000 cm⁻¹"
+        },
+        {
+          "en": "8000 cm⁻¹",
+          "hi": "8000 cm⁻¹"
+        },
+        {
+          "en": "40500 cm⁻¹",
+          "hi": "40500 cm⁻¹"
+        },
+        {
+          "en": "10000 cm⁻¹",
+          "hi": "10000 cm⁻¹"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-coordination-compounds_Q213",
+      "difficulty": "Easy",
+      "topic": "Werner Theory",
+      "subtopic": "Sum of Primary and Secondary Valencies",
+      "question": {
+        "en": "A transition metal complex in a dilute solution preparation has oxidation state +2 and coordination number 4. Find the sum of primary and secondary valencies.",
+        "hi": "एक तनु विलयन निर्माण में एक संक्रमण धातु संकुल में ऑक्सीकरण अवस्था +2 और उपसहसंयोजन संख्या 4 है। प्राथमिक और द्वितीयक संयोजकताओं का योग ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "8",
+          "hi": "8"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-coordination-compounds_Q214",
+      "difficulty": "Medium",
+      "topic": "Chelate Complexes",
+      "subtopic": "Chelate Ring Count",
+      "question": {
+        "en": "How many 5-membered chelate rings are formed in an octahedral complex containing 1 ethylenediamine (en) ligand(s) in a dilute solution preparation?",
+        "hi": "एक तनु विलयन निर्माण में 1 एथिलीनडाइऐमीन (en) लिगैंड युक्त अष्टफलकीय संकुल में कितने 5-सदस्यीय कीलेट वलय बनते हैं?"
+      },
+      "options": [
+        {
+          "en": "1 ring(s)",
+          "hi": "1 वलय"
+        },
+        {
+          "en": "2 ring(s)",
+          "hi": "2 वलय"
+        },
+        {
+          "en": "6 ring(s)",
+          "hi": "6 वलय"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-coordination-compounds_Q215",
+      "difficulty": "Hard",
+      "topic": "Colligative Assay",
+      "subtopic": "Cryoscopic Van 't Hoff Factor",
+      "question": {
+        "en": "An aqueous 0.2 m solution of a complex yielding 4 ions per formula unit in a dilute solution preparation freezes with Kf = 2.0 K·kg/mol. Find ΔTf.",
+        "hi": "एक तनु विलयन निर्माण में प्रति सूत्र इकाई 4 आयन देने वाले संकुल के 0.2 m विलयन का हिमांक अवनमन ΔTf ज्ञात कीजिए (Kf = 2.0)।"
+      },
+      "options": [
+        {
+          "en": "1.6 K",
+          "hi": "1.6 K"
+        },
+        {
+          "en": "0.4 K",
+          "hi": "0.4 K"
+        },
+        {
+          "en": "3.2 K",
+          "hi": "3.2 K"
+        },
+        {
+          "en": "2.0 K",
+          "hi": "2.0 K"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-coordination-compounds_Q216",
+      "difficulty": "Easy",
+      "topic": "Polydentate Ligands",
+      "subtopic": "EDTA Donor Atoms",
+      "question": {
+        "en": "How many total coordinate donor atoms are provided by 1 hexadentate EDTA⁴⁻ ligand(s) in a dilute solution preparation?",
+        "hi": "एक तनु विलयन निर्माण में 1 षट्दंती EDTA⁴⁻ लिगैंडों द्वारा कुल कितने उपसहसंयोजक दाता परमाणु प्रदान किए जाते हैं?"
+      },
+      "options": [
+        {
+          "en": "4 donor atoms",
+          "hi": "4 दाता परमाणु"
+        },
+        {
+          "en": "2 donor atoms",
+          "hi": "2 दाता परमाणु"
+        },
+        {
+          "en": "8 donor atoms",
+          "hi": "8 दाता परमाणु"
+        },
+        {
+          "en": "6 donor atoms",
+          "hi": "6 दाता परमाणु"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-coordination-compounds_Q217",
+      "difficulty": "Medium",
+      "topic": "Crystal Field Theory",
+      "subtopic": "Spin-State Criterion",
+      "question": {
+        "en": "For an octahedral d⁶ ion in a dilute solution preparation with Δ₀ = 15000 cm⁻¹ and pairing energy P = 18000 cm⁻¹, predict the ground spin state.",
+        "hi": "एक तनु विलयन निर्माण में Δ₀ = 15000 cm⁻¹ और युग्मन ऊर्जा P = 18000 cm⁻¹ वाले अष्टफलकीय d⁶ आयन की चक्रण अवस्था बताइए।"
+      },
+      "options": [
+        {
+          "en": "Low-spin (strong-field)",
+          "hi": "निम्न-चक्रण (प्रबल क्षेत्र)"
+        },
+        {
+          "en": "Diamagnetic square planar",
+          "hi": "प्रतिचुंबकीय वर्ग समतलीय"
+        },
+        {
+          "en": "High-spin (weak-field)",
+          "hi": "उच्च-चक्रण (दुर्बल क्षेत्र)"
+        },
+        {
+          "en": "Paramagnetic tetrahedral",
+          "hi": "अनुचुंबकीय चतुष्फलकीय"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-coordination-compounds_Q218",
+      "difficulty": "Easy",
+      "topic": "Transition Metal Ions",
+      "subtopic": "d-Electron Configuration",
+      "question": {
+        "en": "How many 3d electrons remain in a metal ion M^2+ of atomic number Z = 29 for a reference stoichiometric sample?",
+        "hi": "एक संदर्भ रससमीकरणमितीय नमूने के लिए परमाणु क्रमांक Z = 29 वाले धातु आयन M^2+ में कितने 3d इलेक्ट्रॉन शेष रहते हैं?"
+      },
+      "options": [
+        {
+          "en": "d^10",
+          "hi": "d^10"
+        },
+        {
+          "en": "d^8",
+          "hi": "d^8"
+        },
+        {
+          "en": "d^9",
+          "hi": "d^9"
+        },
+        {
+          "en": "d^11",
+          "hi": "d^11"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-coordination-compounds_Q219",
+      "difficulty": "Medium",
+      "topic": "Crystal Field Theory",
+      "subtopic": "Tetrahedral Splitting Magnitude",
+      "question": {
+        "en": "An octahedral complex for a reference stoichiometric sample shows Δ₀ = 27000 cm⁻¹. Estimate Δ_t for the corresponding tetrahedral complex.",
+        "hi": "एक संदर्भ रससमीकरणमितीय नमूने के लिए एक अष्टफलकीय संकुल में Δ₀ = 27000 cm⁻¹ है। संगत चतुष्फलकीय संकुल हेतु Δ_t का अनुमान लगाइए।"
+      },
+      "options": [
+        {
+          "en": "27000 cm⁻¹",
+          "hi": "27000 cm⁻¹"
+        },
+        {
+          "en": "60750 cm⁻¹",
+          "hi": "60750 cm⁻¹"
+        },
+        {
+          "en": "12000 cm⁻¹",
+          "hi": "12000 cm⁻¹"
+        },
+        {
+          "en": "14000 cm⁻¹",
+          "hi": "14000 cm⁻¹"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-coordination-compounds_Q220",
+      "difficulty": "Easy",
+      "topic": "Werner Theory",
+      "subtopic": "Sum of Primary and Secondary Valencies",
+      "question": {
+        "en": "A transition metal complex for a reference stoichiometric sample has oxidation state +3 and coordination number 6. Find the sum of primary and secondary valencies.",
+        "hi": "एक संदर्भ रससमीकरणमितीय नमूने के लिए एक संक्रमण धातु संकुल में ऑक्सीकरण अवस्था +3 और उपसहसंयोजन संख्या 6 है। प्राथमिक और द्वितीयक संयोजकताओं का योग ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "9",
+          "hi": "9"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "11",
+          "hi": "11"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-coordination-compounds_Q221",
+      "difficulty": "Medium",
+      "topic": "Chelate Complexes",
+      "subtopic": "Chelate Ring Count",
+      "question": {
+        "en": "How many 5-membered chelate rings are formed in an octahedral complex containing 2 ethylenediamine (en) ligand(s) for a reference stoichiometric sample?",
+        "hi": "एक संदर्भ रससमीकरणमितीय नमूने के लिए 2 एथिलीनडाइऐमीन (en) लिगैंड युक्त अष्टफलकीय संकुल में कितने 5-सदस्यीय कीलेट वलय बनते हैं?"
+      },
+      "options": [
+        {
+          "en": "2 ring(s)",
+          "hi": "2 वलय"
+        },
+        {
+          "en": "3 ring(s)",
+          "hi": "3 वलय"
+        },
+        {
+          "en": "4 ring(s)",
+          "hi": "4 वलय"
+        },
+        {
+          "en": "6 ring(s)",
+          "hi": "6 वलय"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-coordination-compounds_Q222",
+      "difficulty": "Hard",
+      "topic": "Colligative Assay",
+      "subtopic": "Cryoscopic Van 't Hoff Factor",
+      "question": {
+        "en": "An aqueous 0.2 m solution of a complex yielding 5 ions per formula unit for a reference stoichiometric sample freezes with Kf = 2.0 K·kg/mol. Find ΔTf.",
+        "hi": "एक संदर्भ रससमीकरणमितीय नमूने के लिए प्रति सूत्र इकाई 5 आयन देने वाले संकुल के 0.2 m विलयन का हिमांक अवनमन ΔTf ज्ञात कीजिए (Kf = 2.0)।"
+      },
+      "options": [
+        {
+          "en": "2.0 K",
+          "hi": "2.0 K"
+        },
+        {
+          "en": "0.4 K",
+          "hi": "0.4 K"
+        },
+        {
+          "en": "4.0 K",
+          "hi": "4.0 K"
+        },
+        {
+          "en": "2.4 K",
+          "hi": "2.4 K"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-coordination-compounds_Q223",
+      "difficulty": "Easy",
+      "topic": "Polydentate Ligands",
+      "subtopic": "EDTA Donor Atoms",
+      "question": {
+        "en": "How many total coordinate donor atoms are provided by 2 hexadentate EDTA⁴⁻ ligand(s) for a reference stoichiometric sample?",
+        "hi": "एक संदर्भ रससमीकरणमितीय नमूने के लिए 2 षट्दंती EDTA⁴⁻ लिगैंडों द्वारा कुल कितने उपसहसंयोजक दाता परमाणु प्रदान किए जाते हैं?"
+      },
+      "options": [
+        {
+          "en": "8 donor atoms",
+          "hi": "8 दाता परमाणु"
+        },
+        {
+          "en": "4 donor atoms",
+          "hi": "4 दाता परमाणु"
+        },
+        {
+          "en": "12 donor atoms",
+          "hi": "12 दाता परमाणु"
+        },
+        {
+          "en": "14 donor atoms",
+          "hi": "14 दाता परमाणु"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-coordination-compounds_Q224",
+      "difficulty": "Medium",
+      "topic": "Crystal Field Theory",
+      "subtopic": "Spin-State Criterion",
+      "question": {
+        "en": "For an octahedral d⁶ ion for a reference stoichiometric sample with Δ₀ = 17000 cm⁻¹ and pairing energy P = 12000 cm⁻¹, predict the ground spin state.",
+        "hi": "एक संदर्भ रससमीकरणमितीय नमूने के लिए Δ₀ = 17000 cm⁻¹ और युग्मन ऊर्जा P = 12000 cm⁻¹ वाले अष्टफलकीय d⁶ आयन की चक्रण अवस्था बताइए।"
+      },
+      "options": [
+        {
+          "en": "High-spin (weak-field)",
+          "hi": "उच्च-चक्रण (दुर्बल क्षेत्र)"
+        },
+        {
+          "en": "Diamagnetic square planar",
+          "hi": "प्रतिचुंबकीय वर्ग समतलीय"
+        },
+        {
+          "en": "Low-spin (strong-field)",
+          "hi": "निम्न-चक्रण (प्रबल क्षेत्र)"
+        },
+        {
+          "en": "Paramagnetic tetrahedral",
+          "hi": "अनुचुंबकीय चतुष्फलकीय"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-coordination-compounds_Q225",
+      "difficulty": "Easy",
+      "topic": "Transition Metal Ions",
+      "subtopic": "d-Electron Configuration",
+      "question": {
+        "en": "How many 3d electrons remain in a metal ion M^3+ of atomic number Z = 22 across a buffered chemical medium?",
+        "hi": "एक बफर रासायनिक माध्यम में परमाणु क्रमांक Z = 22 वाले धातु आयन M^3+ में कितने 3d इलेक्ट्रॉन शेष रहते हैं?"
+      },
+      "options": [
+        {
+          "en": "d^2",
+          "hi": "d^2"
+        },
+        {
+          "en": "d^0",
+          "hi": "d^0"
+        },
+        {
+          "en": "d^1",
+          "hi": "d^1"
+        },
+        {
+          "en": "d^3",
+          "hi": "d^3"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-coordination-compounds_Q226",
+      "difficulty": "Extreme",
+      "question": {
+        "en": "Olympiad-level (Metal carbonyls): Arrange the isoelectronic species [V(CO)₆]⁻, [Cr(CO)₆], and [Mn(CO)₆]⁺ in INCREASING order of C–O stretching frequency (ν_CO).",
+        "hi": "ओलंपियाड स्तर (धातु कार्बोनिल): समइलेक्ट्रॉनिक स्पीशीज़ [V(CO)₆]⁻, [Cr(CO)₆] और [Mn(CO)₆]⁺ को C–O तनन आवृत्ति (ν_CO) के बढ़ते क्रम में व्यवस्थित कीजिए।"
+      },
+      "options": [
+        {
+          "en": "[V(CO)₆]⁻ < [Cr(CO)₆] < [Mn(CO)₆]⁺",
+          "hi": "[V(CO)₆]⁻ < [Cr(CO)₆] < [Mn(CO)₆]⁺"
+        },
+        {
+          "en": "[Cr(CO)₆] < [V(CO)₆]⁻ < [Mn(CO)₆]⁺",
+          "hi": "[Cr(CO)₆] < [V(CO)₆]⁻ < [Mn(CO)₆]⁺"
+        },
+        {
+          "en": "[V(CO)₆]⁻ < [Mn(CO)₆]⁺ < [Cr(CO)₆]",
+          "hi": "[V(CO)₆]⁻ < [Mn(CO)₆]⁺ < [Cr(CO)₆]"
+        },
+        {
+          "en": "[Mn(CO)₆]⁺ < [Cr(CO)₆] < [V(CO)₆]⁻",
+          "hi": "[Mn(CO)₆]⁺ < [Cr(CO)₆] < [V(CO)₆]⁻"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-coordination-compounds_Q227",
+      "difficulty": "Extreme",
+      "question": {
+        "en": "Olympiad-level (Square-planar substitution & trans effect): Starting from [PtCl₄]²⁻ vs [Pt(NH₃)₄]²⁺, which sequence selectively yields cis-[Pt(NH₃)₂Cl₂] (cisplatin)?",
+        "hi": "ओलंपियाड स्तर (ट्रांस प्रभाव): [PtCl₄]²⁻ बनाम [Pt(NH₃)₄]²⁺ से प्रारंभ करके किस क्रम से चयनात्मक रूप से cis-[Pt(NH₃)₂Cl₂] (सिसप्लैटिन) प्राप्त होता है?"
+      },
+      "options": [
+        {
+          "en": "Treat [Pt(NH₃)₄]²⁺ sequentially with 2 equivalents of Cl⁻",
+          "hi": "[Pt(NH₃)₄]²⁺ को क्रमिक रूप से Cl⁻ के 2 तुल्यांकों से अभिकृत करें"
+        },
+        {
+          "en": "Treat [PtCl₄]²⁻ sequentially with 2 equivalents of NH₃ (since trans-effect: Cl⁻ > NH₃)",
+          "hi": "[PtCl₄]²⁻ को क्रमिक रूप से NH₃ के 2 तुल्यांकों से अभिकृत करें (क्योंकि ट्रांस-प्रभाव: Cl⁻ > NH₃)"
+        },
+        {
+          "en": "Both routes yield 100% cis-[Pt(NH₃)₂Cl₂]",
+          "hi": "दोनों मार्गों से 100% cis-[Pt(NH₃)₂Cl₂] प्राप्त होता है"
+        },
+        {
+          "en": "Treat [PtCl₄]²⁻ with 1 eq Cl⁻ then 2 eq NH₃",
+          "hi": "[PtCl₄]²⁻ को 1 तुल्यांक Cl⁻ और फिर 2 तुल्यांक NH₃ से अभिकृत करें"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-coordination-compounds_Q228",
+      "difficulty": "Medium",
+      "topic": "Crystal Field Theory",
+      "subtopic": "Tetrahedral Splitting Magnitude",
+      "question": {
+        "en": "An octahedral complex across a buffered chemical medium shows Δ₀ = 36000 cm⁻¹. Estimate Δ_t for the corresponding tetrahedral complex.",
+        "hi": "एक बफर रासायनिक माध्यम में एक अष्टफलकीय संकुल में Δ₀ = 36000 cm⁻¹ है। संगत चतुष्फलकीय संकुल हेतु Δ_t का अनुमान लगाइए।"
+      },
+      "options": [
+        {
+          "en": "16000 cm⁻¹",
+          "hi": "16000 cm⁻¹"
+        },
+        {
+          "en": "36000 cm⁻¹",
+          "hi": "36000 cm⁻¹"
+        },
+        {
+          "en": "81000 cm⁻¹",
+          "hi": "81000 cm⁻¹"
+        },
+        {
+          "en": "18000 cm⁻¹",
+          "hi": "18000 cm⁻¹"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-coordination-compounds_Q229",
+      "difficulty": "Easy",
+      "topic": "Werner Theory",
+      "subtopic": "Sum of Primary and Secondary Valencies",
+      "question": {
+        "en": "A transition metal complex across a buffered chemical medium has oxidation state +4 and coordination number 4. Find the sum of primary and secondary valencies.",
+        "hi": "एक बफर रासायनिक माध्यम में एक संक्रमण धातु संकुल में ऑक्सीकरण अवस्था +4 और उपसहसंयोजन संख्या 4 है। प्राथमिक और द्वितीयक संयोजकताओं का योग ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "8",
+          "hi": "8"
+        },
+        {
+          "en": "10",
+          "hi": "10"
+        },
+        {
+          "en": "7",
+          "hi": "7"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-coordination-compounds_Q230",
+      "difficulty": "Medium",
+      "topic": "Chelate Complexes",
+      "subtopic": "Chelate Ring Count",
+      "question": {
+        "en": "How many 5-membered chelate rings are formed in an octahedral complex containing 3 ethylenediamine (en) ligand(s) across a buffered chemical medium?",
+        "hi": "एक बफर रासायनिक माध्यम में 3 एथिलीनडाइऐमीन (en) लिगैंड युक्त अष्टफलकीय संकुल में कितने 5-सदस्यीय कीलेट वलय बनते हैं?"
+      },
+      "options": [
+        {
+          "en": "4 ring(s)",
+          "hi": "4 वलय"
+        },
+        {
+          "en": "6 ring(s)",
+          "hi": "6 वलय"
+        },
+        {
+          "en": "3 ring(s)",
+          "hi": "3 वलय"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-coordination-compounds_Q231",
+      "difficulty": "Hard",
+      "topic": "Colligative Assay",
+      "subtopic": "Cryoscopic Van 't Hoff Factor",
+      "question": {
+        "en": "An aqueous 0.3 m solution of a complex yielding 2 ions per formula unit across a buffered chemical medium freezes with Kf = 2.0 K·kg/mol. Find ΔTf.",
+        "hi": "एक बफर रासायनिक माध्यम में प्रति सूत्र इकाई 2 आयन देने वाले संकुल के 0.3 m विलयन का हिमांक अवनमन ΔTf ज्ञात कीजिए (Kf = 2.0)।"
+      },
+      "options": [
+        {
+          "en": "0.6 K",
+          "hi": "0.6 K"
+        },
+        {
+          "en": "2.4 K",
+          "hi": "2.4 K"
+        },
+        {
+          "en": "1.2 K",
+          "hi": "1.2 K"
+        },
+        {
+          "en": "1.6 K",
+          "hi": "1.6 K"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-coordination-compounds_Q232",
+      "difficulty": "Easy",
+      "topic": "Polydentate Ligands",
+      "subtopic": "EDTA Donor Atoms",
+      "question": {
+        "en": "How many total coordinate donor atoms are provided by 3 hexadentate EDTA⁴⁻ ligand(s) across a buffered chemical medium?",
+        "hi": "एक बफर रासायनिक माध्यम में 3 षट्दंती EDTA⁴⁻ लिगैंडों द्वारा कुल कितने उपसहसंयोजक दाता परमाणु प्रदान किए जाते हैं?"
+      },
+      "options": [
+        {
+          "en": "12 donor atoms",
+          "hi": "12 दाता परमाणु"
+        },
+        {
+          "en": "6 donor atoms",
+          "hi": "6 दाता परमाणु"
+        },
+        {
+          "en": "18 donor atoms",
+          "hi": "18 दाता परमाणु"
+        },
+        {
+          "en": "20 donor atoms",
+          "hi": "20 दाता परमाणु"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-coordination-compounds_Q233",
+      "difficulty": "Medium",
+      "topic": "Crystal Field Theory",
+      "subtopic": "Spin-State Criterion",
+      "question": {
+        "en": "For an octahedral d⁶ ion across a buffered chemical medium with Δ₀ = 19000 cm⁻¹ and pairing energy P = 18000 cm⁻¹, predict the ground spin state.",
+        "hi": "एक बफर रासायनिक माध्यम में Δ₀ = 19000 cm⁻¹ और युग्मन ऊर्जा P = 18000 cm⁻¹ वाले अष्टफलकीय d⁶ आयन की चक्रण अवस्था बताइए।"
+      },
+      "options": [
+        {
+          "en": "High-spin (weak-field)",
+          "hi": "उच्च-चक्रण (दुर्बल क्षेत्र)"
+        },
+        {
+          "en": "Diamagnetic square planar",
+          "hi": "प्रतिचुंबकीय वर्ग समतलीय"
+        },
+        {
+          "en": "Low-spin (strong-field)",
+          "hi": "निम्न-चक्रण (प्रबल क्षेत्र)"
+        },
+        {
+          "en": "Paramagnetic tetrahedral",
+          "hi": "अनुचुंबकीय चतुष्फलकीय"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-coordination-compounds_Q234",
+      "difficulty": "Easy",
+      "topic": "Transition Metal Ions",
+      "subtopic": "d-Electron Configuration",
+      "question": {
+        "en": "How many 3d electrons remain in a metal ion M^3+ of atomic number Z = 23 in an inert nitrogen atmosphere?",
+        "hi": "एक अक्रिय नाइट्रोजन वातावरण में परमाणु क्रमांक Z = 23 वाले धातु आयन M^3+ में कितने 3d इलेक्ट्रॉन शेष रहते हैं?"
+      },
+      "options": [
+        {
+          "en": "d^3",
+          "hi": "d^3"
+        },
+        {
+          "en": "d^2",
+          "hi": "d^2"
+        },
+        {
+          "en": "d^1",
+          "hi": "d^1"
+        },
+        {
+          "en": "d^4",
+          "hi": "d^4"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-coordination-compounds_Q235",
+      "difficulty": "Medium",
+      "topic": "Crystal Field Theory",
+      "subtopic": "Tetrahedral Splitting Magnitude",
+      "question": {
+        "en": "An octahedral complex in an inert nitrogen atmosphere shows Δ₀ = 45000 cm⁻¹. Estimate Δ_t for the corresponding tetrahedral complex.",
+        "hi": "एक अक्रिय नाइट्रोजन वातावरण में एक अष्टफलकीय संकुल में Δ₀ = 45000 cm⁻¹ है। संगत चतुष्फलकीय संकुल हेतु Δ_t का अनुमान लगाइए।"
+      },
+      "options": [
+        {
+          "en": "45000 cm⁻¹",
+          "hi": "45000 cm⁻¹"
+        },
+        {
+          "en": "101250 cm⁻¹",
+          "hi": "101250 cm⁻¹"
+        },
+        {
+          "en": "22000 cm⁻¹",
+          "hi": "22000 cm⁻¹"
+        },
+        {
+          "en": "20000 cm⁻¹",
+          "hi": "20000 cm⁻¹"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-coordination-compounds_Q236",
+      "difficulty": "Easy",
+      "topic": "Werner Theory",
+      "subtopic": "Sum of Primary and Secondary Valencies",
+      "question": {
+        "en": "A transition metal complex in an inert nitrogen atmosphere has oxidation state +2 and coordination number 6. Find the sum of primary and secondary valencies.",
+        "hi": "एक अक्रिय नाइट्रोजन वातावरण में एक संक्रमण धातु संकुल में ऑक्सीकरण अवस्था +2 और उपसहसंयोजन संख्या 6 है। प्राथमिक और द्वितीयक संयोजकताओं का योग ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "10",
+          "hi": "10"
+        },
+        {
+          "en": "8",
+          "hi": "8"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-coordination-compounds_Q237",
+      "difficulty": "Medium",
+      "topic": "Chelate Complexes",
+      "subtopic": "Chelate Ring Count",
+      "question": {
+        "en": "How many 5-membered chelate rings are formed in an octahedral complex containing 1 ethylenediamine (en) ligand(s) in an inert nitrogen atmosphere?",
+        "hi": "एक अक्रिय नाइट्रोजन वातावरण में 1 एथिलीनडाइऐमीन (en) लिगैंड युक्त अष्टफलकीय संकुल में कितने 5-सदस्यीय कीलेट वलय बनते हैं?"
+      },
+      "options": [
+        {
+          "en": "1 ring(s)",
+          "hi": "1 वलय"
+        },
+        {
+          "en": "2 ring(s)",
+          "hi": "2 वलय"
+        },
+        {
+          "en": "6 ring(s)",
+          "hi": "6 वलय"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-coordination-compounds_Q238",
+      "difficulty": "Hard",
+      "topic": "Colligative Assay",
+      "subtopic": "Cryoscopic Van 't Hoff Factor",
+      "question": {
+        "en": "An aqueous 0.3 m solution of a complex yielding 3 ions per formula unit in an inert nitrogen atmosphere freezes with Kf = 2.0 K·kg/mol. Find ΔTf.",
+        "hi": "एक अक्रिय नाइट्रोजन वातावरण में प्रति सूत्र इकाई 3 आयन देने वाले संकुल के 0.3 m विलयन का हिमांक अवनमन ΔTf ज्ञात कीजिए (Kf = 2.0)।"
+      },
+      "options": [
+        {
+          "en": "1.8 K",
+          "hi": "1.8 K"
+        },
+        {
+          "en": "0.6 K",
+          "hi": "0.6 K"
+        },
+        {
+          "en": "3.6 K",
+          "hi": "3.6 K"
+        },
+        {
+          "en": "2.2 K",
+          "hi": "2.2 K"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-coordination-compounds_Q239",
+      "difficulty": "Easy",
+      "topic": "Polydentate Ligands",
+      "subtopic": "EDTA Donor Atoms",
+      "question": {
+        "en": "How many total coordinate donor atoms are provided by 1 hexadentate EDTA⁴⁻ ligand(s) in an inert nitrogen atmosphere?",
+        "hi": "एक अक्रिय नाइट्रोजन वातावरण में 1 षट्दंती EDTA⁴⁻ लिगैंडों द्वारा कुल कितने उपसहसंयोजक दाता परमाणु प्रदान किए जाते हैं?"
+      },
+      "options": [
+        {
+          "en": "4 donor atoms",
+          "hi": "4 दाता परमाणु"
+        },
+        {
+          "en": "2 donor atoms",
+          "hi": "2 दाता परमाणु"
+        },
+        {
+          "en": "6 donor atoms",
+          "hi": "6 दाता परमाणु"
+        },
+        {
+          "en": "8 donor atoms",
+          "hi": "8 दाता परमाणु"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-coordination-compounds_Q240",
+      "difficulty": "Medium",
+      "topic": "Crystal Field Theory",
+      "subtopic": "Spin-State Criterion",
+      "question": {
+        "en": "For an octahedral d⁶ ion in an inert nitrogen atmosphere with Δ₀ = 21000 cm⁻¹ and pairing energy P = 12000 cm⁻¹, predict the ground spin state.",
+        "hi": "एक अक्रिय नाइट्रोजन वातावरण में Δ₀ = 21000 cm⁻¹ और युग्मन ऊर्जा P = 12000 cm⁻¹ वाले अष्टफलकीय d⁶ आयन की चक्रण अवस्था बताइए।"
+      },
+      "options": [
+        {
+          "en": "High-spin (weak-field)",
+          "hi": "उच्च-चक्रण (दुर्बल क्षेत्र)"
+        },
+        {
+          "en": "Low-spin (strong-field)",
+          "hi": "निम्न-चक्रण (प्रबल क्षेत्र)"
+        },
+        {
+          "en": "Diamagnetic square planar",
+          "hi": "प्रतिचुंबकीय वर्ग समतलीय"
+        },
+        {
+          "en": "Paramagnetic tetrahedral",
+          "hi": "अनुचुंबकीय चतुष्फलकीय"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-coordination-compounds_Q241",
+      "difficulty": "Easy",
+      "topic": "Transition Metal Ions",
+      "subtopic": "d-Electron Configuration",
+      "question": {
+        "en": "How many 3d electrons remain in a metal ion M^3+ of atomic number Z = 24 during a benchtop synthesis check?",
+        "hi": "एक बेंचटॉप संश्लेषण जाँच के दौरान परमाणु क्रमांक Z = 24 वाले धातु आयन M^3+ में कितने 3d इलेक्ट्रॉन शेष रहते हैं?"
+      },
+      "options": [
+        {
+          "en": "d^3",
+          "hi": "d^3"
+        },
+        {
+          "en": "d^4",
+          "hi": "d^4"
+        },
+        {
+          "en": "d^2",
+          "hi": "d^2"
+        },
+        {
+          "en": "d^5",
+          "hi": "d^5"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-coordination-compounds_Q242",
+      "difficulty": "Medium",
+      "topic": "Crystal Field Theory",
+      "subtopic": "Tetrahedral Splitting Magnitude",
+      "question": {
+        "en": "An octahedral complex during a benchtop synthesis check shows Δ₀ = 9000 cm⁻¹. Estimate Δ_t for the corresponding tetrahedral complex.",
+        "hi": "एक बेंचटॉप संश्लेषण जाँच के दौरान एक अष्टफलकीय संकुल में Δ₀ = 9000 cm⁻¹ है। संगत चतुष्फलकीय संकुल हेतु Δ_t का अनुमान लगाइए।"
+      },
+      "options": [
+        {
+          "en": "9000 cm⁻¹",
+          "hi": "9000 cm⁻¹"
+        },
+        {
+          "en": "20250 cm⁻¹",
+          "hi": "20250 cm⁻¹"
+        },
+        {
+          "en": "4000 cm⁻¹",
+          "hi": "4000 cm⁻¹"
+        },
+        {
+          "en": "6000 cm⁻¹",
+          "hi": "6000 cm⁻¹"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-coordination-compounds_Q243",
+      "difficulty": "Easy",
+      "topic": "Werner Theory",
+      "subtopic": "Sum of Primary and Secondary Valencies",
+      "question": {
+        "en": "A transition metal complex during a benchtop synthesis check has oxidation state +3 and coordination number 4. Find the sum of primary and secondary valencies.",
+        "hi": "एक बेंचटॉप संश्लेषण जाँच के दौरान एक संक्रमण धातु संकुल में ऑक्सीकरण अवस्था +3 और उपसहसंयोजन संख्या 4 है। प्राथमिक और द्वितीयक संयोजकताओं का योग ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "7",
+          "hi": "7"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "9",
+          "hi": "9"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-coordination-compounds_Q244",
+      "difficulty": "Medium",
+      "topic": "Chelate Complexes",
+      "subtopic": "Chelate Ring Count",
+      "question": {
+        "en": "How many 5-membered chelate rings are formed in an octahedral complex containing 2 ethylenediamine (en) ligand(s) during a benchtop synthesis check?",
+        "hi": "एक बेंचटॉप संश्लेषण जाँच के दौरान 2 एथिलीनडाइऐमीन (en) लिगैंड युक्त अष्टफलकीय संकुल में कितने 5-सदस्यीय कीलेट वलय बनते हैं?"
+      },
+      "options": [
+        {
+          "en": "3 ring(s)",
+          "hi": "3 वलय"
+        },
+        {
+          "en": "4 ring(s)",
+          "hi": "4 वलय"
+        },
+        {
+          "en": "2 ring(s)",
+          "hi": "2 वलय"
+        },
+        {
+          "en": "6 ring(s)",
+          "hi": "6 वलय"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-coordination-compounds_Q245",
+      "difficulty": "Hard",
+      "topic": "Colligative Assay",
+      "subtopic": "Cryoscopic Van 't Hoff Factor",
+      "question": {
+        "en": "An aqueous 0.3 m solution of a complex yielding 4 ions per formula unit during a benchtop synthesis check freezes with Kf = 2.0 K·kg/mol. Find ΔTf.",
+        "hi": "एक बेंचटॉप संश्लेषण जाँच के दौरान प्रति सूत्र इकाई 4 आयन देने वाले संकुल के 0.3 m विलयन का हिमांक अवनमन ΔTf ज्ञात कीजिए (Kf = 2.0)।"
+      },
+      "options": [
+        {
+          "en": "0.6 K",
+          "hi": "0.6 K"
+        },
+        {
+          "en": "4.8 K",
+          "hi": "4.8 K"
+        },
+        {
+          "en": "2.8 K",
+          "hi": "2.8 K"
+        },
+        {
+          "en": "2.4 K",
+          "hi": "2.4 K"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-coordination-compounds_Q246",
+      "difficulty": "Easy",
+      "topic": "Polydentate Ligands",
+      "subtopic": "EDTA Donor Atoms",
+      "question": {
+        "en": "How many total coordinate donor atoms are provided by 2 hexadentate EDTA⁴⁻ ligand(s) during a benchtop synthesis check?",
+        "hi": "एक बेंचटॉप संश्लेषण जाँच के दौरान 2 षट्दंती EDTA⁴⁻ लिगैंडों द्वारा कुल कितने उपसहसंयोजक दाता परमाणु प्रदान किए जाते हैं?"
+      },
+      "options": [
+        {
+          "en": "8 donor atoms",
+          "hi": "8 दाता परमाणु"
+        },
+        {
+          "en": "4 donor atoms",
+          "hi": "4 दाता परमाणु"
+        },
+        {
+          "en": "14 donor atoms",
+          "hi": "14 दाता परमाणु"
+        },
+        {
+          "en": "12 donor atoms",
+          "hi": "12 दाता परमाणु"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-coordination-compounds_Q247",
+      "difficulty": "Medium",
+      "topic": "Crystal Field Theory",
+      "subtopic": "Spin-State Criterion",
+      "question": {
+        "en": "For an octahedral d⁶ ion during a benchtop synthesis check with Δ₀ = 23000 cm⁻¹ and pairing energy P = 18000 cm⁻¹, predict the ground spin state.",
+        "hi": "एक बेंचटॉप संश्लेषण जाँच के दौरान Δ₀ = 23000 cm⁻¹ और युग्मन ऊर्जा P = 18000 cm⁻¹ वाले अष्टफलकीय d⁶ आयन की चक्रण अवस्था बताइए।"
+      },
+      "options": [
+        {
+          "en": "High-spin (weak-field)",
+          "hi": "उच्च-चक्रण (दुर्बल क्षेत्र)"
+        },
+        {
+          "en": "Low-spin (strong-field)",
+          "hi": "निम्न-चक्रण (प्रबल क्षेत्र)"
+        },
+        {
+          "en": "Diamagnetic square planar",
+          "hi": "प्रतिचुंबकीय वर्ग समतलीय"
+        },
+        {
+          "en": "Paramagnetic tetrahedral",
+          "hi": "अनुचुंबकीय चतुष्फलकीय"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-coordination-compounds_Q248",
+      "difficulty": "Easy",
+      "topic": "Transition Metal Ions",
+      "subtopic": "d-Electron Configuration",
+      "question": {
+        "en": "How many 3d electrons remain in a metal ion M^3+ of atomic number Z = 25 for a calibrated electrochemical cell?",
+        "hi": "एक अंशांकित विद्युत-रासायनिक सेल के लिए परमाणु क्रमांक Z = 25 वाले धातु आयन M^3+ में कितने 3d इलेक्ट्रॉन शेष रहते हैं?"
+      },
+      "options": [
+        {
+          "en": "d^4",
+          "hi": "d^4"
+        },
+        {
+          "en": "d^5",
+          "hi": "d^5"
+        },
+        {
+          "en": "d^3",
+          "hi": "d^3"
+        },
+        {
+          "en": "d^6",
+          "hi": "d^6"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-coordination-compounds_Q249",
+      "difficulty": "Medium",
+      "topic": "Crystal Field Theory",
+      "subtopic": "Tetrahedral Splitting Magnitude",
+      "question": {
+        "en": "An octahedral complex for a calibrated electrochemical cell shows Δ₀ = 18000 cm⁻¹. Estimate Δ_t for the corresponding tetrahedral complex.",
+        "hi": "एक अंशांकित विद्युत-रासायनिक सेल के लिए एक अष्टफलकीय संकुल में Δ₀ = 18000 cm⁻¹ है। संगत चतुष्फलकीय संकुल हेतु Δ_t का अनुमान लगाइए।"
+      },
+      "options": [
+        {
+          "en": "18000 cm⁻¹",
+          "hi": "18000 cm⁻¹"
+        },
+        {
+          "en": "8000 cm⁻¹",
+          "hi": "8000 cm⁻¹"
+        },
+        {
+          "en": "40500 cm⁻¹",
+          "hi": "40500 cm⁻¹"
+        },
+        {
+          "en": "10000 cm⁻¹",
+          "hi": "10000 cm⁻¹"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-coordination-compounds_Q250",
+      "difficulty": "Easy",
+      "topic": "Werner Theory",
+      "subtopic": "Sum of Primary and Secondary Valencies",
+      "question": {
+        "en": "A transition metal complex for a calibrated electrochemical cell has oxidation state +4 and coordination number 6. Find the sum of primary and secondary valencies.",
+        "hi": "एक अंशांकित विद्युत-रासायनिक सेल के लिए एक संक्रमण धातु संकुल में ऑक्सीकरण अवस्था +4 और उपसहसंयोजन संख्या 6 है। प्राथमिक और द्वितीयक संयोजकताओं का योग ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "10",
+          "hi": "10"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "12",
+          "hi": "12"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-coordination-compounds_Q251",
+      "difficulty": "Medium",
+      "topic": "Chelate Complexes",
+      "subtopic": "Chelate Ring Count",
+      "question": {
+        "en": "How many 5-membered chelate rings are formed in an octahedral complex containing 3 ethylenediamine (en) ligand(s) for a calibrated electrochemical cell?",
+        "hi": "एक अंशांकित विद्युत-रासायनिक सेल के लिए 3 एथिलीनडाइऐमीन (en) लिगैंड युक्त अष्टफलकीय संकुल में कितने 5-सदस्यीय कीलेट वलय बनते हैं?"
+      },
+      "options": [
+        {
+          "en": "3 ring(s)",
+          "hi": "3 वलय"
+        },
+        {
+          "en": "4 ring(s)",
+          "hi": "4 वलय"
+        },
+        {
+          "en": "6 ring(s)",
+          "hi": "6 वलय"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-coordination-compounds_Q252",
+      "difficulty": "Hard",
+      "topic": "Colligative Assay",
+      "subtopic": "Cryoscopic Van 't Hoff Factor",
+      "question": {
+        "en": "An aqueous 0.3 m solution of a complex yielding 5 ions per formula unit for a calibrated electrochemical cell freezes with Kf = 2.0 K·kg/mol. Find ΔTf.",
+        "hi": "एक अंशांकित विद्युत-रासायनिक सेल के लिए प्रति सूत्र इकाई 5 आयन देने वाले संकुल के 0.3 m विलयन का हिमांक अवनमन ΔTf ज्ञात कीजिए (Kf = 2.0)।"
+      },
+      "options": [
+        {
+          "en": "0.6 K",
+          "hi": "0.6 K"
+        },
+        {
+          "en": "6.0 K",
+          "hi": "6.0 K"
+        },
+        {
+          "en": "3.4 K",
+          "hi": "3.4 K"
+        },
+        {
+          "en": "3.0 K",
+          "hi": "3.0 K"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-coordination-compounds_Q253",
+      "difficulty": "Easy",
+      "topic": "Polydentate Ligands",
+      "subtopic": "EDTA Donor Atoms",
+      "question": {
+        "en": "How many total coordinate donor atoms are provided by 3 hexadentate EDTA⁴⁻ ligand(s) for a calibrated electrochemical cell?",
+        "hi": "एक अंशांकित विद्युत-रासायनिक सेल के लिए 3 षट्दंती EDTA⁴⁻ लिगैंडों द्वारा कुल कितने उपसहसंयोजक दाता परमाणु प्रदान किए जाते हैं?"
+      },
+      "options": [
+        {
+          "en": "18 donor atoms",
+          "hi": "18 दाता परमाणु"
+        },
+        {
+          "en": "12 donor atoms",
+          "hi": "12 दाता परमाणु"
+        },
+        {
+          "en": "6 donor atoms",
+          "hi": "6 दाता परमाणु"
+        },
+        {
+          "en": "20 donor atoms",
+          "hi": "20 दाता परमाणु"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-coordination-compounds_Q254",
+      "difficulty": "Medium",
+      "topic": "Crystal Field Theory",
+      "subtopic": "Spin-State Criterion",
+      "question": {
+        "en": "For an octahedral d⁶ ion for a calibrated electrochemical cell with Δ₀ = 25000 cm⁻¹ and pairing energy P = 12000 cm⁻¹, predict the ground spin state.",
+        "hi": "एक अंशांकित विद्युत-रासायनिक सेल के लिए Δ₀ = 25000 cm⁻¹ और युग्मन ऊर्जा P = 12000 cm⁻¹ वाले अष्टफलकीय d⁶ आयन की चक्रण अवस्था बताइए।"
+      },
+      "options": [
+        {
+          "en": "High-spin (weak-field)",
+          "hi": "उच्च-चक्रण (दुर्बल क्षेत्र)"
+        },
+        {
+          "en": "Low-spin (strong-field)",
+          "hi": "निम्न-चक्रण (प्रबल क्षेत्र)"
+        },
+        {
+          "en": "Diamagnetic square planar",
+          "hi": "प्रतिचुंबकीय वर्ग समतलीय"
+        },
+        {
+          "en": "Paramagnetic tetrahedral",
+          "hi": "अनुचुंबकीय चतुष्फलकीय"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-coordination-compounds_Q255",
+      "difficulty": "Easy",
+      "topic": "Transition Metal Ions",
+      "subtopic": "d-Electron Configuration",
+      "question": {
+        "en": "How many 3d electrons remain in a metal ion M^3+ of atomic number Z = 26 within a thermostated reaction bath?",
+        "hi": "एक ताप-नियंत्रित अभिक्रिया कुंड में परमाणु क्रमांक Z = 26 वाले धातु आयन M^3+ में कितने 3d इलेक्ट्रॉन शेष रहते हैं?"
+      },
+      "options": [
+        {
+          "en": "d^5",
+          "hi": "d^5"
+        },
+        {
+          "en": "d^6",
+          "hi": "d^6"
+        },
+        {
+          "en": "d^4",
+          "hi": "d^4"
+        },
+        {
+          "en": "d^7",
+          "hi": "d^7"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-coordination-compounds_Q256",
+      "difficulty": "Medium",
+      "topic": "Crystal Field Theory",
+      "subtopic": "Tetrahedral Splitting Magnitude",
+      "question": {
+        "en": "An octahedral complex within a thermostated reaction bath shows Δ₀ = 27000 cm⁻¹. Estimate Δ_t for the corresponding tetrahedral complex.",
+        "hi": "एक ताप-नियंत्रित अभिक्रिया कुंड में एक अष्टफलकीय संकुल में Δ₀ = 27000 cm⁻¹ है। संगत चतुष्फलकीय संकुल हेतु Δ_t का अनुमान लगाइए।"
+      },
+      "options": [
+        {
+          "en": "12000 cm⁻¹",
+          "hi": "12000 cm⁻¹"
+        },
+        {
+          "en": "27000 cm⁻¹",
+          "hi": "27000 cm⁻¹"
+        },
+        {
+          "en": "60750 cm⁻¹",
+          "hi": "60750 cm⁻¹"
+        },
+        {
+          "en": "14000 cm⁻¹",
+          "hi": "14000 cm⁻¹"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-coordination-compounds_Q257",
+      "difficulty": "Easy",
+      "topic": "Werner Theory",
+      "subtopic": "Sum of Primary and Secondary Valencies",
+      "question": {
+        "en": "A transition metal complex within a thermostated reaction bath has oxidation state +2 and coordination number 4. Find the sum of primary and secondary valencies.",
+        "hi": "एक ताप-नियंत्रित अभिक्रिया कुंड में एक संक्रमण धातु संकुल में ऑक्सीकरण अवस्था +2 और उपसहसंयोजन संख्या 4 है। प्राथमिक और द्वितीयक संयोजकताओं का योग ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "8",
+          "hi": "8"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-coordination-compounds_Q258",
+      "difficulty": "Medium",
+      "topic": "Chelate Complexes",
+      "subtopic": "Chelate Ring Count",
+      "question": {
+        "en": "How many 5-membered chelate rings are formed in an octahedral complex containing 1 ethylenediamine (en) ligand(s) within a thermostated reaction bath?",
+        "hi": "एक ताप-नियंत्रित अभिक्रिया कुंड में 1 एथिलीनडाइऐमीन (en) लिगैंड युक्त अष्टफलकीय संकुल में कितने 5-सदस्यीय कीलेट वलय बनते हैं?"
+      },
+      "options": [
+        {
+          "en": "2 ring(s)",
+          "hi": "2 वलय"
+        },
+        {
+          "en": "6 ring(s)",
+          "hi": "6 वलय"
+        },
+        {
+          "en": "1 ring(s)",
+          "hi": "1 वलय"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-coordination-compounds_Q259",
+      "difficulty": "Hard",
+      "topic": "Colligative Assay",
+      "subtopic": "Cryoscopic Van 't Hoff Factor",
+      "question": {
+        "en": "An aqueous 0.1 m solution of a complex yielding 2 ions per formula unit within a thermostated reaction bath freezes with Kf = 2.0 K·kg/mol. Find ΔTf.",
+        "hi": "एक ताप-नियंत्रित अभिक्रिया कुंड में प्रति सूत्र इकाई 2 आयन देने वाले संकुल के 0.1 m विलयन का हिमांक अवनमन ΔTf ज्ञात कीजिए (Kf = 2.0)।"
+      },
+      "options": [
+        {
+          "en": "0.4 K",
+          "hi": "0.4 K"
+        },
+        {
+          "en": "0.2 K",
+          "hi": "0.2 K"
+        },
+        {
+          "en": "0.8 K",
+          "hi": "0.8 K"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-coordination-compounds_Q260",
+      "difficulty": "Easy",
+      "topic": "Polydentate Ligands",
+      "subtopic": "EDTA Donor Atoms",
+      "question": {
+        "en": "How many total coordinate donor atoms are provided by 1 hexadentate EDTA⁴⁻ ligand(s) within a thermostated reaction bath?",
+        "hi": "एक ताप-नियंत्रित अभिक्रिया कुंड में 1 षट्दंती EDTA⁴⁻ लिगैंडों द्वारा कुल कितने उपसहसंयोजक दाता परमाणु प्रदान किए जाते हैं?"
+      },
+      "options": [
+        {
+          "en": "4 donor atoms",
+          "hi": "4 दाता परमाणु"
+        },
+        {
+          "en": "2 donor atoms",
+          "hi": "2 दाता परमाणु"
+        },
+        {
+          "en": "8 donor atoms",
+          "hi": "8 दाता परमाणु"
+        },
+        {
+          "en": "6 donor atoms",
+          "hi": "6 दाता परमाणु"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-coordination-compounds_Q261",
+      "difficulty": "Medium",
+      "topic": "Crystal Field Theory",
+      "subtopic": "Spin-State Criterion",
+      "question": {
+        "en": "For an octahedral d⁶ ion within a thermostated reaction bath with Δ₀ = 15000 cm⁻¹ and pairing energy P = 18000 cm⁻¹, predict the ground spin state.",
+        "hi": "एक ताप-नियंत्रित अभिक्रिया कुंड में Δ₀ = 15000 cm⁻¹ और युग्मन ऊर्जा P = 18000 cm⁻¹ वाले अष्टफलकीय d⁶ आयन की चक्रण अवस्था बताइए।"
+      },
+      "options": [
+        {
+          "en": "Low-spin (strong-field)",
+          "hi": "निम्न-चक्रण (प्रबल क्षेत्र)"
+        },
+        {
+          "en": "Diamagnetic square planar",
+          "hi": "प्रतिचुंबकीय वर्ग समतलीय"
+        },
+        {
+          "en": "Paramagnetic tetrahedral",
+          "hi": "अनुचुंबकीय चतुष्फलकीय"
+        },
+        {
+          "en": "High-spin (weak-field)",
+          "hi": "उच्च-चक्रण (दुर्बल क्षेत्र)"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-coordination-compounds_Q262",
+      "difficulty": "Easy",
+      "topic": "Transition Metal Ions",
+      "subtopic": "d-Electron Configuration",
+      "question": {
+        "en": "How many 3d electrons remain in a metal ion M^3+ of atomic number Z = 27 in a pure crystalline salt sample?",
+        "hi": "एक शुद्ध क्रिस्टलीय लवण नमूने में परमाणु क्रमांक Z = 27 वाले धातु आयन M^3+ में कितने 3d इलेक्ट्रॉन शेष रहते हैं?"
+      },
+      "options": [
+        {
+          "en": "d^7",
+          "hi": "d^7"
+        },
+        {
+          "en": "d^5",
+          "hi": "d^5"
+        },
+        {
+          "en": "d^6",
+          "hi": "d^6"
+        },
+        {
+          "en": "d^8",
+          "hi": "d^8"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-coordination-compounds_Q263",
+      "difficulty": "Medium",
+      "topic": "Crystal Field Theory",
+      "subtopic": "Tetrahedral Splitting Magnitude",
+      "question": {
+        "en": "An octahedral complex in a pure crystalline salt sample shows Δ₀ = 36000 cm⁻¹. Estimate Δ_t for the corresponding tetrahedral complex.",
+        "hi": "एक शुद्ध क्रिस्टलीय लवण नमूने में एक अष्टफलकीय संकुल में Δ₀ = 36000 cm⁻¹ है। संगत चतुष्फलकीय संकुल हेतु Δ_t का अनुमान लगाइए।"
+      },
+      "options": [
+        {
+          "en": "16000 cm⁻¹",
+          "hi": "16000 cm⁻¹"
+        },
+        {
+          "en": "36000 cm⁻¹",
+          "hi": "36000 cm⁻¹"
+        },
+        {
+          "en": "81000 cm⁻¹",
+          "hi": "81000 cm⁻¹"
+        },
+        {
+          "en": "18000 cm⁻¹",
+          "hi": "18000 cm⁻¹"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-coordination-compounds_Q264",
+      "difficulty": "Easy",
+      "topic": "Werner Theory",
+      "subtopic": "Sum of Primary and Secondary Valencies",
+      "question": {
+        "en": "A transition metal complex in a pure crystalline salt sample has oxidation state +3 and coordination number 6. Find the sum of primary and secondary valencies.",
+        "hi": "एक शुद्ध क्रिस्टलीय लवण नमूने में एक संक्रमण धातु संकुल में ऑक्सीकरण अवस्था +3 और उपसहसंयोजन संख्या 6 है। प्राथमिक और द्वितीयक संयोजकताओं का योग ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "9",
+          "hi": "9"
+        },
+        {
+          "en": "11",
+          "hi": "11"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-coordination-compounds_Q265",
+      "difficulty": "Medium",
+      "topic": "Chelate Complexes",
+      "subtopic": "Chelate Ring Count",
+      "question": {
+        "en": "How many 5-membered chelate rings are formed in an octahedral complex containing 2 ethylenediamine (en) ligand(s) in a pure crystalline salt sample?",
+        "hi": "एक शुद्ध क्रिस्टलीय लवण नमूने में 2 एथिलीनडाइऐमीन (en) लिगैंड युक्त अष्टफलकीय संकुल में कितने 5-सदस्यीय कीलेट वलय बनते हैं?"
+      },
+      "options": [
+        {
+          "en": "2 ring(s)",
+          "hi": "2 वलय"
+        },
+        {
+          "en": "3 ring(s)",
+          "hi": "3 वलय"
+        },
+        {
+          "en": "4 ring(s)",
+          "hi": "4 वलय"
+        },
+        {
+          "en": "6 ring(s)",
+          "hi": "6 वलय"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-coordination-compounds_Q266",
+      "difficulty": "Hard",
+      "topic": "Colligative Assay",
+      "subtopic": "Cryoscopic Van 't Hoff Factor",
+      "question": {
+        "en": "An aqueous 0.1 m solution of a complex yielding 3 ions per formula unit in a pure crystalline salt sample freezes with Kf = 2.0 K·kg/mol. Find ΔTf.",
+        "hi": "एक शुद्ध क्रिस्टलीय लवण नमूने में प्रति सूत्र इकाई 3 आयन देने वाले संकुल के 0.1 m विलयन का हिमांक अवनमन ΔTf ज्ञात कीजिए (Kf = 2.0)।"
+      },
+      "options": [
+        {
+          "en": "0.6 K",
+          "hi": "0.6 K"
+        },
+        {
+          "en": "0.2 K",
+          "hi": "0.2 K"
+        },
+        {
+          "en": "1.2 K",
+          "hi": "1.2 K"
+        },
+        {
+          "en": "1.0 K",
+          "hi": "1.0 K"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-coordination-compounds_Q267",
+      "difficulty": "Easy",
+      "topic": "Polydentate Ligands",
+      "subtopic": "EDTA Donor Atoms",
+      "question": {
+        "en": "How many total coordinate donor atoms are provided by 2 hexadentate EDTA⁴⁻ ligand(s) in a pure crystalline salt sample?",
+        "hi": "एक शुद्ध क्रिस्टलीय लवण नमूने में 2 षट्दंती EDTA⁴⁻ लिगैंडों द्वारा कुल कितने उपसहसंयोजक दाता परमाणु प्रदान किए जाते हैं?"
+      },
+      "options": [
+        {
+          "en": "8 donor atoms",
+          "hi": "8 दाता परमाणु"
+        },
+        {
+          "en": "4 donor atoms",
+          "hi": "4 दाता परमाणु"
+        },
+        {
+          "en": "14 donor atoms",
+          "hi": "14 दाता परमाणु"
+        },
+        {
+          "en": "12 donor atoms",
+          "hi": "12 दाता परमाणु"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-coordination-compounds_Q268",
+      "difficulty": "Easy",
+      "topic": "Chelation",
+      "subtopic": "Chelate Effect Thermodynamics",
+      "question": {
+        "en": "Why are complexes with polydentate chelating ligands (like [Ni(en)₃]²⁺) much more stable than analogous monodentate complexes ([Ni(NH₃)₆]²⁺)?",
+        "hi": "पॉलीदंती कीलेटिंग लिगैंड वाले संकुल ([Ni(en)₃]²⁺) समान एकदंती संकुलों ([Ni(NH₃)₆]²⁺) की तुलना में अधिक स्थायी क्यों होते हैं?"
+      },
+      "options": [
+        {
+          "en": "Chelating ligands eliminate crystal field splitting completely",
+          "hi": "कीलेटिंग लिगैंड क्रिस्टल क्षेत्र विपाटन को पूर्णतः समाप्त कर देते हैं"
+        },
+        {
+          "en": "Replacing monodentate ligands with chelates increases the number of free particles, giving a large positive ΔS°",
+          "hi": "एकदंती लिगैंडों को कीलेट से बदलने पर मुक्त कणों की संख्या बढ़ती है, जिससे ΔS° अत्यधिक धनात्मक होता है"
+        },
+        {
+          "en": "Chelation makes ΔH° strongly positive",
+          "hi": "कीलेशन से ΔH° अत्यधिक धनात्मक हो जाता है"
+        },
+        {
+          "en": "Monodentate NH₃ cannot form σ-bonds with Ni²⁺",
+          "hi": "एकदंती NH₃, Ni²⁺ के साथ σ-बंध नहीं बना सकता"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-coordination-compounds_Q269",
+      "difficulty": "Easy",
+      "topic": "Transition Metal Ions",
+      "subtopic": "d-Electron Configuration",
+      "question": {
+        "en": "How many 3d electrons remain in a metal ion M^3+ of atomic number Z = 28 during a qualitative reagent test?",
+        "hi": "एक गुणात्मक अभिकर्मक परीक्षण के दौरान परमाणु क्रमांक Z = 28 वाले धातु आयन M^3+ में कितने 3d इलेक्ट्रॉन शेष रहते हैं?"
+      },
+      "options": [
+        {
+          "en": "d^7",
+          "hi": "d^7"
+        },
+        {
+          "en": "d^8",
+          "hi": "d^8"
+        },
+        {
+          "en": "d^6",
+          "hi": "d^6"
+        },
+        {
+          "en": "d^9",
+          "hi": "d^9"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-coordination-compounds_Q270",
+      "difficulty": "Medium",
+      "topic": "Crystal Field Theory",
+      "subtopic": "Tetrahedral Splitting Magnitude",
+      "question": {
+        "en": "An octahedral complex during a qualitative reagent test shows Δ₀ = 45000 cm⁻¹. Estimate Δ_t for the corresponding tetrahedral complex.",
+        "hi": "एक गुणात्मक अभिकर्मक परीक्षण के दौरान एक अष्टफलकीय संकुल में Δ₀ = 45000 cm⁻¹ है। संगत चतुष्फलकीय संकुल हेतु Δ_t का अनुमान लगाइए।"
+      },
+      "options": [
+        {
+          "en": "45000 cm⁻¹",
+          "hi": "45000 cm⁻¹"
+        },
+        {
+          "en": "101250 cm⁻¹",
+          "hi": "101250 cm⁻¹"
+        },
+        {
+          "en": "20000 cm⁻¹",
+          "hi": "20000 cm⁻¹"
+        },
+        {
+          "en": "22000 cm⁻¹",
+          "hi": "22000 cm⁻¹"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-coordination-compounds_Q271",
+      "difficulty": "Easy",
+      "topic": "Werner Theory",
+      "subtopic": "Sum of Primary and Secondary Valencies",
+      "question": {
+        "en": "A transition metal complex during a qualitative reagent test has oxidation state +4 and coordination number 4. Find the sum of primary and secondary valencies.",
+        "hi": "एक गुणात्मक अभिकर्मक परीक्षण के दौरान एक संक्रमण धातु संकुल में ऑक्सीकरण अवस्था +4 और उपसहसंयोजन संख्या 4 है। प्राथमिक और द्वितीयक संयोजकताओं का योग ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "8",
+          "hi": "8"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "10",
+          "hi": "10"
+        },
+        {
+          "en": "7",
+          "hi": "7"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-coordination-compounds_Q272",
+      "difficulty": "Medium",
+      "topic": "Chelate Complexes",
+      "subtopic": "Chelate Ring Count",
+      "question": {
+        "en": "How many 5-membered chelate rings are formed in an octahedral complex containing 3 ethylenediamine (en) ligand(s) during a qualitative reagent test?",
+        "hi": "एक गुणात्मक अभिकर्मक परीक्षण के दौरान 3 एथिलीनडाइऐमीन (en) लिगैंड युक्त अष्टफलकीय संकुल में कितने 5-सदस्यीय कीलेट वलय बनते हैं?"
+      },
+      "options": [
+        {
+          "en": "3 ring(s)",
+          "hi": "3 वलय"
+        },
+        {
+          "en": "4 ring(s)",
+          "hi": "4 वलय"
+        },
+        {
+          "en": "6 ring(s)",
+          "hi": "6 वलय"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-coordination-compounds_Q273",
+      "difficulty": "Hard",
+      "topic": "Colligative Assay",
+      "subtopic": "Cryoscopic Van 't Hoff Factor",
+      "question": {
+        "en": "An aqueous 0.1 m solution of a complex yielding 4 ions per formula unit during a qualitative reagent test freezes with Kf = 2.0 K·kg/mol. Find ΔTf.",
+        "hi": "एक गुणात्मक अभिकर्मक परीक्षण के दौरान प्रति सूत्र इकाई 4 आयन देने वाले संकुल के 0.1 m विलयन का हिमांक अवनमन ΔTf ज्ञात कीजिए (Kf = 2.0)।"
+      },
+      "options": [
+        {
+          "en": "0.8 K",
+          "hi": "0.8 K"
+        },
+        {
+          "en": "0.2 K",
+          "hi": "0.2 K"
+        },
+        {
+          "en": "1.6 K",
+          "hi": "1.6 K"
+        },
+        {
+          "en": "1.2 K",
+          "hi": "1.2 K"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-coordination-compounds_Q274",
+      "difficulty": "Easy",
+      "topic": "Polydentate Ligands",
+      "subtopic": "EDTA Donor Atoms",
+      "question": {
+        "en": "How many total coordinate donor atoms are provided by 3 hexadentate EDTA⁴⁻ ligand(s) during a qualitative reagent test?",
+        "hi": "एक गुणात्मक अभिकर्मक परीक्षण के दौरान 3 षट्दंती EDTA⁴⁻ लिगैंडों द्वारा कुल कितने उपसहसंयोजक दाता परमाणु प्रदान किए जाते हैं?"
+      },
+      "options": [
+        {
+          "en": "12 donor atoms",
+          "hi": "12 दाता परमाणु"
+        },
+        {
+          "en": "6 donor atoms",
+          "hi": "6 दाता परमाणु"
+        },
+        {
+          "en": "18 donor atoms",
+          "hi": "18 दाता परमाणु"
+        },
+        {
+          "en": "20 donor atoms",
+          "hi": "20 दाता परमाणु"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-coordination-compounds_Q275",
+      "difficulty": "Medium",
+      "topic": "Crystal Field Theory",
+      "subtopic": "Spin-State Criterion",
+      "question": {
+        "en": "For an octahedral d⁶ ion during a qualitative reagent test with Δ₀ = 19000 cm⁻¹ and pairing energy P = 18000 cm⁻¹, predict the ground spin state.",
+        "hi": "एक गुणात्मक अभिकर्मक परीक्षण के दौरान Δ₀ = 19000 cm⁻¹ और युग्मन ऊर्जा P = 18000 cm⁻¹ वाले अष्टफलकीय d⁶ आयन की चक्रण अवस्था बताइए।"
+      },
+      "options": [
+        {
+          "en": "High-spin (weak-field)",
+          "hi": "उच्च-चक्रण (दुर्बल क्षेत्र)"
+        },
+        {
+          "en": "Diamagnetic square planar",
+          "hi": "प्रतिचुंबकीय वर्ग समतलीय"
+        },
+        {
+          "en": "Paramagnetic tetrahedral",
+          "hi": "अनुचुंबकीय चतुष्फलकीय"
+        },
+        {
+          "en": "Low-spin (strong-field)",
+          "hi": "निम्न-चक्रण (प्रबल क्षेत्र)"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-coordination-compounds_Q276",
+      "difficulty": "Easy",
+      "topic": "Transition Metal Ions",
+      "subtopic": "d-Electron Configuration",
+      "question": {
+        "en": "How many 3d electrons remain in a metal ion M^3+ of atomic number Z = 29 for an anhydrous organic mixture?",
+        "hi": "एक निर्जल कार्बनिक मिश्रण के लिए परमाणु क्रमांक Z = 29 वाले धातु आयन M^3+ में कितने 3d इलेक्ट्रॉन शेष रहते हैं?"
+      },
+      "options": [
+        {
+          "en": "d^8",
+          "hi": "d^8"
+        },
+        {
+          "en": "d^9",
+          "hi": "d^9"
+        },
+        {
+          "en": "d^7",
+          "hi": "d^7"
+        },
+        {
+          "en": "d^10",
+          "hi": "d^10"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-coordination-compounds_Q277",
+      "difficulty": "Medium",
+      "topic": "Crystal Field Theory",
+      "subtopic": "Tetrahedral Splitting Magnitude",
+      "question": {
+        "en": "An octahedral complex for an anhydrous organic mixture shows Δ₀ = 9000 cm⁻¹. Estimate Δ_t for the corresponding tetrahedral complex.",
+        "hi": "एक निर्जल कार्बनिक मिश्रण के लिए एक अष्टफलकीय संकुल में Δ₀ = 9000 cm⁻¹ है। संगत चतुष्फलकीय संकुल हेतु Δ_t का अनुमान लगाइए।"
+      },
+      "options": [
+        {
+          "en": "9000 cm⁻¹",
+          "hi": "9000 cm⁻¹"
+        },
+        {
+          "en": "20250 cm⁻¹",
+          "hi": "20250 cm⁻¹"
+        },
+        {
+          "en": "6000 cm⁻¹",
+          "hi": "6000 cm⁻¹"
+        },
+        {
+          "en": "4000 cm⁻¹",
+          "hi": "4000 cm⁻¹"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-coordination-compounds_Q278",
+      "difficulty": "Easy",
+      "topic": "Werner Theory",
+      "subtopic": "Sum of Primary and Secondary Valencies",
+      "question": {
+        "en": "A transition metal complex for an anhydrous organic mixture has oxidation state +2 and coordination number 6. Find the sum of primary and secondary valencies.",
+        "hi": "एक निर्जल कार्बनिक मिश्रण के लिए एक संक्रमण धातु संकुल में ऑक्सीकरण अवस्था +2 और उपसहसंयोजन संख्या 6 है। प्राथमिक और द्वितीयक संयोजकताओं का योग ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "8",
+          "hi": "8"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "10",
+          "hi": "10"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-coordination-compounds_Q279",
+      "difficulty": "Medium",
+      "topic": "Chelate Complexes",
+      "subtopic": "Chelate Ring Count",
+      "question": {
+        "en": "How many 5-membered chelate rings are formed in an octahedral complex containing 1 ethylenediamine (en) ligand(s) for an anhydrous organic mixture?",
+        "hi": "एक निर्जल कार्बनिक मिश्रण के लिए 1 एथिलीनडाइऐमीन (en) लिगैंड युक्त अष्टफलकीय संकुल में कितने 5-सदस्यीय कीलेट वलय बनते हैं?"
+      },
+      "options": [
+        {
+          "en": "2 ring(s)",
+          "hi": "2 वलय"
+        },
+        {
+          "en": "6 ring(s)",
+          "hi": "6 वलय"
+        },
+        {
+          "en": "1 ring(s)",
+          "hi": "1 वलय"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-coordination-compounds_Q280",
+      "difficulty": "Hard",
+      "topic": "Colligative Assay",
+      "subtopic": "Cryoscopic Van 't Hoff Factor",
+      "question": {
+        "en": "An aqueous 0.1 m solution of a complex yielding 5 ions per formula unit for an anhydrous organic mixture freezes with Kf = 2.0 K·kg/mol. Find ΔTf.",
+        "hi": "एक निर्जल कार्बनिक मिश्रण के लिए प्रति सूत्र इकाई 5 आयन देने वाले संकुल के 0.1 m विलयन का हिमांक अवनमन ΔTf ज्ञात कीजिए (Kf = 2.0)।"
+      },
+      "options": [
+        {
+          "en": "0.2 K",
+          "hi": "0.2 K"
+        },
+        {
+          "en": "2.0 K",
+          "hi": "2.0 K"
+        },
+        {
+          "en": "1.0 K",
+          "hi": "1.0 K"
+        },
+        {
+          "en": "1.4 K",
+          "hi": "1.4 K"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-coordination-compounds_Q281",
+      "difficulty": "Easy",
+      "topic": "Polydentate Ligands",
+      "subtopic": "EDTA Donor Atoms",
+      "question": {
+        "en": "How many total coordinate donor atoms are provided by 1 hexadentate EDTA⁴⁻ ligand(s) for an anhydrous organic mixture?",
+        "hi": "एक निर्जल कार्बनिक मिश्रण के लिए 1 षट्दंती EDTA⁴⁻ लिगैंडों द्वारा कुल कितने उपसहसंयोजक दाता परमाणु प्रदान किए जाते हैं?"
+      },
+      "options": [
+        {
+          "en": "4 donor atoms",
+          "hi": "4 दाता परमाणु"
+        },
+        {
+          "en": "6 donor atoms",
+          "hi": "6 दाता परमाणु"
+        },
+        {
+          "en": "2 donor atoms",
+          "hi": "2 दाता परमाणु"
+        },
+        {
+          "en": "8 donor atoms",
+          "hi": "8 दाता परमाणु"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-coordination-compounds_Q282",
+      "difficulty": "Medium",
+      "topic": "Crystal Field Theory",
+      "subtopic": "Spin-State Criterion",
+      "question": {
+        "en": "For an octahedral d⁶ ion for an anhydrous organic mixture with Δ₀ = 21000 cm⁻¹ and pairing energy P = 12000 cm⁻¹, predict the ground spin state.",
+        "hi": "एक निर्जल कार्बनिक मिश्रण के लिए Δ₀ = 21000 cm⁻¹ और युग्मन ऊर्जा P = 12000 cm⁻¹ वाले अष्टफलकीय d⁶ आयन की चक्रण अवस्था बताइए।"
+      },
+      "options": [
+        {
+          "en": "Low-spin (strong-field)",
+          "hi": "निम्न-चक्रण (प्रबल क्षेत्र)"
+        },
+        {
+          "en": "High-spin (weak-field)",
+          "hi": "उच्च-चक्रण (दुर्बल क्षेत्र)"
+        },
+        {
+          "en": "Diamagnetic square planar",
+          "hi": "प्रतिचुंबकीय वर्ग समतलीय"
+        },
+        {
+          "en": "Paramagnetic tetrahedral",
+          "hi": "अनुचुंबकीय चतुष्फलकीय"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-coordination-compounds_Q283",
+      "difficulty": "Easy",
+      "topic": "Transition Metal Ions",
+      "subtopic": "d-Electron Configuration",
+      "question": {
+        "en": "How many 3d electrons remain in a metal ion M^2+ of atomic number Z = 22 in a high-purity solvent system?",
+        "hi": "एक उच्च-शुद्धता विलायक तंत्र में परमाणु क्रमांक Z = 22 वाले धातु आयन M^2+ में कितने 3d इलेक्ट्रॉन शेष रहते हैं?"
+      },
+      "options": [
+        {
+          "en": "d^2",
+          "hi": "d^2"
+        },
+        {
+          "en": "d^3",
+          "hi": "d^3"
+        },
+        {
+          "en": "d^1",
+          "hi": "d^1"
+        },
+        {
+          "en": "d^4",
+          "hi": "d^4"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-coordination-compounds_Q284",
+      "difficulty": "Medium",
+      "topic": "Crystal Field Theory",
+      "subtopic": "Tetrahedral Splitting Magnitude",
+      "question": {
+        "en": "An octahedral complex in a high-purity solvent system shows Δ₀ = 18000 cm⁻¹. Estimate Δ_t for the corresponding tetrahedral complex.",
+        "hi": "एक उच्च-शुद्धता विलायक तंत्र में एक अष्टफलकीय संकुल में Δ₀ = 18000 cm⁻¹ है। संगत चतुष्फलकीय संकुल हेतु Δ_t का अनुमान लगाइए।"
+      },
+      "options": [
+        {
+          "en": "8000 cm⁻¹",
+          "hi": "8000 cm⁻¹"
+        },
+        {
+          "en": "18000 cm⁻¹",
+          "hi": "18000 cm⁻¹"
+        },
+        {
+          "en": "40500 cm⁻¹",
+          "hi": "40500 cm⁻¹"
+        },
+        {
+          "en": "10000 cm⁻¹",
+          "hi": "10000 cm⁻¹"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-coordination-compounds_Q285",
+      "difficulty": "Easy",
+      "topic": "Werner Theory",
+      "subtopic": "Sum of Primary and Secondary Valencies",
+      "question": {
+        "en": "A transition metal complex in a high-purity solvent system has oxidation state +3 and coordination number 4. Find the sum of primary and secondary valencies.",
+        "hi": "एक उच्च-शुद्धता विलायक तंत्र में एक संक्रमण धातु संकुल में ऑक्सीकरण अवस्था +3 और उपसहसंयोजन संख्या 4 है। प्राथमिक और द्वितीयक संयोजकताओं का योग ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "9",
+          "hi": "9"
+        },
+        {
+          "en": "7",
+          "hi": "7"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-coordination-compounds_Q286",
+      "difficulty": "Medium",
+      "topic": "Chelate Complexes",
+      "subtopic": "Chelate Ring Count",
+      "question": {
+        "en": "How many 5-membered chelate rings are formed in an octahedral complex containing 2 ethylenediamine (en) ligand(s) in a high-purity solvent system?",
+        "hi": "एक उच्च-शुद्धता विलायक तंत्र में 2 एथिलीनडाइऐमीन (en) लिगैंड युक्त अष्टफलकीय संकुल में कितने 5-सदस्यीय कीलेट वलय बनते हैं?"
+      },
+      "options": [
+        {
+          "en": "2 ring(s)",
+          "hi": "2 वलय"
+        },
+        {
+          "en": "3 ring(s)",
+          "hi": "3 वलय"
+        },
+        {
+          "en": "4 ring(s)",
+          "hi": "4 वलय"
+        },
+        {
+          "en": "6 ring(s)",
+          "hi": "6 वलय"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-coordination-compounds_Q287",
+      "difficulty": "Hard",
+      "topic": "Colligative Assay",
+      "subtopic": "Cryoscopic Van 't Hoff Factor",
+      "question": {
+        "en": "An aqueous 0.2 m solution of a complex yielding 2 ions per formula unit in a high-purity solvent system freezes with Kf = 2.0 K·kg/mol. Find ΔTf.",
+        "hi": "एक उच्च-शुद्धता विलायक तंत्र में प्रति सूत्र इकाई 2 आयन देने वाले संकुल के 0.2 m विलयन का हिमांक अवनमन ΔTf ज्ञात कीजिए (Kf = 2.0)।"
+      },
+      "options": [
+        {
+          "en": "0.4 K",
+          "hi": "0.4 K"
+        },
+        {
+          "en": "1.6 K",
+          "hi": "1.6 K"
+        },
+        {
+          "en": "1.2 K",
+          "hi": "1.2 K"
+        },
+        {
+          "en": "0.8 K",
+          "hi": "0.8 K"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-coordination-compounds_Q288",
+      "difficulty": "Easy",
+      "topic": "Polydentate Ligands",
+      "subtopic": "EDTA Donor Atoms",
+      "question": {
+        "en": "How many total coordinate donor atoms are provided by 2 hexadentate EDTA⁴⁻ ligand(s) in a high-purity solvent system?",
+        "hi": "एक उच्च-शुद्धता विलायक तंत्र में 2 षट्दंती EDTA⁴⁻ लिगैंडों द्वारा कुल कितने उपसहसंयोजक दाता परमाणु प्रदान किए जाते हैं?"
+      },
+      "options": [
+        {
+          "en": "8 donor atoms",
+          "hi": "8 दाता परमाणु"
+        },
+        {
+          "en": "4 donor atoms",
+          "hi": "4 दाता परमाणु"
+        },
+        {
+          "en": "12 donor atoms",
+          "hi": "12 दाता परमाणु"
+        },
+        {
+          "en": "14 donor atoms",
+          "hi": "14 दाता परमाणु"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-coordination-compounds_Q289",
+      "difficulty": "Medium",
+      "topic": "Crystal Field Theory",
+      "subtopic": "Spin-State Criterion",
+      "question": {
+        "en": "For an octahedral d⁶ ion in a high-purity solvent system with Δ₀ = 23000 cm⁻¹ and pairing energy P = 18000 cm⁻¹, predict the ground spin state.",
+        "hi": "एक उच्च-शुद्धता विलायक तंत्र में Δ₀ = 23000 cm⁻¹ और युग्मन ऊर्जा P = 18000 cm⁻¹ वाले अष्टफलकीय d⁶ आयन की चक्रण अवस्था बताइए।"
+      },
+      "options": [
+        {
+          "en": "High-spin (weak-field)",
+          "hi": "उच्च-चक्रण (दुर्बल क्षेत्र)"
+        },
+        {
+          "en": "Low-spin (strong-field)",
+          "hi": "निम्न-चक्रण (प्रबल क्षेत्र)"
+        },
+        {
+          "en": "Diamagnetic square planar",
+          "hi": "प्रतिचुंबकीय वर्ग समतलीय"
+        },
+        {
+          "en": "Paramagnetic tetrahedral",
+          "hi": "अनुचुंबकीय चतुष्फलकीय"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-coordination-compounds_Q290",
+      "difficulty": "Easy",
+      "topic": "Transition Metal Ions",
+      "subtopic": "d-Electron Configuration",
+      "question": {
+        "en": "How many 3d electrons remain in a metal ion M^2+ of atomic number Z = 23 during a catalytic conversion run?",
+        "hi": "एक उत्प्रेरकीय रूपांतरण परीक्षण के दौरान परमाणु क्रमांक Z = 23 वाले धातु आयन M^2+ में कितने 3d इलेक्ट्रॉन शेष रहते हैं?"
+      },
+      "options": [
+        {
+          "en": "d^4",
+          "hi": "d^4"
+        },
+        {
+          "en": "d^2",
+          "hi": "d^2"
+        },
+        {
+          "en": "d^3",
+          "hi": "d^3"
+        },
+        {
+          "en": "d^5",
+          "hi": "d^5"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-coordination-compounds_Q291",
+      "difficulty": "Medium",
+      "topic": "Crystal Field Theory",
+      "subtopic": "Tetrahedral Splitting Magnitude",
+      "question": {
+        "en": "An octahedral complex during a catalytic conversion run shows Δ₀ = 27000 cm⁻¹. Estimate Δ_t for the corresponding tetrahedral complex.",
+        "hi": "एक उत्प्रेरकीय रूपांतरण परीक्षण के दौरान एक अष्टफलकीय संकुल में Δ₀ = 27000 cm⁻¹ है। संगत चतुष्फलकीय संकुल हेतु Δ_t का अनुमान लगाइए।"
+      },
+      "options": [
+        {
+          "en": "12000 cm⁻¹",
+          "hi": "12000 cm⁻¹"
+        },
+        {
+          "en": "27000 cm⁻¹",
+          "hi": "27000 cm⁻¹"
+        },
+        {
+          "en": "60750 cm⁻¹",
+          "hi": "60750 cm⁻¹"
+        },
+        {
+          "en": "14000 cm⁻¹",
+          "hi": "14000 cm⁻¹"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-coordination-compounds_Q292",
+      "difficulty": "Pro Max",
+      "topic": "Organometallics",
+      "subtopic": "18-Electron Rule",
+      "question": {
+        "en": "Which neutral mononuclear metal carbonyl obeys the 18-electron rule without forming a metal–metal dimer?",
+        "hi": "कौन सा उदासीन एककेंद्रकीय धातु कार्बोनिल धातु–धातु द्विअणुक बनाए बिना 18-इलेक्ट्रॉन नियम का पालन करता है?"
+      },
+      "options": [
+        {
+          "en": "Mn(CO)₅ (17 e⁻)",
+          "hi": "Mn(CO)₅ (17 e⁻)"
+        },
+        {
+          "en": "Co(CO)₄ (17 e⁻)",
+          "hi": "Co(CO)₄ (17 e⁻)"
+        },
+        {
+          "en": "V(CO)₆ (17 e⁻)",
+          "hi": "V(CO)₆ (17 e⁻)"
+        },
+        {
+          "en": "Fe(CO)₅ (8 valence e⁻ from Fe + 5 × 2 e⁻ from CO = 18 e⁻)",
+          "hi": "Fe(CO)₅ (Fe के 8 संयोजी e⁻ + 5 × 2 e⁻ CO से = 18 e⁻)"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-coordination-compounds_Q293",
+      "difficulty": "Easy",
+      "topic": "Transition Metal Ions",
+      "subtopic": "d-Electron Configuration",
+      "question": {
+        "en": "How many 3d electrons remain in a metal ion M^2+ of atomic number Z = 24 within a vacuum distillation unit?",
+        "hi": "एक निर्वात आसवन इकाई में परमाणु क्रमांक Z = 24 वाले धातु आयन M^2+ में कितने 3d इलेक्ट्रॉन शेष रहते हैं?"
+      },
+      "options": [
+        {
+          "en": "d^4",
+          "hi": "d^4"
+        },
+        {
+          "en": "d^5",
+          "hi": "d^5"
+        },
+        {
+          "en": "d^3",
+          "hi": "d^3"
+        },
+        {
+          "en": "d^6",
+          "hi": "d^6"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-coordination-compounds_Q294",
+      "difficulty": "Medium",
+      "topic": "Crystal Field Theory",
+      "subtopic": "Tetrahedral Splitting Magnitude",
+      "question": {
+        "en": "An octahedral complex within a vacuum distillation unit shows Δ₀ = 36000 cm⁻¹. Estimate Δ_t for the corresponding tetrahedral complex.",
+        "hi": "एक निर्वात आसवन इकाई में एक अष्टफलकीय संकुल में Δ₀ = 36000 cm⁻¹ है। संगत चतुष्फलकीय संकुल हेतु Δ_t का अनुमान लगाइए।"
+      },
+      "options": [
+        {
+          "en": "16000 cm⁻¹",
+          "hi": "16000 cm⁻¹"
+        },
+        {
+          "en": "36000 cm⁻¹",
+          "hi": "36000 cm⁻¹"
+        },
+        {
+          "en": "81000 cm⁻¹",
+          "hi": "81000 cm⁻¹"
+        },
+        {
+          "en": "18000 cm⁻¹",
+          "hi": "18000 cm⁻¹"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-coordination-compounds_Q295",
+      "difficulty": "Easy",
+      "topic": "Werner Theory",
+      "subtopic": "Sum of Primary and Secondary Valencies",
+      "question": {
+        "en": "A transition metal complex within a vacuum distillation unit has oxidation state +2 and coordination number 4. Find the sum of primary and secondary valencies.",
+        "hi": "एक निर्वात आसवन इकाई में एक संक्रमण धातु संकुल में ऑक्सीकरण अवस्था +2 और उपसहसंयोजन संख्या 4 है। प्राथमिक और द्वितीयक संयोजकताओं का योग ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "8",
+          "hi": "8"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-coordination-compounds_Q296",
+      "difficulty": "Medium",
+      "topic": "Chelate Complexes",
+      "subtopic": "Chelate Ring Count",
+      "question": {
+        "en": "How many 5-membered chelate rings are formed in an octahedral complex containing 1 ethylenediamine (en) ligand(s) within a vacuum distillation unit?",
+        "hi": "एक निर्वात आसवन इकाई में 1 एथिलीनडाइऐमीन (en) लिगैंड युक्त अष्टफलकीय संकुल में कितने 5-सदस्यीय कीलेट वलय बनते हैं?"
+      },
+      "options": [
+        {
+          "en": "1 ring(s)",
+          "hi": "1 वलय"
+        },
+        {
+          "en": "2 ring(s)",
+          "hi": "2 वलय"
+        },
+        {
+          "en": "6 ring(s)",
+          "hi": "6 वलय"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-coordination-compounds_Q297",
+      "difficulty": "Hard",
+      "topic": "Colligative Assay",
+      "subtopic": "Cryoscopic Van 't Hoff Factor",
+      "question": {
+        "en": "An aqueous 0.2 m solution of a complex yielding 4 ions per formula unit within a vacuum distillation unit freezes with Kf = 2.0 K·kg/mol. Find ΔTf.",
+        "hi": "एक निर्वात आसवन इकाई में प्रति सूत्र इकाई 4 आयन देने वाले संकुल के 0.2 m विलयन का हिमांक अवनमन ΔTf ज्ञात कीजिए (Kf = 2.0)।"
+      },
+      "options": [
+        {
+          "en": "0.4 K",
+          "hi": "0.4 K"
+        },
+        {
+          "en": "3.2 K",
+          "hi": "3.2 K"
+        },
+        {
+          "en": "1.6 K",
+          "hi": "1.6 K"
+        },
+        {
+          "en": "2.0 K",
+          "hi": "2.0 K"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-coordination-compounds_Q298",
+      "difficulty": "Easy",
+      "topic": "Polydentate Ligands",
+      "subtopic": "EDTA Donor Atoms",
+      "question": {
+        "en": "How many total coordinate donor atoms are provided by 1 hexadentate EDTA⁴⁻ ligand(s) within a vacuum distillation unit?",
+        "hi": "एक निर्वात आसवन इकाई में 1 षट्दंती EDTA⁴⁻ लिगैंडों द्वारा कुल कितने उपसहसंयोजक दाता परमाणु प्रदान किए जाते हैं?"
+      },
+      "options": [
+        {
+          "en": "4 donor atoms",
+          "hi": "4 दाता परमाणु"
+        },
+        {
+          "en": "2 donor atoms",
+          "hi": "2 दाता परमाणु"
+        },
+        {
+          "en": "6 donor atoms",
+          "hi": "6 दाता परमाणु"
+        },
+        {
+          "en": "8 donor atoms",
+          "hi": "8 दाता परमाणु"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-coordination-compounds_Q299",
+      "difficulty": "Medium",
+      "topic": "Crystal Field Theory",
+      "subtopic": "Spin-State Criterion",
+      "question": {
+        "en": "For an octahedral d⁶ ion within a vacuum distillation unit with Δ₀ = 15000 cm⁻¹ and pairing energy P = 18000 cm⁻¹, predict the ground spin state.",
+        "hi": "एक निर्वात आसवन इकाई में Δ₀ = 15000 cm⁻¹ और युग्मन ऊर्जा P = 18000 cm⁻¹ वाले अष्टफलकीय d⁶ आयन की चक्रण अवस्था बताइए।"
+      },
+      "options": [
+        {
+          "en": "Low-spin (strong-field)",
+          "hi": "निम्न-चक्रण (प्रबल क्षेत्र)"
+        },
+        {
+          "en": "Diamagnetic square planar",
+          "hi": "प्रतिचुंबकीय वर्ग समतलीय"
+        },
+        {
+          "en": "High-spin (weak-field)",
+          "hi": "उच्च-चक्रण (दुर्बल क्षेत्र)"
+        },
+        {
+          "en": "Paramagnetic tetrahedral",
+          "hi": "अनुचुंबकीय चतुष्फलकीय"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-coordination-compounds_Q300",
+      "difficulty": "Easy",
+      "topic": "Transition Metal Ions",
+      "subtopic": "d-Electron Configuration",
+      "question": {
+        "en": "How many 3d electrons remain in a metal ion M^2+ of atomic number Z = 25 for a standard molarity assay?",
+        "hi": "एक मानक मोलरता परीक्षण के लिए परमाणु क्रमांक Z = 25 वाले धातु आयन M^2+ में कितने 3d इलेक्ट्रॉन शेष रहते हैं?"
+      },
+      "options": [
+        {
+          "en": "d^6",
+          "hi": "d^6"
+        },
+        {
+          "en": "d^4",
+          "hi": "d^4"
+        },
+        {
+          "en": "d^7",
+          "hi": "d^7"
+        },
+        {
+          "en": "d^5",
+          "hi": "d^5"
+        }
+      ]
+    }
+  ],
+  "answerKeys": {
+    "chemistry-coordination-compounds_Q001": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "EAN = Z − O.S. + 2×C.N. = 26 − 2 + 2×6 = 36.",
+        "hi": "EAN = Z − ऑक्सीकरण अवस्था + 2×उपसहसंयोजन संख्या = 26 − 2 + 2×6 = 36।"
+      },
+      "steps": {
+        "en": [
+          "O.S. = +2, C.N. = 6.",
+          "EAN = 36."
+        ],
+        "hi": [
+          "ऑक्सीकरण अवस्था = +2, C.N. = 6।",
+          "EAN = 36।"
+        ]
+      }
+    },
+    "chemistry-coordination-compounds_Q002": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Applying VBT/CFT to [Ni(CN)₄]²⁻ gives dsp², square planar, diamagnetic.",
+        "hi": "VBT/CFT के अनुसार [Ni(CN)₄]²⁻ के लिए सही उत्तर dsp², square planar, diamagnetic है।"
+      },
+      "steps": {
+        "en": [
+          "Determine metal oxidation state and ligand field strength.",
+          "Result: dsp², square planar, diamagnetic."
+        ],
+        "hi": [
+          "धातु की ऑक्सीकरण अवस्था और लिगैंड की प्रबलता देखें।",
+          "उत्तर: dsp², square planar, diamagnetic।"
+        ]
+      }
+    },
+    "chemistry-coordination-compounds_Q003": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "NO₂⁻ can bind through either N (nitro) or O (nitrito), causing linkage isomerism.",
+        "hi": "NO₂⁻ नाइट्रोजन या ऑक्सीजन दोनों से उपसहसंयोजित हो सकता है, जिससे बंधनी समावयवता उत्पन्न होती है।"
+      },
+      "steps": {
+        "en": [
+          "NO₂⁻ can bind through either N (nitro) or O (nitrito), causing linkage isomerism."
+        ],
+        "hi": [
+          "NO₂⁻ नाइट्रोजन या ऑक्सीजन दोनों से उपसहसंयोजित हो सकता है, जिससे बंधनी समावयवता उत्पन्न होती है।"
+        ]
+      }
+    },
+    "chemistry-coordination-compounds_Q004": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Replacing multiple monodentate ligands with one polydentate ligand increases total particle count in solution, making ΔS positive and ΔG more negative.",
+        "hi": "अनेक एकदंती लिगैंडों को एक बहुदंती लिगैंड से बदलने पर स्वतंत्र कणों की संख्या व एन्ट्रॉपी बढ़ती है, जिससे संकुल अधिक स्थायी होता है।"
+      },
+      "steps": {
+        "en": [
+          "Replacing multiple monodentate ligands with one polydentate ligand increases total particle count in solution, making ΔS positive and ΔG more negative."
+        ],
+        "hi": [
+          "अनेक एकदंती लिगैंडों को एक बहुदंती लिगैंड से बदलने पर स्वतंत्र कणों की संख्या व एन्ट्रॉपी बढ़ती है, जिससे संकुल अधिक स्थायी होता है।"
+        ]
+      }
+    },
+    "chemistry-coordination-compounds_Q005": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Tetrahedral geometry has 4 ligands instead of 6 and non-axial orbital approach, reducing splitting to Δt = (4/9)Δo.",
+        "hi": "चतुष्फलकीय ज्यामिति में 4 लिगैंड और अक्षों से दूर अभिविन्यास होने से Δt ≈ (4/9)Δo होता है।"
+      },
+      "steps": {
+        "en": [
+          "Tetrahedral geometry has 4 ligands instead of 6 and non-axial orbital approach, reducing splitting to Δt = (4/9)Δo."
+        ],
+        "hi": [
+          "चतुष्फलकीय ज्यामिति में 4 लिगैंड और अक्षों से दूर अभिविन्यास होने से Δt ≈ (4/9)Δo होता है।"
+        ]
+      }
+    },
+    "chemistry-coordination-compounds_Q006": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "In a tetrahedron, every vertex is adjacent to every other vertex, so no cis/trans distinction exists.",
+        "hi": "चतुष्फलक में सभी चार स्थितियाँ एक-दूसरे के सापेक्ष समान कोण (109.5°) पर होती हैं, अतः सिस-ट्रांस भेद नहीं बनता।"
+      },
+      "steps": {
+        "en": [
+          "In a tetrahedron, every vertex is adjacent to every other vertex, so no cis/trans distinction exists."
+        ],
+        "hi": [
+          "चतुष्फलक में सभी चार स्थितियाँ एक-दूसरे के सापेक्ष समान कोण (109.5°) पर होती हैं, अतः सिस-ट्रांस भेद नहीं बनता।"
+        ]
+      }
+    },
+    "chemistry-coordination-compounds_Q007": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Populating CO's antibonding π* orbital lowers the C–O bond order while increasing M–C double-bond character.",
+        "hi": "CO के प्रतिआबंधी π* कक्षक में इलेक्ट्रॉन जाने से C–O बंध क्रम घटता है और M–C बंध क्रम बढ़ता है।"
+      },
+      "steps": {
+        "en": [
+          "Populating CO's antibonding π* orbital lowers the C–O bond order while increasing M–C double-bond character."
+        ],
+        "hi": [
+          "CO के प्रतिआबंधी π* कक्षक में इलेक्ट्रॉन जाने से C–O बंध क्रम घटता है और M–C बंध क्रम बढ़ता है।"
+        ]
+      }
+    },
+    "chemistry-coordination-compounds_Q008": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Asymmetric occupation of the σ-antibonding e_g orbitals (e_g¹ or e_g³) causes strong axial distortion along the z-axis.",
+        "hi": "σ-प्रतिआबंधी e_g कक्षकों में असमान इलेक्ट्रॉन (e_g¹ या e_g³) होने पर सबसे प्रबल जॉन-टेलर विरूपण होता है।"
+      },
+      "steps": {
+        "en": [
+          "Asymmetric occupation of the σ-antibonding e_g orbitals (e_g¹ or e_g³) causes strong axial distortion along the z-axis."
+        ],
+        "hi": [
+          "σ-प्रतिआबंधी e_g कक्षकों में असमान इलेक्ट्रॉन (e_g¹ या e_g³) होने पर सबसे प्रबल जॉन-टेलर विरूपण होता है।"
+        ]
+      }
+    },
+    "chemistry-coordination-compounds_Q009": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Balancing ligand charges (NH₃, H₂O, CO = 0; Cl⁻, CN⁻, F⁻ = −1) gives Co = +3 in [Co(NH₃)₆]Cl₃.",
+        "hi": "लिगैंड आवेशों को संतुलित करने पर [Co(NH₃)₆]Cl₃ में Co की ऑक्सीकरण अवस्था +3 प्राप्त होती है।"
+      },
+      "steps": {
+        "en": [
+          "Balancing ligand charges (NH₃, H₂O, CO = 0; Cl⁻, CN⁻, F⁻ = −1) gives Co = +3 in [Co(NH₃)₆]Cl₃."
+        ],
+        "hi": [
+          "लिगैंड आवेशों को संतुलित करने पर [Co(NH₃)₆]Cl₃ में Co की ऑक्सीकरण अवस्था +3 प्राप्त होती है।"
+        ]
+      }
+    },
+    "chemistry-coordination-compounds_Q010": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Using μ = √[n(n+2)] BM with n = 3 gives √(15) ≈ 0 BM.",
+        "hi": "μ = √[n(n+2)] BM में n = 3 रखने पर 0 BM प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Using μ = √[n(n+2)] BM with n = 3 gives √(15) ≈ 0 BM."
+        ],
+        "hi": [
+          "μ = √[n(n+2)] BM में n = 3 रखने पर 0 BM प्राप्त होता है।"
+        ]
+      }
+    },
+    "chemistry-coordination-compounds_Q011": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Balancing ligand charges (NH₃, H₂O, CO = 0; Cl⁻, CN⁻, F⁻ = −1) gives Pt = +2 in [Pt(NH₃)₂Cl₂].",
+        "hi": "लिगैंड आवेशों को संतुलित करने पर [Pt(NH₃)₂Cl₂] में Pt की ऑक्सीकरण अवस्था +2 प्राप्त होती है।"
+      },
+      "steps": {
+        "en": [
+          "Balancing ligand charges (NH₃, H₂O, CO = 0; Cl⁻, CN⁻, F⁻ = −1) gives Pt = +2 in [Pt(NH₃)₂Cl₂]."
+        ],
+        "hi": [
+          "लिगैंड आवेशों को संतुलित करने पर [Pt(NH₃)₂Cl₂] में Pt की ऑक्सीकरण अवस्था +2 प्राप्त होती है।"
+        ]
+      }
+    },
+    "chemistry-coordination-compounds_Q012": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Using μ = √[n(n+2)] BM with n = 0 gives √(0) ≈ 0 BM.",
+        "hi": "μ = √[n(n+2)] BM में n = 0 रखने पर 0 BM प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Using μ = √[n(n+2)] BM with n = 0 gives √(0) ≈ 0 BM."
+        ],
+        "hi": [
+          "μ = √[n(n+2)] BM में n = 0 रखने पर 0 BM प्राप्त होता है।"
+        ]
+      }
+    },
+    "chemistry-coordination-compounds_Q013": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Balancing ligand charges (NH₃, H₂O, CO = 0; Cl⁻, CN⁻, F⁻ = −1) gives Fe = +2 in K₄[Fe(CN)₆].",
+        "hi": "लिगैंड आवेशों को संतुलित करने पर K₄[Fe(CN)₆] में Fe की ऑक्सीकरण अवस्था +2 प्राप्त होती है।"
+      },
+      "steps": {
+        "en": [
+          "Balancing ligand charges (NH₃, H₂O, CO = 0; Cl⁻, CN⁻, F⁻ = −1) gives Fe = +2 in K₄[Fe(CN)₆]."
+        ],
+        "hi": [
+          "लिगैंड आवेशों को संतुलित करने पर K₄[Fe(CN)₆] में Fe की ऑक्सीकरण अवस्था +2 प्राप्त होती है।"
+        ]
+      }
+    },
+    "chemistry-coordination-compounds_Q014": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Using μ = √[n(n+2)] BM with n = 0 gives √(0) ≈ 0 BM.",
+        "hi": "μ = √[n(n+2)] BM में n = 0 रखने पर 0 BM प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Using μ = √[n(n+2)] BM with n = 0 gives √(0) ≈ 0 BM."
+        ],
+        "hi": [
+          "μ = √[n(n+2)] BM में n = 0 रखने पर 0 BM प्राप्त होता है।"
+        ]
+      }
+    },
+    "chemistry-coordination-compounds_Q015": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Balancing ligand charges (NH₃, H₂O, CO = 0; Cl⁻, CN⁻, F⁻ = −1) gives Fe = +3 in K₃[Fe(CN)₆].",
+        "hi": "लिगैंड आवेशों को संतुलित करने पर K₃[Fe(CN)₆] में Fe की ऑक्सीकरण अवस्था +3 प्राप्त होती है।"
+      },
+      "steps": {
+        "en": [
+          "Balancing ligand charges (NH₃, H₂O, CO = 0; Cl⁻, CN⁻, F⁻ = −1) gives Fe = +3 in K₃[Fe(CN)₆]."
+        ],
+        "hi": [
+          "लिगैंड आवेशों को संतुलित करने पर K₃[Fe(CN)₆] में Fe की ऑक्सीकरण अवस्था +3 प्राप्त होती है।"
+        ]
+      }
+    },
+    "chemistry-coordination-compounds_Q016": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Using μ = √[n(n+2)] BM with n = 1 gives √(3) ≈ 1.73 BM.",
+        "hi": "μ = √[n(n+2)] BM में n = 1 रखने पर 1.73 BM प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Using μ = √[n(n+2)] BM with n = 1 gives √(3) ≈ 1.73 BM."
+        ],
+        "hi": [
+          "μ = √[n(n+2)] BM में n = 1 रखने पर 1.73 BM प्राप्त होता है।"
+        ]
+      }
+    },
+    "chemistry-coordination-compounds_Q017": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Balancing ligand charges (NH₃, H₂O, CO = 0; Cl⁻, CN⁻, F⁻ = −1) gives Ni = 0 in [Ni(CO)₄].",
+        "hi": "लिगैंड आवेशों को संतुलित करने पर [Ni(CO)₄] में Ni की ऑक्सीकरण अवस्था 0 प्राप्त होती है।"
+      },
+      "steps": {
+        "en": [
+          "Balancing ligand charges (NH₃, H₂O, CO = 0; Cl⁻, CN⁻, F⁻ = −1) gives Ni = 0 in [Ni(CO)₄]."
+        ],
+        "hi": [
+          "लिगैंड आवेशों को संतुलित करने पर [Ni(CO)₄] में Ni की ऑक्सीकरण अवस्था 0 प्राप्त होती है।"
+        ]
+      }
+    },
+    "chemistry-coordination-compounds_Q018": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Using μ = √[n(n+2)] BM with n = 0 gives √(0) ≈ 0 BM.",
+        "hi": "μ = √[n(n+2)] BM में n = 0 रखने पर 0 BM प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Using μ = √[n(n+2)] BM with n = 0 gives √(0) ≈ 0 BM."
+        ],
+        "hi": [
+          "μ = √[n(n+2)] BM में n = 0 रखने पर 0 BM प्राप्त होता है।"
+        ]
+      }
+    },
+    "chemistry-coordination-compounds_Q019": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Balancing ligand charges (NH₃, H₂O, CO = 0; Cl⁻, CN⁻, F⁻ = −1) gives Ni = +2 in [NiCl₄]²⁻.",
+        "hi": "लिगैंड आवेशों को संतुलित करने पर [NiCl₄]²⁻ में Ni की ऑक्सीकरण अवस्था +2 प्राप्त होती है।"
+      },
+      "steps": {
+        "en": [
+          "Balancing ligand charges (NH₃, H₂O, CO = 0; Cl⁻, CN⁻, F⁻ = −1) gives Ni = +2 in [NiCl₄]²⁻."
+        ],
+        "hi": [
+          "लिगैंड आवेशों को संतुलित करने पर [NiCl₄]²⁻ में Ni की ऑक्सीकरण अवस्था +2 प्राप्त होती है।"
+        ]
+      }
+    },
+    "chemistry-coordination-compounds_Q020": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Using μ = √[n(n+2)] BM with n = 2 gives √(8) ≈ 2.83 BM.",
+        "hi": "μ = √[n(n+2)] BM में n = 2 रखने पर 2.83 BM प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Using μ = √[n(n+2)] BM with n = 2 gives √(8) ≈ 2.83 BM."
+        ],
+        "hi": [
+          "μ = √[n(n+2)] BM में n = 2 रखने पर 2.83 BM प्राप्त होता है।"
+        ]
+      }
+    },
+    "chemistry-coordination-compounds_Q021": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Balancing ligand charges (NH₃, H₂O, CO = 0; Cl⁻, CN⁻, F⁻ = −1) gives Fe = +3 in [Fe(H₂O)₆]³⁺.",
+        "hi": "लिगैंड आवेशों को संतुलित करने पर [Fe(H₂O)₆]³⁺ में Fe की ऑक्सीकरण अवस्था +3 प्राप्त होती है।"
+      },
+      "steps": {
+        "en": [
+          "Balancing ligand charges (NH₃, H₂O, CO = 0; Cl⁻, CN⁻, F⁻ = −1) gives Fe = +3 in [Fe(H₂O)₆]³⁺."
+        ],
+        "hi": [
+          "लिगैंड आवेशों को संतुलित करने पर [Fe(H₂O)₆]³⁺ में Fe की ऑक्सीकरण अवस्था +3 प्राप्त होती है।"
+        ]
+      }
+    },
+    "chemistry-coordination-compounds_Q022": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Using μ = √[n(n+2)] BM with n = 5 gives √(35) ≈ 5.92 BM.",
+        "hi": "μ = √[n(n+2)] BM में n = 5 रखने पर 5.92 BM प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Using μ = √[n(n+2)] BM with n = 5 gives √(35) ≈ 5.92 BM."
+        ],
+        "hi": [
+          "μ = √[n(n+2)] BM में n = 5 रखने पर 5.92 BM प्राप्त होता है।"
+        ]
+      }
+    },
+    "chemistry-coordination-compounds_Q023": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Balancing ligand charges (NH₃, H₂O, CO = 0; Cl⁻, CN⁻, F⁻ = −1) gives Cr = +3 in [Cr(NH₃)₆]³⁺.",
+        "hi": "लिगैंड आवेशों को संतुलित करने पर [Cr(NH₃)₆]³⁺ में Cr की ऑक्सीकरण अवस्था +3 प्राप्त होती है।"
+      },
+      "steps": {
+        "en": [
+          "Balancing ligand charges (NH₃, H₂O, CO = 0; Cl⁻, CN⁻, F⁻ = −1) gives Cr = +3 in [Cr(NH₃)₆]³⁺."
+        ],
+        "hi": [
+          "लिगैंड आवेशों को संतुलित करने पर [Cr(NH₃)₆]³⁺ में Cr की ऑक्सीकरण अवस्था +3 प्राप्त होती है।"
+        ]
+      }
+    },
+    "chemistry-coordination-compounds_Q024": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Using μ = √[n(n+2)] BM with n = 3 gives √(15) ≈ 3.87 BM.",
+        "hi": "μ = √[n(n+2)] BM में n = 3 रखने पर 3.87 BM प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Using μ = √[n(n+2)] BM with n = 3 gives √(15) ≈ 3.87 BM."
+        ],
+        "hi": [
+          "μ = √[n(n+2)] BM में n = 3 रखने पर 3.87 BM प्राप्त होता है।"
+        ]
+      }
+    },
+    "chemistry-coordination-compounds_Q025": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Balancing ligand charges (NH₃, H₂O, CO = 0; Cl⁻, CN⁻, F⁻ = −1) gives Co = +3 in [CoF₆]³⁻.",
+        "hi": "लिगैंड आवेशों को संतुलित करने पर [CoF₆]³⁻ में Co की ऑक्सीकरण अवस्था +3 प्राप्त होती है।"
+      },
+      "steps": {
+        "en": [
+          "Balancing ligand charges (NH₃, H₂O, CO = 0; Cl⁻, CN⁻, F⁻ = −1) gives Co = +3 in [CoF₆]³⁻."
+        ],
+        "hi": [
+          "लिगैंड आवेशों को संतुलित करने पर [CoF₆]³⁻ में Co की ऑक्सीकरण अवस्था +3 प्राप्त होती है।"
+        ]
+      }
+    },
+    "chemistry-coordination-compounds_Q026": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Using μ = √[n(n+2)] BM with n = 4 gives √(24) ≈ 4.90 BM.",
+        "hi": "μ = √[n(n+2)] BM में n = 4 रखने पर 4.90 BM प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Using μ = √[n(n+2)] BM with n = 4 gives √(24) ≈ 4.90 BM."
+        ],
+        "hi": [
+          "μ = √[n(n+2)] BM में n = 4 रखने पर 4.90 BM प्राप्त होता है।"
+        ]
+      }
+    },
+    "chemistry-coordination-compounds_Q027": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Balancing ligand charges (NH₃, H₂O, CO = 0; Cl⁻, CN⁻, F⁻ = −1) gives Mn = +2 in [Mn(H₂O)₆]²⁺.",
+        "hi": "लिगैंड आवेशों को संतुलित करने पर [Mn(H₂O)₆]²⁺ में Mn की ऑक्सीकरण अवस्था +2 प्राप्त होती है।"
+      },
+      "steps": {
+        "en": [
+          "Balancing ligand charges (NH₃, H₂O, CO = 0; Cl⁻, CN⁻, F⁻ = −1) gives Mn = +2 in [Mn(H₂O)₆]²⁺."
+        ],
+        "hi": [
+          "लिगैंड आवेशों को संतुलित करने पर [Mn(H₂O)₆]²⁺ में Mn की ऑक्सीकरण अवस्था +2 प्राप्त होती है।"
+        ]
+      }
+    },
+    "chemistry-coordination-compounds_Q028": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Using μ = √[n(n+2)] BM with n = 5 gives √(35) ≈ 5.92 BM.",
+        "hi": "μ = √[n(n+2)] BM में n = 5 रखने पर 5.92 BM प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Using μ = √[n(n+2)] BM with n = 5 gives √(35) ≈ 5.92 BM."
+        ],
+        "hi": [
+          "μ = √[n(n+2)] BM में n = 5 रखने पर 5.92 BM प्राप्त होता है।"
+        ]
+      }
+    },
+    "chemistry-coordination-compounds_Q029": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Spin-only moment μ = √[n(n+2)] = √[1(1+2)] = √3 BM.",
+        "hi": "केवल-चक्रण आघूर्ण μ = √[n(n+2)] = √3 BM।"
+      },
+      "steps": {
+        "en": [
+          "Spin-only moment μ = √[n(n+2)] = √[1(1+2)] = √3 BM."
+        ],
+        "hi": [
+          "केवल-चक्रण आघूर्ण μ = √[n(n+2)] = √3 BM।"
+        ]
+      }
+    },
+    "chemistry-coordination-compounds_Q030": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "EAN = Z − oxidation state + 2(CN) = 24 − 2 + 2(6) = 34.",
+        "hi": "EAN = Z − ऑक्सीकरण अवस्था + 2(CN) = 24 − 2 + 12 = 34।"
+      },
+      "steps": {
+        "en": [
+          "EAN = Z − oxidation state + 2(CN) = 24 − 2 + 2(6) = 34."
+        ],
+        "hi": [
+          "EAN = Z − ऑक्सीकरण अवस्था + 2(CN) = 24 − 2 + 12 = 34।"
+        ]
+      }
+    },
+    "chemistry-coordination-compounds_Q031": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Only counter-ion Cl⁻ outside the coordination sphere precipitates: 1 × 3 = 3 mol AgCl.",
+        "hi": "केवल उपसहसंयोजन मंडल के बाहर के 3 Cl⁻ आयन अवक्षेपित होते हैं, अतः 3 मोल AgCl बनेगा।"
+      },
+      "steps": {
+        "en": [
+          "Only counter-ion Cl⁻ outside the coordination sphere precipitates: 1 × 3 = 3 mol AgCl."
+        ],
+        "hi": [
+          "केवल उपसहसंयोजन मंडल के बाहर के 3 Cl⁻ आयन अवक्षेपित होते हैं, अतः 3 मोल AgCl बनेगा।"
+        ]
+      }
+    },
+    "chemistry-coordination-compounds_Q032": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Configuration is t₂g^3 e_g^0, so CFSE = (−0.4×3 + 0.6×0)Δ₀ = −1.2 Δ₀.",
+        "hi": "विन्यास t₂g^3 e_g^0 होने से CFSE = (−0.4×3 + 0.6×0)Δ₀ = −1.2 Δ₀।"
+      },
+      "steps": {
+        "en": [
+          "Configuration is t₂g^3 e_g^0, so CFSE = (−0.4×3 + 0.6×0)Δ₀ = −1.2 Δ₀."
+        ],
+        "hi": [
+          "विन्यास t₂g^3 e_g^0 होने से CFSE = (−0.4×3 + 0.6×0)Δ₀ = −1.2 Δ₀।"
+        ]
+      }
+    },
+    "chemistry-coordination-compounds_Q033": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Wavelength λ = 1/ν̄ = 10⁷ / 10000 nm = 1000 nm.",
+        "hi": "तरंगदैर्ध्य λ = 10⁷ / 10000 = 1000 nm।"
+      },
+      "steps": {
+        "en": [
+          "Wavelength λ = 1/ν̄ = 10⁷ / 10000 nm = 1000 nm."
+        ],
+        "hi": [
+          "तरंगदैर्ध्य λ = 10⁷ / 10000 = 1000 nm।"
+        ]
+      }
+    },
+    "chemistry-coordination-compounds_Q034": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Accounting for geometrical and optical (non-superimposable mirror image) forms of [Co(en)₂Cl₂]⁺ yields 3 (trans + d/l cis).",
+        "hi": "[Co(en)₂Cl₂]⁺ के ज्यामितीय और प्रकाशिक रूपों को गिनने पर कुल 3 (trans + d/l cis) प्राप्त होते हैं।"
+      },
+      "steps": {
+        "en": [
+          "Accounting for geometrical and optical (non-superimposable mirror image) forms of [Co(en)₂Cl₂]⁺ yields 3 (trans + d/l cis)."
+        ],
+        "hi": [
+          "[Co(en)₂Cl₂]⁺ के ज्यामितीय और प्रकाशिक रूपों को गिनने पर कुल 3 (trans + d/l cis) प्राप्त होते हैं।"
+        ]
+      }
+    },
+    "chemistry-coordination-compounds_Q035": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Each CO donates 2 e⁻: 6 + 2x = 18 ⇒ x = 6.",
+        "hi": "प्रत्येक CO 2 इलेक्ट्रॉन देता है: 6 + 2x = 18 ⇒ x = 6।"
+      },
+      "steps": {
+        "en": [
+          "Each CO donates 2 e⁻: 6 + 2x = 18 ⇒ x = 6."
+        ],
+        "hi": [
+          "प्रत्येक CO 2 इलेक्ट्रॉन देता है: 6 + 2x = 18 ⇒ x = 6।"
+        ]
+      }
+    },
+    "chemistry-coordination-compounds_Q036": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Summing dissociated cations and anions gives 1 + 1 = 2 ions per formula unit.",
+        "hi": "वियोजित धनायनों व ऋणायनों का योग 1 + 1 = 2 आयन है।"
+      },
+      "steps": {
+        "en": [
+          "Summing dissociated cations and anions gives 1 + 1 = 2 ions per formula unit."
+        ],
+        "hi": [
+          "वियोजित धनायनों व ऋणायनों का योग 1 + 1 = 2 आयन है।"
+        ]
+      }
+    },
+    "chemistry-coordination-compounds_Q037": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "1 complex cation + 3 outer-sphere Cl⁻ anions = 4 ions total.",
+        "hi": "1 जटिल धनायन + 3 बाह्य Cl⁻ ऋणायन = कुल 4 आयन।"
+      },
+      "steps": {
+        "en": [
+          "1 complex cation + 3 outer-sphere Cl⁻ anions = 4 ions total."
+        ],
+        "hi": [
+          "1 जटिल धनायन + 3 बाह्य Cl⁻ ऋणायन = कुल 4 आयन।"
+        ]
+      }
+    },
+    "chemistry-coordination-compounds_Q038": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Spin-only moment μ = √[n(n+2)] = √[2(2+2)] = √8 BM.",
+        "hi": "केवल-चक्रण आघूर्ण μ = √[n(n+2)] = √8 BM।"
+      },
+      "steps": {
+        "en": [
+          "Spin-only moment μ = √[n(n+2)] = √[2(2+2)] = √8 BM."
+        ],
+        "hi": [
+          "केवल-चक्रण आघूर्ण μ = √[n(n+2)] = √8 BM।"
+        ]
+      }
+    },
+    "chemistry-coordination-compounds_Q039": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "EAN = Z − oxidation state + 2(CN) = 25 − 2 + 2(4) = 31.",
+        "hi": "EAN = Z − ऑक्सीकरण अवस्था + 2(CN) = 25 − 2 + 8 = 31।"
+      },
+      "steps": {
+        "en": [
+          "EAN = Z − oxidation state + 2(CN) = 25 − 2 + 2(4) = 31."
+        ],
+        "hi": [
+          "EAN = Z − ऑक्सीकरण अवस्था + 2(CN) = 25 − 2 + 8 = 31।"
+        ]
+      }
+    },
+    "chemistry-coordination-compounds_Q040": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Only counter-ion Cl⁻ outside the coordination sphere precipitates: 1 × 2 = 2 mol AgCl.",
+        "hi": "केवल उपसहसंयोजन मंडल के बाहर के 2 Cl⁻ आयन अवक्षेपित होते हैं, अतः 2 मोल AgCl बनेगा।"
+      },
+      "steps": {
+        "en": [
+          "Only counter-ion Cl⁻ outside the coordination sphere precipitates: 1 × 2 = 2 mol AgCl."
+        ],
+        "hi": [
+          "केवल उपसहसंयोजन मंडल के बाहर के 2 Cl⁻ आयन अवक्षेपित होते हैं, अतः 2 मोल AgCl बनेगा।"
+        ]
+      }
+    },
+    "chemistry-coordination-compounds_Q041": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Configuration is t₂g^3 e_g^1, so CFSE = (−0.4×3 + 0.6×1)Δ₀ = −0.6 Δ₀.",
+        "hi": "विन्यास t₂g^3 e_g^1 होने से CFSE = (−0.4×3 + 0.6×1)Δ₀ = −0.6 Δ₀।"
+      },
+      "steps": {
+        "en": [
+          "Configuration is t₂g^3 e_g^1, so CFSE = (−0.4×3 + 0.6×1)Δ₀ = −0.6 Δ₀."
+        ],
+        "hi": [
+          "विन्यास t₂g^3 e_g^1 होने से CFSE = (−0.4×3 + 0.6×1)Δ₀ = −0.6 Δ₀।"
+        ]
+      }
+    },
+    "chemistry-coordination-compounds_Q042": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Each bidentate ligand forms 2 donor bonds, giving CN = 2(2) + 0 = 4.",
+        "hi": "प्रत्येक द्विदंती लिगैंड 2 बंध बनाता है, अतः CN = 2(2) + 0 = 4।"
+      },
+      "steps": {
+        "en": [
+          "Each bidentate ligand forms 2 donor bonds, giving CN = 2(2) + 0 = 4."
+        ],
+        "hi": [
+          "प्रत्येक द्विदंती लिगैंड 2 बंध बनाता है, अतः CN = 2(2) + 0 = 4।"
+        ]
+      }
+    },
+    "chemistry-coordination-compounds_Q043": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Wavelength λ = 1/ν̄ = 10⁷ / 12500 nm = 800 nm.",
+        "hi": "तरंगदैर्ध्य λ = 10⁷ / 12500 = 800 nm।"
+      },
+      "steps": {
+        "en": [
+          "Wavelength λ = 1/ν̄ = 10⁷ / 12500 nm = 800 nm."
+        ],
+        "hi": [
+          "तरंगदैर्ध्य λ = 10⁷ / 12500 = 800 nm।"
+        ]
+      }
+    },
+    "chemistry-coordination-compounds_Q044": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Summing dissociated cations and anions gives 2 + 1 = 3 ions per formula unit.",
+        "hi": "वियोजित धनायनों व ऋणायनों का योग 2 + 1 = 3 आयन है।"
+      },
+      "steps": {
+        "en": [
+          "Summing dissociated cations and anions gives 2 + 1 = 3 ions per formula unit."
+        ],
+        "hi": [
+          "वियोजित धनायनों व ऋणायनों का योग 2 + 1 = 3 आयन है।"
+        ]
+      }
+    },
+    "chemistry-coordination-compounds_Q045": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "1 complex cation + 2 outer-sphere Cl⁻ anions = 3 ions total.",
+        "hi": "1 जटिल धनायन + 2 बाह्य Cl⁻ ऋणायन = कुल 3 आयन।"
+      },
+      "steps": {
+        "en": [
+          "1 complex cation + 2 outer-sphere Cl⁻ anions = 3 ions total."
+        ],
+        "hi": [
+          "1 जटिल धनायन + 2 बाह्य Cl⁻ ऋणायन = कुल 3 आयन।"
+        ]
+      }
+    },
+    "chemistry-coordination-compounds_Q046": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Spin-only moment μ = √[n(n+2)] = √[3(3+2)] = √15 BM.",
+        "hi": "केवल-चक्रण आघूर्ण μ = √[n(n+2)] = √15 BM।"
+      },
+      "steps": {
+        "en": [
+          "Spin-only moment μ = √[n(n+2)] = √[3(3+2)] = √15 BM."
+        ],
+        "hi": [
+          "केवल-चक्रण आघूर्ण μ = √[n(n+2)] = √15 BM।"
+        ]
+      }
+    },
+    "chemistry-coordination-compounds_Q047": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "EAN = Z − oxidation state + 2(CN) = 26 − 2 + 2(6) = 36.",
+        "hi": "EAN = Z − ऑक्सीकरण अवस्था + 2(CN) = 26 − 2 + 12 = 36।"
+      },
+      "steps": {
+        "en": [
+          "EAN = Z − oxidation state + 2(CN) = 26 − 2 + 2(6) = 36."
+        ],
+        "hi": [
+          "EAN = Z − ऑक्सीकरण अवस्था + 2(CN) = 26 − 2 + 12 = 36।"
+        ]
+      }
+    },
+    "chemistry-coordination-compounds_Q048": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Only counter-ion Cl⁻ outside the coordination sphere precipitates: 1 × 1 = 1 mol AgCl.",
+        "hi": "केवल उपसहसंयोजन मंडल के बाहर के 1 Cl⁻ आयन अवक्षेपित होते हैं, अतः 1 मोल AgCl बनेगा।"
+      },
+      "steps": {
+        "en": [
+          "Only counter-ion Cl⁻ outside the coordination sphere precipitates: 1 × 1 = 1 mol AgCl."
+        ],
+        "hi": [
+          "केवल उपसहसंयोजन मंडल के बाहर के 1 Cl⁻ आयन अवक्षेपित होते हैं, अतः 1 मोल AgCl बनेगा।"
+        ]
+      }
+    },
+    "chemistry-coordination-compounds_Q049": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Configuration is t₂g^4 e_g^0, so CFSE = (−0.4×4 + 0.6×0)Δ₀ = −1.6 Δ₀.",
+        "hi": "विन्यास t₂g^4 e_g^0 होने से CFSE = (−0.4×4 + 0.6×0)Δ₀ = −1.6 Δ₀।"
+      },
+      "steps": {
+        "en": [
+          "Configuration is t₂g^4 e_g^0, so CFSE = (−0.4×4 + 0.6×0)Δ₀ = −1.6 Δ₀."
+        ],
+        "hi": [
+          "विन्यास t₂g^4 e_g^0 होने से CFSE = (−0.4×4 + 0.6×0)Δ₀ = −1.6 Δ₀।"
+        ]
+      }
+    },
+    "chemistry-coordination-compounds_Q050": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Each bidentate ligand forms 2 donor bonds, giving CN = 2(3) + 0 = 6.",
+        "hi": "प्रत्येक द्विदंती लिगैंड 2 बंध बनाता है, अतः CN = 2(3) + 0 = 6।"
+      },
+      "steps": {
+        "en": [
+          "Each bidentate ligand forms 2 donor bonds, giving CN = 2(3) + 0 = 6."
+        ],
+        "hi": [
+          "प्रत्येक द्विदंती लिगैंड 2 बंध बनाता है, अतः CN = 2(3) + 0 = 6।"
+        ]
+      }
+    },
+    "chemistry-coordination-compounds_Q051": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Wavelength λ = 1/ν̄ = 10⁷ / 20000 nm = 500 nm.",
+        "hi": "तरंगदैर्ध्य λ = 10⁷ / 20000 = 500 nm।"
+      },
+      "steps": {
+        "en": [
+          "Wavelength λ = 1/ν̄ = 10⁷ / 20000 nm = 500 nm."
+        ],
+        "hi": [
+          "तरंगदैर्ध्य λ = 10⁷ / 20000 = 500 nm।"
+        ]
+      }
+    },
+    "chemistry-coordination-compounds_Q052": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Summing dissociated cations and anions gives 3 + 1 = 4 ions per formula unit.",
+        "hi": "वियोजित धनायनों व ऋणायनों का योग 3 + 1 = 4 आयन है।"
+      },
+      "steps": {
+        "en": [
+          "Summing dissociated cations and anions gives 3 + 1 = 4 ions per formula unit."
+        ],
+        "hi": [
+          "वियोजित धनायनों व ऋणायनों का योग 3 + 1 = 4 आयन है।"
+        ]
+      }
+    },
+    "chemistry-coordination-compounds_Q053": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "1 complex cation + 1 outer-sphere Cl⁻ anions = 2 ions total.",
+        "hi": "1 जटिल धनायन + 1 बाह्य Cl⁻ ऋणायन = कुल 2 आयन।"
+      },
+      "steps": {
+        "en": [
+          "1 complex cation + 1 outer-sphere Cl⁻ anions = 2 ions total."
+        ],
+        "hi": [
+          "1 जटिल धनायन + 1 बाह्य Cl⁻ ऋणायन = कुल 2 आयन।"
+        ]
+      }
+    },
+    "chemistry-coordination-compounds_Q054": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Spin-only moment μ = √[n(n+2)] = √[4(4+2)] = √24 BM.",
+        "hi": "केवल-चक्रण आघूर्ण μ = √[n(n+2)] = √24 BM।"
+      },
+      "steps": {
+        "en": [
+          "Spin-only moment μ = √[n(n+2)] = √[4(4+2)] = √24 BM."
+        ],
+        "hi": [
+          "केवल-चक्रण आघूर्ण μ = √[n(n+2)] = √24 BM।"
+        ]
+      }
+    },
+    "chemistry-coordination-compounds_Q055": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "EAN = Z − oxidation state + 2(CN) = 27 − 2 + 2(4) = 33.",
+        "hi": "EAN = Z − ऑक्सीकरण अवस्था + 2(CN) = 27 − 2 + 8 = 33।"
+      },
+      "steps": {
+        "en": [
+          "EAN = Z − oxidation state + 2(CN) = 27 − 2 + 2(4) = 33."
+        ],
+        "hi": [
+          "EAN = Z − ऑक्सीकरण अवस्था + 2(CN) = 27 − 2 + 8 = 33।"
+        ]
+      }
+    },
+    "chemistry-coordination-compounds_Q056": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Only counter-ion Cl⁻ outside the coordination sphere precipitates: 2 × 3 = 6 mol AgCl.",
+        "hi": "केवल उपसहसंयोजन मंडल के बाहर के 3 Cl⁻ आयन अवक्षेपित होते हैं, अतः 6 मोल AgCl बनेगा।"
+      },
+      "steps": {
+        "en": [
+          "Only counter-ion Cl⁻ outside the coordination sphere precipitates: 2 × 3 = 6 mol AgCl."
+        ],
+        "hi": [
+          "केवल उपसहसंयोजन मंडल के बाहर के 3 Cl⁻ आयन अवक्षेपित होते हैं, अतः 6 मोल AgCl बनेगा।"
+        ]
+      }
+    },
+    "chemistry-coordination-compounds_Q057": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Configuration is t₂g^3 e_g^2, so CFSE = (−0.4×3 + 0.6×2)Δ₀ = 0.0 Δ₀.",
+        "hi": "विन्यास t₂g^3 e_g^2 होने से CFSE = (−0.4×3 + 0.6×2)Δ₀ = 0.0 Δ₀।"
+      },
+      "steps": {
+        "en": [
+          "Configuration is t₂g^3 e_g^2, so CFSE = (−0.4×3 + 0.6×2)Δ₀ = 0.0 Δ₀."
+        ],
+        "hi": [
+          "विन्यास t₂g^3 e_g^2 होने से CFSE = (−0.4×3 + 0.6×2)Δ₀ = 0.0 Δ₀।"
+        ]
+      }
+    },
+    "chemistry-coordination-compounds_Q058": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Each bidentate ligand forms 2 donor bonds, giving CN = 2(1) + 2 = 4.",
+        "hi": "प्रत्येक द्विदंती लिगैंड 2 बंध बनाता है, अतः CN = 2(1) + 2 = 4।"
+      },
+      "steps": {
+        "en": [
+          "Each bidentate ligand forms 2 donor bonds, giving CN = 2(1) + 2 = 4."
+        ],
+        "hi": [
+          "प्रत्येक द्विदंती लिगैंड 2 बंध बनाता है, अतः CN = 2(1) + 2 = 4।"
+        ]
+      }
+    },
+    "chemistry-coordination-compounds_Q059": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Wavelength λ = 1/ν̄ = 10⁷ / 25000 nm = 400 nm.",
+        "hi": "तरंगदैर्ध्य λ = 10⁷ / 25000 = 400 nm।"
+      },
+      "steps": {
+        "en": [
+          "Wavelength λ = 1/ν̄ = 10⁷ / 25000 nm = 400 nm."
+        ],
+        "hi": [
+          "तरंगदैर्ध्य λ = 10⁷ / 25000 = 400 nm।"
+        ]
+      }
+    },
+    "chemistry-coordination-compounds_Q060": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Summing dissociated cations and anions gives 4 + 1 = 5 ions per formula unit.",
+        "hi": "वियोजित धनायनों व ऋणायनों का योग 4 + 1 = 5 आयन है।"
+      },
+      "steps": {
+        "en": [
+          "Summing dissociated cations and anions gives 4 + 1 = 5 ions per formula unit."
+        ],
+        "hi": [
+          "वियोजित धनायनों व ऋणायनों का योग 4 + 1 = 5 आयन है।"
+        ]
+      }
+    },
+    "chemistry-coordination-compounds_Q061": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "1 complex cation + 3 outer-sphere Cl⁻ anions = 4 ions total.",
+        "hi": "1 जटिल धनायन + 3 बाह्य Cl⁻ ऋणायन = कुल 4 आयन।"
+      },
+      "steps": {
+        "en": [
+          "1 complex cation + 3 outer-sphere Cl⁻ anions = 4 ions total."
+        ],
+        "hi": [
+          "1 जटिल धनायन + 3 बाह्य Cl⁻ ऋणायन = कुल 4 आयन।"
+        ]
+      }
+    },
+    "chemistry-coordination-compounds_Q062": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Spin-only moment μ = √[n(n+2)] = √[5(5+2)] = √35 BM.",
+        "hi": "केवल-चक्रण आघूर्ण μ = √[n(n+2)] = √35 BM।"
+      },
+      "steps": {
+        "en": [
+          "Spin-only moment μ = √[n(n+2)] = √[5(5+2)] = √35 BM."
+        ],
+        "hi": [
+          "केवल-चक्रण आघूर्ण μ = √[n(n+2)] = √35 BM।"
+        ]
+      }
+    },
+    "chemistry-coordination-compounds_Q063": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "EAN = Z − oxidation state + 2(CN) = 28 − 2 + 2(6) = 38.",
+        "hi": "EAN = Z − ऑक्सीकरण अवस्था + 2(CN) = 28 − 2 + 12 = 38।"
+      },
+      "steps": {
+        "en": [
+          "EAN = Z − oxidation state + 2(CN) = 28 − 2 + 2(6) = 38."
+        ],
+        "hi": [
+          "EAN = Z − ऑक्सीकरण अवस्था + 2(CN) = 28 − 2 + 12 = 38।"
+        ]
+      }
+    },
+    "chemistry-coordination-compounds_Q064": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Only counter-ion Cl⁻ outside the coordination sphere precipitates: 2 × 2 = 4 mol AgCl.",
+        "hi": "केवल उपसहसंयोजन मंडल के बाहर के 2 Cl⁻ आयन अवक्षेपित होते हैं, अतः 4 मोल AgCl बनेगा।"
+      },
+      "steps": {
+        "en": [
+          "Only counter-ion Cl⁻ outside the coordination sphere precipitates: 2 × 2 = 4 mol AgCl."
+        ],
+        "hi": [
+          "केवल उपसहसंयोजन मंडल के बाहर के 2 Cl⁻ आयन अवक्षेपित होते हैं, अतः 4 मोल AgCl बनेगा।"
+        ]
+      }
+    },
+    "chemistry-coordination-compounds_Q065": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Configuration is t₂g^5 e_g^0, so CFSE = (−0.4×5 + 0.6×0)Δ₀ = −2.0 Δ₀.",
+        "hi": "विन्यास t₂g^5 e_g^0 होने से CFSE = (−0.4×5 + 0.6×0)Δ₀ = −2.0 Δ₀।"
+      },
+      "steps": {
+        "en": [
+          "Configuration is t₂g^5 e_g^0, so CFSE = (−0.4×5 + 0.6×0)Δ₀ = −2.0 Δ₀."
+        ],
+        "hi": [
+          "विन्यास t₂g^5 e_g^0 होने से CFSE = (−0.4×5 + 0.6×0)Δ₀ = −2.0 Δ₀।"
+        ]
+      }
+    },
+    "chemistry-coordination-compounds_Q066": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Each bidentate ligand forms 2 donor bonds, giving CN = 2(2) + 2 = 6.",
+        "hi": "प्रत्येक द्विदंती लिगैंड 2 बंध बनाता है, अतः CN = 2(2) + 2 = 6।"
+      },
+      "steps": {
+        "en": [
+          "Each bidentate ligand forms 2 donor bonds, giving CN = 2(2) + 2 = 6."
+        ],
+        "hi": [
+          "प्रत्येक द्विदंती लिगैंड 2 बंध बनाता है, अतः CN = 2(2) + 2 = 6।"
+        ]
+      }
+    },
+    "chemistry-coordination-compounds_Q067": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Summing dissociated cations and anions gives 1 + 2 = 3 ions per formula unit.",
+        "hi": "वियोजित धनायनों व ऋणायनों का योग 1 + 2 = 3 आयन है।"
+      },
+      "steps": {
+        "en": [
+          "Summing dissociated cations and anions gives 1 + 2 = 3 ions per formula unit."
+        ],
+        "hi": [
+          "वियोजित धनायनों व ऋणायनों का योग 1 + 2 = 3 आयन है।"
+        ]
+      }
+    },
+    "chemistry-coordination-compounds_Q068": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "1 complex cation + 2 outer-sphere Cl⁻ anions = 3 ions total.",
+        "hi": "1 जटिल धनायन + 2 बाह्य Cl⁻ ऋणायन = कुल 3 आयन।"
+      },
+      "steps": {
+        "en": [
+          "1 complex cation + 2 outer-sphere Cl⁻ anions = 3 ions total."
+        ],
+        "hi": [
+          "1 जटिल धनायन + 2 बाह्य Cl⁻ ऋणायन = कुल 3 आयन।"
+        ]
+      }
+    },
+    "chemistry-coordination-compounds_Q069": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Spin-only moment μ = √[n(n+2)] = √[1(1+2)] = √3 BM.",
+        "hi": "केवल-चक्रण आघूर्ण μ = √[n(n+2)] = √3 BM।"
+      },
+      "steps": {
+        "en": [
+          "Spin-only moment μ = √[n(n+2)] = √[1(1+2)] = √3 BM."
+        ],
+        "hi": [
+          "केवल-चक्रण आघूर्ण μ = √[n(n+2)] = √3 BM।"
+        ]
+      }
+    },
+    "chemistry-coordination-compounds_Q070": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "EAN = Z − oxidation state + 2(CN) = 29 − 2 + 2(4) = 35.",
+        "hi": "EAN = Z − ऑक्सीकरण अवस्था + 2(CN) = 29 − 2 + 8 = 35।"
+      },
+      "steps": {
+        "en": [
+          "EAN = Z − oxidation state + 2(CN) = 29 − 2 + 2(4) = 35."
+        ],
+        "hi": [
+          "EAN = Z − ऑक्सीकरण अवस्था + 2(CN) = 29 − 2 + 8 = 35।"
+        ]
+      }
+    },
+    "chemistry-coordination-compounds_Q071": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Only counter-ion Cl⁻ outside the coordination sphere precipitates: 2 × 1 = 2 mol AgCl.",
+        "hi": "केवल उपसहसंयोजन मंडल के बाहर के 1 Cl⁻ आयन अवक्षेपित होते हैं, अतः 2 मोल AgCl बनेगा।"
+      },
+      "steps": {
+        "en": [
+          "Only counter-ion Cl⁻ outside the coordination sphere precipitates: 2 × 1 = 2 mol AgCl."
+        ],
+        "hi": [
+          "केवल उपसहसंयोजन मंडल के बाहर के 1 Cl⁻ आयन अवक्षेपित होते हैं, अतः 2 मोल AgCl बनेगा।"
+        ]
+      }
+    },
+    "chemistry-coordination-compounds_Q072": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Configuration is t₂g^4 e_g^2, so CFSE = (−0.4×4 + 0.6×2)Δ₀ = −0.4 Δ₀.",
+        "hi": "विन्यास t₂g^4 e_g^2 होने से CFSE = (−0.4×4 + 0.6×2)Δ₀ = −0.4 Δ₀।"
+      },
+      "steps": {
+        "en": [
+          "Configuration is t₂g^4 e_g^2, so CFSE = (−0.4×4 + 0.6×2)Δ₀ = −0.4 Δ₀."
+        ],
+        "hi": [
+          "विन्यास t₂g^4 e_g^2 होने से CFSE = (−0.4×4 + 0.6×2)Δ₀ = −0.4 Δ₀।"
+        ]
+      }
+    },
+    "chemistry-coordination-compounds_Q073": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Summing dissociated cations and anions gives 2 + 2 = 4 ions per formula unit.",
+        "hi": "वियोजित धनायनों व ऋणायनों का योग 2 + 2 = 4 आयन है।"
+      },
+      "steps": {
+        "en": [
+          "Summing dissociated cations and anions gives 2 + 2 = 4 ions per formula unit."
+        ],
+        "hi": [
+          "वियोजित धनायनों व ऋणायनों का योग 2 + 2 = 4 आयन है।"
+        ]
+      }
+    },
+    "chemistry-coordination-compounds_Q074": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "1 complex cation + 1 outer-sphere Cl⁻ anions = 2 ions total.",
+        "hi": "1 जटिल धनायन + 1 बाह्य Cl⁻ ऋणायन = कुल 2 आयन।"
+      },
+      "steps": {
+        "en": [
+          "1 complex cation + 1 outer-sphere Cl⁻ anions = 2 ions total."
+        ],
+        "hi": [
+          "1 जटिल धनायन + 1 बाह्य Cl⁻ ऋणायन = कुल 2 आयन।"
+        ]
+      }
+    },
+    "chemistry-coordination-compounds_Q075": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Spin-only moment μ = √[n(n+2)] = √[2(2+2)] = √8 BM.",
+        "hi": "केवल-चक्रण आघूर्ण μ = √[n(n+2)] = √8 BM।"
+      },
+      "steps": {
+        "en": [
+          "Spin-only moment μ = √[n(n+2)] = √[2(2+2)] = √8 BM."
+        ],
+        "hi": [
+          "केवल-चक्रण आघूर्ण μ = √[n(n+2)] = √8 BM।"
+        ]
+      }
+    },
+    "chemistry-coordination-compounds_Q076": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Using CFSE = (−0.4 n_t₂g + 0.6 n_eg)Δ₀ + ΔP for d⁴ high-spin yields -0.6 Δ₀.",
+        "hi": "CFSE = (−0.4 n_t₂g + 0.6 n_eg)Δ₀ + ΔP सूत्र से d⁴ high-spin के लिए -0.6 Δ₀ प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Distribute electrons into t₂g and e_g for d⁴ high-spin.",
+          "CFSE = -0.6 Δ₀."
+        ],
+        "hi": [
+          "d⁴ high-spin के लिए t₂g और e_g में इलेक्ट्रॉन भरें।",
+          "CFSE = -0.6 Δ₀।"
+        ]
+      }
+    },
+    "chemistry-coordination-compounds_Q077": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Symmetry analysis of [Co(en)₂Cl₂]⁺ gives 2 geometrical (cis, trans); cis is optically active (total 3 stereoisomers).",
+        "hi": "[Co(en)₂Cl₂]⁺ के सममिति विश्लेषण से 2 geometrical (cis, trans); cis is optically active (total 3 stereoisomers) प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Check geometrical arrangements and planes/centers of symmetry.",
+          "Count: 2 geometrical (cis, trans); cis is optically active (total 3 stereoisomers)."
+        ],
+        "hi": [
+          "ज्यामितीय और प्रकाशीय सममिति की जाँच करें।",
+          "उत्तर: 2 geometrical (cis, trans); cis is optically active (total 3 stereoisomers)।"
+        ]
+      }
+    },
+    "chemistry-coordination-compounds_Q078": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "EAN = Z − oxidation state + 2(CN) = 24 − 3 + 2(6) = 33.",
+        "hi": "EAN = Z − ऑक्सीकरण अवस्था + 2(CN) = 24 − 3 + 12 = 33।"
+      },
+      "steps": {
+        "en": [
+          "EAN = Z − oxidation state + 2(CN) = 24 − 3 + 2(6) = 33."
+        ],
+        "hi": [
+          "EAN = Z − ऑक्सीकरण अवस्था + 2(CN) = 24 − 3 + 12 = 33।"
+        ]
+      }
+    },
+    "chemistry-coordination-compounds_Q079": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Only counter-ion Cl⁻ outside the coordination sphere precipitates: 3 × 3 = 9 mol AgCl.",
+        "hi": "केवल उपसहसंयोजन मंडल के बाहर के 3 Cl⁻ आयन अवक्षेपित होते हैं, अतः 9 मोल AgCl बनेगा।"
+      },
+      "steps": {
+        "en": [
+          "Only counter-ion Cl⁻ outside the coordination sphere precipitates: 3 × 3 = 9 mol AgCl."
+        ],
+        "hi": [
+          "केवल उपसहसंयोजन मंडल के बाहर के 3 Cl⁻ आयन अवक्षेपित होते हैं, अतः 9 मोल AgCl बनेगा।"
+        ]
+      }
+    },
+    "chemistry-coordination-compounds_Q080": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Configuration is t₂g^6 e_g^0, so CFSE = (−0.4×6 + 0.6×0)Δ₀ = −2.4 Δ₀.",
+        "hi": "विन्यास t₂g^6 e_g^0 होने से CFSE = (−0.4×6 + 0.6×0)Δ₀ = −2.4 Δ₀।"
+      },
+      "steps": {
+        "en": [
+          "Configuration is t₂g^6 e_g^0, so CFSE = (−0.4×6 + 0.6×0)Δ₀ = −2.4 Δ₀."
+        ],
+        "hi": [
+          "विन्यास t₂g^6 e_g^0 होने से CFSE = (−0.4×6 + 0.6×0)Δ₀ = −2.4 Δ₀।"
+        ]
+      }
+    },
+    "chemistry-coordination-compounds_Q081": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Each bidentate ligand forms 2 donor bonds, giving CN = 2(1) + 4 = 6.",
+        "hi": "प्रत्येक द्विदंती लिगैंड 2 बंध बनाता है, अतः CN = 2(1) + 4 = 6।"
+      },
+      "steps": {
+        "en": [
+          "Each bidentate ligand forms 2 donor bonds, giving CN = 2(1) + 4 = 6."
+        ],
+        "hi": [
+          "प्रत्येक द्विदंती लिगैंड 2 बंध बनाता है, अतः CN = 2(1) + 4 = 6।"
+        ]
+      }
+    },
+    "chemistry-coordination-compounds_Q082": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "1 complex cation + 3 outer-sphere Cl⁻ anions = 4 ions total.",
+        "hi": "1 जटिल धनायन + 3 बाह्य Cl⁻ ऋणायन = कुल 4 आयन।"
+      },
+      "steps": {
+        "en": [
+          "1 complex cation + 3 outer-sphere Cl⁻ anions = 4 ions total."
+        ],
+        "hi": [
+          "1 जटिल धनायन + 3 बाह्य Cl⁻ ऋणायन = कुल 4 आयन।"
+        ]
+      }
+    },
+    "chemistry-coordination-compounds_Q083": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Spin-only moment μ = √[n(n+2)] = √[3(3+2)] = √15 BM.",
+        "hi": "केवल-चक्रण आघूर्ण μ = √[n(n+2)] = √15 BM।"
+      },
+      "steps": {
+        "en": [
+          "Spin-only moment μ = √[n(n+2)] = √[3(3+2)] = √15 BM."
+        ],
+        "hi": [
+          "केवल-चक्रण आघूर्ण μ = √[n(n+2)] = √15 BM।"
+        ]
+      }
+    },
+    "chemistry-coordination-compounds_Q084": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "EAN = Z − oxidation state + 2(CN) = 25 − 3 + 2(4) = 30.",
+        "hi": "EAN = Z − ऑक्सीकरण अवस्था + 2(CN) = 25 − 3 + 8 = 30।"
+      },
+      "steps": {
+        "en": [
+          "EAN = Z − oxidation state + 2(CN) = 25 − 3 + 2(4) = 30."
+        ],
+        "hi": [
+          "EAN = Z − ऑक्सीकरण अवस्था + 2(CN) = 25 − 3 + 8 = 30।"
+        ]
+      }
+    },
+    "chemistry-coordination-compounds_Q085": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Only counter-ion Cl⁻ outside the coordination sphere precipitates: 3 × 2 = 6 mol AgCl.",
+        "hi": "केवल उपसहसंयोजन मंडल के बाहर के 2 Cl⁻ आयन अवक्षेपित होते हैं, अतः 6 मोल AgCl बनेगा।"
+      },
+      "steps": {
+        "en": [
+          "Only counter-ion Cl⁻ outside the coordination sphere precipitates: 3 × 2 = 6 mol AgCl."
+        ],
+        "hi": [
+          "केवल उपसहसंयोजन मंडल के बाहर के 2 Cl⁻ आयन अवक्षेपित होते हैं, अतः 6 मोल AgCl बनेगा।"
+        ]
+      }
+    },
+    "chemistry-coordination-compounds_Q086": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Configuration is t₂g^5 e_g^2, so CFSE = (−0.4×5 + 0.6×2)Δ₀ = −0.8 Δ₀.",
+        "hi": "विन्यास t₂g^5 e_g^2 होने से CFSE = (−0.4×5 + 0.6×2)Δ₀ = −0.8 Δ₀।"
+      },
+      "steps": {
+        "en": [
+          "Configuration is t₂g^5 e_g^2, so CFSE = (−0.4×5 + 0.6×2)Δ₀ = −0.8 Δ₀."
+        ],
+        "hi": [
+          "विन्यास t₂g^5 e_g^2 होने से CFSE = (−0.4×5 + 0.6×2)Δ₀ = −0.8 Δ₀।"
+        ]
+      }
+    },
+    "chemistry-coordination-compounds_Q087": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Summing dissociated cations and anions gives 4 + 2 = 6 ions per formula unit.",
+        "hi": "वियोजित धनायनों व ऋणायनों का योग 4 + 2 = 6 आयन है।"
+      },
+      "steps": {
+        "en": [
+          "Summing dissociated cations and anions gives 4 + 2 = 6 ions per formula unit."
+        ],
+        "hi": [
+          "वियोजित धनायनों व ऋणायनों का योग 4 + 2 = 6 आयन है।"
+        ]
+      }
+    },
+    "chemistry-coordination-compounds_Q088": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "1 complex cation + 2 outer-sphere Cl⁻ anions = 3 ions total.",
+        "hi": "1 जटिल धनायन + 2 बाह्य Cl⁻ ऋणायन = कुल 3 आयन।"
+      },
+      "steps": {
+        "en": [
+          "1 complex cation + 2 outer-sphere Cl⁻ anions = 3 ions total."
+        ],
+        "hi": [
+          "1 जटिल धनायन + 2 बाह्य Cl⁻ ऋणायन = कुल 3 आयन।"
+        ]
+      }
+    },
+    "chemistry-coordination-compounds_Q089": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Spin-only moment μ = √[n(n+2)] = √[4(4+2)] = √24 BM.",
+        "hi": "केवल-चक्रण आघूर्ण μ = √[n(n+2)] = √24 BM।"
+      },
+      "steps": {
+        "en": [
+          "Spin-only moment μ = √[n(n+2)] = √[4(4+2)] = √24 BM."
+        ],
+        "hi": [
+          "केवल-चक्रण आघूर्ण μ = √[n(n+2)] = √24 BM।"
+        ]
+      }
+    },
+    "chemistry-coordination-compounds_Q090": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "EAN = Z − oxidation state + 2(CN) = 26 − 3 + 2(6) = 35.",
+        "hi": "EAN = Z − ऑक्सीकरण अवस्था + 2(CN) = 26 − 3 + 12 = 35।"
+      },
+      "steps": {
+        "en": [
+          "EAN = Z − oxidation state + 2(CN) = 26 − 3 + 2(6) = 35."
+        ],
+        "hi": [
+          "EAN = Z − ऑक्सीकरण अवस्था + 2(CN) = 26 − 3 + 12 = 35।"
+        ]
+      }
+    },
+    "chemistry-coordination-compounds_Q091": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Only counter-ion Cl⁻ outside the coordination sphere precipitates: 3 × 1 = 3 mol AgCl.",
+        "hi": "केवल उपसहसंयोजन मंडल के बाहर के 1 Cl⁻ आयन अवक्षेपित होते हैं, अतः 3 मोल AgCl बनेगा।"
+      },
+      "steps": {
+        "en": [
+          "Only counter-ion Cl⁻ outside the coordination sphere precipitates: 3 × 1 = 3 mol AgCl."
+        ],
+        "hi": [
+          "केवल उपसहसंयोजन मंडल के बाहर के 1 Cl⁻ आयन अवक्षेपित होते हैं, अतः 3 मोल AgCl बनेगा।"
+        ]
+      }
+    },
+    "chemistry-coordination-compounds_Q092": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Configuration is t₂g^6 e_g^2, so CFSE = (−0.4×6 + 0.6×2)Δ₀ = −1.2 Δ₀.",
+        "hi": "विन्यास t₂g^6 e_g^2 होने से CFSE = (−0.4×6 + 0.6×2)Δ₀ = −1.2 Δ₀।"
+      },
+      "steps": {
+        "en": [
+          "Configuration is t₂g^6 e_g^2, so CFSE = (−0.4×6 + 0.6×2)Δ₀ = −1.2 Δ₀."
+        ],
+        "hi": [
+          "विन्यास t₂g^6 e_g^2 होने से CFSE = (−0.4×6 + 0.6×2)Δ₀ = −1.2 Δ₀।"
+        ]
+      }
+    },
+    "chemistry-coordination-compounds_Q093": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Summing dissociated cations and anions gives 1 + 3 = 4 ions per formula unit.",
+        "hi": "वियोजित धनायनों व ऋणायनों का योग 1 + 3 = 4 आयन है।"
+      },
+      "steps": {
+        "en": [
+          "Summing dissociated cations and anions gives 1 + 3 = 4 ions per formula unit."
+        ],
+        "hi": [
+          "वियोजित धनायनों व ऋणायनों का योग 1 + 3 = 4 आयन है।"
+        ]
+      }
+    },
+    "chemistry-coordination-compounds_Q094": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "1 complex cation + 1 outer-sphere Cl⁻ anions = 2 ions total.",
+        "hi": "1 जटिल धनायन + 1 बाह्य Cl⁻ ऋणायन = कुल 2 आयन।"
+      },
+      "steps": {
+        "en": [
+          "1 complex cation + 1 outer-sphere Cl⁻ anions = 2 ions total."
+        ],
+        "hi": [
+          "1 जटिल धनायन + 1 बाह्य Cl⁻ ऋणायन = कुल 2 आयन।"
+        ]
+      }
+    },
+    "chemistry-coordination-compounds_Q095": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Spin-only moment μ = √[n(n+2)] = √[5(5+2)] = √35 BM.",
+        "hi": "केवल-चक्रण आघूर्ण μ = √[n(n+2)] = √35 BM।"
+      },
+      "steps": {
+        "en": [
+          "Spin-only moment μ = √[n(n+2)] = √[5(5+2)] = √35 BM."
+        ],
+        "hi": [
+          "केवल-चक्रण आघूर्ण μ = √[n(n+2)] = √35 BM।"
+        ]
+      }
+    },
+    "chemistry-coordination-compounds_Q096": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "EAN = Z − oxidation state + 2(CN) = 27 − 3 + 2(4) = 32.",
+        "hi": "EAN = Z − ऑक्सीकरण अवस्था + 2(CN) = 27 − 3 + 8 = 32।"
+      },
+      "steps": {
+        "en": [
+          "EAN = Z − oxidation state + 2(CN) = 27 − 3 + 2(4) = 32."
+        ],
+        "hi": [
+          "EAN = Z − ऑक्सीकरण अवस्था + 2(CN) = 27 − 3 + 8 = 32।"
+        ]
+      }
+    },
+    "chemistry-coordination-compounds_Q097": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Only counter-ion Cl⁻ outside the coordination sphere precipitates: 4 × 3 = 12 mol AgCl.",
+        "hi": "केवल उपसहसंयोजन मंडल के बाहर के 3 Cl⁻ आयन अवक्षेपित होते हैं, अतः 12 मोल AgCl बनेगा।"
+      },
+      "steps": {
+        "en": [
+          "Only counter-ion Cl⁻ outside the coordination sphere precipitates: 4 × 3 = 12 mol AgCl."
+        ],
+        "hi": [
+          "केवल उपसहसंयोजन मंडल के बाहर के 3 Cl⁻ आयन अवक्षेपित होते हैं, अतः 12 मोल AgCl बनेगा।"
+        ]
+      }
+    },
+    "chemistry-coordination-compounds_Q098": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Configuration is t₂g^6 e_g^3, so CFSE = (−0.4×6 + 0.6×3)Δ₀ = −0.6 Δ₀.",
+        "hi": "विन्यास t₂g^6 e_g^3 होने से CFSE = (−0.4×6 + 0.6×3)Δ₀ = −0.6 Δ₀।"
+      },
+      "steps": {
+        "en": [
+          "Configuration is t₂g^6 e_g^3, so CFSE = (−0.4×6 + 0.6×3)Δ₀ = −0.6 Δ₀."
+        ],
+        "hi": [
+          "विन्यास t₂g^6 e_g^3 होने से CFSE = (−0.4×6 + 0.6×3)Δ₀ = −0.6 Δ₀।"
+        ]
+      }
+    },
+    "chemistry-coordination-compounds_Q099": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "1 complex cation + 3 outer-sphere Cl⁻ anions = 4 ions total.",
+        "hi": "1 जटिल धनायन + 3 बाह्य Cl⁻ ऋणायन = कुल 4 आयन।"
+      },
+      "steps": {
+        "en": [
+          "1 complex cation + 3 outer-sphere Cl⁻ anions = 4 ions total."
+        ],
+        "hi": [
+          "1 जटिल धनायन + 3 बाह्य Cl⁻ ऋणायन = कुल 4 आयन।"
+        ]
+      }
+    },
+    "chemistry-coordination-compounds_Q100": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Spin-only moment μ = √[n(n+2)] = √[1(1+2)] = √3 BM.",
+        "hi": "केवल-चक्रण आघूर्ण μ = √[n(n+2)] = √3 BM।"
+      },
+      "steps": {
+        "en": [
+          "Spin-only moment μ = √[n(n+2)] = √[1(1+2)] = √3 BM."
+        ],
+        "hi": [
+          "केवल-चक्रण आघूर्ण μ = √[n(n+2)] = √3 BM।"
+        ]
+      }
+    },
+    "chemistry-coordination-compounds_Q101": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "EAN = Z − oxidation state + 2(CN) = 28 − 3 + 2(6) = 37.",
+        "hi": "EAN = Z − ऑक्सीकरण अवस्था + 2(CN) = 28 − 3 + 12 = 37।"
+      },
+      "steps": {
+        "en": [
+          "EAN = Z − oxidation state + 2(CN) = 28 − 3 + 2(6) = 37."
+        ],
+        "hi": [
+          "EAN = Z − ऑक्सीकरण अवस्था + 2(CN) = 28 − 3 + 12 = 37।"
+        ]
+      }
+    },
+    "chemistry-coordination-compounds_Q102": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Only counter-ion Cl⁻ outside the coordination sphere precipitates: 4 × 2 = 8 mol AgCl.",
+        "hi": "केवल उपसहसंयोजन मंडल के बाहर के 2 Cl⁻ आयन अवक्षेपित होते हैं, अतः 8 मोल AgCl बनेगा।"
+      },
+      "steps": {
+        "en": [
+          "Only counter-ion Cl⁻ outside the coordination sphere precipitates: 4 × 2 = 8 mol AgCl."
+        ],
+        "hi": [
+          "केवल उपसहसंयोजन मंडल के बाहर के 2 Cl⁻ आयन अवक्षेपित होते हैं, अतः 8 मोल AgCl बनेगा।"
+        ]
+      }
+    },
+    "chemistry-coordination-compounds_Q103": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Each bidentate ligand forms 2 donor bonds, giving CN = 2(2) + 0 = 4.",
+        "hi": "प्रत्येक द्विदंती लिगैंड 2 बंध बनाता है, अतः CN = 2(2) + 0 = 4।"
+      },
+      "steps": {
+        "en": [
+          "Each bidentate ligand forms 2 donor bonds, giving CN = 2(2) + 0 = 4."
+        ],
+        "hi": [
+          "प्रत्येक द्विदंती लिगैंड 2 बंध बनाता है, अतः CN = 2(2) + 0 = 4।"
+        ]
+      }
+    },
+    "chemistry-coordination-compounds_Q104": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Summing dissociated cations and anions gives 3 + 3 = 6 ions per formula unit.",
+        "hi": "वियोजित धनायनों व ऋणायनों का योग 3 + 3 = 6 आयन है।"
+      },
+      "steps": {
+        "en": [
+          "Summing dissociated cations and anions gives 3 + 3 = 6 ions per formula unit."
+        ],
+        "hi": [
+          "वियोजित धनायनों व ऋणायनों का योग 3 + 3 = 6 आयन है।"
+        ]
+      }
+    },
+    "chemistry-coordination-compounds_Q105": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "1 complex cation + 2 outer-sphere Cl⁻ anions = 3 ions total.",
+        "hi": "1 जटिल धनायन + 2 बाह्य Cl⁻ ऋणायन = कुल 3 आयन।"
+      },
+      "steps": {
+        "en": [
+          "1 complex cation + 2 outer-sphere Cl⁻ anions = 3 ions total."
+        ],
+        "hi": [
+          "1 जटिल धनायन + 2 बाह्य Cl⁻ ऋणायन = कुल 3 आयन।"
+        ]
+      }
+    },
+    "chemistry-coordination-compounds_Q106": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Spin-only moment μ = √[n(n+2)] = √[2(2+2)] = √8 BM.",
+        "hi": "केवल-चक्रण आघूर्ण μ = √[n(n+2)] = √8 BM।"
+      },
+      "steps": {
+        "en": [
+          "Spin-only moment μ = √[n(n+2)] = √[2(2+2)] = √8 BM."
+        ],
+        "hi": [
+          "केवल-चक्रण आघूर्ण μ = √[n(n+2)] = √8 BM।"
+        ]
+      }
+    },
+    "chemistry-coordination-compounds_Q107": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "EAN = Z − oxidation state + 2(CN) = 29 − 3 + 2(4) = 34.",
+        "hi": "EAN = Z − ऑक्सीकरण अवस्था + 2(CN) = 29 − 3 + 8 = 34।"
+      },
+      "steps": {
+        "en": [
+          "EAN = Z − oxidation state + 2(CN) = 29 − 3 + 2(4) = 34."
+        ],
+        "hi": [
+          "EAN = Z − ऑक्सीकरण अवस्था + 2(CN) = 29 − 3 + 8 = 34।"
+        ]
+      }
+    },
+    "chemistry-coordination-compounds_Q108": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Only counter-ion Cl⁻ outside the coordination sphere precipitates: 4 × 1 = 4 mol AgCl.",
+        "hi": "केवल उपसहसंयोजन मंडल के बाहर के 1 Cl⁻ आयन अवक्षेपित होते हैं, अतः 4 मोल AgCl बनेगा।"
+      },
+      "steps": {
+        "en": [
+          "Only counter-ion Cl⁻ outside the coordination sphere precipitates: 4 × 1 = 4 mol AgCl."
+        ],
+        "hi": [
+          "केवल उपसहसंयोजन मंडल के बाहर के 1 Cl⁻ आयन अवक्षेपित होते हैं, अतः 4 मोल AgCl बनेगा।"
+        ]
+      }
+    },
+    "chemistry-coordination-compounds_Q109": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Each bidentate ligand forms 2 donor bonds, giving CN = 2(3) + 0 = 6.",
+        "hi": "प्रत्येक द्विदंती लिगैंड 2 बंध बनाता है, अतः CN = 2(3) + 0 = 6।"
+      },
+      "steps": {
+        "en": [
+          "Each bidentate ligand forms 2 donor bonds, giving CN = 2(3) + 0 = 6."
+        ],
+        "hi": [
+          "प्रत्येक द्विदंती लिगैंड 2 बंध बनाता है, अतः CN = 2(3) + 0 = 6।"
+        ]
+      }
+    },
+    "chemistry-coordination-compounds_Q110": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Summing dissociated cations and anions gives 4 + 3 = 7 ions per formula unit.",
+        "hi": "वियोजित धनायनों व ऋणायनों का योग 4 + 3 = 7 आयन है।"
+      },
+      "steps": {
+        "en": [
+          "Summing dissociated cations and anions gives 4 + 3 = 7 ions per formula unit."
+        ],
+        "hi": [
+          "वियोजित धनायनों व ऋणायनों का योग 4 + 3 = 7 आयन है।"
+        ]
+      }
+    },
+    "chemistry-coordination-compounds_Q111": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "1 complex cation + 1 outer-sphere Cl⁻ anions = 2 ions total.",
+        "hi": "1 जटिल धनायन + 1 बाह्य Cl⁻ ऋणायन = कुल 2 आयन।"
+      },
+      "steps": {
+        "en": [
+          "1 complex cation + 1 outer-sphere Cl⁻ anions = 2 ions total."
+        ],
+        "hi": [
+          "1 जटिल धनायन + 1 बाह्य Cl⁻ ऋणायन = कुल 2 आयन।"
+        ]
+      }
+    },
+    "chemistry-coordination-compounds_Q112": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Spin-only moment μ = √[n(n+2)] = √[3(3+2)] = √15 BM.",
+        "hi": "केवल-चक्रण आघूर्ण μ = √[n(n+2)] = √15 BM।"
+      },
+      "steps": {
+        "en": [
+          "Spin-only moment μ = √[n(n+2)] = √[3(3+2)] = √15 BM."
+        ],
+        "hi": [
+          "केवल-चक्रण आघूर्ण μ = √[n(n+2)] = √15 BM।"
+        ]
+      }
+    },
+    "chemistry-coordination-compounds_Q113": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "EAN = Z − oxidation state + 2(CN) = 24 − 2 + 2(6) = 34.",
+        "hi": "EAN = Z − ऑक्सीकरण अवस्था + 2(CN) = 24 − 2 + 12 = 34।"
+      },
+      "steps": {
+        "en": [
+          "EAN = Z − oxidation state + 2(CN) = 24 − 2 + 2(6) = 34."
+        ],
+        "hi": [
+          "EAN = Z − ऑक्सीकरण अवस्था + 2(CN) = 24 − 2 + 12 = 34।"
+        ]
+      }
+    },
+    "chemistry-coordination-compounds_Q114": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Only counter-ion Cl⁻ outside the coordination sphere precipitates: 5 × 3 = 15 mol AgCl.",
+        "hi": "केवल उपसहसंयोजन मंडल के बाहर के 3 Cl⁻ आयन अवक्षेपित होते हैं, अतः 15 मोल AgCl बनेगा।"
+      },
+      "steps": {
+        "en": [
+          "Only counter-ion Cl⁻ outside the coordination sphere precipitates: 5 × 3 = 15 mol AgCl."
+        ],
+        "hi": [
+          "केवल उपसहसंयोजन मंडल के बाहर के 3 Cl⁻ आयन अवक्षेपित होते हैं, अतः 15 मोल AgCl बनेगा।"
+        ]
+      }
+    },
+    "chemistry-coordination-compounds_Q115": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Each bidentate ligand forms 2 donor bonds, giving CN = 2(1) + 2 = 4.",
+        "hi": "प्रत्येक द्विदंती लिगैंड 2 बंध बनाता है, अतः CN = 2(1) + 2 = 4।"
+      },
+      "steps": {
+        "en": [
+          "Each bidentate ligand forms 2 donor bonds, giving CN = 2(1) + 2 = 4."
+        ],
+        "hi": [
+          "प्रत्येक द्विदंती लिगैंड 2 बंध बनाता है, अतः CN = 2(1) + 2 = 4।"
+        ]
+      }
+    },
+    "chemistry-coordination-compounds_Q116": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "1 complex cation + 3 outer-sphere Cl⁻ anions = 4 ions total.",
+        "hi": "1 जटिल धनायन + 3 बाह्य Cl⁻ ऋणायन = कुल 4 आयन।"
+      },
+      "steps": {
+        "en": [
+          "1 complex cation + 3 outer-sphere Cl⁻ anions = 4 ions total."
+        ],
+        "hi": [
+          "1 जटिल धनायन + 3 बाह्य Cl⁻ ऋणायन = कुल 4 आयन।"
+        ]
+      }
+    },
+    "chemistry-coordination-compounds_Q117": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Spin-only moment μ = √[n(n+2)] = √[4(4+2)] = √24 BM.",
+        "hi": "केवल-चक्रण आघूर्ण μ = √[n(n+2)] = √24 BM।"
+      },
+      "steps": {
+        "en": [
+          "Spin-only moment μ = √[n(n+2)] = √[4(4+2)] = √24 BM."
+        ],
+        "hi": [
+          "केवल-चक्रण आघूर्ण μ = √[n(n+2)] = √24 BM।"
+        ]
+      }
+    },
+    "chemistry-coordination-compounds_Q118": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "EAN = Z − oxidation state + 2(CN) = 25 − 2 + 2(4) = 31.",
+        "hi": "EAN = Z − ऑक्सीकरण अवस्था + 2(CN) = 25 − 2 + 8 = 31।"
+      },
+      "steps": {
+        "en": [
+          "EAN = Z − oxidation state + 2(CN) = 25 − 2 + 2(4) = 31."
+        ],
+        "hi": [
+          "EAN = Z − ऑक्सीकरण अवस्था + 2(CN) = 25 − 2 + 8 = 31।"
+        ]
+      }
+    },
+    "chemistry-coordination-compounds_Q119": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Only counter-ion Cl⁻ outside the coordination sphere precipitates: 5 × 2 = 10 mol AgCl.",
+        "hi": "केवल उपसहसंयोजन मंडल के बाहर के 2 Cl⁻ आयन अवक्षेपित होते हैं, अतः 10 मोल AgCl बनेगा।"
+      },
+      "steps": {
+        "en": [
+          "Only counter-ion Cl⁻ outside the coordination sphere precipitates: 5 × 2 = 10 mol AgCl."
+        ],
+        "hi": [
+          "केवल उपसहसंयोजन मंडल के बाहर के 2 Cl⁻ आयन अवक्षेपित होते हैं, अतः 10 मोल AgCl बनेगा।"
+        ]
+      }
+    },
+    "chemistry-coordination-compounds_Q120": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Each bidentate ligand forms 2 donor bonds, giving CN = 2(2) + 2 = 6.",
+        "hi": "प्रत्येक द्विदंती लिगैंड 2 बंध बनाता है, अतः CN = 2(2) + 2 = 6।"
+      },
+      "steps": {
+        "en": [
+          "Each bidentate ligand forms 2 donor bonds, giving CN = 2(2) + 2 = 6."
+        ],
+        "hi": [
+          "प्रत्येक द्विदंती लिगैंड 2 बंध बनाता है, अतः CN = 2(2) + 2 = 6।"
+        ]
+      }
+    },
+    "chemistry-coordination-compounds_Q121": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "1 complex cation + 2 outer-sphere Cl⁻ anions = 3 ions total.",
+        "hi": "1 जटिल धनायन + 2 बाह्य Cl⁻ ऋणायन = कुल 3 आयन।"
+      },
+      "steps": {
+        "en": [
+          "1 complex cation + 2 outer-sphere Cl⁻ anions = 3 ions total."
+        ],
+        "hi": [
+          "1 जटिल धनायन + 2 बाह्य Cl⁻ ऋणायन = कुल 3 आयन।"
+        ]
+      }
+    },
+    "chemistry-coordination-compounds_Q122": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Spin-only moment μ = √[n(n+2)] = √[5(5+2)] = √35 BM.",
+        "hi": "केवल-चक्रण आघूर्ण μ = √[n(n+2)] = √35 BM।"
+      },
+      "steps": {
+        "en": [
+          "Spin-only moment μ = √[n(n+2)] = √[5(5+2)] = √35 BM."
+        ],
+        "hi": [
+          "केवल-चक्रण आघूर्ण μ = √[n(n+2)] = √35 BM।"
+        ]
+      }
+    },
+    "chemistry-coordination-compounds_Q123": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "EAN = Z − oxidation state + 2(CN) = 26 − 2 + 2(6) = 36.",
+        "hi": "EAN = Z − ऑक्सीकरण अवस्था + 2(CN) = 26 − 2 + 12 = 36।"
+      },
+      "steps": {
+        "en": [
+          "EAN = Z − oxidation state + 2(CN) = 26 − 2 + 2(6) = 36."
+        ],
+        "hi": [
+          "EAN = Z − ऑक्सीकरण अवस्था + 2(CN) = 26 − 2 + 12 = 36।"
+        ]
+      }
+    },
+    "chemistry-coordination-compounds_Q124": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Only counter-ion Cl⁻ outside the coordination sphere precipitates: 5 × 1 = 5 mol AgCl.",
+        "hi": "केवल उपसहसंयोजन मंडल के बाहर के 1 Cl⁻ आयन अवक्षेपित होते हैं, अतः 5 मोल AgCl बनेगा।"
+      },
+      "steps": {
+        "en": [
+          "Only counter-ion Cl⁻ outside the coordination sphere precipitates: 5 × 1 = 5 mol AgCl."
+        ],
+        "hi": [
+          "केवल उपसहसंयोजन मंडल के बाहर के 1 Cl⁻ आयन अवक्षेपित होते हैं, अतः 5 मोल AgCl बनेगा।"
+        ]
+      }
+    },
+    "chemistry-coordination-compounds_Q125": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Linkage isomerism arises when an ambidentate ligand can coordinate to the metal center through two different donor atoms (e.g., N or O in NO₂⁻).",
+        "hi": "बंधनी समावयवता तब होती है जब एक उभयदंती लिगैंड दो भिन्न दाता परमाणुओं (जैसे NO₂⁻ में N या O) के माध्यम से धातु से जुड़ सकता है।"
+      },
+      "steps": {
+        "en": [
+          "Linkage isomerism arises when an ambidentate ligand can coordinate to the metal center through two different donor atoms (e.g., N or O in NO₂⁻)."
+        ],
+        "hi": [
+          "बंधनी समावयवता तब होती है जब एक उभयदंती लिगैंड दो भिन्न दाता परमाणुओं (जैसे NO₂⁻ में N या O) के माध्यम से धातु से जुड़ सकता है।"
+        ]
+      }
+    },
+    "chemistry-coordination-compounds_Q126": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "1 complex cation + 1 outer-sphere Cl⁻ anions = 2 ions total.",
+        "hi": "1 जटिल धनायन + 1 बाह्य Cl⁻ ऋणायन = कुल 2 आयन।"
+      },
+      "steps": {
+        "en": [
+          "1 complex cation + 1 outer-sphere Cl⁻ anions = 2 ions total."
+        ],
+        "hi": [
+          "1 जटिल धनायन + 1 बाह्य Cl⁻ ऋणायन = कुल 2 आयन।"
+        ]
+      }
+    },
+    "chemistry-coordination-compounds_Q127": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Spin-only moment μ = √[n(n+2)] = √[1(1+2)] = √3 BM.",
+        "hi": "केवल-चक्रण आघूर्ण μ = √[n(n+2)] = √3 BM।"
+      },
+      "steps": {
+        "en": [
+          "Spin-only moment μ = √[n(n+2)] = √[1(1+2)] = √3 BM."
+        ],
+        "hi": [
+          "केवल-चक्रण आघूर्ण μ = √[n(n+2)] = √3 BM।"
+        ]
+      }
+    },
+    "chemistry-coordination-compounds_Q128": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "EAN = Z − oxidation state + 2(CN) = 27 − 2 + 2(4) = 33.",
+        "hi": "EAN = Z − ऑक्सीकरण अवस्था + 2(CN) = 27 − 2 + 8 = 33।"
+      },
+      "steps": {
+        "en": [
+          "EAN = Z − oxidation state + 2(CN) = 27 − 2 + 2(4) = 33."
+        ],
+        "hi": [
+          "EAN = Z − ऑक्सीकरण अवस्था + 2(CN) = 27 − 2 + 8 = 33।"
+        ]
+      }
+    },
+    "chemistry-coordination-compounds_Q129": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Only counter-ion Cl⁻ outside the coordination sphere precipitates: 6 × 3 = 18 mol AgCl.",
+        "hi": "केवल उपसहसंयोजन मंडल के बाहर के 3 Cl⁻ आयन अवक्षेपित होते हैं, अतः 18 मोल AgCl बनेगा।"
+      },
+      "steps": {
+        "en": [
+          "Only counter-ion Cl⁻ outside the coordination sphere precipitates: 6 × 3 = 18 mol AgCl."
+        ],
+        "hi": [
+          "केवल उपसहसंयोजन मंडल के बाहर के 3 Cl⁻ आयन अवक्षेपित होते हैं, अतः 18 मोल AgCl बनेगा।"
+        ]
+      }
+    },
+    "chemistry-coordination-compounds_Q130": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Each bidentate ligand forms 2 donor bonds, giving CN = 2(1) + 4 = 6.",
+        "hi": "प्रत्येक द्विदंती लिगैंड 2 बंध बनाता है, अतः CN = 2(1) + 4 = 6।"
+      },
+      "steps": {
+        "en": [
+          "Each bidentate ligand forms 2 donor bonds, giving CN = 2(1) + 4 = 6."
+        ],
+        "hi": [
+          "प्रत्येक द्विदंती लिगैंड 2 बंध बनाता है, अतः CN = 2(1) + 4 = 6।"
+        ]
+      }
+    },
+    "chemistry-coordination-compounds_Q131": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Summing dissociated cations and anions gives 4 + 1 = 5 ions per formula unit.",
+        "hi": "वियोजित धनायनों व ऋणायनों का योग 4 + 1 = 5 आयन है।"
+      },
+      "steps": {
+        "en": [
+          "Summing dissociated cations and anions gives 4 + 1 = 5 ions per formula unit."
+        ],
+        "hi": [
+          "वियोजित धनायनों व ऋणायनों का योग 4 + 1 = 5 आयन है।"
+        ]
+      }
+    },
+    "chemistry-coordination-compounds_Q132": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "1 complex cation + 3 outer-sphere Cl⁻ anions = 4 ions total.",
+        "hi": "1 जटिल धनायन + 3 बाह्य Cl⁻ ऋणायन = कुल 4 आयन।"
+      },
+      "steps": {
+        "en": [
+          "1 complex cation + 3 outer-sphere Cl⁻ anions = 4 ions total."
+        ],
+        "hi": [
+          "1 जटिल धनायन + 3 बाह्य Cl⁻ ऋणायन = कुल 4 आयन।"
+        ]
+      }
+    },
+    "chemistry-coordination-compounds_Q133": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Spin-only moment μ = √[n(n+2)] = √[2(2+2)] = √8 BM.",
+        "hi": "केवल-चक्रण आघूर्ण μ = √[n(n+2)] = √8 BM।"
+      },
+      "steps": {
+        "en": [
+          "Spin-only moment μ = √[n(n+2)] = √[2(2+2)] = √8 BM."
+        ],
+        "hi": [
+          "केवल-चक्रण आघूर्ण μ = √[n(n+2)] = √8 BM।"
+        ]
+      }
+    },
+    "chemistry-coordination-compounds_Q134": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "EAN = Z − oxidation state + 2(CN) = 28 − 2 + 2(6) = 38.",
+        "hi": "EAN = Z − ऑक्सीकरण अवस्था + 2(CN) = 28 − 2 + 12 = 38।"
+      },
+      "steps": {
+        "en": [
+          "EAN = Z − oxidation state + 2(CN) = 28 − 2 + 2(6) = 38."
+        ],
+        "hi": [
+          "EAN = Z − ऑक्सीकरण अवस्था + 2(CN) = 28 − 2 + 12 = 38।"
+        ]
+      }
+    },
+    "chemistry-coordination-compounds_Q135": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Only counter-ion Cl⁻ outside the coordination sphere precipitates: 6 × 2 = 12 mol AgCl.",
+        "hi": "केवल उपसहसंयोजन मंडल के बाहर के 2 Cl⁻ आयन अवक्षेपित होते हैं, अतः 12 मोल AgCl बनेगा।"
+      },
+      "steps": {
+        "en": [
+          "Only counter-ion Cl⁻ outside the coordination sphere precipitates: 6 × 2 = 12 mol AgCl."
+        ],
+        "hi": [
+          "केवल उपसहसंयोजन मंडल के बाहर के 2 Cl⁻ आयन अवक्षेपित होते हैं, अतः 12 मोल AgCl बनेगा।"
+        ]
+      }
+    },
+    "chemistry-coordination-compounds_Q136": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Summing dissociated cations and anions gives 1 + 2 = 3 ions per formula unit.",
+        "hi": "वियोजित धनायनों व ऋणायनों का योग 1 + 2 = 3 आयन है।"
+      },
+      "steps": {
+        "en": [
+          "Summing dissociated cations and anions gives 1 + 2 = 3 ions per formula unit."
+        ],
+        "hi": [
+          "वियोजित धनायनों व ऋणायनों का योग 1 + 2 = 3 आयन है।"
+        ]
+      }
+    },
+    "chemistry-coordination-compounds_Q137": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "1 complex cation + 2 outer-sphere Cl⁻ anions = 3 ions total.",
+        "hi": "1 जटिल धनायन + 2 बाह्य Cl⁻ ऋणायन = कुल 3 आयन।"
+      },
+      "steps": {
+        "en": [
+          "1 complex cation + 2 outer-sphere Cl⁻ anions = 3 ions total."
+        ],
+        "hi": [
+          "1 जटिल धनायन + 2 बाह्य Cl⁻ ऋणायन = कुल 3 आयन।"
+        ]
+      }
+    },
+    "chemistry-coordination-compounds_Q138": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Only counter-ion Cl⁻ outside the coordination sphere precipitates: 6 × 1 = 6 mol AgCl.",
+        "hi": "केवल उपसहसंयोजन मंडल के बाहर के 1 Cl⁻ आयन अवक्षेपित होते हैं, अतः 6 मोल AgCl बनेगा।"
+      },
+      "steps": {
+        "en": [
+          "Only counter-ion Cl⁻ outside the coordination sphere precipitates: 6 × 1 = 6 mol AgCl."
+        ],
+        "hi": [
+          "केवल उपसहसंयोजन मंडल के बाहर के 1 Cl⁻ आयन अवक्षेपित होते हैं, अतः 6 मोल AgCl बनेगा।"
+        ]
+      }
+    },
+    "chemistry-coordination-compounds_Q139": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Unsymmetrical occupation of the σ-antibonding eg orbitals (as in d⁹: eg³ or high-spin d⁴: eg¹) produces strong Jahn-Teller distortion.",
+        "hi": "eg कक्षकों (जो सीधे लिगैंडों की ओर होते हैं) के असमान पूरण (जैसे d⁹: eg³) से प्रबल जॉन-टेलर विरूपण उत्पन्न होता है।"
+      },
+      "steps": {
+        "en": [
+          "Unsymmetrical occupation of the σ-antibonding eg orbitals (as in d⁹: eg³ or high-spin d⁴: eg¹) produces strong Jahn-Teller distortion."
+        ],
+        "hi": [
+          "eg कक्षकों (जो सीधे लिगैंडों की ओर होते हैं) के असमान पूरण (जैसे d⁹: eg³) से प्रबल जॉन-टेलर विरूपण उत्पन्न होता है।"
+        ]
+      }
+    },
+    "chemistry-coordination-compounds_Q140": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Spin-only moment μ = √[n(n+2)] = √[4(4+2)] = √24 BM.",
+        "hi": "केवल-चक्रण आघूर्ण μ = √[n(n+2)] = √24 BM।"
+      },
+      "steps": {
+        "en": [
+          "Spin-only moment μ = √[n(n+2)] = √[4(4+2)] = √24 BM."
+        ],
+        "hi": [
+          "केवल-चक्रण आघूर्ण μ = √[n(n+2)] = √24 BM।"
+        ]
+      }
+    },
+    "chemistry-coordination-compounds_Q141": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "EAN = Z − oxidation state + 2(CN) = 24 − 3 + 2(6) = 33.",
+        "hi": "EAN = Z − ऑक्सीकरण अवस्था + 2(CN) = 24 − 3 + 12 = 33।"
+      },
+      "steps": {
+        "en": [
+          "EAN = Z − oxidation state + 2(CN) = 24 − 3 + 2(6) = 33."
+        ],
+        "hi": [
+          "EAN = Z − ऑक्सीकरण अवस्था + 2(CN) = 24 − 3 + 12 = 33।"
+        ]
+      }
+    },
+    "chemistry-coordination-compounds_Q142": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Only counter-ion Cl⁻ outside the coordination sphere precipitates: 7 × 3 = 21 mol AgCl.",
+        "hi": "केवल उपसहसंयोजन मंडल के बाहर के 3 Cl⁻ आयन अवक्षेपित होते हैं, अतः 21 मोल AgCl बनेगा।"
+      },
+      "steps": {
+        "en": [
+          "Only counter-ion Cl⁻ outside the coordination sphere precipitates: 7 × 3 = 21 mol AgCl."
+        ],
+        "hi": [
+          "केवल उपसहसंयोजन मंडल के बाहर के 3 Cl⁻ आयन अवक्षेपित होते हैं, अतः 21 मोल AgCl बनेगा।"
+        ]
+      }
+    },
+    "chemistry-coordination-compounds_Q143": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "1 complex cation + 3 outer-sphere Cl⁻ anions = 4 ions total.",
+        "hi": "1 जटिल धनायन + 3 बाह्य Cl⁻ ऋणायन = कुल 4 आयन।"
+      },
+      "steps": {
+        "en": [
+          "1 complex cation + 3 outer-sphere Cl⁻ anions = 4 ions total."
+        ],
+        "hi": [
+          "1 जटिल धनायन + 3 बाह्य Cl⁻ ऋणायन = कुल 4 आयन।"
+        ]
+      }
+    },
+    "chemistry-coordination-compounds_Q144": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Spin-only moment μ = √[n(n+2)] = √[5(5+2)] = √35 BM.",
+        "hi": "केवल-चक्रण आघूर्ण μ = √[n(n+2)] = √35 BM।"
+      },
+      "steps": {
+        "en": [
+          "Spin-only moment μ = √[n(n+2)] = √[5(5+2)] = √35 BM."
+        ],
+        "hi": [
+          "केवल-चक्रण आघूर्ण μ = √[n(n+2)] = √35 BM।"
+        ]
+      }
+    },
+    "chemistry-coordination-compounds_Q145": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "EAN = Z − oxidation state + 2(CN) = 25 − 3 + 2(4) = 30.",
+        "hi": "EAN = Z − ऑक्सीकरण अवस्था + 2(CN) = 25 − 3 + 8 = 30।"
+      },
+      "steps": {
+        "en": [
+          "EAN = Z − oxidation state + 2(CN) = 25 − 3 + 2(4) = 30."
+        ],
+        "hi": [
+          "EAN = Z − ऑक्सीकरण अवस्था + 2(CN) = 25 − 3 + 8 = 30।"
+        ]
+      }
+    },
+    "chemistry-coordination-compounds_Q146": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Only counter-ion Cl⁻ outside the coordination sphere precipitates: 7 × 2 = 14 mol AgCl.",
+        "hi": "केवल उपसहसंयोजन मंडल के बाहर के 2 Cl⁻ आयन अवक्षेपित होते हैं, अतः 14 मोल AgCl बनेगा।"
+      },
+      "steps": {
+        "en": [
+          "Only counter-ion Cl⁻ outside the coordination sphere precipitates: 7 × 2 = 14 mol AgCl."
+        ],
+        "hi": [
+          "केवल उपसहसंयोजन मंडल के बाहर के 2 Cl⁻ आयन अवक्षेपित होते हैं, अतः 14 मोल AgCl बनेगा।"
+        ]
+      }
+    },
+    "chemistry-coordination-compounds_Q147": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Each bidentate ligand forms 2 donor bonds, giving CN = 2(2) + 0 = 4.",
+        "hi": "प्रत्येक द्विदंती लिगैंड 2 बंध बनाता है, अतः CN = 2(2) + 0 = 4।"
+      },
+      "steps": {
+        "en": [
+          "Each bidentate ligand forms 2 donor bonds, giving CN = 2(2) + 0 = 4."
+        ],
+        "hi": [
+          "प्रत्येक द्विदंती लिगैंड 2 बंध बनाता है, अतः CN = 2(2) + 0 = 4।"
+        ]
+      }
+    },
+    "chemistry-coordination-compounds_Q148": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Back-donation from filled metal d-orbitals into empty π* antibonding orbitals of CO increases M–C bond order and lowers C–O bond order.",
+        "hi": "धातु के पूरित d-कक्षकों से CO के रिक्त π* प्रतिबंधी कक्षक में इलेक्ट्रॉन जाने से M–C बंध कोटि बढ़ती है और C–O बंध कोटि घटती है।"
+      },
+      "steps": {
+        "en": [
+          "Back-donation from filled metal d-orbitals into empty π* antibonding orbitals of CO increases M–C bond order and lowers C–O bond order."
+        ],
+        "hi": [
+          "धातु के पूरित d-कक्षकों से CO के रिक्त π* प्रतिबंधी कक्षक में इलेक्ट्रॉन जाने से M–C बंध कोटि बढ़ती है और C–O बंध कोटि घटती है।"
+        ]
+      }
+    },
+    "chemistry-coordination-compounds_Q149": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "1 complex cation + 2 outer-sphere Cl⁻ anions = 3 ions total.",
+        "hi": "1 जटिल धनायन + 2 बाह्य Cl⁻ ऋणायन = कुल 3 आयन।"
+      },
+      "steps": {
+        "en": [
+          "1 complex cation + 2 outer-sphere Cl⁻ anions = 3 ions total."
+        ],
+        "hi": [
+          "1 जटिल धनायन + 2 बाह्य Cl⁻ ऋणायन = कुल 3 आयन।"
+        ]
+      }
+    },
+    "chemistry-coordination-compounds_Q150": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Spin-only moment μ = √[n(n+2)] = √[1(1+2)] = √3 BM.",
+        "hi": "केवल-चक्रण आघूर्ण μ = √[n(n+2)] = √3 BM।"
+      },
+      "steps": {
+        "en": [
+          "Spin-only moment μ = √[n(n+2)] = √[1(1+2)] = √3 BM."
+        ],
+        "hi": [
+          "केवल-चक्रण आघूर्ण μ = √[n(n+2)] = √3 BM।"
+        ]
+      }
+    },
+    "chemistry-coordination-compounds_Q151": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Octahedral Co³⁺ has coordination number 6, leaving 3 ionizable Cl⁻ outside the coordination sphere ⇒ 3 mol AgCl and 4 total ions.",
+        "hi": "Co³⁺ की उपसहसंयोजन संख्या 6 है, अतः समन्वय मंडल के बाहर 3 आयननशील Cl⁻ हैं ⇒ 3 मोल AgCl और 4 आयन।"
+      },
+      "steps": {
+        "en": [
+          "Satisfy primary and secondary valency (CN = 6).",
+          "Ionizable Cl⁻ = 3 ⇒ 4 total ions."
+        ],
+        "hi": [
+          "प्राथमिक और द्वितीयक संयोजकता (CN = 6) संतुष्ट करें।",
+          "उत्तर: 3 mol AgCl, 4 आयन।"
+        ]
+      }
+    },
+    "chemistry-coordination-compounds_Q152": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Strong Jahn-Teller distortion occurs when the antibonding e_g orbitals are unequally occupied, as in d⁹ (t₂g⁶ e_g³).",
+        "hi": "प्रबल जॉन-टेलर विरूपण तब होता है जब e_g कक्षक असमान रूप से भरे हों, जैसे d⁹ (t₂g⁶ e_g³) में।"
+      },
+      "steps": {
+        "en": [
+          "Check e_g orbital degeneracy.",
+          "d⁹ has e_g³ (unequally occupied) ⇒ strong distortion."
+        ],
+        "hi": [
+          "e_g कक्षकों की असमानता देखें।",
+          "[Cu(H₂O)₆]²⁺ (d⁹) में प्रबल विरूपण होता है।"
+        ]
+      }
+    },
+    "chemistry-coordination-compounds_Q153": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "EAN = Z − oxidation state + 2(CN) = 26 − 3 + 2(6) = 35.",
+        "hi": "EAN = Z − ऑक्सीकरण अवस्था + 2(CN) = 26 − 3 + 12 = 35।"
+      },
+      "steps": {
+        "en": [
+          "EAN = Z − oxidation state + 2(CN) = 26 − 3 + 2(6) = 35."
+        ],
+        "hi": [
+          "EAN = Z − ऑक्सीकरण अवस्था + 2(CN) = 26 − 3 + 12 = 35।"
+        ]
+      }
+    },
+    "chemistry-coordination-compounds_Q154": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Only counter-ion Cl⁻ outside the coordination sphere precipitates: 7 × 1 = 7 mol AgCl.",
+        "hi": "केवल उपसहसंयोजन मंडल के बाहर के 1 Cl⁻ आयन अवक्षेपित होते हैं, अतः 7 मोल AgCl बनेगा।"
+      },
+      "steps": {
+        "en": [
+          "Only counter-ion Cl⁻ outside the coordination sphere precipitates: 7 × 1 = 7 mol AgCl."
+        ],
+        "hi": [
+          "केवल उपसहसंयोजन मंडल के बाहर के 1 Cl⁻ आयन अवक्षेपित होते हैं, अतः 7 मोल AgCl बनेगा।"
+        ]
+      }
+    },
+    "chemistry-coordination-compounds_Q155": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Each bidentate ligand forms 2 donor bonds, giving CN = 2(3) + 0 = 6.",
+        "hi": "प्रत्येक द्विदंती लिगैंड 2 बंध बनाता है, अतः CN = 2(3) + 0 = 6।"
+      },
+      "steps": {
+        "en": [
+          "Each bidentate ligand forms 2 donor bonds, giving CN = 2(3) + 0 = 6."
+        ],
+        "hi": [
+          "प्रत्येक द्विदंती लिगैंड 2 बंध बनाता है, अतः CN = 2(3) + 0 = 6।"
+        ]
+      }
+    },
+    "chemistry-coordination-compounds_Q156": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "1 complex cation + 1 outer-sphere Cl⁻ anions = 2 ions total.",
+        "hi": "1 जटिल धनायन + 1 बाह्य Cl⁻ ऋणायन = कुल 2 आयन।"
+      },
+      "steps": {
+        "en": [
+          "1 complex cation + 1 outer-sphere Cl⁻ anions = 2 ions total."
+        ],
+        "hi": [
+          "1 जटिल धनायन + 1 बाह्य Cl⁻ ऋणायन = कुल 2 आयन।"
+        ]
+      }
+    },
+    "chemistry-coordination-compounds_Q157": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Spin-only moment μ = √[n(n+2)] = √[2(2+2)] = √8 BM.",
+        "hi": "केवल-चक्रण आघूर्ण μ = √[n(n+2)] = √8 BM।"
+      },
+      "steps": {
+        "en": [
+          "Spin-only moment μ = √[n(n+2)] = √[2(2+2)] = √8 BM."
+        ],
+        "hi": [
+          "केवल-चक्रण आघूर्ण μ = √[n(n+2)] = √8 BM।"
+        ]
+      }
+    },
+    "chemistry-coordination-compounds_Q158": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "EAN = Z − oxidation state + 2(CN) = 27 − 3 + 2(4) = 32.",
+        "hi": "EAN = Z − ऑक्सीकरण अवस्था + 2(CN) = 27 − 3 + 8 = 32।"
+      },
+      "steps": {
+        "en": [
+          "EAN = Z − oxidation state + 2(CN) = 27 − 3 + 2(4) = 32."
+        ],
+        "hi": [
+          "EAN = Z − ऑक्सीकरण अवस्था + 2(CN) = 27 − 3 + 8 = 32।"
+        ]
+      }
+    },
+    "chemistry-coordination-compounds_Q159": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Only counter-ion Cl⁻ outside the coordination sphere precipitates: 8 × 3 = 24 mol AgCl.",
+        "hi": "केवल उपसहसंयोजन मंडल के बाहर के 3 Cl⁻ आयन अवक्षेपित होते हैं, अतः 24 मोल AgCl बनेगा।"
+      },
+      "steps": {
+        "en": [
+          "Only counter-ion Cl⁻ outside the coordination sphere precipitates: 8 × 3 = 24 mol AgCl."
+        ],
+        "hi": [
+          "केवल उपसहसंयोजन मंडल के बाहर के 3 Cl⁻ आयन अवक्षेपित होते हैं, अतः 24 मोल AgCl बनेगा।"
+        ]
+      }
+    },
+    "chemistry-coordination-compounds_Q160": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Each bidentate ligand forms 2 donor bonds, giving CN = 2(1) + 2 = 4.",
+        "hi": "प्रत्येक द्विदंती लिगैंड 2 बंध बनाता है, अतः CN = 2(1) + 2 = 4।"
+      },
+      "steps": {
+        "en": [
+          "Each bidentate ligand forms 2 donor bonds, giving CN = 2(1) + 2 = 4."
+        ],
+        "hi": [
+          "प्रत्येक द्विदंती लिगैंड 2 बंध बनाता है, अतः CN = 2(1) + 2 = 4।"
+        ]
+      }
+    },
+    "chemistry-coordination-compounds_Q161": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Summing dissociated cations and anions gives 2 + 3 = 5 ions per formula unit.",
+        "hi": "वियोजित धनायनों व ऋणायनों का योग 2 + 3 = 5 आयन है।"
+      },
+      "steps": {
+        "en": [
+          "Summing dissociated cations and anions gives 2 + 3 = 5 ions per formula unit."
+        ],
+        "hi": [
+          "वियोजित धनायनों व ऋणायनों का योग 2 + 3 = 5 आयन है।"
+        ]
+      }
+    },
+    "chemistry-coordination-compounds_Q162": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "1 complex cation + 3 outer-sphere Cl⁻ anions = 4 ions total.",
+        "hi": "1 जटिल धनायन + 3 बाह्य Cl⁻ ऋणायन = कुल 4 आयन।"
+      },
+      "steps": {
+        "en": [
+          "1 complex cation + 3 outer-sphere Cl⁻ anions = 4 ions total."
+        ],
+        "hi": [
+          "1 जटिल धनायन + 3 बाह्य Cl⁻ ऋणायन = कुल 4 आयन।"
+        ]
+      }
+    },
+    "chemistry-coordination-compounds_Q163": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Only counter-ion Cl⁻ outside the coordination sphere precipitates: 8 × 2 = 16 mol AgCl.",
+        "hi": "केवल उपसहसंयोजन मंडल के बाहर के 2 Cl⁻ आयन अवक्षेपित होते हैं, अतः 16 मोल AgCl बनेगा।"
+      },
+      "steps": {
+        "en": [
+          "Only counter-ion Cl⁻ outside the coordination sphere precipitates: 8 × 2 = 16 mol AgCl."
+        ],
+        "hi": [
+          "केवल उपसहसंयोजन मंडल के बाहर के 2 Cl⁻ आयन अवक्षेपित होते हैं, अतः 16 मोल AgCl बनेगा।"
+        ]
+      }
+    },
+    "chemistry-coordination-compounds_Q164": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Each bidentate ligand forms 2 donor bonds, giving CN = 2(2) + 2 = 6.",
+        "hi": "प्रत्येक द्विदंती लिगैंड 2 बंध बनाता है, अतः CN = 2(2) + 2 = 6।"
+      },
+      "steps": {
+        "en": [
+          "Each bidentate ligand forms 2 donor bonds, giving CN = 2(2) + 2 = 6."
+        ],
+        "hi": [
+          "प्रत्येक द्विदंती लिगैंड 2 बंध बनाता है, अतः CN = 2(2) + 2 = 6।"
+        ]
+      }
+    },
+    "chemistry-coordination-compounds_Q165": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "1 complex cation + 2 outer-sphere Cl⁻ anions = 3 ions total.",
+        "hi": "1 जटिल धनायन + 2 बाह्य Cl⁻ ऋणायन = कुल 3 आयन।"
+      },
+      "steps": {
+        "en": [
+          "1 complex cation + 2 outer-sphere Cl⁻ anions = 3 ions total."
+        ],
+        "hi": [
+          "1 जटिल धनायन + 2 बाह्य Cl⁻ ऋणायन = कुल 3 आयन।"
+        ]
+      }
+    },
+    "chemistry-coordination-compounds_Q166": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "EAN = Z − oxidation state + 2(CN) = 29 − 3 + 2(4) = 34.",
+        "hi": "EAN = Z − ऑक्सीकरण अवस्था + 2(CN) = 29 − 3 + 8 = 34।"
+      },
+      "steps": {
+        "en": [
+          "EAN = Z − oxidation state + 2(CN) = 29 − 3 + 2(4) = 34."
+        ],
+        "hi": [
+          "EAN = Z − ऑक्सीकरण अवस्था + 2(CN) = 29 − 3 + 8 = 34।"
+        ]
+      }
+    },
+    "chemistry-coordination-compounds_Q167": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Only counter-ion Cl⁻ outside the coordination sphere precipitates: 8 × 1 = 8 mol AgCl.",
+        "hi": "केवल उपसहसंयोजन मंडल के बाहर के 1 Cl⁻ आयन अवक्षेपित होते हैं, अतः 8 मोल AgCl बनेगा।"
+      },
+      "steps": {
+        "en": [
+          "Only counter-ion Cl⁻ outside the coordination sphere precipitates: 8 × 1 = 8 mol AgCl."
+        ],
+        "hi": [
+          "केवल उपसहसंयोजन मंडल के बाहर के 1 Cl⁻ आयन अवक्षेपित होते हैं, अतः 8 मोल AgCl बनेगा।"
+        ]
+      }
+    },
+    "chemistry-coordination-compounds_Q168": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "1 complex cation + 1 outer-sphere Cl⁻ anions = 2 ions total.",
+        "hi": "1 जटिल धनायन + 1 बाह्य Cl⁻ ऋणायन = कुल 2 आयन।"
+      },
+      "steps": {
+        "en": [
+          "1 complex cation + 1 outer-sphere Cl⁻ anions = 2 ions total."
+        ],
+        "hi": [
+          "1 जटिल धनायन + 1 बाह्य Cl⁻ ऋणायन = कुल 2 आयन।"
+        ]
+      }
+    },
+    "chemistry-coordination-compounds_Q169": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Total 4s + 3d electrons in neutral atom = 4; removing 2 electrons leaves 4-2 = 2 3d electrons.",
+        "hi": "उदासीन परमाणु में 4 संयोजी इलेक्ट्रॉन हैं; 2 इलेक्ट्रॉन निकलने पर d^2 विन्यास बचता है।"
+      },
+      "steps": {
+        "en": [
+          "Total 4s + 3d electrons in neutral atom = 4; removing 2 electrons leaves 4-2 = 2 3d electrons."
+        ],
+        "hi": [
+          "उदासीन परमाणु में 4 संयोजी इलेक्ट्रॉन हैं; 2 इलेक्ट्रॉन निकलने पर d^2 विन्यास बचता है।"
+        ]
+      }
+    },
+    "chemistry-coordination-compounds_Q170": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Using Δ_t ≈ (4/9)Δ₀ = (4/9) × 9000 = 4000 cm⁻¹.",
+        "hi": "Δ_t ≈ (4/9)Δ₀ = (4/9) × 9000 = 4000 cm⁻¹।"
+      },
+      "steps": {
+        "en": [
+          "Using Δ_t ≈ (4/9)Δ₀ = (4/9) × 9000 = 4000 cm⁻¹."
+        ],
+        "hi": [
+          "Δ_t ≈ (4/9)Δ₀ = (4/9) × 9000 = 4000 cm⁻¹।"
+        ]
+      }
+    },
+    "chemistry-coordination-compounds_Q171": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Primary valency = 2 and secondary valency = 4, so sum = 2 + 4 = 6.",
+        "hi": "प्राथमिक संयोजकता = 2 तथा द्वितीयक = 4, अतः योग = 6।"
+      },
+      "steps": {
+        "en": [
+          "Primary valency = 2 and secondary valency = 4, so sum = 2 + 4 = 6."
+        ],
+        "hi": [
+          "प्राथमिक संयोजकता = 2 तथा द्वितीयक = 4, अतः योग = 6।"
+        ]
+      }
+    },
+    "chemistry-coordination-compounds_Q172": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Each bidentate en ligand forms one 5-membered chelate ring with the metal, giving 1 ring(s).",
+        "hi": "प्रत्येक द्विदंती en लिगैंड धातु के साथ एक 5-सदस्यीय वलय बनाता है, अतः कुल 1 वलय बनेंगे।"
+      },
+      "steps": {
+        "en": [
+          "Each bidentate en ligand forms one 5-membered chelate ring with the metal, giving 1 ring(s)."
+        ],
+        "hi": [
+          "प्रत्येक द्विदंती en लिगैंड धातु के साथ एक 5-सदस्यीय वलय बनाता है, अतः कुल 1 वलय बनेंगे।"
+        ]
+      }
+    },
+    "chemistry-coordination-compounds_Q173": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "With van 't Hoff factor i = 2, ΔTf = i·Kf·m = 2 × 2.0 × 0.1 = 0.4 K.",
+        "hi": "वान्ट हॉफ गुणांक i = 2 के साथ ΔTf = i·Kf·m = 0.4 K।"
+      },
+      "steps": {
+        "en": [
+          "With van 't Hoff factor i = 2, ΔTf = i·Kf·m = 2 × 2.0 × 0.1 = 0.4 K."
+        ],
+        "hi": [
+          "वान्ट हॉफ गुणांक i = 2 के साथ ΔTf = i·Kf·m = 0.4 K।"
+        ]
+      }
+    },
+    "chemistry-coordination-compounds_Q174": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Each EDTA⁴⁻ ion is hexadentate (2 N + 4 O donors), supplying 6 × 1 = 6 donor atoms.",
+        "hi": "प्रत्येक EDTA⁴⁻ लिगैंड 6 दाता परमाणु (2 N + 4 O) देता है, अतः कुल 6 दाता परमाणु होंगे।"
+      },
+      "steps": {
+        "en": [
+          "Each EDTA⁴⁻ ion is hexadentate (2 N + 4 O donors), supplying 6 × 1 = 6 donor atoms."
+        ],
+        "hi": [
+          "प्रत्येक EDTA⁴⁻ लिगैंड 6 दाता परमाणु (2 N + 4 O) देता है, अतः कुल 6 दाता परमाणु होंगे।"
+        ]
+      }
+    },
+    "chemistry-coordination-compounds_Q175": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Comparing Δ₀ (15000 cm⁻¹) with P (18000 cm⁻¹) determines whether pairing is favorable, yielding a high-spin (weak-field) complex.",
+        "hi": "Δ₀ (15000 cm⁻¹) और P (18000 cm⁻¹) की तुलना से संकुल उच्च-चक्रण (दुर्बल क्षेत्र) होगा।"
+      },
+      "steps": {
+        "en": [
+          "Comparing Δ₀ (15000 cm⁻¹) with P (18000 cm⁻¹) determines whether pairing is favorable, yielding a high-spin (weak-field) complex."
+        ],
+        "hi": [
+          "Δ₀ (15000 cm⁻¹) और P (18000 cm⁻¹) की तुलना से संकुल उच्च-चक्रण (दुर्बल क्षेत्र) होगा।"
+        ]
+      }
+    },
+    "chemistry-coordination-compounds_Q176": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Total 4s + 3d electrons in neutral atom = 5; removing 2 electrons leaves 5-2 = 3 3d electrons.",
+        "hi": "उदासीन परमाणु में 5 संयोजी इलेक्ट्रॉन हैं; 2 इलेक्ट्रॉन निकलने पर d^3 विन्यास बचता है।"
+      },
+      "steps": {
+        "en": [
+          "Total 4s + 3d electrons in neutral atom = 5; removing 2 electrons leaves 5-2 = 3 3d electrons."
+        ],
+        "hi": [
+          "उदासीन परमाणु में 5 संयोजी इलेक्ट्रॉन हैं; 2 इलेक्ट्रॉन निकलने पर d^3 विन्यास बचता है।"
+        ]
+      }
+    },
+    "chemistry-coordination-compounds_Q177": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Using Δ_t ≈ (4/9)Δ₀ = (4/9) × 18000 = 8000 cm⁻¹.",
+        "hi": "Δ_t ≈ (4/9)Δ₀ = (4/9) × 18000 = 8000 cm⁻¹।"
+      },
+      "steps": {
+        "en": [
+          "Using Δ_t ≈ (4/9)Δ₀ = (4/9) × 18000 = 8000 cm⁻¹."
+        ],
+        "hi": [
+          "Δ_t ≈ (4/9)Δ₀ = (4/9) × 18000 = 8000 cm⁻¹।"
+        ]
+      }
+    },
+    "chemistry-coordination-compounds_Q178": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Primary valency = 3 and secondary valency = 6, so sum = 3 + 6 = 9.",
+        "hi": "प्राथमिक संयोजकता = 3 तथा द्वितीयक = 6, अतः योग = 9।"
+      },
+      "steps": {
+        "en": [
+          "Primary valency = 3 and secondary valency = 6, so sum = 3 + 6 = 9."
+        ],
+        "hi": [
+          "प्राथमिक संयोजकता = 3 तथा द्वितीयक = 6, अतः योग = 9।"
+        ]
+      }
+    },
+    "chemistry-coordination-compounds_Q179": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Each bidentate en ligand forms one 5-membered chelate ring with the metal, giving 2 ring(s).",
+        "hi": "प्रत्येक द्विदंती en लिगैंड धातु के साथ एक 5-सदस्यीय वलय बनाता है, अतः कुल 2 वलय बनेंगे।"
+      },
+      "steps": {
+        "en": [
+          "Each bidentate en ligand forms one 5-membered chelate ring with the metal, giving 2 ring(s)."
+        ],
+        "hi": [
+          "प्रत्येक द्विदंती en लिगैंड धातु के साथ एक 5-सदस्यीय वलय बनाता है, अतः कुल 2 वलय बनेंगे।"
+        ]
+      }
+    },
+    "chemistry-coordination-compounds_Q180": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "With van 't Hoff factor i = 3, ΔTf = i·Kf·m = 3 × 2.0 × 0.1 = 0.6 K.",
+        "hi": "वान्ट हॉफ गुणांक i = 3 के साथ ΔTf = i·Kf·m = 0.6 K।"
+      },
+      "steps": {
+        "en": [
+          "With van 't Hoff factor i = 3, ΔTf = i·Kf·m = 3 × 2.0 × 0.1 = 0.6 K."
+        ],
+        "hi": [
+          "वान्ट हॉफ गुणांक i = 3 के साथ ΔTf = i·Kf·m = 0.6 K।"
+        ]
+      }
+    },
+    "chemistry-coordination-compounds_Q181": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Each EDTA⁴⁻ ion is hexadentate (2 N + 4 O donors), supplying 6 × 2 = 12 donor atoms.",
+        "hi": "प्रत्येक EDTA⁴⁻ लिगैंड 6 दाता परमाणु (2 N + 4 O) देता है, अतः कुल 12 दाता परमाणु होंगे।"
+      },
+      "steps": {
+        "en": [
+          "Each EDTA⁴⁻ ion is hexadentate (2 N + 4 O donors), supplying 6 × 2 = 12 donor atoms."
+        ],
+        "hi": [
+          "प्रत्येक EDTA⁴⁻ लिगैंड 6 दाता परमाणु (2 N + 4 O) देता है, अतः कुल 12 दाता परमाणु होंगे।"
+        ]
+      }
+    },
+    "chemistry-coordination-compounds_Q182": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Comparing Δ₀ (17000 cm⁻¹) with P (12000 cm⁻¹) determines whether pairing is favorable, yielding a low-spin (strong-field) complex.",
+        "hi": "Δ₀ (17000 cm⁻¹) और P (12000 cm⁻¹) की तुलना से संकुल निम्न-चक्रण (प्रबल क्षेत्र) होगा।"
+      },
+      "steps": {
+        "en": [
+          "Comparing Δ₀ (17000 cm⁻¹) with P (12000 cm⁻¹) determines whether pairing is favorable, yielding a low-spin (strong-field) complex."
+        ],
+        "hi": [
+          "Δ₀ (17000 cm⁻¹) और P (12000 cm⁻¹) की तुलना से संकुल निम्न-चक्रण (प्रबल क्षेत्र) होगा।"
+        ]
+      }
+    },
+    "chemistry-coordination-compounds_Q183": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Total 4s + 3d electrons in neutral atom = 6; removing 2 electrons leaves 6-2 = 4 3d electrons.",
+        "hi": "उदासीन परमाणु में 6 संयोजी इलेक्ट्रॉन हैं; 2 इलेक्ट्रॉन निकलने पर d^4 विन्यास बचता है।"
+      },
+      "steps": {
+        "en": [
+          "Total 4s + 3d electrons in neutral atom = 6; removing 2 electrons leaves 6-2 = 4 3d electrons."
+        ],
+        "hi": [
+          "उदासीन परमाणु में 6 संयोजी इलेक्ट्रॉन हैं; 2 इलेक्ट्रॉन निकलने पर d^4 विन्यास बचता है।"
+        ]
+      }
+    },
+    "chemistry-coordination-compounds_Q184": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Using Δ_t ≈ (4/9)Δ₀ = (4/9) × 27000 = 12000 cm⁻¹.",
+        "hi": "Δ_t ≈ (4/9)Δ₀ = (4/9) × 27000 = 12000 cm⁻¹।"
+      },
+      "steps": {
+        "en": [
+          "Using Δ_t ≈ (4/9)Δ₀ = (4/9) × 27000 = 12000 cm⁻¹."
+        ],
+        "hi": [
+          "Δ_t ≈ (4/9)Δ₀ = (4/9) × 27000 = 12000 cm⁻¹।"
+        ]
+      }
+    },
+    "chemistry-coordination-compounds_Q185": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Primary valency = 4 and secondary valency = 4, so sum = 4 + 4 = 8.",
+        "hi": "प्राथमिक संयोजकता = 4 तथा द्वितीयक = 4, अतः योग = 8।"
+      },
+      "steps": {
+        "en": [
+          "Primary valency = 4 and secondary valency = 4, so sum = 4 + 4 = 8."
+        ],
+        "hi": [
+          "प्राथमिक संयोजकता = 4 तथा द्वितीयक = 4, अतः योग = 8।"
+        ]
+      }
+    },
+    "chemistry-coordination-compounds_Q186": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Each bidentate en ligand forms one 5-membered chelate ring with the metal, giving 3 ring(s).",
+        "hi": "प्रत्येक द्विदंती en लिगैंड धातु के साथ एक 5-सदस्यीय वलय बनाता है, अतः कुल 3 वलय बनेंगे।"
+      },
+      "steps": {
+        "en": [
+          "Each bidentate en ligand forms one 5-membered chelate ring with the metal, giving 3 ring(s)."
+        ],
+        "hi": [
+          "प्रत्येक द्विदंती en लिगैंड धातु के साथ एक 5-सदस्यीय वलय बनाता है, अतः कुल 3 वलय बनेंगे।"
+        ]
+      }
+    },
+    "chemistry-coordination-compounds_Q187": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "With van 't Hoff factor i = 4, ΔTf = i·Kf·m = 4 × 2.0 × 0.1 = 0.8 K.",
+        "hi": "वान्ट हॉफ गुणांक i = 4 के साथ ΔTf = i·Kf·m = 0.8 K।"
+      },
+      "steps": {
+        "en": [
+          "With van 't Hoff factor i = 4, ΔTf = i·Kf·m = 4 × 2.0 × 0.1 = 0.8 K."
+        ],
+        "hi": [
+          "वान्ट हॉफ गुणांक i = 4 के साथ ΔTf = i·Kf·m = 0.8 K।"
+        ]
+      }
+    },
+    "chemistry-coordination-compounds_Q188": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Each EDTA⁴⁻ ion is hexadentate (2 N + 4 O donors), supplying 6 × 3 = 18 donor atoms.",
+        "hi": "प्रत्येक EDTA⁴⁻ लिगैंड 6 दाता परमाणु (2 N + 4 O) देता है, अतः कुल 18 दाता परमाणु होंगे।"
+      },
+      "steps": {
+        "en": [
+          "Each EDTA⁴⁻ ion is hexadentate (2 N + 4 O donors), supplying 6 × 3 = 18 donor atoms."
+        ],
+        "hi": [
+          "प्रत्येक EDTA⁴⁻ लिगैंड 6 दाता परमाणु (2 N + 4 O) देता है, अतः कुल 18 दाता परमाणु होंगे।"
+        ]
+      }
+    },
+    "chemistry-coordination-compounds_Q189": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Comparing Δ₀ (19000 cm⁻¹) with P (18000 cm⁻¹) determines whether pairing is favorable, yielding a low-spin (strong-field) complex.",
+        "hi": "Δ₀ (19000 cm⁻¹) और P (18000 cm⁻¹) की तुलना से संकुल निम्न-चक्रण (प्रबल क्षेत्र) होगा।"
+      },
+      "steps": {
+        "en": [
+          "Comparing Δ₀ (19000 cm⁻¹) with P (18000 cm⁻¹) determines whether pairing is favorable, yielding a low-spin (strong-field) complex."
+        ],
+        "hi": [
+          "Δ₀ (19000 cm⁻¹) और P (18000 cm⁻¹) की तुलना से संकुल निम्न-चक्रण (प्रबल क्षेत्र) होगा।"
+        ]
+      }
+    },
+    "chemistry-coordination-compounds_Q190": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Total 4s + 3d electrons in neutral atom = 7; removing 2 electrons leaves 7-2 = 5 3d electrons.",
+        "hi": "उदासीन परमाणु में 7 संयोजी इलेक्ट्रॉन हैं; 2 इलेक्ट्रॉन निकलने पर d^5 विन्यास बचता है।"
+      },
+      "steps": {
+        "en": [
+          "Total 4s + 3d electrons in neutral atom = 7; removing 2 electrons leaves 7-2 = 5 3d electrons."
+        ],
+        "hi": [
+          "उदासीन परमाणु में 7 संयोजी इलेक्ट्रॉन हैं; 2 इलेक्ट्रॉन निकलने पर d^5 विन्यास बचता है।"
+        ]
+      }
+    },
+    "chemistry-coordination-compounds_Q191": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Using Δ_t ≈ (4/9)Δ₀ = (4/9) × 36000 = 16000 cm⁻¹.",
+        "hi": "Δ_t ≈ (4/9)Δ₀ = (4/9) × 36000 = 16000 cm⁻¹।"
+      },
+      "steps": {
+        "en": [
+          "Using Δ_t ≈ (4/9)Δ₀ = (4/9) × 36000 = 16000 cm⁻¹."
+        ],
+        "hi": [
+          "Δ_t ≈ (4/9)Δ₀ = (4/9) × 36000 = 16000 cm⁻¹।"
+        ]
+      }
+    },
+    "chemistry-coordination-compounds_Q192": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Primary valency = 2 and secondary valency = 6, so sum = 2 + 6 = 8.",
+        "hi": "प्राथमिक संयोजकता = 2 तथा द्वितीयक = 6, अतः योग = 8।"
+      },
+      "steps": {
+        "en": [
+          "Primary valency = 2 and secondary valency = 6, so sum = 2 + 6 = 8."
+        ],
+        "hi": [
+          "प्राथमिक संयोजकता = 2 तथा द्वितीयक = 6, अतः योग = 8।"
+        ]
+      }
+    },
+    "chemistry-coordination-compounds_Q193": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Each bidentate en ligand forms one 5-membered chelate ring with the metal, giving 1 ring(s).",
+        "hi": "प्रत्येक द्विदंती en लिगैंड धातु के साथ एक 5-सदस्यीय वलय बनाता है, अतः कुल 1 वलय बनेंगे।"
+      },
+      "steps": {
+        "en": [
+          "Each bidentate en ligand forms one 5-membered chelate ring with the metal, giving 1 ring(s)."
+        ],
+        "hi": [
+          "प्रत्येक द्विदंती en लिगैंड धातु के साथ एक 5-सदस्यीय वलय बनाता है, अतः कुल 1 वलय बनेंगे।"
+        ]
+      }
+    },
+    "chemistry-coordination-compounds_Q194": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "With van 't Hoff factor i = 5, ΔTf = i·Kf·m = 5 × 2.0 × 0.1 = 1.0 K.",
+        "hi": "वान्ट हॉफ गुणांक i = 5 के साथ ΔTf = i·Kf·m = 1.0 K।"
+      },
+      "steps": {
+        "en": [
+          "With van 't Hoff factor i = 5, ΔTf = i·Kf·m = 5 × 2.0 × 0.1 = 1.0 K."
+        ],
+        "hi": [
+          "वान्ट हॉफ गुणांक i = 5 के साथ ΔTf = i·Kf·m = 1.0 K।"
+        ]
+      }
+    },
+    "chemistry-coordination-compounds_Q195": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Each EDTA⁴⁻ ion is hexadentate (2 N + 4 O donors), supplying 6 × 1 = 6 donor atoms.",
+        "hi": "प्रत्येक EDTA⁴⁻ लिगैंड 6 दाता परमाणु (2 N + 4 O) देता है, अतः कुल 6 दाता परमाणु होंगे।"
+      },
+      "steps": {
+        "en": [
+          "Each EDTA⁴⁻ ion is hexadentate (2 N + 4 O donors), supplying 6 × 1 = 6 donor atoms."
+        ],
+        "hi": [
+          "प्रत्येक EDTA⁴⁻ लिगैंड 6 दाता परमाणु (2 N + 4 O) देता है, अतः कुल 6 दाता परमाणु होंगे।"
+        ]
+      }
+    },
+    "chemistry-coordination-compounds_Q196": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Comparing Δ₀ (21000 cm⁻¹) with P (12000 cm⁻¹) determines whether pairing is favorable, yielding a low-spin (strong-field) complex.",
+        "hi": "Δ₀ (21000 cm⁻¹) और P (12000 cm⁻¹) की तुलना से संकुल निम्न-चक्रण (प्रबल क्षेत्र) होगा।"
+      },
+      "steps": {
+        "en": [
+          "Comparing Δ₀ (21000 cm⁻¹) with P (12000 cm⁻¹) determines whether pairing is favorable, yielding a low-spin (strong-field) complex."
+        ],
+        "hi": [
+          "Δ₀ (21000 cm⁻¹) और P (12000 cm⁻¹) की तुलना से संकुल निम्न-चक्रण (प्रबल क्षेत्र) होगा।"
+        ]
+      }
+    },
+    "chemistry-coordination-compounds_Q197": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Total 4s + 3d electrons in neutral atom = 8; removing 2 electrons leaves 8-2 = 6 3d electrons.",
+        "hi": "उदासीन परमाणु में 8 संयोजी इलेक्ट्रॉन हैं; 2 इलेक्ट्रॉन निकलने पर d^6 विन्यास बचता है।"
+      },
+      "steps": {
+        "en": [
+          "Total 4s + 3d electrons in neutral atom = 8; removing 2 electrons leaves 8-2 = 6 3d electrons."
+        ],
+        "hi": [
+          "उदासीन परमाणु में 8 संयोजी इलेक्ट्रॉन हैं; 2 इलेक्ट्रॉन निकलने पर d^6 विन्यास बचता है।"
+        ]
+      }
+    },
+    "chemistry-coordination-compounds_Q198": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Using Δ_t ≈ (4/9)Δ₀ = (4/9) × 45000 = 20000 cm⁻¹.",
+        "hi": "Δ_t ≈ (4/9)Δ₀ = (4/9) × 45000 = 20000 cm⁻¹।"
+      },
+      "steps": {
+        "en": [
+          "Using Δ_t ≈ (4/9)Δ₀ = (4/9) × 45000 = 20000 cm⁻¹."
+        ],
+        "hi": [
+          "Δ_t ≈ (4/9)Δ₀ = (4/9) × 45000 = 20000 cm⁻¹।"
+        ]
+      }
+    },
+    "chemistry-coordination-compounds_Q199": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Primary valency = 3 and secondary valency = 4, so sum = 3 + 4 = 7.",
+        "hi": "प्राथमिक संयोजकता = 3 तथा द्वितीयक = 4, अतः योग = 7।"
+      },
+      "steps": {
+        "en": [
+          "Primary valency = 3 and secondary valency = 4, so sum = 3 + 4 = 7."
+        ],
+        "hi": [
+          "प्राथमिक संयोजकता = 3 तथा द्वितीयक = 4, अतः योग = 7।"
+        ]
+      }
+    },
+    "chemistry-coordination-compounds_Q200": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Each bidentate en ligand forms one 5-membered chelate ring with the metal, giving 2 ring(s).",
+        "hi": "प्रत्येक द्विदंती en लिगैंड धातु के साथ एक 5-सदस्यीय वलय बनाता है, अतः कुल 2 वलय बनेंगे।"
+      },
+      "steps": {
+        "en": [
+          "Each bidentate en ligand forms one 5-membered chelate ring with the metal, giving 2 ring(s)."
+        ],
+        "hi": [
+          "प्रत्येक द्विदंती en लिगैंड धातु के साथ एक 5-सदस्यीय वलय बनाता है, अतः कुल 2 वलय बनेंगे।"
+        ]
+      }
+    },
+    "chemistry-coordination-compounds_Q201": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "With van 't Hoff factor i = 2, ΔTf = i·Kf·m = 2 × 2.0 × 0.2 = 0.8 K.",
+        "hi": "वान्ट हॉफ गुणांक i = 2 के साथ ΔTf = i·Kf·m = 0.8 K।"
+      },
+      "steps": {
+        "en": [
+          "With van 't Hoff factor i = 2, ΔTf = i·Kf·m = 2 × 2.0 × 0.2 = 0.8 K."
+        ],
+        "hi": [
+          "वान्ट हॉफ गुणांक i = 2 के साथ ΔTf = i·Kf·m = 0.8 K।"
+        ]
+      }
+    },
+    "chemistry-coordination-compounds_Q202": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Each EDTA⁴⁻ ion is hexadentate (2 N + 4 O donors), supplying 6 × 2 = 12 donor atoms.",
+        "hi": "प्रत्येक EDTA⁴⁻ लिगैंड 6 दाता परमाणु (2 N + 4 O) देता है, अतः कुल 12 दाता परमाणु होंगे।"
+      },
+      "steps": {
+        "en": [
+          "Each EDTA⁴⁻ ion is hexadentate (2 N + 4 O donors), supplying 6 × 2 = 12 donor atoms."
+        ],
+        "hi": [
+          "प्रत्येक EDTA⁴⁻ लिगैंड 6 दाता परमाणु (2 N + 4 O) देता है, अतः कुल 12 दाता परमाणु होंगे।"
+        ]
+      }
+    },
+    "chemistry-coordination-compounds_Q203": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Comparing Δ₀ (23000 cm⁻¹) with P (18000 cm⁻¹) determines whether pairing is favorable, yielding a low-spin (strong-field) complex.",
+        "hi": "Δ₀ (23000 cm⁻¹) और P (18000 cm⁻¹) की तुलना से संकुल निम्न-चक्रण (प्रबल क्षेत्र) होगा।"
+      },
+      "steps": {
+        "en": [
+          "Comparing Δ₀ (23000 cm⁻¹) with P (18000 cm⁻¹) determines whether pairing is favorable, yielding a low-spin (strong-field) complex."
+        ],
+        "hi": [
+          "Δ₀ (23000 cm⁻¹) और P (18000 cm⁻¹) की तुलना से संकुल निम्न-चक्रण (प्रबल क्षेत्र) होगा।"
+        ]
+      }
+    },
+    "chemistry-coordination-compounds_Q204": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Total 4s + 3d electrons in neutral atom = 9; removing 2 electrons leaves 9-2 = 7 3d electrons.",
+        "hi": "उदासीन परमाणु में 9 संयोजी इलेक्ट्रॉन हैं; 2 इलेक्ट्रॉन निकलने पर d^7 विन्यास बचता है।"
+      },
+      "steps": {
+        "en": [
+          "Total 4s + 3d electrons in neutral atom = 9; removing 2 electrons leaves 9-2 = 7 3d electrons."
+        ],
+        "hi": [
+          "उदासीन परमाणु में 9 संयोजी इलेक्ट्रॉन हैं; 2 इलेक्ट्रॉन निकलने पर d^7 विन्यास बचता है।"
+        ]
+      }
+    },
+    "chemistry-coordination-compounds_Q205": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Using Δ_t ≈ (4/9)Δ₀ = (4/9) × 9000 = 4000 cm⁻¹.",
+        "hi": "Δ_t ≈ (4/9)Δ₀ = (4/9) × 9000 = 4000 cm⁻¹।"
+      },
+      "steps": {
+        "en": [
+          "Using Δ_t ≈ (4/9)Δ₀ = (4/9) × 9000 = 4000 cm⁻¹."
+        ],
+        "hi": [
+          "Δ_t ≈ (4/9)Δ₀ = (4/9) × 9000 = 4000 cm⁻¹।"
+        ]
+      }
+    },
+    "chemistry-coordination-compounds_Q206": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Primary valency = 4 and secondary valency = 6, so sum = 4 + 6 = 10.",
+        "hi": "प्राथमिक संयोजकता = 4 तथा द्वितीयक = 6, अतः योग = 10।"
+      },
+      "steps": {
+        "en": [
+          "Primary valency = 4 and secondary valency = 6, so sum = 4 + 6 = 10."
+        ],
+        "hi": [
+          "प्राथमिक संयोजकता = 4 तथा द्वितीयक = 6, अतः योग = 10।"
+        ]
+      }
+    },
+    "chemistry-coordination-compounds_Q207": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Each bidentate en ligand forms one 5-membered chelate ring with the metal, giving 3 ring(s).",
+        "hi": "प्रत्येक द्विदंती en लिगैंड धातु के साथ एक 5-सदस्यीय वलय बनाता है, अतः कुल 3 वलय बनेंगे।"
+      },
+      "steps": {
+        "en": [
+          "Each bidentate en ligand forms one 5-membered chelate ring with the metal, giving 3 ring(s)."
+        ],
+        "hi": [
+          "प्रत्येक द्विदंती en लिगैंड धातु के साथ एक 5-सदस्यीय वलय बनाता है, अतः कुल 3 वलय बनेंगे।"
+        ]
+      }
+    },
+    "chemistry-coordination-compounds_Q208": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "With van 't Hoff factor i = 3, ΔTf = i·Kf·m = 3 × 2.0 × 0.2 = 1.2 K.",
+        "hi": "वान्ट हॉफ गुणांक i = 3 के साथ ΔTf = i·Kf·m = 1.2 K।"
+      },
+      "steps": {
+        "en": [
+          "With van 't Hoff factor i = 3, ΔTf = i·Kf·m = 3 × 2.0 × 0.2 = 1.2 K."
+        ],
+        "hi": [
+          "वान्ट हॉफ गुणांक i = 3 के साथ ΔTf = i·Kf·m = 1.2 K।"
+        ]
+      }
+    },
+    "chemistry-coordination-compounds_Q209": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Each EDTA⁴⁻ ion is hexadentate (2 N + 4 O donors), supplying 6 × 3 = 18 donor atoms.",
+        "hi": "प्रत्येक EDTA⁴⁻ लिगैंड 6 दाता परमाणु (2 N + 4 O) देता है, अतः कुल 18 दाता परमाणु होंगे।"
+      },
+      "steps": {
+        "en": [
+          "Each EDTA⁴⁻ ion is hexadentate (2 N + 4 O donors), supplying 6 × 3 = 18 donor atoms."
+        ],
+        "hi": [
+          "प्रत्येक EDTA⁴⁻ लिगैंड 6 दाता परमाणु (2 N + 4 O) देता है, अतः कुल 18 दाता परमाणु होंगे।"
+        ]
+      }
+    },
+    "chemistry-coordination-compounds_Q210": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Comparing Δ₀ (25000 cm⁻¹) with P (12000 cm⁻¹) determines whether pairing is favorable, yielding a low-spin (strong-field) complex.",
+        "hi": "Δ₀ (25000 cm⁻¹) और P (12000 cm⁻¹) की तुलना से संकुल निम्न-चक्रण (प्रबल क्षेत्र) होगा।"
+      },
+      "steps": {
+        "en": [
+          "Comparing Δ₀ (25000 cm⁻¹) with P (12000 cm⁻¹) determines whether pairing is favorable, yielding a low-spin (strong-field) complex."
+        ],
+        "hi": [
+          "Δ₀ (25000 cm⁻¹) और P (12000 cm⁻¹) की तुलना से संकुल निम्न-चक्रण (प्रबल क्षेत्र) होगा।"
+        ]
+      }
+    },
+    "chemistry-coordination-compounds_Q211": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Total 4s + 3d electrons in neutral atom = 10; removing 2 electrons leaves 10-2 = 8 3d electrons.",
+        "hi": "उदासीन परमाणु में 10 संयोजी इलेक्ट्रॉन हैं; 2 इलेक्ट्रॉन निकलने पर d^8 विन्यास बचता है।"
+      },
+      "steps": {
+        "en": [
+          "Total 4s + 3d electrons in neutral atom = 10; removing 2 electrons leaves 10-2 = 8 3d electrons."
+        ],
+        "hi": [
+          "उदासीन परमाणु में 10 संयोजी इलेक्ट्रॉन हैं; 2 इलेक्ट्रॉन निकलने पर d^8 विन्यास बचता है।"
+        ]
+      }
+    },
+    "chemistry-coordination-compounds_Q212": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Using Δ_t ≈ (4/9)Δ₀ = (4/9) × 18000 = 8000 cm⁻¹.",
+        "hi": "Δ_t ≈ (4/9)Δ₀ = (4/9) × 18000 = 8000 cm⁻¹।"
+      },
+      "steps": {
+        "en": [
+          "Using Δ_t ≈ (4/9)Δ₀ = (4/9) × 18000 = 8000 cm⁻¹."
+        ],
+        "hi": [
+          "Δ_t ≈ (4/9)Δ₀ = (4/9) × 18000 = 8000 cm⁻¹।"
+        ]
+      }
+    },
+    "chemistry-coordination-compounds_Q213": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Primary valency = 2 and secondary valency = 4, so sum = 2 + 4 = 6.",
+        "hi": "प्राथमिक संयोजकता = 2 तथा द्वितीयक = 4, अतः योग = 6।"
+      },
+      "steps": {
+        "en": [
+          "Primary valency = 2 and secondary valency = 4, so sum = 2 + 4 = 6."
+        ],
+        "hi": [
+          "प्राथमिक संयोजकता = 2 तथा द्वितीयक = 4, अतः योग = 6।"
+        ]
+      }
+    },
+    "chemistry-coordination-compounds_Q214": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Each bidentate en ligand forms one 5-membered chelate ring with the metal, giving 1 ring(s).",
+        "hi": "प्रत्येक द्विदंती en लिगैंड धातु के साथ एक 5-सदस्यीय वलय बनाता है, अतः कुल 1 वलय बनेंगे।"
+      },
+      "steps": {
+        "en": [
+          "Each bidentate en ligand forms one 5-membered chelate ring with the metal, giving 1 ring(s)."
+        ],
+        "hi": [
+          "प्रत्येक द्विदंती en लिगैंड धातु के साथ एक 5-सदस्यीय वलय बनाता है, अतः कुल 1 वलय बनेंगे।"
+        ]
+      }
+    },
+    "chemistry-coordination-compounds_Q215": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "With van 't Hoff factor i = 4, ΔTf = i·Kf·m = 4 × 2.0 × 0.2 = 1.6 K.",
+        "hi": "वान्ट हॉफ गुणांक i = 4 के साथ ΔTf = i·Kf·m = 1.6 K।"
+      },
+      "steps": {
+        "en": [
+          "With van 't Hoff factor i = 4, ΔTf = i·Kf·m = 4 × 2.0 × 0.2 = 1.6 K."
+        ],
+        "hi": [
+          "वान्ट हॉफ गुणांक i = 4 के साथ ΔTf = i·Kf·m = 1.6 K।"
+        ]
+      }
+    },
+    "chemistry-coordination-compounds_Q216": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Each EDTA⁴⁻ ion is hexadentate (2 N + 4 O donors), supplying 6 × 1 = 6 donor atoms.",
+        "hi": "प्रत्येक EDTA⁴⁻ लिगैंड 6 दाता परमाणु (2 N + 4 O) देता है, अतः कुल 6 दाता परमाणु होंगे।"
+      },
+      "steps": {
+        "en": [
+          "Each EDTA⁴⁻ ion is hexadentate (2 N + 4 O donors), supplying 6 × 1 = 6 donor atoms."
+        ],
+        "hi": [
+          "प्रत्येक EDTA⁴⁻ लिगैंड 6 दाता परमाणु (2 N + 4 O) देता है, अतः कुल 6 दाता परमाणु होंगे।"
+        ]
+      }
+    },
+    "chemistry-coordination-compounds_Q217": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Comparing Δ₀ (15000 cm⁻¹) with P (18000 cm⁻¹) determines whether pairing is favorable, yielding a high-spin (weak-field) complex.",
+        "hi": "Δ₀ (15000 cm⁻¹) और P (18000 cm⁻¹) की तुलना से संकुल उच्च-चक्रण (दुर्बल क्षेत्र) होगा।"
+      },
+      "steps": {
+        "en": [
+          "Comparing Δ₀ (15000 cm⁻¹) with P (18000 cm⁻¹) determines whether pairing is favorable, yielding a high-spin (weak-field) complex."
+        ],
+        "hi": [
+          "Δ₀ (15000 cm⁻¹) और P (18000 cm⁻¹) की तुलना से संकुल उच्च-चक्रण (दुर्बल क्षेत्र) होगा।"
+        ]
+      }
+    },
+    "chemistry-coordination-compounds_Q218": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Total 4s + 3d electrons in neutral atom = 11; removing 2 electrons leaves 11-2 = 9 3d electrons.",
+        "hi": "उदासीन परमाणु में 11 संयोजी इलेक्ट्रॉन हैं; 2 इलेक्ट्रॉन निकलने पर d^9 विन्यास बचता है।"
+      },
+      "steps": {
+        "en": [
+          "Total 4s + 3d electrons in neutral atom = 11; removing 2 electrons leaves 11-2 = 9 3d electrons."
+        ],
+        "hi": [
+          "उदासीन परमाणु में 11 संयोजी इलेक्ट्रॉन हैं; 2 इलेक्ट्रॉन निकलने पर d^9 विन्यास बचता है।"
+        ]
+      }
+    },
+    "chemistry-coordination-compounds_Q219": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Using Δ_t ≈ (4/9)Δ₀ = (4/9) × 27000 = 12000 cm⁻¹.",
+        "hi": "Δ_t ≈ (4/9)Δ₀ = (4/9) × 27000 = 12000 cm⁻¹।"
+      },
+      "steps": {
+        "en": [
+          "Using Δ_t ≈ (4/9)Δ₀ = (4/9) × 27000 = 12000 cm⁻¹."
+        ],
+        "hi": [
+          "Δ_t ≈ (4/9)Δ₀ = (4/9) × 27000 = 12000 cm⁻¹।"
+        ]
+      }
+    },
+    "chemistry-coordination-compounds_Q220": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Primary valency = 3 and secondary valency = 6, so sum = 3 + 6 = 9.",
+        "hi": "प्राथमिक संयोजकता = 3 तथा द्वितीयक = 6, अतः योग = 9।"
+      },
+      "steps": {
+        "en": [
+          "Primary valency = 3 and secondary valency = 6, so sum = 3 + 6 = 9."
+        ],
+        "hi": [
+          "प्राथमिक संयोजकता = 3 तथा द्वितीयक = 6, अतः योग = 9।"
+        ]
+      }
+    },
+    "chemistry-coordination-compounds_Q221": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Each bidentate en ligand forms one 5-membered chelate ring with the metal, giving 2 ring(s).",
+        "hi": "प्रत्येक द्विदंती en लिगैंड धातु के साथ एक 5-सदस्यीय वलय बनाता है, अतः कुल 2 वलय बनेंगे।"
+      },
+      "steps": {
+        "en": [
+          "Each bidentate en ligand forms one 5-membered chelate ring with the metal, giving 2 ring(s)."
+        ],
+        "hi": [
+          "प्रत्येक द्विदंती en लिगैंड धातु के साथ एक 5-सदस्यीय वलय बनाता है, अतः कुल 2 वलय बनेंगे।"
+        ]
+      }
+    },
+    "chemistry-coordination-compounds_Q222": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "With van 't Hoff factor i = 5, ΔTf = i·Kf·m = 5 × 2.0 × 0.2 = 2.0 K.",
+        "hi": "वान्ट हॉफ गुणांक i = 5 के साथ ΔTf = i·Kf·m = 2.0 K।"
+      },
+      "steps": {
+        "en": [
+          "With van 't Hoff factor i = 5, ΔTf = i·Kf·m = 5 × 2.0 × 0.2 = 2.0 K."
+        ],
+        "hi": [
+          "वान्ट हॉफ गुणांक i = 5 के साथ ΔTf = i·Kf·m = 2.0 K।"
+        ]
+      }
+    },
+    "chemistry-coordination-compounds_Q223": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Each EDTA⁴⁻ ion is hexadentate (2 N + 4 O donors), supplying 6 × 2 = 12 donor atoms.",
+        "hi": "प्रत्येक EDTA⁴⁻ लिगैंड 6 दाता परमाणु (2 N + 4 O) देता है, अतः कुल 12 दाता परमाणु होंगे।"
+      },
+      "steps": {
+        "en": [
+          "Each EDTA⁴⁻ ion is hexadentate (2 N + 4 O donors), supplying 6 × 2 = 12 donor atoms."
+        ],
+        "hi": [
+          "प्रत्येक EDTA⁴⁻ लिगैंड 6 दाता परमाणु (2 N + 4 O) देता है, अतः कुल 12 दाता परमाणु होंगे।"
+        ]
+      }
+    },
+    "chemistry-coordination-compounds_Q224": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Comparing Δ₀ (17000 cm⁻¹) with P (12000 cm⁻¹) determines whether pairing is favorable, yielding a low-spin (strong-field) complex.",
+        "hi": "Δ₀ (17000 cm⁻¹) और P (12000 cm⁻¹) की तुलना से संकुल निम्न-चक्रण (प्रबल क्षेत्र) होगा।"
+      },
+      "steps": {
+        "en": [
+          "Comparing Δ₀ (17000 cm⁻¹) with P (12000 cm⁻¹) determines whether pairing is favorable, yielding a low-spin (strong-field) complex."
+        ],
+        "hi": [
+          "Δ₀ (17000 cm⁻¹) और P (12000 cm⁻¹) की तुलना से संकुल निम्न-चक्रण (प्रबल क्षेत्र) होगा।"
+        ]
+      }
+    },
+    "chemistry-coordination-compounds_Q225": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Total 4s + 3d electrons in neutral atom = 4; removing 3 electrons leaves 4-3 = 1 3d electrons.",
+        "hi": "उदासीन परमाणु में 4 संयोजी इलेक्ट्रॉन हैं; 3 इलेक्ट्रॉन निकलने पर d^1 विन्यास बचता है।"
+      },
+      "steps": {
+        "en": [
+          "Total 4s + 3d electrons in neutral atom = 4; removing 3 electrons leaves 4-3 = 1 3d electrons."
+        ],
+        "hi": [
+          "उदासीन परमाणु में 4 संयोजी इलेक्ट्रॉन हैं; 3 इलेक्ट्रॉन निकलने पर d^1 विन्यास बचता है।"
+        ]
+      }
+    },
+    "chemistry-coordination-compounds_Q226": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "More negative charge on the metal increases dπ → π*(CO) backbonding, weakening the C–O bond and lowering ν_CO.",
+        "hi": "धातु पर अधिक ऋणावेश dπ → π*(CO) पश्च-आबंधन को बढ़ाता है, जिससे C–O बंध दुर्बल और ν_CO कम होता है।"
+      },
+      "steps": {
+        "en": [
+          "Higher negative charge ⇒ stronger M→CO π-backbonding.",
+          "Stronger backbonding populates π*(CO) ⇒ lower ν_CO."
+        ],
+        "hi": [
+          "अधिक ऋणावेश ⇒ अधिक पश्च-आबंधन ⇒ कम ν_CO।",
+          "सही क्रम: [V(CO)₆]⁻ < [Cr(CO)₆] < [Mn(CO)₆]⁺।"
+        ]
+      }
+    },
+    "chemistry-coordination-compounds_Q227": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "In [PtCl₄]²⁻, the first NH₃ enters anywhere giving [Pt(NH₃)Cl₃]⁻. Because Cl⁻ has a greater trans-effect than NH₃, the second NH₃ substitutes trans to a Cl⁻ (cis to the first NH₃).",
+        "hi": "[PtCl₄]²⁻ में पहला NH₃ [Pt(NH₃)Cl₃]⁻ बनाता है। Cl⁻ का ट्रांस-प्रभाव NH₃ से अधिक होने के कारण दूसरा NH₃, Cl⁻ के ट्रांस (अर्थात् पहले NH₃ के सिस) जुड़ता है।"
+      },
+      "steps": {
+        "en": [
+          "Compare trans-effect: Cl⁻ > NH₃.",
+          "Substitution in [Pt(NH₃)Cl₃]⁻ occurs trans to Cl⁻ ⇒ cis isomer."
+        ],
+        "hi": [
+          "ट्रांस-प्रभाव क्रम: Cl⁻ > NH₃।",
+          "[PtCl₄]²⁻ + 2 NH₃ → cis-[Pt(NH₃)₂Cl₂]।"
+        ]
+      }
+    },
+    "chemistry-coordination-compounds_Q228": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Using Δ_t ≈ (4/9)Δ₀ = (4/9) × 36000 = 16000 cm⁻¹.",
+        "hi": "Δ_t ≈ (4/9)Δ₀ = (4/9) × 36000 = 16000 cm⁻¹।"
+      },
+      "steps": {
+        "en": [
+          "Using Δ_t ≈ (4/9)Δ₀ = (4/9) × 36000 = 16000 cm⁻¹."
+        ],
+        "hi": [
+          "Δ_t ≈ (4/9)Δ₀ = (4/9) × 36000 = 16000 cm⁻¹।"
+        ]
+      }
+    },
+    "chemistry-coordination-compounds_Q229": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Primary valency = 4 and secondary valency = 4, so sum = 4 + 4 = 8.",
+        "hi": "प्राथमिक संयोजकता = 4 तथा द्वितीयक = 4, अतः योग = 8।"
+      },
+      "steps": {
+        "en": [
+          "Primary valency = 4 and secondary valency = 4, so sum = 4 + 4 = 8."
+        ],
+        "hi": [
+          "प्राथमिक संयोजकता = 4 तथा द्वितीयक = 4, अतः योग = 8।"
+        ]
+      }
+    },
+    "chemistry-coordination-compounds_Q230": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Each bidentate en ligand forms one 5-membered chelate ring with the metal, giving 3 ring(s).",
+        "hi": "प्रत्येक द्विदंती en लिगैंड धातु के साथ एक 5-सदस्यीय वलय बनाता है, अतः कुल 3 वलय बनेंगे।"
+      },
+      "steps": {
+        "en": [
+          "Each bidentate en ligand forms one 5-membered chelate ring with the metal, giving 3 ring(s)."
+        ],
+        "hi": [
+          "प्रत्येक द्विदंती en लिगैंड धातु के साथ एक 5-सदस्यीय वलय बनाता है, अतः कुल 3 वलय बनेंगे।"
+        ]
+      }
+    },
+    "chemistry-coordination-compounds_Q231": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "With van 't Hoff factor i = 2, ΔTf = i·Kf·m = 2 × 2.0 × 0.3 = 1.2 K.",
+        "hi": "वान्ट हॉफ गुणांक i = 2 के साथ ΔTf = i·Kf·m = 1.2 K।"
+      },
+      "steps": {
+        "en": [
+          "With van 't Hoff factor i = 2, ΔTf = i·Kf·m = 2 × 2.0 × 0.3 = 1.2 K."
+        ],
+        "hi": [
+          "वान्ट हॉफ गुणांक i = 2 के साथ ΔTf = i·Kf·m = 1.2 K।"
+        ]
+      }
+    },
+    "chemistry-coordination-compounds_Q232": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Each EDTA⁴⁻ ion is hexadentate (2 N + 4 O donors), supplying 6 × 3 = 18 donor atoms.",
+        "hi": "प्रत्येक EDTA⁴⁻ लिगैंड 6 दाता परमाणु (2 N + 4 O) देता है, अतः कुल 18 दाता परमाणु होंगे।"
+      },
+      "steps": {
+        "en": [
+          "Each EDTA⁴⁻ ion is hexadentate (2 N + 4 O donors), supplying 6 × 3 = 18 donor atoms."
+        ],
+        "hi": [
+          "प्रत्येक EDTA⁴⁻ लिगैंड 6 दाता परमाणु (2 N + 4 O) देता है, अतः कुल 18 दाता परमाणु होंगे।"
+        ]
+      }
+    },
+    "chemistry-coordination-compounds_Q233": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Comparing Δ₀ (19000 cm⁻¹) with P (18000 cm⁻¹) determines whether pairing is favorable, yielding a low-spin (strong-field) complex.",
+        "hi": "Δ₀ (19000 cm⁻¹) और P (18000 cm⁻¹) की तुलना से संकुल निम्न-चक्रण (प्रबल क्षेत्र) होगा।"
+      },
+      "steps": {
+        "en": [
+          "Comparing Δ₀ (19000 cm⁻¹) with P (18000 cm⁻¹) determines whether pairing is favorable, yielding a low-spin (strong-field) complex."
+        ],
+        "hi": [
+          "Δ₀ (19000 cm⁻¹) और P (18000 cm⁻¹) की तुलना से संकुल निम्न-चक्रण (प्रबल क्षेत्र) होगा।"
+        ]
+      }
+    },
+    "chemistry-coordination-compounds_Q234": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Total 4s + 3d electrons in neutral atom = 5; removing 3 electrons leaves 5-3 = 2 3d electrons.",
+        "hi": "उदासीन परमाणु में 5 संयोजी इलेक्ट्रॉन हैं; 3 इलेक्ट्रॉन निकलने पर d^2 विन्यास बचता है।"
+      },
+      "steps": {
+        "en": [
+          "Total 4s + 3d electrons in neutral atom = 5; removing 3 electrons leaves 5-3 = 2 3d electrons."
+        ],
+        "hi": [
+          "उदासीन परमाणु में 5 संयोजी इलेक्ट्रॉन हैं; 3 इलेक्ट्रॉन निकलने पर d^2 विन्यास बचता है।"
+        ]
+      }
+    },
+    "chemistry-coordination-compounds_Q235": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Using Δ_t ≈ (4/9)Δ₀ = (4/9) × 45000 = 20000 cm⁻¹.",
+        "hi": "Δ_t ≈ (4/9)Δ₀ = (4/9) × 45000 = 20000 cm⁻¹।"
+      },
+      "steps": {
+        "en": [
+          "Using Δ_t ≈ (4/9)Δ₀ = (4/9) × 45000 = 20000 cm⁻¹."
+        ],
+        "hi": [
+          "Δ_t ≈ (4/9)Δ₀ = (4/9) × 45000 = 20000 cm⁻¹।"
+        ]
+      }
+    },
+    "chemistry-coordination-compounds_Q236": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Primary valency = 2 and secondary valency = 6, so sum = 2 + 6 = 8.",
+        "hi": "प्राथमिक संयोजकता = 2 तथा द्वितीयक = 6, अतः योग = 8।"
+      },
+      "steps": {
+        "en": [
+          "Primary valency = 2 and secondary valency = 6, so sum = 2 + 6 = 8."
+        ],
+        "hi": [
+          "प्राथमिक संयोजकता = 2 तथा द्वितीयक = 6, अतः योग = 8।"
+        ]
+      }
+    },
+    "chemistry-coordination-compounds_Q237": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Each bidentate en ligand forms one 5-membered chelate ring with the metal, giving 1 ring(s).",
+        "hi": "प्रत्येक द्विदंती en लिगैंड धातु के साथ एक 5-सदस्यीय वलय बनाता है, अतः कुल 1 वलय बनेंगे।"
+      },
+      "steps": {
+        "en": [
+          "Each bidentate en ligand forms one 5-membered chelate ring with the metal, giving 1 ring(s)."
+        ],
+        "hi": [
+          "प्रत्येक द्विदंती en लिगैंड धातु के साथ एक 5-सदस्यीय वलय बनाता है, अतः कुल 1 वलय बनेंगे।"
+        ]
+      }
+    },
+    "chemistry-coordination-compounds_Q238": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "With van 't Hoff factor i = 3, ΔTf = i·Kf·m = 3 × 2.0 × 0.3 = 1.8 K.",
+        "hi": "वान्ट हॉफ गुणांक i = 3 के साथ ΔTf = i·Kf·m = 1.8 K।"
+      },
+      "steps": {
+        "en": [
+          "With van 't Hoff factor i = 3, ΔTf = i·Kf·m = 3 × 2.0 × 0.3 = 1.8 K."
+        ],
+        "hi": [
+          "वान्ट हॉफ गुणांक i = 3 के साथ ΔTf = i·Kf·m = 1.8 K।"
+        ]
+      }
+    },
+    "chemistry-coordination-compounds_Q239": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Each EDTA⁴⁻ ion is hexadentate (2 N + 4 O donors), supplying 6 × 1 = 6 donor atoms.",
+        "hi": "प्रत्येक EDTA⁴⁻ लिगैंड 6 दाता परमाणु (2 N + 4 O) देता है, अतः कुल 6 दाता परमाणु होंगे।"
+      },
+      "steps": {
+        "en": [
+          "Each EDTA⁴⁻ ion is hexadentate (2 N + 4 O donors), supplying 6 × 1 = 6 donor atoms."
+        ],
+        "hi": [
+          "प्रत्येक EDTA⁴⁻ लिगैंड 6 दाता परमाणु (2 N + 4 O) देता है, अतः कुल 6 दाता परमाणु होंगे।"
+        ]
+      }
+    },
+    "chemistry-coordination-compounds_Q240": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Comparing Δ₀ (21000 cm⁻¹) with P (12000 cm⁻¹) determines whether pairing is favorable, yielding a low-spin (strong-field) complex.",
+        "hi": "Δ₀ (21000 cm⁻¹) और P (12000 cm⁻¹) की तुलना से संकुल निम्न-चक्रण (प्रबल क्षेत्र) होगा।"
+      },
+      "steps": {
+        "en": [
+          "Comparing Δ₀ (21000 cm⁻¹) with P (12000 cm⁻¹) determines whether pairing is favorable, yielding a low-spin (strong-field) complex."
+        ],
+        "hi": [
+          "Δ₀ (21000 cm⁻¹) और P (12000 cm⁻¹) की तुलना से संकुल निम्न-चक्रण (प्रबल क्षेत्र) होगा।"
+        ]
+      }
+    },
+    "chemistry-coordination-compounds_Q241": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Total 4s + 3d electrons in neutral atom = 6; removing 3 electrons leaves 6-3 = 3 3d electrons.",
+        "hi": "उदासीन परमाणु में 6 संयोजी इलेक्ट्रॉन हैं; 3 इलेक्ट्रॉन निकलने पर d^3 विन्यास बचता है।"
+      },
+      "steps": {
+        "en": [
+          "Total 4s + 3d electrons in neutral atom = 6; removing 3 electrons leaves 6-3 = 3 3d electrons."
+        ],
+        "hi": [
+          "उदासीन परमाणु में 6 संयोजी इलेक्ट्रॉन हैं; 3 इलेक्ट्रॉन निकलने पर d^3 विन्यास बचता है।"
+        ]
+      }
+    },
+    "chemistry-coordination-compounds_Q242": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Using Δ_t ≈ (4/9)Δ₀ = (4/9) × 9000 = 4000 cm⁻¹.",
+        "hi": "Δ_t ≈ (4/9)Δ₀ = (4/9) × 9000 = 4000 cm⁻¹।"
+      },
+      "steps": {
+        "en": [
+          "Using Δ_t ≈ (4/9)Δ₀ = (4/9) × 9000 = 4000 cm⁻¹."
+        ],
+        "hi": [
+          "Δ_t ≈ (4/9)Δ₀ = (4/9) × 9000 = 4000 cm⁻¹।"
+        ]
+      }
+    },
+    "chemistry-coordination-compounds_Q243": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Primary valency = 3 and secondary valency = 4, so sum = 3 + 4 = 7.",
+        "hi": "प्राथमिक संयोजकता = 3 तथा द्वितीयक = 4, अतः योग = 7।"
+      },
+      "steps": {
+        "en": [
+          "Primary valency = 3 and secondary valency = 4, so sum = 3 + 4 = 7."
+        ],
+        "hi": [
+          "प्राथमिक संयोजकता = 3 तथा द्वितीयक = 4, अतः योग = 7।"
+        ]
+      }
+    },
+    "chemistry-coordination-compounds_Q244": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Each bidentate en ligand forms one 5-membered chelate ring with the metal, giving 2 ring(s).",
+        "hi": "प्रत्येक द्विदंती en लिगैंड धातु के साथ एक 5-सदस्यीय वलय बनाता है, अतः कुल 2 वलय बनेंगे।"
+      },
+      "steps": {
+        "en": [
+          "Each bidentate en ligand forms one 5-membered chelate ring with the metal, giving 2 ring(s)."
+        ],
+        "hi": [
+          "प्रत्येक द्विदंती en लिगैंड धातु के साथ एक 5-सदस्यीय वलय बनाता है, अतः कुल 2 वलय बनेंगे।"
+        ]
+      }
+    },
+    "chemistry-coordination-compounds_Q245": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "With van 't Hoff factor i = 4, ΔTf = i·Kf·m = 4 × 2.0 × 0.3 = 2.4 K.",
+        "hi": "वान्ट हॉफ गुणांक i = 4 के साथ ΔTf = i·Kf·m = 2.4 K।"
+      },
+      "steps": {
+        "en": [
+          "With van 't Hoff factor i = 4, ΔTf = i·Kf·m = 4 × 2.0 × 0.3 = 2.4 K."
+        ],
+        "hi": [
+          "वान्ट हॉफ गुणांक i = 4 के साथ ΔTf = i·Kf·m = 2.4 K।"
+        ]
+      }
+    },
+    "chemistry-coordination-compounds_Q246": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Each EDTA⁴⁻ ion is hexadentate (2 N + 4 O donors), supplying 6 × 2 = 12 donor atoms.",
+        "hi": "प्रत्येक EDTA⁴⁻ लिगैंड 6 दाता परमाणु (2 N + 4 O) देता है, अतः कुल 12 दाता परमाणु होंगे।"
+      },
+      "steps": {
+        "en": [
+          "Each EDTA⁴⁻ ion is hexadentate (2 N + 4 O donors), supplying 6 × 2 = 12 donor atoms."
+        ],
+        "hi": [
+          "प्रत्येक EDTA⁴⁻ लिगैंड 6 दाता परमाणु (2 N + 4 O) देता है, अतः कुल 12 दाता परमाणु होंगे।"
+        ]
+      }
+    },
+    "chemistry-coordination-compounds_Q247": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Comparing Δ₀ (23000 cm⁻¹) with P (18000 cm⁻¹) determines whether pairing is favorable, yielding a low-spin (strong-field) complex.",
+        "hi": "Δ₀ (23000 cm⁻¹) और P (18000 cm⁻¹) की तुलना से संकुल निम्न-चक्रण (प्रबल क्षेत्र) होगा।"
+      },
+      "steps": {
+        "en": [
+          "Comparing Δ₀ (23000 cm⁻¹) with P (18000 cm⁻¹) determines whether pairing is favorable, yielding a low-spin (strong-field) complex."
+        ],
+        "hi": [
+          "Δ₀ (23000 cm⁻¹) और P (18000 cm⁻¹) की तुलना से संकुल निम्न-चक्रण (प्रबल क्षेत्र) होगा।"
+        ]
+      }
+    },
+    "chemistry-coordination-compounds_Q248": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Total 4s + 3d electrons in neutral atom = 7; removing 3 electrons leaves 7-3 = 4 3d electrons.",
+        "hi": "उदासीन परमाणु में 7 संयोजी इलेक्ट्रॉन हैं; 3 इलेक्ट्रॉन निकलने पर d^4 विन्यास बचता है।"
+      },
+      "steps": {
+        "en": [
+          "Total 4s + 3d electrons in neutral atom = 7; removing 3 electrons leaves 7-3 = 4 3d electrons."
+        ],
+        "hi": [
+          "उदासीन परमाणु में 7 संयोजी इलेक्ट्रॉन हैं; 3 इलेक्ट्रॉन निकलने पर d^4 विन्यास बचता है।"
+        ]
+      }
+    },
+    "chemistry-coordination-compounds_Q249": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Using Δ_t ≈ (4/9)Δ₀ = (4/9) × 18000 = 8000 cm⁻¹.",
+        "hi": "Δ_t ≈ (4/9)Δ₀ = (4/9) × 18000 = 8000 cm⁻¹।"
+      },
+      "steps": {
+        "en": [
+          "Using Δ_t ≈ (4/9)Δ₀ = (4/9) × 18000 = 8000 cm⁻¹."
+        ],
+        "hi": [
+          "Δ_t ≈ (4/9)Δ₀ = (4/9) × 18000 = 8000 cm⁻¹।"
+        ]
+      }
+    },
+    "chemistry-coordination-compounds_Q250": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Primary valency = 4 and secondary valency = 6, so sum = 4 + 6 = 10.",
+        "hi": "प्राथमिक संयोजकता = 4 तथा द्वितीयक = 6, अतः योग = 10।"
+      },
+      "steps": {
+        "en": [
+          "Primary valency = 4 and secondary valency = 6, so sum = 4 + 6 = 10."
+        ],
+        "hi": [
+          "प्राथमिक संयोजकता = 4 तथा द्वितीयक = 6, अतः योग = 10।"
+        ]
+      }
+    },
+    "chemistry-coordination-compounds_Q251": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Each bidentate en ligand forms one 5-membered chelate ring with the metal, giving 3 ring(s).",
+        "hi": "प्रत्येक द्विदंती en लिगैंड धातु के साथ एक 5-सदस्यीय वलय बनाता है, अतः कुल 3 वलय बनेंगे।"
+      },
+      "steps": {
+        "en": [
+          "Each bidentate en ligand forms one 5-membered chelate ring with the metal, giving 3 ring(s)."
+        ],
+        "hi": [
+          "प्रत्येक द्विदंती en लिगैंड धातु के साथ एक 5-सदस्यीय वलय बनाता है, अतः कुल 3 वलय बनेंगे।"
+        ]
+      }
+    },
+    "chemistry-coordination-compounds_Q252": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "With van 't Hoff factor i = 5, ΔTf = i·Kf·m = 5 × 2.0 × 0.3 = 3.0 K.",
+        "hi": "वान्ट हॉफ गुणांक i = 5 के साथ ΔTf = i·Kf·m = 3.0 K।"
+      },
+      "steps": {
+        "en": [
+          "With van 't Hoff factor i = 5, ΔTf = i·Kf·m = 5 × 2.0 × 0.3 = 3.0 K."
+        ],
+        "hi": [
+          "वान्ट हॉफ गुणांक i = 5 के साथ ΔTf = i·Kf·m = 3.0 K।"
+        ]
+      }
+    },
+    "chemistry-coordination-compounds_Q253": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Each EDTA⁴⁻ ion is hexadentate (2 N + 4 O donors), supplying 6 × 3 = 18 donor atoms.",
+        "hi": "प्रत्येक EDTA⁴⁻ लिगैंड 6 दाता परमाणु (2 N + 4 O) देता है, अतः कुल 18 दाता परमाणु होंगे।"
+      },
+      "steps": {
+        "en": [
+          "Each EDTA⁴⁻ ion is hexadentate (2 N + 4 O donors), supplying 6 × 3 = 18 donor atoms."
+        ],
+        "hi": [
+          "प्रत्येक EDTA⁴⁻ लिगैंड 6 दाता परमाणु (2 N + 4 O) देता है, अतः कुल 18 दाता परमाणु होंगे।"
+        ]
+      }
+    },
+    "chemistry-coordination-compounds_Q254": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Comparing Δ₀ (25000 cm⁻¹) with P (12000 cm⁻¹) determines whether pairing is favorable, yielding a low-spin (strong-field) complex.",
+        "hi": "Δ₀ (25000 cm⁻¹) और P (12000 cm⁻¹) की तुलना से संकुल निम्न-चक्रण (प्रबल क्षेत्र) होगा।"
+      },
+      "steps": {
+        "en": [
+          "Comparing Δ₀ (25000 cm⁻¹) with P (12000 cm⁻¹) determines whether pairing is favorable, yielding a low-spin (strong-field) complex."
+        ],
+        "hi": [
+          "Δ₀ (25000 cm⁻¹) और P (12000 cm⁻¹) की तुलना से संकुल निम्न-चक्रण (प्रबल क्षेत्र) होगा।"
+        ]
+      }
+    },
+    "chemistry-coordination-compounds_Q255": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Total 4s + 3d electrons in neutral atom = 8; removing 3 electrons leaves 8-3 = 5 3d electrons.",
+        "hi": "उदासीन परमाणु में 8 संयोजी इलेक्ट्रॉन हैं; 3 इलेक्ट्रॉन निकलने पर d^5 विन्यास बचता है।"
+      },
+      "steps": {
+        "en": [
+          "Total 4s + 3d electrons in neutral atom = 8; removing 3 electrons leaves 8-3 = 5 3d electrons."
+        ],
+        "hi": [
+          "उदासीन परमाणु में 8 संयोजी इलेक्ट्रॉन हैं; 3 इलेक्ट्रॉन निकलने पर d^5 विन्यास बचता है।"
+        ]
+      }
+    },
+    "chemistry-coordination-compounds_Q256": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Using Δ_t ≈ (4/9)Δ₀ = (4/9) × 27000 = 12000 cm⁻¹.",
+        "hi": "Δ_t ≈ (4/9)Δ₀ = (4/9) × 27000 = 12000 cm⁻¹।"
+      },
+      "steps": {
+        "en": [
+          "Using Δ_t ≈ (4/9)Δ₀ = (4/9) × 27000 = 12000 cm⁻¹."
+        ],
+        "hi": [
+          "Δ_t ≈ (4/9)Δ₀ = (4/9) × 27000 = 12000 cm⁻¹।"
+        ]
+      }
+    },
+    "chemistry-coordination-compounds_Q257": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Primary valency = 2 and secondary valency = 4, so sum = 2 + 4 = 6.",
+        "hi": "प्राथमिक संयोजकता = 2 तथा द्वितीयक = 4, अतः योग = 6।"
+      },
+      "steps": {
+        "en": [
+          "Primary valency = 2 and secondary valency = 4, so sum = 2 + 4 = 6."
+        ],
+        "hi": [
+          "प्राथमिक संयोजकता = 2 तथा द्वितीयक = 4, अतः योग = 6।"
+        ]
+      }
+    },
+    "chemistry-coordination-compounds_Q258": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Each bidentate en ligand forms one 5-membered chelate ring with the metal, giving 1 ring(s).",
+        "hi": "प्रत्येक द्विदंती en लिगैंड धातु के साथ एक 5-सदस्यीय वलय बनाता है, अतः कुल 1 वलय बनेंगे।"
+      },
+      "steps": {
+        "en": [
+          "Each bidentate en ligand forms one 5-membered chelate ring with the metal, giving 1 ring(s)."
+        ],
+        "hi": [
+          "प्रत्येक द्विदंती en लिगैंड धातु के साथ एक 5-सदस्यीय वलय बनाता है, अतः कुल 1 वलय बनेंगे।"
+        ]
+      }
+    },
+    "chemistry-coordination-compounds_Q259": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "With van 't Hoff factor i = 2, ΔTf = i·Kf·m = 2 × 2.0 × 0.1 = 0.4 K.",
+        "hi": "वान्ट हॉफ गुणांक i = 2 के साथ ΔTf = i·Kf·m = 0.4 K।"
+      },
+      "steps": {
+        "en": [
+          "With van 't Hoff factor i = 2, ΔTf = i·Kf·m = 2 × 2.0 × 0.1 = 0.4 K."
+        ],
+        "hi": [
+          "वान्ट हॉफ गुणांक i = 2 के साथ ΔTf = i·Kf·m = 0.4 K।"
+        ]
+      }
+    },
+    "chemistry-coordination-compounds_Q260": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Each EDTA⁴⁻ ion is hexadentate (2 N + 4 O donors), supplying 6 × 1 = 6 donor atoms.",
+        "hi": "प्रत्येक EDTA⁴⁻ लिगैंड 6 दाता परमाणु (2 N + 4 O) देता है, अतः कुल 6 दाता परमाणु होंगे।"
+      },
+      "steps": {
+        "en": [
+          "Each EDTA⁴⁻ ion is hexadentate (2 N + 4 O donors), supplying 6 × 1 = 6 donor atoms."
+        ],
+        "hi": [
+          "प्रत्येक EDTA⁴⁻ लिगैंड 6 दाता परमाणु (2 N + 4 O) देता है, अतः कुल 6 दाता परमाणु होंगे।"
+        ]
+      }
+    },
+    "chemistry-coordination-compounds_Q261": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Comparing Δ₀ (15000 cm⁻¹) with P (18000 cm⁻¹) determines whether pairing is favorable, yielding a high-spin (weak-field) complex.",
+        "hi": "Δ₀ (15000 cm⁻¹) और P (18000 cm⁻¹) की तुलना से संकुल उच्च-चक्रण (दुर्बल क्षेत्र) होगा।"
+      },
+      "steps": {
+        "en": [
+          "Comparing Δ₀ (15000 cm⁻¹) with P (18000 cm⁻¹) determines whether pairing is favorable, yielding a high-spin (weak-field) complex."
+        ],
+        "hi": [
+          "Δ₀ (15000 cm⁻¹) और P (18000 cm⁻¹) की तुलना से संकुल उच्च-चक्रण (दुर्बल क्षेत्र) होगा।"
+        ]
+      }
+    },
+    "chemistry-coordination-compounds_Q262": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Total 4s + 3d electrons in neutral atom = 9; removing 3 electrons leaves 9-3 = 6 3d electrons.",
+        "hi": "उदासीन परमाणु में 9 संयोजी इलेक्ट्रॉन हैं; 3 इलेक्ट्रॉन निकलने पर d^6 विन्यास बचता है।"
+      },
+      "steps": {
+        "en": [
+          "Total 4s + 3d electrons in neutral atom = 9; removing 3 electrons leaves 9-3 = 6 3d electrons."
+        ],
+        "hi": [
+          "उदासीन परमाणु में 9 संयोजी इलेक्ट्रॉन हैं; 3 इलेक्ट्रॉन निकलने पर d^6 विन्यास बचता है।"
+        ]
+      }
+    },
+    "chemistry-coordination-compounds_Q263": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Using Δ_t ≈ (4/9)Δ₀ = (4/9) × 36000 = 16000 cm⁻¹.",
+        "hi": "Δ_t ≈ (4/9)Δ₀ = (4/9) × 36000 = 16000 cm⁻¹।"
+      },
+      "steps": {
+        "en": [
+          "Using Δ_t ≈ (4/9)Δ₀ = (4/9) × 36000 = 16000 cm⁻¹."
+        ],
+        "hi": [
+          "Δ_t ≈ (4/9)Δ₀ = (4/9) × 36000 = 16000 cm⁻¹।"
+        ]
+      }
+    },
+    "chemistry-coordination-compounds_Q264": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Primary valency = 3 and secondary valency = 6, so sum = 3 + 6 = 9.",
+        "hi": "प्राथमिक संयोजकता = 3 तथा द्वितीयक = 6, अतः योग = 9।"
+      },
+      "steps": {
+        "en": [
+          "Primary valency = 3 and secondary valency = 6, so sum = 3 + 6 = 9."
+        ],
+        "hi": [
+          "प्राथमिक संयोजकता = 3 तथा द्वितीयक = 6, अतः योग = 9।"
+        ]
+      }
+    },
+    "chemistry-coordination-compounds_Q265": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Each bidentate en ligand forms one 5-membered chelate ring with the metal, giving 2 ring(s).",
+        "hi": "प्रत्येक द्विदंती en लिगैंड धातु के साथ एक 5-सदस्यीय वलय बनाता है, अतः कुल 2 वलय बनेंगे।"
+      },
+      "steps": {
+        "en": [
+          "Each bidentate en ligand forms one 5-membered chelate ring with the metal, giving 2 ring(s)."
+        ],
+        "hi": [
+          "प्रत्येक द्विदंती en लिगैंड धातु के साथ एक 5-सदस्यीय वलय बनाता है, अतः कुल 2 वलय बनेंगे।"
+        ]
+      }
+    },
+    "chemistry-coordination-compounds_Q266": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "With van 't Hoff factor i = 3, ΔTf = i·Kf·m = 3 × 2.0 × 0.1 = 0.6 K.",
+        "hi": "वान्ट हॉफ गुणांक i = 3 के साथ ΔTf = i·Kf·m = 0.6 K।"
+      },
+      "steps": {
+        "en": [
+          "With van 't Hoff factor i = 3, ΔTf = i·Kf·m = 3 × 2.0 × 0.1 = 0.6 K."
+        ],
+        "hi": [
+          "वान्ट हॉफ गुणांक i = 3 के साथ ΔTf = i·Kf·m = 0.6 K।"
+        ]
+      }
+    },
+    "chemistry-coordination-compounds_Q267": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Each EDTA⁴⁻ ion is hexadentate (2 N + 4 O donors), supplying 6 × 2 = 12 donor atoms.",
+        "hi": "प्रत्येक EDTA⁴⁻ लिगैंड 6 दाता परमाणु (2 N + 4 O) देता है, अतः कुल 12 दाता परमाणु होंगे।"
+      },
+      "steps": {
+        "en": [
+          "Each EDTA⁴⁻ ion is hexadentate (2 N + 4 O donors), supplying 6 × 2 = 12 donor atoms."
+        ],
+        "hi": [
+          "प्रत्येक EDTA⁴⁻ लिगैंड 6 दाता परमाणु (2 N + 4 O) देता है, अतः कुल 12 दाता परमाणु होंगे।"
+        ]
+      }
+    },
+    "chemistry-coordination-compounds_Q268": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "In [Ni(H₂O)₆]²⁺ + 3 en → [Ni(en)₃]²⁺ + 6 H₂O, 4 solute particles become 7, driving ΔG° = ΔH° − TΔS° more negative via entropy gain.",
+        "hi": "प्रतिस्थापन अभिक्रिया में विलयन में मुक्त कणों की संख्या बढ़ने से एन्ट्रॉपी (ΔS°) बढ़ती है, जो ΔG° को अधिक ऋणात्मक बनाती है।"
+      },
+      "steps": {
+        "en": [
+          "In [Ni(H₂O)₆]²⁺ + 3 en → [Ni(en)₃]²⁺ + 6 H₂O, 4 solute particles become 7, driving ΔG° = ΔH° − TΔS° more negative via entropy gain."
+        ],
+        "hi": [
+          "प्रतिस्थापन अभिक्रिया में विलयन में मुक्त कणों की संख्या बढ़ने से एन्ट्रॉपी (ΔS°) बढ़ती है, जो ΔG° को अधिक ऋणात्मक बनाती है।"
+        ]
+      }
+    },
+    "chemistry-coordination-compounds_Q269": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Total 4s + 3d electrons in neutral atom = 10; removing 3 electrons leaves 10-3 = 7 3d electrons.",
+        "hi": "उदासीन परमाणु में 10 संयोजी इलेक्ट्रॉन हैं; 3 इलेक्ट्रॉन निकलने पर d^7 विन्यास बचता है।"
+      },
+      "steps": {
+        "en": [
+          "Total 4s + 3d electrons in neutral atom = 10; removing 3 electrons leaves 10-3 = 7 3d electrons."
+        ],
+        "hi": [
+          "उदासीन परमाणु में 10 संयोजी इलेक्ट्रॉन हैं; 3 इलेक्ट्रॉन निकलने पर d^7 विन्यास बचता है।"
+        ]
+      }
+    },
+    "chemistry-coordination-compounds_Q270": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Using Δ_t ≈ (4/9)Δ₀ = (4/9) × 45000 = 20000 cm⁻¹.",
+        "hi": "Δ_t ≈ (4/9)Δ₀ = (4/9) × 45000 = 20000 cm⁻¹।"
+      },
+      "steps": {
+        "en": [
+          "Using Δ_t ≈ (4/9)Δ₀ = (4/9) × 45000 = 20000 cm⁻¹."
+        ],
+        "hi": [
+          "Δ_t ≈ (4/9)Δ₀ = (4/9) × 45000 = 20000 cm⁻¹।"
+        ]
+      }
+    },
+    "chemistry-coordination-compounds_Q271": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Primary valency = 4 and secondary valency = 4, so sum = 4 + 4 = 8.",
+        "hi": "प्राथमिक संयोजकता = 4 तथा द्वितीयक = 4, अतः योग = 8।"
+      },
+      "steps": {
+        "en": [
+          "Primary valency = 4 and secondary valency = 4, so sum = 4 + 4 = 8."
+        ],
+        "hi": [
+          "प्राथमिक संयोजकता = 4 तथा द्वितीयक = 4, अतः योग = 8।"
+        ]
+      }
+    },
+    "chemistry-coordination-compounds_Q272": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Each bidentate en ligand forms one 5-membered chelate ring with the metal, giving 3 ring(s).",
+        "hi": "प्रत्येक द्विदंती en लिगैंड धातु के साथ एक 5-सदस्यीय वलय बनाता है, अतः कुल 3 वलय बनेंगे।"
+      },
+      "steps": {
+        "en": [
+          "Each bidentate en ligand forms one 5-membered chelate ring with the metal, giving 3 ring(s)."
+        ],
+        "hi": [
+          "प्रत्येक द्विदंती en लिगैंड धातु के साथ एक 5-सदस्यीय वलय बनाता है, अतः कुल 3 वलय बनेंगे।"
+        ]
+      }
+    },
+    "chemistry-coordination-compounds_Q273": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "With van 't Hoff factor i = 4, ΔTf = i·Kf·m = 4 × 2.0 × 0.1 = 0.8 K.",
+        "hi": "वान्ट हॉफ गुणांक i = 4 के साथ ΔTf = i·Kf·m = 0.8 K।"
+      },
+      "steps": {
+        "en": [
+          "With van 't Hoff factor i = 4, ΔTf = i·Kf·m = 4 × 2.0 × 0.1 = 0.8 K."
+        ],
+        "hi": [
+          "वान्ट हॉफ गुणांक i = 4 के साथ ΔTf = i·Kf·m = 0.8 K।"
+        ]
+      }
+    },
+    "chemistry-coordination-compounds_Q274": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Each EDTA⁴⁻ ion is hexadentate (2 N + 4 O donors), supplying 6 × 3 = 18 donor atoms.",
+        "hi": "प्रत्येक EDTA⁴⁻ लिगैंड 6 दाता परमाणु (2 N + 4 O) देता है, अतः कुल 18 दाता परमाणु होंगे।"
+      },
+      "steps": {
+        "en": [
+          "Each EDTA⁴⁻ ion is hexadentate (2 N + 4 O donors), supplying 6 × 3 = 18 donor atoms."
+        ],
+        "hi": [
+          "प्रत्येक EDTA⁴⁻ लिगैंड 6 दाता परमाणु (2 N + 4 O) देता है, अतः कुल 18 दाता परमाणु होंगे।"
+        ]
+      }
+    },
+    "chemistry-coordination-compounds_Q275": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Comparing Δ₀ (19000 cm⁻¹) with P (18000 cm⁻¹) determines whether pairing is favorable, yielding a low-spin (strong-field) complex.",
+        "hi": "Δ₀ (19000 cm⁻¹) और P (18000 cm⁻¹) की तुलना से संकुल निम्न-चक्रण (प्रबल क्षेत्र) होगा।"
+      },
+      "steps": {
+        "en": [
+          "Comparing Δ₀ (19000 cm⁻¹) with P (18000 cm⁻¹) determines whether pairing is favorable, yielding a low-spin (strong-field) complex."
+        ],
+        "hi": [
+          "Δ₀ (19000 cm⁻¹) और P (18000 cm⁻¹) की तुलना से संकुल निम्न-चक्रण (प्रबल क्षेत्र) होगा।"
+        ]
+      }
+    },
+    "chemistry-coordination-compounds_Q276": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Total 4s + 3d electrons in neutral atom = 11; removing 3 electrons leaves 11-3 = 8 3d electrons.",
+        "hi": "उदासीन परमाणु में 11 संयोजी इलेक्ट्रॉन हैं; 3 इलेक्ट्रॉन निकलने पर d^8 विन्यास बचता है।"
+      },
+      "steps": {
+        "en": [
+          "Total 4s + 3d electrons in neutral atom = 11; removing 3 electrons leaves 11-3 = 8 3d electrons."
+        ],
+        "hi": [
+          "उदासीन परमाणु में 11 संयोजी इलेक्ट्रॉन हैं; 3 इलेक्ट्रॉन निकलने पर d^8 विन्यास बचता है।"
+        ]
+      }
+    },
+    "chemistry-coordination-compounds_Q277": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Using Δ_t ≈ (4/9)Δ₀ = (4/9) × 9000 = 4000 cm⁻¹.",
+        "hi": "Δ_t ≈ (4/9)Δ₀ = (4/9) × 9000 = 4000 cm⁻¹।"
+      },
+      "steps": {
+        "en": [
+          "Using Δ_t ≈ (4/9)Δ₀ = (4/9) × 9000 = 4000 cm⁻¹."
+        ],
+        "hi": [
+          "Δ_t ≈ (4/9)Δ₀ = (4/9) × 9000 = 4000 cm⁻¹।"
+        ]
+      }
+    },
+    "chemistry-coordination-compounds_Q278": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Primary valency = 2 and secondary valency = 6, so sum = 2 + 6 = 8.",
+        "hi": "प्राथमिक संयोजकता = 2 तथा द्वितीयक = 6, अतः योग = 8।"
+      },
+      "steps": {
+        "en": [
+          "Primary valency = 2 and secondary valency = 6, so sum = 2 + 6 = 8."
+        ],
+        "hi": [
+          "प्राथमिक संयोजकता = 2 तथा द्वितीयक = 6, अतः योग = 8।"
+        ]
+      }
+    },
+    "chemistry-coordination-compounds_Q279": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Each bidentate en ligand forms one 5-membered chelate ring with the metal, giving 1 ring(s).",
+        "hi": "प्रत्येक द्विदंती en लिगैंड धातु के साथ एक 5-सदस्यीय वलय बनाता है, अतः कुल 1 वलय बनेंगे।"
+      },
+      "steps": {
+        "en": [
+          "Each bidentate en ligand forms one 5-membered chelate ring with the metal, giving 1 ring(s)."
+        ],
+        "hi": [
+          "प्रत्येक द्विदंती en लिगैंड धातु के साथ एक 5-सदस्यीय वलय बनाता है, अतः कुल 1 वलय बनेंगे।"
+        ]
+      }
+    },
+    "chemistry-coordination-compounds_Q280": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "With van 't Hoff factor i = 5, ΔTf = i·Kf·m = 5 × 2.0 × 0.1 = 1.0 K.",
+        "hi": "वान्ट हॉफ गुणांक i = 5 के साथ ΔTf = i·Kf·m = 1.0 K।"
+      },
+      "steps": {
+        "en": [
+          "With van 't Hoff factor i = 5, ΔTf = i·Kf·m = 5 × 2.0 × 0.1 = 1.0 K."
+        ],
+        "hi": [
+          "वान्ट हॉफ गुणांक i = 5 के साथ ΔTf = i·Kf·m = 1.0 K।"
+        ]
+      }
+    },
+    "chemistry-coordination-compounds_Q281": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Each EDTA⁴⁻ ion is hexadentate (2 N + 4 O donors), supplying 6 × 1 = 6 donor atoms.",
+        "hi": "प्रत्येक EDTA⁴⁻ लिगैंड 6 दाता परमाणु (2 N + 4 O) देता है, अतः कुल 6 दाता परमाणु होंगे।"
+      },
+      "steps": {
+        "en": [
+          "Each EDTA⁴⁻ ion is hexadentate (2 N + 4 O donors), supplying 6 × 1 = 6 donor atoms."
+        ],
+        "hi": [
+          "प्रत्येक EDTA⁴⁻ लिगैंड 6 दाता परमाणु (2 N + 4 O) देता है, अतः कुल 6 दाता परमाणु होंगे।"
+        ]
+      }
+    },
+    "chemistry-coordination-compounds_Q282": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Comparing Δ₀ (21000 cm⁻¹) with P (12000 cm⁻¹) determines whether pairing is favorable, yielding a low-spin (strong-field) complex.",
+        "hi": "Δ₀ (21000 cm⁻¹) और P (12000 cm⁻¹) की तुलना से संकुल निम्न-चक्रण (प्रबल क्षेत्र) होगा।"
+      },
+      "steps": {
+        "en": [
+          "Comparing Δ₀ (21000 cm⁻¹) with P (12000 cm⁻¹) determines whether pairing is favorable, yielding a low-spin (strong-field) complex."
+        ],
+        "hi": [
+          "Δ₀ (21000 cm⁻¹) और P (12000 cm⁻¹) की तुलना से संकुल निम्न-चक्रण (प्रबल क्षेत्र) होगा।"
+        ]
+      }
+    },
+    "chemistry-coordination-compounds_Q283": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Total 4s + 3d electrons in neutral atom = 4; removing 2 electrons leaves 4-2 = 2 3d electrons.",
+        "hi": "उदासीन परमाणु में 4 संयोजी इलेक्ट्रॉन हैं; 2 इलेक्ट्रॉन निकलने पर d^2 विन्यास बचता है।"
+      },
+      "steps": {
+        "en": [
+          "Total 4s + 3d electrons in neutral atom = 4; removing 2 electrons leaves 4-2 = 2 3d electrons."
+        ],
+        "hi": [
+          "उदासीन परमाणु में 4 संयोजी इलेक्ट्रॉन हैं; 2 इलेक्ट्रॉन निकलने पर d^2 विन्यास बचता है।"
+        ]
+      }
+    },
+    "chemistry-coordination-compounds_Q284": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Using Δ_t ≈ (4/9)Δ₀ = (4/9) × 18000 = 8000 cm⁻¹.",
+        "hi": "Δ_t ≈ (4/9)Δ₀ = (4/9) × 18000 = 8000 cm⁻¹।"
+      },
+      "steps": {
+        "en": [
+          "Using Δ_t ≈ (4/9)Δ₀ = (4/9) × 18000 = 8000 cm⁻¹."
+        ],
+        "hi": [
+          "Δ_t ≈ (4/9)Δ₀ = (4/9) × 18000 = 8000 cm⁻¹।"
+        ]
+      }
+    },
+    "chemistry-coordination-compounds_Q285": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Primary valency = 3 and secondary valency = 4, so sum = 3 + 4 = 7.",
+        "hi": "प्राथमिक संयोजकता = 3 तथा द्वितीयक = 4, अतः योग = 7।"
+      },
+      "steps": {
+        "en": [
+          "Primary valency = 3 and secondary valency = 4, so sum = 3 + 4 = 7."
+        ],
+        "hi": [
+          "प्राथमिक संयोजकता = 3 तथा द्वितीयक = 4, अतः योग = 7।"
+        ]
+      }
+    },
+    "chemistry-coordination-compounds_Q286": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Each bidentate en ligand forms one 5-membered chelate ring with the metal, giving 2 ring(s).",
+        "hi": "प्रत्येक द्विदंती en लिगैंड धातु के साथ एक 5-सदस्यीय वलय बनाता है, अतः कुल 2 वलय बनेंगे।"
+      },
+      "steps": {
+        "en": [
+          "Each bidentate en ligand forms one 5-membered chelate ring with the metal, giving 2 ring(s)."
+        ],
+        "hi": [
+          "प्रत्येक द्विदंती en लिगैंड धातु के साथ एक 5-सदस्यीय वलय बनाता है, अतः कुल 2 वलय बनेंगे।"
+        ]
+      }
+    },
+    "chemistry-coordination-compounds_Q287": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "With van 't Hoff factor i = 2, ΔTf = i·Kf·m = 2 × 2.0 × 0.2 = 0.8 K.",
+        "hi": "वान्ट हॉफ गुणांक i = 2 के साथ ΔTf = i·Kf·m = 0.8 K।"
+      },
+      "steps": {
+        "en": [
+          "With van 't Hoff factor i = 2, ΔTf = i·Kf·m = 2 × 2.0 × 0.2 = 0.8 K."
+        ],
+        "hi": [
+          "वान्ट हॉफ गुणांक i = 2 के साथ ΔTf = i·Kf·m = 0.8 K।"
+        ]
+      }
+    },
+    "chemistry-coordination-compounds_Q288": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Each EDTA⁴⁻ ion is hexadentate (2 N + 4 O donors), supplying 6 × 2 = 12 donor atoms.",
+        "hi": "प्रत्येक EDTA⁴⁻ लिगैंड 6 दाता परमाणु (2 N + 4 O) देता है, अतः कुल 12 दाता परमाणु होंगे।"
+      },
+      "steps": {
+        "en": [
+          "Each EDTA⁴⁻ ion is hexadentate (2 N + 4 O donors), supplying 6 × 2 = 12 donor atoms."
+        ],
+        "hi": [
+          "प्रत्येक EDTA⁴⁻ लिगैंड 6 दाता परमाणु (2 N + 4 O) देता है, अतः कुल 12 दाता परमाणु होंगे।"
+        ]
+      }
+    },
+    "chemistry-coordination-compounds_Q289": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Comparing Δ₀ (23000 cm⁻¹) with P (18000 cm⁻¹) determines whether pairing is favorable, yielding a low-spin (strong-field) complex.",
+        "hi": "Δ₀ (23000 cm⁻¹) और P (18000 cm⁻¹) की तुलना से संकुल निम्न-चक्रण (प्रबल क्षेत्र) होगा।"
+      },
+      "steps": {
+        "en": [
+          "Comparing Δ₀ (23000 cm⁻¹) with P (18000 cm⁻¹) determines whether pairing is favorable, yielding a low-spin (strong-field) complex."
+        ],
+        "hi": [
+          "Δ₀ (23000 cm⁻¹) और P (18000 cm⁻¹) की तुलना से संकुल निम्न-चक्रण (प्रबल क्षेत्र) होगा।"
+        ]
+      }
+    },
+    "chemistry-coordination-compounds_Q290": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Total 4s + 3d electrons in neutral atom = 5; removing 2 electrons leaves 5-2 = 3 3d electrons.",
+        "hi": "उदासीन परमाणु में 5 संयोजी इलेक्ट्रॉन हैं; 2 इलेक्ट्रॉन निकलने पर d^3 विन्यास बचता है।"
+      },
+      "steps": {
+        "en": [
+          "Total 4s + 3d electrons in neutral atom = 5; removing 2 electrons leaves 5-2 = 3 3d electrons."
+        ],
+        "hi": [
+          "उदासीन परमाणु में 5 संयोजी इलेक्ट्रॉन हैं; 2 इलेक्ट्रॉन निकलने पर d^3 विन्यास बचता है।"
+        ]
+      }
+    },
+    "chemistry-coordination-compounds_Q291": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Using Δ_t ≈ (4/9)Δ₀ = (4/9) × 27000 = 12000 cm⁻¹.",
+        "hi": "Δ_t ≈ (4/9)Δ₀ = (4/9) × 27000 = 12000 cm⁻¹।"
+      },
+      "steps": {
+        "en": [
+          "Using Δ_t ≈ (4/9)Δ₀ = (4/9) × 27000 = 12000 cm⁻¹."
+        ],
+        "hi": [
+          "Δ_t ≈ (4/9)Δ₀ = (4/9) × 27000 = 12000 cm⁻¹।"
+        ]
+      }
+    },
+    "chemistry-coordination-compounds_Q292": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Even-atomic-number metals Cr (6+12=18 in Cr(CO)₆), Fe (8+10=18 in Fe(CO)₅), and Ni (10+8=18 in Ni(CO)₄) form stable 18-e⁻ monomers.",
+        "hi": "सम परमाणु क्रमांक वाले Fe (8 + 10 = 18) से बना Fe(CO)₅ सीधे 18-इलेक्ट्रॉन नियम का पालन करता है, जबकि Mn(CO)₅ व Co(CO)₄ द्विअणुक बनाते हैं।"
+      },
+      "steps": {
+        "en": [
+          "Even-atomic-number metals Cr (6+12=18 in Cr(CO)₆), Fe (8+10=18 in Fe(CO)₅), and Ni (10+8=18 in Ni(CO)₄) form stable 18-e⁻ monomers."
+        ],
+        "hi": [
+          "सम परमाणु क्रमांक वाले Fe (8 + 10 = 18) से बना Fe(CO)₅ सीधे 18-इलेक्ट्रॉन नियम का पालन करता है, जबकि Mn(CO)₅ व Co(CO)₄ द्विअणुक बनाते हैं।"
+        ]
+      }
+    },
+    "chemistry-coordination-compounds_Q293": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Total 4s + 3d electrons in neutral atom = 6; removing 2 electrons leaves 6-2 = 4 3d electrons.",
+        "hi": "उदासीन परमाणु में 6 संयोजी इलेक्ट्रॉन हैं; 2 इलेक्ट्रॉन निकलने पर d^4 विन्यास बचता है।"
+      },
+      "steps": {
+        "en": [
+          "Total 4s + 3d electrons in neutral atom = 6; removing 2 electrons leaves 6-2 = 4 3d electrons."
+        ],
+        "hi": [
+          "उदासीन परमाणु में 6 संयोजी इलेक्ट्रॉन हैं; 2 इलेक्ट्रॉन निकलने पर d^4 विन्यास बचता है।"
+        ]
+      }
+    },
+    "chemistry-coordination-compounds_Q294": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Using Δ_t ≈ (4/9)Δ₀ = (4/9) × 36000 = 16000 cm⁻¹.",
+        "hi": "Δ_t ≈ (4/9)Δ₀ = (4/9) × 36000 = 16000 cm⁻¹।"
+      },
+      "steps": {
+        "en": [
+          "Using Δ_t ≈ (4/9)Δ₀ = (4/9) × 36000 = 16000 cm⁻¹."
+        ],
+        "hi": [
+          "Δ_t ≈ (4/9)Δ₀ = (4/9) × 36000 = 16000 cm⁻¹।"
+        ]
+      }
+    },
+    "chemistry-coordination-compounds_Q295": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Primary valency = 2 and secondary valency = 4, so sum = 2 + 4 = 6.",
+        "hi": "प्राथमिक संयोजकता = 2 तथा द्वितीयक = 4, अतः योग = 6।"
+      },
+      "steps": {
+        "en": [
+          "Primary valency = 2 and secondary valency = 4, so sum = 2 + 4 = 6."
+        ],
+        "hi": [
+          "प्राथमिक संयोजकता = 2 तथा द्वितीयक = 4, अतः योग = 6।"
+        ]
+      }
+    },
+    "chemistry-coordination-compounds_Q296": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Each bidentate en ligand forms one 5-membered chelate ring with the metal, giving 1 ring(s).",
+        "hi": "प्रत्येक द्विदंती en लिगैंड धातु के साथ एक 5-सदस्यीय वलय बनाता है, अतः कुल 1 वलय बनेंगे।"
+      },
+      "steps": {
+        "en": [
+          "Each bidentate en ligand forms one 5-membered chelate ring with the metal, giving 1 ring(s)."
+        ],
+        "hi": [
+          "प्रत्येक द्विदंती en लिगैंड धातु के साथ एक 5-सदस्यीय वलय बनाता है, अतः कुल 1 वलय बनेंगे।"
+        ]
+      }
+    },
+    "chemistry-coordination-compounds_Q297": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "With van 't Hoff factor i = 4, ΔTf = i·Kf·m = 4 × 2.0 × 0.2 = 1.6 K.",
+        "hi": "वान्ट हॉफ गुणांक i = 4 के साथ ΔTf = i·Kf·m = 1.6 K।"
+      },
+      "steps": {
+        "en": [
+          "With van 't Hoff factor i = 4, ΔTf = i·Kf·m = 4 × 2.0 × 0.2 = 1.6 K."
+        ],
+        "hi": [
+          "वान्ट हॉफ गुणांक i = 4 के साथ ΔTf = i·Kf·m = 1.6 K।"
+        ]
+      }
+    },
+    "chemistry-coordination-compounds_Q298": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Each EDTA⁴⁻ ion is hexadentate (2 N + 4 O donors), supplying 6 × 1 = 6 donor atoms.",
+        "hi": "प्रत्येक EDTA⁴⁻ लिगैंड 6 दाता परमाणु (2 N + 4 O) देता है, अतः कुल 6 दाता परमाणु होंगे।"
+      },
+      "steps": {
+        "en": [
+          "Each EDTA⁴⁻ ion is hexadentate (2 N + 4 O donors), supplying 6 × 1 = 6 donor atoms."
+        ],
+        "hi": [
+          "प्रत्येक EDTA⁴⁻ लिगैंड 6 दाता परमाणु (2 N + 4 O) देता है, अतः कुल 6 दाता परमाणु होंगे।"
+        ]
+      }
+    },
+    "chemistry-coordination-compounds_Q299": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Comparing Δ₀ (15000 cm⁻¹) with P (18000 cm⁻¹) determines whether pairing is favorable, yielding a high-spin (weak-field) complex.",
+        "hi": "Δ₀ (15000 cm⁻¹) और P (18000 cm⁻¹) की तुलना से संकुल उच्च-चक्रण (दुर्बल क्षेत्र) होगा।"
+      },
+      "steps": {
+        "en": [
+          "Comparing Δ₀ (15000 cm⁻¹) with P (18000 cm⁻¹) determines whether pairing is favorable, yielding a high-spin (weak-field) complex."
+        ],
+        "hi": [
+          "Δ₀ (15000 cm⁻¹) और P (18000 cm⁻¹) की तुलना से संकुल उच्च-चक्रण (दुर्बल क्षेत्र) होगा।"
+        ]
+      }
+    },
+    "chemistry-coordination-compounds_Q300": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Total 4s + 3d electrons in neutral atom = 7; removing 2 electrons leaves 7-2 = 5 3d electrons.",
+        "hi": "उदासीन परमाणु में 7 संयोजी इलेक्ट्रॉन हैं; 2 इलेक्ट्रॉन निकलने पर d^5 विन्यास बचता है।"
+      },
+      "steps": {
+        "en": [
+          "Total 4s + 3d electrons in neutral atom = 7; removing 2 electrons leaves 7-2 = 5 3d electrons."
+        ],
+        "hi": [
+          "उदासीन परमाणु में 7 संयोजी इलेक्ट्रॉन हैं; 2 इलेक्ट्रॉन निकलने पर d^5 विन्यास बचता है।"
+        ]
+      }
+    }
+  }
+};

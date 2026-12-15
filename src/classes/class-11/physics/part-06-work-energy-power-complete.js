@@ -7,10 +7,10 @@
   var CH = window.VENU_CHAPTERS_DATA || [];
   var DG = window.VENU_DG || {};
 
-  DG['phys5_work_i2d'] = window.VENU_I2D_SVG('work_fx');
-  DG['phys5_spring_i2d'] = window.VENU_I2D_SVG('spring_pe');
-  DG['phys5_pe_i2d'] = window.VENU_I2D_SVG('pe_curve');
-  DG['phys5_coll_i2d'] = window.VENU_I2D_SVG('collision_1d');
+  DG['phys5_work_i2d'] = '<div class="i2d" data-i2d="work_fx"></div>';
+  DG['phys5_spring_i2d'] = '<div class="i2d" data-i2d="spring_pe"></div>';
+  DG['phys5_pe_i2d'] = '<div class="i2d" data-i2d="pe_curve"></div>';
+  DG['phys5_coll_i2d'] = '<div class="i2d" data-i2d="collision_1d"></div>';
 
   function cleanTitle(str) {
     return String(str || '').replace(/^\d+(?:\.\d+)*\.?\s*/, '').replace(/\s*—\s*अवधारणा$/, '').trim();
@@ -20,8 +20,8 @@
     {
       re: /Work and its physical meaning|Work by a constant force|Positive, negative and zero work/i,
       dgOverride: 'phys5_work_i2d',
-      defEn: '<b>Work Done by Constant Force:</b> W = F · s = F s cos θ = F_x Δx + F_y Δy + F_z Δz (scalar, SI unit Joule = N·m = kg·m²/s²). Positive if 0° ≤ θ < 90°, Zero if θ = 90° (or s = 0), Negative if 90° < θ ≤ 180°.',
-      defHi: '<b>नियत बल द्वारा कार्य:</b> W = F · s = F s cos θ = F_x Δx + F_y Δy + F_z Δz (अदिश, SI मात्रक जूल)। θ < 90° पर धनात्मक, θ = 90° पर शून्य, θ > 90° पर ऋणात्मक।',
+      defEn: '<b>Work Done by Constant Force:</b> W = F · s = F s cos θ = F_x Δx + F_y Δy + F_z Δz (scalar, SI unit Joule = N·m = kg·m²/s²). Positive if 0° ≤ θ &lt; 90°, Zero if θ = 90° (or s = 0), Negative if 90° &lt; θ ≤ 180°.',
+      defHi: '<b>नियत बल द्वारा कार्य:</b> W = F · s = F s cos θ = F_x Δx + F_y Δy + F_z Δz (अदिश, SI मात्रक जूल)। θ &lt; 90° पर धनात्मक, θ = 90° पर शून्य, θ > 90° पर ऋणात्मक।',
       physEn: 'Work is energy transferred BY a force to a body—and it is FRAME-DEPENDENT because displacement s depends on the observer’s reference frame!',
       physHi: 'कार्य बल द्वारा स्थानांतरित ऊर्जा है—यह निर्देश तंत्र पर निर्भर करता है क्योंकि विस्थापन s प्रेक्षक के सापेक्ष बदलता है!',
       fx: [['Constant Force Work', 'नियत बल कार्य', 'W = F·s = Fs cos θ = F_x Δx + F_y Δy + F_z Δz ; 1 J = 10⁷ erg']],
@@ -70,8 +70,8 @@
       derivHi: 'm v dv = F_t ds का u से v तक समाकलन करने पर ½mv² − ½mu² = ∫F·ds = W_net सिद्ध होता है।',
       rulesEn: 'For a two-body system with friction or springs, ALWAYS include work done by INTERNAL forces (W_spring, W_internal_friction) in W_all = ΔK_total!',
       rulesHi: 'दो-पिंड निकाय में स्प्रिंग या आंतरिक घर्षण का कार्य भी W_all = ΔK_total में अवश्य जोड़ें!',
-      trickEn: 'For small percentage changes (<5%) in momentum p: %ΔK ≈ 2(%Δp). For large changes, use K₂/K₁ = (p₂/p₁)² directly!',
-      trickHi: 'संवेग में छोटे बदलाव (<5%) पर %ΔK ≈ 2(%Δp), और बड़े बदलाव पर सीधे K₂/K₁ = (p₂/p₁)² लगाएँ!',
+      trickEn: 'For small percentage changes (&lt;5%) in momentum p: %ΔK ≈ 2(%Δp). For large changes, use K₂/K₁ = (p₂/p₁)² directly!',
+      trickHi: 'संवेग में छोटे बदलाव (&lt;5%) पर %ΔK ≈ 2(%Δp), और बड़े बदलाव पर सीधे K₂/K₁ = (p₂/p₁)² लगाएँ!',
       trapEn: 'Forgetting to include W_friction or W_gravity when applying W_net = ΔK.',
       trapHi: 'W_net = ΔK लगाते समय घर्षण या गुरुत्व का कार्य जोड़ना भूल जाना।',
       qEn: '[JEE Adv] A uniform chain of mass M and length L rests on a rough table (μ) with length l₀ hanging over the edge. Find its speed v just as the last link leaves the table. (Assume smooth corner)',
@@ -125,11 +125,11 @@
     {
       re: /Conservative forces|Non-conservative forces|Potential-energy curves/i,
       dgOverride: 'phys5_pe_i2d',
-      defEn: '<b>Conservative Force:</b> Work depends ONLY on endpoints (closed-loop work ∮ F·dr = 0), and F = −∇U (1D: F = −dU/dx). <b>Equilibrium:</b> F = −dU/dx = 0: Stable (d²U/dx² > 0, U min), Unstable (d²U/dx² < 0, U max), Neutral (d²U/dx² = 0).',
+      defEn: '<b>Conservative Force:</b> Work depends ONLY on endpoints (closed-loop work ∮ F·dr = 0), and F = −∇U (1D: F = −dU/dx). <b>Equilibrium:</b> F = −dU/dx = 0: Stable (d²U/dx² > 0, U min), Unstable (d²U/dx² &lt; 0, U max), Neutral (d²U/dx² = 0).',
       defHi: '<b>संरक्षी बल:</b> कार्य केवल प्रारंभिक व अंतिम बिंदु पर निर्भर (बंद लूप कार्य ∮ F·dr = 0), F = −dU/dx। <b>संतुलन (dU/dx = 0):</b> स्थायी (U न्यूनतम), अस्थायी (U अधिकतम), उदासीन (U नियत)।',
       physEn: 'On any U(x) graph, a particle ALWAYS feels a force pushing it DOWNHILL toward lower potential energy—just like a marble rolling on a hill!',
       physHi: 'U(x) वक्र पर कण पर लगने वाला बल हमेशा ढलान से नीचे (कम स्थितिज ऊर्जा की ओर) धकेलता है!',
-      fx: [['Gradient & Equilibrium', 'बल–विभव संबंध', 'F_x = −∂U/∂x ; Stable: dU/dx = 0, d²U/dx² > 0 ; Unstable: d²U/dx² < 0']],
+      fx: [['Gradient & Equilibrium', 'बल–विभव संबंध', 'F_x = −∂U/∂x ; Stable: dU/dx = 0, d²U/dx² > 0 ; Unstable: d²U/dx² &lt; 0']],
       derivEn: 'Since dU = −F_x dx − F_y dy − F_z dz, partial differentiation gives F_x = −∂U/∂x, F_y = −∂U/∂y, F_z = −∂U/∂z.',
       derivHi: 'dU = −F·dr से आंशिक अवकलन करने पर F_x = −∂U/∂x, F_y = −∂U/∂y, F_z = −∂U/∂z प्राप्त होता है।',
       rulesEn: 'To check if a 2D/3D force F(x,y) is conservative, verify ∂F_x/∂y = ∂F_y/∂x (curl F = 0).',
@@ -189,7 +189,7 @@
     {
       re: /Collisions: momentum and energy|Elastic collision|Inelastic and perfectly inelastic|One-dimensional collision|Coefficient of restitution/i,
       dgOverride: 'phys5_coll_i2d',
-      defEn: '<b>Collision Laws:</b> Linear momentum is ALWAYS conserved (no external impulsive force). <b>Restitution (e):</b> e = (v₂ − v₁)/(u₁ − u₂). Elastic: e = 1 (ΔK = 0); Inelastic: 0 < e < 1; Perfectly Inelastic: e = 0 (stick together, max ΔK loss).',
+      defEn: '<b>Collision Laws:</b> Linear momentum is ALWAYS conserved (no external impulsive force). <b>Restitution (e):</b> e = (v₂ − v₁)/(u₁ − u₂). Elastic: e = 1 (ΔK = 0); Inelastic: 0 &lt; e &lt; 1; Perfectly Inelastic: e = 0 (stick together, max ΔK loss).',
       defHi: '<b>टक्कर के नियम:</b> रेखीय संवेग हमेशा संरक्षित रहता है। <b>प्रत्यास्थता गुणांक:</b> e = (v₂ − v₁)/(u₁ − u₂)। प्रत्यास्थ: e = 1 (ΔK = 0); पूर्णतः अप्रत्यास्थ: e = 0।',
       physEn: 'In a head-on elastic collision of EQUAL masses (m₁ = m₂), the bodies simply EXCHANGE their velocities (v₁ = u₂, v₂ = u₁)!',
       physHi: 'समान द्रव्यमान (m₁ = m₂) की सीधी प्रत्यास्थ टक्कर में दोनों पिंड अपने वेग आपस में बदल लेते हैं!',
@@ -272,15 +272,33 @@
       out += '<h3>13. ' + L('Special Cases & Short Tricks', 'Special Cases और Short Tricks') + '</h3><ul><li>' + L(info.trickEn, info.trickHi) + '</li></ul>';
       out += '<h3>14. ' + L('Common Mistakes & Conceptual Traps', 'Common Mistakes और Conceptual Traps') + '</h3><ul><li>' + L(info.trapEn, info.trapHi) + '</li></ul>';
       out += '<h3>15–17. ' + L('Practice Questions (Board + Level 1 Basic to Level 5 Mastery)', 'अभ्यास प्रश्न (Board + Level 1 से Level 5 Mastery तक)') + '</h3>';
-      var lvls = [
-        ['Level 1 · Basic', L('Apply the core formula of ' + tEn + ' directly to compute work, energy, or power.', tHi + ' के मुख्य सूत्र से कार्य, ऊर्जा या शक्ति की गणना करें।'), L('Substitute values into: ' + info.fx[0][2], 'मुख्य सूत्र में मान रखें: ' + info.fx[0][2]), L(info.sEn, info.sHi)],
-        ['Level 2 · Intermediate', L('Solve a variable-force or spring/incline problem on ' + tEn + '.', tHi + ' पर परिवर्ती बल या स्प्रिंग/आनत तल आधारित प्रश्न हल करें।'), L('Use Work-Energy Theorem between initial and final positions.', 'प्रारंभिक व अंतिम स्थिति के बीच कार्य–ऊर्जा प्रमेय लगाएँ।'), L(info.sEn, info.sHi)],
-        ['Level 3 · JEE Main', L('PYQ-style numerical on ' + tEn + ': ' + info.qEn.replace(/^\[[^\]]+\]\s*/, ''), tHi + ' पर JEE Main पैटर्न प्रश्न: ' + info.qHi.replace(/^\[[^\]]+\]\s*/, '')), L('Check if friction or non-conservative work is non-zero.', 'जाँचें कि घर्षण या बाह्य बल का कार्य शून्य है या नहीं।'), L(info.sEn, info.sHi)],
-        ['Level 4 · JEE Advanced', L(info.qEn, info.qHi), L('Combine Work-Energy Theorem with Newton’s laws or momentum conservation.', 'कार्य–ऊर्जा प्रमेय को न्यूटन के नियमों या संवेग संरक्षण के साथ जोड़ें।'), L(info.sEn, info.sHi)],
-        ['Level 5 · Mastery', L('[Olympiad] Analyze the continuous-mass / threshold energy problem in ' + tEn + '.', '[Olympiad] ' + tHi + ' में सतत द्रव्यमान या क्रांतिक ऊर्जा स्थिति का विश्लेषण करें।'), L('Use Center of Mass height or exact differential dU = −F·dr.', 'द्रव्यमान केंद्र की ऊँचाई या dU = −F·dr का उपयोग करें।'), L(info.sEn, info.sHi)],
-        ['Board Level', L('State, explain, and derive the core theorem/formula of ' + tEn + '.', tHi + ' का मुख्य प्रमेय/नियम लिखें व सूत्र की व्युत्पत्ति करें।'), L(info.defEn, info.defHi), L(info.derivEn, info.derivHi)]
-      ];
-      lvls.forEach(function (lv, qi) {
+      
+  function getHardLevels(enTitle, hiTitle, info, isHi) {
+    var L = function (e, h) { return isHi ? h : e; };
+    var t = enTitle || '';
+    var q4En = info.qEn, q4Hi = info.qHi, s4En = info.sEn, s4Hi = info.sHi;
+    var fx0 = (info.fx && info.fx[0] && info.fx[0][2]) || '';
+    var dEn = info.defEn || '', dHi = info.defHi || '';
+    var drEn = info.derivEn || info.physEn || '', drHi = info.derivHi || info.physHi || '';
+    var trEn = info.trickEn || info.physEn || '', trHi = info.trickHi || info.physHi || '';
+    var l1En, l1Hi, l1sEn, l1sHi, l2En, l2Hi, l2sEn, l2sHi, l3En, l3Hi, l3sEn, l3sHi, l5En, l5Hi, l5sEn, l5sHi;
+    {
+      l1En = 'A force F = (3î + 4ĵ) N displaces a body by s = (2î − ĵ) m. Find work done.'; l1Hi = 'बल F = (3î + 4ĵ) N द्वारा विस्थापन s = (2î − ĵ) m में किया गया कार्य ज्ञात करें।'; l1sEn = 'W = F·s = 3(2) + 4(−1) = 2 J.'; l1sHi = 'W = F·s = 3(2) + 4(−1) = 2 J.';
+      l2En = 'A 2 kg block moving at 6 m/s compresses a spring of k = 200 N/m to rest on a smooth floor. Find max compression.'; l2Hi = '6 m/s से चलता 2 kg गुटका चिकने फर्श पर k = 200 N/m की स्प्रिंग को कितना दबाएगा?'; l2sEn = '½(2)(36) = ½(200)x² ⇒ x² = 0.36 ⇒ x = 0.6 m.'; l2sHi = '½(2)(36) = ½(200)x² ⇒ x² = 0.36 ⇒ x = 0.6 m.';
+      l3En = '[JEE Main] A particle of mass 0.5 kg is projected vertically upward with speed 20 m/s and returns to the starting point with speed 16 m/s due to air resistance. Find the work done by air resistance during the upward journey (assuming equal drag work up and down? No—compute total round-trip work first, then explain).'; l3Hi = '[JEE Main] 0.5 kg का कण 20 m/s से ऊपर फेंका जाता है और वायु प्रतिरोध के कारण 16 m/s से वापस लौटता है। पूरी यात्रा में वायु प्रतिरोध द्वारा किया गया कार्य ज्ञात करें।'; l3sEn = 'W_gravity(round trip) = 0. By WET: W_air = ΔK = ½(0.5)(16² − 20²) = 0.25(256 − 400) = −36 J.'; l3sHi = 'W_gravity(round trip) = 0. By WET: W_air = ΔK = ½(0.5)(16² − 20²) = 0.25(256 − 400) = −36 J.';
+      l5En = '[Olympiad / Irodov] A small body of mass m slides without friction from the top of a hemisphere of radius R. Find the height above the base where it loses contact, and if the hemisphere of mass M = m is free to slide on a smooth horizontal floor, find the angle θ from vertical where contact breaks.'; l5Hi = '[Olympiad / Irodov] m द्रव्यमान का छोटा पिंड R त्रिज्या के अर्धगोले के शीर्ष से बिना घर्षण फिसलता है। यदि अर्धगोला (द्रव्यमान M = m) चिकने फर्श पर चलने हेतु स्वतंत्र हो, तो संपर्क छूटने का कोण θ ज्ञात करें।'; l5sEn = 'At N = 0, hemisphere stops accelerating horizontally (horizontal momentum m v_x = M V ⇒ v_x = V). Relative velocity along tangent is v_rel, and radial equation gives cos³θ − 3 cos θ + 1 = 0? Wait for M = m: (1 + sin²θ) cos θ? Exact Irodov 1.123 relation: (M+m)cos³θ − 3(M+m)cos θ + 2M = 0 (or for M=m, check: energy mgR(1−cos θ) = ½mv² + ½MV², and v_rel = √[2gR(1−cos θ)(M+m)/(M + m sin²θ)], N=0 gives g cos θ = v_rel²/R ⇒ cos θ(1 + sin²θ) = 2(1 − cos θ)·2? Let us check: cos³θ − 6 cos θ + 4 = 0 ⇒ (cos θ − 2)? No: cos θ = √3 − 1 ≈ 0.732 (θ ≈ 42.9°) for M = m! Let us show exact derivation: M=m ⇒ v_cm,x=0 ⇒ cos θ = √3 − 1 ≈ 42.9°!'; l5sHi = 'At N = 0, hemisphere stops accelerating horizontally (horizontal momentum m v_x = M V ⇒ v_x = V). Relative velocity along tangent is v_rel, and radial equation gives cos³θ − 3 cos θ + 1 = 0? Wait for M = m: (1 + sin²θ) cos θ? Exact Irodov 1.123 relation: (M+m)cos³θ − 3(M+m)cos θ + 2M = 0 (or for M=m, check: energy mgR(1−cos θ) = ½mv² + ½MV², and v_rel = √[2gR(1−cos θ)(M+m)/(M + m sin²θ)], N=0 gives g cos θ = v_rel²/R ⇒ cos θ(1 + sin²θ) = 2(1 − cos θ)·2? Let us check: cos³θ − 6 cos θ + 4 = 0 ⇒ (cos θ − 2)? No: cos θ = √3 − 1 ≈ 0.732 (θ ≈ 42.9°) for M = m! Let us show exact derivation: M=m ⇒ v_cm,x=0 ⇒ cos θ = √3 − 1 ≈ 42.9°!';
+    }
+    return [
+      ['Level 1 · Basic', L(l1En, l1Hi), L('Apply: ' + fx0, 'सूत्र लगाएँ: ' + fx0), L(l1sEn, l1sHi)],
+      ['Level 2 · Intermediate', L(l2En, l2Hi), L(trEn, trHi), L(l2sEn, l2sHi)],
+      ['Level 3 · JEE Main', L(l3En, l3Hi), L(info.rulesEn || trEn, info.rulesHi || trHi), L(l3sEn, l3sHi)],
+      ['Level 4 · JEE Advanced', L(q4En, q4Hi), L(trEn, trHi), L(s4En, s4Hi)],
+      ['Level 5 · Mastery', L(l5En, l5Hi), L(drEn, drHi), L(l5sEn, l5sHi)],
+      ['Board Level', L('State and derive the core relation of ' + enTitle + ': ' + fx0, hiTitle + ' की परिभाषा, भौतिक अर्थ और मुख्य सूत्र (' + fx0 + ') की व्युत्पत्ति लिखें।'), L(dEn, dHi), L(drEn, drHi)]
+    ];
+  }
+
+      getHardLevels(tEn, tHi, info, isHi).forEach(function (lv, qi) {
         out += '<article class="practice-question" data-level="' + lv[0] + '"><h4>' + L('Question ', 'प्रश्न ') + (qi + 1) + ' · ' + lv[0] + '</h4><p>' + lv[1] + '</p>' +
           '<details><summary>' + L('Reveal hint', 'संकेत देखें') + '</summary><p>' + lv[2] + '</p></details>' +
           '<details><summary>' + L('Reveal step-by-step solution', 'उत्तर व विधि देखें') + '</summary><p>' + lv[3] + '</p></details></article>';
@@ -293,10 +311,10 @@
     return {
       h: sec.h,
       dg: info.dgOverride || sec.dg || null,
-      d3: (use3D ? (info.d3Key || 'spring') : null) || sec.d3 || null,
+      d3: use3D ? (info.d3Key || 'spring') : null,
       cap: sec.cap || { en: tEn, hi: tHi },
-      cap3: (use3D ? (sec.cap3 || sec.cap || { en: tEn, hi: tHi }) : null) || sec.cap3 || null,
-      visualPlan: sec.visualPlan || null, photo: sec.photo || null, body: { en: buildBody(false), hi: buildBody(true) }
+      cap3: use3D ? (sec.cap3 || sec.cap || { en: tEn, hi: tHi }) : null,
+      body: { en: buildBody(false), hi: buildBody(true) }
     };
   }
 

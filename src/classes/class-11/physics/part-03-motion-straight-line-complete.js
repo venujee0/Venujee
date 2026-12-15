@@ -6,8 +6,8 @@
   var CH = window.VENU_CHAPTERS_DATA || [];
   var DG = window.VENU_DG || {};
 
-  DG['phys2_kin_i2d'] = window.VENU_I2D_SVG('kin_graphs');
-  DG['phys2_rel_i2d'] = window.VENU_I2D_SVG('rel_motion_1d');
+  DG['phys2_kin_i2d'] = '<div class="i2d" data-i2d="kin_graphs"></div>';
+  DG['phys2_rel_i2d'] = '<div class="i2d" data-i2d="rel_motion_1d"></div>';
 
   function cleanTitle(str) {
     return String(str || '').replace(/^\d+(?:\.\d+)*\.?\s*/, '').replace(/\s*—\s*अवधारणा$/, '').trim();
@@ -125,7 +125,7 @@
   function upgradeSection(sec) {
     if (!sec || !sec.h) return sec;
     var enH = sec.h.en || '', hiH = sec.h.hi || enH;
-    if (/practice exercise|hard practice problems|30 hard practice/i.test(enH)) { sec.dg = null; sec.d3 = null; return sec; }
+    if (/30 Hard Practice|Chapter practice exercise/i.test(enH)) return sec;
 
     var info = matchBank(enH);
     var tEn = cleanTitle(enH), tHi = cleanTitle(hiH);
@@ -152,20 +152,38 @@
       out += '<h3>11. ' + L('Solved Examples — Easy to Hard', 'Solved Examples – आसान से कठिन') + '</h3><article class="ex"><div class="exh"><b>' + L('Solved Example', 'हल किया गया उदाहरण') + '</b><span class="pill">JEE Advanced / Olympiad</span></div><div class="exq">' + L(info.qEn, info.qHi) + '</div><div class="sol-l">' + L('Solution', 'हल') + '</div><div class="exa">' + L(info.sEn, info.sHi) + '</div></article>';
       out += '<h3>12. ' + L('Question Solving Methods', 'अलग-अलग Question Solving Methods') + '</h3><ol><li>' + L('Choose positive direction first, list u, v, a, s, t with signs, and pick the equation missing the unknown you don’t have.', 'पहले धनात्मक दिशा चुनें, चिह्नों सहित u, v, a, s, t लिखें और सही समीकरण चुनें।') + '</li></ol>';
       out += '<h3>13. ' + L('Special Cases & Short Tricks', 'Special Cases और Short Tricks') + '</h3><ul><li>' + L('For free fall from rest, 1:3:5:7 ratio and t = √(2h/g) save huge time in MCQs.', 'विराम से मुक्त पतन में 1:3:5:7 अनुपात और t = √(2h/g) से सवाल सेकंडों में हल होते हैं।') + '</li></ul>';
-      out += '<h3>14. ' + L('Common Mistakes & Conceptual Traps', 'Common Mistakes और Conceptual Traps') + '</h3><ul><li>' + L('Confusing Distance with Displacement when a particle reverses direction (v = 0), or thinking a < 0 always means slowing down.', 'दिशा पलटने पर दूरी व विस्थापन को एक समझ लेना, या a < 0 का अर्थ हमेशा मंदन मान लेना।') + '</li></ul>';
+      out += '<h3>14. ' + L('Common Mistakes & Conceptual Traps', 'Common Mistakes और Conceptual Traps') + '</h3><ul><li>' + L('Confusing Distance with Displacement when a particle reverses direction (v = 0), or thinking a &lt; 0 always means slowing down.', 'दिशा पलटने पर दूरी व विस्थापन को एक समझ लेना, या a &lt; 0 का अर्थ हमेशा मंदन मान लेना।') + '</li></ul>';
       out += '<h3>15–17. ' + L('Practice Questions (Board + Level 1 Basic to Level 5 Mastery)', 'अभ्यास प्रश्न (Board + Level 1 से Level 5 Mastery तक)') + '</h3>';
-      var lvls = [
-        ['Level 1 · Basic', 'Direct formula check on ' + tEn + '.', tHi + ' पर सीधा सूत्र आधारित प्रश्न।'],
-        ['Level 2 · Intermediate', 'Graph / sign-convention problem on ' + tEn + '.', tHi + ' पर ग्राफ़ / चिह्न परंपरा प्रश्न।'],
-        ['Level 3 · JEE Main', 'PYQ-pattern numerical on ' + tEn + '.', tHi + ' पर JEE Main पैटर्न प्रश्न।'],
-        ['Level 4 · JEE Advanced', 'Multi-concept / calculus problem on ' + tEn + '.', tHi + ' पर कलन / बहु-अवधारणा प्रश्न।'],
-        ['Level 5 · Mastery', 'Unseen Olympiad kinematics problem on ' + tEn + '.', tHi + ' का उच्च-स्तरीय ओलंपियाड प्रश्न।'],
-        ['Board Level', 'Derive or explain the core concept of ' + tEn + '.', tHi + ' की मुख्य परिभाषा व सूत्र लिखें।']
-      ];
-      lvls.forEach(function (lv, qi) {
-        out += '<article class="practice-question" data-level="' + lv[0] + '"><h4>' + L('Question ', 'प्रश्न ') + (qi + 1) + ' · ' + lv[0] + '</h4><p>' + L(lv[1], lv[2]) + '</p>' +
-          '<details><summary>' + L('Reveal hint', 'संकेत देखें') + '</summary><p>' + L(info.qEn, info.qHi) + '</p></details>' +
-          '<details><summary>' + L('Reveal step-by-step solution', 'उत्तर व विधि देखें') + '</summary><p>' + L(info.sEn, info.sHi) + '</p></details></article>';
+      
+  function getHardLevels(enTitle, hiTitle, info, isHi) {
+    var L = function (e, h) { return isHi ? h : e; };
+    var t = enTitle || '';
+    var q4En = info.qEn, q4Hi = info.qHi, s4En = info.sEn, s4Hi = info.sHi;
+    var fx0 = (info.fx && info.fx[0] && info.fx[0][2]) || '';
+    var dEn = info.defEn || '', dHi = info.defHi || '';
+    var drEn = info.derivEn || info.physEn || '', drHi = info.derivHi || info.physHi || '';
+    var trEn = info.trickEn || info.physEn || '', trHi = info.trickHi || info.physHi || '';
+    var l1En, l1Hi, l1sEn, l1sHi, l2En, l2Hi, l2sEn, l2sHi, l3En, l3Hi, l3sEn, l3sHi, l5En, l5Hi, l5sEn, l5sHi;
+    {
+      l1En = 'A car covers first half distance at 30 km/h and second half at 60 km/h. Find average speed.'; l1Hi = 'एक कार आधी दूरी 30 km/h और आधी 60 km/h से तय करती है। औसत चाल ज्ञात करें।'; l1sEn = 'v_avg = 2(30)(60)/(30+60) = 40 km/h.'; l1sHi = 'v_avg = 2(30)(60)/(30+60) = 40 km/h.';
+      l2En = 'A particle starts from rest with acceleration a = 4 m/s². Find distance covered in the 5th second.'; l2Hi = 'विराम से a = 4 m/s² से चलते कण द्वारा 5वें सेकंड में तय दूरी ज्ञात करें।'; l2sEn = 's₅ = 0 + ½(4)(2×5 − 1) = 18 m.'; l2sHi = 's₅ = 0 + ½(4)(2×5 − 1) = 18 m.';
+      l3En = '[JEE Main] A particle moves along x-axis as x = (t − 2)² + 4(t − 2) (SI). Find the total distance travelled by it in the interval t = 0 to t = 5 s.'; l3Hi = '[JEE Main] एक कण x = (t − 2)² + 4(t − 2) (SI) के अनुसार चलता है। t = 0 से t = 5 s के बीच तय कुल दूरी ज्ञात करें।'; l3sEn = 'v = dx/dt = 2(t − 2) + 4 = 2t ≥ 0 for all t ≥ 0 (never reverses!). Distance = x(5) − x(0) = (9 + 12) − (4 − 8) = 21 − (−4) = 25 m.'; l3sHi = 'v = dx/dt = 2(t − 2) + 4 = 2t ≥ 0 for all t ≥ 0 (never reverses!). Distance = x(5) − x(0) = (9 + 12) − (4 − 8) = 21 − (−4) = 25 m.';
+      l5En = '[Olympiad / Irodov] A point moves rectilinearly with deceleration proportional to the cube of its velocity: dv/dt = −k v³. At t = 0 its velocity is v₀. Find (i) velocity as a function of distance x, and (ii) total distance covered and time elapsed when velocity drops to v₀/n.'; l5Hi = '[Olympiad / Irodov] एक कण मंदन dv/dt = −k v³ से सीधी रेखा में चलता है (t=0 पर वेग v₀)। (i) दूरी x के फलन में वेग v(x), तथा (ii) वेग v₀/n होने तक तय दूरी व समय ज्ञात करें।'; l5sEn = '(i) v(dv/dx) = −kv³ ⇒ −dv/v² = k dx ⇒ 1/v − 1/v₀ = kx ⇒ v = v₀/(1 + kv₀x). (ii) At v = v₀/n: x = (n−1)/(kv₀). From dv/v³ = −k dt: ½(1/v² − 1/v₀²) = kt ⇒ t = (n² − 1)/(2kv₀²).'; l5sHi = '(i) v(dv/dx) = −kv³ ⇒ −dv/v² = k dx ⇒ 1/v − 1/v₀ = kx ⇒ v = v₀/(1 + kv₀x). (ii) At v = v₀/n: x = (n−1)/(kv₀). From dv/v³ = −k dt: ½(1/v² − 1/v₀²) = kt ⇒ t = (n² − 1)/(2kv₀²).';
+    }
+    return [
+      ['Level 1 · Basic', L(l1En, l1Hi), L('Apply: ' + fx0, 'सूत्र लगाएँ: ' + fx0), L(l1sEn, l1sHi)],
+      ['Level 2 · Intermediate', L(l2En, l2Hi), L(trEn, trHi), L(l2sEn, l2sHi)],
+      ['Level 3 · JEE Main', L(l3En, l3Hi), L(info.rulesEn || trEn, info.rulesHi || trHi), L(l3sEn, l3sHi)],
+      ['Level 4 · JEE Advanced', L(q4En, q4Hi), L(trEn, trHi), L(s4En, s4Hi)],
+      ['Level 5 · Mastery', L(l5En, l5Hi), L(drEn, drHi), L(l5sEn, l5sHi)],
+      ['Board Level', L('State and derive the core relation of ' + enTitle + ': ' + fx0, hiTitle + ' की परिभाषा, भौतिक अर्थ और मुख्य सूत्र (' + fx0 + ') की व्युत्पत्ति लिखें।'), L(dEn, dHi), L(drEn, drHi)]
+    ];
+  }
+
+      getHardLevels(tEn, tHi, info, isHi).forEach(function (lv, qi) {
+        out += '<article class="practice-question" data-level="' + lv[0] + '"><h4>' + L('Question ', 'प्रश्न ') + (qi + 1) + ' · ' + lv[0] + '</h4><p>' + lv[1] + '</p>' +
+          '<details><summary>' + L('Reveal hint', 'संकेत देखें') + '</summary><p>' + lv[2] + '</p></details>' +
+          '<details><summary>' + L('Reveal step-by-step solution', 'उत्तर व विधि देखें') + '</summary><p>' + lv[3] + '</p></details></article>';
       });
       out += '<h3>18. ' + L('Topic Summary & Revision Notes', 'Topic का Summary और Revision Notes') + '</h3><div class="good notes-only"><ul><li>' + L(info.defEn, info.defHi) + '</li><li><b>' + L('Key Formula:', 'मुख्य सूत्र:') + '</b> ' + info.fx[0][2] + '</li></ul></div>';
       out += '</div>';
@@ -174,11 +192,11 @@
 
     return {
       h: sec.h,
-      dg: sec.dg || info.dgOverride || null,
-      d3: sec.d3 || (isCar3D ? 'motiontrack' : null),
+      dg: info.dgOverride || sec.dg || null,
+      d3: isCar3D ? 'motiontrack' : null,
       cap: sec.cap || { en: tEn, hi: tHi },
       cap3: sec.cap3 || sec.cap || { en: tEn, hi: tHi },
-      visualPlan: sec.visualPlan || null, photo: sec.photo || null, body: { en: buildBody(false), hi: buildBody(true) }
+      body: { en: buildBody(false), hi: buildBody(true) }
     };
   }
 

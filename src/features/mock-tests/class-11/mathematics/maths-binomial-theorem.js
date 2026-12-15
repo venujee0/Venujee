@@ -1,1 +1,12325 @@
-(function(w){'use strict';w.VENU_CHAPTER_MOCK_BANKS=w.VENU_CHAPTER_MOCK_BANKS||{};w.VENU_CHAPTER_MOCK_BANKS["maths-binomial-theorem"]={"questions": [{"id": "maths-binomial-theorem_Q001", "difficulty": "medium", "question": {"en": "[JEE Adv] If |z − (3 + 2i)| ≤ 5, maximum value of |z − (6 + -9i)| is:", "hi": "[JEE Adv] यदि |z − (3 + 2i)| ≤ 5 हो, तो |z − (6 + -9i)| का अधिकतम मान है:"}, "options": [{"en": "19.4", "hi": "19.4"}, {"en": "6.4", "hi": "6.4"}, {"en": "16.4", "hi": "16.4"}, {"en": "11.4", "hi": "11.4"}]}, {"id": "maths-binomial-theorem_Q002", "difficulty": "medium", "question": {"en": "[Olympiad] Find the remainder when 4^1105 is divided by prime 17:", "hi": "[ओलंपियाड] 4^1105 को अभाज्य 17 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "7", "hi": "7"}, {"en": "5", "hi": "5"}, {"en": "6", "hi": "6"}, {"en": "4", "hi": "4"}]}, {"id": "maths-binomial-theorem_Q003", "difficulty": "medium", "question": {"en": "[JEE Adv] Evaluate lim(x→0) [tan(4x) − sin(4x)] / x³:", "hi": "[JEE Adv] lim(x→0) [tan(4x) − sin(4x)] / x³ का मान है:"}, "options": [{"en": "10.67", "hi": "10.67"}, {"en": "64", "hi": "64"}, {"en": "32.0", "hi": "32.0"}, {"en": "2.0", "hi": "2.0"}]}, {"id": "maths-binomial-theorem_Q004", "difficulty": "medium", "question": {"en": "[JEE Main] For parabola y² = 148x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 148x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "148, (37, 0)", "hi": "148, (37, 0)"}, {"en": "148, (0, 37)", "hi": "148, (0, 37)"}, {"en": "37, (148, 0)", "hi": "37, (148, 0)"}, {"en": "74, (37, 0)", "hi": "74, (37, 0)"}]}, {"id": "maths-binomial-theorem_Q005", "difficulty": "medium", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 11 dividing (12^1331 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (12^1331 − 1) को विभाजित करने वाली 11 की अधिकतम घात है:"}, "options": [{"en": "6", "hi": "6"}, {"en": "4", "hi": "4"}, {"en": "5", "hi": "5"}, {"en": "3", "hi": "3"}]}, {"id": "maths-binomial-theorem_Q006", "difficulty": "medium", "question": {"en": "[JEE Main] Number of ways to choose 3 objects from 10 distinct items is:", "hi": "[JEE Main] 10 भिन्न वस्तुओं में से 3 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "130", "hi": "130"}, {"en": "117", "hi": "117"}, {"en": "120", "hi": "120"}, {"en": "720", "hi": "720"}]}, {"id": "maths-binomial-theorem_Q007", "difficulty": "medium", "question": {"en": "[JEE Adv] If |z − (-2 + 10i)| ≤ 4, maximum value of |z − (-12 + -7i)| is:", "hi": "[JEE Adv] यदि |z − (-2 + 10i)| ≤ 4 हो, तो |z − (-12 + -7i)| का अधिकतम मान है:"}, "options": [{"en": "23.72", "hi": "23.72"}, {"en": "26.72", "hi": "26.72"}, {"en": "15.72", "hi": "15.72"}, {"en": "19.72", "hi": "19.72"}]}, {"id": "maths-binomial-theorem_Q008", "difficulty": "medium", "question": {"en": "[Olympiad] Find the remainder when 2^175 is divided by prime 5:", "hi": "[ओलंपियाड] 2^175 को अभाज्य 5 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "0", "hi": "0"}, {"en": "4", "hi": "4"}, {"en": "1", "hi": "1"}, {"en": "3", "hi": "3"}]}, {"id": "maths-binomial-theorem_Q009", "difficulty": "medium", "question": {"en": "[JEE Adv] Evaluate lim(x→0) [tan(21x) − sin(21x)] / x³:", "hi": "[JEE Adv] lim(x→0) [tan(21x) − sin(21x)] / x³ का मान है:"}, "options": [{"en": "4630.5", "hi": "4630.5"}, {"en": "1543.5", "hi": "1543.5"}, {"en": "9261", "hi": "9261"}, {"en": "10.5", "hi": "10.5"}]}, {"id": "maths-binomial-theorem_Q010", "difficulty": "medium", "question": {"en": "[JEE Main] For parabola y² = 28x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 28x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "28, (0, 7)", "hi": "28, (0, 7)"}, {"en": "14, (7, 0)", "hi": "14, (7, 0)"}, {"en": "28, (7, 0)", "hi": "28, (7, 0)"}, {"en": "7, (28, 0)", "hi": "7, (28, 0)"}]}, {"id": "maths-binomial-theorem_Q011", "difficulty": "medium", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 7 dividing (15^7 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (15^7 − 1) को विभाजित करने वाली 7 की अधिकतम घात है:"}, "options": [{"en": "4", "hi": "4"}, {"en": "3", "hi": "3"}, {"en": "1", "hi": "1"}, {"en": "2", "hi": "2"}]}, {"id": "maths-binomial-theorem_Q012", "difficulty": "medium", "question": {"en": "[JEE Main] Number of ways to choose 2 objects from 13 distinct items is:", "hi": "[JEE Main] 13 भिन्न वस्तुओं में से 2 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "78", "hi": "78"}, {"en": "156", "hi": "156"}, {"en": "91", "hi": "91"}, {"en": "76", "hi": "76"}]}, {"id": "maths-binomial-theorem_Q013", "difficulty": "medium", "question": {"en": "[JEE Adv] If |z − (-9 + 10i)| ≤ 1, maximum value of |z − (4 + 3i)| is:", "hi": "[JEE Adv] यदि |z − (-9 + 10i)| ≤ 1 हो, तो |z − (4 + 3i)| का अधिकतम मान है:"}, "options": [{"en": "18.76", "hi": "18.76"}, {"en": "15.76", "hi": "15.76"}, {"en": "13.76", "hi": "13.76"}, {"en": "14.76", "hi": "14.76"}]}, {"id": "maths-binomial-theorem_Q014", "difficulty": "medium", "question": {"en": "[Olympiad] Find the remainder when 4^684 is divided by prime 11:", "hi": "[ओलंपियाड] 4^684 को अभाज्य 11 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "6", "hi": "6"}, {"en": "4", "hi": "4"}, {"en": "5", "hi": "5"}, {"en": "3", "hi": "3"}]}, {"id": "maths-binomial-theorem_Q015", "difficulty": "medium", "question": {"en": "[JEE Adv] Evaluate lim(x→0) [tan(8x) − sin(8x)] / x³:", "hi": "[JEE Adv] lim(x→0) [tan(8x) − sin(8x)] / x³ का मान है:"}, "options": [{"en": "512", "hi": "512"}, {"en": "4.0", "hi": "4.0"}, {"en": "256.0", "hi": "256.0"}, {"en": "85.33", "hi": "85.33"}]}, {"id": "maths-binomial-theorem_Q016", "difficulty": "medium", "question": {"en": "[JEE Main] For parabola y² = 112x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 112x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "56, (28, 0)", "hi": "56, (28, 0)"}, {"en": "112, (0, 28)", "hi": "112, (0, 28)"}, {"en": "112, (28, 0)", "hi": "112, (28, 0)"}, {"en": "28, (112, 0)", "hi": "28, (112, 0)"}]}, {"id": "maths-binomial-theorem_Q017", "difficulty": "medium", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 11 dividing (56^121 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (56^121 − 1) को विभाजित करने वाली 11 की अधिकतम घात है:"}, "options": [{"en": "4", "hi": "4"}, {"en": "3", "hi": "3"}, {"en": "5", "hi": "5"}, {"en": "2", "hi": "2"}]}, {"id": "maths-binomial-theorem_Q018", "difficulty": "medium", "question": {"en": "[JEE Main] Number of ways to choose 7 objects from 18 distinct items is:", "hi": "[JEE Main] 18 भिन्न वस्तुओं में से 7 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "160392960", "hi": "160392960"}, {"en": "31824", "hi": "31824"}, {"en": "31817", "hi": "31817"}, {"en": "31842", "hi": "31842"}]}, {"id": "maths-binomial-theorem_Q019", "difficulty": "medium", "question": {"en": "[JEE Adv] If |z − (12 + -1i)| ≤ 4, maximum value of |z − (-6 + -10i)| is:", "hi": "[JEE Adv] यदि |z − (12 + -1i)| ≤ 4 हो, तो |z − (-6 + -10i)| का अधिकतम मान है:"}, "options": [{"en": "24.12", "hi": "24.12"}, {"en": "16.12", "hi": "16.12"}, {"en": "27.12", "hi": "27.12"}, {"en": "20.12", "hi": "20.12"}]}, {"id": "maths-binomial-theorem_Q020", "difficulty": "medium", "question": {"en": "[Olympiad] Find the remainder when 2^514 is divided by prime 11:", "hi": "[ओलंपियाड] 2^514 को अभाज्य 11 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "7", "hi": "7"}, {"en": "5", "hi": "5"}, {"en": "6", "hi": "6"}, {"en": "8", "hi": "8"}]}, {"id": "maths-binomial-theorem_Q021", "difficulty": "medium", "question": {"en": "[JEE Adv] Evaluate lim(x→0) [tan(10x) − sin(10x)] / x³:", "hi": "[JEE Adv] lim(x→0) [tan(10x) − sin(10x)] / x³ का मान है:"}, "options": [{"en": "500.0", "hi": "500.0"}, {"en": "166.67", "hi": "166.67"}, {"en": "5.0", "hi": "5.0"}, {"en": "1000", "hi": "1000"}]}, {"id": "maths-binomial-theorem_Q022", "difficulty": "medium", "question": {"en": "[JEE Main] For parabola y² = 136x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 136x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "34, (136, 0)", "hi": "34, (136, 0)"}, {"en": "136, (0, 34)", "hi": "136, (0, 34)"}, {"en": "68, (34, 0)", "hi": "68, (34, 0)"}, {"en": "136, (34, 0)", "hi": "136, (34, 0)"}]}, {"id": "maths-binomial-theorem_Q023", "difficulty": "medium", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 7 dividing (8^7 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (8^7 − 1) को विभाजित करने वाली 7 की अधिकतम घात है:"}, "options": [{"en": "4", "hi": "4"}, {"en": "3", "hi": "3"}, {"en": "2", "hi": "2"}, {"en": "1", "hi": "1"}]}, {"id": "maths-binomial-theorem_Q024", "difficulty": "medium", "question": {"en": "[JEE Main] Number of ways to choose 4 objects from 11 distinct items is:", "hi": "[JEE Main] 11 भिन्न वस्तुओं में से 4 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "7920", "hi": "7920"}, {"en": "341", "hi": "341"}, {"en": "330", "hi": "330"}, {"en": "326", "hi": "326"}]}, {"id": "maths-binomial-theorem_Q025", "difficulty": "medium", "question": {"en": "[JEE Adv] If |z − (-5 + -8i)| ≤ 4, maximum value of |z − (3 + -9i)| is:", "hi": "[JEE Adv] यदि |z − (-5 + -8i)| ≤ 4 हो, तो |z − (3 + -9i)| का अधिकतम मान है:"}, "options": [{"en": "15.06", "hi": "15.06"}, {"en": "8.06", "hi": "8.06"}, {"en": "12.06", "hi": "12.06"}, {"en": "4.06", "hi": "4.06"}]}, {"id": "maths-binomial-theorem_Q026", "difficulty": "medium", "question": {"en": "[Olympiad] Find the remainder when 4^33 is divided by prime 5:", "hi": "[ओलंपियाड] 4^33 को अभाज्य 5 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "4", "hi": "4"}, {"en": "2", "hi": "2"}, {"en": "0", "hi": "0"}, {"en": "1", "hi": "1"}]}, {"id": "maths-binomial-theorem_Q027", "difficulty": "medium", "question": {"en": "[JEE Adv] Evaluate lim(x→0) [tan(9x) − sin(9x)] / x³:", "hi": "[JEE Adv] lim(x→0) [tan(9x) − sin(9x)] / x³ का मान है:"}, "options": [{"en": "121.5", "hi": "121.5"}, {"en": "729", "hi": "729"}, {"en": "364.5", "hi": "364.5"}, {"en": "4.5", "hi": "4.5"}]}, {"id": "maths-binomial-theorem_Q028", "difficulty": "medium", "question": {"en": "[JEE Main] For parabola y² = 160x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 160x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "160, (40, 0)", "hi": "160, (40, 0)"}, {"en": "160, (0, 40)", "hi": "160, (0, 40)"}, {"en": "80, (40, 0)", "hi": "80, (40, 0)"}, {"en": "40, (160, 0)", "hi": "40, (160, 0)"}]}, {"id": "maths-binomial-theorem_Q029", "difficulty": "medium", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 5 dividing (26^625 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (26^625 − 1) को विभाजित करने वाली 5 की अधिकतम घात है:"}, "options": [{"en": "6", "hi": "6"}, {"en": "5", "hi": "5"}, {"en": "8", "hi": "8"}, {"en": "7", "hi": "7"}]}, {"id": "maths-binomial-theorem_Q030", "difficulty": "medium", "question": {"en": "[JEE Main] Number of ways to choose 3 objects from 18 distinct items is:", "hi": "[JEE Main] 18 भिन्न वस्तुओं में से 3 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "816", "hi": "816"}, {"en": "813", "hi": "813"}, {"en": "4896", "hi": "4896"}, {"en": "834", "hi": "834"}]}, {"id": "maths-binomial-theorem_Q031", "difficulty": "medium", "question": {"en": "[JEE Adv] If |z − (9 + -12i)| ≤ 5, maximum value of |z − (10 + 5i)| is:", "hi": "[JEE Adv] यदि |z − (9 + -12i)| ≤ 5 हो, तो |z − (10 + 5i)| का अधिकतम मान है:"}, "options": [{"en": "17.03", "hi": "17.03"}, {"en": "22.03", "hi": "22.03"}, {"en": "25.03", "hi": "25.03"}, {"en": "12.03", "hi": "12.03"}]}, {"id": "maths-binomial-theorem_Q032", "difficulty": "medium", "question": {"en": "[Olympiad] Find the remainder when 3^38 is divided by prime 5:", "hi": "[ओलंपियाड] 3^38 को अभाज्य 5 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "1", "hi": "1"}, {"en": "2", "hi": "2"}, {"en": "0", "hi": "0"}, {"en": "4", "hi": "4"}]}, {"id": "maths-binomial-theorem_Q033", "difficulty": "medium", "question": {"en": "[JEE Adv] Evaluate lim(x→0) [tan(24x) − sin(24x)] / x³:", "hi": "[JEE Adv] lim(x→0) [tan(24x) − sin(24x)] / x³ का मान है:"}, "options": [{"en": "2304.0", "hi": "2304.0"}, {"en": "13824", "hi": "13824"}, {"en": "6912.0", "hi": "6912.0"}, {"en": "12.0", "hi": "12.0"}]}, {"id": "maths-binomial-theorem_Q034", "difficulty": "medium", "question": {"en": "[JEE Main] For parabola y² = 48x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 48x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "48, (12, 0)", "hi": "48, (12, 0)"}, {"en": "12, (48, 0)", "hi": "12, (48, 0)"}, {"en": "48, (0, 12)", "hi": "48, (0, 12)"}, {"en": "24, (12, 0)", "hi": "24, (12, 0)"}]}, {"id": "maths-binomial-theorem_Q035", "difficulty": "medium", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 11 dividing (45^11 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (45^11 − 1) को विभाजित करने वाली 11 की अधिकतम घात है:"}, "options": [{"en": "3", "hi": "3"}, {"en": "1", "hi": "1"}, {"en": "2", "hi": "2"}, {"en": "4", "hi": "4"}]}, {"id": "maths-binomial-theorem_Q036", "difficulty": "medium", "question": {"en": "[JEE Main] Number of ways to choose 5 objects from 6 distinct items is:", "hi": "[JEE Main] 6 भिन्न वस्तुओं में से 5 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "720", "hi": "720"}, {"en": "12", "hi": "12"}, {"en": "6", "hi": "6"}, {"en": "1", "hi": "1"}]}, {"id": "maths-binomial-theorem_Q037", "difficulty": "medium", "question": {"en": "[JEE Adv] If |z − (12 + -10i)| ≤ 5, maximum value of |z − (3 + -1i)| is:", "hi": "[JEE Adv] यदि |z − (12 + -10i)| ≤ 5 हो, तो |z − (3 + -1i)| का अधिकतम मान है:"}, "options": [{"en": "20.73", "hi": "20.73"}, {"en": "7.73", "hi": "7.73"}, {"en": "12.73", "hi": "12.73"}, {"en": "17.73", "hi": "17.73"}]}, {"id": "maths-binomial-theorem_Q038", "difficulty": "medium", "question": {"en": "[Olympiad] Find the remainder when 17^543 is divided by prime 19:", "hi": "[ओलंपियाड] 17^543 को अभाज्य 19 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "11", "hi": "11"}, {"en": "13", "hi": "13"}, {"en": "12", "hi": "12"}, {"en": "14", "hi": "14"}]}, {"id": "maths-binomial-theorem_Q039", "difficulty": "medium", "question": {"en": "[JEE Adv] Evaluate lim(x→0) [tan(6x) − sin(6x)] / x³:", "hi": "[JEE Adv] lim(x→0) [tan(6x) − sin(6x)] / x³ का मान है:"}, "options": [{"en": "3.0", "hi": "3.0"}, {"en": "108.0", "hi": "108.0"}, {"en": "36.0", "hi": "36.0"}, {"en": "216", "hi": "216"}]}, {"id": "maths-binomial-theorem_Q040", "difficulty": "medium", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 11 dividing (56^14641 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (56^14641 − 1) को विभाजित करने वाली 11 की अधिकतम घात है:"}, "options": [{"en": "6", "hi": "6"}, {"en": "7", "hi": "7"}, {"en": "4", "hi": "4"}, {"en": "5", "hi": "5"}]}, {"id": "maths-binomial-theorem_Q041", "difficulty": "medium", "question": {"en": "[JEE Main] Number of ways to choose 2 objects from 7 distinct items is:", "hi": "[JEE Main] 7 भिन्न वस्तुओं में से 2 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "19", "hi": "19"}, {"en": "42", "hi": "42"}, {"en": "28", "hi": "28"}, {"en": "21", "hi": "21"}]}, {"id": "maths-binomial-theorem_Q042", "difficulty": "medium", "question": {"en": "[JEE Adv] If |z − (-9 + -5i)| ≤ 2, maximum value of |z − (-5 + -8i)| is:", "hi": "[JEE Adv] यदि |z − (-9 + -5i)| ≤ 2 हो, तो |z − (-5 + -8i)| का अधिकतम मान है:"}, "options": [{"en": "7.0", "hi": "7.0"}, {"en": "10.0", "hi": "10.0"}, {"en": "3.0", "hi": "3.0"}, {"en": "5.0", "hi": "5.0"}]}, {"id": "maths-binomial-theorem_Q043", "difficulty": "medium", "question": {"en": "[Olympiad] Find the remainder when 3^53 is divided by prime 7:", "hi": "[ओलंपियाड] 3^53 को अभाज्य 7 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "6", "hi": "6"}, {"en": "1", "hi": "1"}, {"en": "5", "hi": "5"}, {"en": "0", "hi": "0"}]}, {"id": "maths-binomial-theorem_Q044", "difficulty": "medium", "question": {"en": "[JEE Main] For parabola y² = 8x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 8x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "8, (2, 0)", "hi": "8, (2, 0)"}, {"en": "8, (0, 2)", "hi": "8, (0, 2)"}, {"en": "4, (2, 0)", "hi": "4, (2, 0)"}, {"en": "2, (8, 0)", "hi": "2, (8, 0)"}]}, {"id": "maths-binomial-theorem_Q045", "difficulty": "medium", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 11 dividing (45^14641 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (45^14641 − 1) को विभाजित करने वाली 11 की अधिकतम घात है:"}, "options": [{"en": "6", "hi": "6"}, {"en": "7", "hi": "7"}, {"en": "5", "hi": "5"}, {"en": "4", "hi": "4"}]}, {"id": "maths-binomial-theorem_Q046", "difficulty": "medium", "question": {"en": "[JEE Main] Number of ways to choose 6 objects from 11 distinct items is:", "hi": "[JEE Main] 11 भिन्न वस्तुओं में से 6 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "473", "hi": "473"}, {"en": "462", "hi": "462"}, {"en": "332640", "hi": "332640"}, {"en": "456", "hi": "456"}]}, {"id": "maths-binomial-theorem_Q047", "difficulty": "medium", "question": {"en": "[JEE Adv] If |z − (-6 + 11i)| ≤ 3, maximum value of |z − (-3 + -4i)| is:", "hi": "[JEE Adv] यदि |z − (-6 + 11i)| ≤ 3 हो, तो |z − (-3 + -4i)| का अधिकतम मान है:"}, "options": [{"en": "15.3", "hi": "15.3"}, {"en": "21.3", "hi": "21.3"}, {"en": "18.3", "hi": "18.3"}, {"en": "12.3", "hi": "12.3"}]}, {"id": "maths-binomial-theorem_Q048", "difficulty": "medium", "question": {"en": "[Olympiad] Find the remainder when 4^877 is divided by prime 13:", "hi": "[ओलंपियाड] 4^877 को अभाज्य 13 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "5", "hi": "5"}, {"en": "4", "hi": "4"}, {"en": "7", "hi": "7"}, {"en": "6", "hi": "6"}]}, {"id": "maths-binomial-theorem_Q049", "difficulty": "medium", "question": {"en": "[JEE Adv] Evaluate lim(x→0) [tan(13x) − sin(13x)] / x³:", "hi": "[JEE Adv] lim(x→0) [tan(13x) − sin(13x)] / x³ का मान है:"}, "options": [{"en": "2197", "hi": "2197"}, {"en": "1098.5", "hi": "1098.5"}, {"en": "6.5", "hi": "6.5"}, {"en": "366.17", "hi": "366.17"}]}, {"id": "maths-binomial-theorem_Q050", "difficulty": "medium", "question": {"en": "[JEE Main] For parabola y² = 108x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 108x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "108, (0, 27)", "hi": "108, (0, 27)"}, {"en": "54, (27, 0)", "hi": "54, (27, 0)"}, {"en": "27, (108, 0)", "hi": "27, (108, 0)"}, {"en": "108, (27, 0)", "hi": "108, (27, 0)"}]}, {"id": "maths-binomial-theorem_Q051", "difficulty": "medium", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 5 dividing (6^25 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (6^25 − 1) को विभाजित करने वाली 5 की अधिकतम घात है:"}, "options": [{"en": "5", "hi": "5"}, {"en": "4", "hi": "4"}, {"en": "3", "hi": "3"}, {"en": "2", "hi": "2"}]}, {"id": "maths-binomial-theorem_Q052", "difficulty": "medium", "question": {"en": "[JEE Main] Number of ways to choose 7 objects from 14 distinct items is:", "hi": "[JEE Main] 14 भिन्न वस्तुओं में से 7 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "17297280", "hi": "17297280"}, {"en": "3432", "hi": "3432"}, {"en": "3446", "hi": "3446"}, {"en": "3425", "hi": "3425"}]}, {"id": "maths-binomial-theorem_Q053", "difficulty": "medium", "question": {"en": "[JEE Adv] If |z − (0 + 12i)| ≤ 2, maximum value of |z − (-1 + 12i)| is:", "hi": "[JEE Adv] यदि |z − (0 + 12i)| ≤ 2 हो, तो |z − (-1 + 12i)| का अधिकतम मान है:"}, "options": [{"en": "1.0", "hi": "1.0"}, {"en": "6.0", "hi": "6.0"}, {"en": "3.0 (alt 1)", "hi": "3.0 (alt 1)"}, {"en": "3.0", "hi": "3.0"}]}, {"id": "maths-binomial-theorem_Q054", "difficulty": "medium", "question": {"en": "[Olympiad] Find the remainder when 4^324 is divided by prime 11:", "hi": "[ओलंपियाड] 4^324 को अभाज्य 11 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "4", "hi": "4"}, {"en": "5", "hi": "5"}, {"en": "3", "hi": "3"}, {"en": "6", "hi": "6"}]}, {"id": "maths-binomial-theorem_Q055", "difficulty": "medium", "question": {"en": "[JEE Adv] Evaluate lim(x→0) [tan(20x) − sin(20x)] / x³:", "hi": "[JEE Adv] lim(x→0) [tan(20x) − sin(20x)] / x³ का मान है:"}, "options": [{"en": "10.0", "hi": "10.0"}, {"en": "4000.0", "hi": "4000.0"}, {"en": "8000", "hi": "8000"}, {"en": "1333.33", "hi": "1333.33"}]}, {"id": "maths-binomial-theorem_Q056", "difficulty": "medium", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 7 dividing (22^49 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (22^49 − 1) को विभाजित करने वाली 7 की अधिकतम घात है:"}, "options": [{"en": "2", "hi": "2"}, {"en": "5", "hi": "5"}, {"en": "3", "hi": "3"}, {"en": "4", "hi": "4"}]}, {"id": "maths-binomial-theorem_Q057", "difficulty": "medium", "question": {"en": "[JEE Main] Number of ways to choose 4 objects from 17 distinct items is:", "hi": "[JEE Main] 17 भिन्न वस्तुओं में से 4 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "2376", "hi": "2376"}, {"en": "2397", "hi": "2397"}, {"en": "2380", "hi": "2380"}, {"en": "57120", "hi": "57120"}]}, {"id": "maths-binomial-theorem_Q058", "difficulty": "medium", "question": {"en": "[JEE Adv] If |z − (-2 + -5i)| ≤ 2, maximum value of |z − (-4 + 3i)| is:", "hi": "[JEE Adv] यदि |z − (-2 + -5i)| ≤ 2 हो, तो |z − (-4 + 3i)| का अधिकतम मान है:"}, "options": [{"en": "10.25", "hi": "10.25"}, {"en": "13.25", "hi": "13.25"}, {"en": "8.25", "hi": "8.25"}, {"en": "6.25", "hi": "6.25"}]}, {"id": "maths-binomial-theorem_Q059", "difficulty": "medium", "question": {"en": "[Olympiad] Find the remainder when 8^135 is divided by prime 13:", "hi": "[ओलंपियाड] 8^135 को अभाज्य 13 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "5", "hi": "5"}, {"en": "6", "hi": "6"}, {"en": "7", "hi": "7"}, {"en": "8", "hi": "8"}]}, {"id": "maths-binomial-theorem_Q060", "difficulty": "medium", "question": {"en": "[JEE Adv] Evaluate lim(x→0) [tan(11x) − sin(11x)] / x³:", "hi": "[JEE Adv] lim(x→0) [tan(11x) − sin(11x)] / x³ का मान है:"}, "options": [{"en": "665.5", "hi": "665.5"}, {"en": "5.5", "hi": "5.5"}, {"en": "221.83", "hi": "221.83"}, {"en": "1331", "hi": "1331"}]}, {"id": "maths-binomial-theorem_Q061", "difficulty": "hard", "question": {"en": "[JEE Main] For parabola y² = 60x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 60x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "60, (15, 0)", "hi": "60, (15, 0)"}, {"en": "15, (60, 0)", "hi": "15, (60, 0)"}, {"en": "60, (0, 15)", "hi": "60, (0, 15)"}, {"en": "30, (15, 0)", "hi": "30, (15, 0)"}]}, {"id": "maths-binomial-theorem_Q062", "difficulty": "hard", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 7 dividing (22^7 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (22^7 − 1) को विभाजित करने वाली 7 की अधिकतम घात है:"}, "options": [{"en": "2", "hi": "2"}, {"en": "3", "hi": "3"}, {"en": "4", "hi": "4"}, {"en": "1", "hi": "1"}]}, {"id": "maths-binomial-theorem_Q063", "difficulty": "hard", "question": {"en": "[JEE Main] Number of ways to choose 3 objects from 17 distinct items is:", "hi": "[JEE Main] 17 भिन्न वस्तुओं में से 3 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "677", "hi": "677"}, {"en": "697", "hi": "697"}, {"en": "4080", "hi": "4080"}, {"en": "680", "hi": "680"}]}, {"id": "maths-binomial-theorem_Q064", "difficulty": "hard", "question": {"en": "[JEE Adv] If |z − (4 + -1i)| ≤ 6, maximum value of |z − (12 + 2i)| is:", "hi": "[JEE Adv] यदि |z − (4 + -1i)| ≤ 6 हो, तो |z − (12 + 2i)| का अधिकतम मान है:"}, "options": [{"en": "14.54", "hi": "14.54"}, {"en": "17.54", "hi": "17.54"}, {"en": "2.54", "hi": "2.54"}, {"en": "8.54", "hi": "8.54"}]}, {"id": "maths-binomial-theorem_Q065", "difficulty": "hard", "question": {"en": "[Olympiad] Find the remainder when 2^1151 is divided by prime 17:", "hi": "[ओलंपियाड] 2^1151 को अभाज्य 17 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "9", "hi": "9"}, {"en": "11", "hi": "11"}, {"en": "10", "hi": "10"}, {"en": "12", "hi": "12"}]}, {"id": "maths-binomial-theorem_Q066", "difficulty": "hard", "question": {"en": "[JEE Adv] Evaluate lim(x→0) [tan(23x) − sin(23x)] / x³:", "hi": "[JEE Adv] lim(x→0) [tan(23x) − sin(23x)] / x³ का मान है:"}, "options": [{"en": "6083.5", "hi": "6083.5"}, {"en": "11.5", "hi": "11.5"}, {"en": "12167", "hi": "12167"}, {"en": "2027.83", "hi": "2027.83"}]}, {"id": "maths-binomial-theorem_Q067", "difficulty": "hard", "question": {"en": "[JEE Main] For parabola y² = 16x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 16x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "16, (0, 4)", "hi": "16, (0, 4)"}, {"en": "4, (16, 0)", "hi": "4, (16, 0)"}, {"en": "8, (4, 0)", "hi": "8, (4, 0)"}, {"en": "16, (4, 0)", "hi": "16, (4, 0)"}]}, {"id": "maths-binomial-theorem_Q068", "difficulty": "hard", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 7 dividing (8^343 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (8^343 − 1) को विभाजित करने वाली 7 की अधिकतम घात है:"}, "options": [{"en": "6", "hi": "6"}, {"en": "5", "hi": "5"}, {"en": "3", "hi": "3"}, {"en": "4", "hi": "4"}]}, {"id": "maths-binomial-theorem_Q069", "difficulty": "hard", "question": {"en": "[JEE Main] Number of ways to choose 4 objects from 16 distinct items is:", "hi": "[JEE Main] 16 भिन्न वस्तुओं में से 4 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "1836", "hi": "1836"}, {"en": "43680", "hi": "43680"}, {"en": "1816", "hi": "1816"}, {"en": "1820", "hi": "1820"}]}, {"id": "maths-binomial-theorem_Q070", "difficulty": "hard", "question": {"en": "[JEE Adv] If |z − (-8 + 8i)| ≤ 2, maximum value of |z − (8 + 9i)| is:", "hi": "[JEE Adv] यदि |z − (-8 + 8i)| ≤ 2 हो, तो |z − (8 + 9i)| का अधिकतम मान है:"}, "options": [{"en": "16.03", "hi": "16.03"}, {"en": "18.03", "hi": "18.03"}, {"en": "21.03", "hi": "21.03"}, {"en": "14.03", "hi": "14.03"}]}, {"id": "maths-binomial-theorem_Q071", "difficulty": "hard", "question": {"en": "[Olympiad] Find the remainder when 9^496 is divided by prime 19:", "hi": "[ओलंपियाड] 9^496 को अभाज्य 19 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "11", "hi": "11"}, {"en": "9", "hi": "9"}, {"en": "12", "hi": "12"}, {"en": "10", "hi": "10"}]}, {"id": "maths-binomial-theorem_Q072", "difficulty": "hard", "question": {"en": "[JEE Adv] Evaluate lim(x→0) [tan(2x) − sin(2x)] / x³:", "hi": "[JEE Adv] lim(x→0) [tan(2x) − sin(2x)] / x³ का मान है:"}, "options": [{"en": "1.0", "hi": "1.0"}, {"en": "1.33", "hi": "1.33"}, {"en": "8", "hi": "8"}, {"en": "4.0", "hi": "4.0"}]}, {"id": "maths-binomial-theorem_Q073", "difficulty": "hard", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 7 dividing (36^7 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (36^7 − 1) को विभाजित करने वाली 7 की अधिकतम घात है:"}, "options": [{"en": "2", "hi": "2"}, {"en": "3", "hi": "3"}, {"en": "1", "hi": "1"}, {"en": "4", "hi": "4"}]}, {"id": "maths-binomial-theorem_Q074", "difficulty": "hard", "question": {"en": "[JEE Main] Number of ways to choose 5 objects from 16 distinct items is:", "hi": "[JEE Main] 16 भिन्न वस्तुओं में से 5 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "524160", "hi": "524160"}, {"en": "4363", "hi": "4363"}, {"en": "4368", "hi": "4368"}, {"en": "4384", "hi": "4384"}]}, {"id": "maths-binomial-theorem_Q075", "difficulty": "hard", "question": {"en": "[JEE Adv] If |z − (12 + -7i)| ≤ 6, maximum value of |z − (3 + -1i)| is:", "hi": "[JEE Adv] यदि |z − (12 + -7i)| ≤ 6 हो, तो |z − (3 + -1i)| का अधिकतम मान है:"}, "options": [{"en": "4.82", "hi": "4.82"}, {"en": "19.82", "hi": "19.82"}, {"en": "16.82", "hi": "16.82"}, {"en": "10.82", "hi": "10.82"}]}, {"id": "maths-binomial-theorem_Q076", "difficulty": "hard", "question": {"en": "[Olympiad] Find the remainder when 5^928 is divided by prime 13:", "hi": "[ओलंपियाड] 5^928 को अभाज्य 13 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "3", "hi": "3"}, {"en": "2", "hi": "2"}, {"en": "1", "hi": "1"}, {"en": "4", "hi": "4"}]}, {"id": "maths-binomial-theorem_Q077", "difficulty": "hard", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 5 dividing (6^125 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (6^125 − 1) को विभाजित करने वाली 5 की अधिकतम घात है:"}, "options": [{"en": "5", "hi": "5"}, {"en": "6", "hi": "6"}, {"en": "3", "hi": "3"}, {"en": "4", "hi": "4"}]}, {"id": "maths-binomial-theorem_Q078", "difficulty": "hard", "question": {"en": "[JEE Main] Number of ways to choose 5 objects from 17 distinct items is:", "hi": "[JEE Main] 17 भिन्न वस्तुओं में से 5 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "6188", "hi": "6188"}, {"en": "742560", "hi": "742560"}, {"en": "6183", "hi": "6183"}, {"en": "6205", "hi": "6205"}]}, {"id": "maths-binomial-theorem_Q079", "difficulty": "hard", "question": {"en": "[JEE Adv] If |z − (-8 + 9i)| ≤ 4, maximum value of |z − (2 + 3i)| is:", "hi": "[JEE Adv] यदि |z − (-8 + 9i)| ≤ 4 हो, तो |z − (2 + 3i)| का अधिकतम मान है:"}, "options": [{"en": "7.66", "hi": "7.66"}, {"en": "18.66", "hi": "18.66"}, {"en": "15.66", "hi": "15.66"}, {"en": "11.66", "hi": "11.66"}]}, {"id": "maths-binomial-theorem_Q080", "difficulty": "hard", "question": {"en": "[Olympiad] Find the remainder when 7^907 is divided by prime 13:", "hi": "[ओलंपियाड] 7^907 को अभाज्य 13 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "6", "hi": "6"}, {"en": "9", "hi": "9"}, {"en": "7", "hi": "7"}, {"en": "8", "hi": "8"}]}, {"id": "maths-binomial-theorem_Q081", "difficulty": "hard", "question": {"en": "[JEE Main] For parabola y² = 180x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 180x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "90, (45, 0)", "hi": "90, (45, 0)"}, {"en": "180, (45, 0)", "hi": "180, (45, 0)"}, {"en": "45, (180, 0)", "hi": "45, (180, 0)"}, {"en": "180, (0, 45)", "hi": "180, (0, 45)"}]}, {"id": "maths-binomial-theorem_Q082", "difficulty": "hard", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 5 dividing (16^625 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (16^625 − 1) को विभाजित करने वाली 5 की अधिकतम घात है:"}, "options": [{"en": "4", "hi": "4"}, {"en": "6", "hi": "6"}, {"en": "7", "hi": "7"}, {"en": "5", "hi": "5"}]}, {"id": "maths-binomial-theorem_Q083", "difficulty": "hard", "question": {"en": "[JEE Main] Number of ways to choose 6 objects from 13 distinct items is:", "hi": "[JEE Main] 13 भिन्न वस्तुओं में से 6 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "1716", "hi": "1716"}, {"en": "1729", "hi": "1729"}, {"en": "1235520", "hi": "1235520"}, {"en": "1710", "hi": "1710"}]}, {"id": "maths-binomial-theorem_Q084", "difficulty": "hard", "question": {"en": "[JEE Adv] If |z − (5 + -7i)| ≤ 4, maximum value of |z − (-3 + 5i)| is:", "hi": "[JEE Adv] यदि |z − (5 + -7i)| ≤ 4 हो, तो |z − (-3 + 5i)| का अधिकतम मान है:"}, "options": [{"en": "10.42", "hi": "10.42"}, {"en": "14.42", "hi": "14.42"}, {"en": "21.42", "hi": "21.42"}, {"en": "18.42", "hi": "18.42"}]}, {"id": "maths-binomial-theorem_Q085", "difficulty": "hard", "question": {"en": "[Olympiad] Find the remainder when 11^210 is divided by prime 17:", "hi": "[ओलंपियाड] 11^210 को अभाज्य 17 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "5", "hi": "5"}, {"en": "3", "hi": "3"}, {"en": "4", "hi": "4"}, {"en": "2", "hi": "2"}]}, {"id": "maths-binomial-theorem_Q086", "difficulty": "hard", "question": {"en": "[JEE Adv] Evaluate lim(x→0) [tan(17x) − sin(17x)] / x³:", "hi": "[JEE Adv] lim(x→0) [tan(17x) − sin(17x)] / x³ का मान है:"}, "options": [{"en": "4913", "hi": "4913"}, {"en": "2456.5", "hi": "2456.5"}, {"en": "8.5", "hi": "8.5"}, {"en": "818.83", "hi": "818.83"}]}, {"id": "maths-binomial-theorem_Q087", "difficulty": "hard", "question": {"en": "[JEE Main] For parabola y² = 168x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 168x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "168, (0, 42)", "hi": "168, (0, 42)"}, {"en": "42, (168, 0)", "hi": "42, (168, 0)"}, {"en": "84, (42, 0)", "hi": "84, (42, 0)"}, {"en": "168, (42, 0)", "hi": "168, (42, 0)"}]}, {"id": "maths-binomial-theorem_Q088", "difficulty": "hard", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 7 dividing (36^343 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (36^343 − 1) को विभाजित करने वाली 7 की अधिकतम घात है:"}, "options": [{"en": "5", "hi": "5"}, {"en": "4", "hi": "4"}, {"en": "6", "hi": "6"}, {"en": "3", "hi": "3"}]}, {"id": "maths-binomial-theorem_Q089", "difficulty": "hard", "question": {"en": "[JEE Main] Number of ways to choose 7 objects from 12 distinct items is:", "hi": "[JEE Main] 12 भिन्न वस्तुओं में से 7 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "792", "hi": "792"}, {"en": "3991680", "hi": "3991680"}, {"en": "785", "hi": "785"}, {"en": "804", "hi": "804"}]}, {"id": "maths-binomial-theorem_Q090", "difficulty": "hard", "question": {"en": "[JEE Adv] If |z − (8 + 10i)| ≤ 6, maximum value of |z − (-5 + 6i)| is:", "hi": "[JEE Adv] यदि |z − (8 + 10i)| ≤ 6 हो, तो |z − (-5 + 6i)| का अधिकतम मान है:"}, "options": [{"en": "22.6", "hi": "22.6"}, {"en": "19.6", "hi": "19.6"}, {"en": "13.6", "hi": "13.6"}, {"en": "7.6", "hi": "7.6"}]}, {"id": "maths-binomial-theorem_Q091", "difficulty": "hard", "question": {"en": "[Olympiad] Find the remainder when 7^459 is divided by prime 17:", "hi": "[ओलंपियाड] 7^459 को अभाज्य 17 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "14", "hi": "14"}, {"en": "0", "hi": "0"}, {"en": "16", "hi": "16"}, {"en": "15", "hi": "15"}]}, {"id": "maths-binomial-theorem_Q092", "difficulty": "hard", "question": {"en": "[JEE Adv] Evaluate lim(x→0) [tan(7x) − sin(7x)] / x³:", "hi": "[JEE Adv] lim(x→0) [tan(7x) − sin(7x)] / x³ का मान है:"}, "options": [{"en": "171.5", "hi": "171.5"}, {"en": "343", "hi": "343"}, {"en": "3.5", "hi": "3.5"}, {"en": "57.17", "hi": "57.17"}]}, {"id": "maths-binomial-theorem_Q093", "difficulty": "hard", "question": {"en": "[JEE Main] For parabola y² = 116x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 116x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "58, (29, 0)", "hi": "58, (29, 0)"}, {"en": "116, (0, 29)", "hi": "116, (0, 29)"}, {"en": "116, (29, 0)", "hi": "116, (29, 0)"}, {"en": "29, (116, 0)", "hi": "29, (116, 0)"}]}, {"id": "maths-binomial-theorem_Q094", "difficulty": "hard", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 11 dividing (23^121 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (23^121 − 1) को विभाजित करने वाली 11 की अधिकतम घात है:"}, "options": [{"en": "3", "hi": "3"}, {"en": "2", "hi": "2"}, {"en": "5", "hi": "5"}, {"en": "4", "hi": "4"}]}, {"id": "maths-binomial-theorem_Q095", "difficulty": "hard", "question": {"en": "[JEE Adv] If |z − (-2 + 0i)| ≤ 3, maximum value of |z − (-11 + -11i)| is:", "hi": "[JEE Adv] यदि |z − (-2 + 0i)| ≤ 3 हो, तो |z − (-11 + -11i)| का अधिकतम मान है:"}, "options": [{"en": "17.21", "hi": "17.21"}, {"en": "11.21", "hi": "11.21"}, {"en": "20.21", "hi": "20.21"}, {"en": "14.21", "hi": "14.21"}]}, {"id": "maths-binomial-theorem_Q096", "difficulty": "hard", "question": {"en": "[Olympiad] Find the remainder when 3^196 is divided by prime 11:", "hi": "[ओलंपियाड] 3^196 को अभाज्य 11 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "6", "hi": "6"}, {"en": "3", "hi": "3"}, {"en": "5", "hi": "5"}, {"en": "4", "hi": "4"}]}, {"id": "maths-binomial-theorem_Q097", "difficulty": "hard", "question": {"en": "[JEE Adv] Evaluate lim(x→0) [tan(14x) − sin(14x)] / x³:", "hi": "[JEE Adv] lim(x→0) [tan(14x) − sin(14x)] / x³ का मान है:"}, "options": [{"en": "1372.0", "hi": "1372.0"}, {"en": "457.33", "hi": "457.33"}, {"en": "7.0", "hi": "7.0"}, {"en": "2744", "hi": "2744"}]}, {"id": "maths-binomial-theorem_Q098", "difficulty": "hard", "question": {"en": "[JEE Main] For parabola y² = 120x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 120x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "60, (30, 0)", "hi": "60, (30, 0)"}, {"en": "120, (30, 0)", "hi": "120, (30, 0)"}, {"en": "120, (0, 30)", "hi": "120, (0, 30)"}, {"en": "30, (120, 0)", "hi": "30, (120, 0)"}]}, {"id": "maths-binomial-theorem_Q099", "difficulty": "hard", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 7 dividing (15^49 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (15^49 − 1) को विभाजित करने वाली 7 की अधिकतम घात है:"}, "options": [{"en": "3", "hi": "3"}, {"en": "2", "hi": "2"}, {"en": "5", "hi": "5"}, {"en": "4", "hi": "4"}]}, {"id": "maths-binomial-theorem_Q100", "difficulty": "hard", "question": {"en": "[JEE Main] Number of ways to choose 4 objects from 18 distinct items is:", "hi": "[JEE Main] 18 भिन्न वस्तुओं में से 4 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "3078", "hi": "3078"}, {"en": "73440", "hi": "73440"}, {"en": "3056", "hi": "3056"}, {"en": "3060", "hi": "3060"}]}, {"id": "maths-binomial-theorem_Q101", "difficulty": "hard", "question": {"en": "[JEE Adv] If |z − (-1 + 12i)| ≤ 6, maximum value of |z − (11 + 4i)| is:", "hi": "[JEE Adv] यदि |z − (-1 + 12i)| ≤ 6 हो, तो |z − (11 + 4i)| का अधिकतम मान है:"}, "options": [{"en": "23.42", "hi": "23.42"}, {"en": "20.42", "hi": "20.42"}, {"en": "14.42", "hi": "14.42"}, {"en": "8.42", "hi": "8.42"}]}, {"id": "maths-binomial-theorem_Q102", "difficulty": "hard", "question": {"en": "[Olympiad] Find the remainder when 16^537 is divided by prime 17:", "hi": "[ओलंपियाड] 16^537 को अभाज्य 17 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "2", "hi": "2"}, {"en": "16", "hi": "16"}, {"en": "1", "hi": "1"}, {"en": "0", "hi": "0"}]}, {"id": "maths-binomial-theorem_Q103", "difficulty": "hard", "question": {"en": "[JEE Adv] Evaluate lim(x→0) [tan(12x) − sin(12x)] / x³:", "hi": "[JEE Adv] lim(x→0) [tan(12x) − sin(12x)] / x³ का मान है:"}, "options": [{"en": "6.0", "hi": "6.0"}, {"en": "864.0", "hi": "864.0"}, {"en": "288.0", "hi": "288.0"}, {"en": "1728", "hi": "1728"}]}, {"id": "maths-binomial-theorem_Q104", "difficulty": "hard", "question": {"en": "[JEE Main] For parabola y² = 20x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 20x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "20, (5, 0)", "hi": "20, (5, 0)"}, {"en": "10, (5, 0)", "hi": "10, (5, 0)"}, {"en": "5, (20, 0)", "hi": "5, (20, 0)"}, {"en": "20, (0, 5)", "hi": "20, (0, 5)"}]}, {"id": "maths-binomial-theorem_Q105", "difficulty": "hard", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 3 dividing (16^81 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (16^81 − 1) को विभाजित करने वाली 3 की अधिकतम घात है:"}, "options": [{"en": "4", "hi": "4"}, {"en": "6", "hi": "6"}, {"en": "5", "hi": "5"}, {"en": "7", "hi": "7"}]}, {"id": "maths-binomial-theorem_Q106", "difficulty": "hard", "question": {"en": "[JEE Main] Number of ways to choose 7 objects from 9 distinct items is:", "hi": "[JEE Main] 9 भिन्न वस्तुओं में से 7 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "45", "hi": "45"}, {"en": "181440", "hi": "181440"}, {"en": "36", "hi": "36"}, {"en": "29", "hi": "29"}]}, {"id": "maths-binomial-theorem_Q107", "difficulty": "hard", "question": {"en": "[JEE Adv] If |z − (8 + -5i)| ≤ 5, maximum value of |z − (3 + -12i)| is:", "hi": "[JEE Adv] यदि |z − (8 + -5i)| ≤ 5 हो, तो |z − (3 + -12i)| का अधिकतम मान है:"}, "options": [{"en": "3.6", "hi": "3.6"}, {"en": "8.6", "hi": "8.6"}, {"en": "16.6", "hi": "16.6"}, {"en": "13.6", "hi": "13.6"}]}, {"id": "maths-binomial-theorem_Q108", "difficulty": "hard", "question": {"en": "[Olympiad] Find the remainder when 14^618 is divided by prime 19:", "hi": "[ओलंपियाड] 14^618 को अभाज्य 19 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "7", "hi": "7"}, {"en": "9", "hi": "9"}, {"en": "10", "hi": "10"}, {"en": "8", "hi": "8"}]}, {"id": "maths-binomial-theorem_Q109", "difficulty": "hard", "question": {"en": "[JEE Main] For parabola y² = 80x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 80x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "80, (0, 20)", "hi": "80, (0, 20)"}, {"en": "40, (20, 0)", "hi": "40, (20, 0)"}, {"en": "20, (80, 0)", "hi": "20, (80, 0)"}, {"en": "80, (20, 0)", "hi": "80, (20, 0)"}]}, {"id": "maths-binomial-theorem_Q110", "difficulty": "hard", "question": {"en": "[JEE Main] Number of ways to choose 7 objects from 13 distinct items is:", "hi": "[JEE Main] 13 भिन्न वस्तुओं में से 7 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "1729", "hi": "1729"}, {"en": "1709", "hi": "1709"}, {"en": "1716", "hi": "1716"}, {"en": "8648640", "hi": "8648640"}]}, {"id": "maths-binomial-theorem_Q111", "difficulty": "hard", "question": {"en": "[JEE Adv] If |z − (5 + 6i)| ≤ 5, maximum value of |z − (2 + -2i)| is:", "hi": "[JEE Adv] यदि |z − (5 + 6i)| ≤ 5 हो, तो |z − (2 + -2i)| का अधिकतम मान है:"}, "options": [{"en": "16.54", "hi": "16.54"}, {"en": "13.54", "hi": "13.54"}, {"en": "3.54", "hi": "3.54"}, {"en": "8.54", "hi": "8.54"}]}, {"id": "maths-binomial-theorem_Q112", "difficulty": "hard", "question": {"en": "[Olympiad] Find the remainder when 2^67 is divided by prime 7:", "hi": "[ओलंपियाड] 2^67 को अभाज्य 7 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "2", "hi": "2"}, {"en": "4", "hi": "4"}, {"en": "5", "hi": "5"}, {"en": "3", "hi": "3"}]}, {"id": "maths-binomial-theorem_Q113", "difficulty": "hard", "question": {"en": "[JEE Main] For parabola y² = 176x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 176x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "88, (44, 0)", "hi": "88, (44, 0)"}, {"en": "44, (176, 0)", "hi": "44, (176, 0)"}, {"en": "176, (44, 0)", "hi": "176, (44, 0)"}, {"en": "176, (0, 44)", "hi": "176, (0, 44)"}]}, {"id": "maths-binomial-theorem_Q114", "difficulty": "hard", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 3 dividing (10^3 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (10^3 − 1) को विभाजित करने वाली 3 की अधिकतम घात है:"}, "options": [{"en": "2", "hi": "2"}, {"en": "3", "hi": "3"}, {"en": "4", "hi": "4"}, {"en": "5", "hi": "5"}]}, {"id": "maths-binomial-theorem_Q115", "difficulty": "hard", "question": {"en": "[JEE Main] Number of ways to choose 7 objects from 16 distinct items is:", "hi": "[JEE Main] 16 भिन्न वस्तुओं में से 7 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "11440", "hi": "11440"}, {"en": "11456", "hi": "11456"}, {"en": "57657600", "hi": "57657600"}, {"en": "11433", "hi": "11433"}]}, {"id": "maths-binomial-theorem_Q116", "difficulty": "hard", "question": {"en": "[JEE Adv] If |z − (-9 + 8i)| ≤ 4, maximum value of |z − (-6 + 8i)| is:", "hi": "[JEE Adv] यदि |z − (-9 + 8i)| ≤ 4 हो, तो |z − (-6 + 8i)| का अधिकतम मान है:"}, "options": [{"en": "1.0", "hi": "1.0"}, {"en": "10.0", "hi": "10.0"}, {"en": "7.0", "hi": "7.0"}, {"en": "3.0", "hi": "3.0"}]}, {"id": "maths-binomial-theorem_Q117", "difficulty": "hard", "question": {"en": "[Olympiad] Find the remainder when 10^657 is divided by prime 11:", "hi": "[ओलंपियाड] 10^657 को अभाज्य 11 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "10", "hi": "10"}, {"en": "2", "hi": "2"}, {"en": "1", "hi": "1"}, {"en": "0", "hi": "0"}]}, {"id": "maths-binomial-theorem_Q118", "difficulty": "hard", "question": {"en": "[JEE Main] For parabola y² = 40x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 40x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "20, (10, 0)", "hi": "20, (10, 0)"}, {"en": "10, (40, 0)", "hi": "10, (40, 0)"}, {"en": "40, (0, 10)", "hi": "40, (0, 10)"}, {"en": "40, (10, 0)", "hi": "40, (10, 0)"}]}, {"id": "maths-binomial-theorem_Q119", "difficulty": "hard", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 3 dividing (13^81 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (13^81 − 1) को विभाजित करने वाली 3 की अधिकतम घात है:"}, "options": [{"en": "5", "hi": "5"}, {"en": "7", "hi": "7"}, {"en": "6", "hi": "6"}, {"en": "4", "hi": "4"}]}, {"id": "maths-binomial-theorem_Q120", "difficulty": "hard", "question": {"en": "[JEE Main] Number of ways to choose 3 objects from 7 distinct items is:", "hi": "[JEE Main] 7 भिन्न वस्तुओं में से 3 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "35", "hi": "35"}, {"en": "210", "hi": "210"}, {"en": "32", "hi": "32"}, {"en": "42", "hi": "42"}]}, {"id": "maths-binomial-theorem_Q121", "difficulty": "hard", "question": {"en": "[JEE Adv] If |z − (9 + -5i)| ≤ 6, maximum value of |z − (1 + 0i)| is:", "hi": "[JEE Adv] यदि |z − (9 + -5i)| ≤ 6 हो, तो |z − (1 + 0i)| का अधिकतम मान है:"}, "options": [{"en": "18.43", "hi": "18.43"}, {"en": "3.43", "hi": "3.43"}, {"en": "15.43", "hi": "15.43"}, {"en": "9.43", "hi": "9.43"}]}, {"id": "maths-binomial-theorem_Q122", "difficulty": "hard", "question": {"en": "[Olympiad] Find the remainder when 10^1226 is divided by prime 19:", "hi": "[ओलंपियाड] 10^1226 को अभाज्य 19 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "6", "hi": "6"}, {"en": "8", "hi": "8"}, {"en": "5", "hi": "5"}, {"en": "7", "hi": "7"}]}, {"id": "maths-binomial-theorem_Q123", "difficulty": "hard", "question": {"en": "[JEE Main] Number of ways to choose 4 objects from 12 distinct items is:", "hi": "[JEE Main] 12 भिन्न वस्तुओं में से 4 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "491", "hi": "491"}, {"en": "495", "hi": "495"}, {"en": "507", "hi": "507"}, {"en": "11880", "hi": "11880"}]}, {"id": "maths-binomial-theorem_Q124", "difficulty": "hard", "question": {"en": "[JEE Adv] If |z − (3 + -5i)| ≤ 6, maximum value of |z − (-11 + -10i)| is:", "hi": "[JEE Adv] यदि |z − (3 + -5i)| ≤ 6 हो, तो |z − (-11 + -10i)| का अधिकतम मान है:"}, "options": [{"en": "20.87", "hi": "20.87"}, {"en": "23.87", "hi": "23.87"}, {"en": "14.87", "hi": "14.87"}, {"en": "8.87", "hi": "8.87"}]}, {"id": "maths-binomial-theorem_Q125", "difficulty": "hard", "question": {"en": "[Olympiad] Find the remainder when 2^268 is divided by prime 7:", "hi": "[ओलंपियाड] 2^268 को अभाज्य 7 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "5", "hi": "5"}, {"en": "4", "hi": "4"}, {"en": "3", "hi": "3"}, {"en": "2", "hi": "2"}]}, {"id": "maths-binomial-theorem_Q126", "difficulty": "hard", "question": {"en": "[JEE Adv] Evaluate lim(x→0) [tan(5x) − sin(5x)] / x³:", "hi": "[JEE Adv] lim(x→0) [tan(5x) − sin(5x)] / x³ का मान है:"}, "options": [{"en": "125", "hi": "125"}, {"en": "2.5", "hi": "2.5"}, {"en": "20.83", "hi": "20.83"}, {"en": "62.5", "hi": "62.5"}]}, {"id": "maths-binomial-theorem_Q127", "difficulty": "hard", "question": {"en": "[JEE Main] For parabola y² = 84x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 84x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "84, (0, 21)", "hi": "84, (0, 21)"}, {"en": "84, (21, 0)", "hi": "84, (21, 0)"}, {"en": "42, (21, 0)", "hi": "42, (21, 0)"}, {"en": "21, (84, 0)", "hi": "21, (84, 0)"}]}, {"id": "maths-binomial-theorem_Q128", "difficulty": "hard", "question": {"en": "[JEE Main] Number of ways to choose 4 objects from 7 distinct items is:", "hi": "[JEE Main] 7 भिन्न वस्तुओं में से 4 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "35", "hi": "35"}, {"en": "31", "hi": "31"}, {"en": "42", "hi": "42"}, {"en": "840", "hi": "840"}]}, {"id": "maths-binomial-theorem_Q129", "difficulty": "hard", "question": {"en": "[JEE Adv] If |z − (-1 + -3i)| ≤ 5, maximum value of |z − (-1 + 11i)| is:", "hi": "[JEE Adv] यदि |z − (-1 + -3i)| ≤ 5 हो, तो |z − (-1 + 11i)| का अधिकतम मान है:"}, "options": [{"en": "14.0", "hi": "14.0"}, {"en": "19.0", "hi": "19.0"}, {"en": "9.0", "hi": "9.0"}, {"en": "22.0", "hi": "22.0"}]}, {"id": "maths-binomial-theorem_Q130", "difficulty": "hard", "question": {"en": "[Olympiad] Find the remainder when 3^381 is divided by prime 7:", "hi": "[ओलंपियाड] 3^381 को अभाज्य 7 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "6", "hi": "6"}, {"en": "0", "hi": "0"}, {"en": "2", "hi": "2"}, {"en": "1", "hi": "1"}]}, {"id": "maths-binomial-theorem_Q131", "difficulty": "hard", "question": {"en": "[JEE Main] Number of ways to choose 5 objects from 7 distinct items is:", "hi": "[JEE Main] 7 भिन्न वस्तुओं में से 5 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "28", "hi": "28"}, {"en": "21", "hi": "21"}, {"en": "2520", "hi": "2520"}, {"en": "16", "hi": "16"}]}, {"id": "maths-binomial-theorem_Q132", "difficulty": "hard", "question": {"en": "[JEE Adv] If |z − (10 + -4i)| ≤ 2, maximum value of |z − (1 + -3i)| is:", "hi": "[JEE Adv] यदि |z − (10 + -4i)| ≤ 2 हो, तो |z − (1 + -3i)| का अधिकतम मान है:"}, "options": [{"en": "14.06", "hi": "14.06"}, {"en": "9.06", "hi": "9.06"}, {"en": "11.06", "hi": "11.06"}, {"en": "7.06", "hi": "7.06"}]}, {"id": "maths-binomial-theorem_Q133", "difficulty": "hard", "question": {"en": "[Olympiad] Find the remainder when 4^425 is divided by prime 7:", "hi": "[ओलंपियाड] 4^425 को अभाज्य 7 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "5", "hi": "5"}, {"en": "2", "hi": "2"}, {"en": "4", "hi": "4"}, {"en": "3", "hi": "3"}]}, {"id": "maths-binomial-theorem_Q134", "difficulty": "hard", "question": {"en": "[JEE Main] For parabola y² = 52x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 52x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "52, (13, 0)", "hi": "52, (13, 0)"}, {"en": "52, (0, 13)", "hi": "52, (0, 13)"}, {"en": "26, (13, 0)", "hi": "26, (13, 0)"}, {"en": "13, (52, 0)", "hi": "13, (52, 0)"}]}, {"id": "maths-binomial-theorem_Q135", "difficulty": "hard", "question": {"en": "[JEE Adv] If |z − (-6 + -10i)| ≤ 2, maximum value of |z − (9 + -3i)| is:", "hi": "[JEE Adv] यदि |z − (-6 + -10i)| ≤ 2 हो, तो |z − (9 + -3i)| का अधिकतम मान है:"}, "options": [{"en": "16.55", "hi": "16.55"}, {"en": "21.55", "hi": "21.55"}, {"en": "18.55", "hi": "18.55"}, {"en": "14.55", "hi": "14.55"}]}, {"id": "maths-binomial-theorem_Q136", "difficulty": "hard", "question": {"en": "[Olympiad] Find the remainder when 3^645 is divided by prime 19:", "hi": "[ओलंपियाड] 3^645 को अभाज्य 19 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "15", "hi": "15"}, {"en": "13", "hi": "13"}, {"en": "12", "hi": "12"}, {"en": "14", "hi": "14"}]}, {"id": "maths-binomial-theorem_Q137", "difficulty": "hard", "question": {"en": "[JEE Main] For parabola y² = 104x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 104x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "52, (26, 0)", "hi": "52, (26, 0)"}, {"en": "104, (0, 26)", "hi": "104, (0, 26)"}, {"en": "104, (26, 0)", "hi": "104, (26, 0)"}, {"en": "26, (104, 0)", "hi": "26, (104, 0)"}]}, {"id": "maths-binomial-theorem_Q138", "difficulty": "hard", "question": {"en": "[JEE Adv] If |z − (-5 + 3i)| ≤ 2, maximum value of |z − (1 + -12i)| is:", "hi": "[JEE Adv] यदि |z − (-5 + 3i)| ≤ 2 हो, तो |z − (1 + -12i)| का अधिकतम मान है:"}, "options": [{"en": "16.16", "hi": "16.16"}, {"en": "21.16", "hi": "21.16"}, {"en": "18.16", "hi": "18.16"}, {"en": "14.16", "hi": "14.16"}]}, {"id": "maths-binomial-theorem_Q139", "difficulty": "hard", "question": {"en": "[Olympiad] Find the remainder when 2^237 is divided by prime 7:", "hi": "[ओलंपियाड] 2^237 को अभाज्य 7 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "4", "hi": "4"}, {"en": "1", "hi": "1"}, {"en": "2", "hi": "2"}, {"en": "3", "hi": "3"}]}, {"id": "maths-binomial-theorem_Q140", "difficulty": "hard", "question": {"en": "[JEE Adv] Evaluate lim(x→0) [tan(16x) − sin(16x)] / x³:", "hi": "[JEE Adv] lim(x→0) [tan(16x) − sin(16x)] / x³ का मान है:"}, "options": [{"en": "2048.0", "hi": "2048.0"}, {"en": "682.67", "hi": "682.67"}, {"en": "4096", "hi": "4096"}, {"en": "8.0", "hi": "8.0"}]}, {"id": "maths-binomial-theorem_Q141", "difficulty": "hard", "question": {"en": "[JEE Main] For parabola y² = 88x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 88x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "88, (22, 0)", "hi": "88, (22, 0)"}, {"en": "22, (88, 0)", "hi": "22, (88, 0)"}, {"en": "88, (0, 22)", "hi": "88, (0, 22)"}, {"en": "44, (22, 0)", "hi": "44, (22, 0)"}]}, {"id": "maths-binomial-theorem_Q142", "difficulty": "hard", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 3 dividing (4^3 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (4^3 − 1) को विभाजित करने वाली 3 की अधिकतम घात है:"}, "options": [{"en": "4", "hi": "4"}, {"en": "2", "hi": "2"}, {"en": "1", "hi": "1"}, {"en": "3", "hi": "3"}]}, {"id": "maths-binomial-theorem_Q143", "difficulty": "hard", "question": {"en": "[JEE Adv] If |z − (4 + -11i)| ≤ 6, maximum value of |z − (3 + 0i)| is:", "hi": "[JEE Adv] यदि |z − (4 + -11i)| ≤ 6 हो, तो |z − (3 + 0i)| का अधिकतम मान है:"}, "options": [{"en": "5.05", "hi": "5.05"}, {"en": "11.05", "hi": "11.05"}, {"en": "20.05", "hi": "20.05"}, {"en": "17.05", "hi": "17.05"}]}, {"id": "maths-binomial-theorem_Q144", "difficulty": "hard", "question": {"en": "[Olympiad] Find the remainder when 9^661 is divided by prime 19:", "hi": "[ओलंपियाड] 9^661 को अभाज्य 19 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "8", "hi": "8"}, {"en": "9", "hi": "9"}, {"en": "7", "hi": "7"}, {"en": "6", "hi": "6"}]}, {"id": "maths-binomial-theorem_Q145", "difficulty": "hard", "question": {"en": "[JEE Main] For parabola y² = 132x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 132x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "33, (132, 0)", "hi": "33, (132, 0)"}, {"en": "132, (33, 0)", "hi": "132, (33, 0)"}, {"en": "66, (33, 0)", "hi": "66, (33, 0)"}, {"en": "132, (0, 33)", "hi": "132, (0, 33)"}]}, {"id": "maths-binomial-theorem_Q146", "difficulty": "hard", "question": {"en": "[JEE Main] Number of ways to choose 6 objects from 16 distinct items is:", "hi": "[JEE Main] 16 भिन्न वस्तुओं में से 6 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "8024", "hi": "8024"}, {"en": "8002", "hi": "8002"}, {"en": "5765760", "hi": "5765760"}, {"en": "8008", "hi": "8008"}]}, {"id": "maths-binomial-theorem_Q147", "difficulty": "hard", "question": {"en": "[JEE Adv] If |z − (7 + -4i)| ≤ 2, maximum value of |z − (5 + -9i)| is:", "hi": "[JEE Adv] यदि |z − (7 + -4i)| ≤ 2 हो, तो |z − (5 + -9i)| का अधिकतम मान है:"}, "options": [{"en": "3.39", "hi": "3.39"}, {"en": "10.39", "hi": "10.39"}, {"en": "7.39", "hi": "7.39"}, {"en": "5.39", "hi": "5.39"}]}, {"id": "maths-binomial-theorem_Q148", "difficulty": "hard", "question": {"en": "[Olympiad] Find the remainder when 8^668 is divided by prime 17:", "hi": "[ओलंपियाड] 8^668 को अभाज्य 17 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "16", "hi": "16"}, {"en": "1", "hi": "1"}, {"en": "2", "hi": "2"}, {"en": "0", "hi": "0"}]}, {"id": "maths-binomial-theorem_Q149", "difficulty": "hard", "question": {"en": "[JEE Main] For parabola y² = 56x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 56x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "28, (14, 0)", "hi": "28, (14, 0)"}, {"en": "56, (14, 0)", "hi": "56, (14, 0)"}, {"en": "56, (0, 14)", "hi": "56, (0, 14)"}, {"en": "14, (56, 0)", "hi": "14, (56, 0)"}]}, {"id": "maths-binomial-theorem_Q150", "difficulty": "hard", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 11 dividing (34^14641 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (34^14641 − 1) को विभाजित करने वाली 11 की अधिकतम घात है:"}, "options": [{"en": "5", "hi": "5"}, {"en": "6", "hi": "6"}, {"en": "7", "hi": "7"}, {"en": "4", "hi": "4"}]}, {"id": "maths-binomial-theorem_Q151", "difficulty": "hard", "question": {"en": "[JEE Main] Number of ways to choose 5 objects from 14 distinct items is:", "hi": "[JEE Main] 14 भिन्न वस्तुओं में से 5 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "1997", "hi": "1997"}, {"en": "2002", "hi": "2002"}, {"en": "240240", "hi": "240240"}, {"en": "2016", "hi": "2016"}]}, {"id": "maths-binomial-theorem_Q152", "difficulty": "hard", "question": {"en": "[JEE Adv] If |z − (-3 + -10i)| ≤ 3, maximum value of |z − (3 + -3i)| is:", "hi": "[JEE Adv] यदि |z − (-3 + -10i)| ≤ 3 हो, तो |z − (3 + -3i)| का अधिकतम मान है:"}, "options": [{"en": "9.22", "hi": "9.22"}, {"en": "12.22", "hi": "12.22"}, {"en": "6.22", "hi": "6.22"}, {"en": "15.22", "hi": "15.22"}]}, {"id": "maths-binomial-theorem_Q153", "difficulty": "hard", "question": {"en": "[Olympiad] Find the remainder when 6^636 is divided by prime 19:", "hi": "[ओलंपियाड] 6^636 को अभाज्य 19 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "13", "hi": "13"}, {"en": "11", "hi": "11"}, {"en": "12", "hi": "12"}, {"en": "14", "hi": "14"}]}, {"id": "maths-binomial-theorem_Q154", "difficulty": "hard", "question": {"en": "[JEE Adv] Evaluate lim(x→0) [tan(18x) − sin(18x)] / x³:", "hi": "[JEE Adv] lim(x→0) [tan(18x) − sin(18x)] / x³ का मान है:"}, "options": [{"en": "9.0", "hi": "9.0"}, {"en": "2916.0", "hi": "2916.0"}, {"en": "5832", "hi": "5832"}, {"en": "972.0", "hi": "972.0"}]}, {"id": "maths-binomial-theorem_Q155", "difficulty": "hard", "question": {"en": "[JEE Main] For parabola y² = 72x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 72x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "36, (18, 0)", "hi": "36, (18, 0)"}, {"en": "72, (0, 18)", "hi": "72, (0, 18)"}, {"en": "18, (72, 0)", "hi": "18, (72, 0)"}, {"en": "72, (18, 0)", "hi": "72, (18, 0)"}]}, {"id": "maths-binomial-theorem_Q156", "difficulty": "hard", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 7 dividing (36^49 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (36^49 − 1) को विभाजित करने वाली 7 की अधिकतम घात है:"}, "options": [{"en": "5", "hi": "5"}, {"en": "4", "hi": "4"}, {"en": "2", "hi": "2"}, {"en": "3", "hi": "3"}]}, {"id": "maths-binomial-theorem_Q157", "difficulty": "hard", "question": {"en": "[JEE Main] Number of ways to choose 3 objects from 8 distinct items is:", "hi": "[JEE Main] 8 भिन्न वस्तुओं में से 3 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "64", "hi": "64"}, {"en": "56", "hi": "56"}, {"en": "336", "hi": "336"}, {"en": "53", "hi": "53"}]}, {"id": "maths-binomial-theorem_Q158", "difficulty": "hard", "question": {"en": "[JEE Adv] If |z − (-6 + -9i)| ≤ 3, maximum value of |z − (0 + 8i)| is:", "hi": "[JEE Adv] यदि |z − (-6 + -9i)| ≤ 3 हो, तो |z − (0 + 8i)| का अधिकतम मान है:"}, "options": [{"en": "15.03", "hi": "15.03"}, {"en": "18.03", "hi": "18.03"}, {"en": "21.03", "hi": "21.03"}, {"en": "24.03", "hi": "24.03"}]}, {"id": "maths-binomial-theorem_Q159", "difficulty": "hard", "question": {"en": "[Olympiad] Find the remainder when 4^867 is divided by prime 19:", "hi": "[ओलंपियाड] 4^867 को अभाज्य 19 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "9", "hi": "9"}, {"en": "7", "hi": "7"}, {"en": "8", "hi": "8"}, {"en": "10", "hi": "10"}]}, {"id": "maths-binomial-theorem_Q160", "difficulty": "hard", "question": {"en": "[JEE Main] Number of ways to choose 4 objects from 8 distinct items is:", "hi": "[JEE Main] 8 भिन्न वस्तुओं में से 4 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "78", "hi": "78"}, {"en": "66", "hi": "66"}, {"en": "70", "hi": "70"}, {"en": "1680", "hi": "1680"}]}, {"id": "maths-binomial-theorem_Q161", "difficulty": "hard", "question": {"en": "[JEE Adv] If |z − (5 + -1i)| ≤ 3, maximum value of |z − (12 + -11i)| is:", "hi": "[JEE Adv] यदि |z − (5 + -1i)| ≤ 3 हो, तो |z − (12 + -11i)| का अधिकतम मान है:"}, "options": [{"en": "12.21", "hi": "12.21"}, {"en": "18.21", "hi": "18.21"}, {"en": "15.21", "hi": "15.21"}, {"en": "9.21", "hi": "9.21"}]}, {"id": "maths-binomial-theorem_Q162", "difficulty": "hard", "question": {"en": "[Olympiad] Find the remainder when 5^389 is divided by prime 11:", "hi": "[ओलंपियाड] 5^389 को अभाज्य 11 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "1", "hi": "1"}, {"en": "10", "hi": "10"}, {"en": "9", "hi": "9"}, {"en": "0", "hi": "0"}]}, {"id": "maths-binomial-theorem_Q163", "difficulty": "hard", "question": {"en": "[JEE Adv] Evaluate lim(x→0) [tan(3x) − sin(3x)] / x³:", "hi": "[JEE Adv] lim(x→0) [tan(3x) − sin(3x)] / x³ का मान है:"}, "options": [{"en": "1.5", "hi": "1.5"}, {"en": "4.5", "hi": "4.5"}, {"en": "13.5", "hi": "13.5"}, {"en": "27", "hi": "27"}]}, {"id": "maths-binomial-theorem_Q164", "difficulty": "hard", "question": {"en": "[JEE Main] For parabola y² = 32x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 32x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "32, (0, 8)", "hi": "32, (0, 8)"}, {"en": "16, (8, 0)", "hi": "16, (8, 0)"}, {"en": "32, (8, 0)", "hi": "32, (8, 0)"}, {"en": "8, (32, 0)", "hi": "8, (32, 0)"}]}, {"id": "maths-binomial-theorem_Q165", "difficulty": "hard", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 11 dividing (56^11 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (56^11 − 1) को विभाजित करने वाली 11 की अधिकतम घात है:"}, "options": [{"en": "2", "hi": "2"}, {"en": "3", "hi": "3"}, {"en": "1", "hi": "1"}, {"en": "4", "hi": "4"}]}, {"id": "maths-binomial-theorem_Q166", "difficulty": "hard", "question": {"en": "[JEE Main] Number of ways to choose 7 objects from 10 distinct items is:", "hi": "[JEE Main] 10 भिन्न वस्तुओं में से 7 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "130", "hi": "130"}, {"en": "113", "hi": "113"}, {"en": "120", "hi": "120"}, {"en": "604800", "hi": "604800"}]}, {"id": "maths-binomial-theorem_Q167", "difficulty": "hard", "question": {"en": "[JEE Adv] If |z − (-11 + 1i)| ≤ 6, maximum value of |z − (-5 + 9i)| is:", "hi": "[JEE Adv] यदि |z − (-11 + 1i)| ≤ 6 हो, तो |z − (-5 + 9i)| का अधिकतम मान है:"}, "options": [{"en": "16.0", "hi": "16.0"}, {"en": "10.0", "hi": "10.0"}, {"en": "19.0", "hi": "19.0"}, {"en": "4.0", "hi": "4.0"}]}, {"id": "maths-binomial-theorem_Q168", "difficulty": "hard", "question": {"en": "[Olympiad] Find the remainder when 16^1343 is divided by prime 19:", "hi": "[ओलंपियाड] 16^1343 को अभाज्य 19 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "9", "hi": "9"}, {"en": "10", "hi": "10"}, {"en": "12", "hi": "12"}, {"en": "11", "hi": "11"}]}, {"id": "maths-binomial-theorem_Q169", "difficulty": "hard", "question": {"en": "[JEE Main] Number of ways to choose 2 objects from 18 distinct items is:", "hi": "[JEE Main] 18 भिन्न वस्तुओं में से 2 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "151", "hi": "151"}, {"en": "306", "hi": "306"}, {"en": "171", "hi": "171"}, {"en": "153", "hi": "153"}]}, {"id": "maths-binomial-theorem_Q170", "difficulty": "hard", "question": {"en": "[JEE Adv] If |z − (1 + 11i)| ≤ 2, maximum value of |z − (-12 + -6i)| is:", "hi": "[JEE Adv] यदि |z − (1 + 11i)| ≤ 2 हो, तो |z − (-12 + -6i)| का अधिकतम मान है:"}, "options": [{"en": "19.4", "hi": "19.4"}, {"en": "26.4", "hi": "26.4"}, {"en": "21.4", "hi": "21.4"}, {"en": "23.4", "hi": "23.4"}]}, {"id": "maths-binomial-theorem_Q171", "difficulty": "hard", "question": {"en": "[Olympiad] Find the remainder when 5^399 is divided by prime 7:", "hi": "[ओलंपियाड] 5^399 को अभाज्य 7 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "6", "hi": "6"}, {"en": "2", "hi": "2"}, {"en": "1", "hi": "1"}, {"en": "0", "hi": "0"}]}, {"id": "maths-binomial-theorem_Q172", "difficulty": "hard", "question": {"en": "[JEE Adv] Evaluate lim(x→0) [tan(19x) − sin(19x)] / x³:", "hi": "[JEE Adv] lim(x→0) [tan(19x) − sin(19x)] / x³ का मान है:"}, "options": [{"en": "1143.17", "hi": "1143.17"}, {"en": "3429.5", "hi": "3429.5"}, {"en": "6859", "hi": "6859"}, {"en": "9.5", "hi": "9.5"}]}, {"id": "maths-binomial-theorem_Q173", "difficulty": "hard", "question": {"en": "[JEE Main] For parabola y² = 92x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 92x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "92, (23, 0)", "hi": "92, (23, 0)"}, {"en": "23, (92, 0)", "hi": "23, (92, 0)"}, {"en": "92, (0, 23)", "hi": "92, (0, 23)"}, {"en": "46, (23, 0)", "hi": "46, (23, 0)"}]}, {"id": "maths-binomial-theorem_Q174", "difficulty": "hard", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 11 dividing (12^121 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (12^121 − 1) को विभाजित करने वाली 11 की अधिकतम घात है:"}, "options": [{"en": "2", "hi": "2"}, {"en": "5", "hi": "5"}, {"en": "3", "hi": "3"}, {"en": "4", "hi": "4"}]}, {"id": "maths-binomial-theorem_Q175", "difficulty": "hard", "question": {"en": "[JEE Main] Number of ways to choose 3 objects from 13 distinct items is:", "hi": "[JEE Main] 13 भिन्न वस्तुओं में से 3 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "283", "hi": "283"}, {"en": "1716", "hi": "1716"}, {"en": "286", "hi": "286"}, {"en": "299", "hi": "299"}]}, {"id": "maths-binomial-theorem_Q176", "difficulty": "hard", "question": {"en": "[JEE Adv] If |z − (-1 + 11i)| ≤ 5, maximum value of |z − (10 + 8i)| is:", "hi": "[JEE Adv] यदि |z − (-1 + 11i)| ≤ 5 हो, तो |z − (10 + 8i)| का अधिकतम मान है:"}, "options": [{"en": "16.4", "hi": "16.4"}, {"en": "19.4", "hi": "19.4"}, {"en": "6.4", "hi": "6.4"}, {"en": "11.4", "hi": "11.4"}]}, {"id": "maths-binomial-theorem_Q177", "difficulty": "hard", "question": {"en": "[Olympiad] Find the remainder when 5^239 is divided by prime 13:", "hi": "[ओलंपियाड] 5^239 को अभाज्य 13 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "8", "hi": "8"}, {"en": "10", "hi": "10"}, {"en": "11", "hi": "11"}, {"en": "9", "hi": "9"}]}, {"id": "maths-binomial-theorem_Q178", "difficulty": "hard", "question": {"en": "[JEE Main] For parabola y² = 124x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 124x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "62, (31, 0)", "hi": "62, (31, 0)"}, {"en": "124, (31, 0)", "hi": "124, (31, 0)"}, {"en": "31, (124, 0)", "hi": "31, (124, 0)"}, {"en": "124, (0, 31)", "hi": "124, (0, 31)"}]}, {"id": "maths-binomial-theorem_Q179", "difficulty": "hard", "question": {"en": "[JEE Main] Number of ways to choose 2 objects from 9 distinct items is:", "hi": "[JEE Main] 9 भिन्न वस्तुओं में से 2 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "45", "hi": "45"}, {"en": "36", "hi": "36"}, {"en": "34", "hi": "34"}, {"en": "72", "hi": "72"}]}, {"id": "maths-binomial-theorem_Q180", "difficulty": "hard", "question": {"en": "[JEE Adv] If |z − (3 + -4i)| ≤ 3, maximum value of |z − (-12 + 1i)| is:", "hi": "[JEE Adv] यदि |z − (3 + -4i)| ≤ 3 हो, तो |z − (-12 + 1i)| का अधिकतम मान है:"}, "options": [{"en": "18.81", "hi": "18.81"}, {"en": "15.81", "hi": "15.81"}, {"en": "12.81", "hi": "12.81"}, {"en": "21.81", "hi": "21.81"}]}, {"id": "maths-binomial-theorem_Q181", "difficulty": "hard", "question": {"en": "[Olympiad] Find the remainder when 7^417 is divided by prime 11:", "hi": "[ओलंपियाड] 7^417 को अभाज्य 11 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "6", "hi": "6"}, {"en": "8", "hi": "8"}, {"en": "9", "hi": "9"}, {"en": "7", "hi": "7"}]}, {"id": "maths-binomial-theorem_Q182", "difficulty": "hard", "question": {"en": "[JEE Main] For parabola y² = 100x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 100x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "25, (100, 0)", "hi": "25, (100, 0)"}, {"en": "50, (25, 0)", "hi": "50, (25, 0)"}, {"en": "100, (25, 0)", "hi": "100, (25, 0)"}, {"en": "100, (0, 25)", "hi": "100, (0, 25)"}]}, {"id": "maths-binomial-theorem_Q183", "difficulty": "hard", "question": {"en": "[JEE Main] Number of ways to choose 2 objects from 11 distinct items is:", "hi": "[JEE Main] 11 भिन्न वस्तुओं में से 2 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "110", "hi": "110"}, {"en": "66", "hi": "66"}, {"en": "55", "hi": "55"}, {"en": "53", "hi": "53"}]}, {"id": "maths-binomial-theorem_Q184", "difficulty": "hard", "question": {"en": "[JEE Adv] If |z − (-5 + 5i)| ≤ 3, maximum value of |z − (-8 + 12i)| is:", "hi": "[JEE Adv] यदि |z − (-5 + 5i)| ≤ 3 हो, तो |z − (-8 + 12i)| का अधिकतम मान है:"}, "options": [{"en": "4.62", "hi": "4.62"}, {"en": "13.62", "hi": "13.62"}, {"en": "10.62", "hi": "10.62"}, {"en": "7.62", "hi": "7.62"}]}, {"id": "maths-binomial-theorem_Q185", "difficulty": "hard", "question": {"en": "[Olympiad] Find the remainder when 5^101 is divided by prime 7:", "hi": "[ओलंपियाड] 5^101 को अभाज्य 7 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "3", "hi": "3"}, {"en": "6", "hi": "6"}, {"en": "5", "hi": "5"}, {"en": "4", "hi": "4"}]}, {"id": "maths-binomial-theorem_Q186", "difficulty": "hard", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 5 dividing (21^25 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (21^25 − 1) को विभाजित करने वाली 5 की अधिकतम घात है:"}, "options": [{"en": "4", "hi": "4"}, {"en": "5", "hi": "5"}, {"en": "3", "hi": "3"}, {"en": "2", "hi": "2"}]}, {"id": "maths-binomial-theorem_Q187", "difficulty": "hard", "question": {"en": "[JEE Main] Number of ways to choose 7 objects from 17 distinct items is:", "hi": "[JEE Main] 17 भिन्न वस्तुओं में से 7 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "19448", "hi": "19448"}, {"en": "98017920", "hi": "98017920"}, {"en": "19465", "hi": "19465"}, {"en": "19441", "hi": "19441"}]}, {"id": "maths-binomial-theorem_Q188", "difficulty": "hard", "question": {"en": "[JEE Adv] If |z − (10 + 1i)| ≤ 4, maximum value of |z − (6 + -10i)| is:", "hi": "[JEE Adv] यदि |z − (10 + 1i)| ≤ 4 हो, तो |z − (6 + -10i)| का अधिकतम मान है:"}, "options": [{"en": "11.7", "hi": "11.7"}, {"en": "18.7", "hi": "18.7"}, {"en": "15.7", "hi": "15.7"}, {"en": "7.7", "hi": "7.7"}]}, {"id": "maths-binomial-theorem_Q189", "difficulty": "hard", "question": {"en": "[Olympiad] Find the remainder when 3^182 is divided by prime 5:", "hi": "[ओलंपियाड] 3^182 को अभाज्य 5 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "4", "hi": "4"}, {"en": "2", "hi": "2"}, {"en": "0", "hi": "0"}, {"en": "1", "hi": "1"}]}, {"id": "maths-binomial-theorem_Q190", "difficulty": "hard", "question": {"en": "[JEE Main] Number of ways to choose 3 objects from 16 distinct items is:", "hi": "[JEE Main] 16 भिन्न वस्तुओं में से 3 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "557", "hi": "557"}, {"en": "576", "hi": "576"}, {"en": "3360", "hi": "3360"}, {"en": "560", "hi": "560"}]}, {"id": "maths-binomial-theorem_Q191", "difficulty": "hard", "question": {"en": "[JEE Adv] If |z − (7 + -11i)| ≤ 2, maximum value of |z − (5 + -7i)| is:", "hi": "[JEE Adv] यदि |z − (7 + -11i)| ≤ 2 हो, तो |z − (5 + -7i)| का अधिकतम मान है:"}, "options": [{"en": "9.47", "hi": "9.47"}, {"en": "6.47", "hi": "6.47"}, {"en": "2.47", "hi": "2.47"}, {"en": "4.47", "hi": "4.47"}]}, {"id": "maths-binomial-theorem_Q192", "difficulty": "hard", "question": {"en": "[Olympiad] Find the remainder when 12^176 is divided by prime 13:", "hi": "[ओलंपियाड] 12^176 को अभाज्य 13 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "4", "hi": "4"}, {"en": "1", "hi": "1"}, {"en": "2", "hi": "2"}, {"en": "3", "hi": "3"}]}, {"id": "maths-binomial-theorem_Q193", "difficulty": "hard", "question": {"en": "[JEE Adv] Evaluate lim(x→0) [tan(25x) − sin(25x)] / x³:", "hi": "[JEE Adv] lim(x→0) [tan(25x) − sin(25x)] / x³ का मान है:"}, "options": [{"en": "15625", "hi": "15625"}, {"en": "7812.5", "hi": "7812.5"}, {"en": "12.5", "hi": "12.5"}, {"en": "2604.17", "hi": "2604.17"}]}, {"id": "maths-binomial-theorem_Q194", "difficulty": "hard", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 7 dividing (15^2401 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (15^2401 − 1) को विभाजित करने वाली 7 की अधिकतम घात है:"}, "options": [{"en": "5", "hi": "5"}, {"en": "7", "hi": "7"}, {"en": "4", "hi": "4"}, {"en": "6", "hi": "6"}]}, {"id": "maths-binomial-theorem_Q195", "difficulty": "hard", "question": {"en": "[JEE Main] Number of ways to choose 5 objects from 9 distinct items is:", "hi": "[JEE Main] 9 भिन्न वस्तुओं में से 5 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "15120", "hi": "15120"}, {"en": "126", "hi": "126"}, {"en": "121", "hi": "121"}, {"en": "135", "hi": "135"}]}, {"id": "maths-binomial-theorem_Q196", "difficulty": "hard", "question": {"en": "[JEE Adv] If |z − (2 + -1i)| ≤ 5, maximum value of |z − (-12 + 12i)| is:", "hi": "[JEE Adv] यदि |z − (2 + -1i)| ≤ 5 हो, तो |z − (-12 + 12i)| का अधिकतम मान है:"}, "options": [{"en": "19.1", "hi": "19.1"}, {"en": "24.1", "hi": "24.1"}, {"en": "14.1", "hi": "14.1"}, {"en": "27.1", "hi": "27.1"}]}, {"id": "maths-binomial-theorem_Q197", "difficulty": "hard", "question": {"en": "[Olympiad] Find the remainder when 4^117 is divided by prime 5:", "hi": "[ओलंपियाड] 4^117 को अभाज्य 5 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "4", "hi": "4"}, {"en": "0", "hi": "0"}, {"en": "1", "hi": "1"}, {"en": "2", "hi": "2"}]}, {"id": "maths-binomial-theorem_Q198", "difficulty": "hard", "question": {"en": "[JEE Main] Number of ways to choose 5 objects from 12 distinct items is:", "hi": "[JEE Main] 12 भिन्न वस्तुओं में से 5 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "804", "hi": "804"}, {"en": "792", "hi": "792"}, {"en": "95040", "hi": "95040"}, {"en": "787", "hi": "787"}]}, {"id": "maths-binomial-theorem_Q199", "difficulty": "hard", "question": {"en": "[JEE Adv] If |z − (-3 + -8i)| ≤ 2, maximum value of |z − (-11 + 11i)| is:", "hi": "[JEE Adv] यदि |z − (-3 + -8i)| ≤ 2 हो, तो |z − (-11 + 11i)| का अधिकतम मान है:"}, "options": [{"en": "18.62", "hi": "18.62"}, {"en": "22.62", "hi": "22.62"}, {"en": "25.62", "hi": "25.62"}, {"en": "20.62", "hi": "20.62"}]}, {"id": "maths-binomial-theorem_Q200", "difficulty": "hard", "question": {"en": "[Olympiad] Find the remainder when 4^1132 is divided by prime 17:", "hi": "[ओलंपियाड] 4^1132 को अभाज्य 17 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "2", "hi": "2"}, {"en": "3", "hi": "3"}, {"en": "1", "hi": "1"}, {"en": "4", "hi": "4"}]}, {"id": "maths-binomial-theorem_Q201", "difficulty": "hard", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 11 dividing (23^1331 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (23^1331 − 1) को विभाजित करने वाली 11 की अधिकतम घात है:"}, "options": [{"en": "5", "hi": "5"}, {"en": "3", "hi": "3"}, {"en": "6", "hi": "6"}, {"en": "4", "hi": "4"}]}, {"id": "maths-binomial-theorem_Q202", "difficulty": "hard", "question": {"en": "[JEE Main] Number of ways to choose 4 objects from 15 distinct items is:", "hi": "[JEE Main] 15 भिन्न वस्तुओं में से 4 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "1361", "hi": "1361"}, {"en": "32760", "hi": "32760"}, {"en": "1380", "hi": "1380"}, {"en": "1365", "hi": "1365"}]}, {"id": "maths-binomial-theorem_Q203", "difficulty": "hard", "question": {"en": "[JEE Adv] If |z − (-5 + -4i)| ≤ 5, maximum value of |z − (-12 + -1i)| is:", "hi": "[JEE Adv] यदि |z − (-5 + -4i)| ≤ 5 हो, तो |z − (-12 + -1i)| का अधिकतम मान है:"}, "options": [{"en": "7.62", "hi": "7.62"}, {"en": "2.62", "hi": "2.62"}, {"en": "12.62", "hi": "12.62"}, {"en": "15.62", "hi": "15.62"}]}, {"id": "maths-binomial-theorem_Q204", "difficulty": "hard", "question": {"en": "[Olympiad] Find the remainder when 7^377 is divided by prime 13:", "hi": "[ओलंपियाड] 7^377 को अभाज्य 13 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "11", "hi": "11"}, {"en": "12", "hi": "12"}, {"en": "0", "hi": "0"}, {"en": "1", "hi": "1"}]}, {"id": "maths-binomial-theorem_Q205", "difficulty": "hard", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 5 dividing (21^625 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (21^625 − 1) को विभाजित करने वाली 5 की अधिकतम घात है:"}, "options": [{"en": "5", "hi": "5"}, {"en": "7", "hi": "7"}, {"en": "4", "hi": "4"}, {"en": "6", "hi": "6"}]}, {"id": "maths-binomial-theorem_Q206", "difficulty": "hard", "question": {"en": "[JEE Main] Number of ways to choose 2 objects from 10 distinct items is:", "hi": "[JEE Main] 10 भिन्न वस्तुओं में से 2 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "90", "hi": "90"}, {"en": "45", "hi": "45"}, {"en": "43", "hi": "43"}, {"en": "55", "hi": "55"}]}, {"id": "maths-binomial-theorem_Q207", "difficulty": "hard", "question": {"en": "[JEE Adv] If |z − (-9 + 1i)| ≤ 3, maximum value of |z − (2 + -3i)| is:", "hi": "[JEE Adv] यदि |z − (-9 + 1i)| ≤ 3 हो, तो |z − (2 + -3i)| का अधिकतम मान है:"}, "options": [{"en": "14.7", "hi": "14.7"}, {"en": "17.7", "hi": "17.7"}, {"en": "11.7", "hi": "11.7"}, {"en": "8.7", "hi": "8.7"}]}, {"id": "maths-binomial-theorem_Q208", "difficulty": "hard", "question": {"en": "[Olympiad] Find the remainder when 17^960 is divided by prime 19:", "hi": "[ओलंपियाड] 17^960 को अभाज्य 19 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "7", "hi": "7"}, {"en": "9", "hi": "9"}, {"en": "8", "hi": "8"}, {"en": "10", "hi": "10"}]}, {"id": "maths-binomial-theorem_Q209", "difficulty": "hard", "question": {"en": "[JEE Adv] If |z − (-6 + 3i)| ≤ 3, maximum value of |z − (9 + -9i)| is:", "hi": "[JEE Adv] यदि |z − (-6 + 3i)| ≤ 3 हो, तो |z − (9 + -9i)| का अधिकतम मान है:"}, "options": [{"en": "16.21", "hi": "16.21"}, {"en": "19.21", "hi": "19.21"}, {"en": "25.21", "hi": "25.21"}, {"en": "22.21", "hi": "22.21"}]}, {"id": "maths-binomial-theorem_Q210", "difficulty": "hard", "question": {"en": "[Olympiad] Find the remainder when 5^885 is divided by prime 17:", "hi": "[ओलंपियाड] 5^885 को अभाज्य 17 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "0", "hi": "0"}, {"en": "14", "hi": "14"}, {"en": "15", "hi": "15"}, {"en": "16", "hi": "16"}]}, {"id": "maths-binomial-theorem_Q211", "difficulty": "olympiad", "question": {"en": "[JEE Main] For parabola y² = 36x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 36x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "9, (36, 0)", "hi": "9, (36, 0)"}, {"en": "18, (9, 0)", "hi": "18, (9, 0)"}, {"en": "36, (9, 0)", "hi": "36, (9, 0)"}, {"en": "36, (0, 9)", "hi": "36, (0, 9)"}]}, {"id": "maths-binomial-theorem_Q212", "difficulty": "olympiad", "question": {"en": "[JEE Adv] If |z − (4 + 7i)| ≤ 3, maximum value of |z − (-6 + 10i)| is:", "hi": "[JEE Adv] यदि |z − (4 + 7i)| ≤ 3 हो, तो |z − (-6 + 10i)| का अधिकतम मान है:"}, "options": [{"en": "16.44", "hi": "16.44"}, {"en": "13.44", "hi": "13.44"}, {"en": "7.44", "hi": "7.44"}, {"en": "10.44", "hi": "10.44"}]}, {"id": "maths-binomial-theorem_Q213", "difficulty": "olympiad", "question": {"en": "[Olympiad] Find the remainder when 6^461 is divided by prime 7:", "hi": "[ओलंपियाड] 6^461 को अभाज्य 7 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "0", "hi": "0"}, {"en": "1", "hi": "1"}, {"en": "2", "hi": "2"}, {"en": "6", "hi": "6"}]}, {"id": "maths-binomial-theorem_Q214", "difficulty": "olympiad", "question": {"en": "[JEE Adv] If |z − (6 + 8i)| ≤ 2, maximum value of |z − (2 + 2i)| is:", "hi": "[JEE Adv] यदि |z − (6 + 8i)| ≤ 2 हो, तो |z − (2 + 2i)| का अधिकतम मान है:"}, "options": [{"en": "5.21", "hi": "5.21"}, {"en": "9.21", "hi": "9.21"}, {"en": "12.21", "hi": "12.21"}, {"en": "7.21", "hi": "7.21"}]}, {"id": "maths-binomial-theorem_Q215", "difficulty": "olympiad", "question": {"en": "[Olympiad] Find the remainder when 2^345 is divided by prime 7:", "hi": "[ओलंपियाड] 2^345 को अभाज्य 7 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "2", "hi": "2"}, {"en": "3", "hi": "3"}, {"en": "1", "hi": "1"}, {"en": "4", "hi": "4"}]}, {"id": "maths-binomial-theorem_Q216", "difficulty": "olympiad", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 7 dividing (22^2401 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (22^2401 − 1) को विभाजित करने वाली 7 की अधिकतम घात है:"}, "options": [{"en": "4", "hi": "4"}, {"en": "5", "hi": "5"}, {"en": "6", "hi": "6"}, {"en": "7", "hi": "7"}]}, {"id": "maths-binomial-theorem_Q217", "difficulty": "olympiad", "question": {"en": "[JEE Main] Number of ways to choose 3 objects from 6 distinct items is:", "hi": "[JEE Main] 6 भिन्न वस्तुओं में से 3 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "120", "hi": "120"}, {"en": "20", "hi": "20"}, {"en": "17", "hi": "17"}, {"en": "26", "hi": "26"}]}, {"id": "maths-binomial-theorem_Q218", "difficulty": "olympiad", "question": {"en": "[JEE Adv] If |z − (12 + 0i)| ≤ 2, maximum value of |z − (2 + 5i)| is:", "hi": "[JEE Adv] यदि |z − (12 + 0i)| ≤ 2 हो, तो |z − (2 + 5i)| का अधिकतम मान है:"}, "options": [{"en": "9.18", "hi": "9.18"}, {"en": "16.18", "hi": "16.18"}, {"en": "13.18", "hi": "13.18"}, {"en": "11.18", "hi": "11.18"}]}, {"id": "maths-binomial-theorem_Q219", "difficulty": "olympiad", "question": {"en": "[Olympiad] Find the remainder when 2^379 is divided by prime 7:", "hi": "[ओलंपियाड] 2^379 को अभाज्य 7 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "2", "hi": "2"}, {"en": "3", "hi": "3"}, {"en": "4", "hi": "4"}, {"en": "5", "hi": "5"}]}, {"id": "maths-binomial-theorem_Q220", "difficulty": "olympiad", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 5 dividing (26^25 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (26^25 − 1) को विभाजित करने वाली 5 की अधिकतम घात है:"}, "options": [{"en": "6", "hi": "6"}, {"en": "3", "hi": "3"}, {"en": "5", "hi": "5"}, {"en": "4", "hi": "4"}]}, {"id": "maths-binomial-theorem_Q221", "difficulty": "olympiad", "question": {"en": "[JEE Main] Number of ways to choose 4 objects from 13 distinct items is:", "hi": "[JEE Main] 13 भिन्न वस्तुओं में से 4 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "715", "hi": "715"}, {"en": "728", "hi": "728"}, {"en": "711", "hi": "711"}, {"en": "17160", "hi": "17160"}]}, {"id": "maths-binomial-theorem_Q222", "difficulty": "olympiad", "question": {"en": "[JEE Adv] If |z − (0 + 4i)| ≤ 2, maximum value of |z − (-6 + -11i)| is:", "hi": "[JEE Adv] यदि |z − (0 + 4i)| ≤ 2 हो, तो |z − (-6 + -11i)| का अधिकतम मान है:"}, "options": [{"en": "18.16", "hi": "18.16"}, {"en": "16.16", "hi": "16.16"}, {"en": "21.16", "hi": "21.16"}, {"en": "14.16", "hi": "14.16"}]}, {"id": "maths-binomial-theorem_Q223", "difficulty": "olympiad", "question": {"en": "[Olympiad] Find the remainder when 2^785 is divided by prime 11:", "hi": "[ओलंपियाड] 2^785 को अभाज्य 11 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "1", "hi": "1"}, {"en": "2", "hi": "2"}, {"en": "10", "hi": "10"}, {"en": "0", "hi": "0"}]}, {"id": "maths-binomial-theorem_Q224", "difficulty": "olympiad", "question": {"en": "[JEE Main] Number of ways to choose 6 objects from 17 distinct items is:", "hi": "[JEE Main] 17 भिन्न वस्तुओं में से 6 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "12393", "hi": "12393"}, {"en": "12370", "hi": "12370"}, {"en": "8910720", "hi": "8910720"}, {"en": "12376", "hi": "12376"}]}, {"id": "maths-binomial-theorem_Q225", "difficulty": "olympiad", "question": {"en": "[JEE Adv] If |z − (2 + 3i)| ≤ 2, maximum value of |z − (1 + 1i)| is:", "hi": "[JEE Adv] यदि |z − (2 + 3i)| ≤ 2 हो, तो |z − (1 + 1i)| का अधिकतम मान है:"}, "options": [{"en": "0.24", "hi": "0.24"}, {"en": "7.24", "hi": "7.24"}, {"en": "2.24", "hi": "2.24"}, {"en": "4.24", "hi": "4.24"}]}, {"id": "maths-binomial-theorem_Q226", "difficulty": "olympiad", "question": {"en": "[Olympiad] Find the remainder when 10^376 is divided by prime 11:", "hi": "[ओलंपियाड] 10^376 को अभाज्य 11 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "4", "hi": "4"}, {"en": "3", "hi": "3"}, {"en": "2", "hi": "2"}, {"en": "1", "hi": "1"}]}, {"id": "maths-binomial-theorem_Q227", "difficulty": "olympiad", "question": {"en": "[JEE Main] For parabola y² = 12x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 12x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "6, (3, 0)", "hi": "6, (3, 0)"}, {"en": "12, (3, 0)", "hi": "12, (3, 0)"}, {"en": "3, (12, 0)", "hi": "3, (12, 0)"}, {"en": "12, (0, 3)", "hi": "12, (0, 3)"}]}, {"id": "maths-binomial-theorem_Q228", "difficulty": "olympiad", "question": {"en": "[JEE Adv] If |z − (-11 + 8i)| ≤ 5, maximum value of |z − (-9 + -9i)| is:", "hi": "[JEE Adv] यदि |z − (-11 + 8i)| ≤ 5 हो, तो |z − (-9 + -9i)| का अधिकतम मान है:"}, "options": [{"en": "25.12", "hi": "25.12"}, {"en": "12.12", "hi": "12.12"}, {"en": "22.12", "hi": "22.12"}, {"en": "17.12", "hi": "17.12"}]}, {"id": "maths-binomial-theorem_Q229", "difficulty": "olympiad", "question": {"en": "[Olympiad] Find the remainder when 3^23 is divided by prime 5:", "hi": "[ओलंपियाड] 3^23 को अभाज्य 5 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "3", "hi": "3"}, {"en": "0", "hi": "0"}, {"en": "4", "hi": "4"}, {"en": "2", "hi": "2"}]}, {"id": "maths-binomial-theorem_Q230", "difficulty": "olympiad", "question": {"en": "[JEE Adv] If |z − (-4 + -10i)| ≤ 4, maximum value of |z − (-8 + 8i)| is:", "hi": "[JEE Adv] यदि |z − (-4 + -10i)| ≤ 4 हो, तो |z − (-8 + 8i)| का अधिकतम मान है:"}, "options": [{"en": "22.44", "hi": "22.44"}, {"en": "25.44", "hi": "25.44"}, {"en": "18.44", "hi": "18.44"}, {"en": "14.44", "hi": "14.44"}]}, {"id": "maths-binomial-theorem_Q231", "difficulty": "olympiad", "question": {"en": "[Olympiad] Find the remainder when 18^1305 is divided by prime 19:", "hi": "[ओलंपियाड] 18^1305 को अभाज्य 19 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "1", "hi": "1"}, {"en": "18", "hi": "18"}, {"en": "0", "hi": "0"}, {"en": "2", "hi": "2"}]}, {"id": "maths-binomial-theorem_Q232", "difficulty": "olympiad", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 3 dividing (16^27 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (16^27 − 1) को विभाजित करने वाली 3 की अधिकतम घात है:"}, "options": [{"en": "4", "hi": "4"}, {"en": "6", "hi": "6"}, {"en": "3", "hi": "3"}, {"en": "5", "hi": "5"}]}, {"id": "maths-binomial-theorem_Q233", "difficulty": "olympiad", "question": {"en": "[JEE Main] Number of ways to choose 2 objects from 12 distinct items is:", "hi": "[JEE Main] 12 भिन्न वस्तुओं में से 2 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "66", "hi": "66"}, {"en": "78", "hi": "78"}, {"en": "64", "hi": "64"}, {"en": "132", "hi": "132"}]}, {"id": "maths-binomial-theorem_Q234", "difficulty": "olympiad", "question": {"en": "[JEE Adv] If |z − (-3 + -8i)| ≤ 4, maximum value of |z − (11 + 8i)| is:", "hi": "[JEE Adv] यदि |z − (-3 + -8i)| ≤ 4 हो, तो |z − (11 + 8i)| का अधिकतम मान है:"}, "options": [{"en": "21.26", "hi": "21.26"}, {"en": "17.26", "hi": "17.26"}, {"en": "25.26", "hi": "25.26"}, {"en": "28.26", "hi": "28.26"}]}, {"id": "maths-binomial-theorem_Q235", "difficulty": "olympiad", "question": {"en": "[Olympiad] Find the remainder when 7^271 is divided by prime 13:", "hi": "[ओलंपियाड] 7^271 को अभाज्य 13 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "6", "hi": "6"}, {"en": "8", "hi": "8"}, {"en": "9", "hi": "9"}, {"en": "7", "hi": "7"}]}, {"id": "maths-binomial-theorem_Q236", "difficulty": "olympiad", "question": {"en": "[JEE Main] Number of ways to choose 6 objects from 15 distinct items is:", "hi": "[JEE Main] 15 भिन्न वस्तुओं में से 6 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "4999", "hi": "4999"}, {"en": "5020", "hi": "5020"}, {"en": "5005", "hi": "5005"}, {"en": "3603600", "hi": "3603600"}]}, {"id": "maths-binomial-theorem_Q237", "difficulty": "olympiad", "question": {"en": "[JEE Adv] If |z − (2 + -12i)| ≤ 2, maximum value of |z − (-7 + 10i)| is:", "hi": "[JEE Adv] यदि |z − (2 + -12i)| ≤ 2 हो, तो |z − (-7 + 10i)| का अधिकतम मान है:"}, "options": [{"en": "25.77", "hi": "25.77"}, {"en": "21.77", "hi": "21.77"}, {"en": "23.77", "hi": "23.77"}, {"en": "28.77", "hi": "28.77"}]}, {"id": "maths-binomial-theorem_Q238", "difficulty": "olympiad", "question": {"en": "[Olympiad] Find the remainder when 5^723 is divided by prime 13:", "hi": "[ओलंपियाड] 5^723 को अभाज्य 13 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "11", "hi": "11"}, {"en": "8", "hi": "8"}, {"en": "9", "hi": "9"}, {"en": "10", "hi": "10"}]}, {"id": "maths-binomial-theorem_Q239", "difficulty": "olympiad", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 5 dividing (26^5 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (26^5 − 1) को विभाजित करने वाली 5 की अधिकतम घात है:"}, "options": [{"en": "3", "hi": "3"}, {"en": "4", "hi": "4"}, {"en": "2", "hi": "2"}, {"en": "5", "hi": "5"}]}, {"id": "maths-binomial-theorem_Q240", "difficulty": "olympiad", "question": {"en": "[JEE Adv] If |z − (-10 + 6i)| ≤ 2, maximum value of |z − (11 + 5i)| is:", "hi": "[JEE Adv] यदि |z − (-10 + 6i)| ≤ 2 हो, तो |z − (11 + 5i)| का अधिकतम मान है:"}, "options": [{"en": "19.02", "hi": "19.02"}, {"en": "23.02", "hi": "23.02"}, {"en": "26.02", "hi": "26.02"}, {"en": "21.02", "hi": "21.02"}]}, {"id": "maths-binomial-theorem_Q241", "difficulty": "olympiad", "question": {"en": "[Olympiad] Find the remainder when 6^101 is divided by prime 13:", "hi": "[ओलंपियाड] 6^101 को अभाज्य 13 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "5", "hi": "5"}, {"en": "3", "hi": "3"}, {"en": "4", "hi": "4"}, {"en": "2", "hi": "2"}]}, {"id": "maths-binomial-theorem_Q242", "difficulty": "olympiad", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 3 dividing (16^3 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (16^3 − 1) को विभाजित करने वाली 3 की अधिकतम घात है:"}, "options": [{"en": "2", "hi": "2"}, {"en": "3", "hi": "3"}, {"en": "4", "hi": "4"}, {"en": "1", "hi": "1"}]}, {"id": "maths-binomial-theorem_Q243", "difficulty": "olympiad", "question": {"en": "[JEE Adv] If |z − (-8 + -6i)| ≤ 3, maximum value of |z − (9 + 12i)| is:", "hi": "[JEE Adv] यदि |z − (-8 + -6i)| ≤ 3 हो, तो |z − (9 + 12i)| का अधिकतम मान है:"}, "options": [{"en": "21.76", "hi": "21.76"}, {"en": "30.76", "hi": "30.76"}, {"en": "27.76", "hi": "27.76"}, {"en": "24.76", "hi": "24.76"}]}, {"id": "maths-binomial-theorem_Q244", "difficulty": "olympiad", "question": {"en": "[Olympiad] Find the remainder when 2^243 is divided by prime 5:", "hi": "[ओलंपियाड] 2^243 को अभाज्य 5 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "0", "hi": "0"}, {"en": "1", "hi": "1"}, {"en": "3", "hi": "3"}, {"en": "4", "hi": "4"}]}, {"id": "maths-binomial-theorem_Q245", "difficulty": "olympiad", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 5 dividing (16^5 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (16^5 − 1) को विभाजित करने वाली 5 की अधिकतम घात है:"}, "options": [{"en": "3", "hi": "3"}, {"en": "2", "hi": "2"}, {"en": "1", "hi": "1"}, {"en": "4", "hi": "4"}]}, {"id": "maths-binomial-theorem_Q246", "difficulty": "olympiad", "question": {"en": "[JEE Main] Number of ways to choose 6 objects from 8 distinct items is:", "hi": "[JEE Main] 8 भिन्न वस्तुओं में से 6 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "36", "hi": "36"}, {"en": "20160", "hi": "20160"}, {"en": "28", "hi": "28"}, {"en": "22", "hi": "22"}]}, {"id": "maths-binomial-theorem_Q247", "difficulty": "olympiad", "question": {"en": "[JEE Adv] If |z − (6 + -2i)| ≤ 1, maximum value of |z − (4 + 10i)| is:", "hi": "[JEE Adv] यदि |z − (6 + -2i)| ≤ 1 हो, तो |z − (4 + 10i)| का अधिकतम मान है:"}, "options": [{"en": "16.17", "hi": "16.17"}, {"en": "13.17", "hi": "13.17"}, {"en": "11.17", "hi": "11.17"}, {"en": "12.17", "hi": "12.17"}]}, {"id": "maths-binomial-theorem_Q248", "difficulty": "olympiad", "question": {"en": "[Olympiad] Find the remainder when 2^95 is divided by prime 5:", "hi": "[ओलंपियाड] 2^95 को अभाज्य 5 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "0", "hi": "0"}, {"en": "3", "hi": "3"}, {"en": "4", "hi": "4"}, {"en": "1", "hi": "1"}]}, {"id": "maths-binomial-theorem_Q249", "difficulty": "olympiad", "question": {"en": "[JEE Main] For parabola y² = 64x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 64x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "64, (16, 0)", "hi": "64, (16, 0)"}, {"en": "64, (0, 16)", "hi": "64, (0, 16)"}, {"en": "16, (64, 0)", "hi": "16, (64, 0)"}, {"en": "32, (16, 0)", "hi": "32, (16, 0)"}]}, {"id": "maths-binomial-theorem_Q250", "difficulty": "olympiad", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 5 dividing (21^125 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (21^125 − 1) को विभाजित करने वाली 5 की अधिकतम घात है:"}, "options": [{"en": "4", "hi": "4"}, {"en": "5", "hi": "5"}, {"en": "3", "hi": "3"}, {"en": "6", "hi": "6"}]}, {"id": "maths-binomial-theorem_Q251", "difficulty": "olympiad", "question": {"en": "[JEE Adv] If |z − (-11 + 3i)| ≤ 6, maximum value of |z − (-5 + -6i)| is:", "hi": "[JEE Adv] यदि |z − (-11 + 3i)| ≤ 6 हो, तो |z − (-5 + -6i)| का अधिकतम मान है:"}, "options": [{"en": "16.82", "hi": "16.82"}, {"en": "19.82", "hi": "19.82"}, {"en": "4.82", "hi": "4.82"}, {"en": "10.82", "hi": "10.82"}]}, {"id": "maths-binomial-theorem_Q252", "difficulty": "olympiad", "question": {"en": "[Olympiad] Find the remainder when 10^1009 is divided by prime 17:", "hi": "[ओलंपियाड] 10^1009 को अभाज्य 17 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "10", "hi": "10"}, {"en": "11", "hi": "11"}, {"en": "13", "hi": "13"}, {"en": "12", "hi": "12"}]}, {"id": "maths-binomial-theorem_Q253", "difficulty": "olympiad", "question": {"en": "[JEE Main] For parabola y² = 144x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 144x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "144, (36, 0)", "hi": "144, (36, 0)"}, {"en": "36, (144, 0)", "hi": "36, (144, 0)"}, {"en": "144, (0, 36)", "hi": "144, (0, 36)"}, {"en": "72, (36, 0)", "hi": "72, (36, 0)"}]}, {"id": "maths-binomial-theorem_Q254", "difficulty": "olympiad", "question": {"en": "[JEE Adv] If |z − (4 + -2i)| ≤ 6, maximum value of |z − (-12 + 9i)| is:", "hi": "[JEE Adv] यदि |z − (4 + -2i)| ≤ 6 हो, तो |z − (-12 + 9i)| का अधिकतम मान है:"}, "options": [{"en": "13.42", "hi": "13.42"}, {"en": "25.42", "hi": "25.42"}, {"en": "19.42", "hi": "19.42"}, {"en": "28.42", "hi": "28.42"}]}, {"id": "maths-binomial-theorem_Q255", "difficulty": "olympiad", "question": {"en": "[Olympiad] Find the remainder when 2^88 is divided by prime 11:", "hi": "[ओलंपियाड] 2^88 को अभाज्य 11 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "5", "hi": "5"}, {"en": "6", "hi": "6"}, {"en": "3", "hi": "3"}, {"en": "4", "hi": "4"}]}, {"id": "maths-binomial-theorem_Q256", "difficulty": "olympiad", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 3 dividing (13^9 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (13^9 − 1) को विभाजित करने वाली 3 की अधिकतम घात है:"}, "options": [{"en": "4", "hi": "4"}, {"en": "3", "hi": "3"}, {"en": "5", "hi": "5"}, {"en": "2", "hi": "2"}]}, {"id": "maths-binomial-theorem_Q257", "difficulty": "olympiad", "question": {"en": "[JEE Adv] If |z − (6 + 5i)| ≤ 2, maximum value of |z − (1 + 12i)| is:", "hi": "[JEE Adv] यदि |z − (6 + 5i)| ≤ 2 हो, तो |z − (1 + 12i)| का अधिकतम मान है:"}, "options": [{"en": "6.6", "hi": "6.6"}, {"en": "13.6", "hi": "13.6"}, {"en": "8.6", "hi": "8.6"}, {"en": "10.6", "hi": "10.6"}]}, {"id": "maths-binomial-theorem_Q258", "difficulty": "olympiad", "question": {"en": "[Olympiad] Find the remainder when 9^606 is divided by prime 17:", "hi": "[ओलंपियाड] 9^606 को अभाज्य 17 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "6", "hi": "6"}, {"en": "4", "hi": "4"}, {"en": "5", "hi": "5"}, {"en": "7", "hi": "7"}]}, {"id": "maths-binomial-theorem_Q259", "difficulty": "olympiad", "question": {"en": "[JEE Adv] Evaluate lim(x→0) [tan(15x) − sin(15x)] / x³:", "hi": "[JEE Adv] lim(x→0) [tan(15x) − sin(15x)] / x³ का मान है:"}, "options": [{"en": "3375", "hi": "3375"}, {"en": "1687.5", "hi": "1687.5"}, {"en": "7.5", "hi": "7.5"}, {"en": "562.5", "hi": "562.5"}]}, {"id": "maths-binomial-theorem_Q260", "difficulty": "olympiad", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 7 dividing (15^343 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (15^343 − 1) को विभाजित करने वाली 7 की अधिकतम घात है:"}, "options": [{"en": "3", "hi": "3"}, {"en": "6", "hi": "6"}, {"en": "4", "hi": "4"}, {"en": "5", "hi": "5"}]}, {"id": "maths-binomial-theorem_Q261", "difficulty": "olympiad", "question": {"en": "[JEE Main] Number of ways to choose 2 objects from 6 distinct items is:", "hi": "[JEE Main] 6 भिन्न वस्तुओं में से 2 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "13", "hi": "13"}, {"en": "21", "hi": "21"}, {"en": "15", "hi": "15"}, {"en": "30", "hi": "30"}]}, {"id": "maths-binomial-theorem_Q262", "difficulty": "olympiad", "question": {"en": "[JEE Adv] If |z − (-5 + 7i)| ≤ 5, maximum value of |z − (-2 + 9i)| is:", "hi": "[JEE Adv] यदि |z − (-5 + 7i)| ≤ 5 हो, तो |z − (-2 + 9i)| का अधिकतम मान है:"}, "options": [{"en": "11.61", "hi": "11.61"}, {"en": "8.61", "hi": "8.61"}, {"en": "1.39", "hi": "1.39"}, {"en": "3.61", "hi": "3.61"}]}, {"id": "maths-binomial-theorem_Q263", "difficulty": "olympiad", "question": {"en": "[Olympiad] Find the remainder when 4^554 is divided by prime 13:", "hi": "[ओलंपियाड] 4^554 को अभाज्य 13 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "3", "hi": "3"}, {"en": "5", "hi": "5"}, {"en": "4", "hi": "4"}, {"en": "6", "hi": "6"}]}, {"id": "maths-binomial-theorem_Q264", "difficulty": "olympiad", "question": {"en": "[JEE Main] For parabola y² = 44x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 44x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "44, (11, 0)", "hi": "44, (11, 0)"}, {"en": "44, (0, 11)", "hi": "44, (0, 11)"}, {"en": "11, (44, 0)", "hi": "11, (44, 0)"}, {"en": "22, (11, 0)", "hi": "22, (11, 0)"}]}, {"id": "maths-binomial-theorem_Q265", "difficulty": "olympiad", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 5 dividing (16^25 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (16^25 − 1) को विभाजित करने वाली 5 की अधिकतम घात है:"}, "options": [{"en": "5", "hi": "5"}, {"en": "3", "hi": "3"}, {"en": "4", "hi": "4"}, {"en": "2", "hi": "2"}]}, {"id": "maths-binomial-theorem_Q266", "difficulty": "olympiad", "question": {"en": "[JEE Adv] If |z − (6 + -1i)| ≤ 3, maximum value of |z − (1 + 12i)| is:", "hi": "[JEE Adv] यदि |z − (6 + -1i)| ≤ 3 हो, तो |z − (1 + 12i)| का अधिकतम मान है:"}, "options": [{"en": "10.93", "hi": "10.93"}, {"en": "13.93", "hi": "13.93"}, {"en": "16.93", "hi": "16.93"}, {"en": "19.93", "hi": "19.93"}]}, {"id": "maths-binomial-theorem_Q267", "difficulty": "olympiad", "question": {"en": "[Olympiad] Find the remainder when 2^311 is divided by prime 5:", "hi": "[ओलंपियाड] 2^311 को अभाज्य 5 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "0", "hi": "0"}, {"en": "1", "hi": "1"}, {"en": "3", "hi": "3"}, {"en": "4", "hi": "4"}]}, {"id": "maths-binomial-theorem_Q268", "difficulty": "olympiad", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 11 dividing (34^11 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (34^11 − 1) को विभाजित करने वाली 11 की अधिकतम घात है:"}, "options": [{"en": "3", "hi": "3"}, {"en": "4", "hi": "4"}, {"en": "2", "hi": "2"}, {"en": "1", "hi": "1"}]}, {"id": "maths-binomial-theorem_Q269", "difficulty": "olympiad", "question": {"en": "[JEE Adv] If |z − (-4 + 2i)| ≤ 6, maximum value of |z − (0 + -6i)| is:", "hi": "[JEE Adv] यदि |z − (-4 + 2i)| ≤ 6 हो, तो |z − (0 + -6i)| का अधिकतम मान है:"}, "options": [{"en": "8.94", "hi": "8.94"}, {"en": "14.94", "hi": "14.94"}, {"en": "2.94", "hi": "2.94"}, {"en": "17.94", "hi": "17.94"}]}, {"id": "maths-binomial-theorem_Q270", "difficulty": "olympiad", "question": {"en": "[Olympiad] Find the remainder when 10^871 is divided by prime 13:", "hi": "[ओलंपियाड] 10^871 को अभाज्य 13 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "10", "hi": "10"}, {"en": "0", "hi": "0"}, {"en": "12", "hi": "12"}, {"en": "11", "hi": "11"}]}, {"id": "maths-binomial-theorem_Q271", "difficulty": "olympiad", "question": {"en": "[JEE Adv] If |z − (2 + -2i)| ≤ 6, maximum value of |z − (-4 + 3i)| is:", "hi": "[JEE Adv] यदि |z − (2 + -2i)| ≤ 6 हो, तो |z − (-4 + 3i)| का अधिकतम मान है:"}, "options": [{"en": "16.81", "hi": "16.81"}, {"en": "1.81", "hi": "1.81"}, {"en": "7.81", "hi": "7.81"}, {"en": "13.81", "hi": "13.81"}]}, {"id": "maths-binomial-theorem_Q272", "difficulty": "olympiad", "question": {"en": "[Olympiad] Find the remainder when 9^1128 is divided by prime 17:", "hi": "[ओलंपियाड] 9^1128 को अभाज्य 17 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "2", "hi": "2"}, {"en": "1", "hi": "1"}, {"en": "4", "hi": "4"}, {"en": "3", "hi": "3"}]}, {"id": "maths-binomial-theorem_Q273", "difficulty": "olympiad", "question": {"en": "[JEE Main] Number of ways to choose 6 objects from 10 distinct items is:", "hi": "[JEE Main] 10 भिन्न वस्तुओं में से 6 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "151200", "hi": "151200"}, {"en": "204", "hi": "204"}, {"en": "210", "hi": "210"}, {"en": "220", "hi": "220"}]}, {"id": "maths-binomial-theorem_Q274", "difficulty": "olympiad", "question": {"en": "[JEE Adv] If |z − (-5 + -3i)| ≤ 4, maximum value of |z − (-12 + -9i)| is:", "hi": "[JEE Adv] यदि |z − (-5 + -3i)| ≤ 4 हो, तो |z − (-12 + -9i)| का अधिकतम मान है:"}, "options": [{"en": "5.22", "hi": "5.22"}, {"en": "13.22", "hi": "13.22"}, {"en": "9.22", "hi": "9.22"}, {"en": "16.22", "hi": "16.22"}]}, {"id": "maths-binomial-theorem_Q275", "difficulty": "olympiad", "question": {"en": "[Olympiad] Find the remainder when 6^185 is divided by prime 7:", "hi": "[ओलंपियाड] 6^185 को अभाज्य 7 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "6", "hi": "6"}, {"en": "2", "hi": "2"}, {"en": "0", "hi": "0"}, {"en": "1", "hi": "1"}]}, {"id": "maths-binomial-theorem_Q276", "difficulty": "olympiad", "question": {"en": "[JEE Adv] If |z − (-6 + -11i)| ≤ 3, maximum value of |z − (8 + 4i)| is:", "hi": "[JEE Adv] यदि |z − (-6 + -11i)| ≤ 3 हो, तो |z − (8 + 4i)| का अधिकतम मान है:"}, "options": [{"en": "23.52", "hi": "23.52"}, {"en": "26.52", "hi": "26.52"}, {"en": "17.52", "hi": "17.52"}, {"en": "20.52", "hi": "20.52"}]}, {"id": "maths-binomial-theorem_Q277", "difficulty": "olympiad", "question": {"en": "[Olympiad] Find the remainder when 5^635 is divided by prime 13:", "hi": "[ओलंपियाड] 5^635 को अभाज्य 13 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "11", "hi": "11"}, {"en": "10", "hi": "10"}, {"en": "9", "hi": "9"}, {"en": "8", "hi": "8"}]}, {"id": "maths-binomial-theorem_Q278", "difficulty": "olympiad", "question": {"en": "[JEE Main] Number of ways to choose 6 objects from 18 distinct items is:", "hi": "[JEE Main] 18 भिन्न वस्तुओं में से 6 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "18564", "hi": "18564"}, {"en": "18582", "hi": "18582"}, {"en": "13366080", "hi": "13366080"}, {"en": "18558", "hi": "18558"}]}, {"id": "maths-binomial-theorem_Q279", "difficulty": "olympiad", "question": {"en": "[JEE Adv] If |z − (6 + -5i)| ≤ 2, maximum value of |z − (12 + 9i)| is:", "hi": "[JEE Adv] यदि |z − (6 + -5i)| ≤ 2 हो, तो |z − (12 + 9i)| का अधिकतम मान है:"}, "options": [{"en": "15.23", "hi": "15.23"}, {"en": "20.23", "hi": "20.23"}, {"en": "17.23", "hi": "17.23"}, {"en": "13.23", "hi": "13.23"}]}, {"id": "maths-binomial-theorem_Q280", "difficulty": "olympiad", "question": {"en": "[Olympiad] Find the remainder when 3^479 is divided by prime 7:", "hi": "[ओलंपियाड] 3^479 को अभाज्य 7 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "5", "hi": "5"}, {"en": "1", "hi": "1"}, {"en": "6", "hi": "6"}, {"en": "0", "hi": "0"}]}, {"id": "maths-binomial-theorem_Q281", "difficulty": "olympiad", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 5 dividing (11^5 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (11^5 − 1) को विभाजित करने वाली 5 की अधिकतम घात है:"}, "options": [{"en": "1", "hi": "1"}, {"en": "4", "hi": "4"}, {"en": "2", "hi": "2"}, {"en": "3", "hi": "3"}]}, {"id": "maths-binomial-theorem_Q282", "difficulty": "olympiad", "question": {"en": "[JEE Main] Number of ways to choose 6 objects from 14 distinct items is:", "hi": "[JEE Main] 14 भिन्न वस्तुओं में से 6 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "2997", "hi": "2997"}, {"en": "3003", "hi": "3003"}, {"en": "3017", "hi": "3017"}, {"en": "2162160", "hi": "2162160"}]}, {"id": "maths-binomial-theorem_Q283", "difficulty": "olympiad", "question": {"en": "[JEE Adv] If |z − (12 + -5i)| ≤ 5, maximum value of |z − (11 + 4i)| is:", "hi": "[JEE Adv] यदि |z − (12 + -5i)| ≤ 5 हो, तो |z − (11 + 4i)| का अधिकतम मान है:"}, "options": [{"en": "14.06", "hi": "14.06"}, {"en": "4.06", "hi": "4.06"}, {"en": "9.06", "hi": "9.06"}, {"en": "17.06", "hi": "17.06"}]}, {"id": "maths-binomial-theorem_Q284", "difficulty": "olympiad", "question": {"en": "[Olympiad] Find the remainder when 2^129 is divided by prime 5:", "hi": "[ओलंपियाड] 2^129 को अभाज्य 5 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "0", "hi": "0"}, {"en": "4", "hi": "4"}, {"en": "2", "hi": "2"}, {"en": "3", "hi": "3"}]}, {"id": "maths-binomial-theorem_Q285", "difficulty": "olympiad", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 5 dividing (16^125 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (16^125 − 1) को विभाजित करने वाली 5 की अधिकतम घात है:"}, "options": [{"en": "5", "hi": "5"}, {"en": "6", "hi": "6"}, {"en": "3", "hi": "3"}, {"en": "4", "hi": "4"}]}, {"id": "maths-binomial-theorem_Q286", "difficulty": "olympiad", "question": {"en": "[JEE Adv] If |z − (4 + 2i)| ≤ 5, maximum value of |z − (2 + -12i)| is:", "hi": "[JEE Adv] यदि |z − (4 + 2i)| ≤ 5 हो, तो |z − (2 + -12i)| का अधिकतम मान है:"}, "options": [{"en": "14.14", "hi": "14.14"}, {"en": "19.14", "hi": "19.14"}, {"en": "9.14", "hi": "9.14"}, {"en": "22.14", "hi": "22.14"}]}, {"id": "maths-binomial-theorem_Q287", "difficulty": "olympiad", "question": {"en": "[Olympiad] Find the remainder when 5^722 is divided by prime 11:", "hi": "[ओलंपियाड] 5^722 को अभाज्य 11 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "5", "hi": "5"}, {"en": "3", "hi": "3"}, {"en": "4", "hi": "4"}, {"en": "6", "hi": "6"}]}, {"id": "maths-binomial-theorem_Q288", "difficulty": "olympiad", "question": {"en": "[JEE Main] For parabola y² = 164x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 164x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "41, (164, 0)", "hi": "41, (164, 0)"}, {"en": "164, (0, 41)", "hi": "164, (0, 41)"}, {"en": "164, (41, 0)", "hi": "164, (41, 0)"}, {"en": "82, (41, 0)", "hi": "82, (41, 0)"}]}, {"id": "maths-binomial-theorem_Q289", "difficulty": "olympiad", "question": {"en": "[JEE Adv] If |z − (10 + 0i)| ≤ 5, maximum value of |z − (5 + 7i)| is:", "hi": "[JEE Adv] यदि |z − (10 + 0i)| ≤ 5 हो, तो |z − (5 + 7i)| का अधिकतम मान है:"}, "options": [{"en": "13.6", "hi": "13.6"}, {"en": "16.6", "hi": "16.6"}, {"en": "8.6", "hi": "8.6"}, {"en": "3.6", "hi": "3.6"}]}, {"id": "maths-binomial-theorem_Q290", "difficulty": "olympiad", "question": {"en": "[Olympiad] Find the remainder when 8^549 is divided by prime 11:", "hi": "[ओलंपियाड] 8^549 को अभाज्य 11 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "9", "hi": "9"}, {"en": "7", "hi": "7"}, {"en": "10", "hi": "10"}, {"en": "8", "hi": "8"}]}, {"id": "maths-binomial-theorem_Q291", "difficulty": "olympiad", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 3 dividing (16^9 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (16^9 − 1) को विभाजित करने वाली 3 की अधिकतम घात है:"}, "options": [{"en": "5", "hi": "5"}, {"en": "3", "hi": "3"}, {"en": "2", "hi": "2"}, {"en": "4", "hi": "4"}]}, {"id": "maths-binomial-theorem_Q292", "difficulty": "olympiad", "question": {"en": "[JEE Adv] If |z − (2 + 7i)| ≤ 1, maximum value of |z − (-2 + -5i)| is:", "hi": "[JEE Adv] यदि |z − (2 + 7i)| ≤ 1 हो, तो |z − (-2 + -5i)| का अधिकतम मान है:"}, "options": [{"en": "13.65", "hi": "13.65"}, {"en": "11.65", "hi": "11.65"}, {"en": "16.65", "hi": "16.65"}, {"en": "12.65", "hi": "12.65"}]}, {"id": "maths-binomial-theorem_Q293", "difficulty": "olympiad", "question": {"en": "[Olympiad] Find the remainder when 4^281 is divided by prime 5:", "hi": "[ओलंपियाड] 4^281 को अभाज्य 5 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "4", "hi": "4"}, {"en": "0", "hi": "0"}, {"en": "1", "hi": "1"}, {"en": "2", "hi": "2"}]}, {"id": "maths-binomial-theorem_Q294", "difficulty": "olympiad", "question": {"en": "[JEE Main] Number of ways to choose 2 objects from 14 distinct items is:", "hi": "[JEE Main] 14 भिन्न वस्तुओं में से 2 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "105", "hi": "105"}, {"en": "182", "hi": "182"}, {"en": "91", "hi": "91"}, {"en": "89", "hi": "89"}]}, {"id": "maths-binomial-theorem_Q295", "difficulty": "olympiad", "question": {"en": "[JEE Adv] If |z − (-11 + 6i)| ≤ 5, maximum value of |z − (-4 + 0i)| is:", "hi": "[JEE Adv] यदि |z − (-11 + 6i)| ≤ 5 हो, तो |z − (-4 + 0i)| का अधिकतम मान है:"}, "options": [{"en": "9.22", "hi": "9.22"}, {"en": "4.22", "hi": "4.22"}, {"en": "14.22", "hi": "14.22"}, {"en": "17.22", "hi": "17.22"}]}, {"id": "maths-binomial-theorem_Q296", "difficulty": "olympiad", "question": {"en": "[Olympiad] Find the remainder when 3^466 is divided by prime 11:", "hi": "[ओलंपियाड] 3^466 को अभाज्य 11 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "6", "hi": "6"}, {"en": "5", "hi": "5"}, {"en": "3", "hi": "3"}, {"en": "4", "hi": "4"}]}, {"id": "maths-binomial-theorem_Q297", "difficulty": "olympiad", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 5 dividing (21^5 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (21^5 − 1) को विभाजित करने वाली 5 की अधिकतम घात है:"}, "options": [{"en": "2", "hi": "2"}, {"en": "1", "hi": "1"}, {"en": "4", "hi": "4"}, {"en": "3", "hi": "3"}]}, {"id": "maths-binomial-theorem_Q298", "difficulty": "olympiad", "question": {"en": "[JEE Adv] If |z − (-12 + 0i)| ≤ 5, maximum value of |z − (-1 + 0i)| is:", "hi": "[JEE Adv] यदि |z − (-12 + 0i)| ≤ 5 हो, तो |z − (-1 + 0i)| का अधिकतम मान है:"}, "options": [{"en": "19.0", "hi": "19.0"}, {"en": "16.0", "hi": "16.0"}, {"en": "11.0", "hi": "11.0"}, {"en": "6.0", "hi": "6.0"}]}, {"id": "maths-binomial-theorem_Q299", "difficulty": "olympiad", "question": {"en": "[Olympiad] Find the remainder when 2^186 is divided by prime 5:", "hi": "[ओलंपियाड] 2^186 को अभाज्य 5 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "0", "hi": "0"}, {"en": "2", "hi": "2"}, {"en": "4", "hi": "4"}, {"en": "1", "hi": "1"}]}, {"id": "maths-binomial-theorem_Q300", "difficulty": "olympiad", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 11 dividing (12^14641 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (12^14641 − 1) को विभाजित करने वाली 11 की अधिकतम घात है:"}, "options": [{"en": "7", "hi": "7"}, {"en": "6", "hi": "6"}, {"en": "5", "hi": "5"}, {"en": "4", "hi": "4"}]}], "answerKeys": {"maths-binomial-theorem_Q001": {"correctOption": 2, "explanation": {"en": "Max = centre distance + radius = 11.4 + 5 = 16.4.", "hi": "अधिकतम = 11.4 + 5 = 16.4।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 16.4."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 16.4।"]}}, "maths-binomial-theorem_Q002": {"correctOption": 3, "explanation": {"en": "By Fermat's Little Theorem, 4^16 ≡ 1 (mod 17) ⇒ 4^1105 ≡ 4^1 ≡ 4 (mod 17).", "hi": "फर्मा प्रमेय से 4^1105 ≡ 4 (mod 17)।"}, "steps": {"en": ["Use 4^16 ≡ 1 (mod 17).", "Remainder = 4."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 4।"]}}, "maths-binomial-theorem_Q003": {"correctOption": 2, "explanation": {"en": "tan(4x)(1 − cos(4x))/x³ → 4·(4²/2) = 32.0.", "hi": "सीमा मान = 32.0।"}, "steps": {"en": ["Factor tan(kx)(1−cos(kx)).", "Result = 32.0."], "hi": ["मानक सीमा लगाएँ।", "उत्तर = 32.0।"]}}, "maths-binomial-theorem_Q004": {"correctOption": 0, "explanation": {"en": "Latus rectum = 4a = 148, focus = (37, 0).", "hi": "नाभिलंब = 148, नाभि = (37, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 148, focus = (37, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 148, (37, 0)।"]}}, "maths-binomial-theorem_Q005": {"correctOption": 1, "explanation": {"en": "v_11(12^1331−1) = v_11(11) + v_11(1331) = 1 + 3 = 4.", "hi": "LTE से v_11 = 1 + 3 = 4।"}, "steps": {"en": ["Apply LTE for odd prime 11.", "v_p = 1 + 3 = 4."], "hi": ["LTE लगाएँ।", "उत्तर = 4।"]}}, "maths-binomial-theorem_Q006": {"correctOption": 2, "explanation": {"en": "C(10, 3) = 120.", "hi": "C(10, 3) = 120।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(10,3) = 120."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 120।"]}}, "maths-binomial-theorem_Q007": {"correctOption": 0, "explanation": {"en": "Max = centre distance + radius = 19.72 + 4 = 23.72.", "hi": "अधिकतम = 19.72 + 4 = 23.72।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 23.72."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 23.72।"]}}, "maths-binomial-theorem_Q008": {"correctOption": 3, "explanation": {"en": "By Fermat's Little Theorem, 2^4 ≡ 1 (mod 5) ⇒ 2^175 ≡ 2^3 ≡ 3 (mod 5).", "hi": "फर्मा प्रमेय से 2^175 ≡ 3 (mod 5)।"}, "steps": {"en": ["Use 2^4 ≡ 1 (mod 5).", "Remainder = 3."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 3।"]}}, "maths-binomial-theorem_Q009": {"correctOption": 0, "explanation": {"en": "tan(21x)(1 − cos(21x))/x³ → 21·(21²/2) = 4630.5.", "hi": "सीमा मान = 4630.5।"}, "steps": {"en": ["Factor tan(kx)(1−cos(kx)).", "Result = 4630.5."], "hi": ["मानक सीमा लगाएँ।", "उत्तर = 4630.5।"]}}, "maths-binomial-theorem_Q010": {"correctOption": 2, "explanation": {"en": "Latus rectum = 4a = 28, focus = (7, 0).", "hi": "नाभिलंब = 28, नाभि = (7, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 28, focus = (7, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 28, (7, 0)।"]}}, "maths-binomial-theorem_Q011": {"correctOption": 3, "explanation": {"en": "v_7(15^7−1) = v_7(14) + v_7(7) = 1 + 1 = 2.", "hi": "LTE से v_7 = 1 + 1 = 2।"}, "steps": {"en": ["Apply LTE for odd prime 7.", "v_p = 1 + 1 = 2."], "hi": ["LTE लगाएँ।", "उत्तर = 2।"]}}, "maths-binomial-theorem_Q012": {"correctOption": 0, "explanation": {"en": "C(13, 2) = 78.", "hi": "C(13, 2) = 78।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(13,2) = 78."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 78।"]}}, "maths-binomial-theorem_Q013": {"correctOption": 1, "explanation": {"en": "Max = centre distance + radius = 14.76 + 1 = 15.76.", "hi": "अधिकतम = 14.76 + 1 = 15.76।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 15.76."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 15.76।"]}}, "maths-binomial-theorem_Q014": {"correctOption": 3, "explanation": {"en": "By Fermat's Little Theorem, 4^10 ≡ 1 (mod 11) ⇒ 4^684 ≡ 4^4 ≡ 3 (mod 11).", "hi": "फर्मा प्रमेय से 4^684 ≡ 3 (mod 11)।"}, "steps": {"en": ["Use 4^10 ≡ 1 (mod 11).", "Remainder = 3."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 3।"]}}, "maths-binomial-theorem_Q015": {"correctOption": 2, "explanation": {"en": "tan(8x)(1 − cos(8x))/x³ → 8·(8²/2) = 256.0.", "hi": "सीमा मान = 256.0।"}, "steps": {"en": ["Factor tan(kx)(1−cos(kx)).", "Result = 256.0."], "hi": ["मानक सीमा लगाएँ।", "उत्तर = 256.0।"]}}, "maths-binomial-theorem_Q016": {"correctOption": 2, "explanation": {"en": "Latus rectum = 4a = 112, focus = (28, 0).", "hi": "नाभिलंब = 112, नाभि = (28, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 112, focus = (28, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 112, (28, 0)।"]}}, "maths-binomial-theorem_Q017": {"correctOption": 1, "explanation": {"en": "v_11(56^121−1) = v_11(55) + v_11(121) = 1 + 2 = 3.", "hi": "LTE से v_11 = 1 + 2 = 3।"}, "steps": {"en": ["Apply LTE for odd prime 11.", "v_p = 1 + 2 = 3."], "hi": ["LTE लगाएँ।", "उत्तर = 3।"]}}, "maths-binomial-theorem_Q018": {"correctOption": 1, "explanation": {"en": "C(18, 7) = 31824.", "hi": "C(18, 7) = 31824।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(18,7) = 31824."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 31824।"]}}, "maths-binomial-theorem_Q019": {"correctOption": 0, "explanation": {"en": "Max = centre distance + radius = 20.12 + 4 = 24.12.", "hi": "अधिकतम = 20.12 + 4 = 24.12।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 24.12."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 24.12।"]}}, "maths-binomial-theorem_Q020": {"correctOption": 1, "explanation": {"en": "By Fermat's Little Theorem, 2^10 ≡ 1 (mod 11) ⇒ 2^514 ≡ 2^4 ≡ 5 (mod 11).", "hi": "फर्मा प्रमेय से 2^514 ≡ 5 (mod 11)।"}, "steps": {"en": ["Use 2^10 ≡ 1 (mod 11).", "Remainder = 5."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 5।"]}}, "maths-binomial-theorem_Q021": {"correctOption": 0, "explanation": {"en": "tan(10x)(1 − cos(10x))/x³ → 10·(10²/2) = 500.0.", "hi": "सीमा मान = 500.0।"}, "steps": {"en": ["Factor tan(kx)(1−cos(kx)).", "Result = 500.0."], "hi": ["मानक सीमा लगाएँ।", "उत्तर = 500.0।"]}}, "maths-binomial-theorem_Q022": {"correctOption": 3, "explanation": {"en": "Latus rectum = 4a = 136, focus = (34, 0).", "hi": "नाभिलंब = 136, नाभि = (34, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 136, focus = (34, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 136, (34, 0)।"]}}, "maths-binomial-theorem_Q023": {"correctOption": 2, "explanation": {"en": "v_7(8^7−1) = v_7(7) + v_7(7) = 1 + 1 = 2.", "hi": "LTE से v_7 = 1 + 1 = 2।"}, "steps": {"en": ["Apply LTE for odd prime 7.", "v_p = 1 + 1 = 2."], "hi": ["LTE लगाएँ।", "उत्तर = 2।"]}}, "maths-binomial-theorem_Q024": {"correctOption": 2, "explanation": {"en": "C(11, 4) = 330.", "hi": "C(11, 4) = 330।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(11,4) = 330."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 330।"]}}, "maths-binomial-theorem_Q025": {"correctOption": 2, "explanation": {"en": "Max = centre distance + radius = 8.06 + 4 = 12.06.", "hi": "अधिकतम = 8.06 + 4 = 12.06।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 12.06."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 12.06।"]}}, "maths-binomial-theorem_Q026": {"correctOption": 0, "explanation": {"en": "By Fermat's Little Theorem, 4^4 ≡ 1 (mod 5) ⇒ 4^33 ≡ 4^1 ≡ 4 (mod 5).", "hi": "फर्मा प्रमेय से 4^33 ≡ 4 (mod 5)।"}, "steps": {"en": ["Use 4^4 ≡ 1 (mod 5).", "Remainder = 4."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 4।"]}}, "maths-binomial-theorem_Q027": {"correctOption": 2, "explanation": {"en": "tan(9x)(1 − cos(9x))/x³ → 9·(9²/2) = 364.5.", "hi": "सीमा मान = 364.5।"}, "steps": {"en": ["Factor tan(kx)(1−cos(kx)).", "Result = 364.5."], "hi": ["मानक सीमा लगाएँ।", "उत्तर = 364.5।"]}}, "maths-binomial-theorem_Q028": {"correctOption": 0, "explanation": {"en": "Latus rectum = 4a = 160, focus = (40, 0).", "hi": "नाभिलंब = 160, नाभि = (40, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 160, focus = (40, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 160, (40, 0)।"]}}, "maths-binomial-theorem_Q029": {"correctOption": 0, "explanation": {"en": "v_5(26^625−1) = v_5(25) + v_5(625) = 2 + 4 = 6.", "hi": "LTE से v_5 = 2 + 4 = 6।"}, "steps": {"en": ["Apply LTE for odd prime 5.", "v_p = 2 + 4 = 6."], "hi": ["LTE लगाएँ।", "उत्तर = 6।"]}}, "maths-binomial-theorem_Q030": {"correctOption": 0, "explanation": {"en": "C(18, 3) = 816.", "hi": "C(18, 3) = 816।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(18,3) = 816."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 816।"]}}, "maths-binomial-theorem_Q031": {"correctOption": 1, "explanation": {"en": "Max = centre distance + radius = 17.03 + 5 = 22.03.", "hi": "अधिकतम = 17.03 + 5 = 22.03।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 22.03."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 22.03।"]}}, "maths-binomial-theorem_Q032": {"correctOption": 3, "explanation": {"en": "By Fermat's Little Theorem, 3^4 ≡ 1 (mod 5) ⇒ 3^38 ≡ 3^2 ≡ 4 (mod 5).", "hi": "फर्मा प्रमेय से 3^38 ≡ 4 (mod 5)।"}, "steps": {"en": ["Use 3^4 ≡ 1 (mod 5).", "Remainder = 4."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 4।"]}}, "maths-binomial-theorem_Q033": {"correctOption": 2, "explanation": {"en": "tan(24x)(1 − cos(24x))/x³ → 24·(24²/2) = 6912.0.", "hi": "सीमा मान = 6912.0।"}, "steps": {"en": ["Factor tan(kx)(1−cos(kx)).", "Result = 6912.0."], "hi": ["मानक सीमा लगाएँ।", "उत्तर = 6912.0।"]}}, "maths-binomial-theorem_Q034": {"correctOption": 0, "explanation": {"en": "Latus rectum = 4a = 48, focus = (12, 0).", "hi": "नाभिलंब = 48, नाभि = (12, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 48, focus = (12, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 48, (12, 0)।"]}}, "maths-binomial-theorem_Q035": {"correctOption": 2, "explanation": {"en": "v_11(45^11−1) = v_11(44) + v_11(11) = 1 + 1 = 2.", "hi": "LTE से v_11 = 1 + 1 = 2।"}, "steps": {"en": ["Apply LTE for odd prime 11.", "v_p = 1 + 1 = 2."], "hi": ["LTE लगाएँ।", "उत्तर = 2।"]}}, "maths-binomial-theorem_Q036": {"correctOption": 2, "explanation": {"en": "C(6, 5) = 6.", "hi": "C(6, 5) = 6।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(6,5) = 6."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 6।"]}}, "maths-binomial-theorem_Q037": {"correctOption": 3, "explanation": {"en": "Max = centre distance + radius = 12.73 + 5 = 17.73.", "hi": "अधिकतम = 12.73 + 5 = 17.73।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 17.73."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 17.73।"]}}, "maths-binomial-theorem_Q038": {"correctOption": 0, "explanation": {"en": "By Fermat's Little Theorem, 17^18 ≡ 1 (mod 19) ⇒ 17^543 ≡ 17^3 ≡ 11 (mod 19).", "hi": "फर्मा प्रमेय से 17^543 ≡ 11 (mod 19)।"}, "steps": {"en": ["Use 17^18 ≡ 1 (mod 19).", "Remainder = 11."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 11।"]}}, "maths-binomial-theorem_Q039": {"correctOption": 1, "explanation": {"en": "tan(6x)(1 − cos(6x))/x³ → 6·(6²/2) = 108.0.", "hi": "सीमा मान = 108.0।"}, "steps": {"en": ["Factor tan(kx)(1−cos(kx)).", "Result = 108.0."], "hi": ["मानक सीमा लगाएँ।", "उत्तर = 108.0।"]}}, "maths-binomial-theorem_Q040": {"correctOption": 3, "explanation": {"en": "v_11(56^14641−1) = v_11(55) + v_11(14641) = 1 + 4 = 5.", "hi": "LTE से v_11 = 1 + 4 = 5।"}, "steps": {"en": ["Apply LTE for odd prime 11.", "v_p = 1 + 4 = 5."], "hi": ["LTE लगाएँ।", "उत्तर = 5।"]}}, "maths-binomial-theorem_Q041": {"correctOption": 3, "explanation": {"en": "C(7, 2) = 21.", "hi": "C(7, 2) = 21।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(7,2) = 21."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 21।"]}}, "maths-binomial-theorem_Q042": {"correctOption": 0, "explanation": {"en": "Max = centre distance + radius = 5.0 + 2 = 7.0.", "hi": "अधिकतम = 5.0 + 2 = 7.0।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 7.0."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 7.0।"]}}, "maths-binomial-theorem_Q043": {"correctOption": 2, "explanation": {"en": "By Fermat's Little Theorem, 3^6 ≡ 1 (mod 7) ⇒ 3^53 ≡ 3^5 ≡ 5 (mod 7).", "hi": "फर्मा प्रमेय से 3^53 ≡ 5 (mod 7)।"}, "steps": {"en": ["Use 3^6 ≡ 1 (mod 7).", "Remainder = 5."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 5।"]}}, "maths-binomial-theorem_Q044": {"correctOption": 0, "explanation": {"en": "Latus rectum = 4a = 8, focus = (2, 0).", "hi": "नाभिलंब = 8, नाभि = (2, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 8, focus = (2, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 8, (2, 0)।"]}}, "maths-binomial-theorem_Q045": {"correctOption": 2, "explanation": {"en": "v_11(45^14641−1) = v_11(44) + v_11(14641) = 1 + 4 = 5.", "hi": "LTE से v_11 = 1 + 4 = 5।"}, "steps": {"en": ["Apply LTE for odd prime 11.", "v_p = 1 + 4 = 5."], "hi": ["LTE लगाएँ।", "उत्तर = 5।"]}}, "maths-binomial-theorem_Q046": {"correctOption": 1, "explanation": {"en": "C(11, 6) = 462.", "hi": "C(11, 6) = 462।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(11,6) = 462."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 462।"]}}, "maths-binomial-theorem_Q047": {"correctOption": 2, "explanation": {"en": "Max = centre distance + radius = 15.3 + 3 = 18.3.", "hi": "अधिकतम = 15.3 + 3 = 18.3।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 18.3."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 18.3।"]}}, "maths-binomial-theorem_Q048": {"correctOption": 1, "explanation": {"en": "By Fermat's Little Theorem, 4^12 ≡ 1 (mod 13) ⇒ 4^877 ≡ 4^1 ≡ 4 (mod 13).", "hi": "फर्मा प्रमेय से 4^877 ≡ 4 (mod 13)।"}, "steps": {"en": ["Use 4^12 ≡ 1 (mod 13).", "Remainder = 4."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 4।"]}}, "maths-binomial-theorem_Q049": {"correctOption": 1, "explanation": {"en": "tan(13x)(1 − cos(13x))/x³ → 13·(13²/2) = 1098.5.", "hi": "सीमा मान = 1098.5।"}, "steps": {"en": ["Factor tan(kx)(1−cos(kx)).", "Result = 1098.5."], "hi": ["मानक सीमा लगाएँ।", "उत्तर = 1098.5।"]}}, "maths-binomial-theorem_Q050": {"correctOption": 3, "explanation": {"en": "Latus rectum = 4a = 108, focus = (27, 0).", "hi": "नाभिलंब = 108, नाभि = (27, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 108, focus = (27, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 108, (27, 0)।"]}}, "maths-binomial-theorem_Q051": {"correctOption": 2, "explanation": {"en": "v_5(6^25−1) = v_5(5) + v_5(25) = 1 + 2 = 3.", "hi": "LTE से v_5 = 1 + 2 = 3।"}, "steps": {"en": ["Apply LTE for odd prime 5.", "v_p = 1 + 2 = 3."], "hi": ["LTE लगाएँ।", "उत्तर = 3।"]}}, "maths-binomial-theorem_Q052": {"correctOption": 1, "explanation": {"en": "C(14, 7) = 3432.", "hi": "C(14, 7) = 3432।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(14,7) = 3432."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 3432।"]}}, "maths-binomial-theorem_Q053": {"correctOption": 3, "explanation": {"en": "Max = centre distance + radius = 1.0 + 2 = 3.0.", "hi": "अधिकतम = 1.0 + 2 = 3.0।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 3.0."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 3.0।"]}}, "maths-binomial-theorem_Q054": {"correctOption": 2, "explanation": {"en": "By Fermat's Little Theorem, 4^10 ≡ 1 (mod 11) ⇒ 4^324 ≡ 4^4 ≡ 3 (mod 11).", "hi": "फर्मा प्रमेय से 4^324 ≡ 3 (mod 11)।"}, "steps": {"en": ["Use 4^10 ≡ 1 (mod 11).", "Remainder = 3."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 3।"]}}, "maths-binomial-theorem_Q055": {"correctOption": 1, "explanation": {"en": "tan(20x)(1 − cos(20x))/x³ → 20·(20²/2) = 4000.0.", "hi": "सीमा मान = 4000.0।"}, "steps": {"en": ["Factor tan(kx)(1−cos(kx)).", "Result = 4000.0."], "hi": ["मानक सीमा लगाएँ।", "उत्तर = 4000.0।"]}}, "maths-binomial-theorem_Q056": {"correctOption": 2, "explanation": {"en": "v_7(22^49−1) = v_7(21) + v_7(49) = 1 + 2 = 3.", "hi": "LTE से v_7 = 1 + 2 = 3।"}, "steps": {"en": ["Apply LTE for odd prime 7.", "v_p = 1 + 2 = 3."], "hi": ["LTE लगाएँ।", "उत्तर = 3।"]}}, "maths-binomial-theorem_Q057": {"correctOption": 2, "explanation": {"en": "C(17, 4) = 2380.", "hi": "C(17, 4) = 2380।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(17,4) = 2380."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 2380।"]}}, "maths-binomial-theorem_Q058": {"correctOption": 0, "explanation": {"en": "Max = centre distance + radius = 8.25 + 2 = 10.25.", "hi": "अधिकतम = 8.25 + 2 = 10.25।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 10.25."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 10.25।"]}}, "maths-binomial-theorem_Q059": {"correctOption": 0, "explanation": {"en": "By Fermat's Little Theorem, 8^12 ≡ 1 (mod 13) ⇒ 8^135 ≡ 8^3 ≡ 5 (mod 13).", "hi": "फर्मा प्रमेय से 8^135 ≡ 5 (mod 13)।"}, "steps": {"en": ["Use 8^12 ≡ 1 (mod 13).", "Remainder = 5."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 5।"]}}, "maths-binomial-theorem_Q060": {"correctOption": 0, "explanation": {"en": "tan(11x)(1 − cos(11x))/x³ → 11·(11²/2) = 665.5.", "hi": "सीमा मान = 665.5।"}, "steps": {"en": ["Factor tan(kx)(1−cos(kx)).", "Result = 665.5."], "hi": ["मानक सीमा लगाएँ।", "उत्तर = 665.5।"]}}, "maths-binomial-theorem_Q061": {"correctOption": 0, "explanation": {"en": "Latus rectum = 4a = 60, focus = (15, 0).", "hi": "नाभिलंब = 60, नाभि = (15, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 60, focus = (15, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 60, (15, 0)।"]}}, "maths-binomial-theorem_Q062": {"correctOption": 0, "explanation": {"en": "v_7(22^7−1) = v_7(21) + v_7(7) = 1 + 1 = 2.", "hi": "LTE से v_7 = 1 + 1 = 2।"}, "steps": {"en": ["Apply LTE for odd prime 7.", "v_p = 1 + 1 = 2."], "hi": ["LTE लगाएँ।", "उत्तर = 2।"]}}, "maths-binomial-theorem_Q063": {"correctOption": 3, "explanation": {"en": "C(17, 3) = 680.", "hi": "C(17, 3) = 680।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(17,3) = 680."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 680।"]}}, "maths-binomial-theorem_Q064": {"correctOption": 0, "explanation": {"en": "Max = centre distance + radius = 8.54 + 6 = 14.54.", "hi": "अधिकतम = 8.54 + 6 = 14.54।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 14.54."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 14.54।"]}}, "maths-binomial-theorem_Q065": {"correctOption": 0, "explanation": {"en": "By Fermat's Little Theorem, 2^16 ≡ 1 (mod 17) ⇒ 2^1151 ≡ 2^15 ≡ 9 (mod 17).", "hi": "फर्मा प्रमेय से 2^1151 ≡ 9 (mod 17)।"}, "steps": {"en": ["Use 2^16 ≡ 1 (mod 17).", "Remainder = 9."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 9।"]}}, "maths-binomial-theorem_Q066": {"correctOption": 0, "explanation": {"en": "tan(23x)(1 − cos(23x))/x³ → 23·(23²/2) = 6083.5.", "hi": "सीमा मान = 6083.5।"}, "steps": {"en": ["Factor tan(kx)(1−cos(kx)).", "Result = 6083.5."], "hi": ["मानक सीमा लगाएँ।", "उत्तर = 6083.5।"]}}, "maths-binomial-theorem_Q067": {"correctOption": 3, "explanation": {"en": "Latus rectum = 4a = 16, focus = (4, 0).", "hi": "नाभिलंब = 16, नाभि = (4, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 16, focus = (4, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 16, (4, 0)।"]}}, "maths-binomial-theorem_Q068": {"correctOption": 3, "explanation": {"en": "v_7(8^343−1) = v_7(7) + v_7(343) = 1 + 3 = 4.", "hi": "LTE से v_7 = 1 + 3 = 4।"}, "steps": {"en": ["Apply LTE for odd prime 7.", "v_p = 1 + 3 = 4."], "hi": ["LTE लगाएँ।", "उत्तर = 4।"]}}, "maths-binomial-theorem_Q069": {"correctOption": 3, "explanation": {"en": "C(16, 4) = 1820.", "hi": "C(16, 4) = 1820।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(16,4) = 1820."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 1820।"]}}, "maths-binomial-theorem_Q070": {"correctOption": 1, "explanation": {"en": "Max = centre distance + radius = 16.03 + 2 = 18.03.", "hi": "अधिकतम = 16.03 + 2 = 18.03।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 18.03."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 18.03।"]}}, "maths-binomial-theorem_Q071": {"correctOption": 1, "explanation": {"en": "By Fermat's Little Theorem, 9^18 ≡ 1 (mod 19) ⇒ 9^496 ≡ 9^10 ≡ 9 (mod 19).", "hi": "फर्मा प्रमेय से 9^496 ≡ 9 (mod 19)।"}, "steps": {"en": ["Use 9^18 ≡ 1 (mod 19).", "Remainder = 9."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 9।"]}}, "maths-binomial-theorem_Q072": {"correctOption": 3, "explanation": {"en": "tan(2x)(1 − cos(2x))/x³ → 2·(2²/2) = 4.0.", "hi": "सीमा मान = 4.0।"}, "steps": {"en": ["Factor tan(kx)(1−cos(kx)).", "Result = 4.0."], "hi": ["मानक सीमा लगाएँ।", "उत्तर = 4.0।"]}}, "maths-binomial-theorem_Q073": {"correctOption": 0, "explanation": {"en": "v_7(36^7−1) = v_7(35) + v_7(7) = 1 + 1 = 2.", "hi": "LTE से v_7 = 1 + 1 = 2।"}, "steps": {"en": ["Apply LTE for odd prime 7.", "v_p = 1 + 1 = 2."], "hi": ["LTE लगाएँ।", "उत्तर = 2।"]}}, "maths-binomial-theorem_Q074": {"correctOption": 2, "explanation": {"en": "C(16, 5) = 4368.", "hi": "C(16, 5) = 4368।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(16,5) = 4368."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 4368।"]}}, "maths-binomial-theorem_Q075": {"correctOption": 2, "explanation": {"en": "Max = centre distance + radius = 10.82 + 6 = 16.82.", "hi": "अधिकतम = 10.82 + 6 = 16.82।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 16.82."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 16.82।"]}}, "maths-binomial-theorem_Q076": {"correctOption": 2, "explanation": {"en": "By Fermat's Little Theorem, 5^12 ≡ 1 (mod 13) ⇒ 5^928 ≡ 5^4 ≡ 1 (mod 13).", "hi": "फर्मा प्रमेय से 5^928 ≡ 1 (mod 13)।"}, "steps": {"en": ["Use 5^12 ≡ 1 (mod 13).", "Remainder = 1."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 1।"]}}, "maths-binomial-theorem_Q077": {"correctOption": 3, "explanation": {"en": "v_5(6^125−1) = v_5(5) + v_5(125) = 1 + 3 = 4.", "hi": "LTE से v_5 = 1 + 3 = 4।"}, "steps": {"en": ["Apply LTE for odd prime 5.", "v_p = 1 + 3 = 4."], "hi": ["LTE लगाएँ।", "उत्तर = 4।"]}}, "maths-binomial-theorem_Q078": {"correctOption": 0, "explanation": {"en": "C(17, 5) = 6188.", "hi": "C(17, 5) = 6188।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(17,5) = 6188."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 6188।"]}}, "maths-binomial-theorem_Q079": {"correctOption": 2, "explanation": {"en": "Max = centre distance + radius = 11.66 + 4 = 15.66.", "hi": "अधिकतम = 11.66 + 4 = 15.66।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 15.66."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 15.66।"]}}, "maths-binomial-theorem_Q080": {"correctOption": 0, "explanation": {"en": "By Fermat's Little Theorem, 7^12 ≡ 1 (mod 13) ⇒ 7^907 ≡ 7^7 ≡ 6 (mod 13).", "hi": "फर्मा प्रमेय से 7^907 ≡ 6 (mod 13)।"}, "steps": {"en": ["Use 7^12 ≡ 1 (mod 13).", "Remainder = 6."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 6।"]}}, "maths-binomial-theorem_Q081": {"correctOption": 1, "explanation": {"en": "Latus rectum = 4a = 180, focus = (45, 0).", "hi": "नाभिलंब = 180, नाभि = (45, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 180, focus = (45, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 180, (45, 0)।"]}}, "maths-binomial-theorem_Q082": {"correctOption": 3, "explanation": {"en": "v_5(16^625−1) = v_5(15) + v_5(625) = 1 + 4 = 5.", "hi": "LTE से v_5 = 1 + 4 = 5।"}, "steps": {"en": ["Apply LTE for odd prime 5.", "v_p = 1 + 4 = 5."], "hi": ["LTE लगाएँ।", "उत्तर = 5।"]}}, "maths-binomial-theorem_Q083": {"correctOption": 0, "explanation": {"en": "C(13, 6) = 1716.", "hi": "C(13, 6) = 1716।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(13,6) = 1716."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 1716।"]}}, "maths-binomial-theorem_Q084": {"correctOption": 3, "explanation": {"en": "Max = centre distance + radius = 14.42 + 4 = 18.42.", "hi": "अधिकतम = 14.42 + 4 = 18.42।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 18.42."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 18.42।"]}}, "maths-binomial-theorem_Q085": {"correctOption": 3, "explanation": {"en": "By Fermat's Little Theorem, 11^16 ≡ 1 (mod 17) ⇒ 11^210 ≡ 11^2 ≡ 2 (mod 17).", "hi": "फर्मा प्रमेय से 11^210 ≡ 2 (mod 17)।"}, "steps": {"en": ["Use 11^16 ≡ 1 (mod 17).", "Remainder = 2."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 2।"]}}, "maths-binomial-theorem_Q086": {"correctOption": 1, "explanation": {"en": "tan(17x)(1 − cos(17x))/x³ → 17·(17²/2) = 2456.5.", "hi": "सीमा मान = 2456.5।"}, "steps": {"en": ["Factor tan(kx)(1−cos(kx)).", "Result = 2456.5."], "hi": ["मानक सीमा लगाएँ।", "उत्तर = 2456.5।"]}}, "maths-binomial-theorem_Q087": {"correctOption": 3, "explanation": {"en": "Latus rectum = 4a = 168, focus = (42, 0).", "hi": "नाभिलंब = 168, नाभि = (42, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 168, focus = (42, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 168, (42, 0)।"]}}, "maths-binomial-theorem_Q088": {"correctOption": 1, "explanation": {"en": "v_7(36^343−1) = v_7(35) + v_7(343) = 1 + 3 = 4.", "hi": "LTE से v_7 = 1 + 3 = 4।"}, "steps": {"en": ["Apply LTE for odd prime 7.", "v_p = 1 + 3 = 4."], "hi": ["LTE लगाएँ।", "उत्तर = 4।"]}}, "maths-binomial-theorem_Q089": {"correctOption": 0, "explanation": {"en": "C(12, 7) = 792.", "hi": "C(12, 7) = 792।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(12,7) = 792."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 792।"]}}, "maths-binomial-theorem_Q090": {"correctOption": 1, "explanation": {"en": "Max = centre distance + radius = 13.6 + 6 = 19.6.", "hi": "अधिकतम = 13.6 + 6 = 19.6।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 19.6."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 19.6।"]}}, "maths-binomial-theorem_Q091": {"correctOption": 0, "explanation": {"en": "By Fermat's Little Theorem, 7^16 ≡ 1 (mod 17) ⇒ 7^459 ≡ 7^11 ≡ 14 (mod 17).", "hi": "फर्मा प्रमेय से 7^459 ≡ 14 (mod 17)।"}, "steps": {"en": ["Use 7^16 ≡ 1 (mod 17).", "Remainder = 14."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 14।"]}}, "maths-binomial-theorem_Q092": {"correctOption": 0, "explanation": {"en": "tan(7x)(1 − cos(7x))/x³ → 7·(7²/2) = 171.5.", "hi": "सीमा मान = 171.5।"}, "steps": {"en": ["Factor tan(kx)(1−cos(kx)).", "Result = 171.5."], "hi": ["मानक सीमा लगाएँ।", "उत्तर = 171.5।"]}}, "maths-binomial-theorem_Q093": {"correctOption": 2, "explanation": {"en": "Latus rectum = 4a = 116, focus = (29, 0).", "hi": "नाभिलंब = 116, नाभि = (29, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 116, focus = (29, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 116, (29, 0)।"]}}, "maths-binomial-theorem_Q094": {"correctOption": 0, "explanation": {"en": "v_11(23^121−1) = v_11(22) + v_11(121) = 1 + 2 = 3.", "hi": "LTE से v_11 = 1 + 2 = 3।"}, "steps": {"en": ["Apply LTE for odd prime 11.", "v_p = 1 + 2 = 3."], "hi": ["LTE लगाएँ।", "उत्तर = 3।"]}}, "maths-binomial-theorem_Q095": {"correctOption": 0, "explanation": {"en": "Max = centre distance + radius = 14.21 + 3 = 17.21.", "hi": "अधिकतम = 14.21 + 3 = 17.21।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 17.21."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 17.21।"]}}, "maths-binomial-theorem_Q096": {"correctOption": 1, "explanation": {"en": "By Fermat's Little Theorem, 3^10 ≡ 1 (mod 11) ⇒ 3^196 ≡ 3^6 ≡ 3 (mod 11).", "hi": "फर्मा प्रमेय से 3^196 ≡ 3 (mod 11)।"}, "steps": {"en": ["Use 3^10 ≡ 1 (mod 11).", "Remainder = 3."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 3।"]}}, "maths-binomial-theorem_Q097": {"correctOption": 0, "explanation": {"en": "tan(14x)(1 − cos(14x))/x³ → 14·(14²/2) = 1372.0.", "hi": "सीमा मान = 1372.0।"}, "steps": {"en": ["Factor tan(kx)(1−cos(kx)).", "Result = 1372.0."], "hi": ["मानक सीमा लगाएँ।", "उत्तर = 1372.0।"]}}, "maths-binomial-theorem_Q098": {"correctOption": 1, "explanation": {"en": "Latus rectum = 4a = 120, focus = (30, 0).", "hi": "नाभिलंब = 120, नाभि = (30, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 120, focus = (30, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 120, (30, 0)।"]}}, "maths-binomial-theorem_Q099": {"correctOption": 0, "explanation": {"en": "v_7(15^49−1) = v_7(14) + v_7(49) = 1 + 2 = 3.", "hi": "LTE से v_7 = 1 + 2 = 3।"}, "steps": {"en": ["Apply LTE for odd prime 7.", "v_p = 1 + 2 = 3."], "hi": ["LTE लगाएँ।", "उत्तर = 3।"]}}, "maths-binomial-theorem_Q100": {"correctOption": 3, "explanation": {"en": "C(18, 4) = 3060.", "hi": "C(18, 4) = 3060।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(18,4) = 3060."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 3060।"]}}, "maths-binomial-theorem_Q101": {"correctOption": 1, "explanation": {"en": "Max = centre distance + radius = 14.42 + 6 = 20.42.", "hi": "अधिकतम = 14.42 + 6 = 20.42।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 20.42."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 20.42।"]}}, "maths-binomial-theorem_Q102": {"correctOption": 1, "explanation": {"en": "By Fermat's Little Theorem, 16^16 ≡ 1 (mod 17) ⇒ 16^537 ≡ 16^9 ≡ 16 (mod 17).", "hi": "फर्मा प्रमेय से 16^537 ≡ 16 (mod 17)।"}, "steps": {"en": ["Use 16^16 ≡ 1 (mod 17).", "Remainder = 16."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 16।"]}}, "maths-binomial-theorem_Q103": {"correctOption": 1, "explanation": {"en": "tan(12x)(1 − cos(12x))/x³ → 12·(12²/2) = 864.0.", "hi": "सीमा मान = 864.0।"}, "steps": {"en": ["Factor tan(kx)(1−cos(kx)).", "Result = 864.0."], "hi": ["मानक सीमा लगाएँ।", "उत्तर = 864.0।"]}}, "maths-binomial-theorem_Q104": {"correctOption": 0, "explanation": {"en": "Latus rectum = 4a = 20, focus = (5, 0).", "hi": "नाभिलंब = 20, नाभि = (5, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 20, focus = (5, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 20, (5, 0)।"]}}, "maths-binomial-theorem_Q105": {"correctOption": 2, "explanation": {"en": "v_3(16^81−1) = v_3(15) + v_3(81) = 1 + 4 = 5.", "hi": "LTE से v_3 = 1 + 4 = 5।"}, "steps": {"en": ["Apply LTE for odd prime 3.", "v_p = 1 + 4 = 5."], "hi": ["LTE लगाएँ।", "उत्तर = 5।"]}}, "maths-binomial-theorem_Q106": {"correctOption": 2, "explanation": {"en": "C(9, 7) = 36.", "hi": "C(9, 7) = 36।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(9,7) = 36."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 36।"]}}, "maths-binomial-theorem_Q107": {"correctOption": 3, "explanation": {"en": "Max = centre distance + radius = 8.6 + 5 = 13.6.", "hi": "अधिकतम = 8.6 + 5 = 13.6।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 13.6."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 13.6।"]}}, "maths-binomial-theorem_Q108": {"correctOption": 0, "explanation": {"en": "By Fermat's Little Theorem, 14^18 ≡ 1 (mod 19) ⇒ 14^618 ≡ 14^6 ≡ 7 (mod 19).", "hi": "फर्मा प्रमेय से 14^618 ≡ 7 (mod 19)।"}, "steps": {"en": ["Use 14^18 ≡ 1 (mod 19).", "Remainder = 7."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 7।"]}}, "maths-binomial-theorem_Q109": {"correctOption": 3, "explanation": {"en": "Latus rectum = 4a = 80, focus = (20, 0).", "hi": "नाभिलंब = 80, नाभि = (20, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 80, focus = (20, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 80, (20, 0)।"]}}, "maths-binomial-theorem_Q110": {"correctOption": 2, "explanation": {"en": "C(13, 7) = 1716.", "hi": "C(13, 7) = 1716।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(13,7) = 1716."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 1716।"]}}, "maths-binomial-theorem_Q111": {"correctOption": 1, "explanation": {"en": "Max = centre distance + radius = 8.54 + 5 = 13.54.", "hi": "अधिकतम = 8.54 + 5 = 13.54।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 13.54."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 13.54।"]}}, "maths-binomial-theorem_Q112": {"correctOption": 0, "explanation": {"en": "By Fermat's Little Theorem, 2^6 ≡ 1 (mod 7) ⇒ 2^67 ≡ 2^1 ≡ 2 (mod 7).", "hi": "फर्मा प्रमेय से 2^67 ≡ 2 (mod 7)।"}, "steps": {"en": ["Use 2^6 ≡ 1 (mod 7).", "Remainder = 2."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 2।"]}}, "maths-binomial-theorem_Q113": {"correctOption": 2, "explanation": {"en": "Latus rectum = 4a = 176, focus = (44, 0).", "hi": "नाभिलंब = 176, नाभि = (44, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 176, focus = (44, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 176, (44, 0)।"]}}, "maths-binomial-theorem_Q114": {"correctOption": 1, "explanation": {"en": "v_3(10^3−1) = v_3(9) + v_3(3) = 2 + 1 = 3.", "hi": "LTE से v_3 = 2 + 1 = 3।"}, "steps": {"en": ["Apply LTE for odd prime 3.", "v_p = 2 + 1 = 3."], "hi": ["LTE लगाएँ।", "उत्तर = 3।"]}}, "maths-binomial-theorem_Q115": {"correctOption": 0, "explanation": {"en": "C(16, 7) = 11440.", "hi": "C(16, 7) = 11440।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(16,7) = 11440."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 11440।"]}}, "maths-binomial-theorem_Q116": {"correctOption": 2, "explanation": {"en": "Max = centre distance + radius = 3.0 + 4 = 7.0.", "hi": "अधिकतम = 3.0 + 4 = 7.0।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 7.0."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 7.0।"]}}, "maths-binomial-theorem_Q117": {"correctOption": 0, "explanation": {"en": "By Fermat's Little Theorem, 10^10 ≡ 1 (mod 11) ⇒ 10^657 ≡ 10^7 ≡ 10 (mod 11).", "hi": "फर्मा प्रमेय से 10^657 ≡ 10 (mod 11)।"}, "steps": {"en": ["Use 10^10 ≡ 1 (mod 11).", "Remainder = 10."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 10।"]}}, "maths-binomial-theorem_Q118": {"correctOption": 3, "explanation": {"en": "Latus rectum = 4a = 40, focus = (10, 0).", "hi": "नाभिलंब = 40, नाभि = (10, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 40, focus = (10, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 40, (10, 0)।"]}}, "maths-binomial-theorem_Q119": {"correctOption": 0, "explanation": {"en": "v_3(13^81−1) = v_3(12) + v_3(81) = 1 + 4 = 5.", "hi": "LTE से v_3 = 1 + 4 = 5।"}, "steps": {"en": ["Apply LTE for odd prime 3.", "v_p = 1 + 4 = 5."], "hi": ["LTE लगाएँ।", "उत्तर = 5।"]}}, "maths-binomial-theorem_Q120": {"correctOption": 0, "explanation": {"en": "C(7, 3) = 35.", "hi": "C(7, 3) = 35।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(7,3) = 35."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 35।"]}}, "maths-binomial-theorem_Q121": {"correctOption": 2, "explanation": {"en": "Max = centre distance + radius = 9.43 + 6 = 15.43.", "hi": "अधिकतम = 9.43 + 6 = 15.43।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 15.43."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 15.43।"]}}, "maths-binomial-theorem_Q122": {"correctOption": 2, "explanation": {"en": "By Fermat's Little Theorem, 10^18 ≡ 1 (mod 19) ⇒ 10^1226 ≡ 10^2 ≡ 5 (mod 19).", "hi": "फर्मा प्रमेय से 10^1226 ≡ 5 (mod 19)।"}, "steps": {"en": ["Use 10^18 ≡ 1 (mod 19).", "Remainder = 5."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 5।"]}}, "maths-binomial-theorem_Q123": {"correctOption": 1, "explanation": {"en": "C(12, 4) = 495.", "hi": "C(12, 4) = 495।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(12,4) = 495."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 495।"]}}, "maths-binomial-theorem_Q124": {"correctOption": 0, "explanation": {"en": "Max = centre distance + radius = 14.87 + 6 = 20.87.", "hi": "अधिकतम = 14.87 + 6 = 20.87।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 20.87."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 20.87।"]}}, "maths-binomial-theorem_Q125": {"correctOption": 3, "explanation": {"en": "By Fermat's Little Theorem, 2^6 ≡ 1 (mod 7) ⇒ 2^268 ≡ 2^4 ≡ 2 (mod 7).", "hi": "फर्मा प्रमेय से 2^268 ≡ 2 (mod 7)।"}, "steps": {"en": ["Use 2^6 ≡ 1 (mod 7).", "Remainder = 2."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 2।"]}}, "maths-binomial-theorem_Q126": {"correctOption": 3, "explanation": {"en": "tan(5x)(1 − cos(5x))/x³ → 5·(5²/2) = 62.5.", "hi": "सीमा मान = 62.5।"}, "steps": {"en": ["Factor tan(kx)(1−cos(kx)).", "Result = 62.5."], "hi": ["मानक सीमा लगाएँ।", "उत्तर = 62.5।"]}}, "maths-binomial-theorem_Q127": {"correctOption": 1, "explanation": {"en": "Latus rectum = 4a = 84, focus = (21, 0).", "hi": "नाभिलंब = 84, नाभि = (21, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 84, focus = (21, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 84, (21, 0)।"]}}, "maths-binomial-theorem_Q128": {"correctOption": 0, "explanation": {"en": "C(7, 4) = 35.", "hi": "C(7, 4) = 35।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(7,4) = 35."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 35।"]}}, "maths-binomial-theorem_Q129": {"correctOption": 1, "explanation": {"en": "Max = centre distance + radius = 14.0 + 5 = 19.0.", "hi": "अधिकतम = 14.0 + 5 = 19.0।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 19.0."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 19.0।"]}}, "maths-binomial-theorem_Q130": {"correctOption": 0, "explanation": {"en": "By Fermat's Little Theorem, 3^6 ≡ 1 (mod 7) ⇒ 3^381 ≡ 3^3 ≡ 6 (mod 7).", "hi": "फर्मा प्रमेय से 3^381 ≡ 6 (mod 7)।"}, "steps": {"en": ["Use 3^6 ≡ 1 (mod 7).", "Remainder = 6."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 6।"]}}, "maths-binomial-theorem_Q131": {"correctOption": 1, "explanation": {"en": "C(7, 5) = 21.", "hi": "C(7, 5) = 21।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(7,5) = 21."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 21।"]}}, "maths-binomial-theorem_Q132": {"correctOption": 2, "explanation": {"en": "Max = centre distance + radius = 9.06 + 2 = 11.06.", "hi": "अधिकतम = 9.06 + 2 = 11.06।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 11.06."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 11.06।"]}}, "maths-binomial-theorem_Q133": {"correctOption": 1, "explanation": {"en": "By Fermat's Little Theorem, 4^6 ≡ 1 (mod 7) ⇒ 4^425 ≡ 4^5 ≡ 2 (mod 7).", "hi": "फर्मा प्रमेय से 4^425 ≡ 2 (mod 7)।"}, "steps": {"en": ["Use 4^6 ≡ 1 (mod 7).", "Remainder = 2."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 2।"]}}, "maths-binomial-theorem_Q134": {"correctOption": 0, "explanation": {"en": "Latus rectum = 4a = 52, focus = (13, 0).", "hi": "नाभिलंब = 52, नाभि = (13, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 52, focus = (13, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 52, (13, 0)।"]}}, "maths-binomial-theorem_Q135": {"correctOption": 2, "explanation": {"en": "Max = centre distance + radius = 16.55 + 2 = 18.55.", "hi": "अधिकतम = 16.55 + 2 = 18.55।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 18.55."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 18.55।"]}}, "maths-binomial-theorem_Q136": {"correctOption": 2, "explanation": {"en": "By Fermat's Little Theorem, 3^18 ≡ 1 (mod 19) ⇒ 3^645 ≡ 3^15 ≡ 12 (mod 19).", "hi": "फर्मा प्रमेय से 3^645 ≡ 12 (mod 19)।"}, "steps": {"en": ["Use 3^18 ≡ 1 (mod 19).", "Remainder = 12."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 12।"]}}, "maths-binomial-theorem_Q137": {"correctOption": 2, "explanation": {"en": "Latus rectum = 4a = 104, focus = (26, 0).", "hi": "नाभिलंब = 104, नाभि = (26, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 104, focus = (26, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 104, (26, 0)।"]}}, "maths-binomial-theorem_Q138": {"correctOption": 2, "explanation": {"en": "Max = centre distance + radius = 16.16 + 2 = 18.16.", "hi": "अधिकतम = 16.16 + 2 = 18.16।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 18.16."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 18.16।"]}}, "maths-binomial-theorem_Q139": {"correctOption": 1, "explanation": {"en": "By Fermat's Little Theorem, 2^6 ≡ 1 (mod 7) ⇒ 2^237 ≡ 2^3 ≡ 1 (mod 7).", "hi": "फर्मा प्रमेय से 2^237 ≡ 1 (mod 7)।"}, "steps": {"en": ["Use 2^6 ≡ 1 (mod 7).", "Remainder = 1."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 1।"]}}, "maths-binomial-theorem_Q140": {"correctOption": 0, "explanation": {"en": "tan(16x)(1 − cos(16x))/x³ → 16·(16²/2) = 2048.0.", "hi": "सीमा मान = 2048.0।"}, "steps": {"en": ["Factor tan(kx)(1−cos(kx)).", "Result = 2048.0."], "hi": ["मानक सीमा लगाएँ।", "उत्तर = 2048.0।"]}}, "maths-binomial-theorem_Q141": {"correctOption": 0, "explanation": {"en": "Latus rectum = 4a = 88, focus = (22, 0).", "hi": "नाभिलंब = 88, नाभि = (22, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 88, focus = (22, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 88, (22, 0)।"]}}, "maths-binomial-theorem_Q142": {"correctOption": 1, "explanation": {"en": "v_3(4^3−1) = v_3(3) + v_3(3) = 1 + 1 = 2.", "hi": "LTE से v_3 = 1 + 1 = 2।"}, "steps": {"en": ["Apply LTE for odd prime 3.", "v_p = 1 + 1 = 2."], "hi": ["LTE लगाएँ।", "उत्तर = 2।"]}}, "maths-binomial-theorem_Q143": {"correctOption": 3, "explanation": {"en": "Max = centre distance + radius = 11.05 + 6 = 17.05.", "hi": "अधिकतम = 11.05 + 6 = 17.05।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 17.05."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 17.05।"]}}, "maths-binomial-theorem_Q144": {"correctOption": 3, "explanation": {"en": "By Fermat's Little Theorem, 9^18 ≡ 1 (mod 19) ⇒ 9^661 ≡ 9^13 ≡ 6 (mod 19).", "hi": "फर्मा प्रमेय से 9^661 ≡ 6 (mod 19)।"}, "steps": {"en": ["Use 9^18 ≡ 1 (mod 19).", "Remainder = 6."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 6।"]}}, "maths-binomial-theorem_Q145": {"correctOption": 1, "explanation": {"en": "Latus rectum = 4a = 132, focus = (33, 0).", "hi": "नाभिलंब = 132, नाभि = (33, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 132, focus = (33, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 132, (33, 0)।"]}}, "maths-binomial-theorem_Q146": {"correctOption": 3, "explanation": {"en": "C(16, 6) = 8008.", "hi": "C(16, 6) = 8008।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(16,6) = 8008."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 8008।"]}}, "maths-binomial-theorem_Q147": {"correctOption": 2, "explanation": {"en": "Max = centre distance + radius = 5.39 + 2 = 7.39.", "hi": "अधिकतम = 5.39 + 2 = 7.39।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 7.39."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 7.39।"]}}, "maths-binomial-theorem_Q148": {"correctOption": 0, "explanation": {"en": "By Fermat's Little Theorem, 8^16 ≡ 1 (mod 17) ⇒ 8^668 ≡ 8^12 ≡ 16 (mod 17).", "hi": "फर्मा प्रमेय से 8^668 ≡ 16 (mod 17)।"}, "steps": {"en": ["Use 8^16 ≡ 1 (mod 17).", "Remainder = 16."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 16।"]}}, "maths-binomial-theorem_Q149": {"correctOption": 1, "explanation": {"en": "Latus rectum = 4a = 56, focus = (14, 0).", "hi": "नाभिलंब = 56, नाभि = (14, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 56, focus = (14, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 56, (14, 0)।"]}}, "maths-binomial-theorem_Q150": {"correctOption": 0, "explanation": {"en": "v_11(34^14641−1) = v_11(33) + v_11(14641) = 1 + 4 = 5.", "hi": "LTE से v_11 = 1 + 4 = 5।"}, "steps": {"en": ["Apply LTE for odd prime 11.", "v_p = 1 + 4 = 5."], "hi": ["LTE लगाएँ।", "उत्तर = 5।"]}}, "maths-binomial-theorem_Q151": {"correctOption": 1, "explanation": {"en": "C(14, 5) = 2002.", "hi": "C(14, 5) = 2002।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(14,5) = 2002."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 2002।"]}}, "maths-binomial-theorem_Q152": {"correctOption": 1, "explanation": {"en": "Max = centre distance + radius = 9.22 + 3 = 12.22.", "hi": "अधिकतम = 9.22 + 3 = 12.22।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 12.22."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 12.22।"]}}, "maths-binomial-theorem_Q153": {"correctOption": 1, "explanation": {"en": "By Fermat's Little Theorem, 6^18 ≡ 1 (mod 19) ⇒ 6^636 ≡ 6^6 ≡ 11 (mod 19).", "hi": "फर्मा प्रमेय से 6^636 ≡ 11 (mod 19)।"}, "steps": {"en": ["Use 6^18 ≡ 1 (mod 19).", "Remainder = 11."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 11।"]}}, "maths-binomial-theorem_Q154": {"correctOption": 1, "explanation": {"en": "tan(18x)(1 − cos(18x))/x³ → 18·(18²/2) = 2916.0.", "hi": "सीमा मान = 2916.0।"}, "steps": {"en": ["Factor tan(kx)(1−cos(kx)).", "Result = 2916.0."], "hi": ["मानक सीमा लगाएँ।", "उत्तर = 2916.0।"]}}, "maths-binomial-theorem_Q155": {"correctOption": 3, "explanation": {"en": "Latus rectum = 4a = 72, focus = (18, 0).", "hi": "नाभिलंब = 72, नाभि = (18, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 72, focus = (18, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 72, (18, 0)।"]}}, "maths-binomial-theorem_Q156": {"correctOption": 3, "explanation": {"en": "v_7(36^49−1) = v_7(35) + v_7(49) = 1 + 2 = 3.", "hi": "LTE से v_7 = 1 + 2 = 3।"}, "steps": {"en": ["Apply LTE for odd prime 7.", "v_p = 1 + 2 = 3."], "hi": ["LTE लगाएँ।", "उत्तर = 3।"]}}, "maths-binomial-theorem_Q157": {"correctOption": 1, "explanation": {"en": "C(8, 3) = 56.", "hi": "C(8, 3) = 56।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(8,3) = 56."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 56।"]}}, "maths-binomial-theorem_Q158": {"correctOption": 2, "explanation": {"en": "Max = centre distance + radius = 18.03 + 3 = 21.03.", "hi": "अधिकतम = 18.03 + 3 = 21.03।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 21.03."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 21.03।"]}}, "maths-binomial-theorem_Q159": {"correctOption": 1, "explanation": {"en": "By Fermat's Little Theorem, 4^18 ≡ 1 (mod 19) ⇒ 4^867 ≡ 4^3 ≡ 7 (mod 19).", "hi": "फर्मा प्रमेय से 4^867 ≡ 7 (mod 19)।"}, "steps": {"en": ["Use 4^18 ≡ 1 (mod 19).", "Remainder = 7."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 7।"]}}, "maths-binomial-theorem_Q160": {"correctOption": 2, "explanation": {"en": "C(8, 4) = 70.", "hi": "C(8, 4) = 70।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(8,4) = 70."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 70।"]}}, "maths-binomial-theorem_Q161": {"correctOption": 2, "explanation": {"en": "Max = centre distance + radius = 12.21 + 3 = 15.21.", "hi": "अधिकतम = 12.21 + 3 = 15.21।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 15.21."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 15.21।"]}}, "maths-binomial-theorem_Q162": {"correctOption": 2, "explanation": {"en": "By Fermat's Little Theorem, 5^10 ≡ 1 (mod 11) ⇒ 5^389 ≡ 5^9 ≡ 9 (mod 11).", "hi": "फर्मा प्रमेय से 5^389 ≡ 9 (mod 11)।"}, "steps": {"en": ["Use 5^10 ≡ 1 (mod 11).", "Remainder = 9."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 9।"]}}, "maths-binomial-theorem_Q163": {"correctOption": 2, "explanation": {"en": "tan(3x)(1 − cos(3x))/x³ → 3·(3²/2) = 13.5.", "hi": "सीमा मान = 13.5।"}, "steps": {"en": ["Factor tan(kx)(1−cos(kx)).", "Result = 13.5."], "hi": ["मानक सीमा लगाएँ।", "उत्तर = 13.5।"]}}, "maths-binomial-theorem_Q164": {"correctOption": 2, "explanation": {"en": "Latus rectum = 4a = 32, focus = (8, 0).", "hi": "नाभिलंब = 32, नाभि = (8, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 32, focus = (8, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 32, (8, 0)।"]}}, "maths-binomial-theorem_Q165": {"correctOption": 0, "explanation": {"en": "v_11(56^11−1) = v_11(55) + v_11(11) = 1 + 1 = 2.", "hi": "LTE से v_11 = 1 + 1 = 2।"}, "steps": {"en": ["Apply LTE for odd prime 11.", "v_p = 1 + 1 = 2."], "hi": ["LTE लगाएँ।", "उत्तर = 2।"]}}, "maths-binomial-theorem_Q166": {"correctOption": 2, "explanation": {"en": "C(10, 7) = 120.", "hi": "C(10, 7) = 120।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(10,7) = 120."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 120।"]}}, "maths-binomial-theorem_Q167": {"correctOption": 0, "explanation": {"en": "Max = centre distance + radius = 10.0 + 6 = 16.0.", "hi": "अधिकतम = 10.0 + 6 = 16.0।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 16.0."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 16.0।"]}}, "maths-binomial-theorem_Q168": {"correctOption": 0, "explanation": {"en": "By Fermat's Little Theorem, 16^18 ≡ 1 (mod 19) ⇒ 16^1343 ≡ 16^11 ≡ 9 (mod 19).", "hi": "फर्मा प्रमेय से 16^1343 ≡ 9 (mod 19)।"}, "steps": {"en": ["Use 16^18 ≡ 1 (mod 19).", "Remainder = 9."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 9।"]}}, "maths-binomial-theorem_Q169": {"correctOption": 3, "explanation": {"en": "C(18, 2) = 153.", "hi": "C(18, 2) = 153।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(18,2) = 153."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 153।"]}}, "maths-binomial-theorem_Q170": {"correctOption": 3, "explanation": {"en": "Max = centre distance + radius = 21.4 + 2 = 23.4.", "hi": "अधिकतम = 21.4 + 2 = 23.4।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 23.4."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 23.4।"]}}, "maths-binomial-theorem_Q171": {"correctOption": 0, "explanation": {"en": "By Fermat's Little Theorem, 5^6 ≡ 1 (mod 7) ⇒ 5^399 ≡ 5^3 ≡ 6 (mod 7).", "hi": "फर्मा प्रमेय से 5^399 ≡ 6 (mod 7)।"}, "steps": {"en": ["Use 5^6 ≡ 1 (mod 7).", "Remainder = 6."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 6।"]}}, "maths-binomial-theorem_Q172": {"correctOption": 1, "explanation": {"en": "tan(19x)(1 − cos(19x))/x³ → 19·(19²/2) = 3429.5.", "hi": "सीमा मान = 3429.5।"}, "steps": {"en": ["Factor tan(kx)(1−cos(kx)).", "Result = 3429.5."], "hi": ["मानक सीमा लगाएँ।", "उत्तर = 3429.5।"]}}, "maths-binomial-theorem_Q173": {"correctOption": 0, "explanation": {"en": "Latus rectum = 4a = 92, focus = (23, 0).", "hi": "नाभिलंब = 92, नाभि = (23, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 92, focus = (23, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 92, (23, 0)।"]}}, "maths-binomial-theorem_Q174": {"correctOption": 2, "explanation": {"en": "v_11(12^121−1) = v_11(11) + v_11(121) = 1 + 2 = 3.", "hi": "LTE से v_11 = 1 + 2 = 3।"}, "steps": {"en": ["Apply LTE for odd prime 11.", "v_p = 1 + 2 = 3."], "hi": ["LTE लगाएँ।", "उत्तर = 3।"]}}, "maths-binomial-theorem_Q175": {"correctOption": 2, "explanation": {"en": "C(13, 3) = 286.", "hi": "C(13, 3) = 286।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(13,3) = 286."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 286।"]}}, "maths-binomial-theorem_Q176": {"correctOption": 0, "explanation": {"en": "Max = centre distance + radius = 11.4 + 5 = 16.4.", "hi": "अधिकतम = 11.4 + 5 = 16.4।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 16.4."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 16.4।"]}}, "maths-binomial-theorem_Q177": {"correctOption": 0, "explanation": {"en": "By Fermat's Little Theorem, 5^12 ≡ 1 (mod 13) ⇒ 5^239 ≡ 5^11 ≡ 8 (mod 13).", "hi": "फर्मा प्रमेय से 5^239 ≡ 8 (mod 13)।"}, "steps": {"en": ["Use 5^12 ≡ 1 (mod 13).", "Remainder = 8."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 8।"]}}, "maths-binomial-theorem_Q178": {"correctOption": 1, "explanation": {"en": "Latus rectum = 4a = 124, focus = (31, 0).", "hi": "नाभिलंब = 124, नाभि = (31, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 124, focus = (31, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 124, (31, 0)।"]}}, "maths-binomial-theorem_Q179": {"correctOption": 1, "explanation": {"en": "C(9, 2) = 36.", "hi": "C(9, 2) = 36।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(9,2) = 36."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 36।"]}}, "maths-binomial-theorem_Q180": {"correctOption": 0, "explanation": {"en": "Max = centre distance + radius = 15.81 + 3 = 18.81.", "hi": "अधिकतम = 15.81 + 3 = 18.81।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 18.81."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 18.81।"]}}, "maths-binomial-theorem_Q181": {"correctOption": 0, "explanation": {"en": "By Fermat's Little Theorem, 7^10 ≡ 1 (mod 11) ⇒ 7^417 ≡ 7^7 ≡ 6 (mod 11).", "hi": "फर्मा प्रमेय से 7^417 ≡ 6 (mod 11)।"}, "steps": {"en": ["Use 7^10 ≡ 1 (mod 11).", "Remainder = 6."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 6।"]}}, "maths-binomial-theorem_Q182": {"correctOption": 2, "explanation": {"en": "Latus rectum = 4a = 100, focus = (25, 0).", "hi": "नाभिलंब = 100, नाभि = (25, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 100, focus = (25, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 100, (25, 0)।"]}}, "maths-binomial-theorem_Q183": {"correctOption": 2, "explanation": {"en": "C(11, 2) = 55.", "hi": "C(11, 2) = 55।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(11,2) = 55."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 55।"]}}, "maths-binomial-theorem_Q184": {"correctOption": 2, "explanation": {"en": "Max = centre distance + radius = 7.62 + 3 = 10.62.", "hi": "अधिकतम = 7.62 + 3 = 10.62।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 10.62."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 10.62।"]}}, "maths-binomial-theorem_Q185": {"correctOption": 0, "explanation": {"en": "By Fermat's Little Theorem, 5^6 ≡ 1 (mod 7) ⇒ 5^101 ≡ 5^5 ≡ 3 (mod 7).", "hi": "फर्मा प्रमेय से 5^101 ≡ 3 (mod 7)।"}, "steps": {"en": ["Use 5^6 ≡ 1 (mod 7).", "Remainder = 3."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 3।"]}}, "maths-binomial-theorem_Q186": {"correctOption": 2, "explanation": {"en": "v_5(21^25−1) = v_5(20) + v_5(25) = 1 + 2 = 3.", "hi": "LTE से v_5 = 1 + 2 = 3।"}, "steps": {"en": ["Apply LTE for odd prime 5.", "v_p = 1 + 2 = 3."], "hi": ["LTE लगाएँ।", "उत्तर = 3।"]}}, "maths-binomial-theorem_Q187": {"correctOption": 0, "explanation": {"en": "C(17, 7) = 19448.", "hi": "C(17, 7) = 19448।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(17,7) = 19448."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 19448।"]}}, "maths-binomial-theorem_Q188": {"correctOption": 2, "explanation": {"en": "Max = centre distance + radius = 11.7 + 4 = 15.7.", "hi": "अधिकतम = 11.7 + 4 = 15.7।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 15.7."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 15.7।"]}}, "maths-binomial-theorem_Q189": {"correctOption": 0, "explanation": {"en": "By Fermat's Little Theorem, 3^4 ≡ 1 (mod 5) ⇒ 3^182 ≡ 3^2 ≡ 4 (mod 5).", "hi": "फर्मा प्रमेय से 3^182 ≡ 4 (mod 5)।"}, "steps": {"en": ["Use 3^4 ≡ 1 (mod 5).", "Remainder = 4."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 4।"]}}, "maths-binomial-theorem_Q190": {"correctOption": 3, "explanation": {"en": "C(16, 3) = 560.", "hi": "C(16, 3) = 560।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(16,3) = 560."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 560।"]}}, "maths-binomial-theorem_Q191": {"correctOption": 1, "explanation": {"en": "Max = centre distance + radius = 4.47 + 2 = 6.47.", "hi": "अधिकतम = 4.47 + 2 = 6.47।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 6.47."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 6.47।"]}}, "maths-binomial-theorem_Q192": {"correctOption": 1, "explanation": {"en": "By Fermat's Little Theorem, 12^12 ≡ 1 (mod 13) ⇒ 12^176 ≡ 12^8 ≡ 1 (mod 13).", "hi": "फर्मा प्रमेय से 12^176 ≡ 1 (mod 13)।"}, "steps": {"en": ["Use 12^12 ≡ 1 (mod 13).", "Remainder = 1."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 1।"]}}, "maths-binomial-theorem_Q193": {"correctOption": 1, "explanation": {"en": "tan(25x)(1 − cos(25x))/x³ → 25·(25²/2) = 7812.5.", "hi": "सीमा मान = 7812.5।"}, "steps": {"en": ["Factor tan(kx)(1−cos(kx)).", "Result = 7812.5."], "hi": ["मानक सीमा लगाएँ।", "उत्तर = 7812.5।"]}}, "maths-binomial-theorem_Q194": {"correctOption": 0, "explanation": {"en": "v_7(15^2401−1) = v_7(14) + v_7(2401) = 1 + 4 = 5.", "hi": "LTE से v_7 = 1 + 4 = 5।"}, "steps": {"en": ["Apply LTE for odd prime 7.", "v_p = 1 + 4 = 5."], "hi": ["LTE लगाएँ।", "उत्तर = 5।"]}}, "maths-binomial-theorem_Q195": {"correctOption": 1, "explanation": {"en": "C(9, 5) = 126.", "hi": "C(9, 5) = 126।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(9,5) = 126."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 126।"]}}, "maths-binomial-theorem_Q196": {"correctOption": 1, "explanation": {"en": "Max = centre distance + radius = 19.1 + 5 = 24.1.", "hi": "अधिकतम = 19.1 + 5 = 24.1।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 24.1."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 24.1।"]}}, "maths-binomial-theorem_Q197": {"correctOption": 0, "explanation": {"en": "By Fermat's Little Theorem, 4^4 ≡ 1 (mod 5) ⇒ 4^117 ≡ 4^1 ≡ 4 (mod 5).", "hi": "फर्मा प्रमेय से 4^117 ≡ 4 (mod 5)।"}, "steps": {"en": ["Use 4^4 ≡ 1 (mod 5).", "Remainder = 4."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 4।"]}}, "maths-binomial-theorem_Q198": {"correctOption": 1, "explanation": {"en": "C(12, 5) = 792.", "hi": "C(12, 5) = 792।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(12,5) = 792."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 792।"]}}, "maths-binomial-theorem_Q199": {"correctOption": 1, "explanation": {"en": "Max = centre distance + radius = 20.62 + 2 = 22.62.", "hi": "अधिकतम = 20.62 + 2 = 22.62।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 22.62."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 22.62।"]}}, "maths-binomial-theorem_Q200": {"correctOption": 2, "explanation": {"en": "By Fermat's Little Theorem, 4^16 ≡ 1 (mod 17) ⇒ 4^1132 ≡ 4^12 ≡ 1 (mod 17).", "hi": "फर्मा प्रमेय से 4^1132 ≡ 1 (mod 17)।"}, "steps": {"en": ["Use 4^16 ≡ 1 (mod 17).", "Remainder = 1."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 1।"]}}, "maths-binomial-theorem_Q201": {"correctOption": 3, "explanation": {"en": "v_11(23^1331−1) = v_11(22) + v_11(1331) = 1 + 3 = 4.", "hi": "LTE से v_11 = 1 + 3 = 4।"}, "steps": {"en": ["Apply LTE for odd prime 11.", "v_p = 1 + 3 = 4."], "hi": ["LTE लगाएँ।", "उत्तर = 4।"]}}, "maths-binomial-theorem_Q202": {"correctOption": 3, "explanation": {"en": "C(15, 4) = 1365.", "hi": "C(15, 4) = 1365।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(15,4) = 1365."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 1365।"]}}, "maths-binomial-theorem_Q203": {"correctOption": 2, "explanation": {"en": "Max = centre distance + radius = 7.62 + 5 = 12.62.", "hi": "अधिकतम = 7.62 + 5 = 12.62।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 12.62."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 12.62।"]}}, "maths-binomial-theorem_Q204": {"correctOption": 0, "explanation": {"en": "By Fermat's Little Theorem, 7^12 ≡ 1 (mod 13) ⇒ 7^377 ≡ 7^5 ≡ 11 (mod 13).", "hi": "फर्मा प्रमेय से 7^377 ≡ 11 (mod 13)।"}, "steps": {"en": ["Use 7^12 ≡ 1 (mod 13).", "Remainder = 11."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 11।"]}}, "maths-binomial-theorem_Q205": {"correctOption": 0, "explanation": {"en": "v_5(21^625−1) = v_5(20) + v_5(625) = 1 + 4 = 5.", "hi": "LTE से v_5 = 1 + 4 = 5।"}, "steps": {"en": ["Apply LTE for odd prime 5.", "v_p = 1 + 4 = 5."], "hi": ["LTE लगाएँ।", "उत्तर = 5।"]}}, "maths-binomial-theorem_Q206": {"correctOption": 1, "explanation": {"en": "C(10, 2) = 45.", "hi": "C(10, 2) = 45।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(10,2) = 45."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 45।"]}}, "maths-binomial-theorem_Q207": {"correctOption": 0, "explanation": {"en": "Max = centre distance + radius = 11.7 + 3 = 14.7.", "hi": "अधिकतम = 11.7 + 3 = 14.7।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 14.7."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 14.7।"]}}, "maths-binomial-theorem_Q208": {"correctOption": 0, "explanation": {"en": "By Fermat's Little Theorem, 17^18 ≡ 1 (mod 19) ⇒ 17^960 ≡ 17^6 ≡ 7 (mod 19).", "hi": "फर्मा प्रमेय से 17^960 ≡ 7 (mod 19)।"}, "steps": {"en": ["Use 17^18 ≡ 1 (mod 19).", "Remainder = 7."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 7।"]}}, "maths-binomial-theorem_Q209": {"correctOption": 3, "explanation": {"en": "Max = centre distance + radius = 19.21 + 3 = 22.21.", "hi": "अधिकतम = 19.21 + 3 = 22.21।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 22.21."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 22.21।"]}}, "maths-binomial-theorem_Q210": {"correctOption": 1, "explanation": {"en": "By Fermat's Little Theorem, 5^16 ≡ 1 (mod 17) ⇒ 5^885 ≡ 5^5 ≡ 14 (mod 17).", "hi": "फर्मा प्रमेय से 5^885 ≡ 14 (mod 17)।"}, "steps": {"en": ["Use 5^16 ≡ 1 (mod 17).", "Remainder = 14."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 14।"]}}, "maths-binomial-theorem_Q211": {"correctOption": 2, "explanation": {"en": "Latus rectum = 4a = 36, focus = (9, 0).", "hi": "नाभिलंब = 36, नाभि = (9, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 36, focus = (9, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 36, (9, 0)।"]}}, "maths-binomial-theorem_Q212": {"correctOption": 1, "explanation": {"en": "Max = centre distance + radius = 10.44 + 3 = 13.44.", "hi": "अधिकतम = 10.44 + 3 = 13.44।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 13.44."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 13.44।"]}}, "maths-binomial-theorem_Q213": {"correctOption": 3, "explanation": {"en": "By Fermat's Little Theorem, 6^6 ≡ 1 (mod 7) ⇒ 6^461 ≡ 6^5 ≡ 6 (mod 7).", "hi": "फर्मा प्रमेय से 6^461 ≡ 6 (mod 7)।"}, "steps": {"en": ["Use 6^6 ≡ 1 (mod 7).", "Remainder = 6."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 6।"]}}, "maths-binomial-theorem_Q214": {"correctOption": 1, "explanation": {"en": "Max = centre distance + radius = 7.21 + 2 = 9.21.", "hi": "अधिकतम = 7.21 + 2 = 9.21।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 9.21."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 9.21।"]}}, "maths-binomial-theorem_Q215": {"correctOption": 2, "explanation": {"en": "By Fermat's Little Theorem, 2^6 ≡ 1 (mod 7) ⇒ 2^345 ≡ 2^3 ≡ 1 (mod 7).", "hi": "फर्मा प्रमेय से 2^345 ≡ 1 (mod 7)।"}, "steps": {"en": ["Use 2^6 ≡ 1 (mod 7).", "Remainder = 1."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 1।"]}}, "maths-binomial-theorem_Q216": {"correctOption": 1, "explanation": {"en": "v_7(22^2401−1) = v_7(21) + v_7(2401) = 1 + 4 = 5.", "hi": "LTE से v_7 = 1 + 4 = 5।"}, "steps": {"en": ["Apply LTE for odd prime 7.", "v_p = 1 + 4 = 5."], "hi": ["LTE लगाएँ।", "उत्तर = 5।"]}}, "maths-binomial-theorem_Q217": {"correctOption": 1, "explanation": {"en": "C(6, 3) = 20.", "hi": "C(6, 3) = 20।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(6,3) = 20."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 20।"]}}, "maths-binomial-theorem_Q218": {"correctOption": 2, "explanation": {"en": "Max = centre distance + radius = 11.18 + 2 = 13.18.", "hi": "अधिकतम = 11.18 + 2 = 13.18।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 13.18."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 13.18।"]}}, "maths-binomial-theorem_Q219": {"correctOption": 0, "explanation": {"en": "By Fermat's Little Theorem, 2^6 ≡ 1 (mod 7) ⇒ 2^379 ≡ 2^1 ≡ 2 (mod 7).", "hi": "फर्मा प्रमेय से 2^379 ≡ 2 (mod 7)।"}, "steps": {"en": ["Use 2^6 ≡ 1 (mod 7).", "Remainder = 2."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 2।"]}}, "maths-binomial-theorem_Q220": {"correctOption": 3, "explanation": {"en": "v_5(26^25−1) = v_5(25) + v_5(25) = 2 + 2 = 4.", "hi": "LTE से v_5 = 2 + 2 = 4।"}, "steps": {"en": ["Apply LTE for odd prime 5.", "v_p = 2 + 2 = 4."], "hi": ["LTE लगाएँ।", "उत्तर = 4।"]}}, "maths-binomial-theorem_Q221": {"correctOption": 0, "explanation": {"en": "C(13, 4) = 715.", "hi": "C(13, 4) = 715।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(13,4) = 715."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 715।"]}}, "maths-binomial-theorem_Q222": {"correctOption": 0, "explanation": {"en": "Max = centre distance + radius = 16.16 + 2 = 18.16.", "hi": "अधिकतम = 16.16 + 2 = 18.16।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 18.16."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 18.16।"]}}, "maths-binomial-theorem_Q223": {"correctOption": 2, "explanation": {"en": "By Fermat's Little Theorem, 2^10 ≡ 1 (mod 11) ⇒ 2^785 ≡ 2^5 ≡ 10 (mod 11).", "hi": "फर्मा प्रमेय से 2^785 ≡ 10 (mod 11)।"}, "steps": {"en": ["Use 2^10 ≡ 1 (mod 11).", "Remainder = 10."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 10।"]}}, "maths-binomial-theorem_Q224": {"correctOption": 3, "explanation": {"en": "C(17, 6) = 12376.", "hi": "C(17, 6) = 12376।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(17,6) = 12376."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 12376।"]}}, "maths-binomial-theorem_Q225": {"correctOption": 3, "explanation": {"en": "Max = centre distance + radius = 2.24 + 2 = 4.24.", "hi": "अधिकतम = 2.24 + 2 = 4.24।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 4.24."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 4.24।"]}}, "maths-binomial-theorem_Q226": {"correctOption": 3, "explanation": {"en": "By Fermat's Little Theorem, 10^10 ≡ 1 (mod 11) ⇒ 10^376 ≡ 10^6 ≡ 1 (mod 11).", "hi": "फर्मा प्रमेय से 10^376 ≡ 1 (mod 11)।"}, "steps": {"en": ["Use 10^10 ≡ 1 (mod 11).", "Remainder = 1."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 1।"]}}, "maths-binomial-theorem_Q227": {"correctOption": 1, "explanation": {"en": "Latus rectum = 4a = 12, focus = (3, 0).", "hi": "नाभिलंब = 12, नाभि = (3, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 12, focus = (3, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 12, (3, 0)।"]}}, "maths-binomial-theorem_Q228": {"correctOption": 2, "explanation": {"en": "Max = centre distance + radius = 17.12 + 5 = 22.12.", "hi": "अधिकतम = 17.12 + 5 = 22.12।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 22.12."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 22.12।"]}}, "maths-binomial-theorem_Q229": {"correctOption": 3, "explanation": {"en": "By Fermat's Little Theorem, 3^4 ≡ 1 (mod 5) ⇒ 3^23 ≡ 3^3 ≡ 2 (mod 5).", "hi": "फर्मा प्रमेय से 3^23 ≡ 2 (mod 5)।"}, "steps": {"en": ["Use 3^4 ≡ 1 (mod 5).", "Remainder = 2."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 2।"]}}, "maths-binomial-theorem_Q230": {"correctOption": 0, "explanation": {"en": "Max = centre distance + radius = 18.44 + 4 = 22.44.", "hi": "अधिकतम = 18.44 + 4 = 22.44।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 22.44."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 22.44।"]}}, "maths-binomial-theorem_Q231": {"correctOption": 1, "explanation": {"en": "By Fermat's Little Theorem, 18^18 ≡ 1 (mod 19) ⇒ 18^1305 ≡ 18^9 ≡ 18 (mod 19).", "hi": "फर्मा प्रमेय से 18^1305 ≡ 18 (mod 19)।"}, "steps": {"en": ["Use 18^18 ≡ 1 (mod 19).", "Remainder = 18."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 18।"]}}, "maths-binomial-theorem_Q232": {"correctOption": 0, "explanation": {"en": "v_3(16^27−1) = v_3(15) + v_3(27) = 1 + 3 = 4.", "hi": "LTE से v_3 = 1 + 3 = 4।"}, "steps": {"en": ["Apply LTE for odd prime 3.", "v_p = 1 + 3 = 4."], "hi": ["LTE लगाएँ।", "उत्तर = 4।"]}}, "maths-binomial-theorem_Q233": {"correctOption": 0, "explanation": {"en": "C(12, 2) = 66.", "hi": "C(12, 2) = 66।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(12,2) = 66."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 66।"]}}, "maths-binomial-theorem_Q234": {"correctOption": 2, "explanation": {"en": "Max = centre distance + radius = 21.26 + 4 = 25.26.", "hi": "अधिकतम = 21.26 + 4 = 25.26।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 25.26."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 25.26।"]}}, "maths-binomial-theorem_Q235": {"correctOption": 0, "explanation": {"en": "By Fermat's Little Theorem, 7^12 ≡ 1 (mod 13) ⇒ 7^271 ≡ 7^7 ≡ 6 (mod 13).", "hi": "फर्मा प्रमेय से 7^271 ≡ 6 (mod 13)।"}, "steps": {"en": ["Use 7^12 ≡ 1 (mod 13).", "Remainder = 6."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 6।"]}}, "maths-binomial-theorem_Q236": {"correctOption": 2, "explanation": {"en": "C(15, 6) = 5005.", "hi": "C(15, 6) = 5005।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(15,6) = 5005."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 5005।"]}}, "maths-binomial-theorem_Q237": {"correctOption": 0, "explanation": {"en": "Max = centre distance + radius = 23.77 + 2 = 25.77.", "hi": "अधिकतम = 23.77 + 2 = 25.77।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 25.77."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 25.77।"]}}, "maths-binomial-theorem_Q238": {"correctOption": 1, "explanation": {"en": "By Fermat's Little Theorem, 5^12 ≡ 1 (mod 13) ⇒ 5^723 ≡ 5^3 ≡ 8 (mod 13).", "hi": "फर्मा प्रमेय से 5^723 ≡ 8 (mod 13)।"}, "steps": {"en": ["Use 5^12 ≡ 1 (mod 13).", "Remainder = 8."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 8।"]}}, "maths-binomial-theorem_Q239": {"correctOption": 0, "explanation": {"en": "v_5(26^5−1) = v_5(25) + v_5(5) = 2 + 1 = 3.", "hi": "LTE से v_5 = 2 + 1 = 3।"}, "steps": {"en": ["Apply LTE for odd prime 5.", "v_p = 2 + 1 = 3."], "hi": ["LTE लगाएँ।", "उत्तर = 3।"]}}, "maths-binomial-theorem_Q240": {"correctOption": 1, "explanation": {"en": "Max = centre distance + radius = 21.02 + 2 = 23.02.", "hi": "अधिकतम = 21.02 + 2 = 23.02।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 23.02."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 23.02।"]}}, "maths-binomial-theorem_Q241": {"correctOption": 3, "explanation": {"en": "By Fermat's Little Theorem, 6^12 ≡ 1 (mod 13) ⇒ 6^101 ≡ 6^5 ≡ 2 (mod 13).", "hi": "फर्मा प्रमेय से 6^101 ≡ 2 (mod 13)।"}, "steps": {"en": ["Use 6^12 ≡ 1 (mod 13).", "Remainder = 2."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 2।"]}}, "maths-binomial-theorem_Q242": {"correctOption": 0, "explanation": {"en": "v_3(16^3−1) = v_3(15) + v_3(3) = 1 + 1 = 2.", "hi": "LTE से v_3 = 1 + 1 = 2।"}, "steps": {"en": ["Apply LTE for odd prime 3.", "v_p = 1 + 1 = 2."], "hi": ["LTE लगाएँ।", "उत्तर = 2।"]}}, "maths-binomial-theorem_Q243": {"correctOption": 2, "explanation": {"en": "Max = centre distance + radius = 24.76 + 3 = 27.76.", "hi": "अधिकतम = 24.76 + 3 = 27.76।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 27.76."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 27.76।"]}}, "maths-binomial-theorem_Q244": {"correctOption": 2, "explanation": {"en": "By Fermat's Little Theorem, 2^4 ≡ 1 (mod 5) ⇒ 2^243 ≡ 2^3 ≡ 3 (mod 5).", "hi": "फर्मा प्रमेय से 2^243 ≡ 3 (mod 5)।"}, "steps": {"en": ["Use 2^4 ≡ 1 (mod 5).", "Remainder = 3."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 3।"]}}, "maths-binomial-theorem_Q245": {"correctOption": 1, "explanation": {"en": "v_5(16^5−1) = v_5(15) + v_5(5) = 1 + 1 = 2.", "hi": "LTE से v_5 = 1 + 1 = 2।"}, "steps": {"en": ["Apply LTE for odd prime 5.", "v_p = 1 + 1 = 2."], "hi": ["LTE लगाएँ।", "उत्तर = 2।"]}}, "maths-binomial-theorem_Q246": {"correctOption": 2, "explanation": {"en": "C(8, 6) = 28.", "hi": "C(8, 6) = 28।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(8,6) = 28."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 28।"]}}, "maths-binomial-theorem_Q247": {"correctOption": 1, "explanation": {"en": "Max = centre distance + radius = 12.17 + 1 = 13.17.", "hi": "अधिकतम = 12.17 + 1 = 13.17।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 13.17."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 13.17।"]}}, "maths-binomial-theorem_Q248": {"correctOption": 1, "explanation": {"en": "By Fermat's Little Theorem, 2^4 ≡ 1 (mod 5) ⇒ 2^95 ≡ 2^3 ≡ 3 (mod 5).", "hi": "फर्मा प्रमेय से 2^95 ≡ 3 (mod 5)।"}, "steps": {"en": ["Use 2^4 ≡ 1 (mod 5).", "Remainder = 3."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 3।"]}}, "maths-binomial-theorem_Q249": {"correctOption": 0, "explanation": {"en": "Latus rectum = 4a = 64, focus = (16, 0).", "hi": "नाभिलंब = 64, नाभि = (16, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 64, focus = (16, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 64, (16, 0)।"]}}, "maths-binomial-theorem_Q250": {"correctOption": 0, "explanation": {"en": "v_5(21^125−1) = v_5(20) + v_5(125) = 1 + 3 = 4.", "hi": "LTE से v_5 = 1 + 3 = 4।"}, "steps": {"en": ["Apply LTE for odd prime 5.", "v_p = 1 + 3 = 4."], "hi": ["LTE लगाएँ।", "उत्तर = 4।"]}}, "maths-binomial-theorem_Q251": {"correctOption": 0, "explanation": {"en": "Max = centre distance + radius = 10.82 + 6 = 16.82.", "hi": "अधिकतम = 10.82 + 6 = 16.82।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 16.82."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 16.82।"]}}, "maths-binomial-theorem_Q252": {"correctOption": 0, "explanation": {"en": "By Fermat's Little Theorem, 10^16 ≡ 1 (mod 17) ⇒ 10^1009 ≡ 10^1 ≡ 10 (mod 17).", "hi": "फर्मा प्रमेय से 10^1009 ≡ 10 (mod 17)।"}, "steps": {"en": ["Use 10^16 ≡ 1 (mod 17).", "Remainder = 10."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 10।"]}}, "maths-binomial-theorem_Q253": {"correctOption": 0, "explanation": {"en": "Latus rectum = 4a = 144, focus = (36, 0).", "hi": "नाभिलंब = 144, नाभि = (36, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 144, focus = (36, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 144, (36, 0)।"]}}, "maths-binomial-theorem_Q254": {"correctOption": 1, "explanation": {"en": "Max = centre distance + radius = 19.42 + 6 = 25.42.", "hi": "अधिकतम = 19.42 + 6 = 25.42।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 25.42."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 25.42।"]}}, "maths-binomial-theorem_Q255": {"correctOption": 2, "explanation": {"en": "By Fermat's Little Theorem, 2^10 ≡ 1 (mod 11) ⇒ 2^88 ≡ 2^8 ≡ 3 (mod 11).", "hi": "फर्मा प्रमेय से 2^88 ≡ 3 (mod 11)।"}, "steps": {"en": ["Use 2^10 ≡ 1 (mod 11).", "Remainder = 3."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 3।"]}}, "maths-binomial-theorem_Q256": {"correctOption": 1, "explanation": {"en": "v_3(13^9−1) = v_3(12) + v_3(9) = 1 + 2 = 3.", "hi": "LTE से v_3 = 1 + 2 = 3।"}, "steps": {"en": ["Apply LTE for odd prime 3.", "v_p = 1 + 2 = 3."], "hi": ["LTE लगाएँ।", "उत्तर = 3।"]}}, "maths-binomial-theorem_Q257": {"correctOption": 3, "explanation": {"en": "Max = centre distance + radius = 8.6 + 2 = 10.6.", "hi": "अधिकतम = 8.6 + 2 = 10.6।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 10.6."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 10.6।"]}}, "maths-binomial-theorem_Q258": {"correctOption": 1, "explanation": {"en": "By Fermat's Little Theorem, 9^16 ≡ 1 (mod 17) ⇒ 9^606 ≡ 9^14 ≡ 4 (mod 17).", "hi": "फर्मा प्रमेय से 9^606 ≡ 4 (mod 17)।"}, "steps": {"en": ["Use 9^16 ≡ 1 (mod 17).", "Remainder = 4."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 4।"]}}, "maths-binomial-theorem_Q259": {"correctOption": 1, "explanation": {"en": "tan(15x)(1 − cos(15x))/x³ → 15·(15²/2) = 1687.5.", "hi": "सीमा मान = 1687.5।"}, "steps": {"en": ["Factor tan(kx)(1−cos(kx)).", "Result = 1687.5."], "hi": ["मानक सीमा लगाएँ।", "उत्तर = 1687.5।"]}}, "maths-binomial-theorem_Q260": {"correctOption": 2, "explanation": {"en": "v_7(15^343−1) = v_7(14) + v_7(343) = 1 + 3 = 4.", "hi": "LTE से v_7 = 1 + 3 = 4।"}, "steps": {"en": ["Apply LTE for odd prime 7.", "v_p = 1 + 3 = 4."], "hi": ["LTE लगाएँ।", "उत्तर = 4।"]}}, "maths-binomial-theorem_Q261": {"correctOption": 2, "explanation": {"en": "C(6, 2) = 15.", "hi": "C(6, 2) = 15।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(6,2) = 15."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 15।"]}}, "maths-binomial-theorem_Q262": {"correctOption": 1, "explanation": {"en": "Max = centre distance + radius = 3.61 + 5 = 8.61.", "hi": "अधिकतम = 3.61 + 5 = 8.61।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 8.61."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 8.61।"]}}, "maths-binomial-theorem_Q263": {"correctOption": 0, "explanation": {"en": "By Fermat's Little Theorem, 4^12 ≡ 1 (mod 13) ⇒ 4^554 ≡ 4^2 ≡ 3 (mod 13).", "hi": "फर्मा प्रमेय से 4^554 ≡ 3 (mod 13)।"}, "steps": {"en": ["Use 4^12 ≡ 1 (mod 13).", "Remainder = 3."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 3।"]}}, "maths-binomial-theorem_Q264": {"correctOption": 0, "explanation": {"en": "Latus rectum = 4a = 44, focus = (11, 0).", "hi": "नाभिलंब = 44, नाभि = (11, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 44, focus = (11, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 44, (11, 0)।"]}}, "maths-binomial-theorem_Q265": {"correctOption": 1, "explanation": {"en": "v_5(16^25−1) = v_5(15) + v_5(25) = 1 + 2 = 3.", "hi": "LTE से v_5 = 1 + 2 = 3।"}, "steps": {"en": ["Apply LTE for odd prime 5.", "v_p = 1 + 2 = 3."], "hi": ["LTE लगाएँ।", "उत्तर = 3।"]}}, "maths-binomial-theorem_Q266": {"correctOption": 2, "explanation": {"en": "Max = centre distance + radius = 13.93 + 3 = 16.93.", "hi": "अधिकतम = 13.93 + 3 = 16.93।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 16.93."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 16.93।"]}}, "maths-binomial-theorem_Q267": {"correctOption": 2, "explanation": {"en": "By Fermat's Little Theorem, 2^4 ≡ 1 (mod 5) ⇒ 2^311 ≡ 2^3 ≡ 3 (mod 5).", "hi": "फर्मा प्रमेय से 2^311 ≡ 3 (mod 5)।"}, "steps": {"en": ["Use 2^4 ≡ 1 (mod 5).", "Remainder = 3."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 3।"]}}, "maths-binomial-theorem_Q268": {"correctOption": 2, "explanation": {"en": "v_11(34^11−1) = v_11(33) + v_11(11) = 1 + 1 = 2.", "hi": "LTE से v_11 = 1 + 1 = 2।"}, "steps": {"en": ["Apply LTE for odd prime 11.", "v_p = 1 + 1 = 2."], "hi": ["LTE लगाएँ।", "उत्तर = 2।"]}}, "maths-binomial-theorem_Q269": {"correctOption": 1, "explanation": {"en": "Max = centre distance + radius = 8.94 + 6 = 14.94.", "hi": "अधिकतम = 8.94 + 6 = 14.94।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 14.94."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 14.94।"]}}, "maths-binomial-theorem_Q270": {"correctOption": 0, "explanation": {"en": "By Fermat's Little Theorem, 10^12 ≡ 1 (mod 13) ⇒ 10^871 ≡ 10^7 ≡ 10 (mod 13).", "hi": "फर्मा प्रमेय से 10^871 ≡ 10 (mod 13)।"}, "steps": {"en": ["Use 10^12 ≡ 1 (mod 13).", "Remainder = 10."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 10।"]}}, "maths-binomial-theorem_Q271": {"correctOption": 3, "explanation": {"en": "Max = centre distance + radius = 7.81 + 6 = 13.81.", "hi": "अधिकतम = 7.81 + 6 = 13.81।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 13.81."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 13.81।"]}}, "maths-binomial-theorem_Q272": {"correctOption": 1, "explanation": {"en": "By Fermat's Little Theorem, 9^16 ≡ 1 (mod 17) ⇒ 9^1128 ≡ 9^8 ≡ 1 (mod 17).", "hi": "फर्मा प्रमेय से 9^1128 ≡ 1 (mod 17)।"}, "steps": {"en": ["Use 9^16 ≡ 1 (mod 17).", "Remainder = 1."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 1।"]}}, "maths-binomial-theorem_Q273": {"correctOption": 2, "explanation": {"en": "C(10, 6) = 210.", "hi": "C(10, 6) = 210।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(10,6) = 210."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 210।"]}}, "maths-binomial-theorem_Q274": {"correctOption": 1, "explanation": {"en": "Max = centre distance + radius = 9.22 + 4 = 13.22.", "hi": "अधिकतम = 9.22 + 4 = 13.22।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 13.22."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 13.22।"]}}, "maths-binomial-theorem_Q275": {"correctOption": 0, "explanation": {"en": "By Fermat's Little Theorem, 6^6 ≡ 1 (mod 7) ⇒ 6^185 ≡ 6^5 ≡ 6 (mod 7).", "hi": "फर्मा प्रमेय से 6^185 ≡ 6 (mod 7)।"}, "steps": {"en": ["Use 6^6 ≡ 1 (mod 7).", "Remainder = 6."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 6।"]}}, "maths-binomial-theorem_Q276": {"correctOption": 0, "explanation": {"en": "Max = centre distance + radius = 20.52 + 3 = 23.52.", "hi": "अधिकतम = 20.52 + 3 = 23.52।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 23.52."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 23.52।"]}}, "maths-binomial-theorem_Q277": {"correctOption": 3, "explanation": {"en": "By Fermat's Little Theorem, 5^12 ≡ 1 (mod 13) ⇒ 5^635 ≡ 5^11 ≡ 8 (mod 13).", "hi": "फर्मा प्रमेय से 5^635 ≡ 8 (mod 13)।"}, "steps": {"en": ["Use 5^12 ≡ 1 (mod 13).", "Remainder = 8."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 8।"]}}, "maths-binomial-theorem_Q278": {"correctOption": 0, "explanation": {"en": "C(18, 6) = 18564.", "hi": "C(18, 6) = 18564।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(18,6) = 18564."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 18564।"]}}, "maths-binomial-theorem_Q279": {"correctOption": 2, "explanation": {"en": "Max = centre distance + radius = 15.23 + 2 = 17.23.", "hi": "अधिकतम = 15.23 + 2 = 17.23।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 17.23."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 17.23।"]}}, "maths-binomial-theorem_Q280": {"correctOption": 0, "explanation": {"en": "By Fermat's Little Theorem, 3^6 ≡ 1 (mod 7) ⇒ 3^479 ≡ 3^5 ≡ 5 (mod 7).", "hi": "फर्मा प्रमेय से 3^479 ≡ 5 (mod 7)।"}, "steps": {"en": ["Use 3^6 ≡ 1 (mod 7).", "Remainder = 5."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 5।"]}}, "maths-binomial-theorem_Q281": {"correctOption": 2, "explanation": {"en": "v_5(11^5−1) = v_5(10) + v_5(5) = 1 + 1 = 2.", "hi": "LTE से v_5 = 1 + 1 = 2।"}, "steps": {"en": ["Apply LTE for odd prime 5.", "v_p = 1 + 1 = 2."], "hi": ["LTE लगाएँ।", "उत्तर = 2।"]}}, "maths-binomial-theorem_Q282": {"correctOption": 1, "explanation": {"en": "C(14, 6) = 3003.", "hi": "C(14, 6) = 3003।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(14,6) = 3003."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 3003।"]}}, "maths-binomial-theorem_Q283": {"correctOption": 0, "explanation": {"en": "Max = centre distance + radius = 9.06 + 5 = 14.06.", "hi": "अधिकतम = 9.06 + 5 = 14.06।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 14.06."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 14.06।"]}}, "maths-binomial-theorem_Q284": {"correctOption": 2, "explanation": {"en": "By Fermat's Little Theorem, 2^4 ≡ 1 (mod 5) ⇒ 2^129 ≡ 2^1 ≡ 2 (mod 5).", "hi": "फर्मा प्रमेय से 2^129 ≡ 2 (mod 5)।"}, "steps": {"en": ["Use 2^4 ≡ 1 (mod 5).", "Remainder = 2."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 2।"]}}, "maths-binomial-theorem_Q285": {"correctOption": 3, "explanation": {"en": "v_5(16^125−1) = v_5(15) + v_5(125) = 1 + 3 = 4.", "hi": "LTE से v_5 = 1 + 3 = 4।"}, "steps": {"en": ["Apply LTE for odd prime 5.", "v_p = 1 + 3 = 4."], "hi": ["LTE लगाएँ।", "उत्तर = 4।"]}}, "maths-binomial-theorem_Q286": {"correctOption": 1, "explanation": {"en": "Max = centre distance + radius = 14.14 + 5 = 19.14.", "hi": "अधिकतम = 14.14 + 5 = 19.14।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 19.14."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 19.14।"]}}, "maths-binomial-theorem_Q287": {"correctOption": 1, "explanation": {"en": "By Fermat's Little Theorem, 5^10 ≡ 1 (mod 11) ⇒ 5^722 ≡ 5^2 ≡ 3 (mod 11).", "hi": "फर्मा प्रमेय से 5^722 ≡ 3 (mod 11)।"}, "steps": {"en": ["Use 5^10 ≡ 1 (mod 11).", "Remainder = 3."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 3।"]}}, "maths-binomial-theorem_Q288": {"correctOption": 2, "explanation": {"en": "Latus rectum = 4a = 164, focus = (41, 0).", "hi": "नाभिलंब = 164, नाभि = (41, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 164, focus = (41, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 164, (41, 0)।"]}}, "maths-binomial-theorem_Q289": {"correctOption": 0, "explanation": {"en": "Max = centre distance + radius = 8.6 + 5 = 13.6.", "hi": "अधिकतम = 8.6 + 5 = 13.6।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 13.6."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 13.6।"]}}, "maths-binomial-theorem_Q290": {"correctOption": 1, "explanation": {"en": "By Fermat's Little Theorem, 8^10 ≡ 1 (mod 11) ⇒ 8^549 ≡ 8^9 ≡ 7 (mod 11).", "hi": "फर्मा प्रमेय से 8^549 ≡ 7 (mod 11)।"}, "steps": {"en": ["Use 8^10 ≡ 1 (mod 11).", "Remainder = 7."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 7।"]}}, "maths-binomial-theorem_Q291": {"correctOption": 1, "explanation": {"en": "v_3(16^9−1) = v_3(15) + v_3(9) = 1 + 2 = 3.", "hi": "LTE से v_3 = 1 + 2 = 3।"}, "steps": {"en": ["Apply LTE for odd prime 3.", "v_p = 1 + 2 = 3."], "hi": ["LTE लगाएँ।", "उत्तर = 3।"]}}, "maths-binomial-theorem_Q292": {"correctOption": 0, "explanation": {"en": "Max = centre distance + radius = 12.65 + 1 = 13.65.", "hi": "अधिकतम = 12.65 + 1 = 13.65।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 13.65."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 13.65।"]}}, "maths-binomial-theorem_Q293": {"correctOption": 0, "explanation": {"en": "By Fermat's Little Theorem, 4^4 ≡ 1 (mod 5) ⇒ 4^281 ≡ 4^1 ≡ 4 (mod 5).", "hi": "फर्मा प्रमेय से 4^281 ≡ 4 (mod 5)।"}, "steps": {"en": ["Use 4^4 ≡ 1 (mod 5).", "Remainder = 4."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 4।"]}}, "maths-binomial-theorem_Q294": {"correctOption": 2, "explanation": {"en": "C(14, 2) = 91.", "hi": "C(14, 2) = 91।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(14,2) = 91."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 91।"]}}, "maths-binomial-theorem_Q295": {"correctOption": 2, "explanation": {"en": "Max = centre distance + radius = 9.22 + 5 = 14.22.", "hi": "अधिकतम = 9.22 + 5 = 14.22।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 14.22."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 14.22।"]}}, "maths-binomial-theorem_Q296": {"correctOption": 2, "explanation": {"en": "By Fermat's Little Theorem, 3^10 ≡ 1 (mod 11) ⇒ 3^466 ≡ 3^6 ≡ 3 (mod 11).", "hi": "फर्मा प्रमेय से 3^466 ≡ 3 (mod 11)।"}, "steps": {"en": ["Use 3^10 ≡ 1 (mod 11).", "Remainder = 3."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 3।"]}}, "maths-binomial-theorem_Q297": {"correctOption": 0, "explanation": {"en": "v_5(21^5−1) = v_5(20) + v_5(5) = 1 + 1 = 2.", "hi": "LTE से v_5 = 1 + 1 = 2।"}, "steps": {"en": ["Apply LTE for odd prime 5.", "v_p = 1 + 1 = 2."], "hi": ["LTE लगाएँ।", "उत्तर = 2।"]}}, "maths-binomial-theorem_Q298": {"correctOption": 1, "explanation": {"en": "Max = centre distance + radius = 11.0 + 5 = 16.0.", "hi": "अधिकतम = 11.0 + 5 = 16.0।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 16.0."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 16.0।"]}}, "maths-binomial-theorem_Q299": {"correctOption": 2, "explanation": {"en": "By Fermat's Little Theorem, 2^4 ≡ 1 (mod 5) ⇒ 2^186 ≡ 2^2 ≡ 4 (mod 5).", "hi": "फर्मा प्रमेय से 2^186 ≡ 4 (mod 5)।"}, "steps": {"en": ["Use 2^4 ≡ 1 (mod 5).", "Remainder = 4."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 4।"]}}, "maths-binomial-theorem_Q300": {"correctOption": 2, "explanation": {"en": "v_11(12^14641−1) = v_11(11) + v_11(14641) = 1 + 4 = 5.", "hi": "LTE से v_11 = 1 + 4 = 5।"}, "steps": {"en": ["Apply LTE for odd prime 11.", "v_p = 1 + 4 = 5."], "hi": ["LTE लगाएँ।", "उत्तर = 5।"]}}}};})(window);
+(function(w){
+  w.VENU_CHAPTER_MOCK_BANKS = w.VENU_CHAPTER_MOCK_BANKS || {};
+  w.VENU_CHAPTER_MOCK_BANKS["maths-binomial-theorem"] = {
+  "questions": [
+    {
+      "id": "maths-binomial-theorem_Q001",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Find the term independent of x in the expansion of (x² + 1/x)^6.",
+        "hi": "(x² + 1/x)^6 के प्रसार में x से स्वतंत्र पद ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "21",
+          "hi": "21"
+        },
+        {
+          "en": "15",
+          "hi": "15"
+        },
+        {
+          "en": "64",
+          "hi": "64"
+        },
+        {
+          "en": "20",
+          "hi": "20"
+        }
+      ]
+    },
+    {
+      "id": "maths-binomial-theorem_Q002",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Find the sum of the binomial coefficients C(5, 0) + C(5, 2) + C(5, 4) + ... (even indices).",
+        "hi": "द्विपद गुणांकों C(5, 0) + C(5, 2) + C(5, 4) + ... (सम सूचकांक) का योग ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "8",
+          "hi": "8"
+        },
+        {
+          "en": "31",
+          "hi": "31"
+        },
+        {
+          "en": "32",
+          "hi": "32"
+        },
+        {
+          "en": "16",
+          "hi": "16"
+        }
+      ]
+    },
+    {
+      "id": "maths-binomial-theorem_Q003",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Find the sum of all coefficients in (2 + 1x + 2x^2)^9.",
+        "hi": "(2 + 1x + 2x^2)^9 में सभी गुणांकों का योग ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "1953125",
+          "hi": "1953125"
+        },
+        {
+          "en": "1953135",
+          "hi": "1953135"
+        },
+        {
+          "en": "976562",
+          "hi": "976562"
+        },
+        {
+          "en": "3906250",
+          "hi": "3906250"
+        }
+      ]
+    },
+    {
+      "id": "maths-binomial-theorem_Q004",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Determine the coefficient sum of (2 + 2x + 1x^2)^10.",
+        "hi": "(2 + 2x + 1x^2)^10 के गुणांकों का योग निर्धारित कीजिए।"
+      },
+      "options": [
+        {
+          "en": "19531250",
+          "hi": "19531250"
+        },
+        {
+          "en": "9765625",
+          "hi": "9765625"
+        },
+        {
+          "en": "9765635",
+          "hi": "9765635"
+        },
+        {
+          "en": "4882812",
+          "hi": "4882812"
+        }
+      ]
+    },
+    {
+      "id": "maths-binomial-theorem_Q005",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Compute the total coefficient sum in (1 + 2x + 3x^2)^8.",
+        "hi": "(1 + 2x + 3x^2)^8 में कुल गुणांक योग की गणना कीजिए।"
+      },
+      "options": [
+        {
+          "en": "839808",
+          "hi": "839808"
+        },
+        {
+          "en": "3359232",
+          "hi": "3359232"
+        },
+        {
+          "en": "1679616",
+          "hi": "1679616"
+        },
+        {
+          "en": "1679626",
+          "hi": "1679626"
+        }
+      ]
+    },
+    {
+      "id": "maths-binomial-theorem_Q006",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "What is Σ_{r=0}^{23} C(23, r)?",
+        "hi": "Σ_{r=0}^{23} C(23, r) का मान क्या है?"
+      },
+      "options": [
+        {
+          "en": "8388618",
+          "hi": "8388618"
+        },
+        {
+          "en": "4194304",
+          "hi": "4194304"
+        },
+        {
+          "en": "16777216",
+          "hi": "16777216"
+        },
+        {
+          "en": "8388608",
+          "hi": "8388608"
+        }
+      ]
+    },
+    {
+      "id": "maths-binomial-theorem_Q007",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Find Σ_{r=0}^{22} C(22, r).",
+        "hi": "Σ_{r=0}^{22} C(22, r) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "4194304",
+          "hi": "4194304"
+        },
+        {
+          "en": "4194314",
+          "hi": "4194314"
+        },
+        {
+          "en": "2097152",
+          "hi": "2097152"
+        },
+        {
+          "en": "8388608",
+          "hi": "8388608"
+        }
+      ]
+    },
+    {
+      "id": "maths-binomial-theorem_Q008",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Compute Σ_{r=0}^{20} C(20, r).",
+        "hi": "Σ_{r=0}^{20} C(20, r) की गणना कीजिए।"
+      },
+      "options": [
+        {
+          "en": "2097152",
+          "hi": "2097152"
+        },
+        {
+          "en": "1048576",
+          "hi": "1048576"
+        },
+        {
+          "en": "1048586",
+          "hi": "1048586"
+        },
+        {
+          "en": "524288",
+          "hi": "524288"
+        }
+      ]
+    },
+    {
+      "id": "maths-binomial-theorem_Q009",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Constant term of two-term sum power (2 + 1x)^4:",
+        "hi": "द्विपद योग घात (2 + 1x)^4 का अचर पद:"
+      },
+      "options": [
+        {
+          "en": "14",
+          "hi": "14"
+        },
+        {
+          "en": "21",
+          "hi": "21"
+        },
+        {
+          "en": "16",
+          "hi": "16"
+        },
+        {
+          "en": "17",
+          "hi": "17"
+        }
+      ]
+    },
+    {
+      "id": "maths-binomial-theorem_Q010",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Linear x-coefficient of two-term sum power (3 + 2x)^6:",
+        "hi": "द्विपद योग घात (3 + 2x)^6 में x का गुणांक:"
+      },
+      "options": [
+        {
+          "en": "2917",
+          "hi": "2917"
+        },
+        {
+          "en": "2914",
+          "hi": "2914"
+        },
+        {
+          "en": "2921",
+          "hi": "2921"
+        },
+        {
+          "en": "2916",
+          "hi": "2916"
+        }
+      ]
+    },
+    {
+      "id": "maths-binomial-theorem_Q011",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Quadratic x^2-coefficient of two-term sum power (4 + 3x)^4:",
+        "hi": "द्विपद योग घात (4 + 3x)^4 में x^2 का गुणांक:"
+      },
+      "options": [
+        {
+          "en": "864",
+          "hi": "864"
+        },
+        {
+          "en": "865",
+          "hi": "865"
+        },
+        {
+          "en": "862",
+          "hi": "862"
+        },
+        {
+          "en": "869",
+          "hi": "869"
+        }
+      ]
+    },
+    {
+      "id": "maths-binomial-theorem_Q012",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Value at x=1 for two-term sum power (2 + 1x)^6:",
+        "hi": "x=1 पर द्विपद योग घात (2 + 1x)^6 का मान:"
+      },
+      "options": [
+        {
+          "en": "734",
+          "hi": "734"
+        },
+        {
+          "en": "729",
+          "hi": "729"
+        },
+        {
+          "en": "730",
+          "hi": "730"
+        },
+        {
+          "en": "727",
+          "hi": "727"
+        }
+      ]
+    },
+    {
+      "id": "maths-binomial-theorem_Q013",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Even-power coefficient sum of two-term sum power (4 + 3x)^6:",
+        "hi": "द्विपद योग घात (4 + 3x)^6 के सम-घात गुणांकों का योग:"
+      },
+      "options": [
+        {
+          "en": "58823",
+          "hi": "58823"
+        },
+        {
+          "en": "58830",
+          "hi": "58830"
+        },
+        {
+          "en": "58825",
+          "hi": "58825"
+        },
+        {
+          "en": "58826",
+          "hi": "58826"
+        }
+      ]
+    },
+    {
+      "id": "maths-binomial-theorem_Q014",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Odd-power coefficient sum of two-term sum power (2 + 1x)^4:",
+        "hi": "द्विपद योग घात (2 + 1x)^4 के विषम-घात गुणांकों का योग:"
+      },
+      "options": [
+        {
+          "en": "41",
+          "hi": "41"
+        },
+        {
+          "en": "38",
+          "hi": "38"
+        },
+        {
+          "en": "45",
+          "hi": "45"
+        },
+        {
+          "en": "40",
+          "hi": "40"
+        }
+      ]
+    },
+    {
+      "id": "maths-binomial-theorem_Q015",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Sum of x^0 and x^1 coefficients in two-term sum power (3 + 2x)^6:",
+        "hi": "द्विपद योग घात (3 + 2x)^6 में x^0 व x^1 गुणांकों का योग:"
+      },
+      "options": [
+        {
+          "en": "3645",
+          "hi": "3645"
+        },
+        {
+          "en": "3646",
+          "hi": "3646"
+        },
+        {
+          "en": "3643",
+          "hi": "3643"
+        },
+        {
+          "en": "3650",
+          "hi": "3650"
+        }
+      ]
+    },
+    {
+      "id": "maths-binomial-theorem_Q016",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Total of first three coefficients in two-term sum power (4 + 3x)^4:",
+        "hi": "द्विपद योग घात (4 + 3x)^4 के प्रथम तीन गुणांकों का योग:"
+      },
+      "options": [
+        {
+          "en": "1893",
+          "hi": "1893"
+        },
+        {
+          "en": "1888",
+          "hi": "1888"
+        },
+        {
+          "en": "1889",
+          "hi": "1889"
+        },
+        {
+          "en": "1886",
+          "hi": "1886"
+        }
+      ]
+    },
+    {
+      "id": "maths-binomial-theorem_Q017",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Constant term of alternating linear binomial (3 - 3x)^5:",
+        "hi": "एकांतर रैखिक द्विपद (3 - 3x)^5 का अचर पद:"
+      },
+      "options": [
+        {
+          "en": "241",
+          "hi": "241"
+        },
+        {
+          "en": "248",
+          "hi": "248"
+        },
+        {
+          "en": "243",
+          "hi": "243"
+        },
+        {
+          "en": "244",
+          "hi": "244"
+        }
+      ]
+    },
+    {
+      "id": "maths-binomial-theorem_Q018",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Linear x-coefficient of alternating linear binomial (4 - 1x)^7:",
+        "hi": "एकांतर रैखिक द्विपद (4 - 1x)^7 में x का गुणांक:"
+      },
+      "options": [
+        {
+          "en": "-28671",
+          "hi": "-28671"
+        },
+        {
+          "en": "-28674",
+          "hi": "-28674"
+        },
+        {
+          "en": "-28667",
+          "hi": "-28667"
+        },
+        {
+          "en": "-28672",
+          "hi": "-28672"
+        }
+      ]
+    },
+    {
+      "id": "maths-binomial-theorem_Q019",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Value at x=1 for alternating linear binomial (3 - 3x)^7:",
+        "hi": "x=1 पर एकांतर रैखिक द्विपद (3 - 3x)^7 का मान:"
+      },
+      "options": [
+        {
+          "en": "0",
+          "hi": "0"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        },
+        {
+          "en": "-2",
+          "hi": "-2"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        }
+      ]
+    },
+    {
+      "id": "maths-binomial-theorem_Q020",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Even-power coefficient sum of alternating linear binomial (2 - 2x)^7:",
+        "hi": "एकांतर रैखिक द्विपद (2 - 2x)^7 के सम-घात गुणांकों का योग:"
+      },
+      "options": [
+        {
+          "en": "8197",
+          "hi": "8197"
+        },
+        {
+          "en": "8192",
+          "hi": "8192"
+        },
+        {
+          "en": "8193",
+          "hi": "8193"
+        },
+        {
+          "en": "8190",
+          "hi": "8190"
+        }
+      ]
+    },
+    {
+      "id": "maths-binomial-theorem_Q021",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Odd-power coefficient sum of alternating linear binomial (3 - 3x)^5:",
+        "hi": "एकांतर रैखिक द्विपद (3 - 3x)^5 के विषम-घात गुणांकों का योग:"
+      },
+      "options": [
+        {
+          "en": "-3890",
+          "hi": "-3890"
+        },
+        {
+          "en": "-3883",
+          "hi": "-3883"
+        },
+        {
+          "en": "-3888",
+          "hi": "-3888"
+        },
+        {
+          "en": "-3887",
+          "hi": "-3887"
+        }
+      ]
+    },
+    {
+      "id": "maths-binomial-theorem_Q022",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Sum of x^0 and x^1 coefficients in alternating linear binomial (4 - 1x)^7:",
+        "hi": "एकांतर रैखिक द्विपद (4 - 1x)^7 में x^0 व x^1 गुणांकों का योग:"
+      },
+      "options": [
+        {
+          "en": "-12287",
+          "hi": "-12287"
+        },
+        {
+          "en": "-12290",
+          "hi": "-12290"
+        },
+        {
+          "en": "-12283",
+          "hi": "-12283"
+        },
+        {
+          "en": "-12288",
+          "hi": "-12288"
+        }
+      ]
+    },
+    {
+      "id": "maths-binomial-theorem_Q023",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Total of first three coefficients in alternating linear binomial (2 - 2x)^5:",
+        "hi": "एकांतर रैखिक द्विपद (2 - 2x)^5 के प्रथम तीन गुणांकों का योग:"
+      },
+      "options": [
+        {
+          "en": "192",
+          "hi": "192"
+        },
+        {
+          "en": "193",
+          "hi": "193"
+        },
+        {
+          "en": "190",
+          "hi": "190"
+        },
+        {
+          "en": "197",
+          "hi": "197"
+        }
+      ]
+    },
+    {
+      "id": "maths-binomial-theorem_Q024",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Constant term of leading-variable binomial (2x + 4)^6:",
+        "hi": "अग्र-चर द्विपद (2x + 4)^6 का अचर पद:"
+      },
+      "options": [
+        {
+          "en": "4101",
+          "hi": "4101"
+        },
+        {
+          "en": "4096",
+          "hi": "4096"
+        },
+        {
+          "en": "4097",
+          "hi": "4097"
+        },
+        {
+          "en": "4094",
+          "hi": "4094"
+        }
+      ]
+    },
+    {
+      "id": "maths-binomial-theorem_Q025",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Linear x-coefficient of leading-variable binomial (3x + 2)^4:",
+        "hi": "अग्र-चर द्विपद (3x + 2)^4 में x का गुणांक:"
+      },
+      "options": [
+        {
+          "en": "94",
+          "hi": "94"
+        },
+        {
+          "en": "101",
+          "hi": "101"
+        },
+        {
+          "en": "96",
+          "hi": "96"
+        },
+        {
+          "en": "97",
+          "hi": "97"
+        }
+      ]
+    },
+    {
+      "id": "maths-binomial-theorem_Q026",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Quadratic x^2-coefficient of leading-variable binomial (1x + 3)^6:",
+        "hi": "अग्र-चर द्विपद (1x + 3)^6 में x^2 का गुणांक:"
+      },
+      "options": [
+        {
+          "en": "1216",
+          "hi": "1216"
+        },
+        {
+          "en": "1213",
+          "hi": "1213"
+        },
+        {
+          "en": "1220",
+          "hi": "1220"
+        },
+        {
+          "en": "1215",
+          "hi": "1215"
+        }
+      ]
+    },
+    {
+      "id": "maths-binomial-theorem_Q027",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Value at x=1 for leading-variable binomial (2x + 4)^4:",
+        "hi": "x=1 पर अग्र-चर द्विपद (2x + 4)^4 का मान:"
+      },
+      "options": [
+        {
+          "en": "1296",
+          "hi": "1296"
+        },
+        {
+          "en": "1297",
+          "hi": "1297"
+        },
+        {
+          "en": "1294",
+          "hi": "1294"
+        },
+        {
+          "en": "1301",
+          "hi": "1301"
+        }
+      ]
+    },
+    {
+      "id": "maths-binomial-theorem_Q028",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Even-power coefficient sum of leading-variable binomial (1x + 3)^4:",
+        "hi": "अग्र-चर द्विपद (1x + 3)^4 के सम-घात गुणांकों का योग:"
+      },
+      "options": [
+        {
+          "en": "141",
+          "hi": "141"
+        },
+        {
+          "en": "136",
+          "hi": "136"
+        },
+        {
+          "en": "137",
+          "hi": "137"
+        },
+        {
+          "en": "134",
+          "hi": "134"
+        }
+      ]
+    },
+    {
+      "id": "maths-binomial-theorem_Q029",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Odd-power coefficient sum of leading-variable binomial (2x + 4)^6:",
+        "hi": "अग्र-चर द्विपद (2x + 4)^6 के विषम-घात गुणांकों का योग:"
+      },
+      "options": [
+        {
+          "en": "23294",
+          "hi": "23294"
+        },
+        {
+          "en": "23301",
+          "hi": "23301"
+        },
+        {
+          "en": "23296",
+          "hi": "23296"
+        },
+        {
+          "en": "23297",
+          "hi": "23297"
+        }
+      ]
+    },
+    {
+      "id": "maths-binomial-theorem_Q030",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Sum of x^0 and x^1 coefficients in leading-variable binomial (3x + 2)^4:",
+        "hi": "अग्र-चर द्विपद (3x + 2)^4 में x^0 व x^1 गुणांकों का योग:"
+      },
+      "options": [
+        {
+          "en": "113",
+          "hi": "113"
+        },
+        {
+          "en": "110",
+          "hi": "110"
+        },
+        {
+          "en": "117",
+          "hi": "117"
+        },
+        {
+          "en": "112",
+          "hi": "112"
+        }
+      ]
+    },
+    {
+      "id": "maths-binomial-theorem_Q031",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Total of first three coefficients in leading-variable binomial (1x + 3)^6:",
+        "hi": "अग्र-चर द्विपद (1x + 3)^6 के प्रथम तीन गुणांकों का योग:"
+      },
+      "options": [
+        {
+          "en": "3402",
+          "hi": "3402"
+        },
+        {
+          "en": "3403",
+          "hi": "3403"
+        },
+        {
+          "en": "3400",
+          "hi": "3400"
+        },
+        {
+          "en": "3407",
+          "hi": "3407"
+        }
+      ]
+    },
+    {
+      "id": "maths-binomial-theorem_Q032",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Constant term of even-degree binomial (2 + 1x^2)^7:",
+        "hi": "सम-घात द्विपद (2 + 1x^2)^7 का अचर पद:"
+      },
+      "options": [
+        {
+          "en": "133",
+          "hi": "133"
+        },
+        {
+          "en": "128",
+          "hi": "128"
+        },
+        {
+          "en": "129",
+          "hi": "129"
+        },
+        {
+          "en": "126",
+          "hi": "126"
+        }
+      ]
+    },
+    {
+      "id": "maths-binomial-theorem_Q033",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Linear x-coefficient of even-degree binomial (3 + 2x^2)^5:",
+        "hi": "सम-घात द्विपद (3 + 2x^2)^5 में x का गुणांक:"
+      },
+      "options": [
+        {
+          "en": "-2",
+          "hi": "-2"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "0",
+          "hi": "0"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        }
+      ]
+    },
+    {
+      "id": "maths-binomial-theorem_Q034",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Quadratic x^2-coefficient of even-degree binomial (4 + 3x^2)^7:",
+        "hi": "सम-घात द्विपद (4 + 3x^2)^7 में x^2 का गुणांक:"
+      },
+      "options": [
+        {
+          "en": "86017",
+          "hi": "86017"
+        },
+        {
+          "en": "86014",
+          "hi": "86014"
+        },
+        {
+          "en": "86021",
+          "hi": "86021"
+        },
+        {
+          "en": "86016",
+          "hi": "86016"
+        }
+      ]
+    },
+    {
+      "id": "maths-binomial-theorem_Q035",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Value at x=1 for even-degree binomial (2 + 1x^2)^5:",
+        "hi": "x=1 पर सम-घात द्विपद (2 + 1x^2)^5 का मान:"
+      },
+      "options": [
+        {
+          "en": "243",
+          "hi": "243"
+        },
+        {
+          "en": "244",
+          "hi": "244"
+        },
+        {
+          "en": "241",
+          "hi": "241"
+        },
+        {
+          "en": "248",
+          "hi": "248"
+        }
+      ]
+    },
+    {
+      "id": "maths-binomial-theorem_Q036",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Even-power coefficient sum of even-degree binomial (4 + 3x^2)^5:",
+        "hi": "सम-घात द्विपद (4 + 3x^2)^5 के सम-घात गुणांकों का योग:"
+      },
+      "options": [
+        {
+          "en": "16812",
+          "hi": "16812"
+        },
+        {
+          "en": "16807",
+          "hi": "16807"
+        },
+        {
+          "en": "16808",
+          "hi": "16808"
+        },
+        {
+          "en": "16805",
+          "hi": "16805"
+        }
+      ]
+    },
+    {
+      "id": "maths-binomial-theorem_Q037",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Sum of x^0 and x^1 coefficients in even-degree binomial (3 + 2x^2)^5:",
+        "hi": "सम-घात द्विपद (3 + 2x^2)^5 में x^0 व x^1 गुणांकों का योग:"
+      },
+      "options": [
+        {
+          "en": "241",
+          "hi": "241"
+        },
+        {
+          "en": "248",
+          "hi": "248"
+        },
+        {
+          "en": "243",
+          "hi": "243"
+        },
+        {
+          "en": "244",
+          "hi": "244"
+        }
+      ]
+    },
+    {
+      "id": "maths-binomial-theorem_Q038",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Total of first three coefficients in even-degree binomial (4 + 3x^2)^7:",
+        "hi": "सम-घात द्विपद (4 + 3x^2)^7 के प्रथम तीन गुणांकों का योग:"
+      },
+      "options": [
+        {
+          "en": "102401",
+          "hi": "102401"
+        },
+        {
+          "en": "102398",
+          "hi": "102398"
+        },
+        {
+          "en": "102405",
+          "hi": "102405"
+        },
+        {
+          "en": "102400",
+          "hi": "102400"
+        }
+      ]
+    },
+    {
+      "id": "maths-binomial-theorem_Q039",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Constant term of cubic-argument binomial (3 + 3x^3)^4:",
+        "hi": "त्रिघात-पद द्विपद (3 + 3x^3)^4 का अचर पद:"
+      },
+      "options": [
+        {
+          "en": "81",
+          "hi": "81"
+        },
+        {
+          "en": "82",
+          "hi": "82"
+        },
+        {
+          "en": "79",
+          "hi": "79"
+        },
+        {
+          "en": "86",
+          "hi": "86"
+        }
+      ]
+    },
+    {
+      "id": "maths-binomial-theorem_Q040",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Linear x-coefficient of cubic-argument binomial (4 + 1x^3)^6:",
+        "hi": "त्रिघात-पद द्विपद (4 + 1x^3)^6 में x का गुणांक:"
+      },
+      "options": [
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "0",
+          "hi": "0"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        },
+        {
+          "en": "-2",
+          "hi": "-2"
+        }
+      ]
+    },
+    {
+      "id": "maths-binomial-theorem_Q041",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Quadratic x^2-coefficient of cubic-argument binomial (2 + 2x^3)^4:",
+        "hi": "त्रिघात-पद द्विपद (2 + 2x^3)^4 में x^2 का गुणांक:"
+      },
+      "options": [
+        {
+          "en": "-2",
+          "hi": "-2"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "0",
+          "hi": "0"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        }
+      ]
+    },
+    {
+      "id": "maths-binomial-theorem_Q042",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Value at x=1 for cubic-argument binomial (3 + 3x^3)^6:",
+        "hi": "x=1 पर त्रिघात-पद द्विपद (3 + 3x^3)^6 का मान:"
+      },
+      "options": [
+        {
+          "en": "46657",
+          "hi": "46657"
+        },
+        {
+          "en": "46654",
+          "hi": "46654"
+        },
+        {
+          "en": "46661",
+          "hi": "46661"
+        },
+        {
+          "en": "46656",
+          "hi": "46656"
+        }
+      ]
+    },
+    {
+      "id": "maths-binomial-theorem_Q043",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Even-power coefficient sum of cubic-argument binomial (2 + 2x^3)^6:",
+        "hi": "त्रिघात-पद द्विपद (2 + 2x^3)^6 के सम-घात गुणांकों का योग:"
+      },
+      "options": [
+        {
+          "en": "2048",
+          "hi": "2048"
+        },
+        {
+          "en": "2049",
+          "hi": "2049"
+        },
+        {
+          "en": "2046",
+          "hi": "2046"
+        },
+        {
+          "en": "2053",
+          "hi": "2053"
+        }
+      ]
+    },
+    {
+      "id": "maths-binomial-theorem_Q044",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Odd-power coefficient sum of cubic-argument binomial (3 + 3x^3)^4:",
+        "hi": "त्रिघात-पद द्विपद (3 + 3x^3)^4 के विषम-घात गुणांकों का योग:"
+      },
+      "options": [
+        {
+          "en": "653",
+          "hi": "653"
+        },
+        {
+          "en": "648",
+          "hi": "648"
+        },
+        {
+          "en": "649",
+          "hi": "649"
+        },
+        {
+          "en": "646",
+          "hi": "646"
+        }
+      ]
+    },
+    {
+      "id": "maths-binomial-theorem_Q045",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Sum of x^0 and x^1 coefficients in cubic-argument binomial (4 + 1x^3)^6:",
+        "hi": "त्रिघात-पद द्विपद (4 + 1x^3)^6 में x^0 व x^1 गुणांकों का योग:"
+      },
+      "options": [
+        {
+          "en": "4094",
+          "hi": "4094"
+        },
+        {
+          "en": "4101",
+          "hi": "4101"
+        },
+        {
+          "en": "4096",
+          "hi": "4096"
+        },
+        {
+          "en": "4097",
+          "hi": "4097"
+        }
+      ]
+    },
+    {
+      "id": "maths-binomial-theorem_Q046",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Total of first three coefficients in cubic-argument binomial (2 + 2x^3)^4:",
+        "hi": "त्रिघात-पद द्विपद (2 + 2x^3)^4 के प्रथम तीन गुणांकों का योग:"
+      },
+      "options": [
+        {
+          "en": "17",
+          "hi": "17"
+        },
+        {
+          "en": "14",
+          "hi": "14"
+        },
+        {
+          "en": "21",
+          "hi": "21"
+        },
+        {
+          "en": "16",
+          "hi": "16"
+        }
+      ]
+    },
+    {
+      "id": "maths-binomial-theorem_Q047",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Constant term of monomial-scaled expression x·(4 + 2x)^5:",
+        "hi": "एकपदी-गुणित व्यंजक x·(4 + 2x)^5 का अचर पद:"
+      },
+      "options": [
+        {
+          "en": "0",
+          "hi": "0"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        },
+        {
+          "en": "-2",
+          "hi": "-2"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        }
+      ]
+    },
+    {
+      "id": "maths-binomial-theorem_Q048",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Linear x-coefficient of monomial-scaled expression x·(2 + 3x)^7:",
+        "hi": "एकपदी-गुणित व्यंजक x·(2 + 3x)^7 में x का गुणांक:"
+      },
+      "options": [
+        {
+          "en": "133",
+          "hi": "133"
+        },
+        {
+          "en": "128",
+          "hi": "128"
+        },
+        {
+          "en": "129",
+          "hi": "129"
+        },
+        {
+          "en": "126",
+          "hi": "126"
+        }
+      ]
+    },
+    {
+      "id": "maths-binomial-theorem_Q049",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Quadratic x^2-coefficient of monomial-scaled expression x·(3 + 1x)^5:",
+        "hi": "एकपदी-गुणित व्यंजक x·(3 + 1x)^5 में x^2 का गुणांक:"
+      },
+      "options": [
+        {
+          "en": "403",
+          "hi": "403"
+        },
+        {
+          "en": "410",
+          "hi": "410"
+        },
+        {
+          "en": "405",
+          "hi": "405"
+        },
+        {
+          "en": "406",
+          "hi": "406"
+        }
+      ]
+    },
+    {
+      "id": "maths-binomial-theorem_Q050",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Value at x=1 for monomial-scaled expression x·(4 + 2x)^7:",
+        "hi": "x=1 पर एकपदी-गुणित व्यंजक x·(4 + 2x)^7 का मान:"
+      },
+      "options": [
+        {
+          "en": "279937",
+          "hi": "279937"
+        },
+        {
+          "en": "279934",
+          "hi": "279934"
+        },
+        {
+          "en": "279941",
+          "hi": "279941"
+        },
+        {
+          "en": "279936",
+          "hi": "279936"
+        }
+      ]
+    },
+    {
+      "id": "maths-binomial-theorem_Q051",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Even-power coefficient sum of monomial-scaled expression x·(3 + 1x)^7:",
+        "hi": "एकपदी-गुणित व्यंजक x·(3 + 1x)^7 के सम-घात गुणांकों का योग:"
+      },
+      "options": [
+        {
+          "en": "8128",
+          "hi": "8128"
+        },
+        {
+          "en": "8129",
+          "hi": "8129"
+        },
+        {
+          "en": "8126",
+          "hi": "8126"
+        },
+        {
+          "en": "8133",
+          "hi": "8133"
+        }
+      ]
+    },
+    {
+      "id": "maths-binomial-theorem_Q052",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Odd-power coefficient sum of monomial-scaled expression x·(4 + 2x)^5:",
+        "hi": "एकपदी-गुणित व्यंजक x·(4 + 2x)^5 के विषम-घात गुणांकों का योग:"
+      },
+      "options": [
+        {
+          "en": "3909",
+          "hi": "3909"
+        },
+        {
+          "en": "3904",
+          "hi": "3904"
+        },
+        {
+          "en": "3905",
+          "hi": "3905"
+        },
+        {
+          "en": "3902",
+          "hi": "3902"
+        }
+      ]
+    },
+    {
+      "id": "maths-binomial-theorem_Q053",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Sum of x^0 and x^1 coefficients in monomial-scaled expression x·(2 + 3x)^7:",
+        "hi": "एकपदी-गुणित व्यंजक x·(2 + 3x)^7 में x^0 व x^1 गुणांकों का योग:"
+      },
+      "options": [
+        {
+          "en": "126",
+          "hi": "126"
+        },
+        {
+          "en": "133",
+          "hi": "133"
+        },
+        {
+          "en": "128",
+          "hi": "128"
+        },
+        {
+          "en": "129",
+          "hi": "129"
+        }
+      ]
+    },
+    {
+      "id": "maths-binomial-theorem_Q054",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Total of first three coefficients in monomial-scaled expression x·(3 + 1x)^5:",
+        "hi": "एकपदी-गुणित व्यंजक x·(3 + 1x)^5 के प्रथम तीन गुणांकों का योग:"
+      },
+      "options": [
+        {
+          "en": "649",
+          "hi": "649"
+        },
+        {
+          "en": "646",
+          "hi": "646"
+        },
+        {
+          "en": "653",
+          "hi": "653"
+        },
+        {
+          "en": "648",
+          "hi": "648"
+        }
+      ]
+    },
+    {
+      "id": "maths-binomial-theorem_Q055",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Constant term of parabolic-shifted power x^2·(2 + 1x)^6:",
+        "hi": "परवलय-स्थानांतरित घात x^2·(2 + 1x)^6 का अचर पद:"
+      },
+      "options": [
+        {
+          "en": "0",
+          "hi": "0"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        },
+        {
+          "en": "-2",
+          "hi": "-2"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        }
+      ]
+    },
+    {
+      "id": "maths-binomial-theorem_Q056",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Linear x-coefficient of parabolic-shifted power x^2·(3 + 2x)^4:",
+        "hi": "परवलय-स्थानांतरित घात x^2·(3 + 2x)^4 में x का गुणांक:"
+      },
+      "options": [
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "0",
+          "hi": "0"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        },
+        {
+          "en": "-2",
+          "hi": "-2"
+        }
+      ]
+    },
+    {
+      "id": "maths-binomial-theorem_Q057",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Quadratic x^2-coefficient of parabolic-shifted power x^2·(4 + 3x)^6:",
+        "hi": "परवलय-स्थानांतरित घात x^2·(4 + 3x)^6 में x^2 का गुणांक:"
+      },
+      "options": [
+        {
+          "en": "4094",
+          "hi": "4094"
+        },
+        {
+          "en": "4101",
+          "hi": "4101"
+        },
+        {
+          "en": "4096",
+          "hi": "4096"
+        },
+        {
+          "en": "4097",
+          "hi": "4097"
+        }
+      ]
+    },
+    {
+      "id": "maths-binomial-theorem_Q058",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Value at x=1 for parabolic-shifted power x^2·(2 + 1x)^4:",
+        "hi": "x=1 पर परवलय-स्थानांतरित घात x^2·(2 + 1x)^4 का मान:"
+      },
+      "options": [
+        {
+          "en": "82",
+          "hi": "82"
+        },
+        {
+          "en": "79",
+          "hi": "79"
+        },
+        {
+          "en": "86",
+          "hi": "86"
+        },
+        {
+          "en": "81",
+          "hi": "81"
+        }
+      ]
+    },
+    {
+      "id": "maths-binomial-theorem_Q059",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Even-power coefficient sum of parabolic-shifted power x^2·(4 + 3x)^4:",
+        "hi": "परवलय-स्थानांतरित घात x^2·(4 + 3x)^4 के सम-घात गुणांकों का योग:"
+      },
+      "options": [
+        {
+          "en": "1201",
+          "hi": "1201"
+        },
+        {
+          "en": "1202",
+          "hi": "1202"
+        },
+        {
+          "en": "1199",
+          "hi": "1199"
+        },
+        {
+          "en": "1206",
+          "hi": "1206"
+        }
+      ]
+    },
+    {
+      "id": "maths-binomial-theorem_Q060",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Odd-power coefficient sum of parabolic-shifted power x^2·(2 + 1x)^6:",
+        "hi": "परवलय-स्थानांतरित घात x^2·(2 + 1x)^6 के विषम-घात गुणांकों का योग:"
+      },
+      "options": [
+        {
+          "en": "369",
+          "hi": "369"
+        },
+        {
+          "en": "364",
+          "hi": "364"
+        },
+        {
+          "en": "365",
+          "hi": "365"
+        },
+        {
+          "en": "362",
+          "hi": "362"
+        }
+      ]
+    },
+    {
+      "id": "maths-binomial-theorem_Q061",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Sum of x^0 and x^1 coefficients in parabolic-shifted power x^2·(3 + 2x)^4:",
+        "hi": "परवलय-स्थानांतरित घात x^2·(3 + 2x)^4 में x^0 व x^1 गुणांकों का योग:"
+      },
+      "options": [
+        {
+          "en": "-2",
+          "hi": "-2"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "0",
+          "hi": "0"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        }
+      ]
+    },
+    {
+      "id": "maths-binomial-theorem_Q062",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Total of first three coefficients in parabolic-shifted power x^2·(4 + 3x)^6:",
+        "hi": "परवलय-स्थानांतरित घात x^2·(4 + 3x)^6 के प्रथम तीन गुणांकों का योग:"
+      },
+      "options": [
+        {
+          "en": "4097",
+          "hi": "4097"
+        },
+        {
+          "en": "4094",
+          "hi": "4094"
+        },
+        {
+          "en": "4101",
+          "hi": "4101"
+        },
+        {
+          "en": "4096",
+          "hi": "4096"
+        }
+      ]
+    },
+    {
+      "id": "maths-binomial-theorem_Q063",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Constant term of positive quadratic trinomial (1 + 3x + 3x^2)^7:",
+        "hi": "धनात्मक द्विघात त्रिपद (1 + 3x + 3x^2)^7 का अचर पद:"
+      },
+      "options": [
+        {
+          "en": "1",
+          "hi": "1"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "-1",
+          "hi": "-1"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        }
+      ]
+    },
+    {
+      "id": "maths-binomial-theorem_Q064",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Linear x-coefficient of positive quadratic trinomial (1 + 4x + 1x^2)^5:",
+        "hi": "धनात्मक द्विघात त्रिपद (1 + 4x + 1x^2)^5 में x का गुणांक:"
+      },
+      "options": [
+        {
+          "en": "25",
+          "hi": "25"
+        },
+        {
+          "en": "20",
+          "hi": "20"
+        },
+        {
+          "en": "21",
+          "hi": "21"
+        },
+        {
+          "en": "18",
+          "hi": "18"
+        }
+      ]
+    },
+    {
+      "id": "maths-binomial-theorem_Q065",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Value at x=1 for positive quadratic trinomial (1 + 3x + 3x^2)^5:",
+        "hi": "x=1 पर धनात्मक द्विघात त्रिपद (1 + 3x + 3x^2)^5 का मान:"
+      },
+      "options": [
+        {
+          "en": "16805",
+          "hi": "16805"
+        },
+        {
+          "en": "16812",
+          "hi": "16812"
+        },
+        {
+          "en": "16807",
+          "hi": "16807"
+        },
+        {
+          "en": "16808",
+          "hi": "16808"
+        }
+      ]
+    },
+    {
+      "id": "maths-binomial-theorem_Q066",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Even-power coefficient sum of positive quadratic trinomial (1 + 2x + 2x^2)^5:",
+        "hi": "धनात्मक द्विघात त्रिपद (1 + 2x + 2x^2)^5 के सम-घात गुणांकों का योग:"
+      },
+      "options": [
+        {
+          "en": "1564",
+          "hi": "1564"
+        },
+        {
+          "en": "1561",
+          "hi": "1561"
+        },
+        {
+          "en": "1568",
+          "hi": "1568"
+        },
+        {
+          "en": "1563",
+          "hi": "1563"
+        }
+      ]
+    },
+    {
+      "id": "maths-binomial-theorem_Q067",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Odd-power coefficient sum of positive quadratic trinomial (1 + 3x + 3x^2)^7:",
+        "hi": "धनात्मक द्विघात त्रिपद (1 + 3x + 3x^2)^7 के विषम-घात गुणांकों का योग:"
+      },
+      "options": [
+        {
+          "en": "411771",
+          "hi": "411771"
+        },
+        {
+          "en": "411772",
+          "hi": "411772"
+        },
+        {
+          "en": "411769",
+          "hi": "411769"
+        },
+        {
+          "en": "411776",
+          "hi": "411776"
+        }
+      ]
+    },
+    {
+      "id": "maths-binomial-theorem_Q068",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Sum of x^0 and x^1 coefficients in positive quadratic trinomial (1 + 4x + 1x^2)^5:",
+        "hi": "धनात्मक द्विघात त्रिपद (1 + 4x + 1x^2)^5 में x^0 व x^1 गुणांकों का योग:"
+      },
+      "options": [
+        {
+          "en": "26",
+          "hi": "26"
+        },
+        {
+          "en": "21",
+          "hi": "21"
+        },
+        {
+          "en": "22",
+          "hi": "22"
+        },
+        {
+          "en": "19",
+          "hi": "19"
+        }
+      ]
+    },
+    {
+      "id": "maths-binomial-theorem_Q069",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Total of first three coefficients in positive quadratic trinomial (1 + 2x + 2x^2)^7:",
+        "hi": "धनात्मक द्विघात त्रिपद (1 + 2x + 2x^2)^7 के प्रथम तीन गुणांकों का योग:"
+      },
+      "options": [
+        {
+          "en": "111",
+          "hi": "111"
+        },
+        {
+          "en": "118",
+          "hi": "118"
+        },
+        {
+          "en": "113",
+          "hi": "113"
+        },
+        {
+          "en": "114",
+          "hi": "114"
+        }
+      ]
+    },
+    {
+      "id": "maths-binomial-theorem_Q070",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Constant term of signed quadratic trinomial (1 - 4x + 2x^2)^4:",
+        "hi": "चिह्नित द्विघात त्रिपद (1 - 4x + 2x^2)^4 का अचर पद:"
+      },
+      "options": [
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "-1",
+          "hi": "-1"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        }
+      ]
+    },
+    {
+      "id": "maths-binomial-theorem_Q071",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Linear x-coefficient of signed quadratic trinomial (1 - 2x + 3x^2)^6:",
+        "hi": "चिह्नित द्विघात त्रिपद (1 - 2x + 3x^2)^6 में x का गुणांक:"
+      },
+      "options": [
+        {
+          "en": "-12",
+          "hi": "-12"
+        },
+        {
+          "en": "-11",
+          "hi": "-11"
+        },
+        {
+          "en": "-14",
+          "hi": "-14"
+        },
+        {
+          "en": "-7",
+          "hi": "-7"
+        }
+      ]
+    },
+    {
+      "id": "maths-binomial-theorem_Q072",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Value at x=1 for signed quadratic trinomial (1 - 4x + 2x^2)^6:",
+        "hi": "x=1 पर चिह्नित द्विघात त्रिपद (1 - 4x + 2x^2)^6 का मान:"
+      },
+      "options": [
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "-1",
+          "hi": "-1"
+        }
+      ]
+    },
+    {
+      "id": "maths-binomial-theorem_Q073",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Even-power coefficient sum of signed quadratic trinomial (1 - 3x + 1x^2)^6:",
+        "hi": "चिह्नित द्विघात त्रिपद (1 - 3x + 1x^2)^6 के सम-घात गुणांकों का योग:"
+      },
+      "options": [
+        {
+          "en": "7811",
+          "hi": "7811"
+        },
+        {
+          "en": "7818",
+          "hi": "7818"
+        },
+        {
+          "en": "7813",
+          "hi": "7813"
+        },
+        {
+          "en": "7814",
+          "hi": "7814"
+        }
+      ]
+    },
+    {
+      "id": "maths-binomial-theorem_Q074",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Odd-power coefficient sum of signed quadratic trinomial (1 - 4x + 2x^2)^4:",
+        "hi": "चिह्नित द्विघात त्रिपद (1 - 4x + 2x^2)^4 के विषम-घात गुणांकों का योग:"
+      },
+      "options": [
+        {
+          "en": "-1199",
+          "hi": "-1199"
+        },
+        {
+          "en": "-1202",
+          "hi": "-1202"
+        },
+        {
+          "en": "-1195",
+          "hi": "-1195"
+        },
+        {
+          "en": "-1200",
+          "hi": "-1200"
+        }
+      ]
+    },
+    {
+      "id": "maths-binomial-theorem_Q075",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Sum of x^0 and x^1 coefficients in signed quadratic trinomial (1 - 2x + 3x^2)^6:",
+        "hi": "चिह्नित द्विघात त्रिपद (1 - 2x + 3x^2)^6 में x^0 व x^1 गुणांकों का योग:"
+      },
+      "options": [
+        {
+          "en": "-11",
+          "hi": "-11"
+        },
+        {
+          "en": "-10",
+          "hi": "-10"
+        },
+        {
+          "en": "-13",
+          "hi": "-13"
+        },
+        {
+          "en": "-6",
+          "hi": "-6"
+        }
+      ]
+    },
+    {
+      "id": "maths-binomial-theorem_Q076",
+      "difficulty": "Hard",
+      "question": {
+        "en": "Using the binomial theorem, find the remainder when 7^{103} is divided by 25.",
+        "hi": "द्विपद प्रमेय का उपयोग करके 7^{103} को 25 से विभाजित करने पर शेषफल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "1",
+          "hi": "1"
+        },
+        {
+          "en": "18",
+          "hi": "18"
+        },
+        {
+          "en": "24",
+          "hi": "24"
+        },
+        {
+          "en": "7",
+          "hi": "7"
+        }
+      ]
+    },
+    {
+      "id": "maths-binomial-theorem_Q077",
+      "difficulty": "Hard",
+      "question": {
+        "en": "In the binomial expansion of (1 + x)^{10} when x = 1/2, which term (1st, 2nd, ...) is numerically the greatest?",
+        "hi": "x = 1/2 पर (1 + x)^{10} के द्विपद प्रसार में कौन-सा पद (1st, 2nd, ...) संख्यात्मक रूप से सबसे बड़ा है?"
+      },
+      "options": [
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        }
+      ]
+    },
+    {
+      "id": "maths-binomial-theorem_Q078",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Constant term of mirror-pair addition (2 + 1x)^5 + (2 - 1x)^5:",
+        "hi": "दर्पण-युग्म योग (2 + 1x)^5 + (2 - 1x)^5 का अचर पद:"
+      },
+      "options": [
+        {
+          "en": "69",
+          "hi": "69"
+        },
+        {
+          "en": "64",
+          "hi": "64"
+        },
+        {
+          "en": "65",
+          "hi": "65"
+        },
+        {
+          "en": "62",
+          "hi": "62"
+        }
+      ]
+    },
+    {
+      "id": "maths-binomial-theorem_Q079",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Linear x-coefficient of mirror-pair addition (3 + 2x)^7 + (3 - 2x)^7:",
+        "hi": "दर्पण-युग्म योग (3 + 2x)^7 + (3 - 2x)^7 में x का गुणांक:"
+      },
+      "options": [
+        {
+          "en": "-2",
+          "hi": "-2"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "0",
+          "hi": "0"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        }
+      ]
+    },
+    {
+      "id": "maths-binomial-theorem_Q080",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Quadratic x^2-coefficient of mirror-pair addition (4 + 3x)^5 + (4 - 3x)^5:",
+        "hi": "दर्पण-युग्म योग (4 + 3x)^5 + (4 - 3x)^5 में x^2 का गुणांक:"
+      },
+      "options": [
+        {
+          "en": "11521",
+          "hi": "11521"
+        },
+        {
+          "en": "11518",
+          "hi": "11518"
+        },
+        {
+          "en": "11525",
+          "hi": "11525"
+        },
+        {
+          "en": "11520",
+          "hi": "11520"
+        }
+      ]
+    },
+    {
+      "id": "maths-binomial-theorem_Q081",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Value at x=1 for mirror-pair addition (2 + 1x)^7 + (2 - 1x)^7:",
+        "hi": "x=1 पर दर्पण-युग्म योग (2 + 1x)^7 + (2 - 1x)^7 का मान:"
+      },
+      "options": [
+        {
+          "en": "2188",
+          "hi": "2188"
+        },
+        {
+          "en": "2189",
+          "hi": "2189"
+        },
+        {
+          "en": "2186",
+          "hi": "2186"
+        },
+        {
+          "en": "2193",
+          "hi": "2193"
+        }
+      ]
+    },
+    {
+      "id": "maths-binomial-theorem_Q082",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Even-power coefficient sum of mirror-pair addition (4 + 3x)^7 + (4 - 3x)^7:",
+        "hi": "दर्पण-युग्म योग (4 + 3x)^7 + (4 - 3x)^7 के सम-घात गुणांकों का योग:"
+      },
+      "options": [
+        {
+          "en": "823549",
+          "hi": "823549"
+        },
+        {
+          "en": "823544",
+          "hi": "823544"
+        },
+        {
+          "en": "823545",
+          "hi": "823545"
+        },
+        {
+          "en": "823542",
+          "hi": "823542"
+        }
+      ]
+    },
+    {
+      "id": "maths-binomial-theorem_Q083",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Odd-power coefficient sum of mirror-pair addition (2 + 1x)^5 + (2 - 1x)^5:",
+        "hi": "दर्पण-युग्म योग (2 + 1x)^5 + (2 - 1x)^5 के विषम-घात गुणांकों का योग:"
+      },
+      "options": [
+        {
+          "en": "-2",
+          "hi": "-2"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "0",
+          "hi": "0"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        }
+      ]
+    },
+    {
+      "id": "maths-binomial-theorem_Q084",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Sum of x^0 and x^1 coefficients in mirror-pair addition (3 + 2x)^7 + (3 - 2x)^7:",
+        "hi": "दर्पण-युग्म योग (3 + 2x)^7 + (3 - 2x)^7 में x^0 व x^1 गुणांकों का योग:"
+      },
+      "options": [
+        {
+          "en": "4375",
+          "hi": "4375"
+        },
+        {
+          "en": "4372",
+          "hi": "4372"
+        },
+        {
+          "en": "4379",
+          "hi": "4379"
+        },
+        {
+          "en": "4374",
+          "hi": "4374"
+        }
+      ]
+    },
+    {
+      "id": "maths-binomial-theorem_Q085",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Total of first three coefficients in mirror-pair addition (4 + 3x)^5 + (4 - 3x)^5:",
+        "hi": "दर्पण-युग्म योग (4 + 3x)^5 + (4 - 3x)^5 के प्रथम तीन गुणांकों का योग:"
+      },
+      "options": [
+        {
+          "en": "13568",
+          "hi": "13568"
+        },
+        {
+          "en": "13569",
+          "hi": "13569"
+        },
+        {
+          "en": "13566",
+          "hi": "13566"
+        },
+        {
+          "en": "13573",
+          "hi": "13573"
+        }
+      ]
+    },
+    {
+      "id": "maths-binomial-theorem_Q086",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Constant term of mirror-pair subtraction (3 + 3x)^6 - (3 - 3x)^6:",
+        "hi": "दर्पण-युग्म अंतर (3 + 3x)^6 - (3 - 3x)^6 का अचर पद:"
+      },
+      "options": [
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "0",
+          "hi": "0"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        },
+        {
+          "en": "-2",
+          "hi": "-2"
+        }
+      ]
+    },
+    {
+      "id": "maths-binomial-theorem_Q087",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Linear x-coefficient of mirror-pair subtraction (4 + 1x)^4 - (4 - 1x)^4:",
+        "hi": "दर्पण-युग्म अंतर (4 + 1x)^4 - (4 - 1x)^4 में x का गुणांक:"
+      },
+      "options": [
+        {
+          "en": "510",
+          "hi": "510"
+        },
+        {
+          "en": "517",
+          "hi": "517"
+        },
+        {
+          "en": "512",
+          "hi": "512"
+        },
+        {
+          "en": "513",
+          "hi": "513"
+        }
+      ]
+    },
+    {
+      "id": "maths-binomial-theorem_Q088",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Quadratic x^2-coefficient of mirror-pair subtraction (2 + 2x)^6 - (2 - 2x)^6:",
+        "hi": "दर्पण-युग्म अंतर (2 + 2x)^6 - (2 - 2x)^6 में x^2 का गुणांक:"
+      },
+      "options": [
+        {
+          "en": "1",
+          "hi": "1"
+        },
+        {
+          "en": "-2",
+          "hi": "-2"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "0",
+          "hi": "0"
+        }
+      ]
+    },
+    {
+      "id": "maths-binomial-theorem_Q089",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Value at x=1 for mirror-pair subtraction (3 + 3x)^4 - (3 - 3x)^4:",
+        "hi": "x=1 पर दर्पण-युग्म अंतर (3 + 3x)^4 - (3 - 3x)^4 का मान:"
+      },
+      "options": [
+        {
+          "en": "1296",
+          "hi": "1296"
+        },
+        {
+          "en": "1297",
+          "hi": "1297"
+        },
+        {
+          "en": "1294",
+          "hi": "1294"
+        },
+        {
+          "en": "1301",
+          "hi": "1301"
+        }
+      ]
+    },
+    {
+      "id": "maths-binomial-theorem_Q090",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Even-power coefficient sum of mirror-pair subtraction (2 + 2x)^4 - (2 - 2x)^4:",
+        "hi": "दर्पण-युग्म अंतर (2 + 2x)^4 - (2 - 2x)^4 के सम-घात गुणांकों का योग:"
+      },
+      "options": [
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "0",
+          "hi": "0"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        },
+        {
+          "en": "-2",
+          "hi": "-2"
+        }
+      ]
+    },
+    {
+      "id": "maths-binomial-theorem_Q091",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Odd-power coefficient sum of mirror-pair subtraction (3 + 3x)^6 - (3 - 3x)^6:",
+        "hi": "दर्पण-युग्म अंतर (3 + 3x)^6 - (3 - 3x)^6 के विषम-घात गुणांकों का योग:"
+      },
+      "options": [
+        {
+          "en": "46654",
+          "hi": "46654"
+        },
+        {
+          "en": "46661",
+          "hi": "46661"
+        },
+        {
+          "en": "46656",
+          "hi": "46656"
+        },
+        {
+          "en": "46657",
+          "hi": "46657"
+        }
+      ]
+    },
+    {
+      "id": "maths-binomial-theorem_Q092",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Sum of x^0 and x^1 coefficients in mirror-pair subtraction (4 + 1x)^4 - (4 - 1x)^4:",
+        "hi": "दर्पण-युग्म अंतर (4 + 1x)^4 - (4 - 1x)^4 में x^0 व x^1 गुणांकों का योग:"
+      },
+      "options": [
+        {
+          "en": "513",
+          "hi": "513"
+        },
+        {
+          "en": "510",
+          "hi": "510"
+        },
+        {
+          "en": "517",
+          "hi": "517"
+        },
+        {
+          "en": "512",
+          "hi": "512"
+        }
+      ]
+    },
+    {
+      "id": "maths-binomial-theorem_Q093",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Constant term of mixed-root product (1 + 4x)^7·(1 + 2x):",
+        "hi": "मिश्रित-मूल गुणनफल (1 + 4x)^7·(1 + 2x) का अचर पद:"
+      },
+      "options": [
+        {
+          "en": "1",
+          "hi": "1"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "-1",
+          "hi": "-1"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        }
+      ]
+    },
+    {
+      "id": "maths-binomial-theorem_Q094",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Linear x-coefficient of mixed-root product (1 + 2x)^5·(1 + 3x):",
+        "hi": "मिश्रित-मूल गुणनफल (1 + 2x)^5·(1 + 3x) में x का गुणांक:"
+      },
+      "options": [
+        {
+          "en": "18",
+          "hi": "18"
+        },
+        {
+          "en": "13",
+          "hi": "13"
+        },
+        {
+          "en": "14",
+          "hi": "14"
+        },
+        {
+          "en": "11",
+          "hi": "11"
+        }
+      ]
+    },
+    {
+      "id": "maths-binomial-theorem_Q095",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Quadratic x^2-coefficient of mixed-root product (1 + 3x)^7·(1 + 1x):",
+        "hi": "मिश्रित-मूल गुणनफल (1 + 3x)^7·(1 + 1x) में x^2 का गुणांक:"
+      },
+      "options": [
+        {
+          "en": "208",
+          "hi": "208"
+        },
+        {
+          "en": "215",
+          "hi": "215"
+        },
+        {
+          "en": "210",
+          "hi": "210"
+        },
+        {
+          "en": "211",
+          "hi": "211"
+        }
+      ]
+    },
+    {
+      "id": "maths-binomial-theorem_Q096",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Value at x=1 for mixed-root product (1 + 4x)^5·(1 + 2x):",
+        "hi": "x=1 पर मिश्रित-मूल गुणनफल (1 + 4x)^5·(1 + 2x) का मान:"
+      },
+      "options": [
+        {
+          "en": "9376",
+          "hi": "9376"
+        },
+        {
+          "en": "9373",
+          "hi": "9373"
+        },
+        {
+          "en": "9380",
+          "hi": "9380"
+        },
+        {
+          "en": "9375",
+          "hi": "9375"
+        }
+      ]
+    },
+    {
+      "id": "maths-binomial-theorem_Q097",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Even-power coefficient sum of mixed-root product (1 + 3x)^5·(1 + 1x):",
+        "hi": "मिश्रित-मूल गुणनफल (1 + 3x)^5·(1 + 1x) के सम-घात गुणांकों का योग:"
+      },
+      "options": [
+        {
+          "en": "1024",
+          "hi": "1024"
+        },
+        {
+          "en": "1025",
+          "hi": "1025"
+        },
+        {
+          "en": "1022",
+          "hi": "1022"
+        },
+        {
+          "en": "1029",
+          "hi": "1029"
+        }
+      ]
+    },
+    {
+      "id": "maths-binomial-theorem_Q098",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Odd-power coefficient sum of mixed-root product (1 + 4x)^7·(1 + 2x):",
+        "hi": "मिश्रित-मूल गुणनफल (1 + 4x)^7·(1 + 2x) के विषम-घात गुणांकों का योग:"
+      },
+      "options": [
+        {
+          "en": "116099",
+          "hi": "116099"
+        },
+        {
+          "en": "116094",
+          "hi": "116094"
+        },
+        {
+          "en": "116095",
+          "hi": "116095"
+        },
+        {
+          "en": "116092",
+          "hi": "116092"
+        }
+      ]
+    },
+    {
+      "id": "maths-binomial-theorem_Q099",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Sum of x^0 and x^1 coefficients in mixed-root product (1 + 2x)^5·(1 + 3x):",
+        "hi": "मिश्रित-मूल गुणनफल (1 + 2x)^5·(1 + 3x) में x^0 व x^1 गुणांकों का योग:"
+      },
+      "options": [
+        {
+          "en": "12",
+          "hi": "12"
+        },
+        {
+          "en": "19",
+          "hi": "19"
+        },
+        {
+          "en": "14",
+          "hi": "14"
+        },
+        {
+          "en": "15",
+          "hi": "15"
+        }
+      ]
+    },
+    {
+      "id": "maths-binomial-theorem_Q100",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Total of first three coefficients in mixed-root product (1 + 3x)^7·(1 + 1x):",
+        "hi": "मिश्रित-मूल गुणनफल (1 + 3x)^7·(1 + 1x) के प्रथम तीन गुणांकों का योग:"
+      },
+      "options": [
+        {
+          "en": "234",
+          "hi": "234"
+        },
+        {
+          "en": "231",
+          "hi": "231"
+        },
+        {
+          "en": "238",
+          "hi": "238"
+        },
+        {
+          "en": "233",
+          "hi": "233"
+        }
+      ]
+    },
+    {
+      "id": "maths-binomial-theorem_Q101",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Constant term of opposite-sign product (1 + 2x)^4·(1 - 1x):",
+        "hi": "विपरीत-चिह्न गुणनफल (1 + 2x)^4·(1 - 1x) का अचर पद:"
+      },
+      "options": [
+        {
+          "en": "1",
+          "hi": "1"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "-1",
+          "hi": "-1"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        }
+      ]
+    },
+    {
+      "id": "maths-binomial-theorem_Q102",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Linear x-coefficient of opposite-sign product (1 + 3x)^6·(1 - 2x):",
+        "hi": "विपरीत-चिह्न गुणनफल (1 + 3x)^6·(1 - 2x) में x का गुणांक:"
+      },
+      "options": [
+        {
+          "en": "21",
+          "hi": "21"
+        },
+        {
+          "en": "16",
+          "hi": "16"
+        },
+        {
+          "en": "17",
+          "hi": "17"
+        },
+        {
+          "en": "14",
+          "hi": "14"
+        }
+      ]
+    },
+    {
+      "id": "maths-binomial-theorem_Q103",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Quadratic x^2-coefficient of opposite-sign product (1 + 4x)^4·(1 - 3x):",
+        "hi": "विपरीत-चिह्न गुणनफल (1 + 4x)^4·(1 - 3x) में x^2 का गुणांक:"
+      },
+      "options": [
+        {
+          "en": "46",
+          "hi": "46"
+        },
+        {
+          "en": "53",
+          "hi": "53"
+        },
+        {
+          "en": "48",
+          "hi": "48"
+        },
+        {
+          "en": "49",
+          "hi": "49"
+        }
+      ]
+    },
+    {
+      "id": "maths-binomial-theorem_Q104",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Value at x=1 for opposite-sign product (1 + 2x)^6·(1 - 1x):",
+        "hi": "x=1 पर विपरीत-चिह्न गुणनफल (1 + 2x)^6·(1 - 1x) का मान:"
+      },
+      "options": [
+        {
+          "en": "1",
+          "hi": "1"
+        },
+        {
+          "en": "-2",
+          "hi": "-2"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "0",
+          "hi": "0"
+        }
+      ]
+    },
+    {
+      "id": "maths-binomial-theorem_Q105",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Even-power coefficient sum of opposite-sign product (1 + 4x)^6·(1 - 3x):",
+        "hi": "विपरीत-चिह्न गुणनफल (1 + 4x)^6·(1 - 3x) के सम-घात गुणांकों का योग:"
+      },
+      "options": [
+        {
+          "en": "-14167",
+          "hi": "-14167"
+        },
+        {
+          "en": "-14166",
+          "hi": "-14166"
+        },
+        {
+          "en": "-14169",
+          "hi": "-14169"
+        },
+        {
+          "en": "-14162",
+          "hi": "-14162"
+        }
+      ]
+    },
+    {
+      "id": "maths-binomial-theorem_Q106",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Odd-power coefficient sum of opposite-sign product (1 + 2x)^4·(1 - 1x):",
+        "hi": "विपरीत-चिह्न गुणनफल (1 + 2x)^4·(1 - 1x) के विषम-घात गुणांकों का योग:"
+      },
+      "options": [
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "-1",
+          "hi": "-1"
+        },
+        {
+          "en": "0",
+          "hi": "0"
+        },
+        {
+          "en": "-3",
+          "hi": "-3"
+        }
+      ]
+    },
+    {
+      "id": "maths-binomial-theorem_Q107",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Sum of x^0 and x^1 coefficients in opposite-sign product (1 + 3x)^6·(1 - 2x):",
+        "hi": "विपरीत-चिह्न गुणनफल (1 + 3x)^6·(1 - 2x) में x^0 व x^1 गुणांकों का योग:"
+      },
+      "options": [
+        {
+          "en": "15",
+          "hi": "15"
+        },
+        {
+          "en": "22",
+          "hi": "22"
+        },
+        {
+          "en": "17",
+          "hi": "17"
+        },
+        {
+          "en": "18",
+          "hi": "18"
+        }
+      ]
+    },
+    {
+      "id": "maths-binomial-theorem_Q108",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Total of first three coefficients in opposite-sign product (1 + 4x)^4·(1 - 3x):",
+        "hi": "विपरीत-चिह्न गुणनफल (1 + 4x)^4·(1 - 3x) के प्रथम तीन गुणांकों का योग:"
+      },
+      "options": [
+        {
+          "en": "63",
+          "hi": "63"
+        },
+        {
+          "en": "60",
+          "hi": "60"
+        },
+        {
+          "en": "67",
+          "hi": "67"
+        },
+        {
+          "en": "62",
+          "hi": "62"
+        }
+      ]
+    },
+    {
+      "id": "maths-binomial-theorem_Q109",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Constant term of square-weighted product (1 + 3x)^2·(1 + 3x)^5:",
+        "hi": "वर्ग-भारित गुणनफल (1 + 3x)^2·(1 + 3x)^5 का अचर पद:"
+      },
+      "options": [
+        {
+          "en": "1",
+          "hi": "1"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "-1",
+          "hi": "-1"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        }
+      ]
+    },
+    {
+      "id": "maths-binomial-theorem_Q110",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Linear x-coefficient of square-weighted product (1 + 4x)^2·(1 + 1x)^7:",
+        "hi": "वर्ग-भारित गुणनफल (1 + 4x)^2·(1 + 1x)^7 में x का गुणांक:"
+      },
+      "options": [
+        {
+          "en": "20",
+          "hi": "20"
+        },
+        {
+          "en": "15",
+          "hi": "15"
+        },
+        {
+          "en": "16",
+          "hi": "16"
+        },
+        {
+          "en": "13",
+          "hi": "13"
+        }
+      ]
+    },
+    {
+      "id": "maths-binomial-theorem_Q111",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Quadratic x^2-coefficient of square-weighted product (1 + 2x)^2·(1 + 2x)^5:",
+        "hi": "वर्ग-भारित गुणनफल (1 + 2x)^2·(1 + 2x)^5 में x^2 का गुणांक:"
+      },
+      "options": [
+        {
+          "en": "82",
+          "hi": "82"
+        },
+        {
+          "en": "89",
+          "hi": "89"
+        },
+        {
+          "en": "84",
+          "hi": "84"
+        },
+        {
+          "en": "85",
+          "hi": "85"
+        }
+      ]
+    },
+    {
+      "id": "maths-binomial-theorem_Q112",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Value at x=1 for square-weighted product (1 + 3x)^2·(1 + 3x)^7:",
+        "hi": "x=1 पर वर्ग-भारित गुणनफल (1 + 3x)^2·(1 + 3x)^7 का मान:"
+      },
+      "options": [
+        {
+          "en": "262145",
+          "hi": "262145"
+        },
+        {
+          "en": "262142",
+          "hi": "262142"
+        },
+        {
+          "en": "262149",
+          "hi": "262149"
+        },
+        {
+          "en": "262144",
+          "hi": "262144"
+        }
+      ]
+    },
+    {
+      "id": "maths-binomial-theorem_Q113",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Even-power coefficient sum of square-weighted product (1 + 2x)^2·(1 + 2x)^7:",
+        "hi": "वर्ग-भारित गुणनफल (1 + 2x)^2·(1 + 2x)^7 के सम-घात गुणांकों का योग:"
+      },
+      "options": [
+        {
+          "en": "9841",
+          "hi": "9841"
+        },
+        {
+          "en": "9842",
+          "hi": "9842"
+        },
+        {
+          "en": "9839",
+          "hi": "9839"
+        },
+        {
+          "en": "9846",
+          "hi": "9846"
+        }
+      ]
+    },
+    {
+      "id": "maths-binomial-theorem_Q114",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Odd-power coefficient sum of square-weighted product (1 + 3x)^2·(1 + 3x)^5:",
+        "hi": "वर्ग-भारित गुणनफल (1 + 3x)^2·(1 + 3x)^5 के विषम-घात गुणांकों का योग:"
+      },
+      "options": [
+        {
+          "en": "8261",
+          "hi": "8261"
+        },
+        {
+          "en": "8256",
+          "hi": "8256"
+        },
+        {
+          "en": "8257",
+          "hi": "8257"
+        },
+        {
+          "en": "8254",
+          "hi": "8254"
+        }
+      ]
+    },
+    {
+      "id": "maths-binomial-theorem_Q115",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Sum of x^0 and x^1 coefficients in square-weighted product (1 + 4x)^2·(1 + 1x)^7:",
+        "hi": "वर्ग-भारित गुणनफल (1 + 4x)^2·(1 + 1x)^7 में x^0 व x^1 गुणांकों का योग:"
+      },
+      "options": [
+        {
+          "en": "14",
+          "hi": "14"
+        },
+        {
+          "en": "21",
+          "hi": "21"
+        },
+        {
+          "en": "16",
+          "hi": "16"
+        },
+        {
+          "en": "17",
+          "hi": "17"
+        }
+      ]
+    },
+    {
+      "id": "maths-binomial-theorem_Q116",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Total of first three coefficients in square-weighted product (1 + 2x)^2·(1 + 2x)^5:",
+        "hi": "वर्ग-भारित गुणनफल (1 + 2x)^2·(1 + 2x)^5 के प्रथम तीन गुणांकों का योग:"
+      },
+      "options": [
+        {
+          "en": "100",
+          "hi": "100"
+        },
+        {
+          "en": "97",
+          "hi": "97"
+        },
+        {
+          "en": "104",
+          "hi": "104"
+        },
+        {
+          "en": "99",
+          "hi": "99"
+        }
+      ]
+    },
+    {
+      "id": "maths-binomial-theorem_Q117",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Constant term of conjugate-factor power [(1 + 4x)(1 - 4x)]^6:",
+        "hi": "संयुग्मी-गुणनखंड घात [(1 + 4x)(1 - 4x)]^6 का अचर पद:"
+      },
+      "options": [
+        {
+          "en": "1",
+          "hi": "1"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "-1",
+          "hi": "-1"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        }
+      ]
+    },
+    {
+      "id": "maths-binomial-theorem_Q118",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Linear x-coefficient of conjugate-factor power [(1 + 2x)(1 - 2x)]^4:",
+        "hi": "संयुग्मी-गुणनखंड घात [(1 + 2x)(1 - 2x)]^4 में x का गुणांक:"
+      },
+      "options": [
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "0",
+          "hi": "0"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        },
+        {
+          "en": "-2",
+          "hi": "-2"
+        }
+      ]
+    },
+    {
+      "id": "maths-binomial-theorem_Q119",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Quadratic x^2-coefficient of conjugate-factor power [(1 + 3x)(1 - 3x)]^6:",
+        "hi": "संयुग्मी-गुणनखंड घात [(1 + 3x)(1 - 3x)]^6 में x^2 का गुणांक:"
+      },
+      "options": [
+        {
+          "en": "-56",
+          "hi": "-56"
+        },
+        {
+          "en": "-49",
+          "hi": "-49"
+        },
+        {
+          "en": "-54",
+          "hi": "-54"
+        },
+        {
+          "en": "-53",
+          "hi": "-53"
+        }
+      ]
+    },
+    {
+      "id": "maths-binomial-theorem_Q120",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Value at x=1 for conjugate-factor power [(1 + 4x)(1 - 4x)]^4:",
+        "hi": "x=1 पर संयुग्मी-गुणनखंड घात [(1 + 4x)(1 - 4x)]^4 का मान:"
+      },
+      "options": [
+        {
+          "en": "50626",
+          "hi": "50626"
+        },
+        {
+          "en": "50623",
+          "hi": "50623"
+        },
+        {
+          "en": "50630",
+          "hi": "50630"
+        },
+        {
+          "en": "50625",
+          "hi": "50625"
+        }
+      ]
+    },
+    {
+      "id": "maths-binomial-theorem_Q121",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Even-power coefficient sum of conjugate-factor power [(1 + 3x)(1 - 3x)]^4:",
+        "hi": "संयुग्मी-गुणनखंड घात [(1 + 3x)(1 - 3x)]^4 के सम-घात गुणांकों का योग:"
+      },
+      "options": [
+        {
+          "en": "4096",
+          "hi": "4096"
+        },
+        {
+          "en": "4097",
+          "hi": "4097"
+        },
+        {
+          "en": "4094",
+          "hi": "4094"
+        },
+        {
+          "en": "4101",
+          "hi": "4101"
+        }
+      ]
+    },
+    {
+      "id": "maths-binomial-theorem_Q122",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Odd-power coefficient sum of conjugate-factor power [(1 + 4x)(1 - 4x)]^6:",
+        "hi": "संयुग्मी-गुणनखंड घात [(1 + 4x)(1 - 4x)]^6 के विषम-घात गुणांकों का योग:"
+      },
+      "options": [
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "0",
+          "hi": "0"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        },
+        {
+          "en": "-2",
+          "hi": "-2"
+        }
+      ]
+    },
+    {
+      "id": "maths-binomial-theorem_Q123",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Sum of x^0 and x^1 coefficients in conjugate-factor power [(1 + 2x)(1 - 2x)]^4:",
+        "hi": "संयुग्मी-गुणनखंड घात [(1 + 2x)(1 - 2x)]^4 में x^0 व x^1 गुणांकों का योग:"
+      },
+      "options": [
+        {
+          "en": "-1",
+          "hi": "-1"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        }
+      ]
+    },
+    {
+      "id": "maths-binomial-theorem_Q124",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Total of first three coefficients in conjugate-factor power [(1 + 3x)(1 - 3x)]^6:",
+        "hi": "संयुग्मी-गुणनखंड घात [(1 + 3x)(1 - 3x)]^6 के प्रथम तीन गुणांकों का योग:"
+      },
+      "options": [
+        {
+          "en": "-52",
+          "hi": "-52"
+        },
+        {
+          "en": "-55",
+          "hi": "-55"
+        },
+        {
+          "en": "-48",
+          "hi": "-48"
+        },
+        {
+          "en": "-53",
+          "hi": "-53"
+        }
+      ]
+    },
+    {
+      "id": "maths-binomial-theorem_Q125",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Constant term of zero-constant truncation (1 + 2x)^7 - 1:",
+        "hi": "शून्य-अचर खंडित रूप (1 + 2x)^7 - 1 का अचर पद:"
+      },
+      "options": [
+        {
+          "en": "0",
+          "hi": "0"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        },
+        {
+          "en": "-2",
+          "hi": "-2"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        }
+      ]
+    },
+    {
+      "id": "maths-binomial-theorem_Q126",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Linear x-coefficient of zero-constant truncation (1 + 3x)^5 - 1:",
+        "hi": "शून्य-अचर खंडित रूप (1 + 3x)^5 - 1 में x का गुणांक:"
+      },
+      "options": [
+        {
+          "en": "20",
+          "hi": "20"
+        },
+        {
+          "en": "15",
+          "hi": "15"
+        },
+        {
+          "en": "16",
+          "hi": "16"
+        },
+        {
+          "en": "13",
+          "hi": "13"
+        }
+      ]
+    },
+    {
+      "id": "maths-binomial-theorem_Q127",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Quadratic x^2-coefficient of zero-constant truncation (1 + 4x)^7 - 1:",
+        "hi": "शून्य-अचर खंडित रूप (1 + 4x)^7 - 1 में x^2 का गुणांक:"
+      },
+      "options": [
+        {
+          "en": "334",
+          "hi": "334"
+        },
+        {
+          "en": "341",
+          "hi": "341"
+        },
+        {
+          "en": "336",
+          "hi": "336"
+        },
+        {
+          "en": "337",
+          "hi": "337"
+        }
+      ]
+    },
+    {
+      "id": "maths-binomial-theorem_Q128",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Value at x=1 for zero-constant truncation (1 + 2x)^5 - 1:",
+        "hi": "x=1 पर शून्य-अचर खंडित रूप (1 + 2x)^5 - 1 का मान:"
+      },
+      "options": [
+        {
+          "en": "243",
+          "hi": "243"
+        },
+        {
+          "en": "240",
+          "hi": "240"
+        },
+        {
+          "en": "247",
+          "hi": "247"
+        },
+        {
+          "en": "242",
+          "hi": "242"
+        }
+      ]
+    },
+    {
+      "id": "maths-binomial-theorem_Q129",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Even-power coefficient sum of zero-constant truncation (1 + 4x)^5 - 1:",
+        "hi": "शून्य-अचर खंडित रूप (1 + 4x)^5 - 1 के सम-घात गुणांकों का योग:"
+      },
+      "options": [
+        {
+          "en": "1440",
+          "hi": "1440"
+        },
+        {
+          "en": "1441",
+          "hi": "1441"
+        },
+        {
+          "en": "1438",
+          "hi": "1438"
+        },
+        {
+          "en": "1445",
+          "hi": "1445"
+        }
+      ]
+    },
+    {
+      "id": "maths-binomial-theorem_Q130",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Odd-power coefficient sum of zero-constant truncation (1 + 2x)^7 - 1:",
+        "hi": "शून्य-अचर खंडित रूप (1 + 2x)^7 - 1 के विषम-घात गुणांकों का योग:"
+      },
+      "options": [
+        {
+          "en": "1099",
+          "hi": "1099"
+        },
+        {
+          "en": "1094",
+          "hi": "1094"
+        },
+        {
+          "en": "1095",
+          "hi": "1095"
+        },
+        {
+          "en": "1092",
+          "hi": "1092"
+        }
+      ]
+    },
+    {
+      "id": "maths-binomial-theorem_Q131",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Sum of x^0 and x^1 coefficients in zero-constant truncation (1 + 3x)^5 - 1:",
+        "hi": "शून्य-अचर खंडित रूप (1 + 3x)^5 - 1 में x^0 व x^1 गुणांकों का योग:"
+      },
+      "options": [
+        {
+          "en": "13",
+          "hi": "13"
+        },
+        {
+          "en": "20",
+          "hi": "20"
+        },
+        {
+          "en": "15",
+          "hi": "15"
+        },
+        {
+          "en": "16",
+          "hi": "16"
+        }
+      ]
+    },
+    {
+      "id": "maths-binomial-theorem_Q132",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Total of first three coefficients in zero-constant truncation (1 + 4x)^7 - 1:",
+        "hi": "शून्य-अचर खंडित रूप (1 + 4x)^7 - 1 के प्रथम तीन गुणांकों का योग:"
+      },
+      "options": [
+        {
+          "en": "365",
+          "hi": "365"
+        },
+        {
+          "en": "362",
+          "hi": "362"
+        },
+        {
+          "en": "369",
+          "hi": "369"
+        },
+        {
+          "en": "364",
+          "hi": "364"
+        }
+      ]
+    },
+    {
+      "id": "maths-binomial-theorem_Q133",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Constant term of linear-subtracted remainder (1 + 3x)^4 - 1 - 12x:",
+        "hi": "रैखिक-घटाव अवशेष (1 + 3x)^4 - 1 - 12x का अचर पद:"
+      },
+      "options": [
+        {
+          "en": "0",
+          "hi": "0"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        },
+        {
+          "en": "-2",
+          "hi": "-2"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        }
+      ]
+    },
+    {
+      "id": "maths-binomial-theorem_Q134",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Linear x-coefficient of linear-subtracted remainder (1 + 4x)^6 - 1 - 24x:",
+        "hi": "रैखिक-घटाव अवशेष (1 + 4x)^6 - 1 - 24x में x का गुणांक:"
+      },
+      "options": [
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "0",
+          "hi": "0"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        },
+        {
+          "en": "-2",
+          "hi": "-2"
+        }
+      ]
+    },
+    {
+      "id": "maths-binomial-theorem_Q135",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Value at x=1 for linear-subtracted remainder (1 + 3x)^6 - 1 - 18x:",
+        "hi": "x=1 पर रैखिक-घटाव अवशेष (1 + 3x)^6 - 1 - 18x का मान:"
+      },
+      "options": [
+        {
+          "en": "4075",
+          "hi": "4075"
+        },
+        {
+          "en": "4082",
+          "hi": "4082"
+        },
+        {
+          "en": "4077",
+          "hi": "4077"
+        },
+        {
+          "en": "4078",
+          "hi": "4078"
+        }
+      ]
+    },
+    {
+      "id": "maths-binomial-theorem_Q136",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Even-power coefficient sum of linear-subtracted remainder (1 + 2x)^6 - 1 - 12x:",
+        "hi": "रैखिक-घटाव अवशेष (1 + 2x)^6 - 1 - 12x के सम-घात गुणांकों का योग:"
+      },
+      "options": [
+        {
+          "en": "365",
+          "hi": "365"
+        },
+        {
+          "en": "362",
+          "hi": "362"
+        },
+        {
+          "en": "369",
+          "hi": "369"
+        },
+        {
+          "en": "364",
+          "hi": "364"
+        }
+      ]
+    },
+    {
+      "id": "maths-binomial-theorem_Q137",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Odd-power coefficient sum of linear-subtracted remainder (1 + 3x)^4 - 1 - 12x:",
+        "hi": "रैखिक-घटाव अवशेष (1 + 3x)^4 - 1 - 12x के विषम-घात गुणांकों का योग:"
+      },
+      "options": [
+        {
+          "en": "108",
+          "hi": "108"
+        },
+        {
+          "en": "109",
+          "hi": "109"
+        },
+        {
+          "en": "106",
+          "hi": "106"
+        },
+        {
+          "en": "113",
+          "hi": "113"
+        }
+      ]
+    },
+    {
+      "id": "maths-binomial-theorem_Q138",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Sum of x^0 and x^1 coefficients in linear-subtracted remainder (1 + 4x)^6 - 1 - 24x:",
+        "hi": "रैखिक-घटाव अवशेष (1 + 4x)^6 - 1 - 24x में x^0 व x^1 गुणांकों का योग:"
+      },
+      "options": [
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "0",
+          "hi": "0"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        },
+        {
+          "en": "-2",
+          "hi": "-2"
+        }
+      ]
+    },
+    {
+      "id": "maths-binomial-theorem_Q139",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Total of first three coefficients in linear-subtracted remainder (1 + 2x)^4 - 1 - 8x:",
+        "hi": "रैखिक-घटाव अवशेष (1 + 2x)^4 - 1 - 8x के प्रथम तीन गुणांकों का योग:"
+      },
+      "options": [
+        {
+          "en": "22",
+          "hi": "22"
+        },
+        {
+          "en": "29",
+          "hi": "29"
+        },
+        {
+          "en": "24",
+          "hi": "24"
+        },
+        {
+          "en": "25",
+          "hi": "25"
+        }
+      ]
+    },
+    {
+      "id": "maths-binomial-theorem_Q140",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Constant term of swapped-coefficient sum (4 + 2x)^5 + (2 + 4x)^5:",
+        "hi": "विनिमय-गुणांक योग (4 + 2x)^5 + (2 + 4x)^5 का अचर पद:"
+      },
+      "options": [
+        {
+          "en": "1057",
+          "hi": "1057"
+        },
+        {
+          "en": "1054",
+          "hi": "1054"
+        },
+        {
+          "en": "1061",
+          "hi": "1061"
+        },
+        {
+          "en": "1056",
+          "hi": "1056"
+        }
+      ]
+    },
+    {
+      "id": "maths-binomial-theorem_Q141",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Linear x-coefficient of swapped-coefficient sum (2 + 3x)^7 + (3 + 2x)^7:",
+        "hi": "विनिमय-गुणांक योग (2 + 3x)^7 + (3 + 2x)^7 में x का गुणांक:"
+      },
+      "options": [
+        {
+          "en": "11550",
+          "hi": "11550"
+        },
+        {
+          "en": "11551",
+          "hi": "11551"
+        },
+        {
+          "en": "11548",
+          "hi": "11548"
+        },
+        {
+          "en": "11555",
+          "hi": "11555"
+        }
+      ]
+    },
+    {
+      "id": "maths-binomial-theorem_Q142",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Quadratic x^2-coefficient of swapped-coefficient sum (3 + 1x)^5 + (1 + 3x)^5:",
+        "hi": "विनिमय-गुणांक योग (3 + 1x)^5 + (1 + 3x)^5 में x^2 का गुणांक:"
+      },
+      "options": [
+        {
+          "en": "365",
+          "hi": "365"
+        },
+        {
+          "en": "360",
+          "hi": "360"
+        },
+        {
+          "en": "361",
+          "hi": "361"
+        },
+        {
+          "en": "358",
+          "hi": "358"
+        }
+      ]
+    },
+    {
+      "id": "maths-binomial-theorem_Q143",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Value at x=1 for swapped-coefficient sum (4 + 2x)^7 + (2 + 4x)^7:",
+        "hi": "x=1 पर विनिमय-गुणांक योग (4 + 2x)^7 + (2 + 4x)^7 का मान:"
+      },
+      "options": [
+        {
+          "en": "559870",
+          "hi": "559870"
+        },
+        {
+          "en": "559877",
+          "hi": "559877"
+        },
+        {
+          "en": "559872",
+          "hi": "559872"
+        },
+        {
+          "en": "559873",
+          "hi": "559873"
+        }
+      ]
+    },
+    {
+      "id": "maths-binomial-theorem_Q144",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Even-power coefficient sum of swapped-coefficient sum (3 + 1x)^7 + (1 + 3x)^7:",
+        "hi": "विनिमय-गुणांक योग (3 + 1x)^7 + (1 + 3x)^7 के सम-घात गुणांकों का योग:"
+      },
+      "options": [
+        {
+          "en": "16385",
+          "hi": "16385"
+        },
+        {
+          "en": "16382",
+          "hi": "16382"
+        },
+        {
+          "en": "16389",
+          "hi": "16389"
+        },
+        {
+          "en": "16384",
+          "hi": "16384"
+        }
+      ]
+    },
+    {
+      "id": "maths-binomial-theorem_Q145",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Odd-power coefficient sum of swapped-coefficient sum (4 + 2x)^5 + (2 + 4x)^5:",
+        "hi": "विनिमय-गुणांक योग (4 + 2x)^5 + (2 + 4x)^5 के विषम-घात गुणांकों का योग:"
+      },
+      "options": [
+        {
+          "en": "7776",
+          "hi": "7776"
+        },
+        {
+          "en": "7777",
+          "hi": "7777"
+        },
+        {
+          "en": "7774",
+          "hi": "7774"
+        },
+        {
+          "en": "7781",
+          "hi": "7781"
+        }
+      ]
+    },
+    {
+      "id": "maths-binomial-theorem_Q146",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Sum of x^0 and x^1 coefficients in swapped-coefficient sum (2 + 3x)^7 + (3 + 2x)^7:",
+        "hi": "विनिमय-गुणांक योग (2 + 3x)^7 + (3 + 2x)^7 में x^0 व x^1 गुणांकों का योग:"
+      },
+      "options": [
+        {
+          "en": "13870",
+          "hi": "13870"
+        },
+        {
+          "en": "13865",
+          "hi": "13865"
+        },
+        {
+          "en": "13866",
+          "hi": "13866"
+        },
+        {
+          "en": "13863",
+          "hi": "13863"
+        }
+      ]
+    },
+    {
+      "id": "maths-binomial-theorem_Q147",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Total of first three coefficients in swapped-coefficient sum (3 + 1x)^5 + (1 + 3x)^5:",
+        "hi": "विनिमय-गुणांक योग (3 + 1x)^5 + (1 + 3x)^5 के प्रथम तीन गुणांकों का योग:"
+      },
+      "options": [
+        {
+          "en": "1022",
+          "hi": "1022"
+        },
+        {
+          "en": "1029",
+          "hi": "1029"
+        },
+        {
+          "en": "1024",
+          "hi": "1024"
+        },
+        {
+          "en": "1025",
+          "hi": "1025"
+        }
+      ]
+    },
+    {
+      "id": "maths-binomial-theorem_Q148",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Constant term of quadratic-coupled product (1 + 2x)^6·(1 + 1x)^2:",
+        "hi": "द्विघात-युग्मित गुणनफल (1 + 2x)^6·(1 + 1x)^2 का अचर पद:"
+      },
+      "options": [
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "-1",
+          "hi": "-1"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        }
+      ]
+    },
+    {
+      "id": "maths-binomial-theorem_Q149",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Linear x-coefficient of quadratic-coupled product (1 + 3x)^4·(1 + 2x)^2:",
+        "hi": "द्विघात-युग्मित गुणनफल (1 + 3x)^4·(1 + 2x)^2 में x का गुणांक:"
+      },
+      "options": [
+        {
+          "en": "16",
+          "hi": "16"
+        },
+        {
+          "en": "17",
+          "hi": "17"
+        },
+        {
+          "en": "14",
+          "hi": "14"
+        },
+        {
+          "en": "21",
+          "hi": "21"
+        }
+      ]
+    },
+    {
+      "id": "maths-binomial-theorem_Q150",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Value at x=1 for quadratic-coupled product (1 + 2x)^4·(1 + 1x)^2:",
+        "hi": "x=1 पर द्विघात-युग्मित गुणनफल (1 + 2x)^4·(1 + 1x)^2 का मान:"
+      },
+      "options": [
+        {
+          "en": "329",
+          "hi": "329"
+        },
+        {
+          "en": "324",
+          "hi": "324"
+        },
+        {
+          "en": "325",
+          "hi": "325"
+        },
+        {
+          "en": "322",
+          "hi": "322"
+        }
+      ]
+    },
+    {
+      "id": "maths-binomial-theorem_Q151",
+      "difficulty": "Very Hard",
+      "question": {
+        "en": "Evaluate the sum of squares of binomial coefficients: ∑_{k=0}^{4} [C(4, k)]².",
+        "hi": "द्विपद गुणांकों के वर्गों का योग ∑_{k=0}^{4} [C(4, k)]² ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "256",
+          "hi": "256"
+        },
+        {
+          "en": "56",
+          "hi": "56"
+        },
+        {
+          "en": "16",
+          "hi": "16"
+        },
+        {
+          "en": "70",
+          "hi": "70"
+        }
+      ]
+    },
+    {
+      "id": "maths-binomial-theorem_Q152",
+      "difficulty": "Very Hard",
+      "question": {
+        "en": "Evaluate ∑_{k=1}^{4} k² · C(4, k).",
+        "hi": "योग ∑_{k=1}^{4} k² · C(4, k) का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "64",
+          "hi": "64"
+        },
+        {
+          "en": "80",
+          "hi": "80"
+        },
+        {
+          "en": "32",
+          "hi": "32"
+        },
+        {
+          "en": "96",
+          "hi": "96"
+        }
+      ]
+    },
+    {
+      "id": "maths-binomial-theorem_Q153",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Even-power coefficient sum of quadratic-coupled product (1 + 4x)^4·(1 + 3x)^2:",
+        "hi": "द्विघात-युग्मित गुणनफल (1 + 4x)^4·(1 + 3x)^2 के सम-घात गुणांकों का योग:"
+      },
+      "options": [
+        {
+          "en": "5160",
+          "hi": "5160"
+        },
+        {
+          "en": "5167",
+          "hi": "5167"
+        },
+        {
+          "en": "5162",
+          "hi": "5162"
+        },
+        {
+          "en": "5163",
+          "hi": "5163"
+        }
+      ]
+    },
+    {
+      "id": "maths-binomial-theorem_Q154",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Odd-power coefficient sum of quadratic-coupled product (1 + 2x)^6·(1 + 1x)^2:",
+        "hi": "द्विघात-युग्मित गुणनफल (1 + 2x)^6·(1 + 1x)^2 के विषम-घात गुणांकों का योग:"
+      },
+      "options": [
+        {
+          "en": "1459",
+          "hi": "1459"
+        },
+        {
+          "en": "1456",
+          "hi": "1456"
+        },
+        {
+          "en": "1463",
+          "hi": "1463"
+        },
+        {
+          "en": "1458",
+          "hi": "1458"
+        }
+      ]
+    },
+    {
+      "id": "maths-binomial-theorem_Q155",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Sum of x^0 and x^1 coefficients in quadratic-coupled product (1 + 3x)^4·(1 + 2x)^2:",
+        "hi": "द्विघात-युग्मित गुणनफल (1 + 3x)^4·(1 + 2x)^2 में x^0 व x^1 गुणांकों का योग:"
+      },
+      "options": [
+        {
+          "en": "17",
+          "hi": "17"
+        },
+        {
+          "en": "18",
+          "hi": "18"
+        },
+        {
+          "en": "15",
+          "hi": "15"
+        },
+        {
+          "en": "22",
+          "hi": "22"
+        }
+      ]
+    },
+    {
+      "id": "maths-binomial-theorem_Q156",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Total of first three coefficients in quadratic-coupled product (1 + 4x)^6·(1 + 3x)^2:",
+        "hi": "द्विघात-युग्मित गुणनफल (1 + 4x)^6·(1 + 3x)^2 के प्रथम तीन गुणांकों का योग:"
+      },
+      "options": [
+        {
+          "en": "429",
+          "hi": "429"
+        },
+        {
+          "en": "424",
+          "hi": "424"
+        },
+        {
+          "en": "425",
+          "hi": "425"
+        },
+        {
+          "en": "422",
+          "hi": "422"
+        }
+      ]
+    },
+    {
+      "id": "maths-binomial-theorem_Q157",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Constant term of quartic-degree binomial (3 + 3x^4)^7:",
+        "hi": "चतुर्थ-घात द्विपद (3 + 3x^4)^7 का अचर पद:"
+      },
+      "options": [
+        {
+          "en": "2185",
+          "hi": "2185"
+        },
+        {
+          "en": "2192",
+          "hi": "2192"
+        },
+        {
+          "en": "2187",
+          "hi": "2187"
+        },
+        {
+          "en": "2188",
+          "hi": "2188"
+        }
+      ]
+    },
+    {
+      "id": "maths-binomial-theorem_Q158",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Linear x-coefficient of quartic-degree binomial (4 + 1x^4)^5:",
+        "hi": "चतुर्थ-घात द्विपद (4 + 1x^4)^5 में x का गुणांक:"
+      },
+      "options": [
+        {
+          "en": "1",
+          "hi": "1"
+        },
+        {
+          "en": "-2",
+          "hi": "-2"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "0",
+          "hi": "0"
+        }
+      ]
+    },
+    {
+      "id": "maths-binomial-theorem_Q159",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Quadratic x^2-coefficient of quartic-degree binomial (2 + 2x^4)^7:",
+        "hi": "चतुर्थ-घात द्विपद (2 + 2x^4)^7 में x^2 का गुणांक:"
+      },
+      "options": [
+        {
+          "en": "0",
+          "hi": "0"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        },
+        {
+          "en": "-2",
+          "hi": "-2"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        }
+      ]
+    },
+    {
+      "id": "maths-binomial-theorem_Q160",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Value at x=1 for quartic-degree binomial (3 + 3x^4)^5:",
+        "hi": "x=1 पर चतुर्थ-घात द्विपद (3 + 3x^4)^5 का मान:"
+      },
+      "options": [
+        {
+          "en": "7781",
+          "hi": "7781"
+        },
+        {
+          "en": "7776",
+          "hi": "7776"
+        },
+        {
+          "en": "7777",
+          "hi": "7777"
+        },
+        {
+          "en": "7774",
+          "hi": "7774"
+        }
+      ]
+    },
+    {
+      "id": "maths-binomial-theorem_Q161",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Odd-power coefficient sum of quartic-degree binomial (3 + 3x^4)^7:",
+        "hi": "चतुर्थ-घात द्विपद (3 + 3x^4)^7 के विषम-घात गुणांकों का योग:"
+      },
+      "options": [
+        {
+          "en": "-2",
+          "hi": "-2"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "0",
+          "hi": "0"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        }
+      ]
+    },
+    {
+      "id": "maths-binomial-theorem_Q162",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Sum of x^0 and x^1 coefficients in quartic-degree binomial (4 + 1x^4)^5:",
+        "hi": "चतुर्थ-घात द्विपद (4 + 1x^4)^5 में x^0 व x^1 गुणांकों का योग:"
+      },
+      "options": [
+        {
+          "en": "1025",
+          "hi": "1025"
+        },
+        {
+          "en": "1022",
+          "hi": "1022"
+        },
+        {
+          "en": "1029",
+          "hi": "1029"
+        },
+        {
+          "en": "1024",
+          "hi": "1024"
+        }
+      ]
+    },
+    {
+      "id": "maths-binomial-theorem_Q163",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Constant term of cubic-shifted binomial x^3·(4 + 2x)^4:",
+        "hi": "त्रिघात-स्थानांतरित द्विपद x^3·(4 + 2x)^4 का अचर पद:"
+      },
+      "options": [
+        {
+          "en": "0",
+          "hi": "0"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        },
+        {
+          "en": "-2",
+          "hi": "-2"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        }
+      ]
+    },
+    {
+      "id": "maths-binomial-theorem_Q164",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Linear x-coefficient of cubic-shifted binomial x^3·(2 + 3x)^6:",
+        "hi": "त्रिघात-स्थानांतरित द्विपद x^3·(2 + 3x)^6 में x का गुणांक:"
+      },
+      "options": [
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "0",
+          "hi": "0"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        },
+        {
+          "en": "-2",
+          "hi": "-2"
+        }
+      ]
+    },
+    {
+      "id": "maths-binomial-theorem_Q165",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Quadratic x^2-coefficient of cubic-shifted binomial x^3·(3 + 1x)^4:",
+        "hi": "त्रिघात-स्थानांतरित द्विपद x^3·(3 + 1x)^4 में x^2 का गुणांक:"
+      },
+      "options": [
+        {
+          "en": "-2",
+          "hi": "-2"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "0",
+          "hi": "0"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        }
+      ]
+    },
+    {
+      "id": "maths-binomial-theorem_Q166",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Value at x=1 for cubic-shifted binomial x^3·(4 + 2x)^6:",
+        "hi": "x=1 पर त्रिघात-स्थानांतरित द्विपद x^3·(4 + 2x)^6 का मान:"
+      },
+      "options": [
+        {
+          "en": "46657",
+          "hi": "46657"
+        },
+        {
+          "en": "46654",
+          "hi": "46654"
+        },
+        {
+          "en": "46661",
+          "hi": "46661"
+        },
+        {
+          "en": "46656",
+          "hi": "46656"
+        }
+      ]
+    },
+    {
+      "id": "maths-binomial-theorem_Q167",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Even-power coefficient sum of cubic-shifted binomial x^3·(3 + 1x)^6:",
+        "hi": "त्रिघात-स्थानांतरित द्विपद x^3·(3 + 1x)^6 के सम-घात गुणांकों का योग:"
+      },
+      "options": [
+        {
+          "en": "2016",
+          "hi": "2016"
+        },
+        {
+          "en": "2017",
+          "hi": "2017"
+        },
+        {
+          "en": "2014",
+          "hi": "2014"
+        },
+        {
+          "en": "2021",
+          "hi": "2021"
+        }
+      ]
+    },
+    {
+      "id": "maths-binomial-theorem_Q168",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Odd-power coefficient sum of cubic-shifted binomial x^3·(4 + 2x)^4:",
+        "hi": "त्रिघात-स्थानांतरित द्विपद x^3·(4 + 2x)^4 के विषम-घात गुणांकों का योग:"
+      },
+      "options": [
+        {
+          "en": "661",
+          "hi": "661"
+        },
+        {
+          "en": "656",
+          "hi": "656"
+        },
+        {
+          "en": "657",
+          "hi": "657"
+        },
+        {
+          "en": "654",
+          "hi": "654"
+        }
+      ]
+    },
+    {
+      "id": "maths-binomial-theorem_Q169",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Sum of x^0 and x^1 coefficients in cubic-shifted binomial x^3·(2 + 3x)^6:",
+        "hi": "त्रिघात-स्थानांतरित द्विपद x^3·(2 + 3x)^6 में x^0 व x^1 गुणांकों का योग:"
+      },
+      "options": [
+        {
+          "en": "-2",
+          "hi": "-2"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "0",
+          "hi": "0"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        }
+      ]
+    },
+    {
+      "id": "maths-binomial-theorem_Q170",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Constant term of double-binomial difference (2 + 1x)^5 - (1 + 2x)^5:",
+        "hi": "द्वि-द्विपद अंतर (2 + 1x)^5 - (1 + 2x)^5 का अचर पद:"
+      },
+      "options": [
+        {
+          "en": "32",
+          "hi": "32"
+        },
+        {
+          "en": "29",
+          "hi": "29"
+        },
+        {
+          "en": "36",
+          "hi": "36"
+        },
+        {
+          "en": "31",
+          "hi": "31"
+        }
+      ]
+    },
+    {
+      "id": "maths-binomial-theorem_Q171",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Linear x-coefficient of double-binomial difference (3 + 2x)^7 - (2 + 3x)^7:",
+        "hi": "द्वि-द्विपद अंतर (3 + 2x)^7 - (2 + 3x)^7 में x का गुणांक:"
+      },
+      "options": [
+        {
+          "en": "8862",
+          "hi": "8862"
+        },
+        {
+          "en": "8863",
+          "hi": "8863"
+        },
+        {
+          "en": "8860",
+          "hi": "8860"
+        },
+        {
+          "en": "8867",
+          "hi": "8867"
+        }
+      ]
+    },
+    {
+      "id": "maths-binomial-theorem_Q172",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Quadratic x^2-coefficient of double-binomial difference (4 + 3x)^5 - (3 + 4x)^5:",
+        "hi": "द्वि-द्विपद अंतर (4 + 3x)^5 - (3 + 4x)^5 में x^2 का गुणांक:"
+      },
+      "options": [
+        {
+          "en": "1445",
+          "hi": "1445"
+        },
+        {
+          "en": "1440",
+          "hi": "1440"
+        },
+        {
+          "en": "1441",
+          "hi": "1441"
+        },
+        {
+          "en": "1438",
+          "hi": "1438"
+        }
+      ]
+    },
+    {
+      "id": "maths-binomial-theorem_Q173",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Value at x=1 for double-binomial difference (2 + 1x)^7 - (1 + 2x)^7:",
+        "hi": "x=1 पर द्वि-द्विपद अंतर (2 + 1x)^7 - (1 + 2x)^7 का मान:"
+      },
+      "options": [
+        {
+          "en": "-2",
+          "hi": "-2"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "0",
+          "hi": "0"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        }
+      ]
+    },
+    {
+      "id": "maths-binomial-theorem_Q174",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Even-power coefficient sum of double-binomial difference (4 + 3x)^7 - (3 + 4x)^7:",
+        "hi": "द्वि-द्विपद अंतर (4 + 3x)^7 - (3 + 4x)^7 के सम-घात गुणांकों का योग:"
+      },
+      "options": [
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "-1",
+          "hi": "-1"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        }
+      ]
+    },
+    {
+      "id": "maths-binomial-theorem_Q175",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Odd-power coefficient sum of double-binomial difference (2 + 1x)^5 - (1 + 2x)^5:",
+        "hi": "द्वि-द्विपद अंतर (2 + 1x)^5 - (1 + 2x)^5 के विषम-घात गुणांकों का योग:"
+      },
+      "options": [
+        {
+          "en": "-1",
+          "hi": "-1"
+        },
+        {
+          "en": "0",
+          "hi": "0"
+        },
+        {
+          "en": "-3",
+          "hi": "-3"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        }
+      ]
+    },
+    {
+      "id": "maths-binomial-theorem_Q176",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Sum of x^0 and x^1 coefficients in double-binomial difference (3 + 2x)^7 - (2 + 3x)^7:",
+        "hi": "द्वि-द्विपद अंतर (3 + 2x)^7 - (2 + 3x)^7 में x^0 व x^1 गुणांकों का योग:"
+      },
+      "options": [
+        {
+          "en": "10926",
+          "hi": "10926"
+        },
+        {
+          "en": "10921",
+          "hi": "10921"
+        },
+        {
+          "en": "10922",
+          "hi": "10922"
+        },
+        {
+          "en": "10919",
+          "hi": "10919"
+        }
+      ]
+    },
+    {
+      "id": "maths-binomial-theorem_Q177",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Total of first three coefficients in double-binomial difference (4 + 3x)^5 - (3 + 4x)^5:",
+        "hi": "द्वि-द्विपद अंतर (4 + 3x)^5 - (3 + 4x)^5 के प्रथम तीन गुणांकों का योग:"
+      },
+      "options": [
+        {
+          "en": "4439",
+          "hi": "4439"
+        },
+        {
+          "en": "4446",
+          "hi": "4446"
+        },
+        {
+          "en": "4441",
+          "hi": "4441"
+        },
+        {
+          "en": "4442",
+          "hi": "4442"
+        }
+      ]
+    },
+    {
+      "id": "maths-binomial-theorem_Q178",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Constant term of linear-factor difference (1 + 3x)^6·(1 - 3x)^2:",
+        "hi": "रैखिक-गुणनखंड अंतर (1 + 3x)^6·(1 - 3x)^2 का अचर पद:"
+      },
+      "options": [
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "-1",
+          "hi": "-1"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        }
+      ]
+    },
+    {
+      "id": "maths-binomial-theorem_Q179",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Linear x-coefficient of linear-factor difference (1 + 4x)^4·(1 - 1x)^2:",
+        "hi": "रैखिक-गुणनखंड अंतर (1 + 4x)^4·(1 - 1x)^2 में x का गुणांक:"
+      },
+      "options": [
+        {
+          "en": "14",
+          "hi": "14"
+        },
+        {
+          "en": "15",
+          "hi": "15"
+        },
+        {
+          "en": "12",
+          "hi": "12"
+        },
+        {
+          "en": "19",
+          "hi": "19"
+        }
+      ]
+    },
+    {
+      "id": "maths-binomial-theorem_Q180",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Value at x=1 for linear-factor difference (1 + 3x)^4·(1 - 3x)^2:",
+        "hi": "x=1 पर रैखिक-गुणनखंड अंतर (1 + 3x)^4·(1 - 3x)^2 का मान:"
+      },
+      "options": [
+        {
+          "en": "1029",
+          "hi": "1029"
+        },
+        {
+          "en": "1024",
+          "hi": "1024"
+        },
+        {
+          "en": "1025",
+          "hi": "1025"
+        },
+        {
+          "en": "1022",
+          "hi": "1022"
+        }
+      ]
+    },
+    {
+      "id": "maths-binomial-theorem_Q181",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Even-power coefficient sum of linear-factor difference (1 + 2x)^4·(1 - 2x)^2:",
+        "hi": "रैखिक-गुणनखंड अंतर (1 + 2x)^4·(1 - 2x)^2 के सम-घात गुणांकों का योग:"
+      },
+      "options": [
+        {
+          "en": "43",
+          "hi": "43"
+        },
+        {
+          "en": "50",
+          "hi": "50"
+        },
+        {
+          "en": "45",
+          "hi": "45"
+        },
+        {
+          "en": "46",
+          "hi": "46"
+        }
+      ]
+    },
+    {
+      "id": "maths-binomial-theorem_Q182",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Odd-power coefficient sum of linear-factor difference (1 + 3x)^6·(1 - 3x)^2:",
+        "hi": "रैखिक-गुणनखंड अंतर (1 + 3x)^6·(1 - 3x)^2 के विषम-घात गुणांकों का योग:"
+      },
+      "options": [
+        {
+          "en": "7681",
+          "hi": "7681"
+        },
+        {
+          "en": "7678",
+          "hi": "7678"
+        },
+        {
+          "en": "7685",
+          "hi": "7685"
+        },
+        {
+          "en": "7680",
+          "hi": "7680"
+        }
+      ]
+    },
+    {
+      "id": "maths-binomial-theorem_Q183",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Sum of x^0 and x^1 coefficients in linear-factor difference (1 + 4x)^4·(1 - 1x)^2:",
+        "hi": "रैखिक-गुणनखंड अंतर (1 + 4x)^4·(1 - 1x)^2 में x^0 व x^1 गुणांकों का योग:"
+      },
+      "options": [
+        {
+          "en": "15",
+          "hi": "15"
+        },
+        {
+          "en": "16",
+          "hi": "16"
+        },
+        {
+          "en": "13",
+          "hi": "13"
+        },
+        {
+          "en": "20",
+          "hi": "20"
+        }
+      ]
+    },
+    {
+      "id": "maths-binomial-theorem_Q184",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Total of first three coefficients in linear-factor difference (1 + 2x)^6·(1 - 2x)^2:",
+        "hi": "रैखिक-गुणनखंड अंतर (1 + 2x)^6·(1 - 2x)^2 के प्रथम तीन गुणांकों का योग:"
+      },
+      "options": [
+        {
+          "en": "30",
+          "hi": "30"
+        },
+        {
+          "en": "25",
+          "hi": "25"
+        },
+        {
+          "en": "26",
+          "hi": "26"
+        },
+        {
+          "en": "23",
+          "hi": "23"
+        }
+      ]
+    },
+    {
+      "id": "maths-binomial-theorem_Q185",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Constant term of negated-variable trinomial (1 - 4x - 2x^2)^7:",
+        "hi": "ऋणात्मक-चर त्रिपद (1 - 4x - 2x^2)^7 का अचर पद:"
+      },
+      "options": [
+        {
+          "en": "-1",
+          "hi": "-1"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        }
+      ]
+    },
+    {
+      "id": "maths-binomial-theorem_Q186",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Linear x-coefficient of negated-variable trinomial (1 - 2x - 3x^2)^5:",
+        "hi": "ऋणात्मक-चर त्रिपद (1 - 2x - 3x^2)^5 में x का गुणांक:"
+      },
+      "options": [
+        {
+          "en": "-9",
+          "hi": "-9"
+        },
+        {
+          "en": "-12",
+          "hi": "-12"
+        },
+        {
+          "en": "-5",
+          "hi": "-5"
+        },
+        {
+          "en": "-10",
+          "hi": "-10"
+        }
+      ]
+    },
+    {
+      "id": "maths-binomial-theorem_Q187",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Quadratic x^2-coefficient of negated-variable trinomial (1 - 3x - 1x^2)^7:",
+        "hi": "ऋणात्मक-चर त्रिपद (1 - 3x - 1x^2)^7 में x^2 का गुणांक:"
+      },
+      "options": [
+        {
+          "en": "182",
+          "hi": "182"
+        },
+        {
+          "en": "183",
+          "hi": "183"
+        },
+        {
+          "en": "180",
+          "hi": "180"
+        },
+        {
+          "en": "187",
+          "hi": "187"
+        }
+      ]
+    },
+    {
+      "id": "maths-binomial-theorem_Q188",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Value at x=1 for negated-variable trinomial (1 - 4x - 2x^2)^5:",
+        "hi": "x=1 पर ऋणात्मक-चर त्रिपद (1 - 4x - 2x^2)^5 का मान:"
+      },
+      "options": [
+        {
+          "en": "-3120",
+          "hi": "-3120"
+        },
+        {
+          "en": "-3125",
+          "hi": "-3125"
+        },
+        {
+          "en": "-3124",
+          "hi": "-3124"
+        },
+        {
+          "en": "-3127",
+          "hi": "-3127"
+        }
+      ]
+    },
+    {
+      "id": "maths-binomial-theorem_Q189",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Even-power coefficient sum of negated-variable trinomial (1 - 3x - 1x^2)^5:",
+        "hi": "ऋणात्मक-चर त्रिपद (1 - 3x - 1x^2)^5 के सम-घात गुणांकों का योग:"
+      },
+      "options": [
+        {
+          "en": "-2",
+          "hi": "-2"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "0",
+          "hi": "0"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        }
+      ]
+    },
+    {
+      "id": "maths-binomial-theorem_Q190",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Odd-power coefficient sum of negated-variable trinomial (1 - 4x - 2x^2)^7:",
+        "hi": "ऋणात्मक-चर त्रिपद (1 - 4x - 2x^2)^7 के विषम-घात गुणांकों का योग:"
+      },
+      "options": [
+        {
+          "en": "-40155",
+          "hi": "-40155"
+        },
+        {
+          "en": "-40158",
+          "hi": "-40158"
+        },
+        {
+          "en": "-40151",
+          "hi": "-40151"
+        },
+        {
+          "en": "-40156",
+          "hi": "-40156"
+        }
+      ]
+    },
+    {
+      "id": "maths-binomial-theorem_Q191",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Sum of x^0 and x^1 coefficients in negated-variable trinomial (1 - 2x - 3x^2)^5:",
+        "hi": "ऋणात्मक-चर त्रिपद (1 - 2x - 3x^2)^5 में x^0 व x^1 गुणांकों का योग:"
+      },
+      "options": [
+        {
+          "en": "-9",
+          "hi": "-9"
+        },
+        {
+          "en": "-8",
+          "hi": "-8"
+        },
+        {
+          "en": "-11",
+          "hi": "-11"
+        },
+        {
+          "en": "-4",
+          "hi": "-4"
+        }
+      ]
+    },
+    {
+      "id": "maths-binomial-theorem_Q192",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Total of first three coefficients in negated-variable trinomial (1 - 3x - 1x^2)^7:",
+        "hi": "ऋणात्मक-चर त्रिपद (1 - 3x - 1x^2)^7 के प्रथम तीन गुणांकों का योग:"
+      },
+      "options": [
+        {
+          "en": "167",
+          "hi": "167"
+        },
+        {
+          "en": "162",
+          "hi": "162"
+        },
+        {
+          "en": "163",
+          "hi": "163"
+        },
+        {
+          "en": "160",
+          "hi": "160"
+        }
+      ]
+    },
+    {
+      "id": "maths-binomial-theorem_Q193",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Constant term of unit-lead trinomial (2 + 1x + x^2)^4:",
+        "hi": "इकाई-अग्र त्रिपद (2 + 1x + x^2)^4 का अचर पद:"
+      },
+      "options": [
+        {
+          "en": "14",
+          "hi": "14"
+        },
+        {
+          "en": "21",
+          "hi": "21"
+        },
+        {
+          "en": "16",
+          "hi": "16"
+        },
+        {
+          "en": "17",
+          "hi": "17"
+        }
+      ]
+    },
+    {
+      "id": "maths-binomial-theorem_Q194",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Linear x-coefficient of unit-lead trinomial (3 + 2x + x^2)^6:",
+        "hi": "इकाई-अग्र त्रिपद (3 + 2x + x^2)^6 में x का गुणांक:"
+      },
+      "options": [
+        {
+          "en": "2917",
+          "hi": "2917"
+        },
+        {
+          "en": "2914",
+          "hi": "2914"
+        },
+        {
+          "en": "2921",
+          "hi": "2921"
+        },
+        {
+          "en": "2916",
+          "hi": "2916"
+        }
+      ]
+    },
+    {
+      "id": "maths-binomial-theorem_Q195",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Quadratic x^2-coefficient of unit-lead trinomial (4 + 3x + x^2)^4:",
+        "hi": "इकाई-अग्र त्रिपद (4 + 3x + x^2)^4 में x^2 का गुणांक:"
+      },
+      "options": [
+        {
+          "en": "1120",
+          "hi": "1120"
+        },
+        {
+          "en": "1121",
+          "hi": "1121"
+        },
+        {
+          "en": "1118",
+          "hi": "1118"
+        },
+        {
+          "en": "1125",
+          "hi": "1125"
+        }
+      ]
+    },
+    {
+      "id": "maths-binomial-theorem_Q196",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Value at x=1 for unit-lead trinomial (2 + 1x + x^2)^6:",
+        "hi": "x=1 पर इकाई-अग्र त्रिपद (2 + 1x + x^2)^6 का मान:"
+      },
+      "options": [
+        {
+          "en": "4101",
+          "hi": "4101"
+        },
+        {
+          "en": "4096",
+          "hi": "4096"
+        },
+        {
+          "en": "4097",
+          "hi": "4097"
+        },
+        {
+          "en": "4094",
+          "hi": "4094"
+        }
+      ]
+    },
+    {
+      "id": "maths-binomial-theorem_Q197",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Even-power coefficient sum of unit-lead trinomial (4 + 3x + x^2)^6:",
+        "hi": "इकाई-अग्र त्रिपद (4 + 3x + x^2)^6 के सम-घात गुणांकों का योग:"
+      },
+      "options": [
+        {
+          "en": "131102",
+          "hi": "131102"
+        },
+        {
+          "en": "131109",
+          "hi": "131109"
+        },
+        {
+          "en": "131104",
+          "hi": "131104"
+        },
+        {
+          "en": "131105",
+          "hi": "131105"
+        }
+      ]
+    },
+    {
+      "id": "maths-binomial-theorem_Q198",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Odd-power coefficient sum of unit-lead trinomial (2 + 1x + x^2)^4:",
+        "hi": "इकाई-अग्र त्रिपद (2 + 1x + x^2)^4 के विषम-घात गुणांकों का योग:"
+      },
+      "options": [
+        {
+          "en": "121",
+          "hi": "121"
+        },
+        {
+          "en": "118",
+          "hi": "118"
+        },
+        {
+          "en": "125",
+          "hi": "125"
+        },
+        {
+          "en": "120",
+          "hi": "120"
+        }
+      ]
+    },
+    {
+      "id": "maths-binomial-theorem_Q199",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Sum of x^0 and x^1 coefficients in unit-lead trinomial (3 + 2x + x^2)^6:",
+        "hi": "इकाई-अग्र त्रिपद (3 + 2x + x^2)^6 में x^0 व x^1 गुणांकों का योग:"
+      },
+      "options": [
+        {
+          "en": "3645",
+          "hi": "3645"
+        },
+        {
+          "en": "3646",
+          "hi": "3646"
+        },
+        {
+          "en": "3643",
+          "hi": "3643"
+        },
+        {
+          "en": "3650",
+          "hi": "3650"
+        }
+      ]
+    },
+    {
+      "id": "maths-binomial-theorem_Q200",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Total of first three coefficients in unit-lead trinomial (4 + 3x + x^2)^4:",
+        "hi": "इकाई-अग्र त्रिपद (4 + 3x + x^2)^4 के प्रथम तीन गुणांकों का योग:"
+      },
+      "options": [
+        {
+          "en": "2149",
+          "hi": "2149"
+        },
+        {
+          "en": "2144",
+          "hi": "2144"
+        },
+        {
+          "en": "2145",
+          "hi": "2145"
+        },
+        {
+          "en": "2142",
+          "hi": "2142"
+        }
+      ]
+    },
+    {
+      "id": "maths-binomial-theorem_Q201",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Constant term of monic-shifted product (x + 3)^5·(x + 3):",
+        "hi": "मोनिक-स्थानांतरित गुणनफल (x + 3)^5·(x + 3) का अचर पद:"
+      },
+      "options": [
+        {
+          "en": "727",
+          "hi": "727"
+        },
+        {
+          "en": "734",
+          "hi": "734"
+        },
+        {
+          "en": "729",
+          "hi": "729"
+        },
+        {
+          "en": "730",
+          "hi": "730"
+        }
+      ]
+    },
+    {
+      "id": "maths-binomial-theorem_Q202",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Linear x-coefficient of monic-shifted product (x + 4)^7·(x + 1):",
+        "hi": "मोनिक-स्थानांतरित गुणनफल (x + 4)^7·(x + 1) में x का गुणांक:"
+      },
+      "options": [
+        {
+          "en": "45057",
+          "hi": "45057"
+        },
+        {
+          "en": "45054",
+          "hi": "45054"
+        },
+        {
+          "en": "45061",
+          "hi": "45061"
+        },
+        {
+          "en": "45056",
+          "hi": "45056"
+        }
+      ]
+    },
+    {
+      "id": "maths-binomial-theorem_Q203",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Quadratic x^2-coefficient of monic-shifted product (x + 2)^5·(x + 2):",
+        "hi": "मोनिक-स्थानांतरित गुणनफल (x + 2)^5·(x + 2) में x^2 का गुणांक:"
+      },
+      "options": [
+        {
+          "en": "240",
+          "hi": "240"
+        },
+        {
+          "en": "241",
+          "hi": "241"
+        },
+        {
+          "en": "238",
+          "hi": "238"
+        },
+        {
+          "en": "245",
+          "hi": "245"
+        }
+      ]
+    },
+    {
+      "id": "maths-binomial-theorem_Q204",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Value at x=1 for monic-shifted product (x + 3)^7·(x + 3):",
+        "hi": "x=1 पर मोनिक-स्थानांतरित गुणनफल (x + 3)^7·(x + 3) का मान:"
+      },
+      "options": [
+        {
+          "en": "65541",
+          "hi": "65541"
+        },
+        {
+          "en": "65536",
+          "hi": "65536"
+        },
+        {
+          "en": "65537",
+          "hi": "65537"
+        },
+        {
+          "en": "65534",
+          "hi": "65534"
+        }
+      ]
+    },
+    {
+      "id": "maths-binomial-theorem_Q205",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Even-power coefficient sum of monic-shifted product (x + 2)^7·(x + 2):",
+        "hi": "मोनिक-स्थानांतरित गुणनफल (x + 2)^7·(x + 2) के सम-घात गुणांकों का योग:"
+      },
+      "options": [
+        {
+          "en": "3279",
+          "hi": "3279"
+        },
+        {
+          "en": "3286",
+          "hi": "3286"
+        },
+        {
+          "en": "3281",
+          "hi": "3281"
+        },
+        {
+          "en": "3282",
+          "hi": "3282"
+        }
+      ]
+    },
+    {
+      "id": "maths-binomial-theorem_Q206",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Odd-power coefficient sum of monic-shifted product (x + 3)^5·(x + 3):",
+        "hi": "मोनिक-स्थानांतरित गुणनफल (x + 3)^5·(x + 3) के विषम-घात गुणांकों का योग:"
+      },
+      "options": [
+        {
+          "en": "2017",
+          "hi": "2017"
+        },
+        {
+          "en": "2014",
+          "hi": "2014"
+        },
+        {
+          "en": "2021",
+          "hi": "2021"
+        },
+        {
+          "en": "2016",
+          "hi": "2016"
+        }
+      ]
+    },
+    {
+      "id": "maths-binomial-theorem_Q207",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Sum of x^0 and x^1 coefficients in monic-shifted product (x + 4)^7·(x + 1):",
+        "hi": "मोनिक-स्थानांतरित गुणनफल (x + 4)^7·(x + 1) में x^0 व x^1 गुणांकों का योग:"
+      },
+      "options": [
+        {
+          "en": "61440",
+          "hi": "61440"
+        },
+        {
+          "en": "61441",
+          "hi": "61441"
+        },
+        {
+          "en": "61438",
+          "hi": "61438"
+        },
+        {
+          "en": "61445",
+          "hi": "61445"
+        }
+      ]
+    },
+    {
+      "id": "maths-binomial-theorem_Q208",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Total of first three coefficients in monic-shifted product (x + 2)^5·(x + 2):",
+        "hi": "मोनिक-स्थानांतरित गुणनफल (x + 2)^5·(x + 2) के प्रथम तीन गुणांकों का योग:"
+      },
+      "options": [
+        {
+          "en": "501",
+          "hi": "501"
+        },
+        {
+          "en": "496",
+          "hi": "496"
+        },
+        {
+          "en": "497",
+          "hi": "497"
+        },
+        {
+          "en": "494",
+          "hi": "494"
+        }
+      ]
+    },
+    {
+      "id": "maths-binomial-theorem_Q209",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Constant term of inverse-lead product (4 + x)^6·(2 - x):",
+        "hi": "व्युत्क्रम-अग्र गुणनफल (4 + x)^6·(2 - x) का अचर पद:"
+      },
+      "options": [
+        {
+          "en": "8190",
+          "hi": "8190"
+        },
+        {
+          "en": "8197",
+          "hi": "8197"
+        },
+        {
+          "en": "8192",
+          "hi": "8192"
+        },
+        {
+          "en": "8193",
+          "hi": "8193"
+        }
+      ]
+    },
+    {
+      "id": "maths-binomial-theorem_Q210",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Linear x-coefficient of inverse-lead product (2 + x)^4·(3 - x):",
+        "hi": "व्युत्क्रम-अग्र गुणनफल (2 + x)^4·(3 - x) में x का गुणांक:"
+      },
+      "options": [
+        {
+          "en": "81",
+          "hi": "81"
+        },
+        {
+          "en": "78",
+          "hi": "78"
+        },
+        {
+          "en": "85",
+          "hi": "85"
+        },
+        {
+          "en": "80",
+          "hi": "80"
+        }
+      ]
+    },
+    {
+      "id": "maths-binomial-theorem_Q211",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Quadratic x^2-coefficient of inverse-lead product (3 + x)^6·(1 - x):",
+        "hi": "व्युत्क्रम-अग्र गुणनफल (3 + x)^6·(1 - x) में x^2 का गुणांक:"
+      },
+      "options": [
+        {
+          "en": "-243",
+          "hi": "-243"
+        },
+        {
+          "en": "-242",
+          "hi": "-242"
+        },
+        {
+          "en": "-245",
+          "hi": "-245"
+        },
+        {
+          "en": "-238",
+          "hi": "-238"
+        }
+      ]
+    },
+    {
+      "id": "maths-binomial-theorem_Q212",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Value at x=1 for inverse-lead product (4 + x)^4·(2 - x):",
+        "hi": "x=1 पर व्युत्क्रम-अग्र गुणनफल (4 + x)^4·(2 - x) का मान:"
+      },
+      "options": [
+        {
+          "en": "630",
+          "hi": "630"
+        },
+        {
+          "en": "625",
+          "hi": "625"
+        },
+        {
+          "en": "626",
+          "hi": "626"
+        },
+        {
+          "en": "623",
+          "hi": "623"
+        }
+      ]
+    },
+    {
+      "id": "maths-binomial-theorem_Q213",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Even-power coefficient sum of inverse-lead product (3 + x)^4·(1 - x):",
+        "hi": "व्युत्क्रम-अग्र गुणनफल (3 + x)^4·(1 - x) के सम-घात गुणांकों का योग:"
+      },
+      "options": [
+        {
+          "en": "14",
+          "hi": "14"
+        },
+        {
+          "en": "21",
+          "hi": "21"
+        },
+        {
+          "en": "16",
+          "hi": "16"
+        },
+        {
+          "en": "17",
+          "hi": "17"
+        }
+      ]
+    },
+    {
+      "id": "maths-binomial-theorem_Q214",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Odd-power coefficient sum of inverse-lead product (4 + x)^6·(2 - x):",
+        "hi": "व्युत्क्रम-अग्र गुणनफल (4 + x)^6·(2 - x) के विषम-घात गुणांकों का योग:"
+      },
+      "options": [
+        {
+          "en": "6720",
+          "hi": "6720"
+        },
+        {
+          "en": "6717",
+          "hi": "6717"
+        },
+        {
+          "en": "6724",
+          "hi": "6724"
+        },
+        {
+          "en": "6719",
+          "hi": "6719"
+        }
+      ]
+    },
+    {
+      "id": "maths-binomial-theorem_Q215",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Sum of x^0 and x^1 coefficients in inverse-lead product (2 + x)^4·(3 - x):",
+        "hi": "व्युत्क्रम-अग्र गुणनफल (2 + x)^4·(3 - x) में x^0 व x^1 गुणांकों का योग:"
+      },
+      "options": [
+        {
+          "en": "128",
+          "hi": "128"
+        },
+        {
+          "en": "129",
+          "hi": "129"
+        },
+        {
+          "en": "126",
+          "hi": "126"
+        },
+        {
+          "en": "133",
+          "hi": "133"
+        }
+      ]
+    },
+    {
+      "id": "maths-binomial-theorem_Q216",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Total of first three coefficients in inverse-lead product (3 + x)^6·(1 - x):",
+        "hi": "व्युत्क्रम-अग्र गुणनफल (3 + x)^6·(1 - x) के प्रथम तीन गुणांकों का योग:"
+      },
+      "options": [
+        {
+          "en": "1220",
+          "hi": "1220"
+        },
+        {
+          "en": "1215",
+          "hi": "1215"
+        },
+        {
+          "en": "1216",
+          "hi": "1216"
+        },
+        {
+          "en": "1213",
+          "hi": "1213"
+        }
+      ]
+    },
+    {
+      "id": "maths-binomial-theorem_Q217",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Constant term of symmetric-squared sum (2 + 1x^2)^7 + (2 - 1x^2)^7:",
+        "hi": "सममित-वर्ग योग (2 + 1x^2)^7 + (2 - 1x^2)^7 का अचर पद:"
+      },
+      "options": [
+        {
+          "en": "254",
+          "hi": "254"
+        },
+        {
+          "en": "261",
+          "hi": "261"
+        },
+        {
+          "en": "256",
+          "hi": "256"
+        },
+        {
+          "en": "257",
+          "hi": "257"
+        }
+      ]
+    },
+    {
+      "id": "maths-binomial-theorem_Q218",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Linear x-coefficient of symmetric-squared sum (3 + 2x^2)^5 + (3 - 2x^2)^5:",
+        "hi": "सममित-वर्ग योग (3 + 2x^2)^5 + (3 - 2x^2)^5 में x का गुणांक:"
+      },
+      "options": [
+        {
+          "en": "1",
+          "hi": "1"
+        },
+        {
+          "en": "-2",
+          "hi": "-2"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "0",
+          "hi": "0"
+        }
+      ]
+    },
+    {
+      "id": "maths-binomial-theorem_Q219",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Quadratic x^2-coefficient of symmetric-squared sum (4 + 3x^2)^7 + (4 - 3x^2)^7:",
+        "hi": "सममित-वर्ग योग (4 + 3x^2)^7 + (4 - 3x^2)^7 में x^2 का गुणांक:"
+      },
+      "options": [
+        {
+          "en": "0",
+          "hi": "0"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        },
+        {
+          "en": "-2",
+          "hi": "-2"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        }
+      ]
+    },
+    {
+      "id": "maths-binomial-theorem_Q220",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Value at x=1 for symmetric-squared sum (2 + 1x^2)^5 + (2 - 1x^2)^5:",
+        "hi": "x=1 पर सममित-वर्ग योग (2 + 1x^2)^5 + (2 - 1x^2)^5 का मान:"
+      },
+      "options": [
+        {
+          "en": "249",
+          "hi": "249"
+        },
+        {
+          "en": "244",
+          "hi": "244"
+        },
+        {
+          "en": "245",
+          "hi": "245"
+        },
+        {
+          "en": "242",
+          "hi": "242"
+        }
+      ]
+    },
+    {
+      "id": "maths-binomial-theorem_Q221",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Even-power coefficient sum of symmetric-squared sum (4 + 3x^2)^5 + (4 - 3x^2)^5:",
+        "hi": "सममित-वर्ग योग (4 + 3x^2)^5 + (4 - 3x^2)^5 के सम-घात गुणांकों का योग:"
+      },
+      "options": [
+        {
+          "en": "16806",
+          "hi": "16806"
+        },
+        {
+          "en": "16813",
+          "hi": "16813"
+        },
+        {
+          "en": "16808",
+          "hi": "16808"
+        },
+        {
+          "en": "16809",
+          "hi": "16809"
+        }
+      ]
+    },
+    {
+      "id": "maths-binomial-theorem_Q222",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Odd-power coefficient sum of symmetric-squared sum (2 + 1x^2)^7 + (2 - 1x^2)^7:",
+        "hi": "सममित-वर्ग योग (2 + 1x^2)^7 + (2 - 1x^2)^7 के विषम-घात गुणांकों का योग:"
+      },
+      "options": [
+        {
+          "en": "1",
+          "hi": "1"
+        },
+        {
+          "en": "-2",
+          "hi": "-2"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "0",
+          "hi": "0"
+        }
+      ]
+    },
+    {
+      "id": "maths-binomial-theorem_Q223",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Sum of x^0 and x^1 coefficients in symmetric-squared sum (3 + 2x^2)^5 + (3 - 2x^2)^5:",
+        "hi": "सममित-वर्ग योग (3 + 2x^2)^5 + (3 - 2x^2)^5 में x^0 व x^1 गुणांकों का योग:"
+      },
+      "options": [
+        {
+          "en": "486",
+          "hi": "486"
+        },
+        {
+          "en": "487",
+          "hi": "487"
+        },
+        {
+          "en": "484",
+          "hi": "484"
+        },
+        {
+          "en": "491",
+          "hi": "491"
+        }
+      ]
+    },
+    {
+      "id": "maths-binomial-theorem_Q224",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Total of first three coefficients in symmetric-squared sum (4 + 3x^2)^7 + (4 - 3x^2)^7:",
+        "hi": "सममित-वर्ग योग (4 + 3x^2)^7 + (4 - 3x^2)^7 के प्रथम तीन गुणांकों का योग:"
+      },
+      "options": [
+        {
+          "en": "32773",
+          "hi": "32773"
+        },
+        {
+          "en": "32768",
+          "hi": "32768"
+        },
+        {
+          "en": "32769",
+          "hi": "32769"
+        },
+        {
+          "en": "32766",
+          "hi": "32766"
+        }
+      ]
+    },
+    {
+      "id": "maths-binomial-theorem_Q225",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Constant term of linear-plus-quadratic sum (1 + 3x)^4 + (1 + 3x^2)^4:",
+        "hi": "रैखिक-द्विघात योग (1 + 3x)^4 + (1 + 3x^2)^4 का अचर पद:"
+      },
+      "options": [
+        {
+          "en": "0",
+          "hi": "0"
+        },
+        {
+          "en": "7",
+          "hi": "7"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        }
+      ]
+    },
+    {
+      "id": "maths-binomial-theorem_Q226",
+      "difficulty": "Extreme",
+      "question": {
+        "en": "Olympiad-level (Conjugate binomial trick): Find the greatest integer less than or equal to (2 + √3)^2.",
+        "hi": "ओलंपियाड स्तर (संयुग्मी द्विपद युक्ति): (2 + √3)^2 का महत्तम पूर्णांक मान ⌊(2 + √3)^2⌋ ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "12",
+          "hi": "12"
+        },
+        {
+          "en": "15",
+          "hi": "15"
+        },
+        {
+          "en": "14",
+          "hi": "14"
+        },
+        {
+          "en": "13",
+          "hi": "13"
+        }
+      ]
+    },
+    {
+      "id": "maths-binomial-theorem_Q227",
+      "difficulty": "Extreme",
+      "question": {
+        "en": "Olympiad-level (Integration of binomial identity): Evaluate ∑_{k=0}^{9} (−1)^k · C(9, k) / (k + 1).",
+        "hi": "ओलंपियाड स्तर: योग ∑_{k=0}^{9} (−1)^k · C(9, k) / (k + 1) का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "1/10",
+          "hi": "1/10"
+        },
+        {
+          "en": "9/10",
+          "hi": "9/10"
+        },
+        {
+          "en": "0",
+          "hi": "0"
+        },
+        {
+          "en": "1/9",
+          "hi": "1/9"
+        }
+      ]
+    },
+    {
+      "id": "maths-binomial-theorem_Q228",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Linear x-coefficient of linear-plus-quadratic sum (1 + 4x)^6 + (1 + 1x^2)^6:",
+        "hi": "रैखिक-द्विघात योग (1 + 4x)^6 + (1 + 1x^2)^6 में x का गुणांक:"
+      },
+      "options": [
+        {
+          "en": "25",
+          "hi": "25"
+        },
+        {
+          "en": "22",
+          "hi": "22"
+        },
+        {
+          "en": "29",
+          "hi": "29"
+        },
+        {
+          "en": "24",
+          "hi": "24"
+        }
+      ]
+    },
+    {
+      "id": "maths-binomial-theorem_Q229",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Value at x=1 for linear-plus-quadratic sum (1 + 3x)^6 + (1 + 3x^2)^6:",
+        "hi": "x=1 पर रैखिक-द्विघात योग (1 + 3x)^6 + (1 + 3x^2)^6 का मान:"
+      },
+      "options": [
+        {
+          "en": "8192",
+          "hi": "8192"
+        },
+        {
+          "en": "8193",
+          "hi": "8193"
+        },
+        {
+          "en": "8190",
+          "hi": "8190"
+        },
+        {
+          "en": "8197",
+          "hi": "8197"
+        }
+      ]
+    },
+    {
+      "id": "maths-binomial-theorem_Q230",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Even-power coefficient sum of linear-plus-quadratic sum (1 + 2x)^6 + (1 + 2x^2)^6:",
+        "hi": "रैखिक-द्विघात योग (1 + 2x)^6 + (1 + 2x^2)^6 के सम-घात गुणांकों का योग:"
+      },
+      "options": [
+        {
+          "en": "1099",
+          "hi": "1099"
+        },
+        {
+          "en": "1094",
+          "hi": "1094"
+        },
+        {
+          "en": "1095",
+          "hi": "1095"
+        },
+        {
+          "en": "1092",
+          "hi": "1092"
+        }
+      ]
+    },
+    {
+      "id": "maths-binomial-theorem_Q231",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Odd-power coefficient sum of linear-plus-quadratic sum (1 + 3x)^4 + (1 + 3x^2)^4:",
+        "hi": "रैखिक-द्विघात योग (1 + 3x)^4 + (1 + 3x^2)^4 के विषम-घात गुणांकों का योग:"
+      },
+      "options": [
+        {
+          "en": "118",
+          "hi": "118"
+        },
+        {
+          "en": "125",
+          "hi": "125"
+        },
+        {
+          "en": "120",
+          "hi": "120"
+        },
+        {
+          "en": "121",
+          "hi": "121"
+        }
+      ]
+    },
+    {
+      "id": "maths-binomial-theorem_Q232",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Sum of x^0 and x^1 coefficients in linear-plus-quadratic sum (1 + 4x)^6 + (1 + 1x^2)^6:",
+        "hi": "रैखिक-द्विघात योग (1 + 4x)^6 + (1 + 1x^2)^6 में x^0 व x^1 गुणांकों का योग:"
+      },
+      "options": [
+        {
+          "en": "27",
+          "hi": "27"
+        },
+        {
+          "en": "24",
+          "hi": "24"
+        },
+        {
+          "en": "31",
+          "hi": "31"
+        },
+        {
+          "en": "26",
+          "hi": "26"
+        }
+      ]
+    },
+    {
+      "id": "maths-binomial-theorem_Q233",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Total of first three coefficients in linear-plus-quadratic sum (1 + 2x)^4 + (1 + 2x^2)^4:",
+        "hi": "रैखिक-द्विघात योग (1 + 2x)^4 + (1 + 2x^2)^4 के प्रथम तीन गुणांकों का योग:"
+      },
+      "options": [
+        {
+          "en": "42",
+          "hi": "42"
+        },
+        {
+          "en": "43",
+          "hi": "43"
+        },
+        {
+          "en": "40",
+          "hi": "40"
+        },
+        {
+          "en": "47",
+          "hi": "47"
+        }
+      ]
+    },
+    {
+      "id": "maths-binomial-theorem_Q234",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Constant term of nested-binomial difference (1 + 4x)^5 - (1 + 2x^2)^5:",
+        "hi": "अंतर्निहित-द्विपद अंतर (1 + 4x)^5 - (1 + 2x^2)^5 का अचर पद:"
+      },
+      "options": [
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "0",
+          "hi": "0"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        },
+        {
+          "en": "-2",
+          "hi": "-2"
+        }
+      ]
+    },
+    {
+      "id": "maths-binomial-theorem_Q235",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Linear x-coefficient of nested-binomial difference (1 + 2x)^7 - (1 + 3x^2)^7:",
+        "hi": "अंतर्निहित-द्विपद अंतर (1 + 2x)^7 - (1 + 3x^2)^7 में x का गुणांक:"
+      },
+      "options": [
+        {
+          "en": "12",
+          "hi": "12"
+        },
+        {
+          "en": "19",
+          "hi": "19"
+        },
+        {
+          "en": "14",
+          "hi": "14"
+        },
+        {
+          "en": "15",
+          "hi": "15"
+        }
+      ]
+    },
+    {
+      "id": "maths-binomial-theorem_Q236",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Quadratic x^2-coefficient of nested-binomial difference (1 + 3x)^5 - (1 + 1x^2)^5:",
+        "hi": "अंतर्निहित-द्विपद अंतर (1 + 3x)^5 - (1 + 1x^2)^5 में x^2 का गुणांक:"
+      },
+      "options": [
+        {
+          "en": "86",
+          "hi": "86"
+        },
+        {
+          "en": "83",
+          "hi": "83"
+        },
+        {
+          "en": "90",
+          "hi": "90"
+        },
+        {
+          "en": "85",
+          "hi": "85"
+        }
+      ]
+    },
+    {
+      "id": "maths-binomial-theorem_Q237",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Value at x=1 for nested-binomial difference (1 + 4x)^7 - (1 + 2x^2)^7:",
+        "hi": "x=1 पर अंतर्निहित-द्विपद अंतर (1 + 4x)^7 - (1 + 2x^2)^7 का मान:"
+      },
+      "options": [
+        {
+          "en": "75938",
+          "hi": "75938"
+        },
+        {
+          "en": "75939",
+          "hi": "75939"
+        },
+        {
+          "en": "75936",
+          "hi": "75936"
+        },
+        {
+          "en": "75943",
+          "hi": "75943"
+        }
+      ]
+    },
+    {
+      "id": "maths-binomial-theorem_Q238",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Even-power coefficient sum of nested-binomial difference (1 + 3x)^7 - (1 + 1x^2)^7:",
+        "hi": "अंतर्निहित-द्विपद अंतर (1 + 3x)^7 - (1 + 1x^2)^7 के सम-घात गुणांकों का योग:"
+      },
+      "options": [
+        {
+          "en": "8005",
+          "hi": "8005"
+        },
+        {
+          "en": "8000",
+          "hi": "8000"
+        },
+        {
+          "en": "8001",
+          "hi": "8001"
+        },
+        {
+          "en": "7998",
+          "hi": "7998"
+        }
+      ]
+    },
+    {
+      "id": "maths-binomial-theorem_Q239",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Odd-power coefficient sum of nested-binomial difference (1 + 4x)^5 - (1 + 2x^2)^5:",
+        "hi": "अंतर्निहित-द्विपद अंतर (1 + 4x)^5 - (1 + 2x^2)^5 के विषम-घात गुणांकों का योग:"
+      },
+      "options": [
+        {
+          "en": "1682",
+          "hi": "1682"
+        },
+        {
+          "en": "1689",
+          "hi": "1689"
+        },
+        {
+          "en": "1684",
+          "hi": "1684"
+        },
+        {
+          "en": "1685",
+          "hi": "1685"
+        }
+      ]
+    },
+    {
+      "id": "maths-binomial-theorem_Q240",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Sum of x^0 and x^1 coefficients in nested-binomial difference (1 + 2x)^7 - (1 + 3x^2)^7:",
+        "hi": "अंतर्निहित-द्विपद अंतर (1 + 2x)^7 - (1 + 3x^2)^7 में x^0 व x^1 गुणांकों का योग:"
+      },
+      "options": [
+        {
+          "en": "15",
+          "hi": "15"
+        },
+        {
+          "en": "12",
+          "hi": "12"
+        },
+        {
+          "en": "19",
+          "hi": "19"
+        },
+        {
+          "en": "14",
+          "hi": "14"
+        }
+      ]
+    },
+    {
+      "id": "maths-binomial-theorem_Q241",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Value at x=-1 for fifth-degree binomial (3 + 2x^5)^6:",
+        "hi": "x=-1 पर पंचम-घात द्विपद (3 + 2x^5)^6 का मान:"
+      },
+      "options": [
+        {
+          "en": "1",
+          "hi": "1"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "-1",
+          "hi": "-1"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        }
+      ]
+    },
+    {
+      "id": "maths-binomial-theorem_Q242",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Odd-power coefficient sum of fifth-degree binomial (2 + 1x^5)^6:",
+        "hi": "पंचम-घात द्विपद (2 + 1x^5)^6 के विषम-घात गुणांकों का योग:"
+      },
+      "options": [
+        {
+          "en": "369",
+          "hi": "369"
+        },
+        {
+          "en": "364",
+          "hi": "364"
+        },
+        {
+          "en": "365",
+          "hi": "365"
+        },
+        {
+          "en": "362",
+          "hi": "362"
+        }
+      ]
+    },
+    {
+      "id": "maths-binomial-theorem_Q243",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Evaluation at x=2 for fifth-degree binomial (2 + 1x^5)^4:",
+        "hi": "x=2 पर पंचम-घात द्विपद (2 + 1x^5)^4 का मान:"
+      },
+      "options": [
+        {
+          "en": "1336334",
+          "hi": "1336334"
+        },
+        {
+          "en": "1336341",
+          "hi": "1336341"
+        },
+        {
+          "en": "1336336",
+          "hi": "1336336"
+        },
+        {
+          "en": "1336337",
+          "hi": "1336337"
+        }
+      ]
+    },
+    {
+      "id": "maths-binomial-theorem_Q244",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Constant term of fourth-power shifted binomial x^4·(3 + 3x)^7:",
+        "hi": "चतुर्थ-स्थानांतरित द्विपद x^4·(3 + 3x)^7 का अचर पद:"
+      },
+      "options": [
+        {
+          "en": "1",
+          "hi": "1"
+        },
+        {
+          "en": "-2",
+          "hi": "-2"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "0",
+          "hi": "0"
+        }
+      ]
+    },
+    {
+      "id": "maths-binomial-theorem_Q245",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Linear x-coefficient of fourth-power shifted binomial x^4·(4 + 1x)^5:",
+        "hi": "चतुर्थ-स्थानांतरित द्विपद x^4·(4 + 1x)^5 में x का गुणांक:"
+      },
+      "options": [
+        {
+          "en": "0",
+          "hi": "0"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        },
+        {
+          "en": "-2",
+          "hi": "-2"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        }
+      ]
+    },
+    {
+      "id": "maths-binomial-theorem_Q246",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Quadratic x^2-coefficient of fourth-power shifted binomial x^4·(2 + 2x)^7:",
+        "hi": "चतुर्थ-स्थानांतरित द्विपद x^4·(2 + 2x)^7 में x^2 का गुणांक:"
+      },
+      "options": [
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "0",
+          "hi": "0"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        },
+        {
+          "en": "-2",
+          "hi": "-2"
+        }
+      ]
+    },
+    {
+      "id": "maths-binomial-theorem_Q247",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Value at x=1 for fourth-power shifted binomial x^4·(3 + 3x)^5:",
+        "hi": "x=1 पर चतुर्थ-स्थानांतरित द्विपद x^4·(3 + 3x)^5 का मान:"
+      },
+      "options": [
+        {
+          "en": "7774",
+          "hi": "7774"
+        },
+        {
+          "en": "7781",
+          "hi": "7781"
+        },
+        {
+          "en": "7776",
+          "hi": "7776"
+        },
+        {
+          "en": "7777",
+          "hi": "7777"
+        }
+      ]
+    },
+    {
+      "id": "maths-binomial-theorem_Q248",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Even-power coefficient sum of fourth-power shifted binomial x^4·(2 + 2x)^5:",
+        "hi": "चतुर्थ-स्थानांतरित द्विपद x^4·(2 + 2x)^5 के सम-घात गुणांकों का योग:"
+      },
+      "options": [
+        {
+          "en": "513",
+          "hi": "513"
+        },
+        {
+          "en": "510",
+          "hi": "510"
+        },
+        {
+          "en": "517",
+          "hi": "517"
+        },
+        {
+          "en": "512",
+          "hi": "512"
+        }
+      ]
+    },
+    {
+      "id": "maths-binomial-theorem_Q249",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Odd-power coefficient sum of fourth-power shifted binomial x^4·(3 + 3x)^7:",
+        "hi": "चतुर्थ-स्थानांतरित द्विपद x^4·(3 + 3x)^7 के विषम-घात गुणांकों का योग:"
+      },
+      "options": [
+        {
+          "en": "139968",
+          "hi": "139968"
+        },
+        {
+          "en": "139969",
+          "hi": "139969"
+        },
+        {
+          "en": "139966",
+          "hi": "139966"
+        },
+        {
+          "en": "139973",
+          "hi": "139973"
+        }
+      ]
+    },
+    {
+      "id": "maths-binomial-theorem_Q250",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Sum of x^0 and x^1 coefficients in fourth-power shifted binomial x^4·(4 + 1x)^5:",
+        "hi": "चतुर्थ-स्थानांतरित द्विपद x^4·(4 + 1x)^5 में x^0 व x^1 गुणांकों का योग:"
+      },
+      "options": [
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "0",
+          "hi": "0"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        },
+        {
+          "en": "-2",
+          "hi": "-2"
+        }
+      ]
+    },
+    {
+      "id": "maths-binomial-theorem_Q251",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Total of first three coefficients in fourth-power shifted binomial x^4·(2 + 2x)^7:",
+        "hi": "चतुर्थ-स्थानांतरित द्विपद x^4·(2 + 2x)^7 के प्रथम तीन गुणांकों का योग:"
+      },
+      "options": [
+        {
+          "en": "-2",
+          "hi": "-2"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "0",
+          "hi": "0"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        }
+      ]
+    },
+    {
+      "id": "maths-binomial-theorem_Q252",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Constant term of cubic-factor product (1 + 4x)^3·(1 + 2x)^4:",
+        "hi": "त्रिघात-गुणनखंड गुणनफल (1 + 4x)^3·(1 + 2x)^4 का अचर पद:"
+      },
+      "options": [
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "-1",
+          "hi": "-1"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        }
+      ]
+    },
+    {
+      "id": "maths-binomial-theorem_Q253",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Linear x-coefficient of cubic-factor product (1 + 2x)^3·(1 + 3x)^6:",
+        "hi": "त्रिघात-गुणनखंड गुणनफल (1 + 2x)^3·(1 + 3x)^6 में x का गुणांक:"
+      },
+      "options": [
+        {
+          "en": "24",
+          "hi": "24"
+        },
+        {
+          "en": "25",
+          "hi": "25"
+        },
+        {
+          "en": "22",
+          "hi": "22"
+        },
+        {
+          "en": "29",
+          "hi": "29"
+        }
+      ]
+    },
+    {
+      "id": "maths-binomial-theorem_Q254",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Quadratic x^2-coefficient of cubic-factor product (1 + 3x)^3·(1 + 1x)^4:",
+        "hi": "त्रिघात-गुणनखंड गुणनफल (1 + 3x)^3·(1 + 1x)^4 में x^2 का गुणांक:"
+      },
+      "options": [
+        {
+          "en": "74",
+          "hi": "74"
+        },
+        {
+          "en": "69",
+          "hi": "69"
+        },
+        {
+          "en": "70",
+          "hi": "70"
+        },
+        {
+          "en": "67",
+          "hi": "67"
+        }
+      ]
+    },
+    {
+      "id": "maths-binomial-theorem_Q255",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Value at x=1 for cubic-factor product (1 + 4x)^3·(1 + 2x)^6:",
+        "hi": "x=1 पर त्रिघात-गुणनखंड गुणनफल (1 + 4x)^3·(1 + 2x)^6 का मान:"
+      },
+      "options": [
+        {
+          "en": "91123",
+          "hi": "91123"
+        },
+        {
+          "en": "91130",
+          "hi": "91130"
+        },
+        {
+          "en": "91125",
+          "hi": "91125"
+        },
+        {
+          "en": "91126",
+          "hi": "91126"
+        }
+      ]
+    },
+    {
+      "id": "maths-binomial-theorem_Q256",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Even-power coefficient sum of cubic-factor product (1 + 3x)^3·(1 + 1x)^6:",
+        "hi": "त्रिघात-गुणनखंड गुणनफल (1 + 3x)^3·(1 + 1x)^6 के सम-घात गुणांकों का योग:"
+      },
+      "options": [
+        {
+          "en": "2049",
+          "hi": "2049"
+        },
+        {
+          "en": "2046",
+          "hi": "2046"
+        },
+        {
+          "en": "2053",
+          "hi": "2053"
+        },
+        {
+          "en": "2048",
+          "hi": "2048"
+        }
+      ]
+    },
+    {
+      "id": "maths-binomial-theorem_Q257",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Odd-power coefficient sum of cubic-factor product (1 + 4x)^3·(1 + 2x)^4:",
+        "hi": "त्रिघात-गुणनखंड गुणनफल (1 + 4x)^3·(1 + 2x)^4 के विषम-घात गुणांकों का योग:"
+      },
+      "options": [
+        {
+          "en": "5076",
+          "hi": "5076"
+        },
+        {
+          "en": "5077",
+          "hi": "5077"
+        },
+        {
+          "en": "5074",
+          "hi": "5074"
+        },
+        {
+          "en": "5081",
+          "hi": "5081"
+        }
+      ]
+    },
+    {
+      "id": "maths-binomial-theorem_Q258",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Sum of x^0 and x^1 coefficients in cubic-factor product (1 + 2x)^3·(1 + 3x)^6:",
+        "hi": "त्रिघात-गुणनखंड गुणनफल (1 + 2x)^3·(1 + 3x)^6 में x^0 व x^1 गुणांकों का योग:"
+      },
+      "options": [
+        {
+          "en": "30",
+          "hi": "30"
+        },
+        {
+          "en": "25",
+          "hi": "25"
+        },
+        {
+          "en": "26",
+          "hi": "26"
+        },
+        {
+          "en": "23",
+          "hi": "23"
+        }
+      ]
+    },
+    {
+      "id": "maths-binomial-theorem_Q259",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Total of first three coefficients in cubic-factor product (1 + 3x)^3·(1 + 1x)^4:",
+        "hi": "त्रिघात-गुणनखंड गुणनफल (1 + 3x)^3·(1 + 1x)^4 के प्रथम तीन गुणांकों का योग:"
+      },
+      "options": [
+        {
+          "en": "81",
+          "hi": "81"
+        },
+        {
+          "en": "88",
+          "hi": "88"
+        },
+        {
+          "en": "83",
+          "hi": "83"
+        },
+        {
+          "en": "84",
+          "hi": "84"
+        }
+      ]
+    },
+    {
+      "id": "maths-binomial-theorem_Q260",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Constant term of binomial-difference square (2 - 1x)^5 + (1 - 2x)^5:",
+        "hi": "द्विपद-अंतर वर्ग (2 - 1x)^5 + (1 - 2x)^5 का अचर पद:"
+      },
+      "options": [
+        {
+          "en": "34",
+          "hi": "34"
+        },
+        {
+          "en": "31",
+          "hi": "31"
+        },
+        {
+          "en": "38",
+          "hi": "38"
+        },
+        {
+          "en": "33",
+          "hi": "33"
+        }
+      ]
+    },
+    {
+      "id": "maths-binomial-theorem_Q261",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Linear x-coefficient of binomial-difference square (3 - 2x)^7 + (2 - 3x)^7:",
+        "hi": "द्विपद-अंतर वर्ग (3 - 2x)^7 + (2 - 3x)^7 में x का गुणांक:"
+      },
+      "options": [
+        {
+          "en": "-11550",
+          "hi": "-11550"
+        },
+        {
+          "en": "-11549",
+          "hi": "-11549"
+        },
+        {
+          "en": "-11552",
+          "hi": "-11552"
+        },
+        {
+          "en": "-11545",
+          "hi": "-11545"
+        }
+      ]
+    },
+    {
+      "id": "maths-binomial-theorem_Q262",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Quadratic x^2-coefficient of binomial-difference square (4 - 3x)^5 + (3 - 4x)^5:",
+        "hi": "द्विपद-अंतर वर्ग (4 - 3x)^5 + (3 - 4x)^5 में x^2 का गुणांक:"
+      },
+      "options": [
+        {
+          "en": "10085",
+          "hi": "10085"
+        },
+        {
+          "en": "10080",
+          "hi": "10080"
+        },
+        {
+          "en": "10081",
+          "hi": "10081"
+        },
+        {
+          "en": "10078",
+          "hi": "10078"
+        }
+      ]
+    },
+    {
+      "id": "maths-binomial-theorem_Q263",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Value at x=1 for binomial-difference square (2 - 1x)^7 + (1 - 2x)^7:",
+        "hi": "x=1 पर द्विपद-अंतर वर्ग (2 - 1x)^7 + (1 - 2x)^7 का मान:"
+      },
+      "options": [
+        {
+          "en": "-2",
+          "hi": "-2"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "0",
+          "hi": "0"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        }
+      ]
+    },
+    {
+      "id": "maths-binomial-theorem_Q264",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Even-power coefficient sum of binomial-difference square (4 - 3x)^7 + (3 - 4x)^7:",
+        "hi": "द्विपद-अंतर वर्ग (4 - 3x)^7 + (3 - 4x)^7 के सम-घात गुणांकों का योग:"
+      },
+      "options": [
+        {
+          "en": "823544",
+          "hi": "823544"
+        },
+        {
+          "en": "823541",
+          "hi": "823541"
+        },
+        {
+          "en": "823548",
+          "hi": "823548"
+        },
+        {
+          "en": "823543",
+          "hi": "823543"
+        }
+      ]
+    },
+    {
+      "id": "maths-binomial-theorem_Q265",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Odd-power coefficient sum of binomial-difference square (2 - 1x)^5 + (1 - 2x)^5:",
+        "hi": "द्विपद-अंतर वर्ग (2 - 1x)^5 + (1 - 2x)^5 के विषम-घात गुणांकों का योग:"
+      },
+      "options": [
+        {
+          "en": "-243",
+          "hi": "-243"
+        },
+        {
+          "en": "-242",
+          "hi": "-242"
+        },
+        {
+          "en": "-245",
+          "hi": "-245"
+        },
+        {
+          "en": "-238",
+          "hi": "-238"
+        }
+      ]
+    },
+    {
+      "id": "maths-binomial-theorem_Q266",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Sum of x^0 and x^1 coefficients in binomial-difference square (3 - 2x)^7 + (2 - 3x)^7:",
+        "hi": "द्विपद-अंतर वर्ग (3 - 2x)^7 + (2 - 3x)^7 में x^0 व x^1 गुणांकों का योग:"
+      },
+      "options": [
+        {
+          "en": "-9230",
+          "hi": "-9230"
+        },
+        {
+          "en": "-9235",
+          "hi": "-9235"
+        },
+        {
+          "en": "-9234",
+          "hi": "-9234"
+        },
+        {
+          "en": "-9237",
+          "hi": "-9237"
+        }
+      ]
+    },
+    {
+      "id": "maths-binomial-theorem_Q267",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Constant term of triple-sum binomial (1 + 3x)^6 + (1 + 3x)^6 + 1:",
+        "hi": "त्रियोग द्विपद (1 + 3x)^6 + (1 + 3x)^6 + 1 का अचर पद:"
+      },
+      "options": [
+        {
+          "en": "1",
+          "hi": "1"
+        },
+        {
+          "en": "8",
+          "hi": "8"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        }
+      ]
+    },
+    {
+      "id": "maths-binomial-theorem_Q268",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Linear x-coefficient of triple-sum binomial (1 + 4x)^4 + (1 + 1x)^4 + 1:",
+        "hi": "त्रियोग द्विपद (1 + 4x)^4 + (1 + 1x)^4 + 1 में x का गुणांक:"
+      },
+      "options": [
+        {
+          "en": "21",
+          "hi": "21"
+        },
+        {
+          "en": "18",
+          "hi": "18"
+        },
+        {
+          "en": "25",
+          "hi": "25"
+        },
+        {
+          "en": "20",
+          "hi": "20"
+        }
+      ]
+    },
+    {
+      "id": "maths-binomial-theorem_Q269",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Quadratic x^2-coefficient of triple-sum binomial (1 + 2x)^6 + (1 + 2x)^6 + 1:",
+        "hi": "त्रियोग द्विपद (1 + 2x)^6 + (1 + 2x)^6 + 1 में x^2 का गुणांक:"
+      },
+      "options": [
+        {
+          "en": "120",
+          "hi": "120"
+        },
+        {
+          "en": "121",
+          "hi": "121"
+        },
+        {
+          "en": "118",
+          "hi": "118"
+        },
+        {
+          "en": "125",
+          "hi": "125"
+        }
+      ]
+    },
+    {
+      "id": "maths-binomial-theorem_Q270",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Value at x=1 for triple-sum binomial (1 + 3x)^4 + (1 + 3x)^4 + 1:",
+        "hi": "x=1 पर त्रियोग द्विपद (1 + 3x)^4 + (1 + 3x)^4 + 1 का मान:"
+      },
+      "options": [
+        {
+          "en": "518",
+          "hi": "518"
+        },
+        {
+          "en": "513",
+          "hi": "513"
+        },
+        {
+          "en": "514",
+          "hi": "514"
+        },
+        {
+          "en": "511",
+          "hi": "511"
+        }
+      ]
+    },
+    {
+      "id": "maths-binomial-theorem_Q271",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Even-power coefficient sum of triple-sum binomial (1 + 2x)^4 + (1 + 2x)^4 + 1:",
+        "hi": "त्रियोग द्विपद (1 + 2x)^4 + (1 + 2x)^4 + 1 के सम-घात गुणांकों का योग:"
+      },
+      "options": [
+        {
+          "en": "81",
+          "hi": "81"
+        },
+        {
+          "en": "88",
+          "hi": "88"
+        },
+        {
+          "en": "83",
+          "hi": "83"
+        },
+        {
+          "en": "84",
+          "hi": "84"
+        }
+      ]
+    },
+    {
+      "id": "maths-binomial-theorem_Q272",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Odd-power coefficient sum of triple-sum binomial (1 + 3x)^6 + (1 + 3x)^6 + 1:",
+        "hi": "त्रियोग द्विपद (1 + 3x)^6 + (1 + 3x)^6 + 1 के विषम-घात गुणांकों का योग:"
+      },
+      "options": [
+        {
+          "en": "4033",
+          "hi": "4033"
+        },
+        {
+          "en": "4030",
+          "hi": "4030"
+        },
+        {
+          "en": "4037",
+          "hi": "4037"
+        },
+        {
+          "en": "4032",
+          "hi": "4032"
+        }
+      ]
+    },
+    {
+      "id": "maths-binomial-theorem_Q273",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Sum of x^0 and x^1 coefficients in triple-sum binomial (1 + 4x)^4 + (1 + 1x)^4 + 1:",
+        "hi": "त्रियोग द्विपद (1 + 4x)^4 + (1 + 1x)^4 + 1 में x^0 व x^1 गुणांकों का योग:"
+      },
+      "options": [
+        {
+          "en": "23",
+          "hi": "23"
+        },
+        {
+          "en": "24",
+          "hi": "24"
+        },
+        {
+          "en": "21",
+          "hi": "21"
+        },
+        {
+          "en": "28",
+          "hi": "28"
+        }
+      ]
+    },
+    {
+      "id": "maths-binomial-theorem_Q274",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Total of first three coefficients in triple-sum binomial (1 + 2x)^6 + (1 + 2x)^6 + 1:",
+        "hi": "त्रियोग द्विपद (1 + 2x)^6 + (1 + 2x)^6 + 1 के प्रथम तीन गुणांकों का योग:"
+      },
+      "options": [
+        {
+          "en": "152",
+          "hi": "152"
+        },
+        {
+          "en": "147",
+          "hi": "147"
+        },
+        {
+          "en": "148",
+          "hi": "148"
+        },
+        {
+          "en": "145",
+          "hi": "145"
+        }
+      ]
+    },
+    {
+      "id": "maths-binomial-theorem_Q275",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Constant term of scaled-monomial binomial (4x + 2x^2)^7:",
+        "hi": "मापित-एकपदी द्विपद (4x + 2x^2)^7 का अचर पद:"
+      },
+      "options": [
+        {
+          "en": "-2",
+          "hi": "-2"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "0",
+          "hi": "0"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        }
+      ]
+    },
+    {
+      "id": "maths-binomial-theorem_Q276",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Linear x-coefficient of scaled-monomial binomial (2x + 3x^2)^5:",
+        "hi": "मापित-एकपदी द्विपद (2x + 3x^2)^5 में x का गुणांक:"
+      },
+      "options": [
+        {
+          "en": "1",
+          "hi": "1"
+        },
+        {
+          "en": "-2",
+          "hi": "-2"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "0",
+          "hi": "0"
+        }
+      ]
+    },
+    {
+      "id": "maths-binomial-theorem_Q277",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Quadratic x^2-coefficient of scaled-monomial binomial (3x + 1x^2)^7:",
+        "hi": "मापित-एकपदी द्विपद (3x + 1x^2)^7 में x^2 का गुणांक:"
+      },
+      "options": [
+        {
+          "en": "0",
+          "hi": "0"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        },
+        {
+          "en": "-2",
+          "hi": "-2"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        }
+      ]
+    },
+    {
+      "id": "maths-binomial-theorem_Q278",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Value at x=1 for scaled-monomial binomial (4x + 2x^2)^5:",
+        "hi": "x=1 पर मापित-एकपदी द्विपद (4x + 2x^2)^5 का मान:"
+      },
+      "options": [
+        {
+          "en": "7781",
+          "hi": "7781"
+        },
+        {
+          "en": "7776",
+          "hi": "7776"
+        },
+        {
+          "en": "7777",
+          "hi": "7777"
+        },
+        {
+          "en": "7774",
+          "hi": "7774"
+        }
+      ]
+    },
+    {
+      "id": "maths-binomial-theorem_Q279",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Even-power coefficient sum of scaled-monomial binomial (3x + 1x^2)^5:",
+        "hi": "मापित-एकपदी द्विपद (3x + 1x^2)^5 के सम-घात गुणांकों का योग:"
+      },
+      "options": [
+        {
+          "en": "494",
+          "hi": "494"
+        },
+        {
+          "en": "501",
+          "hi": "501"
+        },
+        {
+          "en": "496",
+          "hi": "496"
+        },
+        {
+          "en": "497",
+          "hi": "497"
+        }
+      ]
+    },
+    {
+      "id": "maths-binomial-theorem_Q280",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Odd-power coefficient sum of scaled-monomial binomial (4x + 2x^2)^7:",
+        "hi": "मापित-एकपदी द्विपद (4x + 2x^2)^7 के विषम-घात गुणांकों का योग:"
+      },
+      "options": [
+        {
+          "en": "140033",
+          "hi": "140033"
+        },
+        {
+          "en": "140030",
+          "hi": "140030"
+        },
+        {
+          "en": "140037",
+          "hi": "140037"
+        },
+        {
+          "en": "140032",
+          "hi": "140032"
+        }
+      ]
+    },
+    {
+      "id": "maths-binomial-theorem_Q281",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Sum of x^0 and x^1 coefficients in scaled-monomial binomial (2x + 3x^2)^5:",
+        "hi": "मापित-एकपदी द्विपद (2x + 3x^2)^5 में x^0 व x^1 गुणांकों का योग:"
+      },
+      "options": [
+        {
+          "en": "0",
+          "hi": "0"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        },
+        {
+          "en": "-2",
+          "hi": "-2"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        }
+      ]
+    },
+    {
+      "id": "maths-binomial-theorem_Q282",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Constant term of constant-offset trinomial (2 + 1x + x^3)^4:",
+        "hi": "अचर-विस्थापित त्रिपद (2 + 1x + x^3)^4 का अचर पद:"
+      },
+      "options": [
+        {
+          "en": "21",
+          "hi": "21"
+        },
+        {
+          "en": "16",
+          "hi": "16"
+        },
+        {
+          "en": "17",
+          "hi": "17"
+        },
+        {
+          "en": "14",
+          "hi": "14"
+        }
+      ]
+    },
+    {
+      "id": "maths-binomial-theorem_Q283",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Linear x-coefficient of constant-offset trinomial (3 + 2x + x^3)^6:",
+        "hi": "अचर-विस्थापित त्रिपद (3 + 2x + x^3)^6 में x का गुणांक:"
+      },
+      "options": [
+        {
+          "en": "2914",
+          "hi": "2914"
+        },
+        {
+          "en": "2921",
+          "hi": "2921"
+        },
+        {
+          "en": "2916",
+          "hi": "2916"
+        },
+        {
+          "en": "2917",
+          "hi": "2917"
+        }
+      ]
+    },
+    {
+      "id": "maths-binomial-theorem_Q284",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Quadratic x^2-coefficient of constant-offset trinomial (4 + 3x + x^3)^4:",
+        "hi": "अचर-विस्थापित त्रिपद (4 + 3x + x^3)^4 में x^2 का गुणांक:"
+      },
+      "options": [
+        {
+          "en": "865",
+          "hi": "865"
+        },
+        {
+          "en": "862",
+          "hi": "862"
+        },
+        {
+          "en": "869",
+          "hi": "869"
+        },
+        {
+          "en": "864",
+          "hi": "864"
+        }
+      ]
+    },
+    {
+      "id": "maths-binomial-theorem_Q285",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Value at x=1 for constant-offset trinomial (2 + 1x + x^3)^6:",
+        "hi": "x=1 पर अचर-विस्थापित त्रिपद (2 + 1x + x^3)^6 का मान:"
+      },
+      "options": [
+        {
+          "en": "4096",
+          "hi": "4096"
+        },
+        {
+          "en": "4097",
+          "hi": "4097"
+        },
+        {
+          "en": "4094",
+          "hi": "4094"
+        },
+        {
+          "en": "4101",
+          "hi": "4101"
+        }
+      ]
+    },
+    {
+      "id": "maths-binomial-theorem_Q286",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Even-power coefficient sum of constant-offset trinomial (4 + 3x + x^3)^6:",
+        "hi": "अचर-विस्थापित त्रिपद (4 + 3x + x^3)^6 के सम-घात गुणांकों का योग:"
+      },
+      "options": [
+        {
+          "en": "131077",
+          "hi": "131077"
+        },
+        {
+          "en": "131072",
+          "hi": "131072"
+        },
+        {
+          "en": "131073",
+          "hi": "131073"
+        },
+        {
+          "en": "131070",
+          "hi": "131070"
+        }
+      ]
+    },
+    {
+      "id": "maths-binomial-theorem_Q287",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Odd-power coefficient sum of constant-offset trinomial (2 + 1x + x^3)^4:",
+        "hi": "अचर-विस्थापित त्रिपद (2 + 1x + x^3)^4 के विषम-घात गुणांकों का योग:"
+      },
+      "options": [
+        {
+          "en": "126",
+          "hi": "126"
+        },
+        {
+          "en": "133",
+          "hi": "133"
+        },
+        {
+          "en": "128",
+          "hi": "128"
+        },
+        {
+          "en": "129",
+          "hi": "129"
+        }
+      ]
+    },
+    {
+      "id": "maths-binomial-theorem_Q288",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Sum of x^0 and x^1 coefficients in constant-offset trinomial (3 + 2x + x^3)^6:",
+        "hi": "अचर-विस्थापित त्रिपद (3 + 2x + x^3)^6 में x^0 व x^1 गुणांकों का योग:"
+      },
+      "options": [
+        {
+          "en": "3646",
+          "hi": "3646"
+        },
+        {
+          "en": "3643",
+          "hi": "3643"
+        },
+        {
+          "en": "3650",
+          "hi": "3650"
+        },
+        {
+          "en": "3645",
+          "hi": "3645"
+        }
+      ]
+    },
+    {
+      "id": "maths-binomial-theorem_Q289",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Total of first three coefficients in constant-offset trinomial (4 + 3x + x^3)^4:",
+        "hi": "अचर-विस्थापित त्रिपद (4 + 3x + x^3)^4 के प्रथम तीन गुणांकों का योग:"
+      },
+      "options": [
+        {
+          "en": "1888",
+          "hi": "1888"
+        },
+        {
+          "en": "1889",
+          "hi": "1889"
+        },
+        {
+          "en": "1886",
+          "hi": "1886"
+        },
+        {
+          "en": "1893",
+          "hi": "1893"
+        }
+      ]
+    },
+    {
+      "id": "maths-binomial-theorem_Q290",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Constant term of signed-cubic trinomial (3 - 3x + x^3)^5:",
+        "hi": "चिह्नित-त्रिघात त्रिपद (3 - 3x + x^3)^5 का अचर पद:"
+      },
+      "options": [
+        {
+          "en": "248",
+          "hi": "248"
+        },
+        {
+          "en": "243",
+          "hi": "243"
+        },
+        {
+          "en": "244",
+          "hi": "244"
+        },
+        {
+          "en": "241",
+          "hi": "241"
+        }
+      ]
+    },
+    {
+      "id": "maths-binomial-theorem_Q291",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Linear x-coefficient of signed-cubic trinomial (4 - 1x + x^3)^7:",
+        "hi": "चिह्नित-त्रिघात त्रिपद (4 - 1x + x^3)^7 में x का गुणांक:"
+      },
+      "options": [
+        {
+          "en": "-28674",
+          "hi": "-28674"
+        },
+        {
+          "en": "-28667",
+          "hi": "-28667"
+        },
+        {
+          "en": "-28672",
+          "hi": "-28672"
+        },
+        {
+          "en": "-28671",
+          "hi": "-28671"
+        }
+      ]
+    },
+    {
+      "id": "maths-binomial-theorem_Q292",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Quadratic x^2-coefficient of signed-cubic trinomial (2 - 2x + x^3)^5:",
+        "hi": "चिह्नित-त्रिघात त्रिपद (2 - 2x + x^3)^5 में x^2 का गुणांक:"
+      },
+      "options": [
+        {
+          "en": "321",
+          "hi": "321"
+        },
+        {
+          "en": "318",
+          "hi": "318"
+        },
+        {
+          "en": "325",
+          "hi": "325"
+        },
+        {
+          "en": "320",
+          "hi": "320"
+        }
+      ]
+    },
+    {
+      "id": "maths-binomial-theorem_Q293",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Value at x=1 for signed-cubic trinomial (3 - 3x + x^3)^7:",
+        "hi": "x=1 पर चिह्नित-त्रिघात त्रिपद (3 - 3x + x^3)^7 का मान:"
+      },
+      "options": [
+        {
+          "en": "1",
+          "hi": "1"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "-1",
+          "hi": "-1"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        }
+      ]
+    },
+    {
+      "id": "maths-binomial-theorem_Q294",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Even-power coefficient sum of signed-cubic trinomial (2 - 2x + x^3)^7:",
+        "hi": "चिह्नित-त्रिघात त्रिपद (2 - 2x + x^3)^7 के सम-घात गुणांकों का योग:"
+      },
+      "options": [
+        {
+          "en": "1099",
+          "hi": "1099"
+        },
+        {
+          "en": "1094",
+          "hi": "1094"
+        },
+        {
+          "en": "1095",
+          "hi": "1095"
+        },
+        {
+          "en": "1092",
+          "hi": "1092"
+        }
+      ]
+    },
+    {
+      "id": "maths-binomial-theorem_Q295",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Odd-power coefficient sum of signed-cubic trinomial (3 - 3x + x^3)^5:",
+        "hi": "चिह्नित-त्रिघात त्रिपद (3 - 3x + x^3)^5 के विषम-घात गुणांकों का योग:"
+      },
+      "options": [
+        {
+          "en": "-1564",
+          "hi": "-1564"
+        },
+        {
+          "en": "-1557",
+          "hi": "-1557"
+        },
+        {
+          "en": "-1562",
+          "hi": "-1562"
+        },
+        {
+          "en": "-1561",
+          "hi": "-1561"
+        }
+      ]
+    },
+    {
+      "id": "maths-binomial-theorem_Q296",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Sum of x^0 and x^1 coefficients in signed-cubic trinomial (4 - 1x + x^3)^7:",
+        "hi": "चिह्नित-त्रिघात त्रिपद (4 - 1x + x^3)^7 में x^0 व x^1 गुणांकों का योग:"
+      },
+      "options": [
+        {
+          "en": "-12287",
+          "hi": "-12287"
+        },
+        {
+          "en": "-12290",
+          "hi": "-12290"
+        },
+        {
+          "en": "-12283",
+          "hi": "-12283"
+        },
+        {
+          "en": "-12288",
+          "hi": "-12288"
+        }
+      ]
+    },
+    {
+      "id": "maths-binomial-theorem_Q297",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Total of first three coefficients in signed-cubic trinomial (2 - 2x + x^3)^5:",
+        "hi": "चिह्नित-त्रिघात त्रिपद (2 - 2x + x^3)^5 के प्रथम तीन गुणांकों का योग:"
+      },
+      "options": [
+        {
+          "en": "192",
+          "hi": "192"
+        },
+        {
+          "en": "193",
+          "hi": "193"
+        },
+        {
+          "en": "190",
+          "hi": "190"
+        },
+        {
+          "en": "197",
+          "hi": "197"
+        }
+      ]
+    },
+    {
+      "id": "maths-binomial-theorem_Q298",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Constant term of paired-linear binomial (4x + 1)^6·(1 + 2x):",
+        "hi": "युग्मित-रैखिक द्विपद (4x + 1)^6·(1 + 2x) का अचर पद:"
+      },
+      "options": [
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "-1",
+          "hi": "-1"
+        }
+      ]
+    },
+    {
+      "id": "maths-binomial-theorem_Q299",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Linear x-coefficient of paired-linear binomial (2x + 1)^4·(1 + 3x):",
+        "hi": "युग्मित-रैखिक द्विपद (2x + 1)^4·(1 + 3x) में x का गुणांक:"
+      },
+      "options": [
+        {
+          "en": "9",
+          "hi": "9"
+        },
+        {
+          "en": "16",
+          "hi": "16"
+        },
+        {
+          "en": "11",
+          "hi": "11"
+        },
+        {
+          "en": "12",
+          "hi": "12"
+        }
+      ]
+    },
+    {
+      "id": "maths-binomial-theorem_Q300",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Value at x=1 for paired-linear binomial (4x + 1)^4·(1 + 2x):",
+        "hi": "x=1 पर युग्मित-रैखिक द्विपद (4x + 1)^4·(1 + 2x) का मान:"
+      },
+      "options": [
+        {
+          "en": "1876",
+          "hi": "1876"
+        },
+        {
+          "en": "1873",
+          "hi": "1873"
+        },
+        {
+          "en": "1880",
+          "hi": "1880"
+        },
+        {
+          "en": "1875",
+          "hi": "1875"
+        }
+      ]
+    }
+  ],
+  "answerKeys": {
+    "maths-binomial-theorem_Q001": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "General term T_{r+1} = C(6, r) x^{2(6−r)−r}. Setting 26 − 3r = 0 gives r = 4, so the constant term is C(6, 4) = 15.",
+        "hi": "व्यापक पद में x की घात 26 − 3r = 0 रखने पर r = 4 ⇒ अचर पद = C(6, 4) = 15।"
+      },
+      "steps": {
+        "en": [
+          "Set exponent 2(6−r) − r = 0 ⇒ r = 4.",
+          "C(6, 4) = 15."
+        ],
+        "hi": [
+          "x की घात शून्य रखकर r = 4 निकालें।",
+          "अचर पद = 15।"
+        ]
+      }
+    },
+    "maths-binomial-theorem_Q002": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Adding (1+1)^5 and (1−1)^5 gives 2 × (sum of even-index coefficients) = 2^5 ⇒ sum = 2^4 = 16.",
+        "hi": "(1+1)^5 और (1−1)^5 को जोड़ने पर सम-सूचकांक गुणांकों का योग = 2^4 = 16।"
+      },
+      "steps": {
+        "en": [
+          "Use [(1+1)^n + (1−1)^n] / 2.",
+          "2^4 = 16."
+        ],
+        "hi": [
+          "[(1+1)^n + (1−1)^n]/2 का प्रयोग करें।",
+          "योग = 16।"
+        ]
+      }
+    },
+    "maths-binomial-theorem_Q003": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Evaluating (2+1x+2x^2)^9 at x=1 gives 5^9 = 1953125.",
+        "hi": "मूल्यांकन करने पर (2+1x+2x^2)^9 x=1 देता है 5^9 = 1953125."
+      },
+      "steps": {
+        "en": [
+          "Evaluating (2+1x+2x^2)^9 at x=1 gives 5^9 = 1953125."
+        ],
+        "hi": [
+          "मूल्यांकन करने पर (2+1x+2x^2)^9 x=1 देता है 5^9 = 1953125."
+        ]
+      }
+    },
+    "maths-binomial-theorem_Q004": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Evaluating (2+2x+1x^2)^10 at x=1 gives 5^10 = 9765625.",
+        "hi": "मूल्यांकन करने पर (2+2x+1x^2)^10 x=1 देता है 5^10 = 9765625."
+      },
+      "steps": {
+        "en": [
+          "Evaluating (2+2x+1x^2)^10 at x=1 gives 5^10 = 9765625."
+        ],
+        "hi": [
+          "मूल्यांकन करने पर (2+2x+1x^2)^10 x=1 देता है 5^10 = 9765625."
+        ]
+      }
+    },
+    "maths-binomial-theorem_Q005": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Evaluating (1+2x+3x^2)^8 at x=1 gives 6^8 = 1679616.",
+        "hi": "मूल्यांकन करने पर (1+2x+3x^2)^8 x=1 देता है 6^8 = 1679616."
+      },
+      "steps": {
+        "en": [
+          "Evaluating (1+2x+3x^2)^8 at x=1 gives 6^8 = 1679616."
+        ],
+        "hi": [
+          "मूल्यांकन करने पर (1+2x+3x^2)^8 x=1 देता है 6^8 = 1679616."
+        ]
+      }
+    },
+    "maths-binomial-theorem_Q006": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Sum of all binomial coefficients of order 23 is 2^23 = 8388608.",
+        "hi": "गणना के अनुसार: Sum of all binomial coefficients of order 23 is 2^23 = 8388608."
+      },
+      "steps": {
+        "en": [
+          "Sum of all binomial coefficients of order 23 is 2^23 = 8388608."
+        ],
+        "hi": [
+          "गणना के अनुसार: Sum of all binomial coefficients of order 23 is 2^23 = 8388608."
+        ]
+      }
+    },
+    "maths-binomial-theorem_Q007": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Sum of all binomial coefficients of order 22 is 2^22 = 4194304.",
+        "hi": "गणना के अनुसार: Sum of all binomial coefficients of order 22 is 2^22 = 4194304."
+      },
+      "steps": {
+        "en": [
+          "Sum of all binomial coefficients of order 22 is 2^22 = 4194304."
+        ],
+        "hi": [
+          "गणना के अनुसार: Sum of all binomial coefficients of order 22 is 2^22 = 4194304."
+        ]
+      }
+    },
+    "maths-binomial-theorem_Q008": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Sum of all binomial coefficients of order 20 is 2^20 = 1048576.",
+        "hi": "गणना के अनुसार: Sum of all binomial coefficients of order 20 is 2^20 = 1048576."
+      },
+      "steps": {
+        "en": [
+          "Sum of all binomial coefficients of order 20 is 2^20 = 1048576."
+        ],
+        "hi": [
+          "गणना के अनुसार: Sum of all binomial coefficients of order 20 is 2^20 = 1048576."
+        ]
+      }
+    },
+    "maths-binomial-theorem_Q009": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Setting x=0 in (2 + 1x)^4 yields constant term 16.",
+        "hi": "रखने पर x=0 in (2 + 1x)^4 अचर पद प्राप्त होता है 16."
+      },
+      "steps": {
+        "en": [
+          "Setting x=0 in (2 + 1x)^4 yields constant term 16."
+        ],
+        "hi": [
+          "रखने पर x=0 in (2 + 1x)^4 अचर पद प्राप्त होता है 16."
+        ]
+      }
+    },
+    "maths-binomial-theorem_Q010": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Extracting the x^1 term from (3 + 2x)^6 gives 2916.",
+        "hi": "Extracting the x^1 term from (3 + 2x)^6 देता है 2916."
+      },
+      "steps": {
+        "en": [
+          "Extracting the x^1 term from (3 + 2x)^6 gives 2916."
+        ],
+        "hi": [
+          "Extracting the x^1 term from (3 + 2x)^6 देता है 2916."
+        ]
+      }
+    },
+    "maths-binomial-theorem_Q011": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Collecting x^2 terms in (4 + 3x)^4 yields 864.",
+        "hi": "Collecting x^2 terms in (4 + 3x)^4 प्राप्त होता है 864."
+      },
+      "steps": {
+        "en": [
+          "Collecting x^2 terms in (4 + 3x)^4 yields 864."
+        ],
+        "hi": [
+          "Collecting x^2 terms in (4 + 3x)^4 प्राप्त होता है 864."
+        ]
+      }
+    },
+    "maths-binomial-theorem_Q012": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Evaluating (2 + 1x)^6 at x=1 gives 729.",
+        "hi": "मूल्यांकन करने पर (2 + 1x)^6 x=1 देता है 729."
+      },
+      "steps": {
+        "en": [
+          "Evaluating (2 + 1x)^6 at x=1 gives 729."
+        ],
+        "hi": [
+          "मूल्यांकन करने पर (2 + 1x)^6 x=1 देता है 729."
+        ]
+      }
+    },
+    "maths-binomial-theorem_Q013": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Using [f(1)+f(-1)]/2 on (4 + 3x)^6 gives 58825.",
+        "hi": "उपयोग करने पर [f(1)+f(-1)]/2 on (4 + 3x)^6 देता है 58825."
+      },
+      "steps": {
+        "en": [
+          "Using [f(1)+f(-1)]/2 on (4 + 3x)^6 gives 58825."
+        ],
+        "hi": [
+          "उपयोग करने पर [f(1)+f(-1)]/2 on (4 + 3x)^6 देता है 58825."
+        ]
+      }
+    },
+    "maths-binomial-theorem_Q014": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Using [f(1)-f(-1)]/2 on (2 + 1x)^4 gives 40.",
+        "hi": "उपयोग करने पर [f(1)-f(-1)]/2 on (2 + 1x)^4 देता है 40."
+      },
+      "steps": {
+        "en": [
+          "Using [f(1)-f(-1)]/2 on (2 + 1x)^4 gives 40."
+        ],
+        "hi": [
+          "उपयोग करने पर [f(1)-f(-1)]/2 on (2 + 1x)^4 देता है 40."
+        ]
+      }
+    },
+    "maths-binomial-theorem_Q015": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Adding constant and linear terms of (3 + 2x)^6 gives 3645.",
+        "hi": "Adding constant and linear terms of (3 + 2x)^6 देता है 3645."
+      },
+      "steps": {
+        "en": [
+          "Adding constant and linear terms of (3 + 2x)^6 gives 3645."
+        ],
+        "hi": [
+          "Adding constant and linear terms of (3 + 2x)^6 देता है 3645."
+        ]
+      }
+    },
+    "maths-binomial-theorem_Q016": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Summing x^0, x^1, x^2 terms of (4 + 3x)^4 gives 1888.",
+        "hi": "Summing x^0, x^1, x^2 terms of (4 + 3x)^4 देता है 1888."
+      },
+      "steps": {
+        "en": [
+          "Summing x^0, x^1, x^2 terms of (4 + 3x)^4 gives 1888."
+        ],
+        "hi": [
+          "Summing x^0, x^1, x^2 terms of (4 + 3x)^4 देता है 1888."
+        ]
+      }
+    },
+    "maths-binomial-theorem_Q017": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Setting x=0 in (3 - 3x)^5 yields constant term 243.",
+        "hi": "रखने पर x=0 in (3 - 3x)^5 अचर पद प्राप्त होता है 243."
+      },
+      "steps": {
+        "en": [
+          "Setting x=0 in (3 - 3x)^5 yields constant term 243."
+        ],
+        "hi": [
+          "रखने पर x=0 in (3 - 3x)^5 अचर पद प्राप्त होता है 243."
+        ]
+      }
+    },
+    "maths-binomial-theorem_Q018": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Extracting the x^1 term from (4 - 1x)^7 gives -28672.",
+        "hi": "Extracting the x^1 term from (4 - 1x)^7 देता है -28672."
+      },
+      "steps": {
+        "en": [
+          "Extracting the x^1 term from (4 - 1x)^7 gives -28672."
+        ],
+        "hi": [
+          "Extracting the x^1 term from (4 - 1x)^7 देता है -28672."
+        ]
+      }
+    },
+    "maths-binomial-theorem_Q019": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Evaluating (3 - 3x)^7 at x=1 gives 0.",
+        "hi": "मूल्यांकन करने पर (3 - 3x)^7 x=1 देता है 0."
+      },
+      "steps": {
+        "en": [
+          "Evaluating (3 - 3x)^7 at x=1 gives 0."
+        ],
+        "hi": [
+          "मूल्यांकन करने पर (3 - 3x)^7 x=1 देता है 0."
+        ]
+      }
+    },
+    "maths-binomial-theorem_Q020": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Using [f(1)+f(-1)]/2 on (2 - 2x)^7 gives 8192.",
+        "hi": "उपयोग करने पर [f(1)+f(-1)]/2 on (2 - 2x)^7 देता है 8192."
+      },
+      "steps": {
+        "en": [
+          "Using [f(1)+f(-1)]/2 on (2 - 2x)^7 gives 8192."
+        ],
+        "hi": [
+          "उपयोग करने पर [f(1)+f(-1)]/2 on (2 - 2x)^7 देता है 8192."
+        ]
+      }
+    },
+    "maths-binomial-theorem_Q021": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Using [f(1)-f(-1)]/2 on (3 - 3x)^5 gives -3888.",
+        "hi": "उपयोग करने पर [f(1)-f(-1)]/2 on (3 - 3x)^5 देता है -3888."
+      },
+      "steps": {
+        "en": [
+          "Using [f(1)-f(-1)]/2 on (3 - 3x)^5 gives -3888."
+        ],
+        "hi": [
+          "उपयोग करने पर [f(1)-f(-1)]/2 on (3 - 3x)^5 देता है -3888."
+        ]
+      }
+    },
+    "maths-binomial-theorem_Q022": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Adding constant and linear terms of (4 - 1x)^7 gives -12288.",
+        "hi": "Adding constant and linear terms of (4 - 1x)^7 देता है -12288."
+      },
+      "steps": {
+        "en": [
+          "Adding constant and linear terms of (4 - 1x)^7 gives -12288."
+        ],
+        "hi": [
+          "Adding constant and linear terms of (4 - 1x)^7 देता है -12288."
+        ]
+      }
+    },
+    "maths-binomial-theorem_Q023": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Summing x^0, x^1, x^2 terms of (2 - 2x)^5 gives 192.",
+        "hi": "Summing x^0, x^1, x^2 terms of (2 - 2x)^5 देता है 192."
+      },
+      "steps": {
+        "en": [
+          "Summing x^0, x^1, x^2 terms of (2 - 2x)^5 gives 192."
+        ],
+        "hi": [
+          "Summing x^0, x^1, x^2 terms of (2 - 2x)^5 देता है 192."
+        ]
+      }
+    },
+    "maths-binomial-theorem_Q024": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Setting x=0 in (2x + 4)^6 yields constant term 4096.",
+        "hi": "रखने पर x=0 in (2x + 4)^6 अचर पद प्राप्त होता है 4096."
+      },
+      "steps": {
+        "en": [
+          "Setting x=0 in (2x + 4)^6 yields constant term 4096."
+        ],
+        "hi": [
+          "रखने पर x=0 in (2x + 4)^6 अचर पद प्राप्त होता है 4096."
+        ]
+      }
+    },
+    "maths-binomial-theorem_Q025": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Extracting the x^1 term from (3x + 2)^4 gives 96.",
+        "hi": "Extracting the x^1 term from (3x + 2)^4 देता है 96."
+      },
+      "steps": {
+        "en": [
+          "Extracting the x^1 term from (3x + 2)^4 gives 96."
+        ],
+        "hi": [
+          "Extracting the x^1 term from (3x + 2)^4 देता है 96."
+        ]
+      }
+    },
+    "maths-binomial-theorem_Q026": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Collecting x^2 terms in (1x + 3)^6 yields 1215.",
+        "hi": "Collecting x^2 terms in (1x + 3)^6 प्राप्त होता है 1215."
+      },
+      "steps": {
+        "en": [
+          "Collecting x^2 terms in (1x + 3)^6 yields 1215."
+        ],
+        "hi": [
+          "Collecting x^2 terms in (1x + 3)^6 प्राप्त होता है 1215."
+        ]
+      }
+    },
+    "maths-binomial-theorem_Q027": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Evaluating (2x + 4)^4 at x=1 gives 1296.",
+        "hi": "मूल्यांकन करने पर (2x + 4)^4 x=1 देता है 1296."
+      },
+      "steps": {
+        "en": [
+          "Evaluating (2x + 4)^4 at x=1 gives 1296."
+        ],
+        "hi": [
+          "मूल्यांकन करने पर (2x + 4)^4 x=1 देता है 1296."
+        ]
+      }
+    },
+    "maths-binomial-theorem_Q028": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Using [f(1)+f(-1)]/2 on (1x + 3)^4 gives 136.",
+        "hi": "उपयोग करने पर [f(1)+f(-1)]/2 on (1x + 3)^4 देता है 136."
+      },
+      "steps": {
+        "en": [
+          "Using [f(1)+f(-1)]/2 on (1x + 3)^4 gives 136."
+        ],
+        "hi": [
+          "उपयोग करने पर [f(1)+f(-1)]/2 on (1x + 3)^4 देता है 136."
+        ]
+      }
+    },
+    "maths-binomial-theorem_Q029": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Using [f(1)-f(-1)]/2 on (2x + 4)^6 gives 23296.",
+        "hi": "उपयोग करने पर [f(1)-f(-1)]/2 on (2x + 4)^6 देता है 23296."
+      },
+      "steps": {
+        "en": [
+          "Using [f(1)-f(-1)]/2 on (2x + 4)^6 gives 23296."
+        ],
+        "hi": [
+          "उपयोग करने पर [f(1)-f(-1)]/2 on (2x + 4)^6 देता है 23296."
+        ]
+      }
+    },
+    "maths-binomial-theorem_Q030": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Adding constant and linear terms of (3x + 2)^4 gives 112.",
+        "hi": "Adding constant and linear terms of (3x + 2)^4 देता है 112."
+      },
+      "steps": {
+        "en": [
+          "Adding constant and linear terms of (3x + 2)^4 gives 112."
+        ],
+        "hi": [
+          "Adding constant and linear terms of (3x + 2)^4 देता है 112."
+        ]
+      }
+    },
+    "maths-binomial-theorem_Q031": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Summing x^0, x^1, x^2 terms of (1x + 3)^6 gives 3402.",
+        "hi": "Summing x^0, x^1, x^2 terms of (1x + 3)^6 देता है 3402."
+      },
+      "steps": {
+        "en": [
+          "Summing x^0, x^1, x^2 terms of (1x + 3)^6 gives 3402."
+        ],
+        "hi": [
+          "Summing x^0, x^1, x^2 terms of (1x + 3)^6 देता है 3402."
+        ]
+      }
+    },
+    "maths-binomial-theorem_Q032": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Setting x=0 in (2 + 1x^2)^7 yields constant term 128.",
+        "hi": "रखने पर x=0 in (2 + 1x^2)^7 अचर पद प्राप्त होता है 128."
+      },
+      "steps": {
+        "en": [
+          "Setting x=0 in (2 + 1x^2)^7 yields constant term 128."
+        ],
+        "hi": [
+          "रखने पर x=0 in (2 + 1x^2)^7 अचर पद प्राप्त होता है 128."
+        ]
+      }
+    },
+    "maths-binomial-theorem_Q033": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Extracting the x^1 term from (3 + 2x^2)^5 gives 0.",
+        "hi": "Extracting the x^1 term from (3 + 2x^2)^5 देता है 0."
+      },
+      "steps": {
+        "en": [
+          "Extracting the x^1 term from (3 + 2x^2)^5 gives 0."
+        ],
+        "hi": [
+          "Extracting the x^1 term from (3 + 2x^2)^5 देता है 0."
+        ]
+      }
+    },
+    "maths-binomial-theorem_Q034": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Collecting x^2 terms in (4 + 3x^2)^7 yields 86016.",
+        "hi": "Collecting x^2 terms in (4 + 3x^2)^7 प्राप्त होता है 86016."
+      },
+      "steps": {
+        "en": [
+          "Collecting x^2 terms in (4 + 3x^2)^7 yields 86016."
+        ],
+        "hi": [
+          "Collecting x^2 terms in (4 + 3x^2)^7 प्राप्त होता है 86016."
+        ]
+      }
+    },
+    "maths-binomial-theorem_Q035": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Evaluating (2 + 1x^2)^5 at x=1 gives 243.",
+        "hi": "मूल्यांकन करने पर (2 + 1x^2)^5 x=1 देता है 243."
+      },
+      "steps": {
+        "en": [
+          "Evaluating (2 + 1x^2)^5 at x=1 gives 243."
+        ],
+        "hi": [
+          "मूल्यांकन करने पर (2 + 1x^2)^5 x=1 देता है 243."
+        ]
+      }
+    },
+    "maths-binomial-theorem_Q036": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Using [f(1)+f(-1)]/2 on (4 + 3x^2)^5 gives 16807.",
+        "hi": "उपयोग करने पर [f(1)+f(-1)]/2 on (4 + 3x^2)^5 देता है 16807."
+      },
+      "steps": {
+        "en": [
+          "Using [f(1)+f(-1)]/2 on (4 + 3x^2)^5 gives 16807."
+        ],
+        "hi": [
+          "उपयोग करने पर [f(1)+f(-1)]/2 on (4 + 3x^2)^5 देता है 16807."
+        ]
+      }
+    },
+    "maths-binomial-theorem_Q037": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Adding constant and linear terms of (3 + 2x^2)^5 gives 243.",
+        "hi": "Adding constant and linear terms of (3 + 2x^2)^5 देता है 243."
+      },
+      "steps": {
+        "en": [
+          "Adding constant and linear terms of (3 + 2x^2)^5 gives 243."
+        ],
+        "hi": [
+          "Adding constant and linear terms of (3 + 2x^2)^5 देता है 243."
+        ]
+      }
+    },
+    "maths-binomial-theorem_Q038": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Summing x^0, x^1, x^2 terms of (4 + 3x^2)^7 gives 102400.",
+        "hi": "Summing x^0, x^1, x^2 terms of (4 + 3x^2)^7 देता है 102400."
+      },
+      "steps": {
+        "en": [
+          "Summing x^0, x^1, x^2 terms of (4 + 3x^2)^7 gives 102400."
+        ],
+        "hi": [
+          "Summing x^0, x^1, x^2 terms of (4 + 3x^2)^7 देता है 102400."
+        ]
+      }
+    },
+    "maths-binomial-theorem_Q039": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Setting x=0 in (3 + 3x^3)^4 yields constant term 81.",
+        "hi": "रखने पर x=0 in (3 + 3x^3)^4 अचर पद प्राप्त होता है 81."
+      },
+      "steps": {
+        "en": [
+          "Setting x=0 in (3 + 3x^3)^4 yields constant term 81."
+        ],
+        "hi": [
+          "रखने पर x=0 in (3 + 3x^3)^4 अचर पद प्राप्त होता है 81."
+        ]
+      }
+    },
+    "maths-binomial-theorem_Q040": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Extracting the x^1 term from (4 + 1x^3)^6 gives 0.",
+        "hi": "Extracting the x^1 term from (4 + 1x^3)^6 देता है 0."
+      },
+      "steps": {
+        "en": [
+          "Extracting the x^1 term from (4 + 1x^3)^6 gives 0."
+        ],
+        "hi": [
+          "Extracting the x^1 term from (4 + 1x^3)^6 देता है 0."
+        ]
+      }
+    },
+    "maths-binomial-theorem_Q041": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Collecting x^2 terms in (2 + 2x^3)^4 yields 0.",
+        "hi": "Collecting x^2 terms in (2 + 2x^3)^4 प्राप्त होता है 0."
+      },
+      "steps": {
+        "en": [
+          "Collecting x^2 terms in (2 + 2x^3)^4 yields 0."
+        ],
+        "hi": [
+          "Collecting x^2 terms in (2 + 2x^3)^4 प्राप्त होता है 0."
+        ]
+      }
+    },
+    "maths-binomial-theorem_Q042": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Evaluating (3 + 3x^3)^6 at x=1 gives 46656.",
+        "hi": "मूल्यांकन करने पर (3 + 3x^3)^6 x=1 देता है 46656."
+      },
+      "steps": {
+        "en": [
+          "Evaluating (3 + 3x^3)^6 at x=1 gives 46656."
+        ],
+        "hi": [
+          "मूल्यांकन करने पर (3 + 3x^3)^6 x=1 देता है 46656."
+        ]
+      }
+    },
+    "maths-binomial-theorem_Q043": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Using [f(1)+f(-1)]/2 on (2 + 2x^3)^6 gives 2048.",
+        "hi": "उपयोग करने पर [f(1)+f(-1)]/2 on (2 + 2x^3)^6 देता है 2048."
+      },
+      "steps": {
+        "en": [
+          "Using [f(1)+f(-1)]/2 on (2 + 2x^3)^6 gives 2048."
+        ],
+        "hi": [
+          "उपयोग करने पर [f(1)+f(-1)]/2 on (2 + 2x^3)^6 देता है 2048."
+        ]
+      }
+    },
+    "maths-binomial-theorem_Q044": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Using [f(1)-f(-1)]/2 on (3 + 3x^3)^4 gives 648.",
+        "hi": "उपयोग करने पर [f(1)-f(-1)]/2 on (3 + 3x^3)^4 देता है 648."
+      },
+      "steps": {
+        "en": [
+          "Using [f(1)-f(-1)]/2 on (3 + 3x^3)^4 gives 648."
+        ],
+        "hi": [
+          "उपयोग करने पर [f(1)-f(-1)]/2 on (3 + 3x^3)^4 देता है 648."
+        ]
+      }
+    },
+    "maths-binomial-theorem_Q045": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Adding constant and linear terms of (4 + 1x^3)^6 gives 4096.",
+        "hi": "Adding constant and linear terms of (4 + 1x^3)^6 देता है 4096."
+      },
+      "steps": {
+        "en": [
+          "Adding constant and linear terms of (4 + 1x^3)^6 gives 4096."
+        ],
+        "hi": [
+          "Adding constant and linear terms of (4 + 1x^3)^6 देता है 4096."
+        ]
+      }
+    },
+    "maths-binomial-theorem_Q046": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Summing x^0, x^1, x^2 terms of (2 + 2x^3)^4 gives 16.",
+        "hi": "Summing x^0, x^1, x^2 terms of (2 + 2x^3)^4 देता है 16."
+      },
+      "steps": {
+        "en": [
+          "Summing x^0, x^1, x^2 terms of (2 + 2x^3)^4 gives 16."
+        ],
+        "hi": [
+          "Summing x^0, x^1, x^2 terms of (2 + 2x^3)^4 देता है 16."
+        ]
+      }
+    },
+    "maths-binomial-theorem_Q047": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Setting x=0 in x·(4 + 2x)^5 yields constant term 0.",
+        "hi": "रखने पर x=0 in x·(4 + 2x)^5 अचर पद प्राप्त होता है 0."
+      },
+      "steps": {
+        "en": [
+          "Setting x=0 in x·(4 + 2x)^5 yields constant term 0."
+        ],
+        "hi": [
+          "रखने पर x=0 in x·(4 + 2x)^5 अचर पद प्राप्त होता है 0."
+        ]
+      }
+    },
+    "maths-binomial-theorem_Q048": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Extracting the x^1 term from x·(2 + 3x)^7 gives 128.",
+        "hi": "Extracting the x^1 term from x·(2 + 3x)^7 देता है 128."
+      },
+      "steps": {
+        "en": [
+          "Extracting the x^1 term from x·(2 + 3x)^7 gives 128."
+        ],
+        "hi": [
+          "Extracting the x^1 term from x·(2 + 3x)^7 देता है 128."
+        ]
+      }
+    },
+    "maths-binomial-theorem_Q049": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Collecting x^2 terms in x·(3 + 1x)^5 yields 405.",
+        "hi": "Collecting x^2 terms in x·(3 + 1x)^5 प्राप्त होता है 405."
+      },
+      "steps": {
+        "en": [
+          "Collecting x^2 terms in x·(3 + 1x)^5 yields 405."
+        ],
+        "hi": [
+          "Collecting x^2 terms in x·(3 + 1x)^5 प्राप्त होता है 405."
+        ]
+      }
+    },
+    "maths-binomial-theorem_Q050": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Evaluating x·(4 + 2x)^7 at x=1 gives 279936.",
+        "hi": "मूल्यांकन करने पर x·(4 + 2x)^7 x=1 देता है 279936."
+      },
+      "steps": {
+        "en": [
+          "Evaluating x·(4 + 2x)^7 at x=1 gives 279936."
+        ],
+        "hi": [
+          "मूल्यांकन करने पर x·(4 + 2x)^7 x=1 देता है 279936."
+        ]
+      }
+    },
+    "maths-binomial-theorem_Q051": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Using [f(1)+f(-1)]/2 on x·(3 + 1x)^7 gives 8128.",
+        "hi": "उपयोग करने पर [f(1)+f(-1)]/2 on x·(3 + 1x)^7 देता है 8128."
+      },
+      "steps": {
+        "en": [
+          "Using [f(1)+f(-1)]/2 on x·(3 + 1x)^7 gives 8128."
+        ],
+        "hi": [
+          "उपयोग करने पर [f(1)+f(-1)]/2 on x·(3 + 1x)^7 देता है 8128."
+        ]
+      }
+    },
+    "maths-binomial-theorem_Q052": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Using [f(1)-f(-1)]/2 on x·(4 + 2x)^5 gives 3904.",
+        "hi": "उपयोग करने पर [f(1)-f(-1)]/2 on x·(4 + 2x)^5 देता है 3904."
+      },
+      "steps": {
+        "en": [
+          "Using [f(1)-f(-1)]/2 on x·(4 + 2x)^5 gives 3904."
+        ],
+        "hi": [
+          "उपयोग करने पर [f(1)-f(-1)]/2 on x·(4 + 2x)^5 देता है 3904."
+        ]
+      }
+    },
+    "maths-binomial-theorem_Q053": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Adding constant and linear terms of x·(2 + 3x)^7 gives 128.",
+        "hi": "Adding constant and linear terms of x·(2 + 3x)^7 देता है 128."
+      },
+      "steps": {
+        "en": [
+          "Adding constant and linear terms of x·(2 + 3x)^7 gives 128."
+        ],
+        "hi": [
+          "Adding constant and linear terms of x·(2 + 3x)^7 देता है 128."
+        ]
+      }
+    },
+    "maths-binomial-theorem_Q054": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Summing x^0, x^1, x^2 terms of x·(3 + 1x)^5 gives 648.",
+        "hi": "Summing x^0, x^1, x^2 terms of x·(3 + 1x)^5 देता है 648."
+      },
+      "steps": {
+        "en": [
+          "Summing x^0, x^1, x^2 terms of x·(3 + 1x)^5 gives 648."
+        ],
+        "hi": [
+          "Summing x^0, x^1, x^2 terms of x·(3 + 1x)^5 देता है 648."
+        ]
+      }
+    },
+    "maths-binomial-theorem_Q055": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Setting x=0 in x^2·(2 + 1x)^6 yields constant term 0.",
+        "hi": "रखने पर x=0 in x^2·(2 + 1x)^6 अचर पद प्राप्त होता है 0."
+      },
+      "steps": {
+        "en": [
+          "Setting x=0 in x^2·(2 + 1x)^6 yields constant term 0."
+        ],
+        "hi": [
+          "रखने पर x=0 in x^2·(2 + 1x)^6 अचर पद प्राप्त होता है 0."
+        ]
+      }
+    },
+    "maths-binomial-theorem_Q056": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Extracting the x^1 term from x^2·(3 + 2x)^4 gives 0.",
+        "hi": "Extracting the x^1 term from x^2·(3 + 2x)^4 देता है 0."
+      },
+      "steps": {
+        "en": [
+          "Extracting the x^1 term from x^2·(3 + 2x)^4 gives 0."
+        ],
+        "hi": [
+          "Extracting the x^1 term from x^2·(3 + 2x)^4 देता है 0."
+        ]
+      }
+    },
+    "maths-binomial-theorem_Q057": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Collecting x^2 terms in x^2·(4 + 3x)^6 yields 4096.",
+        "hi": "Collecting x^2 terms in x^2·(4 + 3x)^6 प्राप्त होता है 4096."
+      },
+      "steps": {
+        "en": [
+          "Collecting x^2 terms in x^2·(4 + 3x)^6 yields 4096."
+        ],
+        "hi": [
+          "Collecting x^2 terms in x^2·(4 + 3x)^6 प्राप्त होता है 4096."
+        ]
+      }
+    },
+    "maths-binomial-theorem_Q058": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Evaluating x^2·(2 + 1x)^4 at x=1 gives 81.",
+        "hi": "मूल्यांकन करने पर x^2·(2 + 1x)^4 x=1 देता है 81."
+      },
+      "steps": {
+        "en": [
+          "Evaluating x^2·(2 + 1x)^4 at x=1 gives 81."
+        ],
+        "hi": [
+          "मूल्यांकन करने पर x^2·(2 + 1x)^4 x=1 देता है 81."
+        ]
+      }
+    },
+    "maths-binomial-theorem_Q059": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Using [f(1)+f(-1)]/2 on x^2·(4 + 3x)^4 gives 1201.",
+        "hi": "उपयोग करने पर [f(1)+f(-1)]/2 on x^2·(4 + 3x)^4 देता है 1201."
+      },
+      "steps": {
+        "en": [
+          "Using [f(1)+f(-1)]/2 on x^2·(4 + 3x)^4 gives 1201."
+        ],
+        "hi": [
+          "उपयोग करने पर [f(1)+f(-1)]/2 on x^2·(4 + 3x)^4 देता है 1201."
+        ]
+      }
+    },
+    "maths-binomial-theorem_Q060": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Using [f(1)-f(-1)]/2 on x^2·(2 + 1x)^6 gives 364.",
+        "hi": "उपयोग करने पर [f(1)-f(-1)]/2 on x^2·(2 + 1x)^6 देता है 364."
+      },
+      "steps": {
+        "en": [
+          "Using [f(1)-f(-1)]/2 on x^2·(2 + 1x)^6 gives 364."
+        ],
+        "hi": [
+          "उपयोग करने पर [f(1)-f(-1)]/2 on x^2·(2 + 1x)^6 देता है 364."
+        ]
+      }
+    },
+    "maths-binomial-theorem_Q061": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Adding constant and linear terms of x^2·(3 + 2x)^4 gives 0.",
+        "hi": "Adding constant and linear terms of x^2·(3 + 2x)^4 देता है 0."
+      },
+      "steps": {
+        "en": [
+          "Adding constant and linear terms of x^2·(3 + 2x)^4 gives 0."
+        ],
+        "hi": [
+          "Adding constant and linear terms of x^2·(3 + 2x)^4 देता है 0."
+        ]
+      }
+    },
+    "maths-binomial-theorem_Q062": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Summing x^0, x^1, x^2 terms of x^2·(4 + 3x)^6 gives 4096.",
+        "hi": "Summing x^0, x^1, x^2 terms of x^2·(4 + 3x)^6 देता है 4096."
+      },
+      "steps": {
+        "en": [
+          "Summing x^0, x^1, x^2 terms of x^2·(4 + 3x)^6 gives 4096."
+        ],
+        "hi": [
+          "Summing x^0, x^1, x^2 terms of x^2·(4 + 3x)^6 देता है 4096."
+        ]
+      }
+    },
+    "maths-binomial-theorem_Q063": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Setting x=0 in (1 + 3x + 3x^2)^7 yields constant term 1.",
+        "hi": "रखने पर x=0 in (1 + 3x + 3x^2)^7 अचर पद प्राप्त होता है 1."
+      },
+      "steps": {
+        "en": [
+          "Setting x=0 in (1 + 3x + 3x^2)^7 yields constant term 1."
+        ],
+        "hi": [
+          "रखने पर x=0 in (1 + 3x + 3x^2)^7 अचर पद प्राप्त होता है 1."
+        ]
+      }
+    },
+    "maths-binomial-theorem_Q064": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Extracting the x^1 term from (1 + 4x + 1x^2)^5 gives 20.",
+        "hi": "Extracting the x^1 term from (1 + 4x + 1x^2)^5 देता है 20."
+      },
+      "steps": {
+        "en": [
+          "Extracting the x^1 term from (1 + 4x + 1x^2)^5 gives 20."
+        ],
+        "hi": [
+          "Extracting the x^1 term from (1 + 4x + 1x^2)^5 देता है 20."
+        ]
+      }
+    },
+    "maths-binomial-theorem_Q065": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Evaluating (1 + 3x + 3x^2)^5 at x=1 gives 16807.",
+        "hi": "मूल्यांकन करने पर (1 + 3x + 3x^2)^5 x=1 देता है 16807."
+      },
+      "steps": {
+        "en": [
+          "Evaluating (1 + 3x + 3x^2)^5 at x=1 gives 16807."
+        ],
+        "hi": [
+          "मूल्यांकन करने पर (1 + 3x + 3x^2)^5 x=1 देता है 16807."
+        ]
+      }
+    },
+    "maths-binomial-theorem_Q066": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Using [f(1)+f(-1)]/2 on (1 + 2x + 2x^2)^5 gives 1563.",
+        "hi": "उपयोग करने पर [f(1)+f(-1)]/2 on (1 + 2x + 2x^2)^5 देता है 1563."
+      },
+      "steps": {
+        "en": [
+          "Using [f(1)+f(-1)]/2 on (1 + 2x + 2x^2)^5 gives 1563."
+        ],
+        "hi": [
+          "उपयोग करने पर [f(1)+f(-1)]/2 on (1 + 2x + 2x^2)^5 देता है 1563."
+        ]
+      }
+    },
+    "maths-binomial-theorem_Q067": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Using [f(1)-f(-1)]/2 on (1 + 3x + 3x^2)^7 gives 411771.",
+        "hi": "उपयोग करने पर [f(1)-f(-1)]/2 on (1 + 3x + 3x^2)^7 देता है 411771."
+      },
+      "steps": {
+        "en": [
+          "Using [f(1)-f(-1)]/2 on (1 + 3x + 3x^2)^7 gives 411771."
+        ],
+        "hi": [
+          "उपयोग करने पर [f(1)-f(-1)]/2 on (1 + 3x + 3x^2)^7 देता है 411771."
+        ]
+      }
+    },
+    "maths-binomial-theorem_Q068": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Adding constant and linear terms of (1 + 4x + 1x^2)^5 gives 21.",
+        "hi": "Adding constant and linear terms of (1 + 4x + 1x^2)^5 देता है 21."
+      },
+      "steps": {
+        "en": [
+          "Adding constant and linear terms of (1 + 4x + 1x^2)^5 gives 21."
+        ],
+        "hi": [
+          "Adding constant and linear terms of (1 + 4x + 1x^2)^5 देता है 21."
+        ]
+      }
+    },
+    "maths-binomial-theorem_Q069": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Summing x^0, x^1, x^2 terms of (1 + 2x + 2x^2)^7 gives 113.",
+        "hi": "Summing x^0, x^1, x^2 terms of (1 + 2x + 2x^2)^7 देता है 113."
+      },
+      "steps": {
+        "en": [
+          "Summing x^0, x^1, x^2 terms of (1 + 2x + 2x^2)^7 gives 113."
+        ],
+        "hi": [
+          "Summing x^0, x^1, x^2 terms of (1 + 2x + 2x^2)^7 देता है 113."
+        ]
+      }
+    },
+    "maths-binomial-theorem_Q070": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Setting x=0 in (1 - 4x + 2x^2)^4 yields constant term 1.",
+        "hi": "रखने पर x=0 in (1 - 4x + 2x^2)^4 अचर पद प्राप्त होता है 1."
+      },
+      "steps": {
+        "en": [
+          "Setting x=0 in (1 - 4x + 2x^2)^4 yields constant term 1."
+        ],
+        "hi": [
+          "रखने पर x=0 in (1 - 4x + 2x^2)^4 अचर पद प्राप्त होता है 1."
+        ]
+      }
+    },
+    "maths-binomial-theorem_Q071": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Extracting the x^1 term from (1 - 2x + 3x^2)^6 gives -12.",
+        "hi": "Extracting the x^1 term from (1 - 2x + 3x^2)^6 देता है -12."
+      },
+      "steps": {
+        "en": [
+          "Extracting the x^1 term from (1 - 2x + 3x^2)^6 gives -12."
+        ],
+        "hi": [
+          "Extracting the x^1 term from (1 - 2x + 3x^2)^6 देता है -12."
+        ]
+      }
+    },
+    "maths-binomial-theorem_Q072": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Evaluating (1 - 4x + 2x^2)^6 at x=1 gives 1.",
+        "hi": "मूल्यांकन करने पर (1 - 4x + 2x^2)^6 x=1 देता है 1."
+      },
+      "steps": {
+        "en": [
+          "Evaluating (1 - 4x + 2x^2)^6 at x=1 gives 1."
+        ],
+        "hi": [
+          "मूल्यांकन करने पर (1 - 4x + 2x^2)^6 x=1 देता है 1."
+        ]
+      }
+    },
+    "maths-binomial-theorem_Q073": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Using [f(1)+f(-1)]/2 on (1 - 3x + 1x^2)^6 gives 7813.",
+        "hi": "उपयोग करने पर [f(1)+f(-1)]/2 on (1 - 3x + 1x^2)^6 देता है 7813."
+      },
+      "steps": {
+        "en": [
+          "Using [f(1)+f(-1)]/2 on (1 - 3x + 1x^2)^6 gives 7813."
+        ],
+        "hi": [
+          "उपयोग करने पर [f(1)+f(-1)]/2 on (1 - 3x + 1x^2)^6 देता है 7813."
+        ]
+      }
+    },
+    "maths-binomial-theorem_Q074": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Using [f(1)-f(-1)]/2 on (1 - 4x + 2x^2)^4 gives -1200.",
+        "hi": "उपयोग करने पर [f(1)-f(-1)]/2 on (1 - 4x + 2x^2)^4 देता है -1200."
+      },
+      "steps": {
+        "en": [
+          "Using [f(1)-f(-1)]/2 on (1 - 4x + 2x^2)^4 gives -1200."
+        ],
+        "hi": [
+          "उपयोग करने पर [f(1)-f(-1)]/2 on (1 - 4x + 2x^2)^4 देता है -1200."
+        ]
+      }
+    },
+    "maths-binomial-theorem_Q075": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Adding constant and linear terms of (1 - 2x + 3x^2)^6 gives -11.",
+        "hi": "Adding constant and linear terms of (1 - 2x + 3x^2)^6 देता है -11."
+      },
+      "steps": {
+        "en": [
+          "Adding constant and linear terms of (1 - 2x + 3x^2)^6 gives -11."
+        ],
+        "hi": [
+          "Adding constant and linear terms of (1 - 2x + 3x^2)^6 देता है -11."
+        ]
+      }
+    },
+    "maths-binomial-theorem_Q076": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "7^{103} = 7 × (49)^{51} = 7 × (50 − 1)^{51} ≡ 7 × (−1) = −7 ≡ 18 (mod 25).",
+        "hi": "7^{103} = 7 × (50 − 1)^{51} ≡ −7 ≡ 18 (mod 25)।"
+      },
+      "steps": {
+        "en": [
+          "Rewrite 7^2 = 49 = 50 − 1.",
+          "Expand (50−1)^{(k−1)/2} mod 25 ⇒ remainder 18."
+        ],
+        "hi": [
+          "7² = 50 − 1 के रूप में लिखें।",
+          "शेषफल = 18।"
+        ]
+      }
+    },
+    "maths-binomial-theorem_Q077": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "m = (n+1)|x|/(1+|x|) = (10+1)(1/2)/(3/2) = 11/3 = 11/3. Thus r = ⌊m⌋ = 3, giving term T_{4}.",
+        "hi": "m = (10+1)(1/2)/(3/2) = 11/3 से r = 3, अर्थात् 4वाँ पद सबसे बड़ा है।"
+      },
+      "steps": {
+        "en": [
+          "Compute m = (n+1)|x|/(1+|x|).",
+          "Greatest term index = ⌊m⌋ + 1 = 4."
+        ],
+        "hi": [
+          "m = (n+1)|x|/(1+|x|) निकालें।",
+          "पद संख्या = 4।"
+        ]
+      }
+    },
+    "maths-binomial-theorem_Q078": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Setting x=0 in (2 + 1x)^5 + (2 - 1x)^5 yields constant term 64.",
+        "hi": "रखने पर x=0 in (2 + 1x)^5 + (2 - 1x)^5 अचर पद प्राप्त होता है 64."
+      },
+      "steps": {
+        "en": [
+          "Setting x=0 in (2 + 1x)^5 + (2 - 1x)^5 yields constant term 64."
+        ],
+        "hi": [
+          "रखने पर x=0 in (2 + 1x)^5 + (2 - 1x)^5 अचर पद प्राप्त होता है 64."
+        ]
+      }
+    },
+    "maths-binomial-theorem_Q079": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Extracting the x^1 term from (3 + 2x)^7 + (3 - 2x)^7 gives 0.",
+        "hi": "Extracting the x^1 term from (3 + 2x)^7 + (3 - 2x)^7 देता है 0."
+      },
+      "steps": {
+        "en": [
+          "Extracting the x^1 term from (3 + 2x)^7 + (3 - 2x)^7 gives 0."
+        ],
+        "hi": [
+          "Extracting the x^1 term from (3 + 2x)^7 + (3 - 2x)^7 देता है 0."
+        ]
+      }
+    },
+    "maths-binomial-theorem_Q080": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Collecting x^2 terms in (4 + 3x)^5 + (4 - 3x)^5 yields 11520.",
+        "hi": "Collecting x^2 terms in (4 + 3x)^5 + (4 - 3x)^5 प्राप्त होता है 11520."
+      },
+      "steps": {
+        "en": [
+          "Collecting x^2 terms in (4 + 3x)^5 + (4 - 3x)^5 yields 11520."
+        ],
+        "hi": [
+          "Collecting x^2 terms in (4 + 3x)^5 + (4 - 3x)^5 प्राप्त होता है 11520."
+        ]
+      }
+    },
+    "maths-binomial-theorem_Q081": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Evaluating (2 + 1x)^7 + (2 - 1x)^7 at x=1 gives 2188.",
+        "hi": "मूल्यांकन करने पर (2 + 1x)^7 + (2 - 1x)^7 x=1 देता है 2188."
+      },
+      "steps": {
+        "en": [
+          "Evaluating (2 + 1x)^7 + (2 - 1x)^7 at x=1 gives 2188."
+        ],
+        "hi": [
+          "मूल्यांकन करने पर (2 + 1x)^7 + (2 - 1x)^7 x=1 देता है 2188."
+        ]
+      }
+    },
+    "maths-binomial-theorem_Q082": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Using [f(1)+f(-1)]/2 on (4 + 3x)^7 + (4 - 3x)^7 gives 823544.",
+        "hi": "उपयोग करने पर [f(1)+f(-1)]/2 on (4 + 3x)^7 + (4 - 3x)^7 देता है 823544."
+      },
+      "steps": {
+        "en": [
+          "Using [f(1)+f(-1)]/2 on (4 + 3x)^7 + (4 - 3x)^7 gives 823544."
+        ],
+        "hi": [
+          "उपयोग करने पर [f(1)+f(-1)]/2 on (4 + 3x)^7 + (4 - 3x)^7 देता है 823544."
+        ]
+      }
+    },
+    "maths-binomial-theorem_Q083": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Using [f(1)-f(-1)]/2 on (2 + 1x)^5 + (2 - 1x)^5 gives 0.",
+        "hi": "उपयोग करने पर [f(1)-f(-1)]/2 on (2 + 1x)^5 + (2 - 1x)^5 देता है 0."
+      },
+      "steps": {
+        "en": [
+          "Using [f(1)-f(-1)]/2 on (2 + 1x)^5 + (2 - 1x)^5 gives 0."
+        ],
+        "hi": [
+          "उपयोग करने पर [f(1)-f(-1)]/2 on (2 + 1x)^5 + (2 - 1x)^5 देता है 0."
+        ]
+      }
+    },
+    "maths-binomial-theorem_Q084": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Adding constant and linear terms of (3 + 2x)^7 + (3 - 2x)^7 gives 4374.",
+        "hi": "Adding constant and linear terms of (3 + 2x)^7 + (3 - 2x)^7 देता है 4374."
+      },
+      "steps": {
+        "en": [
+          "Adding constant and linear terms of (3 + 2x)^7 + (3 - 2x)^7 gives 4374."
+        ],
+        "hi": [
+          "Adding constant and linear terms of (3 + 2x)^7 + (3 - 2x)^7 देता है 4374."
+        ]
+      }
+    },
+    "maths-binomial-theorem_Q085": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Summing x^0, x^1, x^2 terms of (4 + 3x)^5 + (4 - 3x)^5 gives 13568.",
+        "hi": "Summing x^0, x^1, x^2 terms of (4 + 3x)^5 + (4 - 3x)^5 देता है 13568."
+      },
+      "steps": {
+        "en": [
+          "Summing x^0, x^1, x^2 terms of (4 + 3x)^5 + (4 - 3x)^5 gives 13568."
+        ],
+        "hi": [
+          "Summing x^0, x^1, x^2 terms of (4 + 3x)^5 + (4 - 3x)^5 देता है 13568."
+        ]
+      }
+    },
+    "maths-binomial-theorem_Q086": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Setting x=0 in (3 + 3x)^6 - (3 - 3x)^6 yields constant term 0.",
+        "hi": "रखने पर x=0 in (3 + 3x)^6 - (3 - 3x)^6 अचर पद प्राप्त होता है 0."
+      },
+      "steps": {
+        "en": [
+          "Setting x=0 in (3 + 3x)^6 - (3 - 3x)^6 yields constant term 0."
+        ],
+        "hi": [
+          "रखने पर x=0 in (3 + 3x)^6 - (3 - 3x)^6 अचर पद प्राप्त होता है 0."
+        ]
+      }
+    },
+    "maths-binomial-theorem_Q087": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Extracting the x^1 term from (4 + 1x)^4 - (4 - 1x)^4 gives 512.",
+        "hi": "Extracting the x^1 term from (4 + 1x)^4 - (4 - 1x)^4 देता है 512."
+      },
+      "steps": {
+        "en": [
+          "Extracting the x^1 term from (4 + 1x)^4 - (4 - 1x)^4 gives 512."
+        ],
+        "hi": [
+          "Extracting the x^1 term from (4 + 1x)^4 - (4 - 1x)^4 देता है 512."
+        ]
+      }
+    },
+    "maths-binomial-theorem_Q088": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Collecting x^2 terms in (2 + 2x)^6 - (2 - 2x)^6 yields 0.",
+        "hi": "Collecting x^2 terms in (2 + 2x)^6 - (2 - 2x)^6 प्राप्त होता है 0."
+      },
+      "steps": {
+        "en": [
+          "Collecting x^2 terms in (2 + 2x)^6 - (2 - 2x)^6 yields 0."
+        ],
+        "hi": [
+          "Collecting x^2 terms in (2 + 2x)^6 - (2 - 2x)^6 प्राप्त होता है 0."
+        ]
+      }
+    },
+    "maths-binomial-theorem_Q089": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Evaluating (3 + 3x)^4 - (3 - 3x)^4 at x=1 gives 1296.",
+        "hi": "मूल्यांकन करने पर (3 + 3x)^4 - (3 - 3x)^4 x=1 देता है 1296."
+      },
+      "steps": {
+        "en": [
+          "Evaluating (3 + 3x)^4 - (3 - 3x)^4 at x=1 gives 1296."
+        ],
+        "hi": [
+          "मूल्यांकन करने पर (3 + 3x)^4 - (3 - 3x)^4 x=1 देता है 1296."
+        ]
+      }
+    },
+    "maths-binomial-theorem_Q090": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Using [f(1)+f(-1)]/2 on (2 + 2x)^4 - (2 - 2x)^4 gives 0.",
+        "hi": "उपयोग करने पर [f(1)+f(-1)]/2 on (2 + 2x)^4 - (2 - 2x)^4 देता है 0."
+      },
+      "steps": {
+        "en": [
+          "Using [f(1)+f(-1)]/2 on (2 + 2x)^4 - (2 - 2x)^4 gives 0."
+        ],
+        "hi": [
+          "उपयोग करने पर [f(1)+f(-1)]/2 on (2 + 2x)^4 - (2 - 2x)^4 देता है 0."
+        ]
+      }
+    },
+    "maths-binomial-theorem_Q091": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Using [f(1)-f(-1)]/2 on (3 + 3x)^6 - (3 - 3x)^6 gives 46656.",
+        "hi": "उपयोग करने पर [f(1)-f(-1)]/2 on (3 + 3x)^6 - (3 - 3x)^6 देता है 46656."
+      },
+      "steps": {
+        "en": [
+          "Using [f(1)-f(-1)]/2 on (3 + 3x)^6 - (3 - 3x)^6 gives 46656."
+        ],
+        "hi": [
+          "उपयोग करने पर [f(1)-f(-1)]/2 on (3 + 3x)^6 - (3 - 3x)^6 देता है 46656."
+        ]
+      }
+    },
+    "maths-binomial-theorem_Q092": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Adding constant and linear terms of (4 + 1x)^4 - (4 - 1x)^4 gives 512.",
+        "hi": "Adding constant and linear terms of (4 + 1x)^4 - (4 - 1x)^4 देता है 512."
+      },
+      "steps": {
+        "en": [
+          "Adding constant and linear terms of (4 + 1x)^4 - (4 - 1x)^4 gives 512."
+        ],
+        "hi": [
+          "Adding constant and linear terms of (4 + 1x)^4 - (4 - 1x)^4 देता है 512."
+        ]
+      }
+    },
+    "maths-binomial-theorem_Q093": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Setting x=0 in (1 + 4x)^7·(1 + 2x) yields constant term 1.",
+        "hi": "रखने पर x=0 in (1 + 4x)^7·(1 + 2x) अचर पद प्राप्त होता है 1."
+      },
+      "steps": {
+        "en": [
+          "Setting x=0 in (1 + 4x)^7·(1 + 2x) yields constant term 1."
+        ],
+        "hi": [
+          "रखने पर x=0 in (1 + 4x)^7·(1 + 2x) अचर पद प्राप्त होता है 1."
+        ]
+      }
+    },
+    "maths-binomial-theorem_Q094": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Extracting the x^1 term from (1 + 2x)^5·(1 + 3x) gives 13.",
+        "hi": "Extracting the x^1 term from (1 + 2x)^5·(1 + 3x) देता है 13."
+      },
+      "steps": {
+        "en": [
+          "Extracting the x^1 term from (1 + 2x)^5·(1 + 3x) gives 13."
+        ],
+        "hi": [
+          "Extracting the x^1 term from (1 + 2x)^5·(1 + 3x) देता है 13."
+        ]
+      }
+    },
+    "maths-binomial-theorem_Q095": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Collecting x^2 terms in (1 + 3x)^7·(1 + 1x) yields 210.",
+        "hi": "Collecting x^2 terms in (1 + 3x)^7·(1 + 1x) प्राप्त होता है 210."
+      },
+      "steps": {
+        "en": [
+          "Collecting x^2 terms in (1 + 3x)^7·(1 + 1x) yields 210."
+        ],
+        "hi": [
+          "Collecting x^2 terms in (1 + 3x)^7·(1 + 1x) प्राप्त होता है 210."
+        ]
+      }
+    },
+    "maths-binomial-theorem_Q096": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Evaluating (1 + 4x)^5·(1 + 2x) at x=1 gives 9375.",
+        "hi": "मूल्यांकन करने पर (1 + 4x)^5·(1 + 2x) x=1 देता है 9375."
+      },
+      "steps": {
+        "en": [
+          "Evaluating (1 + 4x)^5·(1 + 2x) at x=1 gives 9375."
+        ],
+        "hi": [
+          "मूल्यांकन करने पर (1 + 4x)^5·(1 + 2x) x=1 देता है 9375."
+        ]
+      }
+    },
+    "maths-binomial-theorem_Q097": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Using [f(1)+f(-1)]/2 on (1 + 3x)^5·(1 + 1x) gives 1024.",
+        "hi": "उपयोग करने पर [f(1)+f(-1)]/2 on (1 + 3x)^5·(1 + 1x) देता है 1024."
+      },
+      "steps": {
+        "en": [
+          "Using [f(1)+f(-1)]/2 on (1 + 3x)^5·(1 + 1x) gives 1024."
+        ],
+        "hi": [
+          "उपयोग करने पर [f(1)+f(-1)]/2 on (1 + 3x)^5·(1 + 1x) देता है 1024."
+        ]
+      }
+    },
+    "maths-binomial-theorem_Q098": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Using [f(1)-f(-1)]/2 on (1 + 4x)^7·(1 + 2x) gives 116094.",
+        "hi": "उपयोग करने पर [f(1)-f(-1)]/2 on (1 + 4x)^7·(1 + 2x) देता है 116094."
+      },
+      "steps": {
+        "en": [
+          "Using [f(1)-f(-1)]/2 on (1 + 4x)^7·(1 + 2x) gives 116094."
+        ],
+        "hi": [
+          "उपयोग करने पर [f(1)-f(-1)]/2 on (1 + 4x)^7·(1 + 2x) देता है 116094."
+        ]
+      }
+    },
+    "maths-binomial-theorem_Q099": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Adding constant and linear terms of (1 + 2x)^5·(1 + 3x) gives 14.",
+        "hi": "Adding constant and linear terms of (1 + 2x)^5·(1 + 3x) देता है 14."
+      },
+      "steps": {
+        "en": [
+          "Adding constant and linear terms of (1 + 2x)^5·(1 + 3x) gives 14."
+        ],
+        "hi": [
+          "Adding constant and linear terms of (1 + 2x)^5·(1 + 3x) देता है 14."
+        ]
+      }
+    },
+    "maths-binomial-theorem_Q100": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Summing x^0, x^1, x^2 terms of (1 + 3x)^7·(1 + 1x) gives 233.",
+        "hi": "Summing x^0, x^1, x^2 terms of (1 + 3x)^7·(1 + 1x) देता है 233."
+      },
+      "steps": {
+        "en": [
+          "Summing x^0, x^1, x^2 terms of (1 + 3x)^7·(1 + 1x) gives 233."
+        ],
+        "hi": [
+          "Summing x^0, x^1, x^2 terms of (1 + 3x)^7·(1 + 1x) देता है 233."
+        ]
+      }
+    },
+    "maths-binomial-theorem_Q101": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Setting x=0 in (1 + 2x)^4·(1 - 1x) yields constant term 1.",
+        "hi": "रखने पर x=0 in (1 + 2x)^4·(1 - 1x) अचर पद प्राप्त होता है 1."
+      },
+      "steps": {
+        "en": [
+          "Setting x=0 in (1 + 2x)^4·(1 - 1x) yields constant term 1."
+        ],
+        "hi": [
+          "रखने पर x=0 in (1 + 2x)^4·(1 - 1x) अचर पद प्राप्त होता है 1."
+        ]
+      }
+    },
+    "maths-binomial-theorem_Q102": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Extracting the x^1 term from (1 + 3x)^6·(1 - 2x) gives 16.",
+        "hi": "Extracting the x^1 term from (1 + 3x)^6·(1 - 2x) देता है 16."
+      },
+      "steps": {
+        "en": [
+          "Extracting the x^1 term from (1 + 3x)^6·(1 - 2x) gives 16."
+        ],
+        "hi": [
+          "Extracting the x^1 term from (1 + 3x)^6·(1 - 2x) देता है 16."
+        ]
+      }
+    },
+    "maths-binomial-theorem_Q103": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Collecting x^2 terms in (1 + 4x)^4·(1 - 3x) yields 48.",
+        "hi": "Collecting x^2 terms in (1 + 4x)^4·(1 - 3x) प्राप्त होता है 48."
+      },
+      "steps": {
+        "en": [
+          "Collecting x^2 terms in (1 + 4x)^4·(1 - 3x) yields 48."
+        ],
+        "hi": [
+          "Collecting x^2 terms in (1 + 4x)^4·(1 - 3x) प्राप्त होता है 48."
+        ]
+      }
+    },
+    "maths-binomial-theorem_Q104": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Evaluating (1 + 2x)^6·(1 - 1x) at x=1 gives 0.",
+        "hi": "मूल्यांकन करने पर (1 + 2x)^6·(1 - 1x) x=1 देता है 0."
+      },
+      "steps": {
+        "en": [
+          "Evaluating (1 + 2x)^6·(1 - 1x) at x=1 gives 0."
+        ],
+        "hi": [
+          "मूल्यांकन करने पर (1 + 2x)^6·(1 - 1x) x=1 देता है 0."
+        ]
+      }
+    },
+    "maths-binomial-theorem_Q105": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Using [f(1)+f(-1)]/2 on (1 + 4x)^6·(1 - 3x) gives -14167.",
+        "hi": "उपयोग करने पर [f(1)+f(-1)]/2 on (1 + 4x)^6·(1 - 3x) देता है -14167."
+      },
+      "steps": {
+        "en": [
+          "Using [f(1)+f(-1)]/2 on (1 + 4x)^6·(1 - 3x) gives -14167."
+        ],
+        "hi": [
+          "उपयोग करने पर [f(1)+f(-1)]/2 on (1 + 4x)^6·(1 - 3x) देता है -14167."
+        ]
+      }
+    },
+    "maths-binomial-theorem_Q106": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Using [f(1)-f(-1)]/2 on (1 + 2x)^4·(1 - 1x) gives -1.",
+        "hi": "उपयोग करने पर [f(1)-f(-1)]/2 on (1 + 2x)^4·(1 - 1x) देता है -1."
+      },
+      "steps": {
+        "en": [
+          "Using [f(1)-f(-1)]/2 on (1 + 2x)^4·(1 - 1x) gives -1."
+        ],
+        "hi": [
+          "उपयोग करने पर [f(1)-f(-1)]/2 on (1 + 2x)^4·(1 - 1x) देता है -1."
+        ]
+      }
+    },
+    "maths-binomial-theorem_Q107": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Adding constant and linear terms of (1 + 3x)^6·(1 - 2x) gives 17.",
+        "hi": "Adding constant and linear terms of (1 + 3x)^6·(1 - 2x) देता है 17."
+      },
+      "steps": {
+        "en": [
+          "Adding constant and linear terms of (1 + 3x)^6·(1 - 2x) gives 17."
+        ],
+        "hi": [
+          "Adding constant and linear terms of (1 + 3x)^6·(1 - 2x) देता है 17."
+        ]
+      }
+    },
+    "maths-binomial-theorem_Q108": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Summing x^0, x^1, x^2 terms of (1 + 4x)^4·(1 - 3x) gives 62.",
+        "hi": "Summing x^0, x^1, x^2 terms of (1 + 4x)^4·(1 - 3x) देता है 62."
+      },
+      "steps": {
+        "en": [
+          "Summing x^0, x^1, x^2 terms of (1 + 4x)^4·(1 - 3x) gives 62."
+        ],
+        "hi": [
+          "Summing x^0, x^1, x^2 terms of (1 + 4x)^4·(1 - 3x) देता है 62."
+        ]
+      }
+    },
+    "maths-binomial-theorem_Q109": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Setting x=0 in (1 + 3x)^2·(1 + 3x)^5 yields constant term 1.",
+        "hi": "रखने पर x=0 in (1 + 3x)^2·(1 + 3x)^5 अचर पद प्राप्त होता है 1."
+      },
+      "steps": {
+        "en": [
+          "Setting x=0 in (1 + 3x)^2·(1 + 3x)^5 yields constant term 1."
+        ],
+        "hi": [
+          "रखने पर x=0 in (1 + 3x)^2·(1 + 3x)^5 अचर पद प्राप्त होता है 1."
+        ]
+      }
+    },
+    "maths-binomial-theorem_Q110": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Extracting the x^1 term from (1 + 4x)^2·(1 + 1x)^7 gives 15.",
+        "hi": "Extracting the x^1 term from (1 + 4x)^2·(1 + 1x)^7 देता है 15."
+      },
+      "steps": {
+        "en": [
+          "Extracting the x^1 term from (1 + 4x)^2·(1 + 1x)^7 gives 15."
+        ],
+        "hi": [
+          "Extracting the x^1 term from (1 + 4x)^2·(1 + 1x)^7 देता है 15."
+        ]
+      }
+    },
+    "maths-binomial-theorem_Q111": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Collecting x^2 terms in (1 + 2x)^2·(1 + 2x)^5 yields 84.",
+        "hi": "Collecting x^2 terms in (1 + 2x)^2·(1 + 2x)^5 प्राप्त होता है 84."
+      },
+      "steps": {
+        "en": [
+          "Collecting x^2 terms in (1 + 2x)^2·(1 + 2x)^5 yields 84."
+        ],
+        "hi": [
+          "Collecting x^2 terms in (1 + 2x)^2·(1 + 2x)^5 प्राप्त होता है 84."
+        ]
+      }
+    },
+    "maths-binomial-theorem_Q112": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Evaluating (1 + 3x)^2·(1 + 3x)^7 at x=1 gives 262144.",
+        "hi": "मूल्यांकन करने पर (1 + 3x)^2·(1 + 3x)^7 x=1 देता है 262144."
+      },
+      "steps": {
+        "en": [
+          "Evaluating (1 + 3x)^2·(1 + 3x)^7 at x=1 gives 262144."
+        ],
+        "hi": [
+          "मूल्यांकन करने पर (1 + 3x)^2·(1 + 3x)^7 x=1 देता है 262144."
+        ]
+      }
+    },
+    "maths-binomial-theorem_Q113": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Using [f(1)+f(-1)]/2 on (1 + 2x)^2·(1 + 2x)^7 gives 9841.",
+        "hi": "उपयोग करने पर [f(1)+f(-1)]/2 on (1 + 2x)^2·(1 + 2x)^7 देता है 9841."
+      },
+      "steps": {
+        "en": [
+          "Using [f(1)+f(-1)]/2 on (1 + 2x)^2·(1 + 2x)^7 gives 9841."
+        ],
+        "hi": [
+          "उपयोग करने पर [f(1)+f(-1)]/2 on (1 + 2x)^2·(1 + 2x)^7 देता है 9841."
+        ]
+      }
+    },
+    "maths-binomial-theorem_Q114": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Using [f(1)-f(-1)]/2 on (1 + 3x)^2·(1 + 3x)^5 gives 8256.",
+        "hi": "उपयोग करने पर [f(1)-f(-1)]/2 on (1 + 3x)^2·(1 + 3x)^5 देता है 8256."
+      },
+      "steps": {
+        "en": [
+          "Using [f(1)-f(-1)]/2 on (1 + 3x)^2·(1 + 3x)^5 gives 8256."
+        ],
+        "hi": [
+          "उपयोग करने पर [f(1)-f(-1)]/2 on (1 + 3x)^2·(1 + 3x)^5 देता है 8256."
+        ]
+      }
+    },
+    "maths-binomial-theorem_Q115": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Adding constant and linear terms of (1 + 4x)^2·(1 + 1x)^7 gives 16.",
+        "hi": "Adding constant and linear terms of (1 + 4x)^2·(1 + 1x)^7 देता है 16."
+      },
+      "steps": {
+        "en": [
+          "Adding constant and linear terms of (1 + 4x)^2·(1 + 1x)^7 gives 16."
+        ],
+        "hi": [
+          "Adding constant and linear terms of (1 + 4x)^2·(1 + 1x)^7 देता है 16."
+        ]
+      }
+    },
+    "maths-binomial-theorem_Q116": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Summing x^0, x^1, x^2 terms of (1 + 2x)^2·(1 + 2x)^5 gives 99.",
+        "hi": "Summing x^0, x^1, x^2 terms of (1 + 2x)^2·(1 + 2x)^5 देता है 99."
+      },
+      "steps": {
+        "en": [
+          "Summing x^0, x^1, x^2 terms of (1 + 2x)^2·(1 + 2x)^5 gives 99."
+        ],
+        "hi": [
+          "Summing x^0, x^1, x^2 terms of (1 + 2x)^2·(1 + 2x)^5 देता है 99."
+        ]
+      }
+    },
+    "maths-binomial-theorem_Q117": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Setting x=0 in [(1 + 4x)(1 - 4x)]^6 yields constant term 1.",
+        "hi": "रखने पर x=0 in [(1 + 4x)(1 - 4x)]^6 अचर पद प्राप्त होता है 1."
+      },
+      "steps": {
+        "en": [
+          "Setting x=0 in [(1 + 4x)(1 - 4x)]^6 yields constant term 1."
+        ],
+        "hi": [
+          "रखने पर x=0 in [(1 + 4x)(1 - 4x)]^6 अचर पद प्राप्त होता है 1."
+        ]
+      }
+    },
+    "maths-binomial-theorem_Q118": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Extracting the x^1 term from [(1 + 2x)(1 - 2x)]^4 gives 0.",
+        "hi": "Extracting the x^1 term from [(1 + 2x)(1 - 2x)]^4 देता है 0."
+      },
+      "steps": {
+        "en": [
+          "Extracting the x^1 term from [(1 + 2x)(1 - 2x)]^4 gives 0."
+        ],
+        "hi": [
+          "Extracting the x^1 term from [(1 + 2x)(1 - 2x)]^4 देता है 0."
+        ]
+      }
+    },
+    "maths-binomial-theorem_Q119": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Collecting x^2 terms in [(1 + 3x)(1 - 3x)]^6 yields -54.",
+        "hi": "Collecting x^2 terms in [(1 + 3x)(1 - 3x)]^6 प्राप्त होता है -54."
+      },
+      "steps": {
+        "en": [
+          "Collecting x^2 terms in [(1 + 3x)(1 - 3x)]^6 yields -54."
+        ],
+        "hi": [
+          "Collecting x^2 terms in [(1 + 3x)(1 - 3x)]^6 प्राप्त होता है -54."
+        ]
+      }
+    },
+    "maths-binomial-theorem_Q120": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Evaluating [(1 + 4x)(1 - 4x)]^4 at x=1 gives 50625.",
+        "hi": "मूल्यांकन करने पर [(1 + 4x)(1 - 4x)]^4 x=1 देता है 50625."
+      },
+      "steps": {
+        "en": [
+          "Evaluating [(1 + 4x)(1 - 4x)]^4 at x=1 gives 50625."
+        ],
+        "hi": [
+          "मूल्यांकन करने पर [(1 + 4x)(1 - 4x)]^4 x=1 देता है 50625."
+        ]
+      }
+    },
+    "maths-binomial-theorem_Q121": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Using [f(1)+f(-1)]/2 on [(1 + 3x)(1 - 3x)]^4 gives 4096.",
+        "hi": "उपयोग करने पर [f(1)+f(-1)]/2 on [(1 + 3x)(1 - 3x)]^4 देता है 4096."
+      },
+      "steps": {
+        "en": [
+          "Using [f(1)+f(-1)]/2 on [(1 + 3x)(1 - 3x)]^4 gives 4096."
+        ],
+        "hi": [
+          "उपयोग करने पर [f(1)+f(-1)]/2 on [(1 + 3x)(1 - 3x)]^4 देता है 4096."
+        ]
+      }
+    },
+    "maths-binomial-theorem_Q122": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Using [f(1)-f(-1)]/2 on [(1 + 4x)(1 - 4x)]^6 gives 0.",
+        "hi": "उपयोग करने पर [f(1)-f(-1)]/2 on [(1 + 4x)(1 - 4x)]^6 देता है 0."
+      },
+      "steps": {
+        "en": [
+          "Using [f(1)-f(-1)]/2 on [(1 + 4x)(1 - 4x)]^6 gives 0."
+        ],
+        "hi": [
+          "उपयोग करने पर [f(1)-f(-1)]/2 on [(1 + 4x)(1 - 4x)]^6 देता है 0."
+        ]
+      }
+    },
+    "maths-binomial-theorem_Q123": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Adding constant and linear terms of [(1 + 2x)(1 - 2x)]^4 gives 1.",
+        "hi": "Adding constant and linear terms of [(1 + 2x)(1 - 2x)]^4 देता है 1."
+      },
+      "steps": {
+        "en": [
+          "Adding constant and linear terms of [(1 + 2x)(1 - 2x)]^4 gives 1."
+        ],
+        "hi": [
+          "Adding constant and linear terms of [(1 + 2x)(1 - 2x)]^4 देता है 1."
+        ]
+      }
+    },
+    "maths-binomial-theorem_Q124": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Summing x^0, x^1, x^2 terms of [(1 + 3x)(1 - 3x)]^6 gives -53.",
+        "hi": "Summing x^0, x^1, x^2 terms of [(1 + 3x)(1 - 3x)]^6 देता है -53."
+      },
+      "steps": {
+        "en": [
+          "Summing x^0, x^1, x^2 terms of [(1 + 3x)(1 - 3x)]^6 gives -53."
+        ],
+        "hi": [
+          "Summing x^0, x^1, x^2 terms of [(1 + 3x)(1 - 3x)]^6 देता है -53."
+        ]
+      }
+    },
+    "maths-binomial-theorem_Q125": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Setting x=0 in (1 + 2x)^7 - 1 yields constant term 0.",
+        "hi": "रखने पर x=0 in (1 + 2x)^7 - 1 अचर पद प्राप्त होता है 0."
+      },
+      "steps": {
+        "en": [
+          "Setting x=0 in (1 + 2x)^7 - 1 yields constant term 0."
+        ],
+        "hi": [
+          "रखने पर x=0 in (1 + 2x)^7 - 1 अचर पद प्राप्त होता है 0."
+        ]
+      }
+    },
+    "maths-binomial-theorem_Q126": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Extracting the x^1 term from (1 + 3x)^5 - 1 gives 15.",
+        "hi": "Extracting the x^1 term from (1 + 3x)^5 - 1 देता है 15."
+      },
+      "steps": {
+        "en": [
+          "Extracting the x^1 term from (1 + 3x)^5 - 1 gives 15."
+        ],
+        "hi": [
+          "Extracting the x^1 term from (1 + 3x)^5 - 1 देता है 15."
+        ]
+      }
+    },
+    "maths-binomial-theorem_Q127": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Collecting x^2 terms in (1 + 4x)^7 - 1 yields 336.",
+        "hi": "Collecting x^2 terms in (1 + 4x)^7 - 1 प्राप्त होता है 336."
+      },
+      "steps": {
+        "en": [
+          "Collecting x^2 terms in (1 + 4x)^7 - 1 yields 336."
+        ],
+        "hi": [
+          "Collecting x^2 terms in (1 + 4x)^7 - 1 प्राप्त होता है 336."
+        ]
+      }
+    },
+    "maths-binomial-theorem_Q128": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Evaluating (1 + 2x)^5 - 1 at x=1 gives 242.",
+        "hi": "मूल्यांकन करने पर (1 + 2x)^5 - 1 x=1 देता है 242."
+      },
+      "steps": {
+        "en": [
+          "Evaluating (1 + 2x)^5 - 1 at x=1 gives 242."
+        ],
+        "hi": [
+          "मूल्यांकन करने पर (1 + 2x)^5 - 1 x=1 देता है 242."
+        ]
+      }
+    },
+    "maths-binomial-theorem_Q129": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Using [f(1)+f(-1)]/2 on (1 + 4x)^5 - 1 gives 1440.",
+        "hi": "उपयोग करने पर [f(1)+f(-1)]/2 on (1 + 4x)^5 - 1 देता है 1440."
+      },
+      "steps": {
+        "en": [
+          "Using [f(1)+f(-1)]/2 on (1 + 4x)^5 - 1 gives 1440."
+        ],
+        "hi": [
+          "उपयोग करने पर [f(1)+f(-1)]/2 on (1 + 4x)^5 - 1 देता है 1440."
+        ]
+      }
+    },
+    "maths-binomial-theorem_Q130": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Using [f(1)-f(-1)]/2 on (1 + 2x)^7 - 1 gives 1094.",
+        "hi": "उपयोग करने पर [f(1)-f(-1)]/2 on (1 + 2x)^7 - 1 देता है 1094."
+      },
+      "steps": {
+        "en": [
+          "Using [f(1)-f(-1)]/2 on (1 + 2x)^7 - 1 gives 1094."
+        ],
+        "hi": [
+          "उपयोग करने पर [f(1)-f(-1)]/2 on (1 + 2x)^7 - 1 देता है 1094."
+        ]
+      }
+    },
+    "maths-binomial-theorem_Q131": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Adding constant and linear terms of (1 + 3x)^5 - 1 gives 15.",
+        "hi": "Adding constant and linear terms of (1 + 3x)^5 - 1 देता है 15."
+      },
+      "steps": {
+        "en": [
+          "Adding constant and linear terms of (1 + 3x)^5 - 1 gives 15."
+        ],
+        "hi": [
+          "Adding constant and linear terms of (1 + 3x)^5 - 1 देता है 15."
+        ]
+      }
+    },
+    "maths-binomial-theorem_Q132": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Summing x^0, x^1, x^2 terms of (1 + 4x)^7 - 1 gives 364.",
+        "hi": "Summing x^0, x^1, x^2 terms of (1 + 4x)^7 - 1 देता है 364."
+      },
+      "steps": {
+        "en": [
+          "Summing x^0, x^1, x^2 terms of (1 + 4x)^7 - 1 gives 364."
+        ],
+        "hi": [
+          "Summing x^0, x^1, x^2 terms of (1 + 4x)^7 - 1 देता है 364."
+        ]
+      }
+    },
+    "maths-binomial-theorem_Q133": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Setting x=0 in (1 + 3x)^4 - 1 - 12x yields constant term 0.",
+        "hi": "रखने पर x=0 in (1 + 3x)^4 - 1 - 12x अचर पद प्राप्त होता है 0."
+      },
+      "steps": {
+        "en": [
+          "Setting x=0 in (1 + 3x)^4 - 1 - 12x yields constant term 0."
+        ],
+        "hi": [
+          "रखने पर x=0 in (1 + 3x)^4 - 1 - 12x अचर पद प्राप्त होता है 0."
+        ]
+      }
+    },
+    "maths-binomial-theorem_Q134": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Extracting the x^1 term from (1 + 4x)^6 - 1 - 24x gives 0.",
+        "hi": "Extracting the x^1 term from (1 + 4x)^6 - 1 - 24x देता है 0."
+      },
+      "steps": {
+        "en": [
+          "Extracting the x^1 term from (1 + 4x)^6 - 1 - 24x gives 0."
+        ],
+        "hi": [
+          "Extracting the x^1 term from (1 + 4x)^6 - 1 - 24x देता है 0."
+        ]
+      }
+    },
+    "maths-binomial-theorem_Q135": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Evaluating (1 + 3x)^6 - 1 - 18x at x=1 gives 4077.",
+        "hi": "मूल्यांकन करने पर (1 + 3x)^6 - 1 - 18x x=1 देता है 4077."
+      },
+      "steps": {
+        "en": [
+          "Evaluating (1 + 3x)^6 - 1 - 18x at x=1 gives 4077."
+        ],
+        "hi": [
+          "मूल्यांकन करने पर (1 + 3x)^6 - 1 - 18x x=1 देता है 4077."
+        ]
+      }
+    },
+    "maths-binomial-theorem_Q136": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Using [f(1)+f(-1)]/2 on (1 + 2x)^6 - 1 - 12x gives 364.",
+        "hi": "उपयोग करने पर [f(1)+f(-1)]/2 on (1 + 2x)^6 - 1 - 12x देता है 364."
+      },
+      "steps": {
+        "en": [
+          "Using [f(1)+f(-1)]/2 on (1 + 2x)^6 - 1 - 12x gives 364."
+        ],
+        "hi": [
+          "उपयोग करने पर [f(1)+f(-1)]/2 on (1 + 2x)^6 - 1 - 12x देता है 364."
+        ]
+      }
+    },
+    "maths-binomial-theorem_Q137": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Using [f(1)-f(-1)]/2 on (1 + 3x)^4 - 1 - 12x gives 108.",
+        "hi": "उपयोग करने पर [f(1)-f(-1)]/2 on (1 + 3x)^4 - 1 - 12x देता है 108."
+      },
+      "steps": {
+        "en": [
+          "Using [f(1)-f(-1)]/2 on (1 + 3x)^4 - 1 - 12x gives 108."
+        ],
+        "hi": [
+          "उपयोग करने पर [f(1)-f(-1)]/2 on (1 + 3x)^4 - 1 - 12x देता है 108."
+        ]
+      }
+    },
+    "maths-binomial-theorem_Q138": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Adding constant and linear terms of (1 + 4x)^6 - 1 - 24x gives 0.",
+        "hi": "Adding constant and linear terms of (1 + 4x)^6 - 1 - 24x देता है 0."
+      },
+      "steps": {
+        "en": [
+          "Adding constant and linear terms of (1 + 4x)^6 - 1 - 24x gives 0."
+        ],
+        "hi": [
+          "Adding constant and linear terms of (1 + 4x)^6 - 1 - 24x देता है 0."
+        ]
+      }
+    },
+    "maths-binomial-theorem_Q139": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Summing x^0, x^1, x^2 terms of (1 + 2x)^4 - 1 - 8x gives 24.",
+        "hi": "Summing x^0, x^1, x^2 terms of (1 + 2x)^4 - 1 - 8x देता है 24."
+      },
+      "steps": {
+        "en": [
+          "Summing x^0, x^1, x^2 terms of (1 + 2x)^4 - 1 - 8x gives 24."
+        ],
+        "hi": [
+          "Summing x^0, x^1, x^2 terms of (1 + 2x)^4 - 1 - 8x देता है 24."
+        ]
+      }
+    },
+    "maths-binomial-theorem_Q140": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Setting x=0 in (4 + 2x)^5 + (2 + 4x)^5 yields constant term 1056.",
+        "hi": "रखने पर x=0 in (4 + 2x)^5 + (2 + 4x)^5 अचर पद प्राप्त होता है 1056."
+      },
+      "steps": {
+        "en": [
+          "Setting x=0 in (4 + 2x)^5 + (2 + 4x)^5 yields constant term 1056."
+        ],
+        "hi": [
+          "रखने पर x=0 in (4 + 2x)^5 + (2 + 4x)^5 अचर पद प्राप्त होता है 1056."
+        ]
+      }
+    },
+    "maths-binomial-theorem_Q141": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Extracting the x^1 term from (2 + 3x)^7 + (3 + 2x)^7 gives 11550.",
+        "hi": "Extracting the x^1 term from (2 + 3x)^7 + (3 + 2x)^7 देता है 11550."
+      },
+      "steps": {
+        "en": [
+          "Extracting the x^1 term from (2 + 3x)^7 + (3 + 2x)^7 gives 11550."
+        ],
+        "hi": [
+          "Extracting the x^1 term from (2 + 3x)^7 + (3 + 2x)^7 देता है 11550."
+        ]
+      }
+    },
+    "maths-binomial-theorem_Q142": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Collecting x^2 terms in (3 + 1x)^5 + (1 + 3x)^5 yields 360.",
+        "hi": "Collecting x^2 terms in (3 + 1x)^5 + (1 + 3x)^5 प्राप्त होता है 360."
+      },
+      "steps": {
+        "en": [
+          "Collecting x^2 terms in (3 + 1x)^5 + (1 + 3x)^5 yields 360."
+        ],
+        "hi": [
+          "Collecting x^2 terms in (3 + 1x)^5 + (1 + 3x)^5 प्राप्त होता है 360."
+        ]
+      }
+    },
+    "maths-binomial-theorem_Q143": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Evaluating (4 + 2x)^7 + (2 + 4x)^7 at x=1 gives 559872.",
+        "hi": "मूल्यांकन करने पर (4 + 2x)^7 + (2 + 4x)^7 x=1 देता है 559872."
+      },
+      "steps": {
+        "en": [
+          "Evaluating (4 + 2x)^7 + (2 + 4x)^7 at x=1 gives 559872."
+        ],
+        "hi": [
+          "मूल्यांकन करने पर (4 + 2x)^7 + (2 + 4x)^7 x=1 देता है 559872."
+        ]
+      }
+    },
+    "maths-binomial-theorem_Q144": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Using [f(1)+f(-1)]/2 on (3 + 1x)^7 + (1 + 3x)^7 gives 16384.",
+        "hi": "उपयोग करने पर [f(1)+f(-1)]/2 on (3 + 1x)^7 + (1 + 3x)^7 देता है 16384."
+      },
+      "steps": {
+        "en": [
+          "Using [f(1)+f(-1)]/2 on (3 + 1x)^7 + (1 + 3x)^7 gives 16384."
+        ],
+        "hi": [
+          "उपयोग करने पर [f(1)+f(-1)]/2 on (3 + 1x)^7 + (1 + 3x)^7 देता है 16384."
+        ]
+      }
+    },
+    "maths-binomial-theorem_Q145": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Using [f(1)-f(-1)]/2 on (4 + 2x)^5 + (2 + 4x)^5 gives 7776.",
+        "hi": "उपयोग करने पर [f(1)-f(-1)]/2 on (4 + 2x)^5 + (2 + 4x)^5 देता है 7776."
+      },
+      "steps": {
+        "en": [
+          "Using [f(1)-f(-1)]/2 on (4 + 2x)^5 + (2 + 4x)^5 gives 7776."
+        ],
+        "hi": [
+          "उपयोग करने पर [f(1)-f(-1)]/2 on (4 + 2x)^5 + (2 + 4x)^5 देता है 7776."
+        ]
+      }
+    },
+    "maths-binomial-theorem_Q146": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Adding constant and linear terms of (2 + 3x)^7 + (3 + 2x)^7 gives 13865.",
+        "hi": "Adding constant and linear terms of (2 + 3x)^7 + (3 + 2x)^7 देता है 13865."
+      },
+      "steps": {
+        "en": [
+          "Adding constant and linear terms of (2 + 3x)^7 + (3 + 2x)^7 gives 13865."
+        ],
+        "hi": [
+          "Adding constant and linear terms of (2 + 3x)^7 + (3 + 2x)^7 देता है 13865."
+        ]
+      }
+    },
+    "maths-binomial-theorem_Q147": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Summing x^0, x^1, x^2 terms of (3 + 1x)^5 + (1 + 3x)^5 gives 1024.",
+        "hi": "Summing x^0, x^1, x^2 terms of (3 + 1x)^5 + (1 + 3x)^5 देता है 1024."
+      },
+      "steps": {
+        "en": [
+          "Summing x^0, x^1, x^2 terms of (3 + 1x)^5 + (1 + 3x)^5 gives 1024."
+        ],
+        "hi": [
+          "Summing x^0, x^1, x^2 terms of (3 + 1x)^5 + (1 + 3x)^5 देता है 1024."
+        ]
+      }
+    },
+    "maths-binomial-theorem_Q148": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Setting x=0 in (1 + 2x)^6·(1 + 1x)^2 yields constant term 1.",
+        "hi": "रखने पर x=0 in (1 + 2x)^6·(1 + 1x)^2 अचर पद प्राप्त होता है 1."
+      },
+      "steps": {
+        "en": [
+          "Setting x=0 in (1 + 2x)^6·(1 + 1x)^2 yields constant term 1."
+        ],
+        "hi": [
+          "रखने पर x=0 in (1 + 2x)^6·(1 + 1x)^2 अचर पद प्राप्त होता है 1."
+        ]
+      }
+    },
+    "maths-binomial-theorem_Q149": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Extracting the x^1 term from (1 + 3x)^4·(1 + 2x)^2 gives 16.",
+        "hi": "Extracting the x^1 term from (1 + 3x)^4·(1 + 2x)^2 देता है 16."
+      },
+      "steps": {
+        "en": [
+          "Extracting the x^1 term from (1 + 3x)^4·(1 + 2x)^2 gives 16."
+        ],
+        "hi": [
+          "Extracting the x^1 term from (1 + 3x)^4·(1 + 2x)^2 देता है 16."
+        ]
+      }
+    },
+    "maths-binomial-theorem_Q150": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Evaluating (1 + 2x)^4·(1 + 1x)^2 at x=1 gives 324.",
+        "hi": "मूल्यांकन करने पर (1 + 2x)^4·(1 + 1x)^2 x=1 देता है 324."
+      },
+      "steps": {
+        "en": [
+          "Evaluating (1 + 2x)^4·(1 + 1x)^2 at x=1 gives 324."
+        ],
+        "hi": [
+          "मूल्यांकन करने पर (1 + 2x)^4·(1 + 1x)^2 x=1 देता है 324."
+        ]
+      }
+    },
+    "maths-binomial-theorem_Q151": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "By Vandermonde's identity (coefficient of x^4 in (1+x)^4(1+x)^4 = (1+x)^8), the sum is C(8, 4) = 70.",
+        "hi": "वांडरमोंड सर्वसमिका से यह योग C(8, 4) = 70 के बराबर है।"
+      },
+      "steps": {
+        "en": [
+          "Identify as coefficient of x^4 in (1+x)^4(x+1)^4.",
+          "C(8, 4) = 70."
+        ],
+        "hi": [
+          "(1+x)^4(x+1)^4 में x^4 का गुणांक देखें।",
+          "योग = 70।"
+        ]
+      }
+    },
+    "maths-binomial-theorem_Q152": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Differentiating x·d/dx[(1+x)^4] at x = 1 gives n(n+1)2^2 = 4×5×4 = 80.",
+        "hi": "(1+x)^4 पर अवकलन संकारक (x d/dx)² लागू कर x = 1 रखने पर मान 4(4+1)2^2 = 80 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Write k² = k(k−1) + k and split.",
+          "Sum = n(n−1)2^2 + n2^3 = n(n+1)2^2 = 80."
+        ],
+        "hi": [
+          "k² = k(k−1) + k लिखकर हल करें।",
+          "मान = 80।"
+        ]
+      }
+    },
+    "maths-binomial-theorem_Q153": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Using [f(1)+f(-1)]/2 on (1 + 4x)^4·(1 + 3x)^2 gives 5162.",
+        "hi": "उपयोग करने पर [f(1)+f(-1)]/2 on (1 + 4x)^4·(1 + 3x)^2 देता है 5162."
+      },
+      "steps": {
+        "en": [
+          "Using [f(1)+f(-1)]/2 on (1 + 4x)^4·(1 + 3x)^2 gives 5162."
+        ],
+        "hi": [
+          "उपयोग करने पर [f(1)+f(-1)]/2 on (1 + 4x)^4·(1 + 3x)^2 देता है 5162."
+        ]
+      }
+    },
+    "maths-binomial-theorem_Q154": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Using [f(1)-f(-1)]/2 on (1 + 2x)^6·(1 + 1x)^2 gives 1458.",
+        "hi": "उपयोग करने पर [f(1)-f(-1)]/2 on (1 + 2x)^6·(1 + 1x)^2 देता है 1458."
+      },
+      "steps": {
+        "en": [
+          "Using [f(1)-f(-1)]/2 on (1 + 2x)^6·(1 + 1x)^2 gives 1458."
+        ],
+        "hi": [
+          "उपयोग करने पर [f(1)-f(-1)]/2 on (1 + 2x)^6·(1 + 1x)^2 देता है 1458."
+        ]
+      }
+    },
+    "maths-binomial-theorem_Q155": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Adding constant and linear terms of (1 + 3x)^4·(1 + 2x)^2 gives 17.",
+        "hi": "Adding constant and linear terms of (1 + 3x)^4·(1 + 2x)^2 देता है 17."
+      },
+      "steps": {
+        "en": [
+          "Adding constant and linear terms of (1 + 3x)^4·(1 + 2x)^2 gives 17."
+        ],
+        "hi": [
+          "Adding constant and linear terms of (1 + 3x)^4·(1 + 2x)^2 देता है 17."
+        ]
+      }
+    },
+    "maths-binomial-theorem_Q156": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Summing x^0, x^1, x^2 terms of (1 + 4x)^6·(1 + 3x)^2 gives 424.",
+        "hi": "Summing x^0, x^1, x^2 terms of (1 + 4x)^6·(1 + 3x)^2 देता है 424."
+      },
+      "steps": {
+        "en": [
+          "Summing x^0, x^1, x^2 terms of (1 + 4x)^6·(1 + 3x)^2 gives 424."
+        ],
+        "hi": [
+          "Summing x^0, x^1, x^2 terms of (1 + 4x)^6·(1 + 3x)^2 देता है 424."
+        ]
+      }
+    },
+    "maths-binomial-theorem_Q157": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Setting x=0 in (3 + 3x^4)^7 yields constant term 2187.",
+        "hi": "रखने पर x=0 in (3 + 3x^4)^7 अचर पद प्राप्त होता है 2187."
+      },
+      "steps": {
+        "en": [
+          "Setting x=0 in (3 + 3x^4)^7 yields constant term 2187."
+        ],
+        "hi": [
+          "रखने पर x=0 in (3 + 3x^4)^7 अचर पद प्राप्त होता है 2187."
+        ]
+      }
+    },
+    "maths-binomial-theorem_Q158": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Extracting the x^1 term from (4 + 1x^4)^5 gives 0.",
+        "hi": "Extracting the x^1 term from (4 + 1x^4)^5 देता है 0."
+      },
+      "steps": {
+        "en": [
+          "Extracting the x^1 term from (4 + 1x^4)^5 gives 0."
+        ],
+        "hi": [
+          "Extracting the x^1 term from (4 + 1x^4)^5 देता है 0."
+        ]
+      }
+    },
+    "maths-binomial-theorem_Q159": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Collecting x^2 terms in (2 + 2x^4)^7 yields 0.",
+        "hi": "Collecting x^2 terms in (2 + 2x^4)^7 प्राप्त होता है 0."
+      },
+      "steps": {
+        "en": [
+          "Collecting x^2 terms in (2 + 2x^4)^7 yields 0."
+        ],
+        "hi": [
+          "Collecting x^2 terms in (2 + 2x^4)^7 प्राप्त होता है 0."
+        ]
+      }
+    },
+    "maths-binomial-theorem_Q160": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Evaluating (3 + 3x^4)^5 at x=1 gives 7776.",
+        "hi": "मूल्यांकन करने पर (3 + 3x^4)^5 x=1 देता है 7776."
+      },
+      "steps": {
+        "en": [
+          "Evaluating (3 + 3x^4)^5 at x=1 gives 7776."
+        ],
+        "hi": [
+          "मूल्यांकन करने पर (3 + 3x^4)^5 x=1 देता है 7776."
+        ]
+      }
+    },
+    "maths-binomial-theorem_Q161": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Using [f(1)-f(-1)]/2 on (3 + 3x^4)^7 gives 0.",
+        "hi": "उपयोग करने पर [f(1)-f(-1)]/2 on (3 + 3x^4)^7 देता है 0."
+      },
+      "steps": {
+        "en": [
+          "Using [f(1)-f(-1)]/2 on (3 + 3x^4)^7 gives 0."
+        ],
+        "hi": [
+          "उपयोग करने पर [f(1)-f(-1)]/2 on (3 + 3x^4)^7 देता है 0."
+        ]
+      }
+    },
+    "maths-binomial-theorem_Q162": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Adding constant and linear terms of (4 + 1x^4)^5 gives 1024.",
+        "hi": "Adding constant and linear terms of (4 + 1x^4)^5 देता है 1024."
+      },
+      "steps": {
+        "en": [
+          "Adding constant and linear terms of (4 + 1x^4)^5 gives 1024."
+        ],
+        "hi": [
+          "Adding constant and linear terms of (4 + 1x^4)^5 देता है 1024."
+        ]
+      }
+    },
+    "maths-binomial-theorem_Q163": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Setting x=0 in x^3·(4 + 2x)^4 yields constant term 0.",
+        "hi": "रखने पर x=0 in x^3·(4 + 2x)^4 अचर पद प्राप्त होता है 0."
+      },
+      "steps": {
+        "en": [
+          "Setting x=0 in x^3·(4 + 2x)^4 yields constant term 0."
+        ],
+        "hi": [
+          "रखने पर x=0 in x^3·(4 + 2x)^4 अचर पद प्राप्त होता है 0."
+        ]
+      }
+    },
+    "maths-binomial-theorem_Q164": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Extracting the x^1 term from x^3·(2 + 3x)^6 gives 0.",
+        "hi": "Extracting the x^1 term from x^3·(2 + 3x)^6 देता है 0."
+      },
+      "steps": {
+        "en": [
+          "Extracting the x^1 term from x^3·(2 + 3x)^6 gives 0."
+        ],
+        "hi": [
+          "Extracting the x^1 term from x^3·(2 + 3x)^6 देता है 0."
+        ]
+      }
+    },
+    "maths-binomial-theorem_Q165": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Collecting x^2 terms in x^3·(3 + 1x)^4 yields 0.",
+        "hi": "Collecting x^2 terms in x^3·(3 + 1x)^4 प्राप्त होता है 0."
+      },
+      "steps": {
+        "en": [
+          "Collecting x^2 terms in x^3·(3 + 1x)^4 yields 0."
+        ],
+        "hi": [
+          "Collecting x^2 terms in x^3·(3 + 1x)^4 प्राप्त होता है 0."
+        ]
+      }
+    },
+    "maths-binomial-theorem_Q166": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Evaluating x^3·(4 + 2x)^6 at x=1 gives 46656.",
+        "hi": "मूल्यांकन करने पर x^3·(4 + 2x)^6 x=1 देता है 46656."
+      },
+      "steps": {
+        "en": [
+          "Evaluating x^3·(4 + 2x)^6 at x=1 gives 46656."
+        ],
+        "hi": [
+          "मूल्यांकन करने पर x^3·(4 + 2x)^6 x=1 देता है 46656."
+        ]
+      }
+    },
+    "maths-binomial-theorem_Q167": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Using [f(1)+f(-1)]/2 on x^3·(3 + 1x)^6 gives 2016.",
+        "hi": "उपयोग करने पर [f(1)+f(-1)]/2 on x^3·(3 + 1x)^6 देता है 2016."
+      },
+      "steps": {
+        "en": [
+          "Using [f(1)+f(-1)]/2 on x^3·(3 + 1x)^6 gives 2016."
+        ],
+        "hi": [
+          "उपयोग करने पर [f(1)+f(-1)]/2 on x^3·(3 + 1x)^6 देता है 2016."
+        ]
+      }
+    },
+    "maths-binomial-theorem_Q168": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Using [f(1)-f(-1)]/2 on x^3·(4 + 2x)^4 gives 656.",
+        "hi": "उपयोग करने पर [f(1)-f(-1)]/2 on x^3·(4 + 2x)^4 देता है 656."
+      },
+      "steps": {
+        "en": [
+          "Using [f(1)-f(-1)]/2 on x^3·(4 + 2x)^4 gives 656."
+        ],
+        "hi": [
+          "उपयोग करने पर [f(1)-f(-1)]/2 on x^3·(4 + 2x)^4 देता है 656."
+        ]
+      }
+    },
+    "maths-binomial-theorem_Q169": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Adding constant and linear terms of x^3·(2 + 3x)^6 gives 0.",
+        "hi": "Adding constant and linear terms of x^3·(2 + 3x)^6 देता है 0."
+      },
+      "steps": {
+        "en": [
+          "Adding constant and linear terms of x^3·(2 + 3x)^6 gives 0."
+        ],
+        "hi": [
+          "Adding constant and linear terms of x^3·(2 + 3x)^6 देता है 0."
+        ]
+      }
+    },
+    "maths-binomial-theorem_Q170": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Setting x=0 in (2 + 1x)^5 - (1 + 2x)^5 yields constant term 31.",
+        "hi": "रखने पर x=0 in (2 + 1x)^5 - (1 + 2x)^5 अचर पद प्राप्त होता है 31."
+      },
+      "steps": {
+        "en": [
+          "Setting x=0 in (2 + 1x)^5 - (1 + 2x)^5 yields constant term 31."
+        ],
+        "hi": [
+          "रखने पर x=0 in (2 + 1x)^5 - (1 + 2x)^5 अचर पद प्राप्त होता है 31."
+        ]
+      }
+    },
+    "maths-binomial-theorem_Q171": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Extracting the x^1 term from (3 + 2x)^7 - (2 + 3x)^7 gives 8862.",
+        "hi": "Extracting the x^1 term from (3 + 2x)^7 - (2 + 3x)^7 देता है 8862."
+      },
+      "steps": {
+        "en": [
+          "Extracting the x^1 term from (3 + 2x)^7 - (2 + 3x)^7 gives 8862."
+        ],
+        "hi": [
+          "Extracting the x^1 term from (3 + 2x)^7 - (2 + 3x)^7 देता है 8862."
+        ]
+      }
+    },
+    "maths-binomial-theorem_Q172": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Collecting x^2 terms in (4 + 3x)^5 - (3 + 4x)^5 yields 1440.",
+        "hi": "Collecting x^2 terms in (4 + 3x)^5 - (3 + 4x)^5 प्राप्त होता है 1440."
+      },
+      "steps": {
+        "en": [
+          "Collecting x^2 terms in (4 + 3x)^5 - (3 + 4x)^5 yields 1440."
+        ],
+        "hi": [
+          "Collecting x^2 terms in (4 + 3x)^5 - (3 + 4x)^5 प्राप्त होता है 1440."
+        ]
+      }
+    },
+    "maths-binomial-theorem_Q173": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Evaluating (2 + 1x)^7 - (1 + 2x)^7 at x=1 gives 0.",
+        "hi": "मूल्यांकन करने पर (2 + 1x)^7 - (1 + 2x)^7 x=1 देता है 0."
+      },
+      "steps": {
+        "en": [
+          "Evaluating (2 + 1x)^7 - (1 + 2x)^7 at x=1 gives 0."
+        ],
+        "hi": [
+          "मूल्यांकन करने पर (2 + 1x)^7 - (1 + 2x)^7 x=1 देता है 0."
+        ]
+      }
+    },
+    "maths-binomial-theorem_Q174": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Using [f(1)+f(-1)]/2 on (4 + 3x)^7 - (3 + 4x)^7 gives 1.",
+        "hi": "उपयोग करने पर [f(1)+f(-1)]/2 on (4 + 3x)^7 - (3 + 4x)^7 देता है 1."
+      },
+      "steps": {
+        "en": [
+          "Using [f(1)+f(-1)]/2 on (4 + 3x)^7 - (3 + 4x)^7 gives 1."
+        ],
+        "hi": [
+          "उपयोग करने पर [f(1)+f(-1)]/2 on (4 + 3x)^7 - (3 + 4x)^7 देता है 1."
+        ]
+      }
+    },
+    "maths-binomial-theorem_Q175": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Using [f(1)-f(-1)]/2 on (2 + 1x)^5 - (1 + 2x)^5 gives -1.",
+        "hi": "उपयोग करने पर [f(1)-f(-1)]/2 on (2 + 1x)^5 - (1 + 2x)^5 देता है -1."
+      },
+      "steps": {
+        "en": [
+          "Using [f(1)-f(-1)]/2 on (2 + 1x)^5 - (1 + 2x)^5 gives -1."
+        ],
+        "hi": [
+          "उपयोग करने पर [f(1)-f(-1)]/2 on (2 + 1x)^5 - (1 + 2x)^5 देता है -1."
+        ]
+      }
+    },
+    "maths-binomial-theorem_Q176": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Adding constant and linear terms of (3 + 2x)^7 - (2 + 3x)^7 gives 10921.",
+        "hi": "Adding constant and linear terms of (3 + 2x)^7 - (2 + 3x)^7 देता है 10921."
+      },
+      "steps": {
+        "en": [
+          "Adding constant and linear terms of (3 + 2x)^7 - (2 + 3x)^7 gives 10921."
+        ],
+        "hi": [
+          "Adding constant and linear terms of (3 + 2x)^7 - (2 + 3x)^7 देता है 10921."
+        ]
+      }
+    },
+    "maths-binomial-theorem_Q177": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Summing x^0, x^1, x^2 terms of (4 + 3x)^5 - (3 + 4x)^5 gives 4441.",
+        "hi": "Summing x^0, x^1, x^2 terms of (4 + 3x)^5 - (3 + 4x)^5 देता है 4441."
+      },
+      "steps": {
+        "en": [
+          "Summing x^0, x^1, x^2 terms of (4 + 3x)^5 - (3 + 4x)^5 gives 4441."
+        ],
+        "hi": [
+          "Summing x^0, x^1, x^2 terms of (4 + 3x)^5 - (3 + 4x)^5 देता है 4441."
+        ]
+      }
+    },
+    "maths-binomial-theorem_Q178": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Setting x=0 in (1 + 3x)^6·(1 - 3x)^2 yields constant term 1.",
+        "hi": "रखने पर x=0 in (1 + 3x)^6·(1 - 3x)^2 अचर पद प्राप्त होता है 1."
+      },
+      "steps": {
+        "en": [
+          "Setting x=0 in (1 + 3x)^6·(1 - 3x)^2 yields constant term 1."
+        ],
+        "hi": [
+          "रखने पर x=0 in (1 + 3x)^6·(1 - 3x)^2 अचर पद प्राप्त होता है 1."
+        ]
+      }
+    },
+    "maths-binomial-theorem_Q179": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Extracting the x^1 term from (1 + 4x)^4·(1 - 1x)^2 gives 14.",
+        "hi": "Extracting the x^1 term from (1 + 4x)^4·(1 - 1x)^2 देता है 14."
+      },
+      "steps": {
+        "en": [
+          "Extracting the x^1 term from (1 + 4x)^4·(1 - 1x)^2 gives 14."
+        ],
+        "hi": [
+          "Extracting the x^1 term from (1 + 4x)^4·(1 - 1x)^2 देता है 14."
+        ]
+      }
+    },
+    "maths-binomial-theorem_Q180": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Evaluating (1 + 3x)^4·(1 - 3x)^2 at x=1 gives 1024.",
+        "hi": "मूल्यांकन करने पर (1 + 3x)^4·(1 - 3x)^2 x=1 देता है 1024."
+      },
+      "steps": {
+        "en": [
+          "Evaluating (1 + 3x)^4·(1 - 3x)^2 at x=1 gives 1024."
+        ],
+        "hi": [
+          "मूल्यांकन करने पर (1 + 3x)^4·(1 - 3x)^2 x=1 देता है 1024."
+        ]
+      }
+    },
+    "maths-binomial-theorem_Q181": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Using [f(1)+f(-1)]/2 on (1 + 2x)^4·(1 - 2x)^2 gives 45.",
+        "hi": "उपयोग करने पर [f(1)+f(-1)]/2 on (1 + 2x)^4·(1 - 2x)^2 देता है 45."
+      },
+      "steps": {
+        "en": [
+          "Using [f(1)+f(-1)]/2 on (1 + 2x)^4·(1 - 2x)^2 gives 45."
+        ],
+        "hi": [
+          "उपयोग करने पर [f(1)+f(-1)]/2 on (1 + 2x)^4·(1 - 2x)^2 देता है 45."
+        ]
+      }
+    },
+    "maths-binomial-theorem_Q182": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Using [f(1)-f(-1)]/2 on (1 + 3x)^6·(1 - 3x)^2 gives 7680.",
+        "hi": "उपयोग करने पर [f(1)-f(-1)]/2 on (1 + 3x)^6·(1 - 3x)^2 देता है 7680."
+      },
+      "steps": {
+        "en": [
+          "Using [f(1)-f(-1)]/2 on (1 + 3x)^6·(1 - 3x)^2 gives 7680."
+        ],
+        "hi": [
+          "उपयोग करने पर [f(1)-f(-1)]/2 on (1 + 3x)^6·(1 - 3x)^2 देता है 7680."
+        ]
+      }
+    },
+    "maths-binomial-theorem_Q183": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Adding constant and linear terms of (1 + 4x)^4·(1 - 1x)^2 gives 15.",
+        "hi": "Adding constant and linear terms of (1 + 4x)^4·(1 - 1x)^2 देता है 15."
+      },
+      "steps": {
+        "en": [
+          "Adding constant and linear terms of (1 + 4x)^4·(1 - 1x)^2 gives 15."
+        ],
+        "hi": [
+          "Adding constant and linear terms of (1 + 4x)^4·(1 - 1x)^2 देता है 15."
+        ]
+      }
+    },
+    "maths-binomial-theorem_Q184": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Summing x^0, x^1, x^2 terms of (1 + 2x)^6·(1 - 2x)^2 gives 25.",
+        "hi": "Summing x^0, x^1, x^2 terms of (1 + 2x)^6·(1 - 2x)^2 देता है 25."
+      },
+      "steps": {
+        "en": [
+          "Summing x^0, x^1, x^2 terms of (1 + 2x)^6·(1 - 2x)^2 gives 25."
+        ],
+        "hi": [
+          "Summing x^0, x^1, x^2 terms of (1 + 2x)^6·(1 - 2x)^2 देता है 25."
+        ]
+      }
+    },
+    "maths-binomial-theorem_Q185": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Setting x=0 in (1 - 4x - 2x^2)^7 yields constant term 1.",
+        "hi": "रखने पर x=0 in (1 - 4x - 2x^2)^7 अचर पद प्राप्त होता है 1."
+      },
+      "steps": {
+        "en": [
+          "Setting x=0 in (1 - 4x - 2x^2)^7 yields constant term 1."
+        ],
+        "hi": [
+          "रखने पर x=0 in (1 - 4x - 2x^2)^7 अचर पद प्राप्त होता है 1."
+        ]
+      }
+    },
+    "maths-binomial-theorem_Q186": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Extracting the x^1 term from (1 - 2x - 3x^2)^5 gives -10.",
+        "hi": "Extracting the x^1 term from (1 - 2x - 3x^2)^5 देता है -10."
+      },
+      "steps": {
+        "en": [
+          "Extracting the x^1 term from (1 - 2x - 3x^2)^5 gives -10."
+        ],
+        "hi": [
+          "Extracting the x^1 term from (1 - 2x - 3x^2)^5 देता है -10."
+        ]
+      }
+    },
+    "maths-binomial-theorem_Q187": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Collecting x^2 terms in (1 - 3x - 1x^2)^7 yields 182.",
+        "hi": "Collecting x^2 terms in (1 - 3x - 1x^2)^7 प्राप्त होता है 182."
+      },
+      "steps": {
+        "en": [
+          "Collecting x^2 terms in (1 - 3x - 1x^2)^7 yields 182."
+        ],
+        "hi": [
+          "Collecting x^2 terms in (1 - 3x - 1x^2)^7 प्राप्त होता है 182."
+        ]
+      }
+    },
+    "maths-binomial-theorem_Q188": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Evaluating (1 - 4x - 2x^2)^5 at x=1 gives -3125.",
+        "hi": "मूल्यांकन करने पर (1 - 4x - 2x^2)^5 x=1 देता है -3125."
+      },
+      "steps": {
+        "en": [
+          "Evaluating (1 - 4x - 2x^2)^5 at x=1 gives -3125."
+        ],
+        "hi": [
+          "मूल्यांकन करने पर (1 - 4x - 2x^2)^5 x=1 देता है -3125."
+        ]
+      }
+    },
+    "maths-binomial-theorem_Q189": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Using [f(1)+f(-1)]/2 on (1 - 3x - 1x^2)^5 gives 0.",
+        "hi": "उपयोग करने पर [f(1)+f(-1)]/2 on (1 - 3x - 1x^2)^5 देता है 0."
+      },
+      "steps": {
+        "en": [
+          "Using [f(1)+f(-1)]/2 on (1 - 3x - 1x^2)^5 gives 0."
+        ],
+        "hi": [
+          "उपयोग करने पर [f(1)+f(-1)]/2 on (1 - 3x - 1x^2)^5 देता है 0."
+        ]
+      }
+    },
+    "maths-binomial-theorem_Q190": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Using [f(1)-f(-1)]/2 on (1 - 4x - 2x^2)^7 gives -40156.",
+        "hi": "उपयोग करने पर [f(1)-f(-1)]/2 on (1 - 4x - 2x^2)^7 देता है -40156."
+      },
+      "steps": {
+        "en": [
+          "Using [f(1)-f(-1)]/2 on (1 - 4x - 2x^2)^7 gives -40156."
+        ],
+        "hi": [
+          "उपयोग करने पर [f(1)-f(-1)]/2 on (1 - 4x - 2x^2)^7 देता है -40156."
+        ]
+      }
+    },
+    "maths-binomial-theorem_Q191": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Adding constant and linear terms of (1 - 2x - 3x^2)^5 gives -9.",
+        "hi": "Adding constant and linear terms of (1 - 2x - 3x^2)^5 देता है -9."
+      },
+      "steps": {
+        "en": [
+          "Adding constant and linear terms of (1 - 2x - 3x^2)^5 gives -9."
+        ],
+        "hi": [
+          "Adding constant and linear terms of (1 - 2x - 3x^2)^5 देता है -9."
+        ]
+      }
+    },
+    "maths-binomial-theorem_Q192": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Summing x^0, x^1, x^2 terms of (1 - 3x - 1x^2)^7 gives 162.",
+        "hi": "Summing x^0, x^1, x^2 terms of (1 - 3x - 1x^2)^7 देता है 162."
+      },
+      "steps": {
+        "en": [
+          "Summing x^0, x^1, x^2 terms of (1 - 3x - 1x^2)^7 gives 162."
+        ],
+        "hi": [
+          "Summing x^0, x^1, x^2 terms of (1 - 3x - 1x^2)^7 देता है 162."
+        ]
+      }
+    },
+    "maths-binomial-theorem_Q193": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Setting x=0 in (2 + 1x + x^2)^4 yields constant term 16.",
+        "hi": "रखने पर x=0 in (2 + 1x + x^2)^4 अचर पद प्राप्त होता है 16."
+      },
+      "steps": {
+        "en": [
+          "Setting x=0 in (2 + 1x + x^2)^4 yields constant term 16."
+        ],
+        "hi": [
+          "रखने पर x=0 in (2 + 1x + x^2)^4 अचर पद प्राप्त होता है 16."
+        ]
+      }
+    },
+    "maths-binomial-theorem_Q194": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Extracting the x^1 term from (3 + 2x + x^2)^6 gives 2916.",
+        "hi": "Extracting the x^1 term from (3 + 2x + x^2)^6 देता है 2916."
+      },
+      "steps": {
+        "en": [
+          "Extracting the x^1 term from (3 + 2x + x^2)^6 gives 2916."
+        ],
+        "hi": [
+          "Extracting the x^1 term from (3 + 2x + x^2)^6 देता है 2916."
+        ]
+      }
+    },
+    "maths-binomial-theorem_Q195": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Collecting x^2 terms in (4 + 3x + x^2)^4 yields 1120.",
+        "hi": "Collecting x^2 terms in (4 + 3x + x^2)^4 प्राप्त होता है 1120."
+      },
+      "steps": {
+        "en": [
+          "Collecting x^2 terms in (4 + 3x + x^2)^4 yields 1120."
+        ],
+        "hi": [
+          "Collecting x^2 terms in (4 + 3x + x^2)^4 प्राप्त होता है 1120."
+        ]
+      }
+    },
+    "maths-binomial-theorem_Q196": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Evaluating (2 + 1x + x^2)^6 at x=1 gives 4096.",
+        "hi": "मूल्यांकन करने पर (2 + 1x + x^2)^6 x=1 देता है 4096."
+      },
+      "steps": {
+        "en": [
+          "Evaluating (2 + 1x + x^2)^6 at x=1 gives 4096."
+        ],
+        "hi": [
+          "मूल्यांकन करने पर (2 + 1x + x^2)^6 x=1 देता है 4096."
+        ]
+      }
+    },
+    "maths-binomial-theorem_Q197": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Using [f(1)+f(-1)]/2 on (4 + 3x + x^2)^6 gives 131104.",
+        "hi": "उपयोग करने पर [f(1)+f(-1)]/2 on (4 + 3x + x^2)^6 देता है 131104."
+      },
+      "steps": {
+        "en": [
+          "Using [f(1)+f(-1)]/2 on (4 + 3x + x^2)^6 gives 131104."
+        ],
+        "hi": [
+          "उपयोग करने पर [f(1)+f(-1)]/2 on (4 + 3x + x^2)^6 देता है 131104."
+        ]
+      }
+    },
+    "maths-binomial-theorem_Q198": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Using [f(1)-f(-1)]/2 on (2 + 1x + x^2)^4 gives 120.",
+        "hi": "उपयोग करने पर [f(1)-f(-1)]/2 on (2 + 1x + x^2)^4 देता है 120."
+      },
+      "steps": {
+        "en": [
+          "Using [f(1)-f(-1)]/2 on (2 + 1x + x^2)^4 gives 120."
+        ],
+        "hi": [
+          "उपयोग करने पर [f(1)-f(-1)]/2 on (2 + 1x + x^2)^4 देता है 120."
+        ]
+      }
+    },
+    "maths-binomial-theorem_Q199": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Adding constant and linear terms of (3 + 2x + x^2)^6 gives 3645.",
+        "hi": "Adding constant and linear terms of (3 + 2x + x^2)^6 देता है 3645."
+      },
+      "steps": {
+        "en": [
+          "Adding constant and linear terms of (3 + 2x + x^2)^6 gives 3645."
+        ],
+        "hi": [
+          "Adding constant and linear terms of (3 + 2x + x^2)^6 देता है 3645."
+        ]
+      }
+    },
+    "maths-binomial-theorem_Q200": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Summing x^0, x^1, x^2 terms of (4 + 3x + x^2)^4 gives 2144.",
+        "hi": "Summing x^0, x^1, x^2 terms of (4 + 3x + x^2)^4 देता है 2144."
+      },
+      "steps": {
+        "en": [
+          "Summing x^0, x^1, x^2 terms of (4 + 3x + x^2)^4 gives 2144."
+        ],
+        "hi": [
+          "Summing x^0, x^1, x^2 terms of (4 + 3x + x^2)^4 देता है 2144."
+        ]
+      }
+    },
+    "maths-binomial-theorem_Q201": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Setting x=0 in (x + 3)^5·(x + 3) yields constant term 729.",
+        "hi": "रखने पर x=0 in (x + 3)^5·(x + 3) अचर पद प्राप्त होता है 729."
+      },
+      "steps": {
+        "en": [
+          "Setting x=0 in (x + 3)^5·(x + 3) yields constant term 729."
+        ],
+        "hi": [
+          "रखने पर x=0 in (x + 3)^5·(x + 3) अचर पद प्राप्त होता है 729."
+        ]
+      }
+    },
+    "maths-binomial-theorem_Q202": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Extracting the x^1 term from (x + 4)^7·(x + 1) gives 45056.",
+        "hi": "Extracting the x^1 term from (x + 4)^7·(x + 1) देता है 45056."
+      },
+      "steps": {
+        "en": [
+          "Extracting the x^1 term from (x + 4)^7·(x + 1) gives 45056."
+        ],
+        "hi": [
+          "Extracting the x^1 term from (x + 4)^7·(x + 1) देता है 45056."
+        ]
+      }
+    },
+    "maths-binomial-theorem_Q203": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Collecting x^2 terms in (x + 2)^5·(x + 2) yields 240.",
+        "hi": "Collecting x^2 terms in (x + 2)^5·(x + 2) प्राप्त होता है 240."
+      },
+      "steps": {
+        "en": [
+          "Collecting x^2 terms in (x + 2)^5·(x + 2) yields 240."
+        ],
+        "hi": [
+          "Collecting x^2 terms in (x + 2)^5·(x + 2) प्राप्त होता है 240."
+        ]
+      }
+    },
+    "maths-binomial-theorem_Q204": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Evaluating (x + 3)^7·(x + 3) at x=1 gives 65536.",
+        "hi": "मूल्यांकन करने पर (x + 3)^7·(x + 3) x=1 देता है 65536."
+      },
+      "steps": {
+        "en": [
+          "Evaluating (x + 3)^7·(x + 3) at x=1 gives 65536."
+        ],
+        "hi": [
+          "मूल्यांकन करने पर (x + 3)^7·(x + 3) x=1 देता है 65536."
+        ]
+      }
+    },
+    "maths-binomial-theorem_Q205": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Using [f(1)+f(-1)]/2 on (x + 2)^7·(x + 2) gives 3281.",
+        "hi": "उपयोग करने पर [f(1)+f(-1)]/2 on (x + 2)^7·(x + 2) देता है 3281."
+      },
+      "steps": {
+        "en": [
+          "Using [f(1)+f(-1)]/2 on (x + 2)^7·(x + 2) gives 3281."
+        ],
+        "hi": [
+          "उपयोग करने पर [f(1)+f(-1)]/2 on (x + 2)^7·(x + 2) देता है 3281."
+        ]
+      }
+    },
+    "maths-binomial-theorem_Q206": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Using [f(1)-f(-1)]/2 on (x + 3)^5·(x + 3) gives 2016.",
+        "hi": "उपयोग करने पर [f(1)-f(-1)]/2 on (x + 3)^5·(x + 3) देता है 2016."
+      },
+      "steps": {
+        "en": [
+          "Using [f(1)-f(-1)]/2 on (x + 3)^5·(x + 3) gives 2016."
+        ],
+        "hi": [
+          "उपयोग करने पर [f(1)-f(-1)]/2 on (x + 3)^5·(x + 3) देता है 2016."
+        ]
+      }
+    },
+    "maths-binomial-theorem_Q207": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Adding constant and linear terms of (x + 4)^7·(x + 1) gives 61440.",
+        "hi": "Adding constant and linear terms of (x + 4)^7·(x + 1) देता है 61440."
+      },
+      "steps": {
+        "en": [
+          "Adding constant and linear terms of (x + 4)^7·(x + 1) gives 61440."
+        ],
+        "hi": [
+          "Adding constant and linear terms of (x + 4)^7·(x + 1) देता है 61440."
+        ]
+      }
+    },
+    "maths-binomial-theorem_Q208": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Summing x^0, x^1, x^2 terms of (x + 2)^5·(x + 2) gives 496.",
+        "hi": "Summing x^0, x^1, x^2 terms of (x + 2)^5·(x + 2) देता है 496."
+      },
+      "steps": {
+        "en": [
+          "Summing x^0, x^1, x^2 terms of (x + 2)^5·(x + 2) gives 496."
+        ],
+        "hi": [
+          "Summing x^0, x^1, x^2 terms of (x + 2)^5·(x + 2) देता है 496."
+        ]
+      }
+    },
+    "maths-binomial-theorem_Q209": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Setting x=0 in (4 + x)^6·(2 - x) yields constant term 8192.",
+        "hi": "रखने पर x=0 in (4 + x)^6·(2 - x) अचर पद प्राप्त होता है 8192."
+      },
+      "steps": {
+        "en": [
+          "Setting x=0 in (4 + x)^6·(2 - x) yields constant term 8192."
+        ],
+        "hi": [
+          "रखने पर x=0 in (4 + x)^6·(2 - x) अचर पद प्राप्त होता है 8192."
+        ]
+      }
+    },
+    "maths-binomial-theorem_Q210": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Extracting the x^1 term from (2 + x)^4·(3 - x) gives 80.",
+        "hi": "Extracting the x^1 term from (2 + x)^4·(3 - x) देता है 80."
+      },
+      "steps": {
+        "en": [
+          "Extracting the x^1 term from (2 + x)^4·(3 - x) gives 80."
+        ],
+        "hi": [
+          "Extracting the x^1 term from (2 + x)^4·(3 - x) देता है 80."
+        ]
+      }
+    },
+    "maths-binomial-theorem_Q211": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Collecting x^2 terms in (3 + x)^6·(1 - x) yields -243.",
+        "hi": "Collecting x^2 terms in (3 + x)^6·(1 - x) प्राप्त होता है -243."
+      },
+      "steps": {
+        "en": [
+          "Collecting x^2 terms in (3 + x)^6·(1 - x) yields -243."
+        ],
+        "hi": [
+          "Collecting x^2 terms in (3 + x)^6·(1 - x) प्राप्त होता है -243."
+        ]
+      }
+    },
+    "maths-binomial-theorem_Q212": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Evaluating (4 + x)^4·(2 - x) at x=1 gives 625.",
+        "hi": "मूल्यांकन करने पर (4 + x)^4·(2 - x) x=1 देता है 625."
+      },
+      "steps": {
+        "en": [
+          "Evaluating (4 + x)^4·(2 - x) at x=1 gives 625."
+        ],
+        "hi": [
+          "मूल्यांकन करने पर (4 + x)^4·(2 - x) x=1 देता है 625."
+        ]
+      }
+    },
+    "maths-binomial-theorem_Q213": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Using [f(1)+f(-1)]/2 on (3 + x)^4·(1 - x) gives 16.",
+        "hi": "उपयोग करने पर [f(1)+f(-1)]/2 on (3 + x)^4·(1 - x) देता है 16."
+      },
+      "steps": {
+        "en": [
+          "Using [f(1)+f(-1)]/2 on (3 + x)^4·(1 - x) gives 16."
+        ],
+        "hi": [
+          "उपयोग करने पर [f(1)+f(-1)]/2 on (3 + x)^4·(1 - x) देता है 16."
+        ]
+      }
+    },
+    "maths-binomial-theorem_Q214": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Using [f(1)-f(-1)]/2 on (4 + x)^6·(2 - x) gives 6719.",
+        "hi": "उपयोग करने पर [f(1)-f(-1)]/2 on (4 + x)^6·(2 - x) देता है 6719."
+      },
+      "steps": {
+        "en": [
+          "Using [f(1)-f(-1)]/2 on (4 + x)^6·(2 - x) gives 6719."
+        ],
+        "hi": [
+          "उपयोग करने पर [f(1)-f(-1)]/2 on (4 + x)^6·(2 - x) देता है 6719."
+        ]
+      }
+    },
+    "maths-binomial-theorem_Q215": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Adding constant and linear terms of (2 + x)^4·(3 - x) gives 128.",
+        "hi": "Adding constant and linear terms of (2 + x)^4·(3 - x) देता है 128."
+      },
+      "steps": {
+        "en": [
+          "Adding constant and linear terms of (2 + x)^4·(3 - x) gives 128."
+        ],
+        "hi": [
+          "Adding constant and linear terms of (2 + x)^4·(3 - x) देता है 128."
+        ]
+      }
+    },
+    "maths-binomial-theorem_Q216": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Summing x^0, x^1, x^2 terms of (3 + x)^6·(1 - x) gives 1215.",
+        "hi": "Summing x^0, x^1, x^2 terms of (3 + x)^6·(1 - x) देता है 1215."
+      },
+      "steps": {
+        "en": [
+          "Summing x^0, x^1, x^2 terms of (3 + x)^6·(1 - x) gives 1215."
+        ],
+        "hi": [
+          "Summing x^0, x^1, x^2 terms of (3 + x)^6·(1 - x) देता है 1215."
+        ]
+      }
+    },
+    "maths-binomial-theorem_Q217": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Setting x=0 in (2 + 1x^2)^7 + (2 - 1x^2)^7 yields constant term 256.",
+        "hi": "रखने पर x=0 in (2 + 1x^2)^7 + (2 - 1x^2)^7 अचर पद प्राप्त होता है 256."
+      },
+      "steps": {
+        "en": [
+          "Setting x=0 in (2 + 1x^2)^7 + (2 - 1x^2)^7 yields constant term 256."
+        ],
+        "hi": [
+          "रखने पर x=0 in (2 + 1x^2)^7 + (2 - 1x^2)^7 अचर पद प्राप्त होता है 256."
+        ]
+      }
+    },
+    "maths-binomial-theorem_Q218": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Extracting the x^1 term from (3 + 2x^2)^5 + (3 - 2x^2)^5 gives 0.",
+        "hi": "Extracting the x^1 term from (3 + 2x^2)^5 + (3 - 2x^2)^5 देता है 0."
+      },
+      "steps": {
+        "en": [
+          "Extracting the x^1 term from (3 + 2x^2)^5 + (3 - 2x^2)^5 gives 0."
+        ],
+        "hi": [
+          "Extracting the x^1 term from (3 + 2x^2)^5 + (3 - 2x^2)^5 देता है 0."
+        ]
+      }
+    },
+    "maths-binomial-theorem_Q219": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Collecting x^2 terms in (4 + 3x^2)^7 + (4 - 3x^2)^7 yields 0.",
+        "hi": "Collecting x^2 terms in (4 + 3x^2)^7 + (4 - 3x^2)^7 प्राप्त होता है 0."
+      },
+      "steps": {
+        "en": [
+          "Collecting x^2 terms in (4 + 3x^2)^7 + (4 - 3x^2)^7 yields 0."
+        ],
+        "hi": [
+          "Collecting x^2 terms in (4 + 3x^2)^7 + (4 - 3x^2)^7 प्राप्त होता है 0."
+        ]
+      }
+    },
+    "maths-binomial-theorem_Q220": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Evaluating (2 + 1x^2)^5 + (2 - 1x^2)^5 at x=1 gives 244.",
+        "hi": "मूल्यांकन करने पर (2 + 1x^2)^5 + (2 - 1x^2)^5 x=1 देता है 244."
+      },
+      "steps": {
+        "en": [
+          "Evaluating (2 + 1x^2)^5 + (2 - 1x^2)^5 at x=1 gives 244."
+        ],
+        "hi": [
+          "मूल्यांकन करने पर (2 + 1x^2)^5 + (2 - 1x^2)^5 x=1 देता है 244."
+        ]
+      }
+    },
+    "maths-binomial-theorem_Q221": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Using [f(1)+f(-1)]/2 on (4 + 3x^2)^5 + (4 - 3x^2)^5 gives 16808.",
+        "hi": "उपयोग करने पर [f(1)+f(-1)]/2 on (4 + 3x^2)^5 + (4 - 3x^2)^5 देता है 16808."
+      },
+      "steps": {
+        "en": [
+          "Using [f(1)+f(-1)]/2 on (4 + 3x^2)^5 + (4 - 3x^2)^5 gives 16808."
+        ],
+        "hi": [
+          "उपयोग करने पर [f(1)+f(-1)]/2 on (4 + 3x^2)^5 + (4 - 3x^2)^5 देता है 16808."
+        ]
+      }
+    },
+    "maths-binomial-theorem_Q222": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Using [f(1)-f(-1)]/2 on (2 + 1x^2)^7 + (2 - 1x^2)^7 gives 0.",
+        "hi": "उपयोग करने पर [f(1)-f(-1)]/2 on (2 + 1x^2)^7 + (2 - 1x^2)^7 देता है 0."
+      },
+      "steps": {
+        "en": [
+          "Using [f(1)-f(-1)]/2 on (2 + 1x^2)^7 + (2 - 1x^2)^7 gives 0."
+        ],
+        "hi": [
+          "उपयोग करने पर [f(1)-f(-1)]/2 on (2 + 1x^2)^7 + (2 - 1x^2)^7 देता है 0."
+        ]
+      }
+    },
+    "maths-binomial-theorem_Q223": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Adding constant and linear terms of (3 + 2x^2)^5 + (3 - 2x^2)^5 gives 486.",
+        "hi": "Adding constant and linear terms of (3 + 2x^2)^5 + (3 - 2x^2)^5 देता है 486."
+      },
+      "steps": {
+        "en": [
+          "Adding constant and linear terms of (3 + 2x^2)^5 + (3 - 2x^2)^5 gives 486."
+        ],
+        "hi": [
+          "Adding constant and linear terms of (3 + 2x^2)^5 + (3 - 2x^2)^5 देता है 486."
+        ]
+      }
+    },
+    "maths-binomial-theorem_Q224": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Summing x^0, x^1, x^2 terms of (4 + 3x^2)^7 + (4 - 3x^2)^7 gives 32768.",
+        "hi": "Summing x^0, x^1, x^2 terms of (4 + 3x^2)^7 + (4 - 3x^2)^7 देता है 32768."
+      },
+      "steps": {
+        "en": [
+          "Summing x^0, x^1, x^2 terms of (4 + 3x^2)^7 + (4 - 3x^2)^7 gives 32768."
+        ],
+        "hi": [
+          "Summing x^0, x^1, x^2 terms of (4 + 3x^2)^7 + (4 - 3x^2)^7 देता है 32768."
+        ]
+      }
+    },
+    "maths-binomial-theorem_Q225": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Setting x=0 in (1 + 3x)^4 + (1 + 3x^2)^4 yields constant term 2.",
+        "hi": "रखने पर x=0 in (1 + 3x)^4 + (1 + 3x^2)^4 अचर पद प्राप्त होता है 2."
+      },
+      "steps": {
+        "en": [
+          "Setting x=0 in (1 + 3x)^4 + (1 + 3x^2)^4 yields constant term 2."
+        ],
+        "hi": [
+          "रखने पर x=0 in (1 + 3x)^4 + (1 + 3x^2)^4 अचर पद प्राप्त होता है 2."
+        ]
+      }
+    },
+    "maths-binomial-theorem_Q226": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Let I = (2+√3)^2 + (2−√3)^2. Odd powers of √3 cancel, so I = 14 is an exact integer. Since 0 < (2−√3)^2 < 1, ⌊(2+√3)^2⌋ = 14 − 1 = 13.",
+        "hi": "(2+√3)^2 + (2−√3)^2 = 14 एक पूर्णांक है और 0 < (2−√3)^2 < 1, अतः महत्तम पूर्णांक = 14 − 1 = 13।"
+      },
+      "steps": {
+        "en": [
+          "Add conjugate (2−√3)^n to cancel all √3 terms.",
+          "Sum = 14 and 0 < (2−√3)^2 < 1 ⇒ floor = 13."
+        ],
+        "hi": [
+          "संयुग्मी (2−√3)^n जोड़ें।",
+          "महत्तम पूर्णांक = 13।"
+        ]
+      }
+    },
+    "maths-binomial-theorem_Q227": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Integrate (1 − x)^9 = ∑ (−1)^k C(9, k) x^k from 0 to 1: ∫₀¹ (1−x)^9 dx = 1/(9+1) = 1/10.",
+        "hi": "(1 − x)^9 का 0 से 1 तक समाकलन करने पर मान 1/(9+1) = 1/10 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Integrate (1−x)^n from x = 0 to x = 1.",
+          "Result = 1/(9+1) = 1/10."
+        ],
+        "hi": [
+          "(1−x)^n का [0, 1] पर समाकलन करें।",
+          "मान = 1/10।"
+        ]
+      }
+    },
+    "maths-binomial-theorem_Q228": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Extracting the x^1 term from (1 + 4x)^6 + (1 + 1x^2)^6 gives 24.",
+        "hi": "Extracting the x^1 term from (1 + 4x)^6 + (1 + 1x^2)^6 देता है 24."
+      },
+      "steps": {
+        "en": [
+          "Extracting the x^1 term from (1 + 4x)^6 + (1 + 1x^2)^6 gives 24."
+        ],
+        "hi": [
+          "Extracting the x^1 term from (1 + 4x)^6 + (1 + 1x^2)^6 देता है 24."
+        ]
+      }
+    },
+    "maths-binomial-theorem_Q229": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Evaluating (1 + 3x)^6 + (1 + 3x^2)^6 at x=1 gives 8192.",
+        "hi": "मूल्यांकन करने पर (1 + 3x)^6 + (1 + 3x^2)^6 x=1 देता है 8192."
+      },
+      "steps": {
+        "en": [
+          "Evaluating (1 + 3x)^6 + (1 + 3x^2)^6 at x=1 gives 8192."
+        ],
+        "hi": [
+          "मूल्यांकन करने पर (1 + 3x)^6 + (1 + 3x^2)^6 x=1 देता है 8192."
+        ]
+      }
+    },
+    "maths-binomial-theorem_Q230": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Using [f(1)+f(-1)]/2 on (1 + 2x)^6 + (1 + 2x^2)^6 gives 1094.",
+        "hi": "उपयोग करने पर [f(1)+f(-1)]/2 on (1 + 2x)^6 + (1 + 2x^2)^6 देता है 1094."
+      },
+      "steps": {
+        "en": [
+          "Using [f(1)+f(-1)]/2 on (1 + 2x)^6 + (1 + 2x^2)^6 gives 1094."
+        ],
+        "hi": [
+          "उपयोग करने पर [f(1)+f(-1)]/2 on (1 + 2x)^6 + (1 + 2x^2)^6 देता है 1094."
+        ]
+      }
+    },
+    "maths-binomial-theorem_Q231": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Using [f(1)-f(-1)]/2 on (1 + 3x)^4 + (1 + 3x^2)^4 gives 120.",
+        "hi": "उपयोग करने पर [f(1)-f(-1)]/2 on (1 + 3x)^4 + (1 + 3x^2)^4 देता है 120."
+      },
+      "steps": {
+        "en": [
+          "Using [f(1)-f(-1)]/2 on (1 + 3x)^4 + (1 + 3x^2)^4 gives 120."
+        ],
+        "hi": [
+          "उपयोग करने पर [f(1)-f(-1)]/2 on (1 + 3x)^4 + (1 + 3x^2)^4 देता है 120."
+        ]
+      }
+    },
+    "maths-binomial-theorem_Q232": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Adding constant and linear terms of (1 + 4x)^6 + (1 + 1x^2)^6 gives 26.",
+        "hi": "Adding constant and linear terms of (1 + 4x)^6 + (1 + 1x^2)^6 देता है 26."
+      },
+      "steps": {
+        "en": [
+          "Adding constant and linear terms of (1 + 4x)^6 + (1 + 1x^2)^6 gives 26."
+        ],
+        "hi": [
+          "Adding constant and linear terms of (1 + 4x)^6 + (1 + 1x^2)^6 देता है 26."
+        ]
+      }
+    },
+    "maths-binomial-theorem_Q233": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Summing x^0, x^1, x^2 terms of (1 + 2x)^4 + (1 + 2x^2)^4 gives 42.",
+        "hi": "Summing x^0, x^1, x^2 terms of (1 + 2x)^4 + (1 + 2x^2)^4 देता है 42."
+      },
+      "steps": {
+        "en": [
+          "Summing x^0, x^1, x^2 terms of (1 + 2x)^4 + (1 + 2x^2)^4 gives 42."
+        ],
+        "hi": [
+          "Summing x^0, x^1, x^2 terms of (1 + 2x)^4 + (1 + 2x^2)^4 देता है 42."
+        ]
+      }
+    },
+    "maths-binomial-theorem_Q234": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Setting x=0 in (1 + 4x)^5 - (1 + 2x^2)^5 yields constant term 0.",
+        "hi": "रखने पर x=0 in (1 + 4x)^5 - (1 + 2x^2)^5 अचर पद प्राप्त होता है 0."
+      },
+      "steps": {
+        "en": [
+          "Setting x=0 in (1 + 4x)^5 - (1 + 2x^2)^5 yields constant term 0."
+        ],
+        "hi": [
+          "रखने पर x=0 in (1 + 4x)^5 - (1 + 2x^2)^5 अचर पद प्राप्त होता है 0."
+        ]
+      }
+    },
+    "maths-binomial-theorem_Q235": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Extracting the x^1 term from (1 + 2x)^7 - (1 + 3x^2)^7 gives 14.",
+        "hi": "Extracting the x^1 term from (1 + 2x)^7 - (1 + 3x^2)^7 देता है 14."
+      },
+      "steps": {
+        "en": [
+          "Extracting the x^1 term from (1 + 2x)^7 - (1 + 3x^2)^7 gives 14."
+        ],
+        "hi": [
+          "Extracting the x^1 term from (1 + 2x)^7 - (1 + 3x^2)^7 देता है 14."
+        ]
+      }
+    },
+    "maths-binomial-theorem_Q236": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Collecting x^2 terms in (1 + 3x)^5 - (1 + 1x^2)^5 yields 85.",
+        "hi": "Collecting x^2 terms in (1 + 3x)^5 - (1 + 1x^2)^5 प्राप्त होता है 85."
+      },
+      "steps": {
+        "en": [
+          "Collecting x^2 terms in (1 + 3x)^5 - (1 + 1x^2)^5 yields 85."
+        ],
+        "hi": [
+          "Collecting x^2 terms in (1 + 3x)^5 - (1 + 1x^2)^5 प्राप्त होता है 85."
+        ]
+      }
+    },
+    "maths-binomial-theorem_Q237": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Evaluating (1 + 4x)^7 - (1 + 2x^2)^7 at x=1 gives 75938.",
+        "hi": "मूल्यांकन करने पर (1 + 4x)^7 - (1 + 2x^2)^7 x=1 देता है 75938."
+      },
+      "steps": {
+        "en": [
+          "Evaluating (1 + 4x)^7 - (1 + 2x^2)^7 at x=1 gives 75938."
+        ],
+        "hi": [
+          "मूल्यांकन करने पर (1 + 4x)^7 - (1 + 2x^2)^7 x=1 देता है 75938."
+        ]
+      }
+    },
+    "maths-binomial-theorem_Q238": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Using [f(1)+f(-1)]/2 on (1 + 3x)^7 - (1 + 1x^2)^7 gives 8000.",
+        "hi": "उपयोग करने पर [f(1)+f(-1)]/2 on (1 + 3x)^7 - (1 + 1x^2)^7 देता है 8000."
+      },
+      "steps": {
+        "en": [
+          "Using [f(1)+f(-1)]/2 on (1 + 3x)^7 - (1 + 1x^2)^7 gives 8000."
+        ],
+        "hi": [
+          "उपयोग करने पर [f(1)+f(-1)]/2 on (1 + 3x)^7 - (1 + 1x^2)^7 देता है 8000."
+        ]
+      }
+    },
+    "maths-binomial-theorem_Q239": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Using [f(1)-f(-1)]/2 on (1 + 4x)^5 - (1 + 2x^2)^5 gives 1684.",
+        "hi": "उपयोग करने पर [f(1)-f(-1)]/2 on (1 + 4x)^5 - (1 + 2x^2)^5 देता है 1684."
+      },
+      "steps": {
+        "en": [
+          "Using [f(1)-f(-1)]/2 on (1 + 4x)^5 - (1 + 2x^2)^5 gives 1684."
+        ],
+        "hi": [
+          "उपयोग करने पर [f(1)-f(-1)]/2 on (1 + 4x)^5 - (1 + 2x^2)^5 देता है 1684."
+        ]
+      }
+    },
+    "maths-binomial-theorem_Q240": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Adding constant and linear terms of (1 + 2x)^7 - (1 + 3x^2)^7 gives 14.",
+        "hi": "Adding constant and linear terms of (1 + 2x)^7 - (1 + 3x^2)^7 देता है 14."
+      },
+      "steps": {
+        "en": [
+          "Adding constant and linear terms of (1 + 2x)^7 - (1 + 3x^2)^7 gives 14."
+        ],
+        "hi": [
+          "Adding constant and linear terms of (1 + 2x)^7 - (1 + 3x^2)^7 देता है 14."
+        ]
+      }
+    },
+    "maths-binomial-theorem_Q241": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Evaluating (3 + 2x^5)^6 at x=-1 gives 1.",
+        "hi": "मूल्यांकन करने पर (3 + 2x^5)^6 x=-1 देता है 1."
+      },
+      "steps": {
+        "en": [
+          "Evaluating (3 + 2x^5)^6 at x=-1 gives 1."
+        ],
+        "hi": [
+          "मूल्यांकन करने पर (3 + 2x^5)^6 x=-1 देता है 1."
+        ]
+      }
+    },
+    "maths-binomial-theorem_Q242": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Using [f(1)-f(-1)]/2 on (2 + 1x^5)^6 gives 364.",
+        "hi": "उपयोग करने पर [f(1)-f(-1)]/2 on (2 + 1x^5)^6 देता है 364."
+      },
+      "steps": {
+        "en": [
+          "Using [f(1)-f(-1)]/2 on (2 + 1x^5)^6 gives 364."
+        ],
+        "hi": [
+          "उपयोग करने पर [f(1)-f(-1)]/2 on (2 + 1x^5)^6 देता है 364."
+        ]
+      }
+    },
+    "maths-binomial-theorem_Q243": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Substituting x=2 into (2 + 1x^5)^4 yields 1336336.",
+        "hi": "Substituting x=2 into (2 + 1x^5)^4 प्राप्त होता है 1336336."
+      },
+      "steps": {
+        "en": [
+          "Substituting x=2 into (2 + 1x^5)^4 yields 1336336."
+        ],
+        "hi": [
+          "Substituting x=2 into (2 + 1x^5)^4 प्राप्त होता है 1336336."
+        ]
+      }
+    },
+    "maths-binomial-theorem_Q244": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Setting x=0 in x^4·(3 + 3x)^7 yields constant term 0.",
+        "hi": "रखने पर x=0 in x^4·(3 + 3x)^7 अचर पद प्राप्त होता है 0."
+      },
+      "steps": {
+        "en": [
+          "Setting x=0 in x^4·(3 + 3x)^7 yields constant term 0."
+        ],
+        "hi": [
+          "रखने पर x=0 in x^4·(3 + 3x)^7 अचर पद प्राप्त होता है 0."
+        ]
+      }
+    },
+    "maths-binomial-theorem_Q245": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Extracting the x^1 term from x^4·(4 + 1x)^5 gives 0.",
+        "hi": "Extracting the x^1 term from x^4·(4 + 1x)^5 देता है 0."
+      },
+      "steps": {
+        "en": [
+          "Extracting the x^1 term from x^4·(4 + 1x)^5 gives 0."
+        ],
+        "hi": [
+          "Extracting the x^1 term from x^4·(4 + 1x)^5 देता है 0."
+        ]
+      }
+    },
+    "maths-binomial-theorem_Q246": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Collecting x^2 terms in x^4·(2 + 2x)^7 yields 0.",
+        "hi": "Collecting x^2 terms in x^4·(2 + 2x)^7 प्राप्त होता है 0."
+      },
+      "steps": {
+        "en": [
+          "Collecting x^2 terms in x^4·(2 + 2x)^7 yields 0."
+        ],
+        "hi": [
+          "Collecting x^2 terms in x^4·(2 + 2x)^7 प्राप्त होता है 0."
+        ]
+      }
+    },
+    "maths-binomial-theorem_Q247": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Evaluating x^4·(3 + 3x)^5 at x=1 gives 7776.",
+        "hi": "मूल्यांकन करने पर x^4·(3 + 3x)^5 x=1 देता है 7776."
+      },
+      "steps": {
+        "en": [
+          "Evaluating x^4·(3 + 3x)^5 at x=1 gives 7776."
+        ],
+        "hi": [
+          "मूल्यांकन करने पर x^4·(3 + 3x)^5 x=1 देता है 7776."
+        ]
+      }
+    },
+    "maths-binomial-theorem_Q248": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Using [f(1)+f(-1)]/2 on x^4·(2 + 2x)^5 gives 512.",
+        "hi": "उपयोग करने पर [f(1)+f(-1)]/2 on x^4·(2 + 2x)^5 देता है 512."
+      },
+      "steps": {
+        "en": [
+          "Using [f(1)+f(-1)]/2 on x^4·(2 + 2x)^5 gives 512."
+        ],
+        "hi": [
+          "उपयोग करने पर [f(1)+f(-1)]/2 on x^4·(2 + 2x)^5 देता है 512."
+        ]
+      }
+    },
+    "maths-binomial-theorem_Q249": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Using [f(1)-f(-1)]/2 on x^4·(3 + 3x)^7 gives 139968.",
+        "hi": "उपयोग करने पर [f(1)-f(-1)]/2 on x^4·(3 + 3x)^7 देता है 139968."
+      },
+      "steps": {
+        "en": [
+          "Using [f(1)-f(-1)]/2 on x^4·(3 + 3x)^7 gives 139968."
+        ],
+        "hi": [
+          "उपयोग करने पर [f(1)-f(-1)]/2 on x^4·(3 + 3x)^7 देता है 139968."
+        ]
+      }
+    },
+    "maths-binomial-theorem_Q250": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Adding constant and linear terms of x^4·(4 + 1x)^5 gives 0.",
+        "hi": "Adding constant and linear terms of x^4·(4 + 1x)^5 देता है 0."
+      },
+      "steps": {
+        "en": [
+          "Adding constant and linear terms of x^4·(4 + 1x)^5 gives 0."
+        ],
+        "hi": [
+          "Adding constant and linear terms of x^4·(4 + 1x)^5 देता है 0."
+        ]
+      }
+    },
+    "maths-binomial-theorem_Q251": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Summing x^0, x^1, x^2 terms of x^4·(2 + 2x)^7 gives 0.",
+        "hi": "Summing x^0, x^1, x^2 terms of x^4·(2 + 2x)^7 देता है 0."
+      },
+      "steps": {
+        "en": [
+          "Summing x^0, x^1, x^2 terms of x^4·(2 + 2x)^7 gives 0."
+        ],
+        "hi": [
+          "Summing x^0, x^1, x^2 terms of x^4·(2 + 2x)^7 देता है 0."
+        ]
+      }
+    },
+    "maths-binomial-theorem_Q252": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Setting x=0 in (1 + 4x)^3·(1 + 2x)^4 yields constant term 1.",
+        "hi": "रखने पर x=0 in (1 + 4x)^3·(1 + 2x)^4 अचर पद प्राप्त होता है 1."
+      },
+      "steps": {
+        "en": [
+          "Setting x=0 in (1 + 4x)^3·(1 + 2x)^4 yields constant term 1."
+        ],
+        "hi": [
+          "रखने पर x=0 in (1 + 4x)^3·(1 + 2x)^4 अचर पद प्राप्त होता है 1."
+        ]
+      }
+    },
+    "maths-binomial-theorem_Q253": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Extracting the x^1 term from (1 + 2x)^3·(1 + 3x)^6 gives 24.",
+        "hi": "Extracting the x^1 term from (1 + 2x)^3·(1 + 3x)^6 देता है 24."
+      },
+      "steps": {
+        "en": [
+          "Extracting the x^1 term from (1 + 2x)^3·(1 + 3x)^6 gives 24."
+        ],
+        "hi": [
+          "Extracting the x^1 term from (1 + 2x)^3·(1 + 3x)^6 देता है 24."
+        ]
+      }
+    },
+    "maths-binomial-theorem_Q254": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Collecting x^2 terms in (1 + 3x)^3·(1 + 1x)^4 yields 69.",
+        "hi": "Collecting x^2 terms in (1 + 3x)^3·(1 + 1x)^4 प्राप्त होता है 69."
+      },
+      "steps": {
+        "en": [
+          "Collecting x^2 terms in (1 + 3x)^3·(1 + 1x)^4 yields 69."
+        ],
+        "hi": [
+          "Collecting x^2 terms in (1 + 3x)^3·(1 + 1x)^4 प्राप्त होता है 69."
+        ]
+      }
+    },
+    "maths-binomial-theorem_Q255": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Evaluating (1 + 4x)^3·(1 + 2x)^6 at x=1 gives 91125.",
+        "hi": "मूल्यांकन करने पर (1 + 4x)^3·(1 + 2x)^6 x=1 देता है 91125."
+      },
+      "steps": {
+        "en": [
+          "Evaluating (1 + 4x)^3·(1 + 2x)^6 at x=1 gives 91125."
+        ],
+        "hi": [
+          "मूल्यांकन करने पर (1 + 4x)^3·(1 + 2x)^6 x=1 देता है 91125."
+        ]
+      }
+    },
+    "maths-binomial-theorem_Q256": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Using [f(1)+f(-1)]/2 on (1 + 3x)^3·(1 + 1x)^6 gives 2048.",
+        "hi": "उपयोग करने पर [f(1)+f(-1)]/2 on (1 + 3x)^3·(1 + 1x)^6 देता है 2048."
+      },
+      "steps": {
+        "en": [
+          "Using [f(1)+f(-1)]/2 on (1 + 3x)^3·(1 + 1x)^6 gives 2048."
+        ],
+        "hi": [
+          "उपयोग करने पर [f(1)+f(-1)]/2 on (1 + 3x)^3·(1 + 1x)^6 देता है 2048."
+        ]
+      }
+    },
+    "maths-binomial-theorem_Q257": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Using [f(1)-f(-1)]/2 on (1 + 4x)^3·(1 + 2x)^4 gives 5076.",
+        "hi": "उपयोग करने पर [f(1)-f(-1)]/2 on (1 + 4x)^3·(1 + 2x)^4 देता है 5076."
+      },
+      "steps": {
+        "en": [
+          "Using [f(1)-f(-1)]/2 on (1 + 4x)^3·(1 + 2x)^4 gives 5076."
+        ],
+        "hi": [
+          "उपयोग करने पर [f(1)-f(-1)]/2 on (1 + 4x)^3·(1 + 2x)^4 देता है 5076."
+        ]
+      }
+    },
+    "maths-binomial-theorem_Q258": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Adding constant and linear terms of (1 + 2x)^3·(1 + 3x)^6 gives 25.",
+        "hi": "Adding constant and linear terms of (1 + 2x)^3·(1 + 3x)^6 देता है 25."
+      },
+      "steps": {
+        "en": [
+          "Adding constant and linear terms of (1 + 2x)^3·(1 + 3x)^6 gives 25."
+        ],
+        "hi": [
+          "Adding constant and linear terms of (1 + 2x)^3·(1 + 3x)^6 देता है 25."
+        ]
+      }
+    },
+    "maths-binomial-theorem_Q259": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Summing x^0, x^1, x^2 terms of (1 + 3x)^3·(1 + 1x)^4 gives 83.",
+        "hi": "Summing x^0, x^1, x^2 terms of (1 + 3x)^3·(1 + 1x)^4 देता है 83."
+      },
+      "steps": {
+        "en": [
+          "Summing x^0, x^1, x^2 terms of (1 + 3x)^3·(1 + 1x)^4 gives 83."
+        ],
+        "hi": [
+          "Summing x^0, x^1, x^2 terms of (1 + 3x)^3·(1 + 1x)^4 देता है 83."
+        ]
+      }
+    },
+    "maths-binomial-theorem_Q260": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Setting x=0 in (2 - 1x)^5 + (1 - 2x)^5 yields constant term 33.",
+        "hi": "रखने पर x=0 in (2 - 1x)^5 + (1 - 2x)^5 अचर पद प्राप्त होता है 33."
+      },
+      "steps": {
+        "en": [
+          "Setting x=0 in (2 - 1x)^5 + (1 - 2x)^5 yields constant term 33."
+        ],
+        "hi": [
+          "रखने पर x=0 in (2 - 1x)^5 + (1 - 2x)^5 अचर पद प्राप्त होता है 33."
+        ]
+      }
+    },
+    "maths-binomial-theorem_Q261": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Extracting the x^1 term from (3 - 2x)^7 + (2 - 3x)^7 gives -11550.",
+        "hi": "Extracting the x^1 term from (3 - 2x)^7 + (2 - 3x)^7 देता है -11550."
+      },
+      "steps": {
+        "en": [
+          "Extracting the x^1 term from (3 - 2x)^7 + (2 - 3x)^7 gives -11550."
+        ],
+        "hi": [
+          "Extracting the x^1 term from (3 - 2x)^7 + (2 - 3x)^7 देता है -11550."
+        ]
+      }
+    },
+    "maths-binomial-theorem_Q262": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Collecting x^2 terms in (4 - 3x)^5 + (3 - 4x)^5 yields 10080.",
+        "hi": "Collecting x^2 terms in (4 - 3x)^5 + (3 - 4x)^5 प्राप्त होता है 10080."
+      },
+      "steps": {
+        "en": [
+          "Collecting x^2 terms in (4 - 3x)^5 + (3 - 4x)^5 yields 10080."
+        ],
+        "hi": [
+          "Collecting x^2 terms in (4 - 3x)^5 + (3 - 4x)^5 प्राप्त होता है 10080."
+        ]
+      }
+    },
+    "maths-binomial-theorem_Q263": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Evaluating (2 - 1x)^7 + (1 - 2x)^7 at x=1 gives 0.",
+        "hi": "मूल्यांकन करने पर (2 - 1x)^7 + (1 - 2x)^7 x=1 देता है 0."
+      },
+      "steps": {
+        "en": [
+          "Evaluating (2 - 1x)^7 + (1 - 2x)^7 at x=1 gives 0."
+        ],
+        "hi": [
+          "मूल्यांकन करने पर (2 - 1x)^7 + (1 - 2x)^7 x=1 देता है 0."
+        ]
+      }
+    },
+    "maths-binomial-theorem_Q264": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Using [f(1)+f(-1)]/2 on (4 - 3x)^7 + (3 - 4x)^7 gives 823543.",
+        "hi": "उपयोग करने पर [f(1)+f(-1)]/2 on (4 - 3x)^7 + (3 - 4x)^7 देता है 823543."
+      },
+      "steps": {
+        "en": [
+          "Using [f(1)+f(-1)]/2 on (4 - 3x)^7 + (3 - 4x)^7 gives 823543."
+        ],
+        "hi": [
+          "उपयोग करने पर [f(1)+f(-1)]/2 on (4 - 3x)^7 + (3 - 4x)^7 देता है 823543."
+        ]
+      }
+    },
+    "maths-binomial-theorem_Q265": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Using [f(1)-f(-1)]/2 on (2 - 1x)^5 + (1 - 2x)^5 gives -243.",
+        "hi": "उपयोग करने पर [f(1)-f(-1)]/2 on (2 - 1x)^5 + (1 - 2x)^5 देता है -243."
+      },
+      "steps": {
+        "en": [
+          "Using [f(1)-f(-1)]/2 on (2 - 1x)^5 + (1 - 2x)^5 gives -243."
+        ],
+        "hi": [
+          "उपयोग करने पर [f(1)-f(-1)]/2 on (2 - 1x)^5 + (1 - 2x)^5 देता है -243."
+        ]
+      }
+    },
+    "maths-binomial-theorem_Q266": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Adding constant and linear terms of (3 - 2x)^7 + (2 - 3x)^7 gives -9235.",
+        "hi": "Adding constant and linear terms of (3 - 2x)^7 + (2 - 3x)^7 देता है -9235."
+      },
+      "steps": {
+        "en": [
+          "Adding constant and linear terms of (3 - 2x)^7 + (2 - 3x)^7 gives -9235."
+        ],
+        "hi": [
+          "Adding constant and linear terms of (3 - 2x)^7 + (2 - 3x)^7 देता है -9235."
+        ]
+      }
+    },
+    "maths-binomial-theorem_Q267": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Setting x=0 in (1 + 3x)^6 + (1 + 3x)^6 + 1 yields constant term 3.",
+        "hi": "रखने पर x=0 in (1 + 3x)^6 + (1 + 3x)^6 + 1 अचर पद प्राप्त होता है 3."
+      },
+      "steps": {
+        "en": [
+          "Setting x=0 in (1 + 3x)^6 + (1 + 3x)^6 + 1 yields constant term 3."
+        ],
+        "hi": [
+          "रखने पर x=0 in (1 + 3x)^6 + (1 + 3x)^6 + 1 अचर पद प्राप्त होता है 3."
+        ]
+      }
+    },
+    "maths-binomial-theorem_Q268": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Extracting the x^1 term from (1 + 4x)^4 + (1 + 1x)^4 + 1 gives 20.",
+        "hi": "Extracting the x^1 term from (1 + 4x)^4 + (1 + 1x)^4 + 1 देता है 20."
+      },
+      "steps": {
+        "en": [
+          "Extracting the x^1 term from (1 + 4x)^4 + (1 + 1x)^4 + 1 gives 20."
+        ],
+        "hi": [
+          "Extracting the x^1 term from (1 + 4x)^4 + (1 + 1x)^4 + 1 देता है 20."
+        ]
+      }
+    },
+    "maths-binomial-theorem_Q269": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Collecting x^2 terms in (1 + 2x)^6 + (1 + 2x)^6 + 1 yields 120.",
+        "hi": "Collecting x^2 terms in (1 + 2x)^6 + (1 + 2x)^6 + 1 प्राप्त होता है 120."
+      },
+      "steps": {
+        "en": [
+          "Collecting x^2 terms in (1 + 2x)^6 + (1 + 2x)^6 + 1 yields 120."
+        ],
+        "hi": [
+          "Collecting x^2 terms in (1 + 2x)^6 + (1 + 2x)^6 + 1 प्राप्त होता है 120."
+        ]
+      }
+    },
+    "maths-binomial-theorem_Q270": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Evaluating (1 + 3x)^4 + (1 + 3x)^4 + 1 at x=1 gives 513.",
+        "hi": "मूल्यांकन करने पर (1 + 3x)^4 + (1 + 3x)^4 + 1 x=1 देता है 513."
+      },
+      "steps": {
+        "en": [
+          "Evaluating (1 + 3x)^4 + (1 + 3x)^4 + 1 at x=1 gives 513."
+        ],
+        "hi": [
+          "मूल्यांकन करने पर (1 + 3x)^4 + (1 + 3x)^4 + 1 x=1 देता है 513."
+        ]
+      }
+    },
+    "maths-binomial-theorem_Q271": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Using [f(1)+f(-1)]/2 on (1 + 2x)^4 + (1 + 2x)^4 + 1 gives 83.",
+        "hi": "उपयोग करने पर [f(1)+f(-1)]/2 on (1 + 2x)^4 + (1 + 2x)^4 + 1 देता है 83."
+      },
+      "steps": {
+        "en": [
+          "Using [f(1)+f(-1)]/2 on (1 + 2x)^4 + (1 + 2x)^4 + 1 gives 83."
+        ],
+        "hi": [
+          "उपयोग करने पर [f(1)+f(-1)]/2 on (1 + 2x)^4 + (1 + 2x)^4 + 1 देता है 83."
+        ]
+      }
+    },
+    "maths-binomial-theorem_Q272": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Using [f(1)-f(-1)]/2 on (1 + 3x)^6 + (1 + 3x)^6 + 1 gives 4032.",
+        "hi": "उपयोग करने पर [f(1)-f(-1)]/2 on (1 + 3x)^6 + (1 + 3x)^6 + 1 देता है 4032."
+      },
+      "steps": {
+        "en": [
+          "Using [f(1)-f(-1)]/2 on (1 + 3x)^6 + (1 + 3x)^6 + 1 gives 4032."
+        ],
+        "hi": [
+          "उपयोग करने पर [f(1)-f(-1)]/2 on (1 + 3x)^6 + (1 + 3x)^6 + 1 देता है 4032."
+        ]
+      }
+    },
+    "maths-binomial-theorem_Q273": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Adding constant and linear terms of (1 + 4x)^4 + (1 + 1x)^4 + 1 gives 23.",
+        "hi": "Adding constant and linear terms of (1 + 4x)^4 + (1 + 1x)^4 + 1 देता है 23."
+      },
+      "steps": {
+        "en": [
+          "Adding constant and linear terms of (1 + 4x)^4 + (1 + 1x)^4 + 1 gives 23."
+        ],
+        "hi": [
+          "Adding constant and linear terms of (1 + 4x)^4 + (1 + 1x)^4 + 1 देता है 23."
+        ]
+      }
+    },
+    "maths-binomial-theorem_Q274": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Summing x^0, x^1, x^2 terms of (1 + 2x)^6 + (1 + 2x)^6 + 1 gives 147.",
+        "hi": "Summing x^0, x^1, x^2 terms of (1 + 2x)^6 + (1 + 2x)^6 + 1 देता है 147."
+      },
+      "steps": {
+        "en": [
+          "Summing x^0, x^1, x^2 terms of (1 + 2x)^6 + (1 + 2x)^6 + 1 gives 147."
+        ],
+        "hi": [
+          "Summing x^0, x^1, x^2 terms of (1 + 2x)^6 + (1 + 2x)^6 + 1 देता है 147."
+        ]
+      }
+    },
+    "maths-binomial-theorem_Q275": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Setting x=0 in (4x + 2x^2)^7 yields constant term 0.",
+        "hi": "रखने पर x=0 in (4x + 2x^2)^7 अचर पद प्राप्त होता है 0."
+      },
+      "steps": {
+        "en": [
+          "Setting x=0 in (4x + 2x^2)^7 yields constant term 0."
+        ],
+        "hi": [
+          "रखने पर x=0 in (4x + 2x^2)^7 अचर पद प्राप्त होता है 0."
+        ]
+      }
+    },
+    "maths-binomial-theorem_Q276": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Extracting the x^1 term from (2x + 3x^2)^5 gives 0.",
+        "hi": "Extracting the x^1 term from (2x + 3x^2)^5 देता है 0."
+      },
+      "steps": {
+        "en": [
+          "Extracting the x^1 term from (2x + 3x^2)^5 gives 0."
+        ],
+        "hi": [
+          "Extracting the x^1 term from (2x + 3x^2)^5 देता है 0."
+        ]
+      }
+    },
+    "maths-binomial-theorem_Q277": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Collecting x^2 terms in (3x + 1x^2)^7 yields 0.",
+        "hi": "Collecting x^2 terms in (3x + 1x^2)^7 प्राप्त होता है 0."
+      },
+      "steps": {
+        "en": [
+          "Collecting x^2 terms in (3x + 1x^2)^7 yields 0."
+        ],
+        "hi": [
+          "Collecting x^2 terms in (3x + 1x^2)^7 प्राप्त होता है 0."
+        ]
+      }
+    },
+    "maths-binomial-theorem_Q278": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Evaluating (4x + 2x^2)^5 at x=1 gives 7776.",
+        "hi": "मूल्यांकन करने पर (4x + 2x^2)^5 x=1 देता है 7776."
+      },
+      "steps": {
+        "en": [
+          "Evaluating (4x + 2x^2)^5 at x=1 gives 7776."
+        ],
+        "hi": [
+          "मूल्यांकन करने पर (4x + 2x^2)^5 x=1 देता है 7776."
+        ]
+      }
+    },
+    "maths-binomial-theorem_Q279": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Using [f(1)+f(-1)]/2 on (3x + 1x^2)^5 gives 496.",
+        "hi": "उपयोग करने पर [f(1)+f(-1)]/2 on (3x + 1x^2)^5 देता है 496."
+      },
+      "steps": {
+        "en": [
+          "Using [f(1)+f(-1)]/2 on (3x + 1x^2)^5 gives 496."
+        ],
+        "hi": [
+          "उपयोग करने पर [f(1)+f(-1)]/2 on (3x + 1x^2)^5 देता है 496."
+        ]
+      }
+    },
+    "maths-binomial-theorem_Q280": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Using [f(1)-f(-1)]/2 on (4x + 2x^2)^7 gives 140032.",
+        "hi": "उपयोग करने पर [f(1)-f(-1)]/2 on (4x + 2x^2)^7 देता है 140032."
+      },
+      "steps": {
+        "en": [
+          "Using [f(1)-f(-1)]/2 on (4x + 2x^2)^7 gives 140032."
+        ],
+        "hi": [
+          "उपयोग करने पर [f(1)-f(-1)]/2 on (4x + 2x^2)^7 देता है 140032."
+        ]
+      }
+    },
+    "maths-binomial-theorem_Q281": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Adding constant and linear terms of (2x + 3x^2)^5 gives 0.",
+        "hi": "Adding constant and linear terms of (2x + 3x^2)^5 देता है 0."
+      },
+      "steps": {
+        "en": [
+          "Adding constant and linear terms of (2x + 3x^2)^5 gives 0."
+        ],
+        "hi": [
+          "Adding constant and linear terms of (2x + 3x^2)^5 देता है 0."
+        ]
+      }
+    },
+    "maths-binomial-theorem_Q282": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Setting x=0 in (2 + 1x + x^3)^4 yields constant term 16.",
+        "hi": "रखने पर x=0 in (2 + 1x + x^3)^4 अचर पद प्राप्त होता है 16."
+      },
+      "steps": {
+        "en": [
+          "Setting x=0 in (2 + 1x + x^3)^4 yields constant term 16."
+        ],
+        "hi": [
+          "रखने पर x=0 in (2 + 1x + x^3)^4 अचर पद प्राप्त होता है 16."
+        ]
+      }
+    },
+    "maths-binomial-theorem_Q283": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Extracting the x^1 term from (3 + 2x + x^3)^6 gives 2916.",
+        "hi": "Extracting the x^1 term from (3 + 2x + x^3)^6 देता है 2916."
+      },
+      "steps": {
+        "en": [
+          "Extracting the x^1 term from (3 + 2x + x^3)^6 gives 2916."
+        ],
+        "hi": [
+          "Extracting the x^1 term from (3 + 2x + x^3)^6 देता है 2916."
+        ]
+      }
+    },
+    "maths-binomial-theorem_Q284": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Collecting x^2 terms in (4 + 3x + x^3)^4 yields 864.",
+        "hi": "Collecting x^2 terms in (4 + 3x + x^3)^4 प्राप्त होता है 864."
+      },
+      "steps": {
+        "en": [
+          "Collecting x^2 terms in (4 + 3x + x^3)^4 yields 864."
+        ],
+        "hi": [
+          "Collecting x^2 terms in (4 + 3x + x^3)^4 प्राप्त होता है 864."
+        ]
+      }
+    },
+    "maths-binomial-theorem_Q285": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Evaluating (2 + 1x + x^3)^6 at x=1 gives 4096.",
+        "hi": "मूल्यांकन करने पर (2 + 1x + x^3)^6 x=1 देता है 4096."
+      },
+      "steps": {
+        "en": [
+          "Evaluating (2 + 1x + x^3)^6 at x=1 gives 4096."
+        ],
+        "hi": [
+          "मूल्यांकन करने पर (2 + 1x + x^3)^6 x=1 देता है 4096."
+        ]
+      }
+    },
+    "maths-binomial-theorem_Q286": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Using [f(1)+f(-1)]/2 on (4 + 3x + x^3)^6 gives 131072.",
+        "hi": "उपयोग करने पर [f(1)+f(-1)]/2 on (4 + 3x + x^3)^6 देता है 131072."
+      },
+      "steps": {
+        "en": [
+          "Using [f(1)+f(-1)]/2 on (4 + 3x + x^3)^6 gives 131072."
+        ],
+        "hi": [
+          "उपयोग करने पर [f(1)+f(-1)]/2 on (4 + 3x + x^3)^6 देता है 131072."
+        ]
+      }
+    },
+    "maths-binomial-theorem_Q287": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Using [f(1)-f(-1)]/2 on (2 + 1x + x^3)^4 gives 128.",
+        "hi": "उपयोग करने पर [f(1)-f(-1)]/2 on (2 + 1x + x^3)^4 देता है 128."
+      },
+      "steps": {
+        "en": [
+          "Using [f(1)-f(-1)]/2 on (2 + 1x + x^3)^4 gives 128."
+        ],
+        "hi": [
+          "उपयोग करने पर [f(1)-f(-1)]/2 on (2 + 1x + x^3)^4 देता है 128."
+        ]
+      }
+    },
+    "maths-binomial-theorem_Q288": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Adding constant and linear terms of (3 + 2x + x^3)^6 gives 3645.",
+        "hi": "Adding constant and linear terms of (3 + 2x + x^3)^6 देता है 3645."
+      },
+      "steps": {
+        "en": [
+          "Adding constant and linear terms of (3 + 2x + x^3)^6 gives 3645."
+        ],
+        "hi": [
+          "Adding constant and linear terms of (3 + 2x + x^3)^6 देता है 3645."
+        ]
+      }
+    },
+    "maths-binomial-theorem_Q289": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Summing x^0, x^1, x^2 terms of (4 + 3x + x^3)^4 gives 1888.",
+        "hi": "Summing x^0, x^1, x^2 terms of (4 + 3x + x^3)^4 देता है 1888."
+      },
+      "steps": {
+        "en": [
+          "Summing x^0, x^1, x^2 terms of (4 + 3x + x^3)^4 gives 1888."
+        ],
+        "hi": [
+          "Summing x^0, x^1, x^2 terms of (4 + 3x + x^3)^4 देता है 1888."
+        ]
+      }
+    },
+    "maths-binomial-theorem_Q290": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Setting x=0 in (3 - 3x + x^3)^5 yields constant term 243.",
+        "hi": "रखने पर x=0 in (3 - 3x + x^3)^5 अचर पद प्राप्त होता है 243."
+      },
+      "steps": {
+        "en": [
+          "Setting x=0 in (3 - 3x + x^3)^5 yields constant term 243."
+        ],
+        "hi": [
+          "रखने पर x=0 in (3 - 3x + x^3)^5 अचर पद प्राप्त होता है 243."
+        ]
+      }
+    },
+    "maths-binomial-theorem_Q291": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Extracting the x^1 term from (4 - 1x + x^3)^7 gives -28672.",
+        "hi": "Extracting the x^1 term from (4 - 1x + x^3)^7 देता है -28672."
+      },
+      "steps": {
+        "en": [
+          "Extracting the x^1 term from (4 - 1x + x^3)^7 gives -28672."
+        ],
+        "hi": [
+          "Extracting the x^1 term from (4 - 1x + x^3)^7 देता है -28672."
+        ]
+      }
+    },
+    "maths-binomial-theorem_Q292": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Collecting x^2 terms in (2 - 2x + x^3)^5 yields 320.",
+        "hi": "Collecting x^2 terms in (2 - 2x + x^3)^5 प्राप्त होता है 320."
+      },
+      "steps": {
+        "en": [
+          "Collecting x^2 terms in (2 - 2x + x^3)^5 yields 320."
+        ],
+        "hi": [
+          "Collecting x^2 terms in (2 - 2x + x^3)^5 प्राप्त होता है 320."
+        ]
+      }
+    },
+    "maths-binomial-theorem_Q293": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Evaluating (3 - 3x + x^3)^7 at x=1 gives 1.",
+        "hi": "मूल्यांकन करने पर (3 - 3x + x^3)^7 x=1 देता है 1."
+      },
+      "steps": {
+        "en": [
+          "Evaluating (3 - 3x + x^3)^7 at x=1 gives 1."
+        ],
+        "hi": [
+          "मूल्यांकन करने पर (3 - 3x + x^3)^7 x=1 देता है 1."
+        ]
+      }
+    },
+    "maths-binomial-theorem_Q294": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Using [f(1)+f(-1)]/2 on (2 - 2x + x^3)^7 gives 1094.",
+        "hi": "उपयोग करने पर [f(1)+f(-1)]/2 on (2 - 2x + x^3)^7 देता है 1094."
+      },
+      "steps": {
+        "en": [
+          "Using [f(1)+f(-1)]/2 on (2 - 2x + x^3)^7 gives 1094."
+        ],
+        "hi": [
+          "उपयोग करने पर [f(1)+f(-1)]/2 on (2 - 2x + x^3)^7 देता है 1094."
+        ]
+      }
+    },
+    "maths-binomial-theorem_Q295": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Using [f(1)-f(-1)]/2 on (3 - 3x + x^3)^5 gives -1562.",
+        "hi": "उपयोग करने पर [f(1)-f(-1)]/2 on (3 - 3x + x^3)^5 देता है -1562."
+      },
+      "steps": {
+        "en": [
+          "Using [f(1)-f(-1)]/2 on (3 - 3x + x^3)^5 gives -1562."
+        ],
+        "hi": [
+          "उपयोग करने पर [f(1)-f(-1)]/2 on (3 - 3x + x^3)^5 देता है -1562."
+        ]
+      }
+    },
+    "maths-binomial-theorem_Q296": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Adding constant and linear terms of (4 - 1x + x^3)^7 gives -12288.",
+        "hi": "Adding constant and linear terms of (4 - 1x + x^3)^7 देता है -12288."
+      },
+      "steps": {
+        "en": [
+          "Adding constant and linear terms of (4 - 1x + x^3)^7 gives -12288."
+        ],
+        "hi": [
+          "Adding constant and linear terms of (4 - 1x + x^3)^7 देता है -12288."
+        ]
+      }
+    },
+    "maths-binomial-theorem_Q297": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Summing x^0, x^1, x^2 terms of (2 - 2x + x^3)^5 gives 192.",
+        "hi": "Summing x^0, x^1, x^2 terms of (2 - 2x + x^3)^5 देता है 192."
+      },
+      "steps": {
+        "en": [
+          "Summing x^0, x^1, x^2 terms of (2 - 2x + x^3)^5 gives 192."
+        ],
+        "hi": [
+          "Summing x^0, x^1, x^2 terms of (2 - 2x + x^3)^5 देता है 192."
+        ]
+      }
+    },
+    "maths-binomial-theorem_Q298": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Setting x=0 in (4x + 1)^6·(1 + 2x) yields constant term 1.",
+        "hi": "रखने पर x=0 in (4x + 1)^6·(1 + 2x) अचर पद प्राप्त होता है 1."
+      },
+      "steps": {
+        "en": [
+          "Setting x=0 in (4x + 1)^6·(1 + 2x) yields constant term 1."
+        ],
+        "hi": [
+          "रखने पर x=0 in (4x + 1)^6·(1 + 2x) अचर पद प्राप्त होता है 1."
+        ]
+      }
+    },
+    "maths-binomial-theorem_Q299": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Extracting the x^1 term from (2x + 1)^4·(1 + 3x) gives 11.",
+        "hi": "Extracting the x^1 term from (2x + 1)^4·(1 + 3x) देता है 11."
+      },
+      "steps": {
+        "en": [
+          "Extracting the x^1 term from (2x + 1)^4·(1 + 3x) gives 11."
+        ],
+        "hi": [
+          "Extracting the x^1 term from (2x + 1)^4·(1 + 3x) देता है 11."
+        ]
+      }
+    },
+    "maths-binomial-theorem_Q300": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Evaluating (4x + 1)^4·(1 + 2x) at x=1 gives 1875.",
+        "hi": "मूल्यांकन करने पर (4x + 1)^4·(1 + 2x) x=1 देता है 1875."
+      },
+      "steps": {
+        "en": [
+          "Evaluating (4x + 1)^4·(1 + 2x) at x=1 gives 1875."
+        ],
+        "hi": [
+          "मूल्यांकन करने पर (4x + 1)^4·(1 + 2x) x=1 देता है 1875."
+        ]
+      }
+    }
+  }
+};
+})(window);

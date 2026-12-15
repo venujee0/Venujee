@@ -7,10 +7,10 @@
   var CH = window.VENU_CHAPTERS_DATA || [];
   var DG = window.VENU_DG || {};
 
-  DG['phys3_vec_i2d'] = window.VENU_I2D_SVG('vec_add');
-  DG['phys3_proj_i2d'] = window.VENU_I2D_SVG('proj_2d');
-  DG['phys3_river_i2d'] = window.VENU_I2D_SVG('river_boat');
-  DG['phys3_circ_i2d'] = window.VENU_I2D_SVG('circ_2d');
+  DG['phys3_vec_i2d'] = '<div class="i2d" data-i2d="vec_add"></div>';
+  DG['phys3_proj_i2d'] = '<div class="i2d" data-i2d="proj_2d"></div>';
+  DG['phys3_river_i2d'] = '<div class="i2d" data-i2d="river_boat"></div>';
+  DG['phys3_circ_i2d'] = '<div class="i2d" data-i2d="circ_2d"></div>';
 
   function cleanTitle(str) {
     return String(str || '').replace(/^\d+(?:\.\d+)*\.?\s*/, '').replace(/\s*—\s*अवधारणा$/, '').trim();
@@ -63,7 +63,7 @@
       defHi: '<b>मुख्य प्रकार:</b> समान सदिश, ऋणात्मक सदिश (−A), संरेख (0° या 180°), समतलीय, शून्य सदिश (परिमाण 0), और एकांक सदिश (â = A/|A|, मात्रकहीन)।',
       physEn: 'Any three non-zero vectors whose sum is zero MUST be coplanar, and any two vectors are always coplanar.',
       physHi: 'कोई भी दो सदिश हमेशा समतलीय होते हैं, और यदि तीन सदिशों का योग शून्य हो तो वे तीनों अनिवार्यतः एक ही तल में होते हैं।',
-      fx: [['Unit & Collinear', 'एकांक व संरेख सदिश', 'â = A / |A| ; Parallel: A = λB (λ > 0) ; Antiparallel: λ < 0']],
+      fx: [['Unit & Collinear', 'एकांक व संरेख सदिश', 'â = A / |A| ; Parallel: A = λB (λ > 0) ; Antiparallel: λ &lt; 0']],
       derivEn: 'Dividing vector A by its positive scalar magnitude |A| preserves direction while scaling length to 1: |A/|A|| = |A|/|A| = 1.',
       derivHi: 'सदिश A को उसके धनात्मक परिमाण |A| से भाग देने पर दिशा वही रहती है और परिमाण 1 हो जाता है।',
       rulesEn: 'A unit vector has NO units and NO dimensions—its sole job is to specify direction.',
@@ -134,8 +134,8 @@
       rulesHi: 'तीन बल F₁, F₂, F₃ संतुलन में तभी हो सकते हैं जब किसी भी दो का योग तीसरे से बड़ा या बराबर हो।',
       trickEn: 'Sum of n equal vectors of magnitude F arranged at consecutive angles 2π/n (forming a regular n-gon) is ALWAYS zero!',
       trickHi: 'समबहुभुज की n क्रमिक भुजाओं के अनुदिश समान परिमाण के n सदिशों का योग हमेशा शून्य होता है!',
-      trapEn: 'Checking if forces 2 N, 3 N, 7 N can give zero resultant—since 2 + 3 < 7, they can NEVER give zero resultant!',
-      trapHi: '2 N, 3 N, 7 N का योग शून्य संभव मान लेना; चूँकि 2 + 3 < 7, इनका परिणामी कभी शून्य नहीं हो सकता!',
+      trapEn: 'Checking if forces 2 N, 3 N, 7 N can give zero resultant—since 2 + 3 &lt; 7, they can NEVER give zero resultant!',
+      trapHi: '2 N, 3 N, 7 N का योग शून्य संभव मान लेना; चूँकि 2 + 3 &lt; 7, इनका परिणामी कभी शून्य नहीं हो सकता!',
       qEn: '[JEE Adv / Olympiad] Eleven forces each of magnitude F act at a point toward the 11 vertices of a regular 12-gon (one vertex missing). Find the magnitude of their resultant.',
       qHi: '[JEE Adv / Olympiad] एक सम-द्वादशभुज (12-भुजा) के 11 शीर्षों की ओर एक बिंदु से F परिमाण के 11 बल लग रहे हैं (1 शीर्ष खाली है)। परिणामी बल का परिमाण ज्ञात करें।',
       sEn: 'By symmetry of a regular 12-gon, all 12 forces sum to 0: Σ₁¹¹ F_i + F₁₂ = 0 ⇒ |Σ₁¹¹ F_i| = |−F₁₂| = F (directed opposite to the missing vertex)!',
@@ -279,8 +279,8 @@
       fx: [['Trajectory Forms', 'पथ के दोनों रूप', 'y = x tan θ − gx²/(2u² cos²θ) ; y = x tan θ (1 − x/R)']],
       derivEn: 'x = (u cos θ)t ⇒ t = x/(u cos θ). Substitute into y = (u sin θ)t − ½gt² to get y = x tan θ − gx²/(2u² cos²θ). Factor x tan θ and use R = u² sin 2θ / g to get y = x tan θ (1 − x/R).',
       derivHi: 'x = (u cos θ)t से t = x/(u cos θ) को y = (u sin θ)t − ½gt² में रखने पर पथ समीकरण प्राप्त होता है।',
-      rulesEn: 'At any height y < H_max, solving the quadratic in x gives TWO horizontal positions x₁ and x₂ where x₁ + x₂ = R!',
-      rulesHi: 'किसी ऊँचाई y < H_max पर x के दो मान x₁, x₂ मिलते हैं जहाँ x₁ + x₂ = R होता है!',
+      rulesEn: 'At any height y &lt; H_max, solving the quadratic in x gives TWO horizontal positions x₁ and x₂ where x₁ + x₂ = R!',
+      rulesHi: 'किसी ऊँचाई y &lt; H_max पर x के दो मान x₁, x₂ मिलते हैं जहाँ x₁ + x₂ = R होता है!',
       trickEn: 'If a projectile just clears a wall of height h at distance a and lands at distance b past the wall, then R = a + b and tan θ = h(a + b)/(ab)!',
       trickHi: 'यदि प्रक्षेप्य दीवार (ऊँचाई h, दूरी a) को छूकर b आगे गिरे, तो R = a + b तथा tan θ = h(a + b)/(ab)!',
       trapEn: 'Forgetting cos²θ in the denominator of gx²/(2u² cos²θ).',
@@ -329,7 +329,7 @@
       trapHi: 'तेज़ क्षैतिज वेग से गिरने में अधिक समय लगेगा ऐसा मान लेना—गिरने का समय केवल h पर निर्भर है!',
       qEn: '[JEE Adv] A ball rolls horizontally off the top of a staircase with speed u = 4 m/s. Each step is 0.2 m high and 0.4 m wide. Which step will the ball hit first? (g = 10 m/s²)',
       qHi: '[JEE Adv] एक गेंद 4 m/s की क्षैतिज चाल से सीढ़ियों के शीर्ष से लुढ़कती है। प्रत्येक सीढ़ी 0.2 m ऊँची और 0.4 m चौड़ी है। गेंद सबसे पहले किस सीढ़ी से टकराएगी? (g = 10 m/s²)',
-      sEn: 'To clear n−1 steps horizontally while falling nh vertically: (n−1)b < x(nh) ≤ nb. Here x = u√(2nh/g) = 4√(2n(0.2)/10) = 0.8√n. Set 0.8√n ≤ 0.4n ⇒ n ≥ 4. At n = 4: x = 1.6 m = 4×0.4 m (hits edge of 4th step!).',
+      sEn: 'To clear n−1 steps horizontally while falling nh vertically: (n−1)b &lt; x(nh) ≤ nb. Here x = u√(2nh/g) = 4√(2n(0.2)/10) = 0.8√n. Set 0.8√n ≤ 0.4n ⇒ n ≥ 4. At n = 4: x = 1.6 m = 4×0.4 m (hits edge of 4th step!).',
       sHi: 'nवीं सीढ़ी के लिए x = u√(2nh/g) = 0.8√n ≤ 0.4n ⇒ √n ≥ 2 ⇒ n = 4 (चौथी सीढ़ी के किनारे से टकराएगी)।'
     },
     {
@@ -350,8 +350,8 @@
       trapHi: 'नदी के लंबवत नाव चलाने से सबसे छोटा रास्ता मिलेगा ऐसा मान लेना—इससे समय न्यूनतम होता है, रास्ता नहीं!',
       qEn: '[JEE Adv] A river of width 400 m flows at 5 m/s. A boat has speed 4 m/s in still water. Find the minimum possible downstream drift while crossing the river.',
       qHi: '[JEE Adv] 400 m चौड़ी नदी 5 m/s से बह रही है। शांत जल में नाव की चाल 4 m/s है। नदी पार करते समय न्यूनतम संभव बहाव (drift) ज्ञात करें।',
-      sEn: 'Since v_b (4) < v_r (5), zero drift is impossible. Let boat steer at angle θ upstream from perpendicular: x = (5 − 4 sin θ) · 400/(4 cos θ) = 100(5 sec θ − 4 tan θ). Set dx/dθ = 0 ⇒ 5 sec θ tan θ − 4 sec²θ = 0 ⇒ sin θ = 4/5 ⇒ cos θ = 3/5. Minimum drift x_min = 100(5(5/3) − 4(4/3)) = 100(9/3) = 300 m!',
-      sHi: 'यहाँ v_b < v_r है। बहाव x = 100(5 sec θ − 4 tan θ); dx/dθ = 0 से sin θ = 4/5, cos θ = 3/5 ⇒ न्यूनतम बहाव x_min = 300 m!'
+      sEn: 'Since v_b (4) &lt; v_r (5), zero drift is impossible. Let boat steer at angle θ upstream from perpendicular: x = (5 − 4 sin θ) · 400/(4 cos θ) = 100(5 sec θ − 4 tan θ). Set dx/dθ = 0 ⇒ 5 sec θ tan θ − 4 sec²θ = 0 ⇒ sin θ = 4/5 ⇒ cos θ = 3/5. Minimum drift x_min = 100(5(5/3) − 4(4/3)) = 100(9/3) = 300 m!',
+      sHi: 'यहाँ v_b &lt; v_r है। बहाव x = 100(5 sec θ − 4 tan θ); dx/dθ = 0 से sin θ = 4/5, cos θ = 3/5 ⇒ न्यूनतम बहाव x_min = 300 m!'
     },
     {
       re: /Uniform circular motion|Angular displacement and angular velocity/i,
@@ -428,7 +428,7 @@
       derivHi: 'नियत चाल u पर tan θ के सापेक्ष y(x) को अधिकतम करने पर परिवेष्टक (सुरक्षा) परवलय y = u²/(2g) − gx²/(2u²) प्राप्त होता है।',
       rulesEn: 'Any point inside the safety parabola can be hit by TWO launch angles; points on it by ONE; points outside cannot be reached at speed u.',
       rulesHi: 'सुरक्षा परवलय के अंदर के किसी भी बिंदु पर दो प्रक्षेपण कोणों से निशाना लगाया जा सकता है।',
-      trickEn: 'In a vector triangle of u, gt, and v where v ⊥ u: |gt|² = |u|² + |v|²? Wait—u is adjacent to 90°, so |v|² + |u|² = (gt)²? No! u + gt = v ⇒ hypotenuse is gt ONLY if u ⊥ v, giving (gt)² = u² + v² ⇒ t = √(u² + v²)/g? Wait: v = u + gt and u·v = 0 ⇒ u·(u + gt) = 0 ⇒ u² + u·gt = 0 ⇒ |v|² = (gt)² − u²!',
+      trickEn: 'In a vector triangle of u, gt, and v where v ⊥ u: Since u + gt = v and u ⊥ v, the vector triangle has hypotenuse gt, giving (gt)² = u² + v² ⇒ From v = u + gt and u·v = 0 ⇒ u·(u + gt) = 0 ⇒ |v|² = (gt)² − u².',
       trickHi: 'यदि v ⊥ u हो तो u + gt = v में gt कर्ण होता है, अतः (gt)² = u² + v² से v = √((gt)² − u²) तुरंत मिलता है!',
       trapEn: 'Applying brute-force x(t), y(t) algebra when a 2-line vector dot product (u·v = 0) or relative-frame perpendicular solves it instantly.',
       trapHi: 'जहाँ u·v = 0 या सापेक्ष तंत्र से 2 पंक्तियों में हल संभव हो, वहाँ लंबे x(t), y(t) समीकरणों में उलझ जाना।',
@@ -480,15 +480,39 @@
       out += '<h3>13. ' + L('Special Cases & Short Tricks', 'Special Cases और Short Tricks') + '</h3><ul><li>' + L(info.trickEn, info.trickHi) + '</li></ul>';
       out += '<h3>14. ' + L('Common Mistakes & Conceptual Traps', 'Common Mistakes और Conceptual Traps') + '</h3><ul><li>' + L(info.trapEn, info.trapHi) + '</li></ul>';
       out += '<h3>15–17. ' + L('Practice Questions (Board + Level 1 Basic to Level 5 Mastery)', 'अभ्यास प्रश्न (Board + Level 1 से Level 5 Mastery तक)') + '</h3>';
-      var lvls = [
-        ['Level 1 · Basic', L('Apply the core formula of ' + tEn + ' directly to verify magnitude and direction.', tHi + ' के मुख्य सूत्र का उपयोग कर परिमाण व दिशा ज्ञात करें।'), L('Write the given values with signs and substitute into: ' + info.fx[0][2], 'दिए गए मान चिह्नों सहित मुख्य सूत्र में रखें: ' + info.fx[0][2]), L(info.sEn, info.sHi)],
-        ['Level 2 · Intermediate', L('Solve a two-step vector/component problem on ' + tEn + ' involving angle θ.', tHi + ' में कोण θ से जुड़ा दो-चरणीय घटक प्रश्न हल करें।'), L('Split into perpendicular axes first, then combine using Pythagoras.', 'पहले लंबवत घटकों में तोड़ें और फिर पाइथागोरस प्रमेय लगाएँ।'), L(info.sEn, info.sHi)],
-        ['Level 3 · JEE Main', L('PYQ-style numerical on ' + tEn + ': ' + info.qEn.replace(/^\[[^\]]+\]\s*/, ''), tHi + ' पर JEE Main पैटर्न प्रश्न: ' + info.qHi.replace(/^\[[^\]]+\]\s*/, '')), L('Identify conserved or zero-component quantities before expanding.', 'हल शुरू करने से पहले शून्य होने वाले या नियत घटक पहचानें।'), L(info.sEn, info.sHi)],
-        ['Level 4 · JEE Advanced', L(info.qEn, info.qHi), L('Use vector dot/cross product or rotated coordinate axes to eliminate extra variables.', 'अतिरिक्त चर हटाने के लिए डॉट/क्रॉस गुणनफल या घूर्णित अक्षों का उपयोग करें।'), L(info.sEn, info.sHi)],
-        ['Level 5 · Mastery', L('[Olympiad] Extend ' + tEn + ' to a general 3D/relative-frame constraint and prove the extremum condition.', '[Olympiad] ' + tHi + ' को सामान्य 3D / सापेक्ष तंत्र स्थिति में लागू कर चरम (extremum) शर्त सिद्ध करें।'), L('Differentiate the objective expression w.r.t. angle θ or use triangle geometry.', 'कोण θ के सापेक्ष अवकलन करें या सदिश त्रिभुज ज्यामिति का उपयोग करें।'), L(info.sEn, info.sHi)],
-        ['Board Level', L('State the definition, physical meaning, and derive the key formula of ' + tEn + '.', tHi + ' की परिभाषा, भौतिक अर्थ और मुख्य सूत्र की व्युत्पत्ति लिखें।'), L(info.defEn, info.defHi), L(info.derivEn, info.derivHi)]
-      ];
-      lvls.forEach(function (lv, qi) {
+      
+  function getHardLevels(enTitle, hiTitle, info, isHi) {
+    var L = function (e, h) { return isHi ? h : e; };
+    var t = enTitle || '';
+    var q4En = info.qEn, q4Hi = info.qHi, s4En = info.sEn, s4Hi = info.sHi;
+    var fx0 = (info.fx && info.fx[0] && info.fx[0][2]) || '';
+    var dEn = info.defEn || '', dHi = info.defHi || '';
+    var drEn = info.derivEn || info.physEn || '', drHi = info.derivHi || info.physHi || '';
+    var trEn = info.trickEn || info.physEn || '', trHi = info.trickHi || info.physHi || '';
+    var l1En, l1Hi, l1sEn, l1sHi, l2En, l2Hi, l2sEn, l2sHi, l3En, l3Hi, l3sEn, l3sHi, l5En, l5Hi, l5sEn, l5sHi;
+    if (/projectile|trajectory|range|inclined|horizontal projection|oblique|olympiad/i.test(t)) {
+      l1En = 'A ball is projected at 20 m/s at 30° above horizontal (g = 10 m/s²). Find its time of flight and maximum height.'; l1Hi = '20 m/s से 30° पर फेंकी गेंद का उड्डयन काल व अधिकतम ऊँचाई ज्ञात करें। (g = 10 m/s²)'; l1sEn = 'T = 2(20)sin 30°/10 = 2 s; H = 400 sin²30°/20 = 5 m.'; l1sHi = 'T = 2(20)sin 30°/10 = 2 s; H = 400 sin²30°/20 = 5 m.';
+      l2En = 'A projectile has range 80 m and max height 20 m. Find the launch angle θ.'; l2Hi = 'किसी प्रक्षेप्य का परास 80 m और अधिकतम ऊँचाई 20 m है। प्रक्षेपण कोण θ ज्ञात करें।'; l2sEn = 'tan θ = 4H/R = 80/80 = 1 ⇒ θ = 45°.'; l2sHi = 'tan θ = 4H/R = 80/80 = 1 ⇒ θ = 45°.';
+      l3En = '[JEE Main] A ball is thrown from ground at speed u = 20√2 m/s at 45° above horizontal toward a vertical wall 30 m away. Find the height at which it strikes the wall and its velocity magnitude at impact. (g = 10 m/s²)'; l3Hi = '[JEE Main] ज़मीन से 20√2 m/s चाल व 45° कोण पर फेंकी गेंद 30 m दूर ऊर्ध्वाधर दीवार से टकराती है। टकराने की ऊँचाई और चाल ज्ञात करें। (g = 10 m/s²)'; l3sEn = 'R = u²/g = 800/10 = 80 m. y = x tan 45° (1 − x/R) = 30(1)(1 − 30/80) = 18.75 m. By energy: v = √(u² − 2gy) = √(800 − 375) = √425 ≈ 20.6 m/s.'; l3sHi = 'R = u²/g = 800/10 = 80 m. y = x tan 45° (1 − x/R) = 30(1)(1 − 30/80) = 18.75 m. By energy: v = √(u² − 2gy) = √(800 − 375) = √425 ≈ 20.6 m/s.';
+      l5En = '[Olympiad / Irodov] Two particles are projected simultaneously from points A and B at horizontal separation d and heights h₁, h₂ with speeds u₁, u₂ at angles θ₁, θ₂. Find the minimum distance between them during flight if they are launched from the same level (h₁ = h₂) at speeds u₁ = u₂ = u with θ₁ = 60°, θ₂ = 30° toward each other.'; l5Hi = '[Olympiad / Irodov] क्षैतिज दूरी d पर स्थित दो बिंदुओं से दो कण समान चाल u से एक-दूसरे की ओर θ₁ = 60° व θ₂ = 30° कोण पर एक साथ फेंके जाते हैं। उड़ान के दौरान उनके बीच न्यूनतम दूरी ज्ञात करें।'; l5sEn = 'In relative frame a_rel = 0! v_rel,x = u cos 60° + u cos 30° = u(1+√3)/2; v_rel,y = u sin 60° − u sin 30° = u(√3−1)/2. Minimum distance d_min = d |sin α| where tan α = v_rel,y / v_rel,x = (√3−1)/(√3+1) = 2 − √3 ⇒ α = 15° ⇒ d_min = d sin 15° = d(√6 − √2)/4!'; l5sHi = 'In relative frame a_rel = 0! v_rel,x = u cos 60° + u cos 30° = u(1+√3)/2; v_rel,y = u sin 60° − u sin 30° = u(√3−1)/2. Minimum distance d_min = d |sin α| where tan α = v_rel,y / v_rel,x = (√3−1)/(√3+1) = 2 − √3 ⇒ α = 15° ⇒ d_min = d sin 15° = d(√6 − √2)/4!';
+    }
+    else {
+      l1En = 'Find the angle between vectors A = î + ĵ and B = î − ĵ.'; l1Hi = 'सदिश A = î + ĵ और B = î − ĵ के बीच कोण ज्ञात करें।'; l1sEn = 'A·B = 1 − 1 = 0 ⇒ θ = 90°.'; l1sHi = 'A·B = 1 − 1 = 0 ⇒ θ = 90°.';
+      l2En = 'If |A + B| = |A − B|, find the angle between A and B.'; l2Hi = 'यदि |A + B| = |A − B| हो तो A और B के बीच कोण ज्ञात करें।'; l2sEn = 'A² + B² + 2AB cos θ = A² + B² − 2AB cos θ ⇒ cos θ = 0 ⇒ θ = 90°.'; l2sHi = 'A² + B² + 2AB cos θ = A² + B² − 2AB cos θ ⇒ cos θ = 0 ⇒ θ = 90°.';
+      l3En = '[JEE Main] A boat crosses a 300 m wide river flowing at 4 m/s. The boat’s speed in still water is 5 m/s. Find (i) minimum time to cross and drift in that case, and (ii) time to cross along the shortest path.'; l3Hi = '[JEE Main] 4 m/s से बहती 300 m चौड़ी नदी को 5 m/s चाल वाली नाव पार करती है। (i) न्यूनतम समय व बहाव, और (ii) लघुत्तम पथ से पार करने का समय ज्ञात करें।'; l3sEn = '(i) t_min = 300/5 = 60 s, drift = 4 × 60 = 240 m. (ii) Shortest path: v_net = √(5² − 4²) = 3 m/s ⇒ t = 300/3 = 100 s.'; l3sHi = '(i) t_min = 300/5 = 60 s, drift = 4 × 60 = 240 m. (ii) Shortest path: v_net = √(5² − 4²) = 3 m/s ⇒ t = 300/3 = 100 s.';
+      l5En = '[Olympiad / Irodov] A particle moves along a circle of radius R with tangential acceleration a_t = k t (starting from rest at t = 0). Find the time t when the total acceleration vector makes an angle of 45° with the radius vector, and the total angle θ swept up to that instant.'; l5Hi = '[Olympiad / Irodov] R त्रिज्या के वृत्त पर विराम से स्पर्शरेखीय त्वरण a_t = kt से चलते कण का कुल त्वरण कब त्रिज्या से 45° कोण बनाएगा, और तब तक तय कोणीय विस्थापन θ ज्ञात करें।'; l5sEn = 'v = ∫kt dt = ½kt². a_c = v²/R = k²t⁴/(4R). Angle 45° with radius ⇒ a_t = a_c ⇒ kt = k²t⁴/(4R) ⇒ t = (4R/k)^{1/3}. θ = ∫(v/R)dt = kt³/(6R) = (2/3) rad!'; l5sHi = 'v = ∫kt dt = ½kt². a_c = v²/R = k²t⁴/(4R). Angle 45° with radius ⇒ a_t = a_c ⇒ kt = k²t⁴/(4R) ⇒ t = (4R/k)^{1/3}. θ = ∫(v/R)dt = kt³/(6R) = (2/3) rad!';
+    }
+    return [
+      ['Level 1 · Basic', L(l1En, l1Hi), L('Apply: ' + fx0, 'सूत्र लगाएँ: ' + fx0), L(l1sEn, l1sHi)],
+      ['Level 2 · Intermediate', L(l2En, l2Hi), L(trEn, trHi), L(l2sEn, l2sHi)],
+      ['Level 3 · JEE Main', L(l3En, l3Hi), L(info.rulesEn || trEn, info.rulesHi || trHi), L(l3sEn, l3sHi)],
+      ['Level 4 · JEE Advanced', L(q4En, q4Hi), L(trEn, trHi), L(s4En, s4Hi)],
+      ['Level 5 · Mastery', L(l5En, l5Hi), L(drEn, drHi), L(l5sEn, l5sHi)],
+      ['Board Level', L('State and derive the core relation of ' + enTitle + ': ' + fx0, hiTitle + ' की परिभाषा, भौतिक अर्थ और मुख्य सूत्र (' + fx0 + ') की व्युत्पत्ति लिखें।'), L(dEn, dHi), L(drEn, drHi)]
+    ];
+  }
+
+      getHardLevels(tEn, tHi, info, isHi).forEach(function (lv, qi) {
         out += '<article class="practice-question" data-level="' + lv[0] + '"><h4>' + L('Question ', 'प्रश्न ') + (qi + 1) + ' · ' + lv[0] + '</h4><p>' + lv[1] + '</p>' +
           '<details><summary>' + L('Reveal hint', 'संकेत देखें') + '</summary><p>' + lv[2] + '</p></details>' +
           '<details><summary>' + L('Reveal step-by-step solution', 'उत्तर व विधि देखें') + '</summary><p>' + lv[3] + '</p></details></article>';
@@ -500,11 +524,11 @@
 
     return {
       h: sec.h,
-      dg: sec.dg || info.dgOverride || null,
-      d3: sec.d3 || (use3D ? (info.d3Key || 'vector') : null),
+      dg: info.dgOverride || sec.dg || null,
+      d3: use3D ? (info.d3Key || 'vector') : null,
       cap: sec.cap || { en: tEn, hi: tHi },
-      cap3: (use3D ? (sec.cap3 || sec.cap || { en: tEn, hi: tHi }) : null) || sec.cap3 || null,
-      visualPlan: sec.visualPlan || null, photo: sec.photo || null, body: { en: buildBody(false), hi: buildBody(true) }
+      cap3: use3D ? (sec.cap3 || sec.cap || { en: tEn, hi: tHi }) : null,
+      body: { en: buildBody(false), hi: buildBody(true) }
     };
   }
 

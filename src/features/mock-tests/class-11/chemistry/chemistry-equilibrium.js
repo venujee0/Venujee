@@ -1,1 +1,12907 @@
-(function(w){'use strict';w.VENU_CHAPTER_MOCK_BANKS=w.VENU_CHAPTER_MOCK_BANKS||{};w.VENU_CHAPTER_MOCK_BANKS["chemistry-equilibrium"]={"questions": [{"id": "chemistry-equilibrium_Q001", "difficulty": "medium", "question": {"en": "[JEE Main] For an atomic orbital with principal quantum number n = 4 and azimuthal l = 1, radial and angular nodes are:", "hi": "[JEE Main] क्वांटम संख्या n = 4 और l = 1 वाले परमाणु कक्षक में त्रिज्यीय व कोणीय नोड्स हैं:"}, "options": [{"en": "4 radial, 1 angular", "hi": "4 radial, 1 angular"}, {"en": "3 radial, 1 angular", "hi": "3 radial, 1 angular"}, {"en": "2 radial, 1 angular", "hi": "2 radial, 1 angular"}, {"en": "1 radial, 2 angular", "hi": "1 radial, 2 angular"}]}, {"id": "chemistry-equilibrium_Q002", "difficulty": "medium", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 3.39 and pK_a2 = 10.09. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 3.39 व pK_a2 = 10.09 है। विलयन का pH होगा:"}, "options": [{"en": "3.39", "hi": "3.39"}, {"en": "10.09", "hi": "10.09"}, {"en": "6.74", "hi": "6.74"}, {"en": "5.54", "hi": "5.54"}]}, {"id": "chemistry-equilibrium_Q003", "difficulty": "medium", "question": {"en": "[JEE Adv] 4 mol monatomic ideal gas goes reversibly from 275 K to 624 K with volume expanding 2×. ΔS/R equals:", "hi": "[JEE Adv] 4 मोल एकपरमाण्विक आदर्श गैस 275 K से 624 K तक फैलती है (आयतन 2 गुना)। ΔS/R है:"}, "options": [{"en": "3.845", "hi": "3.845"}, {"en": "7.689", "hi": "7.689"}, {"en": "9.189", "hi": "9.189"}, {"en": "2.773", "hi": "2.773"}]}, {"id": "chemistry-equilibrium_Q004", "difficulty": "medium", "question": {"en": "[JEE Adv] At 298 K, cell with n = 2 electrons has E° = 1.63 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 2 वाले सेल का E° = 1.63 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "55.3", "hi": "55.3"}, {"en": "27.6", "hi": "27.6"}, {"en": "59.8", "hi": "59.8"}, {"en": "110.6", "hi": "110.6"}]}, {"id": "chemistry-equilibrium_Q005", "difficulty": "medium", "question": {"en": "[Olympiad] Electrolyte AB₃ dissociates 53% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB₃ जल में 53% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "2.59", "hi": "2.59"}, {"en": "1.53", "hi": "1.53"}, {"en": "2.19", "hi": "2.19"}, {"en": "4.0", "hi": "4.0"}]}, {"id": "chemistry-equilibrium_Q006", "difficulty": "medium", "question": {"en": "[JEE Main] Mixing 361 mL of 0.24 M HCl with 155 mL of 0.74 M HCl yields final molarity:", "hi": "[JEE Main] 361 mL, 0.24 M HCl को 155 mL, 0.74 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "0.49 M", "hi": "0.49 M"}, {"en": "0.64 M", "hi": "0.64 M"}, {"en": "0.234 M", "hi": "0.234 M"}, {"en": "0.39 M", "hi": "0.39 M"}]}, {"id": "chemistry-equilibrium_Q007", "difficulty": "medium", "question": {"en": "[JEE Main] For an atomic orbital with principal quantum number n = 5 and azimuthal l = 2, radial and angular nodes are:", "hi": "[JEE Main] क्वांटम संख्या n = 5 और l = 2 वाले परमाणु कक्षक में त्रिज्यीय व कोणीय नोड्स हैं:"}, "options": [{"en": "3 radial, 2 angular", "hi": "3 radial, 2 angular"}, {"en": "2 radial, 2 angular (alt 1)", "hi": "2 radial, 2 angular (alt 1)"}, {"en": "5 radial, 2 angular", "hi": "5 radial, 2 angular"}, {"en": "2 radial, 2 angular", "hi": "2 radial, 2 angular"}]}, {"id": "chemistry-equilibrium_Q008", "difficulty": "medium", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 3.09 and pK_a2 = 11.96. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 3.09 व pK_a2 = 11.96 है। विलयन का pH होगा:"}, "options": [{"en": "3.09", "hi": "3.09"}, {"en": "7.53", "hi": "7.53"}, {"en": "6.33", "hi": "6.33"}, {"en": "11.96", "hi": "11.96"}]}, {"id": "chemistry-equilibrium_Q009", "difficulty": "medium", "question": {"en": "[JEE Adv] 6 mol monatomic ideal gas goes reversibly from 439 K to 807 K with volume expanding 7×. ΔS/R equals:", "hi": "[JEE Adv] 6 मोल एकपरमाण्विक आदर्श गैस 439 K से 807 K तक फैलती है (आयतन 7 गुना)। ΔS/R है:"}, "options": [{"en": "11.675", "hi": "11.675"}, {"en": "18.655", "hi": "18.655"}, {"en": "8.578", "hi": "8.578"}, {"en": "17.155", "hi": "17.155"}]}, {"id": "chemistry-equilibrium_Q010", "difficulty": "medium", "question": {"en": "[JEE Adv] At 298 K, cell with n = 1 electrons has E° = 1.05 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 1 वाले सेल का E° = 1.05 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "35.6", "hi": "35.6"}, {"en": "17.8", "hi": "17.8"}, {"en": "8.9", "hi": "8.9"}, {"en": "22.3", "hi": "22.3"}]}, {"id": "chemistry-equilibrium_Q011", "difficulty": "medium", "question": {"en": "[Olympiad] Electrolyte AB₃ dissociates 38% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB₃ जल में 38% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "1.38", "hi": "1.38"}, {"en": "1.74", "hi": "1.74"}, {"en": "4.0", "hi": "4.0"}, {"en": "2.14", "hi": "2.14"}]}, {"id": "chemistry-equilibrium_Q012", "difficulty": "medium", "question": {"en": "[JEE Main] Mixing 445 mL of 0.53 M HCl with 87 mL of 0.76 M HCl yields final molarity:", "hi": "[JEE Main] 445 mL, 0.53 M HCl को 87 mL, 0.76 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "0.341 M", "hi": "0.341 M"}, {"en": "0.818 M", "hi": "0.818 M"}, {"en": "0.645 M", "hi": "0.645 M"}, {"en": "0.568 M", "hi": "0.568 M"}]}, {"id": "chemistry-equilibrium_Q013", "difficulty": "medium", "question": {"en": "[JEE Main] For an atomic orbital with principal quantum number n = 7 and azimuthal l = 0, radial and angular nodes are:", "hi": "[JEE Main] क्वांटम संख्या n = 7 और l = 0 वाले परमाणु कक्षक में त्रिज्यीय व कोणीय नोड्स हैं:"}, "options": [{"en": "7 radial, 0 angular", "hi": "7 radial, 0 angular"}, {"en": "6 radial, 0 angular", "hi": "6 radial, 0 angular"}, {"en": "0 radial, 6 angular", "hi": "0 radial, 6 angular"}, {"en": "6 radial, 0 angular (alt 1)", "hi": "6 radial, 0 angular (alt 1)"}]}, {"id": "chemistry-equilibrium_Q014", "difficulty": "medium", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 3.97 and pK_a2 = 8.32. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 3.97 व pK_a2 = 8.32 है। विलयन का pH होगा:"}, "options": [{"en": "4.95", "hi": "4.95"}, {"en": "3.97", "hi": "3.97"}, {"en": "6.15", "hi": "6.15"}, {"en": "8.32", "hi": "8.32"}]}, {"id": "chemistry-equilibrium_Q015", "difficulty": "medium", "question": {"en": "[JEE Adv] 6 mol monatomic ideal gas goes reversibly from 259 K to 729 K with volume expanding 7×. ΔS/R equals:", "hi": "[JEE Adv] 6 मोल एकपरमाण्विक आदर्श गैस 259 K से 729 K तक फैलती है (आयतन 7 गुना)। ΔS/R है:"}, "options": [{"en": "20.989", "hi": "20.989"}, {"en": "22.489", "hi": "22.489"}, {"en": "10.495", "hi": "10.495"}, {"en": "11.675", "hi": "11.675"}]}, {"id": "chemistry-equilibrium_Q016", "difficulty": "medium", "question": {"en": "[JEE Adv] At 298 K, cell with n = 2 electrons has E° = 0.65 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 2 वाले सेल का E° = 0.65 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "26.5", "hi": "26.5"}, {"en": "22.0", "hi": "22.0"}, {"en": "44.0", "hi": "44.0"}, {"en": "11.0", "hi": "11.0"}]}, {"id": "chemistry-equilibrium_Q017", "difficulty": "medium", "question": {"en": "[Olympiad] Electrolyte AB₃ dissociates 33% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB₃ जल में 33% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "1.59", "hi": "1.59"}, {"en": "1.33", "hi": "1.33"}, {"en": "4.0", "hi": "4.0"}, {"en": "1.99", "hi": "1.99"}]}, {"id": "chemistry-equilibrium_Q018", "difficulty": "medium", "question": {"en": "[JEE Main] Mixing 87 mL of 1.57 M HCl with 69 mL of 1.12 M HCl yields final molarity:", "hi": "[JEE Main] 87 mL, 1.57 M HCl को 69 mL, 1.12 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "1.371 M", "hi": "1.371 M"}, {"en": "0.823 M", "hi": "0.823 M"}, {"en": "1.345 M", "hi": "1.345 M"}, {"en": "1.621 M", "hi": "1.621 M"}]}, {"id": "chemistry-equilibrium_Q019", "difficulty": "medium", "question": {"en": "[JEE Main] For an atomic orbital with principal quantum number n = 2 and azimuthal l = 1, radial and angular nodes are:", "hi": "[JEE Main] क्वांटम संख्या n = 2 और l = 1 वाले परमाणु कक्षक में त्रिज्यीय व कोणीय नोड्स हैं:"}, "options": [{"en": "1 radial, 1 angular", "hi": "1 radial, 1 angular"}, {"en": "1 radial, 0 angular", "hi": "1 radial, 0 angular"}, {"en": "2 radial, 1 angular", "hi": "2 radial, 1 angular"}, {"en": "0 radial, 1 angular", "hi": "0 radial, 1 angular"}]}, {"id": "chemistry-equilibrium_Q020", "difficulty": "medium", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 5.91 and pK_a2 = 9.87. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 5.91 व pK_a2 = 9.87 है। विलयन का pH होगा:"}, "options": [{"en": "6.69", "hi": "6.69"}, {"en": "5.91", "hi": "5.91"}, {"en": "9.87", "hi": "9.87"}, {"en": "7.89", "hi": "7.89"}]}, {"id": "chemistry-equilibrium_Q021", "difficulty": "medium", "question": {"en": "[JEE Adv] 1 mol monatomic ideal gas goes reversibly from 348 K to 832 K with volume expanding 2×. ΔS/R equals:", "hi": "[JEE Adv] 1 मोल एकपरमाण्विक आदर्श गैस 348 K से 832 K तक फैलती है (आयतन 2 गुना)। ΔS/R है:"}, "options": [{"en": "1.0", "hi": "1.0"}, {"en": "2.001", "hi": "2.001"}, {"en": "0.693", "hi": "0.693"}, {"en": "3.501", "hi": "3.501"}]}, {"id": "chemistry-equilibrium_Q022", "difficulty": "medium", "question": {"en": "[JEE Adv] At 298 K, cell with n = 1 electrons has E° = 1.67 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 1 वाले सेल का E° = 1.67 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "32.8", "hi": "32.8"}, {"en": "14.2", "hi": "14.2"}, {"en": "28.3", "hi": "28.3"}, {"en": "56.6", "hi": "56.6"}]}, {"id": "chemistry-equilibrium_Q023", "difficulty": "medium", "question": {"en": "[Olympiad] Electrolyte AB₂ dissociates 29% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB₂ जल में 29% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "1.18", "hi": "1.18"}, {"en": "1.29", "hi": "1.29"}, {"en": "3.0", "hi": "3.0"}, {"en": "1.58", "hi": "1.58"}]}, {"id": "chemistry-equilibrium_Q024", "difficulty": "medium", "question": {"en": "[JEE Main] Mixing 67 mL of 1.1 M HCl with 296 mL of 1.28 M HCl yields final molarity:", "hi": "[JEE Main] 67 mL, 1.1 M HCl को 296 mL, 1.28 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "1.247 M", "hi": "1.247 M"}, {"en": "1.497 M", "hi": "1.497 M"}, {"en": "0.748 M", "hi": "0.748 M"}, {"en": "1.19 M", "hi": "1.19 M"}]}, {"id": "chemistry-equilibrium_Q025", "difficulty": "medium", "question": {"en": "[JEE Main] For an atomic orbital with principal quantum number n = 6 and azimuthal l = 0, radial and angular nodes are:", "hi": "[JEE Main] क्वांटम संख्या n = 6 और l = 0 वाले परमाणु कक्षक में त्रिज्यीय व कोणीय नोड्स हैं:"}, "options": [{"en": "5 radial, 0 angular (alt 1)", "hi": "5 radial, 0 angular (alt 1)"}, {"en": "0 radial, 5 angular", "hi": "0 radial, 5 angular"}, {"en": "6 radial, 0 angular", "hi": "6 radial, 0 angular"}, {"en": "5 radial, 0 angular", "hi": "5 radial, 0 angular"}]}, {"id": "chemistry-equilibrium_Q026", "difficulty": "medium", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 3.54 and pK_a2 = 12.32. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 3.54 व pK_a2 = 12.32 है। विलयन का pH होगा:"}, "options": [{"en": "12.32", "hi": "12.32"}, {"en": "6.73", "hi": "6.73"}, {"en": "3.54", "hi": "3.54"}, {"en": "7.93", "hi": "7.93"}]}, {"id": "chemistry-equilibrium_Q027", "difficulty": "medium", "question": {"en": "[JEE Adv] 3 mol monatomic ideal gas goes reversibly from 320 K to 746 K with volume expanding 6×. ΔS/R equals:", "hi": "[JEE Adv] 3 मोल एकपरमाण्विक आदर्श गैस 320 K से 746 K तक फैलती है (आयतन 6 गुना)। ΔS/R है:"}, "options": [{"en": "10.684", "hi": "10.684"}, {"en": "5.375", "hi": "5.375"}, {"en": "9.184", "hi": "9.184"}, {"en": "4.592", "hi": "4.592"}]}, {"id": "chemistry-equilibrium_Q028", "difficulty": "medium", "question": {"en": "[JEE Adv] At 298 K, cell with n = 3 electrons has E° = 1.81 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 3 वाले सेल का E° = 1.81 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "184.0", "hi": "184.0"}, {"en": "92.0", "hi": "92.0"}, {"en": "96.5", "hi": "96.5"}, {"en": "46.0", "hi": "46.0"}]}, {"id": "chemistry-equilibrium_Q029", "difficulty": "medium", "question": {"en": "[Olympiad] Electrolyte AB dissociates 77% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB जल में 77% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "2.0", "hi": "2.0"}, {"en": "1.37", "hi": "1.37"}, {"en": "2.54", "hi": "2.54"}, {"en": "1.77", "hi": "1.77"}]}, {"id": "chemistry-equilibrium_Q030", "difficulty": "medium", "question": {"en": "[JEE Main] Mixing 125 mL of 2.17 M HCl with 84 mL of 1.14 M HCl yields final molarity:", "hi": "[JEE Main] 125 mL, 2.17 M HCl को 84 mL, 1.14 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "1.655 M", "hi": "1.655 M"}, {"en": "1.756 M", "hi": "1.756 M"}, {"en": "2.006 M", "hi": "2.006 M"}, {"en": "1.054 M", "hi": "1.054 M"}]}, {"id": "chemistry-equilibrium_Q031", "difficulty": "medium", "question": {"en": "[JEE Main] For an atomic orbital with principal quantum number n = 6 and azimuthal l = 5, radial and angular nodes are:", "hi": "[JEE Main] क्वांटम संख्या n = 6 और l = 5 वाले परमाणु कक्षक में त्रिज्यीय व कोणीय नोड्स हैं:"}, "options": [{"en": "6 radial, 5 angular", "hi": "6 radial, 5 angular"}, {"en": "1 radial, 5 angular", "hi": "1 radial, 5 angular"}, {"en": "5 radial, 0 angular", "hi": "5 radial, 0 angular"}, {"en": "0 radial, 5 angular", "hi": "0 radial, 5 angular"}]}, {"id": "chemistry-equilibrium_Q032", "difficulty": "medium", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 3.77 and pK_a2 = 10.72. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 3.77 व pK_a2 = 10.72 है। विलयन का pH होगा:"}, "options": [{"en": "7.25", "hi": "7.25"}, {"en": "3.77", "hi": "3.77"}, {"en": "10.72", "hi": "10.72"}, {"en": "6.05", "hi": "6.05"}]}, {"id": "chemistry-equilibrium_Q033", "difficulty": "medium", "question": {"en": "[JEE Adv] 3 mol monatomic ideal gas goes reversibly from 385 K to 853 K with volume expanding 4×. ΔS/R equals:", "hi": "[JEE Adv] 3 मोल एकपरमाण्विक आदर्श गैस 385 K से 853 K तक फैलती है (आयतन 4 गुना)। ΔS/R है:"}, "options": [{"en": "4.159", "hi": "4.159"}, {"en": "3.869", "hi": "3.869"}, {"en": "7.739", "hi": "7.739"}, {"en": "9.239", "hi": "9.239"}]}, {"id": "chemistry-equilibrium_Q034", "difficulty": "medium", "question": {"en": "[JEE Adv] At 298 K, cell with n = 2 electrons has E° = 1.37 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 2 वाले सेल का E° = 1.37 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "46.4", "hi": "46.4"}, {"en": "92.8", "hi": "92.8"}, {"en": "23.2", "hi": "23.2"}, {"en": "50.9", "hi": "50.9"}]}, {"id": "chemistry-equilibrium_Q035", "difficulty": "medium", "question": {"en": "[Olympiad] Electrolyte AB₃ dissociates 87% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB₃ जल में 87% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "4.0", "hi": "4.0"}, {"en": "3.21", "hi": "3.21"}, {"en": "1.87", "hi": "1.87"}, {"en": "3.61", "hi": "3.61"}]}, {"id": "chemistry-equilibrium_Q036", "difficulty": "medium", "question": {"en": "[JEE Main] Mixing 495 mL of 2.42 M HCl with 381 mL of 0.65 M HCl yields final molarity:", "hi": "[JEE Main] 495 mL, 2.42 M HCl को 381 mL, 0.65 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "1.9 M", "hi": "1.9 M"}, {"en": "1.535 M", "hi": "1.535 M"}, {"en": "0.99 M", "hi": "0.99 M"}, {"en": "1.65 M", "hi": "1.65 M"}]}, {"id": "chemistry-equilibrium_Q037", "difficulty": "medium", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 6.71 and pK_a2 = 10.38. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 6.71 व pK_a2 = 10.38 है। विलयन का pH होगा:"}, "options": [{"en": "10.38", "hi": "10.38"}, {"en": "8.54", "hi": "8.54"}, {"en": "7.34", "hi": "7.34"}, {"en": "6.71", "hi": "6.71"}]}, {"id": "chemistry-equilibrium_Q038", "difficulty": "medium", "question": {"en": "[JEE Adv] 1 mol monatomic ideal gas goes reversibly from 312 K to 722 K with volume expanding 4×. ΔS/R equals:", "hi": "[JEE Adv] 1 मोल एकपरमाण्विक आदर्श गैस 312 K से 722 K तक फैलती है (आयतन 4 गुना)। ΔS/R है:"}, "options": [{"en": "2.645", "hi": "2.645"}, {"en": "1.323", "hi": "1.323"}, {"en": "1.386", "hi": "1.386"}, {"en": "4.145", "hi": "4.145"}]}, {"id": "chemistry-equilibrium_Q039", "difficulty": "medium", "question": {"en": "[JEE Adv] At 298 K, cell with n = 1 electrons has E° = 0.59 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 1 वाले सेल का E° = 0.59 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "14.5", "hi": "14.5"}, {"en": "5.0", "hi": "5.0"}, {"en": "10.0", "hi": "10.0"}, {"en": "20.0", "hi": "20.0"}]}, {"id": "chemistry-equilibrium_Q040", "difficulty": "medium", "question": {"en": "[Olympiad] Electrolyte AB₃ dissociates 92% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB₃ जल में 92% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "3.76", "hi": "3.76"}, {"en": "4.0", "hi": "4.0"}, {"en": "1.92", "hi": "1.92"}, {"en": "3.36", "hi": "3.36"}]}, {"id": "chemistry-equilibrium_Q041", "difficulty": "medium", "question": {"en": "[JEE Main] Mixing 405 mL of 1.87 M HCl with 178 mL of 0.53 M HCl yields final molarity:", "hi": "[JEE Main] 405 mL, 1.87 M HCl को 178 mL, 0.53 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "1.711 M", "hi": "1.711 M"}, {"en": "0.877 M", "hi": "0.877 M"}, {"en": "1.2 M", "hi": "1.2 M"}, {"en": "1.461 M", "hi": "1.461 M"}]}, {"id": "chemistry-equilibrium_Q042", "difficulty": "medium", "question": {"en": "[JEE Main] For an atomic orbital with principal quantum number n = 3 and azimuthal l = 0, radial and angular nodes are:", "hi": "[JEE Main] क्वांटम संख्या n = 3 और l = 0 वाले परमाणु कक्षक में त्रिज्यीय व कोणीय नोड्स हैं:"}, "options": [{"en": "2 radial, 0 angular", "hi": "2 radial, 0 angular"}, {"en": "3 radial, 0 angular", "hi": "3 radial, 0 angular"}, {"en": "0 radial, 2 angular", "hi": "0 radial, 2 angular"}, {"en": "2 radial, 0 angular (alt 1)", "hi": "2 radial, 0 angular (alt 1)"}]}, {"id": "chemistry-equilibrium_Q043", "difficulty": "medium", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 4.78 and pK_a2 = 11.68. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 4.78 व pK_a2 = 11.68 है। विलयन का pH होगा:"}, "options": [{"en": "7.03", "hi": "7.03"}, {"en": "8.23", "hi": "8.23"}, {"en": "4.78", "hi": "4.78"}, {"en": "11.68", "hi": "11.68"}]}, {"id": "chemistry-equilibrium_Q044", "difficulty": "medium", "question": {"en": "[JEE Adv] 6 mol monatomic ideal gas goes reversibly from 440 K to 713 K with volume expanding 5×. ΔS/R equals:", "hi": "[JEE Adv] 6 मोल एकपरमाण्विक आदर्श गैस 440 K से 713 K तक फैलती है (आयतन 5 गुना)। ΔS/R है:"}, "options": [{"en": "15.501", "hi": "15.501"}, {"en": "7.0", "hi": "7.0"}, {"en": "14.001", "hi": "14.001"}, {"en": "9.657", "hi": "9.657"}]}, {"id": "chemistry-equilibrium_Q045", "difficulty": "medium", "question": {"en": "[JEE Adv] At 298 K, cell with n = 2 electrons has E° = 0.34 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 2 वाले सेल का E° = 0.34 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "16.0", "hi": "16.0"}, {"en": "23.0", "hi": "23.0"}, {"en": "5.8", "hi": "5.8"}, {"en": "11.5", "hi": "11.5"}]}, {"id": "chemistry-equilibrium_Q046", "difficulty": "medium", "question": {"en": "[Olympiad] Electrolyte AB₃ dissociates 26% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB₃ जल में 26% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "4.0", "hi": "4.0"}, {"en": "1.78", "hi": "1.78"}, {"en": "1.38", "hi": "1.38"}, {"en": "1.26", "hi": "1.26"}]}, {"id": "chemistry-equilibrium_Q047", "difficulty": "medium", "question": {"en": "[JEE Main] Mixing 309 mL of 2.48 M HCl with 153 mL of 1.24 M HCl yields final molarity:", "hi": "[JEE Main] 309 mL, 2.48 M HCl को 153 mL, 1.24 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "2.069 M", "hi": "2.069 M"}, {"en": "2.319 M", "hi": "2.319 M"}, {"en": "1.86 M", "hi": "1.86 M"}, {"en": "1.241 M", "hi": "1.241 M"}]}, {"id": "chemistry-equilibrium_Q048", "difficulty": "medium", "question": {"en": "[JEE Main] For an atomic orbital with principal quantum number n = 8 and azimuthal l = 2, radial and angular nodes are:", "hi": "[JEE Main] क्वांटम संख्या n = 8 और l = 2 वाले परमाणु कक्षक में त्रिज्यीय व कोणीय नोड्स हैं:"}, "options": [{"en": "6 radial, 2 angular", "hi": "6 radial, 2 angular"}, {"en": "8 radial, 2 angular", "hi": "8 radial, 2 angular"}, {"en": "2 radial, 5 angular", "hi": "2 radial, 5 angular"}, {"en": "5 radial, 2 angular", "hi": "5 radial, 2 angular"}]}, {"id": "chemistry-equilibrium_Q049", "difficulty": "medium", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 3.36 and pK_a2 = 10.05. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 3.36 व pK_a2 = 10.05 है। विलयन का pH होगा:"}, "options": [{"en": "3.36", "hi": "3.36"}, {"en": "10.05", "hi": "10.05"}, {"en": "6.71", "hi": "6.71"}, {"en": "5.51", "hi": "5.51"}]}, {"id": "chemistry-equilibrium_Q050", "difficulty": "medium", "question": {"en": "[JEE Adv] 4 mol monatomic ideal gas goes reversibly from 379 K to 847 K with volume expanding 8×. ΔS/R equals:", "hi": "[JEE Adv] 4 मोल एकपरमाण्विक आदर्श गैस 379 K से 847 K तक फैलती है (आयतन 8 गुना)। ΔS/R है:"}, "options": [{"en": "8.318", "hi": "8.318"}, {"en": "6.572", "hi": "6.572"}, {"en": "13.143", "hi": "13.143"}, {"en": "14.643", "hi": "14.643"}]}, {"id": "chemistry-equilibrium_Q051", "difficulty": "medium", "question": {"en": "[JEE Adv] At 298 K, cell with n = 2 electrons has E° = 0.68 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 2 वाले सेल का E° = 0.68 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "11.6", "hi": "11.6"}, {"en": "46.2", "hi": "46.2"}, {"en": "23.1", "hi": "23.1"}, {"en": "27.6", "hi": "27.6"}]}, {"id": "chemistry-equilibrium_Q052", "difficulty": "medium", "question": {"en": "[Olympiad] Electrolyte AB₂ dissociates 33% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB₂ जल में 33% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "1.26", "hi": "1.26"}, {"en": "1.33", "hi": "1.33"}, {"en": "3.0", "hi": "3.0"}, {"en": "1.66", "hi": "1.66"}]}, {"id": "chemistry-equilibrium_Q053", "difficulty": "medium", "question": {"en": "[JEE Main] Mixing 312 mL of 0.24 M HCl with 349 mL of 1.08 M HCl yields final molarity:", "hi": "[JEE Main] 312 mL, 0.24 M HCl को 349 mL, 1.08 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "0.934 M", "hi": "0.934 M"}, {"en": "0.41 M", "hi": "0.41 M"}, {"en": "0.684 M", "hi": "0.684 M"}, {"en": "0.66 M", "hi": "0.66 M"}]}, {"id": "chemistry-equilibrium_Q054", "difficulty": "medium", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 4.69 and pK_a2 = 12.24. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 4.69 व pK_a2 = 12.24 है। विलयन का pH होगा:"}, "options": [{"en": "8.46", "hi": "8.46"}, {"en": "4.69", "hi": "4.69"}, {"en": "12.24", "hi": "12.24"}, {"en": "7.26", "hi": "7.26"}]}, {"id": "chemistry-equilibrium_Q055", "difficulty": "medium", "question": {"en": "[JEE Adv] 4 mol monatomic ideal gas goes reversibly from 323 K to 855 K with volume expanding 6×. ΔS/R equals:", "hi": "[JEE Adv] 4 मोल एकपरमाण्विक आदर्श गैस 323 K से 855 K तक फैलती है (आयतन 6 गुना)। ΔS/R है:"}, "options": [{"en": "6.504", "hi": "6.504"}, {"en": "7.167", "hi": "7.167"}, {"en": "14.508", "hi": "14.508"}, {"en": "13.008", "hi": "13.008"}]}, {"id": "chemistry-equilibrium_Q056", "difficulty": "medium", "question": {"en": "[JEE Adv] At 298 K, cell with n = 3 electrons has E° = 1.75 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 3 वाले सेल का E° = 1.75 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "178.0", "hi": "178.0"}, {"en": "44.5", "hi": "44.5"}, {"en": "93.5", "hi": "93.5"}, {"en": "89.0", "hi": "89.0"}]}, {"id": "chemistry-equilibrium_Q057", "difficulty": "medium", "question": {"en": "[Olympiad] Electrolyte AB₃ dissociates 32% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB₃ जल में 32% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "1.56", "hi": "1.56"}, {"en": "4.0", "hi": "4.0"}, {"en": "1.96", "hi": "1.96"}, {"en": "1.32", "hi": "1.32"}]}, {"id": "chemistry-equilibrium_Q058", "difficulty": "medium", "question": {"en": "[JEE Main] Mixing 58 mL of 2.22 M HCl with 434 mL of 0.71 M HCl yields final molarity:", "hi": "[JEE Main] 58 mL, 2.22 M HCl को 434 mL, 0.71 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "1.465 M", "hi": "1.465 M"}, {"en": "0.888 M", "hi": "0.888 M"}, {"en": "1.138 M", "hi": "1.138 M"}, {"en": "0.533 M", "hi": "0.533 M"}]}, {"id": "chemistry-equilibrium_Q059", "difficulty": "medium", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 2.79 and pK_a2 = 8.93. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 2.79 व pK_a2 = 8.93 है। विलयन का pH होगा:"}, "options": [{"en": "4.66", "hi": "4.66"}, {"en": "5.86", "hi": "5.86"}, {"en": "8.93", "hi": "8.93"}, {"en": "2.79", "hi": "2.79"}]}, {"id": "chemistry-equilibrium_Q060", "difficulty": "medium", "question": {"en": "[JEE Adv] 4 mol monatomic ideal gas goes reversibly from 386 K to 804 K with volume expanding 6×. ΔS/R equals:", "hi": "[JEE Adv] 4 मोल एकपरमाण्विक आदर्श गैस 386 K से 804 K तक फैलती है (आयतन 6 गुना)। ΔS/R है:"}, "options": [{"en": "11.57", "hi": "11.57"}, {"en": "5.785", "hi": "5.785"}, {"en": "13.07", "hi": "13.07"}, {"en": "7.167", "hi": "7.167"}]}, {"id": "chemistry-equilibrium_Q061", "difficulty": "hard", "question": {"en": "[JEE Adv] At 298 K, cell with n = 2 electrons has E° = 1.22 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 2 वाले सेल का E° = 1.22 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "41.4", "hi": "41.4"}, {"en": "20.7", "hi": "20.7"}, {"en": "82.8", "hi": "82.8"}, {"en": "45.9", "hi": "45.9"}]}, {"id": "chemistry-equilibrium_Q062", "difficulty": "hard", "question": {"en": "[Olympiad] Electrolyte AB₂ dissociates 43% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB₂ जल में 43% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "3.0", "hi": "3.0"}, {"en": "1.46", "hi": "1.46"}, {"en": "1.86", "hi": "1.86"}, {"en": "1.43", "hi": "1.43"}]}, {"id": "chemistry-equilibrium_Q063", "difficulty": "hard", "question": {"en": "[JEE Main] Mixing 443 mL of 1.98 M HCl with 171 mL of 0.66 M HCl yields final molarity:", "hi": "[JEE Main] 443 mL, 1.98 M HCl को 171 mL, 0.66 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "0.967 M", "hi": "0.967 M"}, {"en": "1.32 M", "hi": "1.32 M"}, {"en": "1.862 M", "hi": "1.862 M"}, {"en": "1.612 M", "hi": "1.612 M"}]}, {"id": "chemistry-equilibrium_Q064", "difficulty": "hard", "question": {"en": "[JEE Main] For an atomic orbital with principal quantum number n = 8 and azimuthal l = 1, radial and angular nodes are:", "hi": "[JEE Main] क्वांटम संख्या n = 8 और l = 1 वाले परमाणु कक्षक में त्रिज्यीय व कोणीय नोड्स हैं:"}, "options": [{"en": "1 radial, 6 angular", "hi": "1 radial, 6 angular"}, {"en": "8 radial, 1 angular", "hi": "8 radial, 1 angular"}, {"en": "7 radial, 1 angular", "hi": "7 radial, 1 angular"}, {"en": "6 radial, 1 angular", "hi": "6 radial, 1 angular"}]}, {"id": "chemistry-equilibrium_Q065", "difficulty": "hard", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 4.94 and pK_a2 = 10.5. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 4.94 व pK_a2 = 10.5 है। विलयन का pH होगा:"}, "options": [{"en": "4.94", "hi": "4.94"}, {"en": "10.5", "hi": "10.5"}, {"en": "7.72", "hi": "7.72"}, {"en": "6.52", "hi": "6.52"}]}, {"id": "chemistry-equilibrium_Q066", "difficulty": "hard", "question": {"en": "[JEE Adv] 6 mol monatomic ideal gas goes reversibly from 340 K to 677 K with volume expanding 3×. ΔS/R equals:", "hi": "[JEE Adv] 6 मोल एकपरमाण्विक आदर्श गैस 340 K से 677 K तक फैलती है (आयतन 3 गुना)। ΔS/R है:"}, "options": [{"en": "6.395", "hi": "6.395"}, {"en": "12.79", "hi": "12.79"}, {"en": "14.29", "hi": "14.29"}, {"en": "6.592", "hi": "6.592"}]}, {"id": "chemistry-equilibrium_Q067", "difficulty": "hard", "question": {"en": "[JEE Adv] At 298 K, cell with n = 3 electrons has E° = 1.67 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 3 वाले सेल का E° = 1.67 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "42.5", "hi": "42.5"}, {"en": "169.8", "hi": "169.8"}, {"en": "84.9", "hi": "84.9"}, {"en": "89.4", "hi": "89.4"}]}, {"id": "chemistry-equilibrium_Q068", "difficulty": "hard", "question": {"en": "[Olympiad] Electrolyte AB dissociates 90% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB जल में 90% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "2.8", "hi": "2.8"}, {"en": "2.0", "hi": "2.0"}, {"en": "1.9", "hi": "1.9"}, {"en": "1.5", "hi": "1.5"}]}, {"id": "chemistry-equilibrium_Q069", "difficulty": "hard", "question": {"en": "[JEE Main] Mixing 467 mL of 1.86 M HCl with 463 mL of 0.48 M HCl yields final molarity:", "hi": "[JEE Main] 467 mL, 1.86 M HCl को 463 mL, 0.48 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "0.704 M", "hi": "0.704 M"}, {"en": "1.423 M", "hi": "1.423 M"}, {"en": "1.17 M", "hi": "1.17 M"}, {"en": "1.173 M", "hi": "1.173 M"}]}, {"id": "chemistry-equilibrium_Q070", "difficulty": "hard", "question": {"en": "[JEE Main] For an atomic orbital with principal quantum number n = 7 and azimuthal l = 5, radial and angular nodes are:", "hi": "[JEE Main] क्वांटम संख्या n = 7 और l = 5 वाले परमाणु कक्षक में त्रिज्यीय व कोणीय नोड्स हैं:"}, "options": [{"en": "7 radial, 5 angular", "hi": "7 radial, 5 angular"}, {"en": "2 radial, 5 angular", "hi": "2 radial, 5 angular"}, {"en": "1 radial, 5 angular", "hi": "1 radial, 5 angular"}, {"en": "5 radial, 1 angular", "hi": "5 radial, 1 angular"}]}, {"id": "chemistry-equilibrium_Q071", "difficulty": "hard", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 3.1 and pK_a2 = 8.72. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 3.1 व pK_a2 = 8.72 है। विलयन का pH होगा:"}, "options": [{"en": "8.72", "hi": "8.72"}, {"en": "5.91", "hi": "5.91"}, {"en": "3.1", "hi": "3.1"}, {"en": "4.71", "hi": "4.71"}]}, {"id": "chemistry-equilibrium_Q072", "difficulty": "hard", "question": {"en": "[JEE Adv] 6 mol monatomic ideal gas goes reversibly from 339 K to 522 K with volume expanding 6×. ΔS/R equals:", "hi": "[JEE Adv] 6 मोल एकपरमाण्विक आदर्श गैस 339 K से 522 K तक फैलती है (आयतन 6 गुना)। ΔS/R है:"}, "options": [{"en": "16.136", "hi": "16.136"}, {"en": "7.318", "hi": "7.318"}, {"en": "14.636", "hi": "14.636"}, {"en": "10.751", "hi": "10.751"}]}, {"id": "chemistry-equilibrium_Q073", "difficulty": "hard", "question": {"en": "[Olympiad] Electrolyte AB₂ dissociates 41% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB₂ जल में 41% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "1.41", "hi": "1.41"}, {"en": "1.42", "hi": "1.42"}, {"en": "3.0", "hi": "3.0"}, {"en": "1.82", "hi": "1.82"}]}, {"id": "chemistry-equilibrium_Q074", "difficulty": "hard", "question": {"en": "[JEE Main] Mixing 347 mL of 0.7 M HCl with 182 mL of 0.19 M HCl yields final molarity:", "hi": "[JEE Main] 347 mL, 0.7 M HCl को 182 mL, 0.19 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "0.525 M", "hi": "0.525 M"}, {"en": "0.315 M", "hi": "0.315 M"}, {"en": "0.445 M", "hi": "0.445 M"}, {"en": "0.775 M", "hi": "0.775 M"}]}, {"id": "chemistry-equilibrium_Q075", "difficulty": "hard", "question": {"en": "[JEE Main] For an atomic orbital with principal quantum number n = 3 and azimuthal l = 1, radial and angular nodes are:", "hi": "[JEE Main] क्वांटम संख्या n = 3 और l = 1 वाले परमाणु कक्षक में त्रिज्यीय व कोणीय नोड्स हैं:"}, "options": [{"en": "1 radial, 1 angular", "hi": "1 radial, 1 angular"}, {"en": "3 radial, 1 angular", "hi": "3 radial, 1 angular"}, {"en": "1 radial, 1 angular (alt 1)", "hi": "1 radial, 1 angular (alt 1)"}, {"en": "2 radial, 1 angular", "hi": "2 radial, 1 angular"}]}, {"id": "chemistry-equilibrium_Q076", "difficulty": "hard", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 3.67 and pK_a2 = 9.27. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 3.67 व pK_a2 = 9.27 है। विलयन का pH होगा:"}, "options": [{"en": "6.47", "hi": "6.47"}, {"en": "9.27", "hi": "9.27"}, {"en": "5.27", "hi": "5.27"}, {"en": "3.67", "hi": "3.67"}]}, {"id": "chemistry-equilibrium_Q077", "difficulty": "hard", "question": {"en": "[JEE Adv] 1 mol monatomic ideal gas goes reversibly from 449 K to 814 K with volume expanding 7×. ΔS/R equals:", "hi": "[JEE Adv] 1 मोल एकपरमाण्विक आदर्श गैस 449 K से 814 K तक फैलती है (आयतन 7 गुना)। ΔS/R है:"}, "options": [{"en": "2.838", "hi": "2.838"}, {"en": "1.946", "hi": "1.946"}, {"en": "4.338", "hi": "4.338"}, {"en": "1.419", "hi": "1.419"}]}, {"id": "chemistry-equilibrium_Q078", "difficulty": "hard", "question": {"en": "[Olympiad] Electrolyte AB₃ dissociates 16% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB₃ जल में 16% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "4.0", "hi": "4.0"}, {"en": "1.48", "hi": "1.48"}, {"en": "1.16", "hi": "1.16"}, {"en": "1.08", "hi": "1.08"}]}, {"id": "chemistry-equilibrium_Q079", "difficulty": "hard", "question": {"en": "[JEE Main] Mixing 190 mL of 0.89 M HCl with 234 mL of 1.76 M HCl yields final molarity:", "hi": "[JEE Main] 190 mL, 0.89 M HCl को 234 mL, 1.76 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "0.822 M", "hi": "0.822 M"}, {"en": "1.37 M", "hi": "1.37 M"}, {"en": "1.62 M", "hi": "1.62 M"}, {"en": "1.325 M", "hi": "1.325 M"}]}, {"id": "chemistry-equilibrium_Q080", "difficulty": "hard", "question": {"en": "[JEE Main] For an atomic orbital with principal quantum number n = 4 and azimuthal l = 3, radial and angular nodes are:", "hi": "[JEE Main] क्वांटम संख्या n = 4 और l = 3 वाले परमाणु कक्षक में त्रिज्यीय व कोणीय नोड्स हैं:"}, "options": [{"en": "3 radial, 0 angular", "hi": "3 radial, 0 angular"}, {"en": "1 radial, 3 angular", "hi": "1 radial, 3 angular"}, {"en": "4 radial, 3 angular", "hi": "4 radial, 3 angular"}, {"en": "0 radial, 3 angular", "hi": "0 radial, 3 angular"}]}, {"id": "chemistry-equilibrium_Q081", "difficulty": "hard", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 3.28 and pK_a2 = 11.91. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 3.28 व pK_a2 = 11.91 है। विलयन का pH होगा:"}, "options": [{"en": "3.28", "hi": "3.28"}, {"en": "11.91", "hi": "11.91"}, {"en": "7.59", "hi": "7.59"}, {"en": "6.39", "hi": "6.39"}]}, {"id": "chemistry-equilibrium_Q082", "difficulty": "hard", "question": {"en": "[JEE Adv] 3 mol monatomic ideal gas goes reversibly from 315 K to 681 K with volume expanding 8×. ΔS/R equals:", "hi": "[JEE Adv] 3 मोल एकपरमाण्विक आदर्श गैस 315 K से 681 K तक फैलती है (आयतन 8 गुना)। ΔS/R है:"}, "options": [{"en": "9.708", "hi": "9.708"}, {"en": "11.208", "hi": "11.208"}, {"en": "6.238", "hi": "6.238"}, {"en": "4.854", "hi": "4.854"}]}, {"id": "chemistry-equilibrium_Q083", "difficulty": "hard", "question": {"en": "[JEE Adv] At 298 K, cell with n = 1 electrons has E° = 1.62 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 1 वाले सेल का E° = 1.62 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "32.0", "hi": "32.0"}, {"en": "55.0", "hi": "55.0"}, {"en": "27.5", "hi": "27.5"}, {"en": "13.8", "hi": "13.8"}]}, {"id": "chemistry-equilibrium_Q084", "difficulty": "hard", "question": {"en": "[Olympiad] Electrolyte AB dissociates 58% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB जल में 58% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "1.58", "hi": "1.58"}, {"en": "2.16", "hi": "2.16"}, {"en": "2.0", "hi": "2.0"}, {"en": "1.18", "hi": "1.18"}]}, {"id": "chemistry-equilibrium_Q085", "difficulty": "hard", "question": {"en": "[JEE Main] Mixing 283 mL of 0.1 M HCl with 154 mL of 2.44 M HCl yields final molarity:", "hi": "[JEE Main] 283 mL, 0.1 M HCl को 154 mL, 2.44 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "0.555 M", "hi": "0.555 M"}, {"en": "1.175 M", "hi": "1.175 M"}, {"en": "0.925 M", "hi": "0.925 M"}, {"en": "1.27 M", "hi": "1.27 M"}]}, {"id": "chemistry-equilibrium_Q086", "difficulty": "hard", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 6.57 and pK_a2 = 9.24. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 6.57 व pK_a2 = 9.24 है। विलयन का pH होगा:"}, "options": [{"en": "7.91", "hi": "7.91"}, {"en": "6.71", "hi": "6.71"}, {"en": "6.57", "hi": "6.57"}, {"en": "9.24", "hi": "9.24"}]}, {"id": "chemistry-equilibrium_Q087", "difficulty": "hard", "question": {"en": "[JEE Adv] 1 mol monatomic ideal gas goes reversibly from 255 K to 701 K with volume expanding 6×. ΔS/R equals:", "hi": "[JEE Adv] 1 मोल एकपरमाण्विक आदर्श गैस 255 K से 701 K तक फैलती है (आयतन 6 गुना)। ΔS/R है:"}, "options": [{"en": "3.309", "hi": "3.309"}, {"en": "1.655", "hi": "1.655"}, {"en": "4.809", "hi": "4.809"}, {"en": "1.792", "hi": "1.792"}]}, {"id": "chemistry-equilibrium_Q088", "difficulty": "hard", "question": {"en": "[JEE Adv] At 298 K, cell with n = 3 electrons has E° = 1.57 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 3 वाले सेल का E° = 1.57 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "159.6", "hi": "159.6"}, {"en": "84.3", "hi": "84.3"}, {"en": "79.8", "hi": "79.8"}, {"en": "39.9", "hi": "39.9"}]}, {"id": "chemistry-equilibrium_Q089", "difficulty": "hard", "question": {"en": "[Olympiad] Electrolyte AB dissociates 17% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB जल में 17% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "0.77", "hi": "0.77"}, {"en": "2.0", "hi": "2.0"}, {"en": "1.34", "hi": "1.34"}, {"en": "1.17", "hi": "1.17"}]}, {"id": "chemistry-equilibrium_Q090", "difficulty": "hard", "question": {"en": "[JEE Main] Mixing 461 mL of 1.94 M HCl with 211 mL of 2.19 M HCl yields final molarity:", "hi": "[JEE Main] 461 mL, 1.94 M HCl को 211 mL, 2.19 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "2.065 M", "hi": "2.065 M"}, {"en": "2.268 M", "hi": "2.268 M"}, {"en": "1.211 M", "hi": "1.211 M"}, {"en": "2.018 M", "hi": "2.018 M"}]}, {"id": "chemistry-equilibrium_Q091", "difficulty": "hard", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 6.48 and pK_a2 = 12.3. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 6.48 व pK_a2 = 12.3 है। विलयन का pH होगा:"}, "options": [{"en": "6.48", "hi": "6.48"}, {"en": "8.19", "hi": "8.19"}, {"en": "9.39", "hi": "9.39"}, {"en": "12.3", "hi": "12.3"}]}, {"id": "chemistry-equilibrium_Q092", "difficulty": "hard", "question": {"en": "[JEE Adv] 1 mol monatomic ideal gas goes reversibly from 372 K to 772 K with volume expanding 6×. ΔS/R equals:", "hi": "[JEE Adv] 1 मोल एकपरमाण्विक आदर्श गैस 372 K से 772 K तक फैलती है (आयतन 6 गुना)। ΔS/R है:"}, "options": [{"en": "1.792", "hi": "1.792"}, {"en": "2.887", "hi": "2.887"}, {"en": "1.444", "hi": "1.444"}, {"en": "4.387", "hi": "4.387"}]}, {"id": "chemistry-equilibrium_Q093", "difficulty": "hard", "question": {"en": "[JEE Adv] At 298 K, cell with n = 2 electrons has E° = 1.05 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 2 वाले सेल का E° = 1.05 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "71.2", "hi": "71.2"}, {"en": "40.1", "hi": "40.1"}, {"en": "17.8", "hi": "17.8"}, {"en": "35.6", "hi": "35.6"}]}, {"id": "chemistry-equilibrium_Q094", "difficulty": "hard", "question": {"en": "[Olympiad] Electrolyte AB₂ dissociates 54% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB₂ जल में 54% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "2.08", "hi": "2.08"}, {"en": "1.54", "hi": "1.54"}, {"en": "1.68", "hi": "1.68"}, {"en": "3.0", "hi": "3.0"}]}, {"id": "chemistry-equilibrium_Q095", "difficulty": "hard", "question": {"en": "[JEE Main] Mixing 71 mL of 1.48 M HCl with 359 mL of 0.41 M HCl yields final molarity:", "hi": "[JEE Main] 71 mL, 1.48 M HCl को 359 mL, 0.41 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "0.587 M", "hi": "0.587 M"}, {"en": "0.945 M", "hi": "0.945 M"}, {"en": "0.352 M", "hi": "0.352 M"}, {"en": "0.837 M", "hi": "0.837 M"}]}, {"id": "chemistry-equilibrium_Q096", "difficulty": "hard", "question": {"en": "[JEE Main] For an atomic orbital with principal quantum number n = 6 and azimuthal l = 2, radial and angular nodes are:", "hi": "[JEE Main] क्वांटम संख्या n = 6 और l = 2 वाले परमाणु कक्षक में त्रिज्यीय व कोणीय नोड्स हैं:"}, "options": [{"en": "3 radial, 2 angular", "hi": "3 radial, 2 angular"}, {"en": "2 radial, 3 angular", "hi": "2 radial, 3 angular"}, {"en": "6 radial, 2 angular", "hi": "6 radial, 2 angular"}, {"en": "4 radial, 2 angular", "hi": "4 radial, 2 angular"}]}, {"id": "chemistry-equilibrium_Q097", "difficulty": "hard", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 5.62 and pK_a2 = 11.41. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 5.62 व pK_a2 = 11.41 है। विलयन का pH होगा:"}, "options": [{"en": "11.41", "hi": "11.41"}, {"en": "8.52", "hi": "8.52"}, {"en": "5.62", "hi": "5.62"}, {"en": "7.32", "hi": "7.32"}]}, {"id": "chemistry-equilibrium_Q098", "difficulty": "hard", "question": {"en": "[JEE Adv] 5 mol monatomic ideal gas goes reversibly from 315 K to 640 K with volume expanding 8×. ΔS/R equals:", "hi": "[JEE Adv] 5 मोल एकपरमाण्विक आदर्श गैस 315 K से 640 K तक फैलती है (आयतन 8 गुना)। ΔS/R है:"}, "options": [{"en": "15.714", "hi": "15.714"}, {"en": "7.857", "hi": "7.857"}, {"en": "10.397", "hi": "10.397"}, {"en": "17.214", "hi": "17.214"}]}, {"id": "chemistry-equilibrium_Q099", "difficulty": "hard", "question": {"en": "[JEE Adv] At 298 K, cell with n = 2 electrons has E° = 0.21 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 2 वाले सेल का E° = 0.21 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "7.1", "hi": "7.1"}, {"en": "3.5", "hi": "3.5"}, {"en": "14.2", "hi": "14.2"}, {"en": "11.6", "hi": "11.6"}]}, {"id": "chemistry-equilibrium_Q100", "difficulty": "hard", "question": {"en": "[Olympiad] Electrolyte AB₃ dissociates 21% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB₃ जल में 21% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "1.21", "hi": "1.21"}, {"en": "4.0", "hi": "4.0"}, {"en": "1.63", "hi": "1.63"}, {"en": "1.23", "hi": "1.23"}]}, {"id": "chemistry-equilibrium_Q101", "difficulty": "hard", "question": {"en": "[JEE Main] Mixing 488 mL of 2.12 M HCl with 435 mL of 0.42 M HCl yields final molarity:", "hi": "[JEE Main] 488 mL, 2.12 M HCl को 435 mL, 0.42 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "1.569 M", "hi": "1.569 M"}, {"en": "1.27 M", "hi": "1.27 M"}, {"en": "0.791 M", "hi": "0.791 M"}, {"en": "1.319 M", "hi": "1.319 M"}]}, {"id": "chemistry-equilibrium_Q102", "difficulty": "hard", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 6.56 and pK_a2 = 8.98. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 6.56 व pK_a2 = 8.98 है। विलयन का pH होगा:"}, "options": [{"en": "6.56", "hi": "6.56"}, {"en": "7.77", "hi": "7.77"}, {"en": "6.57", "hi": "6.57"}, {"en": "8.98", "hi": "8.98"}]}, {"id": "chemistry-equilibrium_Q103", "difficulty": "hard", "question": {"en": "[JEE Adv] 1 mol monatomic ideal gas goes reversibly from 450 K to 808 K with volume expanding 4×. ΔS/R equals:", "hi": "[JEE Adv] 1 मोल एकपरमाण्विक आदर्श गैस 450 K से 808 K तक फैलती है (आयतन 4 गुना)। ΔS/R है:"}, "options": [{"en": "2.264", "hi": "2.264"}, {"en": "3.764", "hi": "3.764"}, {"en": "1.132", "hi": "1.132"}, {"en": "1.386", "hi": "1.386"}]}, {"id": "chemistry-equilibrium_Q104", "difficulty": "hard", "question": {"en": "[JEE Adv] At 298 K, cell with n = 1 electrons has E° = 0.7 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 1 वाले सेल का E° = 0.7 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "16.4", "hi": "16.4"}, {"en": "23.8", "hi": "23.8"}, {"en": "11.9", "hi": "11.9"}, {"en": "6.0", "hi": "6.0"}]}, {"id": "chemistry-equilibrium_Q105", "difficulty": "hard", "question": {"en": "[Olympiad] Electrolyte AB₂ dissociates 72% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB₂ जल में 72% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "2.44", "hi": "2.44"}, {"en": "1.72", "hi": "1.72"}, {"en": "2.04", "hi": "2.04"}, {"en": "3.0", "hi": "3.0"}]}, {"id": "chemistry-equilibrium_Q106", "difficulty": "hard", "question": {"en": "[JEE Main] Mixing 135 mL of 2.0 M HCl with 365 mL of 0.7 M HCl yields final molarity:", "hi": "[JEE Main] 135 mL, 2.0 M HCl को 365 mL, 0.7 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "0.631 M", "hi": "0.631 M"}, {"en": "1.301 M", "hi": "1.301 M"}, {"en": "1.051 M", "hi": "1.051 M"}, {"en": "1.35 M", "hi": "1.35 M"}]}, {"id": "chemistry-equilibrium_Q107", "difficulty": "hard", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 6.26 and pK_a2 = 12.05. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 6.26 व pK_a2 = 12.05 है। विलयन का pH होगा:"}, "options": [{"en": "7.96", "hi": "7.96"}, {"en": "6.26", "hi": "6.26"}, {"en": "9.16", "hi": "9.16"}, {"en": "12.05", "hi": "12.05"}]}, {"id": "chemistry-equilibrium_Q108", "difficulty": "hard", "question": {"en": "[JEE Adv] 6 mol monatomic ideal gas goes reversibly from 360 K to 585 K with volume expanding 7×. ΔS/R equals:", "hi": "[JEE Adv] 6 मोल एकपरमाण्विक आदर्श गैस 360 K से 585 K तक फैलती है (आयतन 7 गुना)। ΔS/R है:"}, "options": [{"en": "8.023", "hi": "8.023"}, {"en": "11.675", "hi": "11.675"}, {"en": "16.045", "hi": "16.045"}, {"en": "17.545", "hi": "17.545"}]}, {"id": "chemistry-equilibrium_Q109", "difficulty": "hard", "question": {"en": "[JEE Adv] At 298 K, cell with n = 2 electrons has E° = 0.94 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 2 वाले सेल का E° = 0.94 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "36.4", "hi": "36.4"}, {"en": "63.8", "hi": "63.8"}, {"en": "31.9", "hi": "31.9"}, {"en": "15.9", "hi": "15.9"}]}, {"id": "chemistry-equilibrium_Q110", "difficulty": "hard", "question": {"en": "[Olympiad] Electrolyte AB dissociates 55% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB जल में 55% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "1.55", "hi": "1.55"}, {"en": "2.0", "hi": "2.0"}, {"en": "1.15", "hi": "1.15"}, {"en": "2.1", "hi": "2.1"}]}, {"id": "chemistry-equilibrium_Q111", "difficulty": "hard", "question": {"en": "[JEE Main] Mixing 431 mL of 2.43 M HCl with 196 mL of 2.36 M HCl yields final molarity:", "hi": "[JEE Main] 431 mL, 2.43 M HCl को 196 mL, 2.36 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "2.658 M", "hi": "2.658 M"}, {"en": "1.445 M", "hi": "1.445 M"}, {"en": "2.395 M", "hi": "2.395 M"}, {"en": "2.408 M", "hi": "2.408 M"}]}, {"id": "chemistry-equilibrium_Q112", "difficulty": "hard", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 5.53 and pK_a2 = 8.65. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 5.53 व pK_a2 = 8.65 है। विलयन का pH होगा:"}, "options": [{"en": "8.65", "hi": "8.65"}, {"en": "5.53", "hi": "5.53"}, {"en": "7.09", "hi": "7.09"}, {"en": "5.89", "hi": "5.89"}]}, {"id": "chemistry-equilibrium_Q113", "difficulty": "hard", "question": {"en": "[JEE Adv] 1 mol monatomic ideal gas goes reversibly from 381 K to 872 K with volume expanding 3×. ΔS/R equals:", "hi": "[JEE Adv] 1 मोल एकपरमाण्विक आदर्श गैस 381 K से 872 K तक फैलती है (आयतन 3 गुना)। ΔS/R है:"}, "options": [{"en": "2.341", "hi": "2.341"}, {"en": "1.099", "hi": "1.099"}, {"en": "1.171", "hi": "1.171"}, {"en": "3.841", "hi": "3.841"}]}, {"id": "chemistry-equilibrium_Q114", "difficulty": "hard", "question": {"en": "[JEE Adv] At 298 K, cell with n = 2 electrons has E° = 1.6 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 2 वाले सेल का E° = 1.6 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "108.4", "hi": "108.4"}, {"en": "54.2", "hi": "54.2"}, {"en": "27.1", "hi": "27.1"}, {"en": "58.7", "hi": "58.7"}]}, {"id": "chemistry-equilibrium_Q115", "difficulty": "hard", "question": {"en": "[JEE Main] Mixing 126 mL of 0.62 M HCl with 370 mL of 2.13 M HCl yields final molarity:", "hi": "[JEE Main] 126 mL, 0.62 M HCl को 370 mL, 2.13 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "1.048 M", "hi": "1.048 M"}, {"en": "1.746 M", "hi": "1.746 M"}, {"en": "1.996 M", "hi": "1.996 M"}, {"en": "1.375 M", "hi": "1.375 M"}]}, {"id": "chemistry-equilibrium_Q116", "difficulty": "hard", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 3.43 and pK_a2 = 12.19. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 3.43 व pK_a2 = 12.19 है। विलयन का pH होगा:"}, "options": [{"en": "7.81", "hi": "7.81"}, {"en": "6.61", "hi": "6.61"}, {"en": "3.43", "hi": "3.43"}, {"en": "12.19", "hi": "12.19"}]}, {"id": "chemistry-equilibrium_Q117", "difficulty": "hard", "question": {"en": "[JEE Adv] 3 mol monatomic ideal gas goes reversibly from 303 K to 890 K with volume expanding 2×. ΔS/R equals:", "hi": "[JEE Adv] 3 मोल एकपरमाण्विक आदर्श गैस 303 K से 890 K तक फैलती है (आयतन 2 गुना)। ΔS/R है:"}, "options": [{"en": "3.464", "hi": "3.464"}, {"en": "6.928", "hi": "6.928"}, {"en": "8.428", "hi": "8.428"}, {"en": "2.079", "hi": "2.079"}]}, {"id": "chemistry-equilibrium_Q118", "difficulty": "hard", "question": {"en": "[JEE Adv] At 298 K, cell with n = 2 electrons has E° = 1.51 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 2 वाले सेल का E° = 1.51 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "102.4", "hi": "102.4"}, {"en": "25.6", "hi": "25.6"}, {"en": "55.7", "hi": "55.7"}, {"en": "51.2", "hi": "51.2"}]}, {"id": "chemistry-equilibrium_Q119", "difficulty": "hard", "question": {"en": "[Olympiad] Electrolyte AB₃ dissociates 41% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB₃ जल में 41% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "1.83", "hi": "1.83"}, {"en": "1.41", "hi": "1.41"}, {"en": "4.0", "hi": "4.0"}, {"en": "2.23", "hi": "2.23"}]}, {"id": "chemistry-equilibrium_Q120", "difficulty": "hard", "question": {"en": "[JEE Main] Mixing 475 mL of 1.24 M HCl with 169 mL of 1.71 M HCl yields final molarity:", "hi": "[JEE Main] 475 mL, 1.24 M HCl को 169 mL, 1.71 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "1.613 M", "hi": "1.613 M"}, {"en": "1.363 M", "hi": "1.363 M"}, {"en": "0.818 M", "hi": "0.818 M"}, {"en": "1.475 M", "hi": "1.475 M"}]}, {"id": "chemistry-equilibrium_Q121", "difficulty": "hard", "question": {"en": "[JEE Main] For an atomic orbital with principal quantum number n = 8 and azimuthal l = 4, radial and angular nodes are:", "hi": "[JEE Main] क्वांटम संख्या n = 8 और l = 4 वाले परमाणु कक्षक में त्रिज्यीय व कोणीय नोड्स हैं:"}, "options": [{"en": "3 radial, 4 angular", "hi": "3 radial, 4 angular"}, {"en": "4 radial, 3 angular", "hi": "4 radial, 3 angular"}, {"en": "8 radial, 4 angular", "hi": "8 radial, 4 angular"}, {"en": "4 radial, 4 angular", "hi": "4 radial, 4 angular"}]}, {"id": "chemistry-equilibrium_Q122", "difficulty": "hard", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 2.79 and pK_a2 = 10.29. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 2.79 व pK_a2 = 10.29 है। विलयन का pH होगा:"}, "options": [{"en": "10.29", "hi": "10.29"}, {"en": "5.34", "hi": "5.34"}, {"en": "6.54", "hi": "6.54"}, {"en": "2.79", "hi": "2.79"}]}, {"id": "chemistry-equilibrium_Q123", "difficulty": "hard", "question": {"en": "[JEE Adv] 2 mol monatomic ideal gas goes reversibly from 399 K to 692 K with volume expanding 8×. ΔS/R equals:", "hi": "[JEE Adv] 2 मोल एकपरमाण्विक आदर्श गैस 399 K से 692 K तक फैलती है (आयतन 8 गुना)। ΔS/R है:"}, "options": [{"en": "7.311", "hi": "7.311"}, {"en": "2.905", "hi": "2.905"}, {"en": "5.811", "hi": "5.811"}, {"en": "4.159", "hi": "4.159"}]}, {"id": "chemistry-equilibrium_Q124", "difficulty": "hard", "question": {"en": "[JEE Adv] At 298 K, cell with n = 1 electrons has E° = 1.29 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 1 वाले सेल का E° = 1.29 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "21.9", "hi": "21.9"}, {"en": "26.4", "hi": "26.4"}, {"en": "43.8", "hi": "43.8"}, {"en": "10.9", "hi": "10.9"}]}, {"id": "chemistry-equilibrium_Q125", "difficulty": "hard", "question": {"en": "[Olympiad] Electrolyte AB₃ dissociates 28% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB₃ जल में 28% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "4.0", "hi": "4.0"}, {"en": "1.44", "hi": "1.44"}, {"en": "1.84", "hi": "1.84"}, {"en": "1.28", "hi": "1.28"}]}, {"id": "chemistry-equilibrium_Q126", "difficulty": "hard", "question": {"en": "[JEE Main] Mixing 327 mL of 2.04 M HCl with 64 mL of 0.81 M HCl yields final molarity:", "hi": "[JEE Main] 327 mL, 2.04 M HCl को 64 mL, 0.81 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "2.089 M", "hi": "2.089 M"}, {"en": "1.103 M", "hi": "1.103 M"}, {"en": "1.425 M", "hi": "1.425 M"}, {"en": "1.839 M", "hi": "1.839 M"}]}, {"id": "chemistry-equilibrium_Q127", "difficulty": "hard", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 6.77 and pK_a2 = 12.12. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 6.77 व pK_a2 = 12.12 है। विलयन का pH होगा:"}, "options": [{"en": "8.25", "hi": "8.25"}, {"en": "9.45", "hi": "9.45"}, {"en": "12.12", "hi": "12.12"}, {"en": "6.77", "hi": "6.77"}]}, {"id": "chemistry-equilibrium_Q128", "difficulty": "hard", "question": {"en": "[JEE Adv] 5 mol monatomic ideal gas goes reversibly from 281 K to 701 K with volume expanding 5×. ΔS/R equals:", "hi": "[JEE Adv] 5 मोल एकपरमाण्विक आदर्श गैस 281 K से 701 K तक फैलती है (आयतन 5 गुना)। ΔS/R है:"}, "options": [{"en": "14.903", "hi": "14.903"}, {"en": "16.403", "hi": "16.403"}, {"en": "7.452", "hi": "7.452"}, {"en": "8.047", "hi": "8.047"}]}, {"id": "chemistry-equilibrium_Q129", "difficulty": "hard", "question": {"en": "[JEE Adv] At 298 K, cell with n = 3 electrons has E° = 1.6 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 3 वाले सेल का E° = 1.6 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "81.4", "hi": "81.4"}, {"en": "85.9", "hi": "85.9"}, {"en": "40.7", "hi": "40.7"}, {"en": "162.8", "hi": "162.8"}]}, {"id": "chemistry-equilibrium_Q130", "difficulty": "hard", "question": {"en": "[JEE Main] Mixing 186 mL of 0.63 M HCl with 263 mL of 2.31 M HCl yields final molarity:", "hi": "[JEE Main] 186 mL, 0.63 M HCl को 263 mL, 2.31 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "1.864 M", "hi": "1.864 M"}, {"en": "1.47 M", "hi": "1.47 M"}, {"en": "0.968 M", "hi": "0.968 M"}, {"en": "1.614 M", "hi": "1.614 M"}]}, {"id": "chemistry-equilibrium_Q131", "difficulty": "hard", "question": {"en": "[JEE Main] For an atomic orbital with principal quantum number n = 5 and azimuthal l = 1, radial and angular nodes are:", "hi": "[JEE Main] क्वांटम संख्या n = 5 और l = 1 वाले परमाणु कक्षक में त्रिज्यीय व कोणीय नोड्स हैं:"}, "options": [{"en": "4 radial, 1 angular", "hi": "4 radial, 1 angular"}, {"en": "1 radial, 3 angular", "hi": "1 radial, 3 angular"}, {"en": "5 radial, 1 angular", "hi": "5 radial, 1 angular"}, {"en": "3 radial, 1 angular", "hi": "3 radial, 1 angular"}]}, {"id": "chemistry-equilibrium_Q132", "difficulty": "hard", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 4.31 and pK_a2 = 9.01. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 4.31 व pK_a2 = 9.01 है। विलयन का pH होगा:"}, "options": [{"en": "5.46", "hi": "5.46"}, {"en": "9.01", "hi": "9.01"}, {"en": "4.31", "hi": "4.31"}, {"en": "6.66", "hi": "6.66"}]}, {"id": "chemistry-equilibrium_Q133", "difficulty": "hard", "question": {"en": "[JEE Adv] 1 mol monatomic ideal gas goes reversibly from 394 K to 617 K with volume expanding 2×. ΔS/R equals:", "hi": "[JEE Adv] 1 मोल एकपरमाण्विक आदर्श गैस 394 K से 617 K तक फैलती है (आयतन 2 गुना)। ΔS/R है:"}, "options": [{"en": "0.693", "hi": "0.693"}, {"en": "1.366", "hi": "1.366"}, {"en": "0.683", "hi": "0.683"}, {"en": "2.866", "hi": "2.866"}]}, {"id": "chemistry-equilibrium_Q134", "difficulty": "hard", "question": {"en": "[JEE Adv] At 298 K, cell with n = 3 electrons has E° = 0.88 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 3 वाले सेल का E° = 0.88 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "49.2", "hi": "49.2"}, {"en": "44.7", "hi": "44.7"}, {"en": "89.4", "hi": "89.4"}, {"en": "22.4", "hi": "22.4"}]}, {"id": "chemistry-equilibrium_Q135", "difficulty": "hard", "question": {"en": "[Olympiad] Electrolyte AB₃ dissociates 46% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB₃ जल में 46% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "2.38", "hi": "2.38"}, {"en": "4.0", "hi": "4.0"}, {"en": "1.46", "hi": "1.46"}, {"en": "1.98", "hi": "1.98"}]}, {"id": "chemistry-equilibrium_Q136", "difficulty": "hard", "question": {"en": "[JEE Main] Mixing 333 mL of 0.52 M HCl with 81 mL of 1.58 M HCl yields final molarity:", "hi": "[JEE Main] 333 mL, 0.52 M HCl को 81 mL, 1.58 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "1.05 M", "hi": "1.05 M"}, {"en": "0.436 M", "hi": "0.436 M"}, {"en": "0.977 M", "hi": "0.977 M"}, {"en": "0.727 M", "hi": "0.727 M"}]}, {"id": "chemistry-equilibrium_Q137", "difficulty": "hard", "question": {"en": "[JEE Main] For an atomic orbital with principal quantum number n = 8 and azimuthal l = 0, radial and angular nodes are:", "hi": "[JEE Main] क्वांटम संख्या n = 8 और l = 0 वाले परमाणु कक्षक में त्रिज्यीय व कोणीय नोड्स हैं:"}, "options": [{"en": "8 radial, 0 angular", "hi": "8 radial, 0 angular"}, {"en": "7 radial, 0 angular (alt 1)", "hi": "7 radial, 0 angular (alt 1)"}, {"en": "0 radial, 7 angular", "hi": "0 radial, 7 angular"}, {"en": "7 radial, 0 angular", "hi": "7 radial, 0 angular"}]}, {"id": "chemistry-equilibrium_Q138", "difficulty": "hard", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 4.31 and pK_a2 = 9.66. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 4.31 व pK_a2 = 9.66 है। विलयन का pH होगा:"}, "options": [{"en": "9.66", "hi": "9.66"}, {"en": "6.98", "hi": "6.98"}, {"en": "4.31", "hi": "4.31"}, {"en": "5.78", "hi": "5.78"}]}, {"id": "chemistry-equilibrium_Q139", "difficulty": "hard", "question": {"en": "[JEE Adv] 5 mol monatomic ideal gas goes reversibly from 298 K to 595 K with volume expanding 4×. ΔS/R equals:", "hi": "[JEE Adv] 5 मोल एकपरमाण्विक आदर्श गैस 298 K से 595 K तक फैलती है (आयतन 4 गुना)। ΔS/R है:"}, "options": [{"en": "6.059", "hi": "6.059"}, {"en": "13.617", "hi": "13.617"}, {"en": "12.117", "hi": "12.117"}, {"en": "6.931", "hi": "6.931"}]}, {"id": "chemistry-equilibrium_Q140", "difficulty": "hard", "question": {"en": "[JEE Adv] At 298 K, cell with n = 3 electrons has E° = 0.28 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 3 वाले सेल का E° = 0.28 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "18.7", "hi": "18.7"}, {"en": "14.2", "hi": "14.2"}, {"en": "7.1", "hi": "7.1"}, {"en": "28.4", "hi": "28.4"}]}, {"id": "chemistry-equilibrium_Q141", "difficulty": "hard", "question": {"en": "[Olympiad] Electrolyte AB₂ dissociates 42% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB₂ जल में 42% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "3.0", "hi": "3.0"}, {"en": "1.42", "hi": "1.42"}, {"en": "1.84", "hi": "1.84"}, {"en": "1.44", "hi": "1.44"}]}, {"id": "chemistry-equilibrium_Q142", "difficulty": "hard", "question": {"en": "[JEE Main] Mixing 346 mL of 0.5 M HCl with 82 mL of 1.44 M HCl yields final molarity:", "hi": "[JEE Main] 346 mL, 0.5 M HCl को 82 mL, 1.44 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "0.68 M", "hi": "0.68 M"}, {"en": "0.93 M", "hi": "0.93 M"}, {"en": "0.408 M", "hi": "0.408 M"}, {"en": "0.97 M", "hi": "0.97 M"}]}, {"id": "chemistry-equilibrium_Q143", "difficulty": "hard", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 3.92 and pK_a2 = 8.96. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 3.92 व pK_a2 = 8.96 है। विलयन का pH होगा:"}, "options": [{"en": "6.44", "hi": "6.44"}, {"en": "8.96", "hi": "8.96"}, {"en": "3.92", "hi": "3.92"}, {"en": "5.24", "hi": "5.24"}]}, {"id": "chemistry-equilibrium_Q144", "difficulty": "hard", "question": {"en": "[JEE Adv] 1 mol monatomic ideal gas goes reversibly from 292 K to 864 K with volume expanding 4×. ΔS/R equals:", "hi": "[JEE Adv] 1 मोल एकपरमाण्विक आदर्श गैस 292 K से 864 K तक फैलती है (आयतन 4 गुना)। ΔS/R है:"}, "options": [{"en": "1.386", "hi": "1.386"}, {"en": "4.514", "hi": "4.514"}, {"en": "1.507", "hi": "1.507"}, {"en": "3.014", "hi": "3.014"}]}, {"id": "chemistry-equilibrium_Q145", "difficulty": "hard", "question": {"en": "[JEE Adv] At 298 K, cell with n = 3 electrons has E° = 0.87 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 3 वाले सेल का E° = 0.87 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "44.2", "hi": "44.2"}, {"en": "88.4", "hi": "88.4"}, {"en": "48.7", "hi": "48.7"}, {"en": "22.1", "hi": "22.1"}]}, {"id": "chemistry-equilibrium_Q146", "difficulty": "hard", "question": {"en": "[Olympiad] Electrolyte AB dissociates 34% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB जल में 34% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "1.68", "hi": "1.68"}, {"en": "1.34", "hi": "1.34"}, {"en": "0.94", "hi": "0.94"}, {"en": "2.0", "hi": "2.0"}]}, {"id": "chemistry-equilibrium_Q147", "difficulty": "hard", "question": {"en": "[JEE Main] Mixing 336 mL of 1.2 M HCl with 282 mL of 1.22 M HCl yields final molarity:", "hi": "[JEE Main] 336 mL, 1.2 M HCl को 282 mL, 1.22 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "1.21 M", "hi": "1.21 M"}, {"en": "1.459 M", "hi": "1.459 M"}, {"en": "1.209 M", "hi": "1.209 M"}, {"en": "0.725 M", "hi": "0.725 M"}]}, {"id": "chemistry-equilibrium_Q148", "difficulty": "hard", "question": {"en": "[JEE Main] For an atomic orbital with principal quantum number n = 6 and azimuthal l = 4, radial and angular nodes are:", "hi": "[JEE Main] क्वांटम संख्या n = 6 और l = 4 वाले परमाणु कक्षक में त्रिज्यीय व कोणीय नोड्स हैं:"}, "options": [{"en": "1 radial, 4 angular", "hi": "1 radial, 4 angular"}, {"en": "2 radial, 4 angular", "hi": "2 radial, 4 angular"}, {"en": "6 radial, 4 angular", "hi": "6 radial, 4 angular"}, {"en": "4 radial, 1 angular", "hi": "4 radial, 1 angular"}]}, {"id": "chemistry-equilibrium_Q149", "difficulty": "hard", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 4.38 and pK_a2 = 11.33. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 4.38 व pK_a2 = 11.33 है। विलयन का pH होगा:"}, "options": [{"en": "4.38", "hi": "4.38"}, {"en": "6.66", "hi": "6.66"}, {"en": "11.33", "hi": "11.33"}, {"en": "7.86", "hi": "7.86"}]}, {"id": "chemistry-equilibrium_Q150", "difficulty": "hard", "question": {"en": "[JEE Adv] 3 mol monatomic ideal gas goes reversibly from 291 K to 824 K with volume expanding 8×. ΔS/R equals:", "hi": "[JEE Adv] 3 मोल एकपरमाण्विक आदर्श गैस 291 K से 824 K तक फैलती है (आयतन 8 गुना)। ΔS/R है:"}, "options": [{"en": "12.422", "hi": "12.422"}, {"en": "6.238", "hi": "6.238"}, {"en": "10.922", "hi": "10.922"}, {"en": "5.461", "hi": "5.461"}]}, {"id": "chemistry-equilibrium_Q151", "difficulty": "hard", "question": {"en": "[JEE Adv] At 298 K, cell with n = 1 electrons has E° = 0.22 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 1 वाले सेल का E° = 0.22 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "3.7", "hi": "3.7"}, {"en": "1.9", "hi": "1.9"}, {"en": "8.2", "hi": "8.2"}, {"en": "7.4", "hi": "7.4"}]}, {"id": "chemistry-equilibrium_Q152", "difficulty": "hard", "question": {"en": "[Olympiad] Electrolyte AB₂ dissociates 37% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB₂ जल में 37% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "1.37", "hi": "1.37"}, {"en": "3.0", "hi": "3.0"}, {"en": "1.34", "hi": "1.34"}, {"en": "1.74", "hi": "1.74"}]}, {"id": "chemistry-equilibrium_Q153", "difficulty": "hard", "question": {"en": "[JEE Main] Mixing 375 mL of 2.23 M HCl with 482 mL of 1.18 M HCl yields final molarity:", "hi": "[JEE Main] 375 mL, 2.23 M HCl को 482 mL, 1.18 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "1.889 M", "hi": "1.889 M"}, {"en": "1.639 M", "hi": "1.639 M"}, {"en": "1.705 M", "hi": "1.705 M"}, {"en": "0.983 M", "hi": "0.983 M"}]}, {"id": "chemistry-equilibrium_Q154", "difficulty": "hard", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 3.71 and pK_a2 = 9.85. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 3.71 व pK_a2 = 9.85 है। विलयन का pH होगा:"}, "options": [{"en": "9.85", "hi": "9.85"}, {"en": "3.71", "hi": "3.71"}, {"en": "5.58", "hi": "5.58"}, {"en": "6.78", "hi": "6.78"}]}, {"id": "chemistry-equilibrium_Q155", "difficulty": "hard", "question": {"en": "[JEE Adv] 2 mol monatomic ideal gas goes reversibly from 383 K to 570 K with volume expanding 2×. ΔS/R equals:", "hi": "[JEE Adv] 2 मोल एकपरमाण्विक आदर्श गैस 383 K से 570 K तक फैलती है (आयतन 2 गुना)। ΔS/R है:"}, "options": [{"en": "2.579", "hi": "2.579"}, {"en": "4.079", "hi": "4.079"}, {"en": "1.386", "hi": "1.386"}, {"en": "1.29", "hi": "1.29"}]}, {"id": "chemistry-equilibrium_Q156", "difficulty": "hard", "question": {"en": "[Olympiad] Electrolyte AB dissociates 18% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB जल में 18% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "2.0", "hi": "2.0"}, {"en": "1.18", "hi": "1.18"}, {"en": "0.78", "hi": "0.78"}, {"en": "1.36", "hi": "1.36"}]}, {"id": "chemistry-equilibrium_Q157", "difficulty": "hard", "question": {"en": "[JEE Main] Mixing 187 mL of 1.64 M HCl with 309 mL of 1.4 M HCl yields final molarity:", "hi": "[JEE Main] 187 mL, 1.64 M HCl को 309 mL, 1.4 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "1.52 M", "hi": "1.52 M"}, {"en": "1.74 M", "hi": "1.74 M"}, {"en": "0.894 M", "hi": "0.894 M"}, {"en": "1.49 M", "hi": "1.49 M"}]}, {"id": "chemistry-equilibrium_Q158", "difficulty": "hard", "question": {"en": "[JEE Main] For an atomic orbital with principal quantum number n = 6 and azimuthal l = 3, radial and angular nodes are:", "hi": "[JEE Main] क्वांटम संख्या n = 6 और l = 3 वाले परमाणु कक्षक में त्रिज्यीय व कोणीय नोड्स हैं:"}, "options": [{"en": "3 radial, 2 angular", "hi": "3 radial, 2 angular"}, {"en": "3 radial, 3 angular", "hi": "3 radial, 3 angular"}, {"en": "2 radial, 3 angular", "hi": "2 radial, 3 angular"}, {"en": "6 radial, 3 angular", "hi": "6 radial, 3 angular"}]}, {"id": "chemistry-equilibrium_Q159", "difficulty": "hard", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 6.38 and pK_a2 = 10.53. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 6.38 व pK_a2 = 10.53 है। विलयन का pH होगा:"}, "options": [{"en": "10.53", "hi": "10.53"}, {"en": "7.26", "hi": "7.26"}, {"en": "6.38", "hi": "6.38"}, {"en": "8.46", "hi": "8.46"}]}, {"id": "chemistry-equilibrium_Q160", "difficulty": "hard", "question": {"en": "[JEE Adv] 6 mol monatomic ideal gas goes reversibly from 354 K to 687 K with volume expanding 5×. ΔS/R equals:", "hi": "[JEE Adv] 6 मोल एकपरमाण्विक आदर्श गैस 354 K से 687 K तक फैलती है (आयतन 5 गुना)। ΔS/R है:"}, "options": [{"en": "9.657", "hi": "9.657"}, {"en": "15.624", "hi": "15.624"}, {"en": "7.812", "hi": "7.812"}, {"en": "17.124", "hi": "17.124"}]}, {"id": "chemistry-equilibrium_Q161", "difficulty": "hard", "question": {"en": "[JEE Adv] At 298 K, cell with n = 2 electrons has E° = 0.32 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 2 वाले सेल का E° = 0.32 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "21.6", "hi": "21.6"}, {"en": "15.3", "hi": "15.3"}, {"en": "5.4", "hi": "5.4"}, {"en": "10.8", "hi": "10.8"}]}, {"id": "chemistry-equilibrium_Q162", "difficulty": "hard", "question": {"en": "[Olympiad] Electrolyte AB₂ dissociates 66% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB₂ जल में 66% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "1.66", "hi": "1.66"}, {"en": "3.0", "hi": "3.0"}, {"en": "1.92", "hi": "1.92"}, {"en": "2.32", "hi": "2.32"}]}, {"id": "chemistry-equilibrium_Q163", "difficulty": "hard", "question": {"en": "[JEE Main] Mixing 176 mL of 2.48 M HCl with 230 mL of 2.5 M HCl yields final molarity:", "hi": "[JEE Main] 176 mL, 2.48 M HCl को 230 mL, 2.5 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "2.491 M", "hi": "2.491 M"}, {"en": "2.49 M", "hi": "2.49 M"}, {"en": "1.495 M", "hi": "1.495 M"}, {"en": "2.741 M", "hi": "2.741 M"}]}, {"id": "chemistry-equilibrium_Q164", "difficulty": "hard", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 3.69 and pK_a2 = 10.92. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 3.69 व pK_a2 = 10.92 है। विलयन का pH होगा:"}, "options": [{"en": "7.3", "hi": "7.3"}, {"en": "6.1", "hi": "6.1"}, {"en": "3.69", "hi": "3.69"}, {"en": "10.92", "hi": "10.92"}]}, {"id": "chemistry-equilibrium_Q165", "difficulty": "hard", "question": {"en": "[JEE Adv] 5 mol monatomic ideal gas goes reversibly from 356 K to 868 K with volume expanding 5×. ΔS/R equals:", "hi": "[JEE Adv] 5 मोल एकपरमाण्विक आदर्श गैस 356 K से 868 K तक फैलती है (आयतन 5 गुना)। ΔS/R है:"}, "options": [{"en": "7.366", "hi": "7.366"}, {"en": "8.047", "hi": "8.047"}, {"en": "14.732", "hi": "14.732"}, {"en": "16.232", "hi": "16.232"}]}, {"id": "chemistry-equilibrium_Q166", "difficulty": "hard", "question": {"en": "[JEE Adv] At 298 K, cell with n = 3 electrons has E° = 0.21 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 3 वाले सेल का E° = 0.21 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "15.2", "hi": "15.2"}, {"en": "5.3", "hi": "5.3"}, {"en": "21.4", "hi": "21.4"}, {"en": "10.7", "hi": "10.7"}]}, {"id": "chemistry-equilibrium_Q167", "difficulty": "hard", "question": {"en": "[JEE Main] Mixing 77 mL of 0.61 M HCl with 228 mL of 1.71 M HCl yields final molarity:", "hi": "[JEE Main] 77 mL, 0.61 M HCl को 228 mL, 1.71 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "1.682 M", "hi": "1.682 M"}, {"en": "1.16 M", "hi": "1.16 M"}, {"en": "1.432 M", "hi": "1.432 M"}, {"en": "0.859 M", "hi": "0.859 M"}]}, {"id": "chemistry-equilibrium_Q168", "difficulty": "hard", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 5.56 and pK_a2 = 12.48. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 5.56 व pK_a2 = 12.48 है। विलयन का pH होगा:"}, "options": [{"en": "7.82", "hi": "7.82"}, {"en": "5.56", "hi": "5.56"}, {"en": "9.02", "hi": "9.02"}, {"en": "12.48", "hi": "12.48"}]}, {"id": "chemistry-equilibrium_Q169", "difficulty": "hard", "question": {"en": "[JEE Adv] 2 mol monatomic ideal gas goes reversibly from 272 K to 670 K with volume expanding 2×. ΔS/R equals:", "hi": "[JEE Adv] 2 मोल एकपरमाण्विक आदर्श गैस 272 K से 670 K तक फैलती है (आयतन 2 गुना)। ΔS/R है:"}, "options": [{"en": "2.046", "hi": "2.046"}, {"en": "1.386", "hi": "1.386"}, {"en": "5.591", "hi": "5.591"}, {"en": "4.091", "hi": "4.091"}]}, {"id": "chemistry-equilibrium_Q170", "difficulty": "hard", "question": {"en": "[JEE Adv] At 298 K, cell with n = 2 electrons has E° = 0.67 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 2 वाले सेल का E° = 0.67 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "45.4", "hi": "45.4"}, {"en": "27.2", "hi": "27.2"}, {"en": "11.3", "hi": "11.3"}, {"en": "22.7", "hi": "22.7"}]}, {"id": "chemistry-equilibrium_Q171", "difficulty": "hard", "question": {"en": "[Olympiad] Electrolyte AB₂ dissociates 30% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB₂ जल में 30% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "1.3", "hi": "1.3"}, {"en": "1.2", "hi": "1.2"}, {"en": "3.0", "hi": "3.0"}, {"en": "1.6", "hi": "1.6"}]}, {"id": "chemistry-equilibrium_Q172", "difficulty": "hard", "question": {"en": "[JEE Main] Mixing 72 mL of 1.14 M HCl with 164 mL of 0.63 M HCl yields final molarity:", "hi": "[JEE Main] 72 mL, 1.14 M HCl को 164 mL, 0.63 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "0.472 M", "hi": "0.472 M"}, {"en": "0.885 M", "hi": "0.885 M"}, {"en": "0.786 M", "hi": "0.786 M"}, {"en": "1.036 M", "hi": "1.036 M"}]}, {"id": "chemistry-equilibrium_Q173", "difficulty": "hard", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 5.28 and pK_a2 = 8.4. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 5.28 व pK_a2 = 8.4 है। विलयन का pH होगा:"}, "options": [{"en": "5.64", "hi": "5.64"}, {"en": "5.28", "hi": "5.28"}, {"en": "8.4", "hi": "8.4"}, {"en": "6.84", "hi": "6.84"}]}, {"id": "chemistry-equilibrium_Q174", "difficulty": "hard", "question": {"en": "[JEE Adv] 3 mol monatomic ideal gas goes reversibly from 314 K to 708 K with volume expanding 4×. ΔS/R equals:", "hi": "[JEE Adv] 3 मोल एकपरमाण्विक आदर्श गैस 314 K से 708 K तक फैलती है (आयतन 4 गुना)। ΔS/R है:"}, "options": [{"en": "7.818", "hi": "7.818"}, {"en": "4.159", "hi": "4.159"}, {"en": "3.909", "hi": "3.909"}, {"en": "9.318", "hi": "9.318"}]}, {"id": "chemistry-equilibrium_Q175", "difficulty": "hard", "question": {"en": "[JEE Adv] At 298 K, cell with n = 2 electrons has E° = 1.13 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 2 वाले सेल का E° = 1.13 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "76.6", "hi": "76.6"}, {"en": "42.8", "hi": "42.8"}, {"en": "38.3", "hi": "38.3"}, {"en": "19.1", "hi": "19.1"}]}, {"id": "chemistry-equilibrium_Q176", "difficulty": "hard", "question": {"en": "[Olympiad] Electrolyte AB dissociates 73% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB जल में 73% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "1.73", "hi": "1.73"}, {"en": "2.46", "hi": "2.46"}, {"en": "1.33", "hi": "1.33"}, {"en": "2.0", "hi": "2.0"}]}, {"id": "chemistry-equilibrium_Q177", "difficulty": "hard", "question": {"en": "[JEE Main] Mixing 199 mL of 1.66 M HCl with 290 mL of 1.61 M HCl yields final molarity:", "hi": "[JEE Main] 199 mL, 1.66 M HCl को 290 mL, 1.61 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "1.63 M", "hi": "1.63 M"}, {"en": "1.88 M", "hi": "1.88 M"}, {"en": "1.635 M", "hi": "1.635 M"}, {"en": "0.978 M", "hi": "0.978 M"}]}, {"id": "chemistry-equilibrium_Q178", "difficulty": "hard", "question": {"en": "[JEE Main] For an atomic orbital with principal quantum number n = 5 and azimuthal l = 0, radial and angular nodes are:", "hi": "[JEE Main] क्वांटम संख्या n = 5 और l = 0 वाले परमाणु कक्षक में त्रिज्यीय व कोणीय नोड्स हैं:"}, "options": [{"en": "4 radial, 0 angular", "hi": "4 radial, 0 angular"}, {"en": "4 radial, 0 angular (alt 1)", "hi": "4 radial, 0 angular (alt 1)"}, {"en": "5 radial, 0 angular", "hi": "5 radial, 0 angular"}, {"en": "0 radial, 4 angular", "hi": "0 radial, 4 angular"}]}, {"id": "chemistry-equilibrium_Q179", "difficulty": "hard", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 3.11 and pK_a2 = 11.24. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 3.11 व pK_a2 = 11.24 है। विलयन का pH होगा:"}, "options": [{"en": "11.24", "hi": "11.24"}, {"en": "5.97", "hi": "5.97"}, {"en": "7.17", "hi": "7.17"}, {"en": "3.11", "hi": "3.11"}]}, {"id": "chemistry-equilibrium_Q180", "difficulty": "hard", "question": {"en": "[JEE Adv] 3 mol monatomic ideal gas goes reversibly from 385 K to 620 K with volume expanding 5×. ΔS/R equals:", "hi": "[JEE Adv] 3 मोल एकपरमाण्विक आदर्श गैस 385 K से 620 K तक फैलती है (आयतन 5 गुना)। ΔS/R है:"}, "options": [{"en": "4.828", "hi": "4.828"}, {"en": "3.486", "hi": "3.486"}, {"en": "6.972", "hi": "6.972"}, {"en": "8.472", "hi": "8.472"}]}, {"id": "chemistry-equilibrium_Q181", "difficulty": "hard", "question": {"en": "[JEE Adv] At 298 K, cell with n = 2 electrons has E° = 1.07 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 2 वाले सेल का E° = 1.07 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "72.6", "hi": "72.6"}, {"en": "18.1", "hi": "18.1"}, {"en": "40.8", "hi": "40.8"}, {"en": "36.3", "hi": "36.3"}]}, {"id": "chemistry-equilibrium_Q182", "difficulty": "hard", "question": {"en": "[Olympiad] Electrolyte AB₃ dissociates 66% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB₃ जल में 66% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "1.66", "hi": "1.66"}, {"en": "2.58", "hi": "2.58"}, {"en": "4.0", "hi": "4.0"}, {"en": "2.98", "hi": "2.98"}]}, {"id": "chemistry-equilibrium_Q183", "difficulty": "hard", "question": {"en": "[JEE Main] Mixing 374 mL of 0.17 M HCl with 457 mL of 2.14 M HCl yields final molarity:", "hi": "[JEE Main] 374 mL, 0.17 M HCl को 457 mL, 2.14 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "1.503 M", "hi": "1.503 M"}, {"en": "1.253 M", "hi": "1.253 M"}, {"en": "0.752 M", "hi": "0.752 M"}, {"en": "1.155 M", "hi": "1.155 M"}]}, {"id": "chemistry-equilibrium_Q184", "difficulty": "hard", "question": {"en": "[JEE Main] For an atomic orbital with principal quantum number n = 7 and azimuthal l = 3, radial and angular nodes are:", "hi": "[JEE Main] क्वांटम संख्या n = 7 और l = 3 वाले परमाणु कक्षक में त्रिज्यीय व कोणीय नोड्स हैं:"}, "options": [{"en": "4 radial, 3 angular", "hi": "4 radial, 3 angular"}, {"en": "3 radial, 3 angular (alt 1)", "hi": "3 radial, 3 angular (alt 1)"}, {"en": "3 radial, 3 angular", "hi": "3 radial, 3 angular"}, {"en": "7 radial, 3 angular", "hi": "7 radial, 3 angular"}]}, {"id": "chemistry-equilibrium_Q185", "difficulty": "hard", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 5.85 and pK_a2 = 11.55. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 5.85 व pK_a2 = 11.55 है। विलयन का pH होगा:"}, "options": [{"en": "8.7", "hi": "8.7"}, {"en": "11.55", "hi": "11.55"}, {"en": "7.5", "hi": "7.5"}, {"en": "5.85", "hi": "5.85"}]}, {"id": "chemistry-equilibrium_Q186", "difficulty": "hard", "question": {"en": "[JEE Adv] 6 mol monatomic ideal gas goes reversibly from 338 K to 895 K with volume expanding 2×. ΔS/R equals:", "hi": "[JEE Adv] 6 मोल एकपरमाण्विक आदर्श गैस 338 K से 895 K तक फैलती है (आयतन 2 गुना)। ΔS/R है:"}, "options": [{"en": "4.159", "hi": "4.159"}, {"en": "12.923", "hi": "12.923"}, {"en": "6.462", "hi": "6.462"}, {"en": "14.423", "hi": "14.423"}]}, {"id": "chemistry-equilibrium_Q187", "difficulty": "hard", "question": {"en": "[JEE Adv] At 298 K, cell with n = 2 electrons has E° = 1.33 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 2 वाले सेल का E° = 1.33 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "45.1", "hi": "45.1"}, {"en": "49.6", "hi": "49.6"}, {"en": "22.6", "hi": "22.6"}, {"en": "90.2", "hi": "90.2"}]}, {"id": "chemistry-equilibrium_Q188", "difficulty": "hard", "question": {"en": "[Olympiad] Electrolyte AB₃ dissociates 43% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB₃ जल में 43% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "1.43", "hi": "1.43"}, {"en": "1.89", "hi": "1.89"}, {"en": "4.0", "hi": "4.0"}, {"en": "2.29", "hi": "2.29"}]}, {"id": "chemistry-equilibrium_Q189", "difficulty": "hard", "question": {"en": "[JEE Main] Mixing 112 mL of 0.9 M HCl with 443 mL of 0.74 M HCl yields final molarity:", "hi": "[JEE Main] 112 mL, 0.9 M HCl को 443 mL, 0.74 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "0.82 M", "hi": "0.82 M"}, {"en": "0.772 M", "hi": "0.772 M"}, {"en": "1.022 M", "hi": "1.022 M"}, {"en": "0.463 M", "hi": "0.463 M"}]}, {"id": "chemistry-equilibrium_Q190", "difficulty": "hard", "question": {"en": "[JEE Main] For an atomic orbital with principal quantum number n = 2 and azimuthal l = 0, radial and angular nodes are:", "hi": "[JEE Main] क्वांटम संख्या n = 2 और l = 0 वाले परमाणु कक्षक में त्रिज्यीय व कोणीय नोड्स हैं:"}, "options": [{"en": "2 radial, 0 angular", "hi": "2 radial, 0 angular"}, {"en": "1 radial, 0 angular", "hi": "1 radial, 0 angular"}, {"en": "0 radial, 1 angular", "hi": "0 radial, 1 angular"}, {"en": "1 radial, 0 angular (alt 1)", "hi": "1 radial, 0 angular (alt 1)"}]}, {"id": "chemistry-equilibrium_Q191", "difficulty": "hard", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 4.94 and pK_a2 = 11.47. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 4.94 व pK_a2 = 11.47 है। विलयन का pH होगा:"}, "options": [{"en": "11.47", "hi": "11.47"}, {"en": "8.21", "hi": "8.21"}, {"en": "4.94", "hi": "4.94"}, {"en": "7.01", "hi": "7.01"}]}, {"id": "chemistry-equilibrium_Q192", "difficulty": "hard", "question": {"en": "[JEE Adv] 3 mol monatomic ideal gas goes reversibly from 443 K to 780 K with volume expanding 4×. ΔS/R equals:", "hi": "[JEE Adv] 3 मोल एकपरमाण्विक आदर्श गैस 443 K से 780 K तक फैलती है (आयतन 4 गुना)। ΔS/R है:"}, "options": [{"en": "6.705", "hi": "6.705"}, {"en": "8.205", "hi": "8.205"}, {"en": "4.159", "hi": "4.159"}, {"en": "3.353", "hi": "3.353"}]}, {"id": "chemistry-equilibrium_Q193", "difficulty": "hard", "question": {"en": "[JEE Adv] At 298 K, cell with n = 2 electrons has E° = 1.15 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 2 वाले सेल का E° = 1.15 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "43.5", "hi": "43.5"}, {"en": "19.5", "hi": "19.5"}, {"en": "39.0", "hi": "39.0"}, {"en": "78.0", "hi": "78.0"}]}, {"id": "chemistry-equilibrium_Q194", "difficulty": "hard", "question": {"en": "[Olympiad] Electrolyte AB₂ dissociates 62% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB₂ जल में 62% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "1.84", "hi": "1.84"}, {"en": "2.24", "hi": "2.24"}, {"en": "3.0", "hi": "3.0"}, {"en": "1.62", "hi": "1.62"}]}, {"id": "chemistry-equilibrium_Q195", "difficulty": "hard", "question": {"en": "[JEE Main] Mixing 148 mL of 1.1 M HCl with 88 mL of 2.36 M HCl yields final molarity:", "hi": "[JEE Main] 148 mL, 1.1 M HCl को 88 mL, 2.36 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "1.73 M", "hi": "1.73 M"}, {"en": "1.82 M", "hi": "1.82 M"}, {"en": "1.57 M", "hi": "1.57 M"}, {"en": "0.942 M", "hi": "0.942 M"}]}, {"id": "chemistry-equilibrium_Q196", "difficulty": "hard", "question": {"en": "[JEE Main] For an atomic orbital with principal quantum number n = 8 and azimuthal l = 5, radial and angular nodes are:", "hi": "[JEE Main] क्वांटम संख्या n = 8 और l = 5 वाले परमाणु कक्षक में त्रिज्यीय व कोणीय नोड्स हैं:"}, "options": [{"en": "2 radial, 5 angular", "hi": "2 radial, 5 angular"}, {"en": "3 radial, 5 angular", "hi": "3 radial, 5 angular"}, {"en": "8 radial, 5 angular", "hi": "8 radial, 5 angular"}, {"en": "5 radial, 2 angular", "hi": "5 radial, 2 angular"}]}, {"id": "chemistry-equilibrium_Q197", "difficulty": "hard", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 6.53 and pK_a2 = 12.43. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 6.53 व pK_a2 = 12.43 है। विलयन का pH होगा:"}, "options": [{"en": "9.48", "hi": "9.48"}, {"en": "12.43", "hi": "12.43"}, {"en": "8.28", "hi": "8.28"}, {"en": "6.53", "hi": "6.53"}]}, {"id": "chemistry-equilibrium_Q198", "difficulty": "hard", "question": {"en": "[JEE Adv] 1 mol monatomic ideal gas goes reversibly from 255 K to 524 K with volume expanding 6×. ΔS/R equals:", "hi": "[JEE Adv] 1 मोल एकपरमाण्विक आदर्श गैस 255 K से 524 K तक फैलती है (आयतन 6 गुना)। ΔS/R है:"}, "options": [{"en": "1.792", "hi": "1.792"}, {"en": "1.436", "hi": "1.436"}, {"en": "2.872", "hi": "2.872"}, {"en": "4.372", "hi": "4.372"}]}, {"id": "chemistry-equilibrium_Q199", "difficulty": "hard", "question": {"en": "[JEE Adv] At 298 K, cell with n = 2 electrons has E° = 0.7 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 2 वाले सेल का E° = 0.7 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "23.7", "hi": "23.7"}, {"en": "28.2", "hi": "28.2"}, {"en": "11.8", "hi": "11.8"}, {"en": "47.4", "hi": "47.4"}]}, {"id": "chemistry-equilibrium_Q200", "difficulty": "hard", "question": {"en": "[Olympiad] Electrolyte AB₃ dissociates 22% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB₃ जल में 22% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "1.26", "hi": "1.26"}, {"en": "4.0", "hi": "4.0"}, {"en": "1.66", "hi": "1.66"}, {"en": "1.22", "hi": "1.22"}]}, {"id": "chemistry-equilibrium_Q201", "difficulty": "hard", "question": {"en": "[JEE Main] Mixing 385 mL of 1.39 M HCl with 176 mL of 0.26 M HCl yields final molarity:", "hi": "[JEE Main] 385 mL, 1.39 M HCl को 176 mL, 0.26 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "0.621 M", "hi": "0.621 M"}, {"en": "0.825 M", "hi": "0.825 M"}, {"en": "1.285 M", "hi": "1.285 M"}, {"en": "1.035 M", "hi": "1.035 M"}]}, {"id": "chemistry-equilibrium_Q202", "difficulty": "hard", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 4.49 and pK_a2 = 12.19. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 4.49 व pK_a2 = 12.19 है। विलयन का pH होगा:"}, "options": [{"en": "12.19", "hi": "12.19"}, {"en": "4.49", "hi": "4.49"}, {"en": "8.34", "hi": "8.34"}, {"en": "7.14", "hi": "7.14"}]}, {"id": "chemistry-equilibrium_Q203", "difficulty": "hard", "question": {"en": "[JEE Adv] 1 mol monatomic ideal gas goes reversibly from 360 K to 534 K with volume expanding 5×. ΔS/R equals:", "hi": "[JEE Adv] 1 मोल एकपरमाण्विक आदर्श गैस 360 K से 534 K तक फैलती है (आयतन 5 गुना)। ΔS/R है:"}, "options": [{"en": "3.701", "hi": "3.701"}, {"en": "1.609", "hi": "1.609"}, {"en": "1.101", "hi": "1.101"}, {"en": "2.201", "hi": "2.201"}]}, {"id": "chemistry-equilibrium_Q204", "difficulty": "hard", "question": {"en": "[JEE Adv] At 298 K, cell with n = 1 electrons has E° = 0.46 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 1 वाले सेल का E° = 0.46 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "7.8", "hi": "7.8"}, {"en": "12.3", "hi": "12.3"}, {"en": "15.6", "hi": "15.6"}, {"en": "3.9", "hi": "3.9"}]}, {"id": "chemistry-equilibrium_Q205", "difficulty": "hard", "question": {"en": "[Olympiad] Electrolyte AB₂ dissociates 63% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB₂ जल में 63% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "3.0", "hi": "3.0"}, {"en": "1.86", "hi": "1.86"}, {"en": "2.26", "hi": "2.26"}, {"en": "1.63", "hi": "1.63"}]}, {"id": "chemistry-equilibrium_Q206", "difficulty": "hard", "question": {"en": "[JEE Main] Mixing 410 mL of 2.4 M HCl with 233 mL of 0.92 M HCl yields final molarity:", "hi": "[JEE Main] 410 mL, 2.4 M HCl को 233 mL, 0.92 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "1.66 M", "hi": "1.66 M"}, {"en": "1.864 M", "hi": "1.864 M"}, {"en": "2.114 M", "hi": "2.114 M"}, {"en": "1.118 M", "hi": "1.118 M"}]}, {"id": "chemistry-equilibrium_Q207", "difficulty": "hard", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 2.87 and pK_a2 = 8.8. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 2.87 व pK_a2 = 8.8 है। विलयन का pH होगा:"}, "options": [{"en": "4.64", "hi": "4.64"}, {"en": "8.8", "hi": "8.8"}, {"en": "2.87", "hi": "2.87"}, {"en": "5.84", "hi": "5.84"}]}, {"id": "chemistry-equilibrium_Q208", "difficulty": "hard", "question": {"en": "[JEE Adv] 1 mol monatomic ideal gas goes reversibly from 436 K to 754 K with volume expanding 7×. ΔS/R equals:", "hi": "[JEE Adv] 1 मोल एकपरमाण्विक आदर्श गैस 436 K से 754 K तक फैलती है (आयतन 7 गुना)। ΔS/R है:"}, "options": [{"en": "1.946", "hi": "1.946"}, {"en": "4.268", "hi": "4.268"}, {"en": "1.384", "hi": "1.384"}, {"en": "2.768", "hi": "2.768"}]}, {"id": "chemistry-equilibrium_Q209", "difficulty": "hard", "question": {"en": "[JEE Adv] At 298 K, cell with n = 1 electrons has E° = 0.67 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 1 वाले सेल का E° = 0.67 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "15.9", "hi": "15.9"}, {"en": "22.8", "hi": "22.8"}, {"en": "5.7", "hi": "5.7"}, {"en": "11.4", "hi": "11.4"}]}, {"id": "chemistry-equilibrium_Q210", "difficulty": "hard", "question": {"en": "[Olympiad] Electrolyte AB dissociates 37% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB जल में 37% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "2.0", "hi": "2.0"}, {"en": "0.97", "hi": "0.97"}, {"en": "1.37", "hi": "1.37"}, {"en": "1.74", "hi": "1.74"}]}, {"id": "chemistry-equilibrium_Q211", "difficulty": "olympiad", "question": {"en": "[JEE Main] Mixing 312 mL of 0.58 M HCl with 288 mL of 0.25 M HCl yields final molarity:", "hi": "[JEE Main] 312 mL, 0.58 M HCl को 288 mL, 0.25 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "0.422 M", "hi": "0.422 M"}, {"en": "0.415 M", "hi": "0.415 M"}, {"en": "0.253 M", "hi": "0.253 M"}, {"en": "0.672 M", "hi": "0.672 M"}]}, {"id": "chemistry-equilibrium_Q212", "difficulty": "olympiad", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 5.57 and pK_a2 = 9.93. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 5.57 व pK_a2 = 9.93 है। विलयन का pH होगा:"}, "options": [{"en": "9.93", "hi": "9.93"}, {"en": "5.57", "hi": "5.57"}, {"en": "6.55", "hi": "6.55"}, {"en": "7.75", "hi": "7.75"}]}, {"id": "chemistry-equilibrium_Q213", "difficulty": "olympiad", "question": {"en": "[JEE Adv] 6 mol monatomic ideal gas goes reversibly from 264 K to 703 K with volume expanding 6×. ΔS/R equals:", "hi": "[JEE Adv] 6 मोल एकपरमाण्विक आदर्श गैस 264 K से 703 K तक फैलती है (आयतन 6 गुना)। ΔS/R है:"}, "options": [{"en": "10.751", "hi": "10.751"}, {"en": "9.783", "hi": "9.783"}, {"en": "21.065", "hi": "21.065"}, {"en": "19.565", "hi": "19.565"}]}, {"id": "chemistry-equilibrium_Q214", "difficulty": "olympiad", "question": {"en": "[JEE Main] Mixing 470 mL of 0.4 M HCl with 425 mL of 1.04 M HCl yields final molarity:", "hi": "[JEE Main] 470 mL, 0.4 M HCl को 425 mL, 1.04 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "0.704 M", "hi": "0.704 M"}, {"en": "0.72 M", "hi": "0.72 M"}, {"en": "0.954 M", "hi": "0.954 M"}, {"en": "0.422 M", "hi": "0.422 M"}]}, {"id": "chemistry-equilibrium_Q215", "difficulty": "olympiad", "question": {"en": "[JEE Main] For an atomic orbital with principal quantum number n = 4 and azimuthal l = 2, radial and angular nodes are:", "hi": "[JEE Main] क्वांटम संख्या n = 4 और l = 2 वाले परमाणु कक्षक में त्रिज्यीय व कोणीय नोड्स हैं:"}, "options": [{"en": "2 radial, 1 angular", "hi": "2 radial, 1 angular"}, {"en": "1 radial, 2 angular", "hi": "1 radial, 2 angular"}, {"en": "4 radial, 2 angular", "hi": "4 radial, 2 angular"}, {"en": "2 radial, 2 angular", "hi": "2 radial, 2 angular"}]}, {"id": "chemistry-equilibrium_Q216", "difficulty": "olympiad", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 6.45 and pK_a2 = 10.85. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 6.45 व pK_a2 = 10.85 है। विलयन का pH होगा:"}, "options": [{"en": "6.45", "hi": "6.45"}, {"en": "10.85", "hi": "10.85"}, {"en": "7.45", "hi": "7.45"}, {"en": "8.65", "hi": "8.65"}]}, {"id": "chemistry-equilibrium_Q217", "difficulty": "olympiad", "question": {"en": "[JEE Adv] 4 mol monatomic ideal gas goes reversibly from 302 K to 852 K with volume expanding 5×. ΔS/R equals:", "hi": "[JEE Adv] 4 मोल एकपरमाण्विक आदर्श गैस 302 K से 852 K तक फैलती है (आयतन 5 गुना)। ΔS/R है:"}, "options": [{"en": "6.33", "hi": "6.33"}, {"en": "6.438", "hi": "6.438"}, {"en": "14.161", "hi": "14.161"}, {"en": "12.661", "hi": "12.661"}]}, {"id": "chemistry-equilibrium_Q218", "difficulty": "olympiad", "question": {"en": "[JEE Adv] At 298 K, cell with n = 3 electrons has E° = 0.99 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 3 वाले सेल का E° = 0.99 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "50.3", "hi": "50.3"}, {"en": "100.6", "hi": "100.6"}, {"en": "25.1", "hi": "25.1"}, {"en": "54.8", "hi": "54.8"}]}, {"id": "chemistry-equilibrium_Q219", "difficulty": "olympiad", "question": {"en": "[Olympiad] Electrolyte AB₃ dissociates 30% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB₃ जल में 30% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "1.5", "hi": "1.5"}, {"en": "1.3", "hi": "1.3"}, {"en": "1.9", "hi": "1.9"}, {"en": "4.0", "hi": "4.0"}]}, {"id": "chemistry-equilibrium_Q220", "difficulty": "olympiad", "question": {"en": "[JEE Main] Mixing 185 mL of 0.22 M HCl with 438 mL of 2.09 M HCl yields final molarity:", "hi": "[JEE Main] 185 mL, 0.22 M HCl को 438 mL, 2.09 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "1.535 M", "hi": "1.535 M"}, {"en": "1.155 M", "hi": "1.155 M"}, {"en": "1.785 M", "hi": "1.785 M"}, {"en": "0.921 M", "hi": "0.921 M"}]}, {"id": "chemistry-equilibrium_Q221", "difficulty": "olympiad", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 2.61 and pK_a2 = 9.96. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 2.61 व pK_a2 = 9.96 है। विलयन का pH होगा:"}, "options": [{"en": "2.61", "hi": "2.61"}, {"en": "5.09", "hi": "5.09"}, {"en": "6.29", "hi": "6.29"}, {"en": "9.96", "hi": "9.96"}]}, {"id": "chemistry-equilibrium_Q222", "difficulty": "olympiad", "question": {"en": "[JEE Adv] 2 mol monatomic ideal gas goes reversibly from 439 K to 691 K with volume expanding 7×. ΔS/R equals:", "hi": "[JEE Adv] 2 मोल एकपरमाण्विक आदर्श गैस 439 K से 691 K तक फैलती है (आयतन 7 गुना)। ΔS/R है:"}, "options": [{"en": "6.753", "hi": "6.753"}, {"en": "3.892", "hi": "3.892"}, {"en": "5.253", "hi": "5.253"}, {"en": "2.627", "hi": "2.627"}]}, {"id": "chemistry-equilibrium_Q223", "difficulty": "olympiad", "question": {"en": "[JEE Adv] At 298 K, cell with n = 1 electrons has E° = 1.66 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 1 वाले सेल का E° = 1.66 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "14.1", "hi": "14.1"}, {"en": "56.2", "hi": "56.2"}, {"en": "28.1", "hi": "28.1"}, {"en": "32.6", "hi": "32.6"}]}, {"id": "chemistry-equilibrium_Q224", "difficulty": "olympiad", "question": {"en": "[Olympiad] Electrolyte AB₂ dissociates 59% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB₂ जल में 59% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "1.78", "hi": "1.78"}, {"en": "3.0", "hi": "3.0"}, {"en": "2.18", "hi": "2.18"}, {"en": "1.59", "hi": "1.59"}]}, {"id": "chemistry-equilibrium_Q225", "difficulty": "olympiad", "question": {"en": "[JEE Main] Mixing 68 mL of 1.44 M HCl with 238 mL of 0.14 M HCl yields final molarity:", "hi": "[JEE Main] 68 mL, 1.44 M HCl को 238 mL, 0.14 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "0.429 M", "hi": "0.429 M"}, {"en": "0.79 M", "hi": "0.79 M"}, {"en": "0.679 M", "hi": "0.679 M"}, {"en": "0.257 M", "hi": "0.257 M"}]}, {"id": "chemistry-equilibrium_Q226", "difficulty": "olympiad", "question": {"en": "[JEE Main] For an atomic orbital with principal quantum number n = 5 and azimuthal l = 3, radial and angular nodes are:", "hi": "[JEE Main] क्वांटम संख्या n = 5 और l = 3 वाले परमाणु कक्षक में त्रिज्यीय व कोणीय नोड्स हैं:"}, "options": [{"en": "1 radial, 3 angular", "hi": "1 radial, 3 angular"}, {"en": "2 radial, 3 angular", "hi": "2 radial, 3 angular"}, {"en": "5 radial, 3 angular", "hi": "5 radial, 3 angular"}, {"en": "3 radial, 1 angular", "hi": "3 radial, 1 angular"}]}, {"id": "chemistry-equilibrium_Q227", "difficulty": "olympiad", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 2.91 and pK_a2 = 9.27. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 2.91 व pK_a2 = 9.27 है। विलयन का pH होगा:"}, "options": [{"en": "2.91", "hi": "2.91"}, {"en": "9.27", "hi": "9.27"}, {"en": "4.89", "hi": "4.89"}, {"en": "6.09", "hi": "6.09"}]}, {"id": "chemistry-equilibrium_Q228", "difficulty": "olympiad", "question": {"en": "[JEE Adv] 1 mol monatomic ideal gas goes reversibly from 350 K to 506 K with volume expanding 6×. ΔS/R equals:", "hi": "[JEE Adv] 1 मोल एकपरमाण्विक आदर्श गैस 350 K से 506 K तक फैलती है (आयतन 6 गुना)। ΔS/R है:"}, "options": [{"en": "1.792", "hi": "1.792"}, {"en": "2.345", "hi": "2.345"}, {"en": "3.845", "hi": "3.845"}, {"en": "1.173", "hi": "1.173"}]}, {"id": "chemistry-equilibrium_Q229", "difficulty": "olympiad", "question": {"en": "[JEE Adv] At 298 K, cell with n = 1 electrons has E° = 1.68 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 1 वाले सेल का E° = 1.68 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "28.5", "hi": "28.5"}, {"en": "57.0", "hi": "57.0"}, {"en": "14.2", "hi": "14.2"}, {"en": "33.0", "hi": "33.0"}]}, {"id": "chemistry-equilibrium_Q230", "difficulty": "olympiad", "question": {"en": "[Olympiad] Electrolyte AB dissociates 30% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB जल में 30% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "0.9", "hi": "0.9"}, {"en": "1.6", "hi": "1.6"}, {"en": "1.3", "hi": "1.3"}, {"en": "2.0", "hi": "2.0"}]}, {"id": "chemistry-equilibrium_Q231", "difficulty": "olympiad", "question": {"en": "[JEE Main] Mixing 388 mL of 1.93 M HCl with 140 mL of 1.2 M HCl yields final molarity:", "hi": "[JEE Main] 388 mL, 1.93 M HCl को 140 mL, 1.2 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "1.565 M", "hi": "1.565 M"}, {"en": "1.986 M", "hi": "1.986 M"}, {"en": "1.042 M", "hi": "1.042 M"}, {"en": "1.736 M", "hi": "1.736 M"}]}, {"id": "chemistry-equilibrium_Q232", "difficulty": "olympiad", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 6.29 and pK_a2 = 11.44. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 6.29 व pK_a2 = 11.44 है। विलयन का pH होगा:"}, "options": [{"en": "6.29", "hi": "6.29"}, {"en": "7.67", "hi": "7.67"}, {"en": "11.44", "hi": "11.44"}, {"en": "8.87", "hi": "8.87"}]}, {"id": "chemistry-equilibrium_Q233", "difficulty": "olympiad", "question": {"en": "[JEE Adv] 3 mol monatomic ideal gas goes reversibly from 384 K to 673 K with volume expanding 2×. ΔS/R equals:", "hi": "[JEE Adv] 3 मोल एकपरमाण्विक आदर्श गैस 384 K से 673 K तक फैलती है (आयतन 2 गुना)। ΔS/R है:"}, "options": [{"en": "2.079", "hi": "2.079"}, {"en": "6.104", "hi": "6.104"}, {"en": "2.302", "hi": "2.302"}, {"en": "4.604", "hi": "4.604"}]}, {"id": "chemistry-equilibrium_Q234", "difficulty": "olympiad", "question": {"en": "[JEE Adv] At 298 K, cell with n = 3 electrons has E° = 1.73 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 3 वाले सेल का E° = 1.73 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "176.0", "hi": "176.0"}, {"en": "44.0", "hi": "44.0"}, {"en": "92.5", "hi": "92.5"}, {"en": "88.0", "hi": "88.0"}]}, {"id": "chemistry-equilibrium_Q235", "difficulty": "olympiad", "question": {"en": "[Olympiad] Electrolyte AB₃ dissociates 90% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB₃ जल में 90% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "3.3", "hi": "3.3"}, {"en": "1.9", "hi": "1.9"}, {"en": "4.0", "hi": "4.0"}, {"en": "3.7", "hi": "3.7"}]}, {"id": "chemistry-equilibrium_Q236", "difficulty": "olympiad", "question": {"en": "[JEE Main] Mixing 345 mL of 2.17 M HCl with 407 mL of 0.46 M HCl yields final molarity:", "hi": "[JEE Main] 345 mL, 2.17 M HCl को 407 mL, 0.46 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "1.315 M", "hi": "1.315 M"}, {"en": "0.747 M", "hi": "0.747 M"}, {"en": "1.245 M", "hi": "1.245 M"}, {"en": "1.495 M", "hi": "1.495 M"}]}, {"id": "chemistry-equilibrium_Q237", "difficulty": "olympiad", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 3.13 and pK_a2 = 9.09. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 3.13 व pK_a2 = 9.09 है। विलयन का pH होगा:"}, "options": [{"en": "3.13", "hi": "3.13"}, {"en": "6.11", "hi": "6.11"}, {"en": "9.09", "hi": "9.09"}, {"en": "4.91", "hi": "4.91"}]}, {"id": "chemistry-equilibrium_Q238", "difficulty": "olympiad", "question": {"en": "[JEE Adv] 4 mol monatomic ideal gas goes reversibly from 259 K to 660 K with volume expanding 5×. ΔS/R equals:", "hi": "[JEE Adv] 4 मोल एकपरमाण्विक आदर्श गैस 259 K से 660 K तक फैलती है (आयतन 5 गुना)। ΔS/R है:"}, "options": [{"en": "6.438", "hi": "6.438"}, {"en": "13.55", "hi": "13.55"}, {"en": "12.05", "hi": "12.05"}, {"en": "6.025", "hi": "6.025"}]}, {"id": "chemistry-equilibrium_Q239", "difficulty": "olympiad", "question": {"en": "[JEE Adv] At 298 K, cell with n = 1 electrons has E° = 1.44 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 1 वाले सेल का E° = 1.44 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "28.9", "hi": "28.9"}, {"en": "48.8", "hi": "48.8"}, {"en": "24.4", "hi": "24.4"}, {"en": "12.2", "hi": "12.2"}]}, {"id": "chemistry-equilibrium_Q240", "difficulty": "olympiad", "question": {"en": "[Olympiad] Electrolyte AB dissociates 53% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB जल में 53% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "1.53", "hi": "1.53"}, {"en": "2.06", "hi": "2.06"}, {"en": "2.0", "hi": "2.0"}, {"en": "1.13", "hi": "1.13"}]}, {"id": "chemistry-equilibrium_Q241", "difficulty": "olympiad", "question": {"en": "[JEE Main] Mixing 469 mL of 2.07 M HCl with 442 mL of 1.61 M HCl yields final molarity:", "hi": "[JEE Main] 469 mL, 2.07 M HCl को 442 mL, 1.61 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "1.847 M", "hi": "1.847 M"}, {"en": "1.108 M", "hi": "1.108 M"}, {"en": "1.84 M", "hi": "1.84 M"}, {"en": "2.097 M", "hi": "2.097 M"}]}, {"id": "chemistry-equilibrium_Q242", "difficulty": "olympiad", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 4.22 and pK_a2 = 10.83. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 4.22 व pK_a2 = 10.83 है। विलयन का pH होगा:"}, "options": [{"en": "4.22", "hi": "4.22"}, {"en": "6.33", "hi": "6.33"}, {"en": "10.83", "hi": "10.83"}, {"en": "7.53", "hi": "7.53"}]}, {"id": "chemistry-equilibrium_Q243", "difficulty": "olympiad", "question": {"en": "[JEE Adv] 5 mol monatomic ideal gas goes reversibly from 389 K to 547 K with volume expanding 4×. ΔS/R equals:", "hi": "[JEE Adv] 5 मोल एकपरमाण्विक आदर्श गैस 389 K से 547 K तक फैलती है (आयतन 4 गुना)। ΔS/R है:"}, "options": [{"en": "4.744", "hi": "4.744"}, {"en": "9.488", "hi": "9.488"}, {"en": "10.988", "hi": "10.988"}, {"en": "6.931", "hi": "6.931"}]}, {"id": "chemistry-equilibrium_Q244", "difficulty": "olympiad", "question": {"en": "[JEE Adv] At 298 K, cell with n = 2 electrons has E° = 1.06 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 2 वाले सेल का E° = 1.06 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "71.8", "hi": "71.8"}, {"en": "35.9", "hi": "35.9"}, {"en": "17.9", "hi": "17.9"}, {"en": "40.4", "hi": "40.4"}]}, {"id": "chemistry-equilibrium_Q245", "difficulty": "olympiad", "question": {"en": "[JEE Main] Mixing 269 mL of 0.21 M HCl with 172 mL of 1.99 M HCl yields final molarity:", "hi": "[JEE Main] 269 mL, 0.21 M HCl को 172 mL, 1.99 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "1.154 M", "hi": "1.154 M"}, {"en": "0.542 M", "hi": "0.542 M"}, {"en": "0.904 M", "hi": "0.904 M"}, {"en": "1.1 M", "hi": "1.1 M"}]}, {"id": "chemistry-equilibrium_Q246", "difficulty": "olympiad", "question": {"en": "[JEE Main] For an atomic orbital with principal quantum number n = 8 and azimuthal l = 3, radial and angular nodes are:", "hi": "[JEE Main] क्वांटम संख्या n = 8 और l = 3 वाले परमाणु कक्षक में त्रिज्यीय व कोणीय नोड्स हैं:"}, "options": [{"en": "5 radial, 3 angular", "hi": "5 radial, 3 angular"}, {"en": "4 radial, 3 angular", "hi": "4 radial, 3 angular"}, {"en": "3 radial, 4 angular", "hi": "3 radial, 4 angular"}, {"en": "8 radial, 3 angular", "hi": "8 radial, 3 angular"}]}, {"id": "chemistry-equilibrium_Q247", "difficulty": "olympiad", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 3.32 and pK_a2 = 9.4. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 3.32 व pK_a2 = 9.4 है। विलयन का pH होगा:"}, "options": [{"en": "6.36", "hi": "6.36"}, {"en": "5.16", "hi": "5.16"}, {"en": "3.32", "hi": "3.32"}, {"en": "9.4", "hi": "9.4"}]}, {"id": "chemistry-equilibrium_Q248", "difficulty": "olympiad", "question": {"en": "[JEE Adv] 5 mol monatomic ideal gas goes reversibly from 286 K to 596 K with volume expanding 3×. ΔS/R equals:", "hi": "[JEE Adv] 5 मोल एकपरमाण्विक आदर्श गैस 286 K से 596 K तक फैलती है (आयतन 3 गुना)। ΔS/R है:"}, "options": [{"en": "5.5", "hi": "5.5"}, {"en": "11.0", "hi": "11.0"}, {"en": "12.5", "hi": "12.5"}, {"en": "5.493", "hi": "5.493"}]}, {"id": "chemistry-equilibrium_Q249", "difficulty": "olympiad", "question": {"en": "[JEE Adv] At 298 K, cell with n = 3 electrons has E° = 0.33 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 3 वाले सेल का E° = 0.33 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "8.4", "hi": "8.4"}, {"en": "33.6", "hi": "33.6"}, {"en": "16.8", "hi": "16.8"}, {"en": "21.3", "hi": "21.3"}]}, {"id": "chemistry-equilibrium_Q250", "difficulty": "olympiad", "question": {"en": "[Olympiad] Electrolyte AB dissociates 19% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB जल में 19% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "2.0", "hi": "2.0"}, {"en": "0.79", "hi": "0.79"}, {"en": "1.38", "hi": "1.38"}, {"en": "1.19", "hi": "1.19"}]}, {"id": "chemistry-equilibrium_Q251", "difficulty": "olympiad", "question": {"en": "[JEE Main] Mixing 406 mL of 1.06 M HCl with 468 mL of 2.0 M HCl yields final molarity:", "hi": "[JEE Main] 406 mL, 1.06 M HCl को 468 mL, 2.0 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "0.938 M", "hi": "0.938 M"}, {"en": "1.53 M", "hi": "1.53 M"}, {"en": "1.813 M", "hi": "1.813 M"}, {"en": "1.563 M", "hi": "1.563 M"}]}, {"id": "chemistry-equilibrium_Q252", "difficulty": "olympiad", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 5.36 and pK_a2 = 11.62. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 5.36 व pK_a2 = 11.62 है। विलयन का pH होगा:"}, "options": [{"en": "8.49", "hi": "8.49"}, {"en": "11.62", "hi": "11.62"}, {"en": "5.36", "hi": "5.36"}, {"en": "7.29", "hi": "7.29"}]}, {"id": "chemistry-equilibrium_Q253", "difficulty": "olympiad", "question": {"en": "[JEE Adv] 2 mol monatomic ideal gas goes reversibly from 312 K to 813 K with volume expanding 3×. ΔS/R equals:", "hi": "[JEE Adv] 2 मोल एकपरमाण्विक आदर्श गैस 312 K से 813 K तक फैलती है (आयतन 3 गुना)। ΔS/R है:"}, "options": [{"en": "6.57", "hi": "6.57"}, {"en": "2.535", "hi": "2.535"}, {"en": "2.197", "hi": "2.197"}, {"en": "5.07", "hi": "5.07"}]}, {"id": "chemistry-equilibrium_Q254", "difficulty": "olympiad", "question": {"en": "[JEE Adv] At 298 K, cell with n = 1 electrons has E° = 0.89 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 1 वाले सेल का E° = 0.89 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "19.6", "hi": "19.6"}, {"en": "30.2", "hi": "30.2"}, {"en": "7.5", "hi": "7.5"}, {"en": "15.1", "hi": "15.1"}]}, {"id": "chemistry-equilibrium_Q255", "difficulty": "olympiad", "question": {"en": "[Olympiad] Electrolyte AB dissociates 47% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB जल में 47% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "2.0", "hi": "2.0"}, {"en": "1.07", "hi": "1.07"}, {"en": "1.94", "hi": "1.94"}, {"en": "1.47", "hi": "1.47"}]}, {"id": "chemistry-equilibrium_Q256", "difficulty": "olympiad", "question": {"en": "[JEE Main] Mixing 188 mL of 0.85 M HCl with 176 mL of 1.85 M HCl yields final molarity:", "hi": "[JEE Main] 188 mL, 0.85 M HCl को 176 mL, 1.85 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "1.584 M", "hi": "1.584 M"}, {"en": "1.35 M", "hi": "1.35 M"}, {"en": "0.8 M", "hi": "0.8 M"}, {"en": "1.334 M", "hi": "1.334 M"}]}, {"id": "chemistry-equilibrium_Q257", "difficulty": "olympiad", "question": {"en": "[JEE Main] For an atomic orbital with principal quantum number n = 7 and azimuthal l = 6, radial and angular nodes are:", "hi": "[JEE Main] क्वांटम संख्या n = 7 और l = 6 वाले परमाणु कक्षक में त्रिज्यीय व कोणीय नोड्स हैं:"}, "options": [{"en": "6 radial, 0 angular", "hi": "6 radial, 0 angular"}, {"en": "1 radial, 6 angular", "hi": "1 radial, 6 angular"}, {"en": "7 radial, 6 angular", "hi": "7 radial, 6 angular"}, {"en": "0 radial, 6 angular", "hi": "0 radial, 6 angular"}]}, {"id": "chemistry-equilibrium_Q258", "difficulty": "olympiad", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 5.27 and pK_a2 = 12.33. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 5.27 व pK_a2 = 12.33 है। विलयन का pH होगा:"}, "options": [{"en": "8.8", "hi": "8.8"}, {"en": "5.27", "hi": "5.27"}, {"en": "7.6", "hi": "7.6"}, {"en": "12.33", "hi": "12.33"}]}, {"id": "chemistry-equilibrium_Q259", "difficulty": "olympiad", "question": {"en": "[JEE Adv] 5 mol monatomic ideal gas goes reversibly from 271 K to 782 K with volume expanding 3×. ΔS/R equals:", "hi": "[JEE Adv] 5 मोल एकपरमाण्विक आदर्श गैस 271 K से 782 K तक फैलती है (आयतन 3 गुना)। ΔS/R है:"}, "options": [{"en": "13.441", "hi": "13.441"}, {"en": "14.941", "hi": "14.941"}, {"en": "6.721", "hi": "6.721"}, {"en": "5.493", "hi": "5.493"}]}, {"id": "chemistry-equilibrium_Q260", "difficulty": "olympiad", "question": {"en": "[JEE Adv] At 298 K, cell with n = 2 electrons has E° = 1.45 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 2 वाले सेल का E° = 1.45 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "24.6", "hi": "24.6"}, {"en": "49.2", "hi": "49.2"}, {"en": "53.7", "hi": "53.7"}, {"en": "98.4", "hi": "98.4"}]}, {"id": "chemistry-equilibrium_Q261", "difficulty": "olympiad", "question": {"en": "[Olympiad] Electrolyte AB₃ dissociates 23% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB₃ जल में 23% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "4.0", "hi": "4.0"}, {"en": "1.69", "hi": "1.69"}, {"en": "1.29", "hi": "1.29"}, {"en": "1.23", "hi": "1.23"}]}, {"id": "chemistry-equilibrium_Q262", "difficulty": "olympiad", "question": {"en": "[JEE Main] Mixing 467 mL of 2.15 M HCl with 200 mL of 0.21 M HCl yields final molarity:", "hi": "[JEE Main] 467 mL, 2.15 M HCl को 200 mL, 0.21 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "1.18 M", "hi": "1.18 M"}, {"en": "1.568 M", "hi": "1.568 M"}, {"en": "1.818 M", "hi": "1.818 M"}, {"en": "0.941 M", "hi": "0.941 M"}]}, {"id": "chemistry-equilibrium_Q263", "difficulty": "olympiad", "question": {"en": "[JEE Main] For an atomic orbital with principal quantum number n = 6 and azimuthal l = 1, radial and angular nodes are:", "hi": "[JEE Main] क्वांटम संख्या n = 6 और l = 1 वाले परमाणु कक्षक में त्रिज्यीय व कोणीय नोड्स हैं:"}, "options": [{"en": "1 radial, 4 angular", "hi": "1 radial, 4 angular"}, {"en": "5 radial, 1 angular", "hi": "5 radial, 1 angular"}, {"en": "4 radial, 1 angular", "hi": "4 radial, 1 angular"}, {"en": "6 radial, 1 angular", "hi": "6 radial, 1 angular"}]}, {"id": "chemistry-equilibrium_Q264", "difficulty": "olympiad", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 6.46 and pK_a2 = 8.78. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 6.46 व pK_a2 = 8.78 है। विलयन का pH होगा:"}, "options": [{"en": "6.42", "hi": "6.42"}, {"en": "7.62", "hi": "7.62"}, {"en": "8.78", "hi": "8.78"}, {"en": "6.46", "hi": "6.46"}]}, {"id": "chemistry-equilibrium_Q265", "difficulty": "olympiad", "question": {"en": "[JEE Adv] 6 mol monatomic ideal gas goes reversibly from 376 K to 731 K with volume expanding 5×. ΔS/R equals:", "hi": "[JEE Adv] 6 मोल एकपरमाण्विक आदर्श गैस 376 K से 731 K तक फैलती है (आयतन 5 गुना)। ΔS/R है:"}, "options": [{"en": "7.82", "hi": "7.82"}, {"en": "17.14", "hi": "17.14"}, {"en": "15.64", "hi": "15.64"}, {"en": "9.657", "hi": "9.657"}]}, {"id": "chemistry-equilibrium_Q266", "difficulty": "olympiad", "question": {"en": "[JEE Adv] At 298 K, cell with n = 2 electrons has E° = 1.16 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 2 वाले सेल का E° = 1.16 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "78.6", "hi": "78.6"}, {"en": "39.3", "hi": "39.3"}, {"en": "43.8", "hi": "43.8"}, {"en": "19.6", "hi": "19.6"}]}, {"id": "chemistry-equilibrium_Q267", "difficulty": "olympiad", "question": {"en": "[Olympiad] Electrolyte AB₂ dissociates 89% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB₂ जल में 89% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "2.38", "hi": "2.38"}, {"en": "1.89", "hi": "1.89"}, {"en": "2.78", "hi": "2.78"}, {"en": "3.0", "hi": "3.0"}]}, {"id": "chemistry-equilibrium_Q268", "difficulty": "olympiad", "question": {"en": "[JEE Main] Mixing 119 mL of 0.89 M HCl with 106 mL of 2.22 M HCl yields final molarity:", "hi": "[JEE Main] 119 mL, 0.89 M HCl को 106 mL, 2.22 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "1.767 M", "hi": "1.767 M"}, {"en": "1.517 M", "hi": "1.517 M"}, {"en": "0.91 M", "hi": "0.91 M"}, {"en": "1.555 M", "hi": "1.555 M"}]}, {"id": "chemistry-equilibrium_Q269", "difficulty": "olympiad", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 3.35 and pK_a2 = 11.31. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 3.35 व pK_a2 = 11.31 है। विलयन का pH होगा:"}, "options": [{"en": "6.13", "hi": "6.13"}, {"en": "7.33", "hi": "7.33"}, {"en": "11.31", "hi": "11.31"}, {"en": "3.35", "hi": "3.35"}]}, {"id": "chemistry-equilibrium_Q270", "difficulty": "olympiad", "question": {"en": "[JEE Adv] 4 mol monatomic ideal gas goes reversibly from 328 K to 738 K with volume expanding 6×. ΔS/R equals:", "hi": "[JEE Adv] 4 मोल एकपरमाण्विक आदर्श गैस 328 K से 738 K तक फैलती है (आयतन 6 गुना)। ΔS/R है:"}, "options": [{"en": "12.033", "hi": "12.033"}, {"en": "6.016", "hi": "6.016"}, {"en": "7.167", "hi": "7.167"}, {"en": "13.533", "hi": "13.533"}]}, {"id": "chemistry-equilibrium_Q271", "difficulty": "olympiad", "question": {"en": "[JEE Adv] At 298 K, cell with n = 3 electrons has E° = 1.16 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 3 वाले सेल का E° = 1.16 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "29.5", "hi": "29.5"}, {"en": "118.0", "hi": "118.0"}, {"en": "63.5", "hi": "63.5"}, {"en": "59.0", "hi": "59.0"}]}, {"id": "chemistry-equilibrium_Q272", "difficulty": "olympiad", "question": {"en": "[Olympiad] Electrolyte AB dissociates 26% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB जल में 26% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "1.26", "hi": "1.26"}, {"en": "2.0", "hi": "2.0"}, {"en": "0.86", "hi": "0.86"}, {"en": "1.52", "hi": "1.52"}]}, {"id": "chemistry-equilibrium_Q273", "difficulty": "olympiad", "question": {"en": "[JEE Main] Mixing 204 mL of 2.25 M HCl with 200 mL of 1.27 M HCl yields final molarity:", "hi": "[JEE Main] 204 mL, 2.25 M HCl को 200 mL, 1.27 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "2.015 M", "hi": "2.015 M"}, {"en": "1.765 M", "hi": "1.765 M"}, {"en": "1.059 M", "hi": "1.059 M"}, {"en": "1.76 M", "hi": "1.76 M"}]}, {"id": "chemistry-equilibrium_Q274", "difficulty": "olympiad", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 6.23 and pK_a2 = 10.01. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 6.23 व pK_a2 = 10.01 है। विलयन का pH होगा:"}, "options": [{"en": "6.23", "hi": "6.23"}, {"en": "8.12", "hi": "8.12"}, {"en": "10.01", "hi": "10.01"}, {"en": "6.92", "hi": "6.92"}]}, {"id": "chemistry-equilibrium_Q275", "difficulty": "olympiad", "question": {"en": "[JEE Adv] 1 mol monatomic ideal gas goes reversibly from 274 K to 693 K with volume expanding 7×. ΔS/R equals:", "hi": "[JEE Adv] 1 मोल एकपरमाण्विक आदर्श गैस 274 K से 693 K तक फैलती है (आयतन 7 गुना)। ΔS/R है:"}, "options": [{"en": "1.669", "hi": "1.669"}, {"en": "3.338", "hi": "3.338"}, {"en": "1.946", "hi": "1.946"}, {"en": "4.838", "hi": "4.838"}]}, {"id": "chemistry-equilibrium_Q276", "difficulty": "olympiad", "question": {"en": "[JEE Adv] At 298 K, cell with n = 3 electrons has E° = 0.5 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 3 वाले सेल का E° = 0.5 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "29.9", "hi": "29.9"}, {"en": "50.8", "hi": "50.8"}, {"en": "12.7", "hi": "12.7"}, {"en": "25.4", "hi": "25.4"}]}, {"id": "chemistry-equilibrium_Q277", "difficulty": "olympiad", "question": {"en": "[Olympiad] Electrolyte AB dissociates 39% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB जल में 39% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "1.39", "hi": "1.39"}, {"en": "2.0", "hi": "2.0"}, {"en": "1.78", "hi": "1.78"}, {"en": "0.99", "hi": "0.99"}]}, {"id": "chemistry-equilibrium_Q278", "difficulty": "olympiad", "question": {"en": "[JEE Main] Mixing 150 mL of 1.46 M HCl with 263 mL of 0.81 M HCl yields final molarity:", "hi": "[JEE Main] 150 mL, 1.46 M HCl को 263 mL, 0.81 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "1.296 M", "hi": "1.296 M"}, {"en": "1.135 M", "hi": "1.135 M"}, {"en": "0.628 M", "hi": "0.628 M"}, {"en": "1.046 M", "hi": "1.046 M"}]}, {"id": "chemistry-equilibrium_Q279", "difficulty": "olympiad", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 4.68 and pK_a2 = 9.38. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 4.68 व pK_a2 = 9.38 है। विलयन का pH होगा:"}, "options": [{"en": "7.03", "hi": "7.03"}, {"en": "9.38", "hi": "9.38"}, {"en": "5.83", "hi": "5.83"}, {"en": "4.68", "hi": "4.68"}]}, {"id": "chemistry-equilibrium_Q280", "difficulty": "olympiad", "question": {"en": "[JEE Adv] 1 mol monatomic ideal gas goes reversibly from 310 K to 808 K with volume expanding 2×. ΔS/R equals:", "hi": "[JEE Adv] 1 मोल एकपरमाण्विक आदर्श गैस 310 K से 808 K तक फैलती है (आयतन 2 गुना)। ΔS/R है:"}, "options": [{"en": "3.63", "hi": "3.63"}, {"en": "0.693", "hi": "0.693"}, {"en": "2.13", "hi": "2.13"}, {"en": "1.065", "hi": "1.065"}]}, {"id": "chemistry-equilibrium_Q281", "difficulty": "olympiad", "question": {"en": "[JEE Adv] At 298 K, cell with n = 3 electrons has E° = 1.17 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 3 वाले सेल का E° = 1.17 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "119.0", "hi": "119.0"}, {"en": "29.8", "hi": "29.8"}, {"en": "59.5", "hi": "59.5"}, {"en": "64.0", "hi": "64.0"}]}, {"id": "chemistry-equilibrium_Q282", "difficulty": "olympiad", "question": {"en": "[Olympiad] Electrolyte AB₃ dissociates 36% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB₃ जल में 36% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "4.0", "hi": "4.0"}, {"en": "1.68", "hi": "1.68"}, {"en": "2.08", "hi": "2.08"}, {"en": "1.36", "hi": "1.36"}]}, {"id": "chemistry-equilibrium_Q283", "difficulty": "olympiad", "question": {"en": "[JEE Main] Mixing 376 mL of 1.81 M HCl with 155 mL of 0.24 M HCl yields final molarity:", "hi": "[JEE Main] 376 mL, 1.81 M HCl को 155 mL, 0.24 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "1.602 M", "hi": "1.602 M"}, {"en": "1.352 M", "hi": "1.352 M"}, {"en": "1.025 M", "hi": "1.025 M"}, {"en": "0.811 M", "hi": "0.811 M"}]}, {"id": "chemistry-equilibrium_Q284", "difficulty": "olympiad", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 4.84 and pK_a2 = 10.14. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 4.84 व pK_a2 = 10.14 है। विलयन का pH होगा:"}, "options": [{"en": "7.49", "hi": "7.49"}, {"en": "4.84", "hi": "4.84"}, {"en": "10.14", "hi": "10.14"}, {"en": "6.29", "hi": "6.29"}]}, {"id": "chemistry-equilibrium_Q285", "difficulty": "olympiad", "question": {"en": "[JEE Adv] 6 mol monatomic ideal gas goes reversibly from 359 K to 676 K with volume expanding 4×. ΔS/R equals:", "hi": "[JEE Adv] 6 मोल एकपरमाण्विक आदर्श गैस 359 K से 676 K तक फैलती है (आयतन 4 गुना)। ΔS/R है:"}, "options": [{"en": "15.514", "hi": "15.514"}, {"en": "7.007", "hi": "7.007"}, {"en": "14.014", "hi": "14.014"}, {"en": "8.318", "hi": "8.318"}]}, {"id": "chemistry-equilibrium_Q286", "difficulty": "olympiad", "question": {"en": "[Olympiad] Electrolyte AB dissociates 64% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB जल में 64% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "1.24", "hi": "1.24"}, {"en": "2.28", "hi": "2.28"}, {"en": "2.0", "hi": "2.0"}, {"en": "1.64", "hi": "1.64"}]}, {"id": "chemistry-equilibrium_Q287", "difficulty": "olympiad", "question": {"en": "[JEE Main] Mixing 434 mL of 1.37 M HCl with 364 mL of 1.7 M HCl yields final molarity:", "hi": "[JEE Main] 434 mL, 1.37 M HCl को 364 mL, 1.7 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "1.521 M", "hi": "1.521 M"}, {"en": "1.771 M", "hi": "1.771 M"}, {"en": "0.913 M", "hi": "0.913 M"}, {"en": "1.535 M", "hi": "1.535 M"}]}, {"id": "chemistry-equilibrium_Q288", "difficulty": "olympiad", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 4.98 and pK_a2 = 10.3. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 4.98 व pK_a2 = 10.3 है। विलयन का pH होगा:"}, "options": [{"en": "7.64", "hi": "7.64"}, {"en": "4.98", "hi": "4.98"}, {"en": "10.3", "hi": "10.3"}, {"en": "6.44", "hi": "6.44"}]}, {"id": "chemistry-equilibrium_Q289", "difficulty": "olympiad", "question": {"en": "[JEE Adv] 6 mol monatomic ideal gas goes reversibly from 382 K to 849 K with volume expanding 4×. ΔS/R equals:", "hi": "[JEE Adv] 6 मोल एकपरमाण्विक आदर्श गैस 382 K से 849 K तक फैलती है (आयतन 4 गुना)। ΔS/R है:"}, "options": [{"en": "8.318", "hi": "8.318"}, {"en": "7.753", "hi": "7.753"}, {"en": "15.506", "hi": "15.506"}, {"en": "17.006", "hi": "17.006"}]}, {"id": "chemistry-equilibrium_Q290", "difficulty": "olympiad", "question": {"en": "[JEE Adv] At 298 K, cell with n = 2 electrons has E° = 1.0 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 2 वाले सेल का E° = 1.0 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "38.4", "hi": "38.4"}, {"en": "16.9", "hi": "16.9"}, {"en": "33.9", "hi": "33.9"}, {"en": "67.8", "hi": "67.8"}]}, {"id": "chemistry-equilibrium_Q291", "difficulty": "olympiad", "question": {"en": "[Olympiad] Electrolyte AB₃ dissociates 61% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB₃ जल में 61% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "4.0", "hi": "4.0"}, {"en": "2.43", "hi": "2.43"}, {"en": "2.83", "hi": "2.83"}, {"en": "1.61", "hi": "1.61"}]}, {"id": "chemistry-equilibrium_Q292", "difficulty": "olympiad", "question": {"en": "[JEE Main] Mixing 106 mL of 1.72 M HCl with 67 mL of 2.19 M HCl yields final molarity:", "hi": "[JEE Main] 106 mL, 1.72 M HCl को 67 mL, 2.19 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "2.152 M", "hi": "2.152 M"}, {"en": "1.141 M", "hi": "1.141 M"}, {"en": "1.902 M", "hi": "1.902 M"}, {"en": "1.955 M", "hi": "1.955 M"}]}, {"id": "chemistry-equilibrium_Q293", "difficulty": "olympiad", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 4.02 and pK_a2 = 9.14. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 4.02 व pK_a2 = 9.14 है। विलयन का pH होगा:"}, "options": [{"en": "9.14", "hi": "9.14"}, {"en": "6.58", "hi": "6.58"}, {"en": "4.02", "hi": "4.02"}, {"en": "5.38", "hi": "5.38"}]}, {"id": "chemistry-equilibrium_Q294", "difficulty": "olympiad", "question": {"en": "[JEE Adv] 3 mol monatomic ideal gas goes reversibly from 347 K to 543 K with volume expanding 6×. ΔS/R equals:", "hi": "[JEE Adv] 3 मोल एकपरमाण्विक आदर्श गैस 347 K से 543 K तक फैलती है (आयतन 6 गुना)। ΔS/R है:"}, "options": [{"en": "7.39", "hi": "7.39"}, {"en": "5.375", "hi": "5.375"}, {"en": "8.89", "hi": "8.89"}, {"en": "3.695", "hi": "3.695"}]}, {"id": "chemistry-equilibrium_Q295", "difficulty": "olympiad", "question": {"en": "[JEE Adv] At 298 K, cell with n = 3 electrons has E° = 0.94 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 3 वाले सेल का E° = 0.94 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "52.3", "hi": "52.3"}, {"en": "95.6", "hi": "95.6"}, {"en": "23.9", "hi": "23.9"}, {"en": "47.8", "hi": "47.8"}]}, {"id": "chemistry-equilibrium_Q296", "difficulty": "olympiad", "question": {"en": "[Olympiad] Electrolyte AB dissociates 50% in water. Its van 't Hoff factor i is:", "hi": "[ओलंपियाड] विद्युत-अपघट्य AB जल में 50% वियोजित होता है। वांट हॉफ गुणांक i है:"}, "options": [{"en": "1.5 (alt 1)", "hi": "1.5 (alt 1)"}, {"en": "1.1", "hi": "1.1"}, {"en": "1.5", "hi": "1.5"}, {"en": "2.0", "hi": "2.0"}]}, {"id": "chemistry-equilibrium_Q297", "difficulty": "olympiad", "question": {"en": "[JEE Main] Mixing 223 mL of 0.58 M HCl with 288 mL of 2.28 M HCl yields final molarity:", "hi": "[JEE Main] 223 mL, 0.58 M HCl को 288 mL, 2.28 M HCl में मिलाने पर अंतिम मोलरता होगी:"}, "options": [{"en": "1.788 M", "hi": "1.788 M"}, {"en": "1.538 M", "hi": "1.538 M"}, {"en": "1.43 M", "hi": "1.43 M"}, {"en": "0.923 M", "hi": "0.923 M"}]}, {"id": "chemistry-equilibrium_Q298", "difficulty": "olympiad", "question": {"en": "[JEE Adv] An amphiprotic salt NaHA has pK_a1 = 6.79 and pK_a2 = 8.41. Moderate-concentration pH is:", "hi": "[JEE Adv] उभयप्रोटिक लवण NaHA के लिए pK_a1 = 6.79 व pK_a2 = 8.41 है। विलयन का pH होगा:"}, "options": [{"en": "8.41", "hi": "8.41"}, {"en": "7.6", "hi": "7.6"}, {"en": "6.4", "hi": "6.4"}, {"en": "6.79", "hi": "6.79"}]}, {"id": "chemistry-equilibrium_Q299", "difficulty": "olympiad", "question": {"en": "[JEE Adv] 2 mol monatomic ideal gas goes reversibly from 361 K to 663 K with volume expanding 4×. ΔS/R equals:", "hi": "[JEE Adv] 2 मोल एकपरमाण्विक आदर्श गैस 361 K से 663 K तक फैलती है (आयतन 4 गुना)। ΔS/R है:"}, "options": [{"en": "6.096", "hi": "6.096"}, {"en": "2.298", "hi": "2.298"}, {"en": "2.773", "hi": "2.773"}, {"en": "4.596", "hi": "4.596"}]}, {"id": "chemistry-equilibrium_Q300", "difficulty": "olympiad", "question": {"en": "[JEE Adv] At 298 K, cell with n = 2 electrons has E° = 1.19 V. Approximate log₁₀(K_eq) is:", "hi": "[JEE Adv] 298 K पर n = 2 वाले सेल का E° = 1.19 V है। log₁₀(K_eq) लगभग होगा:"}, "options": [{"en": "40.3", "hi": "40.3"}, {"en": "20.1", "hi": "20.1"}, {"en": "80.6", "hi": "80.6"}, {"en": "44.8", "hi": "44.8"}]}], "answerKeys": {"chemistry-equilibrium_Q001": {"correctOption": 2, "explanation": {"en": "Radial = n−l−1 = 2; Angular = l = 1.", "hi": "त्रिज्यीय = 2, कोणीय = 1।"}, "steps": {"en": ["Radial = n−l−1.", "Angular = l = 1."], "hi": ["त्रिज्यीय = n−l−1।", "कोणीय = 1।"]}}, "chemistry-equilibrium_Q002": {"correctOption": 2, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 6.74.", "hi": "pH = (pK_a1 + pK_a2)/2 = 6.74।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 6.74."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 6.74।"]}}, "chemistry-equilibrium_Q003": {"correctOption": 1, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(2) = 7.689.", "hi": "ΔS/R = 7.689।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 7.689."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 7.689।"]}}, "chemistry-equilibrium_Q004": {"correctOption": 0, "explanation": {"en": "log₁₀K = nE°/0.059 = 55.3.", "hi": "log₁₀K = 55.3।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 55.3."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 55.3।"]}}, "chemistry-equilibrium_Q005": {"correctOption": 0, "explanation": {"en": "n = 4 ions ⇒ i = 1 + (4−1)×0.53 = 2.59.", "hi": "i = 1 + (4−1)×0.53 = 2.59।"}, "steps": {"en": ["AB₃ gives n = 4 ions.", "i = 2.59."], "hi": ["AB₃ से n = 4 आयन बनते हैं।", "i = 2.59।"]}}, "chemistry-equilibrium_Q006": {"correctOption": 3, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 0.39 M.", "hi": "M_mix = 0.39 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 0.39 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 0.39 M।"]}}, "chemistry-equilibrium_Q007": {"correctOption": 3, "explanation": {"en": "Radial = n−l−1 = 2; Angular = l = 2.", "hi": "त्रिज्यीय = 2, कोणीय = 2।"}, "steps": {"en": ["Radial = n−l−1.", "Angular = l = 2."], "hi": ["त्रिज्यीय = n−l−1।", "कोणीय = 2।"]}}, "chemistry-equilibrium_Q008": {"correctOption": 1, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 7.53.", "hi": "pH = (pK_a1 + pK_a2)/2 = 7.53।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 7.53."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 7.53।"]}}, "chemistry-equilibrium_Q009": {"correctOption": 3, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(7) = 17.155.", "hi": "ΔS/R = 17.155।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 17.155."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 17.155।"]}}, "chemistry-equilibrium_Q010": {"correctOption": 1, "explanation": {"en": "log₁₀K = nE°/0.059 = 17.8.", "hi": "log₁₀K = 17.8।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 17.8."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 17.8।"]}}, "chemistry-equilibrium_Q011": {"correctOption": 3, "explanation": {"en": "n = 4 ions ⇒ i = 1 + (4−1)×0.38 = 2.14.", "hi": "i = 1 + (4−1)×0.38 = 2.14।"}, "steps": {"en": ["AB₃ gives n = 4 ions.", "i = 2.14."], "hi": ["AB₃ से n = 4 आयन बनते हैं।", "i = 2.14।"]}}, "chemistry-equilibrium_Q012": {"correctOption": 3, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 0.568 M.", "hi": "M_mix = 0.568 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 0.568 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 0.568 M।"]}}, "chemistry-equilibrium_Q013": {"correctOption": 1, "explanation": {"en": "Radial = n−l−1 = 6; Angular = l = 0.", "hi": "त्रिज्यीय = 6, कोणीय = 0।"}, "steps": {"en": ["Radial = n−l−1.", "Angular = l = 0."], "hi": ["त्रिज्यीय = n−l−1।", "कोणीय = 0।"]}}, "chemistry-equilibrium_Q014": {"correctOption": 2, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 6.15.", "hi": "pH = (pK_a1 + pK_a2)/2 = 6.15।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 6.15."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 6.15।"]}}, "chemistry-equilibrium_Q015": {"correctOption": 0, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(7) = 20.989.", "hi": "ΔS/R = 20.989।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 20.989."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 20.989।"]}}, "chemistry-equilibrium_Q016": {"correctOption": 1, "explanation": {"en": "log₁₀K = nE°/0.059 = 22.0.", "hi": "log₁₀K = 22.0।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 22.0."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 22.0।"]}}, "chemistry-equilibrium_Q017": {"correctOption": 3, "explanation": {"en": "n = 4 ions ⇒ i = 1 + (4−1)×0.33 = 1.99.", "hi": "i = 1 + (4−1)×0.33 = 1.99।"}, "steps": {"en": ["AB₃ gives n = 4 ions.", "i = 1.99."], "hi": ["AB₃ से n = 4 आयन बनते हैं।", "i = 1.99।"]}}, "chemistry-equilibrium_Q018": {"correctOption": 0, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 1.371 M.", "hi": "M_mix = 1.371 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 1.371 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 1.371 M।"]}}, "chemistry-equilibrium_Q019": {"correctOption": 3, "explanation": {"en": "Radial = n−l−1 = 0; Angular = l = 1.", "hi": "त्रिज्यीय = 0, कोणीय = 1।"}, "steps": {"en": ["Radial = n−l−1.", "Angular = l = 1."], "hi": ["त्रिज्यीय = n−l−1।", "कोणीय = 1।"]}}, "chemistry-equilibrium_Q020": {"correctOption": 3, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 7.89.", "hi": "pH = (pK_a1 + pK_a2)/2 = 7.89।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 7.89."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 7.89।"]}}, "chemistry-equilibrium_Q021": {"correctOption": 1, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(2) = 2.001.", "hi": "ΔS/R = 2.001।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 2.001."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 2.001।"]}}, "chemistry-equilibrium_Q022": {"correctOption": 2, "explanation": {"en": "log₁₀K = nE°/0.059 = 28.3.", "hi": "log₁₀K = 28.3।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 28.3."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 28.3।"]}}, "chemistry-equilibrium_Q023": {"correctOption": 3, "explanation": {"en": "n = 3 ions ⇒ i = 1 + (3−1)×0.29 = 1.58.", "hi": "i = 1 + (3−1)×0.29 = 1.58।"}, "steps": {"en": ["AB₂ gives n = 3 ions.", "i = 1.58."], "hi": ["AB₂ से n = 3 आयन बनते हैं।", "i = 1.58।"]}}, "chemistry-equilibrium_Q024": {"correctOption": 0, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 1.247 M.", "hi": "M_mix = 1.247 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 1.247 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 1.247 M।"]}}, "chemistry-equilibrium_Q025": {"correctOption": 3, "explanation": {"en": "Radial = n−l−1 = 5; Angular = l = 0.", "hi": "त्रिज्यीय = 5, कोणीय = 0।"}, "steps": {"en": ["Radial = n−l−1.", "Angular = l = 0."], "hi": ["त्रिज्यीय = n−l−1।", "कोणीय = 0।"]}}, "chemistry-equilibrium_Q026": {"correctOption": 3, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 7.93.", "hi": "pH = (pK_a1 + pK_a2)/2 = 7.93।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 7.93."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 7.93।"]}}, "chemistry-equilibrium_Q027": {"correctOption": 2, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(6) = 9.184.", "hi": "ΔS/R = 9.184।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 9.184."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 9.184।"]}}, "chemistry-equilibrium_Q028": {"correctOption": 1, "explanation": {"en": "log₁₀K = nE°/0.059 = 92.0.", "hi": "log₁₀K = 92.0।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 92.0."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 92.0।"]}}, "chemistry-equilibrium_Q029": {"correctOption": 3, "explanation": {"en": "n = 2 ions ⇒ i = 1 + (2−1)×0.77 = 1.77.", "hi": "i = 1 + (2−1)×0.77 = 1.77।"}, "steps": {"en": ["AB gives n = 2 ions.", "i = 1.77."], "hi": ["AB से n = 2 आयन बनते हैं।", "i = 1.77।"]}}, "chemistry-equilibrium_Q030": {"correctOption": 1, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 1.756 M.", "hi": "M_mix = 1.756 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 1.756 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 1.756 M।"]}}, "chemistry-equilibrium_Q031": {"correctOption": 3, "explanation": {"en": "Radial = n−l−1 = 0; Angular = l = 5.", "hi": "त्रिज्यीय = 0, कोणीय = 5।"}, "steps": {"en": ["Radial = n−l−1.", "Angular = l = 5."], "hi": ["त्रिज्यीय = n−l−1।", "कोणीय = 5।"]}}, "chemistry-equilibrium_Q032": {"correctOption": 0, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 7.25.", "hi": "pH = (pK_a1 + pK_a2)/2 = 7.25।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 7.25."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 7.25।"]}}, "chemistry-equilibrium_Q033": {"correctOption": 2, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(4) = 7.739.", "hi": "ΔS/R = 7.739।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 7.739."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 7.739।"]}}, "chemistry-equilibrium_Q034": {"correctOption": 0, "explanation": {"en": "log₁₀K = nE°/0.059 = 46.4.", "hi": "log₁₀K = 46.4।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 46.4."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 46.4।"]}}, "chemistry-equilibrium_Q035": {"correctOption": 3, "explanation": {"en": "n = 4 ions ⇒ i = 1 + (4−1)×0.87 = 3.61.", "hi": "i = 1 + (4−1)×0.87 = 3.61।"}, "steps": {"en": ["AB₃ gives n = 4 ions.", "i = 3.61."], "hi": ["AB₃ से n = 4 आयन बनते हैं।", "i = 3.61।"]}}, "chemistry-equilibrium_Q036": {"correctOption": 3, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 1.65 M.", "hi": "M_mix = 1.65 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 1.65 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 1.65 M।"]}}, "chemistry-equilibrium_Q037": {"correctOption": 1, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 8.54.", "hi": "pH = (pK_a1 + pK_a2)/2 = 8.54।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 8.54."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 8.54।"]}}, "chemistry-equilibrium_Q038": {"correctOption": 0, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(4) = 2.645.", "hi": "ΔS/R = 2.645।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 2.645."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 2.645।"]}}, "chemistry-equilibrium_Q039": {"correctOption": 2, "explanation": {"en": "log₁₀K = nE°/0.059 = 10.0.", "hi": "log₁₀K = 10.0।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 10.0."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 10.0।"]}}, "chemistry-equilibrium_Q040": {"correctOption": 0, "explanation": {"en": "n = 4 ions ⇒ i = 1 + (4−1)×0.92 = 3.76.", "hi": "i = 1 + (4−1)×0.92 = 3.76।"}, "steps": {"en": ["AB₃ gives n = 4 ions.", "i = 3.76."], "hi": ["AB₃ से n = 4 आयन बनते हैं।", "i = 3.76।"]}}, "chemistry-equilibrium_Q041": {"correctOption": 3, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 1.461 M.", "hi": "M_mix = 1.461 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 1.461 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 1.461 M।"]}}, "chemistry-equilibrium_Q042": {"correctOption": 0, "explanation": {"en": "Radial = n−l−1 = 2; Angular = l = 0.", "hi": "त्रिज्यीय = 2, कोणीय = 0।"}, "steps": {"en": ["Radial = n−l−1.", "Angular = l = 0."], "hi": ["त्रिज्यीय = n−l−1।", "कोणीय = 0।"]}}, "chemistry-equilibrium_Q043": {"correctOption": 1, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 8.23.", "hi": "pH = (pK_a1 + pK_a2)/2 = 8.23।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 8.23."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 8.23।"]}}, "chemistry-equilibrium_Q044": {"correctOption": 2, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(5) = 14.001.", "hi": "ΔS/R = 14.001।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 14.001."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 14.001।"]}}, "chemistry-equilibrium_Q045": {"correctOption": 3, "explanation": {"en": "log₁₀K = nE°/0.059 = 11.5.", "hi": "log₁₀K = 11.5।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 11.5."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 11.5।"]}}, "chemistry-equilibrium_Q046": {"correctOption": 1, "explanation": {"en": "n = 4 ions ⇒ i = 1 + (4−1)×0.26 = 1.78.", "hi": "i = 1 + (4−1)×0.26 = 1.78।"}, "steps": {"en": ["AB₃ gives n = 4 ions.", "i = 1.78."], "hi": ["AB₃ से n = 4 आयन बनते हैं।", "i = 1.78।"]}}, "chemistry-equilibrium_Q047": {"correctOption": 0, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 2.069 M.", "hi": "M_mix = 2.069 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 2.069 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 2.069 M।"]}}, "chemistry-equilibrium_Q048": {"correctOption": 3, "explanation": {"en": "Radial = n−l−1 = 5; Angular = l = 2.", "hi": "त्रिज्यीय = 5, कोणीय = 2।"}, "steps": {"en": ["Radial = n−l−1.", "Angular = l = 2."], "hi": ["त्रिज्यीय = n−l−1।", "कोणीय = 2।"]}}, "chemistry-equilibrium_Q049": {"correctOption": 2, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 6.71.", "hi": "pH = (pK_a1 + pK_a2)/2 = 6.71।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 6.71."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 6.71।"]}}, "chemistry-equilibrium_Q050": {"correctOption": 2, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(8) = 13.143.", "hi": "ΔS/R = 13.143।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 13.143."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 13.143।"]}}, "chemistry-equilibrium_Q051": {"correctOption": 2, "explanation": {"en": "log₁₀K = nE°/0.059 = 23.1.", "hi": "log₁₀K = 23.1।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 23.1."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 23.1।"]}}, "chemistry-equilibrium_Q052": {"correctOption": 3, "explanation": {"en": "n = 3 ions ⇒ i = 1 + (3−1)×0.33 = 1.66.", "hi": "i = 1 + (3−1)×0.33 = 1.66।"}, "steps": {"en": ["AB₂ gives n = 3 ions.", "i = 1.66."], "hi": ["AB₂ से n = 3 आयन बनते हैं।", "i = 1.66।"]}}, "chemistry-equilibrium_Q053": {"correctOption": 2, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 0.684 M.", "hi": "M_mix = 0.684 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 0.684 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 0.684 M।"]}}, "chemistry-equilibrium_Q054": {"correctOption": 0, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 8.46.", "hi": "pH = (pK_a1 + pK_a2)/2 = 8.46।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 8.46."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 8.46।"]}}, "chemistry-equilibrium_Q055": {"correctOption": 3, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(6) = 13.008.", "hi": "ΔS/R = 13.008।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 13.008."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 13.008।"]}}, "chemistry-equilibrium_Q056": {"correctOption": 3, "explanation": {"en": "log₁₀K = nE°/0.059 = 89.0.", "hi": "log₁₀K = 89.0।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 89.0."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 89.0।"]}}, "chemistry-equilibrium_Q057": {"correctOption": 2, "explanation": {"en": "n = 4 ions ⇒ i = 1 + (4−1)×0.32 = 1.96.", "hi": "i = 1 + (4−1)×0.32 = 1.96।"}, "steps": {"en": ["AB₃ gives n = 4 ions.", "i = 1.96."], "hi": ["AB₃ से n = 4 आयन बनते हैं।", "i = 1.96।"]}}, "chemistry-equilibrium_Q058": {"correctOption": 1, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 0.888 M.", "hi": "M_mix = 0.888 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 0.888 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 0.888 M।"]}}, "chemistry-equilibrium_Q059": {"correctOption": 1, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 5.86.", "hi": "pH = (pK_a1 + pK_a2)/2 = 5.86।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 5.86."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 5.86।"]}}, "chemistry-equilibrium_Q060": {"correctOption": 0, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(6) = 11.57.", "hi": "ΔS/R = 11.57।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 11.57."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 11.57।"]}}, "chemistry-equilibrium_Q061": {"correctOption": 0, "explanation": {"en": "log₁₀K = nE°/0.059 = 41.4.", "hi": "log₁₀K = 41.4।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 41.4."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 41.4।"]}}, "chemistry-equilibrium_Q062": {"correctOption": 2, "explanation": {"en": "n = 3 ions ⇒ i = 1 + (3−1)×0.43 = 1.86.", "hi": "i = 1 + (3−1)×0.43 = 1.86।"}, "steps": {"en": ["AB₂ gives n = 3 ions.", "i = 1.86."], "hi": ["AB₂ से n = 3 आयन बनते हैं।", "i = 1.86।"]}}, "chemistry-equilibrium_Q063": {"correctOption": 3, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 1.612 M.", "hi": "M_mix = 1.612 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 1.612 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 1.612 M।"]}}, "chemistry-equilibrium_Q064": {"correctOption": 3, "explanation": {"en": "Radial = n−l−1 = 6; Angular = l = 1.", "hi": "त्रिज्यीय = 6, कोणीय = 1।"}, "steps": {"en": ["Radial = n−l−1.", "Angular = l = 1."], "hi": ["त्रिज्यीय = n−l−1।", "कोणीय = 1।"]}}, "chemistry-equilibrium_Q065": {"correctOption": 2, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 7.72.", "hi": "pH = (pK_a1 + pK_a2)/2 = 7.72।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 7.72."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 7.72।"]}}, "chemistry-equilibrium_Q066": {"correctOption": 1, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(3) = 12.79.", "hi": "ΔS/R = 12.79।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 12.79."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 12.79।"]}}, "chemistry-equilibrium_Q067": {"correctOption": 2, "explanation": {"en": "log₁₀K = nE°/0.059 = 84.9.", "hi": "log₁₀K = 84.9।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 84.9."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 84.9।"]}}, "chemistry-equilibrium_Q068": {"correctOption": 2, "explanation": {"en": "n = 2 ions ⇒ i = 1 + (2−1)×0.9 = 1.9.", "hi": "i = 1 + (2−1)×0.9 = 1.9।"}, "steps": {"en": ["AB gives n = 2 ions.", "i = 1.9."], "hi": ["AB से n = 2 आयन बनते हैं।", "i = 1.9।"]}}, "chemistry-equilibrium_Q069": {"correctOption": 3, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 1.173 M.", "hi": "M_mix = 1.173 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 1.173 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 1.173 M।"]}}, "chemistry-equilibrium_Q070": {"correctOption": 2, "explanation": {"en": "Radial = n−l−1 = 1; Angular = l = 5.", "hi": "त्रिज्यीय = 1, कोणीय = 5।"}, "steps": {"en": ["Radial = n−l−1.", "Angular = l = 5."], "hi": ["त्रिज्यीय = n−l−1।", "कोणीय = 5।"]}}, "chemistry-equilibrium_Q071": {"correctOption": 1, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 5.91.", "hi": "pH = (pK_a1 + pK_a2)/2 = 5.91।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 5.91."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 5.91।"]}}, "chemistry-equilibrium_Q072": {"correctOption": 2, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(6) = 14.636.", "hi": "ΔS/R = 14.636।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 14.636."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 14.636।"]}}, "chemistry-equilibrium_Q073": {"correctOption": 3, "explanation": {"en": "n = 3 ions ⇒ i = 1 + (3−1)×0.41 = 1.82.", "hi": "i = 1 + (3−1)×0.41 = 1.82।"}, "steps": {"en": ["AB₂ gives n = 3 ions.", "i = 1.82."], "hi": ["AB₂ से n = 3 आयन बनते हैं।", "i = 1.82।"]}}, "chemistry-equilibrium_Q074": {"correctOption": 0, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 0.525 M.", "hi": "M_mix = 0.525 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 0.525 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 0.525 M।"]}}, "chemistry-equilibrium_Q075": {"correctOption": 0, "explanation": {"en": "Radial = n−l−1 = 1; Angular = l = 1.", "hi": "त्रिज्यीय = 1, कोणीय = 1।"}, "steps": {"en": ["Radial = n−l−1.", "Angular = l = 1."], "hi": ["त्रिज्यीय = n−l−1।", "कोणीय = 1।"]}}, "chemistry-equilibrium_Q076": {"correctOption": 0, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 6.47.", "hi": "pH = (pK_a1 + pK_a2)/2 = 6.47।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 6.47."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 6.47।"]}}, "chemistry-equilibrium_Q077": {"correctOption": 0, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(7) = 2.838.", "hi": "ΔS/R = 2.838।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 2.838."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 2.838।"]}}, "chemistry-equilibrium_Q078": {"correctOption": 1, "explanation": {"en": "n = 4 ions ⇒ i = 1 + (4−1)×0.16 = 1.48.", "hi": "i = 1 + (4−1)×0.16 = 1.48।"}, "steps": {"en": ["AB₃ gives n = 4 ions.", "i = 1.48."], "hi": ["AB₃ से n = 4 आयन बनते हैं।", "i = 1.48।"]}}, "chemistry-equilibrium_Q079": {"correctOption": 1, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 1.37 M.", "hi": "M_mix = 1.37 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 1.37 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 1.37 M।"]}}, "chemistry-equilibrium_Q080": {"correctOption": 3, "explanation": {"en": "Radial = n−l−1 = 0; Angular = l = 3.", "hi": "त्रिज्यीय = 0, कोणीय = 3।"}, "steps": {"en": ["Radial = n−l−1.", "Angular = l = 3."], "hi": ["त्रिज्यीय = n−l−1।", "कोणीय = 3।"]}}, "chemistry-equilibrium_Q081": {"correctOption": 2, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 7.59.", "hi": "pH = (pK_a1 + pK_a2)/2 = 7.59।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 7.59."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 7.59।"]}}, "chemistry-equilibrium_Q082": {"correctOption": 0, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(8) = 9.708.", "hi": "ΔS/R = 9.708।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 9.708."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 9.708।"]}}, "chemistry-equilibrium_Q083": {"correctOption": 2, "explanation": {"en": "log₁₀K = nE°/0.059 = 27.5.", "hi": "log₁₀K = 27.5।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 27.5."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 27.5।"]}}, "chemistry-equilibrium_Q084": {"correctOption": 0, "explanation": {"en": "n = 2 ions ⇒ i = 1 + (2−1)×0.58 = 1.58.", "hi": "i = 1 + (2−1)×0.58 = 1.58।"}, "steps": {"en": ["AB gives n = 2 ions.", "i = 1.58."], "hi": ["AB से n = 2 आयन बनते हैं।", "i = 1.58।"]}}, "chemistry-equilibrium_Q085": {"correctOption": 2, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 0.925 M.", "hi": "M_mix = 0.925 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 0.925 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 0.925 M।"]}}, "chemistry-equilibrium_Q086": {"correctOption": 0, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 7.91.", "hi": "pH = (pK_a1 + pK_a2)/2 = 7.91।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 7.91."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 7.91।"]}}, "chemistry-equilibrium_Q087": {"correctOption": 0, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(6) = 3.309.", "hi": "ΔS/R = 3.309।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 3.309."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 3.309।"]}}, "chemistry-equilibrium_Q088": {"correctOption": 2, "explanation": {"en": "log₁₀K = nE°/0.059 = 79.8.", "hi": "log₁₀K = 79.8।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 79.8."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 79.8।"]}}, "chemistry-equilibrium_Q089": {"correctOption": 3, "explanation": {"en": "n = 2 ions ⇒ i = 1 + (2−1)×0.17 = 1.17.", "hi": "i = 1 + (2−1)×0.17 = 1.17।"}, "steps": {"en": ["AB gives n = 2 ions.", "i = 1.17."], "hi": ["AB से n = 2 आयन बनते हैं।", "i = 1.17।"]}}, "chemistry-equilibrium_Q090": {"correctOption": 3, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 2.018 M.", "hi": "M_mix = 2.018 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 2.018 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 2.018 M।"]}}, "chemistry-equilibrium_Q091": {"correctOption": 2, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 9.39.", "hi": "pH = (pK_a1 + pK_a2)/2 = 9.39।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 9.39."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 9.39।"]}}, "chemistry-equilibrium_Q092": {"correctOption": 1, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(6) = 2.887.", "hi": "ΔS/R = 2.887।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 2.887."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 2.887।"]}}, "chemistry-equilibrium_Q093": {"correctOption": 3, "explanation": {"en": "log₁₀K = nE°/0.059 = 35.6.", "hi": "log₁₀K = 35.6।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 35.6."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 35.6।"]}}, "chemistry-equilibrium_Q094": {"correctOption": 0, "explanation": {"en": "n = 3 ions ⇒ i = 1 + (3−1)×0.54 = 2.08.", "hi": "i = 1 + (3−1)×0.54 = 2.08।"}, "steps": {"en": ["AB₂ gives n = 3 ions.", "i = 2.08."], "hi": ["AB₂ से n = 3 आयन बनते हैं।", "i = 2.08।"]}}, "chemistry-equilibrium_Q095": {"correctOption": 0, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 0.587 M.", "hi": "M_mix = 0.587 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 0.587 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 0.587 M।"]}}, "chemistry-equilibrium_Q096": {"correctOption": 0, "explanation": {"en": "Radial = n−l−1 = 3; Angular = l = 2.", "hi": "त्रिज्यीय = 3, कोणीय = 2।"}, "steps": {"en": ["Radial = n−l−1.", "Angular = l = 2."], "hi": ["त्रिज्यीय = n−l−1।", "कोणीय = 2।"]}}, "chemistry-equilibrium_Q097": {"correctOption": 1, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 8.52.", "hi": "pH = (pK_a1 + pK_a2)/2 = 8.52।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 8.52."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 8.52।"]}}, "chemistry-equilibrium_Q098": {"correctOption": 0, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(8) = 15.714.", "hi": "ΔS/R = 15.714।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 15.714."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 15.714।"]}}, "chemistry-equilibrium_Q099": {"correctOption": 0, "explanation": {"en": "log₁₀K = nE°/0.059 = 7.1.", "hi": "log₁₀K = 7.1।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 7.1."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 7.1।"]}}, "chemistry-equilibrium_Q100": {"correctOption": 2, "explanation": {"en": "n = 4 ions ⇒ i = 1 + (4−1)×0.21 = 1.63.", "hi": "i = 1 + (4−1)×0.21 = 1.63।"}, "steps": {"en": ["AB₃ gives n = 4 ions.", "i = 1.63."], "hi": ["AB₃ से n = 4 आयन बनते हैं।", "i = 1.63।"]}}, "chemistry-equilibrium_Q101": {"correctOption": 3, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 1.319 M.", "hi": "M_mix = 1.319 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 1.319 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 1.319 M।"]}}, "chemistry-equilibrium_Q102": {"correctOption": 1, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 7.77.", "hi": "pH = (pK_a1 + pK_a2)/2 = 7.77।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 7.77."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 7.77।"]}}, "chemistry-equilibrium_Q103": {"correctOption": 0, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(4) = 2.264.", "hi": "ΔS/R = 2.264।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 2.264."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 2.264।"]}}, "chemistry-equilibrium_Q104": {"correctOption": 2, "explanation": {"en": "log₁₀K = nE°/0.059 = 11.9.", "hi": "log₁₀K = 11.9।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 11.9."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 11.9।"]}}, "chemistry-equilibrium_Q105": {"correctOption": 0, "explanation": {"en": "n = 3 ions ⇒ i = 1 + (3−1)×0.72 = 2.44.", "hi": "i = 1 + (3−1)×0.72 = 2.44।"}, "steps": {"en": ["AB₂ gives n = 3 ions.", "i = 2.44."], "hi": ["AB₂ से n = 3 आयन बनते हैं।", "i = 2.44।"]}}, "chemistry-equilibrium_Q106": {"correctOption": 2, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 1.051 M.", "hi": "M_mix = 1.051 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 1.051 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 1.051 M।"]}}, "chemistry-equilibrium_Q107": {"correctOption": 2, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 9.16.", "hi": "pH = (pK_a1 + pK_a2)/2 = 9.16।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 9.16."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 9.16।"]}}, "chemistry-equilibrium_Q108": {"correctOption": 2, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(7) = 16.045.", "hi": "ΔS/R = 16.045।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 16.045."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 16.045।"]}}, "chemistry-equilibrium_Q109": {"correctOption": 2, "explanation": {"en": "log₁₀K = nE°/0.059 = 31.9.", "hi": "log₁₀K = 31.9।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 31.9."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 31.9।"]}}, "chemistry-equilibrium_Q110": {"correctOption": 0, "explanation": {"en": "n = 2 ions ⇒ i = 1 + (2−1)×0.55 = 1.55.", "hi": "i = 1 + (2−1)×0.55 = 1.55।"}, "steps": {"en": ["AB gives n = 2 ions.", "i = 1.55."], "hi": ["AB से n = 2 आयन बनते हैं।", "i = 1.55।"]}}, "chemistry-equilibrium_Q111": {"correctOption": 3, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 2.408 M.", "hi": "M_mix = 2.408 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 2.408 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 2.408 M।"]}}, "chemistry-equilibrium_Q112": {"correctOption": 2, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 7.09.", "hi": "pH = (pK_a1 + pK_a2)/2 = 7.09।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 7.09."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 7.09।"]}}, "chemistry-equilibrium_Q113": {"correctOption": 0, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(3) = 2.341.", "hi": "ΔS/R = 2.341।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 2.341."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 2.341।"]}}, "chemistry-equilibrium_Q114": {"correctOption": 1, "explanation": {"en": "log₁₀K = nE°/0.059 = 54.2.", "hi": "log₁₀K = 54.2।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 54.2."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 54.2।"]}}, "chemistry-equilibrium_Q115": {"correctOption": 1, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 1.746 M.", "hi": "M_mix = 1.746 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 1.746 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 1.746 M।"]}}, "chemistry-equilibrium_Q116": {"correctOption": 0, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 7.81.", "hi": "pH = (pK_a1 + pK_a2)/2 = 7.81।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 7.81."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 7.81।"]}}, "chemistry-equilibrium_Q117": {"correctOption": 1, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(2) = 6.928.", "hi": "ΔS/R = 6.928।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 6.928."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 6.928।"]}}, "chemistry-equilibrium_Q118": {"correctOption": 3, "explanation": {"en": "log₁₀K = nE°/0.059 = 51.2.", "hi": "log₁₀K = 51.2।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 51.2."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 51.2।"]}}, "chemistry-equilibrium_Q119": {"correctOption": 3, "explanation": {"en": "n = 4 ions ⇒ i = 1 + (4−1)×0.41 = 2.23.", "hi": "i = 1 + (4−1)×0.41 = 2.23।"}, "steps": {"en": ["AB₃ gives n = 4 ions.", "i = 2.23."], "hi": ["AB₃ से n = 4 आयन बनते हैं।", "i = 2.23।"]}}, "chemistry-equilibrium_Q120": {"correctOption": 1, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 1.363 M.", "hi": "M_mix = 1.363 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 1.363 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 1.363 M।"]}}, "chemistry-equilibrium_Q121": {"correctOption": 0, "explanation": {"en": "Radial = n−l−1 = 3; Angular = l = 4.", "hi": "त्रिज्यीय = 3, कोणीय = 4।"}, "steps": {"en": ["Radial = n−l−1.", "Angular = l = 4."], "hi": ["त्रिज्यीय = n−l−1।", "कोणीय = 4।"]}}, "chemistry-equilibrium_Q122": {"correctOption": 2, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 6.54.", "hi": "pH = (pK_a1 + pK_a2)/2 = 6.54।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 6.54."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 6.54।"]}}, "chemistry-equilibrium_Q123": {"correctOption": 2, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(8) = 5.811.", "hi": "ΔS/R = 5.811।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 5.811."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 5.811।"]}}, "chemistry-equilibrium_Q124": {"correctOption": 0, "explanation": {"en": "log₁₀K = nE°/0.059 = 21.9.", "hi": "log₁₀K = 21.9।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 21.9."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 21.9।"]}}, "chemistry-equilibrium_Q125": {"correctOption": 2, "explanation": {"en": "n = 4 ions ⇒ i = 1 + (4−1)×0.28 = 1.84.", "hi": "i = 1 + (4−1)×0.28 = 1.84।"}, "steps": {"en": ["AB₃ gives n = 4 ions.", "i = 1.84."], "hi": ["AB₃ से n = 4 आयन बनते हैं।", "i = 1.84।"]}}, "chemistry-equilibrium_Q126": {"correctOption": 3, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 1.839 M.", "hi": "M_mix = 1.839 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 1.839 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 1.839 M।"]}}, "chemistry-equilibrium_Q127": {"correctOption": 1, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 9.45.", "hi": "pH = (pK_a1 + pK_a2)/2 = 9.45।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 9.45."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 9.45।"]}}, "chemistry-equilibrium_Q128": {"correctOption": 0, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(5) = 14.903.", "hi": "ΔS/R = 14.903।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 14.903."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 14.903।"]}}, "chemistry-equilibrium_Q129": {"correctOption": 0, "explanation": {"en": "log₁₀K = nE°/0.059 = 81.4.", "hi": "log₁₀K = 81.4।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 81.4."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 81.4।"]}}, "chemistry-equilibrium_Q130": {"correctOption": 3, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 1.614 M.", "hi": "M_mix = 1.614 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 1.614 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 1.614 M।"]}}, "chemistry-equilibrium_Q131": {"correctOption": 3, "explanation": {"en": "Radial = n−l−1 = 3; Angular = l = 1.", "hi": "त्रिज्यीय = 3, कोणीय = 1।"}, "steps": {"en": ["Radial = n−l−1.", "Angular = l = 1."], "hi": ["त्रिज्यीय = n−l−1।", "कोणीय = 1।"]}}, "chemistry-equilibrium_Q132": {"correctOption": 3, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 6.66.", "hi": "pH = (pK_a1 + pK_a2)/2 = 6.66।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 6.66."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 6.66।"]}}, "chemistry-equilibrium_Q133": {"correctOption": 1, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(2) = 1.366.", "hi": "ΔS/R = 1.366।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 1.366."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 1.366।"]}}, "chemistry-equilibrium_Q134": {"correctOption": 1, "explanation": {"en": "log₁₀K = nE°/0.059 = 44.7.", "hi": "log₁₀K = 44.7।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 44.7."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 44.7।"]}}, "chemistry-equilibrium_Q135": {"correctOption": 0, "explanation": {"en": "n = 4 ions ⇒ i = 1 + (4−1)×0.46 = 2.38.", "hi": "i = 1 + (4−1)×0.46 = 2.38।"}, "steps": {"en": ["AB₃ gives n = 4 ions.", "i = 2.38."], "hi": ["AB₃ से n = 4 आयन बनते हैं।", "i = 2.38।"]}}, "chemistry-equilibrium_Q136": {"correctOption": 3, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 0.727 M.", "hi": "M_mix = 0.727 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 0.727 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 0.727 M।"]}}, "chemistry-equilibrium_Q137": {"correctOption": 3, "explanation": {"en": "Radial = n−l−1 = 7; Angular = l = 0.", "hi": "त्रिज्यीय = 7, कोणीय = 0।"}, "steps": {"en": ["Radial = n−l−1.", "Angular = l = 0."], "hi": ["त्रिज्यीय = n−l−1।", "कोणीय = 0।"]}}, "chemistry-equilibrium_Q138": {"correctOption": 1, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 6.98.", "hi": "pH = (pK_a1 + pK_a2)/2 = 6.98।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 6.98."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 6.98।"]}}, "chemistry-equilibrium_Q139": {"correctOption": 2, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(4) = 12.117.", "hi": "ΔS/R = 12.117।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 12.117."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 12.117।"]}}, "chemistry-equilibrium_Q140": {"correctOption": 1, "explanation": {"en": "log₁₀K = nE°/0.059 = 14.2.", "hi": "log₁₀K = 14.2।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 14.2."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 14.2।"]}}, "chemistry-equilibrium_Q141": {"correctOption": 2, "explanation": {"en": "n = 3 ions ⇒ i = 1 + (3−1)×0.42 = 1.84.", "hi": "i = 1 + (3−1)×0.42 = 1.84।"}, "steps": {"en": ["AB₂ gives n = 3 ions.", "i = 1.84."], "hi": ["AB₂ से n = 3 आयन बनते हैं।", "i = 1.84।"]}}, "chemistry-equilibrium_Q142": {"correctOption": 0, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 0.68 M.", "hi": "M_mix = 0.68 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 0.68 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 0.68 M।"]}}, "chemistry-equilibrium_Q143": {"correctOption": 0, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 6.44.", "hi": "pH = (pK_a1 + pK_a2)/2 = 6.44।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 6.44."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 6.44।"]}}, "chemistry-equilibrium_Q144": {"correctOption": 3, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(4) = 3.014.", "hi": "ΔS/R = 3.014।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 3.014."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 3.014।"]}}, "chemistry-equilibrium_Q145": {"correctOption": 0, "explanation": {"en": "log₁₀K = nE°/0.059 = 44.2.", "hi": "log₁₀K = 44.2।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 44.2."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 44.2।"]}}, "chemistry-equilibrium_Q146": {"correctOption": 1, "explanation": {"en": "n = 2 ions ⇒ i = 1 + (2−1)×0.34 = 1.34.", "hi": "i = 1 + (2−1)×0.34 = 1.34।"}, "steps": {"en": ["AB gives n = 2 ions.", "i = 1.34."], "hi": ["AB से n = 2 आयन बनते हैं।", "i = 1.34।"]}}, "chemistry-equilibrium_Q147": {"correctOption": 2, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 1.209 M.", "hi": "M_mix = 1.209 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 1.209 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 1.209 M।"]}}, "chemistry-equilibrium_Q148": {"correctOption": 0, "explanation": {"en": "Radial = n−l−1 = 1; Angular = l = 4.", "hi": "त्रिज्यीय = 1, कोणीय = 4।"}, "steps": {"en": ["Radial = n−l−1.", "Angular = l = 4."], "hi": ["त्रिज्यीय = n−l−1।", "कोणीय = 4।"]}}, "chemistry-equilibrium_Q149": {"correctOption": 3, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 7.86.", "hi": "pH = (pK_a1 + pK_a2)/2 = 7.86।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 7.86."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 7.86।"]}}, "chemistry-equilibrium_Q150": {"correctOption": 2, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(8) = 10.922.", "hi": "ΔS/R = 10.922।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 10.922."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 10.922।"]}}, "chemistry-equilibrium_Q151": {"correctOption": 0, "explanation": {"en": "log₁₀K = nE°/0.059 = 3.7.", "hi": "log₁₀K = 3.7।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 3.7."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 3.7।"]}}, "chemistry-equilibrium_Q152": {"correctOption": 3, "explanation": {"en": "n = 3 ions ⇒ i = 1 + (3−1)×0.37 = 1.74.", "hi": "i = 1 + (3−1)×0.37 = 1.74।"}, "steps": {"en": ["AB₂ gives n = 3 ions.", "i = 1.74."], "hi": ["AB₂ से n = 3 आयन बनते हैं।", "i = 1.74।"]}}, "chemistry-equilibrium_Q153": {"correctOption": 1, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 1.639 M.", "hi": "M_mix = 1.639 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 1.639 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 1.639 M।"]}}, "chemistry-equilibrium_Q154": {"correctOption": 3, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 6.78.", "hi": "pH = (pK_a1 + pK_a2)/2 = 6.78।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 6.78."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 6.78।"]}}, "chemistry-equilibrium_Q155": {"correctOption": 0, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(2) = 2.579.", "hi": "ΔS/R = 2.579।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 2.579."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 2.579।"]}}, "chemistry-equilibrium_Q156": {"correctOption": 1, "explanation": {"en": "n = 2 ions ⇒ i = 1 + (2−1)×0.18 = 1.18.", "hi": "i = 1 + (2−1)×0.18 = 1.18।"}, "steps": {"en": ["AB gives n = 2 ions.", "i = 1.18."], "hi": ["AB से n = 2 आयन बनते हैं।", "i = 1.18।"]}}, "chemistry-equilibrium_Q157": {"correctOption": 3, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 1.49 M.", "hi": "M_mix = 1.49 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 1.49 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 1.49 M।"]}}, "chemistry-equilibrium_Q158": {"correctOption": 2, "explanation": {"en": "Radial = n−l−1 = 2; Angular = l = 3.", "hi": "त्रिज्यीय = 2, कोणीय = 3।"}, "steps": {"en": ["Radial = n−l−1.", "Angular = l = 3."], "hi": ["त्रिज्यीय = n−l−1।", "कोणीय = 3।"]}}, "chemistry-equilibrium_Q159": {"correctOption": 3, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 8.46.", "hi": "pH = (pK_a1 + pK_a2)/2 = 8.46।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 8.46."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 8.46।"]}}, "chemistry-equilibrium_Q160": {"correctOption": 1, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(5) = 15.624.", "hi": "ΔS/R = 15.624।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 15.624."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 15.624।"]}}, "chemistry-equilibrium_Q161": {"correctOption": 3, "explanation": {"en": "log₁₀K = nE°/0.059 = 10.8.", "hi": "log₁₀K = 10.8।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 10.8."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 10.8।"]}}, "chemistry-equilibrium_Q162": {"correctOption": 3, "explanation": {"en": "n = 3 ions ⇒ i = 1 + (3−1)×0.66 = 2.32.", "hi": "i = 1 + (3−1)×0.66 = 2.32।"}, "steps": {"en": ["AB₂ gives n = 3 ions.", "i = 2.32."], "hi": ["AB₂ से n = 3 आयन बनते हैं।", "i = 2.32।"]}}, "chemistry-equilibrium_Q163": {"correctOption": 0, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 2.491 M.", "hi": "M_mix = 2.491 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 2.491 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 2.491 M।"]}}, "chemistry-equilibrium_Q164": {"correctOption": 0, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 7.3.", "hi": "pH = (pK_a1 + pK_a2)/2 = 7.3।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 7.3."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 7.3।"]}}, "chemistry-equilibrium_Q165": {"correctOption": 2, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(5) = 14.732.", "hi": "ΔS/R = 14.732।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 14.732."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 14.732।"]}}, "chemistry-equilibrium_Q166": {"correctOption": 3, "explanation": {"en": "log₁₀K = nE°/0.059 = 10.7.", "hi": "log₁₀K = 10.7।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 10.7."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 10.7।"]}}, "chemistry-equilibrium_Q167": {"correctOption": 2, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 1.432 M.", "hi": "M_mix = 1.432 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 1.432 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 1.432 M।"]}}, "chemistry-equilibrium_Q168": {"correctOption": 2, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 9.02.", "hi": "pH = (pK_a1 + pK_a2)/2 = 9.02।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 9.02."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 9.02।"]}}, "chemistry-equilibrium_Q169": {"correctOption": 3, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(2) = 4.091.", "hi": "ΔS/R = 4.091।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 4.091."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 4.091।"]}}, "chemistry-equilibrium_Q170": {"correctOption": 3, "explanation": {"en": "log₁₀K = nE°/0.059 = 22.7.", "hi": "log₁₀K = 22.7।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 22.7."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 22.7।"]}}, "chemistry-equilibrium_Q171": {"correctOption": 3, "explanation": {"en": "n = 3 ions ⇒ i = 1 + (3−1)×0.3 = 1.6.", "hi": "i = 1 + (3−1)×0.3 = 1.6।"}, "steps": {"en": ["AB₂ gives n = 3 ions.", "i = 1.6."], "hi": ["AB₂ से n = 3 आयन बनते हैं।", "i = 1.6।"]}}, "chemistry-equilibrium_Q172": {"correctOption": 2, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 0.786 M.", "hi": "M_mix = 0.786 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 0.786 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 0.786 M।"]}}, "chemistry-equilibrium_Q173": {"correctOption": 3, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 6.84.", "hi": "pH = (pK_a1 + pK_a2)/2 = 6.84।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 6.84."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 6.84।"]}}, "chemistry-equilibrium_Q174": {"correctOption": 0, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(4) = 7.818.", "hi": "ΔS/R = 7.818।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 7.818."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 7.818।"]}}, "chemistry-equilibrium_Q175": {"correctOption": 2, "explanation": {"en": "log₁₀K = nE°/0.059 = 38.3.", "hi": "log₁₀K = 38.3।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 38.3."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 38.3।"]}}, "chemistry-equilibrium_Q176": {"correctOption": 0, "explanation": {"en": "n = 2 ions ⇒ i = 1 + (2−1)×0.73 = 1.73.", "hi": "i = 1 + (2−1)×0.73 = 1.73।"}, "steps": {"en": ["AB gives n = 2 ions.", "i = 1.73."], "hi": ["AB से n = 2 आयन बनते हैं।", "i = 1.73।"]}}, "chemistry-equilibrium_Q177": {"correctOption": 0, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 1.63 M.", "hi": "M_mix = 1.63 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 1.63 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 1.63 M।"]}}, "chemistry-equilibrium_Q178": {"correctOption": 0, "explanation": {"en": "Radial = n−l−1 = 4; Angular = l = 0.", "hi": "त्रिज्यीय = 4, कोणीय = 0।"}, "steps": {"en": ["Radial = n−l−1.", "Angular = l = 0."], "hi": ["त्रिज्यीय = n−l−1।", "कोणीय = 0।"]}}, "chemistry-equilibrium_Q179": {"correctOption": 2, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 7.17.", "hi": "pH = (pK_a1 + pK_a2)/2 = 7.17।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 7.17."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 7.17।"]}}, "chemistry-equilibrium_Q180": {"correctOption": 2, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(5) = 6.972.", "hi": "ΔS/R = 6.972।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 6.972."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 6.972।"]}}, "chemistry-equilibrium_Q181": {"correctOption": 3, "explanation": {"en": "log₁₀K = nE°/0.059 = 36.3.", "hi": "log₁₀K = 36.3।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 36.3."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 36.3।"]}}, "chemistry-equilibrium_Q182": {"correctOption": 3, "explanation": {"en": "n = 4 ions ⇒ i = 1 + (4−1)×0.66 = 2.98.", "hi": "i = 1 + (4−1)×0.66 = 2.98।"}, "steps": {"en": ["AB₃ gives n = 4 ions.", "i = 2.98."], "hi": ["AB₃ से n = 4 आयन बनते हैं।", "i = 2.98।"]}}, "chemistry-equilibrium_Q183": {"correctOption": 1, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 1.253 M.", "hi": "M_mix = 1.253 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 1.253 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 1.253 M।"]}}, "chemistry-equilibrium_Q184": {"correctOption": 2, "explanation": {"en": "Radial = n−l−1 = 3; Angular = l = 3.", "hi": "त्रिज्यीय = 3, कोणीय = 3।"}, "steps": {"en": ["Radial = n−l−1.", "Angular = l = 3."], "hi": ["त्रिज्यीय = n−l−1।", "कोणीय = 3।"]}}, "chemistry-equilibrium_Q185": {"correctOption": 0, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 8.7.", "hi": "pH = (pK_a1 + pK_a2)/2 = 8.7।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 8.7."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 8.7।"]}}, "chemistry-equilibrium_Q186": {"correctOption": 1, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(2) = 12.923.", "hi": "ΔS/R = 12.923।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 12.923."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 12.923।"]}}, "chemistry-equilibrium_Q187": {"correctOption": 0, "explanation": {"en": "log₁₀K = nE°/0.059 = 45.1.", "hi": "log₁₀K = 45.1।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 45.1."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 45.1।"]}}, "chemistry-equilibrium_Q188": {"correctOption": 3, "explanation": {"en": "n = 4 ions ⇒ i = 1 + (4−1)×0.43 = 2.29.", "hi": "i = 1 + (4−1)×0.43 = 2.29।"}, "steps": {"en": ["AB₃ gives n = 4 ions.", "i = 2.29."], "hi": ["AB₃ से n = 4 आयन बनते हैं।", "i = 2.29।"]}}, "chemistry-equilibrium_Q189": {"correctOption": 1, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 0.772 M.", "hi": "M_mix = 0.772 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 0.772 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 0.772 M।"]}}, "chemistry-equilibrium_Q190": {"correctOption": 1, "explanation": {"en": "Radial = n−l−1 = 1; Angular = l = 0.", "hi": "त्रिज्यीय = 1, कोणीय = 0।"}, "steps": {"en": ["Radial = n−l−1.", "Angular = l = 0."], "hi": ["त्रिज्यीय = n−l−1।", "कोणीय = 0।"]}}, "chemistry-equilibrium_Q191": {"correctOption": 1, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 8.21.", "hi": "pH = (pK_a1 + pK_a2)/2 = 8.21।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 8.21."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 8.21।"]}}, "chemistry-equilibrium_Q192": {"correctOption": 0, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(4) = 6.705.", "hi": "ΔS/R = 6.705।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 6.705."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 6.705।"]}}, "chemistry-equilibrium_Q193": {"correctOption": 2, "explanation": {"en": "log₁₀K = nE°/0.059 = 39.0.", "hi": "log₁₀K = 39.0।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 39.0."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 39.0।"]}}, "chemistry-equilibrium_Q194": {"correctOption": 1, "explanation": {"en": "n = 3 ions ⇒ i = 1 + (3−1)×0.62 = 2.24.", "hi": "i = 1 + (3−1)×0.62 = 2.24।"}, "steps": {"en": ["AB₂ gives n = 3 ions.", "i = 2.24."], "hi": ["AB₂ से n = 3 आयन बनते हैं।", "i = 2.24।"]}}, "chemistry-equilibrium_Q195": {"correctOption": 2, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 1.57 M.", "hi": "M_mix = 1.57 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 1.57 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 1.57 M।"]}}, "chemistry-equilibrium_Q196": {"correctOption": 0, "explanation": {"en": "Radial = n−l−1 = 2; Angular = l = 5.", "hi": "त्रिज्यीय = 2, कोणीय = 5।"}, "steps": {"en": ["Radial = n−l−1.", "Angular = l = 5."], "hi": ["त्रिज्यीय = n−l−1।", "कोणीय = 5।"]}}, "chemistry-equilibrium_Q197": {"correctOption": 0, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 9.48.", "hi": "pH = (pK_a1 + pK_a2)/2 = 9.48।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 9.48."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 9.48।"]}}, "chemistry-equilibrium_Q198": {"correctOption": 2, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(6) = 2.872.", "hi": "ΔS/R = 2.872।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 2.872."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 2.872।"]}}, "chemistry-equilibrium_Q199": {"correctOption": 0, "explanation": {"en": "log₁₀K = nE°/0.059 = 23.7.", "hi": "log₁₀K = 23.7।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 23.7."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 23.7।"]}}, "chemistry-equilibrium_Q200": {"correctOption": 2, "explanation": {"en": "n = 4 ions ⇒ i = 1 + (4−1)×0.22 = 1.66.", "hi": "i = 1 + (4−1)×0.22 = 1.66।"}, "steps": {"en": ["AB₃ gives n = 4 ions.", "i = 1.66."], "hi": ["AB₃ से n = 4 आयन बनते हैं।", "i = 1.66।"]}}, "chemistry-equilibrium_Q201": {"correctOption": 3, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 1.035 M.", "hi": "M_mix = 1.035 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 1.035 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 1.035 M।"]}}, "chemistry-equilibrium_Q202": {"correctOption": 2, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 8.34.", "hi": "pH = (pK_a1 + pK_a2)/2 = 8.34।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 8.34."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 8.34।"]}}, "chemistry-equilibrium_Q203": {"correctOption": 3, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(5) = 2.201.", "hi": "ΔS/R = 2.201।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 2.201."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 2.201।"]}}, "chemistry-equilibrium_Q204": {"correctOption": 0, "explanation": {"en": "log₁₀K = nE°/0.059 = 7.8.", "hi": "log₁₀K = 7.8।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 7.8."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 7.8।"]}}, "chemistry-equilibrium_Q205": {"correctOption": 2, "explanation": {"en": "n = 3 ions ⇒ i = 1 + (3−1)×0.63 = 2.26.", "hi": "i = 1 + (3−1)×0.63 = 2.26।"}, "steps": {"en": ["AB₂ gives n = 3 ions.", "i = 2.26."], "hi": ["AB₂ से n = 3 आयन बनते हैं।", "i = 2.26।"]}}, "chemistry-equilibrium_Q206": {"correctOption": 1, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 1.864 M.", "hi": "M_mix = 1.864 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 1.864 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 1.864 M।"]}}, "chemistry-equilibrium_Q207": {"correctOption": 3, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 5.84.", "hi": "pH = (pK_a1 + pK_a2)/2 = 5.84।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 5.84."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 5.84।"]}}, "chemistry-equilibrium_Q208": {"correctOption": 3, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(7) = 2.768.", "hi": "ΔS/R = 2.768।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 2.768."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 2.768।"]}}, "chemistry-equilibrium_Q209": {"correctOption": 3, "explanation": {"en": "log₁₀K = nE°/0.059 = 11.4.", "hi": "log₁₀K = 11.4।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 11.4."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 11.4।"]}}, "chemistry-equilibrium_Q210": {"correctOption": 2, "explanation": {"en": "n = 2 ions ⇒ i = 1 + (2−1)×0.37 = 1.37.", "hi": "i = 1 + (2−1)×0.37 = 1.37।"}, "steps": {"en": ["AB gives n = 2 ions.", "i = 1.37."], "hi": ["AB से n = 2 आयन बनते हैं।", "i = 1.37।"]}}, "chemistry-equilibrium_Q211": {"correctOption": 0, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 0.422 M.", "hi": "M_mix = 0.422 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 0.422 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 0.422 M।"]}}, "chemistry-equilibrium_Q212": {"correctOption": 3, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 7.75.", "hi": "pH = (pK_a1 + pK_a2)/2 = 7.75।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 7.75."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 7.75।"]}}, "chemistry-equilibrium_Q213": {"correctOption": 3, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(6) = 19.565.", "hi": "ΔS/R = 19.565।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 19.565."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 19.565।"]}}, "chemistry-equilibrium_Q214": {"correctOption": 0, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 0.704 M.", "hi": "M_mix = 0.704 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 0.704 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 0.704 M।"]}}, "chemistry-equilibrium_Q215": {"correctOption": 1, "explanation": {"en": "Radial = n−l−1 = 1; Angular = l = 2.", "hi": "त्रिज्यीय = 1, कोणीय = 2।"}, "steps": {"en": ["Radial = n−l−1.", "Angular = l = 2."], "hi": ["त्रिज्यीय = n−l−1।", "कोणीय = 2।"]}}, "chemistry-equilibrium_Q216": {"correctOption": 3, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 8.65.", "hi": "pH = (pK_a1 + pK_a2)/2 = 8.65।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 8.65."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 8.65।"]}}, "chemistry-equilibrium_Q217": {"correctOption": 3, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(5) = 12.661.", "hi": "ΔS/R = 12.661।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 12.661."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 12.661।"]}}, "chemistry-equilibrium_Q218": {"correctOption": 0, "explanation": {"en": "log₁₀K = nE°/0.059 = 50.3.", "hi": "log₁₀K = 50.3।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 50.3."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 50.3।"]}}, "chemistry-equilibrium_Q219": {"correctOption": 2, "explanation": {"en": "n = 4 ions ⇒ i = 1 + (4−1)×0.3 = 1.9.", "hi": "i = 1 + (4−1)×0.3 = 1.9।"}, "steps": {"en": ["AB₃ gives n = 4 ions.", "i = 1.9."], "hi": ["AB₃ से n = 4 आयन बनते हैं।", "i = 1.9।"]}}, "chemistry-equilibrium_Q220": {"correctOption": 0, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 1.535 M.", "hi": "M_mix = 1.535 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 1.535 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 1.535 M।"]}}, "chemistry-equilibrium_Q221": {"correctOption": 2, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 6.29.", "hi": "pH = (pK_a1 + pK_a2)/2 = 6.29।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 6.29."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 6.29।"]}}, "chemistry-equilibrium_Q222": {"correctOption": 2, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(7) = 5.253.", "hi": "ΔS/R = 5.253।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 5.253."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 5.253।"]}}, "chemistry-equilibrium_Q223": {"correctOption": 2, "explanation": {"en": "log₁₀K = nE°/0.059 = 28.1.", "hi": "log₁₀K = 28.1।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 28.1."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 28.1।"]}}, "chemistry-equilibrium_Q224": {"correctOption": 2, "explanation": {"en": "n = 3 ions ⇒ i = 1 + (3−1)×0.59 = 2.18.", "hi": "i = 1 + (3−1)×0.59 = 2.18।"}, "steps": {"en": ["AB₂ gives n = 3 ions.", "i = 2.18."], "hi": ["AB₂ से n = 3 आयन बनते हैं।", "i = 2.18।"]}}, "chemistry-equilibrium_Q225": {"correctOption": 0, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 0.429 M.", "hi": "M_mix = 0.429 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 0.429 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 0.429 M।"]}}, "chemistry-equilibrium_Q226": {"correctOption": 0, "explanation": {"en": "Radial = n−l−1 = 1; Angular = l = 3.", "hi": "त्रिज्यीय = 1, कोणीय = 3।"}, "steps": {"en": ["Radial = n−l−1.", "Angular = l = 3."], "hi": ["त्रिज्यीय = n−l−1।", "कोणीय = 3।"]}}, "chemistry-equilibrium_Q227": {"correctOption": 3, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 6.09.", "hi": "pH = (pK_a1 + pK_a2)/2 = 6.09।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 6.09."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 6.09।"]}}, "chemistry-equilibrium_Q228": {"correctOption": 1, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(6) = 2.345.", "hi": "ΔS/R = 2.345।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 2.345."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 2.345।"]}}, "chemistry-equilibrium_Q229": {"correctOption": 0, "explanation": {"en": "log₁₀K = nE°/0.059 = 28.5.", "hi": "log₁₀K = 28.5।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 28.5."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 28.5।"]}}, "chemistry-equilibrium_Q230": {"correctOption": 2, "explanation": {"en": "n = 2 ions ⇒ i = 1 + (2−1)×0.3 = 1.3.", "hi": "i = 1 + (2−1)×0.3 = 1.3।"}, "steps": {"en": ["AB gives n = 2 ions.", "i = 1.3."], "hi": ["AB से n = 2 आयन बनते हैं।", "i = 1.3।"]}}, "chemistry-equilibrium_Q231": {"correctOption": 3, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 1.736 M.", "hi": "M_mix = 1.736 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 1.736 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 1.736 M।"]}}, "chemistry-equilibrium_Q232": {"correctOption": 3, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 8.87.", "hi": "pH = (pK_a1 + pK_a2)/2 = 8.87।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 8.87."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 8.87।"]}}, "chemistry-equilibrium_Q233": {"correctOption": 3, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(2) = 4.604.", "hi": "ΔS/R = 4.604।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 4.604."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 4.604।"]}}, "chemistry-equilibrium_Q234": {"correctOption": 3, "explanation": {"en": "log₁₀K = nE°/0.059 = 88.0.", "hi": "log₁₀K = 88.0।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 88.0."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 88.0।"]}}, "chemistry-equilibrium_Q235": {"correctOption": 3, "explanation": {"en": "n = 4 ions ⇒ i = 1 + (4−1)×0.9 = 3.7.", "hi": "i = 1 + (4−1)×0.9 = 3.7।"}, "steps": {"en": ["AB₃ gives n = 4 ions.", "i = 3.7."], "hi": ["AB₃ से n = 4 आयन बनते हैं।", "i = 3.7।"]}}, "chemistry-equilibrium_Q236": {"correctOption": 2, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 1.245 M.", "hi": "M_mix = 1.245 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 1.245 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 1.245 M।"]}}, "chemistry-equilibrium_Q237": {"correctOption": 1, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 6.11.", "hi": "pH = (pK_a1 + pK_a2)/2 = 6.11।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 6.11."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 6.11।"]}}, "chemistry-equilibrium_Q238": {"correctOption": 2, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(5) = 12.05.", "hi": "ΔS/R = 12.05।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 12.05."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 12.05।"]}}, "chemistry-equilibrium_Q239": {"correctOption": 2, "explanation": {"en": "log₁₀K = nE°/0.059 = 24.4.", "hi": "log₁₀K = 24.4।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 24.4."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 24.4।"]}}, "chemistry-equilibrium_Q240": {"correctOption": 0, "explanation": {"en": "n = 2 ions ⇒ i = 1 + (2−1)×0.53 = 1.53.", "hi": "i = 1 + (2−1)×0.53 = 1.53।"}, "steps": {"en": ["AB gives n = 2 ions.", "i = 1.53."], "hi": ["AB से n = 2 आयन बनते हैं।", "i = 1.53।"]}}, "chemistry-equilibrium_Q241": {"correctOption": 0, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 1.847 M.", "hi": "M_mix = 1.847 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 1.847 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 1.847 M।"]}}, "chemistry-equilibrium_Q242": {"correctOption": 3, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 7.53.", "hi": "pH = (pK_a1 + pK_a2)/2 = 7.53।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 7.53."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 7.53।"]}}, "chemistry-equilibrium_Q243": {"correctOption": 1, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(4) = 9.488.", "hi": "ΔS/R = 9.488।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 9.488."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 9.488।"]}}, "chemistry-equilibrium_Q244": {"correctOption": 1, "explanation": {"en": "log₁₀K = nE°/0.059 = 35.9.", "hi": "log₁₀K = 35.9।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 35.9."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 35.9।"]}}, "chemistry-equilibrium_Q245": {"correctOption": 2, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 0.904 M.", "hi": "M_mix = 0.904 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 0.904 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 0.904 M।"]}}, "chemistry-equilibrium_Q246": {"correctOption": 1, "explanation": {"en": "Radial = n−l−1 = 4; Angular = l = 3.", "hi": "त्रिज्यीय = 4, कोणीय = 3।"}, "steps": {"en": ["Radial = n−l−1.", "Angular = l = 3."], "hi": ["त्रिज्यीय = n−l−1।", "कोणीय = 3।"]}}, "chemistry-equilibrium_Q247": {"correctOption": 0, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 6.36.", "hi": "pH = (pK_a1 + pK_a2)/2 = 6.36।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 6.36."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 6.36।"]}}, "chemistry-equilibrium_Q248": {"correctOption": 1, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(3) = 11.0.", "hi": "ΔS/R = 11.0।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 11.0."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 11.0।"]}}, "chemistry-equilibrium_Q249": {"correctOption": 2, "explanation": {"en": "log₁₀K = nE°/0.059 = 16.8.", "hi": "log₁₀K = 16.8।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 16.8."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 16.8।"]}}, "chemistry-equilibrium_Q250": {"correctOption": 3, "explanation": {"en": "n = 2 ions ⇒ i = 1 + (2−1)×0.19 = 1.19.", "hi": "i = 1 + (2−1)×0.19 = 1.19।"}, "steps": {"en": ["AB gives n = 2 ions.", "i = 1.19."], "hi": ["AB से n = 2 आयन बनते हैं।", "i = 1.19।"]}}, "chemistry-equilibrium_Q251": {"correctOption": 3, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 1.563 M.", "hi": "M_mix = 1.563 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 1.563 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 1.563 M।"]}}, "chemistry-equilibrium_Q252": {"correctOption": 0, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 8.49.", "hi": "pH = (pK_a1 + pK_a2)/2 = 8.49।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 8.49."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 8.49।"]}}, "chemistry-equilibrium_Q253": {"correctOption": 3, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(3) = 5.07.", "hi": "ΔS/R = 5.07।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 5.07."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 5.07।"]}}, "chemistry-equilibrium_Q254": {"correctOption": 3, "explanation": {"en": "log₁₀K = nE°/0.059 = 15.1.", "hi": "log₁₀K = 15.1।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 15.1."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 15.1।"]}}, "chemistry-equilibrium_Q255": {"correctOption": 3, "explanation": {"en": "n = 2 ions ⇒ i = 1 + (2−1)×0.47 = 1.47.", "hi": "i = 1 + (2−1)×0.47 = 1.47।"}, "steps": {"en": ["AB gives n = 2 ions.", "i = 1.47."], "hi": ["AB से n = 2 आयन बनते हैं।", "i = 1.47।"]}}, "chemistry-equilibrium_Q256": {"correctOption": 3, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 1.334 M.", "hi": "M_mix = 1.334 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 1.334 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 1.334 M।"]}}, "chemistry-equilibrium_Q257": {"correctOption": 3, "explanation": {"en": "Radial = n−l−1 = 0; Angular = l = 6.", "hi": "त्रिज्यीय = 0, कोणीय = 6।"}, "steps": {"en": ["Radial = n−l−1.", "Angular = l = 6."], "hi": ["त्रिज्यीय = n−l−1।", "कोणीय = 6।"]}}, "chemistry-equilibrium_Q258": {"correctOption": 0, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 8.8.", "hi": "pH = (pK_a1 + pK_a2)/2 = 8.8।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 8.8."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 8.8।"]}}, "chemistry-equilibrium_Q259": {"correctOption": 0, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(3) = 13.441.", "hi": "ΔS/R = 13.441।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 13.441."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 13.441।"]}}, "chemistry-equilibrium_Q260": {"correctOption": 1, "explanation": {"en": "log₁₀K = nE°/0.059 = 49.2.", "hi": "log₁₀K = 49.2।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 49.2."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 49.2।"]}}, "chemistry-equilibrium_Q261": {"correctOption": 1, "explanation": {"en": "n = 4 ions ⇒ i = 1 + (4−1)×0.23 = 1.69.", "hi": "i = 1 + (4−1)×0.23 = 1.69।"}, "steps": {"en": ["AB₃ gives n = 4 ions.", "i = 1.69."], "hi": ["AB₃ से n = 4 आयन बनते हैं।", "i = 1.69।"]}}, "chemistry-equilibrium_Q262": {"correctOption": 1, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 1.568 M.", "hi": "M_mix = 1.568 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 1.568 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 1.568 M।"]}}, "chemistry-equilibrium_Q263": {"correctOption": 2, "explanation": {"en": "Radial = n−l−1 = 4; Angular = l = 1.", "hi": "त्रिज्यीय = 4, कोणीय = 1।"}, "steps": {"en": ["Radial = n−l−1.", "Angular = l = 1."], "hi": ["त्रिज्यीय = n−l−1।", "कोणीय = 1।"]}}, "chemistry-equilibrium_Q264": {"correctOption": 1, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 7.62.", "hi": "pH = (pK_a1 + pK_a2)/2 = 7.62।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 7.62."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 7.62।"]}}, "chemistry-equilibrium_Q265": {"correctOption": 2, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(5) = 15.64.", "hi": "ΔS/R = 15.64।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 15.64."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 15.64।"]}}, "chemistry-equilibrium_Q266": {"correctOption": 1, "explanation": {"en": "log₁₀K = nE°/0.059 = 39.3.", "hi": "log₁₀K = 39.3।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 39.3."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 39.3।"]}}, "chemistry-equilibrium_Q267": {"correctOption": 2, "explanation": {"en": "n = 3 ions ⇒ i = 1 + (3−1)×0.89 = 2.78.", "hi": "i = 1 + (3−1)×0.89 = 2.78।"}, "steps": {"en": ["AB₂ gives n = 3 ions.", "i = 2.78."], "hi": ["AB₂ से n = 3 आयन बनते हैं।", "i = 2.78।"]}}, "chemistry-equilibrium_Q268": {"correctOption": 1, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 1.517 M.", "hi": "M_mix = 1.517 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 1.517 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 1.517 M।"]}}, "chemistry-equilibrium_Q269": {"correctOption": 1, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 7.33.", "hi": "pH = (pK_a1 + pK_a2)/2 = 7.33।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 7.33."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 7.33।"]}}, "chemistry-equilibrium_Q270": {"correctOption": 0, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(6) = 12.033.", "hi": "ΔS/R = 12.033।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 12.033."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 12.033।"]}}, "chemistry-equilibrium_Q271": {"correctOption": 3, "explanation": {"en": "log₁₀K = nE°/0.059 = 59.0.", "hi": "log₁₀K = 59.0।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 59.0."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 59.0।"]}}, "chemistry-equilibrium_Q272": {"correctOption": 0, "explanation": {"en": "n = 2 ions ⇒ i = 1 + (2−1)×0.26 = 1.26.", "hi": "i = 1 + (2−1)×0.26 = 1.26।"}, "steps": {"en": ["AB gives n = 2 ions.", "i = 1.26."], "hi": ["AB से n = 2 आयन बनते हैं।", "i = 1.26।"]}}, "chemistry-equilibrium_Q273": {"correctOption": 1, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 1.765 M.", "hi": "M_mix = 1.765 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 1.765 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 1.765 M।"]}}, "chemistry-equilibrium_Q274": {"correctOption": 1, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 8.12.", "hi": "pH = (pK_a1 + pK_a2)/2 = 8.12।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 8.12."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 8.12।"]}}, "chemistry-equilibrium_Q275": {"correctOption": 1, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(7) = 3.338.", "hi": "ΔS/R = 3.338।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 3.338."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 3.338।"]}}, "chemistry-equilibrium_Q276": {"correctOption": 3, "explanation": {"en": "log₁₀K = nE°/0.059 = 25.4.", "hi": "log₁₀K = 25.4।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 25.4."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 25.4।"]}}, "chemistry-equilibrium_Q277": {"correctOption": 0, "explanation": {"en": "n = 2 ions ⇒ i = 1 + (2−1)×0.39 = 1.39.", "hi": "i = 1 + (2−1)×0.39 = 1.39।"}, "steps": {"en": ["AB gives n = 2 ions.", "i = 1.39."], "hi": ["AB से n = 2 आयन बनते हैं।", "i = 1.39।"]}}, "chemistry-equilibrium_Q278": {"correctOption": 3, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 1.046 M.", "hi": "M_mix = 1.046 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 1.046 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 1.046 M।"]}}, "chemistry-equilibrium_Q279": {"correctOption": 0, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 7.03.", "hi": "pH = (pK_a1 + pK_a2)/2 = 7.03।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 7.03."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 7.03।"]}}, "chemistry-equilibrium_Q280": {"correctOption": 2, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(2) = 2.13.", "hi": "ΔS/R = 2.13।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 2.13."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 2.13।"]}}, "chemistry-equilibrium_Q281": {"correctOption": 2, "explanation": {"en": "log₁₀K = nE°/0.059 = 59.5.", "hi": "log₁₀K = 59.5।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 59.5."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 59.5।"]}}, "chemistry-equilibrium_Q282": {"correctOption": 2, "explanation": {"en": "n = 4 ions ⇒ i = 1 + (4−1)×0.36 = 2.08.", "hi": "i = 1 + (4−1)×0.36 = 2.08।"}, "steps": {"en": ["AB₃ gives n = 4 ions.", "i = 2.08."], "hi": ["AB₃ से n = 4 आयन बनते हैं।", "i = 2.08।"]}}, "chemistry-equilibrium_Q283": {"correctOption": 1, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 1.352 M.", "hi": "M_mix = 1.352 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 1.352 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 1.352 M।"]}}, "chemistry-equilibrium_Q284": {"correctOption": 0, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 7.49.", "hi": "pH = (pK_a1 + pK_a2)/2 = 7.49।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 7.49."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 7.49।"]}}, "chemistry-equilibrium_Q285": {"correctOption": 2, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(4) = 14.014.", "hi": "ΔS/R = 14.014।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 14.014."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 14.014।"]}}, "chemistry-equilibrium_Q286": {"correctOption": 3, "explanation": {"en": "n = 2 ions ⇒ i = 1 + (2−1)×0.64 = 1.64.", "hi": "i = 1 + (2−1)×0.64 = 1.64।"}, "steps": {"en": ["AB gives n = 2 ions.", "i = 1.64."], "hi": ["AB से n = 2 आयन बनते हैं।", "i = 1.64।"]}}, "chemistry-equilibrium_Q287": {"correctOption": 0, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 1.521 M.", "hi": "M_mix = 1.521 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 1.521 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 1.521 M।"]}}, "chemistry-equilibrium_Q288": {"correctOption": 0, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 7.64.", "hi": "pH = (pK_a1 + pK_a2)/2 = 7.64।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 7.64."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 7.64।"]}}, "chemistry-equilibrium_Q289": {"correctOption": 2, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(4) = 15.506.", "hi": "ΔS/R = 15.506।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 15.506."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 15.506।"]}}, "chemistry-equilibrium_Q290": {"correctOption": 2, "explanation": {"en": "log₁₀K = nE°/0.059 = 33.9.", "hi": "log₁₀K = 33.9।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 33.9."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 33.9।"]}}, "chemistry-equilibrium_Q291": {"correctOption": 2, "explanation": {"en": "n = 4 ions ⇒ i = 1 + (4−1)×0.61 = 2.83.", "hi": "i = 1 + (4−1)×0.61 = 2.83।"}, "steps": {"en": ["AB₃ gives n = 4 ions.", "i = 2.83."], "hi": ["AB₃ से n = 4 आयन बनते हैं।", "i = 2.83।"]}}, "chemistry-equilibrium_Q292": {"correctOption": 2, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 1.902 M.", "hi": "M_mix = 1.902 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 1.902 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 1.902 M।"]}}, "chemistry-equilibrium_Q293": {"correctOption": 1, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 6.58.", "hi": "pH = (pK_a1 + pK_a2)/2 = 6.58।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 6.58."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 6.58।"]}}, "chemistry-equilibrium_Q294": {"correctOption": 0, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(6) = 7.39.", "hi": "ΔS/R = 7.39।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 7.39."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 7.39।"]}}, "chemistry-equilibrium_Q295": {"correctOption": 3, "explanation": {"en": "log₁₀K = nE°/0.059 = 47.8.", "hi": "log₁₀K = 47.8।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 47.8."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 47.8।"]}}, "chemistry-equilibrium_Q296": {"correctOption": 2, "explanation": {"en": "n = 2 ions ⇒ i = 1 + (2−1)×0.5 = 1.5.", "hi": "i = 1 + (2−1)×0.5 = 1.5।"}, "steps": {"en": ["AB gives n = 2 ions.", "i = 1.5."], "hi": ["AB से n = 2 आयन बनते हैं।", "i = 1.5।"]}}, "chemistry-equilibrium_Q297": {"correctOption": 1, "explanation": {"en": "M_mix = (M₁V₁ + M₂V₂)/(V₁ + V₂) = 1.538 M.", "hi": "M_mix = 1.538 M।"}, "steps": {"en": ["Sum millimoles and divide by total volume.", "M = 1.538 M."], "hi": ["कुल मिलीमोल / कुल आयतन।", "उत्तर = 1.538 M।"]}}, "chemistry-equilibrium_Q298": {"correctOption": 1, "explanation": {"en": "pH = (pK_a1 + pK_a2)/2 = 7.6.", "hi": "pH = (pK_a1 + pK_a2)/2 = 7.6।"}, "steps": {"en": ["Apply amphiprotic pH = (pK₁+pK₂)/2.", "pH = 7.6."], "hi": ["सूत्र pH = (pK₁+pK₂)/2 लगाएँ।", "pH = 7.6।"]}}, "chemistry-equilibrium_Q299": {"correctOption": 3, "explanation": {"en": "ΔS/R = n(3/2)ln(T₂/T₁) + n ln(4) = 4.596.", "hi": "ΔS/R = 4.596।"}, "steps": {"en": ["Use C_V = 3R/2.", "ΔS/R = 4.596."], "hi": ["C_V = 3R/2 रखें।", "ΔS/R = 4.596।"]}}, "chemistry-equilibrium_Q300": {"correctOption": 0, "explanation": {"en": "log₁₀K = nE°/0.059 = 40.3.", "hi": "log₁₀K = 40.3।"}, "steps": {"en": ["Apply E° = (0.059/n)log₁₀K.", "log₁₀K = 40.3."], "hi": ["नर्नस्ट साम्य सूत्र लगाएँ।", "log₁₀K = 40.3।"]}}}};})(window);
+window.VENU_CHAPTER_MOCK_BANKS = window.VENU_CHAPTER_MOCK_BANKS || {};
+window.VENU_CHAPTER_MOCK_BANKS["chemistry-equilibrium"] = {
+  "questions": [
+    {
+      "id": "chemistry-equilibrium_Q001",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "For the equilibrium 2SO₂(g) + O₂(g) ⇌ 2SO₃(g), express the ratio K_p / K_c in terms of R and T.",
+        "hi": "साम्य 2SO₂(g) + O₂(g) ⇌ 2SO₃(g) के लिए अनुपात K_p / K_c को R और T के पदों में व्यक्त कीजिए।"
+      },
+      "options": [
+        {
+          "en": "(RT)⁻²",
+          "hi": "(RT)⁻²"
+        },
+        {
+          "en": "(RT)⁻¹",
+          "hi": "(RT)⁻¹"
+        },
+        {
+          "en": "(RT)¹",
+          "hi": "(RT)¹"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-equilibrium_Q002",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "An acetic acid / sodium acetate buffer (pK_a = 4.74) has molar concentration ratio [CH₃COO⁻]/[CH₃COOH] = 0.1. Find the pH of the buffer.",
+        "hi": "ऐसीटिक अम्ल / सोडियम ऐसीटेट बफर (pK_a = 4.74) में मोलर सांद्रता अनुपात [CH₃COO⁻]/[CH₃COOH] = 0.1 है। बफर का pH ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "3.74",
+          "hi": "3.74"
+        },
+        {
+          "en": "2.74",
+          "hi": "2.74"
+        },
+        {
+          "en": "5.74",
+          "hi": "5.74"
+        },
+        {
+          "en": "4.74",
+          "hi": "4.74"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-equilibrium_Q003",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "For the equilibrium N₂(g) + 3H₂(g) ⇌ 2NH₃(g), express the ratio K_p / K_c in terms of R and T.",
+        "hi": "साम्य N₂(g) + 3H₂(g) ⇌ 2NH₃(g) के लिए अनुपात K_p / K_c को R और T के पदों में व्यक्त कीजिए।"
+      },
+      "options": [
+        {
+          "en": "(RT)⁻¹",
+          "hi": "(RT)⁻¹"
+        },
+        {
+          "en": "(RT)⁻²",
+          "hi": "(RT)⁻²"
+        },
+        {
+          "en": "(RT)¹",
+          "hi": "(RT)¹"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-equilibrium_Q004",
+      "difficulty": "Easy",
+      "topic": "Le Chatelier's Principle",
+      "subtopic": "Inert Gas at Constant Volume",
+      "question": {
+        "en": "For a gaseous equilibrium at constant temperature and volume, adding an inert gas like argon causes the equilibrium to:",
+        "hi": "नियत ताप और आयतन पर किसी गैसीय साम्यावस्था में आर्गन जैसी अक्रिय गैस मिलाने से साम्य:"
+      },
+      "options": [
+        {
+          "en": "Shift toward more moles of gas",
+          "hi": "अधिक गैस मोलों की ओर विस्थापित होता है"
+        },
+        {
+          "en": "Remain completely unaffected",
+          "hi": "पूर्णतः अप्रभावित रहता है"
+        },
+        {
+          "en": "Shift toward fewer moles of gas",
+          "hi": "कम गैस मोलों की ओर विस्थापित होता है"
+        },
+        {
+          "en": "Increase Kc",
+          "hi": "Kc बढ़ा देता है"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-equilibrium_Q005",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "For the equilibrium PCl₅(g) ⇌ PCl₃(g) + Cl₂(g), express the ratio K_p / K_c in terms of R and T.",
+        "hi": "साम्य PCl₅(g) ⇌ PCl₃(g) + Cl₂(g) के लिए अनुपात K_p / K_c को R और T के पदों में व्यक्त कीजिए।"
+      },
+      "options": [
+        {
+          "en": "(RT)⁻¹",
+          "hi": "(RT)⁻¹"
+        },
+        {
+          "en": "(RT)⁻²",
+          "hi": "(RT)⁻²"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        },
+        {
+          "en": "(RT)¹",
+          "hi": "(RT)¹"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-equilibrium_Q006",
+      "difficulty": "Easy",
+      "topic": "Equilibrium Constant",
+      "subtopic": "Temperature Dependence",
+      "question": {
+        "en": "Which factor alone can change the numerical value of the equilibrium constant Kc for a given chemical reaction?",
+        "hi": "किसी दी गई रासायनिक अभिक्रिया के लिए साम्य स्थिरांक Kc का आंकिक मान केवल किस कारक से बदलता है?"
+      },
+      "options": [
+        {
+          "en": "Pressure",
+          "hi": "दाब"
+        },
+        {
+          "en": "Catalyst addition",
+          "hi": "उत्प्रेरक मिलाना"
+        },
+        {
+          "en": "Initial reactant concentration",
+          "hi": "प्रारंभिक अभिकारक सांद्रता"
+        },
+        {
+          "en": "Temperature",
+          "hi": "ताप"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-equilibrium_Q007",
+      "difficulty": "Medium",
+      "topic": "Ionic Equilibrium",
+      "subtopic": "Ostwald Dilution Law",
+      "question": {
+        "en": "According to Ostwald's dilution law for a weak monoprotic acid, how does the degree of ionization α vary with dilution?",
+        "hi": "दुर्बल एकक्षारकीय अम्ल के लिए ओस्टवाल्ड के तनुता नियम के अनुसार आयनन की मात्रा α तनुता के साथ कैसे बदलती है?"
+      },
+      "options": [
+        {
+          "en": "Decreases linearly with dilution",
+          "hi": "तनुता के साथ रैखिक रूप से घटती है"
+        },
+        {
+          "en": "Increases as α ≈ √(Ka / C)",
+          "hi": "α ≈ √(Ka / C) के अनुसार बढ़ती है"
+        },
+        {
+          "en": "Remains constant regardless of C",
+          "hi": "C से स्वतंत्र रहती है"
+        },
+        {
+          "en": "Increases as Ka / C²",
+          "hi": "Ka / C² के अनुसार बढ़ती है"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-equilibrium_Q008",
+      "difficulty": "Medium",
+      "topic": "Buffer Solutions",
+      "subtopic": "Maximum Buffer Capacity",
+      "question": {
+        "en": "When does an acidic buffer (HA + A⁻) achieve its maximum buffer capacity?",
+        "hi": "एक अम्लीय बफर (HA + A⁻) अपनी अधिकतम बफर क्षमता कब प्राप्त करता है?"
+      },
+      "options": [
+        {
+          "en": "When [A⁻] = 10 [HA]",
+          "hi": "जब [A⁻] = 10 [HA] हो"
+        },
+        {
+          "en": "When [HA] = 0",
+          "hi": "जब [HA] = 0 हो"
+        },
+        {
+          "en": "At pH = 7 always",
+          "hi": "सदैव pH = 7 पर"
+        },
+        {
+          "en": "When [A⁻] = [HA], i.e., pH = pKa",
+          "hi": "जब [A⁻] = [HA], अर्थात pH = pKa हो"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-equilibrium_Q009",
+      "difficulty": "Hard",
+      "topic": "Solubility Equilibrium",
+      "subtopic": "Common Ion Effect",
+      "question": {
+        "en": "Adding NaCl to a saturated aqueous solution of AgCl causes the molar solubility of AgCl to:",
+        "hi": "AgCl के संतृप्त जलीय विलयन में NaCl मिलाने पर AgCl की मोलर विलेयता:"
+      },
+      "options": [
+        {
+          "en": "Increase along with Ksp",
+          "hi": "Ksp के साथ बढ़ती है"
+        },
+        {
+          "en": "Decrease, while Ksp remains constant",
+          "hi": "घटती है, जबकि Ksp नियत रहता है"
+        },
+        {
+          "en": "Remain unchanged",
+          "hi": "अपरिवर्तित रहती है"
+        },
+        {
+          "en": "Decrease along with Ksp",
+          "hi": "Ksp के साथ घटती है"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-equilibrium_Q010",
+      "difficulty": "Pro Max",
+      "topic": "Acid-Base Equilibria",
+      "subtopic": "Pure Water pH at High Temperature",
+      "question": {
+        "en": "At 373 K, the ionic product of water is Kw ≈ 10⁻¹². Is pure water acidic, basic, or neutral at 373 K?",
+        "hi": "373 K पर जल का आयनिक गुणनफल Kw ≈ 10⁻¹² है। 373 K पर शुद्ध जल अम्लीय, क्षारीय या उदासीन होता है?"
+      },
+      "options": [
+        {
+          "en": "Acidic, because pH = 6 < 7",
+          "hi": "अम्लीय, क्योंकि pH = 6 < 7"
+        },
+        {
+          "en": "Basic, because pOH = 6 < 7",
+          "hi": "क्षारीय, क्योंकि pOH = 6 < 7"
+        },
+        {
+          "en": "Neutral, with pH = 7",
+          "hi": "उदासीन, जहाँ pH = 7"
+        },
+        {
+          "en": "Neutral, with pH = pOH = 6",
+          "hi": "उदासीन, जहाँ pH = pOH = 6 होता है"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-equilibrium_Q011",
+      "difficulty": "Medium",
+      "topic": "Chemical Equilibrium",
+      "subtopic": "Kp and Kc Relation",
+      "question": {
+        "en": "For a gas reaction with Δn_g = +1 and Kc = 2 in a standard analytical lab trial, find Kp assuming RT = 25 L·atm/mol.",
+        "hi": "एक मानक विश्लेषणात्मक प्रयोग में Δn_g = +1 और Kc = 2 वाली गैसीय अभिक्रिया हेतु RT = 25 L·atm/mol मानकर Kp ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "1250",
+          "hi": "1250"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "50",
+          "hi": "50"
+        },
+        {
+          "en": "100",
+          "hi": "100"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-equilibrium_Q012",
+      "difficulty": "Easy",
+      "topic": "Equilibrium Constant",
+      "subtopic": "Stoichiometric Scaling",
+      "question": {
+        "en": "If A ⇌ B has K = 4 in a standard analytical lab trial, what is the equilibrium constant for 2A ⇌ 2B at the same temperature?",
+        "hi": "एक मानक विश्लेषणात्मक प्रयोग में यदि A ⇌ B का साम्य स्थिरांक K = 4 है, तो समान ताप पर 2A ⇌ 2B का साम्य स्थिरांक क्या होगा?"
+      },
+      "options": [
+        {
+          "en": "8",
+          "hi": "8"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "16",
+          "hi": "16"
+        },
+        {
+          "en": "20",
+          "hi": "20"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-equilibrium_Q013",
+      "difficulty": "Medium",
+      "topic": "Buffer Solutions",
+      "subtopic": "Henderson-Hasselbalch pH",
+      "question": {
+        "en": "An acidic buffer in a standard analytical lab trial has pKa = 4.7 and [Salt]/[Acid] = 1: 1. Calculate its pH.",
+        "hi": "एक मानक विश्लेषणात्मक प्रयोग में एक अम्लीय बफर में pKa = 4.7 तथा [लवण]/[अम्ल] = 1: 1 है। इसका pH ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "5.7",
+          "hi": "5.7"
+        },
+        {
+          "en": "3.7",
+          "hi": "3.7"
+        },
+        {
+          "en": "9.3",
+          "hi": "9.3"
+        },
+        {
+          "en": "4.7",
+          "hi": "4.7"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-equilibrium_Q014",
+      "difficulty": "Medium",
+      "topic": "Solubility Product",
+      "subtopic": "AB₂ Salt Ksp",
+      "question": {
+        "en": "A sparingly soluble AB₂ salt in a standard analytical lab trial has molar solubility s = 10^(−3) M. Compute its Ksp.",
+        "hi": "एक मानक विश्लेषणात्मक प्रयोग में अल्प-विलेय AB₂ लवण की मोलर विलेयता s = 10^(−3) M है। इसका विलेयता गुणनफल Ksp ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "4 × 10^(−9)",
+          "hi": "4 × 10^(−9)"
+        },
+        {
+          "en": "1 × 10^(−9)",
+          "hi": "1 × 10^(−9)"
+        },
+        {
+          "en": "27 × 10^(−9)",
+          "hi": "27 × 10^(−9)"
+        },
+        {
+          "en": "4 × 10^(−6)",
+          "hi": "4 × 10^(−6)"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-equilibrium_Q015",
+      "difficulty": "Hard",
+      "topic": "Weak Acids",
+      "subtopic": "Weak Acid pH Calculation",
+      "question": {
+        "en": "Determine the pH of a 10^(−2) M weak acid HA (pKa = 4) in a standard analytical lab trial, assuming α << 1.",
+        "hi": "एक मानक विश्लेषणात्मक प्रयोग में α << 1 मानते हुए 10^(−2) M दुर्बल अम्ल HA (pKa = 4) का pH ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "3.0",
+          "hi": "3.0"
+        },
+        {
+          "en": "4.0",
+          "hi": "4.0"
+        },
+        {
+          "en": "11.0",
+          "hi": "11.0"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-equilibrium_Q016",
+      "difficulty": "Easy",
+      "topic": "Reaction Quotient",
+      "subtopic": "Direction of Shift",
+      "question": {
+        "en": "At a given instant in a standard analytical lab trial, Q = 10 while K = 20. Which direction will the reaction proceed spontaneously?",
+        "hi": "एक मानक विश्लेषणात्मक प्रयोग में किसी क्षण पर Q = 10 और K = 20 है। अभिक्रिया स्वतः किस दिशा में बढ़ेगी?"
+      },
+      "options": [
+        {
+          "en": "Forward (toward products)",
+          "hi": "अग्र दिशा (उत्पादों की ओर)"
+        },
+        {
+          "en": "Reverse (toward reactants)",
+          "hi": "पश्च दिशा (अभिकारकों की ओर)"
+        },
+        {
+          "en": "Already at equilibrium",
+          "hi": "पहले से साम्यावस्था में"
+        },
+        {
+          "en": "Reaction stops completely",
+          "hi": "अभिक्रिया रुक जाती है"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-equilibrium_Q017",
+      "difficulty": "Hard",
+      "topic": "Salt Hydrolysis",
+      "subtopic": "Anionic Hydrolysis pH",
+      "question": {
+        "en": "Find the pH of a 10^(−2) M aqueous NaA solution in a standard analytical lab trial if pKa(HA) = 4 at 298 K.",
+        "hi": "एक मानक विश्लेषणात्मक प्रयोग में 298 K पर 10^(−2) M जलीय NaA विलयन का pH ज्ञात कीजिए यदि pKa(HA) = 4 है।"
+      },
+      "options": [
+        {
+          "en": "6.0",
+          "hi": "6.0"
+        },
+        {
+          "en": "8.0",
+          "hi": "8.0"
+        },
+        {
+          "en": "9.0",
+          "hi": "9.0"
+        },
+        {
+          "en": "7.0",
+          "hi": "7.0"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-equilibrium_Q018",
+      "difficulty": "Easy",
+      "topic": "Conjugate Acid-Base",
+      "subtopic": "pKa-pKb Complement",
+      "question": {
+        "en": "At 298 K in a standard analytical lab trial, a weak acid HA has pKa = 3.2. What is the pKb of its conjugate base A⁻?",
+        "hi": "एक मानक विश्लेषणात्मक प्रयोग में 298 K पर एक दुर्बल अम्ल HA का pKa = 3.2 है। इसके संयुग्मी क्षार A⁻ का pKb क्या होगा?"
+      },
+      "options": [
+        {
+          "en": "3.2",
+          "hi": "3.2"
+        },
+        {
+          "en": "11.8",
+          "hi": "11.8"
+        },
+        {
+          "en": "9.8",
+          "hi": "9.8"
+        },
+        {
+          "en": "10.8",
+          "hi": "10.8"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-equilibrium_Q019",
+      "difficulty": "Medium",
+      "topic": "Gas Dissociation",
+      "subtopic": "Total Equilibrium Moles",
+      "question": {
+        "en": "Starting with 1.0 mol of A(g) for A(g) ⇌ 2B(g) in a standard analytical lab trial, 10% dissociates at equilibrium. Find total gas moles.",
+        "hi": "एक मानक विश्लेषणात्मक प्रयोग में A(g) ⇌ 2B(g) के लिए 1.0 mol A(g) से प्रारंभ होकर साम्य पर 10% वियोजित होता है। कुल गैस मोल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "0.9 mol",
+          "hi": "0.9 mol"
+        },
+        {
+          "en": "1.1 mol",
+          "hi": "1.1 mol"
+        },
+        {
+          "en": "2.0 mol",
+          "hi": "2.0 mol"
+        },
+        {
+          "en": "1.6 mol",
+          "hi": "1.6 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-equilibrium_Q020",
+      "difficulty": "Hard",
+      "topic": "Thermodynamic Equilibrium",
+      "subtopic": "Standard Gibbs Energy & K",
+      "question": {
+        "en": "At 298 K (2.303RT = 5.7 kJ/mol) in a standard analytical lab trial, a reaction has K = 10^1. Calculate ΔG°.",
+        "hi": "एक मानक विश्लेषणात्मक प्रयोग में 298 K (2.303RT = 5.7 kJ/mol) पर किसी अभिक्रिया का K = 10^1 है। ΔG° ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "5.7 kJ/mol",
+          "hi": "5.7 kJ/mol"
+        },
+        {
+          "en": "-11.4 kJ/mol",
+          "hi": "-11.4 kJ/mol"
+        },
+        {
+          "en": "-5.7 kJ/mol",
+          "hi": "-5.7 kJ/mol"
+        },
+        {
+          "en": "-2.9 kJ/mol",
+          "hi": "-2.9 kJ/mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-equilibrium_Q021",
+      "difficulty": "Medium",
+      "topic": "Chemical Equilibrium",
+      "subtopic": "Kp and Kc Relation",
+      "question": {
+        "en": "For a gas reaction with Δn_g = +2 and Kc = 2 during a quantitative titration study, find Kp assuming RT = 25 L·atm/mol.",
+        "hi": "एक मात्रात्मक अनुमापन अध्ययन के दौरान Δn_g = +2 और Kc = 2 वाली गैसीय अभिक्रिया हेतु RT = 25 L·atm/mol मानकर Kp ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "50",
+          "hi": "50"
+        },
+        {
+          "en": "1250",
+          "hi": "1250"
+        },
+        {
+          "en": "31250",
+          "hi": "31250"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-equilibrium_Q022",
+      "difficulty": "Easy",
+      "topic": "Equilibrium Constant",
+      "subtopic": "Half-Stoichiometry Scaling",
+      "question": {
+        "en": "If 2X ⇌ 2Y has K = 4 during a quantitative titration study, find the equilibrium constant for X ⇌ Y at the same temperature.",
+        "hi": "एक मात्रात्मक अनुमापन अध्ययन के दौरान यदि 2X ⇌ 2Y का साम्य स्थिरांक K = 4 है, तो समान ताप पर X ⇌ Y का साम्य स्थिरांक ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-equilibrium_Q023",
+      "difficulty": "Medium",
+      "topic": "Buffer Solutions",
+      "subtopic": "Henderson-Hasselbalch pH",
+      "question": {
+        "en": "An acidic buffer during a quantitative titration study has pKa = 5.7 and [Salt]/[Acid] = 1: 1. Calculate its pH.",
+        "hi": "एक मात्रात्मक अनुमापन अध्ययन के दौरान एक अम्लीय बफर में pKa = 5.7 तथा [लवण]/[अम्ल] = 1: 1 है। इसका pH ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "6.7",
+          "hi": "6.7"
+        },
+        {
+          "en": "4.7",
+          "hi": "4.7"
+        },
+        {
+          "en": "5.7",
+          "hi": "5.7"
+        },
+        {
+          "en": "8.3",
+          "hi": "8.3"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-equilibrium_Q024",
+      "difficulty": "Medium",
+      "topic": "Solubility Product",
+      "subtopic": "AB₂ Salt Ksp",
+      "question": {
+        "en": "A sparingly soluble AB₂ salt during a quantitative titration study has molar solubility s = 10^(−4) M. Compute its Ksp.",
+        "hi": "एक मात्रात्मक अनुमापन अध्ययन के दौरान अल्प-विलेय AB₂ लवण की मोलर विलेयता s = 10^(−4) M है। इसका विलेयता गुणनफल Ksp ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "1 × 10^(−12)",
+          "hi": "1 × 10^(−12)"
+        },
+        {
+          "en": "4 × 10^(−12)",
+          "hi": "4 × 10^(−12)"
+        },
+        {
+          "en": "27 × 10^(−12)",
+          "hi": "27 × 10^(−12)"
+        },
+        {
+          "en": "4 × 10^(−8)",
+          "hi": "4 × 10^(−8)"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-equilibrium_Q025",
+      "difficulty": "Hard",
+      "topic": "Weak Acids",
+      "subtopic": "Weak Acid pH Calculation",
+      "question": {
+        "en": "Determine the pH of a 10^(−2) M weak acid HA (pKa = 5) during a quantitative titration study, assuming α << 1.",
+        "hi": "एक मात्रात्मक अनुमापन अध्ययन के दौरान α << 1 मानते हुए 10^(−2) M दुर्बल अम्ल HA (pKa = 5) का pH ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "5.0",
+          "hi": "5.0"
+        },
+        {
+          "en": "3.5",
+          "hi": "3.5"
+        },
+        {
+          "en": "4.5",
+          "hi": "4.5"
+        },
+        {
+          "en": "10.5",
+          "hi": "10.5"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-equilibrium_Q026",
+      "difficulty": "Easy",
+      "topic": "Reaction Quotient",
+      "subtopic": "Direction of Shift",
+      "question": {
+        "en": "At a given instant during a quantitative titration study, Q = 15 while K = 7. Which direction will the reaction proceed spontaneously?",
+        "hi": "एक मात्रात्मक अनुमापन अध्ययन के दौरान किसी क्षण पर Q = 15 और K = 7 है। अभिक्रिया स्वतः किस दिशा में बढ़ेगी?"
+      },
+      "options": [
+        {
+          "en": "Forward (toward products)",
+          "hi": "अग्र दिशा (उत्पादों की ओर)"
+        },
+        {
+          "en": "Already at equilibrium",
+          "hi": "पहले से साम्यावस्था में"
+        },
+        {
+          "en": "Reverse (toward reactants)",
+          "hi": "पश्च दिशा (अभिकारकों की ओर)"
+        },
+        {
+          "en": "Reaction stops completely",
+          "hi": "अभिक्रिया रुक जाती है"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-equilibrium_Q027",
+      "difficulty": "Hard",
+      "topic": "Salt Hydrolysis",
+      "subtopic": "Anionic Hydrolysis pH",
+      "question": {
+        "en": "Find the pH of a 10^(−2) M aqueous NaA solution during a quantitative titration study if pKa(HA) = 5 at 298 K.",
+        "hi": "एक मात्रात्मक अनुमापन अध्ययन के दौरान 298 K पर 10^(−2) M जलीय NaA विलयन का pH ज्ञात कीजिए यदि pKa(HA) = 5 है।"
+      },
+      "options": [
+        {
+          "en": "8.5",
+          "hi": "8.5"
+        },
+        {
+          "en": "5.5",
+          "hi": "5.5"
+        },
+        {
+          "en": "9.5",
+          "hi": "9.5"
+        },
+        {
+          "en": "7.0",
+          "hi": "7.0"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-equilibrium_Q028",
+      "difficulty": "Easy",
+      "topic": "Conjugate Acid-Base",
+      "subtopic": "pKa-pKb Complement",
+      "question": {
+        "en": "At 298 K during a quantitative titration study, a weak acid HA has pKa = 4.2. What is the pKb of its conjugate base A⁻?",
+        "hi": "एक मात्रात्मक अनुमापन अध्ययन के दौरान 298 K पर एक दुर्बल अम्ल HA का pKa = 4.2 है। इसके संयुग्मी क्षार A⁻ का pKb क्या होगा?"
+      },
+      "options": [
+        {
+          "en": "4.2",
+          "hi": "4.2"
+        },
+        {
+          "en": "9.8",
+          "hi": "9.8"
+        },
+        {
+          "en": "10.8",
+          "hi": "10.8"
+        },
+        {
+          "en": "8.8",
+          "hi": "8.8"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-equilibrium_Q029",
+      "difficulty": "Medium",
+      "topic": "Gas Dissociation",
+      "subtopic": "Total Equilibrium Moles",
+      "question": {
+        "en": "Starting with 1.0 mol of A(g) for A(g) ⇌ 2B(g) during a quantitative titration study, 20% dissociates at equilibrium. Find total gas moles.",
+        "hi": "एक मात्रात्मक अनुमापन अध्ययन के दौरान A(g) ⇌ 2B(g) के लिए 1.0 mol A(g) से प्रारंभ होकर साम्य पर 20% वियोजित होता है। कुल गैस मोल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "0.8 mol",
+          "hi": "0.8 mol"
+        },
+        {
+          "en": "2.0 mol",
+          "hi": "2.0 mol"
+        },
+        {
+          "en": "1.2 mol",
+          "hi": "1.2 mol"
+        },
+        {
+          "en": "1.7 mol",
+          "hi": "1.7 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-equilibrium_Q030",
+      "difficulty": "Hard",
+      "topic": "Thermodynamic Equilibrium",
+      "subtopic": "Standard Gibbs Energy & K",
+      "question": {
+        "en": "At 298 K (2.303RT = 5.7 kJ/mol) during a quantitative titration study, a reaction has K = 10^2. Calculate ΔG°.",
+        "hi": "एक मात्रात्मक अनुमापन अध्ययन के दौरान 298 K (2.303RT = 5.7 kJ/mol) पर किसी अभिक्रिया का K = 10^2 है। ΔG° ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "-11.4 kJ/mol",
+          "hi": "-11.4 kJ/mol"
+        },
+        {
+          "en": "11.4 kJ/mol",
+          "hi": "11.4 kJ/mol"
+        },
+        {
+          "en": "-22.8 kJ/mol",
+          "hi": "-22.8 kJ/mol"
+        },
+        {
+          "en": "-5.7 kJ/mol",
+          "hi": "-5.7 kJ/mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-equilibrium_Q031",
+      "difficulty": "Medium",
+      "topic": "Chemical Equilibrium",
+      "subtopic": "Kp and Kc Relation",
+      "question": {
+        "en": "For a gas reaction with Δn_g = +3 and Kc = 2 in an aqueous reaction vessel, find Kp assuming RT = 25 L·atm/mol.",
+        "hi": "एक जलीय अभिक्रिया पात्र में Δn_g = +3 और Kc = 2 वाली गैसीय अभिक्रिया हेतु RT = 25 L·atm/mol मानकर Kp ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "31250",
+          "hi": "31250"
+        },
+        {
+          "en": "50",
+          "hi": "50"
+        },
+        {
+          "en": "781250",
+          "hi": "781250"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-equilibrium_Q032",
+      "difficulty": "Easy",
+      "topic": "Equilibrium Constant",
+      "subtopic": "Stoichiometric Scaling",
+      "question": {
+        "en": "If A ⇌ B has K = 8 in an aqueous reaction vessel, what is the equilibrium constant for 2A ⇌ 2B at the same temperature?",
+        "hi": "एक जलीय अभिक्रिया पात्र में यदि A ⇌ B का साम्य स्थिरांक K = 8 है, तो समान ताप पर 2A ⇌ 2B का साम्य स्थिरांक क्या होगा?"
+      },
+      "options": [
+        {
+          "en": "16",
+          "hi": "16"
+        },
+        {
+          "en": "8",
+          "hi": "8"
+        },
+        {
+          "en": "64",
+          "hi": "64"
+        },
+        {
+          "en": "68",
+          "hi": "68"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-equilibrium_Q033",
+      "difficulty": "Medium",
+      "topic": "Buffer Solutions",
+      "subtopic": "Henderson-Hasselbalch pH",
+      "question": {
+        "en": "An acidic buffer in an aqueous reaction vessel has pKa = 6.7 and [Salt]/[Acid] = 1: 1. Calculate its pH.",
+        "hi": "एक जलीय अभिक्रिया पात्र में एक अम्लीय बफर में pKa = 6.7 तथा [लवण]/[अम्ल] = 1: 1 है। इसका pH ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "7.7",
+          "hi": "7.7"
+        },
+        {
+          "en": "5.7",
+          "hi": "5.7"
+        },
+        {
+          "en": "7.3",
+          "hi": "7.3"
+        },
+        {
+          "en": "6.7",
+          "hi": "6.7"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-equilibrium_Q034",
+      "difficulty": "Medium",
+      "topic": "Solubility Product",
+      "subtopic": "AB₂ Salt Ksp",
+      "question": {
+        "en": "A sparingly soluble AB₂ salt in an aqueous reaction vessel has molar solubility s = 10^(−5) M. Compute its Ksp.",
+        "hi": "एक जलीय अभिक्रिया पात्र में अल्प-विलेय AB₂ लवण की मोलर विलेयता s = 10^(−5) M है। इसका विलेयता गुणनफल Ksp ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "1 × 10^(−15)",
+          "hi": "1 × 10^(−15)"
+        },
+        {
+          "en": "4 × 10^(−15)",
+          "hi": "4 × 10^(−15)"
+        },
+        {
+          "en": "27 × 10^(−15)",
+          "hi": "27 × 10^(−15)"
+        },
+        {
+          "en": "4 × 10^(−10)",
+          "hi": "4 × 10^(−10)"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-equilibrium_Q035",
+      "difficulty": "Hard",
+      "topic": "Weak Acids",
+      "subtopic": "Weak Acid pH Calculation",
+      "question": {
+        "en": "Determine the pH of a 10^(−2) M weak acid HA (pKa = 6) in an aqueous reaction vessel, assuming α << 1.",
+        "hi": "एक जलीय अभिक्रिया पात्र में α << 1 मानते हुए 10^(−2) M दुर्बल अम्ल HA (pKa = 6) का pH ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "6.0",
+          "hi": "6.0"
+        },
+        {
+          "en": "5.0",
+          "hi": "5.0"
+        },
+        {
+          "en": "4.0",
+          "hi": "4.0"
+        },
+        {
+          "en": "10.0",
+          "hi": "10.0"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-equilibrium_Q036",
+      "difficulty": "Easy",
+      "topic": "Reaction Quotient",
+      "subtopic": "Direction of Shift",
+      "question": {
+        "en": "At a given instant in an aqueous reaction vessel, Q = 20 while K = 40. Which direction will the reaction proceed spontaneously?",
+        "hi": "एक जलीय अभिक्रिया पात्र में किसी क्षण पर Q = 20 और K = 40 है। अभिक्रिया स्वतः किस दिशा में बढ़ेगी?"
+      },
+      "options": [
+        {
+          "en": "Reverse (toward reactants)",
+          "hi": "पश्च दिशा (अभिकारकों की ओर)"
+        },
+        {
+          "en": "Forward (toward products)",
+          "hi": "अग्र दिशा (उत्पादों की ओर)"
+        },
+        {
+          "en": "Already at equilibrium",
+          "hi": "पहले से साम्यावस्था में"
+        },
+        {
+          "en": "Reaction stops completely",
+          "hi": "अभिक्रिया रुक जाती है"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-equilibrium_Q037",
+      "difficulty": "Hard",
+      "topic": "Salt Hydrolysis",
+      "subtopic": "Anionic Hydrolysis pH",
+      "question": {
+        "en": "Find the pH of a 10^(−2) M aqueous NaA solution in an aqueous reaction vessel if pKa(HA) = 6 at 298 K.",
+        "hi": "एक जलीय अभिक्रिया पात्र में 298 K पर 10^(−2) M जलीय NaA विलयन का pH ज्ञात कीजिए यदि pKa(HA) = 6 है।"
+      },
+      "options": [
+        {
+          "en": "5.0",
+          "hi": "5.0"
+        },
+        {
+          "en": "10.0",
+          "hi": "10.0"
+        },
+        {
+          "en": "7.0",
+          "hi": "7.0"
+        },
+        {
+          "en": "9.0",
+          "hi": "9.0"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-equilibrium_Q038",
+      "difficulty": "Easy",
+      "topic": "Conjugate Acid-Base",
+      "subtopic": "pKa-pKb Complement",
+      "question": {
+        "en": "At 298 K in an aqueous reaction vessel, a weak acid HA has pKa = 5.2. What is the pKb of its conjugate base A⁻?",
+        "hi": "एक जलीय अभिक्रिया पात्र में 298 K पर एक दुर्बल अम्ल HA का pKa = 5.2 है। इसके संयुग्मी क्षार A⁻ का pKb क्या होगा?"
+      },
+      "options": [
+        {
+          "en": "8.8",
+          "hi": "8.8"
+        },
+        {
+          "en": "5.2",
+          "hi": "5.2"
+        },
+        {
+          "en": "9.8",
+          "hi": "9.8"
+        },
+        {
+          "en": "7.8",
+          "hi": "7.8"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-equilibrium_Q039",
+      "difficulty": "Medium",
+      "topic": "Gas Dissociation",
+      "subtopic": "Total Equilibrium Moles",
+      "question": {
+        "en": "Starting with 1.0 mol of A(g) for A(g) ⇌ 2B(g) in an aqueous reaction vessel, 30% dissociates at equilibrium. Find total gas moles.",
+        "hi": "एक जलीय अभिक्रिया पात्र में A(g) ⇌ 2B(g) के लिए 1.0 mol A(g) से प्रारंभ होकर साम्य पर 30% वियोजित होता है। कुल गैस मोल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "0.7 mol",
+          "hi": "0.7 mol"
+        },
+        {
+          "en": "1.3 mol",
+          "hi": "1.3 mol"
+        },
+        {
+          "en": "2.0 mol",
+          "hi": "2.0 mol"
+        },
+        {
+          "en": "1.8 mol",
+          "hi": "1.8 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-equilibrium_Q040",
+      "difficulty": "Hard",
+      "topic": "Thermodynamic Equilibrium",
+      "subtopic": "Standard Gibbs Energy & K",
+      "question": {
+        "en": "At 298 K (2.303RT = 5.7 kJ/mol) in an aqueous reaction vessel, a reaction has K = 10^3. Calculate ΔG°.",
+        "hi": "एक जलीय अभिक्रिया पात्र में 298 K (2.303RT = 5.7 kJ/mol) पर किसी अभिक्रिया का K = 10^3 है। ΔG° ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "17.1 kJ/mol",
+          "hi": "17.1 kJ/mol"
+        },
+        {
+          "en": "-34.2 kJ/mol",
+          "hi": "-34.2 kJ/mol"
+        },
+        {
+          "en": "-17.1 kJ/mol",
+          "hi": "-17.1 kJ/mol"
+        },
+        {
+          "en": "-8.6 kJ/mol",
+          "hi": "-8.6 kJ/mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-equilibrium_Q041",
+      "difficulty": "Medium",
+      "topic": "Chemical Equilibrium",
+      "subtopic": "Kp and Kc Relation",
+      "question": {
+        "en": "For a gas reaction with Δn_g = +1 and Kc = 3 under controlled isothermal conditions, find Kp assuming RT = 25 L·atm/mol.",
+        "hi": "नियंत्रित समतापीय परिस्थितियों में Δn_g = +1 और Kc = 3 वाली गैसीय अभिक्रिया हेतु RT = 25 L·atm/mol मानकर Kp ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "75",
+          "hi": "75"
+        },
+        {
+          "en": "1875",
+          "hi": "1875"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "150",
+          "hi": "150"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-equilibrium_Q042",
+      "difficulty": "Easy",
+      "topic": "Equilibrium Constant",
+      "subtopic": "Half-Stoichiometry Scaling",
+      "question": {
+        "en": "If 2X ⇌ 2Y has K = 9 under controlled isothermal conditions, find the equilibrium constant for X ⇌ Y at the same temperature.",
+        "hi": "नियंत्रित समतापीय परिस्थितियों में यदि 2X ⇌ 2Y का साम्य स्थिरांक K = 9 है, तो समान ताप पर X ⇌ Y का साम्य स्थिरांक ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "9",
+          "hi": "9"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-equilibrium_Q043",
+      "difficulty": "Medium",
+      "topic": "Buffer Solutions",
+      "subtopic": "Henderson-Hasselbalch pH",
+      "question": {
+        "en": "An acidic buffer under controlled isothermal conditions has pKa = 7.7 and [Salt]/[Acid] = 1: 1. Calculate its pH.",
+        "hi": "नियंत्रित समतापीय परिस्थितियों में एक अम्लीय बफर में pKa = 7.7 तथा [लवण]/[अम्ल] = 1: 1 है। इसका pH ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "8.7",
+          "hi": "8.7"
+        },
+        {
+          "en": "6.7",
+          "hi": "6.7"
+        },
+        {
+          "en": "6.3",
+          "hi": "6.3"
+        },
+        {
+          "en": "7.7",
+          "hi": "7.7"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-equilibrium_Q044",
+      "difficulty": "Medium",
+      "topic": "Solubility Product",
+      "subtopic": "AB₂ Salt Ksp",
+      "question": {
+        "en": "A sparingly soluble AB₂ salt under controlled isothermal conditions has molar solubility s = 10^(−6) M. Compute its Ksp.",
+        "hi": "नियंत्रित समतापीय परिस्थितियों में अल्प-विलेय AB₂ लवण की मोलर विलेयता s = 10^(−6) M है। इसका विलेयता गुणनफल Ksp ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "1 × 10^(−18)",
+          "hi": "1 × 10^(−18)"
+        },
+        {
+          "en": "27 × 10^(−18)",
+          "hi": "27 × 10^(−18)"
+        },
+        {
+          "en": "4 × 10^(−12)",
+          "hi": "4 × 10^(−12)"
+        },
+        {
+          "en": "4 × 10^(−18)",
+          "hi": "4 × 10^(−18)"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-equilibrium_Q045",
+      "difficulty": "Hard",
+      "topic": "Weak Acids",
+      "subtopic": "Weak Acid pH Calculation",
+      "question": {
+        "en": "Determine the pH of a 10^(−2) M weak acid HA (pKa = 7) under controlled isothermal conditions, assuming α << 1.",
+        "hi": "नियंत्रित समतापीय परिस्थितियों में α << 1 मानते हुए 10^(−2) M दुर्बल अम्ल HA (pKa = 7) का pH ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "7.0",
+          "hi": "7.0"
+        },
+        {
+          "en": "5.5",
+          "hi": "5.5"
+        },
+        {
+          "en": "4.5",
+          "hi": "4.5"
+        },
+        {
+          "en": "9.5",
+          "hi": "9.5"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-equilibrium_Q046",
+      "difficulty": "Easy",
+      "topic": "Reaction Quotient",
+      "subtopic": "Direction of Shift",
+      "question": {
+        "en": "At a given instant under controlled isothermal conditions, Q = 25 while K = 12. Which direction will the reaction proceed spontaneously?",
+        "hi": "नियंत्रित समतापीय परिस्थितियों में किसी क्षण पर Q = 25 और K = 12 है। अभिक्रिया स्वतः किस दिशा में बढ़ेगी?"
+      },
+      "options": [
+        {
+          "en": "Forward (toward products)",
+          "hi": "अग्र दिशा (उत्पादों की ओर)"
+        },
+        {
+          "en": "Already at equilibrium",
+          "hi": "पहले से साम्यावस्था में"
+        },
+        {
+          "en": "Reverse (toward reactants)",
+          "hi": "पश्च दिशा (अभिकारकों की ओर)"
+        },
+        {
+          "en": "Reaction stops completely",
+          "hi": "अभिक्रिया रुक जाती है"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-equilibrium_Q047",
+      "difficulty": "Hard",
+      "topic": "Salt Hydrolysis",
+      "subtopic": "Anionic Hydrolysis pH",
+      "question": {
+        "en": "Find the pH of a 10^(−2) M aqueous NaA solution under controlled isothermal conditions if pKa(HA) = 7 at 298 K.",
+        "hi": "नियंत्रित समतापीय परिस्थितियों में 298 K पर 10^(−2) M जलीय NaA विलयन का pH ज्ञात कीजिए यदि pKa(HA) = 7 है।"
+      },
+      "options": [
+        {
+          "en": "4.5",
+          "hi": "4.5"
+        },
+        {
+          "en": "9.5",
+          "hi": "9.5"
+        },
+        {
+          "en": "10.5",
+          "hi": "10.5"
+        },
+        {
+          "en": "7.0",
+          "hi": "7.0"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-equilibrium_Q048",
+      "difficulty": "Easy",
+      "topic": "Conjugate Acid-Base",
+      "subtopic": "pKa-pKb Complement",
+      "question": {
+        "en": "At 298 K under controlled isothermal conditions, a weak acid HA has pKa = 6.2. What is the pKb of its conjugate base A⁻?",
+        "hi": "नियंत्रित समतापीय परिस्थितियों में 298 K पर एक दुर्बल अम्ल HA का pKa = 6.2 है। इसके संयुग्मी क्षार A⁻ का pKb क्या होगा?"
+      },
+      "options": [
+        {
+          "en": "6.2",
+          "hi": "6.2"
+        },
+        {
+          "en": "8.8",
+          "hi": "8.8"
+        },
+        {
+          "en": "6.8",
+          "hi": "6.8"
+        },
+        {
+          "en": "7.8",
+          "hi": "7.8"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-equilibrium_Q049",
+      "difficulty": "Medium",
+      "topic": "Gas Dissociation",
+      "subtopic": "Total Equilibrium Moles",
+      "question": {
+        "en": "Starting with 1.0 mol of A(g) for A(g) ⇌ 2B(g) under controlled isothermal conditions, 40% dissociates at equilibrium. Find total gas moles.",
+        "hi": "नियंत्रित समतापीय परिस्थितियों में A(g) ⇌ 2B(g) के लिए 1.0 mol A(g) से प्रारंभ होकर साम्य पर 40% वियोजित होता है। कुल गैस मोल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "1.4 mol",
+          "hi": "1.4 mol"
+        },
+        {
+          "en": "0.6 mol",
+          "hi": "0.6 mol"
+        },
+        {
+          "en": "2.0 mol",
+          "hi": "2.0 mol"
+        },
+        {
+          "en": "1.9 mol",
+          "hi": "1.9 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-equilibrium_Q050",
+      "difficulty": "Hard",
+      "topic": "Thermodynamic Equilibrium",
+      "subtopic": "Standard Gibbs Energy & K",
+      "question": {
+        "en": "At 298 K (2.303RT = 5.7 kJ/mol) under controlled isothermal conditions, a reaction has K = 10^4. Calculate ΔG°.",
+        "hi": "नियंत्रित समतापीय परिस्थितियों में 298 K (2.303RT = 5.7 kJ/mol) पर किसी अभिक्रिया का K = 10^4 है। ΔG° ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "22.8 kJ/mol",
+          "hi": "22.8 kJ/mol"
+        },
+        {
+          "en": "-45.6 kJ/mol",
+          "hi": "-45.6 kJ/mol"
+        },
+        {
+          "en": "-22.8 kJ/mol",
+          "hi": "-22.8 kJ/mol"
+        },
+        {
+          "en": "-11.4 kJ/mol",
+          "hi": "-11.4 kJ/mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-equilibrium_Q051",
+      "difficulty": "Medium",
+      "topic": "Chemical Equilibrium",
+      "subtopic": "Kp and Kc Relation",
+      "question": {
+        "en": "For a gas reaction with Δn_g = +2 and Kc = 3 within a sealed equilibrium flask, find Kp assuming RT = 25 L·atm/mol.",
+        "hi": "एक बंद साम्यावस्था फ्लास्क के भीतर Δn_g = +2 और Kc = 3 वाली गैसीय अभिक्रिया हेतु RT = 25 L·atm/mol मानकर Kp ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "75",
+          "hi": "75"
+        },
+        {
+          "en": "46875",
+          "hi": "46875"
+        },
+        {
+          "en": "1875",
+          "hi": "1875"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-equilibrium_Q052",
+      "difficulty": "Easy",
+      "topic": "Equilibrium Constant",
+      "subtopic": "Stoichiometric Scaling",
+      "question": {
+        "en": "If A ⇌ B has K = 12 within a sealed equilibrium flask, what is the equilibrium constant for 2A ⇌ 2B at the same temperature?",
+        "hi": "एक बंद साम्यावस्था फ्लास्क के भीतर यदि A ⇌ B का साम्य स्थिरांक K = 12 है, तो समान ताप पर 2A ⇌ 2B का साम्य स्थिरांक क्या होगा?"
+      },
+      "options": [
+        {
+          "en": "24",
+          "hi": "24"
+        },
+        {
+          "en": "12",
+          "hi": "12"
+        },
+        {
+          "en": "148",
+          "hi": "148"
+        },
+        {
+          "en": "144",
+          "hi": "144"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-equilibrium_Q053",
+      "difficulty": "Medium",
+      "topic": "Buffer Solutions",
+      "subtopic": "Henderson-Hasselbalch pH",
+      "question": {
+        "en": "An acidic buffer within a sealed equilibrium flask has pKa = 4.7 and [Salt]/[Acid] = 10: 1. Calculate its pH.",
+        "hi": "एक बंद साम्यावस्था फ्लास्क के भीतर एक अम्लीय बफर में pKa = 4.7 तथा [लवण]/[अम्ल] = 10: 1 है। इसका pH ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "6.7",
+          "hi": "6.7"
+        },
+        {
+          "en": "4.7",
+          "hi": "4.7"
+        },
+        {
+          "en": "5.7",
+          "hi": "5.7"
+        },
+        {
+          "en": "8.3",
+          "hi": "8.3"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-equilibrium_Q054",
+      "difficulty": "Medium",
+      "topic": "Solubility Product",
+      "subtopic": "AB₂ Salt Ksp",
+      "question": {
+        "en": "A sparingly soluble AB₂ salt within a sealed equilibrium flask has molar solubility s = 10^(−3) M. Compute its Ksp.",
+        "hi": "एक बंद साम्यावस्था फ्लास्क के भीतर अल्प-विलेय AB₂ लवण की मोलर विलेयता s = 10^(−3) M है। इसका विलेयता गुणनफल Ksp ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "1 × 10^(−9)",
+          "hi": "1 × 10^(−9)"
+        },
+        {
+          "en": "4 × 10^(−9)",
+          "hi": "4 × 10^(−9)"
+        },
+        {
+          "en": "27 × 10^(−9)",
+          "hi": "27 × 10^(−9)"
+        },
+        {
+          "en": "4 × 10^(−6)",
+          "hi": "4 × 10^(−6)"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-equilibrium_Q055",
+      "difficulty": "Hard",
+      "topic": "Weak Acids",
+      "subtopic": "Weak Acid pH Calculation",
+      "question": {
+        "en": "Determine the pH of a 10^(−4) M weak acid HA (pKa = 4) within a sealed equilibrium flask, assuming α << 1.",
+        "hi": "एक बंद साम्यावस्था फ्लास्क के भीतर α << 1 मानते हुए 10^(−4) M दुर्बल अम्ल HA (pKa = 4) का pH ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "4.0",
+          "hi": "4.0"
+        },
+        {
+          "en": "5.0",
+          "hi": "5.0"
+        },
+        {
+          "en": "10.0",
+          "hi": "10.0"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-equilibrium_Q056",
+      "difficulty": "Easy",
+      "topic": "Reaction Quotient",
+      "subtopic": "Direction of Shift",
+      "question": {
+        "en": "At a given instant within a sealed equilibrium flask, Q = 30 while K = 60. Which direction will the reaction proceed spontaneously?",
+        "hi": "एक बंद साम्यावस्था फ्लास्क के भीतर किसी क्षण पर Q = 30 और K = 60 है। अभिक्रिया स्वतः किस दिशा में बढ़ेगी?"
+      },
+      "options": [
+        {
+          "en": "Reverse (toward reactants)",
+          "hi": "पश्च दिशा (अभिकारकों की ओर)"
+        },
+        {
+          "en": "Forward (toward products)",
+          "hi": "अग्र दिशा (उत्पादों की ओर)"
+        },
+        {
+          "en": "Already at equilibrium",
+          "hi": "पहले से साम्यावस्था में"
+        },
+        {
+          "en": "Reaction stops completely",
+          "hi": "अभिक्रिया रुक जाती है"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-equilibrium_Q057",
+      "difficulty": "Hard",
+      "topic": "Salt Hydrolysis",
+      "subtopic": "Anionic Hydrolysis pH",
+      "question": {
+        "en": "Find the pH of a 10^(−4) M aqueous NaA solution within a sealed equilibrium flask if pKa(HA) = 4 at 298 K.",
+        "hi": "एक बंद साम्यावस्था फ्लास्क के भीतर 298 K पर 10^(−4) M जलीय NaA विलयन का pH ज्ञात कीजिए यदि pKa(HA) = 4 है।"
+      },
+      "options": [
+        {
+          "en": "7.0",
+          "hi": "7.0"
+        },
+        {
+          "en": "8.0",
+          "hi": "8.0"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-equilibrium_Q058",
+      "difficulty": "Easy",
+      "topic": "Conjugate Acid-Base",
+      "subtopic": "pKa-pKb Complement",
+      "question": {
+        "en": "At 298 K within a sealed equilibrium flask, a weak acid HA has pKa = 7.2. What is the pKb of its conjugate base A⁻?",
+        "hi": "एक बंद साम्यावस्था फ्लास्क के भीतर 298 K पर एक दुर्बल अम्ल HA का pKa = 7.2 है। इसके संयुग्मी क्षार A⁻ का pKb क्या होगा?"
+      },
+      "options": [
+        {
+          "en": "6.8",
+          "hi": "6.8"
+        },
+        {
+          "en": "7.2",
+          "hi": "7.2"
+        },
+        {
+          "en": "7.8",
+          "hi": "7.8"
+        },
+        {
+          "en": "5.8",
+          "hi": "5.8"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-equilibrium_Q059",
+      "difficulty": "Medium",
+      "topic": "Gas Dissociation",
+      "subtopic": "Total Equilibrium Moles",
+      "question": {
+        "en": "Starting with 1.0 mol of A(g) for A(g) ⇌ 2B(g) within a sealed equilibrium flask, 50% dissociates at equilibrium. Find total gas moles.",
+        "hi": "एक बंद साम्यावस्था फ्लास्क के भीतर A(g) ⇌ 2B(g) के लिए 1.0 mol A(g) से प्रारंभ होकर साम्य पर 50% वियोजित होता है। कुल गैस मोल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "0.5 mol",
+          "hi": "0.5 mol"
+        },
+        {
+          "en": "2.0 mol",
+          "hi": "2.0 mol"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        },
+        {
+          "en": "1.5 mol",
+          "hi": "1.5 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-equilibrium_Q060",
+      "difficulty": "Hard",
+      "topic": "Thermodynamic Equilibrium",
+      "subtopic": "Standard Gibbs Energy & K",
+      "question": {
+        "en": "At 298 K (2.303RT = 5.7 kJ/mol) within a sealed equilibrium flask, a reaction has K = 10^5. Calculate ΔG°.",
+        "hi": "एक बंद साम्यावस्था फ्लास्क के भीतर 298 K (2.303RT = 5.7 kJ/mol) पर किसी अभिक्रिया का K = 10^5 है। ΔG° ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "28.5 kJ/mol",
+          "hi": "28.5 kJ/mol"
+        },
+        {
+          "en": "-57.0 kJ/mol",
+          "hi": "-57.0 kJ/mol"
+        },
+        {
+          "en": "-14.2 kJ/mol",
+          "hi": "-14.2 kJ/mol"
+        },
+        {
+          "en": "-28.5 kJ/mol",
+          "hi": "-28.5 kJ/mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-equilibrium_Q061",
+      "difficulty": "Medium",
+      "topic": "Chemical Equilibrium",
+      "subtopic": "Kp and Kc Relation",
+      "question": {
+        "en": "For a gas reaction with Δn_g = +3 and Kc = 3 during a spectroscopy verification run, find Kp assuming RT = 25 L·atm/mol.",
+        "hi": "एक स्पेक्ट्रोस्कोपी सत्यापन परीक्षण के दौरान Δn_g = +3 और Kc = 3 वाली गैसीय अभिक्रिया हेतु RT = 25 L·atm/mol मानकर Kp ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "75",
+          "hi": "75"
+        },
+        {
+          "en": "1171875",
+          "hi": "1171875"
+        },
+        {
+          "en": "46875",
+          "hi": "46875"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-equilibrium_Q062",
+      "difficulty": "Easy",
+      "topic": "Equilibrium Constant",
+      "subtopic": "Half-Stoichiometry Scaling",
+      "question": {
+        "en": "If 2X ⇌ 2Y has K = 16 during a spectroscopy verification run, find the equilibrium constant for X ⇌ Y at the same temperature.",
+        "hi": "एक स्पेक्ट्रोस्कोपी सत्यापन परीक्षण के दौरान यदि 2X ⇌ 2Y का साम्य स्थिरांक K = 16 है, तो समान ताप पर X ⇌ Y का साम्य स्थिरांक ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "16",
+          "hi": "16"
+        },
+        {
+          "en": "8",
+          "hi": "8"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-equilibrium_Q063",
+      "difficulty": "Medium",
+      "topic": "Buffer Solutions",
+      "subtopic": "Henderson-Hasselbalch pH",
+      "question": {
+        "en": "An acidic buffer during a spectroscopy verification run has pKa = 5.7 and [Salt]/[Acid] = 10: 1. Calculate its pH.",
+        "hi": "एक स्पेक्ट्रोस्कोपी सत्यापन परीक्षण के दौरान एक अम्लीय बफर में pKa = 5.7 तथा [लवण]/[अम्ल] = 10: 1 है। इसका pH ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "7.7",
+          "hi": "7.7"
+        },
+        {
+          "en": "5.7",
+          "hi": "5.7"
+        },
+        {
+          "en": "7.3",
+          "hi": "7.3"
+        },
+        {
+          "en": "6.7",
+          "hi": "6.7"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-equilibrium_Q064",
+      "difficulty": "Medium",
+      "topic": "Solubility Product",
+      "subtopic": "AB₂ Salt Ksp",
+      "question": {
+        "en": "A sparingly soluble AB₂ salt during a spectroscopy verification run has molar solubility s = 10^(−4) M. Compute its Ksp.",
+        "hi": "एक स्पेक्ट्रोस्कोपी सत्यापन परीक्षण के दौरान अल्प-विलेय AB₂ लवण की मोलर विलेयता s = 10^(−4) M है। इसका विलेयता गुणनफल Ksp ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "1 × 10^(−12)",
+          "hi": "1 × 10^(−12)"
+        },
+        {
+          "en": "27 × 10^(−12)",
+          "hi": "27 × 10^(−12)"
+        },
+        {
+          "en": "4 × 10^(−8)",
+          "hi": "4 × 10^(−8)"
+        },
+        {
+          "en": "4 × 10^(−12)",
+          "hi": "4 × 10^(−12)"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-equilibrium_Q065",
+      "difficulty": "Hard",
+      "topic": "Weak Acids",
+      "subtopic": "Weak Acid pH Calculation",
+      "question": {
+        "en": "Determine the pH of a 10^(−4) M weak acid HA (pKa = 5) during a spectroscopy verification run, assuming α << 1.",
+        "hi": "एक स्पेक्ट्रोस्कोपी सत्यापन परीक्षण के दौरान α << 1 मानते हुए 10^(−4) M दुर्बल अम्ल HA (pKa = 5) का pH ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "4.5",
+          "hi": "4.5"
+        },
+        {
+          "en": "5.0",
+          "hi": "5.0"
+        },
+        {
+          "en": "5.5",
+          "hi": "5.5"
+        },
+        {
+          "en": "9.5",
+          "hi": "9.5"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-equilibrium_Q066",
+      "difficulty": "Easy",
+      "topic": "Reaction Quotient",
+      "subtopic": "Direction of Shift",
+      "question": {
+        "en": "At a given instant during a spectroscopy verification run, Q = 35 while K = 17. Which direction will the reaction proceed spontaneously?",
+        "hi": "एक स्पेक्ट्रोस्कोपी सत्यापन परीक्षण के दौरान किसी क्षण पर Q = 35 और K = 17 है। अभिक्रिया स्वतः किस दिशा में बढ़ेगी?"
+      },
+      "options": [
+        {
+          "en": "Forward (toward products)",
+          "hi": "अग्र दिशा (उत्पादों की ओर)"
+        },
+        {
+          "en": "Reverse (toward reactants)",
+          "hi": "पश्च दिशा (अभिकारकों की ओर)"
+        },
+        {
+          "en": "Already at equilibrium",
+          "hi": "पहले से साम्यावस्था में"
+        },
+        {
+          "en": "Reaction stops completely",
+          "hi": "अभिक्रिया रुक जाती है"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-equilibrium_Q067",
+      "difficulty": "Hard",
+      "topic": "Salt Hydrolysis",
+      "subtopic": "Anionic Hydrolysis pH",
+      "question": {
+        "en": "Find the pH of a 10^(−4) M aqueous NaA solution during a spectroscopy verification run if pKa(HA) = 5 at 298 K.",
+        "hi": "एक स्पेक्ट्रोस्कोपी सत्यापन परीक्षण के दौरान 298 K पर 10^(−4) M जलीय NaA विलयन का pH ज्ञात कीजिए यदि pKa(HA) = 5 है।"
+      },
+      "options": [
+        {
+          "en": "7.5",
+          "hi": "7.5"
+        },
+        {
+          "en": "6.5",
+          "hi": "6.5"
+        },
+        {
+          "en": "8.5",
+          "hi": "8.5"
+        },
+        {
+          "en": "7.0",
+          "hi": "7.0"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-equilibrium_Q068",
+      "difficulty": "Easy",
+      "topic": "Conjugate Acid-Base",
+      "subtopic": "pKa-pKb Complement",
+      "question": {
+        "en": "At 298 K during a spectroscopy verification run, a weak acid HA has pKa = 8.2. What is the pKb of its conjugate base A⁻?",
+        "hi": "एक स्पेक्ट्रोस्कोपी सत्यापन परीक्षण के दौरान 298 K पर एक दुर्बल अम्ल HA का pKa = 8.2 है। इसके संयुग्मी क्षार A⁻ का pKb क्या होगा?"
+      },
+      "options": [
+        {
+          "en": "8.2",
+          "hi": "8.2"
+        },
+        {
+          "en": "5.8",
+          "hi": "5.8"
+        },
+        {
+          "en": "6.8",
+          "hi": "6.8"
+        },
+        {
+          "en": "4.8",
+          "hi": "4.8"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-equilibrium_Q069",
+      "difficulty": "Medium",
+      "topic": "Gas Dissociation",
+      "subtopic": "Total Equilibrium Moles",
+      "question": {
+        "en": "Starting with 1.0 mol of A(g) for A(g) ⇌ 2B(g) during a spectroscopy verification run, 60% dissociates at equilibrium. Find total gas moles.",
+        "hi": "एक स्पेक्ट्रोस्कोपी सत्यापन परीक्षण के दौरान A(g) ⇌ 2B(g) के लिए 1.0 mol A(g) से प्रारंभ होकर साम्य पर 60% वियोजित होता है। कुल गैस मोल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "0.4 mol",
+          "hi": "0.4 mol"
+        },
+        {
+          "en": "2.0 mol",
+          "hi": "2.0 mol"
+        },
+        {
+          "en": "2.1 mol",
+          "hi": "2.1 mol"
+        },
+        {
+          "en": "1.6 mol",
+          "hi": "1.6 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-equilibrium_Q070",
+      "difficulty": "Hard",
+      "topic": "Thermodynamic Equilibrium",
+      "subtopic": "Standard Gibbs Energy & K",
+      "question": {
+        "en": "At 298 K (2.303RT = 5.7 kJ/mol) during a spectroscopy verification run, a reaction has K = 10^1. Calculate ΔG°.",
+        "hi": "एक स्पेक्ट्रोस्कोपी सत्यापन परीक्षण के दौरान 298 K (2.303RT = 5.7 kJ/mol) पर किसी अभिक्रिया का K = 10^1 है। ΔG° ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "5.7 kJ/mol",
+          "hi": "5.7 kJ/mol"
+        },
+        {
+          "en": "-11.4 kJ/mol",
+          "hi": "-11.4 kJ/mol"
+        },
+        {
+          "en": "-5.7 kJ/mol",
+          "hi": "-5.7 kJ/mol"
+        },
+        {
+          "en": "-2.9 kJ/mol",
+          "hi": "-2.9 kJ/mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-equilibrium_Q071",
+      "difficulty": "Medium",
+      "topic": "Chemical Equilibrium",
+      "subtopic": "Kp and Kc Relation",
+      "question": {
+        "en": "For a gas reaction with Δn_g = +1 and Kc = 4 in a dilute solution preparation, find Kp assuming RT = 25 L·atm/mol.",
+        "hi": "एक तनु विलयन निर्माण में Δn_g = +1 और Kc = 4 वाली गैसीय अभिक्रिया हेतु RT = 25 L·atm/mol मानकर Kp ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "2500",
+          "hi": "2500"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "100",
+          "hi": "100"
+        },
+        {
+          "en": "200",
+          "hi": "200"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-equilibrium_Q072",
+      "difficulty": "Easy",
+      "topic": "Equilibrium Constant",
+      "subtopic": "Stoichiometric Scaling",
+      "question": {
+        "en": "If A ⇌ B has K = 4 in a dilute solution preparation, what is the equilibrium constant for 2A ⇌ 2B at the same temperature?",
+        "hi": "एक तनु विलयन निर्माण में यदि A ⇌ B का साम्य स्थिरांक K = 4 है, तो समान ताप पर 2A ⇌ 2B का साम्य स्थिरांक क्या होगा?"
+      },
+      "options": [
+        {
+          "en": "16",
+          "hi": "16"
+        },
+        {
+          "en": "8",
+          "hi": "8"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "20",
+          "hi": "20"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-equilibrium_Q073",
+      "difficulty": "Medium",
+      "topic": "Buffer Solutions",
+      "subtopic": "Henderson-Hasselbalch pH",
+      "question": {
+        "en": "An acidic buffer in a dilute solution preparation has pKa = 6.7 and [Salt]/[Acid] = 10: 1. Calculate its pH.",
+        "hi": "एक तनु विलयन निर्माण में एक अम्लीय बफर में pKa = 6.7 तथा [लवण]/[अम्ल] = 10: 1 है। इसका pH ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "8.7",
+          "hi": "8.7"
+        },
+        {
+          "en": "7.7",
+          "hi": "7.7"
+        },
+        {
+          "en": "6.7",
+          "hi": "6.7"
+        },
+        {
+          "en": "6.3",
+          "hi": "6.3"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-equilibrium_Q074",
+      "difficulty": "Medium",
+      "topic": "Solubility Product",
+      "subtopic": "AB₂ Salt Ksp",
+      "question": {
+        "en": "A sparingly soluble AB₂ salt in a dilute solution preparation has molar solubility s = 10^(−5) M. Compute its Ksp.",
+        "hi": "एक तनु विलयन निर्माण में अल्प-विलेय AB₂ लवण की मोलर विलेयता s = 10^(−5) M है। इसका विलेयता गुणनफल Ksp ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "1 × 10^(−15)",
+          "hi": "1 × 10^(−15)"
+        },
+        {
+          "en": "27 × 10^(−15)",
+          "hi": "27 × 10^(−15)"
+        },
+        {
+          "en": "4 × 10^(−15)",
+          "hi": "4 × 10^(−15)"
+        },
+        {
+          "en": "4 × 10^(−10)",
+          "hi": "4 × 10^(−10)"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-equilibrium_Q075",
+      "difficulty": "Hard",
+      "topic": "Weak Acids",
+      "subtopic": "Weak Acid pH Calculation",
+      "question": {
+        "en": "Determine the pH of a 10^(−4) M weak acid HA (pKa = 6) in a dilute solution preparation, assuming α << 1.",
+        "hi": "एक तनु विलयन निर्माण में α << 1 मानते हुए 10^(−4) M दुर्बल अम्ल HA (pKa = 6) का pH ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "5.0",
+          "hi": "5.0"
+        },
+        {
+          "en": "6.0",
+          "hi": "6.0"
+        },
+        {
+          "en": "9.0",
+          "hi": "9.0"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-equilibrium_Q076",
+      "difficulty": "Hard",
+      "question": {
+        "en": "At total equilibrium pressure 8 atm, PCl₅(g) ⇌ PCl₃(g) + Cl₂(g) is 100/3% dissociated (α = 1/3). Calculate K_p in atm.",
+        "hi": "8 atm कुल साम्य दाब पर PCl₅(g) ⇌ PCl₃(g) + Cl₂(g) 100/3% वियोजित (α = 1/3) है। K_p (atm में) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "1 atm",
+          "hi": "1 atm"
+        },
+        {
+          "en": "8/3",
+          "hi": "8/3"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-equilibrium_Q077",
+      "difficulty": "Hard",
+      "question": {
+        "en": "Calculate the pH of a 0.1 M aqueous solution of salt BA formed from a weak acid (pK_a = 4.76) and a weak base (pK_b = 4.74) at 298 K.",
+        "hi": "298 K पर दुर्बल अम्ल (pK_a = 4.76) और दुर्बल क्षार (pK_b = 4.74) से बने लवण BA के 0.1 M जलीय विलयन का pH ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "6.99",
+          "hi": "6.99"
+        },
+        {
+          "en": "7.01",
+          "hi": "7.01"
+        },
+        {
+          "en": "7",
+          "hi": "7"
+        },
+        {
+          "en": "8.01",
+          "hi": "8.01"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-equilibrium_Q078",
+      "difficulty": "Easy",
+      "topic": "Reaction Quotient",
+      "subtopic": "Direction of Shift",
+      "question": {
+        "en": "At a given instant in a dilute solution preparation, Q = 40 while K = 80. Which direction will the reaction proceed spontaneously?",
+        "hi": "एक तनु विलयन निर्माण में किसी क्षण पर Q = 40 और K = 80 है। अभिक्रिया स्वतः किस दिशा में बढ़ेगी?"
+      },
+      "options": [
+        {
+          "en": "Reverse (toward reactants)",
+          "hi": "पश्च दिशा (अभिकारकों की ओर)"
+        },
+        {
+          "en": "Forward (toward products)",
+          "hi": "अग्र दिशा (उत्पादों की ओर)"
+        },
+        {
+          "en": "Already at equilibrium",
+          "hi": "पहले से साम्यावस्था में"
+        },
+        {
+          "en": "Reaction stops completely",
+          "hi": "अभिक्रिया रुक जाती है"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-equilibrium_Q079",
+      "difficulty": "Hard",
+      "topic": "Salt Hydrolysis",
+      "subtopic": "Anionic Hydrolysis pH",
+      "question": {
+        "en": "Find the pH of a 10^(−4) M aqueous NaA solution in a dilute solution preparation if pKa(HA) = 6 at 298 K.",
+        "hi": "एक तनु विलयन निर्माण में 298 K पर 10^(−4) M जलीय NaA विलयन का pH ज्ञात कीजिए यदि pKa(HA) = 6 है।"
+      },
+      "options": [
+        {
+          "en": "6.0",
+          "hi": "6.0"
+        },
+        {
+          "en": "8.0",
+          "hi": "8.0"
+        },
+        {
+          "en": "9.0",
+          "hi": "9.0"
+        },
+        {
+          "en": "7.0",
+          "hi": "7.0"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-equilibrium_Q080",
+      "difficulty": "Easy",
+      "topic": "Conjugate Acid-Base",
+      "subtopic": "pKa-pKb Complement",
+      "question": {
+        "en": "At 298 K in a dilute solution preparation, a weak acid HA has pKa = 9.2. What is the pKb of its conjugate base A⁻?",
+        "hi": "एक तनु विलयन निर्माण में 298 K पर एक दुर्बल अम्ल HA का pKa = 9.2 है। इसके संयुग्मी क्षार A⁻ का pKb क्या होगा?"
+      },
+      "options": [
+        {
+          "en": "4.8",
+          "hi": "4.8"
+        },
+        {
+          "en": "9.2",
+          "hi": "9.2"
+        },
+        {
+          "en": "5.8",
+          "hi": "5.8"
+        },
+        {
+          "en": "3.8",
+          "hi": "3.8"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-equilibrium_Q081",
+      "difficulty": "Medium",
+      "topic": "Gas Dissociation",
+      "subtopic": "Total Equilibrium Moles",
+      "question": {
+        "en": "Starting with 1.0 mol of A(g) for A(g) ⇌ 2B(g) in a dilute solution preparation, 10% dissociates at equilibrium. Find total gas moles.",
+        "hi": "एक तनु विलयन निर्माण में A(g) ⇌ 2B(g) के लिए 1.0 mol A(g) से प्रारंभ होकर साम्य पर 10% वियोजित होता है। कुल गैस मोल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "0.9 mol",
+          "hi": "0.9 mol"
+        },
+        {
+          "en": "1.1 mol",
+          "hi": "1.1 mol"
+        },
+        {
+          "en": "2.0 mol",
+          "hi": "2.0 mol"
+        },
+        {
+          "en": "1.6 mol",
+          "hi": "1.6 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-equilibrium_Q082",
+      "difficulty": "Hard",
+      "topic": "Thermodynamic Equilibrium",
+      "subtopic": "Standard Gibbs Energy & K",
+      "question": {
+        "en": "At 298 K (2.303RT = 5.7 kJ/mol) in a dilute solution preparation, a reaction has K = 10^2. Calculate ΔG°.",
+        "hi": "एक तनु विलयन निर्माण में 298 K (2.303RT = 5.7 kJ/mol) पर किसी अभिक्रिया का K = 10^2 है। ΔG° ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "11.4 kJ/mol",
+          "hi": "11.4 kJ/mol"
+        },
+        {
+          "en": "-11.4 kJ/mol",
+          "hi": "-11.4 kJ/mol"
+        },
+        {
+          "en": "-22.8 kJ/mol",
+          "hi": "-22.8 kJ/mol"
+        },
+        {
+          "en": "-5.7 kJ/mol",
+          "hi": "-5.7 kJ/mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-equilibrium_Q083",
+      "difficulty": "Medium",
+      "topic": "Chemical Equilibrium",
+      "subtopic": "Kp and Kc Relation",
+      "question": {
+        "en": "For a gas reaction with Δn_g = +2 and Kc = 4 for a reference stoichiometric sample, find Kp assuming RT = 25 L·atm/mol.",
+        "hi": "एक संदर्भ रससमीकरणमितीय नमूने के लिए Δn_g = +2 और Kc = 4 वाली गैसीय अभिक्रिया हेतु RT = 25 L·atm/mol मानकर Kp ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "2500",
+          "hi": "2500"
+        },
+        {
+          "en": "100",
+          "hi": "100"
+        },
+        {
+          "en": "62500",
+          "hi": "62500"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-equilibrium_Q084",
+      "difficulty": "Easy",
+      "topic": "Equilibrium Constant",
+      "subtopic": "Half-Stoichiometry Scaling",
+      "question": {
+        "en": "If 2X ⇌ 2Y has K = 25 for a reference stoichiometric sample, find the equilibrium constant for X ⇌ Y at the same temperature.",
+        "hi": "एक संदर्भ रससमीकरणमितीय नमूने के लिए यदि 2X ⇌ 2Y का साम्य स्थिरांक K = 25 है, तो समान ताप पर X ⇌ Y का साम्य स्थिरांक ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "25",
+          "hi": "25"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "12",
+          "hi": "12"
+        },
+        {
+          "en": "7",
+          "hi": "7"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-equilibrium_Q085",
+      "difficulty": "Medium",
+      "topic": "Buffer Solutions",
+      "subtopic": "Henderson-Hasselbalch pH",
+      "question": {
+        "en": "An acidic buffer for a reference stoichiometric sample has pKa = 7.7 and [Salt]/[Acid] = 10: 1. Calculate its pH.",
+        "hi": "एक संदर्भ रससमीकरणमितीय नमूने के लिए एक अम्लीय बफर में pKa = 7.7 तथा [लवण]/[अम्ल] = 10: 1 है। इसका pH ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "9.7",
+          "hi": "9.7"
+        },
+        {
+          "en": "8.7",
+          "hi": "8.7"
+        },
+        {
+          "en": "7.7",
+          "hi": "7.7"
+        },
+        {
+          "en": "5.3",
+          "hi": "5.3"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-equilibrium_Q086",
+      "difficulty": "Medium",
+      "topic": "Solubility Product",
+      "subtopic": "AB₂ Salt Ksp",
+      "question": {
+        "en": "A sparingly soluble AB₂ salt for a reference stoichiometric sample has molar solubility s = 10^(−6) M. Compute its Ksp.",
+        "hi": "एक संदर्भ रससमीकरणमितीय नमूने के लिए अल्प-विलेय AB₂ लवण की मोलर विलेयता s = 10^(−6) M है। इसका विलेयता गुणनफल Ksp ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "4 × 10^(−18)",
+          "hi": "4 × 10^(−18)"
+        },
+        {
+          "en": "1 × 10^(−18)",
+          "hi": "1 × 10^(−18)"
+        },
+        {
+          "en": "27 × 10^(−18)",
+          "hi": "27 × 10^(−18)"
+        },
+        {
+          "en": "4 × 10^(−12)",
+          "hi": "4 × 10^(−12)"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-equilibrium_Q087",
+      "difficulty": "Hard",
+      "topic": "Weak Acids",
+      "subtopic": "Weak Acid pH Calculation",
+      "question": {
+        "en": "Determine the pH of a 10^(−4) M weak acid HA (pKa = 7) for a reference stoichiometric sample, assuming α << 1.",
+        "hi": "एक संदर्भ रससमीकरणमितीय नमूने के लिए α << 1 मानते हुए 10^(−4) M दुर्बल अम्ल HA (pKa = 7) का pH ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "7.0",
+          "hi": "7.0"
+        },
+        {
+          "en": "5.5",
+          "hi": "5.5"
+        },
+        {
+          "en": "6.5",
+          "hi": "6.5"
+        },
+        {
+          "en": "8.5",
+          "hi": "8.5"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-equilibrium_Q088",
+      "difficulty": "Easy",
+      "topic": "Reaction Quotient",
+      "subtopic": "Direction of Shift",
+      "question": {
+        "en": "At a given instant for a reference stoichiometric sample, Q = 45 while K = 22. Which direction will the reaction proceed spontaneously?",
+        "hi": "एक संदर्भ रससमीकरणमितीय नमूने के लिए किसी क्षण पर Q = 45 और K = 22 है। अभिक्रिया स्वतः किस दिशा में बढ़ेगी?"
+      },
+      "options": [
+        {
+          "en": "Forward (toward products)",
+          "hi": "अग्र दिशा (उत्पादों की ओर)"
+        },
+        {
+          "en": "Already at equilibrium",
+          "hi": "पहले से साम्यावस्था में"
+        },
+        {
+          "en": "Reaction stops completely",
+          "hi": "अभिक्रिया रुक जाती है"
+        },
+        {
+          "en": "Reverse (toward reactants)",
+          "hi": "पश्च दिशा (अभिकारकों की ओर)"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-equilibrium_Q089",
+      "difficulty": "Hard",
+      "topic": "Salt Hydrolysis",
+      "subtopic": "Anionic Hydrolysis pH",
+      "question": {
+        "en": "Find the pH of a 10^(−4) M aqueous NaA solution for a reference stoichiometric sample if pKa(HA) = 7 at 298 K.",
+        "hi": "एक संदर्भ रससमीकरणमितीय नमूने के लिए 298 K पर 10^(−4) M जलीय NaA विलयन का pH ज्ञात कीजिए यदि pKa(HA) = 7 है।"
+      },
+      "options": [
+        {
+          "en": "5.5",
+          "hi": "5.5"
+        },
+        {
+          "en": "8.5",
+          "hi": "8.5"
+        },
+        {
+          "en": "9.5",
+          "hi": "9.5"
+        },
+        {
+          "en": "7.0",
+          "hi": "7.0"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-equilibrium_Q090",
+      "difficulty": "Easy",
+      "topic": "Conjugate Acid-Base",
+      "subtopic": "pKa-pKb Complement",
+      "question": {
+        "en": "At 298 K for a reference stoichiometric sample, a weak acid HA has pKa = 3.2. What is the pKb of its conjugate base A⁻?",
+        "hi": "एक संदर्भ रससमीकरणमितीय नमूने के लिए 298 K पर एक दुर्बल अम्ल HA का pKa = 3.2 है। इसके संयुग्मी क्षार A⁻ का pKb क्या होगा?"
+      },
+      "options": [
+        {
+          "en": "10.8",
+          "hi": "10.8"
+        },
+        {
+          "en": "3.2",
+          "hi": "3.2"
+        },
+        {
+          "en": "11.8",
+          "hi": "11.8"
+        },
+        {
+          "en": "9.8",
+          "hi": "9.8"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-equilibrium_Q091",
+      "difficulty": "Medium",
+      "topic": "Gas Dissociation",
+      "subtopic": "Total Equilibrium Moles",
+      "question": {
+        "en": "Starting with 1.0 mol of A(g) for A(g) ⇌ 2B(g) for a reference stoichiometric sample, 20% dissociates at equilibrium. Find total gas moles.",
+        "hi": "एक संदर्भ रससमीकरणमितीय नमूने के लिए A(g) ⇌ 2B(g) के लिए 1.0 mol A(g) से प्रारंभ होकर साम्य पर 20% वियोजित होता है। कुल गैस मोल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "0.8 mol",
+          "hi": "0.8 mol"
+        },
+        {
+          "en": "2.0 mol",
+          "hi": "2.0 mol"
+        },
+        {
+          "en": "1.7 mol",
+          "hi": "1.7 mol"
+        },
+        {
+          "en": "1.2 mol",
+          "hi": "1.2 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-equilibrium_Q092",
+      "difficulty": "Hard",
+      "topic": "Thermodynamic Equilibrium",
+      "subtopic": "Standard Gibbs Energy & K",
+      "question": {
+        "en": "At 298 K (2.303RT = 5.7 kJ/mol) for a reference stoichiometric sample, a reaction has K = 10^3. Calculate ΔG°.",
+        "hi": "एक संदर्भ रससमीकरणमितीय नमूने के लिए 298 K (2.303RT = 5.7 kJ/mol) पर किसी अभिक्रिया का K = 10^3 है। ΔG° ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "-17.1 kJ/mol",
+          "hi": "-17.1 kJ/mol"
+        },
+        {
+          "en": "17.1 kJ/mol",
+          "hi": "17.1 kJ/mol"
+        },
+        {
+          "en": "-34.2 kJ/mol",
+          "hi": "-34.2 kJ/mol"
+        },
+        {
+          "en": "-8.6 kJ/mol",
+          "hi": "-8.6 kJ/mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-equilibrium_Q093",
+      "difficulty": "Medium",
+      "topic": "Chemical Equilibrium",
+      "subtopic": "Kp and Kc Relation",
+      "question": {
+        "en": "For a gas reaction with Δn_g = +3 and Kc = 4 across a buffered chemical medium, find Kp assuming RT = 25 L·atm/mol.",
+        "hi": "एक बफर रासायनिक माध्यम में Δn_g = +3 और Kc = 4 वाली गैसीय अभिक्रिया हेतु RT = 25 L·atm/mol मानकर Kp ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "100",
+          "hi": "100"
+        },
+        {
+          "en": "1562500",
+          "hi": "1562500"
+        },
+        {
+          "en": "62500",
+          "hi": "62500"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-equilibrium_Q094",
+      "difficulty": "Easy",
+      "topic": "Equilibrium Constant",
+      "subtopic": "Stoichiometric Scaling",
+      "question": {
+        "en": "If A ⇌ B has K = 8 across a buffered chemical medium, what is the equilibrium constant for 2A ⇌ 2B at the same temperature?",
+        "hi": "एक बफर रासायनिक माध्यम में यदि A ⇌ B का साम्य स्थिरांक K = 8 है, तो समान ताप पर 2A ⇌ 2B का साम्य स्थिरांक क्या होगा?"
+      },
+      "options": [
+        {
+          "en": "64",
+          "hi": "64"
+        },
+        {
+          "en": "16",
+          "hi": "16"
+        },
+        {
+          "en": "8",
+          "hi": "8"
+        },
+        {
+          "en": "68",
+          "hi": "68"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-equilibrium_Q095",
+      "difficulty": "Medium",
+      "topic": "Buffer Solutions",
+      "subtopic": "Henderson-Hasselbalch pH",
+      "question": {
+        "en": "An acidic buffer across a buffered chemical medium has pKa = 4.7 and [Salt]/[Acid] = 1: 10. Calculate its pH.",
+        "hi": "एक बफर रासायनिक माध्यम में एक अम्लीय बफर में pKa = 4.7 तथा [लवण]/[अम्ल] = 1: 10 है। इसका pH ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "4.7",
+          "hi": "4.7"
+        },
+        {
+          "en": "2.7",
+          "hi": "2.7"
+        },
+        {
+          "en": "3.7",
+          "hi": "3.7"
+        },
+        {
+          "en": "10.3",
+          "hi": "10.3"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-equilibrium_Q096",
+      "difficulty": "Medium",
+      "topic": "Solubility Product",
+      "subtopic": "AB₂ Salt Ksp",
+      "question": {
+        "en": "A sparingly soluble AB₂ salt across a buffered chemical medium has molar solubility s = 10^(−3) M. Compute its Ksp.",
+        "hi": "एक बफर रासायनिक माध्यम में अल्प-विलेय AB₂ लवण की मोलर विलेयता s = 10^(−3) M है। इसका विलेयता गुणनफल Ksp ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "1 × 10^(−9)",
+          "hi": "1 × 10^(−9)"
+        },
+        {
+          "en": "27 × 10^(−9)",
+          "hi": "27 × 10^(−9)"
+        },
+        {
+          "en": "4 × 10^(−6)",
+          "hi": "4 × 10^(−6)"
+        },
+        {
+          "en": "4 × 10^(−9)",
+          "hi": "4 × 10^(−9)"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-equilibrium_Q097",
+      "difficulty": "Hard",
+      "topic": "Weak Acids",
+      "subtopic": "Weak Acid pH Calculation",
+      "question": {
+        "en": "Determine the pH of a 10^(−6) M weak acid HA (pKa = 4) across a buffered chemical medium, assuming α << 1.",
+        "hi": "एक बफर रासायनिक माध्यम में α << 1 मानते हुए 10^(−6) M दुर्बल अम्ल HA (pKa = 4) का pH ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "4.0",
+          "hi": "4.0"
+        },
+        {
+          "en": "5.0",
+          "hi": "5.0"
+        },
+        {
+          "en": "6.0",
+          "hi": "6.0"
+        },
+        {
+          "en": "9.0",
+          "hi": "9.0"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-equilibrium_Q098",
+      "difficulty": "Easy",
+      "topic": "Reaction Quotient",
+      "subtopic": "Direction of Shift",
+      "question": {
+        "en": "At a given instant across a buffered chemical medium, Q = 50 while K = 100. Which direction will the reaction proceed spontaneously?",
+        "hi": "एक बफर रासायनिक माध्यम में किसी क्षण पर Q = 50 और K = 100 है। अभिक्रिया स्वतः किस दिशा में बढ़ेगी?"
+      },
+      "options": [
+        {
+          "en": "Reverse (toward reactants)",
+          "hi": "पश्च दिशा (अभिकारकों की ओर)"
+        },
+        {
+          "en": "Already at equilibrium",
+          "hi": "पहले से साम्यावस्था में"
+        },
+        {
+          "en": "Reaction stops completely",
+          "hi": "अभिक्रिया रुक जाती है"
+        },
+        {
+          "en": "Forward (toward products)",
+          "hi": "अग्र दिशा (उत्पादों की ओर)"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-equilibrium_Q099",
+      "difficulty": "Hard",
+      "topic": "Salt Hydrolysis",
+      "subtopic": "Anionic Hydrolysis pH",
+      "question": {
+        "en": "Find the pH of a 10^(−2) M aqueous NaA solution across a buffered chemical medium if pKa(HA) = 4 at 298 K.",
+        "hi": "एक बफर रासायनिक माध्यम में 298 K पर 10^(−2) M जलीय NaA विलयन का pH ज्ञात कीजिए यदि pKa(HA) = 4 है।"
+      },
+      "options": [
+        {
+          "en": "6.0",
+          "hi": "6.0"
+        },
+        {
+          "en": "8.0",
+          "hi": "8.0"
+        },
+        {
+          "en": "9.0",
+          "hi": "9.0"
+        },
+        {
+          "en": "7.0",
+          "hi": "7.0"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-equilibrium_Q100",
+      "difficulty": "Easy",
+      "topic": "Conjugate Acid-Base",
+      "subtopic": "pKa-pKb Complement",
+      "question": {
+        "en": "At 298 K across a buffered chemical medium, a weak acid HA has pKa = 4.2. What is the pKb of its conjugate base A⁻?",
+        "hi": "एक बफर रासायनिक माध्यम में 298 K पर एक दुर्बल अम्ल HA का pKa = 4.2 है। इसके संयुग्मी क्षार A⁻ का pKb क्या होगा?"
+      },
+      "options": [
+        {
+          "en": "4.2",
+          "hi": "4.2"
+        },
+        {
+          "en": "9.8",
+          "hi": "9.8"
+        },
+        {
+          "en": "10.8",
+          "hi": "10.8"
+        },
+        {
+          "en": "8.8",
+          "hi": "8.8"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-equilibrium_Q101",
+      "difficulty": "Medium",
+      "topic": "Gas Dissociation",
+      "subtopic": "Total Equilibrium Moles",
+      "question": {
+        "en": "Starting with 1.0 mol of A(g) for A(g) ⇌ 2B(g) across a buffered chemical medium, 30% dissociates at equilibrium. Find total gas moles.",
+        "hi": "एक बफर रासायनिक माध्यम में A(g) ⇌ 2B(g) के लिए 1.0 mol A(g) से प्रारंभ होकर साम्य पर 30% वियोजित होता है। कुल गैस मोल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "1.3 mol",
+          "hi": "1.3 mol"
+        },
+        {
+          "en": "0.7 mol",
+          "hi": "0.7 mol"
+        },
+        {
+          "en": "2.0 mol",
+          "hi": "2.0 mol"
+        },
+        {
+          "en": "1.8 mol",
+          "hi": "1.8 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-equilibrium_Q102",
+      "difficulty": "Hard",
+      "topic": "Thermodynamic Equilibrium",
+      "subtopic": "Standard Gibbs Energy & K",
+      "question": {
+        "en": "At 298 K (2.303RT = 5.7 kJ/mol) across a buffered chemical medium, a reaction has K = 10^4. Calculate ΔG°.",
+        "hi": "एक बफर रासायनिक माध्यम में 298 K (2.303RT = 5.7 kJ/mol) पर किसी अभिक्रिया का K = 10^4 है। ΔG° ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "22.8 kJ/mol",
+          "hi": "22.8 kJ/mol"
+        },
+        {
+          "en": "-45.6 kJ/mol",
+          "hi": "-45.6 kJ/mol"
+        },
+        {
+          "en": "-11.4 kJ/mol",
+          "hi": "-11.4 kJ/mol"
+        },
+        {
+          "en": "-22.8 kJ/mol",
+          "hi": "-22.8 kJ/mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-equilibrium_Q103",
+      "difficulty": "Medium",
+      "topic": "Chemical Equilibrium",
+      "subtopic": "Kp and Kc Relation",
+      "question": {
+        "en": "For a gas reaction with Δn_g = +1 and Kc = 5 in an inert nitrogen atmosphere, find Kp assuming RT = 25 L·atm/mol.",
+        "hi": "एक अक्रिय नाइट्रोजन वातावरण में Δn_g = +1 और Kc = 5 वाली गैसीय अभिक्रिया हेतु RT = 25 L·atm/mol मानकर Kp ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "125",
+          "hi": "125"
+        },
+        {
+          "en": "3125",
+          "hi": "3125"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "250",
+          "hi": "250"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-equilibrium_Q104",
+      "difficulty": "Easy",
+      "topic": "Equilibrium Constant",
+      "subtopic": "Half-Stoichiometry Scaling",
+      "question": {
+        "en": "If 2X ⇌ 2Y has K = 36 in an inert nitrogen atmosphere, find the equilibrium constant for X ⇌ Y at the same temperature.",
+        "hi": "एक अक्रिय नाइट्रोजन वातावरण में यदि 2X ⇌ 2Y का साम्य स्थिरांक K = 36 है, तो समान ताप पर X ⇌ Y का साम्य स्थिरांक ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "36",
+          "hi": "36"
+        },
+        {
+          "en": "18",
+          "hi": "18"
+        },
+        {
+          "en": "8",
+          "hi": "8"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-equilibrium_Q105",
+      "difficulty": "Medium",
+      "topic": "Buffer Solutions",
+      "subtopic": "Henderson-Hasselbalch pH",
+      "question": {
+        "en": "An acidic buffer in an inert nitrogen atmosphere has pKa = 5.7 and [Salt]/[Acid] = 1: 10. Calculate its pH.",
+        "hi": "एक अक्रिय नाइट्रोजन वातावरण में एक अम्लीय बफर में pKa = 5.7 तथा [लवण]/[अम्ल] = 1: 10 है। इसका pH ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "5.7",
+          "hi": "5.7"
+        },
+        {
+          "en": "3.7",
+          "hi": "3.7"
+        },
+        {
+          "en": "4.7",
+          "hi": "4.7"
+        },
+        {
+          "en": "9.3",
+          "hi": "9.3"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-equilibrium_Q106",
+      "difficulty": "Medium",
+      "topic": "Solubility Product",
+      "subtopic": "AB₂ Salt Ksp",
+      "question": {
+        "en": "A sparingly soluble AB₂ salt in an inert nitrogen atmosphere has molar solubility s = 10^(−4) M. Compute its Ksp.",
+        "hi": "एक अक्रिय नाइट्रोजन वातावरण में अल्प-विलेय AB₂ लवण की मोलर विलेयता s = 10^(−4) M है। इसका विलेयता गुणनफल Ksp ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "1 × 10^(−12)",
+          "hi": "1 × 10^(−12)"
+        },
+        {
+          "en": "4 × 10^(−12)",
+          "hi": "4 × 10^(−12)"
+        },
+        {
+          "en": "27 × 10^(−12)",
+          "hi": "27 × 10^(−12)"
+        },
+        {
+          "en": "4 × 10^(−8)",
+          "hi": "4 × 10^(−8)"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-equilibrium_Q107",
+      "difficulty": "Hard",
+      "topic": "Weak Acids",
+      "subtopic": "Weak Acid pH Calculation",
+      "question": {
+        "en": "Determine the pH of a 10^(−6) M weak acid HA (pKa = 5) in an inert nitrogen atmosphere, assuming α << 1.",
+        "hi": "एक अक्रिय नाइट्रोजन वातावरण में α << 1 मानते हुए 10^(−6) M दुर्बल अम्ल HA (pKa = 5) का pH ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "5.0",
+          "hi": "5.0"
+        },
+        {
+          "en": "6.5",
+          "hi": "6.5"
+        },
+        {
+          "en": "5.5",
+          "hi": "5.5"
+        },
+        {
+          "en": "8.5",
+          "hi": "8.5"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-equilibrium_Q108",
+      "difficulty": "Easy",
+      "topic": "Reaction Quotient",
+      "subtopic": "Direction of Shift",
+      "question": {
+        "en": "At a given instant in an inert nitrogen atmosphere, Q = 55 while K = 27. Which direction will the reaction proceed spontaneously?",
+        "hi": "एक अक्रिय नाइट्रोजन वातावरण में किसी क्षण पर Q = 55 और K = 27 है। अभिक्रिया स्वतः किस दिशा में बढ़ेगी?"
+      },
+      "options": [
+        {
+          "en": "Forward (toward products)",
+          "hi": "अग्र दिशा (उत्पादों की ओर)"
+        },
+        {
+          "en": "Already at equilibrium",
+          "hi": "पहले से साम्यावस्था में"
+        },
+        {
+          "en": "Reaction stops completely",
+          "hi": "अभिक्रिया रुक जाती है"
+        },
+        {
+          "en": "Reverse (toward reactants)",
+          "hi": "पश्च दिशा (अभिकारकों की ओर)"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-equilibrium_Q109",
+      "difficulty": "Hard",
+      "topic": "Salt Hydrolysis",
+      "subtopic": "Anionic Hydrolysis pH",
+      "question": {
+        "en": "Find the pH of a 10^(−2) M aqueous NaA solution in an inert nitrogen atmosphere if pKa(HA) = 5 at 298 K.",
+        "hi": "एक अक्रिय नाइट्रोजन वातावरण में 298 K पर 10^(−2) M जलीय NaA विलयन का pH ज्ञात कीजिए यदि pKa(HA) = 5 है।"
+      },
+      "options": [
+        {
+          "en": "5.5",
+          "hi": "5.5"
+        },
+        {
+          "en": "9.5",
+          "hi": "9.5"
+        },
+        {
+          "en": "7.0",
+          "hi": "7.0"
+        },
+        {
+          "en": "8.5",
+          "hi": "8.5"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-equilibrium_Q110",
+      "difficulty": "Easy",
+      "topic": "Conjugate Acid-Base",
+      "subtopic": "pKa-pKb Complement",
+      "question": {
+        "en": "At 298 K in an inert nitrogen atmosphere, a weak acid HA has pKa = 5.2. What is the pKb of its conjugate base A⁻?",
+        "hi": "एक अक्रिय नाइट्रोजन वातावरण में 298 K पर एक दुर्बल अम्ल HA का pKa = 5.2 है। इसके संयुग्मी क्षार A⁻ का pKb क्या होगा?"
+      },
+      "options": [
+        {
+          "en": "5.2",
+          "hi": "5.2"
+        },
+        {
+          "en": "9.8",
+          "hi": "9.8"
+        },
+        {
+          "en": "7.8",
+          "hi": "7.8"
+        },
+        {
+          "en": "8.8",
+          "hi": "8.8"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-equilibrium_Q111",
+      "difficulty": "Medium",
+      "topic": "Gas Dissociation",
+      "subtopic": "Total Equilibrium Moles",
+      "question": {
+        "en": "Starting with 1.0 mol of A(g) for A(g) ⇌ 2B(g) in an inert nitrogen atmosphere, 40% dissociates at equilibrium. Find total gas moles.",
+        "hi": "एक अक्रिय नाइट्रोजन वातावरण में A(g) ⇌ 2B(g) के लिए 1.0 mol A(g) से प्रारंभ होकर साम्य पर 40% वियोजित होता है। कुल गैस मोल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "0.6 mol",
+          "hi": "0.6 mol"
+        },
+        {
+          "en": "2.0 mol",
+          "hi": "2.0 mol"
+        },
+        {
+          "en": "1.4 mol",
+          "hi": "1.4 mol"
+        },
+        {
+          "en": "1.9 mol",
+          "hi": "1.9 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-equilibrium_Q112",
+      "difficulty": "Hard",
+      "topic": "Thermodynamic Equilibrium",
+      "subtopic": "Standard Gibbs Energy & K",
+      "question": {
+        "en": "At 298 K (2.303RT = 5.7 kJ/mol) in an inert nitrogen atmosphere, a reaction has K = 10^5. Calculate ΔG°.",
+        "hi": "एक अक्रिय नाइट्रोजन वातावरण में 298 K (2.303RT = 5.7 kJ/mol) पर किसी अभिक्रिया का K = 10^5 है। ΔG° ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "28.5 kJ/mol",
+          "hi": "28.5 kJ/mol"
+        },
+        {
+          "en": "-57.0 kJ/mol",
+          "hi": "-57.0 kJ/mol"
+        },
+        {
+          "en": "-28.5 kJ/mol",
+          "hi": "-28.5 kJ/mol"
+        },
+        {
+          "en": "-14.2 kJ/mol",
+          "hi": "-14.2 kJ/mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-equilibrium_Q113",
+      "difficulty": "Medium",
+      "topic": "Chemical Equilibrium",
+      "subtopic": "Kp and Kc Relation",
+      "question": {
+        "en": "For a gas reaction with Δn_g = +2 and Kc = 5 during a benchtop synthesis check, find Kp assuming RT = 25 L·atm/mol.",
+        "hi": "एक बेंचटॉप संश्लेषण जाँच के दौरान Δn_g = +2 और Kc = 5 वाली गैसीय अभिक्रिया हेतु RT = 25 L·atm/mol मानकर Kp ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "125",
+          "hi": "125"
+        },
+        {
+          "en": "3125",
+          "hi": "3125"
+        },
+        {
+          "en": "78125",
+          "hi": "78125"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-equilibrium_Q114",
+      "difficulty": "Easy",
+      "topic": "Equilibrium Constant",
+      "subtopic": "Stoichiometric Scaling",
+      "question": {
+        "en": "If A ⇌ B has K = 12 during a benchtop synthesis check, what is the equilibrium constant for 2A ⇌ 2B at the same temperature?",
+        "hi": "एक बेंचटॉप संश्लेषण जाँच के दौरान यदि A ⇌ B का साम्य स्थिरांक K = 12 है, तो समान ताप पर 2A ⇌ 2B का साम्य स्थिरांक क्या होगा?"
+      },
+      "options": [
+        {
+          "en": "24",
+          "hi": "24"
+        },
+        {
+          "en": "144",
+          "hi": "144"
+        },
+        {
+          "en": "12",
+          "hi": "12"
+        },
+        {
+          "en": "148",
+          "hi": "148"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-equilibrium_Q115",
+      "difficulty": "Medium",
+      "topic": "Buffer Solutions",
+      "subtopic": "Henderson-Hasselbalch pH",
+      "question": {
+        "en": "An acidic buffer during a benchtop synthesis check has pKa = 6.7 and [Salt]/[Acid] = 1: 10. Calculate its pH.",
+        "hi": "एक बेंचटॉप संश्लेषण जाँच के दौरान एक अम्लीय बफर में pKa = 6.7 तथा [लवण]/[अम्ल] = 1: 10 है। इसका pH ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "6.7",
+          "hi": "6.7"
+        },
+        {
+          "en": "4.7",
+          "hi": "4.7"
+        },
+        {
+          "en": "8.3",
+          "hi": "8.3"
+        },
+        {
+          "en": "5.7",
+          "hi": "5.7"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-equilibrium_Q116",
+      "difficulty": "Medium",
+      "topic": "Solubility Product",
+      "subtopic": "AB₂ Salt Ksp",
+      "question": {
+        "en": "A sparingly soluble AB₂ salt during a benchtop synthesis check has molar solubility s = 10^(−5) M. Compute its Ksp.",
+        "hi": "एक बेंचटॉप संश्लेषण जाँच के दौरान अल्प-विलेय AB₂ लवण की मोलर विलेयता s = 10^(−5) M है। इसका विलेयता गुणनफल Ksp ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "1 × 10^(−15)",
+          "hi": "1 × 10^(−15)"
+        },
+        {
+          "en": "27 × 10^(−15)",
+          "hi": "27 × 10^(−15)"
+        },
+        {
+          "en": "4 × 10^(−10)",
+          "hi": "4 × 10^(−10)"
+        },
+        {
+          "en": "4 × 10^(−15)",
+          "hi": "4 × 10^(−15)"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-equilibrium_Q117",
+      "difficulty": "Hard",
+      "topic": "Weak Acids",
+      "subtopic": "Weak Acid pH Calculation",
+      "question": {
+        "en": "Determine the pH of a 10^(−6) M weak acid HA (pKa = 6) during a benchtop synthesis check, assuming α << 1.",
+        "hi": "एक बेंचटॉप संश्लेषण जाँच के दौरान α << 1 मानते हुए 10^(−6) M दुर्बल अम्ल HA (pKa = 6) का pH ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "7.0",
+          "hi": "7.0"
+        },
+        {
+          "en": "8.0",
+          "hi": "8.0"
+        },
+        {
+          "en": "6.0",
+          "hi": "6.0"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-equilibrium_Q118",
+      "difficulty": "Easy",
+      "topic": "Reaction Quotient",
+      "subtopic": "Direction of Shift",
+      "question": {
+        "en": "At a given instant during a benchtop synthesis check, Q = 60 while K = 120. Which direction will the reaction proceed spontaneously?",
+        "hi": "एक बेंचटॉप संश्लेषण जाँच के दौरान किसी क्षण पर Q = 60 और K = 120 है। अभिक्रिया स्वतः किस दिशा में बढ़ेगी?"
+      },
+      "options": [
+        {
+          "en": "Reverse (toward reactants)",
+          "hi": "पश्च दिशा (अभिकारकों की ओर)"
+        },
+        {
+          "en": "Already at equilibrium",
+          "hi": "पहले से साम्यावस्था में"
+        },
+        {
+          "en": "Reaction stops completely",
+          "hi": "अभिक्रिया रुक जाती है"
+        },
+        {
+          "en": "Forward (toward products)",
+          "hi": "अग्र दिशा (उत्पादों की ओर)"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-equilibrium_Q119",
+      "difficulty": "Hard",
+      "topic": "Salt Hydrolysis",
+      "subtopic": "Anionic Hydrolysis pH",
+      "question": {
+        "en": "Find the pH of a 10^(−2) M aqueous NaA solution during a benchtop synthesis check if pKa(HA) = 6 at 298 K.",
+        "hi": "एक बेंचटॉप संश्लेषण जाँच के दौरान 298 K पर 10^(−2) M जलीय NaA विलयन का pH ज्ञात कीजिए यदि pKa(HA) = 6 है।"
+      },
+      "options": [
+        {
+          "en": "5.0",
+          "hi": "5.0"
+        },
+        {
+          "en": "10.0",
+          "hi": "10.0"
+        },
+        {
+          "en": "7.0",
+          "hi": "7.0"
+        },
+        {
+          "en": "9.0",
+          "hi": "9.0"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-equilibrium_Q120",
+      "difficulty": "Easy",
+      "topic": "Conjugate Acid-Base",
+      "subtopic": "pKa-pKb Complement",
+      "question": {
+        "en": "At 298 K during a benchtop synthesis check, a weak acid HA has pKa = 6.2. What is the pKb of its conjugate base A⁻?",
+        "hi": "एक बेंचटॉप संश्लेषण जाँच के दौरान 298 K पर एक दुर्बल अम्ल HA का pKa = 6.2 है। इसके संयुग्मी क्षार A⁻ का pKb क्या होगा?"
+      },
+      "options": [
+        {
+          "en": "6.2",
+          "hi": "6.2"
+        },
+        {
+          "en": "8.8",
+          "hi": "8.8"
+        },
+        {
+          "en": "6.8",
+          "hi": "6.8"
+        },
+        {
+          "en": "7.8",
+          "hi": "7.8"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-equilibrium_Q121",
+      "difficulty": "Medium",
+      "topic": "Gas Dissociation",
+      "subtopic": "Total Equilibrium Moles",
+      "question": {
+        "en": "Starting with 1.0 mol of A(g) for A(g) ⇌ 2B(g) during a benchtop synthesis check, 50% dissociates at equilibrium. Find total gas moles.",
+        "hi": "एक बेंचटॉप संश्लेषण जाँच के दौरान A(g) ⇌ 2B(g) के लिए 1.0 mol A(g) से प्रारंभ होकर साम्य पर 50% वियोजित होता है। कुल गैस मोल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "0.5 mol",
+          "hi": "0.5 mol"
+        },
+        {
+          "en": "1.5 mol",
+          "hi": "1.5 mol"
+        },
+        {
+          "en": "2.0 mol",
+          "hi": "2.0 mol"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-equilibrium_Q122",
+      "difficulty": "Hard",
+      "topic": "Thermodynamic Equilibrium",
+      "subtopic": "Standard Gibbs Energy & K",
+      "question": {
+        "en": "At 298 K (2.303RT = 5.7 kJ/mol) during a benchtop synthesis check, a reaction has K = 10^1. Calculate ΔG°.",
+        "hi": "एक बेंचटॉप संश्लेषण जाँच के दौरान 298 K (2.303RT = 5.7 kJ/mol) पर किसी अभिक्रिया का K = 10^1 है। ΔG° ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "5.7 kJ/mol",
+          "hi": "5.7 kJ/mol"
+        },
+        {
+          "en": "-11.4 kJ/mol",
+          "hi": "-11.4 kJ/mol"
+        },
+        {
+          "en": "-5.7 kJ/mol",
+          "hi": "-5.7 kJ/mol"
+        },
+        {
+          "en": "-2.9 kJ/mol",
+          "hi": "-2.9 kJ/mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-equilibrium_Q123",
+      "difficulty": "Medium",
+      "topic": "Chemical Equilibrium",
+      "subtopic": "Kp and Kc Relation",
+      "question": {
+        "en": "For a gas reaction with Δn_g = +3 and Kc = 5 for a calibrated electrochemical cell, find Kp assuming RT = 25 L·atm/mol.",
+        "hi": "एक अंशांकित विद्युत-रासायनिक सेल के लिए Δn_g = +3 और Kc = 5 वाली गैसीय अभिक्रिया हेतु RT = 25 L·atm/mol मानकर Kp ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "125",
+          "hi": "125"
+        },
+        {
+          "en": "78125",
+          "hi": "78125"
+        },
+        {
+          "en": "1953125",
+          "hi": "1953125"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-equilibrium_Q124",
+      "difficulty": "Easy",
+      "topic": "Equilibrium Constant",
+      "subtopic": "Half-Stoichiometry Scaling",
+      "question": {
+        "en": "If 2X ⇌ 2Y has K = 4 for a calibrated electrochemical cell, find the equilibrium constant for X ⇌ Y at the same temperature.",
+        "hi": "एक अंशांकित विद्युत-रासायनिक सेल के लिए यदि 2X ⇌ 2Y का साम्य स्थिरांक K = 4 है, तो समान ताप पर X ⇌ Y का साम्य स्थिरांक ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-equilibrium_Q125",
+      "difficulty": "Medium",
+      "topic": "Buffer Solutions",
+      "subtopic": "Henderson-Hasselbalch pH",
+      "question": {
+        "en": "An acidic buffer for a calibrated electrochemical cell has pKa = 7.7 and [Salt]/[Acid] = 1: 10. Calculate its pH.",
+        "hi": "एक अंशांकित विद्युत-रासायनिक सेल के लिए एक अम्लीय बफर में pKa = 7.7 तथा [लवण]/[अम्ल] = 1: 10 है। इसका pH ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "7.7",
+          "hi": "7.7"
+        },
+        {
+          "en": "6.7",
+          "hi": "6.7"
+        },
+        {
+          "en": "5.7",
+          "hi": "5.7"
+        },
+        {
+          "en": "7.3",
+          "hi": "7.3"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-equilibrium_Q126",
+      "difficulty": "Medium",
+      "topic": "Solubility Product",
+      "subtopic": "AB₂ Salt Ksp",
+      "question": {
+        "en": "A sparingly soluble AB₂ salt for a calibrated electrochemical cell has molar solubility s = 10^(−6) M. Compute its Ksp.",
+        "hi": "एक अंशांकित विद्युत-रासायनिक सेल के लिए अल्प-विलेय AB₂ लवण की मोलर विलेयता s = 10^(−6) M है। इसका विलेयता गुणनफल Ksp ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "1 × 10^(−18)",
+          "hi": "1 × 10^(−18)"
+        },
+        {
+          "en": "4 × 10^(−18)",
+          "hi": "4 × 10^(−18)"
+        },
+        {
+          "en": "27 × 10^(−18)",
+          "hi": "27 × 10^(−18)"
+        },
+        {
+          "en": "4 × 10^(−12)",
+          "hi": "4 × 10^(−12)"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-equilibrium_Q127",
+      "difficulty": "Hard",
+      "topic": "Weak Acids",
+      "subtopic": "Weak Acid pH Calculation",
+      "question": {
+        "en": "Determine the pH of a 10^(−6) M weak acid HA (pKa = 7) for a calibrated electrochemical cell, assuming α << 1.",
+        "hi": "एक अंशांकित विद्युत-रासायनिक सेल के लिए α << 1 मानते हुए 10^(−6) M दुर्बल अम्ल HA (pKa = 7) का pH ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "7.0",
+          "hi": "7.0"
+        },
+        {
+          "en": "7.5",
+          "hi": "7.5"
+        },
+        {
+          "en": "6.5",
+          "hi": "6.5"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-equilibrium_Q128",
+      "difficulty": "Easy",
+      "topic": "Reaction Quotient",
+      "subtopic": "Direction of Shift",
+      "question": {
+        "en": "At a given instant for a calibrated electrochemical cell, Q = 65 while K = 32. Which direction will the reaction proceed spontaneously?",
+        "hi": "एक अंशांकित विद्युत-रासायनिक सेल के लिए किसी क्षण पर Q = 65 और K = 32 है। अभिक्रिया स्वतः किस दिशा में बढ़ेगी?"
+      },
+      "options": [
+        {
+          "en": "Forward (toward products)",
+          "hi": "अग्र दिशा (उत्पादों की ओर)"
+        },
+        {
+          "en": "Already at equilibrium",
+          "hi": "पहले से साम्यावस्था में"
+        },
+        {
+          "en": "Reverse (toward reactants)",
+          "hi": "पश्च दिशा (अभिकारकों की ओर)"
+        },
+        {
+          "en": "Reaction stops completely",
+          "hi": "अभिक्रिया रुक जाती है"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-equilibrium_Q129",
+      "difficulty": "Hard",
+      "topic": "Salt Hydrolysis",
+      "subtopic": "Anionic Hydrolysis pH",
+      "question": {
+        "en": "Find the pH of a 10^(−2) M aqueous NaA solution for a calibrated electrochemical cell if pKa(HA) = 7 at 298 K.",
+        "hi": "एक अंशांकित विद्युत-रासायनिक सेल के लिए 298 K पर 10^(−2) M जलीय NaA विलयन का pH ज्ञात कीजिए यदि pKa(HA) = 7 है।"
+      },
+      "options": [
+        {
+          "en": "4.5",
+          "hi": "4.5"
+        },
+        {
+          "en": "10.5",
+          "hi": "10.5"
+        },
+        {
+          "en": "9.5",
+          "hi": "9.5"
+        },
+        {
+          "en": "7.0",
+          "hi": "7.0"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-equilibrium_Q130",
+      "difficulty": "Easy",
+      "topic": "Conjugate Acid-Base",
+      "subtopic": "pKa-pKb Complement",
+      "question": {
+        "en": "At 298 K for a calibrated electrochemical cell, a weak acid HA has pKa = 7.2. What is the pKb of its conjugate base A⁻?",
+        "hi": "एक अंशांकित विद्युत-रासायनिक सेल के लिए 298 K पर एक दुर्बल अम्ल HA का pKa = 7.2 है। इसके संयुग्मी क्षार A⁻ का pKb क्या होगा?"
+      },
+      "options": [
+        {
+          "en": "7.2",
+          "hi": "7.2"
+        },
+        {
+          "en": "6.8",
+          "hi": "6.8"
+        },
+        {
+          "en": "7.8",
+          "hi": "7.8"
+        },
+        {
+          "en": "5.8",
+          "hi": "5.8"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-equilibrium_Q131",
+      "difficulty": "Medium",
+      "topic": "Gas Dissociation",
+      "subtopic": "Total Equilibrium Moles",
+      "question": {
+        "en": "Starting with 1.0 mol of A(g) for A(g) ⇌ 2B(g) for a calibrated electrochemical cell, 60% dissociates at equilibrium. Find total gas moles.",
+        "hi": "एक अंशांकित विद्युत-रासायनिक सेल के लिए A(g) ⇌ 2B(g) के लिए 1.0 mol A(g) से प्रारंभ होकर साम्य पर 60% वियोजित होता है। कुल गैस मोल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "0.4 mol",
+          "hi": "0.4 mol"
+        },
+        {
+          "en": "2.0 mol",
+          "hi": "2.0 mol"
+        },
+        {
+          "en": "1.6 mol",
+          "hi": "1.6 mol"
+        },
+        {
+          "en": "2.1 mol",
+          "hi": "2.1 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-equilibrium_Q132",
+      "difficulty": "Hard",
+      "topic": "Thermodynamic Equilibrium",
+      "subtopic": "Standard Gibbs Energy & K",
+      "question": {
+        "en": "At 298 K (2.303RT = 5.7 kJ/mol) for a calibrated electrochemical cell, a reaction has K = 10^2. Calculate ΔG°.",
+        "hi": "एक अंशांकित विद्युत-रासायनिक सेल के लिए 298 K (2.303RT = 5.7 kJ/mol) पर किसी अभिक्रिया का K = 10^2 है। ΔG° ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "11.4 kJ/mol",
+          "hi": "11.4 kJ/mol"
+        },
+        {
+          "en": "-11.4 kJ/mol",
+          "hi": "-11.4 kJ/mol"
+        },
+        {
+          "en": "-22.8 kJ/mol",
+          "hi": "-22.8 kJ/mol"
+        },
+        {
+          "en": "-5.7 kJ/mol",
+          "hi": "-5.7 kJ/mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-equilibrium_Q133",
+      "difficulty": "Medium",
+      "topic": "Chemical Equilibrium",
+      "subtopic": "Kp and Kc Relation",
+      "question": {
+        "en": "For a gas reaction with Δn_g = +1 and Kc = 6 within a thermostated reaction bath, find Kp assuming RT = 25 L·atm/mol.",
+        "hi": "एक ताप-नियंत्रित अभिक्रिया कुंड में Δn_g = +1 और Kc = 6 वाली गैसीय अभिक्रिया हेतु RT = 25 L·atm/mol मानकर Kp ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "150",
+          "hi": "150"
+        },
+        {
+          "en": "3750",
+          "hi": "3750"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "300",
+          "hi": "300"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-equilibrium_Q134",
+      "difficulty": "Easy",
+      "topic": "Equilibrium Constant",
+      "subtopic": "Stoichiometric Scaling",
+      "question": {
+        "en": "If A ⇌ B has K = 4 within a thermostated reaction bath, what is the equilibrium constant for 2A ⇌ 2B at the same temperature?",
+        "hi": "एक ताप-नियंत्रित अभिक्रिया कुंड में यदि A ⇌ B का साम्य स्थिरांक K = 4 है, तो समान ताप पर 2A ⇌ 2B का साम्य स्थिरांक क्या होगा?"
+      },
+      "options": [
+        {
+          "en": "8",
+          "hi": "8"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "16",
+          "hi": "16"
+        },
+        {
+          "en": "20",
+          "hi": "20"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-equilibrium_Q135",
+      "difficulty": "Medium",
+      "topic": "Buffer Solutions",
+      "subtopic": "Henderson-Hasselbalch pH",
+      "question": {
+        "en": "An acidic buffer within a thermostated reaction bath has pKa = 4.7 and [Salt]/[Acid] = 1: 1. Calculate its pH.",
+        "hi": "एक ताप-नियंत्रित अभिक्रिया कुंड में एक अम्लीय बफर में pKa = 4.7 तथा [लवण]/[अम्ल] = 1: 1 है। इसका pH ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "4.7",
+          "hi": "4.7"
+        },
+        {
+          "en": "5.7",
+          "hi": "5.7"
+        },
+        {
+          "en": "3.7",
+          "hi": "3.7"
+        },
+        {
+          "en": "9.3",
+          "hi": "9.3"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-equilibrium_Q136",
+      "difficulty": "Medium",
+      "topic": "Solubility Product",
+      "subtopic": "AB₂ Salt Ksp",
+      "question": {
+        "en": "A sparingly soluble AB₂ salt within a thermostated reaction bath has molar solubility s = 10^(−3) M. Compute its Ksp.",
+        "hi": "एक ताप-नियंत्रित अभिक्रिया कुंड में अल्प-विलेय AB₂ लवण की मोलर विलेयता s = 10^(−3) M है। इसका विलेयता गुणनफल Ksp ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "1 × 10^(−9)",
+          "hi": "1 × 10^(−9)"
+        },
+        {
+          "en": "27 × 10^(−9)",
+          "hi": "27 × 10^(−9)"
+        },
+        {
+          "en": "4 × 10^(−6)",
+          "hi": "4 × 10^(−6)"
+        },
+        {
+          "en": "4 × 10^(−9)",
+          "hi": "4 × 10^(−9)"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-equilibrium_Q137",
+      "difficulty": "Hard",
+      "topic": "Weak Acids",
+      "subtopic": "Weak Acid pH Calculation",
+      "question": {
+        "en": "Determine the pH of a 10^(−2) M weak acid HA (pKa = 4) within a thermostated reaction bath, assuming α << 1.",
+        "hi": "एक ताप-नियंत्रित अभिक्रिया कुंड में α << 1 मानते हुए 10^(−2) M दुर्बल अम्ल HA (pKa = 4) का pH ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "4.0",
+          "hi": "4.0"
+        },
+        {
+          "en": "11.0",
+          "hi": "11.0"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        },
+        {
+          "en": "3.0",
+          "hi": "3.0"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-equilibrium_Q138",
+      "difficulty": "Easy",
+      "topic": "Reaction Quotient",
+      "subtopic": "Direction of Shift",
+      "question": {
+        "en": "At a given instant within a thermostated reaction bath, Q = 70 while K = 140. Which direction will the reaction proceed spontaneously?",
+        "hi": "एक ताप-नियंत्रित अभिक्रिया कुंड में किसी क्षण पर Q = 70 और K = 140 है। अभिक्रिया स्वतः किस दिशा में बढ़ेगी?"
+      },
+      "options": [
+        {
+          "en": "Reverse (toward reactants)",
+          "hi": "पश्च दिशा (अभिकारकों की ओर)"
+        },
+        {
+          "en": "Already at equilibrium",
+          "hi": "पहले से साम्यावस्था में"
+        },
+        {
+          "en": "Reaction stops completely",
+          "hi": "अभिक्रिया रुक जाती है"
+        },
+        {
+          "en": "Forward (toward products)",
+          "hi": "अग्र दिशा (उत्पादों की ओर)"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-equilibrium_Q139",
+      "difficulty": "Hard",
+      "topic": "Salt Hydrolysis",
+      "subtopic": "Anionic Hydrolysis pH",
+      "question": {
+        "en": "Find the pH of a 10^(−4) M aqueous NaA solution within a thermostated reaction bath if pKa(HA) = 4 at 298 K.",
+        "hi": "एक ताप-नियंत्रित अभिक्रिया कुंड में 298 K पर 10^(−4) M जलीय NaA विलयन का pH ज्ञात कीजिए यदि pKa(HA) = 4 है।"
+      },
+      "options": [
+        {
+          "en": "8.0",
+          "hi": "8.0"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "7.0",
+          "hi": "7.0"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-equilibrium_Q140",
+      "difficulty": "Easy",
+      "topic": "Conjugate Acid-Base",
+      "subtopic": "pKa-pKb Complement",
+      "question": {
+        "en": "At 298 K within a thermostated reaction bath, a weak acid HA has pKa = 8.2. What is the pKb of its conjugate base A⁻?",
+        "hi": "एक ताप-नियंत्रित अभिक्रिया कुंड में 298 K पर एक दुर्बल अम्ल HA का pKa = 8.2 है। इसके संयुग्मी क्षार A⁻ का pKb क्या होगा?"
+      },
+      "options": [
+        {
+          "en": "8.2",
+          "hi": "8.2"
+        },
+        {
+          "en": "6.8",
+          "hi": "6.8"
+        },
+        {
+          "en": "4.8",
+          "hi": "4.8"
+        },
+        {
+          "en": "5.8",
+          "hi": "5.8"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-equilibrium_Q141",
+      "difficulty": "Medium",
+      "topic": "Gas Dissociation",
+      "subtopic": "Total Equilibrium Moles",
+      "question": {
+        "en": "Starting with 1.0 mol of A(g) for A(g) ⇌ 2B(g) within a thermostated reaction bath, 10% dissociates at equilibrium. Find total gas moles.",
+        "hi": "एक ताप-नियंत्रित अभिक्रिया कुंड में A(g) ⇌ 2B(g) के लिए 1.0 mol A(g) से प्रारंभ होकर साम्य पर 10% वियोजित होता है। कुल गैस मोल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "0.9 mol",
+          "hi": "0.9 mol"
+        },
+        {
+          "en": "1.1 mol",
+          "hi": "1.1 mol"
+        },
+        {
+          "en": "2.0 mol",
+          "hi": "2.0 mol"
+        },
+        {
+          "en": "1.6 mol",
+          "hi": "1.6 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-equilibrium_Q142",
+      "difficulty": "Hard",
+      "topic": "Thermodynamic Equilibrium",
+      "subtopic": "Standard Gibbs Energy & K",
+      "question": {
+        "en": "At 298 K (2.303RT = 5.7 kJ/mol) within a thermostated reaction bath, a reaction has K = 10^3. Calculate ΔG°.",
+        "hi": "एक ताप-नियंत्रित अभिक्रिया कुंड में 298 K (2.303RT = 5.7 kJ/mol) पर किसी अभिक्रिया का K = 10^3 है। ΔG° ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "17.1 kJ/mol",
+          "hi": "17.1 kJ/mol"
+        },
+        {
+          "en": "-17.1 kJ/mol",
+          "hi": "-17.1 kJ/mol"
+        },
+        {
+          "en": "-34.2 kJ/mol",
+          "hi": "-34.2 kJ/mol"
+        },
+        {
+          "en": "-8.6 kJ/mol",
+          "hi": "-8.6 kJ/mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-equilibrium_Q143",
+      "difficulty": "Medium",
+      "topic": "Chemical Equilibrium",
+      "subtopic": "Kp and Kc Relation",
+      "question": {
+        "en": "For a gas reaction with Δn_g = +2 and Kc = 6 in a pure crystalline salt sample, find Kp assuming RT = 25 L·atm/mol.",
+        "hi": "एक शुद्ध क्रिस्टलीय लवण नमूने में Δn_g = +2 और Kc = 6 वाली गैसीय अभिक्रिया हेतु RT = 25 L·atm/mol मानकर Kp ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "150",
+          "hi": "150"
+        },
+        {
+          "en": "93750",
+          "hi": "93750"
+        },
+        {
+          "en": "3750",
+          "hi": "3750"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-equilibrium_Q144",
+      "difficulty": "Easy",
+      "topic": "Equilibrium Constant",
+      "subtopic": "Half-Stoichiometry Scaling",
+      "question": {
+        "en": "If 2X ⇌ 2Y has K = 9 in a pure crystalline salt sample, find the equilibrium constant for X ⇌ Y at the same temperature.",
+        "hi": "एक शुद्ध क्रिस्टलीय लवण नमूने में यदि 2X ⇌ 2Y का साम्य स्थिरांक K = 9 है, तो समान ताप पर X ⇌ Y का साम्य स्थिरांक ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "9",
+          "hi": "9"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-equilibrium_Q145",
+      "difficulty": "Medium",
+      "topic": "Buffer Solutions",
+      "subtopic": "Henderson-Hasselbalch pH",
+      "question": {
+        "en": "An acidic buffer in a pure crystalline salt sample has pKa = 5.7 and [Salt]/[Acid] = 1: 1. Calculate its pH.",
+        "hi": "एक शुद्ध क्रिस्टलीय लवण नमूने में एक अम्लीय बफर में pKa = 5.7 तथा [लवण]/[अम्ल] = 1: 1 है। इसका pH ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "6.7",
+          "hi": "6.7"
+        },
+        {
+          "en": "4.7",
+          "hi": "4.7"
+        },
+        {
+          "en": "5.7",
+          "hi": "5.7"
+        },
+        {
+          "en": "8.3",
+          "hi": "8.3"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-equilibrium_Q146",
+      "difficulty": "Medium",
+      "topic": "Solubility Product",
+      "subtopic": "AB₂ Salt Ksp",
+      "question": {
+        "en": "A sparingly soluble AB₂ salt in a pure crystalline salt sample has molar solubility s = 10^(−4) M. Compute its Ksp.",
+        "hi": "एक शुद्ध क्रिस्टलीय लवण नमूने में अल्प-विलेय AB₂ लवण की मोलर विलेयता s = 10^(−4) M है। इसका विलेयता गुणनफल Ksp ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "1 × 10^(−12)",
+          "hi": "1 × 10^(−12)"
+        },
+        {
+          "en": "27 × 10^(−12)",
+          "hi": "27 × 10^(−12)"
+        },
+        {
+          "en": "4 × 10^(−8)",
+          "hi": "4 × 10^(−8)"
+        },
+        {
+          "en": "4 × 10^(−12)",
+          "hi": "4 × 10^(−12)"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-equilibrium_Q147",
+      "difficulty": "Hard",
+      "topic": "Weak Acids",
+      "subtopic": "Weak Acid pH Calculation",
+      "question": {
+        "en": "Determine the pH of a 10^(−2) M weak acid HA (pKa = 5) in a pure crystalline salt sample, assuming α << 1.",
+        "hi": "एक शुद्ध क्रिस्टलीय लवण नमूने में α << 1 मानते हुए 10^(−2) M दुर्बल अम्ल HA (pKa = 5) का pH ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "5.0",
+          "hi": "5.0"
+        },
+        {
+          "en": "4.5",
+          "hi": "4.5"
+        },
+        {
+          "en": "3.5",
+          "hi": "3.5"
+        },
+        {
+          "en": "10.5",
+          "hi": "10.5"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-equilibrium_Q148",
+      "difficulty": "Easy",
+      "topic": "Reaction Quotient",
+      "subtopic": "Direction of Shift",
+      "question": {
+        "en": "At a given instant in a pure crystalline salt sample, Q = 75 while K = 37. Which direction will the reaction proceed spontaneously?",
+        "hi": "एक शुद्ध क्रिस्टलीय लवण नमूने में किसी क्षण पर Q = 75 और K = 37 है। अभिक्रिया स्वतः किस दिशा में बढ़ेगी?"
+      },
+      "options": [
+        {
+          "en": "Forward (toward products)",
+          "hi": "अग्र दिशा (उत्पादों की ओर)"
+        },
+        {
+          "en": "Already at equilibrium",
+          "hi": "पहले से साम्यावस्था में"
+        },
+        {
+          "en": "Reverse (toward reactants)",
+          "hi": "पश्च दिशा (अभिकारकों की ओर)"
+        },
+        {
+          "en": "Reaction stops completely",
+          "hi": "अभिक्रिया रुक जाती है"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-equilibrium_Q149",
+      "difficulty": "Hard",
+      "topic": "Salt Hydrolysis",
+      "subtopic": "Anionic Hydrolysis pH",
+      "question": {
+        "en": "Find the pH of a 10^(−4) M aqueous NaA solution in a pure crystalline salt sample if pKa(HA) = 5 at 298 K.",
+        "hi": "एक शुद्ध क्रिस्टलीय लवण नमूने में 298 K पर 10^(−4) M जलीय NaA विलयन का pH ज्ञात कीजिए यदि pKa(HA) = 5 है।"
+      },
+      "options": [
+        {
+          "en": "7.5",
+          "hi": "7.5"
+        },
+        {
+          "en": "6.5",
+          "hi": "6.5"
+        },
+        {
+          "en": "8.5",
+          "hi": "8.5"
+        },
+        {
+          "en": "7.0",
+          "hi": "7.0"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-equilibrium_Q150",
+      "difficulty": "Easy",
+      "topic": "Conjugate Acid-Base",
+      "subtopic": "pKa-pKb Complement",
+      "question": {
+        "en": "At 298 K in a pure crystalline salt sample, a weak acid HA has pKa = 9.2. What is the pKb of its conjugate base A⁻?",
+        "hi": "एक शुद्ध क्रिस्टलीय लवण नमूने में 298 K पर एक दुर्बल अम्ल HA का pKa = 9.2 है। इसके संयुग्मी क्षार A⁻ का pKb क्या होगा?"
+      },
+      "options": [
+        {
+          "en": "9.2",
+          "hi": "9.2"
+        },
+        {
+          "en": "5.8",
+          "hi": "5.8"
+        },
+        {
+          "en": "4.8",
+          "hi": "4.8"
+        },
+        {
+          "en": "3.8",
+          "hi": "3.8"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-equilibrium_Q151",
+      "difficulty": "Very Hard",
+      "question": {
+        "en": "The solubility product of Ag₂CrO₄ is K_sp = 4 × 10⁻¹² at 298 K. Find its molar solubility in a 0.1 M AgNO₃ solution.",
+        "hi": "298 K पर Ag₂CrO₄ का विलेयता गुणनफल K_sp = 4 × 10⁻¹² है। 0.1 M AgNO₃ विलयन में इसकी मोलर विलेयता ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "4×10⁻¹¹ M",
+          "hi": "4×10⁻¹¹ M"
+        },
+        {
+          "en": "4×10⁻¹² M",
+          "hi": "4×10⁻¹² M"
+        },
+        {
+          "en": "4×10⁻¹⁰ M",
+          "hi": "4×10⁻¹⁰ M"
+        },
+        {
+          "en": "8×10⁻¹⁰ M",
+          "hi": "8×10⁻¹⁰ M"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-equilibrium_Q152",
+      "difficulty": "Very Hard",
+      "question": {
+        "en": "Calculate the exact pH of a 10⁻⁸ M HCl aqueous solution at 298 K (K_w = 10⁻¹⁴).",
+        "hi": "298 K पर 10⁻⁸ M HCl जलीय विलयन का सटीक pH ज्ञात कीजिए (K_w = 10⁻¹⁴)।"
+      },
+      "options": [
+        {
+          "en": "6.00",
+          "hi": "6.00"
+        },
+        {
+          "en": "6.98",
+          "hi": "6.98"
+        },
+        {
+          "en": "7.00",
+          "hi": "7.00"
+        },
+        {
+          "en": "8.00",
+          "hi": "8.00"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-equilibrium_Q153",
+      "difficulty": "Medium",
+      "topic": "Gas Dissociation",
+      "subtopic": "Total Equilibrium Moles",
+      "question": {
+        "en": "Starting with 1.0 mol of A(g) for A(g) ⇌ 2B(g) in a pure crystalline salt sample, 20% dissociates at equilibrium. Find total gas moles.",
+        "hi": "एक शुद्ध क्रिस्टलीय लवण नमूने में A(g) ⇌ 2B(g) के लिए 1.0 mol A(g) से प्रारंभ होकर साम्य पर 20% वियोजित होता है। कुल गैस मोल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "1.2 mol",
+          "hi": "1.2 mol"
+        },
+        {
+          "en": "0.8 mol",
+          "hi": "0.8 mol"
+        },
+        {
+          "en": "2.0 mol",
+          "hi": "2.0 mol"
+        },
+        {
+          "en": "1.7 mol",
+          "hi": "1.7 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-equilibrium_Q154",
+      "difficulty": "Very Hard",
+      "question": {
+        "en": "Calculate the exact pH of a 10⁻⁸ M NaOH aqueous solution at 298 K (K_w = 10⁻¹⁴).",
+        "hi": "298 K पर 10⁻⁸ M NaOH जलीय विलयन का सटीक pH ज्ञात कीजिए (K_w = 10⁻¹⁴)।"
+      },
+      "options": [
+        {
+          "en": "7.02",
+          "hi": "7.02"
+        },
+        {
+          "en": "6.00",
+          "hi": "6.00"
+        },
+        {
+          "en": "8.00",
+          "hi": "8.00"
+        },
+        {
+          "en": "7.00",
+          "hi": "7.00"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-equilibrium_Q155",
+      "difficulty": "Hard",
+      "topic": "Thermodynamic Equilibrium",
+      "subtopic": "Standard Gibbs Energy & K",
+      "question": {
+        "en": "At 298 K (2.303RT = 5.7 kJ/mol) in a pure crystalline salt sample, a reaction has K = 10^4. Calculate ΔG°.",
+        "hi": "एक शुद्ध क्रिस्टलीय लवण नमूने में 298 K (2.303RT = 5.7 kJ/mol) पर किसी अभिक्रिया का K = 10^4 है। ΔG° ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "-22.8 kJ/mol",
+          "hi": "-22.8 kJ/mol"
+        },
+        {
+          "en": "22.8 kJ/mol",
+          "hi": "22.8 kJ/mol"
+        },
+        {
+          "en": "-45.6 kJ/mol",
+          "hi": "-45.6 kJ/mol"
+        },
+        {
+          "en": "-11.4 kJ/mol",
+          "hi": "-11.4 kJ/mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-equilibrium_Q156",
+      "difficulty": "Medium",
+      "topic": "Chemical Equilibrium",
+      "subtopic": "Kp and Kc Relation",
+      "question": {
+        "en": "For a gas reaction with Δn_g = +3 and Kc = 6 during a qualitative reagent test, find Kp assuming RT = 25 L·atm/mol.",
+        "hi": "एक गुणात्मक अभिकर्मक परीक्षण के दौरान Δn_g = +3 और Kc = 6 वाली गैसीय अभिक्रिया हेतु RT = 25 L·atm/mol मानकर Kp ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "150",
+          "hi": "150"
+        },
+        {
+          "en": "93750",
+          "hi": "93750"
+        },
+        {
+          "en": "2343750",
+          "hi": "2343750"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-equilibrium_Q157",
+      "difficulty": "Easy",
+      "topic": "Equilibrium Constant",
+      "subtopic": "Stoichiometric Scaling",
+      "question": {
+        "en": "If A ⇌ B has K = 8 during a qualitative reagent test, what is the equilibrium constant for 2A ⇌ 2B at the same temperature?",
+        "hi": "एक गुणात्मक अभिकर्मक परीक्षण के दौरान यदि A ⇌ B का साम्य स्थिरांक K = 8 है, तो समान ताप पर 2A ⇌ 2B का साम्य स्थिरांक क्या होगा?"
+      },
+      "options": [
+        {
+          "en": "64",
+          "hi": "64"
+        },
+        {
+          "en": "16",
+          "hi": "16"
+        },
+        {
+          "en": "8",
+          "hi": "8"
+        },
+        {
+          "en": "68",
+          "hi": "68"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-equilibrium_Q158",
+      "difficulty": "Medium",
+      "topic": "Buffer Solutions",
+      "subtopic": "Henderson-Hasselbalch pH",
+      "question": {
+        "en": "An acidic buffer during a qualitative reagent test has pKa = 6.7 and [Salt]/[Acid] = 1: 1. Calculate its pH.",
+        "hi": "एक गुणात्मक अभिकर्मक परीक्षण के दौरान एक अम्लीय बफर में pKa = 6.7 तथा [लवण]/[अम्ल] = 1: 1 है। इसका pH ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "7.7",
+          "hi": "7.7"
+        },
+        {
+          "en": "6.7",
+          "hi": "6.7"
+        },
+        {
+          "en": "5.7",
+          "hi": "5.7"
+        },
+        {
+          "en": "7.3",
+          "hi": "7.3"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-equilibrium_Q159",
+      "difficulty": "Medium",
+      "topic": "Solubility Product",
+      "subtopic": "AB₂ Salt Ksp",
+      "question": {
+        "en": "A sparingly soluble AB₂ salt during a qualitative reagent test has molar solubility s = 10^(−5) M. Compute its Ksp.",
+        "hi": "एक गुणात्मक अभिकर्मक परीक्षण के दौरान अल्प-विलेय AB₂ लवण की मोलर विलेयता s = 10^(−5) M है। इसका विलेयता गुणनफल Ksp ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "1 × 10^(−15)",
+          "hi": "1 × 10^(−15)"
+        },
+        {
+          "en": "27 × 10^(−15)",
+          "hi": "27 × 10^(−15)"
+        },
+        {
+          "en": "4 × 10^(−10)",
+          "hi": "4 × 10^(−10)"
+        },
+        {
+          "en": "4 × 10^(−15)",
+          "hi": "4 × 10^(−15)"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-equilibrium_Q160",
+      "difficulty": "Hard",
+      "topic": "Weak Acids",
+      "subtopic": "Weak Acid pH Calculation",
+      "question": {
+        "en": "Determine the pH of a 10^(−2) M weak acid HA (pKa = 6) during a qualitative reagent test, assuming α << 1.",
+        "hi": "एक गुणात्मक अभिकर्मक परीक्षण के दौरान α << 1 मानते हुए 10^(−2) M दुर्बल अम्ल HA (pKa = 6) का pH ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "6.0",
+          "hi": "6.0"
+        },
+        {
+          "en": "5.0",
+          "hi": "5.0"
+        },
+        {
+          "en": "10.0",
+          "hi": "10.0"
+        },
+        {
+          "en": "4.0",
+          "hi": "4.0"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-equilibrium_Q161",
+      "difficulty": "Easy",
+      "topic": "Reaction Quotient",
+      "subtopic": "Direction of Shift",
+      "question": {
+        "en": "At a given instant during a qualitative reagent test, Q = 80 while K = 160. Which direction will the reaction proceed spontaneously?",
+        "hi": "एक गुणात्मक अभिकर्मक परीक्षण के दौरान किसी क्षण पर Q = 80 और K = 160 है। अभिक्रिया स्वतः किस दिशा में बढ़ेगी?"
+      },
+      "options": [
+        {
+          "en": "Reverse (toward reactants)",
+          "hi": "पश्च दिशा (अभिकारकों की ओर)"
+        },
+        {
+          "en": "Already at equilibrium",
+          "hi": "पहले से साम्यावस्था में"
+        },
+        {
+          "en": "Reaction stops completely",
+          "hi": "अभिक्रिया रुक जाती है"
+        },
+        {
+          "en": "Forward (toward products)",
+          "hi": "अग्र दिशा (उत्पादों की ओर)"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-equilibrium_Q162",
+      "difficulty": "Hard",
+      "topic": "Salt Hydrolysis",
+      "subtopic": "Anionic Hydrolysis pH",
+      "question": {
+        "en": "Find the pH of a 10^(−4) M aqueous NaA solution during a qualitative reagent test if pKa(HA) = 6 at 298 K.",
+        "hi": "एक गुणात्मक अभिकर्मक परीक्षण के दौरान 298 K पर 10^(−4) M जलीय NaA विलयन का pH ज्ञात कीजिए यदि pKa(HA) = 6 है।"
+      },
+      "options": [
+        {
+          "en": "6.0",
+          "hi": "6.0"
+        },
+        {
+          "en": "8.0",
+          "hi": "8.0"
+        },
+        {
+          "en": "9.0",
+          "hi": "9.0"
+        },
+        {
+          "en": "7.0",
+          "hi": "7.0"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-equilibrium_Q163",
+      "difficulty": "Easy",
+      "topic": "Conjugate Acid-Base",
+      "subtopic": "pKa-pKb Complement",
+      "question": {
+        "en": "At 298 K during a qualitative reagent test, a weak acid HA has pKa = 3.2. What is the pKb of its conjugate base A⁻?",
+        "hi": "एक गुणात्मक अभिकर्मक परीक्षण के दौरान 298 K पर एक दुर्बल अम्ल HA का pKa = 3.2 है। इसके संयुग्मी क्षार A⁻ का pKb क्या होगा?"
+      },
+      "options": [
+        {
+          "en": "10.8",
+          "hi": "10.8"
+        },
+        {
+          "en": "3.2",
+          "hi": "3.2"
+        },
+        {
+          "en": "11.8",
+          "hi": "11.8"
+        },
+        {
+          "en": "9.8",
+          "hi": "9.8"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-equilibrium_Q164",
+      "difficulty": "Medium",
+      "topic": "Gas Dissociation",
+      "subtopic": "Total Equilibrium Moles",
+      "question": {
+        "en": "Starting with 1.0 mol of A(g) for A(g) ⇌ 2B(g) during a qualitative reagent test, 30% dissociates at equilibrium. Find total gas moles.",
+        "hi": "एक गुणात्मक अभिकर्मक परीक्षण के दौरान A(g) ⇌ 2B(g) के लिए 1.0 mol A(g) से प्रारंभ होकर साम्य पर 30% वियोजित होता है। कुल गैस मोल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "0.7 mol",
+          "hi": "0.7 mol"
+        },
+        {
+          "en": "1.3 mol",
+          "hi": "1.3 mol"
+        },
+        {
+          "en": "2.0 mol",
+          "hi": "2.0 mol"
+        },
+        {
+          "en": "1.8 mol",
+          "hi": "1.8 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-equilibrium_Q165",
+      "difficulty": "Hard",
+      "topic": "Thermodynamic Equilibrium",
+      "subtopic": "Standard Gibbs Energy & K",
+      "question": {
+        "en": "At 298 K (2.303RT = 5.7 kJ/mol) during a qualitative reagent test, a reaction has K = 10^5. Calculate ΔG°.",
+        "hi": "एक गुणात्मक अभिकर्मक परीक्षण के दौरान 298 K (2.303RT = 5.7 kJ/mol) पर किसी अभिक्रिया का K = 10^5 है। ΔG° ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "-28.5 kJ/mol",
+          "hi": "-28.5 kJ/mol"
+        },
+        {
+          "en": "28.5 kJ/mol",
+          "hi": "28.5 kJ/mol"
+        },
+        {
+          "en": "-57.0 kJ/mol",
+          "hi": "-57.0 kJ/mol"
+        },
+        {
+          "en": "-14.2 kJ/mol",
+          "hi": "-14.2 kJ/mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-equilibrium_Q166",
+      "difficulty": "Medium",
+      "topic": "Chemical Equilibrium",
+      "subtopic": "Kp and Kc Relation",
+      "question": {
+        "en": "For a gas reaction with Δn_g = +1 and Kc = 7 for an anhydrous organic mixture, find Kp assuming RT = 25 L·atm/mol.",
+        "hi": "एक निर्जल कार्बनिक मिश्रण के लिए Δn_g = +1 और Kc = 7 वाली गैसीय अभिक्रिया हेतु RT = 25 L·atm/mol मानकर Kp ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "175",
+          "hi": "175"
+        },
+        {
+          "en": "4375",
+          "hi": "4375"
+        },
+        {
+          "en": "7",
+          "hi": "7"
+        },
+        {
+          "en": "350",
+          "hi": "350"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-equilibrium_Q167",
+      "difficulty": "Easy",
+      "topic": "Equilibrium Constant",
+      "subtopic": "Half-Stoichiometry Scaling",
+      "question": {
+        "en": "If 2X ⇌ 2Y has K = 16 for an anhydrous organic mixture, find the equilibrium constant for X ⇌ Y at the same temperature.",
+        "hi": "एक निर्जल कार्बनिक मिश्रण के लिए यदि 2X ⇌ 2Y का साम्य स्थिरांक K = 16 है, तो समान ताप पर X ⇌ Y का साम्य स्थिरांक ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "16",
+          "hi": "16"
+        },
+        {
+          "en": "8",
+          "hi": "8"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-equilibrium_Q168",
+      "difficulty": "Medium",
+      "topic": "Buffer Solutions",
+      "subtopic": "Henderson-Hasselbalch pH",
+      "question": {
+        "en": "An acidic buffer for an anhydrous organic mixture has pKa = 7.7 and [Salt]/[Acid] = 1: 1. Calculate its pH.",
+        "hi": "एक निर्जल कार्बनिक मिश्रण के लिए एक अम्लीय बफर में pKa = 7.7 तथा [लवण]/[अम्ल] = 1: 1 है। इसका pH ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "8.7",
+          "hi": "8.7"
+        },
+        {
+          "en": "7.7",
+          "hi": "7.7"
+        },
+        {
+          "en": "6.7",
+          "hi": "6.7"
+        },
+        {
+          "en": "6.3",
+          "hi": "6.3"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-equilibrium_Q169",
+      "difficulty": "Medium",
+      "topic": "Solubility Product",
+      "subtopic": "AB₂ Salt Ksp",
+      "question": {
+        "en": "A sparingly soluble AB₂ salt for an anhydrous organic mixture has molar solubility s = 10^(−6) M. Compute its Ksp.",
+        "hi": "एक निर्जल कार्बनिक मिश्रण के लिए अल्प-विलेय AB₂ लवण की मोलर विलेयता s = 10^(−6) M है। इसका विलेयता गुणनफल Ksp ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "4 × 10^(−18)",
+          "hi": "4 × 10^(−18)"
+        },
+        {
+          "en": "1 × 10^(−18)",
+          "hi": "1 × 10^(−18)"
+        },
+        {
+          "en": "27 × 10^(−18)",
+          "hi": "27 × 10^(−18)"
+        },
+        {
+          "en": "4 × 10^(−12)",
+          "hi": "4 × 10^(−12)"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-equilibrium_Q170",
+      "difficulty": "Hard",
+      "topic": "Weak Acids",
+      "subtopic": "Weak Acid pH Calculation",
+      "question": {
+        "en": "Determine the pH of a 10^(−2) M weak acid HA (pKa = 7) for an anhydrous organic mixture, assuming α << 1.",
+        "hi": "एक निर्जल कार्बनिक मिश्रण के लिए α << 1 मानते हुए 10^(−2) M दुर्बल अम्ल HA (pKa = 7) का pH ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "7.0",
+          "hi": "7.0"
+        },
+        {
+          "en": "5.5",
+          "hi": "5.5"
+        },
+        {
+          "en": "4.5",
+          "hi": "4.5"
+        },
+        {
+          "en": "9.5",
+          "hi": "9.5"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-equilibrium_Q171",
+      "difficulty": "Easy",
+      "topic": "Reaction Quotient",
+      "subtopic": "Direction of Shift",
+      "question": {
+        "en": "At a given instant for an anhydrous organic mixture, Q = 85 while K = 42. Which direction will the reaction proceed spontaneously?",
+        "hi": "एक निर्जल कार्बनिक मिश्रण के लिए किसी क्षण पर Q = 85 और K = 42 है। अभिक्रिया स्वतः किस दिशा में बढ़ेगी?"
+      },
+      "options": [
+        {
+          "en": "Forward (toward products)",
+          "hi": "अग्र दिशा (उत्पादों की ओर)"
+        },
+        {
+          "en": "Already at equilibrium",
+          "hi": "पहले से साम्यावस्था में"
+        },
+        {
+          "en": "Reaction stops completely",
+          "hi": "अभिक्रिया रुक जाती है"
+        },
+        {
+          "en": "Reverse (toward reactants)",
+          "hi": "पश्च दिशा (अभिकारकों की ओर)"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-equilibrium_Q172",
+      "difficulty": "Hard",
+      "topic": "Salt Hydrolysis",
+      "subtopic": "Anionic Hydrolysis pH",
+      "question": {
+        "en": "Find the pH of a 10^(−4) M aqueous NaA solution for an anhydrous organic mixture if pKa(HA) = 7 at 298 K.",
+        "hi": "एक निर्जल कार्बनिक मिश्रण के लिए 298 K पर 10^(−4) M जलीय NaA विलयन का pH ज्ञात कीजिए यदि pKa(HA) = 7 है।"
+      },
+      "options": [
+        {
+          "en": "8.5",
+          "hi": "8.5"
+        },
+        {
+          "en": "5.5",
+          "hi": "5.5"
+        },
+        {
+          "en": "9.5",
+          "hi": "9.5"
+        },
+        {
+          "en": "7.0",
+          "hi": "7.0"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-equilibrium_Q173",
+      "difficulty": "Easy",
+      "topic": "Conjugate Acid-Base",
+      "subtopic": "pKa-pKb Complement",
+      "question": {
+        "en": "At 298 K for an anhydrous organic mixture, a weak acid HA has pKa = 4.2. What is the pKb of its conjugate base A⁻?",
+        "hi": "एक निर्जल कार्बनिक मिश्रण के लिए 298 K पर एक दुर्बल अम्ल HA का pKa = 4.2 है। इसके संयुग्मी क्षार A⁻ का pKb क्या होगा?"
+      },
+      "options": [
+        {
+          "en": "9.8",
+          "hi": "9.8"
+        },
+        {
+          "en": "4.2",
+          "hi": "4.2"
+        },
+        {
+          "en": "10.8",
+          "hi": "10.8"
+        },
+        {
+          "en": "8.8",
+          "hi": "8.8"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-equilibrium_Q174",
+      "difficulty": "Medium",
+      "topic": "Gas Dissociation",
+      "subtopic": "Total Equilibrium Moles",
+      "question": {
+        "en": "Starting with 1.0 mol of A(g) for A(g) ⇌ 2B(g) for an anhydrous organic mixture, 40% dissociates at equilibrium. Find total gas moles.",
+        "hi": "एक निर्जल कार्बनिक मिश्रण के लिए A(g) ⇌ 2B(g) के लिए 1.0 mol A(g) से प्रारंभ होकर साम्य पर 40% वियोजित होता है। कुल गैस मोल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "1.4 mol",
+          "hi": "1.4 mol"
+        },
+        {
+          "en": "0.6 mol",
+          "hi": "0.6 mol"
+        },
+        {
+          "en": "2.0 mol",
+          "hi": "2.0 mol"
+        },
+        {
+          "en": "1.9 mol",
+          "hi": "1.9 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-equilibrium_Q175",
+      "difficulty": "Hard",
+      "topic": "Thermodynamic Equilibrium",
+      "subtopic": "Standard Gibbs Energy & K",
+      "question": {
+        "en": "At 298 K (2.303RT = 5.7 kJ/mol) for an anhydrous organic mixture, a reaction has K = 10^1. Calculate ΔG°.",
+        "hi": "एक निर्जल कार्बनिक मिश्रण के लिए 298 K (2.303RT = 5.7 kJ/mol) पर किसी अभिक्रिया का K = 10^1 है। ΔG° ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "5.7 kJ/mol",
+          "hi": "5.7 kJ/mol"
+        },
+        {
+          "en": "-11.4 kJ/mol",
+          "hi": "-11.4 kJ/mol"
+        },
+        {
+          "en": "-5.7 kJ/mol",
+          "hi": "-5.7 kJ/mol"
+        },
+        {
+          "en": "-2.9 kJ/mol",
+          "hi": "-2.9 kJ/mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-equilibrium_Q176",
+      "difficulty": "Medium",
+      "topic": "Chemical Equilibrium",
+      "subtopic": "Kp and Kc Relation",
+      "question": {
+        "en": "For a gas reaction with Δn_g = +2 and Kc = 7 in a high-purity solvent system, find Kp assuming RT = 25 L·atm/mol.",
+        "hi": "एक उच्च-शुद्धता विलायक तंत्र में Δn_g = +2 और Kc = 7 वाली गैसीय अभिक्रिया हेतु RT = 25 L·atm/mol मानकर Kp ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "175",
+          "hi": "175"
+        },
+        {
+          "en": "109375",
+          "hi": "109375"
+        },
+        {
+          "en": "7",
+          "hi": "7"
+        },
+        {
+          "en": "4375",
+          "hi": "4375"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-equilibrium_Q177",
+      "difficulty": "Easy",
+      "topic": "Equilibrium Constant",
+      "subtopic": "Stoichiometric Scaling",
+      "question": {
+        "en": "If A ⇌ B has K = 12 in a high-purity solvent system, what is the equilibrium constant for 2A ⇌ 2B at the same temperature?",
+        "hi": "एक उच्च-शुद्धता विलायक तंत्र में यदि A ⇌ B का साम्य स्थिरांक K = 12 है, तो समान ताप पर 2A ⇌ 2B का साम्य स्थिरांक क्या होगा?"
+      },
+      "options": [
+        {
+          "en": "24",
+          "hi": "24"
+        },
+        {
+          "en": "12",
+          "hi": "12"
+        },
+        {
+          "en": "144",
+          "hi": "144"
+        },
+        {
+          "en": "148",
+          "hi": "148"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-equilibrium_Q178",
+      "difficulty": "Medium",
+      "topic": "Buffer Solutions",
+      "subtopic": "Henderson-Hasselbalch pH",
+      "question": {
+        "en": "An acidic buffer in a high-purity solvent system has pKa = 4.7 and [Salt]/[Acid] = 10: 1. Calculate its pH.",
+        "hi": "एक उच्च-शुद्धता विलायक तंत्र में एक अम्लीय बफर में pKa = 4.7 तथा [लवण]/[अम्ल] = 10: 1 है। इसका pH ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "6.7",
+          "hi": "6.7"
+        },
+        {
+          "en": "4.7",
+          "hi": "4.7"
+        },
+        {
+          "en": "8.3",
+          "hi": "8.3"
+        },
+        {
+          "en": "5.7",
+          "hi": "5.7"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-equilibrium_Q179",
+      "difficulty": "Medium",
+      "topic": "Solubility Product",
+      "subtopic": "AB₂ Salt Ksp",
+      "question": {
+        "en": "A sparingly soluble AB₂ salt in a high-purity solvent system has molar solubility s = 10^(−3) M. Compute its Ksp.",
+        "hi": "एक उच्च-शुद्धता विलायक तंत्र में अल्प-विलेय AB₂ लवण की मोलर विलेयता s = 10^(−3) M है। इसका विलेयता गुणनफल Ksp ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "1 × 10^(−9)",
+          "hi": "1 × 10^(−9)"
+        },
+        {
+          "en": "4 × 10^(−9)",
+          "hi": "4 × 10^(−9)"
+        },
+        {
+          "en": "27 × 10^(−9)",
+          "hi": "27 × 10^(−9)"
+        },
+        {
+          "en": "4 × 10^(−6)",
+          "hi": "4 × 10^(−6)"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-equilibrium_Q180",
+      "difficulty": "Hard",
+      "topic": "Weak Acids",
+      "subtopic": "Weak Acid pH Calculation",
+      "question": {
+        "en": "Determine the pH of a 10^(−4) M weak acid HA (pKa = 4) in a high-purity solvent system, assuming α << 1.",
+        "hi": "एक उच्च-शुद्धता विलायक तंत्र में α << 1 मानते हुए 10^(−4) M दुर्बल अम्ल HA (pKa = 4) का pH ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "5.0",
+          "hi": "5.0"
+        },
+        {
+          "en": "4.0",
+          "hi": "4.0"
+        },
+        {
+          "en": "10.0",
+          "hi": "10.0"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-equilibrium_Q181",
+      "difficulty": "Easy",
+      "topic": "Reaction Quotient",
+      "subtopic": "Direction of Shift",
+      "question": {
+        "en": "At a given instant in a high-purity solvent system, Q = 90 while K = 180. Which direction will the reaction proceed spontaneously?",
+        "hi": "एक उच्च-शुद्धता विलायक तंत्र में किसी क्षण पर Q = 90 और K = 180 है। अभिक्रिया स्वतः किस दिशा में बढ़ेगी?"
+      },
+      "options": [
+        {
+          "en": "Forward (toward products)",
+          "hi": "अग्र दिशा (उत्पादों की ओर)"
+        },
+        {
+          "en": "Reverse (toward reactants)",
+          "hi": "पश्च दिशा (अभिकारकों की ओर)"
+        },
+        {
+          "en": "Already at equilibrium",
+          "hi": "पहले से साम्यावस्था में"
+        },
+        {
+          "en": "Reaction stops completely",
+          "hi": "अभिक्रिया रुक जाती है"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-equilibrium_Q182",
+      "difficulty": "Hard",
+      "topic": "Salt Hydrolysis",
+      "subtopic": "Anionic Hydrolysis pH",
+      "question": {
+        "en": "Find the pH of a 10^(−2) M aqueous NaA solution in a high-purity solvent system if pKa(HA) = 4 at 298 K.",
+        "hi": "एक उच्च-शुद्धता विलायक तंत्र में 298 K पर 10^(−2) M जलीय NaA विलयन का pH ज्ञात कीजिए यदि pKa(HA) = 4 है।"
+      },
+      "options": [
+        {
+          "en": "6.0",
+          "hi": "6.0"
+        },
+        {
+          "en": "9.0",
+          "hi": "9.0"
+        },
+        {
+          "en": "8.0",
+          "hi": "8.0"
+        },
+        {
+          "en": "7.0",
+          "hi": "7.0"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-equilibrium_Q183",
+      "difficulty": "Easy",
+      "topic": "Conjugate Acid-Base",
+      "subtopic": "pKa-pKb Complement",
+      "question": {
+        "en": "At 298 K in a high-purity solvent system, a weak acid HA has pKa = 5.2. What is the pKb of its conjugate base A⁻?",
+        "hi": "एक उच्च-शुद्धता विलायक तंत्र में 298 K पर एक दुर्बल अम्ल HA का pKa = 5.2 है। इसके संयुग्मी क्षार A⁻ का pKb क्या होगा?"
+      },
+      "options": [
+        {
+          "en": "5.2",
+          "hi": "5.2"
+        },
+        {
+          "en": "9.8",
+          "hi": "9.8"
+        },
+        {
+          "en": "8.8",
+          "hi": "8.8"
+        },
+        {
+          "en": "7.8",
+          "hi": "7.8"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-equilibrium_Q184",
+      "difficulty": "Medium",
+      "topic": "Gas Dissociation",
+      "subtopic": "Total Equilibrium Moles",
+      "question": {
+        "en": "Starting with 1.0 mol of A(g) for A(g) ⇌ 2B(g) in a high-purity solvent system, 50% dissociates at equilibrium. Find total gas moles.",
+        "hi": "एक उच्च-शुद्धता विलायक तंत्र में A(g) ⇌ 2B(g) के लिए 1.0 mol A(g) से प्रारंभ होकर साम्य पर 50% वियोजित होता है। कुल गैस मोल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "1.5 mol",
+          "hi": "1.5 mol"
+        },
+        {
+          "en": "0.5 mol",
+          "hi": "0.5 mol"
+        },
+        {
+          "en": "2.0 mol",
+          "hi": "2.0 mol"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-equilibrium_Q185",
+      "difficulty": "Hard",
+      "topic": "Thermodynamic Equilibrium",
+      "subtopic": "Standard Gibbs Energy & K",
+      "question": {
+        "en": "At 298 K (2.303RT = 5.7 kJ/mol) in a high-purity solvent system, a reaction has K = 10^2. Calculate ΔG°.",
+        "hi": "एक उच्च-शुद्धता विलायक तंत्र में 298 K (2.303RT = 5.7 kJ/mol) पर किसी अभिक्रिया का K = 10^2 है। ΔG° ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "11.4 kJ/mol",
+          "hi": "11.4 kJ/mol"
+        },
+        {
+          "en": "-22.8 kJ/mol",
+          "hi": "-22.8 kJ/mol"
+        },
+        {
+          "en": "-11.4 kJ/mol",
+          "hi": "-11.4 kJ/mol"
+        },
+        {
+          "en": "-5.7 kJ/mol",
+          "hi": "-5.7 kJ/mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-equilibrium_Q186",
+      "difficulty": "Medium",
+      "topic": "Chemical Equilibrium",
+      "subtopic": "Kp and Kc Relation",
+      "question": {
+        "en": "For a gas reaction with Δn_g = +3 and Kc = 7 during a catalytic conversion run, find Kp assuming RT = 25 L·atm/mol.",
+        "hi": "एक उत्प्रेरकीय रूपांतरण परीक्षण के दौरान Δn_g = +3 और Kc = 7 वाली गैसीय अभिक्रिया हेतु RT = 25 L·atm/mol मानकर Kp ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "175",
+          "hi": "175"
+        },
+        {
+          "en": "2734375",
+          "hi": "2734375"
+        },
+        {
+          "en": "109375",
+          "hi": "109375"
+        },
+        {
+          "en": "7",
+          "hi": "7"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-equilibrium_Q187",
+      "difficulty": "Easy",
+      "topic": "Equilibrium Constant",
+      "subtopic": "Half-Stoichiometry Scaling",
+      "question": {
+        "en": "If 2X ⇌ 2Y has K = 25 during a catalytic conversion run, find the equilibrium constant for X ⇌ Y at the same temperature.",
+        "hi": "एक उत्प्रेरकीय रूपांतरण परीक्षण के दौरान यदि 2X ⇌ 2Y का साम्य स्थिरांक K = 25 है, तो समान ताप पर X ⇌ Y का साम्य स्थिरांक ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "25",
+          "hi": "25"
+        },
+        {
+          "en": "12",
+          "hi": "12"
+        },
+        {
+          "en": "7",
+          "hi": "7"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-equilibrium_Q188",
+      "difficulty": "Medium",
+      "topic": "Buffer Solutions",
+      "subtopic": "Henderson-Hasselbalch pH",
+      "question": {
+        "en": "An acidic buffer during a catalytic conversion run has pKa = 5.7 and [Salt]/[Acid] = 10: 1. Calculate its pH.",
+        "hi": "एक उत्प्रेरकीय रूपांतरण परीक्षण के दौरान एक अम्लीय बफर में pKa = 5.7 तथा [लवण]/[अम्ल] = 10: 1 है। इसका pH ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "7.7",
+          "hi": "7.7"
+        },
+        {
+          "en": "6.7",
+          "hi": "6.7"
+        },
+        {
+          "en": "5.7",
+          "hi": "5.7"
+        },
+        {
+          "en": "7.3",
+          "hi": "7.3"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-equilibrium_Q189",
+      "difficulty": "Medium",
+      "topic": "Solubility Product",
+      "subtopic": "AB₂ Salt Ksp",
+      "question": {
+        "en": "A sparingly soluble AB₂ salt during a catalytic conversion run has molar solubility s = 10^(−4) M. Compute its Ksp.",
+        "hi": "एक उत्प्रेरकीय रूपांतरण परीक्षण के दौरान अल्प-विलेय AB₂ लवण की मोलर विलेयता s = 10^(−4) M है। इसका विलेयता गुणनफल Ksp ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "1 × 10^(−12)",
+          "hi": "1 × 10^(−12)"
+        },
+        {
+          "en": "4 × 10^(−12)",
+          "hi": "4 × 10^(−12)"
+        },
+        {
+          "en": "27 × 10^(−12)",
+          "hi": "27 × 10^(−12)"
+        },
+        {
+          "en": "4 × 10^(−8)",
+          "hi": "4 × 10^(−8)"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-equilibrium_Q190",
+      "difficulty": "Hard",
+      "topic": "Weak Acids",
+      "subtopic": "Weak Acid pH Calculation",
+      "question": {
+        "en": "Determine the pH of a 10^(−4) M weak acid HA (pKa = 5) during a catalytic conversion run, assuming α << 1.",
+        "hi": "एक उत्प्रेरकीय रूपांतरण परीक्षण के दौरान α << 1 मानते हुए 10^(−4) M दुर्बल अम्ल HA (pKa = 5) का pH ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "5.0",
+          "hi": "5.0"
+        },
+        {
+          "en": "5.5",
+          "hi": "5.5"
+        },
+        {
+          "en": "4.5",
+          "hi": "4.5"
+        },
+        {
+          "en": "9.5",
+          "hi": "9.5"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-equilibrium_Q191",
+      "difficulty": "Easy",
+      "topic": "Reaction Quotient",
+      "subtopic": "Direction of Shift",
+      "question": {
+        "en": "At a given instant during a catalytic conversion run, Q = 95 while K = 47. Which direction will the reaction proceed spontaneously?",
+        "hi": "एक उत्प्रेरकीय रूपांतरण परीक्षण के दौरान किसी क्षण पर Q = 95 और K = 47 है। अभिक्रिया स्वतः किस दिशा में बढ़ेगी?"
+      },
+      "options": [
+        {
+          "en": "Forward (toward products)",
+          "hi": "अग्र दिशा (उत्पादों की ओर)"
+        },
+        {
+          "en": "Reverse (toward reactants)",
+          "hi": "पश्च दिशा (अभिकारकों की ओर)"
+        },
+        {
+          "en": "Already at equilibrium",
+          "hi": "पहले से साम्यावस्था में"
+        },
+        {
+          "en": "Reaction stops completely",
+          "hi": "अभिक्रिया रुक जाती है"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-equilibrium_Q192",
+      "difficulty": "Hard",
+      "topic": "Salt Hydrolysis",
+      "subtopic": "Anionic Hydrolysis pH",
+      "question": {
+        "en": "Find the pH of a 10^(−2) M aqueous NaA solution during a catalytic conversion run if pKa(HA) = 5 at 298 K.",
+        "hi": "एक उत्प्रेरकीय रूपांतरण परीक्षण के दौरान 298 K पर 10^(−2) M जलीय NaA विलयन का pH ज्ञात कीजिए यदि pKa(HA) = 5 है।"
+      },
+      "options": [
+        {
+          "en": "8.5",
+          "hi": "8.5"
+        },
+        {
+          "en": "5.5",
+          "hi": "5.5"
+        },
+        {
+          "en": "9.5",
+          "hi": "9.5"
+        },
+        {
+          "en": "7.0",
+          "hi": "7.0"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-equilibrium_Q193",
+      "difficulty": "Easy",
+      "topic": "Conjugate Acid-Base",
+      "subtopic": "pKa-pKb Complement",
+      "question": {
+        "en": "At 298 K during a catalytic conversion run, a weak acid HA has pKa = 6.2. What is the pKb of its conjugate base A⁻?",
+        "hi": "एक उत्प्रेरकीय रूपांतरण परीक्षण के दौरान 298 K पर एक दुर्बल अम्ल HA का pKa = 6.2 है। इसके संयुग्मी क्षार A⁻ का pKb क्या होगा?"
+      },
+      "options": [
+        {
+          "en": "7.8",
+          "hi": "7.8"
+        },
+        {
+          "en": "6.2",
+          "hi": "6.2"
+        },
+        {
+          "en": "8.8",
+          "hi": "8.8"
+        },
+        {
+          "en": "6.8",
+          "hi": "6.8"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-equilibrium_Q194",
+      "difficulty": "Medium",
+      "topic": "Le Chatelier Principle",
+      "subtopic": "Inert Gas Addition",
+      "question": {
+        "en": "For the equilibrium N₂(g) + 3H₂(g) ⇌ 2NH₃(g), what happens when an inert gas (Ar) is added at constant volume?",
+        "hi": "साम्य N₂(g) + 3H₂(g) ⇌ 2NH₃(g) में नियत आयतन पर एक अक्रिय गैस (Ar) मिलाने पर क्या प्रभाव पड़ता है?"
+      },
+      "options": [
+        {
+          "en": "Equilibrium shifts toward NH₃ formation",
+          "hi": "साम्य NH₃ निर्माण की ओर विस्थापित होता है"
+        },
+        {
+          "en": "The equilibrium position remains completely unaffected",
+          "hi": "साम्यावस्था की स्थिति पूर्णतः अप्रभावित रहती है"
+        },
+        {
+          "en": "Equilibrium shifts toward N₂ and H₂ dissociation",
+          "hi": "साम्य N₂ और H₂ वियोजन की ओर विस्थापित होता है"
+        },
+        {
+          "en": "The equilibrium constant Kp increases",
+          "hi": "साम्य स्थिरांक Kp बढ़ जाता है"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-equilibrium_Q195",
+      "difficulty": "Hard",
+      "topic": "Thermodynamic Equilibrium",
+      "subtopic": "Standard Gibbs Energy & K",
+      "question": {
+        "en": "At 298 K (2.303RT = 5.7 kJ/mol) during a catalytic conversion run, a reaction has K = 10^3. Calculate ΔG°.",
+        "hi": "एक उत्प्रेरकीय रूपांतरण परीक्षण के दौरान 298 K (2.303RT = 5.7 kJ/mol) पर किसी अभिक्रिया का K = 10^3 है। ΔG° ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "17.1 kJ/mol",
+          "hi": "17.1 kJ/mol"
+        },
+        {
+          "en": "-34.2 kJ/mol",
+          "hi": "-34.2 kJ/mol"
+        },
+        {
+          "en": "-8.6 kJ/mol",
+          "hi": "-8.6 kJ/mol"
+        },
+        {
+          "en": "-17.1 kJ/mol",
+          "hi": "-17.1 kJ/mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-equilibrium_Q196",
+      "difficulty": "Medium",
+      "topic": "Chemical Equilibrium",
+      "subtopic": "Kp and Kc Relation",
+      "question": {
+        "en": "For a gas reaction with Δn_g = +1 and Kc = 8 within a vacuum distillation unit, find Kp assuming RT = 25 L·atm/mol.",
+        "hi": "एक निर्वात आसवन इकाई में Δn_g = +1 और Kc = 8 वाली गैसीय अभिक्रिया हेतु RT = 25 L·atm/mol मानकर Kp ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "5000",
+          "hi": "5000"
+        },
+        {
+          "en": "200",
+          "hi": "200"
+        },
+        {
+          "en": "8",
+          "hi": "8"
+        },
+        {
+          "en": "400",
+          "hi": "400"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-equilibrium_Q197",
+      "difficulty": "Easy",
+      "topic": "Equilibrium Constant",
+      "subtopic": "Stoichiometric Scaling",
+      "question": {
+        "en": "If A ⇌ B has K = 4 within a vacuum distillation unit, what is the equilibrium constant for 2A ⇌ 2B at the same temperature?",
+        "hi": "एक निर्वात आसवन इकाई में यदि A ⇌ B का साम्य स्थिरांक K = 4 है, तो समान ताप पर 2A ⇌ 2B का साम्य स्थिरांक क्या होगा?"
+      },
+      "options": [
+        {
+          "en": "8",
+          "hi": "8"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "20",
+          "hi": "20"
+        },
+        {
+          "en": "16",
+          "hi": "16"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-equilibrium_Q198",
+      "difficulty": "Medium",
+      "topic": "Buffer Solutions",
+      "subtopic": "Henderson-Hasselbalch pH",
+      "question": {
+        "en": "An acidic buffer within a vacuum distillation unit has pKa = 6.7 and [Salt]/[Acid] = 10: 1. Calculate its pH.",
+        "hi": "एक निर्वात आसवन इकाई में एक अम्लीय बफर में pKa = 6.7 तथा [लवण]/[अम्ल] = 10: 1 है। इसका pH ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "8.7",
+          "hi": "8.7"
+        },
+        {
+          "en": "7.7",
+          "hi": "7.7"
+        },
+        {
+          "en": "6.7",
+          "hi": "6.7"
+        },
+        {
+          "en": "6.3",
+          "hi": "6.3"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-equilibrium_Q199",
+      "difficulty": "Medium",
+      "topic": "Solubility Product",
+      "subtopic": "AB₂ Salt Ksp",
+      "question": {
+        "en": "A sparingly soluble AB₂ salt within a vacuum distillation unit has molar solubility s = 10^(−5) M. Compute its Ksp.",
+        "hi": "एक निर्वात आसवन इकाई में अल्प-विलेय AB₂ लवण की मोलर विलेयता s = 10^(−5) M है। इसका विलेयता गुणनफल Ksp ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "1 × 10^(−15)",
+          "hi": "1 × 10^(−15)"
+        },
+        {
+          "en": "4 × 10^(−15)",
+          "hi": "4 × 10^(−15)"
+        },
+        {
+          "en": "27 × 10^(−15)",
+          "hi": "27 × 10^(−15)"
+        },
+        {
+          "en": "4 × 10^(−10)",
+          "hi": "4 × 10^(−10)"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-equilibrium_Q200",
+      "difficulty": "Hard",
+      "topic": "Weak Acids",
+      "subtopic": "Weak Acid pH Calculation",
+      "question": {
+        "en": "Determine the pH of a 10^(−4) M weak acid HA (pKa = 6) within a vacuum distillation unit, assuming α << 1.",
+        "hi": "एक निर्वात आसवन इकाई में α << 1 मानते हुए 10^(−4) M दुर्बल अम्ल HA (pKa = 6) का pH ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "6.0",
+          "hi": "6.0"
+        },
+        {
+          "en": "5.0",
+          "hi": "5.0"
+        },
+        {
+          "en": "9.0",
+          "hi": "9.0"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-equilibrium_Q201",
+      "difficulty": "Easy",
+      "topic": "Reaction Quotient",
+      "subtopic": "Direction of Shift",
+      "question": {
+        "en": "At a given instant within a vacuum distillation unit, Q = 100 while K = 200. Which direction will the reaction proceed spontaneously?",
+        "hi": "एक निर्वात आसवन इकाई में किसी क्षण पर Q = 100 और K = 200 है। अभिक्रिया स्वतः किस दिशा में बढ़ेगी?"
+      },
+      "options": [
+        {
+          "en": "Forward (toward products)",
+          "hi": "अग्र दिशा (उत्पादों की ओर)"
+        },
+        {
+          "en": "Reverse (toward reactants)",
+          "hi": "पश्च दिशा (अभिकारकों की ओर)"
+        },
+        {
+          "en": "Already at equilibrium",
+          "hi": "पहले से साम्यावस्था में"
+        },
+        {
+          "en": "Reaction stops completely",
+          "hi": "अभिक्रिया रुक जाती है"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-equilibrium_Q202",
+      "difficulty": "Hard",
+      "topic": "Salt Hydrolysis",
+      "subtopic": "Anionic Hydrolysis pH",
+      "question": {
+        "en": "Find the pH of a 10^(−2) M aqueous NaA solution within a vacuum distillation unit if pKa(HA) = 6 at 298 K.",
+        "hi": "एक निर्वात आसवन इकाई में 298 K पर 10^(−2) M जलीय NaA विलयन का pH ज्ञात कीजिए यदि pKa(HA) = 6 है।"
+      },
+      "options": [
+        {
+          "en": "5.0",
+          "hi": "5.0"
+        },
+        {
+          "en": "9.0",
+          "hi": "9.0"
+        },
+        {
+          "en": "10.0",
+          "hi": "10.0"
+        },
+        {
+          "en": "7.0",
+          "hi": "7.0"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-equilibrium_Q203",
+      "difficulty": "Easy",
+      "topic": "Conjugate Acid-Base",
+      "subtopic": "pKa-pKb Complement",
+      "question": {
+        "en": "At 298 K within a vacuum distillation unit, a weak acid HA has pKa = 7.2. What is the pKb of its conjugate base A⁻?",
+        "hi": "एक निर्वात आसवन इकाई में 298 K पर एक दुर्बल अम्ल HA का pKa = 7.2 है। इसके संयुग्मी क्षार A⁻ का pKb क्या होगा?"
+      },
+      "options": [
+        {
+          "en": "7.2",
+          "hi": "7.2"
+        },
+        {
+          "en": "6.8",
+          "hi": "6.8"
+        },
+        {
+          "en": "7.8",
+          "hi": "7.8"
+        },
+        {
+          "en": "5.8",
+          "hi": "5.8"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-equilibrium_Q204",
+      "difficulty": "Medium",
+      "topic": "Gas Dissociation",
+      "subtopic": "Total Equilibrium Moles",
+      "question": {
+        "en": "Starting with 1.0 mol of A(g) for A(g) ⇌ 2B(g) within a vacuum distillation unit, 10% dissociates at equilibrium. Find total gas moles.",
+        "hi": "एक निर्वात आसवन इकाई में A(g) ⇌ 2B(g) के लिए 1.0 mol A(g) से प्रारंभ होकर साम्य पर 10% वियोजित होता है। कुल गैस मोल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "0.9 mol",
+          "hi": "0.9 mol"
+        },
+        {
+          "en": "1.1 mol",
+          "hi": "1.1 mol"
+        },
+        {
+          "en": "2.0 mol",
+          "hi": "2.0 mol"
+        },
+        {
+          "en": "1.6 mol",
+          "hi": "1.6 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-equilibrium_Q205",
+      "difficulty": "Hard",
+      "topic": "Thermodynamic Equilibrium",
+      "subtopic": "Standard Gibbs Energy & K",
+      "question": {
+        "en": "At 298 K (2.303RT = 5.7 kJ/mol) within a vacuum distillation unit, a reaction has K = 10^4. Calculate ΔG°.",
+        "hi": "एक निर्वात आसवन इकाई में 298 K (2.303RT = 5.7 kJ/mol) पर किसी अभिक्रिया का K = 10^4 है। ΔG° ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "-22.8 kJ/mol",
+          "hi": "-22.8 kJ/mol"
+        },
+        {
+          "en": "22.8 kJ/mol",
+          "hi": "22.8 kJ/mol"
+        },
+        {
+          "en": "-45.6 kJ/mol",
+          "hi": "-45.6 kJ/mol"
+        },
+        {
+          "en": "-11.4 kJ/mol",
+          "hi": "-11.4 kJ/mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-equilibrium_Q206",
+      "difficulty": "Medium",
+      "topic": "Chemical Equilibrium",
+      "subtopic": "Kp and Kc Relation",
+      "question": {
+        "en": "For a gas reaction with Δn_g = +2 and Kc = 8 for a standard molarity assay, find Kp assuming RT = 25 L·atm/mol.",
+        "hi": "एक मानक मोलरता परीक्षण के लिए Δn_g = +2 और Kc = 8 वाली गैसीय अभिक्रिया हेतु RT = 25 L·atm/mol मानकर Kp ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "200",
+          "hi": "200"
+        },
+        {
+          "en": "5000",
+          "hi": "5000"
+        },
+        {
+          "en": "125000",
+          "hi": "125000"
+        },
+        {
+          "en": "8",
+          "hi": "8"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-equilibrium_Q207",
+      "difficulty": "Easy",
+      "topic": "Equilibrium Constant",
+      "subtopic": "Half-Stoichiometry Scaling",
+      "question": {
+        "en": "If 2X ⇌ 2Y has K = 36 for a standard molarity assay, find the equilibrium constant for X ⇌ Y at the same temperature.",
+        "hi": "एक मानक मोलरता परीक्षण के लिए यदि 2X ⇌ 2Y का साम्य स्थिरांक K = 36 है, तो समान ताप पर X ⇌ Y का साम्य स्थिरांक ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "36",
+          "hi": "36"
+        },
+        {
+          "en": "18",
+          "hi": "18"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "8",
+          "hi": "8"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-equilibrium_Q208",
+      "difficulty": "Medium",
+      "topic": "Buffer Solutions",
+      "subtopic": "Henderson-Hasselbalch pH",
+      "question": {
+        "en": "An acidic buffer for a standard molarity assay has pKa = 7.7 and [Salt]/[Acid] = 10: 1. Calculate its pH.",
+        "hi": "एक मानक मोलरता परीक्षण के लिए एक अम्लीय बफर में pKa = 7.7 तथा [लवण]/[अम्ल] = 10: 1 है। इसका pH ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "8.7",
+          "hi": "8.7"
+        },
+        {
+          "en": "9.7",
+          "hi": "9.7"
+        },
+        {
+          "en": "7.7",
+          "hi": "7.7"
+        },
+        {
+          "en": "5.3",
+          "hi": "5.3"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-equilibrium_Q209",
+      "difficulty": "Medium",
+      "topic": "Solubility Product",
+      "subtopic": "AB₂ Salt Ksp",
+      "question": {
+        "en": "A sparingly soluble AB₂ salt for a standard molarity assay has molar solubility s = 10^(−6) M. Compute its Ksp.",
+        "hi": "एक मानक मोलरता परीक्षण के लिए अल्प-विलेय AB₂ लवण की मोलर विलेयता s = 10^(−6) M है। इसका विलेयता गुणनफल Ksp ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "4 × 10^(−18)",
+          "hi": "4 × 10^(−18)"
+        },
+        {
+          "en": "1 × 10^(−18)",
+          "hi": "1 × 10^(−18)"
+        },
+        {
+          "en": "27 × 10^(−18)",
+          "hi": "27 × 10^(−18)"
+        },
+        {
+          "en": "4 × 10^(−12)",
+          "hi": "4 × 10^(−12)"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-equilibrium_Q210",
+      "difficulty": "Hard",
+      "topic": "Weak Acids",
+      "subtopic": "Weak Acid pH Calculation",
+      "question": {
+        "en": "Determine the pH of a 10^(−4) M weak acid HA (pKa = 7) for a standard molarity assay, assuming α << 1.",
+        "hi": "एक मानक मोलरता परीक्षण के लिए α << 1 मानते हुए 10^(−4) M दुर्बल अम्ल HA (pKa = 7) का pH ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "7.0",
+          "hi": "7.0"
+        },
+        {
+          "en": "6.5",
+          "hi": "6.5"
+        },
+        {
+          "en": "5.5",
+          "hi": "5.5"
+        },
+        {
+          "en": "8.5",
+          "hi": "8.5"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-equilibrium_Q211",
+      "difficulty": "Easy",
+      "topic": "Reaction Quotient",
+      "subtopic": "Direction of Shift",
+      "question": {
+        "en": "At a given instant for a standard molarity assay, Q = 105 while K = 52. Which direction will the reaction proceed spontaneously?",
+        "hi": "एक मानक मोलरता परीक्षण के लिए किसी क्षण पर Q = 105 और K = 52 है। अभिक्रिया स्वतः किस दिशा में बढ़ेगी?"
+      },
+      "options": [
+        {
+          "en": "Forward (toward products)",
+          "hi": "अग्र दिशा (उत्पादों की ओर)"
+        },
+        {
+          "en": "Already at equilibrium",
+          "hi": "पहले से साम्यावस्था में"
+        },
+        {
+          "en": "Reverse (toward reactants)",
+          "hi": "पश्च दिशा (अभिकारकों की ओर)"
+        },
+        {
+          "en": "Reaction stops completely",
+          "hi": "अभिक्रिया रुक जाती है"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-equilibrium_Q212",
+      "difficulty": "Hard",
+      "topic": "Salt Hydrolysis",
+      "subtopic": "Anionic Hydrolysis pH",
+      "question": {
+        "en": "Find the pH of a 10^(−2) M aqueous NaA solution for a standard molarity assay if pKa(HA) = 7 at 298 K.",
+        "hi": "एक मानक मोलरता परीक्षण के लिए 298 K पर 10^(−2) M जलीय NaA विलयन का pH ज्ञात कीजिए यदि pKa(HA) = 7 है।"
+      },
+      "options": [
+        {
+          "en": "9.5",
+          "hi": "9.5"
+        },
+        {
+          "en": "4.5",
+          "hi": "4.5"
+        },
+        {
+          "en": "10.5",
+          "hi": "10.5"
+        },
+        {
+          "en": "7.0",
+          "hi": "7.0"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-equilibrium_Q213",
+      "difficulty": "Easy",
+      "topic": "Conjugate Acid-Base",
+      "subtopic": "pKa-pKb Complement",
+      "question": {
+        "en": "At 298 K for a standard molarity assay, a weak acid HA has pKa = 8.2. What is the pKb of its conjugate base A⁻?",
+        "hi": "एक मानक मोलरता परीक्षण के लिए 298 K पर एक दुर्बल अम्ल HA का pKa = 8.2 है। इसके संयुग्मी क्षार A⁻ का pKb क्या होगा?"
+      },
+      "options": [
+        {
+          "en": "8.2",
+          "hi": "8.2"
+        },
+        {
+          "en": "6.8",
+          "hi": "6.8"
+        },
+        {
+          "en": "4.8",
+          "hi": "4.8"
+        },
+        {
+          "en": "5.8",
+          "hi": "5.8"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-equilibrium_Q214",
+      "difficulty": "Medium",
+      "topic": "Gas Dissociation",
+      "subtopic": "Total Equilibrium Moles",
+      "question": {
+        "en": "Starting with 1.0 mol of A(g) for A(g) ⇌ 2B(g) for a standard molarity assay, 20% dissociates at equilibrium. Find total gas moles.",
+        "hi": "एक मानक मोलरता परीक्षण के लिए A(g) ⇌ 2B(g) के लिए 1.0 mol A(g) से प्रारंभ होकर साम्य पर 20% वियोजित होता है। कुल गैस मोल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "1.2 mol",
+          "hi": "1.2 mol"
+        },
+        {
+          "en": "0.8 mol",
+          "hi": "0.8 mol"
+        },
+        {
+          "en": "2.0 mol",
+          "hi": "2.0 mol"
+        },
+        {
+          "en": "1.7 mol",
+          "hi": "1.7 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-equilibrium_Q215",
+      "difficulty": "Hard",
+      "topic": "Thermodynamic Equilibrium",
+      "subtopic": "Standard Gibbs Energy & K",
+      "question": {
+        "en": "At 298 K (2.303RT = 5.7 kJ/mol) for a standard molarity assay, a reaction has K = 10^5. Calculate ΔG°.",
+        "hi": "एक मानक मोलरता परीक्षण के लिए 298 K (2.303RT = 5.7 kJ/mol) पर किसी अभिक्रिया का K = 10^5 है। ΔG° ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "28.5 kJ/mol",
+          "hi": "28.5 kJ/mol"
+        },
+        {
+          "en": "-57.0 kJ/mol",
+          "hi": "-57.0 kJ/mol"
+        },
+        {
+          "en": "-28.5 kJ/mol",
+          "hi": "-28.5 kJ/mol"
+        },
+        {
+          "en": "-14.2 kJ/mol",
+          "hi": "-14.2 kJ/mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-equilibrium_Q216",
+      "difficulty": "Medium",
+      "topic": "Chemical Equilibrium",
+      "subtopic": "Kp and Kc Relation",
+      "question": {
+        "en": "For a gas reaction with Δn_g = +3 and Kc = 8 in a volumetric flask calibration, find Kp assuming RT = 25 L·atm/mol.",
+        "hi": "एक आयतनमितीय फ्लास्क अंशांकन में Δn_g = +3 और Kc = 8 वाली गैसीय अभिक्रिया हेतु RT = 25 L·atm/mol मानकर Kp ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "200",
+          "hi": "200"
+        },
+        {
+          "en": "3125000",
+          "hi": "3125000"
+        },
+        {
+          "en": "8",
+          "hi": "8"
+        },
+        {
+          "en": "125000",
+          "hi": "125000"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-equilibrium_Q217",
+      "difficulty": "Easy",
+      "topic": "Equilibrium Constant",
+      "subtopic": "Stoichiometric Scaling",
+      "question": {
+        "en": "If A ⇌ B has K = 8 in a volumetric flask calibration, what is the equilibrium constant for 2A ⇌ 2B at the same temperature?",
+        "hi": "एक आयतनमितीय फ्लास्क अंशांकन में यदि A ⇌ B का साम्य स्थिरांक K = 8 है, तो समान ताप पर 2A ⇌ 2B का साम्य स्थिरांक क्या होगा?"
+      },
+      "options": [
+        {
+          "en": "16",
+          "hi": "16"
+        },
+        {
+          "en": "64",
+          "hi": "64"
+        },
+        {
+          "en": "8",
+          "hi": "8"
+        },
+        {
+          "en": "68",
+          "hi": "68"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-equilibrium_Q218",
+      "difficulty": "Medium",
+      "topic": "Buffer Solutions",
+      "subtopic": "Henderson-Hasselbalch pH",
+      "question": {
+        "en": "An acidic buffer in a volumetric flask calibration has pKa = 4.7 and [Salt]/[Acid] = 1: 10. Calculate its pH.",
+        "hi": "एक आयतनमितीय फ्लास्क अंशांकन में एक अम्लीय बफर में pKa = 4.7 तथा [लवण]/[अम्ल] = 1: 10 है। इसका pH ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "3.7",
+          "hi": "3.7"
+        },
+        {
+          "en": "4.7",
+          "hi": "4.7"
+        },
+        {
+          "en": "2.7",
+          "hi": "2.7"
+        },
+        {
+          "en": "10.3",
+          "hi": "10.3"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-equilibrium_Q219",
+      "difficulty": "Medium",
+      "topic": "Solubility Product",
+      "subtopic": "AB₂ Salt Ksp",
+      "question": {
+        "en": "A sparingly soluble AB₂ salt in a volumetric flask calibration has molar solubility s = 10^(−3) M. Compute its Ksp.",
+        "hi": "एक आयतनमितीय फ्लास्क अंशांकन में अल्प-विलेय AB₂ लवण की मोलर विलेयता s = 10^(−3) M है। इसका विलेयता गुणनफल Ksp ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "1 × 10^(−9)",
+          "hi": "1 × 10^(−9)"
+        },
+        {
+          "en": "27 × 10^(−9)",
+          "hi": "27 × 10^(−9)"
+        },
+        {
+          "en": "4 × 10^(−9)",
+          "hi": "4 × 10^(−9)"
+        },
+        {
+          "en": "4 × 10^(−6)",
+          "hi": "4 × 10^(−6)"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-equilibrium_Q220",
+      "difficulty": "Hard",
+      "topic": "Weak Acids",
+      "subtopic": "Weak Acid pH Calculation",
+      "question": {
+        "en": "Determine the pH of a 10^(−6) M weak acid HA (pKa = 4) in a volumetric flask calibration, assuming α << 1.",
+        "hi": "एक आयतनमितीय फ्लास्क अंशांकन में α << 1 मानते हुए 10^(−6) M दुर्बल अम्ल HA (pKa = 4) का pH ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "4.0",
+          "hi": "4.0"
+        },
+        {
+          "en": "5.0",
+          "hi": "5.0"
+        },
+        {
+          "en": "6.0",
+          "hi": "6.0"
+        },
+        {
+          "en": "9.0",
+          "hi": "9.0"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-equilibrium_Q221",
+      "difficulty": "Easy",
+      "topic": "Reaction Quotient",
+      "subtopic": "Direction of Shift",
+      "question": {
+        "en": "At a given instant in a volumetric flask calibration, Q = 110 while K = 220. Which direction will the reaction proceed spontaneously?",
+        "hi": "एक आयतनमितीय फ्लास्क अंशांकन में किसी क्षण पर Q = 110 और K = 220 है। अभिक्रिया स्वतः किस दिशा में बढ़ेगी?"
+      },
+      "options": [
+        {
+          "en": "Reverse (toward reactants)",
+          "hi": "पश्च दिशा (अभिकारकों की ओर)"
+        },
+        {
+          "en": "Already at equilibrium",
+          "hi": "पहले से साम्यावस्था में"
+        },
+        {
+          "en": "Reaction stops completely",
+          "hi": "अभिक्रिया रुक जाती है"
+        },
+        {
+          "en": "Forward (toward products)",
+          "hi": "अग्र दिशा (उत्पादों की ओर)"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-equilibrium_Q222",
+      "difficulty": "Hard",
+      "topic": "Salt Hydrolysis",
+      "subtopic": "Anionic Hydrolysis pH",
+      "question": {
+        "en": "Find the pH of a 10^(−4) M aqueous NaA solution in a volumetric flask calibration if pKa(HA) = 4 at 298 K.",
+        "hi": "एक आयतनमितीय फ्लास्क अंशांकन में 298 K पर 10^(−4) M जलीय NaA विलयन का pH ज्ञात कीजिए यदि pKa(HA) = 4 है।"
+      },
+      "options": [
+        {
+          "en": "8.0",
+          "hi": "8.0"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "7.0",
+          "hi": "7.0"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-equilibrium_Q223",
+      "difficulty": "Easy",
+      "topic": "Conjugate Acid-Base",
+      "subtopic": "pKa-pKb Complement",
+      "question": {
+        "en": "At 298 K in a volumetric flask calibration, a weak acid HA has pKa = 9.2. What is the pKb of its conjugate base A⁻?",
+        "hi": "एक आयतनमितीय फ्लास्क अंशांकन में 298 K पर एक दुर्बल अम्ल HA का pKa = 9.2 है। इसके संयुग्मी क्षार A⁻ का pKb क्या होगा?"
+      },
+      "options": [
+        {
+          "en": "9.2",
+          "hi": "9.2"
+        },
+        {
+          "en": "5.8",
+          "hi": "5.8"
+        },
+        {
+          "en": "3.8",
+          "hi": "3.8"
+        },
+        {
+          "en": "4.8",
+          "hi": "4.8"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-equilibrium_Q224",
+      "difficulty": "Medium",
+      "topic": "Gas Dissociation",
+      "subtopic": "Total Equilibrium Moles",
+      "question": {
+        "en": "Starting with 1.0 mol of A(g) for A(g) ⇌ 2B(g) in a volumetric flask calibration, 30% dissociates at equilibrium. Find total gas moles.",
+        "hi": "एक आयतनमितीय फ्लास्क अंशांकन में A(g) ⇌ 2B(g) के लिए 1.0 mol A(g) से प्रारंभ होकर साम्य पर 30% वियोजित होता है। कुल गैस मोल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "0.7 mol",
+          "hi": "0.7 mol"
+        },
+        {
+          "en": "1.3 mol",
+          "hi": "1.3 mol"
+        },
+        {
+          "en": "2.0 mol",
+          "hi": "2.0 mol"
+        },
+        {
+          "en": "1.8 mol",
+          "hi": "1.8 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-equilibrium_Q225",
+      "difficulty": "Hard",
+      "topic": "Thermodynamic Equilibrium",
+      "subtopic": "Standard Gibbs Energy & K",
+      "question": {
+        "en": "At 298 K (2.303RT = 5.7 kJ/mol) in a volumetric flask calibration, a reaction has K = 10^1. Calculate ΔG°.",
+        "hi": "एक आयतनमितीय फ्लास्क अंशांकन में 298 K (2.303RT = 5.7 kJ/mol) पर किसी अभिक्रिया का K = 10^1 है। ΔG° ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "5.7 kJ/mol",
+          "hi": "5.7 kJ/mol"
+        },
+        {
+          "en": "-5.7 kJ/mol",
+          "hi": "-5.7 kJ/mol"
+        },
+        {
+          "en": "-11.4 kJ/mol",
+          "hi": "-11.4 kJ/mol"
+        },
+        {
+          "en": "-2.9 kJ/mol",
+          "hi": "-2.9 kJ/mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-equilibrium_Q226",
+      "difficulty": "Extreme",
+      "question": {
+        "en": "Olympiad-level: A solution is 0.1 M in H₂S (K_a1 = 10⁻⁷, K_a2 = 10⁻¹³) and 0.1 M in HCl. Calculate the equilibrium sulfide ion concentration [S²⁻].",
+        "hi": "ओलंपियाड स्तर: एक विलयन में H₂S (K_a1 = 10⁻⁷, K_a2 = 10⁻¹³) की सांद्रता 0.1 M और HCl की सांद्रता 0.1 M है। साम्यावस्था में सल्फाइड आयन सांद्रता [S²⁻] ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "1.0×10⁻²⁰ M",
+          "hi": "1.0×10⁻²⁰ M"
+        },
+        {
+          "en": "1.0×10⁻¹⁸ M",
+          "hi": "1.0×10⁻¹⁸ M"
+        },
+        {
+          "en": "1.0×10⁻¹³ M",
+          "hi": "1.0×10⁻¹³ M"
+        },
+        {
+          "en": "1.0×10⁻¹⁹ M",
+          "hi": "1.0×10⁻¹⁹ M"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-equilibrium_Q227",
+      "difficulty": "Extreme",
+      "question": {
+        "en": "Olympiad-level: Solid NH₄HS is placed in an evacuated flask containing 0.30 atm of NH₃(g) at a temperature where K_p = 0.0400 atm² for NH₄HS(s) ⇌ NH₃(g) + H₂S(g). Find the total equilibrium gas pressure.",
+        "hi": "ओलंपियाड स्तर: ठोस NH₄HS को ऐसे फ्लास्क में रखा जाता है जिसमें पहले से 0.30 atm NH₃(g) है। इस ताप पर NH₄HS(s) ⇌ NH₃(g) + H₂S(g) के लिए K_p = 0.0400 atm² है। साम्य पर कुल गैस दाब ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "0.2",
+          "hi": "0.2"
+        },
+        {
+          "en": "0.6",
+          "hi": "0.6"
+        },
+        {
+          "en": "0.4",
+          "hi": "0.4"
+        },
+        {
+          "en": "0.5 atm",
+          "hi": "0.5 atm"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-equilibrium_Q228",
+      "difficulty": "Medium",
+      "topic": "Chemical Equilibrium",
+      "subtopic": "Kp and Kc Relation",
+      "question": {
+        "en": "For a gas reaction with Δn_g = +1 and Kc = 9 during a kinetic rate measurement, find Kp assuming RT = 25 L·atm/mol.",
+        "hi": "एक बलगतिकी दर मापन के दौरान Δn_g = +1 और Kc = 9 वाली गैसीय अभिक्रिया हेतु RT = 25 L·atm/mol मानकर Kp ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "225",
+          "hi": "225"
+        },
+        {
+          "en": "5625",
+          "hi": "5625"
+        },
+        {
+          "en": "9",
+          "hi": "9"
+        },
+        {
+          "en": "450",
+          "hi": "450"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-equilibrium_Q229",
+      "difficulty": "Easy",
+      "topic": "Equilibrium Constant",
+      "subtopic": "Half-Stoichiometry Scaling",
+      "question": {
+        "en": "If 2X ⇌ 2Y has K = 4 during a kinetic rate measurement, find the equilibrium constant for X ⇌ Y at the same temperature.",
+        "hi": "एक बलगतिकी दर मापन के दौरान यदि 2X ⇌ 2Y का साम्य स्थिरांक K = 4 है, तो समान ताप पर X ⇌ Y का साम्य स्थिरांक ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-equilibrium_Q230",
+      "difficulty": "Medium",
+      "topic": "Buffer Solutions",
+      "subtopic": "Henderson-Hasselbalch pH",
+      "question": {
+        "en": "An acidic buffer during a kinetic rate measurement has pKa = 5.7 and [Salt]/[Acid] = 1: 10. Calculate its pH.",
+        "hi": "एक बलगतिकी दर मापन के दौरान एक अम्लीय बफर में pKa = 5.7 तथा [लवण]/[अम्ल] = 1: 10 है। इसका pH ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "5.7",
+          "hi": "5.7"
+        },
+        {
+          "en": "3.7",
+          "hi": "3.7"
+        },
+        {
+          "en": "9.3",
+          "hi": "9.3"
+        },
+        {
+          "en": "4.7",
+          "hi": "4.7"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-equilibrium_Q231",
+      "difficulty": "Medium",
+      "topic": "Solubility Product",
+      "subtopic": "AB₂ Salt Ksp",
+      "question": {
+        "en": "A sparingly soluble AB₂ salt during a kinetic rate measurement has molar solubility s = 10^(−4) M. Compute its Ksp.",
+        "hi": "एक बलगतिकी दर मापन के दौरान अल्प-विलेय AB₂ लवण की मोलर विलेयता s = 10^(−4) M है। इसका विलेयता गुणनफल Ksp ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "1 × 10^(−12)",
+          "hi": "1 × 10^(−12)"
+        },
+        {
+          "en": "27 × 10^(−12)",
+          "hi": "27 × 10^(−12)"
+        },
+        {
+          "en": "4 × 10^(−8)",
+          "hi": "4 × 10^(−8)"
+        },
+        {
+          "en": "4 × 10^(−12)",
+          "hi": "4 × 10^(−12)"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-equilibrium_Q232",
+      "difficulty": "Hard",
+      "topic": "Weak Acids",
+      "subtopic": "Weak Acid pH Calculation",
+      "question": {
+        "en": "Determine the pH of a 10^(−6) M weak acid HA (pKa = 5) during a kinetic rate measurement, assuming α << 1.",
+        "hi": "एक बलगतिकी दर मापन के दौरान α << 1 मानते हुए 10^(−6) M दुर्बल अम्ल HA (pKa = 5) का pH ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "5.5",
+          "hi": "5.5"
+        },
+        {
+          "en": "5.0",
+          "hi": "5.0"
+        },
+        {
+          "en": "6.5",
+          "hi": "6.5"
+        },
+        {
+          "en": "8.5",
+          "hi": "8.5"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-equilibrium_Q233",
+      "difficulty": "Easy",
+      "topic": "Reaction Quotient",
+      "subtopic": "Direction of Shift",
+      "question": {
+        "en": "At a given instant during a kinetic rate measurement, Q = 115 while K = 57. Which direction will the reaction proceed spontaneously?",
+        "hi": "एक बलगतिकी दर मापन के दौरान किसी क्षण पर Q = 115 और K = 57 है। अभिक्रिया स्वतः किस दिशा में बढ़ेगी?"
+      },
+      "options": [
+        {
+          "en": "Forward (toward products)",
+          "hi": "अग्र दिशा (उत्पादों की ओर)"
+        },
+        {
+          "en": "Reverse (toward reactants)",
+          "hi": "पश्च दिशा (अभिकारकों की ओर)"
+        },
+        {
+          "en": "Already at equilibrium",
+          "hi": "पहले से साम्यावस्था में"
+        },
+        {
+          "en": "Reaction stops completely",
+          "hi": "अभिक्रिया रुक जाती है"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-equilibrium_Q234",
+      "difficulty": "Hard",
+      "topic": "Salt Hydrolysis",
+      "subtopic": "Anionic Hydrolysis pH",
+      "question": {
+        "en": "Find the pH of a 10^(−4) M aqueous NaA solution during a kinetic rate measurement if pKa(HA) = 5 at 298 K.",
+        "hi": "एक बलगतिकी दर मापन के दौरान 298 K पर 10^(−4) M जलीय NaA विलयन का pH ज्ञात कीजिए यदि pKa(HA) = 5 है।"
+      },
+      "options": [
+        {
+          "en": "6.5",
+          "hi": "6.5"
+        },
+        {
+          "en": "8.5",
+          "hi": "8.5"
+        },
+        {
+          "en": "7.5",
+          "hi": "7.5"
+        },
+        {
+          "en": "7.0",
+          "hi": "7.0"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-equilibrium_Q235",
+      "difficulty": "Easy",
+      "topic": "Conjugate Acid-Base",
+      "subtopic": "pKa-pKb Complement",
+      "question": {
+        "en": "At 298 K during a kinetic rate measurement, a weak acid HA has pKa = 3.2. What is the pKb of its conjugate base A⁻?",
+        "hi": "एक बलगतिकी दर मापन के दौरान 298 K पर एक दुर्बल अम्ल HA का pKa = 3.2 है। इसके संयुग्मी क्षार A⁻ का pKb क्या होगा?"
+      },
+      "options": [
+        {
+          "en": "3.2",
+          "hi": "3.2"
+        },
+        {
+          "en": "11.8",
+          "hi": "11.8"
+        },
+        {
+          "en": "9.8",
+          "hi": "9.8"
+        },
+        {
+          "en": "10.8",
+          "hi": "10.8"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-equilibrium_Q236",
+      "difficulty": "Medium",
+      "topic": "Gas Dissociation",
+      "subtopic": "Total Equilibrium Moles",
+      "question": {
+        "en": "Starting with 1.0 mol of A(g) for A(g) ⇌ 2B(g) during a kinetic rate measurement, 40% dissociates at equilibrium. Find total gas moles.",
+        "hi": "एक बलगतिकी दर मापन के दौरान A(g) ⇌ 2B(g) के लिए 1.0 mol A(g) से प्रारंभ होकर साम्य पर 40% वियोजित होता है। कुल गैस मोल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "0.6 mol",
+          "hi": "0.6 mol"
+        },
+        {
+          "en": "1.4 mol",
+          "hi": "1.4 mol"
+        },
+        {
+          "en": "2.0 mol",
+          "hi": "2.0 mol"
+        },
+        {
+          "en": "1.9 mol",
+          "hi": "1.9 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-equilibrium_Q237",
+      "difficulty": "Hard",
+      "topic": "Thermodynamic Equilibrium",
+      "subtopic": "Standard Gibbs Energy & K",
+      "question": {
+        "en": "At 298 K (2.303RT = 5.7 kJ/mol) during a kinetic rate measurement, a reaction has K = 10^2. Calculate ΔG°.",
+        "hi": "एक बलगतिकी दर मापन के दौरान 298 K (2.303RT = 5.7 kJ/mol) पर किसी अभिक्रिया का K = 10^2 है। ΔG° ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "-11.4 kJ/mol",
+          "hi": "-11.4 kJ/mol"
+        },
+        {
+          "en": "11.4 kJ/mol",
+          "hi": "11.4 kJ/mol"
+        },
+        {
+          "en": "-22.8 kJ/mol",
+          "hi": "-22.8 kJ/mol"
+        },
+        {
+          "en": "-5.7 kJ/mol",
+          "hi": "-5.7 kJ/mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-equilibrium_Q238",
+      "difficulty": "Medium",
+      "topic": "Chemical Equilibrium",
+      "subtopic": "Kp and Kc Relation",
+      "question": {
+        "en": "For a gas reaction with Δn_g = +2 and Kc = 9 under standard 298 K conditions, find Kp assuming RT = 25 L·atm/mol.",
+        "hi": "मानक 298 K परिस्थितियों में Δn_g = +2 और Kc = 9 वाली गैसीय अभिक्रिया हेतु RT = 25 L·atm/mol मानकर Kp ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "225",
+          "hi": "225"
+        },
+        {
+          "en": "140625",
+          "hi": "140625"
+        },
+        {
+          "en": "5625",
+          "hi": "5625"
+        },
+        {
+          "en": "9",
+          "hi": "9"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-equilibrium_Q239",
+      "difficulty": "Easy",
+      "topic": "Equilibrium Constant",
+      "subtopic": "Stoichiometric Scaling",
+      "question": {
+        "en": "If A ⇌ B has K = 12 under standard 298 K conditions, what is the equilibrium constant for 2A ⇌ 2B at the same temperature?",
+        "hi": "मानक 298 K परिस्थितियों में यदि A ⇌ B का साम्य स्थिरांक K = 12 है, तो समान ताप पर 2A ⇌ 2B का साम्य स्थिरांक क्या होगा?"
+      },
+      "options": [
+        {
+          "en": "24",
+          "hi": "24"
+        },
+        {
+          "en": "12",
+          "hi": "12"
+        },
+        {
+          "en": "148",
+          "hi": "148"
+        },
+        {
+          "en": "144",
+          "hi": "144"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-equilibrium_Q240",
+      "difficulty": "Medium",
+      "topic": "Buffer Solutions",
+      "subtopic": "Henderson-Hasselbalch pH",
+      "question": {
+        "en": "An acidic buffer under standard 298 K conditions has pKa = 6.7 and [Salt]/[Acid] = 1: 10. Calculate its pH.",
+        "hi": "मानक 298 K परिस्थितियों में एक अम्लीय बफर में pKa = 6.7 तथा [लवण]/[अम्ल] = 1: 10 है। इसका pH ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "5.7",
+          "hi": "5.7"
+        },
+        {
+          "en": "6.7",
+          "hi": "6.7"
+        },
+        {
+          "en": "4.7",
+          "hi": "4.7"
+        },
+        {
+          "en": "8.3",
+          "hi": "8.3"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-equilibrium_Q241",
+      "difficulty": "Medium",
+      "topic": "Solubility Product",
+      "subtopic": "AB₂ Salt Ksp",
+      "question": {
+        "en": "A sparingly soluble AB₂ salt under standard 298 K conditions has molar solubility s = 10^(−5) M. Compute its Ksp.",
+        "hi": "मानक 298 K परिस्थितियों में अल्प-विलेय AB₂ लवण की मोलर विलेयता s = 10^(−5) M है। इसका विलेयता गुणनफल Ksp ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "1 × 10^(−15)",
+          "hi": "1 × 10^(−15)"
+        },
+        {
+          "en": "27 × 10^(−15)",
+          "hi": "27 × 10^(−15)"
+        },
+        {
+          "en": "4 × 10^(−10)",
+          "hi": "4 × 10^(−10)"
+        },
+        {
+          "en": "4 × 10^(−15)",
+          "hi": "4 × 10^(−15)"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-equilibrium_Q242",
+      "difficulty": "Hard",
+      "topic": "Weak Acids",
+      "subtopic": "Weak Acid pH Calculation",
+      "question": {
+        "en": "Determine the pH of a 10^(−6) M weak acid HA (pKa = 6) under standard 298 K conditions, assuming α << 1.",
+        "hi": "मानक 298 K परिस्थितियों में α << 1 मानते हुए 10^(−6) M दुर्बल अम्ल HA (pKa = 6) का pH ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "7.0",
+          "hi": "7.0"
+        },
+        {
+          "en": "6.0",
+          "hi": "6.0"
+        },
+        {
+          "en": "8.0",
+          "hi": "8.0"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-equilibrium_Q243",
+      "difficulty": "Easy",
+      "topic": "Reaction Quotient",
+      "subtopic": "Direction of Shift",
+      "question": {
+        "en": "At a given instant under standard 298 K conditions, Q = 120 while K = 240. Which direction will the reaction proceed spontaneously?",
+        "hi": "मानक 298 K परिस्थितियों में किसी क्षण पर Q = 120 और K = 240 है। अभिक्रिया स्वतः किस दिशा में बढ़ेगी?"
+      },
+      "options": [
+        {
+          "en": "Forward (toward products)",
+          "hi": "अग्र दिशा (उत्पादों की ओर)"
+        },
+        {
+          "en": "Reverse (toward reactants)",
+          "hi": "पश्च दिशा (अभिकारकों की ओर)"
+        },
+        {
+          "en": "Already at equilibrium",
+          "hi": "पहले से साम्यावस्था में"
+        },
+        {
+          "en": "Reaction stops completely",
+          "hi": "अभिक्रिया रुक जाती है"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-equilibrium_Q244",
+      "difficulty": "Hard",
+      "topic": "Salt Hydrolysis",
+      "subtopic": "Anionic Hydrolysis pH",
+      "question": {
+        "en": "Find the pH of a 10^(−4) M aqueous NaA solution under standard 298 K conditions if pKa(HA) = 6 at 298 K.",
+        "hi": "मानक 298 K परिस्थितियों में 298 K पर 10^(−4) M जलीय NaA विलयन का pH ज्ञात कीजिए यदि pKa(HA) = 6 है।"
+      },
+      "options": [
+        {
+          "en": "6.0",
+          "hi": "6.0"
+        },
+        {
+          "en": "8.0",
+          "hi": "8.0"
+        },
+        {
+          "en": "9.0",
+          "hi": "9.0"
+        },
+        {
+          "en": "7.0",
+          "hi": "7.0"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-equilibrium_Q245",
+      "difficulty": "Medium",
+      "topic": "Gas Dissociation",
+      "subtopic": "Total Equilibrium Moles",
+      "question": {
+        "en": "Starting with 1.0 mol of A(g) for A(g) ⇌ 2B(g) under standard 298 K conditions, 50% dissociates at equilibrium. Find total gas moles.",
+        "hi": "मानक 298 K परिस्थितियों में A(g) ⇌ 2B(g) के लिए 1.0 mol A(g) से प्रारंभ होकर साम्य पर 50% वियोजित होता है। कुल गैस मोल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "1.5 mol",
+          "hi": "1.5 mol"
+        },
+        {
+          "en": "0.5 mol",
+          "hi": "0.5 mol"
+        },
+        {
+          "en": "2.0 mol",
+          "hi": "2.0 mol"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-equilibrium_Q246",
+      "difficulty": "Hard",
+      "topic": "Thermodynamic Equilibrium",
+      "subtopic": "Standard Gibbs Energy & K",
+      "question": {
+        "en": "At 298 K (2.303RT = 5.7 kJ/mol) under standard 298 K conditions, a reaction has K = 10^3. Calculate ΔG°.",
+        "hi": "मानक 298 K परिस्थितियों में 298 K (2.303RT = 5.7 kJ/mol) पर किसी अभिक्रिया का K = 10^3 है। ΔG° ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "17.1 kJ/mol",
+          "hi": "17.1 kJ/mol"
+        },
+        {
+          "en": "-17.1 kJ/mol",
+          "hi": "-17.1 kJ/mol"
+        },
+        {
+          "en": "-34.2 kJ/mol",
+          "hi": "-34.2 kJ/mol"
+        },
+        {
+          "en": "-8.6 kJ/mol",
+          "hi": "-8.6 kJ/mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-equilibrium_Q247",
+      "difficulty": "Medium",
+      "topic": "Chemical Equilibrium",
+      "subtopic": "Kp and Kc Relation",
+      "question": {
+        "en": "For a gas reaction with Δn_g = +3 and Kc = 9 in a coordination complex study, find Kp assuming RT = 25 L·atm/mol.",
+        "hi": "एक उपसहसंयोजन संकुल अध्ययन में Δn_g = +3 और Kc = 9 वाली गैसीय अभिक्रिया हेतु RT = 25 L·atm/mol मानकर Kp ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "225",
+          "hi": "225"
+        },
+        {
+          "en": "140625",
+          "hi": "140625"
+        },
+        {
+          "en": "3515625",
+          "hi": "3515625"
+        },
+        {
+          "en": "9",
+          "hi": "9"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-equilibrium_Q248",
+      "difficulty": "Easy",
+      "topic": "Equilibrium Constant",
+      "subtopic": "Half-Stoichiometry Scaling",
+      "question": {
+        "en": "If 2X ⇌ 2Y has K = 9 in a coordination complex study, find the equilibrium constant for X ⇌ Y at the same temperature.",
+        "hi": "एक उपसहसंयोजन संकुल अध्ययन में यदि 2X ⇌ 2Y का साम्य स्थिरांक K = 9 है, तो समान ताप पर X ⇌ Y का साम्य स्थिरांक ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "9",
+          "hi": "9"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-equilibrium_Q249",
+      "difficulty": "Medium",
+      "topic": "Buffer Solutions",
+      "subtopic": "Henderson-Hasselbalch pH",
+      "question": {
+        "en": "An acidic buffer in a coordination complex study has pKa = 7.7 and [Salt]/[Acid] = 1: 10. Calculate its pH.",
+        "hi": "एक उपसहसंयोजन संकुल अध्ययन में एक अम्लीय बफर में pKa = 7.7 तथा [लवण]/[अम्ल] = 1: 10 है। इसका pH ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "6.7",
+          "hi": "6.7"
+        },
+        {
+          "en": "7.7",
+          "hi": "7.7"
+        },
+        {
+          "en": "5.7",
+          "hi": "5.7"
+        },
+        {
+          "en": "7.3",
+          "hi": "7.3"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-equilibrium_Q250",
+      "difficulty": "Medium",
+      "topic": "Solubility Product",
+      "subtopic": "AB₂ Salt Ksp",
+      "question": {
+        "en": "A sparingly soluble AB₂ salt in a coordination complex study has molar solubility s = 10^(−6) M. Compute its Ksp.",
+        "hi": "एक उपसहसंयोजन संकुल अध्ययन में अल्प-विलेय AB₂ लवण की मोलर विलेयता s = 10^(−6) M है। इसका विलेयता गुणनफल Ksp ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "1 × 10^(−18)",
+          "hi": "1 × 10^(−18)"
+        },
+        {
+          "en": "27 × 10^(−18)",
+          "hi": "27 × 10^(−18)"
+        },
+        {
+          "en": "4 × 10^(−12)",
+          "hi": "4 × 10^(−12)"
+        },
+        {
+          "en": "4 × 10^(−18)",
+          "hi": "4 × 10^(−18)"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-equilibrium_Q251",
+      "difficulty": "Hard",
+      "topic": "Weak Acids",
+      "subtopic": "Weak Acid pH Calculation",
+      "question": {
+        "en": "Determine the pH of a 10^(−6) M weak acid HA (pKa = 7) in a coordination complex study, assuming α << 1.",
+        "hi": "एक उपसहसंयोजन संकुल अध्ययन में α << 1 मानते हुए 10^(−6) M दुर्बल अम्ल HA (pKa = 7) का pH ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "7.0",
+          "hi": "7.0"
+        },
+        {
+          "en": "6.5",
+          "hi": "6.5"
+        },
+        {
+          "en": "7.5",
+          "hi": "7.5"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-equilibrium_Q252",
+      "difficulty": "Easy",
+      "topic": "Reaction Quotient",
+      "subtopic": "Direction of Shift",
+      "question": {
+        "en": "At a given instant in a coordination complex study, Q = 125 while K = 62. Which direction will the reaction proceed spontaneously?",
+        "hi": "एक उपसहसंयोजन संकुल अध्ययन में किसी क्षण पर Q = 125 और K = 62 है। अभिक्रिया स्वतः किस दिशा में बढ़ेगी?"
+      },
+      "options": [
+        {
+          "en": "Reverse (toward reactants)",
+          "hi": "पश्च दिशा (अभिकारकों की ओर)"
+        },
+        {
+          "en": "Forward (toward products)",
+          "hi": "अग्र दिशा (उत्पादों की ओर)"
+        },
+        {
+          "en": "Already at equilibrium",
+          "hi": "पहले से साम्यावस्था में"
+        },
+        {
+          "en": "Reaction stops completely",
+          "hi": "अभिक्रिया रुक जाती है"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-equilibrium_Q253",
+      "difficulty": "Hard",
+      "topic": "Salt Hydrolysis",
+      "subtopic": "Anionic Hydrolysis pH",
+      "question": {
+        "en": "Find the pH of a 10^(−4) M aqueous NaA solution in a coordination complex study if pKa(HA) = 7 at 298 K.",
+        "hi": "एक उपसहसंयोजन संकुल अध्ययन में 298 K पर 10^(−4) M जलीय NaA विलयन का pH ज्ञात कीजिए यदि pKa(HA) = 7 है।"
+      },
+      "options": [
+        {
+          "en": "5.5",
+          "hi": "5.5"
+        },
+        {
+          "en": "8.5",
+          "hi": "8.5"
+        },
+        {
+          "en": "9.5",
+          "hi": "9.5"
+        },
+        {
+          "en": "7.0",
+          "hi": "7.0"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-equilibrium_Q254",
+      "difficulty": "Easy",
+      "topic": "Conjugate Acid-Base",
+      "subtopic": "pKa-pKb Complement",
+      "question": {
+        "en": "At 298 K in a coordination complex study, a weak acid HA has pKa = 5.2. What is the pKb of its conjugate base A⁻?",
+        "hi": "एक उपसहसंयोजन संकुल अध्ययन में 298 K पर एक दुर्बल अम्ल HA का pKa = 5.2 है। इसके संयुग्मी क्षार A⁻ का pKb क्या होगा?"
+      },
+      "options": [
+        {
+          "en": "5.2",
+          "hi": "5.2"
+        },
+        {
+          "en": "9.8",
+          "hi": "9.8"
+        },
+        {
+          "en": "8.8",
+          "hi": "8.8"
+        },
+        {
+          "en": "7.8",
+          "hi": "7.8"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-equilibrium_Q255",
+      "difficulty": "Medium",
+      "topic": "Gas Dissociation",
+      "subtopic": "Total Equilibrium Moles",
+      "question": {
+        "en": "Starting with 1.0 mol of A(g) for A(g) ⇌ 2B(g) in a coordination complex study, 60% dissociates at equilibrium. Find total gas moles.",
+        "hi": "एक उपसहसंयोजन संकुल अध्ययन में A(g) ⇌ 2B(g) के लिए 1.0 mol A(g) से प्रारंभ होकर साम्य पर 60% वियोजित होता है। कुल गैस मोल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "1.6 mol",
+          "hi": "1.6 mol"
+        },
+        {
+          "en": "0.4 mol",
+          "hi": "0.4 mol"
+        },
+        {
+          "en": "2.0 mol",
+          "hi": "2.0 mol"
+        },
+        {
+          "en": "2.1 mol",
+          "hi": "2.1 mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-equilibrium_Q256",
+      "difficulty": "Hard",
+      "topic": "Thermodynamic Equilibrium",
+      "subtopic": "Standard Gibbs Energy & K",
+      "question": {
+        "en": "At 298 K (2.303RT = 5.7 kJ/mol) in a coordination complex study, a reaction has K = 10^4. Calculate ΔG°.",
+        "hi": "एक उपसहसंयोजन संकुल अध्ययन में 298 K (2.303RT = 5.7 kJ/mol) पर किसी अभिक्रिया का K = 10^4 है। ΔG° ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "-22.8 kJ/mol",
+          "hi": "-22.8 kJ/mol"
+        },
+        {
+          "en": "22.8 kJ/mol",
+          "hi": "22.8 kJ/mol"
+        },
+        {
+          "en": "-45.6 kJ/mol",
+          "hi": "-45.6 kJ/mol"
+        },
+        {
+          "en": "-11.4 kJ/mol",
+          "hi": "-11.4 kJ/mol"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-equilibrium_Q257",
+      "difficulty": "Medium",
+      "topic": "Strong Electrolyte Mixtures",
+      "subtopic": "Equal-Volume Acid Mixing",
+      "question": {
+        "en": "Equal volumes of 0.1 M HCl and 0.3 M HNO₃ are mixed in a standard analytical lab trial. Find the resulting [H⁺].",
+        "hi": "एक मानक विश्लेषणात्मक प्रयोग में 0.1 M HCl और 0.3 M HNO₃ के समान आयतन मिलाने पर परिणामी [H⁺] ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "0.40 M",
+          "hi": "0.40 M"
+        },
+        {
+          "en": "0.10 M",
+          "hi": "0.10 M"
+        },
+        {
+          "en": "0.20 M",
+          "hi": "0.20 M"
+        },
+        {
+          "en": "0.30 M",
+          "hi": "0.30 M"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-equilibrium_Q258",
+      "difficulty": "Pro Max",
+      "topic": "Common Ion Effect",
+      "subtopic": "Suppressed Molar Solubility",
+      "question": {
+        "en": "Taking Ksp(AgCl) = 10⁻¹⁰ in a standard analytical lab trial, find the molar solubility of AgCl in 10^(−1) M NaCl.",
+        "hi": "एक मानक विश्लेषणात्मक प्रयोग में Ksp(AgCl) = 10⁻¹⁰ लेकर 10^(−1) M NaCl विलयन में AgCl की मोलर विलेयता ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "10^(−5) M",
+          "hi": "10^(−5) M"
+        },
+        {
+          "en": "10^(−9) M",
+          "hi": "10^(−9) M"
+        },
+        {
+          "en": "10^(−11) M",
+          "hi": "10^(−11) M"
+        },
+        {
+          "en": "10^(−10) M",
+          "hi": "10^(−10) M"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-equilibrium_Q259",
+      "difficulty": "Medium",
+      "topic": "Strong Electrolyte Mixtures",
+      "subtopic": "Equal-Volume Acid Mixing",
+      "question": {
+        "en": "Equal volumes of 0.2 M HCl and 0.3 M HNO₃ are mixed during a quantitative titration study. Find the resulting [H⁺].",
+        "hi": "एक मात्रात्मक अनुमापन अध्ययन के दौरान 0.2 M HCl और 0.3 M HNO₃ के समान आयतन मिलाने पर परिणामी [H⁺] ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "0.50 M",
+          "hi": "0.50 M"
+        },
+        {
+          "en": "0.12 M",
+          "hi": "0.12 M"
+        },
+        {
+          "en": "0.35 M",
+          "hi": "0.35 M"
+        },
+        {
+          "en": "0.25 M",
+          "hi": "0.25 M"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-equilibrium_Q260",
+      "difficulty": "Pro Max",
+      "topic": "Common Ion Effect",
+      "subtopic": "Suppressed Molar Solubility",
+      "question": {
+        "en": "Taking Ksp(AgCl) = 10⁻¹⁰ during a quantitative titration study, find the molar solubility of AgCl in 10^(−2) M NaCl.",
+        "hi": "एक मात्रात्मक अनुमापन अध्ययन के दौरान Ksp(AgCl) = 10⁻¹⁰ लेकर 10^(−2) M NaCl विलयन में AgCl की मोलर विलेयता ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "10^(−8) M",
+          "hi": "10^(−8) M"
+        },
+        {
+          "en": "10^(−5) M",
+          "hi": "10^(−5) M"
+        },
+        {
+          "en": "10^(−12) M",
+          "hi": "10^(−12) M"
+        },
+        {
+          "en": "10^(−10) M",
+          "hi": "10^(−10) M"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-equilibrium_Q261",
+      "difficulty": "Medium",
+      "topic": "Strong Electrolyte Mixtures",
+      "subtopic": "Equal-Volume Acid Mixing",
+      "question": {
+        "en": "Equal volumes of 0.3 M HCl and 0.3 M HNO₃ are mixed in an aqueous reaction vessel. Find the resulting [H⁺].",
+        "hi": "एक जलीय अभिक्रिया पात्र में 0.3 M HCl और 0.3 M HNO₃ के समान आयतन मिलाने पर परिणामी [H⁺] ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "0.60 M",
+          "hi": "0.60 M"
+        },
+        {
+          "en": "0.15 M",
+          "hi": "0.15 M"
+        },
+        {
+          "en": "0.40 M",
+          "hi": "0.40 M"
+        },
+        {
+          "en": "0.30 M",
+          "hi": "0.30 M"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-equilibrium_Q262",
+      "difficulty": "Pro Max",
+      "topic": "Common Ion Effect",
+      "subtopic": "Suppressed Molar Solubility",
+      "question": {
+        "en": "Taking Ksp(AgCl) = 10⁻¹⁰ in an aqueous reaction vessel, find the molar solubility of AgCl in 10^(−3) M NaCl.",
+        "hi": "एक जलीय अभिक्रिया पात्र में Ksp(AgCl) = 10⁻¹⁰ लेकर 10^(−3) M NaCl विलयन में AgCl की मोलर विलेयता ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "10^(−5) M",
+          "hi": "10^(−5) M"
+        },
+        {
+          "en": "10^(−13) M",
+          "hi": "10^(−13) M"
+        },
+        {
+          "en": "10^(−7) M",
+          "hi": "10^(−7) M"
+        },
+        {
+          "en": "10^(−10) M",
+          "hi": "10^(−10) M"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-equilibrium_Q263",
+      "difficulty": "Medium",
+      "topic": "Strong Electrolyte Mixtures",
+      "subtopic": "Equal-Volume Acid Mixing",
+      "question": {
+        "en": "Equal volumes of 0.4 M HCl and 0.3 M HNO₃ are mixed under controlled isothermal conditions. Find the resulting [H⁺].",
+        "hi": "नियंत्रित समतापीय परिस्थितियों में 0.4 M HCl और 0.3 M HNO₃ के समान आयतन मिलाने पर परिणामी [H⁺] ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "0.35 M",
+          "hi": "0.35 M"
+        },
+        {
+          "en": "0.70 M",
+          "hi": "0.70 M"
+        },
+        {
+          "en": "0.17 M",
+          "hi": "0.17 M"
+        },
+        {
+          "en": "0.45 M",
+          "hi": "0.45 M"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-equilibrium_Q264",
+      "difficulty": "Pro Max",
+      "topic": "Common Ion Effect",
+      "subtopic": "Suppressed Molar Solubility",
+      "question": {
+        "en": "Taking Ksp(AgCl) = 10⁻¹⁰ under controlled isothermal conditions, find the molar solubility of AgCl in 10^(−4) M NaCl.",
+        "hi": "नियंत्रित समतापीय परिस्थितियों में Ksp(AgCl) = 10⁻¹⁰ लेकर 10^(−4) M NaCl विलयन में AgCl की मोलर विलेयता ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "10^(−6) M",
+          "hi": "10^(−6) M"
+        },
+        {
+          "en": "10^(−5) M",
+          "hi": "10^(−5) M"
+        },
+        {
+          "en": "10^(−14) M",
+          "hi": "10^(−14) M"
+        },
+        {
+          "en": "10^(−10) M",
+          "hi": "10^(−10) M"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-equilibrium_Q265",
+      "difficulty": "Medium",
+      "topic": "Strong Electrolyte Mixtures",
+      "subtopic": "Equal-Volume Acid Mixing",
+      "question": {
+        "en": "Equal volumes of 0.1 M HCl and 0.4 M HNO₃ are mixed within a sealed equilibrium flask. Find the resulting [H⁺].",
+        "hi": "एक बंद साम्यावस्था फ्लास्क के भीतर 0.1 M HCl और 0.4 M HNO₃ के समान आयतन मिलाने पर परिणामी [H⁺] ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "0.50 M",
+          "hi": "0.50 M"
+        },
+        {
+          "en": "0.25 M",
+          "hi": "0.25 M"
+        },
+        {
+          "en": "0.12 M",
+          "hi": "0.12 M"
+        },
+        {
+          "en": "0.35 M",
+          "hi": "0.35 M"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-equilibrium_Q266",
+      "difficulty": "Pro Max",
+      "topic": "Common Ion Effect",
+      "subtopic": "Suppressed Molar Solubility",
+      "question": {
+        "en": "Taking Ksp(AgCl) = 10⁻¹⁰ within a sealed equilibrium flask, find the molar solubility of AgCl in 10^(−5) M NaCl.",
+        "hi": "एक बंद साम्यावस्था फ्लास्क के भीतर Ksp(AgCl) = 10⁻¹⁰ लेकर 10^(−5) M NaCl विलयन में AgCl की मोलर विलेयता ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "10^(−15) M",
+          "hi": "10^(−15) M"
+        },
+        {
+          "en": "10^(−10) M",
+          "hi": "10^(−10) M"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        },
+        {
+          "en": "10^(−5) M",
+          "hi": "10^(−5) M"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-equilibrium_Q267",
+      "difficulty": "Medium",
+      "topic": "Strong Electrolyte Mixtures",
+      "subtopic": "Equal-Volume Acid Mixing",
+      "question": {
+        "en": "Equal volumes of 0.2 M HCl and 0.4 M HNO₃ are mixed during a spectroscopy verification run. Find the resulting [H⁺].",
+        "hi": "एक स्पेक्ट्रोस्कोपी सत्यापन परीक्षण के दौरान 0.2 M HCl और 0.4 M HNO₃ के समान आयतन मिलाने पर परिणामी [H⁺] ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "0.30 M",
+          "hi": "0.30 M"
+        },
+        {
+          "en": "0.60 M",
+          "hi": "0.60 M"
+        },
+        {
+          "en": "0.15 M",
+          "hi": "0.15 M"
+        },
+        {
+          "en": "0.40 M",
+          "hi": "0.40 M"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-equilibrium_Q268",
+      "difficulty": "Pro Max",
+      "topic": "Common Ion Effect",
+      "subtopic": "Suppressed Molar Solubility",
+      "question": {
+        "en": "Taking Ksp(AgCl) = 10⁻¹⁰ during a spectroscopy verification run, find the molar solubility of AgCl in 10^(−1) M NaCl.",
+        "hi": "एक स्पेक्ट्रोस्कोपी सत्यापन परीक्षण के दौरान Ksp(AgCl) = 10⁻¹⁰ लेकर 10^(−1) M NaCl विलयन में AgCl की मोलर विलेयता ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "10^(−5) M",
+          "hi": "10^(−5) M"
+        },
+        {
+          "en": "10^(−11) M",
+          "hi": "10^(−11) M"
+        },
+        {
+          "en": "10^(−10) M",
+          "hi": "10^(−10) M"
+        },
+        {
+          "en": "10^(−9) M",
+          "hi": "10^(−9) M"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-equilibrium_Q269",
+      "difficulty": "Medium",
+      "topic": "Strong Electrolyte Mixtures",
+      "subtopic": "Equal-Volume Acid Mixing",
+      "question": {
+        "en": "Equal volumes of 0.3 M HCl and 0.4 M HNO₃ are mixed in a dilute solution preparation. Find the resulting [H⁺].",
+        "hi": "एक तनु विलयन निर्माण में 0.3 M HCl और 0.4 M HNO₃ के समान आयतन मिलाने पर परिणामी [H⁺] ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "0.70 M",
+          "hi": "0.70 M"
+        },
+        {
+          "en": "0.17 M",
+          "hi": "0.17 M"
+        },
+        {
+          "en": "0.45 M",
+          "hi": "0.45 M"
+        },
+        {
+          "en": "0.35 M",
+          "hi": "0.35 M"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-equilibrium_Q270",
+      "difficulty": "Pro Max",
+      "topic": "Common Ion Effect",
+      "subtopic": "Suppressed Molar Solubility",
+      "question": {
+        "en": "Taking Ksp(AgCl) = 10⁻¹⁰ in a dilute solution preparation, find the molar solubility of AgCl in 10^(−2) M NaCl.",
+        "hi": "एक तनु विलयन निर्माण में Ksp(AgCl) = 10⁻¹⁰ लेकर 10^(−2) M NaCl विलयन में AgCl की मोलर विलेयता ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "10^(−5) M",
+          "hi": "10^(−5) M"
+        },
+        {
+          "en": "10^(−12) M",
+          "hi": "10^(−12) M"
+        },
+        {
+          "en": "10^(−8) M",
+          "hi": "10^(−8) M"
+        },
+        {
+          "en": "10^(−10) M",
+          "hi": "10^(−10) M"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-equilibrium_Q271",
+      "difficulty": "Medium",
+      "topic": "Strong Electrolyte Mixtures",
+      "subtopic": "Equal-Volume Acid Mixing",
+      "question": {
+        "en": "Equal volumes of 0.4 M HCl and 0.4 M HNO₃ are mixed for a reference stoichiometric sample. Find the resulting [H⁺].",
+        "hi": "एक संदर्भ रससमीकरणमितीय नमूने के लिए 0.4 M HCl और 0.4 M HNO₃ के समान आयतन मिलाने पर परिणामी [H⁺] ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "0.80 M",
+          "hi": "0.80 M"
+        },
+        {
+          "en": "0.20 M",
+          "hi": "0.20 M"
+        },
+        {
+          "en": "0.50 M",
+          "hi": "0.50 M"
+        },
+        {
+          "en": "0.40 M",
+          "hi": "0.40 M"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-equilibrium_Q272",
+      "difficulty": "Pro Max",
+      "topic": "Common Ion Effect",
+      "subtopic": "Suppressed Molar Solubility",
+      "question": {
+        "en": "Taking Ksp(AgCl) = 10⁻¹⁰ for a reference stoichiometric sample, find the molar solubility of AgCl in 10^(−3) M NaCl.",
+        "hi": "एक संदर्भ रससमीकरणमितीय नमूने के लिए Ksp(AgCl) = 10⁻¹⁰ लेकर 10^(−3) M NaCl विलयन में AgCl की मोलर विलेयता ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "10^(−5) M",
+          "hi": "10^(−5) M"
+        },
+        {
+          "en": "10^(−7) M",
+          "hi": "10^(−7) M"
+        },
+        {
+          "en": "10^(−13) M",
+          "hi": "10^(−13) M"
+        },
+        {
+          "en": "10^(−10) M",
+          "hi": "10^(−10) M"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-equilibrium_Q273",
+      "difficulty": "Medium",
+      "topic": "Strong Electrolyte Mixtures",
+      "subtopic": "Equal-Volume Acid Mixing",
+      "question": {
+        "en": "Equal volumes of 0.1 M HCl and 0.5 M HNO₃ are mixed across a buffered chemical medium. Find the resulting [H⁺].",
+        "hi": "एक बफर रासायनिक माध्यम में 0.1 M HCl और 0.5 M HNO₃ के समान आयतन मिलाने पर परिणामी [H⁺] ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "0.60 M",
+          "hi": "0.60 M"
+        },
+        {
+          "en": "0.15 M",
+          "hi": "0.15 M"
+        },
+        {
+          "en": "0.30 M",
+          "hi": "0.30 M"
+        },
+        {
+          "en": "0.40 M",
+          "hi": "0.40 M"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-equilibrium_Q274",
+      "difficulty": "Pro Max",
+      "topic": "Common Ion Effect",
+      "subtopic": "Suppressed Molar Solubility",
+      "question": {
+        "en": "Taking Ksp(AgCl) = 10⁻¹⁰ across a buffered chemical medium, find the molar solubility of AgCl in 10^(−4) M NaCl.",
+        "hi": "एक बफर रासायनिक माध्यम में Ksp(AgCl) = 10⁻¹⁰ लेकर 10^(−4) M NaCl विलयन में AgCl की मोलर विलेयता ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "10^(−5) M",
+          "hi": "10^(−5) M"
+        },
+        {
+          "en": "10^(−14) M",
+          "hi": "10^(−14) M"
+        },
+        {
+          "en": "10^(−10) M",
+          "hi": "10^(−10) M"
+        },
+        {
+          "en": "10^(−6) M",
+          "hi": "10^(−6) M"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-equilibrium_Q275",
+      "difficulty": "Medium",
+      "topic": "Strong Electrolyte Mixtures",
+      "subtopic": "Equal-Volume Acid Mixing",
+      "question": {
+        "en": "Equal volumes of 0.2 M HCl and 0.5 M HNO₃ are mixed in an inert nitrogen atmosphere. Find the resulting [H⁺].",
+        "hi": "एक अक्रिय नाइट्रोजन वातावरण में 0.2 M HCl और 0.5 M HNO₃ के समान आयतन मिलाने पर परिणामी [H⁺] ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "0.70 M",
+          "hi": "0.70 M"
+        },
+        {
+          "en": "0.17 M",
+          "hi": "0.17 M"
+        },
+        {
+          "en": "0.35 M",
+          "hi": "0.35 M"
+        },
+        {
+          "en": "0.45 M",
+          "hi": "0.45 M"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-equilibrium_Q276",
+      "difficulty": "Pro Max",
+      "topic": "Common Ion Effect",
+      "subtopic": "Suppressed Molar Solubility",
+      "question": {
+        "en": "Taking Ksp(AgCl) = 10⁻¹⁰ in an inert nitrogen atmosphere, find the molar solubility of AgCl in 10^(−5) M NaCl.",
+        "hi": "एक अक्रिय नाइट्रोजन वातावरण में Ksp(AgCl) = 10⁻¹⁰ लेकर 10^(−5) M NaCl विलयन में AgCl की मोलर विलेयता ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "10^(−5) M",
+          "hi": "10^(−5) M"
+        },
+        {
+          "en": "10^(−15) M",
+          "hi": "10^(−15) M"
+        },
+        {
+          "en": "10^(−10) M",
+          "hi": "10^(−10) M"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-equilibrium_Q277",
+      "difficulty": "Medium",
+      "topic": "Strong Electrolyte Mixtures",
+      "subtopic": "Equal-Volume Acid Mixing",
+      "question": {
+        "en": "Equal volumes of 0.3 M HCl and 0.5 M HNO₃ are mixed during a benchtop synthesis check. Find the resulting [H⁺].",
+        "hi": "एक बेंचटॉप संश्लेषण जाँच के दौरान 0.3 M HCl और 0.5 M HNO₃ के समान आयतन मिलाने पर परिणामी [H⁺] ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "0.80 M",
+          "hi": "0.80 M"
+        },
+        {
+          "en": "0.20 M",
+          "hi": "0.20 M"
+        },
+        {
+          "en": "0.50 M",
+          "hi": "0.50 M"
+        },
+        {
+          "en": "0.40 M",
+          "hi": "0.40 M"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-equilibrium_Q278",
+      "difficulty": "Pro Max",
+      "topic": "Common Ion Effect",
+      "subtopic": "Suppressed Molar Solubility",
+      "question": {
+        "en": "Taking Ksp(AgCl) = 10⁻¹⁰ during a benchtop synthesis check, find the molar solubility of AgCl in 10^(−1) M NaCl.",
+        "hi": "एक बेंचटॉप संश्लेषण जाँच के दौरान Ksp(AgCl) = 10⁻¹⁰ लेकर 10^(−1) M NaCl विलयन में AgCl की मोलर विलेयता ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "10^(−5) M",
+          "hi": "10^(−5) M"
+        },
+        {
+          "en": "10^(−9) M",
+          "hi": "10^(−9) M"
+        },
+        {
+          "en": "10^(−11) M",
+          "hi": "10^(−11) M"
+        },
+        {
+          "en": "10^(−10) M",
+          "hi": "10^(−10) M"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-equilibrium_Q279",
+      "difficulty": "Medium",
+      "topic": "Strong Electrolyte Mixtures",
+      "subtopic": "Equal-Volume Acid Mixing",
+      "question": {
+        "en": "Equal volumes of 0.4 M HCl and 0.5 M HNO₃ are mixed for a calibrated electrochemical cell. Find the resulting [H⁺].",
+        "hi": "एक अंशांकित विद्युत-रासायनिक सेल के लिए 0.4 M HCl और 0.5 M HNO₃ के समान आयतन मिलाने पर परिणामी [H⁺] ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "0.90 M",
+          "hi": "0.90 M"
+        },
+        {
+          "en": "0.23 M",
+          "hi": "0.23 M"
+        },
+        {
+          "en": "0.45 M",
+          "hi": "0.45 M"
+        },
+        {
+          "en": "0.55 M",
+          "hi": "0.55 M"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-equilibrium_Q280",
+      "difficulty": "Pro Max",
+      "topic": "Common Ion Effect",
+      "subtopic": "Suppressed Molar Solubility",
+      "question": {
+        "en": "Taking Ksp(AgCl) = 10⁻¹⁰ for a calibrated electrochemical cell, find the molar solubility of AgCl in 10^(−2) M NaCl.",
+        "hi": "एक अंशांकित विद्युत-रासायनिक सेल के लिए Ksp(AgCl) = 10⁻¹⁰ लेकर 10^(−2) M NaCl विलयन में AgCl की मोलर विलेयता ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "10^(−5) M",
+          "hi": "10^(−5) M"
+        },
+        {
+          "en": "10^(−12) M",
+          "hi": "10^(−12) M"
+        },
+        {
+          "en": "10^(−10) M",
+          "hi": "10^(−10) M"
+        },
+        {
+          "en": "10^(−8) M",
+          "hi": "10^(−8) M"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-equilibrium_Q281",
+      "difficulty": "Medium",
+      "topic": "Strong Electrolyte Mixtures",
+      "subtopic": "Equal-Volume Acid Mixing",
+      "question": {
+        "en": "Equal volumes of 0.1 M HCl and 0.6 M HNO₃ are mixed within a thermostated reaction bath. Find the resulting [H⁺].",
+        "hi": "एक ताप-नियंत्रित अभिक्रिया कुंड में 0.1 M HCl और 0.6 M HNO₃ के समान आयतन मिलाने पर परिणामी [H⁺] ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "0.70 M",
+          "hi": "0.70 M"
+        },
+        {
+          "en": "0.35 M",
+          "hi": "0.35 M"
+        },
+        {
+          "en": "0.17 M",
+          "hi": "0.17 M"
+        },
+        {
+          "en": "0.45 M",
+          "hi": "0.45 M"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-equilibrium_Q282",
+      "difficulty": "Pro Max",
+      "topic": "Common Ion Effect",
+      "subtopic": "Suppressed Molar Solubility",
+      "question": {
+        "en": "Taking Ksp(AgCl) = 10⁻¹⁰ within a thermostated reaction bath, find the molar solubility of AgCl in 10^(−3) M NaCl.",
+        "hi": "एक ताप-नियंत्रित अभिक्रिया कुंड में Ksp(AgCl) = 10⁻¹⁰ लेकर 10^(−3) M NaCl विलयन में AgCl की मोलर विलेयता ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "10^(−7) M",
+          "hi": "10^(−7) M"
+        },
+        {
+          "en": "10^(−5) M",
+          "hi": "10^(−5) M"
+        },
+        {
+          "en": "10^(−13) M",
+          "hi": "10^(−13) M"
+        },
+        {
+          "en": "10^(−10) M",
+          "hi": "10^(−10) M"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-equilibrium_Q283",
+      "difficulty": "Medium",
+      "topic": "Strong Electrolyte Mixtures",
+      "subtopic": "Equal-Volume Acid Mixing",
+      "question": {
+        "en": "Equal volumes of 0.2 M HCl and 0.6 M HNO₃ are mixed in a pure crystalline salt sample. Find the resulting [H⁺].",
+        "hi": "एक शुद्ध क्रिस्टलीय लवण नमूने में 0.2 M HCl और 0.6 M HNO₃ के समान आयतन मिलाने पर परिणामी [H⁺] ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "0.80 M",
+          "hi": "0.80 M"
+        },
+        {
+          "en": "0.20 M",
+          "hi": "0.20 M"
+        },
+        {
+          "en": "0.40 M",
+          "hi": "0.40 M"
+        },
+        {
+          "en": "0.50 M",
+          "hi": "0.50 M"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-equilibrium_Q284",
+      "difficulty": "Pro Max",
+      "topic": "Common Ion Effect",
+      "subtopic": "Suppressed Molar Solubility",
+      "question": {
+        "en": "Taking Ksp(AgCl) = 10⁻¹⁰ in a pure crystalline salt sample, find the molar solubility of AgCl in 10^(−4) M NaCl.",
+        "hi": "एक शुद्ध क्रिस्टलीय लवण नमूने में Ksp(AgCl) = 10⁻¹⁰ लेकर 10^(−4) M NaCl विलयन में AgCl की मोलर विलेयता ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "10^(−6) M",
+          "hi": "10^(−6) M"
+        },
+        {
+          "en": "10^(−5) M",
+          "hi": "10^(−5) M"
+        },
+        {
+          "en": "10^(−14) M",
+          "hi": "10^(−14) M"
+        },
+        {
+          "en": "10^(−10) M",
+          "hi": "10^(−10) M"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-equilibrium_Q285",
+      "difficulty": "Medium",
+      "topic": "Strong Electrolyte Mixtures",
+      "subtopic": "Equal-Volume Acid Mixing",
+      "question": {
+        "en": "Equal volumes of 0.3 M HCl and 0.6 M HNO₃ are mixed during a qualitative reagent test. Find the resulting [H⁺].",
+        "hi": "एक गुणात्मक अभिकर्मक परीक्षण के दौरान 0.3 M HCl और 0.6 M HNO₃ के समान आयतन मिलाने पर परिणामी [H⁺] ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "0.90 M",
+          "hi": "0.90 M"
+        },
+        {
+          "en": "0.23 M",
+          "hi": "0.23 M"
+        },
+        {
+          "en": "0.45 M",
+          "hi": "0.45 M"
+        },
+        {
+          "en": "0.55 M",
+          "hi": "0.55 M"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-equilibrium_Q286",
+      "difficulty": "Pro Max",
+      "topic": "Common Ion Effect",
+      "subtopic": "Suppressed Molar Solubility",
+      "question": {
+        "en": "Taking Ksp(AgCl) = 10⁻¹⁰ during a qualitative reagent test, find the molar solubility of AgCl in 10^(−5) M NaCl.",
+        "hi": "एक गुणात्मक अभिकर्मक परीक्षण के दौरान Ksp(AgCl) = 10⁻¹⁰ लेकर 10^(−5) M NaCl विलयन में AgCl की मोलर विलेयता ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "10^(−15) M",
+          "hi": "10^(−15) M"
+        },
+        {
+          "en": "10^(−10) M",
+          "hi": "10^(−10) M"
+        },
+        {
+          "en": "10^(−5) M",
+          "hi": "10^(−5) M"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-equilibrium_Q287",
+      "difficulty": "Medium",
+      "topic": "Strong Electrolyte Mixtures",
+      "subtopic": "Equal-Volume Acid Mixing",
+      "question": {
+        "en": "Equal volumes of 0.4 M HCl and 0.6 M HNO₃ are mixed for an anhydrous organic mixture. Find the resulting [H⁺].",
+        "hi": "एक निर्जल कार्बनिक मिश्रण के लिए 0.4 M HCl और 0.6 M HNO₃ के समान आयतन मिलाने पर परिणामी [H⁺] ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "1.00 M",
+          "hi": "1.00 M"
+        },
+        {
+          "en": "0.25 M",
+          "hi": "0.25 M"
+        },
+        {
+          "en": "0.60 M",
+          "hi": "0.60 M"
+        },
+        {
+          "en": "0.50 M",
+          "hi": "0.50 M"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-equilibrium_Q288",
+      "difficulty": "Pro Max",
+      "topic": "Common Ion Effect",
+      "subtopic": "Suppressed Molar Solubility",
+      "question": {
+        "en": "Taking Ksp(AgCl) = 10⁻¹⁰ for an anhydrous organic mixture, find the molar solubility of AgCl in 10^(−1) M NaCl.",
+        "hi": "एक निर्जल कार्बनिक मिश्रण के लिए Ksp(AgCl) = 10⁻¹⁰ लेकर 10^(−1) M NaCl विलयन में AgCl की मोलर विलेयता ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "10^(−5) M",
+          "hi": "10^(−5) M"
+        },
+        {
+          "en": "10^(−9) M",
+          "hi": "10^(−9) M"
+        },
+        {
+          "en": "10^(−11) M",
+          "hi": "10^(−11) M"
+        },
+        {
+          "en": "10^(−10) M",
+          "hi": "10^(−10) M"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-equilibrium_Q289",
+      "difficulty": "Medium",
+      "topic": "Strong Electrolyte Mixtures",
+      "subtopic": "Equal-Volume Acid Mixing",
+      "question": {
+        "en": "Equal volumes of 0.1 M HCl and 0.3 M HNO₃ are mixed in a high-purity solvent system. Find the resulting [H⁺].",
+        "hi": "एक उच्च-शुद्धता विलायक तंत्र में 0.1 M HCl और 0.3 M HNO₃ के समान आयतन मिलाने पर परिणामी [H⁺] ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "0.40 M",
+          "hi": "0.40 M"
+        },
+        {
+          "en": "0.20 M",
+          "hi": "0.20 M"
+        },
+        {
+          "en": "0.10 M",
+          "hi": "0.10 M"
+        },
+        {
+          "en": "0.30 M",
+          "hi": "0.30 M"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-equilibrium_Q290",
+      "difficulty": "Pro Max",
+      "topic": "Common Ion Effect",
+      "subtopic": "Suppressed Molar Solubility",
+      "question": {
+        "en": "Taking Ksp(AgCl) = 10⁻¹⁰ in a high-purity solvent system, find the molar solubility of AgCl in 10^(−2) M NaCl.",
+        "hi": "एक उच्च-शुद्धता विलायक तंत्र में Ksp(AgCl) = 10⁻¹⁰ लेकर 10^(−2) M NaCl विलयन में AgCl की मोलर विलेयता ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "10^(−5) M",
+          "hi": "10^(−5) M"
+        },
+        {
+          "en": "10^(−12) M",
+          "hi": "10^(−12) M"
+        },
+        {
+          "en": "10^(−10) M",
+          "hi": "10^(−10) M"
+        },
+        {
+          "en": "10^(−8) M",
+          "hi": "10^(−8) M"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-equilibrium_Q291",
+      "difficulty": "Medium",
+      "topic": "Strong Electrolyte Mixtures",
+      "subtopic": "Equal-Volume Acid Mixing",
+      "question": {
+        "en": "Equal volumes of 0.2 M HCl and 0.3 M HNO₃ are mixed during a catalytic conversion run. Find the resulting [H⁺].",
+        "hi": "एक उत्प्रेरकीय रूपांतरण परीक्षण के दौरान 0.2 M HCl और 0.3 M HNO₃ के समान आयतन मिलाने पर परिणामी [H⁺] ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "0.25 M",
+          "hi": "0.25 M"
+        },
+        {
+          "en": "0.50 M",
+          "hi": "0.50 M"
+        },
+        {
+          "en": "0.12 M",
+          "hi": "0.12 M"
+        },
+        {
+          "en": "0.35 M",
+          "hi": "0.35 M"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-equilibrium_Q292",
+      "difficulty": "Pro Max",
+      "topic": "Common Ion Effect",
+      "subtopic": "Suppressed Molar Solubility",
+      "question": {
+        "en": "Taking Ksp(AgCl) = 10⁻¹⁰ during a catalytic conversion run, find the molar solubility of AgCl in 10^(−3) M NaCl.",
+        "hi": "एक उत्प्रेरकीय रूपांतरण परीक्षण के दौरान Ksp(AgCl) = 10⁻¹⁰ लेकर 10^(−3) M NaCl विलयन में AgCl की मोलर विलेयता ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "10^(−5) M",
+          "hi": "10^(−5) M"
+        },
+        {
+          "en": "10^(−7) M",
+          "hi": "10^(−7) M"
+        },
+        {
+          "en": "10^(−13) M",
+          "hi": "10^(−13) M"
+        },
+        {
+          "en": "10^(−10) M",
+          "hi": "10^(−10) M"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-equilibrium_Q293",
+      "difficulty": "Medium",
+      "topic": "Strong Electrolyte Mixtures",
+      "subtopic": "Equal-Volume Acid Mixing",
+      "question": {
+        "en": "Equal volumes of 0.3 M HCl and 0.3 M HNO₃ are mixed within a vacuum distillation unit. Find the resulting [H⁺].",
+        "hi": "एक निर्वात आसवन इकाई में 0.3 M HCl और 0.3 M HNO₃ के समान आयतन मिलाने पर परिणामी [H⁺] ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "0.60 M",
+          "hi": "0.60 M"
+        },
+        {
+          "en": "0.30 M",
+          "hi": "0.30 M"
+        },
+        {
+          "en": "0.15 M",
+          "hi": "0.15 M"
+        },
+        {
+          "en": "0.40 M",
+          "hi": "0.40 M"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-equilibrium_Q294",
+      "difficulty": "Pro Max",
+      "topic": "Common Ion Effect",
+      "subtopic": "Suppressed Molar Solubility",
+      "question": {
+        "en": "Taking Ksp(AgCl) = 10⁻¹⁰ within a vacuum distillation unit, find the molar solubility of AgCl in 10^(−4) M NaCl.",
+        "hi": "एक निर्वात आसवन इकाई में Ksp(AgCl) = 10⁻¹⁰ लेकर 10^(−4) M NaCl विलयन में AgCl की मोलर विलेयता ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "10^(−5) M",
+          "hi": "10^(−5) M"
+        },
+        {
+          "en": "10^(−6) M",
+          "hi": "10^(−6) M"
+        },
+        {
+          "en": "10^(−14) M",
+          "hi": "10^(−14) M"
+        },
+        {
+          "en": "10^(−10) M",
+          "hi": "10^(−10) M"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-equilibrium_Q295",
+      "difficulty": "Medium",
+      "topic": "Strong Electrolyte Mixtures",
+      "subtopic": "Equal-Volume Acid Mixing",
+      "question": {
+        "en": "Equal volumes of 0.4 M HCl and 0.3 M HNO₃ are mixed for a standard molarity assay. Find the resulting [H⁺].",
+        "hi": "एक मानक मोलरता परीक्षण के लिए 0.4 M HCl और 0.3 M HNO₃ के समान आयतन मिलाने पर परिणामी [H⁺] ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "0.70 M",
+          "hi": "0.70 M"
+        },
+        {
+          "en": "0.17 M",
+          "hi": "0.17 M"
+        },
+        {
+          "en": "0.35 M",
+          "hi": "0.35 M"
+        },
+        {
+          "en": "0.45 M",
+          "hi": "0.45 M"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-equilibrium_Q296",
+      "difficulty": "Pro Max",
+      "topic": "Common Ion Effect",
+      "subtopic": "Suppressed Molar Solubility",
+      "question": {
+        "en": "Taking Ksp(AgCl) = 10⁻¹⁰ for a standard molarity assay, find the molar solubility of AgCl in 10^(−5) M NaCl.",
+        "hi": "एक मानक मोलरता परीक्षण के लिए Ksp(AgCl) = 10⁻¹⁰ लेकर 10^(−5) M NaCl विलयन में AgCl की मोलर विलेयता ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "10^(−15) M",
+          "hi": "10^(−15) M"
+        },
+        {
+          "en": "10^(−10) M",
+          "hi": "10^(−10) M"
+        },
+        {
+          "en": "10^(−5) M",
+          "hi": "10^(−5) M"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-equilibrium_Q297",
+      "difficulty": "Medium",
+      "topic": "Strong Electrolyte Mixtures",
+      "subtopic": "Equal-Volume Acid Mixing",
+      "question": {
+        "en": "Equal volumes of 0.1 M HCl and 0.4 M HNO₃ are mixed in a volumetric flask calibration. Find the resulting [H⁺].",
+        "hi": "एक आयतनमितीय फ्लास्क अंशांकन में 0.1 M HCl और 0.4 M HNO₃ के समान आयतन मिलाने पर परिणामी [H⁺] ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "0.50 M",
+          "hi": "0.50 M"
+        },
+        {
+          "en": "0.12 M",
+          "hi": "0.12 M"
+        },
+        {
+          "en": "0.25 M",
+          "hi": "0.25 M"
+        },
+        {
+          "en": "0.35 M",
+          "hi": "0.35 M"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-equilibrium_Q298",
+      "difficulty": "Pro Max",
+      "topic": "Common Ion Effect",
+      "subtopic": "Suppressed Molar Solubility",
+      "question": {
+        "en": "Taking Ksp(AgCl) = 10⁻¹⁰ in a volumetric flask calibration, find the molar solubility of AgCl in 10^(−1) M NaCl.",
+        "hi": "एक आयतनमितीय फ्लास्क अंशांकन में Ksp(AgCl) = 10⁻¹⁰ लेकर 10^(−1) M NaCl विलयन में AgCl की मोलर विलेयता ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "10^(−9) M",
+          "hi": "10^(−9) M"
+        },
+        {
+          "en": "10^(−5) M",
+          "hi": "10^(−5) M"
+        },
+        {
+          "en": "10^(−11) M",
+          "hi": "10^(−11) M"
+        },
+        {
+          "en": "10^(−10) M",
+          "hi": "10^(−10) M"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-equilibrium_Q299",
+      "difficulty": "Medium",
+      "topic": "Strong Electrolyte Mixtures",
+      "subtopic": "Equal-Volume Acid Mixing",
+      "question": {
+        "en": "Equal volumes of 0.2 M HCl and 0.4 M HNO₃ are mixed during a kinetic rate measurement. Find the resulting [H⁺].",
+        "hi": "एक बलगतिकी दर मापन के दौरान 0.2 M HCl और 0.4 M HNO₃ के समान आयतन मिलाने पर परिणामी [H⁺] ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "0.60 M",
+          "hi": "0.60 M"
+        },
+        {
+          "en": "0.30 M",
+          "hi": "0.30 M"
+        },
+        {
+          "en": "0.15 M",
+          "hi": "0.15 M"
+        },
+        {
+          "en": "0.40 M",
+          "hi": "0.40 M"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-equilibrium_Q300",
+      "difficulty": "Pro Max",
+      "topic": "Common Ion Effect",
+      "subtopic": "Suppressed Molar Solubility",
+      "question": {
+        "en": "Taking Ksp(AgCl) = 10⁻¹⁰ during a kinetic rate measurement, find the molar solubility of AgCl in 10^(−2) M NaCl.",
+        "hi": "एक बलगतिकी दर मापन के दौरान Ksp(AgCl) = 10⁻¹⁰ लेकर 10^(−2) M NaCl विलयन में AgCl की मोलर विलेयता ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "10^(−8) M",
+          "hi": "10^(−8) M"
+        },
+        {
+          "en": "10^(−5) M",
+          "hi": "10^(−5) M"
+        },
+        {
+          "en": "10^(−12) M",
+          "hi": "10^(−12) M"
+        },
+        {
+          "en": "10^(−10) M",
+          "hi": "10^(−10) M"
+        }
+      ]
+    }
+  ],
+  "answerKeys": {
+    "chemistry-equilibrium_Q001": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "K_p / K_c = (RT)^Δn_g = (RT)⁻¹.",
+        "hi": "K_p / K_c = (RT)^Δn_g = (RT)⁻¹।"
+      },
+      "steps": {
+        "en": [
+          "Compute Δn_g = n_p(g) − n_r(g).",
+          "K_p/K_c = (RT)⁻¹."
+        ],
+        "hi": [
+          "Δn_g निकालें।",
+          "K_p/K_c = (RT)⁻¹।"
+        ]
+      }
+    },
+    "chemistry-equilibrium_Q002": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "By Henderson-Hasselbalch equation, pH = pK_a + log₁₀(0.1) = 4.74 + (-1) = 3.74.",
+        "hi": "हेंडरसन-हैसलबैल्च समीकरण से pH = 4.74 + log₁₀(0.1) = 3.74।"
+      },
+      "steps": {
+        "en": [
+          "Apply pH = pK_a + log([Salt]/[Acid]).",
+          "pH = 3.74."
+        ],
+        "hi": [
+          "pH = pK_a + log([लवण]/[अम्ल]) लागू करें।",
+          "pH = 3.74।"
+        ]
+      }
+    },
+    "chemistry-equilibrium_Q003": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "K_p / K_c = (RT)^Δn_g = (RT)⁻².",
+        "hi": "K_p / K_c = (RT)^Δn_g = (RT)⁻²।"
+      },
+      "steps": {
+        "en": [
+          "Compute Δn_g = n_p(g) − n_r(g).",
+          "K_p/K_c = (RT)⁻²."
+        ],
+        "hi": [
+          "Δn_g निकालें।",
+          "K_p/K_c = (RT)⁻²।"
+        ]
+      }
+    },
+    "chemistry-equilibrium_Q004": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "At constant volume, adding an inert gas does not change the partial pressures or molar concentrations of reactants or products.",
+        "hi": "नियत आयतन पर अक्रिय गैस मिलाने से अभिकारकों या उत्पादों के आंशिक दाब व सांद्रता नहीं बदलते, अतः साम्य अप्रभावित रहता है।"
+      },
+      "steps": {
+        "en": [
+          "At constant volume, adding an inert gas does not change the partial pressures or molar concentrations of reactants or products."
+        ],
+        "hi": [
+          "नियत आयतन पर अक्रिय गैस मिलाने से अभिकारकों या उत्पादों के आंशिक दाब व सांद्रता नहीं बदलते, अतः साम्य अप्रभावित रहता है।"
+        ]
+      }
+    },
+    "chemistry-equilibrium_Q005": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "K_p / K_c = (RT)^Δn_g = (RT)¹.",
+        "hi": "K_p / K_c = (RT)^Δn_g = (RT)¹।"
+      },
+      "steps": {
+        "en": [
+          "Compute Δn_g = n_p(g) − n_r(g).",
+          "K_p/K_c = (RT)¹."
+        ],
+        "hi": [
+          "Δn_g निकालें।",
+          "K_p/K_c = (RT)¹।"
+        ]
+      }
+    },
+    "chemistry-equilibrium_Q006": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "By van 't Hoff's equation, K depends exclusively on temperature (and reaction stoichiometry), not pressure, concentration, or catalysts.",
+        "hi": "वान्ट हॉफ समीकरण के अनुसार K केवल ताप पर निर्भर करता है, दाब, सांद्रता या उत्प्रेरक पर नहीं।"
+      },
+      "steps": {
+        "en": [
+          "By van 't Hoff's equation, K depends exclusively on temperature (and reaction stoichiometry), not pressure, concentration, or catalysts."
+        ],
+        "hi": [
+          "वान्ट हॉफ समीकरण के अनुसार K केवल ताप पर निर्भर करता है, दाब, सांद्रता या उत्प्रेरक पर नहीं।"
+        ]
+      }
+    },
+    "chemistry-equilibrium_Q007": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "For α << 1, Ka = Cα²/(1−α) ≈ Cα², so lowering concentration C (dilution) increases α proportionally to 1/√C.",
+        "hi": "α << 1 हेतु Ka ≈ Cα² होने से सांद्रता C घटाने (तनु करने) पर α ∝ 1/√C के अनुसार बढ़ता है।"
+      },
+      "steps": {
+        "en": [
+          "For α << 1, Ka = Cα²/(1−α) ≈ Cα², so lowering concentration C (dilution) increases α proportionally to 1/√C."
+        ],
+        "hi": [
+          "α << 1 हेतु Ka ≈ Cα² होने से सांद्रता C घटाने (तनु करने) पर α ∝ 1/√C के अनुसार बढ़ता है।"
+        ]
+      }
+    },
+    "chemistry-equilibrium_Q008": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Differentiating buffer index β with respect to pH shows a peak when conjugate base and acid concentrations are equal (pH = pKa).",
+        "hi": "बफर क्षमता अधिकतम तब होती है जब संयुग्मी क्षार और अम्ल की सांद्रता बराबर हो ([A⁻] = [HA], pH = pKa)।"
+      },
+      "steps": {
+        "en": [
+          "Differentiating buffer index β with respect to pH shows a peak when conjugate base and acid concentrations are equal (pH = pKa)."
+        ],
+        "hi": [
+          "बफर क्षमता अधिकतम तब होती है जब संयुग्मी क्षार और अम्ल की सांद्रता बराबर हो ([A⁻] = [HA], pH = pKa)।"
+        ]
+      }
+    },
+    "chemistry-equilibrium_Q009": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Common Cl⁻ ions shift AgCl(s) ⇌ Ag⁺ + Cl⁻ backward by Le Chatelier's principle, lowering [Ag⁺] while Ksp stays fixed at constant T.",
+        "hi": "समान आयन Cl⁻ की वृद्धि से साम्य पीछे हटता है और AgCl की विलेयता घटती है, जबकि नियत ताप पर Ksp स्थिर रहता है।"
+      },
+      "steps": {
+        "en": [
+          "Common Cl⁻ ions shift AgCl(s) ⇌ Ag⁺ + Cl⁻ backward by Le Chatelier's principle, lowering [Ag⁺] while Ksp stays fixed at constant T."
+        ],
+        "hi": [
+          "समान आयन Cl⁻ की वृद्धि से साम्य पीछे हटता है और AgCl की विलेयता घटती है, जबकि नियत ताप पर Ksp स्थिर रहता है।"
+        ]
+      }
+    },
+    "chemistry-equilibrium_Q010": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Neutrality means [H⁺] = [OH⁻] = √Kw = 10⁻⁶ M, so pure water remains strictly neutral at pH = 6.",
+        "hi": "उदासीनता का अर्थ [H⁺] = [OH⁻] = √Kw = 10⁻⁶ M है, अतः 373 K पर शुद्ध जल pH = 6 पर उदासीन रहता है।"
+      },
+      "steps": {
+        "en": [
+          "Neutrality means [H⁺] = [OH⁻] = √Kw = 10⁻⁶ M, so pure water remains strictly neutral at pH = 6."
+        ],
+        "hi": [
+          "उदासीनता का अर्थ [H⁺] = [OH⁻] = √Kw = 10⁻⁶ M है, अतः 373 K पर शुद्ध जल pH = 6 पर उदासीन रहता है।"
+        ]
+      }
+    },
+    "chemistry-equilibrium_Q011": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Kp = Kc(RT)^(Δn_g) = 2 × 25^1 = 50.",
+        "hi": "Kp = Kc(RT)^(Δn_g) = 2 × 25^1 = 50।"
+      },
+      "steps": {
+        "en": [
+          "Kp = Kc(RT)^(Δn_g) = 2 × 25^1 = 50."
+        ],
+        "hi": [
+          "Kp = Kc(RT)^(Δn_g) = 2 × 25^1 = 50।"
+        ]
+      }
+    },
+    "chemistry-equilibrium_Q012": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Multiplying a reaction by 2 squares its equilibrium constant: K' = K² = 4² = 16.",
+        "hi": "समीकरण को 2 से गुणा करने पर K' = K² = 4² = 16 हो जाता है।"
+      },
+      "steps": {
+        "en": [
+          "Multiplying a reaction by 2 squares its equilibrium constant: K' = K² = 4² = 16."
+        ],
+        "hi": [
+          "समीकरण को 2 से गुणा करने पर K' = K² = 4² = 16 हो जाता है।"
+        ]
+      }
+    },
+    "chemistry-equilibrium_Q013": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "pH = pKa + log₁₀([Salt]/[Acid]) = 4.7 + (0) = 4.7.",
+        "hi": "pH = pKa + log₁₀([लवण]/[अम्ल]) = 4.7 + (0) = 4.7।"
+      },
+      "steps": {
+        "en": [
+          "pH = pKa + log₁₀([Salt]/[Acid]) = 4.7 + (0) = 4.7."
+        ],
+        "hi": [
+          "pH = pKa + log₁₀([लवण]/[अम्ल]) = 4.7 + (0) = 4.7।"
+        ]
+      }
+    },
+    "chemistry-equilibrium_Q014": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "For AB₂ ⇌ A²⁺ + 2B⁻, Ksp = s(2s)² = 4s³ = 4 × (10^(−3))³ = 4 × 10^(−9).",
+        "hi": "AB₂ हेतु Ksp = 4s³ = 4 × (10^(−3))³ = 4 × 10^(−9)।"
+      },
+      "steps": {
+        "en": [
+          "For AB₂ ⇌ A²⁺ + 2B⁻, Ksp = s(2s)² = 4s³ = 4 × (10^(−3))³ = 4 × 10^(−9)."
+        ],
+        "hi": [
+          "AB₂ हेतु Ksp = 4s³ = 4 × (10^(−3))³ = 4 × 10^(−9)।"
+        ]
+      }
+    },
+    "chemistry-equilibrium_Q015": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "pH = ½(pKa − log₁₀C) = ½(4 + 2) = 3.0.",
+        "hi": "pH = ½(pKa − log₁₀C) = ½(4 + 2) = 3.0।"
+      },
+      "steps": {
+        "en": [
+          "pH = ½(pKa − log₁₀C) = ½(4 + 2) = 3.0."
+        ],
+        "hi": [
+          "pH = ½(pKa − log₁₀C) = ½(4 + 2) = 3.0।"
+        ]
+      }
+    },
+    "chemistry-equilibrium_Q016": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Comparing Q = 10 with K = 20 shows the system shifts forward (toward products) until Q = K.",
+        "hi": "Q = 10 और K = 20 की तुलना से निकाय अग्र दिशा (उत्पादों की ओर) में विस्थापित होगा।"
+      },
+      "steps": {
+        "en": [
+          "Comparing Q = 10 with K = 20 shows the system shifts forward (toward products) until Q = K."
+        ],
+        "hi": [
+          "Q = 10 और K = 20 की तुलना से निकाय अग्र दिशा (उत्पादों की ओर) में विस्थापित होगा।"
+        ]
+      }
+    },
+    "chemistry-equilibrium_Q017": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "For a weak-acid/strong-base salt, pH = 7 + ½(pKa + log₁₀C) = 7 + ½(4 − 2) = 8.0.",
+        "hi": "दुर्बल अम्ल-प्रबल क्षार लवण हेतु pH = 7 + ½(4 − 2) = 8.0।"
+      },
+      "steps": {
+        "en": [
+          "For a weak-acid/strong-base salt, pH = 7 + ½(pKa + log₁₀C) = 7 + ½(4 − 2) = 8.0."
+        ],
+        "hi": [
+          "दुर्बल अम्ल-प्रबल क्षार लवण हेतु pH = 7 + ½(4 − 2) = 8.0।"
+        ]
+      }
+    },
+    "chemistry-equilibrium_Q018": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "At 298 K, pKa + pKb = pKw = 14.0, so pKb = 14.0 − 3.2 = 10.8.",
+        "hi": "298 K पर pKa + pKb = 14.0 से pKb = 14.0 − 3.2 = 10.8।"
+      },
+      "steps": {
+        "en": [
+          "At 298 K, pKa + pKb = pKw = 14.0, so pKb = 14.0 − 3.2 = 10.8."
+        ],
+        "hi": [
+          "298 K पर pKa + pKb = 14.0 से pKb = 14.0 − 3.2 = 10.8।"
+        ]
+      }
+    },
+    "chemistry-equilibrium_Q019": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "At equilibrium, n_A = 1 − α and n_B = 2α, so total moles = 1 + α = 1 + 0.1 = 1.1 mol.",
+        "hi": "साम्य पर कुल मोल = (1 − α) + 2α = 1 + α = 1.1 mol।"
+      },
+      "steps": {
+        "en": [
+          "At equilibrium, n_A = 1 − α and n_B = 2α, so total moles = 1 + α = 1 + 0.1 = 1.1 mol."
+        ],
+        "hi": [
+          "साम्य पर कुल मोल = (1 − α) + 2α = 1 + α = 1.1 mol।"
+        ]
+      }
+    },
+    "chemistry-equilibrium_Q020": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "ΔG° = −2.303RT log₁₀K = −5.7 × 1 = -5.7 kJ/mol.",
+        "hi": "ΔG° = −2.303RT log₁₀K = −5.7 × 1 = -5.7 kJ/mol।"
+      },
+      "steps": {
+        "en": [
+          "ΔG° = −2.303RT log₁₀K = −5.7 × 1 = -5.7 kJ/mol."
+        ],
+        "hi": [
+          "ΔG° = −2.303RT log₁₀K = −5.7 × 1 = -5.7 kJ/mol।"
+        ]
+      }
+    },
+    "chemistry-equilibrium_Q021": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Kp = Kc(RT)^(Δn_g) = 2 × 25^2 = 1250.",
+        "hi": "Kp = Kc(RT)^(Δn_g) = 2 × 25^2 = 1250।"
+      },
+      "steps": {
+        "en": [
+          "Kp = Kc(RT)^(Δn_g) = 2 × 25^2 = 1250."
+        ],
+        "hi": [
+          "Kp = Kc(RT)^(Δn_g) = 2 × 25^2 = 1250।"
+        ]
+      }
+    },
+    "chemistry-equilibrium_Q022": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Halving the equation takes the square root of K: K' = √4 = 2.",
+        "hi": "समीकरण आधा करने पर K' = √K = √4 = 2 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Halving the equation takes the square root of K: K' = √4 = 2."
+        ],
+        "hi": [
+          "समीकरण आधा करने पर K' = √K = √4 = 2 प्राप्त होता है।"
+        ]
+      }
+    },
+    "chemistry-equilibrium_Q023": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "pH = pKa + log₁₀([Salt]/[Acid]) = 5.7 + (0) = 5.7.",
+        "hi": "pH = pKa + log₁₀([लवण]/[अम्ल]) = 5.7 + (0) = 5.7।"
+      },
+      "steps": {
+        "en": [
+          "pH = pKa + log₁₀([Salt]/[Acid]) = 5.7 + (0) = 5.7."
+        ],
+        "hi": [
+          "pH = pKa + log₁₀([लवण]/[अम्ल]) = 5.7 + (0) = 5.7।"
+        ]
+      }
+    },
+    "chemistry-equilibrium_Q024": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "For AB₂ ⇌ A²⁺ + 2B⁻, Ksp = s(2s)² = 4s³ = 4 × (10^(−4))³ = 4 × 10^(−12).",
+        "hi": "AB₂ हेतु Ksp = 4s³ = 4 × (10^(−4))³ = 4 × 10^(−12)।"
+      },
+      "steps": {
+        "en": [
+          "For AB₂ ⇌ A²⁺ + 2B⁻, Ksp = s(2s)² = 4s³ = 4 × (10^(−4))³ = 4 × 10^(−12)."
+        ],
+        "hi": [
+          "AB₂ हेतु Ksp = 4s³ = 4 × (10^(−4))³ = 4 × 10^(−12)।"
+        ]
+      }
+    },
+    "chemistry-equilibrium_Q025": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "pH = ½(pKa − log₁₀C) = ½(5 + 2) = 3.5.",
+        "hi": "pH = ½(pKa − log₁₀C) = ½(5 + 2) = 3.5।"
+      },
+      "steps": {
+        "en": [
+          "pH = ½(pKa − log₁₀C) = ½(5 + 2) = 3.5."
+        ],
+        "hi": [
+          "pH = ½(pKa − log₁₀C) = ½(5 + 2) = 3.5।"
+        ]
+      }
+    },
+    "chemistry-equilibrium_Q026": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Comparing Q = 15 with K = 7 shows the system shifts reverse (toward reactants) until Q = K.",
+        "hi": "Q = 15 और K = 7 की तुलना से निकाय पश्च दिशा (अभिकारकों की ओर) में विस्थापित होगा।"
+      },
+      "steps": {
+        "en": [
+          "Comparing Q = 15 with K = 7 shows the system shifts reverse (toward reactants) until Q = K."
+        ],
+        "hi": [
+          "Q = 15 और K = 7 की तुलना से निकाय पश्च दिशा (अभिकारकों की ओर) में विस्थापित होगा।"
+        ]
+      }
+    },
+    "chemistry-equilibrium_Q027": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "For a weak-acid/strong-base salt, pH = 7 + ½(pKa + log₁₀C) = 7 + ½(5 − 2) = 8.5.",
+        "hi": "दुर्बल अम्ल-प्रबल क्षार लवण हेतु pH = 7 + ½(5 − 2) = 8.5।"
+      },
+      "steps": {
+        "en": [
+          "For a weak-acid/strong-base salt, pH = 7 + ½(pKa + log₁₀C) = 7 + ½(5 − 2) = 8.5."
+        ],
+        "hi": [
+          "दुर्बल अम्ल-प्रबल क्षार लवण हेतु pH = 7 + ½(5 − 2) = 8.5।"
+        ]
+      }
+    },
+    "chemistry-equilibrium_Q028": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "At 298 K, pKa + pKb = pKw = 14.0, so pKb = 14.0 − 4.2 = 9.8.",
+        "hi": "298 K पर pKa + pKb = 14.0 से pKb = 14.0 − 4.2 = 9.8।"
+      },
+      "steps": {
+        "en": [
+          "At 298 K, pKa + pKb = pKw = 14.0, so pKb = 14.0 − 4.2 = 9.8."
+        ],
+        "hi": [
+          "298 K पर pKa + pKb = 14.0 से pKb = 14.0 − 4.2 = 9.8।"
+        ]
+      }
+    },
+    "chemistry-equilibrium_Q029": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "At equilibrium, n_A = 1 − α and n_B = 2α, so total moles = 1 + α = 1 + 0.2 = 1.2 mol.",
+        "hi": "साम्य पर कुल मोल = (1 − α) + 2α = 1 + α = 1.2 mol।"
+      },
+      "steps": {
+        "en": [
+          "At equilibrium, n_A = 1 − α and n_B = 2α, so total moles = 1 + α = 1 + 0.2 = 1.2 mol."
+        ],
+        "hi": [
+          "साम्य पर कुल मोल = (1 − α) + 2α = 1 + α = 1.2 mol।"
+        ]
+      }
+    },
+    "chemistry-equilibrium_Q030": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "ΔG° = −2.303RT log₁₀K = −5.7 × 2 = -11.4 kJ/mol.",
+        "hi": "ΔG° = −2.303RT log₁₀K = −5.7 × 2 = -11.4 kJ/mol।"
+      },
+      "steps": {
+        "en": [
+          "ΔG° = −2.303RT log₁₀K = −5.7 × 2 = -11.4 kJ/mol."
+        ],
+        "hi": [
+          "ΔG° = −2.303RT log₁₀K = −5.7 × 2 = -11.4 kJ/mol।"
+        ]
+      }
+    },
+    "chemistry-equilibrium_Q031": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Kp = Kc(RT)^(Δn_g) = 2 × 25^3 = 31250.",
+        "hi": "Kp = Kc(RT)^(Δn_g) = 2 × 25^3 = 31250।"
+      },
+      "steps": {
+        "en": [
+          "Kp = Kc(RT)^(Δn_g) = 2 × 25^3 = 31250."
+        ],
+        "hi": [
+          "Kp = Kc(RT)^(Δn_g) = 2 × 25^3 = 31250।"
+        ]
+      }
+    },
+    "chemistry-equilibrium_Q032": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Multiplying a reaction by 2 squares its equilibrium constant: K' = K² = 8² = 64.",
+        "hi": "समीकरण को 2 से गुणा करने पर K' = K² = 8² = 64 हो जाता है।"
+      },
+      "steps": {
+        "en": [
+          "Multiplying a reaction by 2 squares its equilibrium constant: K' = K² = 8² = 64."
+        ],
+        "hi": [
+          "समीकरण को 2 से गुणा करने पर K' = K² = 8² = 64 हो जाता है।"
+        ]
+      }
+    },
+    "chemistry-equilibrium_Q033": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "pH = pKa + log₁₀([Salt]/[Acid]) = 6.7 + (0) = 6.7.",
+        "hi": "pH = pKa + log₁₀([लवण]/[अम्ल]) = 6.7 + (0) = 6.7।"
+      },
+      "steps": {
+        "en": [
+          "pH = pKa + log₁₀([Salt]/[Acid]) = 6.7 + (0) = 6.7."
+        ],
+        "hi": [
+          "pH = pKa + log₁₀([लवण]/[अम्ल]) = 6.7 + (0) = 6.7।"
+        ]
+      }
+    },
+    "chemistry-equilibrium_Q034": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "For AB₂ ⇌ A²⁺ + 2B⁻, Ksp = s(2s)² = 4s³ = 4 × (10^(−5))³ = 4 × 10^(−15).",
+        "hi": "AB₂ हेतु Ksp = 4s³ = 4 × (10^(−5))³ = 4 × 10^(−15)।"
+      },
+      "steps": {
+        "en": [
+          "For AB₂ ⇌ A²⁺ + 2B⁻, Ksp = s(2s)² = 4s³ = 4 × (10^(−5))³ = 4 × 10^(−15)."
+        ],
+        "hi": [
+          "AB₂ हेतु Ksp = 4s³ = 4 × (10^(−5))³ = 4 × 10^(−15)।"
+        ]
+      }
+    },
+    "chemistry-equilibrium_Q035": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "pH = ½(pKa − log₁₀C) = ½(6 + 2) = 4.0.",
+        "hi": "pH = ½(pKa − log₁₀C) = ½(6 + 2) = 4.0।"
+      },
+      "steps": {
+        "en": [
+          "pH = ½(pKa − log₁₀C) = ½(6 + 2) = 4.0."
+        ],
+        "hi": [
+          "pH = ½(pKa − log₁₀C) = ½(6 + 2) = 4.0।"
+        ]
+      }
+    },
+    "chemistry-equilibrium_Q036": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Comparing Q = 20 with K = 40 shows the system shifts forward (toward products) until Q = K.",
+        "hi": "Q = 20 और K = 40 की तुलना से निकाय अग्र दिशा (उत्पादों की ओर) में विस्थापित होगा।"
+      },
+      "steps": {
+        "en": [
+          "Comparing Q = 20 with K = 40 shows the system shifts forward (toward products) until Q = K."
+        ],
+        "hi": [
+          "Q = 20 और K = 40 की तुलना से निकाय अग्र दिशा (उत्पादों की ओर) में विस्थापित होगा।"
+        ]
+      }
+    },
+    "chemistry-equilibrium_Q037": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "For a weak-acid/strong-base salt, pH = 7 + ½(pKa + log₁₀C) = 7 + ½(6 − 2) = 9.0.",
+        "hi": "दुर्बल अम्ल-प्रबल क्षार लवण हेतु pH = 7 + ½(6 − 2) = 9.0।"
+      },
+      "steps": {
+        "en": [
+          "For a weak-acid/strong-base salt, pH = 7 + ½(pKa + log₁₀C) = 7 + ½(6 − 2) = 9.0."
+        ],
+        "hi": [
+          "दुर्बल अम्ल-प्रबल क्षार लवण हेतु pH = 7 + ½(6 − 2) = 9.0।"
+        ]
+      }
+    },
+    "chemistry-equilibrium_Q038": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "At 298 K, pKa + pKb = pKw = 14.0, so pKb = 14.0 − 5.2 = 8.8.",
+        "hi": "298 K पर pKa + pKb = 14.0 से pKb = 14.0 − 5.2 = 8.8।"
+      },
+      "steps": {
+        "en": [
+          "At 298 K, pKa + pKb = pKw = 14.0, so pKb = 14.0 − 5.2 = 8.8."
+        ],
+        "hi": [
+          "298 K पर pKa + pKb = 14.0 से pKb = 14.0 − 5.2 = 8.8।"
+        ]
+      }
+    },
+    "chemistry-equilibrium_Q039": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "At equilibrium, n_A = 1 − α and n_B = 2α, so total moles = 1 + α = 1 + 0.3 = 1.3 mol.",
+        "hi": "साम्य पर कुल मोल = (1 − α) + 2α = 1 + α = 1.3 mol।"
+      },
+      "steps": {
+        "en": [
+          "At equilibrium, n_A = 1 − α and n_B = 2α, so total moles = 1 + α = 1 + 0.3 = 1.3 mol."
+        ],
+        "hi": [
+          "साम्य पर कुल मोल = (1 − α) + 2α = 1 + α = 1.3 mol।"
+        ]
+      }
+    },
+    "chemistry-equilibrium_Q040": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "ΔG° = −2.303RT log₁₀K = −5.7 × 3 = -17.1 kJ/mol.",
+        "hi": "ΔG° = −2.303RT log₁₀K = −5.7 × 3 = -17.1 kJ/mol।"
+      },
+      "steps": {
+        "en": [
+          "ΔG° = −2.303RT log₁₀K = −5.7 × 3 = -17.1 kJ/mol."
+        ],
+        "hi": [
+          "ΔG° = −2.303RT log₁₀K = −5.7 × 3 = -17.1 kJ/mol।"
+        ]
+      }
+    },
+    "chemistry-equilibrium_Q041": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Kp = Kc(RT)^(Δn_g) = 3 × 25^1 = 75.",
+        "hi": "Kp = Kc(RT)^(Δn_g) = 3 × 25^1 = 75।"
+      },
+      "steps": {
+        "en": [
+          "Kp = Kc(RT)^(Δn_g) = 3 × 25^1 = 75."
+        ],
+        "hi": [
+          "Kp = Kc(RT)^(Δn_g) = 3 × 25^1 = 75।"
+        ]
+      }
+    },
+    "chemistry-equilibrium_Q042": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Halving the equation takes the square root of K: K' = √9 = 3.",
+        "hi": "समीकरण आधा करने पर K' = √K = √9 = 3 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Halving the equation takes the square root of K: K' = √9 = 3."
+        ],
+        "hi": [
+          "समीकरण आधा करने पर K' = √K = √9 = 3 प्राप्त होता है।"
+        ]
+      }
+    },
+    "chemistry-equilibrium_Q043": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "pH = pKa + log₁₀([Salt]/[Acid]) = 7.7 + (0) = 7.7.",
+        "hi": "pH = pKa + log₁₀([लवण]/[अम्ल]) = 7.7 + (0) = 7.7।"
+      },
+      "steps": {
+        "en": [
+          "pH = pKa + log₁₀([Salt]/[Acid]) = 7.7 + (0) = 7.7."
+        ],
+        "hi": [
+          "pH = pKa + log₁₀([लवण]/[अम्ल]) = 7.7 + (0) = 7.7।"
+        ]
+      }
+    },
+    "chemistry-equilibrium_Q044": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "For AB₂ ⇌ A²⁺ + 2B⁻, Ksp = s(2s)² = 4s³ = 4 × (10^(−6))³ = 4 × 10^(−18).",
+        "hi": "AB₂ हेतु Ksp = 4s³ = 4 × (10^(−6))³ = 4 × 10^(−18)।"
+      },
+      "steps": {
+        "en": [
+          "For AB₂ ⇌ A²⁺ + 2B⁻, Ksp = s(2s)² = 4s³ = 4 × (10^(−6))³ = 4 × 10^(−18)."
+        ],
+        "hi": [
+          "AB₂ हेतु Ksp = 4s³ = 4 × (10^(−6))³ = 4 × 10^(−18)।"
+        ]
+      }
+    },
+    "chemistry-equilibrium_Q045": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "pH = ½(pKa − log₁₀C) = ½(7 + 2) = 4.5.",
+        "hi": "pH = ½(pKa − log₁₀C) = ½(7 + 2) = 4.5।"
+      },
+      "steps": {
+        "en": [
+          "pH = ½(pKa − log₁₀C) = ½(7 + 2) = 4.5."
+        ],
+        "hi": [
+          "pH = ½(pKa − log₁₀C) = ½(7 + 2) = 4.5।"
+        ]
+      }
+    },
+    "chemistry-equilibrium_Q046": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Comparing Q = 25 with K = 12 shows the system shifts reverse (toward reactants) until Q = K.",
+        "hi": "Q = 25 और K = 12 की तुलना से निकाय पश्च दिशा (अभिकारकों की ओर) में विस्थापित होगा।"
+      },
+      "steps": {
+        "en": [
+          "Comparing Q = 25 with K = 12 shows the system shifts reverse (toward reactants) until Q = K."
+        ],
+        "hi": [
+          "Q = 25 और K = 12 की तुलना से निकाय पश्च दिशा (अभिकारकों की ओर) में विस्थापित होगा।"
+        ]
+      }
+    },
+    "chemistry-equilibrium_Q047": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "For a weak-acid/strong-base salt, pH = 7 + ½(pKa + log₁₀C) = 7 + ½(7 − 2) = 9.5.",
+        "hi": "दुर्बल अम्ल-प्रबल क्षार लवण हेतु pH = 7 + ½(7 − 2) = 9.5।"
+      },
+      "steps": {
+        "en": [
+          "For a weak-acid/strong-base salt, pH = 7 + ½(pKa + log₁₀C) = 7 + ½(7 − 2) = 9.5."
+        ],
+        "hi": [
+          "दुर्बल अम्ल-प्रबल क्षार लवण हेतु pH = 7 + ½(7 − 2) = 9.5।"
+        ]
+      }
+    },
+    "chemistry-equilibrium_Q048": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "At 298 K, pKa + pKb = pKw = 14.0, so pKb = 14.0 − 6.2 = 7.8.",
+        "hi": "298 K पर pKa + pKb = 14.0 से pKb = 14.0 − 6.2 = 7.8।"
+      },
+      "steps": {
+        "en": [
+          "At 298 K, pKa + pKb = pKw = 14.0, so pKb = 14.0 − 6.2 = 7.8."
+        ],
+        "hi": [
+          "298 K पर pKa + pKb = 14.0 से pKb = 14.0 − 6.2 = 7.8।"
+        ]
+      }
+    },
+    "chemistry-equilibrium_Q049": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "At equilibrium, n_A = 1 − α and n_B = 2α, so total moles = 1 + α = 1 + 0.4 = 1.4 mol.",
+        "hi": "साम्य पर कुल मोल = (1 − α) + 2α = 1 + α = 1.4 mol।"
+      },
+      "steps": {
+        "en": [
+          "At equilibrium, n_A = 1 − α and n_B = 2α, so total moles = 1 + α = 1 + 0.4 = 1.4 mol."
+        ],
+        "hi": [
+          "साम्य पर कुल मोल = (1 − α) + 2α = 1 + α = 1.4 mol।"
+        ]
+      }
+    },
+    "chemistry-equilibrium_Q050": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "ΔG° = −2.303RT log₁₀K = −5.7 × 4 = -22.8 kJ/mol.",
+        "hi": "ΔG° = −2.303RT log₁₀K = −5.7 × 4 = -22.8 kJ/mol।"
+      },
+      "steps": {
+        "en": [
+          "ΔG° = −2.303RT log₁₀K = −5.7 × 4 = -22.8 kJ/mol."
+        ],
+        "hi": [
+          "ΔG° = −2.303RT log₁₀K = −5.7 × 4 = -22.8 kJ/mol।"
+        ]
+      }
+    },
+    "chemistry-equilibrium_Q051": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Kp = Kc(RT)^(Δn_g) = 3 × 25^2 = 1875.",
+        "hi": "Kp = Kc(RT)^(Δn_g) = 3 × 25^2 = 1875।"
+      },
+      "steps": {
+        "en": [
+          "Kp = Kc(RT)^(Δn_g) = 3 × 25^2 = 1875."
+        ],
+        "hi": [
+          "Kp = Kc(RT)^(Δn_g) = 3 × 25^2 = 1875।"
+        ]
+      }
+    },
+    "chemistry-equilibrium_Q052": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Multiplying a reaction by 2 squares its equilibrium constant: K' = K² = 12² = 144.",
+        "hi": "समीकरण को 2 से गुणा करने पर K' = K² = 12² = 144 हो जाता है।"
+      },
+      "steps": {
+        "en": [
+          "Multiplying a reaction by 2 squares its equilibrium constant: K' = K² = 12² = 144."
+        ],
+        "hi": [
+          "समीकरण को 2 से गुणा करने पर K' = K² = 12² = 144 हो जाता है।"
+        ]
+      }
+    },
+    "chemistry-equilibrium_Q053": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "pH = pKa + log₁₀([Salt]/[Acid]) = 4.7 + (1) = 5.7.",
+        "hi": "pH = pKa + log₁₀([लवण]/[अम्ल]) = 4.7 + (1) = 5.7।"
+      },
+      "steps": {
+        "en": [
+          "pH = pKa + log₁₀([Salt]/[Acid]) = 4.7 + (1) = 5.7."
+        ],
+        "hi": [
+          "pH = pKa + log₁₀([लवण]/[अम्ल]) = 4.7 + (1) = 5.7।"
+        ]
+      }
+    },
+    "chemistry-equilibrium_Q054": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "For AB₂ ⇌ A²⁺ + 2B⁻, Ksp = s(2s)² = 4s³ = 4 × (10^(−3))³ = 4 × 10^(−9).",
+        "hi": "AB₂ हेतु Ksp = 4s³ = 4 × (10^(−3))³ = 4 × 10^(−9)।"
+      },
+      "steps": {
+        "en": [
+          "For AB₂ ⇌ A²⁺ + 2B⁻, Ksp = s(2s)² = 4s³ = 4 × (10^(−3))³ = 4 × 10^(−9)."
+        ],
+        "hi": [
+          "AB₂ हेतु Ksp = 4s³ = 4 × (10^(−3))³ = 4 × 10^(−9)।"
+        ]
+      }
+    },
+    "chemistry-equilibrium_Q055": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "pH = ½(pKa − log₁₀C) = ½(4 + 4) = 4.0.",
+        "hi": "pH = ½(pKa − log₁₀C) = ½(4 + 4) = 4.0।"
+      },
+      "steps": {
+        "en": [
+          "pH = ½(pKa − log₁₀C) = ½(4 + 4) = 4.0."
+        ],
+        "hi": [
+          "pH = ½(pKa − log₁₀C) = ½(4 + 4) = 4.0।"
+        ]
+      }
+    },
+    "chemistry-equilibrium_Q056": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Comparing Q = 30 with K = 60 shows the system shifts forward (toward products) until Q = K.",
+        "hi": "Q = 30 और K = 60 की तुलना से निकाय अग्र दिशा (उत्पादों की ओर) में विस्थापित होगा।"
+      },
+      "steps": {
+        "en": [
+          "Comparing Q = 30 with K = 60 shows the system shifts forward (toward products) until Q = K."
+        ],
+        "hi": [
+          "Q = 30 और K = 60 की तुलना से निकाय अग्र दिशा (उत्पादों की ओर) में विस्थापित होगा।"
+        ]
+      }
+    },
+    "chemistry-equilibrium_Q057": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "For a weak-acid/strong-base salt, pH = 7 + ½(pKa + log₁₀C) = 7 + ½(4 − 4) = 7.0.",
+        "hi": "दुर्बल अम्ल-प्रबल क्षार लवण हेतु pH = 7 + ½(4 − 4) = 7.0।"
+      },
+      "steps": {
+        "en": [
+          "For a weak-acid/strong-base salt, pH = 7 + ½(pKa + log₁₀C) = 7 + ½(4 − 4) = 7.0."
+        ],
+        "hi": [
+          "दुर्बल अम्ल-प्रबल क्षार लवण हेतु pH = 7 + ½(4 − 4) = 7.0।"
+        ]
+      }
+    },
+    "chemistry-equilibrium_Q058": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "At 298 K, pKa + pKb = pKw = 14.0, so pKb = 14.0 − 7.2 = 6.8.",
+        "hi": "298 K पर pKa + pKb = 14.0 से pKb = 14.0 − 7.2 = 6.8।"
+      },
+      "steps": {
+        "en": [
+          "At 298 K, pKa + pKb = pKw = 14.0, so pKb = 14.0 − 7.2 = 6.8."
+        ],
+        "hi": [
+          "298 K पर pKa + pKb = 14.0 से pKb = 14.0 − 7.2 = 6.8।"
+        ]
+      }
+    },
+    "chemistry-equilibrium_Q059": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "At equilibrium, n_A = 1 − α and n_B = 2α, so total moles = 1 + α = 1 + 0.5 = 1.5 mol.",
+        "hi": "साम्य पर कुल मोल = (1 − α) + 2α = 1 + α = 1.5 mol।"
+      },
+      "steps": {
+        "en": [
+          "At equilibrium, n_A = 1 − α and n_B = 2α, so total moles = 1 + α = 1 + 0.5 = 1.5 mol."
+        ],
+        "hi": [
+          "साम्य पर कुल मोल = (1 − α) + 2α = 1 + α = 1.5 mol।"
+        ]
+      }
+    },
+    "chemistry-equilibrium_Q060": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "ΔG° = −2.303RT log₁₀K = −5.7 × 5 = -28.5 kJ/mol.",
+        "hi": "ΔG° = −2.303RT log₁₀K = −5.7 × 5 = -28.5 kJ/mol।"
+      },
+      "steps": {
+        "en": [
+          "ΔG° = −2.303RT log₁₀K = −5.7 × 5 = -28.5 kJ/mol."
+        ],
+        "hi": [
+          "ΔG° = −2.303RT log₁₀K = −5.7 × 5 = -28.5 kJ/mol।"
+        ]
+      }
+    },
+    "chemistry-equilibrium_Q061": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Kp = Kc(RT)^(Δn_g) = 3 × 25^3 = 46875.",
+        "hi": "Kp = Kc(RT)^(Δn_g) = 3 × 25^3 = 46875।"
+      },
+      "steps": {
+        "en": [
+          "Kp = Kc(RT)^(Δn_g) = 3 × 25^3 = 46875."
+        ],
+        "hi": [
+          "Kp = Kc(RT)^(Δn_g) = 3 × 25^3 = 46875।"
+        ]
+      }
+    },
+    "chemistry-equilibrium_Q062": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Halving the equation takes the square root of K: K' = √16 = 4.",
+        "hi": "समीकरण आधा करने पर K' = √K = √16 = 4 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Halving the equation takes the square root of K: K' = √16 = 4."
+        ],
+        "hi": [
+          "समीकरण आधा करने पर K' = √K = √16 = 4 प्राप्त होता है।"
+        ]
+      }
+    },
+    "chemistry-equilibrium_Q063": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "pH = pKa + log₁₀([Salt]/[Acid]) = 5.7 + (1) = 6.7.",
+        "hi": "pH = pKa + log₁₀([लवण]/[अम्ल]) = 5.7 + (1) = 6.7।"
+      },
+      "steps": {
+        "en": [
+          "pH = pKa + log₁₀([Salt]/[Acid]) = 5.7 + (1) = 6.7."
+        ],
+        "hi": [
+          "pH = pKa + log₁₀([लवण]/[अम्ल]) = 5.7 + (1) = 6.7।"
+        ]
+      }
+    },
+    "chemistry-equilibrium_Q064": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "For AB₂ ⇌ A²⁺ + 2B⁻, Ksp = s(2s)² = 4s³ = 4 × (10^(−4))³ = 4 × 10^(−12).",
+        "hi": "AB₂ हेतु Ksp = 4s³ = 4 × (10^(−4))³ = 4 × 10^(−12)।"
+      },
+      "steps": {
+        "en": [
+          "For AB₂ ⇌ A²⁺ + 2B⁻, Ksp = s(2s)² = 4s³ = 4 × (10^(−4))³ = 4 × 10^(−12)."
+        ],
+        "hi": [
+          "AB₂ हेतु Ksp = 4s³ = 4 × (10^(−4))³ = 4 × 10^(−12)।"
+        ]
+      }
+    },
+    "chemistry-equilibrium_Q065": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "pH = ½(pKa − log₁₀C) = ½(5 + 4) = 4.5.",
+        "hi": "pH = ½(pKa − log₁₀C) = ½(5 + 4) = 4.5।"
+      },
+      "steps": {
+        "en": [
+          "pH = ½(pKa − log₁₀C) = ½(5 + 4) = 4.5."
+        ],
+        "hi": [
+          "pH = ½(pKa − log₁₀C) = ½(5 + 4) = 4.5।"
+        ]
+      }
+    },
+    "chemistry-equilibrium_Q066": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Comparing Q = 35 with K = 17 shows the system shifts reverse (toward reactants) until Q = K.",
+        "hi": "Q = 35 और K = 17 की तुलना से निकाय पश्च दिशा (अभिकारकों की ओर) में विस्थापित होगा।"
+      },
+      "steps": {
+        "en": [
+          "Comparing Q = 35 with K = 17 shows the system shifts reverse (toward reactants) until Q = K."
+        ],
+        "hi": [
+          "Q = 35 और K = 17 की तुलना से निकाय पश्च दिशा (अभिकारकों की ओर) में विस्थापित होगा।"
+        ]
+      }
+    },
+    "chemistry-equilibrium_Q067": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "For a weak-acid/strong-base salt, pH = 7 + ½(pKa + log₁₀C) = 7 + ½(5 − 4) = 7.5.",
+        "hi": "दुर्बल अम्ल-प्रबल क्षार लवण हेतु pH = 7 + ½(5 − 4) = 7.5।"
+      },
+      "steps": {
+        "en": [
+          "For a weak-acid/strong-base salt, pH = 7 + ½(pKa + log₁₀C) = 7 + ½(5 − 4) = 7.5."
+        ],
+        "hi": [
+          "दुर्बल अम्ल-प्रबल क्षार लवण हेतु pH = 7 + ½(5 − 4) = 7.5।"
+        ]
+      }
+    },
+    "chemistry-equilibrium_Q068": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "At 298 K, pKa + pKb = pKw = 14.0, so pKb = 14.0 − 8.2 = 5.8.",
+        "hi": "298 K पर pKa + pKb = 14.0 से pKb = 14.0 − 8.2 = 5.8।"
+      },
+      "steps": {
+        "en": [
+          "At 298 K, pKa + pKb = pKw = 14.0, so pKb = 14.0 − 8.2 = 5.8."
+        ],
+        "hi": [
+          "298 K पर pKa + pKb = 14.0 से pKb = 14.0 − 8.2 = 5.8।"
+        ]
+      }
+    },
+    "chemistry-equilibrium_Q069": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "At equilibrium, n_A = 1 − α and n_B = 2α, so total moles = 1 + α = 1 + 0.6 = 1.6 mol.",
+        "hi": "साम्य पर कुल मोल = (1 − α) + 2α = 1 + α = 1.6 mol।"
+      },
+      "steps": {
+        "en": [
+          "At equilibrium, n_A = 1 − α and n_B = 2α, so total moles = 1 + α = 1 + 0.6 = 1.6 mol."
+        ],
+        "hi": [
+          "साम्य पर कुल मोल = (1 − α) + 2α = 1 + α = 1.6 mol।"
+        ]
+      }
+    },
+    "chemistry-equilibrium_Q070": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "ΔG° = −2.303RT log₁₀K = −5.7 × 1 = -5.7 kJ/mol.",
+        "hi": "ΔG° = −2.303RT log₁₀K = −5.7 × 1 = -5.7 kJ/mol।"
+      },
+      "steps": {
+        "en": [
+          "ΔG° = −2.303RT log₁₀K = −5.7 × 1 = -5.7 kJ/mol."
+        ],
+        "hi": [
+          "ΔG° = −2.303RT log₁₀K = −5.7 × 1 = -5.7 kJ/mol।"
+        ]
+      }
+    },
+    "chemistry-equilibrium_Q071": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Kp = Kc(RT)^(Δn_g) = 4 × 25^1 = 100.",
+        "hi": "Kp = Kc(RT)^(Δn_g) = 4 × 25^1 = 100।"
+      },
+      "steps": {
+        "en": [
+          "Kp = Kc(RT)^(Δn_g) = 4 × 25^1 = 100."
+        ],
+        "hi": [
+          "Kp = Kc(RT)^(Δn_g) = 4 × 25^1 = 100।"
+        ]
+      }
+    },
+    "chemistry-equilibrium_Q072": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Multiplying a reaction by 2 squares its equilibrium constant: K' = K² = 4² = 16.",
+        "hi": "समीकरण को 2 से गुणा करने पर K' = K² = 4² = 16 हो जाता है।"
+      },
+      "steps": {
+        "en": [
+          "Multiplying a reaction by 2 squares its equilibrium constant: K' = K² = 4² = 16."
+        ],
+        "hi": [
+          "समीकरण को 2 से गुणा करने पर K' = K² = 4² = 16 हो जाता है।"
+        ]
+      }
+    },
+    "chemistry-equilibrium_Q073": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "pH = pKa + log₁₀([Salt]/[Acid]) = 6.7 + (1) = 7.7.",
+        "hi": "pH = pKa + log₁₀([लवण]/[अम्ल]) = 6.7 + (1) = 7.7।"
+      },
+      "steps": {
+        "en": [
+          "pH = pKa + log₁₀([Salt]/[Acid]) = 6.7 + (1) = 7.7."
+        ],
+        "hi": [
+          "pH = pKa + log₁₀([लवण]/[अम्ल]) = 6.7 + (1) = 7.7।"
+        ]
+      }
+    },
+    "chemistry-equilibrium_Q074": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "For AB₂ ⇌ A²⁺ + 2B⁻, Ksp = s(2s)² = 4s³ = 4 × (10^(−5))³ = 4 × 10^(−15).",
+        "hi": "AB₂ हेतु Ksp = 4s³ = 4 × (10^(−5))³ = 4 × 10^(−15)।"
+      },
+      "steps": {
+        "en": [
+          "For AB₂ ⇌ A²⁺ + 2B⁻, Ksp = s(2s)² = 4s³ = 4 × (10^(−5))³ = 4 × 10^(−15)."
+        ],
+        "hi": [
+          "AB₂ हेतु Ksp = 4s³ = 4 × (10^(−5))³ = 4 × 10^(−15)।"
+        ]
+      }
+    },
+    "chemistry-equilibrium_Q075": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "pH = ½(pKa − log₁₀C) = ½(6 + 4) = 5.0.",
+        "hi": "pH = ½(pKa − log₁₀C) = ½(6 + 4) = 5.0।"
+      },
+      "steps": {
+        "en": [
+          "pH = ½(pKa − log₁₀C) = ½(6 + 4) = 5.0."
+        ],
+        "hi": [
+          "pH = ½(pKa − log₁₀C) = ½(6 + 4) = 5.0।"
+        ]
+      }
+    },
+    "chemistry-equilibrium_Q076": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "K_p = α²P/(1 − α²) = (1/9×8)/(1 − 1/9) = 1 atm.",
+        "hi": "K_p = α²P/(1 − α²) = 1 atm।"
+      },
+      "steps": {
+        "en": [
+          "Use K_p = α²P/(1 − α²).",
+          "K_p = 1 atm."
+        ],
+        "hi": [
+          "K_p = α²P/(1 − α²) का उपयोग करें।",
+          "K_p = 1 atm।"
+        ]
+      }
+    },
+    "chemistry-equilibrium_Q077": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "For a salt of weak acid and weak base, pH = 7 + ½(pK_a − pK_b) = 7.01.",
+        "hi": "दुर्बल अम्ल व दुर्बल क्षार के लवण के लिए pH = 7 + ½(pK_a − pK_b) = 7.01।"
+      },
+      "steps": {
+        "en": [
+          "Use pH = 7 + ½(pK_a − pK_b).",
+          "pH = 7.01."
+        ],
+        "hi": [
+          "pH = 7 + ½(pK_a − pK_b) लागू करें।",
+          "pH = 7.01।"
+        ]
+      }
+    },
+    "chemistry-equilibrium_Q078": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Comparing Q = 40 with K = 80 shows the system shifts forward (toward products) until Q = K.",
+        "hi": "Q = 40 और K = 80 की तुलना से निकाय अग्र दिशा (उत्पादों की ओर) में विस्थापित होगा।"
+      },
+      "steps": {
+        "en": [
+          "Comparing Q = 40 with K = 80 shows the system shifts forward (toward products) until Q = K."
+        ],
+        "hi": [
+          "Q = 40 और K = 80 की तुलना से निकाय अग्र दिशा (उत्पादों की ओर) में विस्थापित होगा।"
+        ]
+      }
+    },
+    "chemistry-equilibrium_Q079": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "For a weak-acid/strong-base salt, pH = 7 + ½(pKa + log₁₀C) = 7 + ½(6 − 4) = 8.0.",
+        "hi": "दुर्बल अम्ल-प्रबल क्षार लवण हेतु pH = 7 + ½(6 − 4) = 8.0।"
+      },
+      "steps": {
+        "en": [
+          "For a weak-acid/strong-base salt, pH = 7 + ½(pKa + log₁₀C) = 7 + ½(6 − 4) = 8.0."
+        ],
+        "hi": [
+          "दुर्बल अम्ल-प्रबल क्षार लवण हेतु pH = 7 + ½(6 − 4) = 8.0।"
+        ]
+      }
+    },
+    "chemistry-equilibrium_Q080": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "At 298 K, pKa + pKb = pKw = 14.0, so pKb = 14.0 − 9.2 = 4.8.",
+        "hi": "298 K पर pKa + pKb = 14.0 से pKb = 14.0 − 9.2 = 4.8।"
+      },
+      "steps": {
+        "en": [
+          "At 298 K, pKa + pKb = pKw = 14.0, so pKb = 14.0 − 9.2 = 4.8."
+        ],
+        "hi": [
+          "298 K पर pKa + pKb = 14.0 से pKb = 14.0 − 9.2 = 4.8।"
+        ]
+      }
+    },
+    "chemistry-equilibrium_Q081": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "At equilibrium, n_A = 1 − α and n_B = 2α, so total moles = 1 + α = 1 + 0.1 = 1.1 mol.",
+        "hi": "साम्य पर कुल मोल = (1 − α) + 2α = 1 + α = 1.1 mol।"
+      },
+      "steps": {
+        "en": [
+          "At equilibrium, n_A = 1 − α and n_B = 2α, so total moles = 1 + α = 1 + 0.1 = 1.1 mol."
+        ],
+        "hi": [
+          "साम्य पर कुल मोल = (1 − α) + 2α = 1 + α = 1.1 mol।"
+        ]
+      }
+    },
+    "chemistry-equilibrium_Q082": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "ΔG° = −2.303RT log₁₀K = −5.7 × 2 = -11.4 kJ/mol.",
+        "hi": "ΔG° = −2.303RT log₁₀K = −5.7 × 2 = -11.4 kJ/mol।"
+      },
+      "steps": {
+        "en": [
+          "ΔG° = −2.303RT log₁₀K = −5.7 × 2 = -11.4 kJ/mol."
+        ],
+        "hi": [
+          "ΔG° = −2.303RT log₁₀K = −5.7 × 2 = -11.4 kJ/mol।"
+        ]
+      }
+    },
+    "chemistry-equilibrium_Q083": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Kp = Kc(RT)^(Δn_g) = 4 × 25^2 = 2500.",
+        "hi": "Kp = Kc(RT)^(Δn_g) = 4 × 25^2 = 2500।"
+      },
+      "steps": {
+        "en": [
+          "Kp = Kc(RT)^(Δn_g) = 4 × 25^2 = 2500."
+        ],
+        "hi": [
+          "Kp = Kc(RT)^(Δn_g) = 4 × 25^2 = 2500।"
+        ]
+      }
+    },
+    "chemistry-equilibrium_Q084": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Halving the equation takes the square root of K: K' = √25 = 5.",
+        "hi": "समीकरण आधा करने पर K' = √K = √25 = 5 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Halving the equation takes the square root of K: K' = √25 = 5."
+        ],
+        "hi": [
+          "समीकरण आधा करने पर K' = √K = √25 = 5 प्राप्त होता है।"
+        ]
+      }
+    },
+    "chemistry-equilibrium_Q085": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "pH = pKa + log₁₀([Salt]/[Acid]) = 7.7 + (1) = 8.7.",
+        "hi": "pH = pKa + log₁₀([लवण]/[अम्ल]) = 7.7 + (1) = 8.7।"
+      },
+      "steps": {
+        "en": [
+          "pH = pKa + log₁₀([Salt]/[Acid]) = 7.7 + (1) = 8.7."
+        ],
+        "hi": [
+          "pH = pKa + log₁₀([लवण]/[अम्ल]) = 7.7 + (1) = 8.7।"
+        ]
+      }
+    },
+    "chemistry-equilibrium_Q086": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "For AB₂ ⇌ A²⁺ + 2B⁻, Ksp = s(2s)² = 4s³ = 4 × (10^(−6))³ = 4 × 10^(−18).",
+        "hi": "AB₂ हेतु Ksp = 4s³ = 4 × (10^(−6))³ = 4 × 10^(−18)।"
+      },
+      "steps": {
+        "en": [
+          "For AB₂ ⇌ A²⁺ + 2B⁻, Ksp = s(2s)² = 4s³ = 4 × (10^(−6))³ = 4 × 10^(−18)."
+        ],
+        "hi": [
+          "AB₂ हेतु Ksp = 4s³ = 4 × (10^(−6))³ = 4 × 10^(−18)।"
+        ]
+      }
+    },
+    "chemistry-equilibrium_Q087": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "pH = ½(pKa − log₁₀C) = ½(7 + 4) = 5.5.",
+        "hi": "pH = ½(pKa − log₁₀C) = ½(7 + 4) = 5.5।"
+      },
+      "steps": {
+        "en": [
+          "pH = ½(pKa − log₁₀C) = ½(7 + 4) = 5.5."
+        ],
+        "hi": [
+          "pH = ½(pKa − log₁₀C) = ½(7 + 4) = 5.5।"
+        ]
+      }
+    },
+    "chemistry-equilibrium_Q088": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Comparing Q = 45 with K = 22 shows the system shifts reverse (toward reactants) until Q = K.",
+        "hi": "Q = 45 और K = 22 की तुलना से निकाय पश्च दिशा (अभिकारकों की ओर) में विस्थापित होगा।"
+      },
+      "steps": {
+        "en": [
+          "Comparing Q = 45 with K = 22 shows the system shifts reverse (toward reactants) until Q = K."
+        ],
+        "hi": [
+          "Q = 45 और K = 22 की तुलना से निकाय पश्च दिशा (अभिकारकों की ओर) में विस्थापित होगा।"
+        ]
+      }
+    },
+    "chemistry-equilibrium_Q089": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "For a weak-acid/strong-base salt, pH = 7 + ½(pKa + log₁₀C) = 7 + ½(7 − 4) = 8.5.",
+        "hi": "दुर्बल अम्ल-प्रबल क्षार लवण हेतु pH = 7 + ½(7 − 4) = 8.5।"
+      },
+      "steps": {
+        "en": [
+          "For a weak-acid/strong-base salt, pH = 7 + ½(pKa + log₁₀C) = 7 + ½(7 − 4) = 8.5."
+        ],
+        "hi": [
+          "दुर्बल अम्ल-प्रबल क्षार लवण हेतु pH = 7 + ½(7 − 4) = 8.5।"
+        ]
+      }
+    },
+    "chemistry-equilibrium_Q090": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "At 298 K, pKa + pKb = pKw = 14.0, so pKb = 14.0 − 3.2 = 10.8.",
+        "hi": "298 K पर pKa + pKb = 14.0 से pKb = 14.0 − 3.2 = 10.8।"
+      },
+      "steps": {
+        "en": [
+          "At 298 K, pKa + pKb = pKw = 14.0, so pKb = 14.0 − 3.2 = 10.8."
+        ],
+        "hi": [
+          "298 K पर pKa + pKb = 14.0 से pKb = 14.0 − 3.2 = 10.8।"
+        ]
+      }
+    },
+    "chemistry-equilibrium_Q091": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "At equilibrium, n_A = 1 − α and n_B = 2α, so total moles = 1 + α = 1 + 0.2 = 1.2 mol.",
+        "hi": "साम्य पर कुल मोल = (1 − α) + 2α = 1 + α = 1.2 mol।"
+      },
+      "steps": {
+        "en": [
+          "At equilibrium, n_A = 1 − α and n_B = 2α, so total moles = 1 + α = 1 + 0.2 = 1.2 mol."
+        ],
+        "hi": [
+          "साम्य पर कुल मोल = (1 − α) + 2α = 1 + α = 1.2 mol।"
+        ]
+      }
+    },
+    "chemistry-equilibrium_Q092": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "ΔG° = −2.303RT log₁₀K = −5.7 × 3 = -17.1 kJ/mol.",
+        "hi": "ΔG° = −2.303RT log₁₀K = −5.7 × 3 = -17.1 kJ/mol।"
+      },
+      "steps": {
+        "en": [
+          "ΔG° = −2.303RT log₁₀K = −5.7 × 3 = -17.1 kJ/mol."
+        ],
+        "hi": [
+          "ΔG° = −2.303RT log₁₀K = −5.7 × 3 = -17.1 kJ/mol।"
+        ]
+      }
+    },
+    "chemistry-equilibrium_Q093": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Kp = Kc(RT)^(Δn_g) = 4 × 25^3 = 62500.",
+        "hi": "Kp = Kc(RT)^(Δn_g) = 4 × 25^3 = 62500।"
+      },
+      "steps": {
+        "en": [
+          "Kp = Kc(RT)^(Δn_g) = 4 × 25^3 = 62500."
+        ],
+        "hi": [
+          "Kp = Kc(RT)^(Δn_g) = 4 × 25^3 = 62500।"
+        ]
+      }
+    },
+    "chemistry-equilibrium_Q094": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Multiplying a reaction by 2 squares its equilibrium constant: K' = K² = 8² = 64.",
+        "hi": "समीकरण को 2 से गुणा करने पर K' = K² = 8² = 64 हो जाता है।"
+      },
+      "steps": {
+        "en": [
+          "Multiplying a reaction by 2 squares its equilibrium constant: K' = K² = 8² = 64."
+        ],
+        "hi": [
+          "समीकरण को 2 से गुणा करने पर K' = K² = 8² = 64 हो जाता है।"
+        ]
+      }
+    },
+    "chemistry-equilibrium_Q095": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "pH = pKa + log₁₀([Salt]/[Acid]) = 4.7 + (-1) = 3.7.",
+        "hi": "pH = pKa + log₁₀([लवण]/[अम्ल]) = 4.7 + (-1) = 3.7।"
+      },
+      "steps": {
+        "en": [
+          "pH = pKa + log₁₀([Salt]/[Acid]) = 4.7 + (-1) = 3.7."
+        ],
+        "hi": [
+          "pH = pKa + log₁₀([लवण]/[अम्ल]) = 4.7 + (-1) = 3.7।"
+        ]
+      }
+    },
+    "chemistry-equilibrium_Q096": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "For AB₂ ⇌ A²⁺ + 2B⁻, Ksp = s(2s)² = 4s³ = 4 × (10^(−3))³ = 4 × 10^(−9).",
+        "hi": "AB₂ हेतु Ksp = 4s³ = 4 × (10^(−3))³ = 4 × 10^(−9)।"
+      },
+      "steps": {
+        "en": [
+          "For AB₂ ⇌ A²⁺ + 2B⁻, Ksp = s(2s)² = 4s³ = 4 × (10^(−3))³ = 4 × 10^(−9)."
+        ],
+        "hi": [
+          "AB₂ हेतु Ksp = 4s³ = 4 × (10^(−3))³ = 4 × 10^(−9)।"
+        ]
+      }
+    },
+    "chemistry-equilibrium_Q097": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "pH = ½(pKa − log₁₀C) = ½(4 + 6) = 5.0.",
+        "hi": "pH = ½(pKa − log₁₀C) = ½(4 + 6) = 5.0।"
+      },
+      "steps": {
+        "en": [
+          "pH = ½(pKa − log₁₀C) = ½(4 + 6) = 5.0."
+        ],
+        "hi": [
+          "pH = ½(pKa − log₁₀C) = ½(4 + 6) = 5.0।"
+        ]
+      }
+    },
+    "chemistry-equilibrium_Q098": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Comparing Q = 50 with K = 100 shows the system shifts forward (toward products) until Q = K.",
+        "hi": "Q = 50 और K = 100 की तुलना से निकाय अग्र दिशा (उत्पादों की ओर) में विस्थापित होगा।"
+      },
+      "steps": {
+        "en": [
+          "Comparing Q = 50 with K = 100 shows the system shifts forward (toward products) until Q = K."
+        ],
+        "hi": [
+          "Q = 50 और K = 100 की तुलना से निकाय अग्र दिशा (उत्पादों की ओर) में विस्थापित होगा।"
+        ]
+      }
+    },
+    "chemistry-equilibrium_Q099": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "For a weak-acid/strong-base salt, pH = 7 + ½(pKa + log₁₀C) = 7 + ½(4 − 2) = 8.0.",
+        "hi": "दुर्बल अम्ल-प्रबल क्षार लवण हेतु pH = 7 + ½(4 − 2) = 8.0।"
+      },
+      "steps": {
+        "en": [
+          "For a weak-acid/strong-base salt, pH = 7 + ½(pKa + log₁₀C) = 7 + ½(4 − 2) = 8.0."
+        ],
+        "hi": [
+          "दुर्बल अम्ल-प्रबल क्षार लवण हेतु pH = 7 + ½(4 − 2) = 8.0।"
+        ]
+      }
+    },
+    "chemistry-equilibrium_Q100": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "At 298 K, pKa + pKb = pKw = 14.0, so pKb = 14.0 − 4.2 = 9.8.",
+        "hi": "298 K पर pKa + pKb = 14.0 से pKb = 14.0 − 4.2 = 9.8।"
+      },
+      "steps": {
+        "en": [
+          "At 298 K, pKa + pKb = pKw = 14.0, so pKb = 14.0 − 4.2 = 9.8."
+        ],
+        "hi": [
+          "298 K पर pKa + pKb = 14.0 से pKb = 14.0 − 4.2 = 9.8।"
+        ]
+      }
+    },
+    "chemistry-equilibrium_Q101": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "At equilibrium, n_A = 1 − α and n_B = 2α, so total moles = 1 + α = 1 + 0.3 = 1.3 mol.",
+        "hi": "साम्य पर कुल मोल = (1 − α) + 2α = 1 + α = 1.3 mol।"
+      },
+      "steps": {
+        "en": [
+          "At equilibrium, n_A = 1 − α and n_B = 2α, so total moles = 1 + α = 1 + 0.3 = 1.3 mol."
+        ],
+        "hi": [
+          "साम्य पर कुल मोल = (1 − α) + 2α = 1 + α = 1.3 mol।"
+        ]
+      }
+    },
+    "chemistry-equilibrium_Q102": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "ΔG° = −2.303RT log₁₀K = −5.7 × 4 = -22.8 kJ/mol.",
+        "hi": "ΔG° = −2.303RT log₁₀K = −5.7 × 4 = -22.8 kJ/mol।"
+      },
+      "steps": {
+        "en": [
+          "ΔG° = −2.303RT log₁₀K = −5.7 × 4 = -22.8 kJ/mol."
+        ],
+        "hi": [
+          "ΔG° = −2.303RT log₁₀K = −5.7 × 4 = -22.8 kJ/mol।"
+        ]
+      }
+    },
+    "chemistry-equilibrium_Q103": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Kp = Kc(RT)^(Δn_g) = 5 × 25^1 = 125.",
+        "hi": "Kp = Kc(RT)^(Δn_g) = 5 × 25^1 = 125।"
+      },
+      "steps": {
+        "en": [
+          "Kp = Kc(RT)^(Δn_g) = 5 × 25^1 = 125."
+        ],
+        "hi": [
+          "Kp = Kc(RT)^(Δn_g) = 5 × 25^1 = 125।"
+        ]
+      }
+    },
+    "chemistry-equilibrium_Q104": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Halving the equation takes the square root of K: K' = √36 = 6.",
+        "hi": "समीकरण आधा करने पर K' = √K = √36 = 6 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Halving the equation takes the square root of K: K' = √36 = 6."
+        ],
+        "hi": [
+          "समीकरण आधा करने पर K' = √K = √36 = 6 प्राप्त होता है।"
+        ]
+      }
+    },
+    "chemistry-equilibrium_Q105": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "pH = pKa + log₁₀([Salt]/[Acid]) = 5.7 + (-1) = 4.7.",
+        "hi": "pH = pKa + log₁₀([लवण]/[अम्ल]) = 5.7 + (-1) = 4.7।"
+      },
+      "steps": {
+        "en": [
+          "pH = pKa + log₁₀([Salt]/[Acid]) = 5.7 + (-1) = 4.7."
+        ],
+        "hi": [
+          "pH = pKa + log₁₀([लवण]/[अम्ल]) = 5.7 + (-1) = 4.7।"
+        ]
+      }
+    },
+    "chemistry-equilibrium_Q106": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "For AB₂ ⇌ A²⁺ + 2B⁻, Ksp = s(2s)² = 4s³ = 4 × (10^(−4))³ = 4 × 10^(−12).",
+        "hi": "AB₂ हेतु Ksp = 4s³ = 4 × (10^(−4))³ = 4 × 10^(−12)।"
+      },
+      "steps": {
+        "en": [
+          "For AB₂ ⇌ A²⁺ + 2B⁻, Ksp = s(2s)² = 4s³ = 4 × (10^(−4))³ = 4 × 10^(−12)."
+        ],
+        "hi": [
+          "AB₂ हेतु Ksp = 4s³ = 4 × (10^(−4))³ = 4 × 10^(−12)।"
+        ]
+      }
+    },
+    "chemistry-equilibrium_Q107": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "pH = ½(pKa − log₁₀C) = ½(5 + 6) = 5.5.",
+        "hi": "pH = ½(pKa − log₁₀C) = ½(5 + 6) = 5.5।"
+      },
+      "steps": {
+        "en": [
+          "pH = ½(pKa − log₁₀C) = ½(5 + 6) = 5.5."
+        ],
+        "hi": [
+          "pH = ½(pKa − log₁₀C) = ½(5 + 6) = 5.5।"
+        ]
+      }
+    },
+    "chemistry-equilibrium_Q108": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Comparing Q = 55 with K = 27 shows the system shifts reverse (toward reactants) until Q = K.",
+        "hi": "Q = 55 और K = 27 की तुलना से निकाय पश्च दिशा (अभिकारकों की ओर) में विस्थापित होगा।"
+      },
+      "steps": {
+        "en": [
+          "Comparing Q = 55 with K = 27 shows the system shifts reverse (toward reactants) until Q = K."
+        ],
+        "hi": [
+          "Q = 55 और K = 27 की तुलना से निकाय पश्च दिशा (अभिकारकों की ओर) में विस्थापित होगा।"
+        ]
+      }
+    },
+    "chemistry-equilibrium_Q109": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "For a weak-acid/strong-base salt, pH = 7 + ½(pKa + log₁₀C) = 7 + ½(5 − 2) = 8.5.",
+        "hi": "दुर्बल अम्ल-प्रबल क्षार लवण हेतु pH = 7 + ½(5 − 2) = 8.5।"
+      },
+      "steps": {
+        "en": [
+          "For a weak-acid/strong-base salt, pH = 7 + ½(pKa + log₁₀C) = 7 + ½(5 − 2) = 8.5."
+        ],
+        "hi": [
+          "दुर्बल अम्ल-प्रबल क्षार लवण हेतु pH = 7 + ½(5 − 2) = 8.5।"
+        ]
+      }
+    },
+    "chemistry-equilibrium_Q110": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "At 298 K, pKa + pKb = pKw = 14.0, so pKb = 14.0 − 5.2 = 8.8.",
+        "hi": "298 K पर pKa + pKb = 14.0 से pKb = 14.0 − 5.2 = 8.8।"
+      },
+      "steps": {
+        "en": [
+          "At 298 K, pKa + pKb = pKw = 14.0, so pKb = 14.0 − 5.2 = 8.8."
+        ],
+        "hi": [
+          "298 K पर pKa + pKb = 14.0 से pKb = 14.0 − 5.2 = 8.8।"
+        ]
+      }
+    },
+    "chemistry-equilibrium_Q111": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "At equilibrium, n_A = 1 − α and n_B = 2α, so total moles = 1 + α = 1 + 0.4 = 1.4 mol.",
+        "hi": "साम्य पर कुल मोल = (1 − α) + 2α = 1 + α = 1.4 mol।"
+      },
+      "steps": {
+        "en": [
+          "At equilibrium, n_A = 1 − α and n_B = 2α, so total moles = 1 + α = 1 + 0.4 = 1.4 mol."
+        ],
+        "hi": [
+          "साम्य पर कुल मोल = (1 − α) + 2α = 1 + α = 1.4 mol।"
+        ]
+      }
+    },
+    "chemistry-equilibrium_Q112": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "ΔG° = −2.303RT log₁₀K = −5.7 × 5 = -28.5 kJ/mol.",
+        "hi": "ΔG° = −2.303RT log₁₀K = −5.7 × 5 = -28.5 kJ/mol।"
+      },
+      "steps": {
+        "en": [
+          "ΔG° = −2.303RT log₁₀K = −5.7 × 5 = -28.5 kJ/mol."
+        ],
+        "hi": [
+          "ΔG° = −2.303RT log₁₀K = −5.7 × 5 = -28.5 kJ/mol।"
+        ]
+      }
+    },
+    "chemistry-equilibrium_Q113": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Kp = Kc(RT)^(Δn_g) = 5 × 25^2 = 3125.",
+        "hi": "Kp = Kc(RT)^(Δn_g) = 5 × 25^2 = 3125।"
+      },
+      "steps": {
+        "en": [
+          "Kp = Kc(RT)^(Δn_g) = 5 × 25^2 = 3125."
+        ],
+        "hi": [
+          "Kp = Kc(RT)^(Δn_g) = 5 × 25^2 = 3125।"
+        ]
+      }
+    },
+    "chemistry-equilibrium_Q114": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Multiplying a reaction by 2 squares its equilibrium constant: K' = K² = 12² = 144.",
+        "hi": "समीकरण को 2 से गुणा करने पर K' = K² = 12² = 144 हो जाता है।"
+      },
+      "steps": {
+        "en": [
+          "Multiplying a reaction by 2 squares its equilibrium constant: K' = K² = 12² = 144."
+        ],
+        "hi": [
+          "समीकरण को 2 से गुणा करने पर K' = K² = 12² = 144 हो जाता है।"
+        ]
+      }
+    },
+    "chemistry-equilibrium_Q115": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "pH = pKa + log₁₀([Salt]/[Acid]) = 6.7 + (-1) = 5.7.",
+        "hi": "pH = pKa + log₁₀([लवण]/[अम्ल]) = 6.7 + (-1) = 5.7।"
+      },
+      "steps": {
+        "en": [
+          "pH = pKa + log₁₀([Salt]/[Acid]) = 6.7 + (-1) = 5.7."
+        ],
+        "hi": [
+          "pH = pKa + log₁₀([लवण]/[अम्ल]) = 6.7 + (-1) = 5.7।"
+        ]
+      }
+    },
+    "chemistry-equilibrium_Q116": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "For AB₂ ⇌ A²⁺ + 2B⁻, Ksp = s(2s)² = 4s³ = 4 × (10^(−5))³ = 4 × 10^(−15).",
+        "hi": "AB₂ हेतु Ksp = 4s³ = 4 × (10^(−5))³ = 4 × 10^(−15)।"
+      },
+      "steps": {
+        "en": [
+          "For AB₂ ⇌ A²⁺ + 2B⁻, Ksp = s(2s)² = 4s³ = 4 × (10^(−5))³ = 4 × 10^(−15)."
+        ],
+        "hi": [
+          "AB₂ हेतु Ksp = 4s³ = 4 × (10^(−5))³ = 4 × 10^(−15)।"
+        ]
+      }
+    },
+    "chemistry-equilibrium_Q117": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "pH = ½(pKa − log₁₀C) = ½(6 + 6) = 6.0.",
+        "hi": "pH = ½(pKa − log₁₀C) = ½(6 + 6) = 6.0।"
+      },
+      "steps": {
+        "en": [
+          "pH = ½(pKa − log₁₀C) = ½(6 + 6) = 6.0."
+        ],
+        "hi": [
+          "pH = ½(pKa − log₁₀C) = ½(6 + 6) = 6.0।"
+        ]
+      }
+    },
+    "chemistry-equilibrium_Q118": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Comparing Q = 60 with K = 120 shows the system shifts forward (toward products) until Q = K.",
+        "hi": "Q = 60 और K = 120 की तुलना से निकाय अग्र दिशा (उत्पादों की ओर) में विस्थापित होगा।"
+      },
+      "steps": {
+        "en": [
+          "Comparing Q = 60 with K = 120 shows the system shifts forward (toward products) until Q = K."
+        ],
+        "hi": [
+          "Q = 60 और K = 120 की तुलना से निकाय अग्र दिशा (उत्पादों की ओर) में विस्थापित होगा।"
+        ]
+      }
+    },
+    "chemistry-equilibrium_Q119": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "For a weak-acid/strong-base salt, pH = 7 + ½(pKa + log₁₀C) = 7 + ½(6 − 2) = 9.0.",
+        "hi": "दुर्बल अम्ल-प्रबल क्षार लवण हेतु pH = 7 + ½(6 − 2) = 9.0।"
+      },
+      "steps": {
+        "en": [
+          "For a weak-acid/strong-base salt, pH = 7 + ½(pKa + log₁₀C) = 7 + ½(6 − 2) = 9.0."
+        ],
+        "hi": [
+          "दुर्बल अम्ल-प्रबल क्षार लवण हेतु pH = 7 + ½(6 − 2) = 9.0।"
+        ]
+      }
+    },
+    "chemistry-equilibrium_Q120": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "At 298 K, pKa + pKb = pKw = 14.0, so pKb = 14.0 − 6.2 = 7.8.",
+        "hi": "298 K पर pKa + pKb = 14.0 से pKb = 14.0 − 6.2 = 7.8।"
+      },
+      "steps": {
+        "en": [
+          "At 298 K, pKa + pKb = pKw = 14.0, so pKb = 14.0 − 6.2 = 7.8."
+        ],
+        "hi": [
+          "298 K पर pKa + pKb = 14.0 से pKb = 14.0 − 6.2 = 7.8।"
+        ]
+      }
+    },
+    "chemistry-equilibrium_Q121": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "At equilibrium, n_A = 1 − α and n_B = 2α, so total moles = 1 + α = 1 + 0.5 = 1.5 mol.",
+        "hi": "साम्य पर कुल मोल = (1 − α) + 2α = 1 + α = 1.5 mol।"
+      },
+      "steps": {
+        "en": [
+          "At equilibrium, n_A = 1 − α and n_B = 2α, so total moles = 1 + α = 1 + 0.5 = 1.5 mol."
+        ],
+        "hi": [
+          "साम्य पर कुल मोल = (1 − α) + 2α = 1 + α = 1.5 mol।"
+        ]
+      }
+    },
+    "chemistry-equilibrium_Q122": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "ΔG° = −2.303RT log₁₀K = −5.7 × 1 = -5.7 kJ/mol.",
+        "hi": "ΔG° = −2.303RT log₁₀K = −5.7 × 1 = -5.7 kJ/mol।"
+      },
+      "steps": {
+        "en": [
+          "ΔG° = −2.303RT log₁₀K = −5.7 × 1 = -5.7 kJ/mol."
+        ],
+        "hi": [
+          "ΔG° = −2.303RT log₁₀K = −5.7 × 1 = -5.7 kJ/mol।"
+        ]
+      }
+    },
+    "chemistry-equilibrium_Q123": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Kp = Kc(RT)^(Δn_g) = 5 × 25^3 = 78125.",
+        "hi": "Kp = Kc(RT)^(Δn_g) = 5 × 25^3 = 78125।"
+      },
+      "steps": {
+        "en": [
+          "Kp = Kc(RT)^(Δn_g) = 5 × 25^3 = 78125."
+        ],
+        "hi": [
+          "Kp = Kc(RT)^(Δn_g) = 5 × 25^3 = 78125।"
+        ]
+      }
+    },
+    "chemistry-equilibrium_Q124": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Halving the equation takes the square root of K: K' = √4 = 2.",
+        "hi": "समीकरण आधा करने पर K' = √K = √4 = 2 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Halving the equation takes the square root of K: K' = √4 = 2."
+        ],
+        "hi": [
+          "समीकरण आधा करने पर K' = √K = √4 = 2 प्राप्त होता है।"
+        ]
+      }
+    },
+    "chemistry-equilibrium_Q125": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "pH = pKa + log₁₀([Salt]/[Acid]) = 7.7 + (-1) = 6.7.",
+        "hi": "pH = pKa + log₁₀([लवण]/[अम्ल]) = 7.7 + (-1) = 6.7।"
+      },
+      "steps": {
+        "en": [
+          "pH = pKa + log₁₀([Salt]/[Acid]) = 7.7 + (-1) = 6.7."
+        ],
+        "hi": [
+          "pH = pKa + log₁₀([लवण]/[अम्ल]) = 7.7 + (-1) = 6.7।"
+        ]
+      }
+    },
+    "chemistry-equilibrium_Q126": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "For AB₂ ⇌ A²⁺ + 2B⁻, Ksp = s(2s)² = 4s³ = 4 × (10^(−6))³ = 4 × 10^(−18).",
+        "hi": "AB₂ हेतु Ksp = 4s³ = 4 × (10^(−6))³ = 4 × 10^(−18)।"
+      },
+      "steps": {
+        "en": [
+          "For AB₂ ⇌ A²⁺ + 2B⁻, Ksp = s(2s)² = 4s³ = 4 × (10^(−6))³ = 4 × 10^(−18)."
+        ],
+        "hi": [
+          "AB₂ हेतु Ksp = 4s³ = 4 × (10^(−6))³ = 4 × 10^(−18)।"
+        ]
+      }
+    },
+    "chemistry-equilibrium_Q127": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "pH = ½(pKa − log₁₀C) = ½(7 + 6) = 6.5.",
+        "hi": "pH = ½(pKa − log₁₀C) = ½(7 + 6) = 6.5।"
+      },
+      "steps": {
+        "en": [
+          "pH = ½(pKa − log₁₀C) = ½(7 + 6) = 6.5."
+        ],
+        "hi": [
+          "pH = ½(pKa − log₁₀C) = ½(7 + 6) = 6.5।"
+        ]
+      }
+    },
+    "chemistry-equilibrium_Q128": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Comparing Q = 65 with K = 32 shows the system shifts reverse (toward reactants) until Q = K.",
+        "hi": "Q = 65 और K = 32 की तुलना से निकाय पश्च दिशा (अभिकारकों की ओर) में विस्थापित होगा।"
+      },
+      "steps": {
+        "en": [
+          "Comparing Q = 65 with K = 32 shows the system shifts reverse (toward reactants) until Q = K."
+        ],
+        "hi": [
+          "Q = 65 और K = 32 की तुलना से निकाय पश्च दिशा (अभिकारकों की ओर) में विस्थापित होगा।"
+        ]
+      }
+    },
+    "chemistry-equilibrium_Q129": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "For a weak-acid/strong-base salt, pH = 7 + ½(pKa + log₁₀C) = 7 + ½(7 − 2) = 9.5.",
+        "hi": "दुर्बल अम्ल-प्रबल क्षार लवण हेतु pH = 7 + ½(7 − 2) = 9.5।"
+      },
+      "steps": {
+        "en": [
+          "For a weak-acid/strong-base salt, pH = 7 + ½(pKa + log₁₀C) = 7 + ½(7 − 2) = 9.5."
+        ],
+        "hi": [
+          "दुर्बल अम्ल-प्रबल क्षार लवण हेतु pH = 7 + ½(7 − 2) = 9.5।"
+        ]
+      }
+    },
+    "chemistry-equilibrium_Q130": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "At 298 K, pKa + pKb = pKw = 14.0, so pKb = 14.0 − 7.2 = 6.8.",
+        "hi": "298 K पर pKa + pKb = 14.0 से pKb = 14.0 − 7.2 = 6.8।"
+      },
+      "steps": {
+        "en": [
+          "At 298 K, pKa + pKb = pKw = 14.0, so pKb = 14.0 − 7.2 = 6.8."
+        ],
+        "hi": [
+          "298 K पर pKa + pKb = 14.0 से pKb = 14.0 − 7.2 = 6.8।"
+        ]
+      }
+    },
+    "chemistry-equilibrium_Q131": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "At equilibrium, n_A = 1 − α and n_B = 2α, so total moles = 1 + α = 1 + 0.6 = 1.6 mol.",
+        "hi": "साम्य पर कुल मोल = (1 − α) + 2α = 1 + α = 1.6 mol।"
+      },
+      "steps": {
+        "en": [
+          "At equilibrium, n_A = 1 − α and n_B = 2α, so total moles = 1 + α = 1 + 0.6 = 1.6 mol."
+        ],
+        "hi": [
+          "साम्य पर कुल मोल = (1 − α) + 2α = 1 + α = 1.6 mol।"
+        ]
+      }
+    },
+    "chemistry-equilibrium_Q132": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "ΔG° = −2.303RT log₁₀K = −5.7 × 2 = -11.4 kJ/mol.",
+        "hi": "ΔG° = −2.303RT log₁₀K = −5.7 × 2 = -11.4 kJ/mol।"
+      },
+      "steps": {
+        "en": [
+          "ΔG° = −2.303RT log₁₀K = −5.7 × 2 = -11.4 kJ/mol."
+        ],
+        "hi": [
+          "ΔG° = −2.303RT log₁₀K = −5.7 × 2 = -11.4 kJ/mol।"
+        ]
+      }
+    },
+    "chemistry-equilibrium_Q133": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Kp = Kc(RT)^(Δn_g) = 6 × 25^1 = 150.",
+        "hi": "Kp = Kc(RT)^(Δn_g) = 6 × 25^1 = 150।"
+      },
+      "steps": {
+        "en": [
+          "Kp = Kc(RT)^(Δn_g) = 6 × 25^1 = 150."
+        ],
+        "hi": [
+          "Kp = Kc(RT)^(Δn_g) = 6 × 25^1 = 150।"
+        ]
+      }
+    },
+    "chemistry-equilibrium_Q134": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Multiplying a reaction by 2 squares its equilibrium constant: K' = K² = 4² = 16.",
+        "hi": "समीकरण को 2 से गुणा करने पर K' = K² = 4² = 16 हो जाता है।"
+      },
+      "steps": {
+        "en": [
+          "Multiplying a reaction by 2 squares its equilibrium constant: K' = K² = 4² = 16."
+        ],
+        "hi": [
+          "समीकरण को 2 से गुणा करने पर K' = K² = 4² = 16 हो जाता है।"
+        ]
+      }
+    },
+    "chemistry-equilibrium_Q135": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "pH = pKa + log₁₀([Salt]/[Acid]) = 4.7 + (0) = 4.7.",
+        "hi": "pH = pKa + log₁₀([लवण]/[अम्ल]) = 4.7 + (0) = 4.7।"
+      },
+      "steps": {
+        "en": [
+          "pH = pKa + log₁₀([Salt]/[Acid]) = 4.7 + (0) = 4.7."
+        ],
+        "hi": [
+          "pH = pKa + log₁₀([लवण]/[अम्ल]) = 4.7 + (0) = 4.7।"
+        ]
+      }
+    },
+    "chemistry-equilibrium_Q136": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "For AB₂ ⇌ A²⁺ + 2B⁻, Ksp = s(2s)² = 4s³ = 4 × (10^(−3))³ = 4 × 10^(−9).",
+        "hi": "AB₂ हेतु Ksp = 4s³ = 4 × (10^(−3))³ = 4 × 10^(−9)।"
+      },
+      "steps": {
+        "en": [
+          "For AB₂ ⇌ A²⁺ + 2B⁻, Ksp = s(2s)² = 4s³ = 4 × (10^(−3))³ = 4 × 10^(−9)."
+        ],
+        "hi": [
+          "AB₂ हेतु Ksp = 4s³ = 4 × (10^(−3))³ = 4 × 10^(−9)।"
+        ]
+      }
+    },
+    "chemistry-equilibrium_Q137": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "pH = ½(pKa − log₁₀C) = ½(4 + 2) = 3.0.",
+        "hi": "pH = ½(pKa − log₁₀C) = ½(4 + 2) = 3.0।"
+      },
+      "steps": {
+        "en": [
+          "pH = ½(pKa − log₁₀C) = ½(4 + 2) = 3.0."
+        ],
+        "hi": [
+          "pH = ½(pKa − log₁₀C) = ½(4 + 2) = 3.0।"
+        ]
+      }
+    },
+    "chemistry-equilibrium_Q138": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Comparing Q = 70 with K = 140 shows the system shifts forward (toward products) until Q = K.",
+        "hi": "Q = 70 और K = 140 की तुलना से निकाय अग्र दिशा (उत्पादों की ओर) में विस्थापित होगा।"
+      },
+      "steps": {
+        "en": [
+          "Comparing Q = 70 with K = 140 shows the system shifts forward (toward products) until Q = K."
+        ],
+        "hi": [
+          "Q = 70 और K = 140 की तुलना से निकाय अग्र दिशा (उत्पादों की ओर) में विस्थापित होगा।"
+        ]
+      }
+    },
+    "chemistry-equilibrium_Q139": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "For a weak-acid/strong-base salt, pH = 7 + ½(pKa + log₁₀C) = 7 + ½(4 − 4) = 7.0.",
+        "hi": "दुर्बल अम्ल-प्रबल क्षार लवण हेतु pH = 7 + ½(4 − 4) = 7.0।"
+      },
+      "steps": {
+        "en": [
+          "For a weak-acid/strong-base salt, pH = 7 + ½(pKa + log₁₀C) = 7 + ½(4 − 4) = 7.0."
+        ],
+        "hi": [
+          "दुर्बल अम्ल-प्रबल क्षार लवण हेतु pH = 7 + ½(4 − 4) = 7.0।"
+        ]
+      }
+    },
+    "chemistry-equilibrium_Q140": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "At 298 K, pKa + pKb = pKw = 14.0, so pKb = 14.0 − 8.2 = 5.8.",
+        "hi": "298 K पर pKa + pKb = 14.0 से pKb = 14.0 − 8.2 = 5.8।"
+      },
+      "steps": {
+        "en": [
+          "At 298 K, pKa + pKb = pKw = 14.0, so pKb = 14.0 − 8.2 = 5.8."
+        ],
+        "hi": [
+          "298 K पर pKa + pKb = 14.0 से pKb = 14.0 − 8.2 = 5.8।"
+        ]
+      }
+    },
+    "chemistry-equilibrium_Q141": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "At equilibrium, n_A = 1 − α and n_B = 2α, so total moles = 1 + α = 1 + 0.1 = 1.1 mol.",
+        "hi": "साम्य पर कुल मोल = (1 − α) + 2α = 1 + α = 1.1 mol।"
+      },
+      "steps": {
+        "en": [
+          "At equilibrium, n_A = 1 − α and n_B = 2α, so total moles = 1 + α = 1 + 0.1 = 1.1 mol."
+        ],
+        "hi": [
+          "साम्य पर कुल मोल = (1 − α) + 2α = 1 + α = 1.1 mol।"
+        ]
+      }
+    },
+    "chemistry-equilibrium_Q142": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "ΔG° = −2.303RT log₁₀K = −5.7 × 3 = -17.1 kJ/mol.",
+        "hi": "ΔG° = −2.303RT log₁₀K = −5.7 × 3 = -17.1 kJ/mol।"
+      },
+      "steps": {
+        "en": [
+          "ΔG° = −2.303RT log₁₀K = −5.7 × 3 = -17.1 kJ/mol."
+        ],
+        "hi": [
+          "ΔG° = −2.303RT log₁₀K = −5.7 × 3 = -17.1 kJ/mol।"
+        ]
+      }
+    },
+    "chemistry-equilibrium_Q143": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Kp = Kc(RT)^(Δn_g) = 6 × 25^2 = 3750.",
+        "hi": "Kp = Kc(RT)^(Δn_g) = 6 × 25^2 = 3750।"
+      },
+      "steps": {
+        "en": [
+          "Kp = Kc(RT)^(Δn_g) = 6 × 25^2 = 3750."
+        ],
+        "hi": [
+          "Kp = Kc(RT)^(Δn_g) = 6 × 25^2 = 3750।"
+        ]
+      }
+    },
+    "chemistry-equilibrium_Q144": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Halving the equation takes the square root of K: K' = √9 = 3.",
+        "hi": "समीकरण आधा करने पर K' = √K = √9 = 3 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Halving the equation takes the square root of K: K' = √9 = 3."
+        ],
+        "hi": [
+          "समीकरण आधा करने पर K' = √K = √9 = 3 प्राप्त होता है।"
+        ]
+      }
+    },
+    "chemistry-equilibrium_Q145": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "pH = pKa + log₁₀([Salt]/[Acid]) = 5.7 + (0) = 5.7.",
+        "hi": "pH = pKa + log₁₀([लवण]/[अम्ल]) = 5.7 + (0) = 5.7।"
+      },
+      "steps": {
+        "en": [
+          "pH = pKa + log₁₀([Salt]/[Acid]) = 5.7 + (0) = 5.7."
+        ],
+        "hi": [
+          "pH = pKa + log₁₀([लवण]/[अम्ल]) = 5.7 + (0) = 5.7।"
+        ]
+      }
+    },
+    "chemistry-equilibrium_Q146": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "For AB₂ ⇌ A²⁺ + 2B⁻, Ksp = s(2s)² = 4s³ = 4 × (10^(−4))³ = 4 × 10^(−12).",
+        "hi": "AB₂ हेतु Ksp = 4s³ = 4 × (10^(−4))³ = 4 × 10^(−12)।"
+      },
+      "steps": {
+        "en": [
+          "For AB₂ ⇌ A²⁺ + 2B⁻, Ksp = s(2s)² = 4s³ = 4 × (10^(−4))³ = 4 × 10^(−12)."
+        ],
+        "hi": [
+          "AB₂ हेतु Ksp = 4s³ = 4 × (10^(−4))³ = 4 × 10^(−12)।"
+        ]
+      }
+    },
+    "chemistry-equilibrium_Q147": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "pH = ½(pKa − log₁₀C) = ½(5 + 2) = 3.5.",
+        "hi": "pH = ½(pKa − log₁₀C) = ½(5 + 2) = 3.5।"
+      },
+      "steps": {
+        "en": [
+          "pH = ½(pKa − log₁₀C) = ½(5 + 2) = 3.5."
+        ],
+        "hi": [
+          "pH = ½(pKa − log₁₀C) = ½(5 + 2) = 3.5।"
+        ]
+      }
+    },
+    "chemistry-equilibrium_Q148": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Comparing Q = 75 with K = 37 shows the system shifts reverse (toward reactants) until Q = K.",
+        "hi": "Q = 75 और K = 37 की तुलना से निकाय पश्च दिशा (अभिकारकों की ओर) में विस्थापित होगा।"
+      },
+      "steps": {
+        "en": [
+          "Comparing Q = 75 with K = 37 shows the system shifts reverse (toward reactants) until Q = K."
+        ],
+        "hi": [
+          "Q = 75 और K = 37 की तुलना से निकाय पश्च दिशा (अभिकारकों की ओर) में विस्थापित होगा।"
+        ]
+      }
+    },
+    "chemistry-equilibrium_Q149": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "For a weak-acid/strong-base salt, pH = 7 + ½(pKa + log₁₀C) = 7 + ½(5 − 4) = 7.5.",
+        "hi": "दुर्बल अम्ल-प्रबल क्षार लवण हेतु pH = 7 + ½(5 − 4) = 7.5।"
+      },
+      "steps": {
+        "en": [
+          "For a weak-acid/strong-base salt, pH = 7 + ½(pKa + log₁₀C) = 7 + ½(5 − 4) = 7.5."
+        ],
+        "hi": [
+          "दुर्बल अम्ल-प्रबल क्षार लवण हेतु pH = 7 + ½(5 − 4) = 7.5।"
+        ]
+      }
+    },
+    "chemistry-equilibrium_Q150": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "At 298 K, pKa + pKb = pKw = 14.0, so pKb = 14.0 − 9.2 = 4.8.",
+        "hi": "298 K पर pKa + pKb = 14.0 से pKb = 14.0 − 9.2 = 4.8।"
+      },
+      "steps": {
+        "en": [
+          "At 298 K, pKa + pKb = pKw = 14.0, so pKb = 14.0 − 9.2 = 4.8."
+        ],
+        "hi": [
+          "298 K पर pKa + pKb = 14.0 से pKb = 14.0 − 9.2 = 4.8।"
+        ]
+      }
+    },
+    "chemistry-equilibrium_Q151": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "In 0.1 M AgNO₃, [Ag⁺] ≈ 0.1 M, so K_sp = (0.1)² s ⇒ s = (4×10⁻¹²)/10⁻² = 4×10⁻¹⁰ M.",
+        "hi": "0.1 M AgNO₃ में [Ag⁺] ≈ 0.1 M ⇒ s = K_sp / (0.1)² = 4×10⁻¹⁰ M।"
+      },
+      "steps": {
+        "en": [
+          "Set [Ag⁺] ≈ 0.1 M and [CrO₄²⁻] = s.",
+          "s = 4×10⁻¹⁰ M."
+        ],
+        "hi": [
+          "[Ag⁺] ≈ 0.1 M रखें।",
+          "s = 4×10⁻¹⁰ M।"
+        ]
+      }
+    },
+    "chemistry-equilibrium_Q152": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Including water autoionization: [H⁺] = (10⁻⁸ + √(10⁻¹⁶ + 4×10⁻¹⁴))/2 ≈ 1.05×10⁻⁷ M ⇒ pH ≈ 6.98.",
+        "hi": "जल के स्व-आयनन को सम्मिलित करने पर: [H⁺] = (10⁻⁸ + √(10⁻¹⁶ + 4×10⁻¹⁴))/2 ≈ 1.05×10⁻⁷ M ⇒ pH ≈ 6.98।"
+      },
+      "steps": {
+        "en": [
+          "Apply charge balance including water autoionization [H⁺][OH⁻] = 10⁻¹⁴.",
+          "Including water autoionization: [H⁺] = (10⁻⁸ + √(10⁻¹⁶ + 4×10⁻¹⁴))/2 ≈ 1.05×10⁻⁷ M ⇒ pH ≈ 6.98."
+        ],
+        "hi": [
+          "जल के स्वतःआयनन सहित आवेश संतुलन लागू करें।",
+          "Including water autoionization: [H⁺] = (10⁻⁸ + √(10⁻¹⁶ + 4×10⁻¹⁴))/2 ≈ 1.05×10⁻⁷ M ⇒ pH ≈ 6.98."
+        ]
+      }
+    },
+    "chemistry-equilibrium_Q153": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "At equilibrium, n_A = 1 − α and n_B = 2α, so total moles = 1 + α = 1 + 0.2 = 1.2 mol.",
+        "hi": "साम्य पर कुल मोल = (1 − α) + 2α = 1 + α = 1.2 mol।"
+      },
+      "steps": {
+        "en": [
+          "At equilibrium, n_A = 1 − α and n_B = 2α, so total moles = 1 + α = 1 + 0.2 = 1.2 mol."
+        ],
+        "hi": [
+          "साम्य पर कुल मोल = (1 − α) + 2α = 1 + α = 1.2 mol।"
+        ]
+      }
+    },
+    "chemistry-equilibrium_Q154": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Including water autoionization: [OH⁻] ≈ 1.05×10⁻⁷ M ⇒ pOH ≈ 6.98 ⇒ pH ≈ 7.02.",
+        "hi": "जल के स्व-आयनन को सम्मिलित करने पर: [OH⁻] ≈ 1.05×10⁻⁷ M ⇒ pOH ≈ 6.98 ⇒ pH ≈ 7.02।"
+      },
+      "steps": {
+        "en": [
+          "Apply charge balance including water autoionization [H⁺][OH⁻] = 10⁻¹⁴.",
+          "Including water autoionization: [OH⁻] ≈ 1.05×10⁻⁷ M ⇒ pOH ≈ 6.98 ⇒ pH ≈ 7.02."
+        ],
+        "hi": [
+          "जल के स्वतःआयनन सहित आवेश संतुलन लागू करें।",
+          "Including water autoionization: [OH⁻] ≈ 1.05×10⁻⁷ M ⇒ pOH ≈ 6.98 ⇒ pH ≈ 7.02."
+        ]
+      }
+    },
+    "chemistry-equilibrium_Q155": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "ΔG° = −2.303RT log₁₀K = −5.7 × 4 = -22.8 kJ/mol.",
+        "hi": "ΔG° = −2.303RT log₁₀K = −5.7 × 4 = -22.8 kJ/mol।"
+      },
+      "steps": {
+        "en": [
+          "ΔG° = −2.303RT log₁₀K = −5.7 × 4 = -22.8 kJ/mol."
+        ],
+        "hi": [
+          "ΔG° = −2.303RT log₁₀K = −5.7 × 4 = -22.8 kJ/mol।"
+        ]
+      }
+    },
+    "chemistry-equilibrium_Q156": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Kp = Kc(RT)^(Δn_g) = 6 × 25^3 = 93750.",
+        "hi": "Kp = Kc(RT)^(Δn_g) = 6 × 25^3 = 93750।"
+      },
+      "steps": {
+        "en": [
+          "Kp = Kc(RT)^(Δn_g) = 6 × 25^3 = 93750."
+        ],
+        "hi": [
+          "Kp = Kc(RT)^(Δn_g) = 6 × 25^3 = 93750।"
+        ]
+      }
+    },
+    "chemistry-equilibrium_Q157": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Multiplying a reaction by 2 squares its equilibrium constant: K' = K² = 8² = 64.",
+        "hi": "समीकरण को 2 से गुणा करने पर K' = K² = 8² = 64 हो जाता है।"
+      },
+      "steps": {
+        "en": [
+          "Multiplying a reaction by 2 squares its equilibrium constant: K' = K² = 8² = 64."
+        ],
+        "hi": [
+          "समीकरण को 2 से गुणा करने पर K' = K² = 8² = 64 हो जाता है।"
+        ]
+      }
+    },
+    "chemistry-equilibrium_Q158": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "pH = pKa + log₁₀([Salt]/[Acid]) = 6.7 + (0) = 6.7.",
+        "hi": "pH = pKa + log₁₀([लवण]/[अम्ल]) = 6.7 + (0) = 6.7।"
+      },
+      "steps": {
+        "en": [
+          "pH = pKa + log₁₀([Salt]/[Acid]) = 6.7 + (0) = 6.7."
+        ],
+        "hi": [
+          "pH = pKa + log₁₀([लवण]/[अम्ल]) = 6.7 + (0) = 6.7।"
+        ]
+      }
+    },
+    "chemistry-equilibrium_Q159": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "For AB₂ ⇌ A²⁺ + 2B⁻, Ksp = s(2s)² = 4s³ = 4 × (10^(−5))³ = 4 × 10^(−15).",
+        "hi": "AB₂ हेतु Ksp = 4s³ = 4 × (10^(−5))³ = 4 × 10^(−15)।"
+      },
+      "steps": {
+        "en": [
+          "For AB₂ ⇌ A²⁺ + 2B⁻, Ksp = s(2s)² = 4s³ = 4 × (10^(−5))³ = 4 × 10^(−15)."
+        ],
+        "hi": [
+          "AB₂ हेतु Ksp = 4s³ = 4 × (10^(−5))³ = 4 × 10^(−15)।"
+        ]
+      }
+    },
+    "chemistry-equilibrium_Q160": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "pH = ½(pKa − log₁₀C) = ½(6 + 2) = 4.0.",
+        "hi": "pH = ½(pKa − log₁₀C) = ½(6 + 2) = 4.0।"
+      },
+      "steps": {
+        "en": [
+          "pH = ½(pKa − log₁₀C) = ½(6 + 2) = 4.0."
+        ],
+        "hi": [
+          "pH = ½(pKa − log₁₀C) = ½(6 + 2) = 4.0।"
+        ]
+      }
+    },
+    "chemistry-equilibrium_Q161": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Comparing Q = 80 with K = 160 shows the system shifts forward (toward products) until Q = K.",
+        "hi": "Q = 80 और K = 160 की तुलना से निकाय अग्र दिशा (उत्पादों की ओर) में विस्थापित होगा।"
+      },
+      "steps": {
+        "en": [
+          "Comparing Q = 80 with K = 160 shows the system shifts forward (toward products) until Q = K."
+        ],
+        "hi": [
+          "Q = 80 और K = 160 की तुलना से निकाय अग्र दिशा (उत्पादों की ओर) में विस्थापित होगा।"
+        ]
+      }
+    },
+    "chemistry-equilibrium_Q162": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "For a weak-acid/strong-base salt, pH = 7 + ½(pKa + log₁₀C) = 7 + ½(6 − 4) = 8.0.",
+        "hi": "दुर्बल अम्ल-प्रबल क्षार लवण हेतु pH = 7 + ½(6 − 4) = 8.0।"
+      },
+      "steps": {
+        "en": [
+          "For a weak-acid/strong-base salt, pH = 7 + ½(pKa + log₁₀C) = 7 + ½(6 − 4) = 8.0."
+        ],
+        "hi": [
+          "दुर्बल अम्ल-प्रबल क्षार लवण हेतु pH = 7 + ½(6 − 4) = 8.0।"
+        ]
+      }
+    },
+    "chemistry-equilibrium_Q163": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "At 298 K, pKa + pKb = pKw = 14.0, so pKb = 14.0 − 3.2 = 10.8.",
+        "hi": "298 K पर pKa + pKb = 14.0 से pKb = 14.0 − 3.2 = 10.8।"
+      },
+      "steps": {
+        "en": [
+          "At 298 K, pKa + pKb = pKw = 14.0, so pKb = 14.0 − 3.2 = 10.8."
+        ],
+        "hi": [
+          "298 K पर pKa + pKb = 14.0 से pKb = 14.0 − 3.2 = 10.8।"
+        ]
+      }
+    },
+    "chemistry-equilibrium_Q164": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "At equilibrium, n_A = 1 − α and n_B = 2α, so total moles = 1 + α = 1 + 0.3 = 1.3 mol.",
+        "hi": "साम्य पर कुल मोल = (1 − α) + 2α = 1 + α = 1.3 mol।"
+      },
+      "steps": {
+        "en": [
+          "At equilibrium, n_A = 1 − α and n_B = 2α, so total moles = 1 + α = 1 + 0.3 = 1.3 mol."
+        ],
+        "hi": [
+          "साम्य पर कुल मोल = (1 − α) + 2α = 1 + α = 1.3 mol।"
+        ]
+      }
+    },
+    "chemistry-equilibrium_Q165": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "ΔG° = −2.303RT log₁₀K = −5.7 × 5 = -28.5 kJ/mol.",
+        "hi": "ΔG° = −2.303RT log₁₀K = −5.7 × 5 = -28.5 kJ/mol।"
+      },
+      "steps": {
+        "en": [
+          "ΔG° = −2.303RT log₁₀K = −5.7 × 5 = -28.5 kJ/mol."
+        ],
+        "hi": [
+          "ΔG° = −2.303RT log₁₀K = −5.7 × 5 = -28.5 kJ/mol।"
+        ]
+      }
+    },
+    "chemistry-equilibrium_Q166": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Kp = Kc(RT)^(Δn_g) = 7 × 25^1 = 175.",
+        "hi": "Kp = Kc(RT)^(Δn_g) = 7 × 25^1 = 175।"
+      },
+      "steps": {
+        "en": [
+          "Kp = Kc(RT)^(Δn_g) = 7 × 25^1 = 175."
+        ],
+        "hi": [
+          "Kp = Kc(RT)^(Δn_g) = 7 × 25^1 = 175।"
+        ]
+      }
+    },
+    "chemistry-equilibrium_Q167": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Halving the equation takes the square root of K: K' = √16 = 4.",
+        "hi": "समीकरण आधा करने पर K' = √K = √16 = 4 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Halving the equation takes the square root of K: K' = √16 = 4."
+        ],
+        "hi": [
+          "समीकरण आधा करने पर K' = √K = √16 = 4 प्राप्त होता है।"
+        ]
+      }
+    },
+    "chemistry-equilibrium_Q168": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "pH = pKa + log₁₀([Salt]/[Acid]) = 7.7 + (0) = 7.7.",
+        "hi": "pH = pKa + log₁₀([लवण]/[अम्ल]) = 7.7 + (0) = 7.7।"
+      },
+      "steps": {
+        "en": [
+          "pH = pKa + log₁₀([Salt]/[Acid]) = 7.7 + (0) = 7.7."
+        ],
+        "hi": [
+          "pH = pKa + log₁₀([लवण]/[अम्ल]) = 7.7 + (0) = 7.7।"
+        ]
+      }
+    },
+    "chemistry-equilibrium_Q169": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "For AB₂ ⇌ A²⁺ + 2B⁻, Ksp = s(2s)² = 4s³ = 4 × (10^(−6))³ = 4 × 10^(−18).",
+        "hi": "AB₂ हेतु Ksp = 4s³ = 4 × (10^(−6))³ = 4 × 10^(−18)।"
+      },
+      "steps": {
+        "en": [
+          "For AB₂ ⇌ A²⁺ + 2B⁻, Ksp = s(2s)² = 4s³ = 4 × (10^(−6))³ = 4 × 10^(−18)."
+        ],
+        "hi": [
+          "AB₂ हेतु Ksp = 4s³ = 4 × (10^(−6))³ = 4 × 10^(−18)।"
+        ]
+      }
+    },
+    "chemistry-equilibrium_Q170": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "pH = ½(pKa − log₁₀C) = ½(7 + 2) = 4.5.",
+        "hi": "pH = ½(pKa − log₁₀C) = ½(7 + 2) = 4.5।"
+      },
+      "steps": {
+        "en": [
+          "pH = ½(pKa − log₁₀C) = ½(7 + 2) = 4.5."
+        ],
+        "hi": [
+          "pH = ½(pKa − log₁₀C) = ½(7 + 2) = 4.5।"
+        ]
+      }
+    },
+    "chemistry-equilibrium_Q171": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Comparing Q = 85 with K = 42 shows the system shifts reverse (toward reactants) until Q = K.",
+        "hi": "Q = 85 और K = 42 की तुलना से निकाय पश्च दिशा (अभिकारकों की ओर) में विस्थापित होगा।"
+      },
+      "steps": {
+        "en": [
+          "Comparing Q = 85 with K = 42 shows the system shifts reverse (toward reactants) until Q = K."
+        ],
+        "hi": [
+          "Q = 85 और K = 42 की तुलना से निकाय पश्च दिशा (अभिकारकों की ओर) में विस्थापित होगा।"
+        ]
+      }
+    },
+    "chemistry-equilibrium_Q172": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "For a weak-acid/strong-base salt, pH = 7 + ½(pKa + log₁₀C) = 7 + ½(7 − 4) = 8.5.",
+        "hi": "दुर्बल अम्ल-प्रबल क्षार लवण हेतु pH = 7 + ½(7 − 4) = 8.5।"
+      },
+      "steps": {
+        "en": [
+          "For a weak-acid/strong-base salt, pH = 7 + ½(pKa + log₁₀C) = 7 + ½(7 − 4) = 8.5."
+        ],
+        "hi": [
+          "दुर्बल अम्ल-प्रबल क्षार लवण हेतु pH = 7 + ½(7 − 4) = 8.5।"
+        ]
+      }
+    },
+    "chemistry-equilibrium_Q173": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "At 298 K, pKa + pKb = pKw = 14.0, so pKb = 14.0 − 4.2 = 9.8.",
+        "hi": "298 K पर pKa + pKb = 14.0 से pKb = 14.0 − 4.2 = 9.8।"
+      },
+      "steps": {
+        "en": [
+          "At 298 K, pKa + pKb = pKw = 14.0, so pKb = 14.0 − 4.2 = 9.8."
+        ],
+        "hi": [
+          "298 K पर pKa + pKb = 14.0 से pKb = 14.0 − 4.2 = 9.8।"
+        ]
+      }
+    },
+    "chemistry-equilibrium_Q174": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "At equilibrium, n_A = 1 − α and n_B = 2α, so total moles = 1 + α = 1 + 0.4 = 1.4 mol.",
+        "hi": "साम्य पर कुल मोल = (1 − α) + 2α = 1 + α = 1.4 mol।"
+      },
+      "steps": {
+        "en": [
+          "At equilibrium, n_A = 1 − α and n_B = 2α, so total moles = 1 + α = 1 + 0.4 = 1.4 mol."
+        ],
+        "hi": [
+          "साम्य पर कुल मोल = (1 − α) + 2α = 1 + α = 1.4 mol।"
+        ]
+      }
+    },
+    "chemistry-equilibrium_Q175": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "ΔG° = −2.303RT log₁₀K = −5.7 × 1 = -5.7 kJ/mol.",
+        "hi": "ΔG° = −2.303RT log₁₀K = −5.7 × 1 = -5.7 kJ/mol।"
+      },
+      "steps": {
+        "en": [
+          "ΔG° = −2.303RT log₁₀K = −5.7 × 1 = -5.7 kJ/mol."
+        ],
+        "hi": [
+          "ΔG° = −2.303RT log₁₀K = −5.7 × 1 = -5.7 kJ/mol।"
+        ]
+      }
+    },
+    "chemistry-equilibrium_Q176": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Kp = Kc(RT)^(Δn_g) = 7 × 25^2 = 4375.",
+        "hi": "Kp = Kc(RT)^(Δn_g) = 7 × 25^2 = 4375।"
+      },
+      "steps": {
+        "en": [
+          "Kp = Kc(RT)^(Δn_g) = 7 × 25^2 = 4375."
+        ],
+        "hi": [
+          "Kp = Kc(RT)^(Δn_g) = 7 × 25^2 = 4375।"
+        ]
+      }
+    },
+    "chemistry-equilibrium_Q177": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Multiplying a reaction by 2 squares its equilibrium constant: K' = K² = 12² = 144.",
+        "hi": "समीकरण को 2 से गुणा करने पर K' = K² = 12² = 144 हो जाता है।"
+      },
+      "steps": {
+        "en": [
+          "Multiplying a reaction by 2 squares its equilibrium constant: K' = K² = 12² = 144."
+        ],
+        "hi": [
+          "समीकरण को 2 से गुणा करने पर K' = K² = 12² = 144 हो जाता है।"
+        ]
+      }
+    },
+    "chemistry-equilibrium_Q178": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "pH = pKa + log₁₀([Salt]/[Acid]) = 4.7 + (1) = 5.7.",
+        "hi": "pH = pKa + log₁₀([लवण]/[अम्ल]) = 4.7 + (1) = 5.7।"
+      },
+      "steps": {
+        "en": [
+          "pH = pKa + log₁₀([Salt]/[Acid]) = 4.7 + (1) = 5.7."
+        ],
+        "hi": [
+          "pH = pKa + log₁₀([लवण]/[अम्ल]) = 4.7 + (1) = 5.7।"
+        ]
+      }
+    },
+    "chemistry-equilibrium_Q179": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "For AB₂ ⇌ A²⁺ + 2B⁻, Ksp = s(2s)² = 4s³ = 4 × (10^(−3))³ = 4 × 10^(−9).",
+        "hi": "AB₂ हेतु Ksp = 4s³ = 4 × (10^(−3))³ = 4 × 10^(−9)।"
+      },
+      "steps": {
+        "en": [
+          "For AB₂ ⇌ A²⁺ + 2B⁻, Ksp = s(2s)² = 4s³ = 4 × (10^(−3))³ = 4 × 10^(−9)."
+        ],
+        "hi": [
+          "AB₂ हेतु Ksp = 4s³ = 4 × (10^(−3))³ = 4 × 10^(−9)।"
+        ]
+      }
+    },
+    "chemistry-equilibrium_Q180": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "pH = ½(pKa − log₁₀C) = ½(4 + 4) = 4.0.",
+        "hi": "pH = ½(pKa − log₁₀C) = ½(4 + 4) = 4.0।"
+      },
+      "steps": {
+        "en": [
+          "pH = ½(pKa − log₁₀C) = ½(4 + 4) = 4.0."
+        ],
+        "hi": [
+          "pH = ½(pKa − log₁₀C) = ½(4 + 4) = 4.0।"
+        ]
+      }
+    },
+    "chemistry-equilibrium_Q181": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Comparing Q = 90 with K = 180 shows the system shifts forward (toward products) until Q = K.",
+        "hi": "Q = 90 और K = 180 की तुलना से निकाय अग्र दिशा (उत्पादों की ओर) में विस्थापित होगा।"
+      },
+      "steps": {
+        "en": [
+          "Comparing Q = 90 with K = 180 shows the system shifts forward (toward products) until Q = K."
+        ],
+        "hi": [
+          "Q = 90 और K = 180 की तुलना से निकाय अग्र दिशा (उत्पादों की ओर) में विस्थापित होगा।"
+        ]
+      }
+    },
+    "chemistry-equilibrium_Q182": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "For a weak-acid/strong-base salt, pH = 7 + ½(pKa + log₁₀C) = 7 + ½(4 − 2) = 8.0.",
+        "hi": "दुर्बल अम्ल-प्रबल क्षार लवण हेतु pH = 7 + ½(4 − 2) = 8.0।"
+      },
+      "steps": {
+        "en": [
+          "For a weak-acid/strong-base salt, pH = 7 + ½(pKa + log₁₀C) = 7 + ½(4 − 2) = 8.0."
+        ],
+        "hi": [
+          "दुर्बल अम्ल-प्रबल क्षार लवण हेतु pH = 7 + ½(4 − 2) = 8.0।"
+        ]
+      }
+    },
+    "chemistry-equilibrium_Q183": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "At 298 K, pKa + pKb = pKw = 14.0, so pKb = 14.0 − 5.2 = 8.8.",
+        "hi": "298 K पर pKa + pKb = 14.0 से pKb = 14.0 − 5.2 = 8.8।"
+      },
+      "steps": {
+        "en": [
+          "At 298 K, pKa + pKb = pKw = 14.0, so pKb = 14.0 − 5.2 = 8.8."
+        ],
+        "hi": [
+          "298 K पर pKa + pKb = 14.0 से pKb = 14.0 − 5.2 = 8.8।"
+        ]
+      }
+    },
+    "chemistry-equilibrium_Q184": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "At equilibrium, n_A = 1 − α and n_B = 2α, so total moles = 1 + α = 1 + 0.5 = 1.5 mol.",
+        "hi": "साम्य पर कुल मोल = (1 − α) + 2α = 1 + α = 1.5 mol।"
+      },
+      "steps": {
+        "en": [
+          "At equilibrium, n_A = 1 − α and n_B = 2α, so total moles = 1 + α = 1 + 0.5 = 1.5 mol."
+        ],
+        "hi": [
+          "साम्य पर कुल मोल = (1 − α) + 2α = 1 + α = 1.5 mol।"
+        ]
+      }
+    },
+    "chemistry-equilibrium_Q185": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "ΔG° = −2.303RT log₁₀K = −5.7 × 2 = -11.4 kJ/mol.",
+        "hi": "ΔG° = −2.303RT log₁₀K = −5.7 × 2 = -11.4 kJ/mol।"
+      },
+      "steps": {
+        "en": [
+          "ΔG° = −2.303RT log₁₀K = −5.7 × 2 = -11.4 kJ/mol."
+        ],
+        "hi": [
+          "ΔG° = −2.303RT log₁₀K = −5.7 × 2 = -11.4 kJ/mol।"
+        ]
+      }
+    },
+    "chemistry-equilibrium_Q186": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Kp = Kc(RT)^(Δn_g) = 7 × 25^3 = 109375.",
+        "hi": "Kp = Kc(RT)^(Δn_g) = 7 × 25^3 = 109375।"
+      },
+      "steps": {
+        "en": [
+          "Kp = Kc(RT)^(Δn_g) = 7 × 25^3 = 109375."
+        ],
+        "hi": [
+          "Kp = Kc(RT)^(Δn_g) = 7 × 25^3 = 109375।"
+        ]
+      }
+    },
+    "chemistry-equilibrium_Q187": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Halving the equation takes the square root of K: K' = √25 = 5.",
+        "hi": "समीकरण आधा करने पर K' = √K = √25 = 5 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Halving the equation takes the square root of K: K' = √25 = 5."
+        ],
+        "hi": [
+          "समीकरण आधा करने पर K' = √K = √25 = 5 प्राप्त होता है।"
+        ]
+      }
+    },
+    "chemistry-equilibrium_Q188": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "pH = pKa + log₁₀([Salt]/[Acid]) = 5.7 + (1) = 6.7.",
+        "hi": "pH = pKa + log₁₀([लवण]/[अम्ल]) = 5.7 + (1) = 6.7।"
+      },
+      "steps": {
+        "en": [
+          "pH = pKa + log₁₀([Salt]/[Acid]) = 5.7 + (1) = 6.7."
+        ],
+        "hi": [
+          "pH = pKa + log₁₀([लवण]/[अम्ल]) = 5.7 + (1) = 6.7।"
+        ]
+      }
+    },
+    "chemistry-equilibrium_Q189": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "For AB₂ ⇌ A²⁺ + 2B⁻, Ksp = s(2s)² = 4s³ = 4 × (10^(−4))³ = 4 × 10^(−12).",
+        "hi": "AB₂ हेतु Ksp = 4s³ = 4 × (10^(−4))³ = 4 × 10^(−12)।"
+      },
+      "steps": {
+        "en": [
+          "For AB₂ ⇌ A²⁺ + 2B⁻, Ksp = s(2s)² = 4s³ = 4 × (10^(−4))³ = 4 × 10^(−12)."
+        ],
+        "hi": [
+          "AB₂ हेतु Ksp = 4s³ = 4 × (10^(−4))³ = 4 × 10^(−12)।"
+        ]
+      }
+    },
+    "chemistry-equilibrium_Q190": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "pH = ½(pKa − log₁₀C) = ½(5 + 4) = 4.5.",
+        "hi": "pH = ½(pKa − log₁₀C) = ½(5 + 4) = 4.5।"
+      },
+      "steps": {
+        "en": [
+          "pH = ½(pKa − log₁₀C) = ½(5 + 4) = 4.5."
+        ],
+        "hi": [
+          "pH = ½(pKa − log₁₀C) = ½(5 + 4) = 4.5।"
+        ]
+      }
+    },
+    "chemistry-equilibrium_Q191": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Comparing Q = 95 with K = 47 shows the system shifts reverse (toward reactants) until Q = K.",
+        "hi": "Q = 95 और K = 47 की तुलना से निकाय पश्च दिशा (अभिकारकों की ओर) में विस्थापित होगा।"
+      },
+      "steps": {
+        "en": [
+          "Comparing Q = 95 with K = 47 shows the system shifts reverse (toward reactants) until Q = K."
+        ],
+        "hi": [
+          "Q = 95 और K = 47 की तुलना से निकाय पश्च दिशा (अभिकारकों की ओर) में विस्थापित होगा।"
+        ]
+      }
+    },
+    "chemistry-equilibrium_Q192": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "For a weak-acid/strong-base salt, pH = 7 + ½(pKa + log₁₀C) = 7 + ½(5 − 2) = 8.5.",
+        "hi": "दुर्बल अम्ल-प्रबल क्षार लवण हेतु pH = 7 + ½(5 − 2) = 8.5।"
+      },
+      "steps": {
+        "en": [
+          "For a weak-acid/strong-base salt, pH = 7 + ½(pKa + log₁₀C) = 7 + ½(5 − 2) = 8.5."
+        ],
+        "hi": [
+          "दुर्बल अम्ल-प्रबल क्षार लवण हेतु pH = 7 + ½(5 − 2) = 8.5।"
+        ]
+      }
+    },
+    "chemistry-equilibrium_Q193": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "At 298 K, pKa + pKb = pKw = 14.0, so pKb = 14.0 − 6.2 = 7.8.",
+        "hi": "298 K पर pKa + pKb = 14.0 से pKb = 14.0 − 6.2 = 7.8।"
+      },
+      "steps": {
+        "en": [
+          "At 298 K, pKa + pKb = pKw = 14.0, so pKb = 14.0 − 6.2 = 7.8."
+        ],
+        "hi": [
+          "298 K पर pKa + pKb = 14.0 से pKb = 14.0 − 6.2 = 7.8।"
+        ]
+      }
+    },
+    "chemistry-equilibrium_Q194": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "At constant volume, adding an inert gas does not change the molar concentrations or partial pressures of reacting gases, so Q remains equal to K.",
+        "hi": "नियत आयतन पर अक्रिय गैस मिलाने से अभिकारक व उत्पाद गैसों की मोलर सांद्रता या आंशिक दाब नहीं बदलते, अतः साम्य अपरिवर्तित रहता है।"
+      },
+      "steps": {
+        "en": [
+          "At constant volume, adding an inert gas does not change the molar concentrations or partial pressures of reacting gases, so Q remains equal to K."
+        ],
+        "hi": [
+          "नियत आयतन पर अक्रिय गैस मिलाने से अभिकारक व उत्पाद गैसों की मोलर सांद्रता या आंशिक दाब नहीं बदलते, अतः साम्य अपरिवर्तित रहता है।"
+        ]
+      }
+    },
+    "chemistry-equilibrium_Q195": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "ΔG° = −2.303RT log₁₀K = −5.7 × 3 = -17.1 kJ/mol.",
+        "hi": "ΔG° = −2.303RT log₁₀K = −5.7 × 3 = -17.1 kJ/mol।"
+      },
+      "steps": {
+        "en": [
+          "ΔG° = −2.303RT log₁₀K = −5.7 × 3 = -17.1 kJ/mol."
+        ],
+        "hi": [
+          "ΔG° = −2.303RT log₁₀K = −5.7 × 3 = -17.1 kJ/mol।"
+        ]
+      }
+    },
+    "chemistry-equilibrium_Q196": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Kp = Kc(RT)^(Δn_g) = 8 × 25^1 = 200.",
+        "hi": "Kp = Kc(RT)^(Δn_g) = 8 × 25^1 = 200।"
+      },
+      "steps": {
+        "en": [
+          "Kp = Kc(RT)^(Δn_g) = 8 × 25^1 = 200."
+        ],
+        "hi": [
+          "Kp = Kc(RT)^(Δn_g) = 8 × 25^1 = 200।"
+        ]
+      }
+    },
+    "chemistry-equilibrium_Q197": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Multiplying a reaction by 2 squares its equilibrium constant: K' = K² = 4² = 16.",
+        "hi": "समीकरण को 2 से गुणा करने पर K' = K² = 4² = 16 हो जाता है।"
+      },
+      "steps": {
+        "en": [
+          "Multiplying a reaction by 2 squares its equilibrium constant: K' = K² = 4² = 16."
+        ],
+        "hi": [
+          "समीकरण को 2 से गुणा करने पर K' = K² = 4² = 16 हो जाता है।"
+        ]
+      }
+    },
+    "chemistry-equilibrium_Q198": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "pH = pKa + log₁₀([Salt]/[Acid]) = 6.7 + (1) = 7.7.",
+        "hi": "pH = pKa + log₁₀([लवण]/[अम्ल]) = 6.7 + (1) = 7.7।"
+      },
+      "steps": {
+        "en": [
+          "pH = pKa + log₁₀([Salt]/[Acid]) = 6.7 + (1) = 7.7."
+        ],
+        "hi": [
+          "pH = pKa + log₁₀([लवण]/[अम्ल]) = 6.7 + (1) = 7.7।"
+        ]
+      }
+    },
+    "chemistry-equilibrium_Q199": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "For AB₂ ⇌ A²⁺ + 2B⁻, Ksp = s(2s)² = 4s³ = 4 × (10^(−5))³ = 4 × 10^(−15).",
+        "hi": "AB₂ हेतु Ksp = 4s³ = 4 × (10^(−5))³ = 4 × 10^(−15)।"
+      },
+      "steps": {
+        "en": [
+          "For AB₂ ⇌ A²⁺ + 2B⁻, Ksp = s(2s)² = 4s³ = 4 × (10^(−5))³ = 4 × 10^(−15)."
+        ],
+        "hi": [
+          "AB₂ हेतु Ksp = 4s³ = 4 × (10^(−5))³ = 4 × 10^(−15)।"
+        ]
+      }
+    },
+    "chemistry-equilibrium_Q200": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "pH = ½(pKa − log₁₀C) = ½(6 + 4) = 5.0.",
+        "hi": "pH = ½(pKa − log₁₀C) = ½(6 + 4) = 5.0।"
+      },
+      "steps": {
+        "en": [
+          "pH = ½(pKa − log₁₀C) = ½(6 + 4) = 5.0."
+        ],
+        "hi": [
+          "pH = ½(pKa − log₁₀C) = ½(6 + 4) = 5.0।"
+        ]
+      }
+    },
+    "chemistry-equilibrium_Q201": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Comparing Q = 100 with K = 200 shows the system shifts forward (toward products) until Q = K.",
+        "hi": "Q = 100 और K = 200 की तुलना से निकाय अग्र दिशा (उत्पादों की ओर) में विस्थापित होगा।"
+      },
+      "steps": {
+        "en": [
+          "Comparing Q = 100 with K = 200 shows the system shifts forward (toward products) until Q = K."
+        ],
+        "hi": [
+          "Q = 100 और K = 200 की तुलना से निकाय अग्र दिशा (उत्पादों की ओर) में विस्थापित होगा।"
+        ]
+      }
+    },
+    "chemistry-equilibrium_Q202": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "For a weak-acid/strong-base salt, pH = 7 + ½(pKa + log₁₀C) = 7 + ½(6 − 2) = 9.0.",
+        "hi": "दुर्बल अम्ल-प्रबल क्षार लवण हेतु pH = 7 + ½(6 − 2) = 9.0।"
+      },
+      "steps": {
+        "en": [
+          "For a weak-acid/strong-base salt, pH = 7 + ½(pKa + log₁₀C) = 7 + ½(6 − 2) = 9.0."
+        ],
+        "hi": [
+          "दुर्बल अम्ल-प्रबल क्षार लवण हेतु pH = 7 + ½(6 − 2) = 9.0।"
+        ]
+      }
+    },
+    "chemistry-equilibrium_Q203": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "At 298 K, pKa + pKb = pKw = 14.0, so pKb = 14.0 − 7.2 = 6.8.",
+        "hi": "298 K पर pKa + pKb = 14.0 से pKb = 14.0 − 7.2 = 6.8।"
+      },
+      "steps": {
+        "en": [
+          "At 298 K, pKa + pKb = pKw = 14.0, so pKb = 14.0 − 7.2 = 6.8."
+        ],
+        "hi": [
+          "298 K पर pKa + pKb = 14.0 से pKb = 14.0 − 7.2 = 6.8।"
+        ]
+      }
+    },
+    "chemistry-equilibrium_Q204": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "At equilibrium, n_A = 1 − α and n_B = 2α, so total moles = 1 + α = 1 + 0.1 = 1.1 mol.",
+        "hi": "साम्य पर कुल मोल = (1 − α) + 2α = 1 + α = 1.1 mol।"
+      },
+      "steps": {
+        "en": [
+          "At equilibrium, n_A = 1 − α and n_B = 2α, so total moles = 1 + α = 1 + 0.1 = 1.1 mol."
+        ],
+        "hi": [
+          "साम्य पर कुल मोल = (1 − α) + 2α = 1 + α = 1.1 mol।"
+        ]
+      }
+    },
+    "chemistry-equilibrium_Q205": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "ΔG° = −2.303RT log₁₀K = −5.7 × 4 = -22.8 kJ/mol.",
+        "hi": "ΔG° = −2.303RT log₁₀K = −5.7 × 4 = -22.8 kJ/mol।"
+      },
+      "steps": {
+        "en": [
+          "ΔG° = −2.303RT log₁₀K = −5.7 × 4 = -22.8 kJ/mol."
+        ],
+        "hi": [
+          "ΔG° = −2.303RT log₁₀K = −5.7 × 4 = -22.8 kJ/mol।"
+        ]
+      }
+    },
+    "chemistry-equilibrium_Q206": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Kp = Kc(RT)^(Δn_g) = 8 × 25^2 = 5000.",
+        "hi": "Kp = Kc(RT)^(Δn_g) = 8 × 25^2 = 5000।"
+      },
+      "steps": {
+        "en": [
+          "Kp = Kc(RT)^(Δn_g) = 8 × 25^2 = 5000."
+        ],
+        "hi": [
+          "Kp = Kc(RT)^(Δn_g) = 8 × 25^2 = 5000।"
+        ]
+      }
+    },
+    "chemistry-equilibrium_Q207": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Halving the equation takes the square root of K: K' = √36 = 6.",
+        "hi": "समीकरण आधा करने पर K' = √K = √36 = 6 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Halving the equation takes the square root of K: K' = √36 = 6."
+        ],
+        "hi": [
+          "समीकरण आधा करने पर K' = √K = √36 = 6 प्राप्त होता है।"
+        ]
+      }
+    },
+    "chemistry-equilibrium_Q208": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "pH = pKa + log₁₀([Salt]/[Acid]) = 7.7 + (1) = 8.7.",
+        "hi": "pH = pKa + log₁₀([लवण]/[अम्ल]) = 7.7 + (1) = 8.7।"
+      },
+      "steps": {
+        "en": [
+          "pH = pKa + log₁₀([Salt]/[Acid]) = 7.7 + (1) = 8.7."
+        ],
+        "hi": [
+          "pH = pKa + log₁₀([लवण]/[अम्ल]) = 7.7 + (1) = 8.7।"
+        ]
+      }
+    },
+    "chemistry-equilibrium_Q209": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "For AB₂ ⇌ A²⁺ + 2B⁻, Ksp = s(2s)² = 4s³ = 4 × (10^(−6))³ = 4 × 10^(−18).",
+        "hi": "AB₂ हेतु Ksp = 4s³ = 4 × (10^(−6))³ = 4 × 10^(−18)।"
+      },
+      "steps": {
+        "en": [
+          "For AB₂ ⇌ A²⁺ + 2B⁻, Ksp = s(2s)² = 4s³ = 4 × (10^(−6))³ = 4 × 10^(−18)."
+        ],
+        "hi": [
+          "AB₂ हेतु Ksp = 4s³ = 4 × (10^(−6))³ = 4 × 10^(−18)।"
+        ]
+      }
+    },
+    "chemistry-equilibrium_Q210": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "pH = ½(pKa − log₁₀C) = ½(7 + 4) = 5.5.",
+        "hi": "pH = ½(pKa − log₁₀C) = ½(7 + 4) = 5.5।"
+      },
+      "steps": {
+        "en": [
+          "pH = ½(pKa − log₁₀C) = ½(7 + 4) = 5.5."
+        ],
+        "hi": [
+          "pH = ½(pKa − log₁₀C) = ½(7 + 4) = 5.5।"
+        ]
+      }
+    },
+    "chemistry-equilibrium_Q211": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Comparing Q = 105 with K = 52 shows the system shifts reverse (toward reactants) until Q = K.",
+        "hi": "Q = 105 और K = 52 की तुलना से निकाय पश्च दिशा (अभिकारकों की ओर) में विस्थापित होगा।"
+      },
+      "steps": {
+        "en": [
+          "Comparing Q = 105 with K = 52 shows the system shifts reverse (toward reactants) until Q = K."
+        ],
+        "hi": [
+          "Q = 105 और K = 52 की तुलना से निकाय पश्च दिशा (अभिकारकों की ओर) में विस्थापित होगा।"
+        ]
+      }
+    },
+    "chemistry-equilibrium_Q212": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "For a weak-acid/strong-base salt, pH = 7 + ½(pKa + log₁₀C) = 7 + ½(7 − 2) = 9.5.",
+        "hi": "दुर्बल अम्ल-प्रबल क्षार लवण हेतु pH = 7 + ½(7 − 2) = 9.5।"
+      },
+      "steps": {
+        "en": [
+          "For a weak-acid/strong-base salt, pH = 7 + ½(pKa + log₁₀C) = 7 + ½(7 − 2) = 9.5."
+        ],
+        "hi": [
+          "दुर्बल अम्ल-प्रबल क्षार लवण हेतु pH = 7 + ½(7 − 2) = 9.5।"
+        ]
+      }
+    },
+    "chemistry-equilibrium_Q213": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "At 298 K, pKa + pKb = pKw = 14.0, so pKb = 14.0 − 8.2 = 5.8.",
+        "hi": "298 K पर pKa + pKb = 14.0 से pKb = 14.0 − 8.2 = 5.8।"
+      },
+      "steps": {
+        "en": [
+          "At 298 K, pKa + pKb = pKw = 14.0, so pKb = 14.0 − 8.2 = 5.8."
+        ],
+        "hi": [
+          "298 K पर pKa + pKb = 14.0 से pKb = 14.0 − 8.2 = 5.8।"
+        ]
+      }
+    },
+    "chemistry-equilibrium_Q214": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "At equilibrium, n_A = 1 − α and n_B = 2α, so total moles = 1 + α = 1 + 0.2 = 1.2 mol.",
+        "hi": "साम्य पर कुल मोल = (1 − α) + 2α = 1 + α = 1.2 mol।"
+      },
+      "steps": {
+        "en": [
+          "At equilibrium, n_A = 1 − α and n_B = 2α, so total moles = 1 + α = 1 + 0.2 = 1.2 mol."
+        ],
+        "hi": [
+          "साम्य पर कुल मोल = (1 − α) + 2α = 1 + α = 1.2 mol।"
+        ]
+      }
+    },
+    "chemistry-equilibrium_Q215": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "ΔG° = −2.303RT log₁₀K = −5.7 × 5 = -28.5 kJ/mol.",
+        "hi": "ΔG° = −2.303RT log₁₀K = −5.7 × 5 = -28.5 kJ/mol।"
+      },
+      "steps": {
+        "en": [
+          "ΔG° = −2.303RT log₁₀K = −5.7 × 5 = -28.5 kJ/mol."
+        ],
+        "hi": [
+          "ΔG° = −2.303RT log₁₀K = −5.7 × 5 = -28.5 kJ/mol।"
+        ]
+      }
+    },
+    "chemistry-equilibrium_Q216": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Kp = Kc(RT)^(Δn_g) = 8 × 25^3 = 125000.",
+        "hi": "Kp = Kc(RT)^(Δn_g) = 8 × 25^3 = 125000।"
+      },
+      "steps": {
+        "en": [
+          "Kp = Kc(RT)^(Δn_g) = 8 × 25^3 = 125000."
+        ],
+        "hi": [
+          "Kp = Kc(RT)^(Δn_g) = 8 × 25^3 = 125000।"
+        ]
+      }
+    },
+    "chemistry-equilibrium_Q217": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Multiplying a reaction by 2 squares its equilibrium constant: K' = K² = 8² = 64.",
+        "hi": "समीकरण को 2 से गुणा करने पर K' = K² = 8² = 64 हो जाता है।"
+      },
+      "steps": {
+        "en": [
+          "Multiplying a reaction by 2 squares its equilibrium constant: K' = K² = 8² = 64."
+        ],
+        "hi": [
+          "समीकरण को 2 से गुणा करने पर K' = K² = 8² = 64 हो जाता है।"
+        ]
+      }
+    },
+    "chemistry-equilibrium_Q218": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "pH = pKa + log₁₀([Salt]/[Acid]) = 4.7 + (-1) = 3.7.",
+        "hi": "pH = pKa + log₁₀([लवण]/[अम्ल]) = 4.7 + (-1) = 3.7।"
+      },
+      "steps": {
+        "en": [
+          "pH = pKa + log₁₀([Salt]/[Acid]) = 4.7 + (-1) = 3.7."
+        ],
+        "hi": [
+          "pH = pKa + log₁₀([लवण]/[अम्ल]) = 4.7 + (-1) = 3.7।"
+        ]
+      }
+    },
+    "chemistry-equilibrium_Q219": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "For AB₂ ⇌ A²⁺ + 2B⁻, Ksp = s(2s)² = 4s³ = 4 × (10^(−3))³ = 4 × 10^(−9).",
+        "hi": "AB₂ हेतु Ksp = 4s³ = 4 × (10^(−3))³ = 4 × 10^(−9)।"
+      },
+      "steps": {
+        "en": [
+          "For AB₂ ⇌ A²⁺ + 2B⁻, Ksp = s(2s)² = 4s³ = 4 × (10^(−3))³ = 4 × 10^(−9)."
+        ],
+        "hi": [
+          "AB₂ हेतु Ksp = 4s³ = 4 × (10^(−3))³ = 4 × 10^(−9)।"
+        ]
+      }
+    },
+    "chemistry-equilibrium_Q220": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "pH = ½(pKa − log₁₀C) = ½(4 + 6) = 5.0.",
+        "hi": "pH = ½(pKa − log₁₀C) = ½(4 + 6) = 5.0।"
+      },
+      "steps": {
+        "en": [
+          "pH = ½(pKa − log₁₀C) = ½(4 + 6) = 5.0."
+        ],
+        "hi": [
+          "pH = ½(pKa − log₁₀C) = ½(4 + 6) = 5.0।"
+        ]
+      }
+    },
+    "chemistry-equilibrium_Q221": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Comparing Q = 110 with K = 220 shows the system shifts forward (toward products) until Q = K.",
+        "hi": "Q = 110 और K = 220 की तुलना से निकाय अग्र दिशा (उत्पादों की ओर) में विस्थापित होगा।"
+      },
+      "steps": {
+        "en": [
+          "Comparing Q = 110 with K = 220 shows the system shifts forward (toward products) until Q = K."
+        ],
+        "hi": [
+          "Q = 110 और K = 220 की तुलना से निकाय अग्र दिशा (उत्पादों की ओर) में विस्थापित होगा।"
+        ]
+      }
+    },
+    "chemistry-equilibrium_Q222": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "For a weak-acid/strong-base salt, pH = 7 + ½(pKa + log₁₀C) = 7 + ½(4 − 4) = 7.0.",
+        "hi": "दुर्बल अम्ल-प्रबल क्षार लवण हेतु pH = 7 + ½(4 − 4) = 7.0।"
+      },
+      "steps": {
+        "en": [
+          "For a weak-acid/strong-base salt, pH = 7 + ½(pKa + log₁₀C) = 7 + ½(4 − 4) = 7.0."
+        ],
+        "hi": [
+          "दुर्बल अम्ल-प्रबल क्षार लवण हेतु pH = 7 + ½(4 − 4) = 7.0।"
+        ]
+      }
+    },
+    "chemistry-equilibrium_Q223": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "At 298 K, pKa + pKb = pKw = 14.0, so pKb = 14.0 − 9.2 = 4.8.",
+        "hi": "298 K पर pKa + pKb = 14.0 से pKb = 14.0 − 9.2 = 4.8।"
+      },
+      "steps": {
+        "en": [
+          "At 298 K, pKa + pKb = pKw = 14.0, so pKb = 14.0 − 9.2 = 4.8."
+        ],
+        "hi": [
+          "298 K पर pKa + pKb = 14.0 से pKb = 14.0 − 9.2 = 4.8।"
+        ]
+      }
+    },
+    "chemistry-equilibrium_Q224": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "At equilibrium, n_A = 1 − α and n_B = 2α, so total moles = 1 + α = 1 + 0.3 = 1.3 mol.",
+        "hi": "साम्य पर कुल मोल = (1 − α) + 2α = 1 + α = 1.3 mol।"
+      },
+      "steps": {
+        "en": [
+          "At equilibrium, n_A = 1 − α and n_B = 2α, so total moles = 1 + α = 1 + 0.3 = 1.3 mol."
+        ],
+        "hi": [
+          "साम्य पर कुल मोल = (1 − α) + 2α = 1 + α = 1.3 mol।"
+        ]
+      }
+    },
+    "chemistry-equilibrium_Q225": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "ΔG° = −2.303RT log₁₀K = −5.7 × 1 = -5.7 kJ/mol.",
+        "hi": "ΔG° = −2.303RT log₁₀K = −5.7 × 1 = -5.7 kJ/mol।"
+      },
+      "steps": {
+        "en": [
+          "ΔG° = −2.303RT log₁₀K = −5.7 × 1 = -5.7 kJ/mol."
+        ],
+        "hi": [
+          "ΔG° = −2.303RT log₁₀K = −5.7 × 1 = -5.7 kJ/mol।"
+        ]
+      }
+    },
+    "chemistry-equilibrium_Q226": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "K_a1 K_a2 = [H⁺]²[S²⁻]/[H₂S] = 10⁻²⁰. With [H⁺] = 0.1 M and [H₂S] = 0.1 M, [S²⁻] = 10⁻²⁰×0.1/(0.1)² = 1.0×10⁻¹⁹ M.",
+        "hi": "K_a1 K_a2 = [H⁺]²[S²⁻]/[H₂S] = 10⁻²⁰ में [H⁺] = 0.1 M रखने पर [S²⁻] = 1.0×10⁻¹⁹ M।"
+      },
+      "steps": {
+        "en": [
+          "Multiply K_a1 and K_a2 to relate [S²⁻] to [H⁺]².",
+          "[S²⁻] = 1.0×10⁻¹⁹ M."
+        ],
+        "hi": [
+          "K_a1 और K_a2 का गुणा करें।",
+          "[S²⁻] = 1.0×10⁻¹⁹ M।"
+        ]
+      }
+    },
+    "chemistry-equilibrium_Q227": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Let P(H₂S) = x; then P(NH₃) = 0.30 + x. Solving x(0.30 + x) = 0.0400 gives x = 0.10 atm ⇒ P_total = 0.30 + 2(0.10) = 0.50 atm.",
+        "hi": "x(0.30 + x) = 0.0400 हल करने पर x = 0.10 atm ⇒ कुल दाब = 0.50 atm।"
+      },
+      "steps": {
+        "en": [
+          "Set P(H₂S) = x and P(NH₃) = P₀ + x.",
+          "Solve x(P₀+x) = K_p ⇒ P_total = 0.50 atm."
+        ],
+        "hi": [
+          "P(H₂S) = x और P(NH₃) = P₀ + x मानें।",
+          "कुल दाब = 0.50 atm।"
+        ]
+      }
+    },
+    "chemistry-equilibrium_Q228": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Kp = Kc(RT)^(Δn_g) = 9 × 25^1 = 225.",
+        "hi": "Kp = Kc(RT)^(Δn_g) = 9 × 25^1 = 225।"
+      },
+      "steps": {
+        "en": [
+          "Kp = Kc(RT)^(Δn_g) = 9 × 25^1 = 225."
+        ],
+        "hi": [
+          "Kp = Kc(RT)^(Δn_g) = 9 × 25^1 = 225।"
+        ]
+      }
+    },
+    "chemistry-equilibrium_Q229": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Halving the equation takes the square root of K: K' = √4 = 2.",
+        "hi": "समीकरण आधा करने पर K' = √K = √4 = 2 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Halving the equation takes the square root of K: K' = √4 = 2."
+        ],
+        "hi": [
+          "समीकरण आधा करने पर K' = √K = √4 = 2 प्राप्त होता है।"
+        ]
+      }
+    },
+    "chemistry-equilibrium_Q230": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "pH = pKa + log₁₀([Salt]/[Acid]) = 5.7 + (-1) = 4.7.",
+        "hi": "pH = pKa + log₁₀([लवण]/[अम्ल]) = 5.7 + (-1) = 4.7।"
+      },
+      "steps": {
+        "en": [
+          "pH = pKa + log₁₀([Salt]/[Acid]) = 5.7 + (-1) = 4.7."
+        ],
+        "hi": [
+          "pH = pKa + log₁₀([लवण]/[अम्ल]) = 5.7 + (-1) = 4.7।"
+        ]
+      }
+    },
+    "chemistry-equilibrium_Q231": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "For AB₂ ⇌ A²⁺ + 2B⁻, Ksp = s(2s)² = 4s³ = 4 × (10^(−4))³ = 4 × 10^(−12).",
+        "hi": "AB₂ हेतु Ksp = 4s³ = 4 × (10^(−4))³ = 4 × 10^(−12)।"
+      },
+      "steps": {
+        "en": [
+          "For AB₂ ⇌ A²⁺ + 2B⁻, Ksp = s(2s)² = 4s³ = 4 × (10^(−4))³ = 4 × 10^(−12)."
+        ],
+        "hi": [
+          "AB₂ हेतु Ksp = 4s³ = 4 × (10^(−4))³ = 4 × 10^(−12)।"
+        ]
+      }
+    },
+    "chemistry-equilibrium_Q232": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "pH = ½(pKa − log₁₀C) = ½(5 + 6) = 5.5.",
+        "hi": "pH = ½(pKa − log₁₀C) = ½(5 + 6) = 5.5।"
+      },
+      "steps": {
+        "en": [
+          "pH = ½(pKa − log₁₀C) = ½(5 + 6) = 5.5."
+        ],
+        "hi": [
+          "pH = ½(pKa − log₁₀C) = ½(5 + 6) = 5.5।"
+        ]
+      }
+    },
+    "chemistry-equilibrium_Q233": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Comparing Q = 115 with K = 57 shows the system shifts reverse (toward reactants) until Q = K.",
+        "hi": "Q = 115 और K = 57 की तुलना से निकाय पश्च दिशा (अभिकारकों की ओर) में विस्थापित होगा।"
+      },
+      "steps": {
+        "en": [
+          "Comparing Q = 115 with K = 57 shows the system shifts reverse (toward reactants) until Q = K."
+        ],
+        "hi": [
+          "Q = 115 और K = 57 की तुलना से निकाय पश्च दिशा (अभिकारकों की ओर) में विस्थापित होगा।"
+        ]
+      }
+    },
+    "chemistry-equilibrium_Q234": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "For a weak-acid/strong-base salt, pH = 7 + ½(pKa + log₁₀C) = 7 + ½(5 − 4) = 7.5.",
+        "hi": "दुर्बल अम्ल-प्रबल क्षार लवण हेतु pH = 7 + ½(5 − 4) = 7.5।"
+      },
+      "steps": {
+        "en": [
+          "For a weak-acid/strong-base salt, pH = 7 + ½(pKa + log₁₀C) = 7 + ½(5 − 4) = 7.5."
+        ],
+        "hi": [
+          "दुर्बल अम्ल-प्रबल क्षार लवण हेतु pH = 7 + ½(5 − 4) = 7.5।"
+        ]
+      }
+    },
+    "chemistry-equilibrium_Q235": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "At 298 K, pKa + pKb = pKw = 14.0, so pKb = 14.0 − 3.2 = 10.8.",
+        "hi": "298 K पर pKa + pKb = 14.0 से pKb = 14.0 − 3.2 = 10.8।"
+      },
+      "steps": {
+        "en": [
+          "At 298 K, pKa + pKb = pKw = 14.0, so pKb = 14.0 − 3.2 = 10.8."
+        ],
+        "hi": [
+          "298 K पर pKa + pKb = 14.0 से pKb = 14.0 − 3.2 = 10.8।"
+        ]
+      }
+    },
+    "chemistry-equilibrium_Q236": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "At equilibrium, n_A = 1 − α and n_B = 2α, so total moles = 1 + α = 1 + 0.4 = 1.4 mol.",
+        "hi": "साम्य पर कुल मोल = (1 − α) + 2α = 1 + α = 1.4 mol।"
+      },
+      "steps": {
+        "en": [
+          "At equilibrium, n_A = 1 − α and n_B = 2α, so total moles = 1 + α = 1 + 0.4 = 1.4 mol."
+        ],
+        "hi": [
+          "साम्य पर कुल मोल = (1 − α) + 2α = 1 + α = 1.4 mol।"
+        ]
+      }
+    },
+    "chemistry-equilibrium_Q237": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "ΔG° = −2.303RT log₁₀K = −5.7 × 2 = -11.4 kJ/mol.",
+        "hi": "ΔG° = −2.303RT log₁₀K = −5.7 × 2 = -11.4 kJ/mol।"
+      },
+      "steps": {
+        "en": [
+          "ΔG° = −2.303RT log₁₀K = −5.7 × 2 = -11.4 kJ/mol."
+        ],
+        "hi": [
+          "ΔG° = −2.303RT log₁₀K = −5.7 × 2 = -11.4 kJ/mol।"
+        ]
+      }
+    },
+    "chemistry-equilibrium_Q238": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Kp = Kc(RT)^(Δn_g) = 9 × 25^2 = 5625.",
+        "hi": "Kp = Kc(RT)^(Δn_g) = 9 × 25^2 = 5625।"
+      },
+      "steps": {
+        "en": [
+          "Kp = Kc(RT)^(Δn_g) = 9 × 25^2 = 5625."
+        ],
+        "hi": [
+          "Kp = Kc(RT)^(Δn_g) = 9 × 25^2 = 5625।"
+        ]
+      }
+    },
+    "chemistry-equilibrium_Q239": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Multiplying a reaction by 2 squares its equilibrium constant: K' = K² = 12² = 144.",
+        "hi": "समीकरण को 2 से गुणा करने पर K' = K² = 12² = 144 हो जाता है।"
+      },
+      "steps": {
+        "en": [
+          "Multiplying a reaction by 2 squares its equilibrium constant: K' = K² = 12² = 144."
+        ],
+        "hi": [
+          "समीकरण को 2 से गुणा करने पर K' = K² = 12² = 144 हो जाता है।"
+        ]
+      }
+    },
+    "chemistry-equilibrium_Q240": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "pH = pKa + log₁₀([Salt]/[Acid]) = 6.7 + (-1) = 5.7.",
+        "hi": "pH = pKa + log₁₀([लवण]/[अम्ल]) = 6.7 + (-1) = 5.7।"
+      },
+      "steps": {
+        "en": [
+          "pH = pKa + log₁₀([Salt]/[Acid]) = 6.7 + (-1) = 5.7."
+        ],
+        "hi": [
+          "pH = pKa + log₁₀([लवण]/[अम्ल]) = 6.7 + (-1) = 5.7।"
+        ]
+      }
+    },
+    "chemistry-equilibrium_Q241": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "For AB₂ ⇌ A²⁺ + 2B⁻, Ksp = s(2s)² = 4s³ = 4 × (10^(−5))³ = 4 × 10^(−15).",
+        "hi": "AB₂ हेतु Ksp = 4s³ = 4 × (10^(−5))³ = 4 × 10^(−15)।"
+      },
+      "steps": {
+        "en": [
+          "For AB₂ ⇌ A²⁺ + 2B⁻, Ksp = s(2s)² = 4s³ = 4 × (10^(−5))³ = 4 × 10^(−15)."
+        ],
+        "hi": [
+          "AB₂ हेतु Ksp = 4s³ = 4 × (10^(−5))³ = 4 × 10^(−15)।"
+        ]
+      }
+    },
+    "chemistry-equilibrium_Q242": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "pH = ½(pKa − log₁₀C) = ½(6 + 6) = 6.0.",
+        "hi": "pH = ½(pKa − log₁₀C) = ½(6 + 6) = 6.0।"
+      },
+      "steps": {
+        "en": [
+          "pH = ½(pKa − log₁₀C) = ½(6 + 6) = 6.0."
+        ],
+        "hi": [
+          "pH = ½(pKa − log₁₀C) = ½(6 + 6) = 6.0।"
+        ]
+      }
+    },
+    "chemistry-equilibrium_Q243": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Comparing Q = 120 with K = 240 shows the system shifts forward (toward products) until Q = K.",
+        "hi": "Q = 120 और K = 240 की तुलना से निकाय अग्र दिशा (उत्पादों की ओर) में विस्थापित होगा।"
+      },
+      "steps": {
+        "en": [
+          "Comparing Q = 120 with K = 240 shows the system shifts forward (toward products) until Q = K."
+        ],
+        "hi": [
+          "Q = 120 और K = 240 की तुलना से निकाय अग्र दिशा (उत्पादों की ओर) में विस्थापित होगा।"
+        ]
+      }
+    },
+    "chemistry-equilibrium_Q244": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "For a weak-acid/strong-base salt, pH = 7 + ½(pKa + log₁₀C) = 7 + ½(6 − 4) = 8.0.",
+        "hi": "दुर्बल अम्ल-प्रबल क्षार लवण हेतु pH = 7 + ½(6 − 4) = 8.0।"
+      },
+      "steps": {
+        "en": [
+          "For a weak-acid/strong-base salt, pH = 7 + ½(pKa + log₁₀C) = 7 + ½(6 − 4) = 8.0."
+        ],
+        "hi": [
+          "दुर्बल अम्ल-प्रबल क्षार लवण हेतु pH = 7 + ½(6 − 4) = 8.0।"
+        ]
+      }
+    },
+    "chemistry-equilibrium_Q245": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "At equilibrium, n_A = 1 − α and n_B = 2α, so total moles = 1 + α = 1 + 0.5 = 1.5 mol.",
+        "hi": "साम्य पर कुल मोल = (1 − α) + 2α = 1 + α = 1.5 mol।"
+      },
+      "steps": {
+        "en": [
+          "At equilibrium, n_A = 1 − α and n_B = 2α, so total moles = 1 + α = 1 + 0.5 = 1.5 mol."
+        ],
+        "hi": [
+          "साम्य पर कुल मोल = (1 − α) + 2α = 1 + α = 1.5 mol।"
+        ]
+      }
+    },
+    "chemistry-equilibrium_Q246": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "ΔG° = −2.303RT log₁₀K = −5.7 × 3 = -17.1 kJ/mol.",
+        "hi": "ΔG° = −2.303RT log₁₀K = −5.7 × 3 = -17.1 kJ/mol।"
+      },
+      "steps": {
+        "en": [
+          "ΔG° = −2.303RT log₁₀K = −5.7 × 3 = -17.1 kJ/mol."
+        ],
+        "hi": [
+          "ΔG° = −2.303RT log₁₀K = −5.7 × 3 = -17.1 kJ/mol।"
+        ]
+      }
+    },
+    "chemistry-equilibrium_Q247": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Kp = Kc(RT)^(Δn_g) = 9 × 25^3 = 140625.",
+        "hi": "Kp = Kc(RT)^(Δn_g) = 9 × 25^3 = 140625।"
+      },
+      "steps": {
+        "en": [
+          "Kp = Kc(RT)^(Δn_g) = 9 × 25^3 = 140625."
+        ],
+        "hi": [
+          "Kp = Kc(RT)^(Δn_g) = 9 × 25^3 = 140625।"
+        ]
+      }
+    },
+    "chemistry-equilibrium_Q248": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Halving the equation takes the square root of K: K' = √9 = 3.",
+        "hi": "समीकरण आधा करने पर K' = √K = √9 = 3 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Halving the equation takes the square root of K: K' = √9 = 3."
+        ],
+        "hi": [
+          "समीकरण आधा करने पर K' = √K = √9 = 3 प्राप्त होता है।"
+        ]
+      }
+    },
+    "chemistry-equilibrium_Q249": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "pH = pKa + log₁₀([Salt]/[Acid]) = 7.7 + (-1) = 6.7.",
+        "hi": "pH = pKa + log₁₀([लवण]/[अम्ल]) = 7.7 + (-1) = 6.7।"
+      },
+      "steps": {
+        "en": [
+          "pH = pKa + log₁₀([Salt]/[Acid]) = 7.7 + (-1) = 6.7."
+        ],
+        "hi": [
+          "pH = pKa + log₁₀([लवण]/[अम्ल]) = 7.7 + (-1) = 6.7।"
+        ]
+      }
+    },
+    "chemistry-equilibrium_Q250": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "For AB₂ ⇌ A²⁺ + 2B⁻, Ksp = s(2s)² = 4s³ = 4 × (10^(−6))³ = 4 × 10^(−18).",
+        "hi": "AB₂ हेतु Ksp = 4s³ = 4 × (10^(−6))³ = 4 × 10^(−18)।"
+      },
+      "steps": {
+        "en": [
+          "For AB₂ ⇌ A²⁺ + 2B⁻, Ksp = s(2s)² = 4s³ = 4 × (10^(−6))³ = 4 × 10^(−18)."
+        ],
+        "hi": [
+          "AB₂ हेतु Ksp = 4s³ = 4 × (10^(−6))³ = 4 × 10^(−18)।"
+        ]
+      }
+    },
+    "chemistry-equilibrium_Q251": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "pH = ½(pKa − log₁₀C) = ½(7 + 6) = 6.5.",
+        "hi": "pH = ½(pKa − log₁₀C) = ½(7 + 6) = 6.5।"
+      },
+      "steps": {
+        "en": [
+          "pH = ½(pKa − log₁₀C) = ½(7 + 6) = 6.5."
+        ],
+        "hi": [
+          "pH = ½(pKa − log₁₀C) = ½(7 + 6) = 6.5।"
+        ]
+      }
+    },
+    "chemistry-equilibrium_Q252": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Comparing Q = 125 with K = 62 shows the system shifts reverse (toward reactants) until Q = K.",
+        "hi": "Q = 125 और K = 62 की तुलना से निकाय पश्च दिशा (अभिकारकों की ओर) में विस्थापित होगा।"
+      },
+      "steps": {
+        "en": [
+          "Comparing Q = 125 with K = 62 shows the system shifts reverse (toward reactants) until Q = K."
+        ],
+        "hi": [
+          "Q = 125 और K = 62 की तुलना से निकाय पश्च दिशा (अभिकारकों की ओर) में विस्थापित होगा।"
+        ]
+      }
+    },
+    "chemistry-equilibrium_Q253": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "For a weak-acid/strong-base salt, pH = 7 + ½(pKa + log₁₀C) = 7 + ½(7 − 4) = 8.5.",
+        "hi": "दुर्बल अम्ल-प्रबल क्षार लवण हेतु pH = 7 + ½(7 − 4) = 8.5।"
+      },
+      "steps": {
+        "en": [
+          "For a weak-acid/strong-base salt, pH = 7 + ½(pKa + log₁₀C) = 7 + ½(7 − 4) = 8.5."
+        ],
+        "hi": [
+          "दुर्बल अम्ल-प्रबल क्षार लवण हेतु pH = 7 + ½(7 − 4) = 8.5।"
+        ]
+      }
+    },
+    "chemistry-equilibrium_Q254": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "At 298 K, pKa + pKb = pKw = 14.0, so pKb = 14.0 − 5.2 = 8.8.",
+        "hi": "298 K पर pKa + pKb = 14.0 से pKb = 14.0 − 5.2 = 8.8।"
+      },
+      "steps": {
+        "en": [
+          "At 298 K, pKa + pKb = pKw = 14.0, so pKb = 14.0 − 5.2 = 8.8."
+        ],
+        "hi": [
+          "298 K पर pKa + pKb = 14.0 से pKb = 14.0 − 5.2 = 8.8।"
+        ]
+      }
+    },
+    "chemistry-equilibrium_Q255": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "At equilibrium, n_A = 1 − α and n_B = 2α, so total moles = 1 + α = 1 + 0.6 = 1.6 mol.",
+        "hi": "साम्य पर कुल मोल = (1 − α) + 2α = 1 + α = 1.6 mol।"
+      },
+      "steps": {
+        "en": [
+          "At equilibrium, n_A = 1 − α and n_B = 2α, so total moles = 1 + α = 1 + 0.6 = 1.6 mol."
+        ],
+        "hi": [
+          "साम्य पर कुल मोल = (1 − α) + 2α = 1 + α = 1.6 mol।"
+        ]
+      }
+    },
+    "chemistry-equilibrium_Q256": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "ΔG° = −2.303RT log₁₀K = −5.7 × 4 = -22.8 kJ/mol.",
+        "hi": "ΔG° = −2.303RT log₁₀K = −5.7 × 4 = -22.8 kJ/mol।"
+      },
+      "steps": {
+        "en": [
+          "ΔG° = −2.303RT log₁₀K = −5.7 × 4 = -22.8 kJ/mol."
+        ],
+        "hi": [
+          "ΔG° = −2.303RT log₁₀K = −5.7 × 4 = -22.8 kJ/mol।"
+        ]
+      }
+    },
+    "chemistry-equilibrium_Q257": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "For equal volumes of strong monoprotic acids, [H⁺] = (M₁ + M₂)/2 = (0.1 + 0.3)/2 = 0.20 M.",
+        "hi": "समान आयतन मिलाने पर [H⁺] = (M₁ + M₂)/2 = 0.20 M।"
+      },
+      "steps": {
+        "en": [
+          "For equal volumes of strong monoprotic acids, [H⁺] = (M₁ + M₂)/2 = (0.1 + 0.3)/2 = 0.20 M."
+        ],
+        "hi": [
+          "समान आयतन मिलाने पर [H⁺] = (M₁ + M₂)/2 = 0.20 M।"
+        ]
+      }
+    },
+    "chemistry-equilibrium_Q258": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "With [Cl⁻] ≈ 10^(−1) M, s = Ksp/[Cl⁻] = 10⁻¹⁰ / 10^(−1) = 10^(−9) M.",
+        "hi": "[Cl⁻] ≈ 10^(−1) M होने से s = Ksp/[Cl⁻] = 10^(−9) M।"
+      },
+      "steps": {
+        "en": [
+          "With [Cl⁻] ≈ 10^(−1) M, s = Ksp/[Cl⁻] = 10⁻¹⁰ / 10^(−1) = 10^(−9) M."
+        ],
+        "hi": [
+          "[Cl⁻] ≈ 10^(−1) M होने से s = Ksp/[Cl⁻] = 10^(−9) M।"
+        ]
+      }
+    },
+    "chemistry-equilibrium_Q259": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "For equal volumes of strong monoprotic acids, [H⁺] = (M₁ + M₂)/2 = (0.2 + 0.3)/2 = 0.25 M.",
+        "hi": "समान आयतन मिलाने पर [H⁺] = (M₁ + M₂)/2 = 0.25 M।"
+      },
+      "steps": {
+        "en": [
+          "For equal volumes of strong monoprotic acids, [H⁺] = (M₁ + M₂)/2 = (0.2 + 0.3)/2 = 0.25 M."
+        ],
+        "hi": [
+          "समान आयतन मिलाने पर [H⁺] = (M₁ + M₂)/2 = 0.25 M।"
+        ]
+      }
+    },
+    "chemistry-equilibrium_Q260": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "With [Cl⁻] ≈ 10^(−2) M, s = Ksp/[Cl⁻] = 10⁻¹⁰ / 10^(−2) = 10^(−8) M.",
+        "hi": "[Cl⁻] ≈ 10^(−2) M होने से s = Ksp/[Cl⁻] = 10^(−8) M।"
+      },
+      "steps": {
+        "en": [
+          "With [Cl⁻] ≈ 10^(−2) M, s = Ksp/[Cl⁻] = 10⁻¹⁰ / 10^(−2) = 10^(−8) M."
+        ],
+        "hi": [
+          "[Cl⁻] ≈ 10^(−2) M होने से s = Ksp/[Cl⁻] = 10^(−8) M।"
+        ]
+      }
+    },
+    "chemistry-equilibrium_Q261": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "For equal volumes of strong monoprotic acids, [H⁺] = (M₁ + M₂)/2 = (0.3 + 0.3)/2 = 0.30 M.",
+        "hi": "समान आयतन मिलाने पर [H⁺] = (M₁ + M₂)/2 = 0.30 M।"
+      },
+      "steps": {
+        "en": [
+          "For equal volumes of strong monoprotic acids, [H⁺] = (M₁ + M₂)/2 = (0.3 + 0.3)/2 = 0.30 M."
+        ],
+        "hi": [
+          "समान आयतन मिलाने पर [H⁺] = (M₁ + M₂)/2 = 0.30 M।"
+        ]
+      }
+    },
+    "chemistry-equilibrium_Q262": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "With [Cl⁻] ≈ 10^(−3) M, s = Ksp/[Cl⁻] = 10⁻¹⁰ / 10^(−3) = 10^(−7) M.",
+        "hi": "[Cl⁻] ≈ 10^(−3) M होने से s = Ksp/[Cl⁻] = 10^(−7) M।"
+      },
+      "steps": {
+        "en": [
+          "With [Cl⁻] ≈ 10^(−3) M, s = Ksp/[Cl⁻] = 10⁻¹⁰ / 10^(−3) = 10^(−7) M."
+        ],
+        "hi": [
+          "[Cl⁻] ≈ 10^(−3) M होने से s = Ksp/[Cl⁻] = 10^(−7) M।"
+        ]
+      }
+    },
+    "chemistry-equilibrium_Q263": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "For equal volumes of strong monoprotic acids, [H⁺] = (M₁ + M₂)/2 = (0.4 + 0.3)/2 = 0.35 M.",
+        "hi": "समान आयतन मिलाने पर [H⁺] = (M₁ + M₂)/2 = 0.35 M।"
+      },
+      "steps": {
+        "en": [
+          "For equal volumes of strong monoprotic acids, [H⁺] = (M₁ + M₂)/2 = (0.4 + 0.3)/2 = 0.35 M."
+        ],
+        "hi": [
+          "समान आयतन मिलाने पर [H⁺] = (M₁ + M₂)/2 = 0.35 M।"
+        ]
+      }
+    },
+    "chemistry-equilibrium_Q264": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "With [Cl⁻] ≈ 10^(−4) M, s = Ksp/[Cl⁻] = 10⁻¹⁰ / 10^(−4) = 10^(−6) M.",
+        "hi": "[Cl⁻] ≈ 10^(−4) M होने से s = Ksp/[Cl⁻] = 10^(−6) M।"
+      },
+      "steps": {
+        "en": [
+          "With [Cl⁻] ≈ 10^(−4) M, s = Ksp/[Cl⁻] = 10⁻¹⁰ / 10^(−4) = 10^(−6) M."
+        ],
+        "hi": [
+          "[Cl⁻] ≈ 10^(−4) M होने से s = Ksp/[Cl⁻] = 10^(−6) M।"
+        ]
+      }
+    },
+    "chemistry-equilibrium_Q265": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "For equal volumes of strong monoprotic acids, [H⁺] = (M₁ + M₂)/2 = (0.1 + 0.4)/2 = 0.25 M.",
+        "hi": "समान आयतन मिलाने पर [H⁺] = (M₁ + M₂)/2 = 0.25 M।"
+      },
+      "steps": {
+        "en": [
+          "For equal volumes of strong monoprotic acids, [H⁺] = (M₁ + M₂)/2 = (0.1 + 0.4)/2 = 0.25 M."
+        ],
+        "hi": [
+          "समान आयतन मिलाने पर [H⁺] = (M₁ + M₂)/2 = 0.25 M।"
+        ]
+      }
+    },
+    "chemistry-equilibrium_Q266": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "With [Cl⁻] ≈ 10^(−5) M, s = Ksp/[Cl⁻] = 10⁻¹⁰ / 10^(−5) = 10^(−5) M.",
+        "hi": "[Cl⁻] ≈ 10^(−5) M होने से s = Ksp/[Cl⁻] = 10^(−5) M।"
+      },
+      "steps": {
+        "en": [
+          "With [Cl⁻] ≈ 10^(−5) M, s = Ksp/[Cl⁻] = 10⁻¹⁰ / 10^(−5) = 10^(−5) M."
+        ],
+        "hi": [
+          "[Cl⁻] ≈ 10^(−5) M होने से s = Ksp/[Cl⁻] = 10^(−5) M।"
+        ]
+      }
+    },
+    "chemistry-equilibrium_Q267": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "For equal volumes of strong monoprotic acids, [H⁺] = (M₁ + M₂)/2 = (0.2 + 0.4)/2 = 0.30 M.",
+        "hi": "समान आयतन मिलाने पर [H⁺] = (M₁ + M₂)/2 = 0.30 M।"
+      },
+      "steps": {
+        "en": [
+          "For equal volumes of strong monoprotic acids, [H⁺] = (M₁ + M₂)/2 = (0.2 + 0.4)/2 = 0.30 M."
+        ],
+        "hi": [
+          "समान आयतन मिलाने पर [H⁺] = (M₁ + M₂)/2 = 0.30 M।"
+        ]
+      }
+    },
+    "chemistry-equilibrium_Q268": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "With [Cl⁻] ≈ 10^(−1) M, s = Ksp/[Cl⁻] = 10⁻¹⁰ / 10^(−1) = 10^(−9) M.",
+        "hi": "[Cl⁻] ≈ 10^(−1) M होने से s = Ksp/[Cl⁻] = 10^(−9) M।"
+      },
+      "steps": {
+        "en": [
+          "With [Cl⁻] ≈ 10^(−1) M, s = Ksp/[Cl⁻] = 10⁻¹⁰ / 10^(−1) = 10^(−9) M."
+        ],
+        "hi": [
+          "[Cl⁻] ≈ 10^(−1) M होने से s = Ksp/[Cl⁻] = 10^(−9) M।"
+        ]
+      }
+    },
+    "chemistry-equilibrium_Q269": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "For equal volumes of strong monoprotic acids, [H⁺] = (M₁ + M₂)/2 = (0.3 + 0.4)/2 = 0.35 M.",
+        "hi": "समान आयतन मिलाने पर [H⁺] = (M₁ + M₂)/2 = 0.35 M।"
+      },
+      "steps": {
+        "en": [
+          "For equal volumes of strong monoprotic acids, [H⁺] = (M₁ + M₂)/2 = (0.3 + 0.4)/2 = 0.35 M."
+        ],
+        "hi": [
+          "समान आयतन मिलाने पर [H⁺] = (M₁ + M₂)/2 = 0.35 M।"
+        ]
+      }
+    },
+    "chemistry-equilibrium_Q270": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "With [Cl⁻] ≈ 10^(−2) M, s = Ksp/[Cl⁻] = 10⁻¹⁰ / 10^(−2) = 10^(−8) M.",
+        "hi": "[Cl⁻] ≈ 10^(−2) M होने से s = Ksp/[Cl⁻] = 10^(−8) M।"
+      },
+      "steps": {
+        "en": [
+          "With [Cl⁻] ≈ 10^(−2) M, s = Ksp/[Cl⁻] = 10⁻¹⁰ / 10^(−2) = 10^(−8) M."
+        ],
+        "hi": [
+          "[Cl⁻] ≈ 10^(−2) M होने से s = Ksp/[Cl⁻] = 10^(−8) M।"
+        ]
+      }
+    },
+    "chemistry-equilibrium_Q271": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "For equal volumes of strong monoprotic acids, [H⁺] = (M₁ + M₂)/2 = (0.4 + 0.4)/2 = 0.40 M.",
+        "hi": "समान आयतन मिलाने पर [H⁺] = (M₁ + M₂)/2 = 0.40 M।"
+      },
+      "steps": {
+        "en": [
+          "For equal volumes of strong monoprotic acids, [H⁺] = (M₁ + M₂)/2 = (0.4 + 0.4)/2 = 0.40 M."
+        ],
+        "hi": [
+          "समान आयतन मिलाने पर [H⁺] = (M₁ + M₂)/2 = 0.40 M।"
+        ]
+      }
+    },
+    "chemistry-equilibrium_Q272": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "With [Cl⁻] ≈ 10^(−3) M, s = Ksp/[Cl⁻] = 10⁻¹⁰ / 10^(−3) = 10^(−7) M.",
+        "hi": "[Cl⁻] ≈ 10^(−3) M होने से s = Ksp/[Cl⁻] = 10^(−7) M।"
+      },
+      "steps": {
+        "en": [
+          "With [Cl⁻] ≈ 10^(−3) M, s = Ksp/[Cl⁻] = 10⁻¹⁰ / 10^(−3) = 10^(−7) M."
+        ],
+        "hi": [
+          "[Cl⁻] ≈ 10^(−3) M होने से s = Ksp/[Cl⁻] = 10^(−7) M।"
+        ]
+      }
+    },
+    "chemistry-equilibrium_Q273": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "For equal volumes of strong monoprotic acids, [H⁺] = (M₁ + M₂)/2 = (0.1 + 0.5)/2 = 0.30 M.",
+        "hi": "समान आयतन मिलाने पर [H⁺] = (M₁ + M₂)/2 = 0.30 M।"
+      },
+      "steps": {
+        "en": [
+          "For equal volumes of strong monoprotic acids, [H⁺] = (M₁ + M₂)/2 = (0.1 + 0.5)/2 = 0.30 M."
+        ],
+        "hi": [
+          "समान आयतन मिलाने पर [H⁺] = (M₁ + M₂)/2 = 0.30 M।"
+        ]
+      }
+    },
+    "chemistry-equilibrium_Q274": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "With [Cl⁻] ≈ 10^(−4) M, s = Ksp/[Cl⁻] = 10⁻¹⁰ / 10^(−4) = 10^(−6) M.",
+        "hi": "[Cl⁻] ≈ 10^(−4) M होने से s = Ksp/[Cl⁻] = 10^(−6) M।"
+      },
+      "steps": {
+        "en": [
+          "With [Cl⁻] ≈ 10^(−4) M, s = Ksp/[Cl⁻] = 10⁻¹⁰ / 10^(−4) = 10^(−6) M."
+        ],
+        "hi": [
+          "[Cl⁻] ≈ 10^(−4) M होने से s = Ksp/[Cl⁻] = 10^(−6) M।"
+        ]
+      }
+    },
+    "chemistry-equilibrium_Q275": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "For equal volumes of strong monoprotic acids, [H⁺] = (M₁ + M₂)/2 = (0.2 + 0.5)/2 = 0.35 M.",
+        "hi": "समान आयतन मिलाने पर [H⁺] = (M₁ + M₂)/2 = 0.35 M।"
+      },
+      "steps": {
+        "en": [
+          "For equal volumes of strong monoprotic acids, [H⁺] = (M₁ + M₂)/2 = (0.2 + 0.5)/2 = 0.35 M."
+        ],
+        "hi": [
+          "समान आयतन मिलाने पर [H⁺] = (M₁ + M₂)/2 = 0.35 M।"
+        ]
+      }
+    },
+    "chemistry-equilibrium_Q276": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "With [Cl⁻] ≈ 10^(−5) M, s = Ksp/[Cl⁻] = 10⁻¹⁰ / 10^(−5) = 10^(−5) M.",
+        "hi": "[Cl⁻] ≈ 10^(−5) M होने से s = Ksp/[Cl⁻] = 10^(−5) M।"
+      },
+      "steps": {
+        "en": [
+          "With [Cl⁻] ≈ 10^(−5) M, s = Ksp/[Cl⁻] = 10⁻¹⁰ / 10^(−5) = 10^(−5) M."
+        ],
+        "hi": [
+          "[Cl⁻] ≈ 10^(−5) M होने से s = Ksp/[Cl⁻] = 10^(−5) M।"
+        ]
+      }
+    },
+    "chemistry-equilibrium_Q277": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "For equal volumes of strong monoprotic acids, [H⁺] = (M₁ + M₂)/2 = (0.3 + 0.5)/2 = 0.40 M.",
+        "hi": "समान आयतन मिलाने पर [H⁺] = (M₁ + M₂)/2 = 0.40 M।"
+      },
+      "steps": {
+        "en": [
+          "For equal volumes of strong monoprotic acids, [H⁺] = (M₁ + M₂)/2 = (0.3 + 0.5)/2 = 0.40 M."
+        ],
+        "hi": [
+          "समान आयतन मिलाने पर [H⁺] = (M₁ + M₂)/2 = 0.40 M।"
+        ]
+      }
+    },
+    "chemistry-equilibrium_Q278": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "With [Cl⁻] ≈ 10^(−1) M, s = Ksp/[Cl⁻] = 10⁻¹⁰ / 10^(−1) = 10^(−9) M.",
+        "hi": "[Cl⁻] ≈ 10^(−1) M होने से s = Ksp/[Cl⁻] = 10^(−9) M।"
+      },
+      "steps": {
+        "en": [
+          "With [Cl⁻] ≈ 10^(−1) M, s = Ksp/[Cl⁻] = 10⁻¹⁰ / 10^(−1) = 10^(−9) M."
+        ],
+        "hi": [
+          "[Cl⁻] ≈ 10^(−1) M होने से s = Ksp/[Cl⁻] = 10^(−9) M।"
+        ]
+      }
+    },
+    "chemistry-equilibrium_Q279": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "For equal volumes of strong monoprotic acids, [H⁺] = (M₁ + M₂)/2 = (0.4 + 0.5)/2 = 0.45 M.",
+        "hi": "समान आयतन मिलाने पर [H⁺] = (M₁ + M₂)/2 = 0.45 M।"
+      },
+      "steps": {
+        "en": [
+          "For equal volumes of strong monoprotic acids, [H⁺] = (M₁ + M₂)/2 = (0.4 + 0.5)/2 = 0.45 M."
+        ],
+        "hi": [
+          "समान आयतन मिलाने पर [H⁺] = (M₁ + M₂)/2 = 0.45 M।"
+        ]
+      }
+    },
+    "chemistry-equilibrium_Q280": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "With [Cl⁻] ≈ 10^(−2) M, s = Ksp/[Cl⁻] = 10⁻¹⁰ / 10^(−2) = 10^(−8) M.",
+        "hi": "[Cl⁻] ≈ 10^(−2) M होने से s = Ksp/[Cl⁻] = 10^(−8) M।"
+      },
+      "steps": {
+        "en": [
+          "With [Cl⁻] ≈ 10^(−2) M, s = Ksp/[Cl⁻] = 10⁻¹⁰ / 10^(−2) = 10^(−8) M."
+        ],
+        "hi": [
+          "[Cl⁻] ≈ 10^(−2) M होने से s = Ksp/[Cl⁻] = 10^(−8) M।"
+        ]
+      }
+    },
+    "chemistry-equilibrium_Q281": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "For equal volumes of strong monoprotic acids, [H⁺] = (M₁ + M₂)/2 = (0.1 + 0.6)/2 = 0.35 M.",
+        "hi": "समान आयतन मिलाने पर [H⁺] = (M₁ + M₂)/2 = 0.35 M।"
+      },
+      "steps": {
+        "en": [
+          "For equal volumes of strong monoprotic acids, [H⁺] = (M₁ + M₂)/2 = (0.1 + 0.6)/2 = 0.35 M."
+        ],
+        "hi": [
+          "समान आयतन मिलाने पर [H⁺] = (M₁ + M₂)/2 = 0.35 M।"
+        ]
+      }
+    },
+    "chemistry-equilibrium_Q282": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "With [Cl⁻] ≈ 10^(−3) M, s = Ksp/[Cl⁻] = 10⁻¹⁰ / 10^(−3) = 10^(−7) M.",
+        "hi": "[Cl⁻] ≈ 10^(−3) M होने से s = Ksp/[Cl⁻] = 10^(−7) M।"
+      },
+      "steps": {
+        "en": [
+          "With [Cl⁻] ≈ 10^(−3) M, s = Ksp/[Cl⁻] = 10⁻¹⁰ / 10^(−3) = 10^(−7) M."
+        ],
+        "hi": [
+          "[Cl⁻] ≈ 10^(−3) M होने से s = Ksp/[Cl⁻] = 10^(−7) M।"
+        ]
+      }
+    },
+    "chemistry-equilibrium_Q283": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "For equal volumes of strong monoprotic acids, [H⁺] = (M₁ + M₂)/2 = (0.2 + 0.6)/2 = 0.40 M.",
+        "hi": "समान आयतन मिलाने पर [H⁺] = (M₁ + M₂)/2 = 0.40 M।"
+      },
+      "steps": {
+        "en": [
+          "For equal volumes of strong monoprotic acids, [H⁺] = (M₁ + M₂)/2 = (0.2 + 0.6)/2 = 0.40 M."
+        ],
+        "hi": [
+          "समान आयतन मिलाने पर [H⁺] = (M₁ + M₂)/2 = 0.40 M।"
+        ]
+      }
+    },
+    "chemistry-equilibrium_Q284": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "With [Cl⁻] ≈ 10^(−4) M, s = Ksp/[Cl⁻] = 10⁻¹⁰ / 10^(−4) = 10^(−6) M.",
+        "hi": "[Cl⁻] ≈ 10^(−4) M होने से s = Ksp/[Cl⁻] = 10^(−6) M।"
+      },
+      "steps": {
+        "en": [
+          "With [Cl⁻] ≈ 10^(−4) M, s = Ksp/[Cl⁻] = 10⁻¹⁰ / 10^(−4) = 10^(−6) M."
+        ],
+        "hi": [
+          "[Cl⁻] ≈ 10^(−4) M होने से s = Ksp/[Cl⁻] = 10^(−6) M।"
+        ]
+      }
+    },
+    "chemistry-equilibrium_Q285": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "For equal volumes of strong monoprotic acids, [H⁺] = (M₁ + M₂)/2 = (0.3 + 0.6)/2 = 0.45 M.",
+        "hi": "समान आयतन मिलाने पर [H⁺] = (M₁ + M₂)/2 = 0.45 M।"
+      },
+      "steps": {
+        "en": [
+          "For equal volumes of strong monoprotic acids, [H⁺] = (M₁ + M₂)/2 = (0.3 + 0.6)/2 = 0.45 M."
+        ],
+        "hi": [
+          "समान आयतन मिलाने पर [H⁺] = (M₁ + M₂)/2 = 0.45 M।"
+        ]
+      }
+    },
+    "chemistry-equilibrium_Q286": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "With [Cl⁻] ≈ 10^(−5) M, s = Ksp/[Cl⁻] = 10⁻¹⁰ / 10^(−5) = 10^(−5) M.",
+        "hi": "[Cl⁻] ≈ 10^(−5) M होने से s = Ksp/[Cl⁻] = 10^(−5) M।"
+      },
+      "steps": {
+        "en": [
+          "With [Cl⁻] ≈ 10^(−5) M, s = Ksp/[Cl⁻] = 10⁻¹⁰ / 10^(−5) = 10^(−5) M."
+        ],
+        "hi": [
+          "[Cl⁻] ≈ 10^(−5) M होने से s = Ksp/[Cl⁻] = 10^(−5) M।"
+        ]
+      }
+    },
+    "chemistry-equilibrium_Q287": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "For equal volumes of strong monoprotic acids, [H⁺] = (M₁ + M₂)/2 = (0.4 + 0.6)/2 = 0.50 M.",
+        "hi": "समान आयतन मिलाने पर [H⁺] = (M₁ + M₂)/2 = 0.50 M।"
+      },
+      "steps": {
+        "en": [
+          "For equal volumes of strong monoprotic acids, [H⁺] = (M₁ + M₂)/2 = (0.4 + 0.6)/2 = 0.50 M."
+        ],
+        "hi": [
+          "समान आयतन मिलाने पर [H⁺] = (M₁ + M₂)/2 = 0.50 M।"
+        ]
+      }
+    },
+    "chemistry-equilibrium_Q288": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "With [Cl⁻] ≈ 10^(−1) M, s = Ksp/[Cl⁻] = 10⁻¹⁰ / 10^(−1) = 10^(−9) M.",
+        "hi": "[Cl⁻] ≈ 10^(−1) M होने से s = Ksp/[Cl⁻] = 10^(−9) M।"
+      },
+      "steps": {
+        "en": [
+          "With [Cl⁻] ≈ 10^(−1) M, s = Ksp/[Cl⁻] = 10⁻¹⁰ / 10^(−1) = 10^(−9) M."
+        ],
+        "hi": [
+          "[Cl⁻] ≈ 10^(−1) M होने से s = Ksp/[Cl⁻] = 10^(−9) M।"
+        ]
+      }
+    },
+    "chemistry-equilibrium_Q289": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "For equal volumes of strong monoprotic acids, [H⁺] = (M₁ + M₂)/2 = (0.1 + 0.3)/2 = 0.20 M.",
+        "hi": "समान आयतन मिलाने पर [H⁺] = (M₁ + M₂)/2 = 0.20 M।"
+      },
+      "steps": {
+        "en": [
+          "For equal volumes of strong monoprotic acids, [H⁺] = (M₁ + M₂)/2 = (0.1 + 0.3)/2 = 0.20 M."
+        ],
+        "hi": [
+          "समान आयतन मिलाने पर [H⁺] = (M₁ + M₂)/2 = 0.20 M।"
+        ]
+      }
+    },
+    "chemistry-equilibrium_Q290": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "With [Cl⁻] ≈ 10^(−2) M, s = Ksp/[Cl⁻] = 10⁻¹⁰ / 10^(−2) = 10^(−8) M.",
+        "hi": "[Cl⁻] ≈ 10^(−2) M होने से s = Ksp/[Cl⁻] = 10^(−8) M।"
+      },
+      "steps": {
+        "en": [
+          "With [Cl⁻] ≈ 10^(−2) M, s = Ksp/[Cl⁻] = 10⁻¹⁰ / 10^(−2) = 10^(−8) M."
+        ],
+        "hi": [
+          "[Cl⁻] ≈ 10^(−2) M होने से s = Ksp/[Cl⁻] = 10^(−8) M।"
+        ]
+      }
+    },
+    "chemistry-equilibrium_Q291": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "For equal volumes of strong monoprotic acids, [H⁺] = (M₁ + M₂)/2 = (0.2 + 0.3)/2 = 0.25 M.",
+        "hi": "समान आयतन मिलाने पर [H⁺] = (M₁ + M₂)/2 = 0.25 M।"
+      },
+      "steps": {
+        "en": [
+          "For equal volumes of strong monoprotic acids, [H⁺] = (M₁ + M₂)/2 = (0.2 + 0.3)/2 = 0.25 M."
+        ],
+        "hi": [
+          "समान आयतन मिलाने पर [H⁺] = (M₁ + M₂)/2 = 0.25 M।"
+        ]
+      }
+    },
+    "chemistry-equilibrium_Q292": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "With [Cl⁻] ≈ 10^(−3) M, s = Ksp/[Cl⁻] = 10⁻¹⁰ / 10^(−3) = 10^(−7) M.",
+        "hi": "[Cl⁻] ≈ 10^(−3) M होने से s = Ksp/[Cl⁻] = 10^(−7) M।"
+      },
+      "steps": {
+        "en": [
+          "With [Cl⁻] ≈ 10^(−3) M, s = Ksp/[Cl⁻] = 10⁻¹⁰ / 10^(−3) = 10^(−7) M."
+        ],
+        "hi": [
+          "[Cl⁻] ≈ 10^(−3) M होने से s = Ksp/[Cl⁻] = 10^(−7) M।"
+        ]
+      }
+    },
+    "chemistry-equilibrium_Q293": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "For equal volumes of strong monoprotic acids, [H⁺] = (M₁ + M₂)/2 = (0.3 + 0.3)/2 = 0.30 M.",
+        "hi": "समान आयतन मिलाने पर [H⁺] = (M₁ + M₂)/2 = 0.30 M।"
+      },
+      "steps": {
+        "en": [
+          "For equal volumes of strong monoprotic acids, [H⁺] = (M₁ + M₂)/2 = (0.3 + 0.3)/2 = 0.30 M."
+        ],
+        "hi": [
+          "समान आयतन मिलाने पर [H⁺] = (M₁ + M₂)/2 = 0.30 M।"
+        ]
+      }
+    },
+    "chemistry-equilibrium_Q294": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "With [Cl⁻] ≈ 10^(−4) M, s = Ksp/[Cl⁻] = 10⁻¹⁰ / 10^(−4) = 10^(−6) M.",
+        "hi": "[Cl⁻] ≈ 10^(−4) M होने से s = Ksp/[Cl⁻] = 10^(−6) M।"
+      },
+      "steps": {
+        "en": [
+          "With [Cl⁻] ≈ 10^(−4) M, s = Ksp/[Cl⁻] = 10⁻¹⁰ / 10^(−4) = 10^(−6) M."
+        ],
+        "hi": [
+          "[Cl⁻] ≈ 10^(−4) M होने से s = Ksp/[Cl⁻] = 10^(−6) M।"
+        ]
+      }
+    },
+    "chemistry-equilibrium_Q295": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "For equal volumes of strong monoprotic acids, [H⁺] = (M₁ + M₂)/2 = (0.4 + 0.3)/2 = 0.35 M.",
+        "hi": "समान आयतन मिलाने पर [H⁺] = (M₁ + M₂)/2 = 0.35 M।"
+      },
+      "steps": {
+        "en": [
+          "For equal volumes of strong monoprotic acids, [H⁺] = (M₁ + M₂)/2 = (0.4 + 0.3)/2 = 0.35 M."
+        ],
+        "hi": [
+          "समान आयतन मिलाने पर [H⁺] = (M₁ + M₂)/2 = 0.35 M।"
+        ]
+      }
+    },
+    "chemistry-equilibrium_Q296": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "With [Cl⁻] ≈ 10^(−5) M, s = Ksp/[Cl⁻] = 10⁻¹⁰ / 10^(−5) = 10^(−5) M.",
+        "hi": "[Cl⁻] ≈ 10^(−5) M होने से s = Ksp/[Cl⁻] = 10^(−5) M।"
+      },
+      "steps": {
+        "en": [
+          "With [Cl⁻] ≈ 10^(−5) M, s = Ksp/[Cl⁻] = 10⁻¹⁰ / 10^(−5) = 10^(−5) M."
+        ],
+        "hi": [
+          "[Cl⁻] ≈ 10^(−5) M होने से s = Ksp/[Cl⁻] = 10^(−5) M।"
+        ]
+      }
+    },
+    "chemistry-equilibrium_Q297": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "For equal volumes of strong monoprotic acids, [H⁺] = (M₁ + M₂)/2 = (0.1 + 0.4)/2 = 0.25 M.",
+        "hi": "समान आयतन मिलाने पर [H⁺] = (M₁ + M₂)/2 = 0.25 M।"
+      },
+      "steps": {
+        "en": [
+          "For equal volumes of strong monoprotic acids, [H⁺] = (M₁ + M₂)/2 = (0.1 + 0.4)/2 = 0.25 M."
+        ],
+        "hi": [
+          "समान आयतन मिलाने पर [H⁺] = (M₁ + M₂)/2 = 0.25 M।"
+        ]
+      }
+    },
+    "chemistry-equilibrium_Q298": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "With [Cl⁻] ≈ 10^(−1) M, s = Ksp/[Cl⁻] = 10⁻¹⁰ / 10^(−1) = 10^(−9) M.",
+        "hi": "[Cl⁻] ≈ 10^(−1) M होने से s = Ksp/[Cl⁻] = 10^(−9) M।"
+      },
+      "steps": {
+        "en": [
+          "With [Cl⁻] ≈ 10^(−1) M, s = Ksp/[Cl⁻] = 10⁻¹⁰ / 10^(−1) = 10^(−9) M."
+        ],
+        "hi": [
+          "[Cl⁻] ≈ 10^(−1) M होने से s = Ksp/[Cl⁻] = 10^(−9) M।"
+        ]
+      }
+    },
+    "chemistry-equilibrium_Q299": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "For equal volumes of strong monoprotic acids, [H⁺] = (M₁ + M₂)/2 = (0.2 + 0.4)/2 = 0.30 M.",
+        "hi": "समान आयतन मिलाने पर [H⁺] = (M₁ + M₂)/2 = 0.30 M।"
+      },
+      "steps": {
+        "en": [
+          "For equal volumes of strong monoprotic acids, [H⁺] = (M₁ + M₂)/2 = (0.2 + 0.4)/2 = 0.30 M."
+        ],
+        "hi": [
+          "समान आयतन मिलाने पर [H⁺] = (M₁ + M₂)/2 = 0.30 M।"
+        ]
+      }
+    },
+    "chemistry-equilibrium_Q300": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "With [Cl⁻] ≈ 10^(−2) M, s = Ksp/[Cl⁻] = 10⁻¹⁰ / 10^(−2) = 10^(−8) M.",
+        "hi": "[Cl⁻] ≈ 10^(−2) M होने से s = Ksp/[Cl⁻] = 10^(−8) M।"
+      },
+      "steps": {
+        "en": [
+          "With [Cl⁻] ≈ 10^(−2) M, s = Ksp/[Cl⁻] = 10⁻¹⁰ / 10^(−2) = 10^(−8) M."
+        ],
+        "hi": [
+          "[Cl⁻] ≈ 10^(−2) M होने से s = Ksp/[Cl⁻] = 10^(−8) M।"
+        ]
+      }
+    }
+  }
+};

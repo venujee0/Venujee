@@ -1,0 +1,8 @@
+(function(){
+'use strict';
+  if(window.VENU_MINDMAP)window.VENU_MINDMAP.register("dm_chemistry-practical-organic-analysis-advanced_s4",{"mode":"tree","titleEn":"Qualitative salt analysis workflow: cations, anions, preliminary and confirmatory tests","titleHi":"लवण गुणात्मक विश्लेषण क्रम: धनायन, ऋणायन, प्रारंभिक और पुष्टिकरण परीक्षण।","items":[{"en":"Common-Ion Effect Control","hi":"गुणात्मक लवण विश्लेषण","sub":"Practical Organic Ch"},{"en":"Chromyl Chloride Test","hi":"सम-आयन प्रभाव","sub":"Key relation"},{"en":"4. Mechanism / Procedure","hi":"3. मुख्य सूत्र व समीकरण","sub":"Limits & constraints"},{"en":"Anion Groups","hi":"4. क्रियाविधि / प्रक्रिया","sub":"JEE & NCERT focus"}]});
+  if(window.VENU_MINDMAP)window.VENU_MINDMAP.register("dm_chemistry-practical-organic-analysis-advanced_s6",{"mode":"flow","titleEn":"Practical preparations: Mohr salt, potash alum, acetanilide, p-nitroacetanilide, aniline yellow and iodoform","titleHi":"प्रायोगिक निर्माण: मोहर लवण, पोटाश फिटकरी, एसीटेनिलाइड, p-नाइट्रोएसीटेनिलाइड, ऐनिलीन येलो और आयोडोफॉर्म।","items":[{"en":"Dumas & Kjeldahl","hi":"लैसाने परीक्षण","sub":"Practical Organic Ch"},{"en":"Functional Tests","hi":"क्जेल्डाल विधि","sub":"Key relation"},{"en":"4. Mechanism / Procedure","hi":"शोधन व क्रियात्मक समूह","sub":"Limits & constraints"},{"en":"5. Key Rules & Conditions","hi":"3. मुख्य सूत्र व समीकरण","sub":"JEE & NCERT focus"}]});
+  var ch=(window.VENU_CHAPTERS_DATA||[]).find(function(c){return c.id==="chemistry-practical-organic-analysis-advanced";});
+  if(ch&&ch.sections&&ch.sections[4])ch.sections[4].dm="dm_chemistry-practical-organic-analysis-advanced_s4";
+  if(ch&&ch.sections&&ch.sections[6])ch.sections[6].dm="dm_chemistry-practical-organic-analysis-advanced_s6";
+})();

@@ -1,1 +1,12909 @@
-(function(w){'use strict';w.VENU_CHAPTER_MOCK_BANKS=w.VENU_CHAPTER_MOCK_BANKS||{};w.VENU_CHAPTER_MOCK_BANKS["maths-sets"]={"questions": [{"id": "maths-sets_Q001", "difficulty": "medium", "question": {"en": "[JEE Adv] If |z − (11 + -2i)| ≤ 4, maximum value of |z − (9 + 0i)| is:", "hi": "[JEE Adv] यदि |z − (11 + -2i)| ≤ 4 हो, तो |z − (9 + 0i)| का अधिकतम मान है:"}, "options": [{"en": "1.17", "hi": "1.17"}, {"en": "9.83", "hi": "9.83"}, {"en": "6.83", "hi": "6.83"}, {"en": "2.83", "hi": "2.83"}]}, {"id": "maths-sets_Q002", "difficulty": "medium", "question": {"en": "[Olympiad] Find the remainder when 14^1169 is divided by prime 19:", "hi": "[ओलंपियाड] 14^1169 को अभाज्य 19 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "18", "hi": "18"}, {"en": "15", "hi": "15"}, {"en": "16", "hi": "16"}, {"en": "17", "hi": "17"}]}, {"id": "maths-sets_Q003", "difficulty": "medium", "question": {"en": "[JEE Adv] Evaluate lim(x→0) [tan(21x) − sin(21x)] / x³:", "hi": "[JEE Adv] lim(x→0) [tan(21x) − sin(21x)] / x³ का मान है:"}, "options": [{"en": "9261", "hi": "9261"}, {"en": "1543.5", "hi": "1543.5"}, {"en": "10.5", "hi": "10.5"}, {"en": "4630.5", "hi": "4630.5"}]}, {"id": "maths-sets_Q004", "difficulty": "medium", "question": {"en": "[JEE Main] For parabola y² = 40x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 40x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "10, (40, 0)", "hi": "10, (40, 0)"}, {"en": "40, (0, 10)", "hi": "40, (0, 10)"}, {"en": "40, (10, 0)", "hi": "40, (10, 0)"}, {"en": "20, (10, 0)", "hi": "20, (10, 0)"}]}, {"id": "maths-sets_Q005", "difficulty": "medium", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 11 dividing (56^121 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (56^121 − 1) को विभाजित करने वाली 11 की अधिकतम घात है:"}, "options": [{"en": "3", "hi": "3"}, {"en": "5", "hi": "5"}, {"en": "2", "hi": "2"}, {"en": "4", "hi": "4"}]}, {"id": "maths-sets_Q006", "difficulty": "medium", "question": {"en": "[JEE Main] Number of ways to choose 3 objects from 6 distinct items is:", "hi": "[JEE Main] 6 भिन्न वस्तुओं में से 3 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "20", "hi": "20"}, {"en": "26", "hi": "26"}, {"en": "17", "hi": "17"}, {"en": "120", "hi": "120"}]}, {"id": "maths-sets_Q007", "difficulty": "medium", "question": {"en": "[JEE Adv] If |z − (12 + 9i)| ≤ 3, maximum value of |z − (2 + -9i)| is:", "hi": "[JEE Adv] यदि |z − (12 + 9i)| ≤ 3 हो, तो |z − (2 + -9i)| का अधिकतम मान है:"}, "options": [{"en": "23.59", "hi": "23.59"}, {"en": "17.59", "hi": "17.59"}, {"en": "20.59", "hi": "20.59"}, {"en": "26.59", "hi": "26.59"}]}, {"id": "maths-sets_Q008", "difficulty": "medium", "question": {"en": "[Olympiad] Find the remainder when 8^725 is divided by prime 13:", "hi": "[ओलंपियाड] 8^725 को अभाज्य 13 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "8", "hi": "8"}, {"en": "9", "hi": "9"}, {"en": "11", "hi": "11"}, {"en": "10", "hi": "10"}]}, {"id": "maths-sets_Q009", "difficulty": "medium", "question": {"en": "[JEE Adv] Evaluate lim(x→0) [tan(25x) − sin(25x)] / x³:", "hi": "[JEE Adv] lim(x→0) [tan(25x) − sin(25x)] / x³ का मान है:"}, "options": [{"en": "2604.17", "hi": "2604.17"}, {"en": "7812.5", "hi": "7812.5"}, {"en": "15625", "hi": "15625"}, {"en": "12.5", "hi": "12.5"}]}, {"id": "maths-sets_Q010", "difficulty": "medium", "question": {"en": "[JEE Main] For parabola y² = 164x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 164x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "41, (164, 0)", "hi": "41, (164, 0)"}, {"en": "164, (0, 41)", "hi": "164, (0, 41)"}, {"en": "82, (41, 0)", "hi": "82, (41, 0)"}, {"en": "164, (41, 0)", "hi": "164, (41, 0)"}]}, {"id": "maths-sets_Q011", "difficulty": "medium", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 3 dividing (4^3 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (4^3 − 1) को विभाजित करने वाली 3 की अधिकतम घात है:"}, "options": [{"en": "3", "hi": "3"}, {"en": "4", "hi": "4"}, {"en": "2", "hi": "2"}, {"en": "1", "hi": "1"}]}, {"id": "maths-sets_Q012", "difficulty": "medium", "question": {"en": "[JEE Main] Number of ways to choose 3 objects from 13 distinct items is:", "hi": "[JEE Main] 13 भिन्न वस्तुओं में से 3 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "299", "hi": "299"}, {"en": "283", "hi": "283"}, {"en": "286", "hi": "286"}, {"en": "1716", "hi": "1716"}]}, {"id": "maths-sets_Q013", "difficulty": "medium", "question": {"en": "[JEE Adv] If |z − (9 + -4i)| ≤ 1, maximum value of |z − (-9 + 12i)| is:", "hi": "[JEE Adv] यदि |z − (9 + -4i)| ≤ 1 हो, तो |z − (-9 + 12i)| का अधिकतम मान है:"}, "options": [{"en": "23.08", "hi": "23.08"}, {"en": "25.08", "hi": "25.08"}, {"en": "28.08", "hi": "28.08"}, {"en": "24.08", "hi": "24.08"}]}, {"id": "maths-sets_Q014", "difficulty": "medium", "question": {"en": "[Olympiad] Find the remainder when 2^64 is divided by prime 7:", "hi": "[ओलंपियाड] 2^64 को अभाज्य 7 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "3", "hi": "3"}, {"en": "5", "hi": "5"}, {"en": "4", "hi": "4"}, {"en": "2", "hi": "2"}]}, {"id": "maths-sets_Q015", "difficulty": "medium", "question": {"en": "[JEE Adv] Evaluate lim(x→0) [tan(4x) − sin(4x)] / x³:", "hi": "[JEE Adv] lim(x→0) [tan(4x) − sin(4x)] / x³ का मान है:"}, "options": [{"en": "32.0", "hi": "32.0"}, {"en": "2.0", "hi": "2.0"}, {"en": "64", "hi": "64"}, {"en": "10.67", "hi": "10.67"}]}, {"id": "maths-sets_Q016", "difficulty": "medium", "question": {"en": "[JEE Main] For parabola y² = 120x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 120x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "120, (0, 30)", "hi": "120, (0, 30)"}, {"en": "60, (30, 0)", "hi": "60, (30, 0)"}, {"en": "120, (30, 0)", "hi": "120, (30, 0)"}, {"en": "30, (120, 0)", "hi": "30, (120, 0)"}]}, {"id": "maths-sets_Q017", "difficulty": "medium", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 5 dividing (16^625 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (16^625 − 1) को विभाजित करने वाली 5 की अधिकतम घात है:"}, "options": [{"en": "4", "hi": "4"}, {"en": "6", "hi": "6"}, {"en": "7", "hi": "7"}, {"en": "5", "hi": "5"}]}, {"id": "maths-sets_Q018", "difficulty": "medium", "question": {"en": "[JEE Main] Number of ways to choose 7 objects from 9 distinct items is:", "hi": "[JEE Main] 9 भिन्न वस्तुओं में से 7 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "36", "hi": "36"}, {"en": "29", "hi": "29"}, {"en": "181440", "hi": "181440"}, {"en": "45", "hi": "45"}]}, {"id": "maths-sets_Q019", "difficulty": "medium", "question": {"en": "[JEE Adv] If |z − (-1 + 0i)| ≤ 5, maximum value of |z − (6 + -1i)| is:", "hi": "[JEE Adv] यदि |z − (-1 + 0i)| ≤ 5 हो, तो |z − (6 + -1i)| का अधिकतम मान है:"}, "options": [{"en": "2.07", "hi": "2.07"}, {"en": "12.07", "hi": "12.07"}, {"en": "7.07", "hi": "7.07"}, {"en": "15.07", "hi": "15.07"}]}, {"id": "maths-sets_Q020", "difficulty": "medium", "question": {"en": "[Olympiad] Find the remainder when 9^206 is divided by prime 13:", "hi": "[ओलंपियाड] 9^206 को अभाज्य 13 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "5", "hi": "5"}, {"en": "6", "hi": "6"}, {"en": "4", "hi": "4"}, {"en": "3", "hi": "3"}]}, {"id": "maths-sets_Q021", "difficulty": "medium", "question": {"en": "[JEE Adv] Evaluate lim(x→0) [tan(16x) − sin(16x)] / x³:", "hi": "[JEE Adv] lim(x→0) [tan(16x) − sin(16x)] / x³ का मान है:"}, "options": [{"en": "8.0", "hi": "8.0"}, {"en": "2048.0", "hi": "2048.0"}, {"en": "4096", "hi": "4096"}, {"en": "682.67", "hi": "682.67"}]}, {"id": "maths-sets_Q022", "difficulty": "medium", "question": {"en": "[JEE Main] For parabola y² = 32x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 32x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "32, (8, 0)", "hi": "32, (8, 0)"}, {"en": "16, (8, 0)", "hi": "16, (8, 0)"}, {"en": "8, (32, 0)", "hi": "8, (32, 0)"}, {"en": "32, (0, 8)", "hi": "32, (0, 8)"}]}, {"id": "maths-sets_Q023", "difficulty": "medium", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 5 dividing (11^125 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (11^125 − 1) को विभाजित करने वाली 5 की अधिकतम घात है:"}, "options": [{"en": "6", "hi": "6"}, {"en": "5", "hi": "5"}, {"en": "4", "hi": "4"}, {"en": "3", "hi": "3"}]}, {"id": "maths-sets_Q024", "difficulty": "medium", "question": {"en": "[JEE Main] Number of ways to choose 2 objects from 15 distinct items is:", "hi": "[JEE Main] 15 भिन्न वस्तुओं में से 2 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "103", "hi": "103"}, {"en": "120", "hi": "120"}, {"en": "105", "hi": "105"}, {"en": "210", "hi": "210"}]}, {"id": "maths-sets_Q025", "difficulty": "medium", "question": {"en": "[JEE Adv] If |z − (12 + 3i)| ≤ 2, maximum value of |z − (2 + -2i)| is:", "hi": "[JEE Adv] यदि |z − (12 + 3i)| ≤ 2 हो, तो |z − (2 + -2i)| का अधिकतम मान है:"}, "options": [{"en": "16.18", "hi": "16.18"}, {"en": "11.18", "hi": "11.18"}, {"en": "13.18", "hi": "13.18"}, {"en": "9.18", "hi": "9.18"}]}, {"id": "maths-sets_Q026", "difficulty": "medium", "question": {"en": "[Olympiad] Find the remainder when 8^285 is divided by prime 11:", "hi": "[ओलंपियाड] 8^285 को अभाज्य 11 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "10", "hi": "10"}, {"en": "0", "hi": "0"}, {"en": "2", "hi": "2"}, {"en": "1", "hi": "1"}]}, {"id": "maths-sets_Q027", "difficulty": "medium", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 5 dividing (6^25 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (6^25 − 1) को विभाजित करने वाली 5 की अधिकतम घात है:"}, "options": [{"en": "3", "hi": "3"}, {"en": "5", "hi": "5"}, {"en": "4", "hi": "4"}, {"en": "2", "hi": "2"}]}, {"id": "maths-sets_Q028", "difficulty": "medium", "question": {"en": "[JEE Main] Number of ways to choose 2 objects from 14 distinct items is:", "hi": "[JEE Main] 14 भिन्न वस्तुओं में से 2 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "105", "hi": "105"}, {"en": "182", "hi": "182"}, {"en": "91", "hi": "91"}, {"en": "89", "hi": "89"}]}, {"id": "maths-sets_Q029", "difficulty": "medium", "question": {"en": "[JEE Adv] If |z − (-10 + 8i)| ≤ 1, maximum value of |z − (-4 + 5i)| is:", "hi": "[JEE Adv] यदि |z − (-10 + 8i)| ≤ 1 हो, तो |z − (-4 + 5i)| का अधिकतम मान है:"}, "options": [{"en": "10.71", "hi": "10.71"}, {"en": "7.71", "hi": "7.71"}, {"en": "6.71", "hi": "6.71"}, {"en": "5.71", "hi": "5.71"}]}, {"id": "maths-sets_Q030", "difficulty": "medium", "question": {"en": "[Olympiad] Find the remainder when 2^942 is divided by prime 17:", "hi": "[ओलंपियाड] 2^942 को अभाज्य 17 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "13", "hi": "13"}, {"en": "15", "hi": "15"}, {"en": "16", "hi": "16"}, {"en": "14", "hi": "14"}]}, {"id": "maths-sets_Q031", "difficulty": "medium", "question": {"en": "[JEE Adv] Evaluate lim(x→0) [tan(7x) − sin(7x)] / x³:", "hi": "[JEE Adv] lim(x→0) [tan(7x) − sin(7x)] / x³ का मान है:"}, "options": [{"en": "343", "hi": "343"}, {"en": "57.17", "hi": "57.17"}, {"en": "171.5", "hi": "171.5"}, {"en": "3.5", "hi": "3.5"}]}, {"id": "maths-sets_Q032", "difficulty": "medium", "question": {"en": "[JEE Main] For parabola y² = 168x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 168x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "84, (42, 0)", "hi": "84, (42, 0)"}, {"en": "42, (168, 0)", "hi": "42, (168, 0)"}, {"en": "168, (0, 42)", "hi": "168, (0, 42)"}, {"en": "168, (42, 0)", "hi": "168, (42, 0)"}]}, {"id": "maths-sets_Q033", "difficulty": "medium", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 11 dividing (23^11 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (23^11 − 1) को विभाजित करने वाली 11 की अधिकतम घात है:"}, "options": [{"en": "1", "hi": "1"}, {"en": "3", "hi": "3"}, {"en": "2", "hi": "2"}, {"en": "4", "hi": "4"}]}, {"id": "maths-sets_Q034", "difficulty": "medium", "question": {"en": "[JEE Main] Number of ways to choose 4 objects from 11 distinct items is:", "hi": "[JEE Main] 11 भिन्न वस्तुओं में से 4 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "341", "hi": "341"}, {"en": "330", "hi": "330"}, {"en": "7920", "hi": "7920"}, {"en": "326", "hi": "326"}]}, {"id": "maths-sets_Q035", "difficulty": "medium", "question": {"en": "[JEE Adv] If |z − (-1 + 11i)| ≤ 5, maximum value of |z − (-7 + -5i)| is:", "hi": "[JEE Adv] यदि |z − (-1 + 11i)| ≤ 5 हो, तो |z − (-7 + -5i)| का अधिकतम मान है:"}, "options": [{"en": "12.09", "hi": "12.09"}, {"en": "22.09", "hi": "22.09"}, {"en": "17.09", "hi": "17.09"}, {"en": "25.09", "hi": "25.09"}]}, {"id": "maths-sets_Q036", "difficulty": "medium", "question": {"en": "[Olympiad] Find the remainder when 4^74 is divided by prime 5:", "hi": "[ओलंपियाड] 4^74 को अभाज्य 5 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "2", "hi": "2"}, {"en": "1", "hi": "1"}, {"en": "3", "hi": "3"}, {"en": "4", "hi": "4"}]}, {"id": "maths-sets_Q037", "difficulty": "medium", "question": {"en": "[JEE Adv] Evaluate lim(x→0) [tan(9x) − sin(9x)] / x³:", "hi": "[JEE Adv] lim(x→0) [tan(9x) − sin(9x)] / x³ का मान है:"}, "options": [{"en": "121.5", "hi": "121.5"}, {"en": "729", "hi": "729"}, {"en": "364.5", "hi": "364.5"}, {"en": "4.5", "hi": "4.5"}]}, {"id": "maths-sets_Q038", "difficulty": "medium", "question": {"en": "[JEE Main] For parabola y² = 12x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 12x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "3, (12, 0)", "hi": "3, (12, 0)"}, {"en": "6, (3, 0)", "hi": "6, (3, 0)"}, {"en": "12, (3, 0)", "hi": "12, (3, 0)"}, {"en": "12, (0, 3)", "hi": "12, (0, 3)"}]}, {"id": "maths-sets_Q039", "difficulty": "medium", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 11 dividing (12^121 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (12^121 − 1) को विभाजित करने वाली 11 की अधिकतम घात है:"}, "options": [{"en": "3", "hi": "3"}, {"en": "2", "hi": "2"}, {"en": "5", "hi": "5"}, {"en": "4", "hi": "4"}]}, {"id": "maths-sets_Q040", "difficulty": "medium", "question": {"en": "[JEE Main] Number of ways to choose 2 objects from 12 distinct items is:", "hi": "[JEE Main] 12 भिन्न वस्तुओं में से 2 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "64", "hi": "64"}, {"en": "132", "hi": "132"}, {"en": "66", "hi": "66"}, {"en": "78", "hi": "78"}]}, {"id": "maths-sets_Q041", "difficulty": "medium", "question": {"en": "[JEE Adv] If |z − (-11 + 0i)| ≤ 5, maximum value of |z − (10 + -2i)| is:", "hi": "[JEE Adv] यदि |z − (-11 + 0i)| ≤ 5 हो, तो |z − (10 + -2i)| का अधिकतम मान है:"}, "options": [{"en": "26.1", "hi": "26.1"}, {"en": "21.1", "hi": "21.1"}, {"en": "29.1", "hi": "29.1"}, {"en": "16.1", "hi": "16.1"}]}, {"id": "maths-sets_Q042", "difficulty": "medium", "question": {"en": "[Olympiad] Find the remainder when 5^31 is divided by prime 7:", "hi": "[ओलंपियाड] 5^31 को अभाज्य 7 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "1", "hi": "1"}, {"en": "6", "hi": "6"}, {"en": "5", "hi": "5"}, {"en": "0", "hi": "0"}]}, {"id": "maths-sets_Q043", "difficulty": "medium", "question": {"en": "[JEE Main] For parabola y² = 172x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 172x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "172, (0, 43)", "hi": "172, (0, 43)"}, {"en": "86, (43, 0)", "hi": "86, (43, 0)"}, {"en": "43, (172, 0)", "hi": "43, (172, 0)"}, {"en": "172, (43, 0)", "hi": "172, (43, 0)"}]}, {"id": "maths-sets_Q044", "difficulty": "medium", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 7 dividing (22^49 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (22^49 − 1) को विभाजित करने वाली 7 की अधिकतम घात है:"}, "options": [{"en": "3", "hi": "3"}, {"en": "5", "hi": "5"}, {"en": "4", "hi": "4"}, {"en": "2", "hi": "2"}]}, {"id": "maths-sets_Q045", "difficulty": "medium", "question": {"en": "[JEE Main] Number of ways to choose 6 objects from 9 distinct items is:", "hi": "[JEE Main] 9 भिन्न वस्तुओं में से 6 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "84", "hi": "84"}, {"en": "60480", "hi": "60480"}, {"en": "78", "hi": "78"}, {"en": "93", "hi": "93"}]}, {"id": "maths-sets_Q046", "difficulty": "medium", "question": {"en": "[JEE Adv] If |z − (6 + 12i)| ≤ 6, maximum value of |z − (5 + 1i)| is:", "hi": "[JEE Adv] यदि |z − (6 + 12i)| ≤ 6 हो, तो |z − (5 + 1i)| का अधिकतम मान है:"}, "options": [{"en": "5.05", "hi": "5.05"}, {"en": "11.05", "hi": "11.05"}, {"en": "20.05", "hi": "20.05"}, {"en": "17.05", "hi": "17.05"}]}, {"id": "maths-sets_Q047", "difficulty": "medium", "question": {"en": "[Olympiad] Find the remainder when 7^807 is divided by prime 11:", "hi": "[ओलंपियाड] 7^807 को अभाज्य 11 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "7", "hi": "7"}, {"en": "6", "hi": "6"}, {"en": "8", "hi": "8"}, {"en": "9", "hi": "9"}]}, {"id": "maths-sets_Q048", "difficulty": "medium", "question": {"en": "[JEE Adv] Evaluate lim(x→0) [tan(8x) − sin(8x)] / x³:", "hi": "[JEE Adv] lim(x→0) [tan(8x) − sin(8x)] / x³ का मान है:"}, "options": [{"en": "256.0", "hi": "256.0"}, {"en": "512", "hi": "512"}, {"en": "4.0", "hi": "4.0"}, {"en": "85.33", "hi": "85.33"}]}, {"id": "maths-sets_Q049", "difficulty": "medium", "question": {"en": "[JEE Main] For parabola y² = 88x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 88x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "88, (0, 22)", "hi": "88, (0, 22)"}, {"en": "22, (88, 0)", "hi": "22, (88, 0)"}, {"en": "44, (22, 0)", "hi": "44, (22, 0)"}, {"en": "88, (22, 0)", "hi": "88, (22, 0)"}]}, {"id": "maths-sets_Q050", "difficulty": "medium", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 5 dividing (21^5 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (21^5 − 1) को विभाजित करने वाली 5 की अधिकतम घात है:"}, "options": [{"en": "1", "hi": "1"}, {"en": "4", "hi": "4"}, {"en": "3", "hi": "3"}, {"en": "2", "hi": "2"}]}, {"id": "maths-sets_Q051", "difficulty": "medium", "question": {"en": "[JEE Main] Number of ways to choose 7 objects from 14 distinct items is:", "hi": "[JEE Main] 14 भिन्न वस्तुओं में से 7 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "17297280", "hi": "17297280"}, {"en": "3425", "hi": "3425"}, {"en": "3432", "hi": "3432"}, {"en": "3446", "hi": "3446"}]}, {"id": "maths-sets_Q052", "difficulty": "medium", "question": {"en": "[JEE Adv] If |z − (-6 + -11i)| ≤ 4, maximum value of |z − (7 + -6i)| is:", "hi": "[JEE Adv] यदि |z − (-6 + -11i)| ≤ 4 हो, तो |z − (7 + -6i)| का अधिकतम मान है:"}, "options": [{"en": "13.93", "hi": "13.93"}, {"en": "17.93", "hi": "17.93"}, {"en": "9.93", "hi": "9.93"}, {"en": "20.93", "hi": "20.93"}]}, {"id": "maths-sets_Q053", "difficulty": "medium", "question": {"en": "[Olympiad] Find the remainder when 8^477 is divided by prime 11:", "hi": "[ओलंपियाड] 8^477 को अभाज्य 11 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "4", "hi": "4"}, {"en": "2", "hi": "2"}, {"en": "5", "hi": "5"}, {"en": "3", "hi": "3"}]}, {"id": "maths-sets_Q054", "difficulty": "medium", "question": {"en": "[JEE Adv] Evaluate lim(x→0) [tan(14x) − sin(14x)] / x³:", "hi": "[JEE Adv] lim(x→0) [tan(14x) − sin(14x)] / x³ का मान है:"}, "options": [{"en": "457.33", "hi": "457.33"}, {"en": "1372.0", "hi": "1372.0"}, {"en": "2744", "hi": "2744"}, {"en": "7.0", "hi": "7.0"}]}, {"id": "maths-sets_Q055", "difficulty": "medium", "question": {"en": "[JEE Main] For parabola y² = 96x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 96x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "96, (24, 0)", "hi": "96, (24, 0)"}, {"en": "48, (24, 0)", "hi": "48, (24, 0)"}, {"en": "24, (96, 0)", "hi": "24, (96, 0)"}, {"en": "96, (0, 24)", "hi": "96, (0, 24)"}]}, {"id": "maths-sets_Q056", "difficulty": "medium", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 11 dividing (56^1331 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (56^1331 − 1) को विभाजित करने वाली 11 की अधिकतम घात है:"}, "options": [{"en": "3", "hi": "3"}, {"en": "4", "hi": "4"}, {"en": "5", "hi": "5"}, {"en": "6", "hi": "6"}]}, {"id": "maths-sets_Q057", "difficulty": "medium", "question": {"en": "[JEE Main] Number of ways to choose 3 objects from 14 distinct items is:", "hi": "[JEE Main] 14 भिन्न वस्तुओं में से 3 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "378", "hi": "378"}, {"en": "364", "hi": "364"}, {"en": "361", "hi": "361"}, {"en": "2184", "hi": "2184"}]}, {"id": "maths-sets_Q058", "difficulty": "medium", "question": {"en": "[JEE Adv] If |z − (-1 + -10i)| ≤ 4, maximum value of |z − (-11 + 1i)| is:", "hi": "[JEE Adv] यदि |z − (-1 + -10i)| ≤ 4 हो, तो |z − (-11 + 1i)| का अधिकतम मान है:"}, "options": [{"en": "18.87", "hi": "18.87"}, {"en": "14.87", "hi": "14.87"}, {"en": "10.87", "hi": "10.87"}, {"en": "21.87", "hi": "21.87"}]}, {"id": "maths-sets_Q059", "difficulty": "medium", "question": {"en": "[Olympiad] Find the remainder when 4^877 is divided by prime 13:", "hi": "[ओलंपियाड] 4^877 को अभाज्य 13 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "4", "hi": "4"}, {"en": "6", "hi": "6"}, {"en": "5", "hi": "5"}, {"en": "7", "hi": "7"}]}, {"id": "maths-sets_Q060", "difficulty": "medium", "question": {"en": "[JEE Adv] Evaluate lim(x→0) [tan(6x) − sin(6x)] / x³:", "hi": "[JEE Adv] lim(x→0) [tan(6x) − sin(6x)] / x³ का मान है:"}, "options": [{"en": "3.0", "hi": "3.0"}, {"en": "108.0", "hi": "108.0"}, {"en": "216", "hi": "216"}, {"en": "36.0", "hi": "36.0"}]}, {"id": "maths-sets_Q061", "difficulty": "hard", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 7 dividing (15^7 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (15^7 − 1) को विभाजित करने वाली 7 की अधिकतम घात है:"}, "options": [{"en": "3", "hi": "3"}, {"en": "4", "hi": "4"}, {"en": "2", "hi": "2"}, {"en": "1", "hi": "1"}]}, {"id": "maths-sets_Q062", "difficulty": "hard", "question": {"en": "[JEE Main] Number of ways to choose 6 objects from 17 distinct items is:", "hi": "[JEE Main] 17 भिन्न वस्तुओं में से 6 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "8910720", "hi": "8910720"}, {"en": "12393", "hi": "12393"}, {"en": "12370", "hi": "12370"}, {"en": "12376", "hi": "12376"}]}, {"id": "maths-sets_Q063", "difficulty": "hard", "question": {"en": "[JEE Adv] If |z − (12 + 3i)| ≤ 6, maximum value of |z − (-12 + 3i)| is:", "hi": "[JEE Adv] यदि |z − (12 + 3i)| ≤ 6 हो, तो |z − (-12 + 3i)| का अधिकतम मान है:"}, "options": [{"en": "24.0", "hi": "24.0"}, {"en": "18.0", "hi": "18.0"}, {"en": "30.0", "hi": "30.0"}, {"en": "33.0", "hi": "33.0"}]}, {"id": "maths-sets_Q064", "difficulty": "hard", "question": {"en": "[Olympiad] Find the remainder when 2^193 is divided by prime 5:", "hi": "[ओलंपियाड] 2^193 को अभाज्य 5 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "3", "hi": "3"}, {"en": "0", "hi": "0"}, {"en": "2", "hi": "2"}, {"en": "4", "hi": "4"}]}, {"id": "maths-sets_Q065", "difficulty": "hard", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 5 dividing (26^5 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (26^5 − 1) को विभाजित करने वाली 5 की अधिकतम घात है:"}, "options": [{"en": "4", "hi": "4"}, {"en": "3", "hi": "3"}, {"en": "5", "hi": "5"}, {"en": "2", "hi": "2"}]}, {"id": "maths-sets_Q066", "difficulty": "hard", "question": {"en": "[JEE Main] Number of ways to choose 5 objects from 6 distinct items is:", "hi": "[JEE Main] 6 भिन्न वस्तुओं में से 5 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "1", "hi": "1"}, {"en": "6", "hi": "6"}, {"en": "720", "hi": "720"}, {"en": "12", "hi": "12"}]}, {"id": "maths-sets_Q067", "difficulty": "hard", "question": {"en": "[JEE Adv] If |z − (12 + -12i)| ≤ 4, maximum value of |z − (5 + 4i)| is:", "hi": "[JEE Adv] यदि |z − (12 + -12i)| ≤ 4 हो, तो |z − (5 + 4i)| का अधिकतम मान है:"}, "options": [{"en": "24.46", "hi": "24.46"}, {"en": "17.46", "hi": "17.46"}, {"en": "21.46", "hi": "21.46"}, {"en": "13.46", "hi": "13.46"}]}, {"id": "maths-sets_Q068", "difficulty": "hard", "question": {"en": "[Olympiad] Find the remainder when 4^215 is divided by prime 5:", "hi": "[ओलंपियाड] 4^215 को अभाज्य 5 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "4", "hi": "4"}, {"en": "1", "hi": "1"}, {"en": "2", "hi": "2"}, {"en": "0", "hi": "0"}]}, {"id": "maths-sets_Q069", "difficulty": "hard", "question": {"en": "[JEE Main] For parabola y² = 148x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 148x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "148, (37, 0)", "hi": "148, (37, 0)"}, {"en": "148, (0, 37)", "hi": "148, (0, 37)"}, {"en": "74, (37, 0)", "hi": "74, (37, 0)"}, {"en": "37, (148, 0)", "hi": "37, (148, 0)"}]}, {"id": "maths-sets_Q070", "difficulty": "hard", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 5 dividing (21^25 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (21^25 − 1) को विभाजित करने वाली 5 की अधिकतम घात है:"}, "options": [{"en": "2", "hi": "2"}, {"en": "4", "hi": "4"}, {"en": "5", "hi": "5"}, {"en": "3", "hi": "3"}]}, {"id": "maths-sets_Q071", "difficulty": "hard", "question": {"en": "[JEE Adv] If |z − (-5 + 11i)| ≤ 5, maximum value of |z − (1 + 11i)| is:", "hi": "[JEE Adv] यदि |z − (-5 + 11i)| ≤ 5 हो, तो |z − (1 + 11i)| का अधिकतम मान है:"}, "options": [{"en": "1.0", "hi": "1.0"}, {"en": "11.0", "hi": "11.0"}, {"en": "14.0", "hi": "14.0"}, {"en": "6.0", "hi": "6.0"}]}, {"id": "maths-sets_Q072", "difficulty": "hard", "question": {"en": "[Olympiad] Find the remainder when 4^285 is divided by prime 5:", "hi": "[ओलंपियाड] 4^285 को अभाज्य 5 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "1", "hi": "1"}, {"en": "2", "hi": "2"}, {"en": "0", "hi": "0"}, {"en": "4", "hi": "4"}]}, {"id": "maths-sets_Q073", "difficulty": "hard", "question": {"en": "[JEE Main] For parabola y² = 60x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 60x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "30, (15, 0)", "hi": "30, (15, 0)"}, {"en": "60, (15, 0)", "hi": "60, (15, 0)"}, {"en": "60, (0, 15)", "hi": "60, (0, 15)"}, {"en": "15, (60, 0)", "hi": "15, (60, 0)"}]}, {"id": "maths-sets_Q074", "difficulty": "hard", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 7 dividing (22^7 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (22^7 − 1) को विभाजित करने वाली 7 की अधिकतम घात है:"}, "options": [{"en": "3", "hi": "3"}, {"en": "4", "hi": "4"}, {"en": "2", "hi": "2"}, {"en": "1", "hi": "1"}]}, {"id": "maths-sets_Q075", "difficulty": "hard", "question": {"en": "[JEE Main] Number of ways to choose 2 objects from 6 distinct items is:", "hi": "[JEE Main] 6 भिन्न वस्तुओं में से 2 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "30", "hi": "30"}, {"en": "21", "hi": "21"}, {"en": "15", "hi": "15"}, {"en": "13", "hi": "13"}]}, {"id": "maths-sets_Q076", "difficulty": "hard", "question": {"en": "[JEE Adv] If |z − (11 + 5i)| ≤ 6, maximum value of |z − (-5 + -9i)| is:", "hi": "[JEE Adv] यदि |z − (11 + 5i)| ≤ 6 हो, तो |z − (-5 + -9i)| का अधिकतम मान है:"}, "options": [{"en": "15.26", "hi": "15.26"}, {"en": "30.26", "hi": "30.26"}, {"en": "27.26", "hi": "27.26"}, {"en": "21.26", "hi": "21.26"}]}, {"id": "maths-sets_Q077", "difficulty": "hard", "question": {"en": "[Olympiad] Find the remainder when 3^411 is divided by prime 13:", "hi": "[ओलंपियाड] 3^411 को अभाज्य 13 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "1", "hi": "1"}, {"en": "2", "hi": "2"}, {"en": "3", "hi": "3"}, {"en": "4", "hi": "4"}]}, {"id": "maths-sets_Q078", "difficulty": "hard", "question": {"en": "[JEE Main] Number of ways to choose 2 objects from 8 distinct items is:", "hi": "[JEE Main] 8 भिन्न वस्तुओं में से 2 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "56", "hi": "56"}, {"en": "36", "hi": "36"}, {"en": "28", "hi": "28"}, {"en": "26", "hi": "26"}]}, {"id": "maths-sets_Q079", "difficulty": "hard", "question": {"en": "[JEE Adv] If |z − (-1 + -10i)| ≤ 1, maximum value of |z − (2 + 11i)| is:", "hi": "[JEE Adv] यदि |z − (-1 + -10i)| ≤ 1 हो, तो |z − (2 + 11i)| का अधिकतम मान है:"}, "options": [{"en": "21.21", "hi": "21.21"}, {"en": "22.21", "hi": "22.21"}, {"en": "20.21", "hi": "20.21"}, {"en": "25.21", "hi": "25.21"}]}, {"id": "maths-sets_Q080", "difficulty": "hard", "question": {"en": "[Olympiad] Find the remainder when 4^476 is divided by prime 13:", "hi": "[ओलंपियाड] 4^476 को अभाज्य 13 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "3", "hi": "3"}, {"en": "5", "hi": "5"}, {"en": "6", "hi": "6"}, {"en": "4", "hi": "4"}]}, {"id": "maths-sets_Q081", "difficulty": "hard", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 3 dividing (16^81 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (16^81 − 1) को विभाजित करने वाली 3 की अधिकतम घात है:"}, "options": [{"en": "5", "hi": "5"}, {"en": "4", "hi": "4"}, {"en": "6", "hi": "6"}, {"en": "7", "hi": "7"}]}, {"id": "maths-sets_Q082", "difficulty": "hard", "question": {"en": "[JEE Main] Number of ways to choose 2 objects from 9 distinct items is:", "hi": "[JEE Main] 9 भिन्न वस्तुओं में से 2 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "72", "hi": "72"}, {"en": "36", "hi": "36"}, {"en": "45", "hi": "45"}, {"en": "34", "hi": "34"}]}, {"id": "maths-sets_Q083", "difficulty": "hard", "question": {"en": "[JEE Adv] If |z − (-11 + 12i)| ≤ 5, maximum value of |z − (11 + 9i)| is:", "hi": "[JEE Adv] यदि |z − (-11 + 12i)| ≤ 5 हो, तो |z − (11 + 9i)| का अधिकतम मान है:"}, "options": [{"en": "22.2", "hi": "22.2"}, {"en": "30.2", "hi": "30.2"}, {"en": "27.2", "hi": "27.2"}, {"en": "17.2", "hi": "17.2"}]}, {"id": "maths-sets_Q084", "difficulty": "hard", "question": {"en": "[Olympiad] Find the remainder when 8^1095 is divided by prime 17:", "hi": "[ओलंपियाड] 8^1095 को अभाज्य 17 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "1", "hi": "1"}, {"en": "15", "hi": "15"}, {"en": "0", "hi": "0"}, {"en": "16", "hi": "16"}]}, {"id": "maths-sets_Q085", "difficulty": "hard", "question": {"en": "[JEE Adv] Evaluate lim(x→0) [tan(5x) − sin(5x)] / x³:", "hi": "[JEE Adv] lim(x→0) [tan(5x) − sin(5x)] / x³ का मान है:"}, "options": [{"en": "2.5", "hi": "2.5"}, {"en": "20.83", "hi": "20.83"}, {"en": "125", "hi": "125"}, {"en": "62.5", "hi": "62.5"}]}, {"id": "maths-sets_Q086", "difficulty": "hard", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 5 dividing (11^5 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (11^5 − 1) को विभाजित करने वाली 5 की अधिकतम घात है:"}, "options": [{"en": "3", "hi": "3"}, {"en": "4", "hi": "4"}, {"en": "2", "hi": "2"}, {"en": "1", "hi": "1"}]}, {"id": "maths-sets_Q087", "difficulty": "hard", "question": {"en": "[JEE Main] Number of ways to choose 4 objects from 7 distinct items is:", "hi": "[JEE Main] 7 भिन्न वस्तुओं में से 4 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "35", "hi": "35"}, {"en": "840", "hi": "840"}, {"en": "42", "hi": "42"}, {"en": "31", "hi": "31"}]}, {"id": "maths-sets_Q088", "difficulty": "hard", "question": {"en": "[JEE Adv] If |z − (9 + -5i)| ≤ 1, maximum value of |z − (-11 + 9i)| is:", "hi": "[JEE Adv] यदि |z − (9 + -5i)| ≤ 1 हो, तो |z − (-11 + 9i)| का अधिकतम मान है:"}, "options": [{"en": "25.41", "hi": "25.41"}, {"en": "24.41", "hi": "24.41"}, {"en": "28.41", "hi": "28.41"}, {"en": "23.41", "hi": "23.41"}]}, {"id": "maths-sets_Q089", "difficulty": "hard", "question": {"en": "[Olympiad] Find the remainder when 8^877 is divided by prime 13:", "hi": "[ओलंपियाड] 8^877 को अभाज्य 13 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "10", "hi": "10"}, {"en": "11", "hi": "11"}, {"en": "8", "hi": "8"}, {"en": "9", "hi": "9"}]}, {"id": "maths-sets_Q090", "difficulty": "hard", "question": {"en": "[JEE Main] For parabola y² = 56x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 56x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "28, (14, 0)", "hi": "28, (14, 0)"}, {"en": "56, (14, 0)", "hi": "56, (14, 0)"}, {"en": "56, (0, 14)", "hi": "56, (0, 14)"}, {"en": "14, (56, 0)", "hi": "14, (56, 0)"}]}, {"id": "maths-sets_Q091", "difficulty": "hard", "question": {"en": "[JEE Main] Number of ways to choose 6 objects from 16 distinct items is:", "hi": "[JEE Main] 16 भिन्न वस्तुओं में से 6 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "8008", "hi": "8008"}, {"en": "8002", "hi": "8002"}, {"en": "8024", "hi": "8024"}, {"en": "5765760", "hi": "5765760"}]}, {"id": "maths-sets_Q092", "difficulty": "hard", "question": {"en": "[JEE Adv] If |z − (1 + -6i)| ≤ 4, maximum value of |z − (0 + -4i)| is:", "hi": "[JEE Adv] यदि |z − (1 + -6i)| ≤ 4 हो, तो |z − (0 + -4i)| का अधिकतम मान है:"}, "options": [{"en": "2.24", "hi": "2.24"}, {"en": "9.24", "hi": "9.24"}, {"en": "1.76", "hi": "1.76"}, {"en": "6.24", "hi": "6.24"}]}, {"id": "maths-sets_Q093", "difficulty": "hard", "question": {"en": "[Olympiad] Find the remainder when 3^218 is divided by prime 7:", "hi": "[ओलंपियाड] 3^218 को अभाज्य 7 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "5", "hi": "5"}, {"en": "4", "hi": "4"}, {"en": "2", "hi": "2"}, {"en": "3", "hi": "3"}]}, {"id": "maths-sets_Q094", "difficulty": "hard", "question": {"en": "[JEE Main] For parabola y² = 80x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 80x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "40, (20, 0)", "hi": "40, (20, 0)"}, {"en": "20, (80, 0)", "hi": "20, (80, 0)"}, {"en": "80, (0, 20)", "hi": "80, (0, 20)"}, {"en": "80, (20, 0)", "hi": "80, (20, 0)"}]}, {"id": "maths-sets_Q095", "difficulty": "hard", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 3 dividing (10^9 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (10^9 − 1) को विभाजित करने वाली 3 की अधिकतम घात है:"}, "options": [{"en": "4", "hi": "4"}, {"en": "3", "hi": "3"}, {"en": "6", "hi": "6"}, {"en": "5", "hi": "5"}]}, {"id": "maths-sets_Q096", "difficulty": "hard", "question": {"en": "[JEE Main] Number of ways to choose 4 objects from 6 distinct items is:", "hi": "[JEE Main] 6 भिन्न वस्तुओं में से 4 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "21", "hi": "21"}, {"en": "15", "hi": "15"}, {"en": "11", "hi": "11"}, {"en": "360", "hi": "360"}]}, {"id": "maths-sets_Q097", "difficulty": "hard", "question": {"en": "[JEE Adv] If |z − (-2 + 12i)| ≤ 6, maximum value of |z − (6 + 8i)| is:", "hi": "[JEE Adv] यदि |z − (-2 + 12i)| ≤ 6 हो, तो |z − (6 + 8i)| का अधिकतम मान है:"}, "options": [{"en": "17.94", "hi": "17.94"}, {"en": "8.94", "hi": "8.94"}, {"en": "14.94", "hi": "14.94"}, {"en": "2.94", "hi": "2.94"}]}, {"id": "maths-sets_Q098", "difficulty": "hard", "question": {"en": "[Olympiad] Find the remainder when 2^241 is divided by prime 11:", "hi": "[ओलंपियाड] 2^241 को अभाज्य 11 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "4", "hi": "4"}, {"en": "3", "hi": "3"}, {"en": "2", "hi": "2"}, {"en": "5", "hi": "5"}]}, {"id": "maths-sets_Q099", "difficulty": "hard", "question": {"en": "[JEE Main] For parabola y² = 112x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 112x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "28, (112, 0)", "hi": "28, (112, 0)"}, {"en": "112, (28, 0)", "hi": "112, (28, 0)"}, {"en": "112, (0, 28)", "hi": "112, (0, 28)"}, {"en": "56, (28, 0)", "hi": "56, (28, 0)"}]}, {"id": "maths-sets_Q100", "difficulty": "hard", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 7 dividing (15^49 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (15^49 − 1) को विभाजित करने वाली 7 की अधिकतम घात है:"}, "options": [{"en": "4", "hi": "4"}, {"en": "5", "hi": "5"}, {"en": "3", "hi": "3"}, {"en": "2", "hi": "2"}]}, {"id": "maths-sets_Q101", "difficulty": "hard", "question": {"en": "[JEE Adv] If |z − (5 + -9i)| ≤ 5, maximum value of |z − (2 + -9i)| is:", "hi": "[JEE Adv] यदि |z − (5 + -9i)| ≤ 5 हो, तो |z − (2 + -9i)| का अधिकतम मान है:"}, "options": [{"en": "11.0", "hi": "11.0"}, {"en": "2.0", "hi": "2.0"}, {"en": "8.0", "hi": "8.0"}, {"en": "3.0", "hi": "3.0"}]}, {"id": "maths-sets_Q102", "difficulty": "hard", "question": {"en": "[Olympiad] Find the remainder when 4^287 is divided by prime 5:", "hi": "[ओलंपियाड] 4^287 को अभाज्य 5 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "0", "hi": "0"}, {"en": "4", "hi": "4"}, {"en": "2", "hi": "2"}, {"en": "1", "hi": "1"}]}, {"id": "maths-sets_Q103", "difficulty": "hard", "question": {"en": "[JEE Adv] Evaluate lim(x→0) [tan(17x) − sin(17x)] / x³:", "hi": "[JEE Adv] lim(x→0) [tan(17x) − sin(17x)] / x³ का मान है:"}, "options": [{"en": "8.5", "hi": "8.5"}, {"en": "2456.5", "hi": "2456.5"}, {"en": "818.83", "hi": "818.83"}, {"en": "4913", "hi": "4913"}]}, {"id": "maths-sets_Q104", "difficulty": "hard", "question": {"en": "[JEE Main] Number of ways to choose 3 objects from 17 distinct items is:", "hi": "[JEE Main] 17 भिन्न वस्तुओं में से 3 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "680", "hi": "680"}, {"en": "4080", "hi": "4080"}, {"en": "697", "hi": "697"}, {"en": "677", "hi": "677"}]}, {"id": "maths-sets_Q105", "difficulty": "hard", "question": {"en": "[JEE Adv] If |z − (11 + -7i)| ≤ 3, maximum value of |z − (-11 + 6i)| is:", "hi": "[JEE Adv] यदि |z − (11 + -7i)| ≤ 3 हो, तो |z − (-11 + 6i)| का अधिकतम मान है:"}, "options": [{"en": "22.55", "hi": "22.55"}, {"en": "25.55", "hi": "25.55"}, {"en": "31.55", "hi": "31.55"}, {"en": "28.55", "hi": "28.55"}]}, {"id": "maths-sets_Q106", "difficulty": "hard", "question": {"en": "[Olympiad] Find the remainder when 3^268 is divided by prime 7:", "hi": "[ओलंपियाड] 3^268 को अभाज्य 7 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "6", "hi": "6"}, {"en": "5", "hi": "5"}, {"en": "4", "hi": "4"}, {"en": "0", "hi": "0"}]}, {"id": "maths-sets_Q107", "difficulty": "hard", "question": {"en": "[JEE Main] For parabola y² = 20x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 20x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "20, (5, 0)", "hi": "20, (5, 0)"}, {"en": "20, (0, 5)", "hi": "20, (0, 5)"}, {"en": "5, (20, 0)", "hi": "5, (20, 0)"}, {"en": "10, (5, 0)", "hi": "10, (5, 0)"}]}, {"id": "maths-sets_Q108", "difficulty": "hard", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 5 dividing (21^625 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (21^625 − 1) को विभाजित करने वाली 5 की अधिकतम घात है:"}, "options": [{"en": "7", "hi": "7"}, {"en": "5", "hi": "5"}, {"en": "4", "hi": "4"}, {"en": "6", "hi": "6"}]}, {"id": "maths-sets_Q109", "difficulty": "hard", "question": {"en": "[JEE Main] Number of ways to choose 4 objects from 17 distinct items is:", "hi": "[JEE Main] 17 भिन्न वस्तुओं में से 4 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "2397", "hi": "2397"}, {"en": "57120", "hi": "57120"}, {"en": "2380", "hi": "2380"}, {"en": "2376", "hi": "2376"}]}, {"id": "maths-sets_Q110", "difficulty": "hard", "question": {"en": "[JEE Adv] If |z − (-10 + -10i)| ≤ 3, maximum value of |z − (-11 + -2i)| is:", "hi": "[JEE Adv] यदि |z − (-10 + -10i)| ≤ 3 हो, तो |z − (-11 + -2i)| का अधिकतम मान है:"}, "options": [{"en": "8.06", "hi": "8.06"}, {"en": "11.06", "hi": "11.06"}, {"en": "14.06", "hi": "14.06"}, {"en": "5.06", "hi": "5.06"}]}, {"id": "maths-sets_Q111", "difficulty": "hard", "question": {"en": "[Olympiad] Find the remainder when 13^423 is divided by prime 17:", "hi": "[ओलंपियाड] 13^423 को अभाज्य 17 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "7", "hi": "7"}, {"en": "5", "hi": "5"}, {"en": "4", "hi": "4"}, {"en": "6", "hi": "6"}]}, {"id": "maths-sets_Q112", "difficulty": "hard", "question": {"en": "[JEE Adv] Evaluate lim(x→0) [tan(15x) − sin(15x)] / x³:", "hi": "[JEE Adv] lim(x→0) [tan(15x) − sin(15x)] / x³ का मान है:"}, "options": [{"en": "1687.5", "hi": "1687.5"}, {"en": "7.5", "hi": "7.5"}, {"en": "3375", "hi": "3375"}, {"en": "562.5", "hi": "562.5"}]}, {"id": "maths-sets_Q113", "difficulty": "hard", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 3 dividing (13^27 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (13^27 − 1) को विभाजित करने वाली 3 की अधिकतम घात है:"}, "options": [{"en": "6", "hi": "6"}, {"en": "3", "hi": "3"}, {"en": "5", "hi": "5"}, {"en": "4", "hi": "4"}]}, {"id": "maths-sets_Q114", "difficulty": "hard", "question": {"en": "[JEE Main] Number of ways to choose 5 objects from 18 distinct items is:", "hi": "[JEE Main] 18 भिन्न वस्तुओं में से 5 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "1028160", "hi": "1028160"}, {"en": "8563", "hi": "8563"}, {"en": "8586", "hi": "8586"}, {"en": "8568", "hi": "8568"}]}, {"id": "maths-sets_Q115", "difficulty": "hard", "question": {"en": "[JEE Adv] If |z − (-10 + -3i)| ≤ 5, maximum value of |z − (-1 + -8i)| is:", "hi": "[JEE Adv] यदि |z − (-10 + -3i)| ≤ 5 हो, तो |z − (-1 + -8i)| का अधिकतम मान है:"}, "options": [{"en": "15.3", "hi": "15.3"}, {"en": "18.3", "hi": "18.3"}, {"en": "5.3", "hi": "5.3"}, {"en": "10.3", "hi": "10.3"}]}, {"id": "maths-sets_Q116", "difficulty": "hard", "question": {"en": "[Olympiad] Find the remainder when 4^283 is divided by prime 7:", "hi": "[ओलंपियाड] 4^283 को अभाज्य 7 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "5", "hi": "5"}, {"en": "0", "hi": "0"}, {"en": "6", "hi": "6"}, {"en": "4", "hi": "4"}]}, {"id": "maths-sets_Q117", "difficulty": "hard", "question": {"en": "[JEE Main] For parabola y² = 72x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 72x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "36, (18, 0)", "hi": "36, (18, 0)"}, {"en": "72, (0, 18)", "hi": "72, (0, 18)"}, {"en": "72, (18, 0)", "hi": "72, (18, 0)"}, {"en": "18, (72, 0)", "hi": "18, (72, 0)"}]}, {"id": "maths-sets_Q118", "difficulty": "hard", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 3 dividing (16^3 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (16^3 − 1) को विभाजित करने वाली 3 की अधिकतम घात है:"}, "options": [{"en": "1", "hi": "1"}, {"en": "3", "hi": "3"}, {"en": "4", "hi": "4"}, {"en": "2", "hi": "2"}]}, {"id": "maths-sets_Q119", "difficulty": "hard", "question": {"en": "[JEE Main] Number of ways to choose 4 objects from 13 distinct items is:", "hi": "[JEE Main] 13 भिन्न वस्तुओं में से 4 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "711", "hi": "711"}, {"en": "728", "hi": "728"}, {"en": "17160", "hi": "17160"}, {"en": "715", "hi": "715"}]}, {"id": "maths-sets_Q120", "difficulty": "hard", "question": {"en": "[JEE Adv] If |z − (-2 + 12i)| ≤ 4, maximum value of |z − (4 + 2i)| is:", "hi": "[JEE Adv] यदि |z − (-2 + 12i)| ≤ 4 हो, तो |z − (4 + 2i)| का अधिकतम मान है:"}, "options": [{"en": "15.66", "hi": "15.66"}, {"en": "11.66", "hi": "11.66"}, {"en": "18.66", "hi": "18.66"}, {"en": "7.66", "hi": "7.66"}]}, {"id": "maths-sets_Q121", "difficulty": "hard", "question": {"en": "[Olympiad] Find the remainder when 8^1455 is divided by prime 19:", "hi": "[ओलंपियाड] 8^1455 को अभाज्य 19 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "2", "hi": "2"}, {"en": "0", "hi": "0"}, {"en": "1", "hi": "1"}, {"en": "18", "hi": "18"}]}, {"id": "maths-sets_Q122", "difficulty": "hard", "question": {"en": "[JEE Adv] Evaluate lim(x→0) [tan(3x) − sin(3x)] / x³:", "hi": "[JEE Adv] lim(x→0) [tan(3x) − sin(3x)] / x³ का मान है:"}, "options": [{"en": "13.5", "hi": "13.5"}, {"en": "27", "hi": "27"}, {"en": "1.5", "hi": "1.5"}, {"en": "4.5", "hi": "4.5"}]}, {"id": "maths-sets_Q123", "difficulty": "hard", "question": {"en": "[JEE Main] Number of ways to choose 7 objects from 13 distinct items is:", "hi": "[JEE Main] 13 भिन्न वस्तुओं में से 7 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "1709", "hi": "1709"}, {"en": "8648640", "hi": "8648640"}, {"en": "1729", "hi": "1729"}, {"en": "1716", "hi": "1716"}]}, {"id": "maths-sets_Q124", "difficulty": "hard", "question": {"en": "[JEE Adv] If |z − (-2 + 12i)| ≤ 1, maximum value of |z − (3 + 4i)| is:", "hi": "[JEE Adv] यदि |z − (-2 + 12i)| ≤ 1 हो, तो |z − (3 + 4i)| का अधिकतम मान है:"}, "options": [{"en": "10.43", "hi": "10.43"}, {"en": "13.43", "hi": "13.43"}, {"en": "9.43", "hi": "9.43"}, {"en": "8.43", "hi": "8.43"}]}, {"id": "maths-sets_Q125", "difficulty": "hard", "question": {"en": "[Olympiad] Find the remainder when 15^721 is divided by prime 19:", "hi": "[ओलंपियाड] 15^721 को अभाज्य 19 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "18", "hi": "18"}, {"en": "15", "hi": "15"}, {"en": "17", "hi": "17"}, {"en": "16", "hi": "16"}]}, {"id": "maths-sets_Q126", "difficulty": "hard", "question": {"en": "[JEE Main] For parabola y² = 24x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 24x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "12, (6, 0)", "hi": "12, (6, 0)"}, {"en": "24, (6, 0)", "hi": "24, (6, 0)"}, {"en": "24, (0, 6)", "hi": "24, (0, 6)"}, {"en": "6, (24, 0)", "hi": "6, (24, 0)"}]}, {"id": "maths-sets_Q127", "difficulty": "hard", "question": {"en": "[JEE Main] Number of ways to choose 5 objects from 8 distinct items is:", "hi": "[JEE Main] 8 भिन्न वस्तुओं में से 5 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "6720", "hi": "6720"}, {"en": "56", "hi": "56"}, {"en": "64", "hi": "64"}, {"en": "51", "hi": "51"}]}, {"id": "maths-sets_Q128", "difficulty": "hard", "question": {"en": "[JEE Adv] If |z − (-1 + 1i)| ≤ 3, maximum value of |z − (-4 + 7i)| is:", "hi": "[JEE Adv] यदि |z − (-1 + 1i)| ≤ 3 हो, तो |z − (-4 + 7i)| का अधिकतम मान है:"}, "options": [{"en": "6.71", "hi": "6.71"}, {"en": "12.71", "hi": "12.71"}, {"en": "9.71", "hi": "9.71"}, {"en": "3.71", "hi": "3.71"}]}, {"id": "maths-sets_Q129", "difficulty": "hard", "question": {"en": "[Olympiad] Find the remainder when 10^499 is divided by prime 11:", "hi": "[ओलंपियाड] 10^499 को अभाज्य 11 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "10", "hi": "10"}, {"en": "2", "hi": "2"}, {"en": "0", "hi": "0"}, {"en": "1", "hi": "1"}]}, {"id": "maths-sets_Q130", "difficulty": "hard", "question": {"en": "[JEE Adv] Evaluate lim(x→0) [tan(24x) − sin(24x)] / x³:", "hi": "[JEE Adv] lim(x→0) [tan(24x) − sin(24x)] / x³ का मान है:"}, "options": [{"en": "6912.0", "hi": "6912.0"}, {"en": "13824", "hi": "13824"}, {"en": "2304.0", "hi": "2304.0"}, {"en": "12.0", "hi": "12.0"}]}, {"id": "maths-sets_Q131", "difficulty": "hard", "question": {"en": "[JEE Main] For parabola y² = 48x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 48x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "24, (12, 0)", "hi": "24, (12, 0)"}, {"en": "48, (12, 0)", "hi": "48, (12, 0)"}, {"en": "12, (48, 0)", "hi": "12, (48, 0)"}, {"en": "48, (0, 12)", "hi": "48, (0, 12)"}]}, {"id": "maths-sets_Q132", "difficulty": "hard", "question": {"en": "[JEE Adv] If |z − (-12 + -2i)| ≤ 6, maximum value of |z − (6 + -6i)| is:", "hi": "[JEE Adv] यदि |z − (-12 + -2i)| ≤ 6 हो, तो |z − (6 + -6i)| का अधिकतम मान है:"}, "options": [{"en": "24.44", "hi": "24.44"}, {"en": "12.44", "hi": "12.44"}, {"en": "27.44", "hi": "27.44"}, {"en": "18.44", "hi": "18.44"}]}, {"id": "maths-sets_Q133", "difficulty": "hard", "question": {"en": "[Olympiad] Find the remainder when 4^291 is divided by prime 7:", "hi": "[ओलंपियाड] 4^291 को अभाज्य 7 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "3", "hi": "3"}, {"en": "4", "hi": "4"}, {"en": "2", "hi": "2"}, {"en": "1", "hi": "1"}]}, {"id": "maths-sets_Q134", "difficulty": "hard", "question": {"en": "[JEE Adv] Evaluate lim(x→0) [tan(22x) − sin(22x)] / x³:", "hi": "[JEE Adv] lim(x→0) [tan(22x) − sin(22x)] / x³ का मान है:"}, "options": [{"en": "1774.67", "hi": "1774.67"}, {"en": "5324.0", "hi": "5324.0"}, {"en": "10648", "hi": "10648"}, {"en": "11.0", "hi": "11.0"}]}, {"id": "maths-sets_Q135", "difficulty": "hard", "question": {"en": "[JEE Main] For parabola y² = 16x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 16x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "4, (16, 0)", "hi": "4, (16, 0)"}, {"en": "8, (4, 0)", "hi": "8, (4, 0)"}, {"en": "16, (4, 0)", "hi": "16, (4, 0)"}, {"en": "16, (0, 4)", "hi": "16, (0, 4)"}]}, {"id": "maths-sets_Q136", "difficulty": "hard", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 3 dividing (4^81 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (4^81 − 1) को विभाजित करने वाली 3 की अधिकतम घात है:"}, "options": [{"en": "4", "hi": "4"}, {"en": "6", "hi": "6"}, {"en": "5", "hi": "5"}, {"en": "7", "hi": "7"}]}, {"id": "maths-sets_Q137", "difficulty": "hard", "question": {"en": "[JEE Main] Number of ways to choose 5 objects from 12 distinct items is:", "hi": "[JEE Main] 12 भिन्न वस्तुओं में से 5 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "95040", "hi": "95040"}, {"en": "804", "hi": "804"}, {"en": "787", "hi": "787"}, {"en": "792", "hi": "792"}]}, {"id": "maths-sets_Q138", "difficulty": "hard", "question": {"en": "[JEE Adv] If |z − (8 + 4i)| ≤ 3, maximum value of |z − (-3 + -11i)| is:", "hi": "[JEE Adv] यदि |z − (8 + 4i)| ≤ 3 हो, तो |z − (-3 + -11i)| का अधिकतम मान है:"}, "options": [{"en": "21.6", "hi": "21.6"}, {"en": "18.6", "hi": "18.6"}, {"en": "15.6", "hi": "15.6"}, {"en": "24.6", "hi": "24.6"}]}, {"id": "maths-sets_Q139", "difficulty": "hard", "question": {"en": "[Olympiad] Find the remainder when 18^768 is divided by prime 19:", "hi": "[ओलंपियाड] 18^768 को अभाज्य 19 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "4", "hi": "4"}, {"en": "1", "hi": "1"}, {"en": "2", "hi": "2"}, {"en": "3", "hi": "3"}]}, {"id": "maths-sets_Q140", "difficulty": "hard", "question": {"en": "[JEE Adv] Evaluate lim(x→0) [tan(20x) − sin(20x)] / x³:", "hi": "[JEE Adv] lim(x→0) [tan(20x) − sin(20x)] / x³ का मान है:"}, "options": [{"en": "8000", "hi": "8000"}, {"en": "10.0", "hi": "10.0"}, {"en": "4000.0", "hi": "4000.0"}, {"en": "1333.33", "hi": "1333.33"}]}, {"id": "maths-sets_Q141", "difficulty": "hard", "question": {"en": "[JEE Main] For parabola y² = 76x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 76x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "19, (76, 0)", "hi": "19, (76, 0)"}, {"en": "38, (19, 0)", "hi": "38, (19, 0)"}, {"en": "76, (19, 0)", "hi": "76, (19, 0)"}, {"en": "76, (0, 19)", "hi": "76, (0, 19)"}]}, {"id": "maths-sets_Q142", "difficulty": "hard", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 3 dividing (4^9 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (4^9 − 1) को विभाजित करने वाली 3 की अधिकतम घात है:"}, "options": [{"en": "5", "hi": "5"}, {"en": "4", "hi": "4"}, {"en": "2", "hi": "2"}, {"en": "3", "hi": "3"}]}, {"id": "maths-sets_Q143", "difficulty": "hard", "question": {"en": "[JEE Main] Number of ways to choose 3 objects from 9 distinct items is:", "hi": "[JEE Main] 9 भिन्न वस्तुओं में से 3 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "81", "hi": "81"}, {"en": "504", "hi": "504"}, {"en": "84", "hi": "84"}, {"en": "93", "hi": "93"}]}, {"id": "maths-sets_Q144", "difficulty": "hard", "question": {"en": "[JEE Adv] If |z − (7 + -12i)| ≤ 5, maximum value of |z − (5 + -11i)| is:", "hi": "[JEE Adv] यदि |z − (7 + -12i)| ≤ 5 हो, तो |z − (5 + -11i)| का अधिकतम मान है:"}, "options": [{"en": "7.24", "hi": "7.24"}, {"en": "2.24", "hi": "2.24"}, {"en": "10.24", "hi": "10.24"}, {"en": "2.76", "hi": "2.76"}]}, {"id": "maths-sets_Q145", "difficulty": "hard", "question": {"en": "[Olympiad] Find the remainder when 12^466 is divided by prime 17:", "hi": "[ओलंपियाड] 12^466 को अभाज्य 17 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "8", "hi": "8"}, {"en": "10", "hi": "10"}, {"en": "11", "hi": "11"}, {"en": "9", "hi": "9"}]}, {"id": "maths-sets_Q146", "difficulty": "hard", "question": {"en": "[JEE Main] Number of ways to choose 2 objects from 7 distinct items is:", "hi": "[JEE Main] 7 भिन्न वस्तुओं में से 2 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "19", "hi": "19"}, {"en": "21", "hi": "21"}, {"en": "42", "hi": "42"}, {"en": "28", "hi": "28"}]}, {"id": "maths-sets_Q147", "difficulty": "hard", "question": {"en": "[JEE Adv] If |z − (3 + 11i)| ≤ 4, maximum value of |z − (6 + -1i)| is:", "hi": "[JEE Adv] यदि |z − (3 + 11i)| ≤ 4 हो, तो |z − (6 + -1i)| का अधिकतम मान है:"}, "options": [{"en": "16.37", "hi": "16.37"}, {"en": "12.37", "hi": "12.37"}, {"en": "8.37", "hi": "8.37"}, {"en": "19.37", "hi": "19.37"}]}, {"id": "maths-sets_Q148", "difficulty": "hard", "question": {"en": "[Olympiad] Find the remainder when 3^938 is divided by prime 17:", "hi": "[ओलंपियाड] 3^938 को अभाज्य 17 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "10", "hi": "10"}, {"en": "8", "hi": "8"}, {"en": "11", "hi": "11"}, {"en": "9", "hi": "9"}]}, {"id": "maths-sets_Q149", "difficulty": "hard", "question": {"en": "[JEE Main] For parabola y² = 104x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 104x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "52, (26, 0)", "hi": "52, (26, 0)"}, {"en": "104, (26, 0)", "hi": "104, (26, 0)"}, {"en": "104, (0, 26)", "hi": "104, (0, 26)"}, {"en": "26, (104, 0)", "hi": "26, (104, 0)"}]}, {"id": "maths-sets_Q150", "difficulty": "hard", "question": {"en": "[JEE Adv] If |z − (-8 + -8i)| ≤ 2, maximum value of |z − (10 + 5i)| is:", "hi": "[JEE Adv] यदि |z − (-8 + -8i)| ≤ 2 हो, तो |z − (10 + 5i)| का अधिकतम मान है:"}, "options": [{"en": "22.2", "hi": "22.2"}, {"en": "27.2", "hi": "27.2"}, {"en": "24.2", "hi": "24.2"}, {"en": "20.2", "hi": "20.2"}]}, {"id": "maths-sets_Q151", "difficulty": "hard", "question": {"en": "[Olympiad] Find the remainder when 6^499 is divided by prime 11:", "hi": "[ओलंपियाड] 6^499 को अभाज्य 11 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "3", "hi": "3"}, {"en": "2", "hi": "2"}, {"en": "4", "hi": "4"}, {"en": "5", "hi": "5"}]}, {"id": "maths-sets_Q152", "difficulty": "hard", "question": {"en": "[JEE Adv] Evaluate lim(x→0) [tan(18x) − sin(18x)] / x³:", "hi": "[JEE Adv] lim(x→0) [tan(18x) − sin(18x)] / x³ का मान है:"}, "options": [{"en": "5832", "hi": "5832"}, {"en": "972.0", "hi": "972.0"}, {"en": "9.0", "hi": "9.0"}, {"en": "2916.0", "hi": "2916.0"}]}, {"id": "maths-sets_Q153", "difficulty": "hard", "question": {"en": "[JEE Main] For parabola y² = 92x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 92x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "92, (0, 23)", "hi": "92, (0, 23)"}, {"en": "46, (23, 0)", "hi": "46, (23, 0)"}, {"en": "23, (92, 0)", "hi": "23, (92, 0)"}, {"en": "92, (23, 0)", "hi": "92, (23, 0)"}]}, {"id": "maths-sets_Q154", "difficulty": "hard", "question": {"en": "[JEE Main] Number of ways to choose 4 objects from 14 distinct items is:", "hi": "[JEE Main] 14 भिन्न वस्तुओं में से 4 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "1015", "hi": "1015"}, {"en": "1001", "hi": "1001"}, {"en": "997", "hi": "997"}, {"en": "24024", "hi": "24024"}]}, {"id": "maths-sets_Q155", "difficulty": "hard", "question": {"en": "[JEE Adv] If |z − (-8 + -7i)| ≤ 1, maximum value of |z − (-10 + 2i)| is:", "hi": "[JEE Adv] यदि |z − (-8 + -7i)| ≤ 1 हो, तो |z − (-10 + 2i)| का अधिकतम मान है:"}, "options": [{"en": "8.22", "hi": "8.22"}, {"en": "9.22", "hi": "9.22"}, {"en": "10.22", "hi": "10.22"}, {"en": "13.22", "hi": "13.22"}]}, {"id": "maths-sets_Q156", "difficulty": "hard", "question": {"en": "[Olympiad] Find the remainder when 10^221 is divided by prime 11:", "hi": "[ओलंपियाड] 10^221 को अभाज्य 11 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "0", "hi": "0"}, {"en": "10", "hi": "10"}, {"en": "2", "hi": "2"}, {"en": "1", "hi": "1"}]}, {"id": "maths-sets_Q157", "difficulty": "hard", "question": {"en": "[JEE Main] For parabola y² = 132x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 132x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "66, (33, 0)", "hi": "66, (33, 0)"}, {"en": "33, (132, 0)", "hi": "33, (132, 0)"}, {"en": "132, (0, 33)", "hi": "132, (0, 33)"}, {"en": "132, (33, 0)", "hi": "132, (33, 0)"}]}, {"id": "maths-sets_Q158", "difficulty": "hard", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 5 dividing (26^625 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (26^625 − 1) को विभाजित करने वाली 5 की अधिकतम घात है:"}, "options": [{"en": "5", "hi": "5"}, {"en": "8", "hi": "8"}, {"en": "7", "hi": "7"}, {"en": "6", "hi": "6"}]}, {"id": "maths-sets_Q159", "difficulty": "hard", "question": {"en": "[JEE Adv] If |z − (-8 + -7i)| ≤ 3, maximum value of |z − (-5 + 5i)| is:", "hi": "[JEE Adv] यदि |z − (-8 + -7i)| ≤ 3 हो, तो |z − (-5 + 5i)| का अधिकतम मान है:"}, "options": [{"en": "9.37", "hi": "9.37"}, {"en": "15.37", "hi": "15.37"}, {"en": "12.37", "hi": "12.37"}, {"en": "18.37", "hi": "18.37"}]}, {"id": "maths-sets_Q160", "difficulty": "hard", "question": {"en": "[Olympiad] Find the remainder when 7^1157 is divided by prime 17:", "hi": "[ओलंपियाड] 7^1157 को अभाज्य 17 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "12", "hi": "12"}, {"en": "14", "hi": "14"}, {"en": "13", "hi": "13"}, {"en": "11", "hi": "11"}]}, {"id": "maths-sets_Q161", "difficulty": "hard", "question": {"en": "[JEE Adv] Evaluate lim(x→0) [tan(13x) − sin(13x)] / x³:", "hi": "[JEE Adv] lim(x→0) [tan(13x) − sin(13x)] / x³ का मान है:"}, "options": [{"en": "1098.5", "hi": "1098.5"}, {"en": "6.5", "hi": "6.5"}, {"en": "366.17", "hi": "366.17"}, {"en": "2197", "hi": "2197"}]}, {"id": "maths-sets_Q162", "difficulty": "hard", "question": {"en": "[JEE Main] For parabola y² = 28x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 28x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "7, (28, 0)", "hi": "7, (28, 0)"}, {"en": "28, (0, 7)", "hi": "28, (0, 7)"}, {"en": "14, (7, 0)", "hi": "14, (7, 0)"}, {"en": "28, (7, 0)", "hi": "28, (7, 0)"}]}, {"id": "maths-sets_Q163", "difficulty": "hard", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 3 dividing (7^27 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (7^27 − 1) को विभाजित करने वाली 3 की अधिकतम घात है:"}, "options": [{"en": "6", "hi": "6"}, {"en": "4", "hi": "4"}, {"en": "5", "hi": "5"}, {"en": "3", "hi": "3"}]}, {"id": "maths-sets_Q164", "difficulty": "hard", "question": {"en": "[JEE Main] Number of ways to choose 7 objects from 17 distinct items is:", "hi": "[JEE Main] 17 भिन्न वस्तुओं में से 7 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "98017920", "hi": "98017920"}, {"en": "19441", "hi": "19441"}, {"en": "19448", "hi": "19448"}, {"en": "19465", "hi": "19465"}]}, {"id": "maths-sets_Q165", "difficulty": "hard", "question": {"en": "[JEE Adv] If |z − (12 + -11i)| ≤ 1, maximum value of |z − (12 + 6i)| is:", "hi": "[JEE Adv] यदि |z − (12 + -11i)| ≤ 1 हो, तो |z − (12 + 6i)| का अधिकतम मान है:"}, "options": [{"en": "17.0", "hi": "17.0"}, {"en": "18.0", "hi": "18.0"}, {"en": "16.0", "hi": "16.0"}, {"en": "21.0", "hi": "21.0"}]}, {"id": "maths-sets_Q166", "difficulty": "hard", "question": {"en": "[Olympiad] Find the remainder when 4^726 is divided by prime 13:", "hi": "[ओलंपियाड] 4^726 को अभाज्य 13 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "2", "hi": "2"}, {"en": "3", "hi": "3"}, {"en": "1", "hi": "1"}, {"en": "4", "hi": "4"}]}, {"id": "maths-sets_Q167", "difficulty": "hard", "question": {"en": "[JEE Main] For parabola y² = 64x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 64x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "32, (16, 0)", "hi": "32, (16, 0)"}, {"en": "64, (0, 16)", "hi": "64, (0, 16)"}, {"en": "16, (64, 0)", "hi": "16, (64, 0)"}, {"en": "64, (16, 0)", "hi": "64, (16, 0)"}]}, {"id": "maths-sets_Q168", "difficulty": "hard", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 11 dividing (45^11 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (45^11 − 1) को विभाजित करने वाली 11 की अधिकतम घात है:"}, "options": [{"en": "4", "hi": "4"}, {"en": "3", "hi": "3"}, {"en": "1", "hi": "1"}, {"en": "2", "hi": "2"}]}, {"id": "maths-sets_Q169", "difficulty": "hard", "question": {"en": "[JEE Adv] If |z − (1 + -12i)| ≤ 2, maximum value of |z − (4 + -12i)| is:", "hi": "[JEE Adv] यदि |z − (1 + -12i)| ≤ 2 हो, तो |z − (4 + -12i)| का अधिकतम मान है:"}, "options": [{"en": "3.0", "hi": "3.0"}, {"en": "1.0", "hi": "1.0"}, {"en": "5.0", "hi": "5.0"}, {"en": "8.0", "hi": "8.0"}]}, {"id": "maths-sets_Q170", "difficulty": "hard", "question": {"en": "[Olympiad] Find the remainder when 6^346 is divided by prime 11:", "hi": "[ओलंपियाड] 6^346 को अभाज्य 11 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "6", "hi": "6"}, {"en": "7", "hi": "7"}, {"en": "5", "hi": "5"}, {"en": "8", "hi": "8"}]}, {"id": "maths-sets_Q171", "difficulty": "hard", "question": {"en": "[JEE Main] Number of ways to choose 5 objects from 11 distinct items is:", "hi": "[JEE Main] 11 भिन्न वस्तुओं में से 5 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "457", "hi": "457"}, {"en": "473", "hi": "473"}, {"en": "462", "hi": "462"}, {"en": "55440", "hi": "55440"}]}, {"id": "maths-sets_Q172", "difficulty": "hard", "question": {"en": "[JEE Adv] If |z − (-7 + -12i)| ≤ 2, maximum value of |z − (-11 + 5i)| is:", "hi": "[JEE Adv] यदि |z − (-7 + -12i)| ≤ 2 हो, तो |z − (-11 + 5i)| का अधिकतम मान है:"}, "options": [{"en": "22.46", "hi": "22.46"}, {"en": "17.46", "hi": "17.46"}, {"en": "19.46", "hi": "19.46"}, {"en": "15.46", "hi": "15.46"}]}, {"id": "maths-sets_Q173", "difficulty": "hard", "question": {"en": "[Olympiad] Find the remainder when 3^265 is divided by prime 5:", "hi": "[ओलंपियाड] 3^265 को अभाज्य 5 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "0", "hi": "0"}, {"en": "3", "hi": "3"}, {"en": "1", "hi": "1"}, {"en": "4", "hi": "4"}]}, {"id": "maths-sets_Q174", "difficulty": "hard", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 7 dividing (36^49 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (36^49 − 1) को विभाजित करने वाली 7 की अधिकतम घात है:"}, "options": [{"en": "4", "hi": "4"}, {"en": "3", "hi": "3"}, {"en": "2", "hi": "2"}, {"en": "5", "hi": "5"}]}, {"id": "maths-sets_Q175", "difficulty": "hard", "question": {"en": "[JEE Adv] If |z − (6 + 10i)| ≤ 2, maximum value of |z − (8 + -3i)| is:", "hi": "[JEE Adv] यदि |z − (6 + 10i)| ≤ 2 हो, तो |z − (8 + -3i)| का अधिकतम मान है:"}, "options": [{"en": "11.15", "hi": "11.15"}, {"en": "13.15", "hi": "13.15"}, {"en": "18.15", "hi": "18.15"}, {"en": "15.15", "hi": "15.15"}]}, {"id": "maths-sets_Q176", "difficulty": "hard", "question": {"en": "[Olympiad] Find the remainder when 2^315 is divided by prime 7:", "hi": "[ओलंपियाड] 2^315 को अभाज्य 7 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "4", "hi": "4"}, {"en": "2", "hi": "2"}, {"en": "3", "hi": "3"}, {"en": "1", "hi": "1"}]}, {"id": "maths-sets_Q177", "difficulty": "hard", "question": {"en": "[JEE Adv] Evaluate lim(x→0) [tan(12x) − sin(12x)] / x³:", "hi": "[JEE Adv] lim(x→0) [tan(12x) − sin(12x)] / x³ का मान है:"}, "options": [{"en": "6.0", "hi": "6.0"}, {"en": "864.0", "hi": "864.0"}, {"en": "1728", "hi": "1728"}, {"en": "288.0", "hi": "288.0"}]}, {"id": "maths-sets_Q178", "difficulty": "hard", "question": {"en": "[JEE Adv] If |z − (-4 + -1i)| ≤ 1, maximum value of |z − (-2 + 9i)| is:", "hi": "[JEE Adv] यदि |z − (-4 + -1i)| ≤ 1 हो, तो |z − (-2 + 9i)| का अधिकतम मान है:"}, "options": [{"en": "14.2", "hi": "14.2"}, {"en": "11.2", "hi": "11.2"}, {"en": "10.2", "hi": "10.2"}, {"en": "9.2", "hi": "9.2"}]}, {"id": "maths-sets_Q179", "difficulty": "hard", "question": {"en": "[Olympiad] Find the remainder when 14^1294 is divided by prime 17:", "hi": "[ओलंपियाड] 14^1294 को अभाज्य 17 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "4", "hi": "4"}, {"en": "2", "hi": "2"}, {"en": "5", "hi": "5"}, {"en": "3", "hi": "3"}]}, {"id": "maths-sets_Q180", "difficulty": "hard", "question": {"en": "[JEE Main] For parabola y² = 176x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 176x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "176, (0, 44)", "hi": "176, (0, 44)"}, {"en": "44, (176, 0)", "hi": "44, (176, 0)"}, {"en": "88, (44, 0)", "hi": "88, (44, 0)"}, {"en": "176, (44, 0)", "hi": "176, (44, 0)"}]}, {"id": "maths-sets_Q181", "difficulty": "hard", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 3 dividing (7^3 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (7^3 − 1) को विभाजित करने वाली 3 की अधिकतम घात है:"}, "options": [{"en": "4", "hi": "4"}, {"en": "2", "hi": "2"}, {"en": "3", "hi": "3"}, {"en": "1", "hi": "1"}]}, {"id": "maths-sets_Q182", "difficulty": "hard", "question": {"en": "[JEE Adv] If |z − (12 + -9i)| ≤ 3, maximum value of |z − (0 + -2i)| is:", "hi": "[JEE Adv] यदि |z − (12 + -9i)| ≤ 3 हो, तो |z − (0 + -2i)| का अधिकतम मान है:"}, "options": [{"en": "19.89", "hi": "19.89"}, {"en": "13.89", "hi": "13.89"}, {"en": "16.89", "hi": "16.89"}, {"en": "10.89", "hi": "10.89"}]}, {"id": "maths-sets_Q183", "difficulty": "hard", "question": {"en": "[Olympiad] Find the remainder when 3^423 is divided by prime 7:", "hi": "[ओलंपियाड] 3^423 को अभाज्य 7 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "1", "hi": "1"}, {"en": "6", "hi": "6"}, {"en": "0", "hi": "0"}, {"en": "2", "hi": "2"}]}, {"id": "maths-sets_Q184", "difficulty": "hard", "question": {"en": "[JEE Adv] Evaluate lim(x→0) [tan(2x) − sin(2x)] / x³:", "hi": "[JEE Adv] lim(x→0) [tan(2x) − sin(2x)] / x³ का मान है:"}, "options": [{"en": "4.0", "hi": "4.0"}, {"en": "8", "hi": "8"}, {"en": "1.33", "hi": "1.33"}, {"en": "1.0", "hi": "1.0"}]}, {"id": "maths-sets_Q185", "difficulty": "hard", "question": {"en": "[JEE Main] Number of ways to choose 4 objects from 10 distinct items is:", "hi": "[JEE Main] 10 भिन्न वस्तुओं में से 4 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "220", "hi": "220"}, {"en": "5040", "hi": "5040"}, {"en": "210", "hi": "210"}, {"en": "206", "hi": "206"}]}, {"id": "maths-sets_Q186", "difficulty": "hard", "question": {"en": "[JEE Adv] If |z − (-12 + 6i)| ≤ 5, maximum value of |z − (8 + 3i)| is:", "hi": "[JEE Adv] यदि |z − (-12 + 6i)| ≤ 5 हो, तो |z − (8 + 3i)| का अधिकतम मान है:"}, "options": [{"en": "25.22", "hi": "25.22"}, {"en": "20.22", "hi": "20.22"}, {"en": "15.22", "hi": "15.22"}, {"en": "28.22", "hi": "28.22"}]}, {"id": "maths-sets_Q187", "difficulty": "hard", "question": {"en": "[Olympiad] Find the remainder when 3^135 is divided by prime 5:", "hi": "[ओलंपियाड] 3^135 को अभाज्य 5 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "4", "hi": "4"}, {"en": "0", "hi": "0"}, {"en": "3", "hi": "3"}, {"en": "2", "hi": "2"}]}, {"id": "maths-sets_Q188", "difficulty": "hard", "question": {"en": "[JEE Adv] Evaluate lim(x→0) [tan(11x) − sin(11x)] / x³:", "hi": "[JEE Adv] lim(x→0) [tan(11x) − sin(11x)] / x³ का मान है:"}, "options": [{"en": "665.5", "hi": "665.5"}, {"en": "1331", "hi": "1331"}, {"en": "5.5", "hi": "5.5"}, {"en": "221.83", "hi": "221.83"}]}, {"id": "maths-sets_Q189", "difficulty": "hard", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 5 dividing (16^25 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (16^25 − 1) को विभाजित करने वाली 5 की अधिकतम घात है:"}, "options": [{"en": "2", "hi": "2"}, {"en": "4", "hi": "4"}, {"en": "3", "hi": "3"}, {"en": "5", "hi": "5"}]}, {"id": "maths-sets_Q190", "difficulty": "hard", "question": {"en": "[JEE Adv] If |z − (-11 + 4i)| ≤ 3, maximum value of |z − (8 + 8i)| is:", "hi": "[JEE Adv] यदि |z − (-11 + 4i)| ≤ 3 हो, तो |z − (8 + 8i)| का अधिकतम मान है:"}, "options": [{"en": "25.42", "hi": "25.42"}, {"en": "16.42", "hi": "16.42"}, {"en": "22.42", "hi": "22.42"}, {"en": "19.42", "hi": "19.42"}]}, {"id": "maths-sets_Q191", "difficulty": "hard", "question": {"en": "[Olympiad] Find the remainder when 14^750 is divided by prime 17:", "hi": "[ओलंपियाड] 14^750 को अभाज्य 17 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "4", "hi": "4"}, {"en": "2", "hi": "2"}, {"en": "5", "hi": "5"}, {"en": "3", "hi": "3"}]}, {"id": "maths-sets_Q192", "difficulty": "hard", "question": {"en": "[JEE Main] For parabola y² = 84x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 84x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "42, (21, 0)", "hi": "42, (21, 0)"}, {"en": "84, (0, 21)", "hi": "84, (0, 21)"}, {"en": "21, (84, 0)", "hi": "21, (84, 0)"}, {"en": "84, (21, 0)", "hi": "84, (21, 0)"}]}, {"id": "maths-sets_Q193", "difficulty": "hard", "question": {"en": "[JEE Main] Number of ways to choose 3 objects from 15 distinct items is:", "hi": "[JEE Main] 15 भिन्न वस्तुओं में से 3 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "2730", "hi": "2730"}, {"en": "452", "hi": "452"}, {"en": "455", "hi": "455"}, {"en": "470", "hi": "470"}]}, {"id": "maths-sets_Q194", "difficulty": "hard", "question": {"en": "[JEE Adv] If |z − (-2 + -7i)| ≤ 5, maximum value of |z − (5 + -1i)| is:", "hi": "[JEE Adv] यदि |z − (-2 + -7i)| ≤ 5 हो, तो |z − (5 + -1i)| का अधिकतम मान है:"}, "options": [{"en": "14.22", "hi": "14.22"}, {"en": "17.22", "hi": "17.22"}, {"en": "9.22", "hi": "9.22"}, {"en": "4.22", "hi": "4.22"}]}, {"id": "maths-sets_Q195", "difficulty": "hard", "question": {"en": "[Olympiad] Find the remainder when 5^542 is divided by prime 11:", "hi": "[ओलंपियाड] 5^542 को अभाज्य 11 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "4", "hi": "4"}, {"en": "3", "hi": "3"}, {"en": "5", "hi": "5"}, {"en": "6", "hi": "6"}]}, {"id": "maths-sets_Q196", "difficulty": "hard", "question": {"en": "[JEE Main] Number of ways to choose 7 objects from 15 distinct items is:", "hi": "[JEE Main] 15 भिन्न वस्तुओं में से 7 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "6428", "hi": "6428"}, {"en": "6435", "hi": "6435"}, {"en": "6450", "hi": "6450"}, {"en": "32432400", "hi": "32432400"}]}, {"id": "maths-sets_Q197", "difficulty": "hard", "question": {"en": "[JEE Adv] If |z − (-11 + -1i)| ≤ 6, maximum value of |z − (-3 + -3i)| is:", "hi": "[JEE Adv] यदि |z − (-11 + -1i)| ≤ 6 हो, तो |z − (-3 + -3i)| का अधिकतम मान है:"}, "options": [{"en": "8.25", "hi": "8.25"}, {"en": "2.25", "hi": "2.25"}, {"en": "14.25", "hi": "14.25"}, {"en": "17.25", "hi": "17.25"}]}, {"id": "maths-sets_Q198", "difficulty": "hard", "question": {"en": "[Olympiad] Find the remainder when 3^247 is divided by prime 5:", "hi": "[ओलंपियाड] 3^247 को अभाज्य 5 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "3", "hi": "3"}, {"en": "0", "hi": "0"}, {"en": "2", "hi": "2"}, {"en": "4", "hi": "4"}]}, {"id": "maths-sets_Q199", "difficulty": "hard", "question": {"en": "[JEE Adv] Evaluate lim(x→0) [tan(10x) − sin(10x)] / x³:", "hi": "[JEE Adv] lim(x→0) [tan(10x) − sin(10x)] / x³ का मान है:"}, "options": [{"en": "5.0", "hi": "5.0"}, {"en": "1000", "hi": "1000"}, {"en": "500.0", "hi": "500.0"}, {"en": "166.67", "hi": "166.67"}]}, {"id": "maths-sets_Q200", "difficulty": "hard", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 11 dividing (12^14641 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (12^14641 − 1) को विभाजित करने वाली 11 की अधिकतम घात है:"}, "options": [{"en": "7", "hi": "7"}, {"en": "4", "hi": "4"}, {"en": "5", "hi": "5"}, {"en": "6", "hi": "6"}]}, {"id": "maths-sets_Q201", "difficulty": "hard", "question": {"en": "[JEE Adv] If |z − (2 + -5i)| ≤ 2, maximum value of |z − (-11 + -11i)| is:", "hi": "[JEE Adv] यदि |z − (2 + -5i)| ≤ 2 हो, तो |z − (-11 + -11i)| का अधिकतम मान है:"}, "options": [{"en": "14.32", "hi": "14.32"}, {"en": "19.32", "hi": "19.32"}, {"en": "16.32", "hi": "16.32"}, {"en": "12.32", "hi": "12.32"}]}, {"id": "maths-sets_Q202", "difficulty": "hard", "question": {"en": "[Olympiad] Find the remainder when 4^958 is divided by prime 19:", "hi": "[ओलंपियाड] 4^958 को अभाज्य 19 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "11", "hi": "11"}, {"en": "10", "hi": "10"}, {"en": "9", "hi": "9"}, {"en": "12", "hi": "12"}]}, {"id": "maths-sets_Q203", "difficulty": "hard", "question": {"en": "[JEE Main] Number of ways to choose 4 objects from 15 distinct items is:", "hi": "[JEE Main] 15 भिन्न वस्तुओं में से 4 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "1365", "hi": "1365"}, {"en": "1361", "hi": "1361"}, {"en": "32760", "hi": "32760"}, {"en": "1380", "hi": "1380"}]}, {"id": "maths-sets_Q204", "difficulty": "hard", "question": {"en": "[JEE Adv] If |z − (-11 + 8i)| ≤ 4, maximum value of |z − (6 + 12i)| is:", "hi": "[JEE Adv] यदि |z − (-11 + 8i)| ≤ 4 हो, तो |z − (6 + 12i)| का अधिकतम मान है:"}, "options": [{"en": "21.46", "hi": "21.46"}, {"en": "17.46", "hi": "17.46"}, {"en": "24.46", "hi": "24.46"}, {"en": "13.46", "hi": "13.46"}]}, {"id": "maths-sets_Q205", "difficulty": "hard", "question": {"en": "[Olympiad] Find the remainder when 8^218 is divided by prime 11:", "hi": "[ओलंपियाड] 8^218 को अभाज्य 11 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "5", "hi": "5"}, {"en": "7", "hi": "7"}, {"en": "6", "hi": "6"}, {"en": "8", "hi": "8"}]}, {"id": "maths-sets_Q206", "difficulty": "hard", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 3 dividing (7^9 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (7^9 − 1) को विभाजित करने वाली 3 की अधिकतम घात है:"}, "options": [{"en": "3", "hi": "3"}, {"en": "2", "hi": "2"}, {"en": "5", "hi": "5"}, {"en": "4", "hi": "4"}]}, {"id": "maths-sets_Q207", "difficulty": "hard", "question": {"en": "[JEE Main] Number of ways to choose 5 objects from 13 distinct items is:", "hi": "[JEE Main] 13 भिन्न वस्तुओं में से 5 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "1282", "hi": "1282"}, {"en": "154440", "hi": "154440"}, {"en": "1300", "hi": "1300"}, {"en": "1287", "hi": "1287"}]}, {"id": "maths-sets_Q208", "difficulty": "hard", "question": {"en": "[JEE Adv] If |z − (1 + -9i)| ≤ 6, maximum value of |z − (1 + -2i)| is:", "hi": "[JEE Adv] यदि |z − (1 + -9i)| ≤ 6 हो, तो |z − (1 + -2i)| का अधिकतम मान है:"}, "options": [{"en": "16.0", "hi": "16.0"}, {"en": "1.0", "hi": "1.0"}, {"en": "7.0", "hi": "7.0"}, {"en": "13.0", "hi": "13.0"}]}, {"id": "maths-sets_Q209", "difficulty": "hard", "question": {"en": "[Olympiad] Find the remainder when 3^704 is divided by prime 13:", "hi": "[ओलंपियाड] 3^704 को अभाज्य 13 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "11", "hi": "11"}, {"en": "12", "hi": "12"}, {"en": "10", "hi": "10"}, {"en": "9", "hi": "9"}]}, {"id": "maths-sets_Q210", "difficulty": "hard", "question": {"en": "[JEE Main] For parabola y² = 156x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 156x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "156, (39, 0)", "hi": "156, (39, 0)"}, {"en": "78, (39, 0)", "hi": "78, (39, 0)"}, {"en": "156, (0, 39)", "hi": "156, (0, 39)"}, {"en": "39, (156, 0)", "hi": "39, (156, 0)"}]}, {"id": "maths-sets_Q211", "difficulty": "olympiad", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 11 dividing (23^1331 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (23^1331 − 1) को विभाजित करने वाली 11 की अधिकतम घात है:"}, "options": [{"en": "4", "hi": "4"}, {"en": "5", "hi": "5"}, {"en": "3", "hi": "3"}, {"en": "6", "hi": "6"}]}, {"id": "maths-sets_Q212", "difficulty": "olympiad", "question": {"en": "[JEE Main] Number of ways to choose 3 objects from 18 distinct items is:", "hi": "[JEE Main] 18 भिन्न वस्तुओं में से 3 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "834", "hi": "834"}, {"en": "4896", "hi": "4896"}, {"en": "813", "hi": "813"}, {"en": "816", "hi": "816"}]}, {"id": "maths-sets_Q213", "difficulty": "olympiad", "question": {"en": "[JEE Adv] If |z − (11 + 12i)| ≤ 2, maximum value of |z − (1 + 4i)| is:", "hi": "[JEE Adv] यदि |z − (11 + 12i)| ≤ 2 हो, तो |z − (1 + 4i)| का अधिकतम मान है:"}, "options": [{"en": "10.81", "hi": "10.81"}, {"en": "12.81", "hi": "12.81"}, {"en": "17.81", "hi": "17.81"}, {"en": "14.81", "hi": "14.81"}]}, {"id": "maths-sets_Q214", "difficulty": "olympiad", "question": {"en": "[Olympiad] Find the remainder when 2^147 is divided by prime 5:", "hi": "[ओलंपियाड] 2^147 को अभाज्य 5 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "3", "hi": "3"}, {"en": "0", "hi": "0"}, {"en": "1", "hi": "1"}, {"en": "4", "hi": "4"}]}, {"id": "maths-sets_Q215", "difficulty": "olympiad", "question": {"en": "[JEE Main] For parabola y² = 108x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 108x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "108, (27, 0)", "hi": "108, (27, 0)"}, {"en": "54, (27, 0)", "hi": "54, (27, 0)"}, {"en": "27, (108, 0)", "hi": "27, (108, 0)"}, {"en": "108, (0, 27)", "hi": "108, (0, 27)"}]}, {"id": "maths-sets_Q216", "difficulty": "olympiad", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 11 dividing (23^121 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (23^121 − 1) को विभाजित करने वाली 11 की अधिकतम घात है:"}, "options": [{"en": "2", "hi": "2"}, {"en": "4", "hi": "4"}, {"en": "3", "hi": "3"}, {"en": "5", "hi": "5"}]}, {"id": "maths-sets_Q217", "difficulty": "olympiad", "question": {"en": "[JEE Adv] If |z − (0 + -1i)| ≤ 4, maximum value of |z − (-8 + 10i)| is:", "hi": "[JEE Adv] यदि |z − (0 + -1i)| ≤ 4 हो, तो |z − (-8 + 10i)| का अधिकतम मान है:"}, "options": [{"en": "20.6", "hi": "20.6"}, {"en": "9.6", "hi": "9.6"}, {"en": "17.6", "hi": "17.6"}, {"en": "13.6", "hi": "13.6"}]}, {"id": "maths-sets_Q218", "difficulty": "olympiad", "question": {"en": "[Olympiad] Find the remainder when 11^793 is divided by prime 17:", "hi": "[ओलंपियाड] 11^793 को अभाज्य 17 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "6", "hi": "6"}, {"en": "7", "hi": "7"}, {"en": "8", "hi": "8"}, {"en": "9", "hi": "9"}]}, {"id": "maths-sets_Q219", "difficulty": "olympiad", "question": {"en": "[JEE Main] For parabola y² = 140x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 140x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "140, (35, 0)", "hi": "140, (35, 0)"}, {"en": "35, (140, 0)", "hi": "35, (140, 0)"}, {"en": "140, (0, 35)", "hi": "140, (0, 35)"}, {"en": "70, (35, 0)", "hi": "70, (35, 0)"}]}, {"id": "maths-sets_Q220", "difficulty": "olympiad", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 7 dividing (8^49 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (8^49 − 1) को विभाजित करने वाली 7 की अधिकतम घात है:"}, "options": [{"en": "4", "hi": "4"}, {"en": "5", "hi": "5"}, {"en": "3", "hi": "3"}, {"en": "2", "hi": "2"}]}, {"id": "maths-sets_Q221", "difficulty": "olympiad", "question": {"en": "[JEE Adv] If |z − (8 + 11i)| ≤ 6, maximum value of |z − (5 + -4i)| is:", "hi": "[JEE Adv] यदि |z − (8 + 11i)| ≤ 6 हो, तो |z − (5 + -4i)| का अधिकतम मान है:"}, "options": [{"en": "9.3", "hi": "9.3"}, {"en": "15.3", "hi": "15.3"}, {"en": "21.3", "hi": "21.3"}, {"en": "24.3", "hi": "24.3"}]}, {"id": "maths-sets_Q222", "difficulty": "olympiad", "question": {"en": "[Olympiad] Find the remainder when 2^302 is divided by prime 7:", "hi": "[ओलंपियाड] 2^302 को अभाज्य 7 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "6", "hi": "6"}, {"en": "4", "hi": "4"}, {"en": "0", "hi": "0"}, {"en": "5", "hi": "5"}]}, {"id": "maths-sets_Q223", "difficulty": "olympiad", "question": {"en": "[JEE Main] For parabola y² = 136x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 136x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "34, (136, 0)", "hi": "34, (136, 0)"}, {"en": "136, (0, 34)", "hi": "136, (0, 34)"}, {"en": "136, (34, 0)", "hi": "136, (34, 0)"}, {"en": "68, (34, 0)", "hi": "68, (34, 0)"}]}, {"id": "maths-sets_Q224", "difficulty": "olympiad", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 7 dividing (29^7 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (29^7 − 1) को विभाजित करने वाली 7 की अधिकतम घात है:"}, "options": [{"en": "3", "hi": "3"}, {"en": "1", "hi": "1"}, {"en": "2", "hi": "2"}, {"en": "4", "hi": "4"}]}, {"id": "maths-sets_Q225", "difficulty": "olympiad", "question": {"en": "[JEE Main] Number of ways to choose 2 objects from 13 distinct items is:", "hi": "[JEE Main] 13 भिन्न वस्तुओं में से 2 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "76", "hi": "76"}, {"en": "156", "hi": "156"}, {"en": "78", "hi": "78"}, {"en": "91", "hi": "91"}]}, {"id": "maths-sets_Q226", "difficulty": "olympiad", "question": {"en": "[JEE Adv] If |z − (-6 + 1i)| ≤ 2, maximum value of |z − (-4 + 12i)| is:", "hi": "[JEE Adv] यदि |z − (-6 + 1i)| ≤ 2 हो, तो |z − (-4 + 12i)| का अधिकतम मान है:"}, "options": [{"en": "13.18", "hi": "13.18"}, {"en": "16.18", "hi": "16.18"}, {"en": "11.18", "hi": "11.18"}, {"en": "9.18", "hi": "9.18"}]}, {"id": "maths-sets_Q227", "difficulty": "olympiad", "question": {"en": "[Olympiad] Find the remainder when 9^841 is divided by prime 13:", "hi": "[ओलंपियाड] 9^841 को अभाज्य 13 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "11", "hi": "11"}, {"en": "10", "hi": "10"}, {"en": "12", "hi": "12"}, {"en": "9", "hi": "9"}]}, {"id": "maths-sets_Q228", "difficulty": "olympiad", "question": {"en": "[JEE Main] Number of ways to choose 3 objects from 7 distinct items is:", "hi": "[JEE Main] 7 भिन्न वस्तुओं में से 3 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "42", "hi": "42"}, {"en": "35", "hi": "35"}, {"en": "210", "hi": "210"}, {"en": "32", "hi": "32"}]}, {"id": "maths-sets_Q229", "difficulty": "olympiad", "question": {"en": "[JEE Adv] If |z − (-12 + -4i)| ≤ 4, maximum value of |z − (-4 + 10i)| is:", "hi": "[JEE Adv] यदि |z − (-12 + -4i)| ≤ 4 हो, तो |z − (-4 + 10i)| का अधिकतम मान है:"}, "options": [{"en": "12.12", "hi": "12.12"}, {"en": "16.12", "hi": "16.12"}, {"en": "23.12", "hi": "23.12"}, {"en": "20.12", "hi": "20.12"}]}, {"id": "maths-sets_Q230", "difficulty": "olympiad", "question": {"en": "[Olympiad] Find the remainder when 5^1128 is divided by prime 17:", "hi": "[ओलंपियाड] 5^1128 को अभाज्य 17 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "2", "hi": "2"}, {"en": "0", "hi": "0"}, {"en": "1", "hi": "1"}, {"en": "16", "hi": "16"}]}, {"id": "maths-sets_Q231", "difficulty": "olympiad", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 3 dividing (16^9 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (16^9 − 1) को विभाजित करने वाली 3 की अधिकतम घात है:"}, "options": [{"en": "2", "hi": "2"}, {"en": "5", "hi": "5"}, {"en": "3", "hi": "3"}, {"en": "4", "hi": "4"}]}, {"id": "maths-sets_Q232", "difficulty": "olympiad", "question": {"en": "[JEE Adv] If |z − (9 + -12i)| ≤ 6, maximum value of |z − (-3 + -8i)| is:", "hi": "[JEE Adv] यदि |z − (9 + -12i)| ≤ 6 हो, तो |z − (-3 + -8i)| का अधिकतम मान है:"}, "options": [{"en": "12.65", "hi": "12.65"}, {"en": "21.65", "hi": "21.65"}, {"en": "18.65", "hi": "18.65"}, {"en": "6.65", "hi": "6.65"}]}, {"id": "maths-sets_Q233", "difficulty": "olympiad", "question": {"en": "[Olympiad] Find the remainder when 2^77 is divided by prime 5:", "hi": "[ओलंपियाड] 2^77 को अभाज्य 5 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "4", "hi": "4"}, {"en": "2", "hi": "2"}, {"en": "0", "hi": "0"}, {"en": "3", "hi": "3"}]}, {"id": "maths-sets_Q234", "difficulty": "olympiad", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 11 dividing (56^11 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (56^11 − 1) को विभाजित करने वाली 11 की अधिकतम घात है:"}, "options": [{"en": "3", "hi": "3"}, {"en": "2", "hi": "2"}, {"en": "1", "hi": "1"}, {"en": "4", "hi": "4"}]}, {"id": "maths-sets_Q235", "difficulty": "olympiad", "question": {"en": "[JEE Main] Number of ways to choose 2 objects from 16 distinct items is:", "hi": "[JEE Main] 16 भिन्न वस्तुओं में से 2 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "118", "hi": "118"}, {"en": "240", "hi": "240"}, {"en": "136", "hi": "136"}, {"en": "120", "hi": "120"}]}, {"id": "maths-sets_Q236", "difficulty": "olympiad", "question": {"en": "[JEE Adv] If |z − (-3 + 1i)| ≤ 2, maximum value of |z − (-2 + 2i)| is:", "hi": "[JEE Adv] यदि |z − (-3 + 1i)| ≤ 2 हो, तो |z − (-2 + 2i)| का अधिकतम मान है:"}, "options": [{"en": "1.41", "hi": "1.41"}, {"en": "6.41", "hi": "6.41"}, {"en": "3.41", "hi": "3.41"}, {"en": "0.59", "hi": "0.59"}]}, {"id": "maths-sets_Q237", "difficulty": "olympiad", "question": {"en": "[Olympiad] Find the remainder when 14^734 is divided by prime 19:", "hi": "[ओलंपियाड] 14^734 को अभाज्य 19 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "12", "hi": "12"}, {"en": "9", "hi": "9"}, {"en": "10", "hi": "10"}, {"en": "11", "hi": "11"}]}, {"id": "maths-sets_Q238", "difficulty": "olympiad", "question": {"en": "[JEE Main] For parabola y² = 128x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 128x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "128, (0, 32)", "hi": "128, (0, 32)"}, {"en": "32, (128, 0)", "hi": "32, (128, 0)"}, {"en": "128, (32, 0)", "hi": "128, (32, 0)"}, {"en": "64, (32, 0)", "hi": "64, (32, 0)"}]}, {"id": "maths-sets_Q239", "difficulty": "olympiad", "question": {"en": "[JEE Adv] If |z − (-8 + -4i)| ≤ 3, maximum value of |z − (-6 + -9i)| is:", "hi": "[JEE Adv] यदि |z − (-8 + -4i)| ≤ 3 हो, तो |z − (-6 + -9i)| का अधिकतम मान है:"}, "options": [{"en": "8.39", "hi": "8.39"}, {"en": "5.39", "hi": "5.39"}, {"en": "11.39", "hi": "11.39"}, {"en": "2.39", "hi": "2.39"}]}, {"id": "maths-sets_Q240", "difficulty": "olympiad", "question": {"en": "[Olympiad] Find the remainder when 15^812 is divided by prime 19:", "hi": "[ओलंपियाड] 15^812 को अभाज्य 19 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "17", "hi": "17"}, {"en": "18", "hi": "18"}, {"en": "16", "hi": "16"}, {"en": "0", "hi": "0"}]}, {"id": "maths-sets_Q241", "difficulty": "olympiad", "question": {"en": "[JEE Adv] Evaluate lim(x→0) [tan(23x) − sin(23x)] / x³:", "hi": "[JEE Adv] lim(x→0) [tan(23x) − sin(23x)] / x³ का मान है:"}, "options": [{"en": "6083.5", "hi": "6083.5"}, {"en": "2027.83", "hi": "2027.83"}, {"en": "12167", "hi": "12167"}, {"en": "11.5", "hi": "11.5"}]}, {"id": "maths-sets_Q242", "difficulty": "olympiad", "question": {"en": "[JEE Main] For parabola y² = 100x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 100x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "25, (100, 0)", "hi": "25, (100, 0)"}, {"en": "100, (25, 0)", "hi": "100, (25, 0)"}, {"en": "50, (25, 0)", "hi": "50, (25, 0)"}, {"en": "100, (0, 25)", "hi": "100, (0, 25)"}]}, {"id": "maths-sets_Q243", "difficulty": "olympiad", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 7 dividing (8^2401 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (8^2401 − 1) को विभाजित करने वाली 7 की अधिकतम घात है:"}, "options": [{"en": "7", "hi": "7"}, {"en": "5", "hi": "5"}, {"en": "4", "hi": "4"}, {"en": "6", "hi": "6"}]}, {"id": "maths-sets_Q244", "difficulty": "olympiad", "question": {"en": "[JEE Main] Number of ways to choose 7 objects from 10 distinct items is:", "hi": "[JEE Main] 10 भिन्न वस्तुओं में से 7 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "604800", "hi": "604800"}, {"en": "130", "hi": "130"}, {"en": "113", "hi": "113"}, {"en": "120", "hi": "120"}]}, {"id": "maths-sets_Q245", "difficulty": "olympiad", "question": {"en": "[JEE Adv] If |z − (4 + 4i)| ≤ 2, maximum value of |z − (-2 + 7i)| is:", "hi": "[JEE Adv] यदि |z − (4 + 4i)| ≤ 2 हो, तो |z − (-2 + 7i)| का अधिकतम मान है:"}, "options": [{"en": "11.71", "hi": "11.71"}, {"en": "6.71", "hi": "6.71"}, {"en": "4.71", "hi": "4.71"}, {"en": "8.71", "hi": "8.71"}]}, {"id": "maths-sets_Q246", "difficulty": "olympiad", "question": {"en": "[Olympiad] Find the remainder when 3^365 is divided by prime 7:", "hi": "[ओलंपियाड] 3^365 को अभाज्य 7 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "0", "hi": "0"}, {"en": "1", "hi": "1"}, {"en": "5", "hi": "5"}, {"en": "6", "hi": "6"}]}, {"id": "maths-sets_Q247", "difficulty": "olympiad", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 11 dividing (45^1331 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (45^1331 − 1) को विभाजित करने वाली 11 की अधिकतम घात है:"}, "options": [{"en": "4", "hi": "4"}, {"en": "5", "hi": "5"}, {"en": "6", "hi": "6"}, {"en": "3", "hi": "3"}]}, {"id": "maths-sets_Q248", "difficulty": "olympiad", "question": {"en": "[JEE Adv] If |z − (1 + 4i)| ≤ 1, maximum value of |z − (4 + -7i)| is:", "hi": "[JEE Adv] यदि |z − (1 + 4i)| ≤ 1 हो, तो |z − (4 + -7i)| का अधिकतम मान है:"}, "options": [{"en": "11.4", "hi": "11.4"}, {"en": "10.4", "hi": "10.4"}, {"en": "12.4", "hi": "12.4"}, {"en": "15.4", "hi": "15.4"}]}, {"id": "maths-sets_Q249", "difficulty": "olympiad", "question": {"en": "[Olympiad] Find the remainder when 4^183 is divided by prime 5:", "hi": "[ओलंपियाड] 4^183 को अभाज्य 5 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "0", "hi": "0"}, {"en": "2", "hi": "2"}, {"en": "1", "hi": "1"}, {"en": "4", "hi": "4"}]}, {"id": "maths-sets_Q250", "difficulty": "olympiad", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 3 dividing (13^9 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (13^9 − 1) को विभाजित करने वाली 3 की अधिकतम घात है:"}, "options": [{"en": "2", "hi": "2"}, {"en": "3", "hi": "3"}, {"en": "5", "hi": "5"}, {"en": "4", "hi": "4"}]}, {"id": "maths-sets_Q251", "difficulty": "olympiad", "question": {"en": "[JEE Adv] If |z − (-3 + -8i)| ≤ 3, maximum value of |z − (-2 + 10i)| is:", "hi": "[JEE Adv] यदि |z − (-3 + -8i)| ≤ 3 हो, तो |z − (-2 + 10i)| का अधिकतम मान है:"}, "options": [{"en": "15.03", "hi": "15.03"}, {"en": "21.03", "hi": "21.03"}, {"en": "24.03", "hi": "24.03"}, {"en": "18.03", "hi": "18.03"}]}, {"id": "maths-sets_Q252", "difficulty": "olympiad", "question": {"en": "[Olympiad] Find the remainder when 5^133 is divided by prime 7:", "hi": "[ओलंपियाड] 5^133 को अभाज्य 7 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "6", "hi": "6"}, {"en": "0", "hi": "0"}, {"en": "1", "hi": "1"}, {"en": "5", "hi": "5"}]}, {"id": "maths-sets_Q253", "difficulty": "olympiad", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 7 dividing (29^2401 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (29^2401 − 1) को विभाजित करने वाली 7 की अधिकतम घात है:"}, "options": [{"en": "6", "hi": "6"}, {"en": "4", "hi": "4"}, {"en": "5", "hi": "5"}, {"en": "7", "hi": "7"}]}, {"id": "maths-sets_Q254", "difficulty": "olympiad", "question": {"en": "[JEE Main] Number of ways to choose 5 objects from 10 distinct items is:", "hi": "[JEE Main] 10 भिन्न वस्तुओं में से 5 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "30240", "hi": "30240"}, {"en": "247", "hi": "247"}, {"en": "252", "hi": "252"}, {"en": "262", "hi": "262"}]}, {"id": "maths-sets_Q255", "difficulty": "olympiad", "question": {"en": "[JEE Adv] If |z − (8 + 4i)| ≤ 6, maximum value of |z − (5 + -5i)| is:", "hi": "[JEE Adv] यदि |z − (8 + 4i)| ≤ 6 हो, तो |z − (5 + -5i)| का अधिकतम मान है:"}, "options": [{"en": "15.49", "hi": "15.49"}, {"en": "9.49", "hi": "9.49"}, {"en": "18.49", "hi": "18.49"}, {"en": "3.49", "hi": "3.49"}]}, {"id": "maths-sets_Q256", "difficulty": "olympiad", "question": {"en": "[Olympiad] Find the remainder when 2^61 is divided by prime 5:", "hi": "[ओलंपियाड] 2^61 को अभाज्य 5 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "4", "hi": "4"}, {"en": "2", "hi": "2"}, {"en": "0", "hi": "0"}, {"en": "3", "hi": "3"}]}, {"id": "maths-sets_Q257", "difficulty": "olympiad", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 11 dividing (45^121 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (45^121 − 1) को विभाजित करने वाली 11 की अधिकतम घात है:"}, "options": [{"en": "4", "hi": "4"}, {"en": "3", "hi": "3"}, {"en": "2", "hi": "2"}, {"en": "5", "hi": "5"}]}, {"id": "maths-sets_Q258", "difficulty": "olympiad", "question": {"en": "[JEE Main] Number of ways to choose 7 objects from 8 distinct items is:", "hi": "[JEE Main] 8 भिन्न वस्तुओं में से 7 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "40320", "hi": "40320"}, {"en": "16", "hi": "16"}, {"en": "1", "hi": "1"}, {"en": "8", "hi": "8"}]}, {"id": "maths-sets_Q259", "difficulty": "olympiad", "question": {"en": "[JEE Adv] If |z − (-3 + -2i)| ≤ 1, maximum value of |z − (-1 + -2i)| is:", "hi": "[JEE Adv] यदि |z − (-3 + -2i)| ≤ 1 हो, तो |z − (-1 + -2i)| का अधिकतम मान है:"}, "options": [{"en": "1.0", "hi": "1.0"}, {"en": "2.0", "hi": "2.0"}, {"en": "3.0", "hi": "3.0"}, {"en": "6.0", "hi": "6.0"}]}, {"id": "maths-sets_Q260", "difficulty": "olympiad", "question": {"en": "[Olympiad] Find the remainder when 16^298 is divided by prime 17:", "hi": "[ओलंपियाड] 16^298 को अभाज्य 17 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "3", "hi": "3"}, {"en": "4", "hi": "4"}, {"en": "2", "hi": "2"}, {"en": "1", "hi": "1"}]}, {"id": "maths-sets_Q261", "difficulty": "olympiad", "question": {"en": "[JEE Adv] If |z − (2 + -8i)| ≤ 4, maximum value of |z − (4 + 8i)| is:", "hi": "[JEE Adv] यदि |z − (2 + -8i)| ≤ 4 हो, तो |z − (4 + 8i)| का अधिकतम मान है:"}, "options": [{"en": "16.12", "hi": "16.12"}, {"en": "20.12", "hi": "20.12"}, {"en": "23.12", "hi": "23.12"}, {"en": "12.12", "hi": "12.12"}]}, {"id": "maths-sets_Q262", "difficulty": "olympiad", "question": {"en": "[Olympiad] Find the remainder when 11^712 is divided by prime 17:", "hi": "[ओलंपियाड] 11^712 को अभाज्य 17 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "1", "hi": "1"}, {"en": "2", "hi": "2"}, {"en": "16", "hi": "16"}, {"en": "0", "hi": "0"}]}, {"id": "maths-sets_Q263", "difficulty": "olympiad", "question": {"en": "[JEE Main] Number of ways to choose 5 objects from 9 distinct items is:", "hi": "[JEE Main] 9 भिन्न वस्तुओं में से 5 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "135", "hi": "135"}, {"en": "121", "hi": "121"}, {"en": "15120", "hi": "15120"}, {"en": "126", "hi": "126"}]}, {"id": "maths-sets_Q264", "difficulty": "olympiad", "question": {"en": "[JEE Adv] If |z − (8 + -11i)| ≤ 5, maximum value of |z − (-12 + -3i)| is:", "hi": "[JEE Adv] यदि |z − (8 + -11i)| ≤ 5 हो, तो |z − (-12 + -3i)| का अधिकतम मान है:"}, "options": [{"en": "16.54", "hi": "16.54"}, {"en": "21.54", "hi": "21.54"}, {"en": "29.54", "hi": "29.54"}, {"en": "26.54", "hi": "26.54"}]}, {"id": "maths-sets_Q265", "difficulty": "olympiad", "question": {"en": "[Olympiad] Find the remainder when 3^271 is divided by prime 11:", "hi": "[ओलंपियाड] 3^271 को अभाज्य 11 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "4", "hi": "4"}, {"en": "5", "hi": "5"}, {"en": "6", "hi": "6"}, {"en": "3", "hi": "3"}]}, {"id": "maths-sets_Q266", "difficulty": "olympiad", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 7 dividing (36^7 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (36^7 − 1) को विभाजित करने वाली 7 की अधिकतम घात है:"}, "options": [{"en": "3", "hi": "3"}, {"en": "1", "hi": "1"}, {"en": "4", "hi": "4"}, {"en": "2", "hi": "2"}]}, {"id": "maths-sets_Q267", "difficulty": "olympiad", "question": {"en": "[JEE Main] Number of ways to choose 4 objects from 18 distinct items is:", "hi": "[JEE Main] 18 भिन्न वस्तुओं में से 4 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "73440", "hi": "73440"}, {"en": "3060", "hi": "3060"}, {"en": "3056", "hi": "3056"}, {"en": "3078", "hi": "3078"}]}, {"id": "maths-sets_Q268", "difficulty": "olympiad", "question": {"en": "[JEE Adv] If |z − (5 + -3i)| ≤ 2, maximum value of |z − (8 + -7i)| is:", "hi": "[JEE Adv] यदि |z − (5 + -3i)| ≤ 2 हो, तो |z − (8 + -7i)| का अधिकतम मान है:"}, "options": [{"en": "10.0", "hi": "10.0"}, {"en": "5.0", "hi": "5.0"}, {"en": "3.0", "hi": "3.0"}, {"en": "7.0", "hi": "7.0"}]}, {"id": "maths-sets_Q269", "difficulty": "olympiad", "question": {"en": "[Olympiad] Find the remainder when 2^631 is divided by prime 11:", "hi": "[ओलंपियाड] 2^631 को अभाज्य 11 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "5", "hi": "5"}, {"en": "2", "hi": "2"}, {"en": "3", "hi": "3"}, {"en": "4", "hi": "4"}]}, {"id": "maths-sets_Q270", "difficulty": "olympiad", "question": {"en": "[JEE Adv] If |z − (-5 + 0i)| ≤ 4, maximum value of |z − (2 + -2i)| is:", "hi": "[JEE Adv] यदि |z − (-5 + 0i)| ≤ 4 हो, तो |z − (2 + -2i)| का अधिकतम मान है:"}, "options": [{"en": "14.28", "hi": "14.28"}, {"en": "11.28", "hi": "11.28"}, {"en": "3.28", "hi": "3.28"}, {"en": "7.28", "hi": "7.28"}]}, {"id": "maths-sets_Q271", "difficulty": "olympiad", "question": {"en": "[Olympiad] Find the remainder when 10^742 is divided by prime 13:", "hi": "[ओलंपियाड] 10^742 को अभाज्य 13 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "5", "hi": "5"}, {"en": "3", "hi": "3"}, {"en": "4", "hi": "4"}, {"en": "6", "hi": "6"}]}, {"id": "maths-sets_Q272", "difficulty": "olympiad", "question": {"en": "[JEE Main] For parabola y² = 36x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 36x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "18, (9, 0)", "hi": "18, (9, 0)"}, {"en": "36, (9, 0)", "hi": "36, (9, 0)"}, {"en": "9, (36, 0)", "hi": "9, (36, 0)"}, {"en": "36, (0, 9)", "hi": "36, (0, 9)"}]}, {"id": "maths-sets_Q273", "difficulty": "olympiad", "question": {"en": "[JEE Main] Number of ways to choose 7 objects from 16 distinct items is:", "hi": "[JEE Main] 16 भिन्न वस्तुओं में से 7 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "11440", "hi": "11440"}, {"en": "11456", "hi": "11456"}, {"en": "11433", "hi": "11433"}, {"en": "57657600", "hi": "57657600"}]}, {"id": "maths-sets_Q274", "difficulty": "olympiad", "question": {"en": "[JEE Adv] If |z − (-2 + 5i)| ≤ 3, maximum value of |z − (-8 + -10i)| is:", "hi": "[JEE Adv] यदि |z − (-2 + 5i)| ≤ 3 हो, तो |z − (-8 + -10i)| का अधिकतम मान है:"}, "options": [{"en": "16.16", "hi": "16.16"}, {"en": "19.16", "hi": "19.16"}, {"en": "22.16", "hi": "22.16"}, {"en": "13.16", "hi": "13.16"}]}, {"id": "maths-sets_Q275", "difficulty": "olympiad", "question": {"en": "[Olympiad] Find the remainder when 10^141 is divided by prime 17:", "hi": "[ओलंपियाड] 10^141 को अभाज्य 17 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "13", "hi": "13"}, {"en": "14", "hi": "14"}, {"en": "11", "hi": "11"}, {"en": "12", "hi": "12"}]}, {"id": "maths-sets_Q276", "difficulty": "olympiad", "question": {"en": "[JEE Main] For parabola y² = 68x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 68x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "34, (17, 0)", "hi": "34, (17, 0)"}, {"en": "68, (17, 0)", "hi": "68, (17, 0)"}, {"en": "17, (68, 0)", "hi": "17, (68, 0)"}, {"en": "68, (0, 17)", "hi": "68, (0, 17)"}]}, {"id": "maths-sets_Q277", "difficulty": "olympiad", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 11 dividing (12^1331 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (12^1331 − 1) को विभाजित करने वाली 11 की अधिकतम घात है:"}, "options": [{"en": "3", "hi": "3"}, {"en": "5", "hi": "5"}, {"en": "6", "hi": "6"}, {"en": "4", "hi": "4"}]}, {"id": "maths-sets_Q278", "difficulty": "olympiad", "question": {"en": "[JEE Main] Number of ways to choose 3 objects from 10 distinct items is:", "hi": "[JEE Main] 10 भिन्न वस्तुओं में से 3 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "120", "hi": "120"}, {"en": "130", "hi": "130"}, {"en": "720", "hi": "720"}, {"en": "117", "hi": "117"}]}, {"id": "maths-sets_Q279", "difficulty": "olympiad", "question": {"en": "[JEE Adv] If |z − (-2 + -8i)| ≤ 3, maximum value of |z − (10 + 10i)| is:", "hi": "[JEE Adv] यदि |z − (-2 + -8i)| ≤ 3 हो, तो |z − (10 + 10i)| का अधिकतम मान है:"}, "options": [{"en": "24.63", "hi": "24.63"}, {"en": "18.63", "hi": "18.63"}, {"en": "21.63", "hi": "21.63"}, {"en": "27.63", "hi": "27.63"}]}, {"id": "maths-sets_Q280", "difficulty": "olympiad", "question": {"en": "[Olympiad] Find the remainder when 15^645 is divided by prime 19:", "hi": "[ओलंपियाड] 15^645 को अभाज्य 19 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "10", "hi": "10"}, {"en": "9", "hi": "9"}, {"en": "8", "hi": "8"}, {"en": "11", "hi": "11"}]}, {"id": "maths-sets_Q281", "difficulty": "olympiad", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 3 dividing (10^27 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (10^27 − 1) को विभाजित करने वाली 3 की अधिकतम घात है:"}, "options": [{"en": "4", "hi": "4"}, {"en": "7", "hi": "7"}, {"en": "5", "hi": "5"}, {"en": "6", "hi": "6"}]}, {"id": "maths-sets_Q282", "difficulty": "olympiad", "question": {"en": "[JEE Adv] If |z − (-7 + 9i)| ≤ 6, maximum value of |z − (8 + -8i)| is:", "hi": "[JEE Adv] यदि |z − (-7 + 9i)| ≤ 6 हो, तो |z − (8 + -8i)| का अधिकतम मान है:"}, "options": [{"en": "22.67", "hi": "22.67"}, {"en": "28.67", "hi": "28.67"}, {"en": "31.67", "hi": "31.67"}, {"en": "16.67", "hi": "16.67"}]}, {"id": "maths-sets_Q283", "difficulty": "olympiad", "question": {"en": "[Olympiad] Find the remainder when 2^731 is divided by prime 11:", "hi": "[ओलंपियाड] 2^731 को अभाज्य 11 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "2", "hi": "2"}, {"en": "4", "hi": "4"}, {"en": "5", "hi": "5"}, {"en": "3", "hi": "3"}]}, {"id": "maths-sets_Q284", "difficulty": "olympiad", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 3 dividing (7^81 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (7^81 − 1) को विभाजित करने वाली 3 की अधिकतम घात है:"}, "options": [{"en": "6", "hi": "6"}, {"en": "4", "hi": "4"}, {"en": "7", "hi": "7"}, {"en": "5", "hi": "5"}]}, {"id": "maths-sets_Q285", "difficulty": "olympiad", "question": {"en": "[JEE Adv] If |z − (2 + 7i)| ≤ 1, maximum value of |z − (-11 + 0i)| is:", "hi": "[JEE Adv] यदि |z − (2 + 7i)| ≤ 1 हो, तो |z − (-11 + 0i)| का अधिकतम मान है:"}, "options": [{"en": "14.76", "hi": "14.76"}, {"en": "15.76", "hi": "15.76"}, {"en": "18.76", "hi": "18.76"}, {"en": "13.76", "hi": "13.76"}]}, {"id": "maths-sets_Q286", "difficulty": "olympiad", "question": {"en": "[Olympiad] Find the remainder when 7^820 is divided by prime 17:", "hi": "[ओलंपियाड] 7^820 को अभाज्य 17 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "7", "hi": "7"}, {"en": "6", "hi": "6"}, {"en": "5", "hi": "5"}, {"en": "4", "hi": "4"}]}, {"id": "maths-sets_Q287", "difficulty": "olympiad", "question": {"en": "[JEE Adv] If |z − (5 + 0i)| ≤ 1, maximum value of |z − (3 + 3i)| is:", "hi": "[JEE Adv] यदि |z − (5 + 0i)| ≤ 1 हो, तो |z − (3 + 3i)| का अधिकतम मान है:"}, "options": [{"en": "7.61", "hi": "7.61"}, {"en": "2.61", "hi": "2.61"}, {"en": "4.61", "hi": "4.61"}, {"en": "3.61", "hi": "3.61"}]}, {"id": "maths-sets_Q288", "difficulty": "olympiad", "question": {"en": "[Olympiad] Find the remainder when 11^355 is divided by prime 19:", "hi": "[ओलंपियाड] 11^355 को अभाज्य 19 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "13", "hi": "13"}, {"en": "12", "hi": "12"}, {"en": "11", "hi": "11"}, {"en": "14", "hi": "14"}]}, {"id": "maths-sets_Q289", "difficulty": "olympiad", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 5 dividing (11^25 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (11^25 − 1) को विभाजित करने वाली 5 की अधिकतम घात है:"}, "options": [{"en": "5", "hi": "5"}, {"en": "3", "hi": "3"}, {"en": "2", "hi": "2"}, {"en": "4", "hi": "4"}]}, {"id": "maths-sets_Q290", "difficulty": "olympiad", "question": {"en": "[JEE Adv] If |z − (12 + 3i)| ≤ 6, maximum value of |z − (-5 + 10i)| is:", "hi": "[JEE Adv] यदि |z − (12 + 3i)| ≤ 6 हो, तो |z − (-5 + 10i)| का अधिकतम मान है:"}, "options": [{"en": "24.38", "hi": "24.38"}, {"en": "27.38", "hi": "27.38"}, {"en": "18.38", "hi": "18.38"}, {"en": "12.38", "hi": "12.38"}]}, {"id": "maths-sets_Q291", "difficulty": "olympiad", "question": {"en": "[Olympiad] Find the remainder when 10^141 is divided by prime 13:", "hi": "[ओलंपियाड] 10^141 को अभाज्य 13 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "12", "hi": "12"}, {"en": "2", "hi": "2"}, {"en": "1", "hi": "1"}, {"en": "0", "hi": "0"}]}, {"id": "maths-sets_Q292", "difficulty": "olympiad", "question": {"en": "[JEE Main] For parabola y² = 152x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 152x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "152, (38, 0)", "hi": "152, (38, 0)"}, {"en": "76, (38, 0)", "hi": "76, (38, 0)"}, {"en": "152, (0, 38)", "hi": "152, (0, 38)"}, {"en": "38, (152, 0)", "hi": "38, (152, 0)"}]}, {"id": "maths-sets_Q293", "difficulty": "olympiad", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 5 dividing (26^125 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (26^125 − 1) को विभाजित करने वाली 5 की अधिकतम घात है:"}, "options": [{"en": "7", "hi": "7"}, {"en": "4", "hi": "4"}, {"en": "5", "hi": "5"}, {"en": "6", "hi": "6"}]}, {"id": "maths-sets_Q294", "difficulty": "olympiad", "question": {"en": "[JEE Adv] If |z − (10 + -9i)| ≤ 6, maximum value of |z − (-2 + -6i)| is:", "hi": "[JEE Adv] यदि |z − (10 + -9i)| ≤ 6 हो, तो |z − (-2 + -6i)| का अधिकतम मान है:"}, "options": [{"en": "18.37", "hi": "18.37"}, {"en": "21.37", "hi": "21.37"}, {"en": "6.37", "hi": "6.37"}, {"en": "12.37", "hi": "12.37"}]}, {"id": "maths-sets_Q295", "difficulty": "olympiad", "question": {"en": "[Olympiad] Find the remainder when 9^551 is divided by prime 13:", "hi": "[ओलंपियाड] 9^551 को अभाज्य 13 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "6", "hi": "6"}, {"en": "3", "hi": "3"}, {"en": "5", "hi": "5"}, {"en": "4", "hi": "4"}]}, {"id": "maths-sets_Q296", "difficulty": "olympiad", "question": {"en": "[JEE Adv] If |z − (12 + -8i)| ≤ 6, maximum value of |z − (-3 + 3i)| is:", "hi": "[JEE Adv] यदि |z − (12 + -8i)| ≤ 6 हो, तो |z − (-3 + 3i)| का अधिकतम मान है:"}, "options": [{"en": "12.6", "hi": "12.6"}, {"en": "24.6", "hi": "24.6"}, {"en": "18.6", "hi": "18.6"}, {"en": "27.6", "hi": "27.6"}]}, {"id": "maths-sets_Q297", "difficulty": "olympiad", "question": {"en": "[Olympiad] Find the remainder when 11^984 is divided by prime 17:", "hi": "[ओलंपियाड] 11^984 को अभाज्य 17 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "0", "hi": "0"}, {"en": "1", "hi": "1"}, {"en": "2", "hi": "2"}, {"en": "16", "hi": "16"}]}, {"id": "maths-sets_Q298", "difficulty": "olympiad", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 11 dividing (34^14641 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (34^14641 − 1) को विभाजित करने वाली 11 की अधिकतम घात है:"}, "options": [{"en": "7", "hi": "7"}, {"en": "6", "hi": "6"}, {"en": "4", "hi": "4"}, {"en": "5", "hi": "5"}]}, {"id": "maths-sets_Q299", "difficulty": "olympiad", "question": {"en": "[JEE Main] Number of ways to choose 2 objects from 18 distinct items is:", "hi": "[JEE Main] 18 भिन्न वस्तुओं में से 2 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "306", "hi": "306"}, {"en": "153", "hi": "153"}, {"en": "151", "hi": "151"}, {"en": "171", "hi": "171"}]}, {"id": "maths-sets_Q300", "difficulty": "olympiad", "question": {"en": "[JEE Adv] If |z − (-2 + -7i)| ≤ 5, maximum value of |z − (-9 + 7i)| is:", "hi": "[JEE Adv] यदि |z − (-2 + -7i)| ≤ 5 हो, तो |z − (-9 + 7i)| का अधिकतम मान है:"}, "options": [{"en": "20.65", "hi": "20.65"}, {"en": "15.65", "hi": "15.65"}, {"en": "23.65", "hi": "23.65"}, {"en": "10.65", "hi": "10.65"}]}], "answerKeys": {"maths-sets_Q001": {"correctOption": 2, "explanation": {"en": "Max = centre distance + radius = 2.83 + 4 = 6.83.", "hi": "अधिकतम = 2.83 + 4 = 6.83।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 6.83."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 6.83।"]}}, "maths-sets_Q002": {"correctOption": 1, "explanation": {"en": "By Fermat's Little Theorem, 14^18 ≡ 1 (mod 19) ⇒ 14^1169 ≡ 14^17 ≡ 15 (mod 19).", "hi": "फर्मा प्रमेय से 14^1169 ≡ 15 (mod 19)।"}, "steps": {"en": ["Use 14^18 ≡ 1 (mod 19).", "Remainder = 15."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 15।"]}}, "maths-sets_Q003": {"correctOption": 3, "explanation": {"en": "tan(21x)(1 − cos(21x))/x³ → 21·(21²/2) = 4630.5.", "hi": "सीमा मान = 4630.5।"}, "steps": {"en": ["Factor tan(kx)(1−cos(kx)).", "Result = 4630.5."], "hi": ["मानक सीमा लगाएँ।", "उत्तर = 4630.5।"]}}, "maths-sets_Q004": {"correctOption": 2, "explanation": {"en": "Latus rectum = 4a = 40, focus = (10, 0).", "hi": "नाभिलंब = 40, नाभि = (10, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 40, focus = (10, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 40, (10, 0)।"]}}, "maths-sets_Q005": {"correctOption": 0, "explanation": {"en": "v_11(56^121−1) = v_11(55) + v_11(121) = 1 + 2 = 3.", "hi": "LTE से v_11 = 1 + 2 = 3।"}, "steps": {"en": ["Apply LTE for odd prime 11.", "v_p = 1 + 2 = 3."], "hi": ["LTE लगाएँ।", "उत्तर = 3।"]}}, "maths-sets_Q006": {"correctOption": 0, "explanation": {"en": "C(6, 3) = 20.", "hi": "C(6, 3) = 20।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(6,3) = 20."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 20।"]}}, "maths-sets_Q007": {"correctOption": 0, "explanation": {"en": "Max = centre distance + radius = 20.59 + 3 = 23.59.", "hi": "अधिकतम = 20.59 + 3 = 23.59।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 23.59."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 23.59।"]}}, "maths-sets_Q008": {"correctOption": 0, "explanation": {"en": "By Fermat's Little Theorem, 8^12 ≡ 1 (mod 13) ⇒ 8^725 ≡ 8^5 ≡ 8 (mod 13).", "hi": "फर्मा प्रमेय से 8^725 ≡ 8 (mod 13)।"}, "steps": {"en": ["Use 8^12 ≡ 1 (mod 13).", "Remainder = 8."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 8।"]}}, "maths-sets_Q009": {"correctOption": 1, "explanation": {"en": "tan(25x)(1 − cos(25x))/x³ → 25·(25²/2) = 7812.5.", "hi": "सीमा मान = 7812.5।"}, "steps": {"en": ["Factor tan(kx)(1−cos(kx)).", "Result = 7812.5."], "hi": ["मानक सीमा लगाएँ।", "उत्तर = 7812.5।"]}}, "maths-sets_Q010": {"correctOption": 3, "explanation": {"en": "Latus rectum = 4a = 164, focus = (41, 0).", "hi": "नाभिलंब = 164, नाभि = (41, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 164, focus = (41, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 164, (41, 0)।"]}}, "maths-sets_Q011": {"correctOption": 2, "explanation": {"en": "v_3(4^3−1) = v_3(3) + v_3(3) = 1 + 1 = 2.", "hi": "LTE से v_3 = 1 + 1 = 2।"}, "steps": {"en": ["Apply LTE for odd prime 3.", "v_p = 1 + 1 = 2."], "hi": ["LTE लगाएँ।", "उत्तर = 2।"]}}, "maths-sets_Q012": {"correctOption": 2, "explanation": {"en": "C(13, 3) = 286.", "hi": "C(13, 3) = 286।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(13,3) = 286."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 286।"]}}, "maths-sets_Q013": {"correctOption": 1, "explanation": {"en": "Max = centre distance + radius = 24.08 + 1 = 25.08.", "hi": "अधिकतम = 24.08 + 1 = 25.08।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 25.08."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 25.08।"]}}, "maths-sets_Q014": {"correctOption": 3, "explanation": {"en": "By Fermat's Little Theorem, 2^6 ≡ 1 (mod 7) ⇒ 2^64 ≡ 2^4 ≡ 2 (mod 7).", "hi": "फर्मा प्रमेय से 2^64 ≡ 2 (mod 7)।"}, "steps": {"en": ["Use 2^6 ≡ 1 (mod 7).", "Remainder = 2."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 2।"]}}, "maths-sets_Q015": {"correctOption": 0, "explanation": {"en": "tan(4x)(1 − cos(4x))/x³ → 4·(4²/2) = 32.0.", "hi": "सीमा मान = 32.0।"}, "steps": {"en": ["Factor tan(kx)(1−cos(kx)).", "Result = 32.0."], "hi": ["मानक सीमा लगाएँ।", "उत्तर = 32.0।"]}}, "maths-sets_Q016": {"correctOption": 2, "explanation": {"en": "Latus rectum = 4a = 120, focus = (30, 0).", "hi": "नाभिलंब = 120, नाभि = (30, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 120, focus = (30, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 120, (30, 0)।"]}}, "maths-sets_Q017": {"correctOption": 3, "explanation": {"en": "v_5(16^625−1) = v_5(15) + v_5(625) = 1 + 4 = 5.", "hi": "LTE से v_5 = 1 + 4 = 5।"}, "steps": {"en": ["Apply LTE for odd prime 5.", "v_p = 1 + 4 = 5."], "hi": ["LTE लगाएँ।", "उत्तर = 5।"]}}, "maths-sets_Q018": {"correctOption": 0, "explanation": {"en": "C(9, 7) = 36.", "hi": "C(9, 7) = 36।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(9,7) = 36."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 36।"]}}, "maths-sets_Q019": {"correctOption": 1, "explanation": {"en": "Max = centre distance + radius = 7.07 + 5 = 12.07.", "hi": "अधिकतम = 7.07 + 5 = 12.07।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 12.07."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 12.07।"]}}, "maths-sets_Q020": {"correctOption": 3, "explanation": {"en": "By Fermat's Little Theorem, 9^12 ≡ 1 (mod 13) ⇒ 9^206 ≡ 9^2 ≡ 3 (mod 13).", "hi": "फर्मा प्रमेय से 9^206 ≡ 3 (mod 13)।"}, "steps": {"en": ["Use 9^12 ≡ 1 (mod 13).", "Remainder = 3."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 3।"]}}, "maths-sets_Q021": {"correctOption": 1, "explanation": {"en": "tan(16x)(1 − cos(16x))/x³ → 16·(16²/2) = 2048.0.", "hi": "सीमा मान = 2048.0।"}, "steps": {"en": ["Factor tan(kx)(1−cos(kx)).", "Result = 2048.0."], "hi": ["मानक सीमा लगाएँ।", "उत्तर = 2048.0।"]}}, "maths-sets_Q022": {"correctOption": 0, "explanation": {"en": "Latus rectum = 4a = 32, focus = (8, 0).", "hi": "नाभिलंब = 32, नाभि = (8, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 32, focus = (8, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 32, (8, 0)।"]}}, "maths-sets_Q023": {"correctOption": 2, "explanation": {"en": "v_5(11^125−1) = v_5(10) + v_5(125) = 1 + 3 = 4.", "hi": "LTE से v_5 = 1 + 3 = 4।"}, "steps": {"en": ["Apply LTE for odd prime 5.", "v_p = 1 + 3 = 4."], "hi": ["LTE लगाएँ।", "उत्तर = 4।"]}}, "maths-sets_Q024": {"correctOption": 2, "explanation": {"en": "C(15, 2) = 105.", "hi": "C(15, 2) = 105।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(15,2) = 105."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 105।"]}}, "maths-sets_Q025": {"correctOption": 2, "explanation": {"en": "Max = centre distance + radius = 11.18 + 2 = 13.18.", "hi": "अधिकतम = 11.18 + 2 = 13.18।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 13.18."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 13.18।"]}}, "maths-sets_Q026": {"correctOption": 0, "explanation": {"en": "By Fermat's Little Theorem, 8^10 ≡ 1 (mod 11) ⇒ 8^285 ≡ 8^5 ≡ 10 (mod 11).", "hi": "फर्मा प्रमेय से 8^285 ≡ 10 (mod 11)।"}, "steps": {"en": ["Use 8^10 ≡ 1 (mod 11).", "Remainder = 10."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 10।"]}}, "maths-sets_Q027": {"correctOption": 0, "explanation": {"en": "v_5(6^25−1) = v_5(5) + v_5(25) = 1 + 2 = 3.", "hi": "LTE से v_5 = 1 + 2 = 3।"}, "steps": {"en": ["Apply LTE for odd prime 5.", "v_p = 1 + 2 = 3."], "hi": ["LTE लगाएँ।", "उत्तर = 3।"]}}, "maths-sets_Q028": {"correctOption": 2, "explanation": {"en": "C(14, 2) = 91.", "hi": "C(14, 2) = 91।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(14,2) = 91."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 91।"]}}, "maths-sets_Q029": {"correctOption": 1, "explanation": {"en": "Max = centre distance + radius = 6.71 + 1 = 7.71.", "hi": "अधिकतम = 6.71 + 1 = 7.71।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 7.71."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 7.71।"]}}, "maths-sets_Q030": {"correctOption": 0, "explanation": {"en": "By Fermat's Little Theorem, 2^16 ≡ 1 (mod 17) ⇒ 2^942 ≡ 2^14 ≡ 13 (mod 17).", "hi": "फर्मा प्रमेय से 2^942 ≡ 13 (mod 17)।"}, "steps": {"en": ["Use 2^16 ≡ 1 (mod 17).", "Remainder = 13."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 13।"]}}, "maths-sets_Q031": {"correctOption": 2, "explanation": {"en": "tan(7x)(1 − cos(7x))/x³ → 7·(7²/2) = 171.5.", "hi": "सीमा मान = 171.5।"}, "steps": {"en": ["Factor tan(kx)(1−cos(kx)).", "Result = 171.5."], "hi": ["मानक सीमा लगाएँ।", "उत्तर = 171.5।"]}}, "maths-sets_Q032": {"correctOption": 3, "explanation": {"en": "Latus rectum = 4a = 168, focus = (42, 0).", "hi": "नाभिलंब = 168, नाभि = (42, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 168, focus = (42, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 168, (42, 0)।"]}}, "maths-sets_Q033": {"correctOption": 2, "explanation": {"en": "v_11(23^11−1) = v_11(22) + v_11(11) = 1 + 1 = 2.", "hi": "LTE से v_11 = 1 + 1 = 2।"}, "steps": {"en": ["Apply LTE for odd prime 11.", "v_p = 1 + 1 = 2."], "hi": ["LTE लगाएँ।", "उत्तर = 2।"]}}, "maths-sets_Q034": {"correctOption": 1, "explanation": {"en": "C(11, 4) = 330.", "hi": "C(11, 4) = 330।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(11,4) = 330."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 330।"]}}, "maths-sets_Q035": {"correctOption": 1, "explanation": {"en": "Max = centre distance + radius = 17.09 + 5 = 22.09.", "hi": "अधिकतम = 17.09 + 5 = 22.09।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 22.09."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 22.09।"]}}, "maths-sets_Q036": {"correctOption": 1, "explanation": {"en": "By Fermat's Little Theorem, 4^4 ≡ 1 (mod 5) ⇒ 4^74 ≡ 4^2 ≡ 1 (mod 5).", "hi": "फर्मा प्रमेय से 4^74 ≡ 1 (mod 5)।"}, "steps": {"en": ["Use 4^4 ≡ 1 (mod 5).", "Remainder = 1."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 1।"]}}, "maths-sets_Q037": {"correctOption": 2, "explanation": {"en": "tan(9x)(1 − cos(9x))/x³ → 9·(9²/2) = 364.5.", "hi": "सीमा मान = 364.5।"}, "steps": {"en": ["Factor tan(kx)(1−cos(kx)).", "Result = 364.5."], "hi": ["मानक सीमा लगाएँ।", "उत्तर = 364.5।"]}}, "maths-sets_Q038": {"correctOption": 2, "explanation": {"en": "Latus rectum = 4a = 12, focus = (3, 0).", "hi": "नाभिलंब = 12, नाभि = (3, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 12, focus = (3, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 12, (3, 0)।"]}}, "maths-sets_Q039": {"correctOption": 0, "explanation": {"en": "v_11(12^121−1) = v_11(11) + v_11(121) = 1 + 2 = 3.", "hi": "LTE से v_11 = 1 + 2 = 3।"}, "steps": {"en": ["Apply LTE for odd prime 11.", "v_p = 1 + 2 = 3."], "hi": ["LTE लगाएँ।", "उत्तर = 3।"]}}, "maths-sets_Q040": {"correctOption": 2, "explanation": {"en": "C(12, 2) = 66.", "hi": "C(12, 2) = 66।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(12,2) = 66."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 66।"]}}, "maths-sets_Q041": {"correctOption": 0, "explanation": {"en": "Max = centre distance + radius = 21.1 + 5 = 26.1.", "hi": "अधिकतम = 21.1 + 5 = 26.1।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 26.1."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 26.1।"]}}, "maths-sets_Q042": {"correctOption": 2, "explanation": {"en": "By Fermat's Little Theorem, 5^6 ≡ 1 (mod 7) ⇒ 5^31 ≡ 5^1 ≡ 5 (mod 7).", "hi": "फर्मा प्रमेय से 5^31 ≡ 5 (mod 7)।"}, "steps": {"en": ["Use 5^6 ≡ 1 (mod 7).", "Remainder = 5."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 5।"]}}, "maths-sets_Q043": {"correctOption": 3, "explanation": {"en": "Latus rectum = 4a = 172, focus = (43, 0).", "hi": "नाभिलंब = 172, नाभि = (43, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 172, focus = (43, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 172, (43, 0)।"]}}, "maths-sets_Q044": {"correctOption": 0, "explanation": {"en": "v_7(22^49−1) = v_7(21) + v_7(49) = 1 + 2 = 3.", "hi": "LTE से v_7 = 1 + 2 = 3।"}, "steps": {"en": ["Apply LTE for odd prime 7.", "v_p = 1 + 2 = 3."], "hi": ["LTE लगाएँ।", "उत्तर = 3।"]}}, "maths-sets_Q045": {"correctOption": 0, "explanation": {"en": "C(9, 6) = 84.", "hi": "C(9, 6) = 84।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(9,6) = 84."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 84।"]}}, "maths-sets_Q046": {"correctOption": 3, "explanation": {"en": "Max = centre distance + radius = 11.05 + 6 = 17.05.", "hi": "अधिकतम = 11.05 + 6 = 17.05।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 17.05."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 17.05।"]}}, "maths-sets_Q047": {"correctOption": 1, "explanation": {"en": "By Fermat's Little Theorem, 7^10 ≡ 1 (mod 11) ⇒ 7^807 ≡ 7^7 ≡ 6 (mod 11).", "hi": "फर्मा प्रमेय से 7^807 ≡ 6 (mod 11)।"}, "steps": {"en": ["Use 7^10 ≡ 1 (mod 11).", "Remainder = 6."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 6।"]}}, "maths-sets_Q048": {"correctOption": 0, "explanation": {"en": "tan(8x)(1 − cos(8x))/x³ → 8·(8²/2) = 256.0.", "hi": "सीमा मान = 256.0।"}, "steps": {"en": ["Factor tan(kx)(1−cos(kx)).", "Result = 256.0."], "hi": ["मानक सीमा लगाएँ।", "उत्तर = 256.0।"]}}, "maths-sets_Q049": {"correctOption": 3, "explanation": {"en": "Latus rectum = 4a = 88, focus = (22, 0).", "hi": "नाभिलंब = 88, नाभि = (22, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 88, focus = (22, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 88, (22, 0)।"]}}, "maths-sets_Q050": {"correctOption": 3, "explanation": {"en": "v_5(21^5−1) = v_5(20) + v_5(5) = 1 + 1 = 2.", "hi": "LTE से v_5 = 1 + 1 = 2।"}, "steps": {"en": ["Apply LTE for odd prime 5.", "v_p = 1 + 1 = 2."], "hi": ["LTE लगाएँ।", "उत्तर = 2।"]}}, "maths-sets_Q051": {"correctOption": 2, "explanation": {"en": "C(14, 7) = 3432.", "hi": "C(14, 7) = 3432।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(14,7) = 3432."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 3432।"]}}, "maths-sets_Q052": {"correctOption": 1, "explanation": {"en": "Max = centre distance + radius = 13.93 + 4 = 17.93.", "hi": "अधिकतम = 13.93 + 4 = 17.93।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 17.93."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 17.93।"]}}, "maths-sets_Q053": {"correctOption": 1, "explanation": {"en": "By Fermat's Little Theorem, 8^10 ≡ 1 (mod 11) ⇒ 8^477 ≡ 8^7 ≡ 2 (mod 11).", "hi": "फर्मा प्रमेय से 8^477 ≡ 2 (mod 11)।"}, "steps": {"en": ["Use 8^10 ≡ 1 (mod 11).", "Remainder = 2."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 2।"]}}, "maths-sets_Q054": {"correctOption": 1, "explanation": {"en": "tan(14x)(1 − cos(14x))/x³ → 14·(14²/2) = 1372.0.", "hi": "सीमा मान = 1372.0।"}, "steps": {"en": ["Factor tan(kx)(1−cos(kx)).", "Result = 1372.0."], "hi": ["मानक सीमा लगाएँ।", "उत्तर = 1372.0।"]}}, "maths-sets_Q055": {"correctOption": 0, "explanation": {"en": "Latus rectum = 4a = 96, focus = (24, 0).", "hi": "नाभिलंब = 96, नाभि = (24, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 96, focus = (24, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 96, (24, 0)।"]}}, "maths-sets_Q056": {"correctOption": 1, "explanation": {"en": "v_11(56^1331−1) = v_11(55) + v_11(1331) = 1 + 3 = 4.", "hi": "LTE से v_11 = 1 + 3 = 4।"}, "steps": {"en": ["Apply LTE for odd prime 11.", "v_p = 1 + 3 = 4."], "hi": ["LTE लगाएँ।", "उत्तर = 4।"]}}, "maths-sets_Q057": {"correctOption": 1, "explanation": {"en": "C(14, 3) = 364.", "hi": "C(14, 3) = 364।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(14,3) = 364."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 364।"]}}, "maths-sets_Q058": {"correctOption": 0, "explanation": {"en": "Max = centre distance + radius = 14.87 + 4 = 18.87.", "hi": "अधिकतम = 14.87 + 4 = 18.87।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 18.87."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 18.87।"]}}, "maths-sets_Q059": {"correctOption": 0, "explanation": {"en": "By Fermat's Little Theorem, 4^12 ≡ 1 (mod 13) ⇒ 4^877 ≡ 4^1 ≡ 4 (mod 13).", "hi": "फर्मा प्रमेय से 4^877 ≡ 4 (mod 13)।"}, "steps": {"en": ["Use 4^12 ≡ 1 (mod 13).", "Remainder = 4."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 4।"]}}, "maths-sets_Q060": {"correctOption": 1, "explanation": {"en": "tan(6x)(1 − cos(6x))/x³ → 6·(6²/2) = 108.0.", "hi": "सीमा मान = 108.0।"}, "steps": {"en": ["Factor tan(kx)(1−cos(kx)).", "Result = 108.0."], "hi": ["मानक सीमा लगाएँ।", "उत्तर = 108.0।"]}}, "maths-sets_Q061": {"correctOption": 2, "explanation": {"en": "v_7(15^7−1) = v_7(14) + v_7(7) = 1 + 1 = 2.", "hi": "LTE से v_7 = 1 + 1 = 2।"}, "steps": {"en": ["Apply LTE for odd prime 7.", "v_p = 1 + 1 = 2."], "hi": ["LTE लगाएँ।", "उत्तर = 2।"]}}, "maths-sets_Q062": {"correctOption": 3, "explanation": {"en": "C(17, 6) = 12376.", "hi": "C(17, 6) = 12376।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(17,6) = 12376."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 12376।"]}}, "maths-sets_Q063": {"correctOption": 2, "explanation": {"en": "Max = centre distance + radius = 24.0 + 6 = 30.0.", "hi": "अधिकतम = 24.0 + 6 = 30.0।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 30.0."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 30.0।"]}}, "maths-sets_Q064": {"correctOption": 2, "explanation": {"en": "By Fermat's Little Theorem, 2^4 ≡ 1 (mod 5) ⇒ 2^193 ≡ 2^1 ≡ 2 (mod 5).", "hi": "फर्मा प्रमेय से 2^193 ≡ 2 (mod 5)।"}, "steps": {"en": ["Use 2^4 ≡ 1 (mod 5).", "Remainder = 2."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 2।"]}}, "maths-sets_Q065": {"correctOption": 1, "explanation": {"en": "v_5(26^5−1) = v_5(25) + v_5(5) = 2 + 1 = 3.", "hi": "LTE से v_5 = 2 + 1 = 3।"}, "steps": {"en": ["Apply LTE for odd prime 5.", "v_p = 2 + 1 = 3."], "hi": ["LTE लगाएँ।", "उत्तर = 3।"]}}, "maths-sets_Q066": {"correctOption": 1, "explanation": {"en": "C(6, 5) = 6.", "hi": "C(6, 5) = 6।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(6,5) = 6."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 6।"]}}, "maths-sets_Q067": {"correctOption": 2, "explanation": {"en": "Max = centre distance + radius = 17.46 + 4 = 21.46.", "hi": "अधिकतम = 17.46 + 4 = 21.46।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 21.46."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 21.46।"]}}, "maths-sets_Q068": {"correctOption": 0, "explanation": {"en": "By Fermat's Little Theorem, 4^4 ≡ 1 (mod 5) ⇒ 4^215 ≡ 4^3 ≡ 4 (mod 5).", "hi": "फर्मा प्रमेय से 4^215 ≡ 4 (mod 5)।"}, "steps": {"en": ["Use 4^4 ≡ 1 (mod 5).", "Remainder = 4."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 4।"]}}, "maths-sets_Q069": {"correctOption": 0, "explanation": {"en": "Latus rectum = 4a = 148, focus = (37, 0).", "hi": "नाभिलंब = 148, नाभि = (37, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 148, focus = (37, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 148, (37, 0)।"]}}, "maths-sets_Q070": {"correctOption": 3, "explanation": {"en": "v_5(21^25−1) = v_5(20) + v_5(25) = 1 + 2 = 3.", "hi": "LTE से v_5 = 1 + 2 = 3।"}, "steps": {"en": ["Apply LTE for odd prime 5.", "v_p = 1 + 2 = 3."], "hi": ["LTE लगाएँ।", "उत्तर = 3।"]}}, "maths-sets_Q071": {"correctOption": 1, "explanation": {"en": "Max = centre distance + radius = 6.0 + 5 = 11.0.", "hi": "अधिकतम = 6.0 + 5 = 11.0।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 11.0."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 11.0।"]}}, "maths-sets_Q072": {"correctOption": 3, "explanation": {"en": "By Fermat's Little Theorem, 4^4 ≡ 1 (mod 5) ⇒ 4^285 ≡ 4^1 ≡ 4 (mod 5).", "hi": "फर्मा प्रमेय से 4^285 ≡ 4 (mod 5)।"}, "steps": {"en": ["Use 4^4 ≡ 1 (mod 5).", "Remainder = 4."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 4।"]}}, "maths-sets_Q073": {"correctOption": 1, "explanation": {"en": "Latus rectum = 4a = 60, focus = (15, 0).", "hi": "नाभिलंब = 60, नाभि = (15, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 60, focus = (15, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 60, (15, 0)।"]}}, "maths-sets_Q074": {"correctOption": 2, "explanation": {"en": "v_7(22^7−1) = v_7(21) + v_7(7) = 1 + 1 = 2.", "hi": "LTE से v_7 = 1 + 1 = 2।"}, "steps": {"en": ["Apply LTE for odd prime 7.", "v_p = 1 + 1 = 2."], "hi": ["LTE लगाएँ।", "उत्तर = 2।"]}}, "maths-sets_Q075": {"correctOption": 2, "explanation": {"en": "C(6, 2) = 15.", "hi": "C(6, 2) = 15।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(6,2) = 15."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 15।"]}}, "maths-sets_Q076": {"correctOption": 2, "explanation": {"en": "Max = centre distance + radius = 21.26 + 6 = 27.26.", "hi": "अधिकतम = 21.26 + 6 = 27.26।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 27.26."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 27.26।"]}}, "maths-sets_Q077": {"correctOption": 0, "explanation": {"en": "By Fermat's Little Theorem, 3^12 ≡ 1 (mod 13) ⇒ 3^411 ≡ 3^3 ≡ 1 (mod 13).", "hi": "फर्मा प्रमेय से 3^411 ≡ 1 (mod 13)।"}, "steps": {"en": ["Use 3^12 ≡ 1 (mod 13).", "Remainder = 1."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 1।"]}}, "maths-sets_Q078": {"correctOption": 2, "explanation": {"en": "C(8, 2) = 28.", "hi": "C(8, 2) = 28।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(8,2) = 28."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 28।"]}}, "maths-sets_Q079": {"correctOption": 1, "explanation": {"en": "Max = centre distance + radius = 21.21 + 1 = 22.21.", "hi": "अधिकतम = 21.21 + 1 = 22.21।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 22.21."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 22.21।"]}}, "maths-sets_Q080": {"correctOption": 0, "explanation": {"en": "By Fermat's Little Theorem, 4^12 ≡ 1 (mod 13) ⇒ 4^476 ≡ 4^8 ≡ 3 (mod 13).", "hi": "फर्मा प्रमेय से 4^476 ≡ 3 (mod 13)।"}, "steps": {"en": ["Use 4^12 ≡ 1 (mod 13).", "Remainder = 3."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 3।"]}}, "maths-sets_Q081": {"correctOption": 0, "explanation": {"en": "v_3(16^81−1) = v_3(15) + v_3(81) = 1 + 4 = 5.", "hi": "LTE से v_3 = 1 + 4 = 5।"}, "steps": {"en": ["Apply LTE for odd prime 3.", "v_p = 1 + 4 = 5."], "hi": ["LTE लगाएँ।", "उत्तर = 5।"]}}, "maths-sets_Q082": {"correctOption": 1, "explanation": {"en": "C(9, 2) = 36.", "hi": "C(9, 2) = 36।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(9,2) = 36."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 36।"]}}, "maths-sets_Q083": {"correctOption": 2, "explanation": {"en": "Max = centre distance + radius = 22.2 + 5 = 27.2.", "hi": "अधिकतम = 22.2 + 5 = 27.2।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 27.2."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 27.2।"]}}, "maths-sets_Q084": {"correctOption": 1, "explanation": {"en": "By Fermat's Little Theorem, 8^16 ≡ 1 (mod 17) ⇒ 8^1095 ≡ 8^7 ≡ 15 (mod 17).", "hi": "फर्मा प्रमेय से 8^1095 ≡ 15 (mod 17)।"}, "steps": {"en": ["Use 8^16 ≡ 1 (mod 17).", "Remainder = 15."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 15।"]}}, "maths-sets_Q085": {"correctOption": 3, "explanation": {"en": "tan(5x)(1 − cos(5x))/x³ → 5·(5²/2) = 62.5.", "hi": "सीमा मान = 62.5।"}, "steps": {"en": ["Factor tan(kx)(1−cos(kx)).", "Result = 62.5."], "hi": ["मानक सीमा लगाएँ।", "उत्तर = 62.5।"]}}, "maths-sets_Q086": {"correctOption": 2, "explanation": {"en": "v_5(11^5−1) = v_5(10) + v_5(5) = 1 + 1 = 2.", "hi": "LTE से v_5 = 1 + 1 = 2।"}, "steps": {"en": ["Apply LTE for odd prime 5.", "v_p = 1 + 1 = 2."], "hi": ["LTE लगाएँ।", "उत्तर = 2।"]}}, "maths-sets_Q087": {"correctOption": 0, "explanation": {"en": "C(7, 4) = 35.", "hi": "C(7, 4) = 35।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(7,4) = 35."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 35।"]}}, "maths-sets_Q088": {"correctOption": 0, "explanation": {"en": "Max = centre distance + radius = 24.41 + 1 = 25.41.", "hi": "अधिकतम = 24.41 + 1 = 25.41।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 25.41."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 25.41।"]}}, "maths-sets_Q089": {"correctOption": 2, "explanation": {"en": "By Fermat's Little Theorem, 8^12 ≡ 1 (mod 13) ⇒ 8^877 ≡ 8^1 ≡ 8 (mod 13).", "hi": "फर्मा प्रमेय से 8^877 ≡ 8 (mod 13)।"}, "steps": {"en": ["Use 8^12 ≡ 1 (mod 13).", "Remainder = 8."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 8।"]}}, "maths-sets_Q090": {"correctOption": 1, "explanation": {"en": "Latus rectum = 4a = 56, focus = (14, 0).", "hi": "नाभिलंब = 56, नाभि = (14, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 56, focus = (14, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 56, (14, 0)।"]}}, "maths-sets_Q091": {"correctOption": 0, "explanation": {"en": "C(16, 6) = 8008.", "hi": "C(16, 6) = 8008।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(16,6) = 8008."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 8008।"]}}, "maths-sets_Q092": {"correctOption": 3, "explanation": {"en": "Max = centre distance + radius = 2.24 + 4 = 6.24.", "hi": "अधिकतम = 2.24 + 4 = 6.24।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 6.24."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 6.24।"]}}, "maths-sets_Q093": {"correctOption": 2, "explanation": {"en": "By Fermat's Little Theorem, 3^6 ≡ 1 (mod 7) ⇒ 3^218 ≡ 3^2 ≡ 2 (mod 7).", "hi": "फर्मा प्रमेय से 3^218 ≡ 2 (mod 7)।"}, "steps": {"en": ["Use 3^6 ≡ 1 (mod 7).", "Remainder = 2."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 2।"]}}, "maths-sets_Q094": {"correctOption": 3, "explanation": {"en": "Latus rectum = 4a = 80, focus = (20, 0).", "hi": "नाभिलंब = 80, नाभि = (20, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 80, focus = (20, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 80, (20, 0)।"]}}, "maths-sets_Q095": {"correctOption": 0, "explanation": {"en": "v_3(10^9−1) = v_3(9) + v_3(9) = 2 + 2 = 4.", "hi": "LTE से v_3 = 2 + 2 = 4।"}, "steps": {"en": ["Apply LTE for odd prime 3.", "v_p = 2 + 2 = 4."], "hi": ["LTE लगाएँ।", "उत्तर = 4।"]}}, "maths-sets_Q096": {"correctOption": 1, "explanation": {"en": "C(6, 4) = 15.", "hi": "C(6, 4) = 15।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(6,4) = 15."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 15।"]}}, "maths-sets_Q097": {"correctOption": 2, "explanation": {"en": "Max = centre distance + radius = 8.94 + 6 = 14.94.", "hi": "अधिकतम = 8.94 + 6 = 14.94।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 14.94."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 14.94।"]}}, "maths-sets_Q098": {"correctOption": 2, "explanation": {"en": "By Fermat's Little Theorem, 2^10 ≡ 1 (mod 11) ⇒ 2^241 ≡ 2^1 ≡ 2 (mod 11).", "hi": "फर्मा प्रमेय से 2^241 ≡ 2 (mod 11)।"}, "steps": {"en": ["Use 2^10 ≡ 1 (mod 11).", "Remainder = 2."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 2।"]}}, "maths-sets_Q099": {"correctOption": 1, "explanation": {"en": "Latus rectum = 4a = 112, focus = (28, 0).", "hi": "नाभिलंब = 112, नाभि = (28, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 112, focus = (28, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 112, (28, 0)।"]}}, "maths-sets_Q100": {"correctOption": 2, "explanation": {"en": "v_7(15^49−1) = v_7(14) + v_7(49) = 1 + 2 = 3.", "hi": "LTE से v_7 = 1 + 2 = 3।"}, "steps": {"en": ["Apply LTE for odd prime 7.", "v_p = 1 + 2 = 3."], "hi": ["LTE लगाएँ।", "उत्तर = 3।"]}}, "maths-sets_Q101": {"correctOption": 2, "explanation": {"en": "Max = centre distance + radius = 3.0 + 5 = 8.0.", "hi": "अधिकतम = 3.0 + 5 = 8.0।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 8.0."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 8.0।"]}}, "maths-sets_Q102": {"correctOption": 1, "explanation": {"en": "By Fermat's Little Theorem, 4^4 ≡ 1 (mod 5) ⇒ 4^287 ≡ 4^3 ≡ 4 (mod 5).", "hi": "फर्मा प्रमेय से 4^287 ≡ 4 (mod 5)।"}, "steps": {"en": ["Use 4^4 ≡ 1 (mod 5).", "Remainder = 4."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 4।"]}}, "maths-sets_Q103": {"correctOption": 1, "explanation": {"en": "tan(17x)(1 − cos(17x))/x³ → 17·(17²/2) = 2456.5.", "hi": "सीमा मान = 2456.5।"}, "steps": {"en": ["Factor tan(kx)(1−cos(kx)).", "Result = 2456.5."], "hi": ["मानक सीमा लगाएँ।", "उत्तर = 2456.5।"]}}, "maths-sets_Q104": {"correctOption": 0, "explanation": {"en": "C(17, 3) = 680.", "hi": "C(17, 3) = 680।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(17,3) = 680."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 680।"]}}, "maths-sets_Q105": {"correctOption": 3, "explanation": {"en": "Max = centre distance + radius = 25.55 + 3 = 28.55.", "hi": "अधिकतम = 25.55 + 3 = 28.55।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 28.55."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 28.55।"]}}, "maths-sets_Q106": {"correctOption": 2, "explanation": {"en": "By Fermat's Little Theorem, 3^6 ≡ 1 (mod 7) ⇒ 3^268 ≡ 3^4 ≡ 4 (mod 7).", "hi": "फर्मा प्रमेय से 3^268 ≡ 4 (mod 7)।"}, "steps": {"en": ["Use 3^6 ≡ 1 (mod 7).", "Remainder = 4."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 4।"]}}, "maths-sets_Q107": {"correctOption": 0, "explanation": {"en": "Latus rectum = 4a = 20, focus = (5, 0).", "hi": "नाभिलंब = 20, नाभि = (5, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 20, focus = (5, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 20, (5, 0)।"]}}, "maths-sets_Q108": {"correctOption": 1, "explanation": {"en": "v_5(21^625−1) = v_5(20) + v_5(625) = 1 + 4 = 5.", "hi": "LTE से v_5 = 1 + 4 = 5।"}, "steps": {"en": ["Apply LTE for odd prime 5.", "v_p = 1 + 4 = 5."], "hi": ["LTE लगाएँ।", "उत्तर = 5।"]}}, "maths-sets_Q109": {"correctOption": 2, "explanation": {"en": "C(17, 4) = 2380.", "hi": "C(17, 4) = 2380।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(17,4) = 2380."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 2380।"]}}, "maths-sets_Q110": {"correctOption": 1, "explanation": {"en": "Max = centre distance + radius = 8.06 + 3 = 11.06.", "hi": "अधिकतम = 8.06 + 3 = 11.06।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 11.06."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 11.06।"]}}, "maths-sets_Q111": {"correctOption": 2, "explanation": {"en": "By Fermat's Little Theorem, 13^16 ≡ 1 (mod 17) ⇒ 13^423 ≡ 13^7 ≡ 4 (mod 17).", "hi": "फर्मा प्रमेय से 13^423 ≡ 4 (mod 17)।"}, "steps": {"en": ["Use 13^16 ≡ 1 (mod 17).", "Remainder = 4."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 4।"]}}, "maths-sets_Q112": {"correctOption": 0, "explanation": {"en": "tan(15x)(1 − cos(15x))/x³ → 15·(15²/2) = 1687.5.", "hi": "सीमा मान = 1687.5।"}, "steps": {"en": ["Factor tan(kx)(1−cos(kx)).", "Result = 1687.5."], "hi": ["मानक सीमा लगाएँ।", "उत्तर = 1687.5।"]}}, "maths-sets_Q113": {"correctOption": 3, "explanation": {"en": "v_3(13^27−1) = v_3(12) + v_3(27) = 1 + 3 = 4.", "hi": "LTE से v_3 = 1 + 3 = 4।"}, "steps": {"en": ["Apply LTE for odd prime 3.", "v_p = 1 + 3 = 4."], "hi": ["LTE लगाएँ।", "उत्तर = 4।"]}}, "maths-sets_Q114": {"correctOption": 3, "explanation": {"en": "C(18, 5) = 8568.", "hi": "C(18, 5) = 8568।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(18,5) = 8568."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 8568।"]}}, "maths-sets_Q115": {"correctOption": 0, "explanation": {"en": "Max = centre distance + radius = 10.3 + 5 = 15.3.", "hi": "अधिकतम = 10.3 + 5 = 15.3।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 15.3."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 15.3।"]}}, "maths-sets_Q116": {"correctOption": 3, "explanation": {"en": "By Fermat's Little Theorem, 4^6 ≡ 1 (mod 7) ⇒ 4^283 ≡ 4^1 ≡ 4 (mod 7).", "hi": "फर्मा प्रमेय से 4^283 ≡ 4 (mod 7)।"}, "steps": {"en": ["Use 4^6 ≡ 1 (mod 7).", "Remainder = 4."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 4।"]}}, "maths-sets_Q117": {"correctOption": 2, "explanation": {"en": "Latus rectum = 4a = 72, focus = (18, 0).", "hi": "नाभिलंब = 72, नाभि = (18, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 72, focus = (18, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 72, (18, 0)।"]}}, "maths-sets_Q118": {"correctOption": 3, "explanation": {"en": "v_3(16^3−1) = v_3(15) + v_3(3) = 1 + 1 = 2.", "hi": "LTE से v_3 = 1 + 1 = 2।"}, "steps": {"en": ["Apply LTE for odd prime 3.", "v_p = 1 + 1 = 2."], "hi": ["LTE लगाएँ।", "उत्तर = 2।"]}}, "maths-sets_Q119": {"correctOption": 3, "explanation": {"en": "C(13, 4) = 715.", "hi": "C(13, 4) = 715।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(13,4) = 715."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 715।"]}}, "maths-sets_Q120": {"correctOption": 0, "explanation": {"en": "Max = centre distance + radius = 11.66 + 4 = 15.66.", "hi": "अधिकतम = 11.66 + 4 = 15.66।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 15.66."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 15.66।"]}}, "maths-sets_Q121": {"correctOption": 3, "explanation": {"en": "By Fermat's Little Theorem, 8^18 ≡ 1 (mod 19) ⇒ 8^1455 ≡ 8^15 ≡ 18 (mod 19).", "hi": "फर्मा प्रमेय से 8^1455 ≡ 18 (mod 19)।"}, "steps": {"en": ["Use 8^18 ≡ 1 (mod 19).", "Remainder = 18."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 18।"]}}, "maths-sets_Q122": {"correctOption": 0, "explanation": {"en": "tan(3x)(1 − cos(3x))/x³ → 3·(3²/2) = 13.5.", "hi": "सीमा मान = 13.5।"}, "steps": {"en": ["Factor tan(kx)(1−cos(kx)).", "Result = 13.5."], "hi": ["मानक सीमा लगाएँ।", "उत्तर = 13.5।"]}}, "maths-sets_Q123": {"correctOption": 3, "explanation": {"en": "C(13, 7) = 1716.", "hi": "C(13, 7) = 1716।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(13,7) = 1716."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 1716।"]}}, "maths-sets_Q124": {"correctOption": 0, "explanation": {"en": "Max = centre distance + radius = 9.43 + 1 = 10.43.", "hi": "अधिकतम = 9.43 + 1 = 10.43।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 10.43."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 10.43।"]}}, "maths-sets_Q125": {"correctOption": 1, "explanation": {"en": "By Fermat's Little Theorem, 15^18 ≡ 1 (mod 19) ⇒ 15^721 ≡ 15^1 ≡ 15 (mod 19).", "hi": "फर्मा प्रमेय से 15^721 ≡ 15 (mod 19)।"}, "steps": {"en": ["Use 15^18 ≡ 1 (mod 19).", "Remainder = 15."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 15।"]}}, "maths-sets_Q126": {"correctOption": 1, "explanation": {"en": "Latus rectum = 4a = 24, focus = (6, 0).", "hi": "नाभिलंब = 24, नाभि = (6, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 24, focus = (6, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 24, (6, 0)।"]}}, "maths-sets_Q127": {"correctOption": 1, "explanation": {"en": "C(8, 5) = 56.", "hi": "C(8, 5) = 56।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(8,5) = 56."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 56।"]}}, "maths-sets_Q128": {"correctOption": 2, "explanation": {"en": "Max = centre distance + radius = 6.71 + 3 = 9.71.", "hi": "अधिकतम = 6.71 + 3 = 9.71।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 9.71."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 9.71।"]}}, "maths-sets_Q129": {"correctOption": 0, "explanation": {"en": "By Fermat's Little Theorem, 10^10 ≡ 1 (mod 11) ⇒ 10^499 ≡ 10^9 ≡ 10 (mod 11).", "hi": "फर्मा प्रमेय से 10^499 ≡ 10 (mod 11)।"}, "steps": {"en": ["Use 10^10 ≡ 1 (mod 11).", "Remainder = 10."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 10।"]}}, "maths-sets_Q130": {"correctOption": 0, "explanation": {"en": "tan(24x)(1 − cos(24x))/x³ → 24·(24²/2) = 6912.0.", "hi": "सीमा मान = 6912.0।"}, "steps": {"en": ["Factor tan(kx)(1−cos(kx)).", "Result = 6912.0."], "hi": ["मानक सीमा लगाएँ।", "उत्तर = 6912.0।"]}}, "maths-sets_Q131": {"correctOption": 1, "explanation": {"en": "Latus rectum = 4a = 48, focus = (12, 0).", "hi": "नाभिलंब = 48, नाभि = (12, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 48, focus = (12, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 48, (12, 0)।"]}}, "maths-sets_Q132": {"correctOption": 0, "explanation": {"en": "Max = centre distance + radius = 18.44 + 6 = 24.44.", "hi": "अधिकतम = 18.44 + 6 = 24.44।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 24.44."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 24.44।"]}}, "maths-sets_Q133": {"correctOption": 3, "explanation": {"en": "By Fermat's Little Theorem, 4^6 ≡ 1 (mod 7) ⇒ 4^291 ≡ 4^3 ≡ 1 (mod 7).", "hi": "फर्मा प्रमेय से 4^291 ≡ 1 (mod 7)।"}, "steps": {"en": ["Use 4^6 ≡ 1 (mod 7).", "Remainder = 1."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 1।"]}}, "maths-sets_Q134": {"correctOption": 1, "explanation": {"en": "tan(22x)(1 − cos(22x))/x³ → 22·(22²/2) = 5324.0.", "hi": "सीमा मान = 5324.0।"}, "steps": {"en": ["Factor tan(kx)(1−cos(kx)).", "Result = 5324.0."], "hi": ["मानक सीमा लगाएँ।", "उत्तर = 5324.0।"]}}, "maths-sets_Q135": {"correctOption": 2, "explanation": {"en": "Latus rectum = 4a = 16, focus = (4, 0).", "hi": "नाभिलंब = 16, नाभि = (4, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 16, focus = (4, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 16, (4, 0)।"]}}, "maths-sets_Q136": {"correctOption": 2, "explanation": {"en": "v_3(4^81−1) = v_3(3) + v_3(81) = 1 + 4 = 5.", "hi": "LTE से v_3 = 1 + 4 = 5।"}, "steps": {"en": ["Apply LTE for odd prime 3.", "v_p = 1 + 4 = 5."], "hi": ["LTE लगाएँ।", "उत्तर = 5।"]}}, "maths-sets_Q137": {"correctOption": 3, "explanation": {"en": "C(12, 5) = 792.", "hi": "C(12, 5) = 792।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(12,5) = 792."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 792।"]}}, "maths-sets_Q138": {"correctOption": 0, "explanation": {"en": "Max = centre distance + radius = 18.6 + 3 = 21.6.", "hi": "अधिकतम = 18.6 + 3 = 21.6।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 21.6."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 21.6।"]}}, "maths-sets_Q139": {"correctOption": 1, "explanation": {"en": "By Fermat's Little Theorem, 18^18 ≡ 1 (mod 19) ⇒ 18^768 ≡ 18^12 ≡ 1 (mod 19).", "hi": "फर्मा प्रमेय से 18^768 ≡ 1 (mod 19)।"}, "steps": {"en": ["Use 18^18 ≡ 1 (mod 19).", "Remainder = 1."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 1।"]}}, "maths-sets_Q140": {"correctOption": 2, "explanation": {"en": "tan(20x)(1 − cos(20x))/x³ → 20·(20²/2) = 4000.0.", "hi": "सीमा मान = 4000.0।"}, "steps": {"en": ["Factor tan(kx)(1−cos(kx)).", "Result = 4000.0."], "hi": ["मानक सीमा लगाएँ।", "उत्तर = 4000.0।"]}}, "maths-sets_Q141": {"correctOption": 2, "explanation": {"en": "Latus rectum = 4a = 76, focus = (19, 0).", "hi": "नाभिलंब = 76, नाभि = (19, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 76, focus = (19, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 76, (19, 0)।"]}}, "maths-sets_Q142": {"correctOption": 3, "explanation": {"en": "v_3(4^9−1) = v_3(3) + v_3(9) = 1 + 2 = 3.", "hi": "LTE से v_3 = 1 + 2 = 3।"}, "steps": {"en": ["Apply LTE for odd prime 3.", "v_p = 1 + 2 = 3."], "hi": ["LTE लगाएँ।", "उत्तर = 3।"]}}, "maths-sets_Q143": {"correctOption": 2, "explanation": {"en": "C(9, 3) = 84.", "hi": "C(9, 3) = 84।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(9,3) = 84."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 84।"]}}, "maths-sets_Q144": {"correctOption": 0, "explanation": {"en": "Max = centre distance + radius = 2.24 + 5 = 7.24.", "hi": "अधिकतम = 2.24 + 5 = 7.24।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 7.24."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 7.24।"]}}, "maths-sets_Q145": {"correctOption": 0, "explanation": {"en": "By Fermat's Little Theorem, 12^16 ≡ 1 (mod 17) ⇒ 12^466 ≡ 12^2 ≡ 8 (mod 17).", "hi": "फर्मा प्रमेय से 12^466 ≡ 8 (mod 17)।"}, "steps": {"en": ["Use 12^16 ≡ 1 (mod 17).", "Remainder = 8."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 8।"]}}, "maths-sets_Q146": {"correctOption": 1, "explanation": {"en": "C(7, 2) = 21.", "hi": "C(7, 2) = 21।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(7,2) = 21."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 21।"]}}, "maths-sets_Q147": {"correctOption": 0, "explanation": {"en": "Max = centre distance + radius = 12.37 + 4 = 16.37.", "hi": "अधिकतम = 12.37 + 4 = 16.37।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 16.37."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 16.37।"]}}, "maths-sets_Q148": {"correctOption": 1, "explanation": {"en": "By Fermat's Little Theorem, 3^16 ≡ 1 (mod 17) ⇒ 3^938 ≡ 3^10 ≡ 8 (mod 17).", "hi": "फर्मा प्रमेय से 3^938 ≡ 8 (mod 17)।"}, "steps": {"en": ["Use 3^16 ≡ 1 (mod 17).", "Remainder = 8."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 8।"]}}, "maths-sets_Q149": {"correctOption": 1, "explanation": {"en": "Latus rectum = 4a = 104, focus = (26, 0).", "hi": "नाभिलंब = 104, नाभि = (26, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 104, focus = (26, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 104, (26, 0)।"]}}, "maths-sets_Q150": {"correctOption": 2, "explanation": {"en": "Max = centre distance + radius = 22.2 + 2 = 24.2.", "hi": "अधिकतम = 22.2 + 2 = 24.2।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 24.2."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 24.2।"]}}, "maths-sets_Q151": {"correctOption": 1, "explanation": {"en": "By Fermat's Little Theorem, 6^10 ≡ 1 (mod 11) ⇒ 6^499 ≡ 6^9 ≡ 2 (mod 11).", "hi": "फर्मा प्रमेय से 6^499 ≡ 2 (mod 11)।"}, "steps": {"en": ["Use 6^10 ≡ 1 (mod 11).", "Remainder = 2."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 2।"]}}, "maths-sets_Q152": {"correctOption": 3, "explanation": {"en": "tan(18x)(1 − cos(18x))/x³ → 18·(18²/2) = 2916.0.", "hi": "सीमा मान = 2916.0।"}, "steps": {"en": ["Factor tan(kx)(1−cos(kx)).", "Result = 2916.0."], "hi": ["मानक सीमा लगाएँ।", "उत्तर = 2916.0।"]}}, "maths-sets_Q153": {"correctOption": 3, "explanation": {"en": "Latus rectum = 4a = 92, focus = (23, 0).", "hi": "नाभिलंब = 92, नाभि = (23, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 92, focus = (23, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 92, (23, 0)।"]}}, "maths-sets_Q154": {"correctOption": 1, "explanation": {"en": "C(14, 4) = 1001.", "hi": "C(14, 4) = 1001।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(14,4) = 1001."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 1001।"]}}, "maths-sets_Q155": {"correctOption": 2, "explanation": {"en": "Max = centre distance + radius = 9.22 + 1 = 10.22.", "hi": "अधिकतम = 9.22 + 1 = 10.22।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 10.22."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 10.22।"]}}, "maths-sets_Q156": {"correctOption": 1, "explanation": {"en": "By Fermat's Little Theorem, 10^10 ≡ 1 (mod 11) ⇒ 10^221 ≡ 10^1 ≡ 10 (mod 11).", "hi": "फर्मा प्रमेय से 10^221 ≡ 10 (mod 11)।"}, "steps": {"en": ["Use 10^10 ≡ 1 (mod 11).", "Remainder = 10."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 10।"]}}, "maths-sets_Q157": {"correctOption": 3, "explanation": {"en": "Latus rectum = 4a = 132, focus = (33, 0).", "hi": "नाभिलंब = 132, नाभि = (33, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 132, focus = (33, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 132, (33, 0)।"]}}, "maths-sets_Q158": {"correctOption": 3, "explanation": {"en": "v_5(26^625−1) = v_5(25) + v_5(625) = 2 + 4 = 6.", "hi": "LTE से v_5 = 2 + 4 = 6।"}, "steps": {"en": ["Apply LTE for odd prime 5.", "v_p = 2 + 4 = 6."], "hi": ["LTE लगाएँ।", "उत्तर = 6।"]}}, "maths-sets_Q159": {"correctOption": 1, "explanation": {"en": "Max = centre distance + radius = 12.37 + 3 = 15.37.", "hi": "अधिकतम = 12.37 + 3 = 15.37।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 15.37."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 15.37।"]}}, "maths-sets_Q160": {"correctOption": 3, "explanation": {"en": "By Fermat's Little Theorem, 7^16 ≡ 1 (mod 17) ⇒ 7^1157 ≡ 7^5 ≡ 11 (mod 17).", "hi": "फर्मा प्रमेय से 7^1157 ≡ 11 (mod 17)।"}, "steps": {"en": ["Use 7^16 ≡ 1 (mod 17).", "Remainder = 11."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 11।"]}}, "maths-sets_Q161": {"correctOption": 0, "explanation": {"en": "tan(13x)(1 − cos(13x))/x³ → 13·(13²/2) = 1098.5.", "hi": "सीमा मान = 1098.5।"}, "steps": {"en": ["Factor tan(kx)(1−cos(kx)).", "Result = 1098.5."], "hi": ["मानक सीमा लगाएँ।", "उत्तर = 1098.5।"]}}, "maths-sets_Q162": {"correctOption": 3, "explanation": {"en": "Latus rectum = 4a = 28, focus = (7, 0).", "hi": "नाभिलंब = 28, नाभि = (7, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 28, focus = (7, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 28, (7, 0)।"]}}, "maths-sets_Q163": {"correctOption": 1, "explanation": {"en": "v_3(7^27−1) = v_3(6) + v_3(27) = 1 + 3 = 4.", "hi": "LTE से v_3 = 1 + 3 = 4।"}, "steps": {"en": ["Apply LTE for odd prime 3.", "v_p = 1 + 3 = 4."], "hi": ["LTE लगाएँ।", "उत्तर = 4।"]}}, "maths-sets_Q164": {"correctOption": 2, "explanation": {"en": "C(17, 7) = 19448.", "hi": "C(17, 7) = 19448।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(17,7) = 19448."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 19448।"]}}, "maths-sets_Q165": {"correctOption": 1, "explanation": {"en": "Max = centre distance + radius = 17.0 + 1 = 18.0.", "hi": "अधिकतम = 17.0 + 1 = 18.0।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 18.0."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 18.0।"]}}, "maths-sets_Q166": {"correctOption": 2, "explanation": {"en": "By Fermat's Little Theorem, 4^12 ≡ 1 (mod 13) ⇒ 4^726 ≡ 4^6 ≡ 1 (mod 13).", "hi": "फर्मा प्रमेय से 4^726 ≡ 1 (mod 13)।"}, "steps": {"en": ["Use 4^12 ≡ 1 (mod 13).", "Remainder = 1."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 1।"]}}, "maths-sets_Q167": {"correctOption": 3, "explanation": {"en": "Latus rectum = 4a = 64, focus = (16, 0).", "hi": "नाभिलंब = 64, नाभि = (16, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 64, focus = (16, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 64, (16, 0)।"]}}, "maths-sets_Q168": {"correctOption": 3, "explanation": {"en": "v_11(45^11−1) = v_11(44) + v_11(11) = 1 + 1 = 2.", "hi": "LTE से v_11 = 1 + 1 = 2।"}, "steps": {"en": ["Apply LTE for odd prime 11.", "v_p = 1 + 1 = 2."], "hi": ["LTE लगाएँ।", "उत्तर = 2।"]}}, "maths-sets_Q169": {"correctOption": 2, "explanation": {"en": "Max = centre distance + radius = 3.0 + 2 = 5.0.", "hi": "अधिकतम = 3.0 + 2 = 5.0।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 5.0."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 5.0।"]}}, "maths-sets_Q170": {"correctOption": 2, "explanation": {"en": "By Fermat's Little Theorem, 6^10 ≡ 1 (mod 11) ⇒ 6^346 ≡ 6^6 ≡ 5 (mod 11).", "hi": "फर्मा प्रमेय से 6^346 ≡ 5 (mod 11)।"}, "steps": {"en": ["Use 6^10 ≡ 1 (mod 11).", "Remainder = 5."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 5।"]}}, "maths-sets_Q171": {"correctOption": 2, "explanation": {"en": "C(11, 5) = 462.", "hi": "C(11, 5) = 462।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(11,5) = 462."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 462।"]}}, "maths-sets_Q172": {"correctOption": 2, "explanation": {"en": "Max = centre distance + radius = 17.46 + 2 = 19.46.", "hi": "अधिकतम = 17.46 + 2 = 19.46।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 19.46."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 19.46।"]}}, "maths-sets_Q173": {"correctOption": 1, "explanation": {"en": "By Fermat's Little Theorem, 3^4 ≡ 1 (mod 5) ⇒ 3^265 ≡ 3^1 ≡ 3 (mod 5).", "hi": "फर्मा प्रमेय से 3^265 ≡ 3 (mod 5)।"}, "steps": {"en": ["Use 3^4 ≡ 1 (mod 5).", "Remainder = 3."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 3।"]}}, "maths-sets_Q174": {"correctOption": 1, "explanation": {"en": "v_7(36^49−1) = v_7(35) + v_7(49) = 1 + 2 = 3.", "hi": "LTE से v_7 = 1 + 2 = 3।"}, "steps": {"en": ["Apply LTE for odd prime 7.", "v_p = 1 + 2 = 3."], "hi": ["LTE लगाएँ।", "उत्तर = 3।"]}}, "maths-sets_Q175": {"correctOption": 3, "explanation": {"en": "Max = centre distance + radius = 13.15 + 2 = 15.15.", "hi": "अधिकतम = 13.15 + 2 = 15.15।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 15.15."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 15.15।"]}}, "maths-sets_Q176": {"correctOption": 3, "explanation": {"en": "By Fermat's Little Theorem, 2^6 ≡ 1 (mod 7) ⇒ 2^315 ≡ 2^3 ≡ 1 (mod 7).", "hi": "फर्मा प्रमेय से 2^315 ≡ 1 (mod 7)।"}, "steps": {"en": ["Use 2^6 ≡ 1 (mod 7).", "Remainder = 1."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 1।"]}}, "maths-sets_Q177": {"correctOption": 1, "explanation": {"en": "tan(12x)(1 − cos(12x))/x³ → 12·(12²/2) = 864.0.", "hi": "सीमा मान = 864.0।"}, "steps": {"en": ["Factor tan(kx)(1−cos(kx)).", "Result = 864.0."], "hi": ["मानक सीमा लगाएँ।", "उत्तर = 864.0।"]}}, "maths-sets_Q178": {"correctOption": 1, "explanation": {"en": "Max = centre distance + radius = 10.2 + 1 = 11.2.", "hi": "अधिकतम = 10.2 + 1 = 11.2।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 11.2."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 11.2।"]}}, "maths-sets_Q179": {"correctOption": 1, "explanation": {"en": "By Fermat's Little Theorem, 14^16 ≡ 1 (mod 17) ⇒ 14^1294 ≡ 14^14 ≡ 2 (mod 17).", "hi": "फर्मा प्रमेय से 14^1294 ≡ 2 (mod 17)।"}, "steps": {"en": ["Use 14^16 ≡ 1 (mod 17).", "Remainder = 2."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 2।"]}}, "maths-sets_Q180": {"correctOption": 3, "explanation": {"en": "Latus rectum = 4a = 176, focus = (44, 0).", "hi": "नाभिलंब = 176, नाभि = (44, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 176, focus = (44, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 176, (44, 0)।"]}}, "maths-sets_Q181": {"correctOption": 1, "explanation": {"en": "v_3(7^3−1) = v_3(6) + v_3(3) = 1 + 1 = 2.", "hi": "LTE से v_3 = 1 + 1 = 2।"}, "steps": {"en": ["Apply LTE for odd prime 3.", "v_p = 1 + 1 = 2."], "hi": ["LTE लगाएँ।", "उत्तर = 2।"]}}, "maths-sets_Q182": {"correctOption": 2, "explanation": {"en": "Max = centre distance + radius = 13.89 + 3 = 16.89.", "hi": "अधिकतम = 13.89 + 3 = 16.89।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 16.89."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 16.89।"]}}, "maths-sets_Q183": {"correctOption": 1, "explanation": {"en": "By Fermat's Little Theorem, 3^6 ≡ 1 (mod 7) ⇒ 3^423 ≡ 3^3 ≡ 6 (mod 7).", "hi": "फर्मा प्रमेय से 3^423 ≡ 6 (mod 7)।"}, "steps": {"en": ["Use 3^6 ≡ 1 (mod 7).", "Remainder = 6."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 6।"]}}, "maths-sets_Q184": {"correctOption": 0, "explanation": {"en": "tan(2x)(1 − cos(2x))/x³ → 2·(2²/2) = 4.0.", "hi": "सीमा मान = 4.0।"}, "steps": {"en": ["Factor tan(kx)(1−cos(kx)).", "Result = 4.0."], "hi": ["मानक सीमा लगाएँ।", "उत्तर = 4.0।"]}}, "maths-sets_Q185": {"correctOption": 2, "explanation": {"en": "C(10, 4) = 210.", "hi": "C(10, 4) = 210।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(10,4) = 210."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 210।"]}}, "maths-sets_Q186": {"correctOption": 0, "explanation": {"en": "Max = centre distance + radius = 20.22 + 5 = 25.22.", "hi": "अधिकतम = 20.22 + 5 = 25.22।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 25.22."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 25.22।"]}}, "maths-sets_Q187": {"correctOption": 3, "explanation": {"en": "By Fermat's Little Theorem, 3^4 ≡ 1 (mod 5) ⇒ 3^135 ≡ 3^3 ≡ 2 (mod 5).", "hi": "फर्मा प्रमेय से 3^135 ≡ 2 (mod 5)।"}, "steps": {"en": ["Use 3^4 ≡ 1 (mod 5).", "Remainder = 2."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 2।"]}}, "maths-sets_Q188": {"correctOption": 0, "explanation": {"en": "tan(11x)(1 − cos(11x))/x³ → 11·(11²/2) = 665.5.", "hi": "सीमा मान = 665.5।"}, "steps": {"en": ["Factor tan(kx)(1−cos(kx)).", "Result = 665.5."], "hi": ["मानक सीमा लगाएँ।", "उत्तर = 665.5।"]}}, "maths-sets_Q189": {"correctOption": 2, "explanation": {"en": "v_5(16^25−1) = v_5(15) + v_5(25) = 1 + 2 = 3.", "hi": "LTE से v_5 = 1 + 2 = 3।"}, "steps": {"en": ["Apply LTE for odd prime 5.", "v_p = 1 + 2 = 3."], "hi": ["LTE लगाएँ।", "उत्तर = 3।"]}}, "maths-sets_Q190": {"correctOption": 2, "explanation": {"en": "Max = centre distance + radius = 19.42 + 3 = 22.42.", "hi": "अधिकतम = 19.42 + 3 = 22.42।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 22.42."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 22.42।"]}}, "maths-sets_Q191": {"correctOption": 1, "explanation": {"en": "By Fermat's Little Theorem, 14^16 ≡ 1 (mod 17) ⇒ 14^750 ≡ 14^14 ≡ 2 (mod 17).", "hi": "फर्मा प्रमेय से 14^750 ≡ 2 (mod 17)।"}, "steps": {"en": ["Use 14^16 ≡ 1 (mod 17).", "Remainder = 2."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 2।"]}}, "maths-sets_Q192": {"correctOption": 3, "explanation": {"en": "Latus rectum = 4a = 84, focus = (21, 0).", "hi": "नाभिलंब = 84, नाभि = (21, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 84, focus = (21, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 84, (21, 0)।"]}}, "maths-sets_Q193": {"correctOption": 2, "explanation": {"en": "C(15, 3) = 455.", "hi": "C(15, 3) = 455।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(15,3) = 455."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 455।"]}}, "maths-sets_Q194": {"correctOption": 0, "explanation": {"en": "Max = centre distance + radius = 9.22 + 5 = 14.22.", "hi": "अधिकतम = 9.22 + 5 = 14.22।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 14.22."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 14.22।"]}}, "maths-sets_Q195": {"correctOption": 1, "explanation": {"en": "By Fermat's Little Theorem, 5^10 ≡ 1 (mod 11) ⇒ 5^542 ≡ 5^2 ≡ 3 (mod 11).", "hi": "फर्मा प्रमेय से 5^542 ≡ 3 (mod 11)।"}, "steps": {"en": ["Use 5^10 ≡ 1 (mod 11).", "Remainder = 3."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 3।"]}}, "maths-sets_Q196": {"correctOption": 1, "explanation": {"en": "C(15, 7) = 6435.", "hi": "C(15, 7) = 6435।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(15,7) = 6435."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 6435।"]}}, "maths-sets_Q197": {"correctOption": 2, "explanation": {"en": "Max = centre distance + radius = 8.25 + 6 = 14.25.", "hi": "अधिकतम = 8.25 + 6 = 14.25।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 14.25."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 14.25।"]}}, "maths-sets_Q198": {"correctOption": 2, "explanation": {"en": "By Fermat's Little Theorem, 3^4 ≡ 1 (mod 5) ⇒ 3^247 ≡ 3^3 ≡ 2 (mod 5).", "hi": "फर्मा प्रमेय से 3^247 ≡ 2 (mod 5)।"}, "steps": {"en": ["Use 3^4 ≡ 1 (mod 5).", "Remainder = 2."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 2।"]}}, "maths-sets_Q199": {"correctOption": 2, "explanation": {"en": "tan(10x)(1 − cos(10x))/x³ → 10·(10²/2) = 500.0.", "hi": "सीमा मान = 500.0।"}, "steps": {"en": ["Factor tan(kx)(1−cos(kx)).", "Result = 500.0."], "hi": ["मानक सीमा लगाएँ।", "उत्तर = 500.0।"]}}, "maths-sets_Q200": {"correctOption": 2, "explanation": {"en": "v_11(12^14641−1) = v_11(11) + v_11(14641) = 1 + 4 = 5.", "hi": "LTE से v_11 = 1 + 4 = 5।"}, "steps": {"en": ["Apply LTE for odd prime 11.", "v_p = 1 + 4 = 5."], "hi": ["LTE लगाएँ।", "उत्तर = 5।"]}}, "maths-sets_Q201": {"correctOption": 2, "explanation": {"en": "Max = centre distance + radius = 14.32 + 2 = 16.32.", "hi": "अधिकतम = 14.32 + 2 = 16.32।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 16.32."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 16.32।"]}}, "maths-sets_Q202": {"correctOption": 2, "explanation": {"en": "By Fermat's Little Theorem, 4^18 ≡ 1 (mod 19) ⇒ 4^958 ≡ 4^4 ≡ 9 (mod 19).", "hi": "फर्मा प्रमेय से 4^958 ≡ 9 (mod 19)।"}, "steps": {"en": ["Use 4^18 ≡ 1 (mod 19).", "Remainder = 9."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 9।"]}}, "maths-sets_Q203": {"correctOption": 0, "explanation": {"en": "C(15, 4) = 1365.", "hi": "C(15, 4) = 1365।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(15,4) = 1365."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 1365।"]}}, "maths-sets_Q204": {"correctOption": 0, "explanation": {"en": "Max = centre distance + radius = 17.46 + 4 = 21.46.", "hi": "अधिकतम = 17.46 + 4 = 21.46।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 21.46."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 21.46।"]}}, "maths-sets_Q205": {"correctOption": 0, "explanation": {"en": "By Fermat's Little Theorem, 8^10 ≡ 1 (mod 11) ⇒ 8^218 ≡ 8^8 ≡ 5 (mod 11).", "hi": "फर्मा प्रमेय से 8^218 ≡ 5 (mod 11)।"}, "steps": {"en": ["Use 8^10 ≡ 1 (mod 11).", "Remainder = 5."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 5।"]}}, "maths-sets_Q206": {"correctOption": 0, "explanation": {"en": "v_3(7^9−1) = v_3(6) + v_3(9) = 1 + 2 = 3.", "hi": "LTE से v_3 = 1 + 2 = 3।"}, "steps": {"en": ["Apply LTE for odd prime 3.", "v_p = 1 + 2 = 3."], "hi": ["LTE लगाएँ।", "उत्तर = 3।"]}}, "maths-sets_Q207": {"correctOption": 3, "explanation": {"en": "C(13, 5) = 1287.", "hi": "C(13, 5) = 1287।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(13,5) = 1287."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 1287।"]}}, "maths-sets_Q208": {"correctOption": 3, "explanation": {"en": "Max = centre distance + radius = 7.0 + 6 = 13.0.", "hi": "अधिकतम = 7.0 + 6 = 13.0।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 13.0."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 13.0।"]}}, "maths-sets_Q209": {"correctOption": 3, "explanation": {"en": "By Fermat's Little Theorem, 3^12 ≡ 1 (mod 13) ⇒ 3^704 ≡ 3^8 ≡ 9 (mod 13).", "hi": "फर्मा प्रमेय से 3^704 ≡ 9 (mod 13)।"}, "steps": {"en": ["Use 3^12 ≡ 1 (mod 13).", "Remainder = 9."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 9।"]}}, "maths-sets_Q210": {"correctOption": 0, "explanation": {"en": "Latus rectum = 4a = 156, focus = (39, 0).", "hi": "नाभिलंब = 156, नाभि = (39, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 156, focus = (39, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 156, (39, 0)।"]}}, "maths-sets_Q211": {"correctOption": 0, "explanation": {"en": "v_11(23^1331−1) = v_11(22) + v_11(1331) = 1 + 3 = 4.", "hi": "LTE से v_11 = 1 + 3 = 4।"}, "steps": {"en": ["Apply LTE for odd prime 11.", "v_p = 1 + 3 = 4."], "hi": ["LTE लगाएँ।", "उत्तर = 4।"]}}, "maths-sets_Q212": {"correctOption": 3, "explanation": {"en": "C(18, 3) = 816.", "hi": "C(18, 3) = 816।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(18,3) = 816."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 816।"]}}, "maths-sets_Q213": {"correctOption": 3, "explanation": {"en": "Max = centre distance + radius = 12.81 + 2 = 14.81.", "hi": "अधिकतम = 12.81 + 2 = 14.81।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 14.81."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 14.81।"]}}, "maths-sets_Q214": {"correctOption": 0, "explanation": {"en": "By Fermat's Little Theorem, 2^4 ≡ 1 (mod 5) ⇒ 2^147 ≡ 2^3 ≡ 3 (mod 5).", "hi": "फर्मा प्रमेय से 2^147 ≡ 3 (mod 5)।"}, "steps": {"en": ["Use 2^4 ≡ 1 (mod 5).", "Remainder = 3."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 3।"]}}, "maths-sets_Q215": {"correctOption": 0, "explanation": {"en": "Latus rectum = 4a = 108, focus = (27, 0).", "hi": "नाभिलंब = 108, नाभि = (27, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 108, focus = (27, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 108, (27, 0)।"]}}, "maths-sets_Q216": {"correctOption": 2, "explanation": {"en": "v_11(23^121−1) = v_11(22) + v_11(121) = 1 + 2 = 3.", "hi": "LTE से v_11 = 1 + 2 = 3।"}, "steps": {"en": ["Apply LTE for odd prime 11.", "v_p = 1 + 2 = 3."], "hi": ["LTE लगाएँ।", "उत्तर = 3।"]}}, "maths-sets_Q217": {"correctOption": 2, "explanation": {"en": "Max = centre distance + radius = 13.6 + 4 = 17.6.", "hi": "अधिकतम = 13.6 + 4 = 17.6।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 17.6."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 17.6।"]}}, "maths-sets_Q218": {"correctOption": 0, "explanation": {"en": "By Fermat's Little Theorem, 11^16 ≡ 1 (mod 17) ⇒ 11^793 ≡ 11^9 ≡ 6 (mod 17).", "hi": "फर्मा प्रमेय से 11^793 ≡ 6 (mod 17)।"}, "steps": {"en": ["Use 11^16 ≡ 1 (mod 17).", "Remainder = 6."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 6।"]}}, "maths-sets_Q219": {"correctOption": 0, "explanation": {"en": "Latus rectum = 4a = 140, focus = (35, 0).", "hi": "नाभिलंब = 140, नाभि = (35, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 140, focus = (35, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 140, (35, 0)।"]}}, "maths-sets_Q220": {"correctOption": 2, "explanation": {"en": "v_7(8^49−1) = v_7(7) + v_7(49) = 1 + 2 = 3.", "hi": "LTE से v_7 = 1 + 2 = 3।"}, "steps": {"en": ["Apply LTE for odd prime 7.", "v_p = 1 + 2 = 3."], "hi": ["LTE लगाएँ।", "उत्तर = 3।"]}}, "maths-sets_Q221": {"correctOption": 2, "explanation": {"en": "Max = centre distance + radius = 15.3 + 6 = 21.3.", "hi": "अधिकतम = 15.3 + 6 = 21.3।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 21.3."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 21.3।"]}}, "maths-sets_Q222": {"correctOption": 1, "explanation": {"en": "By Fermat's Little Theorem, 2^6 ≡ 1 (mod 7) ⇒ 2^302 ≡ 2^2 ≡ 4 (mod 7).", "hi": "फर्मा प्रमेय से 2^302 ≡ 4 (mod 7)।"}, "steps": {"en": ["Use 2^6 ≡ 1 (mod 7).", "Remainder = 4."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 4।"]}}, "maths-sets_Q223": {"correctOption": 2, "explanation": {"en": "Latus rectum = 4a = 136, focus = (34, 0).", "hi": "नाभिलंब = 136, नाभि = (34, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 136, focus = (34, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 136, (34, 0)।"]}}, "maths-sets_Q224": {"correctOption": 2, "explanation": {"en": "v_7(29^7−1) = v_7(28) + v_7(7) = 1 + 1 = 2.", "hi": "LTE से v_7 = 1 + 1 = 2।"}, "steps": {"en": ["Apply LTE for odd prime 7.", "v_p = 1 + 1 = 2."], "hi": ["LTE लगाएँ।", "उत्तर = 2।"]}}, "maths-sets_Q225": {"correctOption": 2, "explanation": {"en": "C(13, 2) = 78.", "hi": "C(13, 2) = 78।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(13,2) = 78."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 78।"]}}, "maths-sets_Q226": {"correctOption": 0, "explanation": {"en": "Max = centre distance + radius = 11.18 + 2 = 13.18.", "hi": "अधिकतम = 11.18 + 2 = 13.18।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 13.18."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 13.18।"]}}, "maths-sets_Q227": {"correctOption": 3, "explanation": {"en": "By Fermat's Little Theorem, 9^12 ≡ 1 (mod 13) ⇒ 9^841 ≡ 9^1 ≡ 9 (mod 13).", "hi": "फर्मा प्रमेय से 9^841 ≡ 9 (mod 13)।"}, "steps": {"en": ["Use 9^12 ≡ 1 (mod 13).", "Remainder = 9."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 9।"]}}, "maths-sets_Q228": {"correctOption": 1, "explanation": {"en": "C(7, 3) = 35.", "hi": "C(7, 3) = 35।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(7,3) = 35."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 35।"]}}, "maths-sets_Q229": {"correctOption": 3, "explanation": {"en": "Max = centre distance + radius = 16.12 + 4 = 20.12.", "hi": "अधिकतम = 16.12 + 4 = 20.12।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 20.12."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 20.12।"]}}, "maths-sets_Q230": {"correctOption": 3, "explanation": {"en": "By Fermat's Little Theorem, 5^16 ≡ 1 (mod 17) ⇒ 5^1128 ≡ 5^8 ≡ 16 (mod 17).", "hi": "फर्मा प्रमेय से 5^1128 ≡ 16 (mod 17)।"}, "steps": {"en": ["Use 5^16 ≡ 1 (mod 17).", "Remainder = 16."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 16।"]}}, "maths-sets_Q231": {"correctOption": 2, "explanation": {"en": "v_3(16^9−1) = v_3(15) + v_3(9) = 1 + 2 = 3.", "hi": "LTE से v_3 = 1 + 2 = 3।"}, "steps": {"en": ["Apply LTE for odd prime 3.", "v_p = 1 + 2 = 3."], "hi": ["LTE लगाएँ।", "उत्तर = 3।"]}}, "maths-sets_Q232": {"correctOption": 2, "explanation": {"en": "Max = centre distance + radius = 12.65 + 6 = 18.65.", "hi": "अधिकतम = 12.65 + 6 = 18.65।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 18.65."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 18.65।"]}}, "maths-sets_Q233": {"correctOption": 1, "explanation": {"en": "By Fermat's Little Theorem, 2^4 ≡ 1 (mod 5) ⇒ 2^77 ≡ 2^1 ≡ 2 (mod 5).", "hi": "फर्मा प्रमेय से 2^77 ≡ 2 (mod 5)।"}, "steps": {"en": ["Use 2^4 ≡ 1 (mod 5).", "Remainder = 2."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 2।"]}}, "maths-sets_Q234": {"correctOption": 1, "explanation": {"en": "v_11(56^11−1) = v_11(55) + v_11(11) = 1 + 1 = 2.", "hi": "LTE से v_11 = 1 + 1 = 2।"}, "steps": {"en": ["Apply LTE for odd prime 11.", "v_p = 1 + 1 = 2."], "hi": ["LTE लगाएँ।", "उत्तर = 2।"]}}, "maths-sets_Q235": {"correctOption": 3, "explanation": {"en": "C(16, 2) = 120.", "hi": "C(16, 2) = 120।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(16,2) = 120."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 120।"]}}, "maths-sets_Q236": {"correctOption": 2, "explanation": {"en": "Max = centre distance + radius = 1.41 + 2 = 3.41.", "hi": "अधिकतम = 1.41 + 2 = 3.41।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 3.41."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 3.41।"]}}, "maths-sets_Q237": {"correctOption": 1, "explanation": {"en": "By Fermat's Little Theorem, 14^18 ≡ 1 (mod 19) ⇒ 14^734 ≡ 14^14 ≡ 9 (mod 19).", "hi": "फर्मा प्रमेय से 14^734 ≡ 9 (mod 19)।"}, "steps": {"en": ["Use 14^18 ≡ 1 (mod 19).", "Remainder = 9."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 9।"]}}, "maths-sets_Q238": {"correctOption": 2, "explanation": {"en": "Latus rectum = 4a = 128, focus = (32, 0).", "hi": "नाभिलंब = 128, नाभि = (32, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 128, focus = (32, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 128, (32, 0)।"]}}, "maths-sets_Q239": {"correctOption": 0, "explanation": {"en": "Max = centre distance + radius = 5.39 + 3 = 8.39.", "hi": "अधिकतम = 5.39 + 3 = 8.39।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 8.39."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 8.39।"]}}, "maths-sets_Q240": {"correctOption": 2, "explanation": {"en": "By Fermat's Little Theorem, 15^18 ≡ 1 (mod 19) ⇒ 15^812 ≡ 15^2 ≡ 16 (mod 19).", "hi": "फर्मा प्रमेय से 15^812 ≡ 16 (mod 19)।"}, "steps": {"en": ["Use 15^18 ≡ 1 (mod 19).", "Remainder = 16."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 16।"]}}, "maths-sets_Q241": {"correctOption": 0, "explanation": {"en": "tan(23x)(1 − cos(23x))/x³ → 23·(23²/2) = 6083.5.", "hi": "सीमा मान = 6083.5।"}, "steps": {"en": ["Factor tan(kx)(1−cos(kx)).", "Result = 6083.5."], "hi": ["मानक सीमा लगाएँ।", "उत्तर = 6083.5।"]}}, "maths-sets_Q242": {"correctOption": 1, "explanation": {"en": "Latus rectum = 4a = 100, focus = (25, 0).", "hi": "नाभिलंब = 100, नाभि = (25, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 100, focus = (25, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 100, (25, 0)।"]}}, "maths-sets_Q243": {"correctOption": 1, "explanation": {"en": "v_7(8^2401−1) = v_7(7) + v_7(2401) = 1 + 4 = 5.", "hi": "LTE से v_7 = 1 + 4 = 5।"}, "steps": {"en": ["Apply LTE for odd prime 7.", "v_p = 1 + 4 = 5."], "hi": ["LTE लगाएँ।", "उत्तर = 5।"]}}, "maths-sets_Q244": {"correctOption": 3, "explanation": {"en": "C(10, 7) = 120.", "hi": "C(10, 7) = 120।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(10,7) = 120."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 120।"]}}, "maths-sets_Q245": {"correctOption": 3, "explanation": {"en": "Max = centre distance + radius = 6.71 + 2 = 8.71.", "hi": "अधिकतम = 6.71 + 2 = 8.71।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 8.71."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 8.71।"]}}, "maths-sets_Q246": {"correctOption": 2, "explanation": {"en": "By Fermat's Little Theorem, 3^6 ≡ 1 (mod 7) ⇒ 3^365 ≡ 3^5 ≡ 5 (mod 7).", "hi": "फर्मा प्रमेय से 3^365 ≡ 5 (mod 7)।"}, "steps": {"en": ["Use 3^6 ≡ 1 (mod 7).", "Remainder = 5."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 5।"]}}, "maths-sets_Q247": {"correctOption": 0, "explanation": {"en": "v_11(45^1331−1) = v_11(44) + v_11(1331) = 1 + 3 = 4.", "hi": "LTE से v_11 = 1 + 3 = 4।"}, "steps": {"en": ["Apply LTE for odd prime 11.", "v_p = 1 + 3 = 4."], "hi": ["LTE लगाएँ।", "उत्तर = 4।"]}}, "maths-sets_Q248": {"correctOption": 2, "explanation": {"en": "Max = centre distance + radius = 11.4 + 1 = 12.4.", "hi": "अधिकतम = 11.4 + 1 = 12.4।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 12.4."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 12.4।"]}}, "maths-sets_Q249": {"correctOption": 3, "explanation": {"en": "By Fermat's Little Theorem, 4^4 ≡ 1 (mod 5) ⇒ 4^183 ≡ 4^3 ≡ 4 (mod 5).", "hi": "फर्मा प्रमेय से 4^183 ≡ 4 (mod 5)।"}, "steps": {"en": ["Use 4^4 ≡ 1 (mod 5).", "Remainder = 4."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 4।"]}}, "maths-sets_Q250": {"correctOption": 1, "explanation": {"en": "v_3(13^9−1) = v_3(12) + v_3(9) = 1 + 2 = 3.", "hi": "LTE से v_3 = 1 + 2 = 3।"}, "steps": {"en": ["Apply LTE for odd prime 3.", "v_p = 1 + 2 = 3."], "hi": ["LTE लगाएँ।", "उत्तर = 3।"]}}, "maths-sets_Q251": {"correctOption": 1, "explanation": {"en": "Max = centre distance + radius = 18.03 + 3 = 21.03.", "hi": "अधिकतम = 18.03 + 3 = 21.03।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 21.03."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 21.03।"]}}, "maths-sets_Q252": {"correctOption": 3, "explanation": {"en": "By Fermat's Little Theorem, 5^6 ≡ 1 (mod 7) ⇒ 5^133 ≡ 5^1 ≡ 5 (mod 7).", "hi": "फर्मा प्रमेय से 5^133 ≡ 5 (mod 7)।"}, "steps": {"en": ["Use 5^6 ≡ 1 (mod 7).", "Remainder = 5."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 5।"]}}, "maths-sets_Q253": {"correctOption": 2, "explanation": {"en": "v_7(29^2401−1) = v_7(28) + v_7(2401) = 1 + 4 = 5.", "hi": "LTE से v_7 = 1 + 4 = 5।"}, "steps": {"en": ["Apply LTE for odd prime 7.", "v_p = 1 + 4 = 5."], "hi": ["LTE लगाएँ।", "उत्तर = 5।"]}}, "maths-sets_Q254": {"correctOption": 2, "explanation": {"en": "C(10, 5) = 252.", "hi": "C(10, 5) = 252।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(10,5) = 252."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 252।"]}}, "maths-sets_Q255": {"correctOption": 0, "explanation": {"en": "Max = centre distance + radius = 9.49 + 6 = 15.49.", "hi": "अधिकतम = 9.49 + 6 = 15.49।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 15.49."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 15.49।"]}}, "maths-sets_Q256": {"correctOption": 1, "explanation": {"en": "By Fermat's Little Theorem, 2^4 ≡ 1 (mod 5) ⇒ 2^61 ≡ 2^1 ≡ 2 (mod 5).", "hi": "फर्मा प्रमेय से 2^61 ≡ 2 (mod 5)।"}, "steps": {"en": ["Use 2^4 ≡ 1 (mod 5).", "Remainder = 2."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 2।"]}}, "maths-sets_Q257": {"correctOption": 1, "explanation": {"en": "v_11(45^121−1) = v_11(44) + v_11(121) = 1 + 2 = 3.", "hi": "LTE से v_11 = 1 + 2 = 3।"}, "steps": {"en": ["Apply LTE for odd prime 11.", "v_p = 1 + 2 = 3."], "hi": ["LTE लगाएँ।", "उत्तर = 3।"]}}, "maths-sets_Q258": {"correctOption": 3, "explanation": {"en": "C(8, 7) = 8.", "hi": "C(8, 7) = 8।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(8,7) = 8."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 8।"]}}, "maths-sets_Q259": {"correctOption": 2, "explanation": {"en": "Max = centre distance + radius = 2.0 + 1 = 3.0.", "hi": "अधिकतम = 2.0 + 1 = 3.0।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 3.0."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 3.0।"]}}, "maths-sets_Q260": {"correctOption": 3, "explanation": {"en": "By Fermat's Little Theorem, 16^16 ≡ 1 (mod 17) ⇒ 16^298 ≡ 16^10 ≡ 1 (mod 17).", "hi": "फर्मा प्रमेय से 16^298 ≡ 1 (mod 17)।"}, "steps": {"en": ["Use 16^16 ≡ 1 (mod 17).", "Remainder = 1."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 1।"]}}, "maths-sets_Q261": {"correctOption": 1, "explanation": {"en": "Max = centre distance + radius = 16.12 + 4 = 20.12.", "hi": "अधिकतम = 16.12 + 4 = 20.12।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 20.12."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 20.12।"]}}, "maths-sets_Q262": {"correctOption": 2, "explanation": {"en": "By Fermat's Little Theorem, 11^16 ≡ 1 (mod 17) ⇒ 11^712 ≡ 11^8 ≡ 16 (mod 17).", "hi": "फर्मा प्रमेय से 11^712 ≡ 16 (mod 17)।"}, "steps": {"en": ["Use 11^16 ≡ 1 (mod 17).", "Remainder = 16."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 16।"]}}, "maths-sets_Q263": {"correctOption": 3, "explanation": {"en": "C(9, 5) = 126.", "hi": "C(9, 5) = 126।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(9,5) = 126."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 126।"]}}, "maths-sets_Q264": {"correctOption": 3, "explanation": {"en": "Max = centre distance + radius = 21.54 + 5 = 26.54.", "hi": "अधिकतम = 21.54 + 5 = 26.54।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 26.54."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 26.54।"]}}, "maths-sets_Q265": {"correctOption": 3, "explanation": {"en": "By Fermat's Little Theorem, 3^10 ≡ 1 (mod 11) ⇒ 3^271 ≡ 3^1 ≡ 3 (mod 11).", "hi": "फर्मा प्रमेय से 3^271 ≡ 3 (mod 11)।"}, "steps": {"en": ["Use 3^10 ≡ 1 (mod 11).", "Remainder = 3."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 3।"]}}, "maths-sets_Q266": {"correctOption": 3, "explanation": {"en": "v_7(36^7−1) = v_7(35) + v_7(7) = 1 + 1 = 2.", "hi": "LTE से v_7 = 1 + 1 = 2।"}, "steps": {"en": ["Apply LTE for odd prime 7.", "v_p = 1 + 1 = 2."], "hi": ["LTE लगाएँ।", "उत्तर = 2।"]}}, "maths-sets_Q267": {"correctOption": 1, "explanation": {"en": "C(18, 4) = 3060.", "hi": "C(18, 4) = 3060।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(18,4) = 3060."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 3060।"]}}, "maths-sets_Q268": {"correctOption": 3, "explanation": {"en": "Max = centre distance + radius = 5.0 + 2 = 7.0.", "hi": "अधिकतम = 5.0 + 2 = 7.0।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 7.0."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 7.0।"]}}, "maths-sets_Q269": {"correctOption": 1, "explanation": {"en": "By Fermat's Little Theorem, 2^10 ≡ 1 (mod 11) ⇒ 2^631 ≡ 2^1 ≡ 2 (mod 11).", "hi": "फर्मा प्रमेय से 2^631 ≡ 2 (mod 11)।"}, "steps": {"en": ["Use 2^10 ≡ 1 (mod 11).", "Remainder = 2."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 2।"]}}, "maths-sets_Q270": {"correctOption": 1, "explanation": {"en": "Max = centre distance + radius = 7.28 + 4 = 11.28.", "hi": "अधिकतम = 7.28 + 4 = 11.28।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 11.28."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 11.28।"]}}, "maths-sets_Q271": {"correctOption": 1, "explanation": {"en": "By Fermat's Little Theorem, 10^12 ≡ 1 (mod 13) ⇒ 10^742 ≡ 10^10 ≡ 3 (mod 13).", "hi": "फर्मा प्रमेय से 10^742 ≡ 3 (mod 13)।"}, "steps": {"en": ["Use 10^12 ≡ 1 (mod 13).", "Remainder = 3."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 3।"]}}, "maths-sets_Q272": {"correctOption": 1, "explanation": {"en": "Latus rectum = 4a = 36, focus = (9, 0).", "hi": "नाभिलंब = 36, नाभि = (9, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 36, focus = (9, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 36, (9, 0)।"]}}, "maths-sets_Q273": {"correctOption": 0, "explanation": {"en": "C(16, 7) = 11440.", "hi": "C(16, 7) = 11440।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(16,7) = 11440."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 11440।"]}}, "maths-sets_Q274": {"correctOption": 1, "explanation": {"en": "Max = centre distance + radius = 16.16 + 3 = 19.16.", "hi": "अधिकतम = 16.16 + 3 = 19.16।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 19.16."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 19.16।"]}}, "maths-sets_Q275": {"correctOption": 2, "explanation": {"en": "By Fermat's Little Theorem, 10^16 ≡ 1 (mod 17) ⇒ 10^141 ≡ 10^13 ≡ 11 (mod 17).", "hi": "फर्मा प्रमेय से 10^141 ≡ 11 (mod 17)।"}, "steps": {"en": ["Use 10^16 ≡ 1 (mod 17).", "Remainder = 11."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 11।"]}}, "maths-sets_Q276": {"correctOption": 1, "explanation": {"en": "Latus rectum = 4a = 68, focus = (17, 0).", "hi": "नाभिलंब = 68, नाभि = (17, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 68, focus = (17, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 68, (17, 0)।"]}}, "maths-sets_Q277": {"correctOption": 3, "explanation": {"en": "v_11(12^1331−1) = v_11(11) + v_11(1331) = 1 + 3 = 4.", "hi": "LTE से v_11 = 1 + 3 = 4।"}, "steps": {"en": ["Apply LTE for odd prime 11.", "v_p = 1 + 3 = 4."], "hi": ["LTE लगाएँ।", "उत्तर = 4।"]}}, "maths-sets_Q278": {"correctOption": 0, "explanation": {"en": "C(10, 3) = 120.", "hi": "C(10, 3) = 120।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(10,3) = 120."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 120।"]}}, "maths-sets_Q279": {"correctOption": 0, "explanation": {"en": "Max = centre distance + radius = 21.63 + 3 = 24.63.", "hi": "अधिकतम = 21.63 + 3 = 24.63।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 24.63."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 24.63।"]}}, "maths-sets_Q280": {"correctOption": 2, "explanation": {"en": "By Fermat's Little Theorem, 15^18 ≡ 1 (mod 19) ⇒ 15^645 ≡ 15^15 ≡ 8 (mod 19).", "hi": "फर्मा प्रमेय से 15^645 ≡ 8 (mod 19)।"}, "steps": {"en": ["Use 15^18 ≡ 1 (mod 19).", "Remainder = 8."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 8।"]}}, "maths-sets_Q281": {"correctOption": 2, "explanation": {"en": "v_3(10^27−1) = v_3(9) + v_3(27) = 2 + 3 = 5.", "hi": "LTE से v_3 = 2 + 3 = 5।"}, "steps": {"en": ["Apply LTE for odd prime 3.", "v_p = 2 + 3 = 5."], "hi": ["LTE लगाएँ।", "उत्तर = 5।"]}}, "maths-sets_Q282": {"correctOption": 1, "explanation": {"en": "Max = centre distance + radius = 22.67 + 6 = 28.67.", "hi": "अधिकतम = 22.67 + 6 = 28.67।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 28.67."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 28.67।"]}}, "maths-sets_Q283": {"correctOption": 0, "explanation": {"en": "By Fermat's Little Theorem, 2^10 ≡ 1 (mod 11) ⇒ 2^731 ≡ 2^1 ≡ 2 (mod 11).", "hi": "फर्मा प्रमेय से 2^731 ≡ 2 (mod 11)।"}, "steps": {"en": ["Use 2^10 ≡ 1 (mod 11).", "Remainder = 2."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 2।"]}}, "maths-sets_Q284": {"correctOption": 3, "explanation": {"en": "v_3(7^81−1) = v_3(6) + v_3(81) = 1 + 4 = 5.", "hi": "LTE से v_3 = 1 + 4 = 5।"}, "steps": {"en": ["Apply LTE for odd prime 3.", "v_p = 1 + 4 = 5."], "hi": ["LTE लगाएँ।", "उत्तर = 5।"]}}, "maths-sets_Q285": {"correctOption": 1, "explanation": {"en": "Max = centre distance + radius = 14.76 + 1 = 15.76.", "hi": "अधिकतम = 14.76 + 1 = 15.76।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 15.76."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 15.76।"]}}, "maths-sets_Q286": {"correctOption": 3, "explanation": {"en": "By Fermat's Little Theorem, 7^16 ≡ 1 (mod 17) ⇒ 7^820 ≡ 7^4 ≡ 4 (mod 17).", "hi": "फर्मा प्रमेय से 7^820 ≡ 4 (mod 17)।"}, "steps": {"en": ["Use 7^16 ≡ 1 (mod 17).", "Remainder = 4."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 4।"]}}, "maths-sets_Q287": {"correctOption": 2, "explanation": {"en": "Max = centre distance + radius = 3.61 + 1 = 4.61.", "hi": "अधिकतम = 3.61 + 1 = 4.61।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 4.61."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 4.61।"]}}, "maths-sets_Q288": {"correctOption": 2, "explanation": {"en": "By Fermat's Little Theorem, 11^18 ≡ 1 (mod 19) ⇒ 11^355 ≡ 11^13 ≡ 11 (mod 19).", "hi": "फर्मा प्रमेय से 11^355 ≡ 11 (mod 19)।"}, "steps": {"en": ["Use 11^18 ≡ 1 (mod 19).", "Remainder = 11."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 11।"]}}, "maths-sets_Q289": {"correctOption": 1, "explanation": {"en": "v_5(11^25−1) = v_5(10) + v_5(25) = 1 + 2 = 3.", "hi": "LTE से v_5 = 1 + 2 = 3।"}, "steps": {"en": ["Apply LTE for odd prime 5.", "v_p = 1 + 2 = 3."], "hi": ["LTE लगाएँ।", "उत्तर = 3।"]}}, "maths-sets_Q290": {"correctOption": 0, "explanation": {"en": "Max = centre distance + radius = 18.38 + 6 = 24.38.", "hi": "अधिकतम = 18.38 + 6 = 24.38।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 24.38."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 24.38।"]}}, "maths-sets_Q291": {"correctOption": 0, "explanation": {"en": "By Fermat's Little Theorem, 10^12 ≡ 1 (mod 13) ⇒ 10^141 ≡ 10^9 ≡ 12 (mod 13).", "hi": "फर्मा प्रमेय से 10^141 ≡ 12 (mod 13)।"}, "steps": {"en": ["Use 10^12 ≡ 1 (mod 13).", "Remainder = 12."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 12।"]}}, "maths-sets_Q292": {"correctOption": 0, "explanation": {"en": "Latus rectum = 4a = 152, focus = (38, 0).", "hi": "नाभिलंब = 152, नाभि = (38, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 152, focus = (38, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 152, (38, 0)।"]}}, "maths-sets_Q293": {"correctOption": 2, "explanation": {"en": "v_5(26^125−1) = v_5(25) + v_5(125) = 2 + 3 = 5.", "hi": "LTE से v_5 = 2 + 3 = 5।"}, "steps": {"en": ["Apply LTE for odd prime 5.", "v_p = 2 + 3 = 5."], "hi": ["LTE लगाएँ।", "उत्तर = 5।"]}}, "maths-sets_Q294": {"correctOption": 0, "explanation": {"en": "Max = centre distance + radius = 12.37 + 6 = 18.37.", "hi": "अधिकतम = 12.37 + 6 = 18.37।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 18.37."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 18.37।"]}}, "maths-sets_Q295": {"correctOption": 1, "explanation": {"en": "By Fermat's Little Theorem, 9^12 ≡ 1 (mod 13) ⇒ 9^551 ≡ 9^11 ≡ 3 (mod 13).", "hi": "फर्मा प्रमेय से 9^551 ≡ 3 (mod 13)।"}, "steps": {"en": ["Use 9^12 ≡ 1 (mod 13).", "Remainder = 3."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 3।"]}}, "maths-sets_Q296": {"correctOption": 1, "explanation": {"en": "Max = centre distance + radius = 18.6 + 6 = 24.6.", "hi": "अधिकतम = 18.6 + 6 = 24.6।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 24.6."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 24.6।"]}}, "maths-sets_Q297": {"correctOption": 3, "explanation": {"en": "By Fermat's Little Theorem, 11^16 ≡ 1 (mod 17) ⇒ 11^984 ≡ 11^8 ≡ 16 (mod 17).", "hi": "फर्मा प्रमेय से 11^984 ≡ 16 (mod 17)।"}, "steps": {"en": ["Use 11^16 ≡ 1 (mod 17).", "Remainder = 16."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 16।"]}}, "maths-sets_Q298": {"correctOption": 3, "explanation": {"en": "v_11(34^14641−1) = v_11(33) + v_11(14641) = 1 + 4 = 5.", "hi": "LTE से v_11 = 1 + 4 = 5।"}, "steps": {"en": ["Apply LTE for odd prime 11.", "v_p = 1 + 4 = 5."], "hi": ["LTE लगाएँ।", "उत्तर = 5।"]}}, "maths-sets_Q299": {"correctOption": 1, "explanation": {"en": "C(18, 2) = 153.", "hi": "C(18, 2) = 153।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(18,2) = 153."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 153।"]}}, "maths-sets_Q300": {"correctOption": 0, "explanation": {"en": "Max = centre distance + radius = 15.65 + 5 = 20.65.", "hi": "अधिकतम = 15.65 + 5 = 20.65।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 20.65."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 20.65।"]}}}};})(window);
+(function(w){
+  w.VENU_CHAPTER_MOCK_BANKS = w.VENU_CHAPTER_MOCK_BANKS || {};
+  w.VENU_CHAPTER_MOCK_BANKS["maths-sets"] = {
+  "questions": [
+    {
+      "id": "maths-sets_Q001",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "How many non-empty subsets does a set with 4 elements have?",
+        "hi": "4 अवयवों वाले एक समुच्चय के कितने अरिक्त उपसमुच्चय होते हैं?"
+      },
+      "options": [
+        {
+          "en": "12",
+          "hi": "12"
+        },
+        {
+          "en": "16",
+          "hi": "16"
+        },
+        {
+          "en": "15",
+          "hi": "15"
+        },
+        {
+          "en": "14",
+          "hi": "14"
+        }
+      ]
+    },
+    {
+      "id": "maths-sets_Q002",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "In a survey of 100 students, 50 like Physics, 40 like Chemistry, and 20 like both. How many like neither?",
+        "hi": "100 विद्यार्थियों के सर्वेक्षण में 50 भौतिकी, 40 रसायन तथा 20 दोनों पसंद करते हैं। कितने विद्यार्थी दोनों में से कोई भी पसंद नहीं करते?"
+      },
+      "options": [
+        {
+          "en": "40",
+          "hi": "40"
+        },
+        {
+          "en": "70",
+          "hi": "70"
+        },
+        {
+          "en": "20",
+          "hi": "20"
+        },
+        {
+          "en": "30",
+          "hi": "30"
+        }
+      ]
+    },
+    {
+      "id": "maths-sets_Q003",
+      "difficulty": "Easy",
+      "topic": "Inclusion-Exclusion",
+      "subtopic": "Two-Set Union Cardinality",
+      "question": {
+        "en": "In survey laplace, n(A) = 30, n(B) = 40, and n(A ∩ B) = 11. Find n(A ∪ B).",
+        "hi": "सर्वेक्षण laplace में n(A) = 30, n(B) = 40 तथा n(A ∩ B) = 11 है। n(A ∪ B) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "70",
+          "hi": "70"
+        },
+        {
+          "en": "48",
+          "hi": "48"
+        },
+        {
+          "en": "64",
+          "hi": "64"
+        },
+        {
+          "en": "59",
+          "hi": "59"
+        }
+      ]
+    },
+    {
+      "id": "maths-sets_Q004",
+      "difficulty": "Pro Max",
+      "topic": "Power Sets",
+      "subtopic": "Exponential Subset Equation",
+      "question": {
+        "en": "[Pro Max] Two finite sets in problem laplace have m and n elements. If the total subsets of the first exceed those of the second by 8, find m + n.",
+        "hi": "[Pro Max] समस्या laplace में दो परिमित समुच्चयों में m और n अवयव हैं। यदि पहले के कुल उपसमुच्चय दूसरे से 8 अधिक हैं, तो m + n ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "7",
+          "hi": "7"
+        },
+        {
+          "en": "8",
+          "hi": "8"
+        },
+        {
+          "en": "9",
+          "hi": "9"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        }
+      ]
+    },
+    {
+      "id": "maths-sets_Q005",
+      "difficulty": "Easy",
+      "topic": "Power Sets",
+      "subtopic": "Number of Subsets",
+      "question": {
+        "en": "Set laplace contains 5 distinct elements. How many elements are in its power set P(laplace)?",
+        "hi": "समुच्चय laplace में 5 भिन्न अवयव हैं। इसके घात समुच्चय P(laplace) में कितने अवयव होंगे?"
+      },
+      "options": [
+        {
+          "en": "64",
+          "hi": "64"
+        },
+        {
+          "en": "16",
+          "hi": "16"
+        },
+        {
+          "en": "32",
+          "hi": "32"
+        },
+        {
+          "en": "10",
+          "hi": "10"
+        }
+      ]
+    },
+    {
+      "id": "maths-sets_Q006",
+      "difficulty": "Easy",
+      "topic": "Inclusion-Exclusion",
+      "subtopic": "Two-Set Union Cardinality",
+      "question": {
+        "en": "In survey leibniz, n(A) = 35, n(B) = 40, and n(A ∩ B) = 14. Find n(A ∪ B).",
+        "hi": "सर्वेक्षण leibniz में n(A) = 35, n(B) = 40 तथा n(A ∩ B) = 14 है। n(A ∪ B) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "75",
+          "hi": "75"
+        },
+        {
+          "en": "47",
+          "hi": "47"
+        },
+        {
+          "en": "66",
+          "hi": "66"
+        },
+        {
+          "en": "61",
+          "hi": "61"
+        }
+      ]
+    },
+    {
+      "id": "maths-sets_Q007",
+      "difficulty": "Hard",
+      "topic": "Inclusion-Exclusion",
+      "subtopic": "Minimum Intersection Bound",
+      "question": {
+        "en": "In group laplace of 80 students, 40 study Physics and 43 study Mathematics. What is the minimum possible number of students studying both?",
+        "hi": "80 छात्रों के समूह laplace में 40 भौतिकी और 43 गणित पढ़ते हैं। दोनों विषय पढ़ने वाले छात्रों की न्यूनतम संभावित संख्या क्या है?"
+      },
+      "options": [
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "8",
+          "hi": "8"
+        },
+        {
+          "en": "40",
+          "hi": "40"
+        },
+        {
+          "en": "13",
+          "hi": "13"
+        }
+      ]
+    },
+    {
+      "id": "maths-sets_Q008",
+      "difficulty": "Easy",
+      "topic": "Power Sets",
+      "subtopic": "Number of Subsets",
+      "question": {
+        "en": "Set leibniz contains 6 distinct elements. How many elements are in its power set P(leibniz)?",
+        "hi": "समुच्चय leibniz में 6 भिन्न अवयव हैं। इसके घात समुच्चय P(leibniz) में कितने अवयव होंगे?"
+      },
+      "options": [
+        {
+          "en": "128",
+          "hi": "128"
+        },
+        {
+          "en": "32",
+          "hi": "32"
+        },
+        {
+          "en": "64",
+          "hi": "64"
+        },
+        {
+          "en": "12",
+          "hi": "12"
+        }
+      ]
+    },
+    {
+      "id": "maths-sets_Q009",
+      "difficulty": "Hard",
+      "topic": "Subsets & Counting",
+      "subtopic": "Supersets of a Fixed Subset",
+      "question": {
+        "en": "In domain laplace, set U has 6 elements and a fixed subset B has 4 elements. How many subsets S of U satisfy B ⊆ S ⊆ U?",
+        "hi": "प्रांत laplace में समुच्चय U में 6 अवयव हैं और इसके एक निश्चित उपसमुच्चय B में 4 अवयव हैं। U के कितने उपसमुच्चय S शर्त B ⊆ S ⊆ U को संतुष्ट करते हैं?"
+      },
+      "options": [
+        {
+          "en": "64",
+          "hi": "64"
+        },
+        {
+          "en": "16",
+          "hi": "16"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "8",
+          "hi": "8"
+        }
+      ]
+    },
+    {
+      "id": "maths-sets_Q010",
+      "difficulty": "Hard",
+      "topic": "Inclusion-Exclusion",
+      "subtopic": "Minimum Intersection Bound",
+      "question": {
+        "en": "In group leibniz of 90 students, 43 study Physics and 43 study Mathematics. What is the minimum possible number of students studying both?",
+        "hi": "90 छात्रों के समूह leibniz में 43 भौतिकी और 43 गणित पढ़ते हैं। दोनों विषय पढ़ने वाले छात्रों की न्यूनतम संभावित संख्या क्या है?"
+      },
+      "options": [
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "43",
+          "hi": "43"
+        },
+        {
+          "en": "10",
+          "hi": "10"
+        },
+        {
+          "en": "0",
+          "hi": "0"
+        }
+      ]
+    },
+    {
+      "id": "maths-sets_Q011",
+      "difficulty": "Easy",
+      "topic": "Set Theory",
+      "subtopic": "Laws & Subsets",
+      "question": {
+        "en": "If A is a subset of B (A ⊆ B), what is A ∪ B equal to?",
+        "hi": "यदि A, B का उपसमुच्चय है (A ⊆ B), तो A ∪ B किसके बराबर है?"
+      },
+      "options": [
+        {
+          "en": "A",
+          "hi": "A"
+        },
+        {
+          "en": "B",
+          "hi": "B"
+        },
+        {
+          "en": "A ∩ B",
+          "hi": "A ∩ B"
+        },
+        {
+          "en": "∅",
+          "hi": "∅"
+        }
+      ]
+    },
+    {
+      "id": "maths-sets_Q012",
+      "difficulty": "Hard",
+      "topic": "Subsets & Counting",
+      "subtopic": "Supersets of a Fixed Subset",
+      "question": {
+        "en": "In domain leibniz, set U has 7 elements and a fixed subset B has 2 elements. How many subsets S of U satisfy B ⊆ S ⊆ U?",
+        "hi": "प्रांत leibniz में समुच्चय U में 7 अवयव हैं और इसके एक निश्चित उपसमुच्चय B में 2 अवयव हैं। U के कितने उपसमुच्चय S शर्त B ⊆ S ⊆ U को संतुष्ट करते हैं?"
+      },
+      "options": [
+        {
+          "en": "128",
+          "hi": "128"
+        },
+        {
+          "en": "32",
+          "hi": "32"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "64",
+          "hi": "64"
+        }
+      ]
+    },
+    {
+      "id": "maths-sets_Q013",
+      "difficulty": "Easy",
+      "topic": "Set Theory",
+      "subtopic": "Laws & Subsets",
+      "question": {
+        "en": "Which law is expressed by (A ∪ B)' = A' ∩ B'?",
+        "hi": "समुच्चय सर्वसमिका (A ∪ B)' = A' ∩ B' किस नियम को व्यक्त करती है?"
+      },
+      "options": [
+        {
+          "en": "Distributive law",
+          "hi": "वितरण नियम"
+        },
+        {
+          "en": "Associative law",
+          "hi": "साहचर्य नियम"
+        },
+        {
+          "en": "Idempotent law",
+          "hi": "वर्गसम नियम"
+        },
+        {
+          "en": "De Morgan's law",
+          "hi": "डी मॉर्गन का नियम"
+        }
+      ]
+    },
+    {
+      "id": "maths-sets_Q014",
+      "difficulty": "Pro Max",
+      "topic": "Power Sets",
+      "subtopic": "Exponential Subset Equation",
+      "question": {
+        "en": "[Pro Max] Two finite sets in problem leibniz have m and n elements. If the total subsets of the first exceed those of the second by 16, find m + n.",
+        "hi": "[Pro Max] समस्या leibniz में दो परिमित समुच्चयों में m और n अवयव हैं। यदि पहले के कुल उपसमुच्चय दूसरे से 16 अधिक हैं, तो m + n ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "9",
+          "hi": "9"
+        },
+        {
+          "en": "10",
+          "hi": "10"
+        },
+        {
+          "en": "11",
+          "hi": "11"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        }
+      ]
+    },
+    {
+      "id": "maths-sets_Q015",
+      "difficulty": "Easy",
+      "topic": "Set Theory",
+      "subtopic": "Laws & Subsets",
+      "question": {
+        "en": "What is the symmetric difference A Δ B defined as?",
+        "hi": "सममित अंतर A Δ B को किस रूप में परिभाषित किया जाता है?"
+      },
+      "options": [
+        {
+          "en": "(A − B) ∪ (B − A)",
+          "hi": "(A − B) ∪ (B − A)"
+        },
+        {
+          "en": "(A ∪ B) ∩ (A ∩ B)",
+          "hi": "(A ∪ B) ∩ (A ∩ B)"
+        },
+        {
+          "en": "(A − B) ∩ (B − A)",
+          "hi": "(A − B) ∩ (B − A)"
+        },
+        {
+          "en": "A' ∪ B'",
+          "hi": "A' ∪ B'"
+        }
+      ]
+    },
+    {
+      "id": "maths-sets_Q016",
+      "difficulty": "Easy",
+      "topic": "Inclusion-Exclusion",
+      "subtopic": "Two-Set Union Cardinality",
+      "question": {
+        "en": "In survey mersenne, n(A) = 40, n(B) = 40, and n(A ∩ B) = 5. Find n(A ∪ B).",
+        "hi": "सर्वेक्षण mersenne में n(A) = 40, n(B) = 40 तथा n(A ∩ B) = 5 है। n(A ∪ B) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "80",
+          "hi": "80"
+        },
+        {
+          "en": "75",
+          "hi": "75"
+        },
+        {
+          "en": "70",
+          "hi": "70"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        }
+      ]
+    },
+    {
+      "id": "maths-sets_Q017",
+      "difficulty": "Medium",
+      "topic": "Set Theory",
+      "subtopic": "Laws & Subsets",
+      "question": {
+        "en": "For any finite set A with n elements, what is the number of non-empty proper subsets of A?",
+        "hi": "n अवयवों वाले किसी परिमित समुच्चय A के अरिक्त उचित उपसमुच्चयों की संख्या क्या होती है?"
+      },
+      "options": [
+        {
+          "en": "2ⁿ − 2",
+          "hi": "2ⁿ − 2"
+        },
+        {
+          "en": "2ⁿ − 1",
+          "hi": "2ⁿ − 1"
+        },
+        {
+          "en": "2ⁿ",
+          "hi": "2ⁿ"
+        },
+        {
+          "en": "2ⁿ⁻¹ − 1",
+          "hi": "2ⁿ⁻¹ − 1"
+        }
+      ]
+    },
+    {
+      "id": "maths-sets_Q018",
+      "difficulty": "Easy",
+      "topic": "Power Sets",
+      "subtopic": "Number of Subsets",
+      "question": {
+        "en": "Set mersenne contains 7 distinct elements. How many elements are in its power set P(mersenne)?",
+        "hi": "समुच्चय mersenne में 7 भिन्न अवयव हैं। इसके घात समुच्चय P(mersenne) में कितने अवयव होंगे?"
+      },
+      "options": [
+        {
+          "en": "256",
+          "hi": "256"
+        },
+        {
+          "en": "64",
+          "hi": "64"
+        },
+        {
+          "en": "14",
+          "hi": "14"
+        },
+        {
+          "en": "128",
+          "hi": "128"
+        }
+      ]
+    },
+    {
+      "id": "maths-sets_Q019",
+      "difficulty": "Easy",
+      "topic": "Inclusion-Exclusion",
+      "subtopic": "Two-Set Union Cardinality",
+      "question": {
+        "en": "In survey alpha, n(A) = 20, n(B) = 25, and n(A ∩ B) = 5. Find n(A ∪ B).",
+        "hi": "सर्वेक्षण alpha में n(A) = 20, n(B) = 25 तथा n(A ∩ B) = 5 है। n(A ∪ B) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "45",
+          "hi": "45"
+        },
+        {
+          "en": "40",
+          "hi": "40"
+        },
+        {
+          "en": "35",
+          "hi": "35"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        }
+      ]
+    },
+    {
+      "id": "maths-sets_Q020",
+      "difficulty": "Hard",
+      "topic": "Inclusion-Exclusion",
+      "subtopic": "Minimum Intersection Bound",
+      "question": {
+        "en": "In group mersenne of 60 students, 46 study Physics and 43 study Mathematics. What is the minimum possible number of students studying both?",
+        "hi": "60 छात्रों के समूह mersenne में 46 भौतिकी और 43 गणित पढ़ते हैं। दोनों विषय पढ़ने वाले छात्रों की न्यूनतम संभावित संख्या क्या है?"
+      },
+      "options": [
+        {
+          "en": "34",
+          "hi": "34"
+        },
+        {
+          "en": "43",
+          "hi": "43"
+        },
+        {
+          "en": "29",
+          "hi": "29"
+        },
+        {
+          "en": "39",
+          "hi": "39"
+        }
+      ]
+    },
+    {
+      "id": "maths-sets_Q021",
+      "difficulty": "Easy",
+      "topic": "Power Sets",
+      "subtopic": "Number of Subsets",
+      "question": {
+        "en": "Set alpha contains 3 distinct elements. How many elements are in its power set P(alpha)?",
+        "hi": "समुच्चय alpha में 3 भिन्न अवयव हैं। इसके घात समुच्चय P(alpha) में कितने अवयव होंगे?"
+      },
+      "options": [
+        {
+          "en": "8",
+          "hi": "8"
+        },
+        {
+          "en": "16",
+          "hi": "16"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        }
+      ]
+    },
+    {
+      "id": "maths-sets_Q022",
+      "difficulty": "Hard",
+      "topic": "Subsets & Counting",
+      "subtopic": "Supersets of a Fixed Subset",
+      "question": {
+        "en": "In domain mersenne, set U has 8 elements and a fixed subset B has 3 elements. How many subsets S of U satisfy B ⊆ S ⊆ U?",
+        "hi": "प्रांत mersenne में समुच्चय U में 8 अवयव हैं और इसके एक निश्चित उपसमुच्चय B में 3 अवयव हैं। U के कितने उपसमुच्चय S शर्त B ⊆ S ⊆ U को संतुष्ट करते हैं?"
+      },
+      "options": [
+        {
+          "en": "256",
+          "hi": "256"
+        },
+        {
+          "en": "8",
+          "hi": "8"
+        },
+        {
+          "en": "64",
+          "hi": "64"
+        },
+        {
+          "en": "32",
+          "hi": "32"
+        }
+      ]
+    },
+    {
+      "id": "maths-sets_Q023",
+      "difficulty": "Hard",
+      "topic": "Inclusion-Exclusion",
+      "subtopic": "Minimum Intersection Bound",
+      "question": {
+        "en": "In group alpha of 60 students, 40 study Physics and 35 study Mathematics. What is the minimum possible number of students studying both?",
+        "hi": "60 छात्रों के समूह alpha में 40 भौतिकी और 35 गणित पढ़ते हैं। दोनों विषय पढ़ने वाले छात्रों की न्यूनतम संभावित संख्या क्या है?"
+      },
+      "options": [
+        {
+          "en": "20",
+          "hi": "20"
+        },
+        {
+          "en": "35",
+          "hi": "35"
+        },
+        {
+          "en": "15",
+          "hi": "15"
+        },
+        {
+          "en": "25",
+          "hi": "25"
+        }
+      ]
+    },
+    {
+      "id": "maths-sets_Q024",
+      "difficulty": "Pro Max",
+      "topic": "Power Sets",
+      "subtopic": "Exponential Subset Equation",
+      "question": {
+        "en": "[Pro Max] Two finite sets in problem mersenne have m and n elements. If the total subsets of the first exceed those of the second by 6, find m + n.",
+        "hi": "[Pro Max] समस्या mersenne में दो परिमित समुच्चयों में m और n अवयव हैं। यदि पहले के कुल उपसमुच्चय दूसरे से 6 अधिक हैं, तो m + n ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        }
+      ]
+    },
+    {
+      "id": "maths-sets_Q025",
+      "difficulty": "Hard",
+      "topic": "Subsets & Counting",
+      "subtopic": "Supersets of a Fixed Subset",
+      "question": {
+        "en": "In domain alpha, set U has 6 elements and a fixed subset B has 2 elements. How many subsets S of U satisfy B ⊆ S ⊆ U?",
+        "hi": "प्रांत alpha में समुच्चय U में 6 अवयव हैं और इसके एक निश्चित उपसमुच्चय B में 2 अवयव हैं। U के कितने उपसमुच्चय S शर्त B ⊆ S ⊆ U को संतुष्ट करते हैं?"
+      },
+      "options": [
+        {
+          "en": "64",
+          "hi": "64"
+        },
+        {
+          "en": "16",
+          "hi": "16"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "32",
+          "hi": "32"
+        }
+      ]
+    },
+    {
+      "id": "maths-sets_Q026",
+      "difficulty": "Pro Max",
+      "topic": "Power Sets",
+      "subtopic": "Exponential Subset Equation",
+      "question": {
+        "en": "[Pro Max] Two finite sets in problem alpha have m and n elements. If the total subsets of the first exceed those of the second by 2, find m + n.",
+        "hi": "[Pro Max] समस्या alpha में दो परिमित समुच्चयों में m और n अवयव हैं। यदि पहले के कुल उपसमुच्चय दूसरे से 2 अधिक हैं, तो m + n ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        }
+      ]
+    },
+    {
+      "id": "maths-sets_Q027",
+      "difficulty": "Easy",
+      "topic": "Inclusion-Exclusion",
+      "subtopic": "Two-Set Union Cardinality",
+      "question": {
+        "en": "In survey beta, n(A) = 25, n(B) = 25, and n(A ∩ B) = 8. Find n(A ∪ B).",
+        "hi": "सर्वेक्षण beta में n(A) = 25, n(B) = 25 तथा n(A ∩ B) = 8 है। n(A ∪ B) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "50",
+          "hi": "50"
+        },
+        {
+          "en": "34",
+          "hi": "34"
+        },
+        {
+          "en": "47",
+          "hi": "47"
+        },
+        {
+          "en": "42",
+          "hi": "42"
+        }
+      ]
+    },
+    {
+      "id": "maths-sets_Q028",
+      "difficulty": "Easy",
+      "topic": "Power Sets",
+      "subtopic": "Number of Subsets",
+      "question": {
+        "en": "Set beta contains 4 distinct elements. How many elements are in its power set P(beta)?",
+        "hi": "समुच्चय beta में 4 भिन्न अवयव हैं। इसके घात समुच्चय P(beta) में कितने अवयव होंगे?"
+      },
+      "options": [
+        {
+          "en": "32",
+          "hi": "32"
+        },
+        {
+          "en": "16",
+          "hi": "16"
+        },
+        {
+          "en": "8",
+          "hi": "8"
+        },
+        {
+          "en": "15",
+          "hi": "15"
+        }
+      ]
+    },
+    {
+      "id": "maths-sets_Q029",
+      "difficulty": "Hard",
+      "topic": "Inclusion-Exclusion",
+      "subtopic": "Minimum Intersection Bound",
+      "question": {
+        "en": "In group beta of 70 students, 43 study Physics and 35 study Mathematics. What is the minimum possible number of students studying both?",
+        "hi": "70 छात्रों के समूह beta में 43 भौतिकी और 35 गणित पढ़ते हैं। दोनों विषय पढ़ने वाले छात्रों की न्यूनतम संभावित संख्या क्या है?"
+      },
+      "options": [
+        {
+          "en": "13",
+          "hi": "13"
+        },
+        {
+          "en": "35",
+          "hi": "35"
+        },
+        {
+          "en": "18",
+          "hi": "18"
+        },
+        {
+          "en": "8",
+          "hi": "8"
+        }
+      ]
+    },
+    {
+      "id": "maths-sets_Q030",
+      "difficulty": "Hard",
+      "topic": "Subsets & Counting",
+      "subtopic": "Supersets of a Fixed Subset",
+      "question": {
+        "en": "In domain beta, set U has 7 elements and a fixed subset B has 3 elements. How many subsets S of U satisfy B ⊆ S ⊆ U?",
+        "hi": "प्रांत beta में समुच्चय U में 7 अवयव हैं और इसके एक निश्चित उपसमुच्चय B में 3 अवयव हैं। U के कितने उपसमुच्चय S शर्त B ⊆ S ⊆ U को संतुष्ट करते हैं?"
+      },
+      "options": [
+        {
+          "en": "128",
+          "hi": "128"
+        },
+        {
+          "en": "8",
+          "hi": "8"
+        },
+        {
+          "en": "32",
+          "hi": "32"
+        },
+        {
+          "en": "16",
+          "hi": "16"
+        }
+      ]
+    },
+    {
+      "id": "maths-sets_Q031",
+      "difficulty": "Pro Max",
+      "topic": "Power Sets",
+      "subtopic": "Exponential Subset Equation",
+      "question": {
+        "en": "[Pro Max] Two finite sets in problem beta have m and n elements. If the total subsets of the first exceed those of the second by 4, find m + n.",
+        "hi": "[Pro Max] समस्या beta में दो परिमित समुच्चयों में m और n अवयव हैं। यदि पहले के कुल उपसमुच्चय दूसरे से 4 अधिक हैं, तो m + n ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "7",
+          "hi": "7"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        }
+      ]
+    },
+    {
+      "id": "maths-sets_Q032",
+      "difficulty": "Easy",
+      "topic": "Inclusion-Exclusion",
+      "subtopic": "Two-Set Union Cardinality",
+      "question": {
+        "en": "In survey gamma, n(A) = 30, n(B) = 25, and n(A ∩ B) = 11. Find n(A ∪ B).",
+        "hi": "सर्वेक्षण gamma में n(A) = 30, n(B) = 25 तथा n(A ∩ B) = 11 है। n(A ∪ B) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "55",
+          "hi": "55"
+        },
+        {
+          "en": "33",
+          "hi": "33"
+        },
+        {
+          "en": "44",
+          "hi": "44"
+        },
+        {
+          "en": "49",
+          "hi": "49"
+        }
+      ]
+    },
+    {
+      "id": "maths-sets_Q033",
+      "difficulty": "Easy",
+      "topic": "Power Sets",
+      "subtopic": "Number of Subsets",
+      "question": {
+        "en": "Set gamma contains 5 distinct elements. How many elements are in its power set P(gamma)?",
+        "hi": "समुच्चय gamma में 5 भिन्न अवयव हैं। इसके घात समुच्चय P(gamma) में कितने अवयव होंगे?"
+      },
+      "options": [
+        {
+          "en": "64",
+          "hi": "64"
+        },
+        {
+          "en": "32",
+          "hi": "32"
+        },
+        {
+          "en": "16",
+          "hi": "16"
+        },
+        {
+          "en": "10",
+          "hi": "10"
+        }
+      ]
+    },
+    {
+      "id": "maths-sets_Q034",
+      "difficulty": "Hard",
+      "topic": "Inclusion-Exclusion",
+      "subtopic": "Minimum Intersection Bound",
+      "question": {
+        "en": "In group gamma of 80 students, 46 study Physics and 35 study Mathematics. What is the minimum possible number of students studying both?",
+        "hi": "80 छात्रों के समूह gamma में 46 भौतिकी और 35 गणित पढ़ते हैं। दोनों विषय पढ़ने वाले छात्रों की न्यूनतम संभावित संख्या क्या है?"
+      },
+      "options": [
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        },
+        {
+          "en": "35",
+          "hi": "35"
+        },
+        {
+          "en": "11",
+          "hi": "11"
+        }
+      ]
+    },
+    {
+      "id": "maths-sets_Q035",
+      "difficulty": "Hard",
+      "topic": "Subsets & Counting",
+      "subtopic": "Supersets of a Fixed Subset",
+      "question": {
+        "en": "In domain gamma, set U has 8 elements and a fixed subset B has 4 elements. How many subsets S of U satisfy B ⊆ S ⊆ U?",
+        "hi": "प्रांत gamma में समुच्चय U में 8 अवयव हैं और इसके एक निश्चित उपसमुच्चय B में 4 अवयव हैं। U के कितने उपसमुच्चय S शर्त B ⊆ S ⊆ U को संतुष्ट करते हैं?"
+      },
+      "options": [
+        {
+          "en": "16",
+          "hi": "16"
+        },
+        {
+          "en": "256",
+          "hi": "256"
+        },
+        {
+          "en": "32",
+          "hi": "32"
+        },
+        {
+          "en": "8",
+          "hi": "8"
+        }
+      ]
+    },
+    {
+      "id": "maths-sets_Q036",
+      "difficulty": "Pro Max",
+      "topic": "Power Sets",
+      "subtopic": "Exponential Subset Equation",
+      "question": {
+        "en": "[Pro Max] Two finite sets in problem gamma have m and n elements. If the total subsets of the first exceed those of the second by 8, find m + n.",
+        "hi": "[Pro Max] समस्या gamma में दो परिमित समुच्चयों में m और n अवयव हैं। यदि पहले के कुल उपसमुच्चय दूसरे से 8 अधिक हैं, तो m + n ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "7",
+          "hi": "7"
+        },
+        {
+          "en": "8",
+          "hi": "8"
+        },
+        {
+          "en": "9",
+          "hi": "9"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        }
+      ]
+    },
+    {
+      "id": "maths-sets_Q037",
+      "difficulty": "Easy",
+      "topic": "Inclusion-Exclusion",
+      "subtopic": "Two-Set Union Cardinality",
+      "question": {
+        "en": "In survey delta, n(A) = 35, n(B) = 25, and n(A ∩ B) = 14. Find n(A ∪ B).",
+        "hi": "सर्वेक्षण delta में n(A) = 35, n(B) = 25 तथा n(A ∩ B) = 14 है। n(A ∪ B) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "60",
+          "hi": "60"
+        },
+        {
+          "en": "46",
+          "hi": "46"
+        },
+        {
+          "en": "32",
+          "hi": "32"
+        },
+        {
+          "en": "51",
+          "hi": "51"
+        }
+      ]
+    },
+    {
+      "id": "maths-sets_Q038",
+      "difficulty": "Easy",
+      "topic": "Power Sets",
+      "subtopic": "Number of Subsets",
+      "question": {
+        "en": "Set delta contains 6 distinct elements. How many elements are in its power set P(delta)?",
+        "hi": "समुच्चय delta में 6 भिन्न अवयव हैं। इसके घात समुच्चय P(delta) में कितने अवयव होंगे?"
+      },
+      "options": [
+        {
+          "en": "128",
+          "hi": "128"
+        },
+        {
+          "en": "32",
+          "hi": "32"
+        },
+        {
+          "en": "64",
+          "hi": "64"
+        },
+        {
+          "en": "12",
+          "hi": "12"
+        }
+      ]
+    },
+    {
+      "id": "maths-sets_Q039",
+      "difficulty": "Hard",
+      "topic": "Inclusion-Exclusion",
+      "subtopic": "Minimum Intersection Bound",
+      "question": {
+        "en": "In group delta of 90 students, 49 study Physics and 35 study Mathematics. What is the minimum possible number of students studying both?",
+        "hi": "90 छात्रों के समूह delta में 49 भौतिकी और 35 गणित पढ़ते हैं। दोनों विषय पढ़ने वाले छात्रों की न्यूनतम संभावित संख्या क्या है?"
+      },
+      "options": [
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "0",
+          "hi": "0"
+        },
+        {
+          "en": "35",
+          "hi": "35"
+        },
+        {
+          "en": "10",
+          "hi": "10"
+        }
+      ]
+    },
+    {
+      "id": "maths-sets_Q040",
+      "difficulty": "Hard",
+      "topic": "Subsets & Counting",
+      "subtopic": "Supersets of a Fixed Subset",
+      "question": {
+        "en": "In domain delta, set U has 9 elements and a fixed subset B has 2 elements. How many subsets S of U satisfy B ⊆ S ⊆ U?",
+        "hi": "प्रांत delta में समुच्चय U में 9 अवयव हैं और इसके एक निश्चित उपसमुच्चय B में 2 अवयव हैं। U के कितने उपसमुच्चय S शर्त B ⊆ S ⊆ U को संतुष्ट करते हैं?"
+      },
+      "options": [
+        {
+          "en": "512",
+          "hi": "512"
+        },
+        {
+          "en": "128",
+          "hi": "128"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "256",
+          "hi": "256"
+        }
+      ]
+    },
+    {
+      "id": "maths-sets_Q041",
+      "difficulty": "Pro Max",
+      "topic": "Power Sets",
+      "subtopic": "Exponential Subset Equation",
+      "question": {
+        "en": "[Pro Max] Two finite sets in problem delta have m and n elements. If the total subsets of the first exceed those of the second by 16, find m + n.",
+        "hi": "[Pro Max] समस्या delta में दो परिमित समुच्चयों में m और n अवयव हैं। यदि पहले के कुल उपसमुच्चय दूसरे से 16 अधिक हैं, तो m + n ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "10",
+          "hi": "10"
+        },
+        {
+          "en": "9",
+          "hi": "9"
+        },
+        {
+          "en": "11",
+          "hi": "11"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        }
+      ]
+    },
+    {
+      "id": "maths-sets_Q042",
+      "difficulty": "Easy",
+      "topic": "Inclusion-Exclusion",
+      "subtopic": "Two-Set Union Cardinality",
+      "question": {
+        "en": "In survey epsilon, n(A) = 40, n(B) = 25, and n(A ∩ B) = 5. Find n(A ∪ B).",
+        "hi": "सर्वेक्षण epsilon में n(A) = 40, n(B) = 25 तथा n(A ∩ B) = 5 है। n(A ∪ B) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "65",
+          "hi": "65"
+        },
+        {
+          "en": "55",
+          "hi": "55"
+        },
+        {
+          "en": "60",
+          "hi": "60"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        }
+      ]
+    },
+    {
+      "id": "maths-sets_Q043",
+      "difficulty": "Easy",
+      "topic": "Power Sets",
+      "subtopic": "Number of Subsets",
+      "question": {
+        "en": "Set epsilon contains 7 distinct elements. How many elements are in its power set P(epsilon)?",
+        "hi": "समुच्चय epsilon में 7 भिन्न अवयव हैं। इसके घात समुच्चय P(epsilon) में कितने अवयव होंगे?"
+      },
+      "options": [
+        {
+          "en": "256",
+          "hi": "256"
+        },
+        {
+          "en": "128",
+          "hi": "128"
+        },
+        {
+          "en": "64",
+          "hi": "64"
+        },
+        {
+          "en": "14",
+          "hi": "14"
+        }
+      ]
+    },
+    {
+      "id": "maths-sets_Q044",
+      "difficulty": "Hard",
+      "topic": "Inclusion-Exclusion",
+      "subtopic": "Minimum Intersection Bound",
+      "question": {
+        "en": "In group epsilon of 60 students, 52 study Physics and 35 study Mathematics. What is the minimum possible number of students studying both?",
+        "hi": "60 छात्रों के समूह epsilon में 52 भौतिकी और 35 गणित पढ़ते हैं। दोनों विषय पढ़ने वाले छात्रों की न्यूनतम संभावित संख्या क्या है?"
+      },
+      "options": [
+        {
+          "en": "32",
+          "hi": "32"
+        },
+        {
+          "en": "35",
+          "hi": "35"
+        },
+        {
+          "en": "37",
+          "hi": "37"
+        },
+        {
+          "en": "27",
+          "hi": "27"
+        }
+      ]
+    },
+    {
+      "id": "maths-sets_Q045",
+      "difficulty": "Hard",
+      "topic": "Subsets & Counting",
+      "subtopic": "Supersets of a Fixed Subset",
+      "question": {
+        "en": "In domain epsilon, set U has 10 elements and a fixed subset B has 3 elements. How many subsets S of U satisfy B ⊆ S ⊆ U?",
+        "hi": "प्रांत epsilon में समुच्चय U में 10 अवयव हैं और इसके एक निश्चित उपसमुच्चय B में 3 अवयव हैं। U के कितने उपसमुच्चय S शर्त B ⊆ S ⊆ U को संतुष्ट करते हैं?"
+      },
+      "options": [
+        {
+          "en": "128",
+          "hi": "128"
+        },
+        {
+          "en": "1024",
+          "hi": "1024"
+        },
+        {
+          "en": "8",
+          "hi": "8"
+        },
+        {
+          "en": "256",
+          "hi": "256"
+        }
+      ]
+    },
+    {
+      "id": "maths-sets_Q046",
+      "difficulty": "Pro Max",
+      "topic": "Power Sets",
+      "subtopic": "Exponential Subset Equation",
+      "question": {
+        "en": "[Pro Max] Two finite sets in problem epsilon have m and n elements. If the total subsets of the first exceed those of the second by 6, find m + n.",
+        "hi": "[Pro Max] समस्या epsilon में दो परिमित समुच्चयों में m और n अवयव हैं। यदि पहले के कुल उपसमुच्चय दूसरे से 6 अधिक हैं, तो m + n ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        }
+      ]
+    },
+    {
+      "id": "maths-sets_Q047",
+      "difficulty": "Easy",
+      "topic": "Inclusion-Exclusion",
+      "subtopic": "Two-Set Union Cardinality",
+      "question": {
+        "en": "In survey zeta, n(A) = 45, n(B) = 25, and n(A ∩ B) = 8. Find n(A ∪ B).",
+        "hi": "सर्वेक्षण zeta में n(A) = 45, n(B) = 25 तथा n(A ∩ B) = 8 है। n(A ∪ B) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "62",
+          "hi": "62"
+        },
+        {
+          "en": "70",
+          "hi": "70"
+        },
+        {
+          "en": "54",
+          "hi": "54"
+        },
+        {
+          "en": "67",
+          "hi": "67"
+        }
+      ]
+    },
+    {
+      "id": "maths-sets_Q048",
+      "difficulty": "Easy",
+      "topic": "Power Sets",
+      "subtopic": "Number of Subsets",
+      "question": {
+        "en": "Set zeta contains 8 distinct elements. How many elements are in its power set P(zeta)?",
+        "hi": "समुच्चय zeta में 8 भिन्न अवयव हैं। इसके घात समुच्चय P(zeta) में कितने अवयव होंगे?"
+      },
+      "options": [
+        {
+          "en": "512",
+          "hi": "512"
+        },
+        {
+          "en": "128",
+          "hi": "128"
+        },
+        {
+          "en": "256",
+          "hi": "256"
+        },
+        {
+          "en": "16",
+          "hi": "16"
+        }
+      ]
+    },
+    {
+      "id": "maths-sets_Q049",
+      "difficulty": "Hard",
+      "topic": "Inclusion-Exclusion",
+      "subtopic": "Minimum Intersection Bound",
+      "question": {
+        "en": "In group zeta of 70 students, 40 study Physics and 39 study Mathematics. What is the minimum possible number of students studying both?",
+        "hi": "70 छात्रों के समूह zeta में 40 भौतिकी और 39 गणित पढ़ते हैं। दोनों विषय पढ़ने वाले छात्रों की न्यूनतम संभावित संख्या क्या है?"
+      },
+      "options": [
+        {
+          "en": "9",
+          "hi": "9"
+        },
+        {
+          "en": "14",
+          "hi": "14"
+        },
+        {
+          "en": "39",
+          "hi": "39"
+        },
+        {
+          "en": "19",
+          "hi": "19"
+        }
+      ]
+    },
+    {
+      "id": "maths-sets_Q050",
+      "difficulty": "Hard",
+      "topic": "Subsets & Counting",
+      "subtopic": "Supersets of a Fixed Subset",
+      "question": {
+        "en": "In domain zeta, set U has 6 elements and a fixed subset B has 4 elements. How many subsets S of U satisfy B ⊆ S ⊆ U?",
+        "hi": "प्रांत zeta में समुच्चय U में 6 अवयव हैं और इसके एक निश्चित उपसमुच्चय B में 4 अवयव हैं। U के कितने उपसमुच्चय S शर्त B ⊆ S ⊆ U को संतुष्ट करते हैं?"
+      },
+      "options": [
+        {
+          "en": "64",
+          "hi": "64"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "16",
+          "hi": "16"
+        },
+        {
+          "en": "8",
+          "hi": "8"
+        }
+      ]
+    },
+    {
+      "id": "maths-sets_Q051",
+      "difficulty": "Pro Max",
+      "topic": "Power Sets",
+      "subtopic": "Exponential Subset Equation",
+      "question": {
+        "en": "[Pro Max] Two finite sets in problem zeta have m and n elements. If the total subsets of the first exceed those of the second by 12, find m + n.",
+        "hi": "[Pro Max] समस्या zeta में दो परिमित समुच्चयों में m और n अवयव हैं। यदि पहले के कुल उपसमुच्चय दूसरे से 12 अधिक हैं, तो m + n ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "7",
+          "hi": "7"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "8",
+          "hi": "8"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        }
+      ]
+    },
+    {
+      "id": "maths-sets_Q052",
+      "difficulty": "Easy",
+      "topic": "Inclusion-Exclusion",
+      "subtopic": "Two-Set Union Cardinality",
+      "question": {
+        "en": "In survey eta, n(A) = 20, n(B) = 30, and n(A ∩ B) = 11. Find n(A ∪ B).",
+        "hi": "सर्वेक्षण eta में n(A) = 20, n(B) = 30 तथा n(A ∩ B) = 11 है। n(A ∪ B) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "39",
+          "hi": "39"
+        },
+        {
+          "en": "50",
+          "hi": "50"
+        },
+        {
+          "en": "28",
+          "hi": "28"
+        },
+        {
+          "en": "44",
+          "hi": "44"
+        }
+      ]
+    },
+    {
+      "id": "maths-sets_Q053",
+      "difficulty": "Easy",
+      "topic": "Power Sets",
+      "subtopic": "Number of Subsets",
+      "question": {
+        "en": "Set eta contains 3 distinct elements. How many elements are in its power set P(eta)?",
+        "hi": "समुच्चय eta में 3 भिन्न अवयव हैं। इसके घात समुच्चय P(eta) में कितने अवयव होंगे?"
+      },
+      "options": [
+        {
+          "en": "16",
+          "hi": "16"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "8",
+          "hi": "8"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        }
+      ]
+    },
+    {
+      "id": "maths-sets_Q054",
+      "difficulty": "Hard",
+      "topic": "Inclusion-Exclusion",
+      "subtopic": "Minimum Intersection Bound",
+      "question": {
+        "en": "In group eta of 80 students, 43 study Physics and 39 study Mathematics. What is the minimum possible number of students studying both?",
+        "hi": "80 छात्रों के समूह eta में 43 भौतिकी और 39 गणित पढ़ते हैं। दोनों विषय पढ़ने वाले छात्रों की न्यूनतम संभावित संख्या क्या है?"
+      },
+      "options": [
+        {
+          "en": "7",
+          "hi": "7"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "39",
+          "hi": "39"
+        },
+        {
+          "en": "12",
+          "hi": "12"
+        }
+      ]
+    },
+    {
+      "id": "maths-sets_Q055",
+      "difficulty": "Hard",
+      "topic": "Subsets & Counting",
+      "subtopic": "Supersets of a Fixed Subset",
+      "question": {
+        "en": "In domain eta, set U has 7 elements and a fixed subset B has 2 elements. How many subsets S of U satisfy B ⊆ S ⊆ U?",
+        "hi": "प्रांत eta में समुच्चय U में 7 अवयव हैं और इसके एक निश्चित उपसमुच्चय B में 2 अवयव हैं। U के कितने उपसमुच्चय S शर्त B ⊆ S ⊆ U को संतुष्ट करते हैं?"
+      },
+      "options": [
+        {
+          "en": "128",
+          "hi": "128"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "64",
+          "hi": "64"
+        },
+        {
+          "en": "32",
+          "hi": "32"
+        }
+      ]
+    },
+    {
+      "id": "maths-sets_Q056",
+      "difficulty": "Pro Max",
+      "topic": "Power Sets",
+      "subtopic": "Exponential Subset Equation",
+      "question": {
+        "en": "[Pro Max] Two finite sets in problem eta have m and n elements. If the total subsets of the first exceed those of the second by 24, find m + n.",
+        "hi": "[Pro Max] समस्या eta में दो परिमित समुच्चयों में m और n अवयव हैं। यदि पहले के कुल उपसमुच्चय दूसरे से 24 अधिक हैं, तो m + n ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "9",
+          "hi": "9"
+        },
+        {
+          "en": "10",
+          "hi": "10"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "8",
+          "hi": "8"
+        }
+      ]
+    },
+    {
+      "id": "maths-sets_Q057",
+      "difficulty": "Easy",
+      "topic": "Inclusion-Exclusion",
+      "subtopic": "Two-Set Union Cardinality",
+      "question": {
+        "en": "In survey theta, n(A) = 25, n(B) = 30, and n(A ∩ B) = 14. Find n(A ∪ B).",
+        "hi": "सर्वेक्षण theta में n(A) = 25, n(B) = 30 तथा n(A ∩ B) = 14 है। n(A ∪ B) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "55",
+          "hi": "55"
+        },
+        {
+          "en": "27",
+          "hi": "27"
+        },
+        {
+          "en": "41",
+          "hi": "41"
+        },
+        {
+          "en": "46",
+          "hi": "46"
+        }
+      ]
+    },
+    {
+      "id": "maths-sets_Q058",
+      "difficulty": "Easy",
+      "topic": "Power Sets",
+      "subtopic": "Number of Subsets",
+      "question": {
+        "en": "Set theta contains 4 distinct elements. How many elements are in its power set P(theta)?",
+        "hi": "समुच्चय theta में 4 भिन्न अवयव हैं। इसके घात समुच्चय P(theta) में कितने अवयव होंगे?"
+      },
+      "options": [
+        {
+          "en": "32",
+          "hi": "32"
+        },
+        {
+          "en": "8",
+          "hi": "8"
+        },
+        {
+          "en": "15",
+          "hi": "15"
+        },
+        {
+          "en": "16",
+          "hi": "16"
+        }
+      ]
+    },
+    {
+      "id": "maths-sets_Q059",
+      "difficulty": "Hard",
+      "topic": "Inclusion-Exclusion",
+      "subtopic": "Minimum Intersection Bound",
+      "question": {
+        "en": "In group theta of 90 students, 46 study Physics and 39 study Mathematics. What is the minimum possible number of students studying both?",
+        "hi": "90 छात्रों के समूह theta में 46 भौतिकी और 39 गणित पढ़ते हैं। दोनों विषय पढ़ने वाले छात्रों की न्यूनतम संभावित संख्या क्या है?"
+      },
+      "options": [
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "0",
+          "hi": "0"
+        },
+        {
+          "en": "39",
+          "hi": "39"
+        },
+        {
+          "en": "10",
+          "hi": "10"
+        }
+      ]
+    },
+    {
+      "id": "maths-sets_Q060",
+      "difficulty": "Hard",
+      "topic": "Subsets & Counting",
+      "subtopic": "Supersets of a Fixed Subset",
+      "question": {
+        "en": "In domain theta, set U has 8 elements and a fixed subset B has 3 elements. How many subsets S of U satisfy B ⊆ S ⊆ U?",
+        "hi": "प्रांत theta में समुच्चय U में 8 अवयव हैं और इसके एक निश्चित उपसमुच्चय B में 3 अवयव हैं। U के कितने उपसमुच्चय S शर्त B ⊆ S ⊆ U को संतुष्ट करते हैं?"
+      },
+      "options": [
+        {
+          "en": "32",
+          "hi": "32"
+        },
+        {
+          "en": "256",
+          "hi": "256"
+        },
+        {
+          "en": "8",
+          "hi": "8"
+        },
+        {
+          "en": "64",
+          "hi": "64"
+        }
+      ]
+    },
+    {
+      "id": "maths-sets_Q061",
+      "difficulty": "Pro Max",
+      "topic": "Power Sets",
+      "subtopic": "Exponential Subset Equation",
+      "question": {
+        "en": "[Pro Max] Two finite sets in problem theta have m and n elements. If the total subsets of the first exceed those of the second by 48, find m + n.",
+        "hi": "[Pro Max] समस्या theta में दो परिमित समुच्चयों में m और n अवयव हैं। यदि पहले के कुल उपसमुच्चय दूसरे से 48 अधिक हैं, तो m + n ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "11",
+          "hi": "11"
+        },
+        {
+          "en": "12",
+          "hi": "12"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "10",
+          "hi": "10"
+        }
+      ]
+    },
+    {
+      "id": "maths-sets_Q062",
+      "difficulty": "Easy",
+      "topic": "Inclusion-Exclusion",
+      "subtopic": "Two-Set Union Cardinality",
+      "question": {
+        "en": "In survey iota, n(A) = 30, n(B) = 30, and n(A ∩ B) = 5. Find n(A ∪ B).",
+        "hi": "सर्वेक्षण iota में n(A) = 30, n(B) = 30 तथा n(A ∩ B) = 5 है। n(A ∪ B) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "60",
+          "hi": "60"
+        },
+        {
+          "en": "55",
+          "hi": "55"
+        },
+        {
+          "en": "50",
+          "hi": "50"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        }
+      ]
+    },
+    {
+      "id": "maths-sets_Q063",
+      "difficulty": "Easy",
+      "topic": "Power Sets",
+      "subtopic": "Number of Subsets",
+      "question": {
+        "en": "Set iota contains 5 distinct elements. How many elements are in its power set P(iota)?",
+        "hi": "समुच्चय iota में 5 भिन्न अवयव हैं। इसके घात समुच्चय P(iota) में कितने अवयव होंगे?"
+      },
+      "options": [
+        {
+          "en": "32",
+          "hi": "32"
+        },
+        {
+          "en": "64",
+          "hi": "64"
+        },
+        {
+          "en": "16",
+          "hi": "16"
+        },
+        {
+          "en": "10",
+          "hi": "10"
+        }
+      ]
+    },
+    {
+      "id": "maths-sets_Q064",
+      "difficulty": "Hard",
+      "topic": "Inclusion-Exclusion",
+      "subtopic": "Minimum Intersection Bound",
+      "question": {
+        "en": "In group iota of 60 students, 49 study Physics and 39 study Mathematics. What is the minimum possible number of students studying both?",
+        "hi": "60 छात्रों के समूह iota में 49 भौतिकी और 39 गणित पढ़ते हैं। दोनों विषय पढ़ने वाले छात्रों की न्यूनतम संभावित संख्या क्या है?"
+      },
+      "options": [
+        {
+          "en": "33",
+          "hi": "33"
+        },
+        {
+          "en": "39",
+          "hi": "39"
+        },
+        {
+          "en": "38",
+          "hi": "38"
+        },
+        {
+          "en": "28",
+          "hi": "28"
+        }
+      ]
+    },
+    {
+      "id": "maths-sets_Q065",
+      "difficulty": "Hard",
+      "topic": "Subsets & Counting",
+      "subtopic": "Supersets of a Fixed Subset",
+      "question": {
+        "en": "In domain iota, set U has 9 elements and a fixed subset B has 4 elements. How many subsets S of U satisfy B ⊆ S ⊆ U?",
+        "hi": "प्रांत iota में समुच्चय U में 9 अवयव हैं और इसके एक निश्चित उपसमुच्चय B में 4 अवयव हैं। U के कितने उपसमुच्चय S शर्त B ⊆ S ⊆ U को संतुष्ट करते हैं?"
+      },
+      "options": [
+        {
+          "en": "512",
+          "hi": "512"
+        },
+        {
+          "en": "32",
+          "hi": "32"
+        },
+        {
+          "en": "16",
+          "hi": "16"
+        },
+        {
+          "en": "64",
+          "hi": "64"
+        }
+      ]
+    },
+    {
+      "id": "maths-sets_Q066",
+      "difficulty": "Pro Max",
+      "topic": "Power Sets",
+      "subtopic": "Exponential Subset Equation",
+      "question": {
+        "en": "[Pro Max] Two finite sets in problem iota have m and n elements. If the total subsets of the first exceed those of the second by 14, find m + n.",
+        "hi": "[Pro Max] समस्या iota में दो परिमित समुच्चयों में m और n अवयव हैं। यदि पहले के कुल उपसमुच्चय दूसरे से 14 अधिक हैं, तो m + n ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "7",
+          "hi": "7"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        }
+      ]
+    },
+    {
+      "id": "maths-sets_Q067",
+      "difficulty": "Easy",
+      "topic": "Inclusion-Exclusion",
+      "subtopic": "Two-Set Union Cardinality",
+      "question": {
+        "en": "In survey kappa, n(A) = 35, n(B) = 30, and n(A ∩ B) = 8. Find n(A ∪ B).",
+        "hi": "सर्वेक्षण kappa में n(A) = 35, n(B) = 30 तथा n(A ∩ B) = 8 है। n(A ∪ B) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "65",
+          "hi": "65"
+        },
+        {
+          "en": "57",
+          "hi": "57"
+        },
+        {
+          "en": "49",
+          "hi": "49"
+        },
+        {
+          "en": "62",
+          "hi": "62"
+        }
+      ]
+    },
+    {
+      "id": "maths-sets_Q068",
+      "difficulty": "Easy",
+      "topic": "Power Sets",
+      "subtopic": "Number of Subsets",
+      "question": {
+        "en": "Set kappa contains 6 distinct elements. How many elements are in its power set P(kappa)?",
+        "hi": "समुच्चय kappa में 6 भिन्न अवयव हैं। इसके घात समुच्चय P(kappa) में कितने अवयव होंगे?"
+      },
+      "options": [
+        {
+          "en": "128",
+          "hi": "128"
+        },
+        {
+          "en": "32",
+          "hi": "32"
+        },
+        {
+          "en": "12",
+          "hi": "12"
+        },
+        {
+          "en": "64",
+          "hi": "64"
+        }
+      ]
+    },
+    {
+      "id": "maths-sets_Q069",
+      "difficulty": "Hard",
+      "topic": "Inclusion-Exclusion",
+      "subtopic": "Minimum Intersection Bound",
+      "question": {
+        "en": "In group kappa of 70 students, 52 study Physics and 39 study Mathematics. What is the minimum possible number of students studying both?",
+        "hi": "70 छात्रों के समूह kappa में 52 भौतिकी और 39 गणित पढ़ते हैं। दोनों विषय पढ़ने वाले छात्रों की न्यूनतम संभावित संख्या क्या है?"
+      },
+      "options": [
+        {
+          "en": "26",
+          "hi": "26"
+        },
+        {
+          "en": "21",
+          "hi": "21"
+        },
+        {
+          "en": "39",
+          "hi": "39"
+        },
+        {
+          "en": "31",
+          "hi": "31"
+        }
+      ]
+    },
+    {
+      "id": "maths-sets_Q070",
+      "difficulty": "Hard",
+      "topic": "Subsets & Counting",
+      "subtopic": "Supersets of a Fixed Subset",
+      "question": {
+        "en": "In domain kappa, set U has 10 elements and a fixed subset B has 2 elements. How many subsets S of U satisfy B ⊆ S ⊆ U?",
+        "hi": "प्रांत kappa में समुच्चय U में 10 अवयव हैं और इसके एक निश्चित उपसमुच्चय B में 2 अवयव हैं। U के कितने उपसमुच्चय S शर्त B ⊆ S ⊆ U को संतुष्ट करते हैं?"
+      },
+      "options": [
+        {
+          "en": "1024",
+          "hi": "1024"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "512",
+          "hi": "512"
+        },
+        {
+          "en": "256",
+          "hi": "256"
+        }
+      ]
+    },
+    {
+      "id": "maths-sets_Q071",
+      "difficulty": "Pro Max",
+      "topic": "Power Sets",
+      "subtopic": "Exponential Subset Equation",
+      "question": {
+        "en": "[Pro Max] Two finite sets in problem kappa have m and n elements. If the total subsets of the first exceed those of the second by 28, find m + n.",
+        "hi": "[Pro Max] समस्या kappa में दो परिमित समुच्चयों में m और n अवयव हैं। यदि पहले के कुल उपसमुच्चय दूसरे से 28 अधिक हैं, तो m + n ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "8",
+          "hi": "8"
+        },
+        {
+          "en": "9",
+          "hi": "9"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "7",
+          "hi": "7"
+        }
+      ]
+    },
+    {
+      "id": "maths-sets_Q072",
+      "difficulty": "Easy",
+      "topic": "Inclusion-Exclusion",
+      "subtopic": "Two-Set Union Cardinality",
+      "question": {
+        "en": "In survey lambda, n(A) = 40, n(B) = 30, and n(A ∩ B) = 11. Find n(A ∪ B).",
+        "hi": "सर्वेक्षण lambda में n(A) = 40, n(B) = 30 तथा n(A ∩ B) = 11 है। n(A ∪ B) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "59",
+          "hi": "59"
+        },
+        {
+          "en": "70",
+          "hi": "70"
+        },
+        {
+          "en": "48",
+          "hi": "48"
+        },
+        {
+          "en": "64",
+          "hi": "64"
+        }
+      ]
+    },
+    {
+      "id": "maths-sets_Q073",
+      "difficulty": "Easy",
+      "topic": "Power Sets",
+      "subtopic": "Number of Subsets",
+      "question": {
+        "en": "Set lambda contains 7 distinct elements. How many elements are in its power set P(lambda)?",
+        "hi": "समुच्चय lambda में 7 भिन्न अवयव हैं। इसके घात समुच्चय P(lambda) में कितने अवयव होंगे?"
+      },
+      "options": [
+        {
+          "en": "256",
+          "hi": "256"
+        },
+        {
+          "en": "64",
+          "hi": "64"
+        },
+        {
+          "en": "14",
+          "hi": "14"
+        },
+        {
+          "en": "128",
+          "hi": "128"
+        }
+      ]
+    },
+    {
+      "id": "maths-sets_Q074",
+      "difficulty": "Hard",
+      "topic": "Inclusion-Exclusion",
+      "subtopic": "Minimum Intersection Bound",
+      "question": {
+        "en": "In group lambda of 80 students, 40 study Physics and 43 study Mathematics. What is the minimum possible number of students studying both?",
+        "hi": "80 छात्रों के समूह lambda में 40 भौतिकी और 43 गणित पढ़ते हैं। दोनों विषय पढ़ने वाले छात्रों की न्यूनतम संभावित संख्या क्या है?"
+      },
+      "options": [
+        {
+          "en": "8",
+          "hi": "8"
+        },
+        {
+          "en": "40",
+          "hi": "40"
+        },
+        {
+          "en": "13",
+          "hi": "13"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        }
+      ]
+    },
+    {
+      "id": "maths-sets_Q075",
+      "difficulty": "Hard",
+      "topic": "Subsets & Counting",
+      "subtopic": "Supersets of a Fixed Subset",
+      "question": {
+        "en": "In domain lambda, set U has 6 elements and a fixed subset B has 3 elements. How many subsets S of U satisfy B ⊆ S ⊆ U?",
+        "hi": "प्रांत lambda में समुच्चय U में 6 अवयव हैं और इसके एक निश्चित उपसमुच्चय B में 3 अवयव हैं। U के कितने उपसमुच्चय S शर्त B ⊆ S ⊆ U को संतुष्ट करते हैं?"
+      },
+      "options": [
+        {
+          "en": "64",
+          "hi": "64"
+        },
+        {
+          "en": "16",
+          "hi": "16"
+        },
+        {
+          "en": "8",
+          "hi": "8"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        }
+      ]
+    },
+    {
+      "id": "maths-sets_Q076",
+      "difficulty": "Hard",
+      "question": {
+        "en": "Two finite sets A and B have m and n elements respectively. The total number of subsets of A is 28 more than the total number of subsets of B. Find m + n.",
+        "hi": "दो परिमित समुच्चयों A और B में क्रमशः m और n अवयव हैं। A के कुल उपसमुच्चयों की संख्या B के कुल उपसमुच्चयों से 28 अधिक है। m + n ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "9",
+          "hi": "9"
+        },
+        {
+          "en": "10",
+          "hi": "10"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "7",
+          "hi": "7"
+        }
+      ]
+    },
+    {
+      "id": "maths-sets_Q077",
+      "difficulty": "Hard",
+      "question": {
+        "en": "How many integers in {1, 2, ..., 120} are divisible by at least one of 2, 3, or 5?",
+        "hi": "समुच्चय {1, 2, ..., 120} में कितने पूर्णांक 2, 3 या 5 में से कम से कम एक से विभाज्य हैं?"
+      },
+      "options": [
+        {
+          "en": "88",
+          "hi": "88"
+        },
+        {
+          "en": "98",
+          "hi": "98"
+        },
+        {
+          "en": "32",
+          "hi": "32"
+        },
+        {
+          "en": "78",
+          "hi": "78"
+        }
+      ]
+    },
+    {
+      "id": "maths-sets_Q078",
+      "difficulty": "Easy",
+      "topic": "Inclusion-Exclusion",
+      "subtopic": "Two-Set Union Cardinality",
+      "question": {
+        "en": "In survey noether, n(A) = 45, n(B) = 40, and n(A ∩ B) = 8. Find n(A ∪ B).",
+        "hi": "सर्वेक्षण noether में n(A) = 45, n(B) = 40 तथा n(A ∩ B) = 8 है। n(A ∪ B) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "85",
+          "hi": "85"
+        },
+        {
+          "en": "69",
+          "hi": "69"
+        },
+        {
+          "en": "82",
+          "hi": "82"
+        },
+        {
+          "en": "77",
+          "hi": "77"
+        }
+      ]
+    },
+    {
+      "id": "maths-sets_Q079",
+      "difficulty": "Hard",
+      "topic": "Inclusion-Exclusion",
+      "subtopic": "Minimum Intersection Bound",
+      "question": {
+        "en": "In group noether of 70 students, 49 study Physics and 43 study Mathematics. What is the minimum possible number of students studying both?",
+        "hi": "70 छात्रों के समूह noether में 49 भौतिकी और 43 गणित पढ़ते हैं। दोनों विषय पढ़ने वाले छात्रों की न्यूनतम संभावित संख्या क्या है?"
+      },
+      "options": [
+        {
+          "en": "27",
+          "hi": "27"
+        },
+        {
+          "en": "43",
+          "hi": "43"
+        },
+        {
+          "en": "32",
+          "hi": "32"
+        },
+        {
+          "en": "22",
+          "hi": "22"
+        }
+      ]
+    },
+    {
+      "id": "maths-sets_Q080",
+      "difficulty": "Easy",
+      "topic": "Power Sets",
+      "subtopic": "Number of Subsets",
+      "question": {
+        "en": "Set noether contains 8 distinct elements. How many elements are in its power set P(noether)?",
+        "hi": "समुच्चय noether में 8 भिन्न अवयव हैं। इसके घात समुच्चय P(noether) में कितने अवयव होंगे?"
+      },
+      "options": [
+        {
+          "en": "256",
+          "hi": "256"
+        },
+        {
+          "en": "512",
+          "hi": "512"
+        },
+        {
+          "en": "128",
+          "hi": "128"
+        },
+        {
+          "en": "16",
+          "hi": "16"
+        }
+      ]
+    },
+    {
+      "id": "maths-sets_Q081",
+      "difficulty": "Hard",
+      "topic": "Subsets & Counting",
+      "subtopic": "Supersets of a Fixed Subset",
+      "question": {
+        "en": "In domain noether, set U has 9 elements and a fixed subset B has 4 elements. How many subsets S of U satisfy B ⊆ S ⊆ U?",
+        "hi": "प्रांत noether में समुच्चय U में 9 अवयव हैं और इसके एक निश्चित उपसमुच्चय B में 4 अवयव हैं। U के कितने उपसमुच्चय S शर्त B ⊆ S ⊆ U को संतुष्ट करते हैं?"
+      },
+      "options": [
+        {
+          "en": "512",
+          "hi": "512"
+        },
+        {
+          "en": "16",
+          "hi": "16"
+        },
+        {
+          "en": "64",
+          "hi": "64"
+        },
+        {
+          "en": "32",
+          "hi": "32"
+        }
+      ]
+    },
+    {
+      "id": "maths-sets_Q082",
+      "difficulty": "Pro Max",
+      "topic": "Power Sets",
+      "subtopic": "Exponential Subset Equation",
+      "question": {
+        "en": "[Pro Max] Two finite sets in problem lambda have m and n elements. If the total subsets of the first exceed those of the second by 56, find m + n.",
+        "hi": "[Pro Max] समस्या lambda में दो परिमित समुच्चयों में m और n अवयव हैं। यदि पहले के कुल उपसमुच्चय दूसरे से 56 अधिक हैं, तो m + n ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "10",
+          "hi": "10"
+        },
+        {
+          "en": "11",
+          "hi": "11"
+        },
+        {
+          "en": "9",
+          "hi": "9"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        }
+      ]
+    },
+    {
+      "id": "maths-sets_Q083",
+      "difficulty": "Easy",
+      "topic": "Inclusion-Exclusion",
+      "subtopic": "Two-Set Union Cardinality",
+      "question": {
+        "en": "In survey mu, n(A) = 45, n(B) = 30, and n(A ∩ B) = 14. Find n(A ∪ B).",
+        "hi": "सर्वेक्षण mu में n(A) = 45, n(B) = 30 तथा n(A ∩ B) = 14 है। n(A ∪ B) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "61",
+          "hi": "61"
+        },
+        {
+          "en": "75",
+          "hi": "75"
+        },
+        {
+          "en": "47",
+          "hi": "47"
+        },
+        {
+          "en": "66",
+          "hi": "66"
+        }
+      ]
+    },
+    {
+      "id": "maths-sets_Q084",
+      "difficulty": "Easy",
+      "topic": "Power Sets",
+      "subtopic": "Number of Subsets",
+      "question": {
+        "en": "Set mu contains 8 distinct elements. How many elements are in its power set P(mu)?",
+        "hi": "समुच्चय mu में 8 भिन्न अवयव हैं। इसके घात समुच्चय P(mu) में कितने अवयव होंगे?"
+      },
+      "options": [
+        {
+          "en": "512",
+          "hi": "512"
+        },
+        {
+          "en": "256",
+          "hi": "256"
+        },
+        {
+          "en": "128",
+          "hi": "128"
+        },
+        {
+          "en": "16",
+          "hi": "16"
+        }
+      ]
+    },
+    {
+      "id": "maths-sets_Q085",
+      "difficulty": "Hard",
+      "topic": "Inclusion-Exclusion",
+      "subtopic": "Minimum Intersection Bound",
+      "question": {
+        "en": "In group mu of 90 students, 43 study Physics and 43 study Mathematics. What is the minimum possible number of students studying both?",
+        "hi": "90 छात्रों के समूह mu में 43 भौतिकी और 43 गणित पढ़ते हैं। दोनों विषय पढ़ने वाले छात्रों की न्यूनतम संभावित संख्या क्या है?"
+      },
+      "options": [
+        {
+          "en": "0",
+          "hi": "0"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "43",
+          "hi": "43"
+        },
+        {
+          "en": "10",
+          "hi": "10"
+        }
+      ]
+    },
+    {
+      "id": "maths-sets_Q086",
+      "difficulty": "Hard",
+      "topic": "Subsets & Counting",
+      "subtopic": "Supersets of a Fixed Subset",
+      "question": {
+        "en": "In domain mu, set U has 7 elements and a fixed subset B has 4 elements. How many subsets S of U satisfy B ⊆ S ⊆ U?",
+        "hi": "प्रांत mu में समुच्चय U में 7 अवयव हैं और इसके एक निश्चित उपसमुच्चय B में 4 अवयव हैं। U के कितने उपसमुच्चय S शर्त B ⊆ S ⊆ U को संतुष्ट करते हैं?"
+      },
+      "options": [
+        {
+          "en": "128",
+          "hi": "128"
+        },
+        {
+          "en": "8",
+          "hi": "8"
+        },
+        {
+          "en": "16",
+          "hi": "16"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        }
+      ]
+    },
+    {
+      "id": "maths-sets_Q087",
+      "difficulty": "Pro Max",
+      "topic": "Power Sets",
+      "subtopic": "Exponential Subset Equation",
+      "question": {
+        "en": "[Pro Max] Two finite sets in problem mu have m and n elements. If the total subsets of the first exceed those of the second by 112, find m + n.",
+        "hi": "[Pro Max] समस्या mu में दो परिमित समुच्चयों में m और n अवयव हैं। यदि पहले के कुल उपसमुच्चय दूसरे से 112 अधिक हैं, तो m + n ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "12",
+          "hi": "12"
+        },
+        {
+          "en": "11",
+          "hi": "11"
+        },
+        {
+          "en": "13",
+          "hi": "13"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        }
+      ]
+    },
+    {
+      "id": "maths-sets_Q088",
+      "difficulty": "Easy",
+      "topic": "Inclusion-Exclusion",
+      "subtopic": "Two-Set Union Cardinality",
+      "question": {
+        "en": "In survey nu, n(A) = 20, n(B) = 35, and n(A ∩ B) = 5. Find n(A ∪ B).",
+        "hi": "सर्वेक्षण nu में n(A) = 20, n(B) = 35 तथा n(A ∩ B) = 5 है। n(A ∪ B) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "55",
+          "hi": "55"
+        },
+        {
+          "en": "45",
+          "hi": "45"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        },
+        {
+          "en": "50",
+          "hi": "50"
+        }
+      ]
+    },
+    {
+      "id": "maths-sets_Q089",
+      "difficulty": "Easy",
+      "topic": "Power Sets",
+      "subtopic": "Number of Subsets",
+      "question": {
+        "en": "Set nu contains 3 distinct elements. How many elements are in its power set P(nu)?",
+        "hi": "समुच्चय nu में 3 भिन्न अवयव हैं। इसके घात समुच्चय P(nu) में कितने अवयव होंगे?"
+      },
+      "options": [
+        {
+          "en": "16",
+          "hi": "16"
+        },
+        {
+          "en": "8",
+          "hi": "8"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        }
+      ]
+    },
+    {
+      "id": "maths-sets_Q090",
+      "difficulty": "Hard",
+      "topic": "Inclusion-Exclusion",
+      "subtopic": "Minimum Intersection Bound",
+      "question": {
+        "en": "In group nu of 60 students, 46 study Physics and 43 study Mathematics. What is the minimum possible number of students studying both?",
+        "hi": "60 छात्रों के समूह nu में 46 भौतिकी और 43 गणित पढ़ते हैं। दोनों विषय पढ़ने वाले छात्रों की न्यूनतम संभावित संख्या क्या है?"
+      },
+      "options": [
+        {
+          "en": "34",
+          "hi": "34"
+        },
+        {
+          "en": "43",
+          "hi": "43"
+        },
+        {
+          "en": "29",
+          "hi": "29"
+        },
+        {
+          "en": "39",
+          "hi": "39"
+        }
+      ]
+    },
+    {
+      "id": "maths-sets_Q091",
+      "difficulty": "Hard",
+      "topic": "Subsets & Counting",
+      "subtopic": "Supersets of a Fixed Subset",
+      "question": {
+        "en": "In domain nu, set U has 8 elements and a fixed subset B has 2 elements. How many subsets S of U satisfy B ⊆ S ⊆ U?",
+        "hi": "प्रांत nu में समुच्चय U में 8 अवयव हैं और इसके एक निश्चित उपसमुच्चय B में 2 अवयव हैं। U के कितने उपसमुच्चय S शर्त B ⊆ S ⊆ U को संतुष्ट करते हैं?"
+      },
+      "options": [
+        {
+          "en": "256",
+          "hi": "256"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "128",
+          "hi": "128"
+        },
+        {
+          "en": "64",
+          "hi": "64"
+        }
+      ]
+    },
+    {
+      "id": "maths-sets_Q092",
+      "difficulty": "Pro Max",
+      "topic": "Power Sets",
+      "subtopic": "Exponential Subset Equation",
+      "question": {
+        "en": "[Pro Max] Two finite sets in problem nu have m and n elements. If the total subsets of the first exceed those of the second by 30, find m + n.",
+        "hi": "[Pro Max] समस्या nu में दो परिमित समुच्चयों में m और n अवयव हैं। यदि पहले के कुल उपसमुच्चय दूसरे से 30 अधिक हैं, तो m + n ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "7",
+          "hi": "7"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "8",
+          "hi": "8"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        }
+      ]
+    },
+    {
+      "id": "maths-sets_Q093",
+      "difficulty": "Easy",
+      "topic": "Inclusion-Exclusion",
+      "subtopic": "Two-Set Union Cardinality",
+      "question": {
+        "en": "In survey xi, n(A) = 25, n(B) = 35, and n(A ∩ B) = 8. Find n(A ∪ B).",
+        "hi": "सर्वेक्षण xi में n(A) = 25, n(B) = 35 तथा n(A ∩ B) = 8 है। n(A ∪ B) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "60",
+          "hi": "60"
+        },
+        {
+          "en": "44",
+          "hi": "44"
+        },
+        {
+          "en": "57",
+          "hi": "57"
+        },
+        {
+          "en": "52",
+          "hi": "52"
+        }
+      ]
+    },
+    {
+      "id": "maths-sets_Q094",
+      "difficulty": "Easy",
+      "topic": "Power Sets",
+      "subtopic": "Number of Subsets",
+      "question": {
+        "en": "Set xi contains 4 distinct elements. How many elements are in its power set P(xi)?",
+        "hi": "समुच्चय xi में 4 भिन्न अवयव हैं। इसके घात समुच्चय P(xi) में कितने अवयव होंगे?"
+      },
+      "options": [
+        {
+          "en": "16",
+          "hi": "16"
+        },
+        {
+          "en": "32",
+          "hi": "32"
+        },
+        {
+          "en": "8",
+          "hi": "8"
+        },
+        {
+          "en": "15",
+          "hi": "15"
+        }
+      ]
+    },
+    {
+      "id": "maths-sets_Q095",
+      "difficulty": "Hard",
+      "topic": "Inclusion-Exclusion",
+      "subtopic": "Minimum Intersection Bound",
+      "question": {
+        "en": "In group xi of 70 students, 49 study Physics and 43 study Mathematics. What is the minimum possible number of students studying both?",
+        "hi": "70 छात्रों के समूह xi में 49 भौतिकी और 43 गणित पढ़ते हैं। दोनों विषय पढ़ने वाले छात्रों की न्यूनतम संभावित संख्या क्या है?"
+      },
+      "options": [
+        {
+          "en": "27",
+          "hi": "27"
+        },
+        {
+          "en": "43",
+          "hi": "43"
+        },
+        {
+          "en": "22",
+          "hi": "22"
+        },
+        {
+          "en": "32",
+          "hi": "32"
+        }
+      ]
+    },
+    {
+      "id": "maths-sets_Q096",
+      "difficulty": "Hard",
+      "topic": "Subsets & Counting",
+      "subtopic": "Supersets of a Fixed Subset",
+      "question": {
+        "en": "In domain xi, set U has 9 elements and a fixed subset B has 3 elements. How many subsets S of U satisfy B ⊆ S ⊆ U?",
+        "hi": "प्रांत xi में समुच्चय U में 9 अवयव हैं और इसके एक निश्चित उपसमुच्चय B में 3 अवयव हैं। U के कितने उपसमुच्चय S शर्त B ⊆ S ⊆ U को संतुष्ट करते हैं?"
+      },
+      "options": [
+        {
+          "en": "512",
+          "hi": "512"
+        },
+        {
+          "en": "8",
+          "hi": "8"
+        },
+        {
+          "en": "128",
+          "hi": "128"
+        },
+        {
+          "en": "64",
+          "hi": "64"
+        }
+      ]
+    },
+    {
+      "id": "maths-sets_Q097",
+      "difficulty": "Pro Max",
+      "topic": "Power Sets",
+      "subtopic": "Exponential Subset Equation",
+      "question": {
+        "en": "[Pro Max] Two finite sets in problem xi have m and n elements. If the total subsets of the first exceed those of the second by 60, find m + n.",
+        "hi": "[Pro Max] समस्या xi में दो परिमित समुच्चयों में m और n अवयव हैं। यदि पहले के कुल उपसमुच्चय दूसरे से 60 अधिक हैं, तो m + n ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "9",
+          "hi": "9"
+        },
+        {
+          "en": "10",
+          "hi": "10"
+        },
+        {
+          "en": "8",
+          "hi": "8"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        }
+      ]
+    },
+    {
+      "id": "maths-sets_Q098",
+      "difficulty": "Easy",
+      "topic": "Inclusion-Exclusion",
+      "subtopic": "Two-Set Union Cardinality",
+      "question": {
+        "en": "In survey omicron, n(A) = 30, n(B) = 35, and n(A ∩ B) = 11. Find n(A ∪ B).",
+        "hi": "सर्वेक्षण omicron में n(A) = 30, n(B) = 35 तथा n(A ∩ B) = 11 है। n(A ∪ B) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "65",
+          "hi": "65"
+        },
+        {
+          "en": "43",
+          "hi": "43"
+        },
+        {
+          "en": "59",
+          "hi": "59"
+        },
+        {
+          "en": "54",
+          "hi": "54"
+        }
+      ]
+    },
+    {
+      "id": "maths-sets_Q099",
+      "difficulty": "Easy",
+      "topic": "Power Sets",
+      "subtopic": "Number of Subsets",
+      "question": {
+        "en": "Set omicron contains 5 distinct elements. How many elements are in its power set P(omicron)?",
+        "hi": "समुच्चय omicron में 5 भिन्न अवयव हैं। इसके घात समुच्चय P(omicron) में कितने अवयव होंगे?"
+      },
+      "options": [
+        {
+          "en": "64",
+          "hi": "64"
+        },
+        {
+          "en": "16",
+          "hi": "16"
+        },
+        {
+          "en": "10",
+          "hi": "10"
+        },
+        {
+          "en": "32",
+          "hi": "32"
+        }
+      ]
+    },
+    {
+      "id": "maths-sets_Q100",
+      "difficulty": "Hard",
+      "topic": "Inclusion-Exclusion",
+      "subtopic": "Minimum Intersection Bound",
+      "question": {
+        "en": "In group omicron of 80 students, 52 study Physics and 43 study Mathematics. What is the minimum possible number of students studying both?",
+        "hi": "80 छात्रों के समूह omicron में 52 भौतिकी और 43 गणित पढ़ते हैं। दोनों विषय पढ़ने वाले छात्रों की न्यूनतम संभावित संख्या क्या है?"
+      },
+      "options": [
+        {
+          "en": "20",
+          "hi": "20"
+        },
+        {
+          "en": "43",
+          "hi": "43"
+        },
+        {
+          "en": "15",
+          "hi": "15"
+        },
+        {
+          "en": "25",
+          "hi": "25"
+        }
+      ]
+    },
+    {
+      "id": "maths-sets_Q101",
+      "difficulty": "Hard",
+      "topic": "Subsets & Counting",
+      "subtopic": "Supersets of a Fixed Subset",
+      "question": {
+        "en": "In domain omicron, set U has 10 elements and a fixed subset B has 4 elements. How many subsets S of U satisfy B ⊆ S ⊆ U?",
+        "hi": "प्रांत omicron में समुच्चय U में 10 अवयव हैं और इसके एक निश्चित उपसमुच्चय B में 4 अवयव हैं। U के कितने उपसमुच्चय S शर्त B ⊆ S ⊆ U को संतुष्ट करते हैं?"
+      },
+      "options": [
+        {
+          "en": "1024",
+          "hi": "1024"
+        },
+        {
+          "en": "16",
+          "hi": "16"
+        },
+        {
+          "en": "64",
+          "hi": "64"
+        },
+        {
+          "en": "128",
+          "hi": "128"
+        }
+      ]
+    },
+    {
+      "id": "maths-sets_Q102",
+      "difficulty": "Pro Max",
+      "topic": "Power Sets",
+      "subtopic": "Exponential Subset Equation",
+      "question": {
+        "en": "[Pro Max] Two finite sets in problem omicron have m and n elements. If the total subsets of the first exceed those of the second by 120, find m + n.",
+        "hi": "[Pro Max] समस्या omicron में दो परिमित समुच्चयों में m और n अवयव हैं। यदि पहले के कुल उपसमुच्चय दूसरे से 120 अधिक हैं, तो m + n ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "11",
+          "hi": "11"
+        },
+        {
+          "en": "10",
+          "hi": "10"
+        },
+        {
+          "en": "12",
+          "hi": "12"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        }
+      ]
+    },
+    {
+      "id": "maths-sets_Q103",
+      "difficulty": "Easy",
+      "topic": "Inclusion-Exclusion",
+      "subtopic": "Two-Set Union Cardinality",
+      "question": {
+        "en": "In survey rho, n(A) = 35, n(B) = 35, and n(A ∩ B) = 14. Find n(A ∪ B).",
+        "hi": "सर्वेक्षण rho में n(A) = 35, n(B) = 35 तथा n(A ∩ B) = 14 है। n(A ∪ B) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "56",
+          "hi": "56"
+        },
+        {
+          "en": "70",
+          "hi": "70"
+        },
+        {
+          "en": "42",
+          "hi": "42"
+        },
+        {
+          "en": "61",
+          "hi": "61"
+        }
+      ]
+    },
+    {
+      "id": "maths-sets_Q104",
+      "difficulty": "Easy",
+      "topic": "Power Sets",
+      "subtopic": "Number of Subsets",
+      "question": {
+        "en": "Set rho contains 6 distinct elements. How many elements are in its power set P(rho)?",
+        "hi": "समुच्चय rho में 6 भिन्न अवयव हैं। इसके घात समुच्चय P(rho) में कितने अवयव होंगे?"
+      },
+      "options": [
+        {
+          "en": "128",
+          "hi": "128"
+        },
+        {
+          "en": "32",
+          "hi": "32"
+        },
+        {
+          "en": "12",
+          "hi": "12"
+        },
+        {
+          "en": "64",
+          "hi": "64"
+        }
+      ]
+    },
+    {
+      "id": "maths-sets_Q105",
+      "difficulty": "Hard",
+      "topic": "Inclusion-Exclusion",
+      "subtopic": "Minimum Intersection Bound",
+      "question": {
+        "en": "In group rho of 90 students, 40 study Physics and 47 study Mathematics. What is the minimum possible number of students studying both?",
+        "hi": "90 छात्रों के समूह rho में 40 भौतिकी और 47 गणित पढ़ते हैं। दोनों विषय पढ़ने वाले छात्रों की न्यूनतम संभावित संख्या क्या है?"
+      },
+      "options": [
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "40",
+          "hi": "40"
+        },
+        {
+          "en": "10",
+          "hi": "10"
+        },
+        {
+          "en": "0",
+          "hi": "0"
+        }
+      ]
+    },
+    {
+      "id": "maths-sets_Q106",
+      "difficulty": "Hard",
+      "topic": "Subsets & Counting",
+      "subtopic": "Supersets of a Fixed Subset",
+      "question": {
+        "en": "In domain rho, set U has 6 elements and a fixed subset B has 2 elements. How many subsets S of U satisfy B ⊆ S ⊆ U?",
+        "hi": "प्रांत rho में समुच्चय U में 6 अवयव हैं और इसके एक निश्चित उपसमुच्चय B में 2 अवयव हैं। U के कितने उपसमुच्चय S शर्त B ⊆ S ⊆ U को संतुष्ट करते हैं?"
+      },
+      "options": [
+        {
+          "en": "64",
+          "hi": "64"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "16",
+          "hi": "16"
+        },
+        {
+          "en": "32",
+          "hi": "32"
+        }
+      ]
+    },
+    {
+      "id": "maths-sets_Q107",
+      "difficulty": "Pro Max",
+      "topic": "Power Sets",
+      "subtopic": "Exponential Subset Equation",
+      "question": {
+        "en": "[Pro Max] Two finite sets in problem rho have m and n elements. If the total subsets of the first exceed those of the second by 240, find m + n.",
+        "hi": "[Pro Max] समस्या rho में दो परिमित समुच्चयों में m और n अवयव हैं। यदि पहले के कुल उपसमुच्चय दूसरे से 240 अधिक हैं, तो m + n ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "13",
+          "hi": "13"
+        },
+        {
+          "en": "14",
+          "hi": "14"
+        },
+        {
+          "en": "12",
+          "hi": "12"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        }
+      ]
+    },
+    {
+      "id": "maths-sets_Q108",
+      "difficulty": "Easy",
+      "topic": "Inclusion-Exclusion",
+      "subtopic": "Two-Set Union Cardinality",
+      "question": {
+        "en": "In survey sigma, n(A) = 40, n(B) = 35, and n(A ∩ B) = 5. Find n(A ∪ B).",
+        "hi": "सर्वेक्षण sigma में n(A) = 40, n(B) = 35 तथा n(A ∩ B) = 5 है। n(A ∪ B) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "75",
+          "hi": "75"
+        },
+        {
+          "en": "65",
+          "hi": "65"
+        },
+        {
+          "en": "70",
+          "hi": "70"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        }
+      ]
+    },
+    {
+      "id": "maths-sets_Q109",
+      "difficulty": "Easy",
+      "topic": "Power Sets",
+      "subtopic": "Number of Subsets",
+      "question": {
+        "en": "Set sigma contains 7 distinct elements. How many elements are in its power set P(sigma)?",
+        "hi": "समुच्चय sigma में 7 भिन्न अवयव हैं। इसके घात समुच्चय P(sigma) में कितने अवयव होंगे?"
+      },
+      "options": [
+        {
+          "en": "128",
+          "hi": "128"
+        },
+        {
+          "en": "256",
+          "hi": "256"
+        },
+        {
+          "en": "64",
+          "hi": "64"
+        },
+        {
+          "en": "14",
+          "hi": "14"
+        }
+      ]
+    },
+    {
+      "id": "maths-sets_Q110",
+      "difficulty": "Hard",
+      "topic": "Inclusion-Exclusion",
+      "subtopic": "Minimum Intersection Bound",
+      "question": {
+        "en": "In group sigma of 60 students, 43 study Physics and 47 study Mathematics. What is the minimum possible number of students studying both?",
+        "hi": "60 छात्रों के समूह sigma में 43 भौतिकी और 47 गणित पढ़ते हैं। दोनों विषय पढ़ने वाले छात्रों की न्यूनतम संभावित संख्या क्या है?"
+      },
+      "options": [
+        {
+          "en": "35",
+          "hi": "35"
+        },
+        {
+          "en": "43",
+          "hi": "43"
+        },
+        {
+          "en": "40",
+          "hi": "40"
+        },
+        {
+          "en": "30",
+          "hi": "30"
+        }
+      ]
+    },
+    {
+      "id": "maths-sets_Q111",
+      "difficulty": "Hard",
+      "topic": "Subsets & Counting",
+      "subtopic": "Supersets of a Fixed Subset",
+      "question": {
+        "en": "In domain sigma, set U has 7 elements and a fixed subset B has 3 elements. How many subsets S of U satisfy B ⊆ S ⊆ U?",
+        "hi": "प्रांत sigma में समुच्चय U में 7 अवयव हैं और इसके एक निश्चित उपसमुच्चय B में 3 अवयव हैं। U के कितने उपसमुच्चय S शर्त B ⊆ S ⊆ U को संतुष्ट करते हैं?"
+      },
+      "options": [
+        {
+          "en": "128",
+          "hi": "128"
+        },
+        {
+          "en": "8",
+          "hi": "8"
+        },
+        {
+          "en": "32",
+          "hi": "32"
+        },
+        {
+          "en": "16",
+          "hi": "16"
+        }
+      ]
+    },
+    {
+      "id": "maths-sets_Q112",
+      "difficulty": "Pro Max",
+      "topic": "Power Sets",
+      "subtopic": "Exponential Subset Equation",
+      "question": {
+        "en": "[Pro Max] Two finite sets in problem sigma have m and n elements. If the total subsets of the first exceed those of the second by 2, find m + n.",
+        "hi": "[Pro Max] समस्या sigma में दो परिमित समुच्चयों में m और n अवयव हैं। यदि पहले के कुल उपसमुच्चय दूसरे से 2 अधिक हैं, तो m + n ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        }
+      ]
+    },
+    {
+      "id": "maths-sets_Q113",
+      "difficulty": "Easy",
+      "topic": "Inclusion-Exclusion",
+      "subtopic": "Two-Set Union Cardinality",
+      "question": {
+        "en": "In survey tau, n(A) = 45, n(B) = 35, and n(A ∩ B) = 8. Find n(A ∪ B).",
+        "hi": "सर्वेक्षण tau में n(A) = 45, n(B) = 35 तथा n(A ∩ B) = 8 है। n(A ∪ B) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "80",
+          "hi": "80"
+        },
+        {
+          "en": "72",
+          "hi": "72"
+        },
+        {
+          "en": "64",
+          "hi": "64"
+        },
+        {
+          "en": "77",
+          "hi": "77"
+        }
+      ]
+    },
+    {
+      "id": "maths-sets_Q114",
+      "difficulty": "Easy",
+      "topic": "Power Sets",
+      "subtopic": "Number of Subsets",
+      "question": {
+        "en": "Set tau contains 8 distinct elements. How many elements are in its power set P(tau)?",
+        "hi": "समुच्चय tau में 8 भिन्न अवयव हैं। इसके घात समुच्चय P(tau) में कितने अवयव होंगे?"
+      },
+      "options": [
+        {
+          "en": "512",
+          "hi": "512"
+        },
+        {
+          "en": "128",
+          "hi": "128"
+        },
+        {
+          "en": "16",
+          "hi": "16"
+        },
+        {
+          "en": "256",
+          "hi": "256"
+        }
+      ]
+    },
+    {
+      "id": "maths-sets_Q115",
+      "difficulty": "Hard",
+      "topic": "Inclusion-Exclusion",
+      "subtopic": "Minimum Intersection Bound",
+      "question": {
+        "en": "In group tau of 70 students, 46 study Physics and 47 study Mathematics. What is the minimum possible number of students studying both?",
+        "hi": "70 छात्रों के समूह tau में 46 भौतिकी और 47 गणित पढ़ते हैं। दोनों विषय पढ़ने वाले छात्रों की न्यूनतम संभावित संख्या क्या है?"
+      },
+      "options": [
+        {
+          "en": "23",
+          "hi": "23"
+        },
+        {
+          "en": "28",
+          "hi": "28"
+        },
+        {
+          "en": "46",
+          "hi": "46"
+        },
+        {
+          "en": "33",
+          "hi": "33"
+        }
+      ]
+    },
+    {
+      "id": "maths-sets_Q116",
+      "difficulty": "Hard",
+      "topic": "Subsets & Counting",
+      "subtopic": "Supersets of a Fixed Subset",
+      "question": {
+        "en": "In domain tau, set U has 8 elements and a fixed subset B has 4 elements. How many subsets S of U satisfy B ⊆ S ⊆ U?",
+        "hi": "प्रांत tau में समुच्चय U में 8 अवयव हैं और इसके एक निश्चित उपसमुच्चय B में 4 अवयव हैं। U के कितने उपसमुच्चय S शर्त B ⊆ S ⊆ U को संतुष्ट करते हैं?"
+      },
+      "options": [
+        {
+          "en": "256",
+          "hi": "256"
+        },
+        {
+          "en": "16",
+          "hi": "16"
+        },
+        {
+          "en": "32",
+          "hi": "32"
+        },
+        {
+          "en": "8",
+          "hi": "8"
+        }
+      ]
+    },
+    {
+      "id": "maths-sets_Q117",
+      "difficulty": "Pro Max",
+      "topic": "Power Sets",
+      "subtopic": "Exponential Subset Equation",
+      "question": {
+        "en": "[Pro Max] Two finite sets in problem tau have m and n elements. If the total subsets of the first exceed those of the second by 4, find m + n.",
+        "hi": "[Pro Max] समस्या tau में दो परिमित समुच्चयों में m और n अवयव हैं। यदि पहले के कुल उपसमुच्चय दूसरे से 4 अधिक हैं, तो m + n ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "7",
+          "hi": "7"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        }
+      ]
+    },
+    {
+      "id": "maths-sets_Q118",
+      "difficulty": "Easy",
+      "topic": "Inclusion-Exclusion",
+      "subtopic": "Two-Set Union Cardinality",
+      "question": {
+        "en": "In survey upsilon, n(A) = 20, n(B) = 40, and n(A ∩ B) = 11. Find n(A ∪ B).",
+        "hi": "सर्वेक्षण upsilon में n(A) = 20, n(B) = 40 तथा n(A ∩ B) = 11 है। n(A ∪ B) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "60",
+          "hi": "60"
+        },
+        {
+          "en": "38",
+          "hi": "38"
+        },
+        {
+          "en": "54",
+          "hi": "54"
+        },
+        {
+          "en": "49",
+          "hi": "49"
+        }
+      ]
+    },
+    {
+      "id": "maths-sets_Q119",
+      "difficulty": "Easy",
+      "topic": "Power Sets",
+      "subtopic": "Number of Subsets",
+      "question": {
+        "en": "Set upsilon contains 3 distinct elements. How many elements are in its power set P(upsilon)?",
+        "hi": "समुच्चय upsilon में 3 भिन्न अवयव हैं। इसके घात समुच्चय P(upsilon) में कितने अवयव होंगे?"
+      },
+      "options": [
+        {
+          "en": "8",
+          "hi": "8"
+        },
+        {
+          "en": "16",
+          "hi": "16"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        }
+      ]
+    },
+    {
+      "id": "maths-sets_Q120",
+      "difficulty": "Hard",
+      "topic": "Inclusion-Exclusion",
+      "subtopic": "Minimum Intersection Bound",
+      "question": {
+        "en": "In group upsilon of 80 students, 49 study Physics and 47 study Mathematics. What is the minimum possible number of students studying both?",
+        "hi": "80 छात्रों के समूह upsilon में 49 भौतिकी और 47 गणित पढ़ते हैं। दोनों विषय पढ़ने वाले छात्रों की न्यूनतम संभावित संख्या क्या है?"
+      },
+      "options": [
+        {
+          "en": "21",
+          "hi": "21"
+        },
+        {
+          "en": "16",
+          "hi": "16"
+        },
+        {
+          "en": "47",
+          "hi": "47"
+        },
+        {
+          "en": "26",
+          "hi": "26"
+        }
+      ]
+    },
+    {
+      "id": "maths-sets_Q121",
+      "difficulty": "Hard",
+      "topic": "Subsets & Counting",
+      "subtopic": "Supersets of a Fixed Subset",
+      "question": {
+        "en": "In domain upsilon, set U has 9 elements and a fixed subset B has 2 elements. How many subsets S of U satisfy B ⊆ S ⊆ U?",
+        "hi": "प्रांत upsilon में समुच्चय U में 9 अवयव हैं और इसके एक निश्चित उपसमुच्चय B में 2 अवयव हैं। U के कितने उपसमुच्चय S शर्त B ⊆ S ⊆ U को संतुष्ट करते हैं?"
+      },
+      "options": [
+        {
+          "en": "128",
+          "hi": "128"
+        },
+        {
+          "en": "512",
+          "hi": "512"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "256",
+          "hi": "256"
+        }
+      ]
+    },
+    {
+      "id": "maths-sets_Q122",
+      "difficulty": "Pro Max",
+      "topic": "Power Sets",
+      "subtopic": "Exponential Subset Equation",
+      "question": {
+        "en": "[Pro Max] Two finite sets in problem upsilon have m and n elements. If the total subsets of the first exceed those of the second by 8, find m + n.",
+        "hi": "[Pro Max] समस्या upsilon में दो परिमित समुच्चयों में m और n अवयव हैं। यदि पहले के कुल उपसमुच्चय दूसरे से 8 अधिक हैं, तो m + n ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "8",
+          "hi": "8"
+        },
+        {
+          "en": "9",
+          "hi": "9"
+        },
+        {
+          "en": "7",
+          "hi": "7"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        }
+      ]
+    },
+    {
+      "id": "maths-sets_Q123",
+      "difficulty": "Easy",
+      "topic": "Inclusion-Exclusion",
+      "subtopic": "Two-Set Union Cardinality",
+      "question": {
+        "en": "In survey phi, n(A) = 25, n(B) = 40, and n(A ∩ B) = 14. Find n(A ∪ B).",
+        "hi": "सर्वेक्षण phi में n(A) = 25, n(B) = 40 तथा n(A ∩ B) = 14 है। n(A ∪ B) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "65",
+          "hi": "65"
+        },
+        {
+          "en": "37",
+          "hi": "37"
+        },
+        {
+          "en": "56",
+          "hi": "56"
+        },
+        {
+          "en": "51",
+          "hi": "51"
+        }
+      ]
+    },
+    {
+      "id": "maths-sets_Q124",
+      "difficulty": "Easy",
+      "topic": "Power Sets",
+      "subtopic": "Number of Subsets",
+      "question": {
+        "en": "Set phi contains 4 distinct elements. How many elements are in its power set P(phi)?",
+        "hi": "समुच्चय phi में 4 भिन्न अवयव हैं। इसके घात समुच्चय P(phi) में कितने अवयव होंगे?"
+      },
+      "options": [
+        {
+          "en": "16",
+          "hi": "16"
+        },
+        {
+          "en": "32",
+          "hi": "32"
+        },
+        {
+          "en": "8",
+          "hi": "8"
+        },
+        {
+          "en": "15",
+          "hi": "15"
+        }
+      ]
+    },
+    {
+      "id": "maths-sets_Q125",
+      "difficulty": "Hard",
+      "topic": "Inclusion-Exclusion",
+      "subtopic": "Minimum Intersection Bound",
+      "question": {
+        "en": "In group phi of 90 students, 52 study Physics and 47 study Mathematics. What is the minimum possible number of students studying both?",
+        "hi": "90 छात्रों के समूह phi में 52 भौतिकी और 47 गणित पढ़ते हैं। दोनों विषय पढ़ने वाले छात्रों की न्यूनतम संभावित संख्या क्या है?"
+      },
+      "options": [
+        {
+          "en": "9",
+          "hi": "9"
+        },
+        {
+          "en": "14",
+          "hi": "14"
+        },
+        {
+          "en": "47",
+          "hi": "47"
+        },
+        {
+          "en": "19",
+          "hi": "19"
+        }
+      ]
+    },
+    {
+      "id": "maths-sets_Q126",
+      "difficulty": "Hard",
+      "topic": "Subsets & Counting",
+      "subtopic": "Supersets of a Fixed Subset",
+      "question": {
+        "en": "In domain phi, set U has 10 elements and a fixed subset B has 3 elements. How many subsets S of U satisfy B ⊆ S ⊆ U?",
+        "hi": "प्रांत phi में समुच्चय U में 10 अवयव हैं और इसके एक निश्चित उपसमुच्चय B में 3 अवयव हैं। U के कितने उपसमुच्चय S शर्त B ⊆ S ⊆ U को संतुष्ट करते हैं?"
+      },
+      "options": [
+        {
+          "en": "1024",
+          "hi": "1024"
+        },
+        {
+          "en": "128",
+          "hi": "128"
+        },
+        {
+          "en": "8",
+          "hi": "8"
+        },
+        {
+          "en": "256",
+          "hi": "256"
+        }
+      ]
+    },
+    {
+      "id": "maths-sets_Q127",
+      "difficulty": "Pro Max",
+      "topic": "Power Sets",
+      "subtopic": "Exponential Subset Equation",
+      "question": {
+        "en": "[Pro Max] Two finite sets in problem phi have m and n elements. If the total subsets of the first exceed those of the second by 16, find m + n.",
+        "hi": "[Pro Max] समस्या phi में दो परिमित समुच्चयों में m और n अवयव हैं। यदि पहले के कुल उपसमुच्चय दूसरे से 16 अधिक हैं, तो m + n ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "9",
+          "hi": "9"
+        },
+        {
+          "en": "10",
+          "hi": "10"
+        },
+        {
+          "en": "11",
+          "hi": "11"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        }
+      ]
+    },
+    {
+      "id": "maths-sets_Q128",
+      "difficulty": "Easy",
+      "topic": "Inclusion-Exclusion",
+      "subtopic": "Two-Set Union Cardinality",
+      "question": {
+        "en": "In survey chi, n(A) = 30, n(B) = 40, and n(A ∩ B) = 5. Find n(A ∪ B).",
+        "hi": "सर्वेक्षण chi में n(A) = 30, n(B) = 40 तथा n(A ∩ B) = 5 है। n(A ∪ B) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "70",
+          "hi": "70"
+        },
+        {
+          "en": "60",
+          "hi": "60"
+        },
+        {
+          "en": "65",
+          "hi": "65"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        }
+      ]
+    },
+    {
+      "id": "maths-sets_Q129",
+      "difficulty": "Easy",
+      "topic": "Power Sets",
+      "subtopic": "Number of Subsets",
+      "question": {
+        "en": "Set chi contains 5 distinct elements. How many elements are in its power set P(chi)?",
+        "hi": "समुच्चय chi में 5 भिन्न अवयव हैं। इसके घात समुच्चय P(chi) में कितने अवयव होंगे?"
+      },
+      "options": [
+        {
+          "en": "64",
+          "hi": "64"
+        },
+        {
+          "en": "16",
+          "hi": "16"
+        },
+        {
+          "en": "32",
+          "hi": "32"
+        },
+        {
+          "en": "10",
+          "hi": "10"
+        }
+      ]
+    },
+    {
+      "id": "maths-sets_Q130",
+      "difficulty": "Hard",
+      "topic": "Inclusion-Exclusion",
+      "subtopic": "Minimum Intersection Bound",
+      "question": {
+        "en": "In group chi of 60 students, 40 study Physics and 35 study Mathematics. What is the minimum possible number of students studying both?",
+        "hi": "60 छात्रों के समूह chi में 40 भौतिकी और 35 गणित पढ़ते हैं। दोनों विषय पढ़ने वाले छात्रों की न्यूनतम संभावित संख्या क्या है?"
+      },
+      "options": [
+        {
+          "en": "20",
+          "hi": "20"
+        },
+        {
+          "en": "35",
+          "hi": "35"
+        },
+        {
+          "en": "25",
+          "hi": "25"
+        },
+        {
+          "en": "15",
+          "hi": "15"
+        }
+      ]
+    },
+    {
+      "id": "maths-sets_Q131",
+      "difficulty": "Hard",
+      "topic": "Subsets & Counting",
+      "subtopic": "Supersets of a Fixed Subset",
+      "question": {
+        "en": "In domain chi, set U has 6 elements and a fixed subset B has 4 elements. How many subsets S of U satisfy B ⊆ S ⊆ U?",
+        "hi": "प्रांत chi में समुच्चय U में 6 अवयव हैं और इसके एक निश्चित उपसमुच्चय B में 4 अवयव हैं। U के कितने उपसमुच्चय S शर्त B ⊆ S ⊆ U को संतुष्ट करते हैं?"
+      },
+      "options": [
+        {
+          "en": "64",
+          "hi": "64"
+        },
+        {
+          "en": "16",
+          "hi": "16"
+        },
+        {
+          "en": "8",
+          "hi": "8"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        }
+      ]
+    },
+    {
+      "id": "maths-sets_Q132",
+      "difficulty": "Pro Max",
+      "topic": "Power Sets",
+      "subtopic": "Exponential Subset Equation",
+      "question": {
+        "en": "[Pro Max] Two finite sets in problem chi have m and n elements. If the total subsets of the first exceed those of the second by 6, find m + n.",
+        "hi": "[Pro Max] समस्या chi में दो परिमित समुच्चयों में m और n अवयव हैं। यदि पहले के कुल उपसमुच्चय दूसरे से 6 अधिक हैं, तो m + n ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        }
+      ]
+    },
+    {
+      "id": "maths-sets_Q133",
+      "difficulty": "Easy",
+      "topic": "Inclusion-Exclusion",
+      "subtopic": "Two-Set Union Cardinality",
+      "question": {
+        "en": "In survey psi, n(A) = 35, n(B) = 40, and n(A ∩ B) = 8. Find n(A ∪ B).",
+        "hi": "सर्वेक्षण psi में n(A) = 35, n(B) = 40 तथा n(A ∩ B) = 8 है। n(A ∪ B) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "75",
+          "hi": "75"
+        },
+        {
+          "en": "67",
+          "hi": "67"
+        },
+        {
+          "en": "59",
+          "hi": "59"
+        },
+        {
+          "en": "72",
+          "hi": "72"
+        }
+      ]
+    },
+    {
+      "id": "maths-sets_Q134",
+      "difficulty": "Easy",
+      "topic": "Power Sets",
+      "subtopic": "Number of Subsets",
+      "question": {
+        "en": "Set psi contains 6 distinct elements. How many elements are in its power set P(psi)?",
+        "hi": "समुच्चय psi में 6 भिन्न अवयव हैं। इसके घात समुच्चय P(psi) में कितने अवयव होंगे?"
+      },
+      "options": [
+        {
+          "en": "128",
+          "hi": "128"
+        },
+        {
+          "en": "32",
+          "hi": "32"
+        },
+        {
+          "en": "64",
+          "hi": "64"
+        },
+        {
+          "en": "12",
+          "hi": "12"
+        }
+      ]
+    },
+    {
+      "id": "maths-sets_Q135",
+      "difficulty": "Hard",
+      "topic": "Inclusion-Exclusion",
+      "subtopic": "Minimum Intersection Bound",
+      "question": {
+        "en": "In group psi of 70 students, 43 study Physics and 35 study Mathematics. What is the minimum possible number of students studying both?",
+        "hi": "70 छात्रों के समूह psi में 43 भौतिकी और 35 गणित पढ़ते हैं। दोनों विषय पढ़ने वाले छात्रों की न्यूनतम संभावित संख्या क्या है?"
+      },
+      "options": [
+        {
+          "en": "8",
+          "hi": "8"
+        },
+        {
+          "en": "13",
+          "hi": "13"
+        },
+        {
+          "en": "35",
+          "hi": "35"
+        },
+        {
+          "en": "18",
+          "hi": "18"
+        }
+      ]
+    },
+    {
+      "id": "maths-sets_Q136",
+      "difficulty": "Hard",
+      "topic": "Subsets & Counting",
+      "subtopic": "Supersets of a Fixed Subset",
+      "question": {
+        "en": "In domain psi, set U has 7 elements and a fixed subset B has 2 elements. How many subsets S of U satisfy B ⊆ S ⊆ U?",
+        "hi": "प्रांत psi में समुच्चय U में 7 अवयव हैं और इसके एक निश्चित उपसमुच्चय B में 2 अवयव हैं। U के कितने उपसमुच्चय S शर्त B ⊆ S ⊆ U को संतुष्ट करते हैं?"
+      },
+      "options": [
+        {
+          "en": "32",
+          "hi": "32"
+        },
+        {
+          "en": "128",
+          "hi": "128"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "64",
+          "hi": "64"
+        }
+      ]
+    },
+    {
+      "id": "maths-sets_Q137",
+      "difficulty": "Pro Max",
+      "topic": "Power Sets",
+      "subtopic": "Exponential Subset Equation",
+      "question": {
+        "en": "[Pro Max] Two finite sets in problem psi have m and n elements. If the total subsets of the first exceed those of the second by 12, find m + n.",
+        "hi": "[Pro Max] समस्या psi में दो परिमित समुच्चयों में m और n अवयव हैं। यदि पहले के कुल उपसमुच्चय दूसरे से 12 अधिक हैं, तो m + n ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "7",
+          "hi": "7"
+        },
+        {
+          "en": "8",
+          "hi": "8"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        }
+      ]
+    },
+    {
+      "id": "maths-sets_Q138",
+      "difficulty": "Easy",
+      "topic": "Inclusion-Exclusion",
+      "subtopic": "Two-Set Union Cardinality",
+      "question": {
+        "en": "In survey omega, n(A) = 40, n(B) = 40, and n(A ∩ B) = 11. Find n(A ∪ B).",
+        "hi": "सर्वेक्षण omega में n(A) = 40, n(B) = 40 तथा n(A ∩ B) = 11 है। n(A ∪ B) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "80",
+          "hi": "80"
+        },
+        {
+          "en": "58",
+          "hi": "58"
+        },
+        {
+          "en": "74",
+          "hi": "74"
+        },
+        {
+          "en": "69",
+          "hi": "69"
+        }
+      ]
+    },
+    {
+      "id": "maths-sets_Q139",
+      "difficulty": "Easy",
+      "topic": "Power Sets",
+      "subtopic": "Number of Subsets",
+      "question": {
+        "en": "Set omega contains 7 distinct elements. How many elements are in its power set P(omega)?",
+        "hi": "समुच्चय omega में 7 भिन्न अवयव हैं। इसके घात समुच्चय P(omega) में कितने अवयव होंगे?"
+      },
+      "options": [
+        {
+          "en": "256",
+          "hi": "256"
+        },
+        {
+          "en": "64",
+          "hi": "64"
+        },
+        {
+          "en": "128",
+          "hi": "128"
+        },
+        {
+          "en": "14",
+          "hi": "14"
+        }
+      ]
+    },
+    {
+      "id": "maths-sets_Q140",
+      "difficulty": "Hard",
+      "topic": "Inclusion-Exclusion",
+      "subtopic": "Minimum Intersection Bound",
+      "question": {
+        "en": "In group omega of 80 students, 46 study Physics and 35 study Mathematics. What is the minimum possible number of students studying both?",
+        "hi": "80 छात्रों के समूह omega में 46 भौतिकी और 35 गणित पढ़ते हैं। दोनों विषय पढ़ने वाले छात्रों की न्यूनतम संभावित संख्या क्या है?"
+      },
+      "options": [
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        },
+        {
+          "en": "35",
+          "hi": "35"
+        },
+        {
+          "en": "11",
+          "hi": "11"
+        }
+      ]
+    },
+    {
+      "id": "maths-sets_Q141",
+      "difficulty": "Hard",
+      "topic": "Subsets & Counting",
+      "subtopic": "Supersets of a Fixed Subset",
+      "question": {
+        "en": "In domain omega, set U has 8 elements and a fixed subset B has 3 elements. How many subsets S of U satisfy B ⊆ S ⊆ U?",
+        "hi": "प्रांत omega में समुच्चय U में 8 अवयव हैं और इसके एक निश्चित उपसमुच्चय B में 3 अवयव हैं। U के कितने उपसमुच्चय S शर्त B ⊆ S ⊆ U को संतुष्ट करते हैं?"
+      },
+      "options": [
+        {
+          "en": "256",
+          "hi": "256"
+        },
+        {
+          "en": "32",
+          "hi": "32"
+        },
+        {
+          "en": "8",
+          "hi": "8"
+        },
+        {
+          "en": "64",
+          "hi": "64"
+        }
+      ]
+    },
+    {
+      "id": "maths-sets_Q142",
+      "difficulty": "Pro Max",
+      "topic": "Power Sets",
+      "subtopic": "Exponential Subset Equation",
+      "question": {
+        "en": "[Pro Max] Two finite sets in problem omega have m and n elements. If the total subsets of the first exceed those of the second by 24, find m + n.",
+        "hi": "[Pro Max] समस्या omega में दो परिमित समुच्चयों में m और n अवयव हैं। यदि पहले के कुल उपसमुच्चय दूसरे से 24 अधिक हैं, तो m + n ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "9",
+          "hi": "9"
+        },
+        {
+          "en": "10",
+          "hi": "10"
+        },
+        {
+          "en": "8",
+          "hi": "8"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        }
+      ]
+    },
+    {
+      "id": "maths-sets_Q143",
+      "difficulty": "Easy",
+      "topic": "Inclusion-Exclusion",
+      "subtopic": "Two-Set Union Cardinality",
+      "question": {
+        "en": "In survey abelian, n(A) = 45, n(B) = 40, and n(A ∩ B) = 14. Find n(A ∪ B).",
+        "hi": "सर्वेक्षण abelian में n(A) = 45, n(B) = 40 तथा n(A ∩ B) = 14 है। n(A ∪ B) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "71",
+          "hi": "71"
+        },
+        {
+          "en": "85",
+          "hi": "85"
+        },
+        {
+          "en": "57",
+          "hi": "57"
+        },
+        {
+          "en": "76",
+          "hi": "76"
+        }
+      ]
+    },
+    {
+      "id": "maths-sets_Q144",
+      "difficulty": "Easy",
+      "topic": "Power Sets",
+      "subtopic": "Number of Subsets",
+      "question": {
+        "en": "Set abelian contains 8 distinct elements. How many elements are in its power set P(abelian)?",
+        "hi": "समुच्चय abelian में 8 भिन्न अवयव हैं। इसके घात समुच्चय P(abelian) में कितने अवयव होंगे?"
+      },
+      "options": [
+        {
+          "en": "512",
+          "hi": "512"
+        },
+        {
+          "en": "128",
+          "hi": "128"
+        },
+        {
+          "en": "256",
+          "hi": "256"
+        },
+        {
+          "en": "16",
+          "hi": "16"
+        }
+      ]
+    },
+    {
+      "id": "maths-sets_Q145",
+      "difficulty": "Hard",
+      "topic": "Inclusion-Exclusion",
+      "subtopic": "Minimum Intersection Bound",
+      "question": {
+        "en": "In group abelian of 90 students, 49 study Physics and 35 study Mathematics. What is the minimum possible number of students studying both?",
+        "hi": "90 छात्रों के समूह abelian में 49 भौतिकी और 35 गणित पढ़ते हैं। दोनों विषय पढ़ने वाले छात्रों की न्यूनतम संभावित संख्या क्या है?"
+      },
+      "options": [
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "35",
+          "hi": "35"
+        },
+        {
+          "en": "0",
+          "hi": "0"
+        },
+        {
+          "en": "10",
+          "hi": "10"
+        }
+      ]
+    },
+    {
+      "id": "maths-sets_Q146",
+      "difficulty": "Hard",
+      "topic": "Subsets & Counting",
+      "subtopic": "Supersets of a Fixed Subset",
+      "question": {
+        "en": "In domain abelian, set U has 9 elements and a fixed subset B has 4 elements. How many subsets S of U satisfy B ⊆ S ⊆ U?",
+        "hi": "प्रांत abelian में समुच्चय U में 9 अवयव हैं और इसके एक निश्चित उपसमुच्चय B में 4 अवयव हैं। U के कितने उपसमुच्चय S शर्त B ⊆ S ⊆ U को संतुष्ट करते हैं?"
+      },
+      "options": [
+        {
+          "en": "512",
+          "hi": "512"
+        },
+        {
+          "en": "16",
+          "hi": "16"
+        },
+        {
+          "en": "64",
+          "hi": "64"
+        },
+        {
+          "en": "32",
+          "hi": "32"
+        }
+      ]
+    },
+    {
+      "id": "maths-sets_Q147",
+      "difficulty": "Pro Max",
+      "topic": "Power Sets",
+      "subtopic": "Exponential Subset Equation",
+      "question": {
+        "en": "[Pro Max] Two finite sets in problem abelian have m and n elements. If the total subsets of the first exceed those of the second by 48, find m + n.",
+        "hi": "[Pro Max] समस्या abelian में दो परिमित समुच्चयों में m और n अवयव हैं। यदि पहले के कुल उपसमुच्चय दूसरे से 48 अधिक हैं, तो m + n ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "10",
+          "hi": "10"
+        },
+        {
+          "en": "11",
+          "hi": "11"
+        },
+        {
+          "en": "12",
+          "hi": "12"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        }
+      ]
+    },
+    {
+      "id": "maths-sets_Q148",
+      "difficulty": "Easy",
+      "topic": "Inclusion-Exclusion",
+      "subtopic": "Two-Set Union Cardinality",
+      "question": {
+        "en": "In survey borel, n(A) = 20, n(B) = 45, and n(A ∩ B) = 5. Find n(A ∪ B).",
+        "hi": "सर्वेक्षण borel में n(A) = 20, n(B) = 45 तथा n(A ∩ B) = 5 है। n(A ∪ B) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "65",
+          "hi": "65"
+        },
+        {
+          "en": "60",
+          "hi": "60"
+        },
+        {
+          "en": "55",
+          "hi": "55"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        }
+      ]
+    },
+    {
+      "id": "maths-sets_Q149",
+      "difficulty": "Easy",
+      "topic": "Power Sets",
+      "subtopic": "Number of Subsets",
+      "question": {
+        "en": "Set borel contains 3 distinct elements. How many elements are in its power set P(borel)?",
+        "hi": "समुच्चय borel में 3 भिन्न अवयव हैं। इसके घात समुच्चय P(borel) में कितने अवयव होंगे?"
+      },
+      "options": [
+        {
+          "en": "16",
+          "hi": "16"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "8",
+          "hi": "8"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        }
+      ]
+    },
+    {
+      "id": "maths-sets_Q150",
+      "difficulty": "Hard",
+      "topic": "Inclusion-Exclusion",
+      "subtopic": "Minimum Intersection Bound",
+      "question": {
+        "en": "In group borel of 60 students, 52 study Physics and 35 study Mathematics. What is the minimum possible number of students studying both?",
+        "hi": "60 छात्रों के समूह borel में 52 भौतिकी और 35 गणित पढ़ते हैं। दोनों विषय पढ़ने वाले छात्रों की न्यूनतम संभावित संख्या क्या है?"
+      },
+      "options": [
+        {
+          "en": "27",
+          "hi": "27"
+        },
+        {
+          "en": "32",
+          "hi": "32"
+        },
+        {
+          "en": "35",
+          "hi": "35"
+        },
+        {
+          "en": "37",
+          "hi": "37"
+        }
+      ]
+    },
+    {
+      "id": "maths-sets_Q151",
+      "difficulty": "Very Hard",
+      "question": {
+        "en": "In a universal set U with n(U) = 100, subsets A and B have n(A) = 70 and n(B) = 60. What is the exact range of possible integer values for n(A ∩ B)?",
+        "hi": "एक सार्वत्रिक समुच्चय U (n(U) = 100) में n(A) = 70 और n(B) = 60 है। n(A ∩ B) के संभावित मानों का परिसर क्या है?"
+      },
+      "options": [
+        {
+          "en": "[30, 60]",
+          "hi": "[30, 60]"
+        },
+        {
+          "en": "[30, 100]",
+          "hi": "[30, 100]"
+        },
+        {
+          "en": "[0, 30]",
+          "hi": "[0, 30]"
+        },
+        {
+          "en": "[0, 60]",
+          "hi": "[0, 60]"
+        }
+      ]
+    },
+    {
+      "id": "maths-sets_Q152",
+      "difficulty": "Very Hard",
+      "question": {
+        "en": "Let S be a set with 3 elements. How many ordered pairs (A, B) of subsets of S satisfy A ∪ B = S?",
+        "hi": "मान लीजिए S में 3 अवयव हैं। S के उपसमुच्चयों के ऐसे कितने क्रमित युग्म (A, B) हैं जिनके लिए A ∪ B = S?"
+      },
+      "options": [
+        {
+          "en": "27",
+          "hi": "27"
+        },
+        {
+          "en": "26",
+          "hi": "26"
+        },
+        {
+          "en": "8",
+          "hi": "8"
+        },
+        {
+          "en": "64",
+          "hi": "64"
+        }
+      ]
+    },
+    {
+      "id": "maths-sets_Q153",
+      "difficulty": "Pro Max",
+      "topic": "Power Sets",
+      "subtopic": "Exponential Subset Equation",
+      "question": {
+        "en": "[Pro Max] Two finite sets in problem noether have m and n elements. If the total subsets of the first exceed those of the second by 12, find m + n.",
+        "hi": "[Pro Max] समस्या noether में दो परिमित समुच्चयों में m और n अवयव हैं। यदि पहले के कुल उपसमुच्चय दूसरे से 12 अधिक हैं, तो m + n ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "7",
+          "hi": "7"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "8",
+          "hi": "8"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        }
+      ]
+    },
+    {
+      "id": "maths-sets_Q154",
+      "difficulty": "Easy",
+      "topic": "Inclusion-Exclusion",
+      "subtopic": "Two-Set Union Cardinality",
+      "question": {
+        "en": "In survey simpson, n(A) = 30, n(B) = 45, and n(A ∩ B) = 5. Find n(A ∪ B).",
+        "hi": "सर्वेक्षण simpson में n(A) = 30, n(B) = 45 तथा n(A ∩ B) = 5 है। n(A ∪ B) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "75",
+          "hi": "75"
+        },
+        {
+          "en": "65",
+          "hi": "65"
+        },
+        {
+          "en": "70",
+          "hi": "70"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        }
+      ]
+    },
+    {
+      "id": "maths-sets_Q155",
+      "difficulty": "Easy",
+      "topic": "Inclusion-Exclusion",
+      "subtopic": "Two-Set Union Cardinality",
+      "question": {
+        "en": "In survey poincare, n(A) = 20, n(B) = 45, and n(A ∩ B) = 11. Find n(A ∪ B).",
+        "hi": "सर्वेक्षण poincare में n(A) = 20, n(B) = 45 तथा n(A ∩ B) = 11 है। n(A ∪ B) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "65",
+          "hi": "65"
+        },
+        {
+          "en": "43",
+          "hi": "43"
+        },
+        {
+          "en": "54",
+          "hi": "54"
+        },
+        {
+          "en": "59",
+          "hi": "59"
+        }
+      ]
+    },
+    {
+      "id": "maths-sets_Q156",
+      "difficulty": "Easy",
+      "topic": "Power Sets",
+      "subtopic": "Number of Subsets",
+      "question": {
+        "en": "Set simpson contains 5 distinct elements. How many elements are in its power set P(simpson)?",
+        "hi": "समुच्चय simpson में 5 भिन्न अवयव हैं। इसके घात समुच्चय P(simpson) में कितने अवयव होंगे?"
+      },
+      "options": [
+        {
+          "en": "64",
+          "hi": "64"
+        },
+        {
+          "en": "16",
+          "hi": "16"
+        },
+        {
+          "en": "10",
+          "hi": "10"
+        },
+        {
+          "en": "32",
+          "hi": "32"
+        }
+      ]
+    },
+    {
+      "id": "maths-sets_Q157",
+      "difficulty": "Easy",
+      "topic": "Power Sets",
+      "subtopic": "Number of Subsets",
+      "question": {
+        "en": "Set poincare contains 3 distinct elements. How many elements are in its power set P(poincare)?",
+        "hi": "समुच्चय poincare में 3 भिन्न अवयव हैं। इसके घात समुच्चय P(poincare) में कितने अवयव होंगे?"
+      },
+      "options": [
+        {
+          "en": "8",
+          "hi": "8"
+        },
+        {
+          "en": "16",
+          "hi": "16"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        }
+      ]
+    },
+    {
+      "id": "maths-sets_Q158",
+      "difficulty": "Hard",
+      "topic": "Inclusion-Exclusion",
+      "subtopic": "Minimum Intersection Bound",
+      "question": {
+        "en": "In group simpson of 60 students, 43 study Physics and 47 study Mathematics. What is the minimum possible number of students studying both?",
+        "hi": "60 छात्रों के समूह simpson में 43 भौतिकी और 47 गणित पढ़ते हैं। दोनों विषय पढ़ने वाले छात्रों की न्यूनतम संभावित संख्या क्या है?"
+      },
+      "options": [
+        {
+          "en": "30",
+          "hi": "30"
+        },
+        {
+          "en": "35",
+          "hi": "35"
+        },
+        {
+          "en": "43",
+          "hi": "43"
+        },
+        {
+          "en": "40",
+          "hi": "40"
+        }
+      ]
+    },
+    {
+      "id": "maths-sets_Q159",
+      "difficulty": "Hard",
+      "topic": "Inclusion-Exclusion",
+      "subtopic": "Minimum Intersection Bound",
+      "question": {
+        "en": "In group poincare of 80 students, 52 study Physics and 43 study Mathematics. What is the minimum possible number of students studying both?",
+        "hi": "80 छात्रों के समूह poincare में 52 भौतिकी और 43 गणित पढ़ते हैं। दोनों विषय पढ़ने वाले छात्रों की न्यूनतम संभावित संख्या क्या है?"
+      },
+      "options": [
+        {
+          "en": "20",
+          "hi": "20"
+        },
+        {
+          "en": "43",
+          "hi": "43"
+        },
+        {
+          "en": "25",
+          "hi": "25"
+        },
+        {
+          "en": "15",
+          "hi": "15"
+        }
+      ]
+    },
+    {
+      "id": "maths-sets_Q160",
+      "difficulty": "Hard",
+      "topic": "Subsets & Counting",
+      "subtopic": "Supersets of a Fixed Subset",
+      "question": {
+        "en": "In domain borel, set U has 10 elements and a fixed subset B has 2 elements. How many subsets S of U satisfy B ⊆ S ⊆ U?",
+        "hi": "प्रांत borel में समुच्चय U में 10 अवयव हैं और इसके एक निश्चित उपसमुच्चय B में 2 अवयव हैं। U के कितने उपसमुच्चय S शर्त B ⊆ S ⊆ U को संतुष्ट करते हैं?"
+      },
+      "options": [
+        {
+          "en": "1024",
+          "hi": "1024"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "256",
+          "hi": "256"
+        },
+        {
+          "en": "512",
+          "hi": "512"
+        }
+      ]
+    },
+    {
+      "id": "maths-sets_Q161",
+      "difficulty": "Hard",
+      "topic": "Subsets & Counting",
+      "subtopic": "Supersets of a Fixed Subset",
+      "question": {
+        "en": "In domain poincare, set U has 10 elements and a fixed subset B has 2 elements. How many subsets S of U satisfy B ⊆ S ⊆ U?",
+        "hi": "प्रांत poincare में समुच्चय U में 10 अवयव हैं और इसके एक निश्चित उपसमुच्चय B में 2 अवयव हैं। U के कितने उपसमुच्चय S शर्त B ⊆ S ⊆ U को संतुष्ट करते हैं?"
+      },
+      "options": [
+        {
+          "en": "256",
+          "hi": "256"
+        },
+        {
+          "en": "1024",
+          "hi": "1024"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "512",
+          "hi": "512"
+        }
+      ]
+    },
+    {
+      "id": "maths-sets_Q162",
+      "difficulty": "Pro Max",
+      "topic": "Power Sets",
+      "subtopic": "Exponential Subset Equation",
+      "question": {
+        "en": "[Pro Max] Two finite sets in problem borel have m and n elements. If the total subsets of the first exceed those of the second by 14, find m + n.",
+        "hi": "[Pro Max] समस्या borel में दो परिमित समुच्चयों में m और n अवयव हैं। यदि पहले के कुल उपसमुच्चय दूसरे से 14 अधिक हैं, तो m + n ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "7",
+          "hi": "7"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        }
+      ]
+    },
+    {
+      "id": "maths-sets_Q163",
+      "difficulty": "Pro Max",
+      "topic": "Power Sets",
+      "subtopic": "Exponential Subset Equation",
+      "question": {
+        "en": "[Pro Max] Two finite sets in problem poincare have m and n elements. If the total subsets of the first exceed those of the second by 24, find m + n.",
+        "hi": "[Pro Max] समस्या poincare में दो परिमित समुच्चयों में m और n अवयव हैं। यदि पहले के कुल उपसमुच्चय दूसरे से 24 अधिक हैं, तो m + n ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "9",
+          "hi": "9"
+        },
+        {
+          "en": "8",
+          "hi": "8"
+        },
+        {
+          "en": "10",
+          "hi": "10"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        }
+      ]
+    },
+    {
+      "id": "maths-sets_Q164",
+      "difficulty": "Easy",
+      "topic": "Inclusion-Exclusion",
+      "subtopic": "Two-Set Union Cardinality",
+      "question": {
+        "en": "In survey cantor, n(A) = 25, n(B) = 45, and n(A ∩ B) = 8. Find n(A ∪ B).",
+        "hi": "सर्वेक्षण cantor में n(A) = 25, n(B) = 45 तथा n(A ∩ B) = 8 है। n(A ∪ B) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "70",
+          "hi": "70"
+        },
+        {
+          "en": "62",
+          "hi": "62"
+        },
+        {
+          "en": "54",
+          "hi": "54"
+        },
+        {
+          "en": "67",
+          "hi": "67"
+        }
+      ]
+    },
+    {
+      "id": "maths-sets_Q165",
+      "difficulty": "Easy",
+      "topic": "Inclusion-Exclusion",
+      "subtopic": "Two-Set Union Cardinality",
+      "question": {
+        "en": "In survey ramanujan, n(A) = 25, n(B) = 45, and n(A ∩ B) = 14. Find n(A ∪ B).",
+        "hi": "सर्वेक्षण ramanujan में n(A) = 25, n(B) = 45 तथा n(A ∩ B) = 14 है। n(A ∪ B) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "70",
+          "hi": "70"
+        },
+        {
+          "en": "42",
+          "hi": "42"
+        },
+        {
+          "en": "56",
+          "hi": "56"
+        },
+        {
+          "en": "61",
+          "hi": "61"
+        }
+      ]
+    },
+    {
+      "id": "maths-sets_Q166",
+      "difficulty": "Easy",
+      "topic": "Power Sets",
+      "subtopic": "Number of Subsets",
+      "question": {
+        "en": "Set cantor contains 4 distinct elements. How many elements are in its power set P(cantor)?",
+        "hi": "समुच्चय cantor में 4 भिन्न अवयव हैं। इसके घात समुच्चय P(cantor) में कितने अवयव होंगे?"
+      },
+      "options": [
+        {
+          "en": "32",
+          "hi": "32"
+        },
+        {
+          "en": "8",
+          "hi": "8"
+        },
+        {
+          "en": "16",
+          "hi": "16"
+        },
+        {
+          "en": "15",
+          "hi": "15"
+        }
+      ]
+    },
+    {
+      "id": "maths-sets_Q167",
+      "difficulty": "Easy",
+      "topic": "Power Sets",
+      "subtopic": "Number of Subsets",
+      "question": {
+        "en": "Set ramanujan contains 4 distinct elements. How many elements are in its power set P(ramanujan)?",
+        "hi": "समुच्चय ramanujan में 4 भिन्न अवयव हैं। इसके घात समुच्चय P(ramanujan) में कितने अवयव होंगे?"
+      },
+      "options": [
+        {
+          "en": "32",
+          "hi": "32"
+        },
+        {
+          "en": "16",
+          "hi": "16"
+        },
+        {
+          "en": "8",
+          "hi": "8"
+        },
+        {
+          "en": "15",
+          "hi": "15"
+        }
+      ]
+    },
+    {
+      "id": "maths-sets_Q168",
+      "difficulty": "Hard",
+      "topic": "Inclusion-Exclusion",
+      "subtopic": "Minimum Intersection Bound",
+      "question": {
+        "en": "In group cantor of 70 students, 40 study Physics and 39 study Mathematics. What is the minimum possible number of students studying both?",
+        "hi": "70 छात्रों के समूह cantor में 40 भौतिकी और 39 गणित पढ़ते हैं। दोनों विषय पढ़ने वाले छात्रों की न्यूनतम संभावित संख्या क्या है?"
+      },
+      "options": [
+        {
+          "en": "14",
+          "hi": "14"
+        },
+        {
+          "en": "39",
+          "hi": "39"
+        },
+        {
+          "en": "19",
+          "hi": "19"
+        },
+        {
+          "en": "9",
+          "hi": "9"
+        }
+      ]
+    },
+    {
+      "id": "maths-sets_Q169",
+      "difficulty": "Hard",
+      "topic": "Inclusion-Exclusion",
+      "subtopic": "Minimum Intersection Bound",
+      "question": {
+        "en": "In group ramanujan of 90 students, 40 study Physics and 47 study Mathematics. What is the minimum possible number of students studying both?",
+        "hi": "90 छात्रों के समूह ramanujan में 40 भौतिकी और 47 गणित पढ़ते हैं। दोनों विषय पढ़ने वाले छात्रों की न्यूनतम संभावित संख्या क्या है?"
+      },
+      "options": [
+        {
+          "en": "0",
+          "hi": "0"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "40",
+          "hi": "40"
+        },
+        {
+          "en": "10",
+          "hi": "10"
+        }
+      ]
+    },
+    {
+      "id": "maths-sets_Q170",
+      "difficulty": "Hard",
+      "topic": "Subsets & Counting",
+      "subtopic": "Supersets of a Fixed Subset",
+      "question": {
+        "en": "In domain cantor, set U has 6 elements and a fixed subset B has 3 elements. How many subsets S of U satisfy B ⊆ S ⊆ U?",
+        "hi": "प्रांत cantor में समुच्चय U में 6 अवयव हैं और इसके एक निश्चित उपसमुच्चय B में 3 अवयव हैं। U के कितने उपसमुच्चय S शर्त B ⊆ S ⊆ U को संतुष्ट करते हैं?"
+      },
+      "options": [
+        {
+          "en": "64",
+          "hi": "64"
+        },
+        {
+          "en": "8",
+          "hi": "8"
+        },
+        {
+          "en": "16",
+          "hi": "16"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        }
+      ]
+    },
+    {
+      "id": "maths-sets_Q171",
+      "difficulty": "Hard",
+      "topic": "Subsets & Counting",
+      "subtopic": "Supersets of a Fixed Subset",
+      "question": {
+        "en": "In domain ramanujan, set U has 6 elements and a fixed subset B has 3 elements. How many subsets S of U satisfy B ⊆ S ⊆ U?",
+        "hi": "प्रांत ramanujan में समुच्चय U में 6 अवयव हैं और इसके एक निश्चित उपसमुच्चय B में 3 अवयव हैं। U के कितने उपसमुच्चय S शर्त B ⊆ S ⊆ U को संतुष्ट करते हैं?"
+      },
+      "options": [
+        {
+          "en": "64",
+          "hi": "64"
+        },
+        {
+          "en": "8",
+          "hi": "8"
+        },
+        {
+          "en": "16",
+          "hi": "16"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        }
+      ]
+    },
+    {
+      "id": "maths-sets_Q172",
+      "difficulty": "Pro Max",
+      "topic": "Power Sets",
+      "subtopic": "Exponential Subset Equation",
+      "question": {
+        "en": "[Pro Max] Two finite sets in problem cantor have m and n elements. If the total subsets of the first exceed those of the second by 28, find m + n.",
+        "hi": "[Pro Max] समस्या cantor में दो परिमित समुच्चयों में m और n अवयव हैं। यदि पहले के कुल उपसमुच्चय दूसरे से 28 अधिक हैं, तो m + n ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "8",
+          "hi": "8"
+        },
+        {
+          "en": "9",
+          "hi": "9"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "7",
+          "hi": "7"
+        }
+      ]
+    },
+    {
+      "id": "maths-sets_Q173",
+      "difficulty": "Pro Max",
+      "topic": "Power Sets",
+      "subtopic": "Exponential Subset Equation",
+      "question": {
+        "en": "[Pro Max] Two finite sets in problem ramanujan have m and n elements. If the total subsets of the first exceed those of the second by 48, find m + n.",
+        "hi": "[Pro Max] समस्या ramanujan में दो परिमित समुच्चयों में m और n अवयव हैं। यदि पहले के कुल उपसमुच्चय दूसरे से 48 अधिक हैं, तो m + n ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "11",
+          "hi": "11"
+        },
+        {
+          "en": "10",
+          "hi": "10"
+        },
+        {
+          "en": "12",
+          "hi": "12"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        }
+      ]
+    },
+    {
+      "id": "maths-sets_Q174",
+      "difficulty": "Easy",
+      "topic": "Inclusion-Exclusion",
+      "subtopic": "Two-Set Union Cardinality",
+      "question": {
+        "en": "In survey dirichlet, n(A) = 30, n(B) = 45, and n(A ∩ B) = 11. Find n(A ∪ B).",
+        "hi": "सर्वेक्षण dirichlet में n(A) = 30, n(B) = 45 तथा n(A ∩ B) = 11 है। n(A ∪ B) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "64",
+          "hi": "64"
+        },
+        {
+          "en": "75",
+          "hi": "75"
+        },
+        {
+          "en": "53",
+          "hi": "53"
+        },
+        {
+          "en": "69",
+          "hi": "69"
+        }
+      ]
+    },
+    {
+      "id": "maths-sets_Q175",
+      "difficulty": "Easy",
+      "topic": "Power Sets",
+      "subtopic": "Number of Subsets",
+      "question": {
+        "en": "Set dirichlet contains 5 distinct elements. How many elements are in its power set P(dirichlet)?",
+        "hi": "समुच्चय dirichlet में 5 भिन्न अवयव हैं। इसके घात समुच्चय P(dirichlet) में कितने अवयव होंगे?"
+      },
+      "options": [
+        {
+          "en": "32",
+          "hi": "32"
+        },
+        {
+          "en": "64",
+          "hi": "64"
+        },
+        {
+          "en": "16",
+          "hi": "16"
+        },
+        {
+          "en": "10",
+          "hi": "10"
+        }
+      ]
+    },
+    {
+      "id": "maths-sets_Q176",
+      "difficulty": "Hard",
+      "topic": "Inclusion-Exclusion",
+      "subtopic": "Minimum Intersection Bound",
+      "question": {
+        "en": "In group dirichlet of 80 students, 43 study Physics and 39 study Mathematics. What is the minimum possible number of students studying both?",
+        "hi": "80 छात्रों के समूह dirichlet में 43 भौतिकी और 39 गणित पढ़ते हैं। दोनों विषय पढ़ने वाले छात्रों की न्यूनतम संभावित संख्या क्या है?"
+      },
+      "options": [
+        {
+          "en": "7",
+          "hi": "7"
+        },
+        {
+          "en": "39",
+          "hi": "39"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "12",
+          "hi": "12"
+        }
+      ]
+    },
+    {
+      "id": "maths-sets_Q177",
+      "difficulty": "Hard",
+      "topic": "Subsets & Counting",
+      "subtopic": "Supersets of a Fixed Subset",
+      "question": {
+        "en": "In domain dirichlet, set U has 7 elements and a fixed subset B has 4 elements. How many subsets S of U satisfy B ⊆ S ⊆ U?",
+        "hi": "प्रांत dirichlet में समुच्चय U में 7 अवयव हैं और इसके एक निश्चित उपसमुच्चय B में 4 अवयव हैं। U के कितने उपसमुच्चय S शर्त B ⊆ S ⊆ U को संतुष्ट करते हैं?"
+      },
+      "options": [
+        {
+          "en": "128",
+          "hi": "128"
+        },
+        {
+          "en": "8",
+          "hi": "8"
+        },
+        {
+          "en": "16",
+          "hi": "16"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        }
+      ]
+    },
+    {
+      "id": "maths-sets_Q178",
+      "difficulty": "Pro Max",
+      "topic": "Power Sets",
+      "subtopic": "Exponential Subset Equation",
+      "question": {
+        "en": "[Pro Max] Two finite sets in problem dirichlet have m and n elements. If the total subsets of the first exceed those of the second by 56, find m + n.",
+        "hi": "[Pro Max] समस्या dirichlet में दो परिमित समुच्चयों में m और n अवयव हैं। यदि पहले के कुल उपसमुच्चय दूसरे से 56 अधिक हैं, तो m + n ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "9",
+          "hi": "9"
+        },
+        {
+          "en": "10",
+          "hi": "10"
+        },
+        {
+          "en": "11",
+          "hi": "11"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        }
+      ]
+    },
+    {
+      "id": "maths-sets_Q179",
+      "difficulty": "Easy",
+      "topic": "Inclusion-Exclusion",
+      "subtopic": "Two-Set Union Cardinality",
+      "question": {
+        "en": "In survey euler, n(A) = 35, n(B) = 45, and n(A ∩ B) = 14. Find n(A ∪ B).",
+        "hi": "सर्वेक्षण euler में n(A) = 35, n(B) = 45 तथा n(A ∩ B) = 14 है। n(A ∪ B) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "80",
+          "hi": "80"
+        },
+        {
+          "en": "52",
+          "hi": "52"
+        },
+        {
+          "en": "66",
+          "hi": "66"
+        },
+        {
+          "en": "71",
+          "hi": "71"
+        }
+      ]
+    },
+    {
+      "id": "maths-sets_Q180",
+      "difficulty": "Easy",
+      "topic": "Power Sets",
+      "subtopic": "Number of Subsets",
+      "question": {
+        "en": "Set euler contains 6 distinct elements. How many elements are in its power set P(euler)?",
+        "hi": "समुच्चय euler में 6 भिन्न अवयव हैं। इसके घात समुच्चय P(euler) में कितने अवयव होंगे?"
+      },
+      "options": [
+        {
+          "en": "128",
+          "hi": "128"
+        },
+        {
+          "en": "32",
+          "hi": "32"
+        },
+        {
+          "en": "64",
+          "hi": "64"
+        },
+        {
+          "en": "12",
+          "hi": "12"
+        }
+      ]
+    },
+    {
+      "id": "maths-sets_Q181",
+      "difficulty": "Hard",
+      "topic": "Inclusion-Exclusion",
+      "subtopic": "Minimum Intersection Bound",
+      "question": {
+        "en": "In group euler of 90 students, 46 study Physics and 39 study Mathematics. What is the minimum possible number of students studying both?",
+        "hi": "90 छात्रों के समूह euler में 46 भौतिकी और 39 गणित पढ़ते हैं। दोनों विषय पढ़ने वाले छात्रों की न्यूनतम संभावित संख्या क्या है?"
+      },
+      "options": [
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "39",
+          "hi": "39"
+        },
+        {
+          "en": "0",
+          "hi": "0"
+        },
+        {
+          "en": "10",
+          "hi": "10"
+        }
+      ]
+    },
+    {
+      "id": "maths-sets_Q182",
+      "difficulty": "Hard",
+      "topic": "Subsets & Counting",
+      "subtopic": "Supersets of a Fixed Subset",
+      "question": {
+        "en": "In domain euler, set U has 8 elements and a fixed subset B has 2 elements. How many subsets S of U satisfy B ⊆ S ⊆ U?",
+        "hi": "प्रांत euler में समुच्चय U में 8 अवयव हैं और इसके एक निश्चित उपसमुच्चय B में 2 अवयव हैं। U के कितने उपसमुच्चय S शर्त B ⊆ S ⊆ U को संतुष्ट करते हैं?"
+      },
+      "options": [
+        {
+          "en": "256",
+          "hi": "256"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "128",
+          "hi": "128"
+        },
+        {
+          "en": "64",
+          "hi": "64"
+        }
+      ]
+    },
+    {
+      "id": "maths-sets_Q183",
+      "difficulty": "Pro Max",
+      "topic": "Power Sets",
+      "subtopic": "Exponential Subset Equation",
+      "question": {
+        "en": "[Pro Max] Two finite sets in problem euler have m and n elements. If the total subsets of the first exceed those of the second by 112, find m + n.",
+        "hi": "[Pro Max] समस्या euler में दो परिमित समुच्चयों में m और n अवयव हैं। यदि पहले के कुल उपसमुच्चय दूसरे से 112 अधिक हैं, तो m + n ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "12",
+          "hi": "12"
+        },
+        {
+          "en": "11",
+          "hi": "11"
+        },
+        {
+          "en": "13",
+          "hi": "13"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        }
+      ]
+    },
+    {
+      "id": "maths-sets_Q184",
+      "difficulty": "Easy",
+      "topic": "Inclusion-Exclusion",
+      "subtopic": "Two-Set Union Cardinality",
+      "question": {
+        "en": "In survey fermat, n(A) = 40, n(B) = 45, and n(A ∩ B) = 5. Find n(A ∪ B).",
+        "hi": "सर्वेक्षण fermat में n(A) = 40, n(B) = 45 तथा n(A ∩ B) = 5 है। n(A ∪ B) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "85",
+          "hi": "85"
+        },
+        {
+          "en": "75",
+          "hi": "75"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        },
+        {
+          "en": "80",
+          "hi": "80"
+        }
+      ]
+    },
+    {
+      "id": "maths-sets_Q185",
+      "difficulty": "Easy",
+      "topic": "Power Sets",
+      "subtopic": "Number of Subsets",
+      "question": {
+        "en": "Set fermat contains 7 distinct elements. How many elements are in its power set P(fermat)?",
+        "hi": "समुच्चय fermat में 7 भिन्न अवयव हैं। इसके घात समुच्चय P(fermat) में कितने अवयव होंगे?"
+      },
+      "options": [
+        {
+          "en": "256",
+          "hi": "256"
+        },
+        {
+          "en": "128",
+          "hi": "128"
+        },
+        {
+          "en": "64",
+          "hi": "64"
+        },
+        {
+          "en": "14",
+          "hi": "14"
+        }
+      ]
+    },
+    {
+      "id": "maths-sets_Q186",
+      "difficulty": "Hard",
+      "topic": "Inclusion-Exclusion",
+      "subtopic": "Minimum Intersection Bound",
+      "question": {
+        "en": "In group fermat of 60 students, 49 study Physics and 39 study Mathematics. What is the minimum possible number of students studying both?",
+        "hi": "60 छात्रों के समूह fermat में 49 भौतिकी और 39 गणित पढ़ते हैं। दोनों विषय पढ़ने वाले छात्रों की न्यूनतम संभावित संख्या क्या है?"
+      },
+      "options": [
+        {
+          "en": "33",
+          "hi": "33"
+        },
+        {
+          "en": "39",
+          "hi": "39"
+        },
+        {
+          "en": "28",
+          "hi": "28"
+        },
+        {
+          "en": "38",
+          "hi": "38"
+        }
+      ]
+    },
+    {
+      "id": "maths-sets_Q187",
+      "difficulty": "Hard",
+      "topic": "Subsets & Counting",
+      "subtopic": "Supersets of a Fixed Subset",
+      "question": {
+        "en": "In domain fermat, set U has 9 elements and a fixed subset B has 3 elements. How many subsets S of U satisfy B ⊆ S ⊆ U?",
+        "hi": "प्रांत fermat में समुच्चय U में 9 अवयव हैं और इसके एक निश्चित उपसमुच्चय B में 3 अवयव हैं। U के कितने उपसमुच्चय S शर्त B ⊆ S ⊆ U को संतुष्ट करते हैं?"
+      },
+      "options": [
+        {
+          "en": "512",
+          "hi": "512"
+        },
+        {
+          "en": "8",
+          "hi": "8"
+        },
+        {
+          "en": "64",
+          "hi": "64"
+        },
+        {
+          "en": "128",
+          "hi": "128"
+        }
+      ]
+    },
+    {
+      "id": "maths-sets_Q188",
+      "difficulty": "Pro Max",
+      "topic": "Power Sets",
+      "subtopic": "Exponential Subset Equation",
+      "question": {
+        "en": "[Pro Max] Two finite sets in problem fermat have m and n elements. If the total subsets of the first exceed those of the second by 30, find m + n.",
+        "hi": "[Pro Max] समस्या fermat में दो परिमित समुच्चयों में m और n अवयव हैं। यदि पहले के कुल उपसमुच्चय दूसरे से 30 अधिक हैं, तो m + n ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "7",
+          "hi": "7"
+        },
+        {
+          "en": "8",
+          "hi": "8"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        }
+      ]
+    },
+    {
+      "id": "maths-sets_Q189",
+      "difficulty": "Easy",
+      "topic": "Inclusion-Exclusion",
+      "subtopic": "Two-Set Union Cardinality",
+      "question": {
+        "en": "In survey gauss, n(A) = 45, n(B) = 45, and n(A ∩ B) = 8. Find n(A ∪ B).",
+        "hi": "सर्वेक्षण gauss में n(A) = 45, n(B) = 45 तथा n(A ∩ B) = 8 है। n(A ∪ B) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "90",
+          "hi": "90"
+        },
+        {
+          "en": "82",
+          "hi": "82"
+        },
+        {
+          "en": "74",
+          "hi": "74"
+        },
+        {
+          "en": "87",
+          "hi": "87"
+        }
+      ]
+    },
+    {
+      "id": "maths-sets_Q190",
+      "difficulty": "Easy",
+      "topic": "Power Sets",
+      "subtopic": "Number of Subsets",
+      "question": {
+        "en": "Set gauss contains 8 distinct elements. How many elements are in its power set P(gauss)?",
+        "hi": "समुच्चय gauss में 8 भिन्न अवयव हैं। इसके घात समुच्चय P(gauss) में कितने अवयव होंगे?"
+      },
+      "options": [
+        {
+          "en": "512",
+          "hi": "512"
+        },
+        {
+          "en": "128",
+          "hi": "128"
+        },
+        {
+          "en": "256",
+          "hi": "256"
+        },
+        {
+          "en": "16",
+          "hi": "16"
+        }
+      ]
+    },
+    {
+      "id": "maths-sets_Q191",
+      "difficulty": "Hard",
+      "topic": "Inclusion-Exclusion",
+      "subtopic": "Minimum Intersection Bound",
+      "question": {
+        "en": "In group gauss of 70 students, 52 study Physics and 39 study Mathematics. What is the minimum possible number of students studying both?",
+        "hi": "70 छात्रों के समूह gauss में 52 भौतिकी और 39 गणित पढ़ते हैं। दोनों विषय पढ़ने वाले छात्रों की न्यूनतम संभावित संख्या क्या है?"
+      },
+      "options": [
+        {
+          "en": "26",
+          "hi": "26"
+        },
+        {
+          "en": "21",
+          "hi": "21"
+        },
+        {
+          "en": "39",
+          "hi": "39"
+        },
+        {
+          "en": "31",
+          "hi": "31"
+        }
+      ]
+    },
+    {
+      "id": "maths-sets_Q192",
+      "difficulty": "Hard",
+      "topic": "Subsets & Counting",
+      "subtopic": "Supersets of a Fixed Subset",
+      "question": {
+        "en": "In domain gauss, set U has 10 elements and a fixed subset B has 4 elements. How many subsets S of U satisfy B ⊆ S ⊆ U?",
+        "hi": "प्रांत gauss में समुच्चय U में 10 अवयव हैं और इसके एक निश्चित उपसमुच्चय B में 4 अवयव हैं। U के कितने उपसमुच्चय S शर्त B ⊆ S ⊆ U को संतुष्ट करते हैं?"
+      },
+      "options": [
+        {
+          "en": "1024",
+          "hi": "1024"
+        },
+        {
+          "en": "64",
+          "hi": "64"
+        },
+        {
+          "en": "16",
+          "hi": "16"
+        },
+        {
+          "en": "128",
+          "hi": "128"
+        }
+      ]
+    },
+    {
+      "id": "maths-sets_Q193",
+      "difficulty": "Pro Max",
+      "topic": "Power Sets",
+      "subtopic": "Exponential Subset Equation",
+      "question": {
+        "en": "[Pro Max] Two finite sets in problem gauss have m and n elements. If the total subsets of the first exceed those of the second by 60, find m + n.",
+        "hi": "[Pro Max] समस्या gauss में दो परिमित समुच्चयों में m और n अवयव हैं। यदि पहले के कुल उपसमुच्चय दूसरे से 60 अधिक हैं, तो m + n ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "9",
+          "hi": "9"
+        },
+        {
+          "en": "8",
+          "hi": "8"
+        },
+        {
+          "en": "10",
+          "hi": "10"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        }
+      ]
+    },
+    {
+      "id": "maths-sets_Q194",
+      "difficulty": "Easy",
+      "topic": "Inclusion-Exclusion",
+      "subtopic": "Two-Set Union Cardinality",
+      "question": {
+        "en": "In survey hilbert, n(A) = 20, n(B) = 25, and n(A ∩ B) = 11. Find n(A ∪ B).",
+        "hi": "सर्वेक्षण hilbert में n(A) = 20, n(B) = 25 तथा n(A ∩ B) = 11 है। n(A ∪ B) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "45",
+          "hi": "45"
+        },
+        {
+          "en": "23",
+          "hi": "23"
+        },
+        {
+          "en": "39",
+          "hi": "39"
+        },
+        {
+          "en": "34",
+          "hi": "34"
+        }
+      ]
+    },
+    {
+      "id": "maths-sets_Q195",
+      "difficulty": "Easy",
+      "topic": "Power Sets",
+      "subtopic": "Number of Subsets",
+      "question": {
+        "en": "Set hilbert contains 3 distinct elements. How many elements are in its power set P(hilbert)?",
+        "hi": "समुच्चय hilbert में 3 भिन्न अवयव हैं। इसके घात समुच्चय P(hilbert) में कितने अवयव होंगे?"
+      },
+      "options": [
+        {
+          "en": "16",
+          "hi": "16"
+        },
+        {
+          "en": "8",
+          "hi": "8"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        }
+      ]
+    },
+    {
+      "id": "maths-sets_Q196",
+      "difficulty": "Hard",
+      "topic": "Inclusion-Exclusion",
+      "subtopic": "Minimum Intersection Bound",
+      "question": {
+        "en": "In group hilbert of 80 students, 40 study Physics and 43 study Mathematics. What is the minimum possible number of students studying both?",
+        "hi": "80 छात्रों के समूह hilbert में 40 भौतिकी और 43 गणित पढ़ते हैं। दोनों विषय पढ़ने वाले छात्रों की न्यूनतम संभावित संख्या क्या है?"
+      },
+      "options": [
+        {
+          "en": "8",
+          "hi": "8"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "40",
+          "hi": "40"
+        },
+        {
+          "en": "13",
+          "hi": "13"
+        }
+      ]
+    },
+    {
+      "id": "maths-sets_Q197",
+      "difficulty": "Hard",
+      "topic": "Subsets & Counting",
+      "subtopic": "Supersets of a Fixed Subset",
+      "question": {
+        "en": "In domain hilbert, set U has 6 elements and a fixed subset B has 2 elements. How many subsets S of U satisfy B ⊆ S ⊆ U?",
+        "hi": "प्रांत hilbert में समुच्चय U में 6 अवयव हैं और इसके एक निश्चित उपसमुच्चय B में 2 अवयव हैं। U के कितने उपसमुच्चय S शर्त B ⊆ S ⊆ U को संतुष्ट करते हैं?"
+      },
+      "options": [
+        {
+          "en": "64",
+          "hi": "64"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "16",
+          "hi": "16"
+        },
+        {
+          "en": "32",
+          "hi": "32"
+        }
+      ]
+    },
+    {
+      "id": "maths-sets_Q198",
+      "difficulty": "Pro Max",
+      "topic": "Power Sets",
+      "subtopic": "Exponential Subset Equation",
+      "question": {
+        "en": "[Pro Max] Two finite sets in problem hilbert have m and n elements. If the total subsets of the first exceed those of the second by 120, find m + n.",
+        "hi": "[Pro Max] समस्या hilbert में दो परिमित समुच्चयों में m और n अवयव हैं। यदि पहले के कुल उपसमुच्चय दूसरे से 120 अधिक हैं, तो m + n ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "10",
+          "hi": "10"
+        },
+        {
+          "en": "11",
+          "hi": "11"
+        },
+        {
+          "en": "12",
+          "hi": "12"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        }
+      ]
+    },
+    {
+      "id": "maths-sets_Q199",
+      "difficulty": "Easy",
+      "topic": "Inclusion-Exclusion",
+      "subtopic": "Two-Set Union Cardinality",
+      "question": {
+        "en": "In survey jacobi, n(A) = 25, n(B) = 25, and n(A ∩ B) = 14. Find n(A ∪ B).",
+        "hi": "सर्वेक्षण jacobi में n(A) = 25, n(B) = 25 तथा n(A ∩ B) = 14 है। n(A ∪ B) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "50",
+          "hi": "50"
+        },
+        {
+          "en": "22",
+          "hi": "22"
+        },
+        {
+          "en": "41",
+          "hi": "41"
+        },
+        {
+          "en": "36",
+          "hi": "36"
+        }
+      ]
+    },
+    {
+      "id": "maths-sets_Q200",
+      "difficulty": "Easy",
+      "topic": "Power Sets",
+      "subtopic": "Number of Subsets",
+      "question": {
+        "en": "Set jacobi contains 4 distinct elements. How many elements are in its power set P(jacobi)?",
+        "hi": "समुच्चय jacobi में 4 भिन्न अवयव हैं। इसके घात समुच्चय P(jacobi) में कितने अवयव होंगे?"
+      },
+      "options": [
+        {
+          "en": "16",
+          "hi": "16"
+        },
+        {
+          "en": "32",
+          "hi": "32"
+        },
+        {
+          "en": "8",
+          "hi": "8"
+        },
+        {
+          "en": "15",
+          "hi": "15"
+        }
+      ]
+    },
+    {
+      "id": "maths-sets_Q201",
+      "difficulty": "Hard",
+      "topic": "Inclusion-Exclusion",
+      "subtopic": "Minimum Intersection Bound",
+      "question": {
+        "en": "In group jacobi of 90 students, 43 study Physics and 43 study Mathematics. What is the minimum possible number of students studying both?",
+        "hi": "90 छात्रों के समूह jacobi में 43 भौतिकी और 43 गणित पढ़ते हैं। दोनों विषय पढ़ने वाले छात्रों की न्यूनतम संभावित संख्या क्या है?"
+      },
+      "options": [
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "43",
+          "hi": "43"
+        },
+        {
+          "en": "10",
+          "hi": "10"
+        },
+        {
+          "en": "0",
+          "hi": "0"
+        }
+      ]
+    },
+    {
+      "id": "maths-sets_Q202",
+      "difficulty": "Hard",
+      "topic": "Subsets & Counting",
+      "subtopic": "Supersets of a Fixed Subset",
+      "question": {
+        "en": "In domain jacobi, set U has 7 elements and a fixed subset B has 3 elements. How many subsets S of U satisfy B ⊆ S ⊆ U?",
+        "hi": "प्रांत jacobi में समुच्चय U में 7 अवयव हैं और इसके एक निश्चित उपसमुच्चय B में 3 अवयव हैं। U के कितने उपसमुच्चय S शर्त B ⊆ S ⊆ U को संतुष्ट करते हैं?"
+      },
+      "options": [
+        {
+          "en": "128",
+          "hi": "128"
+        },
+        {
+          "en": "8",
+          "hi": "8"
+        },
+        {
+          "en": "32",
+          "hi": "32"
+        },
+        {
+          "en": "16",
+          "hi": "16"
+        }
+      ]
+    },
+    {
+      "id": "maths-sets_Q203",
+      "difficulty": "Pro Max",
+      "topic": "Power Sets",
+      "subtopic": "Exponential Subset Equation",
+      "question": {
+        "en": "[Pro Max] Two finite sets in problem jacobi have m and n elements. If the total subsets of the first exceed those of the second by 240, find m + n.",
+        "hi": "[Pro Max] समस्या jacobi में दो परिमित समुच्चयों में m और n अवयव हैं। यदि पहले के कुल उपसमुच्चय दूसरे से 240 अधिक हैं, तो m + n ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "13",
+          "hi": "13"
+        },
+        {
+          "en": "14",
+          "hi": "14"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "12",
+          "hi": "12"
+        }
+      ]
+    },
+    {
+      "id": "maths-sets_Q204",
+      "difficulty": "Easy",
+      "topic": "Inclusion-Exclusion",
+      "subtopic": "Two-Set Union Cardinality",
+      "question": {
+        "en": "In survey klein, n(A) = 30, n(B) = 25, and n(A ∩ B) = 5. Find n(A ∪ B).",
+        "hi": "सर्वेक्षण klein में n(A) = 30, n(B) = 25 तथा n(A ∩ B) = 5 है। n(A ∪ B) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "50",
+          "hi": "50"
+        },
+        {
+          "en": "55",
+          "hi": "55"
+        },
+        {
+          "en": "45",
+          "hi": "45"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        }
+      ]
+    },
+    {
+      "id": "maths-sets_Q205",
+      "difficulty": "Easy",
+      "topic": "Power Sets",
+      "subtopic": "Number of Subsets",
+      "question": {
+        "en": "Set klein contains 5 distinct elements. How many elements are in its power set P(klein)?",
+        "hi": "समुच्चय klein में 5 भिन्न अवयव हैं। इसके घात समुच्चय P(klein) में कितने अवयव होंगे?"
+      },
+      "options": [
+        {
+          "en": "64",
+          "hi": "64"
+        },
+        {
+          "en": "16",
+          "hi": "16"
+        },
+        {
+          "en": "32",
+          "hi": "32"
+        },
+        {
+          "en": "10",
+          "hi": "10"
+        }
+      ]
+    },
+    {
+      "id": "maths-sets_Q206",
+      "difficulty": "Hard",
+      "topic": "Inclusion-Exclusion",
+      "subtopic": "Minimum Intersection Bound",
+      "question": {
+        "en": "In group klein of 60 students, 46 study Physics and 43 study Mathematics. What is the minimum possible number of students studying both?",
+        "hi": "60 छात्रों के समूह klein में 46 भौतिकी और 43 गणित पढ़ते हैं। दोनों विषय पढ़ने वाले छात्रों की न्यूनतम संभावित संख्या क्या है?"
+      },
+      "options": [
+        {
+          "en": "34",
+          "hi": "34"
+        },
+        {
+          "en": "43",
+          "hi": "43"
+        },
+        {
+          "en": "39",
+          "hi": "39"
+        },
+        {
+          "en": "29",
+          "hi": "29"
+        }
+      ]
+    },
+    {
+      "id": "maths-sets_Q207",
+      "difficulty": "Hard",
+      "topic": "Subsets & Counting",
+      "subtopic": "Supersets of a Fixed Subset",
+      "question": {
+        "en": "In domain klein, set U has 8 elements and a fixed subset B has 4 elements. How many subsets S of U satisfy B ⊆ S ⊆ U?",
+        "hi": "प्रांत klein में समुच्चय U में 8 अवयव हैं और इसके एक निश्चित उपसमुच्चय B में 4 अवयव हैं। U के कितने उपसमुच्चय S शर्त B ⊆ S ⊆ U को संतुष्ट करते हैं?"
+      },
+      "options": [
+        {
+          "en": "256",
+          "hi": "256"
+        },
+        {
+          "en": "16",
+          "hi": "16"
+        },
+        {
+          "en": "32",
+          "hi": "32"
+        },
+        {
+          "en": "8",
+          "hi": "8"
+        }
+      ]
+    },
+    {
+      "id": "maths-sets_Q208",
+      "difficulty": "Pro Max",
+      "topic": "Power Sets",
+      "subtopic": "Exponential Subset Equation",
+      "question": {
+        "en": "[Pro Max] Two finite sets in problem klein have m and n elements. If the total subsets of the first exceed those of the second by 2, find m + n.",
+        "hi": "[Pro Max] समस्या klein में दो परिमित समुच्चयों में m और n अवयव हैं। यदि पहले के कुल उपसमुच्चय दूसरे से 2 अधिक हैं, तो m + n ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        }
+      ]
+    },
+    {
+      "id": "maths-sets_Q209",
+      "difficulty": "Easy",
+      "topic": "Inclusion-Exclusion",
+      "subtopic": "Two-Set Union Cardinality",
+      "question": {
+        "en": "In survey lagrange, n(A) = 35, n(B) = 25, and n(A ∩ B) = 8. Find n(A ∪ B).",
+        "hi": "सर्वेक्षण lagrange में n(A) = 35, n(B) = 25 तथा n(A ∩ B) = 8 है। n(A ∪ B) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "60",
+          "hi": "60"
+        },
+        {
+          "en": "44",
+          "hi": "44"
+        },
+        {
+          "en": "52",
+          "hi": "52"
+        },
+        {
+          "en": "57",
+          "hi": "57"
+        }
+      ]
+    },
+    {
+      "id": "maths-sets_Q210",
+      "difficulty": "Easy",
+      "topic": "Power Sets",
+      "subtopic": "Number of Subsets",
+      "question": {
+        "en": "Set lagrange contains 6 distinct elements. How many elements are in its power set P(lagrange)?",
+        "hi": "समुच्चय lagrange में 6 भिन्न अवयव हैं। इसके घात समुच्चय P(lagrange) में कितने अवयव होंगे?"
+      },
+      "options": [
+        {
+          "en": "128",
+          "hi": "128"
+        },
+        {
+          "en": "32",
+          "hi": "32"
+        },
+        {
+          "en": "64",
+          "hi": "64"
+        },
+        {
+          "en": "12",
+          "hi": "12"
+        }
+      ]
+    },
+    {
+      "id": "maths-sets_Q211",
+      "difficulty": "Hard",
+      "topic": "Inclusion-Exclusion",
+      "subtopic": "Minimum Intersection Bound",
+      "question": {
+        "en": "In group lagrange of 70 students, 49 study Physics and 43 study Mathematics. What is the minimum possible number of students studying both?",
+        "hi": "70 छात्रों के समूह lagrange में 49 भौतिकी और 43 गणित पढ़ते हैं। दोनों विषय पढ़ने वाले छात्रों की न्यूनतम संभावित संख्या क्या है?"
+      },
+      "options": [
+        {
+          "en": "27",
+          "hi": "27"
+        },
+        {
+          "en": "43",
+          "hi": "43"
+        },
+        {
+          "en": "32",
+          "hi": "32"
+        },
+        {
+          "en": "22",
+          "hi": "22"
+        }
+      ]
+    },
+    {
+      "id": "maths-sets_Q212",
+      "difficulty": "Hard",
+      "topic": "Subsets & Counting",
+      "subtopic": "Supersets of a Fixed Subset",
+      "question": {
+        "en": "In domain lagrange, set U has 9 elements and a fixed subset B has 2 elements. How many subsets S of U satisfy B ⊆ S ⊆ U?",
+        "hi": "प्रांत lagrange में समुच्चय U में 9 अवयव हैं और इसके एक निश्चित उपसमुच्चय B में 2 अवयव हैं। U के कितने उपसमुच्चय S शर्त B ⊆ S ⊆ U को संतुष्ट करते हैं?"
+      },
+      "options": [
+        {
+          "en": "512",
+          "hi": "512"
+        },
+        {
+          "en": "128",
+          "hi": "128"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "256",
+          "hi": "256"
+        }
+      ]
+    },
+    {
+      "id": "maths-sets_Q213",
+      "difficulty": "Pro Max",
+      "topic": "Power Sets",
+      "subtopic": "Exponential Subset Equation",
+      "question": {
+        "en": "[Pro Max] Two finite sets in problem lagrange have m and n elements. If the total subsets of the first exceed those of the second by 4, find m + n.",
+        "hi": "[Pro Max] समस्या lagrange में दो परिमित समुच्चयों में m और n अवयव हैं। यदि पहले के कुल उपसमुच्चय दूसरे से 4 अधिक हैं, तो m + n ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "7",
+          "hi": "7"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        }
+      ]
+    },
+    {
+      "id": "maths-sets_Q214",
+      "difficulty": "Easy",
+      "topic": "Inclusion-Exclusion",
+      "subtopic": "Two-Set Union Cardinality",
+      "question": {
+        "en": "In survey maclaurin, n(A) = 40, n(B) = 25, and n(A ∩ B) = 11. Find n(A ∪ B).",
+        "hi": "सर्वेक्षण maclaurin में n(A) = 40, n(B) = 25 तथा n(A ∩ B) = 11 है। n(A ∪ B) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "65",
+          "hi": "65"
+        },
+        {
+          "en": "54",
+          "hi": "54"
+        },
+        {
+          "en": "43",
+          "hi": "43"
+        },
+        {
+          "en": "59",
+          "hi": "59"
+        }
+      ]
+    },
+    {
+      "id": "maths-sets_Q215",
+      "difficulty": "Easy",
+      "topic": "Power Sets",
+      "subtopic": "Number of Subsets",
+      "question": {
+        "en": "Set maclaurin contains 7 distinct elements. How many elements are in its power set P(maclaurin)?",
+        "hi": "समुच्चय maclaurin में 7 भिन्न अवयव हैं। इसके घात समुच्चय P(maclaurin) में कितने अवयव होंगे?"
+      },
+      "options": [
+        {
+          "en": "256",
+          "hi": "256"
+        },
+        {
+          "en": "64",
+          "hi": "64"
+        },
+        {
+          "en": "128",
+          "hi": "128"
+        },
+        {
+          "en": "14",
+          "hi": "14"
+        }
+      ]
+    },
+    {
+      "id": "maths-sets_Q216",
+      "difficulty": "Hard",
+      "topic": "Inclusion-Exclusion",
+      "subtopic": "Minimum Intersection Bound",
+      "question": {
+        "en": "In group maclaurin of 80 students, 52 study Physics and 43 study Mathematics. What is the minimum possible number of students studying both?",
+        "hi": "80 छात्रों के समूह maclaurin में 52 भौतिकी और 43 गणित पढ़ते हैं। दोनों विषय पढ़ने वाले छात्रों की न्यूनतम संभावित संख्या क्या है?"
+      },
+      "options": [
+        {
+          "en": "20",
+          "hi": "20"
+        },
+        {
+          "en": "43",
+          "hi": "43"
+        },
+        {
+          "en": "15",
+          "hi": "15"
+        },
+        {
+          "en": "25",
+          "hi": "25"
+        }
+      ]
+    },
+    {
+      "id": "maths-sets_Q217",
+      "difficulty": "Hard",
+      "topic": "Subsets & Counting",
+      "subtopic": "Supersets of a Fixed Subset",
+      "question": {
+        "en": "In domain maclaurin, set U has 10 elements and a fixed subset B has 3 elements. How many subsets S of U satisfy B ⊆ S ⊆ U?",
+        "hi": "प्रांत maclaurin में समुच्चय U में 10 अवयव हैं और इसके एक निश्चित उपसमुच्चय B में 3 अवयव हैं। U के कितने उपसमुच्चय S शर्त B ⊆ S ⊆ U को संतुष्ट करते हैं?"
+      },
+      "options": [
+        {
+          "en": "1024",
+          "hi": "1024"
+        },
+        {
+          "en": "8",
+          "hi": "8"
+        },
+        {
+          "en": "256",
+          "hi": "256"
+        },
+        {
+          "en": "128",
+          "hi": "128"
+        }
+      ]
+    },
+    {
+      "id": "maths-sets_Q218",
+      "difficulty": "Pro Max",
+      "topic": "Power Sets",
+      "subtopic": "Exponential Subset Equation",
+      "question": {
+        "en": "[Pro Max] Two finite sets in problem maclaurin have m and n elements. If the total subsets of the first exceed those of the second by 8, find m + n.",
+        "hi": "[Pro Max] समस्या maclaurin में दो परिमित समुच्चयों में m और n अवयव हैं। यदि पहले के कुल उपसमुच्चय दूसरे से 8 अधिक हैं, तो m + n ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "7",
+          "hi": "7"
+        },
+        {
+          "en": "8",
+          "hi": "8"
+        },
+        {
+          "en": "9",
+          "hi": "9"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        }
+      ]
+    },
+    {
+      "id": "maths-sets_Q219",
+      "difficulty": "Easy",
+      "topic": "Inclusion-Exclusion",
+      "subtopic": "Two-Set Union Cardinality",
+      "question": {
+        "en": "In survey newton, n(A) = 45, n(B) = 25, and n(A ∩ B) = 14. Find n(A ∪ B).",
+        "hi": "सर्वेक्षण newton में n(A) = 45, n(B) = 25 तथा n(A ∩ B) = 14 है। n(A ∪ B) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "70",
+          "hi": "70"
+        },
+        {
+          "en": "56",
+          "hi": "56"
+        },
+        {
+          "en": "42",
+          "hi": "42"
+        },
+        {
+          "en": "61",
+          "hi": "61"
+        }
+      ]
+    },
+    {
+      "id": "maths-sets_Q220",
+      "difficulty": "Easy",
+      "topic": "Power Sets",
+      "subtopic": "Number of Subsets",
+      "question": {
+        "en": "Set newton contains 8 distinct elements. How many elements are in its power set P(newton)?",
+        "hi": "समुच्चय newton में 8 भिन्न अवयव हैं। इसके घात समुच्चय P(newton) में कितने अवयव होंगे?"
+      },
+      "options": [
+        {
+          "en": "512",
+          "hi": "512"
+        },
+        {
+          "en": "128",
+          "hi": "128"
+        },
+        {
+          "en": "256",
+          "hi": "256"
+        },
+        {
+          "en": "16",
+          "hi": "16"
+        }
+      ]
+    },
+    {
+      "id": "maths-sets_Q221",
+      "difficulty": "Hard",
+      "topic": "Inclusion-Exclusion",
+      "subtopic": "Minimum Intersection Bound",
+      "question": {
+        "en": "In group newton of 90 students, 40 study Physics and 47 study Mathematics. What is the minimum possible number of students studying both?",
+        "hi": "90 छात्रों के समूह newton में 40 भौतिकी और 47 गणित पढ़ते हैं। दोनों विषय पढ़ने वाले छात्रों की न्यूनतम संभावित संख्या क्या है?"
+      },
+      "options": [
+        {
+          "en": "0",
+          "hi": "0"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "40",
+          "hi": "40"
+        },
+        {
+          "en": "10",
+          "hi": "10"
+        }
+      ]
+    },
+    {
+      "id": "maths-sets_Q222",
+      "difficulty": "Hard",
+      "topic": "Subsets & Counting",
+      "subtopic": "Supersets of a Fixed Subset",
+      "question": {
+        "en": "In domain newton, set U has 6 elements and a fixed subset B has 4 elements. How many subsets S of U satisfy B ⊆ S ⊆ U?",
+        "hi": "प्रांत newton में समुच्चय U में 6 अवयव हैं और इसके एक निश्चित उपसमुच्चय B में 4 अवयव हैं। U के कितने उपसमुच्चय S शर्त B ⊆ S ⊆ U को संतुष्ट करते हैं?"
+      },
+      "options": [
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "64",
+          "hi": "64"
+        },
+        {
+          "en": "16",
+          "hi": "16"
+        },
+        {
+          "en": "8",
+          "hi": "8"
+        }
+      ]
+    },
+    {
+      "id": "maths-sets_Q223",
+      "difficulty": "Pro Max",
+      "topic": "Power Sets",
+      "subtopic": "Exponential Subset Equation",
+      "question": {
+        "en": "[Pro Max] Two finite sets in problem newton have m and n elements. If the total subsets of the first exceed those of the second by 16, find m + n.",
+        "hi": "[Pro Max] समस्या newton में दो परिमित समुच्चयों में m और n अवयव हैं। यदि पहले के कुल उपसमुच्चय दूसरे से 16 अधिक हैं, तो m + n ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "10",
+          "hi": "10"
+        },
+        {
+          "en": "9",
+          "hi": "9"
+        },
+        {
+          "en": "11",
+          "hi": "11"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        }
+      ]
+    },
+    {
+      "id": "maths-sets_Q224",
+      "difficulty": "Easy",
+      "topic": "Inclusion-Exclusion",
+      "subtopic": "Two-Set Union Cardinality",
+      "question": {
+        "en": "In survey pascal, n(A) = 20, n(B) = 30, and n(A ∩ B) = 5. Find n(A ∪ B).",
+        "hi": "सर्वेक्षण pascal में n(A) = 20, n(B) = 30 तथा n(A ∩ B) = 5 है। n(A ∪ B) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "50",
+          "hi": "50"
+        },
+        {
+          "en": "45",
+          "hi": "45"
+        },
+        {
+          "en": "40",
+          "hi": "40"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        }
+      ]
+    },
+    {
+      "id": "maths-sets_Q225",
+      "difficulty": "Easy",
+      "topic": "Power Sets",
+      "subtopic": "Number of Subsets",
+      "question": {
+        "en": "Set pascal contains 3 distinct elements. How many elements are in its power set P(pascal)?",
+        "hi": "समुच्चय pascal में 3 भिन्न अवयव हैं। इसके घात समुच्चय P(pascal) में कितने अवयव होंगे?"
+      },
+      "options": [
+        {
+          "en": "16",
+          "hi": "16"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "8",
+          "hi": "8"
+        }
+      ]
+    },
+    {
+      "id": "maths-sets_Q226",
+      "difficulty": "Extreme",
+      "question": {
+        "en": "Olympiad-level (Combinatorial set theory): How many subsets of {1, 2, ..., 5} (including the empty set) contain NO two consecutive integers?",
+        "hi": "ओलंपियाड स्तर: समुच्चय {1, 2, ..., 5} के ऐसे कितने उपसमुच्चय (रिक्त समुच्चय सहित) हैं जिनमें कोई दो क्रमागत पूर्णांक न हों?"
+      },
+      "options": [
+        {
+          "en": "16",
+          "hi": "16"
+        },
+        {
+          "en": "13",
+          "hi": "13"
+        },
+        {
+          "en": "8",
+          "hi": "8"
+        },
+        {
+          "en": "21",
+          "hi": "21"
+        }
+      ]
+    },
+    {
+      "id": "maths-sets_Q227",
+      "difficulty": "Extreme",
+      "question": {
+        "en": "Olympiad-level (Sperner's Theorem): What is the maximum possible number of subsets in a family F of subsets of {1, 2, ..., 4} such that no subset in F is a subset of another?",
+        "hi": "ओलंपियाड स्तर (स्पर्नर प्रमेय): {1, 2, ..., 4} के उपसमुच्चयों के ऐसे परिवार F में अधिकतम कितने उपसमुच्चय हो सकते हैं कि F का कोई भी उपसमुच्चय दूसरे का उपसमुच्चय न हो?"
+      },
+      "options": [
+        {
+          "en": "8",
+          "hi": "8"
+        },
+        {
+          "en": "10",
+          "hi": "10"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        }
+      ]
+    },
+    {
+      "id": "maths-sets_Q228",
+      "difficulty": "Hard",
+      "topic": "Subsets & Counting",
+      "subtopic": "Supersets of a Fixed Subset",
+      "question": {
+        "en": "In domain simpson, set U has 7 elements and a fixed subset B has 4 elements. How many subsets S of U satisfy B ⊆ S ⊆ U?",
+        "hi": "प्रांत simpson में समुच्चय U में 7 अवयव हैं और इसके एक निश्चित उपसमुच्चय B में 4 अवयव हैं। U के कितने उपसमुच्चय S शर्त B ⊆ S ⊆ U को संतुष्ट करते हैं?"
+      },
+      "options": [
+        {
+          "en": "128",
+          "hi": "128"
+        },
+        {
+          "en": "8",
+          "hi": "8"
+        },
+        {
+          "en": "16",
+          "hi": "16"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        }
+      ]
+    },
+    {
+      "id": "maths-sets_Q229",
+      "difficulty": "Easy",
+      "topic": "Power Sets",
+      "subtopic": "Number of Subsets",
+      "question": {
+        "en": "Set sylvester contains 6 distinct elements. How many elements are in its power set P(sylvester)?",
+        "hi": "समुच्चय sylvester में 6 भिन्न अवयव हैं। इसके घात समुच्चय P(sylvester) में कितने अवयव होंगे?"
+      },
+      "options": [
+        {
+          "en": "128",
+          "hi": "128"
+        },
+        {
+          "en": "64",
+          "hi": "64"
+        },
+        {
+          "en": "32",
+          "hi": "32"
+        },
+        {
+          "en": "12",
+          "hi": "12"
+        }
+      ]
+    },
+    {
+      "id": "maths-sets_Q230",
+      "difficulty": "Pro Max",
+      "topic": "Power Sets",
+      "subtopic": "Exponential Subset Equation",
+      "question": {
+        "en": "[Pro Max] Two finite sets in problem simpson have m and n elements. If the total subsets of the first exceed those of the second by 14, find m + n.",
+        "hi": "[Pro Max] समस्या simpson में दो परिमित समुच्चयों में m और n अवयव हैं। यदि पहले के कुल उपसमुच्चय दूसरे से 14 अधिक हैं, तो m + n ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "7",
+          "hi": "7"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        }
+      ]
+    },
+    {
+      "id": "maths-sets_Q231",
+      "difficulty": "Hard",
+      "topic": "Inclusion-Exclusion",
+      "subtopic": "Minimum Intersection Bound",
+      "question": {
+        "en": "In group sylvester of 70 students, 46 study Physics and 47 study Mathematics. What is the minimum possible number of students studying both?",
+        "hi": "70 छात्रों के समूह sylvester में 46 भौतिकी और 47 गणित पढ़ते हैं। दोनों विषय पढ़ने वाले छात्रों की न्यूनतम संभावित संख्या क्या है?"
+      },
+      "options": [
+        {
+          "en": "23",
+          "hi": "23"
+        },
+        {
+          "en": "28",
+          "hi": "28"
+        },
+        {
+          "en": "46",
+          "hi": "46"
+        },
+        {
+          "en": "33",
+          "hi": "33"
+        }
+      ]
+    },
+    {
+      "id": "maths-sets_Q232",
+      "difficulty": "Easy",
+      "topic": "Inclusion-Exclusion",
+      "subtopic": "Two-Set Union Cardinality",
+      "question": {
+        "en": "In survey sylvester, n(A) = 35, n(B) = 45, and n(A ∩ B) = 8. Find n(A ∪ B).",
+        "hi": "सर्वेक्षण sylvester में n(A) = 35, n(B) = 45 तथा n(A ∩ B) = 8 है। n(A ∪ B) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "80",
+          "hi": "80"
+        },
+        {
+          "en": "64",
+          "hi": "64"
+        },
+        {
+          "en": "77",
+          "hi": "77"
+        },
+        {
+          "en": "72",
+          "hi": "72"
+        }
+      ]
+    },
+    {
+      "id": "maths-sets_Q233",
+      "difficulty": "Hard",
+      "topic": "Inclusion-Exclusion",
+      "subtopic": "Minimum Intersection Bound",
+      "question": {
+        "en": "In group pascal of 60 students, 43 study Physics and 47 study Mathematics. What is the minimum possible number of students studying both?",
+        "hi": "60 छात्रों के समूह pascal में 43 भौतिकी और 47 गणित पढ़ते हैं। दोनों विषय पढ़ने वाले छात्रों की न्यूनतम संभावित संख्या क्या है?"
+      },
+      "options": [
+        {
+          "en": "35",
+          "hi": "35"
+        },
+        {
+          "en": "43",
+          "hi": "43"
+        },
+        {
+          "en": "40",
+          "hi": "40"
+        },
+        {
+          "en": "30",
+          "hi": "30"
+        }
+      ]
+    },
+    {
+      "id": "maths-sets_Q234",
+      "difficulty": "Hard",
+      "topic": "Subsets & Counting",
+      "subtopic": "Supersets of a Fixed Subset",
+      "question": {
+        "en": "In domain pascal, set U has 7 elements and a fixed subset B has 2 elements. How many subsets S of U satisfy B ⊆ S ⊆ U?",
+        "hi": "प्रांत pascal में समुच्चय U में 7 अवयव हैं और इसके एक निश्चित उपसमुच्चय B में 2 अवयव हैं। U के कितने उपसमुच्चय S शर्त B ⊆ S ⊆ U को संतुष्ट करते हैं?"
+      },
+      "options": [
+        {
+          "en": "128",
+          "hi": "128"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "32",
+          "hi": "32"
+        },
+        {
+          "en": "64",
+          "hi": "64"
+        }
+      ]
+    },
+    {
+      "id": "maths-sets_Q235",
+      "difficulty": "Pro Max",
+      "topic": "Power Sets",
+      "subtopic": "Exponential Subset Equation",
+      "question": {
+        "en": "[Pro Max] Two finite sets in problem pascal have m and n elements. If the total subsets of the first exceed those of the second by 6, find m + n.",
+        "hi": "[Pro Max] समस्या pascal में दो परिमित समुच्चयों में m और n अवयव हैं। यदि पहले के कुल उपसमुच्चय दूसरे से 6 अधिक हैं, तो m + n ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        }
+      ]
+    },
+    {
+      "id": "maths-sets_Q236",
+      "difficulty": "Easy",
+      "topic": "Inclusion-Exclusion",
+      "subtopic": "Two-Set Union Cardinality",
+      "question": {
+        "en": "In survey riemann, n(A) = 25, n(B) = 30, and n(A ∩ B) = 8. Find n(A ∪ B).",
+        "hi": "सर्वेक्षण riemann में n(A) = 25, n(B) = 30 तथा n(A ∩ B) = 8 है। n(A ∪ B) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "55",
+          "hi": "55"
+        },
+        {
+          "en": "47",
+          "hi": "47"
+        },
+        {
+          "en": "39",
+          "hi": "39"
+        },
+        {
+          "en": "52",
+          "hi": "52"
+        }
+      ]
+    },
+    {
+      "id": "maths-sets_Q237",
+      "difficulty": "Easy",
+      "topic": "Power Sets",
+      "subtopic": "Number of Subsets",
+      "question": {
+        "en": "Set riemann contains 4 distinct elements. How many elements are in its power set P(riemann)?",
+        "hi": "समुच्चय riemann में 4 भिन्न अवयव हैं। इसके घात समुच्चय P(riemann) में कितने अवयव होंगे?"
+      },
+      "options": [
+        {
+          "en": "32",
+          "hi": "32"
+        },
+        {
+          "en": "8",
+          "hi": "8"
+        },
+        {
+          "en": "16",
+          "hi": "16"
+        },
+        {
+          "en": "15",
+          "hi": "15"
+        }
+      ]
+    },
+    {
+      "id": "maths-sets_Q238",
+      "difficulty": "Hard",
+      "topic": "Inclusion-Exclusion",
+      "subtopic": "Minimum Intersection Bound",
+      "question": {
+        "en": "In group riemann of 70 students, 46 study Physics and 47 study Mathematics. What is the minimum possible number of students studying both?",
+        "hi": "70 छात्रों के समूह riemann में 46 भौतिकी और 47 गणित पढ़ते हैं। दोनों विषय पढ़ने वाले छात्रों की न्यूनतम संभावित संख्या क्या है?"
+      },
+      "options": [
+        {
+          "en": "28",
+          "hi": "28"
+        },
+        {
+          "en": "23",
+          "hi": "23"
+        },
+        {
+          "en": "46",
+          "hi": "46"
+        },
+        {
+          "en": "33",
+          "hi": "33"
+        }
+      ]
+    },
+    {
+      "id": "maths-sets_Q239",
+      "difficulty": "Hard",
+      "topic": "Subsets & Counting",
+      "subtopic": "Supersets of a Fixed Subset",
+      "question": {
+        "en": "In domain riemann, set U has 8 elements and a fixed subset B has 3 elements. How many subsets S of U satisfy B ⊆ S ⊆ U?",
+        "hi": "प्रांत riemann में समुच्चय U में 8 अवयव हैं और इसके एक निश्चित उपसमुच्चय B में 3 अवयव हैं। U के कितने उपसमुच्चय S शर्त B ⊆ S ⊆ U को संतुष्ट करते हैं?"
+      },
+      "options": [
+        {
+          "en": "256",
+          "hi": "256"
+        },
+        {
+          "en": "8",
+          "hi": "8"
+        },
+        {
+          "en": "32",
+          "hi": "32"
+        },
+        {
+          "en": "64",
+          "hi": "64"
+        }
+      ]
+    },
+    {
+      "id": "maths-sets_Q240",
+      "difficulty": "Pro Max",
+      "topic": "Power Sets",
+      "subtopic": "Exponential Subset Equation",
+      "question": {
+        "en": "[Pro Max] Two finite sets in problem riemann have m and n elements. If the total subsets of the first exceed those of the second by 12, find m + n.",
+        "hi": "[Pro Max] समस्या riemann में दो परिमित समुच्चयों में m और n अवयव हैं। यदि पहले के कुल उपसमुच्चय दूसरे से 12 अधिक हैं, तो m + n ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "7",
+          "hi": "7"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "8",
+          "hi": "8"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        }
+      ]
+    },
+    {
+      "id": "maths-sets_Q241",
+      "difficulty": "Easy",
+      "topic": "Inclusion-Exclusion",
+      "subtopic": "Two-Set Union Cardinality",
+      "question": {
+        "en": "In survey stirling, n(A) = 30, n(B) = 30, and n(A ∩ B) = 11. Find n(A ∪ B).",
+        "hi": "सर्वेक्षण stirling में n(A) = 30, n(B) = 30 तथा n(A ∩ B) = 11 है। n(A ∪ B) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "49",
+          "hi": "49"
+        },
+        {
+          "en": "60",
+          "hi": "60"
+        },
+        {
+          "en": "38",
+          "hi": "38"
+        },
+        {
+          "en": "54",
+          "hi": "54"
+        }
+      ]
+    },
+    {
+      "id": "maths-sets_Q242",
+      "difficulty": "Easy",
+      "topic": "Power Sets",
+      "subtopic": "Number of Subsets",
+      "question": {
+        "en": "Set stirling contains 5 distinct elements. How many elements are in its power set P(stirling)?",
+        "hi": "समुच्चय stirling में 5 भिन्न अवयव हैं। इसके घात समुच्चय P(stirling) में कितने अवयव होंगे?"
+      },
+      "options": [
+        {
+          "en": "64",
+          "hi": "64"
+        },
+        {
+          "en": "16",
+          "hi": "16"
+        },
+        {
+          "en": "32",
+          "hi": "32"
+        },
+        {
+          "en": "10",
+          "hi": "10"
+        }
+      ]
+    },
+    {
+      "id": "maths-sets_Q243",
+      "difficulty": "Hard",
+      "topic": "Inclusion-Exclusion",
+      "subtopic": "Minimum Intersection Bound",
+      "question": {
+        "en": "In group stirling of 80 students, 49 study Physics and 47 study Mathematics. What is the minimum possible number of students studying both?",
+        "hi": "80 छात्रों के समूह stirling में 49 भौतिकी और 47 गणित पढ़ते हैं। दोनों विषय पढ़ने वाले छात्रों की न्यूनतम संभावित संख्या क्या है?"
+      },
+      "options": [
+        {
+          "en": "21",
+          "hi": "21"
+        },
+        {
+          "en": "47",
+          "hi": "47"
+        },
+        {
+          "en": "16",
+          "hi": "16"
+        },
+        {
+          "en": "26",
+          "hi": "26"
+        }
+      ]
+    },
+    {
+      "id": "maths-sets_Q244",
+      "difficulty": "Hard",
+      "topic": "Subsets & Counting",
+      "subtopic": "Supersets of a Fixed Subset",
+      "question": {
+        "en": "In domain stirling, set U has 9 elements and a fixed subset B has 4 elements. How many subsets S of U satisfy B ⊆ S ⊆ U?",
+        "hi": "प्रांत stirling में समुच्चय U में 9 अवयव हैं और इसके एक निश्चित उपसमुच्चय B में 4 अवयव हैं। U के कितने उपसमुच्चय S शर्त B ⊆ S ⊆ U को संतुष्ट करते हैं?"
+      },
+      "options": [
+        {
+          "en": "512",
+          "hi": "512"
+        },
+        {
+          "en": "16",
+          "hi": "16"
+        },
+        {
+          "en": "32",
+          "hi": "32"
+        },
+        {
+          "en": "64",
+          "hi": "64"
+        }
+      ]
+    },
+    {
+      "id": "maths-sets_Q245",
+      "difficulty": "Pro Max",
+      "topic": "Power Sets",
+      "subtopic": "Exponential Subset Equation",
+      "question": {
+        "en": "[Pro Max] Two finite sets in problem stirling have m and n elements. If the total subsets of the first exceed those of the second by 24, find m + n.",
+        "hi": "[Pro Max] समस्या stirling में दो परिमित समुच्चयों में m और n अवयव हैं। यदि पहले के कुल उपसमुच्चय दूसरे से 24 अधिक हैं, तो m + n ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "9",
+          "hi": "9"
+        },
+        {
+          "en": "10",
+          "hi": "10"
+        },
+        {
+          "en": "8",
+          "hi": "8"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        }
+      ]
+    },
+    {
+      "id": "maths-sets_Q246",
+      "difficulty": "Easy",
+      "topic": "Inclusion-Exclusion",
+      "subtopic": "Two-Set Union Cardinality",
+      "question": {
+        "en": "In survey taylor, n(A) = 35, n(B) = 30, and n(A ∩ B) = 14. Find n(A ∪ B).",
+        "hi": "सर्वेक्षण taylor में n(A) = 35, n(B) = 30 तथा n(A ∩ B) = 14 है। n(A ∪ B) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "65",
+          "hi": "65"
+        },
+        {
+          "en": "37",
+          "hi": "37"
+        },
+        {
+          "en": "51",
+          "hi": "51"
+        },
+        {
+          "en": "56",
+          "hi": "56"
+        }
+      ]
+    },
+    {
+      "id": "maths-sets_Q247",
+      "difficulty": "Easy",
+      "topic": "Power Sets",
+      "subtopic": "Number of Subsets",
+      "question": {
+        "en": "Set taylor contains 6 distinct elements. How many elements are in its power set P(taylor)?",
+        "hi": "समुच्चय taylor में 6 भिन्न अवयव हैं। इसके घात समुच्चय P(taylor) में कितने अवयव होंगे?"
+      },
+      "options": [
+        {
+          "en": "128",
+          "hi": "128"
+        },
+        {
+          "en": "64",
+          "hi": "64"
+        },
+        {
+          "en": "32",
+          "hi": "32"
+        },
+        {
+          "en": "12",
+          "hi": "12"
+        }
+      ]
+    },
+    {
+      "id": "maths-sets_Q248",
+      "difficulty": "Hard",
+      "topic": "Inclusion-Exclusion",
+      "subtopic": "Minimum Intersection Bound",
+      "question": {
+        "en": "In group taylor of 90 students, 52 study Physics and 47 study Mathematics. What is the minimum possible number of students studying both?",
+        "hi": "90 छात्रों के समूह taylor में 52 भौतिकी और 47 गणित पढ़ते हैं। दोनों विषय पढ़ने वाले छात्रों की न्यूनतम संभावित संख्या क्या है?"
+      },
+      "options": [
+        {
+          "en": "14",
+          "hi": "14"
+        },
+        {
+          "en": "9",
+          "hi": "9"
+        },
+        {
+          "en": "47",
+          "hi": "47"
+        },
+        {
+          "en": "19",
+          "hi": "19"
+        }
+      ]
+    },
+    {
+      "id": "maths-sets_Q249",
+      "difficulty": "Hard",
+      "topic": "Subsets & Counting",
+      "subtopic": "Supersets of a Fixed Subset",
+      "question": {
+        "en": "In domain taylor, set U has 10 elements and a fixed subset B has 2 elements. How many subsets S of U satisfy B ⊆ S ⊆ U?",
+        "hi": "प्रांत taylor में समुच्चय U में 10 अवयव हैं और इसके एक निश्चित उपसमुच्चय B में 2 अवयव हैं। U के कितने उपसमुच्चय S शर्त B ⊆ S ⊆ U को संतुष्ट करते हैं?"
+      },
+      "options": [
+        {
+          "en": "256",
+          "hi": "256"
+        },
+        {
+          "en": "1024",
+          "hi": "1024"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "512",
+          "hi": "512"
+        }
+      ]
+    },
+    {
+      "id": "maths-sets_Q250",
+      "difficulty": "Pro Max",
+      "topic": "Power Sets",
+      "subtopic": "Exponential Subset Equation",
+      "question": {
+        "en": "[Pro Max] Two finite sets in problem taylor have m and n elements. If the total subsets of the first exceed those of the second by 48, find m + n.",
+        "hi": "[Pro Max] समस्या taylor में दो परिमित समुच्चयों में m और n अवयव हैं। यदि पहले के कुल उपसमुच्चय दूसरे से 48 अधिक हैं, तो m + n ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "11",
+          "hi": "11"
+        },
+        {
+          "en": "12",
+          "hi": "12"
+        },
+        {
+          "en": "10",
+          "hi": "10"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        }
+      ]
+    },
+    {
+      "id": "maths-sets_Q251",
+      "difficulty": "Easy",
+      "topic": "Inclusion-Exclusion",
+      "subtopic": "Two-Set Union Cardinality",
+      "question": {
+        "en": "In survey archimedes, n(A) = 40, n(B) = 30, and n(A ∩ B) = 5. Find n(A ∪ B).",
+        "hi": "सर्वेक्षण archimedes में n(A) = 40, n(B) = 30 तथा n(A ∩ B) = 5 है। n(A ∪ B) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "65",
+          "hi": "65"
+        },
+        {
+          "en": "70",
+          "hi": "70"
+        },
+        {
+          "en": "60",
+          "hi": "60"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        }
+      ]
+    },
+    {
+      "id": "maths-sets_Q252",
+      "difficulty": "Easy",
+      "topic": "Power Sets",
+      "subtopic": "Number of Subsets",
+      "question": {
+        "en": "Set archimedes contains 7 distinct elements. How many elements are in its power set P(archimedes)?",
+        "hi": "समुच्चय archimedes में 7 भिन्न अवयव हैं। इसके घात समुच्चय P(archimedes) में कितने अवयव होंगे?"
+      },
+      "options": [
+        {
+          "en": "256",
+          "hi": "256"
+        },
+        {
+          "en": "128",
+          "hi": "128"
+        },
+        {
+          "en": "64",
+          "hi": "64"
+        },
+        {
+          "en": "14",
+          "hi": "14"
+        }
+      ]
+    },
+    {
+      "id": "maths-sets_Q253",
+      "difficulty": "Hard",
+      "topic": "Inclusion-Exclusion",
+      "subtopic": "Minimum Intersection Bound",
+      "question": {
+        "en": "In group archimedes of 60 students, 40 study Physics and 35 study Mathematics. What is the minimum possible number of students studying both?",
+        "hi": "60 छात्रों के समूह archimedes में 40 भौतिकी और 35 गणित पढ़ते हैं। दोनों विषय पढ़ने वाले छात्रों की न्यूनतम संभावित संख्या क्या है?"
+      },
+      "options": [
+        {
+          "en": "20",
+          "hi": "20"
+        },
+        {
+          "en": "35",
+          "hi": "35"
+        },
+        {
+          "en": "15",
+          "hi": "15"
+        },
+        {
+          "en": "25",
+          "hi": "25"
+        }
+      ]
+    },
+    {
+      "id": "maths-sets_Q254",
+      "difficulty": "Hard",
+      "topic": "Subsets & Counting",
+      "subtopic": "Supersets of a Fixed Subset",
+      "question": {
+        "en": "In domain archimedes, set U has 6 elements and a fixed subset B has 3 elements. How many subsets S of U satisfy B ⊆ S ⊆ U?",
+        "hi": "प्रांत archimedes में समुच्चय U में 6 अवयव हैं और इसके एक निश्चित उपसमुच्चय B में 3 अवयव हैं। U के कितने उपसमुच्चय S शर्त B ⊆ S ⊆ U को संतुष्ट करते हैं?"
+      },
+      "options": [
+        {
+          "en": "64",
+          "hi": "64"
+        },
+        {
+          "en": "8",
+          "hi": "8"
+        },
+        {
+          "en": "16",
+          "hi": "16"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        }
+      ]
+    },
+    {
+      "id": "maths-sets_Q255",
+      "difficulty": "Pro Max",
+      "topic": "Power Sets",
+      "subtopic": "Exponential Subset Equation",
+      "question": {
+        "en": "[Pro Max] Two finite sets in problem archimedes have m and n elements. If the total subsets of the first exceed those of the second by 14, find m + n.",
+        "hi": "[Pro Max] समस्या archimedes में दो परिमित समुच्चयों में m और n अवयव हैं। यदि पहले के कुल उपसमुच्चय दूसरे से 14 अधिक हैं, तो m + n ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "7",
+          "hi": "7"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        }
+      ]
+    },
+    {
+      "id": "maths-sets_Q256",
+      "difficulty": "Easy",
+      "topic": "Inclusion-Exclusion",
+      "subtopic": "Two-Set Union Cardinality",
+      "question": {
+        "en": "In survey bernoulli, n(A) = 45, n(B) = 30, and n(A ∩ B) = 8. Find n(A ∪ B).",
+        "hi": "सर्वेक्षण bernoulli में n(A) = 45, n(B) = 30 तथा n(A ∩ B) = 8 है। n(A ∪ B) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "75",
+          "hi": "75"
+        },
+        {
+          "en": "59",
+          "hi": "59"
+        },
+        {
+          "en": "67",
+          "hi": "67"
+        },
+        {
+          "en": "72",
+          "hi": "72"
+        }
+      ]
+    },
+    {
+      "id": "maths-sets_Q257",
+      "difficulty": "Easy",
+      "topic": "Power Sets",
+      "subtopic": "Number of Subsets",
+      "question": {
+        "en": "Set bernoulli contains 8 distinct elements. How many elements are in its power set P(bernoulli)?",
+        "hi": "समुच्चय bernoulli में 8 भिन्न अवयव हैं। इसके घात समुच्चय P(bernoulli) में कितने अवयव होंगे?"
+      },
+      "options": [
+        {
+          "en": "512",
+          "hi": "512"
+        },
+        {
+          "en": "256",
+          "hi": "256"
+        },
+        {
+          "en": "128",
+          "hi": "128"
+        },
+        {
+          "en": "16",
+          "hi": "16"
+        }
+      ]
+    },
+    {
+      "id": "maths-sets_Q258",
+      "difficulty": "Hard",
+      "topic": "Inclusion-Exclusion",
+      "subtopic": "Minimum Intersection Bound",
+      "question": {
+        "en": "In group bernoulli of 70 students, 43 study Physics and 35 study Mathematics. What is the minimum possible number of students studying both?",
+        "hi": "70 छात्रों के समूह bernoulli में 43 भौतिकी और 35 गणित पढ़ते हैं। दोनों विषय पढ़ने वाले छात्रों की न्यूनतम संभावित संख्या क्या है?"
+      },
+      "options": [
+        {
+          "en": "13",
+          "hi": "13"
+        },
+        {
+          "en": "35",
+          "hi": "35"
+        },
+        {
+          "en": "18",
+          "hi": "18"
+        },
+        {
+          "en": "8",
+          "hi": "8"
+        }
+      ]
+    },
+    {
+      "id": "maths-sets_Q259",
+      "difficulty": "Hard",
+      "topic": "Subsets & Counting",
+      "subtopic": "Supersets of a Fixed Subset",
+      "question": {
+        "en": "In domain bernoulli, set U has 7 elements and a fixed subset B has 4 elements. How many subsets S of U satisfy B ⊆ S ⊆ U?",
+        "hi": "प्रांत bernoulli में समुच्चय U में 7 अवयव हैं और इसके एक निश्चित उपसमुच्चय B में 4 अवयव हैं। U के कितने उपसमुच्चय S शर्त B ⊆ S ⊆ U को संतुष्ट करते हैं?"
+      },
+      "options": [
+        {
+          "en": "128",
+          "hi": "128"
+        },
+        {
+          "en": "16",
+          "hi": "16"
+        },
+        {
+          "en": "8",
+          "hi": "8"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        }
+      ]
+    },
+    {
+      "id": "maths-sets_Q260",
+      "difficulty": "Pro Max",
+      "topic": "Power Sets",
+      "subtopic": "Exponential Subset Equation",
+      "question": {
+        "en": "[Pro Max] Two finite sets in problem bernoulli have m and n elements. If the total subsets of the first exceed those of the second by 28, find m + n.",
+        "hi": "[Pro Max] समस्या bernoulli में दो परिमित समुच्चयों में m और n अवयव हैं। यदि पहले के कुल उपसमुच्चय दूसरे से 28 अधिक हैं, तो m + n ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "8",
+          "hi": "8"
+        },
+        {
+          "en": "9",
+          "hi": "9"
+        },
+        {
+          "en": "7",
+          "hi": "7"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        }
+      ]
+    },
+    {
+      "id": "maths-sets_Q261",
+      "difficulty": "Easy",
+      "topic": "Inclusion-Exclusion",
+      "subtopic": "Two-Set Union Cardinality",
+      "question": {
+        "en": "In survey cauchy, n(A) = 20, n(B) = 35, and n(A ∩ B) = 11. Find n(A ∪ B).",
+        "hi": "सर्वेक्षण cauchy में n(A) = 20, n(B) = 35 तथा n(A ∩ B) = 11 है। n(A ∪ B) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "55",
+          "hi": "55"
+        },
+        {
+          "en": "33",
+          "hi": "33"
+        },
+        {
+          "en": "44",
+          "hi": "44"
+        },
+        {
+          "en": "49",
+          "hi": "49"
+        }
+      ]
+    },
+    {
+      "id": "maths-sets_Q262",
+      "difficulty": "Easy",
+      "topic": "Power Sets",
+      "subtopic": "Number of Subsets",
+      "question": {
+        "en": "Set cauchy contains 3 distinct elements. How many elements are in its power set P(cauchy)?",
+        "hi": "समुच्चय cauchy में 3 भिन्न अवयव हैं। इसके घात समुच्चय P(cauchy) में कितने अवयव होंगे?"
+      },
+      "options": [
+        {
+          "en": "16",
+          "hi": "16"
+        },
+        {
+          "en": "8",
+          "hi": "8"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        }
+      ]
+    },
+    {
+      "id": "maths-sets_Q263",
+      "difficulty": "Hard",
+      "topic": "Inclusion-Exclusion",
+      "subtopic": "Minimum Intersection Bound",
+      "question": {
+        "en": "In group cauchy of 80 students, 46 study Physics and 35 study Mathematics. What is the minimum possible number of students studying both?",
+        "hi": "80 छात्रों के समूह cauchy में 46 भौतिकी और 35 गणित पढ़ते हैं। दोनों विषय पढ़ने वाले छात्रों की न्यूनतम संभावित संख्या क्या है?"
+      },
+      "options": [
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        },
+        {
+          "en": "35",
+          "hi": "35"
+        },
+        {
+          "en": "11",
+          "hi": "11"
+        }
+      ]
+    },
+    {
+      "id": "maths-sets_Q264",
+      "difficulty": "Hard",
+      "topic": "Subsets & Counting",
+      "subtopic": "Supersets of a Fixed Subset",
+      "question": {
+        "en": "In domain cauchy, set U has 8 elements and a fixed subset B has 2 elements. How many subsets S of U satisfy B ⊆ S ⊆ U?",
+        "hi": "प्रांत cauchy में समुच्चय U में 8 अवयव हैं और इसके एक निश्चित उपसमुच्चय B में 2 अवयव हैं। U के कितने उपसमुच्चय S शर्त B ⊆ S ⊆ U को संतुष्ट करते हैं?"
+      },
+      "options": [
+        {
+          "en": "256",
+          "hi": "256"
+        },
+        {
+          "en": "64",
+          "hi": "64"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "128",
+          "hi": "128"
+        }
+      ]
+    },
+    {
+      "id": "maths-sets_Q265",
+      "difficulty": "Pro Max",
+      "topic": "Power Sets",
+      "subtopic": "Exponential Subset Equation",
+      "question": {
+        "en": "[Pro Max] Two finite sets in problem cauchy have m and n elements. If the total subsets of the first exceed those of the second by 56, find m + n.",
+        "hi": "[Pro Max] समस्या cauchy में दो परिमित समुच्चयों में m और n अवयव हैं। यदि पहले के कुल उपसमुच्चय दूसरे से 56 अधिक हैं, तो m + n ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "10",
+          "hi": "10"
+        },
+        {
+          "en": "9",
+          "hi": "9"
+        },
+        {
+          "en": "11",
+          "hi": "11"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        }
+      ]
+    },
+    {
+      "id": "maths-sets_Q266",
+      "difficulty": "Easy",
+      "topic": "Inclusion-Exclusion",
+      "subtopic": "Two-Set Union Cardinality",
+      "question": {
+        "en": "In survey dedekind, n(A) = 25, n(B) = 35, and n(A ∩ B) = 14. Find n(A ∪ B).",
+        "hi": "सर्वेक्षण dedekind में n(A) = 25, n(B) = 35 तथा n(A ∩ B) = 14 है। n(A ∪ B) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "46",
+          "hi": "46"
+        },
+        {
+          "en": "60",
+          "hi": "60"
+        },
+        {
+          "en": "32",
+          "hi": "32"
+        },
+        {
+          "en": "51",
+          "hi": "51"
+        }
+      ]
+    },
+    {
+      "id": "maths-sets_Q267",
+      "difficulty": "Easy",
+      "topic": "Power Sets",
+      "subtopic": "Number of Subsets",
+      "question": {
+        "en": "Set dedekind contains 4 distinct elements. How many elements are in its power set P(dedekind)?",
+        "hi": "समुच्चय dedekind में 4 भिन्न अवयव हैं। इसके घात समुच्चय P(dedekind) में कितने अवयव होंगे?"
+      },
+      "options": [
+        {
+          "en": "32",
+          "hi": "32"
+        },
+        {
+          "en": "8",
+          "hi": "8"
+        },
+        {
+          "en": "16",
+          "hi": "16"
+        },
+        {
+          "en": "15",
+          "hi": "15"
+        }
+      ]
+    },
+    {
+      "id": "maths-sets_Q268",
+      "difficulty": "Hard",
+      "topic": "Inclusion-Exclusion",
+      "subtopic": "Minimum Intersection Bound",
+      "question": {
+        "en": "In group dedekind of 90 students, 49 study Physics and 35 study Mathematics. What is the minimum possible number of students studying both?",
+        "hi": "90 छात्रों के समूह dedekind में 49 भौतिकी और 35 गणित पढ़ते हैं। दोनों विषय पढ़ने वाले छात्रों की न्यूनतम संभावित संख्या क्या है?"
+      },
+      "options": [
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "35",
+          "hi": "35"
+        },
+        {
+          "en": "10",
+          "hi": "10"
+        },
+        {
+          "en": "0",
+          "hi": "0"
+        }
+      ]
+    },
+    {
+      "id": "maths-sets_Q269",
+      "difficulty": "Hard",
+      "topic": "Subsets & Counting",
+      "subtopic": "Supersets of a Fixed Subset",
+      "question": {
+        "en": "In domain dedekind, set U has 9 elements and a fixed subset B has 3 elements. How many subsets S of U satisfy B ⊆ S ⊆ U?",
+        "hi": "प्रांत dedekind में समुच्चय U में 9 अवयव हैं और इसके एक निश्चित उपसमुच्चय B में 3 अवयव हैं। U के कितने उपसमुच्चय S शर्त B ⊆ S ⊆ U को संतुष्ट करते हैं?"
+      },
+      "options": [
+        {
+          "en": "512",
+          "hi": "512"
+        },
+        {
+          "en": "64",
+          "hi": "64"
+        },
+        {
+          "en": "8",
+          "hi": "8"
+        },
+        {
+          "en": "128",
+          "hi": "128"
+        }
+      ]
+    },
+    {
+      "id": "maths-sets_Q270",
+      "difficulty": "Pro Max",
+      "topic": "Power Sets",
+      "subtopic": "Exponential Subset Equation",
+      "question": {
+        "en": "[Pro Max] Two finite sets in problem dedekind have m and n elements. If the total subsets of the first exceed those of the second by 112, find m + n.",
+        "hi": "[Pro Max] समस्या dedekind में दो परिमित समुच्चयों में m और n अवयव हैं। यदि पहले के कुल उपसमुच्चय दूसरे से 112 अधिक हैं, तो m + n ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "11",
+          "hi": "11"
+        },
+        {
+          "en": "12",
+          "hi": "12"
+        },
+        {
+          "en": "13",
+          "hi": "13"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        }
+      ]
+    },
+    {
+      "id": "maths-sets_Q271",
+      "difficulty": "Easy",
+      "topic": "Inclusion-Exclusion",
+      "subtopic": "Two-Set Union Cardinality",
+      "question": {
+        "en": "In survey euclid, n(A) = 30, n(B) = 35, and n(A ∩ B) = 5. Find n(A ∪ B).",
+        "hi": "सर्वेक्षण euclid में n(A) = 30, n(B) = 35 तथा n(A ∩ B) = 5 है। n(A ∪ B) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "60",
+          "hi": "60"
+        },
+        {
+          "en": "65",
+          "hi": "65"
+        },
+        {
+          "en": "55",
+          "hi": "55"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        }
+      ]
+    },
+    {
+      "id": "maths-sets_Q272",
+      "difficulty": "Easy",
+      "topic": "Power Sets",
+      "subtopic": "Number of Subsets",
+      "question": {
+        "en": "Set euclid contains 5 distinct elements. How many elements are in its power set P(euclid)?",
+        "hi": "समुच्चय euclid में 5 भिन्न अवयव हैं। इसके घात समुच्चय P(euclid) में कितने अवयव होंगे?"
+      },
+      "options": [
+        {
+          "en": "64",
+          "hi": "64"
+        },
+        {
+          "en": "32",
+          "hi": "32"
+        },
+        {
+          "en": "16",
+          "hi": "16"
+        },
+        {
+          "en": "10",
+          "hi": "10"
+        }
+      ]
+    },
+    {
+      "id": "maths-sets_Q273",
+      "difficulty": "Hard",
+      "topic": "Inclusion-Exclusion",
+      "subtopic": "Minimum Intersection Bound",
+      "question": {
+        "en": "In group euclid of 60 students, 52 study Physics and 35 study Mathematics. What is the minimum possible number of students studying both?",
+        "hi": "60 छात्रों के समूह euclid में 52 भौतिकी और 35 गणित पढ़ते हैं। दोनों विषय पढ़ने वाले छात्रों की न्यूनतम संभावित संख्या क्या है?"
+      },
+      "options": [
+        {
+          "en": "27",
+          "hi": "27"
+        },
+        {
+          "en": "32",
+          "hi": "32"
+        },
+        {
+          "en": "35",
+          "hi": "35"
+        },
+        {
+          "en": "37",
+          "hi": "37"
+        }
+      ]
+    },
+    {
+      "id": "maths-sets_Q274",
+      "difficulty": "Hard",
+      "topic": "Subsets & Counting",
+      "subtopic": "Supersets of a Fixed Subset",
+      "question": {
+        "en": "In domain euclid, set U has 10 elements and a fixed subset B has 4 elements. How many subsets S of U satisfy B ⊆ S ⊆ U?",
+        "hi": "प्रांत euclid में समुच्चय U में 10 अवयव हैं और इसके एक निश्चित उपसमुच्चय B में 4 अवयव हैं। U के कितने उपसमुच्चय S शर्त B ⊆ S ⊆ U को संतुष्ट करते हैं?"
+      },
+      "options": [
+        {
+          "en": "64",
+          "hi": "64"
+        },
+        {
+          "en": "1024",
+          "hi": "1024"
+        },
+        {
+          "en": "16",
+          "hi": "16"
+        },
+        {
+          "en": "128",
+          "hi": "128"
+        }
+      ]
+    },
+    {
+      "id": "maths-sets_Q275",
+      "difficulty": "Pro Max",
+      "topic": "Power Sets",
+      "subtopic": "Exponential Subset Equation",
+      "question": {
+        "en": "[Pro Max] Two finite sets in problem euclid have m and n elements. If the total subsets of the first exceed those of the second by 30, find m + n.",
+        "hi": "[Pro Max] समस्या euclid में दो परिमित समुच्चयों में m और n अवयव हैं। यदि पहले के कुल उपसमुच्चय दूसरे से 30 अधिक हैं, तो m + n ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "7",
+          "hi": "7"
+        },
+        {
+          "en": "8",
+          "hi": "8"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        }
+      ]
+    },
+    {
+      "id": "maths-sets_Q276",
+      "difficulty": "Easy",
+      "topic": "Inclusion-Exclusion",
+      "subtopic": "Two-Set Union Cardinality",
+      "question": {
+        "en": "In survey fibonacci, n(A) = 35, n(B) = 35, and n(A ∩ B) = 8. Find n(A ∪ B).",
+        "hi": "सर्वेक्षण fibonacci में n(A) = 35, n(B) = 35 तथा n(A ∩ B) = 8 है। n(A ∪ B) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "70",
+          "hi": "70"
+        },
+        {
+          "en": "54",
+          "hi": "54"
+        },
+        {
+          "en": "67",
+          "hi": "67"
+        },
+        {
+          "en": "62",
+          "hi": "62"
+        }
+      ]
+    },
+    {
+      "id": "maths-sets_Q277",
+      "difficulty": "Easy",
+      "topic": "Power Sets",
+      "subtopic": "Number of Subsets",
+      "question": {
+        "en": "Set fibonacci contains 6 distinct elements. How many elements are in its power set P(fibonacci)?",
+        "hi": "समुच्चय fibonacci में 6 भिन्न अवयव हैं। इसके घात समुच्चय P(fibonacci) में कितने अवयव होंगे?"
+      },
+      "options": [
+        {
+          "en": "64",
+          "hi": "64"
+        },
+        {
+          "en": "128",
+          "hi": "128"
+        },
+        {
+          "en": "32",
+          "hi": "32"
+        },
+        {
+          "en": "12",
+          "hi": "12"
+        }
+      ]
+    },
+    {
+      "id": "maths-sets_Q278",
+      "difficulty": "Hard",
+      "topic": "Inclusion-Exclusion",
+      "subtopic": "Minimum Intersection Bound",
+      "question": {
+        "en": "In group fibonacci of 70 students, 40 study Physics and 39 study Mathematics. What is the minimum possible number of students studying both?",
+        "hi": "70 छात्रों के समूह fibonacci में 40 भौतिकी और 39 गणित पढ़ते हैं। दोनों विषय पढ़ने वाले छात्रों की न्यूनतम संभावित संख्या क्या है?"
+      },
+      "options": [
+        {
+          "en": "14",
+          "hi": "14"
+        },
+        {
+          "en": "39",
+          "hi": "39"
+        },
+        {
+          "en": "9",
+          "hi": "9"
+        },
+        {
+          "en": "19",
+          "hi": "19"
+        }
+      ]
+    },
+    {
+      "id": "maths-sets_Q279",
+      "difficulty": "Hard",
+      "topic": "Subsets & Counting",
+      "subtopic": "Supersets of a Fixed Subset",
+      "question": {
+        "en": "In domain fibonacci, set U has 6 elements and a fixed subset B has 2 elements. How many subsets S of U satisfy B ⊆ S ⊆ U?",
+        "hi": "प्रांत fibonacci में समुच्चय U में 6 अवयव हैं और इसके एक निश्चित उपसमुच्चय B में 2 अवयव हैं। U के कितने उपसमुच्चय S शर्त B ⊆ S ⊆ U को संतुष्ट करते हैं?"
+      },
+      "options": [
+        {
+          "en": "64",
+          "hi": "64"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "16",
+          "hi": "16"
+        },
+        {
+          "en": "32",
+          "hi": "32"
+        }
+      ]
+    },
+    {
+      "id": "maths-sets_Q280",
+      "difficulty": "Pro Max",
+      "topic": "Power Sets",
+      "subtopic": "Exponential Subset Equation",
+      "question": {
+        "en": "[Pro Max] Two finite sets in problem fibonacci have m and n elements. If the total subsets of the first exceed those of the second by 60, find m + n.",
+        "hi": "[Pro Max] समस्या fibonacci में दो परिमित समुच्चयों में m और n अवयव हैं। यदि पहले के कुल उपसमुच्चय दूसरे से 60 अधिक हैं, तो m + n ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "9",
+          "hi": "9"
+        },
+        {
+          "en": "10",
+          "hi": "10"
+        },
+        {
+          "en": "8",
+          "hi": "8"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        }
+      ]
+    },
+    {
+      "id": "maths-sets_Q281",
+      "difficulty": "Easy",
+      "topic": "Inclusion-Exclusion",
+      "subtopic": "Two-Set Union Cardinality",
+      "question": {
+        "en": "In survey galois, n(A) = 40, n(B) = 35, and n(A ∩ B) = 11. Find n(A ∪ B).",
+        "hi": "सर्वेक्षण galois में n(A) = 40, n(B) = 35 तथा n(A ∩ B) = 11 है। n(A ∪ B) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "64",
+          "hi": "64"
+        },
+        {
+          "en": "75",
+          "hi": "75"
+        },
+        {
+          "en": "53",
+          "hi": "53"
+        },
+        {
+          "en": "69",
+          "hi": "69"
+        }
+      ]
+    },
+    {
+      "id": "maths-sets_Q282",
+      "difficulty": "Easy",
+      "topic": "Power Sets",
+      "subtopic": "Number of Subsets",
+      "question": {
+        "en": "Set galois contains 7 distinct elements. How many elements are in its power set P(galois)?",
+        "hi": "समुच्चय galois में 7 भिन्न अवयव हैं। इसके घात समुच्चय P(galois) में कितने अवयव होंगे?"
+      },
+      "options": [
+        {
+          "en": "256",
+          "hi": "256"
+        },
+        {
+          "en": "64",
+          "hi": "64"
+        },
+        {
+          "en": "14",
+          "hi": "14"
+        },
+        {
+          "en": "128",
+          "hi": "128"
+        }
+      ]
+    },
+    {
+      "id": "maths-sets_Q283",
+      "difficulty": "Hard",
+      "topic": "Inclusion-Exclusion",
+      "subtopic": "Minimum Intersection Bound",
+      "question": {
+        "en": "In group galois of 80 students, 43 study Physics and 39 study Mathematics. What is the minimum possible number of students studying both?",
+        "hi": "80 छात्रों के समूह galois में 43 भौतिकी और 39 गणित पढ़ते हैं। दोनों विषय पढ़ने वाले छात्रों की न्यूनतम संभावित संख्या क्या है?"
+      },
+      "options": [
+        {
+          "en": "7",
+          "hi": "7"
+        },
+        {
+          "en": "39",
+          "hi": "39"
+        },
+        {
+          "en": "12",
+          "hi": "12"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        }
+      ]
+    },
+    {
+      "id": "maths-sets_Q284",
+      "difficulty": "Hard",
+      "topic": "Subsets & Counting",
+      "subtopic": "Supersets of a Fixed Subset",
+      "question": {
+        "en": "In domain galois, set U has 7 elements and a fixed subset B has 3 elements. How many subsets S of U satisfy B ⊆ S ⊆ U?",
+        "hi": "प्रांत galois में समुच्चय U में 7 अवयव हैं और इसके एक निश्चित उपसमुच्चय B में 3 अवयव हैं। U के कितने उपसमुच्चय S शर्त B ⊆ S ⊆ U को संतुष्ट करते हैं?"
+      },
+      "options": [
+        {
+          "en": "16",
+          "hi": "16"
+        },
+        {
+          "en": "128",
+          "hi": "128"
+        },
+        {
+          "en": "8",
+          "hi": "8"
+        },
+        {
+          "en": "32",
+          "hi": "32"
+        }
+      ]
+    },
+    {
+      "id": "maths-sets_Q285",
+      "difficulty": "Pro Max",
+      "topic": "Power Sets",
+      "subtopic": "Exponential Subset Equation",
+      "question": {
+        "en": "[Pro Max] Two finite sets in problem galois have m and n elements. If the total subsets of the first exceed those of the second by 120, find m + n.",
+        "hi": "[Pro Max] समस्या galois में दो परिमित समुच्चयों में m और n अवयव हैं। यदि पहले के कुल उपसमुच्चय दूसरे से 120 अधिक हैं, तो m + n ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "10",
+          "hi": "10"
+        },
+        {
+          "en": "11",
+          "hi": "11"
+        },
+        {
+          "en": "12",
+          "hi": "12"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        }
+      ]
+    },
+    {
+      "id": "maths-sets_Q286",
+      "difficulty": "Easy",
+      "topic": "Inclusion-Exclusion",
+      "subtopic": "Two-Set Union Cardinality",
+      "question": {
+        "en": "In survey hermite, n(A) = 45, n(B) = 35, and n(A ∩ B) = 14. Find n(A ∪ B).",
+        "hi": "सर्वेक्षण hermite में n(A) = 45, n(B) = 35 तथा n(A ∩ B) = 14 है। n(A ∪ B) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "80",
+          "hi": "80"
+        },
+        {
+          "en": "66",
+          "hi": "66"
+        },
+        {
+          "en": "52",
+          "hi": "52"
+        },
+        {
+          "en": "71",
+          "hi": "71"
+        }
+      ]
+    },
+    {
+      "id": "maths-sets_Q287",
+      "difficulty": "Easy",
+      "topic": "Power Sets",
+      "subtopic": "Number of Subsets",
+      "question": {
+        "en": "Set hermite contains 8 distinct elements. How many elements are in its power set P(hermite)?",
+        "hi": "समुच्चय hermite में 8 भिन्न अवयव हैं। इसके घात समुच्चय P(hermite) में कितने अवयव होंगे?"
+      },
+      "options": [
+        {
+          "en": "512",
+          "hi": "512"
+        },
+        {
+          "en": "256",
+          "hi": "256"
+        },
+        {
+          "en": "128",
+          "hi": "128"
+        },
+        {
+          "en": "16",
+          "hi": "16"
+        }
+      ]
+    },
+    {
+      "id": "maths-sets_Q288",
+      "difficulty": "Hard",
+      "topic": "Inclusion-Exclusion",
+      "subtopic": "Minimum Intersection Bound",
+      "question": {
+        "en": "In group hermite of 90 students, 46 study Physics and 39 study Mathematics. What is the minimum possible number of students studying both?",
+        "hi": "90 छात्रों के समूह hermite में 46 भौतिकी और 39 गणित पढ़ते हैं। दोनों विषय पढ़ने वाले छात्रों की न्यूनतम संभावित संख्या क्या है?"
+      },
+      "options": [
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "39",
+          "hi": "39"
+        },
+        {
+          "en": "10",
+          "hi": "10"
+        },
+        {
+          "en": "0",
+          "hi": "0"
+        }
+      ]
+    },
+    {
+      "id": "maths-sets_Q289",
+      "difficulty": "Hard",
+      "topic": "Subsets & Counting",
+      "subtopic": "Supersets of a Fixed Subset",
+      "question": {
+        "en": "In domain hermite, set U has 8 elements and a fixed subset B has 4 elements. How many subsets S of U satisfy B ⊆ S ⊆ U?",
+        "hi": "प्रांत hermite में समुच्चय U में 8 अवयव हैं और इसके एक निश्चित उपसमुच्चय B में 4 अवयव हैं। U के कितने उपसमुच्चय S शर्त B ⊆ S ⊆ U को संतुष्ट करते हैं?"
+      },
+      "options": [
+        {
+          "en": "256",
+          "hi": "256"
+        },
+        {
+          "en": "32",
+          "hi": "32"
+        },
+        {
+          "en": "16",
+          "hi": "16"
+        },
+        {
+          "en": "8",
+          "hi": "8"
+        }
+      ]
+    },
+    {
+      "id": "maths-sets_Q290",
+      "difficulty": "Pro Max",
+      "topic": "Power Sets",
+      "subtopic": "Exponential Subset Equation",
+      "question": {
+        "en": "[Pro Max] Two finite sets in problem hermite have m and n elements. If the total subsets of the first exceed those of the second by 240, find m + n.",
+        "hi": "[Pro Max] समस्या hermite में दो परिमित समुच्चयों में m और n अवयव हैं। यदि पहले के कुल उपसमुच्चय दूसरे से 240 अधिक हैं, तो m + n ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "13",
+          "hi": "13"
+        },
+        {
+          "en": "12",
+          "hi": "12"
+        },
+        {
+          "en": "14",
+          "hi": "14"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        }
+      ]
+    },
+    {
+      "id": "maths-sets_Q291",
+      "difficulty": "Easy",
+      "topic": "Inclusion-Exclusion",
+      "subtopic": "Two-Set Union Cardinality",
+      "question": {
+        "en": "In survey jordan, n(A) = 20, n(B) = 40, and n(A ∩ B) = 5. Find n(A ∪ B).",
+        "hi": "सर्वेक्षण jordan में n(A) = 20, n(B) = 40 तथा n(A ∩ B) = 5 है। n(A ∪ B) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "60",
+          "hi": "60"
+        },
+        {
+          "en": "50",
+          "hi": "50"
+        },
+        {
+          "en": "55",
+          "hi": "55"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        }
+      ]
+    },
+    {
+      "id": "maths-sets_Q292",
+      "difficulty": "Easy",
+      "topic": "Power Sets",
+      "subtopic": "Number of Subsets",
+      "question": {
+        "en": "Set jordan contains 3 distinct elements. How many elements are in its power set P(jordan)?",
+        "hi": "समुच्चय jordan में 3 भिन्न अवयव हैं। इसके घात समुच्चय P(jordan) में कितने अवयव होंगे?"
+      },
+      "options": [
+        {
+          "en": "8",
+          "hi": "8"
+        },
+        {
+          "en": "16",
+          "hi": "16"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        }
+      ]
+    },
+    {
+      "id": "maths-sets_Q293",
+      "difficulty": "Hard",
+      "topic": "Inclusion-Exclusion",
+      "subtopic": "Minimum Intersection Bound",
+      "question": {
+        "en": "In group jordan of 60 students, 49 study Physics and 39 study Mathematics. What is the minimum possible number of students studying both?",
+        "hi": "60 छात्रों के समूह jordan में 49 भौतिकी और 39 गणित पढ़ते हैं। दोनों विषय पढ़ने वाले छात्रों की न्यूनतम संभावित संख्या क्या है?"
+      },
+      "options": [
+        {
+          "en": "28",
+          "hi": "28"
+        },
+        {
+          "en": "33",
+          "hi": "33"
+        },
+        {
+          "en": "39",
+          "hi": "39"
+        },
+        {
+          "en": "38",
+          "hi": "38"
+        }
+      ]
+    },
+    {
+      "id": "maths-sets_Q294",
+      "difficulty": "Hard",
+      "topic": "Subsets & Counting",
+      "subtopic": "Supersets of a Fixed Subset",
+      "question": {
+        "en": "In domain jordan, set U has 9 elements and a fixed subset B has 2 elements. How many subsets S of U satisfy B ⊆ S ⊆ U?",
+        "hi": "प्रांत jordan में समुच्चय U में 9 अवयव हैं और इसके एक निश्चित उपसमुच्चय B में 2 अवयव हैं। U के कितने उपसमुच्चय S शर्त B ⊆ S ⊆ U को संतुष्ट करते हैं?"
+      },
+      "options": [
+        {
+          "en": "512",
+          "hi": "512"
+        },
+        {
+          "en": "128",
+          "hi": "128"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "256",
+          "hi": "256"
+        }
+      ]
+    },
+    {
+      "id": "maths-sets_Q295",
+      "difficulty": "Pro Max",
+      "topic": "Power Sets",
+      "subtopic": "Exponential Subset Equation",
+      "question": {
+        "en": "[Pro Max] Two finite sets in problem jordan have m and n elements. If the total subsets of the first exceed those of the second by 2, find m + n.",
+        "hi": "[Pro Max] समस्या jordan में दो परिमित समुच्चयों में m और n अवयव हैं। यदि पहले के कुल उपसमुच्चय दूसरे से 2 अधिक हैं, तो m + n ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        }
+      ]
+    },
+    {
+      "id": "maths-sets_Q296",
+      "difficulty": "Easy",
+      "topic": "Inclusion-Exclusion",
+      "subtopic": "Two-Set Union Cardinality",
+      "question": {
+        "en": "In survey kronecker, n(A) = 25, n(B) = 40, and n(A ∩ B) = 8. Find n(A ∪ B).",
+        "hi": "सर्वेक्षण kronecker में n(A) = 25, n(B) = 40 तथा n(A ∩ B) = 8 है। n(A ∪ B) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "65",
+          "hi": "65"
+        },
+        {
+          "en": "57",
+          "hi": "57"
+        },
+        {
+          "en": "49",
+          "hi": "49"
+        },
+        {
+          "en": "62",
+          "hi": "62"
+        }
+      ]
+    },
+    {
+      "id": "maths-sets_Q297",
+      "difficulty": "Easy",
+      "topic": "Power Sets",
+      "subtopic": "Number of Subsets",
+      "question": {
+        "en": "Set kronecker contains 4 distinct elements. How many elements are in its power set P(kronecker)?",
+        "hi": "समुच्चय kronecker में 4 भिन्न अवयव हैं। इसके घात समुच्चय P(kronecker) में कितने अवयव होंगे?"
+      },
+      "options": [
+        {
+          "en": "32",
+          "hi": "32"
+        },
+        {
+          "en": "8",
+          "hi": "8"
+        },
+        {
+          "en": "16",
+          "hi": "16"
+        },
+        {
+          "en": "15",
+          "hi": "15"
+        }
+      ]
+    },
+    {
+      "id": "maths-sets_Q298",
+      "difficulty": "Hard",
+      "topic": "Inclusion-Exclusion",
+      "subtopic": "Minimum Intersection Bound",
+      "question": {
+        "en": "In group kronecker of 70 students, 52 study Physics and 39 study Mathematics. What is the minimum possible number of students studying both?",
+        "hi": "70 छात्रों के समूह kronecker में 52 भौतिकी और 39 गणित पढ़ते हैं। दोनों विषय पढ़ने वाले छात्रों की न्यूनतम संभावित संख्या क्या है?"
+      },
+      "options": [
+        {
+          "en": "21",
+          "hi": "21"
+        },
+        {
+          "en": "26",
+          "hi": "26"
+        },
+        {
+          "en": "39",
+          "hi": "39"
+        },
+        {
+          "en": "31",
+          "hi": "31"
+        }
+      ]
+    },
+    {
+      "id": "maths-sets_Q299",
+      "difficulty": "Hard",
+      "topic": "Subsets & Counting",
+      "subtopic": "Supersets of a Fixed Subset",
+      "question": {
+        "en": "In domain kronecker, set U has 10 elements and a fixed subset B has 3 elements. How many subsets S of U satisfy B ⊆ S ⊆ U?",
+        "hi": "प्रांत kronecker में समुच्चय U में 10 अवयव हैं और इसके एक निश्चित उपसमुच्चय B में 3 अवयव हैं। U के कितने उपसमुच्चय S शर्त B ⊆ S ⊆ U को संतुष्ट करते हैं?"
+      },
+      "options": [
+        {
+          "en": "1024",
+          "hi": "1024"
+        },
+        {
+          "en": "8",
+          "hi": "8"
+        },
+        {
+          "en": "128",
+          "hi": "128"
+        },
+        {
+          "en": "256",
+          "hi": "256"
+        }
+      ]
+    },
+    {
+      "id": "maths-sets_Q300",
+      "difficulty": "Pro Max",
+      "topic": "Power Sets",
+      "subtopic": "Exponential Subset Equation",
+      "question": {
+        "en": "[Pro Max] Two finite sets in problem kronecker have m and n elements. If the total subsets of the first exceed those of the second by 4, find m + n.",
+        "hi": "[Pro Max] समस्या kronecker में दो परिमित समुच्चयों में m और n अवयव हैं। यदि पहले के कुल उपसमुच्चय दूसरे से 4 अधिक हैं, तो m + n ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "7",
+          "hi": "7"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        }
+      ]
+    }
+  ],
+  "answerKeys": {
+    "maths-sets_Q001": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Total subsets = 2^4 = 16. Excluding the empty set ∅ gives 2^4 − 1 = 15.",
+        "hi": "कुल उपसमुच्चय = 2^4 = 16। रिक्त समुच्चय ∅ को छोड़कर अरिक्त उपसमुच्चय = 15।"
+      },
+      "steps": {
+        "en": [
+          "Total subsets = 2^4.",
+          "Subtract 1 for ∅ ⇒ 15."
+        ],
+        "hi": [
+          "कुल उपसमुच्चय = 2^4।",
+          "अरिक्त उपसमुच्चय = 15।"
+        ]
+      }
+    },
+    "maths-sets_Q002": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "n(A ∪ B) = 50 + 40 − 20 = 70. Neither = 100 − 70 = 30.",
+        "hi": "n(A ∪ B) = 50 + 40 − 20 = 70। दोनों नहीं = 30।"
+      },
+      "steps": {
+        "en": [
+          "Use n(A ∪ B) = n(A) + n(B) − n(A ∩ B).",
+          "Neither = 100 − n(A ∪ B) = 30."
+        ],
+        "hi": [
+          "n(A ∪ B) निकालें।",
+          "उत्तर = 30।"
+        ]
+      }
+    },
+    "maths-sets_Q003": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "By inclusion-exclusion, n(A ∪ B) = n(A) + n(B) − n(A ∩ B) = 30 + 40 − 11 = 59.",
+        "hi": "n(A ∪ B) = 30 + 40 − 11 = 59।"
+      },
+      "steps": {
+        "en": [
+          "By inclusion-exclusion, n(A ∪ B) = n(A) + n(B) − n(A ∩ B) = 30 + 40 − 11 = 59."
+        ],
+        "hi": [
+          "n(A ∪ B) = 30 + 40 − 11 = 59।"
+        ]
+      }
+    },
+    "maths-sets_Q004": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "2^m − 2^n = 8 = 2^3(2^1 − 1) ⇒ n = 3, m = 4, so m + n = 7.",
+        "hi": "2^m − 2^n = 8 हल करने पर m = 4, n = 3, अतः m + n = 7।"
+      },
+      "steps": {
+        "en": [
+          "2^m − 2^n = 8 = 2^3(2^1 − 1) ⇒ n = 3, m = 4, so m + n = 7."
+        ],
+        "hi": [
+          "2^m − 2^n = 8 हल करने पर m = 4, n = 3, अतः m + n = 7।"
+        ]
+      }
+    },
+    "maths-sets_Q005": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "A set of 5 elements has |P(S)| = 2^5 = 32 subsets.",
+        "hi": "5 अवयवों वाले समुच्चय के घात समुच्चय में 2^5 = 32 अवयव होते हैं।"
+      },
+      "steps": {
+        "en": [
+          "A set of 5 elements has |P(S)| = 2^5 = 32 subsets."
+        ],
+        "hi": [
+          "5 अवयवों वाले समुच्चय के घात समुच्चय में 2^5 = 32 अवयव होते हैं।"
+        ]
+      }
+    },
+    "maths-sets_Q006": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "By inclusion-exclusion, n(A ∪ B) = n(A) + n(B) − n(A ∩ B) = 35 + 40 − 14 = 61.",
+        "hi": "n(A ∪ B) = 35 + 40 − 14 = 61।"
+      },
+      "steps": {
+        "en": [
+          "By inclusion-exclusion, n(A ∪ B) = n(A) + n(B) − n(A ∩ B) = 35 + 40 − 14 = 61."
+        ],
+        "hi": [
+          "n(A ∪ B) = 35 + 40 − 14 = 61।"
+        ]
+      }
+    },
+    "maths-sets_Q007": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "n(P ∩ M) = n(P) + n(M) − n(P ∪ M) ≥ 40 + 43 − 80 = 3.",
+        "hi": "न्यूनतम सर्वनिष्ठ = 40 + 43 − 80 = 3।"
+      },
+      "steps": {
+        "en": [
+          "n(P ∩ M) = n(P) + n(M) − n(P ∪ M) ≥ 40 + 43 − 80 = 3."
+        ],
+        "hi": [
+          "न्यूनतम सर्वनिष्ठ = 40 + 43 − 80 = 3।"
+        ]
+      }
+    },
+    "maths-sets_Q008": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "A set of 6 elements has |P(S)| = 2^6 = 64 subsets.",
+        "hi": "6 अवयवों वाले समुच्चय के घात समुच्चय में 2^6 = 64 अवयव होते हैं।"
+      },
+      "steps": {
+        "en": [
+          "A set of 6 elements has |P(S)| = 2^6 = 64 subsets."
+        ],
+        "hi": [
+          "6 अवयवों वाले समुच्चय के घात समुच्चय में 2^6 = 64 अवयव होते हैं।"
+        ]
+      }
+    },
+    "maths-sets_Q009": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Every element of B is mandatory; the remaining 6 − 4 = 2 elements can be chosen freely in 2^2 = 4 ways.",
+        "hi": "शेष 2 अवयवों को चुनने के तरीके = 2^2 = 4।"
+      },
+      "steps": {
+        "en": [
+          "Every element of B is mandatory; the remaining 6 − 4 = 2 elements can be chosen freely in 2^2 = 4 ways."
+        ],
+        "hi": [
+          "शेष 2 अवयवों को चुनने के तरीके = 2^2 = 4।"
+        ]
+      }
+    },
+    "maths-sets_Q010": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "n(P ∩ M) = n(P) + n(M) − n(P ∪ M) ≥ 43 + 43 − 90 = 0.",
+        "hi": "न्यूनतम सर्वनिष्ठ = 43 + 43 − 90 = 0।"
+      },
+      "steps": {
+        "en": [
+          "n(P ∩ M) = n(P) + n(M) − n(P ∪ M) ≥ 43 + 43 − 90 = 0."
+        ],
+        "hi": [
+          "न्यूनतम सर्वनिष्ठ = 43 + 43 − 90 = 0।"
+        ]
+      }
+    },
+    "maths-sets_Q011": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Since every element of A already belongs to B, their union A ∪ B is simply B.",
+        "hi": "चूँकि A का प्रत्येक अवयव B में है, अतः A ∪ B = B।"
+      },
+      "steps": {
+        "en": [
+          "Since every element of A already belongs to B, their union A ∪ B is simply B."
+        ],
+        "hi": [
+          "चूँकि A का प्रत्येक अवयव B में है, अतः A ∪ B = B।"
+        ]
+      }
+    },
+    "maths-sets_Q012": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Every element of B is mandatory; the remaining 7 − 2 = 5 elements can be chosen freely in 2^5 = 32 ways.",
+        "hi": "शेष 5 अवयवों को चुनने के तरीके = 2^5 = 32।"
+      },
+      "steps": {
+        "en": [
+          "Every element of B is mandatory; the remaining 7 − 2 = 5 elements can be chosen freely in 2^5 = 32 ways."
+        ],
+        "hi": [
+          "शेष 5 अवयवों को चुनने के तरीके = 2^5 = 32।"
+        ]
+      }
+    },
+    "maths-sets_Q013": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "De Morgan's laws relate complements of unions and intersections.",
+        "hi": "डी मॉर्गन का नियम सम्मिलन और सर्वनिष्ठ के पूरकों को संबंधित करता है।"
+      },
+      "steps": {
+        "en": [
+          "De Morgan's laws relate complements of unions and intersections."
+        ],
+        "hi": [
+          "डी मॉर्गन का नियम सम्मिलन और सर्वनिष्ठ के पूरकों को संबंधित करता है।"
+        ]
+      }
+    },
+    "maths-sets_Q014": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "2^m − 2^n = 16 = 2^4(2^1 − 1) ⇒ n = 4, m = 5, so m + n = 9.",
+        "hi": "2^m − 2^n = 16 हल करने पर m = 5, n = 4, अतः m + n = 9।"
+      },
+      "steps": {
+        "en": [
+          "2^m − 2^n = 16 = 2^4(2^1 − 1) ⇒ n = 4, m = 5, so m + n = 9."
+        ],
+        "hi": [
+          "2^m − 2^n = 16 हल करने पर m = 5, n = 4, अतः m + n = 9।"
+        ]
+      }
+    },
+    "maths-sets_Q015": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Symmetric difference consists of elements in A or B, but not in both: (A − B) ∪ (B − A).",
+        "hi": "सममित अंतर में वे अवयव होते हैं जो A या B में से किसी एक में हों, दोनों में नहीं: (A − B) ∪ (B − A)।"
+      },
+      "steps": {
+        "en": [
+          "Symmetric difference consists of elements in A or B, but not in both: (A − B) ∪ (B − A)."
+        ],
+        "hi": [
+          "सममित अंतर में वे अवयव होते हैं जो A या B में से किसी एक में हों, दोनों में नहीं: (A − B) ∪ (B − A)।"
+        ]
+      }
+    },
+    "maths-sets_Q016": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "By inclusion-exclusion, n(A ∪ B) = n(A) + n(B) − n(A ∩ B) = 40 + 40 − 5 = 75.",
+        "hi": "n(A ∪ B) = 40 + 40 − 5 = 75।"
+      },
+      "steps": {
+        "en": [
+          "By inclusion-exclusion, n(A ∪ B) = n(A) + n(B) − n(A ∩ B) = 40 + 40 − 5 = 75."
+        ],
+        "hi": [
+          "n(A ∪ B) = 40 + 40 − 5 = 75।"
+        ]
+      }
+    },
+    "maths-sets_Q017": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Out of 2ⁿ total subsets, excluding ∅ and A itself leaves 2ⁿ − 2 non-empty proper subsets.",
+        "hi": "कुल 2ⁿ उपसमुच्चयों में से ∅ और A को हटाने पर 2ⁿ − 2 अरिक्त उचित उपसमुच्चय बचते हैं।"
+      },
+      "steps": {
+        "en": [
+          "Out of 2ⁿ total subsets, excluding ∅ and A itself leaves 2ⁿ − 2 non-empty proper subsets."
+        ],
+        "hi": [
+          "कुल 2ⁿ उपसमुच्चयों में से ∅ और A को हटाने पर 2ⁿ − 2 अरिक्त उचित उपसमुच्चय बचते हैं।"
+        ]
+      }
+    },
+    "maths-sets_Q018": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "A set of 7 elements has |P(S)| = 2^7 = 128 subsets.",
+        "hi": "7 अवयवों वाले समुच्चय के घात समुच्चय में 2^7 = 128 अवयव होते हैं।"
+      },
+      "steps": {
+        "en": [
+          "A set of 7 elements has |P(S)| = 2^7 = 128 subsets."
+        ],
+        "hi": [
+          "7 अवयवों वाले समुच्चय के घात समुच्चय में 2^7 = 128 अवयव होते हैं।"
+        ]
+      }
+    },
+    "maths-sets_Q019": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "By inclusion-exclusion, n(A ∪ B) = n(A) + n(B) − n(A ∩ B) = 20 + 25 − 5 = 40.",
+        "hi": "n(A ∪ B) = 20 + 25 − 5 = 40।"
+      },
+      "steps": {
+        "en": [
+          "By inclusion-exclusion, n(A ∪ B) = n(A) + n(B) − n(A ∩ B) = 20 + 25 − 5 = 40."
+        ],
+        "hi": [
+          "n(A ∪ B) = 20 + 25 − 5 = 40।"
+        ]
+      }
+    },
+    "maths-sets_Q020": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "n(P ∩ M) = n(P) + n(M) − n(P ∪ M) ≥ 46 + 43 − 60 = 29.",
+        "hi": "न्यूनतम सर्वनिष्ठ = 46 + 43 − 60 = 29।"
+      },
+      "steps": {
+        "en": [
+          "n(P ∩ M) = n(P) + n(M) − n(P ∪ M) ≥ 46 + 43 − 60 = 29."
+        ],
+        "hi": [
+          "न्यूनतम सर्वनिष्ठ = 46 + 43 − 60 = 29।"
+        ]
+      }
+    },
+    "maths-sets_Q021": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "A set of 3 elements has |P(S)| = 2^3 = 8 subsets.",
+        "hi": "3 अवयवों वाले समुच्चय के घात समुच्चय में 2^3 = 8 अवयव होते हैं।"
+      },
+      "steps": {
+        "en": [
+          "A set of 3 elements has |P(S)| = 2^3 = 8 subsets."
+        ],
+        "hi": [
+          "3 अवयवों वाले समुच्चय के घात समुच्चय में 2^3 = 8 अवयव होते हैं।"
+        ]
+      }
+    },
+    "maths-sets_Q022": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Every element of B is mandatory; the remaining 8 − 3 = 5 elements can be chosen freely in 2^5 = 32 ways.",
+        "hi": "शेष 5 अवयवों को चुनने के तरीके = 2^5 = 32।"
+      },
+      "steps": {
+        "en": [
+          "Every element of B is mandatory; the remaining 8 − 3 = 5 elements can be chosen freely in 2^5 = 32 ways."
+        ],
+        "hi": [
+          "शेष 5 अवयवों को चुनने के तरीके = 2^5 = 32।"
+        ]
+      }
+    },
+    "maths-sets_Q023": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "n(P ∩ M) = n(P) + n(M) − n(P ∪ M) ≥ 40 + 35 − 60 = 15.",
+        "hi": "न्यूनतम सर्वनिष्ठ = 40 + 35 − 60 = 15।"
+      },
+      "steps": {
+        "en": [
+          "n(P ∩ M) = n(P) + n(M) − n(P ∪ M) ≥ 40 + 35 − 60 = 15."
+        ],
+        "hi": [
+          "न्यूनतम सर्वनिष्ठ = 40 + 35 − 60 = 15।"
+        ]
+      }
+    },
+    "maths-sets_Q024": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "2^m − 2^n = 6 = 2^1(2^2 − 1) ⇒ n = 1, m = 3, so m + n = 4.",
+        "hi": "2^m − 2^n = 6 हल करने पर m = 3, n = 1, अतः m + n = 4।"
+      },
+      "steps": {
+        "en": [
+          "2^m − 2^n = 6 = 2^1(2^2 − 1) ⇒ n = 1, m = 3, so m + n = 4."
+        ],
+        "hi": [
+          "2^m − 2^n = 6 हल करने पर m = 3, n = 1, अतः m + n = 4।"
+        ]
+      }
+    },
+    "maths-sets_Q025": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Every element of B is mandatory; the remaining 6 − 2 = 4 elements can be chosen freely in 2^4 = 16 ways.",
+        "hi": "शेष 4 अवयवों को चुनने के तरीके = 2^4 = 16।"
+      },
+      "steps": {
+        "en": [
+          "Every element of B is mandatory; the remaining 6 − 2 = 4 elements can be chosen freely in 2^4 = 16 ways."
+        ],
+        "hi": [
+          "शेष 4 अवयवों को चुनने के तरीके = 2^4 = 16।"
+        ]
+      }
+    },
+    "maths-sets_Q026": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "2^m − 2^n = 2 = 2^1(2^1 − 1) ⇒ n = 1, m = 2, so m + n = 3.",
+        "hi": "2^m − 2^n = 2 हल करने पर m = 2, n = 1, अतः m + n = 3।"
+      },
+      "steps": {
+        "en": [
+          "2^m − 2^n = 2 = 2^1(2^1 − 1) ⇒ n = 1, m = 2, so m + n = 3."
+        ],
+        "hi": [
+          "2^m − 2^n = 2 हल करने पर m = 2, n = 1, अतः m + n = 3।"
+        ]
+      }
+    },
+    "maths-sets_Q027": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "By inclusion-exclusion, n(A ∪ B) = n(A) + n(B) − n(A ∩ B) = 25 + 25 − 8 = 42.",
+        "hi": "n(A ∪ B) = 25 + 25 − 8 = 42।"
+      },
+      "steps": {
+        "en": [
+          "By inclusion-exclusion, n(A ∪ B) = n(A) + n(B) − n(A ∩ B) = 25 + 25 − 8 = 42."
+        ],
+        "hi": [
+          "n(A ∪ B) = 25 + 25 − 8 = 42।"
+        ]
+      }
+    },
+    "maths-sets_Q028": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "A set of 4 elements has |P(S)| = 2^4 = 16 subsets.",
+        "hi": "4 अवयवों वाले समुच्चय के घात समुच्चय में 2^4 = 16 अवयव होते हैं।"
+      },
+      "steps": {
+        "en": [
+          "A set of 4 elements has |P(S)| = 2^4 = 16 subsets."
+        ],
+        "hi": [
+          "4 अवयवों वाले समुच्चय के घात समुच्चय में 2^4 = 16 अवयव होते हैं।"
+        ]
+      }
+    },
+    "maths-sets_Q029": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "n(P ∩ M) = n(P) + n(M) − n(P ∪ M) ≥ 43 + 35 − 70 = 8.",
+        "hi": "न्यूनतम सर्वनिष्ठ = 43 + 35 − 70 = 8।"
+      },
+      "steps": {
+        "en": [
+          "n(P ∩ M) = n(P) + n(M) − n(P ∪ M) ≥ 43 + 35 − 70 = 8."
+        ],
+        "hi": [
+          "न्यूनतम सर्वनिष्ठ = 43 + 35 − 70 = 8।"
+        ]
+      }
+    },
+    "maths-sets_Q030": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Every element of B is mandatory; the remaining 7 − 3 = 4 elements can be chosen freely in 2^4 = 16 ways.",
+        "hi": "शेष 4 अवयवों को चुनने के तरीके = 2^4 = 16।"
+      },
+      "steps": {
+        "en": [
+          "Every element of B is mandatory; the remaining 7 − 3 = 4 elements can be chosen freely in 2^4 = 16 ways."
+        ],
+        "hi": [
+          "शेष 4 अवयवों को चुनने के तरीके = 2^4 = 16।"
+        ]
+      }
+    },
+    "maths-sets_Q031": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "2^m − 2^n = 4 = 2^2(2^1 − 1) ⇒ n = 2, m = 3, so m + n = 5.",
+        "hi": "2^m − 2^n = 4 हल करने पर m = 3, n = 2, अतः m + n = 5।"
+      },
+      "steps": {
+        "en": [
+          "2^m − 2^n = 4 = 2^2(2^1 − 1) ⇒ n = 2, m = 3, so m + n = 5."
+        ],
+        "hi": [
+          "2^m − 2^n = 4 हल करने पर m = 3, n = 2, अतः m + n = 5।"
+        ]
+      }
+    },
+    "maths-sets_Q032": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "By inclusion-exclusion, n(A ∪ B) = n(A) + n(B) − n(A ∩ B) = 30 + 25 − 11 = 44.",
+        "hi": "n(A ∪ B) = 30 + 25 − 11 = 44।"
+      },
+      "steps": {
+        "en": [
+          "By inclusion-exclusion, n(A ∪ B) = n(A) + n(B) − n(A ∩ B) = 30 + 25 − 11 = 44."
+        ],
+        "hi": [
+          "n(A ∪ B) = 30 + 25 − 11 = 44।"
+        ]
+      }
+    },
+    "maths-sets_Q033": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "A set of 5 elements has |P(S)| = 2^5 = 32 subsets.",
+        "hi": "5 अवयवों वाले समुच्चय के घात समुच्चय में 2^5 = 32 अवयव होते हैं।"
+      },
+      "steps": {
+        "en": [
+          "A set of 5 elements has |P(S)| = 2^5 = 32 subsets."
+        ],
+        "hi": [
+          "5 अवयवों वाले समुच्चय के घात समुच्चय में 2^5 = 32 अवयव होते हैं।"
+        ]
+      }
+    },
+    "maths-sets_Q034": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "n(P ∩ M) = n(P) + n(M) − n(P ∪ M) ≥ 46 + 35 − 80 = 1.",
+        "hi": "न्यूनतम सर्वनिष्ठ = 46 + 35 − 80 = 1।"
+      },
+      "steps": {
+        "en": [
+          "n(P ∩ M) = n(P) + n(M) − n(P ∪ M) ≥ 46 + 35 − 80 = 1."
+        ],
+        "hi": [
+          "न्यूनतम सर्वनिष्ठ = 46 + 35 − 80 = 1।"
+        ]
+      }
+    },
+    "maths-sets_Q035": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Every element of B is mandatory; the remaining 8 − 4 = 4 elements can be chosen freely in 2^4 = 16 ways.",
+        "hi": "शेष 4 अवयवों को चुनने के तरीके = 2^4 = 16।"
+      },
+      "steps": {
+        "en": [
+          "Every element of B is mandatory; the remaining 8 − 4 = 4 elements can be chosen freely in 2^4 = 16 ways."
+        ],
+        "hi": [
+          "शेष 4 अवयवों को चुनने के तरीके = 2^4 = 16।"
+        ]
+      }
+    },
+    "maths-sets_Q036": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "2^m − 2^n = 8 = 2^3(2^1 − 1) ⇒ n = 3, m = 4, so m + n = 7.",
+        "hi": "2^m − 2^n = 8 हल करने पर m = 4, n = 3, अतः m + n = 7।"
+      },
+      "steps": {
+        "en": [
+          "2^m − 2^n = 8 = 2^3(2^1 − 1) ⇒ n = 3, m = 4, so m + n = 7."
+        ],
+        "hi": [
+          "2^m − 2^n = 8 हल करने पर m = 4, n = 3, अतः m + n = 7।"
+        ]
+      }
+    },
+    "maths-sets_Q037": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "By inclusion-exclusion, n(A ∪ B) = n(A) + n(B) − n(A ∩ B) = 35 + 25 − 14 = 46.",
+        "hi": "n(A ∪ B) = 35 + 25 − 14 = 46।"
+      },
+      "steps": {
+        "en": [
+          "By inclusion-exclusion, n(A ∪ B) = n(A) + n(B) − n(A ∩ B) = 35 + 25 − 14 = 46."
+        ],
+        "hi": [
+          "n(A ∪ B) = 35 + 25 − 14 = 46।"
+        ]
+      }
+    },
+    "maths-sets_Q038": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "A set of 6 elements has |P(S)| = 2^6 = 64 subsets.",
+        "hi": "6 अवयवों वाले समुच्चय के घात समुच्चय में 2^6 = 64 अवयव होते हैं।"
+      },
+      "steps": {
+        "en": [
+          "A set of 6 elements has |P(S)| = 2^6 = 64 subsets."
+        ],
+        "hi": [
+          "6 अवयवों वाले समुच्चय के घात समुच्चय में 2^6 = 64 अवयव होते हैं।"
+        ]
+      }
+    },
+    "maths-sets_Q039": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "n(P ∩ M) = n(P) + n(M) − n(P ∪ M) ≥ 49 + 35 − 90 = 0.",
+        "hi": "न्यूनतम सर्वनिष्ठ = 49 + 35 − 90 = 0।"
+      },
+      "steps": {
+        "en": [
+          "n(P ∩ M) = n(P) + n(M) − n(P ∪ M) ≥ 49 + 35 − 90 = 0."
+        ],
+        "hi": [
+          "न्यूनतम सर्वनिष्ठ = 49 + 35 − 90 = 0।"
+        ]
+      }
+    },
+    "maths-sets_Q040": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Every element of B is mandatory; the remaining 9 − 2 = 7 elements can be chosen freely in 2^7 = 128 ways.",
+        "hi": "शेष 7 अवयवों को चुनने के तरीके = 2^7 = 128।"
+      },
+      "steps": {
+        "en": [
+          "Every element of B is mandatory; the remaining 9 − 2 = 7 elements can be chosen freely in 2^7 = 128 ways."
+        ],
+        "hi": [
+          "शेष 7 अवयवों को चुनने के तरीके = 2^7 = 128।"
+        ]
+      }
+    },
+    "maths-sets_Q041": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "2^m − 2^n = 16 = 2^4(2^1 − 1) ⇒ n = 4, m = 5, so m + n = 9.",
+        "hi": "2^m − 2^n = 16 हल करने पर m = 5, n = 4, अतः m + n = 9।"
+      },
+      "steps": {
+        "en": [
+          "2^m − 2^n = 16 = 2^4(2^1 − 1) ⇒ n = 4, m = 5, so m + n = 9."
+        ],
+        "hi": [
+          "2^m − 2^n = 16 हल करने पर m = 5, n = 4, अतः m + n = 9।"
+        ]
+      }
+    },
+    "maths-sets_Q042": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "By inclusion-exclusion, n(A ∪ B) = n(A) + n(B) − n(A ∩ B) = 40 + 25 − 5 = 60.",
+        "hi": "n(A ∪ B) = 40 + 25 − 5 = 60।"
+      },
+      "steps": {
+        "en": [
+          "By inclusion-exclusion, n(A ∪ B) = n(A) + n(B) − n(A ∩ B) = 40 + 25 − 5 = 60."
+        ],
+        "hi": [
+          "n(A ∪ B) = 40 + 25 − 5 = 60।"
+        ]
+      }
+    },
+    "maths-sets_Q043": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "A set of 7 elements has |P(S)| = 2^7 = 128 subsets.",
+        "hi": "7 अवयवों वाले समुच्चय के घात समुच्चय में 2^7 = 128 अवयव होते हैं।"
+      },
+      "steps": {
+        "en": [
+          "A set of 7 elements has |P(S)| = 2^7 = 128 subsets."
+        ],
+        "hi": [
+          "7 अवयवों वाले समुच्चय के घात समुच्चय में 2^7 = 128 अवयव होते हैं।"
+        ]
+      }
+    },
+    "maths-sets_Q044": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "n(P ∩ M) = n(P) + n(M) − n(P ∪ M) ≥ 52 + 35 − 60 = 27.",
+        "hi": "न्यूनतम सर्वनिष्ठ = 52 + 35 − 60 = 27।"
+      },
+      "steps": {
+        "en": [
+          "n(P ∩ M) = n(P) + n(M) − n(P ∪ M) ≥ 52 + 35 − 60 = 27."
+        ],
+        "hi": [
+          "न्यूनतम सर्वनिष्ठ = 52 + 35 − 60 = 27।"
+        ]
+      }
+    },
+    "maths-sets_Q045": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Every element of B is mandatory; the remaining 10 − 3 = 7 elements can be chosen freely in 2^7 = 128 ways.",
+        "hi": "शेष 7 अवयवों को चुनने के तरीके = 2^7 = 128।"
+      },
+      "steps": {
+        "en": [
+          "Every element of B is mandatory; the remaining 10 − 3 = 7 elements can be chosen freely in 2^7 = 128 ways."
+        ],
+        "hi": [
+          "शेष 7 अवयवों को चुनने के तरीके = 2^7 = 128।"
+        ]
+      }
+    },
+    "maths-sets_Q046": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "2^m − 2^n = 6 = 2^1(2^2 − 1) ⇒ n = 1, m = 3, so m + n = 4.",
+        "hi": "2^m − 2^n = 6 हल करने पर m = 3, n = 1, अतः m + n = 4।"
+      },
+      "steps": {
+        "en": [
+          "2^m − 2^n = 6 = 2^1(2^2 − 1) ⇒ n = 1, m = 3, so m + n = 4."
+        ],
+        "hi": [
+          "2^m − 2^n = 6 हल करने पर m = 3, n = 1, अतः m + n = 4।"
+        ]
+      }
+    },
+    "maths-sets_Q047": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "By inclusion-exclusion, n(A ∪ B) = n(A) + n(B) − n(A ∩ B) = 45 + 25 − 8 = 62.",
+        "hi": "n(A ∪ B) = 45 + 25 − 8 = 62।"
+      },
+      "steps": {
+        "en": [
+          "By inclusion-exclusion, n(A ∪ B) = n(A) + n(B) − n(A ∩ B) = 45 + 25 − 8 = 62."
+        ],
+        "hi": [
+          "n(A ∪ B) = 45 + 25 − 8 = 62।"
+        ]
+      }
+    },
+    "maths-sets_Q048": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "A set of 8 elements has |P(S)| = 2^8 = 256 subsets.",
+        "hi": "8 अवयवों वाले समुच्चय के घात समुच्चय में 2^8 = 256 अवयव होते हैं।"
+      },
+      "steps": {
+        "en": [
+          "A set of 8 elements has |P(S)| = 2^8 = 256 subsets."
+        ],
+        "hi": [
+          "8 अवयवों वाले समुच्चय के घात समुच्चय में 2^8 = 256 अवयव होते हैं।"
+        ]
+      }
+    },
+    "maths-sets_Q049": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "n(P ∩ M) = n(P) + n(M) − n(P ∪ M) ≥ 40 + 39 − 70 = 9.",
+        "hi": "न्यूनतम सर्वनिष्ठ = 40 + 39 − 70 = 9।"
+      },
+      "steps": {
+        "en": [
+          "n(P ∩ M) = n(P) + n(M) − n(P ∪ M) ≥ 40 + 39 − 70 = 9."
+        ],
+        "hi": [
+          "न्यूनतम सर्वनिष्ठ = 40 + 39 − 70 = 9।"
+        ]
+      }
+    },
+    "maths-sets_Q050": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Every element of B is mandatory; the remaining 6 − 4 = 2 elements can be chosen freely in 2^2 = 4 ways.",
+        "hi": "शेष 2 अवयवों को चुनने के तरीके = 2^2 = 4।"
+      },
+      "steps": {
+        "en": [
+          "Every element of B is mandatory; the remaining 6 − 4 = 2 elements can be chosen freely in 2^2 = 4 ways."
+        ],
+        "hi": [
+          "शेष 2 अवयवों को चुनने के तरीके = 2^2 = 4।"
+        ]
+      }
+    },
+    "maths-sets_Q051": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "2^m − 2^n = 12 = 2^2(2^2 − 1) ⇒ n = 2, m = 4, so m + n = 6.",
+        "hi": "2^m − 2^n = 12 हल करने पर m = 4, n = 2, अतः m + n = 6।"
+      },
+      "steps": {
+        "en": [
+          "2^m − 2^n = 12 = 2^2(2^2 − 1) ⇒ n = 2, m = 4, so m + n = 6."
+        ],
+        "hi": [
+          "2^m − 2^n = 12 हल करने पर m = 4, n = 2, अतः m + n = 6।"
+        ]
+      }
+    },
+    "maths-sets_Q052": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "By inclusion-exclusion, n(A ∪ B) = n(A) + n(B) − n(A ∩ B) = 20 + 30 − 11 = 39.",
+        "hi": "n(A ∪ B) = 20 + 30 − 11 = 39।"
+      },
+      "steps": {
+        "en": [
+          "By inclusion-exclusion, n(A ∪ B) = n(A) + n(B) − n(A ∩ B) = 20 + 30 − 11 = 39."
+        ],
+        "hi": [
+          "n(A ∪ B) = 20 + 30 − 11 = 39।"
+        ]
+      }
+    },
+    "maths-sets_Q053": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "A set of 3 elements has |P(S)| = 2^3 = 8 subsets.",
+        "hi": "3 अवयवों वाले समुच्चय के घात समुच्चय में 2^3 = 8 अवयव होते हैं।"
+      },
+      "steps": {
+        "en": [
+          "A set of 3 elements has |P(S)| = 2^3 = 8 subsets."
+        ],
+        "hi": [
+          "3 अवयवों वाले समुच्चय के घात समुच्चय में 2^3 = 8 अवयव होते हैं।"
+        ]
+      }
+    },
+    "maths-sets_Q054": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "n(P ∩ M) = n(P) + n(M) − n(P ∪ M) ≥ 43 + 39 − 80 = 2.",
+        "hi": "न्यूनतम सर्वनिष्ठ = 43 + 39 − 80 = 2।"
+      },
+      "steps": {
+        "en": [
+          "n(P ∩ M) = n(P) + n(M) − n(P ∪ M) ≥ 43 + 39 − 80 = 2."
+        ],
+        "hi": [
+          "न्यूनतम सर्वनिष्ठ = 43 + 39 − 80 = 2।"
+        ]
+      }
+    },
+    "maths-sets_Q055": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Every element of B is mandatory; the remaining 7 − 2 = 5 elements can be chosen freely in 2^5 = 32 ways.",
+        "hi": "शेष 5 अवयवों को चुनने के तरीके = 2^5 = 32।"
+      },
+      "steps": {
+        "en": [
+          "Every element of B is mandatory; the remaining 7 − 2 = 5 elements can be chosen freely in 2^5 = 32 ways."
+        ],
+        "hi": [
+          "शेष 5 अवयवों को चुनने के तरीके = 2^5 = 32।"
+        ]
+      }
+    },
+    "maths-sets_Q056": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "2^m − 2^n = 24 = 2^3(2^2 − 1) ⇒ n = 3, m = 5, so m + n = 8.",
+        "hi": "2^m − 2^n = 24 हल करने पर m = 5, n = 3, अतः m + n = 8।"
+      },
+      "steps": {
+        "en": [
+          "2^m − 2^n = 24 = 2^3(2^2 − 1) ⇒ n = 3, m = 5, so m + n = 8."
+        ],
+        "hi": [
+          "2^m − 2^n = 24 हल करने पर m = 5, n = 3, अतः m + n = 8।"
+        ]
+      }
+    },
+    "maths-sets_Q057": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "By inclusion-exclusion, n(A ∪ B) = n(A) + n(B) − n(A ∩ B) = 25 + 30 − 14 = 41.",
+        "hi": "n(A ∪ B) = 25 + 30 − 14 = 41।"
+      },
+      "steps": {
+        "en": [
+          "By inclusion-exclusion, n(A ∪ B) = n(A) + n(B) − n(A ∩ B) = 25 + 30 − 14 = 41."
+        ],
+        "hi": [
+          "n(A ∪ B) = 25 + 30 − 14 = 41।"
+        ]
+      }
+    },
+    "maths-sets_Q058": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "A set of 4 elements has |P(S)| = 2^4 = 16 subsets.",
+        "hi": "4 अवयवों वाले समुच्चय के घात समुच्चय में 2^4 = 16 अवयव होते हैं।"
+      },
+      "steps": {
+        "en": [
+          "A set of 4 elements has |P(S)| = 2^4 = 16 subsets."
+        ],
+        "hi": [
+          "4 अवयवों वाले समुच्चय के घात समुच्चय में 2^4 = 16 अवयव होते हैं।"
+        ]
+      }
+    },
+    "maths-sets_Q059": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "n(P ∩ M) = n(P) + n(M) − n(P ∪ M) ≥ 46 + 39 − 90 = 0.",
+        "hi": "न्यूनतम सर्वनिष्ठ = 46 + 39 − 90 = 0।"
+      },
+      "steps": {
+        "en": [
+          "n(P ∩ M) = n(P) + n(M) − n(P ∪ M) ≥ 46 + 39 − 90 = 0."
+        ],
+        "hi": [
+          "न्यूनतम सर्वनिष्ठ = 46 + 39 − 90 = 0।"
+        ]
+      }
+    },
+    "maths-sets_Q060": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Every element of B is mandatory; the remaining 8 − 3 = 5 elements can be chosen freely in 2^5 = 32 ways.",
+        "hi": "शेष 5 अवयवों को चुनने के तरीके = 2^5 = 32।"
+      },
+      "steps": {
+        "en": [
+          "Every element of B is mandatory; the remaining 8 − 3 = 5 elements can be chosen freely in 2^5 = 32 ways."
+        ],
+        "hi": [
+          "शेष 5 अवयवों को चुनने के तरीके = 2^5 = 32।"
+        ]
+      }
+    },
+    "maths-sets_Q061": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "2^m − 2^n = 48 = 2^4(2^2 − 1) ⇒ n = 4, m = 6, so m + n = 10.",
+        "hi": "2^m − 2^n = 48 हल करने पर m = 6, n = 4, अतः m + n = 10।"
+      },
+      "steps": {
+        "en": [
+          "2^m − 2^n = 48 = 2^4(2^2 − 1) ⇒ n = 4, m = 6, so m + n = 10."
+        ],
+        "hi": [
+          "2^m − 2^n = 48 हल करने पर m = 6, n = 4, अतः m + n = 10।"
+        ]
+      }
+    },
+    "maths-sets_Q062": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "By inclusion-exclusion, n(A ∪ B) = n(A) + n(B) − n(A ∩ B) = 30 + 30 − 5 = 55.",
+        "hi": "n(A ∪ B) = 30 + 30 − 5 = 55।"
+      },
+      "steps": {
+        "en": [
+          "By inclusion-exclusion, n(A ∪ B) = n(A) + n(B) − n(A ∩ B) = 30 + 30 − 5 = 55."
+        ],
+        "hi": [
+          "n(A ∪ B) = 30 + 30 − 5 = 55।"
+        ]
+      }
+    },
+    "maths-sets_Q063": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "A set of 5 elements has |P(S)| = 2^5 = 32 subsets.",
+        "hi": "5 अवयवों वाले समुच्चय के घात समुच्चय में 2^5 = 32 अवयव होते हैं।"
+      },
+      "steps": {
+        "en": [
+          "A set of 5 elements has |P(S)| = 2^5 = 32 subsets."
+        ],
+        "hi": [
+          "5 अवयवों वाले समुच्चय के घात समुच्चय में 2^5 = 32 अवयव होते हैं।"
+        ]
+      }
+    },
+    "maths-sets_Q064": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "n(P ∩ M) = n(P) + n(M) − n(P ∪ M) ≥ 49 + 39 − 60 = 28.",
+        "hi": "न्यूनतम सर्वनिष्ठ = 49 + 39 − 60 = 28।"
+      },
+      "steps": {
+        "en": [
+          "n(P ∩ M) = n(P) + n(M) − n(P ∪ M) ≥ 49 + 39 − 60 = 28."
+        ],
+        "hi": [
+          "न्यूनतम सर्वनिष्ठ = 49 + 39 − 60 = 28।"
+        ]
+      }
+    },
+    "maths-sets_Q065": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Every element of B is mandatory; the remaining 9 − 4 = 5 elements can be chosen freely in 2^5 = 32 ways.",
+        "hi": "शेष 5 अवयवों को चुनने के तरीके = 2^5 = 32।"
+      },
+      "steps": {
+        "en": [
+          "Every element of B is mandatory; the remaining 9 − 4 = 5 elements can be chosen freely in 2^5 = 32 ways."
+        ],
+        "hi": [
+          "शेष 5 अवयवों को चुनने के तरीके = 2^5 = 32।"
+        ]
+      }
+    },
+    "maths-sets_Q066": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "2^m − 2^n = 14 = 2^1(2^3 − 1) ⇒ n = 1, m = 4, so m + n = 5.",
+        "hi": "2^m − 2^n = 14 हल करने पर m = 4, n = 1, अतः m + n = 5।"
+      },
+      "steps": {
+        "en": [
+          "2^m − 2^n = 14 = 2^1(2^3 − 1) ⇒ n = 1, m = 4, so m + n = 5."
+        ],
+        "hi": [
+          "2^m − 2^n = 14 हल करने पर m = 4, n = 1, अतः m + n = 5।"
+        ]
+      }
+    },
+    "maths-sets_Q067": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "By inclusion-exclusion, n(A ∪ B) = n(A) + n(B) − n(A ∩ B) = 35 + 30 − 8 = 57.",
+        "hi": "n(A ∪ B) = 35 + 30 − 8 = 57।"
+      },
+      "steps": {
+        "en": [
+          "By inclusion-exclusion, n(A ∪ B) = n(A) + n(B) − n(A ∩ B) = 35 + 30 − 8 = 57."
+        ],
+        "hi": [
+          "n(A ∪ B) = 35 + 30 − 8 = 57।"
+        ]
+      }
+    },
+    "maths-sets_Q068": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "A set of 6 elements has |P(S)| = 2^6 = 64 subsets.",
+        "hi": "6 अवयवों वाले समुच्चय के घात समुच्चय में 2^6 = 64 अवयव होते हैं।"
+      },
+      "steps": {
+        "en": [
+          "A set of 6 elements has |P(S)| = 2^6 = 64 subsets."
+        ],
+        "hi": [
+          "6 अवयवों वाले समुच्चय के घात समुच्चय में 2^6 = 64 अवयव होते हैं।"
+        ]
+      }
+    },
+    "maths-sets_Q069": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "n(P ∩ M) = n(P) + n(M) − n(P ∪ M) ≥ 52 + 39 − 70 = 21.",
+        "hi": "न्यूनतम सर्वनिष्ठ = 52 + 39 − 70 = 21।"
+      },
+      "steps": {
+        "en": [
+          "n(P ∩ M) = n(P) + n(M) − n(P ∪ M) ≥ 52 + 39 − 70 = 21."
+        ],
+        "hi": [
+          "न्यूनतम सर्वनिष्ठ = 52 + 39 − 70 = 21।"
+        ]
+      }
+    },
+    "maths-sets_Q070": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Every element of B is mandatory; the remaining 10 − 2 = 8 elements can be chosen freely in 2^8 = 256 ways.",
+        "hi": "शेष 8 अवयवों को चुनने के तरीके = 2^8 = 256।"
+      },
+      "steps": {
+        "en": [
+          "Every element of B is mandatory; the remaining 10 − 2 = 8 elements can be chosen freely in 2^8 = 256 ways."
+        ],
+        "hi": [
+          "शेष 8 अवयवों को चुनने के तरीके = 2^8 = 256।"
+        ]
+      }
+    },
+    "maths-sets_Q071": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "2^m − 2^n = 28 = 2^2(2^3 − 1) ⇒ n = 2, m = 5, so m + n = 7.",
+        "hi": "2^m − 2^n = 28 हल करने पर m = 5, n = 2, अतः m + n = 7।"
+      },
+      "steps": {
+        "en": [
+          "2^m − 2^n = 28 = 2^2(2^3 − 1) ⇒ n = 2, m = 5, so m + n = 7."
+        ],
+        "hi": [
+          "2^m − 2^n = 28 हल करने पर m = 5, n = 2, अतः m + n = 7।"
+        ]
+      }
+    },
+    "maths-sets_Q072": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "By inclusion-exclusion, n(A ∪ B) = n(A) + n(B) − n(A ∩ B) = 40 + 30 − 11 = 59.",
+        "hi": "n(A ∪ B) = 40 + 30 − 11 = 59।"
+      },
+      "steps": {
+        "en": [
+          "By inclusion-exclusion, n(A ∪ B) = n(A) + n(B) − n(A ∩ B) = 40 + 30 − 11 = 59."
+        ],
+        "hi": [
+          "n(A ∪ B) = 40 + 30 − 11 = 59।"
+        ]
+      }
+    },
+    "maths-sets_Q073": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "A set of 7 elements has |P(S)| = 2^7 = 128 subsets.",
+        "hi": "7 अवयवों वाले समुच्चय के घात समुच्चय में 2^7 = 128 अवयव होते हैं।"
+      },
+      "steps": {
+        "en": [
+          "A set of 7 elements has |P(S)| = 2^7 = 128 subsets."
+        ],
+        "hi": [
+          "7 अवयवों वाले समुच्चय के घात समुच्चय में 2^7 = 128 अवयव होते हैं।"
+        ]
+      }
+    },
+    "maths-sets_Q074": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "n(P ∩ M) = n(P) + n(M) − n(P ∪ M) ≥ 40 + 43 − 80 = 3.",
+        "hi": "न्यूनतम सर्वनिष्ठ = 40 + 43 − 80 = 3।"
+      },
+      "steps": {
+        "en": [
+          "n(P ∩ M) = n(P) + n(M) − n(P ∪ M) ≥ 40 + 43 − 80 = 3."
+        ],
+        "hi": [
+          "न्यूनतम सर्वनिष्ठ = 40 + 43 − 80 = 3।"
+        ]
+      }
+    },
+    "maths-sets_Q075": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Every element of B is mandatory; the remaining 6 − 3 = 3 elements can be chosen freely in 2^3 = 8 ways.",
+        "hi": "शेष 3 अवयवों को चुनने के तरीके = 2^3 = 8।"
+      },
+      "steps": {
+        "en": [
+          "Every element of B is mandatory; the remaining 6 − 3 = 3 elements can be chosen freely in 2^3 = 8 ways."
+        ],
+        "hi": [
+          "शेष 3 अवयवों को चुनने के तरीके = 2^3 = 8।"
+        ]
+      }
+    },
+    "maths-sets_Q076": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "2^m − 2^n = 28 = 2^2(2^3 − 1) ⇒ n = 2, m = 5, so m + n = 7.",
+        "hi": "2^m − 2^n = 28 ⇒ m = 5, n = 2 ⇒ m + n = 7।"
+      },
+      "steps": {
+        "en": [
+          "Factor 2^n(2^(m−n) − 1) = 28.",
+          "m = 5, n = 2 ⇒ m + n = 7."
+        ],
+        "hi": [
+          "2^n(2^(m−n) − 1) = 28 का गुणनखंड करें।",
+          "m + n = 7।"
+        ]
+      }
+    },
+    "maths-sets_Q077": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "By 3-set inclusion-exclusion: 120/2 + 120/3 + 120/5 − 120/6 − 120/10 − 120/15 + 120/30 = 88.",
+        "hi": "तीन-समुच्चय समावेशन-अपवर्जन से संख्या = 88।"
+      },
+      "steps": {
+        "en": [
+          "Apply |A∪B∪C| = ∑|A| − ∑|A∩B| + |A∩B∩C|.",
+          "Count = 88."
+        ],
+        "hi": [
+          "समावेशन-अपवर्जन सिद्धांत लागू करें।",
+          "उत्तर = 88।"
+        ]
+      }
+    },
+    "maths-sets_Q078": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "By inclusion-exclusion, n(A ∪ B) = n(A) + n(B) − n(A ∩ B) = 45 + 40 − 8 = 77.",
+        "hi": "n(A ∪ B) = 45 + 40 − 8 = 77।"
+      },
+      "steps": {
+        "en": [
+          "By inclusion-exclusion, n(A ∪ B) = n(A) + n(B) − n(A ∩ B) = 45 + 40 − 8 = 77."
+        ],
+        "hi": [
+          "n(A ∪ B) = 45 + 40 − 8 = 77।"
+        ]
+      }
+    },
+    "maths-sets_Q079": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "n(P ∩ M) = n(P) + n(M) − n(P ∪ M) ≥ 49 + 43 − 70 = 22.",
+        "hi": "न्यूनतम सर्वनिष्ठ = 49 + 43 − 70 = 22।"
+      },
+      "steps": {
+        "en": [
+          "n(P ∩ M) = n(P) + n(M) − n(P ∪ M) ≥ 49 + 43 − 70 = 22."
+        ],
+        "hi": [
+          "न्यूनतम सर्वनिष्ठ = 49 + 43 − 70 = 22।"
+        ]
+      }
+    },
+    "maths-sets_Q080": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "A set of 8 elements has |P(S)| = 2^8 = 256 subsets.",
+        "hi": "8 अवयवों वाले समुच्चय के घात समुच्चय में 2^8 = 256 अवयव होते हैं।"
+      },
+      "steps": {
+        "en": [
+          "A set of 8 elements has |P(S)| = 2^8 = 256 subsets."
+        ],
+        "hi": [
+          "8 अवयवों वाले समुच्चय के घात समुच्चय में 2^8 = 256 अवयव होते हैं।"
+        ]
+      }
+    },
+    "maths-sets_Q081": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Every element of B is mandatory; the remaining 9 − 4 = 5 elements can be chosen freely in 2^5 = 32 ways.",
+        "hi": "शेष 5 अवयवों को चुनने के तरीके = 2^5 = 32।"
+      },
+      "steps": {
+        "en": [
+          "Every element of B is mandatory; the remaining 9 − 4 = 5 elements can be chosen freely in 2^5 = 32 ways."
+        ],
+        "hi": [
+          "शेष 5 अवयवों को चुनने के तरीके = 2^5 = 32।"
+        ]
+      }
+    },
+    "maths-sets_Q082": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "2^m − 2^n = 56 = 2^3(2^3 − 1) ⇒ n = 3, m = 6, so m + n = 9.",
+        "hi": "2^m − 2^n = 56 हल करने पर m = 6, n = 3, अतः m + n = 9।"
+      },
+      "steps": {
+        "en": [
+          "2^m − 2^n = 56 = 2^3(2^3 − 1) ⇒ n = 3, m = 6, so m + n = 9."
+        ],
+        "hi": [
+          "2^m − 2^n = 56 हल करने पर m = 6, n = 3, अतः m + n = 9।"
+        ]
+      }
+    },
+    "maths-sets_Q083": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "By inclusion-exclusion, n(A ∪ B) = n(A) + n(B) − n(A ∩ B) = 45 + 30 − 14 = 61.",
+        "hi": "n(A ∪ B) = 45 + 30 − 14 = 61।"
+      },
+      "steps": {
+        "en": [
+          "By inclusion-exclusion, n(A ∪ B) = n(A) + n(B) − n(A ∩ B) = 45 + 30 − 14 = 61."
+        ],
+        "hi": [
+          "n(A ∪ B) = 45 + 30 − 14 = 61।"
+        ]
+      }
+    },
+    "maths-sets_Q084": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "A set of 8 elements has |P(S)| = 2^8 = 256 subsets.",
+        "hi": "8 अवयवों वाले समुच्चय के घात समुच्चय में 2^8 = 256 अवयव होते हैं।"
+      },
+      "steps": {
+        "en": [
+          "A set of 8 elements has |P(S)| = 2^8 = 256 subsets."
+        ],
+        "hi": [
+          "8 अवयवों वाले समुच्चय के घात समुच्चय में 2^8 = 256 अवयव होते हैं।"
+        ]
+      }
+    },
+    "maths-sets_Q085": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "n(P ∩ M) = n(P) + n(M) − n(P ∪ M) ≥ 43 + 43 − 90 = 0.",
+        "hi": "न्यूनतम सर्वनिष्ठ = 43 + 43 − 90 = 0।"
+      },
+      "steps": {
+        "en": [
+          "n(P ∩ M) = n(P) + n(M) − n(P ∪ M) ≥ 43 + 43 − 90 = 0."
+        ],
+        "hi": [
+          "न्यूनतम सर्वनिष्ठ = 43 + 43 − 90 = 0।"
+        ]
+      }
+    },
+    "maths-sets_Q086": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Every element of B is mandatory; the remaining 7 − 4 = 3 elements can be chosen freely in 2^3 = 8 ways.",
+        "hi": "शेष 3 अवयवों को चुनने के तरीके = 2^3 = 8।"
+      },
+      "steps": {
+        "en": [
+          "Every element of B is mandatory; the remaining 7 − 4 = 3 elements can be chosen freely in 2^3 = 8 ways."
+        ],
+        "hi": [
+          "शेष 3 अवयवों को चुनने के तरीके = 2^3 = 8।"
+        ]
+      }
+    },
+    "maths-sets_Q087": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "2^m − 2^n = 112 = 2^4(2^3 − 1) ⇒ n = 4, m = 7, so m + n = 11.",
+        "hi": "2^m − 2^n = 112 हल करने पर m = 7, n = 4, अतः m + n = 11।"
+      },
+      "steps": {
+        "en": [
+          "2^m − 2^n = 112 = 2^4(2^3 − 1) ⇒ n = 4, m = 7, so m + n = 11."
+        ],
+        "hi": [
+          "2^m − 2^n = 112 हल करने पर m = 7, n = 4, अतः m + n = 11।"
+        ]
+      }
+    },
+    "maths-sets_Q088": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "By inclusion-exclusion, n(A ∪ B) = n(A) + n(B) − n(A ∩ B) = 20 + 35 − 5 = 50.",
+        "hi": "n(A ∪ B) = 20 + 35 − 5 = 50।"
+      },
+      "steps": {
+        "en": [
+          "By inclusion-exclusion, n(A ∪ B) = n(A) + n(B) − n(A ∩ B) = 20 + 35 − 5 = 50."
+        ],
+        "hi": [
+          "n(A ∪ B) = 20 + 35 − 5 = 50।"
+        ]
+      }
+    },
+    "maths-sets_Q089": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "A set of 3 elements has |P(S)| = 2^3 = 8 subsets.",
+        "hi": "3 अवयवों वाले समुच्चय के घात समुच्चय में 2^3 = 8 अवयव होते हैं।"
+      },
+      "steps": {
+        "en": [
+          "A set of 3 elements has |P(S)| = 2^3 = 8 subsets."
+        ],
+        "hi": [
+          "3 अवयवों वाले समुच्चय के घात समुच्चय में 2^3 = 8 अवयव होते हैं।"
+        ]
+      }
+    },
+    "maths-sets_Q090": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "n(P ∩ M) = n(P) + n(M) − n(P ∪ M) ≥ 46 + 43 − 60 = 29.",
+        "hi": "न्यूनतम सर्वनिष्ठ = 46 + 43 − 60 = 29।"
+      },
+      "steps": {
+        "en": [
+          "n(P ∩ M) = n(P) + n(M) − n(P ∪ M) ≥ 46 + 43 − 60 = 29."
+        ],
+        "hi": [
+          "न्यूनतम सर्वनिष्ठ = 46 + 43 − 60 = 29।"
+        ]
+      }
+    },
+    "maths-sets_Q091": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Every element of B is mandatory; the remaining 8 − 2 = 6 elements can be chosen freely in 2^6 = 64 ways.",
+        "hi": "शेष 6 अवयवों को चुनने के तरीके = 2^6 = 64।"
+      },
+      "steps": {
+        "en": [
+          "Every element of B is mandatory; the remaining 8 − 2 = 6 elements can be chosen freely in 2^6 = 64 ways."
+        ],
+        "hi": [
+          "शेष 6 अवयवों को चुनने के तरीके = 2^6 = 64।"
+        ]
+      }
+    },
+    "maths-sets_Q092": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "2^m − 2^n = 30 = 2^1(2^4 − 1) ⇒ n = 1, m = 5, so m + n = 6.",
+        "hi": "2^m − 2^n = 30 हल करने पर m = 5, n = 1, अतः m + n = 6।"
+      },
+      "steps": {
+        "en": [
+          "2^m − 2^n = 30 = 2^1(2^4 − 1) ⇒ n = 1, m = 5, so m + n = 6."
+        ],
+        "hi": [
+          "2^m − 2^n = 30 हल करने पर m = 5, n = 1, अतः m + n = 6।"
+        ]
+      }
+    },
+    "maths-sets_Q093": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "By inclusion-exclusion, n(A ∪ B) = n(A) + n(B) − n(A ∩ B) = 25 + 35 − 8 = 52.",
+        "hi": "n(A ∪ B) = 25 + 35 − 8 = 52।"
+      },
+      "steps": {
+        "en": [
+          "By inclusion-exclusion, n(A ∪ B) = n(A) + n(B) − n(A ∩ B) = 25 + 35 − 8 = 52."
+        ],
+        "hi": [
+          "n(A ∪ B) = 25 + 35 − 8 = 52।"
+        ]
+      }
+    },
+    "maths-sets_Q094": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "A set of 4 elements has |P(S)| = 2^4 = 16 subsets.",
+        "hi": "4 अवयवों वाले समुच्चय के घात समुच्चय में 2^4 = 16 अवयव होते हैं।"
+      },
+      "steps": {
+        "en": [
+          "A set of 4 elements has |P(S)| = 2^4 = 16 subsets."
+        ],
+        "hi": [
+          "4 अवयवों वाले समुच्चय के घात समुच्चय में 2^4 = 16 अवयव होते हैं।"
+        ]
+      }
+    },
+    "maths-sets_Q095": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "n(P ∩ M) = n(P) + n(M) − n(P ∪ M) ≥ 49 + 43 − 70 = 22.",
+        "hi": "न्यूनतम सर्वनिष्ठ = 49 + 43 − 70 = 22।"
+      },
+      "steps": {
+        "en": [
+          "n(P ∩ M) = n(P) + n(M) − n(P ∪ M) ≥ 49 + 43 − 70 = 22."
+        ],
+        "hi": [
+          "न्यूनतम सर्वनिष्ठ = 49 + 43 − 70 = 22।"
+        ]
+      }
+    },
+    "maths-sets_Q096": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Every element of B is mandatory; the remaining 9 − 3 = 6 elements can be chosen freely in 2^6 = 64 ways.",
+        "hi": "शेष 6 अवयवों को चुनने के तरीके = 2^6 = 64।"
+      },
+      "steps": {
+        "en": [
+          "Every element of B is mandatory; the remaining 9 − 3 = 6 elements can be chosen freely in 2^6 = 64 ways."
+        ],
+        "hi": [
+          "शेष 6 अवयवों को चुनने के तरीके = 2^6 = 64।"
+        ]
+      }
+    },
+    "maths-sets_Q097": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "2^m − 2^n = 60 = 2^2(2^4 − 1) ⇒ n = 2, m = 6, so m + n = 8.",
+        "hi": "2^m − 2^n = 60 हल करने पर m = 6, n = 2, अतः m + n = 8।"
+      },
+      "steps": {
+        "en": [
+          "2^m − 2^n = 60 = 2^2(2^4 − 1) ⇒ n = 2, m = 6, so m + n = 8."
+        ],
+        "hi": [
+          "2^m − 2^n = 60 हल करने पर m = 6, n = 2, अतः m + n = 8।"
+        ]
+      }
+    },
+    "maths-sets_Q098": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "By inclusion-exclusion, n(A ∪ B) = n(A) + n(B) − n(A ∩ B) = 30 + 35 − 11 = 54.",
+        "hi": "n(A ∪ B) = 30 + 35 − 11 = 54।"
+      },
+      "steps": {
+        "en": [
+          "By inclusion-exclusion, n(A ∪ B) = n(A) + n(B) − n(A ∩ B) = 30 + 35 − 11 = 54."
+        ],
+        "hi": [
+          "n(A ∪ B) = 30 + 35 − 11 = 54।"
+        ]
+      }
+    },
+    "maths-sets_Q099": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "A set of 5 elements has |P(S)| = 2^5 = 32 subsets.",
+        "hi": "5 अवयवों वाले समुच्चय के घात समुच्चय में 2^5 = 32 अवयव होते हैं।"
+      },
+      "steps": {
+        "en": [
+          "A set of 5 elements has |P(S)| = 2^5 = 32 subsets."
+        ],
+        "hi": [
+          "5 अवयवों वाले समुच्चय के घात समुच्चय में 2^5 = 32 अवयव होते हैं।"
+        ]
+      }
+    },
+    "maths-sets_Q100": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "n(P ∩ M) = n(P) + n(M) − n(P ∪ M) ≥ 52 + 43 − 80 = 15.",
+        "hi": "न्यूनतम सर्वनिष्ठ = 52 + 43 − 80 = 15।"
+      },
+      "steps": {
+        "en": [
+          "n(P ∩ M) = n(P) + n(M) − n(P ∪ M) ≥ 52 + 43 − 80 = 15."
+        ],
+        "hi": [
+          "न्यूनतम सर्वनिष्ठ = 52 + 43 − 80 = 15।"
+        ]
+      }
+    },
+    "maths-sets_Q101": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Every element of B is mandatory; the remaining 10 − 4 = 6 elements can be chosen freely in 2^6 = 64 ways.",
+        "hi": "शेष 6 अवयवों को चुनने के तरीके = 2^6 = 64।"
+      },
+      "steps": {
+        "en": [
+          "Every element of B is mandatory; the remaining 10 − 4 = 6 elements can be chosen freely in 2^6 = 64 ways."
+        ],
+        "hi": [
+          "शेष 6 अवयवों को चुनने के तरीके = 2^6 = 64।"
+        ]
+      }
+    },
+    "maths-sets_Q102": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "2^m − 2^n = 120 = 2^3(2^4 − 1) ⇒ n = 3, m = 7, so m + n = 10.",
+        "hi": "2^m − 2^n = 120 हल करने पर m = 7, n = 3, अतः m + n = 10।"
+      },
+      "steps": {
+        "en": [
+          "2^m − 2^n = 120 = 2^3(2^4 − 1) ⇒ n = 3, m = 7, so m + n = 10."
+        ],
+        "hi": [
+          "2^m − 2^n = 120 हल करने पर m = 7, n = 3, अतः m + n = 10।"
+        ]
+      }
+    },
+    "maths-sets_Q103": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "By inclusion-exclusion, n(A ∪ B) = n(A) + n(B) − n(A ∩ B) = 35 + 35 − 14 = 56.",
+        "hi": "n(A ∪ B) = 35 + 35 − 14 = 56।"
+      },
+      "steps": {
+        "en": [
+          "By inclusion-exclusion, n(A ∪ B) = n(A) + n(B) − n(A ∩ B) = 35 + 35 − 14 = 56."
+        ],
+        "hi": [
+          "n(A ∪ B) = 35 + 35 − 14 = 56।"
+        ]
+      }
+    },
+    "maths-sets_Q104": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "A set of 6 elements has |P(S)| = 2^6 = 64 subsets.",
+        "hi": "6 अवयवों वाले समुच्चय के घात समुच्चय में 2^6 = 64 अवयव होते हैं।"
+      },
+      "steps": {
+        "en": [
+          "A set of 6 elements has |P(S)| = 2^6 = 64 subsets."
+        ],
+        "hi": [
+          "6 अवयवों वाले समुच्चय के घात समुच्चय में 2^6 = 64 अवयव होते हैं।"
+        ]
+      }
+    },
+    "maths-sets_Q105": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "n(P ∩ M) = n(P) + n(M) − n(P ∪ M) ≥ 40 + 47 − 90 = 0.",
+        "hi": "न्यूनतम सर्वनिष्ठ = 40 + 47 − 90 = 0।"
+      },
+      "steps": {
+        "en": [
+          "n(P ∩ M) = n(P) + n(M) − n(P ∪ M) ≥ 40 + 47 − 90 = 0."
+        ],
+        "hi": [
+          "न्यूनतम सर्वनिष्ठ = 40 + 47 − 90 = 0।"
+        ]
+      }
+    },
+    "maths-sets_Q106": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Every element of B is mandatory; the remaining 6 − 2 = 4 elements can be chosen freely in 2^4 = 16 ways.",
+        "hi": "शेष 4 अवयवों को चुनने के तरीके = 2^4 = 16।"
+      },
+      "steps": {
+        "en": [
+          "Every element of B is mandatory; the remaining 6 − 2 = 4 elements can be chosen freely in 2^4 = 16 ways."
+        ],
+        "hi": [
+          "शेष 4 अवयवों को चुनने के तरीके = 2^4 = 16।"
+        ]
+      }
+    },
+    "maths-sets_Q107": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "2^m − 2^n = 240 = 2^4(2^4 − 1) ⇒ n = 4, m = 8, so m + n = 12.",
+        "hi": "2^m − 2^n = 240 हल करने पर m = 8, n = 4, अतः m + n = 12।"
+      },
+      "steps": {
+        "en": [
+          "2^m − 2^n = 240 = 2^4(2^4 − 1) ⇒ n = 4, m = 8, so m + n = 12."
+        ],
+        "hi": [
+          "2^m − 2^n = 240 हल करने पर m = 8, n = 4, अतः m + n = 12।"
+        ]
+      }
+    },
+    "maths-sets_Q108": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "By inclusion-exclusion, n(A ∪ B) = n(A) + n(B) − n(A ∩ B) = 40 + 35 − 5 = 70.",
+        "hi": "n(A ∪ B) = 40 + 35 − 5 = 70।"
+      },
+      "steps": {
+        "en": [
+          "By inclusion-exclusion, n(A ∪ B) = n(A) + n(B) − n(A ∩ B) = 40 + 35 − 5 = 70."
+        ],
+        "hi": [
+          "n(A ∪ B) = 40 + 35 − 5 = 70।"
+        ]
+      }
+    },
+    "maths-sets_Q109": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "A set of 7 elements has |P(S)| = 2^7 = 128 subsets.",
+        "hi": "7 अवयवों वाले समुच्चय के घात समुच्चय में 2^7 = 128 अवयव होते हैं।"
+      },
+      "steps": {
+        "en": [
+          "A set of 7 elements has |P(S)| = 2^7 = 128 subsets."
+        ],
+        "hi": [
+          "7 अवयवों वाले समुच्चय के घात समुच्चय में 2^7 = 128 अवयव होते हैं।"
+        ]
+      }
+    },
+    "maths-sets_Q110": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "n(P ∩ M) = n(P) + n(M) − n(P ∪ M) ≥ 43 + 47 − 60 = 30.",
+        "hi": "न्यूनतम सर्वनिष्ठ = 43 + 47 − 60 = 30।"
+      },
+      "steps": {
+        "en": [
+          "n(P ∩ M) = n(P) + n(M) − n(P ∪ M) ≥ 43 + 47 − 60 = 30."
+        ],
+        "hi": [
+          "न्यूनतम सर्वनिष्ठ = 43 + 47 − 60 = 30।"
+        ]
+      }
+    },
+    "maths-sets_Q111": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Every element of B is mandatory; the remaining 7 − 3 = 4 elements can be chosen freely in 2^4 = 16 ways.",
+        "hi": "शेष 4 अवयवों को चुनने के तरीके = 2^4 = 16।"
+      },
+      "steps": {
+        "en": [
+          "Every element of B is mandatory; the remaining 7 − 3 = 4 elements can be chosen freely in 2^4 = 16 ways."
+        ],
+        "hi": [
+          "शेष 4 अवयवों को चुनने के तरीके = 2^4 = 16।"
+        ]
+      }
+    },
+    "maths-sets_Q112": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "2^m − 2^n = 2 = 2^1(2^1 − 1) ⇒ n = 1, m = 2, so m + n = 3.",
+        "hi": "2^m − 2^n = 2 हल करने पर m = 2, n = 1, अतः m + n = 3।"
+      },
+      "steps": {
+        "en": [
+          "2^m − 2^n = 2 = 2^1(2^1 − 1) ⇒ n = 1, m = 2, so m + n = 3."
+        ],
+        "hi": [
+          "2^m − 2^n = 2 हल करने पर m = 2, n = 1, अतः m + n = 3।"
+        ]
+      }
+    },
+    "maths-sets_Q113": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "By inclusion-exclusion, n(A ∪ B) = n(A) + n(B) − n(A ∩ B) = 45 + 35 − 8 = 72.",
+        "hi": "n(A ∪ B) = 45 + 35 − 8 = 72।"
+      },
+      "steps": {
+        "en": [
+          "By inclusion-exclusion, n(A ∪ B) = n(A) + n(B) − n(A ∩ B) = 45 + 35 − 8 = 72."
+        ],
+        "hi": [
+          "n(A ∪ B) = 45 + 35 − 8 = 72।"
+        ]
+      }
+    },
+    "maths-sets_Q114": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "A set of 8 elements has |P(S)| = 2^8 = 256 subsets.",
+        "hi": "8 अवयवों वाले समुच्चय के घात समुच्चय में 2^8 = 256 अवयव होते हैं।"
+      },
+      "steps": {
+        "en": [
+          "A set of 8 elements has |P(S)| = 2^8 = 256 subsets."
+        ],
+        "hi": [
+          "8 अवयवों वाले समुच्चय के घात समुच्चय में 2^8 = 256 अवयव होते हैं।"
+        ]
+      }
+    },
+    "maths-sets_Q115": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "n(P ∩ M) = n(P) + n(M) − n(P ∪ M) ≥ 46 + 47 − 70 = 23.",
+        "hi": "न्यूनतम सर्वनिष्ठ = 46 + 47 − 70 = 23।"
+      },
+      "steps": {
+        "en": [
+          "n(P ∩ M) = n(P) + n(M) − n(P ∪ M) ≥ 46 + 47 − 70 = 23."
+        ],
+        "hi": [
+          "न्यूनतम सर्वनिष्ठ = 46 + 47 − 70 = 23।"
+        ]
+      }
+    },
+    "maths-sets_Q116": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Every element of B is mandatory; the remaining 8 − 4 = 4 elements can be chosen freely in 2^4 = 16 ways.",
+        "hi": "शेष 4 अवयवों को चुनने के तरीके = 2^4 = 16।"
+      },
+      "steps": {
+        "en": [
+          "Every element of B is mandatory; the remaining 8 − 4 = 4 elements can be chosen freely in 2^4 = 16 ways."
+        ],
+        "hi": [
+          "शेष 4 अवयवों को चुनने के तरीके = 2^4 = 16।"
+        ]
+      }
+    },
+    "maths-sets_Q117": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "2^m − 2^n = 4 = 2^2(2^1 − 1) ⇒ n = 2, m = 3, so m + n = 5.",
+        "hi": "2^m − 2^n = 4 हल करने पर m = 3, n = 2, अतः m + n = 5।"
+      },
+      "steps": {
+        "en": [
+          "2^m − 2^n = 4 = 2^2(2^1 − 1) ⇒ n = 2, m = 3, so m + n = 5."
+        ],
+        "hi": [
+          "2^m − 2^n = 4 हल करने पर m = 3, n = 2, अतः m + n = 5।"
+        ]
+      }
+    },
+    "maths-sets_Q118": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "By inclusion-exclusion, n(A ∪ B) = n(A) + n(B) − n(A ∩ B) = 20 + 40 − 11 = 49.",
+        "hi": "n(A ∪ B) = 20 + 40 − 11 = 49।"
+      },
+      "steps": {
+        "en": [
+          "By inclusion-exclusion, n(A ∪ B) = n(A) + n(B) − n(A ∩ B) = 20 + 40 − 11 = 49."
+        ],
+        "hi": [
+          "n(A ∪ B) = 20 + 40 − 11 = 49।"
+        ]
+      }
+    },
+    "maths-sets_Q119": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "A set of 3 elements has |P(S)| = 2^3 = 8 subsets.",
+        "hi": "3 अवयवों वाले समुच्चय के घात समुच्चय में 2^3 = 8 अवयव होते हैं।"
+      },
+      "steps": {
+        "en": [
+          "A set of 3 elements has |P(S)| = 2^3 = 8 subsets."
+        ],
+        "hi": [
+          "3 अवयवों वाले समुच्चय के घात समुच्चय में 2^3 = 8 अवयव होते हैं।"
+        ]
+      }
+    },
+    "maths-sets_Q120": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "n(P ∩ M) = n(P) + n(M) − n(P ∪ M) ≥ 49 + 47 − 80 = 16.",
+        "hi": "न्यूनतम सर्वनिष्ठ = 49 + 47 − 80 = 16।"
+      },
+      "steps": {
+        "en": [
+          "n(P ∩ M) = n(P) + n(M) − n(P ∪ M) ≥ 49 + 47 − 80 = 16."
+        ],
+        "hi": [
+          "न्यूनतम सर्वनिष्ठ = 49 + 47 − 80 = 16।"
+        ]
+      }
+    },
+    "maths-sets_Q121": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Every element of B is mandatory; the remaining 9 − 2 = 7 elements can be chosen freely in 2^7 = 128 ways.",
+        "hi": "शेष 7 अवयवों को चुनने के तरीके = 2^7 = 128।"
+      },
+      "steps": {
+        "en": [
+          "Every element of B is mandatory; the remaining 9 − 2 = 7 elements can be chosen freely in 2^7 = 128 ways."
+        ],
+        "hi": [
+          "शेष 7 अवयवों को चुनने के तरीके = 2^7 = 128।"
+        ]
+      }
+    },
+    "maths-sets_Q122": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "2^m − 2^n = 8 = 2^3(2^1 − 1) ⇒ n = 3, m = 4, so m + n = 7.",
+        "hi": "2^m − 2^n = 8 हल करने पर m = 4, n = 3, अतः m + n = 7।"
+      },
+      "steps": {
+        "en": [
+          "2^m − 2^n = 8 = 2^3(2^1 − 1) ⇒ n = 3, m = 4, so m + n = 7."
+        ],
+        "hi": [
+          "2^m − 2^n = 8 हल करने पर m = 4, n = 3, अतः m + n = 7।"
+        ]
+      }
+    },
+    "maths-sets_Q123": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "By inclusion-exclusion, n(A ∪ B) = n(A) + n(B) − n(A ∩ B) = 25 + 40 − 14 = 51.",
+        "hi": "n(A ∪ B) = 25 + 40 − 14 = 51।"
+      },
+      "steps": {
+        "en": [
+          "By inclusion-exclusion, n(A ∪ B) = n(A) + n(B) − n(A ∩ B) = 25 + 40 − 14 = 51."
+        ],
+        "hi": [
+          "n(A ∪ B) = 25 + 40 − 14 = 51।"
+        ]
+      }
+    },
+    "maths-sets_Q124": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "A set of 4 elements has |P(S)| = 2^4 = 16 subsets.",
+        "hi": "4 अवयवों वाले समुच्चय के घात समुच्चय में 2^4 = 16 अवयव होते हैं।"
+      },
+      "steps": {
+        "en": [
+          "A set of 4 elements has |P(S)| = 2^4 = 16 subsets."
+        ],
+        "hi": [
+          "4 अवयवों वाले समुच्चय के घात समुच्चय में 2^4 = 16 अवयव होते हैं।"
+        ]
+      }
+    },
+    "maths-sets_Q125": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "n(P ∩ M) = n(P) + n(M) − n(P ∪ M) ≥ 52 + 47 − 90 = 9.",
+        "hi": "न्यूनतम सर्वनिष्ठ = 52 + 47 − 90 = 9।"
+      },
+      "steps": {
+        "en": [
+          "n(P ∩ M) = n(P) + n(M) − n(P ∪ M) ≥ 52 + 47 − 90 = 9."
+        ],
+        "hi": [
+          "न्यूनतम सर्वनिष्ठ = 52 + 47 − 90 = 9।"
+        ]
+      }
+    },
+    "maths-sets_Q126": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Every element of B is mandatory; the remaining 10 − 3 = 7 elements can be chosen freely in 2^7 = 128 ways.",
+        "hi": "शेष 7 अवयवों को चुनने के तरीके = 2^7 = 128।"
+      },
+      "steps": {
+        "en": [
+          "Every element of B is mandatory; the remaining 10 − 3 = 7 elements can be chosen freely in 2^7 = 128 ways."
+        ],
+        "hi": [
+          "शेष 7 अवयवों को चुनने के तरीके = 2^7 = 128।"
+        ]
+      }
+    },
+    "maths-sets_Q127": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "2^m − 2^n = 16 = 2^4(2^1 − 1) ⇒ n = 4, m = 5, so m + n = 9.",
+        "hi": "2^m − 2^n = 16 हल करने पर m = 5, n = 4, अतः m + n = 9।"
+      },
+      "steps": {
+        "en": [
+          "2^m − 2^n = 16 = 2^4(2^1 − 1) ⇒ n = 4, m = 5, so m + n = 9."
+        ],
+        "hi": [
+          "2^m − 2^n = 16 हल करने पर m = 5, n = 4, अतः m + n = 9।"
+        ]
+      }
+    },
+    "maths-sets_Q128": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "By inclusion-exclusion, n(A ∪ B) = n(A) + n(B) − n(A ∩ B) = 30 + 40 − 5 = 65.",
+        "hi": "n(A ∪ B) = 30 + 40 − 5 = 65।"
+      },
+      "steps": {
+        "en": [
+          "By inclusion-exclusion, n(A ∪ B) = n(A) + n(B) − n(A ∩ B) = 30 + 40 − 5 = 65."
+        ],
+        "hi": [
+          "n(A ∪ B) = 30 + 40 − 5 = 65।"
+        ]
+      }
+    },
+    "maths-sets_Q129": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "A set of 5 elements has |P(S)| = 2^5 = 32 subsets.",
+        "hi": "5 अवयवों वाले समुच्चय के घात समुच्चय में 2^5 = 32 अवयव होते हैं।"
+      },
+      "steps": {
+        "en": [
+          "A set of 5 elements has |P(S)| = 2^5 = 32 subsets."
+        ],
+        "hi": [
+          "5 अवयवों वाले समुच्चय के घात समुच्चय में 2^5 = 32 अवयव होते हैं।"
+        ]
+      }
+    },
+    "maths-sets_Q130": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "n(P ∩ M) = n(P) + n(M) − n(P ∪ M) ≥ 40 + 35 − 60 = 15.",
+        "hi": "न्यूनतम सर्वनिष्ठ = 40 + 35 − 60 = 15।"
+      },
+      "steps": {
+        "en": [
+          "n(P ∩ M) = n(P) + n(M) − n(P ∪ M) ≥ 40 + 35 − 60 = 15."
+        ],
+        "hi": [
+          "न्यूनतम सर्वनिष्ठ = 40 + 35 − 60 = 15।"
+        ]
+      }
+    },
+    "maths-sets_Q131": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Every element of B is mandatory; the remaining 6 − 4 = 2 elements can be chosen freely in 2^2 = 4 ways.",
+        "hi": "शेष 2 अवयवों को चुनने के तरीके = 2^2 = 4।"
+      },
+      "steps": {
+        "en": [
+          "Every element of B is mandatory; the remaining 6 − 4 = 2 elements can be chosen freely in 2^2 = 4 ways."
+        ],
+        "hi": [
+          "शेष 2 अवयवों को चुनने के तरीके = 2^2 = 4।"
+        ]
+      }
+    },
+    "maths-sets_Q132": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "2^m − 2^n = 6 = 2^1(2^2 − 1) ⇒ n = 1, m = 3, so m + n = 4.",
+        "hi": "2^m − 2^n = 6 हल करने पर m = 3, n = 1, अतः m + n = 4।"
+      },
+      "steps": {
+        "en": [
+          "2^m − 2^n = 6 = 2^1(2^2 − 1) ⇒ n = 1, m = 3, so m + n = 4."
+        ],
+        "hi": [
+          "2^m − 2^n = 6 हल करने पर m = 3, n = 1, अतः m + n = 4।"
+        ]
+      }
+    },
+    "maths-sets_Q133": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "By inclusion-exclusion, n(A ∪ B) = n(A) + n(B) − n(A ∩ B) = 35 + 40 − 8 = 67.",
+        "hi": "n(A ∪ B) = 35 + 40 − 8 = 67।"
+      },
+      "steps": {
+        "en": [
+          "By inclusion-exclusion, n(A ∪ B) = n(A) + n(B) − n(A ∩ B) = 35 + 40 − 8 = 67."
+        ],
+        "hi": [
+          "n(A ∪ B) = 35 + 40 − 8 = 67।"
+        ]
+      }
+    },
+    "maths-sets_Q134": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "A set of 6 elements has |P(S)| = 2^6 = 64 subsets.",
+        "hi": "6 अवयवों वाले समुच्चय के घात समुच्चय में 2^6 = 64 अवयव होते हैं।"
+      },
+      "steps": {
+        "en": [
+          "A set of 6 elements has |P(S)| = 2^6 = 64 subsets."
+        ],
+        "hi": [
+          "6 अवयवों वाले समुच्चय के घात समुच्चय में 2^6 = 64 अवयव होते हैं।"
+        ]
+      }
+    },
+    "maths-sets_Q135": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "n(P ∩ M) = n(P) + n(M) − n(P ∪ M) ≥ 43 + 35 − 70 = 8.",
+        "hi": "न्यूनतम सर्वनिष्ठ = 43 + 35 − 70 = 8।"
+      },
+      "steps": {
+        "en": [
+          "n(P ∩ M) = n(P) + n(M) − n(P ∪ M) ≥ 43 + 35 − 70 = 8."
+        ],
+        "hi": [
+          "न्यूनतम सर्वनिष्ठ = 43 + 35 − 70 = 8।"
+        ]
+      }
+    },
+    "maths-sets_Q136": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Every element of B is mandatory; the remaining 7 − 2 = 5 elements can be chosen freely in 2^5 = 32 ways.",
+        "hi": "शेष 5 अवयवों को चुनने के तरीके = 2^5 = 32।"
+      },
+      "steps": {
+        "en": [
+          "Every element of B is mandatory; the remaining 7 − 2 = 5 elements can be chosen freely in 2^5 = 32 ways."
+        ],
+        "hi": [
+          "शेष 5 अवयवों को चुनने के तरीके = 2^5 = 32।"
+        ]
+      }
+    },
+    "maths-sets_Q137": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "2^m − 2^n = 12 = 2^2(2^2 − 1) ⇒ n = 2, m = 4, so m + n = 6.",
+        "hi": "2^m − 2^n = 12 हल करने पर m = 4, n = 2, अतः m + n = 6।"
+      },
+      "steps": {
+        "en": [
+          "2^m − 2^n = 12 = 2^2(2^2 − 1) ⇒ n = 2, m = 4, so m + n = 6."
+        ],
+        "hi": [
+          "2^m − 2^n = 12 हल करने पर m = 4, n = 2, अतः m + n = 6।"
+        ]
+      }
+    },
+    "maths-sets_Q138": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "By inclusion-exclusion, n(A ∪ B) = n(A) + n(B) − n(A ∩ B) = 40 + 40 − 11 = 69.",
+        "hi": "n(A ∪ B) = 40 + 40 − 11 = 69।"
+      },
+      "steps": {
+        "en": [
+          "By inclusion-exclusion, n(A ∪ B) = n(A) + n(B) − n(A ∩ B) = 40 + 40 − 11 = 69."
+        ],
+        "hi": [
+          "n(A ∪ B) = 40 + 40 − 11 = 69।"
+        ]
+      }
+    },
+    "maths-sets_Q139": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "A set of 7 elements has |P(S)| = 2^7 = 128 subsets.",
+        "hi": "7 अवयवों वाले समुच्चय के घात समुच्चय में 2^7 = 128 अवयव होते हैं।"
+      },
+      "steps": {
+        "en": [
+          "A set of 7 elements has |P(S)| = 2^7 = 128 subsets."
+        ],
+        "hi": [
+          "7 अवयवों वाले समुच्चय के घात समुच्चय में 2^7 = 128 अवयव होते हैं।"
+        ]
+      }
+    },
+    "maths-sets_Q140": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "n(P ∩ M) = n(P) + n(M) − n(P ∪ M) ≥ 46 + 35 − 80 = 1.",
+        "hi": "न्यूनतम सर्वनिष्ठ = 46 + 35 − 80 = 1।"
+      },
+      "steps": {
+        "en": [
+          "n(P ∩ M) = n(P) + n(M) − n(P ∪ M) ≥ 46 + 35 − 80 = 1."
+        ],
+        "hi": [
+          "न्यूनतम सर्वनिष्ठ = 46 + 35 − 80 = 1।"
+        ]
+      }
+    },
+    "maths-sets_Q141": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Every element of B is mandatory; the remaining 8 − 3 = 5 elements can be chosen freely in 2^5 = 32 ways.",
+        "hi": "शेष 5 अवयवों को चुनने के तरीके = 2^5 = 32।"
+      },
+      "steps": {
+        "en": [
+          "Every element of B is mandatory; the remaining 8 − 3 = 5 elements can be chosen freely in 2^5 = 32 ways."
+        ],
+        "hi": [
+          "शेष 5 अवयवों को चुनने के तरीके = 2^5 = 32।"
+        ]
+      }
+    },
+    "maths-sets_Q142": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "2^m − 2^n = 24 = 2^3(2^2 − 1) ⇒ n = 3, m = 5, so m + n = 8.",
+        "hi": "2^m − 2^n = 24 हल करने पर m = 5, n = 3, अतः m + n = 8।"
+      },
+      "steps": {
+        "en": [
+          "2^m − 2^n = 24 = 2^3(2^2 − 1) ⇒ n = 3, m = 5, so m + n = 8."
+        ],
+        "hi": [
+          "2^m − 2^n = 24 हल करने पर m = 5, n = 3, अतः m + n = 8।"
+        ]
+      }
+    },
+    "maths-sets_Q143": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "By inclusion-exclusion, n(A ∪ B) = n(A) + n(B) − n(A ∩ B) = 45 + 40 − 14 = 71.",
+        "hi": "n(A ∪ B) = 45 + 40 − 14 = 71।"
+      },
+      "steps": {
+        "en": [
+          "By inclusion-exclusion, n(A ∪ B) = n(A) + n(B) − n(A ∩ B) = 45 + 40 − 14 = 71."
+        ],
+        "hi": [
+          "n(A ∪ B) = 45 + 40 − 14 = 71।"
+        ]
+      }
+    },
+    "maths-sets_Q144": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "A set of 8 elements has |P(S)| = 2^8 = 256 subsets.",
+        "hi": "8 अवयवों वाले समुच्चय के घात समुच्चय में 2^8 = 256 अवयव होते हैं।"
+      },
+      "steps": {
+        "en": [
+          "A set of 8 elements has |P(S)| = 2^8 = 256 subsets."
+        ],
+        "hi": [
+          "8 अवयवों वाले समुच्चय के घात समुच्चय में 2^8 = 256 अवयव होते हैं।"
+        ]
+      }
+    },
+    "maths-sets_Q145": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "n(P ∩ M) = n(P) + n(M) − n(P ∪ M) ≥ 49 + 35 − 90 = 0.",
+        "hi": "न्यूनतम सर्वनिष्ठ = 49 + 35 − 90 = 0।"
+      },
+      "steps": {
+        "en": [
+          "n(P ∩ M) = n(P) + n(M) − n(P ∪ M) ≥ 49 + 35 − 90 = 0."
+        ],
+        "hi": [
+          "न्यूनतम सर्वनिष्ठ = 49 + 35 − 90 = 0।"
+        ]
+      }
+    },
+    "maths-sets_Q146": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Every element of B is mandatory; the remaining 9 − 4 = 5 elements can be chosen freely in 2^5 = 32 ways.",
+        "hi": "शेष 5 अवयवों को चुनने के तरीके = 2^5 = 32।"
+      },
+      "steps": {
+        "en": [
+          "Every element of B is mandatory; the remaining 9 − 4 = 5 elements can be chosen freely in 2^5 = 32 ways."
+        ],
+        "hi": [
+          "शेष 5 अवयवों को चुनने के तरीके = 2^5 = 32।"
+        ]
+      }
+    },
+    "maths-sets_Q147": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "2^m − 2^n = 48 = 2^4(2^2 − 1) ⇒ n = 4, m = 6, so m + n = 10.",
+        "hi": "2^m − 2^n = 48 हल करने पर m = 6, n = 4, अतः m + n = 10।"
+      },
+      "steps": {
+        "en": [
+          "2^m − 2^n = 48 = 2^4(2^2 − 1) ⇒ n = 4, m = 6, so m + n = 10."
+        ],
+        "hi": [
+          "2^m − 2^n = 48 हल करने पर m = 6, n = 4, अतः m + n = 10।"
+        ]
+      }
+    },
+    "maths-sets_Q148": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "By inclusion-exclusion, n(A ∪ B) = n(A) + n(B) − n(A ∩ B) = 20 + 45 − 5 = 60.",
+        "hi": "n(A ∪ B) = 20 + 45 − 5 = 60।"
+      },
+      "steps": {
+        "en": [
+          "By inclusion-exclusion, n(A ∪ B) = n(A) + n(B) − n(A ∩ B) = 20 + 45 − 5 = 60."
+        ],
+        "hi": [
+          "n(A ∪ B) = 20 + 45 − 5 = 60।"
+        ]
+      }
+    },
+    "maths-sets_Q149": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "A set of 3 elements has |P(S)| = 2^3 = 8 subsets.",
+        "hi": "3 अवयवों वाले समुच्चय के घात समुच्चय में 2^3 = 8 अवयव होते हैं।"
+      },
+      "steps": {
+        "en": [
+          "A set of 3 elements has |P(S)| = 2^3 = 8 subsets."
+        ],
+        "hi": [
+          "3 अवयवों वाले समुच्चय के घात समुच्चय में 2^3 = 8 अवयव होते हैं।"
+        ]
+      }
+    },
+    "maths-sets_Q150": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "n(P ∩ M) = n(P) + n(M) − n(P ∪ M) ≥ 52 + 35 − 60 = 27.",
+        "hi": "न्यूनतम सर्वनिष्ठ = 52 + 35 − 60 = 27।"
+      },
+      "steps": {
+        "en": [
+          "n(P ∩ M) = n(P) + n(M) − n(P ∪ M) ≥ 52 + 35 − 60 = 27."
+        ],
+        "hi": [
+          "न्यूनतम सर्वनिष्ठ = 52 + 35 − 60 = 27।"
+        ]
+      }
+    },
+    "maths-sets_Q151": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "n(A ∩ B) ≥ n(A) + n(B) − n(U) = 30, and n(A ∩ B) ≤ min(n(A), n(B)) = 60.",
+        "hi": "न्यूनतम = 70+60−100 = 30 और अधिकतम = min(70,60) = 60।"
+      },
+      "steps": {
+        "en": [
+          "Lower bound from n(A∪B) ≤ n(U).",
+          "Upper bound from A∩B ⊆ A, B ⇒ [30, 60]."
+        ],
+        "hi": [
+          "न्यूनतम व अधिकतम सीमा निकालें।",
+          "परिसर: [30, 60]।"
+        ]
+      }
+    },
+    "maths-sets_Q152": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Each element of S must belong to (A only), (B only), or (both A and B): 3 choices per element ⇒ 3^3 = 27.",
+        "hi": "S के प्रत्येक अवयव के लिए 3 विकल्प हैं (केवल A, केवल B, या दोनों) ⇒ 3^3 = 27।"
+      },
+      "steps": {
+        "en": [
+          "Count membership possibilities for each element independently.",
+          "3^3 = 27."
+        ],
+        "hi": [
+          "प्रत्येक अवयव के लिए 3 विकल्प गिनें।",
+          "कुल युग्म = 27।"
+        ]
+      }
+    },
+    "maths-sets_Q153": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "2^m − 2^n = 12 = 2^2(2^2 − 1) ⇒ n = 2, m = 4, so m + n = 6.",
+        "hi": "2^m − 2^n = 12 हल करने पर m = 4, n = 2, अतः m + n = 6।"
+      },
+      "steps": {
+        "en": [
+          "2^m − 2^n = 12 = 2^2(2^2 − 1) ⇒ n = 2, m = 4, so m + n = 6."
+        ],
+        "hi": [
+          "2^m − 2^n = 12 हल करने पर m = 4, n = 2, अतः m + n = 6।"
+        ]
+      }
+    },
+    "maths-sets_Q154": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "By inclusion-exclusion, n(A ∪ B) = n(A) + n(B) − n(A ∩ B) = 30 + 45 − 5 = 70.",
+        "hi": "n(A ∪ B) = 30 + 45 − 5 = 70।"
+      },
+      "steps": {
+        "en": [
+          "By inclusion-exclusion, n(A ∪ B) = n(A) + n(B) − n(A ∩ B) = 30 + 45 − 5 = 70."
+        ],
+        "hi": [
+          "n(A ∪ B) = 30 + 45 − 5 = 70।"
+        ]
+      }
+    },
+    "maths-sets_Q155": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "By inclusion-exclusion, n(A ∪ B) = n(A) + n(B) − n(A ∩ B) = 20 + 45 − 11 = 54.",
+        "hi": "n(A ∪ B) = 20 + 45 − 11 = 54।"
+      },
+      "steps": {
+        "en": [
+          "By inclusion-exclusion, n(A ∪ B) = n(A) + n(B) − n(A ∩ B) = 20 + 45 − 11 = 54."
+        ],
+        "hi": [
+          "n(A ∪ B) = 20 + 45 − 11 = 54।"
+        ]
+      }
+    },
+    "maths-sets_Q156": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "A set of 5 elements has |P(S)| = 2^5 = 32 subsets.",
+        "hi": "5 अवयवों वाले समुच्चय के घात समुच्चय में 2^5 = 32 अवयव होते हैं।"
+      },
+      "steps": {
+        "en": [
+          "A set of 5 elements has |P(S)| = 2^5 = 32 subsets."
+        ],
+        "hi": [
+          "5 अवयवों वाले समुच्चय के घात समुच्चय में 2^5 = 32 अवयव होते हैं।"
+        ]
+      }
+    },
+    "maths-sets_Q157": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "A set of 3 elements has |P(S)| = 2^3 = 8 subsets.",
+        "hi": "3 अवयवों वाले समुच्चय के घात समुच्चय में 2^3 = 8 अवयव होते हैं।"
+      },
+      "steps": {
+        "en": [
+          "A set of 3 elements has |P(S)| = 2^3 = 8 subsets."
+        ],
+        "hi": [
+          "3 अवयवों वाले समुच्चय के घात समुच्चय में 2^3 = 8 अवयव होते हैं।"
+        ]
+      }
+    },
+    "maths-sets_Q158": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "n(P ∩ M) = n(P) + n(M) − n(P ∪ M) ≥ 43 + 47 − 60 = 30.",
+        "hi": "न्यूनतम सर्वनिष्ठ = 43 + 47 − 60 = 30।"
+      },
+      "steps": {
+        "en": [
+          "n(P ∩ M) = n(P) + n(M) − n(P ∪ M) ≥ 43 + 47 − 60 = 30."
+        ],
+        "hi": [
+          "न्यूनतम सर्वनिष्ठ = 43 + 47 − 60 = 30।"
+        ]
+      }
+    },
+    "maths-sets_Q159": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "n(P ∩ M) = n(P) + n(M) − n(P ∪ M) ≥ 52 + 43 − 80 = 15.",
+        "hi": "न्यूनतम सर्वनिष्ठ = 52 + 43 − 80 = 15।"
+      },
+      "steps": {
+        "en": [
+          "n(P ∩ M) = n(P) + n(M) − n(P ∪ M) ≥ 52 + 43 − 80 = 15."
+        ],
+        "hi": [
+          "न्यूनतम सर्वनिष्ठ = 52 + 43 − 80 = 15।"
+        ]
+      }
+    },
+    "maths-sets_Q160": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Every element of B is mandatory; the remaining 10 − 2 = 8 elements can be chosen freely in 2^8 = 256 ways.",
+        "hi": "शेष 8 अवयवों को चुनने के तरीके = 2^8 = 256।"
+      },
+      "steps": {
+        "en": [
+          "Every element of B is mandatory; the remaining 10 − 2 = 8 elements can be chosen freely in 2^8 = 256 ways."
+        ],
+        "hi": [
+          "शेष 8 अवयवों को चुनने के तरीके = 2^8 = 256।"
+        ]
+      }
+    },
+    "maths-sets_Q161": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Every element of B is mandatory; the remaining 10 − 2 = 8 elements can be chosen freely in 2^8 = 256 ways.",
+        "hi": "शेष 8 अवयवों को चुनने के तरीके = 2^8 = 256।"
+      },
+      "steps": {
+        "en": [
+          "Every element of B is mandatory; the remaining 10 − 2 = 8 elements can be chosen freely in 2^8 = 256 ways."
+        ],
+        "hi": [
+          "शेष 8 अवयवों को चुनने के तरीके = 2^8 = 256।"
+        ]
+      }
+    },
+    "maths-sets_Q162": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "2^m − 2^n = 14 = 2^1(2^3 − 1) ⇒ n = 1, m = 4, so m + n = 5.",
+        "hi": "2^m − 2^n = 14 हल करने पर m = 4, n = 1, अतः m + n = 5।"
+      },
+      "steps": {
+        "en": [
+          "2^m − 2^n = 14 = 2^1(2^3 − 1) ⇒ n = 1, m = 4, so m + n = 5."
+        ],
+        "hi": [
+          "2^m − 2^n = 14 हल करने पर m = 4, n = 1, अतः m + n = 5।"
+        ]
+      }
+    },
+    "maths-sets_Q163": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "2^m − 2^n = 24 = 2^3(2^2 − 1) ⇒ n = 3, m = 5, so m + n = 8.",
+        "hi": "2^m − 2^n = 24 हल करने पर m = 5, n = 3, अतः m + n = 8।"
+      },
+      "steps": {
+        "en": [
+          "2^m − 2^n = 24 = 2^3(2^2 − 1) ⇒ n = 3, m = 5, so m + n = 8."
+        ],
+        "hi": [
+          "2^m − 2^n = 24 हल करने पर m = 5, n = 3, अतः m + n = 8।"
+        ]
+      }
+    },
+    "maths-sets_Q164": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "By inclusion-exclusion, n(A ∪ B) = n(A) + n(B) − n(A ∩ B) = 25 + 45 − 8 = 62.",
+        "hi": "n(A ∪ B) = 25 + 45 − 8 = 62।"
+      },
+      "steps": {
+        "en": [
+          "By inclusion-exclusion, n(A ∪ B) = n(A) + n(B) − n(A ∩ B) = 25 + 45 − 8 = 62."
+        ],
+        "hi": [
+          "n(A ∪ B) = 25 + 45 − 8 = 62।"
+        ]
+      }
+    },
+    "maths-sets_Q165": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "By inclusion-exclusion, n(A ∪ B) = n(A) + n(B) − n(A ∩ B) = 25 + 45 − 14 = 56.",
+        "hi": "n(A ∪ B) = 25 + 45 − 14 = 56।"
+      },
+      "steps": {
+        "en": [
+          "By inclusion-exclusion, n(A ∪ B) = n(A) + n(B) − n(A ∩ B) = 25 + 45 − 14 = 56."
+        ],
+        "hi": [
+          "n(A ∪ B) = 25 + 45 − 14 = 56।"
+        ]
+      }
+    },
+    "maths-sets_Q166": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "A set of 4 elements has |P(S)| = 2^4 = 16 subsets.",
+        "hi": "4 अवयवों वाले समुच्चय के घात समुच्चय में 2^4 = 16 अवयव होते हैं।"
+      },
+      "steps": {
+        "en": [
+          "A set of 4 elements has |P(S)| = 2^4 = 16 subsets."
+        ],
+        "hi": [
+          "4 अवयवों वाले समुच्चय के घात समुच्चय में 2^4 = 16 अवयव होते हैं।"
+        ]
+      }
+    },
+    "maths-sets_Q167": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "A set of 4 elements has |P(S)| = 2^4 = 16 subsets.",
+        "hi": "4 अवयवों वाले समुच्चय के घात समुच्चय में 2^4 = 16 अवयव होते हैं।"
+      },
+      "steps": {
+        "en": [
+          "A set of 4 elements has |P(S)| = 2^4 = 16 subsets."
+        ],
+        "hi": [
+          "4 अवयवों वाले समुच्चय के घात समुच्चय में 2^4 = 16 अवयव होते हैं।"
+        ]
+      }
+    },
+    "maths-sets_Q168": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "n(P ∩ M) = n(P) + n(M) − n(P ∪ M) ≥ 40 + 39 − 70 = 9.",
+        "hi": "न्यूनतम सर्वनिष्ठ = 40 + 39 − 70 = 9।"
+      },
+      "steps": {
+        "en": [
+          "n(P ∩ M) = n(P) + n(M) − n(P ∪ M) ≥ 40 + 39 − 70 = 9."
+        ],
+        "hi": [
+          "न्यूनतम सर्वनिष्ठ = 40 + 39 − 70 = 9।"
+        ]
+      }
+    },
+    "maths-sets_Q169": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "n(P ∩ M) = n(P) + n(M) − n(P ∪ M) ≥ 40 + 47 − 90 = 0.",
+        "hi": "न्यूनतम सर्वनिष्ठ = 40 + 47 − 90 = 0।"
+      },
+      "steps": {
+        "en": [
+          "n(P ∩ M) = n(P) + n(M) − n(P ∪ M) ≥ 40 + 47 − 90 = 0."
+        ],
+        "hi": [
+          "न्यूनतम सर्वनिष्ठ = 40 + 47 − 90 = 0।"
+        ]
+      }
+    },
+    "maths-sets_Q170": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Every element of B is mandatory; the remaining 6 − 3 = 3 elements can be chosen freely in 2^3 = 8 ways.",
+        "hi": "शेष 3 अवयवों को चुनने के तरीके = 2^3 = 8।"
+      },
+      "steps": {
+        "en": [
+          "Every element of B is mandatory; the remaining 6 − 3 = 3 elements can be chosen freely in 2^3 = 8 ways."
+        ],
+        "hi": [
+          "शेष 3 अवयवों को चुनने के तरीके = 2^3 = 8।"
+        ]
+      }
+    },
+    "maths-sets_Q171": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Every element of B is mandatory; the remaining 6 − 3 = 3 elements can be chosen freely in 2^3 = 8 ways.",
+        "hi": "शेष 3 अवयवों को चुनने के तरीके = 2^3 = 8।"
+      },
+      "steps": {
+        "en": [
+          "Every element of B is mandatory; the remaining 6 − 3 = 3 elements can be chosen freely in 2^3 = 8 ways."
+        ],
+        "hi": [
+          "शेष 3 अवयवों को चुनने के तरीके = 2^3 = 8।"
+        ]
+      }
+    },
+    "maths-sets_Q172": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "2^m − 2^n = 28 = 2^2(2^3 − 1) ⇒ n = 2, m = 5, so m + n = 7.",
+        "hi": "2^m − 2^n = 28 हल करने पर m = 5, n = 2, अतः m + n = 7।"
+      },
+      "steps": {
+        "en": [
+          "2^m − 2^n = 28 = 2^2(2^3 − 1) ⇒ n = 2, m = 5, so m + n = 7."
+        ],
+        "hi": [
+          "2^m − 2^n = 28 हल करने पर m = 5, n = 2, अतः m + n = 7।"
+        ]
+      }
+    },
+    "maths-sets_Q173": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "2^m − 2^n = 48 = 2^4(2^2 − 1) ⇒ n = 4, m = 6, so m + n = 10.",
+        "hi": "2^m − 2^n = 48 हल करने पर m = 6, n = 4, अतः m + n = 10।"
+      },
+      "steps": {
+        "en": [
+          "2^m − 2^n = 48 = 2^4(2^2 − 1) ⇒ n = 4, m = 6, so m + n = 10."
+        ],
+        "hi": [
+          "2^m − 2^n = 48 हल करने पर m = 6, n = 4, अतः m + n = 10।"
+        ]
+      }
+    },
+    "maths-sets_Q174": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "By inclusion-exclusion, n(A ∪ B) = n(A) + n(B) − n(A ∩ B) = 30 + 45 − 11 = 64.",
+        "hi": "n(A ∪ B) = 30 + 45 − 11 = 64।"
+      },
+      "steps": {
+        "en": [
+          "By inclusion-exclusion, n(A ∪ B) = n(A) + n(B) − n(A ∩ B) = 30 + 45 − 11 = 64."
+        ],
+        "hi": [
+          "n(A ∪ B) = 30 + 45 − 11 = 64।"
+        ]
+      }
+    },
+    "maths-sets_Q175": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "A set of 5 elements has |P(S)| = 2^5 = 32 subsets.",
+        "hi": "5 अवयवों वाले समुच्चय के घात समुच्चय में 2^5 = 32 अवयव होते हैं।"
+      },
+      "steps": {
+        "en": [
+          "A set of 5 elements has |P(S)| = 2^5 = 32 subsets."
+        ],
+        "hi": [
+          "5 अवयवों वाले समुच्चय के घात समुच्चय में 2^5 = 32 अवयव होते हैं।"
+        ]
+      }
+    },
+    "maths-sets_Q176": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "n(P ∩ M) = n(P) + n(M) − n(P ∪ M) ≥ 43 + 39 − 80 = 2.",
+        "hi": "न्यूनतम सर्वनिष्ठ = 43 + 39 − 80 = 2।"
+      },
+      "steps": {
+        "en": [
+          "n(P ∩ M) = n(P) + n(M) − n(P ∪ M) ≥ 43 + 39 − 80 = 2."
+        ],
+        "hi": [
+          "न्यूनतम सर्वनिष्ठ = 43 + 39 − 80 = 2।"
+        ]
+      }
+    },
+    "maths-sets_Q177": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Every element of B is mandatory; the remaining 7 − 4 = 3 elements can be chosen freely in 2^3 = 8 ways.",
+        "hi": "शेष 3 अवयवों को चुनने के तरीके = 2^3 = 8।"
+      },
+      "steps": {
+        "en": [
+          "Every element of B is mandatory; the remaining 7 − 4 = 3 elements can be chosen freely in 2^3 = 8 ways."
+        ],
+        "hi": [
+          "शेष 3 अवयवों को चुनने के तरीके = 2^3 = 8।"
+        ]
+      }
+    },
+    "maths-sets_Q178": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "2^m − 2^n = 56 = 2^3(2^3 − 1) ⇒ n = 3, m = 6, so m + n = 9.",
+        "hi": "2^m − 2^n = 56 हल करने पर m = 6, n = 3, अतः m + n = 9।"
+      },
+      "steps": {
+        "en": [
+          "2^m − 2^n = 56 = 2^3(2^3 − 1) ⇒ n = 3, m = 6, so m + n = 9."
+        ],
+        "hi": [
+          "2^m − 2^n = 56 हल करने पर m = 6, n = 3, अतः m + n = 9।"
+        ]
+      }
+    },
+    "maths-sets_Q179": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "By inclusion-exclusion, n(A ∪ B) = n(A) + n(B) − n(A ∩ B) = 35 + 45 − 14 = 66.",
+        "hi": "n(A ∪ B) = 35 + 45 − 14 = 66।"
+      },
+      "steps": {
+        "en": [
+          "By inclusion-exclusion, n(A ∪ B) = n(A) + n(B) − n(A ∩ B) = 35 + 45 − 14 = 66."
+        ],
+        "hi": [
+          "n(A ∪ B) = 35 + 45 − 14 = 66।"
+        ]
+      }
+    },
+    "maths-sets_Q180": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "A set of 6 elements has |P(S)| = 2^6 = 64 subsets.",
+        "hi": "6 अवयवों वाले समुच्चय के घात समुच्चय में 2^6 = 64 अवयव होते हैं।"
+      },
+      "steps": {
+        "en": [
+          "A set of 6 elements has |P(S)| = 2^6 = 64 subsets."
+        ],
+        "hi": [
+          "6 अवयवों वाले समुच्चय के घात समुच्चय में 2^6 = 64 अवयव होते हैं।"
+        ]
+      }
+    },
+    "maths-sets_Q181": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "n(P ∩ M) = n(P) + n(M) − n(P ∪ M) ≥ 46 + 39 − 90 = 0.",
+        "hi": "न्यूनतम सर्वनिष्ठ = 46 + 39 − 90 = 0।"
+      },
+      "steps": {
+        "en": [
+          "n(P ∩ M) = n(P) + n(M) − n(P ∪ M) ≥ 46 + 39 − 90 = 0."
+        ],
+        "hi": [
+          "न्यूनतम सर्वनिष्ठ = 46 + 39 − 90 = 0।"
+        ]
+      }
+    },
+    "maths-sets_Q182": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Every element of B is mandatory; the remaining 8 − 2 = 6 elements can be chosen freely in 2^6 = 64 ways.",
+        "hi": "शेष 6 अवयवों को चुनने के तरीके = 2^6 = 64।"
+      },
+      "steps": {
+        "en": [
+          "Every element of B is mandatory; the remaining 8 − 2 = 6 elements can be chosen freely in 2^6 = 64 ways."
+        ],
+        "hi": [
+          "शेष 6 अवयवों को चुनने के तरीके = 2^6 = 64।"
+        ]
+      }
+    },
+    "maths-sets_Q183": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "2^m − 2^n = 112 = 2^4(2^3 − 1) ⇒ n = 4, m = 7, so m + n = 11.",
+        "hi": "2^m − 2^n = 112 हल करने पर m = 7, n = 4, अतः m + n = 11।"
+      },
+      "steps": {
+        "en": [
+          "2^m − 2^n = 112 = 2^4(2^3 − 1) ⇒ n = 4, m = 7, so m + n = 11."
+        ],
+        "hi": [
+          "2^m − 2^n = 112 हल करने पर m = 7, n = 4, अतः m + n = 11।"
+        ]
+      }
+    },
+    "maths-sets_Q184": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "By inclusion-exclusion, n(A ∪ B) = n(A) + n(B) − n(A ∩ B) = 40 + 45 − 5 = 80.",
+        "hi": "n(A ∪ B) = 40 + 45 − 5 = 80।"
+      },
+      "steps": {
+        "en": [
+          "By inclusion-exclusion, n(A ∪ B) = n(A) + n(B) − n(A ∩ B) = 40 + 45 − 5 = 80."
+        ],
+        "hi": [
+          "n(A ∪ B) = 40 + 45 − 5 = 80।"
+        ]
+      }
+    },
+    "maths-sets_Q185": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "A set of 7 elements has |P(S)| = 2^7 = 128 subsets.",
+        "hi": "7 अवयवों वाले समुच्चय के घात समुच्चय में 2^7 = 128 अवयव होते हैं।"
+      },
+      "steps": {
+        "en": [
+          "A set of 7 elements has |P(S)| = 2^7 = 128 subsets."
+        ],
+        "hi": [
+          "7 अवयवों वाले समुच्चय के घात समुच्चय में 2^7 = 128 अवयव होते हैं।"
+        ]
+      }
+    },
+    "maths-sets_Q186": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "n(P ∩ M) = n(P) + n(M) − n(P ∪ M) ≥ 49 + 39 − 60 = 28.",
+        "hi": "न्यूनतम सर्वनिष्ठ = 49 + 39 − 60 = 28।"
+      },
+      "steps": {
+        "en": [
+          "n(P ∩ M) = n(P) + n(M) − n(P ∪ M) ≥ 49 + 39 − 60 = 28."
+        ],
+        "hi": [
+          "न्यूनतम सर्वनिष्ठ = 49 + 39 − 60 = 28।"
+        ]
+      }
+    },
+    "maths-sets_Q187": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Every element of B is mandatory; the remaining 9 − 3 = 6 elements can be chosen freely in 2^6 = 64 ways.",
+        "hi": "शेष 6 अवयवों को चुनने के तरीके = 2^6 = 64।"
+      },
+      "steps": {
+        "en": [
+          "Every element of B is mandatory; the remaining 9 − 3 = 6 elements can be chosen freely in 2^6 = 64 ways."
+        ],
+        "hi": [
+          "शेष 6 अवयवों को चुनने के तरीके = 2^6 = 64।"
+        ]
+      }
+    },
+    "maths-sets_Q188": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "2^m − 2^n = 30 = 2^1(2^4 − 1) ⇒ n = 1, m = 5, so m + n = 6.",
+        "hi": "2^m − 2^n = 30 हल करने पर m = 5, n = 1, अतः m + n = 6।"
+      },
+      "steps": {
+        "en": [
+          "2^m − 2^n = 30 = 2^1(2^4 − 1) ⇒ n = 1, m = 5, so m + n = 6."
+        ],
+        "hi": [
+          "2^m − 2^n = 30 हल करने पर m = 5, n = 1, अतः m + n = 6।"
+        ]
+      }
+    },
+    "maths-sets_Q189": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "By inclusion-exclusion, n(A ∪ B) = n(A) + n(B) − n(A ∩ B) = 45 + 45 − 8 = 82.",
+        "hi": "n(A ∪ B) = 45 + 45 − 8 = 82।"
+      },
+      "steps": {
+        "en": [
+          "By inclusion-exclusion, n(A ∪ B) = n(A) + n(B) − n(A ∩ B) = 45 + 45 − 8 = 82."
+        ],
+        "hi": [
+          "n(A ∪ B) = 45 + 45 − 8 = 82।"
+        ]
+      }
+    },
+    "maths-sets_Q190": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "A set of 8 elements has |P(S)| = 2^8 = 256 subsets.",
+        "hi": "8 अवयवों वाले समुच्चय के घात समुच्चय में 2^8 = 256 अवयव होते हैं।"
+      },
+      "steps": {
+        "en": [
+          "A set of 8 elements has |P(S)| = 2^8 = 256 subsets."
+        ],
+        "hi": [
+          "8 अवयवों वाले समुच्चय के घात समुच्चय में 2^8 = 256 अवयव होते हैं।"
+        ]
+      }
+    },
+    "maths-sets_Q191": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "n(P ∩ M) = n(P) + n(M) − n(P ∪ M) ≥ 52 + 39 − 70 = 21.",
+        "hi": "न्यूनतम सर्वनिष्ठ = 52 + 39 − 70 = 21।"
+      },
+      "steps": {
+        "en": [
+          "n(P ∩ M) = n(P) + n(M) − n(P ∪ M) ≥ 52 + 39 − 70 = 21."
+        ],
+        "hi": [
+          "न्यूनतम सर्वनिष्ठ = 52 + 39 − 70 = 21।"
+        ]
+      }
+    },
+    "maths-sets_Q192": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Every element of B is mandatory; the remaining 10 − 4 = 6 elements can be chosen freely in 2^6 = 64 ways.",
+        "hi": "शेष 6 अवयवों को चुनने के तरीके = 2^6 = 64।"
+      },
+      "steps": {
+        "en": [
+          "Every element of B is mandatory; the remaining 10 − 4 = 6 elements can be chosen freely in 2^6 = 64 ways."
+        ],
+        "hi": [
+          "शेष 6 अवयवों को चुनने के तरीके = 2^6 = 64।"
+        ]
+      }
+    },
+    "maths-sets_Q193": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "2^m − 2^n = 60 = 2^2(2^4 − 1) ⇒ n = 2, m = 6, so m + n = 8.",
+        "hi": "2^m − 2^n = 60 हल करने पर m = 6, n = 2, अतः m + n = 8।"
+      },
+      "steps": {
+        "en": [
+          "2^m − 2^n = 60 = 2^2(2^4 − 1) ⇒ n = 2, m = 6, so m + n = 8."
+        ],
+        "hi": [
+          "2^m − 2^n = 60 हल करने पर m = 6, n = 2, अतः m + n = 8।"
+        ]
+      }
+    },
+    "maths-sets_Q194": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "By inclusion-exclusion, n(A ∪ B) = n(A) + n(B) − n(A ∩ B) = 20 + 25 − 11 = 34.",
+        "hi": "n(A ∪ B) = 20 + 25 − 11 = 34।"
+      },
+      "steps": {
+        "en": [
+          "By inclusion-exclusion, n(A ∪ B) = n(A) + n(B) − n(A ∩ B) = 20 + 25 − 11 = 34."
+        ],
+        "hi": [
+          "n(A ∪ B) = 20 + 25 − 11 = 34।"
+        ]
+      }
+    },
+    "maths-sets_Q195": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "A set of 3 elements has |P(S)| = 2^3 = 8 subsets.",
+        "hi": "3 अवयवों वाले समुच्चय के घात समुच्चय में 2^3 = 8 अवयव होते हैं।"
+      },
+      "steps": {
+        "en": [
+          "A set of 3 elements has |P(S)| = 2^3 = 8 subsets."
+        ],
+        "hi": [
+          "3 अवयवों वाले समुच्चय के घात समुच्चय में 2^3 = 8 अवयव होते हैं।"
+        ]
+      }
+    },
+    "maths-sets_Q196": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "n(P ∩ M) = n(P) + n(M) − n(P ∪ M) ≥ 40 + 43 − 80 = 3.",
+        "hi": "न्यूनतम सर्वनिष्ठ = 40 + 43 − 80 = 3।"
+      },
+      "steps": {
+        "en": [
+          "n(P ∩ M) = n(P) + n(M) − n(P ∪ M) ≥ 40 + 43 − 80 = 3."
+        ],
+        "hi": [
+          "न्यूनतम सर्वनिष्ठ = 40 + 43 − 80 = 3।"
+        ]
+      }
+    },
+    "maths-sets_Q197": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Every element of B is mandatory; the remaining 6 − 2 = 4 elements can be chosen freely in 2^4 = 16 ways.",
+        "hi": "शेष 4 अवयवों को चुनने के तरीके = 2^4 = 16।"
+      },
+      "steps": {
+        "en": [
+          "Every element of B is mandatory; the remaining 6 − 2 = 4 elements can be chosen freely in 2^4 = 16 ways."
+        ],
+        "hi": [
+          "शेष 4 अवयवों को चुनने के तरीके = 2^4 = 16।"
+        ]
+      }
+    },
+    "maths-sets_Q198": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "2^m − 2^n = 120 = 2^3(2^4 − 1) ⇒ n = 3, m = 7, so m + n = 10.",
+        "hi": "2^m − 2^n = 120 हल करने पर m = 7, n = 3, अतः m + n = 10।"
+      },
+      "steps": {
+        "en": [
+          "2^m − 2^n = 120 = 2^3(2^4 − 1) ⇒ n = 3, m = 7, so m + n = 10."
+        ],
+        "hi": [
+          "2^m − 2^n = 120 हल करने पर m = 7, n = 3, अतः m + n = 10।"
+        ]
+      }
+    },
+    "maths-sets_Q199": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "By inclusion-exclusion, n(A ∪ B) = n(A) + n(B) − n(A ∩ B) = 25 + 25 − 14 = 36.",
+        "hi": "n(A ∪ B) = 25 + 25 − 14 = 36।"
+      },
+      "steps": {
+        "en": [
+          "By inclusion-exclusion, n(A ∪ B) = n(A) + n(B) − n(A ∩ B) = 25 + 25 − 14 = 36."
+        ],
+        "hi": [
+          "n(A ∪ B) = 25 + 25 − 14 = 36।"
+        ]
+      }
+    },
+    "maths-sets_Q200": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "A set of 4 elements has |P(S)| = 2^4 = 16 subsets.",
+        "hi": "4 अवयवों वाले समुच्चय के घात समुच्चय में 2^4 = 16 अवयव होते हैं।"
+      },
+      "steps": {
+        "en": [
+          "A set of 4 elements has |P(S)| = 2^4 = 16 subsets."
+        ],
+        "hi": [
+          "4 अवयवों वाले समुच्चय के घात समुच्चय में 2^4 = 16 अवयव होते हैं।"
+        ]
+      }
+    },
+    "maths-sets_Q201": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "n(P ∩ M) = n(P) + n(M) − n(P ∪ M) ≥ 43 + 43 − 90 = 0.",
+        "hi": "न्यूनतम सर्वनिष्ठ = 43 + 43 − 90 = 0।"
+      },
+      "steps": {
+        "en": [
+          "n(P ∩ M) = n(P) + n(M) − n(P ∪ M) ≥ 43 + 43 − 90 = 0."
+        ],
+        "hi": [
+          "न्यूनतम सर्वनिष्ठ = 43 + 43 − 90 = 0।"
+        ]
+      }
+    },
+    "maths-sets_Q202": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Every element of B is mandatory; the remaining 7 − 3 = 4 elements can be chosen freely in 2^4 = 16 ways.",
+        "hi": "शेष 4 अवयवों को चुनने के तरीके = 2^4 = 16।"
+      },
+      "steps": {
+        "en": [
+          "Every element of B is mandatory; the remaining 7 − 3 = 4 elements can be chosen freely in 2^4 = 16 ways."
+        ],
+        "hi": [
+          "शेष 4 अवयवों को चुनने के तरीके = 2^4 = 16।"
+        ]
+      }
+    },
+    "maths-sets_Q203": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "2^m − 2^n = 240 = 2^4(2^4 − 1) ⇒ n = 4, m = 8, so m + n = 12.",
+        "hi": "2^m − 2^n = 240 हल करने पर m = 8, n = 4, अतः m + n = 12।"
+      },
+      "steps": {
+        "en": [
+          "2^m − 2^n = 240 = 2^4(2^4 − 1) ⇒ n = 4, m = 8, so m + n = 12."
+        ],
+        "hi": [
+          "2^m − 2^n = 240 हल करने पर m = 8, n = 4, अतः m + n = 12।"
+        ]
+      }
+    },
+    "maths-sets_Q204": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "By inclusion-exclusion, n(A ∪ B) = n(A) + n(B) − n(A ∩ B) = 30 + 25 − 5 = 50.",
+        "hi": "n(A ∪ B) = 30 + 25 − 5 = 50।"
+      },
+      "steps": {
+        "en": [
+          "By inclusion-exclusion, n(A ∪ B) = n(A) + n(B) − n(A ∩ B) = 30 + 25 − 5 = 50."
+        ],
+        "hi": [
+          "n(A ∪ B) = 30 + 25 − 5 = 50।"
+        ]
+      }
+    },
+    "maths-sets_Q205": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "A set of 5 elements has |P(S)| = 2^5 = 32 subsets.",
+        "hi": "5 अवयवों वाले समुच्चय के घात समुच्चय में 2^5 = 32 अवयव होते हैं।"
+      },
+      "steps": {
+        "en": [
+          "A set of 5 elements has |P(S)| = 2^5 = 32 subsets."
+        ],
+        "hi": [
+          "5 अवयवों वाले समुच्चय के घात समुच्चय में 2^5 = 32 अवयव होते हैं।"
+        ]
+      }
+    },
+    "maths-sets_Q206": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "n(P ∩ M) = n(P) + n(M) − n(P ∪ M) ≥ 46 + 43 − 60 = 29.",
+        "hi": "न्यूनतम सर्वनिष्ठ = 46 + 43 − 60 = 29।"
+      },
+      "steps": {
+        "en": [
+          "n(P ∩ M) = n(P) + n(M) − n(P ∪ M) ≥ 46 + 43 − 60 = 29."
+        ],
+        "hi": [
+          "न्यूनतम सर्वनिष्ठ = 46 + 43 − 60 = 29।"
+        ]
+      }
+    },
+    "maths-sets_Q207": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Every element of B is mandatory; the remaining 8 − 4 = 4 elements can be chosen freely in 2^4 = 16 ways.",
+        "hi": "शेष 4 अवयवों को चुनने के तरीके = 2^4 = 16।"
+      },
+      "steps": {
+        "en": [
+          "Every element of B is mandatory; the remaining 8 − 4 = 4 elements can be chosen freely in 2^4 = 16 ways."
+        ],
+        "hi": [
+          "शेष 4 अवयवों को चुनने के तरीके = 2^4 = 16।"
+        ]
+      }
+    },
+    "maths-sets_Q208": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "2^m − 2^n = 2 = 2^1(2^1 − 1) ⇒ n = 1, m = 2, so m + n = 3.",
+        "hi": "2^m − 2^n = 2 हल करने पर m = 2, n = 1, अतः m + n = 3।"
+      },
+      "steps": {
+        "en": [
+          "2^m − 2^n = 2 = 2^1(2^1 − 1) ⇒ n = 1, m = 2, so m + n = 3."
+        ],
+        "hi": [
+          "2^m − 2^n = 2 हल करने पर m = 2, n = 1, अतः m + n = 3।"
+        ]
+      }
+    },
+    "maths-sets_Q209": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "By inclusion-exclusion, n(A ∪ B) = n(A) + n(B) − n(A ∩ B) = 35 + 25 − 8 = 52.",
+        "hi": "n(A ∪ B) = 35 + 25 − 8 = 52।"
+      },
+      "steps": {
+        "en": [
+          "By inclusion-exclusion, n(A ∪ B) = n(A) + n(B) − n(A ∩ B) = 35 + 25 − 8 = 52."
+        ],
+        "hi": [
+          "n(A ∪ B) = 35 + 25 − 8 = 52।"
+        ]
+      }
+    },
+    "maths-sets_Q210": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "A set of 6 elements has |P(S)| = 2^6 = 64 subsets.",
+        "hi": "6 अवयवों वाले समुच्चय के घात समुच्चय में 2^6 = 64 अवयव होते हैं।"
+      },
+      "steps": {
+        "en": [
+          "A set of 6 elements has |P(S)| = 2^6 = 64 subsets."
+        ],
+        "hi": [
+          "6 अवयवों वाले समुच्चय के घात समुच्चय में 2^6 = 64 अवयव होते हैं।"
+        ]
+      }
+    },
+    "maths-sets_Q211": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "n(P ∩ M) = n(P) + n(M) − n(P ∪ M) ≥ 49 + 43 − 70 = 22.",
+        "hi": "न्यूनतम सर्वनिष्ठ = 49 + 43 − 70 = 22।"
+      },
+      "steps": {
+        "en": [
+          "n(P ∩ M) = n(P) + n(M) − n(P ∪ M) ≥ 49 + 43 − 70 = 22."
+        ],
+        "hi": [
+          "न्यूनतम सर्वनिष्ठ = 49 + 43 − 70 = 22।"
+        ]
+      }
+    },
+    "maths-sets_Q212": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Every element of B is mandatory; the remaining 9 − 2 = 7 elements can be chosen freely in 2^7 = 128 ways.",
+        "hi": "शेष 7 अवयवों को चुनने के तरीके = 2^7 = 128।"
+      },
+      "steps": {
+        "en": [
+          "Every element of B is mandatory; the remaining 9 − 2 = 7 elements can be chosen freely in 2^7 = 128 ways."
+        ],
+        "hi": [
+          "शेष 7 अवयवों को चुनने के तरीके = 2^7 = 128।"
+        ]
+      }
+    },
+    "maths-sets_Q213": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "2^m − 2^n = 4 = 2^2(2^1 − 1) ⇒ n = 2, m = 3, so m + n = 5.",
+        "hi": "2^m − 2^n = 4 हल करने पर m = 3, n = 2, अतः m + n = 5।"
+      },
+      "steps": {
+        "en": [
+          "2^m − 2^n = 4 = 2^2(2^1 − 1) ⇒ n = 2, m = 3, so m + n = 5."
+        ],
+        "hi": [
+          "2^m − 2^n = 4 हल करने पर m = 3, n = 2, अतः m + n = 5।"
+        ]
+      }
+    },
+    "maths-sets_Q214": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "By inclusion-exclusion, n(A ∪ B) = n(A) + n(B) − n(A ∩ B) = 40 + 25 − 11 = 54.",
+        "hi": "n(A ∪ B) = 40 + 25 − 11 = 54।"
+      },
+      "steps": {
+        "en": [
+          "By inclusion-exclusion, n(A ∪ B) = n(A) + n(B) − n(A ∩ B) = 40 + 25 − 11 = 54."
+        ],
+        "hi": [
+          "n(A ∪ B) = 40 + 25 − 11 = 54।"
+        ]
+      }
+    },
+    "maths-sets_Q215": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "A set of 7 elements has |P(S)| = 2^7 = 128 subsets.",
+        "hi": "7 अवयवों वाले समुच्चय के घात समुच्चय में 2^7 = 128 अवयव होते हैं।"
+      },
+      "steps": {
+        "en": [
+          "A set of 7 elements has |P(S)| = 2^7 = 128 subsets."
+        ],
+        "hi": [
+          "7 अवयवों वाले समुच्चय के घात समुच्चय में 2^7 = 128 अवयव होते हैं।"
+        ]
+      }
+    },
+    "maths-sets_Q216": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "n(P ∩ M) = n(P) + n(M) − n(P ∪ M) ≥ 52 + 43 − 80 = 15.",
+        "hi": "न्यूनतम सर्वनिष्ठ = 52 + 43 − 80 = 15।"
+      },
+      "steps": {
+        "en": [
+          "n(P ∩ M) = n(P) + n(M) − n(P ∪ M) ≥ 52 + 43 − 80 = 15."
+        ],
+        "hi": [
+          "न्यूनतम सर्वनिष्ठ = 52 + 43 − 80 = 15।"
+        ]
+      }
+    },
+    "maths-sets_Q217": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Every element of B is mandatory; the remaining 10 − 3 = 7 elements can be chosen freely in 2^7 = 128 ways.",
+        "hi": "शेष 7 अवयवों को चुनने के तरीके = 2^7 = 128।"
+      },
+      "steps": {
+        "en": [
+          "Every element of B is mandatory; the remaining 10 − 3 = 7 elements can be chosen freely in 2^7 = 128 ways."
+        ],
+        "hi": [
+          "शेष 7 अवयवों को चुनने के तरीके = 2^7 = 128।"
+        ]
+      }
+    },
+    "maths-sets_Q218": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "2^m − 2^n = 8 = 2^3(2^1 − 1) ⇒ n = 3, m = 4, so m + n = 7.",
+        "hi": "2^m − 2^n = 8 हल करने पर m = 4, n = 3, अतः m + n = 7।"
+      },
+      "steps": {
+        "en": [
+          "2^m − 2^n = 8 = 2^3(2^1 − 1) ⇒ n = 3, m = 4, so m + n = 7."
+        ],
+        "hi": [
+          "2^m − 2^n = 8 हल करने पर m = 4, n = 3, अतः m + n = 7।"
+        ]
+      }
+    },
+    "maths-sets_Q219": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "By inclusion-exclusion, n(A ∪ B) = n(A) + n(B) − n(A ∩ B) = 45 + 25 − 14 = 56.",
+        "hi": "n(A ∪ B) = 45 + 25 − 14 = 56।"
+      },
+      "steps": {
+        "en": [
+          "By inclusion-exclusion, n(A ∪ B) = n(A) + n(B) − n(A ∩ B) = 45 + 25 − 14 = 56."
+        ],
+        "hi": [
+          "n(A ∪ B) = 45 + 25 − 14 = 56।"
+        ]
+      }
+    },
+    "maths-sets_Q220": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "A set of 8 elements has |P(S)| = 2^8 = 256 subsets.",
+        "hi": "8 अवयवों वाले समुच्चय के घात समुच्चय में 2^8 = 256 अवयव होते हैं।"
+      },
+      "steps": {
+        "en": [
+          "A set of 8 elements has |P(S)| = 2^8 = 256 subsets."
+        ],
+        "hi": [
+          "8 अवयवों वाले समुच्चय के घात समुच्चय में 2^8 = 256 अवयव होते हैं।"
+        ]
+      }
+    },
+    "maths-sets_Q221": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "n(P ∩ M) = n(P) + n(M) − n(P ∪ M) ≥ 40 + 47 − 90 = 0.",
+        "hi": "न्यूनतम सर्वनिष्ठ = 40 + 47 − 90 = 0।"
+      },
+      "steps": {
+        "en": [
+          "n(P ∩ M) = n(P) + n(M) − n(P ∪ M) ≥ 40 + 47 − 90 = 0."
+        ],
+        "hi": [
+          "न्यूनतम सर्वनिष्ठ = 40 + 47 − 90 = 0।"
+        ]
+      }
+    },
+    "maths-sets_Q222": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Every element of B is mandatory; the remaining 6 − 4 = 2 elements can be chosen freely in 2^2 = 4 ways.",
+        "hi": "शेष 2 अवयवों को चुनने के तरीके = 2^2 = 4।"
+      },
+      "steps": {
+        "en": [
+          "Every element of B is mandatory; the remaining 6 − 4 = 2 elements can be chosen freely in 2^2 = 4 ways."
+        ],
+        "hi": [
+          "शेष 2 अवयवों को चुनने के तरीके = 2^2 = 4।"
+        ]
+      }
+    },
+    "maths-sets_Q223": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "2^m − 2^n = 16 = 2^4(2^1 − 1) ⇒ n = 4, m = 5, so m + n = 9.",
+        "hi": "2^m − 2^n = 16 हल करने पर m = 5, n = 4, अतः m + n = 9।"
+      },
+      "steps": {
+        "en": [
+          "2^m − 2^n = 16 = 2^4(2^1 − 1) ⇒ n = 4, m = 5, so m + n = 9."
+        ],
+        "hi": [
+          "2^m − 2^n = 16 हल करने पर m = 5, n = 4, अतः m + n = 9।"
+        ]
+      }
+    },
+    "maths-sets_Q224": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "By inclusion-exclusion, n(A ∪ B) = n(A) + n(B) − n(A ∩ B) = 20 + 30 − 5 = 45.",
+        "hi": "n(A ∪ B) = 20 + 30 − 5 = 45।"
+      },
+      "steps": {
+        "en": [
+          "By inclusion-exclusion, n(A ∪ B) = n(A) + n(B) − n(A ∩ B) = 20 + 30 − 5 = 45."
+        ],
+        "hi": [
+          "n(A ∪ B) = 20 + 30 − 5 = 45।"
+        ]
+      }
+    },
+    "maths-sets_Q225": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "A set of 3 elements has |P(S)| = 2^3 = 8 subsets.",
+        "hi": "3 अवयवों वाले समुच्चय के घात समुच्चय में 2^3 = 8 अवयव होते हैं।"
+      },
+      "steps": {
+        "en": [
+          "A set of 3 elements has |P(S)| = 2^3 = 8 subsets."
+        ],
+        "hi": [
+          "3 अवयवों वाले समुच्चय के घात समुच्चय में 2^3 = 8 अवयव होते हैं।"
+        ]
+      }
+    },
+    "maths-sets_Q226": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Let a_n be the count for {1..n}. Either n is excluded (a_{n-1}) or n is included and n−1 excluded (a_{n-2}). With a_1 = 2, a_2 = 3, recurrence a_n = a_{n-1} + a_{n-2} gives a_5 = 13.",
+        "hi": "पुनरावृत्ति संबंध a_n = a_{n-1} + a_{n-2} (a_1 = 2, a_2 = 3) से a_5 = 13 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Set up recurrence a_n = a_{n-1} + a_{n-2}.",
+          "Compute up to n = 5 ⇒ 13."
+        ],
+        "hi": [
+          "पुनरावृत्ति संबंध बनाएँ।",
+          "उत्तर = 13।"
+        ]
+      }
+    },
+    "maths-sets_Q227": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "By Sperner's theorem, the maximum antichain in P({1..4}) consists of all subsets of size ⌊4/2⌋, giving C(4, 2) = 6.",
+        "hi": "स्पर्नर प्रमेय के अनुसार अधिकतम प्रति-श्रृंखला का आकार C(4, ⌊4/2⌋) = 6 होता है।"
+      },
+      "steps": {
+        "en": [
+          "Apply Sperner's theorem: max antichain size = C(n, ⌊n/2⌋).",
+          "C(4, 2) = 6."
+        ],
+        "hi": [
+          "स्पर्नर प्रमेय लागू करें।",
+          "उत्तर = 6।"
+        ]
+      }
+    },
+    "maths-sets_Q228": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Every element of B is mandatory; the remaining 7 − 4 = 3 elements can be chosen freely in 2^3 = 8 ways.",
+        "hi": "शेष 3 अवयवों को चुनने के तरीके = 2^3 = 8।"
+      },
+      "steps": {
+        "en": [
+          "Every element of B is mandatory; the remaining 7 − 4 = 3 elements can be chosen freely in 2^3 = 8 ways."
+        ],
+        "hi": [
+          "शेष 3 अवयवों को चुनने के तरीके = 2^3 = 8।"
+        ]
+      }
+    },
+    "maths-sets_Q229": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "A set of 6 elements has |P(S)| = 2^6 = 64 subsets.",
+        "hi": "6 अवयवों वाले समुच्चय के घात समुच्चय में 2^6 = 64 अवयव होते हैं।"
+      },
+      "steps": {
+        "en": [
+          "A set of 6 elements has |P(S)| = 2^6 = 64 subsets."
+        ],
+        "hi": [
+          "6 अवयवों वाले समुच्चय के घात समुच्चय में 2^6 = 64 अवयव होते हैं।"
+        ]
+      }
+    },
+    "maths-sets_Q230": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "2^m − 2^n = 14 = 2^1(2^3 − 1) ⇒ n = 1, m = 4, so m + n = 5.",
+        "hi": "2^m − 2^n = 14 हल करने पर m = 4, n = 1, अतः m + n = 5।"
+      },
+      "steps": {
+        "en": [
+          "2^m − 2^n = 14 = 2^1(2^3 − 1) ⇒ n = 1, m = 4, so m + n = 5."
+        ],
+        "hi": [
+          "2^m − 2^n = 14 हल करने पर m = 4, n = 1, अतः m + n = 5।"
+        ]
+      }
+    },
+    "maths-sets_Q231": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "n(P ∩ M) = n(P) + n(M) − n(P ∪ M) ≥ 46 + 47 − 70 = 23.",
+        "hi": "न्यूनतम सर्वनिष्ठ = 46 + 47 − 70 = 23।"
+      },
+      "steps": {
+        "en": [
+          "n(P ∩ M) = n(P) + n(M) − n(P ∪ M) ≥ 46 + 47 − 70 = 23."
+        ],
+        "hi": [
+          "न्यूनतम सर्वनिष्ठ = 46 + 47 − 70 = 23।"
+        ]
+      }
+    },
+    "maths-sets_Q232": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "By inclusion-exclusion, n(A ∪ B) = n(A) + n(B) − n(A ∩ B) = 35 + 45 − 8 = 72.",
+        "hi": "n(A ∪ B) = 35 + 45 − 8 = 72।"
+      },
+      "steps": {
+        "en": [
+          "By inclusion-exclusion, n(A ∪ B) = n(A) + n(B) − n(A ∩ B) = 35 + 45 − 8 = 72."
+        ],
+        "hi": [
+          "n(A ∪ B) = 35 + 45 − 8 = 72।"
+        ]
+      }
+    },
+    "maths-sets_Q233": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "n(P ∩ M) = n(P) + n(M) − n(P ∪ M) ≥ 43 + 47 − 60 = 30.",
+        "hi": "न्यूनतम सर्वनिष्ठ = 43 + 47 − 60 = 30।"
+      },
+      "steps": {
+        "en": [
+          "n(P ∩ M) = n(P) + n(M) − n(P ∪ M) ≥ 43 + 47 − 60 = 30."
+        ],
+        "hi": [
+          "न्यूनतम सर्वनिष्ठ = 43 + 47 − 60 = 30।"
+        ]
+      }
+    },
+    "maths-sets_Q234": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Every element of B is mandatory; the remaining 7 − 2 = 5 elements can be chosen freely in 2^5 = 32 ways.",
+        "hi": "शेष 5 अवयवों को चुनने के तरीके = 2^5 = 32।"
+      },
+      "steps": {
+        "en": [
+          "Every element of B is mandatory; the remaining 7 − 2 = 5 elements can be chosen freely in 2^5 = 32 ways."
+        ],
+        "hi": [
+          "शेष 5 अवयवों को चुनने के तरीके = 2^5 = 32।"
+        ]
+      }
+    },
+    "maths-sets_Q235": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "2^m − 2^n = 6 = 2^1(2^2 − 1) ⇒ n = 1, m = 3, so m + n = 4.",
+        "hi": "2^m − 2^n = 6 हल करने पर m = 3, n = 1, अतः m + n = 4।"
+      },
+      "steps": {
+        "en": [
+          "2^m − 2^n = 6 = 2^1(2^2 − 1) ⇒ n = 1, m = 3, so m + n = 4."
+        ],
+        "hi": [
+          "2^m − 2^n = 6 हल करने पर m = 3, n = 1, अतः m + n = 4।"
+        ]
+      }
+    },
+    "maths-sets_Q236": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "By inclusion-exclusion, n(A ∪ B) = n(A) + n(B) − n(A ∩ B) = 25 + 30 − 8 = 47.",
+        "hi": "n(A ∪ B) = 25 + 30 − 8 = 47।"
+      },
+      "steps": {
+        "en": [
+          "By inclusion-exclusion, n(A ∪ B) = n(A) + n(B) − n(A ∩ B) = 25 + 30 − 8 = 47."
+        ],
+        "hi": [
+          "n(A ∪ B) = 25 + 30 − 8 = 47।"
+        ]
+      }
+    },
+    "maths-sets_Q237": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "A set of 4 elements has |P(S)| = 2^4 = 16 subsets.",
+        "hi": "4 अवयवों वाले समुच्चय के घात समुच्चय में 2^4 = 16 अवयव होते हैं।"
+      },
+      "steps": {
+        "en": [
+          "A set of 4 elements has |P(S)| = 2^4 = 16 subsets."
+        ],
+        "hi": [
+          "4 अवयवों वाले समुच्चय के घात समुच्चय में 2^4 = 16 अवयव होते हैं।"
+        ]
+      }
+    },
+    "maths-sets_Q238": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "n(P ∩ M) = n(P) + n(M) − n(P ∪ M) ≥ 46 + 47 − 70 = 23.",
+        "hi": "न्यूनतम सर्वनिष्ठ = 46 + 47 − 70 = 23।"
+      },
+      "steps": {
+        "en": [
+          "n(P ∩ M) = n(P) + n(M) − n(P ∪ M) ≥ 46 + 47 − 70 = 23."
+        ],
+        "hi": [
+          "न्यूनतम सर्वनिष्ठ = 46 + 47 − 70 = 23।"
+        ]
+      }
+    },
+    "maths-sets_Q239": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Every element of B is mandatory; the remaining 8 − 3 = 5 elements can be chosen freely in 2^5 = 32 ways.",
+        "hi": "शेष 5 अवयवों को चुनने के तरीके = 2^5 = 32।"
+      },
+      "steps": {
+        "en": [
+          "Every element of B is mandatory; the remaining 8 − 3 = 5 elements can be chosen freely in 2^5 = 32 ways."
+        ],
+        "hi": [
+          "शेष 5 अवयवों को चुनने के तरीके = 2^5 = 32।"
+        ]
+      }
+    },
+    "maths-sets_Q240": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "2^m − 2^n = 12 = 2^2(2^2 − 1) ⇒ n = 2, m = 4, so m + n = 6.",
+        "hi": "2^m − 2^n = 12 हल करने पर m = 4, n = 2, अतः m + n = 6।"
+      },
+      "steps": {
+        "en": [
+          "2^m − 2^n = 12 = 2^2(2^2 − 1) ⇒ n = 2, m = 4, so m + n = 6."
+        ],
+        "hi": [
+          "2^m − 2^n = 12 हल करने पर m = 4, n = 2, अतः m + n = 6।"
+        ]
+      }
+    },
+    "maths-sets_Q241": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "By inclusion-exclusion, n(A ∪ B) = n(A) + n(B) − n(A ∩ B) = 30 + 30 − 11 = 49.",
+        "hi": "n(A ∪ B) = 30 + 30 − 11 = 49।"
+      },
+      "steps": {
+        "en": [
+          "By inclusion-exclusion, n(A ∪ B) = n(A) + n(B) − n(A ∩ B) = 30 + 30 − 11 = 49."
+        ],
+        "hi": [
+          "n(A ∪ B) = 30 + 30 − 11 = 49।"
+        ]
+      }
+    },
+    "maths-sets_Q242": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "A set of 5 elements has |P(S)| = 2^5 = 32 subsets.",
+        "hi": "5 अवयवों वाले समुच्चय के घात समुच्चय में 2^5 = 32 अवयव होते हैं।"
+      },
+      "steps": {
+        "en": [
+          "A set of 5 elements has |P(S)| = 2^5 = 32 subsets."
+        ],
+        "hi": [
+          "5 अवयवों वाले समुच्चय के घात समुच्चय में 2^5 = 32 अवयव होते हैं।"
+        ]
+      }
+    },
+    "maths-sets_Q243": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "n(P ∩ M) = n(P) + n(M) − n(P ∪ M) ≥ 49 + 47 − 80 = 16.",
+        "hi": "न्यूनतम सर्वनिष्ठ = 49 + 47 − 80 = 16।"
+      },
+      "steps": {
+        "en": [
+          "n(P ∩ M) = n(P) + n(M) − n(P ∪ M) ≥ 49 + 47 − 80 = 16."
+        ],
+        "hi": [
+          "न्यूनतम सर्वनिष्ठ = 49 + 47 − 80 = 16।"
+        ]
+      }
+    },
+    "maths-sets_Q244": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Every element of B is mandatory; the remaining 9 − 4 = 5 elements can be chosen freely in 2^5 = 32 ways.",
+        "hi": "शेष 5 अवयवों को चुनने के तरीके = 2^5 = 32।"
+      },
+      "steps": {
+        "en": [
+          "Every element of B is mandatory; the remaining 9 − 4 = 5 elements can be chosen freely in 2^5 = 32 ways."
+        ],
+        "hi": [
+          "शेष 5 अवयवों को चुनने के तरीके = 2^5 = 32।"
+        ]
+      }
+    },
+    "maths-sets_Q245": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "2^m − 2^n = 24 = 2^3(2^2 − 1) ⇒ n = 3, m = 5, so m + n = 8.",
+        "hi": "2^m − 2^n = 24 हल करने पर m = 5, n = 3, अतः m + n = 8।"
+      },
+      "steps": {
+        "en": [
+          "2^m − 2^n = 24 = 2^3(2^2 − 1) ⇒ n = 3, m = 5, so m + n = 8."
+        ],
+        "hi": [
+          "2^m − 2^n = 24 हल करने पर m = 5, n = 3, अतः m + n = 8।"
+        ]
+      }
+    },
+    "maths-sets_Q246": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "By inclusion-exclusion, n(A ∪ B) = n(A) + n(B) − n(A ∩ B) = 35 + 30 − 14 = 51.",
+        "hi": "n(A ∪ B) = 35 + 30 − 14 = 51।"
+      },
+      "steps": {
+        "en": [
+          "By inclusion-exclusion, n(A ∪ B) = n(A) + n(B) − n(A ∩ B) = 35 + 30 − 14 = 51."
+        ],
+        "hi": [
+          "n(A ∪ B) = 35 + 30 − 14 = 51।"
+        ]
+      }
+    },
+    "maths-sets_Q247": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "A set of 6 elements has |P(S)| = 2^6 = 64 subsets.",
+        "hi": "6 अवयवों वाले समुच्चय के घात समुच्चय में 2^6 = 64 अवयव होते हैं।"
+      },
+      "steps": {
+        "en": [
+          "A set of 6 elements has |P(S)| = 2^6 = 64 subsets."
+        ],
+        "hi": [
+          "6 अवयवों वाले समुच्चय के घात समुच्चय में 2^6 = 64 अवयव होते हैं।"
+        ]
+      }
+    },
+    "maths-sets_Q248": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "n(P ∩ M) = n(P) + n(M) − n(P ∪ M) ≥ 52 + 47 − 90 = 9.",
+        "hi": "न्यूनतम सर्वनिष्ठ = 52 + 47 − 90 = 9।"
+      },
+      "steps": {
+        "en": [
+          "n(P ∩ M) = n(P) + n(M) − n(P ∪ M) ≥ 52 + 47 − 90 = 9."
+        ],
+        "hi": [
+          "न्यूनतम सर्वनिष्ठ = 52 + 47 − 90 = 9।"
+        ]
+      }
+    },
+    "maths-sets_Q249": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Every element of B is mandatory; the remaining 10 − 2 = 8 elements can be chosen freely in 2^8 = 256 ways.",
+        "hi": "शेष 8 अवयवों को चुनने के तरीके = 2^8 = 256।"
+      },
+      "steps": {
+        "en": [
+          "Every element of B is mandatory; the remaining 10 − 2 = 8 elements can be chosen freely in 2^8 = 256 ways."
+        ],
+        "hi": [
+          "शेष 8 अवयवों को चुनने के तरीके = 2^8 = 256।"
+        ]
+      }
+    },
+    "maths-sets_Q250": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "2^m − 2^n = 48 = 2^4(2^2 − 1) ⇒ n = 4, m = 6, so m + n = 10.",
+        "hi": "2^m − 2^n = 48 हल करने पर m = 6, n = 4, अतः m + n = 10।"
+      },
+      "steps": {
+        "en": [
+          "2^m − 2^n = 48 = 2^4(2^2 − 1) ⇒ n = 4, m = 6, so m + n = 10."
+        ],
+        "hi": [
+          "2^m − 2^n = 48 हल करने पर m = 6, n = 4, अतः m + n = 10।"
+        ]
+      }
+    },
+    "maths-sets_Q251": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "By inclusion-exclusion, n(A ∪ B) = n(A) + n(B) − n(A ∩ B) = 40 + 30 − 5 = 65.",
+        "hi": "n(A ∪ B) = 40 + 30 − 5 = 65।"
+      },
+      "steps": {
+        "en": [
+          "By inclusion-exclusion, n(A ∪ B) = n(A) + n(B) − n(A ∩ B) = 40 + 30 − 5 = 65."
+        ],
+        "hi": [
+          "n(A ∪ B) = 40 + 30 − 5 = 65।"
+        ]
+      }
+    },
+    "maths-sets_Q252": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "A set of 7 elements has |P(S)| = 2^7 = 128 subsets.",
+        "hi": "7 अवयवों वाले समुच्चय के घात समुच्चय में 2^7 = 128 अवयव होते हैं।"
+      },
+      "steps": {
+        "en": [
+          "A set of 7 elements has |P(S)| = 2^7 = 128 subsets."
+        ],
+        "hi": [
+          "7 अवयवों वाले समुच्चय के घात समुच्चय में 2^7 = 128 अवयव होते हैं।"
+        ]
+      }
+    },
+    "maths-sets_Q253": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "n(P ∩ M) = n(P) + n(M) − n(P ∪ M) ≥ 40 + 35 − 60 = 15.",
+        "hi": "न्यूनतम सर्वनिष्ठ = 40 + 35 − 60 = 15।"
+      },
+      "steps": {
+        "en": [
+          "n(P ∩ M) = n(P) + n(M) − n(P ∪ M) ≥ 40 + 35 − 60 = 15."
+        ],
+        "hi": [
+          "न्यूनतम सर्वनिष्ठ = 40 + 35 − 60 = 15।"
+        ]
+      }
+    },
+    "maths-sets_Q254": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Every element of B is mandatory; the remaining 6 − 3 = 3 elements can be chosen freely in 2^3 = 8 ways.",
+        "hi": "शेष 3 अवयवों को चुनने के तरीके = 2^3 = 8।"
+      },
+      "steps": {
+        "en": [
+          "Every element of B is mandatory; the remaining 6 − 3 = 3 elements can be chosen freely in 2^3 = 8 ways."
+        ],
+        "hi": [
+          "शेष 3 अवयवों को चुनने के तरीके = 2^3 = 8।"
+        ]
+      }
+    },
+    "maths-sets_Q255": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "2^m − 2^n = 14 = 2^1(2^3 − 1) ⇒ n = 1, m = 4, so m + n = 5.",
+        "hi": "2^m − 2^n = 14 हल करने पर m = 4, n = 1, अतः m + n = 5।"
+      },
+      "steps": {
+        "en": [
+          "2^m − 2^n = 14 = 2^1(2^3 − 1) ⇒ n = 1, m = 4, so m + n = 5."
+        ],
+        "hi": [
+          "2^m − 2^n = 14 हल करने पर m = 4, n = 1, अतः m + n = 5।"
+        ]
+      }
+    },
+    "maths-sets_Q256": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "By inclusion-exclusion, n(A ∪ B) = n(A) + n(B) − n(A ∩ B) = 45 + 30 − 8 = 67.",
+        "hi": "n(A ∪ B) = 45 + 30 − 8 = 67।"
+      },
+      "steps": {
+        "en": [
+          "By inclusion-exclusion, n(A ∪ B) = n(A) + n(B) − n(A ∩ B) = 45 + 30 − 8 = 67."
+        ],
+        "hi": [
+          "n(A ∪ B) = 45 + 30 − 8 = 67।"
+        ]
+      }
+    },
+    "maths-sets_Q257": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "A set of 8 elements has |P(S)| = 2^8 = 256 subsets.",
+        "hi": "8 अवयवों वाले समुच्चय के घात समुच्चय में 2^8 = 256 अवयव होते हैं।"
+      },
+      "steps": {
+        "en": [
+          "A set of 8 elements has |P(S)| = 2^8 = 256 subsets."
+        ],
+        "hi": [
+          "8 अवयवों वाले समुच्चय के घात समुच्चय में 2^8 = 256 अवयव होते हैं।"
+        ]
+      }
+    },
+    "maths-sets_Q258": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "n(P ∩ M) = n(P) + n(M) − n(P ∪ M) ≥ 43 + 35 − 70 = 8.",
+        "hi": "न्यूनतम सर्वनिष्ठ = 43 + 35 − 70 = 8।"
+      },
+      "steps": {
+        "en": [
+          "n(P ∩ M) = n(P) + n(M) − n(P ∪ M) ≥ 43 + 35 − 70 = 8."
+        ],
+        "hi": [
+          "न्यूनतम सर्वनिष्ठ = 43 + 35 − 70 = 8।"
+        ]
+      }
+    },
+    "maths-sets_Q259": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Every element of B is mandatory; the remaining 7 − 4 = 3 elements can be chosen freely in 2^3 = 8 ways.",
+        "hi": "शेष 3 अवयवों को चुनने के तरीके = 2^3 = 8।"
+      },
+      "steps": {
+        "en": [
+          "Every element of B is mandatory; the remaining 7 − 4 = 3 elements can be chosen freely in 2^3 = 8 ways."
+        ],
+        "hi": [
+          "शेष 3 अवयवों को चुनने के तरीके = 2^3 = 8।"
+        ]
+      }
+    },
+    "maths-sets_Q260": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "2^m − 2^n = 28 = 2^2(2^3 − 1) ⇒ n = 2, m = 5, so m + n = 7.",
+        "hi": "2^m − 2^n = 28 हल करने पर m = 5, n = 2, अतः m + n = 7।"
+      },
+      "steps": {
+        "en": [
+          "2^m − 2^n = 28 = 2^2(2^3 − 1) ⇒ n = 2, m = 5, so m + n = 7."
+        ],
+        "hi": [
+          "2^m − 2^n = 28 हल करने पर m = 5, n = 2, अतः m + n = 7।"
+        ]
+      }
+    },
+    "maths-sets_Q261": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "By inclusion-exclusion, n(A ∪ B) = n(A) + n(B) − n(A ∩ B) = 20 + 35 − 11 = 44.",
+        "hi": "n(A ∪ B) = 20 + 35 − 11 = 44।"
+      },
+      "steps": {
+        "en": [
+          "By inclusion-exclusion, n(A ∪ B) = n(A) + n(B) − n(A ∩ B) = 20 + 35 − 11 = 44."
+        ],
+        "hi": [
+          "n(A ∪ B) = 20 + 35 − 11 = 44।"
+        ]
+      }
+    },
+    "maths-sets_Q262": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "A set of 3 elements has |P(S)| = 2^3 = 8 subsets.",
+        "hi": "3 अवयवों वाले समुच्चय के घात समुच्चय में 2^3 = 8 अवयव होते हैं।"
+      },
+      "steps": {
+        "en": [
+          "A set of 3 elements has |P(S)| = 2^3 = 8 subsets."
+        ],
+        "hi": [
+          "3 अवयवों वाले समुच्चय के घात समुच्चय में 2^3 = 8 अवयव होते हैं।"
+        ]
+      }
+    },
+    "maths-sets_Q263": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "n(P ∩ M) = n(P) + n(M) − n(P ∪ M) ≥ 46 + 35 − 80 = 1.",
+        "hi": "न्यूनतम सर्वनिष्ठ = 46 + 35 − 80 = 1।"
+      },
+      "steps": {
+        "en": [
+          "n(P ∩ M) = n(P) + n(M) − n(P ∪ M) ≥ 46 + 35 − 80 = 1."
+        ],
+        "hi": [
+          "न्यूनतम सर्वनिष्ठ = 46 + 35 − 80 = 1।"
+        ]
+      }
+    },
+    "maths-sets_Q264": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Every element of B is mandatory; the remaining 8 − 2 = 6 elements can be chosen freely in 2^6 = 64 ways.",
+        "hi": "शेष 6 अवयवों को चुनने के तरीके = 2^6 = 64।"
+      },
+      "steps": {
+        "en": [
+          "Every element of B is mandatory; the remaining 8 − 2 = 6 elements can be chosen freely in 2^6 = 64 ways."
+        ],
+        "hi": [
+          "शेष 6 अवयवों को चुनने के तरीके = 2^6 = 64।"
+        ]
+      }
+    },
+    "maths-sets_Q265": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "2^m − 2^n = 56 = 2^3(2^3 − 1) ⇒ n = 3, m = 6, so m + n = 9.",
+        "hi": "2^m − 2^n = 56 हल करने पर m = 6, n = 3, अतः m + n = 9।"
+      },
+      "steps": {
+        "en": [
+          "2^m − 2^n = 56 = 2^3(2^3 − 1) ⇒ n = 3, m = 6, so m + n = 9."
+        ],
+        "hi": [
+          "2^m − 2^n = 56 हल करने पर m = 6, n = 3, अतः m + n = 9।"
+        ]
+      }
+    },
+    "maths-sets_Q266": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "By inclusion-exclusion, n(A ∪ B) = n(A) + n(B) − n(A ∩ B) = 25 + 35 − 14 = 46.",
+        "hi": "n(A ∪ B) = 25 + 35 − 14 = 46।"
+      },
+      "steps": {
+        "en": [
+          "By inclusion-exclusion, n(A ∪ B) = n(A) + n(B) − n(A ∩ B) = 25 + 35 − 14 = 46."
+        ],
+        "hi": [
+          "n(A ∪ B) = 25 + 35 − 14 = 46।"
+        ]
+      }
+    },
+    "maths-sets_Q267": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "A set of 4 elements has |P(S)| = 2^4 = 16 subsets.",
+        "hi": "4 अवयवों वाले समुच्चय के घात समुच्चय में 2^4 = 16 अवयव होते हैं।"
+      },
+      "steps": {
+        "en": [
+          "A set of 4 elements has |P(S)| = 2^4 = 16 subsets."
+        ],
+        "hi": [
+          "4 अवयवों वाले समुच्चय के घात समुच्चय में 2^4 = 16 अवयव होते हैं।"
+        ]
+      }
+    },
+    "maths-sets_Q268": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "n(P ∩ M) = n(P) + n(M) − n(P ∪ M) ≥ 49 + 35 − 90 = 0.",
+        "hi": "न्यूनतम सर्वनिष्ठ = 49 + 35 − 90 = 0।"
+      },
+      "steps": {
+        "en": [
+          "n(P ∩ M) = n(P) + n(M) − n(P ∪ M) ≥ 49 + 35 − 90 = 0."
+        ],
+        "hi": [
+          "न्यूनतम सर्वनिष्ठ = 49 + 35 − 90 = 0।"
+        ]
+      }
+    },
+    "maths-sets_Q269": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Every element of B is mandatory; the remaining 9 − 3 = 6 elements can be chosen freely in 2^6 = 64 ways.",
+        "hi": "शेष 6 अवयवों को चुनने के तरीके = 2^6 = 64।"
+      },
+      "steps": {
+        "en": [
+          "Every element of B is mandatory; the remaining 9 − 3 = 6 elements can be chosen freely in 2^6 = 64 ways."
+        ],
+        "hi": [
+          "शेष 6 अवयवों को चुनने के तरीके = 2^6 = 64।"
+        ]
+      }
+    },
+    "maths-sets_Q270": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "2^m − 2^n = 112 = 2^4(2^3 − 1) ⇒ n = 4, m = 7, so m + n = 11.",
+        "hi": "2^m − 2^n = 112 हल करने पर m = 7, n = 4, अतः m + n = 11।"
+      },
+      "steps": {
+        "en": [
+          "2^m − 2^n = 112 = 2^4(2^3 − 1) ⇒ n = 4, m = 7, so m + n = 11."
+        ],
+        "hi": [
+          "2^m − 2^n = 112 हल करने पर m = 7, n = 4, अतः m + n = 11।"
+        ]
+      }
+    },
+    "maths-sets_Q271": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "By inclusion-exclusion, n(A ∪ B) = n(A) + n(B) − n(A ∩ B) = 30 + 35 − 5 = 60.",
+        "hi": "n(A ∪ B) = 30 + 35 − 5 = 60।"
+      },
+      "steps": {
+        "en": [
+          "By inclusion-exclusion, n(A ∪ B) = n(A) + n(B) − n(A ∩ B) = 30 + 35 − 5 = 60."
+        ],
+        "hi": [
+          "n(A ∪ B) = 30 + 35 − 5 = 60।"
+        ]
+      }
+    },
+    "maths-sets_Q272": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "A set of 5 elements has |P(S)| = 2^5 = 32 subsets.",
+        "hi": "5 अवयवों वाले समुच्चय के घात समुच्चय में 2^5 = 32 अवयव होते हैं।"
+      },
+      "steps": {
+        "en": [
+          "A set of 5 elements has |P(S)| = 2^5 = 32 subsets."
+        ],
+        "hi": [
+          "5 अवयवों वाले समुच्चय के घात समुच्चय में 2^5 = 32 अवयव होते हैं।"
+        ]
+      }
+    },
+    "maths-sets_Q273": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "n(P ∩ M) = n(P) + n(M) − n(P ∪ M) ≥ 52 + 35 − 60 = 27.",
+        "hi": "न्यूनतम सर्वनिष्ठ = 52 + 35 − 60 = 27।"
+      },
+      "steps": {
+        "en": [
+          "n(P ∩ M) = n(P) + n(M) − n(P ∪ M) ≥ 52 + 35 − 60 = 27."
+        ],
+        "hi": [
+          "न्यूनतम सर्वनिष्ठ = 52 + 35 − 60 = 27।"
+        ]
+      }
+    },
+    "maths-sets_Q274": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Every element of B is mandatory; the remaining 10 − 4 = 6 elements can be chosen freely in 2^6 = 64 ways.",
+        "hi": "शेष 6 अवयवों को चुनने के तरीके = 2^6 = 64।"
+      },
+      "steps": {
+        "en": [
+          "Every element of B is mandatory; the remaining 10 − 4 = 6 elements can be chosen freely in 2^6 = 64 ways."
+        ],
+        "hi": [
+          "शेष 6 अवयवों को चुनने के तरीके = 2^6 = 64।"
+        ]
+      }
+    },
+    "maths-sets_Q275": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "2^m − 2^n = 30 = 2^1(2^4 − 1) ⇒ n = 1, m = 5, so m + n = 6.",
+        "hi": "2^m − 2^n = 30 हल करने पर m = 5, n = 1, अतः m + n = 6।"
+      },
+      "steps": {
+        "en": [
+          "2^m − 2^n = 30 = 2^1(2^4 − 1) ⇒ n = 1, m = 5, so m + n = 6."
+        ],
+        "hi": [
+          "2^m − 2^n = 30 हल करने पर m = 5, n = 1, अतः m + n = 6।"
+        ]
+      }
+    },
+    "maths-sets_Q276": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "By inclusion-exclusion, n(A ∪ B) = n(A) + n(B) − n(A ∩ B) = 35 + 35 − 8 = 62.",
+        "hi": "n(A ∪ B) = 35 + 35 − 8 = 62।"
+      },
+      "steps": {
+        "en": [
+          "By inclusion-exclusion, n(A ∪ B) = n(A) + n(B) − n(A ∩ B) = 35 + 35 − 8 = 62."
+        ],
+        "hi": [
+          "n(A ∪ B) = 35 + 35 − 8 = 62।"
+        ]
+      }
+    },
+    "maths-sets_Q277": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "A set of 6 elements has |P(S)| = 2^6 = 64 subsets.",
+        "hi": "6 अवयवों वाले समुच्चय के घात समुच्चय में 2^6 = 64 अवयव होते हैं।"
+      },
+      "steps": {
+        "en": [
+          "A set of 6 elements has |P(S)| = 2^6 = 64 subsets."
+        ],
+        "hi": [
+          "6 अवयवों वाले समुच्चय के घात समुच्चय में 2^6 = 64 अवयव होते हैं।"
+        ]
+      }
+    },
+    "maths-sets_Q278": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "n(P ∩ M) = n(P) + n(M) − n(P ∪ M) ≥ 40 + 39 − 70 = 9.",
+        "hi": "न्यूनतम सर्वनिष्ठ = 40 + 39 − 70 = 9।"
+      },
+      "steps": {
+        "en": [
+          "n(P ∩ M) = n(P) + n(M) − n(P ∪ M) ≥ 40 + 39 − 70 = 9."
+        ],
+        "hi": [
+          "न्यूनतम सर्वनिष्ठ = 40 + 39 − 70 = 9।"
+        ]
+      }
+    },
+    "maths-sets_Q279": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Every element of B is mandatory; the remaining 6 − 2 = 4 elements can be chosen freely in 2^4 = 16 ways.",
+        "hi": "शेष 4 अवयवों को चुनने के तरीके = 2^4 = 16।"
+      },
+      "steps": {
+        "en": [
+          "Every element of B is mandatory; the remaining 6 − 2 = 4 elements can be chosen freely in 2^4 = 16 ways."
+        ],
+        "hi": [
+          "शेष 4 अवयवों को चुनने के तरीके = 2^4 = 16।"
+        ]
+      }
+    },
+    "maths-sets_Q280": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "2^m − 2^n = 60 = 2^2(2^4 − 1) ⇒ n = 2, m = 6, so m + n = 8.",
+        "hi": "2^m − 2^n = 60 हल करने पर m = 6, n = 2, अतः m + n = 8।"
+      },
+      "steps": {
+        "en": [
+          "2^m − 2^n = 60 = 2^2(2^4 − 1) ⇒ n = 2, m = 6, so m + n = 8."
+        ],
+        "hi": [
+          "2^m − 2^n = 60 हल करने पर m = 6, n = 2, अतः m + n = 8।"
+        ]
+      }
+    },
+    "maths-sets_Q281": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "By inclusion-exclusion, n(A ∪ B) = n(A) + n(B) − n(A ∩ B) = 40 + 35 − 11 = 64.",
+        "hi": "n(A ∪ B) = 40 + 35 − 11 = 64।"
+      },
+      "steps": {
+        "en": [
+          "By inclusion-exclusion, n(A ∪ B) = n(A) + n(B) − n(A ∩ B) = 40 + 35 − 11 = 64."
+        ],
+        "hi": [
+          "n(A ∪ B) = 40 + 35 − 11 = 64।"
+        ]
+      }
+    },
+    "maths-sets_Q282": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "A set of 7 elements has |P(S)| = 2^7 = 128 subsets.",
+        "hi": "7 अवयवों वाले समुच्चय के घात समुच्चय में 2^7 = 128 अवयव होते हैं।"
+      },
+      "steps": {
+        "en": [
+          "A set of 7 elements has |P(S)| = 2^7 = 128 subsets."
+        ],
+        "hi": [
+          "7 अवयवों वाले समुच्चय के घात समुच्चय में 2^7 = 128 अवयव होते हैं।"
+        ]
+      }
+    },
+    "maths-sets_Q283": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "n(P ∩ M) = n(P) + n(M) − n(P ∪ M) ≥ 43 + 39 − 80 = 2.",
+        "hi": "न्यूनतम सर्वनिष्ठ = 43 + 39 − 80 = 2।"
+      },
+      "steps": {
+        "en": [
+          "n(P ∩ M) = n(P) + n(M) − n(P ∪ M) ≥ 43 + 39 − 80 = 2."
+        ],
+        "hi": [
+          "न्यूनतम सर्वनिष्ठ = 43 + 39 − 80 = 2।"
+        ]
+      }
+    },
+    "maths-sets_Q284": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Every element of B is mandatory; the remaining 7 − 3 = 4 elements can be chosen freely in 2^4 = 16 ways.",
+        "hi": "शेष 4 अवयवों को चुनने के तरीके = 2^4 = 16।"
+      },
+      "steps": {
+        "en": [
+          "Every element of B is mandatory; the remaining 7 − 3 = 4 elements can be chosen freely in 2^4 = 16 ways."
+        ],
+        "hi": [
+          "शेष 4 अवयवों को चुनने के तरीके = 2^4 = 16।"
+        ]
+      }
+    },
+    "maths-sets_Q285": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "2^m − 2^n = 120 = 2^3(2^4 − 1) ⇒ n = 3, m = 7, so m + n = 10.",
+        "hi": "2^m − 2^n = 120 हल करने पर m = 7, n = 3, अतः m + n = 10।"
+      },
+      "steps": {
+        "en": [
+          "2^m − 2^n = 120 = 2^3(2^4 − 1) ⇒ n = 3, m = 7, so m + n = 10."
+        ],
+        "hi": [
+          "2^m − 2^n = 120 हल करने पर m = 7, n = 3, अतः m + n = 10।"
+        ]
+      }
+    },
+    "maths-sets_Q286": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "By inclusion-exclusion, n(A ∪ B) = n(A) + n(B) − n(A ∩ B) = 45 + 35 − 14 = 66.",
+        "hi": "n(A ∪ B) = 45 + 35 − 14 = 66।"
+      },
+      "steps": {
+        "en": [
+          "By inclusion-exclusion, n(A ∪ B) = n(A) + n(B) − n(A ∩ B) = 45 + 35 − 14 = 66."
+        ],
+        "hi": [
+          "n(A ∪ B) = 45 + 35 − 14 = 66।"
+        ]
+      }
+    },
+    "maths-sets_Q287": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "A set of 8 elements has |P(S)| = 2^8 = 256 subsets.",
+        "hi": "8 अवयवों वाले समुच्चय के घात समुच्चय में 2^8 = 256 अवयव होते हैं।"
+      },
+      "steps": {
+        "en": [
+          "A set of 8 elements has |P(S)| = 2^8 = 256 subsets."
+        ],
+        "hi": [
+          "8 अवयवों वाले समुच्चय के घात समुच्चय में 2^8 = 256 अवयव होते हैं।"
+        ]
+      }
+    },
+    "maths-sets_Q288": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "n(P ∩ M) = n(P) + n(M) − n(P ∪ M) ≥ 46 + 39 − 90 = 0.",
+        "hi": "न्यूनतम सर्वनिष्ठ = 46 + 39 − 90 = 0।"
+      },
+      "steps": {
+        "en": [
+          "n(P ∩ M) = n(P) + n(M) − n(P ∪ M) ≥ 46 + 39 − 90 = 0."
+        ],
+        "hi": [
+          "न्यूनतम सर्वनिष्ठ = 46 + 39 − 90 = 0।"
+        ]
+      }
+    },
+    "maths-sets_Q289": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Every element of B is mandatory; the remaining 8 − 4 = 4 elements can be chosen freely in 2^4 = 16 ways.",
+        "hi": "शेष 4 अवयवों को चुनने के तरीके = 2^4 = 16।"
+      },
+      "steps": {
+        "en": [
+          "Every element of B is mandatory; the remaining 8 − 4 = 4 elements can be chosen freely in 2^4 = 16 ways."
+        ],
+        "hi": [
+          "शेष 4 अवयवों को चुनने के तरीके = 2^4 = 16।"
+        ]
+      }
+    },
+    "maths-sets_Q290": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "2^m − 2^n = 240 = 2^4(2^4 − 1) ⇒ n = 4, m = 8, so m + n = 12.",
+        "hi": "2^m − 2^n = 240 हल करने पर m = 8, n = 4, अतः m + n = 12।"
+      },
+      "steps": {
+        "en": [
+          "2^m − 2^n = 240 = 2^4(2^4 − 1) ⇒ n = 4, m = 8, so m + n = 12."
+        ],
+        "hi": [
+          "2^m − 2^n = 240 हल करने पर m = 8, n = 4, अतः m + n = 12।"
+        ]
+      }
+    },
+    "maths-sets_Q291": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "By inclusion-exclusion, n(A ∪ B) = n(A) + n(B) − n(A ∩ B) = 20 + 40 − 5 = 55.",
+        "hi": "n(A ∪ B) = 20 + 40 − 5 = 55।"
+      },
+      "steps": {
+        "en": [
+          "By inclusion-exclusion, n(A ∪ B) = n(A) + n(B) − n(A ∩ B) = 20 + 40 − 5 = 55."
+        ],
+        "hi": [
+          "n(A ∪ B) = 20 + 40 − 5 = 55।"
+        ]
+      }
+    },
+    "maths-sets_Q292": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "A set of 3 elements has |P(S)| = 2^3 = 8 subsets.",
+        "hi": "3 अवयवों वाले समुच्चय के घात समुच्चय में 2^3 = 8 अवयव होते हैं।"
+      },
+      "steps": {
+        "en": [
+          "A set of 3 elements has |P(S)| = 2^3 = 8 subsets."
+        ],
+        "hi": [
+          "3 अवयवों वाले समुच्चय के घात समुच्चय में 2^3 = 8 अवयव होते हैं।"
+        ]
+      }
+    },
+    "maths-sets_Q293": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "n(P ∩ M) = n(P) + n(M) − n(P ∪ M) ≥ 49 + 39 − 60 = 28.",
+        "hi": "न्यूनतम सर्वनिष्ठ = 49 + 39 − 60 = 28।"
+      },
+      "steps": {
+        "en": [
+          "n(P ∩ M) = n(P) + n(M) − n(P ∪ M) ≥ 49 + 39 − 60 = 28."
+        ],
+        "hi": [
+          "न्यूनतम सर्वनिष्ठ = 49 + 39 − 60 = 28।"
+        ]
+      }
+    },
+    "maths-sets_Q294": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Every element of B is mandatory; the remaining 9 − 2 = 7 elements can be chosen freely in 2^7 = 128 ways.",
+        "hi": "शेष 7 अवयवों को चुनने के तरीके = 2^7 = 128।"
+      },
+      "steps": {
+        "en": [
+          "Every element of B is mandatory; the remaining 9 − 2 = 7 elements can be chosen freely in 2^7 = 128 ways."
+        ],
+        "hi": [
+          "शेष 7 अवयवों को चुनने के तरीके = 2^7 = 128।"
+        ]
+      }
+    },
+    "maths-sets_Q295": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "2^m − 2^n = 2 = 2^1(2^1 − 1) ⇒ n = 1, m = 2, so m + n = 3.",
+        "hi": "2^m − 2^n = 2 हल करने पर m = 2, n = 1, अतः m + n = 3।"
+      },
+      "steps": {
+        "en": [
+          "2^m − 2^n = 2 = 2^1(2^1 − 1) ⇒ n = 1, m = 2, so m + n = 3."
+        ],
+        "hi": [
+          "2^m − 2^n = 2 हल करने पर m = 2, n = 1, अतः m + n = 3।"
+        ]
+      }
+    },
+    "maths-sets_Q296": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "By inclusion-exclusion, n(A ∪ B) = n(A) + n(B) − n(A ∩ B) = 25 + 40 − 8 = 57.",
+        "hi": "n(A ∪ B) = 25 + 40 − 8 = 57।"
+      },
+      "steps": {
+        "en": [
+          "By inclusion-exclusion, n(A ∪ B) = n(A) + n(B) − n(A ∩ B) = 25 + 40 − 8 = 57."
+        ],
+        "hi": [
+          "n(A ∪ B) = 25 + 40 − 8 = 57।"
+        ]
+      }
+    },
+    "maths-sets_Q297": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "A set of 4 elements has |P(S)| = 2^4 = 16 subsets.",
+        "hi": "4 अवयवों वाले समुच्चय के घात समुच्चय में 2^4 = 16 अवयव होते हैं।"
+      },
+      "steps": {
+        "en": [
+          "A set of 4 elements has |P(S)| = 2^4 = 16 subsets."
+        ],
+        "hi": [
+          "4 अवयवों वाले समुच्चय के घात समुच्चय में 2^4 = 16 अवयव होते हैं।"
+        ]
+      }
+    },
+    "maths-sets_Q298": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "n(P ∩ M) = n(P) + n(M) − n(P ∪ M) ≥ 52 + 39 − 70 = 21.",
+        "hi": "न्यूनतम सर्वनिष्ठ = 52 + 39 − 70 = 21।"
+      },
+      "steps": {
+        "en": [
+          "n(P ∩ M) = n(P) + n(M) − n(P ∪ M) ≥ 52 + 39 − 70 = 21."
+        ],
+        "hi": [
+          "न्यूनतम सर्वनिष्ठ = 52 + 39 − 70 = 21।"
+        ]
+      }
+    },
+    "maths-sets_Q299": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Every element of B is mandatory; the remaining 10 − 3 = 7 elements can be chosen freely in 2^7 = 128 ways.",
+        "hi": "शेष 7 अवयवों को चुनने के तरीके = 2^7 = 128।"
+      },
+      "steps": {
+        "en": [
+          "Every element of B is mandatory; the remaining 10 − 3 = 7 elements can be chosen freely in 2^7 = 128 ways."
+        ],
+        "hi": [
+          "शेष 7 अवयवों को चुनने के तरीके = 2^7 = 128।"
+        ]
+      }
+    },
+    "maths-sets_Q300": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "2^m − 2^n = 4 = 2^2(2^1 − 1) ⇒ n = 2, m = 3, so m + n = 5.",
+        "hi": "2^m − 2^n = 4 हल करने पर m = 3, n = 2, अतः m + n = 5।"
+      },
+      "steps": {
+        "en": [
+          "2^m − 2^n = 4 = 2^2(2^1 − 1) ⇒ n = 2, m = 3, so m + n = 5."
+        ],
+        "hi": [
+          "2^m − 2^n = 4 हल करने पर m = 3, n = 2, अतः m + n = 5।"
+        ]
+      }
+    }
+  }
+};
+})(window);

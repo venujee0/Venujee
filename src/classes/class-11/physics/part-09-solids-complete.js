@@ -3,7 +3,7 @@
   'use strict';
   var CH = window.VENU_CHAPTERS_DATA || [];
   var DG = window.VENU_DG || {};
-  DG['phys8_ss_i2d'] = window.VENU_I2D_SVG('stress_strain_2d');
+  DG['phys8_ss_i2d'] = '<div class="i2d" data-i2d="stress_strain_2d"></div>';
 
   function cleanTitle(str) {
     return String(str || '').replace(/^\d+(?:\.\d+)*\.?\s*/, '').replace(/\s*—\s*अवधारणा$/, '').trim();
@@ -104,20 +104,42 @@
       out += '<h3>13. ' + L('Special Cases & Short Tricks', 'Special Cases और Short Tricks') + '</h3><ul><li>' + L(info.trickEn, info.trickHi) + '</li></ul>';
       out += '<h3>14. ' + L('Common Mistakes & Conceptual Traps', 'Common Mistakes और Conceptual Traps') + '</h3><ul><li>' + L(info.trapEn, info.trapHi) + '</li></ul>';
       out += '<h3>15–17. ' + L('Practice Questions (Board + Level 1 Basic to Level 5 Mastery)', 'अभ्यास प्रश्न (Board + Level 1 से Level 5 Mastery तक)') + '</h3>';
-      [['Level 1 · Basic', L('Apply ' + info.fx[0][2] + ' directly to compute stress, strain, or modulus.', 'सीधे सूत्र से प्रतिबल, विकृति या गुणांक निकालें।'), L(info.fx[0][2], info.fx[0][2]), L(info.sEn, info.sHi)],
-       ['Level 2 · Intermediate', L('Solve a composite series/parallel wire or thermal stress problem on ' + tEn + '.', tHi + ' पर श्रेणी/समानांतर तार या ऊष्मीय प्रतिबल प्रश्न हल करें।'), L(info.trickEn, info.trickHi), L(info.sEn, info.sHi)],
-       ['Level 3 · JEE Main', L(info.qEn.replace(/^\[[^\]]+\]\s*/, ''), info.qHi.replace(/^\[[^\]]+\]\s*/, '')), L(info.rulesEn, info.rulesHi), L(info.sEn, info.sHi)],
-       ['Level 4 · JEE Advanced', L(info.qEn, info.qHi), L(info.derivEn, info.derivHi), L(info.sEn, info.sHi)],
-       ['Level 5 · Mastery', L('[Olympiad] Integrate variable tension/pressure across the body in ' + tEn + '.', '[Olympiad] ' + tHi + ' में परिवर्ती तनाव/दाब का समाकलन करें।'), L(info.derivEn, info.derivHi), L(info.sEn, info.sHi)],
-       ['Board Level', L('Define and derive the key elastic relation of ' + tEn + '.', tHi + ' की परिभाषा व मुख्य सूत्र की व्युत्पत्ति लिखें।'), L(info.defEn, info.defHi), L(info.derivEn, info.derivHi)]
-      ].forEach(function (lv, qi) {
-        out += '<article class="practice-question" data-level="' + lv[0] + '"><h4>' + L('Question ', 'प्रश्न ') + (qi + 1) + ' · ' + lv[0] + '</h4><p>' + lv[1] + '</p><details><summary>' + L('Reveal hint', 'संकेत देखें') + '</summary><p>' + lv[2] + '</p></details><details><summary>' + L('Reveal step-by-step solution', 'उत्तर व विधि देखें') + '</summary><p>' + lv[3] + '</p></details></article>';
+      
+  function getHardLevels(enTitle, hiTitle, info, isHi) {
+    var L = function (e, h) { return isHi ? h : e; };
+    var t = enTitle || '';
+    var q4En = info.qEn, q4Hi = info.qHi, s4En = info.sEn, s4Hi = info.sHi;
+    var fx0 = (info.fx && info.fx[0] && info.fx[0][2]) || '';
+    var dEn = info.defEn || '', dHi = info.defHi || '';
+    var drEn = info.derivEn || info.physEn || '', drHi = info.derivHi || info.physHi || '';
+    var trEn = info.trickEn || info.physEn || '', trHi = info.trickHi || info.physHi || '';
+    var l1En, l1Hi, l1sEn, l1sHi, l2En, l2Hi, l2sEn, l2sHi, l3En, l3Hi, l3sEn, l3sHi, l5En, l5Hi, l5sEn, l5sHi;
+    {
+      l1En = 'A wire of length 2 m and cross-section 1 mm² stretches by 1 mm under 100 N. Find Young’s modulus Y.'; l1Hi = '2 m लंबा व 1 mm² क्षेत्रफल का तार 100 N से 1 mm बढ़ता है। Y ज्ञात करें।'; l1sEn = 'Y = (100 × 2)/(10⁻⁶ × 10⁻³) = 2 × 10¹¹ Pa.'; l1sHi = 'Y = (100 × 2)/(10⁻⁶ × 10⁻³) = 2 × 10¹¹ Pa.';
+      l2En = 'Find the elastic energy stored per unit volume in a steel wire stretched by strain 0.001 (Y = 2×10¹¹ Pa).'; l2Hi = '0.001 विकृति वाले स्टील तार में प्रति एकांक आयतन संचित ऊर्जा ज्ञात करें।'; l2sEn = 'u = ½ Y ε² = 0.5 × 2×10¹¹ × 10⁻⁶ = 10⁵ J/m³.'; l2sHi = 'u = ½ Y ε² = 0.5 × 2×10¹¹ × 10⁻⁶ = 10⁵ J/m³.';
+      l3En = '[JEE Main] Two wires of identical length L and radius r, made of steel (Y₁ = 2×10¹¹ Pa) and copper (Y₂ = 1×10¹¹ Pa), are joined end-to-end and stretched by a load M. Find the ratio of elastic energy stored in steel to that in copper.'; l3Hi = '[JEE Main] समान लंबाई व त्रिज्या के स्टील (Y₁ = 2×10¹¹ Pa) व ताँबे (Y₂ = 1×10¹¹ Pa) के तार श्रेणीक्रम में जोड़कर M भार से खींचे जाते हैं। दोनों में संचित ऊर्जाओं का अनुपात ज्ञात करें।'; l3sEn = 'In series, force F and stress σ are equal! u = σ²/(2Y) ⇒ U_steel / U_copper = Y₂ / Y₁ = 1 / 2.'; l3sHi = 'In series, force F and stress σ are equal! u = σ²/(2Y) ⇒ U_steel / U_copper = Y₂ / Y₁ = 1 / 2.';
+      l5En = '[Olympiad / Irodov] A thin uniform ring of mass m, radius R, cross-section A, and Young’s modulus Y rotates in its own plane about its center with angular velocity ω. Find the radial increase ΔR and tension T in the ring.'; l5Hi = '[Olympiad / Irodov] m द्रव्यमान, R त्रिज्या, A अनुप्रस्थ काट व Y यंग गुणांक का पतला वलय अपने केंद्र के परितः ω से घूम रहा है। वलय में तनाव T तथा त्रिज्या वृद्धि ΔR ज्ञात करें।'; l5sEn = 'Element dθ has mass dm = (m/2π)dθ. Centripetal force: 2T sin(dθ/2) = dm ω² R ⇒ T dθ = (m/2π)ω²R dθ ⇒ T = m ω² R / (2π). Stress σ = T/A, strain = ΔR/R = σ/Y ⇒ ΔR = m ω² R² / (2π Y A)!'; l5sHi = 'Element dθ has mass dm = (m/2π)dθ. Centripetal force: 2T sin(dθ/2) = dm ω² R ⇒ T dθ = (m/2π)ω²R dθ ⇒ T = m ω² R / (2π). Stress σ = T/A, strain = ΔR/R = σ/Y ⇒ ΔR = m ω² R² / (2π Y A)!';
+    }
+    return [
+      ['Level 1 · Basic', L(l1En, l1Hi), L('Apply: ' + fx0, 'सूत्र लगाएँ: ' + fx0), L(l1sEn, l1sHi)],
+      ['Level 2 · Intermediate', L(l2En, l2Hi), L(trEn, trHi), L(l2sEn, l2sHi)],
+      ['Level 3 · JEE Main', L(l3En, l3Hi), L(info.rulesEn || trEn, info.rulesHi || trHi), L(l3sEn, l3sHi)],
+      ['Level 4 · JEE Advanced', L(q4En, q4Hi), L(trEn, trHi), L(s4En, s4Hi)],
+      ['Level 5 · Mastery', L(l5En, l5Hi), L(drEn, drHi), L(l5sEn, l5sHi)],
+      ['Board Level', L('State and derive the core relation of ' + enTitle + ': ' + fx0, hiTitle + ' की परिभाषा, भौतिक अर्थ और मुख्य सूत्र (' + fx0 + ') की व्युत्पत्ति लिखें।'), L(dEn, dHi), L(drEn, drHi)]
+    ];
+  }
+
+      getHardLevels(tEn, tHi, info, isHi).forEach(function (lv, qi) {
+        out += '<article class="practice-question" data-level="' + lv[0] + '"><h4>' + L('Question ', 'प्रश्न ') + (qi + 1) + ' · ' + lv[0] + '</h4><p>' + lv[1] + '</p>' +
+          '<details><summary>' + L('Reveal hint', 'संकेत देखें') + '</summary><p>' + lv[2] + '</p></details>' +
+          '<details><summary>' + L('Reveal step-by-step solution', 'उत्तर व विधि देखें') + '</summary><p>' + lv[3] + '</p></details></article>';
       });
       out += '<h3>18. ' + L('Topic Summary & Revision Notes', 'Topic का Summary और Revision Notes') + '</h3><div class="good notes-only"><ul><li>' + L(info.defEn, info.defHi) + '</li><li><b>' + L('Key Formula:', 'मुख्य सूत्र:') + '</b> ' + info.fx[0][2] + '</li></ul></div></div>';
       return out;
     }
 
-    return { h: sec.h, dg: info.dgOverride || sec.dg || null, d3: sec.d3 || null, cap: sec.cap || { en: tEn, hi: tHi }, cap3: sec.cap3 || null, visualPlan: sec.visualPlan || null, photo: sec.photo || null, body: { en: buildBody(false), hi: buildBody(true) } };
+    return { h: sec.h, dg: info.dgOverride || sec.dg || null, d3: null, cap: sec.cap || { en: tEn, hi: tHi }, cap3: null, body: { en: buildBody(false), hi: buildBody(true) } };
   }
 
   var ch8 = CH.filter(function (c) { return c.id === 'physics-mechanical-solids'; })[0];

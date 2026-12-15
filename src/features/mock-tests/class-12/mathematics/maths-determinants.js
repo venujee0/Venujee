@@ -1,1 +1,12909 @@
-(function(w){'use strict';w.VENU_CHAPTER_MOCK_BANKS=w.VENU_CHAPTER_MOCK_BANKS||{};w.VENU_CHAPTER_MOCK_BANKS["maths-determinants"]={"questions": [{"id": "maths-determinants_Q001", "difficulty": "medium", "question": {"en": "[JEE Adv] If |z − (-11 + 12i)| ≤ 6, maximum value of |z − (3 + -4i)| is:", "hi": "[JEE Adv] यदि |z − (-11 + 12i)| ≤ 6 हो, तो |z − (3 + -4i)| का अधिकतम मान है:"}, "options": [{"en": "21.26", "hi": "21.26"}, {"en": "15.26", "hi": "15.26"}, {"en": "27.26", "hi": "27.26"}, {"en": "30.26", "hi": "30.26"}]}, {"id": "maths-determinants_Q002", "difficulty": "medium", "question": {"en": "[Olympiad] Find the remainder when 4^63 is divided by prime 13:", "hi": "[ओलंपियाड] 4^63 को अभाज्य 13 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "0", "hi": "0"}, {"en": "12", "hi": "12"}, {"en": "1", "hi": "1"}, {"en": "2", "hi": "2"}]}, {"id": "maths-determinants_Q003", "difficulty": "medium", "question": {"en": "[JEE Adv] Evaluate lim(x→0) [tan(24x) − sin(24x)] / x³:", "hi": "[JEE Adv] lim(x→0) [tan(24x) − sin(24x)] / x³ का मान है:"}, "options": [{"en": "12.0", "hi": "12.0"}, {"en": "2304.0", "hi": "2304.0"}, {"en": "13824", "hi": "13824"}, {"en": "6912.0", "hi": "6912.0"}]}, {"id": "maths-determinants_Q004", "difficulty": "medium", "question": {"en": "[JEE Main] For parabola y² = 108x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 108x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "54, (27, 0)", "hi": "54, (27, 0)"}, {"en": "108, (27, 0)", "hi": "108, (27, 0)"}, {"en": "108, (0, 27)", "hi": "108, (0, 27)"}, {"en": "27, (108, 0)", "hi": "27, (108, 0)"}]}, {"id": "maths-determinants_Q005", "difficulty": "medium", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 3 dividing (13^9 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (13^9 − 1) को विभाजित करने वाली 3 की अधिकतम घात है:"}, "options": [{"en": "4", "hi": "4"}, {"en": "3", "hi": "3"}, {"en": "5", "hi": "5"}, {"en": "2", "hi": "2"}]}, {"id": "maths-determinants_Q006", "difficulty": "medium", "question": {"en": "[JEE Main] Number of ways to choose 6 objects from 14 distinct items is:", "hi": "[JEE Main] 14 भिन्न वस्तुओं में से 6 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "2162160", "hi": "2162160"}, {"en": "3017", "hi": "3017"}, {"en": "2997", "hi": "2997"}, {"en": "3003", "hi": "3003"}]}, {"id": "maths-determinants_Q007", "difficulty": "medium", "question": {"en": "[JEE Adv] If |z − (11 + 8i)| ≤ 5, maximum value of |z − (-2 + 12i)| is:", "hi": "[JEE Adv] यदि |z − (11 + 8i)| ≤ 5 हो, तो |z − (-2 + 12i)| का अधिकतम मान है:"}, "options": [{"en": "13.6", "hi": "13.6"}, {"en": "8.6", "hi": "8.6"}, {"en": "18.6", "hi": "18.6"}, {"en": "21.6", "hi": "21.6"}]}, {"id": "maths-determinants_Q008", "difficulty": "medium", "question": {"en": "[Olympiad] Find the remainder when 4^781 is divided by prime 11:", "hi": "[ओलंपियाड] 4^781 को अभाज्य 11 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "5", "hi": "5"}, {"en": "4", "hi": "4"}, {"en": "6", "hi": "6"}, {"en": "7", "hi": "7"}]}, {"id": "maths-determinants_Q009", "difficulty": "medium", "question": {"en": "[JEE Adv] Evaluate lim(x→0) [tan(20x) − sin(20x)] / x³:", "hi": "[JEE Adv] lim(x→0) [tan(20x) − sin(20x)] / x³ का मान है:"}, "options": [{"en": "1333.33", "hi": "1333.33"}, {"en": "8000", "hi": "8000"}, {"en": "4000.0", "hi": "4000.0"}, {"en": "10.0", "hi": "10.0"}]}, {"id": "maths-determinants_Q010", "difficulty": "medium", "question": {"en": "[JEE Main] For parabola y² = 56x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 56x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "28, (14, 0)", "hi": "28, (14, 0)"}, {"en": "14, (56, 0)", "hi": "14, (56, 0)"}, {"en": "56, (0, 14)", "hi": "56, (0, 14)"}, {"en": "56, (14, 0)", "hi": "56, (14, 0)"}]}, {"id": "maths-determinants_Q011", "difficulty": "medium", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 7 dividing (15^343 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (15^343 − 1) को विभाजित करने वाली 7 की अधिकतम घात है:"}, "options": [{"en": "6", "hi": "6"}, {"en": "3", "hi": "3"}, {"en": "4", "hi": "4"}, {"en": "5", "hi": "5"}]}, {"id": "maths-determinants_Q012", "difficulty": "medium", "question": {"en": "[JEE Main] Number of ways to choose 7 objects from 17 distinct items is:", "hi": "[JEE Main] 17 भिन्न वस्तुओं में से 7 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "19441", "hi": "19441"}, {"en": "19448", "hi": "19448"}, {"en": "19465", "hi": "19465"}, {"en": "98017920", "hi": "98017920"}]}, {"id": "maths-determinants_Q013", "difficulty": "medium", "question": {"en": "[JEE Adv] If |z − (-4 + -7i)| ≤ 4, maximum value of |z − (11 + 10i)| is:", "hi": "[JEE Adv] यदि |z − (-4 + -7i)| ≤ 4 हो, तो |z − (11 + 10i)| का अधिकतम मान है:"}, "options": [{"en": "26.67", "hi": "26.67"}, {"en": "18.67", "hi": "18.67"}, {"en": "22.67", "hi": "22.67"}, {"en": "29.67", "hi": "29.67"}]}, {"id": "maths-determinants_Q014", "difficulty": "medium", "question": {"en": "[Olympiad] Find the remainder when 8^1068 is divided by prime 17:", "hi": "[ओलंपियाड] 8^1068 को अभाज्य 17 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "0", "hi": "0"}, {"en": "1", "hi": "1"}, {"en": "16", "hi": "16"}, {"en": "2", "hi": "2"}]}, {"id": "maths-determinants_Q015", "difficulty": "medium", "question": {"en": "[JEE Adv] Evaluate lim(x→0) [tan(7x) − sin(7x)] / x³:", "hi": "[JEE Adv] lim(x→0) [tan(7x) − sin(7x)] / x³ का मान है:"}, "options": [{"en": "171.5", "hi": "171.5"}, {"en": "3.5", "hi": "3.5"}, {"en": "343", "hi": "343"}, {"en": "57.17", "hi": "57.17"}]}, {"id": "maths-determinants_Q016", "difficulty": "medium", "question": {"en": "[JEE Main] For parabola y² = 92x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 92x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "46, (23, 0)", "hi": "46, (23, 0)"}, {"en": "23, (92, 0)", "hi": "23, (92, 0)"}, {"en": "92, (0, 23)", "hi": "92, (0, 23)"}, {"en": "92, (23, 0)", "hi": "92, (23, 0)"}]}, {"id": "maths-determinants_Q017", "difficulty": "medium", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 5 dividing (16^125 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (16^125 − 1) को विभाजित करने वाली 5 की अधिकतम घात है:"}, "options": [{"en": "5", "hi": "5"}, {"en": "6", "hi": "6"}, {"en": "4", "hi": "4"}, {"en": "3", "hi": "3"}]}, {"id": "maths-determinants_Q018", "difficulty": "medium", "question": {"en": "[JEE Main] Number of ways to choose 5 objects from 6 distinct items is:", "hi": "[JEE Main] 6 भिन्न वस्तुओं में से 5 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "6", "hi": "6"}, {"en": "1", "hi": "1"}, {"en": "12", "hi": "12"}, {"en": "720", "hi": "720"}]}, {"id": "maths-determinants_Q019", "difficulty": "medium", "question": {"en": "[JEE Adv] If |z − (5 + -4i)| ≤ 4, maximum value of |z − (-12 + 7i)| is:", "hi": "[JEE Adv] यदि |z − (5 + -4i)| ≤ 4 हो, तो |z − (-12 + 7i)| का अधिकतम मान है:"}, "options": [{"en": "16.25", "hi": "16.25"}, {"en": "24.25", "hi": "24.25"}, {"en": "27.25", "hi": "27.25"}, {"en": "20.25", "hi": "20.25"}]}, {"id": "maths-determinants_Q020", "difficulty": "medium", "question": {"en": "[Olympiad] Find the remainder when 5^137 is divided by prime 7:", "hi": "[ओलंपियाड] 5^137 को अभाज्य 7 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "4", "hi": "4"}, {"en": "5", "hi": "5"}, {"en": "3", "hi": "3"}, {"en": "6", "hi": "6"}]}, {"id": "maths-determinants_Q021", "difficulty": "medium", "question": {"en": "[JEE Adv] Evaluate lim(x→0) [tan(19x) − sin(19x)] / x³:", "hi": "[JEE Adv] lim(x→0) [tan(19x) − sin(19x)] / x³ का मान है:"}, "options": [{"en": "1143.17", "hi": "1143.17"}, {"en": "9.5", "hi": "9.5"}, {"en": "6859", "hi": "6859"}, {"en": "3429.5", "hi": "3429.5"}]}, {"id": "maths-determinants_Q022", "difficulty": "medium", "question": {"en": "[JEE Main] For parabola y² = 140x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 140x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "140, (35, 0)", "hi": "140, (35, 0)"}, {"en": "70, (35, 0)", "hi": "70, (35, 0)"}, {"en": "35, (140, 0)", "hi": "35, (140, 0)"}, {"en": "140, (0, 35)", "hi": "140, (0, 35)"}]}, {"id": "maths-determinants_Q023", "difficulty": "medium", "question": {"en": "[JEE Main] Number of ways to choose 6 objects from 17 distinct items is:", "hi": "[JEE Main] 17 भिन्न वस्तुओं में से 6 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "12376", "hi": "12376"}, {"en": "12393", "hi": "12393"}, {"en": "8910720", "hi": "8910720"}, {"en": "12370", "hi": "12370"}]}, {"id": "maths-determinants_Q024", "difficulty": "medium", "question": {"en": "[JEE Adv] If |z − (3 + -1i)| ≤ 4, maximum value of |z − (0 + -12i)| is:", "hi": "[JEE Adv] यदि |z − (3 + -1i)| ≤ 4 हो, तो |z − (0 + -12i)| का अधिकतम मान है:"}, "options": [{"en": "7.4", "hi": "7.4"}, {"en": "15.4", "hi": "15.4"}, {"en": "18.4", "hi": "18.4"}, {"en": "11.4", "hi": "11.4"}]}, {"id": "maths-determinants_Q025", "difficulty": "medium", "question": {"en": "[Olympiad] Find the remainder when 8^85 is divided by prime 13:", "hi": "[ओलंपियाड] 8^85 को अभाज्य 13 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "9", "hi": "9"}, {"en": "8", "hi": "8"}, {"en": "11", "hi": "11"}, {"en": "10", "hi": "10"}]}, {"id": "maths-determinants_Q026", "difficulty": "medium", "question": {"en": "[JEE Adv] Evaluate lim(x→0) [tan(9x) − sin(9x)] / x³:", "hi": "[JEE Adv] lim(x→0) [tan(9x) − sin(9x)] / x³ का मान है:"}, "options": [{"en": "729", "hi": "729"}, {"en": "364.5", "hi": "364.5"}, {"en": "121.5", "hi": "121.5"}, {"en": "4.5", "hi": "4.5"}]}, {"id": "maths-determinants_Q027", "difficulty": "medium", "question": {"en": "[JEE Main] For parabola y² = 136x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 136x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "34, (136, 0)", "hi": "34, (136, 0)"}, {"en": "136, (34, 0)", "hi": "136, (34, 0)"}, {"en": "136, (0, 34)", "hi": "136, (0, 34)"}, {"en": "68, (34, 0)", "hi": "68, (34, 0)"}]}, {"id": "maths-determinants_Q028", "difficulty": "medium", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 7 dividing (8^2401 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (8^2401 − 1) को विभाजित करने वाली 7 की अधिकतम घात है:"}, "options": [{"en": "7", "hi": "7"}, {"en": "4", "hi": "4"}, {"en": "5", "hi": "5"}, {"en": "6", "hi": "6"}]}, {"id": "maths-determinants_Q029", "difficulty": "medium", "question": {"en": "[JEE Adv] If |z − (-3 + 5i)| ≤ 3, maximum value of |z − (8 + 1i)| is:", "hi": "[JEE Adv] यदि |z − (-3 + 5i)| ≤ 3 हो, तो |z − (8 + 1i)| का अधिकतम मान है:"}, "options": [{"en": "11.7", "hi": "11.7"}, {"en": "14.7", "hi": "14.7"}, {"en": "8.7", "hi": "8.7"}, {"en": "17.7", "hi": "17.7"}]}, {"id": "maths-determinants_Q030", "difficulty": "medium", "question": {"en": "[Olympiad] Find the remainder when 3^877 is divided by prime 13:", "hi": "[ओलंपियाड] 3^877 को अभाज्य 13 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "3", "hi": "3"}, {"en": "5", "hi": "5"}, {"en": "4", "hi": "4"}, {"en": "6", "hi": "6"}]}, {"id": "maths-determinants_Q031", "difficulty": "medium", "question": {"en": "[JEE Main] For parabola y² = 68x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 68x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "34, (17, 0)", "hi": "34, (17, 0)"}, {"en": "68, (17, 0)", "hi": "68, (17, 0)"}, {"en": "17, (68, 0)", "hi": "17, (68, 0)"}, {"en": "68, (0, 17)", "hi": "68, (0, 17)"}]}, {"id": "maths-determinants_Q032", "difficulty": "medium", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 3 dividing (16^3 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (16^3 − 1) को विभाजित करने वाली 3 की अधिकतम घात है:"}, "options": [{"en": "2", "hi": "2"}, {"en": "1", "hi": "1"}, {"en": "4", "hi": "4"}, {"en": "3", "hi": "3"}]}, {"id": "maths-determinants_Q033", "difficulty": "medium", "question": {"en": "[JEE Main] Number of ways to choose 3 objects from 6 distinct items is:", "hi": "[JEE Main] 6 भिन्न वस्तुओं में से 3 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "26", "hi": "26"}, {"en": "20", "hi": "20"}, {"en": "17", "hi": "17"}, {"en": "120", "hi": "120"}]}, {"id": "maths-determinants_Q034", "difficulty": "medium", "question": {"en": "[JEE Adv] If |z − (-6 + -7i)| ≤ 6, maximum value of |z − (1 + 6i)| is:", "hi": "[JEE Adv] यदि |z − (-6 + -7i)| ≤ 6 हो, तो |z − (1 + 6i)| का अधिकतम मान है:"}, "options": [{"en": "8.76", "hi": "8.76"}, {"en": "14.76", "hi": "14.76"}, {"en": "20.76", "hi": "20.76"}, {"en": "23.76", "hi": "23.76"}]}, {"id": "maths-determinants_Q035", "difficulty": "medium", "question": {"en": "[Olympiad] Find the remainder when 9^957 is divided by prime 13:", "hi": "[ओलंपियाड] 9^957 को अभाज्य 13 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "1", "hi": "1"}, {"en": "2", "hi": "2"}, {"en": "4", "hi": "4"}, {"en": "3", "hi": "3"}]}, {"id": "maths-determinants_Q036", "difficulty": "medium", "question": {"en": "[JEE Adv] Evaluate lim(x→0) [tan(10x) − sin(10x)] / x³:", "hi": "[JEE Adv] lim(x→0) [tan(10x) − sin(10x)] / x³ का मान है:"}, "options": [{"en": "5.0", "hi": "5.0"}, {"en": "166.67", "hi": "166.67"}, {"en": "1000", "hi": "1000"}, {"en": "500.0", "hi": "500.0"}]}, {"id": "maths-determinants_Q037", "difficulty": "medium", "question": {"en": "[JEE Main] For parabola y² = 172x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 172x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "86, (43, 0)", "hi": "86, (43, 0)"}, {"en": "172, (0, 43)", "hi": "172, (0, 43)"}, {"en": "43, (172, 0)", "hi": "43, (172, 0)"}, {"en": "172, (43, 0)", "hi": "172, (43, 0)"}]}, {"id": "maths-determinants_Q038", "difficulty": "medium", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 3 dividing (4^27 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (4^27 − 1) को विभाजित करने वाली 3 की अधिकतम घात है:"}, "options": [{"en": "6", "hi": "6"}, {"en": "5", "hi": "5"}, {"en": "4", "hi": "4"}, {"en": "3", "hi": "3"}]}, {"id": "maths-determinants_Q039", "difficulty": "medium", "question": {"en": "[JEE Main] Number of ways to choose 6 objects from 10 distinct items is:", "hi": "[JEE Main] 10 भिन्न वस्तुओं में से 6 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "210", "hi": "210"}, {"en": "151200", "hi": "151200"}, {"en": "220", "hi": "220"}, {"en": "204", "hi": "204"}]}, {"id": "maths-determinants_Q040", "difficulty": "medium", "question": {"en": "[JEE Adv] If |z − (3 + 0i)| ≤ 1, maximum value of |z − (4 + 10i)| is:", "hi": "[JEE Adv] यदि |z − (3 + 0i)| ≤ 1 हो, तो |z − (4 + 10i)| का अधिकतम मान है:"}, "options": [{"en": "9.05", "hi": "9.05"}, {"en": "10.05", "hi": "10.05"}, {"en": "11.05", "hi": "11.05"}, {"en": "14.05", "hi": "14.05"}]}, {"id": "maths-determinants_Q041", "difficulty": "medium", "question": {"en": "[Olympiad] Find the remainder when 8^316 is divided by prime 13:", "hi": "[ओलंपियाड] 8^316 को अभाज्य 13 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "4", "hi": "4"}, {"en": "1", "hi": "1"}, {"en": "3", "hi": "3"}, {"en": "2", "hi": "2"}]}, {"id": "maths-determinants_Q042", "difficulty": "medium", "question": {"en": "[JEE Adv] Evaluate lim(x→0) [tan(21x) − sin(21x)] / x³:", "hi": "[JEE Adv] lim(x→0) [tan(21x) − sin(21x)] / x³ का मान है:"}, "options": [{"en": "4630.5", "hi": "4630.5"}, {"en": "9261", "hi": "9261"}, {"en": "1543.5", "hi": "1543.5"}, {"en": "10.5", "hi": "10.5"}]}, {"id": "maths-determinants_Q043", "difficulty": "medium", "question": {"en": "[JEE Main] For parabola y² = 76x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 76x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "76, (19, 0)", "hi": "76, (19, 0)"}, {"en": "19, (76, 0)", "hi": "19, (76, 0)"}, {"en": "38, (19, 0)", "hi": "38, (19, 0)"}, {"en": "76, (0, 19)", "hi": "76, (0, 19)"}]}, {"id": "maths-determinants_Q044", "difficulty": "medium", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 3 dividing (4^3 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (4^3 − 1) को विभाजित करने वाली 3 की अधिकतम घात है:"}, "options": [{"en": "4", "hi": "4"}, {"en": "3", "hi": "3"}, {"en": "1", "hi": "1"}, {"en": "2", "hi": "2"}]}, {"id": "maths-determinants_Q045", "difficulty": "medium", "question": {"en": "[JEE Main] Number of ways to choose 2 objects from 8 distinct items is:", "hi": "[JEE Main] 8 भिन्न वस्तुओं में से 2 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "28", "hi": "28"}, {"en": "56", "hi": "56"}, {"en": "36", "hi": "36"}, {"en": "26", "hi": "26"}]}, {"id": "maths-determinants_Q046", "difficulty": "medium", "question": {"en": "[JEE Adv] If |z − (11 + -1i)| ≤ 1, maximum value of |z − (7 + 5i)| is:", "hi": "[JEE Adv] यदि |z − (11 + -1i)| ≤ 1 हो, तो |z − (7 + 5i)| का अधिकतम मान है:"}, "options": [{"en": "7.21", "hi": "7.21"}, {"en": "6.21", "hi": "6.21"}, {"en": "11.21", "hi": "11.21"}, {"en": "8.21", "hi": "8.21"}]}, {"id": "maths-determinants_Q047", "difficulty": "medium", "question": {"en": "[Olympiad] Find the remainder when 2^107 is divided by prime 5:", "hi": "[ओलंपियाड] 2^107 को अभाज्य 5 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "3", "hi": "3"}, {"en": "0", "hi": "0"}, {"en": "1", "hi": "1"}, {"en": "4", "hi": "4"}]}, {"id": "maths-determinants_Q048", "difficulty": "medium", "question": {"en": "[JEE Adv] Evaluate lim(x→0) [tan(16x) − sin(16x)] / x³:", "hi": "[JEE Adv] lim(x→0) [tan(16x) − sin(16x)] / x³ का मान है:"}, "options": [{"en": "2048.0", "hi": "2048.0"}, {"en": "4096", "hi": "4096"}, {"en": "682.67", "hi": "682.67"}, {"en": "8.0", "hi": "8.0"}]}, {"id": "maths-determinants_Q049", "difficulty": "medium", "question": {"en": "[JEE Main] For parabola y² = 60x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 60x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "60, (0, 15)", "hi": "60, (0, 15)"}, {"en": "15, (60, 0)", "hi": "15, (60, 0)"}, {"en": "60, (15, 0)", "hi": "60, (15, 0)"}, {"en": "30, (15, 0)", "hi": "30, (15, 0)"}]}, {"id": "maths-determinants_Q050", "difficulty": "medium", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 5 dividing (21^625 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (21^625 − 1) को विभाजित करने वाली 5 की अधिकतम घात है:"}, "options": [{"en": "7", "hi": "7"}, {"en": "6", "hi": "6"}, {"en": "4", "hi": "4"}, {"en": "5", "hi": "5"}]}, {"id": "maths-determinants_Q051", "difficulty": "medium", "question": {"en": "[JEE Main] Number of ways to choose 6 objects from 12 distinct items is:", "hi": "[JEE Main] 12 भिन्न वस्तुओं में से 6 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "918", "hi": "918"}, {"en": "924", "hi": "924"}, {"en": "665280", "hi": "665280"}, {"en": "936", "hi": "936"}]}, {"id": "maths-determinants_Q052", "difficulty": "medium", "question": {"en": "[JEE Adv] If |z − (10 + -6i)| ≤ 3, maximum value of |z − (6 + 12i)| is:", "hi": "[JEE Adv] यदि |z − (10 + -6i)| ≤ 3 हो, तो |z − (6 + 12i)| का अधिकतम मान है:"}, "options": [{"en": "15.44", "hi": "15.44"}, {"en": "24.44", "hi": "24.44"}, {"en": "18.44", "hi": "18.44"}, {"en": "21.44", "hi": "21.44"}]}, {"id": "maths-determinants_Q053", "difficulty": "medium", "question": {"en": "[Olympiad] Find the remainder when 5^929 is divided by prime 13:", "hi": "[ओलंपियाड] 5^929 को अभाज्य 13 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "5", "hi": "5"}, {"en": "8", "hi": "8"}, {"en": "7", "hi": "7"}, {"en": "6", "hi": "6"}]}, {"id": "maths-determinants_Q054", "difficulty": "medium", "question": {"en": "[JEE Main] For parabola y² = 120x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 120x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "120, (30, 0)", "hi": "120, (30, 0)"}, {"en": "60, (30, 0)", "hi": "60, (30, 0)"}, {"en": "30, (120, 0)", "hi": "30, (120, 0)"}, {"en": "120, (0, 30)", "hi": "120, (0, 30)"}]}, {"id": "maths-determinants_Q055", "difficulty": "medium", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 7 dividing (36^49 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (36^49 − 1) को विभाजित करने वाली 7 की अधिकतम घात है:"}, "options": [{"en": "3", "hi": "3"}, {"en": "2", "hi": "2"}, {"en": "4", "hi": "4"}, {"en": "5", "hi": "5"}]}, {"id": "maths-determinants_Q056", "difficulty": "medium", "question": {"en": "[JEE Main] Number of ways to choose 3 objects from 8 distinct items is:", "hi": "[JEE Main] 8 भिन्न वस्तुओं में से 3 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "64", "hi": "64"}, {"en": "336", "hi": "336"}, {"en": "53", "hi": "53"}, {"en": "56", "hi": "56"}]}, {"id": "maths-determinants_Q057", "difficulty": "medium", "question": {"en": "[JEE Adv] If |z − (11 + 3i)| ≤ 4, maximum value of |z − (-11 + 9i)| is:", "hi": "[JEE Adv] यदि |z − (11 + 3i)| ≤ 4 हो, तो |z − (-11 + 9i)| का अधिकतम मान है:"}, "options": [{"en": "22.8", "hi": "22.8"}, {"en": "18.8", "hi": "18.8"}, {"en": "26.8", "hi": "26.8"}, {"en": "29.8", "hi": "29.8"}]}, {"id": "maths-determinants_Q058", "difficulty": "medium", "question": {"en": "[Olympiad] Find the remainder when 3^485 is divided by prime 13:", "hi": "[ओलंपियाड] 3^485 को अभाज्य 13 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "9", "hi": "9"}, {"en": "12", "hi": "12"}, {"en": "11", "hi": "11"}, {"en": "10", "hi": "10"}]}, {"id": "maths-determinants_Q059", "difficulty": "medium", "question": {"en": "[JEE Main] For parabola y² = 176x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 176x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "176, (0, 44)", "hi": "176, (0, 44)"}, {"en": "44, (176, 0)", "hi": "44, (176, 0)"}, {"en": "88, (44, 0)", "hi": "88, (44, 0)"}, {"en": "176, (44, 0)", "hi": "176, (44, 0)"}]}, {"id": "maths-determinants_Q060", "difficulty": "medium", "question": {"en": "[JEE Adv] If |z − (-2 + -4i)| ≤ 6, maximum value of |z − (1 + 7i)| is:", "hi": "[JEE Adv] यदि |z − (-2 + -4i)| ≤ 6 हो, तो |z − (1 + 7i)| का अधिकतम मान है:"}, "options": [{"en": "5.4", "hi": "5.4"}, {"en": "20.4", "hi": "20.4"}, {"en": "11.4", "hi": "11.4"}, {"en": "17.4", "hi": "17.4"}]}, {"id": "maths-determinants_Q061", "difficulty": "hard", "question": {"en": "[Olympiad] Find the remainder when 5^448 is divided by prime 7:", "hi": "[ओलंपियाड] 5^448 को अभाज्य 7 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "2", "hi": "2"}, {"en": "4", "hi": "4"}, {"en": "5", "hi": "5"}, {"en": "3", "hi": "3"}]}, {"id": "maths-determinants_Q062", "difficulty": "hard", "question": {"en": "[JEE Adv] Evaluate lim(x→0) [tan(15x) − sin(15x)] / x³:", "hi": "[JEE Adv] lim(x→0) [tan(15x) − sin(15x)] / x³ का मान है:"}, "options": [{"en": "562.5", "hi": "562.5"}, {"en": "7.5", "hi": "7.5"}, {"en": "1687.5", "hi": "1687.5"}, {"en": "3375", "hi": "3375"}]}, {"id": "maths-determinants_Q063", "difficulty": "hard", "question": {"en": "[JEE Main] For parabola y² = 72x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 72x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "18, (72, 0)", "hi": "18, (72, 0)"}, {"en": "72, (18, 0)", "hi": "72, (18, 0)"}, {"en": "36, (18, 0)", "hi": "36, (18, 0)"}, {"en": "72, (0, 18)", "hi": "72, (0, 18)"}]}, {"id": "maths-determinants_Q064", "difficulty": "hard", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 7 dividing (36^7 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (36^7 − 1) को विभाजित करने वाली 7 की अधिकतम घात है:"}, "options": [{"en": "2", "hi": "2"}, {"en": "1", "hi": "1"}, {"en": "4", "hi": "4"}, {"en": "3", "hi": "3"}]}, {"id": "maths-determinants_Q065", "difficulty": "hard", "question": {"en": "[JEE Main] Number of ways to choose 4 objects from 9 distinct items is:", "hi": "[JEE Main] 9 भिन्न वस्तुओं में से 4 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "3024", "hi": "3024"}, {"en": "135", "hi": "135"}, {"en": "126", "hi": "126"}, {"en": "122", "hi": "122"}]}, {"id": "maths-determinants_Q066", "difficulty": "hard", "question": {"en": "[JEE Adv] If |z − (8 + -3i)| ≤ 5, maximum value of |z − (-5 + -12i)| is:", "hi": "[JEE Adv] यदि |z − (8 + -3i)| ≤ 5 हो, तो |z − (-5 + -12i)| का अधिकतम मान है:"}, "options": [{"en": "15.81", "hi": "15.81"}, {"en": "20.81", "hi": "20.81"}, {"en": "10.81", "hi": "10.81"}, {"en": "23.81", "hi": "23.81"}]}, {"id": "maths-determinants_Q067", "difficulty": "hard", "question": {"en": "[Olympiad] Find the remainder when 14^1187 is divided by prime 19:", "hi": "[ओलंपियाड] 14^1187 को अभाज्य 19 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "17", "hi": "17"}, {"en": "16", "hi": "16"}, {"en": "18", "hi": "18"}, {"en": "15", "hi": "15"}]}, {"id": "maths-determinants_Q068", "difficulty": "hard", "question": {"en": "[JEE Adv] Evaluate lim(x→0) [tan(22x) − sin(22x)] / x³:", "hi": "[JEE Adv] lim(x→0) [tan(22x) − sin(22x)] / x³ का मान है:"}, "options": [{"en": "10648", "hi": "10648"}, {"en": "5324.0", "hi": "5324.0"}, {"en": "1774.67", "hi": "1774.67"}, {"en": "11.0", "hi": "11.0"}]}, {"id": "maths-determinants_Q069", "difficulty": "hard", "question": {"en": "[JEE Main] For parabola y² = 112x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 112x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "112, (28, 0)", "hi": "112, (28, 0)"}, {"en": "112, (0, 28)", "hi": "112, (0, 28)"}, {"en": "28, (112, 0)", "hi": "28, (112, 0)"}, {"en": "56, (28, 0)", "hi": "56, (28, 0)"}]}, {"id": "maths-determinants_Q070", "difficulty": "hard", "question": {"en": "[JEE Main] Number of ways to choose 7 objects from 15 distinct items is:", "hi": "[JEE Main] 15 भिन्न वस्तुओं में से 7 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "6450", "hi": "6450"}, {"en": "32432400", "hi": "32432400"}, {"en": "6435", "hi": "6435"}, {"en": "6428", "hi": "6428"}]}, {"id": "maths-determinants_Q071", "difficulty": "hard", "question": {"en": "[JEE Adv] If |z − (11 + -11i)| ≤ 1, maximum value of |z − (8 + 10i)| is:", "hi": "[JEE Adv] यदि |z − (11 + -11i)| ≤ 1 हो, तो |z − (8 + 10i)| का अधिकतम मान है:"}, "options": [{"en": "25.21", "hi": "25.21"}, {"en": "22.21", "hi": "22.21"}, {"en": "20.21", "hi": "20.21"}, {"en": "21.21", "hi": "21.21"}]}, {"id": "maths-determinants_Q072", "difficulty": "hard", "question": {"en": "[Olympiad] Find the remainder when 9^1108 is divided by prime 17:", "hi": "[ओलंपियाड] 9^1108 को अभाज्य 17 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "1", "hi": "1"}, {"en": "2", "hi": "2"}, {"en": "16", "hi": "16"}, {"en": "0", "hi": "0"}]}, {"id": "maths-determinants_Q073", "difficulty": "hard", "question": {"en": "[JEE Adv] Evaluate lim(x→0) [tan(25x) − sin(25x)] / x³:", "hi": "[JEE Adv] lim(x→0) [tan(25x) − sin(25x)] / x³ का मान है:"}, "options": [{"en": "7812.5", "hi": "7812.5"}, {"en": "2604.17", "hi": "2604.17"}, {"en": "12.5", "hi": "12.5"}, {"en": "15625", "hi": "15625"}]}, {"id": "maths-determinants_Q074", "difficulty": "hard", "question": {"en": "[JEE Main] For parabola y² = 156x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 156x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "39, (156, 0)", "hi": "39, (156, 0)"}, {"en": "156, (0, 39)", "hi": "156, (0, 39)"}, {"en": "78, (39, 0)", "hi": "78, (39, 0)"}, {"en": "156, (39, 0)", "hi": "156, (39, 0)"}]}, {"id": "maths-determinants_Q075", "difficulty": "hard", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 3 dividing (16^9 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (16^9 − 1) को विभाजित करने वाली 3 की अधिकतम घात है:"}, "options": [{"en": "5", "hi": "5"}, {"en": "2", "hi": "2"}, {"en": "3", "hi": "3"}, {"en": "4", "hi": "4"}]}, {"id": "maths-determinants_Q076", "difficulty": "hard", "question": {"en": "[JEE Main] Number of ways to choose 4 objects from 15 distinct items is:", "hi": "[JEE Main] 15 भिन्न वस्तुओं में से 4 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "1365", "hi": "1365"}, {"en": "32760", "hi": "32760"}, {"en": "1380", "hi": "1380"}, {"en": "1361", "hi": "1361"}]}, {"id": "maths-determinants_Q077", "difficulty": "hard", "question": {"en": "[JEE Adv] If |z − (5 + 1i)| ≤ 1, maximum value of |z − (-1 + 4i)| is:", "hi": "[JEE Adv] यदि |z − (5 + 1i)| ≤ 1 हो, तो |z − (-1 + 4i)| का अधिकतम मान है:"}, "options": [{"en": "10.71", "hi": "10.71"}, {"en": "5.71", "hi": "5.71"}, {"en": "7.71", "hi": "7.71"}, {"en": "6.71", "hi": "6.71"}]}, {"id": "maths-determinants_Q078", "difficulty": "hard", "question": {"en": "[Olympiad] Find the remainder when 8^901 is divided by prime 17:", "hi": "[ओलंपियाड] 8^901 को अभाज्य 17 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "10", "hi": "10"}, {"en": "9", "hi": "9"}, {"en": "11", "hi": "11"}, {"en": "12", "hi": "12"}]}, {"id": "maths-determinants_Q079", "difficulty": "hard", "question": {"en": "[JEE Adv] Evaluate lim(x→0) [tan(8x) − sin(8x)] / x³:", "hi": "[JEE Adv] lim(x→0) [tan(8x) − sin(8x)] / x³ का मान है:"}, "options": [{"en": "85.33", "hi": "85.33"}, {"en": "512", "hi": "512"}, {"en": "256.0", "hi": "256.0"}, {"en": "4.0", "hi": "4.0"}]}, {"id": "maths-determinants_Q080", "difficulty": "hard", "question": {"en": "[JEE Main] For parabola y² = 152x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 152x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "76, (38, 0)", "hi": "76, (38, 0)"}, {"en": "152, (38, 0)", "hi": "152, (38, 0)"}, {"en": "38, (152, 0)", "hi": "38, (152, 0)"}, {"en": "152, (0, 38)", "hi": "152, (0, 38)"}]}, {"id": "maths-determinants_Q081", "difficulty": "hard", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 7 dividing (36^2401 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (36^2401 − 1) को विभाजित करने वाली 7 की अधिकतम घात है:"}, "options": [{"en": "6", "hi": "6"}, {"en": "7", "hi": "7"}, {"en": "5", "hi": "5"}, {"en": "4", "hi": "4"}]}, {"id": "maths-determinants_Q082", "difficulty": "hard", "question": {"en": "[JEE Main] Number of ways to choose 6 objects from 16 distinct items is:", "hi": "[JEE Main] 16 भिन्न वस्तुओं में से 6 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "5765760", "hi": "5765760"}, {"en": "8024", "hi": "8024"}, {"en": "8002", "hi": "8002"}, {"en": "8008", "hi": "8008"}]}, {"id": "maths-determinants_Q083", "difficulty": "hard", "question": {"en": "[JEE Adv] If |z − (-3 + 1i)| ≤ 4, maximum value of |z − (-11 + 11i)| is:", "hi": "[JEE Adv] यदि |z − (-3 + 1i)| ≤ 4 हो, तो |z − (-11 + 11i)| का अधिकतम मान है:"}, "options": [{"en": "19.81", "hi": "19.81"}, {"en": "12.81", "hi": "12.81"}, {"en": "16.81", "hi": "16.81"}, {"en": "8.81", "hi": "8.81"}]}, {"id": "maths-determinants_Q084", "difficulty": "hard", "question": {"en": "[Olympiad] Find the remainder when 4^178 is divided by prime 5:", "hi": "[ओलंपियाड] 4^178 को अभाज्य 5 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "3", "hi": "3"}, {"en": "2", "hi": "2"}, {"en": "4", "hi": "4"}, {"en": "1", "hi": "1"}]}, {"id": "maths-determinants_Q085", "difficulty": "hard", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 5 dividing (6^625 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (6^625 − 1) को विभाजित करने वाली 5 की अधिकतम घात है:"}, "options": [{"en": "5", "hi": "5"}, {"en": "6", "hi": "6"}, {"en": "7", "hi": "7"}, {"en": "4", "hi": "4"}]}, {"id": "maths-determinants_Q086", "difficulty": "hard", "question": {"en": "[JEE Adv] If |z − (3 + -8i)| ≤ 1, maximum value of |z − (-6 + 9i)| is:", "hi": "[JEE Adv] यदि |z − (3 + -8i)| ≤ 1 हो, तो |z − (-6 + 9i)| का अधिकतम मान है:"}, "options": [{"en": "18.24", "hi": "18.24"}, {"en": "20.24", "hi": "20.24"}, {"en": "19.24", "hi": "19.24"}, {"en": "23.24", "hi": "23.24"}]}, {"id": "maths-determinants_Q087", "difficulty": "hard", "question": {"en": "[Olympiad] Find the remainder when 16^683 is divided by prime 17:", "hi": "[ओलंपियाड] 16^683 को अभाज्य 17 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "0", "hi": "0"}, {"en": "16", "hi": "16"}, {"en": "1", "hi": "1"}, {"en": "2", "hi": "2"}]}, {"id": "maths-determinants_Q088", "difficulty": "hard", "question": {"en": "[JEE Adv] Evaluate lim(x→0) [tan(4x) − sin(4x)] / x³:", "hi": "[JEE Adv] lim(x→0) [tan(4x) − sin(4x)] / x³ का मान है:"}, "options": [{"en": "32.0", "hi": "32.0"}, {"en": "64", "hi": "64"}, {"en": "2.0", "hi": "2.0"}, {"en": "10.67", "hi": "10.67"}]}, {"id": "maths-determinants_Q089", "difficulty": "hard", "question": {"en": "[JEE Main] For parabola y² = 16x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 16x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "16, (4, 0)", "hi": "16, (4, 0)"}, {"en": "4, (16, 0)", "hi": "4, (16, 0)"}, {"en": "8, (4, 0)", "hi": "8, (4, 0)"}, {"en": "16, (0, 4)", "hi": "16, (0, 4)"}]}, {"id": "maths-determinants_Q090", "difficulty": "hard", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 11 dividing (34^14641 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (34^14641 − 1) को विभाजित करने वाली 11 की अधिकतम घात है:"}, "options": [{"en": "7", "hi": "7"}, {"en": "6", "hi": "6"}, {"en": "5", "hi": "5"}, {"en": "4", "hi": "4"}]}, {"id": "maths-determinants_Q091", "difficulty": "hard", "question": {"en": "[JEE Main] Number of ways to choose 3 objects from 10 distinct items is:", "hi": "[JEE Main] 10 भिन्न वस्तुओं में से 3 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "720", "hi": "720"}, {"en": "120", "hi": "120"}, {"en": "117", "hi": "117"}, {"en": "130", "hi": "130"}]}, {"id": "maths-determinants_Q092", "difficulty": "hard", "question": {"en": "[JEE Adv] If |z − (2 + -9i)| ≤ 6, maximum value of |z − (7 + 6i)| is:", "hi": "[JEE Adv] यदि |z − (2 + -9i)| ≤ 6 हो, तो |z − (7 + 6i)| का अधिकतम मान है:"}, "options": [{"en": "24.81", "hi": "24.81"}, {"en": "21.81", "hi": "21.81"}, {"en": "15.81", "hi": "15.81"}, {"en": "9.81", "hi": "9.81"}]}, {"id": "maths-determinants_Q093", "difficulty": "hard", "question": {"en": "[Olympiad] Find the remainder when 3^263 is divided by prime 7:", "hi": "[ओलंपियाड] 3^263 को अभाज्य 7 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "1", "hi": "1"}, {"en": "0", "hi": "0"}, {"en": "6", "hi": "6"}, {"en": "5", "hi": "5"}]}, {"id": "maths-determinants_Q094", "difficulty": "hard", "question": {"en": "[JEE Adv] Evaluate lim(x→0) [tan(14x) − sin(14x)] / x³:", "hi": "[JEE Adv] lim(x→0) [tan(14x) − sin(14x)] / x³ का मान है:"}, "options": [{"en": "7.0", "hi": "7.0"}, {"en": "457.33", "hi": "457.33"}, {"en": "2744", "hi": "2744"}, {"en": "1372.0", "hi": "1372.0"}]}, {"id": "maths-determinants_Q095", "difficulty": "hard", "question": {"en": "[JEE Main] Number of ways to choose 7 objects from 10 distinct items is:", "hi": "[JEE Main] 10 भिन्न वस्तुओं में से 7 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "120", "hi": "120"}, {"en": "113", "hi": "113"}, {"en": "604800", "hi": "604800"}, {"en": "130", "hi": "130"}]}, {"id": "maths-determinants_Q096", "difficulty": "hard", "question": {"en": "[JEE Adv] If |z − (-6 + -9i)| ≤ 2, maximum value of |z − (-12 + 2i)| is:", "hi": "[JEE Adv] यदि |z − (-6 + -9i)| ≤ 2 हो, तो |z − (-12 + 2i)| का अधिकतम मान है:"}, "options": [{"en": "17.53", "hi": "17.53"}, {"en": "10.53", "hi": "10.53"}, {"en": "12.53", "hi": "12.53"}, {"en": "14.53", "hi": "14.53"}]}, {"id": "maths-determinants_Q097", "difficulty": "hard", "question": {"en": "[Olympiad] Find the remainder when 5^459 is divided by prime 7:", "hi": "[ओलंपियाड] 5^459 को अभाज्य 7 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "2", "hi": "2"}, {"en": "6", "hi": "6"}, {"en": "1", "hi": "1"}, {"en": "0", "hi": "0"}]}, {"id": "maths-determinants_Q098", "difficulty": "hard", "question": {"en": "[JEE Adv] Evaluate lim(x→0) [tan(5x) − sin(5x)] / x³:", "hi": "[JEE Adv] lim(x→0) [tan(5x) − sin(5x)] / x³ का मान है:"}, "options": [{"en": "2.5", "hi": "2.5"}, {"en": "62.5", "hi": "62.5"}, {"en": "125", "hi": "125"}, {"en": "20.83", "hi": "20.83"}]}, {"id": "maths-determinants_Q099", "difficulty": "hard", "question": {"en": "[JEE Main] For parabola y² = 52x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 52x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "52, (0, 13)", "hi": "52, (0, 13)"}, {"en": "52, (13, 0)", "hi": "52, (13, 0)"}, {"en": "26, (13, 0)", "hi": "26, (13, 0)"}, {"en": "13, (52, 0)", "hi": "13, (52, 0)"}]}, {"id": "maths-determinants_Q100", "difficulty": "hard", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 3 dividing (16^27 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (16^27 − 1) को विभाजित करने वाली 3 की अधिकतम घात है:"}, "options": [{"en": "5", "hi": "5"}, {"en": "3", "hi": "3"}, {"en": "4", "hi": "4"}, {"en": "6", "hi": "6"}]}, {"id": "maths-determinants_Q101", "difficulty": "hard", "question": {"en": "[JEE Main] Number of ways to choose 3 objects from 7 distinct items is:", "hi": "[JEE Main] 7 भिन्न वस्तुओं में से 3 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "210", "hi": "210"}, {"en": "35", "hi": "35"}, {"en": "32", "hi": "32"}, {"en": "42", "hi": "42"}]}, {"id": "maths-determinants_Q102", "difficulty": "hard", "question": {"en": "[JEE Adv] If |z − (-11 + -8i)| ≤ 3, maximum value of |z − (11 + -10i)| is:", "hi": "[JEE Adv] यदि |z − (-11 + -8i)| ≤ 3 हो, तो |z − (11 + -10i)| का अधिकतम मान है:"}, "options": [{"en": "28.09", "hi": "28.09"}, {"en": "22.09", "hi": "22.09"}, {"en": "19.09", "hi": "19.09"}, {"en": "25.09", "hi": "25.09"}]}, {"id": "maths-determinants_Q103", "difficulty": "hard", "question": {"en": "[Olympiad] Find the remainder when 11^155 is divided by prime 13:", "hi": "[ओलंपियाड] 11^155 को अभाज्य 13 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "8", "hi": "8"}, {"en": "7", "hi": "7"}, {"en": "9", "hi": "9"}, {"en": "6", "hi": "6"}]}, {"id": "maths-determinants_Q104", "difficulty": "hard", "question": {"en": "[JEE Main] For parabola y² = 124x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 124x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "124, (31, 0)", "hi": "124, (31, 0)"}, {"en": "31, (124, 0)", "hi": "31, (124, 0)"}, {"en": "62, (31, 0)", "hi": "62, (31, 0)"}, {"en": "124, (0, 31)", "hi": "124, (0, 31)"}]}, {"id": "maths-determinants_Q105", "difficulty": "hard", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 7 dividing (8^343 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (8^343 − 1) को विभाजित करने वाली 7 की अधिकतम घात है:"}, "options": [{"en": "3", "hi": "3"}, {"en": "4", "hi": "4"}, {"en": "6", "hi": "6"}, {"en": "5", "hi": "5"}]}, {"id": "maths-determinants_Q106", "difficulty": "hard", "question": {"en": "[JEE Adv] If |z − (9 + 12i)| ≤ 3, maximum value of |z − (7 + 4i)| is:", "hi": "[JEE Adv] यदि |z − (9 + 12i)| ≤ 3 हो, तो |z − (7 + 4i)| का अधिकतम मान है:"}, "options": [{"en": "14.25", "hi": "14.25"}, {"en": "8.25", "hi": "8.25"}, {"en": "11.25", "hi": "11.25"}, {"en": "5.25", "hi": "5.25"}]}, {"id": "maths-determinants_Q107", "difficulty": "hard", "question": {"en": "[Olympiad] Find the remainder when 15^300 is divided by prime 19:", "hi": "[ओलंपियाड] 15^300 को अभाज्य 19 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "10", "hi": "10"}, {"en": "8", "hi": "8"}, {"en": "9", "hi": "9"}, {"en": "7", "hi": "7"}]}, {"id": "maths-determinants_Q108", "difficulty": "hard", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 11 dividing (12^121 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (12^121 − 1) को विभाजित करने वाली 11 की अधिकतम घात है:"}, "options": [{"en": "2", "hi": "2"}, {"en": "3", "hi": "3"}, {"en": "5", "hi": "5"}, {"en": "4", "hi": "4"}]}, {"id": "maths-determinants_Q109", "difficulty": "hard", "question": {"en": "[JEE Main] Number of ways to choose 4 objects from 12 distinct items is:", "hi": "[JEE Main] 12 भिन्न वस्तुओं में से 4 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "495", "hi": "495"}, {"en": "491", "hi": "491"}, {"en": "11880", "hi": "11880"}, {"en": "507", "hi": "507"}]}, {"id": "maths-determinants_Q110", "difficulty": "hard", "question": {"en": "[JEE Adv] If |z − (0 + 7i)| ≤ 3, maximum value of |z − (5 + -1i)| is:", "hi": "[JEE Adv] यदि |z − (0 + 7i)| ≤ 3 हो, तो |z − (5 + -1i)| का अधिकतम मान है:"}, "options": [{"en": "15.43", "hi": "15.43"}, {"en": "9.43", "hi": "9.43"}, {"en": "12.43", "hi": "12.43"}, {"en": "6.43", "hi": "6.43"}]}, {"id": "maths-determinants_Q111", "difficulty": "hard", "question": {"en": "[Olympiad] Find the remainder when 2^87 is divided by prime 13:", "hi": "[ओलंपियाड] 2^87 को अभाज्य 13 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "8", "hi": "8"}, {"en": "10", "hi": "10"}, {"en": "11", "hi": "11"}, {"en": "9", "hi": "9"}]}, {"id": "maths-determinants_Q112", "difficulty": "hard", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 5 dividing (26^625 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (26^625 − 1) को विभाजित करने वाली 5 की अधिकतम घात है:"}, "options": [{"en": "5", "hi": "5"}, {"en": "8", "hi": "8"}, {"en": "6", "hi": "6"}, {"en": "7", "hi": "7"}]}, {"id": "maths-determinants_Q113", "difficulty": "hard", "question": {"en": "[JEE Main] Number of ways to choose 6 objects from 18 distinct items is:", "hi": "[JEE Main] 18 भिन्न वस्तुओं में से 6 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "13366080", "hi": "13366080"}, {"en": "18582", "hi": "18582"}, {"en": "18564", "hi": "18564"}, {"en": "18558", "hi": "18558"}]}, {"id": "maths-determinants_Q114", "difficulty": "hard", "question": {"en": "[JEE Adv] If |z − (6 + 10i)| ≤ 1, maximum value of |z − (4 + 0i)| is:", "hi": "[JEE Adv] यदि |z − (6 + 10i)| ≤ 1 हो, तो |z − (4 + 0i)| का अधिकतम मान है:"}, "options": [{"en": "9.2", "hi": "9.2"}, {"en": "14.2", "hi": "14.2"}, {"en": "11.2", "hi": "11.2"}, {"en": "10.2", "hi": "10.2"}]}, {"id": "maths-determinants_Q115", "difficulty": "hard", "question": {"en": "[Olympiad] Find the remainder when 2^711 is divided by prime 17:", "hi": "[ओलंपियाड] 2^711 को अभाज्य 17 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "10", "hi": "10"}, {"en": "9", "hi": "9"}, {"en": "12", "hi": "12"}, {"en": "11", "hi": "11"}]}, {"id": "maths-determinants_Q116", "difficulty": "hard", "question": {"en": "[JEE Main] For parabola y² = 44x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 44x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "44, (0, 11)", "hi": "44, (0, 11)"}, {"en": "44, (11, 0)", "hi": "44, (11, 0)"}, {"en": "22, (11, 0)", "hi": "22, (11, 0)"}, {"en": "11, (44, 0)", "hi": "11, (44, 0)"}]}, {"id": "maths-determinants_Q117", "difficulty": "hard", "question": {"en": "[JEE Main] Number of ways to choose 4 objects from 10 distinct items is:", "hi": "[JEE Main] 10 भिन्न वस्तुओं में से 4 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "220", "hi": "220"}, {"en": "210", "hi": "210"}, {"en": "206", "hi": "206"}, {"en": "5040", "hi": "5040"}]}, {"id": "maths-determinants_Q118", "difficulty": "hard", "question": {"en": "[JEE Adv] If |z − (-2 + 10i)| ≤ 5, maximum value of |z − (6 + -2i)| is:", "hi": "[JEE Adv] यदि |z − (-2 + 10i)| ≤ 5 हो, तो |z − (6 + -2i)| का अधिकतम मान है:"}, "options": [{"en": "19.42", "hi": "19.42"}, {"en": "9.42", "hi": "9.42"}, {"en": "14.42", "hi": "14.42"}, {"en": "22.42", "hi": "22.42"}]}, {"id": "maths-determinants_Q119", "difficulty": "hard", "question": {"en": "[Olympiad] Find the remainder when 3^563 is divided by prime 19:", "hi": "[ओलंपियाड] 3^563 को अभाज्य 19 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "18", "hi": "18"}, {"en": "17", "hi": "17"}, {"en": "16", "hi": "16"}, {"en": "15", "hi": "15"}]}, {"id": "maths-determinants_Q120", "difficulty": "hard", "question": {"en": "[JEE Main] For parabola y² = 128x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 128x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "128, (0, 32)", "hi": "128, (0, 32)"}, {"en": "32, (128, 0)", "hi": "32, (128, 0)"}, {"en": "128, (32, 0)", "hi": "128, (32, 0)"}, {"en": "64, (32, 0)", "hi": "64, (32, 0)"}]}, {"id": "maths-determinants_Q121", "difficulty": "hard", "question": {"en": "[JEE Main] Number of ways to choose 5 objects from 10 distinct items is:", "hi": "[JEE Main] 10 भिन्न वस्तुओं में से 5 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "252", "hi": "252"}, {"en": "30240", "hi": "30240"}, {"en": "247", "hi": "247"}, {"en": "262", "hi": "262"}]}, {"id": "maths-determinants_Q122", "difficulty": "hard", "question": {"en": "[JEE Adv] If |z − (-4 + 8i)| ≤ 3, maximum value of |z − (-4 + -12i)| is:", "hi": "[JEE Adv] यदि |z − (-4 + 8i)| ≤ 3 हो, तो |z − (-4 + -12i)| का अधिकतम मान है:"}, "options": [{"en": "17.0", "hi": "17.0"}, {"en": "26.0", "hi": "26.0"}, {"en": "20.0", "hi": "20.0"}, {"en": "23.0", "hi": "23.0"}]}, {"id": "maths-determinants_Q123", "difficulty": "hard", "question": {"en": "[Olympiad] Find the remainder when 9^196 is divided by prime 11:", "hi": "[ओलंपियाड] 9^196 को अभाज्य 11 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "10", "hi": "10"}, {"en": "1", "hi": "1"}, {"en": "9", "hi": "9"}, {"en": "0", "hi": "0"}]}, {"id": "maths-determinants_Q124", "difficulty": "hard", "question": {"en": "[JEE Adv] Evaluate lim(x→0) [tan(11x) − sin(11x)] / x³:", "hi": "[JEE Adv] lim(x→0) [tan(11x) − sin(11x)] / x³ का मान है:"}, "options": [{"en": "5.5", "hi": "5.5"}, {"en": "221.83", "hi": "221.83"}, {"en": "1331", "hi": "1331"}, {"en": "665.5", "hi": "665.5"}]}, {"id": "maths-determinants_Q125", "difficulty": "hard", "question": {"en": "[JEE Main] For parabola y² = 100x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 100x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "25, (100, 0)", "hi": "25, (100, 0)"}, {"en": "50, (25, 0)", "hi": "50, (25, 0)"}, {"en": "100, (25, 0)", "hi": "100, (25, 0)"}, {"en": "100, (0, 25)", "hi": "100, (0, 25)"}]}, {"id": "maths-determinants_Q126", "difficulty": "hard", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 5 dividing (16^5 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (16^5 − 1) को विभाजित करने वाली 5 की अधिकतम घात है:"}, "options": [{"en": "1", "hi": "1"}, {"en": "4", "hi": "4"}, {"en": "2", "hi": "2"}, {"en": "3", "hi": "3"}]}, {"id": "maths-determinants_Q127", "difficulty": "hard", "question": {"en": "[JEE Adv] If |z − (-10 + 1i)| ≤ 3, maximum value of |z − (5 + 9i)| is:", "hi": "[JEE Adv] यदि |z − (-10 + 1i)| ≤ 3 हो, तो |z − (5 + 9i)| का अधिकतम मान है:"}, "options": [{"en": "20.0", "hi": "20.0"}, {"en": "23.0", "hi": "23.0"}, {"en": "14.0", "hi": "14.0"}, {"en": "17.0", "hi": "17.0"}]}, {"id": "maths-determinants_Q128", "difficulty": "hard", "question": {"en": "[Olympiad] Find the remainder when 4^150 is divided by prime 5:", "hi": "[ओलंपियाड] 4^150 को अभाज्य 5 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "1", "hi": "1"}, {"en": "3", "hi": "3"}, {"en": "2", "hi": "2"}, {"en": "4", "hi": "4"}]}, {"id": "maths-determinants_Q129", "difficulty": "hard", "question": {"en": "[JEE Adv] Evaluate lim(x→0) [tan(2x) − sin(2x)] / x³:", "hi": "[JEE Adv] lim(x→0) [tan(2x) − sin(2x)] / x³ का मान है:"}, "options": [{"en": "1.0", "hi": "1.0"}, {"en": "8", "hi": "8"}, {"en": "1.33", "hi": "1.33"}, {"en": "4.0", "hi": "4.0"}]}, {"id": "maths-determinants_Q130", "difficulty": "hard", "question": {"en": "[JEE Main] For parabola y² = 148x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 148x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "148, (0, 37)", "hi": "148, (0, 37)"}, {"en": "148, (37, 0)", "hi": "148, (37, 0)"}, {"en": "74, (37, 0)", "hi": "74, (37, 0)"}, {"en": "37, (148, 0)", "hi": "37, (148, 0)"}]}, {"id": "maths-determinants_Q131", "difficulty": "hard", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 3 dividing (7^3 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (7^3 − 1) को विभाजित करने वाली 3 की अधिकतम घात है:"}, "options": [{"en": "2", "hi": "2"}, {"en": "3", "hi": "3"}, {"en": "4", "hi": "4"}, {"en": "1", "hi": "1"}]}, {"id": "maths-determinants_Q132", "difficulty": "hard", "question": {"en": "[JEE Main] Number of ways to choose 7 objects from 12 distinct items is:", "hi": "[JEE Main] 12 भिन्न वस्तुओं में से 7 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "804", "hi": "804"}, {"en": "792", "hi": "792"}, {"en": "785", "hi": "785"}, {"en": "3991680", "hi": "3991680"}]}, {"id": "maths-determinants_Q133", "difficulty": "hard", "question": {"en": "[JEE Adv] If |z − (5 + 1i)| ≤ 6, maximum value of |z − (6 + -5i)| is:", "hi": "[JEE Adv] यदि |z − (5 + 1i)| ≤ 6 हो, तो |z − (6 + -5i)| का अधिकतम मान है:"}, "options": [{"en": "0.08", "hi": "0.08"}, {"en": "12.08", "hi": "12.08"}, {"en": "15.08", "hi": "15.08"}, {"en": "6.08", "hi": "6.08"}]}, {"id": "maths-determinants_Q134", "difficulty": "hard", "question": {"en": "[Olympiad] Find the remainder when 17^436 is divided by prime 19:", "hi": "[ओलंपियाड] 17^436 को अभाज्य 19 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "18", "hi": "18"}, {"en": "0", "hi": "0"}, {"en": "16", "hi": "16"}, {"en": "17", "hi": "17"}]}, {"id": "maths-determinants_Q135", "difficulty": "hard", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 11 dividing (23^14641 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (23^14641 − 1) को विभाजित करने वाली 11 की अधिकतम घात है:"}, "options": [{"en": "4", "hi": "4"}, {"en": "6", "hi": "6"}, {"en": "7", "hi": "7"}, {"en": "5", "hi": "5"}]}, {"id": "maths-determinants_Q136", "difficulty": "hard", "question": {"en": "[JEE Main] Number of ways to choose 2 objects from 17 distinct items is:", "hi": "[JEE Main] 17 भिन्न वस्तुओं में से 2 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "136", "hi": "136"}, {"en": "134", "hi": "134"}, {"en": "153", "hi": "153"}, {"en": "272", "hi": "272"}]}, {"id": "maths-determinants_Q137", "difficulty": "hard", "question": {"en": "[JEE Adv] If |z − (-9 + 10i)| ≤ 4, maximum value of |z − (-8 + -4i)| is:", "hi": "[JEE Adv] यदि |z − (-9 + 10i)| ≤ 4 हो, तो |z − (-8 + -4i)| का अधिकतम मान है:"}, "options": [{"en": "10.04", "hi": "10.04"}, {"en": "21.04", "hi": "21.04"}, {"en": "18.04", "hi": "18.04"}, {"en": "14.04", "hi": "14.04"}]}, {"id": "maths-determinants_Q138", "difficulty": "hard", "question": {"en": "[Olympiad] Find the remainder when 13^494 is divided by prime 17:", "hi": "[ओलंपियाड] 13^494 को अभाज्य 17 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "16", "hi": "16"}, {"en": "0", "hi": "0"}, {"en": "2", "hi": "2"}, {"en": "1", "hi": "1"}]}, {"id": "maths-determinants_Q139", "difficulty": "hard", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 11 dividing (23^1331 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (23^1331 − 1) को विभाजित करने वाली 11 की अधिकतम घात है:"}, "options": [{"en": "5", "hi": "5"}, {"en": "6", "hi": "6"}, {"en": "3", "hi": "3"}, {"en": "4", "hi": "4"}]}, {"id": "maths-determinants_Q140", "difficulty": "hard", "question": {"en": "[JEE Main] Number of ways to choose 2 objects from 11 distinct items is:", "hi": "[JEE Main] 11 भिन्न वस्तुओं में से 2 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "53", "hi": "53"}, {"en": "110", "hi": "110"}, {"en": "55", "hi": "55"}, {"en": "66", "hi": "66"}]}, {"id": "maths-determinants_Q141", "difficulty": "hard", "question": {"en": "[JEE Adv] If |z − (-6 + -5i)| ≤ 4, maximum value of |z − (-10 + -7i)| is:", "hi": "[JEE Adv] यदि |z − (-6 + -5i)| ≤ 4 हो, तो |z − (-10 + -7i)| का अधिकतम मान है:"}, "options": [{"en": "8.47", "hi": "8.47"}, {"en": "4.47", "hi": "4.47"}, {"en": "0.47", "hi": "0.47"}, {"en": "11.47", "hi": "11.47"}]}, {"id": "maths-determinants_Q142", "difficulty": "hard", "question": {"en": "[Olympiad] Find the remainder when 14^215 is divided by prime 19:", "hi": "[ओलंपियाड] 14^215 को अभाज्य 19 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "16", "hi": "16"}, {"en": "15", "hi": "15"}, {"en": "18", "hi": "18"}, {"en": "17", "hi": "17"}]}, {"id": "maths-determinants_Q143", "difficulty": "hard", "question": {"en": "[JEE Main] For parabola y² = 12x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 12x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "3, (12, 0)", "hi": "3, (12, 0)"}, {"en": "12, (3, 0)", "hi": "12, (3, 0)"}, {"en": "12, (0, 3)", "hi": "12, (0, 3)"}, {"en": "6, (3, 0)", "hi": "6, (3, 0)"}]}, {"id": "maths-determinants_Q144", "difficulty": "hard", "question": {"en": "[JEE Main] Number of ways to choose 7 objects from 13 distinct items is:", "hi": "[JEE Main] 13 भिन्न वस्तुओं में से 7 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "8648640", "hi": "8648640"}, {"en": "1709", "hi": "1709"}, {"en": "1729", "hi": "1729"}, {"en": "1716", "hi": "1716"}]}, {"id": "maths-determinants_Q145", "difficulty": "hard", "question": {"en": "[JEE Adv] If |z − (8 + -6i)| ≤ 5, maximum value of |z − (-11 + -4i)| is:", "hi": "[JEE Adv] यदि |z − (8 + -6i)| ≤ 5 हो, तो |z − (-11 + -4i)| का अधिकतम मान है:"}, "options": [{"en": "27.1", "hi": "27.1"}, {"en": "24.1", "hi": "24.1"}, {"en": "14.1", "hi": "14.1"}, {"en": "19.1", "hi": "19.1"}]}, {"id": "maths-determinants_Q146", "difficulty": "hard", "question": {"en": "[Olympiad] Find the remainder when 17^510 is divided by prime 19:", "hi": "[ओलंपियाड] 17^510 को अभाज्य 19 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "9", "hi": "9"}, {"en": "8", "hi": "8"}, {"en": "7", "hi": "7"}, {"en": "10", "hi": "10"}]}, {"id": "maths-determinants_Q147", "difficulty": "hard", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 5 dividing (21^5 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (21^5 − 1) को विभाजित करने वाली 5 की अधिकतम घात है:"}, "options": [{"en": "4", "hi": "4"}, {"en": "1", "hi": "1"}, {"en": "2", "hi": "2"}, {"en": "3", "hi": "3"}]}, {"id": "maths-determinants_Q148", "difficulty": "hard", "question": {"en": "[JEE Main] Number of ways to choose 5 objects from 16 distinct items is:", "hi": "[JEE Main] 16 भिन्न वस्तुओं में से 5 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "4368", "hi": "4368"}, {"en": "524160", "hi": "524160"}, {"en": "4384", "hi": "4384"}, {"en": "4363", "hi": "4363"}]}, {"id": "maths-determinants_Q149", "difficulty": "hard", "question": {"en": "[JEE Adv] If |z − (2 + -3i)| ≤ 6, maximum value of |z − (9 + -8i)| is:", "hi": "[JEE Adv] यदि |z − (2 + -3i)| ≤ 6 हो, तो |z − (9 + -8i)| का अधिकतम मान है:"}, "options": [{"en": "14.6", "hi": "14.6"}, {"en": "8.6", "hi": "8.6"}, {"en": "2.6", "hi": "2.6"}, {"en": "17.6", "hi": "17.6"}]}, {"id": "maths-determinants_Q150", "difficulty": "hard", "question": {"en": "[Olympiad] Find the remainder when 3^909 is divided by prime 17:", "hi": "[ओलंपियाड] 3^909 को अभाज्य 17 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "12", "hi": "12"}, {"en": "13", "hi": "13"}, {"en": "15", "hi": "15"}, {"en": "14", "hi": "14"}]}, {"id": "maths-determinants_Q151", "difficulty": "hard", "question": {"en": "[JEE Main] For parabola y² = 116x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 116x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "116, (0, 29)", "hi": "116, (0, 29)"}, {"en": "58, (29, 0)", "hi": "58, (29, 0)"}, {"en": "29, (116, 0)", "hi": "29, (116, 0)"}, {"en": "116, (29, 0)", "hi": "116, (29, 0)"}]}, {"id": "maths-determinants_Q152", "difficulty": "hard", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 3 dividing (13^81 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (13^81 − 1) को विभाजित करने वाली 3 की अधिकतम घात है:"}, "options": [{"en": "6", "hi": "6"}, {"en": "4", "hi": "4"}, {"en": "5", "hi": "5"}, {"en": "7", "hi": "7"}]}, {"id": "maths-determinants_Q153", "difficulty": "hard", "question": {"en": "[JEE Main] Number of ways to choose 3 objects from 9 distinct items is:", "hi": "[JEE Main] 9 भिन्न वस्तुओं में से 3 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "93", "hi": "93"}, {"en": "81", "hi": "81"}, {"en": "504", "hi": "504"}, {"en": "84", "hi": "84"}]}, {"id": "maths-determinants_Q154", "difficulty": "hard", "question": {"en": "[JEE Adv] If |z − (-2 + 8i)| ≤ 6, maximum value of |z − (-2 + -11i)| is:", "hi": "[JEE Adv] यदि |z − (-2 + 8i)| ≤ 6 हो, तो |z − (-2 + -11i)| का अधिकतम मान है:"}, "options": [{"en": "19.0", "hi": "19.0"}, {"en": "13.0", "hi": "13.0"}, {"en": "25.0", "hi": "25.0"}, {"en": "28.0", "hi": "28.0"}]}, {"id": "maths-determinants_Q155", "difficulty": "hard", "question": {"en": "[Olympiad] Find the remainder when 3^189 is divided by prime 7:", "hi": "[ओलंपियाड] 3^189 को अभाज्य 7 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "6", "hi": "6"}, {"en": "0", "hi": "0"}, {"en": "1", "hi": "1"}, {"en": "2", "hi": "2"}]}, {"id": "maths-determinants_Q156", "difficulty": "hard", "question": {"en": "[JEE Adv] Evaluate lim(x→0) [tan(17x) − sin(17x)] / x³:", "hi": "[JEE Adv] lim(x→0) [tan(17x) − sin(17x)] / x³ का मान है:"}, "options": [{"en": "2456.5", "hi": "2456.5"}, {"en": "4913", "hi": "4913"}, {"en": "8.5", "hi": "8.5"}, {"en": "818.83", "hi": "818.83"}]}, {"id": "maths-determinants_Q157", "difficulty": "hard", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 7 dividing (8^7 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (8^7 − 1) को विभाजित करने वाली 7 की अधिकतम घात है:"}, "options": [{"en": "4", "hi": "4"}, {"en": "1", "hi": "1"}, {"en": "3", "hi": "3"}, {"en": "2", "hi": "2"}]}, {"id": "maths-determinants_Q158", "difficulty": "hard", "question": {"en": "[JEE Adv] If |z − (-12 + -2i)| ≤ 3, maximum value of |z − (-5 + 10i)| is:", "hi": "[JEE Adv] यदि |z − (-12 + -2i)| ≤ 3 हो, तो |z − (-5 + 10i)| का अधिकतम मान है:"}, "options": [{"en": "16.89", "hi": "16.89"}, {"en": "19.89", "hi": "19.89"}, {"en": "13.89", "hi": "13.89"}, {"en": "10.89", "hi": "10.89"}]}, {"id": "maths-determinants_Q159", "difficulty": "hard", "question": {"en": "[Olympiad] Find the remainder when 4^353 is divided by prime 11:", "hi": "[ओलंपियाड] 4^353 को अभाज्य 11 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "0", "hi": "0"}, {"en": "9", "hi": "9"}, {"en": "10", "hi": "10"}, {"en": "1", "hi": "1"}]}, {"id": "maths-determinants_Q160", "difficulty": "hard", "question": {"en": "[JEE Main] For parabola y² = 24x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 24x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "6, (24, 0)", "hi": "6, (24, 0)"}, {"en": "24, (0, 6)", "hi": "24, (0, 6)"}, {"en": "24, (6, 0)", "hi": "24, (6, 0)"}, {"en": "12, (6, 0)", "hi": "12, (6, 0)"}]}, {"id": "maths-determinants_Q161", "difficulty": "hard", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 11 dividing (45^14641 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (45^14641 − 1) को विभाजित करने वाली 11 की अधिकतम घात है:"}, "options": [{"en": "6", "hi": "6"}, {"en": "4", "hi": "4"}, {"en": "7", "hi": "7"}, {"en": "5", "hi": "5"}]}, {"id": "maths-determinants_Q162", "difficulty": "hard", "question": {"en": "[JEE Main] Number of ways to choose 5 objects from 14 distinct items is:", "hi": "[JEE Main] 14 भिन्न वस्तुओं में से 5 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "2016", "hi": "2016"}, {"en": "2002", "hi": "2002"}, {"en": "240240", "hi": "240240"}, {"en": "1997", "hi": "1997"}]}, {"id": "maths-determinants_Q163", "difficulty": "hard", "question": {"en": "[JEE Adv] If |z − (-2 + 6i)| ≤ 6, maximum value of |z − (5 + -3i)| is:", "hi": "[JEE Adv] यदि |z − (-2 + 6i)| ≤ 6 हो, तो |z − (5 + -3i)| का अधिकतम मान है:"}, "options": [{"en": "20.4", "hi": "20.4"}, {"en": "11.4", "hi": "11.4"}, {"en": "17.4", "hi": "17.4"}, {"en": "5.4", "hi": "5.4"}]}, {"id": "maths-determinants_Q164", "difficulty": "hard", "question": {"en": "[Olympiad] Find the remainder when 4^245 is divided by prime 7:", "hi": "[ओलंपियाड] 4^245 को अभाज्य 7 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "4", "hi": "4"}, {"en": "3", "hi": "3"}, {"en": "5", "hi": "5"}, {"en": "2", "hi": "2"}]}, {"id": "maths-determinants_Q165", "difficulty": "hard", "question": {"en": "[JEE Adv] Evaluate lim(x→0) [tan(3x) − sin(3x)] / x³:", "hi": "[JEE Adv] lim(x→0) [tan(3x) − sin(3x)] / x³ का मान है:"}, "options": [{"en": "27", "hi": "27"}, {"en": "13.5", "hi": "13.5"}, {"en": "4.5", "hi": "4.5"}, {"en": "1.5", "hi": "1.5"}]}, {"id": "maths-determinants_Q166", "difficulty": "hard", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 7 dividing (22^49 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (22^49 − 1) को विभाजित करने वाली 7 की अधिकतम घात है:"}, "options": [{"en": "2", "hi": "2"}, {"en": "3", "hi": "3"}, {"en": "4", "hi": "4"}, {"en": "5", "hi": "5"}]}, {"id": "maths-determinants_Q167", "difficulty": "hard", "question": {"en": "[JEE Adv] If |z − (-4 + 2i)| ≤ 5, maximum value of |z − (8 + -7i)| is:", "hi": "[JEE Adv] यदि |z − (-4 + 2i)| ≤ 5 हो, तो |z − (8 + -7i)| का अधिकतम मान है:"}, "options": [{"en": "23.0", "hi": "23.0"}, {"en": "15.0", "hi": "15.0"}, {"en": "20.0", "hi": "20.0"}, {"en": "10.0", "hi": "10.0"}]}, {"id": "maths-determinants_Q168", "difficulty": "hard", "question": {"en": "[Olympiad] Find the remainder when 3^43 is divided by prime 7:", "hi": "[ओलंपियाड] 3^43 को अभाज्य 7 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "4", "hi": "4"}, {"en": "5", "hi": "5"}, {"en": "6", "hi": "6"}, {"en": "3", "hi": "3"}]}, {"id": "maths-determinants_Q169", "difficulty": "hard", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 3 dividing (7^27 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (7^27 − 1) को विभाजित करने वाली 3 की अधिकतम घात है:"}, "options": [{"en": "5", "hi": "5"}, {"en": "6", "hi": "6"}, {"en": "4", "hi": "4"}, {"en": "3", "hi": "3"}]}, {"id": "maths-determinants_Q170", "difficulty": "hard", "question": {"en": "[JEE Adv] If |z − (-11 + -1i)| ≤ 5, maximum value of |z − (12 + -1i)| is:", "hi": "[JEE Adv] यदि |z − (-11 + -1i)| ≤ 5 हो, तो |z − (12 + -1i)| का अधिकतम मान है:"}, "options": [{"en": "23.0", "hi": "23.0"}, {"en": "31.0", "hi": "31.0"}, {"en": "18.0", "hi": "18.0"}, {"en": "28.0", "hi": "28.0"}]}, {"id": "maths-determinants_Q171", "difficulty": "hard", "question": {"en": "[Olympiad] Find the remainder when 3^229 is divided by prime 5:", "hi": "[ओलंपियाड] 3^229 को अभाज्य 5 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "0", "hi": "0"}, {"en": "1", "hi": "1"}, {"en": "3", "hi": "3"}, {"en": "4", "hi": "4"}]}, {"id": "maths-determinants_Q172", "difficulty": "hard", "question": {"en": "[JEE Main] Number of ways to choose 4 objects from 18 distinct items is:", "hi": "[JEE Main] 18 भिन्न वस्तुओं में से 4 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "3056", "hi": "3056"}, {"en": "3078", "hi": "3078"}, {"en": "73440", "hi": "73440"}, {"en": "3060", "hi": "3060"}]}, {"id": "maths-determinants_Q173", "difficulty": "hard", "question": {"en": "[JEE Adv] If |z − (7 + -12i)| ≤ 5, maximum value of |z − (5 + -9i)| is:", "hi": "[JEE Adv] यदि |z − (7 + -12i)| ≤ 5 हो, तो |z − (5 + -9i)| का अधिकतम मान है:"}, "options": [{"en": "11.61", "hi": "11.61"}, {"en": "8.61", "hi": "8.61"}, {"en": "1.39", "hi": "1.39"}, {"en": "3.61", "hi": "3.61"}]}, {"id": "maths-determinants_Q174", "difficulty": "hard", "question": {"en": "[Olympiad] Find the remainder when 3^148 is divided by prime 7:", "hi": "[ओलंपियाड] 3^148 को अभाज्य 7 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "4", "hi": "4"}, {"en": "5", "hi": "5"}, {"en": "6", "hi": "6"}, {"en": "0", "hi": "0"}]}, {"id": "maths-determinants_Q175", "difficulty": "hard", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 3 dividing (10^27 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (10^27 − 1) को विभाजित करने वाली 3 की अधिकतम घात है:"}, "options": [{"en": "6", "hi": "6"}, {"en": "7", "hi": "7"}, {"en": "4", "hi": "4"}, {"en": "5", "hi": "5"}]}, {"id": "maths-determinants_Q176", "difficulty": "hard", "question": {"en": "[JEE Adv] If |z − (7 + -1i)| ≤ 2, maximum value of |z − (8 + 8i)| is:", "hi": "[JEE Adv] यदि |z − (7 + -1i)| ≤ 2 हो, तो |z − (8 + 8i)| का अधिकतम मान है:"}, "options": [{"en": "7.06", "hi": "7.06"}, {"en": "14.06", "hi": "14.06"}, {"en": "11.06", "hi": "11.06"}, {"en": "9.06", "hi": "9.06"}]}, {"id": "maths-determinants_Q177", "difficulty": "hard", "question": {"en": "[Olympiad] Find the remainder when 8^70 is divided by prime 13:", "hi": "[ओलंपियाड] 8^70 को अभाज्य 13 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "2", "hi": "2"}, {"en": "1", "hi": "1"}, {"en": "0", "hi": "0"}, {"en": "12", "hi": "12"}]}, {"id": "maths-determinants_Q178", "difficulty": "hard", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 5 dividing (26^25 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (26^25 − 1) को विभाजित करने वाली 5 की अधिकतम घात है:"}, "options": [{"en": "6", "hi": "6"}, {"en": "4", "hi": "4"}, {"en": "5", "hi": "5"}, {"en": "3", "hi": "3"}]}, {"id": "maths-determinants_Q179", "difficulty": "hard", "question": {"en": "[JEE Main] Number of ways to choose 4 objects from 11 distinct items is:", "hi": "[JEE Main] 11 भिन्न वस्तुओं में से 4 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "7920", "hi": "7920"}, {"en": "341", "hi": "341"}, {"en": "326", "hi": "326"}, {"en": "330", "hi": "330"}]}, {"id": "maths-determinants_Q180", "difficulty": "hard", "question": {"en": "[JEE Adv] If |z − (4 + -10i)| ≤ 4, maximum value of |z − (-3 + 5i)| is:", "hi": "[JEE Adv] यदि |z − (4 + -10i)| ≤ 4 हो, तो |z − (-3 + 5i)| का अधिकतम मान है:"}, "options": [{"en": "12.55", "hi": "12.55"}, {"en": "23.55", "hi": "23.55"}, {"en": "16.55", "hi": "16.55"}, {"en": "20.55", "hi": "20.55"}]}, {"id": "maths-determinants_Q181", "difficulty": "hard", "question": {"en": "[Olympiad] Find the remainder when 2^97 is divided by prime 5:", "hi": "[ओलंपियाड] 2^97 को अभाज्य 5 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "0", "hi": "0"}, {"en": "4", "hi": "4"}, {"en": "2", "hi": "2"}, {"en": "3", "hi": "3"}]}, {"id": "maths-determinants_Q182", "difficulty": "hard", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 11 dividing (23^121 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (23^121 − 1) को विभाजित करने वाली 11 की अधिकतम घात है:"}, "options": [{"en": "5", "hi": "5"}, {"en": "4", "hi": "4"}, {"en": "3", "hi": "3"}, {"en": "2", "hi": "2"}]}, {"id": "maths-determinants_Q183", "difficulty": "hard", "question": {"en": "[JEE Adv] If |z − (-11 + 5i)| ≤ 6, maximum value of |z − (-7 + 3i)| is:", "hi": "[JEE Adv] यदि |z − (-11 + 5i)| ≤ 6 हो, तो |z − (-7 + 3i)| का अधिकतम मान है:"}, "options": [{"en": "1.53", "hi": "1.53"}, {"en": "13.47", "hi": "13.47"}, {"en": "4.47", "hi": "4.47"}, {"en": "10.47", "hi": "10.47"}]}, {"id": "maths-determinants_Q184", "difficulty": "hard", "question": {"en": "[Olympiad] Find the remainder when 4^66 is divided by prime 5:", "hi": "[ओलंपियाड] 4^66 को अभाज्य 5 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "1", "hi": "1"}, {"en": "3", "hi": "3"}, {"en": "2", "hi": "2"}, {"en": "4", "hi": "4"}]}, {"id": "maths-determinants_Q185", "difficulty": "hard", "question": {"en": "[JEE Main] For parabola y² = 64x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 64x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "64, (16, 0)", "hi": "64, (16, 0)"}, {"en": "64, (0, 16)", "hi": "64, (0, 16)"}, {"en": "32, (16, 0)", "hi": "32, (16, 0)"}, {"en": "16, (64, 0)", "hi": "16, (64, 0)"}]}, {"id": "maths-determinants_Q186", "difficulty": "hard", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 5 dividing (26^5 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (26^5 − 1) को विभाजित करने वाली 5 की अधिकतम घात है:"}, "options": [{"en": "4", "hi": "4"}, {"en": "3", "hi": "3"}, {"en": "2", "hi": "2"}, {"en": "5", "hi": "5"}]}, {"id": "maths-determinants_Q187", "difficulty": "hard", "question": {"en": "[JEE Main] Number of ways to choose 2 objects from 6 distinct items is:", "hi": "[JEE Main] 6 भिन्न वस्तुओं में से 2 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "15", "hi": "15"}, {"en": "30", "hi": "30"}, {"en": "21", "hi": "21"}, {"en": "13", "hi": "13"}]}, {"id": "maths-determinants_Q188", "difficulty": "hard", "question": {"en": "[JEE Adv] If |z − (7 + -12i)| ≤ 2, maximum value of |z − (-5 + -1i)| is:", "hi": "[JEE Adv] यदि |z − (7 + -12i)| ≤ 2 हो, तो |z − (-5 + -1i)| का अधिकतम मान है:"}, "options": [{"en": "18.28", "hi": "18.28"}, {"en": "21.28", "hi": "21.28"}, {"en": "14.28", "hi": "14.28"}, {"en": "16.28", "hi": "16.28"}]}, {"id": "maths-determinants_Q189", "difficulty": "hard", "question": {"en": "[Olympiad] Find the remainder when 2^203 is divided by prime 5:", "hi": "[ओलंपियाड] 2^203 को अभाज्य 5 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "1", "hi": "1"}, {"en": "0", "hi": "0"}, {"en": "4", "hi": "4"}, {"en": "3", "hi": "3"}]}, {"id": "maths-determinants_Q190", "difficulty": "hard", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 11 dividing (56^121 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (56^121 − 1) को विभाजित करने वाली 11 की अधिकतम घात है:"}, "options": [{"en": "3", "hi": "3"}, {"en": "2", "hi": "2"}, {"en": "5", "hi": "5"}, {"en": "4", "hi": "4"}]}, {"id": "maths-determinants_Q191", "difficulty": "hard", "question": {"en": "[JEE Adv] If |z − (-1 + 4i)| ≤ 2, maximum value of |z − (-7 + 2i)| is:", "hi": "[JEE Adv] यदि |z − (-1 + 4i)| ≤ 2 हो, तो |z − (-7 + 2i)| का अधिकतम मान है:"}, "options": [{"en": "8.32", "hi": "8.32"}, {"en": "11.32", "hi": "11.32"}, {"en": "6.32", "hi": "6.32"}, {"en": "4.32", "hi": "4.32"}]}, {"id": "maths-determinants_Q192", "difficulty": "hard", "question": {"en": "[Olympiad] Find the remainder when 3^594 is divided by prime 11:", "hi": "[ओलंपियाड] 3^594 को अभाज्य 11 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "6", "hi": "6"}, {"en": "7", "hi": "7"}, {"en": "4", "hi": "4"}, {"en": "5", "hi": "5"}]}, {"id": "maths-determinants_Q193", "difficulty": "hard", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 5 dividing (11^25 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (11^25 − 1) को विभाजित करने वाली 5 की अधिकतम घात है:"}, "options": [{"en": "5", "hi": "5"}, {"en": "3", "hi": "3"}, {"en": "4", "hi": "4"}, {"en": "2", "hi": "2"}]}, {"id": "maths-determinants_Q194", "difficulty": "hard", "question": {"en": "[JEE Main] Number of ways to choose 2 objects from 13 distinct items is:", "hi": "[JEE Main] 13 भिन्न वस्तुओं में से 2 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "91", "hi": "91"}, {"en": "76", "hi": "76"}, {"en": "78", "hi": "78"}, {"en": "156", "hi": "156"}]}, {"id": "maths-determinants_Q195", "difficulty": "hard", "question": {"en": "[JEE Adv] If |z − (10 + 10i)| ≤ 1, maximum value of |z − (-6 + -2i)| is:", "hi": "[JEE Adv] यदि |z − (10 + 10i)| ≤ 1 हो, तो |z − (-6 + -2i)| का अधिकतम मान है:"}, "options": [{"en": "24.0", "hi": "24.0"}, {"en": "19.0", "hi": "19.0"}, {"en": "20.0", "hi": "20.0"}, {"en": "21.0", "hi": "21.0"}]}, {"id": "maths-determinants_Q196", "difficulty": "hard", "question": {"en": "[Olympiad] Find the remainder when 2^412 is divided by prime 17:", "hi": "[ओलंपियाड] 2^412 को अभाज्य 17 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "1", "hi": "1"}, {"en": "0", "hi": "0"}, {"en": "16", "hi": "16"}, {"en": "2", "hi": "2"}]}, {"id": "maths-determinants_Q197", "difficulty": "hard", "question": {"en": "[JEE Adv] Evaluate lim(x→0) [tan(12x) − sin(12x)] / x³:", "hi": "[JEE Adv] lim(x→0) [tan(12x) − sin(12x)] / x³ का मान है:"}, "options": [{"en": "1728", "hi": "1728"}, {"en": "288.0", "hi": "288.0"}, {"en": "6.0", "hi": "6.0"}, {"en": "864.0", "hi": "864.0"}]}, {"id": "maths-determinants_Q198", "difficulty": "hard", "question": {"en": "[JEE Main] For parabola y² = 164x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 164x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "164, (0, 41)", "hi": "164, (0, 41)"}, {"en": "41, (164, 0)", "hi": "41, (164, 0)"}, {"en": "82, (41, 0)", "hi": "82, (41, 0)"}, {"en": "164, (41, 0)", "hi": "164, (41, 0)"}]}, {"id": "maths-determinants_Q199", "difficulty": "hard", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 11 dividing (12^14641 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (12^14641 − 1) को विभाजित करने वाली 11 की अधिकतम घात है:"}, "options": [{"en": "5", "hi": "5"}, {"en": "6", "hi": "6"}, {"en": "7", "hi": "7"}, {"en": "4", "hi": "4"}]}, {"id": "maths-determinants_Q200", "difficulty": "hard", "question": {"en": "[JEE Main] Number of ways to choose 7 objects from 16 distinct items is:", "hi": "[JEE Main] 16 भिन्न वस्तुओं में से 7 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "11456", "hi": "11456"}, {"en": "11433", "hi": "11433"}, {"en": "11440", "hi": "11440"}, {"en": "57657600", "hi": "57657600"}]}, {"id": "maths-determinants_Q201", "difficulty": "hard", "question": {"en": "[JEE Adv] If |z − (2 + -12i)| ≤ 6, maximum value of |z − (12 + -7i)| is:", "hi": "[JEE Adv] यदि |z − (2 + -12i)| ≤ 6 हो, तो |z − (12 + -7i)| का अधिकतम मान है:"}, "options": [{"en": "17.18", "hi": "17.18"}, {"en": "11.18", "hi": "11.18"}, {"en": "5.18", "hi": "5.18"}, {"en": "20.18", "hi": "20.18"}]}, {"id": "maths-determinants_Q202", "difficulty": "hard", "question": {"en": "[Olympiad] Find the remainder when 3^299 is divided by prime 5:", "hi": "[ओलंपियाड] 3^299 को अभाज्य 5 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "2", "hi": "2"}, {"en": "3", "hi": "3"}, {"en": "4", "hi": "4"}, {"en": "0", "hi": "0"}]}, {"id": "maths-determinants_Q203", "difficulty": "hard", "question": {"en": "[JEE Adv] Evaluate lim(x→0) [tan(13x) − sin(13x)] / x³:", "hi": "[JEE Adv] lim(x→0) [tan(13x) − sin(13x)] / x³ का मान है:"}, "options": [{"en": "366.17", "hi": "366.17"}, {"en": "2197", "hi": "2197"}, {"en": "6.5", "hi": "6.5"}, {"en": "1098.5", "hi": "1098.5"}]}, {"id": "maths-determinants_Q204", "difficulty": "hard", "question": {"en": "[JEE Main] For parabola y² = 80x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 80x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "80, (0, 20)", "hi": "80, (0, 20)"}, {"en": "80, (20, 0)", "hi": "80, (20, 0)"}, {"en": "40, (20, 0)", "hi": "40, (20, 0)"}, {"en": "20, (80, 0)", "hi": "20, (80, 0)"}]}, {"id": "maths-determinants_Q205", "difficulty": "hard", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 3 dividing (13^27 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (13^27 − 1) को विभाजित करने वाली 3 की अधिकतम घात है:"}, "options": [{"en": "4", "hi": "4"}, {"en": "5", "hi": "5"}, {"en": "6", "hi": "6"}, {"en": "3", "hi": "3"}]}, {"id": "maths-determinants_Q206", "difficulty": "hard", "question": {"en": "[JEE Adv] If |z − (0 + -7i)| ≤ 2, maximum value of |z − (-9 + 12i)| is:", "hi": "[JEE Adv] यदि |z − (0 + -7i)| ≤ 2 हो, तो |z − (-9 + 12i)| का अधिकतम मान है:"}, "options": [{"en": "19.02", "hi": "19.02"}, {"en": "21.02", "hi": "21.02"}, {"en": "23.02", "hi": "23.02"}, {"en": "26.02", "hi": "26.02"}]}, {"id": "maths-determinants_Q207", "difficulty": "hard", "question": {"en": "[Olympiad] Find the remainder when 3^747 is divided by prime 17:", "hi": "[ओलंपियाड] 3^747 को अभाज्य 17 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "10", "hi": "10"}, {"en": "8", "hi": "8"}, {"en": "9", "hi": "9"}, {"en": "7", "hi": "7"}]}, {"id": "maths-determinants_Q208", "difficulty": "hard", "question": {"en": "[JEE Adv] Evaluate lim(x→0) [tan(23x) − sin(23x)] / x³:", "hi": "[JEE Adv] lim(x→0) [tan(23x) − sin(23x)] / x³ का मान है:"}, "options": [{"en": "2027.83", "hi": "2027.83"}, {"en": "11.5", "hi": "11.5"}, {"en": "12167", "hi": "12167"}, {"en": "6083.5", "hi": "6083.5"}]}, {"id": "maths-determinants_Q209", "difficulty": "hard", "question": {"en": "[JEE Main] Number of ways to choose 4 objects from 17 distinct items is:", "hi": "[JEE Main] 17 भिन्न वस्तुओं में से 4 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "57120", "hi": "57120"}, {"en": "2380", "hi": "2380"}, {"en": "2376", "hi": "2376"}, {"en": "2397", "hi": "2397"}]}, {"id": "maths-determinants_Q210", "difficulty": "hard", "question": {"en": "[JEE Adv] If |z − (12 + -2i)| ≤ 3, maximum value of |z − (-7 + -3i)| is:", "hi": "[JEE Adv] यदि |z − (12 + -2i)| ≤ 3 हो, तो |z − (-7 + -3i)| का अधिकतम मान है:"}, "options": [{"en": "22.03", "hi": "22.03"}, {"en": "16.03", "hi": "16.03"}, {"en": "25.03", "hi": "25.03"}, {"en": "19.03", "hi": "19.03"}]}, {"id": "maths-determinants_Q211", "difficulty": "olympiad", "question": {"en": "[Olympiad] Find the remainder when 5^193 is divided by prime 11:", "hi": "[ओलंपियाड] 5^193 को अभाज्य 11 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "7", "hi": "7"}, {"en": "5", "hi": "5"}, {"en": "4", "hi": "4"}, {"en": "6", "hi": "6"}]}, {"id": "maths-determinants_Q212", "difficulty": "olympiad", "question": {"en": "[JEE Adv] Evaluate lim(x→0) [tan(18x) − sin(18x)] / x³:", "hi": "[JEE Adv] lim(x→0) [tan(18x) − sin(18x)] / x³ का मान है:"}, "options": [{"en": "972.0", "hi": "972.0"}, {"en": "2916.0", "hi": "2916.0"}, {"en": "5832", "hi": "5832"}, {"en": "9.0", "hi": "9.0"}]}, {"id": "maths-determinants_Q213", "difficulty": "olympiad", "question": {"en": "[JEE Main] For parabola y² = 160x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 160x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "80, (40, 0)", "hi": "80, (40, 0)"}, {"en": "40, (160, 0)", "hi": "40, (160, 0)"}, {"en": "160, (40, 0)", "hi": "160, (40, 0)"}, {"en": "160, (0, 40)", "hi": "160, (0, 40)"}]}, {"id": "maths-determinants_Q214", "difficulty": "olympiad", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 7 dividing (15^49 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (15^49 − 1) को विभाजित करने वाली 7 की अधिकतम घात है:"}, "options": [{"en": "2", "hi": "2"}, {"en": "4", "hi": "4"}, {"en": "3", "hi": "3"}, {"en": "5", "hi": "5"}]}, {"id": "maths-determinants_Q215", "difficulty": "olympiad", "question": {"en": "[JEE Main] Number of ways to choose 3 objects from 17 distinct items is:", "hi": "[JEE Main] 17 भिन्न वस्तुओं में से 3 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "4080", "hi": "4080"}, {"en": "680", "hi": "680"}, {"en": "697", "hi": "697"}, {"en": "677", "hi": "677"}]}, {"id": "maths-determinants_Q216", "difficulty": "olympiad", "question": {"en": "[JEE Adv] If |z − (5 + 0i)| ≤ 5, maximum value of |z − (-12 + 3i)| is:", "hi": "[JEE Adv] यदि |z − (5 + 0i)| ≤ 5 हो, तो |z − (-12 + 3i)| का अधिकतम मान है:"}, "options": [{"en": "12.26", "hi": "12.26"}, {"en": "17.26", "hi": "17.26"}, {"en": "22.26", "hi": "22.26"}, {"en": "25.26", "hi": "25.26"}]}, {"id": "maths-determinants_Q217", "difficulty": "olympiad", "question": {"en": "[Olympiad] Find the remainder when 10^239 is divided by prime 13:", "hi": "[ओलंपियाड] 10^239 को अभाज्य 13 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "4", "hi": "4"}, {"en": "5", "hi": "5"}, {"en": "6", "hi": "6"}, {"en": "7", "hi": "7"}]}, {"id": "maths-determinants_Q218", "difficulty": "olympiad", "question": {"en": "[JEE Main] For parabola y² = 8x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 8x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "4, (2, 0)", "hi": "4, (2, 0)"}, {"en": "8, (0, 2)", "hi": "8, (0, 2)"}, {"en": "2, (8, 0)", "hi": "2, (8, 0)"}, {"en": "8, (2, 0)", "hi": "8, (2, 0)"}]}, {"id": "maths-determinants_Q219", "difficulty": "olympiad", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 7 dividing (22^343 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (22^343 − 1) को विभाजित करने वाली 7 की अधिकतम घात है:"}, "options": [{"en": "4", "hi": "4"}, {"en": "6", "hi": "6"}, {"en": "3", "hi": "3"}, {"en": "5", "hi": "5"}]}, {"id": "maths-determinants_Q220", "difficulty": "olympiad", "question": {"en": "[JEE Adv] If |z − (5 + 8i)| ≤ 6, maximum value of |z − (8 + -12i)| is:", "hi": "[JEE Adv] यदि |z − (5 + 8i)| ≤ 6 हो, तो |z − (8 + -12i)| का अधिकतम मान है:"}, "options": [{"en": "26.22", "hi": "26.22"}, {"en": "29.22", "hi": "29.22"}, {"en": "20.22", "hi": "20.22"}, {"en": "14.22", "hi": "14.22"}]}, {"id": "maths-determinants_Q221", "difficulty": "olympiad", "question": {"en": "[Olympiad] Find the remainder when 10^323 is divided by prime 11:", "hi": "[ओलंपियाड] 10^323 को अभाज्य 11 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "1", "hi": "1"}, {"en": "0", "hi": "0"}, {"en": "2", "hi": "2"}, {"en": "10", "hi": "10"}]}, {"id": "maths-determinants_Q222", "difficulty": "olympiad", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 3 dividing (13^3 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (13^3 − 1) को विभाजित करने वाली 3 की अधिकतम घात है:"}, "options": [{"en": "4", "hi": "4"}, {"en": "3", "hi": "3"}, {"en": "2", "hi": "2"}, {"en": "1", "hi": "1"}]}, {"id": "maths-determinants_Q223", "difficulty": "olympiad", "question": {"en": "[JEE Adv] If |z − (-4 + -6i)| ≤ 2, maximum value of |z − (-4 + -9i)| is:", "hi": "[JEE Adv] यदि |z − (-4 + -6i)| ≤ 2 हो, तो |z − (-4 + -9i)| का अधिकतम मान है:"}, "options": [{"en": "8.0", "hi": "8.0"}, {"en": "3.0", "hi": "3.0"}, {"en": "1.0", "hi": "1.0"}, {"en": "5.0", "hi": "5.0"}]}, {"id": "maths-determinants_Q224", "difficulty": "olympiad", "question": {"en": "[Olympiad] Find the remainder when 9^218 is divided by prime 13:", "hi": "[ओलंपियाड] 9^218 को अभाज्य 13 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "4", "hi": "4"}, {"en": "6", "hi": "6"}, {"en": "3", "hi": "3"}, {"en": "5", "hi": "5"}]}, {"id": "maths-determinants_Q225", "difficulty": "olympiad", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 5 dividing (6^5 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (6^5 − 1) को विभाजित करने वाली 5 की अधिकतम घात है:"}, "options": [{"en": "2", "hi": "2"}, {"en": "3", "hi": "3"}, {"en": "1", "hi": "1"}, {"en": "4", "hi": "4"}]}, {"id": "maths-determinants_Q226", "difficulty": "olympiad", "question": {"en": "[JEE Main] Number of ways to choose 7 objects from 9 distinct items is:", "hi": "[JEE Main] 9 भिन्न वस्तुओं में से 7 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "45", "hi": "45"}, {"en": "181440", "hi": "181440"}, {"en": "36", "hi": "36"}, {"en": "29", "hi": "29"}]}, {"id": "maths-determinants_Q227", "difficulty": "olympiad", "question": {"en": "[JEE Adv] If |z − (-12 + 4i)| ≤ 5, maximum value of |z − (-3 + -1i)| is:", "hi": "[JEE Adv] यदि |z − (-12 + 4i)| ≤ 5 हो, तो |z − (-3 + -1i)| का अधिकतम मान है:"}, "options": [{"en": "18.3", "hi": "18.3"}, {"en": "15.3", "hi": "15.3"}, {"en": "5.3", "hi": "5.3"}, {"en": "10.3", "hi": "10.3"}]}, {"id": "maths-determinants_Q228", "difficulty": "olympiad", "question": {"en": "[Olympiad] Find the remainder when 8^111 is divided by prime 11:", "hi": "[ओलंपियाड] 8^111 को अभाज्य 11 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "0", "hi": "0"}, {"en": "8", "hi": "8"}, {"en": "10", "hi": "10"}, {"en": "9", "hi": "9"}]}, {"id": "maths-determinants_Q229", "difficulty": "olympiad", "question": {"en": "[JEE Adv] If |z − (4 + -6i)| ≤ 5, maximum value of |z − (7 + 10i)| is:", "hi": "[JEE Adv] यदि |z − (4 + -6i)| ≤ 5 हो, तो |z − (7 + 10i)| का अधिकतम मान है:"}, "options": [{"en": "11.28", "hi": "11.28"}, {"en": "21.28", "hi": "21.28"}, {"en": "24.28", "hi": "24.28"}, {"en": "16.28", "hi": "16.28"}]}, {"id": "maths-determinants_Q230", "difficulty": "olympiad", "question": {"en": "[Olympiad] Find the remainder when 8^171 is divided by prime 13:", "hi": "[ओलंपियाड] 8^171 को अभाज्य 13 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "7", "hi": "7"}, {"en": "5", "hi": "5"}, {"en": "6", "hi": "6"}, {"en": "8", "hi": "8"}]}, {"id": "maths-determinants_Q231", "difficulty": "olympiad", "question": {"en": "[JEE Main] For parabola y² = 20x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 20x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "5, (20, 0)", "hi": "5, (20, 0)"}, {"en": "20, (5, 0)", "hi": "20, (5, 0)"}, {"en": "20, (0, 5)", "hi": "20, (0, 5)"}, {"en": "10, (5, 0)", "hi": "10, (5, 0)"}]}, {"id": "maths-determinants_Q232", "difficulty": "olympiad", "question": {"en": "[JEE Main] Number of ways to choose 7 objects from 8 distinct items is:", "hi": "[JEE Main] 8 भिन्न वस्तुओं में से 7 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "40320", "hi": "40320"}, {"en": "1", "hi": "1"}, {"en": "16", "hi": "16"}, {"en": "8", "hi": "8"}]}, {"id": "maths-determinants_Q233", "difficulty": "olympiad", "question": {"en": "[JEE Adv] If |z − (3 + 8i)| ≤ 5, maximum value of |z − (10 + 9i)| is:", "hi": "[JEE Adv] यदि |z − (3 + 8i)| ≤ 5 हो, तो |z − (10 + 9i)| का अधिकतम मान है:"}, "options": [{"en": "12.07", "hi": "12.07"}, {"en": "7.07", "hi": "7.07"}, {"en": "2.07", "hi": "2.07"}, {"en": "15.07", "hi": "15.07"}]}, {"id": "maths-determinants_Q234", "difficulty": "olympiad", "question": {"en": "[Olympiad] Find the remainder when 11^763 is divided by prime 17:", "hi": "[ओलंपियाड] 11^763 को अभाज्य 17 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "14", "hi": "14"}, {"en": "12", "hi": "12"}, {"en": "13", "hi": "13"}, {"en": "15", "hi": "15"}]}, {"id": "maths-determinants_Q235", "difficulty": "olympiad", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 5 dividing (16^625 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (16^625 − 1) को विभाजित करने वाली 5 की अधिकतम घात है:"}, "options": [{"en": "4", "hi": "4"}, {"en": "6", "hi": "6"}, {"en": "5", "hi": "5"}, {"en": "7", "hi": "7"}]}, {"id": "maths-determinants_Q236", "difficulty": "olympiad", "question": {"en": "[JEE Adv] If |z − (0 + 8i)| ≤ 4, maximum value of |z − (0 + -6i)| is:", "hi": "[JEE Adv] यदि |z − (0 + 8i)| ≤ 4 हो, तो |z − (0 + -6i)| का अधिकतम मान है:"}, "options": [{"en": "21.0", "hi": "21.0"}, {"en": "14.0", "hi": "14.0"}, {"en": "18.0", "hi": "18.0"}, {"en": "10.0", "hi": "10.0"}]}, {"id": "maths-determinants_Q237", "difficulty": "olympiad", "question": {"en": "[Olympiad] Find the remainder when 4^128 is divided by prime 7:", "hi": "[ओलंपियाड] 4^128 को अभाज्य 7 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "2", "hi": "2"}, {"en": "3", "hi": "3"}, {"en": "4", "hi": "4"}, {"en": "5", "hi": "5"}]}, {"id": "maths-determinants_Q238", "difficulty": "olympiad", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 3 dividing (7^9 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (7^9 − 1) को विभाजित करने वाली 3 की अधिकतम घात है:"}, "options": [{"en": "5", "hi": "5"}, {"en": "3", "hi": "3"}, {"en": "4", "hi": "4"}, {"en": "2", "hi": "2"}]}, {"id": "maths-determinants_Q239", "difficulty": "olympiad", "question": {"en": "[JEE Main] Number of ways to choose 5 objects from 9 distinct items is:", "hi": "[JEE Main] 9 भिन्न वस्तुओं में से 5 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "135", "hi": "135"}, {"en": "121", "hi": "121"}, {"en": "126", "hi": "126"}, {"en": "15120", "hi": "15120"}]}, {"id": "maths-determinants_Q240", "difficulty": "olympiad", "question": {"en": "[JEE Adv] If |z − (-9 + 1i)| ≤ 5, maximum value of |z − (5 + 12i)| is:", "hi": "[JEE Adv] यदि |z − (-9 + 1i)| ≤ 5 हो, तो |z − (5 + 12i)| का अधिकतम मान है:"}, "options": [{"en": "17.8", "hi": "17.8"}, {"en": "25.8", "hi": "25.8"}, {"en": "12.8", "hi": "12.8"}, {"en": "22.8", "hi": "22.8"}]}, {"id": "maths-determinants_Q241", "difficulty": "olympiad", "question": {"en": "[Olympiad] Find the remainder when 3^230 is divided by prime 5:", "hi": "[ओलंपियाड] 3^230 को अभाज्य 5 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "1", "hi": "1"}, {"en": "0", "hi": "0"}, {"en": "2", "hi": "2"}, {"en": "4", "hi": "4"}]}, {"id": "maths-determinants_Q242", "difficulty": "olympiad", "question": {"en": "[JEE Main] For parabola y² = 132x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 132x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "33, (132, 0)", "hi": "33, (132, 0)"}, {"en": "132, (33, 0)", "hi": "132, (33, 0)"}, {"en": "66, (33, 0)", "hi": "66, (33, 0)"}, {"en": "132, (0, 33)", "hi": "132, (0, 33)"}]}, {"id": "maths-determinants_Q243", "difficulty": "olympiad", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 11 dividing (12^1331 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (12^1331 − 1) को विभाजित करने वाली 11 की अधिकतम घात है:"}, "options": [{"en": "4", "hi": "4"}, {"en": "6", "hi": "6"}, {"en": "3", "hi": "3"}, {"en": "5", "hi": "5"}]}, {"id": "maths-determinants_Q244", "difficulty": "olympiad", "question": {"en": "[JEE Main] Number of ways to choose 7 objects from 14 distinct items is:", "hi": "[JEE Main] 14 भिन्न वस्तुओं में से 7 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "3432", "hi": "3432"}, {"en": "17297280", "hi": "17297280"}, {"en": "3446", "hi": "3446"}, {"en": "3425", "hi": "3425"}]}, {"id": "maths-determinants_Q245", "difficulty": "olympiad", "question": {"en": "[JEE Adv] If |z − (8 + 4i)| ≤ 1, maximum value of |z − (10 + -4i)| is:", "hi": "[JEE Adv] यदि |z − (8 + 4i)| ≤ 1 हो, तो |z − (10 + -4i)| का अधिकतम मान है:"}, "options": [{"en": "9.25", "hi": "9.25"}, {"en": "8.25", "hi": "8.25"}, {"en": "7.25", "hi": "7.25"}, {"en": "12.25", "hi": "12.25"}]}, {"id": "maths-determinants_Q246", "difficulty": "olympiad", "question": {"en": "[Olympiad] Find the remainder when 5^638 is divided by prime 11:", "hi": "[ओलंपियाड] 5^638 को अभाज्य 11 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "6", "hi": "6"}, {"en": "5", "hi": "5"}, {"en": "7", "hi": "7"}, {"en": "4", "hi": "4"}]}, {"id": "maths-determinants_Q247", "difficulty": "olympiad", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 5 dividing (21^25 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (21^25 − 1) को विभाजित करने वाली 5 की अधिकतम घात है:"}, "options": [{"en": "2", "hi": "2"}, {"en": "3", "hi": "3"}, {"en": "4", "hi": "4"}, {"en": "5", "hi": "5"}]}, {"id": "maths-determinants_Q248", "difficulty": "olympiad", "question": {"en": "[JEE Main] Number of ways to choose 6 objects from 13 distinct items is:", "hi": "[JEE Main] 13 भिन्न वस्तुओं में से 6 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "1716", "hi": "1716"}, {"en": "1729", "hi": "1729"}, {"en": "1235520", "hi": "1235520"}, {"en": "1710", "hi": "1710"}]}, {"id": "maths-determinants_Q249", "difficulty": "olympiad", "question": {"en": "[JEE Adv] If |z − (-11 + 3i)| ≤ 4, maximum value of |z − (6 + 7i)| is:", "hi": "[JEE Adv] यदि |z − (-11 + 3i)| ≤ 4 हो, तो |z − (6 + 7i)| का अधिकतम मान है:"}, "options": [{"en": "24.46", "hi": "24.46"}, {"en": "13.46", "hi": "13.46"}, {"en": "17.46", "hi": "17.46"}, {"en": "21.46", "hi": "21.46"}]}, {"id": "maths-determinants_Q250", "difficulty": "olympiad", "question": {"en": "[Olympiad] Find the remainder when 3^273 is divided by prime 5:", "hi": "[ओलंपियाड] 3^273 को अभाज्य 5 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "4", "hi": "4"}, {"en": "3", "hi": "3"}, {"en": "1", "hi": "1"}, {"en": "0", "hi": "0"}]}, {"id": "maths-determinants_Q251", "difficulty": "olympiad", "question": {"en": "[JEE Adv] If |z − (-12 + -2i)| ≤ 1, maximum value of |z − (1 + -2i)| is:", "hi": "[JEE Adv] यदि |z − (-12 + -2i)| ≤ 1 हो, तो |z − (1 + -2i)| का अधिकतम मान है:"}, "options": [{"en": "13.0", "hi": "13.0"}, {"en": "12.0", "hi": "12.0"}, {"en": "17.0", "hi": "17.0"}, {"en": "14.0", "hi": "14.0"}]}, {"id": "maths-determinants_Q252", "difficulty": "olympiad", "question": {"en": "[Olympiad] Find the remainder when 5^226 is divided by prime 7:", "hi": "[ओलंपियाड] 5^226 को अभाज्य 7 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "4", "hi": "4"}, {"en": "3", "hi": "3"}, {"en": "5", "hi": "5"}, {"en": "2", "hi": "2"}]}, {"id": "maths-determinants_Q253", "difficulty": "olympiad", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 5 dividing (26^125 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (26^125 − 1) को विभाजित करने वाली 5 की अधिकतम घात है:"}, "options": [{"en": "4", "hi": "4"}, {"en": "6", "hi": "6"}, {"en": "5", "hi": "5"}, {"en": "7", "hi": "7"}]}, {"id": "maths-determinants_Q254", "difficulty": "olympiad", "question": {"en": "[JEE Adv] If |z − (11 + -8i)| ≤ 4, maximum value of |z − (-2 + 9i)| is:", "hi": "[JEE Adv] यदि |z − (11 + -8i)| ≤ 4 हो, तो |z − (-2 + 9i)| का अधिकतम मान है:"}, "options": [{"en": "28.4", "hi": "28.4"}, {"en": "17.4", "hi": "17.4"}, {"en": "21.4", "hi": "21.4"}, {"en": "25.4", "hi": "25.4"}]}, {"id": "maths-determinants_Q255", "difficulty": "olympiad", "question": {"en": "[Olympiad] Find the remainder when 9^631 is divided by prime 13:", "hi": "[ओलंपियाड] 9^631 को अभाज्य 13 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "12", "hi": "12"}, {"en": "9", "hi": "9"}, {"en": "10", "hi": "10"}, {"en": "11", "hi": "11"}]}, {"id": "maths-determinants_Q256", "difficulty": "olympiad", "question": {"en": "[JEE Main] For parabola y² = 48x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 48x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "12, (48, 0)", "hi": "12, (48, 0)"}, {"en": "24, (12, 0)", "hi": "24, (12, 0)"}, {"en": "48, (12, 0)", "hi": "48, (12, 0)"}, {"en": "48, (0, 12)", "hi": "48, (0, 12)"}]}, {"id": "maths-determinants_Q257", "difficulty": "olympiad", "question": {"en": "[JEE Main] Number of ways to choose 2 objects from 10 distinct items is:", "hi": "[JEE Main] 10 भिन्न वस्तुओं में से 2 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "55", "hi": "55"}, {"en": "43", "hi": "43"}, {"en": "90", "hi": "90"}, {"en": "45", "hi": "45"}]}, {"id": "maths-determinants_Q258", "difficulty": "olympiad", "question": {"en": "[JEE Adv] If |z − (3 + -3i)| ≤ 6, maximum value of |z − (-6 + 11i)| is:", "hi": "[JEE Adv] यदि |z − (3 + -3i)| ≤ 6 हो, तो |z − (-6 + 11i)| का अधिकतम मान है:"}, "options": [{"en": "10.64", "hi": "10.64"}, {"en": "16.64", "hi": "16.64"}, {"en": "22.64", "hi": "22.64"}, {"en": "25.64", "hi": "25.64"}]}, {"id": "maths-determinants_Q259", "difficulty": "olympiad", "question": {"en": "[Olympiad] Find the remainder when 10^934 is divided by prime 13:", "hi": "[ओलंपियाड] 10^934 को अभाज्य 13 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "4", "hi": "4"}, {"en": "6", "hi": "6"}, {"en": "3", "hi": "3"}, {"en": "5", "hi": "5"}]}, {"id": "maths-determinants_Q260", "difficulty": "olympiad", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 11 dividing (34^11 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (34^11 − 1) को विभाजित करने वाली 11 की अधिकतम घात है:"}, "options": [{"en": "3", "hi": "3"}, {"en": "4", "hi": "4"}, {"en": "1", "hi": "1"}, {"en": "2", "hi": "2"}]}, {"id": "maths-determinants_Q261", "difficulty": "olympiad", "question": {"en": "[JEE Main] Number of ways to choose 4 objects from 7 distinct items is:", "hi": "[JEE Main] 7 भिन्न वस्तुओं में से 4 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "42", "hi": "42"}, {"en": "840", "hi": "840"}, {"en": "31", "hi": "31"}, {"en": "35", "hi": "35"}]}, {"id": "maths-determinants_Q262", "difficulty": "olympiad", "question": {"en": "[JEE Adv] If |z − (10 + 2i)| ≤ 4, maximum value of |z − (2 + 0i)| is:", "hi": "[JEE Adv] यदि |z − (10 + 2i)| ≤ 4 हो, तो |z − (2 + 0i)| का अधिकतम मान है:"}, "options": [{"en": "15.25", "hi": "15.25"}, {"en": "8.25", "hi": "8.25"}, {"en": "12.25", "hi": "12.25"}, {"en": "4.25", "hi": "4.25"}]}, {"id": "maths-determinants_Q263", "difficulty": "olympiad", "question": {"en": "[Olympiad] Find the remainder when 2^259 is divided by prime 7:", "hi": "[ओलंपियाड] 2^259 को अभाज्य 7 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "2", "hi": "2"}, {"en": "4", "hi": "4"}, {"en": "3", "hi": "3"}, {"en": "5", "hi": "5"}]}, {"id": "maths-determinants_Q264", "difficulty": "olympiad", "question": {"en": "[JEE Adv] If |z − (-5 + -9i)| ≤ 4, maximum value of |z − (-11 + 1i)| is:", "hi": "[JEE Adv] यदि |z − (-5 + -9i)| ≤ 4 हो, तो |z − (-11 + 1i)| का अधिकतम मान है:"}, "options": [{"en": "18.66", "hi": "18.66"}, {"en": "15.66", "hi": "15.66"}, {"en": "7.66", "hi": "7.66"}, {"en": "11.66", "hi": "11.66"}]}, {"id": "maths-determinants_Q265", "difficulty": "olympiad", "question": {"en": "[Olympiad] Find the remainder when 4^376 is divided by prime 19:", "hi": "[ओलंपियाड] 4^376 को अभाज्य 19 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "7", "hi": "7"}, {"en": "8", "hi": "8"}, {"en": "9", "hi": "9"}, {"en": "6", "hi": "6"}]}, {"id": "maths-determinants_Q266", "difficulty": "olympiad", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 5 dividing (11^125 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (11^125 − 1) को विभाजित करने वाली 5 की अधिकतम घात है:"}, "options": [{"en": "5", "hi": "5"}, {"en": "3", "hi": "3"}, {"en": "6", "hi": "6"}, {"en": "4", "hi": "4"}]}, {"id": "maths-determinants_Q267", "difficulty": "olympiad", "question": {"en": "[JEE Main] Number of ways to choose 5 objects from 17 distinct items is:", "hi": "[JEE Main] 17 भिन्न वस्तुओं में से 5 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "6205", "hi": "6205"}, {"en": "742560", "hi": "742560"}, {"en": "6183", "hi": "6183"}, {"en": "6188", "hi": "6188"}]}, {"id": "maths-determinants_Q268", "difficulty": "olympiad", "question": {"en": "[JEE Adv] If |z − (-3 + 0i)| ≤ 4, maximum value of |z − (-4 + -7i)| is:", "hi": "[JEE Adv] यदि |z − (-3 + 0i)| ≤ 4 हो, तो |z − (-4 + -7i)| का अधिकतम मान है:"}, "options": [{"en": "3.07", "hi": "3.07"}, {"en": "11.07", "hi": "11.07"}, {"en": "14.07", "hi": "14.07"}, {"en": "7.07", "hi": "7.07"}]}, {"id": "maths-determinants_Q269", "difficulty": "olympiad", "question": {"en": "[Olympiad] Find the remainder when 2^26 is divided by prime 5:", "hi": "[ओलंपियाड] 2^26 को अभाज्य 5 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "2", "hi": "2"}, {"en": "4", "hi": "4"}, {"en": "1", "hi": "1"}, {"en": "0", "hi": "0"}]}, {"id": "maths-determinants_Q270", "difficulty": "olympiad", "question": {"en": "[JEE Main] Number of ways to choose 2 objects from 18 distinct items is:", "hi": "[JEE Main] 18 भिन्न वस्तुओं में से 2 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "153", "hi": "153"}, {"en": "306", "hi": "306"}, {"en": "171", "hi": "171"}, {"en": "151", "hi": "151"}]}, {"id": "maths-determinants_Q271", "difficulty": "olympiad", "question": {"en": "[JEE Adv] If |z − (-6 + -8i)| ≤ 2, maximum value of |z − (5 + -3i)| is:", "hi": "[JEE Adv] यदि |z − (-6 + -8i)| ≤ 2 हो, तो |z − (5 + -3i)| का अधिकतम मान है:"}, "options": [{"en": "17.08", "hi": "17.08"}, {"en": "14.08", "hi": "14.08"}, {"en": "12.08", "hi": "12.08"}, {"en": "10.08", "hi": "10.08"}]}, {"id": "maths-determinants_Q272", "difficulty": "olympiad", "question": {"en": "[Olympiad] Find the remainder when 7^568 is divided by prime 19:", "hi": "[ओलंपियाड] 7^568 को अभाज्य 19 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "9", "hi": "9"}, {"en": "7", "hi": "7"}, {"en": "8", "hi": "8"}, {"en": "10", "hi": "10"}]}, {"id": "maths-determinants_Q273", "difficulty": "olympiad", "question": {"en": "[JEE Main] For parabola y² = 96x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 96x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "48, (24, 0)", "hi": "48, (24, 0)"}, {"en": "24, (96, 0)", "hi": "24, (96, 0)"}, {"en": "96, (24, 0)", "hi": "96, (24, 0)"}, {"en": "96, (0, 24)", "hi": "96, (0, 24)"}]}, {"id": "maths-determinants_Q274", "difficulty": "olympiad", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 7 dividing (29^49 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (29^49 − 1) को विभाजित करने वाली 7 की अधिकतम घात है:"}, "options": [{"en": "5", "hi": "5"}, {"en": "4", "hi": "4"}, {"en": "2", "hi": "2"}, {"en": "3", "hi": "3"}]}, {"id": "maths-determinants_Q275", "difficulty": "olympiad", "question": {"en": "[JEE Adv] If |z − (-10 + 0i)| ≤ 4, maximum value of |z − (6 + 11i)| is:", "hi": "[JEE Adv] यदि |z − (-10 + 0i)| ≤ 4 हो, तो |z − (6 + 11i)| का अधिकतम मान है:"}, "options": [{"en": "23.42", "hi": "23.42"}, {"en": "19.42", "hi": "19.42"}, {"en": "26.42", "hi": "26.42"}, {"en": "15.42", "hi": "15.42"}]}, {"id": "maths-determinants_Q276", "difficulty": "olympiad", "question": {"en": "[Olympiad] Find the remainder when 4^232 is divided by prime 11:", "hi": "[ओलंपियाड] 4^232 को अभाज्य 11 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "6", "hi": "6"}, {"en": "8", "hi": "8"}, {"en": "7", "hi": "7"}, {"en": "5", "hi": "5"}]}, {"id": "maths-determinants_Q277", "difficulty": "olympiad", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 7 dividing (22^7 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (22^7 − 1) को विभाजित करने वाली 7 की अधिकतम घात है:"}, "options": [{"en": "2", "hi": "2"}, {"en": "1", "hi": "1"}, {"en": "3", "hi": "3"}, {"en": "4", "hi": "4"}]}, {"id": "maths-determinants_Q278", "difficulty": "olympiad", "question": {"en": "[JEE Main] Number of ways to choose 3 objects from 12 distinct items is:", "hi": "[JEE Main] 12 भिन्न वस्तुओं में से 3 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "217", "hi": "217"}, {"en": "232", "hi": "232"}, {"en": "1320", "hi": "1320"}, {"en": "220", "hi": "220"}]}, {"id": "maths-determinants_Q279", "difficulty": "olympiad", "question": {"en": "[JEE Adv] If |z − (-7 + -5i)| ≤ 4, maximum value of |z − (8 + -2i)| is:", "hi": "[JEE Adv] यदि |z − (-7 + -5i)| ≤ 4 हो, तो |z − (8 + -2i)| का अधिकतम मान है:"}, "options": [{"en": "15.3", "hi": "15.3"}, {"en": "22.3", "hi": "22.3"}, {"en": "11.3", "hi": "11.3"}, {"en": "19.3", "hi": "19.3"}]}, {"id": "maths-determinants_Q280", "difficulty": "olympiad", "question": {"en": "[Olympiad] Find the remainder when 10^718 is divided by prime 17:", "hi": "[ओलंपियाड] 10^718 को अभाज्य 17 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "8", "hi": "8"}, {"en": "10", "hi": "10"}, {"en": "9", "hi": "9"}, {"en": "11", "hi": "11"}]}, {"id": "maths-determinants_Q281", "difficulty": "olympiad", "question": {"en": "[JEE Main] For parabola y² = 168x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 168x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "168, (42, 0)", "hi": "168, (42, 0)"}, {"en": "84, (42, 0)", "hi": "84, (42, 0)"}, {"en": "42, (168, 0)", "hi": "42, (168, 0)"}, {"en": "168, (0, 42)", "hi": "168, (0, 42)"}]}, {"id": "maths-determinants_Q282", "difficulty": "olympiad", "question": {"en": "[JEE Adv] If |z − (-10 + -1i)| ≤ 2, maximum value of |z − (11 + 5i)| is:", "hi": "[JEE Adv] यदि |z − (-10 + -1i)| ≤ 2 हो, तो |z − (11 + 5i)| का अधिकतम मान है:"}, "options": [{"en": "26.84", "hi": "26.84"}, {"en": "23.84", "hi": "23.84"}, {"en": "19.84", "hi": "19.84"}, {"en": "21.84", "hi": "21.84"}]}, {"id": "maths-determinants_Q283", "difficulty": "olympiad", "question": {"en": "[Olympiad] Find the remainder when 12^833 is divided by prime 13:", "hi": "[ओलंपियाड] 12^833 को अभाज्य 13 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "12", "hi": "12"}, {"en": "0", "hi": "0"}, {"en": "1", "hi": "1"}, {"en": "2", "hi": "2"}]}, {"id": "maths-determinants_Q284", "difficulty": "olympiad", "question": {"en": "[JEE Main] For parabola y² = 88x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 88x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "22, (88, 0)", "hi": "22, (88, 0)"}, {"en": "88, (22, 0)", "hi": "88, (22, 0)"}, {"en": "44, (22, 0)", "hi": "44, (22, 0)"}, {"en": "88, (0, 22)", "hi": "88, (0, 22)"}]}, {"id": "maths-determinants_Q285", "difficulty": "olympiad", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 11 dividing (45^1331 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (45^1331 − 1) को विभाजित करने वाली 11 की अधिकतम घात है:"}, "options": [{"en": "5", "hi": "5"}, {"en": "3", "hi": "3"}, {"en": "6", "hi": "6"}, {"en": "4", "hi": "4"}]}, {"id": "maths-determinants_Q286", "difficulty": "olympiad", "question": {"en": "[JEE Adv] If |z − (4 + 3i)| ≤ 6, maximum value of |z − (1 + 6i)| is:", "hi": "[JEE Adv] यदि |z − (4 + 3i)| ≤ 6 हो, तो |z − (1 + 6i)| का अधिकतम मान है:"}, "options": [{"en": "13.24", "hi": "13.24"}, {"en": "10.24", "hi": "10.24"}, {"en": "4.24", "hi": "4.24"}, {"en": "1.76", "hi": "1.76"}]}, {"id": "maths-determinants_Q287", "difficulty": "olympiad", "question": {"en": "[Olympiad] Find the remainder when 8^783 is divided by prime 13:", "hi": "[ओलंपियाड] 8^783 को अभाज्य 13 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "7", "hi": "7"}, {"en": "8", "hi": "8"}, {"en": "6", "hi": "6"}, {"en": "5", "hi": "5"}]}, {"id": "maths-determinants_Q288", "difficulty": "olympiad", "question": {"en": "[JEE Main] For parabola y² = 144x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 144x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "36, (144, 0)", "hi": "36, (144, 0)"}, {"en": "144, (36, 0)", "hi": "144, (36, 0)"}, {"en": "72, (36, 0)", "hi": "72, (36, 0)"}, {"en": "144, (0, 36)", "hi": "144, (0, 36)"}]}, {"id": "maths-determinants_Q289", "difficulty": "olympiad", "question": {"en": "[JEE Adv] If |z − (3 + -7i)| ≤ 2, maximum value of |z − (-1 + 12i)| is:", "hi": "[JEE Adv] यदि |z − (3 + -7i)| ≤ 2 हो, तो |z − (-1 + 12i)| का अधिकतम मान है:"}, "options": [{"en": "24.42", "hi": "24.42"}, {"en": "19.42", "hi": "19.42"}, {"en": "21.42", "hi": "21.42"}, {"en": "17.42", "hi": "17.42"}]}, {"id": "maths-determinants_Q290", "difficulty": "olympiad", "question": {"en": "[Olympiad] Find the remainder when 13^1283 is divided by prime 17:", "hi": "[ओलंपियाड] 13^1283 को अभाज्य 17 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "6", "hi": "6"}, {"en": "5", "hi": "5"}, {"en": "7", "hi": "7"}, {"en": "4", "hi": "4"}]}, {"id": "maths-determinants_Q291", "difficulty": "olympiad", "question": {"en": "[JEE Main] For parabola y² = 180x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 180x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "180, (45, 0)", "hi": "180, (45, 0)"}, {"en": "180, (0, 45)", "hi": "180, (0, 45)"}, {"en": "90, (45, 0)", "hi": "90, (45, 0)"}, {"en": "45, (180, 0)", "hi": "45, (180, 0)"}]}, {"id": "maths-determinants_Q292", "difficulty": "olympiad", "question": {"en": "[JEE Adv] If |z − (7 + 10i)| ≤ 2, maximum value of |z − (9 + -12i)| is:", "hi": "[JEE Adv] यदि |z − (7 + 10i)| ≤ 2 हो, तो |z − (9 + -12i)| का अधिकतम मान है:"}, "options": [{"en": "20.09", "hi": "20.09"}, {"en": "27.09", "hi": "27.09"}, {"en": "24.09", "hi": "24.09"}, {"en": "22.09", "hi": "22.09"}]}, {"id": "maths-determinants_Q293", "difficulty": "olympiad", "question": {"en": "[Olympiad] Find the remainder when 16^870 is divided by prime 17:", "hi": "[ओलंपियाड] 16^870 को अभाज्य 17 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "2", "hi": "2"}, {"en": "4", "hi": "4"}, {"en": "1", "hi": "1"}, {"en": "3", "hi": "3"}]}, {"id": "maths-determinants_Q294", "difficulty": "olympiad", "question": {"en": "[JEE Adv] If |z − (12 + -3i)| ≤ 5, maximum value of |z − (5 + -8i)| is:", "hi": "[JEE Adv] यदि |z − (12 + -3i)| ≤ 5 हो, तो |z − (5 + -8i)| का अधिकतम मान है:"}, "options": [{"en": "13.6", "hi": "13.6"}, {"en": "16.6", "hi": "16.6"}, {"en": "8.6", "hi": "8.6"}, {"en": "3.6", "hi": "3.6"}]}, {"id": "maths-determinants_Q295", "difficulty": "olympiad", "question": {"en": "[Olympiad] Find the remainder when 2^321 is divided by prime 5:", "hi": "[ओलंपियाड] 2^321 को अभाज्य 5 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "3", "hi": "3"}, {"en": "2", "hi": "2"}, {"en": "0", "hi": "0"}, {"en": "4", "hi": "4"}]}, {"id": "maths-determinants_Q296", "difficulty": "olympiad", "question": {"en": "[JEE Main] Number of ways to choose 4 objects from 16 distinct items is:", "hi": "[JEE Main] 16 भिन्न वस्तुओं में से 4 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "1820", "hi": "1820"}, {"en": "1816", "hi": "1816"}, {"en": "43680", "hi": "43680"}, {"en": "1836", "hi": "1836"}]}, {"id": "maths-determinants_Q297", "difficulty": "olympiad", "question": {"en": "[JEE Adv] If |z − (-7 + 3i)| ≤ 6, maximum value of |z − (-9 + 10i)| is:", "hi": "[JEE Adv] यदि |z − (-7 + 3i)| ≤ 6 हो, तो |z − (-9 + 10i)| का अधिकतम मान है:"}, "options": [{"en": "7.28", "hi": "7.28"}, {"en": "1.28", "hi": "1.28"}, {"en": "16.28", "hi": "16.28"}, {"en": "13.28", "hi": "13.28"}]}, {"id": "maths-determinants_Q298", "difficulty": "olympiad", "question": {"en": "[Olympiad] Find the remainder when 8^743 is divided by prime 11:", "hi": "[ओलंपियाड] 8^743 को अभाज्य 11 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "8", "hi": "8"}, {"en": "6", "hi": "6"}, {"en": "9", "hi": "9"}, {"en": "7", "hi": "7"}]}, {"id": "maths-determinants_Q299", "difficulty": "olympiad", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 11 dividing (34^121 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (34^121 − 1) को विभाजित करने वाली 11 की अधिकतम घात है:"}, "options": [{"en": "2", "hi": "2"}, {"en": "3", "hi": "3"}, {"en": "4", "hi": "4"}, {"en": "5", "hi": "5"}]}, {"id": "maths-determinants_Q300", "difficulty": "olympiad", "question": {"en": "[JEE Adv] If |z − (8 + -1i)| ≤ 6, maximum value of |z − (-10 + 7i)| is:", "hi": "[JEE Adv] यदि |z − (8 + -1i)| ≤ 6 हो, तो |z − (-10 + 7i)| का अधिकतम मान है:"}, "options": [{"en": "13.7", "hi": "13.7"}, {"en": "25.7", "hi": "25.7"}, {"en": "28.7", "hi": "28.7"}, {"en": "19.7", "hi": "19.7"}]}], "answerKeys": {"maths-determinants_Q001": {"correctOption": 2, "explanation": {"en": "Max = centre distance + radius = 21.26 + 6 = 27.26.", "hi": "अधिकतम = 21.26 + 6 = 27.26।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 27.26."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 27.26।"]}}, "maths-determinants_Q002": {"correctOption": 1, "explanation": {"en": "By Fermat's Little Theorem, 4^12 ≡ 1 (mod 13) ⇒ 4^63 ≡ 4^3 ≡ 12 (mod 13).", "hi": "फर्मा प्रमेय से 4^63 ≡ 12 (mod 13)।"}, "steps": {"en": ["Use 4^12 ≡ 1 (mod 13).", "Remainder = 12."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 12।"]}}, "maths-determinants_Q003": {"correctOption": 3, "explanation": {"en": "tan(24x)(1 − cos(24x))/x³ → 24·(24²/2) = 6912.0.", "hi": "सीमा मान = 6912.0।"}, "steps": {"en": ["Factor tan(kx)(1−cos(kx)).", "Result = 6912.0."], "hi": ["मानक सीमा लगाएँ।", "उत्तर = 6912.0।"]}}, "maths-determinants_Q004": {"correctOption": 1, "explanation": {"en": "Latus rectum = 4a = 108, focus = (27, 0).", "hi": "नाभिलंब = 108, नाभि = (27, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 108, focus = (27, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 108, (27, 0)।"]}}, "maths-determinants_Q005": {"correctOption": 1, "explanation": {"en": "v_3(13^9−1) = v_3(12) + v_3(9) = 1 + 2 = 3.", "hi": "LTE से v_3 = 1 + 2 = 3।"}, "steps": {"en": ["Apply LTE for odd prime 3.", "v_p = 1 + 2 = 3."], "hi": ["LTE लगाएँ।", "उत्तर = 3।"]}}, "maths-determinants_Q006": {"correctOption": 3, "explanation": {"en": "C(14, 6) = 3003.", "hi": "C(14, 6) = 3003।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(14,6) = 3003."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 3003।"]}}, "maths-determinants_Q007": {"correctOption": 2, "explanation": {"en": "Max = centre distance + radius = 13.6 + 5 = 18.6.", "hi": "अधिकतम = 13.6 + 5 = 18.6।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 18.6."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 18.6।"]}}, "maths-determinants_Q008": {"correctOption": 1, "explanation": {"en": "By Fermat's Little Theorem, 4^10 ≡ 1 (mod 11) ⇒ 4^781 ≡ 4^1 ≡ 4 (mod 11).", "hi": "फर्मा प्रमेय से 4^781 ≡ 4 (mod 11)।"}, "steps": {"en": ["Use 4^10 ≡ 1 (mod 11).", "Remainder = 4."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 4।"]}}, "maths-determinants_Q009": {"correctOption": 2, "explanation": {"en": "tan(20x)(1 − cos(20x))/x³ → 20·(20²/2) = 4000.0.", "hi": "सीमा मान = 4000.0।"}, "steps": {"en": ["Factor tan(kx)(1−cos(kx)).", "Result = 4000.0."], "hi": ["मानक सीमा लगाएँ।", "उत्तर = 4000.0।"]}}, "maths-determinants_Q010": {"correctOption": 3, "explanation": {"en": "Latus rectum = 4a = 56, focus = (14, 0).", "hi": "नाभिलंब = 56, नाभि = (14, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 56, focus = (14, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 56, (14, 0)।"]}}, "maths-determinants_Q011": {"correctOption": 2, "explanation": {"en": "v_7(15^343−1) = v_7(14) + v_7(343) = 1 + 3 = 4.", "hi": "LTE से v_7 = 1 + 3 = 4।"}, "steps": {"en": ["Apply LTE for odd prime 7.", "v_p = 1 + 3 = 4."], "hi": ["LTE लगाएँ।", "उत्तर = 4।"]}}, "maths-determinants_Q012": {"correctOption": 1, "explanation": {"en": "C(17, 7) = 19448.", "hi": "C(17, 7) = 19448।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(17,7) = 19448."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 19448।"]}}, "maths-determinants_Q013": {"correctOption": 0, "explanation": {"en": "Max = centre distance + radius = 22.67 + 4 = 26.67.", "hi": "अधिकतम = 22.67 + 4 = 26.67।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 26.67."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 26.67।"]}}, "maths-determinants_Q014": {"correctOption": 2, "explanation": {"en": "By Fermat's Little Theorem, 8^16 ≡ 1 (mod 17) ⇒ 8^1068 ≡ 8^12 ≡ 16 (mod 17).", "hi": "फर्मा प्रमेय से 8^1068 ≡ 16 (mod 17)।"}, "steps": {"en": ["Use 8^16 ≡ 1 (mod 17).", "Remainder = 16."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 16।"]}}, "maths-determinants_Q015": {"correctOption": 0, "explanation": {"en": "tan(7x)(1 − cos(7x))/x³ → 7·(7²/2) = 171.5.", "hi": "सीमा मान = 171.5।"}, "steps": {"en": ["Factor tan(kx)(1−cos(kx)).", "Result = 171.5."], "hi": ["मानक सीमा लगाएँ।", "उत्तर = 171.5।"]}}, "maths-determinants_Q016": {"correctOption": 3, "explanation": {"en": "Latus rectum = 4a = 92, focus = (23, 0).", "hi": "नाभिलंब = 92, नाभि = (23, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 92, focus = (23, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 92, (23, 0)।"]}}, "maths-determinants_Q017": {"correctOption": 2, "explanation": {"en": "v_5(16^125−1) = v_5(15) + v_5(125) = 1 + 3 = 4.", "hi": "LTE से v_5 = 1 + 3 = 4।"}, "steps": {"en": ["Apply LTE for odd prime 5.", "v_p = 1 + 3 = 4."], "hi": ["LTE लगाएँ।", "उत्तर = 4।"]}}, "maths-determinants_Q018": {"correctOption": 0, "explanation": {"en": "C(6, 5) = 6.", "hi": "C(6, 5) = 6।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(6,5) = 6."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 6।"]}}, "maths-determinants_Q019": {"correctOption": 1, "explanation": {"en": "Max = centre distance + radius = 20.25 + 4 = 24.25.", "hi": "अधिकतम = 20.25 + 4 = 24.25।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 24.25."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 24.25।"]}}, "maths-determinants_Q020": {"correctOption": 2, "explanation": {"en": "By Fermat's Little Theorem, 5^6 ≡ 1 (mod 7) ⇒ 5^137 ≡ 5^5 ≡ 3 (mod 7).", "hi": "फर्मा प्रमेय से 5^137 ≡ 3 (mod 7)।"}, "steps": {"en": ["Use 5^6 ≡ 1 (mod 7).", "Remainder = 3."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 3।"]}}, "maths-determinants_Q021": {"correctOption": 3, "explanation": {"en": "tan(19x)(1 − cos(19x))/x³ → 19·(19²/2) = 3429.5.", "hi": "सीमा मान = 3429.5।"}, "steps": {"en": ["Factor tan(kx)(1−cos(kx)).", "Result = 3429.5."], "hi": ["मानक सीमा लगाएँ।", "उत्तर = 3429.5।"]}}, "maths-determinants_Q022": {"correctOption": 0, "explanation": {"en": "Latus rectum = 4a = 140, focus = (35, 0).", "hi": "नाभिलंब = 140, नाभि = (35, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 140, focus = (35, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 140, (35, 0)।"]}}, "maths-determinants_Q023": {"correctOption": 0, "explanation": {"en": "C(17, 6) = 12376.", "hi": "C(17, 6) = 12376।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(17,6) = 12376."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 12376।"]}}, "maths-determinants_Q024": {"correctOption": 1, "explanation": {"en": "Max = centre distance + radius = 11.4 + 4 = 15.4.", "hi": "अधिकतम = 11.4 + 4 = 15.4।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 15.4."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 15.4।"]}}, "maths-determinants_Q025": {"correctOption": 1, "explanation": {"en": "By Fermat's Little Theorem, 8^12 ≡ 1 (mod 13) ⇒ 8^85 ≡ 8^1 ≡ 8 (mod 13).", "hi": "फर्मा प्रमेय से 8^85 ≡ 8 (mod 13)।"}, "steps": {"en": ["Use 8^12 ≡ 1 (mod 13).", "Remainder = 8."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 8।"]}}, "maths-determinants_Q026": {"correctOption": 1, "explanation": {"en": "tan(9x)(1 − cos(9x))/x³ → 9·(9²/2) = 364.5.", "hi": "सीमा मान = 364.5।"}, "steps": {"en": ["Factor tan(kx)(1−cos(kx)).", "Result = 364.5."], "hi": ["मानक सीमा लगाएँ।", "उत्तर = 364.5।"]}}, "maths-determinants_Q027": {"correctOption": 1, "explanation": {"en": "Latus rectum = 4a = 136, focus = (34, 0).", "hi": "नाभिलंब = 136, नाभि = (34, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 136, focus = (34, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 136, (34, 0)।"]}}, "maths-determinants_Q028": {"correctOption": 2, "explanation": {"en": "v_7(8^2401−1) = v_7(7) + v_7(2401) = 1 + 4 = 5.", "hi": "LTE से v_7 = 1 + 4 = 5।"}, "steps": {"en": ["Apply LTE for odd prime 7.", "v_p = 1 + 4 = 5."], "hi": ["LTE लगाएँ।", "उत्तर = 5।"]}}, "maths-determinants_Q029": {"correctOption": 1, "explanation": {"en": "Max = centre distance + radius = 11.7 + 3 = 14.7.", "hi": "अधिकतम = 11.7 + 3 = 14.7।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 14.7."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 14.7।"]}}, "maths-determinants_Q030": {"correctOption": 0, "explanation": {"en": "By Fermat's Little Theorem, 3^12 ≡ 1 (mod 13) ⇒ 3^877 ≡ 3^1 ≡ 3 (mod 13).", "hi": "फर्मा प्रमेय से 3^877 ≡ 3 (mod 13)।"}, "steps": {"en": ["Use 3^12 ≡ 1 (mod 13).", "Remainder = 3."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 3।"]}}, "maths-determinants_Q031": {"correctOption": 1, "explanation": {"en": "Latus rectum = 4a = 68, focus = (17, 0).", "hi": "नाभिलंब = 68, नाभि = (17, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 68, focus = (17, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 68, (17, 0)।"]}}, "maths-determinants_Q032": {"correctOption": 0, "explanation": {"en": "v_3(16^3−1) = v_3(15) + v_3(3) = 1 + 1 = 2.", "hi": "LTE से v_3 = 1 + 1 = 2।"}, "steps": {"en": ["Apply LTE for odd prime 3.", "v_p = 1 + 1 = 2."], "hi": ["LTE लगाएँ।", "उत्तर = 2।"]}}, "maths-determinants_Q033": {"correctOption": 1, "explanation": {"en": "C(6, 3) = 20.", "hi": "C(6, 3) = 20।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(6,3) = 20."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 20।"]}}, "maths-determinants_Q034": {"correctOption": 2, "explanation": {"en": "Max = centre distance + radius = 14.76 + 6 = 20.76.", "hi": "अधिकतम = 14.76 + 6 = 20.76।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 20.76."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 20.76।"]}}, "maths-determinants_Q035": {"correctOption": 0, "explanation": {"en": "By Fermat's Little Theorem, 9^12 ≡ 1 (mod 13) ⇒ 9^957 ≡ 9^9 ≡ 1 (mod 13).", "hi": "फर्मा प्रमेय से 9^957 ≡ 1 (mod 13)।"}, "steps": {"en": ["Use 9^12 ≡ 1 (mod 13).", "Remainder = 1."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 1।"]}}, "maths-determinants_Q036": {"correctOption": 3, "explanation": {"en": "tan(10x)(1 − cos(10x))/x³ → 10·(10²/2) = 500.0.", "hi": "सीमा मान = 500.0।"}, "steps": {"en": ["Factor tan(kx)(1−cos(kx)).", "Result = 500.0."], "hi": ["मानक सीमा लगाएँ।", "उत्तर = 500.0।"]}}, "maths-determinants_Q037": {"correctOption": 3, "explanation": {"en": "Latus rectum = 4a = 172, focus = (43, 0).", "hi": "नाभिलंब = 172, नाभि = (43, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 172, focus = (43, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 172, (43, 0)।"]}}, "maths-determinants_Q038": {"correctOption": 2, "explanation": {"en": "v_3(4^27−1) = v_3(3) + v_3(27) = 1 + 3 = 4.", "hi": "LTE से v_3 = 1 + 3 = 4।"}, "steps": {"en": ["Apply LTE for odd prime 3.", "v_p = 1 + 3 = 4."], "hi": ["LTE लगाएँ।", "उत्तर = 4।"]}}, "maths-determinants_Q039": {"correctOption": 0, "explanation": {"en": "C(10, 6) = 210.", "hi": "C(10, 6) = 210।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(10,6) = 210."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 210।"]}}, "maths-determinants_Q040": {"correctOption": 2, "explanation": {"en": "Max = centre distance + radius = 10.05 + 1 = 11.05.", "hi": "अधिकतम = 10.05 + 1 = 11.05।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 11.05."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 11.05।"]}}, "maths-determinants_Q041": {"correctOption": 1, "explanation": {"en": "By Fermat's Little Theorem, 8^12 ≡ 1 (mod 13) ⇒ 8^316 ≡ 8^4 ≡ 1 (mod 13).", "hi": "फर्मा प्रमेय से 8^316 ≡ 1 (mod 13)।"}, "steps": {"en": ["Use 8^12 ≡ 1 (mod 13).", "Remainder = 1."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 1।"]}}, "maths-determinants_Q042": {"correctOption": 0, "explanation": {"en": "tan(21x)(1 − cos(21x))/x³ → 21·(21²/2) = 4630.5.", "hi": "सीमा मान = 4630.5।"}, "steps": {"en": ["Factor tan(kx)(1−cos(kx)).", "Result = 4630.5."], "hi": ["मानक सीमा लगाएँ।", "उत्तर = 4630.5।"]}}, "maths-determinants_Q043": {"correctOption": 0, "explanation": {"en": "Latus rectum = 4a = 76, focus = (19, 0).", "hi": "नाभिलंब = 76, नाभि = (19, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 76, focus = (19, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 76, (19, 0)।"]}}, "maths-determinants_Q044": {"correctOption": 3, "explanation": {"en": "v_3(4^3−1) = v_3(3) + v_3(3) = 1 + 1 = 2.", "hi": "LTE से v_3 = 1 + 1 = 2।"}, "steps": {"en": ["Apply LTE for odd prime 3.", "v_p = 1 + 1 = 2."], "hi": ["LTE लगाएँ।", "उत्तर = 2।"]}}, "maths-determinants_Q045": {"correctOption": 0, "explanation": {"en": "C(8, 2) = 28.", "hi": "C(8, 2) = 28।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(8,2) = 28."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 28।"]}}, "maths-determinants_Q046": {"correctOption": 3, "explanation": {"en": "Max = centre distance + radius = 7.21 + 1 = 8.21.", "hi": "अधिकतम = 7.21 + 1 = 8.21।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 8.21."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 8.21।"]}}, "maths-determinants_Q047": {"correctOption": 0, "explanation": {"en": "By Fermat's Little Theorem, 2^4 ≡ 1 (mod 5) ⇒ 2^107 ≡ 2^3 ≡ 3 (mod 5).", "hi": "फर्मा प्रमेय से 2^107 ≡ 3 (mod 5)।"}, "steps": {"en": ["Use 2^4 ≡ 1 (mod 5).", "Remainder = 3."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 3।"]}}, "maths-determinants_Q048": {"correctOption": 0, "explanation": {"en": "tan(16x)(1 − cos(16x))/x³ → 16·(16²/2) = 2048.0.", "hi": "सीमा मान = 2048.0।"}, "steps": {"en": ["Factor tan(kx)(1−cos(kx)).", "Result = 2048.0."], "hi": ["मानक सीमा लगाएँ।", "उत्तर = 2048.0।"]}}, "maths-determinants_Q049": {"correctOption": 2, "explanation": {"en": "Latus rectum = 4a = 60, focus = (15, 0).", "hi": "नाभिलंब = 60, नाभि = (15, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 60, focus = (15, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 60, (15, 0)।"]}}, "maths-determinants_Q050": {"correctOption": 3, "explanation": {"en": "v_5(21^625−1) = v_5(20) + v_5(625) = 1 + 4 = 5.", "hi": "LTE से v_5 = 1 + 4 = 5।"}, "steps": {"en": ["Apply LTE for odd prime 5.", "v_p = 1 + 4 = 5."], "hi": ["LTE लगाएँ।", "उत्तर = 5।"]}}, "maths-determinants_Q051": {"correctOption": 1, "explanation": {"en": "C(12, 6) = 924.", "hi": "C(12, 6) = 924।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(12,6) = 924."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 924।"]}}, "maths-determinants_Q052": {"correctOption": 3, "explanation": {"en": "Max = centre distance + radius = 18.44 + 3 = 21.44.", "hi": "अधिकतम = 18.44 + 3 = 21.44।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 21.44."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 21.44।"]}}, "maths-determinants_Q053": {"correctOption": 0, "explanation": {"en": "By Fermat's Little Theorem, 5^12 ≡ 1 (mod 13) ⇒ 5^929 ≡ 5^5 ≡ 5 (mod 13).", "hi": "फर्मा प्रमेय से 5^929 ≡ 5 (mod 13)।"}, "steps": {"en": ["Use 5^12 ≡ 1 (mod 13).", "Remainder = 5."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 5।"]}}, "maths-determinants_Q054": {"correctOption": 0, "explanation": {"en": "Latus rectum = 4a = 120, focus = (30, 0).", "hi": "नाभिलंब = 120, नाभि = (30, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 120, focus = (30, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 120, (30, 0)।"]}}, "maths-determinants_Q055": {"correctOption": 0, "explanation": {"en": "v_7(36^49−1) = v_7(35) + v_7(49) = 1 + 2 = 3.", "hi": "LTE से v_7 = 1 + 2 = 3।"}, "steps": {"en": ["Apply LTE for odd prime 7.", "v_p = 1 + 2 = 3."], "hi": ["LTE लगाएँ।", "उत्तर = 3।"]}}, "maths-determinants_Q056": {"correctOption": 3, "explanation": {"en": "C(8, 3) = 56.", "hi": "C(8, 3) = 56।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(8,3) = 56."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 56।"]}}, "maths-determinants_Q057": {"correctOption": 2, "explanation": {"en": "Max = centre distance + radius = 22.8 + 4 = 26.8.", "hi": "अधिकतम = 22.8 + 4 = 26.8।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 26.8."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 26.8।"]}}, "maths-determinants_Q058": {"correctOption": 0, "explanation": {"en": "By Fermat's Little Theorem, 3^12 ≡ 1 (mod 13) ⇒ 3^485 ≡ 3^5 ≡ 9 (mod 13).", "hi": "फर्मा प्रमेय से 3^485 ≡ 9 (mod 13)।"}, "steps": {"en": ["Use 3^12 ≡ 1 (mod 13).", "Remainder = 9."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 9।"]}}, "maths-determinants_Q059": {"correctOption": 3, "explanation": {"en": "Latus rectum = 4a = 176, focus = (44, 0).", "hi": "नाभिलंब = 176, नाभि = (44, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 176, focus = (44, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 176, (44, 0)।"]}}, "maths-determinants_Q060": {"correctOption": 3, "explanation": {"en": "Max = centre distance + radius = 11.4 + 6 = 17.4.", "hi": "अधिकतम = 11.4 + 6 = 17.4।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 17.4."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 17.4।"]}}, "maths-determinants_Q061": {"correctOption": 0, "explanation": {"en": "By Fermat's Little Theorem, 5^6 ≡ 1 (mod 7) ⇒ 5^448 ≡ 5^4 ≡ 2 (mod 7).", "hi": "फर्मा प्रमेय से 5^448 ≡ 2 (mod 7)।"}, "steps": {"en": ["Use 5^6 ≡ 1 (mod 7).", "Remainder = 2."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 2।"]}}, "maths-determinants_Q062": {"correctOption": 2, "explanation": {"en": "tan(15x)(1 − cos(15x))/x³ → 15·(15²/2) = 1687.5.", "hi": "सीमा मान = 1687.5।"}, "steps": {"en": ["Factor tan(kx)(1−cos(kx)).", "Result = 1687.5."], "hi": ["मानक सीमा लगाएँ।", "उत्तर = 1687.5।"]}}, "maths-determinants_Q063": {"correctOption": 1, "explanation": {"en": "Latus rectum = 4a = 72, focus = (18, 0).", "hi": "नाभिलंब = 72, नाभि = (18, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 72, focus = (18, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 72, (18, 0)।"]}}, "maths-determinants_Q064": {"correctOption": 0, "explanation": {"en": "v_7(36^7−1) = v_7(35) + v_7(7) = 1 + 1 = 2.", "hi": "LTE से v_7 = 1 + 1 = 2।"}, "steps": {"en": ["Apply LTE for odd prime 7.", "v_p = 1 + 1 = 2."], "hi": ["LTE लगाएँ।", "उत्तर = 2।"]}}, "maths-determinants_Q065": {"correctOption": 2, "explanation": {"en": "C(9, 4) = 126.", "hi": "C(9, 4) = 126।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(9,4) = 126."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 126।"]}}, "maths-determinants_Q066": {"correctOption": 1, "explanation": {"en": "Max = centre distance + radius = 15.81 + 5 = 20.81.", "hi": "अधिकतम = 15.81 + 5 = 20.81।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 20.81."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 20.81।"]}}, "maths-determinants_Q067": {"correctOption": 3, "explanation": {"en": "By Fermat's Little Theorem, 14^18 ≡ 1 (mod 19) ⇒ 14^1187 ≡ 14^17 ≡ 15 (mod 19).", "hi": "फर्मा प्रमेय से 14^1187 ≡ 15 (mod 19)।"}, "steps": {"en": ["Use 14^18 ≡ 1 (mod 19).", "Remainder = 15."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 15।"]}}, "maths-determinants_Q068": {"correctOption": 1, "explanation": {"en": "tan(22x)(1 − cos(22x))/x³ → 22·(22²/2) = 5324.0.", "hi": "सीमा मान = 5324.0।"}, "steps": {"en": ["Factor tan(kx)(1−cos(kx)).", "Result = 5324.0."], "hi": ["मानक सीमा लगाएँ।", "उत्तर = 5324.0।"]}}, "maths-determinants_Q069": {"correctOption": 0, "explanation": {"en": "Latus rectum = 4a = 112, focus = (28, 0).", "hi": "नाभिलंब = 112, नाभि = (28, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 112, focus = (28, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 112, (28, 0)।"]}}, "maths-determinants_Q070": {"correctOption": 2, "explanation": {"en": "C(15, 7) = 6435.", "hi": "C(15, 7) = 6435।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(15,7) = 6435."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 6435।"]}}, "maths-determinants_Q071": {"correctOption": 1, "explanation": {"en": "Max = centre distance + radius = 21.21 + 1 = 22.21.", "hi": "अधिकतम = 21.21 + 1 = 22.21।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 22.21."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 22.21।"]}}, "maths-determinants_Q072": {"correctOption": 2, "explanation": {"en": "By Fermat's Little Theorem, 9^16 ≡ 1 (mod 17) ⇒ 9^1108 ≡ 9^4 ≡ 16 (mod 17).", "hi": "फर्मा प्रमेय से 9^1108 ≡ 16 (mod 17)।"}, "steps": {"en": ["Use 9^16 ≡ 1 (mod 17).", "Remainder = 16."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 16।"]}}, "maths-determinants_Q073": {"correctOption": 0, "explanation": {"en": "tan(25x)(1 − cos(25x))/x³ → 25·(25²/2) = 7812.5.", "hi": "सीमा मान = 7812.5।"}, "steps": {"en": ["Factor tan(kx)(1−cos(kx)).", "Result = 7812.5."], "hi": ["मानक सीमा लगाएँ।", "उत्तर = 7812.5।"]}}, "maths-determinants_Q074": {"correctOption": 3, "explanation": {"en": "Latus rectum = 4a = 156, focus = (39, 0).", "hi": "नाभिलंब = 156, नाभि = (39, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 156, focus = (39, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 156, (39, 0)।"]}}, "maths-determinants_Q075": {"correctOption": 2, "explanation": {"en": "v_3(16^9−1) = v_3(15) + v_3(9) = 1 + 2 = 3.", "hi": "LTE से v_3 = 1 + 2 = 3।"}, "steps": {"en": ["Apply LTE for odd prime 3.", "v_p = 1 + 2 = 3."], "hi": ["LTE लगाएँ।", "उत्तर = 3।"]}}, "maths-determinants_Q076": {"correctOption": 0, "explanation": {"en": "C(15, 4) = 1365.", "hi": "C(15, 4) = 1365।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(15,4) = 1365."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 1365।"]}}, "maths-determinants_Q077": {"correctOption": 2, "explanation": {"en": "Max = centre distance + radius = 6.71 + 1 = 7.71.", "hi": "अधिकतम = 6.71 + 1 = 7.71।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 7.71."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 7.71।"]}}, "maths-determinants_Q078": {"correctOption": 1, "explanation": {"en": "By Fermat's Little Theorem, 8^16 ≡ 1 (mod 17) ⇒ 8^901 ≡ 8^5 ≡ 9 (mod 17).", "hi": "फर्मा प्रमेय से 8^901 ≡ 9 (mod 17)।"}, "steps": {"en": ["Use 8^16 ≡ 1 (mod 17).", "Remainder = 9."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 9।"]}}, "maths-determinants_Q079": {"correctOption": 2, "explanation": {"en": "tan(8x)(1 − cos(8x))/x³ → 8·(8²/2) = 256.0.", "hi": "सीमा मान = 256.0।"}, "steps": {"en": ["Factor tan(kx)(1−cos(kx)).", "Result = 256.0."], "hi": ["मानक सीमा लगाएँ।", "उत्तर = 256.0।"]}}, "maths-determinants_Q080": {"correctOption": 1, "explanation": {"en": "Latus rectum = 4a = 152, focus = (38, 0).", "hi": "नाभिलंब = 152, नाभि = (38, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 152, focus = (38, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 152, (38, 0)।"]}}, "maths-determinants_Q081": {"correctOption": 2, "explanation": {"en": "v_7(36^2401−1) = v_7(35) + v_7(2401) = 1 + 4 = 5.", "hi": "LTE से v_7 = 1 + 4 = 5।"}, "steps": {"en": ["Apply LTE for odd prime 7.", "v_p = 1 + 4 = 5."], "hi": ["LTE लगाएँ।", "उत्तर = 5।"]}}, "maths-determinants_Q082": {"correctOption": 3, "explanation": {"en": "C(16, 6) = 8008.", "hi": "C(16, 6) = 8008।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(16,6) = 8008."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 8008।"]}}, "maths-determinants_Q083": {"correctOption": 2, "explanation": {"en": "Max = centre distance + radius = 12.81 + 4 = 16.81.", "hi": "अधिकतम = 12.81 + 4 = 16.81।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 16.81."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 16.81।"]}}, "maths-determinants_Q084": {"correctOption": 3, "explanation": {"en": "By Fermat's Little Theorem, 4^4 ≡ 1 (mod 5) ⇒ 4^178 ≡ 4^2 ≡ 1 (mod 5).", "hi": "फर्मा प्रमेय से 4^178 ≡ 1 (mod 5)।"}, "steps": {"en": ["Use 4^4 ≡ 1 (mod 5).", "Remainder = 1."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 1।"]}}, "maths-determinants_Q085": {"correctOption": 0, "explanation": {"en": "v_5(6^625−1) = v_5(5) + v_5(625) = 1 + 4 = 5.", "hi": "LTE से v_5 = 1 + 4 = 5।"}, "steps": {"en": ["Apply LTE for odd prime 5.", "v_p = 1 + 4 = 5."], "hi": ["LTE लगाएँ।", "उत्तर = 5।"]}}, "maths-determinants_Q086": {"correctOption": 1, "explanation": {"en": "Max = centre distance + radius = 19.24 + 1 = 20.24.", "hi": "अधिकतम = 19.24 + 1 = 20.24।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 20.24."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 20.24।"]}}, "maths-determinants_Q087": {"correctOption": 1, "explanation": {"en": "By Fermat's Little Theorem, 16^16 ≡ 1 (mod 17) ⇒ 16^683 ≡ 16^11 ≡ 16 (mod 17).", "hi": "फर्मा प्रमेय से 16^683 ≡ 16 (mod 17)।"}, "steps": {"en": ["Use 16^16 ≡ 1 (mod 17).", "Remainder = 16."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 16।"]}}, "maths-determinants_Q088": {"correctOption": 0, "explanation": {"en": "tan(4x)(1 − cos(4x))/x³ → 4·(4²/2) = 32.0.", "hi": "सीमा मान = 32.0।"}, "steps": {"en": ["Factor tan(kx)(1−cos(kx)).", "Result = 32.0."], "hi": ["मानक सीमा लगाएँ।", "उत्तर = 32.0।"]}}, "maths-determinants_Q089": {"correctOption": 0, "explanation": {"en": "Latus rectum = 4a = 16, focus = (4, 0).", "hi": "नाभिलंब = 16, नाभि = (4, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 16, focus = (4, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 16, (4, 0)।"]}}, "maths-determinants_Q090": {"correctOption": 2, "explanation": {"en": "v_11(34^14641−1) = v_11(33) + v_11(14641) = 1 + 4 = 5.", "hi": "LTE से v_11 = 1 + 4 = 5।"}, "steps": {"en": ["Apply LTE for odd prime 11.", "v_p = 1 + 4 = 5."], "hi": ["LTE लगाएँ।", "उत्तर = 5।"]}}, "maths-determinants_Q091": {"correctOption": 1, "explanation": {"en": "C(10, 3) = 120.", "hi": "C(10, 3) = 120।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(10,3) = 120."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 120।"]}}, "maths-determinants_Q092": {"correctOption": 1, "explanation": {"en": "Max = centre distance + radius = 15.81 + 6 = 21.81.", "hi": "अधिकतम = 15.81 + 6 = 21.81।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 21.81."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 21.81।"]}}, "maths-determinants_Q093": {"correctOption": 3, "explanation": {"en": "By Fermat's Little Theorem, 3^6 ≡ 1 (mod 7) ⇒ 3^263 ≡ 3^5 ≡ 5 (mod 7).", "hi": "फर्मा प्रमेय से 3^263 ≡ 5 (mod 7)।"}, "steps": {"en": ["Use 3^6 ≡ 1 (mod 7).", "Remainder = 5."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 5।"]}}, "maths-determinants_Q094": {"correctOption": 3, "explanation": {"en": "tan(14x)(1 − cos(14x))/x³ → 14·(14²/2) = 1372.0.", "hi": "सीमा मान = 1372.0।"}, "steps": {"en": ["Factor tan(kx)(1−cos(kx)).", "Result = 1372.0."], "hi": ["मानक सीमा लगाएँ।", "उत्तर = 1372.0।"]}}, "maths-determinants_Q095": {"correctOption": 0, "explanation": {"en": "C(10, 7) = 120.", "hi": "C(10, 7) = 120।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(10,7) = 120."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 120।"]}}, "maths-determinants_Q096": {"correctOption": 3, "explanation": {"en": "Max = centre distance + radius = 12.53 + 2 = 14.53.", "hi": "अधिकतम = 12.53 + 2 = 14.53।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 14.53."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 14.53।"]}}, "maths-determinants_Q097": {"correctOption": 1, "explanation": {"en": "By Fermat's Little Theorem, 5^6 ≡ 1 (mod 7) ⇒ 5^459 ≡ 5^3 ≡ 6 (mod 7).", "hi": "फर्मा प्रमेय से 5^459 ≡ 6 (mod 7)।"}, "steps": {"en": ["Use 5^6 ≡ 1 (mod 7).", "Remainder = 6."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 6।"]}}, "maths-determinants_Q098": {"correctOption": 1, "explanation": {"en": "tan(5x)(1 − cos(5x))/x³ → 5·(5²/2) = 62.5.", "hi": "सीमा मान = 62.5।"}, "steps": {"en": ["Factor tan(kx)(1−cos(kx)).", "Result = 62.5."], "hi": ["मानक सीमा लगाएँ।", "उत्तर = 62.5।"]}}, "maths-determinants_Q099": {"correctOption": 1, "explanation": {"en": "Latus rectum = 4a = 52, focus = (13, 0).", "hi": "नाभिलंब = 52, नाभि = (13, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 52, focus = (13, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 52, (13, 0)।"]}}, "maths-determinants_Q100": {"correctOption": 2, "explanation": {"en": "v_3(16^27−1) = v_3(15) + v_3(27) = 1 + 3 = 4.", "hi": "LTE से v_3 = 1 + 3 = 4।"}, "steps": {"en": ["Apply LTE for odd prime 3.", "v_p = 1 + 3 = 4."], "hi": ["LTE लगाएँ।", "उत्तर = 4।"]}}, "maths-determinants_Q101": {"correctOption": 1, "explanation": {"en": "C(7, 3) = 35.", "hi": "C(7, 3) = 35।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(7,3) = 35."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 35।"]}}, "maths-determinants_Q102": {"correctOption": 3, "explanation": {"en": "Max = centre distance + radius = 22.09 + 3 = 25.09.", "hi": "अधिकतम = 22.09 + 3 = 25.09।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 25.09."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 25.09।"]}}, "maths-determinants_Q103": {"correctOption": 3, "explanation": {"en": "By Fermat's Little Theorem, 11^12 ≡ 1 (mod 13) ⇒ 11^155 ≡ 11^11 ≡ 6 (mod 13).", "hi": "फर्मा प्रमेय से 11^155 ≡ 6 (mod 13)।"}, "steps": {"en": ["Use 11^12 ≡ 1 (mod 13).", "Remainder = 6."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 6।"]}}, "maths-determinants_Q104": {"correctOption": 0, "explanation": {"en": "Latus rectum = 4a = 124, focus = (31, 0).", "hi": "नाभिलंब = 124, नाभि = (31, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 124, focus = (31, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 124, (31, 0)।"]}}, "maths-determinants_Q105": {"correctOption": 1, "explanation": {"en": "v_7(8^343−1) = v_7(7) + v_7(343) = 1 + 3 = 4.", "hi": "LTE से v_7 = 1 + 3 = 4।"}, "steps": {"en": ["Apply LTE for odd prime 7.", "v_p = 1 + 3 = 4."], "hi": ["LTE लगाएँ।", "उत्तर = 4।"]}}, "maths-determinants_Q106": {"correctOption": 2, "explanation": {"en": "Max = centre distance + radius = 8.25 + 3 = 11.25.", "hi": "अधिकतम = 8.25 + 3 = 11.25।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 11.25."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 11.25।"]}}, "maths-determinants_Q107": {"correctOption": 3, "explanation": {"en": "By Fermat's Little Theorem, 15^18 ≡ 1 (mod 19) ⇒ 15^300 ≡ 15^12 ≡ 7 (mod 19).", "hi": "फर्मा प्रमेय से 15^300 ≡ 7 (mod 19)।"}, "steps": {"en": ["Use 15^18 ≡ 1 (mod 19).", "Remainder = 7."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 7।"]}}, "maths-determinants_Q108": {"correctOption": 1, "explanation": {"en": "v_11(12^121−1) = v_11(11) + v_11(121) = 1 + 2 = 3.", "hi": "LTE से v_11 = 1 + 2 = 3।"}, "steps": {"en": ["Apply LTE for odd prime 11.", "v_p = 1 + 2 = 3."], "hi": ["LTE लगाएँ।", "उत्तर = 3।"]}}, "maths-determinants_Q109": {"correctOption": 0, "explanation": {"en": "C(12, 4) = 495.", "hi": "C(12, 4) = 495।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(12,4) = 495."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 495।"]}}, "maths-determinants_Q110": {"correctOption": 2, "explanation": {"en": "Max = centre distance + radius = 9.43 + 3 = 12.43.", "hi": "अधिकतम = 9.43 + 3 = 12.43।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 12.43."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 12.43।"]}}, "maths-determinants_Q111": {"correctOption": 0, "explanation": {"en": "By Fermat's Little Theorem, 2^12 ≡ 1 (mod 13) ⇒ 2^87 ≡ 2^3 ≡ 8 (mod 13).", "hi": "फर्मा प्रमेय से 2^87 ≡ 8 (mod 13)।"}, "steps": {"en": ["Use 2^12 ≡ 1 (mod 13).", "Remainder = 8."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 8।"]}}, "maths-determinants_Q112": {"correctOption": 2, "explanation": {"en": "v_5(26^625−1) = v_5(25) + v_5(625) = 2 + 4 = 6.", "hi": "LTE से v_5 = 2 + 4 = 6।"}, "steps": {"en": ["Apply LTE for odd prime 5.", "v_p = 2 + 4 = 6."], "hi": ["LTE लगाएँ।", "उत्तर = 6।"]}}, "maths-determinants_Q113": {"correctOption": 2, "explanation": {"en": "C(18, 6) = 18564.", "hi": "C(18, 6) = 18564।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(18,6) = 18564."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 18564।"]}}, "maths-determinants_Q114": {"correctOption": 2, "explanation": {"en": "Max = centre distance + radius = 10.2 + 1 = 11.2.", "hi": "अधिकतम = 10.2 + 1 = 11.2।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 11.2."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 11.2।"]}}, "maths-determinants_Q115": {"correctOption": 1, "explanation": {"en": "By Fermat's Little Theorem, 2^16 ≡ 1 (mod 17) ⇒ 2^711 ≡ 2^7 ≡ 9 (mod 17).", "hi": "फर्मा प्रमेय से 2^711 ≡ 9 (mod 17)।"}, "steps": {"en": ["Use 2^16 ≡ 1 (mod 17).", "Remainder = 9."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 9।"]}}, "maths-determinants_Q116": {"correctOption": 1, "explanation": {"en": "Latus rectum = 4a = 44, focus = (11, 0).", "hi": "नाभिलंब = 44, नाभि = (11, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 44, focus = (11, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 44, (11, 0)।"]}}, "maths-determinants_Q117": {"correctOption": 1, "explanation": {"en": "C(10, 4) = 210.", "hi": "C(10, 4) = 210।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(10,4) = 210."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 210।"]}}, "maths-determinants_Q118": {"correctOption": 0, "explanation": {"en": "Max = centre distance + radius = 14.42 + 5 = 19.42.", "hi": "अधिकतम = 14.42 + 5 = 19.42।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 19.42."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 19.42।"]}}, "maths-determinants_Q119": {"correctOption": 3, "explanation": {"en": "By Fermat's Little Theorem, 3^18 ≡ 1 (mod 19) ⇒ 3^563 ≡ 3^5 ≡ 15 (mod 19).", "hi": "फर्मा प्रमेय से 3^563 ≡ 15 (mod 19)।"}, "steps": {"en": ["Use 3^18 ≡ 1 (mod 19).", "Remainder = 15."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 15।"]}}, "maths-determinants_Q120": {"correctOption": 2, "explanation": {"en": "Latus rectum = 4a = 128, focus = (32, 0).", "hi": "नाभिलंब = 128, नाभि = (32, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 128, focus = (32, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 128, (32, 0)।"]}}, "maths-determinants_Q121": {"correctOption": 0, "explanation": {"en": "C(10, 5) = 252.", "hi": "C(10, 5) = 252।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(10,5) = 252."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 252।"]}}, "maths-determinants_Q122": {"correctOption": 3, "explanation": {"en": "Max = centre distance + radius = 20.0 + 3 = 23.0.", "hi": "अधिकतम = 20.0 + 3 = 23.0।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 23.0."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 23.0।"]}}, "maths-determinants_Q123": {"correctOption": 2, "explanation": {"en": "By Fermat's Little Theorem, 9^10 ≡ 1 (mod 11) ⇒ 9^196 ≡ 9^6 ≡ 9 (mod 11).", "hi": "फर्मा प्रमेय से 9^196 ≡ 9 (mod 11)।"}, "steps": {"en": ["Use 9^10 ≡ 1 (mod 11).", "Remainder = 9."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 9।"]}}, "maths-determinants_Q124": {"correctOption": 3, "explanation": {"en": "tan(11x)(1 − cos(11x))/x³ → 11·(11²/2) = 665.5.", "hi": "सीमा मान = 665.5।"}, "steps": {"en": ["Factor tan(kx)(1−cos(kx)).", "Result = 665.5."], "hi": ["मानक सीमा लगाएँ।", "उत्तर = 665.5।"]}}, "maths-determinants_Q125": {"correctOption": 2, "explanation": {"en": "Latus rectum = 4a = 100, focus = (25, 0).", "hi": "नाभिलंब = 100, नाभि = (25, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 100, focus = (25, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 100, (25, 0)।"]}}, "maths-determinants_Q126": {"correctOption": 2, "explanation": {"en": "v_5(16^5−1) = v_5(15) + v_5(5) = 1 + 1 = 2.", "hi": "LTE से v_5 = 1 + 1 = 2।"}, "steps": {"en": ["Apply LTE for odd prime 5.", "v_p = 1 + 1 = 2."], "hi": ["LTE लगाएँ।", "उत्तर = 2।"]}}, "maths-determinants_Q127": {"correctOption": 0, "explanation": {"en": "Max = centre distance + radius = 17.0 + 3 = 20.0.", "hi": "अधिकतम = 17.0 + 3 = 20.0।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 20.0."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 20.0।"]}}, "maths-determinants_Q128": {"correctOption": 0, "explanation": {"en": "By Fermat's Little Theorem, 4^4 ≡ 1 (mod 5) ⇒ 4^150 ≡ 4^2 ≡ 1 (mod 5).", "hi": "फर्मा प्रमेय से 4^150 ≡ 1 (mod 5)।"}, "steps": {"en": ["Use 4^4 ≡ 1 (mod 5).", "Remainder = 1."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 1।"]}}, "maths-determinants_Q129": {"correctOption": 3, "explanation": {"en": "tan(2x)(1 − cos(2x))/x³ → 2·(2²/2) = 4.0.", "hi": "सीमा मान = 4.0।"}, "steps": {"en": ["Factor tan(kx)(1−cos(kx)).", "Result = 4.0."], "hi": ["मानक सीमा लगाएँ।", "उत्तर = 4.0।"]}}, "maths-determinants_Q130": {"correctOption": 1, "explanation": {"en": "Latus rectum = 4a = 148, focus = (37, 0).", "hi": "नाभिलंब = 148, नाभि = (37, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 148, focus = (37, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 148, (37, 0)।"]}}, "maths-determinants_Q131": {"correctOption": 0, "explanation": {"en": "v_3(7^3−1) = v_3(6) + v_3(3) = 1 + 1 = 2.", "hi": "LTE से v_3 = 1 + 1 = 2।"}, "steps": {"en": ["Apply LTE for odd prime 3.", "v_p = 1 + 1 = 2."], "hi": ["LTE लगाएँ।", "उत्तर = 2।"]}}, "maths-determinants_Q132": {"correctOption": 1, "explanation": {"en": "C(12, 7) = 792.", "hi": "C(12, 7) = 792।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(12,7) = 792."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 792।"]}}, "maths-determinants_Q133": {"correctOption": 1, "explanation": {"en": "Max = centre distance + radius = 6.08 + 6 = 12.08.", "hi": "अधिकतम = 6.08 + 6 = 12.08।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 12.08."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 12.08।"]}}, "maths-determinants_Q134": {"correctOption": 2, "explanation": {"en": "By Fermat's Little Theorem, 17^18 ≡ 1 (mod 19) ⇒ 17^436 ≡ 17^4 ≡ 16 (mod 19).", "hi": "फर्मा प्रमेय से 17^436 ≡ 16 (mod 19)।"}, "steps": {"en": ["Use 17^18 ≡ 1 (mod 19).", "Remainder = 16."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 16।"]}}, "maths-determinants_Q135": {"correctOption": 3, "explanation": {"en": "v_11(23^14641−1) = v_11(22) + v_11(14641) = 1 + 4 = 5.", "hi": "LTE से v_11 = 1 + 4 = 5।"}, "steps": {"en": ["Apply LTE for odd prime 11.", "v_p = 1 + 4 = 5."], "hi": ["LTE लगाएँ।", "उत्तर = 5।"]}}, "maths-determinants_Q136": {"correctOption": 0, "explanation": {"en": "C(17, 2) = 136.", "hi": "C(17, 2) = 136।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(17,2) = 136."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 136।"]}}, "maths-determinants_Q137": {"correctOption": 2, "explanation": {"en": "Max = centre distance + radius = 14.04 + 4 = 18.04.", "hi": "अधिकतम = 14.04 + 4 = 18.04।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 18.04."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 18.04।"]}}, "maths-determinants_Q138": {"correctOption": 0, "explanation": {"en": "By Fermat's Little Theorem, 13^16 ≡ 1 (mod 17) ⇒ 13^494 ≡ 13^14 ≡ 16 (mod 17).", "hi": "फर्मा प्रमेय से 13^494 ≡ 16 (mod 17)।"}, "steps": {"en": ["Use 13^16 ≡ 1 (mod 17).", "Remainder = 16."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 16।"]}}, "maths-determinants_Q139": {"correctOption": 3, "explanation": {"en": "v_11(23^1331−1) = v_11(22) + v_11(1331) = 1 + 3 = 4.", "hi": "LTE से v_11 = 1 + 3 = 4।"}, "steps": {"en": ["Apply LTE for odd prime 11.", "v_p = 1 + 3 = 4."], "hi": ["LTE लगाएँ।", "उत्तर = 4।"]}}, "maths-determinants_Q140": {"correctOption": 2, "explanation": {"en": "C(11, 2) = 55.", "hi": "C(11, 2) = 55।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(11,2) = 55."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 55।"]}}, "maths-determinants_Q141": {"correctOption": 0, "explanation": {"en": "Max = centre distance + radius = 4.47 + 4 = 8.47.", "hi": "अधिकतम = 4.47 + 4 = 8.47।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 8.47."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 8.47।"]}}, "maths-determinants_Q142": {"correctOption": 1, "explanation": {"en": "By Fermat's Little Theorem, 14^18 ≡ 1 (mod 19) ⇒ 14^215 ≡ 14^17 ≡ 15 (mod 19).", "hi": "फर्मा प्रमेय से 14^215 ≡ 15 (mod 19)।"}, "steps": {"en": ["Use 14^18 ≡ 1 (mod 19).", "Remainder = 15."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 15।"]}}, "maths-determinants_Q143": {"correctOption": 1, "explanation": {"en": "Latus rectum = 4a = 12, focus = (3, 0).", "hi": "नाभिलंब = 12, नाभि = (3, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 12, focus = (3, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 12, (3, 0)।"]}}, "maths-determinants_Q144": {"correctOption": 3, "explanation": {"en": "C(13, 7) = 1716.", "hi": "C(13, 7) = 1716।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(13,7) = 1716."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 1716।"]}}, "maths-determinants_Q145": {"correctOption": 1, "explanation": {"en": "Max = centre distance + radius = 19.1 + 5 = 24.1.", "hi": "अधिकतम = 19.1 + 5 = 24.1।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 24.1."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 24.1।"]}}, "maths-determinants_Q146": {"correctOption": 2, "explanation": {"en": "By Fermat's Little Theorem, 17^18 ≡ 1 (mod 19) ⇒ 17^510 ≡ 17^6 ≡ 7 (mod 19).", "hi": "फर्मा प्रमेय से 17^510 ≡ 7 (mod 19)।"}, "steps": {"en": ["Use 17^18 ≡ 1 (mod 19).", "Remainder = 7."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 7।"]}}, "maths-determinants_Q147": {"correctOption": 2, "explanation": {"en": "v_5(21^5−1) = v_5(20) + v_5(5) = 1 + 1 = 2.", "hi": "LTE से v_5 = 1 + 1 = 2।"}, "steps": {"en": ["Apply LTE for odd prime 5.", "v_p = 1 + 1 = 2."], "hi": ["LTE लगाएँ।", "उत्तर = 2।"]}}, "maths-determinants_Q148": {"correctOption": 0, "explanation": {"en": "C(16, 5) = 4368.", "hi": "C(16, 5) = 4368।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(16,5) = 4368."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 4368।"]}}, "maths-determinants_Q149": {"correctOption": 0, "explanation": {"en": "Max = centre distance + radius = 8.6 + 6 = 14.6.", "hi": "अधिकतम = 8.6 + 6 = 14.6।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 14.6."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 14.6।"]}}, "maths-determinants_Q150": {"correctOption": 0, "explanation": {"en": "By Fermat's Little Theorem, 3^16 ≡ 1 (mod 17) ⇒ 3^909 ≡ 3^13 ≡ 12 (mod 17).", "hi": "फर्मा प्रमेय से 3^909 ≡ 12 (mod 17)।"}, "steps": {"en": ["Use 3^16 ≡ 1 (mod 17).", "Remainder = 12."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 12।"]}}, "maths-determinants_Q151": {"correctOption": 3, "explanation": {"en": "Latus rectum = 4a = 116, focus = (29, 0).", "hi": "नाभिलंब = 116, नाभि = (29, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 116, focus = (29, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 116, (29, 0)।"]}}, "maths-determinants_Q152": {"correctOption": 2, "explanation": {"en": "v_3(13^81−1) = v_3(12) + v_3(81) = 1 + 4 = 5.", "hi": "LTE से v_3 = 1 + 4 = 5।"}, "steps": {"en": ["Apply LTE for odd prime 3.", "v_p = 1 + 4 = 5."], "hi": ["LTE लगाएँ।", "उत्तर = 5।"]}}, "maths-determinants_Q153": {"correctOption": 3, "explanation": {"en": "C(9, 3) = 84.", "hi": "C(9, 3) = 84।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(9,3) = 84."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 84।"]}}, "maths-determinants_Q154": {"correctOption": 2, "explanation": {"en": "Max = centre distance + radius = 19.0 + 6 = 25.0.", "hi": "अधिकतम = 19.0 + 6 = 25.0।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 25.0."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 25.0।"]}}, "maths-determinants_Q155": {"correctOption": 0, "explanation": {"en": "By Fermat's Little Theorem, 3^6 ≡ 1 (mod 7) ⇒ 3^189 ≡ 3^3 ≡ 6 (mod 7).", "hi": "फर्मा प्रमेय से 3^189 ≡ 6 (mod 7)।"}, "steps": {"en": ["Use 3^6 ≡ 1 (mod 7).", "Remainder = 6."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 6।"]}}, "maths-determinants_Q156": {"correctOption": 0, "explanation": {"en": "tan(17x)(1 − cos(17x))/x³ → 17·(17²/2) = 2456.5.", "hi": "सीमा मान = 2456.5।"}, "steps": {"en": ["Factor tan(kx)(1−cos(kx)).", "Result = 2456.5."], "hi": ["मानक सीमा लगाएँ।", "उत्तर = 2456.5।"]}}, "maths-determinants_Q157": {"correctOption": 3, "explanation": {"en": "v_7(8^7−1) = v_7(7) + v_7(7) = 1 + 1 = 2.", "hi": "LTE से v_7 = 1 + 1 = 2।"}, "steps": {"en": ["Apply LTE for odd prime 7.", "v_p = 1 + 1 = 2."], "hi": ["LTE लगाएँ।", "उत्तर = 2।"]}}, "maths-determinants_Q158": {"correctOption": 0, "explanation": {"en": "Max = centre distance + radius = 13.89 + 3 = 16.89.", "hi": "अधिकतम = 13.89 + 3 = 16.89।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 16.89."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 16.89।"]}}, "maths-determinants_Q159": {"correctOption": 1, "explanation": {"en": "By Fermat's Little Theorem, 4^10 ≡ 1 (mod 11) ⇒ 4^353 ≡ 4^3 ≡ 9 (mod 11).", "hi": "फर्मा प्रमेय से 4^353 ≡ 9 (mod 11)।"}, "steps": {"en": ["Use 4^10 ≡ 1 (mod 11).", "Remainder = 9."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 9।"]}}, "maths-determinants_Q160": {"correctOption": 2, "explanation": {"en": "Latus rectum = 4a = 24, focus = (6, 0).", "hi": "नाभिलंब = 24, नाभि = (6, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 24, focus = (6, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 24, (6, 0)।"]}}, "maths-determinants_Q161": {"correctOption": 3, "explanation": {"en": "v_11(45^14641−1) = v_11(44) + v_11(14641) = 1 + 4 = 5.", "hi": "LTE से v_11 = 1 + 4 = 5।"}, "steps": {"en": ["Apply LTE for odd prime 11.", "v_p = 1 + 4 = 5."], "hi": ["LTE लगाएँ।", "उत्तर = 5।"]}}, "maths-determinants_Q162": {"correctOption": 1, "explanation": {"en": "C(14, 5) = 2002.", "hi": "C(14, 5) = 2002।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(14,5) = 2002."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 2002।"]}}, "maths-determinants_Q163": {"correctOption": 2, "explanation": {"en": "Max = centre distance + radius = 11.4 + 6 = 17.4.", "hi": "अधिकतम = 11.4 + 6 = 17.4।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 17.4."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 17.4।"]}}, "maths-determinants_Q164": {"correctOption": 3, "explanation": {"en": "By Fermat's Little Theorem, 4^6 ≡ 1 (mod 7) ⇒ 4^245 ≡ 4^5 ≡ 2 (mod 7).", "hi": "फर्मा प्रमेय से 4^245 ≡ 2 (mod 7)।"}, "steps": {"en": ["Use 4^6 ≡ 1 (mod 7).", "Remainder = 2."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 2।"]}}, "maths-determinants_Q165": {"correctOption": 1, "explanation": {"en": "tan(3x)(1 − cos(3x))/x³ → 3·(3²/2) = 13.5.", "hi": "सीमा मान = 13.5।"}, "steps": {"en": ["Factor tan(kx)(1−cos(kx)).", "Result = 13.5."], "hi": ["मानक सीमा लगाएँ।", "उत्तर = 13.5।"]}}, "maths-determinants_Q166": {"correctOption": 1, "explanation": {"en": "v_7(22^49−1) = v_7(21) + v_7(49) = 1 + 2 = 3.", "hi": "LTE से v_7 = 1 + 2 = 3।"}, "steps": {"en": ["Apply LTE for odd prime 7.", "v_p = 1 + 2 = 3."], "hi": ["LTE लगाएँ।", "उत्तर = 3।"]}}, "maths-determinants_Q167": {"correctOption": 2, "explanation": {"en": "Max = centre distance + radius = 15.0 + 5 = 20.0.", "hi": "अधिकतम = 15.0 + 5 = 20.0।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 20.0."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 20.0।"]}}, "maths-determinants_Q168": {"correctOption": 3, "explanation": {"en": "By Fermat's Little Theorem, 3^6 ≡ 1 (mod 7) ⇒ 3^43 ≡ 3^1 ≡ 3 (mod 7).", "hi": "फर्मा प्रमेय से 3^43 ≡ 3 (mod 7)।"}, "steps": {"en": ["Use 3^6 ≡ 1 (mod 7).", "Remainder = 3."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 3।"]}}, "maths-determinants_Q169": {"correctOption": 2, "explanation": {"en": "v_3(7^27−1) = v_3(6) + v_3(27) = 1 + 3 = 4.", "hi": "LTE से v_3 = 1 + 3 = 4।"}, "steps": {"en": ["Apply LTE for odd prime 3.", "v_p = 1 + 3 = 4."], "hi": ["LTE लगाएँ।", "उत्तर = 4।"]}}, "maths-determinants_Q170": {"correctOption": 3, "explanation": {"en": "Max = centre distance + radius = 23.0 + 5 = 28.0.", "hi": "अधिकतम = 23.0 + 5 = 28.0।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 28.0."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 28.0।"]}}, "maths-determinants_Q171": {"correctOption": 2, "explanation": {"en": "By Fermat's Little Theorem, 3^4 ≡ 1 (mod 5) ⇒ 3^229 ≡ 3^1 ≡ 3 (mod 5).", "hi": "फर्मा प्रमेय से 3^229 ≡ 3 (mod 5)।"}, "steps": {"en": ["Use 3^4 ≡ 1 (mod 5).", "Remainder = 3."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 3।"]}}, "maths-determinants_Q172": {"correctOption": 3, "explanation": {"en": "C(18, 4) = 3060.", "hi": "C(18, 4) = 3060।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(18,4) = 3060."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 3060।"]}}, "maths-determinants_Q173": {"correctOption": 1, "explanation": {"en": "Max = centre distance + radius = 3.61 + 5 = 8.61.", "hi": "अधिकतम = 3.61 + 5 = 8.61।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 8.61."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 8.61।"]}}, "maths-determinants_Q174": {"correctOption": 0, "explanation": {"en": "By Fermat's Little Theorem, 3^6 ≡ 1 (mod 7) ⇒ 3^148 ≡ 3^4 ≡ 4 (mod 7).", "hi": "फर्मा प्रमेय से 3^148 ≡ 4 (mod 7)।"}, "steps": {"en": ["Use 3^6 ≡ 1 (mod 7).", "Remainder = 4."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 4।"]}}, "maths-determinants_Q175": {"correctOption": 3, "explanation": {"en": "v_3(10^27−1) = v_3(9) + v_3(27) = 2 + 3 = 5.", "hi": "LTE से v_3 = 2 + 3 = 5।"}, "steps": {"en": ["Apply LTE for odd prime 3.", "v_p = 2 + 3 = 5."], "hi": ["LTE लगाएँ।", "उत्तर = 5।"]}}, "maths-determinants_Q176": {"correctOption": 2, "explanation": {"en": "Max = centre distance + radius = 9.06 + 2 = 11.06.", "hi": "अधिकतम = 9.06 + 2 = 11.06।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 11.06."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 11.06।"]}}, "maths-determinants_Q177": {"correctOption": 3, "explanation": {"en": "By Fermat's Little Theorem, 8^12 ≡ 1 (mod 13) ⇒ 8^70 ≡ 8^10 ≡ 12 (mod 13).", "hi": "फर्मा प्रमेय से 8^70 ≡ 12 (mod 13)।"}, "steps": {"en": ["Use 8^12 ≡ 1 (mod 13).", "Remainder = 12."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 12।"]}}, "maths-determinants_Q178": {"correctOption": 1, "explanation": {"en": "v_5(26^25−1) = v_5(25) + v_5(25) = 2 + 2 = 4.", "hi": "LTE से v_5 = 2 + 2 = 4।"}, "steps": {"en": ["Apply LTE for odd prime 5.", "v_p = 2 + 2 = 4."], "hi": ["LTE लगाएँ।", "उत्तर = 4।"]}}, "maths-determinants_Q179": {"correctOption": 3, "explanation": {"en": "C(11, 4) = 330.", "hi": "C(11, 4) = 330।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(11,4) = 330."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 330।"]}}, "maths-determinants_Q180": {"correctOption": 3, "explanation": {"en": "Max = centre distance + radius = 16.55 + 4 = 20.55.", "hi": "अधिकतम = 16.55 + 4 = 20.55।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 20.55."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 20.55।"]}}, "maths-determinants_Q181": {"correctOption": 2, "explanation": {"en": "By Fermat's Little Theorem, 2^4 ≡ 1 (mod 5) ⇒ 2^97 ≡ 2^1 ≡ 2 (mod 5).", "hi": "फर्मा प्रमेय से 2^97 ≡ 2 (mod 5)।"}, "steps": {"en": ["Use 2^4 ≡ 1 (mod 5).", "Remainder = 2."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 2।"]}}, "maths-determinants_Q182": {"correctOption": 2, "explanation": {"en": "v_11(23^121−1) = v_11(22) + v_11(121) = 1 + 2 = 3.", "hi": "LTE से v_11 = 1 + 2 = 3।"}, "steps": {"en": ["Apply LTE for odd prime 11.", "v_p = 1 + 2 = 3."], "hi": ["LTE लगाएँ।", "उत्तर = 3।"]}}, "maths-determinants_Q183": {"correctOption": 3, "explanation": {"en": "Max = centre distance + radius = 4.47 + 6 = 10.47.", "hi": "अधिकतम = 4.47 + 6 = 10.47।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 10.47."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 10.47।"]}}, "maths-determinants_Q184": {"correctOption": 0, "explanation": {"en": "By Fermat's Little Theorem, 4^4 ≡ 1 (mod 5) ⇒ 4^66 ≡ 4^2 ≡ 1 (mod 5).", "hi": "फर्मा प्रमेय से 4^66 ≡ 1 (mod 5)।"}, "steps": {"en": ["Use 4^4 ≡ 1 (mod 5).", "Remainder = 1."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 1।"]}}, "maths-determinants_Q185": {"correctOption": 0, "explanation": {"en": "Latus rectum = 4a = 64, focus = (16, 0).", "hi": "नाभिलंब = 64, नाभि = (16, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 64, focus = (16, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 64, (16, 0)।"]}}, "maths-determinants_Q186": {"correctOption": 1, "explanation": {"en": "v_5(26^5−1) = v_5(25) + v_5(5) = 2 + 1 = 3.", "hi": "LTE से v_5 = 2 + 1 = 3।"}, "steps": {"en": ["Apply LTE for odd prime 5.", "v_p = 2 + 1 = 3."], "hi": ["LTE लगाएँ।", "उत्तर = 3।"]}}, "maths-determinants_Q187": {"correctOption": 0, "explanation": {"en": "C(6, 2) = 15.", "hi": "C(6, 2) = 15।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(6,2) = 15."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 15।"]}}, "maths-determinants_Q188": {"correctOption": 0, "explanation": {"en": "Max = centre distance + radius = 16.28 + 2 = 18.28.", "hi": "अधिकतम = 16.28 + 2 = 18.28।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 18.28."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 18.28।"]}}, "maths-determinants_Q189": {"correctOption": 3, "explanation": {"en": "By Fermat's Little Theorem, 2^4 ≡ 1 (mod 5) ⇒ 2^203 ≡ 2^3 ≡ 3 (mod 5).", "hi": "फर्मा प्रमेय से 2^203 ≡ 3 (mod 5)।"}, "steps": {"en": ["Use 2^4 ≡ 1 (mod 5).", "Remainder = 3."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 3।"]}}, "maths-determinants_Q190": {"correctOption": 0, "explanation": {"en": "v_11(56^121−1) = v_11(55) + v_11(121) = 1 + 2 = 3.", "hi": "LTE से v_11 = 1 + 2 = 3।"}, "steps": {"en": ["Apply LTE for odd prime 11.", "v_p = 1 + 2 = 3."], "hi": ["LTE लगाएँ।", "उत्तर = 3।"]}}, "maths-determinants_Q191": {"correctOption": 0, "explanation": {"en": "Max = centre distance + radius = 6.32 + 2 = 8.32.", "hi": "अधिकतम = 6.32 + 2 = 8.32।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 8.32."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 8.32।"]}}, "maths-determinants_Q192": {"correctOption": 2, "explanation": {"en": "By Fermat's Little Theorem, 3^10 ≡ 1 (mod 11) ⇒ 3^594 ≡ 3^4 ≡ 4 (mod 11).", "hi": "फर्मा प्रमेय से 3^594 ≡ 4 (mod 11)।"}, "steps": {"en": ["Use 3^10 ≡ 1 (mod 11).", "Remainder = 4."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 4।"]}}, "maths-determinants_Q193": {"correctOption": 1, "explanation": {"en": "v_5(11^25−1) = v_5(10) + v_5(25) = 1 + 2 = 3.", "hi": "LTE से v_5 = 1 + 2 = 3।"}, "steps": {"en": ["Apply LTE for odd prime 5.", "v_p = 1 + 2 = 3."], "hi": ["LTE लगाएँ।", "उत्तर = 3।"]}}, "maths-determinants_Q194": {"correctOption": 2, "explanation": {"en": "C(13, 2) = 78.", "hi": "C(13, 2) = 78।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(13,2) = 78."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 78।"]}}, "maths-determinants_Q195": {"correctOption": 3, "explanation": {"en": "Max = centre distance + radius = 20.0 + 1 = 21.0.", "hi": "अधिकतम = 20.0 + 1 = 21.0।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 21.0."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 21.0।"]}}, "maths-determinants_Q196": {"correctOption": 2, "explanation": {"en": "By Fermat's Little Theorem, 2^16 ≡ 1 (mod 17) ⇒ 2^412 ≡ 2^12 ≡ 16 (mod 17).", "hi": "फर्मा प्रमेय से 2^412 ≡ 16 (mod 17)।"}, "steps": {"en": ["Use 2^16 ≡ 1 (mod 17).", "Remainder = 16."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 16।"]}}, "maths-determinants_Q197": {"correctOption": 3, "explanation": {"en": "tan(12x)(1 − cos(12x))/x³ → 12·(12²/2) = 864.0.", "hi": "सीमा मान = 864.0।"}, "steps": {"en": ["Factor tan(kx)(1−cos(kx)).", "Result = 864.0."], "hi": ["मानक सीमा लगाएँ।", "उत्तर = 864.0।"]}}, "maths-determinants_Q198": {"correctOption": 3, "explanation": {"en": "Latus rectum = 4a = 164, focus = (41, 0).", "hi": "नाभिलंब = 164, नाभि = (41, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 164, focus = (41, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 164, (41, 0)।"]}}, "maths-determinants_Q199": {"correctOption": 0, "explanation": {"en": "v_11(12^14641−1) = v_11(11) + v_11(14641) = 1 + 4 = 5.", "hi": "LTE से v_11 = 1 + 4 = 5।"}, "steps": {"en": ["Apply LTE for odd prime 11.", "v_p = 1 + 4 = 5."], "hi": ["LTE लगाएँ।", "उत्तर = 5।"]}}, "maths-determinants_Q200": {"correctOption": 2, "explanation": {"en": "C(16, 7) = 11440.", "hi": "C(16, 7) = 11440।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(16,7) = 11440."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 11440।"]}}, "maths-determinants_Q201": {"correctOption": 0, "explanation": {"en": "Max = centre distance + radius = 11.18 + 6 = 17.18.", "hi": "अधिकतम = 11.18 + 6 = 17.18।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 17.18."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 17.18।"]}}, "maths-determinants_Q202": {"correctOption": 0, "explanation": {"en": "By Fermat's Little Theorem, 3^4 ≡ 1 (mod 5) ⇒ 3^299 ≡ 3^3 ≡ 2 (mod 5).", "hi": "फर्मा प्रमेय से 3^299 ≡ 2 (mod 5)।"}, "steps": {"en": ["Use 3^4 ≡ 1 (mod 5).", "Remainder = 2."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 2।"]}}, "maths-determinants_Q203": {"correctOption": 3, "explanation": {"en": "tan(13x)(1 − cos(13x))/x³ → 13·(13²/2) = 1098.5.", "hi": "सीमा मान = 1098.5।"}, "steps": {"en": ["Factor tan(kx)(1−cos(kx)).", "Result = 1098.5."], "hi": ["मानक सीमा लगाएँ।", "उत्तर = 1098.5।"]}}, "maths-determinants_Q204": {"correctOption": 1, "explanation": {"en": "Latus rectum = 4a = 80, focus = (20, 0).", "hi": "नाभिलंब = 80, नाभि = (20, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 80, focus = (20, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 80, (20, 0)।"]}}, "maths-determinants_Q205": {"correctOption": 0, "explanation": {"en": "v_3(13^27−1) = v_3(12) + v_3(27) = 1 + 3 = 4.", "hi": "LTE से v_3 = 1 + 3 = 4।"}, "steps": {"en": ["Apply LTE for odd prime 3.", "v_p = 1 + 3 = 4."], "hi": ["LTE लगाएँ।", "उत्तर = 4।"]}}, "maths-determinants_Q206": {"correctOption": 2, "explanation": {"en": "Max = centre distance + radius = 21.02 + 2 = 23.02.", "hi": "अधिकतम = 21.02 + 2 = 23.02।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 23.02."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 23.02।"]}}, "maths-determinants_Q207": {"correctOption": 3, "explanation": {"en": "By Fermat's Little Theorem, 3^16 ≡ 1 (mod 17) ⇒ 3^747 ≡ 3^11 ≡ 7 (mod 17).", "hi": "फर्मा प्रमेय से 3^747 ≡ 7 (mod 17)।"}, "steps": {"en": ["Use 3^16 ≡ 1 (mod 17).", "Remainder = 7."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 7।"]}}, "maths-determinants_Q208": {"correctOption": 3, "explanation": {"en": "tan(23x)(1 − cos(23x))/x³ → 23·(23²/2) = 6083.5.", "hi": "सीमा मान = 6083.5।"}, "steps": {"en": ["Factor tan(kx)(1−cos(kx)).", "Result = 6083.5."], "hi": ["मानक सीमा लगाएँ।", "उत्तर = 6083.5।"]}}, "maths-determinants_Q209": {"correctOption": 1, "explanation": {"en": "C(17, 4) = 2380.", "hi": "C(17, 4) = 2380।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(17,4) = 2380."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 2380।"]}}, "maths-determinants_Q210": {"correctOption": 0, "explanation": {"en": "Max = centre distance + radius = 19.03 + 3 = 22.03.", "hi": "अधिकतम = 19.03 + 3 = 22.03।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 22.03."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 22.03।"]}}, "maths-determinants_Q211": {"correctOption": 2, "explanation": {"en": "By Fermat's Little Theorem, 5^10 ≡ 1 (mod 11) ⇒ 5^193 ≡ 5^3 ≡ 4 (mod 11).", "hi": "फर्मा प्रमेय से 5^193 ≡ 4 (mod 11)।"}, "steps": {"en": ["Use 5^10 ≡ 1 (mod 11).", "Remainder = 4."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 4।"]}}, "maths-determinants_Q212": {"correctOption": 1, "explanation": {"en": "tan(18x)(1 − cos(18x))/x³ → 18·(18²/2) = 2916.0.", "hi": "सीमा मान = 2916.0।"}, "steps": {"en": ["Factor tan(kx)(1−cos(kx)).", "Result = 2916.0."], "hi": ["मानक सीमा लगाएँ।", "उत्तर = 2916.0।"]}}, "maths-determinants_Q213": {"correctOption": 2, "explanation": {"en": "Latus rectum = 4a = 160, focus = (40, 0).", "hi": "नाभिलंब = 160, नाभि = (40, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 160, focus = (40, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 160, (40, 0)।"]}}, "maths-determinants_Q214": {"correctOption": 2, "explanation": {"en": "v_7(15^49−1) = v_7(14) + v_7(49) = 1 + 2 = 3.", "hi": "LTE से v_7 = 1 + 2 = 3।"}, "steps": {"en": ["Apply LTE for odd prime 7.", "v_p = 1 + 2 = 3."], "hi": ["LTE लगाएँ।", "उत्तर = 3।"]}}, "maths-determinants_Q215": {"correctOption": 1, "explanation": {"en": "C(17, 3) = 680.", "hi": "C(17, 3) = 680।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(17,3) = 680."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 680।"]}}, "maths-determinants_Q216": {"correctOption": 2, "explanation": {"en": "Max = centre distance + radius = 17.26 + 5 = 22.26.", "hi": "अधिकतम = 17.26 + 5 = 22.26।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 22.26."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 22.26।"]}}, "maths-determinants_Q217": {"correctOption": 0, "explanation": {"en": "By Fermat's Little Theorem, 10^12 ≡ 1 (mod 13) ⇒ 10^239 ≡ 10^11 ≡ 4 (mod 13).", "hi": "फर्मा प्रमेय से 10^239 ≡ 4 (mod 13)।"}, "steps": {"en": ["Use 10^12 ≡ 1 (mod 13).", "Remainder = 4."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 4।"]}}, "maths-determinants_Q218": {"correctOption": 3, "explanation": {"en": "Latus rectum = 4a = 8, focus = (2, 0).", "hi": "नाभिलंब = 8, नाभि = (2, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 8, focus = (2, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 8, (2, 0)।"]}}, "maths-determinants_Q219": {"correctOption": 0, "explanation": {"en": "v_7(22^343−1) = v_7(21) + v_7(343) = 1 + 3 = 4.", "hi": "LTE से v_7 = 1 + 3 = 4।"}, "steps": {"en": ["Apply LTE for odd prime 7.", "v_p = 1 + 3 = 4."], "hi": ["LTE लगाएँ।", "उत्तर = 4।"]}}, "maths-determinants_Q220": {"correctOption": 0, "explanation": {"en": "Max = centre distance + radius = 20.22 + 6 = 26.22.", "hi": "अधिकतम = 20.22 + 6 = 26.22।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 26.22."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 26.22।"]}}, "maths-determinants_Q221": {"correctOption": 3, "explanation": {"en": "By Fermat's Little Theorem, 10^10 ≡ 1 (mod 11) ⇒ 10^323 ≡ 10^3 ≡ 10 (mod 11).", "hi": "फर्मा प्रमेय से 10^323 ≡ 10 (mod 11)।"}, "steps": {"en": ["Use 10^10 ≡ 1 (mod 11).", "Remainder = 10."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 10।"]}}, "maths-determinants_Q222": {"correctOption": 2, "explanation": {"en": "v_3(13^3−1) = v_3(12) + v_3(3) = 1 + 1 = 2.", "hi": "LTE से v_3 = 1 + 1 = 2।"}, "steps": {"en": ["Apply LTE for odd prime 3.", "v_p = 1 + 1 = 2."], "hi": ["LTE लगाएँ।", "उत्तर = 2।"]}}, "maths-determinants_Q223": {"correctOption": 3, "explanation": {"en": "Max = centre distance + radius = 3.0 + 2 = 5.0.", "hi": "अधिकतम = 3.0 + 2 = 5.0।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 5.0."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 5.0।"]}}, "maths-determinants_Q224": {"correctOption": 2, "explanation": {"en": "By Fermat's Little Theorem, 9^12 ≡ 1 (mod 13) ⇒ 9^218 ≡ 9^2 ≡ 3 (mod 13).", "hi": "फर्मा प्रमेय से 9^218 ≡ 3 (mod 13)।"}, "steps": {"en": ["Use 9^12 ≡ 1 (mod 13).", "Remainder = 3."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 3।"]}}, "maths-determinants_Q225": {"correctOption": 0, "explanation": {"en": "v_5(6^5−1) = v_5(5) + v_5(5) = 1 + 1 = 2.", "hi": "LTE से v_5 = 1 + 1 = 2।"}, "steps": {"en": ["Apply LTE for odd prime 5.", "v_p = 1 + 1 = 2."], "hi": ["LTE लगाएँ।", "उत्तर = 2।"]}}, "maths-determinants_Q226": {"correctOption": 2, "explanation": {"en": "C(9, 7) = 36.", "hi": "C(9, 7) = 36।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(9,7) = 36."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 36।"]}}, "maths-determinants_Q227": {"correctOption": 1, "explanation": {"en": "Max = centre distance + radius = 10.3 + 5 = 15.3.", "hi": "अधिकतम = 10.3 + 5 = 15.3।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 15.3."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 15.3।"]}}, "maths-determinants_Q228": {"correctOption": 1, "explanation": {"en": "By Fermat's Little Theorem, 8^10 ≡ 1 (mod 11) ⇒ 8^111 ≡ 8^1 ≡ 8 (mod 11).", "hi": "फर्मा प्रमेय से 8^111 ≡ 8 (mod 11)।"}, "steps": {"en": ["Use 8^10 ≡ 1 (mod 11).", "Remainder = 8."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 8।"]}}, "maths-determinants_Q229": {"correctOption": 1, "explanation": {"en": "Max = centre distance + radius = 16.28 + 5 = 21.28.", "hi": "अधिकतम = 16.28 + 5 = 21.28।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 21.28."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 21.28।"]}}, "maths-determinants_Q230": {"correctOption": 1, "explanation": {"en": "By Fermat's Little Theorem, 8^12 ≡ 1 (mod 13) ⇒ 8^171 ≡ 8^3 ≡ 5 (mod 13).", "hi": "फर्मा प्रमेय से 8^171 ≡ 5 (mod 13)।"}, "steps": {"en": ["Use 8^12 ≡ 1 (mod 13).", "Remainder = 5."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 5।"]}}, "maths-determinants_Q231": {"correctOption": 1, "explanation": {"en": "Latus rectum = 4a = 20, focus = (5, 0).", "hi": "नाभिलंब = 20, नाभि = (5, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 20, focus = (5, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 20, (5, 0)।"]}}, "maths-determinants_Q232": {"correctOption": 3, "explanation": {"en": "C(8, 7) = 8.", "hi": "C(8, 7) = 8।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(8,7) = 8."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 8।"]}}, "maths-determinants_Q233": {"correctOption": 0, "explanation": {"en": "Max = centre distance + radius = 7.07 + 5 = 12.07.", "hi": "अधिकतम = 7.07 + 5 = 12.07।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 12.07."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 12.07।"]}}, "maths-determinants_Q234": {"correctOption": 1, "explanation": {"en": "By Fermat's Little Theorem, 11^16 ≡ 1 (mod 17) ⇒ 11^763 ≡ 11^11 ≡ 12 (mod 17).", "hi": "फर्मा प्रमेय से 11^763 ≡ 12 (mod 17)।"}, "steps": {"en": ["Use 11^16 ≡ 1 (mod 17).", "Remainder = 12."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 12।"]}}, "maths-determinants_Q235": {"correctOption": 2, "explanation": {"en": "v_5(16^625−1) = v_5(15) + v_5(625) = 1 + 4 = 5.", "hi": "LTE से v_5 = 1 + 4 = 5।"}, "steps": {"en": ["Apply LTE for odd prime 5.", "v_p = 1 + 4 = 5."], "hi": ["LTE लगाएँ।", "उत्तर = 5।"]}}, "maths-determinants_Q236": {"correctOption": 2, "explanation": {"en": "Max = centre distance + radius = 14.0 + 4 = 18.0.", "hi": "अधिकतम = 14.0 + 4 = 18.0।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 18.0."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 18.0।"]}}, "maths-determinants_Q237": {"correctOption": 0, "explanation": {"en": "By Fermat's Little Theorem, 4^6 ≡ 1 (mod 7) ⇒ 4^128 ≡ 4^2 ≡ 2 (mod 7).", "hi": "फर्मा प्रमेय से 4^128 ≡ 2 (mod 7)।"}, "steps": {"en": ["Use 4^6 ≡ 1 (mod 7).", "Remainder = 2."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 2।"]}}, "maths-determinants_Q238": {"correctOption": 1, "explanation": {"en": "v_3(7^9−1) = v_3(6) + v_3(9) = 1 + 2 = 3.", "hi": "LTE से v_3 = 1 + 2 = 3।"}, "steps": {"en": ["Apply LTE for odd prime 3.", "v_p = 1 + 2 = 3."], "hi": ["LTE लगाएँ।", "उत्तर = 3।"]}}, "maths-determinants_Q239": {"correctOption": 2, "explanation": {"en": "C(9, 5) = 126.", "hi": "C(9, 5) = 126।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(9,5) = 126."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 126।"]}}, "maths-determinants_Q240": {"correctOption": 3, "explanation": {"en": "Max = centre distance + radius = 17.8 + 5 = 22.8.", "hi": "अधिकतम = 17.8 + 5 = 22.8।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 22.8."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 22.8।"]}}, "maths-determinants_Q241": {"correctOption": 3, "explanation": {"en": "By Fermat's Little Theorem, 3^4 ≡ 1 (mod 5) ⇒ 3^230 ≡ 3^2 ≡ 4 (mod 5).", "hi": "फर्मा प्रमेय से 3^230 ≡ 4 (mod 5)।"}, "steps": {"en": ["Use 3^4 ≡ 1 (mod 5).", "Remainder = 4."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 4।"]}}, "maths-determinants_Q242": {"correctOption": 1, "explanation": {"en": "Latus rectum = 4a = 132, focus = (33, 0).", "hi": "नाभिलंब = 132, नाभि = (33, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 132, focus = (33, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 132, (33, 0)।"]}}, "maths-determinants_Q243": {"correctOption": 0, "explanation": {"en": "v_11(12^1331−1) = v_11(11) + v_11(1331) = 1 + 3 = 4.", "hi": "LTE से v_11 = 1 + 3 = 4।"}, "steps": {"en": ["Apply LTE for odd prime 11.", "v_p = 1 + 3 = 4."], "hi": ["LTE लगाएँ।", "उत्तर = 4।"]}}, "maths-determinants_Q244": {"correctOption": 0, "explanation": {"en": "C(14, 7) = 3432.", "hi": "C(14, 7) = 3432।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(14,7) = 3432."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 3432।"]}}, "maths-determinants_Q245": {"correctOption": 0, "explanation": {"en": "Max = centre distance + radius = 8.25 + 1 = 9.25.", "hi": "अधिकतम = 8.25 + 1 = 9.25।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 9.25."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 9.25।"]}}, "maths-determinants_Q246": {"correctOption": 3, "explanation": {"en": "By Fermat's Little Theorem, 5^10 ≡ 1 (mod 11) ⇒ 5^638 ≡ 5^8 ≡ 4 (mod 11).", "hi": "फर्मा प्रमेय से 5^638 ≡ 4 (mod 11)।"}, "steps": {"en": ["Use 5^10 ≡ 1 (mod 11).", "Remainder = 4."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 4।"]}}, "maths-determinants_Q247": {"correctOption": 1, "explanation": {"en": "v_5(21^25−1) = v_5(20) + v_5(25) = 1 + 2 = 3.", "hi": "LTE से v_5 = 1 + 2 = 3।"}, "steps": {"en": ["Apply LTE for odd prime 5.", "v_p = 1 + 2 = 3."], "hi": ["LTE लगाएँ।", "उत्तर = 3।"]}}, "maths-determinants_Q248": {"correctOption": 0, "explanation": {"en": "C(13, 6) = 1716.", "hi": "C(13, 6) = 1716।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(13,6) = 1716."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 1716।"]}}, "maths-determinants_Q249": {"correctOption": 3, "explanation": {"en": "Max = centre distance + radius = 17.46 + 4 = 21.46.", "hi": "अधिकतम = 17.46 + 4 = 21.46।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 21.46."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 21.46।"]}}, "maths-determinants_Q250": {"correctOption": 1, "explanation": {"en": "By Fermat's Little Theorem, 3^4 ≡ 1 (mod 5) ⇒ 3^273 ≡ 3^1 ≡ 3 (mod 5).", "hi": "फर्मा प्रमेय से 3^273 ≡ 3 (mod 5)।"}, "steps": {"en": ["Use 3^4 ≡ 1 (mod 5).", "Remainder = 3."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 3।"]}}, "maths-determinants_Q251": {"correctOption": 3, "explanation": {"en": "Max = centre distance + radius = 13.0 + 1 = 14.0.", "hi": "अधिकतम = 13.0 + 1 = 14.0।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 14.0."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 14.0।"]}}, "maths-determinants_Q252": {"correctOption": 3, "explanation": {"en": "By Fermat's Little Theorem, 5^6 ≡ 1 (mod 7) ⇒ 5^226 ≡ 5^4 ≡ 2 (mod 7).", "hi": "फर्मा प्रमेय से 5^226 ≡ 2 (mod 7)।"}, "steps": {"en": ["Use 5^6 ≡ 1 (mod 7).", "Remainder = 2."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 2।"]}}, "maths-determinants_Q253": {"correctOption": 2, "explanation": {"en": "v_5(26^125−1) = v_5(25) + v_5(125) = 2 + 3 = 5.", "hi": "LTE से v_5 = 2 + 3 = 5।"}, "steps": {"en": ["Apply LTE for odd prime 5.", "v_p = 2 + 3 = 5."], "hi": ["LTE लगाएँ।", "उत्तर = 5।"]}}, "maths-determinants_Q254": {"correctOption": 3, "explanation": {"en": "Max = centre distance + radius = 21.4 + 4 = 25.4.", "hi": "अधिकतम = 21.4 + 4 = 25.4।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 25.4."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 25.4।"]}}, "maths-determinants_Q255": {"correctOption": 1, "explanation": {"en": "By Fermat's Little Theorem, 9^12 ≡ 1 (mod 13) ⇒ 9^631 ≡ 9^7 ≡ 9 (mod 13).", "hi": "फर्मा प्रमेय से 9^631 ≡ 9 (mod 13)।"}, "steps": {"en": ["Use 9^12 ≡ 1 (mod 13).", "Remainder = 9."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 9।"]}}, "maths-determinants_Q256": {"correctOption": 2, "explanation": {"en": "Latus rectum = 4a = 48, focus = (12, 0).", "hi": "नाभिलंब = 48, नाभि = (12, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 48, focus = (12, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 48, (12, 0)।"]}}, "maths-determinants_Q257": {"correctOption": 3, "explanation": {"en": "C(10, 2) = 45.", "hi": "C(10, 2) = 45।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(10,2) = 45."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 45।"]}}, "maths-determinants_Q258": {"correctOption": 2, "explanation": {"en": "Max = centre distance + radius = 16.64 + 6 = 22.64.", "hi": "अधिकतम = 16.64 + 6 = 22.64।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 22.64."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 22.64।"]}}, "maths-determinants_Q259": {"correctOption": 2, "explanation": {"en": "By Fermat's Little Theorem, 10^12 ≡ 1 (mod 13) ⇒ 10^934 ≡ 10^10 ≡ 3 (mod 13).", "hi": "फर्मा प्रमेय से 10^934 ≡ 3 (mod 13)।"}, "steps": {"en": ["Use 10^12 ≡ 1 (mod 13).", "Remainder = 3."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 3।"]}}, "maths-determinants_Q260": {"correctOption": 3, "explanation": {"en": "v_11(34^11−1) = v_11(33) + v_11(11) = 1 + 1 = 2.", "hi": "LTE से v_11 = 1 + 1 = 2।"}, "steps": {"en": ["Apply LTE for odd prime 11.", "v_p = 1 + 1 = 2."], "hi": ["LTE लगाएँ।", "उत्तर = 2।"]}}, "maths-determinants_Q261": {"correctOption": 3, "explanation": {"en": "C(7, 4) = 35.", "hi": "C(7, 4) = 35।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(7,4) = 35."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 35।"]}}, "maths-determinants_Q262": {"correctOption": 2, "explanation": {"en": "Max = centre distance + radius = 8.25 + 4 = 12.25.", "hi": "अधिकतम = 8.25 + 4 = 12.25।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 12.25."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 12.25।"]}}, "maths-determinants_Q263": {"correctOption": 0, "explanation": {"en": "By Fermat's Little Theorem, 2^6 ≡ 1 (mod 7) ⇒ 2^259 ≡ 2^1 ≡ 2 (mod 7).", "hi": "फर्मा प्रमेय से 2^259 ≡ 2 (mod 7)।"}, "steps": {"en": ["Use 2^6 ≡ 1 (mod 7).", "Remainder = 2."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 2।"]}}, "maths-determinants_Q264": {"correctOption": 1, "explanation": {"en": "Max = centre distance + radius = 11.66 + 4 = 15.66.", "hi": "अधिकतम = 11.66 + 4 = 15.66।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 15.66."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 15.66।"]}}, "maths-determinants_Q265": {"correctOption": 3, "explanation": {"en": "By Fermat's Little Theorem, 4^18 ≡ 1 (mod 19) ⇒ 4^376 ≡ 4^16 ≡ 6 (mod 19).", "hi": "फर्मा प्रमेय से 4^376 ≡ 6 (mod 19)।"}, "steps": {"en": ["Use 4^18 ≡ 1 (mod 19).", "Remainder = 6."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 6।"]}}, "maths-determinants_Q266": {"correctOption": 3, "explanation": {"en": "v_5(11^125−1) = v_5(10) + v_5(125) = 1 + 3 = 4.", "hi": "LTE से v_5 = 1 + 3 = 4।"}, "steps": {"en": ["Apply LTE for odd prime 5.", "v_p = 1 + 3 = 4."], "hi": ["LTE लगाएँ।", "उत्तर = 4।"]}}, "maths-determinants_Q267": {"correctOption": 3, "explanation": {"en": "C(17, 5) = 6188.", "hi": "C(17, 5) = 6188।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(17,5) = 6188."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 6188।"]}}, "maths-determinants_Q268": {"correctOption": 1, "explanation": {"en": "Max = centre distance + radius = 7.07 + 4 = 11.07.", "hi": "अधिकतम = 7.07 + 4 = 11.07।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 11.07."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 11.07।"]}}, "maths-determinants_Q269": {"correctOption": 1, "explanation": {"en": "By Fermat's Little Theorem, 2^4 ≡ 1 (mod 5) ⇒ 2^26 ≡ 2^2 ≡ 4 (mod 5).", "hi": "फर्मा प्रमेय से 2^26 ≡ 4 (mod 5)।"}, "steps": {"en": ["Use 2^4 ≡ 1 (mod 5).", "Remainder = 4."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 4।"]}}, "maths-determinants_Q270": {"correctOption": 0, "explanation": {"en": "C(18, 2) = 153.", "hi": "C(18, 2) = 153।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(18,2) = 153."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 153।"]}}, "maths-determinants_Q271": {"correctOption": 1, "explanation": {"en": "Max = centre distance + radius = 12.08 + 2 = 14.08.", "hi": "अधिकतम = 12.08 + 2 = 14.08।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 14.08."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 14.08।"]}}, "maths-determinants_Q272": {"correctOption": 1, "explanation": {"en": "By Fermat's Little Theorem, 7^18 ≡ 1 (mod 19) ⇒ 7^568 ≡ 7^10 ≡ 7 (mod 19).", "hi": "फर्मा प्रमेय से 7^568 ≡ 7 (mod 19)।"}, "steps": {"en": ["Use 7^18 ≡ 1 (mod 19).", "Remainder = 7."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 7।"]}}, "maths-determinants_Q273": {"correctOption": 2, "explanation": {"en": "Latus rectum = 4a = 96, focus = (24, 0).", "hi": "नाभिलंब = 96, नाभि = (24, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 96, focus = (24, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 96, (24, 0)।"]}}, "maths-determinants_Q274": {"correctOption": 3, "explanation": {"en": "v_7(29^49−1) = v_7(28) + v_7(49) = 1 + 2 = 3.", "hi": "LTE से v_7 = 1 + 2 = 3।"}, "steps": {"en": ["Apply LTE for odd prime 7.", "v_p = 1 + 2 = 3."], "hi": ["LTE लगाएँ।", "उत्तर = 3।"]}}, "maths-determinants_Q275": {"correctOption": 0, "explanation": {"en": "Max = centre distance + radius = 19.42 + 4 = 23.42.", "hi": "अधिकतम = 19.42 + 4 = 23.42।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 23.42."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 23.42।"]}}, "maths-determinants_Q276": {"correctOption": 3, "explanation": {"en": "By Fermat's Little Theorem, 4^10 ≡ 1 (mod 11) ⇒ 4^232 ≡ 4^2 ≡ 5 (mod 11).", "hi": "फर्मा प्रमेय से 4^232 ≡ 5 (mod 11)।"}, "steps": {"en": ["Use 4^10 ≡ 1 (mod 11).", "Remainder = 5."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 5।"]}}, "maths-determinants_Q277": {"correctOption": 0, "explanation": {"en": "v_7(22^7−1) = v_7(21) + v_7(7) = 1 + 1 = 2.", "hi": "LTE से v_7 = 1 + 1 = 2।"}, "steps": {"en": ["Apply LTE for odd prime 7.", "v_p = 1 + 1 = 2."], "hi": ["LTE लगाएँ।", "उत्तर = 2।"]}}, "maths-determinants_Q278": {"correctOption": 3, "explanation": {"en": "C(12, 3) = 220.", "hi": "C(12, 3) = 220।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(12,3) = 220."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 220।"]}}, "maths-determinants_Q279": {"correctOption": 3, "explanation": {"en": "Max = centre distance + radius = 15.3 + 4 = 19.3.", "hi": "अधिकतम = 15.3 + 4 = 19.3।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 19.3."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 19.3।"]}}, "maths-determinants_Q280": {"correctOption": 0, "explanation": {"en": "By Fermat's Little Theorem, 10^16 ≡ 1 (mod 17) ⇒ 10^718 ≡ 10^14 ≡ 8 (mod 17).", "hi": "फर्मा प्रमेय से 10^718 ≡ 8 (mod 17)।"}, "steps": {"en": ["Use 10^16 ≡ 1 (mod 17).", "Remainder = 8."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 8।"]}}, "maths-determinants_Q281": {"correctOption": 0, "explanation": {"en": "Latus rectum = 4a = 168, focus = (42, 0).", "hi": "नाभिलंब = 168, नाभि = (42, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 168, focus = (42, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 168, (42, 0)।"]}}, "maths-determinants_Q282": {"correctOption": 1, "explanation": {"en": "Max = centre distance + radius = 21.84 + 2 = 23.84.", "hi": "अधिकतम = 21.84 + 2 = 23.84।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 23.84."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 23.84।"]}}, "maths-determinants_Q283": {"correctOption": 0, "explanation": {"en": "By Fermat's Little Theorem, 12^12 ≡ 1 (mod 13) ⇒ 12^833 ≡ 12^5 ≡ 12 (mod 13).", "hi": "फर्मा प्रमेय से 12^833 ≡ 12 (mod 13)।"}, "steps": {"en": ["Use 12^12 ≡ 1 (mod 13).", "Remainder = 12."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 12।"]}}, "maths-determinants_Q284": {"correctOption": 1, "explanation": {"en": "Latus rectum = 4a = 88, focus = (22, 0).", "hi": "नाभिलंब = 88, नाभि = (22, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 88, focus = (22, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 88, (22, 0)।"]}}, "maths-determinants_Q285": {"correctOption": 3, "explanation": {"en": "v_11(45^1331−1) = v_11(44) + v_11(1331) = 1 + 3 = 4.", "hi": "LTE से v_11 = 1 + 3 = 4।"}, "steps": {"en": ["Apply LTE for odd prime 11.", "v_p = 1 + 3 = 4."], "hi": ["LTE लगाएँ।", "उत्तर = 4।"]}}, "maths-determinants_Q286": {"correctOption": 1, "explanation": {"en": "Max = centre distance + radius = 4.24 + 6 = 10.24.", "hi": "अधिकतम = 4.24 + 6 = 10.24।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 10.24."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 10.24।"]}}, "maths-determinants_Q287": {"correctOption": 3, "explanation": {"en": "By Fermat's Little Theorem, 8^12 ≡ 1 (mod 13) ⇒ 8^783 ≡ 8^3 ≡ 5 (mod 13).", "hi": "फर्मा प्रमेय से 8^783 ≡ 5 (mod 13)।"}, "steps": {"en": ["Use 8^12 ≡ 1 (mod 13).", "Remainder = 5."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 5।"]}}, "maths-determinants_Q288": {"correctOption": 1, "explanation": {"en": "Latus rectum = 4a = 144, focus = (36, 0).", "hi": "नाभिलंब = 144, नाभि = (36, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 144, focus = (36, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 144, (36, 0)।"]}}, "maths-determinants_Q289": {"correctOption": 2, "explanation": {"en": "Max = centre distance + radius = 19.42 + 2 = 21.42.", "hi": "अधिकतम = 19.42 + 2 = 21.42।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 21.42."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 21.42।"]}}, "maths-determinants_Q290": {"correctOption": 3, "explanation": {"en": "By Fermat's Little Theorem, 13^16 ≡ 1 (mod 17) ⇒ 13^1283 ≡ 13^3 ≡ 4 (mod 17).", "hi": "फर्मा प्रमेय से 13^1283 ≡ 4 (mod 17)।"}, "steps": {"en": ["Use 13^16 ≡ 1 (mod 17).", "Remainder = 4."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 4।"]}}, "maths-determinants_Q291": {"correctOption": 0, "explanation": {"en": "Latus rectum = 4a = 180, focus = (45, 0).", "hi": "नाभिलंब = 180, नाभि = (45, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 180, focus = (45, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 180, (45, 0)।"]}}, "maths-determinants_Q292": {"correctOption": 2, "explanation": {"en": "Max = centre distance + radius = 22.09 + 2 = 24.09.", "hi": "अधिकतम = 22.09 + 2 = 24.09।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 24.09."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 24.09।"]}}, "maths-determinants_Q293": {"correctOption": 2, "explanation": {"en": "By Fermat's Little Theorem, 16^16 ≡ 1 (mod 17) ⇒ 16^870 ≡ 16^6 ≡ 1 (mod 17).", "hi": "फर्मा प्रमेय से 16^870 ≡ 1 (mod 17)।"}, "steps": {"en": ["Use 16^16 ≡ 1 (mod 17).", "Remainder = 1."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 1।"]}}, "maths-determinants_Q294": {"correctOption": 0, "explanation": {"en": "Max = centre distance + radius = 8.6 + 5 = 13.6.", "hi": "अधिकतम = 8.6 + 5 = 13.6।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 13.6."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 13.6।"]}}, "maths-determinants_Q295": {"correctOption": 1, "explanation": {"en": "By Fermat's Little Theorem, 2^4 ≡ 1 (mod 5) ⇒ 2^321 ≡ 2^1 ≡ 2 (mod 5).", "hi": "फर्मा प्रमेय से 2^321 ≡ 2 (mod 5)।"}, "steps": {"en": ["Use 2^4 ≡ 1 (mod 5).", "Remainder = 2."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 2।"]}}, "maths-determinants_Q296": {"correctOption": 0, "explanation": {"en": "C(16, 4) = 1820.", "hi": "C(16, 4) = 1820।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(16,4) = 1820."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 1820।"]}}, "maths-determinants_Q297": {"correctOption": 3, "explanation": {"en": "Max = centre distance + radius = 7.28 + 6 = 13.28.", "hi": "अधिकतम = 7.28 + 6 = 13.28।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 13.28."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 13.28।"]}}, "maths-determinants_Q298": {"correctOption": 1, "explanation": {"en": "By Fermat's Little Theorem, 8^10 ≡ 1 (mod 11) ⇒ 8^743 ≡ 8^3 ≡ 6 (mod 11).", "hi": "फर्मा प्रमेय से 8^743 ≡ 6 (mod 11)।"}, "steps": {"en": ["Use 8^10 ≡ 1 (mod 11).", "Remainder = 6."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 6।"]}}, "maths-determinants_Q299": {"correctOption": 1, "explanation": {"en": "v_11(34^121−1) = v_11(33) + v_11(121) = 1 + 2 = 3.", "hi": "LTE से v_11 = 1 + 2 = 3।"}, "steps": {"en": ["Apply LTE for odd prime 11.", "v_p = 1 + 2 = 3."], "hi": ["LTE लगाएँ।", "उत्तर = 3।"]}}, "maths-determinants_Q300": {"correctOption": 1, "explanation": {"en": "Max = centre distance + radius = 19.7 + 6 = 25.7.", "hi": "अधिकतम = 19.7 + 6 = 25.7।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 25.7."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 25.7।"]}}}};})(window);
+(function(w){
+  w.VENU_CHAPTER_MOCK_BANKS = w.VENU_CHAPTER_MOCK_BANKS || {};
+  w.VENU_CHAPTER_MOCK_BANKS["maths-determinants"] = {
+  "questions": [
+    {
+      "id": "maths-determinants_Q001",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "If A is a 3 × 3 matrix with det(A) = 2, find det(adj(adj(A))).",
+        "hi": "यदि A एक 3 × 3 आव्यूह है जिसका सारणिक det(A) = 2 है, तो det(adj(adj(A))) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "64",
+          "hi": "64"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "16",
+          "hi": "16"
+        },
+        {
+          "en": "8",
+          "hi": "8"
+        }
+      ]
+    },
+    {
+      "id": "maths-determinants_Q002",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Using determinants, find x if the three points (1, 1), (3, 5), and (x, 9) are collinear.",
+        "hi": "सारणिक का उपयोग करके x का मान ज्ञात कीजिए यदि बिंदु (1, 1), (3, 5) और (x, 9) संरेख हैं।"
+      },
+      "options": [
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "7",
+          "hi": "7"
+        }
+      ]
+    },
+    {
+      "id": "maths-determinants_Q003",
+      "difficulty": "Easy",
+      "topic": "Determinants",
+      "subtopic": "2×2 Determinant Evaluation",
+      "question": {
+        "en": "In matrix noether, evaluate the 2×2 determinant |[5, 3]; [2, 4]|.",
+        "hi": "आव्यूह noether में 2×2 सारणिक |[5, 3]; [2, 4]| का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "14",
+          "hi": "14"
+        },
+        {
+          "en": "26",
+          "hi": "26"
+        },
+        {
+          "en": "17",
+          "hi": "17"
+        },
+        {
+          "en": "11",
+          "hi": "11"
+        }
+      ]
+    },
+    {
+      "id": "maths-determinants_Q004",
+      "difficulty": "Medium",
+      "topic": "Applications of Determinants",
+      "subtopic": "Area of Triangle",
+      "question": {
+        "en": "Using determinants in coordinate problem noether, find the area of the triangle with vertices (0, 0), (12, 0), and (0, 9).",
+        "hi": "निर्देशांक समस्या noether में सारणिक की सहायता से शीर्षों (0, 0), (12, 0) और (0, 9) वाले त्रिभुज का क्षेत्रफल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "108",
+          "hi": "108"
+        },
+        {
+          "en": "57",
+          "hi": "57"
+        },
+        {
+          "en": "52",
+          "hi": "52"
+        },
+        {
+          "en": "54",
+          "hi": "54"
+        }
+      ]
+    },
+    {
+      "id": "maths-determinants_Q005",
+      "difficulty": "Medium",
+      "topic": "Determinant Scaling",
+      "subtopic": "Scalar Multiple of 3×3 Matrix",
+      "question": {
+        "en": "If A is a 3×3 matrix in problem noether with det(A) = 5, find det(3A).",
+        "hi": "यदि समस्या noether में A एक 3×3 आव्यूह है जिसका det(A) = 5 है, तो det(3A) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "135",
+          "hi": "135"
+        },
+        {
+          "en": "15",
+          "hi": "15"
+        },
+        {
+          "en": "45",
+          "hi": "45"
+        },
+        {
+          "en": "143",
+          "hi": "143"
+        }
+      ]
+    },
+    {
+      "id": "maths-determinants_Q006",
+      "difficulty": "Pro Max",
+      "topic": "Adjoint Identities",
+      "subtopic": "Nested Adjoint Determinant",
+      "question": {
+        "en": "[Pro Max] Let C be a 3×3 matrix in system noether with det(C) = 3. Compute det(adj(adj(C))).",
+        "hi": "[Pro Max] निकाय noether में C एक 3×3 आव्यूह है जिसका det(C) = 3 है। det(adj(adj(C))) की गणना कीजिए।"
+      },
+      "options": [
+        {
+          "en": "9",
+          "hi": "9"
+        },
+        {
+          "en": "27",
+          "hi": "27"
+        },
+        {
+          "en": "729",
+          "hi": "729"
+        },
+        {
+          "en": "81",
+          "hi": "81"
+        }
+      ]
+    },
+    {
+      "id": "maths-determinants_Q007",
+      "difficulty": "Hard",
+      "topic": "Adjoint & Inverse",
+      "subtopic": "Determinant of Adjoint",
+      "question": {
+        "en": "For invertible 3×3 matrix B in problem noether with det(B) = 6, calculate det(adj(B)).",
+        "hi": "समस्या noether में व्युत्क्रमणीय 3×3 आव्यूह B (det(B) = 6) के लिए det(adj(B)) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "216",
+          "hi": "216"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "72",
+          "hi": "72"
+        },
+        {
+          "en": "36",
+          "hi": "36"
+        }
+      ]
+    },
+    {
+      "id": "maths-determinants_Q008",
+      "difficulty": "Easy",
+      "topic": "Determinants",
+      "subtopic": "Fundamental Properties",
+      "question": {
+        "en": "If two rows of a square determinant Δ are interchanged, how does the value of Δ change?",
+        "hi": "यदि किसी वर्ग सारणिक Δ की दो पंक्तियाँ आपस में बदल दी जाएँ, तो Δ का मान कैसे बदलता है?"
+      },
+      "options": [
+        {
+          "en": "It remains unchanged (Δ)",
+          "hi": "यह अपरिवर्तित रहता है (Δ)"
+        },
+        {
+          "en": "It becomes zero",
+          "hi": "यह शून्य हो जाता है"
+        },
+        {
+          "en": "It doubles (2Δ)",
+          "hi": "यह दोगुना (2Δ) हो जाता है"
+        },
+        {
+          "en": "Its sign reverses (−Δ)",
+          "hi": "इसका चिह्न बदल जाता है (−Δ)"
+        }
+      ]
+    },
+    {
+      "id": "maths-determinants_Q009",
+      "difficulty": "Easy",
+      "topic": "Determinants",
+      "subtopic": "Fundamental Properties",
+      "question": {
+        "en": "For an n×n square matrix A and scalar k, what is det(k A) equal to?",
+        "hi": "n×n वर्ग आव्यूह A तथा अदिश k के लिए det(k A) किसके बराबर होता है?"
+      },
+      "options": [
+        {
+          "en": "k det(A)",
+          "hi": "k det(A)"
+        },
+        {
+          "en": "n k det(A)",
+          "hi": "n k det(A)"
+        },
+        {
+          "en": "kⁿ det(A)",
+          "hi": "kⁿ det(A)"
+        },
+        {
+          "en": "kⁿ⁻¹ det(A)",
+          "hi": "kⁿ⁻¹ det(A)"
+        }
+      ]
+    },
+    {
+      "id": "maths-determinants_Q010",
+      "difficulty": "Medium",
+      "topic": "Determinants",
+      "subtopic": "Fundamental Properties",
+      "question": {
+        "en": "For an invertible n×n matrix A, what is det(adj(A)) in terms of det(A)?",
+        "hi": "व्युत्क्रमणीय n×n आव्यूह A के लिए det(adj(A)), det(A) के पदों में क्या होता है?"
+      },
+      "options": [
+        {
+          "en": "(det A)ⁿ",
+          "hi": "(det A)ⁿ"
+        },
+        {
+          "en": "(det A)ⁿ⁺¹",
+          "hi": "(det A)ⁿ⁺¹"
+        },
+        {
+          "en": "1 / det(A)",
+          "hi": "1 / det(A)"
+        },
+        {
+          "en": "(det A)ⁿ⁻¹",
+          "hi": "(det A)ⁿ⁻¹"
+        }
+      ]
+    },
+    {
+      "id": "maths-determinants_Q011",
+      "difficulty": "Easy",
+      "topic": "Determinants",
+      "subtopic": "2×2 Determinant Evaluation",
+      "question": {
+        "en": "In matrix alpha, evaluate the 2×2 determinant |[2, 1]; [1, 3]|.",
+        "hi": "आव्यूह alpha में 2×2 सारणिक |[2, 1]; [1, 3]| का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "7",
+          "hi": "7"
+        },
+        {
+          "en": "8",
+          "hi": "8"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        }
+      ]
+    },
+    {
+      "id": "maths-determinants_Q012",
+      "difficulty": "Medium",
+      "topic": "Determinant Scaling",
+      "subtopic": "Scalar Multiple of 3×3 Matrix",
+      "question": {
+        "en": "If A is a 3×3 matrix in problem alpha with det(A) = 2, find det(2A).",
+        "hi": "यदि समस्या alpha में A एक 3×3 आव्यूह है जिसका det(A) = 2 है, तो det(2A) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "16",
+          "hi": "16"
+        },
+        {
+          "en": "8",
+          "hi": "8"
+        },
+        {
+          "en": "24",
+          "hi": "24"
+        }
+      ]
+    },
+    {
+      "id": "maths-determinants_Q013",
+      "difficulty": "Hard",
+      "topic": "Adjoint & Inverse",
+      "subtopic": "Determinant of Adjoint",
+      "question": {
+        "en": "For invertible 3×3 matrix B in problem alpha with det(B) = 2, calculate det(adj(B)).",
+        "hi": "समस्या alpha में व्युत्क्रमणीय 3×3 आव्यूह B (det(B) = 2) के लिए det(adj(B)) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "8",
+          "hi": "8"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "7",
+          "hi": "7"
+        }
+      ]
+    },
+    {
+      "id": "maths-determinants_Q014",
+      "difficulty": "Medium",
+      "topic": "Applications of Determinants",
+      "subtopic": "Area of Triangle",
+      "question": {
+        "en": "Using determinants in coordinate problem alpha, find the area of the triangle with vertices (0, 0), (2, 0), and (0, 3).",
+        "hi": "निर्देशांक समस्या alpha में सारणिक की सहायता से शीर्षों (0, 0), (2, 0) और (0, 3) वाले त्रिभुज का क्षेत्रफल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        }
+      ]
+    },
+    {
+      "id": "maths-determinants_Q015",
+      "difficulty": "Pro Max",
+      "topic": "Adjoint Identities",
+      "subtopic": "Nested Adjoint Determinant",
+      "question": {
+        "en": "[Pro Max] Let C be a 3×3 matrix in system alpha with det(C) = 2. Compute det(adj(adj(C))).",
+        "hi": "[Pro Max] निकाय alpha में C एक 3×3 आव्यूह है जिसका det(C) = 2 है। det(adj(adj(C))) की गणना कीजिए।"
+      },
+      "options": [
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "8",
+          "hi": "8"
+        },
+        {
+          "en": "16",
+          "hi": "16"
+        },
+        {
+          "en": "64",
+          "hi": "64"
+        }
+      ]
+    },
+    {
+      "id": "maths-determinants_Q016",
+      "difficulty": "Easy",
+      "topic": "Determinants",
+      "subtopic": "2×2 Determinant Evaluation",
+      "question": {
+        "en": "In matrix beta, evaluate the 2×2 determinant |[3, 2]; [1, 4]|.",
+        "hi": "आव्यूह beta में 2×2 सारणिक |[3, 2]; [1, 4]| का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "14",
+          "hi": "14"
+        },
+        {
+          "en": "13",
+          "hi": "13"
+        },
+        {
+          "en": "7",
+          "hi": "7"
+        },
+        {
+          "en": "10",
+          "hi": "10"
+        }
+      ]
+    },
+    {
+      "id": "maths-determinants_Q017",
+      "difficulty": "Medium",
+      "topic": "Determinant Scaling",
+      "subtopic": "Scalar Multiple of 3×3 Matrix",
+      "question": {
+        "en": "If A is a 3×3 matrix in problem beta with det(A) = 2, find det(3A).",
+        "hi": "यदि समस्या beta में A एक 3×3 आव्यूह है जिसका det(A) = 2 है, तो det(3A) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "54",
+          "hi": "54"
+        },
+        {
+          "en": "18",
+          "hi": "18"
+        },
+        {
+          "en": "62",
+          "hi": "62"
+        }
+      ]
+    },
+    {
+      "id": "maths-determinants_Q018",
+      "difficulty": "Hard",
+      "topic": "Adjoint & Inverse",
+      "subtopic": "Determinant of Adjoint",
+      "question": {
+        "en": "For invertible 3×3 matrix B in problem beta with det(B) = 3, calculate det(adj(B)).",
+        "hi": "समस्या beta में व्युत्क्रमणीय 3×3 आव्यूह B (det(B) = 3) के लिए det(adj(B)) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "27",
+          "hi": "27"
+        },
+        {
+          "en": "9",
+          "hi": "9"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "18",
+          "hi": "18"
+        }
+      ]
+    },
+    {
+      "id": "maths-determinants_Q019",
+      "difficulty": "Medium",
+      "topic": "Applications of Determinants",
+      "subtopic": "Area of Triangle",
+      "question": {
+        "en": "Using determinants in coordinate problem beta, find the area of the triangle with vertices (0, 0), (4, 0), and (0, 3).",
+        "hi": "निर्देशांक समस्या beta में सारणिक की सहायता से शीर्षों (0, 0), (4, 0) और (0, 3) वाले त्रिभुज का क्षेत्रफल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "12",
+          "hi": "12"
+        },
+        {
+          "en": "9",
+          "hi": "9"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        }
+      ]
+    },
+    {
+      "id": "maths-determinants_Q020",
+      "difficulty": "Pro Max",
+      "topic": "Adjoint Identities",
+      "subtopic": "Nested Adjoint Determinant",
+      "question": {
+        "en": "[Pro Max] Let C be a 3×3 matrix in system beta with det(C) = 3. Compute det(adj(adj(C))).",
+        "hi": "[Pro Max] निकाय beta में C एक 3×3 आव्यूह है जिसका det(C) = 3 है। det(adj(adj(C))) की गणना कीजिए।"
+      },
+      "options": [
+        {
+          "en": "9",
+          "hi": "9"
+        },
+        {
+          "en": "27",
+          "hi": "27"
+        },
+        {
+          "en": "729",
+          "hi": "729"
+        },
+        {
+          "en": "81",
+          "hi": "81"
+        }
+      ]
+    },
+    {
+      "id": "maths-determinants_Q021",
+      "difficulty": "Easy",
+      "topic": "Determinants",
+      "subtopic": "2×2 Determinant Evaluation",
+      "question": {
+        "en": "In matrix gamma, evaluate the 2×2 determinant |[4, 3]; [1, 5]|.",
+        "hi": "आव्यूह gamma में 2×2 सारणिक |[4, 3]; [1, 5]| का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "23",
+          "hi": "23"
+        },
+        {
+          "en": "20",
+          "hi": "20"
+        },
+        {
+          "en": "14",
+          "hi": "14"
+        },
+        {
+          "en": "17",
+          "hi": "17"
+        }
+      ]
+    },
+    {
+      "id": "maths-determinants_Q022",
+      "difficulty": "Medium",
+      "topic": "Determinant Scaling",
+      "subtopic": "Scalar Multiple of 3×3 Matrix",
+      "question": {
+        "en": "If A is a 3×3 matrix in problem gamma with det(A) = 2, find det(4A).",
+        "hi": "यदि समस्या gamma में A एक 3×3 आव्यूह है जिसका det(A) = 2 है, तो det(4A) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "8",
+          "hi": "8"
+        },
+        {
+          "en": "32",
+          "hi": "32"
+        },
+        {
+          "en": "136",
+          "hi": "136"
+        },
+        {
+          "en": "128",
+          "hi": "128"
+        }
+      ]
+    },
+    {
+      "id": "maths-determinants_Q023",
+      "difficulty": "Hard",
+      "topic": "Adjoint & Inverse",
+      "subtopic": "Determinant of Adjoint",
+      "question": {
+        "en": "For invertible 3×3 matrix B in problem gamma with det(B) = 4, calculate det(adj(B)).",
+        "hi": "समस्या gamma में व्युत्क्रमणीय 3×3 आव्यूह B (det(B) = 4) के लिए det(adj(B)) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "64",
+          "hi": "64"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "16",
+          "hi": "16"
+        },
+        {
+          "en": "32",
+          "hi": "32"
+        }
+      ]
+    },
+    {
+      "id": "maths-determinants_Q024",
+      "difficulty": "Medium",
+      "topic": "Applications of Determinants",
+      "subtopic": "Area of Triangle",
+      "question": {
+        "en": "Using determinants in coordinate problem gamma, find the area of the triangle with vertices (0, 0), (6, 0), and (0, 3).",
+        "hi": "निर्देशांक समस्या gamma में सारणिक की सहायता से शीर्षों (0, 0), (6, 0) और (0, 3) वाले त्रिभुज का क्षेत्रफल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "9",
+          "hi": "9"
+        },
+        {
+          "en": "18",
+          "hi": "18"
+        },
+        {
+          "en": "12",
+          "hi": "12"
+        },
+        {
+          "en": "7",
+          "hi": "7"
+        }
+      ]
+    },
+    {
+      "id": "maths-determinants_Q025",
+      "difficulty": "Pro Max",
+      "topic": "Adjoint Identities",
+      "subtopic": "Nested Adjoint Determinant",
+      "question": {
+        "en": "[Pro Max] Let C be a 3×3 matrix in system gamma with det(C) = 4. Compute det(adj(adj(C))).",
+        "hi": "[Pro Max] निकाय gamma में C एक 3×3 आव्यूह है जिसका det(C) = 4 है। det(adj(adj(C))) की गणना कीजिए।"
+      },
+      "options": [
+        {
+          "en": "16",
+          "hi": "16"
+        },
+        {
+          "en": "64",
+          "hi": "64"
+        },
+        {
+          "en": "4096",
+          "hi": "4096"
+        },
+        {
+          "en": "256",
+          "hi": "256"
+        }
+      ]
+    },
+    {
+      "id": "maths-determinants_Q026",
+      "difficulty": "Easy",
+      "topic": "Determinants",
+      "subtopic": "2×2 Determinant Evaluation",
+      "question": {
+        "en": "In matrix delta, evaluate the 2×2 determinant |[5, 1]; [2, 6]|.",
+        "hi": "आव्यूह delta में 2×2 सारणिक |[5, 1]; [2, 6]| का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "32",
+          "hi": "32"
+        },
+        {
+          "en": "28",
+          "hi": "28"
+        },
+        {
+          "en": "31",
+          "hi": "31"
+        },
+        {
+          "en": "25",
+          "hi": "25"
+        }
+      ]
+    },
+    {
+      "id": "maths-determinants_Q027",
+      "difficulty": "Medium",
+      "topic": "Determinant Scaling",
+      "subtopic": "Scalar Multiple of 3×3 Matrix",
+      "question": {
+        "en": "If A is a 3×3 matrix in problem delta with det(A) = 2, find det(5A).",
+        "hi": "यदि समस्या delta में A एक 3×3 आव्यूह है जिसका det(A) = 2 है, तो det(5A) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "10",
+          "hi": "10"
+        },
+        {
+          "en": "50",
+          "hi": "50"
+        },
+        {
+          "en": "250",
+          "hi": "250"
+        },
+        {
+          "en": "258",
+          "hi": "258"
+        }
+      ]
+    },
+    {
+      "id": "maths-determinants_Q028",
+      "difficulty": "Hard",
+      "topic": "Adjoint & Inverse",
+      "subtopic": "Determinant of Adjoint",
+      "question": {
+        "en": "For invertible 3×3 matrix B in problem delta with det(B) = 5, calculate det(adj(B)).",
+        "hi": "समस्या delta में व्युत्क्रमणीय 3×3 आव्यूह B (det(B) = 5) के लिए det(adj(B)) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "125",
+          "hi": "125"
+        },
+        {
+          "en": "25",
+          "hi": "25"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "50",
+          "hi": "50"
+        }
+      ]
+    },
+    {
+      "id": "maths-determinants_Q029",
+      "difficulty": "Medium",
+      "topic": "Applications of Determinants",
+      "subtopic": "Area of Triangle",
+      "question": {
+        "en": "Using determinants in coordinate problem delta, find the area of the triangle with vertices (0, 0), (8, 0), and (0, 3).",
+        "hi": "निर्देशांक समस्या delta में सारणिक की सहायता से शीर्षों (0, 0), (8, 0) और (0, 3) वाले त्रिभुज का क्षेत्रफल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "24",
+          "hi": "24"
+        },
+        {
+          "en": "15",
+          "hi": "15"
+        },
+        {
+          "en": "12",
+          "hi": "12"
+        },
+        {
+          "en": "10",
+          "hi": "10"
+        }
+      ]
+    },
+    {
+      "id": "maths-determinants_Q030",
+      "difficulty": "Pro Max",
+      "topic": "Adjoint Identities",
+      "subtopic": "Nested Adjoint Determinant",
+      "question": {
+        "en": "[Pro Max] Let C be a 3×3 matrix in system delta with det(C) = 5. Compute det(adj(adj(C))).",
+        "hi": "[Pro Max] निकाय delta में C एक 3×3 आव्यूह है जिसका det(C) = 5 है। det(adj(adj(C))) की गणना कीजिए।"
+      },
+      "options": [
+        {
+          "en": "625",
+          "hi": "625"
+        },
+        {
+          "en": "25",
+          "hi": "25"
+        },
+        {
+          "en": "125",
+          "hi": "125"
+        },
+        {
+          "en": "15625",
+          "hi": "15625"
+        }
+      ]
+    },
+    {
+      "id": "maths-determinants_Q031",
+      "difficulty": "Easy",
+      "topic": "Determinants",
+      "subtopic": "2×2 Determinant Evaluation",
+      "question": {
+        "en": "In matrix epsilon, evaluate the 2×2 determinant |[6, 2]; [2, 3]|.",
+        "hi": "आव्यूह epsilon में 2×2 सारणिक |[6, 2]; [2, 3]| का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "22",
+          "hi": "22"
+        },
+        {
+          "en": "17",
+          "hi": "17"
+        },
+        {
+          "en": "14",
+          "hi": "14"
+        },
+        {
+          "en": "11",
+          "hi": "11"
+        }
+      ]
+    },
+    {
+      "id": "maths-determinants_Q032",
+      "difficulty": "Medium",
+      "topic": "Determinant Scaling",
+      "subtopic": "Scalar Multiple of 3×3 Matrix",
+      "question": {
+        "en": "If A is a 3×3 matrix in problem epsilon with det(A) = 3, find det(2A).",
+        "hi": "यदि समस्या epsilon में A एक 3×3 आव्यूह है जिसका det(A) = 3 है, तो det(2A) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "12",
+          "hi": "12"
+        },
+        {
+          "en": "32",
+          "hi": "32"
+        },
+        {
+          "en": "24",
+          "hi": "24"
+        }
+      ]
+    },
+    {
+      "id": "maths-determinants_Q033",
+      "difficulty": "Hard",
+      "topic": "Adjoint & Inverse",
+      "subtopic": "Determinant of Adjoint",
+      "question": {
+        "en": "For invertible 3×3 matrix B in problem epsilon with det(B) = 6, calculate det(adj(B)).",
+        "hi": "समस्या epsilon में व्युत्क्रमणीय 3×3 आव्यूह B (det(B) = 6) के लिए det(adj(B)) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "216",
+          "hi": "216"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "72",
+          "hi": "72"
+        },
+        {
+          "en": "36",
+          "hi": "36"
+        }
+      ]
+    },
+    {
+      "id": "maths-determinants_Q034",
+      "difficulty": "Medium",
+      "topic": "Applications of Determinants",
+      "subtopic": "Area of Triangle",
+      "question": {
+        "en": "Using determinants in coordinate problem epsilon, find the area of the triangle with vertices (0, 0), (10, 0), and (0, 3).",
+        "hi": "निर्देशांक समस्या epsilon में सारणिक की सहायता से शीर्षों (0, 0), (10, 0) और (0, 3) वाले त्रिभुज का क्षेत्रफल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "30",
+          "hi": "30"
+        },
+        {
+          "en": "18",
+          "hi": "18"
+        },
+        {
+          "en": "13",
+          "hi": "13"
+        },
+        {
+          "en": "15",
+          "hi": "15"
+        }
+      ]
+    },
+    {
+      "id": "maths-determinants_Q035",
+      "difficulty": "Pro Max",
+      "topic": "Adjoint Identities",
+      "subtopic": "Nested Adjoint Determinant",
+      "question": {
+        "en": "[Pro Max] Let C be a 3×3 matrix in system epsilon with det(C) = 2. Compute det(adj(adj(C))).",
+        "hi": "[Pro Max] निकाय epsilon में C एक 3×3 आव्यूह है जिसका det(C) = 2 है। det(adj(adj(C))) की गणना कीजिए।"
+      },
+      "options": [
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "16",
+          "hi": "16"
+        },
+        {
+          "en": "8",
+          "hi": "8"
+        },
+        {
+          "en": "64",
+          "hi": "64"
+        }
+      ]
+    },
+    {
+      "id": "maths-determinants_Q036",
+      "difficulty": "Easy",
+      "topic": "Determinants",
+      "subtopic": "2×2 Determinant Evaluation",
+      "question": {
+        "en": "In matrix zeta, evaluate the 2×2 determinant |[2, 3]; [2, 4]|.",
+        "hi": "आव्यूह zeta में 2×2 सारणिक |[2, 3]; [2, 4]| का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "14",
+          "hi": "14"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "-1",
+          "hi": "-1"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        }
+      ]
+    },
+    {
+      "id": "maths-determinants_Q037",
+      "difficulty": "Medium",
+      "topic": "Determinant Scaling",
+      "subtopic": "Scalar Multiple of 3×3 Matrix",
+      "question": {
+        "en": "If A is a 3×3 matrix in problem zeta with det(A) = 3, find det(3A).",
+        "hi": "यदि समस्या zeta में A एक 3×3 आव्यूह है जिसका det(A) = 3 है, तो det(3A) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "9",
+          "hi": "9"
+        },
+        {
+          "en": "27",
+          "hi": "27"
+        },
+        {
+          "en": "81",
+          "hi": "81"
+        },
+        {
+          "en": "89",
+          "hi": "89"
+        }
+      ]
+    },
+    {
+      "id": "maths-determinants_Q038",
+      "difficulty": "Hard",
+      "topic": "Adjoint & Inverse",
+      "subtopic": "Determinant of Adjoint",
+      "question": {
+        "en": "For invertible 3×3 matrix B in problem zeta with det(B) = 7, calculate det(adj(B)).",
+        "hi": "समस्या zeta में व्युत्क्रमणीय 3×3 आव्यूह B (det(B) = 7) के लिए det(adj(B)) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "343",
+          "hi": "343"
+        },
+        {
+          "en": "7",
+          "hi": "7"
+        },
+        {
+          "en": "49",
+          "hi": "49"
+        },
+        {
+          "en": "98",
+          "hi": "98"
+        }
+      ]
+    },
+    {
+      "id": "maths-determinants_Q039",
+      "difficulty": "Medium",
+      "topic": "Applications of Determinants",
+      "subtopic": "Area of Triangle",
+      "question": {
+        "en": "Using determinants in coordinate problem zeta, find the area of the triangle with vertices (0, 0), (12, 0), and (0, 3).",
+        "hi": "निर्देशांक समस्या zeta में सारणिक की सहायता से शीर्षों (0, 0), (12, 0) और (0, 3) वाले त्रिभुज का क्षेत्रफल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "36",
+          "hi": "36"
+        },
+        {
+          "en": "21",
+          "hi": "21"
+        },
+        {
+          "en": "18",
+          "hi": "18"
+        },
+        {
+          "en": "16",
+          "hi": "16"
+        }
+      ]
+    },
+    {
+      "id": "maths-determinants_Q040",
+      "difficulty": "Pro Max",
+      "topic": "Adjoint Identities",
+      "subtopic": "Nested Adjoint Determinant",
+      "question": {
+        "en": "[Pro Max] Let C be a 3×3 matrix in system zeta with det(C) = 3. Compute det(adj(adj(C))).",
+        "hi": "[Pro Max] निकाय zeta में C एक 3×3 आव्यूह है जिसका det(C) = 3 है। det(adj(adj(C))) की गणना कीजिए।"
+      },
+      "options": [
+        {
+          "en": "81",
+          "hi": "81"
+        },
+        {
+          "en": "9",
+          "hi": "9"
+        },
+        {
+          "en": "27",
+          "hi": "27"
+        },
+        {
+          "en": "729",
+          "hi": "729"
+        }
+      ]
+    },
+    {
+      "id": "maths-determinants_Q041",
+      "difficulty": "Easy",
+      "topic": "Determinants",
+      "subtopic": "2×2 Determinant Evaluation",
+      "question": {
+        "en": "In matrix eta, evaluate the 2×2 determinant |[3, 1]; [3, 5]|.",
+        "hi": "आव्यूह eta में 2×2 सारणिक |[3, 1]; [3, 5]| का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "18",
+          "hi": "18"
+        },
+        {
+          "en": "15",
+          "hi": "15"
+        },
+        {
+          "en": "12",
+          "hi": "12"
+        },
+        {
+          "en": "9",
+          "hi": "9"
+        }
+      ]
+    },
+    {
+      "id": "maths-determinants_Q042",
+      "difficulty": "Medium",
+      "topic": "Determinant Scaling",
+      "subtopic": "Scalar Multiple of 3×3 Matrix",
+      "question": {
+        "en": "If A is a 3×3 matrix in problem eta with det(A) = 3, find det(4A).",
+        "hi": "यदि समस्या eta में A एक 3×3 आव्यूह है जिसका det(A) = 3 है, तो det(4A) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "12",
+          "hi": "12"
+        },
+        {
+          "en": "48",
+          "hi": "48"
+        },
+        {
+          "en": "200",
+          "hi": "200"
+        },
+        {
+          "en": "192",
+          "hi": "192"
+        }
+      ]
+    },
+    {
+      "id": "maths-determinants_Q043",
+      "difficulty": "Hard",
+      "topic": "Adjoint & Inverse",
+      "subtopic": "Determinant of Adjoint",
+      "question": {
+        "en": "For invertible 3×3 matrix B in problem eta with det(B) = 8, calculate det(adj(B)).",
+        "hi": "समस्या eta में व्युत्क्रमणीय 3×3 आव्यूह B (det(B) = 8) के लिए det(adj(B)) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "512",
+          "hi": "512"
+        },
+        {
+          "en": "64",
+          "hi": "64"
+        },
+        {
+          "en": "8",
+          "hi": "8"
+        },
+        {
+          "en": "128",
+          "hi": "128"
+        }
+      ]
+    },
+    {
+      "id": "maths-determinants_Q044",
+      "difficulty": "Medium",
+      "topic": "Applications of Determinants",
+      "subtopic": "Area of Triangle",
+      "question": {
+        "en": "Using determinants in coordinate problem eta, find the area of the triangle with vertices (0, 0), (2, 0), and (0, 5).",
+        "hi": "निर्देशांक समस्या eta में सारणिक की सहायता से शीर्षों (0, 0), (2, 0) और (0, 5) वाले त्रिभुज का क्षेत्रफल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "10",
+          "hi": "10"
+        },
+        {
+          "en": "8",
+          "hi": "8"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        }
+      ]
+    },
+    {
+      "id": "maths-determinants_Q045",
+      "difficulty": "Pro Max",
+      "topic": "Adjoint Identities",
+      "subtopic": "Nested Adjoint Determinant",
+      "question": {
+        "en": "[Pro Max] Let C be a 3×3 matrix in system eta with det(C) = 4. Compute det(adj(adj(C))).",
+        "hi": "[Pro Max] निकाय eta में C एक 3×3 आव्यूह है जिसका det(C) = 4 है। det(adj(adj(C))) की गणना कीजिए।"
+      },
+      "options": [
+        {
+          "en": "16",
+          "hi": "16"
+        },
+        {
+          "en": "256",
+          "hi": "256"
+        },
+        {
+          "en": "64",
+          "hi": "64"
+        },
+        {
+          "en": "4096",
+          "hi": "4096"
+        }
+      ]
+    },
+    {
+      "id": "maths-determinants_Q046",
+      "difficulty": "Easy",
+      "topic": "Determinants",
+      "subtopic": "2×2 Determinant Evaluation",
+      "question": {
+        "en": "In matrix theta, evaluate the 2×2 determinant |[4, 2]; [3, 6]|.",
+        "hi": "आव्यूह theta में 2×2 सारणिक |[4, 2]; [3, 6]| का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "30",
+          "hi": "30"
+        },
+        {
+          "en": "21",
+          "hi": "21"
+        },
+        {
+          "en": "18",
+          "hi": "18"
+        },
+        {
+          "en": "15",
+          "hi": "15"
+        }
+      ]
+    },
+    {
+      "id": "maths-determinants_Q047",
+      "difficulty": "Medium",
+      "topic": "Determinant Scaling",
+      "subtopic": "Scalar Multiple of 3×3 Matrix",
+      "question": {
+        "en": "If A is a 3×3 matrix in problem theta with det(A) = 3, find det(5A).",
+        "hi": "यदि समस्या theta में A एक 3×3 आव्यूह है जिसका det(A) = 3 है, तो det(5A) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "15",
+          "hi": "15"
+        },
+        {
+          "en": "75",
+          "hi": "75"
+        },
+        {
+          "en": "383",
+          "hi": "383"
+        },
+        {
+          "en": "375",
+          "hi": "375"
+        }
+      ]
+    },
+    {
+      "id": "maths-determinants_Q048",
+      "difficulty": "Hard",
+      "topic": "Adjoint & Inverse",
+      "subtopic": "Determinant of Adjoint",
+      "question": {
+        "en": "For invertible 3×3 matrix B in problem theta with det(B) = 2, calculate det(adj(B)).",
+        "hi": "समस्या theta में व्युत्क्रमणीय 3×3 आव्यूह B (det(B) = 2) के लिए det(adj(B)) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "8",
+          "hi": "8"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "7",
+          "hi": "7"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        }
+      ]
+    },
+    {
+      "id": "maths-determinants_Q049",
+      "difficulty": "Medium",
+      "topic": "Applications of Determinants",
+      "subtopic": "Area of Triangle",
+      "question": {
+        "en": "Using determinants in coordinate problem theta, find the area of the triangle with vertices (0, 0), (4, 0), and (0, 5).",
+        "hi": "निर्देशांक समस्या theta में सारणिक की सहायता से शीर्षों (0, 0), (4, 0) और (0, 5) वाले त्रिभुज का क्षेत्रफल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "20",
+          "hi": "20"
+        },
+        {
+          "en": "13",
+          "hi": "13"
+        },
+        {
+          "en": "8",
+          "hi": "8"
+        },
+        {
+          "en": "10",
+          "hi": "10"
+        }
+      ]
+    },
+    {
+      "id": "maths-determinants_Q050",
+      "difficulty": "Pro Max",
+      "topic": "Adjoint Identities",
+      "subtopic": "Nested Adjoint Determinant",
+      "question": {
+        "en": "[Pro Max] Let C be a 3×3 matrix in system theta with det(C) = 5. Compute det(adj(adj(C))).",
+        "hi": "[Pro Max] निकाय theta में C एक 3×3 आव्यूह है जिसका det(C) = 5 है। det(adj(adj(C))) की गणना कीजिए।"
+      },
+      "options": [
+        {
+          "en": "25",
+          "hi": "25"
+        },
+        {
+          "en": "125",
+          "hi": "125"
+        },
+        {
+          "en": "15625",
+          "hi": "15625"
+        },
+        {
+          "en": "625",
+          "hi": "625"
+        }
+      ]
+    },
+    {
+      "id": "maths-determinants_Q051",
+      "difficulty": "Easy",
+      "topic": "Determinants",
+      "subtopic": "2×2 Determinant Evaluation",
+      "question": {
+        "en": "In matrix iota, evaluate the 2×2 determinant |[5, 3]; [3, 3]|.",
+        "hi": "आव्यूह iota में 2×2 सारणिक |[5, 3]; [3, 3]| का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "24",
+          "hi": "24"
+        },
+        {
+          "en": "9",
+          "hi": "9"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        }
+      ]
+    },
+    {
+      "id": "maths-determinants_Q052",
+      "difficulty": "Medium",
+      "topic": "Determinant Scaling",
+      "subtopic": "Scalar Multiple of 3×3 Matrix",
+      "question": {
+        "en": "If A is a 3×3 matrix in problem iota with det(A) = 4, find det(2A).",
+        "hi": "यदि समस्या iota में A एक 3×3 आव्यूह है जिसका det(A) = 4 है, तो det(2A) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "8",
+          "hi": "8"
+        },
+        {
+          "en": "16",
+          "hi": "16"
+        },
+        {
+          "en": "40",
+          "hi": "40"
+        },
+        {
+          "en": "32",
+          "hi": "32"
+        }
+      ]
+    },
+    {
+      "id": "maths-determinants_Q053",
+      "difficulty": "Hard",
+      "topic": "Adjoint & Inverse",
+      "subtopic": "Determinant of Adjoint",
+      "question": {
+        "en": "For invertible 3×3 matrix B in problem iota with det(B) = 3, calculate det(adj(B)).",
+        "hi": "समस्या iota में व्युत्क्रमणीय 3×3 आव्यूह B (det(B) = 3) के लिए det(adj(B)) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "27",
+          "hi": "27"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "18",
+          "hi": "18"
+        },
+        {
+          "en": "9",
+          "hi": "9"
+        }
+      ]
+    },
+    {
+      "id": "maths-determinants_Q054",
+      "difficulty": "Medium",
+      "topic": "Applications of Determinants",
+      "subtopic": "Area of Triangle",
+      "question": {
+        "en": "Using determinants in coordinate problem iota, find the area of the triangle with vertices (0, 0), (6, 0), and (0, 5).",
+        "hi": "निर्देशांक समस्या iota में सारणिक की सहायता से शीर्षों (0, 0), (6, 0) और (0, 5) वाले त्रिभुज का क्षेत्रफल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "30",
+          "hi": "30"
+        },
+        {
+          "en": "15",
+          "hi": "15"
+        },
+        {
+          "en": "18",
+          "hi": "18"
+        },
+        {
+          "en": "13",
+          "hi": "13"
+        }
+      ]
+    },
+    {
+      "id": "maths-determinants_Q055",
+      "difficulty": "Pro Max",
+      "topic": "Adjoint Identities",
+      "subtopic": "Nested Adjoint Determinant",
+      "question": {
+        "en": "[Pro Max] Let C be a 3×3 matrix in system iota with det(C) = 2. Compute det(adj(adj(C))).",
+        "hi": "[Pro Max] निकाय iota में C एक 3×3 आव्यूह है जिसका det(C) = 2 है। det(adj(adj(C))) की गणना कीजिए।"
+      },
+      "options": [
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "8",
+          "hi": "8"
+        },
+        {
+          "en": "16",
+          "hi": "16"
+        },
+        {
+          "en": "64",
+          "hi": "64"
+        }
+      ]
+    },
+    {
+      "id": "maths-determinants_Q056",
+      "difficulty": "Easy",
+      "topic": "Determinants",
+      "subtopic": "2×2 Determinant Evaluation",
+      "question": {
+        "en": "In matrix kappa, evaluate the 2×2 determinant |[6, 1]; [4, 4]|.",
+        "hi": "आव्यूह kappa में 2×2 सारणिक |[6, 1]; [4, 4]| का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "20",
+          "hi": "20"
+        },
+        {
+          "en": "28",
+          "hi": "28"
+        },
+        {
+          "en": "23",
+          "hi": "23"
+        },
+        {
+          "en": "17",
+          "hi": "17"
+        }
+      ]
+    },
+    {
+      "id": "maths-determinants_Q057",
+      "difficulty": "Medium",
+      "topic": "Determinant Scaling",
+      "subtopic": "Scalar Multiple of 3×3 Matrix",
+      "question": {
+        "en": "If A is a 3×3 matrix in problem kappa with det(A) = 4, find det(3A).",
+        "hi": "यदि समस्या kappa में A एक 3×3 आव्यूह है जिसका det(A) = 4 है, तो det(3A) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "108",
+          "hi": "108"
+        },
+        {
+          "en": "12",
+          "hi": "12"
+        },
+        {
+          "en": "36",
+          "hi": "36"
+        },
+        {
+          "en": "116",
+          "hi": "116"
+        }
+      ]
+    },
+    {
+      "id": "maths-determinants_Q058",
+      "difficulty": "Hard",
+      "topic": "Adjoint & Inverse",
+      "subtopic": "Determinant of Adjoint",
+      "question": {
+        "en": "For invertible 3×3 matrix B in problem kappa with det(B) = 4, calculate det(adj(B)).",
+        "hi": "समस्या kappa में व्युत्क्रमणीय 3×3 आव्यूह B (det(B) = 4) के लिए det(adj(B)) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "64",
+          "hi": "64"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "32",
+          "hi": "32"
+        },
+        {
+          "en": "16",
+          "hi": "16"
+        }
+      ]
+    },
+    {
+      "id": "maths-determinants_Q059",
+      "difficulty": "Medium",
+      "topic": "Applications of Determinants",
+      "subtopic": "Area of Triangle",
+      "question": {
+        "en": "Using determinants in coordinate problem kappa, find the area of the triangle with vertices (0, 0), (8, 0), and (0, 5).",
+        "hi": "निर्देशांक समस्या kappa में सारणिक की सहायता से शीर्षों (0, 0), (8, 0) और (0, 5) वाले त्रिभुज का क्षेत्रफल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "20",
+          "hi": "20"
+        },
+        {
+          "en": "40",
+          "hi": "40"
+        },
+        {
+          "en": "23",
+          "hi": "23"
+        },
+        {
+          "en": "18",
+          "hi": "18"
+        }
+      ]
+    },
+    {
+      "id": "maths-determinants_Q060",
+      "difficulty": "Pro Max",
+      "topic": "Adjoint Identities",
+      "subtopic": "Nested Adjoint Determinant",
+      "question": {
+        "en": "[Pro Max] Let C be a 3×3 matrix in system kappa with det(C) = 3. Compute det(adj(adj(C))).",
+        "hi": "[Pro Max] निकाय kappa में C एक 3×3 आव्यूह है जिसका det(C) = 3 है। det(adj(adj(C))) की गणना कीजिए।"
+      },
+      "options": [
+        {
+          "en": "9",
+          "hi": "9"
+        },
+        {
+          "en": "81",
+          "hi": "81"
+        },
+        {
+          "en": "27",
+          "hi": "27"
+        },
+        {
+          "en": "729",
+          "hi": "729"
+        }
+      ]
+    },
+    {
+      "id": "maths-determinants_Q061",
+      "difficulty": "Easy",
+      "topic": "Determinants",
+      "subtopic": "2×2 Determinant Evaluation",
+      "question": {
+        "en": "In matrix lambda, evaluate the 2×2 determinant |[2, 2]; [4, 5]|.",
+        "hi": "आव्यूह lambda में 2×2 सारणिक |[2, 2]; [4, 5]| का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "18",
+          "hi": "18"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "-1",
+          "hi": "-1"
+        }
+      ]
+    },
+    {
+      "id": "maths-determinants_Q062",
+      "difficulty": "Medium",
+      "topic": "Determinant Scaling",
+      "subtopic": "Scalar Multiple of 3×3 Matrix",
+      "question": {
+        "en": "If A is a 3×3 matrix in problem lambda with det(A) = 4, find det(4A).",
+        "hi": "यदि समस्या lambda में A एक 3×3 आव्यूह है जिसका det(A) = 4 है, तो det(4A) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "16",
+          "hi": "16"
+        },
+        {
+          "en": "64",
+          "hi": "64"
+        },
+        {
+          "en": "264",
+          "hi": "264"
+        },
+        {
+          "en": "256",
+          "hi": "256"
+        }
+      ]
+    },
+    {
+      "id": "maths-determinants_Q063",
+      "difficulty": "Hard",
+      "topic": "Adjoint & Inverse",
+      "subtopic": "Determinant of Adjoint",
+      "question": {
+        "en": "For invertible 3×3 matrix B in problem lambda with det(B) = 5, calculate det(adj(B)).",
+        "hi": "समस्या lambda में व्युत्क्रमणीय 3×3 आव्यूह B (det(B) = 5) के लिए det(adj(B)) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "125",
+          "hi": "125"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "50",
+          "hi": "50"
+        },
+        {
+          "en": "25",
+          "hi": "25"
+        }
+      ]
+    },
+    {
+      "id": "maths-determinants_Q064",
+      "difficulty": "Medium",
+      "topic": "Applications of Determinants",
+      "subtopic": "Area of Triangle",
+      "question": {
+        "en": "Using determinants in coordinate problem lambda, find the area of the triangle with vertices (0, 0), (10, 0), and (0, 5).",
+        "hi": "निर्देशांक समस्या lambda में सारणिक की सहायता से शीर्षों (0, 0), (10, 0) और (0, 5) वाले त्रिभुज का क्षेत्रफल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "50",
+          "hi": "50"
+        },
+        {
+          "en": "25",
+          "hi": "25"
+        },
+        {
+          "en": "28",
+          "hi": "28"
+        },
+        {
+          "en": "23",
+          "hi": "23"
+        }
+      ]
+    },
+    {
+      "id": "maths-determinants_Q065",
+      "difficulty": "Pro Max",
+      "topic": "Adjoint Identities",
+      "subtopic": "Nested Adjoint Determinant",
+      "question": {
+        "en": "[Pro Max] Let C be a 3×3 matrix in system lambda with det(C) = 4. Compute det(adj(adj(C))).",
+        "hi": "[Pro Max] निकाय lambda में C एक 3×3 आव्यूह है जिसका det(C) = 4 है। det(adj(adj(C))) की गणना कीजिए।"
+      },
+      "options": [
+        {
+          "en": "16",
+          "hi": "16"
+        },
+        {
+          "en": "64",
+          "hi": "64"
+        },
+        {
+          "en": "4096",
+          "hi": "4096"
+        },
+        {
+          "en": "256",
+          "hi": "256"
+        }
+      ]
+    },
+    {
+      "id": "maths-determinants_Q066",
+      "difficulty": "Easy",
+      "topic": "Determinants",
+      "subtopic": "2×2 Determinant Evaluation",
+      "question": {
+        "en": "In matrix mu, evaluate the 2×2 determinant |[3, 3]; [4, 6]|.",
+        "hi": "आव्यूह mu में 2×2 सारणिक |[3, 3]; [4, 6]| का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "30",
+          "hi": "30"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "9",
+          "hi": "9"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        }
+      ]
+    },
+    {
+      "id": "maths-determinants_Q067",
+      "difficulty": "Medium",
+      "topic": "Determinant Scaling",
+      "subtopic": "Scalar Multiple of 3×3 Matrix",
+      "question": {
+        "en": "If A is a 3×3 matrix in problem mu with det(A) = 4, find det(5A).",
+        "hi": "यदि समस्या mu में A एक 3×3 आव्यूह है जिसका det(A) = 4 है, तो det(5A) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "20",
+          "hi": "20"
+        },
+        {
+          "en": "500",
+          "hi": "500"
+        },
+        {
+          "en": "100",
+          "hi": "100"
+        },
+        {
+          "en": "508",
+          "hi": "508"
+        }
+      ]
+    },
+    {
+      "id": "maths-determinants_Q068",
+      "difficulty": "Hard",
+      "topic": "Adjoint & Inverse",
+      "subtopic": "Determinant of Adjoint",
+      "question": {
+        "en": "For invertible 3×3 matrix B in problem mu with det(B) = 6, calculate det(adj(B)).",
+        "hi": "समस्या mu में व्युत्क्रमणीय 3×3 आव्यूह B (det(B) = 6) के लिए det(adj(B)) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "36",
+          "hi": "36"
+        },
+        {
+          "en": "216",
+          "hi": "216"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "72",
+          "hi": "72"
+        }
+      ]
+    },
+    {
+      "id": "maths-determinants_Q069",
+      "difficulty": "Medium",
+      "topic": "Applications of Determinants",
+      "subtopic": "Area of Triangle",
+      "question": {
+        "en": "Using determinants in coordinate problem mu, find the area of the triangle with vertices (0, 0), (12, 0), and (0, 5).",
+        "hi": "निर्देशांक समस्या mu में सारणिक की सहायता से शीर्षों (0, 0), (12, 0) और (0, 5) वाले त्रिभुज का क्षेत्रफल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "60",
+          "hi": "60"
+        },
+        {
+          "en": "33",
+          "hi": "33"
+        },
+        {
+          "en": "30",
+          "hi": "30"
+        },
+        {
+          "en": "28",
+          "hi": "28"
+        }
+      ]
+    },
+    {
+      "id": "maths-determinants_Q070",
+      "difficulty": "Pro Max",
+      "topic": "Adjoint Identities",
+      "subtopic": "Nested Adjoint Determinant",
+      "question": {
+        "en": "[Pro Max] Let C be a 3×3 matrix in system mu with det(C) = 5. Compute det(adj(adj(C))).",
+        "hi": "[Pro Max] निकाय mu में C एक 3×3 आव्यूह है जिसका det(C) = 5 है। det(adj(adj(C))) की गणना कीजिए।"
+      },
+      "options": [
+        {
+          "en": "625",
+          "hi": "625"
+        },
+        {
+          "en": "25",
+          "hi": "25"
+        },
+        {
+          "en": "125",
+          "hi": "125"
+        },
+        {
+          "en": "15625",
+          "hi": "15625"
+        }
+      ]
+    },
+    {
+      "id": "maths-determinants_Q071",
+      "difficulty": "Easy",
+      "topic": "Determinants",
+      "subtopic": "2×2 Determinant Evaluation",
+      "question": {
+        "en": "In matrix nu, evaluate the 2×2 determinant |[4, 1]; [1, 3]|.",
+        "hi": "आव्यूह nu में 2×2 सारणिक |[4, 1]; [1, 3]| का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "11",
+          "hi": "11"
+        },
+        {
+          "en": "13",
+          "hi": "13"
+        },
+        {
+          "en": "14",
+          "hi": "14"
+        },
+        {
+          "en": "8",
+          "hi": "8"
+        }
+      ]
+    },
+    {
+      "id": "maths-determinants_Q072",
+      "difficulty": "Medium",
+      "topic": "Determinant Scaling",
+      "subtopic": "Scalar Multiple of 3×3 Matrix",
+      "question": {
+        "en": "If A is a 3×3 matrix in problem nu with det(A) = 5, find det(2A).",
+        "hi": "यदि समस्या nu में A एक 3×3 आव्यूह है जिसका det(A) = 5 है, तो det(2A) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "40",
+          "hi": "40"
+        },
+        {
+          "en": "10",
+          "hi": "10"
+        },
+        {
+          "en": "20",
+          "hi": "20"
+        },
+        {
+          "en": "48",
+          "hi": "48"
+        }
+      ]
+    },
+    {
+      "id": "maths-determinants_Q073",
+      "difficulty": "Hard",
+      "topic": "Adjoint & Inverse",
+      "subtopic": "Determinant of Adjoint",
+      "question": {
+        "en": "For invertible 3×3 matrix B in problem nu with det(B) = 7, calculate det(adj(B)).",
+        "hi": "समस्या nu में व्युत्क्रमणीय 3×3 आव्यूह B (det(B) = 7) के लिए det(adj(B)) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "343",
+          "hi": "343"
+        },
+        {
+          "en": "49",
+          "hi": "49"
+        },
+        {
+          "en": "7",
+          "hi": "7"
+        },
+        {
+          "en": "98",
+          "hi": "98"
+        }
+      ]
+    },
+    {
+      "id": "maths-determinants_Q074",
+      "difficulty": "Medium",
+      "topic": "Applications of Determinants",
+      "subtopic": "Area of Triangle",
+      "question": {
+        "en": "Using determinants in coordinate problem nu, find the area of the triangle with vertices (0, 0), (2, 0), and (0, 7).",
+        "hi": "निर्देशांक समस्या nu में सारणिक की सहायता से शीर्षों (0, 0), (2, 0) और (0, 7) वाले त्रिभुज का क्षेत्रफल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "14",
+          "hi": "14"
+        },
+        {
+          "en": "10",
+          "hi": "10"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "7",
+          "hi": "7"
+        }
+      ]
+    },
+    {
+      "id": "maths-determinants_Q075",
+      "difficulty": "Pro Max",
+      "topic": "Adjoint Identities",
+      "subtopic": "Nested Adjoint Determinant",
+      "question": {
+        "en": "[Pro Max] Let C be a 3×3 matrix in system nu with det(C) = 2. Compute det(adj(adj(C))).",
+        "hi": "[Pro Max] निकाय nu में C एक 3×3 आव्यूह है जिसका det(C) = 2 है। det(adj(adj(C))) की गणना कीजिए।"
+      },
+      "options": [
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "8",
+          "hi": "8"
+        },
+        {
+          "en": "64",
+          "hi": "64"
+        },
+        {
+          "en": "16",
+          "hi": "16"
+        }
+      ]
+    },
+    {
+      "id": "maths-determinants_Q076",
+      "difficulty": "Hard",
+      "question": {
+        "en": "Evaluate the 3 × 3 Vandermonde determinant: det([[1, 1, 1], [1, 3, 9], [1, 6, 36]]).",
+        "hi": "3 × 3 वांडरमोंड सारणिक det([[1, 1, 1], [1, 3, 9], [1, 6, 36]]) का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "30",
+          "hi": "30"
+        },
+        {
+          "en": "36",
+          "hi": "36"
+        },
+        {
+          "en": "-30",
+          "hi": "-30"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        }
+      ]
+    },
+    {
+      "id": "maths-determinants_Q077",
+      "difficulty": "Hard",
+      "question": {
+        "en": "For what values of λ and μ does the system x + y + z = 6, x + 2y + 3z = 10, x + 2y + λz = μ have NO solution?",
+        "hi": "λ और μ के किन मानों के लिए समीकरण निकाय x + y + z = 6, x + 2y + 3z = 10, x + 2y + λz = μ का कोई हल नहीं होगा?"
+      },
+      "options": [
+        {
+          "en": "λ ≠ 3 and μ ≠ 10",
+          "hi": "λ ≠ 3 और μ ≠ 10"
+        },
+        {
+          "en": "λ ≠ 3 and μ = 10",
+          "hi": "λ ≠ 3 और μ = 10"
+        },
+        {
+          "en": "λ = 3 and μ = 10",
+          "hi": "λ = 3 और μ = 10"
+        },
+        {
+          "en": "λ = 3 and μ ≠ 10",
+          "hi": "λ = 3 और μ ≠ 10"
+        }
+      ]
+    },
+    {
+      "id": "maths-determinants_Q078",
+      "difficulty": "Easy",
+      "topic": "Determinants",
+      "subtopic": "2×2 Determinant Evaluation",
+      "question": {
+        "en": "In matrix poincare, evaluate the 2×2 determinant |[6, 1]; [3, 5]|.",
+        "hi": "आव्यूह poincare में 2×2 सारणिक |[6, 1]; [3, 5]| का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "27",
+          "hi": "27"
+        },
+        {
+          "en": "33",
+          "hi": "33"
+        },
+        {
+          "en": "30",
+          "hi": "30"
+        },
+        {
+          "en": "24",
+          "hi": "24"
+        }
+      ]
+    },
+    {
+      "id": "maths-determinants_Q079",
+      "difficulty": "Hard",
+      "topic": "Adjoint & Inverse",
+      "subtopic": "Determinant of Adjoint",
+      "question": {
+        "en": "For invertible 3×3 matrix B in problem poincare with det(B) = 7, calculate det(adj(B)).",
+        "hi": "समस्या poincare में व्युत्क्रमणीय 3×3 आव्यूह B (det(B) = 7) के लिए det(adj(B)) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "343",
+          "hi": "343"
+        },
+        {
+          "en": "7",
+          "hi": "7"
+        },
+        {
+          "en": "98",
+          "hi": "98"
+        },
+        {
+          "en": "49",
+          "hi": "49"
+        }
+      ]
+    },
+    {
+      "id": "maths-determinants_Q080",
+      "difficulty": "Medium",
+      "topic": "Determinant Scaling",
+      "subtopic": "Scalar Multiple of 3×3 Matrix",
+      "question": {
+        "en": "If A is a 3×3 matrix in problem poincare with det(A) = 5, find det(4A).",
+        "hi": "यदि समस्या poincare में A एक 3×3 आव्यूह है जिसका det(A) = 5 है, तो det(4A) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "20",
+          "hi": "20"
+        },
+        {
+          "en": "80",
+          "hi": "80"
+        },
+        {
+          "en": "320",
+          "hi": "320"
+        },
+        {
+          "en": "328",
+          "hi": "328"
+        }
+      ]
+    },
+    {
+      "id": "maths-determinants_Q081",
+      "difficulty": "Medium",
+      "topic": "Applications of Determinants",
+      "subtopic": "Area of Triangle",
+      "question": {
+        "en": "Using determinants in coordinate problem poincare, find the area of the triangle with vertices (0, 0), (2, 0), and (0, 11).",
+        "hi": "निर्देशांक समस्या poincare में सारणिक की सहायता से शीर्षों (0, 0), (2, 0) और (0, 11) वाले त्रिभुज का क्षेत्रफल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "11",
+          "hi": "11"
+        },
+        {
+          "en": "22",
+          "hi": "22"
+        },
+        {
+          "en": "14",
+          "hi": "14"
+        },
+        {
+          "en": "9",
+          "hi": "9"
+        }
+      ]
+    },
+    {
+      "id": "maths-determinants_Q082",
+      "difficulty": "Easy",
+      "topic": "Determinants",
+      "subtopic": "2×2 Determinant Evaluation",
+      "question": {
+        "en": "In matrix xi, evaluate the 2×2 determinant |[5, 2]; [1, 4]|.",
+        "hi": "आव्यूह xi में 2×2 सारणिक |[5, 2]; [1, 4]| का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "22",
+          "hi": "22"
+        },
+        {
+          "en": "18",
+          "hi": "18"
+        },
+        {
+          "en": "21",
+          "hi": "21"
+        },
+        {
+          "en": "15",
+          "hi": "15"
+        }
+      ]
+    },
+    {
+      "id": "maths-determinants_Q083",
+      "difficulty": "Pro Max",
+      "topic": "Adjoint Identities",
+      "subtopic": "Nested Adjoint Determinant",
+      "question": {
+        "en": "[Pro Max] Let C be a 3×3 matrix in system poincare with det(C) = 4. Compute det(adj(adj(C))).",
+        "hi": "[Pro Max] निकाय poincare में C एक 3×3 आव्यूह है जिसका det(C) = 4 है। det(adj(adj(C))) की गणना कीजिए।"
+      },
+      "options": [
+        {
+          "en": "16",
+          "hi": "16"
+        },
+        {
+          "en": "256",
+          "hi": "256"
+        },
+        {
+          "en": "64",
+          "hi": "64"
+        },
+        {
+          "en": "4096",
+          "hi": "4096"
+        }
+      ]
+    },
+    {
+      "id": "maths-determinants_Q084",
+      "difficulty": "Medium",
+      "topic": "Determinant Scaling",
+      "subtopic": "Scalar Multiple of 3×3 Matrix",
+      "question": {
+        "en": "If A is a 3×3 matrix in problem xi with det(A) = 5, find det(3A).",
+        "hi": "यदि समस्या xi में A एक 3×3 आव्यूह है जिसका det(A) = 5 है, तो det(3A) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "135",
+          "hi": "135"
+        },
+        {
+          "en": "15",
+          "hi": "15"
+        },
+        {
+          "en": "45",
+          "hi": "45"
+        },
+        {
+          "en": "143",
+          "hi": "143"
+        }
+      ]
+    },
+    {
+      "id": "maths-determinants_Q085",
+      "difficulty": "Hard",
+      "topic": "Adjoint & Inverse",
+      "subtopic": "Determinant of Adjoint",
+      "question": {
+        "en": "For invertible 3×3 matrix B in problem xi with det(B) = 8, calculate det(adj(B)).",
+        "hi": "समस्या xi में व्युत्क्रमणीय 3×3 आव्यूह B (det(B) = 8) के लिए det(adj(B)) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "512",
+          "hi": "512"
+        },
+        {
+          "en": "64",
+          "hi": "64"
+        },
+        {
+          "en": "8",
+          "hi": "8"
+        },
+        {
+          "en": "128",
+          "hi": "128"
+        }
+      ]
+    },
+    {
+      "id": "maths-determinants_Q086",
+      "difficulty": "Medium",
+      "topic": "Applications of Determinants",
+      "subtopic": "Area of Triangle",
+      "question": {
+        "en": "Using determinants in coordinate problem xi, find the area of the triangle with vertices (0, 0), (4, 0), and (0, 7).",
+        "hi": "निर्देशांक समस्या xi में सारणिक की सहायता से शीर्षों (0, 0), (4, 0) और (0, 7) वाले त्रिभुज का क्षेत्रफल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "28",
+          "hi": "28"
+        },
+        {
+          "en": "17",
+          "hi": "17"
+        },
+        {
+          "en": "12",
+          "hi": "12"
+        },
+        {
+          "en": "14",
+          "hi": "14"
+        }
+      ]
+    },
+    {
+      "id": "maths-determinants_Q087",
+      "difficulty": "Pro Max",
+      "topic": "Adjoint Identities",
+      "subtopic": "Nested Adjoint Determinant",
+      "question": {
+        "en": "[Pro Max] Let C be a 3×3 matrix in system xi with det(C) = 3. Compute det(adj(adj(C))).",
+        "hi": "[Pro Max] निकाय xi में C एक 3×3 आव्यूह है जिसका det(C) = 3 है। det(adj(adj(C))) की गणना कीजिए।"
+      },
+      "options": [
+        {
+          "en": "9",
+          "hi": "9"
+        },
+        {
+          "en": "27",
+          "hi": "27"
+        },
+        {
+          "en": "81",
+          "hi": "81"
+        },
+        {
+          "en": "729",
+          "hi": "729"
+        }
+      ]
+    },
+    {
+      "id": "maths-determinants_Q088",
+      "difficulty": "Easy",
+      "topic": "Determinants",
+      "subtopic": "2×2 Determinant Evaluation",
+      "question": {
+        "en": "In matrix omicron, evaluate the 2×2 determinant |[6, 3]; [1, 5]|.",
+        "hi": "आव्यूह omicron में 2×2 सारणिक |[6, 3]; [1, 5]| का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "33",
+          "hi": "33"
+        },
+        {
+          "en": "30",
+          "hi": "30"
+        },
+        {
+          "en": "27",
+          "hi": "27"
+        },
+        {
+          "en": "24",
+          "hi": "24"
+        }
+      ]
+    },
+    {
+      "id": "maths-determinants_Q089",
+      "difficulty": "Medium",
+      "topic": "Determinant Scaling",
+      "subtopic": "Scalar Multiple of 3×3 Matrix",
+      "question": {
+        "en": "If A is a 3×3 matrix in problem omicron with det(A) = 5, find det(4A).",
+        "hi": "यदि समस्या omicron में A एक 3×3 आव्यूह है जिसका det(A) = 5 है, तो det(4A) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "20",
+          "hi": "20"
+        },
+        {
+          "en": "80",
+          "hi": "80"
+        },
+        {
+          "en": "328",
+          "hi": "328"
+        },
+        {
+          "en": "320",
+          "hi": "320"
+        }
+      ]
+    },
+    {
+      "id": "maths-determinants_Q090",
+      "difficulty": "Hard",
+      "topic": "Adjoint & Inverse",
+      "subtopic": "Determinant of Adjoint",
+      "question": {
+        "en": "For invertible 3×3 matrix B in problem omicron with det(B) = 2, calculate det(adj(B)).",
+        "hi": "समस्या omicron में व्युत्क्रमणीय 3×3 आव्यूह B (det(B) = 2) के लिए det(adj(B)) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "8",
+          "hi": "8"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "7",
+          "hi": "7"
+        }
+      ]
+    },
+    {
+      "id": "maths-determinants_Q091",
+      "difficulty": "Medium",
+      "topic": "Applications of Determinants",
+      "subtopic": "Area of Triangle",
+      "question": {
+        "en": "Using determinants in coordinate problem omicron, find the area of the triangle with vertices (0, 0), (6, 0), and (0, 7).",
+        "hi": "निर्देशांक समस्या omicron में सारणिक की सहायता से शीर्षों (0, 0), (6, 0) और (0, 7) वाले त्रिभुज का क्षेत्रफल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "42",
+          "hi": "42"
+        },
+        {
+          "en": "24",
+          "hi": "24"
+        },
+        {
+          "en": "19",
+          "hi": "19"
+        },
+        {
+          "en": "21",
+          "hi": "21"
+        }
+      ]
+    },
+    {
+      "id": "maths-determinants_Q092",
+      "difficulty": "Pro Max",
+      "topic": "Adjoint Identities",
+      "subtopic": "Nested Adjoint Determinant",
+      "question": {
+        "en": "[Pro Max] Let C be a 3×3 matrix in system omicron with det(C) = 4. Compute det(adj(adj(C))).",
+        "hi": "[Pro Max] निकाय omicron में C एक 3×3 आव्यूह है जिसका det(C) = 4 है। det(adj(adj(C))) की गणना कीजिए।"
+      },
+      "options": [
+        {
+          "en": "256",
+          "hi": "256"
+        },
+        {
+          "en": "16",
+          "hi": "16"
+        },
+        {
+          "en": "64",
+          "hi": "64"
+        },
+        {
+          "en": "4096",
+          "hi": "4096"
+        }
+      ]
+    },
+    {
+      "id": "maths-determinants_Q093",
+      "difficulty": "Easy",
+      "topic": "Determinants",
+      "subtopic": "2×2 Determinant Evaluation",
+      "question": {
+        "en": "In matrix rho, evaluate the 2×2 determinant |[2, 1]; [2, 6]|.",
+        "hi": "आव्यूह rho में 2×2 सारणिक |[2, 1]; [2, 6]| का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "14",
+          "hi": "14"
+        },
+        {
+          "en": "10",
+          "hi": "10"
+        },
+        {
+          "en": "13",
+          "hi": "13"
+        },
+        {
+          "en": "7",
+          "hi": "7"
+        }
+      ]
+    },
+    {
+      "id": "maths-determinants_Q094",
+      "difficulty": "Medium",
+      "topic": "Determinant Scaling",
+      "subtopic": "Scalar Multiple of 3×3 Matrix",
+      "question": {
+        "en": "If A is a 3×3 matrix in problem rho with det(A) = 5, find det(5A).",
+        "hi": "यदि समस्या rho में A एक 3×3 आव्यूह है जिसका det(A) = 5 है, तो det(5A) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "25",
+          "hi": "25"
+        },
+        {
+          "en": "125",
+          "hi": "125"
+        },
+        {
+          "en": "625",
+          "hi": "625"
+        },
+        {
+          "en": "633",
+          "hi": "633"
+        }
+      ]
+    },
+    {
+      "id": "maths-determinants_Q095",
+      "difficulty": "Hard",
+      "topic": "Adjoint & Inverse",
+      "subtopic": "Determinant of Adjoint",
+      "question": {
+        "en": "For invertible 3×3 matrix B in problem rho with det(B) = 3, calculate det(adj(B)).",
+        "hi": "समस्या rho में व्युत्क्रमणीय 3×3 आव्यूह B (det(B) = 3) के लिए det(adj(B)) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "9",
+          "hi": "9"
+        },
+        {
+          "en": "27",
+          "hi": "27"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "18",
+          "hi": "18"
+        }
+      ]
+    },
+    {
+      "id": "maths-determinants_Q096",
+      "difficulty": "Medium",
+      "topic": "Applications of Determinants",
+      "subtopic": "Area of Triangle",
+      "question": {
+        "en": "Using determinants in coordinate problem rho, find the area of the triangle with vertices (0, 0), (8, 0), and (0, 7).",
+        "hi": "निर्देशांक समस्या rho में सारणिक की सहायता से शीर्षों (0, 0), (8, 0) और (0, 7) वाले त्रिभुज का क्षेत्रफल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "56",
+          "hi": "56"
+        },
+        {
+          "en": "31",
+          "hi": "31"
+        },
+        {
+          "en": "26",
+          "hi": "26"
+        },
+        {
+          "en": "28",
+          "hi": "28"
+        }
+      ]
+    },
+    {
+      "id": "maths-determinants_Q097",
+      "difficulty": "Pro Max",
+      "topic": "Adjoint Identities",
+      "subtopic": "Nested Adjoint Determinant",
+      "question": {
+        "en": "[Pro Max] Let C be a 3×3 matrix in system rho with det(C) = 5. Compute det(adj(adj(C))).",
+        "hi": "[Pro Max] निकाय rho में C एक 3×3 आव्यूह है जिसका det(C) = 5 है। det(adj(adj(C))) की गणना कीजिए।"
+      },
+      "options": [
+        {
+          "en": "625",
+          "hi": "625"
+        },
+        {
+          "en": "25",
+          "hi": "25"
+        },
+        {
+          "en": "125",
+          "hi": "125"
+        },
+        {
+          "en": "15625",
+          "hi": "15625"
+        }
+      ]
+    },
+    {
+      "id": "maths-determinants_Q098",
+      "difficulty": "Easy",
+      "topic": "Determinants",
+      "subtopic": "2×2 Determinant Evaluation",
+      "question": {
+        "en": "In matrix sigma, evaluate the 2×2 determinant |[3, 2]; [2, 3]|.",
+        "hi": "आव्यूह sigma में 2×2 सारणिक |[3, 2]; [2, 3]| का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "13",
+          "hi": "13"
+        },
+        {
+          "en": "8",
+          "hi": "8"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        }
+      ]
+    },
+    {
+      "id": "maths-determinants_Q099",
+      "difficulty": "Medium",
+      "topic": "Determinant Scaling",
+      "subtopic": "Scalar Multiple of 3×3 Matrix",
+      "question": {
+        "en": "If A is a 3×3 matrix in problem sigma with det(A) = 6, find det(2A).",
+        "hi": "यदि समस्या sigma में A एक 3×3 आव्यूह है जिसका det(A) = 6 है, तो det(2A) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "48",
+          "hi": "48"
+        },
+        {
+          "en": "12",
+          "hi": "12"
+        },
+        {
+          "en": "24",
+          "hi": "24"
+        },
+        {
+          "en": "56",
+          "hi": "56"
+        }
+      ]
+    },
+    {
+      "id": "maths-determinants_Q100",
+      "difficulty": "Hard",
+      "topic": "Adjoint & Inverse",
+      "subtopic": "Determinant of Adjoint",
+      "question": {
+        "en": "For invertible 3×3 matrix B in problem sigma with det(B) = 4, calculate det(adj(B)).",
+        "hi": "समस्या sigma में व्युत्क्रमणीय 3×3 आव्यूह B (det(B) = 4) के लिए det(adj(B)) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "16",
+          "hi": "16"
+        },
+        {
+          "en": "64",
+          "hi": "64"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "32",
+          "hi": "32"
+        }
+      ]
+    },
+    {
+      "id": "maths-determinants_Q101",
+      "difficulty": "Medium",
+      "topic": "Applications of Determinants",
+      "subtopic": "Area of Triangle",
+      "question": {
+        "en": "Using determinants in coordinate problem sigma, find the area of the triangle with vertices (0, 0), (10, 0), and (0, 7).",
+        "hi": "निर्देशांक समस्या sigma में सारणिक की सहायता से शीर्षों (0, 0), (10, 0) और (0, 7) वाले त्रिभुज का क्षेत्रफल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "35",
+          "hi": "35"
+        },
+        {
+          "en": "70",
+          "hi": "70"
+        },
+        {
+          "en": "38",
+          "hi": "38"
+        },
+        {
+          "en": "33",
+          "hi": "33"
+        }
+      ]
+    },
+    {
+      "id": "maths-determinants_Q102",
+      "difficulty": "Pro Max",
+      "topic": "Adjoint Identities",
+      "subtopic": "Nested Adjoint Determinant",
+      "question": {
+        "en": "[Pro Max] Let C be a 3×3 matrix in system sigma with det(C) = 2. Compute det(adj(adj(C))).",
+        "hi": "[Pro Max] निकाय sigma में C एक 3×3 आव्यूह है जिसका det(C) = 2 है। det(adj(adj(C))) की गणना कीजिए।"
+      },
+      "options": [
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "8",
+          "hi": "8"
+        },
+        {
+          "en": "16",
+          "hi": "16"
+        },
+        {
+          "en": "64",
+          "hi": "64"
+        }
+      ]
+    },
+    {
+      "id": "maths-determinants_Q103",
+      "difficulty": "Easy",
+      "topic": "Determinants",
+      "subtopic": "2×2 Determinant Evaluation",
+      "question": {
+        "en": "In matrix tau, evaluate the 2×2 determinant |[4, 3]; [2, 4]|.",
+        "hi": "आव्यूह tau में 2×2 सारणिक |[4, 3]; [2, 4]| का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "22",
+          "hi": "22"
+        },
+        {
+          "en": "13",
+          "hi": "13"
+        },
+        {
+          "en": "10",
+          "hi": "10"
+        },
+        {
+          "en": "7",
+          "hi": "7"
+        }
+      ]
+    },
+    {
+      "id": "maths-determinants_Q104",
+      "difficulty": "Medium",
+      "topic": "Determinant Scaling",
+      "subtopic": "Scalar Multiple of 3×3 Matrix",
+      "question": {
+        "en": "If A is a 3×3 matrix in problem tau with det(A) = 6, find det(3A).",
+        "hi": "यदि समस्या tau में A एक 3×3 आव्यूह है जिसका det(A) = 6 है, तो det(3A) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "18",
+          "hi": "18"
+        },
+        {
+          "en": "162",
+          "hi": "162"
+        },
+        {
+          "en": "54",
+          "hi": "54"
+        },
+        {
+          "en": "170",
+          "hi": "170"
+        }
+      ]
+    },
+    {
+      "id": "maths-determinants_Q105",
+      "difficulty": "Hard",
+      "topic": "Adjoint & Inverse",
+      "subtopic": "Determinant of Adjoint",
+      "question": {
+        "en": "For invertible 3×3 matrix B in problem tau with det(B) = 5, calculate det(adj(B)).",
+        "hi": "समस्या tau में व्युत्क्रमणीय 3×3 आव्यूह B (det(B) = 5) के लिए det(adj(B)) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "125",
+          "hi": "125"
+        },
+        {
+          "en": "25",
+          "hi": "25"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "50",
+          "hi": "50"
+        }
+      ]
+    },
+    {
+      "id": "maths-determinants_Q106",
+      "difficulty": "Medium",
+      "topic": "Applications of Determinants",
+      "subtopic": "Area of Triangle",
+      "question": {
+        "en": "Using determinants in coordinate problem tau, find the area of the triangle with vertices (0, 0), (12, 0), and (0, 7).",
+        "hi": "निर्देशांक समस्या tau में सारणिक की सहायता से शीर्षों (0, 0), (12, 0) और (0, 7) वाले त्रिभुज का क्षेत्रफल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "84",
+          "hi": "84"
+        },
+        {
+          "en": "42",
+          "hi": "42"
+        },
+        {
+          "en": "45",
+          "hi": "45"
+        },
+        {
+          "en": "40",
+          "hi": "40"
+        }
+      ]
+    },
+    {
+      "id": "maths-determinants_Q107",
+      "difficulty": "Pro Max",
+      "topic": "Adjoint Identities",
+      "subtopic": "Nested Adjoint Determinant",
+      "question": {
+        "en": "[Pro Max] Let C be a 3×3 matrix in system tau with det(C) = 3. Compute det(adj(adj(C))).",
+        "hi": "[Pro Max] निकाय tau में C एक 3×3 आव्यूह है जिसका det(C) = 3 है। det(adj(adj(C))) की गणना कीजिए।"
+      },
+      "options": [
+        {
+          "en": "9",
+          "hi": "9"
+        },
+        {
+          "en": "81",
+          "hi": "81"
+        },
+        {
+          "en": "27",
+          "hi": "27"
+        },
+        {
+          "en": "729",
+          "hi": "729"
+        }
+      ]
+    },
+    {
+      "id": "maths-determinants_Q108",
+      "difficulty": "Easy",
+      "topic": "Determinants",
+      "subtopic": "2×2 Determinant Evaluation",
+      "question": {
+        "en": "In matrix upsilon, evaluate the 2×2 determinant |[5, 1]; [3, 5]|.",
+        "hi": "आव्यूह upsilon में 2×2 सारणिक |[5, 1]; [3, 5]| का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "28",
+          "hi": "28"
+        },
+        {
+          "en": "22",
+          "hi": "22"
+        },
+        {
+          "en": "25",
+          "hi": "25"
+        },
+        {
+          "en": "19",
+          "hi": "19"
+        }
+      ]
+    },
+    {
+      "id": "maths-determinants_Q109",
+      "difficulty": "Medium",
+      "topic": "Determinant Scaling",
+      "subtopic": "Scalar Multiple of 3×3 Matrix",
+      "question": {
+        "en": "If A is a 3×3 matrix in problem upsilon with det(A) = 6, find det(4A).",
+        "hi": "यदि समस्या upsilon में A एक 3×3 आव्यूह है जिसका det(A) = 6 है, तो det(4A) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "24",
+          "hi": "24"
+        },
+        {
+          "en": "96",
+          "hi": "96"
+        },
+        {
+          "en": "392",
+          "hi": "392"
+        },
+        {
+          "en": "384",
+          "hi": "384"
+        }
+      ]
+    },
+    {
+      "id": "maths-determinants_Q110",
+      "difficulty": "Hard",
+      "topic": "Adjoint & Inverse",
+      "subtopic": "Determinant of Adjoint",
+      "question": {
+        "en": "For invertible 3×3 matrix B in problem upsilon with det(B) = 6, calculate det(adj(B)).",
+        "hi": "समस्या upsilon में व्युत्क्रमणीय 3×3 आव्यूह B (det(B) = 6) के लिए det(adj(B)) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "216",
+          "hi": "216"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "36",
+          "hi": "36"
+        },
+        {
+          "en": "72",
+          "hi": "72"
+        }
+      ]
+    },
+    {
+      "id": "maths-determinants_Q111",
+      "difficulty": "Medium",
+      "topic": "Applications of Determinants",
+      "subtopic": "Area of Triangle",
+      "question": {
+        "en": "Using determinants in coordinate problem upsilon, find the area of the triangle with vertices (0, 0), (2, 0), and (0, 9).",
+        "hi": "निर्देशांक समस्या upsilon में सारणिक की सहायता से शीर्षों (0, 0), (2, 0) और (0, 9) वाले त्रिभुज का क्षेत्रफल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "9",
+          "hi": "9"
+        },
+        {
+          "en": "18",
+          "hi": "18"
+        },
+        {
+          "en": "12",
+          "hi": "12"
+        },
+        {
+          "en": "7",
+          "hi": "7"
+        }
+      ]
+    },
+    {
+      "id": "maths-determinants_Q112",
+      "difficulty": "Pro Max",
+      "topic": "Adjoint Identities",
+      "subtopic": "Nested Adjoint Determinant",
+      "question": {
+        "en": "[Pro Max] Let C be a 3×3 matrix in system upsilon with det(C) = 4. Compute det(adj(adj(C))).",
+        "hi": "[Pro Max] निकाय upsilon में C एक 3×3 आव्यूह है जिसका det(C) = 4 है। det(adj(adj(C))) की गणना कीजिए।"
+      },
+      "options": [
+        {
+          "en": "16",
+          "hi": "16"
+        },
+        {
+          "en": "64",
+          "hi": "64"
+        },
+        {
+          "en": "4096",
+          "hi": "4096"
+        },
+        {
+          "en": "256",
+          "hi": "256"
+        }
+      ]
+    },
+    {
+      "id": "maths-determinants_Q113",
+      "difficulty": "Easy",
+      "topic": "Determinants",
+      "subtopic": "2×2 Determinant Evaluation",
+      "question": {
+        "en": "In matrix phi, evaluate the 2×2 determinant |[6, 2]; [3, 6]|.",
+        "hi": "आव्यूह phi में 2×2 सारणिक |[6, 2]; [3, 6]| का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "42",
+          "hi": "42"
+        },
+        {
+          "en": "33",
+          "hi": "33"
+        },
+        {
+          "en": "30",
+          "hi": "30"
+        },
+        {
+          "en": "27",
+          "hi": "27"
+        }
+      ]
+    },
+    {
+      "id": "maths-determinants_Q114",
+      "difficulty": "Medium",
+      "topic": "Determinant Scaling",
+      "subtopic": "Scalar Multiple of 3×3 Matrix",
+      "question": {
+        "en": "If A is a 3×3 matrix in problem phi with det(A) = 6, find det(5A).",
+        "hi": "यदि समस्या phi में A एक 3×3 आव्यूह है जिसका det(A) = 6 है, तो det(5A) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "30",
+          "hi": "30"
+        },
+        {
+          "en": "150",
+          "hi": "150"
+        },
+        {
+          "en": "758",
+          "hi": "758"
+        },
+        {
+          "en": "750",
+          "hi": "750"
+        }
+      ]
+    },
+    {
+      "id": "maths-determinants_Q115",
+      "difficulty": "Hard",
+      "topic": "Adjoint & Inverse",
+      "subtopic": "Determinant of Adjoint",
+      "question": {
+        "en": "For invertible 3×3 matrix B in problem phi with det(B) = 7, calculate det(adj(B)).",
+        "hi": "समस्या phi में व्युत्क्रमणीय 3×3 आव्यूह B (det(B) = 7) के लिए det(adj(B)) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "343",
+          "hi": "343"
+        },
+        {
+          "en": "7",
+          "hi": "7"
+        },
+        {
+          "en": "49",
+          "hi": "49"
+        },
+        {
+          "en": "98",
+          "hi": "98"
+        }
+      ]
+    },
+    {
+      "id": "maths-determinants_Q116",
+      "difficulty": "Medium",
+      "topic": "Applications of Determinants",
+      "subtopic": "Area of Triangle",
+      "question": {
+        "en": "Using determinants in coordinate problem phi, find the area of the triangle with vertices (0, 0), (4, 0), and (0, 9).",
+        "hi": "निर्देशांक समस्या phi में सारणिक की सहायता से शीर्षों (0, 0), (4, 0) और (0, 9) वाले त्रिभुज का क्षेत्रफल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "18",
+          "hi": "18"
+        },
+        {
+          "en": "36",
+          "hi": "36"
+        },
+        {
+          "en": "21",
+          "hi": "21"
+        },
+        {
+          "en": "16",
+          "hi": "16"
+        }
+      ]
+    },
+    {
+      "id": "maths-determinants_Q117",
+      "difficulty": "Pro Max",
+      "topic": "Adjoint Identities",
+      "subtopic": "Nested Adjoint Determinant",
+      "question": {
+        "en": "[Pro Max] Let C be a 3×3 matrix in system phi with det(C) = 5. Compute det(adj(adj(C))).",
+        "hi": "[Pro Max] निकाय phi में C एक 3×3 आव्यूह है जिसका det(C) = 5 है। det(adj(adj(C))) की गणना कीजिए।"
+      },
+      "options": [
+        {
+          "en": "25",
+          "hi": "25"
+        },
+        {
+          "en": "125",
+          "hi": "125"
+        },
+        {
+          "en": "15625",
+          "hi": "15625"
+        },
+        {
+          "en": "625",
+          "hi": "625"
+        }
+      ]
+    },
+    {
+      "id": "maths-determinants_Q118",
+      "difficulty": "Easy",
+      "topic": "Determinants",
+      "subtopic": "2×2 Determinant Evaluation",
+      "question": {
+        "en": "In matrix chi, evaluate the 2×2 determinant |[2, 3]; [3, 3]|.",
+        "hi": "आव्यूह chi में 2×2 सारणिक |[2, 3]; [3, 3]| का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "-3",
+          "hi": "-3"
+        },
+        {
+          "en": "15",
+          "hi": "15"
+        },
+        {
+          "en": "0",
+          "hi": "0"
+        },
+        {
+          "en": "-6",
+          "hi": "-6"
+        }
+      ]
+    },
+    {
+      "id": "maths-determinants_Q119",
+      "difficulty": "Medium",
+      "topic": "Determinant Scaling",
+      "subtopic": "Scalar Multiple of 3×3 Matrix",
+      "question": {
+        "en": "If A is a 3×3 matrix in problem chi with det(A) = 2, find det(2A).",
+        "hi": "यदि समस्या chi में A एक 3×3 आव्यूह है जिसका det(A) = 2 है, तो det(2A) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "16",
+          "hi": "16"
+        },
+        {
+          "en": "8",
+          "hi": "8"
+        },
+        {
+          "en": "24",
+          "hi": "24"
+        }
+      ]
+    },
+    {
+      "id": "maths-determinants_Q120",
+      "difficulty": "Hard",
+      "topic": "Adjoint & Inverse",
+      "subtopic": "Determinant of Adjoint",
+      "question": {
+        "en": "For invertible 3×3 matrix B in problem chi with det(B) = 8, calculate det(adj(B)).",
+        "hi": "समस्या chi में व्युत्क्रमणीय 3×3 आव्यूह B (det(B) = 8) के लिए det(adj(B)) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "64",
+          "hi": "64"
+        },
+        {
+          "en": "512",
+          "hi": "512"
+        },
+        {
+          "en": "8",
+          "hi": "8"
+        },
+        {
+          "en": "128",
+          "hi": "128"
+        }
+      ]
+    },
+    {
+      "id": "maths-determinants_Q121",
+      "difficulty": "Medium",
+      "topic": "Applications of Determinants",
+      "subtopic": "Area of Triangle",
+      "question": {
+        "en": "Using determinants in coordinate problem chi, find the area of the triangle with vertices (0, 0), (6, 0), and (0, 9).",
+        "hi": "निर्देशांक समस्या chi में सारणिक की सहायता से शीर्षों (0, 0), (6, 0) और (0, 9) वाले त्रिभुज का क्षेत्रफल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "27",
+          "hi": "27"
+        },
+        {
+          "en": "54",
+          "hi": "54"
+        },
+        {
+          "en": "30",
+          "hi": "30"
+        },
+        {
+          "en": "25",
+          "hi": "25"
+        }
+      ]
+    },
+    {
+      "id": "maths-determinants_Q122",
+      "difficulty": "Pro Max",
+      "topic": "Adjoint Identities",
+      "subtopic": "Nested Adjoint Determinant",
+      "question": {
+        "en": "[Pro Max] Let C be a 3×3 matrix in system chi with det(C) = 2. Compute det(adj(adj(C))).",
+        "hi": "[Pro Max] निकाय chi में C एक 3×3 आव्यूह है जिसका det(C) = 2 है। det(adj(adj(C))) की गणना कीजिए।"
+      },
+      "options": [
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "8",
+          "hi": "8"
+        },
+        {
+          "en": "64",
+          "hi": "64"
+        },
+        {
+          "en": "16",
+          "hi": "16"
+        }
+      ]
+    },
+    {
+      "id": "maths-determinants_Q123",
+      "difficulty": "Easy",
+      "topic": "Determinants",
+      "subtopic": "2×2 Determinant Evaluation",
+      "question": {
+        "en": "In matrix psi, evaluate the 2×2 determinant |[3, 1]; [4, 4]|.",
+        "hi": "आव्यूह psi में 2×2 सारणिक |[3, 1]; [4, 4]| का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "8",
+          "hi": "8"
+        },
+        {
+          "en": "16",
+          "hi": "16"
+        },
+        {
+          "en": "11",
+          "hi": "11"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        }
+      ]
+    },
+    {
+      "id": "maths-determinants_Q124",
+      "difficulty": "Medium",
+      "topic": "Determinant Scaling",
+      "subtopic": "Scalar Multiple of 3×3 Matrix",
+      "question": {
+        "en": "If A is a 3×3 matrix in problem psi with det(A) = 2, find det(3A).",
+        "hi": "यदि समस्या psi में A एक 3×3 आव्यूह है जिसका det(A) = 2 है, तो det(3A) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "54",
+          "hi": "54"
+        },
+        {
+          "en": "18",
+          "hi": "18"
+        },
+        {
+          "en": "62",
+          "hi": "62"
+        }
+      ]
+    },
+    {
+      "id": "maths-determinants_Q125",
+      "difficulty": "Hard",
+      "topic": "Adjoint & Inverse",
+      "subtopic": "Determinant of Adjoint",
+      "question": {
+        "en": "For invertible 3×3 matrix B in problem psi with det(B) = 2, calculate det(adj(B)).",
+        "hi": "समस्या psi में व्युत्क्रमणीय 3×3 आव्यूह B (det(B) = 2) के लिए det(adj(B)) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "8",
+          "hi": "8"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "7",
+          "hi": "7"
+        }
+      ]
+    },
+    {
+      "id": "maths-determinants_Q126",
+      "difficulty": "Medium",
+      "topic": "Applications of Determinants",
+      "subtopic": "Area of Triangle",
+      "question": {
+        "en": "Using determinants in coordinate problem psi, find the area of the triangle with vertices (0, 0), (8, 0), and (0, 9).",
+        "hi": "निर्देशांक समस्या psi में सारणिक की सहायता से शीर्षों (0, 0), (8, 0) और (0, 9) वाले त्रिभुज का क्षेत्रफल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "72",
+          "hi": "72"
+        },
+        {
+          "en": "39",
+          "hi": "39"
+        },
+        {
+          "en": "34",
+          "hi": "34"
+        },
+        {
+          "en": "36",
+          "hi": "36"
+        }
+      ]
+    },
+    {
+      "id": "maths-determinants_Q127",
+      "difficulty": "Pro Max",
+      "topic": "Adjoint Identities",
+      "subtopic": "Nested Adjoint Determinant",
+      "question": {
+        "en": "[Pro Max] Let C be a 3×3 matrix in system psi with det(C) = 3. Compute det(adj(adj(C))).",
+        "hi": "[Pro Max] निकाय psi में C एक 3×3 आव्यूह है जिसका det(C) = 3 है। det(adj(adj(C))) की गणना कीजिए।"
+      },
+      "options": [
+        {
+          "en": "9",
+          "hi": "9"
+        },
+        {
+          "en": "27",
+          "hi": "27"
+        },
+        {
+          "en": "729",
+          "hi": "729"
+        },
+        {
+          "en": "81",
+          "hi": "81"
+        }
+      ]
+    },
+    {
+      "id": "maths-determinants_Q128",
+      "difficulty": "Easy",
+      "topic": "Determinants",
+      "subtopic": "2×2 Determinant Evaluation",
+      "question": {
+        "en": "In matrix omega, evaluate the 2×2 determinant |[4, 2]; [4, 5]|.",
+        "hi": "आव्यूह omega में 2×2 सारणिक |[4, 2]; [4, 5]| का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "28",
+          "hi": "28"
+        },
+        {
+          "en": "15",
+          "hi": "15"
+        },
+        {
+          "en": "12",
+          "hi": "12"
+        },
+        {
+          "en": "9",
+          "hi": "9"
+        }
+      ]
+    },
+    {
+      "id": "maths-determinants_Q129",
+      "difficulty": "Medium",
+      "topic": "Determinant Scaling",
+      "subtopic": "Scalar Multiple of 3×3 Matrix",
+      "question": {
+        "en": "If A is a 3×3 matrix in problem omega with det(A) = 2, find det(4A).",
+        "hi": "यदि समस्या omega में A एक 3×3 आव्यूह है जिसका det(A) = 2 है, तो det(4A) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "8",
+          "hi": "8"
+        },
+        {
+          "en": "32",
+          "hi": "32"
+        },
+        {
+          "en": "128",
+          "hi": "128"
+        },
+        {
+          "en": "136",
+          "hi": "136"
+        }
+      ]
+    },
+    {
+      "id": "maths-determinants_Q130",
+      "difficulty": "Hard",
+      "topic": "Adjoint & Inverse",
+      "subtopic": "Determinant of Adjoint",
+      "question": {
+        "en": "For invertible 3×3 matrix B in problem omega with det(B) = 3, calculate det(adj(B)).",
+        "hi": "समस्या omega में व्युत्क्रमणीय 3×3 आव्यूह B (det(B) = 3) के लिए det(adj(B)) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "27",
+          "hi": "27"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "18",
+          "hi": "18"
+        },
+        {
+          "en": "9",
+          "hi": "9"
+        }
+      ]
+    },
+    {
+      "id": "maths-determinants_Q131",
+      "difficulty": "Medium",
+      "topic": "Applications of Determinants",
+      "subtopic": "Area of Triangle",
+      "question": {
+        "en": "Using determinants in coordinate problem omega, find the area of the triangle with vertices (0, 0), (10, 0), and (0, 9).",
+        "hi": "निर्देशांक समस्या omega में सारणिक की सहायता से शीर्षों (0, 0), (10, 0) और (0, 9) वाले त्रिभुज का क्षेत्रफल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "45",
+          "hi": "45"
+        },
+        {
+          "en": "90",
+          "hi": "90"
+        },
+        {
+          "en": "48",
+          "hi": "48"
+        },
+        {
+          "en": "43",
+          "hi": "43"
+        }
+      ]
+    },
+    {
+      "id": "maths-determinants_Q132",
+      "difficulty": "Pro Max",
+      "topic": "Adjoint Identities",
+      "subtopic": "Nested Adjoint Determinant",
+      "question": {
+        "en": "[Pro Max] Let C be a 3×3 matrix in system omega with det(C) = 4. Compute det(adj(adj(C))).",
+        "hi": "[Pro Max] निकाय omega में C एक 3×3 आव्यूह है जिसका det(C) = 4 है। det(adj(adj(C))) की गणना कीजिए।"
+      },
+      "options": [
+        {
+          "en": "16",
+          "hi": "16"
+        },
+        {
+          "en": "256",
+          "hi": "256"
+        },
+        {
+          "en": "64",
+          "hi": "64"
+        },
+        {
+          "en": "4096",
+          "hi": "4096"
+        }
+      ]
+    },
+    {
+      "id": "maths-determinants_Q133",
+      "difficulty": "Easy",
+      "topic": "Determinants",
+      "subtopic": "2×2 Determinant Evaluation",
+      "question": {
+        "en": "In matrix abelian, evaluate the 2×2 determinant |[5, 3]; [4, 6]|.",
+        "hi": "आव्यूह abelian में 2×2 सारणिक |[5, 3]; [4, 6]| का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "42",
+          "hi": "42"
+        },
+        {
+          "en": "21",
+          "hi": "21"
+        },
+        {
+          "en": "18",
+          "hi": "18"
+        },
+        {
+          "en": "15",
+          "hi": "15"
+        }
+      ]
+    },
+    {
+      "id": "maths-determinants_Q134",
+      "difficulty": "Medium",
+      "topic": "Determinant Scaling",
+      "subtopic": "Scalar Multiple of 3×3 Matrix",
+      "question": {
+        "en": "If A is a 3×3 matrix in problem abelian with det(A) = 2, find det(5A).",
+        "hi": "यदि समस्या abelian में A एक 3×3 आव्यूह है जिसका det(A) = 2 है, तो det(5A) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "250",
+          "hi": "250"
+        },
+        {
+          "en": "10",
+          "hi": "10"
+        },
+        {
+          "en": "50",
+          "hi": "50"
+        },
+        {
+          "en": "258",
+          "hi": "258"
+        }
+      ]
+    },
+    {
+      "id": "maths-determinants_Q135",
+      "difficulty": "Hard",
+      "topic": "Adjoint & Inverse",
+      "subtopic": "Determinant of Adjoint",
+      "question": {
+        "en": "For invertible 3×3 matrix B in problem abelian with det(B) = 4, calculate det(adj(B)).",
+        "hi": "समस्या abelian में व्युत्क्रमणीय 3×3 आव्यूह B (det(B) = 4) के लिए det(adj(B)) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "64",
+          "hi": "64"
+        },
+        {
+          "en": "16",
+          "hi": "16"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "32",
+          "hi": "32"
+        }
+      ]
+    },
+    {
+      "id": "maths-determinants_Q136",
+      "difficulty": "Medium",
+      "topic": "Applications of Determinants",
+      "subtopic": "Area of Triangle",
+      "question": {
+        "en": "Using determinants in coordinate problem abelian, find the area of the triangle with vertices (0, 0), (12, 0), and (0, 9).",
+        "hi": "निर्देशांक समस्या abelian में सारणिक की सहायता से शीर्षों (0, 0), (12, 0) और (0, 9) वाले त्रिभुज का क्षेत्रफल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "54",
+          "hi": "54"
+        },
+        {
+          "en": "108",
+          "hi": "108"
+        },
+        {
+          "en": "57",
+          "hi": "57"
+        },
+        {
+          "en": "52",
+          "hi": "52"
+        }
+      ]
+    },
+    {
+      "id": "maths-determinants_Q137",
+      "difficulty": "Pro Max",
+      "topic": "Adjoint Identities",
+      "subtopic": "Nested Adjoint Determinant",
+      "question": {
+        "en": "[Pro Max] Let C be a 3×3 matrix in system abelian with det(C) = 5. Compute det(adj(adj(C))).",
+        "hi": "[Pro Max] निकाय abelian में C एक 3×3 आव्यूह है जिसका det(C) = 5 है। det(adj(adj(C))) की गणना कीजिए।"
+      },
+      "options": [
+        {
+          "en": "625",
+          "hi": "625"
+        },
+        {
+          "en": "25",
+          "hi": "25"
+        },
+        {
+          "en": "125",
+          "hi": "125"
+        },
+        {
+          "en": "15625",
+          "hi": "15625"
+        }
+      ]
+    },
+    {
+      "id": "maths-determinants_Q138",
+      "difficulty": "Easy",
+      "topic": "Determinants",
+      "subtopic": "2×2 Determinant Evaluation",
+      "question": {
+        "en": "In matrix borel, evaluate the 2×2 determinant |[6, 1]; [1, 3]|.",
+        "hi": "आव्यूह borel में 2×2 सारणिक |[6, 1]; [1, 3]| का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "19",
+          "hi": "19"
+        },
+        {
+          "en": "17",
+          "hi": "17"
+        },
+        {
+          "en": "20",
+          "hi": "20"
+        },
+        {
+          "en": "14",
+          "hi": "14"
+        }
+      ]
+    },
+    {
+      "id": "maths-determinants_Q139",
+      "difficulty": "Medium",
+      "topic": "Determinant Scaling",
+      "subtopic": "Scalar Multiple of 3×3 Matrix",
+      "question": {
+        "en": "If A is a 3×3 matrix in problem borel with det(A) = 3, find det(2A).",
+        "hi": "यदि समस्या borel में A एक 3×3 आव्यूह है जिसका det(A) = 3 है, तो det(2A) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "12",
+          "hi": "12"
+        },
+        {
+          "en": "24",
+          "hi": "24"
+        },
+        {
+          "en": "32",
+          "hi": "32"
+        }
+      ]
+    },
+    {
+      "id": "maths-determinants_Q140",
+      "difficulty": "Hard",
+      "topic": "Adjoint & Inverse",
+      "subtopic": "Determinant of Adjoint",
+      "question": {
+        "en": "For invertible 3×3 matrix B in problem borel with det(B) = 5, calculate det(adj(B)).",
+        "hi": "समस्या borel में व्युत्क्रमणीय 3×3 आव्यूह B (det(B) = 5) के लिए det(adj(B)) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "25",
+          "hi": "25"
+        },
+        {
+          "en": "125",
+          "hi": "125"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "50",
+          "hi": "50"
+        }
+      ]
+    },
+    {
+      "id": "maths-determinants_Q141",
+      "difficulty": "Medium",
+      "topic": "Applications of Determinants",
+      "subtopic": "Area of Triangle",
+      "question": {
+        "en": "Using determinants in coordinate problem borel, find the area of the triangle with vertices (0, 0), (2, 0), and (0, 11).",
+        "hi": "निर्देशांक समस्या borel में सारणिक की सहायता से शीर्षों (0, 0), (2, 0) और (0, 11) वाले त्रिभुज का क्षेत्रफल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "22",
+          "hi": "22"
+        },
+        {
+          "en": "11",
+          "hi": "11"
+        },
+        {
+          "en": "14",
+          "hi": "14"
+        },
+        {
+          "en": "9",
+          "hi": "9"
+        }
+      ]
+    },
+    {
+      "id": "maths-determinants_Q142",
+      "difficulty": "Pro Max",
+      "topic": "Adjoint Identities",
+      "subtopic": "Nested Adjoint Determinant",
+      "question": {
+        "en": "[Pro Max] Let C be a 3×3 matrix in system borel with det(C) = 2. Compute det(adj(adj(C))).",
+        "hi": "[Pro Max] निकाय borel में C एक 3×3 आव्यूह है जिसका det(C) = 2 है। det(adj(adj(C))) की गणना कीजिए।"
+      },
+      "options": [
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "8",
+          "hi": "8"
+        },
+        {
+          "en": "16",
+          "hi": "16"
+        },
+        {
+          "en": "64",
+          "hi": "64"
+        }
+      ]
+    },
+    {
+      "id": "maths-determinants_Q143",
+      "difficulty": "Easy",
+      "topic": "Determinants",
+      "subtopic": "2×2 Determinant Evaluation",
+      "question": {
+        "en": "In matrix cantor, evaluate the 2×2 determinant |[2, 2]; [1, 4]|.",
+        "hi": "आव्यूह cantor में 2×2 सारणिक |[2, 2]; [1, 4]| का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "10",
+          "hi": "10"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "9",
+          "hi": "9"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        }
+      ]
+    },
+    {
+      "id": "maths-determinants_Q144",
+      "difficulty": "Medium",
+      "topic": "Determinant Scaling",
+      "subtopic": "Scalar Multiple of 3×3 Matrix",
+      "question": {
+        "en": "If A is a 3×3 matrix in problem cantor with det(A) = 3, find det(3A).",
+        "hi": "यदि समस्या cantor में A एक 3×3 आव्यूह है जिसका det(A) = 3 है, तो det(3A) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "9",
+          "hi": "9"
+        },
+        {
+          "en": "27",
+          "hi": "27"
+        },
+        {
+          "en": "89",
+          "hi": "89"
+        },
+        {
+          "en": "81",
+          "hi": "81"
+        }
+      ]
+    },
+    {
+      "id": "maths-determinants_Q145",
+      "difficulty": "Hard",
+      "topic": "Adjoint & Inverse",
+      "subtopic": "Determinant of Adjoint",
+      "question": {
+        "en": "For invertible 3×3 matrix B in problem cantor with det(B) = 6, calculate det(adj(B)).",
+        "hi": "समस्या cantor में व्युत्क्रमणीय 3×3 आव्यूह B (det(B) = 6) के लिए det(adj(B)) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "216",
+          "hi": "216"
+        },
+        {
+          "en": "36",
+          "hi": "36"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "72",
+          "hi": "72"
+        }
+      ]
+    },
+    {
+      "id": "maths-determinants_Q146",
+      "difficulty": "Medium",
+      "topic": "Applications of Determinants",
+      "subtopic": "Area of Triangle",
+      "question": {
+        "en": "Using determinants in coordinate problem cantor, find the area of the triangle with vertices (0, 0), (4, 0), and (0, 11).",
+        "hi": "निर्देशांक समस्या cantor में सारणिक की सहायता से शीर्षों (0, 0), (4, 0) और (0, 11) वाले त्रिभुज का क्षेत्रफल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "22",
+          "hi": "22"
+        },
+        {
+          "en": "44",
+          "hi": "44"
+        },
+        {
+          "en": "25",
+          "hi": "25"
+        },
+        {
+          "en": "20",
+          "hi": "20"
+        }
+      ]
+    },
+    {
+      "id": "maths-determinants_Q147",
+      "difficulty": "Pro Max",
+      "topic": "Adjoint Identities",
+      "subtopic": "Nested Adjoint Determinant",
+      "question": {
+        "en": "[Pro Max] Let C be a 3×3 matrix in system cantor with det(C) = 3. Compute det(adj(adj(C))).",
+        "hi": "[Pro Max] निकाय cantor में C एक 3×3 आव्यूह है जिसका det(C) = 3 है। det(adj(adj(C))) की गणना कीजिए।"
+      },
+      "options": [
+        {
+          "en": "81",
+          "hi": "81"
+        },
+        {
+          "en": "9",
+          "hi": "9"
+        },
+        {
+          "en": "27",
+          "hi": "27"
+        },
+        {
+          "en": "729",
+          "hi": "729"
+        }
+      ]
+    },
+    {
+      "id": "maths-determinants_Q148",
+      "difficulty": "Easy",
+      "topic": "Determinants",
+      "subtopic": "2×2 Determinant Evaluation",
+      "question": {
+        "en": "In matrix dirichlet, evaluate the 2×2 determinant |[3, 3]; [1, 5]|.",
+        "hi": "आव्यूह dirichlet में 2×2 सारणिक |[3, 3]; [1, 5]| का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "18",
+          "hi": "18"
+        },
+        {
+          "en": "15",
+          "hi": "15"
+        },
+        {
+          "en": "9",
+          "hi": "9"
+        },
+        {
+          "en": "12",
+          "hi": "12"
+        }
+      ]
+    },
+    {
+      "id": "maths-determinants_Q149",
+      "difficulty": "Medium",
+      "topic": "Determinant Scaling",
+      "subtopic": "Scalar Multiple of 3×3 Matrix",
+      "question": {
+        "en": "If A is a 3×3 matrix in problem dirichlet with det(A) = 3, find det(4A).",
+        "hi": "यदि समस्या dirichlet में A एक 3×3 आव्यूह है जिसका det(A) = 3 है, तो det(4A) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "192",
+          "hi": "192"
+        },
+        {
+          "en": "12",
+          "hi": "12"
+        },
+        {
+          "en": "48",
+          "hi": "48"
+        },
+        {
+          "en": "200",
+          "hi": "200"
+        }
+      ]
+    },
+    {
+      "id": "maths-determinants_Q150",
+      "difficulty": "Hard",
+      "topic": "Adjoint & Inverse",
+      "subtopic": "Determinant of Adjoint",
+      "question": {
+        "en": "For invertible 3×3 matrix B in problem dirichlet with det(B) = 7, calculate det(adj(B)).",
+        "hi": "समस्या dirichlet में व्युत्क्रमणीय 3×3 आव्यूह B (det(B) = 7) के लिए det(adj(B)) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "343",
+          "hi": "343"
+        },
+        {
+          "en": "7",
+          "hi": "7"
+        },
+        {
+          "en": "49",
+          "hi": "49"
+        },
+        {
+          "en": "98",
+          "hi": "98"
+        }
+      ]
+    },
+    {
+      "id": "maths-determinants_Q151",
+      "difficulty": "Very Hard",
+      "question": {
+        "en": "Let f(x) = det([[x + 2, x, x], [x, x + 3, x], [x, x, x + 4]]). Find f'(0).",
+        "hi": "यदि f(x) = det([[x + 2, x, x], [x, x + 3, x], [x, x, x + 4]]) है, तो f'(0) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "9",
+          "hi": "9"
+        },
+        {
+          "en": "26",
+          "hi": "26"
+        },
+        {
+          "en": "24",
+          "hi": "24"
+        },
+        {
+          "en": "28",
+          "hi": "28"
+        }
+      ]
+    },
+    {
+      "id": "maths-determinants_Q152",
+      "difficulty": "Very Hard",
+      "question": {
+        "en": "If A is a 3 × 3 invertible matrix with det(A) = 3, find det(2 · adj(A)).",
+        "hi": "यदि A एक 3 × 3 व्युत्क्रमणीय आव्यूह है जहाँ det(A) = 3, तो det(2 · adj(A)) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "36",
+          "hi": "36"
+        },
+        {
+          "en": "18",
+          "hi": "18"
+        },
+        {
+          "en": "72",
+          "hi": "72"
+        },
+        {
+          "en": "24",
+          "hi": "24"
+        }
+      ]
+    },
+    {
+      "id": "maths-determinants_Q153",
+      "difficulty": "Easy",
+      "topic": "Determinants",
+      "subtopic": "2×2 Determinant Evaluation",
+      "question": {
+        "en": "In matrix ramanujan, evaluate the 2×2 determinant |[2, 2]; [3, 6]|.",
+        "hi": "आव्यूह ramanujan में 2×2 सारणिक |[2, 2]; [3, 6]| का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "18",
+          "hi": "18"
+        },
+        {
+          "en": "9",
+          "hi": "9"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        }
+      ]
+    },
+    {
+      "id": "maths-determinants_Q154",
+      "difficulty": "Easy",
+      "topic": "Determinants",
+      "subtopic": "2×2 Determinant Evaluation",
+      "question": {
+        "en": "In matrix simpson, evaluate the 2×2 determinant |[3, 3]; [3, 3]|.",
+        "hi": "आव्यूह simpson में 2×2 सारणिक |[3, 3]; [3, 3]| का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "18",
+          "hi": "18"
+        },
+        {
+          "en": "0",
+          "hi": "0"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "-3",
+          "hi": "-3"
+        }
+      ]
+    },
+    {
+      "id": "maths-determinants_Q155",
+      "difficulty": "Medium",
+      "topic": "Determinant Scaling",
+      "subtopic": "Scalar Multiple of 3×3 Matrix",
+      "question": {
+        "en": "If A is a 3×3 matrix in problem ramanujan with det(A) = 5, find det(5A).",
+        "hi": "यदि समस्या ramanujan में A एक 3×3 आव्यूह है जिसका det(A) = 5 है, तो det(5A) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "25",
+          "hi": "25"
+        },
+        {
+          "en": "125",
+          "hi": "125"
+        },
+        {
+          "en": "625",
+          "hi": "625"
+        },
+        {
+          "en": "633",
+          "hi": "633"
+        }
+      ]
+    },
+    {
+      "id": "maths-determinants_Q156",
+      "difficulty": "Medium",
+      "topic": "Determinant Scaling",
+      "subtopic": "Scalar Multiple of 3×3 Matrix",
+      "question": {
+        "en": "If A is a 3×3 matrix in problem simpson with det(A) = 6, find det(2A).",
+        "hi": "यदि समस्या simpson में A एक 3×3 आव्यूह है जिसका det(A) = 6 है, तो det(2A) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "12",
+          "hi": "12"
+        },
+        {
+          "en": "24",
+          "hi": "24"
+        },
+        {
+          "en": "56",
+          "hi": "56"
+        },
+        {
+          "en": "48",
+          "hi": "48"
+        }
+      ]
+    },
+    {
+      "id": "maths-determinants_Q157",
+      "difficulty": "Hard",
+      "topic": "Adjoint & Inverse",
+      "subtopic": "Determinant of Adjoint",
+      "question": {
+        "en": "For invertible 3×3 matrix B in problem ramanujan with det(B) = 8, calculate det(adj(B)).",
+        "hi": "समस्या ramanujan में व्युत्क्रमणीय 3×3 आव्यूह B (det(B) = 8) के लिए det(adj(B)) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "512",
+          "hi": "512"
+        },
+        {
+          "en": "64",
+          "hi": "64"
+        },
+        {
+          "en": "8",
+          "hi": "8"
+        },
+        {
+          "en": "128",
+          "hi": "128"
+        }
+      ]
+    },
+    {
+      "id": "maths-determinants_Q158",
+      "difficulty": "Hard",
+      "topic": "Adjoint & Inverse",
+      "subtopic": "Determinant of Adjoint",
+      "question": {
+        "en": "For invertible 3×3 matrix B in problem simpson with det(B) = 2, calculate det(adj(B)).",
+        "hi": "समस्या simpson में व्युत्क्रमणीय 3×3 आव्यूह B (det(B) = 2) के लिए det(adj(B)) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "8",
+          "hi": "8"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "7",
+          "hi": "7"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        }
+      ]
+    },
+    {
+      "id": "maths-determinants_Q159",
+      "difficulty": "Medium",
+      "topic": "Applications of Determinants",
+      "subtopic": "Area of Triangle",
+      "question": {
+        "en": "Using determinants in coordinate problem ramanujan, find the area of the triangle with vertices (0, 0), (4, 0), and (0, 11).",
+        "hi": "निर्देशांक समस्या ramanujan में सारणिक की सहायता से शीर्षों (0, 0), (4, 0) और (0, 11) वाले त्रिभुज का क्षेत्रफल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "44",
+          "hi": "44"
+        },
+        {
+          "en": "22",
+          "hi": "22"
+        },
+        {
+          "en": "25",
+          "hi": "25"
+        },
+        {
+          "en": "20",
+          "hi": "20"
+        }
+      ]
+    },
+    {
+      "id": "maths-determinants_Q160",
+      "difficulty": "Medium",
+      "topic": "Applications of Determinants",
+      "subtopic": "Area of Triangle",
+      "question": {
+        "en": "Using determinants in coordinate problem simpson, find the area of the triangle with vertices (0, 0), (6, 0), and (0, 11).",
+        "hi": "निर्देशांक समस्या simpson में सारणिक की सहायता से शीर्षों (0, 0), (6, 0) और (0, 11) वाले त्रिभुज का क्षेत्रफल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "66",
+          "hi": "66"
+        },
+        {
+          "en": "36",
+          "hi": "36"
+        },
+        {
+          "en": "33",
+          "hi": "33"
+        },
+        {
+          "en": "31",
+          "hi": "31"
+        }
+      ]
+    },
+    {
+      "id": "maths-determinants_Q161",
+      "difficulty": "Pro Max",
+      "topic": "Adjoint Identities",
+      "subtopic": "Nested Adjoint Determinant",
+      "question": {
+        "en": "[Pro Max] Let C be a 3×3 matrix in system ramanujan with det(C) = 5. Compute det(adj(adj(C))).",
+        "hi": "[Pro Max] निकाय ramanujan में C एक 3×3 आव्यूह है जिसका det(C) = 5 है। det(adj(adj(C))) की गणना कीजिए।"
+      },
+      "options": [
+        {
+          "en": "25",
+          "hi": "25"
+        },
+        {
+          "en": "125",
+          "hi": "125"
+        },
+        {
+          "en": "15625",
+          "hi": "15625"
+        },
+        {
+          "en": "625",
+          "hi": "625"
+        }
+      ]
+    },
+    {
+      "id": "maths-determinants_Q162",
+      "difficulty": "Pro Max",
+      "topic": "Adjoint Identities",
+      "subtopic": "Nested Adjoint Determinant",
+      "question": {
+        "en": "[Pro Max] Let C be a 3×3 matrix in system simpson with det(C) = 2. Compute det(adj(adj(C))).",
+        "hi": "[Pro Max] निकाय simpson में C एक 3×3 आव्यूह है जिसका det(C) = 2 है। det(adj(adj(C))) की गणना कीजिए।"
+      },
+      "options": [
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "8",
+          "hi": "8"
+        },
+        {
+          "en": "64",
+          "hi": "64"
+        },
+        {
+          "en": "16",
+          "hi": "16"
+        }
+      ]
+    },
+    {
+      "id": "maths-determinants_Q163",
+      "difficulty": "Medium",
+      "topic": "Applications of Determinants",
+      "subtopic": "Area of Triangle",
+      "question": {
+        "en": "Using determinants in coordinate problem dirichlet, find the area of the triangle with vertices (0, 0), (6, 0), and (0, 11).",
+        "hi": "निर्देशांक समस्या dirichlet में सारणिक की सहायता से शीर्षों (0, 0), (6, 0) और (0, 11) वाले त्रिभुज का क्षेत्रफल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "66",
+          "hi": "66"
+        },
+        {
+          "en": "36",
+          "hi": "36"
+        },
+        {
+          "en": "31",
+          "hi": "31"
+        },
+        {
+          "en": "33",
+          "hi": "33"
+        }
+      ]
+    },
+    {
+      "id": "maths-determinants_Q164",
+      "difficulty": "Pro Max",
+      "topic": "Adjoint Identities",
+      "subtopic": "Nested Adjoint Determinant",
+      "question": {
+        "en": "[Pro Max] Let C be a 3×3 matrix in system dirichlet with det(C) = 4. Compute det(adj(adj(C))).",
+        "hi": "[Pro Max] निकाय dirichlet में C एक 3×3 आव्यूह है जिसका det(C) = 4 है। det(adj(adj(C))) की गणना कीजिए।"
+      },
+      "options": [
+        {
+          "en": "16",
+          "hi": "16"
+        },
+        {
+          "en": "256",
+          "hi": "256"
+        },
+        {
+          "en": "64",
+          "hi": "64"
+        },
+        {
+          "en": "4096",
+          "hi": "4096"
+        }
+      ]
+    },
+    {
+      "id": "maths-determinants_Q165",
+      "difficulty": "Easy",
+      "topic": "Determinants",
+      "subtopic": "2×2 Determinant Evaluation",
+      "question": {
+        "en": "In matrix euler, evaluate the 2×2 determinant |[4, 1]; [2, 6]|.",
+        "hi": "आव्यूह euler में 2×2 सारणिक |[4, 1]; [2, 6]| का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "22",
+          "hi": "22"
+        },
+        {
+          "en": "26",
+          "hi": "26"
+        },
+        {
+          "en": "25",
+          "hi": "25"
+        },
+        {
+          "en": "19",
+          "hi": "19"
+        }
+      ]
+    },
+    {
+      "id": "maths-determinants_Q166",
+      "difficulty": "Medium",
+      "topic": "Determinant Scaling",
+      "subtopic": "Scalar Multiple of 3×3 Matrix",
+      "question": {
+        "en": "If A is a 3×3 matrix in problem euler with det(A) = 3, find det(5A).",
+        "hi": "यदि समस्या euler में A एक 3×3 आव्यूह है जिसका det(A) = 3 है, तो det(5A) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "15",
+          "hi": "15"
+        },
+        {
+          "en": "75",
+          "hi": "75"
+        },
+        {
+          "en": "383",
+          "hi": "383"
+        },
+        {
+          "en": "375",
+          "hi": "375"
+        }
+      ]
+    },
+    {
+      "id": "maths-determinants_Q167",
+      "difficulty": "Hard",
+      "topic": "Adjoint & Inverse",
+      "subtopic": "Determinant of Adjoint",
+      "question": {
+        "en": "For invertible 3×3 matrix B in problem euler with det(B) = 8, calculate det(adj(B)).",
+        "hi": "समस्या euler में व्युत्क्रमणीय 3×3 आव्यूह B (det(B) = 8) के लिए det(adj(B)) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "512",
+          "hi": "512"
+        },
+        {
+          "en": "8",
+          "hi": "8"
+        },
+        {
+          "en": "64",
+          "hi": "64"
+        },
+        {
+          "en": "128",
+          "hi": "128"
+        }
+      ]
+    },
+    {
+      "id": "maths-determinants_Q168",
+      "difficulty": "Medium",
+      "topic": "Applications of Determinants",
+      "subtopic": "Area of Triangle",
+      "question": {
+        "en": "Using determinants in coordinate problem euler, find the area of the triangle with vertices (0, 0), (8, 0), and (0, 11).",
+        "hi": "निर्देशांक समस्या euler में सारणिक की सहायता से शीर्षों (0, 0), (8, 0) और (0, 11) वाले त्रिभुज का क्षेत्रफल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "88",
+          "hi": "88"
+        },
+        {
+          "en": "44",
+          "hi": "44"
+        },
+        {
+          "en": "47",
+          "hi": "47"
+        },
+        {
+          "en": "42",
+          "hi": "42"
+        }
+      ]
+    },
+    {
+      "id": "maths-determinants_Q169",
+      "difficulty": "Pro Max",
+      "topic": "Adjoint Identities",
+      "subtopic": "Nested Adjoint Determinant",
+      "question": {
+        "en": "[Pro Max] Let C be a 3×3 matrix in system euler with det(C) = 5. Compute det(adj(adj(C))).",
+        "hi": "[Pro Max] निकाय euler में C एक 3×3 आव्यूह है जिसका det(C) = 5 है। det(adj(adj(C))) की गणना कीजिए।"
+      },
+      "options": [
+        {
+          "en": "625",
+          "hi": "625"
+        },
+        {
+          "en": "25",
+          "hi": "25"
+        },
+        {
+          "en": "125",
+          "hi": "125"
+        },
+        {
+          "en": "15625",
+          "hi": "15625"
+        }
+      ]
+    },
+    {
+      "id": "maths-determinants_Q170",
+      "difficulty": "Easy",
+      "topic": "Determinants",
+      "subtopic": "2×2 Determinant Evaluation",
+      "question": {
+        "en": "In matrix fermat, evaluate the 2×2 determinant |[5, 2]; [2, 3]|.",
+        "hi": "आव्यूह fermat में 2×2 सारणिक |[5, 2]; [2, 3]| का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "19",
+          "hi": "19"
+        },
+        {
+          "en": "14",
+          "hi": "14"
+        },
+        {
+          "en": "11",
+          "hi": "11"
+        },
+        {
+          "en": "8",
+          "hi": "8"
+        }
+      ]
+    },
+    {
+      "id": "maths-determinants_Q171",
+      "difficulty": "Medium",
+      "topic": "Determinant Scaling",
+      "subtopic": "Scalar Multiple of 3×3 Matrix",
+      "question": {
+        "en": "If A is a 3×3 matrix in problem fermat with det(A) = 4, find det(2A).",
+        "hi": "यदि समस्या fermat में A एक 3×3 आव्यूह है जिसका det(A) = 4 है, तो det(2A) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "8",
+          "hi": "8"
+        },
+        {
+          "en": "16",
+          "hi": "16"
+        },
+        {
+          "en": "40",
+          "hi": "40"
+        },
+        {
+          "en": "32",
+          "hi": "32"
+        }
+      ]
+    },
+    {
+      "id": "maths-determinants_Q172",
+      "difficulty": "Hard",
+      "topic": "Adjoint & Inverse",
+      "subtopic": "Determinant of Adjoint",
+      "question": {
+        "en": "For invertible 3×3 matrix B in problem fermat with det(B) = 2, calculate det(adj(B)).",
+        "hi": "समस्या fermat में व्युत्क्रमणीय 3×3 आव्यूह B (det(B) = 2) के लिए det(adj(B)) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "8",
+          "hi": "8"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "7",
+          "hi": "7"
+        }
+      ]
+    },
+    {
+      "id": "maths-determinants_Q173",
+      "difficulty": "Medium",
+      "topic": "Applications of Determinants",
+      "subtopic": "Area of Triangle",
+      "question": {
+        "en": "Using determinants in coordinate problem fermat, find the area of the triangle with vertices (0, 0), (10, 0), and (0, 11).",
+        "hi": "निर्देशांक समस्या fermat में सारणिक की सहायता से शीर्षों (0, 0), (10, 0) और (0, 11) वाले त्रिभुज का क्षेत्रफल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "110",
+          "hi": "110"
+        },
+        {
+          "en": "58",
+          "hi": "58"
+        },
+        {
+          "en": "53",
+          "hi": "53"
+        },
+        {
+          "en": "55",
+          "hi": "55"
+        }
+      ]
+    },
+    {
+      "id": "maths-determinants_Q174",
+      "difficulty": "Pro Max",
+      "topic": "Adjoint Identities",
+      "subtopic": "Nested Adjoint Determinant",
+      "question": {
+        "en": "[Pro Max] Let C be a 3×3 matrix in system fermat with det(C) = 2. Compute det(adj(adj(C))).",
+        "hi": "[Pro Max] निकाय fermat में C एक 3×3 आव्यूह है जिसका det(C) = 2 है। det(adj(adj(C))) की गणना कीजिए।"
+      },
+      "options": [
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "8",
+          "hi": "8"
+        },
+        {
+          "en": "64",
+          "hi": "64"
+        },
+        {
+          "en": "16",
+          "hi": "16"
+        }
+      ]
+    },
+    {
+      "id": "maths-determinants_Q175",
+      "difficulty": "Easy",
+      "topic": "Determinants",
+      "subtopic": "2×2 Determinant Evaluation",
+      "question": {
+        "en": "In matrix gauss, evaluate the 2×2 determinant |[6, 3]; [2, 4]|.",
+        "hi": "आव्यूह gauss में 2×2 सारणिक |[6, 3]; [2, 4]| का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "30",
+          "hi": "30"
+        },
+        {
+          "en": "21",
+          "hi": "21"
+        },
+        {
+          "en": "15",
+          "hi": "15"
+        },
+        {
+          "en": "18",
+          "hi": "18"
+        }
+      ]
+    },
+    {
+      "id": "maths-determinants_Q176",
+      "difficulty": "Medium",
+      "topic": "Determinant Scaling",
+      "subtopic": "Scalar Multiple of 3×3 Matrix",
+      "question": {
+        "en": "If A is a 3×3 matrix in problem gauss with det(A) = 4, find det(3A).",
+        "hi": "यदि समस्या gauss में A एक 3×3 आव्यूह है जिसका det(A) = 4 है, तो det(3A) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "12",
+          "hi": "12"
+        },
+        {
+          "en": "36",
+          "hi": "36"
+        },
+        {
+          "en": "108",
+          "hi": "108"
+        },
+        {
+          "en": "116",
+          "hi": "116"
+        }
+      ]
+    },
+    {
+      "id": "maths-determinants_Q177",
+      "difficulty": "Hard",
+      "topic": "Adjoint & Inverse",
+      "subtopic": "Determinant of Adjoint",
+      "question": {
+        "en": "For invertible 3×3 matrix B in problem gauss with det(B) = 3, calculate det(adj(B)).",
+        "hi": "समस्या gauss में व्युत्क्रमणीय 3×3 आव्यूह B (det(B) = 3) के लिए det(adj(B)) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "27",
+          "hi": "27"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "18",
+          "hi": "18"
+        },
+        {
+          "en": "9",
+          "hi": "9"
+        }
+      ]
+    },
+    {
+      "id": "maths-determinants_Q178",
+      "difficulty": "Medium",
+      "topic": "Applications of Determinants",
+      "subtopic": "Area of Triangle",
+      "question": {
+        "en": "Using determinants in coordinate problem gauss, find the area of the triangle with vertices (0, 0), (12, 0), and (0, 11).",
+        "hi": "निर्देशांक समस्या gauss में सारणिक की सहायता से शीर्षों (0, 0), (12, 0) और (0, 11) वाले त्रिभुज का क्षेत्रफल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "132",
+          "hi": "132"
+        },
+        {
+          "en": "66",
+          "hi": "66"
+        },
+        {
+          "en": "69",
+          "hi": "69"
+        },
+        {
+          "en": "64",
+          "hi": "64"
+        }
+      ]
+    },
+    {
+      "id": "maths-determinants_Q179",
+      "difficulty": "Pro Max",
+      "topic": "Adjoint Identities",
+      "subtopic": "Nested Adjoint Determinant",
+      "question": {
+        "en": "[Pro Max] Let C be a 3×3 matrix in system gauss with det(C) = 3. Compute det(adj(adj(C))).",
+        "hi": "[Pro Max] निकाय gauss में C एक 3×3 आव्यूह है जिसका det(C) = 3 है। det(adj(adj(C))) की गणना कीजिए।"
+      },
+      "options": [
+        {
+          "en": "9",
+          "hi": "9"
+        },
+        {
+          "en": "27",
+          "hi": "27"
+        },
+        {
+          "en": "81",
+          "hi": "81"
+        },
+        {
+          "en": "729",
+          "hi": "729"
+        }
+      ]
+    },
+    {
+      "id": "maths-determinants_Q180",
+      "difficulty": "Easy",
+      "topic": "Determinants",
+      "subtopic": "2×2 Determinant Evaluation",
+      "question": {
+        "en": "In matrix hilbert, evaluate the 2×2 determinant |[2, 1]; [3, 5]|.",
+        "hi": "आव्यूह hilbert में 2×2 सारणिक |[2, 1]; [3, 5]| का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "7",
+          "hi": "7"
+        },
+        {
+          "en": "13",
+          "hi": "13"
+        },
+        {
+          "en": "10",
+          "hi": "10"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        }
+      ]
+    },
+    {
+      "id": "maths-determinants_Q181",
+      "difficulty": "Medium",
+      "topic": "Determinant Scaling",
+      "subtopic": "Scalar Multiple of 3×3 Matrix",
+      "question": {
+        "en": "If A is a 3×3 matrix in problem hilbert with det(A) = 4, find det(4A).",
+        "hi": "यदि समस्या hilbert में A एक 3×3 आव्यूह है जिसका det(A) = 4 है, तो det(4A) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "16",
+          "hi": "16"
+        },
+        {
+          "en": "64",
+          "hi": "64"
+        },
+        {
+          "en": "264",
+          "hi": "264"
+        },
+        {
+          "en": "256",
+          "hi": "256"
+        }
+      ]
+    },
+    {
+      "id": "maths-determinants_Q182",
+      "difficulty": "Hard",
+      "topic": "Adjoint & Inverse",
+      "subtopic": "Determinant of Adjoint",
+      "question": {
+        "en": "For invertible 3×3 matrix B in problem hilbert with det(B) = 4, calculate det(adj(B)).",
+        "hi": "समस्या hilbert में व्युत्क्रमणीय 3×3 आव्यूह B (det(B) = 4) के लिए det(adj(B)) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "16",
+          "hi": "16"
+        },
+        {
+          "en": "64",
+          "hi": "64"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "32",
+          "hi": "32"
+        }
+      ]
+    },
+    {
+      "id": "maths-determinants_Q183",
+      "difficulty": "Medium",
+      "topic": "Applications of Determinants",
+      "subtopic": "Area of Triangle",
+      "question": {
+        "en": "Using determinants in coordinate problem hilbert, find the area of the triangle with vertices (0, 0), (2, 0), and (0, 3).",
+        "hi": "निर्देशांक समस्या hilbert में सारणिक की सहायता से शीर्षों (0, 0), (2, 0) और (0, 3) वाले त्रिभुज का क्षेत्रफल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        }
+      ]
+    },
+    {
+      "id": "maths-determinants_Q184",
+      "difficulty": "Pro Max",
+      "topic": "Adjoint Identities",
+      "subtopic": "Nested Adjoint Determinant",
+      "question": {
+        "en": "[Pro Max] Let C be a 3×3 matrix in system hilbert with det(C) = 4. Compute det(adj(adj(C))).",
+        "hi": "[Pro Max] निकाय hilbert में C एक 3×3 आव्यूह है जिसका det(C) = 4 है। det(adj(adj(C))) की गणना कीजिए।"
+      },
+      "options": [
+        {
+          "en": "16",
+          "hi": "16"
+        },
+        {
+          "en": "64",
+          "hi": "64"
+        },
+        {
+          "en": "256",
+          "hi": "256"
+        },
+        {
+          "en": "4096",
+          "hi": "4096"
+        }
+      ]
+    },
+    {
+      "id": "maths-determinants_Q185",
+      "difficulty": "Easy",
+      "topic": "Determinants",
+      "subtopic": "2×2 Determinant Evaluation",
+      "question": {
+        "en": "In matrix jacobi, evaluate the 2×2 determinant |[3, 2]; [3, 6]|.",
+        "hi": "आव्यूह jacobi में 2×2 सारणिक |[3, 2]; [3, 6]| का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "12",
+          "hi": "12"
+        },
+        {
+          "en": "24",
+          "hi": "24"
+        },
+        {
+          "en": "15",
+          "hi": "15"
+        },
+        {
+          "en": "9",
+          "hi": "9"
+        }
+      ]
+    },
+    {
+      "id": "maths-determinants_Q186",
+      "difficulty": "Medium",
+      "topic": "Determinant Scaling",
+      "subtopic": "Scalar Multiple of 3×3 Matrix",
+      "question": {
+        "en": "If A is a 3×3 matrix in problem jacobi with det(A) = 4, find det(5A).",
+        "hi": "यदि समस्या jacobi में A एक 3×3 आव्यूह है जिसका det(A) = 4 है, तो det(5A) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "20",
+          "hi": "20"
+        },
+        {
+          "en": "500",
+          "hi": "500"
+        },
+        {
+          "en": "100",
+          "hi": "100"
+        },
+        {
+          "en": "508",
+          "hi": "508"
+        }
+      ]
+    },
+    {
+      "id": "maths-determinants_Q187",
+      "difficulty": "Hard",
+      "topic": "Adjoint & Inverse",
+      "subtopic": "Determinant of Adjoint",
+      "question": {
+        "en": "For invertible 3×3 matrix B in problem jacobi with det(B) = 5, calculate det(adj(B)).",
+        "hi": "समस्या jacobi में व्युत्क्रमणीय 3×3 आव्यूह B (det(B) = 5) के लिए det(adj(B)) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "125",
+          "hi": "125"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "50",
+          "hi": "50"
+        },
+        {
+          "en": "25",
+          "hi": "25"
+        }
+      ]
+    },
+    {
+      "id": "maths-determinants_Q188",
+      "difficulty": "Medium",
+      "topic": "Applications of Determinants",
+      "subtopic": "Area of Triangle",
+      "question": {
+        "en": "Using determinants in coordinate problem jacobi, find the area of the triangle with vertices (0, 0), (4, 0), and (0, 3).",
+        "hi": "निर्देशांक समस्या jacobi में सारणिक की सहायता से शीर्षों (0, 0), (4, 0) और (0, 3) वाले त्रिभुज का क्षेत्रफल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "12",
+          "hi": "12"
+        },
+        {
+          "en": "9",
+          "hi": "9"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        }
+      ]
+    },
+    {
+      "id": "maths-determinants_Q189",
+      "difficulty": "Pro Max",
+      "topic": "Adjoint Identities",
+      "subtopic": "Nested Adjoint Determinant",
+      "question": {
+        "en": "[Pro Max] Let C be a 3×3 matrix in system jacobi with det(C) = 5. Compute det(adj(adj(C))).",
+        "hi": "[Pro Max] निकाय jacobi में C एक 3×3 आव्यूह है जिसका det(C) = 5 है। det(adj(adj(C))) की गणना कीजिए।"
+      },
+      "options": [
+        {
+          "en": "25",
+          "hi": "25"
+        },
+        {
+          "en": "125",
+          "hi": "125"
+        },
+        {
+          "en": "625",
+          "hi": "625"
+        },
+        {
+          "en": "15625",
+          "hi": "15625"
+        }
+      ]
+    },
+    {
+      "id": "maths-determinants_Q190",
+      "difficulty": "Easy",
+      "topic": "Determinants",
+      "subtopic": "2×2 Determinant Evaluation",
+      "question": {
+        "en": "In matrix klein, evaluate the 2×2 determinant |[4, 3]; [3, 3]|.",
+        "hi": "आव्यूह klein में 2×2 सारणिक |[4, 3]; [3, 3]| का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "21",
+          "hi": "21"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "0",
+          "hi": "0"
+        }
+      ]
+    },
+    {
+      "id": "maths-determinants_Q191",
+      "difficulty": "Medium",
+      "topic": "Determinant Scaling",
+      "subtopic": "Scalar Multiple of 3×3 Matrix",
+      "question": {
+        "en": "If A is a 3×3 matrix in problem klein with det(A) = 5, find det(2A).",
+        "hi": "यदि समस्या klein में A एक 3×3 आव्यूह है जिसका det(A) = 5 है, तो det(2A) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "40",
+          "hi": "40"
+        },
+        {
+          "en": "10",
+          "hi": "10"
+        },
+        {
+          "en": "20",
+          "hi": "20"
+        },
+        {
+          "en": "48",
+          "hi": "48"
+        }
+      ]
+    },
+    {
+      "id": "maths-determinants_Q192",
+      "difficulty": "Hard",
+      "topic": "Adjoint & Inverse",
+      "subtopic": "Determinant of Adjoint",
+      "question": {
+        "en": "For invertible 3×3 matrix B in problem klein with det(B) = 6, calculate det(adj(B)).",
+        "hi": "समस्या klein में व्युत्क्रमणीय 3×3 आव्यूह B (det(B) = 6) के लिए det(adj(B)) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "216",
+          "hi": "216"
+        },
+        {
+          "en": "36",
+          "hi": "36"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "72",
+          "hi": "72"
+        }
+      ]
+    },
+    {
+      "id": "maths-determinants_Q193",
+      "difficulty": "Medium",
+      "topic": "Applications of Determinants",
+      "subtopic": "Area of Triangle",
+      "question": {
+        "en": "Using determinants in coordinate problem klein, find the area of the triangle with vertices (0, 0), (6, 0), and (0, 3).",
+        "hi": "निर्देशांक समस्या klein में सारणिक की सहायता से शीर्षों (0, 0), (6, 0) और (0, 3) वाले त्रिभुज का क्षेत्रफल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "18",
+          "hi": "18"
+        },
+        {
+          "en": "12",
+          "hi": "12"
+        },
+        {
+          "en": "9",
+          "hi": "9"
+        },
+        {
+          "en": "7",
+          "hi": "7"
+        }
+      ]
+    },
+    {
+      "id": "maths-determinants_Q194",
+      "difficulty": "Pro Max",
+      "topic": "Adjoint Identities",
+      "subtopic": "Nested Adjoint Determinant",
+      "question": {
+        "en": "[Pro Max] Let C be a 3×3 matrix in system klein with det(C) = 2. Compute det(adj(adj(C))).",
+        "hi": "[Pro Max] निकाय klein में C एक 3×3 आव्यूह है जिसका det(C) = 2 है। det(adj(adj(C))) की गणना कीजिए।"
+      },
+      "options": [
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "8",
+          "hi": "8"
+        },
+        {
+          "en": "64",
+          "hi": "64"
+        },
+        {
+          "en": "16",
+          "hi": "16"
+        }
+      ]
+    },
+    {
+      "id": "maths-determinants_Q195",
+      "difficulty": "Easy",
+      "topic": "Determinants",
+      "subtopic": "2×2 Determinant Evaluation",
+      "question": {
+        "en": "In matrix lagrange, evaluate the 2×2 determinant |[5, 1]; [4, 4]|.",
+        "hi": "आव्यूह lagrange में 2×2 सारणिक |[5, 1]; [4, 4]| का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "16",
+          "hi": "16"
+        },
+        {
+          "en": "24",
+          "hi": "24"
+        },
+        {
+          "en": "19",
+          "hi": "19"
+        },
+        {
+          "en": "13",
+          "hi": "13"
+        }
+      ]
+    },
+    {
+      "id": "maths-determinants_Q196",
+      "difficulty": "Medium",
+      "topic": "Determinant Scaling",
+      "subtopic": "Scalar Multiple of 3×3 Matrix",
+      "question": {
+        "en": "If A is a 3×3 matrix in problem lagrange with det(A) = 5, find det(3A).",
+        "hi": "यदि समस्या lagrange में A एक 3×3 आव्यूह है जिसका det(A) = 5 है, तो det(3A) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "135",
+          "hi": "135"
+        },
+        {
+          "en": "15",
+          "hi": "15"
+        },
+        {
+          "en": "45",
+          "hi": "45"
+        },
+        {
+          "en": "143",
+          "hi": "143"
+        }
+      ]
+    },
+    {
+      "id": "maths-determinants_Q197",
+      "difficulty": "Hard",
+      "topic": "Adjoint & Inverse",
+      "subtopic": "Determinant of Adjoint",
+      "question": {
+        "en": "For invertible 3×3 matrix B in problem lagrange with det(B) = 7, calculate det(adj(B)).",
+        "hi": "समस्या lagrange में व्युत्क्रमणीय 3×3 आव्यूह B (det(B) = 7) के लिए det(adj(B)) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "343",
+          "hi": "343"
+        },
+        {
+          "en": "7",
+          "hi": "7"
+        },
+        {
+          "en": "49",
+          "hi": "49"
+        },
+        {
+          "en": "98",
+          "hi": "98"
+        }
+      ]
+    },
+    {
+      "id": "maths-determinants_Q198",
+      "difficulty": "Medium",
+      "topic": "Applications of Determinants",
+      "subtopic": "Area of Triangle",
+      "question": {
+        "en": "Using determinants in coordinate problem lagrange, find the area of the triangle with vertices (0, 0), (8, 0), and (0, 3).",
+        "hi": "निर्देशांक समस्या lagrange में सारणिक की सहायता से शीर्षों (0, 0), (8, 0) और (0, 3) वाले त्रिभुज का क्षेत्रफल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "24",
+          "hi": "24"
+        },
+        {
+          "en": "12",
+          "hi": "12"
+        },
+        {
+          "en": "15",
+          "hi": "15"
+        },
+        {
+          "en": "10",
+          "hi": "10"
+        }
+      ]
+    },
+    {
+      "id": "maths-determinants_Q199",
+      "difficulty": "Pro Max",
+      "topic": "Adjoint Identities",
+      "subtopic": "Nested Adjoint Determinant",
+      "question": {
+        "en": "[Pro Max] Let C be a 3×3 matrix in system lagrange with det(C) = 3. Compute det(adj(adj(C))).",
+        "hi": "[Pro Max] निकाय lagrange में C एक 3×3 आव्यूह है जिसका det(C) = 3 है। det(adj(adj(C))) की गणना कीजिए।"
+      },
+      "options": [
+        {
+          "en": "9",
+          "hi": "9"
+        },
+        {
+          "en": "27",
+          "hi": "27"
+        },
+        {
+          "en": "81",
+          "hi": "81"
+        },
+        {
+          "en": "729",
+          "hi": "729"
+        }
+      ]
+    },
+    {
+      "id": "maths-determinants_Q200",
+      "difficulty": "Easy",
+      "topic": "Determinants",
+      "subtopic": "2×2 Determinant Evaluation",
+      "question": {
+        "en": "In matrix maclaurin, evaluate the 2×2 determinant |[6, 2]; [4, 5]|.",
+        "hi": "आव्यूह maclaurin में 2×2 सारणिक |[6, 2]; [4, 5]| का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "38",
+          "hi": "38"
+        },
+        {
+          "en": "25",
+          "hi": "25"
+        },
+        {
+          "en": "22",
+          "hi": "22"
+        },
+        {
+          "en": "19",
+          "hi": "19"
+        }
+      ]
+    },
+    {
+      "id": "maths-determinants_Q201",
+      "difficulty": "Medium",
+      "topic": "Determinant Scaling",
+      "subtopic": "Scalar Multiple of 3×3 Matrix",
+      "question": {
+        "en": "If A is a 3×3 matrix in problem maclaurin with det(A) = 5, find det(4A).",
+        "hi": "यदि समस्या maclaurin में A एक 3×3 आव्यूह है जिसका det(A) = 5 है, तो det(4A) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "20",
+          "hi": "20"
+        },
+        {
+          "en": "320",
+          "hi": "320"
+        },
+        {
+          "en": "80",
+          "hi": "80"
+        },
+        {
+          "en": "328",
+          "hi": "328"
+        }
+      ]
+    },
+    {
+      "id": "maths-determinants_Q202",
+      "difficulty": "Hard",
+      "topic": "Adjoint & Inverse",
+      "subtopic": "Determinant of Adjoint",
+      "question": {
+        "en": "For invertible 3×3 matrix B in problem maclaurin with det(B) = 8, calculate det(adj(B)).",
+        "hi": "समस्या maclaurin में व्युत्क्रमणीय 3×3 आव्यूह B (det(B) = 8) के लिए det(adj(B)) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "512",
+          "hi": "512"
+        },
+        {
+          "en": "64",
+          "hi": "64"
+        },
+        {
+          "en": "8",
+          "hi": "8"
+        },
+        {
+          "en": "128",
+          "hi": "128"
+        }
+      ]
+    },
+    {
+      "id": "maths-determinants_Q203",
+      "difficulty": "Medium",
+      "topic": "Applications of Determinants",
+      "subtopic": "Area of Triangle",
+      "question": {
+        "en": "Using determinants in coordinate problem maclaurin, find the area of the triangle with vertices (0, 0), (10, 0), and (0, 3).",
+        "hi": "निर्देशांक समस्या maclaurin में सारणिक की सहायता से शीर्षों (0, 0), (10, 0) और (0, 3) वाले त्रिभुज का क्षेत्रफल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "30",
+          "hi": "30"
+        },
+        {
+          "en": "18",
+          "hi": "18"
+        },
+        {
+          "en": "15",
+          "hi": "15"
+        },
+        {
+          "en": "13",
+          "hi": "13"
+        }
+      ]
+    },
+    {
+      "id": "maths-determinants_Q204",
+      "difficulty": "Pro Max",
+      "topic": "Adjoint Identities",
+      "subtopic": "Nested Adjoint Determinant",
+      "question": {
+        "en": "[Pro Max] Let C be a 3×3 matrix in system maclaurin with det(C) = 4. Compute det(adj(adj(C))).",
+        "hi": "[Pro Max] निकाय maclaurin में C एक 3×3 आव्यूह है जिसका det(C) = 4 है। det(adj(adj(C))) की गणना कीजिए।"
+      },
+      "options": [
+        {
+          "en": "256",
+          "hi": "256"
+        },
+        {
+          "en": "16",
+          "hi": "16"
+        },
+        {
+          "en": "64",
+          "hi": "64"
+        },
+        {
+          "en": "4096",
+          "hi": "4096"
+        }
+      ]
+    },
+    {
+      "id": "maths-determinants_Q205",
+      "difficulty": "Easy",
+      "topic": "Determinants",
+      "subtopic": "2×2 Determinant Evaluation",
+      "question": {
+        "en": "In matrix newton, evaluate the 2×2 determinant |[2, 3]; [4, 6]|.",
+        "hi": "आव्यूह newton में 2×2 सारणिक |[2, 3]; [4, 6]| का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "24",
+          "hi": "24"
+        },
+        {
+          "en": "0",
+          "hi": "0"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "-3",
+          "hi": "-3"
+        }
+      ]
+    },
+    {
+      "id": "maths-determinants_Q206",
+      "difficulty": "Medium",
+      "topic": "Determinant Scaling",
+      "subtopic": "Scalar Multiple of 3×3 Matrix",
+      "question": {
+        "en": "If A is a 3×3 matrix in problem newton with det(A) = 5, find det(5A).",
+        "hi": "यदि समस्या newton में A एक 3×3 आव्यूह है जिसका det(A) = 5 है, तो det(5A) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "25",
+          "hi": "25"
+        },
+        {
+          "en": "125",
+          "hi": "125"
+        },
+        {
+          "en": "633",
+          "hi": "633"
+        },
+        {
+          "en": "625",
+          "hi": "625"
+        }
+      ]
+    },
+    {
+      "id": "maths-determinants_Q207",
+      "difficulty": "Hard",
+      "topic": "Adjoint & Inverse",
+      "subtopic": "Determinant of Adjoint",
+      "question": {
+        "en": "For invertible 3×3 matrix B in problem newton with det(B) = 2, calculate det(adj(B)).",
+        "hi": "समस्या newton में व्युत्क्रमणीय 3×3 आव्यूह B (det(B) = 2) के लिए det(adj(B)) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "8",
+          "hi": "8"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "7",
+          "hi": "7"
+        }
+      ]
+    },
+    {
+      "id": "maths-determinants_Q208",
+      "difficulty": "Medium",
+      "topic": "Applications of Determinants",
+      "subtopic": "Area of Triangle",
+      "question": {
+        "en": "Using determinants in coordinate problem newton, find the area of the triangle with vertices (0, 0), (12, 0), and (0, 3).",
+        "hi": "निर्देशांक समस्या newton में सारणिक की सहायता से शीर्षों (0, 0), (12, 0) और (0, 3) वाले त्रिभुज का क्षेत्रफल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "36",
+          "hi": "36"
+        },
+        {
+          "en": "21",
+          "hi": "21"
+        },
+        {
+          "en": "18",
+          "hi": "18"
+        },
+        {
+          "en": "16",
+          "hi": "16"
+        }
+      ]
+    },
+    {
+      "id": "maths-determinants_Q209",
+      "difficulty": "Pro Max",
+      "topic": "Adjoint Identities",
+      "subtopic": "Nested Adjoint Determinant",
+      "question": {
+        "en": "[Pro Max] Let C be a 3×3 matrix in system newton with det(C) = 5. Compute det(adj(adj(C))).",
+        "hi": "[Pro Max] निकाय newton में C एक 3×3 आव्यूह है जिसका det(C) = 5 है। det(adj(adj(C))) की गणना कीजिए।"
+      },
+      "options": [
+        {
+          "en": "25",
+          "hi": "25"
+        },
+        {
+          "en": "125",
+          "hi": "125"
+        },
+        {
+          "en": "15625",
+          "hi": "15625"
+        },
+        {
+          "en": "625",
+          "hi": "625"
+        }
+      ]
+    },
+    {
+      "id": "maths-determinants_Q210",
+      "difficulty": "Easy",
+      "topic": "Determinants",
+      "subtopic": "2×2 Determinant Evaluation",
+      "question": {
+        "en": "In matrix pascal, evaluate the 2×2 determinant |[3, 1]; [1, 3]|.",
+        "hi": "आव्यूह pascal में 2×2 सारणिक |[3, 1]; [1, 3]| का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "8",
+          "hi": "8"
+        },
+        {
+          "en": "10",
+          "hi": "10"
+        },
+        {
+          "en": "11",
+          "hi": "11"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        }
+      ]
+    },
+    {
+      "id": "maths-determinants_Q211",
+      "difficulty": "Medium",
+      "topic": "Determinant Scaling",
+      "subtopic": "Scalar Multiple of 3×3 Matrix",
+      "question": {
+        "en": "If A is a 3×3 matrix in problem pascal with det(A) = 6, find det(2A).",
+        "hi": "यदि समस्या pascal में A एक 3×3 आव्यूह है जिसका det(A) = 6 है, तो det(2A) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "12",
+          "hi": "12"
+        },
+        {
+          "en": "24",
+          "hi": "24"
+        },
+        {
+          "en": "56",
+          "hi": "56"
+        },
+        {
+          "en": "48",
+          "hi": "48"
+        }
+      ]
+    },
+    {
+      "id": "maths-determinants_Q212",
+      "difficulty": "Hard",
+      "topic": "Adjoint & Inverse",
+      "subtopic": "Determinant of Adjoint",
+      "question": {
+        "en": "For invertible 3×3 matrix B in problem pascal with det(B) = 3, calculate det(adj(B)).",
+        "hi": "समस्या pascal में व्युत्क्रमणीय 3×3 आव्यूह B (det(B) = 3) के लिए det(adj(B)) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "27",
+          "hi": "27"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "18",
+          "hi": "18"
+        },
+        {
+          "en": "9",
+          "hi": "9"
+        }
+      ]
+    },
+    {
+      "id": "maths-determinants_Q213",
+      "difficulty": "Medium",
+      "topic": "Applications of Determinants",
+      "subtopic": "Area of Triangle",
+      "question": {
+        "en": "Using determinants in coordinate problem pascal, find the area of the triangle with vertices (0, 0), (2, 0), and (0, 5).",
+        "hi": "निर्देशांक समस्या pascal में सारणिक की सहायता से शीर्षों (0, 0), (2, 0) और (0, 5) वाले त्रिभुज का क्षेत्रफल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "10",
+          "hi": "10"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "8",
+          "hi": "8"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        }
+      ]
+    },
+    {
+      "id": "maths-determinants_Q214",
+      "difficulty": "Pro Max",
+      "topic": "Adjoint Identities",
+      "subtopic": "Nested Adjoint Determinant",
+      "question": {
+        "en": "[Pro Max] Let C be a 3×3 matrix in system pascal with det(C) = 2. Compute det(adj(adj(C))).",
+        "hi": "[Pro Max] निकाय pascal में C एक 3×3 आव्यूह है जिसका det(C) = 2 है। det(adj(adj(C))) की गणना कीजिए।"
+      },
+      "options": [
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "8",
+          "hi": "8"
+        },
+        {
+          "en": "16",
+          "hi": "16"
+        },
+        {
+          "en": "64",
+          "hi": "64"
+        }
+      ]
+    },
+    {
+      "id": "maths-determinants_Q215",
+      "difficulty": "Easy",
+      "topic": "Determinants",
+      "subtopic": "2×2 Determinant Evaluation",
+      "question": {
+        "en": "In matrix riemann, evaluate the 2×2 determinant |[4, 2]; [1, 4]|.",
+        "hi": "आव्यूह riemann में 2×2 सारणिक |[4, 2]; [1, 4]| का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "14",
+          "hi": "14"
+        },
+        {
+          "en": "18",
+          "hi": "18"
+        },
+        {
+          "en": "17",
+          "hi": "17"
+        },
+        {
+          "en": "11",
+          "hi": "11"
+        }
+      ]
+    },
+    {
+      "id": "maths-determinants_Q216",
+      "difficulty": "Medium",
+      "topic": "Determinant Scaling",
+      "subtopic": "Scalar Multiple of 3×3 Matrix",
+      "question": {
+        "en": "If A is a 3×3 matrix in problem riemann with det(A) = 6, find det(3A).",
+        "hi": "यदि समस्या riemann में A एक 3×3 आव्यूह है जिसका det(A) = 6 है, तो det(3A) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "18",
+          "hi": "18"
+        },
+        {
+          "en": "54",
+          "hi": "54"
+        },
+        {
+          "en": "170",
+          "hi": "170"
+        },
+        {
+          "en": "162",
+          "hi": "162"
+        }
+      ]
+    },
+    {
+      "id": "maths-determinants_Q217",
+      "difficulty": "Hard",
+      "topic": "Adjoint & Inverse",
+      "subtopic": "Determinant of Adjoint",
+      "question": {
+        "en": "For invertible 3×3 matrix B in problem riemann with det(B) = 4, calculate det(adj(B)).",
+        "hi": "समस्या riemann में व्युत्क्रमणीय 3×3 आव्यूह B (det(B) = 4) के लिए det(adj(B)) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "64",
+          "hi": "64"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "16",
+          "hi": "16"
+        },
+        {
+          "en": "32",
+          "hi": "32"
+        }
+      ]
+    },
+    {
+      "id": "maths-determinants_Q218",
+      "difficulty": "Medium",
+      "topic": "Applications of Determinants",
+      "subtopic": "Area of Triangle",
+      "question": {
+        "en": "Using determinants in coordinate problem riemann, find the area of the triangle with vertices (0, 0), (4, 0), and (0, 5).",
+        "hi": "निर्देशांक समस्या riemann में सारणिक की सहायता से शीर्षों (0, 0), (4, 0) और (0, 5) वाले त्रिभुज का क्षेत्रफल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "20",
+          "hi": "20"
+        },
+        {
+          "en": "13",
+          "hi": "13"
+        },
+        {
+          "en": "8",
+          "hi": "8"
+        },
+        {
+          "en": "10",
+          "hi": "10"
+        }
+      ]
+    },
+    {
+      "id": "maths-determinants_Q219",
+      "difficulty": "Pro Max",
+      "topic": "Adjoint Identities",
+      "subtopic": "Nested Adjoint Determinant",
+      "question": {
+        "en": "[Pro Max] Let C be a 3×3 matrix in system riemann with det(C) = 3. Compute det(adj(adj(C))).",
+        "hi": "[Pro Max] निकाय riemann में C एक 3×3 आव्यूह है जिसका det(C) = 3 है। det(adj(adj(C))) की गणना कीजिए।"
+      },
+      "options": [
+        {
+          "en": "9",
+          "hi": "9"
+        },
+        {
+          "en": "27",
+          "hi": "27"
+        },
+        {
+          "en": "729",
+          "hi": "729"
+        },
+        {
+          "en": "81",
+          "hi": "81"
+        }
+      ]
+    },
+    {
+      "id": "maths-determinants_Q220",
+      "difficulty": "Easy",
+      "topic": "Determinants",
+      "subtopic": "2×2 Determinant Evaluation",
+      "question": {
+        "en": "In matrix stirling, evaluate the 2×2 determinant |[5, 3]; [1, 5]|.",
+        "hi": "आव्यूह stirling में 2×2 सारणिक |[5, 3]; [1, 5]| का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "28",
+          "hi": "28"
+        },
+        {
+          "en": "25",
+          "hi": "25"
+        },
+        {
+          "en": "19",
+          "hi": "19"
+        },
+        {
+          "en": "22",
+          "hi": "22"
+        }
+      ]
+    },
+    {
+      "id": "maths-determinants_Q221",
+      "difficulty": "Medium",
+      "topic": "Determinant Scaling",
+      "subtopic": "Scalar Multiple of 3×3 Matrix",
+      "question": {
+        "en": "If A is a 3×3 matrix in problem stirling with det(A) = 6, find det(4A).",
+        "hi": "यदि समस्या stirling में A एक 3×3 आव्यूह है जिसका det(A) = 6 है, तो det(4A) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "24",
+          "hi": "24"
+        },
+        {
+          "en": "96",
+          "hi": "96"
+        },
+        {
+          "en": "392",
+          "hi": "392"
+        },
+        {
+          "en": "384",
+          "hi": "384"
+        }
+      ]
+    },
+    {
+      "id": "maths-determinants_Q222",
+      "difficulty": "Hard",
+      "topic": "Adjoint & Inverse",
+      "subtopic": "Determinant of Adjoint",
+      "question": {
+        "en": "For invertible 3×3 matrix B in problem stirling with det(B) = 5, calculate det(adj(B)).",
+        "hi": "समस्या stirling में व्युत्क्रमणीय 3×3 आव्यूह B (det(B) = 5) के लिए det(adj(B)) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "125",
+          "hi": "125"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "50",
+          "hi": "50"
+        },
+        {
+          "en": "25",
+          "hi": "25"
+        }
+      ]
+    },
+    {
+      "id": "maths-determinants_Q223",
+      "difficulty": "Medium",
+      "topic": "Applications of Determinants",
+      "subtopic": "Area of Triangle",
+      "question": {
+        "en": "Using determinants in coordinate problem stirling, find the area of the triangle with vertices (0, 0), (6, 0), and (0, 5).",
+        "hi": "निर्देशांक समस्या stirling में सारणिक की सहायता से शीर्षों (0, 0), (6, 0) और (0, 5) वाले त्रिभुज का क्षेत्रफल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "15",
+          "hi": "15"
+        },
+        {
+          "en": "30",
+          "hi": "30"
+        },
+        {
+          "en": "18",
+          "hi": "18"
+        },
+        {
+          "en": "13",
+          "hi": "13"
+        }
+      ]
+    },
+    {
+      "id": "maths-determinants_Q224",
+      "difficulty": "Pro Max",
+      "topic": "Adjoint Identities",
+      "subtopic": "Nested Adjoint Determinant",
+      "question": {
+        "en": "[Pro Max] Let C be a 3×3 matrix in system stirling with det(C) = 4. Compute det(adj(adj(C))).",
+        "hi": "[Pro Max] निकाय stirling में C एक 3×3 आव्यूह है जिसका det(C) = 4 है। det(adj(adj(C))) की गणना कीजिए।"
+      },
+      "options": [
+        {
+          "en": "16",
+          "hi": "16"
+        },
+        {
+          "en": "256",
+          "hi": "256"
+        },
+        {
+          "en": "64",
+          "hi": "64"
+        },
+        {
+          "en": "4096",
+          "hi": "4096"
+        }
+      ]
+    },
+    {
+      "id": "maths-determinants_Q225",
+      "difficulty": "Easy",
+      "topic": "Determinants",
+      "subtopic": "2×2 Determinant Evaluation",
+      "question": {
+        "en": "In matrix taylor, evaluate the 2×2 determinant |[6, 1]; [2, 6]|.",
+        "hi": "आव्यूह taylor में 2×2 सारणिक |[6, 1]; [2, 6]| का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "34",
+          "hi": "34"
+        },
+        {
+          "en": "38",
+          "hi": "38"
+        },
+        {
+          "en": "37",
+          "hi": "37"
+        },
+        {
+          "en": "31",
+          "hi": "31"
+        }
+      ]
+    },
+    {
+      "id": "maths-determinants_Q226",
+      "difficulty": "Extreme",
+      "question": {
+        "en": "Olympiad-level (Structured determinants): Evaluate the 4 × 4 determinant where every diagonal entry is 5 and every off-diagonal entry is 2.",
+        "hi": "ओलंपियाड स्तर: उस 4 × 4 सारणिक का मान ज्ञात कीजिए जिसका प्रत्येक विकर्ण अवयव 5 और प्रत्येक गैर-विकर्ण अवयव 2 है।"
+      },
+      "options": [
+        {
+          "en": "324",
+          "hi": "324"
+        },
+        {
+          "en": "2401",
+          "hi": "2401"
+        },
+        {
+          "en": "81",
+          "hi": "81"
+        },
+        {
+          "en": "297",
+          "hi": "297"
+        }
+      ]
+    },
+    {
+      "id": "maths-determinants_Q227",
+      "difficulty": "Extreme",
+      "question": {
+        "en": "Olympiad-level: Let A be a 5 × 5 real skew-symmetric matrix (Aᵀ = −A). What is the determinant of A?",
+        "hi": "ओलंपियाड स्तर: यदि A एक 5 × 5 वास्तविक विषम-सममित आव्यूह (Aᵀ = −A) है, तो det(A) का मान क्या होगा?"
+      },
+      "options": [
+        {
+          "en": "1",
+          "hi": "1"
+        },
+        {
+          "en": "−1",
+          "hi": "−1"
+        },
+        {
+          "en": "0",
+          "hi": "0"
+        },
+        {
+          "en": "Depends on entries of A",
+          "hi": "A की प्रविष्टियों पर निर्भर करता है"
+        }
+      ]
+    },
+    {
+      "id": "maths-determinants_Q228",
+      "difficulty": "Easy",
+      "topic": "Determinants",
+      "subtopic": "2×2 Determinant Evaluation",
+      "question": {
+        "en": "In matrix sylvester, evaluate the 2×2 determinant |[4, 1]; [4, 4]|.",
+        "hi": "आव्यूह sylvester में 2×2 सारणिक |[4, 1]; [4, 4]| का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "12",
+          "hi": "12"
+        },
+        {
+          "en": "20",
+          "hi": "20"
+        },
+        {
+          "en": "15",
+          "hi": "15"
+        },
+        {
+          "en": "9",
+          "hi": "9"
+        }
+      ]
+    },
+    {
+      "id": "maths-determinants_Q229",
+      "difficulty": "Hard",
+      "topic": "Adjoint & Inverse",
+      "subtopic": "Determinant of Adjoint",
+      "question": {
+        "en": "For invertible 3×3 matrix B in problem sylvester with det(B) = 3, calculate det(adj(B)).",
+        "hi": "समस्या sylvester में व्युत्क्रमणीय 3×3 आव्यूह B (det(B) = 3) के लिए det(adj(B)) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "9",
+          "hi": "9"
+        },
+        {
+          "en": "27",
+          "hi": "27"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "18",
+          "hi": "18"
+        }
+      ]
+    },
+    {
+      "id": "maths-determinants_Q230",
+      "difficulty": "Medium",
+      "topic": "Determinant Scaling",
+      "subtopic": "Scalar Multiple of 3×3 Matrix",
+      "question": {
+        "en": "If A is a 3×3 matrix in problem sylvester with det(A) = 6, find det(3A).",
+        "hi": "यदि समस्या sylvester में A एक 3×3 आव्यूह है जिसका det(A) = 6 है, तो det(3A) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "18",
+          "hi": "18"
+        },
+        {
+          "en": "162",
+          "hi": "162"
+        },
+        {
+          "en": "54",
+          "hi": "54"
+        },
+        {
+          "en": "170",
+          "hi": "170"
+        }
+      ]
+    },
+    {
+      "id": "maths-determinants_Q231",
+      "difficulty": "Medium",
+      "topic": "Applications of Determinants",
+      "subtopic": "Area of Triangle",
+      "question": {
+        "en": "Using determinants in coordinate problem sylvester, find the area of the triangle with vertices (0, 0), (8, 0), and (0, 11).",
+        "hi": "निर्देशांक समस्या sylvester में सारणिक की सहायता से शीर्षों (0, 0), (8, 0) और (0, 11) वाले त्रिभुज का क्षेत्रफल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "88",
+          "hi": "88"
+        },
+        {
+          "en": "44",
+          "hi": "44"
+        },
+        {
+          "en": "47",
+          "hi": "47"
+        },
+        {
+          "en": "42",
+          "hi": "42"
+        }
+      ]
+    },
+    {
+      "id": "maths-determinants_Q232",
+      "difficulty": "Medium",
+      "topic": "Determinant Scaling",
+      "subtopic": "Scalar Multiple of 3×3 Matrix",
+      "question": {
+        "en": "If A is a 3×3 matrix in problem taylor with det(A) = 6, find det(5A).",
+        "hi": "यदि समस्या taylor में A एक 3×3 आव्यूह है जिसका det(A) = 6 है, तो det(5A) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "30",
+          "hi": "30"
+        },
+        {
+          "en": "750",
+          "hi": "750"
+        },
+        {
+          "en": "150",
+          "hi": "150"
+        },
+        {
+          "en": "758",
+          "hi": "758"
+        }
+      ]
+    },
+    {
+      "id": "maths-determinants_Q233",
+      "difficulty": "Hard",
+      "topic": "Adjoint & Inverse",
+      "subtopic": "Determinant of Adjoint",
+      "question": {
+        "en": "For invertible 3×3 matrix B in problem taylor with det(B) = 6, calculate det(adj(B)).",
+        "hi": "समस्या taylor में व्युत्क्रमणीय 3×3 आव्यूह B (det(B) = 6) के लिए det(adj(B)) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "216",
+          "hi": "216"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "72",
+          "hi": "72"
+        },
+        {
+          "en": "36",
+          "hi": "36"
+        }
+      ]
+    },
+    {
+      "id": "maths-determinants_Q234",
+      "difficulty": "Medium",
+      "topic": "Applications of Determinants",
+      "subtopic": "Area of Triangle",
+      "question": {
+        "en": "Using determinants in coordinate problem taylor, find the area of the triangle with vertices (0, 0), (8, 0), and (0, 5).",
+        "hi": "निर्देशांक समस्या taylor में सारणिक की सहायता से शीर्षों (0, 0), (8, 0) और (0, 5) वाले त्रिभुज का क्षेत्रफल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "40",
+          "hi": "40"
+        },
+        {
+          "en": "20",
+          "hi": "20"
+        },
+        {
+          "en": "23",
+          "hi": "23"
+        },
+        {
+          "en": "18",
+          "hi": "18"
+        }
+      ]
+    },
+    {
+      "id": "maths-determinants_Q235",
+      "difficulty": "Pro Max",
+      "topic": "Adjoint Identities",
+      "subtopic": "Nested Adjoint Determinant",
+      "question": {
+        "en": "[Pro Max] Let C be a 3×3 matrix in system taylor with det(C) = 5. Compute det(adj(adj(C))).",
+        "hi": "[Pro Max] निकाय taylor में C एक 3×3 आव्यूह है जिसका det(C) = 5 है। det(adj(adj(C))) की गणना कीजिए।"
+      },
+      "options": [
+        {
+          "en": "625",
+          "hi": "625"
+        },
+        {
+          "en": "25",
+          "hi": "25"
+        },
+        {
+          "en": "125",
+          "hi": "125"
+        },
+        {
+          "en": "15625",
+          "hi": "15625"
+        }
+      ]
+    },
+    {
+      "id": "maths-determinants_Q236",
+      "difficulty": "Easy",
+      "topic": "Determinants",
+      "subtopic": "2×2 Determinant Evaluation",
+      "question": {
+        "en": "In matrix archimedes, evaluate the 2×2 determinant |[2, 2]; [2, 3]|.",
+        "hi": "आव्यूह archimedes में 2×2 सारणिक |[2, 2]; [2, 3]| का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "10",
+          "hi": "10"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "-1",
+          "hi": "-1"
+        }
+      ]
+    },
+    {
+      "id": "maths-determinants_Q237",
+      "difficulty": "Medium",
+      "topic": "Determinant Scaling",
+      "subtopic": "Scalar Multiple of 3×3 Matrix",
+      "question": {
+        "en": "If A is a 3×3 matrix in problem archimedes with det(A) = 2, find det(2A).",
+        "hi": "यदि समस्या archimedes में A एक 3×3 आव्यूह है जिसका det(A) = 2 है, तो det(2A) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "8",
+          "hi": "8"
+        },
+        {
+          "en": "16",
+          "hi": "16"
+        },
+        {
+          "en": "24",
+          "hi": "24"
+        }
+      ]
+    },
+    {
+      "id": "maths-determinants_Q238",
+      "difficulty": "Hard",
+      "topic": "Adjoint & Inverse",
+      "subtopic": "Determinant of Adjoint",
+      "question": {
+        "en": "For invertible 3×3 matrix B in problem archimedes with det(B) = 7, calculate det(adj(B)).",
+        "hi": "समस्या archimedes में व्युत्क्रमणीय 3×3 आव्यूह B (det(B) = 7) के लिए det(adj(B)) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "343",
+          "hi": "343"
+        },
+        {
+          "en": "49",
+          "hi": "49"
+        },
+        {
+          "en": "7",
+          "hi": "7"
+        },
+        {
+          "en": "98",
+          "hi": "98"
+        }
+      ]
+    },
+    {
+      "id": "maths-determinants_Q239",
+      "difficulty": "Medium",
+      "topic": "Applications of Determinants",
+      "subtopic": "Area of Triangle",
+      "question": {
+        "en": "Using determinants in coordinate problem archimedes, find the area of the triangle with vertices (0, 0), (10, 0), and (0, 5).",
+        "hi": "निर्देशांक समस्या archimedes में सारणिक की सहायता से शीर्षों (0, 0), (10, 0) और (0, 5) वाले त्रिभुज का क्षेत्रफल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "50",
+          "hi": "50"
+        },
+        {
+          "en": "28",
+          "hi": "28"
+        },
+        {
+          "en": "23",
+          "hi": "23"
+        },
+        {
+          "en": "25",
+          "hi": "25"
+        }
+      ]
+    },
+    {
+      "id": "maths-determinants_Q240",
+      "difficulty": "Pro Max",
+      "topic": "Adjoint Identities",
+      "subtopic": "Nested Adjoint Determinant",
+      "question": {
+        "en": "[Pro Max] Let C be a 3×3 matrix in system archimedes with det(C) = 2. Compute det(adj(adj(C))).",
+        "hi": "[Pro Max] निकाय archimedes में C एक 3×3 आव्यूह है जिसका det(C) = 2 है। det(adj(adj(C))) की गणना कीजिए।"
+      },
+      "options": [
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "8",
+          "hi": "8"
+        },
+        {
+          "en": "64",
+          "hi": "64"
+        },
+        {
+          "en": "16",
+          "hi": "16"
+        }
+      ]
+    },
+    {
+      "id": "maths-determinants_Q241",
+      "difficulty": "Easy",
+      "topic": "Determinants",
+      "subtopic": "2×2 Determinant Evaluation",
+      "question": {
+        "en": "In matrix bernoulli, evaluate the 2×2 determinant |[3, 3]; [2, 4]|.",
+        "hi": "आव्यूह bernoulli में 2×2 सारणिक |[3, 3]; [2, 4]| का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "18",
+          "hi": "18"
+        },
+        {
+          "en": "9",
+          "hi": "9"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        }
+      ]
+    },
+    {
+      "id": "maths-determinants_Q242",
+      "difficulty": "Medium",
+      "topic": "Determinant Scaling",
+      "subtopic": "Scalar Multiple of 3×3 Matrix",
+      "question": {
+        "en": "If A is a 3×3 matrix in problem bernoulli with det(A) = 2, find det(3A).",
+        "hi": "यदि समस्या bernoulli में A एक 3×3 आव्यूह है जिसका det(A) = 2 है, तो det(3A) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "18",
+          "hi": "18"
+        },
+        {
+          "en": "54",
+          "hi": "54"
+        },
+        {
+          "en": "62",
+          "hi": "62"
+        }
+      ]
+    },
+    {
+      "id": "maths-determinants_Q243",
+      "difficulty": "Hard",
+      "topic": "Adjoint & Inverse",
+      "subtopic": "Determinant of Adjoint",
+      "question": {
+        "en": "For invertible 3×3 matrix B in problem bernoulli with det(B) = 8, calculate det(adj(B)).",
+        "hi": "समस्या bernoulli में व्युत्क्रमणीय 3×3 आव्यूह B (det(B) = 8) के लिए det(adj(B)) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "512",
+          "hi": "512"
+        },
+        {
+          "en": "8",
+          "hi": "8"
+        },
+        {
+          "en": "64",
+          "hi": "64"
+        },
+        {
+          "en": "128",
+          "hi": "128"
+        }
+      ]
+    },
+    {
+      "id": "maths-determinants_Q244",
+      "difficulty": "Medium",
+      "topic": "Applications of Determinants",
+      "subtopic": "Area of Triangle",
+      "question": {
+        "en": "Using determinants in coordinate problem bernoulli, find the area of the triangle with vertices (0, 0), (12, 0), and (0, 5).",
+        "hi": "निर्देशांक समस्या bernoulli में सारणिक की सहायता से शीर्षों (0, 0), (12, 0) और (0, 5) वाले त्रिभुज का क्षेत्रफल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "60",
+          "hi": "60"
+        },
+        {
+          "en": "33",
+          "hi": "33"
+        },
+        {
+          "en": "30",
+          "hi": "30"
+        },
+        {
+          "en": "28",
+          "hi": "28"
+        }
+      ]
+    },
+    {
+      "id": "maths-determinants_Q245",
+      "difficulty": "Pro Max",
+      "topic": "Adjoint Identities",
+      "subtopic": "Nested Adjoint Determinant",
+      "question": {
+        "en": "[Pro Max] Let C be a 3×3 matrix in system bernoulli with det(C) = 3. Compute det(adj(adj(C))).",
+        "hi": "[Pro Max] निकाय bernoulli में C एक 3×3 आव्यूह है जिसका det(C) = 3 है। det(adj(adj(C))) की गणना कीजिए।"
+      },
+      "options": [
+        {
+          "en": "9",
+          "hi": "9"
+        },
+        {
+          "en": "27",
+          "hi": "27"
+        },
+        {
+          "en": "729",
+          "hi": "729"
+        },
+        {
+          "en": "81",
+          "hi": "81"
+        }
+      ]
+    },
+    {
+      "id": "maths-determinants_Q246",
+      "difficulty": "Easy",
+      "topic": "Determinants",
+      "subtopic": "2×2 Determinant Evaluation",
+      "question": {
+        "en": "In matrix cauchy, evaluate the 2×2 determinant |[4, 1]; [3, 5]|.",
+        "hi": "आव्यूह cauchy में 2×2 सारणिक |[4, 1]; [3, 5]| का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "23",
+          "hi": "23"
+        },
+        {
+          "en": "20",
+          "hi": "20"
+        },
+        {
+          "en": "17",
+          "hi": "17"
+        },
+        {
+          "en": "14",
+          "hi": "14"
+        }
+      ]
+    },
+    {
+      "id": "maths-determinants_Q247",
+      "difficulty": "Medium",
+      "topic": "Determinant Scaling",
+      "subtopic": "Scalar Multiple of 3×3 Matrix",
+      "question": {
+        "en": "If A is a 3×3 matrix in problem cauchy with det(A) = 2, find det(4A).",
+        "hi": "यदि समस्या cauchy में A एक 3×3 आव्यूह है जिसका det(A) = 2 है, तो det(4A) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "8",
+          "hi": "8"
+        },
+        {
+          "en": "32",
+          "hi": "32"
+        },
+        {
+          "en": "128",
+          "hi": "128"
+        },
+        {
+          "en": "136",
+          "hi": "136"
+        }
+      ]
+    },
+    {
+      "id": "maths-determinants_Q248",
+      "difficulty": "Hard",
+      "topic": "Adjoint & Inverse",
+      "subtopic": "Determinant of Adjoint",
+      "question": {
+        "en": "For invertible 3×3 matrix B in problem cauchy with det(B) = 2, calculate det(adj(B)).",
+        "hi": "समस्या cauchy में व्युत्क्रमणीय 3×3 आव्यूह B (det(B) = 2) के लिए det(adj(B)) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "8",
+          "hi": "8"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "7",
+          "hi": "7"
+        }
+      ]
+    },
+    {
+      "id": "maths-determinants_Q249",
+      "difficulty": "Medium",
+      "topic": "Applications of Determinants",
+      "subtopic": "Area of Triangle",
+      "question": {
+        "en": "Using determinants in coordinate problem cauchy, find the area of the triangle with vertices (0, 0), (2, 0), and (0, 7).",
+        "hi": "निर्देशांक समस्या cauchy में सारणिक की सहायता से शीर्षों (0, 0), (2, 0) और (0, 7) वाले त्रिभुज का क्षेत्रफल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "14",
+          "hi": "14"
+        },
+        {
+          "en": "10",
+          "hi": "10"
+        },
+        {
+          "en": "7",
+          "hi": "7"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        }
+      ]
+    },
+    {
+      "id": "maths-determinants_Q250",
+      "difficulty": "Pro Max",
+      "topic": "Adjoint Identities",
+      "subtopic": "Nested Adjoint Determinant",
+      "question": {
+        "en": "[Pro Max] Let C be a 3×3 matrix in system cauchy with det(C) = 4. Compute det(adj(adj(C))).",
+        "hi": "[Pro Max] निकाय cauchy में C एक 3×3 आव्यूह है जिसका det(C) = 4 है। det(adj(adj(C))) की गणना कीजिए।"
+      },
+      "options": [
+        {
+          "en": "16",
+          "hi": "16"
+        },
+        {
+          "en": "64",
+          "hi": "64"
+        },
+        {
+          "en": "4096",
+          "hi": "4096"
+        },
+        {
+          "en": "256",
+          "hi": "256"
+        }
+      ]
+    },
+    {
+      "id": "maths-determinants_Q251",
+      "difficulty": "Easy",
+      "topic": "Determinants",
+      "subtopic": "2×2 Determinant Evaluation",
+      "question": {
+        "en": "In matrix dedekind, evaluate the 2×2 determinant |[5, 2]; [3, 6]|.",
+        "hi": "आव्यूह dedekind में 2×2 सारणिक |[5, 2]; [3, 6]| का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "24",
+          "hi": "24"
+        },
+        {
+          "en": "36",
+          "hi": "36"
+        },
+        {
+          "en": "27",
+          "hi": "27"
+        },
+        {
+          "en": "21",
+          "hi": "21"
+        }
+      ]
+    },
+    {
+      "id": "maths-determinants_Q252",
+      "difficulty": "Medium",
+      "topic": "Determinant Scaling",
+      "subtopic": "Scalar Multiple of 3×3 Matrix",
+      "question": {
+        "en": "If A is a 3×3 matrix in problem dedekind with det(A) = 2, find det(5A).",
+        "hi": "यदि समस्या dedekind में A एक 3×3 आव्यूह है जिसका det(A) = 2 है, तो det(5A) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "10",
+          "hi": "10"
+        },
+        {
+          "en": "50",
+          "hi": "50"
+        },
+        {
+          "en": "250",
+          "hi": "250"
+        },
+        {
+          "en": "258",
+          "hi": "258"
+        }
+      ]
+    },
+    {
+      "id": "maths-determinants_Q253",
+      "difficulty": "Hard",
+      "topic": "Adjoint & Inverse",
+      "subtopic": "Determinant of Adjoint",
+      "question": {
+        "en": "For invertible 3×3 matrix B in problem dedekind with det(B) = 3, calculate det(adj(B)).",
+        "hi": "समस्या dedekind में व्युत्क्रमणीय 3×3 आव्यूह B (det(B) = 3) के लिए det(adj(B)) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "27",
+          "hi": "27"
+        },
+        {
+          "en": "9",
+          "hi": "9"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "18",
+          "hi": "18"
+        }
+      ]
+    },
+    {
+      "id": "maths-determinants_Q254",
+      "difficulty": "Medium",
+      "topic": "Applications of Determinants",
+      "subtopic": "Area of Triangle",
+      "question": {
+        "en": "Using determinants in coordinate problem dedekind, find the area of the triangle with vertices (0, 0), (4, 0), and (0, 7).",
+        "hi": "निर्देशांक समस्या dedekind में सारणिक की सहायता से शीर्षों (0, 0), (4, 0) और (0, 7) वाले त्रिभुज का क्षेत्रफल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "28",
+          "hi": "28"
+        },
+        {
+          "en": "17",
+          "hi": "17"
+        },
+        {
+          "en": "12",
+          "hi": "12"
+        },
+        {
+          "en": "14",
+          "hi": "14"
+        }
+      ]
+    },
+    {
+      "id": "maths-determinants_Q255",
+      "difficulty": "Pro Max",
+      "topic": "Adjoint Identities",
+      "subtopic": "Nested Adjoint Determinant",
+      "question": {
+        "en": "[Pro Max] Let C be a 3×3 matrix in system dedekind with det(C) = 5. Compute det(adj(adj(C))).",
+        "hi": "[Pro Max] निकाय dedekind में C एक 3×3 आव्यूह है जिसका det(C) = 5 है। det(adj(adj(C))) की गणना कीजिए।"
+      },
+      "options": [
+        {
+          "en": "25",
+          "hi": "25"
+        },
+        {
+          "en": "125",
+          "hi": "125"
+        },
+        {
+          "en": "15625",
+          "hi": "15625"
+        },
+        {
+          "en": "625",
+          "hi": "625"
+        }
+      ]
+    },
+    {
+      "id": "maths-determinants_Q256",
+      "difficulty": "Easy",
+      "topic": "Determinants",
+      "subtopic": "2×2 Determinant Evaluation",
+      "question": {
+        "en": "In matrix euclid, evaluate the 2×2 determinant |[6, 3]; [3, 3]|.",
+        "hi": "आव्यूह euclid में 2×2 सारणिक |[6, 3]; [3, 3]| का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "27",
+          "hi": "27"
+        },
+        {
+          "en": "12",
+          "hi": "12"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "9",
+          "hi": "9"
+        }
+      ]
+    },
+    {
+      "id": "maths-determinants_Q257",
+      "difficulty": "Medium",
+      "topic": "Determinant Scaling",
+      "subtopic": "Scalar Multiple of 3×3 Matrix",
+      "question": {
+        "en": "If A is a 3×3 matrix in problem euclid with det(A) = 3, find det(2A).",
+        "hi": "यदि समस्या euclid में A एक 3×3 आव्यूह है जिसका det(A) = 3 है, तो det(2A) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "24",
+          "hi": "24"
+        },
+        {
+          "en": "12",
+          "hi": "12"
+        },
+        {
+          "en": "32",
+          "hi": "32"
+        }
+      ]
+    },
+    {
+      "id": "maths-determinants_Q258",
+      "difficulty": "Hard",
+      "topic": "Adjoint & Inverse",
+      "subtopic": "Determinant of Adjoint",
+      "question": {
+        "en": "For invertible 3×3 matrix B in problem euclid with det(B) = 4, calculate det(adj(B)).",
+        "hi": "समस्या euclid में व्युत्क्रमणीय 3×3 आव्यूह B (det(B) = 4) के लिए det(adj(B)) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "64",
+          "hi": "64"
+        },
+        {
+          "en": "16",
+          "hi": "16"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "32",
+          "hi": "32"
+        }
+      ]
+    },
+    {
+      "id": "maths-determinants_Q259",
+      "difficulty": "Medium",
+      "topic": "Applications of Determinants",
+      "subtopic": "Area of Triangle",
+      "question": {
+        "en": "Using determinants in coordinate problem euclid, find the area of the triangle with vertices (0, 0), (6, 0), and (0, 7).",
+        "hi": "निर्देशांक समस्या euclid में सारणिक की सहायता से शीर्षों (0, 0), (6, 0) और (0, 7) वाले त्रिभुज का क्षेत्रफल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "42",
+          "hi": "42"
+        },
+        {
+          "en": "24",
+          "hi": "24"
+        },
+        {
+          "en": "19",
+          "hi": "19"
+        },
+        {
+          "en": "21",
+          "hi": "21"
+        }
+      ]
+    },
+    {
+      "id": "maths-determinants_Q260",
+      "difficulty": "Pro Max",
+      "topic": "Adjoint Identities",
+      "subtopic": "Nested Adjoint Determinant",
+      "question": {
+        "en": "[Pro Max] Let C be a 3×3 matrix in system euclid with det(C) = 2. Compute det(adj(adj(C))).",
+        "hi": "[Pro Max] निकाय euclid में C एक 3×3 आव्यूह है जिसका det(C) = 2 है। det(adj(adj(C))) की गणना कीजिए।"
+      },
+      "options": [
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "16",
+          "hi": "16"
+        },
+        {
+          "en": "8",
+          "hi": "8"
+        },
+        {
+          "en": "64",
+          "hi": "64"
+        }
+      ]
+    },
+    {
+      "id": "maths-determinants_Q261",
+      "difficulty": "Easy",
+      "topic": "Determinants",
+      "subtopic": "2×2 Determinant Evaluation",
+      "question": {
+        "en": "In matrix fibonacci, evaluate the 2×2 determinant |[2, 1]; [4, 4]|.",
+        "hi": "आव्यूह fibonacci में 2×2 सारणिक |[2, 1]; [4, 4]| का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "12",
+          "hi": "12"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "7",
+          "hi": "7"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        }
+      ]
+    },
+    {
+      "id": "maths-determinants_Q262",
+      "difficulty": "Medium",
+      "topic": "Determinant Scaling",
+      "subtopic": "Scalar Multiple of 3×3 Matrix",
+      "question": {
+        "en": "If A is a 3×3 matrix in problem fibonacci with det(A) = 3, find det(3A).",
+        "hi": "यदि समस्या fibonacci में A एक 3×3 आव्यूह है जिसका det(A) = 3 है, तो det(3A) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "9",
+          "hi": "9"
+        },
+        {
+          "en": "27",
+          "hi": "27"
+        },
+        {
+          "en": "81",
+          "hi": "81"
+        },
+        {
+          "en": "89",
+          "hi": "89"
+        }
+      ]
+    },
+    {
+      "id": "maths-determinants_Q263",
+      "difficulty": "Hard",
+      "topic": "Adjoint & Inverse",
+      "subtopic": "Determinant of Adjoint",
+      "question": {
+        "en": "For invertible 3×3 matrix B in problem fibonacci with det(B) = 5, calculate det(adj(B)).",
+        "hi": "समस्या fibonacci में व्युत्क्रमणीय 3×3 आव्यूह B (det(B) = 5) के लिए det(adj(B)) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "125",
+          "hi": "125"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "25",
+          "hi": "25"
+        },
+        {
+          "en": "50",
+          "hi": "50"
+        }
+      ]
+    },
+    {
+      "id": "maths-determinants_Q264",
+      "difficulty": "Medium",
+      "topic": "Applications of Determinants",
+      "subtopic": "Area of Triangle",
+      "question": {
+        "en": "Using determinants in coordinate problem fibonacci, find the area of the triangle with vertices (0, 0), (8, 0), and (0, 7).",
+        "hi": "निर्देशांक समस्या fibonacci में सारणिक की सहायता से शीर्षों (0, 0), (8, 0) और (0, 7) वाले त्रिभुज का क्षेत्रफल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "56",
+          "hi": "56"
+        },
+        {
+          "en": "28",
+          "hi": "28"
+        },
+        {
+          "en": "31",
+          "hi": "31"
+        },
+        {
+          "en": "26",
+          "hi": "26"
+        }
+      ]
+    },
+    {
+      "id": "maths-determinants_Q265",
+      "difficulty": "Pro Max",
+      "topic": "Adjoint Identities",
+      "subtopic": "Nested Adjoint Determinant",
+      "question": {
+        "en": "[Pro Max] Let C be a 3×3 matrix in system fibonacci with det(C) = 3. Compute det(adj(adj(C))).",
+        "hi": "[Pro Max] निकाय fibonacci में C एक 3×3 आव्यूह है जिसका det(C) = 3 है। det(adj(adj(C))) की गणना कीजिए।"
+      },
+      "options": [
+        {
+          "en": "9",
+          "hi": "9"
+        },
+        {
+          "en": "27",
+          "hi": "27"
+        },
+        {
+          "en": "81",
+          "hi": "81"
+        },
+        {
+          "en": "729",
+          "hi": "729"
+        }
+      ]
+    },
+    {
+      "id": "maths-determinants_Q266",
+      "difficulty": "Easy",
+      "topic": "Determinants",
+      "subtopic": "2×2 Determinant Evaluation",
+      "question": {
+        "en": "In matrix galois, evaluate the 2×2 determinant |[3, 2]; [4, 5]|.",
+        "hi": "आव्यूह galois में 2×2 सारणिक |[3, 2]; [4, 5]| का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "7",
+          "hi": "7"
+        },
+        {
+          "en": "23",
+          "hi": "23"
+        },
+        {
+          "en": "10",
+          "hi": "10"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        }
+      ]
+    },
+    {
+      "id": "maths-determinants_Q267",
+      "difficulty": "Medium",
+      "topic": "Determinant Scaling",
+      "subtopic": "Scalar Multiple of 3×3 Matrix",
+      "question": {
+        "en": "If A is a 3×3 matrix in problem galois with det(A) = 3, find det(4A).",
+        "hi": "यदि समस्या galois में A एक 3×3 आव्यूह है जिसका det(A) = 3 है, तो det(4A) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "12",
+          "hi": "12"
+        },
+        {
+          "en": "48",
+          "hi": "48"
+        },
+        {
+          "en": "192",
+          "hi": "192"
+        },
+        {
+          "en": "200",
+          "hi": "200"
+        }
+      ]
+    },
+    {
+      "id": "maths-determinants_Q268",
+      "difficulty": "Hard",
+      "topic": "Adjoint & Inverse",
+      "subtopic": "Determinant of Adjoint",
+      "question": {
+        "en": "For invertible 3×3 matrix B in problem galois with det(B) = 6, calculate det(adj(B)).",
+        "hi": "समस्या galois में व्युत्क्रमणीय 3×3 आव्यूह B (det(B) = 6) के लिए det(adj(B)) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "216",
+          "hi": "216"
+        },
+        {
+          "en": "36",
+          "hi": "36"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "72",
+          "hi": "72"
+        }
+      ]
+    },
+    {
+      "id": "maths-determinants_Q269",
+      "difficulty": "Medium",
+      "topic": "Applications of Determinants",
+      "subtopic": "Area of Triangle",
+      "question": {
+        "en": "Using determinants in coordinate problem galois, find the area of the triangle with vertices (0, 0), (10, 0), and (0, 7).",
+        "hi": "निर्देशांक समस्या galois में सारणिक की सहायता से शीर्षों (0, 0), (10, 0) और (0, 7) वाले त्रिभुज का क्षेत्रफल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "35",
+          "hi": "35"
+        },
+        {
+          "en": "70",
+          "hi": "70"
+        },
+        {
+          "en": "38",
+          "hi": "38"
+        },
+        {
+          "en": "33",
+          "hi": "33"
+        }
+      ]
+    },
+    {
+      "id": "maths-determinants_Q270",
+      "difficulty": "Pro Max",
+      "topic": "Adjoint Identities",
+      "subtopic": "Nested Adjoint Determinant",
+      "question": {
+        "en": "[Pro Max] Let C be a 3×3 matrix in system galois with det(C) = 4. Compute det(adj(adj(C))).",
+        "hi": "[Pro Max] निकाय galois में C एक 3×3 आव्यूह है जिसका det(C) = 4 है। det(adj(adj(C))) की गणना कीजिए।"
+      },
+      "options": [
+        {
+          "en": "256",
+          "hi": "256"
+        },
+        {
+          "en": "16",
+          "hi": "16"
+        },
+        {
+          "en": "64",
+          "hi": "64"
+        },
+        {
+          "en": "4096",
+          "hi": "4096"
+        }
+      ]
+    },
+    {
+      "id": "maths-determinants_Q271",
+      "difficulty": "Easy",
+      "topic": "Determinants",
+      "subtopic": "2×2 Determinant Evaluation",
+      "question": {
+        "en": "In matrix hermite, evaluate the 2×2 determinant |[4, 3]; [4, 6]|.",
+        "hi": "आव्यूह hermite में 2×2 सारणिक |[4, 3]; [4, 6]| का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "36",
+          "hi": "36"
+        },
+        {
+          "en": "15",
+          "hi": "15"
+        },
+        {
+          "en": "12",
+          "hi": "12"
+        },
+        {
+          "en": "9",
+          "hi": "9"
+        }
+      ]
+    },
+    {
+      "id": "maths-determinants_Q272",
+      "difficulty": "Medium",
+      "topic": "Determinant Scaling",
+      "subtopic": "Scalar Multiple of 3×3 Matrix",
+      "question": {
+        "en": "If A is a 3×3 matrix in problem hermite with det(A) = 3, find det(5A).",
+        "hi": "यदि समस्या hermite में A एक 3×3 आव्यूह है जिसका det(A) = 3 है, तो det(5A) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "15",
+          "hi": "15"
+        },
+        {
+          "en": "375",
+          "hi": "375"
+        },
+        {
+          "en": "75",
+          "hi": "75"
+        },
+        {
+          "en": "383",
+          "hi": "383"
+        }
+      ]
+    },
+    {
+      "id": "maths-determinants_Q273",
+      "difficulty": "Hard",
+      "topic": "Adjoint & Inverse",
+      "subtopic": "Determinant of Adjoint",
+      "question": {
+        "en": "For invertible 3×3 matrix B in problem hermite with det(B) = 7, calculate det(adj(B)).",
+        "hi": "समस्या hermite में व्युत्क्रमणीय 3×3 आव्यूह B (det(B) = 7) के लिए det(adj(B)) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "49",
+          "hi": "49"
+        },
+        {
+          "en": "343",
+          "hi": "343"
+        },
+        {
+          "en": "7",
+          "hi": "7"
+        },
+        {
+          "en": "98",
+          "hi": "98"
+        }
+      ]
+    },
+    {
+      "id": "maths-determinants_Q274",
+      "difficulty": "Medium",
+      "topic": "Applications of Determinants",
+      "subtopic": "Area of Triangle",
+      "question": {
+        "en": "Using determinants in coordinate problem hermite, find the area of the triangle with vertices (0, 0), (12, 0), and (0, 7).",
+        "hi": "निर्देशांक समस्या hermite में सारणिक की सहायता से शीर्षों (0, 0), (12, 0) और (0, 7) वाले त्रिभुज का क्षेत्रफल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "84",
+          "hi": "84"
+        },
+        {
+          "en": "42",
+          "hi": "42"
+        },
+        {
+          "en": "45",
+          "hi": "45"
+        },
+        {
+          "en": "40",
+          "hi": "40"
+        }
+      ]
+    },
+    {
+      "id": "maths-determinants_Q275",
+      "difficulty": "Pro Max",
+      "topic": "Adjoint Identities",
+      "subtopic": "Nested Adjoint Determinant",
+      "question": {
+        "en": "[Pro Max] Let C be a 3×3 matrix in system hermite with det(C) = 5. Compute det(adj(adj(C))).",
+        "hi": "[Pro Max] निकाय hermite में C एक 3×3 आव्यूह है जिसका det(C) = 5 है। det(adj(adj(C))) की गणना कीजिए।"
+      },
+      "options": [
+        {
+          "en": "25",
+          "hi": "25"
+        },
+        {
+          "en": "625",
+          "hi": "625"
+        },
+        {
+          "en": "125",
+          "hi": "125"
+        },
+        {
+          "en": "15625",
+          "hi": "15625"
+        }
+      ]
+    },
+    {
+      "id": "maths-determinants_Q276",
+      "difficulty": "Easy",
+      "topic": "Determinants",
+      "subtopic": "2×2 Determinant Evaluation",
+      "question": {
+        "en": "In matrix jordan, evaluate the 2×2 determinant |[5, 1]; [1, 3]|.",
+        "hi": "आव्यूह jordan में 2×2 सारणिक |[5, 1]; [1, 3]| का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "16",
+          "hi": "16"
+        },
+        {
+          "en": "14",
+          "hi": "14"
+        },
+        {
+          "en": "17",
+          "hi": "17"
+        },
+        {
+          "en": "11",
+          "hi": "11"
+        }
+      ]
+    },
+    {
+      "id": "maths-determinants_Q277",
+      "difficulty": "Medium",
+      "topic": "Determinant Scaling",
+      "subtopic": "Scalar Multiple of 3×3 Matrix",
+      "question": {
+        "en": "If A is a 3×3 matrix in problem jordan with det(A) = 4, find det(2A).",
+        "hi": "यदि समस्या jordan में A एक 3×3 आव्यूह है जिसका det(A) = 4 है, तो det(2A) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "8",
+          "hi": "8"
+        },
+        {
+          "en": "16",
+          "hi": "16"
+        },
+        {
+          "en": "40",
+          "hi": "40"
+        },
+        {
+          "en": "32",
+          "hi": "32"
+        }
+      ]
+    },
+    {
+      "id": "maths-determinants_Q278",
+      "difficulty": "Hard",
+      "topic": "Adjoint & Inverse",
+      "subtopic": "Determinant of Adjoint",
+      "question": {
+        "en": "For invertible 3×3 matrix B in problem jordan with det(B) = 8, calculate det(adj(B)).",
+        "hi": "समस्या jordan में व्युत्क्रमणीय 3×3 आव्यूह B (det(B) = 8) के लिए det(adj(B)) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "64",
+          "hi": "64"
+        },
+        {
+          "en": "512",
+          "hi": "512"
+        },
+        {
+          "en": "8",
+          "hi": "8"
+        },
+        {
+          "en": "128",
+          "hi": "128"
+        }
+      ]
+    },
+    {
+      "id": "maths-determinants_Q279",
+      "difficulty": "Medium",
+      "topic": "Applications of Determinants",
+      "subtopic": "Area of Triangle",
+      "question": {
+        "en": "Using determinants in coordinate problem jordan, find the area of the triangle with vertices (0, 0), (2, 0), and (0, 9).",
+        "hi": "निर्देशांक समस्या jordan में सारणिक की सहायता से शीर्षों (0, 0), (2, 0) और (0, 9) वाले त्रिभुज का क्षेत्रफल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "18",
+          "hi": "18"
+        },
+        {
+          "en": "12",
+          "hi": "12"
+        },
+        {
+          "en": "9",
+          "hi": "9"
+        },
+        {
+          "en": "7",
+          "hi": "7"
+        }
+      ]
+    },
+    {
+      "id": "maths-determinants_Q280",
+      "difficulty": "Pro Max",
+      "topic": "Adjoint Identities",
+      "subtopic": "Nested Adjoint Determinant",
+      "question": {
+        "en": "[Pro Max] Let C be a 3×3 matrix in system jordan with det(C) = 2. Compute det(adj(adj(C))).",
+        "hi": "[Pro Max] निकाय jordan में C एक 3×3 आव्यूह है जिसका det(C) = 2 है। det(adj(adj(C))) की गणना कीजिए।"
+      },
+      "options": [
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "8",
+          "hi": "8"
+        },
+        {
+          "en": "64",
+          "hi": "64"
+        },
+        {
+          "en": "16",
+          "hi": "16"
+        }
+      ]
+    },
+    {
+      "id": "maths-determinants_Q281",
+      "difficulty": "Easy",
+      "topic": "Determinants",
+      "subtopic": "2×2 Determinant Evaluation",
+      "question": {
+        "en": "In matrix kronecker, evaluate the 2×2 determinant |[6, 2]; [1, 4]|.",
+        "hi": "आव्यूह kronecker में 2×2 सारणिक |[6, 2]; [1, 4]| का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "26",
+          "hi": "26"
+        },
+        {
+          "en": "22",
+          "hi": "22"
+        },
+        {
+          "en": "25",
+          "hi": "25"
+        },
+        {
+          "en": "19",
+          "hi": "19"
+        }
+      ]
+    },
+    {
+      "id": "maths-determinants_Q282",
+      "difficulty": "Medium",
+      "topic": "Determinant Scaling",
+      "subtopic": "Scalar Multiple of 3×3 Matrix",
+      "question": {
+        "en": "If A is a 3×3 matrix in problem kronecker with det(A) = 4, find det(3A).",
+        "hi": "यदि समस्या kronecker में A एक 3×3 आव्यूह है जिसका det(A) = 4 है, तो det(3A) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "12",
+          "hi": "12"
+        },
+        {
+          "en": "108",
+          "hi": "108"
+        },
+        {
+          "en": "36",
+          "hi": "36"
+        },
+        {
+          "en": "116",
+          "hi": "116"
+        }
+      ]
+    },
+    {
+      "id": "maths-determinants_Q283",
+      "difficulty": "Hard",
+      "topic": "Adjoint & Inverse",
+      "subtopic": "Determinant of Adjoint",
+      "question": {
+        "en": "For invertible 3×3 matrix B in problem kronecker with det(B) = 2, calculate det(adj(B)).",
+        "hi": "समस्या kronecker में व्युत्क्रमणीय 3×3 आव्यूह B (det(B) = 2) के लिए det(adj(B)) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "8",
+          "hi": "8"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "7",
+          "hi": "7"
+        }
+      ]
+    },
+    {
+      "id": "maths-determinants_Q284",
+      "difficulty": "Medium",
+      "topic": "Applications of Determinants",
+      "subtopic": "Area of Triangle",
+      "question": {
+        "en": "Using determinants in coordinate problem kronecker, find the area of the triangle with vertices (0, 0), (4, 0), and (0, 9).",
+        "hi": "निर्देशांक समस्या kronecker में सारणिक की सहायता से शीर्षों (0, 0), (4, 0) और (0, 9) वाले त्रिभुज का क्षेत्रफल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "18",
+          "hi": "18"
+        },
+        {
+          "en": "36",
+          "hi": "36"
+        },
+        {
+          "en": "21",
+          "hi": "21"
+        },
+        {
+          "en": "16",
+          "hi": "16"
+        }
+      ]
+    },
+    {
+      "id": "maths-determinants_Q285",
+      "difficulty": "Pro Max",
+      "topic": "Adjoint Identities",
+      "subtopic": "Nested Adjoint Determinant",
+      "question": {
+        "en": "[Pro Max] Let C be a 3×3 matrix in system kronecker with det(C) = 3. Compute det(adj(adj(C))).",
+        "hi": "[Pro Max] निकाय kronecker में C एक 3×3 आव्यूह है जिसका det(C) = 3 है। det(adj(adj(C))) की गणना कीजिए।"
+      },
+      "options": [
+        {
+          "en": "81",
+          "hi": "81"
+        },
+        {
+          "en": "9",
+          "hi": "9"
+        },
+        {
+          "en": "27",
+          "hi": "27"
+        },
+        {
+          "en": "729",
+          "hi": "729"
+        }
+      ]
+    },
+    {
+      "id": "maths-determinants_Q286",
+      "difficulty": "Easy",
+      "topic": "Determinants",
+      "subtopic": "2×2 Determinant Evaluation",
+      "question": {
+        "en": "In matrix laplace, evaluate the 2×2 determinant |[2, 3]; [1, 5]|.",
+        "hi": "आव्यूह laplace में 2×2 सारणिक |[2, 3]; [1, 5]| का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "7",
+          "hi": "7"
+        },
+        {
+          "en": "13",
+          "hi": "13"
+        },
+        {
+          "en": "10",
+          "hi": "10"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        }
+      ]
+    },
+    {
+      "id": "maths-determinants_Q287",
+      "difficulty": "Medium",
+      "topic": "Determinant Scaling",
+      "subtopic": "Scalar Multiple of 3×3 Matrix",
+      "question": {
+        "en": "If A is a 3×3 matrix in problem laplace with det(A) = 4, find det(4A).",
+        "hi": "यदि समस्या laplace में A एक 3×3 आव्यूह है जिसका det(A) = 4 है, तो det(4A) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "16",
+          "hi": "16"
+        },
+        {
+          "en": "256",
+          "hi": "256"
+        },
+        {
+          "en": "64",
+          "hi": "64"
+        },
+        {
+          "en": "264",
+          "hi": "264"
+        }
+      ]
+    },
+    {
+      "id": "maths-determinants_Q288",
+      "difficulty": "Hard",
+      "topic": "Adjoint & Inverse",
+      "subtopic": "Determinant of Adjoint",
+      "question": {
+        "en": "For invertible 3×3 matrix B in problem laplace with det(B) = 3, calculate det(adj(B)).",
+        "hi": "समस्या laplace में व्युत्क्रमणीय 3×3 आव्यूह B (det(B) = 3) के लिए det(adj(B)) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "27",
+          "hi": "27"
+        },
+        {
+          "en": "9",
+          "hi": "9"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "18",
+          "hi": "18"
+        }
+      ]
+    },
+    {
+      "id": "maths-determinants_Q289",
+      "difficulty": "Medium",
+      "topic": "Applications of Determinants",
+      "subtopic": "Area of Triangle",
+      "question": {
+        "en": "Using determinants in coordinate problem laplace, find the area of the triangle with vertices (0, 0), (6, 0), and (0, 9).",
+        "hi": "निर्देशांक समस्या laplace में सारणिक की सहायता से शीर्षों (0, 0), (6, 0) और (0, 9) वाले त्रिभुज का क्षेत्रफल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "27",
+          "hi": "27"
+        },
+        {
+          "en": "54",
+          "hi": "54"
+        },
+        {
+          "en": "30",
+          "hi": "30"
+        },
+        {
+          "en": "25",
+          "hi": "25"
+        }
+      ]
+    },
+    {
+      "id": "maths-determinants_Q290",
+      "difficulty": "Pro Max",
+      "topic": "Adjoint Identities",
+      "subtopic": "Nested Adjoint Determinant",
+      "question": {
+        "en": "[Pro Max] Let C be a 3×3 matrix in system laplace with det(C) = 4. Compute det(adj(adj(C))).",
+        "hi": "[Pro Max] निकाय laplace में C एक 3×3 आव्यूह है जिसका det(C) = 4 है। det(adj(adj(C))) की गणना कीजिए।"
+      },
+      "options": [
+        {
+          "en": "16",
+          "hi": "16"
+        },
+        {
+          "en": "64",
+          "hi": "64"
+        },
+        {
+          "en": "4096",
+          "hi": "4096"
+        },
+        {
+          "en": "256",
+          "hi": "256"
+        }
+      ]
+    },
+    {
+      "id": "maths-determinants_Q291",
+      "difficulty": "Easy",
+      "topic": "Determinants",
+      "subtopic": "2×2 Determinant Evaluation",
+      "question": {
+        "en": "In matrix leibniz, evaluate the 2×2 determinant |[3, 1]; [2, 6]|.",
+        "hi": "आव्यूह leibniz में 2×2 सारणिक |[3, 1]; [2, 6]| का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "16",
+          "hi": "16"
+        },
+        {
+          "en": "20",
+          "hi": "20"
+        },
+        {
+          "en": "19",
+          "hi": "19"
+        },
+        {
+          "en": "13",
+          "hi": "13"
+        }
+      ]
+    },
+    {
+      "id": "maths-determinants_Q292",
+      "difficulty": "Medium",
+      "topic": "Determinant Scaling",
+      "subtopic": "Scalar Multiple of 3×3 Matrix",
+      "question": {
+        "en": "If A is a 3×3 matrix in problem leibniz with det(A) = 4, find det(5A).",
+        "hi": "यदि समस्या leibniz में A एक 3×3 आव्यूह है जिसका det(A) = 4 है, तो det(5A) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "20",
+          "hi": "20"
+        },
+        {
+          "en": "100",
+          "hi": "100"
+        },
+        {
+          "en": "508",
+          "hi": "508"
+        },
+        {
+          "en": "500",
+          "hi": "500"
+        }
+      ]
+    },
+    {
+      "id": "maths-determinants_Q293",
+      "difficulty": "Hard",
+      "topic": "Adjoint & Inverse",
+      "subtopic": "Determinant of Adjoint",
+      "question": {
+        "en": "For invertible 3×3 matrix B in problem leibniz with det(B) = 4, calculate det(adj(B)).",
+        "hi": "समस्या leibniz में व्युत्क्रमणीय 3×3 आव्यूह B (det(B) = 4) के लिए det(adj(B)) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "64",
+          "hi": "64"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "32",
+          "hi": "32"
+        },
+        {
+          "en": "16",
+          "hi": "16"
+        }
+      ]
+    },
+    {
+      "id": "maths-determinants_Q294",
+      "difficulty": "Medium",
+      "topic": "Applications of Determinants",
+      "subtopic": "Area of Triangle",
+      "question": {
+        "en": "Using determinants in coordinate problem leibniz, find the area of the triangle with vertices (0, 0), (8, 0), and (0, 9).",
+        "hi": "निर्देशांक समस्या leibniz में सारणिक की सहायता से शीर्षों (0, 0), (8, 0) और (0, 9) वाले त्रिभुज का क्षेत्रफल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "72",
+          "hi": "72"
+        },
+        {
+          "en": "39",
+          "hi": "39"
+        },
+        {
+          "en": "34",
+          "hi": "34"
+        },
+        {
+          "en": "36",
+          "hi": "36"
+        }
+      ]
+    },
+    {
+      "id": "maths-determinants_Q295",
+      "difficulty": "Pro Max",
+      "topic": "Adjoint Identities",
+      "subtopic": "Nested Adjoint Determinant",
+      "question": {
+        "en": "[Pro Max] Let C be a 3×3 matrix in system leibniz with det(C) = 5. Compute det(adj(adj(C))).",
+        "hi": "[Pro Max] निकाय leibniz में C एक 3×3 आव्यूह है जिसका det(C) = 5 है। det(adj(adj(C))) की गणना कीजिए।"
+      },
+      "options": [
+        {
+          "en": "25",
+          "hi": "25"
+        },
+        {
+          "en": "625",
+          "hi": "625"
+        },
+        {
+          "en": "125",
+          "hi": "125"
+        },
+        {
+          "en": "15625",
+          "hi": "15625"
+        }
+      ]
+    },
+    {
+      "id": "maths-determinants_Q296",
+      "difficulty": "Easy",
+      "topic": "Determinants",
+      "subtopic": "2×2 Determinant Evaluation",
+      "question": {
+        "en": "In matrix mersenne, evaluate the 2×2 determinant |[4, 2]; [2, 3]|.",
+        "hi": "आव्यूह mersenne में 2×2 सारणिक |[4, 2]; [2, 3]| का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "16",
+          "hi": "16"
+        },
+        {
+          "en": "11",
+          "hi": "11"
+        },
+        {
+          "en": "8",
+          "hi": "8"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        }
+      ]
+    },
+    {
+      "id": "maths-determinants_Q297",
+      "difficulty": "Medium",
+      "topic": "Determinant Scaling",
+      "subtopic": "Scalar Multiple of 3×3 Matrix",
+      "question": {
+        "en": "If A is a 3×3 matrix in problem mersenne with det(A) = 5, find det(2A).",
+        "hi": "यदि समस्या mersenne में A एक 3×3 आव्यूह है जिसका det(A) = 5 है, तो det(2A) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "40",
+          "hi": "40"
+        },
+        {
+          "en": "10",
+          "hi": "10"
+        },
+        {
+          "en": "20",
+          "hi": "20"
+        },
+        {
+          "en": "48",
+          "hi": "48"
+        }
+      ]
+    },
+    {
+      "id": "maths-determinants_Q298",
+      "difficulty": "Hard",
+      "topic": "Adjoint & Inverse",
+      "subtopic": "Determinant of Adjoint",
+      "question": {
+        "en": "For invertible 3×3 matrix B in problem mersenne with det(B) = 5, calculate det(adj(B)).",
+        "hi": "समस्या mersenne में व्युत्क्रमणीय 3×3 आव्यूह B (det(B) = 5) के लिए det(adj(B)) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "125",
+          "hi": "125"
+        },
+        {
+          "en": "25",
+          "hi": "25"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "50",
+          "hi": "50"
+        }
+      ]
+    },
+    {
+      "id": "maths-determinants_Q299",
+      "difficulty": "Medium",
+      "topic": "Applications of Determinants",
+      "subtopic": "Area of Triangle",
+      "question": {
+        "en": "Using determinants in coordinate problem mersenne, find the area of the triangle with vertices (0, 0), (10, 0), and (0, 9).",
+        "hi": "निर्देशांक समस्या mersenne में सारणिक की सहायता से शीर्षों (0, 0), (10, 0) और (0, 9) वाले त्रिभुज का क्षेत्रफल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "90",
+          "hi": "90"
+        },
+        {
+          "en": "45",
+          "hi": "45"
+        },
+        {
+          "en": "48",
+          "hi": "48"
+        },
+        {
+          "en": "43",
+          "hi": "43"
+        }
+      ]
+    },
+    {
+      "id": "maths-determinants_Q300",
+      "difficulty": "Pro Max",
+      "topic": "Adjoint Identities",
+      "subtopic": "Nested Adjoint Determinant",
+      "question": {
+        "en": "[Pro Max] Let C be a 3×3 matrix in system mersenne with det(C) = 2. Compute det(adj(adj(C))).",
+        "hi": "[Pro Max] निकाय mersenne में C एक 3×3 आव्यूह है जिसका det(C) = 2 है। det(adj(adj(C))) की गणना कीजिए।"
+      },
+      "options": [
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "8",
+          "hi": "8"
+        },
+        {
+          "en": "64",
+          "hi": "64"
+        },
+        {
+          "en": "16",
+          "hi": "16"
+        }
+      ]
+    }
+  ],
+  "answerKeys": {
+    "maths-determinants_Q001": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "For an n × n matrix, |adj(adj(A))| = |A|^{(n−1)²}. With n = 3, |A|⁴ = 2⁴ = 16.",
+        "hi": "|adj(adj(A))| = |A|^{(n−1)²} = 2⁴ = 16।"
+      },
+      "steps": {
+        "en": [
+          "Use |adj(B)| = |B|^{n−1} twice.",
+          "|A|⁴ = 16."
+        ],
+        "hi": [
+          "|adj(A)| = |A|^{n−1} दो बार लागू करें।",
+          "मान = 16।"
+        ]
+      }
+    },
+    "maths-determinants_Q002": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Setting the area determinant to zero gives (y₂−y₁)(x₃−x₁) = (y₃−y₁)(x₂−x₁) ⇒ 4(x − 1) = 8(2) ⇒ x = 5.",
+        "hi": "संरेखता की शर्त से क्षेत्रफल सारणिक शून्य रखने पर x = 5 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Set 3×3 area determinant to 0.",
+          "Solve for x ⇒ 5."
+        ],
+        "hi": [
+          "क्षेत्रफल सारणिक = 0 रखें।",
+          "x = 5।"
+        ]
+      }
+    },
+    "maths-determinants_Q003": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "det = (5)(4) − (3)(2) = 20 − 6 = 14.",
+        "hi": "सारणिक = (5)(4) − (3)(2) = 14।"
+      },
+      "steps": {
+        "en": [
+          "det = (5)(4) − (3)(2) = 20 − 6 = 14."
+        ],
+        "hi": [
+          "सारणिक = (5)(4) − (3)(2) = 14।"
+        ]
+      }
+    },
+    "maths-determinants_Q004": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Area = ½ |det([[0,0,1],[12,0,1],[0,9,1]])| = ½ × 12 × 9 = 54.",
+        "hi": "क्षेत्रफल = ½ × 12 × 9 = 54।"
+      },
+      "steps": {
+        "en": [
+          "Area = ½ |det([[0,0,1],[12,0,1],[0,9,1]])| = ½ × 12 × 9 = 54."
+        ],
+        "hi": [
+          "क्षेत्रफल = ½ × 12 × 9 = 54।"
+        ]
+      }
+    },
+    "maths-determinants_Q005": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "For a 3×3 matrix, det(3A) = 3³ det(A) = 27 × 5 = 135.",
+        "hi": "3×3 आव्यूह के लिए det(3A) = 3³ det(A) = 135।"
+      },
+      "steps": {
+        "en": [
+          "For a 3×3 matrix, det(3A) = 3³ det(A) = 27 × 5 = 135."
+        ],
+        "hi": [
+          "3×3 आव्यूह के लिए det(3A) = 3³ det(A) = 135।"
+        ]
+      }
+    },
+    "maths-determinants_Q006": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Using det(adj(adj(C))) = (det C)^((n−1)²) for n = 3 gives (3)^(2²) = 3⁴ = 81.",
+        "hi": "सूत्र det(adj(adj(C))) = (det C)^((n−1)²) से n = 3 पर 3⁴ = 81।"
+      },
+      "steps": {
+        "en": [
+          "Using det(adj(adj(C))) = (det C)^((n−1)²) for n = 3 gives (3)^(2²) = 3⁴ = 81."
+        ],
+        "hi": [
+          "सूत्र det(adj(adj(C))) = (det C)^((n−1)²) से n = 3 पर 3⁴ = 81।"
+        ]
+      }
+    },
+    "maths-determinants_Q007": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "For order n = 3, det(adj(B)) = (det B)^(3−1) = 6² = 36.",
+        "hi": "कोटि n = 3 के लिए det(adj(B)) = (det B)² = 36।"
+      },
+      "steps": {
+        "en": [
+          "For order n = 3, det(adj(B)) = (det B)^(3−1) = 6² = 36."
+        ],
+        "hi": [
+          "कोटि n = 3 के लिए det(adj(B)) = (det B)² = 36।"
+        ]
+      }
+    },
+    "maths-determinants_Q008": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Swapping any two rows or columns multiplies the determinant by −1.",
+        "hi": "किन्हीं दो पंक्तियों या स्तंभों के विनिमय से सारणिक −1 से गुणा हो जाता है।"
+      },
+      "steps": {
+        "en": [
+          "Swapping any two rows or columns multiplies the determinant by −1."
+        ],
+        "hi": [
+          "किन्हीं दो पंक्तियों या स्तंभों के विनिमय से सारणिक −1 से गुणा हो जाता है।"
+        ]
+      }
+    },
+    "maths-determinants_Q009": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Factoring k out of each of the n rows multiplies the determinant by kⁿ.",
+        "hi": "प्रत्येक n पंक्ति से k उभयनिष्ठ लेने पर det(kA) = kⁿ det(A) प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Factoring k out of each of the n rows multiplies the determinant by kⁿ."
+        ],
+        "hi": [
+          "प्रत्येक n पंक्ति से k उभयनिष्ठ लेने पर det(kA) = kⁿ det(A) प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-determinants_Q010": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "From A · adj(A) = (det A) I_n, taking determinants gives det(A)·det(adj A) = (det A)ⁿ ⇒ det(adj A) = (det A)ⁿ⁻¹.",
+        "hi": "A·adj(A) = (det A)I_n का सारणिक लेने पर det(adj A) = (det A)ⁿ⁻¹ प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "From A · adj(A) = (det A) I_n, taking determinants gives det(A)·det(adj A) = (det A)ⁿ ⇒ det(adj A) = (det A)ⁿ⁻¹."
+        ],
+        "hi": [
+          "A·adj(A) = (det A)I_n का सारणिक लेने पर det(adj A) = (det A)ⁿ⁻¹ प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-determinants_Q011": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "det = (2)(3) − (1)(1) = 6 − 1 = 5.",
+        "hi": "सारणिक = (2)(3) − (1)(1) = 5।"
+      },
+      "steps": {
+        "en": [
+          "det = (2)(3) − (1)(1) = 6 − 1 = 5."
+        ],
+        "hi": [
+          "सारणिक = (2)(3) − (1)(1) = 5।"
+        ]
+      }
+    },
+    "maths-determinants_Q012": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "For a 3×3 matrix, det(2A) = 2³ det(A) = 8 × 2 = 16.",
+        "hi": "3×3 आव्यूह के लिए det(2A) = 2³ det(A) = 16।"
+      },
+      "steps": {
+        "en": [
+          "For a 3×3 matrix, det(2A) = 2³ det(A) = 8 × 2 = 16."
+        ],
+        "hi": [
+          "3×3 आव्यूह के लिए det(2A) = 2³ det(A) = 16।"
+        ]
+      }
+    },
+    "maths-determinants_Q013": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "For order n = 3, det(adj(B)) = (det B)^(3−1) = 2² = 4.",
+        "hi": "कोटि n = 3 के लिए det(adj(B)) = (det B)² = 4।"
+      },
+      "steps": {
+        "en": [
+          "For order n = 3, det(adj(B)) = (det B)^(3−1) = 2² = 4."
+        ],
+        "hi": [
+          "कोटि n = 3 के लिए det(adj(B)) = (det B)² = 4।"
+        ]
+      }
+    },
+    "maths-determinants_Q014": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Area = ½ |det([[0,0,1],[2,0,1],[0,3,1]])| = ½ × 2 × 3 = 3.",
+        "hi": "क्षेत्रफल = ½ × 2 × 3 = 3।"
+      },
+      "steps": {
+        "en": [
+          "Area = ½ |det([[0,0,1],[2,0,1],[0,3,1]])| = ½ × 2 × 3 = 3."
+        ],
+        "hi": [
+          "क्षेत्रफल = ½ × 2 × 3 = 3।"
+        ]
+      }
+    },
+    "maths-determinants_Q015": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Using det(adj(adj(C))) = (det C)^((n−1)²) for n = 3 gives (2)^(2²) = 2⁴ = 16.",
+        "hi": "सूत्र det(adj(adj(C))) = (det C)^((n−1)²) से n = 3 पर 2⁴ = 16।"
+      },
+      "steps": {
+        "en": [
+          "Using det(adj(adj(C))) = (det C)^((n−1)²) for n = 3 gives (2)^(2²) = 2⁴ = 16."
+        ],
+        "hi": [
+          "सूत्र det(adj(adj(C))) = (det C)^((n−1)²) से n = 3 पर 2⁴ = 16।"
+        ]
+      }
+    },
+    "maths-determinants_Q016": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "det = (3)(4) − (2)(1) = 12 − 2 = 10.",
+        "hi": "सारणिक = (3)(4) − (2)(1) = 10।"
+      },
+      "steps": {
+        "en": [
+          "det = (3)(4) − (2)(1) = 12 − 2 = 10."
+        ],
+        "hi": [
+          "सारणिक = (3)(4) − (2)(1) = 10।"
+        ]
+      }
+    },
+    "maths-determinants_Q017": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "For a 3×3 matrix, det(3A) = 3³ det(A) = 27 × 2 = 54.",
+        "hi": "3×3 आव्यूह के लिए det(3A) = 3³ det(A) = 54।"
+      },
+      "steps": {
+        "en": [
+          "For a 3×3 matrix, det(3A) = 3³ det(A) = 27 × 2 = 54."
+        ],
+        "hi": [
+          "3×3 आव्यूह के लिए det(3A) = 3³ det(A) = 54।"
+        ]
+      }
+    },
+    "maths-determinants_Q018": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "For order n = 3, det(adj(B)) = (det B)^(3−1) = 3² = 9.",
+        "hi": "कोटि n = 3 के लिए det(adj(B)) = (det B)² = 9।"
+      },
+      "steps": {
+        "en": [
+          "For order n = 3, det(adj(B)) = (det B)^(3−1) = 3² = 9."
+        ],
+        "hi": [
+          "कोटि n = 3 के लिए det(adj(B)) = (det B)² = 9।"
+        ]
+      }
+    },
+    "maths-determinants_Q019": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Area = ½ |det([[0,0,1],[4,0,1],[0,3,1]])| = ½ × 4 × 3 = 6.",
+        "hi": "क्षेत्रफल = ½ × 4 × 3 = 6।"
+      },
+      "steps": {
+        "en": [
+          "Area = ½ |det([[0,0,1],[4,0,1],[0,3,1]])| = ½ × 4 × 3 = 6."
+        ],
+        "hi": [
+          "क्षेत्रफल = ½ × 4 × 3 = 6।"
+        ]
+      }
+    },
+    "maths-determinants_Q020": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Using det(adj(adj(C))) = (det C)^((n−1)²) for n = 3 gives (3)^(2²) = 3⁴ = 81.",
+        "hi": "सूत्र det(adj(adj(C))) = (det C)^((n−1)²) से n = 3 पर 3⁴ = 81।"
+      },
+      "steps": {
+        "en": [
+          "Using det(adj(adj(C))) = (det C)^((n−1)²) for n = 3 gives (3)^(2²) = 3⁴ = 81."
+        ],
+        "hi": [
+          "सूत्र det(adj(adj(C))) = (det C)^((n−1)²) से n = 3 पर 3⁴ = 81।"
+        ]
+      }
+    },
+    "maths-determinants_Q021": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "det = (4)(5) − (3)(1) = 20 − 3 = 17.",
+        "hi": "सारणिक = (4)(5) − (3)(1) = 17।"
+      },
+      "steps": {
+        "en": [
+          "det = (4)(5) − (3)(1) = 20 − 3 = 17."
+        ],
+        "hi": [
+          "सारणिक = (4)(5) − (3)(1) = 17।"
+        ]
+      }
+    },
+    "maths-determinants_Q022": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "For a 3×3 matrix, det(4A) = 4³ det(A) = 64 × 2 = 128.",
+        "hi": "3×3 आव्यूह के लिए det(4A) = 4³ det(A) = 128।"
+      },
+      "steps": {
+        "en": [
+          "For a 3×3 matrix, det(4A) = 4³ det(A) = 64 × 2 = 128."
+        ],
+        "hi": [
+          "3×3 आव्यूह के लिए det(4A) = 4³ det(A) = 128।"
+        ]
+      }
+    },
+    "maths-determinants_Q023": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "For order n = 3, det(adj(B)) = (det B)^(3−1) = 4² = 16.",
+        "hi": "कोटि n = 3 के लिए det(adj(B)) = (det B)² = 16।"
+      },
+      "steps": {
+        "en": [
+          "For order n = 3, det(adj(B)) = (det B)^(3−1) = 4² = 16."
+        ],
+        "hi": [
+          "कोटि n = 3 के लिए det(adj(B)) = (det B)² = 16।"
+        ]
+      }
+    },
+    "maths-determinants_Q024": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Area = ½ |det([[0,0,1],[6,0,1],[0,3,1]])| = ½ × 6 × 3 = 9.",
+        "hi": "क्षेत्रफल = ½ × 6 × 3 = 9।"
+      },
+      "steps": {
+        "en": [
+          "Area = ½ |det([[0,0,1],[6,0,1],[0,3,1]])| = ½ × 6 × 3 = 9."
+        ],
+        "hi": [
+          "क्षेत्रफल = ½ × 6 × 3 = 9।"
+        ]
+      }
+    },
+    "maths-determinants_Q025": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Using det(adj(adj(C))) = (det C)^((n−1)²) for n = 3 gives (4)^(2²) = 4⁴ = 256.",
+        "hi": "सूत्र det(adj(adj(C))) = (det C)^((n−1)²) से n = 3 पर 4⁴ = 256।"
+      },
+      "steps": {
+        "en": [
+          "Using det(adj(adj(C))) = (det C)^((n−1)²) for n = 3 gives (4)^(2²) = 4⁴ = 256."
+        ],
+        "hi": [
+          "सूत्र det(adj(adj(C))) = (det C)^((n−1)²) से n = 3 पर 4⁴ = 256।"
+        ]
+      }
+    },
+    "maths-determinants_Q026": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "det = (5)(6) − (1)(2) = 30 − 2 = 28.",
+        "hi": "सारणिक = (5)(6) − (1)(2) = 28।"
+      },
+      "steps": {
+        "en": [
+          "det = (5)(6) − (1)(2) = 30 − 2 = 28."
+        ],
+        "hi": [
+          "सारणिक = (5)(6) − (1)(2) = 28।"
+        ]
+      }
+    },
+    "maths-determinants_Q027": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "For a 3×3 matrix, det(5A) = 5³ det(A) = 125 × 2 = 250.",
+        "hi": "3×3 आव्यूह के लिए det(5A) = 5³ det(A) = 250।"
+      },
+      "steps": {
+        "en": [
+          "For a 3×3 matrix, det(5A) = 5³ det(A) = 125 × 2 = 250."
+        ],
+        "hi": [
+          "3×3 आव्यूह के लिए det(5A) = 5³ det(A) = 250।"
+        ]
+      }
+    },
+    "maths-determinants_Q028": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "For order n = 3, det(adj(B)) = (det B)^(3−1) = 5² = 25.",
+        "hi": "कोटि n = 3 के लिए det(adj(B)) = (det B)² = 25।"
+      },
+      "steps": {
+        "en": [
+          "For order n = 3, det(adj(B)) = (det B)^(3−1) = 5² = 25."
+        ],
+        "hi": [
+          "कोटि n = 3 के लिए det(adj(B)) = (det B)² = 25।"
+        ]
+      }
+    },
+    "maths-determinants_Q029": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Area = ½ |det([[0,0,1],[8,0,1],[0,3,1]])| = ½ × 8 × 3 = 12.",
+        "hi": "क्षेत्रफल = ½ × 8 × 3 = 12।"
+      },
+      "steps": {
+        "en": [
+          "Area = ½ |det([[0,0,1],[8,0,1],[0,3,1]])| = ½ × 8 × 3 = 12."
+        ],
+        "hi": [
+          "क्षेत्रफल = ½ × 8 × 3 = 12।"
+        ]
+      }
+    },
+    "maths-determinants_Q030": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Using det(adj(adj(C))) = (det C)^((n−1)²) for n = 3 gives (5)^(2²) = 5⁴ = 625.",
+        "hi": "सूत्र det(adj(adj(C))) = (det C)^((n−1)²) से n = 3 पर 5⁴ = 625।"
+      },
+      "steps": {
+        "en": [
+          "Using det(adj(adj(C))) = (det C)^((n−1)²) for n = 3 gives (5)^(2²) = 5⁴ = 625."
+        ],
+        "hi": [
+          "सूत्र det(adj(adj(C))) = (det C)^((n−1)²) से n = 3 पर 5⁴ = 625।"
+        ]
+      }
+    },
+    "maths-determinants_Q031": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "det = (6)(3) − (2)(2) = 18 − 4 = 14.",
+        "hi": "सारणिक = (6)(3) − (2)(2) = 14।"
+      },
+      "steps": {
+        "en": [
+          "det = (6)(3) − (2)(2) = 18 − 4 = 14."
+        ],
+        "hi": [
+          "सारणिक = (6)(3) − (2)(2) = 14।"
+        ]
+      }
+    },
+    "maths-determinants_Q032": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "For a 3×3 matrix, det(2A) = 2³ det(A) = 8 × 3 = 24.",
+        "hi": "3×3 आव्यूह के लिए det(2A) = 2³ det(A) = 24।"
+      },
+      "steps": {
+        "en": [
+          "For a 3×3 matrix, det(2A) = 2³ det(A) = 8 × 3 = 24."
+        ],
+        "hi": [
+          "3×3 आव्यूह के लिए det(2A) = 2³ det(A) = 24।"
+        ]
+      }
+    },
+    "maths-determinants_Q033": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "For order n = 3, det(adj(B)) = (det B)^(3−1) = 6² = 36.",
+        "hi": "कोटि n = 3 के लिए det(adj(B)) = (det B)² = 36।"
+      },
+      "steps": {
+        "en": [
+          "For order n = 3, det(adj(B)) = (det B)^(3−1) = 6² = 36."
+        ],
+        "hi": [
+          "कोटि n = 3 के लिए det(adj(B)) = (det B)² = 36।"
+        ]
+      }
+    },
+    "maths-determinants_Q034": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Area = ½ |det([[0,0,1],[10,0,1],[0,3,1]])| = ½ × 10 × 3 = 15.",
+        "hi": "क्षेत्रफल = ½ × 10 × 3 = 15।"
+      },
+      "steps": {
+        "en": [
+          "Area = ½ |det([[0,0,1],[10,0,1],[0,3,1]])| = ½ × 10 × 3 = 15."
+        ],
+        "hi": [
+          "क्षेत्रफल = ½ × 10 × 3 = 15।"
+        ]
+      }
+    },
+    "maths-determinants_Q035": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Using det(adj(adj(C))) = (det C)^((n−1)²) for n = 3 gives (2)^(2²) = 2⁴ = 16.",
+        "hi": "सूत्र det(adj(adj(C))) = (det C)^((n−1)²) से n = 3 पर 2⁴ = 16।"
+      },
+      "steps": {
+        "en": [
+          "Using det(adj(adj(C))) = (det C)^((n−1)²) for n = 3 gives (2)^(2²) = 2⁴ = 16."
+        ],
+        "hi": [
+          "सूत्र det(adj(adj(C))) = (det C)^((n−1)²) से n = 3 पर 2⁴ = 16।"
+        ]
+      }
+    },
+    "maths-determinants_Q036": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "det = (2)(4) − (3)(2) = 8 − 6 = 2.",
+        "hi": "सारणिक = (2)(4) − (3)(2) = 2।"
+      },
+      "steps": {
+        "en": [
+          "det = (2)(4) − (3)(2) = 8 − 6 = 2."
+        ],
+        "hi": [
+          "सारणिक = (2)(4) − (3)(2) = 2।"
+        ]
+      }
+    },
+    "maths-determinants_Q037": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "For a 3×3 matrix, det(3A) = 3³ det(A) = 27 × 3 = 81.",
+        "hi": "3×3 आव्यूह के लिए det(3A) = 3³ det(A) = 81।"
+      },
+      "steps": {
+        "en": [
+          "For a 3×3 matrix, det(3A) = 3³ det(A) = 27 × 3 = 81."
+        ],
+        "hi": [
+          "3×3 आव्यूह के लिए det(3A) = 3³ det(A) = 81।"
+        ]
+      }
+    },
+    "maths-determinants_Q038": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "For order n = 3, det(adj(B)) = (det B)^(3−1) = 7² = 49.",
+        "hi": "कोटि n = 3 के लिए det(adj(B)) = (det B)² = 49।"
+      },
+      "steps": {
+        "en": [
+          "For order n = 3, det(adj(B)) = (det B)^(3−1) = 7² = 49."
+        ],
+        "hi": [
+          "कोटि n = 3 के लिए det(adj(B)) = (det B)² = 49।"
+        ]
+      }
+    },
+    "maths-determinants_Q039": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Area = ½ |det([[0,0,1],[12,0,1],[0,3,1]])| = ½ × 12 × 3 = 18.",
+        "hi": "क्षेत्रफल = ½ × 12 × 3 = 18।"
+      },
+      "steps": {
+        "en": [
+          "Area = ½ |det([[0,0,1],[12,0,1],[0,3,1]])| = ½ × 12 × 3 = 18."
+        ],
+        "hi": [
+          "क्षेत्रफल = ½ × 12 × 3 = 18।"
+        ]
+      }
+    },
+    "maths-determinants_Q040": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Using det(adj(adj(C))) = (det C)^((n−1)²) for n = 3 gives (3)^(2²) = 3⁴ = 81.",
+        "hi": "सूत्र det(adj(adj(C))) = (det C)^((n−1)²) से n = 3 पर 3⁴ = 81।"
+      },
+      "steps": {
+        "en": [
+          "Using det(adj(adj(C))) = (det C)^((n−1)²) for n = 3 gives (3)^(2²) = 3⁴ = 81."
+        ],
+        "hi": [
+          "सूत्र det(adj(adj(C))) = (det C)^((n−1)²) से n = 3 पर 3⁴ = 81।"
+        ]
+      }
+    },
+    "maths-determinants_Q041": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "det = (3)(5) − (1)(3) = 15 − 3 = 12.",
+        "hi": "सारणिक = (3)(5) − (1)(3) = 12।"
+      },
+      "steps": {
+        "en": [
+          "det = (3)(5) − (1)(3) = 15 − 3 = 12."
+        ],
+        "hi": [
+          "सारणिक = (3)(5) − (1)(3) = 12।"
+        ]
+      }
+    },
+    "maths-determinants_Q042": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "For a 3×3 matrix, det(4A) = 4³ det(A) = 64 × 3 = 192.",
+        "hi": "3×3 आव्यूह के लिए det(4A) = 4³ det(A) = 192।"
+      },
+      "steps": {
+        "en": [
+          "For a 3×3 matrix, det(4A) = 4³ det(A) = 64 × 3 = 192."
+        ],
+        "hi": [
+          "3×3 आव्यूह के लिए det(4A) = 4³ det(A) = 192।"
+        ]
+      }
+    },
+    "maths-determinants_Q043": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "For order n = 3, det(adj(B)) = (det B)^(3−1) = 8² = 64.",
+        "hi": "कोटि n = 3 के लिए det(adj(B)) = (det B)² = 64।"
+      },
+      "steps": {
+        "en": [
+          "For order n = 3, det(adj(B)) = (det B)^(3−1) = 8² = 64."
+        ],
+        "hi": [
+          "कोटि n = 3 के लिए det(adj(B)) = (det B)² = 64।"
+        ]
+      }
+    },
+    "maths-determinants_Q044": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Area = ½ |det([[0,0,1],[2,0,1],[0,5,1]])| = ½ × 2 × 5 = 5.",
+        "hi": "क्षेत्रफल = ½ × 2 × 5 = 5।"
+      },
+      "steps": {
+        "en": [
+          "Area = ½ |det([[0,0,1],[2,0,1],[0,5,1]])| = ½ × 2 × 5 = 5."
+        ],
+        "hi": [
+          "क्षेत्रफल = ½ × 2 × 5 = 5।"
+        ]
+      }
+    },
+    "maths-determinants_Q045": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Using det(adj(adj(C))) = (det C)^((n−1)²) for n = 3 gives (4)^(2²) = 4⁴ = 256.",
+        "hi": "सूत्र det(adj(adj(C))) = (det C)^((n−1)²) से n = 3 पर 4⁴ = 256।"
+      },
+      "steps": {
+        "en": [
+          "Using det(adj(adj(C))) = (det C)^((n−1)²) for n = 3 gives (4)^(2²) = 4⁴ = 256."
+        ],
+        "hi": [
+          "सूत्र det(adj(adj(C))) = (det C)^((n−1)²) से n = 3 पर 4⁴ = 256।"
+        ]
+      }
+    },
+    "maths-determinants_Q046": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "det = (4)(6) − (2)(3) = 24 − 6 = 18.",
+        "hi": "सारणिक = (4)(6) − (2)(3) = 18।"
+      },
+      "steps": {
+        "en": [
+          "det = (4)(6) − (2)(3) = 24 − 6 = 18."
+        ],
+        "hi": [
+          "सारणिक = (4)(6) − (2)(3) = 18।"
+        ]
+      }
+    },
+    "maths-determinants_Q047": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "For a 3×3 matrix, det(5A) = 5³ det(A) = 125 × 3 = 375.",
+        "hi": "3×3 आव्यूह के लिए det(5A) = 5³ det(A) = 375।"
+      },
+      "steps": {
+        "en": [
+          "For a 3×3 matrix, det(5A) = 5³ det(A) = 125 × 3 = 375."
+        ],
+        "hi": [
+          "3×3 आव्यूह के लिए det(5A) = 5³ det(A) = 375।"
+        ]
+      }
+    },
+    "maths-determinants_Q048": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "For order n = 3, det(adj(B)) = (det B)^(3−1) = 2² = 4.",
+        "hi": "कोटि n = 3 के लिए det(adj(B)) = (det B)² = 4।"
+      },
+      "steps": {
+        "en": [
+          "For order n = 3, det(adj(B)) = (det B)^(3−1) = 2² = 4."
+        ],
+        "hi": [
+          "कोटि n = 3 के लिए det(adj(B)) = (det B)² = 4।"
+        ]
+      }
+    },
+    "maths-determinants_Q049": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Area = ½ |det([[0,0,1],[4,0,1],[0,5,1]])| = ½ × 4 × 5 = 10.",
+        "hi": "क्षेत्रफल = ½ × 4 × 5 = 10।"
+      },
+      "steps": {
+        "en": [
+          "Area = ½ |det([[0,0,1],[4,0,1],[0,5,1]])| = ½ × 4 × 5 = 10."
+        ],
+        "hi": [
+          "क्षेत्रफल = ½ × 4 × 5 = 10।"
+        ]
+      }
+    },
+    "maths-determinants_Q050": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Using det(adj(adj(C))) = (det C)^((n−1)²) for n = 3 gives (5)^(2²) = 5⁴ = 625.",
+        "hi": "सूत्र det(adj(adj(C))) = (det C)^((n−1)²) से n = 3 पर 5⁴ = 625।"
+      },
+      "steps": {
+        "en": [
+          "Using det(adj(adj(C))) = (det C)^((n−1)²) for n = 3 gives (5)^(2²) = 5⁴ = 625."
+        ],
+        "hi": [
+          "सूत्र det(adj(adj(C))) = (det C)^((n−1)²) से n = 3 पर 5⁴ = 625।"
+        ]
+      }
+    },
+    "maths-determinants_Q051": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "det = (5)(3) − (3)(3) = 15 − 9 = 6.",
+        "hi": "सारणिक = (5)(3) − (3)(3) = 6।"
+      },
+      "steps": {
+        "en": [
+          "det = (5)(3) − (3)(3) = 15 − 9 = 6."
+        ],
+        "hi": [
+          "सारणिक = (5)(3) − (3)(3) = 6।"
+        ]
+      }
+    },
+    "maths-determinants_Q052": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "For a 3×3 matrix, det(2A) = 2³ det(A) = 8 × 4 = 32.",
+        "hi": "3×3 आव्यूह के लिए det(2A) = 2³ det(A) = 32।"
+      },
+      "steps": {
+        "en": [
+          "For a 3×3 matrix, det(2A) = 2³ det(A) = 8 × 4 = 32."
+        ],
+        "hi": [
+          "3×3 आव्यूह के लिए det(2A) = 2³ det(A) = 32।"
+        ]
+      }
+    },
+    "maths-determinants_Q053": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "For order n = 3, det(adj(B)) = (det B)^(3−1) = 3² = 9.",
+        "hi": "कोटि n = 3 के लिए det(adj(B)) = (det B)² = 9।"
+      },
+      "steps": {
+        "en": [
+          "For order n = 3, det(adj(B)) = (det B)^(3−1) = 3² = 9."
+        ],
+        "hi": [
+          "कोटि n = 3 के लिए det(adj(B)) = (det B)² = 9।"
+        ]
+      }
+    },
+    "maths-determinants_Q054": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Area = ½ |det([[0,0,1],[6,0,1],[0,5,1]])| = ½ × 6 × 5 = 15.",
+        "hi": "क्षेत्रफल = ½ × 6 × 5 = 15।"
+      },
+      "steps": {
+        "en": [
+          "Area = ½ |det([[0,0,1],[6,0,1],[0,5,1]])| = ½ × 6 × 5 = 15."
+        ],
+        "hi": [
+          "क्षेत्रफल = ½ × 6 × 5 = 15।"
+        ]
+      }
+    },
+    "maths-determinants_Q055": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Using det(adj(adj(C))) = (det C)^((n−1)²) for n = 3 gives (2)^(2²) = 2⁴ = 16.",
+        "hi": "सूत्र det(adj(adj(C))) = (det C)^((n−1)²) से n = 3 पर 2⁴ = 16।"
+      },
+      "steps": {
+        "en": [
+          "Using det(adj(adj(C))) = (det C)^((n−1)²) for n = 3 gives (2)^(2²) = 2⁴ = 16."
+        ],
+        "hi": [
+          "सूत्र det(adj(adj(C))) = (det C)^((n−1)²) से n = 3 पर 2⁴ = 16।"
+        ]
+      }
+    },
+    "maths-determinants_Q056": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "det = (6)(4) − (1)(4) = 24 − 4 = 20.",
+        "hi": "सारणिक = (6)(4) − (1)(4) = 20।"
+      },
+      "steps": {
+        "en": [
+          "det = (6)(4) − (1)(4) = 24 − 4 = 20."
+        ],
+        "hi": [
+          "सारणिक = (6)(4) − (1)(4) = 20।"
+        ]
+      }
+    },
+    "maths-determinants_Q057": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "For a 3×3 matrix, det(3A) = 3³ det(A) = 27 × 4 = 108.",
+        "hi": "3×3 आव्यूह के लिए det(3A) = 3³ det(A) = 108।"
+      },
+      "steps": {
+        "en": [
+          "For a 3×3 matrix, det(3A) = 3³ det(A) = 27 × 4 = 108."
+        ],
+        "hi": [
+          "3×3 आव्यूह के लिए det(3A) = 3³ det(A) = 108।"
+        ]
+      }
+    },
+    "maths-determinants_Q058": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "For order n = 3, det(adj(B)) = (det B)^(3−1) = 4² = 16.",
+        "hi": "कोटि n = 3 के लिए det(adj(B)) = (det B)² = 16।"
+      },
+      "steps": {
+        "en": [
+          "For order n = 3, det(adj(B)) = (det B)^(3−1) = 4² = 16."
+        ],
+        "hi": [
+          "कोटि n = 3 के लिए det(adj(B)) = (det B)² = 16।"
+        ]
+      }
+    },
+    "maths-determinants_Q059": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Area = ½ |det([[0,0,1],[8,0,1],[0,5,1]])| = ½ × 8 × 5 = 20.",
+        "hi": "क्षेत्रफल = ½ × 8 × 5 = 20।"
+      },
+      "steps": {
+        "en": [
+          "Area = ½ |det([[0,0,1],[8,0,1],[0,5,1]])| = ½ × 8 × 5 = 20."
+        ],
+        "hi": [
+          "क्षेत्रफल = ½ × 8 × 5 = 20।"
+        ]
+      }
+    },
+    "maths-determinants_Q060": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Using det(adj(adj(C))) = (det C)^((n−1)²) for n = 3 gives (3)^(2²) = 3⁴ = 81.",
+        "hi": "सूत्र det(adj(adj(C))) = (det C)^((n−1)²) से n = 3 पर 3⁴ = 81।"
+      },
+      "steps": {
+        "en": [
+          "Using det(adj(adj(C))) = (det C)^((n−1)²) for n = 3 gives (3)^(2²) = 3⁴ = 81."
+        ],
+        "hi": [
+          "सूत्र det(adj(adj(C))) = (det C)^((n−1)²) से n = 3 पर 3⁴ = 81।"
+        ]
+      }
+    },
+    "maths-determinants_Q061": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "det = (2)(5) − (2)(4) = 10 − 8 = 2.",
+        "hi": "सारणिक = (2)(5) − (2)(4) = 2।"
+      },
+      "steps": {
+        "en": [
+          "det = (2)(5) − (2)(4) = 10 − 8 = 2."
+        ],
+        "hi": [
+          "सारणिक = (2)(5) − (2)(4) = 2।"
+        ]
+      }
+    },
+    "maths-determinants_Q062": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "For a 3×3 matrix, det(4A) = 4³ det(A) = 64 × 4 = 256.",
+        "hi": "3×3 आव्यूह के लिए det(4A) = 4³ det(A) = 256।"
+      },
+      "steps": {
+        "en": [
+          "For a 3×3 matrix, det(4A) = 4³ det(A) = 64 × 4 = 256."
+        ],
+        "hi": [
+          "3×3 आव्यूह के लिए det(4A) = 4³ det(A) = 256।"
+        ]
+      }
+    },
+    "maths-determinants_Q063": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "For order n = 3, det(adj(B)) = (det B)^(3−1) = 5² = 25.",
+        "hi": "कोटि n = 3 के लिए det(adj(B)) = (det B)² = 25।"
+      },
+      "steps": {
+        "en": [
+          "For order n = 3, det(adj(B)) = (det B)^(3−1) = 5² = 25."
+        ],
+        "hi": [
+          "कोटि n = 3 के लिए det(adj(B)) = (det B)² = 25।"
+        ]
+      }
+    },
+    "maths-determinants_Q064": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Area = ½ |det([[0,0,1],[10,0,1],[0,5,1]])| = ½ × 10 × 5 = 25.",
+        "hi": "क्षेत्रफल = ½ × 10 × 5 = 25।"
+      },
+      "steps": {
+        "en": [
+          "Area = ½ |det([[0,0,1],[10,0,1],[0,5,1]])| = ½ × 10 × 5 = 25."
+        ],
+        "hi": [
+          "क्षेत्रफल = ½ × 10 × 5 = 25।"
+        ]
+      }
+    },
+    "maths-determinants_Q065": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Using det(adj(adj(C))) = (det C)^((n−1)²) for n = 3 gives (4)^(2²) = 4⁴ = 256.",
+        "hi": "सूत्र det(adj(adj(C))) = (det C)^((n−1)²) से n = 3 पर 4⁴ = 256।"
+      },
+      "steps": {
+        "en": [
+          "Using det(adj(adj(C))) = (det C)^((n−1)²) for n = 3 gives (4)^(2²) = 4⁴ = 256."
+        ],
+        "hi": [
+          "सूत्र det(adj(adj(C))) = (det C)^((n−1)²) से n = 3 पर 4⁴ = 256।"
+        ]
+      }
+    },
+    "maths-determinants_Q066": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "det = (3)(6) − (3)(4) = 18 − 12 = 6.",
+        "hi": "सारणिक = (3)(6) − (3)(4) = 6।"
+      },
+      "steps": {
+        "en": [
+          "det = (3)(6) − (3)(4) = 18 − 12 = 6."
+        ],
+        "hi": [
+          "सारणिक = (3)(6) − (3)(4) = 6।"
+        ]
+      }
+    },
+    "maths-determinants_Q067": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "For a 3×3 matrix, det(5A) = 5³ det(A) = 125 × 4 = 500.",
+        "hi": "3×3 आव्यूह के लिए det(5A) = 5³ det(A) = 500।"
+      },
+      "steps": {
+        "en": [
+          "For a 3×3 matrix, det(5A) = 5³ det(A) = 125 × 4 = 500."
+        ],
+        "hi": [
+          "3×3 आव्यूह के लिए det(5A) = 5³ det(A) = 500।"
+        ]
+      }
+    },
+    "maths-determinants_Q068": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "For order n = 3, det(adj(B)) = (det B)^(3−1) = 6² = 36.",
+        "hi": "कोटि n = 3 के लिए det(adj(B)) = (det B)² = 36।"
+      },
+      "steps": {
+        "en": [
+          "For order n = 3, det(adj(B)) = (det B)^(3−1) = 6² = 36."
+        ],
+        "hi": [
+          "कोटि n = 3 के लिए det(adj(B)) = (det B)² = 36।"
+        ]
+      }
+    },
+    "maths-determinants_Q069": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Area = ½ |det([[0,0,1],[12,0,1],[0,5,1]])| = ½ × 12 × 5 = 30.",
+        "hi": "क्षेत्रफल = ½ × 12 × 5 = 30।"
+      },
+      "steps": {
+        "en": [
+          "Area = ½ |det([[0,0,1],[12,0,1],[0,5,1]])| = ½ × 12 × 5 = 30."
+        ],
+        "hi": [
+          "क्षेत्रफल = ½ × 12 × 5 = 30।"
+        ]
+      }
+    },
+    "maths-determinants_Q070": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Using det(adj(adj(C))) = (det C)^((n−1)²) for n = 3 gives (5)^(2²) = 5⁴ = 625.",
+        "hi": "सूत्र det(adj(adj(C))) = (det C)^((n−1)²) से n = 3 पर 5⁴ = 625।"
+      },
+      "steps": {
+        "en": [
+          "Using det(adj(adj(C))) = (det C)^((n−1)²) for n = 3 gives (5)^(2²) = 5⁴ = 625."
+        ],
+        "hi": [
+          "सूत्र det(adj(adj(C))) = (det C)^((n−1)²) से n = 3 पर 5⁴ = 625।"
+        ]
+      }
+    },
+    "maths-determinants_Q071": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "det = (4)(3) − (1)(1) = 12 − 1 = 11.",
+        "hi": "सारणिक = (4)(3) − (1)(1) = 11।"
+      },
+      "steps": {
+        "en": [
+          "det = (4)(3) − (1)(1) = 12 − 1 = 11."
+        ],
+        "hi": [
+          "सारणिक = (4)(3) − (1)(1) = 11।"
+        ]
+      }
+    },
+    "maths-determinants_Q072": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "For a 3×3 matrix, det(2A) = 2³ det(A) = 8 × 5 = 40.",
+        "hi": "3×3 आव्यूह के लिए det(2A) = 2³ det(A) = 40।"
+      },
+      "steps": {
+        "en": [
+          "For a 3×3 matrix, det(2A) = 2³ det(A) = 8 × 5 = 40."
+        ],
+        "hi": [
+          "3×3 आव्यूह के लिए det(2A) = 2³ det(A) = 40।"
+        ]
+      }
+    },
+    "maths-determinants_Q073": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "For order n = 3, det(adj(B)) = (det B)^(3−1) = 7² = 49.",
+        "hi": "कोटि n = 3 के लिए det(adj(B)) = (det B)² = 49।"
+      },
+      "steps": {
+        "en": [
+          "For order n = 3, det(adj(B)) = (det B)^(3−1) = 7² = 49."
+        ],
+        "hi": [
+          "कोटि n = 3 के लिए det(adj(B)) = (det B)² = 49।"
+        ]
+      }
+    },
+    "maths-determinants_Q074": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Area = ½ |det([[0,0,1],[2,0,1],[0,7,1]])| = ½ × 2 × 7 = 7.",
+        "hi": "क्षेत्रफल = ½ × 2 × 7 = 7।"
+      },
+      "steps": {
+        "en": [
+          "Area = ½ |det([[0,0,1],[2,0,1],[0,7,1]])| = ½ × 2 × 7 = 7."
+        ],
+        "hi": [
+          "क्षेत्रफल = ½ × 2 × 7 = 7।"
+        ]
+      }
+    },
+    "maths-determinants_Q075": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Using det(adj(adj(C))) = (det C)^((n−1)²) for n = 3 gives (2)^(2²) = 2⁴ = 16.",
+        "hi": "सूत्र det(adj(adj(C))) = (det C)^((n−1)²) से n = 3 पर 2⁴ = 16।"
+      },
+      "steps": {
+        "en": [
+          "Using det(adj(adj(C))) = (det C)^((n−1)²) for n = 3 gives (2)^(2²) = 2⁴ = 16."
+        ],
+        "hi": [
+          "सूत्र det(adj(adj(C))) = (det C)^((n−1)²) से n = 3 पर 2⁴ = 16।"
+        ]
+      }
+    },
+    "maths-determinants_Q076": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Vandermonde determinant equals (b−a)(c−a)(c−b) = (2)(5)(3) = 30.",
+        "hi": "वांडरमोंड सारणिक का मान (2)(5)(3) = 30 होता है।"
+      },
+      "steps": {
+        "en": [
+          "Apply R₂ → R₂ − R₁ and R₃ → R₃ − R₁.",
+          "Product = (2)(5)(3) = 30."
+        ],
+        "hi": [
+          "पंक्ति संक्रियाएँ लागू करें।",
+          "मान = 30।"
+        ]
+      }
+    },
+    "maths-determinants_Q077": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Subtracting equation 2 from equation 3 gives (λ − 3)z = μ − 10. For no solution, λ − 3 = 0 and μ − 10 ≠ 0.",
+        "hi": "तीसरे समीकरण से दूसरा घटाने पर (λ − 3)z = μ − 10। कोई हल न होने के लिए λ = 3 और μ ≠ 10।"
+      },
+      "steps": {
+        "en": [
+          "Compare equations 2 and 3.",
+          "Inconsistency requires λ = 3 and μ ≠ 10."
+        ],
+        "hi": [
+          "समीकरण 2 और 3 की तुलना करें।",
+          "उत्तर: λ = 3, μ ≠ 10।"
+        ]
+      }
+    },
+    "maths-determinants_Q078": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "det = (6)(5) − (1)(3) = 30 − 3 = 27.",
+        "hi": "सारणिक = (6)(5) − (1)(3) = 27।"
+      },
+      "steps": {
+        "en": [
+          "det = (6)(5) − (1)(3) = 30 − 3 = 27."
+        ],
+        "hi": [
+          "सारणिक = (6)(5) − (1)(3) = 27।"
+        ]
+      }
+    },
+    "maths-determinants_Q079": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "For order n = 3, det(adj(B)) = (det B)^(3−1) = 7² = 49.",
+        "hi": "कोटि n = 3 के लिए det(adj(B)) = (det B)² = 49।"
+      },
+      "steps": {
+        "en": [
+          "For order n = 3, det(adj(B)) = (det B)^(3−1) = 7² = 49."
+        ],
+        "hi": [
+          "कोटि n = 3 के लिए det(adj(B)) = (det B)² = 49।"
+        ]
+      }
+    },
+    "maths-determinants_Q080": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "For a 3×3 matrix, det(4A) = 4³ det(A) = 64 × 5 = 320.",
+        "hi": "3×3 आव्यूह के लिए det(4A) = 4³ det(A) = 320।"
+      },
+      "steps": {
+        "en": [
+          "For a 3×3 matrix, det(4A) = 4³ det(A) = 64 × 5 = 320."
+        ],
+        "hi": [
+          "3×3 आव्यूह के लिए det(4A) = 4³ det(A) = 320।"
+        ]
+      }
+    },
+    "maths-determinants_Q081": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Area = ½ |det([[0,0,1],[2,0,1],[0,11,1]])| = ½ × 2 × 11 = 11.",
+        "hi": "क्षेत्रफल = ½ × 2 × 11 = 11।"
+      },
+      "steps": {
+        "en": [
+          "Area = ½ |det([[0,0,1],[2,0,1],[0,11,1]])| = ½ × 2 × 11 = 11."
+        ],
+        "hi": [
+          "क्षेत्रफल = ½ × 2 × 11 = 11।"
+        ]
+      }
+    },
+    "maths-determinants_Q082": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "det = (5)(4) − (2)(1) = 20 − 2 = 18.",
+        "hi": "सारणिक = (5)(4) − (2)(1) = 18।"
+      },
+      "steps": {
+        "en": [
+          "det = (5)(4) − (2)(1) = 20 − 2 = 18."
+        ],
+        "hi": [
+          "सारणिक = (5)(4) − (2)(1) = 18।"
+        ]
+      }
+    },
+    "maths-determinants_Q083": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Using det(adj(adj(C))) = (det C)^((n−1)²) for n = 3 gives (4)^(2²) = 4⁴ = 256.",
+        "hi": "सूत्र det(adj(adj(C))) = (det C)^((n−1)²) से n = 3 पर 4⁴ = 256।"
+      },
+      "steps": {
+        "en": [
+          "Using det(adj(adj(C))) = (det C)^((n−1)²) for n = 3 gives (4)^(2²) = 4⁴ = 256."
+        ],
+        "hi": [
+          "सूत्र det(adj(adj(C))) = (det C)^((n−1)²) से n = 3 पर 4⁴ = 256।"
+        ]
+      }
+    },
+    "maths-determinants_Q084": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "For a 3×3 matrix, det(3A) = 3³ det(A) = 27 × 5 = 135.",
+        "hi": "3×3 आव्यूह के लिए det(3A) = 3³ det(A) = 135।"
+      },
+      "steps": {
+        "en": [
+          "For a 3×3 matrix, det(3A) = 3³ det(A) = 27 × 5 = 135."
+        ],
+        "hi": [
+          "3×3 आव्यूह के लिए det(3A) = 3³ det(A) = 135।"
+        ]
+      }
+    },
+    "maths-determinants_Q085": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "For order n = 3, det(adj(B)) = (det B)^(3−1) = 8² = 64.",
+        "hi": "कोटि n = 3 के लिए det(adj(B)) = (det B)² = 64।"
+      },
+      "steps": {
+        "en": [
+          "For order n = 3, det(adj(B)) = (det B)^(3−1) = 8² = 64."
+        ],
+        "hi": [
+          "कोटि n = 3 के लिए det(adj(B)) = (det B)² = 64।"
+        ]
+      }
+    },
+    "maths-determinants_Q086": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Area = ½ |det([[0,0,1],[4,0,1],[0,7,1]])| = ½ × 4 × 7 = 14.",
+        "hi": "क्षेत्रफल = ½ × 4 × 7 = 14।"
+      },
+      "steps": {
+        "en": [
+          "Area = ½ |det([[0,0,1],[4,0,1],[0,7,1]])| = ½ × 4 × 7 = 14."
+        ],
+        "hi": [
+          "क्षेत्रफल = ½ × 4 × 7 = 14।"
+        ]
+      }
+    },
+    "maths-determinants_Q087": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Using det(adj(adj(C))) = (det C)^((n−1)²) for n = 3 gives (3)^(2²) = 3⁴ = 81.",
+        "hi": "सूत्र det(adj(adj(C))) = (det C)^((n−1)²) से n = 3 पर 3⁴ = 81।"
+      },
+      "steps": {
+        "en": [
+          "Using det(adj(adj(C))) = (det C)^((n−1)²) for n = 3 gives (3)^(2²) = 3⁴ = 81."
+        ],
+        "hi": [
+          "सूत्र det(adj(adj(C))) = (det C)^((n−1)²) से n = 3 पर 3⁴ = 81।"
+        ]
+      }
+    },
+    "maths-determinants_Q088": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "det = (6)(5) − (3)(1) = 30 − 3 = 27.",
+        "hi": "सारणिक = (6)(5) − (3)(1) = 27।"
+      },
+      "steps": {
+        "en": [
+          "det = (6)(5) − (3)(1) = 30 − 3 = 27."
+        ],
+        "hi": [
+          "सारणिक = (6)(5) − (3)(1) = 27।"
+        ]
+      }
+    },
+    "maths-determinants_Q089": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "For a 3×3 matrix, det(4A) = 4³ det(A) = 64 × 5 = 320.",
+        "hi": "3×3 आव्यूह के लिए det(4A) = 4³ det(A) = 320।"
+      },
+      "steps": {
+        "en": [
+          "For a 3×3 matrix, det(4A) = 4³ det(A) = 64 × 5 = 320."
+        ],
+        "hi": [
+          "3×3 आव्यूह के लिए det(4A) = 4³ det(A) = 320।"
+        ]
+      }
+    },
+    "maths-determinants_Q090": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "For order n = 3, det(adj(B)) = (det B)^(3−1) = 2² = 4.",
+        "hi": "कोटि n = 3 के लिए det(adj(B)) = (det B)² = 4।"
+      },
+      "steps": {
+        "en": [
+          "For order n = 3, det(adj(B)) = (det B)^(3−1) = 2² = 4."
+        ],
+        "hi": [
+          "कोटि n = 3 के लिए det(adj(B)) = (det B)² = 4।"
+        ]
+      }
+    },
+    "maths-determinants_Q091": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Area = ½ |det([[0,0,1],[6,0,1],[0,7,1]])| = ½ × 6 × 7 = 21.",
+        "hi": "क्षेत्रफल = ½ × 6 × 7 = 21।"
+      },
+      "steps": {
+        "en": [
+          "Area = ½ |det([[0,0,1],[6,0,1],[0,7,1]])| = ½ × 6 × 7 = 21."
+        ],
+        "hi": [
+          "क्षेत्रफल = ½ × 6 × 7 = 21।"
+        ]
+      }
+    },
+    "maths-determinants_Q092": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Using det(adj(adj(C))) = (det C)^((n−1)²) for n = 3 gives (4)^(2²) = 4⁴ = 256.",
+        "hi": "सूत्र det(adj(adj(C))) = (det C)^((n−1)²) से n = 3 पर 4⁴ = 256।"
+      },
+      "steps": {
+        "en": [
+          "Using det(adj(adj(C))) = (det C)^((n−1)²) for n = 3 gives (4)^(2²) = 4⁴ = 256."
+        ],
+        "hi": [
+          "सूत्र det(adj(adj(C))) = (det C)^((n−1)²) से n = 3 पर 4⁴ = 256।"
+        ]
+      }
+    },
+    "maths-determinants_Q093": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "det = (2)(6) − (1)(2) = 12 − 2 = 10.",
+        "hi": "सारणिक = (2)(6) − (1)(2) = 10।"
+      },
+      "steps": {
+        "en": [
+          "det = (2)(6) − (1)(2) = 12 − 2 = 10."
+        ],
+        "hi": [
+          "सारणिक = (2)(6) − (1)(2) = 10।"
+        ]
+      }
+    },
+    "maths-determinants_Q094": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "For a 3×3 matrix, det(5A) = 5³ det(A) = 125 × 5 = 625.",
+        "hi": "3×3 आव्यूह के लिए det(5A) = 5³ det(A) = 625।"
+      },
+      "steps": {
+        "en": [
+          "For a 3×3 matrix, det(5A) = 5³ det(A) = 125 × 5 = 625."
+        ],
+        "hi": [
+          "3×3 आव्यूह के लिए det(5A) = 5³ det(A) = 625।"
+        ]
+      }
+    },
+    "maths-determinants_Q095": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "For order n = 3, det(adj(B)) = (det B)^(3−1) = 3² = 9.",
+        "hi": "कोटि n = 3 के लिए det(adj(B)) = (det B)² = 9।"
+      },
+      "steps": {
+        "en": [
+          "For order n = 3, det(adj(B)) = (det B)^(3−1) = 3² = 9."
+        ],
+        "hi": [
+          "कोटि n = 3 के लिए det(adj(B)) = (det B)² = 9।"
+        ]
+      }
+    },
+    "maths-determinants_Q096": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Area = ½ |det([[0,0,1],[8,0,1],[0,7,1]])| = ½ × 8 × 7 = 28.",
+        "hi": "क्षेत्रफल = ½ × 8 × 7 = 28।"
+      },
+      "steps": {
+        "en": [
+          "Area = ½ |det([[0,0,1],[8,0,1],[0,7,1]])| = ½ × 8 × 7 = 28."
+        ],
+        "hi": [
+          "क्षेत्रफल = ½ × 8 × 7 = 28।"
+        ]
+      }
+    },
+    "maths-determinants_Q097": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Using det(adj(adj(C))) = (det C)^((n−1)²) for n = 3 gives (5)^(2²) = 5⁴ = 625.",
+        "hi": "सूत्र det(adj(adj(C))) = (det C)^((n−1)²) से n = 3 पर 5⁴ = 625।"
+      },
+      "steps": {
+        "en": [
+          "Using det(adj(adj(C))) = (det C)^((n−1)²) for n = 3 gives (5)^(2²) = 5⁴ = 625."
+        ],
+        "hi": [
+          "सूत्र det(adj(adj(C))) = (det C)^((n−1)²) से n = 3 पर 5⁴ = 625।"
+        ]
+      }
+    },
+    "maths-determinants_Q098": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "det = (3)(3) − (2)(2) = 9 − 4 = 5.",
+        "hi": "सारणिक = (3)(3) − (2)(2) = 5।"
+      },
+      "steps": {
+        "en": [
+          "det = (3)(3) − (2)(2) = 9 − 4 = 5."
+        ],
+        "hi": [
+          "सारणिक = (3)(3) − (2)(2) = 5।"
+        ]
+      }
+    },
+    "maths-determinants_Q099": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "For a 3×3 matrix, det(2A) = 2³ det(A) = 8 × 6 = 48.",
+        "hi": "3×3 आव्यूह के लिए det(2A) = 2³ det(A) = 48।"
+      },
+      "steps": {
+        "en": [
+          "For a 3×3 matrix, det(2A) = 2³ det(A) = 8 × 6 = 48."
+        ],
+        "hi": [
+          "3×3 आव्यूह के लिए det(2A) = 2³ det(A) = 48।"
+        ]
+      }
+    },
+    "maths-determinants_Q100": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "For order n = 3, det(adj(B)) = (det B)^(3−1) = 4² = 16.",
+        "hi": "कोटि n = 3 के लिए det(adj(B)) = (det B)² = 16।"
+      },
+      "steps": {
+        "en": [
+          "For order n = 3, det(adj(B)) = (det B)^(3−1) = 4² = 16."
+        ],
+        "hi": [
+          "कोटि n = 3 के लिए det(adj(B)) = (det B)² = 16।"
+        ]
+      }
+    },
+    "maths-determinants_Q101": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Area = ½ |det([[0,0,1],[10,0,1],[0,7,1]])| = ½ × 10 × 7 = 35.",
+        "hi": "क्षेत्रफल = ½ × 10 × 7 = 35।"
+      },
+      "steps": {
+        "en": [
+          "Area = ½ |det([[0,0,1],[10,0,1],[0,7,1]])| = ½ × 10 × 7 = 35."
+        ],
+        "hi": [
+          "क्षेत्रफल = ½ × 10 × 7 = 35।"
+        ]
+      }
+    },
+    "maths-determinants_Q102": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Using det(adj(adj(C))) = (det C)^((n−1)²) for n = 3 gives (2)^(2²) = 2⁴ = 16.",
+        "hi": "सूत्र det(adj(adj(C))) = (det C)^((n−1)²) से n = 3 पर 2⁴ = 16।"
+      },
+      "steps": {
+        "en": [
+          "Using det(adj(adj(C))) = (det C)^((n−1)²) for n = 3 gives (2)^(2²) = 2⁴ = 16."
+        ],
+        "hi": [
+          "सूत्र det(adj(adj(C))) = (det C)^((n−1)²) से n = 3 पर 2⁴ = 16।"
+        ]
+      }
+    },
+    "maths-determinants_Q103": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "det = (4)(4) − (3)(2) = 16 − 6 = 10.",
+        "hi": "सारणिक = (4)(4) − (3)(2) = 10।"
+      },
+      "steps": {
+        "en": [
+          "det = (4)(4) − (3)(2) = 16 − 6 = 10."
+        ],
+        "hi": [
+          "सारणिक = (4)(4) − (3)(2) = 10।"
+        ]
+      }
+    },
+    "maths-determinants_Q104": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "For a 3×3 matrix, det(3A) = 3³ det(A) = 27 × 6 = 162.",
+        "hi": "3×3 आव्यूह के लिए det(3A) = 3³ det(A) = 162।"
+      },
+      "steps": {
+        "en": [
+          "For a 3×3 matrix, det(3A) = 3³ det(A) = 27 × 6 = 162."
+        ],
+        "hi": [
+          "3×3 आव्यूह के लिए det(3A) = 3³ det(A) = 162।"
+        ]
+      }
+    },
+    "maths-determinants_Q105": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "For order n = 3, det(adj(B)) = (det B)^(3−1) = 5² = 25.",
+        "hi": "कोटि n = 3 के लिए det(adj(B)) = (det B)² = 25।"
+      },
+      "steps": {
+        "en": [
+          "For order n = 3, det(adj(B)) = (det B)^(3−1) = 5² = 25."
+        ],
+        "hi": [
+          "कोटि n = 3 के लिए det(adj(B)) = (det B)² = 25।"
+        ]
+      }
+    },
+    "maths-determinants_Q106": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Area = ½ |det([[0,0,1],[12,0,1],[0,7,1]])| = ½ × 12 × 7 = 42.",
+        "hi": "क्षेत्रफल = ½ × 12 × 7 = 42।"
+      },
+      "steps": {
+        "en": [
+          "Area = ½ |det([[0,0,1],[12,0,1],[0,7,1]])| = ½ × 12 × 7 = 42."
+        ],
+        "hi": [
+          "क्षेत्रफल = ½ × 12 × 7 = 42।"
+        ]
+      }
+    },
+    "maths-determinants_Q107": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Using det(adj(adj(C))) = (det C)^((n−1)²) for n = 3 gives (3)^(2²) = 3⁴ = 81.",
+        "hi": "सूत्र det(adj(adj(C))) = (det C)^((n−1)²) से n = 3 पर 3⁴ = 81।"
+      },
+      "steps": {
+        "en": [
+          "Using det(adj(adj(C))) = (det C)^((n−1)²) for n = 3 gives (3)^(2²) = 3⁴ = 81."
+        ],
+        "hi": [
+          "सूत्र det(adj(adj(C))) = (det C)^((n−1)²) से n = 3 पर 3⁴ = 81।"
+        ]
+      }
+    },
+    "maths-determinants_Q108": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "det = (5)(5) − (1)(3) = 25 − 3 = 22.",
+        "hi": "सारणिक = (5)(5) − (1)(3) = 22।"
+      },
+      "steps": {
+        "en": [
+          "det = (5)(5) − (1)(3) = 25 − 3 = 22."
+        ],
+        "hi": [
+          "सारणिक = (5)(5) − (1)(3) = 22।"
+        ]
+      }
+    },
+    "maths-determinants_Q109": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "For a 3×3 matrix, det(4A) = 4³ det(A) = 64 × 6 = 384.",
+        "hi": "3×3 आव्यूह के लिए det(4A) = 4³ det(A) = 384।"
+      },
+      "steps": {
+        "en": [
+          "For a 3×3 matrix, det(4A) = 4³ det(A) = 64 × 6 = 384."
+        ],
+        "hi": [
+          "3×3 आव्यूह के लिए det(4A) = 4³ det(A) = 384।"
+        ]
+      }
+    },
+    "maths-determinants_Q110": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "For order n = 3, det(adj(B)) = (det B)^(3−1) = 6² = 36.",
+        "hi": "कोटि n = 3 के लिए det(adj(B)) = (det B)² = 36।"
+      },
+      "steps": {
+        "en": [
+          "For order n = 3, det(adj(B)) = (det B)^(3−1) = 6² = 36."
+        ],
+        "hi": [
+          "कोटि n = 3 के लिए det(adj(B)) = (det B)² = 36।"
+        ]
+      }
+    },
+    "maths-determinants_Q111": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Area = ½ |det([[0,0,1],[2,0,1],[0,9,1]])| = ½ × 2 × 9 = 9.",
+        "hi": "क्षेत्रफल = ½ × 2 × 9 = 9।"
+      },
+      "steps": {
+        "en": [
+          "Area = ½ |det([[0,0,1],[2,0,1],[0,9,1]])| = ½ × 2 × 9 = 9."
+        ],
+        "hi": [
+          "क्षेत्रफल = ½ × 2 × 9 = 9।"
+        ]
+      }
+    },
+    "maths-determinants_Q112": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Using det(adj(adj(C))) = (det C)^((n−1)²) for n = 3 gives (4)^(2²) = 4⁴ = 256.",
+        "hi": "सूत्र det(adj(adj(C))) = (det C)^((n−1)²) से n = 3 पर 4⁴ = 256।"
+      },
+      "steps": {
+        "en": [
+          "Using det(adj(adj(C))) = (det C)^((n−1)²) for n = 3 gives (4)^(2²) = 4⁴ = 256."
+        ],
+        "hi": [
+          "सूत्र det(adj(adj(C))) = (det C)^((n−1)²) से n = 3 पर 4⁴ = 256।"
+        ]
+      }
+    },
+    "maths-determinants_Q113": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "det = (6)(6) − (2)(3) = 36 − 6 = 30.",
+        "hi": "सारणिक = (6)(6) − (2)(3) = 30।"
+      },
+      "steps": {
+        "en": [
+          "det = (6)(6) − (2)(3) = 36 − 6 = 30."
+        ],
+        "hi": [
+          "सारणिक = (6)(6) − (2)(3) = 30।"
+        ]
+      }
+    },
+    "maths-determinants_Q114": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "For a 3×3 matrix, det(5A) = 5³ det(A) = 125 × 6 = 750.",
+        "hi": "3×3 आव्यूह के लिए det(5A) = 5³ det(A) = 750।"
+      },
+      "steps": {
+        "en": [
+          "For a 3×3 matrix, det(5A) = 5³ det(A) = 125 × 6 = 750."
+        ],
+        "hi": [
+          "3×3 आव्यूह के लिए det(5A) = 5³ det(A) = 750।"
+        ]
+      }
+    },
+    "maths-determinants_Q115": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "For order n = 3, det(adj(B)) = (det B)^(3−1) = 7² = 49.",
+        "hi": "कोटि n = 3 के लिए det(adj(B)) = (det B)² = 49।"
+      },
+      "steps": {
+        "en": [
+          "For order n = 3, det(adj(B)) = (det B)^(3−1) = 7² = 49."
+        ],
+        "hi": [
+          "कोटि n = 3 के लिए det(adj(B)) = (det B)² = 49।"
+        ]
+      }
+    },
+    "maths-determinants_Q116": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Area = ½ |det([[0,0,1],[4,0,1],[0,9,1]])| = ½ × 4 × 9 = 18.",
+        "hi": "क्षेत्रफल = ½ × 4 × 9 = 18।"
+      },
+      "steps": {
+        "en": [
+          "Area = ½ |det([[0,0,1],[4,0,1],[0,9,1]])| = ½ × 4 × 9 = 18."
+        ],
+        "hi": [
+          "क्षेत्रफल = ½ × 4 × 9 = 18।"
+        ]
+      }
+    },
+    "maths-determinants_Q117": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Using det(adj(adj(C))) = (det C)^((n−1)²) for n = 3 gives (5)^(2²) = 5⁴ = 625.",
+        "hi": "सूत्र det(adj(adj(C))) = (det C)^((n−1)²) से n = 3 पर 5⁴ = 625।"
+      },
+      "steps": {
+        "en": [
+          "Using det(adj(adj(C))) = (det C)^((n−1)²) for n = 3 gives (5)^(2²) = 5⁴ = 625."
+        ],
+        "hi": [
+          "सूत्र det(adj(adj(C))) = (det C)^((n−1)²) से n = 3 पर 5⁴ = 625।"
+        ]
+      }
+    },
+    "maths-determinants_Q118": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "det = (2)(3) − (3)(3) = 6 − 9 = -3.",
+        "hi": "सारणिक = (2)(3) − (3)(3) = -3।"
+      },
+      "steps": {
+        "en": [
+          "det = (2)(3) − (3)(3) = 6 − 9 = -3."
+        ],
+        "hi": [
+          "सारणिक = (2)(3) − (3)(3) = -3।"
+        ]
+      }
+    },
+    "maths-determinants_Q119": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "For a 3×3 matrix, det(2A) = 2³ det(A) = 8 × 2 = 16.",
+        "hi": "3×3 आव्यूह के लिए det(2A) = 2³ det(A) = 16।"
+      },
+      "steps": {
+        "en": [
+          "For a 3×3 matrix, det(2A) = 2³ det(A) = 8 × 2 = 16."
+        ],
+        "hi": [
+          "3×3 आव्यूह के लिए det(2A) = 2³ det(A) = 16।"
+        ]
+      }
+    },
+    "maths-determinants_Q120": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "For order n = 3, det(adj(B)) = (det B)^(3−1) = 8² = 64.",
+        "hi": "कोटि n = 3 के लिए det(adj(B)) = (det B)² = 64।"
+      },
+      "steps": {
+        "en": [
+          "For order n = 3, det(adj(B)) = (det B)^(3−1) = 8² = 64."
+        ],
+        "hi": [
+          "कोटि n = 3 के लिए det(adj(B)) = (det B)² = 64।"
+        ]
+      }
+    },
+    "maths-determinants_Q121": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Area = ½ |det([[0,0,1],[6,0,1],[0,9,1]])| = ½ × 6 × 9 = 27.",
+        "hi": "क्षेत्रफल = ½ × 6 × 9 = 27।"
+      },
+      "steps": {
+        "en": [
+          "Area = ½ |det([[0,0,1],[6,0,1],[0,9,1]])| = ½ × 6 × 9 = 27."
+        ],
+        "hi": [
+          "क्षेत्रफल = ½ × 6 × 9 = 27।"
+        ]
+      }
+    },
+    "maths-determinants_Q122": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Using det(adj(adj(C))) = (det C)^((n−1)²) for n = 3 gives (2)^(2²) = 2⁴ = 16.",
+        "hi": "सूत्र det(adj(adj(C))) = (det C)^((n−1)²) से n = 3 पर 2⁴ = 16।"
+      },
+      "steps": {
+        "en": [
+          "Using det(adj(adj(C))) = (det C)^((n−1)²) for n = 3 gives (2)^(2²) = 2⁴ = 16."
+        ],
+        "hi": [
+          "सूत्र det(adj(adj(C))) = (det C)^((n−1)²) से n = 3 पर 2⁴ = 16।"
+        ]
+      }
+    },
+    "maths-determinants_Q123": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "det = (3)(4) − (1)(4) = 12 − 4 = 8.",
+        "hi": "सारणिक = (3)(4) − (1)(4) = 8।"
+      },
+      "steps": {
+        "en": [
+          "det = (3)(4) − (1)(4) = 12 − 4 = 8."
+        ],
+        "hi": [
+          "सारणिक = (3)(4) − (1)(4) = 8।"
+        ]
+      }
+    },
+    "maths-determinants_Q124": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "For a 3×3 matrix, det(3A) = 3³ det(A) = 27 × 2 = 54.",
+        "hi": "3×3 आव्यूह के लिए det(3A) = 3³ det(A) = 54।"
+      },
+      "steps": {
+        "en": [
+          "For a 3×3 matrix, det(3A) = 3³ det(A) = 27 × 2 = 54."
+        ],
+        "hi": [
+          "3×3 आव्यूह के लिए det(3A) = 3³ det(A) = 54।"
+        ]
+      }
+    },
+    "maths-determinants_Q125": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "For order n = 3, det(adj(B)) = (det B)^(3−1) = 2² = 4.",
+        "hi": "कोटि n = 3 के लिए det(adj(B)) = (det B)² = 4।"
+      },
+      "steps": {
+        "en": [
+          "For order n = 3, det(adj(B)) = (det B)^(3−1) = 2² = 4."
+        ],
+        "hi": [
+          "कोटि n = 3 के लिए det(adj(B)) = (det B)² = 4।"
+        ]
+      }
+    },
+    "maths-determinants_Q126": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Area = ½ |det([[0,0,1],[8,0,1],[0,9,1]])| = ½ × 8 × 9 = 36.",
+        "hi": "क्षेत्रफल = ½ × 8 × 9 = 36।"
+      },
+      "steps": {
+        "en": [
+          "Area = ½ |det([[0,0,1],[8,0,1],[0,9,1]])| = ½ × 8 × 9 = 36."
+        ],
+        "hi": [
+          "क्षेत्रफल = ½ × 8 × 9 = 36।"
+        ]
+      }
+    },
+    "maths-determinants_Q127": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Using det(adj(adj(C))) = (det C)^((n−1)²) for n = 3 gives (3)^(2²) = 3⁴ = 81.",
+        "hi": "सूत्र det(adj(adj(C))) = (det C)^((n−1)²) से n = 3 पर 3⁴ = 81।"
+      },
+      "steps": {
+        "en": [
+          "Using det(adj(adj(C))) = (det C)^((n−1)²) for n = 3 gives (3)^(2²) = 3⁴ = 81."
+        ],
+        "hi": [
+          "सूत्र det(adj(adj(C))) = (det C)^((n−1)²) से n = 3 पर 3⁴ = 81।"
+        ]
+      }
+    },
+    "maths-determinants_Q128": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "det = (4)(5) − (2)(4) = 20 − 8 = 12.",
+        "hi": "सारणिक = (4)(5) − (2)(4) = 12।"
+      },
+      "steps": {
+        "en": [
+          "det = (4)(5) − (2)(4) = 20 − 8 = 12."
+        ],
+        "hi": [
+          "सारणिक = (4)(5) − (2)(4) = 12।"
+        ]
+      }
+    },
+    "maths-determinants_Q129": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "For a 3×3 matrix, det(4A) = 4³ det(A) = 64 × 2 = 128.",
+        "hi": "3×3 आव्यूह के लिए det(4A) = 4³ det(A) = 128।"
+      },
+      "steps": {
+        "en": [
+          "For a 3×3 matrix, det(4A) = 4³ det(A) = 64 × 2 = 128."
+        ],
+        "hi": [
+          "3×3 आव्यूह के लिए det(4A) = 4³ det(A) = 128।"
+        ]
+      }
+    },
+    "maths-determinants_Q130": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "For order n = 3, det(adj(B)) = (det B)^(3−1) = 3² = 9.",
+        "hi": "कोटि n = 3 के लिए det(adj(B)) = (det B)² = 9।"
+      },
+      "steps": {
+        "en": [
+          "For order n = 3, det(adj(B)) = (det B)^(3−1) = 3² = 9."
+        ],
+        "hi": [
+          "कोटि n = 3 के लिए det(adj(B)) = (det B)² = 9।"
+        ]
+      }
+    },
+    "maths-determinants_Q131": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Area = ½ |det([[0,0,1],[10,0,1],[0,9,1]])| = ½ × 10 × 9 = 45.",
+        "hi": "क्षेत्रफल = ½ × 10 × 9 = 45।"
+      },
+      "steps": {
+        "en": [
+          "Area = ½ |det([[0,0,1],[10,0,1],[0,9,1]])| = ½ × 10 × 9 = 45."
+        ],
+        "hi": [
+          "क्षेत्रफल = ½ × 10 × 9 = 45।"
+        ]
+      }
+    },
+    "maths-determinants_Q132": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Using det(adj(adj(C))) = (det C)^((n−1)²) for n = 3 gives (4)^(2²) = 4⁴ = 256.",
+        "hi": "सूत्र det(adj(adj(C))) = (det C)^((n−1)²) से n = 3 पर 4⁴ = 256।"
+      },
+      "steps": {
+        "en": [
+          "Using det(adj(adj(C))) = (det C)^((n−1)²) for n = 3 gives (4)^(2²) = 4⁴ = 256."
+        ],
+        "hi": [
+          "सूत्र det(adj(adj(C))) = (det C)^((n−1)²) से n = 3 पर 4⁴ = 256।"
+        ]
+      }
+    },
+    "maths-determinants_Q133": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "det = (5)(6) − (3)(4) = 30 − 12 = 18.",
+        "hi": "सारणिक = (5)(6) − (3)(4) = 18।"
+      },
+      "steps": {
+        "en": [
+          "det = (5)(6) − (3)(4) = 30 − 12 = 18."
+        ],
+        "hi": [
+          "सारणिक = (5)(6) − (3)(4) = 18।"
+        ]
+      }
+    },
+    "maths-determinants_Q134": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "For a 3×3 matrix, det(5A) = 5³ det(A) = 125 × 2 = 250.",
+        "hi": "3×3 आव्यूह के लिए det(5A) = 5³ det(A) = 250।"
+      },
+      "steps": {
+        "en": [
+          "For a 3×3 matrix, det(5A) = 5³ det(A) = 125 × 2 = 250."
+        ],
+        "hi": [
+          "3×3 आव्यूह के लिए det(5A) = 5³ det(A) = 250।"
+        ]
+      }
+    },
+    "maths-determinants_Q135": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "For order n = 3, det(adj(B)) = (det B)^(3−1) = 4² = 16.",
+        "hi": "कोटि n = 3 के लिए det(adj(B)) = (det B)² = 16।"
+      },
+      "steps": {
+        "en": [
+          "For order n = 3, det(adj(B)) = (det B)^(3−1) = 4² = 16."
+        ],
+        "hi": [
+          "कोटि n = 3 के लिए det(adj(B)) = (det B)² = 16।"
+        ]
+      }
+    },
+    "maths-determinants_Q136": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Area = ½ |det([[0,0,1],[12,0,1],[0,9,1]])| = ½ × 12 × 9 = 54.",
+        "hi": "क्षेत्रफल = ½ × 12 × 9 = 54।"
+      },
+      "steps": {
+        "en": [
+          "Area = ½ |det([[0,0,1],[12,0,1],[0,9,1]])| = ½ × 12 × 9 = 54."
+        ],
+        "hi": [
+          "क्षेत्रफल = ½ × 12 × 9 = 54।"
+        ]
+      }
+    },
+    "maths-determinants_Q137": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Using det(adj(adj(C))) = (det C)^((n−1)²) for n = 3 gives (5)^(2²) = 5⁴ = 625.",
+        "hi": "सूत्र det(adj(adj(C))) = (det C)^((n−1)²) से n = 3 पर 5⁴ = 625।"
+      },
+      "steps": {
+        "en": [
+          "Using det(adj(adj(C))) = (det C)^((n−1)²) for n = 3 gives (5)^(2²) = 5⁴ = 625."
+        ],
+        "hi": [
+          "सूत्र det(adj(adj(C))) = (det C)^((n−1)²) से n = 3 पर 5⁴ = 625।"
+        ]
+      }
+    },
+    "maths-determinants_Q138": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "det = (6)(3) − (1)(1) = 18 − 1 = 17.",
+        "hi": "सारणिक = (6)(3) − (1)(1) = 17।"
+      },
+      "steps": {
+        "en": [
+          "det = (6)(3) − (1)(1) = 18 − 1 = 17."
+        ],
+        "hi": [
+          "सारणिक = (6)(3) − (1)(1) = 17।"
+        ]
+      }
+    },
+    "maths-determinants_Q139": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "For a 3×3 matrix, det(2A) = 2³ det(A) = 8 × 3 = 24.",
+        "hi": "3×3 आव्यूह के लिए det(2A) = 2³ det(A) = 24।"
+      },
+      "steps": {
+        "en": [
+          "For a 3×3 matrix, det(2A) = 2³ det(A) = 8 × 3 = 24."
+        ],
+        "hi": [
+          "3×3 आव्यूह के लिए det(2A) = 2³ det(A) = 24।"
+        ]
+      }
+    },
+    "maths-determinants_Q140": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "For order n = 3, det(adj(B)) = (det B)^(3−1) = 5² = 25.",
+        "hi": "कोटि n = 3 के लिए det(adj(B)) = (det B)² = 25।"
+      },
+      "steps": {
+        "en": [
+          "For order n = 3, det(adj(B)) = (det B)^(3−1) = 5² = 25."
+        ],
+        "hi": [
+          "कोटि n = 3 के लिए det(adj(B)) = (det B)² = 25।"
+        ]
+      }
+    },
+    "maths-determinants_Q141": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Area = ½ |det([[0,0,1],[2,0,1],[0,11,1]])| = ½ × 2 × 11 = 11.",
+        "hi": "क्षेत्रफल = ½ × 2 × 11 = 11।"
+      },
+      "steps": {
+        "en": [
+          "Area = ½ |det([[0,0,1],[2,0,1],[0,11,1]])| = ½ × 2 × 11 = 11."
+        ],
+        "hi": [
+          "क्षेत्रफल = ½ × 2 × 11 = 11।"
+        ]
+      }
+    },
+    "maths-determinants_Q142": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Using det(adj(adj(C))) = (det C)^((n−1)²) for n = 3 gives (2)^(2²) = 2⁴ = 16.",
+        "hi": "सूत्र det(adj(adj(C))) = (det C)^((n−1)²) से n = 3 पर 2⁴ = 16।"
+      },
+      "steps": {
+        "en": [
+          "Using det(adj(adj(C))) = (det C)^((n−1)²) for n = 3 gives (2)^(2²) = 2⁴ = 16."
+        ],
+        "hi": [
+          "सूत्र det(adj(adj(C))) = (det C)^((n−1)²) से n = 3 पर 2⁴ = 16।"
+        ]
+      }
+    },
+    "maths-determinants_Q143": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "det = (2)(4) − (2)(1) = 8 − 2 = 6.",
+        "hi": "सारणिक = (2)(4) − (2)(1) = 6।"
+      },
+      "steps": {
+        "en": [
+          "det = (2)(4) − (2)(1) = 8 − 2 = 6."
+        ],
+        "hi": [
+          "सारणिक = (2)(4) − (2)(1) = 6।"
+        ]
+      }
+    },
+    "maths-determinants_Q144": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "For a 3×3 matrix, det(3A) = 3³ det(A) = 27 × 3 = 81.",
+        "hi": "3×3 आव्यूह के लिए det(3A) = 3³ det(A) = 81।"
+      },
+      "steps": {
+        "en": [
+          "For a 3×3 matrix, det(3A) = 3³ det(A) = 27 × 3 = 81."
+        ],
+        "hi": [
+          "3×3 आव्यूह के लिए det(3A) = 3³ det(A) = 81।"
+        ]
+      }
+    },
+    "maths-determinants_Q145": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "For order n = 3, det(adj(B)) = (det B)^(3−1) = 6² = 36.",
+        "hi": "कोटि n = 3 के लिए det(adj(B)) = (det B)² = 36।"
+      },
+      "steps": {
+        "en": [
+          "For order n = 3, det(adj(B)) = (det B)^(3−1) = 6² = 36."
+        ],
+        "hi": [
+          "कोटि n = 3 के लिए det(adj(B)) = (det B)² = 36।"
+        ]
+      }
+    },
+    "maths-determinants_Q146": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Area = ½ |det([[0,0,1],[4,0,1],[0,11,1]])| = ½ × 4 × 11 = 22.",
+        "hi": "क्षेत्रफल = ½ × 4 × 11 = 22।"
+      },
+      "steps": {
+        "en": [
+          "Area = ½ |det([[0,0,1],[4,0,1],[0,11,1]])| = ½ × 4 × 11 = 22."
+        ],
+        "hi": [
+          "क्षेत्रफल = ½ × 4 × 11 = 22।"
+        ]
+      }
+    },
+    "maths-determinants_Q147": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Using det(adj(adj(C))) = (det C)^((n−1)²) for n = 3 gives (3)^(2²) = 3⁴ = 81.",
+        "hi": "सूत्र det(adj(adj(C))) = (det C)^((n−1)²) से n = 3 पर 3⁴ = 81।"
+      },
+      "steps": {
+        "en": [
+          "Using det(adj(adj(C))) = (det C)^((n−1)²) for n = 3 gives (3)^(2²) = 3⁴ = 81."
+        ],
+        "hi": [
+          "सूत्र det(adj(adj(C))) = (det C)^((n−1)²) से n = 3 पर 3⁴ = 81।"
+        ]
+      }
+    },
+    "maths-determinants_Q148": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "det = (3)(5) − (3)(1) = 15 − 3 = 12.",
+        "hi": "सारणिक = (3)(5) − (3)(1) = 12।"
+      },
+      "steps": {
+        "en": [
+          "det = (3)(5) − (3)(1) = 15 − 3 = 12."
+        ],
+        "hi": [
+          "सारणिक = (3)(5) − (3)(1) = 12।"
+        ]
+      }
+    },
+    "maths-determinants_Q149": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "For a 3×3 matrix, det(4A) = 4³ det(A) = 64 × 3 = 192.",
+        "hi": "3×3 आव्यूह के लिए det(4A) = 4³ det(A) = 192।"
+      },
+      "steps": {
+        "en": [
+          "For a 3×3 matrix, det(4A) = 4³ det(A) = 64 × 3 = 192."
+        ],
+        "hi": [
+          "3×3 आव्यूह के लिए det(4A) = 4³ det(A) = 192।"
+        ]
+      }
+    },
+    "maths-determinants_Q150": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "For order n = 3, det(adj(B)) = (det B)^(3−1) = 7² = 49.",
+        "hi": "कोटि n = 3 के लिए det(adj(B)) = (det B)² = 49।"
+      },
+      "steps": {
+        "en": [
+          "For order n = 3, det(adj(B)) = (det B)^(3−1) = 7² = 49."
+        ],
+        "hi": [
+          "कोटि n = 3 के लिए det(adj(B)) = (det B)² = 49।"
+        ]
+      }
+    },
+    "maths-determinants_Q151": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "f(x) = 24 + (6 + 12 + 8)x (linear in x, since subtracting R₁ from R₂, R₃ removes higher powers). Thus f'(0) = 26.",
+        "hi": "सारणिक का प्रसार f(x) = abc + (ab+bc+ca)x है, अतः f'(0) = 26।"
+      },
+      "steps": {
+        "en": [
+          "Factor/simplify using R₂−R₁ and R₃−R₁ or differentiate row-by-row at x=0.",
+          "f'(0) = ab + bc + ca = 26."
+        ],
+        "hi": [
+          "x = 0 पर पंक्ति-वार अवकलन करें।",
+          "f'(0) = 26।"
+        ]
+      }
+    },
+    "maths-determinants_Q152": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Using det(kB) = k³ det(B) for 3×3 matrices and det(adj(A)) = det(A)², we get 2³ × 3² = 72.",
+        "hi": "det(kB) = k³ det(B) और det(adj(A)) = det(A)² से मान 2³ × 3² = 72 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Factor out k³ from 3×3 determinant.",
+          "Multiply by |A|² = 3² ⇒ 72."
+        ],
+        "hi": [
+          "3×3 सारणिक से k³ बाहर निकालें।",
+          "मान = 72।"
+        ]
+      }
+    },
+    "maths-determinants_Q153": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "det = (2)(6) − (2)(3) = 12 − 6 = 6.",
+        "hi": "सारणिक = (2)(6) − (2)(3) = 6।"
+      },
+      "steps": {
+        "en": [
+          "det = (2)(6) − (2)(3) = 12 − 6 = 6."
+        ],
+        "hi": [
+          "सारणिक = (2)(6) − (2)(3) = 6।"
+        ]
+      }
+    },
+    "maths-determinants_Q154": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "det = (3)(3) − (3)(3) = 9 − 9 = 0.",
+        "hi": "सारणिक = (3)(3) − (3)(3) = 0।"
+      },
+      "steps": {
+        "en": [
+          "det = (3)(3) − (3)(3) = 9 − 9 = 0."
+        ],
+        "hi": [
+          "सारणिक = (3)(3) − (3)(3) = 0।"
+        ]
+      }
+    },
+    "maths-determinants_Q155": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "For a 3×3 matrix, det(5A) = 5³ det(A) = 125 × 5 = 625.",
+        "hi": "3×3 आव्यूह के लिए det(5A) = 5³ det(A) = 625।"
+      },
+      "steps": {
+        "en": [
+          "For a 3×3 matrix, det(5A) = 5³ det(A) = 125 × 5 = 625."
+        ],
+        "hi": [
+          "3×3 आव्यूह के लिए det(5A) = 5³ det(A) = 625।"
+        ]
+      }
+    },
+    "maths-determinants_Q156": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "For a 3×3 matrix, det(2A) = 2³ det(A) = 8 × 6 = 48.",
+        "hi": "3×3 आव्यूह के लिए det(2A) = 2³ det(A) = 48।"
+      },
+      "steps": {
+        "en": [
+          "For a 3×3 matrix, det(2A) = 2³ det(A) = 8 × 6 = 48."
+        ],
+        "hi": [
+          "3×3 आव्यूह के लिए det(2A) = 2³ det(A) = 48।"
+        ]
+      }
+    },
+    "maths-determinants_Q157": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "For order n = 3, det(adj(B)) = (det B)^(3−1) = 8² = 64.",
+        "hi": "कोटि n = 3 के लिए det(adj(B)) = (det B)² = 64।"
+      },
+      "steps": {
+        "en": [
+          "For order n = 3, det(adj(B)) = (det B)^(3−1) = 8² = 64."
+        ],
+        "hi": [
+          "कोटि n = 3 के लिए det(adj(B)) = (det B)² = 64।"
+        ]
+      }
+    },
+    "maths-determinants_Q158": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "For order n = 3, det(adj(B)) = (det B)^(3−1) = 2² = 4.",
+        "hi": "कोटि n = 3 के लिए det(adj(B)) = (det B)² = 4।"
+      },
+      "steps": {
+        "en": [
+          "For order n = 3, det(adj(B)) = (det B)^(3−1) = 2² = 4."
+        ],
+        "hi": [
+          "कोटि n = 3 के लिए det(adj(B)) = (det B)² = 4।"
+        ]
+      }
+    },
+    "maths-determinants_Q159": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Area = ½ |det([[0,0,1],[4,0,1],[0,11,1]])| = ½ × 4 × 11 = 22.",
+        "hi": "क्षेत्रफल = ½ × 4 × 11 = 22।"
+      },
+      "steps": {
+        "en": [
+          "Area = ½ |det([[0,0,1],[4,0,1],[0,11,1]])| = ½ × 4 × 11 = 22."
+        ],
+        "hi": [
+          "क्षेत्रफल = ½ × 4 × 11 = 22।"
+        ]
+      }
+    },
+    "maths-determinants_Q160": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Area = ½ |det([[0,0,1],[6,0,1],[0,11,1]])| = ½ × 6 × 11 = 33.",
+        "hi": "क्षेत्रफल = ½ × 6 × 11 = 33।"
+      },
+      "steps": {
+        "en": [
+          "Area = ½ |det([[0,0,1],[6,0,1],[0,11,1]])| = ½ × 6 × 11 = 33."
+        ],
+        "hi": [
+          "क्षेत्रफल = ½ × 6 × 11 = 33।"
+        ]
+      }
+    },
+    "maths-determinants_Q161": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Using det(adj(adj(C))) = (det C)^((n−1)²) for n = 3 gives (5)^(2²) = 5⁴ = 625.",
+        "hi": "सूत्र det(adj(adj(C))) = (det C)^((n−1)²) से n = 3 पर 5⁴ = 625।"
+      },
+      "steps": {
+        "en": [
+          "Using det(adj(adj(C))) = (det C)^((n−1)²) for n = 3 gives (5)^(2²) = 5⁴ = 625."
+        ],
+        "hi": [
+          "सूत्र det(adj(adj(C))) = (det C)^((n−1)²) से n = 3 पर 5⁴ = 625।"
+        ]
+      }
+    },
+    "maths-determinants_Q162": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Using det(adj(adj(C))) = (det C)^((n−1)²) for n = 3 gives (2)^(2²) = 2⁴ = 16.",
+        "hi": "सूत्र det(adj(adj(C))) = (det C)^((n−1)²) से n = 3 पर 2⁴ = 16।"
+      },
+      "steps": {
+        "en": [
+          "Using det(adj(adj(C))) = (det C)^((n−1)²) for n = 3 gives (2)^(2²) = 2⁴ = 16."
+        ],
+        "hi": [
+          "सूत्र det(adj(adj(C))) = (det C)^((n−1)²) से n = 3 पर 2⁴ = 16।"
+        ]
+      }
+    },
+    "maths-determinants_Q163": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Area = ½ |det([[0,0,1],[6,0,1],[0,11,1]])| = ½ × 6 × 11 = 33.",
+        "hi": "क्षेत्रफल = ½ × 6 × 11 = 33।"
+      },
+      "steps": {
+        "en": [
+          "Area = ½ |det([[0,0,1],[6,0,1],[0,11,1]])| = ½ × 6 × 11 = 33."
+        ],
+        "hi": [
+          "क्षेत्रफल = ½ × 6 × 11 = 33।"
+        ]
+      }
+    },
+    "maths-determinants_Q164": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Using det(adj(adj(C))) = (det C)^((n−1)²) for n = 3 gives (4)^(2²) = 4⁴ = 256.",
+        "hi": "सूत्र det(adj(adj(C))) = (det C)^((n−1)²) से n = 3 पर 4⁴ = 256।"
+      },
+      "steps": {
+        "en": [
+          "Using det(adj(adj(C))) = (det C)^((n−1)²) for n = 3 gives (4)^(2²) = 4⁴ = 256."
+        ],
+        "hi": [
+          "सूत्र det(adj(adj(C))) = (det C)^((n−1)²) से n = 3 पर 4⁴ = 256।"
+        ]
+      }
+    },
+    "maths-determinants_Q165": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "det = (4)(6) − (1)(2) = 24 − 2 = 22.",
+        "hi": "सारणिक = (4)(6) − (1)(2) = 22।"
+      },
+      "steps": {
+        "en": [
+          "det = (4)(6) − (1)(2) = 24 − 2 = 22."
+        ],
+        "hi": [
+          "सारणिक = (4)(6) − (1)(2) = 22।"
+        ]
+      }
+    },
+    "maths-determinants_Q166": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "For a 3×3 matrix, det(5A) = 5³ det(A) = 125 × 3 = 375.",
+        "hi": "3×3 आव्यूह के लिए det(5A) = 5³ det(A) = 375।"
+      },
+      "steps": {
+        "en": [
+          "For a 3×3 matrix, det(5A) = 5³ det(A) = 125 × 3 = 375."
+        ],
+        "hi": [
+          "3×3 आव्यूह के लिए det(5A) = 5³ det(A) = 375।"
+        ]
+      }
+    },
+    "maths-determinants_Q167": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "For order n = 3, det(adj(B)) = (det B)^(3−1) = 8² = 64.",
+        "hi": "कोटि n = 3 के लिए det(adj(B)) = (det B)² = 64।"
+      },
+      "steps": {
+        "en": [
+          "For order n = 3, det(adj(B)) = (det B)^(3−1) = 8² = 64."
+        ],
+        "hi": [
+          "कोटि n = 3 के लिए det(adj(B)) = (det B)² = 64।"
+        ]
+      }
+    },
+    "maths-determinants_Q168": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Area = ½ |det([[0,0,1],[8,0,1],[0,11,1]])| = ½ × 8 × 11 = 44.",
+        "hi": "क्षेत्रफल = ½ × 8 × 11 = 44।"
+      },
+      "steps": {
+        "en": [
+          "Area = ½ |det([[0,0,1],[8,0,1],[0,11,1]])| = ½ × 8 × 11 = 44."
+        ],
+        "hi": [
+          "क्षेत्रफल = ½ × 8 × 11 = 44।"
+        ]
+      }
+    },
+    "maths-determinants_Q169": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Using det(adj(adj(C))) = (det C)^((n−1)²) for n = 3 gives (5)^(2²) = 5⁴ = 625.",
+        "hi": "सूत्र det(adj(adj(C))) = (det C)^((n−1)²) से n = 3 पर 5⁴ = 625।"
+      },
+      "steps": {
+        "en": [
+          "Using det(adj(adj(C))) = (det C)^((n−1)²) for n = 3 gives (5)^(2²) = 5⁴ = 625."
+        ],
+        "hi": [
+          "सूत्र det(adj(adj(C))) = (det C)^((n−1)²) से n = 3 पर 5⁴ = 625।"
+        ]
+      }
+    },
+    "maths-determinants_Q170": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "det = (5)(3) − (2)(2) = 15 − 4 = 11.",
+        "hi": "सारणिक = (5)(3) − (2)(2) = 11।"
+      },
+      "steps": {
+        "en": [
+          "det = (5)(3) − (2)(2) = 15 − 4 = 11."
+        ],
+        "hi": [
+          "सारणिक = (5)(3) − (2)(2) = 11।"
+        ]
+      }
+    },
+    "maths-determinants_Q171": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "For a 3×3 matrix, det(2A) = 2³ det(A) = 8 × 4 = 32.",
+        "hi": "3×3 आव्यूह के लिए det(2A) = 2³ det(A) = 32।"
+      },
+      "steps": {
+        "en": [
+          "For a 3×3 matrix, det(2A) = 2³ det(A) = 8 × 4 = 32."
+        ],
+        "hi": [
+          "3×3 आव्यूह के लिए det(2A) = 2³ det(A) = 32।"
+        ]
+      }
+    },
+    "maths-determinants_Q172": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "For order n = 3, det(adj(B)) = (det B)^(3−1) = 2² = 4.",
+        "hi": "कोटि n = 3 के लिए det(adj(B)) = (det B)² = 4।"
+      },
+      "steps": {
+        "en": [
+          "For order n = 3, det(adj(B)) = (det B)^(3−1) = 2² = 4."
+        ],
+        "hi": [
+          "कोटि n = 3 के लिए det(adj(B)) = (det B)² = 4।"
+        ]
+      }
+    },
+    "maths-determinants_Q173": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Area = ½ |det([[0,0,1],[10,0,1],[0,11,1]])| = ½ × 10 × 11 = 55.",
+        "hi": "क्षेत्रफल = ½ × 10 × 11 = 55।"
+      },
+      "steps": {
+        "en": [
+          "Area = ½ |det([[0,0,1],[10,0,1],[0,11,1]])| = ½ × 10 × 11 = 55."
+        ],
+        "hi": [
+          "क्षेत्रफल = ½ × 10 × 11 = 55।"
+        ]
+      }
+    },
+    "maths-determinants_Q174": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Using det(adj(adj(C))) = (det C)^((n−1)²) for n = 3 gives (2)^(2²) = 2⁴ = 16.",
+        "hi": "सूत्र det(adj(adj(C))) = (det C)^((n−1)²) से n = 3 पर 2⁴ = 16।"
+      },
+      "steps": {
+        "en": [
+          "Using det(adj(adj(C))) = (det C)^((n−1)²) for n = 3 gives (2)^(2²) = 2⁴ = 16."
+        ],
+        "hi": [
+          "सूत्र det(adj(adj(C))) = (det C)^((n−1)²) से n = 3 पर 2⁴ = 16।"
+        ]
+      }
+    },
+    "maths-determinants_Q175": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "det = (6)(4) − (3)(2) = 24 − 6 = 18.",
+        "hi": "सारणिक = (6)(4) − (3)(2) = 18।"
+      },
+      "steps": {
+        "en": [
+          "det = (6)(4) − (3)(2) = 24 − 6 = 18."
+        ],
+        "hi": [
+          "सारणिक = (6)(4) − (3)(2) = 18।"
+        ]
+      }
+    },
+    "maths-determinants_Q176": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "For a 3×3 matrix, det(3A) = 3³ det(A) = 27 × 4 = 108.",
+        "hi": "3×3 आव्यूह के लिए det(3A) = 3³ det(A) = 108।"
+      },
+      "steps": {
+        "en": [
+          "For a 3×3 matrix, det(3A) = 3³ det(A) = 27 × 4 = 108."
+        ],
+        "hi": [
+          "3×3 आव्यूह के लिए det(3A) = 3³ det(A) = 108।"
+        ]
+      }
+    },
+    "maths-determinants_Q177": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "For order n = 3, det(adj(B)) = (det B)^(3−1) = 3² = 9.",
+        "hi": "कोटि n = 3 के लिए det(adj(B)) = (det B)² = 9।"
+      },
+      "steps": {
+        "en": [
+          "For order n = 3, det(adj(B)) = (det B)^(3−1) = 3² = 9."
+        ],
+        "hi": [
+          "कोटि n = 3 के लिए det(adj(B)) = (det B)² = 9।"
+        ]
+      }
+    },
+    "maths-determinants_Q178": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Area = ½ |det([[0,0,1],[12,0,1],[0,11,1]])| = ½ × 12 × 11 = 66.",
+        "hi": "क्षेत्रफल = ½ × 12 × 11 = 66।"
+      },
+      "steps": {
+        "en": [
+          "Area = ½ |det([[0,0,1],[12,0,1],[0,11,1]])| = ½ × 12 × 11 = 66."
+        ],
+        "hi": [
+          "क्षेत्रफल = ½ × 12 × 11 = 66।"
+        ]
+      }
+    },
+    "maths-determinants_Q179": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Using det(adj(adj(C))) = (det C)^((n−1)²) for n = 3 gives (3)^(2²) = 3⁴ = 81.",
+        "hi": "सूत्र det(adj(adj(C))) = (det C)^((n−1)²) से n = 3 पर 3⁴ = 81।"
+      },
+      "steps": {
+        "en": [
+          "Using det(adj(adj(C))) = (det C)^((n−1)²) for n = 3 gives (3)^(2²) = 3⁴ = 81."
+        ],
+        "hi": [
+          "सूत्र det(adj(adj(C))) = (det C)^((n−1)²) से n = 3 पर 3⁴ = 81।"
+        ]
+      }
+    },
+    "maths-determinants_Q180": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "det = (2)(5) − (1)(3) = 10 − 3 = 7.",
+        "hi": "सारणिक = (2)(5) − (1)(3) = 7।"
+      },
+      "steps": {
+        "en": [
+          "det = (2)(5) − (1)(3) = 10 − 3 = 7."
+        ],
+        "hi": [
+          "सारणिक = (2)(5) − (1)(3) = 7।"
+        ]
+      }
+    },
+    "maths-determinants_Q181": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "For a 3×3 matrix, det(4A) = 4³ det(A) = 64 × 4 = 256.",
+        "hi": "3×3 आव्यूह के लिए det(4A) = 4³ det(A) = 256।"
+      },
+      "steps": {
+        "en": [
+          "For a 3×3 matrix, det(4A) = 4³ det(A) = 64 × 4 = 256."
+        ],
+        "hi": [
+          "3×3 आव्यूह के लिए det(4A) = 4³ det(A) = 256।"
+        ]
+      }
+    },
+    "maths-determinants_Q182": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "For order n = 3, det(adj(B)) = (det B)^(3−1) = 4² = 16.",
+        "hi": "कोटि n = 3 के लिए det(adj(B)) = (det B)² = 16।"
+      },
+      "steps": {
+        "en": [
+          "For order n = 3, det(adj(B)) = (det B)^(3−1) = 4² = 16."
+        ],
+        "hi": [
+          "कोटि n = 3 के लिए det(adj(B)) = (det B)² = 16।"
+        ]
+      }
+    },
+    "maths-determinants_Q183": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Area = ½ |det([[0,0,1],[2,0,1],[0,3,1]])| = ½ × 2 × 3 = 3.",
+        "hi": "क्षेत्रफल = ½ × 2 × 3 = 3।"
+      },
+      "steps": {
+        "en": [
+          "Area = ½ |det([[0,0,1],[2,0,1],[0,3,1]])| = ½ × 2 × 3 = 3."
+        ],
+        "hi": [
+          "क्षेत्रफल = ½ × 2 × 3 = 3।"
+        ]
+      }
+    },
+    "maths-determinants_Q184": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Using det(adj(adj(C))) = (det C)^((n−1)²) for n = 3 gives (4)^(2²) = 4⁴ = 256.",
+        "hi": "सूत्र det(adj(adj(C))) = (det C)^((n−1)²) से n = 3 पर 4⁴ = 256।"
+      },
+      "steps": {
+        "en": [
+          "Using det(adj(adj(C))) = (det C)^((n−1)²) for n = 3 gives (4)^(2²) = 4⁴ = 256."
+        ],
+        "hi": [
+          "सूत्र det(adj(adj(C))) = (det C)^((n−1)²) से n = 3 पर 4⁴ = 256।"
+        ]
+      }
+    },
+    "maths-determinants_Q185": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "det = (3)(6) − (2)(3) = 18 − 6 = 12.",
+        "hi": "सारणिक = (3)(6) − (2)(3) = 12।"
+      },
+      "steps": {
+        "en": [
+          "det = (3)(6) − (2)(3) = 18 − 6 = 12."
+        ],
+        "hi": [
+          "सारणिक = (3)(6) − (2)(3) = 12।"
+        ]
+      }
+    },
+    "maths-determinants_Q186": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "For a 3×3 matrix, det(5A) = 5³ det(A) = 125 × 4 = 500.",
+        "hi": "3×3 आव्यूह के लिए det(5A) = 5³ det(A) = 500।"
+      },
+      "steps": {
+        "en": [
+          "For a 3×3 matrix, det(5A) = 5³ det(A) = 125 × 4 = 500."
+        ],
+        "hi": [
+          "3×3 आव्यूह के लिए det(5A) = 5³ det(A) = 500।"
+        ]
+      }
+    },
+    "maths-determinants_Q187": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "For order n = 3, det(adj(B)) = (det B)^(3−1) = 5² = 25.",
+        "hi": "कोटि n = 3 के लिए det(adj(B)) = (det B)² = 25।"
+      },
+      "steps": {
+        "en": [
+          "For order n = 3, det(adj(B)) = (det B)^(3−1) = 5² = 25."
+        ],
+        "hi": [
+          "कोटि n = 3 के लिए det(adj(B)) = (det B)² = 25।"
+        ]
+      }
+    },
+    "maths-determinants_Q188": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Area = ½ |det([[0,0,1],[4,0,1],[0,3,1]])| = ½ × 4 × 3 = 6.",
+        "hi": "क्षेत्रफल = ½ × 4 × 3 = 6।"
+      },
+      "steps": {
+        "en": [
+          "Area = ½ |det([[0,0,1],[4,0,1],[0,3,1]])| = ½ × 4 × 3 = 6."
+        ],
+        "hi": [
+          "क्षेत्रफल = ½ × 4 × 3 = 6।"
+        ]
+      }
+    },
+    "maths-determinants_Q189": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Using det(adj(adj(C))) = (det C)^((n−1)²) for n = 3 gives (5)^(2²) = 5⁴ = 625.",
+        "hi": "सूत्र det(adj(adj(C))) = (det C)^((n−1)²) से n = 3 पर 5⁴ = 625।"
+      },
+      "steps": {
+        "en": [
+          "Using det(adj(adj(C))) = (det C)^((n−1)²) for n = 3 gives (5)^(2²) = 5⁴ = 625."
+        ],
+        "hi": [
+          "सूत्र det(adj(adj(C))) = (det C)^((n−1)²) से n = 3 पर 5⁴ = 625।"
+        ]
+      }
+    },
+    "maths-determinants_Q190": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "det = (4)(3) − (3)(3) = 12 − 9 = 3.",
+        "hi": "सारणिक = (4)(3) − (3)(3) = 3।"
+      },
+      "steps": {
+        "en": [
+          "det = (4)(3) − (3)(3) = 12 − 9 = 3."
+        ],
+        "hi": [
+          "सारणिक = (4)(3) − (3)(3) = 3।"
+        ]
+      }
+    },
+    "maths-determinants_Q191": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "For a 3×3 matrix, det(2A) = 2³ det(A) = 8 × 5 = 40.",
+        "hi": "3×3 आव्यूह के लिए det(2A) = 2³ det(A) = 40।"
+      },
+      "steps": {
+        "en": [
+          "For a 3×3 matrix, det(2A) = 2³ det(A) = 8 × 5 = 40."
+        ],
+        "hi": [
+          "3×3 आव्यूह के लिए det(2A) = 2³ det(A) = 40।"
+        ]
+      }
+    },
+    "maths-determinants_Q192": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "For order n = 3, det(adj(B)) = (det B)^(3−1) = 6² = 36.",
+        "hi": "कोटि n = 3 के लिए det(adj(B)) = (det B)² = 36।"
+      },
+      "steps": {
+        "en": [
+          "For order n = 3, det(adj(B)) = (det B)^(3−1) = 6² = 36."
+        ],
+        "hi": [
+          "कोटि n = 3 के लिए det(adj(B)) = (det B)² = 36।"
+        ]
+      }
+    },
+    "maths-determinants_Q193": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Area = ½ |det([[0,0,1],[6,0,1],[0,3,1]])| = ½ × 6 × 3 = 9.",
+        "hi": "क्षेत्रफल = ½ × 6 × 3 = 9।"
+      },
+      "steps": {
+        "en": [
+          "Area = ½ |det([[0,0,1],[6,0,1],[0,3,1]])| = ½ × 6 × 3 = 9."
+        ],
+        "hi": [
+          "क्षेत्रफल = ½ × 6 × 3 = 9।"
+        ]
+      }
+    },
+    "maths-determinants_Q194": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Using det(adj(adj(C))) = (det C)^((n−1)²) for n = 3 gives (2)^(2²) = 2⁴ = 16.",
+        "hi": "सूत्र det(adj(adj(C))) = (det C)^((n−1)²) से n = 3 पर 2⁴ = 16।"
+      },
+      "steps": {
+        "en": [
+          "Using det(adj(adj(C))) = (det C)^((n−1)²) for n = 3 gives (2)^(2²) = 2⁴ = 16."
+        ],
+        "hi": [
+          "सूत्र det(adj(adj(C))) = (det C)^((n−1)²) से n = 3 पर 2⁴ = 16।"
+        ]
+      }
+    },
+    "maths-determinants_Q195": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "det = (5)(4) − (1)(4) = 20 − 4 = 16.",
+        "hi": "सारणिक = (5)(4) − (1)(4) = 16।"
+      },
+      "steps": {
+        "en": [
+          "det = (5)(4) − (1)(4) = 20 − 4 = 16."
+        ],
+        "hi": [
+          "सारणिक = (5)(4) − (1)(4) = 16।"
+        ]
+      }
+    },
+    "maths-determinants_Q196": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "For a 3×3 matrix, det(3A) = 3³ det(A) = 27 × 5 = 135.",
+        "hi": "3×3 आव्यूह के लिए det(3A) = 3³ det(A) = 135।"
+      },
+      "steps": {
+        "en": [
+          "For a 3×3 matrix, det(3A) = 3³ det(A) = 27 × 5 = 135."
+        ],
+        "hi": [
+          "3×3 आव्यूह के लिए det(3A) = 3³ det(A) = 135।"
+        ]
+      }
+    },
+    "maths-determinants_Q197": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "For order n = 3, det(adj(B)) = (det B)^(3−1) = 7² = 49.",
+        "hi": "कोटि n = 3 के लिए det(adj(B)) = (det B)² = 49।"
+      },
+      "steps": {
+        "en": [
+          "For order n = 3, det(adj(B)) = (det B)^(3−1) = 7² = 49."
+        ],
+        "hi": [
+          "कोटि n = 3 के लिए det(adj(B)) = (det B)² = 49।"
+        ]
+      }
+    },
+    "maths-determinants_Q198": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Area = ½ |det([[0,0,1],[8,0,1],[0,3,1]])| = ½ × 8 × 3 = 12.",
+        "hi": "क्षेत्रफल = ½ × 8 × 3 = 12।"
+      },
+      "steps": {
+        "en": [
+          "Area = ½ |det([[0,0,1],[8,0,1],[0,3,1]])| = ½ × 8 × 3 = 12."
+        ],
+        "hi": [
+          "क्षेत्रफल = ½ × 8 × 3 = 12।"
+        ]
+      }
+    },
+    "maths-determinants_Q199": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Using det(adj(adj(C))) = (det C)^((n−1)²) for n = 3 gives (3)^(2²) = 3⁴ = 81.",
+        "hi": "सूत्र det(adj(adj(C))) = (det C)^((n−1)²) से n = 3 पर 3⁴ = 81।"
+      },
+      "steps": {
+        "en": [
+          "Using det(adj(adj(C))) = (det C)^((n−1)²) for n = 3 gives (3)^(2²) = 3⁴ = 81."
+        ],
+        "hi": [
+          "सूत्र det(adj(adj(C))) = (det C)^((n−1)²) से n = 3 पर 3⁴ = 81।"
+        ]
+      }
+    },
+    "maths-determinants_Q200": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "det = (6)(5) − (2)(4) = 30 − 8 = 22.",
+        "hi": "सारणिक = (6)(5) − (2)(4) = 22।"
+      },
+      "steps": {
+        "en": [
+          "det = (6)(5) − (2)(4) = 30 − 8 = 22."
+        ],
+        "hi": [
+          "सारणिक = (6)(5) − (2)(4) = 22।"
+        ]
+      }
+    },
+    "maths-determinants_Q201": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "For a 3×3 matrix, det(4A) = 4³ det(A) = 64 × 5 = 320.",
+        "hi": "3×3 आव्यूह के लिए det(4A) = 4³ det(A) = 320।"
+      },
+      "steps": {
+        "en": [
+          "For a 3×3 matrix, det(4A) = 4³ det(A) = 64 × 5 = 320."
+        ],
+        "hi": [
+          "3×3 आव्यूह के लिए det(4A) = 4³ det(A) = 320।"
+        ]
+      }
+    },
+    "maths-determinants_Q202": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "For order n = 3, det(adj(B)) = (det B)^(3−1) = 8² = 64.",
+        "hi": "कोटि n = 3 के लिए det(adj(B)) = (det B)² = 64।"
+      },
+      "steps": {
+        "en": [
+          "For order n = 3, det(adj(B)) = (det B)^(3−1) = 8² = 64."
+        ],
+        "hi": [
+          "कोटि n = 3 के लिए det(adj(B)) = (det B)² = 64।"
+        ]
+      }
+    },
+    "maths-determinants_Q203": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Area = ½ |det([[0,0,1],[10,0,1],[0,3,1]])| = ½ × 10 × 3 = 15.",
+        "hi": "क्षेत्रफल = ½ × 10 × 3 = 15।"
+      },
+      "steps": {
+        "en": [
+          "Area = ½ |det([[0,0,1],[10,0,1],[0,3,1]])| = ½ × 10 × 3 = 15."
+        ],
+        "hi": [
+          "क्षेत्रफल = ½ × 10 × 3 = 15।"
+        ]
+      }
+    },
+    "maths-determinants_Q204": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Using det(adj(adj(C))) = (det C)^((n−1)²) for n = 3 gives (4)^(2²) = 4⁴ = 256.",
+        "hi": "सूत्र det(adj(adj(C))) = (det C)^((n−1)²) से n = 3 पर 4⁴ = 256।"
+      },
+      "steps": {
+        "en": [
+          "Using det(adj(adj(C))) = (det C)^((n−1)²) for n = 3 gives (4)^(2²) = 4⁴ = 256."
+        ],
+        "hi": [
+          "सूत्र det(adj(adj(C))) = (det C)^((n−1)²) से n = 3 पर 4⁴ = 256।"
+        ]
+      }
+    },
+    "maths-determinants_Q205": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "det = (2)(6) − (3)(4) = 12 − 12 = 0.",
+        "hi": "सारणिक = (2)(6) − (3)(4) = 0।"
+      },
+      "steps": {
+        "en": [
+          "det = (2)(6) − (3)(4) = 12 − 12 = 0."
+        ],
+        "hi": [
+          "सारणिक = (2)(6) − (3)(4) = 0।"
+        ]
+      }
+    },
+    "maths-determinants_Q206": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "For a 3×3 matrix, det(5A) = 5³ det(A) = 125 × 5 = 625.",
+        "hi": "3×3 आव्यूह के लिए det(5A) = 5³ det(A) = 625।"
+      },
+      "steps": {
+        "en": [
+          "For a 3×3 matrix, det(5A) = 5³ det(A) = 125 × 5 = 625."
+        ],
+        "hi": [
+          "3×3 आव्यूह के लिए det(5A) = 5³ det(A) = 625।"
+        ]
+      }
+    },
+    "maths-determinants_Q207": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "For order n = 3, det(adj(B)) = (det B)^(3−1) = 2² = 4.",
+        "hi": "कोटि n = 3 के लिए det(adj(B)) = (det B)² = 4।"
+      },
+      "steps": {
+        "en": [
+          "For order n = 3, det(adj(B)) = (det B)^(3−1) = 2² = 4."
+        ],
+        "hi": [
+          "कोटि n = 3 के लिए det(adj(B)) = (det B)² = 4।"
+        ]
+      }
+    },
+    "maths-determinants_Q208": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Area = ½ |det([[0,0,1],[12,0,1],[0,3,1]])| = ½ × 12 × 3 = 18.",
+        "hi": "क्षेत्रफल = ½ × 12 × 3 = 18।"
+      },
+      "steps": {
+        "en": [
+          "Area = ½ |det([[0,0,1],[12,0,1],[0,3,1]])| = ½ × 12 × 3 = 18."
+        ],
+        "hi": [
+          "क्षेत्रफल = ½ × 12 × 3 = 18।"
+        ]
+      }
+    },
+    "maths-determinants_Q209": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Using det(adj(adj(C))) = (det C)^((n−1)²) for n = 3 gives (5)^(2²) = 5⁴ = 625.",
+        "hi": "सूत्र det(adj(adj(C))) = (det C)^((n−1)²) से n = 3 पर 5⁴ = 625।"
+      },
+      "steps": {
+        "en": [
+          "Using det(adj(adj(C))) = (det C)^((n−1)²) for n = 3 gives (5)^(2²) = 5⁴ = 625."
+        ],
+        "hi": [
+          "सूत्र det(adj(adj(C))) = (det C)^((n−1)²) से n = 3 पर 5⁴ = 625।"
+        ]
+      }
+    },
+    "maths-determinants_Q210": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "det = (3)(3) − (1)(1) = 9 − 1 = 8.",
+        "hi": "सारणिक = (3)(3) − (1)(1) = 8।"
+      },
+      "steps": {
+        "en": [
+          "det = (3)(3) − (1)(1) = 9 − 1 = 8."
+        ],
+        "hi": [
+          "सारणिक = (3)(3) − (1)(1) = 8।"
+        ]
+      }
+    },
+    "maths-determinants_Q211": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "For a 3×3 matrix, det(2A) = 2³ det(A) = 8 × 6 = 48.",
+        "hi": "3×3 आव्यूह के लिए det(2A) = 2³ det(A) = 48।"
+      },
+      "steps": {
+        "en": [
+          "For a 3×3 matrix, det(2A) = 2³ det(A) = 8 × 6 = 48."
+        ],
+        "hi": [
+          "3×3 आव्यूह के लिए det(2A) = 2³ det(A) = 48।"
+        ]
+      }
+    },
+    "maths-determinants_Q212": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "For order n = 3, det(adj(B)) = (det B)^(3−1) = 3² = 9.",
+        "hi": "कोटि n = 3 के लिए det(adj(B)) = (det B)² = 9।"
+      },
+      "steps": {
+        "en": [
+          "For order n = 3, det(adj(B)) = (det B)^(3−1) = 3² = 9."
+        ],
+        "hi": [
+          "कोटि n = 3 के लिए det(adj(B)) = (det B)² = 9।"
+        ]
+      }
+    },
+    "maths-determinants_Q213": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Area = ½ |det([[0,0,1],[2,0,1],[0,5,1]])| = ½ × 2 × 5 = 5.",
+        "hi": "क्षेत्रफल = ½ × 2 × 5 = 5।"
+      },
+      "steps": {
+        "en": [
+          "Area = ½ |det([[0,0,1],[2,0,1],[0,5,1]])| = ½ × 2 × 5 = 5."
+        ],
+        "hi": [
+          "क्षेत्रफल = ½ × 2 × 5 = 5।"
+        ]
+      }
+    },
+    "maths-determinants_Q214": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Using det(adj(adj(C))) = (det C)^((n−1)²) for n = 3 gives (2)^(2²) = 2⁴ = 16.",
+        "hi": "सूत्र det(adj(adj(C))) = (det C)^((n−1)²) से n = 3 पर 2⁴ = 16।"
+      },
+      "steps": {
+        "en": [
+          "Using det(adj(adj(C))) = (det C)^((n−1)²) for n = 3 gives (2)^(2²) = 2⁴ = 16."
+        ],
+        "hi": [
+          "सूत्र det(adj(adj(C))) = (det C)^((n−1)²) से n = 3 पर 2⁴ = 16।"
+        ]
+      }
+    },
+    "maths-determinants_Q215": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "det = (4)(4) − (2)(1) = 16 − 2 = 14.",
+        "hi": "सारणिक = (4)(4) − (2)(1) = 14।"
+      },
+      "steps": {
+        "en": [
+          "det = (4)(4) − (2)(1) = 16 − 2 = 14."
+        ],
+        "hi": [
+          "सारणिक = (4)(4) − (2)(1) = 14।"
+        ]
+      }
+    },
+    "maths-determinants_Q216": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "For a 3×3 matrix, det(3A) = 3³ det(A) = 27 × 6 = 162.",
+        "hi": "3×3 आव्यूह के लिए det(3A) = 3³ det(A) = 162।"
+      },
+      "steps": {
+        "en": [
+          "For a 3×3 matrix, det(3A) = 3³ det(A) = 27 × 6 = 162."
+        ],
+        "hi": [
+          "3×3 आव्यूह के लिए det(3A) = 3³ det(A) = 162।"
+        ]
+      }
+    },
+    "maths-determinants_Q217": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "For order n = 3, det(adj(B)) = (det B)^(3−1) = 4² = 16.",
+        "hi": "कोटि n = 3 के लिए det(adj(B)) = (det B)² = 16।"
+      },
+      "steps": {
+        "en": [
+          "For order n = 3, det(adj(B)) = (det B)^(3−1) = 4² = 16."
+        ],
+        "hi": [
+          "कोटि n = 3 के लिए det(adj(B)) = (det B)² = 16।"
+        ]
+      }
+    },
+    "maths-determinants_Q218": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Area = ½ |det([[0,0,1],[4,0,1],[0,5,1]])| = ½ × 4 × 5 = 10.",
+        "hi": "क्षेत्रफल = ½ × 4 × 5 = 10।"
+      },
+      "steps": {
+        "en": [
+          "Area = ½ |det([[0,0,1],[4,0,1],[0,5,1]])| = ½ × 4 × 5 = 10."
+        ],
+        "hi": [
+          "क्षेत्रफल = ½ × 4 × 5 = 10।"
+        ]
+      }
+    },
+    "maths-determinants_Q219": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Using det(adj(adj(C))) = (det C)^((n−1)²) for n = 3 gives (3)^(2²) = 3⁴ = 81.",
+        "hi": "सूत्र det(adj(adj(C))) = (det C)^((n−1)²) से n = 3 पर 3⁴ = 81।"
+      },
+      "steps": {
+        "en": [
+          "Using det(adj(adj(C))) = (det C)^((n−1)²) for n = 3 gives (3)^(2²) = 3⁴ = 81."
+        ],
+        "hi": [
+          "सूत्र det(adj(adj(C))) = (det C)^((n−1)²) से n = 3 पर 3⁴ = 81।"
+        ]
+      }
+    },
+    "maths-determinants_Q220": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "det = (5)(5) − (3)(1) = 25 − 3 = 22.",
+        "hi": "सारणिक = (5)(5) − (3)(1) = 22।"
+      },
+      "steps": {
+        "en": [
+          "det = (5)(5) − (3)(1) = 25 − 3 = 22."
+        ],
+        "hi": [
+          "सारणिक = (5)(5) − (3)(1) = 22।"
+        ]
+      }
+    },
+    "maths-determinants_Q221": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "For a 3×3 matrix, det(4A) = 4³ det(A) = 64 × 6 = 384.",
+        "hi": "3×3 आव्यूह के लिए det(4A) = 4³ det(A) = 384।"
+      },
+      "steps": {
+        "en": [
+          "For a 3×3 matrix, det(4A) = 4³ det(A) = 64 × 6 = 384."
+        ],
+        "hi": [
+          "3×3 आव्यूह के लिए det(4A) = 4³ det(A) = 384।"
+        ]
+      }
+    },
+    "maths-determinants_Q222": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "For order n = 3, det(adj(B)) = (det B)^(3−1) = 5² = 25.",
+        "hi": "कोटि n = 3 के लिए det(adj(B)) = (det B)² = 25।"
+      },
+      "steps": {
+        "en": [
+          "For order n = 3, det(adj(B)) = (det B)^(3−1) = 5² = 25."
+        ],
+        "hi": [
+          "कोटि n = 3 के लिए det(adj(B)) = (det B)² = 25।"
+        ]
+      }
+    },
+    "maths-determinants_Q223": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Area = ½ |det([[0,0,1],[6,0,1],[0,5,1]])| = ½ × 6 × 5 = 15.",
+        "hi": "क्षेत्रफल = ½ × 6 × 5 = 15।"
+      },
+      "steps": {
+        "en": [
+          "Area = ½ |det([[0,0,1],[6,0,1],[0,5,1]])| = ½ × 6 × 5 = 15."
+        ],
+        "hi": [
+          "क्षेत्रफल = ½ × 6 × 5 = 15।"
+        ]
+      }
+    },
+    "maths-determinants_Q224": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Using det(adj(adj(C))) = (det C)^((n−1)²) for n = 3 gives (4)^(2²) = 4⁴ = 256.",
+        "hi": "सूत्र det(adj(adj(C))) = (det C)^((n−1)²) से n = 3 पर 4⁴ = 256।"
+      },
+      "steps": {
+        "en": [
+          "Using det(adj(adj(C))) = (det C)^((n−1)²) for n = 3 gives (4)^(2²) = 4⁴ = 256."
+        ],
+        "hi": [
+          "सूत्र det(adj(adj(C))) = (det C)^((n−1)²) से n = 3 पर 4⁴ = 256।"
+        ]
+      }
+    },
+    "maths-determinants_Q225": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "det = (6)(6) − (1)(2) = 36 − 2 = 34.",
+        "hi": "सारणिक = (6)(6) − (1)(2) = 34।"
+      },
+      "steps": {
+        "en": [
+          "det = (6)(6) − (1)(2) = 36 − 2 = 34."
+        ],
+        "hi": [
+          "सारणिक = (6)(6) − (1)(2) = 34।"
+        ]
+      }
+    },
+    "maths-determinants_Q226": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Add all columns to C₁ to factor out (5 + 3·2) = 11. Subtracting R₁ from R₂, R₃, R₄ leaves an upper triangular matrix with (5−2) = 3 on the remaining 3 diagonal entries ⇒ (11)(3)³ = 297.",
+        "hi": "C₁ में सभी स्तंभ जोड़कर (5+3×2) उभयनिष्ठ लेने और पंक्तियाँ घटाने पर मान (11)(3)³ = 297 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Add C₂+C₃+C₄ into C₁.",
+          "Factor (a+3b)(a−b)³ = 297."
+        ],
+        "hi": [
+          "सभी स्तंभों को C₁ में जोड़ें।",
+          "सारणिक = 297।"
+        ]
+      }
+    },
+    "maths-determinants_Q227": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "det(A) = det(Aᵀ) = det(−A) = (−1)^5 det(A) = −det(A) since 5 is odd ⇒ 2 det(A) = 0 ⇒ det(A) = 0.",
+        "hi": "det(A) = det(−A) = (−1)^5 det(A) = −det(A) (क्योंकि 5 विषम है) ⇒ det(A) = 0।"
+      },
+      "steps": {
+        "en": [
+          "Use det(Aᵀ) = det(A) and det(−A) = (−1)^n det(A).",
+          "Odd n gives det(A) = −det(A) ⇒ 0."
+        ],
+        "hi": [
+          "det(Aᵀ) = det(−A) का उपयोग करें।",
+          "मान सदैव 0 होता है।"
+        ]
+      }
+    },
+    "maths-determinants_Q228": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "det = (4)(4) − (1)(4) = 16 − 4 = 12.",
+        "hi": "सारणिक = (4)(4) − (1)(4) = 12।"
+      },
+      "steps": {
+        "en": [
+          "det = (4)(4) − (1)(4) = 16 − 4 = 12."
+        ],
+        "hi": [
+          "सारणिक = (4)(4) − (1)(4) = 12।"
+        ]
+      }
+    },
+    "maths-determinants_Q229": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "For order n = 3, det(adj(B)) = (det B)^(3−1) = 3² = 9.",
+        "hi": "कोटि n = 3 के लिए det(adj(B)) = (det B)² = 9।"
+      },
+      "steps": {
+        "en": [
+          "For order n = 3, det(adj(B)) = (det B)^(3−1) = 3² = 9."
+        ],
+        "hi": [
+          "कोटि n = 3 के लिए det(adj(B)) = (det B)² = 9।"
+        ]
+      }
+    },
+    "maths-determinants_Q230": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "For a 3×3 matrix, det(3A) = 3³ det(A) = 27 × 6 = 162.",
+        "hi": "3×3 आव्यूह के लिए det(3A) = 3³ det(A) = 162।"
+      },
+      "steps": {
+        "en": [
+          "For a 3×3 matrix, det(3A) = 3³ det(A) = 27 × 6 = 162."
+        ],
+        "hi": [
+          "3×3 आव्यूह के लिए det(3A) = 3³ det(A) = 162।"
+        ]
+      }
+    },
+    "maths-determinants_Q231": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Area = ½ |det([[0,0,1],[8,0,1],[0,11,1]])| = ½ × 8 × 11 = 44.",
+        "hi": "क्षेत्रफल = ½ × 8 × 11 = 44।"
+      },
+      "steps": {
+        "en": [
+          "Area = ½ |det([[0,0,1],[8,0,1],[0,11,1]])| = ½ × 8 × 11 = 44."
+        ],
+        "hi": [
+          "क्षेत्रफल = ½ × 8 × 11 = 44।"
+        ]
+      }
+    },
+    "maths-determinants_Q232": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "For a 3×3 matrix, det(5A) = 5³ det(A) = 125 × 6 = 750.",
+        "hi": "3×3 आव्यूह के लिए det(5A) = 5³ det(A) = 750।"
+      },
+      "steps": {
+        "en": [
+          "For a 3×3 matrix, det(5A) = 5³ det(A) = 125 × 6 = 750."
+        ],
+        "hi": [
+          "3×3 आव्यूह के लिए det(5A) = 5³ det(A) = 750।"
+        ]
+      }
+    },
+    "maths-determinants_Q233": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "For order n = 3, det(adj(B)) = (det B)^(3−1) = 6² = 36.",
+        "hi": "कोटि n = 3 के लिए det(adj(B)) = (det B)² = 36।"
+      },
+      "steps": {
+        "en": [
+          "For order n = 3, det(adj(B)) = (det B)^(3−1) = 6² = 36."
+        ],
+        "hi": [
+          "कोटि n = 3 के लिए det(adj(B)) = (det B)² = 36।"
+        ]
+      }
+    },
+    "maths-determinants_Q234": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Area = ½ |det([[0,0,1],[8,0,1],[0,5,1]])| = ½ × 8 × 5 = 20.",
+        "hi": "क्षेत्रफल = ½ × 8 × 5 = 20।"
+      },
+      "steps": {
+        "en": [
+          "Area = ½ |det([[0,0,1],[8,0,1],[0,5,1]])| = ½ × 8 × 5 = 20."
+        ],
+        "hi": [
+          "क्षेत्रफल = ½ × 8 × 5 = 20।"
+        ]
+      }
+    },
+    "maths-determinants_Q235": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Using det(adj(adj(C))) = (det C)^((n−1)²) for n = 3 gives (5)^(2²) = 5⁴ = 625.",
+        "hi": "सूत्र det(adj(adj(C))) = (det C)^((n−1)²) से n = 3 पर 5⁴ = 625।"
+      },
+      "steps": {
+        "en": [
+          "Using det(adj(adj(C))) = (det C)^((n−1)²) for n = 3 gives (5)^(2²) = 5⁴ = 625."
+        ],
+        "hi": [
+          "सूत्र det(adj(adj(C))) = (det C)^((n−1)²) से n = 3 पर 5⁴ = 625।"
+        ]
+      }
+    },
+    "maths-determinants_Q236": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "det = (2)(3) − (2)(2) = 6 − 4 = 2.",
+        "hi": "सारणिक = (2)(3) − (2)(2) = 2।"
+      },
+      "steps": {
+        "en": [
+          "det = (2)(3) − (2)(2) = 6 − 4 = 2."
+        ],
+        "hi": [
+          "सारणिक = (2)(3) − (2)(2) = 2।"
+        ]
+      }
+    },
+    "maths-determinants_Q237": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "For a 3×3 matrix, det(2A) = 2³ det(A) = 8 × 2 = 16.",
+        "hi": "3×3 आव्यूह के लिए det(2A) = 2³ det(A) = 16।"
+      },
+      "steps": {
+        "en": [
+          "For a 3×3 matrix, det(2A) = 2³ det(A) = 8 × 2 = 16."
+        ],
+        "hi": [
+          "3×3 आव्यूह के लिए det(2A) = 2³ det(A) = 16।"
+        ]
+      }
+    },
+    "maths-determinants_Q238": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "For order n = 3, det(adj(B)) = (det B)^(3−1) = 7² = 49.",
+        "hi": "कोटि n = 3 के लिए det(adj(B)) = (det B)² = 49।"
+      },
+      "steps": {
+        "en": [
+          "For order n = 3, det(adj(B)) = (det B)^(3−1) = 7² = 49."
+        ],
+        "hi": [
+          "कोटि n = 3 के लिए det(adj(B)) = (det B)² = 49।"
+        ]
+      }
+    },
+    "maths-determinants_Q239": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Area = ½ |det([[0,0,1],[10,0,1],[0,5,1]])| = ½ × 10 × 5 = 25.",
+        "hi": "क्षेत्रफल = ½ × 10 × 5 = 25।"
+      },
+      "steps": {
+        "en": [
+          "Area = ½ |det([[0,0,1],[10,0,1],[0,5,1]])| = ½ × 10 × 5 = 25."
+        ],
+        "hi": [
+          "क्षेत्रफल = ½ × 10 × 5 = 25।"
+        ]
+      }
+    },
+    "maths-determinants_Q240": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Using det(adj(adj(C))) = (det C)^((n−1)²) for n = 3 gives (2)^(2²) = 2⁴ = 16.",
+        "hi": "सूत्र det(adj(adj(C))) = (det C)^((n−1)²) से n = 3 पर 2⁴ = 16।"
+      },
+      "steps": {
+        "en": [
+          "Using det(adj(adj(C))) = (det C)^((n−1)²) for n = 3 gives (2)^(2²) = 2⁴ = 16."
+        ],
+        "hi": [
+          "सूत्र det(adj(adj(C))) = (det C)^((n−1)²) से n = 3 पर 2⁴ = 16।"
+        ]
+      }
+    },
+    "maths-determinants_Q241": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "det = (3)(4) − (3)(2) = 12 − 6 = 6.",
+        "hi": "सारणिक = (3)(4) − (3)(2) = 6।"
+      },
+      "steps": {
+        "en": [
+          "det = (3)(4) − (3)(2) = 12 − 6 = 6."
+        ],
+        "hi": [
+          "सारणिक = (3)(4) − (3)(2) = 6।"
+        ]
+      }
+    },
+    "maths-determinants_Q242": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "For a 3×3 matrix, det(3A) = 3³ det(A) = 27 × 2 = 54.",
+        "hi": "3×3 आव्यूह के लिए det(3A) = 3³ det(A) = 54।"
+      },
+      "steps": {
+        "en": [
+          "For a 3×3 matrix, det(3A) = 3³ det(A) = 27 × 2 = 54."
+        ],
+        "hi": [
+          "3×3 आव्यूह के लिए det(3A) = 3³ det(A) = 54।"
+        ]
+      }
+    },
+    "maths-determinants_Q243": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "For order n = 3, det(adj(B)) = (det B)^(3−1) = 8² = 64.",
+        "hi": "कोटि n = 3 के लिए det(adj(B)) = (det B)² = 64।"
+      },
+      "steps": {
+        "en": [
+          "For order n = 3, det(adj(B)) = (det B)^(3−1) = 8² = 64."
+        ],
+        "hi": [
+          "कोटि n = 3 के लिए det(adj(B)) = (det B)² = 64।"
+        ]
+      }
+    },
+    "maths-determinants_Q244": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Area = ½ |det([[0,0,1],[12,0,1],[0,5,1]])| = ½ × 12 × 5 = 30.",
+        "hi": "क्षेत्रफल = ½ × 12 × 5 = 30।"
+      },
+      "steps": {
+        "en": [
+          "Area = ½ |det([[0,0,1],[12,0,1],[0,5,1]])| = ½ × 12 × 5 = 30."
+        ],
+        "hi": [
+          "क्षेत्रफल = ½ × 12 × 5 = 30।"
+        ]
+      }
+    },
+    "maths-determinants_Q245": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Using det(adj(adj(C))) = (det C)^((n−1)²) for n = 3 gives (3)^(2²) = 3⁴ = 81.",
+        "hi": "सूत्र det(adj(adj(C))) = (det C)^((n−1)²) से n = 3 पर 3⁴ = 81।"
+      },
+      "steps": {
+        "en": [
+          "Using det(adj(adj(C))) = (det C)^((n−1)²) for n = 3 gives (3)^(2²) = 3⁴ = 81."
+        ],
+        "hi": [
+          "सूत्र det(adj(adj(C))) = (det C)^((n−1)²) से n = 3 पर 3⁴ = 81।"
+        ]
+      }
+    },
+    "maths-determinants_Q246": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "det = (4)(5) − (1)(3) = 20 − 3 = 17.",
+        "hi": "सारणिक = (4)(5) − (1)(3) = 17।"
+      },
+      "steps": {
+        "en": [
+          "det = (4)(5) − (1)(3) = 20 − 3 = 17."
+        ],
+        "hi": [
+          "सारणिक = (4)(5) − (1)(3) = 17।"
+        ]
+      }
+    },
+    "maths-determinants_Q247": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "For a 3×3 matrix, det(4A) = 4³ det(A) = 64 × 2 = 128.",
+        "hi": "3×3 आव्यूह के लिए det(4A) = 4³ det(A) = 128।"
+      },
+      "steps": {
+        "en": [
+          "For a 3×3 matrix, det(4A) = 4³ det(A) = 64 × 2 = 128."
+        ],
+        "hi": [
+          "3×3 आव्यूह के लिए det(4A) = 4³ det(A) = 128।"
+        ]
+      }
+    },
+    "maths-determinants_Q248": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "For order n = 3, det(adj(B)) = (det B)^(3−1) = 2² = 4.",
+        "hi": "कोटि n = 3 के लिए det(adj(B)) = (det B)² = 4।"
+      },
+      "steps": {
+        "en": [
+          "For order n = 3, det(adj(B)) = (det B)^(3−1) = 2² = 4."
+        ],
+        "hi": [
+          "कोटि n = 3 के लिए det(adj(B)) = (det B)² = 4।"
+        ]
+      }
+    },
+    "maths-determinants_Q249": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Area = ½ |det([[0,0,1],[2,0,1],[0,7,1]])| = ½ × 2 × 7 = 7.",
+        "hi": "क्षेत्रफल = ½ × 2 × 7 = 7।"
+      },
+      "steps": {
+        "en": [
+          "Area = ½ |det([[0,0,1],[2,0,1],[0,7,1]])| = ½ × 2 × 7 = 7."
+        ],
+        "hi": [
+          "क्षेत्रफल = ½ × 2 × 7 = 7।"
+        ]
+      }
+    },
+    "maths-determinants_Q250": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Using det(adj(adj(C))) = (det C)^((n−1)²) for n = 3 gives (4)^(2²) = 4⁴ = 256.",
+        "hi": "सूत्र det(adj(adj(C))) = (det C)^((n−1)²) से n = 3 पर 4⁴ = 256।"
+      },
+      "steps": {
+        "en": [
+          "Using det(adj(adj(C))) = (det C)^((n−1)²) for n = 3 gives (4)^(2²) = 4⁴ = 256."
+        ],
+        "hi": [
+          "सूत्र det(adj(adj(C))) = (det C)^((n−1)²) से n = 3 पर 4⁴ = 256।"
+        ]
+      }
+    },
+    "maths-determinants_Q251": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "det = (5)(6) − (2)(3) = 30 − 6 = 24.",
+        "hi": "सारणिक = (5)(6) − (2)(3) = 24।"
+      },
+      "steps": {
+        "en": [
+          "det = (5)(6) − (2)(3) = 30 − 6 = 24."
+        ],
+        "hi": [
+          "सारणिक = (5)(6) − (2)(3) = 24।"
+        ]
+      }
+    },
+    "maths-determinants_Q252": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "For a 3×3 matrix, det(5A) = 5³ det(A) = 125 × 2 = 250.",
+        "hi": "3×3 आव्यूह के लिए det(5A) = 5³ det(A) = 250।"
+      },
+      "steps": {
+        "en": [
+          "For a 3×3 matrix, det(5A) = 5³ det(A) = 125 × 2 = 250."
+        ],
+        "hi": [
+          "3×3 आव्यूह के लिए det(5A) = 5³ det(A) = 250।"
+        ]
+      }
+    },
+    "maths-determinants_Q253": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "For order n = 3, det(adj(B)) = (det B)^(3−1) = 3² = 9.",
+        "hi": "कोटि n = 3 के लिए det(adj(B)) = (det B)² = 9।"
+      },
+      "steps": {
+        "en": [
+          "For order n = 3, det(adj(B)) = (det B)^(3−1) = 3² = 9."
+        ],
+        "hi": [
+          "कोटि n = 3 के लिए det(adj(B)) = (det B)² = 9।"
+        ]
+      }
+    },
+    "maths-determinants_Q254": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Area = ½ |det([[0,0,1],[4,0,1],[0,7,1]])| = ½ × 4 × 7 = 14.",
+        "hi": "क्षेत्रफल = ½ × 4 × 7 = 14।"
+      },
+      "steps": {
+        "en": [
+          "Area = ½ |det([[0,0,1],[4,0,1],[0,7,1]])| = ½ × 4 × 7 = 14."
+        ],
+        "hi": [
+          "क्षेत्रफल = ½ × 4 × 7 = 14।"
+        ]
+      }
+    },
+    "maths-determinants_Q255": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Using det(adj(adj(C))) = (det C)^((n−1)²) for n = 3 gives (5)^(2²) = 5⁴ = 625.",
+        "hi": "सूत्र det(adj(adj(C))) = (det C)^((n−1)²) से n = 3 पर 5⁴ = 625।"
+      },
+      "steps": {
+        "en": [
+          "Using det(adj(adj(C))) = (det C)^((n−1)²) for n = 3 gives (5)^(2²) = 5⁴ = 625."
+        ],
+        "hi": [
+          "सूत्र det(adj(adj(C))) = (det C)^((n−1)²) से n = 3 पर 5⁴ = 625।"
+        ]
+      }
+    },
+    "maths-determinants_Q256": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "det = (6)(3) − (3)(3) = 18 − 9 = 9.",
+        "hi": "सारणिक = (6)(3) − (3)(3) = 9।"
+      },
+      "steps": {
+        "en": [
+          "det = (6)(3) − (3)(3) = 18 − 9 = 9."
+        ],
+        "hi": [
+          "सारणिक = (6)(3) − (3)(3) = 9।"
+        ]
+      }
+    },
+    "maths-determinants_Q257": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "For a 3×3 matrix, det(2A) = 2³ det(A) = 8 × 3 = 24.",
+        "hi": "3×3 आव्यूह के लिए det(2A) = 2³ det(A) = 24।"
+      },
+      "steps": {
+        "en": [
+          "For a 3×3 matrix, det(2A) = 2³ det(A) = 8 × 3 = 24."
+        ],
+        "hi": [
+          "3×3 आव्यूह के लिए det(2A) = 2³ det(A) = 24।"
+        ]
+      }
+    },
+    "maths-determinants_Q258": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "For order n = 3, det(adj(B)) = (det B)^(3−1) = 4² = 16.",
+        "hi": "कोटि n = 3 के लिए det(adj(B)) = (det B)² = 16।"
+      },
+      "steps": {
+        "en": [
+          "For order n = 3, det(adj(B)) = (det B)^(3−1) = 4² = 16."
+        ],
+        "hi": [
+          "कोटि n = 3 के लिए det(adj(B)) = (det B)² = 16।"
+        ]
+      }
+    },
+    "maths-determinants_Q259": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Area = ½ |det([[0,0,1],[6,0,1],[0,7,1]])| = ½ × 6 × 7 = 21.",
+        "hi": "क्षेत्रफल = ½ × 6 × 7 = 21।"
+      },
+      "steps": {
+        "en": [
+          "Area = ½ |det([[0,0,1],[6,0,1],[0,7,1]])| = ½ × 6 × 7 = 21."
+        ],
+        "hi": [
+          "क्षेत्रफल = ½ × 6 × 7 = 21।"
+        ]
+      }
+    },
+    "maths-determinants_Q260": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Using det(adj(adj(C))) = (det C)^((n−1)²) for n = 3 gives (2)^(2²) = 2⁴ = 16.",
+        "hi": "सूत्र det(adj(adj(C))) = (det C)^((n−1)²) से n = 3 पर 2⁴ = 16।"
+      },
+      "steps": {
+        "en": [
+          "Using det(adj(adj(C))) = (det C)^((n−1)²) for n = 3 gives (2)^(2²) = 2⁴ = 16."
+        ],
+        "hi": [
+          "सूत्र det(adj(adj(C))) = (det C)^((n−1)²) से n = 3 पर 2⁴ = 16।"
+        ]
+      }
+    },
+    "maths-determinants_Q261": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "det = (2)(4) − (1)(4) = 8 − 4 = 4.",
+        "hi": "सारणिक = (2)(4) − (1)(4) = 4।"
+      },
+      "steps": {
+        "en": [
+          "det = (2)(4) − (1)(4) = 8 − 4 = 4."
+        ],
+        "hi": [
+          "सारणिक = (2)(4) − (1)(4) = 4।"
+        ]
+      }
+    },
+    "maths-determinants_Q262": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "For a 3×3 matrix, det(3A) = 3³ det(A) = 27 × 3 = 81.",
+        "hi": "3×3 आव्यूह के लिए det(3A) = 3³ det(A) = 81।"
+      },
+      "steps": {
+        "en": [
+          "For a 3×3 matrix, det(3A) = 3³ det(A) = 27 × 3 = 81."
+        ],
+        "hi": [
+          "3×3 आव्यूह के लिए det(3A) = 3³ det(A) = 81।"
+        ]
+      }
+    },
+    "maths-determinants_Q263": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "For order n = 3, det(adj(B)) = (det B)^(3−1) = 5² = 25.",
+        "hi": "कोटि n = 3 के लिए det(adj(B)) = (det B)² = 25।"
+      },
+      "steps": {
+        "en": [
+          "For order n = 3, det(adj(B)) = (det B)^(3−1) = 5² = 25."
+        ],
+        "hi": [
+          "कोटि n = 3 के लिए det(adj(B)) = (det B)² = 25।"
+        ]
+      }
+    },
+    "maths-determinants_Q264": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Area = ½ |det([[0,0,1],[8,0,1],[0,7,1]])| = ½ × 8 × 7 = 28.",
+        "hi": "क्षेत्रफल = ½ × 8 × 7 = 28।"
+      },
+      "steps": {
+        "en": [
+          "Area = ½ |det([[0,0,1],[8,0,1],[0,7,1]])| = ½ × 8 × 7 = 28."
+        ],
+        "hi": [
+          "क्षेत्रफल = ½ × 8 × 7 = 28।"
+        ]
+      }
+    },
+    "maths-determinants_Q265": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Using det(adj(adj(C))) = (det C)^((n−1)²) for n = 3 gives (3)^(2²) = 3⁴ = 81.",
+        "hi": "सूत्र det(adj(adj(C))) = (det C)^((n−1)²) से n = 3 पर 3⁴ = 81।"
+      },
+      "steps": {
+        "en": [
+          "Using det(adj(adj(C))) = (det C)^((n−1)²) for n = 3 gives (3)^(2²) = 3⁴ = 81."
+        ],
+        "hi": [
+          "सूत्र det(adj(adj(C))) = (det C)^((n−1)²) से n = 3 पर 3⁴ = 81।"
+        ]
+      }
+    },
+    "maths-determinants_Q266": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "det = (3)(5) − (2)(4) = 15 − 8 = 7.",
+        "hi": "सारणिक = (3)(5) − (2)(4) = 7।"
+      },
+      "steps": {
+        "en": [
+          "det = (3)(5) − (2)(4) = 15 − 8 = 7."
+        ],
+        "hi": [
+          "सारणिक = (3)(5) − (2)(4) = 7।"
+        ]
+      }
+    },
+    "maths-determinants_Q267": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "For a 3×3 matrix, det(4A) = 4³ det(A) = 64 × 3 = 192.",
+        "hi": "3×3 आव्यूह के लिए det(4A) = 4³ det(A) = 192।"
+      },
+      "steps": {
+        "en": [
+          "For a 3×3 matrix, det(4A) = 4³ det(A) = 64 × 3 = 192."
+        ],
+        "hi": [
+          "3×3 आव्यूह के लिए det(4A) = 4³ det(A) = 192।"
+        ]
+      }
+    },
+    "maths-determinants_Q268": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "For order n = 3, det(adj(B)) = (det B)^(3−1) = 6² = 36.",
+        "hi": "कोटि n = 3 के लिए det(adj(B)) = (det B)² = 36।"
+      },
+      "steps": {
+        "en": [
+          "For order n = 3, det(adj(B)) = (det B)^(3−1) = 6² = 36."
+        ],
+        "hi": [
+          "कोटि n = 3 के लिए det(adj(B)) = (det B)² = 36।"
+        ]
+      }
+    },
+    "maths-determinants_Q269": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Area = ½ |det([[0,0,1],[10,0,1],[0,7,1]])| = ½ × 10 × 7 = 35.",
+        "hi": "क्षेत्रफल = ½ × 10 × 7 = 35।"
+      },
+      "steps": {
+        "en": [
+          "Area = ½ |det([[0,0,1],[10,0,1],[0,7,1]])| = ½ × 10 × 7 = 35."
+        ],
+        "hi": [
+          "क्षेत्रफल = ½ × 10 × 7 = 35।"
+        ]
+      }
+    },
+    "maths-determinants_Q270": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Using det(adj(adj(C))) = (det C)^((n−1)²) for n = 3 gives (4)^(2²) = 4⁴ = 256.",
+        "hi": "सूत्र det(adj(adj(C))) = (det C)^((n−1)²) से n = 3 पर 4⁴ = 256।"
+      },
+      "steps": {
+        "en": [
+          "Using det(adj(adj(C))) = (det C)^((n−1)²) for n = 3 gives (4)^(2²) = 4⁴ = 256."
+        ],
+        "hi": [
+          "सूत्र det(adj(adj(C))) = (det C)^((n−1)²) से n = 3 पर 4⁴ = 256।"
+        ]
+      }
+    },
+    "maths-determinants_Q271": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "det = (4)(6) − (3)(4) = 24 − 12 = 12.",
+        "hi": "सारणिक = (4)(6) − (3)(4) = 12।"
+      },
+      "steps": {
+        "en": [
+          "det = (4)(6) − (3)(4) = 24 − 12 = 12."
+        ],
+        "hi": [
+          "सारणिक = (4)(6) − (3)(4) = 12।"
+        ]
+      }
+    },
+    "maths-determinants_Q272": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "For a 3×3 matrix, det(5A) = 5³ det(A) = 125 × 3 = 375.",
+        "hi": "3×3 आव्यूह के लिए det(5A) = 5³ det(A) = 375।"
+      },
+      "steps": {
+        "en": [
+          "For a 3×3 matrix, det(5A) = 5³ det(A) = 125 × 3 = 375."
+        ],
+        "hi": [
+          "3×3 आव्यूह के लिए det(5A) = 5³ det(A) = 375।"
+        ]
+      }
+    },
+    "maths-determinants_Q273": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "For order n = 3, det(adj(B)) = (det B)^(3−1) = 7² = 49.",
+        "hi": "कोटि n = 3 के लिए det(adj(B)) = (det B)² = 49।"
+      },
+      "steps": {
+        "en": [
+          "For order n = 3, det(adj(B)) = (det B)^(3−1) = 7² = 49."
+        ],
+        "hi": [
+          "कोटि n = 3 के लिए det(adj(B)) = (det B)² = 49।"
+        ]
+      }
+    },
+    "maths-determinants_Q274": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Area = ½ |det([[0,0,1],[12,0,1],[0,7,1]])| = ½ × 12 × 7 = 42.",
+        "hi": "क्षेत्रफल = ½ × 12 × 7 = 42।"
+      },
+      "steps": {
+        "en": [
+          "Area = ½ |det([[0,0,1],[12,0,1],[0,7,1]])| = ½ × 12 × 7 = 42."
+        ],
+        "hi": [
+          "क्षेत्रफल = ½ × 12 × 7 = 42।"
+        ]
+      }
+    },
+    "maths-determinants_Q275": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Using det(adj(adj(C))) = (det C)^((n−1)²) for n = 3 gives (5)^(2²) = 5⁴ = 625.",
+        "hi": "सूत्र det(adj(adj(C))) = (det C)^((n−1)²) से n = 3 पर 5⁴ = 625।"
+      },
+      "steps": {
+        "en": [
+          "Using det(adj(adj(C))) = (det C)^((n−1)²) for n = 3 gives (5)^(2²) = 5⁴ = 625."
+        ],
+        "hi": [
+          "सूत्र det(adj(adj(C))) = (det C)^((n−1)²) से n = 3 पर 5⁴ = 625।"
+        ]
+      }
+    },
+    "maths-determinants_Q276": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "det = (5)(3) − (1)(1) = 15 − 1 = 14.",
+        "hi": "सारणिक = (5)(3) − (1)(1) = 14।"
+      },
+      "steps": {
+        "en": [
+          "det = (5)(3) − (1)(1) = 15 − 1 = 14."
+        ],
+        "hi": [
+          "सारणिक = (5)(3) − (1)(1) = 14।"
+        ]
+      }
+    },
+    "maths-determinants_Q277": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "For a 3×3 matrix, det(2A) = 2³ det(A) = 8 × 4 = 32.",
+        "hi": "3×3 आव्यूह के लिए det(2A) = 2³ det(A) = 32।"
+      },
+      "steps": {
+        "en": [
+          "For a 3×3 matrix, det(2A) = 2³ det(A) = 8 × 4 = 32."
+        ],
+        "hi": [
+          "3×3 आव्यूह के लिए det(2A) = 2³ det(A) = 32।"
+        ]
+      }
+    },
+    "maths-determinants_Q278": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "For order n = 3, det(adj(B)) = (det B)^(3−1) = 8² = 64.",
+        "hi": "कोटि n = 3 के लिए det(adj(B)) = (det B)² = 64।"
+      },
+      "steps": {
+        "en": [
+          "For order n = 3, det(adj(B)) = (det B)^(3−1) = 8² = 64."
+        ],
+        "hi": [
+          "कोटि n = 3 के लिए det(adj(B)) = (det B)² = 64।"
+        ]
+      }
+    },
+    "maths-determinants_Q279": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Area = ½ |det([[0,0,1],[2,0,1],[0,9,1]])| = ½ × 2 × 9 = 9.",
+        "hi": "क्षेत्रफल = ½ × 2 × 9 = 9।"
+      },
+      "steps": {
+        "en": [
+          "Area = ½ |det([[0,0,1],[2,0,1],[0,9,1]])| = ½ × 2 × 9 = 9."
+        ],
+        "hi": [
+          "क्षेत्रफल = ½ × 2 × 9 = 9।"
+        ]
+      }
+    },
+    "maths-determinants_Q280": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Using det(adj(adj(C))) = (det C)^((n−1)²) for n = 3 gives (2)^(2²) = 2⁴ = 16.",
+        "hi": "सूत्र det(adj(adj(C))) = (det C)^((n−1)²) से n = 3 पर 2⁴ = 16।"
+      },
+      "steps": {
+        "en": [
+          "Using det(adj(adj(C))) = (det C)^((n−1)²) for n = 3 gives (2)^(2²) = 2⁴ = 16."
+        ],
+        "hi": [
+          "सूत्र det(adj(adj(C))) = (det C)^((n−1)²) से n = 3 पर 2⁴ = 16।"
+        ]
+      }
+    },
+    "maths-determinants_Q281": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "det = (6)(4) − (2)(1) = 24 − 2 = 22.",
+        "hi": "सारणिक = (6)(4) − (2)(1) = 22।"
+      },
+      "steps": {
+        "en": [
+          "det = (6)(4) − (2)(1) = 24 − 2 = 22."
+        ],
+        "hi": [
+          "सारणिक = (6)(4) − (2)(1) = 22।"
+        ]
+      }
+    },
+    "maths-determinants_Q282": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "For a 3×3 matrix, det(3A) = 3³ det(A) = 27 × 4 = 108.",
+        "hi": "3×3 आव्यूह के लिए det(3A) = 3³ det(A) = 108।"
+      },
+      "steps": {
+        "en": [
+          "For a 3×3 matrix, det(3A) = 3³ det(A) = 27 × 4 = 108."
+        ],
+        "hi": [
+          "3×3 आव्यूह के लिए det(3A) = 3³ det(A) = 108।"
+        ]
+      }
+    },
+    "maths-determinants_Q283": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "For order n = 3, det(adj(B)) = (det B)^(3−1) = 2² = 4.",
+        "hi": "कोटि n = 3 के लिए det(adj(B)) = (det B)² = 4।"
+      },
+      "steps": {
+        "en": [
+          "For order n = 3, det(adj(B)) = (det B)^(3−1) = 2² = 4."
+        ],
+        "hi": [
+          "कोटि n = 3 के लिए det(adj(B)) = (det B)² = 4।"
+        ]
+      }
+    },
+    "maths-determinants_Q284": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Area = ½ |det([[0,0,1],[4,0,1],[0,9,1]])| = ½ × 4 × 9 = 18.",
+        "hi": "क्षेत्रफल = ½ × 4 × 9 = 18।"
+      },
+      "steps": {
+        "en": [
+          "Area = ½ |det([[0,0,1],[4,0,1],[0,9,1]])| = ½ × 4 × 9 = 18."
+        ],
+        "hi": [
+          "क्षेत्रफल = ½ × 4 × 9 = 18।"
+        ]
+      }
+    },
+    "maths-determinants_Q285": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Using det(adj(adj(C))) = (det C)^((n−1)²) for n = 3 gives (3)^(2²) = 3⁴ = 81.",
+        "hi": "सूत्र det(adj(adj(C))) = (det C)^((n−1)²) से n = 3 पर 3⁴ = 81।"
+      },
+      "steps": {
+        "en": [
+          "Using det(adj(adj(C))) = (det C)^((n−1)²) for n = 3 gives (3)^(2²) = 3⁴ = 81."
+        ],
+        "hi": [
+          "सूत्र det(adj(adj(C))) = (det C)^((n−1)²) से n = 3 पर 3⁴ = 81।"
+        ]
+      }
+    },
+    "maths-determinants_Q286": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "det = (2)(5) − (3)(1) = 10 − 3 = 7.",
+        "hi": "सारणिक = (2)(5) − (3)(1) = 7।"
+      },
+      "steps": {
+        "en": [
+          "det = (2)(5) − (3)(1) = 10 − 3 = 7."
+        ],
+        "hi": [
+          "सारणिक = (2)(5) − (3)(1) = 7।"
+        ]
+      }
+    },
+    "maths-determinants_Q287": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "For a 3×3 matrix, det(4A) = 4³ det(A) = 64 × 4 = 256.",
+        "hi": "3×3 आव्यूह के लिए det(4A) = 4³ det(A) = 256।"
+      },
+      "steps": {
+        "en": [
+          "For a 3×3 matrix, det(4A) = 4³ det(A) = 64 × 4 = 256."
+        ],
+        "hi": [
+          "3×3 आव्यूह के लिए det(4A) = 4³ det(A) = 256।"
+        ]
+      }
+    },
+    "maths-determinants_Q288": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "For order n = 3, det(adj(B)) = (det B)^(3−1) = 3² = 9.",
+        "hi": "कोटि n = 3 के लिए det(adj(B)) = (det B)² = 9।"
+      },
+      "steps": {
+        "en": [
+          "For order n = 3, det(adj(B)) = (det B)^(3−1) = 3² = 9."
+        ],
+        "hi": [
+          "कोटि n = 3 के लिए det(adj(B)) = (det B)² = 9।"
+        ]
+      }
+    },
+    "maths-determinants_Q289": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Area = ½ |det([[0,0,1],[6,0,1],[0,9,1]])| = ½ × 6 × 9 = 27.",
+        "hi": "क्षेत्रफल = ½ × 6 × 9 = 27।"
+      },
+      "steps": {
+        "en": [
+          "Area = ½ |det([[0,0,1],[6,0,1],[0,9,1]])| = ½ × 6 × 9 = 27."
+        ],
+        "hi": [
+          "क्षेत्रफल = ½ × 6 × 9 = 27।"
+        ]
+      }
+    },
+    "maths-determinants_Q290": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Using det(adj(adj(C))) = (det C)^((n−1)²) for n = 3 gives (4)^(2²) = 4⁴ = 256.",
+        "hi": "सूत्र det(adj(adj(C))) = (det C)^((n−1)²) से n = 3 पर 4⁴ = 256।"
+      },
+      "steps": {
+        "en": [
+          "Using det(adj(adj(C))) = (det C)^((n−1)²) for n = 3 gives (4)^(2²) = 4⁴ = 256."
+        ],
+        "hi": [
+          "सूत्र det(adj(adj(C))) = (det C)^((n−1)²) से n = 3 पर 4⁴ = 256।"
+        ]
+      }
+    },
+    "maths-determinants_Q291": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "det = (3)(6) − (1)(2) = 18 − 2 = 16.",
+        "hi": "सारणिक = (3)(6) − (1)(2) = 16।"
+      },
+      "steps": {
+        "en": [
+          "det = (3)(6) − (1)(2) = 18 − 2 = 16."
+        ],
+        "hi": [
+          "सारणिक = (3)(6) − (1)(2) = 16।"
+        ]
+      }
+    },
+    "maths-determinants_Q292": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "For a 3×3 matrix, det(5A) = 5³ det(A) = 125 × 4 = 500.",
+        "hi": "3×3 आव्यूह के लिए det(5A) = 5³ det(A) = 500।"
+      },
+      "steps": {
+        "en": [
+          "For a 3×3 matrix, det(5A) = 5³ det(A) = 125 × 4 = 500."
+        ],
+        "hi": [
+          "3×3 आव्यूह के लिए det(5A) = 5³ det(A) = 500।"
+        ]
+      }
+    },
+    "maths-determinants_Q293": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "For order n = 3, det(adj(B)) = (det B)^(3−1) = 4² = 16.",
+        "hi": "कोटि n = 3 के लिए det(adj(B)) = (det B)² = 16।"
+      },
+      "steps": {
+        "en": [
+          "For order n = 3, det(adj(B)) = (det B)^(3−1) = 4² = 16."
+        ],
+        "hi": [
+          "कोटि n = 3 के लिए det(adj(B)) = (det B)² = 16।"
+        ]
+      }
+    },
+    "maths-determinants_Q294": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Area = ½ |det([[0,0,1],[8,0,1],[0,9,1]])| = ½ × 8 × 9 = 36.",
+        "hi": "क्षेत्रफल = ½ × 8 × 9 = 36।"
+      },
+      "steps": {
+        "en": [
+          "Area = ½ |det([[0,0,1],[8,0,1],[0,9,1]])| = ½ × 8 × 9 = 36."
+        ],
+        "hi": [
+          "क्षेत्रफल = ½ × 8 × 9 = 36।"
+        ]
+      }
+    },
+    "maths-determinants_Q295": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Using det(adj(adj(C))) = (det C)^((n−1)²) for n = 3 gives (5)^(2²) = 5⁴ = 625.",
+        "hi": "सूत्र det(adj(adj(C))) = (det C)^((n−1)²) से n = 3 पर 5⁴ = 625।"
+      },
+      "steps": {
+        "en": [
+          "Using det(adj(adj(C))) = (det C)^((n−1)²) for n = 3 gives (5)^(2²) = 5⁴ = 625."
+        ],
+        "hi": [
+          "सूत्र det(adj(adj(C))) = (det C)^((n−1)²) से n = 3 पर 5⁴ = 625।"
+        ]
+      }
+    },
+    "maths-determinants_Q296": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "det = (4)(3) − (2)(2) = 12 − 4 = 8.",
+        "hi": "सारणिक = (4)(3) − (2)(2) = 8।"
+      },
+      "steps": {
+        "en": [
+          "det = (4)(3) − (2)(2) = 12 − 4 = 8."
+        ],
+        "hi": [
+          "सारणिक = (4)(3) − (2)(2) = 8।"
+        ]
+      }
+    },
+    "maths-determinants_Q297": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "For a 3×3 matrix, det(2A) = 2³ det(A) = 8 × 5 = 40.",
+        "hi": "3×3 आव्यूह के लिए det(2A) = 2³ det(A) = 40।"
+      },
+      "steps": {
+        "en": [
+          "For a 3×3 matrix, det(2A) = 2³ det(A) = 8 × 5 = 40."
+        ],
+        "hi": [
+          "3×3 आव्यूह के लिए det(2A) = 2³ det(A) = 40।"
+        ]
+      }
+    },
+    "maths-determinants_Q298": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "For order n = 3, det(adj(B)) = (det B)^(3−1) = 5² = 25.",
+        "hi": "कोटि n = 3 के लिए det(adj(B)) = (det B)² = 25।"
+      },
+      "steps": {
+        "en": [
+          "For order n = 3, det(adj(B)) = (det B)^(3−1) = 5² = 25."
+        ],
+        "hi": [
+          "कोटि n = 3 के लिए det(adj(B)) = (det B)² = 25।"
+        ]
+      }
+    },
+    "maths-determinants_Q299": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Area = ½ |det([[0,0,1],[10,0,1],[0,9,1]])| = ½ × 10 × 9 = 45.",
+        "hi": "क्षेत्रफल = ½ × 10 × 9 = 45।"
+      },
+      "steps": {
+        "en": [
+          "Area = ½ |det([[0,0,1],[10,0,1],[0,9,1]])| = ½ × 10 × 9 = 45."
+        ],
+        "hi": [
+          "क्षेत्रफल = ½ × 10 × 9 = 45।"
+        ]
+      }
+    },
+    "maths-determinants_Q300": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Using det(adj(adj(C))) = (det C)^((n−1)²) for n = 3 gives (2)^(2²) = 2⁴ = 16.",
+        "hi": "सूत्र det(adj(adj(C))) = (det C)^((n−1)²) से n = 3 पर 2⁴ = 16।"
+      },
+      "steps": {
+        "en": [
+          "Using det(adj(adj(C))) = (det C)^((n−1)²) for n = 3 gives (2)^(2²) = 2⁴ = 16."
+        ],
+        "hi": [
+          "सूत्र det(adj(adj(C))) = (det C)^((n−1)²) से n = 3 पर 2⁴ = 16।"
+        ]
+      }
+    }
+  }
+};
+})(window);

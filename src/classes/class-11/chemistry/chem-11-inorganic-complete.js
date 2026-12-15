@@ -4,10 +4,6 @@
   'use strict';
   var CH = window.VENU_CHAPTERS_DATA || [];
   var DG = window.VENU_DG || {};
-  DG['fin_diborane'] = function(lang) {
-    var hi = lang === 'hi';
-    return '<svg viewBox="0 0 360 190" role="img" aria-label="'+(hi?'डाइबोरेन B₂H₆ की त्रिकेन्द्रीय द्विइलेक्ट्रॉन सेतु बंध संरचना':'Diborane B2H6 three-centre two-electron bridge bonding')+'"><line x1="105" y1="95" x2="255" y2="95" stroke="var(--chem)" stroke-width="3"/><circle cx="105" cy="95" r="19" fill="var(--chem-soft)" stroke="var(--chem)" stroke-width="2"/><circle cx="255" cy="95" r="19" fill="var(--chem-soft)" stroke="var(--chem)" stroke-width="2"/><text x="105" y="100" text-anchor="middle" font-size="15" font-weight="700" fill="var(--chem)">B</text><text x="255" y="100" text-anchor="middle" font-size="15" font-weight="700" fill="var(--chem)">B</text><g fill="var(--paper)" stroke="var(--hi)" stroke-width="1.8"><circle cx="105" cy="35" r="12"/><circle cx="105" cy="155" r="12"/><circle cx="255" cy="35" r="12"/><circle cx="255" cy="155" r="12"/><circle cx="180" cy="53" r="12"/><circle cx="180" cy="137" r="12"/></g><g font-size="11" font-weight="700" text-anchor="middle" fill="currentColor"><text x="105" y="39">H</text><text x="105" y="159">H</text><text x="255" y="39">H</text><text x="255" y="159">H</text><text x="180" y="57">H</text><text x="180" y="141">H</text></g><path d="M105 76L180 65L255 76M105 114L180 125L255 114" fill="none" stroke="var(--hi)" stroke-width="3" stroke-dasharray="5 3"/><text x="180" y="18" font-size="11" text-anchor="middle" font-weight="700" fill="var(--hi)">'+(hi?'दो सेतु H: 3-केंद्र–2-इलेक्ट्रॉन बंध':'Two bridging H: 3-centre–2-electron bonds')+'</text></svg>';
-  };
 
   function cleanTitle(str) {
     return String(str || '').replace(/^\d+(?:\.\d+)*\.?\s*/, '').replace(/\s*—\s*अवधारणा$/, '').trim();
@@ -124,7 +120,7 @@
       return out;
     }
 
-    return { h: sec.h, dg: sec.dg || null, d3: sec.d3 || null, cap: sec.cap || { en: tEn, hi: tHi }, cap3: sec.cap3 || null, visualPlan: sec.visualPlan || null, photo: sec.photo || null, body: { en: buildBody(false), hi: buildBody(true) } };
+    return { h: sec.h, dg: sec.dg || null, d3: null, cap: sec.cap || { en: tEn, hi: tHi }, cap3: null, body: { en: buildBody(false), hi: buildBody(true) } };
   }
 
   CH.forEach(function (c) {

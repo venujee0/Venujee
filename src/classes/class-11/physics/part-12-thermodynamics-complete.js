@@ -3,7 +3,7 @@
   'use strict';
   var CH = window.VENU_CHAPTERS_DATA || [];
   var DG = window.VENU_DG || {};
-  DG['phys11_pv_i2d'] = window.VENU_I2D_SVG('pv_thermo_2d');
+  DG['phys11_pv_i2d'] = '<div class="i2d" data-i2d="pv_thermo_2d"></div>';
 
   function cleanTitle(str) {
     return String(str || '').replace(/^\d+(?:\.\d+)*\.?\s*/, '').replace(/\s*—\s*अवधारणा$/, '').trim();
@@ -27,7 +27,7 @@
       trapHi: 'आदर्श गैस के समतापीय प्रसार में ΔU ≠ 0 मान लेना—ताप नियत रहने से ΔU = 0 होता है!',
       qEn: '[JEE Adv] One mole of a monatomic ideal gas undergoes a cyclic process ABCA where AB is isobaric expansion from (P₀, V₀) to (P₀, 3V₀), BC is isochoric cooling to (P₀/2, 3V₀), and CA is a straight line back to (P₀, V₀). Find net work done and efficiency of the cycle.',
       qHi: '[JEE Adv] 1 मोल एकपरमाणुक आदर्श गैस चक्र ABCA से गुजरती है: AB समदाबी (P₀,V₀ → P₀,3V₀), BC समआयतनी (P₀/2, 3V₀) तथा CA सीधी रेखा से (P₀,V₀)। कुल कार्य व दक्षता ज्ञात करें।',
-      sEn: 'Loop is a clockwise right triangle of base 2V₀ and height P₀/2 ⇒ W_net = ½(2V₀)(P₀/2) = ½ P₀V₀. Heat absorbed only on AB (since BC cools and CA has both P rising? Check CA: along CA, dV < 0 so W_CA < 0, ΔU_CA = (3/2)(P₀V₀ − 1.5P₀V₀) < 0 ⇒ Q_CA < 0!). So Q_in = Q_AB = n C_p ΔT = (5/2) R (3T₀ − T₀) = 5 P₀V₀. Efficiency η = W_net / Q_in = 0.5 / 5 = 10%.',
+      sEn: 'Loop is a clockwise right triangle of base 2V₀ and height P₀/2 ⇒ W_net = ½(2V₀)(P₀/2) = ½ P₀V₀. Heat absorbed only on AB (since BC cools and CA has both P rising? Check CA: along CA, dV &lt; 0 so W_CA &lt; 0, ΔU_CA = (3/2)(P₀V₀ − 1.5P₀V₀) &lt; 0 ⇒ Q_CA &lt; 0!). So Q_in = Q_AB = n C_p ΔT = (5/2) R (3T₀ − T₀) = 5 P₀V₀. Efficiency η = W_net / Q_in = 0.5 / 5 = 10%.',
       sHi: 'दक्षिणावर्त त्रिभुज क्षेत्रफल W_net = ½(2V₀)(P₀/2) = 0.5 P₀V₀। केवल AB में ऊष्मा अवशोषित होती है: Q_AB = (5/2)(2P₀V₀) = 5 P₀V₀ ⇒ दक्षता η = 0.5/5 = 10%।'
     },
     {
@@ -102,20 +102,42 @@
       out += '<h3>13. ' + L('Special Cases & Short Tricks', 'Special Cases और Short Tricks') + '</h3><ul><li>' + L(info.trickEn, info.trickHi) + '</li></ul>';
       out += '<h3>14. ' + L('Common Mistakes & Conceptual Traps', 'Common Mistakes और Conceptual Traps') + '</h3><ul><li>' + L(info.trapEn, info.trapHi) + '</li></ul>';
       out += '<h3>15–17. ' + L('Practice Questions (Board + Level 1 Basic to Level 5 Mastery)', 'अभ्यास प्रश्न (Board + Level 1 से Level 5 Mastery तक)') + '</h3>';
-      [['Level 1 · Basic', L('Apply ' + info.fx[0][2] + ' directly.', 'सीधे मुख्य सूत्र का उपयोग करें।'), L(info.fx[0][2], info.fx[0][2]), L(info.sEn, info.sHi)],
-       ['Level 2 · Intermediate', L('Solve an isothermal/adiabatic work or heat-engine problem on ' + tEn + '.', tHi + ' पर समतापीय/रुद्धोष्म कार्य या ऊष्मा इंजन प्रश्न हल करें।'), L(info.trickEn, info.trickHi), L(info.sEn, info.sHi)],
-       ['Level 3 · JEE Main', L(info.qEn.replace(/^\[[^\]]+\]\s*/, ''), info.qHi.replace(/^\[[^\]]+\]\s*/, '')), L(info.rulesEn, info.rulesHi), L(info.sEn, info.sHi)],
-       ['Level 4 · JEE Advanced', L(info.qEn, info.qHi), L(info.derivEn, info.derivHi), L(info.sEn, info.sHi)],
-       ['Level 5 · Mastery', L('[Olympiad] Analyze the cyclic efficiency / polytropic extremum in ' + tEn + '.', '[Olympiad] ' + tHi + ' में चक्रीय दक्षता या बहुदैशिक चरम तापमान समस्या हल करें।'), L(info.derivEn, info.derivHi), L(info.sEn, info.sHi)],
-       ['Board Level', L('State and derive the core law/formula of ' + tEn + '.', tHi + ' का मुख्य नियम व सूत्र व्युत्पत्ति सहित लिखें।'), L(info.defEn, info.defHi), L(info.derivEn, info.derivHi)]
-      ].forEach(function (lv, qi) {
-        out += '<article class="practice-question" data-level="' + lv[0] + '"><h4>' + L('Question ', 'प्रश्न ') + (qi + 1) + ' · ' + lv[0] + '</h4><p>' + lv[1] + '</p><details><summary>' + L('Reveal hint', 'संकेत देखें') + '</summary><p>' + lv[2] + '</p></details><details><summary>' + L('Reveal step-by-step solution', 'उत्तर व विधि देखें') + '</summary><p>' + lv[3] + '</p></details></article>';
+      
+  function getHardLevels(enTitle, hiTitle, info, isHi) {
+    var L = function (e, h) { return isHi ? h : e; };
+    var t = enTitle || '';
+    var q4En = info.qEn, q4Hi = info.qHi, s4En = info.sEn, s4Hi = info.sHi;
+    var fx0 = (info.fx && info.fx[0] && info.fx[0][2]) || '';
+    var dEn = info.defEn || '', dHi = info.defHi || '';
+    var drEn = info.derivEn || info.physEn || '', drHi = info.derivHi || info.physHi || '';
+    var trEn = info.trickEn || info.physEn || '', trHi = info.trickHi || info.physHi || '';
+    var l1En, l1Hi, l1sEn, l1sHi, l2En, l2Hi, l2sEn, l2sHi, l3En, l3Hi, l3sEn, l3sHi, l5En, l5Hi, l5sEn, l5sHi;
+    {
+      l1En = 'Find work done when 2 moles of an ideal gas expand isobarically at 2 atm from 10 L to 25 L.'; l1Hi = '2 atm दाब पर 10 L से 25 L तक समदाबी प्रसार में किया गया कार्य ज्ञात करें।'; l1sEn = 'W = PΔV = (2×1.013×10⁵)(15×10⁻³) ≈ 3039 J.'; l1sHi = 'W = PΔV = (2×1.013×10⁵)(15×10⁻³) ≈ 3039 J.';
+      l2En = 'Find the efficiency of a Carnot engine working between 327 °C and 27 °C.'; l2Hi = '327 °C व 27 °C के बीच कार्यरत कार्नो इंजन की दक्षता ज्ञात करें।'; l2sEn = 'η = 1 − 300/600 = 50%.'; l2sHi = 'η = 1 − 300/600 = 50%.';
+      l3En = '[JEE Main] One mole of an ideal monatomic gas is taken from (P₀, V₀) to (2P₀, 2V₀) along a straight line on the P–V diagram. Find the total heat absorbed ΔQ in this process.'; l3Hi = '[JEE Main] 1 मोल एकपरमाणुक आदर्श गैस को P–V आरेख पर सीधी रेखा द्वारा (P₀,V₀) से (2P₀,2V₀) तक ले जाया जाता है। अवशोषित कुल ऊष्मा ΔQ ज्ञात करें।'; l3sEn = 'W = area of trapezium = ½(P₀ + 2P₀)(2V₀ − V₀) = 1.5 P₀V₀. ΔU = (3/2)(4P₀V₀ − P₀V₀) = 4.5 P₀V₀ ⇒ ΔQ = ΔU + W = 6 P₀V₀.'; l3sHi = 'W = area of trapezium = ½(P₀ + 2P₀)(2V₀ − V₀) = 1.5 P₀V₀. ΔU = (3/2)(4P₀V₀ − P₀V₀) = 4.5 P₀V₀ ⇒ ΔQ = ΔU + W = 6 P₀V₀.';
+      l5En = '[Olympiad / Irodov] Find the molar heat capacity C of an ideal gas (γ) undergoing a process P = P₀ e^{−αV}, as a function of volume V.'; l5Hi = '[Olympiad / Irodov] प्रक्रम P = P₀ e^{−αV} से गुजरती आदर्श गैस (γ) की मोलर विशिष्ट ऊष्मा C को आयतन V के फलन के रूप में ज्ञात करें।'; l5sEn = 'From PV = RT: dT/dV = (1/R)(P + V dP/dV) = (P/R)(1 − αV). C = C_v + P(dV/dT) = R/(γ − 1) + R / (1 − αV)!'; l5sHi = 'From PV = RT: dT/dV = (1/R)(P + V dP/dV) = (P/R)(1 − αV). C = C_v + P(dV/dT) = R/(γ − 1) + R / (1 − αV)!';
+    }
+    return [
+      ['Level 1 · Basic', L(l1En, l1Hi), L('Apply: ' + fx0, 'सूत्र लगाएँ: ' + fx0), L(l1sEn, l1sHi)],
+      ['Level 2 · Intermediate', L(l2En, l2Hi), L(trEn, trHi), L(l2sEn, l2sHi)],
+      ['Level 3 · JEE Main', L(l3En, l3Hi), L(info.rulesEn || trEn, info.rulesHi || trHi), L(l3sEn, l3sHi)],
+      ['Level 4 · JEE Advanced', L(q4En, q4Hi), L(trEn, trHi), L(s4En, s4Hi)],
+      ['Level 5 · Mastery', L(l5En, l5Hi), L(drEn, drHi), L(l5sEn, l5sHi)],
+      ['Board Level', L('State and derive the core relation of ' + enTitle + ': ' + fx0, hiTitle + ' की परिभाषा, भौतिक अर्थ और मुख्य सूत्र (' + fx0 + ') की व्युत्पत्ति लिखें।'), L(dEn, dHi), L(drEn, drHi)]
+    ];
+  }
+
+      getHardLevels(tEn, tHi, info, isHi).forEach(function (lv, qi) {
+        out += '<article class="practice-question" data-level="' + lv[0] + '"><h4>' + L('Question ', 'प्रश्न ') + (qi + 1) + ' · ' + lv[0] + '</h4><p>' + lv[1] + '</p>' +
+          '<details><summary>' + L('Reveal hint', 'संकेत देखें') + '</summary><p>' + lv[2] + '</p></details>' +
+          '<details><summary>' + L('Reveal step-by-step solution', 'उत्तर व विधि देखें') + '</summary><p>' + lv[3] + '</p></details></article>';
       });
       out += '<h3>18. ' + L('Topic Summary & Revision Notes', 'Topic का Summary और Revision Notes') + '</h3><div class="good notes-only"><ul><li>' + L(info.defEn, info.defHi) + '</li><li><b>' + L('Key Formula:', 'मुख्य सूत्र:') + '</b> ' + info.fx[0][2] + '</li></ul></div></div>';
       return out;
     }
 
-    return { h: sec.h, dg: info.dgOverride || sec.dg || null, d3: sec.d3 || null, cap: sec.cap || { en: tEn, hi: tHi }, cap3: sec.cap3 || null, visualPlan: sec.visualPlan || null, photo: sec.photo || null, body: { en: buildBody(false), hi: buildBody(true) } };
+    return { h: sec.h, dg: info.dgOverride || sec.dg || null, d3: null, cap: sec.cap || { en: tEn, hi: tHi }, cap3: null, body: { en: buildBody(false), hi: buildBody(true) } };
   }
 
   var ch11 = CH.filter(function (c) { return c.id === 'physics-thermodynamics'; })[0];

@@ -1,0 +1,24 @@
+(function(){
+'use strict';
+  if(window.VENU_TOPIC_3D)window.VENU_TOPIC_3D.register("d3_physics-system-particles-rotation_s10",{"en":"3D · Torque: turning effect of force","hi":"3D · बल आघूर्ण: घुमाने का प्रभाव","baseKind":"torque3d","variant":"default"});
+  if(window.VENU_TOPIC_3D)window.VENU_TOPIC_3D.register("d3_physics-system-particles-rotation_s13",{"en":"3D · Torque and rate of change of angular momentum","hi":"3D · बल आघूर्ण और कोणीय संवेग परिवर्तन की दर","baseKind":"torque3d","variant":"default"});
+  if(window.VENU_TOPIC_3D)window.VENU_TOPIC_3D.register("d3_physics-system-particles-rotation_s20",{"en":"3D · Moment of inertia","hi":"3D · जड़त्व आघूर्ण","baseKind":"moi3d","variant":"default"});
+  if(window.VENU_TOPIC_3D)window.VENU_TOPIC_3D.register("d3_physics-system-particles-rotation_s26",{"en":"3D · Rolling motion and energy","hi":"3D · लुढ़कन गति और ऊर्जा","baseKind":"rolling3d","variant":"default"});
+  if(window.VENU_TOPIC_3D)window.VENU_TOPIC_3D.register("d3_physics-system-particles-rotation_s28",{"en":"3D · Comparing rolling bodies on an incline","hi":"3D · झुके तल पर लुढ़कते पिंडों की तुलना","baseKind":"rolling3d","variant":"default"});
+  if(window.VENU_TOPIC_3D)window.VENU_TOPIC_3D.register("d3_physics-system-particles-rotation_s29",{"en":"3D · Impulsive collision of a particle with a pivoted rigid body","hi":"3D · कब्जित दृढ़ पिंड से कण की आवेगी टक्कर","baseKind":"torque3d","variant":"default"});
+  if(window.VENU_TOPIC_3D)window.VENU_TOPIC_3D.register("d3_physics-system-particles-rotation_s30",{"en":"3D · Moment of inertia of composite bodies","hi":"3D · संयुक्त पिंडों का जड़त्व आघूर्ण","baseKind":"moi3d","variant":"default"});
+  if(window.VENU_TOPIC_3D)window.VENU_TOPIC_3D.register("d3_physics-system-particles-rotation_s31",{"en":"3D · Moment of inertia by integration","hi":"3D · समाकलन द्वारा जड़त्व आघूर्ण","baseKind":"moi3d","variant":"default"});
+  if(window.VENU_TOPIC_3D)window.VENU_TOPIC_3D.register("d3_physics-system-particles-rotation_s33",{"en":"3D · Rolling down an inclined plane","hi":"3D · झुके तल पर लुढ़कना","baseKind":"rolling3d","variant":"default"});
+  if(window.VENU_TOPIC_3D)window.VENU_TOPIC_3D.register("d3_physics-system-particles-rotation_s34",{"en":"3D · Gyroscope and precession: introduction","hi":"3D · जाइरोस्कोप एवं अग्रगमन: परिचय","baseKind":"gyro3d","variant":"default"});
+  var ch=(window.VENU_CHAPTERS_DATA||[]).find(function(c){return c.id==="physics-system-particles-rotation";});
+  if(ch&&ch.sections&&ch.sections[10])ch.sections[10].d3="d3_physics-system-particles-rotation_s10";
+  if(ch&&ch.sections&&ch.sections[13])ch.sections[13].d3="d3_physics-system-particles-rotation_s13";
+  if(ch&&ch.sections&&ch.sections[20])ch.sections[20].d3="d3_physics-system-particles-rotation_s20";
+  if(ch&&ch.sections&&ch.sections[26])ch.sections[26].d3="d3_physics-system-particles-rotation_s26";
+  if(ch&&ch.sections&&ch.sections[28])ch.sections[28].d3="d3_physics-system-particles-rotation_s28";
+  if(ch&&ch.sections&&ch.sections[29])ch.sections[29].d3="d3_physics-system-particles-rotation_s29";
+  if(ch&&ch.sections&&ch.sections[30])ch.sections[30].d3="d3_physics-system-particles-rotation_s30";
+  if(ch&&ch.sections&&ch.sections[31])ch.sections[31].d3="d3_physics-system-particles-rotation_s31";
+  if(ch&&ch.sections&&ch.sections[33])ch.sections[33].d3="d3_physics-system-particles-rotation_s33";
+  if(ch&&ch.sections&&ch.sections[34])ch.sections[34].d3="d3_physics-system-particles-rotation_s34";
+})();

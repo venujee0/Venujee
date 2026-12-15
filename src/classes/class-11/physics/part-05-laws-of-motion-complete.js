@@ -5,16 +5,12 @@
 (function () {
   'use strict';
   var CH = window.VENU_CHAPTERS_DATA || [];
-  var DG = window.VENU_DG || (window.VENU_DG = {});
-  DG['oly_variable_mass'] = function(lang) {
-    var hi = lang === 'hi';
-    return '<svg viewBox="0 0 360 190" role="img" aria-label="'+(hi?'परिवर्ती द्रव्यमान प्रणाली और रॉकेट गति':'Variable-mass system and rocket motion')+'"><path d="M55 95H300" stroke="currentColor" stroke-width="1.5" stroke-dasharray="5 4"/><path d="M190 70L245 95L190 120Z" fill="var(--phys-soft)" stroke="var(--phys)" stroke-width="2"/><rect x="135" y="78" width="55" height="34" rx="8" fill="var(--phys-soft)" stroke="var(--phys)" stroke-width="2"/><path d="M135 86L82 65M135 95L72 95M135 104L82 125" stroke="var(--hi)" stroke-width="2.2"/><path d="M245 95H320l-10 -7m10 7l-10 7" fill="none" stroke="var(--good)" stroke-width="2.4"/><text x="175" y="58" font-size="11" text-anchor="middle" fill="currentColor">m(t)</text><text x="82" y="48" font-size="11" fill="var(--hi)">ṁ relative to rocket</text><text x="320" y="82" font-size="11" text-anchor="end" fill="var(--good)">v</text><text x="180" y="165" font-size="11" text-anchor="middle" fill="currentColor">'+(hi?'रॉकेट समीकरण: m dv/dt = Fₑₓₜ − u dm/dt':'Rocket equation: m dv/dt = Fₑₓₜ − u dm/dt')+'</text></svg>';
-  };
+  var DG = window.VENU_DG || {};
 
-  DG['phys4_atwood_i2d'] = window.VENU_I2D_SVG('atwood_2d');
-  DG['phys4_friction_i2d'] = window.VENU_I2D_SVG('friction_2d');
-  DG['phys4_incline_i2d'] = window.VENU_I2D_SVG('incline_2d');
-  DG['phys4_banked_i2d'] = window.VENU_I2D_SVG('banked_2d');
+  DG['phys4_atwood_i2d'] = '<div class="i2d" data-i2d="atwood_2d"></div>';
+  DG['phys4_friction_i2d'] = '<div class="i2d" data-i2d="friction_2d"></div>';
+  DG['phys4_incline_i2d'] = '<div class="i2d" data-i2d="incline_2d"></div>';
+  DG['phys4_banked_i2d'] = '<div class="i2d" data-i2d="banked_2d"></div>';
 
   function cleanTitle(str) {
     return String(str || '').replace(/^\d+(?:\.\d+)*\.?\s*/, '').replace(/\s*—\s*अवधारणा$/, '').trim();
@@ -207,8 +203,8 @@
     {
       re: /Static friction|Limiting friction|Kinetic friction|Coulomb's laws|Coefficient of friction|Friction versus applied force/i,
       dgOverride: 'phys4_friction_i2d',
-      defEn: '<b>Static Friction (f_s):</b> Self-adjusting force opposing impending relative slip: 0 ≤ f_s ≤ μ_s N. <b>Limiting Friction:</b> Maximum static friction f_max = μ_s N. <b>Kinetic Friction:</b> Opposes actual relative slip: f_k = μ_k N (μ_k < μ_s).',
-      defHi: '<b>स्थैतिक घर्षण (f_s):</b> स्वतः समायोजित होने वाला बल: 0 ≤ f_s ≤ μ_s N। <b>सीमांत घर्षण:</b> f_max = μ_s N। <b>गतिज घर्षण:</b> वास्तविक फिसलन पर f_k = μ_k N (μ_k < μ_s)।',
+      defEn: '<b>Static Friction (f_s):</b> Self-adjusting force opposing impending relative slip: 0 ≤ f_s ≤ μ_s N. <b>Limiting Friction:</b> Maximum static friction f_max = μ_s N. <b>Kinetic Friction:</b> Opposes actual relative slip: f_k = μ_k N (μ_k &lt; μ_s).',
+      defHi: '<b>स्थैतिक घर्षण (f_s):</b> स्वतः समायोजित होने वाला बल: 0 ≤ f_s ≤ μ_s N। <b>सीमांत घर्षण:</b> f_max = μ_s N। <b>गतिज घर्षण:</b> वास्तविक फिसलन पर f_k = μ_k N (μ_k &lt; μ_s)।',
       physEn: 'Friction does NOT oppose motion—it opposes RELATIVE SLIPPING between surfaces in contact! Friction on driving car wheels pushes the car FORWARD!',
       physHi: 'घर्षण गति का नहीं, बल्कि संपर्क सतहों के बीच सापेक्ष फिसलन का विरोध करता है—चलने में यही घर्षण हमें आगे धकेलता है!',
       fx: [['Friction Laws', 'घर्षण के नियम', '0 ≤ f_s ≤ μ_s N ; f_max = μ_s N ; f_k = μ_k N ; Independent of apparent contact area']],
@@ -218,8 +214,8 @@
       rulesHi: 'स्थैतिक प्रश्नों में पहले आवश्यक घर्षण f_req निकालें; यदि f_req ≤ μ_s N हो तो वास्तविक घर्षण f_req ही होगा, μ_s N नहीं!',
       trickEn: 'In Two-Block problems (upper m₁, lower m₂ on smooth floor, friction μ between them): max acceleration of the block NOT pulled directly is a_max = μg (if pulled on lower block), so F_max = (m₁ + m₂)μg!',
       trickHi: 'दो-गुटका प्रश्नों में यदि निचले गुटके को खींचें और ऊपरी (m₁) पर घर्षण μ हो, तो बिना फिसले अधिकतम त्वरण a_max = μg ⇒ F_max = (m₁ + m₂)μg!',
-      trapEn: 'Blindly putting f = μ_s N when the block is actually at rest under a small applied force F < μ_s N!',
-      trapHi: 'कम बल F < μ_s N लगने पर भी घर्षण को सीधे μ_s N रख देना—जबकि तब f_s = F होता है!',
+      trapEn: 'Blindly putting f = μ_s N when the block is actually at rest under a small applied force F &lt; μ_s N!',
+      trapHi: 'कम बल F &lt; μ_s N लगने पर भी घर्षण को सीधे μ_s N रख देना—जबकि तब f_s = F होता है!',
       qEn: '[JEE Adv] Block A (2 kg) rests on block B (4 kg) on a smooth horizontal floor. Coefficient of friction between A and B is μ = 0.3. Find the acceleration of each block when a horizontal force F = 24 N pulls block B. (g = 10 m/s²)',
       qHi: '[JEE Adv] चिकने फर्श पर रखे B (4 kg) के ऊपर A (2 kg) रखा है; A व B के बीच μ = 0.3 है। B पर क्षैतिज बल F = 24 N लगाने पर दोनों के त्वरण ज्ञात करें। (g = 10 m/s²)',
       sEn: 'Max friction on A is f_max = μ m_A g = 0.3×2×10 = 6 N ⇒ a_A,max = 6/2 = 3 m/s². Combined acceleration if no slip = 24/(2+4) = 4 m/s² > 3 m/s², so they SLIP! Therefore a_A = 3 m/s², and for B: a_B = (24 − 6)/4 = 4.5 m/s².',
@@ -267,7 +263,7 @@
       trapHi: 'एक ही समीकरण में T sin θ के साथ अलग से mv²/r जोड़ देना (अभिकेंद्रीय बल दो बार गिन लेना)।',
       qEn: '[JEE Adv] A bead of mass m slides without friction on a vertical circular hoop of radius R rotating about its vertical diameter at constant angular speed ω. Find the equilibrium angle θ (from bottom) and the minimum ω for θ > 0.',
       qHi: '[JEE Adv] R त्रिज्या का चिकना ऊर्ध्वाधर वृत्ताकार छल्ला अपने ऊर्ध्वाधर व्यास के परितः नियत कोणीय चाल ω से घूम रहा है। उस पर फिसलते मनके का संतुलन कोण θ व न्यूनतम ω ज्ञात करें।',
-      sEn: 'In rotating frame: N cos θ = mg and N sin θ = mω²(R sin θ) ⇒ N = mω²R (for θ > 0) ⇒ cos θ = g/(ω²R). For θ > 0, cos θ < 1 ⇒ ω_min = √(g/R).',
+      sEn: 'In rotating frame: N cos θ = mg and N sin θ = mω²(R sin θ) ⇒ N = mω²R (for θ > 0) ⇒ cos θ = g/(ω²R). For θ > 0, cos θ &lt; 1 ⇒ ω_min = √(g/R).',
       sHi: 'घूर्णन तंत्र में N sin θ = mω²R sin θ से N = mω²R व N cos θ = mg ⇒ cos θ = g/(ω²R)। अतः θ > 0 के लिए ω_min = √(g/R)।'
     },
     {
@@ -277,17 +273,17 @@
       dgOverride: 'phys4_banked_i2d',
       defEn: '<b>Level Circular Road:</b> Static friction provides F_c ⇒ v_max = √(μ_s R g). <b>Banked Road (angle θ):</b> Ideal speed (zero friction) v₀ = √(R g tan θ); Maximum safe speed v_max = √[R g (μ_s + tan θ)/(1 − μ_s tan θ)].',
       defHi: '<b>समतल वृत्तीय सड़क:</b> v_max = √(μ_s R g)। <b>बैंक की गई सड़क (कोण θ):</b> आदर्श चाल (बिना घर्षण) v₀ = √(R g tan θ); अधिकतम सुरक्षित चाल v_max = √[R g (μ_s + tan θ)/(1 − μ_s tan θ)]।',
-      physEn: 'Banking tilts the Normal reaction N inward so N sin θ supplies centripetal force without wearing out tires! Friction reverses direction depending on whether v > v₀ (inward) or v < v₀ (outward).',
+      physEn: 'Banking tilts the Normal reaction N inward so N sin θ supplies centripetal force without wearing out tires! Friction reverses direction depending on whether v > v₀ (inward) or v &lt; v₀ (outward).',
       physHi: 'सड़क को θ कोण झुकाने से अभिलंब N का क्षैतिज घटक N sin θ बिना घर्षण के ही आवश्यक अभिकेंद्रीय बल दे देता है!',
       fx: [['Level & Banked Curves', 'मोड़ पर सुरक्षित चाल', 'v_level = √(μ_s Rg) ; v_ideal = √(Rg tan θ) ; v_max = √[Rg(μ_s+tanθ)/(1−μ_s tanθ)]']],
       derivEn: 'At v_max (car tends to skid UP the bank, friction f = μ_s N acts DOWN the bank): N cos θ − μ_s N sin θ = mg and N sin θ + μ_s N cos θ = mv²/R. Dividing yields v_max.',
       derivHi: 'v_max पर कार ऊपर फिसलना चाहती है अतः घर्षण नीचे की ओर लगता है: (N sin θ + μ_s N cos θ)/(N cos θ − μ_s N sin θ) = v²/(Rg) से v_max मिलता है।',
-      rulesEn: 'For v < v₀ on a banked road (when tan θ > μ_s), minimum speed before sliding inward is v_min = √[R g (tan θ − μ_s)/(1 + μ_s tan θ)].',
-      rulesHi: 'यदि v < v₀ व tan θ > μ_s हो, तो नीचे फिसलने से बचने की न्यूनतम चाल v_min = √[Rg(tan θ − μ_s)/(1 + μ_s tan θ)]।',
+      rulesEn: 'For v &lt; v₀ on a banked road (when tan θ > μ_s), minimum speed before sliding inward is v_min = √[R g (tan θ − μ_s)/(1 + μ_s tan θ)].',
+      rulesHi: 'यदि v &lt; v₀ व tan θ > μ_s हो, तो नीचे फिसलने से बचने की न्यूनतम चाल v_min = √[Rg(tan θ − μ_s)/(1 + μ_s tan θ)]।',
       trickEn: 'In a "Death Well" (vertical cylindrical wall, θ = 90°): N = mv²/R and f_s = mg ≤ μ_s N ⇒ v_min = √(R g / μ_s)!',
       trickHi: 'मौत के कुएँ (ऊर्ध्वाधर दीवार) में N = mv²/R व μ_s N ≥ mg से न्यूनतम चाल v_min = √(Rg / μ_s)!',
-      trapEn: 'Thinking friction ALWAYS acts down the banked road—when v < √(Rg tan θ), car tends to slip inward so friction acts UP the bank!',
-      trapHi: 'हर चाल पर घर्षण को नीचे की ओर मान लेना—यदि v < √(Rg tan θ) हो तो घर्षण ऊपर की ओर लगता है!',
+      trapEn: 'Thinking friction ALWAYS acts down the banked road—when v &lt; √(Rg tan θ), car tends to slip inward so friction acts UP the bank!',
+      trapHi: 'हर चाल पर घर्षण को नीचे की ओर मान लेना—यदि v &lt; √(Rg tan θ) हो तो घर्षण ऊपर की ओर लगता है!',
       qEn: '[JEE Adv] A car travels on a circular track of radius R = 100 m banked at θ = 45° with μ_s = 0.5. Find the range of safe speeds [v_min, v_max] without skidding. (g = 10 m/s²)',
       qHi: '[JEE Adv] R = 100 m त्रिज्या और θ = 45° झुकाव वाले वृत्तीय पथ पर μ_s = 0.5 है। बिना फिसले सुरक्षित चाल की सीमा [v_min, v_max] ज्ञात करें। (g = 10 m/s²)',
       sEn: 'tan 45° = 1. v_max = √[100×10×(0.5+1)/(1−0.5)] = √3000 ≈ 54.77 m/s. v_min = √[100×10×(1−0.5)/(1+0.5)] = √(1000/3) ≈ 18.26 m/s.',
@@ -304,8 +300,8 @@
       fx: [['Vertical Circle Metrics', 'ऊर्ध्वाधर वृत्त सूत्र', 'u_min(string) = √(5gL) ; u_min(rod) = √(4gL) ; v_top,min = √(gL) ; T_bottom − T_top = 6 mg']],
       derivEn: 'At top (θ = 180°): T_top + mg = mv_top²/L ≥ mg ⇒ v_top² ≥ gL. By energy conservation: ½mu² = ½mv_top² + mg(2L) ⇒ u² = gL + 4gL = 5gL ⇒ u_min = √(5gL).',
       derivHi: 'शीर्ष पर T_top = mv_top²/L − mg ≥ 0 ⇒ v_top² ≥ gL। ऊर्जा संरक्षण से ½mu² = ½m(gL) + 2mgL ⇒ u_min = √(5gL)।',
-      rulesEn: 'If √(2gL) < u < √(5gL), the ball crosses horizontal (θ = 90°) and leaves the circular path (T = 0) in the upper half before θ = 180°, becoming a projectile!',
-      rulesHi: 'यदि √(2gL) < u < √(5gL) हो, तो ऊपरी अर्धवृत्त में T = 0 होकर कण वृत्त छोड़कर प्रक्षेप्य बन जाता है!',
+      rulesEn: 'If √(2gL) &lt; u &lt; √(5gL), the ball crosses horizontal (θ = 90°) and leaves the circular path (T = 0) in the upper half before θ = 180°, becoming a projectile!',
+      rulesHi: 'यदि √(2gL) &lt; u &lt; √(5gL) हो, तो ऊपरी अर्धवृत्त में T = 0 होकर कण वृत्त छोड़कर प्रक्षेप्य बन जाता है!',
       trickEn: 'For ANY speed u ≥ √(5gL), the difference in tension between bottom and top is ALWAYS T_bottom − T_top = 6mg (independent of u)!',
       trickHi: 'पूरा चक्कर लगने पर निम्नतम व उच्चतम बिंदु के तनाव का अंतर हमेशा T_bottom − T_top = 6mg रहता है!',
       trapEn: 'Using u_min = √(5gL) for a bead on a wire or rod—beads and rods cannot go slack, so u_min = √(4gL)!',
@@ -346,8 +342,8 @@
       derivHi: 'dt समय में dm गैस v − v_ex से निकलती है: m dv = −v_ex dm का समाकलन करने पर v = v₀ + v_ex ln(m₀/m) प्राप्त होता है।',
       rulesEn: 'For lift-off from Earth’s surface, thrust MUST exceed initial weight: v_ex |dm/dt| ≥ m₀ g.',
       rulesHi: 'पृथ्वी से ऊपर उठने के लिए प्रणोद बल प्रारंभिक भार से अधिक होना चाहिए: v_ex |dm/dt| ≥ m₀ g।',
-      trickEn: 'Always check the sign of dm/dt: mass leaving ⇒ dm/dt < 0, exhaust backward ⇒ v_rel < 0, so v_rel(dm/dt) > 0 (forward thrust)!',
-      trickHi: 'रॉकेट में द्रव्यमान घटता है (dm/dt < 0) और गैस पीछे जाती है (v_rel < 0), अतः दोनों का गुणनफल धनात्मक आगे का प्रणोद देता है!',
+      trickEn: 'Always check the sign of dm/dt: mass leaving ⇒ dm/dt &lt; 0, exhaust backward ⇒ v_rel &lt; 0, so v_rel(dm/dt) > 0 (forward thrust)!',
+      trickHi: 'रॉकेट में द्रव्यमान घटता है (dm/dt &lt; 0) और गैस पीछे जाती है (v_rel &lt; 0), अतः दोनों का गुणनफल धनात्मक आगे का प्रणोद देता है!',
       trapEn: 'Forgetting to subtract gt when a rocket rises vertically under gravity!',
       trapHi: 'गुरुत्व के अधीन ऊपर जाते रॉकेट के वेग सूत्र में −gt घटाना भूल जाना।',
       qEn: '[JEE Adv] A rocket of initial mass 6000 kg ejects gas at constant relative speed v_ex = 1000 m/s. Find the minimum rate of fuel consumption |dm/dt| needed just to lift off vertically, and the acceleration when |dm/dt| = 80 kg/s. (g = 10 m/s²)',
@@ -418,15 +414,39 @@
       out += '<h3>13. ' + L('Special Cases & Short Tricks', 'Special Cases और Short Tricks') + '</h3><ul><li>' + L(info.trickEn, info.trickHi) + '</li></ul>';
       out += '<h3>14. ' + L('Common Mistakes & Conceptual Traps', 'Common Mistakes और Conceptual Traps') + '</h3><ul><li>' + L(info.trapEn, info.trapHi) + '</li></ul>';
       out += '<h3>15–17. ' + L('Practice Questions (Board + Level 1 Basic to Level 5 Mastery)', 'अभ्यास प्रश्न (Board + Level 1 से Level 5 Mastery तक)') + '</h3>';
-      var lvls = [
-        ['Level 1 · Basic', L('Apply the core law of ' + tEn + ' to compute acceleration and contact/tension force.', tHi + ' के मुख्य सूत्र से त्वरण तथा संपर्क/तनाव बल ज्ञात करें।'), L('Draw the FBD first and plug values into: ' + info.fx[0][2], 'पहले FBD बनाएँ और मुख्य सूत्र में मान रखें: ' + info.fx[0][2]), L(info.sEn, info.sHi)],
-        ['Level 2 · Intermediate', L('Solve a two-body / angled-force problem on ' + tEn + ' with normal reaction variation.', tHi + ' में दो पिंडों या झुके बल वाला प्रश्न अभिलंब प्रतिक्रिया सहित हल करें।'), L('Resolve forces perpendicular to the surface first to find N.', 'पहले सतह के लंबवत घटक संतुलित कर N निकालें।'), L(info.sEn, info.sHi)],
-        ['Level 3 · JEE Main', L('PYQ-style numerical on ' + tEn + ': ' + info.qEn.replace(/^\[[^\]]+\]\s*/, ''), tHi + ' पर JEE Main पैटर्न प्रश्न: ' + info.qHi.replace(/^\[[^\]]+\]\s*/, '')), L('Check direction of motion / impending slip before fixing signs.', 'चिह्न तय करने से पहले गति या फिसलन की दिशा जाँचें।'), L(info.sEn, info.sHi)],
-        ['Level 4 · JEE Advanced', L(info.qEn, info.qHi), L('Combine FBD with constraint relations or non-inertial pseudo force.', 'FBD के साथ डोरी/कील बाधा या छद्म बल का उपयोग करें।'), L(info.sEn, info.sHi)],
-        ['Level 5 · Mastery', L('[Olympiad] Analyze the limiting / critical condition in ' + tEn + ' and derive the threshold parameter.', '[Olympiad] ' + tHi + ' में सीमांत / क्रांतिक स्थिति का विश्लेषण कर क्रांतिक मान सिद्ध करें।'), L('Set Normal N = 0, Tension T = 0, or f = μ_s N at the threshold.', 'क्रांतिक बिंदु पर N = 0, T = 0 या f = μ_s N रखें।'), L(info.sEn, info.sHi)],
-        ['Board Level', L('State the law/principle, draw a neat FBD, and derive the key equation of ' + tEn + '.', tHi + ' का नियम, स्वच्छ FBD और मुख्य समीकरण की व्युत्पत्ति लिखें।'), L(info.defEn, info.defHi), L(info.derivEn, info.derivHi)]
-      ];
-      lvls.forEach(function (lv, qi) {
+      
+  function getHardLevels(enTitle, hiTitle, info, isHi) {
+    var L = function (e, h) { return isHi ? h : e; };
+    var t = enTitle || '';
+    var q4En = info.qEn, q4Hi = info.qHi, s4En = info.sEn, s4Hi = info.sHi;
+    var fx0 = (info.fx && info.fx[0] && info.fx[0][2]) || '';
+    var dEn = info.defEn || '', dHi = info.defHi || '';
+    var drEn = info.derivEn || info.physEn || '', drHi = info.derivHi || info.physHi || '';
+    var trEn = info.trickEn || info.physEn || '', trHi = info.trickHi || info.physHi || '';
+    var l1En, l1Hi, l1sEn, l1sHi, l2En, l2Hi, l2sEn, l2sHi, l3En, l3Hi, l3sEn, l3sHi, l5En, l5Hi, l5sEn, l5sHi;
+    if (/friction|repose|rough|rolling|lubrication/i.test(t)) {
+      l1En = 'A 5 kg block rests on a horizontal floor with μ_s = 0.4. Find the friction force if horizontal force F = 12 N is applied. (g = 10 m/s²)'; l1Hi = 'μ_s = 0.4 वाले फर्श पर रखे 5 kg गुटके पर F = 12 N लगाने पर घर्षण बल ज्ञात करें।'; l1sEn = 'f_max = 0.4 × 50 = 20 N. Since F = 12 N &lt; 20 N, block stays at rest and f_s = 12 N.'; l1sHi = 'f_max = 0.4 × 50 = 20 N. Since F = 12 N &lt; 20 N, block stays at rest and f_s = 12 N.';
+      l2En = 'A block slides down a rough 37° incline (μ_k = 0.25). Find its acceleration. (g = 10 m/s²)'; l2Hi = '37° खुरदरे आनत तल (μ_k = 0.25) पर फिसलते गुटके का त्वरण ज्ञात करें।'; l2sEn = 'a = 10(sin 37° − 0.25 cos 37°) = 10(0.6 − 0.2) = 4 m/s².'; l2sHi = 'a = 10(sin 37° − 0.25 cos 37°) = 10(0.6 − 0.2) = 4 m/s².';
+      l3En = '[JEE Main] A block of mass 4 kg rests on a rough inclined plane of angle 30° (μ_s = 0.6, μ_k = 0.5). Find the minimum horizontal force required to just start pushing the block UP the plane. (g = 10 m/s²)'; l3Hi = '[JEE Main] 30° खुरदरे आनत तल (μ_s = 0.6) पर 4 kg का गुटका रखा है। इसे ठीक ऊपर धकेलने के लिए आवश्यक न्यूनतम क्षैतिज बल ज्ञात करें। (g = 10 m/s²)'; l3sEn = 'Normal N = mg cos 30° + F sin 30°. Verge of upward motion: F cos 30° = mg sin 30° + μ_s N ⇒ F(cos 30° − μ_s sin 30°) = mg(sin 30° + μ_s cos 30°) ⇒ F = 40(0.5 + 0.52)/(0.866 − 0.3) ≈ 72.1 N.'; l3sHi = 'Normal N = mg cos 30° + F sin 30°. Verge of upward motion: F cos 30° = mg sin 30° + μ_s N ⇒ F(cos 30° − μ_s sin 30°) = mg(sin 30° + μ_s cos 30°) ⇒ F = 40(0.5 + 0.52)/(0.866 − 0.3) ≈ 72.1 N.';
+      l5En = '[Olympiad / Irodov] A small bar of mass m rests on a horizontal board of mass M resting on a smooth horizontal floor. Coefficient of friction between bar and board is μ. A horizontal force F(t) = α t (increasing linearly with time) is applied to the board. Find the time t₀ when slipping starts between m and M, and plot/derive acceleration of both for t > t₀.'; l5Hi = '[Olympiad / Irodov] चिकने फर्श पर रखे M द्रव्यमान के तख्ते पर m द्रव्यमान का गुटका (घर्षण μ) रखा है। तख्ते पर बल F(t) = αt लगता है। फिसलन शुरू होने का समय t₀ और t > t₀ पर दोनों के त्वरण ज्ञात करें।'; l5sEn = 'No slip while a = αt/(M+m) ≤ μg ⇒ slipping starts at t₀ = μg(M + m)/α. For t > t₀: bar has constant a_m = μg, and board has a_M = (αt − μmg)/M.'; l5sHi = 'No slip while a = αt/(M+m) ≤ μg ⇒ slipping starts at t₀ = μg(M + m)/α. For t > t₀: bar has constant a_m = μg, and board has a_M = (αt − μmg)/M.';
+    }
+    else {
+      l1En = 'Two masses 4 kg and 6 kg hang from a smooth light pulley. Find acceleration and string tension. (g = 10 m/s²)'; l1Hi = 'हल्की चिकनी चरखी से लटके 4 kg व 6 kg द्रव्यमानों का त्वरण व डोरी तनाव ज्ञात करें।'; l1sEn = 'a = (6−4)10/10 = 2 m/s²; T = 2(4)(6)(10)/10 = 48 N.'; l1sHi = 'a = (6−4)10/10 = 2 m/s²; T = 2(4)(6)(10)/10 = 48 N.';
+      l2En = 'A 60 kg person stands on a weighing scale in a lift accelerating downward at 2 m/s². Find the scale reading.'; l2Hi = '2 m/s² से नीचे त्वरित लिफ्ट में 60 kg व्यक्ति का तुला पाठ्यांक ज्ञात करें।'; l2sEn = 'N = m(g − a) = 60(10 − 2) = 480 N (48 kgf).'; l2sHi = 'N = m(g − a) = 60(10 − 2) = 480 N (48 kgf).';
+      l3En = '[JEE Main] A block of mass m = 2 kg is placed on a smooth wedge of angle 37°. What horizontal acceleration must be given to the wedge so that the block remains stationary relative to the wedge? Also find the normal reaction. (g = 10 m/s²)'; l3Hi = '[JEE Main] 37° चिकनी कील पर 2 kg गुटका रखा है। कील को कितना क्षैतिज त्वरण दिया जाए कि गुटका कील के सापेक्ष स्थिर रहे? अभिलंब प्रतिक्रिया भी ज्ञात करें।'; l3sEn = 'Pseudo force ma cos 37° = mg sin 37° ⇒ a = g tan 37° = 10 × (3/4) = 7.5 m/s². N = mg / cos 37° = 20 / 0.8 = 25 N.'; l3sHi = 'Pseudo force ma cos 37° = mg sin 37° ⇒ a = g tan 37° = 10 × (3/4) = 7.5 m/s². N = mg / cos 37° = 20 / 0.8 = 25 N.';
+      l5En = '[Olympiad / Irodov] A uniform flexible chain of mass m and length l hangs over a small smooth peg with unequal lengths on the two sides. Initially held with length x₀ (> l/2) on one side and released from rest, find the speed of the chain when it just leaves the peg.'; l5Hi = '[Olympiad / Irodov] m द्रव्यमान व l लंबाई की जंजीर छोटी चिकनी खूँटी पर लटकी है (एक ओर x₀ > l/2 लंबाई)। विराम से छोड़ने पर खूँटी छोड़ते समय जंजीर की चाल ज्ञात करें।'; l5sEn = 'Equation of motion: (m/l)(2x − l)g = m(d²x/dt²) ⇒ v(dv/dx) = (g/l)(2x − l). Integrating from x₀ to l: ½v² = (g/l)[x² − lx]_{x₀}^l = (g/l)(l x₀ − x₀²) ⇒ At x = l, x² − lx = 0, so ½v² = −(g/l)(x₀² − lx₀) = (g/l)x₀(l − x₀) ⇒ v = √[2g(l − x₀)x₀ / l].'; l5sHi = 'Equation of motion: (m/l)(2x − l)g = m(d²x/dt²) ⇒ v(dv/dx) = (g/l)(2x − l). Integrating from x₀ to l: ½v² = (g/l)[x² − lx]_{x₀}^l = (g/l)(l x₀ − x₀²) ⇒ At x = l, x² − lx = 0, so ½v² = −(g/l)(x₀² − lx₀) = (g/l)x₀(l − x₀) ⇒ v = √[2g(l − x₀)x₀ / l].';
+    }
+    return [
+      ['Level 1 · Basic', L(l1En, l1Hi), L('Apply: ' + fx0, 'सूत्र लगाएँ: ' + fx0), L(l1sEn, l1sHi)],
+      ['Level 2 · Intermediate', L(l2En, l2Hi), L(trEn, trHi), L(l2sEn, l2sHi)],
+      ['Level 3 · JEE Main', L(l3En, l3Hi), L(info.rulesEn || trEn, info.rulesHi || trHi), L(l3sEn, l3sHi)],
+      ['Level 4 · JEE Advanced', L(q4En, q4Hi), L(trEn, trHi), L(s4En, s4Hi)],
+      ['Level 5 · Mastery', L(l5En, l5Hi), L(drEn, drHi), L(l5sEn, l5sHi)],
+      ['Board Level', L('State and derive the core relation of ' + enTitle + ': ' + fx0, hiTitle + ' की परिभाषा, भौतिक अर्थ और मुख्य सूत्र (' + fx0 + ') की व्युत्पत्ति लिखें।'), L(dEn, dHi), L(drEn, drHi)]
+    ];
+  }
+
+      getHardLevels(tEn, tHi, info, isHi).forEach(function (lv, qi) {
         out += '<article class="practice-question" data-level="' + lv[0] + '"><h4>' + L('Question ', 'प्रश्न ') + (qi + 1) + ' · ' + lv[0] + '</h4><p>' + lv[1] + '</p>' +
           '<details><summary>' + L('Reveal hint', 'संकेत देखें') + '</summary><p>' + lv[2] + '</p></details>' +
           '<details><summary>' + L('Reveal step-by-step solution', 'उत्तर व विधि देखें') + '</summary><p>' + lv[3] + '</p></details></article>';
@@ -439,10 +459,10 @@
     return {
       h: sec.h,
       dg: info.dgOverride || sec.dg || null,
-      d3: (use3D ? (info.d3Key || 'pulley') : null) || sec.d3 || null,
+      d3: use3D ? (info.d3Key || 'pulley') : null,
       cap: sec.cap || { en: tEn, hi: tHi },
-      cap3: (use3D ? (sec.cap3 || sec.cap || { en: tEn, hi: tHi }) : null) || sec.cap3 || null,
-      visualPlan: sec.visualPlan || null, photo: sec.photo || null, body: { en: buildBody(false), hi: buildBody(true) }
+      cap3: use3D ? (sec.cap3 || sec.cap || { en: tEn, hi: tHi }) : null,
+      body: { en: buildBody(false), hi: buildBody(true) }
     };
   }
 

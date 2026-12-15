@@ -1,1 +1,12907 @@
-(function(w){'use strict';w.VENU_CHAPTER_MOCK_BANKS=w.VENU_CHAPTER_MOCK_BANKS||{};w.VENU_CHAPTER_MOCK_BANKS["maths-continuity-and-differentiability"]={"questions": [{"id": "maths-continuity-and-differentiability_Q001", "difficulty": "medium", "question": {"en": "[JEE Adv] If |z − (11 + -3i)| ≤ 1, maximum value of |z − (11 + 9i)| is:", "hi": "[JEE Adv] यदि |z − (11 + -3i)| ≤ 1 हो, तो |z − (11 + 9i)| का अधिकतम मान है:"}, "options": [{"en": "12.0", "hi": "12.0"}, {"en": "13.0", "hi": "13.0"}, {"en": "16.0", "hi": "16.0"}, {"en": "11.0", "hi": "11.0"}]}, {"id": "maths-continuity-and-differentiability_Q002", "difficulty": "medium", "question": {"en": "[Olympiad] Find the remainder when 6^853 is divided by prime 13:", "hi": "[ओलंपियाड] 6^853 को अभाज्य 13 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "6", "hi": "6"}, {"en": "8", "hi": "8"}, {"en": "7", "hi": "7"}, {"en": "9", "hi": "9"}]}, {"id": "maths-continuity-and-differentiability_Q003", "difficulty": "medium", "question": {"en": "[JEE Adv] Evaluate lim(x→0) [tan(21x) − sin(21x)] / x³:", "hi": "[JEE Adv] lim(x→0) [tan(21x) − sin(21x)] / x³ का मान है:"}, "options": [{"en": "4630.5", "hi": "4630.5"}, {"en": "9261", "hi": "9261"}, {"en": "10.5", "hi": "10.5"}, {"en": "1543.5", "hi": "1543.5"}]}, {"id": "maths-continuity-and-differentiability_Q004", "difficulty": "medium", "question": {"en": "[JEE Main] For parabola y² = 44x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 44x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "11, (44, 0)", "hi": "11, (44, 0)"}, {"en": "44, (11, 0)", "hi": "44, (11, 0)"}, {"en": "44, (0, 11)", "hi": "44, (0, 11)"}, {"en": "22, (11, 0)", "hi": "22, (11, 0)"}]}, {"id": "maths-continuity-and-differentiability_Q005", "difficulty": "medium", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 7 dividing (22^7 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (22^7 − 1) को विभाजित करने वाली 7 की अधिकतम घात है:"}, "options": [{"en": "4", "hi": "4"}, {"en": "2", "hi": "2"}, {"en": "3", "hi": "3"}, {"en": "1", "hi": "1"}]}, {"id": "maths-continuity-and-differentiability_Q006", "difficulty": "medium", "question": {"en": "[JEE Main] Number of ways to choose 2 objects from 6 distinct items is:", "hi": "[JEE Main] 6 भिन्न वस्तुओं में से 2 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "21", "hi": "21"}, {"en": "15", "hi": "15"}, {"en": "13", "hi": "13"}, {"en": "30", "hi": "30"}]}, {"id": "maths-continuity-and-differentiability_Q007", "difficulty": "medium", "question": {"en": "[JEE Adv] If |z − (12 + 2i)| ≤ 2, maximum value of |z − (2 + -2i)| is:", "hi": "[JEE Adv] यदि |z − (12 + 2i)| ≤ 2 हो, तो |z − (2 + -2i)| का अधिकतम मान है:"}, "options": [{"en": "12.77", "hi": "12.77"}, {"en": "15.77", "hi": "15.77"}, {"en": "10.77", "hi": "10.77"}, {"en": "8.77", "hi": "8.77"}]}, {"id": "maths-continuity-and-differentiability_Q008", "difficulty": "medium", "question": {"en": "[Olympiad] Find the remainder when 6^109 is divided by prime 11:", "hi": "[ओलंपियाड] 6^109 को अभाज्य 11 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "5", "hi": "5"}, {"en": "3", "hi": "3"}, {"en": "2", "hi": "2"}, {"en": "4", "hi": "4"}]}, {"id": "maths-continuity-and-differentiability_Q009", "difficulty": "medium", "question": {"en": "[JEE Adv] Evaluate lim(x→0) [tan(19x) − sin(19x)] / x³:", "hi": "[JEE Adv] lim(x→0) [tan(19x) − sin(19x)] / x³ का मान है:"}, "options": [{"en": "3429.5", "hi": "3429.5"}, {"en": "6859", "hi": "6859"}, {"en": "1143.17", "hi": "1143.17"}, {"en": "9.5", "hi": "9.5"}]}, {"id": "maths-continuity-and-differentiability_Q010", "difficulty": "medium", "question": {"en": "[JEE Main] For parabola y² = 56x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 56x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "28, (14, 0)", "hi": "28, (14, 0)"}, {"en": "14, (56, 0)", "hi": "14, (56, 0)"}, {"en": "56, (0, 14)", "hi": "56, (0, 14)"}, {"en": "56, (14, 0)", "hi": "56, (14, 0)"}]}, {"id": "maths-continuity-and-differentiability_Q011", "difficulty": "medium", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 5 dividing (26^25 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (26^25 − 1) को विभाजित करने वाली 5 की अधिकतम घात है:"}, "options": [{"en": "6", "hi": "6"}, {"en": "4", "hi": "4"}, {"en": "5", "hi": "5"}, {"en": "3", "hi": "3"}]}, {"id": "maths-continuity-and-differentiability_Q012", "difficulty": "medium", "question": {"en": "[JEE Main] Number of ways to choose 3 objects from 17 distinct items is:", "hi": "[JEE Main] 17 भिन्न वस्तुओं में से 3 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "680", "hi": "680"}, {"en": "677", "hi": "677"}, {"en": "4080", "hi": "4080"}, {"en": "697", "hi": "697"}]}, {"id": "maths-continuity-and-differentiability_Q013", "difficulty": "medium", "question": {"en": "[JEE Adv] If |z − (-4 + 8i)| ≤ 5, maximum value of |z − (-7 + -1i)| is:", "hi": "[JEE Adv] यदि |z − (-4 + 8i)| ≤ 5 हो, तो |z − (-7 + -1i)| का अधिकतम मान है:"}, "options": [{"en": "14.49", "hi": "14.49"}, {"en": "4.49", "hi": "4.49"}, {"en": "17.49", "hi": "17.49"}, {"en": "9.49", "hi": "9.49"}]}, {"id": "maths-continuity-and-differentiability_Q014", "difficulty": "medium", "question": {"en": "[Olympiad] Find the remainder when 18^698 is divided by prime 19:", "hi": "[ओलंपियाड] 18^698 को अभाज्य 19 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "1", "hi": "1"}, {"en": "2", "hi": "2"}, {"en": "4", "hi": "4"}, {"en": "3", "hi": "3"}]}, {"id": "maths-continuity-and-differentiability_Q015", "difficulty": "medium", "question": {"en": "[JEE Adv] Evaluate lim(x→0) [tan(16x) − sin(16x)] / x³:", "hi": "[JEE Adv] lim(x→0) [tan(16x) − sin(16x)] / x³ का मान है:"}, "options": [{"en": "4096", "hi": "4096"}, {"en": "2048.0", "hi": "2048.0"}, {"en": "682.67", "hi": "682.67"}, {"en": "8.0", "hi": "8.0"}]}, {"id": "maths-continuity-and-differentiability_Q016", "difficulty": "medium", "question": {"en": "[JEE Main] For parabola y² = 120x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 120x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "120, (0, 30)", "hi": "120, (0, 30)"}, {"en": "120, (30, 0)", "hi": "120, (30, 0)"}, {"en": "60, (30, 0)", "hi": "60, (30, 0)"}, {"en": "30, (120, 0)", "hi": "30, (120, 0)"}]}, {"id": "maths-continuity-and-differentiability_Q017", "difficulty": "medium", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 11 dividing (45^11 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (45^11 − 1) को विभाजित करने वाली 11 की अधिकतम घात है:"}, "options": [{"en": "1", "hi": "1"}, {"en": "2", "hi": "2"}, {"en": "4", "hi": "4"}, {"en": "3", "hi": "3"}]}, {"id": "maths-continuity-and-differentiability_Q018", "difficulty": "medium", "question": {"en": "[JEE Main] Number of ways to choose 7 objects from 13 distinct items is:", "hi": "[JEE Main] 13 भिन्न वस्तुओं में से 7 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "1716", "hi": "1716"}, {"en": "1729", "hi": "1729"}, {"en": "8648640", "hi": "8648640"}, {"en": "1709", "hi": "1709"}]}, {"id": "maths-continuity-and-differentiability_Q019", "difficulty": "medium", "question": {"en": "[JEE Adv] If |z − (11 + 0i)| ≤ 5, maximum value of |z − (1 + 6i)| is:", "hi": "[JEE Adv] यदि |z − (11 + 0i)| ≤ 5 हो, तो |z − (1 + 6i)| का अधिकतम मान है:"}, "options": [{"en": "16.66", "hi": "16.66"}, {"en": "11.66", "hi": "11.66"}, {"en": "19.66", "hi": "19.66"}, {"en": "6.66", "hi": "6.66"}]}, {"id": "maths-continuity-and-differentiability_Q020", "difficulty": "medium", "question": {"en": "[Olympiad] Find the remainder when 11^662 is divided by prime 13:", "hi": "[ओलंपियाड] 11^662 को अभाज्य 13 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "5", "hi": "5"}, {"en": "4", "hi": "4"}, {"en": "6", "hi": "6"}, {"en": "7", "hi": "7"}]}, {"id": "maths-continuity-and-differentiability_Q021", "difficulty": "medium", "question": {"en": "[JEE Adv] Evaluate lim(x→0) [tan(23x) − sin(23x)] / x³:", "hi": "[JEE Adv] lim(x→0) [tan(23x) − sin(23x)] / x³ का मान है:"}, "options": [{"en": "6083.5", "hi": "6083.5"}, {"en": "2027.83", "hi": "2027.83"}, {"en": "11.5", "hi": "11.5"}, {"en": "12167", "hi": "12167"}]}, {"id": "maths-continuity-and-differentiability_Q022", "difficulty": "medium", "question": {"en": "[JEE Main] For parabola y² = 160x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 160x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "80, (40, 0)", "hi": "80, (40, 0)"}, {"en": "160, (40, 0)", "hi": "160, (40, 0)"}, {"en": "40, (160, 0)", "hi": "40, (160, 0)"}, {"en": "160, (0, 40)", "hi": "160, (0, 40)"}]}, {"id": "maths-continuity-and-differentiability_Q023", "difficulty": "medium", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 7 dividing (22^2401 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (22^2401 − 1) को विभाजित करने वाली 7 की अधिकतम घात है:"}, "options": [{"en": "7", "hi": "7"}, {"en": "4", "hi": "4"}, {"en": "5", "hi": "5"}, {"en": "6", "hi": "6"}]}, {"id": "maths-continuity-and-differentiability_Q024", "difficulty": "medium", "question": {"en": "[JEE Main] Number of ways to choose 3 objects from 18 distinct items is:", "hi": "[JEE Main] 18 भिन्न वस्तुओं में से 3 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "813", "hi": "813"}, {"en": "834", "hi": "834"}, {"en": "816", "hi": "816"}, {"en": "4896", "hi": "4896"}]}, {"id": "maths-continuity-and-differentiability_Q025", "difficulty": "medium", "question": {"en": "[JEE Adv] If |z − (11 + -3i)| ≤ 6, maximum value of |z − (-10 + -1i)| is:", "hi": "[JEE Adv] यदि |z − (11 + -3i)| ≤ 6 हो, तो |z − (-10 + -1i)| का अधिकतम मान है:"}, "options": [{"en": "21.1", "hi": "21.1"}, {"en": "27.1", "hi": "27.1"}, {"en": "30.1", "hi": "30.1"}, {"en": "15.1", "hi": "15.1"}]}, {"id": "maths-continuity-and-differentiability_Q026", "difficulty": "medium", "question": {"en": "[Olympiad] Find the remainder when 13^293 is divided by prime 17:", "hi": "[ओलंपियाड] 13^293 को अभाज्य 17 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "15", "hi": "15"}, {"en": "16", "hi": "16"}, {"en": "14", "hi": "14"}, {"en": "13", "hi": "13"}]}, {"id": "maths-continuity-and-differentiability_Q027", "difficulty": "medium", "question": {"en": "[JEE Adv] Evaluate lim(x→0) [tan(5x) − sin(5x)] / x³:", "hi": "[JEE Adv] lim(x→0) [tan(5x) − sin(5x)] / x³ का मान है:"}, "options": [{"en": "62.5", "hi": "62.5"}, {"en": "20.83", "hi": "20.83"}, {"en": "2.5", "hi": "2.5"}, {"en": "125", "hi": "125"}]}, {"id": "maths-continuity-and-differentiability_Q028", "difficulty": "medium", "question": {"en": "[JEE Main] For parabola y² = 20x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 20x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "20, (0, 5)", "hi": "20, (0, 5)"}, {"en": "5, (20, 0)", "hi": "5, (20, 0)"}, {"en": "10, (5, 0)", "hi": "10, (5, 0)"}, {"en": "20, (5, 0)", "hi": "20, (5, 0)"}]}, {"id": "maths-continuity-and-differentiability_Q029", "difficulty": "medium", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 5 dividing (16^25 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (16^25 − 1) को विभाजित करने वाली 5 की अधिकतम घात है:"}, "options": [{"en": "5", "hi": "5"}, {"en": "3", "hi": "3"}, {"en": "2", "hi": "2"}, {"en": "4", "hi": "4"}]}, {"id": "maths-continuity-and-differentiability_Q030", "difficulty": "medium", "question": {"en": "[JEE Main] Number of ways to choose 6 objects from 15 distinct items is:", "hi": "[JEE Main] 15 भिन्न वस्तुओं में से 6 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "4999", "hi": "4999"}, {"en": "5005", "hi": "5005"}, {"en": "5020", "hi": "5020"}, {"en": "3603600", "hi": "3603600"}]}, {"id": "maths-continuity-and-differentiability_Q031", "difficulty": "medium", "question": {"en": "[JEE Adv] If |z − (-9 + 4i)| ≤ 5, maximum value of |z − (8 + -7i)| is:", "hi": "[JEE Adv] यदि |z − (-9 + 4i)| ≤ 5 हो, तो |z − (8 + -7i)| का अधिकतम मान है:"}, "options": [{"en": "28.25", "hi": "28.25"}, {"en": "25.25", "hi": "25.25"}, {"en": "15.25", "hi": "15.25"}, {"en": "20.25", "hi": "20.25"}]}, {"id": "maths-continuity-and-differentiability_Q032", "difficulty": "medium", "question": {"en": "[Olympiad] Find the remainder when 13^824 is divided by prime 17:", "hi": "[ओलंपियाड] 13^824 को अभाज्य 17 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "2", "hi": "2"}, {"en": "3", "hi": "3"}, {"en": "1", "hi": "1"}, {"en": "4", "hi": "4"}]}, {"id": "maths-continuity-and-differentiability_Q033", "difficulty": "medium", "question": {"en": "[JEE Adv] Evaluate lim(x→0) [tan(25x) − sin(25x)] / x³:", "hi": "[JEE Adv] lim(x→0) [tan(25x) − sin(25x)] / x³ का मान है:"}, "options": [{"en": "12.5", "hi": "12.5"}, {"en": "15625", "hi": "15625"}, {"en": "2604.17", "hi": "2604.17"}, {"en": "7812.5", "hi": "7812.5"}]}, {"id": "maths-continuity-and-differentiability_Q034", "difficulty": "medium", "question": {"en": "[JEE Main] For parabola y² = 68x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 68x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "34, (17, 0)", "hi": "34, (17, 0)"}, {"en": "68, (17, 0)", "hi": "68, (17, 0)"}, {"en": "68, (0, 17)", "hi": "68, (0, 17)"}, {"en": "17, (68, 0)", "hi": "17, (68, 0)"}]}, {"id": "maths-continuity-and-differentiability_Q035", "difficulty": "medium", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 7 dividing (15^49 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (15^49 − 1) को विभाजित करने वाली 7 की अधिकतम घात है:"}, "options": [{"en": "4", "hi": "4"}, {"en": "5", "hi": "5"}, {"en": "2", "hi": "2"}, {"en": "3", "hi": "3"}]}, {"id": "maths-continuity-and-differentiability_Q036", "difficulty": "medium", "question": {"en": "[JEE Main] Number of ways to choose 6 objects from 8 distinct items is:", "hi": "[JEE Main] 8 भिन्न वस्तुओं में से 6 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "36", "hi": "36"}, {"en": "20160", "hi": "20160"}, {"en": "28", "hi": "28"}, {"en": "22", "hi": "22"}]}, {"id": "maths-continuity-and-differentiability_Q037", "difficulty": "medium", "question": {"en": "[JEE Adv] If |z − (-1 + 7i)| ≤ 2, maximum value of |z − (2 + -10i)| is:", "hi": "[JEE Adv] यदि |z − (-1 + 7i)| ≤ 2 हो, तो |z − (2 + -10i)| का अधिकतम मान है:"}, "options": [{"en": "15.26", "hi": "15.26"}, {"en": "22.26", "hi": "22.26"}, {"en": "17.26", "hi": "17.26"}, {"en": "19.26", "hi": "19.26"}]}, {"id": "maths-continuity-and-differentiability_Q038", "difficulty": "medium", "question": {"en": "[Olympiad] Find the remainder when 3^908 is divided by prime 13:", "hi": "[ओलंपियाड] 3^908 को अभाज्य 13 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "12", "hi": "12"}, {"en": "10", "hi": "10"}, {"en": "9", "hi": "9"}, {"en": "11", "hi": "11"}]}, {"id": "maths-continuity-and-differentiability_Q039", "difficulty": "medium", "question": {"en": "[JEE Main] For parabola y² = 84x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 84x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "42, (21, 0)", "hi": "42, (21, 0)"}, {"en": "84, (0, 21)", "hi": "84, (0, 21)"}, {"en": "21, (84, 0)", "hi": "21, (84, 0)"}, {"en": "84, (21, 0)", "hi": "84, (21, 0)"}]}, {"id": "maths-continuity-and-differentiability_Q040", "difficulty": "medium", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 3 dividing (16^3 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (16^3 − 1) को विभाजित करने वाली 3 की अधिकतम घात है:"}, "options": [{"en": "1", "hi": "1"}, {"en": "2", "hi": "2"}, {"en": "3", "hi": "3"}, {"en": "4", "hi": "4"}]}, {"id": "maths-continuity-and-differentiability_Q041", "difficulty": "medium", "question": {"en": "[JEE Main] Number of ways to choose 7 objects from 17 distinct items is:", "hi": "[JEE Main] 17 भिन्न वस्तुओं में से 7 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "19448", "hi": "19448"}, {"en": "98017920", "hi": "98017920"}, {"en": "19465", "hi": "19465"}, {"en": "19441", "hi": "19441"}]}, {"id": "maths-continuity-and-differentiability_Q042", "difficulty": "medium", "question": {"en": "[JEE Adv] If |z − (-2 + 7i)| ≤ 4, maximum value of |z − (6 + 0i)| is:", "hi": "[JEE Adv] यदि |z − (-2 + 7i)| ≤ 4 हो, तो |z − (6 + 0i)| का अधिकतम मान है:"}, "options": [{"en": "10.63", "hi": "10.63"}, {"en": "14.63", "hi": "14.63"}, {"en": "17.63", "hi": "17.63"}, {"en": "6.63", "hi": "6.63"}]}, {"id": "maths-continuity-and-differentiability_Q043", "difficulty": "medium", "question": {"en": "[Olympiad] Find the remainder when 4^598 is divided by prime 11:", "hi": "[ओलंपियाड] 4^598 को अभाज्य 11 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "0", "hi": "0"}, {"en": "1", "hi": "1"}, {"en": "10", "hi": "10"}, {"en": "9", "hi": "9"}]}, {"id": "maths-continuity-and-differentiability_Q044", "difficulty": "medium", "question": {"en": "[JEE Adv] Evaluate lim(x→0) [tan(9x) − sin(9x)] / x³:", "hi": "[JEE Adv] lim(x→0) [tan(9x) − sin(9x)] / x³ का मान है:"}, "options": [{"en": "364.5", "hi": "364.5"}, {"en": "729", "hi": "729"}, {"en": "121.5", "hi": "121.5"}, {"en": "4.5", "hi": "4.5"}]}, {"id": "maths-continuity-and-differentiability_Q045", "difficulty": "medium", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 5 dividing (26^5 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (26^5 − 1) को विभाजित करने वाली 5 की अधिकतम घात है:"}, "options": [{"en": "5", "hi": "5"}, {"en": "3", "hi": "3"}, {"en": "2", "hi": "2"}, {"en": "4", "hi": "4"}]}, {"id": "maths-continuity-and-differentiability_Q046", "difficulty": "medium", "question": {"en": "[JEE Main] Number of ways to choose 3 objects from 11 distinct items is:", "hi": "[JEE Main] 11 भिन्न वस्तुओं में से 3 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "165", "hi": "165"}, {"en": "990", "hi": "990"}, {"en": "162", "hi": "162"}, {"en": "176", "hi": "176"}]}, {"id": "maths-continuity-and-differentiability_Q047", "difficulty": "medium", "question": {"en": "[JEE Adv] If |z − (8 + -4i)| ≤ 5, maximum value of |z − (10 + -1i)| is:", "hi": "[JEE Adv] यदि |z − (8 + -4i)| ≤ 5 हो, तो |z − (10 + -1i)| का अधिकतम मान है:"}, "options": [{"en": "3.61", "hi": "3.61"}, {"en": "8.61", "hi": "8.61"}, {"en": "11.61", "hi": "11.61"}, {"en": "1.39", "hi": "1.39"}]}, {"id": "maths-continuity-and-differentiability_Q048", "difficulty": "medium", "question": {"en": "[Olympiad] Find the remainder when 4^151 is divided by prime 7:", "hi": "[ओलंपियाड] 4^151 को अभाज्य 7 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "4", "hi": "4"}, {"en": "6", "hi": "6"}, {"en": "5", "hi": "5"}, {"en": "0", "hi": "0"}]}, {"id": "maths-continuity-and-differentiability_Q049", "difficulty": "medium", "question": {"en": "[JEE Adv] Evaluate lim(x→0) [tan(18x) − sin(18x)] / x³:", "hi": "[JEE Adv] lim(x→0) [tan(18x) − sin(18x)] / x³ का मान है:"}, "options": [{"en": "972.0", "hi": "972.0"}, {"en": "2916.0", "hi": "2916.0"}, {"en": "5832", "hi": "5832"}, {"en": "9.0", "hi": "9.0"}]}, {"id": "maths-continuity-and-differentiability_Q050", "difficulty": "medium", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 5 dividing (6^625 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (6^625 − 1) को विभाजित करने वाली 5 की अधिकतम घात है:"}, "options": [{"en": "5", "hi": "5"}, {"en": "7", "hi": "7"}, {"en": "6", "hi": "6"}, {"en": "4", "hi": "4"}]}, {"id": "maths-continuity-and-differentiability_Q051", "difficulty": "medium", "question": {"en": "[JEE Main] Number of ways to choose 2 objects from 10 distinct items is:", "hi": "[JEE Main] 10 भिन्न वस्तुओं में से 2 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "90", "hi": "90"}, {"en": "55", "hi": "55"}, {"en": "43", "hi": "43"}, {"en": "45", "hi": "45"}]}, {"id": "maths-continuity-and-differentiability_Q052", "difficulty": "medium", "question": {"en": "[JEE Adv] If |z − (-4 + 1i)| ≤ 5, maximum value of |z − (-2 + -12i)| is:", "hi": "[JEE Adv] यदि |z − (-4 + 1i)| ≤ 5 हो, तो |z − (-2 + -12i)| का अधिकतम मान है:"}, "options": [{"en": "18.15", "hi": "18.15"}, {"en": "21.15", "hi": "21.15"}, {"en": "13.15", "hi": "13.15"}, {"en": "8.15", "hi": "8.15"}]}, {"id": "maths-continuity-and-differentiability_Q053", "difficulty": "medium", "question": {"en": "[Olympiad] Find the remainder when 10^735 is divided by prime 17:", "hi": "[ओलंपियाड] 10^735 को अभाज्य 17 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "14", "hi": "14"}, {"en": "12", "hi": "12"}, {"en": "13", "hi": "13"}, {"en": "15", "hi": "15"}]}, {"id": "maths-continuity-and-differentiability_Q054", "difficulty": "medium", "question": {"en": "[JEE Main] For parabola y² = 16x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 16x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "8, (4, 0)", "hi": "8, (4, 0)"}, {"en": "4, (16, 0)", "hi": "4, (16, 0)"}, {"en": "16, (0, 4)", "hi": "16, (0, 4)"}, {"en": "16, (4, 0)", "hi": "16, (4, 0)"}]}, {"id": "maths-continuity-and-differentiability_Q055", "difficulty": "medium", "question": {"en": "[JEE Adv] If |z − (-3 + 3i)| ≤ 2, maximum value of |z − (-3 + 7i)| is:", "hi": "[JEE Adv] यदि |z − (-3 + 3i)| ≤ 2 हो, तो |z − (-3 + 7i)| का अधिकतम मान है:"}, "options": [{"en": "2.0", "hi": "2.0"}, {"en": "9.0", "hi": "9.0"}, {"en": "4.0", "hi": "4.0"}, {"en": "6.0", "hi": "6.0"}]}, {"id": "maths-continuity-and-differentiability_Q056", "difficulty": "medium", "question": {"en": "[Olympiad] Find the remainder when 6^649 is divided by prime 11:", "hi": "[ओलंपियाड] 6^649 को अभाज्य 11 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "5", "hi": "5"}, {"en": "4", "hi": "4"}, {"en": "3", "hi": "3"}, {"en": "2", "hi": "2"}]}, {"id": "maths-continuity-and-differentiability_Q057", "difficulty": "medium", "question": {"en": "[JEE Main] For parabola y² = 128x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 128x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "64, (32, 0)", "hi": "64, (32, 0)"}, {"en": "128, (0, 32)", "hi": "128, (0, 32)"}, {"en": "32, (128, 0)", "hi": "32, (128, 0)"}, {"en": "128, (32, 0)", "hi": "128, (32, 0)"}]}, {"id": "maths-continuity-and-differentiability_Q058", "difficulty": "medium", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 7 dividing (36^7 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (36^7 − 1) को विभाजित करने वाली 7 की अधिकतम घात है:"}, "options": [{"en": "3", "hi": "3"}, {"en": "2", "hi": "2"}, {"en": "1", "hi": "1"}, {"en": "4", "hi": "4"}]}, {"id": "maths-continuity-and-differentiability_Q059", "difficulty": "medium", "question": {"en": "[JEE Main] Number of ways to choose 5 objects from 10 distinct items is:", "hi": "[JEE Main] 10 भिन्न वस्तुओं में से 5 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "30240", "hi": "30240"}, {"en": "247", "hi": "247"}, {"en": "252", "hi": "252"}, {"en": "262", "hi": "262"}]}, {"id": "maths-continuity-and-differentiability_Q060", "difficulty": "medium", "question": {"en": "[JEE Adv] If |z − (11 + 3i)| ≤ 3, maximum value of |z − (-3 + 3i)| is:", "hi": "[JEE Adv] यदि |z − (11 + 3i)| ≤ 3 हो, तो |z − (-3 + 3i)| का अधिकतम मान है:"}, "options": [{"en": "17.0", "hi": "17.0"}, {"en": "14.0", "hi": "14.0"}, {"en": "20.0", "hi": "20.0"}, {"en": "11.0", "hi": "11.0"}]}, {"id": "maths-continuity-and-differentiability_Q061", "difficulty": "hard", "question": {"en": "[Olympiad] Find the remainder when 4^421 is divided by prime 13:", "hi": "[ओलंपियाड] 4^421 को अभाज्य 13 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "4", "hi": "4"}, {"en": "5", "hi": "5"}, {"en": "6", "hi": "6"}, {"en": "7", "hi": "7"}]}, {"id": "maths-continuity-and-differentiability_Q062", "difficulty": "hard", "question": {"en": "[JEE Adv] Evaluate lim(x→0) [tan(6x) − sin(6x)] / x³:", "hi": "[JEE Adv] lim(x→0) [tan(6x) − sin(6x)] / x³ का मान है:"}, "options": [{"en": "36.0", "hi": "36.0"}, {"en": "3.0", "hi": "3.0"}, {"en": "108.0", "hi": "108.0"}, {"en": "216", "hi": "216"}]}, {"id": "maths-continuity-and-differentiability_Q063", "difficulty": "hard", "question": {"en": "[JEE Main] For parabola y² = 152x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 152x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "152, (0, 38)", "hi": "152, (0, 38)"}, {"en": "152, (38, 0)", "hi": "152, (38, 0)"}, {"en": "76, (38, 0)", "hi": "76, (38, 0)"}, {"en": "38, (152, 0)", "hi": "38, (152, 0)"}]}, {"id": "maths-continuity-and-differentiability_Q064", "difficulty": "hard", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 3 dividing (13^27 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (13^27 − 1) को विभाजित करने वाली 3 की अधिकतम घात है:"}, "options": [{"en": "3", "hi": "3"}, {"en": "6", "hi": "6"}, {"en": "5", "hi": "5"}, {"en": "4", "hi": "4"}]}, {"id": "maths-continuity-and-differentiability_Q065", "difficulty": "hard", "question": {"en": "[JEE Main] Number of ways to choose 3 objects from 10 distinct items is:", "hi": "[JEE Main] 10 भिन्न वस्तुओं में से 3 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "130", "hi": "130"}, {"en": "720", "hi": "720"}, {"en": "120", "hi": "120"}, {"en": "117", "hi": "117"}]}, {"id": "maths-continuity-and-differentiability_Q066", "difficulty": "hard", "question": {"en": "[JEE Adv] If |z − (1 + -1i)| ≤ 1, maximum value of |z − (8 + 1i)| is:", "hi": "[JEE Adv] यदि |z − (1 + -1i)| ≤ 1 हो, तो |z − (8 + 1i)| का अधिकतम मान है:"}, "options": [{"en": "6.28", "hi": "6.28"}, {"en": "7.28", "hi": "7.28"}, {"en": "11.28", "hi": "11.28"}, {"en": "8.28", "hi": "8.28"}]}, {"id": "maths-continuity-and-differentiability_Q067", "difficulty": "hard", "question": {"en": "[Olympiad] Find the remainder when 3^1080 is divided by prime 17:", "hi": "[ओलंपियाड] 3^1080 को अभाज्य 17 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "1", "hi": "1"}, {"en": "16", "hi": "16"}, {"en": "0", "hi": "0"}, {"en": "2", "hi": "2"}]}, {"id": "maths-continuity-and-differentiability_Q068", "difficulty": "hard", "question": {"en": "[JEE Adv] Evaluate lim(x→0) [tan(8x) − sin(8x)] / x³:", "hi": "[JEE Adv] lim(x→0) [tan(8x) − sin(8x)] / x³ का मान है:"}, "options": [{"en": "512", "hi": "512"}, {"en": "256.0", "hi": "256.0"}, {"en": "85.33", "hi": "85.33"}, {"en": "4.0", "hi": "4.0"}]}, {"id": "maths-continuity-and-differentiability_Q069", "difficulty": "hard", "question": {"en": "[JEE Main] For parabola y² = 36x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 36x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "36, (0, 9)", "hi": "36, (0, 9)"}, {"en": "18, (9, 0)", "hi": "18, (9, 0)"}, {"en": "9, (36, 0)", "hi": "9, (36, 0)"}, {"en": "36, (9, 0)", "hi": "36, (9, 0)"}]}, {"id": "maths-continuity-and-differentiability_Q070", "difficulty": "hard", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 5 dividing (16^5 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (16^5 − 1) को विभाजित करने वाली 5 की अधिकतम घात है:"}, "options": [{"en": "3", "hi": "3"}, {"en": "4", "hi": "4"}, {"en": "1", "hi": "1"}, {"en": "2", "hi": "2"}]}, {"id": "maths-continuity-and-differentiability_Q071", "difficulty": "hard", "question": {"en": "[JEE Main] Number of ways to choose 3 objects from 15 distinct items is:", "hi": "[JEE Main] 15 भिन्न वस्तुओं में से 3 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "455", "hi": "455"}, {"en": "470", "hi": "470"}, {"en": "2730", "hi": "2730"}, {"en": "452", "hi": "452"}]}, {"id": "maths-continuity-and-differentiability_Q072", "difficulty": "hard", "question": {"en": "[JEE Adv] If |z − (0 + 5i)| ≤ 5, maximum value of |z − (-5 + -4i)| is:", "hi": "[JEE Adv] यदि |z − (0 + 5i)| ≤ 5 हो, तो |z − (-5 + -4i)| का अधिकतम मान है:"}, "options": [{"en": "10.3", "hi": "10.3"}, {"en": "18.3", "hi": "18.3"}, {"en": "15.3", "hi": "15.3"}, {"en": "5.3", "hi": "5.3"}]}, {"id": "maths-continuity-and-differentiability_Q073", "difficulty": "hard", "question": {"en": "[Olympiad] Find the remainder when 7^870 is divided by prime 13:", "hi": "[ओलंपियाड] 7^870 को अभाज्य 13 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "2", "hi": "2"}, {"en": "0", "hi": "0"}, {"en": "1", "hi": "1"}, {"en": "12", "hi": "12"}]}, {"id": "maths-continuity-and-differentiability_Q074", "difficulty": "hard", "question": {"en": "[JEE Adv] Evaluate lim(x→0) [tan(3x) − sin(3x)] / x³:", "hi": "[JEE Adv] lim(x→0) [tan(3x) − sin(3x)] / x³ का मान है:"}, "options": [{"en": "27", "hi": "27"}, {"en": "13.5", "hi": "13.5"}, {"en": "4.5", "hi": "4.5"}, {"en": "1.5", "hi": "1.5"}]}, {"id": "maths-continuity-and-differentiability_Q075", "difficulty": "hard", "question": {"en": "[JEE Main] For parabola y² = 144x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 144x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "144, (0, 36)", "hi": "144, (0, 36)"}, {"en": "36, (144, 0)", "hi": "36, (144, 0)"}, {"en": "72, (36, 0)", "hi": "72, (36, 0)"}, {"en": "144, (36, 0)", "hi": "144, (36, 0)"}]}, {"id": "maths-continuity-and-differentiability_Q076", "difficulty": "hard", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 7 dividing (29^7 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (29^7 − 1) को विभाजित करने वाली 7 की अधिकतम घात है:"}, "options": [{"en": "4", "hi": "4"}, {"en": "1", "hi": "1"}, {"en": "3", "hi": "3"}, {"en": "2", "hi": "2"}]}, {"id": "maths-continuity-and-differentiability_Q077", "difficulty": "hard", "question": {"en": "[JEE Main] Number of ways to choose 7 objects from 16 distinct items is:", "hi": "[JEE Main] 16 भिन्न वस्तुओं में से 7 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "57657600", "hi": "57657600"}, {"en": "11440", "hi": "11440"}, {"en": "11433", "hi": "11433"}, {"en": "11456", "hi": "11456"}]}, {"id": "maths-continuity-and-differentiability_Q078", "difficulty": "hard", "question": {"en": "[JEE Adv] If |z − (-5 + -1i)| ≤ 2, maximum value of |z − (-1 + 10i)| is:", "hi": "[JEE Adv] यदि |z − (-5 + -1i)| ≤ 2 हो, तो |z − (-1 + 10i)| का अधिकतम मान है:"}, "options": [{"en": "16.7", "hi": "16.7"}, {"en": "13.7", "hi": "13.7"}, {"en": "11.7", "hi": "11.7"}, {"en": "9.7", "hi": "9.7"}]}, {"id": "maths-continuity-and-differentiability_Q079", "difficulty": "hard", "question": {"en": "[Olympiad] Find the remainder when 2^305 is divided by prime 5:", "hi": "[ओलंपियाड] 2^305 को अभाज्य 5 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "4", "hi": "4"}, {"en": "0", "hi": "0"}, {"en": "3", "hi": "3"}, {"en": "2", "hi": "2"}]}, {"id": "maths-continuity-and-differentiability_Q080", "difficulty": "hard", "question": {"en": "[JEE Adv] Evaluate lim(x→0) [tan(24x) − sin(24x)] / x³:", "hi": "[JEE Adv] lim(x→0) [tan(24x) − sin(24x)] / x³ का मान है:"}, "options": [{"en": "13824", "hi": "13824"}, {"en": "2304.0", "hi": "2304.0"}, {"en": "12.0", "hi": "12.0"}, {"en": "6912.0", "hi": "6912.0"}]}, {"id": "maths-continuity-and-differentiability_Q081", "difficulty": "hard", "question": {"en": "[JEE Main] For parabola y² = 48x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 48x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "48, (0, 12)", "hi": "48, (0, 12)"}, {"en": "24, (12, 0)", "hi": "24, (12, 0)"}, {"en": "48, (12, 0)", "hi": "48, (12, 0)"}, {"en": "12, (48, 0)", "hi": "12, (48, 0)"}]}, {"id": "maths-continuity-and-differentiability_Q082", "difficulty": "hard", "question": {"en": "[JEE Main] Number of ways to choose 4 objects from 16 distinct items is:", "hi": "[JEE Main] 16 भिन्न वस्तुओं में से 4 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "1836", "hi": "1836"}, {"en": "1820", "hi": "1820"}, {"en": "43680", "hi": "43680"}, {"en": "1816", "hi": "1816"}]}, {"id": "maths-continuity-and-differentiability_Q083", "difficulty": "hard", "question": {"en": "[JEE Adv] If |z − (-7 + 3i)| ≤ 1, maximum value of |z − (-12 + -9i)| is:", "hi": "[JEE Adv] यदि |z − (-7 + 3i)| ≤ 1 हो, तो |z − (-12 + -9i)| का अधिकतम मान है:"}, "options": [{"en": "14.0", "hi": "14.0"}, {"en": "12.0", "hi": "12.0"}, {"en": "13.0", "hi": "13.0"}, {"en": "17.0", "hi": "17.0"}]}, {"id": "maths-continuity-and-differentiability_Q084", "difficulty": "hard", "question": {"en": "[Olympiad] Find the remainder when 9^343 is divided by prime 13:", "hi": "[ओलंपियाड] 9^343 को अभाज्य 13 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "9", "hi": "9"}, {"en": "10", "hi": "10"}, {"en": "11", "hi": "11"}, {"en": "12", "hi": "12"}]}, {"id": "maths-continuity-and-differentiability_Q085", "difficulty": "hard", "question": {"en": "[JEE Adv] Evaluate lim(x→0) [tan(17x) − sin(17x)] / x³:", "hi": "[JEE Adv] lim(x→0) [tan(17x) − sin(17x)] / x³ का मान है:"}, "options": [{"en": "2456.5", "hi": "2456.5"}, {"en": "8.5", "hi": "8.5"}, {"en": "4913", "hi": "4913"}, {"en": "818.83", "hi": "818.83"}]}, {"id": "maths-continuity-and-differentiability_Q086", "difficulty": "hard", "question": {"en": "[JEE Main] For parabola y² = 8x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 8x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "8, (2, 0)", "hi": "8, (2, 0)"}, {"en": "2, (8, 0)", "hi": "2, (8, 0)"}, {"en": "4, (2, 0)", "hi": "4, (2, 0)"}, {"en": "8, (0, 2)", "hi": "8, (0, 2)"}]}, {"id": "maths-continuity-and-differentiability_Q087", "difficulty": "hard", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 7 dividing (22^49 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (22^49 − 1) को विभाजित करने वाली 7 की अधिकतम घात है:"}, "options": [{"en": "3", "hi": "3"}, {"en": "2", "hi": "2"}, {"en": "4", "hi": "4"}, {"en": "5", "hi": "5"}]}, {"id": "maths-continuity-and-differentiability_Q088", "difficulty": "hard", "question": {"en": "[JEE Main] Number of ways to choose 5 objects from 16 distinct items is:", "hi": "[JEE Main] 16 भिन्न वस्तुओं में से 5 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "4384", "hi": "4384"}, {"en": "4368", "hi": "4368"}, {"en": "4363", "hi": "4363"}, {"en": "524160", "hi": "524160"}]}, {"id": "maths-continuity-and-differentiability_Q089", "difficulty": "hard", "question": {"en": "[JEE Adv] If |z − (-8 + -11i)| ≤ 1, maximum value of |z − (2 + -11i)| is:", "hi": "[JEE Adv] यदि |z − (-8 + -11i)| ≤ 1 हो, तो |z − (2 + -11i)| का अधिकतम मान है:"}, "options": [{"en": "10.0", "hi": "10.0"}, {"en": "14.0", "hi": "14.0"}, {"en": "9.0", "hi": "9.0"}, {"en": "11.0", "hi": "11.0"}]}, {"id": "maths-continuity-and-differentiability_Q090", "difficulty": "hard", "question": {"en": "[Olympiad] Find the remainder when 6^689 is divided by prime 13:", "hi": "[ओलंपियाड] 6^689 को अभाज्य 13 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "4", "hi": "4"}, {"en": "3", "hi": "3"}, {"en": "5", "hi": "5"}, {"en": "2", "hi": "2"}]}, {"id": "maths-continuity-and-differentiability_Q091", "difficulty": "hard", "question": {"en": "[JEE Adv] Evaluate lim(x→0) [tan(20x) − sin(20x)] / x³:", "hi": "[JEE Adv] lim(x→0) [tan(20x) − sin(20x)] / x³ का मान है:"}, "options": [{"en": "8000", "hi": "8000"}, {"en": "10.0", "hi": "10.0"}, {"en": "4000.0", "hi": "4000.0"}, {"en": "1333.33", "hi": "1333.33"}]}, {"id": "maths-continuity-and-differentiability_Q092", "difficulty": "hard", "question": {"en": "[JEE Main] For parabola y² = 32x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 32x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "32, (0, 8)", "hi": "32, (0, 8)"}, {"en": "8, (32, 0)", "hi": "8, (32, 0)"}, {"en": "16, (8, 0)", "hi": "16, (8, 0)"}, {"en": "32, (8, 0)", "hi": "32, (8, 0)"}]}, {"id": "maths-continuity-and-differentiability_Q093", "difficulty": "hard", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 3 dividing (10^27 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (10^27 − 1) को विभाजित करने वाली 3 की अधिकतम घात है:"}, "options": [{"en": "7", "hi": "7"}, {"en": "4", "hi": "4"}, {"en": "6", "hi": "6"}, {"en": "5", "hi": "5"}]}, {"id": "maths-continuity-and-differentiability_Q094", "difficulty": "hard", "question": {"en": "[JEE Adv] If |z − (2 + -1i)| ≤ 2, maximum value of |z − (-1 + 9i)| is:", "hi": "[JEE Adv] यदि |z − (2 + -1i)| ≤ 2 हो, तो |z − (-1 + 9i)| का अधिकतम मान है:"}, "options": [{"en": "10.44", "hi": "10.44"}, {"en": "15.44", "hi": "15.44"}, {"en": "12.44", "hi": "12.44"}, {"en": "8.44", "hi": "8.44"}]}, {"id": "maths-continuity-and-differentiability_Q095", "difficulty": "hard", "question": {"en": "[Olympiad] Find the remainder when 4^400 is divided by prime 7:", "hi": "[ओलंपियाड] 4^400 को अभाज्य 7 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "4", "hi": "4"}, {"en": "6", "hi": "6"}, {"en": "0", "hi": "0"}, {"en": "5", "hi": "5"}]}, {"id": "maths-continuity-and-differentiability_Q096", "difficulty": "hard", "question": {"en": "[JEE Adv] Evaluate lim(x→0) [tan(10x) − sin(10x)] / x³:", "hi": "[JEE Adv] lim(x→0) [tan(10x) − sin(10x)] / x³ का मान है:"}, "options": [{"en": "5.0", "hi": "5.0"}, {"en": "1000", "hi": "1000"}, {"en": "166.67", "hi": "166.67"}, {"en": "500.0", "hi": "500.0"}]}, {"id": "maths-continuity-and-differentiability_Q097", "difficulty": "hard", "question": {"en": "[JEE Main] For parabola y² = 172x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 172x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "172, (43, 0)", "hi": "172, (43, 0)"}, {"en": "172, (0, 43)", "hi": "172, (0, 43)"}, {"en": "86, (43, 0)", "hi": "86, (43, 0)"}, {"en": "43, (172, 0)", "hi": "43, (172, 0)"}]}, {"id": "maths-continuity-and-differentiability_Q098", "difficulty": "hard", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 11 dividing (56^121 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (56^121 − 1) को विभाजित करने वाली 11 की अधिकतम घात है:"}, "options": [{"en": "2", "hi": "2"}, {"en": "4", "hi": "4"}, {"en": "3", "hi": "3"}, {"en": "5", "hi": "5"}]}, {"id": "maths-continuity-and-differentiability_Q099", "difficulty": "hard", "question": {"en": "[JEE Adv] If |z − (-3 + -3i)| ≤ 2, maximum value of |z − (-8 + -7i)| is:", "hi": "[JEE Adv] यदि |z − (-3 + -3i)| ≤ 2 हो, तो |z − (-8 + -7i)| का अधिकतम मान है:"}, "options": [{"en": "6.4", "hi": "6.4"}, {"en": "8.4", "hi": "8.4"}, {"en": "4.4", "hi": "4.4"}, {"en": "11.4", "hi": "11.4"}]}, {"id": "maths-continuity-and-differentiability_Q100", "difficulty": "hard", "question": {"en": "[Olympiad] Find the remainder when 6^131 is divided by prime 7:", "hi": "[ओलंपियाड] 6^131 को अभाज्य 7 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "0", "hi": "0"}, {"en": "2", "hi": "2"}, {"en": "1", "hi": "1"}, {"en": "6", "hi": "6"}]}, {"id": "maths-continuity-and-differentiability_Q101", "difficulty": "hard", "question": {"en": "[JEE Adv] Evaluate lim(x→0) [tan(7x) − sin(7x)] / x³:", "hi": "[JEE Adv] lim(x→0) [tan(7x) − sin(7x)] / x³ का मान है:"}, "options": [{"en": "3.5", "hi": "3.5"}, {"en": "343", "hi": "343"}, {"en": "57.17", "hi": "57.17"}, {"en": "171.5", "hi": "171.5"}]}, {"id": "maths-continuity-and-differentiability_Q102", "difficulty": "hard", "question": {"en": "[JEE Main] For parabola y² = 96x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 96x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "96, (0, 24)", "hi": "96, (0, 24)"}, {"en": "48, (24, 0)", "hi": "48, (24, 0)"}, {"en": "96, (24, 0)", "hi": "96, (24, 0)"}, {"en": "24, (96, 0)", "hi": "24, (96, 0)"}]}, {"id": "maths-continuity-and-differentiability_Q103", "difficulty": "hard", "question": {"en": "[JEE Main] Number of ways to choose 6 objects from 9 distinct items is:", "hi": "[JEE Main] 9 भिन्न वस्तुओं में से 6 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "60480", "hi": "60480"}, {"en": "84", "hi": "84"}, {"en": "93", "hi": "93"}, {"en": "78", "hi": "78"}]}, {"id": "maths-continuity-and-differentiability_Q104", "difficulty": "hard", "question": {"en": "[JEE Adv] If |z − (6 + 12i)| ≤ 5, maximum value of |z − (-3 + 1i)| is:", "hi": "[JEE Adv] यदि |z − (6 + 12i)| ≤ 5 हो, तो |z − (-3 + 1i)| का अधिकतम मान है:"}, "options": [{"en": "14.21", "hi": "14.21"}, {"en": "9.21", "hi": "9.21"}, {"en": "22.21", "hi": "22.21"}, {"en": "19.21", "hi": "19.21"}]}, {"id": "maths-continuity-and-differentiability_Q105", "difficulty": "hard", "question": {"en": "[Olympiad] Find the remainder when 10^291 is divided by prime 11:", "hi": "[ओलंपियाड] 10^291 को अभाज्य 11 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "1", "hi": "1"}, {"en": "0", "hi": "0"}, {"en": "10", "hi": "10"}, {"en": "2", "hi": "2"}]}, {"id": "maths-continuity-and-differentiability_Q106", "difficulty": "hard", "question": {"en": "[JEE Adv] Evaluate lim(x→0) [tan(11x) − sin(11x)] / x³:", "hi": "[JEE Adv] lim(x→0) [tan(11x) − sin(11x)] / x³ का मान है:"}, "options": [{"en": "221.83", "hi": "221.83"}, {"en": "665.5", "hi": "665.5"}, {"en": "1331", "hi": "1331"}, {"en": "5.5", "hi": "5.5"}]}, {"id": "maths-continuity-and-differentiability_Q107", "difficulty": "hard", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 3 dividing (4^9 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (4^9 − 1) को विभाजित करने वाली 3 की अधिकतम घात है:"}, "options": [{"en": "4", "hi": "4"}, {"en": "2", "hi": "2"}, {"en": "5", "hi": "5"}, {"en": "3", "hi": "3"}]}, {"id": "maths-continuity-and-differentiability_Q108", "difficulty": "hard", "question": {"en": "[JEE Main] Number of ways to choose 5 objects from 13 distinct items is:", "hi": "[JEE Main] 13 भिन्न वस्तुओं में से 5 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "154440", "hi": "154440"}, {"en": "1300", "hi": "1300"}, {"en": "1287", "hi": "1287"}, {"en": "1282", "hi": "1282"}]}, {"id": "maths-continuity-and-differentiability_Q109", "difficulty": "hard", "question": {"en": "[JEE Adv] If |z − (5 + -1i)| ≤ 6, maximum value of |z − (-1 + -4i)| is:", "hi": "[JEE Adv] यदि |z − (5 + -1i)| ≤ 6 हो, तो |z − (-1 + -4i)| का अधिकतम मान है:"}, "options": [{"en": "15.71", "hi": "15.71"}, {"en": "0.71", "hi": "0.71"}, {"en": "12.71", "hi": "12.71"}, {"en": "6.71", "hi": "6.71"}]}, {"id": "maths-continuity-and-differentiability_Q110", "difficulty": "hard", "question": {"en": "[Olympiad] Find the remainder when 2^152 is divided by prime 7:", "hi": "[ओलंपियाड] 2^152 को अभाज्य 7 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "6", "hi": "6"}, {"en": "0", "hi": "0"}, {"en": "4", "hi": "4"}, {"en": "5", "hi": "5"}]}, {"id": "maths-continuity-and-differentiability_Q111", "difficulty": "hard", "question": {"en": "[JEE Main] For parabola y² = 108x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 108x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "27, (108, 0)", "hi": "27, (108, 0)"}, {"en": "108, (0, 27)", "hi": "108, (0, 27)"}, {"en": "54, (27, 0)", "hi": "54, (27, 0)"}, {"en": "108, (27, 0)", "hi": "108, (27, 0)"}]}, {"id": "maths-continuity-and-differentiability_Q112", "difficulty": "hard", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 11 dividing (45^1331 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (45^1331 − 1) को विभाजित करने वाली 11 की अधिकतम घात है:"}, "options": [{"en": "6", "hi": "6"}, {"en": "3", "hi": "3"}, {"en": "5", "hi": "5"}, {"en": "4", "hi": "4"}]}, {"id": "maths-continuity-and-differentiability_Q113", "difficulty": "hard", "question": {"en": "[JEE Main] Number of ways to choose 5 objects from 18 distinct items is:", "hi": "[JEE Main] 18 भिन्न वस्तुओं में से 5 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "8586", "hi": "8586"}, {"en": "8568", "hi": "8568"}, {"en": "1028160", "hi": "1028160"}, {"en": "8563", "hi": "8563"}]}, {"id": "maths-continuity-and-differentiability_Q114", "difficulty": "hard", "question": {"en": "[JEE Adv] If |z − (-4 + 4i)| ≤ 1, maximum value of |z − (-5 + 11i)| is:", "hi": "[JEE Adv] यदि |z − (-4 + 4i)| ≤ 1 हो, तो |z − (-5 + 11i)| का अधिकतम मान है:"}, "options": [{"en": "11.07", "hi": "11.07"}, {"en": "6.07", "hi": "6.07"}, {"en": "8.07", "hi": "8.07"}, {"en": "7.07", "hi": "7.07"}]}, {"id": "maths-continuity-and-differentiability_Q115", "difficulty": "hard", "question": {"en": "[Olympiad] Find the remainder when 5^332 is divided by prime 7:", "hi": "[ओलंपियाड] 5^332 को अभाज्य 7 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "4", "hi": "4"}, {"en": "0", "hi": "0"}, {"en": "6", "hi": "6"}, {"en": "5", "hi": "5"}]}, {"id": "maths-continuity-and-differentiability_Q116", "difficulty": "hard", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 5 dividing (11^5 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (11^5 − 1) को विभाजित करने वाली 5 की अधिकतम घात है:"}, "options": [{"en": "2", "hi": "2"}, {"en": "1", "hi": "1"}, {"en": "4", "hi": "4"}, {"en": "3", "hi": "3"}]}, {"id": "maths-continuity-and-differentiability_Q117", "difficulty": "hard", "question": {"en": "[JEE Main] Number of ways to choose 4 objects from 7 distinct items is:", "hi": "[JEE Main] 7 भिन्न वस्तुओं में से 4 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "35", "hi": "35"}, {"en": "840", "hi": "840"}, {"en": "42", "hi": "42"}, {"en": "31", "hi": "31"}]}, {"id": "maths-continuity-and-differentiability_Q118", "difficulty": "hard", "question": {"en": "[JEE Adv] If |z − (8 + 4i)| ≤ 4, maximum value of |z − (-10 + 3i)| is:", "hi": "[JEE Adv] यदि |z − (8 + 4i)| ≤ 4 हो, तो |z − (-10 + 3i)| का अधिकतम मान है:"}, "options": [{"en": "22.03", "hi": "22.03"}, {"en": "18.03", "hi": "18.03"}, {"en": "25.03", "hi": "25.03"}, {"en": "14.03", "hi": "14.03"}]}, {"id": "maths-continuity-and-differentiability_Q119", "difficulty": "hard", "question": {"en": "[Olympiad] Find the remainder when 2^95 is divided by prime 5:", "hi": "[ओलंपियाड] 2^95 को अभाज्य 5 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "1", "hi": "1"}, {"en": "3", "hi": "3"}, {"en": "0", "hi": "0"}, {"en": "4", "hi": "4"}]}, {"id": "maths-continuity-and-differentiability_Q120", "difficulty": "hard", "question": {"en": "[JEE Main] For parabola y² = 92x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 92x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "46, (23, 0)", "hi": "46, (23, 0)"}, {"en": "92, (23, 0)", "hi": "92, (23, 0)"}, {"en": "23, (92, 0)", "hi": "23, (92, 0)"}, {"en": "92, (0, 23)", "hi": "92, (0, 23)"}]}, {"id": "maths-continuity-and-differentiability_Q121", "difficulty": "hard", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 3 dividing (4^27 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (4^27 − 1) को विभाजित करने वाली 3 की अधिकतम घात है:"}, "options": [{"en": "4", "hi": "4"}, {"en": "3", "hi": "3"}, {"en": "5", "hi": "5"}, {"en": "6", "hi": "6"}]}, {"id": "maths-continuity-and-differentiability_Q122", "difficulty": "hard", "question": {"en": "[JEE Main] Number of ways to choose 2 objects from 11 distinct items is:", "hi": "[JEE Main] 11 भिन्न वस्तुओं में से 2 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "66", "hi": "66"}, {"en": "55", "hi": "55"}, {"en": "110", "hi": "110"}, {"en": "53", "hi": "53"}]}, {"id": "maths-continuity-and-differentiability_Q123", "difficulty": "hard", "question": {"en": "[JEE Adv] If |z − (-9 + -1i)| ≤ 5, maximum value of |z − (-7 + -1i)| is:", "hi": "[JEE Adv] यदि |z − (-9 + -1i)| ≤ 5 हो, तो |z − (-7 + -1i)| का अधिकतम मान है:"}, "options": [{"en": "7.0", "hi": "7.0"}, {"en": "3.0", "hi": "3.0"}, {"en": "10.0", "hi": "10.0"}, {"en": "2.0", "hi": "2.0"}]}, {"id": "maths-continuity-and-differentiability_Q124", "difficulty": "hard", "question": {"en": "[Olympiad] Find the remainder when 12^849 is divided by prime 19:", "hi": "[ओलंपियाड] 12^849 को अभाज्य 19 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "2", "hi": "2"}, {"en": "18", "hi": "18"}, {"en": "0", "hi": "0"}, {"en": "1", "hi": "1"}]}, {"id": "maths-continuity-and-differentiability_Q125", "difficulty": "hard", "question": {"en": "[JEE Adv] Evaluate lim(x→0) [tan(13x) − sin(13x)] / x³:", "hi": "[JEE Adv] lim(x→0) [tan(13x) − sin(13x)] / x³ का मान है:"}, "options": [{"en": "366.17", "hi": "366.17"}, {"en": "1098.5", "hi": "1098.5"}, {"en": "2197", "hi": "2197"}, {"en": "6.5", "hi": "6.5"}]}, {"id": "maths-continuity-and-differentiability_Q126", "difficulty": "hard", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 3 dividing (10^81 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (10^81 − 1) को विभाजित करने वाली 3 की अधिकतम घात है:"}, "options": [{"en": "8", "hi": "8"}, {"en": "5", "hi": "5"}, {"en": "7", "hi": "7"}, {"en": "6", "hi": "6"}]}, {"id": "maths-continuity-and-differentiability_Q127", "difficulty": "hard", "question": {"en": "[JEE Adv] If |z − (-7 + -5i)| ≤ 5, maximum value of |z − (-12 + 9i)| is:", "hi": "[JEE Adv] यदि |z − (-7 + -5i)| ≤ 5 हो, तो |z − (-12 + 9i)| का अधिकतम मान है:"}, "options": [{"en": "14.87", "hi": "14.87"}, {"en": "22.87", "hi": "22.87"}, {"en": "19.87", "hi": "19.87"}, {"en": "9.87", "hi": "9.87"}]}, {"id": "maths-continuity-and-differentiability_Q128", "difficulty": "hard", "question": {"en": "[Olympiad] Find the remainder when 7^519 is divided by prime 19:", "hi": "[ओलंपियाड] 7^519 को अभाज्य 19 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "2", "hi": "2"}, {"en": "4", "hi": "4"}, {"en": "3", "hi": "3"}, {"en": "1", "hi": "1"}]}, {"id": "maths-continuity-and-differentiability_Q129", "difficulty": "hard", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 7 dividing (22^343 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (22^343 − 1) को विभाजित करने वाली 7 की अधिकतम घात है:"}, "options": [{"en": "4", "hi": "4"}, {"en": "6", "hi": "6"}, {"en": "5", "hi": "5"}, {"en": "3", "hi": "3"}]}, {"id": "maths-continuity-and-differentiability_Q130", "difficulty": "hard", "question": {"en": "[JEE Adv] If |z − (7 + 9i)| ≤ 4, maximum value of |z − (3 + -9i)| is:", "hi": "[JEE Adv] यदि |z − (7 + 9i)| ≤ 4 हो, तो |z − (3 + -9i)| का अधिकतम मान है:"}, "options": [{"en": "22.44", "hi": "22.44"}, {"en": "14.44", "hi": "14.44"}, {"en": "25.44", "hi": "25.44"}, {"en": "18.44", "hi": "18.44"}]}, {"id": "maths-continuity-and-differentiability_Q131", "difficulty": "hard", "question": {"en": "[Olympiad] Find the remainder when 7^335 is divided by prime 13:", "hi": "[ओलंपियाड] 7^335 को अभाज्य 13 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "3", "hi": "3"}, {"en": "2", "hi": "2"}, {"en": "5", "hi": "5"}, {"en": "4", "hi": "4"}]}, {"id": "maths-continuity-and-differentiability_Q132", "difficulty": "hard", "question": {"en": "[JEE Adv] Evaluate lim(x→0) [tan(12x) − sin(12x)] / x³:", "hi": "[JEE Adv] lim(x→0) [tan(12x) − sin(12x)] / x³ का मान है:"}, "options": [{"en": "6.0", "hi": "6.0"}, {"en": "1728", "hi": "1728"}, {"en": "864.0", "hi": "864.0"}, {"en": "288.0", "hi": "288.0"}]}, {"id": "maths-continuity-and-differentiability_Q133", "difficulty": "hard", "question": {"en": "[JEE Main] For parabola y² = 88x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 88x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "44, (22, 0)", "hi": "44, (22, 0)"}, {"en": "88, (0, 22)", "hi": "88, (0, 22)"}, {"en": "88, (22, 0)", "hi": "88, (22, 0)"}, {"en": "22, (88, 0)", "hi": "22, (88, 0)"}]}, {"id": "maths-continuity-and-differentiability_Q134", "difficulty": "hard", "question": {"en": "[JEE Main] Number of ways to choose 7 objects from 9 distinct items is:", "hi": "[JEE Main] 9 भिन्न वस्तुओं में से 7 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "181440", "hi": "181440"}, {"en": "45", "hi": "45"}, {"en": "29", "hi": "29"}, {"en": "36", "hi": "36"}]}, {"id": "maths-continuity-and-differentiability_Q135", "difficulty": "hard", "question": {"en": "[JEE Adv] If |z − (-2 + 12i)| ≤ 3, maximum value of |z − (-4 + 1i)| is:", "hi": "[JEE Adv] यदि |z − (-2 + 12i)| ≤ 3 हो, तो |z − (-4 + 1i)| का अधिकतम मान है:"}, "options": [{"en": "11.18", "hi": "11.18"}, {"en": "14.18", "hi": "14.18"}, {"en": "17.18", "hi": "17.18"}, {"en": "8.18", "hi": "8.18"}]}, {"id": "maths-continuity-and-differentiability_Q136", "difficulty": "hard", "question": {"en": "[Olympiad] Find the remainder when 3^78 is divided by prime 11:", "hi": "[ओलंपियाड] 3^78 को अभाज्य 11 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "7", "hi": "7"}, {"en": "8", "hi": "8"}, {"en": "5", "hi": "5"}, {"en": "6", "hi": "6"}]}, {"id": "maths-continuity-and-differentiability_Q137", "difficulty": "hard", "question": {"en": "[JEE Adv] If |z − (-5 + 10i)| ≤ 2, maximum value of |z − (5 + -10i)| is:", "hi": "[JEE Adv] यदि |z − (-5 + 10i)| ≤ 2 हो, तो |z − (5 + -10i)| का अधिकतम मान है:"}, "options": [{"en": "27.36", "hi": "27.36"}, {"en": "24.36", "hi": "24.36"}, {"en": "22.36", "hi": "22.36"}, {"en": "20.36", "hi": "20.36"}]}, {"id": "maths-continuity-and-differentiability_Q138", "difficulty": "hard", "question": {"en": "[Olympiad] Find the remainder when 6^75 is divided by prime 7:", "hi": "[ओलंपियाड] 6^75 को अभाज्य 7 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "1", "hi": "1"}, {"en": "6", "hi": "6"}, {"en": "0", "hi": "0"}, {"en": "2", "hi": "2"}]}, {"id": "maths-continuity-and-differentiability_Q139", "difficulty": "hard", "question": {"en": "[JEE Adv] If |z − (11 + -10i)| ≤ 1, maximum value of |z − (0 + -4i)| is:", "hi": "[JEE Adv] यदि |z − (11 + -10i)| ≤ 1 हो, तो |z − (0 + -4i)| का अधिकतम मान है:"}, "options": [{"en": "12.53", "hi": "12.53"}, {"en": "16.53", "hi": "16.53"}, {"en": "11.53", "hi": "11.53"}, {"en": "13.53", "hi": "13.53"}]}, {"id": "maths-continuity-and-differentiability_Q140", "difficulty": "hard", "question": {"en": "[Olympiad] Find the remainder when 3^301 is divided by prime 5:", "hi": "[ओलंपियाड] 3^301 को अभाज्य 5 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "0", "hi": "0"}, {"en": "4", "hi": "4"}, {"en": "1", "hi": "1"}, {"en": "3", "hi": "3"}]}, {"id": "maths-continuity-and-differentiability_Q141", "difficulty": "hard", "question": {"en": "[JEE Main] For parabola y² = 52x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 52x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "13, (52, 0)", "hi": "13, (52, 0)"}, {"en": "52, (13, 0)", "hi": "52, (13, 0)"}, {"en": "26, (13, 0)", "hi": "26, (13, 0)"}, {"en": "52, (0, 13)", "hi": "52, (0, 13)"}]}, {"id": "maths-continuity-and-differentiability_Q142", "difficulty": "hard", "question": {"en": "[JEE Adv] If |z − (-6 + 5i)| ≤ 1, maximum value of |z − (-6 + 10i)| is:", "hi": "[JEE Adv] यदि |z − (-6 + 5i)| ≤ 1 हो, तो |z − (-6 + 10i)| का अधिकतम मान है:"}, "options": [{"en": "5.0", "hi": "5.0"}, {"en": "9.0", "hi": "9.0"}, {"en": "4.0", "hi": "4.0"}, {"en": "6.0", "hi": "6.0"}]}, {"id": "maths-continuity-and-differentiability_Q143", "difficulty": "hard", "question": {"en": "[Olympiad] Find the remainder when 3^185 is divided by prime 7:", "hi": "[ओलंपियाड] 3^185 को अभाज्य 7 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "1", "hi": "1"}, {"en": "5", "hi": "5"}, {"en": "6", "hi": "6"}, {"en": "0", "hi": "0"}]}, {"id": "maths-continuity-and-differentiability_Q144", "difficulty": "hard", "question": {"en": "[JEE Adv] Evaluate lim(x→0) [tan(22x) − sin(22x)] / x³:", "hi": "[JEE Adv] lim(x→0) [tan(22x) − sin(22x)] / x³ का मान है:"}, "options": [{"en": "11.0", "hi": "11.0"}, {"en": "10648", "hi": "10648"}, {"en": "1774.67", "hi": "1774.67"}, {"en": "5324.0", "hi": "5324.0"}]}, {"id": "maths-continuity-and-differentiability_Q145", "difficulty": "hard", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 3 dividing (7^3 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (7^3 − 1) को विभाजित करने वाली 3 की अधिकतम घात है:"}, "options": [{"en": "3", "hi": "3"}, {"en": "1", "hi": "1"}, {"en": "4", "hi": "4"}, {"en": "2", "hi": "2"}]}, {"id": "maths-continuity-and-differentiability_Q146", "difficulty": "hard", "question": {"en": "[JEE Adv] If |z − (4 + 7i)| ≤ 6, maximum value of |z − (12 + 3i)| is:", "hi": "[JEE Adv] यदि |z − (4 + 7i)| ≤ 6 हो, तो |z − (12 + 3i)| का अधिकतम मान है:"}, "options": [{"en": "2.94", "hi": "2.94"}, {"en": "17.94", "hi": "17.94"}, {"en": "8.94", "hi": "8.94"}, {"en": "14.94", "hi": "14.94"}]}, {"id": "maths-continuity-and-differentiability_Q147", "difficulty": "hard", "question": {"en": "[Olympiad] Find the remainder when 13^412 is divided by prime 17:", "hi": "[ओलंपियाड] 13^412 को अभाज्य 17 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "1", "hi": "1"}, {"en": "2", "hi": "2"}, {"en": "4", "hi": "4"}, {"en": "3", "hi": "3"}]}, {"id": "maths-continuity-and-differentiability_Q148", "difficulty": "hard", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 5 dividing (6^5 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (6^5 − 1) को विभाजित करने वाली 5 की अधिकतम घात है:"}, "options": [{"en": "3", "hi": "3"}, {"en": "4", "hi": "4"}, {"en": "1", "hi": "1"}, {"en": "2", "hi": "2"}]}, {"id": "maths-continuity-and-differentiability_Q149", "difficulty": "hard", "question": {"en": "[JEE Main] Number of ways to choose 3 objects from 7 distinct items is:", "hi": "[JEE Main] 7 भिन्न वस्तुओं में से 3 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "32", "hi": "32"}, {"en": "210", "hi": "210"}, {"en": "42", "hi": "42"}, {"en": "35", "hi": "35"}]}, {"id": "maths-continuity-and-differentiability_Q150", "difficulty": "hard", "question": {"en": "[JEE Adv] If |z − (12 + 11i)| ≤ 5, maximum value of |z − (-12 + -2i)| is:", "hi": "[JEE Adv] यदि |z − (12 + 11i)| ≤ 5 हो, तो |z − (-12 + -2i)| का अधिकतम मान है:"}, "options": [{"en": "32.29", "hi": "32.29"}, {"en": "27.29", "hi": "27.29"}, {"en": "35.29", "hi": "35.29"}, {"en": "22.29", "hi": "22.29"}]}, {"id": "maths-continuity-and-differentiability_Q151", "difficulty": "hard", "question": {"en": "[Olympiad] Find the remainder when 2^397 is divided by prime 7:", "hi": "[ओलंपियाड] 2^397 को अभाज्य 7 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "4", "hi": "4"}, {"en": "3", "hi": "3"}, {"en": "5", "hi": "5"}, {"en": "2", "hi": "2"}]}, {"id": "maths-continuity-and-differentiability_Q152", "difficulty": "hard", "question": {"en": "[JEE Main] For parabola y² = 100x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 100x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "25, (100, 0)", "hi": "25, (100, 0)"}, {"en": "100, (0, 25)", "hi": "100, (0, 25)"}, {"en": "50, (25, 0)", "hi": "50, (25, 0)"}, {"en": "100, (25, 0)", "hi": "100, (25, 0)"}]}, {"id": "maths-continuity-and-differentiability_Q153", "difficulty": "hard", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 3 dividing (13^9 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (13^9 − 1) को विभाजित करने वाली 3 की अधिकतम घात है:"}, "options": [{"en": "2", "hi": "2"}, {"en": "4", "hi": "4"}, {"en": "3", "hi": "3"}, {"en": "5", "hi": "5"}]}, {"id": "maths-continuity-and-differentiability_Q154", "difficulty": "hard", "question": {"en": "[JEE Main] Number of ways to choose 7 objects from 15 distinct items is:", "hi": "[JEE Main] 15 भिन्न वस्तुओं में से 7 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "6435", "hi": "6435"}, {"en": "6428", "hi": "6428"}, {"en": "6450", "hi": "6450"}, {"en": "32432400", "hi": "32432400"}]}, {"id": "maths-continuity-and-differentiability_Q155", "difficulty": "hard", "question": {"en": "[JEE Adv] If |z − (-5 + -3i)| ≤ 3, maximum value of |z − (-7 + -12i)| is:", "hi": "[JEE Adv] यदि |z − (-5 + -3i)| ≤ 3 हो, तो |z − (-7 + -12i)| का अधिकतम मान है:"}, "options": [{"en": "12.22", "hi": "12.22"}, {"en": "9.22", "hi": "9.22"}, {"en": "15.22", "hi": "15.22"}, {"en": "6.22", "hi": "6.22"}]}, {"id": "maths-continuity-and-differentiability_Q156", "difficulty": "hard", "question": {"en": "[Olympiad] Find the remainder when 3^64 is divided by prime 7:", "hi": "[ओलंपियाड] 3^64 को अभाज्य 7 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "0", "hi": "0"}, {"en": "4", "hi": "4"}, {"en": "6", "hi": "6"}, {"en": "5", "hi": "5"}]}, {"id": "maths-continuity-and-differentiability_Q157", "difficulty": "hard", "question": {"en": "[JEE Main] For parabola y² = 80x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 80x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "80, (0, 20)", "hi": "80, (0, 20)"}, {"en": "80, (20, 0)", "hi": "80, (20, 0)"}, {"en": "40, (20, 0)", "hi": "40, (20, 0)"}, {"en": "20, (80, 0)", "hi": "20, (80, 0)"}]}, {"id": "maths-continuity-and-differentiability_Q158", "difficulty": "hard", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 7 dividing (8^2401 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (8^2401 − 1) को विभाजित करने वाली 7 की अधिकतम घात है:"}, "options": [{"en": "4", "hi": "4"}, {"en": "7", "hi": "7"}, {"en": "5", "hi": "5"}, {"en": "6", "hi": "6"}]}, {"id": "maths-continuity-and-differentiability_Q159", "difficulty": "hard", "question": {"en": "[JEE Adv] If |z − (-3 + -1i)| ≤ 3, maximum value of |z − (1 + 10i)| is:", "hi": "[JEE Adv] यदि |z − (-3 + -1i)| ≤ 3 हो, तो |z − (1 + 10i)| का अधिकतम मान है:"}, "options": [{"en": "17.7", "hi": "17.7"}, {"en": "8.7", "hi": "8.7"}, {"en": "14.7", "hi": "14.7"}, {"en": "11.7", "hi": "11.7"}]}, {"id": "maths-continuity-and-differentiability_Q160", "difficulty": "hard", "question": {"en": "[Olympiad] Find the remainder when 3^183 is divided by prime 5:", "hi": "[ओलंपियाड] 3^183 को अभाज्य 5 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "0", "hi": "0"}, {"en": "4", "hi": "4"}, {"en": "3", "hi": "3"}, {"en": "2", "hi": "2"}]}, {"id": "maths-continuity-and-differentiability_Q161", "difficulty": "hard", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 5 dividing (26^125 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (26^125 − 1) को विभाजित करने वाली 5 की अधिकतम घात है:"}, "options": [{"en": "7", "hi": "7"}, {"en": "6", "hi": "6"}, {"en": "5", "hi": "5"}, {"en": "4", "hi": "4"}]}, {"id": "maths-continuity-and-differentiability_Q162", "difficulty": "hard", "question": {"en": "[JEE Adv] If |z − (-12 + -5i)| ≤ 5, maximum value of |z − (1 + 8i)| is:", "hi": "[JEE Adv] यदि |z − (-12 + -5i)| ≤ 5 हो, तो |z − (1 + 8i)| का अधिकतम मान है:"}, "options": [{"en": "26.38", "hi": "26.38"}, {"en": "13.38", "hi": "13.38"}, {"en": "23.38", "hi": "23.38"}, {"en": "18.38", "hi": "18.38"}]}, {"id": "maths-continuity-and-differentiability_Q163", "difficulty": "hard", "question": {"en": "[Olympiad] Find the remainder when 5^128 is divided by prime 7:", "hi": "[ओलंपियाड] 5^128 को अभाज्य 7 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "5", "hi": "5"}, {"en": "4", "hi": "4"}, {"en": "6", "hi": "6"}, {"en": "0", "hi": "0"}]}, {"id": "maths-continuity-and-differentiability_Q164", "difficulty": "hard", "question": {"en": "[JEE Adv] Evaluate lim(x→0) [tan(15x) − sin(15x)] / x³:", "hi": "[JEE Adv] lim(x→0) [tan(15x) − sin(15x)] / x³ का मान है:"}, "options": [{"en": "7.5", "hi": "7.5"}, {"en": "562.5", "hi": "562.5"}, {"en": "3375", "hi": "3375"}, {"en": "1687.5", "hi": "1687.5"}]}, {"id": "maths-continuity-and-differentiability_Q165", "difficulty": "hard", "question": {"en": "[JEE Main] Number of ways to choose 6 objects from 7 distinct items is:", "hi": "[JEE Main] 7 भिन्न वस्तुओं में से 6 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "14", "hi": "14"}, {"en": "7", "hi": "7"}, {"en": "1", "hi": "1"}, {"en": "5040", "hi": "5040"}]}, {"id": "maths-continuity-and-differentiability_Q166", "difficulty": "hard", "question": {"en": "[JEE Adv] If |z − (8 + -6i)| ≤ 1, maximum value of |z − (1 + -10i)| is:", "hi": "[JEE Adv] यदि |z − (8 + -6i)| ≤ 1 हो, तो |z − (1 + -10i)| का अधिकतम मान है:"}, "options": [{"en": "12.06", "hi": "12.06"}, {"en": "7.06", "hi": "7.06"}, {"en": "8.06", "hi": "8.06"}, {"en": "9.06", "hi": "9.06"}]}, {"id": "maths-continuity-and-differentiability_Q167", "difficulty": "hard", "question": {"en": "[Olympiad] Find the remainder when 3^329 is divided by prime 7:", "hi": "[ओलंपियाड] 3^329 को अभाज्य 7 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "0", "hi": "0"}, {"en": "5", "hi": "5"}, {"en": "6", "hi": "6"}, {"en": "1", "hi": "1"}]}, {"id": "maths-continuity-and-differentiability_Q168", "difficulty": "hard", "question": {"en": "[JEE Main] For parabola y² = 124x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 124x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "124, (0, 31)", "hi": "124, (0, 31)"}, {"en": "124, (31, 0)", "hi": "124, (31, 0)"}, {"en": "31, (124, 0)", "hi": "31, (124, 0)"}, {"en": "62, (31, 0)", "hi": "62, (31, 0)"}]}, {"id": "maths-continuity-and-differentiability_Q169", "difficulty": "hard", "question": {"en": "[JEE Main] Number of ways to choose 4 objects from 15 distinct items is:", "hi": "[JEE Main] 15 भिन्न वस्तुओं में से 4 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "32760", "hi": "32760"}, {"en": "1365", "hi": "1365"}, {"en": "1361", "hi": "1361"}, {"en": "1380", "hi": "1380"}]}, {"id": "maths-continuity-and-differentiability_Q170", "difficulty": "hard", "question": {"en": "[JEE Adv] If |z − (-2 + 2i)| ≤ 6, maximum value of |z − (10 + -4i)| is:", "hi": "[JEE Adv] यदि |z − (-2 + 2i)| ≤ 6 हो, तो |z − (10 + -4i)| का अधिकतम मान है:"}, "options": [{"en": "22.42", "hi": "22.42"}, {"en": "19.42", "hi": "19.42"}, {"en": "7.42", "hi": "7.42"}, {"en": "13.42", "hi": "13.42"}]}, {"id": "maths-continuity-and-differentiability_Q171", "difficulty": "hard", "question": {"en": "[Olympiad] Find the remainder when 3^116 is divided by prime 7:", "hi": "[ओलंपियाड] 3^116 को अभाज्य 7 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "4", "hi": "4"}, {"en": "5", "hi": "5"}, {"en": "2", "hi": "2"}, {"en": "3", "hi": "3"}]}, {"id": "maths-continuity-and-differentiability_Q172", "difficulty": "hard", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 5 dividing (26^625 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (26^625 − 1) को विभाजित करने वाली 5 की अधिकतम घात है:"}, "options": [{"en": "8", "hi": "8"}, {"en": "7", "hi": "7"}, {"en": "6", "hi": "6"}, {"en": "5", "hi": "5"}]}, {"id": "maths-continuity-and-differentiability_Q173", "difficulty": "hard", "question": {"en": "[JEE Adv] If |z − (-10 + 10i)| ≤ 4, maximum value of |z − (-2 + -10i)| is:", "hi": "[JEE Adv] यदि |z − (-10 + 10i)| ≤ 4 हो, तो |z − (-2 + -10i)| का अधिकतम मान है:"}, "options": [{"en": "28.54", "hi": "28.54"}, {"en": "21.54", "hi": "21.54"}, {"en": "17.54", "hi": "17.54"}, {"en": "25.54", "hi": "25.54"}]}, {"id": "maths-continuity-and-differentiability_Q174", "difficulty": "hard", "question": {"en": "[Olympiad] Find the remainder when 8^724 is divided by prime 17:", "hi": "[ओलंपियाड] 8^724 को अभाज्य 17 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "16", "hi": "16"}, {"en": "0", "hi": "0"}, {"en": "1", "hi": "1"}, {"en": "2", "hi": "2"}]}, {"id": "maths-continuity-and-differentiability_Q175", "difficulty": "hard", "question": {"en": "[JEE Main] For parabola y² = 132x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 132x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "132, (0, 33)", "hi": "132, (0, 33)"}, {"en": "66, (33, 0)", "hi": "66, (33, 0)"}, {"en": "132, (33, 0)", "hi": "132, (33, 0)"}, {"en": "33, (132, 0)", "hi": "33, (132, 0)"}]}, {"id": "maths-continuity-and-differentiability_Q176", "difficulty": "hard", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 3 dividing (13^81 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (13^81 − 1) को विभाजित करने वाली 3 की अधिकतम घात है:"}, "options": [{"en": "6", "hi": "6"}, {"en": "4", "hi": "4"}, {"en": "7", "hi": "7"}, {"en": "5", "hi": "5"}]}, {"id": "maths-continuity-and-differentiability_Q177", "difficulty": "hard", "question": {"en": "[JEE Main] Number of ways to choose 6 objects from 12 distinct items is:", "hi": "[JEE Main] 12 भिन्न वस्तुओं में से 6 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "924", "hi": "924"}, {"en": "918", "hi": "918"}, {"en": "665280", "hi": "665280"}, {"en": "936", "hi": "936"}]}, {"id": "maths-continuity-and-differentiability_Q178", "difficulty": "hard", "question": {"en": "[JEE Adv] If |z − (-12 + 1i)| ≤ 1, maximum value of |z − (1 + -10i)| is:", "hi": "[JEE Adv] यदि |z − (-12 + 1i)| ≤ 1 हो, तो |z − (1 + -10i)| का अधिकतम मान है:"}, "options": [{"en": "18.03", "hi": "18.03"}, {"en": "16.03", "hi": "16.03"}, {"en": "17.03", "hi": "17.03"}, {"en": "21.03", "hi": "21.03"}]}, {"id": "maths-continuity-and-differentiability_Q179", "difficulty": "hard", "question": {"en": "[Olympiad] Find the remainder when 2^236 is divided by prime 13:", "hi": "[ओलंपियाड] 2^236 को अभाज्य 13 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "12", "hi": "12"}, {"en": "10", "hi": "10"}, {"en": "9", "hi": "9"}, {"en": "11", "hi": "11"}]}, {"id": "maths-continuity-and-differentiability_Q180", "difficulty": "hard", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 5 dividing (21^5 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (21^5 − 1) को विभाजित करने वाली 5 की अधिकतम घात है:"}, "options": [{"en": "1", "hi": "1"}, {"en": "2", "hi": "2"}, {"en": "4", "hi": "4"}, {"en": "3", "hi": "3"}]}, {"id": "maths-continuity-and-differentiability_Q181", "difficulty": "hard", "question": {"en": "[JEE Adv] If |z − (8 + -4i)| ≤ 1, maximum value of |z − (-2 + 1i)| is:", "hi": "[JEE Adv] यदि |z − (8 + -4i)| ≤ 1 हो, तो |z − (-2 + 1i)| का अधिकतम मान है:"}, "options": [{"en": "10.18", "hi": "10.18"}, {"en": "12.18", "hi": "12.18"}, {"en": "15.18", "hi": "15.18"}, {"en": "11.18", "hi": "11.18"}]}, {"id": "maths-continuity-and-differentiability_Q182", "difficulty": "hard", "question": {"en": "[Olympiad] Find the remainder when 7^821 is divided by prime 13:", "hi": "[ओलंपियाड] 7^821 को अभाज्य 13 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "12", "hi": "12"}, {"en": "11", "hi": "11"}, {"en": "0", "hi": "0"}, {"en": "1", "hi": "1"}]}, {"id": "maths-continuity-and-differentiability_Q183", "difficulty": "hard", "question": {"en": "[JEE Main] For parabola y² = 156x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 156x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "156, (39, 0)", "hi": "156, (39, 0)"}, {"en": "39, (156, 0)", "hi": "39, (156, 0)"}, {"en": "78, (39, 0)", "hi": "78, (39, 0)"}, {"en": "156, (0, 39)", "hi": "156, (0, 39)"}]}, {"id": "maths-continuity-and-differentiability_Q184", "difficulty": "hard", "question": {"en": "[JEE Main] Number of ways to choose 4 objects from 17 distinct items is:", "hi": "[JEE Main] 17 भिन्न वस्तुओं में से 4 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "2376", "hi": "2376"}, {"en": "2397", "hi": "2397"}, {"en": "2380", "hi": "2380"}, {"en": "57120", "hi": "57120"}]}, {"id": "maths-continuity-and-differentiability_Q185", "difficulty": "hard", "question": {"en": "[JEE Adv] If |z − (-12 + 2i)| ≤ 6, maximum value of |z − (-9 + 10i)| is:", "hi": "[JEE Adv] यदि |z − (-12 + 2i)| ≤ 6 हो, तो |z − (-9 + 10i)| का अधिकतम मान है:"}, "options": [{"en": "2.54", "hi": "2.54"}, {"en": "8.54", "hi": "8.54"}, {"en": "17.54", "hi": "17.54"}, {"en": "14.54", "hi": "14.54"}]}, {"id": "maths-continuity-and-differentiability_Q186", "difficulty": "hard", "question": {"en": "[Olympiad] Find the remainder when 2^134 is divided by prime 7:", "hi": "[ओलंपियाड] 2^134 को अभाज्य 7 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "4", "hi": "4"}, {"en": "5", "hi": "5"}, {"en": "6", "hi": "6"}, {"en": "0", "hi": "0"}]}, {"id": "maths-continuity-and-differentiability_Q187", "difficulty": "hard", "question": {"en": "[JEE Main] For parabola y² = 164x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 164x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "164, (41, 0)", "hi": "164, (41, 0)"}, {"en": "41, (164, 0)", "hi": "41, (164, 0)"}, {"en": "82, (41, 0)", "hi": "82, (41, 0)"}, {"en": "164, (0, 41)", "hi": "164, (0, 41)"}]}, {"id": "maths-continuity-and-differentiability_Q188", "difficulty": "hard", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 7 dividing (36^49 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (36^49 − 1) को विभाजित करने वाली 7 की अधिकतम घात है:"}, "options": [{"en": "3", "hi": "3"}, {"en": "5", "hi": "5"}, {"en": "4", "hi": "4"}, {"en": "2", "hi": "2"}]}, {"id": "maths-continuity-and-differentiability_Q189", "difficulty": "hard", "question": {"en": "[JEE Adv] If |z − (12 + 1i)| ≤ 5, maximum value of |z − (1 + -8i)| is:", "hi": "[JEE Adv] यदि |z − (12 + 1i)| ≤ 5 हो, तो |z − (1 + -8i)| का अधिकतम मान है:"}, "options": [{"en": "14.21", "hi": "14.21"}, {"en": "9.21", "hi": "9.21"}, {"en": "19.21", "hi": "19.21"}, {"en": "22.21", "hi": "22.21"}]}, {"id": "maths-continuity-and-differentiability_Q190", "difficulty": "hard", "question": {"en": "[Olympiad] Find the remainder when 6^332 is divided by prime 7:", "hi": "[ओलंपियाड] 6^332 को अभाज्य 7 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "1", "hi": "1"}, {"en": "2", "hi": "2"}, {"en": "3", "hi": "3"}, {"en": "4", "hi": "4"}]}, {"id": "maths-continuity-and-differentiability_Q191", "difficulty": "hard", "question": {"en": "[JEE Adv] Evaluate lim(x→0) [tan(2x) − sin(2x)] / x³:", "hi": "[JEE Adv] lim(x→0) [tan(2x) − sin(2x)] / x³ का मान है:"}, "options": [{"en": "1.0", "hi": "1.0"}, {"en": "8", "hi": "8"}, {"en": "1.33", "hi": "1.33"}, {"en": "4.0", "hi": "4.0"}]}, {"id": "maths-continuity-and-differentiability_Q192", "difficulty": "hard", "question": {"en": "[JEE Main] For parabola y² = 76x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 76x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "19, (76, 0)", "hi": "19, (76, 0)"}, {"en": "38, (19, 0)", "hi": "38, (19, 0)"}, {"en": "76, (19, 0)", "hi": "76, (19, 0)"}, {"en": "76, (0, 19)", "hi": "76, (0, 19)"}]}, {"id": "maths-continuity-and-differentiability_Q193", "difficulty": "hard", "question": {"en": "[JEE Main] Number of ways to choose 5 objects from 9 distinct items is:", "hi": "[JEE Main] 9 भिन्न वस्तुओं में से 5 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "15120", "hi": "15120"}, {"en": "126", "hi": "126"}, {"en": "121", "hi": "121"}, {"en": "135", "hi": "135"}]}, {"id": "maths-continuity-and-differentiability_Q194", "difficulty": "hard", "question": {"en": "[JEE Adv] If |z − (3 + -4i)| ≤ 2, maximum value of |z − (-6 + -8i)| is:", "hi": "[JEE Adv] यदि |z − (3 + -4i)| ≤ 2 हो, तो |z − (-6 + -8i)| का अधिकतम मान है:"}, "options": [{"en": "7.85", "hi": "7.85"}, {"en": "11.85", "hi": "11.85"}, {"en": "9.85", "hi": "9.85"}, {"en": "14.85", "hi": "14.85"}]}, {"id": "maths-continuity-and-differentiability_Q195", "difficulty": "hard", "question": {"en": "[Olympiad] Find the remainder when 2^161 is divided by prime 11:", "hi": "[ओलंपियाड] 2^161 को अभाज्य 11 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "5", "hi": "5"}, {"en": "4", "hi": "4"}, {"en": "2", "hi": "2"}, {"en": "3", "hi": "3"}]}, {"id": "maths-continuity-and-differentiability_Q196", "difficulty": "hard", "question": {"en": "[JEE Adv] Evaluate lim(x→0) [tan(4x) − sin(4x)] / x³:", "hi": "[JEE Adv] lim(x→0) [tan(4x) − sin(4x)] / x³ का मान है:"}, "options": [{"en": "64", "hi": "64"}, {"en": "2.0", "hi": "2.0"}, {"en": "32.0", "hi": "32.0"}, {"en": "10.67", "hi": "10.67"}]}, {"id": "maths-continuity-and-differentiability_Q197", "difficulty": "hard", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 3 dividing (7^27 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (7^27 − 1) को विभाजित करने वाली 3 की अधिकतम घात है:"}, "options": [{"en": "4", "hi": "4"}, {"en": "5", "hi": "5"}, {"en": "6", "hi": "6"}, {"en": "3", "hi": "3"}]}, {"id": "maths-continuity-and-differentiability_Q198", "difficulty": "hard", "question": {"en": "[JEE Adv] If |z − (1 + -10i)| ≤ 5, maximum value of |z − (4 + -10i)| is:", "hi": "[JEE Adv] यदि |z − (1 + -10i)| ≤ 5 हो, तो |z − (4 + -10i)| का अधिकतम मान है:"}, "options": [{"en": "2.0", "hi": "2.0"}, {"en": "11.0", "hi": "11.0"}, {"en": "8.0", "hi": "8.0"}, {"en": "3.0", "hi": "3.0"}]}, {"id": "maths-continuity-and-differentiability_Q199", "difficulty": "hard", "question": {"en": "[Olympiad] Find the remainder when 2^461 is divided by prime 7:", "hi": "[ओलंपियाड] 2^461 को अभाज्य 7 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "4", "hi": "4"}, {"en": "5", "hi": "5"}, {"en": "0", "hi": "0"}, {"en": "6", "hi": "6"}]}, {"id": "maths-continuity-and-differentiability_Q200", "difficulty": "hard", "question": {"en": "[JEE Main] For parabola y² = 136x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 136x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "34, (136, 0)", "hi": "34, (136, 0)"}, {"en": "68, (34, 0)", "hi": "68, (34, 0)"}, {"en": "136, (0, 34)", "hi": "136, (0, 34)"}, {"en": "136, (34, 0)", "hi": "136, (34, 0)"}]}, {"id": "maths-continuity-and-differentiability_Q201", "difficulty": "hard", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 7 dividing (15^2401 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (15^2401 − 1) को विभाजित करने वाली 7 की अधिकतम घात है:"}, "options": [{"en": "4", "hi": "4"}, {"en": "5", "hi": "5"}, {"en": "7", "hi": "7"}, {"en": "6", "hi": "6"}]}, {"id": "maths-continuity-and-differentiability_Q202", "difficulty": "hard", "question": {"en": "[JEE Adv] If |z − (9 + -2i)| ≤ 4, maximum value of |z − (-7 + 5i)| is:", "hi": "[JEE Adv] यदि |z − (9 + -2i)| ≤ 4 हो, तो |z − (-7 + 5i)| का अधिकतम मान है:"}, "options": [{"en": "17.46", "hi": "17.46"}, {"en": "24.46", "hi": "24.46"}, {"en": "13.46", "hi": "13.46"}, {"en": "21.46", "hi": "21.46"}]}, {"id": "maths-continuity-and-differentiability_Q203", "difficulty": "hard", "question": {"en": "[Olympiad] Find the remainder when 4^445 is divided by prime 7:", "hi": "[ओलंपियाड] 4^445 को अभाज्य 7 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "6", "hi": "6"}, {"en": "5", "hi": "5"}, {"en": "4", "hi": "4"}, {"en": "0", "hi": "0"}]}, {"id": "maths-continuity-and-differentiability_Q204", "difficulty": "hard", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 3 dividing (10^3 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (10^3 − 1) को विभाजित करने वाली 3 की अधिकतम घात है:"}, "options": [{"en": "4", "hi": "4"}, {"en": "2", "hi": "2"}, {"en": "3", "hi": "3"}, {"en": "5", "hi": "5"}]}, {"id": "maths-continuity-and-differentiability_Q205", "difficulty": "hard", "question": {"en": "[JEE Adv] If |z − (-2 + -1i)| ≤ 3, maximum value of |z − (12 + 11i)| is:", "hi": "[JEE Adv] यदि |z − (-2 + -1i)| ≤ 3 हो, तो |z − (12 + 11i)| का अधिकतम मान है:"}, "options": [{"en": "15.44", "hi": "15.44"}, {"en": "21.44", "hi": "21.44"}, {"en": "24.44", "hi": "24.44"}, {"en": "18.44", "hi": "18.44"}]}, {"id": "maths-continuity-and-differentiability_Q206", "difficulty": "hard", "question": {"en": "[Olympiad] Find the remainder when 2^281 is divided by prime 5:", "hi": "[ओलंपियाड] 2^281 को अभाज्य 5 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "4", "hi": "4"}, {"en": "3", "hi": "3"}, {"en": "2", "hi": "2"}, {"en": "0", "hi": "0"}]}, {"id": "maths-continuity-and-differentiability_Q207", "difficulty": "hard", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 3 dividing (4^81 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (4^81 − 1) को विभाजित करने वाली 3 की अधिकतम घात है:"}, "options": [{"en": "5", "hi": "5"}, {"en": "7", "hi": "7"}, {"en": "6", "hi": "6"}, {"en": "4", "hi": "4"}]}, {"id": "maths-continuity-and-differentiability_Q208", "difficulty": "hard", "question": {"en": "[JEE Main] Number of ways to choose 4 objects from 13 distinct items is:", "hi": "[JEE Main] 13 भिन्न वस्तुओं में से 4 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "728", "hi": "728"}, {"en": "711", "hi": "711"}, {"en": "17160", "hi": "17160"}, {"en": "715", "hi": "715"}]}, {"id": "maths-continuity-and-differentiability_Q209", "difficulty": "hard", "question": {"en": "[JEE Adv] If |z − (8 + -6i)| ≤ 2, maximum value of |z − (-2 + -5i)| is:", "hi": "[JEE Adv] यदि |z − (8 + -6i)| ≤ 2 हो, तो |z − (-2 + -5i)| का अधिकतम मान है:"}, "options": [{"en": "10.05", "hi": "10.05"}, {"en": "15.05", "hi": "15.05"}, {"en": "12.05", "hi": "12.05"}, {"en": "8.05", "hi": "8.05"}]}, {"id": "maths-continuity-and-differentiability_Q210", "difficulty": "hard", "question": {"en": "[Olympiad] Find the remainder when 9^253 is divided by prime 13:", "hi": "[ओलंपियाड] 9^253 को अभाज्य 13 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "9", "hi": "9"}, {"en": "12", "hi": "12"}, {"en": "10", "hi": "10"}, {"en": "11", "hi": "11"}]}, {"id": "maths-continuity-and-differentiability_Q211", "difficulty": "olympiad", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 11 dividing (23^11 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (23^11 − 1) को विभाजित करने वाली 11 की अधिकतम घात है:"}, "options": [{"en": "4", "hi": "4"}, {"en": "2", "hi": "2"}, {"en": "3", "hi": "3"}, {"en": "1", "hi": "1"}]}, {"id": "maths-continuity-and-differentiability_Q212", "difficulty": "olympiad", "question": {"en": "[JEE Adv] If |z − (-4 + -7i)| ≤ 6, maximum value of |z − (-7 + -4i)| is:", "hi": "[JEE Adv] यदि |z − (-4 + -7i)| ≤ 6 हो, तो |z − (-7 + -4i)| का अधिकतम मान है:"}, "options": [{"en": "1.76", "hi": "1.76"}, {"en": "10.24", "hi": "10.24"}, {"en": "13.24", "hi": "13.24"}, {"en": "4.24", "hi": "4.24"}]}, {"id": "maths-continuity-and-differentiability_Q213", "difficulty": "olympiad", "question": {"en": "[Olympiad] Find the remainder when 3^151 is divided by prime 7:", "hi": "[ओलंपियाड] 3^151 को अभाज्य 7 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "5", "hi": "5"}, {"en": "6", "hi": "6"}, {"en": "4", "hi": "4"}, {"en": "3", "hi": "3"}]}, {"id": "maths-continuity-and-differentiability_Q214", "difficulty": "olympiad", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 11 dividing (34^1331 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (34^1331 − 1) को विभाजित करने वाली 11 की अधिकतम घात है:"}, "options": [{"en": "5", "hi": "5"}, {"en": "6", "hi": "6"}, {"en": "3", "hi": "3"}, {"en": "4", "hi": "4"}]}, {"id": "maths-continuity-and-differentiability_Q215", "difficulty": "olympiad", "question": {"en": "[JEE Main] Number of ways to choose 2 objects from 13 distinct items is:", "hi": "[JEE Main] 13 भिन्न वस्तुओं में से 2 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "78", "hi": "78"}, {"en": "76", "hi": "76"}, {"en": "156", "hi": "156"}, {"en": "91", "hi": "91"}]}, {"id": "maths-continuity-and-differentiability_Q216", "difficulty": "olympiad", "question": {"en": "[JEE Adv] If |z − (-1 + 12i)| ≤ 3, maximum value of |z − (-11 + -4i)| is:", "hi": "[JEE Adv] यदि |z − (-1 + 12i)| ≤ 3 हो, तो |z − (-11 + -4i)| का अधिकतम मान है:"}, "options": [{"en": "21.87", "hi": "21.87"}, {"en": "24.87", "hi": "24.87"}, {"en": "18.87", "hi": "18.87"}, {"en": "15.87", "hi": "15.87"}]}, {"id": "maths-continuity-and-differentiability_Q217", "difficulty": "olympiad", "question": {"en": "[Olympiad] Find the remainder when 3^195 is divided by prime 7:", "hi": "[ओलंपियाड] 3^195 को अभाज्य 7 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "1", "hi": "1"}, {"en": "6", "hi": "6"}, {"en": "2", "hi": "2"}, {"en": "0", "hi": "0"}]}, {"id": "maths-continuity-and-differentiability_Q218", "difficulty": "olympiad", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 5 dividing (21^25 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (21^25 − 1) को विभाजित करने वाली 5 की अधिकतम घात है:"}, "options": [{"en": "5", "hi": "5"}, {"en": "2", "hi": "2"}, {"en": "4", "hi": "4"}, {"en": "3", "hi": "3"}]}, {"id": "maths-continuity-and-differentiability_Q219", "difficulty": "olympiad", "question": {"en": "[JEE Main] Number of ways to choose 7 objects from 14 distinct items is:", "hi": "[JEE Main] 14 भिन्न वस्तुओं में से 7 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "17297280", "hi": "17297280"}, {"en": "3432", "hi": "3432"}, {"en": "3446", "hi": "3446"}, {"en": "3425", "hi": "3425"}]}, {"id": "maths-continuity-and-differentiability_Q220", "difficulty": "olympiad", "question": {"en": "[JEE Adv] If |z − (-3 + -8i)| ≤ 5, maximum value of |z − (-11 + -9i)| is:", "hi": "[JEE Adv] यदि |z − (-3 + -8i)| ≤ 5 हो, तो |z − (-11 + -9i)| का अधिकतम मान है:"}, "options": [{"en": "16.06", "hi": "16.06"}, {"en": "13.06", "hi": "13.06"}, {"en": "8.06", "hi": "8.06"}, {"en": "3.06", "hi": "3.06"}]}, {"id": "maths-continuity-and-differentiability_Q221", "difficulty": "olympiad", "question": {"en": "[Olympiad] Find the remainder when 2^537 is divided by prime 11:", "hi": "[ओलंपियाड] 2^537 को अभाज्य 11 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "8", "hi": "8"}, {"en": "7", "hi": "7"}, {"en": "9", "hi": "9"}, {"en": "10", "hi": "10"}]}, {"id": "maths-continuity-and-differentiability_Q222", "difficulty": "olympiad", "question": {"en": "[JEE Main] Number of ways to choose 2 objects from 12 distinct items is:", "hi": "[JEE Main] 12 भिन्न वस्तुओं में से 2 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "132", "hi": "132"}, {"en": "66", "hi": "66"}, {"en": "78", "hi": "78"}, {"en": "64", "hi": "64"}]}, {"id": "maths-continuity-and-differentiability_Q223", "difficulty": "olympiad", "question": {"en": "[JEE Adv] If |z − (11 + 4i)| ≤ 6, maximum value of |z − (8 + 6i)| is:", "hi": "[JEE Adv] यदि |z − (11 + 4i)| ≤ 6 हो, तो |z − (8 + 6i)| का अधिकतम मान है:"}, "options": [{"en": "9.61", "hi": "9.61"}, {"en": "2.39", "hi": "2.39"}, {"en": "3.61", "hi": "3.61"}, {"en": "12.61", "hi": "12.61"}]}, {"id": "maths-continuity-and-differentiability_Q224", "difficulty": "olympiad", "question": {"en": "[Olympiad] Find the remainder when 4^388 is divided by prime 11:", "hi": "[ओलंपियाड] 4^388 को अभाज्य 11 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "9", "hi": "9"}, {"en": "1", "hi": "1"}, {"en": "10", "hi": "10"}, {"en": "0", "hi": "0"}]}, {"id": "maths-continuity-and-differentiability_Q225", "difficulty": "olympiad", "question": {"en": "[JEE Main] For parabola y² = 60x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 60x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "30, (15, 0)", "hi": "30, (15, 0)"}, {"en": "15, (60, 0)", "hi": "15, (60, 0)"}, {"en": "60, (15, 0)", "hi": "60, (15, 0)"}, {"en": "60, (0, 15)", "hi": "60, (0, 15)"}]}, {"id": "maths-continuity-and-differentiability_Q226", "difficulty": "olympiad", "question": {"en": "[JEE Main] Number of ways to choose 3 objects from 12 distinct items is:", "hi": "[JEE Main] 12 भिन्न वस्तुओं में से 3 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "217", "hi": "217"}, {"en": "220", "hi": "220"}, {"en": "232", "hi": "232"}, {"en": "1320", "hi": "1320"}]}, {"id": "maths-continuity-and-differentiability_Q227", "difficulty": "olympiad", "question": {"en": "[JEE Adv] If |z − (11 + 1i)| ≤ 2, maximum value of |z − (-1 + 12i)| is:", "hi": "[JEE Adv] यदि |z − (11 + 1i)| ≤ 2 हो, तो |z − (-1 + 12i)| का अधिकतम मान है:"}, "options": [{"en": "21.28", "hi": "21.28"}, {"en": "18.28", "hi": "18.28"}, {"en": "16.28", "hi": "16.28"}, {"en": "14.28", "hi": "14.28"}]}, {"id": "maths-continuity-and-differentiability_Q228", "difficulty": "olympiad", "question": {"en": "[Olympiad] Find the remainder when 8^968 is divided by prime 17:", "hi": "[ओलंपियाड] 8^968 को अभाज्य 17 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "4", "hi": "4"}, {"en": "1", "hi": "1"}, {"en": "2", "hi": "2"}, {"en": "3", "hi": "3"}]}, {"id": "maths-continuity-and-differentiability_Q229", "difficulty": "olympiad", "question": {"en": "[JEE Main] For parabola y² = 180x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 180x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "45, (180, 0)", "hi": "45, (180, 0)"}, {"en": "180, (45, 0)", "hi": "180, (45, 0)"}, {"en": "180, (0, 45)", "hi": "180, (0, 45)"}, {"en": "90, (45, 0)", "hi": "90, (45, 0)"}]}, {"id": "maths-continuity-and-differentiability_Q230", "difficulty": "olympiad", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 5 dividing (6^125 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (6^125 − 1) को विभाजित करने वाली 5 की अधिकतम घात है:"}, "options": [{"en": "4", "hi": "4"}, {"en": "5", "hi": "5"}, {"en": "3", "hi": "3"}, {"en": "6", "hi": "6"}]}, {"id": "maths-continuity-and-differentiability_Q231", "difficulty": "olympiad", "question": {"en": "[JEE Main] Number of ways to choose 3 objects from 16 distinct items is:", "hi": "[JEE Main] 16 भिन्न वस्तुओं में से 3 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "576", "hi": "576"}, {"en": "557", "hi": "557"}, {"en": "3360", "hi": "3360"}, {"en": "560", "hi": "560"}]}, {"id": "maths-continuity-and-differentiability_Q232", "difficulty": "olympiad", "question": {"en": "[JEE Adv] If |z − (12 + 8i)| ≤ 1, maximum value of |z − (-9 + -3i)| is:", "hi": "[JEE Adv] यदि |z − (12 + 8i)| ≤ 1 हो, तो |z − (-9 + -3i)| का अधिकतम मान है:"}, "options": [{"en": "22.71", "hi": "22.71"}, {"en": "24.71", "hi": "24.71"}, {"en": "23.71", "hi": "23.71"}, {"en": "27.71", "hi": "27.71"}]}, {"id": "maths-continuity-and-differentiability_Q233", "difficulty": "olympiad", "question": {"en": "[Olympiad] Find the remainder when 4^185 is divided by prime 5:", "hi": "[ओलंपियाड] 4^185 को अभाज्य 5 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "0", "hi": "0"}, {"en": "2", "hi": "2"}, {"en": "4", "hi": "4"}, {"en": "1", "hi": "1"}]}, {"id": "maths-continuity-and-differentiability_Q234", "difficulty": "olympiad", "question": {"en": "[JEE Main] For parabola y² = 12x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 12x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "12, (0, 3)", "hi": "12, (0, 3)"}, {"en": "3, (12, 0)", "hi": "3, (12, 0)"}, {"en": "6, (3, 0)", "hi": "6, (3, 0)"}, {"en": "12, (3, 0)", "hi": "12, (3, 0)"}]}, {"id": "maths-continuity-and-differentiability_Q235", "difficulty": "olympiad", "question": {"en": "[JEE Adv] If |z − (7 + 11i)| ≤ 2, maximum value of |z − (-5 + 11i)| is:", "hi": "[JEE Adv] यदि |z − (7 + 11i)| ≤ 2 हो, तो |z − (-5 + 11i)| का अधिकतम मान है:"}, "options": [{"en": "12.0", "hi": "12.0"}, {"en": "17.0", "hi": "17.0"}, {"en": "14.0", "hi": "14.0"}, {"en": "10.0", "hi": "10.0"}]}, {"id": "maths-continuity-and-differentiability_Q236", "difficulty": "olympiad", "question": {"en": "[Olympiad] Find the remainder when 3^343 is divided by prime 7:", "hi": "[ओलंपियाड] 3^343 को अभाज्य 7 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "4", "hi": "4"}, {"en": "3", "hi": "3"}, {"en": "5", "hi": "5"}, {"en": "6", "hi": "6"}]}, {"id": "maths-continuity-and-differentiability_Q237", "difficulty": "olympiad", "question": {"en": "[JEE Main] For parabola y² = 24x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 24x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "6, (24, 0)", "hi": "6, (24, 0)"}, {"en": "24, (0, 6)", "hi": "24, (0, 6)"}, {"en": "12, (6, 0)", "hi": "12, (6, 0)"}, {"en": "24, (6, 0)", "hi": "24, (6, 0)"}]}, {"id": "maths-continuity-and-differentiability_Q238", "difficulty": "olympiad", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 3 dividing (16^27 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (16^27 − 1) को विभाजित करने वाली 3 की अधिकतम घात है:"}, "options": [{"en": "5", "hi": "5"}, {"en": "3", "hi": "3"}, {"en": "4", "hi": "4"}, {"en": "6", "hi": "6"}]}, {"id": "maths-continuity-and-differentiability_Q239", "difficulty": "olympiad", "question": {"en": "[JEE Main] Number of ways to choose 4 objects from 14 distinct items is:", "hi": "[JEE Main] 14 भिन्न वस्तुओं में से 4 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "1001", "hi": "1001"}, {"en": "1015", "hi": "1015"}, {"en": "997", "hi": "997"}, {"en": "24024", "hi": "24024"}]}, {"id": "maths-continuity-and-differentiability_Q240", "difficulty": "olympiad", "question": {"en": "[JEE Adv] If |z − (-9 + -5i)| ≤ 5, maximum value of |z − (2 + -5i)| is:", "hi": "[JEE Adv] यदि |z − (-9 + -5i)| ≤ 5 हो, तो |z − (2 + -5i)| का अधिकतम मान है:"}, "options": [{"en": "6.0", "hi": "6.0"}, {"en": "16.0", "hi": "16.0"}, {"en": "19.0", "hi": "19.0"}, {"en": "11.0", "hi": "11.0"}]}, {"id": "maths-continuity-and-differentiability_Q241", "difficulty": "olympiad", "question": {"en": "[Olympiad] Find the remainder when 3^129 is divided by prime 11:", "hi": "[ओलंपियाड] 3^129 को अभाज्य 11 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "4", "hi": "4"}, {"en": "5", "hi": "5"}, {"en": "6", "hi": "6"}, {"en": "7", "hi": "7"}]}, {"id": "maths-continuity-and-differentiability_Q242", "difficulty": "olympiad", "question": {"en": "[JEE Main] Number of ways to choose 2 objects from 17 distinct items is:", "hi": "[JEE Main] 17 भिन्न वस्तुओं में से 2 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "153", "hi": "153"}, {"en": "136", "hi": "136"}, {"en": "272", "hi": "272"}, {"en": "134", "hi": "134"}]}, {"id": "maths-continuity-and-differentiability_Q243", "difficulty": "olympiad", "question": {"en": "[JEE Adv] If |z − (-7 + -11i)| ≤ 6, maximum value of |z − (-2 + -3i)| is:", "hi": "[JEE Adv] यदि |z − (-7 + -11i)| ≤ 6 हो, तो |z − (-2 + -3i)| का अधिकतम मान है:"}, "options": [{"en": "15.43", "hi": "15.43"}, {"en": "3.43", "hi": "3.43"}, {"en": "9.43", "hi": "9.43"}, {"en": "18.43", "hi": "18.43"}]}, {"id": "maths-continuity-and-differentiability_Q244", "difficulty": "olympiad", "question": {"en": "[Olympiad] Find the remainder when 17^1027 is divided by prime 19:", "hi": "[ओलंपियाड] 17^1027 को अभाज्य 19 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "18", "hi": "18"}, {"en": "0", "hi": "0"}, {"en": "1", "hi": "1"}, {"en": "17", "hi": "17"}]}, {"id": "maths-continuity-and-differentiability_Q245", "difficulty": "olympiad", "question": {"en": "[JEE Main] Number of ways to choose 3 objects from 9 distinct items is:", "hi": "[JEE Main] 9 भिन्न वस्तुओं में से 3 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "81", "hi": "81"}, {"en": "93", "hi": "93"}, {"en": "84", "hi": "84"}, {"en": "504", "hi": "504"}]}, {"id": "maths-continuity-and-differentiability_Q246", "difficulty": "olympiad", "question": {"en": "[JEE Adv] If |z − (-2 + -2i)| ≤ 6, maximum value of |z − (2 + -12i)| is:", "hi": "[JEE Adv] यदि |z − (-2 + -2i)| ≤ 6 हो, तो |z − (2 + -12i)| का अधिकतम मान है:"}, "options": [{"en": "4.77", "hi": "4.77"}, {"en": "16.77", "hi": "16.77"}, {"en": "10.77", "hi": "10.77"}, {"en": "19.77", "hi": "19.77"}]}, {"id": "maths-continuity-and-differentiability_Q247", "difficulty": "olympiad", "question": {"en": "[Olympiad] Find the remainder when 2^143 is divided by prime 7:", "hi": "[ओलंपियाड] 2^143 को अभाज्य 7 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "6", "hi": "6"}, {"en": "0", "hi": "0"}, {"en": "4", "hi": "4"}, {"en": "5", "hi": "5"}]}, {"id": "maths-continuity-and-differentiability_Q248", "difficulty": "olympiad", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 7 dividing (29^49 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (29^49 − 1) को विभाजित करने वाली 7 की अधिकतम घात है:"}, "options": [{"en": "3", "hi": "3"}, {"en": "4", "hi": "4"}, {"en": "2", "hi": "2"}, {"en": "5", "hi": "5"}]}, {"id": "maths-continuity-and-differentiability_Q249", "difficulty": "olympiad", "question": {"en": "[JEE Adv] If |z − (3 + 7i)| ≤ 5, maximum value of |z − (10 + 10i)| is:", "hi": "[JEE Adv] यदि |z − (3 + 7i)| ≤ 5 हो, तो |z − (10 + 10i)| का अधिकतम मान है:"}, "options": [{"en": "12.62", "hi": "12.62"}, {"en": "2.62", "hi": "2.62"}, {"en": "7.62", "hi": "7.62"}, {"en": "15.62", "hi": "15.62"}]}, {"id": "maths-continuity-and-differentiability_Q250", "difficulty": "olympiad", "question": {"en": "[Olympiad] Find the remainder when 2^842 is divided by prime 13:", "hi": "[ओलंपियाड] 2^842 को अभाज्य 13 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "6", "hi": "6"}, {"en": "5", "hi": "5"}, {"en": "7", "hi": "7"}, {"en": "4", "hi": "4"}]}, {"id": "maths-continuity-and-differentiability_Q251", "difficulty": "olympiad", "question": {"en": "[JEE Main] Number of ways to choose 2 objects from 15 distinct items is:", "hi": "[JEE Main] 15 भिन्न वस्तुओं में से 2 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "120", "hi": "120"}, {"en": "210", "hi": "210"}, {"en": "105", "hi": "105"}, {"en": "103", "hi": "103"}]}, {"id": "maths-continuity-and-differentiability_Q252", "difficulty": "olympiad", "question": {"en": "[JEE Adv] If |z − (7 + -9i)| ≤ 1, maximum value of |z − (-8 + 9i)| is:", "hi": "[JEE Adv] यदि |z − (7 + -9i)| ≤ 1 हो, तो |z − (-8 + 9i)| का अधिकतम मान है:"}, "options": [{"en": "24.43", "hi": "24.43"}, {"en": "27.43", "hi": "27.43"}, {"en": "22.43", "hi": "22.43"}, {"en": "23.43", "hi": "23.43"}]}, {"id": "maths-continuity-and-differentiability_Q253", "difficulty": "olympiad", "question": {"en": "[Olympiad] Find the remainder when 10^812 is divided by prime 17:", "hi": "[ओलंपियाड] 10^812 को अभाज्य 17 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "16", "hi": "16"}, {"en": "13", "hi": "13"}, {"en": "15", "hi": "15"}, {"en": "14", "hi": "14"}]}, {"id": "maths-continuity-and-differentiability_Q254", "difficulty": "olympiad", "question": {"en": "[JEE Main] Number of ways to choose 5 objects from 15 distinct items is:", "hi": "[JEE Main] 15 भिन्न वस्तुओं में से 5 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "3018", "hi": "3018"}, {"en": "360360", "hi": "360360"}, {"en": "2998", "hi": "2998"}, {"en": "3003", "hi": "3003"}]}, {"id": "maths-continuity-and-differentiability_Q255", "difficulty": "olympiad", "question": {"en": "[JEE Adv] If |z − (4 + 0i)| ≤ 1, maximum value of |z − (2 + 2i)| is:", "hi": "[JEE Adv] यदि |z − (4 + 0i)| ≤ 1 हो, तो |z − (2 + 2i)| का अधिकतम मान है:"}, "options": [{"en": "6.83", "hi": "6.83"}, {"en": "2.83", "hi": "2.83"}, {"en": "1.83", "hi": "1.83"}, {"en": "3.83", "hi": "3.83"}]}, {"id": "maths-continuity-and-differentiability_Q256", "difficulty": "olympiad", "question": {"en": "[Olympiad] Find the remainder when 9^1147 is divided by prime 19:", "hi": "[ओलंपियाड] 9^1147 को अभाज्य 19 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "8", "hi": "8"}, {"en": "7", "hi": "7"}, {"en": "9", "hi": "9"}, {"en": "6", "hi": "6"}]}, {"id": "maths-continuity-and-differentiability_Q257", "difficulty": "olympiad", "question": {"en": "[JEE Main] Number of ways to choose 2 objects from 8 distinct items is:", "hi": "[JEE Main] 8 भिन्न वस्तुओं में से 2 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "36", "hi": "36"}, {"en": "56", "hi": "56"}, {"en": "28", "hi": "28"}, {"en": "26", "hi": "26"}]}, {"id": "maths-continuity-and-differentiability_Q258", "difficulty": "olympiad", "question": {"en": "[JEE Adv] If |z − (8 + -5i)| ≤ 4, maximum value of |z − (-6 + -1i)| is:", "hi": "[JEE Adv] यदि |z − (8 + -5i)| ≤ 4 हो, तो |z − (-6 + -1i)| का अधिकतम मान है:"}, "options": [{"en": "21.56", "hi": "21.56"}, {"en": "10.56", "hi": "10.56"}, {"en": "14.56", "hi": "14.56"}, {"en": "18.56", "hi": "18.56"}]}, {"id": "maths-continuity-and-differentiability_Q259", "difficulty": "olympiad", "question": {"en": "[Olympiad] Find the remainder when 16^1192 is divided by prime 19:", "hi": "[ओलंपियाड] 16^1192 को अभाज्य 19 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "8", "hi": "8"}, {"en": "6", "hi": "6"}, {"en": "5", "hi": "5"}, {"en": "7", "hi": "7"}]}, {"id": "maths-continuity-and-differentiability_Q260", "difficulty": "olympiad", "question": {"en": "[JEE Main] Number of ways to choose 5 objects from 6 distinct items is:", "hi": "[JEE Main] 6 भिन्न वस्तुओं में से 5 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "1", "hi": "1"}, {"en": "6", "hi": "6"}, {"en": "12", "hi": "12"}, {"en": "720", "hi": "720"}]}, {"id": "maths-continuity-and-differentiability_Q261", "difficulty": "olympiad", "question": {"en": "[JEE Adv] If |z − (-2 + -9i)| ≤ 6, maximum value of |z − (-2 + -2i)| is:", "hi": "[JEE Adv] यदि |z − (-2 + -9i)| ≤ 6 हो, तो |z − (-2 + -2i)| का अधिकतम मान है:"}, "options": [{"en": "16.0", "hi": "16.0"}, {"en": "7.0", "hi": "7.0"}, {"en": "1.0", "hi": "1.0"}, {"en": "13.0", "hi": "13.0"}]}, {"id": "maths-continuity-and-differentiability_Q262", "difficulty": "olympiad", "question": {"en": "[Olympiad] Find the remainder when 5^674 is divided by prime 11:", "hi": "[ओलंपियाड] 5^674 को अभाज्य 11 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "9", "hi": "9"}, {"en": "1", "hi": "1"}, {"en": "10", "hi": "10"}, {"en": "0", "hi": "0"}]}, {"id": "maths-continuity-and-differentiability_Q263", "difficulty": "olympiad", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 11 dividing (12^1331 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (12^1331 − 1) को विभाजित करने वाली 11 की अधिकतम घात है:"}, "options": [{"en": "4", "hi": "4"}, {"en": "5", "hi": "5"}, {"en": "3", "hi": "3"}, {"en": "6", "hi": "6"}]}, {"id": "maths-continuity-and-differentiability_Q264", "difficulty": "olympiad", "question": {"en": "[JEE Main] Number of ways to choose 6 objects from 17 distinct items is:", "hi": "[JEE Main] 17 भिन्न वस्तुओं में से 6 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "12393", "hi": "12393"}, {"en": "12370", "hi": "12370"}, {"en": "8910720", "hi": "8910720"}, {"en": "12376", "hi": "12376"}]}, {"id": "maths-continuity-and-differentiability_Q265", "difficulty": "olympiad", "question": {"en": "[JEE Adv] If |z − (5 + -8i)| ≤ 4, maximum value of |z − (-5 + -3i)| is:", "hi": "[JEE Adv] यदि |z − (5 + -8i)| ≤ 4 हो, तो |z − (-5 + -3i)| का अधिकतम मान है:"}, "options": [{"en": "11.18", "hi": "11.18"}, {"en": "7.18", "hi": "7.18"}, {"en": "18.18", "hi": "18.18"}, {"en": "15.18", "hi": "15.18"}]}, {"id": "maths-continuity-and-differentiability_Q266", "difficulty": "olympiad", "question": {"en": "[Olympiad] Find the remainder when 5^590 is divided by prime 19:", "hi": "[ओलंपियाड] 5^590 को अभाज्य 19 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "12", "hi": "12"}, {"en": "9", "hi": "9"}, {"en": "11", "hi": "11"}, {"en": "10", "hi": "10"}]}, {"id": "maths-continuity-and-differentiability_Q267", "difficulty": "olympiad", "question": {"en": "[JEE Adv] If |z − (1 + -6i)| ≤ 5, maximum value of |z − (-4 + -2i)| is:", "hi": "[JEE Adv] यदि |z − (1 + -6i)| ≤ 5 हो, तो |z − (-4 + -2i)| का अधिकतम मान है:"}, "options": [{"en": "14.4", "hi": "14.4"}, {"en": "6.4", "hi": "6.4"}, {"en": "11.4", "hi": "11.4"}, {"en": "1.4", "hi": "1.4"}]}, {"id": "maths-continuity-and-differentiability_Q268", "difficulty": "olympiad", "question": {"en": "[Olympiad] Find the remainder when 5^55 is divided by prime 7:", "hi": "[ओलंपियाड] 5^55 को अभाज्य 7 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "1", "hi": "1"}, {"en": "0", "hi": "0"}, {"en": "6", "hi": "6"}, {"en": "5", "hi": "5"}]}, {"id": "maths-continuity-and-differentiability_Q269", "difficulty": "olympiad", "question": {"en": "[JEE Main] For parabola y² = 116x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 116x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "29, (116, 0)", "hi": "29, (116, 0)"}, {"en": "116, (0, 29)", "hi": "116, (0, 29)"}, {"en": "58, (29, 0)", "hi": "58, (29, 0)"}, {"en": "116, (29, 0)", "hi": "116, (29, 0)"}]}, {"id": "maths-continuity-and-differentiability_Q270", "difficulty": "olympiad", "question": {"en": "[JEE Adv] If |z − (-11 + -1i)| ≤ 6, maximum value of |z − (6 + -5i)| is:", "hi": "[JEE Adv] यदि |z − (-11 + -1i)| ≤ 6 हो, तो |z − (6 + -5i)| का अधिकतम मान है:"}, "options": [{"en": "17.46", "hi": "17.46"}, {"en": "11.46", "hi": "11.46"}, {"en": "23.46", "hi": "23.46"}, {"en": "26.46", "hi": "26.46"}]}, {"id": "maths-continuity-and-differentiability_Q271", "difficulty": "olympiad", "question": {"en": "[Olympiad] Find the remainder when 8^714 is divided by prime 11:", "hi": "[ओलंपियाड] 8^714 को अभाज्य 11 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "5", "hi": "5"}, {"en": "4", "hi": "4"}, {"en": "6", "hi": "6"}, {"en": "7", "hi": "7"}]}, {"id": "maths-continuity-and-differentiability_Q272", "difficulty": "olympiad", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 7 dividing (29^343 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (29^343 − 1) को विभाजित करने वाली 7 की अधिकतम घात है:"}, "options": [{"en": "6", "hi": "6"}, {"en": "3", "hi": "3"}, {"en": "4", "hi": "4"}, {"en": "5", "hi": "5"}]}, {"id": "maths-continuity-and-differentiability_Q273", "difficulty": "olympiad", "question": {"en": "[JEE Main] Number of ways to choose 4 objects from 6 distinct items is:", "hi": "[JEE Main] 6 भिन्न वस्तुओं में से 4 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "15", "hi": "15"}, {"en": "11", "hi": "11"}, {"en": "21", "hi": "21"}, {"en": "360", "hi": "360"}]}, {"id": "maths-continuity-and-differentiability_Q274", "difficulty": "olympiad", "question": {"en": "[JEE Adv] If |z − (-6 + -6i)| ≤ 5, maximum value of |z − (5 + -3i)| is:", "hi": "[JEE Adv] यदि |z − (-6 + -6i)| ≤ 5 हो, तो |z − (5 + -3i)| का अधिकतम मान है:"}, "options": [{"en": "16.4", "hi": "16.4"}, {"en": "6.4", "hi": "6.4"}, {"en": "19.4", "hi": "19.4"}, {"en": "11.4", "hi": "11.4"}]}, {"id": "maths-continuity-and-differentiability_Q275", "difficulty": "olympiad", "question": {"en": "[Olympiad] Find the remainder when 3^459 is divided by prime 7:", "hi": "[ओलंपियाड] 3^459 को अभाज्य 7 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "6", "hi": "6"}, {"en": "0", "hi": "0"}, {"en": "2", "hi": "2"}, {"en": "1", "hi": "1"}]}, {"id": "maths-continuity-and-differentiability_Q276", "difficulty": "olympiad", "question": {"en": "[JEE Adv] If |z − (8 + -10i)| ≤ 3, maximum value of |z − (7 + -4i)| is:", "hi": "[JEE Adv] यदि |z − (8 + -10i)| ≤ 3 हो, तो |z − (7 + -4i)| का अधिकतम मान है:"}, "options": [{"en": "3.08", "hi": "3.08"}, {"en": "9.08", "hi": "9.08"}, {"en": "6.08", "hi": "6.08"}, {"en": "12.08", "hi": "12.08"}]}, {"id": "maths-continuity-and-differentiability_Q277", "difficulty": "olympiad", "question": {"en": "[Olympiad] Find the remainder when 3^520 is divided by prime 13:", "hi": "[ओलंपियाड] 3^520 को अभाज्य 13 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "3", "hi": "3"}, {"en": "4", "hi": "4"}, {"en": "6", "hi": "6"}, {"en": "5", "hi": "5"}]}, {"id": "maths-continuity-and-differentiability_Q278", "difficulty": "olympiad", "question": {"en": "[JEE Main] For parabola y² = 140x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 140x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "70, (35, 0)", "hi": "70, (35, 0)"}, {"en": "140, (0, 35)", "hi": "140, (0, 35)"}, {"en": "35, (140, 0)", "hi": "35, (140, 0)"}, {"en": "140, (35, 0)", "hi": "140, (35, 0)"}]}, {"id": "maths-continuity-and-differentiability_Q279", "difficulty": "olympiad", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 7 dividing (8^343 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (8^343 − 1) को विभाजित करने वाली 7 की अधिकतम घात है:"}, "options": [{"en": "5", "hi": "5"}, {"en": "6", "hi": "6"}, {"en": "4", "hi": "4"}, {"en": "3", "hi": "3"}]}, {"id": "maths-continuity-and-differentiability_Q280", "difficulty": "olympiad", "question": {"en": "[JEE Main] Number of ways to choose 2 objects from 14 distinct items is:", "hi": "[JEE Main] 14 भिन्न वस्तुओं में से 2 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "105", "hi": "105"}, {"en": "91", "hi": "91"}, {"en": "182", "hi": "182"}, {"en": "89", "hi": "89"}]}, {"id": "maths-continuity-and-differentiability_Q281", "difficulty": "olympiad", "question": {"en": "[JEE Adv] If |z − (-10 + 7i)| ≤ 3, maximum value of |z − (-2 + 10i)| is:", "hi": "[JEE Adv] यदि |z − (-10 + 7i)| ≤ 3 हो, तो |z − (-2 + 10i)| का अधिकतम मान है:"}, "options": [{"en": "8.54", "hi": "8.54"}, {"en": "5.54", "hi": "5.54"}, {"en": "14.54", "hi": "14.54"}, {"en": "11.54", "hi": "11.54"}]}, {"id": "maths-continuity-and-differentiability_Q282", "difficulty": "olympiad", "question": {"en": "[Olympiad] Find the remainder when 5^162 is divided by prime 11:", "hi": "[ओलंपियाड] 5^162 को अभाज्य 11 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "6", "hi": "6"}, {"en": "3", "hi": "3"}, {"en": "4", "hi": "4"}, {"en": "5", "hi": "5"}]}, {"id": "maths-continuity-and-differentiability_Q283", "difficulty": "olympiad", "question": {"en": "[JEE Main] For parabola y² = 72x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 72x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "18, (72, 0)", "hi": "18, (72, 0)"}, {"en": "36, (18, 0)", "hi": "36, (18, 0)"}, {"en": "72, (18, 0)", "hi": "72, (18, 0)"}, {"en": "72, (0, 18)", "hi": "72, (0, 18)"}]}, {"id": "maths-continuity-and-differentiability_Q284", "difficulty": "olympiad", "question": {"en": "[JEE Main] Number of ways to choose 2 objects from 9 distinct items is:", "hi": "[JEE Main] 9 भिन्न वस्तुओं में से 2 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "45", "hi": "45"}, {"en": "36", "hi": "36"}, {"en": "34", "hi": "34"}, {"en": "72", "hi": "72"}]}, {"id": "maths-continuity-and-differentiability_Q285", "difficulty": "olympiad", "question": {"en": "[JEE Adv] If |z − (-1 + 0i)| ≤ 1, maximum value of |z − (0 + -5i)| is:", "hi": "[JEE Adv] यदि |z − (-1 + 0i)| ≤ 1 हो, तो |z − (0 + -5i)| का अधिकतम मान है:"}, "options": [{"en": "9.1", "hi": "9.1"}, {"en": "5.1", "hi": "5.1"}, {"en": "4.1", "hi": "4.1"}, {"en": "6.1", "hi": "6.1"}]}, {"id": "maths-continuity-and-differentiability_Q286", "difficulty": "olympiad", "question": {"en": "[Olympiad] Find the remainder when 14^337 is divided by prime 17:", "hi": "[ओलंपियाड] 14^337 को अभाज्य 17 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "0", "hi": "0"}, {"en": "16", "hi": "16"}, {"en": "15", "hi": "15"}, {"en": "14", "hi": "14"}]}, {"id": "maths-continuity-and-differentiability_Q287", "difficulty": "olympiad", "question": {"en": "[JEE Main] For parabola y² = 104x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 104x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "52, (26, 0)", "hi": "52, (26, 0)"}, {"en": "104, (26, 0)", "hi": "104, (26, 0)"}, {"en": "104, (0, 26)", "hi": "104, (0, 26)"}, {"en": "26, (104, 0)", "hi": "26, (104, 0)"}]}, {"id": "maths-continuity-and-differentiability_Q288", "difficulty": "olympiad", "question": {"en": "[JEE Adv] If |z − (2 + -9i)| ≤ 3, maximum value of |z − (10 + 3i)| is:", "hi": "[JEE Adv] यदि |z − (2 + -9i)| ≤ 3 हो, तो |z − (10 + 3i)| का अधिकतम मान है:"}, "options": [{"en": "11.42", "hi": "11.42"}, {"en": "17.42", "hi": "17.42"}, {"en": "14.42", "hi": "14.42"}, {"en": "20.42", "hi": "20.42"}]}, {"id": "maths-continuity-and-differentiability_Q289", "difficulty": "olympiad", "question": {"en": "[Olympiad] Find the remainder when 9^139 is divided by prime 11:", "hi": "[ओलंपियाड] 9^139 को अभाज्य 11 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "8", "hi": "8"}, {"en": "6", "hi": "6"}, {"en": "5", "hi": "5"}, {"en": "7", "hi": "7"}]}, {"id": "maths-continuity-and-differentiability_Q290", "difficulty": "olympiad", "question": {"en": "[JEE Adv] Evaluate lim(x→0) [tan(14x) − sin(14x)] / x³:", "hi": "[JEE Adv] lim(x→0) [tan(14x) − sin(14x)] / x³ का मान है:"}, "options": [{"en": "7.0", "hi": "7.0"}, {"en": "457.33", "hi": "457.33"}, {"en": "1372.0", "hi": "1372.0"}, {"en": "2744", "hi": "2744"}]}, {"id": "maths-continuity-and-differentiability_Q291", "difficulty": "olympiad", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 3 dividing (7^81 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (7^81 − 1) को विभाजित करने वाली 3 की अधिकतम घात है:"}, "options": [{"en": "5", "hi": "5"}, {"en": "7", "hi": "7"}, {"en": "6", "hi": "6"}, {"en": "4", "hi": "4"}]}, {"id": "maths-continuity-and-differentiability_Q292", "difficulty": "olympiad", "question": {"en": "[JEE Adv] If |z − (0 + -12i)| ≤ 2, maximum value of |z − (-12 + -12i)| is:", "hi": "[JEE Adv] यदि |z − (0 + -12i)| ≤ 2 हो, तो |z − (-12 + -12i)| का अधिकतम मान है:"}, "options": [{"en": "10.0", "hi": "10.0"}, {"en": "17.0", "hi": "17.0"}, {"en": "12.0", "hi": "12.0"}, {"en": "14.0", "hi": "14.0"}]}, {"id": "maths-continuity-and-differentiability_Q293", "difficulty": "olympiad", "question": {"en": "[Olympiad] Find the remainder when 8^742 is divided by prime 13:", "hi": "[ओलंपियाड] 8^742 को अभाज्य 13 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "2", "hi": "2"}, {"en": "12", "hi": "12"}, {"en": "1", "hi": "1"}, {"en": "0", "hi": "0"}]}, {"id": "maths-continuity-and-differentiability_Q294", "difficulty": "olympiad", "question": {"en": "[JEE Main] Number of ways to choose 4 objects from 10 distinct items is:", "hi": "[JEE Main] 10 भिन्न वस्तुओं में से 4 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "210", "hi": "210"}, {"en": "5040", "hi": "5040"}, {"en": "206", "hi": "206"}, {"en": "220", "hi": "220"}]}, {"id": "maths-continuity-and-differentiability_Q295", "difficulty": "olympiad", "question": {"en": "[JEE Adv] If |z − (-1 + 3i)| ≤ 3, maximum value of |z − (0 + 6i)| is:", "hi": "[JEE Adv] यदि |z − (-1 + 3i)| ≤ 3 हो, तो |z − (0 + 6i)| का अधिकतम मान है:"}, "options": [{"en": "3.16", "hi": "3.16"}, {"en": "6.16", "hi": "6.16"}, {"en": "9.16", "hi": "9.16"}, {"en": "0.16", "hi": "0.16"}]}, {"id": "maths-continuity-and-differentiability_Q296", "difficulty": "olympiad", "question": {"en": "[Olympiad] Find the remainder when 5^723 is divided by prime 13:", "hi": "[ओलंपियाड] 5^723 को अभाज्य 13 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "11", "hi": "11"}, {"en": "10", "hi": "10"}, {"en": "8", "hi": "8"}, {"en": "9", "hi": "9"}]}, {"id": "maths-continuity-and-differentiability_Q297", "difficulty": "olympiad", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 3 dividing (7^9 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (7^9 − 1) को विभाजित करने वाली 3 की अधिकतम घात है:"}, "options": [{"en": "3", "hi": "3"}, {"en": "2", "hi": "2"}, {"en": "5", "hi": "5"}, {"en": "4", "hi": "4"}]}, {"id": "maths-continuity-and-differentiability_Q298", "difficulty": "olympiad", "question": {"en": "[JEE Adv] If |z − (7 + 0i)| ≤ 2, maximum value of |z − (7 + 10i)| is:", "hi": "[JEE Adv] यदि |z − (7 + 0i)| ≤ 2 हो, तो |z − (7 + 10i)| का अधिकतम मान है:"}, "options": [{"en": "12.0", "hi": "12.0"}, {"en": "10.0", "hi": "10.0"}, {"en": "8.0", "hi": "8.0"}, {"en": "15.0", "hi": "15.0"}]}, {"id": "maths-continuity-and-differentiability_Q299", "difficulty": "olympiad", "question": {"en": "[Olympiad] Find the remainder when 17^714 is divided by prime 19:", "hi": "[ओलंपियाड] 17^714 को अभाज्य 19 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "11", "hi": "11"}, {"en": "14", "hi": "14"}, {"en": "13", "hi": "13"}, {"en": "12", "hi": "12"}]}, {"id": "maths-continuity-and-differentiability_Q300", "difficulty": "olympiad", "question": {"en": "[JEE Adv] If |z − (2 + 5i)| ≤ 1, maximum value of |z − (11 + -10i)| is:", "hi": "[JEE Adv] यदि |z − (2 + 5i)| ≤ 1 हो, तो |z − (11 + -10i)| का अधिकतम मान है:"}, "options": [{"en": "21.49", "hi": "21.49"}, {"en": "18.49", "hi": "18.49"}, {"en": "17.49", "hi": "17.49"}, {"en": "16.49", "hi": "16.49"}]}], "answerKeys": {"maths-continuity-and-differentiability_Q001": {"correctOption": 1, "explanation": {"en": "Max = centre distance + radius = 12.0 + 1 = 13.0.", "hi": "अधिकतम = 12.0 + 1 = 13.0।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 13.0."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 13.0।"]}}, "maths-continuity-and-differentiability_Q002": {"correctOption": 0, "explanation": {"en": "By Fermat's Little Theorem, 6^12 ≡ 1 (mod 13) ⇒ 6^853 ≡ 6^1 ≡ 6 (mod 13).", "hi": "फर्मा प्रमेय से 6^853 ≡ 6 (mod 13)।"}, "steps": {"en": ["Use 6^12 ≡ 1 (mod 13).", "Remainder = 6."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 6।"]}}, "maths-continuity-and-differentiability_Q003": {"correctOption": 0, "explanation": {"en": "tan(21x)(1 − cos(21x))/x³ → 21·(21²/2) = 4630.5.", "hi": "सीमा मान = 4630.5।"}, "steps": {"en": ["Factor tan(kx)(1−cos(kx)).", "Result = 4630.5."], "hi": ["मानक सीमा लगाएँ।", "उत्तर = 4630.5।"]}}, "maths-continuity-and-differentiability_Q004": {"correctOption": 1, "explanation": {"en": "Latus rectum = 4a = 44, focus = (11, 0).", "hi": "नाभिलंब = 44, नाभि = (11, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 44, focus = (11, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 44, (11, 0)।"]}}, "maths-continuity-and-differentiability_Q005": {"correctOption": 1, "explanation": {"en": "v_7(22^7−1) = v_7(21) + v_7(7) = 1 + 1 = 2.", "hi": "LTE से v_7 = 1 + 1 = 2।"}, "steps": {"en": ["Apply LTE for odd prime 7.", "v_p = 1 + 1 = 2."], "hi": ["LTE लगाएँ।", "उत्तर = 2।"]}}, "maths-continuity-and-differentiability_Q006": {"correctOption": 1, "explanation": {"en": "C(6, 2) = 15.", "hi": "C(6, 2) = 15।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(6,2) = 15."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 15।"]}}, "maths-continuity-and-differentiability_Q007": {"correctOption": 0, "explanation": {"en": "Max = centre distance + radius = 10.77 + 2 = 12.77.", "hi": "अधिकतम = 10.77 + 2 = 12.77।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 12.77."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 12.77।"]}}, "maths-continuity-and-differentiability_Q008": {"correctOption": 2, "explanation": {"en": "By Fermat's Little Theorem, 6^10 ≡ 1 (mod 11) ⇒ 6^109 ≡ 6^9 ≡ 2 (mod 11).", "hi": "फर्मा प्रमेय से 6^109 ≡ 2 (mod 11)।"}, "steps": {"en": ["Use 6^10 ≡ 1 (mod 11).", "Remainder = 2."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 2।"]}}, "maths-continuity-and-differentiability_Q009": {"correctOption": 0, "explanation": {"en": "tan(19x)(1 − cos(19x))/x³ → 19·(19²/2) = 3429.5.", "hi": "सीमा मान = 3429.5।"}, "steps": {"en": ["Factor tan(kx)(1−cos(kx)).", "Result = 3429.5."], "hi": ["मानक सीमा लगाएँ।", "उत्तर = 3429.5।"]}}, "maths-continuity-and-differentiability_Q010": {"correctOption": 3, "explanation": {"en": "Latus rectum = 4a = 56, focus = (14, 0).", "hi": "नाभिलंब = 56, नाभि = (14, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 56, focus = (14, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 56, (14, 0)।"]}}, "maths-continuity-and-differentiability_Q011": {"correctOption": 1, "explanation": {"en": "v_5(26^25−1) = v_5(25) + v_5(25) = 2 + 2 = 4.", "hi": "LTE से v_5 = 2 + 2 = 4।"}, "steps": {"en": ["Apply LTE for odd prime 5.", "v_p = 2 + 2 = 4."], "hi": ["LTE लगाएँ।", "उत्तर = 4।"]}}, "maths-continuity-and-differentiability_Q012": {"correctOption": 0, "explanation": {"en": "C(17, 3) = 680.", "hi": "C(17, 3) = 680।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(17,3) = 680."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 680।"]}}, "maths-continuity-and-differentiability_Q013": {"correctOption": 0, "explanation": {"en": "Max = centre distance + radius = 9.49 + 5 = 14.49.", "hi": "अधिकतम = 9.49 + 5 = 14.49।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 14.49."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 14.49।"]}}, "maths-continuity-and-differentiability_Q014": {"correctOption": 0, "explanation": {"en": "By Fermat's Little Theorem, 18^18 ≡ 1 (mod 19) ⇒ 18^698 ≡ 18^14 ≡ 1 (mod 19).", "hi": "फर्मा प्रमेय से 18^698 ≡ 1 (mod 19)।"}, "steps": {"en": ["Use 18^18 ≡ 1 (mod 19).", "Remainder = 1."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 1।"]}}, "maths-continuity-and-differentiability_Q015": {"correctOption": 1, "explanation": {"en": "tan(16x)(1 − cos(16x))/x³ → 16·(16²/2) = 2048.0.", "hi": "सीमा मान = 2048.0।"}, "steps": {"en": ["Factor tan(kx)(1−cos(kx)).", "Result = 2048.0."], "hi": ["मानक सीमा लगाएँ।", "उत्तर = 2048.0।"]}}, "maths-continuity-and-differentiability_Q016": {"correctOption": 1, "explanation": {"en": "Latus rectum = 4a = 120, focus = (30, 0).", "hi": "नाभिलंब = 120, नाभि = (30, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 120, focus = (30, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 120, (30, 0)।"]}}, "maths-continuity-and-differentiability_Q017": {"correctOption": 1, "explanation": {"en": "v_11(45^11−1) = v_11(44) + v_11(11) = 1 + 1 = 2.", "hi": "LTE से v_11 = 1 + 1 = 2।"}, "steps": {"en": ["Apply LTE for odd prime 11.", "v_p = 1 + 1 = 2."], "hi": ["LTE लगाएँ।", "उत्तर = 2।"]}}, "maths-continuity-and-differentiability_Q018": {"correctOption": 0, "explanation": {"en": "C(13, 7) = 1716.", "hi": "C(13, 7) = 1716।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(13,7) = 1716."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 1716।"]}}, "maths-continuity-and-differentiability_Q019": {"correctOption": 0, "explanation": {"en": "Max = centre distance + radius = 11.66 + 5 = 16.66.", "hi": "अधिकतम = 11.66 + 5 = 16.66।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 16.66."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 16.66।"]}}, "maths-continuity-and-differentiability_Q020": {"correctOption": 1, "explanation": {"en": "By Fermat's Little Theorem, 11^12 ≡ 1 (mod 13) ⇒ 11^662 ≡ 11^2 ≡ 4 (mod 13).", "hi": "फर्मा प्रमेय से 11^662 ≡ 4 (mod 13)।"}, "steps": {"en": ["Use 11^12 ≡ 1 (mod 13).", "Remainder = 4."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 4।"]}}, "maths-continuity-and-differentiability_Q021": {"correctOption": 0, "explanation": {"en": "tan(23x)(1 − cos(23x))/x³ → 23·(23²/2) = 6083.5.", "hi": "सीमा मान = 6083.5।"}, "steps": {"en": ["Factor tan(kx)(1−cos(kx)).", "Result = 6083.5."], "hi": ["मानक सीमा लगाएँ।", "उत्तर = 6083.5।"]}}, "maths-continuity-and-differentiability_Q022": {"correctOption": 1, "explanation": {"en": "Latus rectum = 4a = 160, focus = (40, 0).", "hi": "नाभिलंब = 160, नाभि = (40, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 160, focus = (40, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 160, (40, 0)।"]}}, "maths-continuity-and-differentiability_Q023": {"correctOption": 2, "explanation": {"en": "v_7(22^2401−1) = v_7(21) + v_7(2401) = 1 + 4 = 5.", "hi": "LTE से v_7 = 1 + 4 = 5।"}, "steps": {"en": ["Apply LTE for odd prime 7.", "v_p = 1 + 4 = 5."], "hi": ["LTE लगाएँ।", "उत्तर = 5।"]}}, "maths-continuity-and-differentiability_Q024": {"correctOption": 2, "explanation": {"en": "C(18, 3) = 816.", "hi": "C(18, 3) = 816।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(18,3) = 816."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 816।"]}}, "maths-continuity-and-differentiability_Q025": {"correctOption": 1, "explanation": {"en": "Max = centre distance + radius = 21.1 + 6 = 27.1.", "hi": "अधिकतम = 21.1 + 6 = 27.1।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 27.1."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 27.1।"]}}, "maths-continuity-and-differentiability_Q026": {"correctOption": 3, "explanation": {"en": "By Fermat's Little Theorem, 13^16 ≡ 1 (mod 17) ⇒ 13^293 ≡ 13^5 ≡ 13 (mod 17).", "hi": "फर्मा प्रमेय से 13^293 ≡ 13 (mod 17)।"}, "steps": {"en": ["Use 13^16 ≡ 1 (mod 17).", "Remainder = 13."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 13।"]}}, "maths-continuity-and-differentiability_Q027": {"correctOption": 0, "explanation": {"en": "tan(5x)(1 − cos(5x))/x³ → 5·(5²/2) = 62.5.", "hi": "सीमा मान = 62.5।"}, "steps": {"en": ["Factor tan(kx)(1−cos(kx)).", "Result = 62.5."], "hi": ["मानक सीमा लगाएँ।", "उत्तर = 62.5।"]}}, "maths-continuity-and-differentiability_Q028": {"correctOption": 3, "explanation": {"en": "Latus rectum = 4a = 20, focus = (5, 0).", "hi": "नाभिलंब = 20, नाभि = (5, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 20, focus = (5, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 20, (5, 0)।"]}}, "maths-continuity-and-differentiability_Q029": {"correctOption": 1, "explanation": {"en": "v_5(16^25−1) = v_5(15) + v_5(25) = 1 + 2 = 3.", "hi": "LTE से v_5 = 1 + 2 = 3।"}, "steps": {"en": ["Apply LTE for odd prime 5.", "v_p = 1 + 2 = 3."], "hi": ["LTE लगाएँ।", "उत्तर = 3।"]}}, "maths-continuity-and-differentiability_Q030": {"correctOption": 1, "explanation": {"en": "C(15, 6) = 5005.", "hi": "C(15, 6) = 5005।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(15,6) = 5005."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 5005।"]}}, "maths-continuity-and-differentiability_Q031": {"correctOption": 1, "explanation": {"en": "Max = centre distance + radius = 20.25 + 5 = 25.25.", "hi": "अधिकतम = 20.25 + 5 = 25.25।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 25.25."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 25.25।"]}}, "maths-continuity-and-differentiability_Q032": {"correctOption": 2, "explanation": {"en": "By Fermat's Little Theorem, 13^16 ≡ 1 (mod 17) ⇒ 13^824 ≡ 13^8 ≡ 1 (mod 17).", "hi": "फर्मा प्रमेय से 13^824 ≡ 1 (mod 17)।"}, "steps": {"en": ["Use 13^16 ≡ 1 (mod 17).", "Remainder = 1."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 1।"]}}, "maths-continuity-and-differentiability_Q033": {"correctOption": 3, "explanation": {"en": "tan(25x)(1 − cos(25x))/x³ → 25·(25²/2) = 7812.5.", "hi": "सीमा मान = 7812.5।"}, "steps": {"en": ["Factor tan(kx)(1−cos(kx)).", "Result = 7812.5."], "hi": ["मानक सीमा लगाएँ।", "उत्तर = 7812.5।"]}}, "maths-continuity-and-differentiability_Q034": {"correctOption": 1, "explanation": {"en": "Latus rectum = 4a = 68, focus = (17, 0).", "hi": "नाभिलंब = 68, नाभि = (17, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 68, focus = (17, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 68, (17, 0)।"]}}, "maths-continuity-and-differentiability_Q035": {"correctOption": 3, "explanation": {"en": "v_7(15^49−1) = v_7(14) + v_7(49) = 1 + 2 = 3.", "hi": "LTE से v_7 = 1 + 2 = 3।"}, "steps": {"en": ["Apply LTE for odd prime 7.", "v_p = 1 + 2 = 3."], "hi": ["LTE लगाएँ।", "उत्तर = 3।"]}}, "maths-continuity-and-differentiability_Q036": {"correctOption": 2, "explanation": {"en": "C(8, 6) = 28.", "hi": "C(8, 6) = 28।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(8,6) = 28."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 28।"]}}, "maths-continuity-and-differentiability_Q037": {"correctOption": 3, "explanation": {"en": "Max = centre distance + radius = 17.26 + 2 = 19.26.", "hi": "अधिकतम = 17.26 + 2 = 19.26।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 19.26."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 19.26।"]}}, "maths-continuity-and-differentiability_Q038": {"correctOption": 2, "explanation": {"en": "By Fermat's Little Theorem, 3^12 ≡ 1 (mod 13) ⇒ 3^908 ≡ 3^8 ≡ 9 (mod 13).", "hi": "फर्मा प्रमेय से 3^908 ≡ 9 (mod 13)।"}, "steps": {"en": ["Use 3^12 ≡ 1 (mod 13).", "Remainder = 9."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 9।"]}}, "maths-continuity-and-differentiability_Q039": {"correctOption": 3, "explanation": {"en": "Latus rectum = 4a = 84, focus = (21, 0).", "hi": "नाभिलंब = 84, नाभि = (21, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 84, focus = (21, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 84, (21, 0)।"]}}, "maths-continuity-and-differentiability_Q040": {"correctOption": 1, "explanation": {"en": "v_3(16^3−1) = v_3(15) + v_3(3) = 1 + 1 = 2.", "hi": "LTE से v_3 = 1 + 1 = 2।"}, "steps": {"en": ["Apply LTE for odd prime 3.", "v_p = 1 + 1 = 2."], "hi": ["LTE लगाएँ।", "उत्तर = 2।"]}}, "maths-continuity-and-differentiability_Q041": {"correctOption": 0, "explanation": {"en": "C(17, 7) = 19448.", "hi": "C(17, 7) = 19448।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(17,7) = 19448."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 19448।"]}}, "maths-continuity-and-differentiability_Q042": {"correctOption": 1, "explanation": {"en": "Max = centre distance + radius = 10.63 + 4 = 14.63.", "hi": "अधिकतम = 10.63 + 4 = 14.63।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 14.63."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 14.63।"]}}, "maths-continuity-and-differentiability_Q043": {"correctOption": 3, "explanation": {"en": "By Fermat's Little Theorem, 4^10 ≡ 1 (mod 11) ⇒ 4^598 ≡ 4^8 ≡ 9 (mod 11).", "hi": "फर्मा प्रमेय से 4^598 ≡ 9 (mod 11)।"}, "steps": {"en": ["Use 4^10 ≡ 1 (mod 11).", "Remainder = 9."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 9।"]}}, "maths-continuity-and-differentiability_Q044": {"correctOption": 0, "explanation": {"en": "tan(9x)(1 − cos(9x))/x³ → 9·(9²/2) = 364.5.", "hi": "सीमा मान = 364.5।"}, "steps": {"en": ["Factor tan(kx)(1−cos(kx)).", "Result = 364.5."], "hi": ["मानक सीमा लगाएँ।", "उत्तर = 364.5।"]}}, "maths-continuity-and-differentiability_Q045": {"correctOption": 1, "explanation": {"en": "v_5(26^5−1) = v_5(25) + v_5(5) = 2 + 1 = 3.", "hi": "LTE से v_5 = 2 + 1 = 3।"}, "steps": {"en": ["Apply LTE for odd prime 5.", "v_p = 2 + 1 = 3."], "hi": ["LTE लगाएँ।", "उत्तर = 3।"]}}, "maths-continuity-and-differentiability_Q046": {"correctOption": 0, "explanation": {"en": "C(11, 3) = 165.", "hi": "C(11, 3) = 165।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(11,3) = 165."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 165।"]}}, "maths-continuity-and-differentiability_Q047": {"correctOption": 1, "explanation": {"en": "Max = centre distance + radius = 3.61 + 5 = 8.61.", "hi": "अधिकतम = 3.61 + 5 = 8.61।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 8.61."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 8.61।"]}}, "maths-continuity-and-differentiability_Q048": {"correctOption": 0, "explanation": {"en": "By Fermat's Little Theorem, 4^6 ≡ 1 (mod 7) ⇒ 4^151 ≡ 4^1 ≡ 4 (mod 7).", "hi": "फर्मा प्रमेय से 4^151 ≡ 4 (mod 7)।"}, "steps": {"en": ["Use 4^6 ≡ 1 (mod 7).", "Remainder = 4."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 4।"]}}, "maths-continuity-and-differentiability_Q049": {"correctOption": 1, "explanation": {"en": "tan(18x)(1 − cos(18x))/x³ → 18·(18²/2) = 2916.0.", "hi": "सीमा मान = 2916.0।"}, "steps": {"en": ["Factor tan(kx)(1−cos(kx)).", "Result = 2916.0."], "hi": ["मानक सीमा लगाएँ।", "उत्तर = 2916.0।"]}}, "maths-continuity-and-differentiability_Q050": {"correctOption": 0, "explanation": {"en": "v_5(6^625−1) = v_5(5) + v_5(625) = 1 + 4 = 5.", "hi": "LTE से v_5 = 1 + 4 = 5।"}, "steps": {"en": ["Apply LTE for odd prime 5.", "v_p = 1 + 4 = 5."], "hi": ["LTE लगाएँ।", "उत्तर = 5।"]}}, "maths-continuity-and-differentiability_Q051": {"correctOption": 3, "explanation": {"en": "C(10, 2) = 45.", "hi": "C(10, 2) = 45।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(10,2) = 45."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 45।"]}}, "maths-continuity-and-differentiability_Q052": {"correctOption": 0, "explanation": {"en": "Max = centre distance + radius = 13.15 + 5 = 18.15.", "hi": "अधिकतम = 13.15 + 5 = 18.15।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 18.15."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 18.15।"]}}, "maths-continuity-and-differentiability_Q053": {"correctOption": 1, "explanation": {"en": "By Fermat's Little Theorem, 10^16 ≡ 1 (mod 17) ⇒ 10^735 ≡ 10^15 ≡ 12 (mod 17).", "hi": "फर्मा प्रमेय से 10^735 ≡ 12 (mod 17)।"}, "steps": {"en": ["Use 10^16 ≡ 1 (mod 17).", "Remainder = 12."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 12।"]}}, "maths-continuity-and-differentiability_Q054": {"correctOption": 3, "explanation": {"en": "Latus rectum = 4a = 16, focus = (4, 0).", "hi": "नाभिलंब = 16, नाभि = (4, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 16, focus = (4, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 16, (4, 0)।"]}}, "maths-continuity-and-differentiability_Q055": {"correctOption": 3, "explanation": {"en": "Max = centre distance + radius = 4.0 + 2 = 6.0.", "hi": "अधिकतम = 4.0 + 2 = 6.0।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 6.0."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 6.0।"]}}, "maths-continuity-and-differentiability_Q056": {"correctOption": 3, "explanation": {"en": "By Fermat's Little Theorem, 6^10 ≡ 1 (mod 11) ⇒ 6^649 ≡ 6^9 ≡ 2 (mod 11).", "hi": "फर्मा प्रमेय से 6^649 ≡ 2 (mod 11)।"}, "steps": {"en": ["Use 6^10 ≡ 1 (mod 11).", "Remainder = 2."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 2।"]}}, "maths-continuity-and-differentiability_Q057": {"correctOption": 3, "explanation": {"en": "Latus rectum = 4a = 128, focus = (32, 0).", "hi": "नाभिलंब = 128, नाभि = (32, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 128, focus = (32, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 128, (32, 0)।"]}}, "maths-continuity-and-differentiability_Q058": {"correctOption": 1, "explanation": {"en": "v_7(36^7−1) = v_7(35) + v_7(7) = 1 + 1 = 2.", "hi": "LTE से v_7 = 1 + 1 = 2।"}, "steps": {"en": ["Apply LTE for odd prime 7.", "v_p = 1 + 1 = 2."], "hi": ["LTE लगाएँ।", "उत्तर = 2।"]}}, "maths-continuity-and-differentiability_Q059": {"correctOption": 2, "explanation": {"en": "C(10, 5) = 252.", "hi": "C(10, 5) = 252।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(10,5) = 252."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 252।"]}}, "maths-continuity-and-differentiability_Q060": {"correctOption": 0, "explanation": {"en": "Max = centre distance + radius = 14.0 + 3 = 17.0.", "hi": "अधिकतम = 14.0 + 3 = 17.0।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 17.0."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 17.0।"]}}, "maths-continuity-and-differentiability_Q061": {"correctOption": 0, "explanation": {"en": "By Fermat's Little Theorem, 4^12 ≡ 1 (mod 13) ⇒ 4^421 ≡ 4^1 ≡ 4 (mod 13).", "hi": "फर्मा प्रमेय से 4^421 ≡ 4 (mod 13)।"}, "steps": {"en": ["Use 4^12 ≡ 1 (mod 13).", "Remainder = 4."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 4।"]}}, "maths-continuity-and-differentiability_Q062": {"correctOption": 2, "explanation": {"en": "tan(6x)(1 − cos(6x))/x³ → 6·(6²/2) = 108.0.", "hi": "सीमा मान = 108.0।"}, "steps": {"en": ["Factor tan(kx)(1−cos(kx)).", "Result = 108.0."], "hi": ["मानक सीमा लगाएँ।", "उत्तर = 108.0।"]}}, "maths-continuity-and-differentiability_Q063": {"correctOption": 1, "explanation": {"en": "Latus rectum = 4a = 152, focus = (38, 0).", "hi": "नाभिलंब = 152, नाभि = (38, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 152, focus = (38, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 152, (38, 0)।"]}}, "maths-continuity-and-differentiability_Q064": {"correctOption": 3, "explanation": {"en": "v_3(13^27−1) = v_3(12) + v_3(27) = 1 + 3 = 4.", "hi": "LTE से v_3 = 1 + 3 = 4।"}, "steps": {"en": ["Apply LTE for odd prime 3.", "v_p = 1 + 3 = 4."], "hi": ["LTE लगाएँ।", "उत्तर = 4।"]}}, "maths-continuity-and-differentiability_Q065": {"correctOption": 2, "explanation": {"en": "C(10, 3) = 120.", "hi": "C(10, 3) = 120।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(10,3) = 120."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 120।"]}}, "maths-continuity-and-differentiability_Q066": {"correctOption": 3, "explanation": {"en": "Max = centre distance + radius = 7.28 + 1 = 8.28.", "hi": "अधिकतम = 7.28 + 1 = 8.28।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 8.28."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 8.28।"]}}, "maths-continuity-and-differentiability_Q067": {"correctOption": 1, "explanation": {"en": "By Fermat's Little Theorem, 3^16 ≡ 1 (mod 17) ⇒ 3^1080 ≡ 3^8 ≡ 16 (mod 17).", "hi": "फर्मा प्रमेय से 3^1080 ≡ 16 (mod 17)।"}, "steps": {"en": ["Use 3^16 ≡ 1 (mod 17).", "Remainder = 16."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 16।"]}}, "maths-continuity-and-differentiability_Q068": {"correctOption": 1, "explanation": {"en": "tan(8x)(1 − cos(8x))/x³ → 8·(8²/2) = 256.0.", "hi": "सीमा मान = 256.0।"}, "steps": {"en": ["Factor tan(kx)(1−cos(kx)).", "Result = 256.0."], "hi": ["मानक सीमा लगाएँ।", "उत्तर = 256.0।"]}}, "maths-continuity-and-differentiability_Q069": {"correctOption": 3, "explanation": {"en": "Latus rectum = 4a = 36, focus = (9, 0).", "hi": "नाभिलंब = 36, नाभि = (9, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 36, focus = (9, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 36, (9, 0)।"]}}, "maths-continuity-and-differentiability_Q070": {"correctOption": 3, "explanation": {"en": "v_5(16^5−1) = v_5(15) + v_5(5) = 1 + 1 = 2.", "hi": "LTE से v_5 = 1 + 1 = 2।"}, "steps": {"en": ["Apply LTE for odd prime 5.", "v_p = 1 + 1 = 2."], "hi": ["LTE लगाएँ।", "उत्तर = 2।"]}}, "maths-continuity-and-differentiability_Q071": {"correctOption": 0, "explanation": {"en": "C(15, 3) = 455.", "hi": "C(15, 3) = 455।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(15,3) = 455."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 455।"]}}, "maths-continuity-and-differentiability_Q072": {"correctOption": 2, "explanation": {"en": "Max = centre distance + radius = 10.3 + 5 = 15.3.", "hi": "अधिकतम = 10.3 + 5 = 15.3।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 15.3."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 15.3।"]}}, "maths-continuity-and-differentiability_Q073": {"correctOption": 3, "explanation": {"en": "By Fermat's Little Theorem, 7^12 ≡ 1 (mod 13) ⇒ 7^870 ≡ 7^6 ≡ 12 (mod 13).", "hi": "फर्मा प्रमेय से 7^870 ≡ 12 (mod 13)।"}, "steps": {"en": ["Use 7^12 ≡ 1 (mod 13).", "Remainder = 12."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 12।"]}}, "maths-continuity-and-differentiability_Q074": {"correctOption": 1, "explanation": {"en": "tan(3x)(1 − cos(3x))/x³ → 3·(3²/2) = 13.5.", "hi": "सीमा मान = 13.5।"}, "steps": {"en": ["Factor tan(kx)(1−cos(kx)).", "Result = 13.5."], "hi": ["मानक सीमा लगाएँ।", "उत्तर = 13.5।"]}}, "maths-continuity-and-differentiability_Q075": {"correctOption": 3, "explanation": {"en": "Latus rectum = 4a = 144, focus = (36, 0).", "hi": "नाभिलंब = 144, नाभि = (36, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 144, focus = (36, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 144, (36, 0)।"]}}, "maths-continuity-and-differentiability_Q076": {"correctOption": 3, "explanation": {"en": "v_7(29^7−1) = v_7(28) + v_7(7) = 1 + 1 = 2.", "hi": "LTE से v_7 = 1 + 1 = 2।"}, "steps": {"en": ["Apply LTE for odd prime 7.", "v_p = 1 + 1 = 2."], "hi": ["LTE लगाएँ।", "उत्तर = 2।"]}}, "maths-continuity-and-differentiability_Q077": {"correctOption": 1, "explanation": {"en": "C(16, 7) = 11440.", "hi": "C(16, 7) = 11440।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(16,7) = 11440."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 11440।"]}}, "maths-continuity-and-differentiability_Q078": {"correctOption": 1, "explanation": {"en": "Max = centre distance + radius = 11.7 + 2 = 13.7.", "hi": "अधिकतम = 11.7 + 2 = 13.7।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 13.7."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 13.7।"]}}, "maths-continuity-and-differentiability_Q079": {"correctOption": 3, "explanation": {"en": "By Fermat's Little Theorem, 2^4 ≡ 1 (mod 5) ⇒ 2^305 ≡ 2^1 ≡ 2 (mod 5).", "hi": "फर्मा प्रमेय से 2^305 ≡ 2 (mod 5)।"}, "steps": {"en": ["Use 2^4 ≡ 1 (mod 5).", "Remainder = 2."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 2।"]}}, "maths-continuity-and-differentiability_Q080": {"correctOption": 3, "explanation": {"en": "tan(24x)(1 − cos(24x))/x³ → 24·(24²/2) = 6912.0.", "hi": "सीमा मान = 6912.0।"}, "steps": {"en": ["Factor tan(kx)(1−cos(kx)).", "Result = 6912.0."], "hi": ["मानक सीमा लगाएँ।", "उत्तर = 6912.0।"]}}, "maths-continuity-and-differentiability_Q081": {"correctOption": 2, "explanation": {"en": "Latus rectum = 4a = 48, focus = (12, 0).", "hi": "नाभिलंब = 48, नाभि = (12, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 48, focus = (12, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 48, (12, 0)।"]}}, "maths-continuity-and-differentiability_Q082": {"correctOption": 1, "explanation": {"en": "C(16, 4) = 1820.", "hi": "C(16, 4) = 1820।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(16,4) = 1820."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 1820।"]}}, "maths-continuity-and-differentiability_Q083": {"correctOption": 0, "explanation": {"en": "Max = centre distance + radius = 13.0 + 1 = 14.0.", "hi": "अधिकतम = 13.0 + 1 = 14.0।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 14.0."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 14.0।"]}}, "maths-continuity-and-differentiability_Q084": {"correctOption": 0, "explanation": {"en": "By Fermat's Little Theorem, 9^12 ≡ 1 (mod 13) ⇒ 9^343 ≡ 9^7 ≡ 9 (mod 13).", "hi": "फर्मा प्रमेय से 9^343 ≡ 9 (mod 13)।"}, "steps": {"en": ["Use 9^12 ≡ 1 (mod 13).", "Remainder = 9."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 9।"]}}, "maths-continuity-and-differentiability_Q085": {"correctOption": 0, "explanation": {"en": "tan(17x)(1 − cos(17x))/x³ → 17·(17²/2) = 2456.5.", "hi": "सीमा मान = 2456.5।"}, "steps": {"en": ["Factor tan(kx)(1−cos(kx)).", "Result = 2456.5."], "hi": ["मानक सीमा लगाएँ।", "उत्तर = 2456.5।"]}}, "maths-continuity-and-differentiability_Q086": {"correctOption": 0, "explanation": {"en": "Latus rectum = 4a = 8, focus = (2, 0).", "hi": "नाभिलंब = 8, नाभि = (2, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 8, focus = (2, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 8, (2, 0)।"]}}, "maths-continuity-and-differentiability_Q087": {"correctOption": 0, "explanation": {"en": "v_7(22^49−1) = v_7(21) + v_7(49) = 1 + 2 = 3.", "hi": "LTE से v_7 = 1 + 2 = 3।"}, "steps": {"en": ["Apply LTE for odd prime 7.", "v_p = 1 + 2 = 3."], "hi": ["LTE लगाएँ।", "उत्तर = 3।"]}}, "maths-continuity-and-differentiability_Q088": {"correctOption": 1, "explanation": {"en": "C(16, 5) = 4368.", "hi": "C(16, 5) = 4368।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(16,5) = 4368."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 4368।"]}}, "maths-continuity-and-differentiability_Q089": {"correctOption": 3, "explanation": {"en": "Max = centre distance + radius = 10.0 + 1 = 11.0.", "hi": "अधिकतम = 10.0 + 1 = 11.0।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 11.0."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 11.0।"]}}, "maths-continuity-and-differentiability_Q090": {"correctOption": 3, "explanation": {"en": "By Fermat's Little Theorem, 6^12 ≡ 1 (mod 13) ⇒ 6^689 ≡ 6^5 ≡ 2 (mod 13).", "hi": "फर्मा प्रमेय से 6^689 ≡ 2 (mod 13)।"}, "steps": {"en": ["Use 6^12 ≡ 1 (mod 13).", "Remainder = 2."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 2।"]}}, "maths-continuity-and-differentiability_Q091": {"correctOption": 2, "explanation": {"en": "tan(20x)(1 − cos(20x))/x³ → 20·(20²/2) = 4000.0.", "hi": "सीमा मान = 4000.0।"}, "steps": {"en": ["Factor tan(kx)(1−cos(kx)).", "Result = 4000.0."], "hi": ["मानक सीमा लगाएँ।", "उत्तर = 4000.0।"]}}, "maths-continuity-and-differentiability_Q092": {"correctOption": 3, "explanation": {"en": "Latus rectum = 4a = 32, focus = (8, 0).", "hi": "नाभिलंब = 32, नाभि = (8, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 32, focus = (8, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 32, (8, 0)।"]}}, "maths-continuity-and-differentiability_Q093": {"correctOption": 3, "explanation": {"en": "v_3(10^27−1) = v_3(9) + v_3(27) = 2 + 3 = 5.", "hi": "LTE से v_3 = 2 + 3 = 5।"}, "steps": {"en": ["Apply LTE for odd prime 3.", "v_p = 2 + 3 = 5."], "hi": ["LTE लगाएँ।", "उत्तर = 5।"]}}, "maths-continuity-and-differentiability_Q094": {"correctOption": 2, "explanation": {"en": "Max = centre distance + radius = 10.44 + 2 = 12.44.", "hi": "अधिकतम = 10.44 + 2 = 12.44।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 12.44."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 12.44।"]}}, "maths-continuity-and-differentiability_Q095": {"correctOption": 0, "explanation": {"en": "By Fermat's Little Theorem, 4^6 ≡ 1 (mod 7) ⇒ 4^400 ≡ 4^4 ≡ 4 (mod 7).", "hi": "फर्मा प्रमेय से 4^400 ≡ 4 (mod 7)।"}, "steps": {"en": ["Use 4^6 ≡ 1 (mod 7).", "Remainder = 4."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 4।"]}}, "maths-continuity-and-differentiability_Q096": {"correctOption": 3, "explanation": {"en": "tan(10x)(1 − cos(10x))/x³ → 10·(10²/2) = 500.0.", "hi": "सीमा मान = 500.0।"}, "steps": {"en": ["Factor tan(kx)(1−cos(kx)).", "Result = 500.0."], "hi": ["मानक सीमा लगाएँ।", "उत्तर = 500.0।"]}}, "maths-continuity-and-differentiability_Q097": {"correctOption": 0, "explanation": {"en": "Latus rectum = 4a = 172, focus = (43, 0).", "hi": "नाभिलंब = 172, नाभि = (43, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 172, focus = (43, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 172, (43, 0)।"]}}, "maths-continuity-and-differentiability_Q098": {"correctOption": 2, "explanation": {"en": "v_11(56^121−1) = v_11(55) + v_11(121) = 1 + 2 = 3.", "hi": "LTE से v_11 = 1 + 2 = 3।"}, "steps": {"en": ["Apply LTE for odd prime 11.", "v_p = 1 + 2 = 3."], "hi": ["LTE लगाएँ।", "उत्तर = 3।"]}}, "maths-continuity-and-differentiability_Q099": {"correctOption": 1, "explanation": {"en": "Max = centre distance + radius = 6.4 + 2 = 8.4.", "hi": "अधिकतम = 6.4 + 2 = 8.4।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 8.4."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 8.4।"]}}, "maths-continuity-and-differentiability_Q100": {"correctOption": 3, "explanation": {"en": "By Fermat's Little Theorem, 6^6 ≡ 1 (mod 7) ⇒ 6^131 ≡ 6^5 ≡ 6 (mod 7).", "hi": "फर्मा प्रमेय से 6^131 ≡ 6 (mod 7)।"}, "steps": {"en": ["Use 6^6 ≡ 1 (mod 7).", "Remainder = 6."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 6।"]}}, "maths-continuity-and-differentiability_Q101": {"correctOption": 3, "explanation": {"en": "tan(7x)(1 − cos(7x))/x³ → 7·(7²/2) = 171.5.", "hi": "सीमा मान = 171.5।"}, "steps": {"en": ["Factor tan(kx)(1−cos(kx)).", "Result = 171.5."], "hi": ["मानक सीमा लगाएँ।", "उत्तर = 171.5।"]}}, "maths-continuity-and-differentiability_Q102": {"correctOption": 2, "explanation": {"en": "Latus rectum = 4a = 96, focus = (24, 0).", "hi": "नाभिलंब = 96, नाभि = (24, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 96, focus = (24, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 96, (24, 0)।"]}}, "maths-continuity-and-differentiability_Q103": {"correctOption": 1, "explanation": {"en": "C(9, 6) = 84.", "hi": "C(9, 6) = 84।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(9,6) = 84."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 84।"]}}, "maths-continuity-and-differentiability_Q104": {"correctOption": 3, "explanation": {"en": "Max = centre distance + radius = 14.21 + 5 = 19.21.", "hi": "अधिकतम = 14.21 + 5 = 19.21।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 19.21."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 19.21।"]}}, "maths-continuity-and-differentiability_Q105": {"correctOption": 2, "explanation": {"en": "By Fermat's Little Theorem, 10^10 ≡ 1 (mod 11) ⇒ 10^291 ≡ 10^1 ≡ 10 (mod 11).", "hi": "फर्मा प्रमेय से 10^291 ≡ 10 (mod 11)।"}, "steps": {"en": ["Use 10^10 ≡ 1 (mod 11).", "Remainder = 10."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 10।"]}}, "maths-continuity-and-differentiability_Q106": {"correctOption": 1, "explanation": {"en": "tan(11x)(1 − cos(11x))/x³ → 11·(11²/2) = 665.5.", "hi": "सीमा मान = 665.5।"}, "steps": {"en": ["Factor tan(kx)(1−cos(kx)).", "Result = 665.5."], "hi": ["मानक सीमा लगाएँ।", "उत्तर = 665.5।"]}}, "maths-continuity-and-differentiability_Q107": {"correctOption": 3, "explanation": {"en": "v_3(4^9−1) = v_3(3) + v_3(9) = 1 + 2 = 3.", "hi": "LTE से v_3 = 1 + 2 = 3।"}, "steps": {"en": ["Apply LTE for odd prime 3.", "v_p = 1 + 2 = 3."], "hi": ["LTE लगाएँ।", "उत्तर = 3।"]}}, "maths-continuity-and-differentiability_Q108": {"correctOption": 2, "explanation": {"en": "C(13, 5) = 1287.", "hi": "C(13, 5) = 1287।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(13,5) = 1287."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 1287।"]}}, "maths-continuity-and-differentiability_Q109": {"correctOption": 2, "explanation": {"en": "Max = centre distance + radius = 6.71 + 6 = 12.71.", "hi": "अधिकतम = 6.71 + 6 = 12.71।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 12.71."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 12.71।"]}}, "maths-continuity-and-differentiability_Q110": {"correctOption": 2, "explanation": {"en": "By Fermat's Little Theorem, 2^6 ≡ 1 (mod 7) ⇒ 2^152 ≡ 2^2 ≡ 4 (mod 7).", "hi": "फर्मा प्रमेय से 2^152 ≡ 4 (mod 7)।"}, "steps": {"en": ["Use 2^6 ≡ 1 (mod 7).", "Remainder = 4."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 4।"]}}, "maths-continuity-and-differentiability_Q111": {"correctOption": 3, "explanation": {"en": "Latus rectum = 4a = 108, focus = (27, 0).", "hi": "नाभिलंब = 108, नाभि = (27, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 108, focus = (27, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 108, (27, 0)।"]}}, "maths-continuity-and-differentiability_Q112": {"correctOption": 3, "explanation": {"en": "v_11(45^1331−1) = v_11(44) + v_11(1331) = 1 + 3 = 4.", "hi": "LTE से v_11 = 1 + 3 = 4।"}, "steps": {"en": ["Apply LTE for odd prime 11.", "v_p = 1 + 3 = 4."], "hi": ["LTE लगाएँ।", "उत्तर = 4।"]}}, "maths-continuity-and-differentiability_Q113": {"correctOption": 1, "explanation": {"en": "C(18, 5) = 8568.", "hi": "C(18, 5) = 8568।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(18,5) = 8568."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 8568।"]}}, "maths-continuity-and-differentiability_Q114": {"correctOption": 2, "explanation": {"en": "Max = centre distance + radius = 7.07 + 1 = 8.07.", "hi": "अधिकतम = 7.07 + 1 = 8.07।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 8.07."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 8.07।"]}}, "maths-continuity-and-differentiability_Q115": {"correctOption": 0, "explanation": {"en": "By Fermat's Little Theorem, 5^6 ≡ 1 (mod 7) ⇒ 5^332 ≡ 5^2 ≡ 4 (mod 7).", "hi": "फर्मा प्रमेय से 5^332 ≡ 4 (mod 7)।"}, "steps": {"en": ["Use 5^6 ≡ 1 (mod 7).", "Remainder = 4."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 4।"]}}, "maths-continuity-and-differentiability_Q116": {"correctOption": 0, "explanation": {"en": "v_5(11^5−1) = v_5(10) + v_5(5) = 1 + 1 = 2.", "hi": "LTE से v_5 = 1 + 1 = 2।"}, "steps": {"en": ["Apply LTE for odd prime 5.", "v_p = 1 + 1 = 2."], "hi": ["LTE लगाएँ।", "उत्तर = 2।"]}}, "maths-continuity-and-differentiability_Q117": {"correctOption": 0, "explanation": {"en": "C(7, 4) = 35.", "hi": "C(7, 4) = 35।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(7,4) = 35."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 35।"]}}, "maths-continuity-and-differentiability_Q118": {"correctOption": 0, "explanation": {"en": "Max = centre distance + radius = 18.03 + 4 = 22.03.", "hi": "अधिकतम = 18.03 + 4 = 22.03।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 22.03."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 22.03।"]}}, "maths-continuity-and-differentiability_Q119": {"correctOption": 1, "explanation": {"en": "By Fermat's Little Theorem, 2^4 ≡ 1 (mod 5) ⇒ 2^95 ≡ 2^3 ≡ 3 (mod 5).", "hi": "फर्मा प्रमेय से 2^95 ≡ 3 (mod 5)।"}, "steps": {"en": ["Use 2^4 ≡ 1 (mod 5).", "Remainder = 3."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 3।"]}}, "maths-continuity-and-differentiability_Q120": {"correctOption": 1, "explanation": {"en": "Latus rectum = 4a = 92, focus = (23, 0).", "hi": "नाभिलंब = 92, नाभि = (23, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 92, focus = (23, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 92, (23, 0)।"]}}, "maths-continuity-and-differentiability_Q121": {"correctOption": 0, "explanation": {"en": "v_3(4^27−1) = v_3(3) + v_3(27) = 1 + 3 = 4.", "hi": "LTE से v_3 = 1 + 3 = 4।"}, "steps": {"en": ["Apply LTE for odd prime 3.", "v_p = 1 + 3 = 4."], "hi": ["LTE लगाएँ।", "उत्तर = 4।"]}}, "maths-continuity-and-differentiability_Q122": {"correctOption": 1, "explanation": {"en": "C(11, 2) = 55.", "hi": "C(11, 2) = 55।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(11,2) = 55."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 55।"]}}, "maths-continuity-and-differentiability_Q123": {"correctOption": 0, "explanation": {"en": "Max = centre distance + radius = 2.0 + 5 = 7.0.", "hi": "अधिकतम = 2.0 + 5 = 7.0।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 7.0."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 7.0।"]}}, "maths-continuity-and-differentiability_Q124": {"correctOption": 1, "explanation": {"en": "By Fermat's Little Theorem, 12^18 ≡ 1 (mod 19) ⇒ 12^849 ≡ 12^3 ≡ 18 (mod 19).", "hi": "फर्मा प्रमेय से 12^849 ≡ 18 (mod 19)।"}, "steps": {"en": ["Use 12^18 ≡ 1 (mod 19).", "Remainder = 18."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 18।"]}}, "maths-continuity-and-differentiability_Q125": {"correctOption": 1, "explanation": {"en": "tan(13x)(1 − cos(13x))/x³ → 13·(13²/2) = 1098.5.", "hi": "सीमा मान = 1098.5।"}, "steps": {"en": ["Factor tan(kx)(1−cos(kx)).", "Result = 1098.5."], "hi": ["मानक सीमा लगाएँ।", "उत्तर = 1098.5।"]}}, "maths-continuity-and-differentiability_Q126": {"correctOption": 3, "explanation": {"en": "v_3(10^81−1) = v_3(9) + v_3(81) = 2 + 4 = 6.", "hi": "LTE से v_3 = 2 + 4 = 6।"}, "steps": {"en": ["Apply LTE for odd prime 3.", "v_p = 2 + 4 = 6."], "hi": ["LTE लगाएँ।", "उत्तर = 6।"]}}, "maths-continuity-and-differentiability_Q127": {"correctOption": 2, "explanation": {"en": "Max = centre distance + radius = 14.87 + 5 = 19.87.", "hi": "अधिकतम = 14.87 + 5 = 19.87।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 19.87."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 19.87।"]}}, "maths-continuity-and-differentiability_Q128": {"correctOption": 3, "explanation": {"en": "By Fermat's Little Theorem, 7^18 ≡ 1 (mod 19) ⇒ 7^519 ≡ 7^15 ≡ 1 (mod 19).", "hi": "फर्मा प्रमेय से 7^519 ≡ 1 (mod 19)।"}, "steps": {"en": ["Use 7^18 ≡ 1 (mod 19).", "Remainder = 1."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 1।"]}}, "maths-continuity-and-differentiability_Q129": {"correctOption": 0, "explanation": {"en": "v_7(22^343−1) = v_7(21) + v_7(343) = 1 + 3 = 4.", "hi": "LTE से v_7 = 1 + 3 = 4।"}, "steps": {"en": ["Apply LTE for odd prime 7.", "v_p = 1 + 3 = 4."], "hi": ["LTE लगाएँ।", "उत्तर = 4।"]}}, "maths-continuity-and-differentiability_Q130": {"correctOption": 0, "explanation": {"en": "Max = centre distance + radius = 18.44 + 4 = 22.44.", "hi": "अधिकतम = 18.44 + 4 = 22.44।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 22.44."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 22.44।"]}}, "maths-continuity-and-differentiability_Q131": {"correctOption": 1, "explanation": {"en": "By Fermat's Little Theorem, 7^12 ≡ 1 (mod 13) ⇒ 7^335 ≡ 7^11 ≡ 2 (mod 13).", "hi": "फर्मा प्रमेय से 7^335 ≡ 2 (mod 13)।"}, "steps": {"en": ["Use 7^12 ≡ 1 (mod 13).", "Remainder = 2."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 2।"]}}, "maths-continuity-and-differentiability_Q132": {"correctOption": 2, "explanation": {"en": "tan(12x)(1 − cos(12x))/x³ → 12·(12²/2) = 864.0.", "hi": "सीमा मान = 864.0।"}, "steps": {"en": ["Factor tan(kx)(1−cos(kx)).", "Result = 864.0."], "hi": ["मानक सीमा लगाएँ।", "उत्तर = 864.0।"]}}, "maths-continuity-and-differentiability_Q133": {"correctOption": 2, "explanation": {"en": "Latus rectum = 4a = 88, focus = (22, 0).", "hi": "नाभिलंब = 88, नाभि = (22, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 88, focus = (22, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 88, (22, 0)।"]}}, "maths-continuity-and-differentiability_Q134": {"correctOption": 3, "explanation": {"en": "C(9, 7) = 36.", "hi": "C(9, 7) = 36।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(9,7) = 36."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 36।"]}}, "maths-continuity-and-differentiability_Q135": {"correctOption": 1, "explanation": {"en": "Max = centre distance + radius = 11.18 + 3 = 14.18.", "hi": "अधिकतम = 11.18 + 3 = 14.18।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 14.18."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 14.18।"]}}, "maths-continuity-and-differentiability_Q136": {"correctOption": 2, "explanation": {"en": "By Fermat's Little Theorem, 3^10 ≡ 1 (mod 11) ⇒ 3^78 ≡ 3^8 ≡ 5 (mod 11).", "hi": "फर्मा प्रमेय से 3^78 ≡ 5 (mod 11)।"}, "steps": {"en": ["Use 3^10 ≡ 1 (mod 11).", "Remainder = 5."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 5।"]}}, "maths-continuity-and-differentiability_Q137": {"correctOption": 1, "explanation": {"en": "Max = centre distance + radius = 22.36 + 2 = 24.36.", "hi": "अधिकतम = 22.36 + 2 = 24.36।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 24.36."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 24.36।"]}}, "maths-continuity-and-differentiability_Q138": {"correctOption": 1, "explanation": {"en": "By Fermat's Little Theorem, 6^6 ≡ 1 (mod 7) ⇒ 6^75 ≡ 6^3 ≡ 6 (mod 7).", "hi": "फर्मा प्रमेय से 6^75 ≡ 6 (mod 7)।"}, "steps": {"en": ["Use 6^6 ≡ 1 (mod 7).", "Remainder = 6."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 6।"]}}, "maths-continuity-and-differentiability_Q139": {"correctOption": 3, "explanation": {"en": "Max = centre distance + radius = 12.53 + 1 = 13.53.", "hi": "अधिकतम = 12.53 + 1 = 13.53।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 13.53."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 13.53।"]}}, "maths-continuity-and-differentiability_Q140": {"correctOption": 3, "explanation": {"en": "By Fermat's Little Theorem, 3^4 ≡ 1 (mod 5) ⇒ 3^301 ≡ 3^1 ≡ 3 (mod 5).", "hi": "फर्मा प्रमेय से 3^301 ≡ 3 (mod 5)।"}, "steps": {"en": ["Use 3^4 ≡ 1 (mod 5).", "Remainder = 3."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 3।"]}}, "maths-continuity-and-differentiability_Q141": {"correctOption": 1, "explanation": {"en": "Latus rectum = 4a = 52, focus = (13, 0).", "hi": "नाभिलंब = 52, नाभि = (13, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 52, focus = (13, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 52, (13, 0)।"]}}, "maths-continuity-and-differentiability_Q142": {"correctOption": 3, "explanation": {"en": "Max = centre distance + radius = 5.0 + 1 = 6.0.", "hi": "अधिकतम = 5.0 + 1 = 6.0।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 6.0."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 6.0।"]}}, "maths-continuity-and-differentiability_Q143": {"correctOption": 1, "explanation": {"en": "By Fermat's Little Theorem, 3^6 ≡ 1 (mod 7) ⇒ 3^185 ≡ 3^5 ≡ 5 (mod 7).", "hi": "फर्मा प्रमेय से 3^185 ≡ 5 (mod 7)।"}, "steps": {"en": ["Use 3^6 ≡ 1 (mod 7).", "Remainder = 5."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 5।"]}}, "maths-continuity-and-differentiability_Q144": {"correctOption": 3, "explanation": {"en": "tan(22x)(1 − cos(22x))/x³ → 22·(22²/2) = 5324.0.", "hi": "सीमा मान = 5324.0।"}, "steps": {"en": ["Factor tan(kx)(1−cos(kx)).", "Result = 5324.0."], "hi": ["मानक सीमा लगाएँ।", "उत्तर = 5324.0।"]}}, "maths-continuity-and-differentiability_Q145": {"correctOption": 3, "explanation": {"en": "v_3(7^3−1) = v_3(6) + v_3(3) = 1 + 1 = 2.", "hi": "LTE से v_3 = 1 + 1 = 2।"}, "steps": {"en": ["Apply LTE for odd prime 3.", "v_p = 1 + 1 = 2."], "hi": ["LTE लगाएँ।", "उत्तर = 2।"]}}, "maths-continuity-and-differentiability_Q146": {"correctOption": 3, "explanation": {"en": "Max = centre distance + radius = 8.94 + 6 = 14.94.", "hi": "अधिकतम = 8.94 + 6 = 14.94।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 14.94."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 14.94।"]}}, "maths-continuity-and-differentiability_Q147": {"correctOption": 0, "explanation": {"en": "By Fermat's Little Theorem, 13^16 ≡ 1 (mod 17) ⇒ 13^412 ≡ 13^12 ≡ 1 (mod 17).", "hi": "फर्मा प्रमेय से 13^412 ≡ 1 (mod 17)।"}, "steps": {"en": ["Use 13^16 ≡ 1 (mod 17).", "Remainder = 1."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 1।"]}}, "maths-continuity-and-differentiability_Q148": {"correctOption": 3, "explanation": {"en": "v_5(6^5−1) = v_5(5) + v_5(5) = 1 + 1 = 2.", "hi": "LTE से v_5 = 1 + 1 = 2।"}, "steps": {"en": ["Apply LTE for odd prime 5.", "v_p = 1 + 1 = 2."], "hi": ["LTE लगाएँ।", "उत्तर = 2।"]}}, "maths-continuity-and-differentiability_Q149": {"correctOption": 3, "explanation": {"en": "C(7, 3) = 35.", "hi": "C(7, 3) = 35।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(7,3) = 35."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 35।"]}}, "maths-continuity-and-differentiability_Q150": {"correctOption": 0, "explanation": {"en": "Max = centre distance + radius = 27.29 + 5 = 32.29.", "hi": "अधिकतम = 27.29 + 5 = 32.29।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 32.29."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 32.29।"]}}, "maths-continuity-and-differentiability_Q151": {"correctOption": 3, "explanation": {"en": "By Fermat's Little Theorem, 2^6 ≡ 1 (mod 7) ⇒ 2^397 ≡ 2^1 ≡ 2 (mod 7).", "hi": "फर्मा प्रमेय से 2^397 ≡ 2 (mod 7)।"}, "steps": {"en": ["Use 2^6 ≡ 1 (mod 7).", "Remainder = 2."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 2।"]}}, "maths-continuity-and-differentiability_Q152": {"correctOption": 3, "explanation": {"en": "Latus rectum = 4a = 100, focus = (25, 0).", "hi": "नाभिलंब = 100, नाभि = (25, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 100, focus = (25, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 100, (25, 0)।"]}}, "maths-continuity-and-differentiability_Q153": {"correctOption": 2, "explanation": {"en": "v_3(13^9−1) = v_3(12) + v_3(9) = 1 + 2 = 3.", "hi": "LTE से v_3 = 1 + 2 = 3।"}, "steps": {"en": ["Apply LTE for odd prime 3.", "v_p = 1 + 2 = 3."], "hi": ["LTE लगाएँ।", "उत्तर = 3।"]}}, "maths-continuity-and-differentiability_Q154": {"correctOption": 0, "explanation": {"en": "C(15, 7) = 6435.", "hi": "C(15, 7) = 6435।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(15,7) = 6435."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 6435।"]}}, "maths-continuity-and-differentiability_Q155": {"correctOption": 0, "explanation": {"en": "Max = centre distance + radius = 9.22 + 3 = 12.22.", "hi": "अधिकतम = 9.22 + 3 = 12.22।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 12.22."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 12.22।"]}}, "maths-continuity-and-differentiability_Q156": {"correctOption": 1, "explanation": {"en": "By Fermat's Little Theorem, 3^6 ≡ 1 (mod 7) ⇒ 3^64 ≡ 3^4 ≡ 4 (mod 7).", "hi": "फर्मा प्रमेय से 3^64 ≡ 4 (mod 7)।"}, "steps": {"en": ["Use 3^6 ≡ 1 (mod 7).", "Remainder = 4."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 4।"]}}, "maths-continuity-and-differentiability_Q157": {"correctOption": 1, "explanation": {"en": "Latus rectum = 4a = 80, focus = (20, 0).", "hi": "नाभिलंब = 80, नाभि = (20, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 80, focus = (20, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 80, (20, 0)।"]}}, "maths-continuity-and-differentiability_Q158": {"correctOption": 2, "explanation": {"en": "v_7(8^2401−1) = v_7(7) + v_7(2401) = 1 + 4 = 5.", "hi": "LTE से v_7 = 1 + 4 = 5।"}, "steps": {"en": ["Apply LTE for odd prime 7.", "v_p = 1 + 4 = 5."], "hi": ["LTE लगाएँ।", "उत्तर = 5।"]}}, "maths-continuity-and-differentiability_Q159": {"correctOption": 2, "explanation": {"en": "Max = centre distance + radius = 11.7 + 3 = 14.7.", "hi": "अधिकतम = 11.7 + 3 = 14.7।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 14.7."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 14.7।"]}}, "maths-continuity-and-differentiability_Q160": {"correctOption": 3, "explanation": {"en": "By Fermat's Little Theorem, 3^4 ≡ 1 (mod 5) ⇒ 3^183 ≡ 3^3 ≡ 2 (mod 5).", "hi": "फर्मा प्रमेय से 3^183 ≡ 2 (mod 5)।"}, "steps": {"en": ["Use 3^4 ≡ 1 (mod 5).", "Remainder = 2."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 2।"]}}, "maths-continuity-and-differentiability_Q161": {"correctOption": 2, "explanation": {"en": "v_5(26^125−1) = v_5(25) + v_5(125) = 2 + 3 = 5.", "hi": "LTE से v_5 = 2 + 3 = 5।"}, "steps": {"en": ["Apply LTE for odd prime 5.", "v_p = 2 + 3 = 5."], "hi": ["LTE लगाएँ।", "उत्तर = 5।"]}}, "maths-continuity-and-differentiability_Q162": {"correctOption": 2, "explanation": {"en": "Max = centre distance + radius = 18.38 + 5 = 23.38.", "hi": "अधिकतम = 18.38 + 5 = 23.38।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 23.38."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 23.38।"]}}, "maths-continuity-and-differentiability_Q163": {"correctOption": 1, "explanation": {"en": "By Fermat's Little Theorem, 5^6 ≡ 1 (mod 7) ⇒ 5^128 ≡ 5^2 ≡ 4 (mod 7).", "hi": "फर्मा प्रमेय से 5^128 ≡ 4 (mod 7)।"}, "steps": {"en": ["Use 5^6 ≡ 1 (mod 7).", "Remainder = 4."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 4।"]}}, "maths-continuity-and-differentiability_Q164": {"correctOption": 3, "explanation": {"en": "tan(15x)(1 − cos(15x))/x³ → 15·(15²/2) = 1687.5.", "hi": "सीमा मान = 1687.5।"}, "steps": {"en": ["Factor tan(kx)(1−cos(kx)).", "Result = 1687.5."], "hi": ["मानक सीमा लगाएँ।", "उत्तर = 1687.5।"]}}, "maths-continuity-and-differentiability_Q165": {"correctOption": 1, "explanation": {"en": "C(7, 6) = 7.", "hi": "C(7, 6) = 7।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(7,6) = 7."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 7।"]}}, "maths-continuity-and-differentiability_Q166": {"correctOption": 3, "explanation": {"en": "Max = centre distance + radius = 8.06 + 1 = 9.06.", "hi": "अधिकतम = 8.06 + 1 = 9.06।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 9.06."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 9.06।"]}}, "maths-continuity-and-differentiability_Q167": {"correctOption": 1, "explanation": {"en": "By Fermat's Little Theorem, 3^6 ≡ 1 (mod 7) ⇒ 3^329 ≡ 3^5 ≡ 5 (mod 7).", "hi": "फर्मा प्रमेय से 3^329 ≡ 5 (mod 7)।"}, "steps": {"en": ["Use 3^6 ≡ 1 (mod 7).", "Remainder = 5."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 5।"]}}, "maths-continuity-and-differentiability_Q168": {"correctOption": 1, "explanation": {"en": "Latus rectum = 4a = 124, focus = (31, 0).", "hi": "नाभिलंब = 124, नाभि = (31, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 124, focus = (31, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 124, (31, 0)।"]}}, "maths-continuity-and-differentiability_Q169": {"correctOption": 1, "explanation": {"en": "C(15, 4) = 1365.", "hi": "C(15, 4) = 1365।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(15,4) = 1365."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 1365।"]}}, "maths-continuity-and-differentiability_Q170": {"correctOption": 1, "explanation": {"en": "Max = centre distance + radius = 13.42 + 6 = 19.42.", "hi": "अधिकतम = 13.42 + 6 = 19.42।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 19.42."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 19.42।"]}}, "maths-continuity-and-differentiability_Q171": {"correctOption": 2, "explanation": {"en": "By Fermat's Little Theorem, 3^6 ≡ 1 (mod 7) ⇒ 3^116 ≡ 3^2 ≡ 2 (mod 7).", "hi": "फर्मा प्रमेय से 3^116 ≡ 2 (mod 7)।"}, "steps": {"en": ["Use 3^6 ≡ 1 (mod 7).", "Remainder = 2."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 2।"]}}, "maths-continuity-and-differentiability_Q172": {"correctOption": 2, "explanation": {"en": "v_5(26^625−1) = v_5(25) + v_5(625) = 2 + 4 = 6.", "hi": "LTE से v_5 = 2 + 4 = 6।"}, "steps": {"en": ["Apply LTE for odd prime 5.", "v_p = 2 + 4 = 6."], "hi": ["LTE लगाएँ।", "उत्तर = 6।"]}}, "maths-continuity-and-differentiability_Q173": {"correctOption": 3, "explanation": {"en": "Max = centre distance + radius = 21.54 + 4 = 25.54.", "hi": "अधिकतम = 21.54 + 4 = 25.54।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 25.54."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 25.54।"]}}, "maths-continuity-and-differentiability_Q174": {"correctOption": 0, "explanation": {"en": "By Fermat's Little Theorem, 8^16 ≡ 1 (mod 17) ⇒ 8^724 ≡ 8^4 ≡ 16 (mod 17).", "hi": "फर्मा प्रमेय से 8^724 ≡ 16 (mod 17)।"}, "steps": {"en": ["Use 8^16 ≡ 1 (mod 17).", "Remainder = 16."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 16।"]}}, "maths-continuity-and-differentiability_Q175": {"correctOption": 2, "explanation": {"en": "Latus rectum = 4a = 132, focus = (33, 0).", "hi": "नाभिलंब = 132, नाभि = (33, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 132, focus = (33, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 132, (33, 0)।"]}}, "maths-continuity-and-differentiability_Q176": {"correctOption": 3, "explanation": {"en": "v_3(13^81−1) = v_3(12) + v_3(81) = 1 + 4 = 5.", "hi": "LTE से v_3 = 1 + 4 = 5।"}, "steps": {"en": ["Apply LTE for odd prime 3.", "v_p = 1 + 4 = 5."], "hi": ["LTE लगाएँ।", "उत्तर = 5।"]}}, "maths-continuity-and-differentiability_Q177": {"correctOption": 0, "explanation": {"en": "C(12, 6) = 924.", "hi": "C(12, 6) = 924।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(12,6) = 924."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 924।"]}}, "maths-continuity-and-differentiability_Q178": {"correctOption": 0, "explanation": {"en": "Max = centre distance + radius = 17.03 + 1 = 18.03.", "hi": "अधिकतम = 17.03 + 1 = 18.03।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 18.03."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 18.03।"]}}, "maths-continuity-and-differentiability_Q179": {"correctOption": 2, "explanation": {"en": "By Fermat's Little Theorem, 2^12 ≡ 1 (mod 13) ⇒ 2^236 ≡ 2^8 ≡ 9 (mod 13).", "hi": "फर्मा प्रमेय से 2^236 ≡ 9 (mod 13)।"}, "steps": {"en": ["Use 2^12 ≡ 1 (mod 13).", "Remainder = 9."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 9।"]}}, "maths-continuity-and-differentiability_Q180": {"correctOption": 1, "explanation": {"en": "v_5(21^5−1) = v_5(20) + v_5(5) = 1 + 1 = 2.", "hi": "LTE से v_5 = 1 + 1 = 2।"}, "steps": {"en": ["Apply LTE for odd prime 5.", "v_p = 1 + 1 = 2."], "hi": ["LTE लगाएँ।", "उत्तर = 2।"]}}, "maths-continuity-and-differentiability_Q181": {"correctOption": 1, "explanation": {"en": "Max = centre distance + radius = 11.18 + 1 = 12.18.", "hi": "अधिकतम = 11.18 + 1 = 12.18।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 12.18."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 12.18।"]}}, "maths-continuity-and-differentiability_Q182": {"correctOption": 1, "explanation": {"en": "By Fermat's Little Theorem, 7^12 ≡ 1 (mod 13) ⇒ 7^821 ≡ 7^5 ≡ 11 (mod 13).", "hi": "फर्मा प्रमेय से 7^821 ≡ 11 (mod 13)।"}, "steps": {"en": ["Use 7^12 ≡ 1 (mod 13).", "Remainder = 11."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 11।"]}}, "maths-continuity-and-differentiability_Q183": {"correctOption": 0, "explanation": {"en": "Latus rectum = 4a = 156, focus = (39, 0).", "hi": "नाभिलंब = 156, नाभि = (39, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 156, focus = (39, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 156, (39, 0)।"]}}, "maths-continuity-and-differentiability_Q184": {"correctOption": 2, "explanation": {"en": "C(17, 4) = 2380.", "hi": "C(17, 4) = 2380।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(17,4) = 2380."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 2380।"]}}, "maths-continuity-and-differentiability_Q185": {"correctOption": 3, "explanation": {"en": "Max = centre distance + radius = 8.54 + 6 = 14.54.", "hi": "अधिकतम = 8.54 + 6 = 14.54।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 14.54."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 14.54।"]}}, "maths-continuity-and-differentiability_Q186": {"correctOption": 0, "explanation": {"en": "By Fermat's Little Theorem, 2^6 ≡ 1 (mod 7) ⇒ 2^134 ≡ 2^2 ≡ 4 (mod 7).", "hi": "फर्मा प्रमेय से 2^134 ≡ 4 (mod 7)।"}, "steps": {"en": ["Use 2^6 ≡ 1 (mod 7).", "Remainder = 4."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 4।"]}}, "maths-continuity-and-differentiability_Q187": {"correctOption": 0, "explanation": {"en": "Latus rectum = 4a = 164, focus = (41, 0).", "hi": "नाभिलंब = 164, नाभि = (41, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 164, focus = (41, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 164, (41, 0)।"]}}, "maths-continuity-and-differentiability_Q188": {"correctOption": 0, "explanation": {"en": "v_7(36^49−1) = v_7(35) + v_7(49) = 1 + 2 = 3.", "hi": "LTE से v_7 = 1 + 2 = 3।"}, "steps": {"en": ["Apply LTE for odd prime 7.", "v_p = 1 + 2 = 3."], "hi": ["LTE लगाएँ।", "उत्तर = 3।"]}}, "maths-continuity-and-differentiability_Q189": {"correctOption": 2, "explanation": {"en": "Max = centre distance + radius = 14.21 + 5 = 19.21.", "hi": "अधिकतम = 14.21 + 5 = 19.21।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 19.21."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 19.21।"]}}, "maths-continuity-and-differentiability_Q190": {"correctOption": 0, "explanation": {"en": "By Fermat's Little Theorem, 6^6 ≡ 1 (mod 7) ⇒ 6^332 ≡ 6^2 ≡ 1 (mod 7).", "hi": "फर्मा प्रमेय से 6^332 ≡ 1 (mod 7)।"}, "steps": {"en": ["Use 6^6 ≡ 1 (mod 7).", "Remainder = 1."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 1।"]}}, "maths-continuity-and-differentiability_Q191": {"correctOption": 3, "explanation": {"en": "tan(2x)(1 − cos(2x))/x³ → 2·(2²/2) = 4.0.", "hi": "सीमा मान = 4.0।"}, "steps": {"en": ["Factor tan(kx)(1−cos(kx)).", "Result = 4.0."], "hi": ["मानक सीमा लगाएँ।", "उत्तर = 4.0।"]}}, "maths-continuity-and-differentiability_Q192": {"correctOption": 2, "explanation": {"en": "Latus rectum = 4a = 76, focus = (19, 0).", "hi": "नाभिलंब = 76, नाभि = (19, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 76, focus = (19, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 76, (19, 0)।"]}}, "maths-continuity-and-differentiability_Q193": {"correctOption": 1, "explanation": {"en": "C(9, 5) = 126.", "hi": "C(9, 5) = 126।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(9,5) = 126."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 126।"]}}, "maths-continuity-and-differentiability_Q194": {"correctOption": 1, "explanation": {"en": "Max = centre distance + radius = 9.85 + 2 = 11.85.", "hi": "अधिकतम = 9.85 + 2 = 11.85।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 11.85."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 11.85।"]}}, "maths-continuity-and-differentiability_Q195": {"correctOption": 2, "explanation": {"en": "By Fermat's Little Theorem, 2^10 ≡ 1 (mod 11) ⇒ 2^161 ≡ 2^1 ≡ 2 (mod 11).", "hi": "फर्मा प्रमेय से 2^161 ≡ 2 (mod 11)।"}, "steps": {"en": ["Use 2^10 ≡ 1 (mod 11).", "Remainder = 2."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 2।"]}}, "maths-continuity-and-differentiability_Q196": {"correctOption": 2, "explanation": {"en": "tan(4x)(1 − cos(4x))/x³ → 4·(4²/2) = 32.0.", "hi": "सीमा मान = 32.0।"}, "steps": {"en": ["Factor tan(kx)(1−cos(kx)).", "Result = 32.0."], "hi": ["मानक सीमा लगाएँ।", "उत्तर = 32.0।"]}}, "maths-continuity-and-differentiability_Q197": {"correctOption": 0, "explanation": {"en": "v_3(7^27−1) = v_3(6) + v_3(27) = 1 + 3 = 4.", "hi": "LTE से v_3 = 1 + 3 = 4।"}, "steps": {"en": ["Apply LTE for odd prime 3.", "v_p = 1 + 3 = 4."], "hi": ["LTE लगाएँ।", "उत्तर = 4।"]}}, "maths-continuity-and-differentiability_Q198": {"correctOption": 2, "explanation": {"en": "Max = centre distance + radius = 3.0 + 5 = 8.0.", "hi": "अधिकतम = 3.0 + 5 = 8.0।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 8.0."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 8.0।"]}}, "maths-continuity-and-differentiability_Q199": {"correctOption": 0, "explanation": {"en": "By Fermat's Little Theorem, 2^6 ≡ 1 (mod 7) ⇒ 2^461 ≡ 2^5 ≡ 4 (mod 7).", "hi": "फर्मा प्रमेय से 2^461 ≡ 4 (mod 7)।"}, "steps": {"en": ["Use 2^6 ≡ 1 (mod 7).", "Remainder = 4."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 4।"]}}, "maths-continuity-and-differentiability_Q200": {"correctOption": 3, "explanation": {"en": "Latus rectum = 4a = 136, focus = (34, 0).", "hi": "नाभिलंब = 136, नाभि = (34, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 136, focus = (34, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 136, (34, 0)।"]}}, "maths-continuity-and-differentiability_Q201": {"correctOption": 1, "explanation": {"en": "v_7(15^2401−1) = v_7(14) + v_7(2401) = 1 + 4 = 5.", "hi": "LTE से v_7 = 1 + 4 = 5।"}, "steps": {"en": ["Apply LTE for odd prime 7.", "v_p = 1 + 4 = 5."], "hi": ["LTE लगाएँ।", "उत्तर = 5।"]}}, "maths-continuity-and-differentiability_Q202": {"correctOption": 3, "explanation": {"en": "Max = centre distance + radius = 17.46 + 4 = 21.46.", "hi": "अधिकतम = 17.46 + 4 = 21.46।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 21.46."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 21.46।"]}}, "maths-continuity-and-differentiability_Q203": {"correctOption": 2, "explanation": {"en": "By Fermat's Little Theorem, 4^6 ≡ 1 (mod 7) ⇒ 4^445 ≡ 4^1 ≡ 4 (mod 7).", "hi": "फर्मा प्रमेय से 4^445 ≡ 4 (mod 7)।"}, "steps": {"en": ["Use 4^6 ≡ 1 (mod 7).", "Remainder = 4."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 4।"]}}, "maths-continuity-and-differentiability_Q204": {"correctOption": 2, "explanation": {"en": "v_3(10^3−1) = v_3(9) + v_3(3) = 2 + 1 = 3.", "hi": "LTE से v_3 = 2 + 1 = 3।"}, "steps": {"en": ["Apply LTE for odd prime 3.", "v_p = 2 + 1 = 3."], "hi": ["LTE लगाएँ।", "उत्तर = 3।"]}}, "maths-continuity-and-differentiability_Q205": {"correctOption": 1, "explanation": {"en": "Max = centre distance + radius = 18.44 + 3 = 21.44.", "hi": "अधिकतम = 18.44 + 3 = 21.44।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 21.44."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 21.44।"]}}, "maths-continuity-and-differentiability_Q206": {"correctOption": 2, "explanation": {"en": "By Fermat's Little Theorem, 2^4 ≡ 1 (mod 5) ⇒ 2^281 ≡ 2^1 ≡ 2 (mod 5).", "hi": "फर्मा प्रमेय से 2^281 ≡ 2 (mod 5)।"}, "steps": {"en": ["Use 2^4 ≡ 1 (mod 5).", "Remainder = 2."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 2।"]}}, "maths-continuity-and-differentiability_Q207": {"correctOption": 0, "explanation": {"en": "v_3(4^81−1) = v_3(3) + v_3(81) = 1 + 4 = 5.", "hi": "LTE से v_3 = 1 + 4 = 5।"}, "steps": {"en": ["Apply LTE for odd prime 3.", "v_p = 1 + 4 = 5."], "hi": ["LTE लगाएँ।", "उत्तर = 5।"]}}, "maths-continuity-and-differentiability_Q208": {"correctOption": 3, "explanation": {"en": "C(13, 4) = 715.", "hi": "C(13, 4) = 715।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(13,4) = 715."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 715।"]}}, "maths-continuity-and-differentiability_Q209": {"correctOption": 2, "explanation": {"en": "Max = centre distance + radius = 10.05 + 2 = 12.05.", "hi": "अधिकतम = 10.05 + 2 = 12.05।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 12.05."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 12.05।"]}}, "maths-continuity-and-differentiability_Q210": {"correctOption": 0, "explanation": {"en": "By Fermat's Little Theorem, 9^12 ≡ 1 (mod 13) ⇒ 9^253 ≡ 9^1 ≡ 9 (mod 13).", "hi": "फर्मा प्रमेय से 9^253 ≡ 9 (mod 13)।"}, "steps": {"en": ["Use 9^12 ≡ 1 (mod 13).", "Remainder = 9."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 9।"]}}, "maths-continuity-and-differentiability_Q211": {"correctOption": 1, "explanation": {"en": "v_11(23^11−1) = v_11(22) + v_11(11) = 1 + 1 = 2.", "hi": "LTE से v_11 = 1 + 1 = 2।"}, "steps": {"en": ["Apply LTE for odd prime 11.", "v_p = 1 + 1 = 2."], "hi": ["LTE लगाएँ।", "उत्तर = 2।"]}}, "maths-continuity-and-differentiability_Q212": {"correctOption": 1, "explanation": {"en": "Max = centre distance + radius = 4.24 + 6 = 10.24.", "hi": "अधिकतम = 4.24 + 6 = 10.24।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 10.24."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 10.24।"]}}, "maths-continuity-and-differentiability_Q213": {"correctOption": 3, "explanation": {"en": "By Fermat's Little Theorem, 3^6 ≡ 1 (mod 7) ⇒ 3^151 ≡ 3^1 ≡ 3 (mod 7).", "hi": "फर्मा प्रमेय से 3^151 ≡ 3 (mod 7)।"}, "steps": {"en": ["Use 3^6 ≡ 1 (mod 7).", "Remainder = 3."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 3।"]}}, "maths-continuity-and-differentiability_Q214": {"correctOption": 3, "explanation": {"en": "v_11(34^1331−1) = v_11(33) + v_11(1331) = 1 + 3 = 4.", "hi": "LTE से v_11 = 1 + 3 = 4।"}, "steps": {"en": ["Apply LTE for odd prime 11.", "v_p = 1 + 3 = 4."], "hi": ["LTE लगाएँ।", "उत्तर = 4।"]}}, "maths-continuity-and-differentiability_Q215": {"correctOption": 0, "explanation": {"en": "C(13, 2) = 78.", "hi": "C(13, 2) = 78।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(13,2) = 78."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 78।"]}}, "maths-continuity-and-differentiability_Q216": {"correctOption": 0, "explanation": {"en": "Max = centre distance + radius = 18.87 + 3 = 21.87.", "hi": "अधिकतम = 18.87 + 3 = 21.87।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 21.87."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 21.87।"]}}, "maths-continuity-and-differentiability_Q217": {"correctOption": 1, "explanation": {"en": "By Fermat's Little Theorem, 3^6 ≡ 1 (mod 7) ⇒ 3^195 ≡ 3^3 ≡ 6 (mod 7).", "hi": "फर्मा प्रमेय से 3^195 ≡ 6 (mod 7)।"}, "steps": {"en": ["Use 3^6 ≡ 1 (mod 7).", "Remainder = 6."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 6।"]}}, "maths-continuity-and-differentiability_Q218": {"correctOption": 3, "explanation": {"en": "v_5(21^25−1) = v_5(20) + v_5(25) = 1 + 2 = 3.", "hi": "LTE से v_5 = 1 + 2 = 3।"}, "steps": {"en": ["Apply LTE for odd prime 5.", "v_p = 1 + 2 = 3."], "hi": ["LTE लगाएँ।", "उत्तर = 3।"]}}, "maths-continuity-and-differentiability_Q219": {"correctOption": 1, "explanation": {"en": "C(14, 7) = 3432.", "hi": "C(14, 7) = 3432।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(14,7) = 3432."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 3432।"]}}, "maths-continuity-and-differentiability_Q220": {"correctOption": 1, "explanation": {"en": "Max = centre distance + radius = 8.06 + 5 = 13.06.", "hi": "अधिकतम = 8.06 + 5 = 13.06।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 13.06."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 13.06।"]}}, "maths-continuity-and-differentiability_Q221": {"correctOption": 1, "explanation": {"en": "By Fermat's Little Theorem, 2^10 ≡ 1 (mod 11) ⇒ 2^537 ≡ 2^7 ≡ 7 (mod 11).", "hi": "फर्मा प्रमेय से 2^537 ≡ 7 (mod 11)।"}, "steps": {"en": ["Use 2^10 ≡ 1 (mod 11).", "Remainder = 7."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 7।"]}}, "maths-continuity-and-differentiability_Q222": {"correctOption": 1, "explanation": {"en": "C(12, 2) = 66.", "hi": "C(12, 2) = 66।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(12,2) = 66."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 66।"]}}, "maths-continuity-and-differentiability_Q223": {"correctOption": 0, "explanation": {"en": "Max = centre distance + radius = 3.61 + 6 = 9.61.", "hi": "अधिकतम = 3.61 + 6 = 9.61।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 9.61."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 9.61।"]}}, "maths-continuity-and-differentiability_Q224": {"correctOption": 0, "explanation": {"en": "By Fermat's Little Theorem, 4^10 ≡ 1 (mod 11) ⇒ 4^388 ≡ 4^8 ≡ 9 (mod 11).", "hi": "फर्मा प्रमेय से 4^388 ≡ 9 (mod 11)।"}, "steps": {"en": ["Use 4^10 ≡ 1 (mod 11).", "Remainder = 9."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 9।"]}}, "maths-continuity-and-differentiability_Q225": {"correctOption": 2, "explanation": {"en": "Latus rectum = 4a = 60, focus = (15, 0).", "hi": "नाभिलंब = 60, नाभि = (15, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 60, focus = (15, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 60, (15, 0)।"]}}, "maths-continuity-and-differentiability_Q226": {"correctOption": 1, "explanation": {"en": "C(12, 3) = 220.", "hi": "C(12, 3) = 220।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(12,3) = 220."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 220।"]}}, "maths-continuity-and-differentiability_Q227": {"correctOption": 1, "explanation": {"en": "Max = centre distance + radius = 16.28 + 2 = 18.28.", "hi": "अधिकतम = 16.28 + 2 = 18.28।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 18.28."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 18.28।"]}}, "maths-continuity-and-differentiability_Q228": {"correctOption": 1, "explanation": {"en": "By Fermat's Little Theorem, 8^16 ≡ 1 (mod 17) ⇒ 8^968 ≡ 8^8 ≡ 1 (mod 17).", "hi": "फर्मा प्रमेय से 8^968 ≡ 1 (mod 17)।"}, "steps": {"en": ["Use 8^16 ≡ 1 (mod 17).", "Remainder = 1."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 1।"]}}, "maths-continuity-and-differentiability_Q229": {"correctOption": 1, "explanation": {"en": "Latus rectum = 4a = 180, focus = (45, 0).", "hi": "नाभिलंब = 180, नाभि = (45, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 180, focus = (45, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 180, (45, 0)।"]}}, "maths-continuity-and-differentiability_Q230": {"correctOption": 0, "explanation": {"en": "v_5(6^125−1) = v_5(5) + v_5(125) = 1 + 3 = 4.", "hi": "LTE से v_5 = 1 + 3 = 4।"}, "steps": {"en": ["Apply LTE for odd prime 5.", "v_p = 1 + 3 = 4."], "hi": ["LTE लगाएँ।", "उत्तर = 4।"]}}, "maths-continuity-and-differentiability_Q231": {"correctOption": 3, "explanation": {"en": "C(16, 3) = 560.", "hi": "C(16, 3) = 560।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(16,3) = 560."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 560।"]}}, "maths-continuity-and-differentiability_Q232": {"correctOption": 1, "explanation": {"en": "Max = centre distance + radius = 23.71 + 1 = 24.71.", "hi": "अधिकतम = 23.71 + 1 = 24.71।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 24.71."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 24.71।"]}}, "maths-continuity-and-differentiability_Q233": {"correctOption": 2, "explanation": {"en": "By Fermat's Little Theorem, 4^4 ≡ 1 (mod 5) ⇒ 4^185 ≡ 4^1 ≡ 4 (mod 5).", "hi": "फर्मा प्रमेय से 4^185 ≡ 4 (mod 5)।"}, "steps": {"en": ["Use 4^4 ≡ 1 (mod 5).", "Remainder = 4."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 4।"]}}, "maths-continuity-and-differentiability_Q234": {"correctOption": 3, "explanation": {"en": "Latus rectum = 4a = 12, focus = (3, 0).", "hi": "नाभिलंब = 12, नाभि = (3, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 12, focus = (3, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 12, (3, 0)।"]}}, "maths-continuity-and-differentiability_Q235": {"correctOption": 2, "explanation": {"en": "Max = centre distance + radius = 12.0 + 2 = 14.0.", "hi": "अधिकतम = 12.0 + 2 = 14.0।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 14.0."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 14.0।"]}}, "maths-continuity-and-differentiability_Q236": {"correctOption": 1, "explanation": {"en": "By Fermat's Little Theorem, 3^6 ≡ 1 (mod 7) ⇒ 3^343 ≡ 3^1 ≡ 3 (mod 7).", "hi": "फर्मा प्रमेय से 3^343 ≡ 3 (mod 7)।"}, "steps": {"en": ["Use 3^6 ≡ 1 (mod 7).", "Remainder = 3."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 3।"]}}, "maths-continuity-and-differentiability_Q237": {"correctOption": 3, "explanation": {"en": "Latus rectum = 4a = 24, focus = (6, 0).", "hi": "नाभिलंब = 24, नाभि = (6, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 24, focus = (6, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 24, (6, 0)।"]}}, "maths-continuity-and-differentiability_Q238": {"correctOption": 2, "explanation": {"en": "v_3(16^27−1) = v_3(15) + v_3(27) = 1 + 3 = 4.", "hi": "LTE से v_3 = 1 + 3 = 4।"}, "steps": {"en": ["Apply LTE for odd prime 3.", "v_p = 1 + 3 = 4."], "hi": ["LTE लगाएँ।", "उत्तर = 4।"]}}, "maths-continuity-and-differentiability_Q239": {"correctOption": 0, "explanation": {"en": "C(14, 4) = 1001.", "hi": "C(14, 4) = 1001।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(14,4) = 1001."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 1001।"]}}, "maths-continuity-and-differentiability_Q240": {"correctOption": 1, "explanation": {"en": "Max = centre distance + radius = 11.0 + 5 = 16.0.", "hi": "अधिकतम = 11.0 + 5 = 16.0।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 16.0."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 16.0।"]}}, "maths-continuity-and-differentiability_Q241": {"correctOption": 0, "explanation": {"en": "By Fermat's Little Theorem, 3^10 ≡ 1 (mod 11) ⇒ 3^129 ≡ 3^9 ≡ 4 (mod 11).", "hi": "फर्मा प्रमेय से 3^129 ≡ 4 (mod 11)।"}, "steps": {"en": ["Use 3^10 ≡ 1 (mod 11).", "Remainder = 4."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 4।"]}}, "maths-continuity-and-differentiability_Q242": {"correctOption": 1, "explanation": {"en": "C(17, 2) = 136.", "hi": "C(17, 2) = 136।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(17,2) = 136."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 136।"]}}, "maths-continuity-and-differentiability_Q243": {"correctOption": 0, "explanation": {"en": "Max = centre distance + radius = 9.43 + 6 = 15.43.", "hi": "अधिकतम = 9.43 + 6 = 15.43।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 15.43."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 15.43।"]}}, "maths-continuity-and-differentiability_Q244": {"correctOption": 3, "explanation": {"en": "By Fermat's Little Theorem, 17^18 ≡ 1 (mod 19) ⇒ 17^1027 ≡ 17^1 ≡ 17 (mod 19).", "hi": "फर्मा प्रमेय से 17^1027 ≡ 17 (mod 19)।"}, "steps": {"en": ["Use 17^18 ≡ 1 (mod 19).", "Remainder = 17."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 17।"]}}, "maths-continuity-and-differentiability_Q245": {"correctOption": 2, "explanation": {"en": "C(9, 3) = 84.", "hi": "C(9, 3) = 84।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(9,3) = 84."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 84।"]}}, "maths-continuity-and-differentiability_Q246": {"correctOption": 1, "explanation": {"en": "Max = centre distance + radius = 10.77 + 6 = 16.77.", "hi": "अधिकतम = 10.77 + 6 = 16.77।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 16.77."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 16.77।"]}}, "maths-continuity-and-differentiability_Q247": {"correctOption": 2, "explanation": {"en": "By Fermat's Little Theorem, 2^6 ≡ 1 (mod 7) ⇒ 2^143 ≡ 2^5 ≡ 4 (mod 7).", "hi": "फर्मा प्रमेय से 2^143 ≡ 4 (mod 7)।"}, "steps": {"en": ["Use 2^6 ≡ 1 (mod 7).", "Remainder = 4."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 4।"]}}, "maths-continuity-and-differentiability_Q248": {"correctOption": 0, "explanation": {"en": "v_7(29^49−1) = v_7(28) + v_7(49) = 1 + 2 = 3.", "hi": "LTE से v_7 = 1 + 2 = 3।"}, "steps": {"en": ["Apply LTE for odd prime 7.", "v_p = 1 + 2 = 3."], "hi": ["LTE लगाएँ।", "उत्तर = 3।"]}}, "maths-continuity-and-differentiability_Q249": {"correctOption": 0, "explanation": {"en": "Max = centre distance + radius = 7.62 + 5 = 12.62.", "hi": "अधिकतम = 7.62 + 5 = 12.62।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 12.62."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 12.62।"]}}, "maths-continuity-and-differentiability_Q250": {"correctOption": 3, "explanation": {"en": "By Fermat's Little Theorem, 2^12 ≡ 1 (mod 13) ⇒ 2^842 ≡ 2^2 ≡ 4 (mod 13).", "hi": "फर्मा प्रमेय से 2^842 ≡ 4 (mod 13)।"}, "steps": {"en": ["Use 2^12 ≡ 1 (mod 13).", "Remainder = 4."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 4।"]}}, "maths-continuity-and-differentiability_Q251": {"correctOption": 2, "explanation": {"en": "C(15, 2) = 105.", "hi": "C(15, 2) = 105।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(15,2) = 105."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 105।"]}}, "maths-continuity-and-differentiability_Q252": {"correctOption": 0, "explanation": {"en": "Max = centre distance + radius = 23.43 + 1 = 24.43.", "hi": "अधिकतम = 23.43 + 1 = 24.43।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 24.43."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 24.43।"]}}, "maths-continuity-and-differentiability_Q253": {"correctOption": 1, "explanation": {"en": "By Fermat's Little Theorem, 10^16 ≡ 1 (mod 17) ⇒ 10^812 ≡ 10^12 ≡ 13 (mod 17).", "hi": "फर्मा प्रमेय से 10^812 ≡ 13 (mod 17)।"}, "steps": {"en": ["Use 10^16 ≡ 1 (mod 17).", "Remainder = 13."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 13।"]}}, "maths-continuity-and-differentiability_Q254": {"correctOption": 3, "explanation": {"en": "C(15, 5) = 3003.", "hi": "C(15, 5) = 3003।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(15,5) = 3003."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 3003।"]}}, "maths-continuity-and-differentiability_Q255": {"correctOption": 3, "explanation": {"en": "Max = centre distance + radius = 2.83 + 1 = 3.83.", "hi": "अधिकतम = 2.83 + 1 = 3.83।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 3.83."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 3.83।"]}}, "maths-continuity-and-differentiability_Q256": {"correctOption": 3, "explanation": {"en": "By Fermat's Little Theorem, 9^18 ≡ 1 (mod 19) ⇒ 9^1147 ≡ 9^13 ≡ 6 (mod 19).", "hi": "फर्मा प्रमेय से 9^1147 ≡ 6 (mod 19)।"}, "steps": {"en": ["Use 9^18 ≡ 1 (mod 19).", "Remainder = 6."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 6।"]}}, "maths-continuity-and-differentiability_Q257": {"correctOption": 2, "explanation": {"en": "C(8, 2) = 28.", "hi": "C(8, 2) = 28।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(8,2) = 28."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 28।"]}}, "maths-continuity-and-differentiability_Q258": {"correctOption": 3, "explanation": {"en": "Max = centre distance + radius = 14.56 + 4 = 18.56.", "hi": "अधिकतम = 14.56 + 4 = 18.56।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 18.56."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 18.56।"]}}, "maths-continuity-and-differentiability_Q259": {"correctOption": 2, "explanation": {"en": "By Fermat's Little Theorem, 16^18 ≡ 1 (mod 19) ⇒ 16^1192 ≡ 16^4 ≡ 5 (mod 19).", "hi": "फर्मा प्रमेय से 16^1192 ≡ 5 (mod 19)।"}, "steps": {"en": ["Use 16^18 ≡ 1 (mod 19).", "Remainder = 5."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 5।"]}}, "maths-continuity-and-differentiability_Q260": {"correctOption": 1, "explanation": {"en": "C(6, 5) = 6.", "hi": "C(6, 5) = 6।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(6,5) = 6."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 6।"]}}, "maths-continuity-and-differentiability_Q261": {"correctOption": 3, "explanation": {"en": "Max = centre distance + radius = 7.0 + 6 = 13.0.", "hi": "अधिकतम = 7.0 + 6 = 13.0।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 13.0."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 13.0।"]}}, "maths-continuity-and-differentiability_Q262": {"correctOption": 0, "explanation": {"en": "By Fermat's Little Theorem, 5^10 ≡ 1 (mod 11) ⇒ 5^674 ≡ 5^4 ≡ 9 (mod 11).", "hi": "फर्मा प्रमेय से 5^674 ≡ 9 (mod 11)।"}, "steps": {"en": ["Use 5^10 ≡ 1 (mod 11).", "Remainder = 9."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 9।"]}}, "maths-continuity-and-differentiability_Q263": {"correctOption": 0, "explanation": {"en": "v_11(12^1331−1) = v_11(11) + v_11(1331) = 1 + 3 = 4.", "hi": "LTE से v_11 = 1 + 3 = 4।"}, "steps": {"en": ["Apply LTE for odd prime 11.", "v_p = 1 + 3 = 4."], "hi": ["LTE लगाएँ।", "उत्तर = 4।"]}}, "maths-continuity-and-differentiability_Q264": {"correctOption": 3, "explanation": {"en": "C(17, 6) = 12376.", "hi": "C(17, 6) = 12376।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(17,6) = 12376."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 12376।"]}}, "maths-continuity-and-differentiability_Q265": {"correctOption": 3, "explanation": {"en": "Max = centre distance + radius = 11.18 + 4 = 15.18.", "hi": "अधिकतम = 11.18 + 4 = 15.18।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 15.18."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 15.18।"]}}, "maths-continuity-and-differentiability_Q266": {"correctOption": 1, "explanation": {"en": "By Fermat's Little Theorem, 5^18 ≡ 1 (mod 19) ⇒ 5^590 ≡ 5^14 ≡ 9 (mod 19).", "hi": "फर्मा प्रमेय से 5^590 ≡ 9 (mod 19)।"}, "steps": {"en": ["Use 5^18 ≡ 1 (mod 19).", "Remainder = 9."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 9।"]}}, "maths-continuity-and-differentiability_Q267": {"correctOption": 2, "explanation": {"en": "Max = centre distance + radius = 6.4 + 5 = 11.4.", "hi": "अधिकतम = 6.4 + 5 = 11.4।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 11.4."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 11.4।"]}}, "maths-continuity-and-differentiability_Q268": {"correctOption": 3, "explanation": {"en": "By Fermat's Little Theorem, 5^6 ≡ 1 (mod 7) ⇒ 5^55 ≡ 5^1 ≡ 5 (mod 7).", "hi": "फर्मा प्रमेय से 5^55 ≡ 5 (mod 7)।"}, "steps": {"en": ["Use 5^6 ≡ 1 (mod 7).", "Remainder = 5."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 5।"]}}, "maths-continuity-and-differentiability_Q269": {"correctOption": 3, "explanation": {"en": "Latus rectum = 4a = 116, focus = (29, 0).", "hi": "नाभिलंब = 116, नाभि = (29, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 116, focus = (29, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 116, (29, 0)।"]}}, "maths-continuity-and-differentiability_Q270": {"correctOption": 2, "explanation": {"en": "Max = centre distance + radius = 17.46 + 6 = 23.46.", "hi": "अधिकतम = 17.46 + 6 = 23.46।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 23.46."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 23.46।"]}}, "maths-continuity-and-differentiability_Q271": {"correctOption": 1, "explanation": {"en": "By Fermat's Little Theorem, 8^10 ≡ 1 (mod 11) ⇒ 8^714 ≡ 8^4 ≡ 4 (mod 11).", "hi": "फर्मा प्रमेय से 8^714 ≡ 4 (mod 11)।"}, "steps": {"en": ["Use 8^10 ≡ 1 (mod 11).", "Remainder = 4."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 4।"]}}, "maths-continuity-and-differentiability_Q272": {"correctOption": 2, "explanation": {"en": "v_7(29^343−1) = v_7(28) + v_7(343) = 1 + 3 = 4.", "hi": "LTE से v_7 = 1 + 3 = 4।"}, "steps": {"en": ["Apply LTE for odd prime 7.", "v_p = 1 + 3 = 4."], "hi": ["LTE लगाएँ।", "उत्तर = 4।"]}}, "maths-continuity-and-differentiability_Q273": {"correctOption": 0, "explanation": {"en": "C(6, 4) = 15.", "hi": "C(6, 4) = 15।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(6,4) = 15."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 15।"]}}, "maths-continuity-and-differentiability_Q274": {"correctOption": 0, "explanation": {"en": "Max = centre distance + radius = 11.4 + 5 = 16.4.", "hi": "अधिकतम = 11.4 + 5 = 16.4।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 16.4."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 16.4।"]}}, "maths-continuity-and-differentiability_Q275": {"correctOption": 0, "explanation": {"en": "By Fermat's Little Theorem, 3^6 ≡ 1 (mod 7) ⇒ 3^459 ≡ 3^3 ≡ 6 (mod 7).", "hi": "फर्मा प्रमेय से 3^459 ≡ 6 (mod 7)।"}, "steps": {"en": ["Use 3^6 ≡ 1 (mod 7).", "Remainder = 6."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 6।"]}}, "maths-continuity-and-differentiability_Q276": {"correctOption": 1, "explanation": {"en": "Max = centre distance + radius = 6.08 + 3 = 9.08.", "hi": "अधिकतम = 6.08 + 3 = 9.08।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 9.08."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 9.08।"]}}, "maths-continuity-and-differentiability_Q277": {"correctOption": 0, "explanation": {"en": "By Fermat's Little Theorem, 3^12 ≡ 1 (mod 13) ⇒ 3^520 ≡ 3^4 ≡ 3 (mod 13).", "hi": "फर्मा प्रमेय से 3^520 ≡ 3 (mod 13)।"}, "steps": {"en": ["Use 3^12 ≡ 1 (mod 13).", "Remainder = 3."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 3।"]}}, "maths-continuity-and-differentiability_Q278": {"correctOption": 3, "explanation": {"en": "Latus rectum = 4a = 140, focus = (35, 0).", "hi": "नाभिलंब = 140, नाभि = (35, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 140, focus = (35, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 140, (35, 0)।"]}}, "maths-continuity-and-differentiability_Q279": {"correctOption": 2, "explanation": {"en": "v_7(8^343−1) = v_7(7) + v_7(343) = 1 + 3 = 4.", "hi": "LTE से v_7 = 1 + 3 = 4।"}, "steps": {"en": ["Apply LTE for odd prime 7.", "v_p = 1 + 3 = 4."], "hi": ["LTE लगाएँ।", "उत्तर = 4।"]}}, "maths-continuity-and-differentiability_Q280": {"correctOption": 1, "explanation": {"en": "C(14, 2) = 91.", "hi": "C(14, 2) = 91।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(14,2) = 91."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 91।"]}}, "maths-continuity-and-differentiability_Q281": {"correctOption": 3, "explanation": {"en": "Max = centre distance + radius = 8.54 + 3 = 11.54.", "hi": "अधिकतम = 8.54 + 3 = 11.54।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 11.54."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 11.54।"]}}, "maths-continuity-and-differentiability_Q282": {"correctOption": 1, "explanation": {"en": "By Fermat's Little Theorem, 5^10 ≡ 1 (mod 11) ⇒ 5^162 ≡ 5^2 ≡ 3 (mod 11).", "hi": "फर्मा प्रमेय से 5^162 ≡ 3 (mod 11)।"}, "steps": {"en": ["Use 5^10 ≡ 1 (mod 11).", "Remainder = 3."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 3।"]}}, "maths-continuity-and-differentiability_Q283": {"correctOption": 2, "explanation": {"en": "Latus rectum = 4a = 72, focus = (18, 0).", "hi": "नाभिलंब = 72, नाभि = (18, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 72, focus = (18, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 72, (18, 0)।"]}}, "maths-continuity-and-differentiability_Q284": {"correctOption": 1, "explanation": {"en": "C(9, 2) = 36.", "hi": "C(9, 2) = 36।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(9,2) = 36."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 36।"]}}, "maths-continuity-and-differentiability_Q285": {"correctOption": 3, "explanation": {"en": "Max = centre distance + radius = 5.1 + 1 = 6.1.", "hi": "अधिकतम = 5.1 + 1 = 6.1।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 6.1."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 6.1।"]}}, "maths-continuity-and-differentiability_Q286": {"correctOption": 3, "explanation": {"en": "By Fermat's Little Theorem, 14^16 ≡ 1 (mod 17) ⇒ 14^337 ≡ 14^1 ≡ 14 (mod 17).", "hi": "फर्मा प्रमेय से 14^337 ≡ 14 (mod 17)।"}, "steps": {"en": ["Use 14^16 ≡ 1 (mod 17).", "Remainder = 14."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 14।"]}}, "maths-continuity-and-differentiability_Q287": {"correctOption": 1, "explanation": {"en": "Latus rectum = 4a = 104, focus = (26, 0).", "hi": "नाभिलंब = 104, नाभि = (26, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 104, focus = (26, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 104, (26, 0)।"]}}, "maths-continuity-and-differentiability_Q288": {"correctOption": 1, "explanation": {"en": "Max = centre distance + radius = 14.42 + 3 = 17.42.", "hi": "अधिकतम = 14.42 + 3 = 17.42।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 17.42."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 17.42।"]}}, "maths-continuity-and-differentiability_Q289": {"correctOption": 2, "explanation": {"en": "By Fermat's Little Theorem, 9^10 ≡ 1 (mod 11) ⇒ 9^139 ≡ 9^9 ≡ 5 (mod 11).", "hi": "फर्मा प्रमेय से 9^139 ≡ 5 (mod 11)।"}, "steps": {"en": ["Use 9^10 ≡ 1 (mod 11).", "Remainder = 5."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 5।"]}}, "maths-continuity-and-differentiability_Q290": {"correctOption": 2, "explanation": {"en": "tan(14x)(1 − cos(14x))/x³ → 14·(14²/2) = 1372.0.", "hi": "सीमा मान = 1372.0।"}, "steps": {"en": ["Factor tan(kx)(1−cos(kx)).", "Result = 1372.0."], "hi": ["मानक सीमा लगाएँ।", "उत्तर = 1372.0।"]}}, "maths-continuity-and-differentiability_Q291": {"correctOption": 0, "explanation": {"en": "v_3(7^81−1) = v_3(6) + v_3(81) = 1 + 4 = 5.", "hi": "LTE से v_3 = 1 + 4 = 5।"}, "steps": {"en": ["Apply LTE for odd prime 3.", "v_p = 1 + 4 = 5."], "hi": ["LTE लगाएँ।", "उत्तर = 5।"]}}, "maths-continuity-and-differentiability_Q292": {"correctOption": 3, "explanation": {"en": "Max = centre distance + radius = 12.0 + 2 = 14.0.", "hi": "अधिकतम = 12.0 + 2 = 14.0।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 14.0."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 14.0।"]}}, "maths-continuity-and-differentiability_Q293": {"correctOption": 1, "explanation": {"en": "By Fermat's Little Theorem, 8^12 ≡ 1 (mod 13) ⇒ 8^742 ≡ 8^10 ≡ 12 (mod 13).", "hi": "फर्मा प्रमेय से 8^742 ≡ 12 (mod 13)।"}, "steps": {"en": ["Use 8^12 ≡ 1 (mod 13).", "Remainder = 12."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 12।"]}}, "maths-continuity-and-differentiability_Q294": {"correctOption": 0, "explanation": {"en": "C(10, 4) = 210.", "hi": "C(10, 4) = 210।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(10,4) = 210."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 210।"]}}, "maths-continuity-and-differentiability_Q295": {"correctOption": 1, "explanation": {"en": "Max = centre distance + radius = 3.16 + 3 = 6.16.", "hi": "अधिकतम = 3.16 + 3 = 6.16।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 6.16."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 6.16।"]}}, "maths-continuity-and-differentiability_Q296": {"correctOption": 2, "explanation": {"en": "By Fermat's Little Theorem, 5^12 ≡ 1 (mod 13) ⇒ 5^723 ≡ 5^3 ≡ 8 (mod 13).", "hi": "फर्मा प्रमेय से 5^723 ≡ 8 (mod 13)।"}, "steps": {"en": ["Use 5^12 ≡ 1 (mod 13).", "Remainder = 8."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 8।"]}}, "maths-continuity-and-differentiability_Q297": {"correctOption": 0, "explanation": {"en": "v_3(7^9−1) = v_3(6) + v_3(9) = 1 + 2 = 3.", "hi": "LTE से v_3 = 1 + 2 = 3।"}, "steps": {"en": ["Apply LTE for odd prime 3.", "v_p = 1 + 2 = 3."], "hi": ["LTE लगाएँ।", "उत्तर = 3।"]}}, "maths-continuity-and-differentiability_Q298": {"correctOption": 0, "explanation": {"en": "Max = centre distance + radius = 10.0 + 2 = 12.0.", "hi": "अधिकतम = 10.0 + 2 = 12.0।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 12.0."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 12.0।"]}}, "maths-continuity-and-differentiability_Q299": {"correctOption": 0, "explanation": {"en": "By Fermat's Little Theorem, 17^18 ≡ 1 (mod 19) ⇒ 17^714 ≡ 17^12 ≡ 11 (mod 19).", "hi": "फर्मा प्रमेय से 17^714 ≡ 11 (mod 19)।"}, "steps": {"en": ["Use 17^18 ≡ 1 (mod 19).", "Remainder = 11."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 11।"]}}, "maths-continuity-and-differentiability_Q300": {"correctOption": 1, "explanation": {"en": "Max = centre distance + radius = 17.49 + 1 = 18.49.", "hi": "अधिकतम = 17.49 + 1 = 18.49।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 18.49."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 18.49।"]}}}};})(window);
+window.VENU_CHAPTER_MOCK_BANKS = window.VENU_CHAPTER_MOCK_BANKS || {};
+window.VENU_CHAPTER_MOCK_BANKS["maths-continuity-and-differentiability"] = {
+  "questions": [
+    {
+      "id": "maths-continuity-and-differentiability_Q001",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "If f(x) = sin(3x)/x for x ≠ 0 and f(0) = k is continuous at x = 0, find k.",
+        "hi": "यदि x ≠ 0 के लिए f(x) = sin(3x)/x तथा f(0) = k, x = 0 पर संतत है, तो k ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "1/3",
+          "hi": "1/3"
+        },
+        {
+          "en": "0",
+          "hi": "0"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        }
+      ]
+    },
+    {
+      "id": "maths-continuity-and-differentiability_Q002",
+      "difficulty": "Easy",
+      "topic": "Continuity",
+      "subtopic": "Three Continuity Conditions",
+      "question": {
+        "en": "For a real function f(x) to be continuous at an interior point x = c, which condition is necessary and sufficient?",
+        "hi": "आंतरिक बिंदु x = c पर वास्तविक फलन f(x) के संतत होने के लिए कौन सी शर्त आवश्यक और पर्याप्त है?"
+      },
+      "options": [
+        {
+          "en": "f(c) is defined even if LHL ≠ RHL",
+          "hi": "f(c) परिभाषित हो चाहे LHL ≠ RHL हो"
+        },
+        {
+          "en": "lim_{x→c} f(x) exists finitely and equals f(c)",
+          "hi": "lim_{x→c} f(x) परिमित रूप से अस्तित्व में हो और f(c) के बराबर हो"
+        },
+        {
+          "en": "f'(c) exists and equals zero",
+          "hi": "f'(c) अस्तित्व में हो और शून्य हो"
+        },
+        {
+          "en": "LHL and RHL are both infinite",
+          "hi": "LHL और RHL दोनों अनंत हों"
+        }
+      ]
+    },
+    {
+      "id": "maths-continuity-and-differentiability_Q003",
+      "difficulty": "Easy",
+      "topic": "Differentiability",
+      "subtopic": "Differentiability Implies Continuity",
+      "question": {
+        "en": "Which logical implication is universally true for all functions f: ℝ → ℝ at a point x = c?",
+        "hi": "किसी बिंदु x = c पर सभी फलनों f: ℝ → ℝ के लिए कौन सा तार्किक कथन सदैव सत्य होता है?"
+      },
+      "options": [
+        {
+          "en": "Continuous at c ⇒ Differentiable at c",
+          "hi": "c पर संतत ⇒ c पर अवकलनीय"
+        },
+        {
+          "en": "Discontinuous at c ⇒ Differentiable at c",
+          "hi": "c पर असंतत ⇒ c पर अवकलनीय"
+        },
+        {
+          "en": "Differentiable at c ⇒ Continuous at c (converse is false)",
+          "hi": "c पर अवकलनीय ⇒ c पर संतत (विलोम सदैव सत्य नहीं)"
+        },
+        {
+          "en": "Continuous and differentiable are completely independent",
+          "hi": "सांतत्य और अवकलनीयता पूर्णतः स्वतंत्र हैं"
+        }
+      ]
+    },
+    {
+      "id": "maths-continuity-and-differentiability_Q004",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "If y = x^x (x > 0), find dy/dx at x = 2.",
+        "hi": "यदि y = x^x (x > 0) है, तो x = 2 पर dy/dx ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "4(1 + ln 2)",
+          "hi": "4(1 + ln 2)"
+        },
+        {
+          "en": "4 ln 2",
+          "hi": "4 ln 2"
+        },
+        {
+          "en": "2(1 + ln 2)",
+          "hi": "2(1 + ln 2)"
+        }
+      ]
+    },
+    {
+      "id": "maths-continuity-and-differentiability_Q005",
+      "difficulty": "Medium",
+      "topic": "Mean Value Theorems",
+      "subtopic": "Rolle's Theorem Hypotheses",
+      "question": {
+        "en": "Which hypothesis is NOT required for Rolle's theorem on a closed interval [a, b]?",
+        "hi": "संवृत अंतराल [a, b] पर रोले के प्रमेय (Rolle's theorem) के लिए कौन सी शर्त आवश्यक नहीं है?"
+      },
+      "options": [
+        {
+          "en": "f(x) is continuous on [a, b]",
+          "hi": "f(x) का [a, b] पर संतत होना"
+        },
+        {
+          "en": "f(x) is strictly increasing on (a, b)",
+          "hi": "f(x) का (a, b) पर निरंतर वर्धमान होना"
+        },
+        {
+          "en": "f(x) is differentiable on (a, b)",
+          "hi": "f(x) का (a, b) पर अवकलनीय होना"
+        },
+        {
+          "en": "f(a) = f(b)",
+          "hi": "f(a) = f(b)"
+        }
+      ]
+    },
+    {
+      "id": "maths-continuity-and-differentiability_Q006",
+      "difficulty": "Medium",
+      "topic": "Inverse Trig Derivatives",
+      "subtopic": "Derivative of arctan(x)",
+      "question": {
+        "en": "What is the derivative of f(x) = tan⁻¹(x) with respect to x?",
+        "hi": "x के सापेक्ष f(x) = tan⁻¹(x) का अवकलज क्या होता है?"
+      },
+      "options": [
+        {
+          "en": "1 / √(1 − x²)",
+          "hi": "1 / √(1 − x²)"
+        },
+        {
+          "en": "−1 / (1 + x²)",
+          "hi": "−1 / (1 + x²)"
+        },
+        {
+          "en": "1 / (1 − x²)",
+          "hi": "1 / (1 − x²)"
+        },
+        {
+          "en": "1 / (1 + x²)",
+          "hi": "1 / (1 + x²)"
+        }
+      ]
+    },
+    {
+      "id": "maths-continuity-and-differentiability_Q007",
+      "difficulty": "Hard",
+      "topic": "Logarithmic Differentiation",
+      "subtopic": "Derivative of x^x",
+      "question": {
+        "en": "What is d/dx (xˣ) for x > 0?",
+        "hi": "x > 0 के लिए d/dx (xˣ) का मान क्या होता है?"
+      },
+      "options": [
+        {
+          "en": "xˣ (1 + ln x)",
+          "hi": "xˣ (1 + ln x)"
+        },
+        {
+          "en": "x · x^(x−1)",
+          "hi": "x · x^(x−1)"
+        },
+        {
+          "en": "xˣ ln x",
+          "hi": "xˣ ln x"
+        },
+        {
+          "en": "x^(x−1) (1 + ln x)",
+          "hi": "x^(x−1) (1 + ln x)"
+        }
+      ]
+    },
+    {
+      "id": "maths-continuity-and-differentiability_Q008",
+      "difficulty": "Pro Max",
+      "topic": "Continuity of Floor Function",
+      "subtopic": "Greatest Integer Discontinuities",
+      "question": {
+        "en": "Where is the greatest integer function f(x) = ⌊x⌋ discontinuous on ℝ?",
+        "hi": "महत्तम पूर्णांक फलन f(x) = ⌊x⌋, ℝ पर किन बिंदुओं पर असंतत होता है?"
+      },
+      "options": [
+        {
+          "en": "At every integer x ∈ ℤ (jump discontinuity of size 1)",
+          "hi": "प्रत्येक पूर्णांक x ∈ ℤ पर (1 इकाई की कूद असंततता)"
+        },
+        {
+          "en": "Nowhere on ℝ",
+          "hi": "ℝ पर कहीं नहीं"
+        },
+        {
+          "en": "Only at x = 0",
+          "hi": "केवल x = 0 पर"
+        },
+        {
+          "en": "At all irrational numbers",
+          "hi": "सभी अपरिमेय संख्याओं पर"
+        }
+      ]
+    },
+    {
+      "id": "maths-continuity-and-differentiability_Q009",
+      "difficulty": "Easy",
+      "topic": "Piecewise Continuity",
+      "subtopic": "Parameter Matching",
+      "question": {
+        "en": "Find the constant m that makes f(x) = 3x + 1 (for x ≤ 1) and f(x) = m x² + 1 (for x > 1) continuous at x = 1 in a real-analysis problem.",
+        "hi": "एक वास्तविक विश्लेषण प्रश्न में m का वह मान ज्ञात कीजिए जिसके लिए f(x) = 3x + 1 (x ≤ 1) तथा f(x) = m x² + 1 (x > 1), x = 1 पर संतत हो।"
+      },
+      "options": [
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        }
+      ]
+    },
+    {
+      "id": "maths-continuity-and-differentiability_Q010",
+      "difficulty": "Easy",
+      "topic": "Chain Rule",
+      "subtopic": "Composite Power Derivative",
+      "question": {
+        "en": "Using the chain rule for a coordinate-plane locus, compute f'(0) for f(x) = (3x + 2)^4.",
+        "hi": "एक निर्देशांक-तल बिंदुपथ के लिए श्रृंखला नियम का उपयोग करके f(x) = (3x + 2)^4 के लिए f'(0) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "32",
+          "hi": "32"
+        },
+        {
+          "en": "96",
+          "hi": "96"
+        },
+        {
+          "en": "99",
+          "hi": "99"
+        },
+        {
+          "en": "192",
+          "hi": "192"
+        }
+      ]
+    },
+    {
+      "id": "maths-continuity-and-differentiability_Q011",
+      "difficulty": "Medium",
+      "topic": "Mean Value Theorem",
+      "subtopic": "Quadratic LMVT",
+      "question": {
+        "en": "For f(x) = x² + 5x on [3, 7] in a calculus optimization drill, find the value c ∈ (3, 7) guaranteed by Lagrange's Mean Value Theorem.",
+        "hi": "एक कलन इष्टतमीकरण अभ्यास में अंतराल [3, 7] पर f(x) = x² + 5x के लिए लाग्रांज माध्य मान प्रमेय द्वारा प्राप्त c ∈ (3, 7) का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "7",
+          "hi": "7"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        }
+      ]
+    },
+    {
+      "id": "maths-continuity-and-differentiability_Q012",
+      "difficulty": "Easy",
+      "topic": "Higher-Order Derivatives",
+      "subtopic": "Second Derivative",
+      "question": {
+        "en": "If y = e^(6x) within an algebraic mapping study, find the value of d²y/dx² at x = 0.",
+        "hi": "एक बीजीय प्रतिचित्रण अध्ययन के भीतर यदि y = e^(6x) है, तो x = 0 पर d²y/dx² का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "42",
+          "hi": "42"
+        },
+        {
+          "en": "72",
+          "hi": "72"
+        },
+        {
+          "en": "36",
+          "hi": "36"
+        }
+      ]
+    },
+    {
+      "id": "maths-continuity-and-differentiability_Q013",
+      "difficulty": "Medium",
+      "topic": "Parametric Differentiation",
+      "subtopic": "Parabolic Parameter",
+      "question": {
+        "en": "For the parametric curve x = 6t², y = 12t in a 3D spatial geometry model, calculate dy/dx at t = 3.",
+        "hi": "एक त्रिविम ज्यामिति मॉडल में प्राचलिक वक्र x = 6t², y = 12t के लिए t = 3 पर dy/dx ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "1/3",
+          "hi": "1/3"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "2/3",
+          "hi": "2/3"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        }
+      ]
+    },
+    {
+      "id": "maths-continuity-and-differentiability_Q014",
+      "difficulty": "Hard",
+      "topic": "Differentiability",
+      "subtopic": "Modulus Corner Points",
+      "question": {
+        "en": "How many points on ℝ fail to be differentiable for f(x) = Σ_{k=1}^2 |x − k| during a limit evaluation exercise?",
+        "hi": "एक सीमा मूल्यांकन अभ्यास के दौरान फलन f(x) = Σ_{k=1}^2 |x − k|, ℝ के कितने बिंदुओं पर अवकलनीय नहीं है?"
+      },
+      "options": [
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        }
+      ]
+    },
+    {
+      "id": "maths-continuity-and-differentiability_Q015",
+      "difficulty": "Hard",
+      "topic": "Implicit Differentiation",
+      "subtopic": "Quadratic Implicit Curve",
+      "question": {
+        "en": "For the implicit curve 2x² + 2y² = 4 for a JEE Main calculus set, determine dy/dx at the point (1, 1).",
+        "hi": "एक JEE Main कलन सेट के लिए अस्पष्ट वक्र 2x² + 2y² = 4 के लिए बिंदु (1, 1) पर dy/dx ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "1",
+          "hi": "1"
+        },
+        {
+          "en": "-2",
+          "hi": "-2"
+        },
+        {
+          "en": "-4",
+          "hi": "-4"
+        },
+        {
+          "en": "-1",
+          "hi": "-1"
+        }
+      ]
+    },
+    {
+      "id": "maths-continuity-and-differentiability_Q016",
+      "difficulty": "Pro Max",
+      "topic": "Continuity",
+      "subtopic": "Removable Discontinuity",
+      "question": {
+        "en": "What value must be assigned to f(11) to make f(x) = (x² − 121)/(x − 11) (x ≠ 11) continuous at x = 11 in a differential curve analysis?",
+        "hi": "एक अवकल वक्र विश्लेषण में f(x) = (x² − 121)/(x − 11) (x ≠ 11) को x = 11 पर संतत बनाने के लिए f(11) का मान क्या होना चाहिए?"
+      },
+      "options": [
+        {
+          "en": "11",
+          "hi": "11"
+        },
+        {
+          "en": "121",
+          "hi": "121"
+        },
+        {
+          "en": "22",
+          "hi": "22"
+        },
+        {
+          "en": "24",
+          "hi": "24"
+        }
+      ]
+    },
+    {
+      "id": "maths-continuity-and-differentiability_Q017",
+      "difficulty": "Easy",
+      "topic": "Piecewise Continuity",
+      "subtopic": "Parameter Matching",
+      "question": {
+        "en": "Find the constant m that makes f(x) = 3x + 3 (for x ≤ 1) and f(x) = m x² + 3 (for x > 1) continuous at x = 1 across a restricted real domain.",
+        "hi": "एक प्रतिबंधित वास्तविक प्रांत पर m का वह मान ज्ञात कीजिए जिसके लिए f(x) = 3x + 3 (x ≤ 1) तथा f(x) = m x² + 3 (x > 1), x = 1 पर संतत हो।"
+      },
+      "options": [
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        }
+      ]
+    },
+    {
+      "id": "maths-continuity-and-differentiability_Q018",
+      "difficulty": "Easy",
+      "topic": "Chain Rule",
+      "subtopic": "Composite Power Derivative",
+      "question": {
+        "en": "Using the chain rule in a conic-section tangent check, compute f'(0) for f(x) = (3x + 1)^3.",
+        "hi": "एक शांकव स्पर्शरेखा जाँच में श्रृंखला नियम का उपयोग करके f(x) = (3x + 1)^3 के लिए f'(0) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "9",
+          "hi": "9"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "12",
+          "hi": "12"
+        },
+        {
+          "en": "18",
+          "hi": "18"
+        }
+      ]
+    },
+    {
+      "id": "maths-continuity-and-differentiability_Q019",
+      "difficulty": "Medium",
+      "topic": "Mean Value Theorem",
+      "subtopic": "Quadratic LMVT",
+      "question": {
+        "en": "For f(x) = x² + 5x on [1, 5] for an Olympiad algebra question, find the value c ∈ (1, 5) guaranteed by Lagrange's Mean Value Theorem.",
+        "hi": "एक ओलंपियाड बीजगणित प्रश्न के लिए अंतराल [1, 5] पर f(x) = x² + 5x के लिए लाग्रांज माध्य मान प्रमेय द्वारा प्राप्त c ∈ (1, 5) का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "1",
+          "hi": "1"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        }
+      ]
+    },
+    {
+      "id": "maths-continuity-and-differentiability_Q020",
+      "difficulty": "Easy",
+      "topic": "Higher-Order Derivatives",
+      "subtopic": "Second Derivative",
+      "question": {
+        "en": "If y = e^(6x) during a continuity boundary test, find the value of d²y/dx² at x = 0.",
+        "hi": "एक सांतत्य सीमा परीक्षण के दौरान यदि y = e^(6x) है, तो x = 0 पर d²y/dx² का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "36",
+          "hi": "36"
+        },
+        {
+          "en": "42",
+          "hi": "42"
+        },
+        {
+          "en": "72",
+          "hi": "72"
+        }
+      ]
+    },
+    {
+      "id": "maths-continuity-and-differentiability_Q021",
+      "difficulty": "Medium",
+      "topic": "Parametric Differentiation",
+      "subtopic": "Parabolic Parameter",
+      "question": {
+        "en": "For the parametric curve x = 2t², y = 4t in a vector-line intersection task, calculate dy/dx at t = 3.",
+        "hi": "एक सदिश-रेखा प्रतिच्छेदन कार्य में प्राचलिक वक्र x = 2t², y = 4t के लिए t = 3 पर dy/dx ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "1/3",
+          "hi": "1/3"
+        },
+        {
+          "en": "2/3",
+          "hi": "2/3"
+        },
+        {
+          "en": "4/3",
+          "hi": "4/3"
+        }
+      ]
+    },
+    {
+      "id": "maths-continuity-and-differentiability_Q022",
+      "difficulty": "Hard",
+      "topic": "Differentiability",
+      "subtopic": "Modulus Corner Points",
+      "question": {
+        "en": "How many points on ℝ fail to be differentiable for f(x) = Σ_{k=1}^5 |x − k| with a smooth polynomial curve?",
+        "hi": "एक चिकने बहुपद वक्र के साथ फलन f(x) = Σ_{k=1}^5 |x − k|, ℝ के कितने बिंदुओं पर अवकलनीय नहीं है?"
+      },
+      "options": [
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "10",
+          "hi": "10"
+        }
+      ]
+    },
+    {
+      "id": "maths-continuity-and-differentiability_Q023",
+      "difficulty": "Hard",
+      "topic": "Implicit Differentiation",
+      "subtopic": "Quadratic Implicit Curve",
+      "question": {
+        "en": "For the implicit curve 4x² + 2y² = 6 for a monotonicity sign check, determine dy/dx at the point (1, 1).",
+        "hi": "एक एकदिष्टता चिह्न जाँच के लिए अस्पष्ट वक्र 4x² + 2y² = 6 के लिए बिंदु (1, 1) पर dy/dx ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "-2",
+          "hi": "-2"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "-1/2",
+          "hi": "-1/2"
+        },
+        {
+          "en": "-3",
+          "hi": "-3"
+        }
+      ]
+    },
+    {
+      "id": "maths-continuity-and-differentiability_Q024",
+      "difficulty": "Pro Max",
+      "topic": "Continuity",
+      "subtopic": "Removable Discontinuity",
+      "question": {
+        "en": "What value must be assigned to f(7) to make f(x) = (x² − 49)/(x − 7) (x ≠ 7) continuous at x = 7 in a discrete-set relation problem?",
+        "hi": "एक विविक्त-समुच्चय संबंध प्रश्न में f(x) = (x² − 49)/(x − 7) (x ≠ 7) को x = 7 पर संतत बनाने के लिए f(7) का मान क्या होना चाहिए?"
+      },
+      "options": [
+        {
+          "en": "7",
+          "hi": "7"
+        },
+        {
+          "en": "14",
+          "hi": "14"
+        },
+        {
+          "en": "49",
+          "hi": "49"
+        },
+        {
+          "en": "16",
+          "hi": "16"
+        }
+      ]
+    },
+    {
+      "id": "maths-continuity-and-differentiability_Q025",
+      "difficulty": "Easy",
+      "topic": "Piecewise Continuity",
+      "subtopic": "Parameter Matching",
+      "question": {
+        "en": "Find the constant m that makes f(x) = 3x + 2 (for x ≤ 1) and f(x) = m x² + 2 (for x > 1) continuous at x = 1 during an eccentricity calculation.",
+        "hi": "एक उत्केंद्रता गणना के दौरान m का वह मान ज्ञात कीजिए जिसके लिए f(x) = 3x + 2 (x ≤ 1) तथा f(x) = m x² + 2 (x > 1), x = 1 पर संतत हो।"
+      },
+      "options": [
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        }
+      ]
+    },
+    {
+      "id": "maths-continuity-and-differentiability_Q026",
+      "difficulty": "Easy",
+      "topic": "Chain Rule",
+      "subtopic": "Composite Power Derivative",
+      "question": {
+        "en": "Using the chain rule in a normal-line geometry problem, compute f'(0) for f(x) = (3x + 3)^5.",
+        "hi": "एक अभिलंब-रेखा ज्यामिति प्रश्न में श्रृंखला नियम का उपयोग करके f(x) = (3x + 3)^5 के लिए f'(0) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "1215",
+          "hi": "1215"
+        },
+        {
+          "en": "405",
+          "hi": "405"
+        },
+        {
+          "en": "1218",
+          "hi": "1218"
+        },
+        {
+          "en": "2430",
+          "hi": "2430"
+        }
+      ]
+    },
+    {
+      "id": "maths-continuity-and-differentiability_Q027",
+      "difficulty": "Medium",
+      "topic": "Mean Value Theorem",
+      "subtopic": "Quadratic LMVT",
+      "question": {
+        "en": "For f(x) = x² + 5x on [4, 8] for a bijective function check, find the value c ∈ (4, 8) guaranteed by Lagrange's Mean Value Theorem.",
+        "hi": "एक एकैकी आच्छादक फलन जाँच के लिए अंतराल [4, 8] पर f(x) = x² + 5x के लिए लाग्रांज माध्य मान प्रमेय द्वारा प्राप्त c ∈ (4, 8) का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "8",
+          "hi": "8"
+        },
+        {
+          "en": "7",
+          "hi": "7"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        }
+      ]
+    },
+    {
+      "id": "maths-continuity-and-differentiability_Q028",
+      "difficulty": "Easy",
+      "topic": "Higher-Order Derivatives",
+      "subtopic": "Second Derivative",
+      "question": {
+        "en": "If y = e^(6x) in a rate-of-change application, find the value of d²y/dx² at x = 0.",
+        "hi": "एक परिवर्तन-दर अनुप्रयोग में यदि y = e^(6x) है, तो x = 0 पर d²y/dx² का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "36",
+          "hi": "36"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "42",
+          "hi": "42"
+        },
+        {
+          "en": "72",
+          "hi": "72"
+        }
+      ]
+    },
+    {
+      "id": "maths-continuity-and-differentiability_Q029",
+      "difficulty": "Medium",
+      "topic": "Parametric Differentiation",
+      "subtopic": "Parabolic Parameter",
+      "question": {
+        "en": "For the parametric curve x = 4t², y = 8t within a standard Cartesian frame, calculate dy/dx at t = 3.",
+        "hi": "एक मानक कार्तीय निर्देशांक तंत्र के भीतर प्राचलिक वक्र x = 4t², y = 8t के लिए t = 3 पर dy/dx ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "1/3",
+          "hi": "1/3"
+        },
+        {
+          "en": "2/3",
+          "hi": "2/3"
+        },
+        {
+          "en": "4/3",
+          "hi": "4/3"
+        }
+      ]
+    },
+    {
+      "id": "maths-continuity-and-differentiability_Q030",
+      "difficulty": "Hard",
+      "topic": "Differentiability",
+      "subtopic": "Modulus Corner Points",
+      "question": {
+        "en": "How many points on ℝ fail to be differentiable for f(x) = Σ_{k=1}^3 |x − k| during a second-derivative test?",
+        "hi": "एक द्वितीय-अवकलज परीक्षण के दौरान फलन f(x) = Σ_{k=1}^3 |x − k|, ℝ के कितने बिंदुओं पर अवकलनीय नहीं है?"
+      },
+      "options": [
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        }
+      ]
+    },
+    {
+      "id": "maths-continuity-and-differentiability_Q031",
+      "difficulty": "Hard",
+      "topic": "Implicit Differentiation",
+      "subtopic": "Quadratic Implicit Curve",
+      "question": {
+        "en": "For the implicit curve 6x² + 2y² = 8 in a parametric curve investigation, determine dy/dx at the point (1, 1).",
+        "hi": "एक प्राचलिक वक्र अन्वेषण में अस्पष्ट वक्र 6x² + 2y² = 8 के लिए बिंदु (1, 1) पर dy/dx ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "-1/3",
+          "hi": "-1/3"
+        },
+        {
+          "en": "-4",
+          "hi": "-4"
+        },
+        {
+          "en": "-3",
+          "hi": "-3"
+        }
+      ]
+    },
+    {
+      "id": "maths-continuity-and-differentiability_Q032",
+      "difficulty": "Pro Max",
+      "topic": "Continuity",
+      "subtopic": "Removable Discontinuity",
+      "question": {
+        "en": "What value must be assigned to f(15) to make f(x) = (x² − 225)/(x − 15) (x ≠ 15) continuous at x = 15 for a plane-distance computation?",
+        "hi": "एक समतल-दूरी गणना के लिए f(x) = (x² − 225)/(x − 15) (x ≠ 15) को x = 15 पर संतत बनाने के लिए f(15) का मान क्या होना चाहिए?"
+      },
+      "options": [
+        {
+          "en": "15",
+          "hi": "15"
+        },
+        {
+          "en": "225",
+          "hi": "225"
+        },
+        {
+          "en": "30",
+          "hi": "30"
+        },
+        {
+          "en": "32",
+          "hi": "32"
+        }
+      ]
+    },
+    {
+      "id": "maths-continuity-and-differentiability_Q033",
+      "difficulty": "Easy",
+      "topic": "Piecewise Continuity",
+      "subtopic": "Parameter Matching",
+      "question": {
+        "en": "Find the constant m that makes f(x) = 3x + 1 (for x ≤ 1) and f(x) = m x² + 1 (for x > 1) continuous at x = 1 in a Rolle's theorem verification.",
+        "hi": "एक रोले प्रमेय सत्यापन में m का वह मान ज्ञात कीजिए जिसके लिए f(x) = 3x + 1 (x ≤ 1) तथा f(x) = m x² + 1 (x > 1), x = 1 पर संतत हो।"
+      },
+      "options": [
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        }
+      ]
+    },
+    {
+      "id": "maths-continuity-and-differentiability_Q034",
+      "difficulty": "Easy",
+      "topic": "Chain Rule",
+      "subtopic": "Composite Power Derivative",
+      "question": {
+        "en": "Using the chain rule during a focal-chord analysis, compute f'(0) for f(x) = (3x + 2)^4.",
+        "hi": "एक नाभीय-जीवा विश्लेषण के दौरान श्रृंखला नियम का उपयोग करके f(x) = (3x + 2)^4 के लिए f'(0) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "32",
+          "hi": "32"
+        },
+        {
+          "en": "99",
+          "hi": "99"
+        },
+        {
+          "en": "192",
+          "hi": "192"
+        },
+        {
+          "en": "96",
+          "hi": "96"
+        }
+      ]
+    },
+    {
+      "id": "maths-continuity-and-differentiability_Q035",
+      "difficulty": "Medium",
+      "topic": "Mean Value Theorem",
+      "subtopic": "Quadratic LMVT",
+      "question": {
+        "en": "For f(x) = x² + 5x on [2, 6] in an inverse-mapping exercise, find the value c ∈ (2, 6) guaranteed by Lagrange's Mean Value Theorem.",
+        "hi": "एक प्रतिलोम प्रतिचित्रण अभ्यास में अंतराल [2, 6] पर f(x) = x² + 5x के लिए लाग्रांज माध्य मान प्रमेय द्वारा प्राप्त c ∈ (2, 6) का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        }
+      ]
+    },
+    {
+      "id": "maths-continuity-and-differentiability_Q036",
+      "difficulty": "Easy",
+      "topic": "Higher-Order Derivatives",
+      "subtopic": "Second Derivative",
+      "question": {
+        "en": "If y = e^(6x) for a skew-line geometry check, find the value of d²y/dx² at x = 0.",
+        "hi": "एक विषमतलीय-रेखा ज्यामिति जाँच के लिए यदि y = e^(6x) है, तो x = 0 पर d²y/dx² का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "36",
+          "hi": "36"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "42",
+          "hi": "42"
+        },
+        {
+          "en": "72",
+          "hi": "72"
+        }
+      ]
+    },
+    {
+      "id": "maths-continuity-and-differentiability_Q037",
+      "difficulty": "Medium",
+      "topic": "Parametric Differentiation",
+      "subtopic": "Parabolic Parameter",
+      "question": {
+        "en": "For the parametric curve x = 6t², y = 12t in a tangent-slope computation, calculate dy/dx at t = 3.",
+        "hi": "एक स्पर्शरेखा-ढाल गणना में प्राचलिक वक्र x = 6t², y = 12t के लिए t = 3 पर dy/dx ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "1/3",
+          "hi": "1/3"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "2/3",
+          "hi": "2/3"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        }
+      ]
+    },
+    {
+      "id": "maths-continuity-and-differentiability_Q038",
+      "difficulty": "Hard",
+      "topic": "Differentiability",
+      "subtopic": "Modulus Corner Points",
+      "question": {
+        "en": "How many points on ℝ fail to be differentiable for f(x) = Σ_{k=1}^6 |x − k| during an equivalence-class count?",
+        "hi": "एक तुल्यता-वर्ग गणना के दौरान फलन f(x) = Σ_{k=1}^6 |x − k|, ℝ के कितने बिंदुओं पर अवकलनीय नहीं है?"
+      },
+      "options": [
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "7",
+          "hi": "7"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "12",
+          "hi": "12"
+        }
+      ]
+    },
+    {
+      "id": "maths-continuity-and-differentiability_Q039",
+      "difficulty": "Hard",
+      "topic": "Implicit Differentiation",
+      "subtopic": "Quadratic Implicit Curve",
+      "question": {
+        "en": "For the implicit curve 2x² + 2y² = 4 in a L'Hopital indeterminacy check, determine dy/dx at the point (1, 1).",
+        "hi": "एक एल-हॉस्पिटल अनिर्धार्य जाँच में अस्पष्ट वक्र 2x² + 2y² = 4 के लिए बिंदु (1, 1) पर dy/dx ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "1",
+          "hi": "1"
+        },
+        {
+          "en": "-2",
+          "hi": "-2"
+        },
+        {
+          "en": "-1",
+          "hi": "-1"
+        },
+        {
+          "en": "-4",
+          "hi": "-4"
+        }
+      ]
+    },
+    {
+      "id": "maths-continuity-and-differentiability_Q040",
+      "difficulty": "Pro Max",
+      "topic": "Continuity",
+      "subtopic": "Removable Discontinuity",
+      "question": {
+        "en": "What value must be assigned to f(11) to make f(x) = (x² − 121)/(x − 11) (x ≠ 11) continuous at x = 11 for a direction-cosine identity?",
+        "hi": "एक दिक्-कोज्या सर्वसमिका के लिए f(x) = (x² − 121)/(x − 11) (x ≠ 11) को x = 11 पर संतत बनाने के लिए f(11) का मान क्या होना चाहिए?"
+      },
+      "options": [
+        {
+          "en": "11",
+          "hi": "11"
+        },
+        {
+          "en": "121",
+          "hi": "121"
+        },
+        {
+          "en": "24",
+          "hi": "24"
+        },
+        {
+          "en": "22",
+          "hi": "22"
+        }
+      ]
+    },
+    {
+      "id": "maths-continuity-and-differentiability_Q041",
+      "difficulty": "Easy",
+      "topic": "Piecewise Continuity",
+      "subtopic": "Parameter Matching",
+      "question": {
+        "en": "Find the constant m that makes f(x) = 3x + 3 (for x ≤ 1) and f(x) = m x² + 3 (for x > 1) continuous at x = 1 in a local-extremum problem.",
+        "hi": "एक स्थानीय चरम-मान प्रश्न में m का वह मान ज्ञात कीजिए जिसके लिए f(x) = 3x + 3 (x ≤ 1) तथा f(x) = m x² + 3 (x > 1), x = 1 पर संतत हो।"
+      },
+      "options": [
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        }
+      ]
+    },
+    {
+      "id": "maths-continuity-and-differentiability_Q042",
+      "difficulty": "Easy",
+      "topic": "Chain Rule",
+      "subtopic": "Composite Power Derivative",
+      "question": {
+        "en": "Using the chain rule during a parabolic-vertex study, compute f'(0) for f(x) = (3x + 1)^3.",
+        "hi": "एक परवलयिक-शीर्ष अध्ययन के दौरान श्रृंखला नियम का उपयोग करके f(x) = (3x + 1)^3 के लिए f'(0) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "12",
+          "hi": "12"
+        },
+        {
+          "en": "9",
+          "hi": "9"
+        },
+        {
+          "en": "18",
+          "hi": "18"
+        }
+      ]
+    },
+    {
+      "id": "maths-continuity-and-differentiability_Q043",
+      "difficulty": "Medium",
+      "topic": "Mean Value Theorem",
+      "subtopic": "Quadratic LMVT",
+      "question": {
+        "en": "For f(x) = x² + 5x on [5, 9] in an implicit differentiation task, find the value c ∈ (5, 9) guaranteed by Lagrange's Mean Value Theorem.",
+        "hi": "एक अस्पष्ट अवकलन कार्य में अंतराल [5, 9] पर f(x) = x² + 5x के लिए लाग्रांज माध्य मान प्रमेय द्वारा प्राप्त c ∈ (5, 9) का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "9",
+          "hi": "9"
+        },
+        {
+          "en": "8",
+          "hi": "8"
+        },
+        {
+          "en": "7",
+          "hi": "7"
+        }
+      ]
+    },
+    {
+      "id": "maths-continuity-and-differentiability_Q044",
+      "difficulty": "Easy",
+      "topic": "Higher-Order Derivatives",
+      "subtopic": "Second Derivative",
+      "question": {
+        "en": "If y = e^(6x) for a composition-of-maps check, find the value of d²y/dx² at x = 0.",
+        "hi": "एक फलन-संयोजन जाँच के लिए यदि y = e^(6x) है, तो x = 0 पर d²y/dx² का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "42",
+          "hi": "42"
+        },
+        {
+          "en": "36",
+          "hi": "36"
+        },
+        {
+          "en": "72",
+          "hi": "72"
+        }
+      ]
+    },
+    {
+      "id": "maths-continuity-and-differentiability_Q045",
+      "difficulty": "Medium",
+      "topic": "Parametric Differentiation",
+      "subtopic": "Parabolic Parameter",
+      "question": {
+        "en": "For the parametric curve x = 2t², y = 4t in a hyperbolic-asymptote check, calculate dy/dx at t = 3.",
+        "hi": "एक अतिपरवलयिक अनंतस्पर्शी जाँच में प्राचलिक वक्र x = 2t², y = 4t के लिए t = 3 पर dy/dx ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "2/3",
+          "hi": "2/3"
+        },
+        {
+          "en": "4/3",
+          "hi": "4/3"
+        },
+        {
+          "en": "1/3",
+          "hi": "1/3"
+        }
+      ]
+    },
+    {
+      "id": "maths-continuity-and-differentiability_Q046",
+      "difficulty": "Hard",
+      "topic": "Differentiability",
+      "subtopic": "Modulus Corner Points",
+      "question": {
+        "en": "How many points on ℝ fail to be differentiable for f(x) = Σ_{k=1}^4 |x − k| during a differentiability corner test?",
+        "hi": "एक अवकलनीयता कोना परीक्षण के दौरान फलन f(x) = Σ_{k=1}^4 |x − k|, ℝ के कितने बिंदुओं पर अवकलनीय नहीं है?"
+      },
+      "options": [
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "8",
+          "hi": "8"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        }
+      ]
+    },
+    {
+      "id": "maths-continuity-and-differentiability_Q047",
+      "difficulty": "Hard",
+      "topic": "Implicit Differentiation",
+      "subtopic": "Quadratic Implicit Curve",
+      "question": {
+        "en": "For the implicit curve 4x² + 2y² = 6 in a foot-of-perpendicular problem, determine dy/dx at the point (1, 1).",
+        "hi": "एक लंब-पाद प्रश्न में अस्पष्ट वक्र 4x² + 2y² = 6 के लिए बिंदु (1, 1) पर dy/dx ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "-2",
+          "hi": "-2"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "-1/2",
+          "hi": "-1/2"
+        },
+        {
+          "en": "-3",
+          "hi": "-3"
+        }
+      ]
+    },
+    {
+      "id": "maths-continuity-and-differentiability_Q048",
+      "difficulty": "Pro Max",
+      "topic": "Continuity",
+      "subtopic": "Removable Discontinuity",
+      "question": {
+        "en": "What value must be assigned to f(7) to make f(x) = (x² − 49)/(x − 7) (x ≠ 7) continuous at x = 7 for an ellipse-focus calculation?",
+        "hi": "एक दीर्घवृत्त-नाभि गणना के लिए f(x) = (x² − 49)/(x − 7) (x ≠ 7) को x = 7 पर संतत बनाने के लिए f(7) का मान क्या होना चाहिए?"
+      },
+      "options": [
+        {
+          "en": "7",
+          "hi": "7"
+        },
+        {
+          "en": "49",
+          "hi": "49"
+        },
+        {
+          "en": "16",
+          "hi": "16"
+        },
+        {
+          "en": "14",
+          "hi": "14"
+        }
+      ]
+    },
+    {
+      "id": "maths-continuity-and-differentiability_Q049",
+      "difficulty": "Easy",
+      "topic": "Piecewise Continuity",
+      "subtopic": "Parameter Matching",
+      "question": {
+        "en": "Find the constant m that makes f(x) = 3x + 2 (for x ≤ 1) and f(x) = m x² + 2 (for x > 1) continuous at x = 1 in a mean-value-theorem check.",
+        "hi": "एक माध्य-मान प्रमेय जाँच में m का वह मान ज्ञात कीजिए जिसके लिए f(x) = 3x + 2 (x ≤ 1) तथा f(x) = m x² + 2 (x > 1), x = 1 पर संतत हो।"
+      },
+      "options": [
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        }
+      ]
+    },
+    {
+      "id": "maths-continuity-and-differentiability_Q050",
+      "difficulty": "Easy",
+      "topic": "Chain Rule",
+      "subtopic": "Composite Power Derivative",
+      "question": {
+        "en": "Using the chain rule during a domain-range evaluation, compute f'(0) for f(x) = (3x + 3)^5.",
+        "hi": "एक प्रांत-परिसर मूल्यांकन के दौरान श्रृंखला नियम का उपयोग करके f(x) = (3x + 3)^5 के लिए f'(0) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "405",
+          "hi": "405"
+        },
+        {
+          "en": "1218",
+          "hi": "1218"
+        },
+        {
+          "en": "1215",
+          "hi": "1215"
+        },
+        {
+          "en": "2430",
+          "hi": "2430"
+        }
+      ]
+    },
+    {
+      "id": "maths-continuity-and-differentiability_Q051",
+      "difficulty": "Medium",
+      "topic": "Mean Value Theorem",
+      "subtopic": "Quadratic LMVT",
+      "question": {
+        "en": "For f(x) = x² + 5x on [3, 7] in a normal-vector plane problem, find the value c ∈ (3, 7) guaranteed by Lagrange's Mean Value Theorem.",
+        "hi": "एक अभिलंब-सदिश समतल प्रश्न में अंतराल [3, 7] पर f(x) = x² + 5x के लिए लाग्रांज माध्य मान प्रमेय द्वारा प्राप्त c ∈ (3, 7) का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "7",
+          "hi": "7"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        }
+      ]
+    },
+    {
+      "id": "maths-continuity-and-differentiability_Q052",
+      "difficulty": "Easy",
+      "topic": "Higher-Order Derivatives",
+      "subtopic": "Second Derivative",
+      "question": {
+        "en": "If y = e^(6x) for a trigonometric-limit problem, find the value of d²y/dx² at x = 0.",
+        "hi": "एक त्रिकोणमितीय-सीमा प्रश्न के लिए यदि y = e^(6x) है, तो x = 0 पर d²y/dx² का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "36",
+          "hi": "36"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "42",
+          "hi": "42"
+        },
+        {
+          "en": "72",
+          "hi": "72"
+        }
+      ]
+    },
+    {
+      "id": "maths-continuity-and-differentiability_Q053",
+      "difficulty": "Medium",
+      "topic": "Parametric Differentiation",
+      "subtopic": "Parabolic Parameter",
+      "question": {
+        "en": "For the parametric curve x = 4t², y = 8t in a concavity inflection check, calculate dy/dx at t = 3.",
+        "hi": "एक अवतलता नति-परिवर्तन जाँच में प्राचलिक वक्र x = 4t², y = 8t के लिए t = 3 पर dy/dx ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "1/3",
+          "hi": "1/3"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "2/3",
+          "hi": "2/3"
+        },
+        {
+          "en": "4/3",
+          "hi": "4/3"
+        }
+      ]
+    },
+    {
+      "id": "maths-continuity-and-differentiability_Q054",
+      "difficulty": "Hard",
+      "topic": "Differentiability",
+      "subtopic": "Modulus Corner Points",
+      "question": {
+        "en": "How many points on ℝ fail to be differentiable for f(x) = Σ_{k=1}^2 |x − k| during a symmetric-relation audit?",
+        "hi": "एक सममित-संबंध परीक्षण के दौरान फलन f(x) = Σ_{k=1}^2 |x − k|, ℝ के कितने बिंदुओं पर अवकलनीय नहीं है?"
+      },
+      "options": [
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        }
+      ]
+    },
+    {
+      "id": "maths-continuity-and-differentiability_Q055",
+      "difficulty": "Hard",
+      "topic": "Implicit Differentiation",
+      "subtopic": "Quadratic Implicit Curve",
+      "question": {
+        "en": "For the implicit curve 6x² + 2y² = 8 in a standard NCERT mathematics drill, determine dy/dx at the point (1, 1).",
+        "hi": "एक मानक NCERT गणित अभ्यास में अस्पष्ट वक्र 6x² + 2y² = 8 के लिए बिंदु (1, 1) पर dy/dx ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "-3",
+          "hi": "-3"
+        },
+        {
+          "en": "-1/3",
+          "hi": "-1/3"
+        },
+        {
+          "en": "-4",
+          "hi": "-4"
+        }
+      ]
+    },
+    {
+      "id": "maths-continuity-and-differentiability_Q056",
+      "difficulty": "Pro Max",
+      "topic": "Continuity",
+      "subtopic": "Removable Discontinuity",
+      "question": {
+        "en": "What value must be assigned to f(17) to make f(x) = (x² − 289)/(x − 17) (x ≠ 17) continuous at x = 17 in a real-analysis problem?",
+        "hi": "एक वास्तविक विश्लेषण प्रश्न में f(x) = (x² − 289)/(x − 17) (x ≠ 17) को x = 17 पर संतत बनाने के लिए f(17) का मान क्या होना चाहिए?"
+      },
+      "options": [
+        {
+          "en": "17",
+          "hi": "17"
+        },
+        {
+          "en": "289",
+          "hi": "289"
+        },
+        {
+          "en": "34",
+          "hi": "34"
+        },
+        {
+          "en": "36",
+          "hi": "36"
+        }
+      ]
+    },
+    {
+      "id": "maths-continuity-and-differentiability_Q057",
+      "difficulty": "Easy",
+      "topic": "Piecewise Continuity",
+      "subtopic": "Parameter Matching",
+      "question": {
+        "en": "Find the constant m that makes f(x) = 4x + 1 (for x ≤ 1) and f(x) = m x² + 1 (for x > 1) continuous at x = 1 for a coordinate-plane locus.",
+        "hi": "एक निर्देशांक-तल बिंदुपथ के लिए m का वह मान ज्ञात कीजिए जिसके लिए f(x) = 4x + 1 (x ≤ 1) तथा f(x) = m x² + 1 (x > 1), x = 1 पर संतत हो।"
+      },
+      "options": [
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        }
+      ]
+    },
+    {
+      "id": "maths-continuity-and-differentiability_Q058",
+      "difficulty": "Easy",
+      "topic": "Chain Rule",
+      "subtopic": "Composite Power Derivative",
+      "question": {
+        "en": "Using the chain rule in a calculus optimization drill, compute f'(0) for f(x) = (4x + 2)^4.",
+        "hi": "एक कलन इष्टतमीकरण अभ्यास में श्रृंखला नियम का उपयोग करके f(x) = (4x + 2)^4 के लिए f'(0) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "32",
+          "hi": "32"
+        },
+        {
+          "en": "132",
+          "hi": "132"
+        },
+        {
+          "en": "128",
+          "hi": "128"
+        },
+        {
+          "en": "256",
+          "hi": "256"
+        }
+      ]
+    },
+    {
+      "id": "maths-continuity-and-differentiability_Q059",
+      "difficulty": "Medium",
+      "topic": "Mean Value Theorem",
+      "subtopic": "Quadratic LMVT",
+      "question": {
+        "en": "For f(x) = x² + 5x on [1, 7] within an algebraic mapping study, find the value c ∈ (1, 7) guaranteed by Lagrange's Mean Value Theorem.",
+        "hi": "एक बीजीय प्रतिचित्रण अध्ययन के भीतर अंतराल [1, 7] पर f(x) = x² + 5x के लिए लाग्रांज माध्य मान प्रमेय द्वारा प्राप्त c ∈ (1, 7) का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        },
+        {
+          "en": "7",
+          "hi": "7"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        }
+      ]
+    },
+    {
+      "id": "maths-continuity-and-differentiability_Q060",
+      "difficulty": "Easy",
+      "topic": "Higher-Order Derivatives",
+      "subtopic": "Second Derivative",
+      "question": {
+        "en": "If y = e^(7x) in a 3D spatial geometry model, find the value of d²y/dx² at x = 0.",
+        "hi": "एक त्रिविम ज्यामिति मॉडल में यदि y = e^(7x) है, तो x = 0 पर d²y/dx² का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "7",
+          "hi": "7"
+        },
+        {
+          "en": "49",
+          "hi": "49"
+        },
+        {
+          "en": "56",
+          "hi": "56"
+        },
+        {
+          "en": "98",
+          "hi": "98"
+        }
+      ]
+    },
+    {
+      "id": "maths-continuity-and-differentiability_Q061",
+      "difficulty": "Medium",
+      "topic": "Parametric Differentiation",
+      "subtopic": "Parabolic Parameter",
+      "question": {
+        "en": "For the parametric curve x = 6t², y = 12t during a limit evaluation exercise, calculate dy/dx at t = 4.",
+        "hi": "एक सीमा मूल्यांकन अभ्यास के दौरान प्राचलिक वक्र x = 6t², y = 12t के लिए t = 4 पर dy/dx ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "1/2",
+          "hi": "1/2"
+        },
+        {
+          "en": "1/4",
+          "hi": "1/4"
+        },
+        {
+          "en": "3/2",
+          "hi": "3/2"
+        }
+      ]
+    },
+    {
+      "id": "maths-continuity-and-differentiability_Q062",
+      "difficulty": "Hard",
+      "topic": "Differentiability",
+      "subtopic": "Modulus Corner Points",
+      "question": {
+        "en": "How many points on ℝ fail to be differentiable for f(x) = Σ_{k=1}^5 |x − k| for a JEE Main calculus set?",
+        "hi": "एक JEE Main कलन सेट के लिए फलन f(x) = Σ_{k=1}^5 |x − k|, ℝ के कितने बिंदुओं पर अवकलनीय नहीं है?"
+      },
+      "options": [
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "10",
+          "hi": "10"
+        }
+      ]
+    },
+    {
+      "id": "maths-continuity-and-differentiability_Q063",
+      "difficulty": "Hard",
+      "topic": "Implicit Differentiation",
+      "subtopic": "Quadratic Implicit Curve",
+      "question": {
+        "en": "For the implicit curve 2x² + 3y² = 5 in a differential curve analysis, determine dy/dx at the point (1, 1).",
+        "hi": "एक अवकल वक्र विश्लेषण में अस्पष्ट वक्र 2x² + 3y² = 5 के लिए बिंदु (1, 1) पर dy/dx ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "2/3",
+          "hi": "2/3"
+        },
+        {
+          "en": "-3/2",
+          "hi": "-3/2"
+        },
+        {
+          "en": "-2/3",
+          "hi": "-2/3"
+        },
+        {
+          "en": "-5/3",
+          "hi": "-5/3"
+        }
+      ]
+    },
+    {
+      "id": "maths-continuity-and-differentiability_Q064",
+      "difficulty": "Pro Max",
+      "topic": "Continuity",
+      "subtopic": "Removable Discontinuity",
+      "question": {
+        "en": "What value must be assigned to f(13) to make f(x) = (x² − 169)/(x − 13) (x ≠ 13) continuous at x = 13 across a restricted real domain?",
+        "hi": "एक प्रतिबंधित वास्तविक प्रांत पर f(x) = (x² − 169)/(x − 13) (x ≠ 13) को x = 13 पर संतत बनाने के लिए f(13) का मान क्या होना चाहिए?"
+      },
+      "options": [
+        {
+          "en": "13",
+          "hi": "13"
+        },
+        {
+          "en": "169",
+          "hi": "169"
+        },
+        {
+          "en": "28",
+          "hi": "28"
+        },
+        {
+          "en": "26",
+          "hi": "26"
+        }
+      ]
+    },
+    {
+      "id": "maths-continuity-and-differentiability_Q065",
+      "difficulty": "Easy",
+      "topic": "Piecewise Continuity",
+      "subtopic": "Parameter Matching",
+      "question": {
+        "en": "Find the constant m that makes f(x) = 4x + 3 (for x ≤ 1) and f(x) = m x² + 3 (for x > 1) continuous at x = 1 in a conic-section tangent check.",
+        "hi": "एक शांकव स्पर्शरेखा जाँच में m का वह मान ज्ञात कीजिए जिसके लिए f(x) = 4x + 3 (x ≤ 1) तथा f(x) = m x² + 3 (x > 1), x = 1 पर संतत हो।"
+      },
+      "options": [
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        }
+      ]
+    },
+    {
+      "id": "maths-continuity-and-differentiability_Q066",
+      "difficulty": "Easy",
+      "topic": "Chain Rule",
+      "subtopic": "Composite Power Derivative",
+      "question": {
+        "en": "Using the chain rule for an Olympiad algebra question, compute f'(0) for f(x) = (4x + 1)^3.",
+        "hi": "एक ओलंपियाड बीजगणित प्रश्न के लिए श्रृंखला नियम का उपयोग करके f(x) = (4x + 1)^3 के लिए f'(0) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "16",
+          "hi": "16"
+        },
+        {
+          "en": "24",
+          "hi": "24"
+        },
+        {
+          "en": "12",
+          "hi": "12"
+        }
+      ]
+    },
+    {
+      "id": "maths-continuity-and-differentiability_Q067",
+      "difficulty": "Medium",
+      "topic": "Mean Value Theorem",
+      "subtopic": "Quadratic LMVT",
+      "question": {
+        "en": "For f(x) = x² + 5x on [4, 10] during a continuity boundary test, find the value c ∈ (4, 10) guaranteed by Lagrange's Mean Value Theorem.",
+        "hi": "एक सांतत्य सीमा परीक्षण के दौरान अंतराल [4, 10] पर f(x) = x² + 5x के लिए लाग्रांज माध्य मान प्रमेय द्वारा प्राप्त c ∈ (4, 10) का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "7",
+          "hi": "7"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "10",
+          "hi": "10"
+        },
+        {
+          "en": "8",
+          "hi": "8"
+        }
+      ]
+    },
+    {
+      "id": "maths-continuity-and-differentiability_Q068",
+      "difficulty": "Easy",
+      "topic": "Higher-Order Derivatives",
+      "subtopic": "Second Derivative",
+      "question": {
+        "en": "If y = e^(7x) in a vector-line intersection task, find the value of d²y/dx² at x = 0.",
+        "hi": "एक सदिश-रेखा प्रतिच्छेदन कार्य में यदि y = e^(7x) है, तो x = 0 पर d²y/dx² का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "49",
+          "hi": "49"
+        },
+        {
+          "en": "7",
+          "hi": "7"
+        },
+        {
+          "en": "56",
+          "hi": "56"
+        },
+        {
+          "en": "98",
+          "hi": "98"
+        }
+      ]
+    },
+    {
+      "id": "maths-continuity-and-differentiability_Q069",
+      "difficulty": "Medium",
+      "topic": "Parametric Differentiation",
+      "subtopic": "Parabolic Parameter",
+      "question": {
+        "en": "For the parametric curve x = 2t², y = 4t with a smooth polynomial curve, calculate dy/dx at t = 4.",
+        "hi": "एक चिकने बहुपद वक्र के साथ प्राचलिक वक्र x = 2t², y = 4t के लिए t = 4 पर dy/dx ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "1/4",
+          "hi": "1/4"
+        },
+        {
+          "en": "1/2",
+          "hi": "1/2"
+        },
+        {
+          "en": "5/4",
+          "hi": "5/4"
+        }
+      ]
+    },
+    {
+      "id": "maths-continuity-and-differentiability_Q070",
+      "difficulty": "Hard",
+      "topic": "Differentiability",
+      "subtopic": "Modulus Corner Points",
+      "question": {
+        "en": "How many points on ℝ fail to be differentiable for f(x) = Σ_{k=1}^3 |x − k| for a monotonicity sign check?",
+        "hi": "एक एकदिष्टता चिह्न जाँच के लिए फलन f(x) = Σ_{k=1}^3 |x − k|, ℝ के कितने बिंदुओं पर अवकलनीय नहीं है?"
+      },
+      "options": [
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        }
+      ]
+    },
+    {
+      "id": "maths-continuity-and-differentiability_Q071",
+      "difficulty": "Hard",
+      "topic": "Implicit Differentiation",
+      "subtopic": "Quadratic Implicit Curve",
+      "question": {
+        "en": "For the implicit curve 4x² + 3y² = 7 in a discrete-set relation problem, determine dy/dx at the point (1, 1).",
+        "hi": "एक विविक्त-समुच्चय संबंध प्रश्न में अस्पष्ट वक्र 4x² + 3y² = 7 के लिए बिंदु (1, 1) पर dy/dx ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "-4/3",
+          "hi": "-4/3"
+        },
+        {
+          "en": "4/3",
+          "hi": "4/3"
+        },
+        {
+          "en": "-3/4",
+          "hi": "-3/4"
+        },
+        {
+          "en": "-7/3",
+          "hi": "-7/3"
+        }
+      ]
+    },
+    {
+      "id": "maths-continuity-and-differentiability_Q072",
+      "difficulty": "Pro Max",
+      "topic": "Continuity",
+      "subtopic": "Removable Discontinuity",
+      "question": {
+        "en": "What value must be assigned to f(9) to make f(x) = (x² − 81)/(x − 9) (x ≠ 9) continuous at x = 9 during an eccentricity calculation?",
+        "hi": "एक उत्केंद्रता गणना के दौरान f(x) = (x² − 81)/(x − 9) (x ≠ 9) को x = 9 पर संतत बनाने के लिए f(9) का मान क्या होना चाहिए?"
+      },
+      "options": [
+        {
+          "en": "9",
+          "hi": "9"
+        },
+        {
+          "en": "81",
+          "hi": "81"
+        },
+        {
+          "en": "20",
+          "hi": "20"
+        },
+        {
+          "en": "18",
+          "hi": "18"
+        }
+      ]
+    },
+    {
+      "id": "maths-continuity-and-differentiability_Q073",
+      "difficulty": "Easy",
+      "topic": "Piecewise Continuity",
+      "subtopic": "Parameter Matching",
+      "question": {
+        "en": "Find the constant m that makes f(x) = 4x + 2 (for x ≤ 1) and f(x) = m x² + 2 (for x > 1) continuous at x = 1 in a normal-line geometry problem.",
+        "hi": "एक अभिलंब-रेखा ज्यामिति प्रश्न में m का वह मान ज्ञात कीजिए जिसके लिए f(x) = 4x + 2 (x ≤ 1) तथा f(x) = m x² + 2 (x > 1), x = 1 पर संतत हो।"
+      },
+      "options": [
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        }
+      ]
+    },
+    {
+      "id": "maths-continuity-and-differentiability_Q074",
+      "difficulty": "Easy",
+      "topic": "Chain Rule",
+      "subtopic": "Composite Power Derivative",
+      "question": {
+        "en": "Using the chain rule for a bijective function check, compute f'(0) for f(x) = (4x + 3)^5.",
+        "hi": "एक एकैकी आच्छादक फलन जाँच के लिए श्रृंखला नियम का उपयोग करके f(x) = (4x + 3)^5 के लिए f'(0) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "405",
+          "hi": "405"
+        },
+        {
+          "en": "1620",
+          "hi": "1620"
+        },
+        {
+          "en": "1624",
+          "hi": "1624"
+        },
+        {
+          "en": "3240",
+          "hi": "3240"
+        }
+      ]
+    },
+    {
+      "id": "maths-continuity-and-differentiability_Q075",
+      "difficulty": "Medium",
+      "topic": "Mean Value Theorem",
+      "subtopic": "Quadratic LMVT",
+      "question": {
+        "en": "For f(x) = x² + 5x on [2, 8] in a rate-of-change application, find the value c ∈ (2, 8) guaranteed by Lagrange's Mean Value Theorem.",
+        "hi": "एक परिवर्तन-दर अनुप्रयोग में अंतराल [2, 8] पर f(x) = x² + 5x के लिए लाग्रांज माध्य मान प्रमेय द्वारा प्राप्त c ∈ (2, 8) का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "8",
+          "hi": "8"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        }
+      ]
+    },
+    {
+      "id": "maths-continuity-and-differentiability_Q076",
+      "difficulty": "Hard",
+      "question": {
+        "en": "For the cycloid x = a(t − sin t), y = a(1 − cos t), find dy/dx at t = π/2.",
+        "hi": "चक्रज x = a(t − sin t), y = a(1 − cos t) के लिए t = π/2 पर dy/dx ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "√3",
+          "hi": "√3"
+        },
+        {
+          "en": "1/√3",
+          "hi": "1/√3"
+        },
+        {
+          "en": "0",
+          "hi": "0"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        }
+      ]
+    },
+    {
+      "id": "maths-continuity-and-differentiability_Q077",
+      "difficulty": "Hard",
+      "question": {
+        "en": "What is the derivative of arctan((√(1 + x²) − 1) / x) with respect to arctan x (for x ≠ 0)?",
+        "hi": "x ≠ 0 के लिए arctan((√(1 + x²) − 1) / x) का arctan x के सापेक्ष अवकलज क्या है?"
+      },
+      "options": [
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "1/2",
+          "hi": "1/2"
+        },
+        {
+          "en": "1/(1 + x²)",
+          "hi": "1/(1 + x²)"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        }
+      ]
+    },
+    {
+      "id": "maths-continuity-and-differentiability_Q078",
+      "difficulty": "Easy",
+      "topic": "Higher-Order Derivatives",
+      "subtopic": "Second Derivative",
+      "question": {
+        "en": "If y = e^(7x) within a standard Cartesian frame, find the value of d²y/dx² at x = 0.",
+        "hi": "एक मानक कार्तीय निर्देशांक तंत्र के भीतर यदि y = e^(7x) है, तो x = 0 पर d²y/dx² का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "7",
+          "hi": "7"
+        },
+        {
+          "en": "49",
+          "hi": "49"
+        },
+        {
+          "en": "56",
+          "hi": "56"
+        },
+        {
+          "en": "98",
+          "hi": "98"
+        }
+      ]
+    },
+    {
+      "id": "maths-continuity-and-differentiability_Q079",
+      "difficulty": "Medium",
+      "topic": "Parametric Differentiation",
+      "subtopic": "Parabolic Parameter",
+      "question": {
+        "en": "For the parametric curve x = 4t², y = 8t during a second-derivative test, calculate dy/dx at t = 4.",
+        "hi": "एक द्वितीय-अवकलज परीक्षण के दौरान प्राचलिक वक्र x = 4t², y = 8t के लिए t = 4 पर dy/dx ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "1/4",
+          "hi": "1/4"
+        },
+        {
+          "en": "1/2",
+          "hi": "1/2"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        }
+      ]
+    },
+    {
+      "id": "maths-continuity-and-differentiability_Q080",
+      "difficulty": "Hard",
+      "topic": "Differentiability",
+      "subtopic": "Modulus Corner Points",
+      "question": {
+        "en": "How many points on ℝ fail to be differentiable for f(x) = Σ_{k=1}^6 |x − k| in a parametric curve investigation?",
+        "hi": "एक प्राचलिक वक्र अन्वेषण में फलन f(x) = Σ_{k=1}^6 |x − k|, ℝ के कितने बिंदुओं पर अवकलनीय नहीं है?"
+      },
+      "options": [
+        {
+          "en": "7",
+          "hi": "7"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "12",
+          "hi": "12"
+        }
+      ]
+    },
+    {
+      "id": "maths-continuity-and-differentiability_Q081",
+      "difficulty": "Hard",
+      "topic": "Implicit Differentiation",
+      "subtopic": "Quadratic Implicit Curve",
+      "question": {
+        "en": "For the implicit curve 6x² + 3y² = 9 for a plane-distance computation, determine dy/dx at the point (1, 1).",
+        "hi": "एक समतल-दूरी गणना के लिए अस्पष्ट वक्र 6x² + 3y² = 9 के लिए बिंदु (1, 1) पर dy/dx ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "-1/2",
+          "hi": "-1/2"
+        },
+        {
+          "en": "-3",
+          "hi": "-3"
+        },
+        {
+          "en": "-2",
+          "hi": "-2"
+        }
+      ]
+    },
+    {
+      "id": "maths-continuity-and-differentiability_Q082",
+      "difficulty": "Pro Max",
+      "topic": "Continuity",
+      "subtopic": "Removable Discontinuity",
+      "question": {
+        "en": "What value must be assigned to f(17) to make f(x) = (x² − 289)/(x − 17) (x ≠ 17) continuous at x = 17 in a Rolle's theorem verification?",
+        "hi": "एक रोले प्रमेय सत्यापन में f(x) = (x² − 289)/(x − 17) (x ≠ 17) को x = 17 पर संतत बनाने के लिए f(17) का मान क्या होना चाहिए?"
+      },
+      "options": [
+        {
+          "en": "17",
+          "hi": "17"
+        },
+        {
+          "en": "289",
+          "hi": "289"
+        },
+        {
+          "en": "36",
+          "hi": "36"
+        },
+        {
+          "en": "34",
+          "hi": "34"
+        }
+      ]
+    },
+    {
+      "id": "maths-continuity-and-differentiability_Q083",
+      "difficulty": "Easy",
+      "topic": "Piecewise Continuity",
+      "subtopic": "Parameter Matching",
+      "question": {
+        "en": "Find the constant m that makes f(x) = 4x + 1 (for x ≤ 1) and f(x) = m x² + 1 (for x > 1) continuous at x = 1 during a focal-chord analysis.",
+        "hi": "एक नाभीय-जीवा विश्लेषण के दौरान m का वह मान ज्ञात कीजिए जिसके लिए f(x) = 4x + 1 (x ≤ 1) तथा f(x) = m x² + 1 (x > 1), x = 1 पर संतत हो।"
+      },
+      "options": [
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        }
+      ]
+    },
+    {
+      "id": "maths-continuity-and-differentiability_Q084",
+      "difficulty": "Easy",
+      "topic": "Chain Rule",
+      "subtopic": "Composite Power Derivative",
+      "question": {
+        "en": "Using the chain rule in an inverse-mapping exercise, compute f'(0) for f(x) = (4x + 2)^4.",
+        "hi": "एक प्रतिलोम प्रतिचित्रण अभ्यास में श्रृंखला नियम का उपयोग करके f(x) = (4x + 2)^4 के लिए f'(0) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "32",
+          "hi": "32"
+        },
+        {
+          "en": "128",
+          "hi": "128"
+        },
+        {
+          "en": "132",
+          "hi": "132"
+        },
+        {
+          "en": "256",
+          "hi": "256"
+        }
+      ]
+    },
+    {
+      "id": "maths-continuity-and-differentiability_Q085",
+      "difficulty": "Medium",
+      "topic": "Mean Value Theorem",
+      "subtopic": "Quadratic LMVT",
+      "question": {
+        "en": "For f(x) = x² + 5x on [5, 11] for a skew-line geometry check, find the value c ∈ (5, 11) guaranteed by Lagrange's Mean Value Theorem.",
+        "hi": "एक विषमतलीय-रेखा ज्यामिति जाँच के लिए अंतराल [5, 11] पर f(x) = x² + 5x के लिए लाग्रांज माध्य मान प्रमेय द्वारा प्राप्त c ∈ (5, 11) का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "8",
+          "hi": "8"
+        },
+        {
+          "en": "11",
+          "hi": "11"
+        },
+        {
+          "en": "9",
+          "hi": "9"
+        }
+      ]
+    },
+    {
+      "id": "maths-continuity-and-differentiability_Q086",
+      "difficulty": "Easy",
+      "topic": "Higher-Order Derivatives",
+      "subtopic": "Second Derivative",
+      "question": {
+        "en": "If y = e^(7x) in a tangent-slope computation, find the value of d²y/dx² at x = 0.",
+        "hi": "एक स्पर्शरेखा-ढाल गणना में यदि y = e^(7x) है, तो x = 0 पर d²y/dx² का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "7",
+          "hi": "7"
+        },
+        {
+          "en": "56",
+          "hi": "56"
+        },
+        {
+          "en": "49",
+          "hi": "49"
+        },
+        {
+          "en": "98",
+          "hi": "98"
+        }
+      ]
+    },
+    {
+      "id": "maths-continuity-and-differentiability_Q087",
+      "difficulty": "Medium",
+      "topic": "Parametric Differentiation",
+      "subtopic": "Parabolic Parameter",
+      "question": {
+        "en": "For the parametric curve x = 6t², y = 12t during an equivalence-class count, calculate dy/dx at t = 4.",
+        "hi": "एक तुल्यता-वर्ग गणना के दौरान प्राचलिक वक्र x = 6t², y = 12t के लिए t = 4 पर dy/dx ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "1/4",
+          "hi": "1/4"
+        },
+        {
+          "en": "1/2",
+          "hi": "1/2"
+        },
+        {
+          "en": "3/2",
+          "hi": "3/2"
+        }
+      ]
+    },
+    {
+      "id": "maths-continuity-and-differentiability_Q088",
+      "difficulty": "Hard",
+      "topic": "Differentiability",
+      "subtopic": "Modulus Corner Points",
+      "question": {
+        "en": "How many points on ℝ fail to be differentiable for f(x) = Σ_{k=1}^4 |x − k| in a L'Hopital indeterminacy check?",
+        "hi": "एक एल-हॉस्पिटल अनिर्धार्य जाँच में फलन f(x) = Σ_{k=1}^4 |x − k|, ℝ के कितने बिंदुओं पर अवकलनीय नहीं है?"
+      },
+      "options": [
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "8",
+          "hi": "8"
+        }
+      ]
+    },
+    {
+      "id": "maths-continuity-and-differentiability_Q089",
+      "difficulty": "Hard",
+      "topic": "Implicit Differentiation",
+      "subtopic": "Quadratic Implicit Curve",
+      "question": {
+        "en": "For the implicit curve 2x² + 3y² = 5 for a direction-cosine identity, determine dy/dx at the point (1, 1).",
+        "hi": "एक दिक्-कोज्या सर्वसमिका के लिए अस्पष्ट वक्र 2x² + 3y² = 5 के लिए बिंदु (1, 1) पर dy/dx ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "2/3",
+          "hi": "2/3"
+        },
+        {
+          "en": "-3/2",
+          "hi": "-3/2"
+        },
+        {
+          "en": "-2/3",
+          "hi": "-2/3"
+        },
+        {
+          "en": "-5/3",
+          "hi": "-5/3"
+        }
+      ]
+    },
+    {
+      "id": "maths-continuity-and-differentiability_Q090",
+      "difficulty": "Pro Max",
+      "topic": "Continuity",
+      "subtopic": "Removable Discontinuity",
+      "question": {
+        "en": "What value must be assigned to f(13) to make f(x) = (x² − 169)/(x − 13) (x ≠ 13) continuous at x = 13 in a local-extremum problem?",
+        "hi": "एक स्थानीय चरम-मान प्रश्न में f(x) = (x² − 169)/(x − 13) (x ≠ 13) को x = 13 पर संतत बनाने के लिए f(13) का मान क्या होना चाहिए?"
+      },
+      "options": [
+        {
+          "en": "13",
+          "hi": "13"
+        },
+        {
+          "en": "169",
+          "hi": "169"
+        },
+        {
+          "en": "28",
+          "hi": "28"
+        },
+        {
+          "en": "26",
+          "hi": "26"
+        }
+      ]
+    },
+    {
+      "id": "maths-continuity-and-differentiability_Q091",
+      "difficulty": "Easy",
+      "topic": "Piecewise Continuity",
+      "subtopic": "Parameter Matching",
+      "question": {
+        "en": "Find the constant m that makes f(x) = 4x + 3 (for x ≤ 1) and f(x) = m x² + 3 (for x > 1) continuous at x = 1 during a parabolic-vertex study.",
+        "hi": "एक परवलयिक-शीर्ष अध्ययन के दौरान m का वह मान ज्ञात कीजिए जिसके लिए f(x) = 4x + 3 (x ≤ 1) तथा f(x) = m x² + 3 (x > 1), x = 1 पर संतत हो।"
+      },
+      "options": [
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        }
+      ]
+    },
+    {
+      "id": "maths-continuity-and-differentiability_Q092",
+      "difficulty": "Easy",
+      "topic": "Chain Rule",
+      "subtopic": "Composite Power Derivative",
+      "question": {
+        "en": "Using the chain rule in an implicit differentiation task, compute f'(0) for f(x) = (4x + 1)^3.",
+        "hi": "एक अस्पष्ट अवकलन कार्य में श्रृंखला नियम का उपयोग करके f(x) = (4x + 1)^3 के लिए f'(0) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "16",
+          "hi": "16"
+        },
+        {
+          "en": "12",
+          "hi": "12"
+        },
+        {
+          "en": "24",
+          "hi": "24"
+        }
+      ]
+    },
+    {
+      "id": "maths-continuity-and-differentiability_Q093",
+      "difficulty": "Medium",
+      "topic": "Mean Value Theorem",
+      "subtopic": "Quadratic LMVT",
+      "question": {
+        "en": "For f(x) = x² + 5x on [3, 9] for a composition-of-maps check, find the value c ∈ (3, 9) guaranteed by Lagrange's Mean Value Theorem.",
+        "hi": "एक फलन-संयोजन जाँच के लिए अंतराल [3, 9] पर f(x) = x² + 5x के लिए लाग्रांज माध्य मान प्रमेय द्वारा प्राप्त c ∈ (3, 9) का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "9",
+          "hi": "9"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "7",
+          "hi": "7"
+        }
+      ]
+    },
+    {
+      "id": "maths-continuity-and-differentiability_Q094",
+      "difficulty": "Easy",
+      "topic": "Higher-Order Derivatives",
+      "subtopic": "Second Derivative",
+      "question": {
+        "en": "If y = e^(7x) in a hyperbolic-asymptote check, find the value of d²y/dx² at x = 0.",
+        "hi": "एक अतिपरवलयिक अनंतस्पर्शी जाँच में यदि y = e^(7x) है, तो x = 0 पर d²y/dx² का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "7",
+          "hi": "7"
+        },
+        {
+          "en": "56",
+          "hi": "56"
+        },
+        {
+          "en": "98",
+          "hi": "98"
+        },
+        {
+          "en": "49",
+          "hi": "49"
+        }
+      ]
+    },
+    {
+      "id": "maths-continuity-and-differentiability_Q095",
+      "difficulty": "Medium",
+      "topic": "Parametric Differentiation",
+      "subtopic": "Parabolic Parameter",
+      "question": {
+        "en": "For the parametric curve x = 2t², y = 4t during a differentiability corner test, calculate dy/dx at t = 4.",
+        "hi": "एक अवकलनीयता कोना परीक्षण के दौरान प्राचलिक वक्र x = 2t², y = 4t के लिए t = 4 पर dy/dx ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "1/4",
+          "hi": "1/4"
+        },
+        {
+          "en": "1/2",
+          "hi": "1/2"
+        },
+        {
+          "en": "5/4",
+          "hi": "5/4"
+        }
+      ]
+    },
+    {
+      "id": "maths-continuity-and-differentiability_Q096",
+      "difficulty": "Hard",
+      "topic": "Differentiability",
+      "subtopic": "Modulus Corner Points",
+      "question": {
+        "en": "How many points on ℝ fail to be differentiable for f(x) = Σ_{k=1}^2 |x − k| in a foot-of-perpendicular problem?",
+        "hi": "एक लंब-पाद प्रश्न में फलन f(x) = Σ_{k=1}^2 |x − k|, ℝ के कितने बिंदुओं पर अवकलनीय नहीं है?"
+      },
+      "options": [
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        }
+      ]
+    },
+    {
+      "id": "maths-continuity-and-differentiability_Q097",
+      "difficulty": "Hard",
+      "topic": "Implicit Differentiation",
+      "subtopic": "Quadratic Implicit Curve",
+      "question": {
+        "en": "For the implicit curve 4x² + 3y² = 7 for an ellipse-focus calculation, determine dy/dx at the point (1, 1).",
+        "hi": "एक दीर्घवृत्त-नाभि गणना के लिए अस्पष्ट वक्र 4x² + 3y² = 7 के लिए बिंदु (1, 1) पर dy/dx ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "4/3",
+          "hi": "4/3"
+        },
+        {
+          "en": "-3/4",
+          "hi": "-3/4"
+        },
+        {
+          "en": "-7/3",
+          "hi": "-7/3"
+        },
+        {
+          "en": "-4/3",
+          "hi": "-4/3"
+        }
+      ]
+    },
+    {
+      "id": "maths-continuity-and-differentiability_Q098",
+      "difficulty": "Pro Max",
+      "topic": "Continuity",
+      "subtopic": "Removable Discontinuity",
+      "question": {
+        "en": "What value must be assigned to f(9) to make f(x) = (x² − 81)/(x − 9) (x ≠ 9) continuous at x = 9 in a mean-value-theorem check?",
+        "hi": "एक माध्य-मान प्रमेय जाँच में f(x) = (x² − 81)/(x − 9) (x ≠ 9) को x = 9 पर संतत बनाने के लिए f(9) का मान क्या होना चाहिए?"
+      },
+      "options": [
+        {
+          "en": "9",
+          "hi": "9"
+        },
+        {
+          "en": "81",
+          "hi": "81"
+        },
+        {
+          "en": "20",
+          "hi": "20"
+        },
+        {
+          "en": "18",
+          "hi": "18"
+        }
+      ]
+    },
+    {
+      "id": "maths-continuity-and-differentiability_Q099",
+      "difficulty": "Easy",
+      "topic": "Piecewise Continuity",
+      "subtopic": "Parameter Matching",
+      "question": {
+        "en": "Find the constant m that makes f(x) = 4x + 2 (for x ≤ 1) and f(x) = m x² + 2 (for x > 1) continuous at x = 1 during a domain-range evaluation.",
+        "hi": "एक प्रांत-परिसर मूल्यांकन के दौरान m का वह मान ज्ञात कीजिए जिसके लिए f(x) = 4x + 2 (x ≤ 1) तथा f(x) = m x² + 2 (x > 1), x = 1 पर संतत हो।"
+      },
+      "options": [
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        }
+      ]
+    },
+    {
+      "id": "maths-continuity-and-differentiability_Q100",
+      "difficulty": "Easy",
+      "topic": "Chain Rule",
+      "subtopic": "Composite Power Derivative",
+      "question": {
+        "en": "Using the chain rule in a normal-vector plane problem, compute f'(0) for f(x) = (4x + 3)^5.",
+        "hi": "एक अभिलंब-सदिश समतल प्रश्न में श्रृंखला नियम का उपयोग करके f(x) = (4x + 3)^5 के लिए f'(0) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "405",
+          "hi": "405"
+        },
+        {
+          "en": "1624",
+          "hi": "1624"
+        },
+        {
+          "en": "1620",
+          "hi": "1620"
+        },
+        {
+          "en": "3240",
+          "hi": "3240"
+        }
+      ]
+    },
+    {
+      "id": "maths-continuity-and-differentiability_Q101",
+      "difficulty": "Medium",
+      "topic": "Mean Value Theorem",
+      "subtopic": "Quadratic LMVT",
+      "question": {
+        "en": "For f(x) = x² + 5x on [1, 7] for a trigonometric-limit problem, find the value c ∈ (1, 7) guaranteed by Lagrange's Mean Value Theorem.",
+        "hi": "एक त्रिकोणमितीय-सीमा प्रश्न के लिए अंतराल [1, 7] पर f(x) = x² + 5x के लिए लाग्रांज माध्य मान प्रमेय द्वारा प्राप्त c ∈ (1, 7) का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "1",
+          "hi": "1"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "7",
+          "hi": "7"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        }
+      ]
+    },
+    {
+      "id": "maths-continuity-and-differentiability_Q102",
+      "difficulty": "Easy",
+      "topic": "Higher-Order Derivatives",
+      "subtopic": "Second Derivative",
+      "question": {
+        "en": "If y = e^(7x) in a concavity inflection check, find the value of d²y/dx² at x = 0.",
+        "hi": "एक अवतलता नति-परिवर्तन जाँच में यदि y = e^(7x) है, तो x = 0 पर d²y/dx² का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "49",
+          "hi": "49"
+        },
+        {
+          "en": "7",
+          "hi": "7"
+        },
+        {
+          "en": "56",
+          "hi": "56"
+        },
+        {
+          "en": "98",
+          "hi": "98"
+        }
+      ]
+    },
+    {
+      "id": "maths-continuity-and-differentiability_Q103",
+      "difficulty": "Medium",
+      "topic": "Parametric Differentiation",
+      "subtopic": "Parabolic Parameter",
+      "question": {
+        "en": "For the parametric curve x = 4t², y = 8t during a symmetric-relation audit, calculate dy/dx at t = 4.",
+        "hi": "एक सममित-संबंध परीक्षण के दौरान प्राचलिक वक्र x = 4t², y = 8t के लिए t = 4 पर dy/dx ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "1/2",
+          "hi": "1/2"
+        },
+        {
+          "en": "1/4",
+          "hi": "1/4"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        }
+      ]
+    },
+    {
+      "id": "maths-continuity-and-differentiability_Q104",
+      "difficulty": "Hard",
+      "topic": "Differentiability",
+      "subtopic": "Modulus Corner Points",
+      "question": {
+        "en": "How many points on ℝ fail to be differentiable for f(x) = Σ_{k=1}^5 |x − k| in a standard NCERT mathematics drill?",
+        "hi": "एक मानक NCERT गणित अभ्यास में फलन f(x) = Σ_{k=1}^5 |x − k|, ℝ के कितने बिंदुओं पर अवकलनीय नहीं है?"
+      },
+      "options": [
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "10",
+          "hi": "10"
+        }
+      ]
+    },
+    {
+      "id": "maths-continuity-and-differentiability_Q105",
+      "difficulty": "Hard",
+      "topic": "Implicit Differentiation",
+      "subtopic": "Quadratic Implicit Curve",
+      "question": {
+        "en": "For the implicit curve 6x² + 4y² = 10 in a real-analysis problem, determine dy/dx at the point (1, 1).",
+        "hi": "एक वास्तविक विश्लेषण प्रश्न में अस्पष्ट वक्र 6x² + 4y² = 10 के लिए बिंदु (1, 1) पर dy/dx ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "3/2",
+          "hi": "3/2"
+        },
+        {
+          "en": "-2/3",
+          "hi": "-2/3"
+        },
+        {
+          "en": "-5/2",
+          "hi": "-5/2"
+        },
+        {
+          "en": "-3/2",
+          "hi": "-3/2"
+        }
+      ]
+    },
+    {
+      "id": "maths-continuity-and-differentiability_Q106",
+      "difficulty": "Pro Max",
+      "topic": "Continuity",
+      "subtopic": "Removable Discontinuity",
+      "question": {
+        "en": "What value must be assigned to f(19) to make f(x) = (x² − 361)/(x − 19) (x ≠ 19) continuous at x = 19 for a coordinate-plane locus?",
+        "hi": "एक निर्देशांक-तल बिंदुपथ के लिए f(x) = (x² − 361)/(x − 19) (x ≠ 19) को x = 19 पर संतत बनाने के लिए f(19) का मान क्या होना चाहिए?"
+      },
+      "options": [
+        {
+          "en": "19",
+          "hi": "19"
+        },
+        {
+          "en": "361",
+          "hi": "361"
+        },
+        {
+          "en": "38",
+          "hi": "38"
+        },
+        {
+          "en": "40",
+          "hi": "40"
+        }
+      ]
+    },
+    {
+      "id": "maths-continuity-and-differentiability_Q107",
+      "difficulty": "Easy",
+      "topic": "Piecewise Continuity",
+      "subtopic": "Parameter Matching",
+      "question": {
+        "en": "Find the constant m that makes f(x) = 5x + 1 (for x ≤ 1) and f(x) = m x² + 1 (for x > 1) continuous at x = 1 in a calculus optimization drill.",
+        "hi": "एक कलन इष्टतमीकरण अभ्यास में m का वह मान ज्ञात कीजिए जिसके लिए f(x) = 5x + 1 (x ≤ 1) तथा f(x) = m x² + 1 (x > 1), x = 1 पर संतत हो।"
+      },
+      "options": [
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "7",
+          "hi": "7"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        }
+      ]
+    },
+    {
+      "id": "maths-continuity-and-differentiability_Q108",
+      "difficulty": "Easy",
+      "topic": "Chain Rule",
+      "subtopic": "Composite Power Derivative",
+      "question": {
+        "en": "Using the chain rule within an algebraic mapping study, compute f'(0) for f(x) = (5x + 2)^4.",
+        "hi": "एक बीजीय प्रतिचित्रण अध्ययन के भीतर श्रृंखला नियम का उपयोग करके f(x) = (5x + 2)^4 के लिए f'(0) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "160",
+          "hi": "160"
+        },
+        {
+          "en": "32",
+          "hi": "32"
+        },
+        {
+          "en": "165",
+          "hi": "165"
+        },
+        {
+          "en": "320",
+          "hi": "320"
+        }
+      ]
+    },
+    {
+      "id": "maths-continuity-and-differentiability_Q109",
+      "difficulty": "Medium",
+      "topic": "Mean Value Theorem",
+      "subtopic": "Quadratic LMVT",
+      "question": {
+        "en": "For f(x) = x² + 5x on [4, 12] in a 3D spatial geometry model, find the value c ∈ (4, 12) guaranteed by Lagrange's Mean Value Theorem.",
+        "hi": "एक त्रिविम ज्यामिति मॉडल में अंतराल [4, 12] पर f(x) = x² + 5x के लिए लाग्रांज माध्य मान प्रमेय द्वारा प्राप्त c ∈ (4, 12) का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "8",
+          "hi": "8"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "12",
+          "hi": "12"
+        },
+        {
+          "en": "9",
+          "hi": "9"
+        }
+      ]
+    },
+    {
+      "id": "maths-continuity-and-differentiability_Q110",
+      "difficulty": "Easy",
+      "topic": "Higher-Order Derivatives",
+      "subtopic": "Second Derivative",
+      "question": {
+        "en": "If y = e^(5x) during a limit evaluation exercise, find the value of d²y/dx² at x = 0.",
+        "hi": "एक सीमा मूल्यांकन अभ्यास के दौरान यदि y = e^(5x) है, तो x = 0 पर d²y/dx² का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "30",
+          "hi": "30"
+        },
+        {
+          "en": "25",
+          "hi": "25"
+        },
+        {
+          "en": "50",
+          "hi": "50"
+        }
+      ]
+    },
+    {
+      "id": "maths-continuity-and-differentiability_Q111",
+      "difficulty": "Medium",
+      "topic": "Parametric Differentiation",
+      "subtopic": "Parabolic Parameter",
+      "question": {
+        "en": "For the parametric curve x = 6t², y = 12t for a JEE Main calculus set, calculate dy/dx at t = 5.",
+        "hi": "एक JEE Main कलन सेट के लिए प्राचलिक वक्र x = 6t², y = 12t के लिए t = 5 पर dy/dx ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "2/5",
+          "hi": "2/5"
+        },
+        {
+          "en": "1/5",
+          "hi": "1/5"
+        },
+        {
+          "en": "6/5",
+          "hi": "6/5"
+        }
+      ]
+    },
+    {
+      "id": "maths-continuity-and-differentiability_Q112",
+      "difficulty": "Hard",
+      "topic": "Differentiability",
+      "subtopic": "Modulus Corner Points",
+      "question": {
+        "en": "How many points on ℝ fail to be differentiable for f(x) = Σ_{k=1}^3 |x − k| in a differential curve analysis?",
+        "hi": "एक अवकल वक्र विश्लेषण में फलन f(x) = Σ_{k=1}^3 |x − k|, ℝ के कितने बिंदुओं पर अवकलनीय नहीं है?"
+      },
+      "options": [
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        }
+      ]
+    },
+    {
+      "id": "maths-continuity-and-differentiability_Q113",
+      "difficulty": "Hard",
+      "topic": "Implicit Differentiation",
+      "subtopic": "Quadratic Implicit Curve",
+      "question": {
+        "en": "For the implicit curve 2x² + 4y² = 6 across a restricted real domain, determine dy/dx at the point (1, 1).",
+        "hi": "एक प्रतिबंधित वास्तविक प्रांत पर अस्पष्ट वक्र 2x² + 4y² = 6 के लिए बिंदु (1, 1) पर dy/dx ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "1/2",
+          "hi": "1/2"
+        },
+        {
+          "en": "-2",
+          "hi": "-2"
+        },
+        {
+          "en": "-3/2",
+          "hi": "-3/2"
+        },
+        {
+          "en": "-1/2",
+          "hi": "-1/2"
+        }
+      ]
+    },
+    {
+      "id": "maths-continuity-and-differentiability_Q114",
+      "difficulty": "Pro Max",
+      "topic": "Continuity",
+      "subtopic": "Removable Discontinuity",
+      "question": {
+        "en": "What value must be assigned to f(15) to make f(x) = (x² − 225)/(x − 15) (x ≠ 15) continuous at x = 15 in a conic-section tangent check?",
+        "hi": "एक शांकव स्पर्शरेखा जाँच में f(x) = (x² − 225)/(x − 15) (x ≠ 15) को x = 15 पर संतत बनाने के लिए f(15) का मान क्या होना चाहिए?"
+      },
+      "options": [
+        {
+          "en": "15",
+          "hi": "15"
+        },
+        {
+          "en": "225",
+          "hi": "225"
+        },
+        {
+          "en": "30",
+          "hi": "30"
+        },
+        {
+          "en": "32",
+          "hi": "32"
+        }
+      ]
+    },
+    {
+      "id": "maths-continuity-and-differentiability_Q115",
+      "difficulty": "Easy",
+      "topic": "Piecewise Continuity",
+      "subtopic": "Parameter Matching",
+      "question": {
+        "en": "Find the constant m that makes f(x) = 5x + 3 (for x ≤ 1) and f(x) = m x² + 3 (for x > 1) continuous at x = 1 for an Olympiad algebra question.",
+        "hi": "एक ओलंपियाड बीजगणित प्रश्न के लिए m का वह मान ज्ञात कीजिए जिसके लिए f(x) = 5x + 3 (x ≤ 1) तथा f(x) = m x² + 3 (x > 1), x = 1 पर संतत हो।"
+      },
+      "options": [
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "7",
+          "hi": "7"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        }
+      ]
+    },
+    {
+      "id": "maths-continuity-and-differentiability_Q116",
+      "difficulty": "Easy",
+      "topic": "Chain Rule",
+      "subtopic": "Composite Power Derivative",
+      "question": {
+        "en": "Using the chain rule during a continuity boundary test, compute f'(0) for f(x) = (5x + 1)^3.",
+        "hi": "एक सांतत्य सीमा परीक्षण के दौरान श्रृंखला नियम का उपयोग करके f(x) = (5x + 1)^3 के लिए f'(0) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "15",
+          "hi": "15"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "20",
+          "hi": "20"
+        },
+        {
+          "en": "30",
+          "hi": "30"
+        }
+      ]
+    },
+    {
+      "id": "maths-continuity-and-differentiability_Q117",
+      "difficulty": "Medium",
+      "topic": "Mean Value Theorem",
+      "subtopic": "Quadratic LMVT",
+      "question": {
+        "en": "For f(x) = x² + 5x on [2, 10] in a vector-line intersection task, find the value c ∈ (2, 10) guaranteed by Lagrange's Mean Value Theorem.",
+        "hi": "एक सदिश-रेखा प्रतिच्छेदन कार्य में अंतराल [2, 10] पर f(x) = x² + 5x के लिए लाग्रांज माध्य मान प्रमेय द्वारा प्राप्त c ∈ (2, 10) का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "10",
+          "hi": "10"
+        },
+        {
+          "en": "7",
+          "hi": "7"
+        }
+      ]
+    },
+    {
+      "id": "maths-continuity-and-differentiability_Q118",
+      "difficulty": "Easy",
+      "topic": "Higher-Order Derivatives",
+      "subtopic": "Second Derivative",
+      "question": {
+        "en": "If y = e^(5x) with a smooth polynomial curve, find the value of d²y/dx² at x = 0.",
+        "hi": "एक चिकने बहुपद वक्र के साथ यदि y = e^(5x) है, तो x = 0 पर d²y/dx² का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "30",
+          "hi": "30"
+        },
+        {
+          "en": "50",
+          "hi": "50"
+        },
+        {
+          "en": "25",
+          "hi": "25"
+        }
+      ]
+    },
+    {
+      "id": "maths-continuity-and-differentiability_Q119",
+      "difficulty": "Medium",
+      "topic": "Parametric Differentiation",
+      "subtopic": "Parabolic Parameter",
+      "question": {
+        "en": "For the parametric curve x = 2t², y = 4t for a monotonicity sign check, calculate dy/dx at t = 5.",
+        "hi": "एक एकदिष्टता चिह्न जाँच के लिए प्राचलिक वक्र x = 2t², y = 4t के लिए t = 5 पर dy/dx ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "1/5",
+          "hi": "1/5"
+        },
+        {
+          "en": "2/5",
+          "hi": "2/5"
+        },
+        {
+          "en": "6/5",
+          "hi": "6/5"
+        }
+      ]
+    },
+    {
+      "id": "maths-continuity-and-differentiability_Q120",
+      "difficulty": "Hard",
+      "topic": "Differentiability",
+      "subtopic": "Modulus Corner Points",
+      "question": {
+        "en": "How many points on ℝ fail to be differentiable for f(x) = Σ_{k=1}^6 |x − k| in a discrete-set relation problem?",
+        "hi": "एक विविक्त-समुच्चय संबंध प्रश्न में फलन f(x) = Σ_{k=1}^6 |x − k|, ℝ के कितने बिंदुओं पर अवकलनीय नहीं है?"
+      },
+      "options": [
+        {
+          "en": "7",
+          "hi": "7"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "12",
+          "hi": "12"
+        }
+      ]
+    },
+    {
+      "id": "maths-continuity-and-differentiability_Q121",
+      "difficulty": "Hard",
+      "topic": "Implicit Differentiation",
+      "subtopic": "Quadratic Implicit Curve",
+      "question": {
+        "en": "For the implicit curve 4x² + 4y² = 8 during an eccentricity calculation, determine dy/dx at the point (1, 1).",
+        "hi": "एक उत्केंद्रता गणना के दौरान अस्पष्ट वक्र 4x² + 4y² = 8 के लिए बिंदु (1, 1) पर dy/dx ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "1",
+          "hi": "1"
+        },
+        {
+          "en": "-1",
+          "hi": "-1"
+        },
+        {
+          "en": "-2",
+          "hi": "-2"
+        },
+        {
+          "en": "-4",
+          "hi": "-4"
+        }
+      ]
+    },
+    {
+      "id": "maths-continuity-and-differentiability_Q122",
+      "difficulty": "Pro Max",
+      "topic": "Continuity",
+      "subtopic": "Removable Discontinuity",
+      "question": {
+        "en": "What value must be assigned to f(11) to make f(x) = (x² − 121)/(x − 11) (x ≠ 11) continuous at x = 11 in a normal-line geometry problem?",
+        "hi": "एक अभिलंब-रेखा ज्यामिति प्रश्न में f(x) = (x² − 121)/(x − 11) (x ≠ 11) को x = 11 पर संतत बनाने के लिए f(11) का मान क्या होना चाहिए?"
+      },
+      "options": [
+        {
+          "en": "11",
+          "hi": "11"
+        },
+        {
+          "en": "121",
+          "hi": "121"
+        },
+        {
+          "en": "24",
+          "hi": "24"
+        },
+        {
+          "en": "22",
+          "hi": "22"
+        }
+      ]
+    },
+    {
+      "id": "maths-continuity-and-differentiability_Q123",
+      "difficulty": "Easy",
+      "topic": "Piecewise Continuity",
+      "subtopic": "Parameter Matching",
+      "question": {
+        "en": "Find the constant m that makes f(x) = 5x + 2 (for x ≤ 1) and f(x) = m x² + 2 (for x > 1) continuous at x = 1 for a bijective function check.",
+        "hi": "एक एकैकी आच्छादक फलन जाँच के लिए m का वह मान ज्ञात कीजिए जिसके लिए f(x) = 5x + 2 (x ≤ 1) तथा f(x) = m x² + 2 (x > 1), x = 1 पर संतत हो।"
+      },
+      "options": [
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "7",
+          "hi": "7"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        }
+      ]
+    },
+    {
+      "id": "maths-continuity-and-differentiability_Q124",
+      "difficulty": "Easy",
+      "topic": "Chain Rule",
+      "subtopic": "Composite Power Derivative",
+      "question": {
+        "en": "Using the chain rule in a rate-of-change application, compute f'(0) for f(x) = (5x + 3)^5.",
+        "hi": "एक परिवर्तन-दर अनुप्रयोग में श्रृंखला नियम का उपयोग करके f(x) = (5x + 3)^5 के लिए f'(0) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "2025",
+          "hi": "2025"
+        },
+        {
+          "en": "405",
+          "hi": "405"
+        },
+        {
+          "en": "2030",
+          "hi": "2030"
+        },
+        {
+          "en": "4050",
+          "hi": "4050"
+        }
+      ]
+    },
+    {
+      "id": "maths-continuity-and-differentiability_Q125",
+      "difficulty": "Medium",
+      "topic": "Mean Value Theorem",
+      "subtopic": "Quadratic LMVT",
+      "question": {
+        "en": "For f(x) = x² + 5x on [5, 13] within a standard Cartesian frame, find the value c ∈ (5, 13) guaranteed by Lagrange's Mean Value Theorem.",
+        "hi": "एक मानक कार्तीय निर्देशांक तंत्र के भीतर अंतराल [5, 13] पर f(x) = x² + 5x के लिए लाग्रांज माध्य मान प्रमेय द्वारा प्राप्त c ∈ (5, 13) का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "13",
+          "hi": "13"
+        },
+        {
+          "en": "9",
+          "hi": "9"
+        },
+        {
+          "en": "10",
+          "hi": "10"
+        }
+      ]
+    },
+    {
+      "id": "maths-continuity-and-differentiability_Q126",
+      "difficulty": "Easy",
+      "topic": "Higher-Order Derivatives",
+      "subtopic": "Second Derivative",
+      "question": {
+        "en": "If y = e^(5x) during a second-derivative test, find the value of d²y/dx² at x = 0.",
+        "hi": "एक द्वितीय-अवकलज परीक्षण के दौरान यदि y = e^(5x) है, तो x = 0 पर d²y/dx² का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "25",
+          "hi": "25"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "30",
+          "hi": "30"
+        },
+        {
+          "en": "50",
+          "hi": "50"
+        }
+      ]
+    },
+    {
+      "id": "maths-continuity-and-differentiability_Q127",
+      "difficulty": "Medium",
+      "topic": "Parametric Differentiation",
+      "subtopic": "Parabolic Parameter",
+      "question": {
+        "en": "For the parametric curve x = 4t², y = 8t in a parametric curve investigation, calculate dy/dx at t = 5.",
+        "hi": "एक प्राचलिक वक्र अन्वेषण में प्राचलिक वक्र x = 4t², y = 8t के लिए t = 5 पर dy/dx ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "2/5",
+          "hi": "2/5"
+        },
+        {
+          "en": "4/5",
+          "hi": "4/5"
+        },
+        {
+          "en": "1/5",
+          "hi": "1/5"
+        }
+      ]
+    },
+    {
+      "id": "maths-continuity-and-differentiability_Q128",
+      "difficulty": "Hard",
+      "topic": "Differentiability",
+      "subtopic": "Modulus Corner Points",
+      "question": {
+        "en": "How many points on ℝ fail to be differentiable for f(x) = Σ_{k=1}^4 |x − k| for a plane-distance computation?",
+        "hi": "एक समतल-दूरी गणना के लिए फलन f(x) = Σ_{k=1}^4 |x − k|, ℝ के कितने बिंदुओं पर अवकलनीय नहीं है?"
+      },
+      "options": [
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "8",
+          "hi": "8"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        }
+      ]
+    },
+    {
+      "id": "maths-continuity-and-differentiability_Q129",
+      "difficulty": "Hard",
+      "topic": "Implicit Differentiation",
+      "subtopic": "Quadratic Implicit Curve",
+      "question": {
+        "en": "For the implicit curve 6x² + 4y² = 10 in a Rolle's theorem verification, determine dy/dx at the point (1, 1).",
+        "hi": "एक रोले प्रमेय सत्यापन में अस्पष्ट वक्र 6x² + 4y² = 10 के लिए बिंदु (1, 1) पर dy/dx ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "-3/2",
+          "hi": "-3/2"
+        },
+        {
+          "en": "3/2",
+          "hi": "3/2"
+        },
+        {
+          "en": "-2/3",
+          "hi": "-2/3"
+        },
+        {
+          "en": "-5/2",
+          "hi": "-5/2"
+        }
+      ]
+    },
+    {
+      "id": "maths-continuity-and-differentiability_Q130",
+      "difficulty": "Pro Max",
+      "topic": "Continuity",
+      "subtopic": "Removable Discontinuity",
+      "question": {
+        "en": "What value must be assigned to f(19) to make f(x) = (x² − 361)/(x − 19) (x ≠ 19) continuous at x = 19 during a focal-chord analysis?",
+        "hi": "एक नाभीय-जीवा विश्लेषण के दौरान f(x) = (x² − 361)/(x − 19) (x ≠ 19) को x = 19 पर संतत बनाने के लिए f(19) का मान क्या होना चाहिए?"
+      },
+      "options": [
+        {
+          "en": "38",
+          "hi": "38"
+        },
+        {
+          "en": "19",
+          "hi": "19"
+        },
+        {
+          "en": "361",
+          "hi": "361"
+        },
+        {
+          "en": "40",
+          "hi": "40"
+        }
+      ]
+    },
+    {
+      "id": "maths-continuity-and-differentiability_Q131",
+      "difficulty": "Easy",
+      "topic": "Piecewise Continuity",
+      "subtopic": "Parameter Matching",
+      "question": {
+        "en": "Find the constant m that makes f(x) = 5x + 1 (for x ≤ 1) and f(x) = m x² + 1 (for x > 1) continuous at x = 1 in an inverse-mapping exercise.",
+        "hi": "एक प्रतिलोम प्रतिचित्रण अभ्यास में m का वह मान ज्ञात कीजिए जिसके लिए f(x) = 5x + 1 (x ≤ 1) तथा f(x) = m x² + 1 (x > 1), x = 1 पर संतत हो।"
+      },
+      "options": [
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "7",
+          "hi": "7"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        }
+      ]
+    },
+    {
+      "id": "maths-continuity-and-differentiability_Q132",
+      "difficulty": "Easy",
+      "topic": "Chain Rule",
+      "subtopic": "Composite Power Derivative",
+      "question": {
+        "en": "Using the chain rule for a skew-line geometry check, compute f'(0) for f(x) = (5x + 2)^4.",
+        "hi": "एक विषमतलीय-रेखा ज्यामिति जाँच के लिए श्रृंखला नियम का उपयोग करके f(x) = (5x + 2)^4 के लिए f'(0) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "32",
+          "hi": "32"
+        },
+        {
+          "en": "165",
+          "hi": "165"
+        },
+        {
+          "en": "160",
+          "hi": "160"
+        },
+        {
+          "en": "320",
+          "hi": "320"
+        }
+      ]
+    },
+    {
+      "id": "maths-continuity-and-differentiability_Q133",
+      "difficulty": "Medium",
+      "topic": "Mean Value Theorem",
+      "subtopic": "Quadratic LMVT",
+      "question": {
+        "en": "For f(x) = x² + 5x on [3, 11] in a tangent-slope computation, find the value c ∈ (3, 11) guaranteed by Lagrange's Mean Value Theorem.",
+        "hi": "एक स्पर्शरेखा-ढाल गणना में अंतराल [3, 11] पर f(x) = x² + 5x के लिए लाग्रांज माध्य मान प्रमेय द्वारा प्राप्त c ∈ (3, 11) का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "11",
+          "hi": "11"
+        },
+        {
+          "en": "7",
+          "hi": "7"
+        },
+        {
+          "en": "8",
+          "hi": "8"
+        }
+      ]
+    },
+    {
+      "id": "maths-continuity-and-differentiability_Q134",
+      "difficulty": "Easy",
+      "topic": "Higher-Order Derivatives",
+      "subtopic": "Second Derivative",
+      "question": {
+        "en": "If y = e^(5x) during an equivalence-class count, find the value of d²y/dx² at x = 0.",
+        "hi": "एक तुल्यता-वर्ग गणना के दौरान यदि y = e^(5x) है, तो x = 0 पर d²y/dx² का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "25",
+          "hi": "25"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "30",
+          "hi": "30"
+        },
+        {
+          "en": "50",
+          "hi": "50"
+        }
+      ]
+    },
+    {
+      "id": "maths-continuity-and-differentiability_Q135",
+      "difficulty": "Medium",
+      "topic": "Parametric Differentiation",
+      "subtopic": "Parabolic Parameter",
+      "question": {
+        "en": "For the parametric curve x = 6t², y = 12t in a L'Hopital indeterminacy check, calculate dy/dx at t = 5.",
+        "hi": "एक एल-हॉस्पिटल अनिर्धार्य जाँच में प्राचलिक वक्र x = 6t², y = 12t के लिए t = 5 पर dy/dx ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "2/5",
+          "hi": "2/5"
+        },
+        {
+          "en": "1/5",
+          "hi": "1/5"
+        },
+        {
+          "en": "6/5",
+          "hi": "6/5"
+        }
+      ]
+    },
+    {
+      "id": "maths-continuity-and-differentiability_Q136",
+      "difficulty": "Hard",
+      "topic": "Differentiability",
+      "subtopic": "Modulus Corner Points",
+      "question": {
+        "en": "How many points on ℝ fail to be differentiable for f(x) = Σ_{k=1}^2 |x − k| for a direction-cosine identity?",
+        "hi": "एक दिक्-कोज्या सर्वसमिका के लिए फलन f(x) = Σ_{k=1}^2 |x − k|, ℝ के कितने बिंदुओं पर अवकलनीय नहीं है?"
+      },
+      "options": [
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        }
+      ]
+    },
+    {
+      "id": "maths-continuity-and-differentiability_Q137",
+      "difficulty": "Hard",
+      "topic": "Implicit Differentiation",
+      "subtopic": "Quadratic Implicit Curve",
+      "question": {
+        "en": "For the implicit curve 2x² + 4y² = 6 in a local-extremum problem, determine dy/dx at the point (1, 1).",
+        "hi": "एक स्थानीय चरम-मान प्रश्न में अस्पष्ट वक्र 2x² + 4y² = 6 के लिए बिंदु (1, 1) पर dy/dx ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "1/2",
+          "hi": "1/2"
+        },
+        {
+          "en": "-2",
+          "hi": "-2"
+        },
+        {
+          "en": "-3/2",
+          "hi": "-3/2"
+        },
+        {
+          "en": "-1/2",
+          "hi": "-1/2"
+        }
+      ]
+    },
+    {
+      "id": "maths-continuity-and-differentiability_Q138",
+      "difficulty": "Pro Max",
+      "topic": "Continuity",
+      "subtopic": "Removable Discontinuity",
+      "question": {
+        "en": "What value must be assigned to f(15) to make f(x) = (x² − 225)/(x − 15) (x ≠ 15) continuous at x = 15 during a parabolic-vertex study?",
+        "hi": "एक परवलयिक-शीर्ष अध्ययन के दौरान f(x) = (x² − 225)/(x − 15) (x ≠ 15) को x = 15 पर संतत बनाने के लिए f(15) का मान क्या होना चाहिए?"
+      },
+      "options": [
+        {
+          "en": "15",
+          "hi": "15"
+        },
+        {
+          "en": "30",
+          "hi": "30"
+        },
+        {
+          "en": "225",
+          "hi": "225"
+        },
+        {
+          "en": "32",
+          "hi": "32"
+        }
+      ]
+    },
+    {
+      "id": "maths-continuity-and-differentiability_Q139",
+      "difficulty": "Easy",
+      "topic": "Piecewise Continuity",
+      "subtopic": "Parameter Matching",
+      "question": {
+        "en": "Find the constant m that makes f(x) = 5x + 3 (for x ≤ 1) and f(x) = m x² + 3 (for x > 1) continuous at x = 1 in an implicit differentiation task.",
+        "hi": "एक अस्पष्ट अवकलन कार्य में m का वह मान ज्ञात कीजिए जिसके लिए f(x) = 5x + 3 (x ≤ 1) तथा f(x) = m x² + 3 (x > 1), x = 1 पर संतत हो।"
+      },
+      "options": [
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "7",
+          "hi": "7"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        }
+      ]
+    },
+    {
+      "id": "maths-continuity-and-differentiability_Q140",
+      "difficulty": "Easy",
+      "topic": "Chain Rule",
+      "subtopic": "Composite Power Derivative",
+      "question": {
+        "en": "Using the chain rule for a composition-of-maps check, compute f'(0) for f(x) = (5x + 1)^3.",
+        "hi": "एक फलन-संयोजन जाँच के लिए श्रृंखला नियम का उपयोग करके f(x) = (5x + 1)^3 के लिए f'(0) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "20",
+          "hi": "20"
+        },
+        {
+          "en": "30",
+          "hi": "30"
+        },
+        {
+          "en": "15",
+          "hi": "15"
+        }
+      ]
+    },
+    {
+      "id": "maths-continuity-and-differentiability_Q141",
+      "difficulty": "Medium",
+      "topic": "Mean Value Theorem",
+      "subtopic": "Quadratic LMVT",
+      "question": {
+        "en": "For f(x) = x² + 5x on [1, 9] in a hyperbolic-asymptote check, find the value c ∈ (1, 9) guaranteed by Lagrange's Mean Value Theorem.",
+        "hi": "एक अतिपरवलयिक अनंतस्पर्शी जाँच में अंतराल [1, 9] पर f(x) = x² + 5x के लिए लाग्रांज माध्य मान प्रमेय द्वारा प्राप्त c ∈ (1, 9) का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        },
+        {
+          "en": "9",
+          "hi": "9"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        }
+      ]
+    },
+    {
+      "id": "maths-continuity-and-differentiability_Q142",
+      "difficulty": "Easy",
+      "topic": "Higher-Order Derivatives",
+      "subtopic": "Second Derivative",
+      "question": {
+        "en": "If y = e^(5x) during a differentiability corner test, find the value of d²y/dx² at x = 0.",
+        "hi": "एक अवकलनीयता कोना परीक्षण के दौरान यदि y = e^(5x) है, तो x = 0 पर d²y/dx² का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "25",
+          "hi": "25"
+        },
+        {
+          "en": "30",
+          "hi": "30"
+        },
+        {
+          "en": "50",
+          "hi": "50"
+        }
+      ]
+    },
+    {
+      "id": "maths-continuity-and-differentiability_Q143",
+      "difficulty": "Medium",
+      "topic": "Parametric Differentiation",
+      "subtopic": "Parabolic Parameter",
+      "question": {
+        "en": "For the parametric curve x = 2t², y = 4t in a foot-of-perpendicular problem, calculate dy/dx at t = 5.",
+        "hi": "एक लंब-पाद प्रश्न में प्राचलिक वक्र x = 2t², y = 4t के लिए t = 5 पर dy/dx ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "2/5",
+          "hi": "2/5"
+        },
+        {
+          "en": "1/5",
+          "hi": "1/5"
+        },
+        {
+          "en": "6/5",
+          "hi": "6/5"
+        }
+      ]
+    },
+    {
+      "id": "maths-continuity-and-differentiability_Q144",
+      "difficulty": "Hard",
+      "topic": "Differentiability",
+      "subtopic": "Modulus Corner Points",
+      "question": {
+        "en": "How many points on ℝ fail to be differentiable for f(x) = Σ_{k=1}^5 |x − k| for an ellipse-focus calculation?",
+        "hi": "एक दीर्घवृत्त-नाभि गणना के लिए फलन f(x) = Σ_{k=1}^5 |x − k|, ℝ के कितने बिंदुओं पर अवकलनीय नहीं है?"
+      },
+      "options": [
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "10",
+          "hi": "10"
+        }
+      ]
+    },
+    {
+      "id": "maths-continuity-and-differentiability_Q145",
+      "difficulty": "Hard",
+      "topic": "Implicit Differentiation",
+      "subtopic": "Quadratic Implicit Curve",
+      "question": {
+        "en": "For the implicit curve 4x² + 4y² = 8 in a mean-value-theorem check, determine dy/dx at the point (1, 1).",
+        "hi": "एक माध्य-मान प्रमेय जाँच में अस्पष्ट वक्र 4x² + 4y² = 8 के लिए बिंदु (1, 1) पर dy/dx ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "1",
+          "hi": "1"
+        },
+        {
+          "en": "-1",
+          "hi": "-1"
+        },
+        {
+          "en": "-2",
+          "hi": "-2"
+        },
+        {
+          "en": "-4",
+          "hi": "-4"
+        }
+      ]
+    },
+    {
+      "id": "maths-continuity-and-differentiability_Q146",
+      "difficulty": "Pro Max",
+      "topic": "Continuity",
+      "subtopic": "Removable Discontinuity",
+      "question": {
+        "en": "What value must be assigned to f(11) to make f(x) = (x² − 121)/(x − 11) (x ≠ 11) continuous at x = 11 during a domain-range evaluation?",
+        "hi": "एक प्रांत-परिसर मूल्यांकन के दौरान f(x) = (x² − 121)/(x − 11) (x ≠ 11) को x = 11 पर संतत बनाने के लिए f(11) का मान क्या होना चाहिए?"
+      },
+      "options": [
+        {
+          "en": "22",
+          "hi": "22"
+        },
+        {
+          "en": "11",
+          "hi": "11"
+        },
+        {
+          "en": "121",
+          "hi": "121"
+        },
+        {
+          "en": "24",
+          "hi": "24"
+        }
+      ]
+    },
+    {
+      "id": "maths-continuity-and-differentiability_Q147",
+      "difficulty": "Easy",
+      "topic": "Piecewise Continuity",
+      "subtopic": "Parameter Matching",
+      "question": {
+        "en": "Find the constant m that makes f(x) = 5x + 2 (for x ≤ 1) and f(x) = m x² + 2 (for x > 1) continuous at x = 1 in a normal-vector plane problem.",
+        "hi": "एक अभिलंब-सदिश समतल प्रश्न में m का वह मान ज्ञात कीजिए जिसके लिए f(x) = 5x + 2 (x ≤ 1) तथा f(x) = m x² + 2 (x > 1), x = 1 पर संतत हो।"
+      },
+      "options": [
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "7",
+          "hi": "7"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        }
+      ]
+    },
+    {
+      "id": "maths-continuity-and-differentiability_Q148",
+      "difficulty": "Easy",
+      "topic": "Chain Rule",
+      "subtopic": "Composite Power Derivative",
+      "question": {
+        "en": "Using the chain rule for a trigonometric-limit problem, compute f'(0) for f(x) = (5x + 3)^5.",
+        "hi": "एक त्रिकोणमितीय-सीमा प्रश्न के लिए श्रृंखला नियम का उपयोग करके f(x) = (5x + 3)^5 के लिए f'(0) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "405",
+          "hi": "405"
+        },
+        {
+          "en": "2030",
+          "hi": "2030"
+        },
+        {
+          "en": "2025",
+          "hi": "2025"
+        },
+        {
+          "en": "4050",
+          "hi": "4050"
+        }
+      ]
+    },
+    {
+      "id": "maths-continuity-and-differentiability_Q149",
+      "difficulty": "Medium",
+      "topic": "Mean Value Theorem",
+      "subtopic": "Quadratic LMVT",
+      "question": {
+        "en": "For f(x) = x² + 5x on [4, 12] in a concavity inflection check, find the value c ∈ (4, 12) guaranteed by Lagrange's Mean Value Theorem.",
+        "hi": "एक अवतलता नति-परिवर्तन जाँच में अंतराल [4, 12] पर f(x) = x² + 5x के लिए लाग्रांज माध्य मान प्रमेय द्वारा प्राप्त c ∈ (4, 12) का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "12",
+          "hi": "12"
+        },
+        {
+          "en": "8",
+          "hi": "8"
+        },
+        {
+          "en": "9",
+          "hi": "9"
+        }
+      ]
+    },
+    {
+      "id": "maths-continuity-and-differentiability_Q150",
+      "difficulty": "Easy",
+      "topic": "Higher-Order Derivatives",
+      "subtopic": "Second Derivative",
+      "question": {
+        "en": "If y = e^(5x) during a symmetric-relation audit, find the value of d²y/dx² at x = 0.",
+        "hi": "एक सममित-संबंध परीक्षण के दौरान यदि y = e^(5x) है, तो x = 0 पर d²y/dx² का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "30",
+          "hi": "30"
+        },
+        {
+          "en": "50",
+          "hi": "50"
+        },
+        {
+          "en": "25",
+          "hi": "25"
+        }
+      ]
+    },
+    {
+      "id": "maths-continuity-and-differentiability_Q151",
+      "difficulty": "Very Hard",
+      "question": {
+        "en": "For x = 1(t − sin t) and y = 1(1 − cos t), find d²y/dx² at t = π/2.",
+        "hi": "x = 1(t − sin t) और y = 1(1 − cos t) के लिए t = π/2 पर d²y/dx² ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "−1",
+          "hi": "−1"
+        },
+        {
+          "en": "−1/4",
+          "hi": "−1/4"
+        },
+        {
+          "en": "0",
+          "hi": "0"
+        },
+        {
+          "en": "1/1",
+          "hi": "1/1"
+        }
+      ]
+    },
+    {
+      "id": "maths-continuity-and-differentiability_Q152",
+      "difficulty": "Very Hard",
+      "question": {
+        "en": "On the open interval (0, 3), at how many points is f(x) = ⌊x⌋ + |x − 1| discontinuous or non-differentiable?",
+        "hi": "विवृत अंतराल (0, 3) में फलन f(x) = ⌊x⌋ + |x − 1| कितने बिंदुओं पर असंतत या अनवकलनीय है?"
+      },
+      "options": [
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        }
+      ]
+    },
+    {
+      "id": "maths-continuity-and-differentiability_Q153",
+      "difficulty": "Medium",
+      "topic": "Parametric Differentiation",
+      "subtopic": "Parabolic Parameter",
+      "question": {
+        "en": "For the parametric curve x = 4t², y = 8t in a standard NCERT mathematics drill, calculate dy/dx at t = 5.",
+        "hi": "एक मानक NCERT गणित अभ्यास में प्राचलिक वक्र x = 4t², y = 8t के लिए t = 5 पर dy/dx ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "1/5",
+          "hi": "1/5"
+        },
+        {
+          "en": "2/5",
+          "hi": "2/5"
+        },
+        {
+          "en": "4/5",
+          "hi": "4/5"
+        }
+      ]
+    },
+    {
+      "id": "maths-continuity-and-differentiability_Q154",
+      "difficulty": "Hard",
+      "topic": "Differentiability",
+      "subtopic": "Modulus Corner Points",
+      "question": {
+        "en": "How many points on ℝ fail to be differentiable for f(x) = Σ_{k=1}^3 |x − k| in a real-analysis problem?",
+        "hi": "एक वास्तविक विश्लेषण प्रश्न में फलन f(x) = Σ_{k=1}^3 |x − k|, ℝ के कितने बिंदुओं पर अवकलनीय नहीं है?"
+      },
+      "options": [
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        }
+      ]
+    },
+    {
+      "id": "maths-continuity-and-differentiability_Q155",
+      "difficulty": "Hard",
+      "topic": "Implicit Differentiation",
+      "subtopic": "Quadratic Implicit Curve",
+      "question": {
+        "en": "For the implicit curve 6x² + 5y² = 11 for a coordinate-plane locus, determine dy/dx at the point (1, 1).",
+        "hi": "एक निर्देशांक-तल बिंदुपथ के लिए अस्पष्ट वक्र 6x² + 5y² = 11 के लिए बिंदु (1, 1) पर dy/dx ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "6/5",
+          "hi": "6/5"
+        },
+        {
+          "en": "-5/6",
+          "hi": "-5/6"
+        },
+        {
+          "en": "-11/5",
+          "hi": "-11/5"
+        },
+        {
+          "en": "-6/5",
+          "hi": "-6/5"
+        }
+      ]
+    },
+    {
+      "id": "maths-continuity-and-differentiability_Q156",
+      "difficulty": "Pro Max",
+      "topic": "Continuity",
+      "subtopic": "Removable Discontinuity",
+      "question": {
+        "en": "What value must be assigned to f(13) to make f(x) = (x² − 169)/(x − 13) (x ≠ 13) continuous at x = 13 in a calculus optimization drill?",
+        "hi": "एक कलन इष्टतमीकरण अभ्यास में f(x) = (x² − 169)/(x − 13) (x ≠ 13) को x = 13 पर संतत बनाने के लिए f(13) का मान क्या होना चाहिए?"
+      },
+      "options": [
+        {
+          "en": "13",
+          "hi": "13"
+        },
+        {
+          "en": "26",
+          "hi": "26"
+        },
+        {
+          "en": "169",
+          "hi": "169"
+        },
+        {
+          "en": "28",
+          "hi": "28"
+        }
+      ]
+    },
+    {
+      "id": "maths-continuity-and-differentiability_Q157",
+      "difficulty": "Easy",
+      "topic": "Piecewise Continuity",
+      "subtopic": "Parameter Matching",
+      "question": {
+        "en": "Find the constant m that makes f(x) = 6x + 1 (for x ≤ 1) and f(x) = m x² + 1 (for x > 1) continuous at x = 1 within an algebraic mapping study.",
+        "hi": "एक बीजीय प्रतिचित्रण अध्ययन के भीतर m का वह मान ज्ञात कीजिए जिसके लिए f(x) = 6x + 1 (x ≤ 1) तथा f(x) = m x² + 1 (x > 1), x = 1 पर संतत हो।"
+      },
+      "options": [
+        {
+          "en": "7",
+          "hi": "7"
+        },
+        {
+          "en": "8",
+          "hi": "8"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        }
+      ]
+    },
+    {
+      "id": "maths-continuity-and-differentiability_Q158",
+      "difficulty": "Easy",
+      "topic": "Chain Rule",
+      "subtopic": "Composite Power Derivative",
+      "question": {
+        "en": "Using the chain rule in a 3D spatial geometry model, compute f'(0) for f(x) = (6x + 2)^4.",
+        "hi": "एक त्रिविम ज्यामिति मॉडल में श्रृंखला नियम का उपयोग करके f(x) = (6x + 2)^4 के लिए f'(0) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "32",
+          "hi": "32"
+        },
+        {
+          "en": "192",
+          "hi": "192"
+        },
+        {
+          "en": "198",
+          "hi": "198"
+        },
+        {
+          "en": "384",
+          "hi": "384"
+        }
+      ]
+    },
+    {
+      "id": "maths-continuity-and-differentiability_Q159",
+      "difficulty": "Medium",
+      "topic": "Mean Value Theorem",
+      "subtopic": "Quadratic LMVT",
+      "question": {
+        "en": "For f(x) = x² + 5x on [2, 12] during a limit evaluation exercise, find the value c ∈ (2, 12) guaranteed by Lagrange's Mean Value Theorem.",
+        "hi": "एक सीमा मूल्यांकन अभ्यास के दौरान अंतराल [2, 12] पर f(x) = x² + 5x के लिए लाग्रांज माध्य मान प्रमेय द्वारा प्राप्त c ∈ (2, 12) का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "12",
+          "hi": "12"
+        },
+        {
+          "en": "7",
+          "hi": "7"
+        },
+        {
+          "en": "8",
+          "hi": "8"
+        }
+      ]
+    },
+    {
+      "id": "maths-continuity-and-differentiability_Q160",
+      "difficulty": "Easy",
+      "topic": "Higher-Order Derivatives",
+      "subtopic": "Second Derivative",
+      "question": {
+        "en": "If y = e^(6x) for a JEE Main calculus set, find the value of d²y/dx² at x = 0.",
+        "hi": "एक JEE Main कलन सेट के लिए यदि y = e^(6x) है, तो x = 0 पर d²y/dx² का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "42",
+          "hi": "42"
+        },
+        {
+          "en": "36",
+          "hi": "36"
+        },
+        {
+          "en": "72",
+          "hi": "72"
+        }
+      ]
+    },
+    {
+      "id": "maths-continuity-and-differentiability_Q161",
+      "difficulty": "Medium",
+      "topic": "Parametric Differentiation",
+      "subtopic": "Parabolic Parameter",
+      "question": {
+        "en": "For the parametric curve x = 6t², y = 12t in a differential curve analysis, calculate dy/dx at t = 6.",
+        "hi": "एक अवकल वक्र विश्लेषण में प्राचलिक वक्र x = 6t², y = 12t के लिए t = 6 पर dy/dx ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "1/3",
+          "hi": "1/3"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        },
+        {
+          "en": "1/6",
+          "hi": "1/6"
+        }
+      ]
+    },
+    {
+      "id": "maths-continuity-and-differentiability_Q162",
+      "difficulty": "Hard",
+      "topic": "Differentiability",
+      "subtopic": "Modulus Corner Points",
+      "question": {
+        "en": "How many points on ℝ fail to be differentiable for f(x) = Σ_{k=1}^6 |x − k| across a restricted real domain?",
+        "hi": "एक प्रतिबंधित वास्तविक प्रांत पर फलन f(x) = Σ_{k=1}^6 |x − k|, ℝ के कितने बिंदुओं पर अवकलनीय नहीं है?"
+      },
+      "options": [
+        {
+          "en": "7",
+          "hi": "7"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "12",
+          "hi": "12"
+        }
+      ]
+    },
+    {
+      "id": "maths-continuity-and-differentiability_Q163",
+      "difficulty": "Hard",
+      "topic": "Implicit Differentiation",
+      "subtopic": "Quadratic Implicit Curve",
+      "question": {
+        "en": "For the implicit curve 2x² + 5y² = 7 in a conic-section tangent check, determine dy/dx at the point (1, 1).",
+        "hi": "एक शांकव स्पर्शरेखा जाँच में अस्पष्ट वक्र 2x² + 5y² = 7 के लिए बिंदु (1, 1) पर dy/dx ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "2/5",
+          "hi": "2/5"
+        },
+        {
+          "en": "-5/2",
+          "hi": "-5/2"
+        },
+        {
+          "en": "-2/5",
+          "hi": "-2/5"
+        },
+        {
+          "en": "-7/5",
+          "hi": "-7/5"
+        }
+      ]
+    },
+    {
+      "id": "maths-continuity-and-differentiability_Q164",
+      "difficulty": "Pro Max",
+      "topic": "Continuity",
+      "subtopic": "Removable Discontinuity",
+      "question": {
+        "en": "What value must be assigned to f(9) to make f(x) = (x² − 81)/(x − 9) (x ≠ 9) continuous at x = 9 for an Olympiad algebra question?",
+        "hi": "एक ओलंपियाड बीजगणित प्रश्न के लिए f(x) = (x² − 81)/(x − 9) (x ≠ 9) को x = 9 पर संतत बनाने के लिए f(9) का मान क्या होना चाहिए?"
+      },
+      "options": [
+        {
+          "en": "9",
+          "hi": "9"
+        },
+        {
+          "en": "18",
+          "hi": "18"
+        },
+        {
+          "en": "81",
+          "hi": "81"
+        },
+        {
+          "en": "20",
+          "hi": "20"
+        }
+      ]
+    },
+    {
+      "id": "maths-continuity-and-differentiability_Q165",
+      "difficulty": "Easy",
+      "topic": "Piecewise Continuity",
+      "subtopic": "Parameter Matching",
+      "question": {
+        "en": "Find the constant m that makes f(x) = 6x + 3 (for x ≤ 1) and f(x) = m x² + 3 (for x > 1) continuous at x = 1 during a continuity boundary test.",
+        "hi": "एक सांतत्य सीमा परीक्षण के दौरान m का वह मान ज्ञात कीजिए जिसके लिए f(x) = 6x + 3 (x ≤ 1) तथा f(x) = m x² + 3 (x > 1), x = 1 पर संतत हो।"
+      },
+      "options": [
+        {
+          "en": "7",
+          "hi": "7"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "8",
+          "hi": "8"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        }
+      ]
+    },
+    {
+      "id": "maths-continuity-and-differentiability_Q166",
+      "difficulty": "Easy",
+      "topic": "Chain Rule",
+      "subtopic": "Composite Power Derivative",
+      "question": {
+        "en": "Using the chain rule in a vector-line intersection task, compute f'(0) for f(x) = (6x + 1)^3.",
+        "hi": "एक सदिश-रेखा प्रतिच्छेदन कार्य में श्रृंखला नियम का उपयोग करके f(x) = (6x + 1)^3 के लिए f'(0) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "18",
+          "hi": "18"
+        },
+        {
+          "en": "24",
+          "hi": "24"
+        },
+        {
+          "en": "36",
+          "hi": "36"
+        }
+      ]
+    },
+    {
+      "id": "maths-continuity-and-differentiability_Q167",
+      "difficulty": "Medium",
+      "topic": "Mean Value Theorem",
+      "subtopic": "Quadratic LMVT",
+      "question": {
+        "en": "For f(x) = x² + 5x on [5, 15] with a smooth polynomial curve, find the value c ∈ (5, 15) guaranteed by Lagrange's Mean Value Theorem.",
+        "hi": "एक चिकने बहुपद वक्र के साथ अंतराल [5, 15] पर f(x) = x² + 5x के लिए लाग्रांज माध्य मान प्रमेय द्वारा प्राप्त c ∈ (5, 15) का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "10",
+          "hi": "10"
+        },
+        {
+          "en": "15",
+          "hi": "15"
+        },
+        {
+          "en": "11",
+          "hi": "11"
+        }
+      ]
+    },
+    {
+      "id": "maths-continuity-and-differentiability_Q168",
+      "difficulty": "Easy",
+      "topic": "Higher-Order Derivatives",
+      "subtopic": "Second Derivative",
+      "question": {
+        "en": "If y = e^(6x) for a monotonicity sign check, find the value of d²y/dx² at x = 0.",
+        "hi": "एक एकदिष्टता चिह्न जाँच के लिए यदि y = e^(6x) है, तो x = 0 पर d²y/dx² का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "42",
+          "hi": "42"
+        },
+        {
+          "en": "36",
+          "hi": "36"
+        },
+        {
+          "en": "72",
+          "hi": "72"
+        }
+      ]
+    },
+    {
+      "id": "maths-continuity-and-differentiability_Q169",
+      "difficulty": "Medium",
+      "topic": "Parametric Differentiation",
+      "subtopic": "Parabolic Parameter",
+      "question": {
+        "en": "For the parametric curve x = 2t², y = 4t in a discrete-set relation problem, calculate dy/dx at t = 6.",
+        "hi": "एक विविक्त-समुच्चय संबंध प्रश्न में प्राचलिक वक्र x = 2t², y = 4t के लिए t = 6 पर dy/dx ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "1/3",
+          "hi": "1/3"
+        },
+        {
+          "en": "7/6",
+          "hi": "7/6"
+        },
+        {
+          "en": "1/6",
+          "hi": "1/6"
+        }
+      ]
+    },
+    {
+      "id": "maths-continuity-and-differentiability_Q170",
+      "difficulty": "Hard",
+      "topic": "Differentiability",
+      "subtopic": "Modulus Corner Points",
+      "question": {
+        "en": "How many points on ℝ fail to be differentiable for f(x) = Σ_{k=1}^4 |x − k| during an eccentricity calculation?",
+        "hi": "एक उत्केंद्रता गणना के दौरान फलन f(x) = Σ_{k=1}^4 |x − k|, ℝ के कितने बिंदुओं पर अवकलनीय नहीं है?"
+      },
+      "options": [
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "8",
+          "hi": "8"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        }
+      ]
+    },
+    {
+      "id": "maths-continuity-and-differentiability_Q171",
+      "difficulty": "Hard",
+      "topic": "Implicit Differentiation",
+      "subtopic": "Quadratic Implicit Curve",
+      "question": {
+        "en": "For the implicit curve 4x² + 5y² = 9 in a normal-line geometry problem, determine dy/dx at the point (1, 1).",
+        "hi": "एक अभिलंब-रेखा ज्यामिति प्रश्न में अस्पष्ट वक्र 4x² + 5y² = 9 के लिए बिंदु (1, 1) पर dy/dx ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "-4/5",
+          "hi": "-4/5"
+        },
+        {
+          "en": "4/5",
+          "hi": "4/5"
+        },
+        {
+          "en": "-5/4",
+          "hi": "-5/4"
+        },
+        {
+          "en": "-9/5",
+          "hi": "-9/5"
+        }
+      ]
+    },
+    {
+      "id": "maths-continuity-and-differentiability_Q172",
+      "difficulty": "Pro Max",
+      "topic": "Continuity",
+      "subtopic": "Removable Discontinuity",
+      "question": {
+        "en": "What value must be assigned to f(5) to make f(x) = (x² − 25)/(x − 5) (x ≠ 5) continuous at x = 5 for a bijective function check?",
+        "hi": "एक एकैकी आच्छादक फलन जाँच के लिए f(x) = (x² − 25)/(x − 5) (x ≠ 5) को x = 5 पर संतत बनाने के लिए f(5) का मान क्या होना चाहिए?"
+      },
+      "options": [
+        {
+          "en": "10",
+          "hi": "10"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "25",
+          "hi": "25"
+        },
+        {
+          "en": "12",
+          "hi": "12"
+        }
+      ]
+    },
+    {
+      "id": "maths-continuity-and-differentiability_Q173",
+      "difficulty": "Easy",
+      "topic": "Piecewise Continuity",
+      "subtopic": "Parameter Matching",
+      "question": {
+        "en": "Find the constant m that makes f(x) = 6x + 2 (for x ≤ 1) and f(x) = m x² + 2 (for x > 1) continuous at x = 1 in a rate-of-change application.",
+        "hi": "एक परिवर्तन-दर अनुप्रयोग में m का वह मान ज्ञात कीजिए जिसके लिए f(x) = 6x + 2 (x ≤ 1) तथा f(x) = m x² + 2 (x > 1), x = 1 पर संतत हो।"
+      },
+      "options": [
+        {
+          "en": "7",
+          "hi": "7"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "8",
+          "hi": "8"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        }
+      ]
+    },
+    {
+      "id": "maths-continuity-and-differentiability_Q174",
+      "difficulty": "Easy",
+      "topic": "Chain Rule",
+      "subtopic": "Composite Power Derivative",
+      "question": {
+        "en": "Using the chain rule within a standard Cartesian frame, compute f'(0) for f(x) = (6x + 3)^5.",
+        "hi": "एक मानक कार्तीय निर्देशांक तंत्र के भीतर श्रृंखला नियम का उपयोग करके f(x) = (6x + 3)^5 के लिए f'(0) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "405",
+          "hi": "405"
+        },
+        {
+          "en": "2436",
+          "hi": "2436"
+        },
+        {
+          "en": "4860",
+          "hi": "4860"
+        },
+        {
+          "en": "2430",
+          "hi": "2430"
+        }
+      ]
+    },
+    {
+      "id": "maths-continuity-and-differentiability_Q175",
+      "difficulty": "Medium",
+      "topic": "Mean Value Theorem",
+      "subtopic": "Quadratic LMVT",
+      "question": {
+        "en": "For f(x) = x² + 5x on [3, 13] during a second-derivative test, find the value c ∈ (3, 13) guaranteed by Lagrange's Mean Value Theorem.",
+        "hi": "एक द्वितीय-अवकलज परीक्षण के दौरान अंतराल [3, 13] पर f(x) = x² + 5x के लिए लाग्रांज माध्य मान प्रमेय द्वारा प्राप्त c ∈ (3, 13) का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "8",
+          "hi": "8"
+        },
+        {
+          "en": "13",
+          "hi": "13"
+        },
+        {
+          "en": "9",
+          "hi": "9"
+        }
+      ]
+    },
+    {
+      "id": "maths-continuity-and-differentiability_Q176",
+      "difficulty": "Easy",
+      "topic": "Higher-Order Derivatives",
+      "subtopic": "Second Derivative",
+      "question": {
+        "en": "If y = e^(6x) in a parametric curve investigation, find the value of d²y/dx² at x = 0.",
+        "hi": "एक प्राचलिक वक्र अन्वेषण में यदि y = e^(6x) है, तो x = 0 पर d²y/dx² का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "36",
+          "hi": "36"
+        },
+        {
+          "en": "42",
+          "hi": "42"
+        },
+        {
+          "en": "72",
+          "hi": "72"
+        }
+      ]
+    },
+    {
+      "id": "maths-continuity-and-differentiability_Q177",
+      "difficulty": "Medium",
+      "topic": "Parametric Differentiation",
+      "subtopic": "Parabolic Parameter",
+      "question": {
+        "en": "For the parametric curve x = 4t², y = 8t for a plane-distance computation, calculate dy/dx at t = 6.",
+        "hi": "एक समतल-दूरी गणना के लिए प्राचलिक वक्र x = 4t², y = 8t के लिए t = 6 पर dy/dx ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "1/6",
+          "hi": "1/6"
+        },
+        {
+          "en": "1/3",
+          "hi": "1/3"
+        },
+        {
+          "en": "2/3",
+          "hi": "2/3"
+        }
+      ]
+    },
+    {
+      "id": "maths-continuity-and-differentiability_Q178",
+      "difficulty": "Hard",
+      "topic": "Differentiability",
+      "subtopic": "Modulus Corner Points",
+      "question": {
+        "en": "How many points on ℝ fail to be differentiable for f(x) = Σ_{k=1}^2 |x − k| in a Rolle's theorem verification?",
+        "hi": "एक रोले प्रमेय सत्यापन में फलन f(x) = Σ_{k=1}^2 |x − k|, ℝ के कितने बिंदुओं पर अवकलनीय नहीं है?"
+      },
+      "options": [
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        }
+      ]
+    },
+    {
+      "id": "maths-continuity-and-differentiability_Q179",
+      "difficulty": "Hard",
+      "topic": "Implicit Differentiation",
+      "subtopic": "Quadratic Implicit Curve",
+      "question": {
+        "en": "For the implicit curve 6x² + 5y² = 11 during a focal-chord analysis, determine dy/dx at the point (1, 1).",
+        "hi": "एक नाभीय-जीवा विश्लेषण के दौरान अस्पष्ट वक्र 6x² + 5y² = 11 के लिए बिंदु (1, 1) पर dy/dx ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "6/5",
+          "hi": "6/5"
+        },
+        {
+          "en": "-5/6",
+          "hi": "-5/6"
+        },
+        {
+          "en": "-6/5",
+          "hi": "-6/5"
+        },
+        {
+          "en": "-11/5",
+          "hi": "-11/5"
+        }
+      ]
+    },
+    {
+      "id": "maths-continuity-and-differentiability_Q180",
+      "difficulty": "Pro Max",
+      "topic": "Continuity",
+      "subtopic": "Removable Discontinuity",
+      "question": {
+        "en": "What value must be assigned to f(13) to make f(x) = (x² − 169)/(x − 13) (x ≠ 13) continuous at x = 13 in an inverse-mapping exercise?",
+        "hi": "एक प्रतिलोम प्रतिचित्रण अभ्यास में f(x) = (x² − 169)/(x − 13) (x ≠ 13) को x = 13 पर संतत बनाने के लिए f(13) का मान क्या होना चाहिए?"
+      },
+      "options": [
+        {
+          "en": "26",
+          "hi": "26"
+        },
+        {
+          "en": "13",
+          "hi": "13"
+        },
+        {
+          "en": "169",
+          "hi": "169"
+        },
+        {
+          "en": "28",
+          "hi": "28"
+        }
+      ]
+    },
+    {
+      "id": "maths-continuity-and-differentiability_Q181",
+      "difficulty": "Easy",
+      "topic": "Piecewise Continuity",
+      "subtopic": "Parameter Matching",
+      "question": {
+        "en": "Find the constant m that makes f(x) = 6x + 1 (for x ≤ 1) and f(x) = m x² + 1 (for x > 1) continuous at x = 1 for a skew-line geometry check.",
+        "hi": "एक विषमतलीय-रेखा ज्यामिति जाँच के लिए m का वह मान ज्ञात कीजिए जिसके लिए f(x) = 6x + 1 (x ≤ 1) तथा f(x) = m x² + 1 (x > 1), x = 1 पर संतत हो।"
+      },
+      "options": [
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "7",
+          "hi": "7"
+        },
+        {
+          "en": "8",
+          "hi": "8"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        }
+      ]
+    },
+    {
+      "id": "maths-continuity-and-differentiability_Q182",
+      "difficulty": "Easy",
+      "topic": "Chain Rule",
+      "subtopic": "Composite Power Derivative",
+      "question": {
+        "en": "Using the chain rule in a tangent-slope computation, compute f'(0) for f(x) = (6x + 2)^4.",
+        "hi": "एक स्पर्शरेखा-ढाल गणना में श्रृंखला नियम का उपयोग करके f(x) = (6x + 2)^4 के लिए f'(0) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "32",
+          "hi": "32"
+        },
+        {
+          "en": "198",
+          "hi": "198"
+        },
+        {
+          "en": "384",
+          "hi": "384"
+        },
+        {
+          "en": "192",
+          "hi": "192"
+        }
+      ]
+    },
+    {
+      "id": "maths-continuity-and-differentiability_Q183",
+      "difficulty": "Medium",
+      "topic": "Mean Value Theorem",
+      "subtopic": "Quadratic LMVT",
+      "question": {
+        "en": "For f(x) = x² + 5x on [1, 11] during an equivalence-class count, find the value c ∈ (1, 11) guaranteed by Lagrange's Mean Value Theorem.",
+        "hi": "एक तुल्यता-वर्ग गणना के दौरान अंतराल [1, 11] पर f(x) = x² + 5x के लिए लाग्रांज माध्य मान प्रमेय द्वारा प्राप्त c ∈ (1, 11) का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "1",
+          "hi": "1"
+        },
+        {
+          "en": "11",
+          "hi": "11"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "7",
+          "hi": "7"
+        }
+      ]
+    },
+    {
+      "id": "maths-continuity-and-differentiability_Q184",
+      "difficulty": "Easy",
+      "topic": "Higher-Order Derivatives",
+      "subtopic": "Second Derivative",
+      "question": {
+        "en": "If y = e^(6x) in a L'Hopital indeterminacy check, find the value of d²y/dx² at x = 0.",
+        "hi": "एक एल-हॉस्पिटल अनिर्धार्य जाँच में यदि y = e^(6x) है, तो x = 0 पर d²y/dx² का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "36",
+          "hi": "36"
+        },
+        {
+          "en": "42",
+          "hi": "42"
+        },
+        {
+          "en": "72",
+          "hi": "72"
+        }
+      ]
+    },
+    {
+      "id": "maths-continuity-and-differentiability_Q185",
+      "difficulty": "Medium",
+      "topic": "Parametric Differentiation",
+      "subtopic": "Parabolic Parameter",
+      "question": {
+        "en": "For the parametric curve x = 6t², y = 12t for a direction-cosine identity, calculate dy/dx at t = 6.",
+        "hi": "एक दिक्-कोज्या सर्वसमिका के लिए प्राचलिक वक्र x = 6t², y = 12t के लिए t = 6 पर dy/dx ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "1/6",
+          "hi": "1/6"
+        },
+        {
+          "en": "1/3",
+          "hi": "1/3"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        }
+      ]
+    },
+    {
+      "id": "maths-continuity-and-differentiability_Q186",
+      "difficulty": "Hard",
+      "topic": "Differentiability",
+      "subtopic": "Modulus Corner Points",
+      "question": {
+        "en": "How many points on ℝ fail to be differentiable for f(x) = Σ_{k=1}^5 |x − k| in a local-extremum problem?",
+        "hi": "एक स्थानीय चरम-मान प्रश्न में फलन f(x) = Σ_{k=1}^5 |x − k|, ℝ के कितने बिंदुओं पर अवकलनीय नहीं है?"
+      },
+      "options": [
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "10",
+          "hi": "10"
+        }
+      ]
+    },
+    {
+      "id": "maths-continuity-and-differentiability_Q187",
+      "difficulty": "Hard",
+      "topic": "Implicit Differentiation",
+      "subtopic": "Quadratic Implicit Curve",
+      "question": {
+        "en": "For the implicit curve 2x² + 5y² = 7 during a parabolic-vertex study, determine dy/dx at the point (1, 1).",
+        "hi": "एक परवलयिक-शीर्ष अध्ययन के दौरान अस्पष्ट वक्र 2x² + 5y² = 7 के लिए बिंदु (1, 1) पर dy/dx ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "-2/5",
+          "hi": "-2/5"
+        },
+        {
+          "en": "2/5",
+          "hi": "2/5"
+        },
+        {
+          "en": "-5/2",
+          "hi": "-5/2"
+        },
+        {
+          "en": "-7/5",
+          "hi": "-7/5"
+        }
+      ]
+    },
+    {
+      "id": "maths-continuity-and-differentiability_Q188",
+      "difficulty": "Pro Max",
+      "topic": "Continuity",
+      "subtopic": "Removable Discontinuity",
+      "question": {
+        "en": "What value must be assigned to f(9) to make f(x) = (x² − 81)/(x − 9) (x ≠ 9) continuous at x = 9 in an implicit differentiation task?",
+        "hi": "एक अस्पष्ट अवकलन कार्य में f(x) = (x² − 81)/(x − 9) (x ≠ 9) को x = 9 पर संतत बनाने के लिए f(9) का मान क्या होना चाहिए?"
+      },
+      "options": [
+        {
+          "en": "18",
+          "hi": "18"
+        },
+        {
+          "en": "9",
+          "hi": "9"
+        },
+        {
+          "en": "81",
+          "hi": "81"
+        },
+        {
+          "en": "20",
+          "hi": "20"
+        }
+      ]
+    },
+    {
+      "id": "maths-continuity-and-differentiability_Q189",
+      "difficulty": "Easy",
+      "topic": "Piecewise Continuity",
+      "subtopic": "Parameter Matching",
+      "question": {
+        "en": "Find the constant m that makes f(x) = 6x + 3 (for x ≤ 1) and f(x) = m x² + 3 (for x > 1) continuous at x = 1 for a composition-of-maps check.",
+        "hi": "एक फलन-संयोजन जाँच के लिए m का वह मान ज्ञात कीजिए जिसके लिए f(x) = 6x + 3 (x ≤ 1) तथा f(x) = m x² + 3 (x > 1), x = 1 पर संतत हो।"
+      },
+      "options": [
+        {
+          "en": "7",
+          "hi": "7"
+        },
+        {
+          "en": "8",
+          "hi": "8"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        }
+      ]
+    },
+    {
+      "id": "maths-continuity-and-differentiability_Q190",
+      "difficulty": "Easy",
+      "topic": "Chain Rule",
+      "subtopic": "Composite Power Derivative",
+      "question": {
+        "en": "Using the chain rule in a hyperbolic-asymptote check, compute f'(0) for f(x) = (6x + 1)^3.",
+        "hi": "एक अतिपरवलयिक अनंतस्पर्शी जाँच में श्रृंखला नियम का उपयोग करके f(x) = (6x + 1)^3 के लिए f'(0) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "18",
+          "hi": "18"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "24",
+          "hi": "24"
+        },
+        {
+          "en": "36",
+          "hi": "36"
+        }
+      ]
+    },
+    {
+      "id": "maths-continuity-and-differentiability_Q191",
+      "difficulty": "Medium",
+      "topic": "Mean Value Theorem",
+      "subtopic": "Quadratic LMVT",
+      "question": {
+        "en": "For f(x) = x² + 5x on [4, 14] during a differentiability corner test, find the value c ∈ (4, 14) guaranteed by Lagrange's Mean Value Theorem.",
+        "hi": "एक अवकलनीयता कोना परीक्षण के दौरान अंतराल [4, 14] पर f(x) = x² + 5x के लिए लाग्रांज माध्य मान प्रमेय द्वारा प्राप्त c ∈ (4, 14) का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "9",
+          "hi": "9"
+        },
+        {
+          "en": "14",
+          "hi": "14"
+        },
+        {
+          "en": "10",
+          "hi": "10"
+        }
+      ]
+    },
+    {
+      "id": "maths-continuity-and-differentiability_Q192",
+      "difficulty": "Easy",
+      "topic": "Higher-Order Derivatives",
+      "subtopic": "Second Derivative",
+      "question": {
+        "en": "If y = e^(6x) in a foot-of-perpendicular problem, find the value of d²y/dx² at x = 0.",
+        "hi": "एक लंब-पाद प्रश्न में यदि y = e^(6x) है, तो x = 0 पर d²y/dx² का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "42",
+          "hi": "42"
+        },
+        {
+          "en": "72",
+          "hi": "72"
+        },
+        {
+          "en": "36",
+          "hi": "36"
+        }
+      ]
+    },
+    {
+      "id": "maths-continuity-and-differentiability_Q193",
+      "difficulty": "Medium",
+      "topic": "Parametric Differentiation",
+      "subtopic": "Parabolic Parameter",
+      "question": {
+        "en": "For the parametric curve x = 2t², y = 4t for an ellipse-focus calculation, calculate dy/dx at t = 6.",
+        "hi": "एक दीर्घवृत्त-नाभि गणना के लिए प्राचलिक वक्र x = 2t², y = 4t के लिए t = 6 पर dy/dx ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "1/3",
+          "hi": "1/3"
+        },
+        {
+          "en": "1/6",
+          "hi": "1/6"
+        },
+        {
+          "en": "7/6",
+          "hi": "7/6"
+        }
+      ]
+    },
+    {
+      "id": "maths-continuity-and-differentiability_Q194",
+      "difficulty": "Hard",
+      "topic": "Differentiability",
+      "subtopic": "Modulus Corner Points",
+      "question": {
+        "en": "How many points on ℝ fail to be differentiable for f(x) = Σ_{k=1}^3 |x − k| in a mean-value-theorem check?",
+        "hi": "एक माध्य-मान प्रमेय जाँच में फलन f(x) = Σ_{k=1}^3 |x − k|, ℝ के कितने बिंदुओं पर अवकलनीय नहीं है?"
+      },
+      "options": [
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        }
+      ]
+    },
+    {
+      "id": "maths-continuity-and-differentiability_Q195",
+      "difficulty": "Hard",
+      "topic": "Implicit Differentiation",
+      "subtopic": "Quadratic Implicit Curve",
+      "question": {
+        "en": "For the implicit curve 4x² + 5y² = 9 during a domain-range evaluation, determine dy/dx at the point (1, 1).",
+        "hi": "एक प्रांत-परिसर मूल्यांकन के दौरान अस्पष्ट वक्र 4x² + 5y² = 9 के लिए बिंदु (1, 1) पर dy/dx ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "-4/5",
+          "hi": "-4/5"
+        },
+        {
+          "en": "4/5",
+          "hi": "4/5"
+        },
+        {
+          "en": "-5/4",
+          "hi": "-5/4"
+        },
+        {
+          "en": "-9/5",
+          "hi": "-9/5"
+        }
+      ]
+    },
+    {
+      "id": "maths-continuity-and-differentiability_Q196",
+      "difficulty": "Pro Max",
+      "topic": "Continuity",
+      "subtopic": "Removable Discontinuity",
+      "question": {
+        "en": "What value must be assigned to f(5) to make f(x) = (x² − 25)/(x − 5) (x ≠ 5) continuous at x = 5 in a normal-vector plane problem?",
+        "hi": "एक अभिलंब-सदिश समतल प्रश्न में f(x) = (x² − 25)/(x − 5) (x ≠ 5) को x = 5 पर संतत बनाने के लिए f(5) का मान क्या होना चाहिए?"
+      },
+      "options": [
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "10",
+          "hi": "10"
+        },
+        {
+          "en": "25",
+          "hi": "25"
+        },
+        {
+          "en": "12",
+          "hi": "12"
+        }
+      ]
+    },
+    {
+      "id": "maths-continuity-and-differentiability_Q197",
+      "difficulty": "Easy",
+      "topic": "Piecewise Continuity",
+      "subtopic": "Parameter Matching",
+      "question": {
+        "en": "Find the constant m that makes f(x) = 6x + 2 (for x ≤ 1) and f(x) = m x² + 2 (for x > 1) continuous at x = 1 for a trigonometric-limit problem.",
+        "hi": "एक त्रिकोणमितीय-सीमा प्रश्न के लिए m का वह मान ज्ञात कीजिए जिसके लिए f(x) = 6x + 2 (x ≤ 1) तथा f(x) = m x² + 2 (x > 1), x = 1 पर संतत हो।"
+      },
+      "options": [
+        {
+          "en": "7",
+          "hi": "7"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "8",
+          "hi": "8"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        }
+      ]
+    },
+    {
+      "id": "maths-continuity-and-differentiability_Q198",
+      "difficulty": "Easy",
+      "topic": "Chain Rule",
+      "subtopic": "Composite Power Derivative",
+      "question": {
+        "en": "Using the chain rule in a concavity inflection check, compute f'(0) for f(x) = (6x + 3)^5.",
+        "hi": "एक अवतलता नति-परिवर्तन जाँच में श्रृंखला नियम का उपयोग करके f(x) = (6x + 3)^5 के लिए f'(0) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "2430",
+          "hi": "2430"
+        },
+        {
+          "en": "405",
+          "hi": "405"
+        },
+        {
+          "en": "2436",
+          "hi": "2436"
+        },
+        {
+          "en": "4860",
+          "hi": "4860"
+        }
+      ]
+    },
+    {
+      "id": "maths-continuity-and-differentiability_Q199",
+      "difficulty": "Medium",
+      "topic": "Mean Value Theorem",
+      "subtopic": "Quadratic LMVT",
+      "question": {
+        "en": "For f(x) = x² + 5x on [2, 12] during a symmetric-relation audit, find the value c ∈ (2, 12) guaranteed by Lagrange's Mean Value Theorem.",
+        "hi": "एक सममित-संबंध परीक्षण के दौरान अंतराल [2, 12] पर f(x) = x² + 5x के लिए लाग्रांज माध्य मान प्रमेय द्वारा प्राप्त c ∈ (2, 12) का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "12",
+          "hi": "12"
+        },
+        {
+          "en": "8",
+          "hi": "8"
+        },
+        {
+          "en": "7",
+          "hi": "7"
+        }
+      ]
+    },
+    {
+      "id": "maths-continuity-and-differentiability_Q200",
+      "difficulty": "Easy",
+      "topic": "Higher-Order Derivatives",
+      "subtopic": "Second Derivative",
+      "question": {
+        "en": "If y = e^(6x) in a standard NCERT mathematics drill, find the value of d²y/dx² at x = 0.",
+        "hi": "एक मानक NCERT गणित अभ्यास में यदि y = e^(6x) है, तो x = 0 पर d²y/dx² का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "42",
+          "hi": "42"
+        },
+        {
+          "en": "36",
+          "hi": "36"
+        },
+        {
+          "en": "72",
+          "hi": "72"
+        }
+      ]
+    },
+    {
+      "id": "maths-continuity-and-differentiability_Q201",
+      "difficulty": "Medium",
+      "topic": "Parametric Differentiation",
+      "subtopic": "Parabolic Parameter",
+      "question": {
+        "en": "For the parametric curve x = 4t², y = 8t in a real-analysis problem, calculate dy/dx at t = 7.",
+        "hi": "एक वास्तविक विश्लेषण प्रश्न में प्राचलिक वक्र x = 4t², y = 8t के लिए t = 7 पर dy/dx ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "1/7",
+          "hi": "1/7"
+        },
+        {
+          "en": "7",
+          "hi": "7"
+        },
+        {
+          "en": "2/7",
+          "hi": "2/7"
+        },
+        {
+          "en": "4/7",
+          "hi": "4/7"
+        }
+      ]
+    },
+    {
+      "id": "maths-continuity-and-differentiability_Q202",
+      "difficulty": "Hard",
+      "topic": "Differentiability",
+      "subtopic": "Modulus Corner Points",
+      "question": {
+        "en": "How many points on ℝ fail to be differentiable for f(x) = Σ_{k=1}^6 |x − k| for a coordinate-plane locus?",
+        "hi": "एक निर्देशांक-तल बिंदुपथ के लिए फलन f(x) = Σ_{k=1}^6 |x − k|, ℝ के कितने बिंदुओं पर अवकलनीय नहीं है?"
+      },
+      "options": [
+        {
+          "en": "7",
+          "hi": "7"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "12",
+          "hi": "12"
+        }
+      ]
+    },
+    {
+      "id": "maths-continuity-and-differentiability_Q203",
+      "difficulty": "Hard",
+      "topic": "Implicit Differentiation",
+      "subtopic": "Quadratic Implicit Curve",
+      "question": {
+        "en": "For the implicit curve 6x² + 1y² = 7 in a calculus optimization drill, determine dy/dx at the point (1, 1).",
+        "hi": "एक कलन इष्टतमीकरण अभ्यास में अस्पष्ट वक्र 6x² + 1y² = 7 के लिए बिंदु (1, 1) पर dy/dx ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "-1/6",
+          "hi": "-1/6"
+        },
+        {
+          "en": "-6",
+          "hi": "-6"
+        },
+        {
+          "en": "-7",
+          "hi": "-7"
+        }
+      ]
+    },
+    {
+      "id": "maths-continuity-and-differentiability_Q204",
+      "difficulty": "Pro Max",
+      "topic": "Continuity",
+      "subtopic": "Removable Discontinuity",
+      "question": {
+        "en": "What value must be assigned to f(15) to make f(x) = (x² − 225)/(x − 15) (x ≠ 15) continuous at x = 15 within an algebraic mapping study?",
+        "hi": "एक बीजीय प्रतिचित्रण अध्ययन के भीतर f(x) = (x² − 225)/(x − 15) (x ≠ 15) को x = 15 पर संतत बनाने के लिए f(15) का मान क्या होना चाहिए?"
+      },
+      "options": [
+        {
+          "en": "15",
+          "hi": "15"
+        },
+        {
+          "en": "225",
+          "hi": "225"
+        },
+        {
+          "en": "30",
+          "hi": "30"
+        },
+        {
+          "en": "32",
+          "hi": "32"
+        }
+      ]
+    },
+    {
+      "id": "maths-continuity-and-differentiability_Q205",
+      "difficulty": "Easy",
+      "topic": "Piecewise Continuity",
+      "subtopic": "Parameter Matching",
+      "question": {
+        "en": "Find the constant m that makes f(x) = 2x + 6 (for x ≤ 1) and f(x) = m x² + 1 (for x > 1) continuous at x = 1 in a 3D spatial geometry model.",
+        "hi": "एक त्रिविम ज्यामिति मॉडल में m का वह मान ज्ञात कीजिए जिसके लिए f(x) = 2x + 6 (x ≤ 1) तथा f(x) = m x² + 1 (x > 1), x = 1 पर संतत हो।"
+      },
+      "options": [
+        {
+          "en": "7",
+          "hi": "7"
+        },
+        {
+          "en": "8",
+          "hi": "8"
+        },
+        {
+          "en": "9",
+          "hi": "9"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        }
+      ]
+    },
+    {
+      "id": "maths-continuity-and-differentiability_Q206",
+      "difficulty": "Easy",
+      "topic": "Chain Rule",
+      "subtopic": "Composite Power Derivative",
+      "question": {
+        "en": "Using the chain rule during a limit evaluation exercise, compute f'(0) for f(x) = (2x + 2)^4.",
+        "hi": "एक सीमा मूल्यांकन अभ्यास के दौरान श्रृंखला नियम का उपयोग करके f(x) = (2x + 2)^4 के लिए f'(0) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "64",
+          "hi": "64"
+        },
+        {
+          "en": "32",
+          "hi": "32"
+        },
+        {
+          "en": "66",
+          "hi": "66"
+        },
+        {
+          "en": "128",
+          "hi": "128"
+        }
+      ]
+    },
+    {
+      "id": "maths-continuity-and-differentiability_Q207",
+      "difficulty": "Medium",
+      "topic": "Mean Value Theorem",
+      "subtopic": "Quadratic LMVT",
+      "question": {
+        "en": "For f(x) = x² + 5x on [5, 7] for a JEE Main calculus set, find the value c ∈ (5, 7) guaranteed by Lagrange's Mean Value Theorem.",
+        "hi": "एक JEE Main कलन सेट के लिए अंतराल [5, 7] पर f(x) = x² + 5x के लिए लाग्रांज माध्य मान प्रमेय द्वारा प्राप्त c ∈ (5, 7) का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "7",
+          "hi": "7"
+        },
+        {
+          "en": "8",
+          "hi": "8"
+        }
+      ]
+    },
+    {
+      "id": "maths-continuity-and-differentiability_Q208",
+      "difficulty": "Easy",
+      "topic": "Higher-Order Derivatives",
+      "subtopic": "Second Derivative",
+      "question": {
+        "en": "If y = e^(7x) in a differential curve analysis, find the value of d²y/dx² at x = 0.",
+        "hi": "एक अवकल वक्र विश्लेषण में यदि y = e^(7x) है, तो x = 0 पर d²y/dx² का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "7",
+          "hi": "7"
+        },
+        {
+          "en": "49",
+          "hi": "49"
+        },
+        {
+          "en": "56",
+          "hi": "56"
+        },
+        {
+          "en": "98",
+          "hi": "98"
+        }
+      ]
+    },
+    {
+      "id": "maths-continuity-and-differentiability_Q209",
+      "difficulty": "Medium",
+      "topic": "Parametric Differentiation",
+      "subtopic": "Parabolic Parameter",
+      "question": {
+        "en": "For the parametric curve x = 6t², y = 12t across a restricted real domain, calculate dy/dx at t = 7.",
+        "hi": "एक प्रतिबंधित वास्तविक प्रांत पर प्राचलिक वक्र x = 6t², y = 12t के लिए t = 7 पर dy/dx ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "7",
+          "hi": "7"
+        },
+        {
+          "en": "1/7",
+          "hi": "1/7"
+        },
+        {
+          "en": "2/7",
+          "hi": "2/7"
+        },
+        {
+          "en": "6/7",
+          "hi": "6/7"
+        }
+      ]
+    },
+    {
+      "id": "maths-continuity-and-differentiability_Q210",
+      "difficulty": "Hard",
+      "topic": "Differentiability",
+      "subtopic": "Modulus Corner Points",
+      "question": {
+        "en": "How many points on ℝ fail to be differentiable for f(x) = Σ_{k=1}^4 |x − k| in a conic-section tangent check?",
+        "hi": "एक शांकव स्पर्शरेखा जाँच में फलन f(x) = Σ_{k=1}^4 |x − k|, ℝ के कितने बिंदुओं पर अवकलनीय नहीं है?"
+      },
+      "options": [
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "8",
+          "hi": "8"
+        }
+      ]
+    },
+    {
+      "id": "maths-continuity-and-differentiability_Q211",
+      "difficulty": "Hard",
+      "topic": "Implicit Differentiation",
+      "subtopic": "Quadratic Implicit Curve",
+      "question": {
+        "en": "For the implicit curve 2x² + 1y² = 3 for an Olympiad algebra question, determine dy/dx at the point (1, 1).",
+        "hi": "एक ओलंपियाड बीजगणित प्रश्न के लिए अस्पष्ट वक्र 2x² + 1y² = 3 के लिए बिंदु (1, 1) पर dy/dx ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "-2",
+          "hi": "-2"
+        },
+        {
+          "en": "-1/2",
+          "hi": "-1/2"
+        },
+        {
+          "en": "-3",
+          "hi": "-3"
+        }
+      ]
+    },
+    {
+      "id": "maths-continuity-and-differentiability_Q212",
+      "difficulty": "Pro Max",
+      "topic": "Continuity",
+      "subtopic": "Removable Discontinuity",
+      "question": {
+        "en": "What value must be assigned to f(11) to make f(x) = (x² − 121)/(x − 11) (x ≠ 11) continuous at x = 11 during a continuity boundary test?",
+        "hi": "एक सांतत्य सीमा परीक्षण के दौरान f(x) = (x² − 121)/(x − 11) (x ≠ 11) को x = 11 पर संतत बनाने के लिए f(11) का मान क्या होना चाहिए?"
+      },
+      "options": [
+        {
+          "en": "11",
+          "hi": "11"
+        },
+        {
+          "en": "121",
+          "hi": "121"
+        },
+        {
+          "en": "22",
+          "hi": "22"
+        },
+        {
+          "en": "24",
+          "hi": "24"
+        }
+      ]
+    },
+    {
+      "id": "maths-continuity-and-differentiability_Q213",
+      "difficulty": "Easy",
+      "topic": "Piecewise Continuity",
+      "subtopic": "Parameter Matching",
+      "question": {
+        "en": "Find the constant m that makes f(x) = 2x + 8 (for x ≤ 1) and f(x) = m x² + 3 (for x > 1) continuous at x = 1 in a vector-line intersection task.",
+        "hi": "एक सदिश-रेखा प्रतिच्छेदन कार्य में m का वह मान ज्ञात कीजिए जिसके लिए f(x) = 2x + 8 (x ≤ 1) तथा f(x) = m x² + 3 (x > 1), x = 1 पर संतत हो।"
+      },
+      "options": [
+        {
+          "en": "7",
+          "hi": "7"
+        },
+        {
+          "en": "8",
+          "hi": "8"
+        },
+        {
+          "en": "9",
+          "hi": "9"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        }
+      ]
+    },
+    {
+      "id": "maths-continuity-and-differentiability_Q214",
+      "difficulty": "Easy",
+      "topic": "Chain Rule",
+      "subtopic": "Composite Power Derivative",
+      "question": {
+        "en": "Using the chain rule with a smooth polynomial curve, compute f'(0) for f(x) = (2x + 1)^3.",
+        "hi": "एक चिकने बहुपद वक्र के साथ श्रृंखला नियम का उपयोग करके f(x) = (2x + 1)^3 के लिए f'(0) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "8",
+          "hi": "8"
+        },
+        {
+          "en": "12",
+          "hi": "12"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        }
+      ]
+    },
+    {
+      "id": "maths-continuity-and-differentiability_Q215",
+      "difficulty": "Medium",
+      "topic": "Mean Value Theorem",
+      "subtopic": "Quadratic LMVT",
+      "question": {
+        "en": "For f(x) = x² + 5x on [3, 5] for a monotonicity sign check, find the value c ∈ (3, 5) guaranteed by Lagrange's Mean Value Theorem.",
+        "hi": "एक एकदिष्टता चिह्न जाँच के लिए अंतराल [3, 5] पर f(x) = x² + 5x के लिए लाग्रांज माध्य मान प्रमेय द्वारा प्राप्त c ∈ (3, 5) का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        }
+      ]
+    },
+    {
+      "id": "maths-continuity-and-differentiability_Q216",
+      "difficulty": "Easy",
+      "topic": "Higher-Order Derivatives",
+      "subtopic": "Second Derivative",
+      "question": {
+        "en": "If y = e^(7x) in a discrete-set relation problem, find the value of d²y/dx² at x = 0.",
+        "hi": "एक विविक्त-समुच्चय संबंध प्रश्न में यदि y = e^(7x) है, तो x = 0 पर d²y/dx² का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "7",
+          "hi": "7"
+        },
+        {
+          "en": "49",
+          "hi": "49"
+        },
+        {
+          "en": "56",
+          "hi": "56"
+        },
+        {
+          "en": "98",
+          "hi": "98"
+        }
+      ]
+    },
+    {
+      "id": "maths-continuity-and-differentiability_Q217",
+      "difficulty": "Medium",
+      "topic": "Parametric Differentiation",
+      "subtopic": "Parabolic Parameter",
+      "question": {
+        "en": "For the parametric curve x = 2t², y = 4t during an eccentricity calculation, calculate dy/dx at t = 7.",
+        "hi": "एक उत्केंद्रता गणना के दौरान प्राचलिक वक्र x = 2t², y = 4t के लिए t = 7 पर dy/dx ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "7",
+          "hi": "7"
+        },
+        {
+          "en": "2/7",
+          "hi": "2/7"
+        },
+        {
+          "en": "1/7",
+          "hi": "1/7"
+        },
+        {
+          "en": "8/7",
+          "hi": "8/7"
+        }
+      ]
+    },
+    {
+      "id": "maths-continuity-and-differentiability_Q218",
+      "difficulty": "Hard",
+      "topic": "Differentiability",
+      "subtopic": "Modulus Corner Points",
+      "question": {
+        "en": "How many points on ℝ fail to be differentiable for f(x) = Σ_{k=1}^2 |x − k| in a normal-line geometry problem?",
+        "hi": "एक अभिलंब-रेखा ज्यामिति प्रश्न में फलन f(x) = Σ_{k=1}^2 |x − k|, ℝ के कितने बिंदुओं पर अवकलनीय नहीं है?"
+      },
+      "options": [
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        }
+      ]
+    },
+    {
+      "id": "maths-continuity-and-differentiability_Q219",
+      "difficulty": "Hard",
+      "topic": "Implicit Differentiation",
+      "subtopic": "Quadratic Implicit Curve",
+      "question": {
+        "en": "For the implicit curve 4x² + 1y² = 5 for a bijective function check, determine dy/dx at the point (1, 1).",
+        "hi": "एक एकैकी आच्छादक फलन जाँच के लिए अस्पष्ट वक्र 4x² + 1y² = 5 के लिए बिंदु (1, 1) पर dy/dx ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "-1/4",
+          "hi": "-1/4"
+        },
+        {
+          "en": "-5",
+          "hi": "-5"
+        },
+        {
+          "en": "-4",
+          "hi": "-4"
+        }
+      ]
+    },
+    {
+      "id": "maths-continuity-and-differentiability_Q220",
+      "difficulty": "Pro Max",
+      "topic": "Continuity",
+      "subtopic": "Removable Discontinuity",
+      "question": {
+        "en": "What value must be assigned to f(7) to make f(x) = (x² − 49)/(x − 7) (x ≠ 7) continuous at x = 7 in a rate-of-change application?",
+        "hi": "एक परिवर्तन-दर अनुप्रयोग में f(x) = (x² − 49)/(x − 7) (x ≠ 7) को x = 7 पर संतत बनाने के लिए f(7) का मान क्या होना चाहिए?"
+      },
+      "options": [
+        {
+          "en": "7",
+          "hi": "7"
+        },
+        {
+          "en": "49",
+          "hi": "49"
+        },
+        {
+          "en": "14",
+          "hi": "14"
+        },
+        {
+          "en": "16",
+          "hi": "16"
+        }
+      ]
+    },
+    {
+      "id": "maths-continuity-and-differentiability_Q221",
+      "difficulty": "Easy",
+      "topic": "Piecewise Continuity",
+      "subtopic": "Parameter Matching",
+      "question": {
+        "en": "Find the constant m that makes f(x) = 2x + 7 (for x ≤ 1) and f(x) = m x² + 2 (for x > 1) continuous at x = 1 within a standard Cartesian frame.",
+        "hi": "एक मानक कार्तीय निर्देशांक तंत्र के भीतर m का वह मान ज्ञात कीजिए जिसके लिए f(x) = 2x + 7 (x ≤ 1) तथा f(x) = m x² + 2 (x > 1), x = 1 पर संतत हो।"
+      },
+      "options": [
+        {
+          "en": "8",
+          "hi": "8"
+        },
+        {
+          "en": "9",
+          "hi": "9"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "7",
+          "hi": "7"
+        }
+      ]
+    },
+    {
+      "id": "maths-continuity-and-differentiability_Q222",
+      "difficulty": "Easy",
+      "topic": "Chain Rule",
+      "subtopic": "Composite Power Derivative",
+      "question": {
+        "en": "Using the chain rule during a second-derivative test, compute f'(0) for f(x) = (2x + 3)^5.",
+        "hi": "एक द्वितीय-अवकलज परीक्षण के दौरान श्रृंखला नियम का उपयोग करके f(x) = (2x + 3)^5 के लिए f'(0) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "405",
+          "hi": "405"
+        },
+        {
+          "en": "812",
+          "hi": "812"
+        },
+        {
+          "en": "810",
+          "hi": "810"
+        },
+        {
+          "en": "1620",
+          "hi": "1620"
+        }
+      ]
+    },
+    {
+      "id": "maths-continuity-and-differentiability_Q223",
+      "difficulty": "Medium",
+      "topic": "Mean Value Theorem",
+      "subtopic": "Quadratic LMVT",
+      "question": {
+        "en": "For f(x) = x² + 5x on [1, 3] in a parametric curve investigation, find the value c ∈ (1, 3) guaranteed by Lagrange's Mean Value Theorem.",
+        "hi": "एक प्राचलिक वक्र अन्वेषण में अंतराल [1, 3] पर f(x) = x² + 5x के लिए लाग्रांज माध्य मान प्रमेय द्वारा प्राप्त c ∈ (1, 3) का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "1",
+          "hi": "1"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        }
+      ]
+    },
+    {
+      "id": "maths-continuity-and-differentiability_Q224",
+      "difficulty": "Easy",
+      "topic": "Higher-Order Derivatives",
+      "subtopic": "Second Derivative",
+      "question": {
+        "en": "If y = e^(7x) for a plane-distance computation, find the value of d²y/dx² at x = 0.",
+        "hi": "एक समतल-दूरी गणना के लिए यदि y = e^(7x) है, तो x = 0 पर d²y/dx² का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "7",
+          "hi": "7"
+        },
+        {
+          "en": "56",
+          "hi": "56"
+        },
+        {
+          "en": "49",
+          "hi": "49"
+        },
+        {
+          "en": "98",
+          "hi": "98"
+        }
+      ]
+    },
+    {
+      "id": "maths-continuity-and-differentiability_Q225",
+      "difficulty": "Medium",
+      "topic": "Parametric Differentiation",
+      "subtopic": "Parabolic Parameter",
+      "question": {
+        "en": "For the parametric curve x = 4t², y = 8t in a Rolle's theorem verification, calculate dy/dx at t = 7.",
+        "hi": "एक रोले प्रमेय सत्यापन में प्राचलिक वक्र x = 4t², y = 8t के लिए t = 7 पर dy/dx ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "1/7",
+          "hi": "1/7"
+        },
+        {
+          "en": "7",
+          "hi": "7"
+        },
+        {
+          "en": "2/7",
+          "hi": "2/7"
+        },
+        {
+          "en": "4/7",
+          "hi": "4/7"
+        }
+      ]
+    },
+    {
+      "id": "maths-continuity-and-differentiability_Q226",
+      "difficulty": "Extreme",
+      "question": {
+        "en": "Olympiad-level (Real Analysis): Consider f: ℝ → ℝ defined by f(x) = x² if x ∈ ℚ and f(x) = 0 if x ∉ ℚ. At which points is f differentiable?",
+        "hi": "ओलंपियाड स्तर (वास्तविक विश्लेषण): यदि x ∈ ℚ के लिए f(x) = x² और x ∉ ℚ के लिए f(x) = 0 है, तो f किन बिंदुओं पर अवकलनीय है?"
+      },
+      "options": [
+        {
+          "en": "Nowhere differentiable",
+          "hi": "कहीं भी अवकलनीय नहीं"
+        },
+        {
+          "en": "Continuous at x = 0, but nowhere differentiable",
+          "hi": "x = 0 पर संतत, परंतु कहीं भी अवकलनीय नहीं"
+        },
+        {
+          "en": "Only at x = 0",
+          "hi": "केवल x = 0 पर"
+        },
+        {
+          "en": "Differentiable at all rational points",
+          "hi": "सभी परिमेय बिंदुओं पर अवकलनीय"
+        }
+      ]
+    },
+    {
+      "id": "maths-continuity-and-differentiability_Q227",
+      "difficulty": "Extreme",
+      "question": {
+        "en": "Olympiad-level (Leibniz Theorem): Find the 4th derivative of f(x) = (x² − 1)^4 evaluated at x = 1.",
+        "hi": "ओलंपियाड स्तर (लाइबनिट्ज़ प्रमेय): x = 1 पर f(x) = (x² − 1)^4 का 4वाँ अवकलज ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "192",
+          "hi": "192"
+        },
+        {
+          "en": "384",
+          "hi": "384"
+        },
+        {
+          "en": "24",
+          "hi": "24"
+        },
+        {
+          "en": "40320",
+          "hi": "40320"
+        }
+      ]
+    },
+    {
+      "id": "maths-continuity-and-differentiability_Q228",
+      "difficulty": "Hard",
+      "topic": "Differentiability",
+      "subtopic": "Modulus Corner Points",
+      "question": {
+        "en": "How many points on ℝ fail to be differentiable for f(x) = Σ_{k=1}^5 |x − k| during a focal-chord analysis?",
+        "hi": "एक नाभीय-जीवा विश्लेषण के दौरान फलन f(x) = Σ_{k=1}^5 |x − k|, ℝ के कितने बिंदुओं पर अवकलनीय नहीं है?"
+      },
+      "options": [
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "10",
+          "hi": "10"
+        }
+      ]
+    },
+    {
+      "id": "maths-continuity-and-differentiability_Q229",
+      "difficulty": "Hard",
+      "topic": "Implicit Differentiation",
+      "subtopic": "Quadratic Implicit Curve",
+      "question": {
+        "en": "For the implicit curve 6x² + 1y² = 7 in an inverse-mapping exercise, determine dy/dx at the point (1, 1).",
+        "hi": "एक प्रतिलोम प्रतिचित्रण अभ्यास में अस्पष्ट वक्र 6x² + 1y² = 7 के लिए बिंदु (1, 1) पर dy/dx ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "-6",
+          "hi": "-6"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "-1/6",
+          "hi": "-1/6"
+        },
+        {
+          "en": "-7",
+          "hi": "-7"
+        }
+      ]
+    },
+    {
+      "id": "maths-continuity-and-differentiability_Q230",
+      "difficulty": "Pro Max",
+      "topic": "Continuity",
+      "subtopic": "Removable Discontinuity",
+      "question": {
+        "en": "What value must be assigned to f(15) to make f(x) = (x² − 225)/(x − 15) (x ≠ 15) continuous at x = 15 for a skew-line geometry check?",
+        "hi": "एक विषमतलीय-रेखा ज्यामिति जाँच के लिए f(x) = (x² − 225)/(x − 15) (x ≠ 15) को x = 15 पर संतत बनाने के लिए f(15) का मान क्या होना चाहिए?"
+      },
+      "options": [
+        {
+          "en": "15",
+          "hi": "15"
+        },
+        {
+          "en": "225",
+          "hi": "225"
+        },
+        {
+          "en": "30",
+          "hi": "30"
+        },
+        {
+          "en": "32",
+          "hi": "32"
+        }
+      ]
+    },
+    {
+      "id": "maths-continuity-and-differentiability_Q231",
+      "difficulty": "Easy",
+      "topic": "Piecewise Continuity",
+      "subtopic": "Parameter Matching",
+      "question": {
+        "en": "Find the constant m that makes f(x) = 2x + 6 (for x ≤ 1) and f(x) = m x² + 1 (for x > 1) continuous at x = 1 in a tangent-slope computation.",
+        "hi": "एक स्पर्शरेखा-ढाल गणना में m का वह मान ज्ञात कीजिए जिसके लिए f(x) = 2x + 6 (x ≤ 1) तथा f(x) = m x² + 1 (x > 1), x = 1 पर संतत हो।"
+      },
+      "options": [
+        {
+          "en": "8",
+          "hi": "8"
+        },
+        {
+          "en": "9",
+          "hi": "9"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "7",
+          "hi": "7"
+        }
+      ]
+    },
+    {
+      "id": "maths-continuity-and-differentiability_Q232",
+      "difficulty": "Easy",
+      "topic": "Chain Rule",
+      "subtopic": "Composite Power Derivative",
+      "question": {
+        "en": "Using the chain rule during an equivalence-class count, compute f'(0) for f(x) = (2x + 2)^4.",
+        "hi": "एक तुल्यता-वर्ग गणना के दौरान श्रृंखला नियम का उपयोग करके f(x) = (2x + 2)^4 के लिए f'(0) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "32",
+          "hi": "32"
+        },
+        {
+          "en": "64",
+          "hi": "64"
+        },
+        {
+          "en": "66",
+          "hi": "66"
+        },
+        {
+          "en": "128",
+          "hi": "128"
+        }
+      ]
+    },
+    {
+      "id": "maths-continuity-and-differentiability_Q233",
+      "difficulty": "Medium",
+      "topic": "Mean Value Theorem",
+      "subtopic": "Quadratic LMVT",
+      "question": {
+        "en": "For f(x) = x² + 5x on [4, 6] in a L'Hopital indeterminacy check, find the value c ∈ (4, 6) guaranteed by Lagrange's Mean Value Theorem.",
+        "hi": "एक एल-हॉस्पिटल अनिर्धार्य जाँच में अंतराल [4, 6] पर f(x) = x² + 5x के लिए लाग्रांज माध्य मान प्रमेय द्वारा प्राप्त c ∈ (4, 6) का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "7",
+          "hi": "7"
+        }
+      ]
+    },
+    {
+      "id": "maths-continuity-and-differentiability_Q234",
+      "difficulty": "Easy",
+      "topic": "Higher-Order Derivatives",
+      "subtopic": "Second Derivative",
+      "question": {
+        "en": "If y = e^(7x) for a direction-cosine identity, find the value of d²y/dx² at x = 0.",
+        "hi": "एक दिक्-कोज्या सर्वसमिका के लिए यदि y = e^(7x) है, तो x = 0 पर d²y/dx² का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "7",
+          "hi": "7"
+        },
+        {
+          "en": "49",
+          "hi": "49"
+        },
+        {
+          "en": "56",
+          "hi": "56"
+        },
+        {
+          "en": "98",
+          "hi": "98"
+        }
+      ]
+    },
+    {
+      "id": "maths-continuity-and-differentiability_Q235",
+      "difficulty": "Medium",
+      "topic": "Parametric Differentiation",
+      "subtopic": "Parabolic Parameter",
+      "question": {
+        "en": "For the parametric curve x = 6t², y = 12t in a local-extremum problem, calculate dy/dx at t = 7.",
+        "hi": "एक स्थानीय चरम-मान प्रश्न में प्राचलिक वक्र x = 6t², y = 12t के लिए t = 7 पर dy/dx ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "7",
+          "hi": "7"
+        },
+        {
+          "en": "2/7",
+          "hi": "2/7"
+        },
+        {
+          "en": "1/7",
+          "hi": "1/7"
+        },
+        {
+          "en": "6/7",
+          "hi": "6/7"
+        }
+      ]
+    },
+    {
+      "id": "maths-continuity-and-differentiability_Q236",
+      "difficulty": "Hard",
+      "topic": "Differentiability",
+      "subtopic": "Modulus Corner Points",
+      "question": {
+        "en": "How many points on ℝ fail to be differentiable for f(x) = Σ_{k=1}^3 |x − k| during a parabolic-vertex study?",
+        "hi": "एक परवलयिक-शीर्ष अध्ययन के दौरान फलन f(x) = Σ_{k=1}^3 |x − k|, ℝ के कितने बिंदुओं पर अवकलनीय नहीं है?"
+      },
+      "options": [
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        }
+      ]
+    },
+    {
+      "id": "maths-continuity-and-differentiability_Q237",
+      "difficulty": "Hard",
+      "topic": "Implicit Differentiation",
+      "subtopic": "Quadratic Implicit Curve",
+      "question": {
+        "en": "For the implicit curve 2x² + 1y² = 3 in an implicit differentiation task, determine dy/dx at the point (1, 1).",
+        "hi": "एक अस्पष्ट अवकलन कार्य में अस्पष्ट वक्र 2x² + 1y² = 3 के लिए बिंदु (1, 1) पर dy/dx ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "-2",
+          "hi": "-2"
+        },
+        {
+          "en": "-1/2",
+          "hi": "-1/2"
+        },
+        {
+          "en": "-3",
+          "hi": "-3"
+        }
+      ]
+    },
+    {
+      "id": "maths-continuity-and-differentiability_Q238",
+      "difficulty": "Pro Max",
+      "topic": "Continuity",
+      "subtopic": "Removable Discontinuity",
+      "question": {
+        "en": "What value must be assigned to f(11) to make f(x) = (x² − 121)/(x − 11) (x ≠ 11) continuous at x = 11 for a composition-of-maps check?",
+        "hi": "एक फलन-संयोजन जाँच के लिए f(x) = (x² − 121)/(x − 11) (x ≠ 11) को x = 11 पर संतत बनाने के लिए f(11) का मान क्या होना चाहिए?"
+      },
+      "options": [
+        {
+          "en": "11",
+          "hi": "11"
+        },
+        {
+          "en": "22",
+          "hi": "22"
+        },
+        {
+          "en": "121",
+          "hi": "121"
+        },
+        {
+          "en": "24",
+          "hi": "24"
+        }
+      ]
+    },
+    {
+      "id": "maths-continuity-and-differentiability_Q239",
+      "difficulty": "Easy",
+      "topic": "Piecewise Continuity",
+      "subtopic": "Parameter Matching",
+      "question": {
+        "en": "Find the constant m that makes f(x) = 2x + 8 (for x ≤ 1) and f(x) = m x² + 3 (for x > 1) continuous at x = 1 in a hyperbolic-asymptote check.",
+        "hi": "एक अतिपरवलयिक अनंतस्पर्शी जाँच में m का वह मान ज्ञात कीजिए जिसके लिए f(x) = 2x + 8 (x ≤ 1) तथा f(x) = m x² + 3 (x > 1), x = 1 पर संतत हो।"
+      },
+      "options": [
+        {
+          "en": "8",
+          "hi": "8"
+        },
+        {
+          "en": "7",
+          "hi": "7"
+        },
+        {
+          "en": "9",
+          "hi": "9"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        }
+      ]
+    },
+    {
+      "id": "maths-continuity-and-differentiability_Q240",
+      "difficulty": "Easy",
+      "topic": "Chain Rule",
+      "subtopic": "Composite Power Derivative",
+      "question": {
+        "en": "Using the chain rule during a differentiability corner test, compute f'(0) for f(x) = (2x + 1)^3.",
+        "hi": "एक अवकलनीयता कोना परीक्षण के दौरान श्रृंखला नियम का उपयोग करके f(x) = (2x + 1)^3 के लिए f'(0) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "8",
+          "hi": "8"
+        },
+        {
+          "en": "12",
+          "hi": "12"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        }
+      ]
+    },
+    {
+      "id": "maths-continuity-and-differentiability_Q241",
+      "difficulty": "Medium",
+      "topic": "Mean Value Theorem",
+      "subtopic": "Quadratic LMVT",
+      "question": {
+        "en": "For f(x) = x² + 5x on [2, 4] in a foot-of-perpendicular problem, find the value c ∈ (2, 4) guaranteed by Lagrange's Mean Value Theorem.",
+        "hi": "एक लंब-पाद प्रश्न में अंतराल [2, 4] पर f(x) = x² + 5x के लिए लाग्रांज माध्य मान प्रमेय द्वारा प्राप्त c ∈ (2, 4) का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        }
+      ]
+    },
+    {
+      "id": "maths-continuity-and-differentiability_Q242",
+      "difficulty": "Easy",
+      "topic": "Higher-Order Derivatives",
+      "subtopic": "Second Derivative",
+      "question": {
+        "en": "If y = e^(7x) for an ellipse-focus calculation, find the value of d²y/dx² at x = 0.",
+        "hi": "एक दीर्घवृत्त-नाभि गणना के लिए यदि y = e^(7x) है, तो x = 0 पर d²y/dx² का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "7",
+          "hi": "7"
+        },
+        {
+          "en": "49",
+          "hi": "49"
+        },
+        {
+          "en": "56",
+          "hi": "56"
+        },
+        {
+          "en": "98",
+          "hi": "98"
+        }
+      ]
+    },
+    {
+      "id": "maths-continuity-and-differentiability_Q243",
+      "difficulty": "Medium",
+      "topic": "Parametric Differentiation",
+      "subtopic": "Parabolic Parameter",
+      "question": {
+        "en": "For the parametric curve x = 2t², y = 4t in a mean-value-theorem check, calculate dy/dx at t = 7.",
+        "hi": "एक माध्य-मान प्रमेय जाँच में प्राचलिक वक्र x = 2t², y = 4t के लिए t = 7 पर dy/dx ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "1/7",
+          "hi": "1/7"
+        },
+        {
+          "en": "7",
+          "hi": "7"
+        },
+        {
+          "en": "2/7",
+          "hi": "2/7"
+        },
+        {
+          "en": "8/7",
+          "hi": "8/7"
+        }
+      ]
+    },
+    {
+      "id": "maths-continuity-and-differentiability_Q244",
+      "difficulty": "Hard",
+      "topic": "Differentiability",
+      "subtopic": "Modulus Corner Points",
+      "question": {
+        "en": "How many points on ℝ fail to be differentiable for f(x) = Σ_{k=1}^6 |x − k| during a domain-range evaluation?",
+        "hi": "एक प्रांत-परिसर मूल्यांकन के दौरान फलन f(x) = Σ_{k=1}^6 |x − k|, ℝ के कितने बिंदुओं पर अवकलनीय नहीं है?"
+      },
+      "options": [
+        {
+          "en": "7",
+          "hi": "7"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "12",
+          "hi": "12"
+        }
+      ]
+    },
+    {
+      "id": "maths-continuity-and-differentiability_Q245",
+      "difficulty": "Hard",
+      "topic": "Implicit Differentiation",
+      "subtopic": "Quadratic Implicit Curve",
+      "question": {
+        "en": "For the implicit curve 4x² + 1y² = 5 in a normal-vector plane problem, determine dy/dx at the point (1, 1).",
+        "hi": "एक अभिलंब-सदिश समतल प्रश्न में अस्पष्ट वक्र 4x² + 1y² = 5 के लिए बिंदु (1, 1) पर dy/dx ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "-1/4",
+          "hi": "-1/4"
+        },
+        {
+          "en": "-4",
+          "hi": "-4"
+        },
+        {
+          "en": "-5",
+          "hi": "-5"
+        }
+      ]
+    },
+    {
+      "id": "maths-continuity-and-differentiability_Q246",
+      "difficulty": "Pro Max",
+      "topic": "Continuity",
+      "subtopic": "Removable Discontinuity",
+      "question": {
+        "en": "What value must be assigned to f(7) to make f(x) = (x² − 49)/(x − 7) (x ≠ 7) continuous at x = 7 for a trigonometric-limit problem?",
+        "hi": "एक त्रिकोणमितीय-सीमा प्रश्न के लिए f(x) = (x² − 49)/(x − 7) (x ≠ 7) को x = 7 पर संतत बनाने के लिए f(7) का मान क्या होना चाहिए?"
+      },
+      "options": [
+        {
+          "en": "14",
+          "hi": "14"
+        },
+        {
+          "en": "7",
+          "hi": "7"
+        },
+        {
+          "en": "49",
+          "hi": "49"
+        },
+        {
+          "en": "16",
+          "hi": "16"
+        }
+      ]
+    },
+    {
+      "id": "maths-continuity-and-differentiability_Q247",
+      "difficulty": "Easy",
+      "topic": "Piecewise Continuity",
+      "subtopic": "Parameter Matching",
+      "question": {
+        "en": "Find the constant m that makes f(x) = 2x + 7 (for x ≤ 1) and f(x) = m x² + 2 (for x > 1) continuous at x = 1 in a concavity inflection check.",
+        "hi": "एक अवतलता नति-परिवर्तन जाँच में m का वह मान ज्ञात कीजिए जिसके लिए f(x) = 2x + 7 (x ≤ 1) तथा f(x) = m x² + 2 (x > 1), x = 1 पर संतत हो।"
+      },
+      "options": [
+        {
+          "en": "8",
+          "hi": "8"
+        },
+        {
+          "en": "7",
+          "hi": "7"
+        },
+        {
+          "en": "9",
+          "hi": "9"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        }
+      ]
+    },
+    {
+      "id": "maths-continuity-and-differentiability_Q248",
+      "difficulty": "Easy",
+      "topic": "Chain Rule",
+      "subtopic": "Composite Power Derivative",
+      "question": {
+        "en": "Using the chain rule during a symmetric-relation audit, compute f'(0) for f(x) = (2x + 3)^5.",
+        "hi": "एक सममित-संबंध परीक्षण के दौरान श्रृंखला नियम का उपयोग करके f(x) = (2x + 3)^5 के लिए f'(0) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "810",
+          "hi": "810"
+        },
+        {
+          "en": "405",
+          "hi": "405"
+        },
+        {
+          "en": "812",
+          "hi": "812"
+        },
+        {
+          "en": "1620",
+          "hi": "1620"
+        }
+      ]
+    },
+    {
+      "id": "maths-continuity-and-differentiability_Q249",
+      "difficulty": "Medium",
+      "topic": "Mean Value Theorem",
+      "subtopic": "Quadratic LMVT",
+      "question": {
+        "en": "For f(x) = x² + 5x on [5, 7] in a standard NCERT mathematics drill, find the value c ∈ (5, 7) guaranteed by Lagrange's Mean Value Theorem.",
+        "hi": "एक मानक NCERT गणित अभ्यास में अंतराल [5, 7] पर f(x) = x² + 5x के लिए लाग्रांज माध्य मान प्रमेय द्वारा प्राप्त c ∈ (5, 7) का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "7",
+          "hi": "7"
+        },
+        {
+          "en": "8",
+          "hi": "8"
+        }
+      ]
+    },
+    {
+      "id": "maths-continuity-and-differentiability_Q250",
+      "difficulty": "Easy",
+      "topic": "Higher-Order Derivatives",
+      "subtopic": "Second Derivative",
+      "question": {
+        "en": "If y = e^(5x) in a real-analysis problem, find the value of d²y/dx² at x = 0.",
+        "hi": "एक वास्तविक विश्लेषण प्रश्न में यदि y = e^(5x) है, तो x = 0 पर d²y/dx² का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "30",
+          "hi": "30"
+        },
+        {
+          "en": "50",
+          "hi": "50"
+        },
+        {
+          "en": "25",
+          "hi": "25"
+        }
+      ]
+    },
+    {
+      "id": "maths-continuity-and-differentiability_Q251",
+      "difficulty": "Medium",
+      "topic": "Parametric Differentiation",
+      "subtopic": "Parabolic Parameter",
+      "question": {
+        "en": "For the parametric curve x = 4t², y = 8t for a coordinate-plane locus, calculate dy/dx at t = 8.",
+        "hi": "एक निर्देशांक-तल बिंदुपथ के लिए प्राचलिक वक्र x = 4t², y = 8t के लिए t = 8 पर dy/dx ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "8",
+          "hi": "8"
+        },
+        {
+          "en": "1/4",
+          "hi": "1/4"
+        },
+        {
+          "en": "1/8",
+          "hi": "1/8"
+        },
+        {
+          "en": "1/2",
+          "hi": "1/2"
+        }
+      ]
+    },
+    {
+      "id": "maths-continuity-and-differentiability_Q252",
+      "difficulty": "Hard",
+      "topic": "Differentiability",
+      "subtopic": "Modulus Corner Points",
+      "question": {
+        "en": "How many points on ℝ fail to be differentiable for f(x) = Σ_{k=1}^4 |x − k| in a calculus optimization drill?",
+        "hi": "एक कलन इष्टतमीकरण अभ्यास में फलन f(x) = Σ_{k=1}^4 |x − k|, ℝ के कितने बिंदुओं पर अवकलनीय नहीं है?"
+      },
+      "options": [
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "8",
+          "hi": "8"
+        }
+      ]
+    },
+    {
+      "id": "maths-continuity-and-differentiability_Q253",
+      "difficulty": "Hard",
+      "topic": "Implicit Differentiation",
+      "subtopic": "Quadratic Implicit Curve",
+      "question": {
+        "en": "For the implicit curve 6x² + 2y² = 8 within an algebraic mapping study, determine dy/dx at the point (1, 1).",
+        "hi": "एक बीजीय प्रतिचित्रण अध्ययन के भीतर अस्पष्ट वक्र 6x² + 2y² = 8 के लिए बिंदु (1, 1) पर dy/dx ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "-1/3",
+          "hi": "-1/3"
+        },
+        {
+          "en": "-3",
+          "hi": "-3"
+        },
+        {
+          "en": "-4",
+          "hi": "-4"
+        }
+      ]
+    },
+    {
+      "id": "maths-continuity-and-differentiability_Q254",
+      "difficulty": "Pro Max",
+      "topic": "Continuity",
+      "subtopic": "Removable Discontinuity",
+      "question": {
+        "en": "What value must be assigned to f(17) to make f(x) = (x² − 289)/(x − 17) (x ≠ 17) continuous at x = 17 in a 3D spatial geometry model?",
+        "hi": "एक त्रिविम ज्यामिति मॉडल में f(x) = (x² − 289)/(x − 17) (x ≠ 17) को x = 17 पर संतत बनाने के लिए f(17) का मान क्या होना चाहिए?"
+      },
+      "options": [
+        {
+          "en": "17",
+          "hi": "17"
+        },
+        {
+          "en": "289",
+          "hi": "289"
+        },
+        {
+          "en": "36",
+          "hi": "36"
+        },
+        {
+          "en": "34",
+          "hi": "34"
+        }
+      ]
+    },
+    {
+      "id": "maths-continuity-and-differentiability_Q255",
+      "difficulty": "Easy",
+      "topic": "Piecewise Continuity",
+      "subtopic": "Parameter Matching",
+      "question": {
+        "en": "Find the constant m that makes f(x) = 3x + 0 (for x ≤ 1) and f(x) = m x² + 1 (for x > 1) continuous at x = 1 during a limit evaluation exercise.",
+        "hi": "एक सीमा मूल्यांकन अभ्यास के दौरान m का वह मान ज्ञात कीजिए जिसके लिए f(x) = 3x + 0 (x ≤ 1) तथा f(x) = m x² + 1 (x > 1), x = 1 पर संतत हो।"
+      },
+      "options": [
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        }
+      ]
+    },
+    {
+      "id": "maths-continuity-and-differentiability_Q256",
+      "difficulty": "Easy",
+      "topic": "Chain Rule",
+      "subtopic": "Composite Power Derivative",
+      "question": {
+        "en": "Using the chain rule for a JEE Main calculus set, compute f'(0) for f(x) = (3x + 2)^4.",
+        "hi": "एक JEE Main कलन सेट के लिए श्रृंखला नियम का उपयोग करके f(x) = (3x + 2)^4 के लिए f'(0) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "32",
+          "hi": "32"
+        },
+        {
+          "en": "99",
+          "hi": "99"
+        },
+        {
+          "en": "96",
+          "hi": "96"
+        },
+        {
+          "en": "192",
+          "hi": "192"
+        }
+      ]
+    },
+    {
+      "id": "maths-continuity-and-differentiability_Q257",
+      "difficulty": "Medium",
+      "topic": "Mean Value Theorem",
+      "subtopic": "Quadratic LMVT",
+      "question": {
+        "en": "For f(x) = x² + 5x on [3, 7] in a differential curve analysis, find the value c ∈ (3, 7) guaranteed by Lagrange's Mean Value Theorem.",
+        "hi": "एक अवकल वक्र विश्लेषण में अंतराल [3, 7] पर f(x) = x² + 5x के लिए लाग्रांज माध्य मान प्रमेय द्वारा प्राप्त c ∈ (3, 7) का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "7",
+          "hi": "7"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        }
+      ]
+    },
+    {
+      "id": "maths-continuity-and-differentiability_Q258",
+      "difficulty": "Easy",
+      "topic": "Higher-Order Derivatives",
+      "subtopic": "Second Derivative",
+      "question": {
+        "en": "If y = e^(5x) across a restricted real domain, find the value of d²y/dx² at x = 0.",
+        "hi": "एक प्रतिबंधित वास्तविक प्रांत पर यदि y = e^(5x) है, तो x = 0 पर d²y/dx² का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "30",
+          "hi": "30"
+        },
+        {
+          "en": "50",
+          "hi": "50"
+        },
+        {
+          "en": "25",
+          "hi": "25"
+        }
+      ]
+    },
+    {
+      "id": "maths-continuity-and-differentiability_Q259",
+      "difficulty": "Medium",
+      "topic": "Parametric Differentiation",
+      "subtopic": "Parabolic Parameter",
+      "question": {
+        "en": "For the parametric curve x = 6t², y = 12t in a conic-section tangent check, calculate dy/dx at t = 8.",
+        "hi": "एक शांकव स्पर्शरेखा जाँच में प्राचलिक वक्र x = 6t², y = 12t के लिए t = 8 पर dy/dx ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "1/8",
+          "hi": "1/8"
+        },
+        {
+          "en": "8",
+          "hi": "8"
+        },
+        {
+          "en": "1/4",
+          "hi": "1/4"
+        },
+        {
+          "en": "3/4",
+          "hi": "3/4"
+        }
+      ]
+    },
+    {
+      "id": "maths-continuity-and-differentiability_Q260",
+      "difficulty": "Hard",
+      "topic": "Differentiability",
+      "subtopic": "Modulus Corner Points",
+      "question": {
+        "en": "How many points on ℝ fail to be differentiable for f(x) = Σ_{k=1}^2 |x − k| for an Olympiad algebra question?",
+        "hi": "एक ओलंपियाड बीजगणित प्रश्न के लिए फलन f(x) = Σ_{k=1}^2 |x − k|, ℝ के कितने बिंदुओं पर अवकलनीय नहीं है?"
+      },
+      "options": [
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        }
+      ]
+    },
+    {
+      "id": "maths-continuity-and-differentiability_Q261",
+      "difficulty": "Hard",
+      "topic": "Implicit Differentiation",
+      "subtopic": "Quadratic Implicit Curve",
+      "question": {
+        "en": "For the implicit curve 2x² + 2y² = 4 during a continuity boundary test, determine dy/dx at the point (1, 1).",
+        "hi": "एक सांतत्य सीमा परीक्षण के दौरान अस्पष्ट वक्र 2x² + 2y² = 4 के लिए बिंदु (1, 1) पर dy/dx ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "1",
+          "hi": "1"
+        },
+        {
+          "en": "-2",
+          "hi": "-2"
+        },
+        {
+          "en": "-1",
+          "hi": "-1"
+        },
+        {
+          "en": "-4",
+          "hi": "-4"
+        }
+      ]
+    },
+    {
+      "id": "maths-continuity-and-differentiability_Q262",
+      "difficulty": "Pro Max",
+      "topic": "Continuity",
+      "subtopic": "Removable Discontinuity",
+      "question": {
+        "en": "What value must be assigned to f(13) to make f(x) = (x² − 169)/(x − 13) (x ≠ 13) continuous at x = 13 in a vector-line intersection task?",
+        "hi": "एक सदिश-रेखा प्रतिच्छेदन कार्य में f(x) = (x² − 169)/(x − 13) (x ≠ 13) को x = 13 पर संतत बनाने के लिए f(13) का मान क्या होना चाहिए?"
+      },
+      "options": [
+        {
+          "en": "13",
+          "hi": "13"
+        },
+        {
+          "en": "26",
+          "hi": "26"
+        },
+        {
+          "en": "169",
+          "hi": "169"
+        },
+        {
+          "en": "28",
+          "hi": "28"
+        }
+      ]
+    },
+    {
+      "id": "maths-continuity-and-differentiability_Q263",
+      "difficulty": "Easy",
+      "topic": "Piecewise Continuity",
+      "subtopic": "Parameter Matching",
+      "question": {
+        "en": "Find the constant m that makes f(x) = 3x + 2 (for x ≤ 1) and f(x) = m x² + 3 (for x > 1) continuous at x = 1 with a smooth polynomial curve.",
+        "hi": "एक चिकने बहुपद वक्र के साथ m का वह मान ज्ञात कीजिए जिसके लिए f(x) = 3x + 2 (x ≤ 1) तथा f(x) = m x² + 3 (x > 1), x = 1 पर संतत हो।"
+      },
+      "options": [
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        }
+      ]
+    },
+    {
+      "id": "maths-continuity-and-differentiability_Q264",
+      "difficulty": "Easy",
+      "topic": "Chain Rule",
+      "subtopic": "Composite Power Derivative",
+      "question": {
+        "en": "Using the chain rule for a monotonicity sign check, compute f'(0) for f(x) = (3x + 1)^3.",
+        "hi": "एक एकदिष्टता चिह्न जाँच के लिए श्रृंखला नियम का उपयोग करके f(x) = (3x + 1)^3 के लिए f'(0) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "12",
+          "hi": "12"
+        },
+        {
+          "en": "18",
+          "hi": "18"
+        },
+        {
+          "en": "9",
+          "hi": "9"
+        }
+      ]
+    },
+    {
+      "id": "maths-continuity-and-differentiability_Q265",
+      "difficulty": "Medium",
+      "topic": "Mean Value Theorem",
+      "subtopic": "Quadratic LMVT",
+      "question": {
+        "en": "For f(x) = x² + 5x on [1, 5] in a discrete-set relation problem, find the value c ∈ (1, 5) guaranteed by Lagrange's Mean Value Theorem.",
+        "hi": "एक विविक्त-समुच्चय संबंध प्रश्न में अंतराल [1, 5] पर f(x) = x² + 5x के लिए लाग्रांज माध्य मान प्रमेय द्वारा प्राप्त c ∈ (1, 5) का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "1",
+          "hi": "1"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        }
+      ]
+    },
+    {
+      "id": "maths-continuity-and-differentiability_Q266",
+      "difficulty": "Easy",
+      "topic": "Higher-Order Derivatives",
+      "subtopic": "Second Derivative",
+      "question": {
+        "en": "If y = e^(5x) during an eccentricity calculation, find the value of d²y/dx² at x = 0.",
+        "hi": "एक उत्केंद्रता गणना के दौरान यदि y = e^(5x) है, तो x = 0 पर d²y/dx² का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "25",
+          "hi": "25"
+        },
+        {
+          "en": "30",
+          "hi": "30"
+        },
+        {
+          "en": "50",
+          "hi": "50"
+        }
+      ]
+    },
+    {
+      "id": "maths-continuity-and-differentiability_Q267",
+      "difficulty": "Medium",
+      "topic": "Parametric Differentiation",
+      "subtopic": "Parabolic Parameter",
+      "question": {
+        "en": "For the parametric curve x = 2t², y = 4t in a normal-line geometry problem, calculate dy/dx at t = 8.",
+        "hi": "एक अभिलंब-रेखा ज्यामिति प्रश्न में प्राचलिक वक्र x = 2t², y = 4t के लिए t = 8 पर dy/dx ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "8",
+          "hi": "8"
+        },
+        {
+          "en": "1/4",
+          "hi": "1/4"
+        },
+        {
+          "en": "1/8",
+          "hi": "1/8"
+        },
+        {
+          "en": "9/8",
+          "hi": "9/8"
+        }
+      ]
+    },
+    {
+      "id": "maths-continuity-and-differentiability_Q268",
+      "difficulty": "Hard",
+      "topic": "Differentiability",
+      "subtopic": "Modulus Corner Points",
+      "question": {
+        "en": "How many points on ℝ fail to be differentiable for f(x) = Σ_{k=1}^5 |x − k| for a bijective function check?",
+        "hi": "एक एकैकी आच्छादक फलन जाँच के लिए फलन f(x) = Σ_{k=1}^5 |x − k|, ℝ के कितने बिंदुओं पर अवकलनीय नहीं है?"
+      },
+      "options": [
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "10",
+          "hi": "10"
+        }
+      ]
+    },
+    {
+      "id": "maths-continuity-and-differentiability_Q269",
+      "difficulty": "Hard",
+      "topic": "Implicit Differentiation",
+      "subtopic": "Quadratic Implicit Curve",
+      "question": {
+        "en": "For the implicit curve 4x² + 2y² = 6 in a rate-of-change application, determine dy/dx at the point (1, 1).",
+        "hi": "एक परिवर्तन-दर अनुप्रयोग में अस्पष्ट वक्र 4x² + 2y² = 6 के लिए बिंदु (1, 1) पर dy/dx ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "-2",
+          "hi": "-2"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "-1/2",
+          "hi": "-1/2"
+        },
+        {
+          "en": "-3",
+          "hi": "-3"
+        }
+      ]
+    },
+    {
+      "id": "maths-continuity-and-differentiability_Q270",
+      "difficulty": "Pro Max",
+      "topic": "Continuity",
+      "subtopic": "Removable Discontinuity",
+      "question": {
+        "en": "What value must be assigned to f(9) to make f(x) = (x² − 81)/(x − 9) (x ≠ 9) continuous at x = 9 within a standard Cartesian frame?",
+        "hi": "एक मानक कार्तीय निर्देशांक तंत्र के भीतर f(x) = (x² − 81)/(x − 9) (x ≠ 9) को x = 9 पर संतत बनाने के लिए f(9) का मान क्या होना चाहिए?"
+      },
+      "options": [
+        {
+          "en": "9",
+          "hi": "9"
+        },
+        {
+          "en": "18",
+          "hi": "18"
+        },
+        {
+          "en": "81",
+          "hi": "81"
+        },
+        {
+          "en": "20",
+          "hi": "20"
+        }
+      ]
+    },
+    {
+      "id": "maths-continuity-and-differentiability_Q271",
+      "difficulty": "Easy",
+      "topic": "Piecewise Continuity",
+      "subtopic": "Parameter Matching",
+      "question": {
+        "en": "Find the constant m that makes f(x) = 3x + 1 (for x ≤ 1) and f(x) = m x² + 2 (for x > 1) continuous at x = 1 during a second-derivative test.",
+        "hi": "एक द्वितीय-अवकलज परीक्षण के दौरान m का वह मान ज्ञात कीजिए जिसके लिए f(x) = 3x + 1 (x ≤ 1) तथा f(x) = m x² + 2 (x > 1), x = 1 पर संतत हो।"
+      },
+      "options": [
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        }
+      ]
+    },
+    {
+      "id": "maths-continuity-and-differentiability_Q272",
+      "difficulty": "Easy",
+      "topic": "Chain Rule",
+      "subtopic": "Composite Power Derivative",
+      "question": {
+        "en": "Using the chain rule in a parametric curve investigation, compute f'(0) for f(x) = (3x + 3)^5.",
+        "hi": "एक प्राचलिक वक्र अन्वेषण में श्रृंखला नियम का उपयोग करके f(x) = (3x + 3)^5 के लिए f'(0) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "405",
+          "hi": "405"
+        },
+        {
+          "en": "1218",
+          "hi": "1218"
+        },
+        {
+          "en": "1215",
+          "hi": "1215"
+        },
+        {
+          "en": "2430",
+          "hi": "2430"
+        }
+      ]
+    },
+    {
+      "id": "maths-continuity-and-differentiability_Q273",
+      "difficulty": "Medium",
+      "topic": "Mean Value Theorem",
+      "subtopic": "Quadratic LMVT",
+      "question": {
+        "en": "For f(x) = x² + 5x on [4, 8] for a plane-distance computation, find the value c ∈ (4, 8) guaranteed by Lagrange's Mean Value Theorem.",
+        "hi": "एक समतल-दूरी गणना के लिए अंतराल [4, 8] पर f(x) = x² + 5x के लिए लाग्रांज माध्य मान प्रमेय द्वारा प्राप्त c ∈ (4, 8) का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "8",
+          "hi": "8"
+        },
+        {
+          "en": "7",
+          "hi": "7"
+        }
+      ]
+    },
+    {
+      "id": "maths-continuity-and-differentiability_Q274",
+      "difficulty": "Easy",
+      "topic": "Higher-Order Derivatives",
+      "subtopic": "Second Derivative",
+      "question": {
+        "en": "If y = e^(5x) in a Rolle's theorem verification, find the value of d²y/dx² at x = 0.",
+        "hi": "एक रोले प्रमेय सत्यापन में यदि y = e^(5x) है, तो x = 0 पर d²y/dx² का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "25",
+          "hi": "25"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "30",
+          "hi": "30"
+        },
+        {
+          "en": "50",
+          "hi": "50"
+        }
+      ]
+    },
+    {
+      "id": "maths-continuity-and-differentiability_Q275",
+      "difficulty": "Medium",
+      "topic": "Parametric Differentiation",
+      "subtopic": "Parabolic Parameter",
+      "question": {
+        "en": "For the parametric curve x = 4t², y = 8t during a focal-chord analysis, calculate dy/dx at t = 8.",
+        "hi": "एक नाभीय-जीवा विश्लेषण के दौरान प्राचलिक वक्र x = 4t², y = 8t के लिए t = 8 पर dy/dx ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "8",
+          "hi": "8"
+        },
+        {
+          "en": "1/8",
+          "hi": "1/8"
+        },
+        {
+          "en": "1/4",
+          "hi": "1/4"
+        },
+        {
+          "en": "1/2",
+          "hi": "1/2"
+        }
+      ]
+    },
+    {
+      "id": "maths-continuity-and-differentiability_Q276",
+      "difficulty": "Hard",
+      "topic": "Differentiability",
+      "subtopic": "Modulus Corner Points",
+      "question": {
+        "en": "How many points on ℝ fail to be differentiable for f(x) = Σ_{k=1}^3 |x − k| in an inverse-mapping exercise?",
+        "hi": "एक प्रतिलोम प्रतिचित्रण अभ्यास में फलन f(x) = Σ_{k=1}^3 |x − k|, ℝ के कितने बिंदुओं पर अवकलनीय नहीं है?"
+      },
+      "options": [
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        }
+      ]
+    },
+    {
+      "id": "maths-continuity-and-differentiability_Q277",
+      "difficulty": "Hard",
+      "topic": "Implicit Differentiation",
+      "subtopic": "Quadratic Implicit Curve",
+      "question": {
+        "en": "For the implicit curve 6x² + 2y² = 8 for a skew-line geometry check, determine dy/dx at the point (1, 1).",
+        "hi": "एक विषमतलीय-रेखा ज्यामिति जाँच के लिए अस्पष्ट वक्र 6x² + 2y² = 8 के लिए बिंदु (1, 1) पर dy/dx ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "-3",
+          "hi": "-3"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "-1/3",
+          "hi": "-1/3"
+        },
+        {
+          "en": "-4",
+          "hi": "-4"
+        }
+      ]
+    },
+    {
+      "id": "maths-continuity-and-differentiability_Q278",
+      "difficulty": "Pro Max",
+      "topic": "Continuity",
+      "subtopic": "Removable Discontinuity",
+      "question": {
+        "en": "What value must be assigned to f(17) to make f(x) = (x² − 289)/(x − 17) (x ≠ 17) continuous at x = 17 in a tangent-slope computation?",
+        "hi": "एक स्पर्शरेखा-ढाल गणना में f(x) = (x² − 289)/(x − 17) (x ≠ 17) को x = 17 पर संतत बनाने के लिए f(17) का मान क्या होना चाहिए?"
+      },
+      "options": [
+        {
+          "en": "34",
+          "hi": "34"
+        },
+        {
+          "en": "17",
+          "hi": "17"
+        },
+        {
+          "en": "289",
+          "hi": "289"
+        },
+        {
+          "en": "36",
+          "hi": "36"
+        }
+      ]
+    },
+    {
+      "id": "maths-continuity-and-differentiability_Q279",
+      "difficulty": "Easy",
+      "topic": "Piecewise Continuity",
+      "subtopic": "Parameter Matching",
+      "question": {
+        "en": "Find the constant m that makes f(x) = 3x + 0 (for x ≤ 1) and f(x) = m x² + 1 (for x > 1) continuous at x = 1 during an equivalence-class count.",
+        "hi": "एक तुल्यता-वर्ग गणना के दौरान m का वह मान ज्ञात कीजिए जिसके लिए f(x) = 3x + 0 (x ≤ 1) तथा f(x) = m x² + 1 (x > 1), x = 1 पर संतत हो।"
+      },
+      "options": [
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        }
+      ]
+    },
+    {
+      "id": "maths-continuity-and-differentiability_Q280",
+      "difficulty": "Easy",
+      "topic": "Chain Rule",
+      "subtopic": "Composite Power Derivative",
+      "question": {
+        "en": "Using the chain rule in a L'Hopital indeterminacy check, compute f'(0) for f(x) = (3x + 2)^4.",
+        "hi": "एक एल-हॉस्पिटल अनिर्धार्य जाँच में श्रृंखला नियम का उपयोग करके f(x) = (3x + 2)^4 के लिए f'(0) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "32",
+          "hi": "32"
+        },
+        {
+          "en": "99",
+          "hi": "99"
+        },
+        {
+          "en": "192",
+          "hi": "192"
+        },
+        {
+          "en": "96",
+          "hi": "96"
+        }
+      ]
+    },
+    {
+      "id": "maths-continuity-and-differentiability_Q281",
+      "difficulty": "Medium",
+      "topic": "Mean Value Theorem",
+      "subtopic": "Quadratic LMVT",
+      "question": {
+        "en": "For f(x) = x² + 5x on [2, 6] for a direction-cosine identity, find the value c ∈ (2, 6) guaranteed by Lagrange's Mean Value Theorem.",
+        "hi": "एक दिक्-कोज्या सर्वसमिका के लिए अंतराल [2, 6] पर f(x) = x² + 5x के लिए लाग्रांज माध्य मान प्रमेय द्वारा प्राप्त c ∈ (2, 6) का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        }
+      ]
+    },
+    {
+      "id": "maths-continuity-and-differentiability_Q282",
+      "difficulty": "Easy",
+      "topic": "Higher-Order Derivatives",
+      "subtopic": "Second Derivative",
+      "question": {
+        "en": "If y = e^(5x) in a local-extremum problem, find the value of d²y/dx² at x = 0.",
+        "hi": "एक स्थानीय चरम-मान प्रश्न में यदि y = e^(5x) है, तो x = 0 पर d²y/dx² का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "25",
+          "hi": "25"
+        },
+        {
+          "en": "30",
+          "hi": "30"
+        },
+        {
+          "en": "50",
+          "hi": "50"
+        }
+      ]
+    },
+    {
+      "id": "maths-continuity-and-differentiability_Q283",
+      "difficulty": "Medium",
+      "topic": "Parametric Differentiation",
+      "subtopic": "Parabolic Parameter",
+      "question": {
+        "en": "For the parametric curve x = 6t², y = 12t during a parabolic-vertex study, calculate dy/dx at t = 8.",
+        "hi": "एक परवलयिक-शीर्ष अध्ययन के दौरान प्राचलिक वक्र x = 6t², y = 12t के लिए t = 8 पर dy/dx ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "8",
+          "hi": "8"
+        },
+        {
+          "en": "1/4",
+          "hi": "1/4"
+        },
+        {
+          "en": "3/4",
+          "hi": "3/4"
+        },
+        {
+          "en": "1/8",
+          "hi": "1/8"
+        }
+      ]
+    },
+    {
+      "id": "maths-continuity-and-differentiability_Q284",
+      "difficulty": "Hard",
+      "topic": "Differentiability",
+      "subtopic": "Modulus Corner Points",
+      "question": {
+        "en": "How many points on ℝ fail to be differentiable for f(x) = Σ_{k=1}^6 |x − k| in an implicit differentiation task?",
+        "hi": "एक अस्पष्ट अवकलन कार्य में फलन f(x) = Σ_{k=1}^6 |x − k|, ℝ के कितने बिंदुओं पर अवकलनीय नहीं है?"
+      },
+      "options": [
+        {
+          "en": "7",
+          "hi": "7"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "12",
+          "hi": "12"
+        }
+      ]
+    },
+    {
+      "id": "maths-continuity-and-differentiability_Q285",
+      "difficulty": "Hard",
+      "topic": "Implicit Differentiation",
+      "subtopic": "Quadratic Implicit Curve",
+      "question": {
+        "en": "For the implicit curve 2x² + 2y² = 4 for a composition-of-maps check, determine dy/dx at the point (1, 1).",
+        "hi": "एक फलन-संयोजन जाँच के लिए अस्पष्ट वक्र 2x² + 2y² = 4 के लिए बिंदु (1, 1) पर dy/dx ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "1",
+          "hi": "1"
+        },
+        {
+          "en": "-2",
+          "hi": "-2"
+        },
+        {
+          "en": "-4",
+          "hi": "-4"
+        },
+        {
+          "en": "-1",
+          "hi": "-1"
+        }
+      ]
+    },
+    {
+      "id": "maths-continuity-and-differentiability_Q286",
+      "difficulty": "Pro Max",
+      "topic": "Continuity",
+      "subtopic": "Removable Discontinuity",
+      "question": {
+        "en": "What value must be assigned to f(13) to make f(x) = (x² − 169)/(x − 13) (x ≠ 13) continuous at x = 13 in a hyperbolic-asymptote check?",
+        "hi": "एक अतिपरवलयिक अनंतस्पर्शी जाँच में f(x) = (x² − 169)/(x − 13) (x ≠ 13) को x = 13 पर संतत बनाने के लिए f(13) का मान क्या होना चाहिए?"
+      },
+      "options": [
+        {
+          "en": "26",
+          "hi": "26"
+        },
+        {
+          "en": "13",
+          "hi": "13"
+        },
+        {
+          "en": "169",
+          "hi": "169"
+        },
+        {
+          "en": "28",
+          "hi": "28"
+        }
+      ]
+    },
+    {
+      "id": "maths-continuity-and-differentiability_Q287",
+      "difficulty": "Easy",
+      "topic": "Piecewise Continuity",
+      "subtopic": "Parameter Matching",
+      "question": {
+        "en": "Find the constant m that makes f(x) = 3x + 2 (for x ≤ 1) and f(x) = m x² + 3 (for x > 1) continuous at x = 1 during a differentiability corner test.",
+        "hi": "एक अवकलनीयता कोना परीक्षण के दौरान m का वह मान ज्ञात कीजिए जिसके लिए f(x) = 3x + 2 (x ≤ 1) तथा f(x) = m x² + 3 (x > 1), x = 1 पर संतत हो।"
+      },
+      "options": [
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        }
+      ]
+    },
+    {
+      "id": "maths-continuity-and-differentiability_Q288",
+      "difficulty": "Easy",
+      "topic": "Chain Rule",
+      "subtopic": "Composite Power Derivative",
+      "question": {
+        "en": "Using the chain rule in a foot-of-perpendicular problem, compute f'(0) for f(x) = (3x + 1)^3.",
+        "hi": "एक लंब-पाद प्रश्न में श्रृंखला नियम का उपयोग करके f(x) = (3x + 1)^3 के लिए f'(0) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "9",
+          "hi": "9"
+        },
+        {
+          "en": "12",
+          "hi": "12"
+        },
+        {
+          "en": "18",
+          "hi": "18"
+        }
+      ]
+    },
+    {
+      "id": "maths-continuity-and-differentiability_Q289",
+      "difficulty": "Medium",
+      "topic": "Mean Value Theorem",
+      "subtopic": "Quadratic LMVT",
+      "question": {
+        "en": "For f(x) = x² + 5x on [5, 9] for an ellipse-focus calculation, find the value c ∈ (5, 9) guaranteed by Lagrange's Mean Value Theorem.",
+        "hi": "एक दीर्घवृत्त-नाभि गणना के लिए अंतराल [5, 9] पर f(x) = x² + 5x के लिए लाग्रांज माध्य मान प्रमेय द्वारा प्राप्त c ∈ (5, 9) का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "9",
+          "hi": "9"
+        },
+        {
+          "en": "7",
+          "hi": "7"
+        },
+        {
+          "en": "8",
+          "hi": "8"
+        }
+      ]
+    },
+    {
+      "id": "maths-continuity-and-differentiability_Q290",
+      "difficulty": "Easy",
+      "topic": "Higher-Order Derivatives",
+      "subtopic": "Second Derivative",
+      "question": {
+        "en": "If y = e^(5x) in a mean-value-theorem check, find the value of d²y/dx² at x = 0.",
+        "hi": "एक माध्य-मान प्रमेय जाँच में यदि y = e^(5x) है, तो x = 0 पर d²y/dx² का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "25",
+          "hi": "25"
+        },
+        {
+          "en": "30",
+          "hi": "30"
+        },
+        {
+          "en": "50",
+          "hi": "50"
+        }
+      ]
+    },
+    {
+      "id": "maths-continuity-and-differentiability_Q291",
+      "difficulty": "Medium",
+      "topic": "Parametric Differentiation",
+      "subtopic": "Parabolic Parameter",
+      "question": {
+        "en": "For the parametric curve x = 2t², y = 4t during a domain-range evaluation, calculate dy/dx at t = 8.",
+        "hi": "एक प्रांत-परिसर मूल्यांकन के दौरान प्राचलिक वक्र x = 2t², y = 4t के लिए t = 8 पर dy/dx ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "8",
+          "hi": "8"
+        },
+        {
+          "en": "1/4",
+          "hi": "1/4"
+        },
+        {
+          "en": "1/8",
+          "hi": "1/8"
+        },
+        {
+          "en": "9/8",
+          "hi": "9/8"
+        }
+      ]
+    },
+    {
+      "id": "maths-continuity-and-differentiability_Q292",
+      "difficulty": "Hard",
+      "topic": "Differentiability",
+      "subtopic": "Modulus Corner Points",
+      "question": {
+        "en": "How many points on ℝ fail to be differentiable for f(x) = Σ_{k=1}^4 |x − k| in a normal-vector plane problem?",
+        "hi": "एक अभिलंब-सदिश समतल प्रश्न में फलन f(x) = Σ_{k=1}^4 |x − k|, ℝ के कितने बिंदुओं पर अवकलनीय नहीं है?"
+      },
+      "options": [
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "8",
+          "hi": "8"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        }
+      ]
+    },
+    {
+      "id": "maths-continuity-and-differentiability_Q293",
+      "difficulty": "Hard",
+      "topic": "Implicit Differentiation",
+      "subtopic": "Quadratic Implicit Curve",
+      "question": {
+        "en": "For the implicit curve 4x² + 2y² = 6 for a trigonometric-limit problem, determine dy/dx at the point (1, 1).",
+        "hi": "एक त्रिकोणमितीय-सीमा प्रश्न के लिए अस्पष्ट वक्र 4x² + 2y² = 6 के लिए बिंदु (1, 1) पर dy/dx ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "-2",
+          "hi": "-2"
+        },
+        {
+          "en": "-1/2",
+          "hi": "-1/2"
+        },
+        {
+          "en": "-3",
+          "hi": "-3"
+        }
+      ]
+    },
+    {
+      "id": "maths-continuity-and-differentiability_Q294",
+      "difficulty": "Pro Max",
+      "topic": "Continuity",
+      "subtopic": "Removable Discontinuity",
+      "question": {
+        "en": "What value must be assigned to f(9) to make f(x) = (x² − 81)/(x − 9) (x ≠ 9) continuous at x = 9 in a concavity inflection check?",
+        "hi": "एक अवतलता नति-परिवर्तन जाँच में f(x) = (x² − 81)/(x − 9) (x ≠ 9) को x = 9 पर संतत बनाने के लिए f(9) का मान क्या होना चाहिए?"
+      },
+      "options": [
+        {
+          "en": "9",
+          "hi": "9"
+        },
+        {
+          "en": "81",
+          "hi": "81"
+        },
+        {
+          "en": "18",
+          "hi": "18"
+        },
+        {
+          "en": "20",
+          "hi": "20"
+        }
+      ]
+    },
+    {
+      "id": "maths-continuity-and-differentiability_Q295",
+      "difficulty": "Easy",
+      "topic": "Piecewise Continuity",
+      "subtopic": "Parameter Matching",
+      "question": {
+        "en": "Find the constant m that makes f(x) = 3x + 1 (for x ≤ 1) and f(x) = m x² + 2 (for x > 1) continuous at x = 1 during a symmetric-relation audit.",
+        "hi": "एक सममित-संबंध परीक्षण के दौरान m का वह मान ज्ञात कीजिए जिसके लिए f(x) = 3x + 1 (x ≤ 1) तथा f(x) = m x² + 2 (x > 1), x = 1 पर संतत हो।"
+      },
+      "options": [
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        }
+      ]
+    },
+    {
+      "id": "maths-continuity-and-differentiability_Q296",
+      "difficulty": "Easy",
+      "topic": "Chain Rule",
+      "subtopic": "Composite Power Derivative",
+      "question": {
+        "en": "Using the chain rule in a standard NCERT mathematics drill, compute f'(0) for f(x) = (3x + 3)^5.",
+        "hi": "एक मानक NCERT गणित अभ्यास में श्रृंखला नियम का उपयोग करके f(x) = (3x + 3)^5 के लिए f'(0) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "405",
+          "hi": "405"
+        },
+        {
+          "en": "1218",
+          "hi": "1218"
+        },
+        {
+          "en": "2430",
+          "hi": "2430"
+        },
+        {
+          "en": "1215",
+          "hi": "1215"
+        }
+      ]
+    },
+    {
+      "id": "maths-continuity-and-differentiability_Q297",
+      "difficulty": "Medium",
+      "topic": "Mean Value Theorem",
+      "subtopic": "Quadratic LMVT",
+      "question": {
+        "en": "For f(x) = x² + 5x on [3, 9] in a real-analysis problem, find the value c ∈ (3, 9) guaranteed by Lagrange's Mean Value Theorem.",
+        "hi": "एक वास्तविक विश्लेषण प्रश्न में अंतराल [3, 9] पर f(x) = x² + 5x के लिए लाग्रांज माध्य मान प्रमेय द्वारा प्राप्त c ∈ (3, 9) का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "9",
+          "hi": "9"
+        },
+        {
+          "en": "7",
+          "hi": "7"
+        }
+      ]
+    },
+    {
+      "id": "maths-continuity-and-differentiability_Q298",
+      "difficulty": "Easy",
+      "topic": "Higher-Order Derivatives",
+      "subtopic": "Second Derivative",
+      "question": {
+        "en": "If y = e^(6x) for a coordinate-plane locus, find the value of d²y/dx² at x = 0.",
+        "hi": "एक निर्देशांक-तल बिंदुपथ के लिए यदि y = e^(6x) है, तो x = 0 पर d²y/dx² का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "42",
+          "hi": "42"
+        },
+        {
+          "en": "36",
+          "hi": "36"
+        },
+        {
+          "en": "72",
+          "hi": "72"
+        }
+      ]
+    },
+    {
+      "id": "maths-continuity-and-differentiability_Q299",
+      "difficulty": "Medium",
+      "topic": "Parametric Differentiation",
+      "subtopic": "Parabolic Parameter",
+      "question": {
+        "en": "For the parametric curve x = 4t², y = 8t in a calculus optimization drill, calculate dy/dx at t = 2.",
+        "hi": "एक कलन इष्टतमीकरण अभ्यास में प्राचलिक वक्र x = 4t², y = 8t के लिए t = 2 पर dy/dx ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        },
+        {
+          "en": "1/2",
+          "hi": "1/2"
+        },
+        {
+          "en": "3/2",
+          "hi": "3/2"
+        }
+      ]
+    },
+    {
+      "id": "maths-continuity-and-differentiability_Q300",
+      "difficulty": "Hard",
+      "topic": "Differentiability",
+      "subtopic": "Modulus Corner Points",
+      "question": {
+        "en": "How many points on ℝ fail to be differentiable for f(x) = Σ_{k=1}^2 |x − k| within an algebraic mapping study?",
+        "hi": "एक बीजीय प्रतिचित्रण अध्ययन के भीतर फलन f(x) = Σ_{k=1}^2 |x − k|, ℝ के कितने बिंदुओं पर अवकलनीय नहीं है?"
+      },
+      "options": [
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        }
+      ]
+    }
+  ],
+  "answerKeys": {
+    "maths-continuity-and-differentiability_Q001": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Continuity requires k = lim_{x→0} sin(3x)/x = 3.",
+        "hi": "सांतत्य के लिए k = lim_{x→0} sin(3x)/x = 3।"
+      },
+      "steps": {
+        "en": [
+          "Equate f(0) to lim_{x→0} f(x).",
+          "k = 3."
+        ],
+        "hi": [
+          "f(0) को सीमा के बराबर रखें।",
+          "k = 3।"
+        ]
+      }
+    },
+    "maths-continuity-and-differentiability_Q002": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Continuity requires LHL = RHL = f(c) as a finite number.",
+        "hi": "सांतत्य के लिए LHL = RHL = f(c) (परिमित मान) होना अनिवार्य है।"
+      },
+      "steps": {
+        "en": [
+          "Continuity requires LHL = RHL = f(c) as a finite number."
+        ],
+        "hi": [
+          "सांतत्य के लिए LHL = RHL = f(c) (परिमित मान) होना अनिवार्य है।"
+        ]
+      }
+    },
+    "maths-continuity-and-differentiability_Q003": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "If f'(c) exists, then lim_{x→c}[f(x)−f(c)] = f'(c)·0 = 0; counterexample to converse is |x| at 0.",
+        "hi": "अवकलनीयता सदैव सांतत्य को सुनिश्चित करती है, परंतु संतत फलन (जैसे |x|) का अवकलनीय होना आवश्यक नहीं।"
+      },
+      "steps": {
+        "en": [
+          "If f'(c) exists, then lim_{x→c}[f(x)−f(c)] = f'(c)·0 = 0; counterexample to converse is |x| at 0."
+        ],
+        "hi": [
+          "अवकलनीयता सदैव सांतत्य को सुनिश्चित करती है, परंतु संतत फलन (जैसे |x|) का अवकलनीय होना आवश्यक नहीं।"
+        ]
+      }
+    },
+    "maths-continuity-and-differentiability_Q004": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "ln y = x ln x ⇒ (1/y) y' = 1 + ln x ⇒ y' = x^x(1 + ln x). At x = 2, dy/dx = 4(1 + ln 2).",
+        "hi": "लघुगणकीय अवकलन से dy/dx = x^x(1 + ln x)। x = 2 पर मान 4(1 + ln 2) है।"
+      },
+      "steps": {
+        "en": [
+          "Take ln of both sides and differentiate.",
+          "Evaluate at x = 2 ⇒ 4(1 + ln 2)."
+        ],
+        "hi": [
+          "दोनों ओर लघुगणक लेकर अवकलन करें।",
+          "मान = 4(1 + ln 2)।"
+        ]
+      }
+    },
+    "maths-continuity-and-differentiability_Q005": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "In fact, a strictly increasing function cannot satisfy f(a) = f(b) for a < b!",
+        "hi": "रोले प्रमेय के लिए [a, b] पर सांतत्य, (a, b) पर अवकलनीयता और f(a) = f(b) चाहिए; निरंतर वर्धमान होना आवश्यक नहीं।"
+      },
+      "steps": {
+        "en": [
+          "In fact, a strictly increasing function cannot satisfy f(a) = f(b) for a < b!"
+        ],
+        "hi": [
+          "रोले प्रमेय के लिए [a, b] पर सांतत्य, (a, b) पर अवकलनीयता और f(a) = f(b) चाहिए; निरंतर वर्धमान होना आवश्यक नहीं।"
+        ]
+      }
+    },
+    "maths-continuity-and-differentiability_Q006": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "If y = tan⁻¹ x, then x = tan y ⇒ dx/dy = sec²y = 1 + tan²y = 1 + x², so dy/dx = 1/(1 + x²).",
+        "hi": "x = tan y से dx/dy = sec²y = 1 + x², अतः dy/dx = 1/(1 + x²)।"
+      },
+      "steps": {
+        "en": [
+          "If y = tan⁻¹ x, then x = tan y ⇒ dx/dy = sec²y = 1 + tan²y = 1 + x², so dy/dx = 1/(1 + x²)."
+        ],
+        "hi": [
+          "x = tan y से dx/dy = sec²y = 1 + x², अतः dy/dx = 1/(1 + x²)।"
+        ]
+      }
+    },
+    "maths-continuity-and-differentiability_Q007": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Taking ln y = x ln x and differentiating gives y'/y = 1 + ln x ⇒ y' = xˣ(1 + ln x).",
+        "hi": "ln y = x ln x का अवकलन करने पर dy/dx = xˣ(1 + ln x) प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Taking ln y = x ln x and differentiating gives y'/y = 1 + ln x ⇒ y' = xˣ(1 + ln x)."
+        ],
+        "hi": [
+          "ln y = x ln x का अवकलन करने पर dy/dx = xˣ(1 + ln x) प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-continuity-and-differentiability_Q008": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "At any integer n, LHL = n − 1 while RHL = f(n) = n, so ⌊x⌋ is right-continuous but discontinuous at all integers.",
+        "hi": "प्रत्येक पूर्णांक n पर LHL = n − 1 और RHL = n होने से ⌊x⌋ सभी पूर्णांकों पर असंतत है।"
+      },
+      "steps": {
+        "en": [
+          "At any integer n, LHL = n − 1 while RHL = f(n) = n, so ⌊x⌋ is right-continuous but discontinuous at all integers."
+        ],
+        "hi": [
+          "प्रत्येक पूर्णांक n पर LHL = n − 1 और RHL = n होने से ⌊x⌋ सभी पूर्णांकों पर असंतत है।"
+        ]
+      }
+    },
+    "maths-continuity-and-differentiability_Q009": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Equating LHL and RHL at x = 1: 3(1) + 1 = m(1²) + 1 ⇒ m = 3.",
+        "hi": "x = 1 पर LHL = RHL रखने से m = 3 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Equating LHL and RHL at x = 1: 3(1) + 1 = m(1²) + 1 ⇒ m = 3."
+        ],
+        "hi": [
+          "x = 1 पर LHL = RHL रखने से m = 3 प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-continuity-and-differentiability_Q010": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "f'(x) = 4(3x + 2)^3 · 3; at x = 0, f'(0) = 4·3·2^3 = 96.",
+        "hi": "श्रृंखला नियम से f'(0) = 4·3·2^3 = 96 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "f'(x) = 4(3x + 2)^3 · 3; at x = 0, f'(0) = 4·3·2^3 = 96."
+        ],
+        "hi": [
+          "श्रृंखला नियम से f'(0) = 4·3·2^3 = 96 प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-continuity-and-differentiability_Q011": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "For any quadratic, MVT point is the midpoint c = (3 + 7)/2 = 5.",
+        "hi": "द्विघात फलन के लिए माध्य-मान बिंदु मध्यबिंदु c = (3 + 7)/2 = 5 होता है।"
+      },
+      "steps": {
+        "en": [
+          "For any quadratic, MVT point is the midpoint c = (3 + 7)/2 = 5."
+        ],
+        "hi": [
+          "द्विघात फलन के लिए माध्य-मान बिंदु मध्यबिंदु c = (3 + 7)/2 = 5 होता है।"
+        ]
+      }
+    },
+    "maths-continuity-and-differentiability_Q012": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "y' = 6e^(6x) and y'' = 36e^(6x); at x = 0, y''(0) = 36.",
+        "hi": "y''(x) = 36e^(6x), अतः x = 0 पर y''(0) = 36।"
+      },
+      "steps": {
+        "en": [
+          "y' = 6e^(6x) and y'' = 36e^(6x); at x = 0, y''(0) = 36."
+        ],
+        "hi": [
+          "y''(x) = 36e^(6x), अतः x = 0 पर y''(0) = 36।"
+        ]
+      }
+    },
+    "maths-continuity-and-differentiability_Q013": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "dx/dt = 12t and dy/dt = 12, so dy/dx = 1/t = 1/3.",
+        "hi": "dy/dx = (dy/dt)/(dx/dt) = 1/t = 1/3 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "dx/dt = 12t and dy/dt = 12, so dy/dx = 1/t = 1/3."
+        ],
+        "hi": [
+          "dy/dx = (dy/dt)/(dx/dt) = 1/t = 1/3 प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-continuity-and-differentiability_Q014": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Each distinct linear modulus |x − k| creates a corner at x = k, giving 2 non-differentiable points.",
+        "hi": "प्रत्येक |x − k| पद x = k पर एक कोना बनाता है, अतः कुल 2 बिंदुओं पर अवकलनीय नहीं है।"
+      },
+      "steps": {
+        "en": [
+          "Each distinct linear modulus |x − k| creates a corner at x = k, giving 2 non-differentiable points."
+        ],
+        "hi": [
+          "प्रत्येक |x − k| पद x = k पर एक कोना बनाता है, अतः कुल 2 बिंदुओं पर अवकलनीय नहीं है।"
+        ]
+      }
+    },
+    "maths-continuity-and-differentiability_Q015": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Differentiating gives 4x + 4y(dy/dx) = 0 ⇒ dy/dx = −(2x)/(2y) = -1 at (1, 1).",
+        "hi": "अवकलन करने पर dy/dx = −(2x)/(2y) = -1 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Differentiating gives 4x + 4y(dy/dx) = 0 ⇒ dy/dx = −(2x)/(2y) = -1 at (1, 1)."
+        ],
+        "hi": [
+          "अवकलन करने पर dy/dx = −(2x)/(2y) = -1 प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-continuity-and-differentiability_Q016": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "lim_{x→11} (x + 11) = 2(11) = 22, which must equal f(11) for continuity.",
+        "hi": "x = 11 पर सीमा (x + 11) = 22 है, अतः सांतत्य के लिए f(11) = 22 होना चाहिए।"
+      },
+      "steps": {
+        "en": [
+          "lim_{x→11} (x + 11) = 2(11) = 22, which must equal f(11) for continuity."
+        ],
+        "hi": [
+          "x = 11 पर सीमा (x + 11) = 22 है, अतः सांतत्य के लिए f(11) = 22 होना चाहिए।"
+        ]
+      }
+    },
+    "maths-continuity-and-differentiability_Q017": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Equating LHL and RHL at x = 1: 3(1) + 3 = m(1²) + 3 ⇒ m = 3.",
+        "hi": "x = 1 पर LHL = RHL रखने से m = 3 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Equating LHL and RHL at x = 1: 3(1) + 3 = m(1²) + 3 ⇒ m = 3."
+        ],
+        "hi": [
+          "x = 1 पर LHL = RHL रखने से m = 3 प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-continuity-and-differentiability_Q018": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "f'(x) = 3(3x + 1)^2 · 3; at x = 0, f'(0) = 3·3·1^2 = 9.",
+        "hi": "श्रृंखला नियम से f'(0) = 3·3·1^2 = 9 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "f'(x) = 3(3x + 1)^2 · 3; at x = 0, f'(0) = 3·3·1^2 = 9."
+        ],
+        "hi": [
+          "श्रृंखला नियम से f'(0) = 3·3·1^2 = 9 प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-continuity-and-differentiability_Q019": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "For any quadratic, MVT point is the midpoint c = (1 + 5)/2 = 3.",
+        "hi": "द्विघात फलन के लिए माध्य-मान बिंदु मध्यबिंदु c = (1 + 5)/2 = 3 होता है।"
+      },
+      "steps": {
+        "en": [
+          "For any quadratic, MVT point is the midpoint c = (1 + 5)/2 = 3."
+        ],
+        "hi": [
+          "द्विघात फलन के लिए माध्य-मान बिंदु मध्यबिंदु c = (1 + 5)/2 = 3 होता है।"
+        ]
+      }
+    },
+    "maths-continuity-and-differentiability_Q020": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "y' = 6e^(6x) and y'' = 36e^(6x); at x = 0, y''(0) = 36.",
+        "hi": "y''(x) = 36e^(6x), अतः x = 0 पर y''(0) = 36।"
+      },
+      "steps": {
+        "en": [
+          "y' = 6e^(6x) and y'' = 36e^(6x); at x = 0, y''(0) = 36."
+        ],
+        "hi": [
+          "y''(x) = 36e^(6x), अतः x = 0 पर y''(0) = 36।"
+        ]
+      }
+    },
+    "maths-continuity-and-differentiability_Q021": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "dx/dt = 4t and dy/dt = 4, so dy/dx = 1/t = 1/3.",
+        "hi": "dy/dx = (dy/dt)/(dx/dt) = 1/t = 1/3 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "dx/dt = 4t and dy/dt = 4, so dy/dx = 1/t = 1/3."
+        ],
+        "hi": [
+          "dy/dx = (dy/dt)/(dx/dt) = 1/t = 1/3 प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-continuity-and-differentiability_Q022": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Each distinct linear modulus |x − k| creates a corner at x = k, giving 5 non-differentiable points.",
+        "hi": "प्रत्येक |x − k| पद x = k पर एक कोना बनाता है, अतः कुल 5 बिंदुओं पर अवकलनीय नहीं है।"
+      },
+      "steps": {
+        "en": [
+          "Each distinct linear modulus |x − k| creates a corner at x = k, giving 5 non-differentiable points."
+        ],
+        "hi": [
+          "प्रत्येक |x − k| पद x = k पर एक कोना बनाता है, अतः कुल 5 बिंदुओं पर अवकलनीय नहीं है।"
+        ]
+      }
+    },
+    "maths-continuity-and-differentiability_Q023": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Differentiating gives 8x + 4y(dy/dx) = 0 ⇒ dy/dx = −(4x)/(2y) = -2 at (1, 1).",
+        "hi": "अवकलन करने पर dy/dx = −(4x)/(2y) = -2 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Differentiating gives 8x + 4y(dy/dx) = 0 ⇒ dy/dx = −(4x)/(2y) = -2 at (1, 1)."
+        ],
+        "hi": [
+          "अवकलन करने पर dy/dx = −(4x)/(2y) = -2 प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-continuity-and-differentiability_Q024": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "lim_{x→7} (x + 7) = 2(7) = 14, which must equal f(7) for continuity.",
+        "hi": "x = 7 पर सीमा (x + 7) = 14 है, अतः सांतत्य के लिए f(7) = 14 होना चाहिए।"
+      },
+      "steps": {
+        "en": [
+          "lim_{x→7} (x + 7) = 2(7) = 14, which must equal f(7) for continuity."
+        ],
+        "hi": [
+          "x = 7 पर सीमा (x + 7) = 14 है, अतः सांतत्य के लिए f(7) = 14 होना चाहिए।"
+        ]
+      }
+    },
+    "maths-continuity-and-differentiability_Q025": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Equating LHL and RHL at x = 1: 3(1) + 2 = m(1²) + 2 ⇒ m = 3.",
+        "hi": "x = 1 पर LHL = RHL रखने से m = 3 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Equating LHL and RHL at x = 1: 3(1) + 2 = m(1²) + 2 ⇒ m = 3."
+        ],
+        "hi": [
+          "x = 1 पर LHL = RHL रखने से m = 3 प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-continuity-and-differentiability_Q026": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "f'(x) = 5(3x + 3)^4 · 3; at x = 0, f'(0) = 5·3·3^4 = 1215.",
+        "hi": "श्रृंखला नियम से f'(0) = 5·3·3^4 = 1215 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "f'(x) = 5(3x + 3)^4 · 3; at x = 0, f'(0) = 5·3·3^4 = 1215."
+        ],
+        "hi": [
+          "श्रृंखला नियम से f'(0) = 5·3·3^4 = 1215 प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-continuity-and-differentiability_Q027": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "For any quadratic, MVT point is the midpoint c = (4 + 8)/2 = 6.",
+        "hi": "द्विघात फलन के लिए माध्य-मान बिंदु मध्यबिंदु c = (4 + 8)/2 = 6 होता है।"
+      },
+      "steps": {
+        "en": [
+          "For any quadratic, MVT point is the midpoint c = (4 + 8)/2 = 6."
+        ],
+        "hi": [
+          "द्विघात फलन के लिए माध्य-मान बिंदु मध्यबिंदु c = (4 + 8)/2 = 6 होता है।"
+        ]
+      }
+    },
+    "maths-continuity-and-differentiability_Q028": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "y' = 6e^(6x) and y'' = 36e^(6x); at x = 0, y''(0) = 36.",
+        "hi": "y''(x) = 36e^(6x), अतः x = 0 पर y''(0) = 36।"
+      },
+      "steps": {
+        "en": [
+          "y' = 6e^(6x) and y'' = 36e^(6x); at x = 0, y''(0) = 36."
+        ],
+        "hi": [
+          "y''(x) = 36e^(6x), अतः x = 0 पर y''(0) = 36।"
+        ]
+      }
+    },
+    "maths-continuity-and-differentiability_Q029": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "dx/dt = 8t and dy/dt = 8, so dy/dx = 1/t = 1/3.",
+        "hi": "dy/dx = (dy/dt)/(dx/dt) = 1/t = 1/3 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "dx/dt = 8t and dy/dt = 8, so dy/dx = 1/t = 1/3."
+        ],
+        "hi": [
+          "dy/dx = (dy/dt)/(dx/dt) = 1/t = 1/3 प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-continuity-and-differentiability_Q030": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Each distinct linear modulus |x − k| creates a corner at x = k, giving 3 non-differentiable points.",
+        "hi": "प्रत्येक |x − k| पद x = k पर एक कोना बनाता है, अतः कुल 3 बिंदुओं पर अवकलनीय नहीं है।"
+      },
+      "steps": {
+        "en": [
+          "Each distinct linear modulus |x − k| creates a corner at x = k, giving 3 non-differentiable points."
+        ],
+        "hi": [
+          "प्रत्येक |x − k| पद x = k पर एक कोना बनाता है, अतः कुल 3 बिंदुओं पर अवकलनीय नहीं है।"
+        ]
+      }
+    },
+    "maths-continuity-and-differentiability_Q031": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Differentiating gives 12x + 4y(dy/dx) = 0 ⇒ dy/dx = −(6x)/(2y) = -3 at (1, 1).",
+        "hi": "अवकलन करने पर dy/dx = −(6x)/(2y) = -3 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Differentiating gives 12x + 4y(dy/dx) = 0 ⇒ dy/dx = −(6x)/(2y) = -3 at (1, 1)."
+        ],
+        "hi": [
+          "अवकलन करने पर dy/dx = −(6x)/(2y) = -3 प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-continuity-and-differentiability_Q032": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "lim_{x→15} (x + 15) = 2(15) = 30, which must equal f(15) for continuity.",
+        "hi": "x = 15 पर सीमा (x + 15) = 30 है, अतः सांतत्य के लिए f(15) = 30 होना चाहिए।"
+      },
+      "steps": {
+        "en": [
+          "lim_{x→15} (x + 15) = 2(15) = 30, which must equal f(15) for continuity."
+        ],
+        "hi": [
+          "x = 15 पर सीमा (x + 15) = 30 है, अतः सांतत्य के लिए f(15) = 30 होना चाहिए।"
+        ]
+      }
+    },
+    "maths-continuity-and-differentiability_Q033": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Equating LHL and RHL at x = 1: 3(1) + 1 = m(1²) + 1 ⇒ m = 3.",
+        "hi": "x = 1 पर LHL = RHL रखने से m = 3 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Equating LHL and RHL at x = 1: 3(1) + 1 = m(1²) + 1 ⇒ m = 3."
+        ],
+        "hi": [
+          "x = 1 पर LHL = RHL रखने से m = 3 प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-continuity-and-differentiability_Q034": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "f'(x) = 4(3x + 2)^3 · 3; at x = 0, f'(0) = 4·3·2^3 = 96.",
+        "hi": "श्रृंखला नियम से f'(0) = 4·3·2^3 = 96 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "f'(x) = 4(3x + 2)^3 · 3; at x = 0, f'(0) = 4·3·2^3 = 96."
+        ],
+        "hi": [
+          "श्रृंखला नियम से f'(0) = 4·3·2^3 = 96 प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-continuity-and-differentiability_Q035": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "For any quadratic, MVT point is the midpoint c = (2 + 6)/2 = 4.",
+        "hi": "द्विघात फलन के लिए माध्य-मान बिंदु मध्यबिंदु c = (2 + 6)/2 = 4 होता है।"
+      },
+      "steps": {
+        "en": [
+          "For any quadratic, MVT point is the midpoint c = (2 + 6)/2 = 4."
+        ],
+        "hi": [
+          "द्विघात फलन के लिए माध्य-मान बिंदु मध्यबिंदु c = (2 + 6)/2 = 4 होता है।"
+        ]
+      }
+    },
+    "maths-continuity-and-differentiability_Q036": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "y' = 6e^(6x) and y'' = 36e^(6x); at x = 0, y''(0) = 36.",
+        "hi": "y''(x) = 36e^(6x), अतः x = 0 पर y''(0) = 36।"
+      },
+      "steps": {
+        "en": [
+          "y' = 6e^(6x) and y'' = 36e^(6x); at x = 0, y''(0) = 36."
+        ],
+        "hi": [
+          "y''(x) = 36e^(6x), अतः x = 0 पर y''(0) = 36।"
+        ]
+      }
+    },
+    "maths-continuity-and-differentiability_Q037": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "dx/dt = 12t and dy/dt = 12, so dy/dx = 1/t = 1/3.",
+        "hi": "dy/dx = (dy/dt)/(dx/dt) = 1/t = 1/3 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "dx/dt = 12t and dy/dt = 12, so dy/dx = 1/t = 1/3."
+        ],
+        "hi": [
+          "dy/dx = (dy/dt)/(dx/dt) = 1/t = 1/3 प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-continuity-and-differentiability_Q038": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Each distinct linear modulus |x − k| creates a corner at x = k, giving 6 non-differentiable points.",
+        "hi": "प्रत्येक |x − k| पद x = k पर एक कोना बनाता है, अतः कुल 6 बिंदुओं पर अवकलनीय नहीं है।"
+      },
+      "steps": {
+        "en": [
+          "Each distinct linear modulus |x − k| creates a corner at x = k, giving 6 non-differentiable points."
+        ],
+        "hi": [
+          "प्रत्येक |x − k| पद x = k पर एक कोना बनाता है, अतः कुल 6 बिंदुओं पर अवकलनीय नहीं है।"
+        ]
+      }
+    },
+    "maths-continuity-and-differentiability_Q039": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Differentiating gives 4x + 4y(dy/dx) = 0 ⇒ dy/dx = −(2x)/(2y) = -1 at (1, 1).",
+        "hi": "अवकलन करने पर dy/dx = −(2x)/(2y) = -1 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Differentiating gives 4x + 4y(dy/dx) = 0 ⇒ dy/dx = −(2x)/(2y) = -1 at (1, 1)."
+        ],
+        "hi": [
+          "अवकलन करने पर dy/dx = −(2x)/(2y) = -1 प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-continuity-and-differentiability_Q040": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "lim_{x→11} (x + 11) = 2(11) = 22, which must equal f(11) for continuity.",
+        "hi": "x = 11 पर सीमा (x + 11) = 22 है, अतः सांतत्य के लिए f(11) = 22 होना चाहिए।"
+      },
+      "steps": {
+        "en": [
+          "lim_{x→11} (x + 11) = 2(11) = 22, which must equal f(11) for continuity."
+        ],
+        "hi": [
+          "x = 11 पर सीमा (x + 11) = 22 है, अतः सांतत्य के लिए f(11) = 22 होना चाहिए।"
+        ]
+      }
+    },
+    "maths-continuity-and-differentiability_Q041": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Equating LHL and RHL at x = 1: 3(1) + 3 = m(1²) + 3 ⇒ m = 3.",
+        "hi": "x = 1 पर LHL = RHL रखने से m = 3 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Equating LHL and RHL at x = 1: 3(1) + 3 = m(1²) + 3 ⇒ m = 3."
+        ],
+        "hi": [
+          "x = 1 पर LHL = RHL रखने से m = 3 प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-continuity-and-differentiability_Q042": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "f'(x) = 3(3x + 1)^2 · 3; at x = 0, f'(0) = 3·3·1^2 = 9.",
+        "hi": "श्रृंखला नियम से f'(0) = 3·3·1^2 = 9 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "f'(x) = 3(3x + 1)^2 · 3; at x = 0, f'(0) = 3·3·1^2 = 9."
+        ],
+        "hi": [
+          "श्रृंखला नियम से f'(0) = 3·3·1^2 = 9 प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-continuity-and-differentiability_Q043": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "For any quadratic, MVT point is the midpoint c = (5 + 9)/2 = 7.",
+        "hi": "द्विघात फलन के लिए माध्य-मान बिंदु मध्यबिंदु c = (5 + 9)/2 = 7 होता है।"
+      },
+      "steps": {
+        "en": [
+          "For any quadratic, MVT point is the midpoint c = (5 + 9)/2 = 7."
+        ],
+        "hi": [
+          "द्विघात फलन के लिए माध्य-मान बिंदु मध्यबिंदु c = (5 + 9)/2 = 7 होता है।"
+        ]
+      }
+    },
+    "maths-continuity-and-differentiability_Q044": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "y' = 6e^(6x) and y'' = 36e^(6x); at x = 0, y''(0) = 36.",
+        "hi": "y''(x) = 36e^(6x), अतः x = 0 पर y''(0) = 36।"
+      },
+      "steps": {
+        "en": [
+          "y' = 6e^(6x) and y'' = 36e^(6x); at x = 0, y''(0) = 36."
+        ],
+        "hi": [
+          "y''(x) = 36e^(6x), अतः x = 0 पर y''(0) = 36।"
+        ]
+      }
+    },
+    "maths-continuity-and-differentiability_Q045": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "dx/dt = 4t and dy/dt = 4, so dy/dx = 1/t = 1/3.",
+        "hi": "dy/dx = (dy/dt)/(dx/dt) = 1/t = 1/3 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "dx/dt = 4t and dy/dt = 4, so dy/dx = 1/t = 1/3."
+        ],
+        "hi": [
+          "dy/dx = (dy/dt)/(dx/dt) = 1/t = 1/3 प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-continuity-and-differentiability_Q046": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Each distinct linear modulus |x − k| creates a corner at x = k, giving 4 non-differentiable points.",
+        "hi": "प्रत्येक |x − k| पद x = k पर एक कोना बनाता है, अतः कुल 4 बिंदुओं पर अवकलनीय नहीं है।"
+      },
+      "steps": {
+        "en": [
+          "Each distinct linear modulus |x − k| creates a corner at x = k, giving 4 non-differentiable points."
+        ],
+        "hi": [
+          "प्रत्येक |x − k| पद x = k पर एक कोना बनाता है, अतः कुल 4 बिंदुओं पर अवकलनीय नहीं है।"
+        ]
+      }
+    },
+    "maths-continuity-and-differentiability_Q047": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Differentiating gives 8x + 4y(dy/dx) = 0 ⇒ dy/dx = −(4x)/(2y) = -2 at (1, 1).",
+        "hi": "अवकलन करने पर dy/dx = −(4x)/(2y) = -2 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Differentiating gives 8x + 4y(dy/dx) = 0 ⇒ dy/dx = −(4x)/(2y) = -2 at (1, 1)."
+        ],
+        "hi": [
+          "अवकलन करने पर dy/dx = −(4x)/(2y) = -2 प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-continuity-and-differentiability_Q048": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "lim_{x→7} (x + 7) = 2(7) = 14, which must equal f(7) for continuity.",
+        "hi": "x = 7 पर सीमा (x + 7) = 14 है, अतः सांतत्य के लिए f(7) = 14 होना चाहिए।"
+      },
+      "steps": {
+        "en": [
+          "lim_{x→7} (x + 7) = 2(7) = 14, which must equal f(7) for continuity."
+        ],
+        "hi": [
+          "x = 7 पर सीमा (x + 7) = 14 है, अतः सांतत्य के लिए f(7) = 14 होना चाहिए।"
+        ]
+      }
+    },
+    "maths-continuity-and-differentiability_Q049": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Equating LHL and RHL at x = 1: 3(1) + 2 = m(1²) + 2 ⇒ m = 3.",
+        "hi": "x = 1 पर LHL = RHL रखने से m = 3 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Equating LHL and RHL at x = 1: 3(1) + 2 = m(1²) + 2 ⇒ m = 3."
+        ],
+        "hi": [
+          "x = 1 पर LHL = RHL रखने से m = 3 प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-continuity-and-differentiability_Q050": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "f'(x) = 5(3x + 3)^4 · 3; at x = 0, f'(0) = 5·3·3^4 = 1215.",
+        "hi": "श्रृंखला नियम से f'(0) = 5·3·3^4 = 1215 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "f'(x) = 5(3x + 3)^4 · 3; at x = 0, f'(0) = 5·3·3^4 = 1215."
+        ],
+        "hi": [
+          "श्रृंखला नियम से f'(0) = 5·3·3^4 = 1215 प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-continuity-and-differentiability_Q051": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "For any quadratic, MVT point is the midpoint c = (3 + 7)/2 = 5.",
+        "hi": "द्विघात फलन के लिए माध्य-मान बिंदु मध्यबिंदु c = (3 + 7)/2 = 5 होता है।"
+      },
+      "steps": {
+        "en": [
+          "For any quadratic, MVT point is the midpoint c = (3 + 7)/2 = 5."
+        ],
+        "hi": [
+          "द्विघात फलन के लिए माध्य-मान बिंदु मध्यबिंदु c = (3 + 7)/2 = 5 होता है।"
+        ]
+      }
+    },
+    "maths-continuity-and-differentiability_Q052": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "y' = 6e^(6x) and y'' = 36e^(6x); at x = 0, y''(0) = 36.",
+        "hi": "y''(x) = 36e^(6x), अतः x = 0 पर y''(0) = 36।"
+      },
+      "steps": {
+        "en": [
+          "y' = 6e^(6x) and y'' = 36e^(6x); at x = 0, y''(0) = 36."
+        ],
+        "hi": [
+          "y''(x) = 36e^(6x), अतः x = 0 पर y''(0) = 36।"
+        ]
+      }
+    },
+    "maths-continuity-and-differentiability_Q053": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "dx/dt = 8t and dy/dt = 8, so dy/dx = 1/t = 1/3.",
+        "hi": "dy/dx = (dy/dt)/(dx/dt) = 1/t = 1/3 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "dx/dt = 8t and dy/dt = 8, so dy/dx = 1/t = 1/3."
+        ],
+        "hi": [
+          "dy/dx = (dy/dt)/(dx/dt) = 1/t = 1/3 प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-continuity-and-differentiability_Q054": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Each distinct linear modulus |x − k| creates a corner at x = k, giving 2 non-differentiable points.",
+        "hi": "प्रत्येक |x − k| पद x = k पर एक कोना बनाता है, अतः कुल 2 बिंदुओं पर अवकलनीय नहीं है।"
+      },
+      "steps": {
+        "en": [
+          "Each distinct linear modulus |x − k| creates a corner at x = k, giving 2 non-differentiable points."
+        ],
+        "hi": [
+          "प्रत्येक |x − k| पद x = k पर एक कोना बनाता है, अतः कुल 2 बिंदुओं पर अवकलनीय नहीं है।"
+        ]
+      }
+    },
+    "maths-continuity-and-differentiability_Q055": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Differentiating gives 12x + 4y(dy/dx) = 0 ⇒ dy/dx = −(6x)/(2y) = -3 at (1, 1).",
+        "hi": "अवकलन करने पर dy/dx = −(6x)/(2y) = -3 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Differentiating gives 12x + 4y(dy/dx) = 0 ⇒ dy/dx = −(6x)/(2y) = -3 at (1, 1)."
+        ],
+        "hi": [
+          "अवकलन करने पर dy/dx = −(6x)/(2y) = -3 प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-continuity-and-differentiability_Q056": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "lim_{x→17} (x + 17) = 2(17) = 34, which must equal f(17) for continuity.",
+        "hi": "x = 17 पर सीमा (x + 17) = 34 है, अतः सांतत्य के लिए f(17) = 34 होना चाहिए।"
+      },
+      "steps": {
+        "en": [
+          "lim_{x→17} (x + 17) = 2(17) = 34, which must equal f(17) for continuity."
+        ],
+        "hi": [
+          "x = 17 पर सीमा (x + 17) = 34 है, अतः सांतत्य के लिए f(17) = 34 होना चाहिए।"
+        ]
+      }
+    },
+    "maths-continuity-and-differentiability_Q057": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Equating LHL and RHL at x = 1: 4(1) + 1 = m(1²) + 1 ⇒ m = 4.",
+        "hi": "x = 1 पर LHL = RHL रखने से m = 4 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Equating LHL and RHL at x = 1: 4(1) + 1 = m(1²) + 1 ⇒ m = 4."
+        ],
+        "hi": [
+          "x = 1 पर LHL = RHL रखने से m = 4 प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-continuity-and-differentiability_Q058": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "f'(x) = 4(4x + 2)^3 · 4; at x = 0, f'(0) = 4·4·2^3 = 128.",
+        "hi": "श्रृंखला नियम से f'(0) = 4·4·2^3 = 128 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "f'(x) = 4(4x + 2)^3 · 4; at x = 0, f'(0) = 4·4·2^3 = 128."
+        ],
+        "hi": [
+          "श्रृंखला नियम से f'(0) = 4·4·2^3 = 128 प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-continuity-and-differentiability_Q059": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "For any quadratic, MVT point is the midpoint c = (1 + 7)/2 = 4.",
+        "hi": "द्विघात फलन के लिए माध्य-मान बिंदु मध्यबिंदु c = (1 + 7)/2 = 4 होता है।"
+      },
+      "steps": {
+        "en": [
+          "For any quadratic, MVT point is the midpoint c = (1 + 7)/2 = 4."
+        ],
+        "hi": [
+          "द्विघात फलन के लिए माध्य-मान बिंदु मध्यबिंदु c = (1 + 7)/2 = 4 होता है।"
+        ]
+      }
+    },
+    "maths-continuity-and-differentiability_Q060": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "y' = 7e^(7x) and y'' = 49e^(7x); at x = 0, y''(0) = 49.",
+        "hi": "y''(x) = 49e^(7x), अतः x = 0 पर y''(0) = 49।"
+      },
+      "steps": {
+        "en": [
+          "y' = 7e^(7x) and y'' = 49e^(7x); at x = 0, y''(0) = 49."
+        ],
+        "hi": [
+          "y''(x) = 49e^(7x), अतः x = 0 पर y''(0) = 49।"
+        ]
+      }
+    },
+    "maths-continuity-and-differentiability_Q061": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "dx/dt = 12t and dy/dt = 12, so dy/dx = 1/t = 1/4.",
+        "hi": "dy/dx = (dy/dt)/(dx/dt) = 1/t = 1/4 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "dx/dt = 12t and dy/dt = 12, so dy/dx = 1/t = 1/4."
+        ],
+        "hi": [
+          "dy/dx = (dy/dt)/(dx/dt) = 1/t = 1/4 प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-continuity-and-differentiability_Q062": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Each distinct linear modulus |x − k| creates a corner at x = k, giving 5 non-differentiable points.",
+        "hi": "प्रत्येक |x − k| पद x = k पर एक कोना बनाता है, अतः कुल 5 बिंदुओं पर अवकलनीय नहीं है।"
+      },
+      "steps": {
+        "en": [
+          "Each distinct linear modulus |x − k| creates a corner at x = k, giving 5 non-differentiable points."
+        ],
+        "hi": [
+          "प्रत्येक |x − k| पद x = k पर एक कोना बनाता है, अतः कुल 5 बिंदुओं पर अवकलनीय नहीं है।"
+        ]
+      }
+    },
+    "maths-continuity-and-differentiability_Q063": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Differentiating gives 4x + 6y(dy/dx) = 0 ⇒ dy/dx = −(2x)/(3y) = -2/3 at (1, 1).",
+        "hi": "अवकलन करने पर dy/dx = −(2x)/(3y) = -2/3 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Differentiating gives 4x + 6y(dy/dx) = 0 ⇒ dy/dx = −(2x)/(3y) = -2/3 at (1, 1)."
+        ],
+        "hi": [
+          "अवकलन करने पर dy/dx = −(2x)/(3y) = -2/3 प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-continuity-and-differentiability_Q064": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "lim_{x→13} (x + 13) = 2(13) = 26, which must equal f(13) for continuity.",
+        "hi": "x = 13 पर सीमा (x + 13) = 26 है, अतः सांतत्य के लिए f(13) = 26 होना चाहिए।"
+      },
+      "steps": {
+        "en": [
+          "lim_{x→13} (x + 13) = 2(13) = 26, which must equal f(13) for continuity."
+        ],
+        "hi": [
+          "x = 13 पर सीमा (x + 13) = 26 है, अतः सांतत्य के लिए f(13) = 26 होना चाहिए।"
+        ]
+      }
+    },
+    "maths-continuity-and-differentiability_Q065": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Equating LHL and RHL at x = 1: 4(1) + 3 = m(1²) + 3 ⇒ m = 4.",
+        "hi": "x = 1 पर LHL = RHL रखने से m = 4 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Equating LHL and RHL at x = 1: 4(1) + 3 = m(1²) + 3 ⇒ m = 4."
+        ],
+        "hi": [
+          "x = 1 पर LHL = RHL रखने से m = 4 प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-continuity-and-differentiability_Q066": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "f'(x) = 3(4x + 1)^2 · 4; at x = 0, f'(0) = 3·4·1^2 = 12.",
+        "hi": "श्रृंखला नियम से f'(0) = 3·4·1^2 = 12 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "f'(x) = 3(4x + 1)^2 · 4; at x = 0, f'(0) = 3·4·1^2 = 12."
+        ],
+        "hi": [
+          "श्रृंखला नियम से f'(0) = 3·4·1^2 = 12 प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-continuity-and-differentiability_Q067": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "For any quadratic, MVT point is the midpoint c = (4 + 10)/2 = 7.",
+        "hi": "द्विघात फलन के लिए माध्य-मान बिंदु मध्यबिंदु c = (4 + 10)/2 = 7 होता है।"
+      },
+      "steps": {
+        "en": [
+          "For any quadratic, MVT point is the midpoint c = (4 + 10)/2 = 7."
+        ],
+        "hi": [
+          "द्विघात फलन के लिए माध्य-मान बिंदु मध्यबिंदु c = (4 + 10)/2 = 7 होता है।"
+        ]
+      }
+    },
+    "maths-continuity-and-differentiability_Q068": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "y' = 7e^(7x) and y'' = 49e^(7x); at x = 0, y''(0) = 49.",
+        "hi": "y''(x) = 49e^(7x), अतः x = 0 पर y''(0) = 49।"
+      },
+      "steps": {
+        "en": [
+          "y' = 7e^(7x) and y'' = 49e^(7x); at x = 0, y''(0) = 49."
+        ],
+        "hi": [
+          "y''(x) = 49e^(7x), अतः x = 0 पर y''(0) = 49।"
+        ]
+      }
+    },
+    "maths-continuity-and-differentiability_Q069": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "dx/dt = 4t and dy/dt = 4, so dy/dx = 1/t = 1/4.",
+        "hi": "dy/dx = (dy/dt)/(dx/dt) = 1/t = 1/4 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "dx/dt = 4t and dy/dt = 4, so dy/dx = 1/t = 1/4."
+        ],
+        "hi": [
+          "dy/dx = (dy/dt)/(dx/dt) = 1/t = 1/4 प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-continuity-and-differentiability_Q070": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Each distinct linear modulus |x − k| creates a corner at x = k, giving 3 non-differentiable points.",
+        "hi": "प्रत्येक |x − k| पद x = k पर एक कोना बनाता है, अतः कुल 3 बिंदुओं पर अवकलनीय नहीं है।"
+      },
+      "steps": {
+        "en": [
+          "Each distinct linear modulus |x − k| creates a corner at x = k, giving 3 non-differentiable points."
+        ],
+        "hi": [
+          "प्रत्येक |x − k| पद x = k पर एक कोना बनाता है, अतः कुल 3 बिंदुओं पर अवकलनीय नहीं है।"
+        ]
+      }
+    },
+    "maths-continuity-and-differentiability_Q071": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Differentiating gives 8x + 6y(dy/dx) = 0 ⇒ dy/dx = −(4x)/(3y) = -4/3 at (1, 1).",
+        "hi": "अवकलन करने पर dy/dx = −(4x)/(3y) = -4/3 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Differentiating gives 8x + 6y(dy/dx) = 0 ⇒ dy/dx = −(4x)/(3y) = -4/3 at (1, 1)."
+        ],
+        "hi": [
+          "अवकलन करने पर dy/dx = −(4x)/(3y) = -4/3 प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-continuity-and-differentiability_Q072": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "lim_{x→9} (x + 9) = 2(9) = 18, which must equal f(9) for continuity.",
+        "hi": "x = 9 पर सीमा (x + 9) = 18 है, अतः सांतत्य के लिए f(9) = 18 होना चाहिए।"
+      },
+      "steps": {
+        "en": [
+          "lim_{x→9} (x + 9) = 2(9) = 18, which must equal f(9) for continuity."
+        ],
+        "hi": [
+          "x = 9 पर सीमा (x + 9) = 18 है, अतः सांतत्य के लिए f(9) = 18 होना चाहिए।"
+        ]
+      }
+    },
+    "maths-continuity-and-differentiability_Q073": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Equating LHL and RHL at x = 1: 4(1) + 2 = m(1²) + 2 ⇒ m = 4.",
+        "hi": "x = 1 पर LHL = RHL रखने से m = 4 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Equating LHL and RHL at x = 1: 4(1) + 2 = m(1²) + 2 ⇒ m = 4."
+        ],
+        "hi": [
+          "x = 1 पर LHL = RHL रखने से m = 4 प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-continuity-and-differentiability_Q074": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "f'(x) = 5(4x + 3)^4 · 4; at x = 0, f'(0) = 5·4·3^4 = 1620.",
+        "hi": "श्रृंखला नियम से f'(0) = 5·4·3^4 = 1620 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "f'(x) = 5(4x + 3)^4 · 4; at x = 0, f'(0) = 5·4·3^4 = 1620."
+        ],
+        "hi": [
+          "श्रृंखला नियम से f'(0) = 5·4·3^4 = 1620 प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-continuity-and-differentiability_Q075": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "For any quadratic, MVT point is the midpoint c = (2 + 8)/2 = 5.",
+        "hi": "द्विघात फलन के लिए माध्य-मान बिंदु मध्यबिंदु c = (2 + 8)/2 = 5 होता है।"
+      },
+      "steps": {
+        "en": [
+          "For any quadratic, MVT point is the midpoint c = (2 + 8)/2 = 5."
+        ],
+        "hi": [
+          "द्विघात फलन के लिए माध्य-मान बिंदु मध्यबिंदु c = (2 + 8)/2 = 5 होता है।"
+        ]
+      }
+    },
+    "maths-continuity-and-differentiability_Q076": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "dy/dx = (dy/dt)/(dx/dt) = sin t / (1 − cos t) = cot(t/2). At t = π/2, cot(t/2) = 1.",
+        "hi": "dy/dx = sin t / (1 − cos t) = cot(t/2)। t = π/2 पर मान 1 है।"
+      },
+      "steps": {
+        "en": [
+          "Compute dx/dt and dy/dt.",
+          "Simplify to cot(t/2) ⇒ 1."
+        ],
+        "hi": [
+          "dx/dt और dy/dt निकालें।",
+          "dy/dx = 1।"
+        ]
+      }
+    },
+    "maths-continuity-and-differentiability_Q077": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Substitute x = tan θ (θ = arctan x ∈ (−π/2, π/2)). Then (sec θ − 1)/tan θ = tan(θ/2), so the first function equals θ/2, and d(θ/2)/dθ = 1/2.",
+        "hi": "x = tan θ रखने पर प्रथम फलन θ/2 और द्वितीय फलन θ बन जाता है, अतः अवकलज = 1/2।"
+      },
+      "steps": {
+        "en": [
+          "Set x = tan θ.",
+          "Simplify first expression to θ/2 ⇒ derivative w.r.t. θ is 1/2."
+        ],
+        "hi": [
+          "x = tan θ प्रतिस्थापित करें।",
+          "अवकलज = 1/2।"
+        ]
+      }
+    },
+    "maths-continuity-and-differentiability_Q078": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "y' = 7e^(7x) and y'' = 49e^(7x); at x = 0, y''(0) = 49.",
+        "hi": "y''(x) = 49e^(7x), अतः x = 0 पर y''(0) = 49।"
+      },
+      "steps": {
+        "en": [
+          "y' = 7e^(7x) and y'' = 49e^(7x); at x = 0, y''(0) = 49."
+        ],
+        "hi": [
+          "y''(x) = 49e^(7x), अतः x = 0 पर y''(0) = 49।"
+        ]
+      }
+    },
+    "maths-continuity-and-differentiability_Q079": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "dx/dt = 8t and dy/dt = 8, so dy/dx = 1/t = 1/4.",
+        "hi": "dy/dx = (dy/dt)/(dx/dt) = 1/t = 1/4 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "dx/dt = 8t and dy/dt = 8, so dy/dx = 1/t = 1/4."
+        ],
+        "hi": [
+          "dy/dx = (dy/dt)/(dx/dt) = 1/t = 1/4 प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-continuity-and-differentiability_Q080": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Each distinct linear modulus |x − k| creates a corner at x = k, giving 6 non-differentiable points.",
+        "hi": "प्रत्येक |x − k| पद x = k पर एक कोना बनाता है, अतः कुल 6 बिंदुओं पर अवकलनीय नहीं है।"
+      },
+      "steps": {
+        "en": [
+          "Each distinct linear modulus |x − k| creates a corner at x = k, giving 6 non-differentiable points."
+        ],
+        "hi": [
+          "प्रत्येक |x − k| पद x = k पर एक कोना बनाता है, अतः कुल 6 बिंदुओं पर अवकलनीय नहीं है।"
+        ]
+      }
+    },
+    "maths-continuity-and-differentiability_Q081": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Differentiating gives 12x + 6y(dy/dx) = 0 ⇒ dy/dx = −(6x)/(3y) = -2 at (1, 1).",
+        "hi": "अवकलन करने पर dy/dx = −(6x)/(3y) = -2 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Differentiating gives 12x + 6y(dy/dx) = 0 ⇒ dy/dx = −(6x)/(3y) = -2 at (1, 1)."
+        ],
+        "hi": [
+          "अवकलन करने पर dy/dx = −(6x)/(3y) = -2 प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-continuity-and-differentiability_Q082": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "lim_{x→17} (x + 17) = 2(17) = 34, which must equal f(17) for continuity.",
+        "hi": "x = 17 पर सीमा (x + 17) = 34 है, अतः सांतत्य के लिए f(17) = 34 होना चाहिए।"
+      },
+      "steps": {
+        "en": [
+          "lim_{x→17} (x + 17) = 2(17) = 34, which must equal f(17) for continuity."
+        ],
+        "hi": [
+          "x = 17 पर सीमा (x + 17) = 34 है, अतः सांतत्य के लिए f(17) = 34 होना चाहिए।"
+        ]
+      }
+    },
+    "maths-continuity-and-differentiability_Q083": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Equating LHL and RHL at x = 1: 4(1) + 1 = m(1²) + 1 ⇒ m = 4.",
+        "hi": "x = 1 पर LHL = RHL रखने से m = 4 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Equating LHL and RHL at x = 1: 4(1) + 1 = m(1²) + 1 ⇒ m = 4."
+        ],
+        "hi": [
+          "x = 1 पर LHL = RHL रखने से m = 4 प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-continuity-and-differentiability_Q084": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "f'(x) = 4(4x + 2)^3 · 4; at x = 0, f'(0) = 4·4·2^3 = 128.",
+        "hi": "श्रृंखला नियम से f'(0) = 4·4·2^3 = 128 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "f'(x) = 4(4x + 2)^3 · 4; at x = 0, f'(0) = 4·4·2^3 = 128."
+        ],
+        "hi": [
+          "श्रृंखला नियम से f'(0) = 4·4·2^3 = 128 प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-continuity-and-differentiability_Q085": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "For any quadratic, MVT point is the midpoint c = (5 + 11)/2 = 8.",
+        "hi": "द्विघात फलन के लिए माध्य-मान बिंदु मध्यबिंदु c = (5 + 11)/2 = 8 होता है।"
+      },
+      "steps": {
+        "en": [
+          "For any quadratic, MVT point is the midpoint c = (5 + 11)/2 = 8."
+        ],
+        "hi": [
+          "द्विघात फलन के लिए माध्य-मान बिंदु मध्यबिंदु c = (5 + 11)/2 = 8 होता है।"
+        ]
+      }
+    },
+    "maths-continuity-and-differentiability_Q086": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "y' = 7e^(7x) and y'' = 49e^(7x); at x = 0, y''(0) = 49.",
+        "hi": "y''(x) = 49e^(7x), अतः x = 0 पर y''(0) = 49।"
+      },
+      "steps": {
+        "en": [
+          "y' = 7e^(7x) and y'' = 49e^(7x); at x = 0, y''(0) = 49."
+        ],
+        "hi": [
+          "y''(x) = 49e^(7x), अतः x = 0 पर y''(0) = 49।"
+        ]
+      }
+    },
+    "maths-continuity-and-differentiability_Q087": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "dx/dt = 12t and dy/dt = 12, so dy/dx = 1/t = 1/4.",
+        "hi": "dy/dx = (dy/dt)/(dx/dt) = 1/t = 1/4 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "dx/dt = 12t and dy/dt = 12, so dy/dx = 1/t = 1/4."
+        ],
+        "hi": [
+          "dy/dx = (dy/dt)/(dx/dt) = 1/t = 1/4 प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-continuity-and-differentiability_Q088": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Each distinct linear modulus |x − k| creates a corner at x = k, giving 4 non-differentiable points.",
+        "hi": "प्रत्येक |x − k| पद x = k पर एक कोना बनाता है, अतः कुल 4 बिंदुओं पर अवकलनीय नहीं है।"
+      },
+      "steps": {
+        "en": [
+          "Each distinct linear modulus |x − k| creates a corner at x = k, giving 4 non-differentiable points."
+        ],
+        "hi": [
+          "प्रत्येक |x − k| पद x = k पर एक कोना बनाता है, अतः कुल 4 बिंदुओं पर अवकलनीय नहीं है।"
+        ]
+      }
+    },
+    "maths-continuity-and-differentiability_Q089": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Differentiating gives 4x + 6y(dy/dx) = 0 ⇒ dy/dx = −(2x)/(3y) = -2/3 at (1, 1).",
+        "hi": "अवकलन करने पर dy/dx = −(2x)/(3y) = -2/3 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Differentiating gives 4x + 6y(dy/dx) = 0 ⇒ dy/dx = −(2x)/(3y) = -2/3 at (1, 1)."
+        ],
+        "hi": [
+          "अवकलन करने पर dy/dx = −(2x)/(3y) = -2/3 प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-continuity-and-differentiability_Q090": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "lim_{x→13} (x + 13) = 2(13) = 26, which must equal f(13) for continuity.",
+        "hi": "x = 13 पर सीमा (x + 13) = 26 है, अतः सांतत्य के लिए f(13) = 26 होना चाहिए।"
+      },
+      "steps": {
+        "en": [
+          "lim_{x→13} (x + 13) = 2(13) = 26, which must equal f(13) for continuity."
+        ],
+        "hi": [
+          "x = 13 पर सीमा (x + 13) = 26 है, अतः सांतत्य के लिए f(13) = 26 होना चाहिए।"
+        ]
+      }
+    },
+    "maths-continuity-and-differentiability_Q091": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Equating LHL and RHL at x = 1: 4(1) + 3 = m(1²) + 3 ⇒ m = 4.",
+        "hi": "x = 1 पर LHL = RHL रखने से m = 4 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Equating LHL and RHL at x = 1: 4(1) + 3 = m(1²) + 3 ⇒ m = 4."
+        ],
+        "hi": [
+          "x = 1 पर LHL = RHL रखने से m = 4 प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-continuity-and-differentiability_Q092": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "f'(x) = 3(4x + 1)^2 · 4; at x = 0, f'(0) = 3·4·1^2 = 12.",
+        "hi": "श्रृंखला नियम से f'(0) = 3·4·1^2 = 12 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "f'(x) = 3(4x + 1)^2 · 4; at x = 0, f'(0) = 3·4·1^2 = 12."
+        ],
+        "hi": [
+          "श्रृंखला नियम से f'(0) = 3·4·1^2 = 12 प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-continuity-and-differentiability_Q093": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "For any quadratic, MVT point is the midpoint c = (3 + 9)/2 = 6.",
+        "hi": "द्विघात फलन के लिए माध्य-मान बिंदु मध्यबिंदु c = (3 + 9)/2 = 6 होता है।"
+      },
+      "steps": {
+        "en": [
+          "For any quadratic, MVT point is the midpoint c = (3 + 9)/2 = 6."
+        ],
+        "hi": [
+          "द्विघात फलन के लिए माध्य-मान बिंदु मध्यबिंदु c = (3 + 9)/2 = 6 होता है।"
+        ]
+      }
+    },
+    "maths-continuity-and-differentiability_Q094": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "y' = 7e^(7x) and y'' = 49e^(7x); at x = 0, y''(0) = 49.",
+        "hi": "y''(x) = 49e^(7x), अतः x = 0 पर y''(0) = 49।"
+      },
+      "steps": {
+        "en": [
+          "y' = 7e^(7x) and y'' = 49e^(7x); at x = 0, y''(0) = 49."
+        ],
+        "hi": [
+          "y''(x) = 49e^(7x), अतः x = 0 पर y''(0) = 49।"
+        ]
+      }
+    },
+    "maths-continuity-and-differentiability_Q095": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "dx/dt = 4t and dy/dt = 4, so dy/dx = 1/t = 1/4.",
+        "hi": "dy/dx = (dy/dt)/(dx/dt) = 1/t = 1/4 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "dx/dt = 4t and dy/dt = 4, so dy/dx = 1/t = 1/4."
+        ],
+        "hi": [
+          "dy/dx = (dy/dt)/(dx/dt) = 1/t = 1/4 प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-continuity-and-differentiability_Q096": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Each distinct linear modulus |x − k| creates a corner at x = k, giving 2 non-differentiable points.",
+        "hi": "प्रत्येक |x − k| पद x = k पर एक कोना बनाता है, अतः कुल 2 बिंदुओं पर अवकलनीय नहीं है।"
+      },
+      "steps": {
+        "en": [
+          "Each distinct linear modulus |x − k| creates a corner at x = k, giving 2 non-differentiable points."
+        ],
+        "hi": [
+          "प्रत्येक |x − k| पद x = k पर एक कोना बनाता है, अतः कुल 2 बिंदुओं पर अवकलनीय नहीं है।"
+        ]
+      }
+    },
+    "maths-continuity-and-differentiability_Q097": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Differentiating gives 8x + 6y(dy/dx) = 0 ⇒ dy/dx = −(4x)/(3y) = -4/3 at (1, 1).",
+        "hi": "अवकलन करने पर dy/dx = −(4x)/(3y) = -4/3 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Differentiating gives 8x + 6y(dy/dx) = 0 ⇒ dy/dx = −(4x)/(3y) = -4/3 at (1, 1)."
+        ],
+        "hi": [
+          "अवकलन करने पर dy/dx = −(4x)/(3y) = -4/3 प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-continuity-and-differentiability_Q098": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "lim_{x→9} (x + 9) = 2(9) = 18, which must equal f(9) for continuity.",
+        "hi": "x = 9 पर सीमा (x + 9) = 18 है, अतः सांतत्य के लिए f(9) = 18 होना चाहिए।"
+      },
+      "steps": {
+        "en": [
+          "lim_{x→9} (x + 9) = 2(9) = 18, which must equal f(9) for continuity."
+        ],
+        "hi": [
+          "x = 9 पर सीमा (x + 9) = 18 है, अतः सांतत्य के लिए f(9) = 18 होना चाहिए।"
+        ]
+      }
+    },
+    "maths-continuity-and-differentiability_Q099": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Equating LHL and RHL at x = 1: 4(1) + 2 = m(1²) + 2 ⇒ m = 4.",
+        "hi": "x = 1 पर LHL = RHL रखने से m = 4 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Equating LHL and RHL at x = 1: 4(1) + 2 = m(1²) + 2 ⇒ m = 4."
+        ],
+        "hi": [
+          "x = 1 पर LHL = RHL रखने से m = 4 प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-continuity-and-differentiability_Q100": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "f'(x) = 5(4x + 3)^4 · 4; at x = 0, f'(0) = 5·4·3^4 = 1620.",
+        "hi": "श्रृंखला नियम से f'(0) = 5·4·3^4 = 1620 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "f'(x) = 5(4x + 3)^4 · 4; at x = 0, f'(0) = 5·4·3^4 = 1620."
+        ],
+        "hi": [
+          "श्रृंखला नियम से f'(0) = 5·4·3^4 = 1620 प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-continuity-and-differentiability_Q101": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "For any quadratic, MVT point is the midpoint c = (1 + 7)/2 = 4.",
+        "hi": "द्विघात फलन के लिए माध्य-मान बिंदु मध्यबिंदु c = (1 + 7)/2 = 4 होता है।"
+      },
+      "steps": {
+        "en": [
+          "For any quadratic, MVT point is the midpoint c = (1 + 7)/2 = 4."
+        ],
+        "hi": [
+          "द्विघात फलन के लिए माध्य-मान बिंदु मध्यबिंदु c = (1 + 7)/2 = 4 होता है।"
+        ]
+      }
+    },
+    "maths-continuity-and-differentiability_Q102": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "y' = 7e^(7x) and y'' = 49e^(7x); at x = 0, y''(0) = 49.",
+        "hi": "y''(x) = 49e^(7x), अतः x = 0 पर y''(0) = 49।"
+      },
+      "steps": {
+        "en": [
+          "y' = 7e^(7x) and y'' = 49e^(7x); at x = 0, y''(0) = 49."
+        ],
+        "hi": [
+          "y''(x) = 49e^(7x), अतः x = 0 पर y''(0) = 49।"
+        ]
+      }
+    },
+    "maths-continuity-and-differentiability_Q103": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "dx/dt = 8t and dy/dt = 8, so dy/dx = 1/t = 1/4.",
+        "hi": "dy/dx = (dy/dt)/(dx/dt) = 1/t = 1/4 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "dx/dt = 8t and dy/dt = 8, so dy/dx = 1/t = 1/4."
+        ],
+        "hi": [
+          "dy/dx = (dy/dt)/(dx/dt) = 1/t = 1/4 प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-continuity-and-differentiability_Q104": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Each distinct linear modulus |x − k| creates a corner at x = k, giving 5 non-differentiable points.",
+        "hi": "प्रत्येक |x − k| पद x = k पर एक कोना बनाता है, अतः कुल 5 बिंदुओं पर अवकलनीय नहीं है।"
+      },
+      "steps": {
+        "en": [
+          "Each distinct linear modulus |x − k| creates a corner at x = k, giving 5 non-differentiable points."
+        ],
+        "hi": [
+          "प्रत्येक |x − k| पद x = k पर एक कोना बनाता है, अतः कुल 5 बिंदुओं पर अवकलनीय नहीं है।"
+        ]
+      }
+    },
+    "maths-continuity-and-differentiability_Q105": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Differentiating gives 12x + 8y(dy/dx) = 0 ⇒ dy/dx = −(6x)/(4y) = -3/2 at (1, 1).",
+        "hi": "अवकलन करने पर dy/dx = −(6x)/(4y) = -3/2 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Differentiating gives 12x + 8y(dy/dx) = 0 ⇒ dy/dx = −(6x)/(4y) = -3/2 at (1, 1)."
+        ],
+        "hi": [
+          "अवकलन करने पर dy/dx = −(6x)/(4y) = -3/2 प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-continuity-and-differentiability_Q106": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "lim_{x→19} (x + 19) = 2(19) = 38, which must equal f(19) for continuity.",
+        "hi": "x = 19 पर सीमा (x + 19) = 38 है, अतः सांतत्य के लिए f(19) = 38 होना चाहिए।"
+      },
+      "steps": {
+        "en": [
+          "lim_{x→19} (x + 19) = 2(19) = 38, which must equal f(19) for continuity."
+        ],
+        "hi": [
+          "x = 19 पर सीमा (x + 19) = 38 है, अतः सांतत्य के लिए f(19) = 38 होना चाहिए।"
+        ]
+      }
+    },
+    "maths-continuity-and-differentiability_Q107": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Equating LHL and RHL at x = 1: 5(1) + 1 = m(1²) + 1 ⇒ m = 5.",
+        "hi": "x = 1 पर LHL = RHL रखने से m = 5 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Equating LHL and RHL at x = 1: 5(1) + 1 = m(1²) + 1 ⇒ m = 5."
+        ],
+        "hi": [
+          "x = 1 पर LHL = RHL रखने से m = 5 प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-continuity-and-differentiability_Q108": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "f'(x) = 4(5x + 2)^3 · 5; at x = 0, f'(0) = 4·5·2^3 = 160.",
+        "hi": "श्रृंखला नियम से f'(0) = 4·5·2^3 = 160 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "f'(x) = 4(5x + 2)^3 · 5; at x = 0, f'(0) = 4·5·2^3 = 160."
+        ],
+        "hi": [
+          "श्रृंखला नियम से f'(0) = 4·5·2^3 = 160 प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-continuity-and-differentiability_Q109": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "For any quadratic, MVT point is the midpoint c = (4 + 12)/2 = 8.",
+        "hi": "द्विघात फलन के लिए माध्य-मान बिंदु मध्यबिंदु c = (4 + 12)/2 = 8 होता है।"
+      },
+      "steps": {
+        "en": [
+          "For any quadratic, MVT point is the midpoint c = (4 + 12)/2 = 8."
+        ],
+        "hi": [
+          "द्विघात फलन के लिए माध्य-मान बिंदु मध्यबिंदु c = (4 + 12)/2 = 8 होता है।"
+        ]
+      }
+    },
+    "maths-continuity-and-differentiability_Q110": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "y' = 5e^(5x) and y'' = 25e^(5x); at x = 0, y''(0) = 25.",
+        "hi": "y''(x) = 25e^(5x), अतः x = 0 पर y''(0) = 25।"
+      },
+      "steps": {
+        "en": [
+          "y' = 5e^(5x) and y'' = 25e^(5x); at x = 0, y''(0) = 25."
+        ],
+        "hi": [
+          "y''(x) = 25e^(5x), अतः x = 0 पर y''(0) = 25।"
+        ]
+      }
+    },
+    "maths-continuity-and-differentiability_Q111": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "dx/dt = 12t and dy/dt = 12, so dy/dx = 1/t = 1/5.",
+        "hi": "dy/dx = (dy/dt)/(dx/dt) = 1/t = 1/5 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "dx/dt = 12t and dy/dt = 12, so dy/dx = 1/t = 1/5."
+        ],
+        "hi": [
+          "dy/dx = (dy/dt)/(dx/dt) = 1/t = 1/5 प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-continuity-and-differentiability_Q112": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Each distinct linear modulus |x − k| creates a corner at x = k, giving 3 non-differentiable points.",
+        "hi": "प्रत्येक |x − k| पद x = k पर एक कोना बनाता है, अतः कुल 3 बिंदुओं पर अवकलनीय नहीं है।"
+      },
+      "steps": {
+        "en": [
+          "Each distinct linear modulus |x − k| creates a corner at x = k, giving 3 non-differentiable points."
+        ],
+        "hi": [
+          "प्रत्येक |x − k| पद x = k पर एक कोना बनाता है, अतः कुल 3 बिंदुओं पर अवकलनीय नहीं है।"
+        ]
+      }
+    },
+    "maths-continuity-and-differentiability_Q113": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Differentiating gives 4x + 8y(dy/dx) = 0 ⇒ dy/dx = −(2x)/(4y) = -1/2 at (1, 1).",
+        "hi": "अवकलन करने पर dy/dx = −(2x)/(4y) = -1/2 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Differentiating gives 4x + 8y(dy/dx) = 0 ⇒ dy/dx = −(2x)/(4y) = -1/2 at (1, 1)."
+        ],
+        "hi": [
+          "अवकलन करने पर dy/dx = −(2x)/(4y) = -1/2 प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-continuity-and-differentiability_Q114": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "lim_{x→15} (x + 15) = 2(15) = 30, which must equal f(15) for continuity.",
+        "hi": "x = 15 पर सीमा (x + 15) = 30 है, अतः सांतत्य के लिए f(15) = 30 होना चाहिए।"
+      },
+      "steps": {
+        "en": [
+          "lim_{x→15} (x + 15) = 2(15) = 30, which must equal f(15) for continuity."
+        ],
+        "hi": [
+          "x = 15 पर सीमा (x + 15) = 30 है, अतः सांतत्य के लिए f(15) = 30 होना चाहिए।"
+        ]
+      }
+    },
+    "maths-continuity-and-differentiability_Q115": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Equating LHL and RHL at x = 1: 5(1) + 3 = m(1²) + 3 ⇒ m = 5.",
+        "hi": "x = 1 पर LHL = RHL रखने से m = 5 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Equating LHL and RHL at x = 1: 5(1) + 3 = m(1²) + 3 ⇒ m = 5."
+        ],
+        "hi": [
+          "x = 1 पर LHL = RHL रखने से m = 5 प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-continuity-and-differentiability_Q116": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "f'(x) = 3(5x + 1)^2 · 5; at x = 0, f'(0) = 3·5·1^2 = 15.",
+        "hi": "श्रृंखला नियम से f'(0) = 3·5·1^2 = 15 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "f'(x) = 3(5x + 1)^2 · 5; at x = 0, f'(0) = 3·5·1^2 = 15."
+        ],
+        "hi": [
+          "श्रृंखला नियम से f'(0) = 3·5·1^2 = 15 प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-continuity-and-differentiability_Q117": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "For any quadratic, MVT point is the midpoint c = (2 + 10)/2 = 6.",
+        "hi": "द्विघात फलन के लिए माध्य-मान बिंदु मध्यबिंदु c = (2 + 10)/2 = 6 होता है।"
+      },
+      "steps": {
+        "en": [
+          "For any quadratic, MVT point is the midpoint c = (2 + 10)/2 = 6."
+        ],
+        "hi": [
+          "द्विघात फलन के लिए माध्य-मान बिंदु मध्यबिंदु c = (2 + 10)/2 = 6 होता है।"
+        ]
+      }
+    },
+    "maths-continuity-and-differentiability_Q118": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "y' = 5e^(5x) and y'' = 25e^(5x); at x = 0, y''(0) = 25.",
+        "hi": "y''(x) = 25e^(5x), अतः x = 0 पर y''(0) = 25।"
+      },
+      "steps": {
+        "en": [
+          "y' = 5e^(5x) and y'' = 25e^(5x); at x = 0, y''(0) = 25."
+        ],
+        "hi": [
+          "y''(x) = 25e^(5x), अतः x = 0 पर y''(0) = 25।"
+        ]
+      }
+    },
+    "maths-continuity-and-differentiability_Q119": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "dx/dt = 4t and dy/dt = 4, so dy/dx = 1/t = 1/5.",
+        "hi": "dy/dx = (dy/dt)/(dx/dt) = 1/t = 1/5 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "dx/dt = 4t and dy/dt = 4, so dy/dx = 1/t = 1/5."
+        ],
+        "hi": [
+          "dy/dx = (dy/dt)/(dx/dt) = 1/t = 1/5 प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-continuity-and-differentiability_Q120": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Each distinct linear modulus |x − k| creates a corner at x = k, giving 6 non-differentiable points.",
+        "hi": "प्रत्येक |x − k| पद x = k पर एक कोना बनाता है, अतः कुल 6 बिंदुओं पर अवकलनीय नहीं है।"
+      },
+      "steps": {
+        "en": [
+          "Each distinct linear modulus |x − k| creates a corner at x = k, giving 6 non-differentiable points."
+        ],
+        "hi": [
+          "प्रत्येक |x − k| पद x = k पर एक कोना बनाता है, अतः कुल 6 बिंदुओं पर अवकलनीय नहीं है।"
+        ]
+      }
+    },
+    "maths-continuity-and-differentiability_Q121": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Differentiating gives 8x + 8y(dy/dx) = 0 ⇒ dy/dx = −(4x)/(4y) = -1 at (1, 1).",
+        "hi": "अवकलन करने पर dy/dx = −(4x)/(4y) = -1 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Differentiating gives 8x + 8y(dy/dx) = 0 ⇒ dy/dx = −(4x)/(4y) = -1 at (1, 1)."
+        ],
+        "hi": [
+          "अवकलन करने पर dy/dx = −(4x)/(4y) = -1 प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-continuity-and-differentiability_Q122": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "lim_{x→11} (x + 11) = 2(11) = 22, which must equal f(11) for continuity.",
+        "hi": "x = 11 पर सीमा (x + 11) = 22 है, अतः सांतत्य के लिए f(11) = 22 होना चाहिए।"
+      },
+      "steps": {
+        "en": [
+          "lim_{x→11} (x + 11) = 2(11) = 22, which must equal f(11) for continuity."
+        ],
+        "hi": [
+          "x = 11 पर सीमा (x + 11) = 22 है, अतः सांतत्य के लिए f(11) = 22 होना चाहिए।"
+        ]
+      }
+    },
+    "maths-continuity-and-differentiability_Q123": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Equating LHL and RHL at x = 1: 5(1) + 2 = m(1²) + 2 ⇒ m = 5.",
+        "hi": "x = 1 पर LHL = RHL रखने से m = 5 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Equating LHL and RHL at x = 1: 5(1) + 2 = m(1²) + 2 ⇒ m = 5."
+        ],
+        "hi": [
+          "x = 1 पर LHL = RHL रखने से m = 5 प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-continuity-and-differentiability_Q124": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "f'(x) = 5(5x + 3)^4 · 5; at x = 0, f'(0) = 5·5·3^4 = 2025.",
+        "hi": "श्रृंखला नियम से f'(0) = 5·5·3^4 = 2025 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "f'(x) = 5(5x + 3)^4 · 5; at x = 0, f'(0) = 5·5·3^4 = 2025."
+        ],
+        "hi": [
+          "श्रृंखला नियम से f'(0) = 5·5·3^4 = 2025 प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-continuity-and-differentiability_Q125": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "For any quadratic, MVT point is the midpoint c = (5 + 13)/2 = 9.",
+        "hi": "द्विघात फलन के लिए माध्य-मान बिंदु मध्यबिंदु c = (5 + 13)/2 = 9 होता है।"
+      },
+      "steps": {
+        "en": [
+          "For any quadratic, MVT point is the midpoint c = (5 + 13)/2 = 9."
+        ],
+        "hi": [
+          "द्विघात फलन के लिए माध्य-मान बिंदु मध्यबिंदु c = (5 + 13)/2 = 9 होता है।"
+        ]
+      }
+    },
+    "maths-continuity-and-differentiability_Q126": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "y' = 5e^(5x) and y'' = 25e^(5x); at x = 0, y''(0) = 25.",
+        "hi": "y''(x) = 25e^(5x), अतः x = 0 पर y''(0) = 25।"
+      },
+      "steps": {
+        "en": [
+          "y' = 5e^(5x) and y'' = 25e^(5x); at x = 0, y''(0) = 25."
+        ],
+        "hi": [
+          "y''(x) = 25e^(5x), अतः x = 0 पर y''(0) = 25।"
+        ]
+      }
+    },
+    "maths-continuity-and-differentiability_Q127": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "dx/dt = 8t and dy/dt = 8, so dy/dx = 1/t = 1/5.",
+        "hi": "dy/dx = (dy/dt)/(dx/dt) = 1/t = 1/5 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "dx/dt = 8t and dy/dt = 8, so dy/dx = 1/t = 1/5."
+        ],
+        "hi": [
+          "dy/dx = (dy/dt)/(dx/dt) = 1/t = 1/5 प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-continuity-and-differentiability_Q128": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Each distinct linear modulus |x − k| creates a corner at x = k, giving 4 non-differentiable points.",
+        "hi": "प्रत्येक |x − k| पद x = k पर एक कोना बनाता है, अतः कुल 4 बिंदुओं पर अवकलनीय नहीं है।"
+      },
+      "steps": {
+        "en": [
+          "Each distinct linear modulus |x − k| creates a corner at x = k, giving 4 non-differentiable points."
+        ],
+        "hi": [
+          "प्रत्येक |x − k| पद x = k पर एक कोना बनाता है, अतः कुल 4 बिंदुओं पर अवकलनीय नहीं है।"
+        ]
+      }
+    },
+    "maths-continuity-and-differentiability_Q129": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Differentiating gives 12x + 8y(dy/dx) = 0 ⇒ dy/dx = −(6x)/(4y) = -3/2 at (1, 1).",
+        "hi": "अवकलन करने पर dy/dx = −(6x)/(4y) = -3/2 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Differentiating gives 12x + 8y(dy/dx) = 0 ⇒ dy/dx = −(6x)/(4y) = -3/2 at (1, 1)."
+        ],
+        "hi": [
+          "अवकलन करने पर dy/dx = −(6x)/(4y) = -3/2 प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-continuity-and-differentiability_Q130": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "lim_{x→19} (x + 19) = 2(19) = 38, which must equal f(19) for continuity.",
+        "hi": "x = 19 पर सीमा (x + 19) = 38 है, अतः सांतत्य के लिए f(19) = 38 होना चाहिए।"
+      },
+      "steps": {
+        "en": [
+          "lim_{x→19} (x + 19) = 2(19) = 38, which must equal f(19) for continuity."
+        ],
+        "hi": [
+          "x = 19 पर सीमा (x + 19) = 38 है, अतः सांतत्य के लिए f(19) = 38 होना चाहिए।"
+        ]
+      }
+    },
+    "maths-continuity-and-differentiability_Q131": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Equating LHL and RHL at x = 1: 5(1) + 1 = m(1²) + 1 ⇒ m = 5.",
+        "hi": "x = 1 पर LHL = RHL रखने से m = 5 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Equating LHL and RHL at x = 1: 5(1) + 1 = m(1²) + 1 ⇒ m = 5."
+        ],
+        "hi": [
+          "x = 1 पर LHL = RHL रखने से m = 5 प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-continuity-and-differentiability_Q132": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "f'(x) = 4(5x + 2)^3 · 5; at x = 0, f'(0) = 4·5·2^3 = 160.",
+        "hi": "श्रृंखला नियम से f'(0) = 4·5·2^3 = 160 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "f'(x) = 4(5x + 2)^3 · 5; at x = 0, f'(0) = 4·5·2^3 = 160."
+        ],
+        "hi": [
+          "श्रृंखला नियम से f'(0) = 4·5·2^3 = 160 प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-continuity-and-differentiability_Q133": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "For any quadratic, MVT point is the midpoint c = (3 + 11)/2 = 7.",
+        "hi": "द्विघात फलन के लिए माध्य-मान बिंदु मध्यबिंदु c = (3 + 11)/2 = 7 होता है।"
+      },
+      "steps": {
+        "en": [
+          "For any quadratic, MVT point is the midpoint c = (3 + 11)/2 = 7."
+        ],
+        "hi": [
+          "द्विघात फलन के लिए माध्य-मान बिंदु मध्यबिंदु c = (3 + 11)/2 = 7 होता है।"
+        ]
+      }
+    },
+    "maths-continuity-and-differentiability_Q134": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "y' = 5e^(5x) and y'' = 25e^(5x); at x = 0, y''(0) = 25.",
+        "hi": "y''(x) = 25e^(5x), अतः x = 0 पर y''(0) = 25।"
+      },
+      "steps": {
+        "en": [
+          "y' = 5e^(5x) and y'' = 25e^(5x); at x = 0, y''(0) = 25."
+        ],
+        "hi": [
+          "y''(x) = 25e^(5x), अतः x = 0 पर y''(0) = 25।"
+        ]
+      }
+    },
+    "maths-continuity-and-differentiability_Q135": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "dx/dt = 12t and dy/dt = 12, so dy/dx = 1/t = 1/5.",
+        "hi": "dy/dx = (dy/dt)/(dx/dt) = 1/t = 1/5 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "dx/dt = 12t and dy/dt = 12, so dy/dx = 1/t = 1/5."
+        ],
+        "hi": [
+          "dy/dx = (dy/dt)/(dx/dt) = 1/t = 1/5 प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-continuity-and-differentiability_Q136": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Each distinct linear modulus |x − k| creates a corner at x = k, giving 2 non-differentiable points.",
+        "hi": "प्रत्येक |x − k| पद x = k पर एक कोना बनाता है, अतः कुल 2 बिंदुओं पर अवकलनीय नहीं है।"
+      },
+      "steps": {
+        "en": [
+          "Each distinct linear modulus |x − k| creates a corner at x = k, giving 2 non-differentiable points."
+        ],
+        "hi": [
+          "प्रत्येक |x − k| पद x = k पर एक कोना बनाता है, अतः कुल 2 बिंदुओं पर अवकलनीय नहीं है।"
+        ]
+      }
+    },
+    "maths-continuity-and-differentiability_Q137": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Differentiating gives 4x + 8y(dy/dx) = 0 ⇒ dy/dx = −(2x)/(4y) = -1/2 at (1, 1).",
+        "hi": "अवकलन करने पर dy/dx = −(2x)/(4y) = -1/2 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Differentiating gives 4x + 8y(dy/dx) = 0 ⇒ dy/dx = −(2x)/(4y) = -1/2 at (1, 1)."
+        ],
+        "hi": [
+          "अवकलन करने पर dy/dx = −(2x)/(4y) = -1/2 प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-continuity-and-differentiability_Q138": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "lim_{x→15} (x + 15) = 2(15) = 30, which must equal f(15) for continuity.",
+        "hi": "x = 15 पर सीमा (x + 15) = 30 है, अतः सांतत्य के लिए f(15) = 30 होना चाहिए।"
+      },
+      "steps": {
+        "en": [
+          "lim_{x→15} (x + 15) = 2(15) = 30, which must equal f(15) for continuity."
+        ],
+        "hi": [
+          "x = 15 पर सीमा (x + 15) = 30 है, अतः सांतत्य के लिए f(15) = 30 होना चाहिए।"
+        ]
+      }
+    },
+    "maths-continuity-and-differentiability_Q139": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Equating LHL and RHL at x = 1: 5(1) + 3 = m(1²) + 3 ⇒ m = 5.",
+        "hi": "x = 1 पर LHL = RHL रखने से m = 5 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Equating LHL and RHL at x = 1: 5(1) + 3 = m(1²) + 3 ⇒ m = 5."
+        ],
+        "hi": [
+          "x = 1 पर LHL = RHL रखने से m = 5 प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-continuity-and-differentiability_Q140": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "f'(x) = 3(5x + 1)^2 · 5; at x = 0, f'(0) = 3·5·1^2 = 15.",
+        "hi": "श्रृंखला नियम से f'(0) = 3·5·1^2 = 15 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "f'(x) = 3(5x + 1)^2 · 5; at x = 0, f'(0) = 3·5·1^2 = 15."
+        ],
+        "hi": [
+          "श्रृंखला नियम से f'(0) = 3·5·1^2 = 15 प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-continuity-and-differentiability_Q141": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "For any quadratic, MVT point is the midpoint c = (1 + 9)/2 = 5.",
+        "hi": "द्विघात फलन के लिए माध्य-मान बिंदु मध्यबिंदु c = (1 + 9)/2 = 5 होता है।"
+      },
+      "steps": {
+        "en": [
+          "For any quadratic, MVT point is the midpoint c = (1 + 9)/2 = 5."
+        ],
+        "hi": [
+          "द्विघात फलन के लिए माध्य-मान बिंदु मध्यबिंदु c = (1 + 9)/2 = 5 होता है।"
+        ]
+      }
+    },
+    "maths-continuity-and-differentiability_Q142": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "y' = 5e^(5x) and y'' = 25e^(5x); at x = 0, y''(0) = 25.",
+        "hi": "y''(x) = 25e^(5x), अतः x = 0 पर y''(0) = 25।"
+      },
+      "steps": {
+        "en": [
+          "y' = 5e^(5x) and y'' = 25e^(5x); at x = 0, y''(0) = 25."
+        ],
+        "hi": [
+          "y''(x) = 25e^(5x), अतः x = 0 पर y''(0) = 25।"
+        ]
+      }
+    },
+    "maths-continuity-and-differentiability_Q143": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "dx/dt = 4t and dy/dt = 4, so dy/dx = 1/t = 1/5.",
+        "hi": "dy/dx = (dy/dt)/(dx/dt) = 1/t = 1/5 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "dx/dt = 4t and dy/dt = 4, so dy/dx = 1/t = 1/5."
+        ],
+        "hi": [
+          "dy/dx = (dy/dt)/(dx/dt) = 1/t = 1/5 प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-continuity-and-differentiability_Q144": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Each distinct linear modulus |x − k| creates a corner at x = k, giving 5 non-differentiable points.",
+        "hi": "प्रत्येक |x − k| पद x = k पर एक कोना बनाता है, अतः कुल 5 बिंदुओं पर अवकलनीय नहीं है।"
+      },
+      "steps": {
+        "en": [
+          "Each distinct linear modulus |x − k| creates a corner at x = k, giving 5 non-differentiable points."
+        ],
+        "hi": [
+          "प्रत्येक |x − k| पद x = k पर एक कोना बनाता है, अतः कुल 5 बिंदुओं पर अवकलनीय नहीं है।"
+        ]
+      }
+    },
+    "maths-continuity-and-differentiability_Q145": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Differentiating gives 8x + 8y(dy/dx) = 0 ⇒ dy/dx = −(4x)/(4y) = -1 at (1, 1).",
+        "hi": "अवकलन करने पर dy/dx = −(4x)/(4y) = -1 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Differentiating gives 8x + 8y(dy/dx) = 0 ⇒ dy/dx = −(4x)/(4y) = -1 at (1, 1)."
+        ],
+        "hi": [
+          "अवकलन करने पर dy/dx = −(4x)/(4y) = -1 प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-continuity-and-differentiability_Q146": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "lim_{x→11} (x + 11) = 2(11) = 22, which must equal f(11) for continuity.",
+        "hi": "x = 11 पर सीमा (x + 11) = 22 है, अतः सांतत्य के लिए f(11) = 22 होना चाहिए।"
+      },
+      "steps": {
+        "en": [
+          "lim_{x→11} (x + 11) = 2(11) = 22, which must equal f(11) for continuity."
+        ],
+        "hi": [
+          "x = 11 पर सीमा (x + 11) = 22 है, अतः सांतत्य के लिए f(11) = 22 होना चाहिए।"
+        ]
+      }
+    },
+    "maths-continuity-and-differentiability_Q147": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Equating LHL and RHL at x = 1: 5(1) + 2 = m(1²) + 2 ⇒ m = 5.",
+        "hi": "x = 1 पर LHL = RHL रखने से m = 5 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Equating LHL and RHL at x = 1: 5(1) + 2 = m(1²) + 2 ⇒ m = 5."
+        ],
+        "hi": [
+          "x = 1 पर LHL = RHL रखने से m = 5 प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-continuity-and-differentiability_Q148": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "f'(x) = 5(5x + 3)^4 · 5; at x = 0, f'(0) = 5·5·3^4 = 2025.",
+        "hi": "श्रृंखला नियम से f'(0) = 5·5·3^4 = 2025 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "f'(x) = 5(5x + 3)^4 · 5; at x = 0, f'(0) = 5·5·3^4 = 2025."
+        ],
+        "hi": [
+          "श्रृंखला नियम से f'(0) = 5·5·3^4 = 2025 प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-continuity-and-differentiability_Q149": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "For any quadratic, MVT point is the midpoint c = (4 + 12)/2 = 8.",
+        "hi": "द्विघात फलन के लिए माध्य-मान बिंदु मध्यबिंदु c = (4 + 12)/2 = 8 होता है।"
+      },
+      "steps": {
+        "en": [
+          "For any quadratic, MVT point is the midpoint c = (4 + 12)/2 = 8."
+        ],
+        "hi": [
+          "द्विघात फलन के लिए माध्य-मान बिंदु मध्यबिंदु c = (4 + 12)/2 = 8 होता है।"
+        ]
+      }
+    },
+    "maths-continuity-and-differentiability_Q150": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "y' = 5e^(5x) and y'' = 25e^(5x); at x = 0, y''(0) = 25.",
+        "hi": "y''(x) = 25e^(5x), अतः x = 0 पर y''(0) = 25।"
+      },
+      "steps": {
+        "en": [
+          "y' = 5e^(5x) and y'' = 25e^(5x); at x = 0, y''(0) = 25."
+        ],
+        "hi": [
+          "y''(x) = 25e^(5x), अतः x = 0 पर y''(0) = 25।"
+        ]
+      }
+    },
+    "maths-continuity-and-differentiability_Q151": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "dy/dx = cot(t/2). Differentiating w.r.t. x: d²y/dx² = [−(1/2)csc²(t/2)] / [1(1 − cos t)] = −1/[4·1 sin⁴(t/2)]. At t = π/2, sin⁴(π/4) = 1/4 ⇒ −1.",
+        "hi": "dy/dx = cot(t/2) का x के सापेक्ष पुनः अवकलन करने पर d²y/dx² = −1/[4·1 sin⁴(t/2)] ⇒ t = π/2 पर −1।"
+      },
+      "steps": {
+        "en": [
+          "Compute dy/dx = cot(t/2).",
+          "Apply (d/dt(dy/dx)) / (dx/dt) at t = π/2 ⇒ −1."
+        ],
+        "hi": [
+          "dy/dx = cot(t/2) निकालकर पुनः x के सापेक्ष अवकलन करें।",
+          "मान = −1।"
+        ]
+      }
+    },
+    "maths-continuity-and-differentiability_Q152": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "⌊x⌋ is discontinuous (hence non-differentiable) at x = 1 and x = 2 in (0, 3). |x − 1| is also non-differentiable at x = 1. Thus the bad points in (0, 3) are {1, 2}, giving 2 points.",
+        "hi": "(0, 3) में ⌊x⌋, x = 1 और 2 पर असंतत है तथा |x − 1|, x = 1 पर अनवकलनीय है। अतः कुल 2 बिंदु {1, 2} हैं।"
+      },
+      "steps": {
+        "en": [
+          "List integer points of ⌊x⌋ in (0, 3): {1, 2}.",
+          "Check overlap with kink of |x−1| at x = 1 ⇒ 2 points."
+        ],
+        "hi": [
+          "(0, 3) में ⌊x⌋ के असंतत बिंदु {1, 2} गिनें।",
+          "कुल बिंदु = 2।"
+        ]
+      }
+    },
+    "maths-continuity-and-differentiability_Q153": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "dx/dt = 8t and dy/dt = 8, so dy/dx = 1/t = 1/5.",
+        "hi": "dy/dx = (dy/dt)/(dx/dt) = 1/t = 1/5 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "dx/dt = 8t and dy/dt = 8, so dy/dx = 1/t = 1/5."
+        ],
+        "hi": [
+          "dy/dx = (dy/dt)/(dx/dt) = 1/t = 1/5 प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-continuity-and-differentiability_Q154": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Each distinct linear modulus |x − k| creates a corner at x = k, giving 3 non-differentiable points.",
+        "hi": "प्रत्येक |x − k| पद x = k पर एक कोना बनाता है, अतः कुल 3 बिंदुओं पर अवकलनीय नहीं है।"
+      },
+      "steps": {
+        "en": [
+          "Each distinct linear modulus |x − k| creates a corner at x = k, giving 3 non-differentiable points."
+        ],
+        "hi": [
+          "प्रत्येक |x − k| पद x = k पर एक कोना बनाता है, अतः कुल 3 बिंदुओं पर अवकलनीय नहीं है।"
+        ]
+      }
+    },
+    "maths-continuity-and-differentiability_Q155": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Differentiating gives 12x + 10y(dy/dx) = 0 ⇒ dy/dx = −(6x)/(5y) = -6/5 at (1, 1).",
+        "hi": "अवकलन करने पर dy/dx = −(6x)/(5y) = -6/5 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Differentiating gives 12x + 10y(dy/dx) = 0 ⇒ dy/dx = −(6x)/(5y) = -6/5 at (1, 1)."
+        ],
+        "hi": [
+          "अवकलन करने पर dy/dx = −(6x)/(5y) = -6/5 प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-continuity-and-differentiability_Q156": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "lim_{x→13} (x + 13) = 2(13) = 26, which must equal f(13) for continuity.",
+        "hi": "x = 13 पर सीमा (x + 13) = 26 है, अतः सांतत्य के लिए f(13) = 26 होना चाहिए।"
+      },
+      "steps": {
+        "en": [
+          "lim_{x→13} (x + 13) = 2(13) = 26, which must equal f(13) for continuity."
+        ],
+        "hi": [
+          "x = 13 पर सीमा (x + 13) = 26 है, अतः सांतत्य के लिए f(13) = 26 होना चाहिए।"
+        ]
+      }
+    },
+    "maths-continuity-and-differentiability_Q157": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Equating LHL and RHL at x = 1: 6(1) + 1 = m(1²) + 1 ⇒ m = 6.",
+        "hi": "x = 1 पर LHL = RHL रखने से m = 6 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Equating LHL and RHL at x = 1: 6(1) + 1 = m(1²) + 1 ⇒ m = 6."
+        ],
+        "hi": [
+          "x = 1 पर LHL = RHL रखने से m = 6 प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-continuity-and-differentiability_Q158": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "f'(x) = 4(6x + 2)^3 · 6; at x = 0, f'(0) = 4·6·2^3 = 192.",
+        "hi": "श्रृंखला नियम से f'(0) = 4·6·2^3 = 192 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "f'(x) = 4(6x + 2)^3 · 6; at x = 0, f'(0) = 4·6·2^3 = 192."
+        ],
+        "hi": [
+          "श्रृंखला नियम से f'(0) = 4·6·2^3 = 192 प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-continuity-and-differentiability_Q159": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "For any quadratic, MVT point is the midpoint c = (2 + 12)/2 = 7.",
+        "hi": "द्विघात फलन के लिए माध्य-मान बिंदु मध्यबिंदु c = (2 + 12)/2 = 7 होता है।"
+      },
+      "steps": {
+        "en": [
+          "For any quadratic, MVT point is the midpoint c = (2 + 12)/2 = 7."
+        ],
+        "hi": [
+          "द्विघात फलन के लिए माध्य-मान बिंदु मध्यबिंदु c = (2 + 12)/2 = 7 होता है।"
+        ]
+      }
+    },
+    "maths-continuity-and-differentiability_Q160": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "y' = 6e^(6x) and y'' = 36e^(6x); at x = 0, y''(0) = 36.",
+        "hi": "y''(x) = 36e^(6x), अतः x = 0 पर y''(0) = 36।"
+      },
+      "steps": {
+        "en": [
+          "y' = 6e^(6x) and y'' = 36e^(6x); at x = 0, y''(0) = 36."
+        ],
+        "hi": [
+          "y''(x) = 36e^(6x), अतः x = 0 पर y''(0) = 36।"
+        ]
+      }
+    },
+    "maths-continuity-and-differentiability_Q161": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "dx/dt = 12t and dy/dt = 12, so dy/dx = 1/t = 1/6.",
+        "hi": "dy/dx = (dy/dt)/(dx/dt) = 1/t = 1/6 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "dx/dt = 12t and dy/dt = 12, so dy/dx = 1/t = 1/6."
+        ],
+        "hi": [
+          "dy/dx = (dy/dt)/(dx/dt) = 1/t = 1/6 प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-continuity-and-differentiability_Q162": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Each distinct linear modulus |x − k| creates a corner at x = k, giving 6 non-differentiable points.",
+        "hi": "प्रत्येक |x − k| पद x = k पर एक कोना बनाता है, अतः कुल 6 बिंदुओं पर अवकलनीय नहीं है।"
+      },
+      "steps": {
+        "en": [
+          "Each distinct linear modulus |x − k| creates a corner at x = k, giving 6 non-differentiable points."
+        ],
+        "hi": [
+          "प्रत्येक |x − k| पद x = k पर एक कोना बनाता है, अतः कुल 6 बिंदुओं पर अवकलनीय नहीं है।"
+        ]
+      }
+    },
+    "maths-continuity-and-differentiability_Q163": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Differentiating gives 4x + 10y(dy/dx) = 0 ⇒ dy/dx = −(2x)/(5y) = -2/5 at (1, 1).",
+        "hi": "अवकलन करने पर dy/dx = −(2x)/(5y) = -2/5 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Differentiating gives 4x + 10y(dy/dx) = 0 ⇒ dy/dx = −(2x)/(5y) = -2/5 at (1, 1)."
+        ],
+        "hi": [
+          "अवकलन करने पर dy/dx = −(2x)/(5y) = -2/5 प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-continuity-and-differentiability_Q164": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "lim_{x→9} (x + 9) = 2(9) = 18, which must equal f(9) for continuity.",
+        "hi": "x = 9 पर सीमा (x + 9) = 18 है, अतः सांतत्य के लिए f(9) = 18 होना चाहिए।"
+      },
+      "steps": {
+        "en": [
+          "lim_{x→9} (x + 9) = 2(9) = 18, which must equal f(9) for continuity."
+        ],
+        "hi": [
+          "x = 9 पर सीमा (x + 9) = 18 है, अतः सांतत्य के लिए f(9) = 18 होना चाहिए।"
+        ]
+      }
+    },
+    "maths-continuity-and-differentiability_Q165": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Equating LHL and RHL at x = 1: 6(1) + 3 = m(1²) + 3 ⇒ m = 6.",
+        "hi": "x = 1 पर LHL = RHL रखने से m = 6 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Equating LHL and RHL at x = 1: 6(1) + 3 = m(1²) + 3 ⇒ m = 6."
+        ],
+        "hi": [
+          "x = 1 पर LHL = RHL रखने से m = 6 प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-continuity-and-differentiability_Q166": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "f'(x) = 3(6x + 1)^2 · 6; at x = 0, f'(0) = 3·6·1^2 = 18.",
+        "hi": "श्रृंखला नियम से f'(0) = 3·6·1^2 = 18 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "f'(x) = 3(6x + 1)^2 · 6; at x = 0, f'(0) = 3·6·1^2 = 18."
+        ],
+        "hi": [
+          "श्रृंखला नियम से f'(0) = 3·6·1^2 = 18 प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-continuity-and-differentiability_Q167": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "For any quadratic, MVT point is the midpoint c = (5 + 15)/2 = 10.",
+        "hi": "द्विघात फलन के लिए माध्य-मान बिंदु मध्यबिंदु c = (5 + 15)/2 = 10 होता है।"
+      },
+      "steps": {
+        "en": [
+          "For any quadratic, MVT point is the midpoint c = (5 + 15)/2 = 10."
+        ],
+        "hi": [
+          "द्विघात फलन के लिए माध्य-मान बिंदु मध्यबिंदु c = (5 + 15)/2 = 10 होता है।"
+        ]
+      }
+    },
+    "maths-continuity-and-differentiability_Q168": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "y' = 6e^(6x) and y'' = 36e^(6x); at x = 0, y''(0) = 36.",
+        "hi": "y''(x) = 36e^(6x), अतः x = 0 पर y''(0) = 36।"
+      },
+      "steps": {
+        "en": [
+          "y' = 6e^(6x) and y'' = 36e^(6x); at x = 0, y''(0) = 36."
+        ],
+        "hi": [
+          "y''(x) = 36e^(6x), अतः x = 0 पर y''(0) = 36।"
+        ]
+      }
+    },
+    "maths-continuity-and-differentiability_Q169": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "dx/dt = 4t and dy/dt = 4, so dy/dx = 1/t = 1/6.",
+        "hi": "dy/dx = (dy/dt)/(dx/dt) = 1/t = 1/6 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "dx/dt = 4t and dy/dt = 4, so dy/dx = 1/t = 1/6."
+        ],
+        "hi": [
+          "dy/dx = (dy/dt)/(dx/dt) = 1/t = 1/6 प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-continuity-and-differentiability_Q170": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Each distinct linear modulus |x − k| creates a corner at x = k, giving 4 non-differentiable points.",
+        "hi": "प्रत्येक |x − k| पद x = k पर एक कोना बनाता है, अतः कुल 4 बिंदुओं पर अवकलनीय नहीं है।"
+      },
+      "steps": {
+        "en": [
+          "Each distinct linear modulus |x − k| creates a corner at x = k, giving 4 non-differentiable points."
+        ],
+        "hi": [
+          "प्रत्येक |x − k| पद x = k पर एक कोना बनाता है, अतः कुल 4 बिंदुओं पर अवकलनीय नहीं है।"
+        ]
+      }
+    },
+    "maths-continuity-and-differentiability_Q171": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Differentiating gives 8x + 10y(dy/dx) = 0 ⇒ dy/dx = −(4x)/(5y) = -4/5 at (1, 1).",
+        "hi": "अवकलन करने पर dy/dx = −(4x)/(5y) = -4/5 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Differentiating gives 8x + 10y(dy/dx) = 0 ⇒ dy/dx = −(4x)/(5y) = -4/5 at (1, 1)."
+        ],
+        "hi": [
+          "अवकलन करने पर dy/dx = −(4x)/(5y) = -4/5 प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-continuity-and-differentiability_Q172": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "lim_{x→5} (x + 5) = 2(5) = 10, which must equal f(5) for continuity.",
+        "hi": "x = 5 पर सीमा (x + 5) = 10 है, अतः सांतत्य के लिए f(5) = 10 होना चाहिए।"
+      },
+      "steps": {
+        "en": [
+          "lim_{x→5} (x + 5) = 2(5) = 10, which must equal f(5) for continuity."
+        ],
+        "hi": [
+          "x = 5 पर सीमा (x + 5) = 10 है, अतः सांतत्य के लिए f(5) = 10 होना चाहिए।"
+        ]
+      }
+    },
+    "maths-continuity-and-differentiability_Q173": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Equating LHL and RHL at x = 1: 6(1) + 2 = m(1²) + 2 ⇒ m = 6.",
+        "hi": "x = 1 पर LHL = RHL रखने से m = 6 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Equating LHL and RHL at x = 1: 6(1) + 2 = m(1²) + 2 ⇒ m = 6."
+        ],
+        "hi": [
+          "x = 1 पर LHL = RHL रखने से m = 6 प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-continuity-and-differentiability_Q174": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "f'(x) = 5(6x + 3)^4 · 6; at x = 0, f'(0) = 5·6·3^4 = 2430.",
+        "hi": "श्रृंखला नियम से f'(0) = 5·6·3^4 = 2430 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "f'(x) = 5(6x + 3)^4 · 6; at x = 0, f'(0) = 5·6·3^4 = 2430."
+        ],
+        "hi": [
+          "श्रृंखला नियम से f'(0) = 5·6·3^4 = 2430 प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-continuity-and-differentiability_Q175": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "For any quadratic, MVT point is the midpoint c = (3 + 13)/2 = 8.",
+        "hi": "द्विघात फलन के लिए माध्य-मान बिंदु मध्यबिंदु c = (3 + 13)/2 = 8 होता है।"
+      },
+      "steps": {
+        "en": [
+          "For any quadratic, MVT point is the midpoint c = (3 + 13)/2 = 8."
+        ],
+        "hi": [
+          "द्विघात फलन के लिए माध्य-मान बिंदु मध्यबिंदु c = (3 + 13)/2 = 8 होता है।"
+        ]
+      }
+    },
+    "maths-continuity-and-differentiability_Q176": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "y' = 6e^(6x) and y'' = 36e^(6x); at x = 0, y''(0) = 36.",
+        "hi": "y''(x) = 36e^(6x), अतः x = 0 पर y''(0) = 36।"
+      },
+      "steps": {
+        "en": [
+          "y' = 6e^(6x) and y'' = 36e^(6x); at x = 0, y''(0) = 36."
+        ],
+        "hi": [
+          "y''(x) = 36e^(6x), अतः x = 0 पर y''(0) = 36।"
+        ]
+      }
+    },
+    "maths-continuity-and-differentiability_Q177": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "dx/dt = 8t and dy/dt = 8, so dy/dx = 1/t = 1/6.",
+        "hi": "dy/dx = (dy/dt)/(dx/dt) = 1/t = 1/6 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "dx/dt = 8t and dy/dt = 8, so dy/dx = 1/t = 1/6."
+        ],
+        "hi": [
+          "dy/dx = (dy/dt)/(dx/dt) = 1/t = 1/6 प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-continuity-and-differentiability_Q178": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Each distinct linear modulus |x − k| creates a corner at x = k, giving 2 non-differentiable points.",
+        "hi": "प्रत्येक |x − k| पद x = k पर एक कोना बनाता है, अतः कुल 2 बिंदुओं पर अवकलनीय नहीं है।"
+      },
+      "steps": {
+        "en": [
+          "Each distinct linear modulus |x − k| creates a corner at x = k, giving 2 non-differentiable points."
+        ],
+        "hi": [
+          "प्रत्येक |x − k| पद x = k पर एक कोना बनाता है, अतः कुल 2 बिंदुओं पर अवकलनीय नहीं है।"
+        ]
+      }
+    },
+    "maths-continuity-and-differentiability_Q179": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Differentiating gives 12x + 10y(dy/dx) = 0 ⇒ dy/dx = −(6x)/(5y) = -6/5 at (1, 1).",
+        "hi": "अवकलन करने पर dy/dx = −(6x)/(5y) = -6/5 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Differentiating gives 12x + 10y(dy/dx) = 0 ⇒ dy/dx = −(6x)/(5y) = -6/5 at (1, 1)."
+        ],
+        "hi": [
+          "अवकलन करने पर dy/dx = −(6x)/(5y) = -6/5 प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-continuity-and-differentiability_Q180": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "lim_{x→13} (x + 13) = 2(13) = 26, which must equal f(13) for continuity.",
+        "hi": "x = 13 पर सीमा (x + 13) = 26 है, अतः सांतत्य के लिए f(13) = 26 होना चाहिए।"
+      },
+      "steps": {
+        "en": [
+          "lim_{x→13} (x + 13) = 2(13) = 26, which must equal f(13) for continuity."
+        ],
+        "hi": [
+          "x = 13 पर सीमा (x + 13) = 26 है, अतः सांतत्य के लिए f(13) = 26 होना चाहिए।"
+        ]
+      }
+    },
+    "maths-continuity-and-differentiability_Q181": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Equating LHL and RHL at x = 1: 6(1) + 1 = m(1²) + 1 ⇒ m = 6.",
+        "hi": "x = 1 पर LHL = RHL रखने से m = 6 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Equating LHL and RHL at x = 1: 6(1) + 1 = m(1²) + 1 ⇒ m = 6."
+        ],
+        "hi": [
+          "x = 1 पर LHL = RHL रखने से m = 6 प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-continuity-and-differentiability_Q182": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "f'(x) = 4(6x + 2)^3 · 6; at x = 0, f'(0) = 4·6·2^3 = 192.",
+        "hi": "श्रृंखला नियम से f'(0) = 4·6·2^3 = 192 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "f'(x) = 4(6x + 2)^3 · 6; at x = 0, f'(0) = 4·6·2^3 = 192."
+        ],
+        "hi": [
+          "श्रृंखला नियम से f'(0) = 4·6·2^3 = 192 प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-continuity-and-differentiability_Q183": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "For any quadratic, MVT point is the midpoint c = (1 + 11)/2 = 6.",
+        "hi": "द्विघात फलन के लिए माध्य-मान बिंदु मध्यबिंदु c = (1 + 11)/2 = 6 होता है।"
+      },
+      "steps": {
+        "en": [
+          "For any quadratic, MVT point is the midpoint c = (1 + 11)/2 = 6."
+        ],
+        "hi": [
+          "द्विघात फलन के लिए माध्य-मान बिंदु मध्यबिंदु c = (1 + 11)/2 = 6 होता है।"
+        ]
+      }
+    },
+    "maths-continuity-and-differentiability_Q184": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "y' = 6e^(6x) and y'' = 36e^(6x); at x = 0, y''(0) = 36.",
+        "hi": "y''(x) = 36e^(6x), अतः x = 0 पर y''(0) = 36।"
+      },
+      "steps": {
+        "en": [
+          "y' = 6e^(6x) and y'' = 36e^(6x); at x = 0, y''(0) = 36."
+        ],
+        "hi": [
+          "y''(x) = 36e^(6x), अतः x = 0 पर y''(0) = 36।"
+        ]
+      }
+    },
+    "maths-continuity-and-differentiability_Q185": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "dx/dt = 12t and dy/dt = 12, so dy/dx = 1/t = 1/6.",
+        "hi": "dy/dx = (dy/dt)/(dx/dt) = 1/t = 1/6 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "dx/dt = 12t and dy/dt = 12, so dy/dx = 1/t = 1/6."
+        ],
+        "hi": [
+          "dy/dx = (dy/dt)/(dx/dt) = 1/t = 1/6 प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-continuity-and-differentiability_Q186": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Each distinct linear modulus |x − k| creates a corner at x = k, giving 5 non-differentiable points.",
+        "hi": "प्रत्येक |x − k| पद x = k पर एक कोना बनाता है, अतः कुल 5 बिंदुओं पर अवकलनीय नहीं है।"
+      },
+      "steps": {
+        "en": [
+          "Each distinct linear modulus |x − k| creates a corner at x = k, giving 5 non-differentiable points."
+        ],
+        "hi": [
+          "प्रत्येक |x − k| पद x = k पर एक कोना बनाता है, अतः कुल 5 बिंदुओं पर अवकलनीय नहीं है।"
+        ]
+      }
+    },
+    "maths-continuity-and-differentiability_Q187": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Differentiating gives 4x + 10y(dy/dx) = 0 ⇒ dy/dx = −(2x)/(5y) = -2/5 at (1, 1).",
+        "hi": "अवकलन करने पर dy/dx = −(2x)/(5y) = -2/5 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Differentiating gives 4x + 10y(dy/dx) = 0 ⇒ dy/dx = −(2x)/(5y) = -2/5 at (1, 1)."
+        ],
+        "hi": [
+          "अवकलन करने पर dy/dx = −(2x)/(5y) = -2/5 प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-continuity-and-differentiability_Q188": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "lim_{x→9} (x + 9) = 2(9) = 18, which must equal f(9) for continuity.",
+        "hi": "x = 9 पर सीमा (x + 9) = 18 है, अतः सांतत्य के लिए f(9) = 18 होना चाहिए।"
+      },
+      "steps": {
+        "en": [
+          "lim_{x→9} (x + 9) = 2(9) = 18, which must equal f(9) for continuity."
+        ],
+        "hi": [
+          "x = 9 पर सीमा (x + 9) = 18 है, अतः सांतत्य के लिए f(9) = 18 होना चाहिए।"
+        ]
+      }
+    },
+    "maths-continuity-and-differentiability_Q189": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Equating LHL and RHL at x = 1: 6(1) + 3 = m(1²) + 3 ⇒ m = 6.",
+        "hi": "x = 1 पर LHL = RHL रखने से m = 6 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Equating LHL and RHL at x = 1: 6(1) + 3 = m(1²) + 3 ⇒ m = 6."
+        ],
+        "hi": [
+          "x = 1 पर LHL = RHL रखने से m = 6 प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-continuity-and-differentiability_Q190": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "f'(x) = 3(6x + 1)^2 · 6; at x = 0, f'(0) = 3·6·1^2 = 18.",
+        "hi": "श्रृंखला नियम से f'(0) = 3·6·1^2 = 18 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "f'(x) = 3(6x + 1)^2 · 6; at x = 0, f'(0) = 3·6·1^2 = 18."
+        ],
+        "hi": [
+          "श्रृंखला नियम से f'(0) = 3·6·1^2 = 18 प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-continuity-and-differentiability_Q191": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "For any quadratic, MVT point is the midpoint c = (4 + 14)/2 = 9.",
+        "hi": "द्विघात फलन के लिए माध्य-मान बिंदु मध्यबिंदु c = (4 + 14)/2 = 9 होता है।"
+      },
+      "steps": {
+        "en": [
+          "For any quadratic, MVT point is the midpoint c = (4 + 14)/2 = 9."
+        ],
+        "hi": [
+          "द्विघात फलन के लिए माध्य-मान बिंदु मध्यबिंदु c = (4 + 14)/2 = 9 होता है।"
+        ]
+      }
+    },
+    "maths-continuity-and-differentiability_Q192": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "y' = 6e^(6x) and y'' = 36e^(6x); at x = 0, y''(0) = 36.",
+        "hi": "y''(x) = 36e^(6x), अतः x = 0 पर y''(0) = 36।"
+      },
+      "steps": {
+        "en": [
+          "y' = 6e^(6x) and y'' = 36e^(6x); at x = 0, y''(0) = 36."
+        ],
+        "hi": [
+          "y''(x) = 36e^(6x), अतः x = 0 पर y''(0) = 36।"
+        ]
+      }
+    },
+    "maths-continuity-and-differentiability_Q193": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "dx/dt = 4t and dy/dt = 4, so dy/dx = 1/t = 1/6.",
+        "hi": "dy/dx = (dy/dt)/(dx/dt) = 1/t = 1/6 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "dx/dt = 4t and dy/dt = 4, so dy/dx = 1/t = 1/6."
+        ],
+        "hi": [
+          "dy/dx = (dy/dt)/(dx/dt) = 1/t = 1/6 प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-continuity-and-differentiability_Q194": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Each distinct linear modulus |x − k| creates a corner at x = k, giving 3 non-differentiable points.",
+        "hi": "प्रत्येक |x − k| पद x = k पर एक कोना बनाता है, अतः कुल 3 बिंदुओं पर अवकलनीय नहीं है।"
+      },
+      "steps": {
+        "en": [
+          "Each distinct linear modulus |x − k| creates a corner at x = k, giving 3 non-differentiable points."
+        ],
+        "hi": [
+          "प्रत्येक |x − k| पद x = k पर एक कोना बनाता है, अतः कुल 3 बिंदुओं पर अवकलनीय नहीं है।"
+        ]
+      }
+    },
+    "maths-continuity-and-differentiability_Q195": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Differentiating gives 8x + 10y(dy/dx) = 0 ⇒ dy/dx = −(4x)/(5y) = -4/5 at (1, 1).",
+        "hi": "अवकलन करने पर dy/dx = −(4x)/(5y) = -4/5 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Differentiating gives 8x + 10y(dy/dx) = 0 ⇒ dy/dx = −(4x)/(5y) = -4/5 at (1, 1)."
+        ],
+        "hi": [
+          "अवकलन करने पर dy/dx = −(4x)/(5y) = -4/5 प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-continuity-and-differentiability_Q196": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "lim_{x→5} (x + 5) = 2(5) = 10, which must equal f(5) for continuity.",
+        "hi": "x = 5 पर सीमा (x + 5) = 10 है, अतः सांतत्य के लिए f(5) = 10 होना चाहिए।"
+      },
+      "steps": {
+        "en": [
+          "lim_{x→5} (x + 5) = 2(5) = 10, which must equal f(5) for continuity."
+        ],
+        "hi": [
+          "x = 5 पर सीमा (x + 5) = 10 है, अतः सांतत्य के लिए f(5) = 10 होना चाहिए।"
+        ]
+      }
+    },
+    "maths-continuity-and-differentiability_Q197": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Equating LHL and RHL at x = 1: 6(1) + 2 = m(1²) + 2 ⇒ m = 6.",
+        "hi": "x = 1 पर LHL = RHL रखने से m = 6 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Equating LHL and RHL at x = 1: 6(1) + 2 = m(1²) + 2 ⇒ m = 6."
+        ],
+        "hi": [
+          "x = 1 पर LHL = RHL रखने से m = 6 प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-continuity-and-differentiability_Q198": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "f'(x) = 5(6x + 3)^4 · 6; at x = 0, f'(0) = 5·6·3^4 = 2430.",
+        "hi": "श्रृंखला नियम से f'(0) = 5·6·3^4 = 2430 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "f'(x) = 5(6x + 3)^4 · 6; at x = 0, f'(0) = 5·6·3^4 = 2430."
+        ],
+        "hi": [
+          "श्रृंखला नियम से f'(0) = 5·6·3^4 = 2430 प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-continuity-and-differentiability_Q199": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "For any quadratic, MVT point is the midpoint c = (2 + 12)/2 = 7.",
+        "hi": "द्विघात फलन के लिए माध्य-मान बिंदु मध्यबिंदु c = (2 + 12)/2 = 7 होता है।"
+      },
+      "steps": {
+        "en": [
+          "For any quadratic, MVT point is the midpoint c = (2 + 12)/2 = 7."
+        ],
+        "hi": [
+          "द्विघात फलन के लिए माध्य-मान बिंदु मध्यबिंदु c = (2 + 12)/2 = 7 होता है।"
+        ]
+      }
+    },
+    "maths-continuity-and-differentiability_Q200": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "y' = 6e^(6x) and y'' = 36e^(6x); at x = 0, y''(0) = 36.",
+        "hi": "y''(x) = 36e^(6x), अतः x = 0 पर y''(0) = 36।"
+      },
+      "steps": {
+        "en": [
+          "y' = 6e^(6x) and y'' = 36e^(6x); at x = 0, y''(0) = 36."
+        ],
+        "hi": [
+          "y''(x) = 36e^(6x), अतः x = 0 पर y''(0) = 36।"
+        ]
+      }
+    },
+    "maths-continuity-and-differentiability_Q201": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "dx/dt = 8t and dy/dt = 8, so dy/dx = 1/t = 1/7.",
+        "hi": "dy/dx = (dy/dt)/(dx/dt) = 1/t = 1/7 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "dx/dt = 8t and dy/dt = 8, so dy/dx = 1/t = 1/7."
+        ],
+        "hi": [
+          "dy/dx = (dy/dt)/(dx/dt) = 1/t = 1/7 प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-continuity-and-differentiability_Q202": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Each distinct linear modulus |x − k| creates a corner at x = k, giving 6 non-differentiable points.",
+        "hi": "प्रत्येक |x − k| पद x = k पर एक कोना बनाता है, अतः कुल 6 बिंदुओं पर अवकलनीय नहीं है।"
+      },
+      "steps": {
+        "en": [
+          "Each distinct linear modulus |x − k| creates a corner at x = k, giving 6 non-differentiable points."
+        ],
+        "hi": [
+          "प्रत्येक |x − k| पद x = k पर एक कोना बनाता है, अतः कुल 6 बिंदुओं पर अवकलनीय नहीं है।"
+        ]
+      }
+    },
+    "maths-continuity-and-differentiability_Q203": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Differentiating gives 12x + 2y(dy/dx) = 0 ⇒ dy/dx = −(6x)/(1y) = -6 at (1, 1).",
+        "hi": "अवकलन करने पर dy/dx = −(6x)/(1y) = -6 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Differentiating gives 12x + 2y(dy/dx) = 0 ⇒ dy/dx = −(6x)/(1y) = -6 at (1, 1)."
+        ],
+        "hi": [
+          "अवकलन करने पर dy/dx = −(6x)/(1y) = -6 प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-continuity-and-differentiability_Q204": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "lim_{x→15} (x + 15) = 2(15) = 30, which must equal f(15) for continuity.",
+        "hi": "x = 15 पर सीमा (x + 15) = 30 है, अतः सांतत्य के लिए f(15) = 30 होना चाहिए।"
+      },
+      "steps": {
+        "en": [
+          "lim_{x→15} (x + 15) = 2(15) = 30, which must equal f(15) for continuity."
+        ],
+        "hi": [
+          "x = 15 पर सीमा (x + 15) = 30 है, अतः सांतत्य के लिए f(15) = 30 होना चाहिए।"
+        ]
+      }
+    },
+    "maths-continuity-and-differentiability_Q205": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Equating LHL and RHL at x = 1: 2(1) + 6 = m(1²) + 1 ⇒ m = 7.",
+        "hi": "x = 1 पर LHL = RHL रखने से m = 7 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Equating LHL and RHL at x = 1: 2(1) + 6 = m(1²) + 1 ⇒ m = 7."
+        ],
+        "hi": [
+          "x = 1 पर LHL = RHL रखने से m = 7 प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-continuity-and-differentiability_Q206": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "f'(x) = 4(2x + 2)^3 · 2; at x = 0, f'(0) = 4·2·2^3 = 64.",
+        "hi": "श्रृंखला नियम से f'(0) = 4·2·2^3 = 64 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "f'(x) = 4(2x + 2)^3 · 2; at x = 0, f'(0) = 4·2·2^3 = 64."
+        ],
+        "hi": [
+          "श्रृंखला नियम से f'(0) = 4·2·2^3 = 64 प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-continuity-and-differentiability_Q207": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "For any quadratic, MVT point is the midpoint c = (5 + 7)/2 = 6.",
+        "hi": "द्विघात फलन के लिए माध्य-मान बिंदु मध्यबिंदु c = (5 + 7)/2 = 6 होता है।"
+      },
+      "steps": {
+        "en": [
+          "For any quadratic, MVT point is the midpoint c = (5 + 7)/2 = 6."
+        ],
+        "hi": [
+          "द्विघात फलन के लिए माध्य-मान बिंदु मध्यबिंदु c = (5 + 7)/2 = 6 होता है।"
+        ]
+      }
+    },
+    "maths-continuity-and-differentiability_Q208": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "y' = 7e^(7x) and y'' = 49e^(7x); at x = 0, y''(0) = 49.",
+        "hi": "y''(x) = 49e^(7x), अतः x = 0 पर y''(0) = 49।"
+      },
+      "steps": {
+        "en": [
+          "y' = 7e^(7x) and y'' = 49e^(7x); at x = 0, y''(0) = 49."
+        ],
+        "hi": [
+          "y''(x) = 49e^(7x), अतः x = 0 पर y''(0) = 49।"
+        ]
+      }
+    },
+    "maths-continuity-and-differentiability_Q209": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "dx/dt = 12t and dy/dt = 12, so dy/dx = 1/t = 1/7.",
+        "hi": "dy/dx = (dy/dt)/(dx/dt) = 1/t = 1/7 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "dx/dt = 12t and dy/dt = 12, so dy/dx = 1/t = 1/7."
+        ],
+        "hi": [
+          "dy/dx = (dy/dt)/(dx/dt) = 1/t = 1/7 प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-continuity-and-differentiability_Q210": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Each distinct linear modulus |x − k| creates a corner at x = k, giving 4 non-differentiable points.",
+        "hi": "प्रत्येक |x − k| पद x = k पर एक कोना बनाता है, अतः कुल 4 बिंदुओं पर अवकलनीय नहीं है।"
+      },
+      "steps": {
+        "en": [
+          "Each distinct linear modulus |x − k| creates a corner at x = k, giving 4 non-differentiable points."
+        ],
+        "hi": [
+          "प्रत्येक |x − k| पद x = k पर एक कोना बनाता है, अतः कुल 4 बिंदुओं पर अवकलनीय नहीं है।"
+        ]
+      }
+    },
+    "maths-continuity-and-differentiability_Q211": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Differentiating gives 4x + 2y(dy/dx) = 0 ⇒ dy/dx = −(2x)/(1y) = -2 at (1, 1).",
+        "hi": "अवकलन करने पर dy/dx = −(2x)/(1y) = -2 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Differentiating gives 4x + 2y(dy/dx) = 0 ⇒ dy/dx = −(2x)/(1y) = -2 at (1, 1)."
+        ],
+        "hi": [
+          "अवकलन करने पर dy/dx = −(2x)/(1y) = -2 प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-continuity-and-differentiability_Q212": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "lim_{x→11} (x + 11) = 2(11) = 22, which must equal f(11) for continuity.",
+        "hi": "x = 11 पर सीमा (x + 11) = 22 है, अतः सांतत्य के लिए f(11) = 22 होना चाहिए।"
+      },
+      "steps": {
+        "en": [
+          "lim_{x→11} (x + 11) = 2(11) = 22, which must equal f(11) for continuity."
+        ],
+        "hi": [
+          "x = 11 पर सीमा (x + 11) = 22 है, अतः सांतत्य के लिए f(11) = 22 होना चाहिए।"
+        ]
+      }
+    },
+    "maths-continuity-and-differentiability_Q213": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Equating LHL and RHL at x = 1: 2(1) + 8 = m(1²) + 3 ⇒ m = 7.",
+        "hi": "x = 1 पर LHL = RHL रखने से m = 7 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Equating LHL and RHL at x = 1: 2(1) + 8 = m(1²) + 3 ⇒ m = 7."
+        ],
+        "hi": [
+          "x = 1 पर LHL = RHL रखने से m = 7 प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-continuity-and-differentiability_Q214": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "f'(x) = 3(2x + 1)^2 · 2; at x = 0, f'(0) = 3·2·1^2 = 6.",
+        "hi": "श्रृंखला नियम से f'(0) = 3·2·1^2 = 6 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "f'(x) = 3(2x + 1)^2 · 2; at x = 0, f'(0) = 3·2·1^2 = 6."
+        ],
+        "hi": [
+          "श्रृंखला नियम से f'(0) = 3·2·1^2 = 6 प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-continuity-and-differentiability_Q215": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "For any quadratic, MVT point is the midpoint c = (3 + 5)/2 = 4.",
+        "hi": "द्विघात फलन के लिए माध्य-मान बिंदु मध्यबिंदु c = (3 + 5)/2 = 4 होता है।"
+      },
+      "steps": {
+        "en": [
+          "For any quadratic, MVT point is the midpoint c = (3 + 5)/2 = 4."
+        ],
+        "hi": [
+          "द्विघात फलन के लिए माध्य-मान बिंदु मध्यबिंदु c = (3 + 5)/2 = 4 होता है।"
+        ]
+      }
+    },
+    "maths-continuity-and-differentiability_Q216": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "y' = 7e^(7x) and y'' = 49e^(7x); at x = 0, y''(0) = 49.",
+        "hi": "y''(x) = 49e^(7x), अतः x = 0 पर y''(0) = 49।"
+      },
+      "steps": {
+        "en": [
+          "y' = 7e^(7x) and y'' = 49e^(7x); at x = 0, y''(0) = 49."
+        ],
+        "hi": [
+          "y''(x) = 49e^(7x), अतः x = 0 पर y''(0) = 49।"
+        ]
+      }
+    },
+    "maths-continuity-and-differentiability_Q217": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "dx/dt = 4t and dy/dt = 4, so dy/dx = 1/t = 1/7.",
+        "hi": "dy/dx = (dy/dt)/(dx/dt) = 1/t = 1/7 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "dx/dt = 4t and dy/dt = 4, so dy/dx = 1/t = 1/7."
+        ],
+        "hi": [
+          "dy/dx = (dy/dt)/(dx/dt) = 1/t = 1/7 प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-continuity-and-differentiability_Q218": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Each distinct linear modulus |x − k| creates a corner at x = k, giving 2 non-differentiable points.",
+        "hi": "प्रत्येक |x − k| पद x = k पर एक कोना बनाता है, अतः कुल 2 बिंदुओं पर अवकलनीय नहीं है।"
+      },
+      "steps": {
+        "en": [
+          "Each distinct linear modulus |x − k| creates a corner at x = k, giving 2 non-differentiable points."
+        ],
+        "hi": [
+          "प्रत्येक |x − k| पद x = k पर एक कोना बनाता है, अतः कुल 2 बिंदुओं पर अवकलनीय नहीं है।"
+        ]
+      }
+    },
+    "maths-continuity-and-differentiability_Q219": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Differentiating gives 8x + 2y(dy/dx) = 0 ⇒ dy/dx = −(4x)/(1y) = -4 at (1, 1).",
+        "hi": "अवकलन करने पर dy/dx = −(4x)/(1y) = -4 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Differentiating gives 8x + 2y(dy/dx) = 0 ⇒ dy/dx = −(4x)/(1y) = -4 at (1, 1)."
+        ],
+        "hi": [
+          "अवकलन करने पर dy/dx = −(4x)/(1y) = -4 प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-continuity-and-differentiability_Q220": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "lim_{x→7} (x + 7) = 2(7) = 14, which must equal f(7) for continuity.",
+        "hi": "x = 7 पर सीमा (x + 7) = 14 है, अतः सांतत्य के लिए f(7) = 14 होना चाहिए।"
+      },
+      "steps": {
+        "en": [
+          "lim_{x→7} (x + 7) = 2(7) = 14, which must equal f(7) for continuity."
+        ],
+        "hi": [
+          "x = 7 पर सीमा (x + 7) = 14 है, अतः सांतत्य के लिए f(7) = 14 होना चाहिए।"
+        ]
+      }
+    },
+    "maths-continuity-and-differentiability_Q221": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Equating LHL and RHL at x = 1: 2(1) + 7 = m(1²) + 2 ⇒ m = 7.",
+        "hi": "x = 1 पर LHL = RHL रखने से m = 7 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Equating LHL and RHL at x = 1: 2(1) + 7 = m(1²) + 2 ⇒ m = 7."
+        ],
+        "hi": [
+          "x = 1 पर LHL = RHL रखने से m = 7 प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-continuity-and-differentiability_Q222": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "f'(x) = 5(2x + 3)^4 · 2; at x = 0, f'(0) = 5·2·3^4 = 810.",
+        "hi": "श्रृंखला नियम से f'(0) = 5·2·3^4 = 810 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "f'(x) = 5(2x + 3)^4 · 2; at x = 0, f'(0) = 5·2·3^4 = 810."
+        ],
+        "hi": [
+          "श्रृंखला नियम से f'(0) = 5·2·3^4 = 810 प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-continuity-and-differentiability_Q223": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "For any quadratic, MVT point is the midpoint c = (1 + 3)/2 = 2.",
+        "hi": "द्विघात फलन के लिए माध्य-मान बिंदु मध्यबिंदु c = (1 + 3)/2 = 2 होता है।"
+      },
+      "steps": {
+        "en": [
+          "For any quadratic, MVT point is the midpoint c = (1 + 3)/2 = 2."
+        ],
+        "hi": [
+          "द्विघात फलन के लिए माध्य-मान बिंदु मध्यबिंदु c = (1 + 3)/2 = 2 होता है।"
+        ]
+      }
+    },
+    "maths-continuity-and-differentiability_Q224": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "y' = 7e^(7x) and y'' = 49e^(7x); at x = 0, y''(0) = 49.",
+        "hi": "y''(x) = 49e^(7x), अतः x = 0 पर y''(0) = 49।"
+      },
+      "steps": {
+        "en": [
+          "y' = 7e^(7x) and y'' = 49e^(7x); at x = 0, y''(0) = 49."
+        ],
+        "hi": [
+          "y''(x) = 49e^(7x), अतः x = 0 पर y''(0) = 49।"
+        ]
+      }
+    },
+    "maths-continuity-and-differentiability_Q225": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "dx/dt = 8t and dy/dt = 8, so dy/dx = 1/t = 1/7.",
+        "hi": "dy/dx = (dy/dt)/(dx/dt) = 1/t = 1/7 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "dx/dt = 8t and dy/dt = 8, so dy/dx = 1/t = 1/7."
+        ],
+        "hi": [
+          "dy/dx = (dy/dt)/(dx/dt) = 1/t = 1/7 प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-continuity-and-differentiability_Q226": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "At x ≠ 0, f is not even continuous (rational and irrational sequences approach x² vs 0). At x = 0, |f(h) − f(0)|/|h| ≤ |h| → 0, so f'(0) = 0 exists!",
+        "hi": "x ≠ 0 पर f असंतत है, अतः अनवकलनीय है। x = 0 पर |f(h)/h| ≤ |h| → 0 होने से f'(0) = 0 का अस्तित्व है।"
+      },
+      "steps": {
+        "en": [
+          "Check continuity for x ≠ 0 (fails).",
+          "Compute difference quotient at x = 0: |f(h)/h| ≤ |h| → 0."
+        ],
+        "hi": [
+          "x ≠ 0 पर असांतत्य और x = 0 पर f'(0) = 0 की जाँच करें।",
+          "केवल x = 0 पर अवकलनीय है।"
+        ]
+      }
+    },
+    "maths-continuity-and-differentiability_Q227": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Write f(x) = (x − 1)^4(x + 1)^4. By Leibniz's rule at x = 1, only the term where all 4 derivatives hit (x − 1)^4 survives: 4! · (1 + 1)^4 = 2^4 · 4! = 384.",
+        "hi": "(x−1)^4(x+1)^4 पर लाइबनिट्ज़ नियम से x = 1 पर केवल 4! · 2^4 = 384 बचता है।"
+      },
+      "steps": {
+        "en": [
+          "Factor (x²−1)^n = (x−1)^n (x+1)^n.",
+          "Apply Leibniz rule at x = 1 ⇒ 2^4 · 4! = 384."
+        ],
+        "hi": [
+          "(x−1)^n (x+1)^n पर लाइबनिट्ज़ नियम लगाएँ।",
+          "मान = 384।"
+        ]
+      }
+    },
+    "maths-continuity-and-differentiability_Q228": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Each distinct linear modulus |x − k| creates a corner at x = k, giving 5 non-differentiable points.",
+        "hi": "प्रत्येक |x − k| पद x = k पर एक कोना बनाता है, अतः कुल 5 बिंदुओं पर अवकलनीय नहीं है।"
+      },
+      "steps": {
+        "en": [
+          "Each distinct linear modulus |x − k| creates a corner at x = k, giving 5 non-differentiable points."
+        ],
+        "hi": [
+          "प्रत्येक |x − k| पद x = k पर एक कोना बनाता है, अतः कुल 5 बिंदुओं पर अवकलनीय नहीं है।"
+        ]
+      }
+    },
+    "maths-continuity-and-differentiability_Q229": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Differentiating gives 12x + 2y(dy/dx) = 0 ⇒ dy/dx = −(6x)/(1y) = -6 at (1, 1).",
+        "hi": "अवकलन करने पर dy/dx = −(6x)/(1y) = -6 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Differentiating gives 12x + 2y(dy/dx) = 0 ⇒ dy/dx = −(6x)/(1y) = -6 at (1, 1)."
+        ],
+        "hi": [
+          "अवकलन करने पर dy/dx = −(6x)/(1y) = -6 प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-continuity-and-differentiability_Q230": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "lim_{x→15} (x + 15) = 2(15) = 30, which must equal f(15) for continuity.",
+        "hi": "x = 15 पर सीमा (x + 15) = 30 है, अतः सांतत्य के लिए f(15) = 30 होना चाहिए।"
+      },
+      "steps": {
+        "en": [
+          "lim_{x→15} (x + 15) = 2(15) = 30, which must equal f(15) for continuity."
+        ],
+        "hi": [
+          "x = 15 पर सीमा (x + 15) = 30 है, अतः सांतत्य के लिए f(15) = 30 होना चाहिए।"
+        ]
+      }
+    },
+    "maths-continuity-and-differentiability_Q231": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Equating LHL and RHL at x = 1: 2(1) + 6 = m(1²) + 1 ⇒ m = 7.",
+        "hi": "x = 1 पर LHL = RHL रखने से m = 7 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Equating LHL and RHL at x = 1: 2(1) + 6 = m(1²) + 1 ⇒ m = 7."
+        ],
+        "hi": [
+          "x = 1 पर LHL = RHL रखने से m = 7 प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-continuity-and-differentiability_Q232": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "f'(x) = 4(2x + 2)^3 · 2; at x = 0, f'(0) = 4·2·2^3 = 64.",
+        "hi": "श्रृंखला नियम से f'(0) = 4·2·2^3 = 64 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "f'(x) = 4(2x + 2)^3 · 2; at x = 0, f'(0) = 4·2·2^3 = 64."
+        ],
+        "hi": [
+          "श्रृंखला नियम से f'(0) = 4·2·2^3 = 64 प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-continuity-and-differentiability_Q233": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "For any quadratic, MVT point is the midpoint c = (4 + 6)/2 = 5.",
+        "hi": "द्विघात फलन के लिए माध्य-मान बिंदु मध्यबिंदु c = (4 + 6)/2 = 5 होता है।"
+      },
+      "steps": {
+        "en": [
+          "For any quadratic, MVT point is the midpoint c = (4 + 6)/2 = 5."
+        ],
+        "hi": [
+          "द्विघात फलन के लिए माध्य-मान बिंदु मध्यबिंदु c = (4 + 6)/2 = 5 होता है।"
+        ]
+      }
+    },
+    "maths-continuity-and-differentiability_Q234": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "y' = 7e^(7x) and y'' = 49e^(7x); at x = 0, y''(0) = 49.",
+        "hi": "y''(x) = 49e^(7x), अतः x = 0 पर y''(0) = 49।"
+      },
+      "steps": {
+        "en": [
+          "y' = 7e^(7x) and y'' = 49e^(7x); at x = 0, y''(0) = 49."
+        ],
+        "hi": [
+          "y''(x) = 49e^(7x), अतः x = 0 पर y''(0) = 49।"
+        ]
+      }
+    },
+    "maths-continuity-and-differentiability_Q235": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "dx/dt = 12t and dy/dt = 12, so dy/dx = 1/t = 1/7.",
+        "hi": "dy/dx = (dy/dt)/(dx/dt) = 1/t = 1/7 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "dx/dt = 12t and dy/dt = 12, so dy/dx = 1/t = 1/7."
+        ],
+        "hi": [
+          "dy/dx = (dy/dt)/(dx/dt) = 1/t = 1/7 प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-continuity-and-differentiability_Q236": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Each distinct linear modulus |x − k| creates a corner at x = k, giving 3 non-differentiable points.",
+        "hi": "प्रत्येक |x − k| पद x = k पर एक कोना बनाता है, अतः कुल 3 बिंदुओं पर अवकलनीय नहीं है।"
+      },
+      "steps": {
+        "en": [
+          "Each distinct linear modulus |x − k| creates a corner at x = k, giving 3 non-differentiable points."
+        ],
+        "hi": [
+          "प्रत्येक |x − k| पद x = k पर एक कोना बनाता है, अतः कुल 3 बिंदुओं पर अवकलनीय नहीं है।"
+        ]
+      }
+    },
+    "maths-continuity-and-differentiability_Q237": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Differentiating gives 4x + 2y(dy/dx) = 0 ⇒ dy/dx = −(2x)/(1y) = -2 at (1, 1).",
+        "hi": "अवकलन करने पर dy/dx = −(2x)/(1y) = -2 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Differentiating gives 4x + 2y(dy/dx) = 0 ⇒ dy/dx = −(2x)/(1y) = -2 at (1, 1)."
+        ],
+        "hi": [
+          "अवकलन करने पर dy/dx = −(2x)/(1y) = -2 प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-continuity-and-differentiability_Q238": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "lim_{x→11} (x + 11) = 2(11) = 22, which must equal f(11) for continuity.",
+        "hi": "x = 11 पर सीमा (x + 11) = 22 है, अतः सांतत्य के लिए f(11) = 22 होना चाहिए।"
+      },
+      "steps": {
+        "en": [
+          "lim_{x→11} (x + 11) = 2(11) = 22, which must equal f(11) for continuity."
+        ],
+        "hi": [
+          "x = 11 पर सीमा (x + 11) = 22 है, अतः सांतत्य के लिए f(11) = 22 होना चाहिए।"
+        ]
+      }
+    },
+    "maths-continuity-and-differentiability_Q239": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Equating LHL and RHL at x = 1: 2(1) + 8 = m(1²) + 3 ⇒ m = 7.",
+        "hi": "x = 1 पर LHL = RHL रखने से m = 7 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Equating LHL and RHL at x = 1: 2(1) + 8 = m(1²) + 3 ⇒ m = 7."
+        ],
+        "hi": [
+          "x = 1 पर LHL = RHL रखने से m = 7 प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-continuity-and-differentiability_Q240": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "f'(x) = 3(2x + 1)^2 · 2; at x = 0, f'(0) = 3·2·1^2 = 6.",
+        "hi": "श्रृंखला नियम से f'(0) = 3·2·1^2 = 6 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "f'(x) = 3(2x + 1)^2 · 2; at x = 0, f'(0) = 3·2·1^2 = 6."
+        ],
+        "hi": [
+          "श्रृंखला नियम से f'(0) = 3·2·1^2 = 6 प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-continuity-and-differentiability_Q241": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "For any quadratic, MVT point is the midpoint c = (2 + 4)/2 = 3.",
+        "hi": "द्विघात फलन के लिए माध्य-मान बिंदु मध्यबिंदु c = (2 + 4)/2 = 3 होता है।"
+      },
+      "steps": {
+        "en": [
+          "For any quadratic, MVT point is the midpoint c = (2 + 4)/2 = 3."
+        ],
+        "hi": [
+          "द्विघात फलन के लिए माध्य-मान बिंदु मध्यबिंदु c = (2 + 4)/2 = 3 होता है।"
+        ]
+      }
+    },
+    "maths-continuity-and-differentiability_Q242": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "y' = 7e^(7x) and y'' = 49e^(7x); at x = 0, y''(0) = 49.",
+        "hi": "y''(x) = 49e^(7x), अतः x = 0 पर y''(0) = 49।"
+      },
+      "steps": {
+        "en": [
+          "y' = 7e^(7x) and y'' = 49e^(7x); at x = 0, y''(0) = 49."
+        ],
+        "hi": [
+          "y''(x) = 49e^(7x), अतः x = 0 पर y''(0) = 49।"
+        ]
+      }
+    },
+    "maths-continuity-and-differentiability_Q243": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "dx/dt = 4t and dy/dt = 4, so dy/dx = 1/t = 1/7.",
+        "hi": "dy/dx = (dy/dt)/(dx/dt) = 1/t = 1/7 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "dx/dt = 4t and dy/dt = 4, so dy/dx = 1/t = 1/7."
+        ],
+        "hi": [
+          "dy/dx = (dy/dt)/(dx/dt) = 1/t = 1/7 प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-continuity-and-differentiability_Q244": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Each distinct linear modulus |x − k| creates a corner at x = k, giving 6 non-differentiable points.",
+        "hi": "प्रत्येक |x − k| पद x = k पर एक कोना बनाता है, अतः कुल 6 बिंदुओं पर अवकलनीय नहीं है।"
+      },
+      "steps": {
+        "en": [
+          "Each distinct linear modulus |x − k| creates a corner at x = k, giving 6 non-differentiable points."
+        ],
+        "hi": [
+          "प्रत्येक |x − k| पद x = k पर एक कोना बनाता है, अतः कुल 6 बिंदुओं पर अवकलनीय नहीं है।"
+        ]
+      }
+    },
+    "maths-continuity-and-differentiability_Q245": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Differentiating gives 8x + 2y(dy/dx) = 0 ⇒ dy/dx = −(4x)/(1y) = -4 at (1, 1).",
+        "hi": "अवकलन करने पर dy/dx = −(4x)/(1y) = -4 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Differentiating gives 8x + 2y(dy/dx) = 0 ⇒ dy/dx = −(4x)/(1y) = -4 at (1, 1)."
+        ],
+        "hi": [
+          "अवकलन करने पर dy/dx = −(4x)/(1y) = -4 प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-continuity-and-differentiability_Q246": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "lim_{x→7} (x + 7) = 2(7) = 14, which must equal f(7) for continuity.",
+        "hi": "x = 7 पर सीमा (x + 7) = 14 है, अतः सांतत्य के लिए f(7) = 14 होना चाहिए।"
+      },
+      "steps": {
+        "en": [
+          "lim_{x→7} (x + 7) = 2(7) = 14, which must equal f(7) for continuity."
+        ],
+        "hi": [
+          "x = 7 पर सीमा (x + 7) = 14 है, अतः सांतत्य के लिए f(7) = 14 होना चाहिए।"
+        ]
+      }
+    },
+    "maths-continuity-and-differentiability_Q247": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Equating LHL and RHL at x = 1: 2(1) + 7 = m(1²) + 2 ⇒ m = 7.",
+        "hi": "x = 1 पर LHL = RHL रखने से m = 7 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Equating LHL and RHL at x = 1: 2(1) + 7 = m(1²) + 2 ⇒ m = 7."
+        ],
+        "hi": [
+          "x = 1 पर LHL = RHL रखने से m = 7 प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-continuity-and-differentiability_Q248": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "f'(x) = 5(2x + 3)^4 · 2; at x = 0, f'(0) = 5·2·3^4 = 810.",
+        "hi": "श्रृंखला नियम से f'(0) = 5·2·3^4 = 810 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "f'(x) = 5(2x + 3)^4 · 2; at x = 0, f'(0) = 5·2·3^4 = 810."
+        ],
+        "hi": [
+          "श्रृंखला नियम से f'(0) = 5·2·3^4 = 810 प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-continuity-and-differentiability_Q249": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "For any quadratic, MVT point is the midpoint c = (5 + 7)/2 = 6.",
+        "hi": "द्विघात फलन के लिए माध्य-मान बिंदु मध्यबिंदु c = (5 + 7)/2 = 6 होता है।"
+      },
+      "steps": {
+        "en": [
+          "For any quadratic, MVT point is the midpoint c = (5 + 7)/2 = 6."
+        ],
+        "hi": [
+          "द्विघात फलन के लिए माध्य-मान बिंदु मध्यबिंदु c = (5 + 7)/2 = 6 होता है।"
+        ]
+      }
+    },
+    "maths-continuity-and-differentiability_Q250": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "y' = 5e^(5x) and y'' = 25e^(5x); at x = 0, y''(0) = 25.",
+        "hi": "y''(x) = 25e^(5x), अतः x = 0 पर y''(0) = 25।"
+      },
+      "steps": {
+        "en": [
+          "y' = 5e^(5x) and y'' = 25e^(5x); at x = 0, y''(0) = 25."
+        ],
+        "hi": [
+          "y''(x) = 25e^(5x), अतः x = 0 पर y''(0) = 25।"
+        ]
+      }
+    },
+    "maths-continuity-and-differentiability_Q251": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "dx/dt = 8t and dy/dt = 8, so dy/dx = 1/t = 1/8.",
+        "hi": "dy/dx = (dy/dt)/(dx/dt) = 1/t = 1/8 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "dx/dt = 8t and dy/dt = 8, so dy/dx = 1/t = 1/8."
+        ],
+        "hi": [
+          "dy/dx = (dy/dt)/(dx/dt) = 1/t = 1/8 प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-continuity-and-differentiability_Q252": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Each distinct linear modulus |x − k| creates a corner at x = k, giving 4 non-differentiable points.",
+        "hi": "प्रत्येक |x − k| पद x = k पर एक कोना बनाता है, अतः कुल 4 बिंदुओं पर अवकलनीय नहीं है।"
+      },
+      "steps": {
+        "en": [
+          "Each distinct linear modulus |x − k| creates a corner at x = k, giving 4 non-differentiable points."
+        ],
+        "hi": [
+          "प्रत्येक |x − k| पद x = k पर एक कोना बनाता है, अतः कुल 4 बिंदुओं पर अवकलनीय नहीं है।"
+        ]
+      }
+    },
+    "maths-continuity-and-differentiability_Q253": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Differentiating gives 12x + 4y(dy/dx) = 0 ⇒ dy/dx = −(6x)/(2y) = -3 at (1, 1).",
+        "hi": "अवकलन करने पर dy/dx = −(6x)/(2y) = -3 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Differentiating gives 12x + 4y(dy/dx) = 0 ⇒ dy/dx = −(6x)/(2y) = -3 at (1, 1)."
+        ],
+        "hi": [
+          "अवकलन करने पर dy/dx = −(6x)/(2y) = -3 प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-continuity-and-differentiability_Q254": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "lim_{x→17} (x + 17) = 2(17) = 34, which must equal f(17) for continuity.",
+        "hi": "x = 17 पर सीमा (x + 17) = 34 है, अतः सांतत्य के लिए f(17) = 34 होना चाहिए।"
+      },
+      "steps": {
+        "en": [
+          "lim_{x→17} (x + 17) = 2(17) = 34, which must equal f(17) for continuity."
+        ],
+        "hi": [
+          "x = 17 पर सीमा (x + 17) = 34 है, अतः सांतत्य के लिए f(17) = 34 होना चाहिए।"
+        ]
+      }
+    },
+    "maths-continuity-and-differentiability_Q255": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Equating LHL and RHL at x = 1: 3(1) + 0 = m(1²) + 1 ⇒ m = 2.",
+        "hi": "x = 1 पर LHL = RHL रखने से m = 2 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Equating LHL and RHL at x = 1: 3(1) + 0 = m(1²) + 1 ⇒ m = 2."
+        ],
+        "hi": [
+          "x = 1 पर LHL = RHL रखने से m = 2 प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-continuity-and-differentiability_Q256": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "f'(x) = 4(3x + 2)^3 · 3; at x = 0, f'(0) = 4·3·2^3 = 96.",
+        "hi": "श्रृंखला नियम से f'(0) = 4·3·2^3 = 96 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "f'(x) = 4(3x + 2)^3 · 3; at x = 0, f'(0) = 4·3·2^3 = 96."
+        ],
+        "hi": [
+          "श्रृंखला नियम से f'(0) = 4·3·2^3 = 96 प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-continuity-and-differentiability_Q257": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "For any quadratic, MVT point is the midpoint c = (3 + 7)/2 = 5.",
+        "hi": "द्विघात फलन के लिए माध्य-मान बिंदु मध्यबिंदु c = (3 + 7)/2 = 5 होता है।"
+      },
+      "steps": {
+        "en": [
+          "For any quadratic, MVT point is the midpoint c = (3 + 7)/2 = 5."
+        ],
+        "hi": [
+          "द्विघात फलन के लिए माध्य-मान बिंदु मध्यबिंदु c = (3 + 7)/2 = 5 होता है।"
+        ]
+      }
+    },
+    "maths-continuity-and-differentiability_Q258": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "y' = 5e^(5x) and y'' = 25e^(5x); at x = 0, y''(0) = 25.",
+        "hi": "y''(x) = 25e^(5x), अतः x = 0 पर y''(0) = 25।"
+      },
+      "steps": {
+        "en": [
+          "y' = 5e^(5x) and y'' = 25e^(5x); at x = 0, y''(0) = 25."
+        ],
+        "hi": [
+          "y''(x) = 25e^(5x), अतः x = 0 पर y''(0) = 25।"
+        ]
+      }
+    },
+    "maths-continuity-and-differentiability_Q259": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "dx/dt = 12t and dy/dt = 12, so dy/dx = 1/t = 1/8.",
+        "hi": "dy/dx = (dy/dt)/(dx/dt) = 1/t = 1/8 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "dx/dt = 12t and dy/dt = 12, so dy/dx = 1/t = 1/8."
+        ],
+        "hi": [
+          "dy/dx = (dy/dt)/(dx/dt) = 1/t = 1/8 प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-continuity-and-differentiability_Q260": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Each distinct linear modulus |x − k| creates a corner at x = k, giving 2 non-differentiable points.",
+        "hi": "प्रत्येक |x − k| पद x = k पर एक कोना बनाता है, अतः कुल 2 बिंदुओं पर अवकलनीय नहीं है।"
+      },
+      "steps": {
+        "en": [
+          "Each distinct linear modulus |x − k| creates a corner at x = k, giving 2 non-differentiable points."
+        ],
+        "hi": [
+          "प्रत्येक |x − k| पद x = k पर एक कोना बनाता है, अतः कुल 2 बिंदुओं पर अवकलनीय नहीं है।"
+        ]
+      }
+    },
+    "maths-continuity-and-differentiability_Q261": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Differentiating gives 4x + 4y(dy/dx) = 0 ⇒ dy/dx = −(2x)/(2y) = -1 at (1, 1).",
+        "hi": "अवकलन करने पर dy/dx = −(2x)/(2y) = -1 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Differentiating gives 4x + 4y(dy/dx) = 0 ⇒ dy/dx = −(2x)/(2y) = -1 at (1, 1)."
+        ],
+        "hi": [
+          "अवकलन करने पर dy/dx = −(2x)/(2y) = -1 प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-continuity-and-differentiability_Q262": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "lim_{x→13} (x + 13) = 2(13) = 26, which must equal f(13) for continuity.",
+        "hi": "x = 13 पर सीमा (x + 13) = 26 है, अतः सांतत्य के लिए f(13) = 26 होना चाहिए।"
+      },
+      "steps": {
+        "en": [
+          "lim_{x→13} (x + 13) = 2(13) = 26, which must equal f(13) for continuity."
+        ],
+        "hi": [
+          "x = 13 पर सीमा (x + 13) = 26 है, अतः सांतत्य के लिए f(13) = 26 होना चाहिए।"
+        ]
+      }
+    },
+    "maths-continuity-and-differentiability_Q263": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Equating LHL and RHL at x = 1: 3(1) + 2 = m(1²) + 3 ⇒ m = 2.",
+        "hi": "x = 1 पर LHL = RHL रखने से m = 2 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Equating LHL and RHL at x = 1: 3(1) + 2 = m(1²) + 3 ⇒ m = 2."
+        ],
+        "hi": [
+          "x = 1 पर LHL = RHL रखने से m = 2 प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-continuity-and-differentiability_Q264": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "f'(x) = 3(3x + 1)^2 · 3; at x = 0, f'(0) = 3·3·1^2 = 9.",
+        "hi": "श्रृंखला नियम से f'(0) = 3·3·1^2 = 9 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "f'(x) = 3(3x + 1)^2 · 3; at x = 0, f'(0) = 3·3·1^2 = 9."
+        ],
+        "hi": [
+          "श्रृंखला नियम से f'(0) = 3·3·1^2 = 9 प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-continuity-and-differentiability_Q265": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "For any quadratic, MVT point is the midpoint c = (1 + 5)/2 = 3.",
+        "hi": "द्विघात फलन के लिए माध्य-मान बिंदु मध्यबिंदु c = (1 + 5)/2 = 3 होता है।"
+      },
+      "steps": {
+        "en": [
+          "For any quadratic, MVT point is the midpoint c = (1 + 5)/2 = 3."
+        ],
+        "hi": [
+          "द्विघात फलन के लिए माध्य-मान बिंदु मध्यबिंदु c = (1 + 5)/2 = 3 होता है।"
+        ]
+      }
+    },
+    "maths-continuity-and-differentiability_Q266": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "y' = 5e^(5x) and y'' = 25e^(5x); at x = 0, y''(0) = 25.",
+        "hi": "y''(x) = 25e^(5x), अतः x = 0 पर y''(0) = 25।"
+      },
+      "steps": {
+        "en": [
+          "y' = 5e^(5x) and y'' = 25e^(5x); at x = 0, y''(0) = 25."
+        ],
+        "hi": [
+          "y''(x) = 25e^(5x), अतः x = 0 पर y''(0) = 25।"
+        ]
+      }
+    },
+    "maths-continuity-and-differentiability_Q267": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "dx/dt = 4t and dy/dt = 4, so dy/dx = 1/t = 1/8.",
+        "hi": "dy/dx = (dy/dt)/(dx/dt) = 1/t = 1/8 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "dx/dt = 4t and dy/dt = 4, so dy/dx = 1/t = 1/8."
+        ],
+        "hi": [
+          "dy/dx = (dy/dt)/(dx/dt) = 1/t = 1/8 प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-continuity-and-differentiability_Q268": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Each distinct linear modulus |x − k| creates a corner at x = k, giving 5 non-differentiable points.",
+        "hi": "प्रत्येक |x − k| पद x = k पर एक कोना बनाता है, अतः कुल 5 बिंदुओं पर अवकलनीय नहीं है।"
+      },
+      "steps": {
+        "en": [
+          "Each distinct linear modulus |x − k| creates a corner at x = k, giving 5 non-differentiable points."
+        ],
+        "hi": [
+          "प्रत्येक |x − k| पद x = k पर एक कोना बनाता है, अतः कुल 5 बिंदुओं पर अवकलनीय नहीं है।"
+        ]
+      }
+    },
+    "maths-continuity-and-differentiability_Q269": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Differentiating gives 8x + 4y(dy/dx) = 0 ⇒ dy/dx = −(4x)/(2y) = -2 at (1, 1).",
+        "hi": "अवकलन करने पर dy/dx = −(4x)/(2y) = -2 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Differentiating gives 8x + 4y(dy/dx) = 0 ⇒ dy/dx = −(4x)/(2y) = -2 at (1, 1)."
+        ],
+        "hi": [
+          "अवकलन करने पर dy/dx = −(4x)/(2y) = -2 प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-continuity-and-differentiability_Q270": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "lim_{x→9} (x + 9) = 2(9) = 18, which must equal f(9) for continuity.",
+        "hi": "x = 9 पर सीमा (x + 9) = 18 है, अतः सांतत्य के लिए f(9) = 18 होना चाहिए।"
+      },
+      "steps": {
+        "en": [
+          "lim_{x→9} (x + 9) = 2(9) = 18, which must equal f(9) for continuity."
+        ],
+        "hi": [
+          "x = 9 पर सीमा (x + 9) = 18 है, अतः सांतत्य के लिए f(9) = 18 होना चाहिए।"
+        ]
+      }
+    },
+    "maths-continuity-and-differentiability_Q271": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Equating LHL and RHL at x = 1: 3(1) + 1 = m(1²) + 2 ⇒ m = 2.",
+        "hi": "x = 1 पर LHL = RHL रखने से m = 2 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Equating LHL and RHL at x = 1: 3(1) + 1 = m(1²) + 2 ⇒ m = 2."
+        ],
+        "hi": [
+          "x = 1 पर LHL = RHL रखने से m = 2 प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-continuity-and-differentiability_Q272": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "f'(x) = 5(3x + 3)^4 · 3; at x = 0, f'(0) = 5·3·3^4 = 1215.",
+        "hi": "श्रृंखला नियम से f'(0) = 5·3·3^4 = 1215 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "f'(x) = 5(3x + 3)^4 · 3; at x = 0, f'(0) = 5·3·3^4 = 1215."
+        ],
+        "hi": [
+          "श्रृंखला नियम से f'(0) = 5·3·3^4 = 1215 प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-continuity-and-differentiability_Q273": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "For any quadratic, MVT point is the midpoint c = (4 + 8)/2 = 6.",
+        "hi": "द्विघात फलन के लिए माध्य-मान बिंदु मध्यबिंदु c = (4 + 8)/2 = 6 होता है।"
+      },
+      "steps": {
+        "en": [
+          "For any quadratic, MVT point is the midpoint c = (4 + 8)/2 = 6."
+        ],
+        "hi": [
+          "द्विघात फलन के लिए माध्य-मान बिंदु मध्यबिंदु c = (4 + 8)/2 = 6 होता है।"
+        ]
+      }
+    },
+    "maths-continuity-and-differentiability_Q274": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "y' = 5e^(5x) and y'' = 25e^(5x); at x = 0, y''(0) = 25.",
+        "hi": "y''(x) = 25e^(5x), अतः x = 0 पर y''(0) = 25।"
+      },
+      "steps": {
+        "en": [
+          "y' = 5e^(5x) and y'' = 25e^(5x); at x = 0, y''(0) = 25."
+        ],
+        "hi": [
+          "y''(x) = 25e^(5x), अतः x = 0 पर y''(0) = 25।"
+        ]
+      }
+    },
+    "maths-continuity-and-differentiability_Q275": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "dx/dt = 8t and dy/dt = 8, so dy/dx = 1/t = 1/8.",
+        "hi": "dy/dx = (dy/dt)/(dx/dt) = 1/t = 1/8 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "dx/dt = 8t and dy/dt = 8, so dy/dx = 1/t = 1/8."
+        ],
+        "hi": [
+          "dy/dx = (dy/dt)/(dx/dt) = 1/t = 1/8 प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-continuity-and-differentiability_Q276": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Each distinct linear modulus |x − k| creates a corner at x = k, giving 3 non-differentiable points.",
+        "hi": "प्रत्येक |x − k| पद x = k पर एक कोना बनाता है, अतः कुल 3 बिंदुओं पर अवकलनीय नहीं है।"
+      },
+      "steps": {
+        "en": [
+          "Each distinct linear modulus |x − k| creates a corner at x = k, giving 3 non-differentiable points."
+        ],
+        "hi": [
+          "प्रत्येक |x − k| पद x = k पर एक कोना बनाता है, अतः कुल 3 बिंदुओं पर अवकलनीय नहीं है।"
+        ]
+      }
+    },
+    "maths-continuity-and-differentiability_Q277": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Differentiating gives 12x + 4y(dy/dx) = 0 ⇒ dy/dx = −(6x)/(2y) = -3 at (1, 1).",
+        "hi": "अवकलन करने पर dy/dx = −(6x)/(2y) = -3 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Differentiating gives 12x + 4y(dy/dx) = 0 ⇒ dy/dx = −(6x)/(2y) = -3 at (1, 1)."
+        ],
+        "hi": [
+          "अवकलन करने पर dy/dx = −(6x)/(2y) = -3 प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-continuity-and-differentiability_Q278": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "lim_{x→17} (x + 17) = 2(17) = 34, which must equal f(17) for continuity.",
+        "hi": "x = 17 पर सीमा (x + 17) = 34 है, अतः सांतत्य के लिए f(17) = 34 होना चाहिए।"
+      },
+      "steps": {
+        "en": [
+          "lim_{x→17} (x + 17) = 2(17) = 34, which must equal f(17) for continuity."
+        ],
+        "hi": [
+          "x = 17 पर सीमा (x + 17) = 34 है, अतः सांतत्य के लिए f(17) = 34 होना चाहिए।"
+        ]
+      }
+    },
+    "maths-continuity-and-differentiability_Q279": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Equating LHL and RHL at x = 1: 3(1) + 0 = m(1²) + 1 ⇒ m = 2.",
+        "hi": "x = 1 पर LHL = RHL रखने से m = 2 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Equating LHL and RHL at x = 1: 3(1) + 0 = m(1²) + 1 ⇒ m = 2."
+        ],
+        "hi": [
+          "x = 1 पर LHL = RHL रखने से m = 2 प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-continuity-and-differentiability_Q280": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "f'(x) = 4(3x + 2)^3 · 3; at x = 0, f'(0) = 4·3·2^3 = 96.",
+        "hi": "श्रृंखला नियम से f'(0) = 4·3·2^3 = 96 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "f'(x) = 4(3x + 2)^3 · 3; at x = 0, f'(0) = 4·3·2^3 = 96."
+        ],
+        "hi": [
+          "श्रृंखला नियम से f'(0) = 4·3·2^3 = 96 प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-continuity-and-differentiability_Q281": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "For any quadratic, MVT point is the midpoint c = (2 + 6)/2 = 4.",
+        "hi": "द्विघात फलन के लिए माध्य-मान बिंदु मध्यबिंदु c = (2 + 6)/2 = 4 होता है।"
+      },
+      "steps": {
+        "en": [
+          "For any quadratic, MVT point is the midpoint c = (2 + 6)/2 = 4."
+        ],
+        "hi": [
+          "द्विघात फलन के लिए माध्य-मान बिंदु मध्यबिंदु c = (2 + 6)/2 = 4 होता है।"
+        ]
+      }
+    },
+    "maths-continuity-and-differentiability_Q282": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "y' = 5e^(5x) and y'' = 25e^(5x); at x = 0, y''(0) = 25.",
+        "hi": "y''(x) = 25e^(5x), अतः x = 0 पर y''(0) = 25।"
+      },
+      "steps": {
+        "en": [
+          "y' = 5e^(5x) and y'' = 25e^(5x); at x = 0, y''(0) = 25."
+        ],
+        "hi": [
+          "y''(x) = 25e^(5x), अतः x = 0 पर y''(0) = 25।"
+        ]
+      }
+    },
+    "maths-continuity-and-differentiability_Q283": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "dx/dt = 12t and dy/dt = 12, so dy/dx = 1/t = 1/8.",
+        "hi": "dy/dx = (dy/dt)/(dx/dt) = 1/t = 1/8 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "dx/dt = 12t and dy/dt = 12, so dy/dx = 1/t = 1/8."
+        ],
+        "hi": [
+          "dy/dx = (dy/dt)/(dx/dt) = 1/t = 1/8 प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-continuity-and-differentiability_Q284": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Each distinct linear modulus |x − k| creates a corner at x = k, giving 6 non-differentiable points.",
+        "hi": "प्रत्येक |x − k| पद x = k पर एक कोना बनाता है, अतः कुल 6 बिंदुओं पर अवकलनीय नहीं है।"
+      },
+      "steps": {
+        "en": [
+          "Each distinct linear modulus |x − k| creates a corner at x = k, giving 6 non-differentiable points."
+        ],
+        "hi": [
+          "प्रत्येक |x − k| पद x = k पर एक कोना बनाता है, अतः कुल 6 बिंदुओं पर अवकलनीय नहीं है।"
+        ]
+      }
+    },
+    "maths-continuity-and-differentiability_Q285": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Differentiating gives 4x + 4y(dy/dx) = 0 ⇒ dy/dx = −(2x)/(2y) = -1 at (1, 1).",
+        "hi": "अवकलन करने पर dy/dx = −(2x)/(2y) = -1 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Differentiating gives 4x + 4y(dy/dx) = 0 ⇒ dy/dx = −(2x)/(2y) = -1 at (1, 1)."
+        ],
+        "hi": [
+          "अवकलन करने पर dy/dx = −(2x)/(2y) = -1 प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-continuity-and-differentiability_Q286": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "lim_{x→13} (x + 13) = 2(13) = 26, which must equal f(13) for continuity.",
+        "hi": "x = 13 पर सीमा (x + 13) = 26 है, अतः सांतत्य के लिए f(13) = 26 होना चाहिए।"
+      },
+      "steps": {
+        "en": [
+          "lim_{x→13} (x + 13) = 2(13) = 26, which must equal f(13) for continuity."
+        ],
+        "hi": [
+          "x = 13 पर सीमा (x + 13) = 26 है, अतः सांतत्य के लिए f(13) = 26 होना चाहिए।"
+        ]
+      }
+    },
+    "maths-continuity-and-differentiability_Q287": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Equating LHL and RHL at x = 1: 3(1) + 2 = m(1²) + 3 ⇒ m = 2.",
+        "hi": "x = 1 पर LHL = RHL रखने से m = 2 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Equating LHL and RHL at x = 1: 3(1) + 2 = m(1²) + 3 ⇒ m = 2."
+        ],
+        "hi": [
+          "x = 1 पर LHL = RHL रखने से m = 2 प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-continuity-and-differentiability_Q288": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "f'(x) = 3(3x + 1)^2 · 3; at x = 0, f'(0) = 3·3·1^2 = 9.",
+        "hi": "श्रृंखला नियम से f'(0) = 3·3·1^2 = 9 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "f'(x) = 3(3x + 1)^2 · 3; at x = 0, f'(0) = 3·3·1^2 = 9."
+        ],
+        "hi": [
+          "श्रृंखला नियम से f'(0) = 3·3·1^2 = 9 प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-continuity-and-differentiability_Q289": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "For any quadratic, MVT point is the midpoint c = (5 + 9)/2 = 7.",
+        "hi": "द्विघात फलन के लिए माध्य-मान बिंदु मध्यबिंदु c = (5 + 9)/2 = 7 होता है।"
+      },
+      "steps": {
+        "en": [
+          "For any quadratic, MVT point is the midpoint c = (5 + 9)/2 = 7."
+        ],
+        "hi": [
+          "द्विघात फलन के लिए माध्य-मान बिंदु मध्यबिंदु c = (5 + 9)/2 = 7 होता है।"
+        ]
+      }
+    },
+    "maths-continuity-and-differentiability_Q290": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "y' = 5e^(5x) and y'' = 25e^(5x); at x = 0, y''(0) = 25.",
+        "hi": "y''(x) = 25e^(5x), अतः x = 0 पर y''(0) = 25।"
+      },
+      "steps": {
+        "en": [
+          "y' = 5e^(5x) and y'' = 25e^(5x); at x = 0, y''(0) = 25."
+        ],
+        "hi": [
+          "y''(x) = 25e^(5x), अतः x = 0 पर y''(0) = 25।"
+        ]
+      }
+    },
+    "maths-continuity-and-differentiability_Q291": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "dx/dt = 4t and dy/dt = 4, so dy/dx = 1/t = 1/8.",
+        "hi": "dy/dx = (dy/dt)/(dx/dt) = 1/t = 1/8 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "dx/dt = 4t and dy/dt = 4, so dy/dx = 1/t = 1/8."
+        ],
+        "hi": [
+          "dy/dx = (dy/dt)/(dx/dt) = 1/t = 1/8 प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-continuity-and-differentiability_Q292": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Each distinct linear modulus |x − k| creates a corner at x = k, giving 4 non-differentiable points.",
+        "hi": "प्रत्येक |x − k| पद x = k पर एक कोना बनाता है, अतः कुल 4 बिंदुओं पर अवकलनीय नहीं है।"
+      },
+      "steps": {
+        "en": [
+          "Each distinct linear modulus |x − k| creates a corner at x = k, giving 4 non-differentiable points."
+        ],
+        "hi": [
+          "प्रत्येक |x − k| पद x = k पर एक कोना बनाता है, अतः कुल 4 बिंदुओं पर अवकलनीय नहीं है।"
+        ]
+      }
+    },
+    "maths-continuity-and-differentiability_Q293": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Differentiating gives 8x + 4y(dy/dx) = 0 ⇒ dy/dx = −(4x)/(2y) = -2 at (1, 1).",
+        "hi": "अवकलन करने पर dy/dx = −(4x)/(2y) = -2 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Differentiating gives 8x + 4y(dy/dx) = 0 ⇒ dy/dx = −(4x)/(2y) = -2 at (1, 1)."
+        ],
+        "hi": [
+          "अवकलन करने पर dy/dx = −(4x)/(2y) = -2 प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-continuity-and-differentiability_Q294": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "lim_{x→9} (x + 9) = 2(9) = 18, which must equal f(9) for continuity.",
+        "hi": "x = 9 पर सीमा (x + 9) = 18 है, अतः सांतत्य के लिए f(9) = 18 होना चाहिए।"
+      },
+      "steps": {
+        "en": [
+          "lim_{x→9} (x + 9) = 2(9) = 18, which must equal f(9) for continuity."
+        ],
+        "hi": [
+          "x = 9 पर सीमा (x + 9) = 18 है, अतः सांतत्य के लिए f(9) = 18 होना चाहिए।"
+        ]
+      }
+    },
+    "maths-continuity-and-differentiability_Q295": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Equating LHL and RHL at x = 1: 3(1) + 1 = m(1²) + 2 ⇒ m = 2.",
+        "hi": "x = 1 पर LHL = RHL रखने से m = 2 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Equating LHL and RHL at x = 1: 3(1) + 1 = m(1²) + 2 ⇒ m = 2."
+        ],
+        "hi": [
+          "x = 1 पर LHL = RHL रखने से m = 2 प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-continuity-and-differentiability_Q296": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "f'(x) = 5(3x + 3)^4 · 3; at x = 0, f'(0) = 5·3·3^4 = 1215.",
+        "hi": "श्रृंखला नियम से f'(0) = 5·3·3^4 = 1215 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "f'(x) = 5(3x + 3)^4 · 3; at x = 0, f'(0) = 5·3·3^4 = 1215."
+        ],
+        "hi": [
+          "श्रृंखला नियम से f'(0) = 5·3·3^4 = 1215 प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-continuity-and-differentiability_Q297": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "For any quadratic, MVT point is the midpoint c = (3 + 9)/2 = 6.",
+        "hi": "द्विघात फलन के लिए माध्य-मान बिंदु मध्यबिंदु c = (3 + 9)/2 = 6 होता है।"
+      },
+      "steps": {
+        "en": [
+          "For any quadratic, MVT point is the midpoint c = (3 + 9)/2 = 6."
+        ],
+        "hi": [
+          "द्विघात फलन के लिए माध्य-मान बिंदु मध्यबिंदु c = (3 + 9)/2 = 6 होता है।"
+        ]
+      }
+    },
+    "maths-continuity-and-differentiability_Q298": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "y' = 6e^(6x) and y'' = 36e^(6x); at x = 0, y''(0) = 36.",
+        "hi": "y''(x) = 36e^(6x), अतः x = 0 पर y''(0) = 36।"
+      },
+      "steps": {
+        "en": [
+          "y' = 6e^(6x) and y'' = 36e^(6x); at x = 0, y''(0) = 36."
+        ],
+        "hi": [
+          "y''(x) = 36e^(6x), अतः x = 0 पर y''(0) = 36।"
+        ]
+      }
+    },
+    "maths-continuity-and-differentiability_Q299": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "dx/dt = 8t and dy/dt = 8, so dy/dx = 1/t = 1/2.",
+        "hi": "dy/dx = (dy/dt)/(dx/dt) = 1/t = 1/2 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "dx/dt = 8t and dy/dt = 8, so dy/dx = 1/t = 1/2."
+        ],
+        "hi": [
+          "dy/dx = (dy/dt)/(dx/dt) = 1/t = 1/2 प्राप्त होता है।"
+        ]
+      }
+    },
+    "maths-continuity-and-differentiability_Q300": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Each distinct linear modulus |x − k| creates a corner at x = k, giving 2 non-differentiable points.",
+        "hi": "प्रत्येक |x − k| पद x = k पर एक कोना बनाता है, अतः कुल 2 बिंदुओं पर अवकलनीय नहीं है।"
+      },
+      "steps": {
+        "en": [
+          "Each distinct linear modulus |x − k| creates a corner at x = k, giving 2 non-differentiable points."
+        ],
+        "hi": [
+          "प्रत्येक |x − k| पद x = k पर एक कोना बनाता है, अतः कुल 2 बिंदुओं पर अवकलनीय नहीं है।"
+        ]
+      }
+    }
+  }
+};

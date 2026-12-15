@@ -1,0 +1,10 @@
+(function(){
+'use strict';
+  if(window.VENU_MINDMAP)window.VENU_MINDMAP.register("dm_chemistry-redox_s13",{"mode":"tree","titleEn":"Oxidation-number rules and exceptions","titleHi":"ऑक्सीकरण अंक के नियम एवं अपवाद","items":[{"en":"1. Introduction","hi":"📘 परिभाषा एवं मुख्य अर्थ","sub":"Redox Reactions"},{"en":"Core idea.","hi":"मुख्य विचार।","sub":"ON(CrO₅) = +6 ; ON(H"},{"en":"Concept explained in depth","hi":"अवधारणा की गहरी व्याख्या","sub":"Limits & constraints"},{"en":"Step-by-step method","hi":"चरणबद्ध हल-विधि","sub":"JEE & NCERT focus"}]});
+  if(window.VENU_MINDMAP)window.VENU_MINDMAP.register("dm_chemistry-redox_s23",{"mode":"tree","titleEn":"Redox applications in metallurgy and biology","titleHi":"धातुकर्म एवं जीवविज्ञान में रेडॉक्स अनुप्रयोग","items":[{"en":"1. Introduction","hi":"📘 परिभाषा एवं मुख्य अर्थ","sub":"Redox Reactions"},{"en":"Core idea.","hi":"मुख्य विचार।","sub":"ΔG° = −n F E° ; E°_n"},{"en":"Concept explained in depth","hi":"अवधारणा की गहरी व्याख्या","sub":"Limits & constraints"},{"en":"Step-by-step method","hi":"चरणबद्ध हल-विधि","sub":"JEE & NCERT focus"}]});
+  if(window.VENU_MINDMAP)window.VENU_MINDMAP.register("dm_chemistry-redox_s39",{"mode":"tree","titleEn":"Oxidation-number rules and exceptions — definition, scope and key terminology","titleHi":"ऑक्सीकरण अंक के नियम एवं अपवाद — परिभाषा, क्षेत्र एवं प्रमुख शब्दावली","items":[{"en":"1. Introduction","hi":"📘 परिभाषा एवं मुख्य अर्थ","sub":"Redox Reactions"},{"en":"Core idea.","hi":"मुख्य विचार।","sub":"ON(CrO₅) = +6 ; ON(H"},{"en":"Concept explained in depth","hi":"अवधारणा की गहरी व्याख्या","sub":"Limits & constraints"},{"en":"Step-by-step method","hi":"चरणबद्ध हल-विधि","sub":"JEE & NCERT focus"}]});
+  var ch=(window.VENU_CHAPTERS_DATA||[]).find(function(c){return c.id==="chemistry-redox";});
+  if(ch&&ch.sections&&ch.sections[13])ch.sections[13].dm="dm_chemistry-redox_s13";
+  if(ch&&ch.sections&&ch.sections[23])ch.sections[23].dm="dm_chemistry-redox_s23";
+  if(ch&&ch.sections&&ch.sections[39])ch.sections[39].dm="dm_chemistry-redox_s39";
+})();

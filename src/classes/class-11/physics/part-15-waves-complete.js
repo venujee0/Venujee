@@ -1,9 +1,21 @@
 // Part 15 Complete Upgrade: Class 11 Physics — Chapter 14: Waves
 (function () {
   'use strict';
+  var STEP3B_RULES = [{"re": "progressive|transverse|longitudinal|speed|newton|laplace|intensity|loudness", "cEn": "Assumptions & Boundary Conditions: Linear wave equation $\\frac{\\partial^2 y}{\\partial t^2} = v^2\\frac{\\partial^2 y}{\\partial x^2}$ assumes small-amplitude non-dispersive waves in a uniform medium. Sound in gas is adiabatic (Laplace: $v = \\sqrt{\\gamma RT/M}$), NOT isothermal.", "cHi": "मान्यताएँ एवं सीमांत शर्तें: रैखिक तरंग समीकरण अल्प आयाम व समांगी माध्यम मानता है; गैस में ध्वनि संचरण रुद्धोष्म ($v=\\sqrt{\\gamma RT/M}$) होता है, समतापी नहीं।", "sEn": "Special Cases & Applications: String wave speed $v=\\sqrt{T/\\mu}$ depends ONLY on tension & linear mass density (in a hanging rope of length $L$, $v(x)=\\sqrt{gx}$ and transit time $t=2\\sqrt{L/g}$). Intensity $I = 2\\pi^2 f^2 A^2 \\rho v$; decibel $\\beta = 10\\log_{10}(I/I_0)$.", "sHi": "विशेष स्थितियाँ एवं अनुप्रयोग: लटकी रस्सी में $v(x)=\\sqrt{gx}$ और ऊपर से नीचे तक समय $2\\sqrt{L/g}$ होता है; ध्वनि प्रबलता $\\beta = 10\\log_{10}(I/I_0)$ डेसिबल में मापते हैं।"}, {"re": "reflection|refraction|superposition|interference|standing|stationary|organ|string|node|antinode|sonometer", "cEn": "Assumptions & Boundary Conditions: Boundary conditions govern reflection: at a <b>fixed/rigid boundary</b> ($y=0$ node), a transverse wave reflects with $\\pi$ phase reversal ($A_r=-A_i$); at a <b>free boundary</b> ($\\partial y/\\partial x=0$ antinode), it reflects with zero phase change ($A_r=+A_i$).", "cHi": "मान्यताएँ एवं सीमांत शर्तें: परिसीमा शर्तें: <b>दृढ़ सिरे</b> ($y=0$, निस्पंद) पर तरंग $\\pi$ कला-उलटाव के साथ परावर्तित होती है, जबकि <b>मुक्त सिरे</b> (प्रस्पंद) पर बिना कला परिवर्तन परावर्तित होती है।", "sEn": "Special Cases & Applications: String/open organ pipe supports ALL harmonics ($f_n = n\\frac{v}{2L}$); closed organ pipe supports ONLY ODD harmonics ($f_n = (2n-1)\\frac{v}{4L}$). Include end correction $e \\approx 0.6r$ ($L_{\\text{eff}}=L+e$ closed, $L+2e$ open).", "sHi": "विशेष स्थितियाँ एवं अनुप्रयोग: खुले पाइप में सभी संनादी ($n v/(2L)$) और बंद पाइप में केवल विषम संनादी ($(2n-1)v/(4L)$) बनते हैं; सिरा संशोधन $e\\approx 0.6r$ जोड़ते हैं।"}, {"re": "beat|doppler", "cEn": "Assumptions & Boundary Conditions: Beats formula $f_{\\text{beat}} = |f_1 - f_2|$ requires $f_1\\approx f_2$ (audible for $\\Delta f \\lesssim 10\\text{ Hz}$). Doppler formula $f' = f\\frac{v \\pm v_O}{v \\mp v_S}$ assumes $v_S, v_O &lt; v$ (subsonic) and velocities measured along the source–observer line.", "cHi": "मान्यताएँ एवं सीमांत शर्तें: विस्पंद आवृत्ति $|f_1-f_2|$ के लिए $f_1\\approx f_2$ आवश्यक है; डॉप्लर सूत्र में $v_S, v_O &lt; v$ तथा स्रोत-प्रेक्षक रेखा के अनुदिश वेग घटक ($v\\cos\\theta$) लेते हैं।", "sEn": "Special Cases & Applications: Loading a tuning fork with wax lowers its frequency; filing its prongs raises its frequency. In Doppler with wind velocity $w$, replace $v$ with $v + w$ along the sound propagation direction.", "sHi": "विशेष स्थितियाँ एवं अनुप्रयोग: मोम लगाने से स्वरित्र की आवृत्ति घटती है और रेती से घिसने पर बढ़ती है; हवा वेग $w$ होने पर ध्वनि की दिशा में $v+w$ लेते हैं।"}];
+  function stripGenericDef(html) {
+    return String(html || '').replace(/<div class="def-box"><b>📘 Definition &amp; Core Meaning:&lt;\/b>[\s\S]*?this topic explains what[\s\S]*?&lt;\/div>/gi, '')
+      .replace(/<div class="def-box"><b>📘 परिभाषा एवं मुख्य अर्थ:&lt;\/b>[\s\S]*?सरल भाषा में समझाई गई हैं।&lt;\/div>/gi, '');
+  }
+  function getStep3bEnrich(title) {
+    for (var k = 0; k < STEP3B_RULES.length; k++) {
+      if (new RegExp(STEP3B_RULES[k].re, 'i').test(title)) return STEP3B_RULES[k];
+    }
+    return STEP3B_RULES[0];
+  }
+
   var CH = window.VENU_CHAPTERS_DATA || [];
   var DG = window.VENU_DG || {};
-  DG['phys14_wave_i2d'] = window.VENU_I2D_SVG('standing_wave_2d');
+  DG['phys14_wave_i2d'] = '<div class="i2d" data-i2d="standing_wave_2d"></div>';
 
   function cleanTitle(str) {
     return String(str || '').replace(/^\d+(?:\.\d+)*\.?\s*/, '').replace(/\s*—\s*अवधारणा$/, '').trim();
@@ -90,7 +102,7 @@
     var use3D = !!info.has3D;
 
     function buildBody(isHi) {
-      var L = function (e, h) { return isHi ? h : e; }, title = isHi ? tHi : tEn, orig = isHi ? origHi : origEn;
+      var L = function (e, h) { return isHi ? h : e; }, title = isHi ? tHi : tEn, orig = stripGenericDef(isHi ? origHi : origEn);
       var out = '<div class="part-topic" data-part-complete="1">';
       out += '<h3>1. ' + L('Introduction', 'Topic का परिचय (Introduction)') + '</h3><p>' + L('This topic covers <b>' + tEn + '</b> completely—from progressive waves and standing harmonics to JEE Advanced Doppler & hanging-rope pulses.', 'इस टॉपिक में <b>' + tHi + '</b> की पूरी अवधारणा—प्रगामी तरंग व अप्रगामी संनादी से लेकर JEE Advanced डॉप्लर व लटकी रस्सी के स्पंद तक—शामिल है।') + '</p>';
       out += '<h3>2. ' + L('Basic Concept — From Scratch', 'Basic Concept – बिल्कुल शुरुआत से') + '</h3>' + orig;
@@ -99,28 +111,50 @@
       out += '<h3>5. ' + L('Types / Classification', 'सभी प्रकार (Types / Classification)') + '</h3><ul><li>' + L('Transverse vs Longitudinal, Progressive vs Standing, and Open vs Closed Pipe harmonics in ' + title + '.', title + ' में अनुप्रस्थ बनाम अनुदैर्ध्य, प्रगामी बनाम अप्रगामी तथा खुले/बंद पाइप संनादी।') + '</li></ul>';
       out += '<h3>6. ' + L('All Necessary Formulas', 'सभी जरूरी Formulas') + '</h3><div class="fbox">' + info.fx.map(function (f) { return '<div class="frow"><div class="fl">' + L(f[0], f[1]) + '</div><div class="fx">' + f[2] + '</div></div>'; }).join('') + '</div>';
       out += '<h3>7. ' + L('Formula Derivation — Step by Step', 'Formula की Derivation – Step by Step') + '</h3><ol><li>' + L(info.derivEn, info.derivHi) + '</li></ol>';
-      out += '<h3>8. ' + L('Rules & Conditions', 'सभी नियम और Conditions') + '</h3><ul><li>' + L(info.rulesEn, info.rulesHi) + '</li></ul>';
+      out += '<h3>8. ' + L('Rules & Conditions', 'सभी नियम और Conditions') + '</h3><ul><li>' + L(info.rulesEn, info.rulesHi) + '</li><li>' + L(getStep3bEnrich(tEn).cEn, getStep3bEnrich(tEn).cHi) + '</li></ul>';
       out += '<h3>9. ' + L('2D Diagrams & Graphs', '2D Diagrams और Graphs') + '</h3><p>' + L('Use the interactive Standing Wave Harmonics simulator below.', 'नीचे दिए गए अप्रगामी तरंग संनादी सिमुलेटर में संनादी संख्या n बदलकर निस्पंद व प्रस्पंद देखें।') + '</p><div class="slot-2d"></div>';
       if (use3D) out += '<h3>10. ' + L('3D Model / Animation', '3D Model / Animation') + '</h3><p>' + L('Explore the interactive 3D wave / standing-wave model below.', 'नीचे दिए गए 3D मॉडल में तरंग का त्रिविमीय दोलन देखें।') + '</p><div class="slot-3d"></div>';
       out += '<h3>11. ' + L('Solved Examples — Easy to Hard', 'Solved Examples – आसान से कठिन') + '</h3><article class="ex"><div class="exh"><b>' + L('Hard Solved Example', 'कठिन हल किया गया उदाहरण') + '</b><span class="pill">JEE Advanced / Olympiad</span></div><div class="exq">' + L(info.qEn, info.qHi) + '</div><div class="sol-l">' + L('Solution', 'हल') + '</div><div class="exa">' + L(info.sEn, info.sHi) + '</div></article>';
       out += '<h3>12. ' + L('Question Solving Methods', 'अलग-अलग Question Solving Methods') + '</h3><ol><li>' + L('Check boundary conditions (node at fixed/closed end, antinode at free/open end) and radial velocity components in Doppler.', 'सीमा शर्तें (बंद सिरे पर निस्पंद, खुले पर प्रस्पंद) और डॉप्लर में त्रिज्य वेग घटक जाँचें।') + '</li></ol>';
-      out += '<h3>13. ' + L('Special Cases & Short Tricks', 'Special Cases और Short Tricks') + '</h3><ul><li>' + L(info.trickEn, info.trickHi) + '</li></ul>';
+      out += '<h3>13. ' + L('Special Cases & Short Tricks', 'Special Cases और Short Tricks') + '</h3><ul><li>' + L(info.trickEn, info.trickHi) + '</li><li>' + L(getStep3bEnrich(tEn).sEn, getStep3bEnrich(tEn).sHi) + '</li></ul>';
       out += '<h3>14. ' + L('Common Mistakes & Conceptual Traps', 'Common Mistakes और Conceptual Traps') + '</h3><ul><li>' + L(info.trapEn, info.trapHi) + '</li></ul>';
       out += '<h3>15–17. ' + L('Practice Questions (Board + Level 1 Basic to Level 5 Mastery)', 'अभ्यास प्रश्न (Board + Level 1 से Level 5 Mastery तक)') + '</h3>';
-      [['Level 1 · Basic', L('Apply ' + info.fx[0][2] + ' directly.', 'सीधे मुख्य सूत्र का उपयोग करें।'), L(info.fx[0][2], info.fx[0][2]), L(info.sEn, info.sHi)],
-       ['Level 2 · Intermediate', L('Solve an interference, beat-waxing, or organ-pipe overtone problem on ' + tEn + '.', tHi + ' पर व्यतिकरण, विस्पंद या ऑर्गन पाइप अधिस्वरक प्रश्न हल करें।'), L(info.trickEn, info.trickHi), L(info.sEn, info.sHi)],
-       ['Level 3 · JEE Main', L(info.qEn.replace(/^\[[^\]]+\]\s*/, ''), info.qHi.replace(/^\[[^\]]+\]\s*/, '')), L(info.rulesEn, info.rulesHi), L(info.sEn, info.sHi)],
-       ['Level 4 · JEE Advanced', L(info.qEn, info.qHi), L(info.derivEn, info.derivHi), L(info.sEn, info.sHi)],
-       ['Level 5 · Mastery', L('[Olympiad] Analyze non-uniform string pulse speed or 2D circular Doppler shift in ' + tEn + '.', '[Olympiad] ' + tHi + ' में असमान-तनाव रस्सी स्पंद या वृत्तीय डॉप्लर विस्थापन हल करें।'), L(info.derivEn, info.derivHi), L(info.sEn, info.sHi)],
-       ['Board Level', L('State and derive the core wave relation of ' + tEn + '.', tHi + ' का मुख्य तरंग समीकरण व्युत्पत्ति सहित लिखें।'), L(info.defEn, info.defHi), L(info.derivEn, info.derivHi)]
-      ].forEach(function (lv, qi) {
-        out += '<article class="practice-question" data-level="' + lv[0] + '"><h4>' + L('Question ', 'प्रश्न ') + (qi + 1) + ' · ' + lv[0] + '</h4><p>' + lv[1] + '</p><details><summary>' + L('Reveal hint', 'संकेत देखें') + '</summary><p>' + lv[2] + '</p></details><details><summary>' + L('Reveal step-by-step solution', 'उत्तर व विधि देखें') + '</summary><p>' + lv[3] + '</p></details></article>';
+      
+  function getHardLevels(enTitle, hiTitle, info, isHi) {
+    var L = function (e, h) { return isHi ? h : e; };
+    var t = enTitle || '';
+    var q4En = info.qEn, q4Hi = info.qHi, s4En = info.sEn, s4Hi = info.sHi;
+    var fx0 = (info.fx && info.fx[0] && info.fx[0][2]) || '';
+    var dEn = info.defEn || '', dHi = info.defHi || '';
+    var drEn = info.derivEn || info.physEn || '', drHi = info.derivHi || info.physHi || '';
+    var trEn = info.trickEn || info.physEn || '', trHi = info.trickHi || info.physHi || '';
+    var l1En, l1Hi, l1sEn, l1sHi, l2En, l2Hi, l2sEn, l2sHi, l3En, l3Hi, l3sEn, l3sHi, l5En, l5Hi, l5sEn, l5sHi;
+    {
+      l1En = 'A wave y = 0.04 sin(20πt − 2πx) (SI) travels along x. Find its frequency, wavelength, and wave speed.'; l1Hi = 'तरंग y = 0.04 sin(20πt − 2πx) की आवृत्ति, तरंगदैर्घ्य व चाल ज्ञात करें।'; l1sEn = 'f = 20π/(2π) = 10 Hz; λ = 2π/(2π) = 1 m; v = fλ = 10 m/s.'; l1sHi = 'f = 20π/(2π) = 10 Hz; λ = 2π/(2π) = 1 m; v = fλ = 10 m/s.';
+      l2En = 'A closed organ pipe of length 0.5 m resonates with sound speed 340 m/s. Find its fundamental frequency.'; l2Hi = '0.5 m लंबे बंद ऑर्गन पाइप (v = 340 m/s) की मूल आवृत्ति ज्ञात करें।'; l2sEn = 'f₁ = v/(4L) = 340/2 = 170 Hz.'; l2sHi = 'f₁ = v/(4L) = 340/2 = 170 Hz.';
+      l3En = '[JEE Main] A tuning fork of frequency 340 Hz is sounded above a cylindrical tube of height 1.2 m, and water is slowly poured into the tube. Taking speed of sound v = 340 m/s, find the minimum height of water column required to hear the loudest resonance.'; l3Hi = '[JEE Main] 1.2 m ऊँची नली के ऊपर 340 Hz का स्वरित्र बजाते हुए धीरे-धीरे पानी भरा जाता है (v = 340 m/s)। तीव्रतम अनुनाद के लिए पानी के स्तंभ की न्यूनतम ऊँचाई ज्ञात करें।'; l3sEn = 'λ = 340/340 = 1.0 m. Air column resonances occur at L_air = λ/4 = 0.25 m, 3λ/4 = 0.75 m. Minimum water height corresponds to L_air = 0.75 m ⇒ h_water = 1.20 − 0.75 = 0.45 m!'; l3sHi = 'λ = 340/340 = 1.0 m. Air column resonances occur at L_air = λ/4 = 0.25 m, 3λ/4 = 0.75 m. Minimum water height corresponds to L_air = 0.75 m ⇒ h_water = 1.20 − 0.75 = 0.45 m!';
+      l5En = '[Olympiad / Irodov] A source of sound of frequency f₀ moves along a straight road with constant speed v_s toward a stationary observer standing at perpendicular distance d from the road. Find the frequency heard by the observer at the instant the source passes the closest point, and when it was at angle θ before closest approach.'; l5Hi = '[Olympiad / Irodov] f₀ आवृत्ति का ध्वनि स्रोत सीधी सड़क पर v_s चाल से चल रहा है; सड़क से d लंबवत दूरी पर एक श्रोता खड़ा है। जब स्रोत निकटतम बिंदु से θ कोण पहले हो और ठीक निकटतम बिंदु पर हो, तब सुनी गई आवृत्ति ज्ञात करें।'; l5sEn = 'Radial velocity toward observer is v_s cos θ (where cos θ = x/√(x² + d²)) ⇒ f\' = f₀ v / (v − v_s cos θ). At closest approach (θ = 90°), cos θ = 0 ⇒ f\' = f₀!'; l5sHi = 'Radial velocity toward observer is v_s cos θ (where cos θ = x/√(x² + d²)) ⇒ f\' = f₀ v / (v − v_s cos θ). At closest approach (θ = 90°), cos θ = 0 ⇒ f\' = f₀!';
+    }
+    return [
+      ['Level 1 · Basic', L(l1En, l1Hi), L('Apply: ' + fx0, 'सूत्र लगाएँ: ' + fx0), L(l1sEn, l1sHi)],
+      ['Level 2 · Intermediate', L(l2En, l2Hi), L(trEn, trHi), L(l2sEn, l2sHi)],
+      ['Level 3 · JEE Main', L(l3En, l3Hi), L(info.rulesEn || trEn, info.rulesHi || trHi), L(l3sEn, l3sHi)],
+      ['Level 4 · JEE Advanced', L(q4En, q4Hi), L(trEn, trHi), L(s4En, s4Hi)],
+      ['Level 5 · Mastery', L(l5En, l5Hi), L(drEn, drHi), L(l5sEn, l5sHi)],
+      ['Board Level', L('State and derive the core relation of ' + enTitle + ': ' + fx0, hiTitle + ' की परिभाषा, भौतिक अर्थ और मुख्य सूत्र (' + fx0 + ') की व्युत्पत्ति लिखें।'), L(dEn, dHi), L(drEn, drHi)]
+    ];
+  }
+
+      getHardLevels(tEn, tHi, info, isHi).forEach(function (lv, qi) {
+        out += '<article class="practice-question" data-level="' + lv[0] + '"><h4>' + L('Question ', 'प्रश्न ') + (qi + 1) + ' · ' + lv[0] + '</h4><p>' + lv[1] + '</p>' +
+          '<details><summary>' + L('Reveal hint', 'संकेत देखें') + '</summary><p>' + lv[2] + '</p></details>' +
+          '<details><summary>' + L('Reveal step-by-step solution', 'उत्तर व विधि देखें') + '</summary><p>' + lv[3] + '</p></details></article>';
       });
       out += '<h3>18. ' + L('Topic Summary & Revision Notes', 'Topic का Summary और Revision Notes') + '</h3><div class="good notes-only"><ul><li>' + L(info.defEn, info.defHi) + '</li><li><b>' + L('Key Formula:', 'मुख्य सूत्र:') + '</b> ' + info.fx[0][2] + '</li></ul></div></div>';
       return out;
     }
 
-    return { h: sec.h, dg: info.dgOverride || sec.dg || null, d3: (use3D ? info.d3Key : null) || sec.d3 || null, cap: sec.cap || { en: tEn, hi: tHi }, cap3: (use3D ? (sec.cap || { en: tEn, hi: tHi }) : null) || sec.cap3 || null, visualPlan: sec.visualPlan || null, photo: sec.photo || null, body: { en: buildBody(false), hi: buildBody(true) } };
+    return { h: sec.h, dg: info.dgOverride || sec.dg || null, d3: use3D ? info.d3Key : null, cap: sec.cap || { en: tEn, hi: tHi }, cap3: use3D ? (sec.cap || { en: tEn, hi: tHi }) : null, body: { en: buildBody(false), hi: buildBody(true) } };
   }
 
   var ch14 = CH.filter(function (c) { return c.id === 'physics-waves'; })[0];

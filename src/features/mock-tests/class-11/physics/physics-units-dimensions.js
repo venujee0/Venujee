@@ -1,1 +1,12909 @@
-(function(w){'use strict';w.VENU_CHAPTER_MOCK_BANKS=w.VENU_CHAPTER_MOCK_BANKS||{};w.VENU_CHAPTER_MOCK_BANKS["physics-units-dimensions"]={"questions": [{"id": "physics-units-dimensions_Q001", "difficulty": "medium", "question": {"en": "[JEE Adv] A particle is launched at u = 64 m/s at θ = 30° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 64 m/s व θ = 30° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "409.6 m", "hi": "409.6 m"}, {"en": "614.4 m", "hi": "614.4 m"}, {"en": "307.2 m", "hi": "307.2 m"}, {"en": "153.6 m", "hi": "153.6 m"}]}, {"id": "physics-units-dimensions_Q002", "difficulty": "medium", "question": {"en": "[JEE Main] Masses 16 kg and 31 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 16 kg व 31 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "211.06 N", "hi": "211.06 N"}, {"en": "235 N", "hi": "235 N"}, {"en": "160 N", "hi": "160 N"}, {"en": "223.06 N", "hi": "223.06 N"}]}, {"id": "physics-units-dimensions_Q003", "difficulty": "medium", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 25 kg, R = 4 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 25 kg, R = 4 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "100.0 kg·m²", "hi": "100.0 kg·m²"}, {"en": "200.0 kg·m²", "hi": "200.0 kg·m²"}, {"en": "500.0 kg·m²", "hi": "500.0 kg·m²"}, {"en": "600.0 kg·m²", "hi": "600.0 kg·m²"}]}, {"id": "physics-units-dimensions_Q004", "difficulty": "medium", "question": {"en": "[JEE Main] A reversible Carnot engine works between 1147 K and 212 K. Its maximum efficiency is:", "hi": "[JEE Main] 1147 K व 212 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "94.02%", "hi": "94.02%"}, {"en": "18.48%", "hi": "18.48%"}, {"en": "61.14%", "hi": "61.14%"}, {"en": "81.52%", "hi": "81.52%"}]}, {"id": "physics-units-dimensions_Q005", "difficulty": "medium", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 11 Ω, L = 4 H, C = 2 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 11 Ω, L = 4 H, C = 2 μF) का गुणता कारक Q है:"}, "options": [{"en": "143.56", "hi": "143.56"}, {"en": "257.12", "hi": "257.12"}, {"en": "64.28", "hi": "64.28"}, {"en": "128.56", "hi": "128.56"}]}, {"id": "physics-units-dimensions_Q006", "difficulty": "medium", "question": {"en": "[JEE Main] Sound source (295 Hz) approaches a stationary listener at 44 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 295 Hz ध्वनि स्रोत 44 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "261.2 Hz", "hi": "261.2 Hz"}, {"en": "356.85 Hz", "hi": "356.85 Hz"}, {"en": "338.85 Hz", "hi": "338.85 Hz"}, {"en": "295 Hz", "hi": "295 Hz"}]}, {"id": "physics-units-dimensions_Q007", "difficulty": "medium", "question": {"en": "[Olympiad] Block (3 kg) slides on smooth wedge (8 kg, θ = 53°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 8 kg, 53° वेज पर 3 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "1.454 m/s²", "hi": "1.454 m/s²"}, {"en": "7.986 m/s²", "hi": "7.986 m/s²"}, {"en": "2.908 m/s²", "hi": "2.908 m/s²"}, {"en": "2.727 m/s²", "hi": "2.727 m/s²"}]}, {"id": "physics-units-dimensions_Q008", "difficulty": "medium", "question": {"en": "[JEE Main/Adv] For Units, Dimensions and Measurement: if Z = A^2 B^3 / C^1 with % errors 3.2%, 0.4%, 1.5%, maximum % error in Z is:", "hi": "[JEE Main/Adv] मात्रक, विमाएँ एवं मापन: यदि Z = A^2 B^3 / C^1 में % त्रुटियाँ क्रमशः 3.2%, 0.4%, 1.5% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "10.5%", "hi": "10.5%"}, {"en": "9.1%", "hi": "9.1%"}, {"en": "5.1%", "hi": "5.1%"}, {"en": "6.7%", "hi": "6.7%"}]}, {"id": "physics-units-dimensions_Q009", "difficulty": "medium", "question": {"en": "[JEE Adv] A particle is launched at u = 19 m/s at θ = 53° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 19 m/s व θ = 53° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "26.14 m", "hi": "26.14 m"}, {"en": "36.1 m", "hi": "36.1 m"}, {"en": "6.54 m", "hi": "6.54 m"}, {"en": "13.07 m", "hi": "13.07 m"}]}, {"id": "physics-units-dimensions_Q010", "difficulty": "medium", "question": {"en": "[JEE Main] Masses 4 kg and 20 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 4 kg व 20 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "40 N", "hi": "40 N"}, {"en": "66.67 N", "hi": "66.67 N"}, {"en": "78.67 N", "hi": "78.67 N"}, {"en": "120 N", "hi": "120 N"}]}, {"id": "physics-units-dimensions_Q011", "difficulty": "medium", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 9 kg, R = 2 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 9 kg, R = 2 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "9.0 kg·m²", "hi": "9.0 kg·m²"}, {"en": "18.0 kg·m²", "hi": "18.0 kg·m²"}, {"en": "45.0 kg·m²", "hi": "45.0 kg·m²"}, {"en": "54.0 kg·m²", "hi": "54.0 kg·m²"}]}, {"id": "physics-units-dimensions_Q012", "difficulty": "medium", "question": {"en": "[JEE Main] A reversible Carnot engine works between 1012 K and 376 K. Its maximum efficiency is:", "hi": "[JEE Main] 1012 K व 376 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "75.35%", "hi": "75.35%"}, {"en": "47.14%", "hi": "47.14%"}, {"en": "37.15%", "hi": "37.15%"}, {"en": "62.85%", "hi": "62.85%"}]}, {"id": "physics-units-dimensions_Q013", "difficulty": "medium", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 58 Ω, L = 9 H, C = 1 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 58 Ω, L = 9 H, C = 1 μF) का गुणता कारक Q है:"}, "options": [{"en": "25.86", "hi": "25.86"}, {"en": "66.72", "hi": "66.72"}, {"en": "103.44", "hi": "103.44"}, {"en": "51.72", "hi": "51.72"}]}, {"id": "physics-units-dimensions_Q014", "difficulty": "medium", "question": {"en": "[JEE Main] Sound source (756 Hz) approaches a stationary listener at 83 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 756 Hz ध्वनि स्रोत 83 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "1000.16 Hz", "hi": "1000.16 Hz"}, {"en": "607.66 Hz", "hi": "607.66 Hz"}, {"en": "756 Hz", "hi": "756 Hz"}, {"en": "1018.16 Hz", "hi": "1018.16 Hz"}]}, {"id": "physics-units-dimensions_Q015", "difficulty": "medium", "question": {"en": "[Olympiad] Block (5 kg) slides on smooth wedge (13 kg, θ = 30°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 13 kg, 30° वेज पर 5 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "2.778 m/s²", "hi": "2.778 m/s²"}, {"en": "5.0 m/s²", "hi": "5.0 m/s²"}, {"en": "3.038 m/s²", "hi": "3.038 m/s²"}, {"en": "1.519 m/s²", "hi": "1.519 m/s²"}]}, {"id": "physics-units-dimensions_Q016", "difficulty": "medium", "question": {"en": "[JEE Main/Adv] For Units, Dimensions and Measurement: if Z = A^5 B^3 / C^2 with % errors 2.1%, 3.4%, 2.5%, maximum % error in Z is:", "hi": "[JEE Main/Adv] मात्रक, विमाएँ एवं मापन: यदि Z = A^5 B^3 / C^2 में % त्रुटियाँ क्रमशः 2.1%, 3.4%, 2.5% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "25.7%", "hi": "25.7%"}, {"en": "27.1%", "hi": "27.1%"}, {"en": "5.3%", "hi": "5.3%"}, {"en": "8.0%", "hi": "8.0%"}]}, {"id": "physics-units-dimensions_Q017", "difficulty": "medium", "question": {"en": "[JEE Adv] A particle is launched at u = 25 m/s at θ = 15° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 25 m/s व θ = 15° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "58.31 m", "hi": "58.31 m"}, {"en": "62.5 m", "hi": "62.5 m"}, {"en": "116.62 m", "hi": "116.62 m"}, {"en": "29.16 m", "hi": "29.16 m"}]}, {"id": "physics-units-dimensions_Q018", "difficulty": "medium", "question": {"en": "[JEE Main] Masses 7 kg and 25 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 7 kg व 25 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "121.38 N", "hi": "121.38 N"}, {"en": "109.38 N", "hi": "109.38 N"}, {"en": "70 N", "hi": "70 N"}, {"en": "160 N", "hi": "160 N"}]}, {"id": "physics-units-dimensions_Q019", "difficulty": "medium", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 4 kg, R = 2 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 4 kg, R = 2 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "8.0 kg·m²", "hi": "8.0 kg·m²"}, {"en": "20.0 kg·m²", "hi": "20.0 kg·m²"}, {"en": "4.0 kg·m²", "hi": "4.0 kg·m²"}, {"en": "24.0 kg·m²", "hi": "24.0 kg·m²"}]}, {"id": "physics-units-dimensions_Q020", "difficulty": "medium", "question": {"en": "[JEE Main] A reversible Carnot engine works between 1175 K and 412 K. Its maximum efficiency is:", "hi": "[JEE Main] 1175 K व 412 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "77.44%", "hi": "77.44%"}, {"en": "48.7%", "hi": "48.7%"}, {"en": "35.06%", "hi": "35.06%"}, {"en": "64.94%", "hi": "64.94%"}]}, {"id": "physics-units-dimensions_Q021", "difficulty": "medium", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 51 Ω, L = 3 H, C = 25 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 51 Ω, L = 3 H, C = 25 μF) का गुणता कारक Q है:"}, "options": [{"en": "6.79", "hi": "6.79"}, {"en": "3.4", "hi": "3.4"}, {"en": "13.58", "hi": "13.58"}, {"en": "21.79", "hi": "21.79"}]}, {"id": "physics-units-dimensions_Q022", "difficulty": "medium", "question": {"en": "[JEE Main] Sound source (854 Hz) approaches a stationary listener at 21 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 854 Hz ध्वनि स्रोत 21 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "854 Hz", "hi": "854 Hz"}, {"en": "910.22 Hz", "hi": "910.22 Hz"}, {"en": "928.22 Hz", "hi": "928.22 Hz"}, {"en": "804.32 Hz", "hi": "804.32 Hz"}]}, {"id": "physics-units-dimensions_Q023", "difficulty": "medium", "question": {"en": "[Olympiad] Block (2 kg) slides on smooth wedge (8 kg, θ = 60°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 8 kg, 60° वेज पर 2 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "8.66 m/s²", "hi": "8.66 m/s²"}, {"en": "2.0 m/s²", "hi": "2.0 m/s²"}, {"en": "1.824 m/s²", "hi": "1.824 m/s²"}, {"en": "0.912 m/s²", "hi": "0.912 m/s²"}]}, {"id": "physics-units-dimensions_Q024", "difficulty": "medium", "question": {"en": "[JEE Main/Adv] For Units, Dimensions and Measurement: if Z = A^5 B^2 / C^2 with % errors 2.4%, 1.4%, 3.2%, maximum % error in Z is:", "hi": "[JEE Main/Adv] मात्रक, विमाएँ एवं मापन: यदि Z = A^5 B^2 / C^2 में % त्रुटियाँ क्रमशः 2.4%, 1.4%, 3.2% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "22.6%", "hi": "22.6%"}, {"en": "15.6%", "hi": "15.6%"}, {"en": "21.2%", "hi": "21.2%"}, {"en": "7.0%", "hi": "7.0%"}]}, {"id": "physics-units-dimensions_Q025", "difficulty": "medium", "question": {"en": "[JEE Adv] A particle is launched at u = 21 m/s at θ = 30° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 21 m/s व θ = 30° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "44.1 m", "hi": "44.1 m"}, {"en": "66.16 m", "hi": "66.16 m"}, {"en": "16.54 m", "hi": "16.54 m"}, {"en": "33.08 m", "hi": "33.08 m"}]}, {"id": "physics-units-dimensions_Q026", "difficulty": "medium", "question": {"en": "[JEE Main] Masses 2 kg and 29 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 2 kg व 29 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "155 N", "hi": "155 N"}, {"en": "49.42 N", "hi": "49.42 N"}, {"en": "37.42 N", "hi": "37.42 N"}, {"en": "20 N", "hi": "20 N"}]}, {"id": "physics-units-dimensions_Q027", "difficulty": "medium", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 2 kg, R = 12 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 2 kg, R = 12 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "360.0 kg·m²", "hi": "360.0 kg·m²"}, {"en": "144.0 kg·m²", "hi": "144.0 kg·m²"}, {"en": "432.0 kg·m²", "hi": "432.0 kg·m²"}, {"en": "72.0 kg·m²", "hi": "72.0 kg·m²"}]}, {"id": "physics-units-dimensions_Q028", "difficulty": "medium", "question": {"en": "[JEE Main] A reversible Carnot engine works between 593 K and 364 K. Its maximum efficiency is:", "hi": "[JEE Main] 593 K व 364 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "51.12%", "hi": "51.12%"}, {"en": "28.96%", "hi": "28.96%"}, {"en": "61.38%", "hi": "61.38%"}, {"en": "38.62%", "hi": "38.62%"}]}, {"id": "physics-units-dimensions_Q029", "difficulty": "medium", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 36 Ω, L = 7 H, C = 4 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 36 Ω, L = 7 H, C = 4 μF) का गुणता कारक Q है:"}, "options": [{"en": "73.5", "hi": "73.5"}, {"en": "18.38", "hi": "18.38"}, {"en": "36.75", "hi": "36.75"}, {"en": "51.75", "hi": "51.75"}]}, {"id": "physics-units-dimensions_Q030", "difficulty": "medium", "question": {"en": "[JEE Main] Sound source (924 Hz) approaches a stationary listener at 68 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 924 Hz ध्वनि स्रोत 68 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "1173.0 Hz", "hi": "1173.0 Hz"}, {"en": "924 Hz", "hi": "924 Hz"}, {"en": "770.0 Hz", "hi": "770.0 Hz"}, {"en": "1155.0 Hz", "hi": "1155.0 Hz"}]}, {"id": "physics-units-dimensions_Q031", "difficulty": "medium", "question": {"en": "[Olympiad] Block (3 kg) slides on smooth wedge (13 kg, θ = 30°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 13 kg, 30° वेज पर 3 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "1.89 m/s²", "hi": "1.89 m/s²"}, {"en": "5.0 m/s²", "hi": "5.0 m/s²"}, {"en": "0.945 m/s²", "hi": "0.945 m/s²"}, {"en": "1.875 m/s²", "hi": "1.875 m/s²"}]}, {"id": "physics-units-dimensions_Q032", "difficulty": "medium", "question": {"en": "[JEE Main/Adv] For Units, Dimensions and Measurement: if Z = A^6 B^4 / C^1 with % errors 3.0%, 2.8%, 3.2%, maximum % error in Z is:", "hi": "[JEE Main/Adv] मात्रक, विमाएँ एवं मापन: यदि Z = A^6 B^4 / C^1 में % त्रुटियाँ क्रमशः 3.0%, 2.8%, 3.2% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "9.0%", "hi": "9.0%"}, {"en": "10.0%", "hi": "10.0%"}, {"en": "32.4%", "hi": "32.4%"}, {"en": "33.8%", "hi": "33.8%"}]}, {"id": "physics-units-dimensions_Q033", "difficulty": "medium", "question": {"en": "[JEE Adv] A particle is launched at u = 30 m/s at θ = 30° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 30 m/s व θ = 30° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "135.0 m", "hi": "135.0 m"}, {"en": "90.0 m", "hi": "90.0 m"}, {"en": "67.5 m", "hi": "67.5 m"}, {"en": "33.75 m", "hi": "33.75 m"}]}, {"id": "physics-units-dimensions_Q034", "difficulty": "medium", "question": {"en": "[JEE Main] Masses 2 kg and 25 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 2 kg व 25 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "37.04 N", "hi": "37.04 N"}, {"en": "135 N", "hi": "135 N"}, {"en": "20 N", "hi": "20 N"}, {"en": "49.04 N", "hi": "49.04 N"}]}, {"id": "physics-units-dimensions_Q035", "difficulty": "medium", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 13 kg, R = 9 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 13 kg, R = 9 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "526.5 kg·m²", "hi": "526.5 kg·m²"}, {"en": "1316.25 kg·m²", "hi": "1316.25 kg·m²"}, {"en": "1579.5 kg·m²", "hi": "1579.5 kg·m²"}, {"en": "263.25 kg·m²", "hi": "263.25 kg·m²"}]}, {"id": "physics-units-dimensions_Q036", "difficulty": "medium", "question": {"en": "[JEE Main] A reversible Carnot engine works between 461 K and 219 K. Its maximum efficiency is:", "hi": "[JEE Main] 461 K व 219 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "52.49%", "hi": "52.49%"}, {"en": "39.37%", "hi": "39.37%"}, {"en": "64.99%", "hi": "64.99%"}, {"en": "47.51%", "hi": "47.51%"}]}, {"id": "physics-units-dimensions_Q037", "difficulty": "medium", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 57 Ω, L = 6 H, C = 2 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 57 Ω, L = 6 H, C = 2 μF) का गुणता कारक Q है:"}, "options": [{"en": "60.78", "hi": "60.78"}, {"en": "45.39", "hi": "45.39"}, {"en": "15.2", "hi": "15.2"}, {"en": "30.39", "hi": "30.39"}]}, {"id": "physics-units-dimensions_Q038", "difficulty": "medium", "question": {"en": "[JEE Main] Sound source (359 Hz) approaches a stationary listener at 81 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 359 Hz ध्वनि स्रोत 81 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "489.27 Hz", "hi": "489.27 Hz"}, {"en": "289.93 Hz", "hi": "289.93 Hz"}, {"en": "359 Hz", "hi": "359 Hz"}, {"en": "471.27 Hz", "hi": "471.27 Hz"}]}, {"id": "physics-units-dimensions_Q039", "difficulty": "medium", "question": {"en": "[Olympiad] Block (5 kg) slides on smooth wedge (5 kg, θ = 30°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 5 kg, 30° वेज पर 5 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "3.464 m/s² (alt 1)", "hi": "3.464 m/s² (alt 1)"}, {"en": "5.0 m/s²", "hi": "5.0 m/s²"}, {"en": "6.928 m/s²", "hi": "6.928 m/s²"}, {"en": "3.464 m/s²", "hi": "3.464 m/s²"}]}, {"id": "physics-units-dimensions_Q040", "difficulty": "medium", "question": {"en": "[JEE Main/Adv] For Units, Dimensions and Measurement: if Z = A^1 B^3 / C^3 with % errors 2.0%, 0.9%, 0.3%, maximum % error in Z is:", "hi": "[JEE Main/Adv] मात्रक, विमाएँ एवं मापन: यदि Z = A^1 B^3 / C^3 में % त्रुटियाँ क्रमशः 2.0%, 0.9%, 0.3% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "0.2%", "hi": "0.2%"}, {"en": "7.0%", "hi": "7.0%"}, {"en": "3.2%", "hi": "3.2%"}, {"en": "5.6%", "hi": "5.6%"}]}, {"id": "physics-units-dimensions_Q041", "difficulty": "medium", "question": {"en": "[JEE Adv] A particle is launched at u = 39 m/s at θ = 53° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 39 m/s व θ = 53° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "152.1 m", "hi": "152.1 m"}, {"en": "27.55 m", "hi": "27.55 m"}, {"en": "110.18 m", "hi": "110.18 m"}, {"en": "55.09 m", "hi": "55.09 m"}]}, {"id": "physics-units-dimensions_Q042", "difficulty": "medium", "question": {"en": "[JEE Main] Masses 3 kg and 36 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 3 kg व 36 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "55.38 N", "hi": "55.38 N"}, {"en": "195 N", "hi": "195 N"}, {"en": "30 N", "hi": "30 N"}, {"en": "67.38 N", "hi": "67.38 N"}]}, {"id": "physics-units-dimensions_Q043", "difficulty": "medium", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 15 kg, R = 10 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 15 kg, R = 10 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "750.0 kg·m²", "hi": "750.0 kg·m²"}, {"en": "2250.0 kg·m²", "hi": "2250.0 kg·m²"}, {"en": "375.0 kg·m²", "hi": "375.0 kg·m²"}, {"en": "1875.0 kg·m²", "hi": "1875.0 kg·m²"}]}, {"id": "physics-units-dimensions_Q044", "difficulty": "medium", "question": {"en": "[JEE Main] A reversible Carnot engine works between 783 K and 408 K. Its maximum efficiency is:", "hi": "[JEE Main] 783 K व 408 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "60.39%", "hi": "60.39%"}, {"en": "47.89%", "hi": "47.89%"}, {"en": "52.11%", "hi": "52.11%"}, {"en": "35.92%", "hi": "35.92%"}]}, {"id": "physics-units-dimensions_Q045", "difficulty": "medium", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 75 Ω, L = 7 H, C = 10 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 75 Ω, L = 7 H, C = 10 μF) का गुणता कारक Q है:"}, "options": [{"en": "26.16", "hi": "26.16"}, {"en": "22.32", "hi": "22.32"}, {"en": "5.58", "hi": "5.58"}, {"en": "11.16", "hi": "11.16"}]}, {"id": "physics-units-dimensions_Q046", "difficulty": "medium", "question": {"en": "[JEE Main] Sound source (577 Hz) approaches a stationary listener at 21 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 577 Hz ध्वनि स्रोत 21 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "543.43 Hz", "hi": "543.43 Hz"}, {"en": "614.98 Hz", "hi": "614.98 Hz"}, {"en": "632.98 Hz", "hi": "632.98 Hz"}, {"en": "577 Hz", "hi": "577 Hz"}]}, {"id": "physics-units-dimensions_Q047", "difficulty": "medium", "question": {"en": "[Olympiad] Block (5 kg) slides on smooth wedge (6 kg, θ = 45°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 6 kg, 45° वेज पर 5 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "7.071 m/s²", "hi": "7.071 m/s²"}, {"en": "4.545 m/s²", "hi": "4.545 m/s²"}, {"en": "2.941 m/s²", "hi": "2.941 m/s²"}, {"en": "5.882 m/s²", "hi": "5.882 m/s²"}]}, {"id": "physics-units-dimensions_Q048", "difficulty": "medium", "question": {"en": "[JEE Main/Adv] For Units, Dimensions and Measurement: if Z = A^4 B^5 / C^2 with % errors 0.5%, 2.4%, 2.3%, maximum % error in Z is:", "hi": "[JEE Main/Adv] मात्रक, विमाएँ एवं मापन: यदि Z = A^4 B^5 / C^2 में % त्रुटियाँ क्रमशः 0.5%, 2.4%, 2.3% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "18.6%", "hi": "18.6%"}, {"en": "5.4%", "hi": "5.4%"}, {"en": "5.2%", "hi": "5.2%"}, {"en": "20.0%", "hi": "20.0%"}]}, {"id": "physics-units-dimensions_Q049", "difficulty": "medium", "question": {"en": "[JEE Adv] A particle is launched at u = 33 m/s at θ = 15° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 33 m/s व θ = 15° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "101.61 m", "hi": "101.61 m"}, {"en": "108.9 m", "hi": "108.9 m"}, {"en": "50.8 m", "hi": "50.8 m"}, {"en": "203.22 m", "hi": "203.22 m"}]}, {"id": "physics-units-dimensions_Q050", "difficulty": "medium", "question": {"en": "[JEE Main] Masses 18 kg and 45 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 18 kg व 45 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "257.14 N", "hi": "257.14 N"}, {"en": "315 N", "hi": "315 N"}, {"en": "180 N", "hi": "180 N"}, {"en": "269.14 N", "hi": "269.14 N"}]}, {"id": "physics-units-dimensions_Q051", "difficulty": "medium", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 7 kg, R = 7 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 7 kg, R = 7 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "514.5 kg·m²", "hi": "514.5 kg·m²"}, {"en": "171.5 kg·m²", "hi": "171.5 kg·m²"}, {"en": "428.75 kg·m²", "hi": "428.75 kg·m²"}, {"en": "85.75 kg·m²", "hi": "85.75 kg·m²"}]}, {"id": "physics-units-dimensions_Q052", "difficulty": "medium", "question": {"en": "[JEE Main] A reversible Carnot engine works between 683 K and 418 K. Its maximum efficiency is:", "hi": "[JEE Main] 683 K व 418 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "29.1%", "hi": "29.1%"}, {"en": "38.8%", "hi": "38.8%"}, {"en": "61.2%", "hi": "61.2%"}, {"en": "51.3%", "hi": "51.3%"}]}, {"id": "physics-units-dimensions_Q053", "difficulty": "medium", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 57 Ω, L = 1 H, C = 8 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 57 Ω, L = 1 H, C = 8 μF) का गुणता कारक Q है:"}, "options": [{"en": "12.4", "hi": "12.4"}, {"en": "6.2", "hi": "6.2"}, {"en": "3.1", "hi": "3.1"}, {"en": "21.2", "hi": "21.2"}]}, {"id": "physics-units-dimensions_Q054", "difficulty": "medium", "question": {"en": "[JEE Main] Sound source (346 Hz) approaches a stationary listener at 57 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 346 Hz ध्वनि स्रोत 57 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "415.69 Hz", "hi": "415.69 Hz"}, {"en": "346 Hz", "hi": "346 Hz"}, {"en": "296.32 Hz", "hi": "296.32 Hz"}, {"en": "433.69 Hz", "hi": "433.69 Hz"}]}, {"id": "physics-units-dimensions_Q055", "difficulty": "medium", "question": {"en": "[Olympiad] Block (2 kg) slides on smooth wedge (8 kg, θ = 45°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 8 kg, 45° वेज पर 2 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "2.222 m/s²", "hi": "2.222 m/s²"}, {"en": "2.0 m/s²", "hi": "2.0 m/s²"}, {"en": "7.071 m/s²", "hi": "7.071 m/s²"}, {"en": "1.111 m/s²", "hi": "1.111 m/s²"}]}, {"id": "physics-units-dimensions_Q056", "difficulty": "medium", "question": {"en": "[JEE Main/Adv] For Units, Dimensions and Measurement: if Z = A^1 B^5 / C^2 with % errors 2.3%, 3.1%, 3.0%, maximum % error in Z is:", "hi": "[JEE Main/Adv] मात्रक, विमाएँ एवं मापन: यदि Z = A^1 B^5 / C^2 में % त्रुटियाँ क्रमशः 2.3%, 3.1%, 3.0% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "23.8%", "hi": "23.8%"}, {"en": "8.4%", "hi": "8.4%"}, {"en": "25.2%", "hi": "25.2%"}, {"en": "7.2%", "hi": "7.2%"}]}, {"id": "physics-units-dimensions_Q057", "difficulty": "medium", "question": {"en": "[JEE Adv] A particle is launched at u = 63 m/s at θ = 30° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 63 m/s व θ = 30° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "595.36 m", "hi": "595.36 m"}, {"en": "396.9 m", "hi": "396.9 m"}, {"en": "297.68 m", "hi": "297.68 m"}, {"en": "148.84 m", "hi": "148.84 m"}]}, {"id": "physics-units-dimensions_Q058", "difficulty": "medium", "question": {"en": "[JEE Main] Masses 11 kg and 25 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 11 kg व 25 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "164.78 N", "hi": "164.78 N"}, {"en": "180 N", "hi": "180 N"}, {"en": "110 N", "hi": "110 N"}, {"en": "152.78 N", "hi": "152.78 N"}]}, {"id": "physics-units-dimensions_Q059", "difficulty": "medium", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 10 kg, R = 5 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 10 kg, R = 5 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "62.5 kg·m²", "hi": "62.5 kg·m²"}, {"en": "312.5 kg·m²", "hi": "312.5 kg·m²"}, {"en": "375.0 kg·m²", "hi": "375.0 kg·m²"}, {"en": "125.0 kg·m²", "hi": "125.0 kg·m²"}]}, {"id": "physics-units-dimensions_Q060", "difficulty": "medium", "question": {"en": "[JEE Main] A reversible Carnot engine works between 483 K and 392 K. Its maximum efficiency is:", "hi": "[JEE Main] 483 K व 392 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "18.84%", "hi": "18.84%"}, {"en": "14.13%", "hi": "14.13%"}, {"en": "31.34%", "hi": "31.34%"}, {"en": "81.16%", "hi": "81.16%"}]}, {"id": "physics-units-dimensions_Q061", "difficulty": "hard", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 49 Ω, L = 3 H, C = 8 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 49 Ω, L = 3 H, C = 8 μF) का गुणता कारक Q है:"}, "options": [{"en": "6.25", "hi": "6.25"}, {"en": "12.5", "hi": "12.5"}, {"en": "27.5", "hi": "27.5"}, {"en": "25.0", "hi": "25.0"}]}, {"id": "physics-units-dimensions_Q062", "difficulty": "hard", "question": {"en": "[JEE Main] Sound source (615 Hz) approaches a stationary listener at 42 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 615 Hz ध्वनि स्रोत 42 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "701.68 Hz", "hi": "701.68 Hz"}, {"en": "547.38 Hz", "hi": "547.38 Hz"}, {"en": "719.68 Hz", "hi": "719.68 Hz"}, {"en": "615 Hz", "hi": "615 Hz"}]}, {"id": "physics-units-dimensions_Q063", "difficulty": "hard", "question": {"en": "[Olympiad] Block (4 kg) slides on smooth wedge (15 kg, θ = 30°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 15 kg, 30° वेज पर 4 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "1.083 m/s²", "hi": "1.083 m/s²"}, {"en": "2.105 m/s²", "hi": "2.105 m/s²"}, {"en": "2.166 m/s²", "hi": "2.166 m/s²"}, {"en": "5.0 m/s²", "hi": "5.0 m/s²"}]}, {"id": "physics-units-dimensions_Q064", "difficulty": "hard", "question": {"en": "[JEE Main/Adv] For Units, Dimensions and Measurement: if Z = A^4 B^4 / C^1 with % errors 2.5%, 2.3%, 2.9%, maximum % error in Z is:", "hi": "[JEE Main/Adv] मात्रक, विमाएँ एवं मापन: यदि Z = A^4 B^4 / C^1 में % त्रुटियाँ क्रमशः 2.5%, 2.3%, 2.9% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "22.1%", "hi": "22.1%"}, {"en": "23.5%", "hi": "23.5%"}, {"en": "3.7%", "hi": "3.7%"}, {"en": "7.7%", "hi": "7.7%"}]}, {"id": "physics-units-dimensions_Q065", "difficulty": "hard", "question": {"en": "[JEE Adv] A particle is launched at u = 57 m/s at θ = 30° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 57 m/s व θ = 30° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "243.68 m", "hi": "243.68 m"}, {"en": "324.9 m", "hi": "324.9 m"}, {"en": "121.84 m", "hi": "121.84 m"}, {"en": "487.36 m", "hi": "487.36 m"}]}, {"id": "physics-units-dimensions_Q066", "difficulty": "hard", "question": {"en": "[JEE Main] Masses 8 kg and 35 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 8 kg व 35 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "142.23 N", "hi": "142.23 N"}, {"en": "215 N", "hi": "215 N"}, {"en": "80 N", "hi": "80 N"}, {"en": "130.23 N", "hi": "130.23 N"}]}, {"id": "physics-units-dimensions_Q067", "difficulty": "hard", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 9 kg, R = 3 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 9 kg, R = 3 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "121.5 kg·m²", "hi": "121.5 kg·m²"}, {"en": "40.5 kg·m²", "hi": "40.5 kg·m²"}, {"en": "20.25 kg·m²", "hi": "20.25 kg·m²"}, {"en": "101.25 kg·m²", "hi": "101.25 kg·m²"}]}, {"id": "physics-units-dimensions_Q068", "difficulty": "hard", "question": {"en": "[JEE Main] A reversible Carnot engine works between 1183 K and 388 K. Its maximum efficiency is:", "hi": "[JEE Main] 1183 K व 388 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "79.7%", "hi": "79.7%"}, {"en": "67.2%", "hi": "67.2%"}, {"en": "32.8%", "hi": "32.8%"}, {"en": "50.4%", "hi": "50.4%"}]}, {"id": "physics-units-dimensions_Q069", "difficulty": "hard", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 21 Ω, L = 4 H, C = 16 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 21 Ω, L = 4 H, C = 16 μF) का गुणता कारक Q है:"}, "options": [{"en": "11.9", "hi": "11.9"}, {"en": "47.62", "hi": "47.62"}, {"en": "23.81", "hi": "23.81"}, {"en": "38.81", "hi": "38.81"}]}, {"id": "physics-units-dimensions_Q070", "difficulty": "hard", "question": {"en": "[JEE Main] Sound source (265 Hz) approaches a stationary listener at 18 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 265 Hz ध्वनि स्रोत 18 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "265 Hz", "hi": "265 Hz"}, {"en": "251.68 Hz", "hi": "251.68 Hz"}, {"en": "297.81 Hz", "hi": "297.81 Hz"}, {"en": "279.81 Hz", "hi": "279.81 Hz"}]}, {"id": "physics-units-dimensions_Q071", "difficulty": "hard", "question": {"en": "[Olympiad] Block (2 kg) slides on smooth wedge (6 kg, θ = 45°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 6 kg, 45° वेज पर 2 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "2.5 m/s²", "hi": "2.5 m/s²"}, {"en": "7.071 m/s²", "hi": "7.071 m/s²"}, {"en": "1.429 m/s²", "hi": "1.429 m/s²"}, {"en": "2.858 m/s²", "hi": "2.858 m/s²"}]}, {"id": "physics-units-dimensions_Q072", "difficulty": "hard", "question": {"en": "[JEE Main/Adv] For Units, Dimensions and Measurement: if Z = A^2 B^4 / C^3 with % errors 3.1%, 0.7%, 1.1%, maximum % error in Z is:", "hi": "[JEE Main/Adv] मात्रक, विमाएँ एवं मापन: यदि Z = A^2 B^4 / C^3 में % त्रुटियाँ क्रमशः 3.1%, 0.7%, 1.1% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "4.9%", "hi": "4.9%"}, {"en": "13.7%", "hi": "13.7%"}, {"en": "6.7%", "hi": "6.7%"}, {"en": "12.3%", "hi": "12.3%"}]}, {"id": "physics-units-dimensions_Q073", "difficulty": "hard", "question": {"en": "[JEE Adv] A particle is launched at u = 64 m/s at θ = 75° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 64 m/s व θ = 75° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "27.44 m", "hi": "27.44 m"}, {"en": "13.72 m", "hi": "13.72 m"}, {"en": "409.6 m", "hi": "409.6 m"}, {"en": "54.88 m", "hi": "54.88 m"}]}, {"id": "physics-units-dimensions_Q074", "difficulty": "hard", "question": {"en": "[JEE Main] Masses 8 kg and 29 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 8 kg व 29 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "137.41 N", "hi": "137.41 N"}, {"en": "80 N", "hi": "80 N"}, {"en": "185 N", "hi": "185 N"}, {"en": "125.41 N", "hi": "125.41 N"}]}, {"id": "physics-units-dimensions_Q075", "difficulty": "hard", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 3 kg, R = 12 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 3 kg, R = 12 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "108.0 kg·m²", "hi": "108.0 kg·m²"}, {"en": "540.0 kg·m²", "hi": "540.0 kg·m²"}, {"en": "216.0 kg·m²", "hi": "216.0 kg·m²"}, {"en": "648.0 kg·m²", "hi": "648.0 kg·m²"}]}, {"id": "physics-units-dimensions_Q076", "difficulty": "hard", "question": {"en": "[JEE Main] A reversible Carnot engine works between 677 K and 248 K. Its maximum efficiency is:", "hi": "[JEE Main] 677 K व 248 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "63.37%", "hi": "63.37%"}, {"en": "47.53%", "hi": "47.53%"}, {"en": "36.63%", "hi": "36.63%"}, {"en": "75.87%", "hi": "75.87%"}]}, {"id": "physics-units-dimensions_Q077", "difficulty": "hard", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 45 Ω, L = 4 H, C = 4 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 45 Ω, L = 4 H, C = 4 μF) का गुणता कारक Q है:"}, "options": [{"en": "11.11", "hi": "11.11"}, {"en": "37.22", "hi": "37.22"}, {"en": "44.44", "hi": "44.44"}, {"en": "22.22", "hi": "22.22"}]}, {"id": "physics-units-dimensions_Q078", "difficulty": "hard", "question": {"en": "[JEE Main] Sound source (418 Hz) approaches a stationary listener at 78 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 418 Hz ध्वनि स्रोत 78 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "418 Hz", "hi": "418 Hz"}, {"en": "340.0 Hz", "hi": "340.0 Hz"}, {"en": "560.44 Hz", "hi": "560.44 Hz"}, {"en": "542.44 Hz", "hi": "542.44 Hz"}]}, {"id": "physics-units-dimensions_Q079", "difficulty": "hard", "question": {"en": "[Olympiad] Block (5 kg) slides on smooth wedge (12 kg, θ = 53°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 12 kg, 53° वेज पर 5 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "2.941 m/s²", "hi": "2.941 m/s²"}, {"en": "3.164 m/s²", "hi": "3.164 m/s²"}, {"en": "1.582 m/s²", "hi": "1.582 m/s²"}, {"en": "7.986 m/s²", "hi": "7.986 m/s²"}]}, {"id": "physics-units-dimensions_Q080", "difficulty": "hard", "question": {"en": "[JEE Main/Adv] For Units, Dimensions and Measurement: if Z = A^5 B^1 / C^2 with % errors 2.3%, 2.6%, 0.4%, maximum % error in Z is:", "hi": "[JEE Main/Adv] मात्रक, विमाएँ एवं मापन: यदि Z = A^5 B^1 / C^2 में % त्रुटियाँ क्रमशः 2.3%, 2.6%, 0.4% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "14.9%", "hi": "14.9%"}, {"en": "16.3%", "hi": "16.3%"}, {"en": "9.7%", "hi": "9.7%"}, {"en": "5.3%", "hi": "5.3%"}]}, {"id": "physics-units-dimensions_Q081", "difficulty": "hard", "question": {"en": "[JEE Adv] A particle is launched at u = 57 m/s at θ = 75° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 57 m/s व θ = 75° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "10.88 m", "hi": "10.88 m"}, {"en": "21.76 m", "hi": "21.76 m"}, {"en": "43.52 m", "hi": "43.52 m"}, {"en": "324.9 m", "hi": "324.9 m"}]}, {"id": "physics-units-dimensions_Q082", "difficulty": "hard", "question": {"en": "[JEE Main] Masses 13 kg and 42 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 13 kg व 42 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "130 N", "hi": "130 N"}, {"en": "275 N", "hi": "275 N"}, {"en": "210.55 N", "hi": "210.55 N"}, {"en": "198.55 N", "hi": "198.55 N"}]}, {"id": "physics-units-dimensions_Q083", "difficulty": "hard", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 5 kg, R = 11 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 5 kg, R = 11 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "907.5 kg·m²", "hi": "907.5 kg·m²"}, {"en": "151.25 kg·m²", "hi": "151.25 kg·m²"}, {"en": "302.5 kg·m²", "hi": "302.5 kg·m²"}, {"en": "756.25 kg·m²", "hi": "756.25 kg·m²"}]}, {"id": "physics-units-dimensions_Q084", "difficulty": "hard", "question": {"en": "[JEE Main] A reversible Carnot engine works between 882 K and 368 K. Its maximum efficiency is:", "hi": "[JEE Main] 882 K व 368 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "70.78%", "hi": "70.78%"}, {"en": "43.71%", "hi": "43.71%"}, {"en": "41.72%", "hi": "41.72%"}, {"en": "58.28%", "hi": "58.28%"}]}, {"id": "physics-units-dimensions_Q085", "difficulty": "hard", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 45 Ω, L = 5 H, C = 25 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 45 Ω, L = 5 H, C = 25 μF) का गुणता कारक Q है:"}, "options": [{"en": "9.94", "hi": "9.94"}, {"en": "24.94", "hi": "24.94"}, {"en": "19.88", "hi": "19.88"}, {"en": "4.97", "hi": "4.97"}]}, {"id": "physics-units-dimensions_Q086", "difficulty": "hard", "question": {"en": "[JEE Main] Sound source (439 Hz) approaches a stationary listener at 26 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 439 Hz ध्वनि स्रोत 26 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "493.35 Hz", "hi": "493.35 Hz"}, {"en": "439 Hz", "hi": "439 Hz"}, {"en": "407.81 Hz", "hi": "407.81 Hz"}, {"en": "475.35 Hz", "hi": "475.35 Hz"}]}, {"id": "physics-units-dimensions_Q087", "difficulty": "hard", "question": {"en": "[Olympiad] Block (5 kg) slides on smooth wedge (11 kg, θ = 37°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 11 kg, 37° वेज पर 5 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "3.125 m/s²", "hi": "3.125 m/s²"}, {"en": "6.018 m/s²", "hi": "6.018 m/s²"}, {"en": "3.752 m/s²", "hi": "3.752 m/s²"}, {"en": "1.876 m/s²", "hi": "1.876 m/s²"}]}, {"id": "physics-units-dimensions_Q088", "difficulty": "hard", "question": {"en": "[JEE Main/Adv] For Units, Dimensions and Measurement: if Z = A^6 B^4 / C^2 with % errors 3.0%, 2.3%, 1.1%, maximum % error in Z is:", "hi": "[JEE Main/Adv] मात्रक, विमाएँ एवं मापन: यदि Z = A^6 B^4 / C^2 में % त्रुटियाँ क्रमशः 3.0%, 2.3%, 1.1% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "30.8%", "hi": "30.8%"}, {"en": "29.4%", "hi": "29.4%"}, {"en": "11.0%", "hi": "11.0%"}, {"en": "6.4%", "hi": "6.4%"}]}, {"id": "physics-units-dimensions_Q089", "difficulty": "hard", "question": {"en": "[JEE Adv] A particle is launched at u = 57 m/s at θ = 37° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 57 m/s व θ = 37° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "103.61 m", "hi": "103.61 m"}, {"en": "207.23 m", "hi": "207.23 m"}, {"en": "414.46 m", "hi": "414.46 m"}, {"en": "324.9 m", "hi": "324.9 m"}]}, {"id": "physics-units-dimensions_Q090", "difficulty": "hard", "question": {"en": "[JEE Main] Masses 7 kg and 30 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 7 kg व 30 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "70 N", "hi": "70 N"}, {"en": "185 N", "hi": "185 N"}, {"en": "113.51 N", "hi": "113.51 N"}, {"en": "125.51 N", "hi": "125.51 N"}]}, {"id": "physics-units-dimensions_Q091", "difficulty": "hard", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 2 kg, R = 10 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 2 kg, R = 10 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "300.0 kg·m²", "hi": "300.0 kg·m²"}, {"en": "50.0 kg·m²", "hi": "50.0 kg·m²"}, {"en": "250.0 kg·m²", "hi": "250.0 kg·m²"}, {"en": "100.0 kg·m²", "hi": "100.0 kg·m²"}]}, {"id": "physics-units-dimensions_Q092", "difficulty": "hard", "question": {"en": "[JEE Main] A reversible Carnot engine works between 773 K and 362 K. Its maximum efficiency is:", "hi": "[JEE Main] 773 K व 362 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "39.88%", "hi": "39.88%"}, {"en": "65.67%", "hi": "65.67%"}, {"en": "46.83%", "hi": "46.83%"}, {"en": "53.17%", "hi": "53.17%"}]}, {"id": "physics-units-dimensions_Q093", "difficulty": "hard", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 71 Ω, L = 3 H, C = 10 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 71 Ω, L = 3 H, C = 10 μF) का गुणता कारक Q है:"}, "options": [{"en": "15.42", "hi": "15.42"}, {"en": "7.71", "hi": "7.71"}, {"en": "3.85", "hi": "3.85"}, {"en": "22.71", "hi": "22.71"}]}, {"id": "physics-units-dimensions_Q094", "difficulty": "hard", "question": {"en": "[JEE Main] Sound source (333 Hz) approaches a stationary listener at 35 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 333 Hz ध्वनि स्रोत 35 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "389.21 Hz", "hi": "389.21 Hz"}, {"en": "333 Hz", "hi": "333 Hz"}, {"en": "371.21 Hz", "hi": "371.21 Hz"}, {"en": "301.92 Hz", "hi": "301.92 Hz"}]}, {"id": "physics-units-dimensions_Q095", "difficulty": "hard", "question": {"en": "[Olympiad] Block (3 kg) slides on smooth wedge (1 kg, θ = 45°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 1 kg, 45° वेज पर 3 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "7.5 m/s²", "hi": "7.5 m/s²"}, {"en": "6.0 m/s²", "hi": "6.0 m/s²"}, {"en": "12.0 m/s²", "hi": "12.0 m/s²"}, {"en": "7.071 m/s²", "hi": "7.071 m/s²"}]}, {"id": "physics-units-dimensions_Q096", "difficulty": "hard", "question": {"en": "[JEE Main/Adv] For Units, Dimensions and Measurement: if Z = A^2 B^3 / C^3 with % errors 2.9%, 2.1%, 2.6%, maximum % error in Z is:", "hi": "[JEE Main/Adv] मात्रक, विमाएँ एवं मापन: यदि Z = A^2 B^3 / C^3 में % त्रुटियाँ क्रमशः 2.9%, 2.1%, 2.6% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "19.9%", "hi": "19.9%"}, {"en": "7.3%", "hi": "7.3%"}, {"en": "7.6%", "hi": "7.6%"}, {"en": "21.3%", "hi": "21.3%"}]}, {"id": "physics-units-dimensions_Q097", "difficulty": "hard", "question": {"en": "[JEE Adv] A particle is launched at u = 63 m/s at θ = 60° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 63 m/s व θ = 60° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "198.46 m", "hi": "198.46 m"}, {"en": "49.62 m", "hi": "49.62 m"}, {"en": "99.23 m", "hi": "99.23 m"}, {"en": "396.9 m", "hi": "396.9 m"}]}, {"id": "physics-units-dimensions_Q098", "difficulty": "hard", "question": {"en": "[JEE Main] Masses 3 kg and 39 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 3 kg व 39 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "55.71 N", "hi": "55.71 N"}, {"en": "67.71 N", "hi": "67.71 N"}, {"en": "210 N", "hi": "210 N"}, {"en": "30 N", "hi": "30 N"}]}, {"id": "physics-units-dimensions_Q099", "difficulty": "hard", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 9 kg, R = 11 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 9 kg, R = 11 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "1361.25 kg·m²", "hi": "1361.25 kg·m²"}, {"en": "272.25 kg·m²", "hi": "272.25 kg·m²"}, {"en": "1633.5 kg·m²", "hi": "1633.5 kg·m²"}, {"en": "544.5 kg·m²", "hi": "544.5 kg·m²"}]}, {"id": "physics-units-dimensions_Q100", "difficulty": "hard", "question": {"en": "[JEE Main] A reversible Carnot engine works between 1123 K and 374 K. Its maximum efficiency is:", "hi": "[JEE Main] 1123 K व 374 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "66.7%", "hi": "66.7%"}, {"en": "50.03%", "hi": "50.03%"}, {"en": "33.3%", "hi": "33.3%"}, {"en": "79.2%", "hi": "79.2%"}]}, {"id": "physics-units-dimensions_Q101", "difficulty": "hard", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 33 Ω, L = 8 H, C = 10 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 33 Ω, L = 8 H, C = 10 μF) का गुणता कारक Q है:"}, "options": [{"en": "54.2", "hi": "54.2"}, {"en": "13.55", "hi": "13.55"}, {"en": "42.1", "hi": "42.1"}, {"en": "27.1", "hi": "27.1"}]}, {"id": "physics-units-dimensions_Q102", "difficulty": "hard", "question": {"en": "[JEE Main] Sound source (660 Hz) approaches a stationary listener at 38 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 660 Hz ध्वनि स्रोत 38 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "761.05 Hz", "hi": "761.05 Hz"}, {"en": "743.05 Hz", "hi": "743.05 Hz"}, {"en": "593.65 Hz", "hi": "593.65 Hz"}, {"en": "660 Hz", "hi": "660 Hz"}]}, {"id": "physics-units-dimensions_Q103", "difficulty": "hard", "question": {"en": "[Olympiad] Block (2 kg) slides on smooth wedge (13 kg, θ = 45°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 13 kg, 45° वेज पर 2 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "0.714 m/s²", "hi": "0.714 m/s²"}, {"en": "1.333 m/s²", "hi": "1.333 m/s²"}, {"en": "1.428 m/s²", "hi": "1.428 m/s²"}, {"en": "7.071 m/s²", "hi": "7.071 m/s²"}]}, {"id": "physics-units-dimensions_Q104", "difficulty": "hard", "question": {"en": "[JEE Main/Adv] For Units, Dimensions and Measurement: if Z = A^2 B^3 / C^3 with % errors 1.0%, 0.8%, 0.2%, maximum % error in Z is:", "hi": "[JEE Main/Adv] मात्रक, विमाएँ एवं मापन: यदि Z = A^2 B^3 / C^3 में % त्रुटियाँ क्रमशः 1.0%, 0.8%, 0.2% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "2.0%", "hi": "2.0%"}, {"en": "6.4%", "hi": "6.4%"}, {"en": "0.2%", "hi": "0.2%"}, {"en": "5.0%", "hi": "5.0%"}]}, {"id": "physics-units-dimensions_Q105", "difficulty": "hard", "question": {"en": "[JEE Adv] A particle is launched at u = 60 m/s at θ = 53° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 60 m/s व θ = 53° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "360.0 m", "hi": "360.0 m"}, {"en": "260.78 m", "hi": "260.78 m"}, {"en": "65.19 m", "hi": "65.19 m"}, {"en": "130.39 m", "hi": "130.39 m"}]}, {"id": "physics-units-dimensions_Q106", "difficulty": "hard", "question": {"en": "[JEE Main] Masses 7 kg and 38 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 7 kg व 38 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "225 N", "hi": "225 N"}, {"en": "130.22 N", "hi": "130.22 N"}, {"en": "118.22 N", "hi": "118.22 N"}, {"en": "70 N", "hi": "70 N"}]}, {"id": "physics-units-dimensions_Q107", "difficulty": "hard", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 16 kg, R = 12 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 16 kg, R = 12 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "1152.0 kg·m²", "hi": "1152.0 kg·m²"}, {"en": "3456.0 kg·m²", "hi": "3456.0 kg·m²"}, {"en": "576.0 kg·m²", "hi": "576.0 kg·m²"}, {"en": "2880.0 kg·m²", "hi": "2880.0 kg·m²"}]}, {"id": "physics-units-dimensions_Q108", "difficulty": "hard", "question": {"en": "[JEE Main] A reversible Carnot engine works between 1078 K and 286 K. Its maximum efficiency is:", "hi": "[JEE Main] 1078 K व 286 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "73.47%", "hi": "73.47%"}, {"en": "55.1%", "hi": "55.1%"}, {"en": "26.53%", "hi": "26.53%"}, {"en": "85.97%", "hi": "85.97%"}]}, {"id": "physics-units-dimensions_Q109", "difficulty": "hard", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 23 Ω, L = 9 H, C = 16 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 23 Ω, L = 9 H, C = 16 μF) का गुणता कारक Q है:"}, "options": [{"en": "65.22", "hi": "65.22"}, {"en": "16.3", "hi": "16.3"}, {"en": "47.61", "hi": "47.61"}, {"en": "32.61", "hi": "32.61"}]}, {"id": "physics-units-dimensions_Q110", "difficulty": "hard", "question": {"en": "[JEE Main] Sound source (412 Hz) approaches a stationary listener at 83 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 412 Hz ध्वनि स्रोत 83 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "563.06 Hz", "hi": "563.06 Hz"}, {"en": "331.16 Hz", "hi": "331.16 Hz"}, {"en": "545.06 Hz", "hi": "545.06 Hz"}, {"en": "412 Hz", "hi": "412 Hz"}]}, {"id": "physics-units-dimensions_Q111", "difficulty": "hard", "question": {"en": "[Olympiad] Block (2 kg) slides on smooth wedge (4 kg, θ = 53°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 4 kg, 53° वेज पर 2 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "3.644 m/s²", "hi": "3.644 m/s²"}, {"en": "7.986 m/s²", "hi": "7.986 m/s²"}, {"en": "3.333 m/s²", "hi": "3.333 m/s²"}, {"en": "1.822 m/s²", "hi": "1.822 m/s²"}]}, {"id": "physics-units-dimensions_Q112", "difficulty": "hard", "question": {"en": "[JEE Main/Adv] For Units, Dimensions and Measurement: if Z = A^2 B^4 / C^2 with % errors 2.3%, 2.6%, 1.2%, maximum % error in Z is:", "hi": "[JEE Main/Adv] मात्रक, विमाएँ एवं मापन: यदि Z = A^2 B^4 / C^2 में % त्रुटियाँ क्रमशः 2.3%, 2.6%, 1.2% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "3.4%", "hi": "3.4%"}, {"en": "18.8%", "hi": "18.8%"}, {"en": "17.4%", "hi": "17.4%"}, {"en": "6.1%", "hi": "6.1%"}]}, {"id": "physics-units-dimensions_Q113", "difficulty": "hard", "question": {"en": "[JEE Adv] A particle is launched at u = 49 m/s at θ = 75° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 49 m/s व θ = 75° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "8.04 m", "hi": "8.04 m"}, {"en": "240.1 m", "hi": "240.1 m"}, {"en": "16.08 m", "hi": "16.08 m"}, {"en": "32.16 m", "hi": "32.16 m"}]}, {"id": "physics-units-dimensions_Q114", "difficulty": "hard", "question": {"en": "[JEE Main] Masses 6 kg and 26 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 6 kg व 26 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "97.5 N", "hi": "97.5 N"}, {"en": "60 N", "hi": "60 N"}, {"en": "109.5 N", "hi": "109.5 N"}, {"en": "160 N", "hi": "160 N"}]}, {"id": "physics-units-dimensions_Q115", "difficulty": "hard", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 5 kg, R = 7 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 5 kg, R = 7 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "306.25 kg·m²", "hi": "306.25 kg·m²"}, {"en": "122.5 kg·m²", "hi": "122.5 kg·m²"}, {"en": "367.5 kg·m²", "hi": "367.5 kg·m²"}, {"en": "61.25 kg·m²", "hi": "61.25 kg·m²"}]}, {"id": "physics-units-dimensions_Q116", "difficulty": "hard", "question": {"en": "[JEE Main] A reversible Carnot engine works between 980 K and 367 K. Its maximum efficiency is:", "hi": "[JEE Main] 980 K व 367 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "37.45%", "hi": "37.45%"}, {"en": "62.55%", "hi": "62.55%"}, {"en": "75.05%", "hi": "75.05%"}, {"en": "46.91%", "hi": "46.91%"}]}, {"id": "physics-units-dimensions_Q117", "difficulty": "hard", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 30 Ω, L = 4 H, C = 4 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 30 Ω, L = 4 H, C = 4 μF) का गुणता कारक Q है:"}, "options": [{"en": "16.66", "hi": "16.66"}, {"en": "33.33", "hi": "33.33"}, {"en": "48.33", "hi": "48.33"}, {"en": "66.66", "hi": "66.66"}]}, {"id": "physics-units-dimensions_Q118", "difficulty": "hard", "question": {"en": "[JEE Main] Sound source (866 Hz) approaches a stationary listener at 82 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 866 Hz ध्वनि स्रोत 82 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "697.73 Hz", "hi": "697.73 Hz"}, {"en": "866 Hz", "hi": "866 Hz"}, {"en": "1159.24 Hz", "hi": "1159.24 Hz"}, {"en": "1141.24 Hz", "hi": "1141.24 Hz"}]}, {"id": "physics-units-dimensions_Q119", "difficulty": "hard", "question": {"en": "[Olympiad] Block (5 kg) slides on smooth wedge (10 kg, θ = 30°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 10 kg, 30° वेज पर 5 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "1.925 m/s²", "hi": "1.925 m/s²"}, {"en": "3.85 m/s²", "hi": "3.85 m/s²"}, {"en": "5.0 m/s²", "hi": "5.0 m/s²"}, {"en": "3.333 m/s²", "hi": "3.333 m/s²"}]}, {"id": "physics-units-dimensions_Q120", "difficulty": "hard", "question": {"en": "[JEE Main/Adv] For Units, Dimensions and Measurement: if Z = A^1 B^5 / C^2 with % errors 0.5%, 1.8%, 3.1%, maximum % error in Z is:", "hi": "[JEE Main/Adv] मात्रक, विमाएँ एवं मापन: यदि Z = A^1 B^5 / C^2 में % त्रुटियाँ क्रमशः 0.5%, 1.8%, 3.1% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "15.7%", "hi": "15.7%"}, {"en": "2.3%", "hi": "2.3%"}, {"en": "17.1%", "hi": "17.1%"}, {"en": "5.4%", "hi": "5.4%"}]}, {"id": "physics-units-dimensions_Q121", "difficulty": "hard", "question": {"en": "[JEE Adv] A particle is launched at u = 15 m/s at θ = 60° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 15 m/s व θ = 60° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "11.26 m", "hi": "11.26 m"}, {"en": "5.63 m", "hi": "5.63 m"}, {"en": "22.5 m", "hi": "22.5 m"}, {"en": "2.81 m", "hi": "2.81 m"}]}, {"id": "physics-units-dimensions_Q122", "difficulty": "hard", "question": {"en": "[JEE Main] Masses 7 kg and 28 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 7 kg व 28 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "175 N", "hi": "175 N"}, {"en": "70 N", "hi": "70 N"}, {"en": "112.0 N", "hi": "112.0 N"}, {"en": "124.0 N", "hi": "124.0 N"}]}, {"id": "physics-units-dimensions_Q123", "difficulty": "hard", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 22 kg, R = 8 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 22 kg, R = 8 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "704.0 kg·m²", "hi": "704.0 kg·m²"}, {"en": "352.0 kg·m²", "hi": "352.0 kg·m²"}, {"en": "1760.0 kg·m²", "hi": "1760.0 kg·m²"}, {"en": "2112.0 kg·m²", "hi": "2112.0 kg·m²"}]}, {"id": "physics-units-dimensions_Q124", "difficulty": "hard", "question": {"en": "[JEE Main] A reversible Carnot engine works between 935 K and 400 K. Its maximum efficiency is:", "hi": "[JEE Main] 935 K व 400 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "69.72%", "hi": "69.72%"}, {"en": "42.78%", "hi": "42.78%"}, {"en": "42.91%", "hi": "42.91%"}, {"en": "57.22%", "hi": "57.22%"}]}, {"id": "physics-units-dimensions_Q125", "difficulty": "hard", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 73 Ω, L = 8 H, C = 16 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 73 Ω, L = 8 H, C = 16 μF) का गुणता कारक Q है:"}, "options": [{"en": "9.69", "hi": "9.69"}, {"en": "4.84", "hi": "4.84"}, {"en": "19.38", "hi": "19.38"}, {"en": "24.69", "hi": "24.69"}]}, {"id": "physics-units-dimensions_Q126", "difficulty": "hard", "question": {"en": "[JEE Main] Sound source (258 Hz) approaches a stationary listener at 39 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 258 Hz ध्वनि स्रोत 39 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "309.43 Hz", "hi": "309.43 Hz"}, {"en": "258 Hz", "hi": "258 Hz"}, {"en": "231.45 Hz", "hi": "231.45 Hz"}, {"en": "291.43 Hz", "hi": "291.43 Hz"}]}, {"id": "physics-units-dimensions_Q127", "difficulty": "hard", "question": {"en": "[Olympiad] Block (4 kg) slides on smooth wedge (11 kg, θ = 45°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 11 kg, 45° वेज पर 4 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "3.076 m/s²", "hi": "3.076 m/s²"}, {"en": "2.667 m/s²", "hi": "2.667 m/s²"}, {"en": "7.071 m/s²", "hi": "7.071 m/s²"}, {"en": "1.538 m/s²", "hi": "1.538 m/s²"}]}, {"id": "physics-units-dimensions_Q128", "difficulty": "hard", "question": {"en": "[JEE Main/Adv] For Units, Dimensions and Measurement: if Z = A^6 B^1 / C^2 with % errors 1.1%, 1.6%, 0.8%, maximum % error in Z is:", "hi": "[JEE Main/Adv] मात्रक, विमाएँ एवं मापन: यदि Z = A^6 B^1 / C^2 में % त्रुटियाँ क्रमशः 1.1%, 1.6%, 0.8% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "11.2%", "hi": "11.2%"}, {"en": "6.6%", "hi": "6.6%"}, {"en": "9.8%", "hi": "9.8%"}, {"en": "3.5%", "hi": "3.5%"}]}, {"id": "physics-units-dimensions_Q129", "difficulty": "hard", "question": {"en": "[JEE Adv] A particle is launched at u = 54 m/s at θ = 37° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 54 m/s व θ = 37° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "185.99 m", "hi": "185.99 m"}, {"en": "93.0 m", "hi": "93.0 m"}, {"en": "291.6 m", "hi": "291.6 m"}, {"en": "371.98 m", "hi": "371.98 m"}]}, {"id": "physics-units-dimensions_Q130", "difficulty": "hard", "question": {"en": "[JEE Main] Masses 10 kg and 19 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 10 kg व 19 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "131.03 N", "hi": "131.03 N"}, {"en": "145 N", "hi": "145 N"}, {"en": "143.03 N", "hi": "143.03 N"}, {"en": "100 N", "hi": "100 N"}]}, {"id": "physics-units-dimensions_Q131", "difficulty": "hard", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 8 kg, R = 4 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 8 kg, R = 4 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "32.0 kg·m²", "hi": "32.0 kg·m²"}, {"en": "160.0 kg·m²", "hi": "160.0 kg·m²"}, {"en": "192.0 kg·m²", "hi": "192.0 kg·m²"}, {"en": "64.0 kg·m²", "hi": "64.0 kg·m²"}]}, {"id": "physics-units-dimensions_Q132", "difficulty": "hard", "question": {"en": "[JEE Main] A reversible Carnot engine works between 983 K and 336 K. Its maximum efficiency is:", "hi": "[JEE Main] 983 K व 336 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "34.18%", "hi": "34.18%"}, {"en": "49.36%", "hi": "49.36%"}, {"en": "65.82%", "hi": "65.82%"}, {"en": "78.32%", "hi": "78.32%"}]}, {"id": "physics-units-dimensions_Q133", "difficulty": "hard", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 51 Ω, L = 2 H, C = 25 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 51 Ω, L = 2 H, C = 25 μF) का गुणता कारक Q है:"}, "options": [{"en": "20.55", "hi": "20.55"}, {"en": "5.55", "hi": "5.55"}, {"en": "2.77", "hi": "2.77"}, {"en": "11.1", "hi": "11.1"}]}, {"id": "physics-units-dimensions_Q134", "difficulty": "hard", "question": {"en": "[JEE Main] Sound source (501 Hz) approaches a stationary listener at 11 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 501 Hz ध्वनि स्रोत 11 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "535.75 Hz", "hi": "535.75 Hz"}, {"en": "485.3 Hz", "hi": "485.3 Hz"}, {"en": "501 Hz", "hi": "501 Hz"}, {"en": "517.75 Hz", "hi": "517.75 Hz"}]}, {"id": "physics-units-dimensions_Q135", "difficulty": "hard", "question": {"en": "[Olympiad] Block (2 kg) slides on smooth wedge (3 kg, θ = 53°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 3 kg, 53° वेज पर 2 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "7.986 m/s²", "hi": "7.986 m/s²"}, {"en": "4.0 m/s²", "hi": "4.0 m/s²"}, {"en": "4.496 m/s²", "hi": "4.496 m/s²"}, {"en": "2.248 m/s²", "hi": "2.248 m/s²"}]}, {"id": "physics-units-dimensions_Q136", "difficulty": "hard", "question": {"en": "[JEE Main/Adv] For Units, Dimensions and Measurement: if Z = A^2 B^1 / C^1 with % errors 1.9%, 0.3%, 1.8%, maximum % error in Z is:", "hi": "[JEE Main/Adv] मात्रक, विमाएँ एवं मापन: यदि Z = A^2 B^1 / C^1 में % त्रुटियाँ क्रमशः 1.9%, 0.3%, 1.8% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "4.0%", "hi": "4.0%"}, {"en": "5.3%", "hi": "5.3%"}, {"en": "7.3%", "hi": "7.3%"}, {"en": "5.9%", "hi": "5.9%"}]}, {"id": "physics-units-dimensions_Q137", "difficulty": "hard", "question": {"en": "[JEE Adv] A particle is launched at u = 44 m/s at θ = 60° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 44 m/s व θ = 60° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "193.6 m", "hi": "193.6 m"}, {"en": "24.2 m", "hi": "24.2 m"}, {"en": "96.8 m", "hi": "96.8 m"}, {"en": "48.4 m", "hi": "48.4 m"}]}, {"id": "physics-units-dimensions_Q138", "difficulty": "hard", "question": {"en": "[JEE Main] Masses 13 kg and 25 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 13 kg व 25 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "183.05 N", "hi": "183.05 N"}, {"en": "130 N", "hi": "130 N"}, {"en": "171.05 N", "hi": "171.05 N"}, {"en": "190 N", "hi": "190 N"}]}, {"id": "physics-units-dimensions_Q139", "difficulty": "hard", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 4 kg, R = 3 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 4 kg, R = 3 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "45.0 kg·m²", "hi": "45.0 kg·m²"}, {"en": "9.0 kg·m²", "hi": "9.0 kg·m²"}, {"en": "18.0 kg·m²", "hi": "18.0 kg·m²"}, {"en": "54.0 kg·m²", "hi": "54.0 kg·m²"}]}, {"id": "physics-units-dimensions_Q140", "difficulty": "hard", "question": {"en": "[JEE Main] A reversible Carnot engine works between 1033 K and 328 K. Its maximum efficiency is:", "hi": "[JEE Main] 1033 K व 328 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "51.19%", "hi": "51.19%"}, {"en": "68.25%", "hi": "68.25%"}, {"en": "31.75%", "hi": "31.75%"}, {"en": "80.75%", "hi": "80.75%"}]}, {"id": "physics-units-dimensions_Q141", "difficulty": "hard", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 46 Ω, L = 9 H, C = 4 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 46 Ω, L = 9 H, C = 4 μF) का गुणता कारक Q है:"}, "options": [{"en": "65.22", "hi": "65.22"}, {"en": "16.3", "hi": "16.3"}, {"en": "32.61", "hi": "32.61"}, {"en": "47.61", "hi": "47.61"}]}, {"id": "physics-units-dimensions_Q142", "difficulty": "hard", "question": {"en": "[JEE Main] Sound source (402 Hz) approaches a stationary listener at 51 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 402 Hz ध्वनि स्रोत 51 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "349.57 Hz", "hi": "349.57 Hz"}, {"en": "402 Hz", "hi": "402 Hz"}, {"en": "472.94 Hz", "hi": "472.94 Hz"}, {"en": "490.94 Hz", "hi": "490.94 Hz"}]}, {"id": "physics-units-dimensions_Q143", "difficulty": "hard", "question": {"en": "[Olympiad] Block (5 kg) slides on smooth wedge (12 kg, θ = 45°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 12 kg, 45° वेज पर 5 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "2.941 m/s²", "hi": "2.941 m/s²"}, {"en": "7.071 m/s²", "hi": "7.071 m/s²"}, {"en": "1.724 m/s²", "hi": "1.724 m/s²"}, {"en": "3.448 m/s²", "hi": "3.448 m/s²"}]}, {"id": "physics-units-dimensions_Q144", "difficulty": "hard", "question": {"en": "[JEE Main/Adv] For Units, Dimensions and Measurement: if Z = A^5 B^2 / C^2 with % errors 2.8%, 3.0%, 3.4%, maximum % error in Z is:", "hi": "[JEE Main/Adv] मात्रक, विमाएँ एवं मापन: यदि Z = A^5 B^2 / C^2 में % त्रुटियाँ क्रमशः 2.8%, 3.0%, 3.4% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "28.2%", "hi": "28.2%"}, {"en": "26.8%", "hi": "26.8%"}, {"en": "14.8%", "hi": "14.8%"}, {"en": "9.2%", "hi": "9.2%"}]}, {"id": "physics-units-dimensions_Q145", "difficulty": "hard", "question": {"en": "[JEE Adv] A particle is launched at u = 15 m/s at θ = 53° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 15 m/s व θ = 53° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "16.3 m", "hi": "16.3 m"}, {"en": "22.5 m", "hi": "22.5 m"}, {"en": "4.08 m", "hi": "4.08 m"}, {"en": "8.15 m", "hi": "8.15 m"}]}, {"id": "physics-units-dimensions_Q146", "difficulty": "hard", "question": {"en": "[JEE Main] Masses 16 kg and 41 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 16 kg व 41 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "285 N", "hi": "285 N"}, {"en": "230.18 N", "hi": "230.18 N"}, {"en": "242.18 N", "hi": "242.18 N"}, {"en": "160 N", "hi": "160 N"}]}, {"id": "physics-units-dimensions_Q147", "difficulty": "hard", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 7 kg, R = 3 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 7 kg, R = 3 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "31.5 kg·m²", "hi": "31.5 kg·m²"}, {"en": "78.75 kg·m²", "hi": "78.75 kg·m²"}, {"en": "94.5 kg·m²", "hi": "94.5 kg·m²"}, {"en": "15.75 kg·m²", "hi": "15.75 kg·m²"}]}, {"id": "physics-units-dimensions_Q148", "difficulty": "hard", "question": {"en": "[JEE Main] A reversible Carnot engine works between 502 K and 358 K. Its maximum efficiency is:", "hi": "[JEE Main] 502 K व 358 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "21.52%", "hi": "21.52%"}, {"en": "41.19%", "hi": "41.19%"}, {"en": "71.31%", "hi": "71.31%"}, {"en": "28.69%", "hi": "28.69%"}]}, {"id": "physics-units-dimensions_Q149", "difficulty": "hard", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 33 Ω, L = 3 H, C = 10 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 33 Ω, L = 3 H, C = 10 μF) का गुणता कारक Q है:"}, "options": [{"en": "31.6", "hi": "31.6"}, {"en": "33.2", "hi": "33.2"}, {"en": "8.3", "hi": "8.3"}, {"en": "16.6", "hi": "16.6"}]}, {"id": "physics-units-dimensions_Q150", "difficulty": "hard", "question": {"en": "[JEE Main] Sound source (269 Hz) approaches a stationary listener at 44 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 269 Hz ध्वनि स्रोत 44 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "326.99 Hz", "hi": "326.99 Hz"}, {"en": "269 Hz", "hi": "269 Hz"}, {"en": "308.99 Hz", "hi": "308.99 Hz"}, {"en": "238.18 Hz", "hi": "238.18 Hz"}]}, {"id": "physics-units-dimensions_Q151", "difficulty": "hard", "question": {"en": "[Olympiad] Block (4 kg) slides on smooth wedge (11 kg, θ = 30°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 11 kg, 30° वेज पर 4 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "5.0 m/s²", "hi": "5.0 m/s²"}, {"en": "1.443 m/s²", "hi": "1.443 m/s²"}, {"en": "2.886 m/s²", "hi": "2.886 m/s²"}, {"en": "2.667 m/s²", "hi": "2.667 m/s²"}]}, {"id": "physics-units-dimensions_Q152", "difficulty": "hard", "question": {"en": "[JEE Main/Adv] For Units, Dimensions and Measurement: if Z = A^2 B^2 / C^3 with % errors 1.5%, 3.2%, 1.3%, maximum % error in Z is:", "hi": "[JEE Main/Adv] मात्रक, विमाएँ एवं मापन: यदि Z = A^2 B^2 / C^3 में % त्रुटियाँ क्रमशः 1.5%, 3.2%, 1.3% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "0.5%", "hi": "0.5%"}, {"en": "6.0%", "hi": "6.0%"}, {"en": "14.7%", "hi": "14.7%"}, {"en": "13.3%", "hi": "13.3%"}]}, {"id": "physics-units-dimensions_Q153", "difficulty": "hard", "question": {"en": "[JEE Adv] A particle is launched at u = 58 m/s at θ = 30° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 58 m/s व θ = 30° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "336.4 m", "hi": "336.4 m"}, {"en": "126.15 m", "hi": "126.15 m"}, {"en": "252.3 m", "hi": "252.3 m"}, {"en": "504.6 m", "hi": "504.6 m"}]}, {"id": "physics-units-dimensions_Q154", "difficulty": "hard", "question": {"en": "[JEE Main] Masses 18 kg and 34 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 18 kg व 34 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "260 N", "hi": "260 N"}, {"en": "235.38 N", "hi": "235.38 N"}, {"en": "180 N", "hi": "180 N"}, {"en": "247.38 N", "hi": "247.38 N"}]}, {"id": "physics-units-dimensions_Q155", "difficulty": "hard", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 20 kg, R = 4 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 20 kg, R = 4 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "80.0 kg·m²", "hi": "80.0 kg·m²"}, {"en": "160.0 kg·m²", "hi": "160.0 kg·m²"}, {"en": "400.0 kg·m²", "hi": "400.0 kg·m²"}, {"en": "480.0 kg·m²", "hi": "480.0 kg·m²"}]}, {"id": "physics-units-dimensions_Q156", "difficulty": "hard", "question": {"en": "[JEE Main] A reversible Carnot engine works between 705 K and 326 K. Its maximum efficiency is:", "hi": "[JEE Main] 705 K व 326 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "53.76%", "hi": "53.76%"}, {"en": "46.24%", "hi": "46.24%"}, {"en": "66.26%", "hi": "66.26%"}, {"en": "40.32%", "hi": "40.32%"}]}, {"id": "physics-units-dimensions_Q157", "difficulty": "hard", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 10 Ω, L = 1 H, C = 8 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 10 Ω, L = 1 H, C = 8 μF) का गुणता कारक Q है:"}, "options": [{"en": "35.36", "hi": "35.36"}, {"en": "17.68", "hi": "17.68"}, {"en": "50.36", "hi": "50.36"}, {"en": "70.72", "hi": "70.72"}]}, {"id": "physics-units-dimensions_Q158", "difficulty": "hard", "question": {"en": "[JEE Main] Sound source (317 Hz) approaches a stationary listener at 13 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 317 Hz ध्वनि स्रोत 13 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "347.6 Hz", "hi": "347.6 Hz"}, {"en": "317 Hz", "hi": "317 Hz"}, {"en": "305.33 Hz", "hi": "305.33 Hz"}, {"en": "329.6 Hz", "hi": "329.6 Hz"}]}, {"id": "physics-units-dimensions_Q159", "difficulty": "hard", "question": {"en": "[Olympiad] Block (1 kg) slides on smooth wedge (4 kg, θ = 30°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 4 kg, 30° वेज पर 1 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "1.019 m/s²", "hi": "1.019 m/s²"}, {"en": "2.038 m/s²", "hi": "2.038 m/s²"}, {"en": "5.0 m/s²", "hi": "5.0 m/s²"}, {"en": "2.0 m/s²", "hi": "2.0 m/s²"}]}, {"id": "physics-units-dimensions_Q160", "difficulty": "hard", "question": {"en": "[JEE Main/Adv] For Units, Dimensions and Measurement: if Z = A^6 B^1 / C^3 with % errors 2.4%, 1.8%, 1.9%, maximum % error in Z is:", "hi": "[JEE Main/Adv] मात्रक, विमाएँ एवं मापन: यदि Z = A^6 B^1 / C^3 में % त्रुटियाँ क्रमशः 2.4%, 1.8%, 1.9% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "21.9%", "hi": "21.9%"}, {"en": "23.3%", "hi": "23.3%"}, {"en": "6.1%", "hi": "6.1%"}, {"en": "18.3%", "hi": "18.3%"}]}, {"id": "physics-units-dimensions_Q161", "difficulty": "hard", "question": {"en": "[JEE Adv] A particle is launched at u = 64 m/s at θ = 60° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 64 m/s व θ = 60° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "51.2 m", "hi": "51.2 m"}, {"en": "102.4 m", "hi": "102.4 m"}, {"en": "204.8 m", "hi": "204.8 m"}, {"en": "409.6 m", "hi": "409.6 m"}]}, {"id": "physics-units-dimensions_Q162", "difficulty": "hard", "question": {"en": "[JEE Main] Masses 4 kg and 22 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 4 kg व 22 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "40 N", "hi": "40 N"}, {"en": "130 N", "hi": "130 N"}, {"en": "67.69 N", "hi": "67.69 N"}, {"en": "79.69 N", "hi": "79.69 N"}]}, {"id": "physics-units-dimensions_Q163", "difficulty": "hard", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 15 kg, R = 4 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 15 kg, R = 4 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "360.0 kg·m²", "hi": "360.0 kg·m²"}, {"en": "300.0 kg·m²", "hi": "300.0 kg·m²"}, {"en": "60.0 kg·m²", "hi": "60.0 kg·m²"}, {"en": "120.0 kg·m²", "hi": "120.0 kg·m²"}]}, {"id": "physics-units-dimensions_Q164", "difficulty": "hard", "question": {"en": "[JEE Main] A reversible Carnot engine works between 653 K and 404 K. Its maximum efficiency is:", "hi": "[JEE Main] 653 K व 404 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "50.63%", "hi": "50.63%"}, {"en": "61.87%", "hi": "61.87%"}, {"en": "28.6%", "hi": "28.6%"}, {"en": "38.13%", "hi": "38.13%"}]}, {"id": "physics-units-dimensions_Q165", "difficulty": "hard", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 21 Ω, L = 8 H, C = 10 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 21 Ω, L = 8 H, C = 10 μF) का गुणता कारक Q है:"}, "options": [{"en": "57.59", "hi": "57.59"}, {"en": "21.3", "hi": "21.3"}, {"en": "85.18", "hi": "85.18"}, {"en": "42.59", "hi": "42.59"}]}, {"id": "physics-units-dimensions_Q166", "difficulty": "hard", "question": {"en": "[JEE Main] Sound source (800 Hz) approaches a stationary listener at 48 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 800 Hz ध्वनि स्रोत 48 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "800 Hz", "hi": "800 Hz"}, {"en": "949.51 Hz", "hi": "949.51 Hz"}, {"en": "931.51 Hz", "hi": "931.51 Hz"}, {"en": "701.03 Hz", "hi": "701.03 Hz"}]}, {"id": "physics-units-dimensions_Q167", "difficulty": "hard", "question": {"en": "[Olympiad] Block (1 kg) slides on smooth wedge (1 kg, θ = 37°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 1 kg, 37° वेज पर 1 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "5.0 m/s²", "hi": "5.0 m/s²"}, {"en": "7.056 m/s²", "hi": "7.056 m/s²"}, {"en": "6.018 m/s²", "hi": "6.018 m/s²"}, {"en": "3.528 m/s²", "hi": "3.528 m/s²"}]}, {"id": "physics-units-dimensions_Q168", "difficulty": "hard", "question": {"en": "[JEE Main/Adv] For Units, Dimensions and Measurement: if Z = A^4 B^3 / C^3 with % errors 1.1%, 3.2%, 1.2%, maximum % error in Z is:", "hi": "[JEE Main/Adv] मात्रक, विमाएँ एवं मापन: यदि Z = A^4 B^3 / C^3 में % त्रुटियाँ क्रमशः 1.1%, 3.2%, 1.2% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "5.5%", "hi": "5.5%"}, {"en": "19.0%", "hi": "19.0%"}, {"en": "17.6%", "hi": "17.6%"}, {"en": "1.6%", "hi": "1.6%"}]}, {"id": "physics-units-dimensions_Q169", "difficulty": "hard", "question": {"en": "[JEE Adv] A particle is launched at u = 58 m/s at θ = 75° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 58 m/s व θ = 75° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "45.06 m", "hi": "45.06 m"}, {"en": "11.27 m", "hi": "11.27 m"}, {"en": "22.53 m", "hi": "22.53 m"}, {"en": "336.4 m", "hi": "336.4 m"}]}, {"id": "physics-units-dimensions_Q170", "difficulty": "hard", "question": {"en": "[JEE Main] Masses 17 kg and 24 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 17 kg व 24 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "211.02 N", "hi": "211.02 N"}, {"en": "199.02 N", "hi": "199.02 N"}, {"en": "170 N", "hi": "170 N"}, {"en": "205 N", "hi": "205 N"}]}, {"id": "physics-units-dimensions_Q171", "difficulty": "hard", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 23 kg, R = 8 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 23 kg, R = 8 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "736.0 kg·m²", "hi": "736.0 kg·m²"}, {"en": "2208.0 kg·m²", "hi": "2208.0 kg·m²"}, {"en": "1840.0 kg·m²", "hi": "1840.0 kg·m²"}, {"en": "368.0 kg·m²", "hi": "368.0 kg·m²"}]}, {"id": "physics-units-dimensions_Q172", "difficulty": "hard", "question": {"en": "[JEE Main] A reversible Carnot engine works between 887 K and 402 K. Its maximum efficiency is:", "hi": "[JEE Main] 887 K व 402 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "67.18%", "hi": "67.18%"}, {"en": "41.01%", "hi": "41.01%"}, {"en": "54.68%", "hi": "54.68%"}, {"en": "45.32%", "hi": "45.32%"}]}, {"id": "physics-units-dimensions_Q173", "difficulty": "hard", "question": {"en": "[JEE Main] Sound source (930 Hz) approaches a stationary listener at 65 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 930 Hz ध्वनि स्रोत 65 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "930 Hz", "hi": "930 Hz"}, {"en": "1149.82 Hz", "hi": "1149.82 Hz"}, {"en": "1167.82 Hz", "hi": "1167.82 Hz"}, {"en": "780.74 Hz", "hi": "780.74 Hz"}]}, {"id": "physics-units-dimensions_Q174", "difficulty": "hard", "question": {"en": "[Olympiad] Block (4 kg) slides on smooth wedge (10 kg, θ = 53°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 10 kg, 53° वेज पर 4 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "2.857 m/s²", "hi": "2.857 m/s²"}, {"en": "3.064 m/s²", "hi": "3.064 m/s²"}, {"en": "1.532 m/s²", "hi": "1.532 m/s²"}, {"en": "7.986 m/s²", "hi": "7.986 m/s²"}]}, {"id": "physics-units-dimensions_Q175", "difficulty": "hard", "question": {"en": "[JEE Main/Adv] For Units, Dimensions and Measurement: if Z = A^1 B^1 / C^2 with % errors 3.3%, 2.0%, 0.8%, maximum % error in Z is:", "hi": "[JEE Main/Adv] मात्रक, विमाएँ एवं मापन: यदि Z = A^1 B^1 / C^2 में % त्रुटियाँ क्रमशः 3.3%, 2.0%, 0.8% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "6.1%", "hi": "6.1%"}, {"en": "2.9%", "hi": "2.9%"}, {"en": "6.9%", "hi": "6.9%"}, {"en": "8.3%", "hi": "8.3%"}]}, {"id": "physics-units-dimensions_Q176", "difficulty": "hard", "question": {"en": "[JEE Adv] A particle is launched at u = 45 m/s at θ = 30° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 45 m/s व θ = 30° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "303.76 m", "hi": "303.76 m"}, {"en": "75.94 m", "hi": "75.94 m"}, {"en": "151.88 m", "hi": "151.88 m"}, {"en": "202.5 m", "hi": "202.5 m"}]}, {"id": "physics-units-dimensions_Q177", "difficulty": "hard", "question": {"en": "[JEE Main] Masses 13 kg and 28 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 13 kg व 28 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "177.56 N", "hi": "177.56 N"}, {"en": "189.56 N", "hi": "189.56 N"}, {"en": "205 N", "hi": "205 N"}, {"en": "130 N", "hi": "130 N"}]}, {"id": "physics-units-dimensions_Q178", "difficulty": "hard", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 5 kg, R = 1 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 5 kg, R = 1 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "2.5 kg·m²", "hi": "2.5 kg·m²"}, {"en": "1.25 kg·m²", "hi": "1.25 kg·m²"}, {"en": "6.25 kg·m²", "hi": "6.25 kg·m²"}, {"en": "7.5 kg·m²", "hi": "7.5 kg·m²"}]}, {"id": "physics-units-dimensions_Q179", "difficulty": "hard", "question": {"en": "[JEE Main] A reversible Carnot engine works between 482 K and 262 K. Its maximum efficiency is:", "hi": "[JEE Main] 482 K व 262 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "34.23%", "hi": "34.23%"}, {"en": "58.14%", "hi": "58.14%"}, {"en": "54.36%", "hi": "54.36%"}, {"en": "45.64%", "hi": "45.64%"}]}, {"id": "physics-units-dimensions_Q180", "difficulty": "hard", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 65 Ω, L = 6 H, C = 2 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 65 Ω, L = 6 H, C = 2 μF) का गुणता कारक Q है:"}, "options": [{"en": "13.32", "hi": "13.32"}, {"en": "53.3", "hi": "53.3"}, {"en": "41.65", "hi": "41.65"}, {"en": "26.65", "hi": "26.65"}]}, {"id": "physics-units-dimensions_Q181", "difficulty": "hard", "question": {"en": "[JEE Main] Sound source (635 Hz) approaches a stationary listener at 60 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 635 Hz ध्वनि स्रोत 60 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "539.75 Hz", "hi": "539.75 Hz"}, {"en": "635 Hz", "hi": "635 Hz"}, {"en": "789.07 Hz", "hi": "789.07 Hz"}, {"en": "771.07 Hz", "hi": "771.07 Hz"}]}, {"id": "physics-units-dimensions_Q182", "difficulty": "hard", "question": {"en": "[Olympiad] Block (4 kg) slides on smooth wedge (2 kg, θ = 37°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 2 kg, 37° वेज पर 4 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "5.575 m/s²", "hi": "5.575 m/s²"}, {"en": "6.018 m/s²", "hi": "6.018 m/s²"}, {"en": "11.15 m/s²", "hi": "11.15 m/s²"}, {"en": "6.667 m/s²", "hi": "6.667 m/s²"}]}, {"id": "physics-units-dimensions_Q183", "difficulty": "hard", "question": {"en": "[JEE Main/Adv] For Units, Dimensions and Measurement: if Z = A^5 B^4 / C^4 with % errors 0.9%, 0.9%, 1.1%, maximum % error in Z is:", "hi": "[JEE Main/Adv] मात्रक, विमाएँ एवं मापन: यदि Z = A^5 B^4 / C^4 में % त्रुटियाँ क्रमशः 0.9%, 0.9%, 1.1% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "5.3%", "hi": "5.3%"}, {"en": "12.5%", "hi": "12.5%"}, {"en": "13.9%", "hi": "13.9%"}, {"en": "2.9%", "hi": "2.9%"}]}, {"id": "physics-units-dimensions_Q184", "difficulty": "hard", "question": {"en": "[JEE Adv] A particle is launched at u = 40 m/s at θ = 45° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 40 m/s व θ = 45° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "160.0 m", "hi": "160.0 m"}, {"en": "80.0 m", "hi": "80.0 m"}, {"en": "80.0 m (alt 1)", "hi": "80.0 m (alt 1)"}, {"en": "40.0 m", "hi": "40.0 m"}]}, {"id": "physics-units-dimensions_Q185", "difficulty": "hard", "question": {"en": "[JEE Main] Masses 17 kg and 40 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 17 kg व 40 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "250.6 N", "hi": "250.6 N"}, {"en": "238.6 N", "hi": "238.6 N"}, {"en": "285 N", "hi": "285 N"}, {"en": "170 N", "hi": "170 N"}]}, {"id": "physics-units-dimensions_Q186", "difficulty": "hard", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 8 kg, R = 8 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 8 kg, R = 8 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "640.0 kg·m²", "hi": "640.0 kg·m²"}, {"en": "768.0 kg·m²", "hi": "768.0 kg·m²"}, {"en": "256.0 kg·m²", "hi": "256.0 kg·m²"}, {"en": "128.0 kg·m²", "hi": "128.0 kg·m²"}]}, {"id": "physics-units-dimensions_Q187", "difficulty": "hard", "question": {"en": "[JEE Main] A reversible Carnot engine works between 724 K and 283 K. Its maximum efficiency is:", "hi": "[JEE Main] 724 K व 283 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "45.68%", "hi": "45.68%"}, {"en": "39.09%", "hi": "39.09%"}, {"en": "73.41%", "hi": "73.41%"}, {"en": "60.91%", "hi": "60.91%"}]}, {"id": "physics-units-dimensions_Q188", "difficulty": "hard", "question": {"en": "[JEE Main] Sound source (922 Hz) approaches a stationary listener at 82 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 922 Hz ध्वनि स्रोत 82 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "1215.04 Hz", "hi": "1215.04 Hz"}, {"en": "742.84 Hz", "hi": "742.84 Hz"}, {"en": "922 Hz", "hi": "922 Hz"}, {"en": "1233.04 Hz", "hi": "1233.04 Hz"}]}, {"id": "physics-units-dimensions_Q189", "difficulty": "hard", "question": {"en": "[Olympiad] Block (2 kg) slides on smooth wedge (11 kg, θ = 37°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 11 kg, 37° वेज पर 2 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "6.018 m/s²", "hi": "6.018 m/s²"}, {"en": "1.538 m/s²", "hi": "1.538 m/s²"}, {"en": "0.82 m/s²", "hi": "0.82 m/s²"}, {"en": "1.64 m/s²", "hi": "1.64 m/s²"}]}, {"id": "physics-units-dimensions_Q190", "difficulty": "hard", "question": {"en": "[JEE Main/Adv] For Units, Dimensions and Measurement: if Z = A^6 B^4 / C^3 with % errors 1.9%, 0.6%, 3.1%, maximum % error in Z is:", "hi": "[JEE Main/Adv] मात्रक, विमाएँ एवं मापन: यदि Z = A^6 B^4 / C^3 में % त्रुटियाँ क्रमशः 1.9%, 0.6%, 3.1% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "23.1%", "hi": "23.1%"}, {"en": "18.3%", "hi": "18.3%"}, {"en": "5.6%", "hi": "5.6%"}, {"en": "24.5%", "hi": "24.5%"}]}, {"id": "physics-units-dimensions_Q191", "difficulty": "hard", "question": {"en": "[JEE Adv] A particle is launched at u = 11 m/s at θ = 60° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 11 m/s व θ = 60° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "12.1 m", "hi": "12.1 m"}, {"en": "1.51 m", "hi": "1.51 m"}, {"en": "3.03 m", "hi": "3.03 m"}, {"en": "6.06 m", "hi": "6.06 m"}]}, {"id": "physics-units-dimensions_Q192", "difficulty": "hard", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 4 kg, R = 9 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 4 kg, R = 9 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "486.0 kg·m²", "hi": "486.0 kg·m²"}, {"en": "405.0 kg·m²", "hi": "405.0 kg·m²"}, {"en": "162.0 kg·m²", "hi": "162.0 kg·m²"}, {"en": "81.0 kg·m²", "hi": "81.0 kg·m²"}]}, {"id": "physics-units-dimensions_Q193", "difficulty": "hard", "question": {"en": "[JEE Main] A reversible Carnot engine works between 867 K and 272 K. Its maximum efficiency is:", "hi": "[JEE Main] 867 K व 272 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "51.47%", "hi": "51.47%"}, {"en": "31.37%", "hi": "31.37%"}, {"en": "81.13%", "hi": "81.13%"}, {"en": "68.63%", "hi": "68.63%"}]}, {"id": "physics-units-dimensions_Q194", "difficulty": "hard", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 9 Ω, L = 7 H, C = 4 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 9 Ω, L = 7 H, C = 4 μF) का गुणता कारक Q है:"}, "options": [{"en": "161.99", "hi": "161.99"}, {"en": "293.98", "hi": "293.98"}, {"en": "73.5", "hi": "73.5"}, {"en": "146.99", "hi": "146.99"}]}, {"id": "physics-units-dimensions_Q195", "difficulty": "hard", "question": {"en": "[JEE Main] Sound source (500 Hz) approaches a stationary listener at 76 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 500 Hz ध्वनि स्रोत 76 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "408.65 Hz", "hi": "408.65 Hz"}, {"en": "643.94 Hz", "hi": "643.94 Hz"}, {"en": "661.94 Hz", "hi": "661.94 Hz"}, {"en": "500 Hz", "hi": "500 Hz"}]}, {"id": "physics-units-dimensions_Q196", "difficulty": "hard", "question": {"en": "[Olympiad] Block (4 kg) slides on smooth wedge (2 kg, θ = 45°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 2 kg, 45° वेज पर 4 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "6.667 m/s²", "hi": "6.667 m/s²"}, {"en": "10.0 m/s²", "hi": "10.0 m/s²"}, {"en": "5.0 m/s²", "hi": "5.0 m/s²"}, {"en": "7.071 m/s²", "hi": "7.071 m/s²"}]}, {"id": "physics-units-dimensions_Q197", "difficulty": "hard", "question": {"en": "[JEE Main/Adv] For Units, Dimensions and Measurement: if Z = A^3 B^3 / C^2 with % errors 0.4%, 1.5%, 1.4%, maximum % error in Z is:", "hi": "[JEE Main/Adv] मात्रक, विमाएँ एवं मापन: यदि Z = A^3 B^3 / C^2 में % त्रुटियाँ क्रमशः 0.4%, 1.5%, 1.4% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "8.5%", "hi": "8.5%"}, {"en": "3.3%", "hi": "3.3%"}, {"en": "0.5%", "hi": "0.5%"}, {"en": "9.9%", "hi": "9.9%"}]}, {"id": "physics-units-dimensions_Q198", "difficulty": "hard", "question": {"en": "[JEE Adv] A particle is launched at u = 61 m/s at θ = 15° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 61 m/s व θ = 15° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "347.17 m", "hi": "347.17 m"}, {"en": "694.34 m", "hi": "694.34 m"}, {"en": "372.1 m", "hi": "372.1 m"}, {"en": "173.59 m", "hi": "173.59 m"}]}, {"id": "physics-units-dimensions_Q199", "difficulty": "hard", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 23 kg, R = 12 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 23 kg, R = 12 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "1656.0 kg·m²", "hi": "1656.0 kg·m²"}, {"en": "4968.0 kg·m²", "hi": "4968.0 kg·m²"}, {"en": "828.0 kg·m²", "hi": "828.0 kg·m²"}, {"en": "4140.0 kg·m²", "hi": "4140.0 kg·m²"}]}, {"id": "physics-units-dimensions_Q200", "difficulty": "hard", "question": {"en": "[JEE Main] A reversible Carnot engine works between 682 K and 352 K. Its maximum efficiency is:", "hi": "[JEE Main] 682 K व 352 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "36.29%", "hi": "36.29%"}, {"en": "51.61%", "hi": "51.61%"}, {"en": "48.39%", "hi": "48.39%"}, {"en": "60.89%", "hi": "60.89%"}]}, {"id": "physics-units-dimensions_Q201", "difficulty": "hard", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 68 Ω, L = 9 H, C = 2 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 68 Ω, L = 9 H, C = 2 μF) का गुणता कारक Q है:"}, "options": [{"en": "31.2", "hi": "31.2"}, {"en": "46.2", "hi": "46.2"}, {"en": "15.6", "hi": "15.6"}, {"en": "62.4", "hi": "62.4"}]}, {"id": "physics-units-dimensions_Q202", "difficulty": "hard", "question": {"en": "[JEE Main] Sound source (294 Hz) approaches a stationary listener at 83 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 294 Hz ध्वनि स्रोत 83 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "236.31 Hz", "hi": "236.31 Hz"}, {"en": "388.95 Hz", "hi": "388.95 Hz"}, {"en": "294 Hz", "hi": "294 Hz"}, {"en": "406.95 Hz", "hi": "406.95 Hz"}]}, {"id": "physics-units-dimensions_Q203", "difficulty": "hard", "question": {"en": "[Olympiad] Block (4 kg) slides on smooth wedge (11 kg, θ = 53°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 11 kg, 53° वेज पर 4 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "2.838 m/s²", "hi": "2.838 m/s²"}, {"en": "7.986 m/s²", "hi": "7.986 m/s²"}, {"en": "1.419 m/s²", "hi": "1.419 m/s²"}, {"en": "2.667 m/s²", "hi": "2.667 m/s²"}]}, {"id": "physics-units-dimensions_Q204", "difficulty": "hard", "question": {"en": "[JEE Main/Adv] For Units, Dimensions and Measurement: if Z = A^2 B^1 / C^3 with % errors 3.3%, 1.8%, 1.0%, maximum % error in Z is:", "hi": "[JEE Main/Adv] मात्रक, विमाएँ एवं मापन: यदि Z = A^2 B^1 / C^3 में % त्रुटियाँ क्रमशः 3.3%, 1.8%, 1.0% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "6.1%", "hi": "6.1%"}, {"en": "11.4%", "hi": "11.4%"}, {"en": "7.8%", "hi": "7.8%"}, {"en": "12.8%", "hi": "12.8%"}]}, {"id": "physics-units-dimensions_Q205", "difficulty": "hard", "question": {"en": "[JEE Adv] A particle is launched at u = 34 m/s at θ = 30° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 34 m/s व θ = 30° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "173.4 m", "hi": "173.4 m"}, {"en": "86.7 m", "hi": "86.7 m"}, {"en": "115.6 m", "hi": "115.6 m"}, {"en": "43.35 m", "hi": "43.35 m"}]}, {"id": "physics-units-dimensions_Q206", "difficulty": "hard", "question": {"en": "[JEE Main] Masses 5 kg and 45 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 5 kg व 45 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "50 N", "hi": "50 N"}, {"en": "102.0 N", "hi": "102.0 N"}, {"en": "90.0 N", "hi": "90.0 N"}, {"en": "250 N", "hi": "250 N"}]}, {"id": "physics-units-dimensions_Q207", "difficulty": "hard", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 18 kg, R = 9 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 18 kg, R = 9 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "729.0 kg·m²", "hi": "729.0 kg·m²"}, {"en": "364.5 kg·m²", "hi": "364.5 kg·m²"}, {"en": "2187.0 kg·m²", "hi": "2187.0 kg·m²"}, {"en": "1822.5 kg·m²", "hi": "1822.5 kg·m²"}]}, {"id": "physics-units-dimensions_Q208", "difficulty": "hard", "question": {"en": "[JEE Main] A reversible Carnot engine works between 912 K and 363 K. Its maximum efficiency is:", "hi": "[JEE Main] 912 K व 363 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "60.2%", "hi": "60.2%"}, {"en": "39.8%", "hi": "39.8%"}, {"en": "72.7%", "hi": "72.7%"}, {"en": "45.15%", "hi": "45.15%"}]}, {"id": "physics-units-dimensions_Q209", "difficulty": "hard", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 44 Ω, L = 5 H, C = 1 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 44 Ω, L = 5 H, C = 1 μF) का गुणता कारक Q है:"}, "options": [{"en": "50.82", "hi": "50.82"}, {"en": "101.64", "hi": "101.64"}, {"en": "65.82", "hi": "65.82"}, {"en": "25.41", "hi": "25.41"}]}, {"id": "physics-units-dimensions_Q210", "difficulty": "hard", "question": {"en": "[JEE Main] Sound source (721 Hz) approaches a stationary listener at 76 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 721 Hz ध्वनि स्रोत 76 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "928.56 Hz", "hi": "928.56 Hz"}, {"en": "946.56 Hz", "hi": "946.56 Hz"}, {"en": "589.28 Hz", "hi": "589.28 Hz"}, {"en": "721 Hz", "hi": "721 Hz"}]}, {"id": "physics-units-dimensions_Q211", "difficulty": "olympiad", "question": {"en": "[Olympiad] Block (2 kg) slides on smooth wedge (3 kg, θ = 37°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 3 kg, 37° वेज पर 2 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "5.162 m/s²", "hi": "5.162 m/s²"}, {"en": "4.0 m/s²", "hi": "4.0 m/s²"}, {"en": "2.581 m/s²", "hi": "2.581 m/s²"}, {"en": "6.018 m/s²", "hi": "6.018 m/s²"}]}, {"id": "physics-units-dimensions_Q212", "difficulty": "olympiad", "question": {"en": "[JEE Main/Adv] For Units, Dimensions and Measurement: if Z = A^5 B^3 / C^2 with % errors 2.7%, 0.8%, 0.7%, maximum % error in Z is:", "hi": "[JEE Main/Adv] मात्रक, विमाएँ एवं मापन: यदि Z = A^5 B^3 / C^2 में % त्रुटियाँ क्रमशः 2.7%, 0.8%, 0.7% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "18.7%", "hi": "18.7%"}, {"en": "4.2%", "hi": "4.2%"}, {"en": "12.5%", "hi": "12.5%"}, {"en": "17.3%", "hi": "17.3%"}]}, {"id": "physics-units-dimensions_Q213", "difficulty": "olympiad", "question": {"en": "[JEE Adv] A particle is launched at u = 52 m/s at θ = 15° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 52 m/s व θ = 15° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "252.29 m", "hi": "252.29 m"}, {"en": "126.14 m", "hi": "126.14 m"}, {"en": "270.4 m", "hi": "270.4 m"}, {"en": "504.58 m", "hi": "504.58 m"}]}, {"id": "physics-units-dimensions_Q214", "difficulty": "olympiad", "question": {"en": "[JEE Main] Masses 3 kg and 40 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 3 kg व 40 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "55.81 N", "hi": "55.81 N"}, {"en": "30 N", "hi": "30 N"}, {"en": "215 N", "hi": "215 N"}, {"en": "67.81 N", "hi": "67.81 N"}]}, {"id": "physics-units-dimensions_Q215", "difficulty": "olympiad", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 5 kg, R = 2 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 5 kg, R = 2 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "30.0 kg·m²", "hi": "30.0 kg·m²"}, {"en": "10.0 kg·m²", "hi": "10.0 kg·m²"}, {"en": "25.0 kg·m²", "hi": "25.0 kg·m²"}, {"en": "5.0 kg·m²", "hi": "5.0 kg·m²"}]}, {"id": "physics-units-dimensions_Q216", "difficulty": "olympiad", "question": {"en": "[JEE Main] A reversible Carnot engine works between 948 K and 307 K. Its maximum efficiency is:", "hi": "[JEE Main] 948 K व 307 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "32.38%", "hi": "32.38%"}, {"en": "67.62%", "hi": "67.62%"}, {"en": "80.12%", "hi": "80.12%"}, {"en": "50.72%", "hi": "50.72%"}]}, {"id": "physics-units-dimensions_Q217", "difficulty": "olympiad", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 48 Ω, L = 6 H, C = 25 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 48 Ω, L = 6 H, C = 25 μF) का गुणता कारक Q है:"}, "options": [{"en": "25.21", "hi": "25.21"}, {"en": "20.42", "hi": "20.42"}, {"en": "5.11", "hi": "5.11"}, {"en": "10.21", "hi": "10.21"}]}, {"id": "physics-units-dimensions_Q218", "difficulty": "olympiad", "question": {"en": "[JEE Main] Sound source (804 Hz) approaches a stationary listener at 81 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 804 Hz ध्वनि स्रोत 81 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "804 Hz", "hi": "804 Hz"}, {"en": "649.31 Hz", "hi": "649.31 Hz"}, {"en": "1073.44 Hz", "hi": "1073.44 Hz"}, {"en": "1055.44 Hz", "hi": "1055.44 Hz"}]}, {"id": "physics-units-dimensions_Q219", "difficulty": "olympiad", "question": {"en": "[Olympiad] Block (1 kg) slides on smooth wedge (4 kg, θ = 45°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 4 kg, 45° वेज पर 1 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "7.071 m/s²", "hi": "7.071 m/s²"}, {"en": "2.0 m/s²", "hi": "2.0 m/s²"}, {"en": "2.222 m/s²", "hi": "2.222 m/s²"}, {"en": "1.111 m/s²", "hi": "1.111 m/s²"}]}, {"id": "physics-units-dimensions_Q220", "difficulty": "olympiad", "question": {"en": "[JEE Main/Adv] For Units, Dimensions and Measurement: if Z = A^6 B^4 / C^3 with % errors 0.8%, 2.5%, 3.4%, maximum % error in Z is:", "hi": "[JEE Main/Adv] मात्रक, विमाएँ एवं मापन: यदि Z = A^6 B^4 / C^3 में % त्रुटियाँ क्रमशः 0.8%, 2.5%, 3.4% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "26.4%", "hi": "26.4%"}, {"en": "5.0%", "hi": "5.0%"}, {"en": "25.0%", "hi": "25.0%"}, {"en": "6.7%", "hi": "6.7%"}]}, {"id": "physics-units-dimensions_Q221", "difficulty": "olympiad", "question": {"en": "[JEE Adv] A particle is launched at u = 52 m/s at θ = 37° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 52 m/s व θ = 37° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "86.23 m", "hi": "86.23 m"}, {"en": "270.4 m", "hi": "270.4 m"}, {"en": "172.47 m", "hi": "172.47 m"}, {"en": "344.94 m", "hi": "344.94 m"}]}, {"id": "physics-units-dimensions_Q222", "difficulty": "olympiad", "question": {"en": "[JEE Main] Masses 16 kg and 29 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 16 kg व 29 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "160 N", "hi": "160 N"}, {"en": "218.22 N", "hi": "218.22 N"}, {"en": "206.22 N", "hi": "206.22 N"}, {"en": "225 N", "hi": "225 N"}]}, {"id": "physics-units-dimensions_Q223", "difficulty": "olympiad", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 17 kg, R = 11 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 17 kg, R = 11 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "3085.5 kg·m²", "hi": "3085.5 kg·m²"}, {"en": "514.25 kg·m²", "hi": "514.25 kg·m²"}, {"en": "1028.5 kg·m²", "hi": "1028.5 kg·m²"}, {"en": "2571.25 kg·m²", "hi": "2571.25 kg·m²"}]}, {"id": "physics-units-dimensions_Q224", "difficulty": "olympiad", "question": {"en": "[JEE Main] A reversible Carnot engine works between 547 K and 286 K. Its maximum efficiency is:", "hi": "[JEE Main] 547 K व 286 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "52.29%", "hi": "52.29%"}, {"en": "47.71%", "hi": "47.71%"}, {"en": "60.21%", "hi": "60.21%"}, {"en": "35.78%", "hi": "35.78%"}]}, {"id": "physics-units-dimensions_Q225", "difficulty": "olympiad", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 64 Ω, L = 2 H, C = 10 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 64 Ω, L = 2 H, C = 10 μF) का गुणता कारक Q है:"}, "options": [{"en": "21.99", "hi": "21.99"}, {"en": "13.98", "hi": "13.98"}, {"en": "6.99", "hi": "6.99"}, {"en": "3.5", "hi": "3.5"}]}, {"id": "physics-units-dimensions_Q226", "difficulty": "olympiad", "question": {"en": "[JEE Main] Sound source (623 Hz) approaches a stationary listener at 15 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 623 Hz ध्वनि स्रोत 15 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "623 Hz", "hi": "623 Hz"}, {"en": "651.75 Hz", "hi": "651.75 Hz"}, {"en": "669.75 Hz", "hi": "669.75 Hz"}, {"en": "596.68 Hz", "hi": "596.68 Hz"}]}, {"id": "physics-units-dimensions_Q227", "difficulty": "olympiad", "question": {"en": "[Olympiad] Block (1 kg) slides on smooth wedge (7 kg, θ = 60°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 7 kg, 60° वेज पर 1 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "1.25 m/s²", "hi": "1.25 m/s²"}, {"en": "1.118 m/s²", "hi": "1.118 m/s²"}, {"en": "0.559 m/s²", "hi": "0.559 m/s²"}, {"en": "8.66 m/s²", "hi": "8.66 m/s²"}]}, {"id": "physics-units-dimensions_Q228", "difficulty": "olympiad", "question": {"en": "[JEE Main/Adv] For Units, Dimensions and Measurement: if Z = A^2 B^1 / C^2 with % errors 0.9%, 2.3%, 0.4%, maximum % error in Z is:", "hi": "[JEE Main/Adv] मात्रक, विमाएँ एवं मापन: यदि Z = A^2 B^1 / C^2 में % त्रुटियाँ क्रमशः 0.9%, 2.3%, 0.4% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "3.6%", "hi": "3.6%"}, {"en": "0.3%", "hi": "0.3%"}, {"en": "4.9%", "hi": "4.9%"}, {"en": "6.3%", "hi": "6.3%"}]}, {"id": "physics-units-dimensions_Q229", "difficulty": "olympiad", "question": {"en": "[JEE Adv] A particle is launched at u = 35 m/s at θ = 30° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 35 m/s व θ = 30° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "91.88 m", "hi": "91.88 m"}, {"en": "122.5 m", "hi": "122.5 m"}, {"en": "183.76 m", "hi": "183.76 m"}, {"en": "45.94 m", "hi": "45.94 m"}]}, {"id": "physics-units-dimensions_Q230", "difficulty": "olympiad", "question": {"en": "[JEE Main] Masses 8 kg and 34 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 8 kg व 34 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "129.52 N", "hi": "129.52 N"}, {"en": "80 N", "hi": "80 N"}, {"en": "141.52 N", "hi": "141.52 N"}, {"en": "210 N", "hi": "210 N"}]}, {"id": "physics-units-dimensions_Q231", "difficulty": "olympiad", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 25 kg, R = 2 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 25 kg, R = 2 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "50.0 kg·m²", "hi": "50.0 kg·m²"}, {"en": "25.0 kg·m²", "hi": "25.0 kg·m²"}, {"en": "125.0 kg·m²", "hi": "125.0 kg·m²"}, {"en": "150.0 kg·m²", "hi": "150.0 kg·m²"}]}, {"id": "physics-units-dimensions_Q232", "difficulty": "olympiad", "question": {"en": "[JEE Main] A reversible Carnot engine works between 953 K and 405 K. Its maximum efficiency is:", "hi": "[JEE Main] 953 K व 405 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "57.5%", "hi": "57.5%"}, {"en": "43.12%", "hi": "43.12%"}, {"en": "42.5%", "hi": "42.5%"}, {"en": "70.0%", "hi": "70.0%"}]}, {"id": "physics-units-dimensions_Q233", "difficulty": "olympiad", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 35 Ω, L = 1 H, C = 1 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 35 Ω, L = 1 H, C = 1 μF) का गुणता कारक Q है:"}, "options": [{"en": "43.57", "hi": "43.57"}, {"en": "14.29", "hi": "14.29"}, {"en": "57.14", "hi": "57.14"}, {"en": "28.57", "hi": "28.57"}]}, {"id": "physics-units-dimensions_Q234", "difficulty": "olympiad", "question": {"en": "[JEE Main] Sound source (324 Hz) approaches a stationary listener at 32 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 324 Hz ध्वनि स्रोत 32 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "375.66 Hz", "hi": "375.66 Hz"}, {"en": "357.66 Hz", "hi": "357.66 Hz"}, {"en": "296.13 Hz", "hi": "296.13 Hz"}, {"en": "324 Hz", "hi": "324 Hz"}]}, {"id": "physics-units-dimensions_Q235", "difficulty": "olympiad", "question": {"en": "[Olympiad] Block (2 kg) slides on smooth wedge (1 kg, θ = 37°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 1 kg, 37° वेज पर 2 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "11.15 m/s²", "hi": "11.15 m/s²"}, {"en": "6.018 m/s²", "hi": "6.018 m/s²"}, {"en": "5.575 m/s²", "hi": "5.575 m/s²"}, {"en": "6.667 m/s²", "hi": "6.667 m/s²"}]}, {"id": "physics-units-dimensions_Q236", "difficulty": "olympiad", "question": {"en": "[JEE Main/Adv] For Units, Dimensions and Measurement: if Z = A^1 B^1 / C^2 with % errors 1.7%, 2.4%, 2.8%, maximum % error in Z is:", "hi": "[JEE Main/Adv] मात्रक, विमाएँ एवं मापन: यदि Z = A^1 B^1 / C^2 में % त्रुटियाँ क्रमशः 1.7%, 2.4%, 2.8% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "9.7%", "hi": "9.7%"}, {"en": "11.1%", "hi": "11.1%"}, {"en": "4.9%", "hi": "4.9%"}, {"en": "6.9%", "hi": "6.9%"}]}, {"id": "physics-units-dimensions_Q237", "difficulty": "olympiad", "question": {"en": "[JEE Adv] A particle is launched at u = 65 m/s at θ = 30° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 65 m/s व θ = 30° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "633.76 m", "hi": "633.76 m"}, {"en": "316.88 m", "hi": "316.88 m"}, {"en": "422.5 m", "hi": "422.5 m"}, {"en": "158.44 m", "hi": "158.44 m"}]}, {"id": "physics-units-dimensions_Q238", "difficulty": "olympiad", "question": {"en": "[JEE Main] Masses 5 kg and 34 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 5 kg व 34 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "87.18 N", "hi": "87.18 N"}, {"en": "99.18 N", "hi": "99.18 N"}, {"en": "195 N", "hi": "195 N"}, {"en": "50 N", "hi": "50 N"}]}, {"id": "physics-units-dimensions_Q239", "difficulty": "olympiad", "question": {"en": "[JEE Main] A reversible Carnot engine works between 614 K and 241 K. Its maximum efficiency is:", "hi": "[JEE Main] 614 K व 241 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "39.25%", "hi": "39.25%"}, {"en": "73.25%", "hi": "73.25%"}, {"en": "60.75%", "hi": "60.75%"}, {"en": "45.56%", "hi": "45.56%"}]}, {"id": "physics-units-dimensions_Q240", "difficulty": "olympiad", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 71 Ω, L = 4 H, C = 16 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 71 Ω, L = 4 H, C = 16 μF) का गुणता कारक Q है:"}, "options": [{"en": "22.04", "hi": "22.04"}, {"en": "7.04", "hi": "7.04"}, {"en": "3.52", "hi": "3.52"}, {"en": "14.08", "hi": "14.08"}]}, {"id": "physics-units-dimensions_Q241", "difficulty": "olympiad", "question": {"en": "[JEE Main] Sound source (776 Hz) approaches a stationary listener at 39 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 776 Hz ध्वनि स्रोत 39 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "696.15 Hz", "hi": "696.15 Hz"}, {"en": "876.54 Hz", "hi": "876.54 Hz"}, {"en": "776 Hz", "hi": "776 Hz"}, {"en": "894.54 Hz", "hi": "894.54 Hz"}]}, {"id": "physics-units-dimensions_Q242", "difficulty": "olympiad", "question": {"en": "[Olympiad] Block (5 kg) slides on smooth wedge (1 kg, θ = 53°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 1 kg, 53° वेज पर 5 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "7.986 m/s²", "hi": "7.986 m/s²"}, {"en": "5.737 m/s²", "hi": "5.737 m/s²"}, {"en": "11.474 m/s²", "hi": "11.474 m/s²"}, {"en": "8.333 m/s²", "hi": "8.333 m/s²"}]}, {"id": "physics-units-dimensions_Q243", "difficulty": "olympiad", "question": {"en": "[JEE Main/Adv] For Units, Dimensions and Measurement: if Z = A^1 B^3 / C^1 with % errors 1.9%, 1.6%, 1.6%, maximum % error in Z is:", "hi": "[JEE Main/Adv] मात्रक, विमाएँ एवं मापन: यदि Z = A^1 B^3 / C^1 में % त्रुटियाँ क्रमशः 1.9%, 1.6%, 1.6% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "9.7%", "hi": "9.7%"}, {"en": "1.3%", "hi": "1.3%"}, {"en": "5.1%", "hi": "5.1%"}, {"en": "8.3%", "hi": "8.3%"}]}, {"id": "physics-units-dimensions_Q244", "difficulty": "olympiad", "question": {"en": "[JEE Adv] A particle is launched at u = 57 m/s at θ = 45° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 57 m/s व θ = 45° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "162.45 m (alt 1)", "hi": "162.45 m (alt 1)"}, {"en": "81.22 m", "hi": "81.22 m"}, {"en": "324.9 m", "hi": "324.9 m"}, {"en": "162.45 m", "hi": "162.45 m"}]}, {"id": "physics-units-dimensions_Q245", "difficulty": "olympiad", "question": {"en": "[JEE Main] Masses 18 kg and 43 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 18 kg व 43 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "253.77 N", "hi": "253.77 N"}, {"en": "265.77 N", "hi": "265.77 N"}, {"en": "305 N", "hi": "305 N"}, {"en": "180 N", "hi": "180 N"}]}, {"id": "physics-units-dimensions_Q246", "difficulty": "olympiad", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 16 kg, R = 9 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 16 kg, R = 9 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "648.0 kg·m²", "hi": "648.0 kg·m²"}, {"en": "1944.0 kg·m²", "hi": "1944.0 kg·m²"}, {"en": "1620.0 kg·m²", "hi": "1620.0 kg·m²"}, {"en": "324.0 kg·m²", "hi": "324.0 kg·m²"}]}, {"id": "physics-units-dimensions_Q247", "difficulty": "olympiad", "question": {"en": "[JEE Main] A reversible Carnot engine works between 849 K and 392 K. Its maximum efficiency is:", "hi": "[JEE Main] 849 K व 392 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "66.33%", "hi": "66.33%"}, {"en": "46.17%", "hi": "46.17%"}, {"en": "40.37%", "hi": "40.37%"}, {"en": "53.83%", "hi": "53.83%"}]}, {"id": "physics-units-dimensions_Q248", "difficulty": "olympiad", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 35 Ω, L = 3 H, C = 2 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 35 Ω, L = 3 H, C = 2 μF) का गुणता कारक Q है:"}, "options": [{"en": "17.5", "hi": "17.5"}, {"en": "34.99", "hi": "34.99"}, {"en": "69.98", "hi": "69.98"}, {"en": "49.99", "hi": "49.99"}]}, {"id": "physics-units-dimensions_Q249", "difficulty": "olympiad", "question": {"en": "[JEE Main] Sound source (676 Hz) approaches a stationary listener at 21 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 676 Hz ध्वनि स्रोत 21 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "676 Hz", "hi": "676 Hz"}, {"en": "636.68 Hz", "hi": "636.68 Hz"}, {"en": "738.5 Hz", "hi": "738.5 Hz"}, {"en": "720.5 Hz", "hi": "720.5 Hz"}]}, {"id": "physics-units-dimensions_Q250", "difficulty": "olympiad", "question": {"en": "[Olympiad] Block (1 kg) slides on smooth wedge (14 kg, θ = 37°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 14 kg, 37° वेज पर 1 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "0.335 m/s²", "hi": "0.335 m/s²"}, {"en": "0.67 m/s²", "hi": "0.67 m/s²"}, {"en": "0.667 m/s²", "hi": "0.667 m/s²"}, {"en": "6.018 m/s²", "hi": "6.018 m/s²"}]}, {"id": "physics-units-dimensions_Q251", "difficulty": "olympiad", "question": {"en": "[JEE Main/Adv] For Units, Dimensions and Measurement: if Z = A^4 B^1 / C^3 with % errors 1.1%, 1.2%, 0.2%, maximum % error in Z is:", "hi": "[JEE Main/Adv] मात्रक, विमाएँ एवं मापन: यदि Z = A^4 B^1 / C^3 में % त्रुटियाँ क्रमशः 1.1%, 1.2%, 0.2% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "6.2%", "hi": "6.2%"}, {"en": "2.5%", "hi": "2.5%"}, {"en": "3.8%", "hi": "3.8%"}, {"en": "7.6%", "hi": "7.6%"}]}, {"id": "physics-units-dimensions_Q252", "difficulty": "olympiad", "question": {"en": "[JEE Adv] A particle is launched at u = 47 m/s at θ = 37° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 47 m/s व θ = 37° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "220.9 m", "hi": "220.9 m"}, {"en": "281.78 m", "hi": "281.78 m"}, {"en": "70.44 m", "hi": "70.44 m"}, {"en": "140.89 m", "hi": "140.89 m"}]}, {"id": "physics-units-dimensions_Q253", "difficulty": "olympiad", "question": {"en": "[JEE Main] Masses 10 kg and 41 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 10 kg व 41 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "172.78 N", "hi": "172.78 N"}, {"en": "255 N", "hi": "255 N"}, {"en": "160.78 N", "hi": "160.78 N"}, {"en": "100 N", "hi": "100 N"}]}, {"id": "physics-units-dimensions_Q254", "difficulty": "olympiad", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 24 kg, R = 3 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 24 kg, R = 3 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "54.0 kg·m²", "hi": "54.0 kg·m²"}, {"en": "108.0 kg·m²", "hi": "108.0 kg·m²"}, {"en": "270.0 kg·m²", "hi": "270.0 kg·m²"}, {"en": "324.0 kg·m²", "hi": "324.0 kg·m²"}]}, {"id": "physics-units-dimensions_Q255", "difficulty": "olympiad", "question": {"en": "[JEE Main] A reversible Carnot engine works between 842 K and 279 K. Its maximum efficiency is:", "hi": "[JEE Main] 842 K व 279 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "50.14%", "hi": "50.14%"}, {"en": "66.86%", "hi": "66.86%"}, {"en": "79.36%", "hi": "79.36%"}, {"en": "33.14%", "hi": "33.14%"}]}, {"id": "physics-units-dimensions_Q256", "difficulty": "olympiad", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 51 Ω, L = 3 H, C = 2 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 51 Ω, L = 3 H, C = 2 μF) का गुणता कारक Q है:"}, "options": [{"en": "24.01", "hi": "24.01"}, {"en": "12.01", "hi": "12.01"}, {"en": "48.02", "hi": "48.02"}, {"en": "39.01", "hi": "39.01"}]}, {"id": "physics-units-dimensions_Q257", "difficulty": "olympiad", "question": {"en": "[JEE Main] Sound source (706 Hz) approaches a stationary listener at 56 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 706 Hz ध्वनि स्रोत 56 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "706 Hz", "hi": "706 Hz"}, {"en": "606.16 Hz", "hi": "606.16 Hz"}, {"en": "845.21 Hz", "hi": "845.21 Hz"}, {"en": "863.21 Hz", "hi": "863.21 Hz"}]}, {"id": "physics-units-dimensions_Q258", "difficulty": "olympiad", "question": {"en": "[JEE Main/Adv] For Units, Dimensions and Measurement: if Z = A^2 B^1 / C^1 with % errors 2.7%, 0.7%, 1.2%, maximum % error in Z is:", "hi": "[JEE Main/Adv] मात्रक, विमाएँ एवं मापन: यदि Z = A^2 B^1 / C^1 में % त्रुटियाँ क्रमशः 2.7%, 0.7%, 1.2% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "5.9%", "hi": "5.9%"}, {"en": "7.3%", "hi": "7.3%"}, {"en": "4.6%", "hi": "4.6%"}, {"en": "8.7%", "hi": "8.7%"}]}, {"id": "physics-units-dimensions_Q259", "difficulty": "olympiad", "question": {"en": "[JEE Adv] A particle is launched at u = 41 m/s at θ = 15° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 41 m/s व θ = 15° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "168.1 m", "hi": "168.1 m"}, {"en": "313.68 m", "hi": "313.68 m"}, {"en": "78.42 m", "hi": "78.42 m"}, {"en": "156.84 m", "hi": "156.84 m"}]}, {"id": "physics-units-dimensions_Q260", "difficulty": "olympiad", "question": {"en": "[JEE Main] Masses 4 kg and 19 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 4 kg व 19 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "78.09 N", "hi": "78.09 N"}, {"en": "115 N", "hi": "115 N"}, {"en": "40 N", "hi": "40 N"}, {"en": "66.09 N", "hi": "66.09 N"}]}, {"id": "physics-units-dimensions_Q261", "difficulty": "olympiad", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 15 kg, R = 11 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 15 kg, R = 11 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "907.5 kg·m²", "hi": "907.5 kg·m²"}, {"en": "453.75 kg·m²", "hi": "453.75 kg·m²"}, {"en": "2268.75 kg·m²", "hi": "2268.75 kg·m²"}, {"en": "2722.5 kg·m²", "hi": "2722.5 kg·m²"}]}, {"id": "physics-units-dimensions_Q262", "difficulty": "olympiad", "question": {"en": "[JEE Main] A reversible Carnot engine works between 709 K and 341 K. Its maximum efficiency is:", "hi": "[JEE Main] 709 K व 341 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "51.9%", "hi": "51.9%"}, {"en": "64.4%", "hi": "64.4%"}, {"en": "48.1%", "hi": "48.1%"}, {"en": "38.92%", "hi": "38.92%"}]}, {"id": "physics-units-dimensions_Q263", "difficulty": "olympiad", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 40 Ω, L = 7 H, C = 10 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 40 Ω, L = 7 H, C = 10 μF) का गुणता कारक Q है:"}, "options": [{"en": "10.46", "hi": "10.46"}, {"en": "20.92", "hi": "20.92"}, {"en": "41.84", "hi": "41.84"}, {"en": "35.92", "hi": "35.92"}]}, {"id": "physics-units-dimensions_Q264", "difficulty": "olympiad", "question": {"en": "[JEE Main] Sound source (644 Hz) approaches a stationary listener at 48 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 644 Hz ध्वनि स्रोत 48 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "564.33 Hz", "hi": "564.33 Hz"}, {"en": "767.86 Hz", "hi": "767.86 Hz"}, {"en": "749.86 Hz", "hi": "749.86 Hz"}, {"en": "644 Hz", "hi": "644 Hz"}]}, {"id": "physics-units-dimensions_Q265", "difficulty": "olympiad", "question": {"en": "[Olympiad] Block (4 kg) slides on smooth wedge (7 kg, θ = 30°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 7 kg, 30° वेज पर 4 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "4.33 m/s²", "hi": "4.33 m/s²"}, {"en": "5.0 m/s²", "hi": "5.0 m/s²"}, {"en": "2.165 m/s²", "hi": "2.165 m/s²"}, {"en": "3.636 m/s²", "hi": "3.636 m/s²"}]}, {"id": "physics-units-dimensions_Q266", "difficulty": "olympiad", "question": {"en": "[JEE Main/Adv] For Units, Dimensions and Measurement: if Z = A^3 B^3 / C^2 with % errors 1.5%, 0.8%, 2.6%, maximum % error in Z is:", "hi": "[JEE Main/Adv] मात्रक, विमाएँ एवं मापन: यदि Z = A^3 B^3 / C^2 में % त्रुटियाँ क्रमशः 1.5%, 0.8%, 2.6% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "4.9%", "hi": "4.9%"}, {"en": "12.1%", "hi": "12.1%"}, {"en": "7.3%", "hi": "7.3%"}, {"en": "13.5%", "hi": "13.5%"}]}, {"id": "physics-units-dimensions_Q267", "difficulty": "olympiad", "question": {"en": "[JEE Adv] A particle is launched at u = 40 m/s at θ = 53° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 40 m/s व θ = 53° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "115.9 m", "hi": "115.9 m"}, {"en": "57.95 m", "hi": "57.95 m"}, {"en": "160.0 m", "hi": "160.0 m"}, {"en": "28.98 m", "hi": "28.98 m"}]}, {"id": "physics-units-dimensions_Q268", "difficulty": "olympiad", "question": {"en": "[JEE Main] Masses 12 kg and 25 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 12 kg व 25 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "174.16 N", "hi": "174.16 N"}, {"en": "162.16 N", "hi": "162.16 N"}, {"en": "120 N", "hi": "120 N"}, {"en": "185 N", "hi": "185 N"}]}, {"id": "physics-units-dimensions_Q269", "difficulty": "olympiad", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 13 kg, R = 10 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 13 kg, R = 10 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "325.0 kg·m²", "hi": "325.0 kg·m²"}, {"en": "1625.0 kg·m²", "hi": "1625.0 kg·m²"}, {"en": "1950.0 kg·m²", "hi": "1950.0 kg·m²"}, {"en": "650.0 kg·m²", "hi": "650.0 kg·m²"}]}, {"id": "physics-units-dimensions_Q270", "difficulty": "olympiad", "question": {"en": "[JEE Main] A reversible Carnot engine works between 935 K and 207 K. Its maximum efficiency is:", "hi": "[JEE Main] 935 K व 207 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "90.36%", "hi": "90.36%"}, {"en": "77.86%", "hi": "77.86%"}, {"en": "58.39%", "hi": "58.39%"}, {"en": "22.14%", "hi": "22.14%"}]}, {"id": "physics-units-dimensions_Q271", "difficulty": "olympiad", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 42 Ω, L = 3 H, C = 1 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 42 Ω, L = 3 H, C = 1 μF) का गुणता कारक Q है:"}, "options": [{"en": "82.48", "hi": "82.48"}, {"en": "41.24", "hi": "41.24"}, {"en": "56.24", "hi": "56.24"}, {"en": "20.62", "hi": "20.62"}]}, {"id": "physics-units-dimensions_Q272", "difficulty": "olympiad", "question": {"en": "[JEE Main] Sound source (592 Hz) approaches a stationary listener at 26 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 592 Hz ध्वनि स्रोत 26 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "641.02 Hz", "hi": "641.02 Hz"}, {"en": "592 Hz", "hi": "592 Hz"}, {"en": "549.95 Hz", "hi": "549.95 Hz"}, {"en": "659.02 Hz", "hi": "659.02 Hz"}]}, {"id": "physics-units-dimensions_Q273", "difficulty": "olympiad", "question": {"en": "[Olympiad] Block (4 kg) slides on smooth wedge (14 kg, θ = 37°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 14 kg, 37° वेज पर 4 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "1.244 m/s²", "hi": "1.244 m/s²"}, {"en": "2.488 m/s²", "hi": "2.488 m/s²"}, {"en": "6.018 m/s²", "hi": "6.018 m/s²"}, {"en": "2.222 m/s²", "hi": "2.222 m/s²"}]}, {"id": "physics-units-dimensions_Q274", "difficulty": "olympiad", "question": {"en": "[JEE Main/Adv] For Units, Dimensions and Measurement: if Z = A^3 B^5 / C^4 with % errors 0.3%, 1.5%, 1.9%, maximum % error in Z is:", "hi": "[JEE Main/Adv] मात्रक, विमाएँ एवं मापन: यदि Z = A^3 B^5 / C^4 में % त्रुटियाँ क्रमशः 0.3%, 1.5%, 1.9% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "17.4%", "hi": "17.4%"}, {"en": "3.7%", "hi": "3.7%"}, {"en": "1.0%", "hi": "1.0%"}, {"en": "16.0%", "hi": "16.0%"}]}, {"id": "physics-units-dimensions_Q275", "difficulty": "olympiad", "question": {"en": "[JEE Adv] A particle is launched at u = 38 m/s at θ = 75° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 38 m/s व θ = 75° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "9.67 m", "hi": "9.67 m"}, {"en": "19.34 m", "hi": "19.34 m"}, {"en": "144.4 m", "hi": "144.4 m"}, {"en": "4.83 m", "hi": "4.83 m"}]}, {"id": "physics-units-dimensions_Q276", "difficulty": "olympiad", "question": {"en": "[JEE Main] Masses 14 kg and 44 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 14 kg व 44 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "290 N", "hi": "290 N"}, {"en": "212.41 N", "hi": "212.41 N"}, {"en": "140 N", "hi": "140 N"}, {"en": "224.41 N", "hi": "224.41 N"}]}, {"id": "physics-units-dimensions_Q277", "difficulty": "olympiad", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 21 kg, R = 1 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 21 kg, R = 1 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "31.5 kg·m²", "hi": "31.5 kg·m²"}, {"en": "26.25 kg·m²", "hi": "26.25 kg·m²"}, {"en": "10.5 kg·m²", "hi": "10.5 kg·m²"}, {"en": "5.25 kg·m²", "hi": "5.25 kg·m²"}]}, {"id": "physics-units-dimensions_Q278", "difficulty": "olympiad", "question": {"en": "[JEE Main] A reversible Carnot engine works between 1170 K and 385 K. Its maximum efficiency is:", "hi": "[JEE Main] 1170 K व 385 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "50.32%", "hi": "50.32%"}, {"en": "32.91%", "hi": "32.91%"}, {"en": "67.09%", "hi": "67.09%"}, {"en": "79.59%", "hi": "79.59%"}]}, {"id": "physics-units-dimensions_Q279", "difficulty": "olympiad", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 57 Ω, L = 7 H, C = 16 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 57 Ω, L = 7 H, C = 16 μF) का गुणता कारक Q है:"}, "options": [{"en": "5.8", "hi": "5.8"}, {"en": "23.2", "hi": "23.2"}, {"en": "26.6", "hi": "26.6"}, {"en": "11.6", "hi": "11.6"}]}, {"id": "physics-units-dimensions_Q280", "difficulty": "olympiad", "question": {"en": "[JEE Main] Sound source (868 Hz) approaches a stationary listener at 10 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 868 Hz ध्वनि स्रोत 10 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "868 Hz", "hi": "868 Hz"}, {"en": "843.2 Hz", "hi": "843.2 Hz"}, {"en": "912.3 Hz", "hi": "912.3 Hz"}, {"en": "894.3 Hz", "hi": "894.3 Hz"}]}, {"id": "physics-units-dimensions_Q281", "difficulty": "olympiad", "question": {"en": "[Olympiad] Block (5 kg) slides on smooth wedge (8 kg, θ = 53°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 8 kg, 53° वेज पर 5 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "7.986 m/s²", "hi": "7.986 m/s²"}, {"en": "3.846 m/s²", "hi": "3.846 m/s²"}, {"en": "4.296 m/s²", "hi": "4.296 m/s²"}, {"en": "2.148 m/s²", "hi": "2.148 m/s²"}]}, {"id": "physics-units-dimensions_Q282", "difficulty": "olympiad", "question": {"en": "[JEE Main/Adv] For Units, Dimensions and Measurement: if Z = A^2 B^4 / C^2 with % errors 2.1%, 1.8%, 3.2%, maximum % error in Z is:", "hi": "[JEE Main/Adv] मात्रक, विमाएँ एवं मापन: यदि Z = A^2 B^4 / C^2 में % त्रुटियाँ क्रमशः 2.1%, 1.8%, 3.2% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "19.2%", "hi": "19.2%"}, {"en": "3.4%", "hi": "3.4%"}, {"en": "17.8%", "hi": "17.8%"}, {"en": "7.1%", "hi": "7.1%"}]}, {"id": "physics-units-dimensions_Q283", "difficulty": "olympiad", "question": {"en": "[JEE Adv] A particle is launched at u = 13 m/s at θ = 53° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 13 m/s व θ = 53° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "16.9 m", "hi": "16.9 m"}, {"en": "6.12 m", "hi": "6.12 m"}, {"en": "3.06 m", "hi": "3.06 m"}, {"en": "12.24 m", "hi": "12.24 m"}]}, {"id": "physics-units-dimensions_Q284", "difficulty": "olympiad", "question": {"en": "[JEE Main] Masses 17 kg and 22 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 17 kg व 22 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "195 N", "hi": "195 N"}, {"en": "203.79 N", "hi": "203.79 N"}, {"en": "170 N", "hi": "170 N"}, {"en": "191.79 N", "hi": "191.79 N"}]}, {"id": "physics-units-dimensions_Q285", "difficulty": "olympiad", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 6 kg, R = 1 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 6 kg, R = 1 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "3.0 kg·m²", "hi": "3.0 kg·m²"}, {"en": "7.5 kg·m²", "hi": "7.5 kg·m²"}, {"en": "9.0 kg·m²", "hi": "9.0 kg·m²"}, {"en": "1.5 kg·m²", "hi": "1.5 kg·m²"}]}, {"id": "physics-units-dimensions_Q286", "difficulty": "olympiad", "question": {"en": "[JEE Main] A reversible Carnot engine works between 582 K and 308 K. Its maximum efficiency is:", "hi": "[JEE Main] 582 K व 308 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "59.58%", "hi": "59.58%"}, {"en": "35.31%", "hi": "35.31%"}, {"en": "52.92%", "hi": "52.92%"}, {"en": "47.08%", "hi": "47.08%"}]}, {"id": "physics-units-dimensions_Q287", "difficulty": "olympiad", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 48 Ω, L = 2 H, C = 25 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 48 Ω, L = 2 H, C = 25 μF) का गुणता कारक Q है:"}, "options": [{"en": "2.94", "hi": "2.94"}, {"en": "20.89", "hi": "20.89"}, {"en": "11.78", "hi": "11.78"}, {"en": "5.89", "hi": "5.89"}]}, {"id": "physics-units-dimensions_Q288", "difficulty": "olympiad", "question": {"en": "[JEE Main] Sound source (756 Hz) approaches a stationary listener at 85 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 756 Hz ध्वनि स्रोत 85 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "604.8 Hz", "hi": "604.8 Hz"}, {"en": "1026.0 Hz", "hi": "1026.0 Hz"}, {"en": "1008.0 Hz", "hi": "1008.0 Hz"}, {"en": "756 Hz", "hi": "756 Hz"}]}, {"id": "physics-units-dimensions_Q289", "difficulty": "olympiad", "question": {"en": "[Olympiad] Block (2 kg) slides on smooth wedge (7 kg, θ = 30°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 7 kg, 30° वेज पर 2 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "2.31 m/s²", "hi": "2.31 m/s²"}, {"en": "2.222 m/s²", "hi": "2.222 m/s²"}, {"en": "5.0 m/s²", "hi": "5.0 m/s²"}, {"en": "1.155 m/s²", "hi": "1.155 m/s²"}]}, {"id": "physics-units-dimensions_Q290", "difficulty": "olympiad", "question": {"en": "[JEE Main/Adv] For Units, Dimensions and Measurement: if Z = A^2 B^5 / C^2 with % errors 2.9%, 3.4%, 3.0%, maximum % error in Z is:", "hi": "[JEE Main/Adv] मात्रक, विमाएँ एवं मापन: यदि Z = A^2 B^5 / C^2 में % त्रुटियाँ क्रमशः 2.9%, 3.4%, 3.0% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "30.2%", "hi": "30.2%"}, {"en": "5.2%", "hi": "5.2%"}, {"en": "28.8%", "hi": "28.8%"}, {"en": "9.3%", "hi": "9.3%"}]}, {"id": "physics-units-dimensions_Q291", "difficulty": "olympiad", "question": {"en": "[JEE Adv] A particle is launched at u = 32 m/s at θ = 60° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 32 m/s व θ = 60° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "12.8 m", "hi": "12.8 m"}, {"en": "51.2 m", "hi": "51.2 m"}, {"en": "25.6 m", "hi": "25.6 m"}, {"en": "102.4 m", "hi": "102.4 m"}]}, {"id": "physics-units-dimensions_Q292", "difficulty": "olympiad", "question": {"en": "[JEE Main] Masses 7 kg and 23 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 7 kg व 23 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "119.33 N", "hi": "119.33 N"}, {"en": "70 N", "hi": "70 N"}, {"en": "107.33 N", "hi": "107.33 N"}, {"en": "150 N", "hi": "150 N"}]}, {"id": "physics-units-dimensions_Q293", "difficulty": "olympiad", "question": {"en": "[JEE Main] A reversible Carnot engine works between 1177 K and 281 K. Its maximum efficiency is:", "hi": "[JEE Main] 1177 K व 281 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "88.63%", "hi": "88.63%"}, {"en": "76.13%", "hi": "76.13%"}, {"en": "57.1%", "hi": "57.1%"}, {"en": "23.87%", "hi": "23.87%"}]}, {"id": "physics-units-dimensions_Q294", "difficulty": "olympiad", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 63 Ω, L = 7 H, C = 25 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 63 Ω, L = 7 H, C = 25 μF) का गुणता कारक Q है:"}, "options": [{"en": "16.8", "hi": "16.8"}, {"en": "4.2", "hi": "4.2"}, {"en": "8.4", "hi": "8.4"}, {"en": "23.4", "hi": "23.4"}]}, {"id": "physics-units-dimensions_Q295", "difficulty": "olympiad", "question": {"en": "[JEE Main] Sound source (417 Hz) approaches a stationary listener at 55 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 417 Hz ध्वनि स्रोत 55 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "358.94 Hz", "hi": "358.94 Hz"}, {"en": "515.47 Hz", "hi": "515.47 Hz"}, {"en": "497.47 Hz", "hi": "497.47 Hz"}, {"en": "417 Hz", "hi": "417 Hz"}]}, {"id": "physics-units-dimensions_Q296", "difficulty": "olympiad", "question": {"en": "[Olympiad] Block (3 kg) slides on smooth wedge (6 kg, θ = 30°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 6 kg, 30° वेज पर 3 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "3.85 m/s²", "hi": "3.85 m/s²"}, {"en": "1.925 m/s²", "hi": "1.925 m/s²"}, {"en": "5.0 m/s²", "hi": "5.0 m/s²"}, {"en": "3.333 m/s²", "hi": "3.333 m/s²"}]}, {"id": "physics-units-dimensions_Q297", "difficulty": "olympiad", "question": {"en": "[JEE Main/Adv] For Units, Dimensions and Measurement: if Z = A^4 B^2 / C^4 with % errors 1.6%, 2.1%, 0.3%, maximum % error in Z is:", "hi": "[JEE Main/Adv] मात्रक, विमाएँ एवं मापन: यदि Z = A^4 B^2 / C^4 में % त्रुटियाँ क्रमशः 1.6%, 2.1%, 0.3% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "4.0%", "hi": "4.0%"}, {"en": "13.2%", "hi": "13.2%"}, {"en": "11.8%", "hi": "11.8%"}, {"en": "3.4%", "hi": "3.4%"}]}, {"id": "physics-units-dimensions_Q298", "difficulty": "olympiad", "question": {"en": "[JEE Adv] A particle is launched at u = 10 m/s at θ = 60° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 10 m/s व θ = 60° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "5.0 m", "hi": "5.0 m"}, {"en": "2.5 m", "hi": "2.5 m"}, {"en": "1.25 m", "hi": "1.25 m"}, {"en": "10.0 m", "hi": "10.0 m"}]}, {"id": "physics-units-dimensions_Q299", "difficulty": "olympiad", "question": {"en": "[JEE Main] Masses 16 kg and 20 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 16 kg व 20 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "189.78 N", "hi": "189.78 N"}, {"en": "180 N", "hi": "180 N"}, {"en": "160 N", "hi": "160 N"}, {"en": "177.78 N", "hi": "177.78 N"}]}, {"id": "physics-units-dimensions_Q300", "difficulty": "olympiad", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 16 kg, R = 11 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 16 kg, R = 11 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "2904.0 kg·m²", "hi": "2904.0 kg·m²"}, {"en": "968.0 kg·m²", "hi": "968.0 kg·m²"}, {"en": "484.0 kg·m²", "hi": "484.0 kg·m²"}, {"en": "2420.0 kg·m²", "hi": "2420.0 kg·m²"}]}], "answerKeys": {"physics-units-dimensions_Q001": {"correctOption": 2, "explanation": {"en": "v_top = 64 cos30°, R = v_top²/g = 307.2 m.", "hi": "R = (u cos30°)²/g = 307.2 m।"}, "steps": {"en": ["At peak, v = 64 cos30°.", "R = v²/10 = 307.2 m."], "hi": ["शीर्ष पर v = 64 cos30°।", "R = 307.2 m।"]}}, "physics-units-dimensions_Q002": {"correctOption": 0, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 211.06 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 211.06 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 211.06 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 211.06 N।"]}}, "physics-units-dimensions_Q003": {"correctOption": 2, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 500.0 kg·m².", "hi": "I = 1.25 MR² = 500.0 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 500.0 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 500.0 kg·m²।"]}}, "physics-units-dimensions_Q004": {"correctOption": 3, "explanation": {"en": "η = (1 − 212/1147)×100% = 81.52%.", "hi": "η = (1 − 212/1147)×100% = 81.52%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 81.52%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 81.52%।"]}}, "physics-units-dimensions_Q005": {"correctOption": 3, "explanation": {"en": "Q = (1/R)√(L/C) = 128.56.", "hi": "Q = (1/R)√(L/C) = 128.56।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 128.56."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 128.56।"]}}, "physics-units-dimensions_Q006": {"correctOption": 2, "explanation": {"en": "f′ = f·v/(v − v_s) = 338.85 Hz.", "hi": "f′ = 338.85 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 338.85 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 338.85 Hz।"]}}, "physics-units-dimensions_Q007": {"correctOption": 0, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 1.454 m/s².", "hi": "a_w = 1.454 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 1.454 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 1.454 m/s²।"]}}, "physics-units-dimensions_Q008": {"correctOption": 1, "explanation": {"en": "ΔZ/Z = 2(3.2%) + 3(0.4%) + 1(1.5%) = 9.1%.", "hi": "ΔZ/Z = 9.1%।"}, "steps": {"en": ["Sum weighted % errors: 2(3.2)+3(0.4)+1(1.5).", "Total = 9.1%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 9.1%।"]}}, "physics-units-dimensions_Q009": {"correctOption": 3, "explanation": {"en": "v_top = 19 cos53°, R = v_top²/g = 13.07 m.", "hi": "R = (u cos53°)²/g = 13.07 m।"}, "steps": {"en": ["At peak, v = 19 cos53°.", "R = v²/10 = 13.07 m."], "hi": ["शीर्ष पर v = 19 cos53°।", "R = 13.07 m।"]}}, "physics-units-dimensions_Q010": {"correctOption": 1, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 66.67 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 66.67 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 66.67 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 66.67 N।"]}}, "physics-units-dimensions_Q011": {"correctOption": 2, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 45.0 kg·m².", "hi": "I = 1.25 MR² = 45.0 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 45.0 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 45.0 kg·m²।"]}}, "physics-units-dimensions_Q012": {"correctOption": 3, "explanation": {"en": "η = (1 − 376/1012)×100% = 62.85%.", "hi": "η = (1 − 376/1012)×100% = 62.85%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 62.85%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 62.85%।"]}}, "physics-units-dimensions_Q013": {"correctOption": 3, "explanation": {"en": "Q = (1/R)√(L/C) = 51.72.", "hi": "Q = (1/R)√(L/C) = 51.72।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 51.72."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 51.72।"]}}, "physics-units-dimensions_Q014": {"correctOption": 0, "explanation": {"en": "f′ = f·v/(v − v_s) = 1000.16 Hz.", "hi": "f′ = 1000.16 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 1000.16 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 1000.16 Hz।"]}}, "physics-units-dimensions_Q015": {"correctOption": 3, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 1.519 m/s².", "hi": "a_w = 1.519 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 1.519 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 1.519 m/s²।"]}}, "physics-units-dimensions_Q016": {"correctOption": 0, "explanation": {"en": "ΔZ/Z = 5(2.1%) + 3(3.4%) + 2(2.5%) = 25.7%.", "hi": "ΔZ/Z = 25.7%।"}, "steps": {"en": ["Sum weighted % errors: 5(2.1)+3(3.4)+2(2.5).", "Total = 25.7%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 25.7%।"]}}, "physics-units-dimensions_Q017": {"correctOption": 0, "explanation": {"en": "v_top = 25 cos15°, R = v_top²/g = 58.31 m.", "hi": "R = (u cos15°)²/g = 58.31 m।"}, "steps": {"en": ["At peak, v = 25 cos15°.", "R = v²/10 = 58.31 m."], "hi": ["शीर्ष पर v = 25 cos15°।", "R = 58.31 m।"]}}, "physics-units-dimensions_Q018": {"correctOption": 1, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 109.38 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 109.38 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 109.38 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 109.38 N।"]}}, "physics-units-dimensions_Q019": {"correctOption": 1, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 20.0 kg·m².", "hi": "I = 1.25 MR² = 20.0 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 20.0 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 20.0 kg·m²।"]}}, "physics-units-dimensions_Q020": {"correctOption": 3, "explanation": {"en": "η = (1 − 412/1175)×100% = 64.94%.", "hi": "η = (1 − 412/1175)×100% = 64.94%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 64.94%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 64.94%।"]}}, "physics-units-dimensions_Q021": {"correctOption": 0, "explanation": {"en": "Q = (1/R)√(L/C) = 6.79.", "hi": "Q = (1/R)√(L/C) = 6.79।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 6.79."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 6.79।"]}}, "physics-units-dimensions_Q022": {"correctOption": 1, "explanation": {"en": "f′ = f·v/(v − v_s) = 910.22 Hz.", "hi": "f′ = 910.22 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 910.22 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 910.22 Hz।"]}}, "physics-units-dimensions_Q023": {"correctOption": 3, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 0.912 m/s².", "hi": "a_w = 0.912 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 0.912 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 0.912 m/s²।"]}}, "physics-units-dimensions_Q024": {"correctOption": 2, "explanation": {"en": "ΔZ/Z = 5(2.4%) + 2(1.4%) + 2(3.2%) = 21.2%.", "hi": "ΔZ/Z = 21.2%।"}, "steps": {"en": ["Sum weighted % errors: 5(2.4)+2(1.4)+2(3.2).", "Total = 21.2%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 21.2%।"]}}, "physics-units-dimensions_Q025": {"correctOption": 3, "explanation": {"en": "v_top = 21 cos30°, R = v_top²/g = 33.08 m.", "hi": "R = (u cos30°)²/g = 33.08 m।"}, "steps": {"en": ["At peak, v = 21 cos30°.", "R = v²/10 = 33.08 m."], "hi": ["शीर्ष पर v = 21 cos30°।", "R = 33.08 m।"]}}, "physics-units-dimensions_Q026": {"correctOption": 2, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 37.42 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 37.42 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 37.42 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 37.42 N।"]}}, "physics-units-dimensions_Q027": {"correctOption": 0, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 360.0 kg·m².", "hi": "I = 1.25 MR² = 360.0 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 360.0 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 360.0 kg·m²।"]}}, "physics-units-dimensions_Q028": {"correctOption": 3, "explanation": {"en": "η = (1 − 364/593)×100% = 38.62%.", "hi": "η = (1 − 364/593)×100% = 38.62%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 38.62%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 38.62%।"]}}, "physics-units-dimensions_Q029": {"correctOption": 2, "explanation": {"en": "Q = (1/R)√(L/C) = 36.75.", "hi": "Q = (1/R)√(L/C) = 36.75।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 36.75."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 36.75।"]}}, "physics-units-dimensions_Q030": {"correctOption": 3, "explanation": {"en": "f′ = f·v/(v − v_s) = 1155.0 Hz.", "hi": "f′ = 1155.0 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 1155.0 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 1155.0 Hz।"]}}, "physics-units-dimensions_Q031": {"correctOption": 2, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 0.945 m/s².", "hi": "a_w = 0.945 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 0.945 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 0.945 m/s²।"]}}, "physics-units-dimensions_Q032": {"correctOption": 2, "explanation": {"en": "ΔZ/Z = 6(3.0%) + 4(2.8%) + 1(3.2%) = 32.4%.", "hi": "ΔZ/Z = 32.4%।"}, "steps": {"en": ["Sum weighted % errors: 6(3.0)+4(2.8)+1(3.2).", "Total = 32.4%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 32.4%।"]}}, "physics-units-dimensions_Q033": {"correctOption": 2, "explanation": {"en": "v_top = 30 cos30°, R = v_top²/g = 67.5 m.", "hi": "R = (u cos30°)²/g = 67.5 m।"}, "steps": {"en": ["At peak, v = 30 cos30°.", "R = v²/10 = 67.5 m."], "hi": ["शीर्ष पर v = 30 cos30°।", "R = 67.5 m।"]}}, "physics-units-dimensions_Q034": {"correctOption": 0, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 37.04 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 37.04 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 37.04 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 37.04 N।"]}}, "physics-units-dimensions_Q035": {"correctOption": 1, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 1316.25 kg·m².", "hi": "I = 1.25 MR² = 1316.25 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 1316.25 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 1316.25 kg·m²।"]}}, "physics-units-dimensions_Q036": {"correctOption": 0, "explanation": {"en": "η = (1 − 219/461)×100% = 52.49%.", "hi": "η = (1 − 219/461)×100% = 52.49%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 52.49%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 52.49%।"]}}, "physics-units-dimensions_Q037": {"correctOption": 3, "explanation": {"en": "Q = (1/R)√(L/C) = 30.39.", "hi": "Q = (1/R)√(L/C) = 30.39।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 30.39."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 30.39।"]}}, "physics-units-dimensions_Q038": {"correctOption": 3, "explanation": {"en": "f′ = f·v/(v − v_s) = 471.27 Hz.", "hi": "f′ = 471.27 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 471.27 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 471.27 Hz।"]}}, "physics-units-dimensions_Q039": {"correctOption": 3, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 3.464 m/s².", "hi": "a_w = 3.464 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 3.464 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 3.464 m/s²।"]}}, "physics-units-dimensions_Q040": {"correctOption": 3, "explanation": {"en": "ΔZ/Z = 1(2.0%) + 3(0.9%) + 3(0.3%) = 5.6%.", "hi": "ΔZ/Z = 5.6%।"}, "steps": {"en": ["Sum weighted % errors: 1(2.0)+3(0.9)+3(0.3).", "Total = 5.6%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 5.6%।"]}}, "physics-units-dimensions_Q041": {"correctOption": 3, "explanation": {"en": "v_top = 39 cos53°, R = v_top²/g = 55.09 m.", "hi": "R = (u cos53°)²/g = 55.09 m।"}, "steps": {"en": ["At peak, v = 39 cos53°.", "R = v²/10 = 55.09 m."], "hi": ["शीर्ष पर v = 39 cos53°।", "R = 55.09 m।"]}}, "physics-units-dimensions_Q042": {"correctOption": 0, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 55.38 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 55.38 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 55.38 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 55.38 N।"]}}, "physics-units-dimensions_Q043": {"correctOption": 3, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 1875.0 kg·m².", "hi": "I = 1.25 MR² = 1875.0 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 1875.0 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 1875.0 kg·m²।"]}}, "physics-units-dimensions_Q044": {"correctOption": 1, "explanation": {"en": "η = (1 − 408/783)×100% = 47.89%.", "hi": "η = (1 − 408/783)×100% = 47.89%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 47.89%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 47.89%।"]}}, "physics-units-dimensions_Q045": {"correctOption": 3, "explanation": {"en": "Q = (1/R)√(L/C) = 11.16.", "hi": "Q = (1/R)√(L/C) = 11.16।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 11.16."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 11.16।"]}}, "physics-units-dimensions_Q046": {"correctOption": 1, "explanation": {"en": "f′ = f·v/(v − v_s) = 614.98 Hz.", "hi": "f′ = 614.98 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 614.98 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 614.98 Hz।"]}}, "physics-units-dimensions_Q047": {"correctOption": 2, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 2.941 m/s².", "hi": "a_w = 2.941 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 2.941 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 2.941 m/s²।"]}}, "physics-units-dimensions_Q048": {"correctOption": 0, "explanation": {"en": "ΔZ/Z = 4(0.5%) + 5(2.4%) + 2(2.3%) = 18.6%.", "hi": "ΔZ/Z = 18.6%।"}, "steps": {"en": ["Sum weighted % errors: 4(0.5)+5(2.4)+2(2.3).", "Total = 18.6%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 18.6%।"]}}, "physics-units-dimensions_Q049": {"correctOption": 0, "explanation": {"en": "v_top = 33 cos15°, R = v_top²/g = 101.61 m.", "hi": "R = (u cos15°)²/g = 101.61 m।"}, "steps": {"en": ["At peak, v = 33 cos15°.", "R = v²/10 = 101.61 m."], "hi": ["शीर्ष पर v = 33 cos15°।", "R = 101.61 m।"]}}, "physics-units-dimensions_Q050": {"correctOption": 0, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 257.14 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 257.14 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 257.14 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 257.14 N।"]}}, "physics-units-dimensions_Q051": {"correctOption": 2, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 428.75 kg·m².", "hi": "I = 1.25 MR² = 428.75 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 428.75 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 428.75 kg·m²।"]}}, "physics-units-dimensions_Q052": {"correctOption": 1, "explanation": {"en": "η = (1 − 418/683)×100% = 38.8%.", "hi": "η = (1 − 418/683)×100% = 38.8%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 38.8%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 38.8%।"]}}, "physics-units-dimensions_Q053": {"correctOption": 1, "explanation": {"en": "Q = (1/R)√(L/C) = 6.2.", "hi": "Q = (1/R)√(L/C) = 6.2।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 6.2."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 6.2।"]}}, "physics-units-dimensions_Q054": {"correctOption": 0, "explanation": {"en": "f′ = f·v/(v − v_s) = 415.69 Hz.", "hi": "f′ = 415.69 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 415.69 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 415.69 Hz।"]}}, "physics-units-dimensions_Q055": {"correctOption": 3, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 1.111 m/s².", "hi": "a_w = 1.111 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 1.111 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 1.111 m/s²।"]}}, "physics-units-dimensions_Q056": {"correctOption": 0, "explanation": {"en": "ΔZ/Z = 1(2.3%) + 5(3.1%) + 2(3.0%) = 23.8%.", "hi": "ΔZ/Z = 23.8%।"}, "steps": {"en": ["Sum weighted % errors: 1(2.3)+5(3.1)+2(3.0).", "Total = 23.8%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 23.8%।"]}}, "physics-units-dimensions_Q057": {"correctOption": 2, "explanation": {"en": "v_top = 63 cos30°, R = v_top²/g = 297.68 m.", "hi": "R = (u cos30°)²/g = 297.68 m।"}, "steps": {"en": ["At peak, v = 63 cos30°.", "R = v²/10 = 297.68 m."], "hi": ["शीर्ष पर v = 63 cos30°।", "R = 297.68 m।"]}}, "physics-units-dimensions_Q058": {"correctOption": 3, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 152.78 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 152.78 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 152.78 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 152.78 N।"]}}, "physics-units-dimensions_Q059": {"correctOption": 1, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 312.5 kg·m².", "hi": "I = 1.25 MR² = 312.5 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 312.5 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 312.5 kg·m²।"]}}, "physics-units-dimensions_Q060": {"correctOption": 0, "explanation": {"en": "η = (1 − 392/483)×100% = 18.84%.", "hi": "η = (1 − 392/483)×100% = 18.84%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 18.84%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 18.84%।"]}}, "physics-units-dimensions_Q061": {"correctOption": 1, "explanation": {"en": "Q = (1/R)√(L/C) = 12.5.", "hi": "Q = (1/R)√(L/C) = 12.5।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 12.5."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 12.5।"]}}, "physics-units-dimensions_Q062": {"correctOption": 0, "explanation": {"en": "f′ = f·v/(v − v_s) = 701.68 Hz.", "hi": "f′ = 701.68 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 701.68 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 701.68 Hz।"]}}, "physics-units-dimensions_Q063": {"correctOption": 0, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 1.083 m/s².", "hi": "a_w = 1.083 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 1.083 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 1.083 m/s²।"]}}, "physics-units-dimensions_Q064": {"correctOption": 0, "explanation": {"en": "ΔZ/Z = 4(2.5%) + 4(2.3%) + 1(2.9%) = 22.1%.", "hi": "ΔZ/Z = 22.1%।"}, "steps": {"en": ["Sum weighted % errors: 4(2.5)+4(2.3)+1(2.9).", "Total = 22.1%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 22.1%।"]}}, "physics-units-dimensions_Q065": {"correctOption": 0, "explanation": {"en": "v_top = 57 cos30°, R = v_top²/g = 243.68 m.", "hi": "R = (u cos30°)²/g = 243.68 m।"}, "steps": {"en": ["At peak, v = 57 cos30°.", "R = v²/10 = 243.68 m."], "hi": ["शीर्ष पर v = 57 cos30°।", "R = 243.68 m।"]}}, "physics-units-dimensions_Q066": {"correctOption": 3, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 130.23 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 130.23 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 130.23 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 130.23 N।"]}}, "physics-units-dimensions_Q067": {"correctOption": 3, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 101.25 kg·m².", "hi": "I = 1.25 MR² = 101.25 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 101.25 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 101.25 kg·m²।"]}}, "physics-units-dimensions_Q068": {"correctOption": 1, "explanation": {"en": "η = (1 − 388/1183)×100% = 67.2%.", "hi": "η = (1 − 388/1183)×100% = 67.2%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 67.2%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 67.2%।"]}}, "physics-units-dimensions_Q069": {"correctOption": 2, "explanation": {"en": "Q = (1/R)√(L/C) = 23.81.", "hi": "Q = (1/R)√(L/C) = 23.81।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 23.81."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 23.81।"]}}, "physics-units-dimensions_Q070": {"correctOption": 3, "explanation": {"en": "f′ = f·v/(v − v_s) = 279.81 Hz.", "hi": "f′ = 279.81 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 279.81 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 279.81 Hz।"]}}, "physics-units-dimensions_Q071": {"correctOption": 2, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 1.429 m/s².", "hi": "a_w = 1.429 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 1.429 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 1.429 m/s²।"]}}, "physics-units-dimensions_Q072": {"correctOption": 3, "explanation": {"en": "ΔZ/Z = 2(3.1%) + 4(0.7%) + 3(1.1%) = 12.3%.", "hi": "ΔZ/Z = 12.3%।"}, "steps": {"en": ["Sum weighted % errors: 2(3.1)+4(0.7)+3(1.1).", "Total = 12.3%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 12.3%।"]}}, "physics-units-dimensions_Q073": {"correctOption": 0, "explanation": {"en": "v_top = 64 cos75°, R = v_top²/g = 27.44 m.", "hi": "R = (u cos75°)²/g = 27.44 m।"}, "steps": {"en": ["At peak, v = 64 cos75°.", "R = v²/10 = 27.44 m."], "hi": ["शीर्ष पर v = 64 cos75°।", "R = 27.44 m।"]}}, "physics-units-dimensions_Q074": {"correctOption": 3, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 125.41 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 125.41 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 125.41 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 125.41 N।"]}}, "physics-units-dimensions_Q075": {"correctOption": 1, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 540.0 kg·m².", "hi": "I = 1.25 MR² = 540.0 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 540.0 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 540.0 kg·m²।"]}}, "physics-units-dimensions_Q076": {"correctOption": 0, "explanation": {"en": "η = (1 − 248/677)×100% = 63.37%.", "hi": "η = (1 − 248/677)×100% = 63.37%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 63.37%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 63.37%।"]}}, "physics-units-dimensions_Q077": {"correctOption": 3, "explanation": {"en": "Q = (1/R)√(L/C) = 22.22.", "hi": "Q = (1/R)√(L/C) = 22.22।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 22.22."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 22.22।"]}}, "physics-units-dimensions_Q078": {"correctOption": 3, "explanation": {"en": "f′ = f·v/(v − v_s) = 542.44 Hz.", "hi": "f′ = 542.44 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 542.44 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 542.44 Hz।"]}}, "physics-units-dimensions_Q079": {"correctOption": 2, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 1.582 m/s².", "hi": "a_w = 1.582 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 1.582 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 1.582 m/s²।"]}}, "physics-units-dimensions_Q080": {"correctOption": 0, "explanation": {"en": "ΔZ/Z = 5(2.3%) + 1(2.6%) + 2(0.4%) = 14.9%.", "hi": "ΔZ/Z = 14.9%।"}, "steps": {"en": ["Sum weighted % errors: 5(2.3)+1(2.6)+2(0.4).", "Total = 14.9%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 14.9%।"]}}, "physics-units-dimensions_Q081": {"correctOption": 1, "explanation": {"en": "v_top = 57 cos75°, R = v_top²/g = 21.76 m.", "hi": "R = (u cos75°)²/g = 21.76 m।"}, "steps": {"en": ["At peak, v = 57 cos75°.", "R = v²/10 = 21.76 m."], "hi": ["शीर्ष पर v = 57 cos75°।", "R = 21.76 m।"]}}, "physics-units-dimensions_Q082": {"correctOption": 3, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 198.55 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 198.55 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 198.55 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 198.55 N।"]}}, "physics-units-dimensions_Q083": {"correctOption": 3, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 756.25 kg·m².", "hi": "I = 1.25 MR² = 756.25 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 756.25 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 756.25 kg·m²।"]}}, "physics-units-dimensions_Q084": {"correctOption": 3, "explanation": {"en": "η = (1 − 368/882)×100% = 58.28%.", "hi": "η = (1 − 368/882)×100% = 58.28%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 58.28%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 58.28%।"]}}, "physics-units-dimensions_Q085": {"correctOption": 0, "explanation": {"en": "Q = (1/R)√(L/C) = 9.94.", "hi": "Q = (1/R)√(L/C) = 9.94।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 9.94."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 9.94।"]}}, "physics-units-dimensions_Q086": {"correctOption": 3, "explanation": {"en": "f′ = f·v/(v − v_s) = 475.35 Hz.", "hi": "f′ = 475.35 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 475.35 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 475.35 Hz।"]}}, "physics-units-dimensions_Q087": {"correctOption": 3, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 1.876 m/s².", "hi": "a_w = 1.876 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 1.876 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 1.876 m/s²।"]}}, "physics-units-dimensions_Q088": {"correctOption": 1, "explanation": {"en": "ΔZ/Z = 6(3.0%) + 4(2.3%) + 2(1.1%) = 29.4%.", "hi": "ΔZ/Z = 29.4%।"}, "steps": {"en": ["Sum weighted % errors: 6(3.0)+4(2.3)+2(1.1).", "Total = 29.4%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 29.4%।"]}}, "physics-units-dimensions_Q089": {"correctOption": 1, "explanation": {"en": "v_top = 57 cos37°, R = v_top²/g = 207.23 m.", "hi": "R = (u cos37°)²/g = 207.23 m।"}, "steps": {"en": ["At peak, v = 57 cos37°.", "R = v²/10 = 207.23 m."], "hi": ["शीर्ष पर v = 57 cos37°।", "R = 207.23 m।"]}}, "physics-units-dimensions_Q090": {"correctOption": 2, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 113.51 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 113.51 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 113.51 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 113.51 N।"]}}, "physics-units-dimensions_Q091": {"correctOption": 2, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 250.0 kg·m².", "hi": "I = 1.25 MR² = 250.0 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 250.0 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 250.0 kg·m²।"]}}, "physics-units-dimensions_Q092": {"correctOption": 3, "explanation": {"en": "η = (1 − 362/773)×100% = 53.17%.", "hi": "η = (1 − 362/773)×100% = 53.17%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 53.17%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 53.17%।"]}}, "physics-units-dimensions_Q093": {"correctOption": 1, "explanation": {"en": "Q = (1/R)√(L/C) = 7.71.", "hi": "Q = (1/R)√(L/C) = 7.71।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 7.71."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 7.71।"]}}, "physics-units-dimensions_Q094": {"correctOption": 2, "explanation": {"en": "f′ = f·v/(v − v_s) = 371.21 Hz.", "hi": "f′ = 371.21 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 371.21 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 371.21 Hz।"]}}, "physics-units-dimensions_Q095": {"correctOption": 1, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 6.0 m/s².", "hi": "a_w = 6.0 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 6.0 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 6.0 m/s²।"]}}, "physics-units-dimensions_Q096": {"correctOption": 0, "explanation": {"en": "ΔZ/Z = 2(2.9%) + 3(2.1%) + 3(2.6%) = 19.9%.", "hi": "ΔZ/Z = 19.9%।"}, "steps": {"en": ["Sum weighted % errors: 2(2.9)+3(2.1)+3(2.6).", "Total = 19.9%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 19.9%।"]}}, "physics-units-dimensions_Q097": {"correctOption": 2, "explanation": {"en": "v_top = 63 cos60°, R = v_top²/g = 99.23 m.", "hi": "R = (u cos60°)²/g = 99.23 m।"}, "steps": {"en": ["At peak, v = 63 cos60°.", "R = v²/10 = 99.23 m."], "hi": ["शीर्ष पर v = 63 cos60°।", "R = 99.23 m।"]}}, "physics-units-dimensions_Q098": {"correctOption": 0, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 55.71 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 55.71 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 55.71 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 55.71 N।"]}}, "physics-units-dimensions_Q099": {"correctOption": 0, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 1361.25 kg·m².", "hi": "I = 1.25 MR² = 1361.25 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 1361.25 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 1361.25 kg·m²।"]}}, "physics-units-dimensions_Q100": {"correctOption": 0, "explanation": {"en": "η = (1 − 374/1123)×100% = 66.7%.", "hi": "η = (1 − 374/1123)×100% = 66.7%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 66.7%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 66.7%।"]}}, "physics-units-dimensions_Q101": {"correctOption": 3, "explanation": {"en": "Q = (1/R)√(L/C) = 27.1.", "hi": "Q = (1/R)√(L/C) = 27.1।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 27.1."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 27.1।"]}}, "physics-units-dimensions_Q102": {"correctOption": 1, "explanation": {"en": "f′ = f·v/(v − v_s) = 743.05 Hz.", "hi": "f′ = 743.05 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 743.05 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 743.05 Hz।"]}}, "physics-units-dimensions_Q103": {"correctOption": 0, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 0.714 m/s².", "hi": "a_w = 0.714 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 0.714 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 0.714 m/s²।"]}}, "physics-units-dimensions_Q104": {"correctOption": 3, "explanation": {"en": "ΔZ/Z = 2(1.0%) + 3(0.8%) + 3(0.2%) = 5.0%.", "hi": "ΔZ/Z = 5.0%।"}, "steps": {"en": ["Sum weighted % errors: 2(1.0)+3(0.8)+3(0.2).", "Total = 5.0%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 5.0%।"]}}, "physics-units-dimensions_Q105": {"correctOption": 3, "explanation": {"en": "v_top = 60 cos53°, R = v_top²/g = 130.39 m.", "hi": "R = (u cos53°)²/g = 130.39 m।"}, "steps": {"en": ["At peak, v = 60 cos53°.", "R = v²/10 = 130.39 m."], "hi": ["शीर्ष पर v = 60 cos53°।", "R = 130.39 m।"]}}, "physics-units-dimensions_Q106": {"correctOption": 2, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 118.22 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 118.22 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 118.22 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 118.22 N।"]}}, "physics-units-dimensions_Q107": {"correctOption": 3, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 2880.0 kg·m².", "hi": "I = 1.25 MR² = 2880.0 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 2880.0 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 2880.0 kg·m²।"]}}, "physics-units-dimensions_Q108": {"correctOption": 0, "explanation": {"en": "η = (1 − 286/1078)×100% = 73.47%.", "hi": "η = (1 − 286/1078)×100% = 73.47%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 73.47%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 73.47%।"]}}, "physics-units-dimensions_Q109": {"correctOption": 3, "explanation": {"en": "Q = (1/R)√(L/C) = 32.61.", "hi": "Q = (1/R)√(L/C) = 32.61।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 32.61."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 32.61।"]}}, "physics-units-dimensions_Q110": {"correctOption": 2, "explanation": {"en": "f′ = f·v/(v − v_s) = 545.06 Hz.", "hi": "f′ = 545.06 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 545.06 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 545.06 Hz।"]}}, "physics-units-dimensions_Q111": {"correctOption": 3, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 1.822 m/s².", "hi": "a_w = 1.822 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 1.822 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 1.822 m/s²।"]}}, "physics-units-dimensions_Q112": {"correctOption": 2, "explanation": {"en": "ΔZ/Z = 2(2.3%) + 4(2.6%) + 2(1.2%) = 17.4%.", "hi": "ΔZ/Z = 17.4%।"}, "steps": {"en": ["Sum weighted % errors: 2(2.3)+4(2.6)+2(1.2).", "Total = 17.4%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 17.4%।"]}}, "physics-units-dimensions_Q113": {"correctOption": 2, "explanation": {"en": "v_top = 49 cos75°, R = v_top²/g = 16.08 m.", "hi": "R = (u cos75°)²/g = 16.08 m।"}, "steps": {"en": ["At peak, v = 49 cos75°.", "R = v²/10 = 16.08 m."], "hi": ["शीर्ष पर v = 49 cos75°।", "R = 16.08 m।"]}}, "physics-units-dimensions_Q114": {"correctOption": 0, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 97.5 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 97.5 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 97.5 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 97.5 N।"]}}, "physics-units-dimensions_Q115": {"correctOption": 0, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 306.25 kg·m².", "hi": "I = 1.25 MR² = 306.25 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 306.25 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 306.25 kg·m²।"]}}, "physics-units-dimensions_Q116": {"correctOption": 1, "explanation": {"en": "η = (1 − 367/980)×100% = 62.55%.", "hi": "η = (1 − 367/980)×100% = 62.55%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 62.55%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 62.55%।"]}}, "physics-units-dimensions_Q117": {"correctOption": 1, "explanation": {"en": "Q = (1/R)√(L/C) = 33.33.", "hi": "Q = (1/R)√(L/C) = 33.33।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 33.33."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 33.33।"]}}, "physics-units-dimensions_Q118": {"correctOption": 3, "explanation": {"en": "f′ = f·v/(v − v_s) = 1141.24 Hz.", "hi": "f′ = 1141.24 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 1141.24 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 1141.24 Hz।"]}}, "physics-units-dimensions_Q119": {"correctOption": 0, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 1.925 m/s².", "hi": "a_w = 1.925 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 1.925 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 1.925 m/s²।"]}}, "physics-units-dimensions_Q120": {"correctOption": 0, "explanation": {"en": "ΔZ/Z = 1(0.5%) + 5(1.8%) + 2(3.1%) = 15.7%.", "hi": "ΔZ/Z = 15.7%।"}, "steps": {"en": ["Sum weighted % errors: 1(0.5)+5(1.8)+2(3.1).", "Total = 15.7%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 15.7%।"]}}, "physics-units-dimensions_Q121": {"correctOption": 1, "explanation": {"en": "v_top = 15 cos60°, R = v_top²/g = 5.63 m.", "hi": "R = (u cos60°)²/g = 5.63 m।"}, "steps": {"en": ["At peak, v = 15 cos60°.", "R = v²/10 = 5.63 m."], "hi": ["शीर्ष पर v = 15 cos60°।", "R = 5.63 m।"]}}, "physics-units-dimensions_Q122": {"correctOption": 2, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 112.0 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 112.0 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 112.0 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 112.0 N।"]}}, "physics-units-dimensions_Q123": {"correctOption": 2, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 1760.0 kg·m².", "hi": "I = 1.25 MR² = 1760.0 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 1760.0 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 1760.0 kg·m²।"]}}, "physics-units-dimensions_Q124": {"correctOption": 3, "explanation": {"en": "η = (1 − 400/935)×100% = 57.22%.", "hi": "η = (1 − 400/935)×100% = 57.22%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 57.22%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 57.22%।"]}}, "physics-units-dimensions_Q125": {"correctOption": 0, "explanation": {"en": "Q = (1/R)√(L/C) = 9.69.", "hi": "Q = (1/R)√(L/C) = 9.69।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 9.69."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 9.69।"]}}, "physics-units-dimensions_Q126": {"correctOption": 3, "explanation": {"en": "f′ = f·v/(v − v_s) = 291.43 Hz.", "hi": "f′ = 291.43 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 291.43 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 291.43 Hz।"]}}, "physics-units-dimensions_Q127": {"correctOption": 3, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 1.538 m/s².", "hi": "a_w = 1.538 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 1.538 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 1.538 m/s²।"]}}, "physics-units-dimensions_Q128": {"correctOption": 2, "explanation": {"en": "ΔZ/Z = 6(1.1%) + 1(1.6%) + 2(0.8%) = 9.8%.", "hi": "ΔZ/Z = 9.8%।"}, "steps": {"en": ["Sum weighted % errors: 6(1.1)+1(1.6)+2(0.8).", "Total = 9.8%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 9.8%।"]}}, "physics-units-dimensions_Q129": {"correctOption": 0, "explanation": {"en": "v_top = 54 cos37°, R = v_top²/g = 185.99 m.", "hi": "R = (u cos37°)²/g = 185.99 m।"}, "steps": {"en": ["At peak, v = 54 cos37°.", "R = v²/10 = 185.99 m."], "hi": ["शीर्ष पर v = 54 cos37°।", "R = 185.99 m।"]}}, "physics-units-dimensions_Q130": {"correctOption": 0, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 131.03 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 131.03 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 131.03 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 131.03 N।"]}}, "physics-units-dimensions_Q131": {"correctOption": 1, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 160.0 kg·m².", "hi": "I = 1.25 MR² = 160.0 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 160.0 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 160.0 kg·m²।"]}}, "physics-units-dimensions_Q132": {"correctOption": 2, "explanation": {"en": "η = (1 − 336/983)×100% = 65.82%.", "hi": "η = (1 − 336/983)×100% = 65.82%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 65.82%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 65.82%।"]}}, "physics-units-dimensions_Q133": {"correctOption": 1, "explanation": {"en": "Q = (1/R)√(L/C) = 5.55.", "hi": "Q = (1/R)√(L/C) = 5.55।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 5.55."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 5.55।"]}}, "physics-units-dimensions_Q134": {"correctOption": 3, "explanation": {"en": "f′ = f·v/(v − v_s) = 517.75 Hz.", "hi": "f′ = 517.75 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 517.75 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 517.75 Hz।"]}}, "physics-units-dimensions_Q135": {"correctOption": 3, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 2.248 m/s².", "hi": "a_w = 2.248 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 2.248 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 2.248 m/s²।"]}}, "physics-units-dimensions_Q136": {"correctOption": 3, "explanation": {"en": "ΔZ/Z = 2(1.9%) + 1(0.3%) + 1(1.8%) = 5.9%.", "hi": "ΔZ/Z = 5.9%।"}, "steps": {"en": ["Sum weighted % errors: 2(1.9)+1(0.3)+1(1.8).", "Total = 5.9%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 5.9%।"]}}, "physics-units-dimensions_Q137": {"correctOption": 3, "explanation": {"en": "v_top = 44 cos60°, R = v_top²/g = 48.4 m.", "hi": "R = (u cos60°)²/g = 48.4 m।"}, "steps": {"en": ["At peak, v = 44 cos60°.", "R = v²/10 = 48.4 m."], "hi": ["शीर्ष पर v = 44 cos60°।", "R = 48.4 m।"]}}, "physics-units-dimensions_Q138": {"correctOption": 2, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 171.05 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 171.05 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 171.05 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 171.05 N।"]}}, "physics-units-dimensions_Q139": {"correctOption": 0, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 45.0 kg·m².", "hi": "I = 1.25 MR² = 45.0 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 45.0 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 45.0 kg·m²।"]}}, "physics-units-dimensions_Q140": {"correctOption": 1, "explanation": {"en": "η = (1 − 328/1033)×100% = 68.25%.", "hi": "η = (1 − 328/1033)×100% = 68.25%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 68.25%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 68.25%।"]}}, "physics-units-dimensions_Q141": {"correctOption": 2, "explanation": {"en": "Q = (1/R)√(L/C) = 32.61.", "hi": "Q = (1/R)√(L/C) = 32.61।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 32.61."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 32.61।"]}}, "physics-units-dimensions_Q142": {"correctOption": 2, "explanation": {"en": "f′ = f·v/(v − v_s) = 472.94 Hz.", "hi": "f′ = 472.94 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 472.94 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 472.94 Hz।"]}}, "physics-units-dimensions_Q143": {"correctOption": 2, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 1.724 m/s².", "hi": "a_w = 1.724 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 1.724 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 1.724 m/s²।"]}}, "physics-units-dimensions_Q144": {"correctOption": 1, "explanation": {"en": "ΔZ/Z = 5(2.8%) + 2(3.0%) + 2(3.4%) = 26.8%.", "hi": "ΔZ/Z = 26.8%।"}, "steps": {"en": ["Sum weighted % errors: 5(2.8)+2(3.0)+2(3.4).", "Total = 26.8%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 26.8%।"]}}, "physics-units-dimensions_Q145": {"correctOption": 3, "explanation": {"en": "v_top = 15 cos53°, R = v_top²/g = 8.15 m.", "hi": "R = (u cos53°)²/g = 8.15 m।"}, "steps": {"en": ["At peak, v = 15 cos53°.", "R = v²/10 = 8.15 m."], "hi": ["शीर्ष पर v = 15 cos53°।", "R = 8.15 m।"]}}, "physics-units-dimensions_Q146": {"correctOption": 1, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 230.18 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 230.18 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 230.18 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 230.18 N।"]}}, "physics-units-dimensions_Q147": {"correctOption": 1, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 78.75 kg·m².", "hi": "I = 1.25 MR² = 78.75 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 78.75 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 78.75 kg·m²।"]}}, "physics-units-dimensions_Q148": {"correctOption": 3, "explanation": {"en": "η = (1 − 358/502)×100% = 28.69%.", "hi": "η = (1 − 358/502)×100% = 28.69%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 28.69%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 28.69%।"]}}, "physics-units-dimensions_Q149": {"correctOption": 3, "explanation": {"en": "Q = (1/R)√(L/C) = 16.6.", "hi": "Q = (1/R)√(L/C) = 16.6।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 16.6."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 16.6।"]}}, "physics-units-dimensions_Q150": {"correctOption": 2, "explanation": {"en": "f′ = f·v/(v − v_s) = 308.99 Hz.", "hi": "f′ = 308.99 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 308.99 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 308.99 Hz।"]}}, "physics-units-dimensions_Q151": {"correctOption": 1, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 1.443 m/s².", "hi": "a_w = 1.443 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 1.443 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 1.443 m/s²।"]}}, "physics-units-dimensions_Q152": {"correctOption": 3, "explanation": {"en": "ΔZ/Z = 2(1.5%) + 2(3.2%) + 3(1.3%) = 13.3%.", "hi": "ΔZ/Z = 13.3%।"}, "steps": {"en": ["Sum weighted % errors: 2(1.5)+2(3.2)+3(1.3).", "Total = 13.3%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 13.3%।"]}}, "physics-units-dimensions_Q153": {"correctOption": 2, "explanation": {"en": "v_top = 58 cos30°, R = v_top²/g = 252.3 m.", "hi": "R = (u cos30°)²/g = 252.3 m।"}, "steps": {"en": ["At peak, v = 58 cos30°.", "R = v²/10 = 252.3 m."], "hi": ["शीर्ष पर v = 58 cos30°।", "R = 252.3 m।"]}}, "physics-units-dimensions_Q154": {"correctOption": 1, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 235.38 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 235.38 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 235.38 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 235.38 N।"]}}, "physics-units-dimensions_Q155": {"correctOption": 2, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 400.0 kg·m².", "hi": "I = 1.25 MR² = 400.0 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 400.0 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 400.0 kg·m²।"]}}, "physics-units-dimensions_Q156": {"correctOption": 0, "explanation": {"en": "η = (1 − 326/705)×100% = 53.76%.", "hi": "η = (1 − 326/705)×100% = 53.76%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 53.76%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 53.76%।"]}}, "physics-units-dimensions_Q157": {"correctOption": 0, "explanation": {"en": "Q = (1/R)√(L/C) = 35.36.", "hi": "Q = (1/R)√(L/C) = 35.36।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 35.36."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 35.36।"]}}, "physics-units-dimensions_Q158": {"correctOption": 3, "explanation": {"en": "f′ = f·v/(v − v_s) = 329.6 Hz.", "hi": "f′ = 329.6 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 329.6 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 329.6 Hz।"]}}, "physics-units-dimensions_Q159": {"correctOption": 0, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 1.019 m/s².", "hi": "a_w = 1.019 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 1.019 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 1.019 m/s²।"]}}, "physics-units-dimensions_Q160": {"correctOption": 0, "explanation": {"en": "ΔZ/Z = 6(2.4%) + 1(1.8%) + 3(1.9%) = 21.9%.", "hi": "ΔZ/Z = 21.9%।"}, "steps": {"en": ["Sum weighted % errors: 6(2.4)+1(1.8)+3(1.9).", "Total = 21.9%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 21.9%।"]}}, "physics-units-dimensions_Q161": {"correctOption": 1, "explanation": {"en": "v_top = 64 cos60°, R = v_top²/g = 102.4 m.", "hi": "R = (u cos60°)²/g = 102.4 m।"}, "steps": {"en": ["At peak, v = 64 cos60°.", "R = v²/10 = 102.4 m."], "hi": ["शीर्ष पर v = 64 cos60°।", "R = 102.4 m।"]}}, "physics-units-dimensions_Q162": {"correctOption": 2, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 67.69 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 67.69 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 67.69 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 67.69 N।"]}}, "physics-units-dimensions_Q163": {"correctOption": 1, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 300.0 kg·m².", "hi": "I = 1.25 MR² = 300.0 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 300.0 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 300.0 kg·m²।"]}}, "physics-units-dimensions_Q164": {"correctOption": 3, "explanation": {"en": "η = (1 − 404/653)×100% = 38.13%.", "hi": "η = (1 − 404/653)×100% = 38.13%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 38.13%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 38.13%।"]}}, "physics-units-dimensions_Q165": {"correctOption": 3, "explanation": {"en": "Q = (1/R)√(L/C) = 42.59.", "hi": "Q = (1/R)√(L/C) = 42.59।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 42.59."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 42.59।"]}}, "physics-units-dimensions_Q166": {"correctOption": 2, "explanation": {"en": "f′ = f·v/(v − v_s) = 931.51 Hz.", "hi": "f′ = 931.51 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 931.51 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 931.51 Hz।"]}}, "physics-units-dimensions_Q167": {"correctOption": 3, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 3.528 m/s².", "hi": "a_w = 3.528 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 3.528 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 3.528 m/s²।"]}}, "physics-units-dimensions_Q168": {"correctOption": 2, "explanation": {"en": "ΔZ/Z = 4(1.1%) + 3(3.2%) + 3(1.2%) = 17.6%.", "hi": "ΔZ/Z = 17.6%।"}, "steps": {"en": ["Sum weighted % errors: 4(1.1)+3(3.2)+3(1.2).", "Total = 17.6%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 17.6%।"]}}, "physics-units-dimensions_Q169": {"correctOption": 2, "explanation": {"en": "v_top = 58 cos75°, R = v_top²/g = 22.53 m.", "hi": "R = (u cos75°)²/g = 22.53 m।"}, "steps": {"en": ["At peak, v = 58 cos75°.", "R = v²/10 = 22.53 m."], "hi": ["शीर्ष पर v = 58 cos75°।", "R = 22.53 m।"]}}, "physics-units-dimensions_Q170": {"correctOption": 1, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 199.02 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 199.02 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 199.02 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 199.02 N।"]}}, "physics-units-dimensions_Q171": {"correctOption": 2, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 1840.0 kg·m².", "hi": "I = 1.25 MR² = 1840.0 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 1840.0 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 1840.0 kg·m²।"]}}, "physics-units-dimensions_Q172": {"correctOption": 2, "explanation": {"en": "η = (1 − 402/887)×100% = 54.68%.", "hi": "η = (1 − 402/887)×100% = 54.68%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 54.68%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 54.68%।"]}}, "physics-units-dimensions_Q173": {"correctOption": 1, "explanation": {"en": "f′ = f·v/(v − v_s) = 1149.82 Hz.", "hi": "f′ = 1149.82 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 1149.82 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 1149.82 Hz।"]}}, "physics-units-dimensions_Q174": {"correctOption": 2, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 1.532 m/s².", "hi": "a_w = 1.532 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 1.532 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 1.532 m/s²।"]}}, "physics-units-dimensions_Q175": {"correctOption": 2, "explanation": {"en": "ΔZ/Z = 1(3.3%) + 1(2.0%) + 2(0.8%) = 6.9%.", "hi": "ΔZ/Z = 6.9%।"}, "steps": {"en": ["Sum weighted % errors: 1(3.3)+1(2.0)+2(0.8).", "Total = 6.9%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 6.9%।"]}}, "physics-units-dimensions_Q176": {"correctOption": 2, "explanation": {"en": "v_top = 45 cos30°, R = v_top²/g = 151.88 m.", "hi": "R = (u cos30°)²/g = 151.88 m।"}, "steps": {"en": ["At peak, v = 45 cos30°.", "R = v²/10 = 151.88 m."], "hi": ["शीर्ष पर v = 45 cos30°।", "R = 151.88 m।"]}}, "physics-units-dimensions_Q177": {"correctOption": 0, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 177.56 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 177.56 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 177.56 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 177.56 N।"]}}, "physics-units-dimensions_Q178": {"correctOption": 2, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 6.25 kg·m².", "hi": "I = 1.25 MR² = 6.25 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 6.25 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 6.25 kg·m²।"]}}, "physics-units-dimensions_Q179": {"correctOption": 3, "explanation": {"en": "η = (1 − 262/482)×100% = 45.64%.", "hi": "η = (1 − 262/482)×100% = 45.64%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 45.64%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 45.64%।"]}}, "physics-units-dimensions_Q180": {"correctOption": 3, "explanation": {"en": "Q = (1/R)√(L/C) = 26.65.", "hi": "Q = (1/R)√(L/C) = 26.65।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 26.65."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 26.65।"]}}, "physics-units-dimensions_Q181": {"correctOption": 3, "explanation": {"en": "f′ = f·v/(v − v_s) = 771.07 Hz.", "hi": "f′ = 771.07 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 771.07 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 771.07 Hz।"]}}, "physics-units-dimensions_Q182": {"correctOption": 0, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 5.575 m/s².", "hi": "a_w = 5.575 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 5.575 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 5.575 m/s²।"]}}, "physics-units-dimensions_Q183": {"correctOption": 1, "explanation": {"en": "ΔZ/Z = 5(0.9%) + 4(0.9%) + 4(1.1%) = 12.5%.", "hi": "ΔZ/Z = 12.5%।"}, "steps": {"en": ["Sum weighted % errors: 5(0.9)+4(0.9)+4(1.1).", "Total = 12.5%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 12.5%।"]}}, "physics-units-dimensions_Q184": {"correctOption": 1, "explanation": {"en": "v_top = 40 cos45°, R = v_top²/g = 80.0 m.", "hi": "R = (u cos45°)²/g = 80.0 m।"}, "steps": {"en": ["At peak, v = 40 cos45°.", "R = v²/10 = 80.0 m."], "hi": ["शीर्ष पर v = 40 cos45°।", "R = 80.0 m।"]}}, "physics-units-dimensions_Q185": {"correctOption": 1, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 238.6 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 238.6 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 238.6 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 238.6 N।"]}}, "physics-units-dimensions_Q186": {"correctOption": 0, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 640.0 kg·m².", "hi": "I = 1.25 MR² = 640.0 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 640.0 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 640.0 kg·m²।"]}}, "physics-units-dimensions_Q187": {"correctOption": 3, "explanation": {"en": "η = (1 − 283/724)×100% = 60.91%.", "hi": "η = (1 − 283/724)×100% = 60.91%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 60.91%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 60.91%।"]}}, "physics-units-dimensions_Q188": {"correctOption": 0, "explanation": {"en": "f′ = f·v/(v − v_s) = 1215.04 Hz.", "hi": "f′ = 1215.04 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 1215.04 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 1215.04 Hz।"]}}, "physics-units-dimensions_Q189": {"correctOption": 2, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 0.82 m/s².", "hi": "a_w = 0.82 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 0.82 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 0.82 m/s²।"]}}, "physics-units-dimensions_Q190": {"correctOption": 0, "explanation": {"en": "ΔZ/Z = 6(1.9%) + 4(0.6%) + 3(3.1%) = 23.1%.", "hi": "ΔZ/Z = 23.1%।"}, "steps": {"en": ["Sum weighted % errors: 6(1.9)+4(0.6)+3(3.1).", "Total = 23.1%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 23.1%।"]}}, "physics-units-dimensions_Q191": {"correctOption": 2, "explanation": {"en": "v_top = 11 cos60°, R = v_top²/g = 3.03 m.", "hi": "R = (u cos60°)²/g = 3.03 m।"}, "steps": {"en": ["At peak, v = 11 cos60°.", "R = v²/10 = 3.03 m."], "hi": ["शीर्ष पर v = 11 cos60°।", "R = 3.03 m।"]}}, "physics-units-dimensions_Q192": {"correctOption": 1, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 405.0 kg·m².", "hi": "I = 1.25 MR² = 405.0 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 405.0 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 405.0 kg·m²।"]}}, "physics-units-dimensions_Q193": {"correctOption": 3, "explanation": {"en": "η = (1 − 272/867)×100% = 68.63%.", "hi": "η = (1 − 272/867)×100% = 68.63%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 68.63%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 68.63%।"]}}, "physics-units-dimensions_Q194": {"correctOption": 3, "explanation": {"en": "Q = (1/R)√(L/C) = 146.99.", "hi": "Q = (1/R)√(L/C) = 146.99।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 146.99."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 146.99।"]}}, "physics-units-dimensions_Q195": {"correctOption": 1, "explanation": {"en": "f′ = f·v/(v − v_s) = 643.94 Hz.", "hi": "f′ = 643.94 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 643.94 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 643.94 Hz।"]}}, "physics-units-dimensions_Q196": {"correctOption": 2, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 5.0 m/s².", "hi": "a_w = 5.0 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 5.0 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 5.0 m/s²।"]}}, "physics-units-dimensions_Q197": {"correctOption": 0, "explanation": {"en": "ΔZ/Z = 3(0.4%) + 3(1.5%) + 2(1.4%) = 8.5%.", "hi": "ΔZ/Z = 8.5%।"}, "steps": {"en": ["Sum weighted % errors: 3(0.4)+3(1.5)+2(1.4).", "Total = 8.5%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 8.5%।"]}}, "physics-units-dimensions_Q198": {"correctOption": 0, "explanation": {"en": "v_top = 61 cos15°, R = v_top²/g = 347.17 m.", "hi": "R = (u cos15°)²/g = 347.17 m।"}, "steps": {"en": ["At peak, v = 61 cos15°.", "R = v²/10 = 347.17 m."], "hi": ["शीर्ष पर v = 61 cos15°।", "R = 347.17 m।"]}}, "physics-units-dimensions_Q199": {"correctOption": 3, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 4140.0 kg·m².", "hi": "I = 1.25 MR² = 4140.0 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 4140.0 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 4140.0 kg·m²।"]}}, "physics-units-dimensions_Q200": {"correctOption": 2, "explanation": {"en": "η = (1 − 352/682)×100% = 48.39%.", "hi": "η = (1 − 352/682)×100% = 48.39%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 48.39%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 48.39%।"]}}, "physics-units-dimensions_Q201": {"correctOption": 0, "explanation": {"en": "Q = (1/R)√(L/C) = 31.2.", "hi": "Q = (1/R)√(L/C) = 31.2।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 31.2."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 31.2।"]}}, "physics-units-dimensions_Q202": {"correctOption": 1, "explanation": {"en": "f′ = f·v/(v − v_s) = 388.95 Hz.", "hi": "f′ = 388.95 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 388.95 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 388.95 Hz।"]}}, "physics-units-dimensions_Q203": {"correctOption": 2, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 1.419 m/s².", "hi": "a_w = 1.419 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 1.419 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 1.419 m/s²।"]}}, "physics-units-dimensions_Q204": {"correctOption": 1, "explanation": {"en": "ΔZ/Z = 2(3.3%) + 1(1.8%) + 3(1.0%) = 11.4%.", "hi": "ΔZ/Z = 11.4%।"}, "steps": {"en": ["Sum weighted % errors: 2(3.3)+1(1.8)+3(1.0).", "Total = 11.4%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 11.4%।"]}}, "physics-units-dimensions_Q205": {"correctOption": 1, "explanation": {"en": "v_top = 34 cos30°, R = v_top²/g = 86.7 m.", "hi": "R = (u cos30°)²/g = 86.7 m।"}, "steps": {"en": ["At peak, v = 34 cos30°.", "R = v²/10 = 86.7 m."], "hi": ["शीर्ष पर v = 34 cos30°।", "R = 86.7 m।"]}}, "physics-units-dimensions_Q206": {"correctOption": 2, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 90.0 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 90.0 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 90.0 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 90.0 N।"]}}, "physics-units-dimensions_Q207": {"correctOption": 3, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 1822.5 kg·m².", "hi": "I = 1.25 MR² = 1822.5 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 1822.5 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 1822.5 kg·m²।"]}}, "physics-units-dimensions_Q208": {"correctOption": 0, "explanation": {"en": "η = (1 − 363/912)×100% = 60.2%.", "hi": "η = (1 − 363/912)×100% = 60.2%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 60.2%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 60.2%।"]}}, "physics-units-dimensions_Q209": {"correctOption": 0, "explanation": {"en": "Q = (1/R)√(L/C) = 50.82.", "hi": "Q = (1/R)√(L/C) = 50.82।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 50.82."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 50.82।"]}}, "physics-units-dimensions_Q210": {"correctOption": 0, "explanation": {"en": "f′ = f·v/(v − v_s) = 928.56 Hz.", "hi": "f′ = 928.56 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 928.56 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 928.56 Hz।"]}}, "physics-units-dimensions_Q211": {"correctOption": 2, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 2.581 m/s².", "hi": "a_w = 2.581 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 2.581 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 2.581 m/s²।"]}}, "physics-units-dimensions_Q212": {"correctOption": 3, "explanation": {"en": "ΔZ/Z = 5(2.7%) + 3(0.8%) + 2(0.7%) = 17.3%.", "hi": "ΔZ/Z = 17.3%।"}, "steps": {"en": ["Sum weighted % errors: 5(2.7)+3(0.8)+2(0.7).", "Total = 17.3%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 17.3%।"]}}, "physics-units-dimensions_Q213": {"correctOption": 0, "explanation": {"en": "v_top = 52 cos15°, R = v_top²/g = 252.29 m.", "hi": "R = (u cos15°)²/g = 252.29 m।"}, "steps": {"en": ["At peak, v = 52 cos15°.", "R = v²/10 = 252.29 m."], "hi": ["शीर्ष पर v = 52 cos15°।", "R = 252.29 m।"]}}, "physics-units-dimensions_Q214": {"correctOption": 0, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 55.81 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 55.81 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 55.81 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 55.81 N।"]}}, "physics-units-dimensions_Q215": {"correctOption": 2, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 25.0 kg·m².", "hi": "I = 1.25 MR² = 25.0 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 25.0 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 25.0 kg·m²।"]}}, "physics-units-dimensions_Q216": {"correctOption": 1, "explanation": {"en": "η = (1 − 307/948)×100% = 67.62%.", "hi": "η = (1 − 307/948)×100% = 67.62%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 67.62%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 67.62%।"]}}, "physics-units-dimensions_Q217": {"correctOption": 3, "explanation": {"en": "Q = (1/R)√(L/C) = 10.21.", "hi": "Q = (1/R)√(L/C) = 10.21।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 10.21."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 10.21।"]}}, "physics-units-dimensions_Q218": {"correctOption": 3, "explanation": {"en": "f′ = f·v/(v − v_s) = 1055.44 Hz.", "hi": "f′ = 1055.44 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 1055.44 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 1055.44 Hz।"]}}, "physics-units-dimensions_Q219": {"correctOption": 3, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 1.111 m/s².", "hi": "a_w = 1.111 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 1.111 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 1.111 m/s²।"]}}, "physics-units-dimensions_Q220": {"correctOption": 2, "explanation": {"en": "ΔZ/Z = 6(0.8%) + 4(2.5%) + 3(3.4%) = 25.0%.", "hi": "ΔZ/Z = 25.0%।"}, "steps": {"en": ["Sum weighted % errors: 6(0.8)+4(2.5)+3(3.4).", "Total = 25.0%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 25.0%।"]}}, "physics-units-dimensions_Q221": {"correctOption": 2, "explanation": {"en": "v_top = 52 cos37°, R = v_top²/g = 172.47 m.", "hi": "R = (u cos37°)²/g = 172.47 m।"}, "steps": {"en": ["At peak, v = 52 cos37°.", "R = v²/10 = 172.47 m."], "hi": ["शीर्ष पर v = 52 cos37°।", "R = 172.47 m।"]}}, "physics-units-dimensions_Q222": {"correctOption": 2, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 206.22 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 206.22 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 206.22 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 206.22 N।"]}}, "physics-units-dimensions_Q223": {"correctOption": 3, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 2571.25 kg·m².", "hi": "I = 1.25 MR² = 2571.25 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 2571.25 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 2571.25 kg·m²।"]}}, "physics-units-dimensions_Q224": {"correctOption": 1, "explanation": {"en": "η = (1 − 286/547)×100% = 47.71%.", "hi": "η = (1 − 286/547)×100% = 47.71%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 47.71%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 47.71%।"]}}, "physics-units-dimensions_Q225": {"correctOption": 2, "explanation": {"en": "Q = (1/R)√(L/C) = 6.99.", "hi": "Q = (1/R)√(L/C) = 6.99।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 6.99."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 6.99।"]}}, "physics-units-dimensions_Q226": {"correctOption": 1, "explanation": {"en": "f′ = f·v/(v − v_s) = 651.75 Hz.", "hi": "f′ = 651.75 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 651.75 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 651.75 Hz।"]}}, "physics-units-dimensions_Q227": {"correctOption": 2, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 0.559 m/s².", "hi": "a_w = 0.559 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 0.559 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 0.559 m/s²।"]}}, "physics-units-dimensions_Q228": {"correctOption": 2, "explanation": {"en": "ΔZ/Z = 2(0.9%) + 1(2.3%) + 2(0.4%) = 4.9%.", "hi": "ΔZ/Z = 4.9%।"}, "steps": {"en": ["Sum weighted % errors: 2(0.9)+1(2.3)+2(0.4).", "Total = 4.9%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 4.9%।"]}}, "physics-units-dimensions_Q229": {"correctOption": 0, "explanation": {"en": "v_top = 35 cos30°, R = v_top²/g = 91.88 m.", "hi": "R = (u cos30°)²/g = 91.88 m।"}, "steps": {"en": ["At peak, v = 35 cos30°.", "R = v²/10 = 91.88 m."], "hi": ["शीर्ष पर v = 35 cos30°।", "R = 91.88 m।"]}}, "physics-units-dimensions_Q230": {"correctOption": 0, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 129.52 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 129.52 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 129.52 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 129.52 N।"]}}, "physics-units-dimensions_Q231": {"correctOption": 2, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 125.0 kg·m².", "hi": "I = 1.25 MR² = 125.0 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 125.0 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 125.0 kg·m²।"]}}, "physics-units-dimensions_Q232": {"correctOption": 0, "explanation": {"en": "η = (1 − 405/953)×100% = 57.5%.", "hi": "η = (1 − 405/953)×100% = 57.5%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 57.5%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 57.5%।"]}}, "physics-units-dimensions_Q233": {"correctOption": 3, "explanation": {"en": "Q = (1/R)√(L/C) = 28.57.", "hi": "Q = (1/R)√(L/C) = 28.57।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 28.57."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 28.57।"]}}, "physics-units-dimensions_Q234": {"correctOption": 1, "explanation": {"en": "f′ = f·v/(v − v_s) = 357.66 Hz.", "hi": "f′ = 357.66 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 357.66 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 357.66 Hz।"]}}, "physics-units-dimensions_Q235": {"correctOption": 2, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 5.575 m/s².", "hi": "a_w = 5.575 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 5.575 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 5.575 m/s²।"]}}, "physics-units-dimensions_Q236": {"correctOption": 0, "explanation": {"en": "ΔZ/Z = 1(1.7%) + 1(2.4%) + 2(2.8%) = 9.7%.", "hi": "ΔZ/Z = 9.7%।"}, "steps": {"en": ["Sum weighted % errors: 1(1.7)+1(2.4)+2(2.8).", "Total = 9.7%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 9.7%।"]}}, "physics-units-dimensions_Q237": {"correctOption": 1, "explanation": {"en": "v_top = 65 cos30°, R = v_top²/g = 316.88 m.", "hi": "R = (u cos30°)²/g = 316.88 m।"}, "steps": {"en": ["At peak, v = 65 cos30°.", "R = v²/10 = 316.88 m."], "hi": ["शीर्ष पर v = 65 cos30°।", "R = 316.88 m।"]}}, "physics-units-dimensions_Q238": {"correctOption": 0, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 87.18 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 87.18 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 87.18 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 87.18 N।"]}}, "physics-units-dimensions_Q239": {"correctOption": 2, "explanation": {"en": "η = (1 − 241/614)×100% = 60.75%.", "hi": "η = (1 − 241/614)×100% = 60.75%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 60.75%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 60.75%।"]}}, "physics-units-dimensions_Q240": {"correctOption": 1, "explanation": {"en": "Q = (1/R)√(L/C) = 7.04.", "hi": "Q = (1/R)√(L/C) = 7.04।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 7.04."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 7.04।"]}}, "physics-units-dimensions_Q241": {"correctOption": 1, "explanation": {"en": "f′ = f·v/(v − v_s) = 876.54 Hz.", "hi": "f′ = 876.54 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 876.54 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 876.54 Hz।"]}}, "physics-units-dimensions_Q242": {"correctOption": 1, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 5.737 m/s².", "hi": "a_w = 5.737 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 5.737 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 5.737 m/s²।"]}}, "physics-units-dimensions_Q243": {"correctOption": 3, "explanation": {"en": "ΔZ/Z = 1(1.9%) + 3(1.6%) + 1(1.6%) = 8.3%.", "hi": "ΔZ/Z = 8.3%।"}, "steps": {"en": ["Sum weighted % errors: 1(1.9)+3(1.6)+1(1.6).", "Total = 8.3%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 8.3%।"]}}, "physics-units-dimensions_Q244": {"correctOption": 3, "explanation": {"en": "v_top = 57 cos45°, R = v_top²/g = 162.45 m.", "hi": "R = (u cos45°)²/g = 162.45 m।"}, "steps": {"en": ["At peak, v = 57 cos45°.", "R = v²/10 = 162.45 m."], "hi": ["शीर्ष पर v = 57 cos45°।", "R = 162.45 m।"]}}, "physics-units-dimensions_Q245": {"correctOption": 0, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 253.77 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 253.77 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 253.77 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 253.77 N।"]}}, "physics-units-dimensions_Q246": {"correctOption": 2, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 1620.0 kg·m².", "hi": "I = 1.25 MR² = 1620.0 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 1620.0 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 1620.0 kg·m²।"]}}, "physics-units-dimensions_Q247": {"correctOption": 3, "explanation": {"en": "η = (1 − 392/849)×100% = 53.83%.", "hi": "η = (1 − 392/849)×100% = 53.83%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 53.83%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 53.83%।"]}}, "physics-units-dimensions_Q248": {"correctOption": 1, "explanation": {"en": "Q = (1/R)√(L/C) = 34.99.", "hi": "Q = (1/R)√(L/C) = 34.99।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 34.99."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 34.99।"]}}, "physics-units-dimensions_Q249": {"correctOption": 3, "explanation": {"en": "f′ = f·v/(v − v_s) = 720.5 Hz.", "hi": "f′ = 720.5 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 720.5 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 720.5 Hz।"]}}, "physics-units-dimensions_Q250": {"correctOption": 0, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 0.335 m/s².", "hi": "a_w = 0.335 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 0.335 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 0.335 m/s²।"]}}, "physics-units-dimensions_Q251": {"correctOption": 0, "explanation": {"en": "ΔZ/Z = 4(1.1%) + 1(1.2%) + 3(0.2%) = 6.2%.", "hi": "ΔZ/Z = 6.2%।"}, "steps": {"en": ["Sum weighted % errors: 4(1.1)+1(1.2)+3(0.2).", "Total = 6.2%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 6.2%।"]}}, "physics-units-dimensions_Q252": {"correctOption": 3, "explanation": {"en": "v_top = 47 cos37°, R = v_top²/g = 140.89 m.", "hi": "R = (u cos37°)²/g = 140.89 m।"}, "steps": {"en": ["At peak, v = 47 cos37°.", "R = v²/10 = 140.89 m."], "hi": ["शीर्ष पर v = 47 cos37°।", "R = 140.89 m।"]}}, "physics-units-dimensions_Q253": {"correctOption": 2, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 160.78 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 160.78 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 160.78 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 160.78 N।"]}}, "physics-units-dimensions_Q254": {"correctOption": 2, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 270.0 kg·m².", "hi": "I = 1.25 MR² = 270.0 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 270.0 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 270.0 kg·m²।"]}}, "physics-units-dimensions_Q255": {"correctOption": 1, "explanation": {"en": "η = (1 − 279/842)×100% = 66.86%.", "hi": "η = (1 − 279/842)×100% = 66.86%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 66.86%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 66.86%।"]}}, "physics-units-dimensions_Q256": {"correctOption": 0, "explanation": {"en": "Q = (1/R)√(L/C) = 24.01.", "hi": "Q = (1/R)√(L/C) = 24.01।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 24.01."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 24.01।"]}}, "physics-units-dimensions_Q257": {"correctOption": 2, "explanation": {"en": "f′ = f·v/(v − v_s) = 845.21 Hz.", "hi": "f′ = 845.21 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 845.21 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 845.21 Hz।"]}}, "physics-units-dimensions_Q258": {"correctOption": 1, "explanation": {"en": "ΔZ/Z = 2(2.7%) + 1(0.7%) + 1(1.2%) = 7.3%.", "hi": "ΔZ/Z = 7.3%।"}, "steps": {"en": ["Sum weighted % errors: 2(2.7)+1(0.7)+1(1.2).", "Total = 7.3%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 7.3%।"]}}, "physics-units-dimensions_Q259": {"correctOption": 3, "explanation": {"en": "v_top = 41 cos15°, R = v_top²/g = 156.84 m.", "hi": "R = (u cos15°)²/g = 156.84 m।"}, "steps": {"en": ["At peak, v = 41 cos15°.", "R = v²/10 = 156.84 m."], "hi": ["शीर्ष पर v = 41 cos15°।", "R = 156.84 m।"]}}, "physics-units-dimensions_Q260": {"correctOption": 3, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 66.09 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 66.09 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 66.09 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 66.09 N।"]}}, "physics-units-dimensions_Q261": {"correctOption": 2, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 2268.75 kg·m².", "hi": "I = 1.25 MR² = 2268.75 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 2268.75 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 2268.75 kg·m²।"]}}, "physics-units-dimensions_Q262": {"correctOption": 0, "explanation": {"en": "η = (1 − 341/709)×100% = 51.9%.", "hi": "η = (1 − 341/709)×100% = 51.9%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 51.9%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 51.9%।"]}}, "physics-units-dimensions_Q263": {"correctOption": 1, "explanation": {"en": "Q = (1/R)√(L/C) = 20.92.", "hi": "Q = (1/R)√(L/C) = 20.92।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 20.92."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 20.92।"]}}, "physics-units-dimensions_Q264": {"correctOption": 2, "explanation": {"en": "f′ = f·v/(v − v_s) = 749.86 Hz.", "hi": "f′ = 749.86 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 749.86 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 749.86 Hz।"]}}, "physics-units-dimensions_Q265": {"correctOption": 2, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 2.165 m/s².", "hi": "a_w = 2.165 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 2.165 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 2.165 m/s²।"]}}, "physics-units-dimensions_Q266": {"correctOption": 1, "explanation": {"en": "ΔZ/Z = 3(1.5%) + 3(0.8%) + 2(2.6%) = 12.1%.", "hi": "ΔZ/Z = 12.1%।"}, "steps": {"en": ["Sum weighted % errors: 3(1.5)+3(0.8)+2(2.6).", "Total = 12.1%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 12.1%।"]}}, "physics-units-dimensions_Q267": {"correctOption": 1, "explanation": {"en": "v_top = 40 cos53°, R = v_top²/g = 57.95 m.", "hi": "R = (u cos53°)²/g = 57.95 m।"}, "steps": {"en": ["At peak, v = 40 cos53°.", "R = v²/10 = 57.95 m."], "hi": ["शीर्ष पर v = 40 cos53°।", "R = 57.95 m।"]}}, "physics-units-dimensions_Q268": {"correctOption": 1, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 162.16 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 162.16 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 162.16 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 162.16 N।"]}}, "physics-units-dimensions_Q269": {"correctOption": 1, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 1625.0 kg·m².", "hi": "I = 1.25 MR² = 1625.0 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 1625.0 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 1625.0 kg·m²।"]}}, "physics-units-dimensions_Q270": {"correctOption": 1, "explanation": {"en": "η = (1 − 207/935)×100% = 77.86%.", "hi": "η = (1 − 207/935)×100% = 77.86%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 77.86%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 77.86%।"]}}, "physics-units-dimensions_Q271": {"correctOption": 1, "explanation": {"en": "Q = (1/R)√(L/C) = 41.24.", "hi": "Q = (1/R)√(L/C) = 41.24।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 41.24."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 41.24।"]}}, "physics-units-dimensions_Q272": {"correctOption": 0, "explanation": {"en": "f′ = f·v/(v − v_s) = 641.02 Hz.", "hi": "f′ = 641.02 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 641.02 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 641.02 Hz।"]}}, "physics-units-dimensions_Q273": {"correctOption": 0, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 1.244 m/s².", "hi": "a_w = 1.244 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 1.244 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 1.244 m/s²।"]}}, "physics-units-dimensions_Q274": {"correctOption": 3, "explanation": {"en": "ΔZ/Z = 3(0.3%) + 5(1.5%) + 4(1.9%) = 16.0%.", "hi": "ΔZ/Z = 16.0%।"}, "steps": {"en": ["Sum weighted % errors: 3(0.3)+5(1.5)+4(1.9).", "Total = 16.0%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 16.0%।"]}}, "physics-units-dimensions_Q275": {"correctOption": 0, "explanation": {"en": "v_top = 38 cos75°, R = v_top²/g = 9.67 m.", "hi": "R = (u cos75°)²/g = 9.67 m।"}, "steps": {"en": ["At peak, v = 38 cos75°.", "R = v²/10 = 9.67 m."], "hi": ["शीर्ष पर v = 38 cos75°।", "R = 9.67 m।"]}}, "physics-units-dimensions_Q276": {"correctOption": 1, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 212.41 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 212.41 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 212.41 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 212.41 N।"]}}, "physics-units-dimensions_Q277": {"correctOption": 1, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 26.25 kg·m².", "hi": "I = 1.25 MR² = 26.25 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 26.25 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 26.25 kg·m²।"]}}, "physics-units-dimensions_Q278": {"correctOption": 2, "explanation": {"en": "η = (1 − 385/1170)×100% = 67.09%.", "hi": "η = (1 − 385/1170)×100% = 67.09%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 67.09%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 67.09%।"]}}, "physics-units-dimensions_Q279": {"correctOption": 3, "explanation": {"en": "Q = (1/R)√(L/C) = 11.6.", "hi": "Q = (1/R)√(L/C) = 11.6।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 11.6."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 11.6।"]}}, "physics-units-dimensions_Q280": {"correctOption": 3, "explanation": {"en": "f′ = f·v/(v − v_s) = 894.3 Hz.", "hi": "f′ = 894.3 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 894.3 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 894.3 Hz।"]}}, "physics-units-dimensions_Q281": {"correctOption": 3, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 2.148 m/s².", "hi": "a_w = 2.148 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 2.148 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 2.148 m/s²।"]}}, "physics-units-dimensions_Q282": {"correctOption": 2, "explanation": {"en": "ΔZ/Z = 2(2.1%) + 4(1.8%) + 2(3.2%) = 17.8%.", "hi": "ΔZ/Z = 17.8%।"}, "steps": {"en": ["Sum weighted % errors: 2(2.1)+4(1.8)+2(3.2).", "Total = 17.8%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 17.8%।"]}}, "physics-units-dimensions_Q283": {"correctOption": 1, "explanation": {"en": "v_top = 13 cos53°, R = v_top²/g = 6.12 m.", "hi": "R = (u cos53°)²/g = 6.12 m।"}, "steps": {"en": ["At peak, v = 13 cos53°.", "R = v²/10 = 6.12 m."], "hi": ["शीर्ष पर v = 13 cos53°।", "R = 6.12 m।"]}}, "physics-units-dimensions_Q284": {"correctOption": 3, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 191.79 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 191.79 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 191.79 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 191.79 N।"]}}, "physics-units-dimensions_Q285": {"correctOption": 1, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 7.5 kg·m².", "hi": "I = 1.25 MR² = 7.5 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 7.5 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 7.5 kg·m²।"]}}, "physics-units-dimensions_Q286": {"correctOption": 3, "explanation": {"en": "η = (1 − 308/582)×100% = 47.08%.", "hi": "η = (1 − 308/582)×100% = 47.08%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 47.08%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 47.08%।"]}}, "physics-units-dimensions_Q287": {"correctOption": 3, "explanation": {"en": "Q = (1/R)√(L/C) = 5.89.", "hi": "Q = (1/R)√(L/C) = 5.89।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 5.89."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 5.89।"]}}, "physics-units-dimensions_Q288": {"correctOption": 2, "explanation": {"en": "f′ = f·v/(v − v_s) = 1008.0 Hz.", "hi": "f′ = 1008.0 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 1008.0 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 1008.0 Hz।"]}}, "physics-units-dimensions_Q289": {"correctOption": 3, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 1.155 m/s².", "hi": "a_w = 1.155 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 1.155 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 1.155 m/s²।"]}}, "physics-units-dimensions_Q290": {"correctOption": 2, "explanation": {"en": "ΔZ/Z = 2(2.9%) + 5(3.4%) + 2(3.0%) = 28.8%.", "hi": "ΔZ/Z = 28.8%।"}, "steps": {"en": ["Sum weighted % errors: 2(2.9)+5(3.4)+2(3.0).", "Total = 28.8%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 28.8%।"]}}, "physics-units-dimensions_Q291": {"correctOption": 2, "explanation": {"en": "v_top = 32 cos60°, R = v_top²/g = 25.6 m.", "hi": "R = (u cos60°)²/g = 25.6 m।"}, "steps": {"en": ["At peak, v = 32 cos60°.", "R = v²/10 = 25.6 m."], "hi": ["शीर्ष पर v = 32 cos60°।", "R = 25.6 m।"]}}, "physics-units-dimensions_Q292": {"correctOption": 2, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 107.33 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 107.33 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 107.33 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 107.33 N।"]}}, "physics-units-dimensions_Q293": {"correctOption": 1, "explanation": {"en": "η = (1 − 281/1177)×100% = 76.13%.", "hi": "η = (1 − 281/1177)×100% = 76.13%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 76.13%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 76.13%।"]}}, "physics-units-dimensions_Q294": {"correctOption": 2, "explanation": {"en": "Q = (1/R)√(L/C) = 8.4.", "hi": "Q = (1/R)√(L/C) = 8.4।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 8.4."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 8.4।"]}}, "physics-units-dimensions_Q295": {"correctOption": 2, "explanation": {"en": "f′ = f·v/(v − v_s) = 497.47 Hz.", "hi": "f′ = 497.47 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 497.47 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 497.47 Hz।"]}}, "physics-units-dimensions_Q296": {"correctOption": 1, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 1.925 m/s².", "hi": "a_w = 1.925 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 1.925 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 1.925 m/s²।"]}}, "physics-units-dimensions_Q297": {"correctOption": 2, "explanation": {"en": "ΔZ/Z = 4(1.6%) + 2(2.1%) + 4(0.3%) = 11.8%.", "hi": "ΔZ/Z = 11.8%।"}, "steps": {"en": ["Sum weighted % errors: 4(1.6)+2(2.1)+4(0.3).", "Total = 11.8%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 11.8%।"]}}, "physics-units-dimensions_Q298": {"correctOption": 1, "explanation": {"en": "v_top = 10 cos60°, R = v_top²/g = 2.5 m.", "hi": "R = (u cos60°)²/g = 2.5 m।"}, "steps": {"en": ["At peak, v = 10 cos60°.", "R = v²/10 = 2.5 m."], "hi": ["शीर्ष पर v = 10 cos60°।", "R = 2.5 m।"]}}, "physics-units-dimensions_Q299": {"correctOption": 3, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 177.78 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 177.78 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 177.78 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 177.78 N।"]}}, "physics-units-dimensions_Q300": {"correctOption": 3, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 2420.0 kg·m².", "hi": "I = 1.25 MR² = 2420.0 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 2420.0 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 2420.0 kg·m²।"]}}}};})(window);
+(function(w){
+  w.VENU_CHAPTER_MOCK_BANKS = w.VENU_CHAPTER_MOCK_BANKS || {};
+  w.VENU_CHAPTER_MOCK_BANKS["physics-units-dimensions"] = {
+  "questions": [
+    {
+      "id": "physics-units-dimensions_Q001",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "A physical quantity P is given by P = A^1 B^2 / C^(2/2). If the percentage errors in A, B, and C are 1%, 2%, and 1% respectively, find the maximum percentage error in P.",
+        "hi": "एक भौतिक राशि P = A^1 B^2 / C^(2/2) द्वारा दी जाती है। यदि A, B और C में प्रतिशत त्रुटियाँ क्रमशः 1%, 2% और 1% हैं, तो P में अधिकतम प्रतिशत त्रुटि ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "6%",
+          "hi": "6%"
+        },
+        {
+          "en": "4%",
+          "hi": "4%"
+        },
+        {
+          "en": "7%",
+          "hi": "7%"
+        },
+        {
+          "en": "3%",
+          "hi": "3%"
+        }
+      ]
+    },
+    {
+      "id": "physics-units-dimensions_Q002",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Determine the dimensional formula of Planck's constant h.",
+        "hi": "प्लांक नियतांक h का विमीय सूत्र ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "[M¹ L² T⁻²]",
+          "hi": "[M¹ L² T⁻²]"
+        },
+        {
+          "en": "[M¹ L² T⁻³]",
+          "hi": "[M¹ L² T⁻³]"
+        },
+        {
+          "en": "[M¹ L¹ T⁻¹]",
+          "hi": "[M¹ L¹ T⁻¹]"
+        },
+        {
+          "en": "[M¹ L² T⁻¹]",
+          "hi": "[M¹ L² T⁻¹]"
+        }
+      ]
+    },
+    {
+      "id": "physics-units-dimensions_Q003",
+      "difficulty": "Hard",
+      "topic": "Unit Systems",
+      "subtopic": "Unit Scaling",
+      "question": {
+        "en": "If the fundamental units of mass, length, and time are multiplied by 2, 2, and 2 respectively, by what factor does the derived unit of Torque change (system alpha)?",
+        "hi": "यदि द्रव्यमान, लंबाई और समय के मूल मात्रकों को क्रमशः 2, 2 और 2 गुना कर दिया जाए, तो बल आघूर्ण का व्युत्पन्न मात्रक कितने गुना हो जाएगा (प्रणाली alpha)?"
+      },
+      "options": [
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        },
+        {
+          "en": "1/2",
+          "hi": "1/2"
+        }
+      ]
+    },
+    {
+      "id": "physics-units-dimensions_Q004",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Determine the dimensional formula of Coefficient of viscosity η.",
+        "hi": "श्यानता गुणांक η का विमीय सूत्र ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "[M¹ L¹ T⁻¹]",
+          "hi": "[M¹ L¹ T⁻¹]"
+        },
+        {
+          "en": "[M¹ L⁻¹ T⁻¹]",
+          "hi": "[M¹ L⁻¹ T⁻¹]"
+        },
+        {
+          "en": "[M¹ L⁻² T⁻¹]",
+          "hi": "[M¹ L⁻² T⁻¹]"
+        },
+        {
+          "en": "[M¹ L⁻¹ T⁻²]",
+          "hi": "[M¹ L⁻¹ T⁻²]"
+        }
+      ]
+    },
+    {
+      "id": "physics-units-dimensions_Q005",
+      "difficulty": "Hard",
+      "topic": "Unit Systems",
+      "subtopic": "Numerical Value Conversion",
+      "question": {
+        "en": "In a new system of units where 1 unit mass = 2 kg, 1 unit length = 3 m, and 1 unit time = 2 s, what is the numerical value of 1 SI unit of Torque?",
+        "hi": "मात्रक प्रणाली beta में 1 मात्रक द्रव्यमान = 2 kg, 1 मात्रक लंबाई = 3 m और 1 मात्रक समय = 2 s है। बल आघूर्ण के 1 SI मात्रक का संख्यात्मक मान क्या होगा?"
+      },
+      "options": [
+        {
+          "en": "2/9",
+          "hi": "2/9"
+        },
+        {
+          "en": "4/9",
+          "hi": "4/9"
+        },
+        {
+          "en": "1/9",
+          "hi": "1/9"
+        },
+        {
+          "en": "9/2",
+          "hi": "9/2"
+        }
+      ]
+    },
+    {
+      "id": "physics-units-dimensions_Q006",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Determine the dimensional formula of Surface tension S.",
+        "hi": "पृष्ठ तनाव S का विमीय सूत्र ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "[M¹ L¹ T⁻²]",
+          "hi": "[M¹ L¹ T⁻²]"
+        },
+        {
+          "en": "[M¹ L⁰ T⁻²]",
+          "hi": "[M¹ L⁰ T⁻²]"
+        },
+        {
+          "en": "[M¹ L⁻¹ T⁻²]",
+          "hi": "[M¹ L⁻¹ T⁻²]"
+        },
+        {
+          "en": "[M¹ L² T⁻²]",
+          "hi": "[M¹ L² T⁻²]"
+        }
+      ]
+    },
+    {
+      "id": "physics-units-dimensions_Q007",
+      "difficulty": "Hard",
+      "topic": "Unit Systems",
+      "subtopic": "Unit Scaling",
+      "question": {
+        "en": "If the fundamental units of mass, length, and time are multiplied by 3, 2, and 2 respectively, by what factor does the derived unit of Torque change (system gamma)?",
+        "hi": "यदि द्रव्यमान, लंबाई और समय के मूल मात्रकों को क्रमशः 3, 2 और 2 गुना कर दिया जाए, तो बल आघूर्ण का व्युत्पन्न मात्रक कितने गुना हो जाएगा (प्रणाली gamma)?"
+      },
+      "options": [
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "3/2",
+          "hi": "3/2"
+        },
+        {
+          "en": "1/3",
+          "hi": "1/3"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        }
+      ]
+    },
+    {
+      "id": "physics-units-dimensions_Q008",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Determine the dimensional formula of Universal gravitational constant G.",
+        "hi": "सार्वत्रिक गुरुत्वाकर्षण नियतांक G का विमीय सूत्र ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "[M¹ L³ T⁻²]",
+          "hi": "[M¹ L³ T⁻²]"
+        },
+        {
+          "en": "[M⁻¹ L² T⁻²]",
+          "hi": "[M⁻¹ L² T⁻²]"
+        },
+        {
+          "en": "[M⁻¹ L³ T⁻²]",
+          "hi": "[M⁻¹ L³ T⁻²]"
+        },
+        {
+          "en": "[M⁻¹ L³ T⁻¹]",
+          "hi": "[M⁻¹ L³ T⁻¹]"
+        }
+      ]
+    },
+    {
+      "id": "physics-units-dimensions_Q009",
+      "difficulty": "Hard",
+      "topic": "Unit Systems",
+      "subtopic": "Unit Scaling",
+      "question": {
+        "en": "If the fundamental units of mass, length, and time are multiplied by 4, 2, and 2 respectively, by what factor does the derived unit of Torque change (system epsilon)?",
+        "hi": "यदि द्रव्यमान, लंबाई और समय के मूल मात्रकों को क्रमशः 4, 2 और 2 गुना कर दिया जाए, तो बल आघूर्ण का व्युत्पन्न मात्रक कितने गुना हो जाएगा (प्रणाली epsilon)?"
+      },
+      "options": [
+        {
+          "en": "8",
+          "hi": "8"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "1/4",
+          "hi": "1/4"
+        }
+      ]
+    },
+    {
+      "id": "physics-units-dimensions_Q010",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Determine the dimensional formula of Stefan-Boltzmann constant σ.",
+        "hi": "स्टीफन-बोल्ट्ज़मान नियतांक σ का विमीय सूत्र ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "[M¹ L⁰ T⁻³ Θ⁻⁴]",
+          "hi": "[M¹ L⁰ T⁻³ Θ⁻⁴]"
+        },
+        {
+          "en": "[M¹ L⁰ T⁻² Θ⁻⁴]",
+          "hi": "[M¹ L⁰ T⁻² Θ⁻⁴]"
+        },
+        {
+          "en": "[M¹ L⁻¹ T⁻³ Θ⁻⁴]",
+          "hi": "[M¹ L⁻¹ T⁻³ Θ⁻⁴]"
+        },
+        {
+          "en": "[M¹ L² T⁻³ Θ⁻⁴]",
+          "hi": "[M¹ L² T⁻³ Θ⁻⁴]"
+        }
+      ]
+    },
+    {
+      "id": "physics-units-dimensions_Q011",
+      "difficulty": "Pro Max",
+      "topic": "Unit Systems",
+      "subtopic": "Unit Scaling",
+      "question": {
+        "en": "If the fundamental units of mass, length, and time are multiplied by 5, 2, and 2 respectively, by what factor does the derived unit of Torque change (system eta)?",
+        "hi": "यदि द्रव्यमान, लंबाई और समय के मूल मात्रकों को क्रमशः 5, 2 और 2 गुना कर दिया जाए, तो बल आघूर्ण का व्युत्पन्न मात्रक कितने गुना हो जाएगा (प्रणाली eta)?"
+      },
+      "options": [
+        {
+          "en": "10",
+          "hi": "10"
+        },
+        {
+          "en": "5/2",
+          "hi": "5/2"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "1/5",
+          "hi": "1/5"
+        }
+      ]
+    },
+    {
+      "id": "physics-units-dimensions_Q012",
+      "difficulty": "Easy",
+      "topic": "Dimensional Analysis",
+      "subtopic": "Fundamental Dimensions",
+      "question": {
+        "en": "What is the dimensional formula of Universal gravitational constant G?",
+        "hi": "सार्वत्रिक गुरुत्वाकर्षण नियतांक G का विमीय सूत्र क्या है?"
+      },
+      "options": [
+        {
+          "en": "[M¹ L³ T⁻²]",
+          "hi": "[M¹ L³ T⁻²]"
+        },
+        {
+          "en": "[M⁻¹ L³ T⁻²]",
+          "hi": "[M⁻¹ L³ T⁻²]"
+        },
+        {
+          "en": "[M⁻¹ L² T⁻²]",
+          "hi": "[M⁻¹ L² T⁻²]"
+        },
+        {
+          "en": "[M⁻¹ L³ T⁻¹]",
+          "hi": "[M⁻¹ L³ T⁻¹]"
+        }
+      ]
+    },
+    {
+      "id": "physics-units-dimensions_Q013",
+      "difficulty": "Easy",
+      "topic": "Dimensional Analysis",
+      "subtopic": "Fundamental Dimensions",
+      "question": {
+        "en": "What is the dimensional formula of Planck's constant h?",
+        "hi": "प्लांक नियतांक h का विमीय सूत्र क्या है?"
+      },
+      "options": [
+        {
+          "en": "[M¹ L² T⁻²]",
+          "hi": "[M¹ L² T⁻²]"
+        },
+        {
+          "en": "[M¹ L¹ T⁻¹]",
+          "hi": "[M¹ L¹ T⁻¹]"
+        },
+        {
+          "en": "[M² L² T⁻¹]",
+          "hi": "[M² L² T⁻¹]"
+        },
+        {
+          "en": "[M¹ L² T⁻¹]",
+          "hi": "[M¹ L² T⁻¹]"
+        }
+      ]
+    },
+    {
+      "id": "physics-units-dimensions_Q014",
+      "difficulty": "Easy",
+      "topic": "Dimensional Analysis",
+      "subtopic": "Fundamental Dimensions",
+      "question": {
+        "en": "What is the dimensional formula of Coefficient of viscosity η?",
+        "hi": "श्यानता गुणांक η का विमीय सूत्र क्या है?"
+      },
+      "options": [
+        {
+          "en": "[M¹ L⁻¹ T⁻¹]",
+          "hi": "[M¹ L⁻¹ T⁻¹]"
+        },
+        {
+          "en": "[M¹ L⁻¹ T⁻²]",
+          "hi": "[M¹ L⁻¹ T⁻²]"
+        },
+        {
+          "en": "[M¹ L¹ T⁻¹]",
+          "hi": "[M¹ L¹ T⁻¹]"
+        },
+        {
+          "en": "[M¹ L⁻² T⁻¹]",
+          "hi": "[M¹ L⁻² T⁻¹]"
+        }
+      ]
+    },
+    {
+      "id": "physics-units-dimensions_Q015",
+      "difficulty": "Easy",
+      "topic": "Dimensional Analysis",
+      "subtopic": "Fundamental Dimensions",
+      "question": {
+        "en": "What is the dimensional formula of Surface tension S?",
+        "hi": "पृष्ठ तनाव S का विमीय सूत्र क्या है?"
+      },
+      "options": [
+        {
+          "en": "[M¹ L⁰ T⁻²]",
+          "hi": "[M¹ L⁰ T⁻²]"
+        },
+        {
+          "en": "[M¹ L¹ T⁻²]",
+          "hi": "[M¹ L¹ T⁻²]"
+        },
+        {
+          "en": "[M¹ L⁻¹ T⁻²]",
+          "hi": "[M¹ L⁻¹ T⁻²]"
+        },
+        {
+          "en": "[M¹ L⁰ T⁻¹]",
+          "hi": "[M¹ L⁰ T⁻¹]"
+        }
+      ]
+    },
+    {
+      "id": "physics-units-dimensions_Q016",
+      "difficulty": "Medium",
+      "topic": "Dimensional Analysis",
+      "subtopic": "Fundamental Dimensions",
+      "question": {
+        "en": "What is the dimensional formula of Stefan-Boltzmann constant σ?",
+        "hi": "स्टीफन-बोल्ट्ज़मान नियतांक σ का विमीय सूत्र क्या है?"
+      },
+      "options": [
+        {
+          "en": "[M¹ L² T⁻³ K⁻⁴]",
+          "hi": "[M¹ L² T⁻³ K⁻⁴]"
+        },
+        {
+          "en": "[M¹ L⁰ T⁻² K⁻⁴]",
+          "hi": "[M¹ L⁰ T⁻² K⁻⁴]"
+        },
+        {
+          "en": "[M¹ L⁻¹ T⁻³ K⁻⁴]",
+          "hi": "[M¹ L⁻¹ T⁻³ K⁻⁴]"
+        },
+        {
+          "en": "[M¹ L⁰ T⁻³ K⁻⁴]",
+          "hi": "[M¹ L⁰ T⁻³ K⁻⁴]"
+        }
+      ]
+    },
+    {
+      "id": "physics-units-dimensions_Q017",
+      "difficulty": "Easy",
+      "topic": "Dimensional Analysis",
+      "subtopic": "Fundamental Dimensions",
+      "question": {
+        "en": "What is the dimensional formula of Boltzmann constant k_B?",
+        "hi": "बोल्ट्ज़मान नियतांक k_B का विमीय सूत्र क्या है?"
+      },
+      "options": [
+        {
+          "en": "[M¹ L² T⁻² K¹]",
+          "hi": "[M¹ L² T⁻² K¹]"
+        },
+        {
+          "en": "[M¹ L¹ T⁻² K⁻¹]",
+          "hi": "[M¹ L¹ T⁻² K⁻¹]"
+        },
+        {
+          "en": "[M¹ L² T⁻² K⁻¹]",
+          "hi": "[M¹ L² T⁻² K⁻¹]"
+        },
+        {
+          "en": "[M¹ L² T⁻¹ K⁻¹]",
+          "hi": "[M¹ L² T⁻¹ K⁻¹]"
+        }
+      ]
+    },
+    {
+      "id": "physics-units-dimensions_Q018",
+      "difficulty": "Medium",
+      "topic": "Dimensional Analysis",
+      "subtopic": "Fundamental Dimensions",
+      "question": {
+        "en": "What is the dimensional formula of Permittivity of free space ε₀?",
+        "hi": "निर्वात की विद्युतशीलता ε₀ का विमीय सूत्र क्या है?"
+      },
+      "options": [
+        {
+          "en": "[M¹ L³ T⁻⁴ A⁻²]",
+          "hi": "[M¹ L³ T⁻⁴ A⁻²]"
+        },
+        {
+          "en": "[M⁻¹ L⁻³ T² A²]",
+          "hi": "[M⁻¹ L⁻³ T² A²]"
+        },
+        {
+          "en": "[M⁻¹ L⁻³ T⁴ A²]",
+          "hi": "[M⁻¹ L⁻³ T⁴ A²]"
+        },
+        {
+          "en": "[M⁻¹ L⁻² T⁴ A²]",
+          "hi": "[M⁻¹ L⁻² T⁴ A²]"
+        }
+      ]
+    },
+    {
+      "id": "physics-units-dimensions_Q019",
+      "difficulty": "Medium",
+      "topic": "Dimensional Analysis",
+      "subtopic": "Fundamental Dimensions",
+      "question": {
+        "en": "What is the dimensional formula of Permeability of free space μ₀?",
+        "hi": "निर्वात की चुंबकशीलता μ₀ का विमीय सूत्र क्या है?"
+      },
+      "options": [
+        {
+          "en": "[M¹ L⁻¹ T⁻² A⁻²]",
+          "hi": "[M¹ L⁻¹ T⁻² A⁻²]"
+        },
+        {
+          "en": "[M¹ L¹ T⁻² A⁻²]",
+          "hi": "[M¹ L¹ T⁻² A⁻²]"
+        },
+        {
+          "en": "[M¹ L¹ T⁻² A²]",
+          "hi": "[M¹ L¹ T⁻² A²]"
+        },
+        {
+          "en": "[M¹ L² T⁻² A⁻²]",
+          "hi": "[M¹ L² T⁻² A⁻²]"
+        }
+      ]
+    },
+    {
+      "id": "physics-units-dimensions_Q020",
+      "difficulty": "Medium",
+      "topic": "Dimensional Analysis",
+      "subtopic": "Fundamental Dimensions",
+      "question": {
+        "en": "What is the dimensional formula of Self-inductance L?",
+        "hi": "स्व-प्रेरकत्व L का विमीय सूत्र क्या है?"
+      },
+      "options": [
+        {
+          "en": "[M¹ L² T⁻² A⁻²]",
+          "hi": "[M¹ L² T⁻² A⁻²]"
+        },
+        {
+          "en": "[M¹ L² T⁻² A⁻¹]",
+          "hi": "[M¹ L² T⁻² A⁻¹]"
+        },
+        {
+          "en": "[M¹ L² T⁻³ A⁻²]",
+          "hi": "[M¹ L² T⁻³ A⁻²]"
+        },
+        {
+          "en": "[M¹ L¹ T⁻² A⁻²]",
+          "hi": "[M¹ L¹ T⁻² A⁻²]"
+        }
+      ]
+    },
+    {
+      "id": "physics-units-dimensions_Q021",
+      "difficulty": "Medium",
+      "topic": "Dimensional Analysis",
+      "subtopic": "Fundamental Dimensions",
+      "question": {
+        "en": "What is the dimensional formula of Capacitance C?",
+        "hi": "धारिता C का विमीय सूत्र क्या है?"
+      },
+      "options": [
+        {
+          "en": "[M⁻¹ L⁻² T⁴ A²]",
+          "hi": "[M⁻¹ L⁻² T⁴ A²]"
+        },
+        {
+          "en": "[M¹ L² T⁻⁴ A⁻²]",
+          "hi": "[M¹ L² T⁻⁴ A⁻²]"
+        },
+        {
+          "en": "[M⁻¹ L⁻² T² A²]",
+          "hi": "[M⁻¹ L⁻² T² A²]"
+        },
+        {
+          "en": "[M⁻¹ L⁻¹ T⁴ A²]",
+          "hi": "[M⁻¹ L⁻¹ T⁴ A²]"
+        }
+      ]
+    },
+    {
+      "id": "physics-units-dimensions_Q022",
+      "difficulty": "Medium",
+      "topic": "Dimensional Analysis",
+      "subtopic": "Fundamental Dimensions",
+      "question": {
+        "en": "What is the dimensional formula of Electrical resistance R?",
+        "hi": "विद्युत प्रतिरोध R का विमीय सूत्र क्या है?"
+      },
+      "options": [
+        {
+          "en": "[M¹ L² T⁻³ A⁻²]",
+          "hi": "[M¹ L² T⁻³ A⁻²]"
+        },
+        {
+          "en": "[M¹ L² T⁻² A⁻²]",
+          "hi": "[M¹ L² T⁻² A⁻²]"
+        },
+        {
+          "en": "[M¹ L² T⁻³ A⁻¹]",
+          "hi": "[M¹ L² T⁻³ A⁻¹]"
+        },
+        {
+          "en": "[M⁻¹ L⁻² T³ A²]",
+          "hi": "[M⁻¹ L⁻² T³ A²]"
+        }
+      ]
+    },
+    {
+      "id": "physics-units-dimensions_Q023",
+      "difficulty": "Medium",
+      "topic": "Dimensional Analysis",
+      "subtopic": "Fundamental Dimensions",
+      "question": {
+        "en": "What is the dimensional formula of Magnetic flux Φ_B?",
+        "hi": "चुंबकीय फ्लक्स Φ_B का विमीय सूत्र क्या है?"
+      },
+      "options": [
+        {
+          "en": "[M¹ L² T⁻³ A⁻¹]",
+          "hi": "[M¹ L² T⁻³ A⁻¹]"
+        },
+        {
+          "en": "[M¹ L⁰ T⁻² A⁻¹]",
+          "hi": "[M¹ L⁰ T⁻² A⁻¹]"
+        },
+        {
+          "en": "[M¹ L² T⁻² A⁻¹]",
+          "hi": "[M¹ L² T⁻² A⁻¹]"
+        },
+        {
+          "en": "[M¹ L² T⁻² A⁻²]",
+          "hi": "[M¹ L² T⁻² A⁻²]"
+        }
+      ]
+    },
+    {
+      "id": "physics-units-dimensions_Q024",
+      "difficulty": "Hard",
+      "topic": "Dimensional Analysis",
+      "subtopic": "Fundamental Dimensions",
+      "question": {
+        "en": "What is the dimensional formula of Thermal conductivity κ?",
+        "hi": "ऊष्मा चालकता κ का विमीय सूत्र क्या है?"
+      },
+      "options": [
+        {
+          "en": "[M¹ L² T⁻³ K⁻¹]",
+          "hi": "[M¹ L² T⁻³ K⁻¹]"
+        },
+        {
+          "en": "[M¹ L¹ T⁻³ K⁻¹]",
+          "hi": "[M¹ L¹ T⁻³ K⁻¹]"
+        },
+        {
+          "en": "[M¹ L¹ T⁻² K⁻¹]",
+          "hi": "[M¹ L¹ T⁻² K⁻¹]"
+        },
+        {
+          "en": "[M¹ L⁻¹ T⁻³ K⁻¹]",
+          "hi": "[M¹ L⁻¹ T⁻³ K⁻¹]"
+        }
+      ]
+    },
+    {
+      "id": "physics-units-dimensions_Q025",
+      "difficulty": "Easy",
+      "topic": "Dimensional Analysis",
+      "subtopic": "Fundamental Dimensions",
+      "question": {
+        "en": "What is the dimensional formula of Young's modulus Y?",
+        "hi": "यंग प्रत्यास्थता गुणांक Y का विमीय सूत्र क्या है?"
+      },
+      "options": [
+        {
+          "en": "[M¹ L¹ T⁻²]",
+          "hi": "[M¹ L¹ T⁻²]"
+        },
+        {
+          "en": "[M¹ L⁻² T⁻²]",
+          "hi": "[M¹ L⁻² T⁻²]"
+        },
+        {
+          "en": "[M¹ L⁻¹ T⁻¹]",
+          "hi": "[M¹ L⁻¹ T⁻¹]"
+        },
+        {
+          "en": "[M¹ L⁻¹ T⁻²]",
+          "hi": "[M¹ L⁻¹ T⁻²]"
+        }
+      ]
+    },
+    {
+      "id": "physics-units-dimensions_Q026",
+      "difficulty": "Easy",
+      "topic": "Dimensional Analysis",
+      "subtopic": "Fundamental Dimensions",
+      "question": {
+        "en": "What is the dimensional formula of Angular momentum L?",
+        "hi": "कोणीय संवेग L का विमीय सूत्र क्या है?"
+      },
+      "options": [
+        {
+          "en": "[M¹ L² T⁻²]",
+          "hi": "[M¹ L² T⁻²]"
+        },
+        {
+          "en": "[M¹ L¹ T⁻¹]",
+          "hi": "[M¹ L¹ T⁻¹]"
+        },
+        {
+          "en": "[M¹ L² T⁻¹]",
+          "hi": "[M¹ L² T⁻¹]"
+        },
+        {
+          "en": "[M¹ L² T⁰]",
+          "hi": "[M¹ L² T⁰]"
+        }
+      ]
+    },
+    {
+      "id": "physics-units-dimensions_Q027",
+      "difficulty": "Easy",
+      "topic": "Dimensional Analysis",
+      "subtopic": "Fundamental Dimensions",
+      "question": {
+        "en": "What is the dimensional formula of Torque τ?",
+        "hi": "बल आघूर्ण τ का विमीय सूत्र क्या है?"
+      },
+      "options": [
+        {
+          "en": "[M¹ L² T⁻²]",
+          "hi": "[M¹ L² T⁻²]"
+        },
+        {
+          "en": "[M¹ L¹ T⁻²]",
+          "hi": "[M¹ L¹ T⁻²]"
+        },
+        {
+          "en": "[M¹ L² T⁻¹]",
+          "hi": "[M¹ L² T⁻¹]"
+        },
+        {
+          "en": "[M¹ L⁰ T⁻²]",
+          "hi": "[M¹ L⁰ T⁻²]"
+        }
+      ]
+    },
+    {
+      "id": "physics-units-dimensions_Q028",
+      "difficulty": "Easy",
+      "topic": "Dimensional Analysis",
+      "subtopic": "Fundamental Dimensions",
+      "question": {
+        "en": "What is the dimensional formula of Moment of inertia I?",
+        "hi": "जड़त्व आघूर्ण I का विमीय सूत्र क्या है?"
+      },
+      "options": [
+        {
+          "en": "[M¹ L¹ T⁰]",
+          "hi": "[M¹ L¹ T⁰]"
+        },
+        {
+          "en": "[M¹ L² T⁰]",
+          "hi": "[M¹ L² T⁰]"
+        },
+        {
+          "en": "[M¹ L² T⁻¹]",
+          "hi": "[M¹ L² T⁻¹]"
+        },
+        {
+          "en": "[M² L² T⁰]",
+          "hi": "[M² L² T⁰]"
+        }
+      ]
+    },
+    {
+      "id": "physics-units-dimensions_Q029",
+      "difficulty": "Medium",
+      "topic": "Dimensional Analysis",
+      "subtopic": "Fundamental Dimensions",
+      "question": {
+        "en": "What is the dimensional formula of Latent heat L_v?",
+        "hi": "गुप्त ऊष्मा L_v का विमीय सूत्र क्या है?"
+      },
+      "options": [
+        {
+          "en": "[M¹ L² T⁻²]",
+          "hi": "[M¹ L² T⁻²]"
+        },
+        {
+          "en": "[M⁰ L² T⁻²]",
+          "hi": "[M⁰ L² T⁻²]"
+        },
+        {
+          "en": "[M⁰ L¹ T⁻²]",
+          "hi": "[M⁰ L¹ T⁻²]"
+        },
+        {
+          "en": "[M⁰ L² T⁻¹]",
+          "hi": "[M⁰ L² T⁻¹]"
+        }
+      ]
+    },
+    {
+      "id": "physics-units-dimensions_Q030",
+      "difficulty": "Medium",
+      "topic": "Dimensional Analysis",
+      "subtopic": "Fundamental Dimensions",
+      "question": {
+        "en": "What is the dimensional formula of Specific heat capacity c?",
+        "hi": "विशिष्ट ऊष्मा धारिता c का विमीय सूत्र क्या है?"
+      },
+      "options": [
+        {
+          "en": "[M¹ L² T⁻² K⁻¹]",
+          "hi": "[M¹ L² T⁻² K⁻¹]"
+        },
+        {
+          "en": "[M⁰ L² T⁻²]",
+          "hi": "[M⁰ L² T⁻²]"
+        },
+        {
+          "en": "[M⁰ L¹ T⁻² K⁻¹]",
+          "hi": "[M⁰ L¹ T⁻² K⁻¹]"
+        },
+        {
+          "en": "[M⁰ L² T⁻² K⁻¹]",
+          "hi": "[M⁰ L² T⁻² K⁻¹]"
+        }
+      ]
+    },
+    {
+      "id": "physics-units-dimensions_Q031",
+      "difficulty": "Medium",
+      "topic": "Dimensional Analysis",
+      "subtopic": "Fundamental Dimensions",
+      "question": {
+        "en": "What is the dimensional formula of Gas constant R?",
+        "hi": "सार्वत्रिक गैस नियतांक R का विमीय सूत्र क्या है?"
+      },
+      "options": [
+        {
+          "en": "[M¹ L² T⁻² K⁻¹]",
+          "hi": "[M¹ L² T⁻² K⁻¹]"
+        },
+        {
+          "en": "[M¹ L² T⁻² K⁻¹ mol⁻¹]",
+          "hi": "[M¹ L² T⁻² K⁻¹ mol⁻¹]"
+        },
+        {
+          "en": "[M¹ L¹ T⁻² K⁻¹ mol⁻¹]",
+          "hi": "[M¹ L¹ T⁻² K⁻¹ mol⁻¹]"
+        },
+        {
+          "en": "[M⁰ L² T⁻² K⁻¹ mol⁻¹]",
+          "hi": "[M⁰ L² T⁻² K⁻¹ mol⁻¹]"
+        }
+      ]
+    },
+    {
+      "id": "physics-units-dimensions_Q032",
+      "difficulty": "Easy",
+      "topic": "Dimensional Analysis",
+      "subtopic": "Fundamental Dimensions",
+      "question": {
+        "en": "What is the dimensional formula of Electric dipole moment p?",
+        "hi": "विद्युत द्विध्रुव आघूर्ण p का विमीय सूत्र क्या है?"
+      },
+      "options": [
+        {
+          "en": "[M⁰ L¹ T⁻¹ A¹]",
+          "hi": "[M⁰ L¹ T⁻¹ A¹]"
+        },
+        {
+          "en": "[M¹ L¹ T¹ A¹]",
+          "hi": "[M¹ L¹ T¹ A¹]"
+        },
+        {
+          "en": "[M⁰ L² T¹ A¹]",
+          "hi": "[M⁰ L² T¹ A¹]"
+        },
+        {
+          "en": "[M⁰ L¹ T¹ A¹]",
+          "hi": "[M⁰ L¹ T¹ A¹]"
+        }
+      ]
+    },
+    {
+      "id": "physics-units-dimensions_Q033",
+      "difficulty": "Medium",
+      "topic": "Dimensional Analysis",
+      "subtopic": "Fundamental Dimensions",
+      "question": {
+        "en": "What is the dimensional formula of Magnetic dipole moment M_d?",
+        "hi": "चुंबकीय द्विध्रुव आघूर्ण M_d का विमीय सूत्र क्या है?"
+      },
+      "options": [
+        {
+          "en": "[M⁰ L¹ T⁰ A¹]",
+          "hi": "[M⁰ L¹ T⁰ A¹]"
+        },
+        {
+          "en": "[M⁰ L² T¹ A¹]",
+          "hi": "[M⁰ L² T¹ A¹]"
+        },
+        {
+          "en": "[M¹ L² T⁰ A¹]",
+          "hi": "[M¹ L² T⁰ A¹]"
+        },
+        {
+          "en": "[M⁰ L² T⁰ A¹]",
+          "hi": "[M⁰ L² T⁰ A¹]"
+        }
+      ]
+    },
+    {
+      "id": "physics-units-dimensions_Q034",
+      "difficulty": "Hard",
+      "topic": "Dimensional Analysis",
+      "subtopic": "Fundamental Dimensions",
+      "question": {
+        "en": "What is the dimensional formula of Poynting vector S_p?",
+        "hi": "पॉइंटिंग सदिश S_p का विमीय सूत्र क्या है?"
+      },
+      "options": [
+        {
+          "en": "[M¹ L² T⁻³]",
+          "hi": "[M¹ L² T⁻³]"
+        },
+        {
+          "en": "[M¹ L⁻¹ T⁻³]",
+          "hi": "[M¹ L⁻¹ T⁻³]"
+        },
+        {
+          "en": "[M¹ L⁰ T⁻³]",
+          "hi": "[M¹ L⁰ T⁻³]"
+        },
+        {
+          "en": "[M¹ L⁰ T⁻²]",
+          "hi": "[M¹ L⁰ T⁻²]"
+        }
+      ]
+    },
+    {
+      "id": "physics-units-dimensions_Q035",
+      "difficulty": "Easy",
+      "topic": "Dimensional Analysis",
+      "subtopic": "Fundamental Dimensions",
+      "question": {
+        "en": "What is the dimensional formula of Rydberg constant R_∞?",
+        "hi": "रिडबर्ग नियतांक R_∞ का विमीय सूत्र क्या है?"
+      },
+      "options": [
+        {
+          "en": "[M⁰ L¹ T⁰]",
+          "hi": "[M⁰ L¹ T⁰]"
+        },
+        {
+          "en": "[M⁰ L⁻¹ T⁰]",
+          "hi": "[M⁰ L⁻¹ T⁰]"
+        },
+        {
+          "en": "[M⁰ L⁻¹ T⁻¹]",
+          "hi": "[M⁰ L⁻¹ T⁻¹]"
+        },
+        {
+          "en": "[M¹ L⁻¹ T⁰]",
+          "hi": "[M¹ L⁻¹ T⁰]"
+        }
+      ]
+    },
+    {
+      "id": "physics-units-dimensions_Q036",
+      "difficulty": "Easy",
+      "topic": "Dimensional Analysis",
+      "subtopic": "Fundamental Dimensions",
+      "question": {
+        "en": "What is the dimensional formula of Bulk modulus B?",
+        "hi": "आयतन प्रत्यास्थता गुणांक B का विमीय सूत्र क्या है?"
+      },
+      "options": [
+        {
+          "en": "[M¹ L⁻¹ T⁻²]",
+          "hi": "[M¹ L⁻¹ T⁻²]"
+        },
+        {
+          "en": "[M¹ L⁻² T⁻²]",
+          "hi": "[M¹ L⁻² T⁻²]"
+        },
+        {
+          "en": "[M¹ L¹ T⁻²]",
+          "hi": "[M¹ L¹ T⁻²]"
+        },
+        {
+          "en": "[M¹ L⁻¹ T⁻¹]",
+          "hi": "[M¹ L⁻¹ T⁻¹]"
+        }
+      ]
+    },
+    {
+      "id": "physics-units-dimensions_Q037",
+      "difficulty": "Hard",
+      "topic": "Dimensional Analysis",
+      "subtopic": "Non-Standard Fundamental Bases",
+      "question": {
+        "en": "If Force (F), Velocity (V), and Time (T) are taken as fundamental quantities, what is the dimensional formula of Mass?",
+        "hi": "यदि बल (F), वेग (V), तथा समय (T) को मूल राशियाँ माना जाए, तो द्रव्यमान का विमीय सूत्र क्या होगा?"
+      },
+      "options": [
+        {
+          "en": "[F¹ V⁻¹ T¹]",
+          "hi": "[F¹ V⁻¹ T¹]"
+        },
+        {
+          "en": "[F¹ V¹ T¹]",
+          "hi": "[F¹ V¹ T¹]"
+        },
+        {
+          "en": "[F¹ V⁻¹ T⁻¹]",
+          "hi": "[F¹ V⁻¹ T⁻¹]"
+        },
+        {
+          "en": "[F⁻¹ V¹ T¹]",
+          "hi": "[F⁻¹ V¹ T¹]"
+        }
+      ]
+    },
+    {
+      "id": "physics-units-dimensions_Q038",
+      "difficulty": "Hard",
+      "topic": "Dimensional Analysis",
+      "subtopic": "Non-Standard Fundamental Bases",
+      "question": {
+        "en": "If Force (F), Velocity (V), and Time (T) are taken as fundamental quantities, what is the dimensional formula of Length?",
+        "hi": "यदि बल (F), वेग (V), तथा समय (T) को मूल राशियाँ माना जाए, तो लंबाई का विमीय सूत्र क्या होगा?"
+      },
+      "options": [
+        {
+          "en": "[F¹ V¹ T¹]",
+          "hi": "[F¹ V¹ T¹]"
+        },
+        {
+          "en": "[F⁰ V¹ T⁻¹]",
+          "hi": "[F⁰ V¹ T⁻¹]"
+        },
+        {
+          "en": "[F⁰ V¹ T¹]",
+          "hi": "[F⁰ V¹ T¹]"
+        },
+        {
+          "en": "[F¹ V⁰ T¹]",
+          "hi": "[F¹ V⁰ T¹]"
+        }
+      ]
+    },
+    {
+      "id": "physics-units-dimensions_Q039",
+      "difficulty": "Hard",
+      "topic": "Dimensional Analysis",
+      "subtopic": "Non-Standard Fundamental Bases",
+      "question": {
+        "en": "If Force (F), Velocity (V), and Time (T) are taken as fundamental quantities, what is the dimensional formula of Energy?",
+        "hi": "यदि बल (F), वेग (V), तथा समय (T) को मूल राशियाँ माना जाए, तो ऊर्जा का विमीय सूत्र क्या होगा?"
+      },
+      "options": [
+        {
+          "en": "[F¹ V² T⁰]",
+          "hi": "[F¹ V² T⁰]"
+        },
+        {
+          "en": "[F¹ V¹ T¹]",
+          "hi": "[F¹ V¹ T¹]"
+        },
+        {
+          "en": "[F¹ V⁻¹ T¹]",
+          "hi": "[F¹ V⁻¹ T¹]"
+        },
+        {
+          "en": "[F¹ V¹ T⁻¹]",
+          "hi": "[F¹ V¹ T⁻¹]"
+        }
+      ]
+    },
+    {
+      "id": "physics-units-dimensions_Q040",
+      "difficulty": "Hard",
+      "topic": "Dimensional Analysis",
+      "subtopic": "Non-Standard Fundamental Bases",
+      "question": {
+        "en": "If Force (F), Velocity (V), and Time (T) are taken as fundamental quantities, what is the dimensional formula of Power?",
+        "hi": "यदि बल (F), वेग (V), तथा समय (T) को मूल राशियाँ माना जाए, तो शक्ति का विमीय सूत्र क्या होगा?"
+      },
+      "options": [
+        {
+          "en": "[F¹ V¹ T⁰]",
+          "hi": "[F¹ V¹ T⁰]"
+        },
+        {
+          "en": "[F¹ V¹ T⁻¹]",
+          "hi": "[F¹ V¹ T⁻¹]"
+        },
+        {
+          "en": "[F¹ V² T⁻¹]",
+          "hi": "[F¹ V² T⁻¹]"
+        },
+        {
+          "en": "[F¹ V⁰ T¹]",
+          "hi": "[F¹ V⁰ T¹]"
+        }
+      ]
+    },
+    {
+      "id": "physics-units-dimensions_Q041",
+      "difficulty": "Hard",
+      "topic": "Dimensional Analysis",
+      "subtopic": "Non-Standard Fundamental Bases",
+      "question": {
+        "en": "If Force (F), Velocity (V), and Time (T) are taken as fundamental quantities, what is the dimensional formula of Momentum?",
+        "hi": "यदि बल (F), वेग (V), तथा समय (T) को मूल राशियाँ माना जाए, तो संवेग का विमीय सूत्र क्या होगा?"
+      },
+      "options": [
+        {
+          "en": "[F¹ V⁰ T¹]",
+          "hi": "[F¹ V⁰ T¹]"
+        },
+        {
+          "en": "[F¹ V¹ T¹]",
+          "hi": "[F¹ V¹ T¹]"
+        },
+        {
+          "en": "[F¹ V⁻¹ T¹]",
+          "hi": "[F¹ V⁻¹ T¹]"
+        },
+        {
+          "en": "[F¹ V⁰ T⁻¹]",
+          "hi": "[F¹ V⁰ T⁻¹]"
+        }
+      ]
+    },
+    {
+      "id": "physics-units-dimensions_Q042",
+      "difficulty": "Hard",
+      "topic": "Dimensional Analysis",
+      "subtopic": "Non-Standard Fundamental Bases",
+      "question": {
+        "en": "If Force (F), Velocity (V), and Time (T) are taken as fundamental quantities, what is the dimensional formula of Pressure?",
+        "hi": "यदि बल (F), वेग (V), तथा समय (T) को मूल राशियाँ माना जाए, तो दाब का विमीय सूत्र क्या होगा?"
+      },
+      "options": [
+        {
+          "en": "[F¹ V⁻² T²]",
+          "hi": "[F¹ V⁻² T²]"
+        },
+        {
+          "en": "[F¹ V⁻¹ T⁻²]",
+          "hi": "[F¹ V⁻¹ T⁻²]"
+        },
+        {
+          "en": "[F¹ V⁻² T⁻²]",
+          "hi": "[F¹ V⁻² T⁻²]"
+        },
+        {
+          "en": "[F¹ V² T⁻²]",
+          "hi": "[F¹ V² T⁻²]"
+        }
+      ]
+    },
+    {
+      "id": "physics-units-dimensions_Q043",
+      "difficulty": "Hard",
+      "topic": "Dimensional Analysis",
+      "subtopic": "Non-Standard Fundamental Bases",
+      "question": {
+        "en": "If Force (F), Velocity (V), and Time (T) are taken as fundamental quantities, what is the dimensional formula of Density?",
+        "hi": "यदि बल (F), वेग (V), तथा समय (T) को मूल राशियाँ माना जाए, तो घनत्व का विमीय सूत्र क्या होगा?"
+      },
+      "options": [
+        {
+          "en": "[F¹ V⁻³ T⁻²]",
+          "hi": "[F¹ V⁻³ T⁻²]"
+        },
+        {
+          "en": "[F¹ V⁻⁴ T⁻²]",
+          "hi": "[F¹ V⁻⁴ T⁻²]"
+        },
+        {
+          "en": "[F¹ V⁻⁴ T²]",
+          "hi": "[F¹ V⁻⁴ T²]"
+        },
+        {
+          "en": "[F¹ V⁻² T⁻²]",
+          "hi": "[F¹ V⁻² T⁻²]"
+        }
+      ]
+    },
+    {
+      "id": "physics-units-dimensions_Q044",
+      "difficulty": "Hard",
+      "topic": "Dimensional Analysis",
+      "subtopic": "Non-Standard Fundamental Bases",
+      "question": {
+        "en": "If Force (F), Velocity (V), and Time (T) are taken as fundamental quantities, what is the dimensional formula of Surface Tension?",
+        "hi": "यदि बल (F), वेग (V), तथा समय (T) को मूल राशियाँ माना जाए, तो पृष्ठ तनाव का विमीय सूत्र क्या होगा?"
+      },
+      "options": [
+        {
+          "en": "[F¹ V⁻¹ T⁻¹]",
+          "hi": "[F¹ V⁻¹ T⁻¹]"
+        },
+        {
+          "en": "[F¹ V⁻¹ T¹]",
+          "hi": "[F¹ V⁻¹ T¹]"
+        },
+        {
+          "en": "[F¹ V¹ T⁻¹]",
+          "hi": "[F¹ V¹ T⁻¹]"
+        },
+        {
+          "en": "[F¹ V⁻² T⁻¹]",
+          "hi": "[F¹ V⁻² T⁻¹]"
+        }
+      ]
+    },
+    {
+      "id": "physics-units-dimensions_Q045",
+      "difficulty": "Hard",
+      "topic": "Dimensional Analysis",
+      "subtopic": "Non-Standard Fundamental Bases",
+      "question": {
+        "en": "If Force (F), Velocity (V), and Time (T) are taken as fundamental quantities, what is the dimensional formula of Coefficient of Viscosity?",
+        "hi": "यदि बल (F), वेग (V), तथा समय (T) को मूल राशियाँ माना जाए, तो श्यानता गुणांक का विमीय सूत्र क्या होगा?"
+      },
+      "options": [
+        {
+          "en": "[F¹ V⁻² T⁻¹]",
+          "hi": "[F¹ V⁻² T⁻¹]"
+        },
+        {
+          "en": "[F¹ V⁻¹ T⁻¹]",
+          "hi": "[F¹ V⁻¹ T⁻¹]"
+        },
+        {
+          "en": "[F¹ V⁻² T¹]",
+          "hi": "[F¹ V⁻² T¹]"
+        },
+        {
+          "en": "[F¹ V⁻² T⁻²]",
+          "hi": "[F¹ V⁻² T⁻²]"
+        }
+      ]
+    },
+    {
+      "id": "physics-units-dimensions_Q046",
+      "difficulty": "Hard",
+      "topic": "Dimensional Analysis",
+      "subtopic": "Non-Standard Fundamental Bases",
+      "question": {
+        "en": "If Force (F), Velocity (V), and Time (T) are taken as fundamental quantities, what is the dimensional formula of Angular Momentum?",
+        "hi": "यदि बल (F), वेग (V), तथा समय (T) को मूल राशियाँ माना जाए, तो कोणीय संवेग का विमीय सूत्र क्या होगा?"
+      },
+      "options": [
+        {
+          "en": "[F¹ V¹ T²]",
+          "hi": "[F¹ V¹ T²]"
+        },
+        {
+          "en": "[F¹ V¹ T¹]",
+          "hi": "[F¹ V¹ T¹]"
+        },
+        {
+          "en": "[F¹ V² T¹]",
+          "hi": "[F¹ V² T¹]"
+        },
+        {
+          "en": "[F¹ V⁰ T²]",
+          "hi": "[F¹ V⁰ T²]"
+        }
+      ]
+    },
+    {
+      "id": "physics-units-dimensions_Q047",
+      "difficulty": "Hard",
+      "topic": "Dimensional Analysis",
+      "subtopic": "Non-Standard Fundamental Bases",
+      "question": {
+        "en": "If Force (F), Velocity (V), and Time (T) are taken as fundamental quantities, what is the dimensional formula of Gravitational Constant G?",
+        "hi": "यदि बल (F), वेग (V), तथा समय (T) को मूल राशियाँ माना जाए, तो गुरुत्वाकर्षण नियतांक G का विमीय सूत्र क्या होगा?"
+      },
+      "options": [
+        {
+          "en": "[F⁻¹ V⁴ T²]",
+          "hi": "[F⁻¹ V⁴ T²]"
+        },
+        {
+          "en": "[F¹ V⁴ T²]",
+          "hi": "[F¹ V⁴ T²]"
+        },
+        {
+          "en": "[F⁻¹ V³ T²]",
+          "hi": "[F⁻¹ V³ T²]"
+        },
+        {
+          "en": "[F⁻¹ V⁴ T⁻²]",
+          "hi": "[F⁻¹ V⁴ T⁻²]"
+        }
+      ]
+    },
+    {
+      "id": "physics-units-dimensions_Q048",
+      "difficulty": "Hard",
+      "topic": "Dimensional Analysis",
+      "subtopic": "Non-Standard Fundamental Bases",
+      "question": {
+        "en": "If Force (F), Velocity (V), and Time (T) are taken as fundamental quantities, what is the dimensional formula of Planck's Constant h?",
+        "hi": "यदि बल (F), वेग (V), तथा समय (T) को मूल राशियाँ माना जाए, तो प्लांक नियतांक h का विमीय सूत्र क्या होगा?"
+      },
+      "options": [
+        {
+          "en": "[F¹ V¹ T¹]",
+          "hi": "[F¹ V¹ T¹]"
+        },
+        {
+          "en": "[F¹ V² T²]",
+          "hi": "[F¹ V² T²]"
+        },
+        {
+          "en": "[F¹ V¹ T⁰]",
+          "hi": "[F¹ V¹ T⁰]"
+        },
+        {
+          "en": "[F¹ V¹ T²]",
+          "hi": "[F¹ V¹ T²]"
+        }
+      ]
+    },
+    {
+      "id": "physics-units-dimensions_Q049",
+      "difficulty": "Hard",
+      "topic": "Dimensional Analysis",
+      "subtopic": "Non-Standard Fundamental Bases",
+      "question": {
+        "en": "If Energy (E), Velocity (V), and Time (T) are taken as fundamental quantities, what is the dimensional formula of Force?",
+        "hi": "यदि ऊर्जा (E), वेग (V), तथा समय (T) को मूल राशियाँ माना जाए, तो बल का विमीय सूत्र क्या होगा?"
+      },
+      "options": [
+        {
+          "en": "[E¹ V¹ T⁻¹]",
+          "hi": "[E¹ V¹ T⁻¹]"
+        },
+        {
+          "en": "[E¹ V⁻¹ T⁻¹]",
+          "hi": "[E¹ V⁻¹ T⁻¹]"
+        },
+        {
+          "en": "[E¹ V⁻¹ T¹]",
+          "hi": "[E¹ V⁻¹ T¹]"
+        },
+        {
+          "en": "[E⁻¹ V¹ T¹]",
+          "hi": "[E⁻¹ V¹ T¹]"
+        }
+      ]
+    },
+    {
+      "id": "physics-units-dimensions_Q050",
+      "difficulty": "Hard",
+      "topic": "Dimensional Analysis",
+      "subtopic": "Non-Standard Fundamental Bases",
+      "question": {
+        "en": "If Energy (E), Velocity (V), and Time (T) are taken as fundamental quantities, what is the dimensional formula of Mass?",
+        "hi": "यदि ऊर्जा (E), वेग (V), तथा समय (T) को मूल राशियाँ माना जाए, तो द्रव्यमान का विमीय सूत्र क्या होगा?"
+      },
+      "options": [
+        {
+          "en": "[E¹ V⁻² T⁰]",
+          "hi": "[E¹ V⁻² T⁰]"
+        },
+        {
+          "en": "[E¹ V⁻¹ T⁰]",
+          "hi": "[E¹ V⁻¹ T⁰]"
+        },
+        {
+          "en": "[E¹ V⁻² T⁻¹]",
+          "hi": "[E¹ V⁻² T⁻¹]"
+        },
+        {
+          "en": "[E¹ V² T⁰]",
+          "hi": "[E¹ V² T⁰]"
+        }
+      ]
+    },
+    {
+      "id": "physics-units-dimensions_Q051",
+      "difficulty": "Hard",
+      "topic": "Dimensional Analysis",
+      "subtopic": "Non-Standard Fundamental Bases",
+      "question": {
+        "en": "If Energy (E), Velocity (V), and Time (T) are taken as fundamental quantities, what is the dimensional formula of Surface Tension?",
+        "hi": "यदि ऊर्जा (E), वेग (V), तथा समय (T) को मूल राशियाँ माना जाए, तो पृष्ठ तनाव का विमीय सूत्र क्या होगा?"
+      },
+      "options": [
+        {
+          "en": "[E¹ V⁻² T²]",
+          "hi": "[E¹ V⁻² T²]"
+        },
+        {
+          "en": "[E¹ V⁻² T⁻²]",
+          "hi": "[E¹ V⁻² T⁻²]"
+        },
+        {
+          "en": "[E¹ V⁻¹ T⁻²]",
+          "hi": "[E¹ V⁻¹ T⁻²]"
+        },
+        {
+          "en": "[E¹ V⁻² T⁻¹]",
+          "hi": "[E¹ V⁻² T⁻¹]"
+        }
+      ]
+    },
+    {
+      "id": "physics-units-dimensions_Q052",
+      "difficulty": "Hard",
+      "topic": "Dimensional Analysis",
+      "subtopic": "Non-Standard Fundamental Bases",
+      "question": {
+        "en": "If Energy (E), Velocity (V), and Time (T) are taken as fundamental quantities, what is the dimensional formula of Pressure?",
+        "hi": "यदि ऊर्जा (E), वेग (V), तथा समय (T) को मूल राशियाँ माना जाए, तो दाब का विमीय सूत्र क्या होगा?"
+      },
+      "options": [
+        {
+          "en": "[E¹ V⁻² T⁻³]",
+          "hi": "[E¹ V⁻² T⁻³]"
+        },
+        {
+          "en": "[E¹ V⁻³ T⁻³]",
+          "hi": "[E¹ V⁻³ T⁻³]"
+        },
+        {
+          "en": "[E¹ V⁻³ T⁻²]",
+          "hi": "[E¹ V⁻³ T⁻²]"
+        },
+        {
+          "en": "[E¹ V⁻³ T³]",
+          "hi": "[E¹ V⁻³ T³]"
+        }
+      ]
+    },
+    {
+      "id": "physics-units-dimensions_Q053",
+      "difficulty": "Hard",
+      "topic": "Dimensional Analysis",
+      "subtopic": "Non-Standard Fundamental Bases",
+      "question": {
+        "en": "If Energy (E), Velocity (V), and Time (T) are taken as fundamental quantities, what is the dimensional formula of Momentum?",
+        "hi": "यदि ऊर्जा (E), वेग (V), तथा समय (T) को मूल राशियाँ माना जाए, तो संवेग का विमीय सूत्र क्या होगा?"
+      },
+      "options": [
+        {
+          "en": "[E¹ V¹ T⁰]",
+          "hi": "[E¹ V¹ T⁰]"
+        },
+        {
+          "en": "[E¹ V⁻¹ T⁻¹]",
+          "hi": "[E¹ V⁻¹ T⁻¹]"
+        },
+        {
+          "en": "[E¹ V⁻² T⁰]",
+          "hi": "[E¹ V⁻² T⁰]"
+        },
+        {
+          "en": "[E¹ V⁻¹ T⁰]",
+          "hi": "[E¹ V⁻¹ T⁰]"
+        }
+      ]
+    },
+    {
+      "id": "physics-units-dimensions_Q054",
+      "difficulty": "Hard",
+      "topic": "Dimensional Analysis",
+      "subtopic": "Non-Standard Fundamental Bases",
+      "question": {
+        "en": "If Energy (E), Velocity (V), and Time (T) are taken as fundamental quantities, what is the dimensional formula of Power?",
+        "hi": "यदि ऊर्जा (E), वेग (V), तथा समय (T) को मूल राशियाँ माना जाए, तो शक्ति का विमीय सूत्र क्या होगा?"
+      },
+      "options": [
+        {
+          "en": "[E¹ V⁰ T¹]",
+          "hi": "[E¹ V⁰ T¹]"
+        },
+        {
+          "en": "[E¹ V⁰ T⁻¹]",
+          "hi": "[E¹ V⁰ T⁻¹]"
+        },
+        {
+          "en": "[E¹ V¹ T⁻¹]",
+          "hi": "[E¹ V¹ T⁻¹]"
+        },
+        {
+          "en": "[E¹ V⁻¹ T⁻¹]",
+          "hi": "[E¹ V⁻¹ T⁻¹]"
+        }
+      ]
+    },
+    {
+      "id": "physics-units-dimensions_Q055",
+      "difficulty": "Hard",
+      "topic": "Dimensional Analysis",
+      "subtopic": "Non-Standard Fundamental Bases",
+      "question": {
+        "en": "If Energy (E), Velocity (V), and Time (T) are taken as fundamental quantities, what is the dimensional formula of Density?",
+        "hi": "यदि ऊर्जा (E), वेग (V), तथा समय (T) को मूल राशियाँ माना जाए, तो घनत्व का विमीय सूत्र क्या होगा?"
+      },
+      "options": [
+        {
+          "en": "[E¹ V⁻⁴ T⁻³]",
+          "hi": "[E¹ V⁻⁴ T⁻³]"
+        },
+        {
+          "en": "[E¹ V⁻⁵ T⁻²]",
+          "hi": "[E¹ V⁻⁵ T⁻²]"
+        },
+        {
+          "en": "[E¹ V⁻³ T⁻³]",
+          "hi": "[E¹ V⁻³ T⁻³]"
+        },
+        {
+          "en": "[E¹ V⁻⁵ T⁻³]",
+          "hi": "[E¹ V⁻⁵ T⁻³]"
+        }
+      ]
+    },
+    {
+      "id": "physics-units-dimensions_Q056",
+      "difficulty": "Hard",
+      "topic": "Dimensional Analysis",
+      "subtopic": "Non-Standard Fundamental Bases",
+      "question": {
+        "en": "If Energy (E), Velocity (V), and Time (T) are taken as fundamental quantities, what is the dimensional formula of Torque?",
+        "hi": "यदि ऊर्जा (E), वेग (V), तथा समय (T) को मूल राशियाँ माना जाए, तो बल आघूर्ण का विमीय सूत्र क्या होगा?"
+      },
+      "options": [
+        {
+          "en": "[E¹ V¹ T⁰]",
+          "hi": "[E¹ V¹ T⁰]"
+        },
+        {
+          "en": "[E¹ V⁰ T⁰]",
+          "hi": "[E¹ V⁰ T⁰]"
+        },
+        {
+          "en": "[E¹ V⁰ T⁻¹]",
+          "hi": "[E¹ V⁰ T⁻¹]"
+        },
+        {
+          "en": "[E¹ V⁻¹ T⁰]",
+          "hi": "[E¹ V⁻¹ T⁰]"
+        }
+      ]
+    },
+    {
+      "id": "physics-units-dimensions_Q057",
+      "difficulty": "Medium",
+      "topic": "Error Analysis",
+      "subtopic": "Error Propagation",
+      "question": {
+        "en": "In a physics lab, using pendulum time period T = 2π√(L/g), the measured errors in L and g are ±1% and ±2% respectively. Find the maximum percentage error in g.",
+        "hi": "भौतिकी प्रयोगशाला में, सरल लोलक के आवर्तकाल T = 2π√(L/g) में L तथा g के मापन में त्रुटियाँ क्रमशः ±1% तथा ±2% हैं। g में प्रतिशत त्रुटि का अधिकतम मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "1.5%",
+          "hi": "1.5%"
+        },
+        {
+          "en": "2.5%",
+          "hi": "2.5%"
+        },
+        {
+          "en": "3.5%",
+          "hi": "3.5%"
+        },
+        {
+          "en": "1%",
+          "hi": "1%"
+        }
+      ]
+    },
+    {
+      "id": "physics-units-dimensions_Q058",
+      "difficulty": "Medium",
+      "topic": "Error Analysis",
+      "subtopic": "Error Propagation",
+      "question": {
+        "en": "During an experiment, using pendulum time period T = 2π√(L/g), the measured errors in L and g are ±2% and ±1% respectively. Find the maximum percentage error in g.",
+        "hi": "एक प्रयोग के दौरान, सरल लोलक के आवर्तकाल T = 2π√(L/g) में L तथा g के मापन में त्रुटियाँ क्रमशः ±2% तथा ±1% हैं। g में प्रतिशत त्रुटि का अधिकतम मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "2.5%",
+          "hi": "2.5%"
+        },
+        {
+          "en": "3.5%",
+          "hi": "3.5%"
+        },
+        {
+          "en": "1.5%",
+          "hi": "1.5%"
+        },
+        {
+          "en": "1%",
+          "hi": "1%"
+        }
+      ]
+    },
+    {
+      "id": "physics-units-dimensions_Q059",
+      "difficulty": "Medium",
+      "topic": "Error Analysis",
+      "subtopic": "Error Propagation",
+      "question": {
+        "en": "In precision metrology, using pendulum time period T = 2π√(L/g), the measured errors in L and g are ±1% and ±3% respectively. Find the maximum percentage error in g.",
+        "hi": "सटीक मापन में, सरल लोलक के आवर्तकाल T = 2π√(L/g) में L तथा g के मापन में त्रुटियाँ क्रमशः ±1% तथा ±3% हैं। g में प्रतिशत त्रुटि का अधिकतम मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "3%",
+          "hi": "3%"
+        },
+        {
+          "en": "2%",
+          "hi": "2%"
+        },
+        {
+          "en": "4%",
+          "hi": "4%"
+        },
+        {
+          "en": "1.5%",
+          "hi": "1.5%"
+        }
+      ]
+    },
+    {
+      "id": "physics-units-dimensions_Q060",
+      "difficulty": "Hard",
+      "topic": "Error Analysis",
+      "subtopic": "Error Propagation",
+      "question": {
+        "en": "For a laboratory setup, using pendulum time period T = 2π√(L/g), the measured errors in L and g are ±3% and ±2% respectively. Find the maximum percentage error in g.",
+        "hi": "प्रयोगशाला व्यवस्था में, सरल लोलक के आवर्तकाल T = 2π√(L/g) में L तथा g के मापन में त्रुटियाँ क्रमशः ±3% तथा ±2% हैं। g में प्रतिशत त्रुटि का अधिकतम मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "3.5%",
+          "hi": "3.5%"
+        },
+        {
+          "en": "2.5%",
+          "hi": "2.5%"
+        },
+        {
+          "en": "4.5%",
+          "hi": "4.5%"
+        },
+        {
+          "en": "2%",
+          "hi": "2%"
+        }
+      ]
+    },
+    {
+      "id": "physics-units-dimensions_Q061",
+      "difficulty": "Hard",
+      "topic": "Error Analysis",
+      "subtopic": "Error Propagation",
+      "question": {
+        "en": "In a JEE practical, using pendulum time period T = 2π√(L/g), the measured errors in L and g are ±2% and ±3% respectively. Find the maximum percentage error in g.",
+        "hi": "JEE प्रैक्टिकल में, सरल लोलक के आवर्तकाल T = 2π√(L/g) में L तथा g के मापन में त्रुटियाँ क्रमशः ±2% तथा ±3% हैं। g में प्रतिशत त्रुटि का अधिकतम मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "3.5%",
+          "hi": "3.5%"
+        },
+        {
+          "en": "2.5%",
+          "hi": "2.5%"
+        },
+        {
+          "en": "4.5%",
+          "hi": "4.5%"
+        },
+        {
+          "en": "2%",
+          "hi": "2%"
+        }
+      ]
+    },
+    {
+      "id": "physics-units-dimensions_Q062",
+      "difficulty": "Hard",
+      "topic": "Error Analysis",
+      "subtopic": "Error Propagation",
+      "question": {
+        "en": "While calibrating, using pendulum time period T = 2π√(L/g), the measured errors in L and g are ±4% and ±1% respectively. Find the maximum percentage error in g.",
+        "hi": "अंशांकन के समय, सरल लोलक के आवर्तकाल T = 2π√(L/g) में L तथा g के मापन में त्रुटियाँ क्रमशः ±4% तथा ±1% हैं। g में प्रतिशत त्रुटि का अधिकतम मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "2.5%",
+          "hi": "2.5%"
+        },
+        {
+          "en": "3.5%",
+          "hi": "3.5%"
+        },
+        {
+          "en": "4.5%",
+          "hi": "4.5%"
+        },
+        {
+          "en": "2%",
+          "hi": "2%"
+        }
+      ]
+    },
+    {
+      "id": "physics-units-dimensions_Q063",
+      "difficulty": "Medium",
+      "topic": "Error Analysis",
+      "subtopic": "Error Propagation",
+      "question": {
+        "en": "In a physics lab, using kinetic energy K = ½ m v², the measured errors in m and v are ±1% and ±2% respectively. Find the maximum percentage error in K.",
+        "hi": "भौतिकी प्रयोगशाला में, गतिज ऊर्जा K = ½ m v² में m तथा v के मापन में त्रुटियाँ क्रमशः ±1% तथा ±2% हैं। K में प्रतिशत त्रुटि का अधिकतम मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "6%",
+          "hi": "6%"
+        },
+        {
+          "en": "5%",
+          "hi": "5%"
+        },
+        {
+          "en": "7%",
+          "hi": "7%"
+        },
+        {
+          "en": "4.5%",
+          "hi": "4.5%"
+        }
+      ]
+    },
+    {
+      "id": "physics-units-dimensions_Q064",
+      "difficulty": "Medium",
+      "topic": "Error Analysis",
+      "subtopic": "Error Propagation",
+      "question": {
+        "en": "During an experiment, using kinetic energy K = ½ m v², the measured errors in m and v are ±2% and ±1% respectively. Find the maximum percentage error in K.",
+        "hi": "एक प्रयोग के दौरान, गतिज ऊर्जा K = ½ m v² में m तथा v के मापन में त्रुटियाँ क्रमशः ±2% तथा ±1% हैं। K में प्रतिशत त्रुटि का अधिकतम मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "5%",
+          "hi": "5%"
+        },
+        {
+          "en": "6%",
+          "hi": "6%"
+        },
+        {
+          "en": "4%",
+          "hi": "4%"
+        },
+        {
+          "en": "3.5%",
+          "hi": "3.5%"
+        }
+      ]
+    },
+    {
+      "id": "physics-units-dimensions_Q065",
+      "difficulty": "Medium",
+      "topic": "Error Analysis",
+      "subtopic": "Error Propagation",
+      "question": {
+        "en": "In precision metrology, using kinetic energy K = ½ m v², the measured errors in m and v are ±1% and ±3% respectively. Find the maximum percentage error in K.",
+        "hi": "सटीक मापन में, गतिज ऊर्जा K = ½ m v² में m तथा v के मापन में त्रुटियाँ क्रमशः ±1% तथा ±3% हैं। K में प्रतिशत त्रुटि का अधिकतम मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "7%",
+          "hi": "7%"
+        },
+        {
+          "en": "8%",
+          "hi": "8%"
+        },
+        {
+          "en": "9%",
+          "hi": "9%"
+        },
+        {
+          "en": "6.5%",
+          "hi": "6.5%"
+        }
+      ]
+    },
+    {
+      "id": "physics-units-dimensions_Q066",
+      "difficulty": "Hard",
+      "topic": "Error Analysis",
+      "subtopic": "Error Propagation",
+      "question": {
+        "en": "For a laboratory setup, using kinetic energy K = ½ m v², the measured errors in m and v are ±3% and ±2% respectively. Find the maximum percentage error in K.",
+        "hi": "प्रयोगशाला व्यवस्था में, गतिज ऊर्जा K = ½ m v² में m तथा v के मापन में त्रुटियाँ क्रमशः ±3% तथा ±2% हैं। K में प्रतिशत त्रुटि का अधिकतम मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "8%",
+          "hi": "8%"
+        },
+        {
+          "en": "9%",
+          "hi": "9%"
+        },
+        {
+          "en": "6.5%",
+          "hi": "6.5%"
+        },
+        {
+          "en": "7%",
+          "hi": "7%"
+        }
+      ]
+    },
+    {
+      "id": "physics-units-dimensions_Q067",
+      "difficulty": "Hard",
+      "topic": "Error Analysis",
+      "subtopic": "Error Propagation",
+      "question": {
+        "en": "In a JEE practical, using kinetic energy K = ½ m v², the measured errors in m and v are ±2% and ±3% respectively. Find the maximum percentage error in K.",
+        "hi": "JEE प्रैक्टिकल में, गतिज ऊर्जा K = ½ m v² में m तथा v के मापन में त्रुटियाँ क्रमशः ±2% तथा ±3% हैं। K में प्रतिशत त्रुटि का अधिकतम मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "9%",
+          "hi": "9%"
+        },
+        {
+          "en": "10%",
+          "hi": "10%"
+        },
+        {
+          "en": "8%",
+          "hi": "8%"
+        },
+        {
+          "en": "7.5%",
+          "hi": "7.5%"
+        }
+      ]
+    },
+    {
+      "id": "physics-units-dimensions_Q068",
+      "difficulty": "Hard",
+      "topic": "Error Analysis",
+      "subtopic": "Error Propagation",
+      "question": {
+        "en": "While calibrating, using kinetic energy K = ½ m v², the measured errors in m and v are ±4% and ±1% respectively. Find the maximum percentage error in K.",
+        "hi": "अंशांकन के समय, गतिज ऊर्जा K = ½ m v² में m तथा v के मापन में त्रुटियाँ क्रमशः ±4% तथा ±1% हैं। K में प्रतिशत त्रुटि का अधिकतम मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "7%",
+          "hi": "7%"
+        },
+        {
+          "en": "8%",
+          "hi": "8%"
+        },
+        {
+          "en": "5.5%",
+          "hi": "5.5%"
+        },
+        {
+          "en": "6%",
+          "hi": "6%"
+        }
+      ]
+    },
+    {
+      "id": "physics-units-dimensions_Q069",
+      "difficulty": "Medium",
+      "topic": "Error Analysis",
+      "subtopic": "Error Propagation",
+      "question": {
+        "en": "In a physics lab, using centripetal force F = m v² / r, the measured errors in m and v are ±1% and ±2% respectively. Find the maximum error contribution from m and v.",
+        "hi": "भौतिकी प्रयोगशाला में, अभिकेंद्र बल F = m v² / r में m तथा v के मापन में त्रुटियाँ क्रमशः ±1% तथा ±2% हैं। m और v से त्रुटि का अधिकतम मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "6%",
+          "hi": "6%"
+        },
+        {
+          "en": "7%",
+          "hi": "7%"
+        },
+        {
+          "en": "4.5%",
+          "hi": "4.5%"
+        },
+        {
+          "en": "5%",
+          "hi": "5%"
+        }
+      ]
+    },
+    {
+      "id": "physics-units-dimensions_Q070",
+      "difficulty": "Medium",
+      "topic": "Error Analysis",
+      "subtopic": "Error Propagation",
+      "question": {
+        "en": "During an experiment, using centripetal force F = m v² / r, the measured errors in m and v are ±2% and ±1% respectively. Find the maximum error contribution from m and v.",
+        "hi": "एक प्रयोग के दौरान, अभिकेंद्र बल F = m v² / r में m तथा v के मापन में त्रुटियाँ क्रमशः ±2% तथा ±1% हैं। m और v से त्रुटि का अधिकतम मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "5%",
+          "hi": "5%"
+        },
+        {
+          "en": "6%",
+          "hi": "6%"
+        },
+        {
+          "en": "4%",
+          "hi": "4%"
+        },
+        {
+          "en": "3.5%",
+          "hi": "3.5%"
+        }
+      ]
+    },
+    {
+      "id": "physics-units-dimensions_Q071",
+      "difficulty": "Medium",
+      "topic": "Error Analysis",
+      "subtopic": "Error Propagation",
+      "question": {
+        "en": "In precision metrology, using centripetal force F = m v² / r, the measured errors in m and v are ±1% and ±3% respectively. Find the maximum error contribution from m and v.",
+        "hi": "सटीक मापन में, अभिकेंद्र बल F = m v² / r में m तथा v के मापन में त्रुटियाँ क्रमशः ±1% तथा ±3% हैं। m और v से त्रुटि का अधिकतम मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "8%",
+          "hi": "8%"
+        },
+        {
+          "en": "7%",
+          "hi": "7%"
+        },
+        {
+          "en": "9%",
+          "hi": "9%"
+        },
+        {
+          "en": "6.5%",
+          "hi": "6.5%"
+        }
+      ]
+    },
+    {
+      "id": "physics-units-dimensions_Q072",
+      "difficulty": "Hard",
+      "topic": "Error Analysis",
+      "subtopic": "Error Propagation",
+      "question": {
+        "en": "For a laboratory setup, using centripetal force F = m v² / r, the measured errors in m and v are ±3% and ±2% respectively. Find the maximum error contribution from m and v.",
+        "hi": "प्रयोगशाला व्यवस्था में, अभिकेंद्र बल F = m v² / r में m तथा v के मापन में त्रुटियाँ क्रमशः ±3% तथा ±2% हैं। m और v से त्रुटि का अधिकतम मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "7%",
+          "hi": "7%"
+        },
+        {
+          "en": "8%",
+          "hi": "8%"
+        },
+        {
+          "en": "9%",
+          "hi": "9%"
+        },
+        {
+          "en": "6.5%",
+          "hi": "6.5%"
+        }
+      ]
+    },
+    {
+      "id": "physics-units-dimensions_Q073",
+      "difficulty": "Hard",
+      "topic": "Error Analysis",
+      "subtopic": "Error Propagation",
+      "question": {
+        "en": "In a JEE practical, using centripetal force F = m v² / r, the measured errors in m and v are ±2% and ±3% respectively. Find the maximum error contribution from m and v.",
+        "hi": "JEE प्रैक्टिकल में, अभिकेंद्र बल F = m v² / r में m तथा v के मापन में त्रुटियाँ क्रमशः ±2% तथा ±3% हैं। m और v से त्रुटि का अधिकतम मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "9%",
+          "hi": "9%"
+        },
+        {
+          "en": "10%",
+          "hi": "10%"
+        },
+        {
+          "en": "8%",
+          "hi": "8%"
+        },
+        {
+          "en": "7.5%",
+          "hi": "7.5%"
+        }
+      ]
+    },
+    {
+      "id": "physics-units-dimensions_Q074",
+      "difficulty": "Hard",
+      "topic": "Error Analysis",
+      "subtopic": "Error Propagation",
+      "question": {
+        "en": "While calibrating, using centripetal force F = m v² / r, the measured errors in m and v are ±4% and ±1% respectively. Find the maximum error contribution from m and v.",
+        "hi": "अंशांकन के समय, अभिकेंद्र बल F = m v² / r में m तथा v के मापन में त्रुटियाँ क्रमशः ±4% तथा ±1% हैं। m और v से त्रुटि का अधिकतम मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "7%",
+          "hi": "7%"
+        },
+        {
+          "en": "8%",
+          "hi": "8%"
+        },
+        {
+          "en": "6%",
+          "hi": "6%"
+        },
+        {
+          "en": "5.5%",
+          "hi": "5.5%"
+        }
+      ]
+    },
+    {
+      "id": "physics-units-dimensions_Q075",
+      "difficulty": "Medium",
+      "topic": "Error Analysis",
+      "subtopic": "Error Propagation",
+      "question": {
+        "en": "In a physics lab, using resistive heating H = I² R t, the measured errors in I and R are ±1% and ±2% respectively. Find the maximum percentage error in H (for fixed t).",
+        "hi": "भौतिकी प्रयोगशाला में, जूल ऊष्मन H = I² R t में I तथा R के मापन में त्रुटियाँ क्रमशः ±1% तथा ±2% हैं। H में प्रतिशत त्रुटि (नियत t के लिए) का अधिकतम मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "5%",
+          "hi": "5%"
+        },
+        {
+          "en": "6%",
+          "hi": "6%"
+        },
+        {
+          "en": "3.5%",
+          "hi": "3.5%"
+        },
+        {
+          "en": "4%",
+          "hi": "4%"
+        }
+      ]
+    },
+    {
+      "id": "physics-units-dimensions_Q076",
+      "difficulty": "Hard",
+      "question": {
+        "en": "If Force (F), Velocity (V), and Time (T) are chosen as fundamental quantities, what is the dimensional formula of Mass?",
+        "hi": "यदि बल (F), वेग (V) और समय (T) को मूल राशियाँ माना जाए, तो द्रव्यमान का विमीय सूत्र क्या होगा?"
+      },
+      "options": [
+        {
+          "en": "[F¹ V⁻¹ T⁻¹]",
+          "hi": "[F¹ V⁻¹ T⁻¹]"
+        },
+        {
+          "en": "[F⁻¹ V¹ T¹]",
+          "hi": "[F⁻¹ V¹ T¹]"
+        },
+        {
+          "en": "[F¹ V⁻¹ T¹]",
+          "hi": "[F¹ V⁻¹ T¹]"
+        },
+        {
+          "en": "[F¹ V¹ T⁻¹]",
+          "hi": "[F¹ V¹ T⁻¹]"
+        }
+      ]
+    },
+    {
+      "id": "physics-units-dimensions_Q077",
+      "difficulty": "Hard",
+      "question": {
+        "en": "In the van der Waals equation (P + a/V²)(V − b) = RT (for 1 mole), find the dimensions of the ratio a/b².",
+        "hi": "वान डर वाल्स समीकरण (P + a/V²)(V − b) = RT (1 मोल के लिए) में अनुपात a/b² की विमा ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "[M¹ L² T⁻²]",
+          "hi": "[M¹ L² T⁻²]"
+        },
+        {
+          "en": "[M¹ L⁵ T⁻²]",
+          "hi": "[M¹ L⁵ T⁻²]"
+        },
+        {
+          "en": "[M¹ L⁻¹ T⁻¹]",
+          "hi": "[M¹ L⁻¹ T⁻¹]"
+        },
+        {
+          "en": "[M¹ L⁻¹ T⁻²]",
+          "hi": "[M¹ L⁻¹ T⁻²]"
+        }
+      ]
+    },
+    {
+      "id": "physics-units-dimensions_Q078",
+      "difficulty": "Pro Max",
+      "topic": "Unit Systems",
+      "subtopic": "Unit Scaling",
+      "question": {
+        "en": "If the fundamental units of mass, length, and time are multiplied by 3, 3, and 2 respectively, by what factor does the derived unit of Torque change (system iota)?",
+        "hi": "यदि द्रव्यमान, लंबाई और समय के मूल मात्रकों को क्रमशः 3, 3 और 2 गुना कर दिया जाए, तो बल आघूर्ण का व्युत्पन्न मात्रक कितने गुना हो जाएगा (प्रणाली iota)?"
+      },
+      "options": [
+        {
+          "en": "27/4",
+          "hi": "27/4"
+        },
+        {
+          "en": "27/2",
+          "hi": "27/2"
+        },
+        {
+          "en": "27/8",
+          "hi": "27/8"
+        },
+        {
+          "en": "4/27",
+          "hi": "4/27"
+        }
+      ]
+    },
+    {
+      "id": "physics-units-dimensions_Q079",
+      "difficulty": "Easy",
+      "topic": "Significant Figures",
+      "subtopic": "Counting Significant Digits",
+      "question": {
+        "en": "How many significant figures are present in the physical measurement 0.00450 (rule check #1)?",
+        "hi": "भौतिक मापन 0.00450 में कितने सार्थक अंक हैं (नियम जाँच #1)?"
+      },
+      "options": [
+        {
+          "en": "1",
+          "hi": "1"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        }
+      ]
+    },
+    {
+      "id": "physics-units-dimensions_Q080",
+      "difficulty": "Easy",
+      "topic": "Significant Figures",
+      "subtopic": "Counting Significant Digits",
+      "question": {
+        "en": "How many significant figures are present in the physical measurement 2.300 × 10⁴ (rule check #2)?",
+        "hi": "भौतिक मापन 2.300 × 10⁴ में कितने सार्थक अंक हैं (नियम जाँच #2)?"
+      },
+      "options": [
+        {
+          "en": "1",
+          "hi": "1"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        }
+      ]
+    },
+    {
+      "id": "physics-units-dimensions_Q081",
+      "difficulty": "Medium",
+      "topic": "Error Analysis",
+      "subtopic": "Error Propagation",
+      "question": {
+        "en": "During an experiment, using resistive heating H = I² R t, the measured errors in I and R are ±2% and ±1% respectively. Find the maximum percentage error in H (for fixed t).",
+        "hi": "एक प्रयोग के दौरान, जूल ऊष्मन H = I² R t में I तथा R के मापन में त्रुटियाँ क्रमशः ±2% तथा ±1% हैं। H में प्रतिशत त्रुटि (नियत t के लिए) का अधिकतम मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "5%",
+          "hi": "5%"
+        },
+        {
+          "en": "6%",
+          "hi": "6%"
+        },
+        {
+          "en": "7%",
+          "hi": "7%"
+        },
+        {
+          "en": "4.5%",
+          "hi": "4.5%"
+        }
+      ]
+    },
+    {
+      "id": "physics-units-dimensions_Q082",
+      "difficulty": "Easy",
+      "topic": "Significant Figures",
+      "subtopic": "Counting Significant Digits",
+      "question": {
+        "en": "How many significant figures are present in the physical measurement 5000 (measured without decimal point) (rule check #3)?",
+        "hi": "भौतिक मापन 5000 (measured without decimal point) में कितने सार्थक अंक हैं (नियम जाँच #3)?"
+      },
+      "options": [
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        }
+      ]
+    },
+    {
+      "id": "physics-units-dimensions_Q083",
+      "difficulty": "Medium",
+      "topic": "Error Analysis",
+      "subtopic": "Error Propagation",
+      "question": {
+        "en": "In precision metrology, using resistive heating H = I² R t, the measured errors in I and R are ±1% and ±3% respectively. Find the maximum percentage error in H (for fixed t).",
+        "hi": "सटीक मापन में, जूल ऊष्मन H = I² R t में I तथा R के मापन में त्रुटियाँ क्रमशः ±1% तथा ±3% हैं। H में प्रतिशत त्रुटि (नियत t के लिए) का अधिकतम मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "6%",
+          "hi": "6%"
+        },
+        {
+          "en": "7%",
+          "hi": "7%"
+        },
+        {
+          "en": "4.5%",
+          "hi": "4.5%"
+        },
+        {
+          "en": "5%",
+          "hi": "5%"
+        }
+      ]
+    },
+    {
+      "id": "physics-units-dimensions_Q084",
+      "difficulty": "Hard",
+      "topic": "Error Analysis",
+      "subtopic": "Error Propagation",
+      "question": {
+        "en": "For a laboratory setup, using resistive heating H = I² R t, the measured errors in I and R are ±3% and ±2% respectively. Find the maximum percentage error in H (for fixed t).",
+        "hi": "प्रयोगशाला व्यवस्था में, जूल ऊष्मन H = I² R t में I तथा R के मापन में त्रुटियाँ क्रमशः ±3% तथा ±2% हैं। H में प्रतिशत त्रुटि (नियत t के लिए) का अधिकतम मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "9%",
+          "hi": "9%"
+        },
+        {
+          "en": "10%",
+          "hi": "10%"
+        },
+        {
+          "en": "7.5%",
+          "hi": "7.5%"
+        },
+        {
+          "en": "8%",
+          "hi": "8%"
+        }
+      ]
+    },
+    {
+      "id": "physics-units-dimensions_Q085",
+      "difficulty": "Hard",
+      "topic": "Error Analysis",
+      "subtopic": "Error Propagation",
+      "question": {
+        "en": "In a JEE practical, using resistive heating H = I² R t, the measured errors in I and R are ±2% and ±3% respectively. Find the maximum percentage error in H (for fixed t).",
+        "hi": "JEE प्रैक्टिकल में, जूल ऊष्मन H = I² R t में I तथा R के मापन में त्रुटियाँ क्रमशः ±2% तथा ±3% हैं। H में प्रतिशत त्रुटि (नियत t के लिए) का अधिकतम मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "7%",
+          "hi": "7%"
+        },
+        {
+          "en": "8%",
+          "hi": "8%"
+        },
+        {
+          "en": "9%",
+          "hi": "9%"
+        },
+        {
+          "en": "6.5%",
+          "hi": "6.5%"
+        }
+      ]
+    },
+    {
+      "id": "physics-units-dimensions_Q086",
+      "difficulty": "Hard",
+      "topic": "Error Analysis",
+      "subtopic": "Error Propagation",
+      "question": {
+        "en": "While calibrating, using resistive heating H = I² R t, the measured errors in I and R are ±4% and ±1% respectively. Find the maximum percentage error in H (for fixed t).",
+        "hi": "अंशांकन के समय, जूल ऊष्मन H = I² R t में I तथा R के मापन में त्रुटियाँ क्रमशः ±4% तथा ±1% हैं। H में प्रतिशत त्रुटि (नियत t के लिए) का अधिकतम मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "10%",
+          "hi": "10%"
+        },
+        {
+          "en": "11%",
+          "hi": "11%"
+        },
+        {
+          "en": "9%",
+          "hi": "9%"
+        },
+        {
+          "en": "8.5%",
+          "hi": "8.5%"
+        }
+      ]
+    },
+    {
+      "id": "physics-units-dimensions_Q087",
+      "difficulty": "Medium",
+      "topic": "Error Analysis",
+      "subtopic": "Error Propagation",
+      "question": {
+        "en": "In a physics lab, using sphere volume V = (4/3)π r³, the measured errors in r and π are ±1% and ±2% respectively. Find the maximum percentage error in V.",
+        "hi": "भौतिकी प्रयोगशाला में, गोले के आयतन V = (4/3)π r³ में r तथा π के मापन में त्रुटियाँ क्रमशः ±1% तथा ±2% हैं। V में प्रतिशत त्रुटि का अधिकतम मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "3%",
+          "hi": "3%"
+        },
+        {
+          "en": "4%",
+          "hi": "4%"
+        },
+        {
+          "en": "5%",
+          "hi": "5%"
+        },
+        {
+          "en": "2.5%",
+          "hi": "2.5%"
+        }
+      ]
+    },
+    {
+      "id": "physics-units-dimensions_Q088",
+      "difficulty": "Medium",
+      "topic": "Error Analysis",
+      "subtopic": "Error Propagation",
+      "question": {
+        "en": "During an experiment, using sphere volume V = (4/3)π r³, the measured errors in r and π are ±2% and ±1% respectively. Find the maximum percentage error in V.",
+        "hi": "एक प्रयोग के दौरान, गोले के आयतन V = (4/3)π r³ में r तथा π के मापन में त्रुटियाँ क्रमशः ±2% तथा ±1% हैं। V में प्रतिशत त्रुटि का अधिकतम मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "7%",
+          "hi": "7%"
+        },
+        {
+          "en": "6%",
+          "hi": "6%"
+        },
+        {
+          "en": "8%",
+          "hi": "8%"
+        },
+        {
+          "en": "5.5%",
+          "hi": "5.5%"
+        }
+      ]
+    },
+    {
+      "id": "physics-units-dimensions_Q089",
+      "difficulty": "Medium",
+      "topic": "Error Analysis",
+      "subtopic": "Error Propagation",
+      "question": {
+        "en": "In precision metrology, using sphere volume V = (4/3)π r³, the measured errors in r and π are ±1% and ±3% respectively. Find the maximum percentage error in V.",
+        "hi": "सटीक मापन में, गोले के आयतन V = (4/3)π r³ में r तथा π के मापन में त्रुटियाँ क्रमशः ±1% तथा ±3% हैं। V में प्रतिशत त्रुटि का अधिकतम मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "3%",
+          "hi": "3%"
+        },
+        {
+          "en": "4%",
+          "hi": "4%"
+        },
+        {
+          "en": "5%",
+          "hi": "5%"
+        },
+        {
+          "en": "2.5%",
+          "hi": "2.5%"
+        }
+      ]
+    },
+    {
+      "id": "physics-units-dimensions_Q090",
+      "difficulty": "Hard",
+      "topic": "Error Analysis",
+      "subtopic": "Error Propagation",
+      "question": {
+        "en": "For a laboratory setup, using sphere volume V = (4/3)π r³, the measured errors in r and π are ±3% and ±2% respectively. Find the maximum percentage error in V.",
+        "hi": "प्रयोगशाला व्यवस्था में, गोले के आयतन V = (4/3)π r³ में r तथा π के मापन में त्रुटियाँ क्रमशः ±3% तथा ±2% हैं। V में प्रतिशत त्रुटि का अधिकतम मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "10%",
+          "hi": "10%"
+        },
+        {
+          "en": "11%",
+          "hi": "11%"
+        },
+        {
+          "en": "8.5%",
+          "hi": "8.5%"
+        },
+        {
+          "en": "9%",
+          "hi": "9%"
+        }
+      ]
+    },
+    {
+      "id": "physics-units-dimensions_Q091",
+      "difficulty": "Hard",
+      "topic": "Error Analysis",
+      "subtopic": "Error Propagation",
+      "question": {
+        "en": "In a JEE practical, using sphere volume V = (4/3)π r³, the measured errors in r and π are ±2% and ±3% respectively. Find the maximum percentage error in V.",
+        "hi": "JEE प्रैक्टिकल में, गोले के आयतन V = (4/3)π r³ में r तथा π के मापन में त्रुटियाँ क्रमशः ±2% तथा ±3% हैं। V में प्रतिशत त्रुटि का अधिकतम मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "7%",
+          "hi": "7%"
+        },
+        {
+          "en": "8%",
+          "hi": "8%"
+        },
+        {
+          "en": "6%",
+          "hi": "6%"
+        },
+        {
+          "en": "5.5%",
+          "hi": "5.5%"
+        }
+      ]
+    },
+    {
+      "id": "physics-units-dimensions_Q092",
+      "difficulty": "Hard",
+      "topic": "Error Analysis",
+      "subtopic": "Error Propagation",
+      "question": {
+        "en": "While calibrating, using sphere volume V = (4/3)π r³, the measured errors in r and π are ±4% and ±1% respectively. Find the maximum percentage error in V.",
+        "hi": "अंशांकन के समय, गोले के आयतन V = (4/3)π r³ में r तथा π के मापन में त्रुटियाँ क्रमशः ±4% तथा ±1% हैं। V में प्रतिशत त्रुटि का अधिकतम मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "13%",
+          "hi": "13%"
+        },
+        {
+          "en": "14%",
+          "hi": "14%"
+        },
+        {
+          "en": "12%",
+          "hi": "12%"
+        },
+        {
+          "en": "11.5%",
+          "hi": "11.5%"
+        }
+      ]
+    },
+    {
+      "id": "physics-units-dimensions_Q093",
+      "difficulty": "Medium",
+      "topic": "Error Analysis",
+      "subtopic": "Error Propagation",
+      "question": {
+        "en": "In a physics lab, using cylinder density ρ = M / (π r² L), the measured errors in M and r are ±1% and ±2% respectively. Find the maximum maximum error from M and r (exact L).",
+        "hi": "भौतिकी प्रयोगशाला में, बेलन के घनत्व ρ = M / (π r² L) में M तथा r के मापन में त्रुटियाँ क्रमशः ±1% तथा ±2% हैं। M और r से अधिकतम त्रुटि का अधिकतम मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "5%",
+          "hi": "5%"
+        },
+        {
+          "en": "6%",
+          "hi": "6%"
+        },
+        {
+          "en": "7%",
+          "hi": "7%"
+        },
+        {
+          "en": "4.5%",
+          "hi": "4.5%"
+        }
+      ]
+    },
+    {
+      "id": "physics-units-dimensions_Q094",
+      "difficulty": "Medium",
+      "topic": "Error Analysis",
+      "subtopic": "Error Propagation",
+      "question": {
+        "en": "During an experiment, using cylinder density ρ = M / (π r² L), the measured errors in M and r are ±2% and ±1% respectively. Find the maximum maximum error from M and r (exact L).",
+        "hi": "एक प्रयोग के दौरान, बेलन के घनत्व ρ = M / (π r² L) में M तथा r के मापन में त्रुटियाँ क्रमशः ±2% तथा ±1% हैं। M और r से अधिकतम त्रुटि का अधिकतम मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "4%",
+          "hi": "4%"
+        },
+        {
+          "en": "5%",
+          "hi": "5%"
+        },
+        {
+          "en": "6%",
+          "hi": "6%"
+        },
+        {
+          "en": "3.5%",
+          "hi": "3.5%"
+        }
+      ]
+    },
+    {
+      "id": "physics-units-dimensions_Q095",
+      "difficulty": "Medium",
+      "topic": "Error Analysis",
+      "subtopic": "Error Propagation",
+      "question": {
+        "en": "In precision metrology, using cylinder density ρ = M / (π r² L), the measured errors in M and r are ±1% and ±3% respectively. Find the maximum maximum error from M and r (exact L).",
+        "hi": "सटीक मापन में, बेलन के घनत्व ρ = M / (π r² L) में M तथा r के मापन में त्रुटियाँ क्रमशः ±1% तथा ±3% हैं। M और r से अधिकतम त्रुटि का अधिकतम मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "8%",
+          "hi": "8%"
+        },
+        {
+          "en": "9%",
+          "hi": "9%"
+        },
+        {
+          "en": "7%",
+          "hi": "7%"
+        },
+        {
+          "en": "6.5%",
+          "hi": "6.5%"
+        }
+      ]
+    },
+    {
+      "id": "physics-units-dimensions_Q096",
+      "difficulty": "Hard",
+      "topic": "Error Analysis",
+      "subtopic": "Error Propagation",
+      "question": {
+        "en": "For a laboratory setup, using cylinder density ρ = M / (π r² L), the measured errors in M and r are ±3% and ±2% respectively. Find the maximum maximum error from M and r (exact L).",
+        "hi": "प्रयोगशाला व्यवस्था में, बेलन के घनत्व ρ = M / (π r² L) में M तथा r के मापन में त्रुटियाँ क्रमशः ±3% तथा ±2% हैं। M और r से अधिकतम त्रुटि का अधिकतम मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "8%",
+          "hi": "8%"
+        },
+        {
+          "en": "7%",
+          "hi": "7%"
+        },
+        {
+          "en": "9%",
+          "hi": "9%"
+        },
+        {
+          "en": "6.5%",
+          "hi": "6.5%"
+        }
+      ]
+    },
+    {
+      "id": "physics-units-dimensions_Q097",
+      "difficulty": "Hard",
+      "topic": "Error Analysis",
+      "subtopic": "Error Propagation",
+      "question": {
+        "en": "In a JEE practical, using cylinder density ρ = M / (π r² L), the measured errors in M and r are ±2% and ±3% respectively. Find the maximum maximum error from M and r (exact L).",
+        "hi": "JEE प्रैक्टिकल में, बेलन के घनत्व ρ = M / (π r² L) में M तथा r के मापन में त्रुटियाँ क्रमशः ±2% तथा ±3% हैं। M और r से अधिकतम त्रुटि का अधिकतम मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "9%",
+          "hi": "9%"
+        },
+        {
+          "en": "8%",
+          "hi": "8%"
+        },
+        {
+          "en": "10%",
+          "hi": "10%"
+        },
+        {
+          "en": "7.5%",
+          "hi": "7.5%"
+        }
+      ]
+    },
+    {
+      "id": "physics-units-dimensions_Q098",
+      "difficulty": "Hard",
+      "topic": "Error Analysis",
+      "subtopic": "Error Propagation",
+      "question": {
+        "en": "While calibrating, using cylinder density ρ = M / (π r² L), the measured errors in M and r are ±4% and ±1% respectively. Find the maximum maximum error from M and r (exact L).",
+        "hi": "अंशांकन के समय, बेलन के घनत्व ρ = M / (π r² L) में M तथा r के मापन में त्रुटियाँ क्रमशः ±4% तथा ±1% हैं। M और r से अधिकतम त्रुटि का अधिकतम मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "6%",
+          "hi": "6%"
+        },
+        {
+          "en": "7%",
+          "hi": "7%"
+        },
+        {
+          "en": "8%",
+          "hi": "8%"
+        },
+        {
+          "en": "5.5%",
+          "hi": "5.5%"
+        }
+      ]
+    },
+    {
+      "id": "physics-units-dimensions_Q099",
+      "difficulty": "Medium",
+      "topic": "Error Analysis",
+      "subtopic": "Error Propagation",
+      "question": {
+        "en": "In a physics lab, using capacitor energy U = ½ C V², the measured errors in C and V are ±1% and ±2% respectively. Find the maximum percentage error in U.",
+        "hi": "भौतिकी प्रयोगशाला में, संधारित्र ऊर्जा U = ½ C V² में C तथा V के मापन में त्रुटियाँ क्रमशः ±1% तथा ±2% हैं। U में प्रतिशत त्रुटि का अधिकतम मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "6%",
+          "hi": "6%"
+        },
+        {
+          "en": "7%",
+          "hi": "7%"
+        },
+        {
+          "en": "5%",
+          "hi": "5%"
+        },
+        {
+          "en": "4.5%",
+          "hi": "4.5%"
+        }
+      ]
+    },
+    {
+      "id": "physics-units-dimensions_Q100",
+      "difficulty": "Medium",
+      "topic": "Error Analysis",
+      "subtopic": "Error Propagation",
+      "question": {
+        "en": "During an experiment, using capacitor energy U = ½ C V², the measured errors in C and V are ±2% and ±1% respectively. Find the maximum percentage error in U.",
+        "hi": "एक प्रयोग के दौरान, संधारित्र ऊर्जा U = ½ C V² में C तथा V के मापन में त्रुटियाँ क्रमशः ±2% तथा ±1% हैं। U में प्रतिशत त्रुटि का अधिकतम मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "5%",
+          "hi": "5%"
+        },
+        {
+          "en": "6%",
+          "hi": "6%"
+        },
+        {
+          "en": "3.5%",
+          "hi": "3.5%"
+        },
+        {
+          "en": "4%",
+          "hi": "4%"
+        }
+      ]
+    },
+    {
+      "id": "physics-units-dimensions_Q101",
+      "difficulty": "Medium",
+      "topic": "Error Analysis",
+      "subtopic": "Error Propagation",
+      "question": {
+        "en": "In precision metrology, using capacitor energy U = ½ C V², the measured errors in C and V are ±1% and ±3% respectively. Find the maximum percentage error in U.",
+        "hi": "सटीक मापन में, संधारित्र ऊर्जा U = ½ C V² में C तथा V के मापन में त्रुटियाँ क्रमशः ±1% तथा ±3% हैं। U में प्रतिशत त्रुटि का अधिकतम मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "8%",
+          "hi": "8%"
+        },
+        {
+          "en": "9%",
+          "hi": "9%"
+        },
+        {
+          "en": "7%",
+          "hi": "7%"
+        },
+        {
+          "en": "6.5%",
+          "hi": "6.5%"
+        }
+      ]
+    },
+    {
+      "id": "physics-units-dimensions_Q102",
+      "difficulty": "Hard",
+      "topic": "Error Analysis",
+      "subtopic": "Error Propagation",
+      "question": {
+        "en": "For a laboratory setup, using capacitor energy U = ½ C V², the measured errors in C and V are ±3% and ±2% respectively. Find the maximum percentage error in U.",
+        "hi": "प्रयोगशाला व्यवस्था में, संधारित्र ऊर्जा U = ½ C V² में C तथा V के मापन में त्रुटियाँ क्रमशः ±3% तथा ±2% हैं। U में प्रतिशत त्रुटि का अधिकतम मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "8%",
+          "hi": "8%"
+        },
+        {
+          "en": "9%",
+          "hi": "9%"
+        },
+        {
+          "en": "6.5%",
+          "hi": "6.5%"
+        },
+        {
+          "en": "7%",
+          "hi": "7%"
+        }
+      ]
+    },
+    {
+      "id": "physics-units-dimensions_Q103",
+      "difficulty": "Hard",
+      "topic": "Error Analysis",
+      "subtopic": "Error Propagation",
+      "question": {
+        "en": "In a JEE practical, using capacitor energy U = ½ C V², the measured errors in C and V are ±2% and ±3% respectively. Find the maximum percentage error in U.",
+        "hi": "JEE प्रैक्टिकल में, संधारित्र ऊर्जा U = ½ C V² में C तथा V के मापन में त्रुटियाँ क्रमशः ±2% तथा ±3% हैं। U में प्रतिशत त्रुटि का अधिकतम मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "9%",
+          "hi": "9%"
+        },
+        {
+          "en": "10%",
+          "hi": "10%"
+        },
+        {
+          "en": "8%",
+          "hi": "8%"
+        },
+        {
+          "en": "7.5%",
+          "hi": "7.5%"
+        }
+      ]
+    },
+    {
+      "id": "physics-units-dimensions_Q104",
+      "difficulty": "Hard",
+      "topic": "Error Analysis",
+      "subtopic": "Error Propagation",
+      "question": {
+        "en": "While calibrating, using capacitor energy U = ½ C V², the measured errors in C and V are ±4% and ±1% respectively. Find the maximum percentage error in U.",
+        "hi": "अंशांकन के समय, संधारित्र ऊर्जा U = ½ C V² में C तथा V के मापन में त्रुटियाँ क्रमशः ±4% तथा ±1% हैं। U में प्रतिशत त्रुटि का अधिकतम मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "6%",
+          "hi": "6%"
+        },
+        {
+          "en": "7%",
+          "hi": "7%"
+        },
+        {
+          "en": "8%",
+          "hi": "8%"
+        },
+        {
+          "en": "5.5%",
+          "hi": "5.5%"
+        }
+      ]
+    },
+    {
+      "id": "physics-units-dimensions_Q105",
+      "difficulty": "Medium",
+      "topic": "Error Analysis",
+      "subtopic": "Error Propagation",
+      "question": {
+        "en": "In a physics lab, using inductor energy U = ½ L I², the measured errors in L and I are ±1% and ±2% respectively. Find the maximum percentage error in U.",
+        "hi": "भौतिकी प्रयोगशाला में, प्रेरक ऊर्जा U = ½ L I² में L तथा I के मापन में त्रुटियाँ क्रमशः ±1% तथा ±2% हैं। U में प्रतिशत त्रुटि का अधिकतम मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "6%",
+          "hi": "6%"
+        },
+        {
+          "en": "5%",
+          "hi": "5%"
+        },
+        {
+          "en": "7%",
+          "hi": "7%"
+        },
+        {
+          "en": "4.5%",
+          "hi": "4.5%"
+        }
+      ]
+    },
+    {
+      "id": "physics-units-dimensions_Q106",
+      "difficulty": "Medium",
+      "topic": "Error Analysis",
+      "subtopic": "Error Propagation",
+      "question": {
+        "en": "During an experiment, using inductor energy U = ½ L I², the measured errors in L and I are ±2% and ±1% respectively. Find the maximum percentage error in U.",
+        "hi": "एक प्रयोग के दौरान, प्रेरक ऊर्जा U = ½ L I² में L तथा I के मापन में त्रुटियाँ क्रमशः ±2% तथा ±1% हैं। U में प्रतिशत त्रुटि का अधिकतम मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "5%",
+          "hi": "5%"
+        },
+        {
+          "en": "4%",
+          "hi": "4%"
+        },
+        {
+          "en": "6%",
+          "hi": "6%"
+        },
+        {
+          "en": "3.5%",
+          "hi": "3.5%"
+        }
+      ]
+    },
+    {
+      "id": "physics-units-dimensions_Q107",
+      "difficulty": "Medium",
+      "topic": "Error Analysis",
+      "subtopic": "Error Propagation",
+      "question": {
+        "en": "In precision metrology, using inductor energy U = ½ L I², the measured errors in L and I are ±1% and ±3% respectively. Find the maximum percentage error in U.",
+        "hi": "सटीक मापन में, प्रेरक ऊर्जा U = ½ L I² में L तथा I के मापन में त्रुटियाँ क्रमशः ±1% तथा ±3% हैं। U में प्रतिशत त्रुटि का अधिकतम मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "8%",
+          "hi": "8%"
+        },
+        {
+          "en": "9%",
+          "hi": "9%"
+        },
+        {
+          "en": "6.5%",
+          "hi": "6.5%"
+        },
+        {
+          "en": "7%",
+          "hi": "7%"
+        }
+      ]
+    },
+    {
+      "id": "physics-units-dimensions_Q108",
+      "difficulty": "Hard",
+      "topic": "Error Analysis",
+      "subtopic": "Error Propagation",
+      "question": {
+        "en": "For a laboratory setup, using inductor energy U = ½ L I², the measured errors in L and I are ±3% and ±2% respectively. Find the maximum percentage error in U.",
+        "hi": "प्रयोगशाला व्यवस्था में, प्रेरक ऊर्जा U = ½ L I² में L तथा I के मापन में त्रुटियाँ क्रमशः ±3% तथा ±2% हैं। U में प्रतिशत त्रुटि का अधिकतम मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "7%",
+          "hi": "7%"
+        },
+        {
+          "en": "8%",
+          "hi": "8%"
+        },
+        {
+          "en": "9%",
+          "hi": "9%"
+        },
+        {
+          "en": "6.5%",
+          "hi": "6.5%"
+        }
+      ]
+    },
+    {
+      "id": "physics-units-dimensions_Q109",
+      "difficulty": "Hard",
+      "topic": "Error Analysis",
+      "subtopic": "Error Propagation",
+      "question": {
+        "en": "In a JEE practical, using inductor energy U = ½ L I², the measured errors in L and I are ±2% and ±3% respectively. Find the maximum percentage error in U.",
+        "hi": "JEE प्रैक्टिकल में, प्रेरक ऊर्जा U = ½ L I² में L तथा I के मापन में त्रुटियाँ क्रमशः ±2% तथा ±3% हैं। U में प्रतिशत त्रुटि का अधिकतम मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "8%",
+          "hi": "8%"
+        },
+        {
+          "en": "9%",
+          "hi": "9%"
+        },
+        {
+          "en": "10%",
+          "hi": "10%"
+        },
+        {
+          "en": "7.5%",
+          "hi": "7.5%"
+        }
+      ]
+    },
+    {
+      "id": "physics-units-dimensions_Q110",
+      "difficulty": "Hard",
+      "topic": "Error Analysis",
+      "subtopic": "Error Propagation",
+      "question": {
+        "en": "While calibrating, using inductor energy U = ½ L I², the measured errors in L and I are ±4% and ±1% respectively. Find the maximum percentage error in U.",
+        "hi": "अंशांकन के समय, प्रेरक ऊर्जा U = ½ L I² में L तथा I के मापन में त्रुटियाँ क्रमशः ±4% तथा ±1% हैं। U में प्रतिशत त्रुटि का अधिकतम मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "7%",
+          "hi": "7%"
+        },
+        {
+          "en": "8%",
+          "hi": "8%"
+        },
+        {
+          "en": "6%",
+          "hi": "6%"
+        },
+        {
+          "en": "5.5%",
+          "hi": "5.5%"
+        }
+      ]
+    },
+    {
+      "id": "physics-units-dimensions_Q111",
+      "difficulty": "Medium",
+      "topic": "Error Analysis",
+      "subtopic": "Error Propagation",
+      "question": {
+        "en": "In a physics lab, using Young's modulus Y = 4FL / (π d² ΔL), the measured errors in F and d are ±1% and ±2% respectively. Find the maximum percentage error from F and d.",
+        "hi": "भौतिकी प्रयोगशाला में, यंग गुणांक Y = 4FL / (π d² ΔL) में F तथा d के मापन में त्रुटियाँ क्रमशः ±1% तथा ±2% हैं। F और d से प्रतिशत त्रुटि का अधिकतम मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "6%",
+          "hi": "6%"
+        },
+        {
+          "en": "7%",
+          "hi": "7%"
+        },
+        {
+          "en": "4.5%",
+          "hi": "4.5%"
+        },
+        {
+          "en": "5%",
+          "hi": "5%"
+        }
+      ]
+    },
+    {
+      "id": "physics-units-dimensions_Q112",
+      "difficulty": "Medium",
+      "topic": "Error Analysis",
+      "subtopic": "Error Propagation",
+      "question": {
+        "en": "During an experiment, using Young's modulus Y = 4FL / (π d² ΔL), the measured errors in F and d are ±2% and ±1% respectively. Find the maximum percentage error from F and d.",
+        "hi": "एक प्रयोग के दौरान, यंग गुणांक Y = 4FL / (π d² ΔL) में F तथा d के मापन में त्रुटियाँ क्रमशः ±2% तथा ±1% हैं। F और d से प्रतिशत त्रुटि का अधिकतम मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "5%",
+          "hi": "5%"
+        },
+        {
+          "en": "4%",
+          "hi": "4%"
+        },
+        {
+          "en": "6%",
+          "hi": "6%"
+        },
+        {
+          "en": "3.5%",
+          "hi": "3.5%"
+        }
+      ]
+    },
+    {
+      "id": "physics-units-dimensions_Q113",
+      "difficulty": "Medium",
+      "topic": "Error Analysis",
+      "subtopic": "Error Propagation",
+      "question": {
+        "en": "In precision metrology, using Young's modulus Y = 4FL / (π d² ΔL), the measured errors in F and d are ±1% and ±3% respectively. Find the maximum percentage error from F and d.",
+        "hi": "सटीक मापन में, यंग गुणांक Y = 4FL / (π d² ΔL) में F तथा d के मापन में त्रुटियाँ क्रमशः ±1% तथा ±3% हैं। F और d से प्रतिशत त्रुटि का अधिकतम मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "7%",
+          "hi": "7%"
+        },
+        {
+          "en": "8%",
+          "hi": "8%"
+        },
+        {
+          "en": "9%",
+          "hi": "9%"
+        },
+        {
+          "en": "6.5%",
+          "hi": "6.5%"
+        }
+      ]
+    },
+    {
+      "id": "physics-units-dimensions_Q114",
+      "difficulty": "Hard",
+      "topic": "Error Analysis",
+      "subtopic": "Error Propagation",
+      "question": {
+        "en": "For a laboratory setup, using Young's modulus Y = 4FL / (π d² ΔL), the measured errors in F and d are ±3% and ±2% respectively. Find the maximum percentage error from F and d.",
+        "hi": "प्रयोगशाला व्यवस्था में, यंग गुणांक Y = 4FL / (π d² ΔL) में F तथा d के मापन में त्रुटियाँ क्रमशः ±3% तथा ±2% हैं। F और d से प्रतिशत त्रुटि का अधिकतम मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "8%",
+          "hi": "8%"
+        },
+        {
+          "en": "7%",
+          "hi": "7%"
+        },
+        {
+          "en": "9%",
+          "hi": "9%"
+        },
+        {
+          "en": "6.5%",
+          "hi": "6.5%"
+        }
+      ]
+    },
+    {
+      "id": "physics-units-dimensions_Q115",
+      "difficulty": "Hard",
+      "topic": "Error Analysis",
+      "subtopic": "Error Propagation",
+      "question": {
+        "en": "In a JEE practical, using Young's modulus Y = 4FL / (π d² ΔL), the measured errors in F and d are ±2% and ±3% respectively. Find the maximum percentage error from F and d.",
+        "hi": "JEE प्रैक्टिकल में, यंग गुणांक Y = 4FL / (π d² ΔL) में F तथा d के मापन में त्रुटियाँ क्रमशः ±2% तथा ±3% हैं। F और d से प्रतिशत त्रुटि का अधिकतम मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "8%",
+          "hi": "8%"
+        },
+        {
+          "en": "9%",
+          "hi": "9%"
+        },
+        {
+          "en": "10%",
+          "hi": "10%"
+        },
+        {
+          "en": "7.5%",
+          "hi": "7.5%"
+        }
+      ]
+    },
+    {
+      "id": "physics-units-dimensions_Q116",
+      "difficulty": "Hard",
+      "topic": "Error Analysis",
+      "subtopic": "Error Propagation",
+      "question": {
+        "en": "While calibrating, using Young's modulus Y = 4FL / (π d² ΔL), the measured errors in F and d are ±4% and ±1% respectively. Find the maximum percentage error from F and d.",
+        "hi": "अंशांकन के समय, यंग गुणांक Y = 4FL / (π d² ΔL) में F तथा d के मापन में त्रुटियाँ क्रमशः ±4% तथा ±1% हैं। F और d से प्रतिशत त्रुटि का अधिकतम मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "7%",
+          "hi": "7%"
+        },
+        {
+          "en": "6%",
+          "hi": "6%"
+        },
+        {
+          "en": "8%",
+          "hi": "8%"
+        },
+        {
+          "en": "5.5%",
+          "hi": "5.5%"
+        }
+      ]
+    },
+    {
+      "id": "physics-units-dimensions_Q117",
+      "difficulty": "Medium",
+      "topic": "Error Analysis",
+      "subtopic": "Error Propagation",
+      "question": {
+        "en": "In a physics lab, using escape velocity v_e = √(2GM/R), the measured errors in M and R are ±1% and ±2% respectively. Find the maximum percentage error in v_e.",
+        "hi": "भौतिकी प्रयोगशाला में, पलायन वेग v_e = √(2GM/R) में M तथा R के मापन में त्रुटियाँ क्रमशः ±1% तथा ±2% हैं। v_e में प्रतिशत त्रुटि का अधिकतम मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "2.5%",
+          "hi": "2.5%"
+        },
+        {
+          "en": "3.5%",
+          "hi": "3.5%"
+        },
+        {
+          "en": "1.5%",
+          "hi": "1.5%"
+        },
+        {
+          "en": "1%",
+          "hi": "1%"
+        }
+      ]
+    },
+    {
+      "id": "physics-units-dimensions_Q118",
+      "difficulty": "Medium",
+      "topic": "Error Analysis",
+      "subtopic": "Error Propagation",
+      "question": {
+        "en": "During an experiment, using escape velocity v_e = √(2GM/R), the measured errors in M and R are ±2% and ±1% respectively. Find the maximum percentage error in v_e.",
+        "hi": "एक प्रयोग के दौरान, पलायन वेग v_e = √(2GM/R) में M तथा R के मापन में त्रुटियाँ क्रमशः ±2% तथा ±1% हैं। v_e में प्रतिशत त्रुटि का अधिकतम मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "1.5%",
+          "hi": "1.5%"
+        },
+        {
+          "en": "2.5%",
+          "hi": "2.5%"
+        },
+        {
+          "en": "3.5%",
+          "hi": "3.5%"
+        },
+        {
+          "en": "1%",
+          "hi": "1%"
+        }
+      ]
+    },
+    {
+      "id": "physics-units-dimensions_Q119",
+      "difficulty": "Medium",
+      "topic": "Error Analysis",
+      "subtopic": "Error Propagation",
+      "question": {
+        "en": "In precision metrology, using escape velocity v_e = √(2GM/R), the measured errors in M and R are ±1% and ±3% respectively. Find the maximum percentage error in v_e.",
+        "hi": "सटीक मापन में, पलायन वेग v_e = √(2GM/R) में M तथा R के मापन में त्रुटियाँ क्रमशः ±1% तथा ±3% हैं। v_e में प्रतिशत त्रुटि का अधिकतम मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "3%",
+          "hi": "3%"
+        },
+        {
+          "en": "4%",
+          "hi": "4%"
+        },
+        {
+          "en": "1.5%",
+          "hi": "1.5%"
+        },
+        {
+          "en": "2%",
+          "hi": "2%"
+        }
+      ]
+    },
+    {
+      "id": "physics-units-dimensions_Q120",
+      "difficulty": "Hard",
+      "topic": "Error Analysis",
+      "subtopic": "Error Propagation",
+      "question": {
+        "en": "For a laboratory setup, using escape velocity v_e = √(2GM/R), the measured errors in M and R are ±3% and ±2% respectively. Find the maximum percentage error in v_e.",
+        "hi": "प्रयोगशाला व्यवस्था में, पलायन वेग v_e = √(2GM/R) में M तथा R के मापन में त्रुटियाँ क्रमशः ±3% तथा ±2% हैं। v_e में प्रतिशत त्रुटि का अधिकतम मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "2.5%",
+          "hi": "2.5%"
+        },
+        {
+          "en": "3.5%",
+          "hi": "3.5%"
+        },
+        {
+          "en": "4.5%",
+          "hi": "4.5%"
+        },
+        {
+          "en": "2%",
+          "hi": "2%"
+        }
+      ]
+    },
+    {
+      "id": "physics-units-dimensions_Q121",
+      "difficulty": "Hard",
+      "topic": "Error Analysis",
+      "subtopic": "Error Propagation",
+      "question": {
+        "en": "In a JEE practical, using escape velocity v_e = √(2GM/R), the measured errors in M and R are ±2% and ±3% respectively. Find the maximum percentage error in v_e.",
+        "hi": "JEE प्रैक्टिकल में, पलायन वेग v_e = √(2GM/R) में M तथा R के मापन में त्रुटियाँ क्रमशः ±2% तथा ±3% हैं। v_e में प्रतिशत त्रुटि का अधिकतम मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "3.5%",
+          "hi": "3.5%"
+        },
+        {
+          "en": "2.5%",
+          "hi": "2.5%"
+        },
+        {
+          "en": "4.5%",
+          "hi": "4.5%"
+        },
+        {
+          "en": "2%",
+          "hi": "2%"
+        }
+      ]
+    },
+    {
+      "id": "physics-units-dimensions_Q122",
+      "difficulty": "Hard",
+      "topic": "Error Analysis",
+      "subtopic": "Error Propagation",
+      "question": {
+        "en": "While calibrating, using escape velocity v_e = √(2GM/R), the measured errors in M and R are ±4% and ±1% respectively. Find the maximum percentage error in v_e.",
+        "hi": "अंशांकन के समय, पलायन वेग v_e = √(2GM/R) में M तथा R के मापन में त्रुटियाँ क्रमशः ±4% तथा ±1% हैं। v_e में प्रतिशत त्रुटि का अधिकतम मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "3.5%",
+          "hi": "3.5%"
+        },
+        {
+          "en": "2.5%",
+          "hi": "2.5%"
+        },
+        {
+          "en": "4.5%",
+          "hi": "4.5%"
+        },
+        {
+          "en": "2%",
+          "hi": "2%"
+        }
+      ]
+    },
+    {
+      "id": "physics-units-dimensions_Q123",
+      "difficulty": "Medium",
+      "topic": "Error Analysis",
+      "subtopic": "Error Propagation",
+      "question": {
+        "en": "In a physics lab, using Poiseuille flow Q = π P r⁴ / (8 η L), the measured errors in P and r are ±1% and ±2% respectively. Find the maximum percentage error from P and r.",
+        "hi": "भौतिकी प्रयोगशाला में, पॉज़ेइ प्रवाह Q = π P r⁴ / (8 η L) में P तथा r के मापन में त्रुटियाँ क्रमशः ±1% तथा ±2% हैं। P और r से प्रतिशत त्रुटि का अधिकतम मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "10%",
+          "hi": "10%"
+        },
+        {
+          "en": "11%",
+          "hi": "11%"
+        },
+        {
+          "en": "9%",
+          "hi": "9%"
+        },
+        {
+          "en": "8.5%",
+          "hi": "8.5%"
+        }
+      ]
+    },
+    {
+      "id": "physics-units-dimensions_Q124",
+      "difficulty": "Medium",
+      "topic": "Error Analysis",
+      "subtopic": "Error Propagation",
+      "question": {
+        "en": "During an experiment, using Poiseuille flow Q = π P r⁴ / (8 η L), the measured errors in P and r are ±2% and ±1% respectively. Find the maximum percentage error from P and r.",
+        "hi": "एक प्रयोग के दौरान, पॉज़ेइ प्रवाह Q = π P r⁴ / (8 η L) में P तथा r के मापन में त्रुटियाँ क्रमशः ±2% तथा ±1% हैं। P और r से प्रतिशत त्रुटि का अधिकतम मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "7%",
+          "hi": "7%"
+        },
+        {
+          "en": "8%",
+          "hi": "8%"
+        },
+        {
+          "en": "6%",
+          "hi": "6%"
+        },
+        {
+          "en": "5.5%",
+          "hi": "5.5%"
+        }
+      ]
+    },
+    {
+      "id": "physics-units-dimensions_Q125",
+      "difficulty": "Medium",
+      "topic": "Error Analysis",
+      "subtopic": "Error Propagation",
+      "question": {
+        "en": "In precision metrology, using Poiseuille flow Q = π P r⁴ / (8 η L), the measured errors in P and r are ±1% and ±3% respectively. Find the maximum percentage error from P and r.",
+        "hi": "सटीक मापन में, पॉज़ेइ प्रवाह Q = π P r⁴ / (8 η L) में P तथा r के मापन में त्रुटियाँ क्रमशः ±1% तथा ±3% हैं। P और r से प्रतिशत त्रुटि का अधिकतम मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "14%",
+          "hi": "14%"
+        },
+        {
+          "en": "15%",
+          "hi": "15%"
+        },
+        {
+          "en": "12.5%",
+          "hi": "12.5%"
+        },
+        {
+          "en": "13%",
+          "hi": "13%"
+        }
+      ]
+    },
+    {
+      "id": "physics-units-dimensions_Q126",
+      "difficulty": "Hard",
+      "topic": "Error Analysis",
+      "subtopic": "Error Propagation",
+      "question": {
+        "en": "For a laboratory setup, using Poiseuille flow Q = π P r⁴ / (8 η L), the measured errors in P and r are ±3% and ±2% respectively. Find the maximum percentage error from P and r.",
+        "hi": "प्रयोगशाला व्यवस्था में, पॉज़ेइ प्रवाह Q = π P r⁴ / (8 η L) में P तथा r के मापन में त्रुटियाँ क्रमशः ±3% तथा ±2% हैं। P और r से प्रतिशत त्रुटि का अधिकतम मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "12%",
+          "hi": "12%"
+        },
+        {
+          "en": "13%",
+          "hi": "13%"
+        },
+        {
+          "en": "11%",
+          "hi": "11%"
+        },
+        {
+          "en": "10.5%",
+          "hi": "10.5%"
+        }
+      ]
+    },
+    {
+      "id": "physics-units-dimensions_Q127",
+      "difficulty": "Hard",
+      "topic": "Error Analysis",
+      "subtopic": "Error Propagation",
+      "question": {
+        "en": "In a JEE practical, using Poiseuille flow Q = π P r⁴ / (8 η L), the measured errors in P and r are ±2% and ±3% respectively. Find the maximum percentage error from P and r.",
+        "hi": "JEE प्रैक्टिकल में, पॉज़ेइ प्रवाह Q = π P r⁴ / (8 η L) में P तथा r के मापन में त्रुटियाँ क्रमशः ±2% तथा ±3% हैं। P और r से प्रतिशत त्रुटि का अधिकतम मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "14%",
+          "hi": "14%"
+        },
+        {
+          "en": "15%",
+          "hi": "15%"
+        },
+        {
+          "en": "16%",
+          "hi": "16%"
+        },
+        {
+          "en": "13.5%",
+          "hi": "13.5%"
+        }
+      ]
+    },
+    {
+      "id": "physics-units-dimensions_Q128",
+      "difficulty": "Hard",
+      "topic": "Error Analysis",
+      "subtopic": "Error Propagation",
+      "question": {
+        "en": "While calibrating, using Poiseuille flow Q = π P r⁴ / (8 η L), the measured errors in P and r are ±4% and ±1% respectively. Find the maximum percentage error from P and r.",
+        "hi": "अंशांकन के समय, पॉज़ेइ प्रवाह Q = π P r⁴ / (8 η L) में P तथा r के मापन में त्रुटियाँ क्रमशः ±4% तथा ±1% हैं। P और r से प्रतिशत त्रुटि का अधिकतम मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "8%",
+          "hi": "8%"
+        },
+        {
+          "en": "9%",
+          "hi": "9%"
+        },
+        {
+          "en": "10%",
+          "hi": "10%"
+        },
+        {
+          "en": "7.5%",
+          "hi": "7.5%"
+        }
+      ]
+    },
+    {
+      "id": "physics-units-dimensions_Q129",
+      "difficulty": "Medium",
+      "topic": "Error Analysis",
+      "subtopic": "Error Propagation",
+      "question": {
+        "en": "In a physics lab, using Stefan radiation P = σ A T⁴, the measured errors in A and T are ±1% and ±2% respectively. Find the maximum percentage error in P.",
+        "hi": "भौतिकी प्रयोगशाला में, स्टीफन विकिरण P = σ A T⁴ में A तथा T के मापन में त्रुटियाँ क्रमशः ±1% तथा ±2% हैं। P में प्रतिशत त्रुटि का अधिकतम मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "9%",
+          "hi": "9%"
+        },
+        {
+          "en": "10%",
+          "hi": "10%"
+        },
+        {
+          "en": "11%",
+          "hi": "11%"
+        },
+        {
+          "en": "8.5%",
+          "hi": "8.5%"
+        }
+      ]
+    },
+    {
+      "id": "physics-units-dimensions_Q130",
+      "difficulty": "Medium",
+      "topic": "Error Analysis",
+      "subtopic": "Error Propagation",
+      "question": {
+        "en": "During an experiment, using Stefan radiation P = σ A T⁴, the measured errors in A and T are ±2% and ±1% respectively. Find the maximum percentage error in P.",
+        "hi": "एक प्रयोग के दौरान, स्टीफन विकिरण P = σ A T⁴ में A तथा T के मापन में त्रुटियाँ क्रमशः ±2% तथा ±1% हैं। P में प्रतिशत त्रुटि का अधिकतम मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "7%",
+          "hi": "7%"
+        },
+        {
+          "en": "8%",
+          "hi": "8%"
+        },
+        {
+          "en": "6%",
+          "hi": "6%"
+        },
+        {
+          "en": "5.5%",
+          "hi": "5.5%"
+        }
+      ]
+    },
+    {
+      "id": "physics-units-dimensions_Q131",
+      "difficulty": "Medium",
+      "topic": "Error Analysis",
+      "subtopic": "Error Propagation",
+      "question": {
+        "en": "In precision metrology, using Stefan radiation P = σ A T⁴, the measured errors in A and T are ±1% and ±3% respectively. Find the maximum percentage error in P.",
+        "hi": "सटीक मापन में, स्टीफन विकिरण P = σ A T⁴ में A तथा T के मापन में त्रुटियाँ क्रमशः ±1% तथा ±3% हैं। P में प्रतिशत त्रुटि का अधिकतम मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "14%",
+          "hi": "14%"
+        },
+        {
+          "en": "13%",
+          "hi": "13%"
+        },
+        {
+          "en": "15%",
+          "hi": "15%"
+        },
+        {
+          "en": "12.5%",
+          "hi": "12.5%"
+        }
+      ]
+    },
+    {
+      "id": "physics-units-dimensions_Q132",
+      "difficulty": "Hard",
+      "topic": "Error Analysis",
+      "subtopic": "Error Propagation",
+      "question": {
+        "en": "For a laboratory setup, using Stefan radiation P = σ A T⁴, the measured errors in A and T are ±3% and ±2% respectively. Find the maximum percentage error in P.",
+        "hi": "प्रयोगशाला व्यवस्था में, स्टीफन विकिरण P = σ A T⁴ में A तथा T के मापन में त्रुटियाँ क्रमशः ±3% तथा ±2% हैं। P में प्रतिशत त्रुटि का अधिकतम मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "11%",
+          "hi": "11%"
+        },
+        {
+          "en": "12%",
+          "hi": "12%"
+        },
+        {
+          "en": "13%",
+          "hi": "13%"
+        },
+        {
+          "en": "10.5%",
+          "hi": "10.5%"
+        }
+      ]
+    },
+    {
+      "id": "physics-units-dimensions_Q133",
+      "difficulty": "Hard",
+      "topic": "Error Analysis",
+      "subtopic": "Error Propagation",
+      "question": {
+        "en": "In a JEE practical, using Stefan radiation P = σ A T⁴, the measured errors in A and T are ±2% and ±3% respectively. Find the maximum percentage error in P.",
+        "hi": "JEE प्रैक्टिकल में, स्टीफन विकिरण P = σ A T⁴ में A तथा T के मापन में त्रुटियाँ क्रमशः ±2% तथा ±3% हैं। P में प्रतिशत त्रुटि का अधिकतम मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "15%",
+          "hi": "15%"
+        },
+        {
+          "en": "16%",
+          "hi": "16%"
+        },
+        {
+          "en": "14%",
+          "hi": "14%"
+        },
+        {
+          "en": "13.5%",
+          "hi": "13.5%"
+        }
+      ]
+    },
+    {
+      "id": "physics-units-dimensions_Q134",
+      "difficulty": "Hard",
+      "topic": "Error Analysis",
+      "subtopic": "Error Propagation",
+      "question": {
+        "en": "While calibrating, using Stefan radiation P = σ A T⁴, the measured errors in A and T are ±4% and ±1% respectively. Find the maximum percentage error in P.",
+        "hi": "अंशांकन के समय, स्टीफन विकिरण P = σ A T⁴ में A तथा T के मापन में त्रुटियाँ क्रमशः ±4% तथा ±1% हैं। P में प्रतिशत त्रुटि का अधिकतम मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "9%",
+          "hi": "9%"
+        },
+        {
+          "en": "10%",
+          "hi": "10%"
+        },
+        {
+          "en": "7.5%",
+          "hi": "7.5%"
+        },
+        {
+          "en": "8%",
+          "hi": "8%"
+        }
+      ]
+    },
+    {
+      "id": "physics-units-dimensions_Q135",
+      "difficulty": "Medium",
+      "topic": "Error Analysis",
+      "subtopic": "Error Propagation",
+      "question": {
+        "en": "In a physics lab, using angular momentum L = I ω, the measured errors in I and ω are ±1% and ±2% respectively. Find the maximum percentage error in L.",
+        "hi": "भौतिकी प्रयोगशाला में, कोणीय संवेग L = I ω में I तथा ω के मापन में त्रुटियाँ क्रमशः ±1% तथा ±2% हैं। L में प्रतिशत त्रुटि का अधिकतम मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "3%",
+          "hi": "3%"
+        },
+        {
+          "en": "4%",
+          "hi": "4%"
+        },
+        {
+          "en": "5%",
+          "hi": "5%"
+        },
+        {
+          "en": "2.5%",
+          "hi": "2.5%"
+        }
+      ]
+    },
+    {
+      "id": "physics-units-dimensions_Q136",
+      "difficulty": "Medium",
+      "topic": "Error Analysis",
+      "subtopic": "Error Propagation",
+      "question": {
+        "en": "During an experiment, using angular momentum L = I ω, the measured errors in I and ω are ±2% and ±1% respectively. Find the maximum percentage error in L.",
+        "hi": "एक प्रयोग के दौरान, कोणीय संवेग L = I ω में I तथा ω के मापन में त्रुटियाँ क्रमशः ±2% तथा ±1% हैं। L में प्रतिशत त्रुटि का अधिकतम मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "3%",
+          "hi": "3%"
+        },
+        {
+          "en": "4%",
+          "hi": "4%"
+        },
+        {
+          "en": "5%",
+          "hi": "5%"
+        },
+        {
+          "en": "2.5%",
+          "hi": "2.5%"
+        }
+      ]
+    },
+    {
+      "id": "physics-units-dimensions_Q137",
+      "difficulty": "Medium",
+      "topic": "Error Analysis",
+      "subtopic": "Error Propagation",
+      "question": {
+        "en": "In precision metrology, using angular momentum L = I ω, the measured errors in I and ω are ±1% and ±3% respectively. Find the maximum percentage error in L.",
+        "hi": "सटीक मापन में, कोणीय संवेग L = I ω में I तथा ω के मापन में त्रुटियाँ क्रमशः ±1% तथा ±3% हैं। L में प्रतिशत त्रुटि का अधिकतम मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "4%",
+          "hi": "4%"
+        },
+        {
+          "en": "5%",
+          "hi": "5%"
+        },
+        {
+          "en": "6%",
+          "hi": "6%"
+        },
+        {
+          "en": "3.5%",
+          "hi": "3.5%"
+        }
+      ]
+    },
+    {
+      "id": "physics-units-dimensions_Q138",
+      "difficulty": "Hard",
+      "topic": "Error Analysis",
+      "subtopic": "Error Propagation",
+      "question": {
+        "en": "For a laboratory setup, using angular momentum L = I ω, the measured errors in I and ω are ±3% and ±2% respectively. Find the maximum percentage error in L.",
+        "hi": "प्रयोगशाला व्यवस्था में, कोणीय संवेग L = I ω में I तथा ω के मापन में त्रुटियाँ क्रमशः ±3% तथा ±2% हैं। L में प्रतिशत त्रुटि का अधिकतम मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "5%",
+          "hi": "5%"
+        },
+        {
+          "en": "6%",
+          "hi": "6%"
+        },
+        {
+          "en": "7%",
+          "hi": "7%"
+        },
+        {
+          "en": "4.5%",
+          "hi": "4.5%"
+        }
+      ]
+    },
+    {
+      "id": "physics-units-dimensions_Q139",
+      "difficulty": "Hard",
+      "topic": "Error Analysis",
+      "subtopic": "Error Propagation",
+      "question": {
+        "en": "In a JEE practical, using angular momentum L = I ω, the measured errors in I and ω are ±2% and ±3% respectively. Find the maximum percentage error in L.",
+        "hi": "JEE प्रैक्टिकल में, कोणीय संवेग L = I ω में I तथा ω के मापन में त्रुटियाँ क्रमशः ±2% तथा ±3% हैं। L में प्रतिशत त्रुटि का अधिकतम मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "5%",
+          "hi": "5%"
+        },
+        {
+          "en": "6%",
+          "hi": "6%"
+        },
+        {
+          "en": "7%",
+          "hi": "7%"
+        },
+        {
+          "en": "4.5%",
+          "hi": "4.5%"
+        }
+      ]
+    },
+    {
+      "id": "physics-units-dimensions_Q140",
+      "difficulty": "Hard",
+      "topic": "Error Analysis",
+      "subtopic": "Error Propagation",
+      "question": {
+        "en": "While calibrating, using angular momentum L = I ω, the measured errors in I and ω are ±4% and ±1% respectively. Find the maximum percentage error in L.",
+        "hi": "अंशांकन के समय, कोणीय संवेग L = I ω में I तथा ω के मापन में त्रुटियाँ क्रमशः ±4% तथा ±1% हैं। L में प्रतिशत त्रुटि का अधिकतम मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "6%",
+          "hi": "6%"
+        },
+        {
+          "en": "5%",
+          "hi": "5%"
+        },
+        {
+          "en": "7%",
+          "hi": "7%"
+        },
+        {
+          "en": "4.5%",
+          "hi": "4.5%"
+        }
+      ]
+    },
+    {
+      "id": "physics-units-dimensions_Q141",
+      "difficulty": "Medium",
+      "topic": "Error Analysis",
+      "subtopic": "Error Propagation",
+      "question": {
+        "en": "In a physics lab, using de Broglie wavelength λ = h / √(2mK), the measured errors in m and K are ±1% and ±2% respectively. Find the maximum percentage error in λ.",
+        "hi": "भौतिकी प्रयोगशाला में, डी-ब्रॉग्ली तरंगदैर्ध्य λ = h / √(2mK) में m तथा K के मापन में त्रुटियाँ क्रमशः ±1% तथा ±2% हैं। λ में प्रतिशत त्रुटि का अधिकतम मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "1.5%",
+          "hi": "1.5%"
+        },
+        {
+          "en": "2.5%",
+          "hi": "2.5%"
+        },
+        {
+          "en": "3.5%",
+          "hi": "3.5%"
+        },
+        {
+          "en": "1%",
+          "hi": "1%"
+        }
+      ]
+    },
+    {
+      "id": "physics-units-dimensions_Q142",
+      "difficulty": "Medium",
+      "topic": "Error Analysis",
+      "subtopic": "Error Propagation",
+      "question": {
+        "en": "During an experiment, using de Broglie wavelength λ = h / √(2mK), the measured errors in m and K are ±2% and ±1% respectively. Find the maximum percentage error in λ.",
+        "hi": "एक प्रयोग के दौरान, डी-ब्रॉग्ली तरंगदैर्ध्य λ = h / √(2mK) में m तथा K के मापन में त्रुटियाँ क्रमशः ±2% तथा ±1% हैं। λ में प्रतिशत त्रुटि का अधिकतम मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "2.5%",
+          "hi": "2.5%"
+        },
+        {
+          "en": "3.5%",
+          "hi": "3.5%"
+        },
+        {
+          "en": "1%",
+          "hi": "1%"
+        },
+        {
+          "en": "1.5%",
+          "hi": "1.5%"
+        }
+      ]
+    },
+    {
+      "id": "physics-units-dimensions_Q143",
+      "difficulty": "Medium",
+      "topic": "Error Analysis",
+      "subtopic": "Error Propagation",
+      "question": {
+        "en": "In precision metrology, using de Broglie wavelength λ = h / √(2mK), the measured errors in m and K are ±1% and ±3% respectively. Find the maximum percentage error in λ.",
+        "hi": "सटीक मापन में, डी-ब्रॉग्ली तरंगदैर्ध्य λ = h / √(2mK) में m तथा K के मापन में त्रुटियाँ क्रमशः ±1% तथा ±3% हैं। λ में प्रतिशत त्रुटि का अधिकतम मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "3%",
+          "hi": "3%"
+        },
+        {
+          "en": "2%",
+          "hi": "2%"
+        },
+        {
+          "en": "4%",
+          "hi": "4%"
+        },
+        {
+          "en": "1.5%",
+          "hi": "1.5%"
+        }
+      ]
+    },
+    {
+      "id": "physics-units-dimensions_Q144",
+      "difficulty": "Hard",
+      "topic": "Error Analysis",
+      "subtopic": "Error Propagation",
+      "question": {
+        "en": "For a laboratory setup, using de Broglie wavelength λ = h / √(2mK), the measured errors in m and K are ±3% and ±2% respectively. Find the maximum percentage error in λ.",
+        "hi": "प्रयोगशाला व्यवस्था में, डी-ब्रॉग्ली तरंगदैर्ध्य λ = h / √(2mK) में m तथा K के मापन में त्रुटियाँ क्रमशः ±3% तथा ±2% हैं। λ में प्रतिशत त्रुटि का अधिकतम मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "3.5%",
+          "hi": "3.5%"
+        },
+        {
+          "en": "4.5%",
+          "hi": "4.5%"
+        },
+        {
+          "en": "2.5%",
+          "hi": "2.5%"
+        },
+        {
+          "en": "2%",
+          "hi": "2%"
+        }
+      ]
+    },
+    {
+      "id": "physics-units-dimensions_Q145",
+      "difficulty": "Hard",
+      "topic": "Error Analysis",
+      "subtopic": "Error Propagation",
+      "question": {
+        "en": "In a JEE practical, using de Broglie wavelength λ = h / √(2mK), the measured errors in m and K are ±2% and ±3% respectively. Find the maximum percentage error in λ.",
+        "hi": "JEE प्रैक्टिकल में, डी-ब्रॉग्ली तरंगदैर्ध्य λ = h / √(2mK) में m तथा K के मापन में त्रुटियाँ क्रमशः ±2% तथा ±3% हैं। λ में प्रतिशत त्रुटि का अधिकतम मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "3.5%",
+          "hi": "3.5%"
+        },
+        {
+          "en": "4.5%",
+          "hi": "4.5%"
+        },
+        {
+          "en": "2%",
+          "hi": "2%"
+        },
+        {
+          "en": "2.5%",
+          "hi": "2.5%"
+        }
+      ]
+    },
+    {
+      "id": "physics-units-dimensions_Q146",
+      "difficulty": "Hard",
+      "topic": "Error Analysis",
+      "subtopic": "Error Propagation",
+      "question": {
+        "en": "While calibrating, using de Broglie wavelength λ = h / √(2mK), the measured errors in m and K are ±4% and ±1% respectively. Find the maximum percentage error in λ.",
+        "hi": "अंशांकन के समय, डी-ब्रॉग्ली तरंगदैर्ध्य λ = h / √(2mK) में m तथा K के मापन में त्रुटियाँ क्रमशः ±4% तथा ±1% हैं। λ में प्रतिशत त्रुटि का अधिकतम मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "3.5%",
+          "hi": "3.5%"
+        },
+        {
+          "en": "4.5%",
+          "hi": "4.5%"
+        },
+        {
+          "en": "2%",
+          "hi": "2%"
+        },
+        {
+          "en": "2.5%",
+          "hi": "2.5%"
+        }
+      ]
+    },
+    {
+      "id": "physics-units-dimensions_Q147",
+      "difficulty": "Medium",
+      "topic": "Error Analysis",
+      "subtopic": "Error Propagation",
+      "question": {
+        "en": "In a physics lab, using ideal gas speed v_rms = √(3RT/M), the measured errors in T and M are ±1% and ±2% respectively. Find the maximum percentage error in v_rms.",
+        "hi": "भौतिकी प्रयोगशाला में, आदर्श गैस चाल v_rms = √(3RT/M) में T तथा M के मापन में त्रुटियाँ क्रमशः ±1% तथा ±2% हैं। v_rms में प्रतिशत त्रुटि का अधिकतम मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "1.5%",
+          "hi": "1.5%"
+        },
+        {
+          "en": "2.5%",
+          "hi": "2.5%"
+        },
+        {
+          "en": "3.5%",
+          "hi": "3.5%"
+        },
+        {
+          "en": "1%",
+          "hi": "1%"
+        }
+      ]
+    },
+    {
+      "id": "physics-units-dimensions_Q148",
+      "difficulty": "Medium",
+      "topic": "Error Analysis",
+      "subtopic": "Error Propagation",
+      "question": {
+        "en": "During an experiment, using ideal gas speed v_rms = √(3RT/M), the measured errors in T and M are ±2% and ±1% respectively. Find the maximum percentage error in v_rms.",
+        "hi": "एक प्रयोग के दौरान, आदर्श गैस चाल v_rms = √(3RT/M) में T तथा M के मापन में त्रुटियाँ क्रमशः ±2% तथा ±1% हैं। v_rms में प्रतिशत त्रुटि का अधिकतम मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "2.5%",
+          "hi": "2.5%"
+        },
+        {
+          "en": "1.5%",
+          "hi": "1.5%"
+        },
+        {
+          "en": "3.5%",
+          "hi": "3.5%"
+        },
+        {
+          "en": "1%",
+          "hi": "1%"
+        }
+      ]
+    },
+    {
+      "id": "physics-units-dimensions_Q149",
+      "difficulty": "Medium",
+      "topic": "Error Analysis",
+      "subtopic": "Error Propagation",
+      "question": {
+        "en": "In precision metrology, using ideal gas speed v_rms = √(3RT/M), the measured errors in T and M are ±1% and ±3% respectively. Find the maximum percentage error in v_rms.",
+        "hi": "सटीक मापन में, आदर्श गैस चाल v_rms = √(3RT/M) में T तथा M के मापन में त्रुटियाँ क्रमशः ±1% तथा ±3% हैं। v_rms में प्रतिशत त्रुटि का अधिकतम मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "3%",
+          "hi": "3%"
+        },
+        {
+          "en": "4%",
+          "hi": "4%"
+        },
+        {
+          "en": "2%",
+          "hi": "2%"
+        },
+        {
+          "en": "1.5%",
+          "hi": "1.5%"
+        }
+      ]
+    },
+    {
+      "id": "physics-units-dimensions_Q150",
+      "difficulty": "Hard",
+      "topic": "Error Analysis",
+      "subtopic": "Error Propagation",
+      "question": {
+        "en": "For a laboratory setup, using ideal gas speed v_rms = √(3RT/M), the measured errors in T and M are ±3% and ±2% respectively. Find the maximum percentage error in v_rms.",
+        "hi": "प्रयोगशाला व्यवस्था में, आदर्श गैस चाल v_rms = √(3RT/M) में T तथा M के मापन में त्रुटियाँ क्रमशः ±3% तथा ±2% हैं। v_rms में प्रतिशत त्रुटि का अधिकतम मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "3.5%",
+          "hi": "3.5%"
+        },
+        {
+          "en": "2.5%",
+          "hi": "2.5%"
+        },
+        {
+          "en": "4.5%",
+          "hi": "4.5%"
+        },
+        {
+          "en": "2%",
+          "hi": "2%"
+        }
+      ]
+    },
+    {
+      "id": "physics-units-dimensions_Q151",
+      "difficulty": "Very Hard",
+      "question": {
+        "en": "In a Vernier caliper, 10 Vernier scale divisions coincide with 9 main scale divisions (1 MSD = 1 mm). While measuring a cylinder's diameter, the main scale reads 12 mm and the 4th Vernier division coincides with a main scale mark (zero error = 0). Find the diameter.",
+        "hi": "एक वर्नियर कैलिपर्स में 10 वर्नियर पैमाने के भाग, 9 मुख्य पैमाने के भागों से संपाती हैं (1 MSD = 1 mm)। एक बेलन का व्यास मापते समय मुख्य पैमाना 12 mm तथा 4वाँ वर्नियर भाग संपाती है (शून्यांक त्रुटि = 0)। व्यास ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "12.3 mm",
+          "hi": "12.3 mm"
+        },
+        {
+          "en": "12.4 mm",
+          "hi": "12.4 mm"
+        },
+        {
+          "en": "12.9 mm",
+          "hi": "12.9 mm"
+        },
+        {
+          "en": "12.5 mm",
+          "hi": "12.5 mm"
+        }
+      ]
+    },
+    {
+      "id": "physics-units-dimensions_Q152",
+      "difficulty": "Very Hard",
+      "question": {
+        "en": "The speed v of capillary ripples on a liquid surface depends on surface tension S, density ρ, and wavelength λ as v ∝ S^a ρ^b λ^c. Determine (a, b, c).",
+        "hi": "द्रव पृष्ठ पर केशिकीय तरंगों की चाल v, पृष्ठ तनाव S, घनत्व ρ और तरंगदैर्घ्य λ पर v ∝ S^a ρ^b λ^c के रूप में निर्भर करती है। (a, b, c) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "(1, −1/2, −1/2)",
+          "hi": "(1, −1/2, −1/2)"
+        },
+        {
+          "en": "(−1/2, 1/2, 1/2)",
+          "hi": "(−1/2, 1/2, 1/2)"
+        },
+        {
+          "en": "(1/2, 1/2, −1/2)",
+          "hi": "(1/2, 1/2, −1/2)"
+        },
+        {
+          "en": "(1/2, −1/2, −1/2)",
+          "hi": "(1/2, −1/2, −1/2)"
+        }
+      ]
+    },
+    {
+      "id": "physics-units-dimensions_Q153",
+      "difficulty": "Pro Max",
+      "topic": "Error Analysis",
+      "subtopic": "Multi-Variable Sensor Scaling",
+      "question": {
+        "en": "For sensor model alpha obeying Z = A^1 B^1 / C^1, if percentage uncertainties in A, B, and C are 1%, 2%, and 3% respectively, find the maximum percentage uncertainty in Z.",
+        "hi": "संवेदक मॉडल alpha (Z = A^1 B^1 / C^1) के लिए यदि A, B और C में प्रतिशत अनिश्चितताएँ क्रमशः 1%, 2% और 3% हैं, तो Z में अधिकतम प्रतिशत अनिश्चितता ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "7%",
+          "hi": "7%"
+        },
+        {
+          "en": "6%",
+          "hi": "6%"
+        },
+        {
+          "en": "8%",
+          "hi": "8%"
+        },
+        {
+          "en": "5%",
+          "hi": "5%"
+        }
+      ]
+    },
+    {
+      "id": "physics-units-dimensions_Q154",
+      "difficulty": "Hard",
+      "topic": "Error Analysis",
+      "subtopic": "Error Propagation",
+      "question": {
+        "en": "In a JEE practical, using ideal gas speed v_rms = √(3RT/M), the measured errors in T and M are ±2% and ±3% respectively. Find the maximum percentage error in v_rms.",
+        "hi": "JEE प्रैक्टिकल में, आदर्श गैस चाल v_rms = √(3RT/M) में T तथा M के मापन में त्रुटियाँ क्रमशः ±2% तथा ±3% हैं। v_rms में प्रतिशत त्रुटि का अधिकतम मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "3.5%",
+          "hi": "3.5%"
+        },
+        {
+          "en": "2.5%",
+          "hi": "2.5%"
+        },
+        {
+          "en": "4.5%",
+          "hi": "4.5%"
+        },
+        {
+          "en": "2%",
+          "hi": "2%"
+        }
+      ]
+    },
+    {
+      "id": "physics-units-dimensions_Q155",
+      "difficulty": "Hard",
+      "topic": "Error Analysis",
+      "subtopic": "Multi-Variable Sensor Scaling",
+      "question": {
+        "en": "For sensor model beta obeying Z = A^2 B^1 / C^1, if percentage uncertainties in A, B, and C are 1%, 2%, and 3% respectively, find the maximum percentage uncertainty in Z.",
+        "hi": "संवेदक मॉडल beta (Z = A^2 B^1 / C^1) के लिए यदि A, B और C में प्रतिशत अनिश्चितताएँ क्रमशः 1%, 2% और 3% हैं, तो Z में अधिकतम प्रतिशत अनिश्चितता ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "8%",
+          "hi": "8%"
+        },
+        {
+          "en": "9%",
+          "hi": "9%"
+        },
+        {
+          "en": "6%",
+          "hi": "6%"
+        },
+        {
+          "en": "7%",
+          "hi": "7%"
+        }
+      ]
+    },
+    {
+      "id": "physics-units-dimensions_Q156",
+      "difficulty": "Hard",
+      "topic": "Error Analysis",
+      "subtopic": "Error Propagation",
+      "question": {
+        "en": "While calibrating, using ideal gas speed v_rms = √(3RT/M), the measured errors in T and M are ±4% and ±1% respectively. Find the maximum percentage error in v_rms.",
+        "hi": "अंशांकन के समय, आदर्श गैस चाल v_rms = √(3RT/M) में T तथा M के मापन में त्रुटियाँ क्रमशः ±4% तथा ±1% हैं। v_rms में प्रतिशत त्रुटि का अधिकतम मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "3.5%",
+          "hi": "3.5%"
+        },
+        {
+          "en": "2.5%",
+          "hi": "2.5%"
+        },
+        {
+          "en": "4.5%",
+          "hi": "4.5%"
+        },
+        {
+          "en": "2%",
+          "hi": "2%"
+        }
+      ]
+    },
+    {
+      "id": "physics-units-dimensions_Q157",
+      "difficulty": "Hard",
+      "topic": "Error Analysis",
+      "subtopic": "Multi-Variable Sensor Scaling",
+      "question": {
+        "en": "For sensor model gamma obeying Z = A^3 B^1 / C^1, if percentage uncertainties in A, B, and C are 1%, 2%, and 3% respectively, find the maximum percentage uncertainty in Z.",
+        "hi": "संवेदक मॉडल gamma (Z = A^3 B^1 / C^1) के लिए यदि A, B और C में प्रतिशत अनिश्चितताएँ क्रमशः 1%, 2% और 3% हैं, तो Z में अधिकतम प्रतिशत अनिश्चितता ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "9%",
+          "hi": "9%"
+        },
+        {
+          "en": "8%",
+          "hi": "8%"
+        },
+        {
+          "en": "10%",
+          "hi": "10%"
+        },
+        {
+          "en": "7%",
+          "hi": "7%"
+        }
+      ]
+    },
+    {
+      "id": "physics-units-dimensions_Q158",
+      "difficulty": "Hard",
+      "topic": "Dimensional Analysis",
+      "subtopic": "Principle of Homogeneity",
+      "question": {
+        "en": "In the dimensionally consistent physical equation v = α t + β / (γ + t), find the dimensions of α and β.",
+        "hi": "विमीय रूप से संगत समीकरण v = α t + β / (γ + t) में (v, वेग और t, समय), α तथा β की विमा ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "[L T⁻¹] and [L T]",
+          "hi": "[L T⁻¹] और [L T]"
+        },
+        {
+          "en": "[L T⁻²] and [L T⁻¹]",
+          "hi": "[L T⁻²] और [L T⁻¹]"
+        },
+        {
+          "en": "[L T⁻³] and [L]",
+          "hi": "[L T⁻³] और [L]"
+        },
+        {
+          "en": "[L T⁻²] and [L]",
+          "hi": "[L T⁻²] और [L]"
+        }
+      ]
+    },
+    {
+      "id": "physics-units-dimensions_Q159",
+      "difficulty": "Pro Max",
+      "topic": "Error Analysis",
+      "subtopic": "Multi-Variable Sensor Scaling",
+      "question": {
+        "en": "For sensor model delta obeying Z = A^1 B^2 / C^1, if percentage uncertainties in A, B, and C are 1%, 2%, and 3% respectively, find the maximum percentage uncertainty in Z.",
+        "hi": "संवेदक मॉडल delta (Z = A^1 B^2 / C^1) के लिए यदि A, B और C में प्रतिशत अनिश्चितताएँ क्रमशः 1%, 2% और 3% हैं, तो Z में अधिकतम प्रतिशत अनिश्चितता ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "8%",
+          "hi": "8%"
+        },
+        {
+          "en": "9%",
+          "hi": "9%"
+        },
+        {
+          "en": "10%",
+          "hi": "10%"
+        },
+        {
+          "en": "7%",
+          "hi": "7%"
+        }
+      ]
+    },
+    {
+      "id": "physics-units-dimensions_Q160",
+      "difficulty": "Hard",
+      "topic": "Dimensional Analysis",
+      "subtopic": "Principle of Homogeneity",
+      "question": {
+        "en": "In the dimensionally consistent physical equation P = a e^(−b x / (k_B T)), find the dimensions of b.",
+        "hi": "विमीय रूप से संगत समीकरण P = a e^(−b x / (k_B T)) में (P, दाब; x, दूरी; k_B T, ऊर्जा), b की विमा ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "[M L² T⁻²]",
+          "hi": "[M L² T⁻²]"
+        },
+        {
+          "en": "[M L⁰ T⁻²]",
+          "hi": "[M L⁰ T⁻²]"
+        },
+        {
+          "en": "[M L T⁻²]",
+          "hi": "[M L T⁻²]"
+        },
+        {
+          "en": "[M⁻¹ L⁻¹ T²]",
+          "hi": "[M⁻¹ L⁻¹ T²]"
+        }
+      ]
+    },
+    {
+      "id": "physics-units-dimensions_Q161",
+      "difficulty": "Hard",
+      "topic": "Error Analysis",
+      "subtopic": "Multi-Variable Sensor Scaling",
+      "question": {
+        "en": "For sensor model epsilon obeying Z = A^2 B^2 / C^1, if percentage uncertainties in A, B, and C are 1%, 2%, and 3% respectively, find the maximum percentage uncertainty in Z.",
+        "hi": "संवेदक मॉडल epsilon (Z = A^2 B^2 / C^1) के लिए यदि A, B और C में प्रतिशत अनिश्चितताएँ क्रमशः 1%, 2% और 3% हैं, तो Z में अधिकतम प्रतिशत अनिश्चितता ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "10%",
+          "hi": "10%"
+        },
+        {
+          "en": "11%",
+          "hi": "11%"
+        },
+        {
+          "en": "8%",
+          "hi": "8%"
+        },
+        {
+          "en": "9%",
+          "hi": "9%"
+        }
+      ]
+    },
+    {
+      "id": "physics-units-dimensions_Q162",
+      "difficulty": "Hard",
+      "topic": "Dimensional Analysis",
+      "subtopic": "Principle of Homogeneity",
+      "question": {
+        "en": "In the dimensionally consistent physical equation y = A sin(ω t − k x + φ), find the dimensions of ω / k.",
+        "hi": "विमीय रूप से संगत समीकरण y = A sin(ω t − k x + φ) में (y, विस्थापन; t, समय; x, दूरी), ω / k की विमा ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "[L⁻¹ T]",
+          "hi": "[L⁻¹ T]"
+        },
+        {
+          "en": "[L T⁻²]",
+          "hi": "[L T⁻²]"
+        },
+        {
+          "en": "[L⁰ T⁻¹]",
+          "hi": "[L⁰ T⁻¹]"
+        },
+        {
+          "en": "[L T⁻¹]",
+          "hi": "[L T⁻¹]"
+        }
+      ]
+    },
+    {
+      "id": "physics-units-dimensions_Q163",
+      "difficulty": "Hard",
+      "topic": "Error Analysis",
+      "subtopic": "Multi-Variable Sensor Scaling",
+      "question": {
+        "en": "For sensor model zeta obeying Z = A^3 B^2 / C^1, if percentage uncertainties in A, B, and C are 1%, 2%, and 3% respectively, find the maximum percentage uncertainty in Z.",
+        "hi": "संवेदक मॉडल zeta (Z = A^3 B^2 / C^1) के लिए यदि A, B और C में प्रतिशत अनिश्चितताएँ क्रमशः 1%, 2% और 3% हैं, तो Z में अधिकतम प्रतिशत अनिश्चितता ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "10%",
+          "hi": "10%"
+        },
+        {
+          "en": "11%",
+          "hi": "11%"
+        },
+        {
+          "en": "12%",
+          "hi": "12%"
+        },
+        {
+          "en": "9%",
+          "hi": "9%"
+        }
+      ]
+    },
+    {
+      "id": "physics-units-dimensions_Q164",
+      "difficulty": "Hard",
+      "topic": "Dimensional Analysis",
+      "subtopic": "Principle of Homogeneity",
+      "question": {
+        "en": "In the dimensionally consistent physical equation F = a √x + b t², find the dimensions of a / b.",
+        "hi": "विमीय रूप से संगत समीकरण F = a √x + b t² में (F, बल; x, दूरी; t, समय), a / b की विमा ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "[L¹/² T⁻²]",
+          "hi": "[L¹/² T⁻²]"
+        },
+        {
+          "en": "[L⁻¹/² T²]",
+          "hi": "[L⁻¹/² T²]"
+        },
+        {
+          "en": "[L⁻¹/² T⁻²]",
+          "hi": "[L⁻¹/² T⁻²]"
+        },
+        {
+          "en": "[L T²]",
+          "hi": "[L T²]"
+        }
+      ]
+    },
+    {
+      "id": "physics-units-dimensions_Q165",
+      "difficulty": "Pro Max",
+      "topic": "Error Analysis",
+      "subtopic": "Multi-Variable Sensor Scaling",
+      "question": {
+        "en": "For sensor model eta obeying Z = A^1 B^3 / C^1, if percentage uncertainties in A, B, and C are 1%, 2%, and 3% respectively, find the maximum percentage uncertainty in Z.",
+        "hi": "संवेदक मॉडल eta (Z = A^1 B^3 / C^1) के लिए यदि A, B और C में प्रतिशत अनिश्चितताएँ क्रमशः 1%, 2% और 3% हैं, तो Z में अधिकतम प्रतिशत अनिश्चितता ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "10%",
+          "hi": "10%"
+        },
+        {
+          "en": "11%",
+          "hi": "11%"
+        },
+        {
+          "en": "12%",
+          "hi": "12%"
+        },
+        {
+          "en": "9%",
+          "hi": "9%"
+        }
+      ]
+    },
+    {
+      "id": "physics-units-dimensions_Q166",
+      "difficulty": "Hard",
+      "topic": "Dimensional Analysis",
+      "subtopic": "Principle of Homogeneity",
+      "question": {
+        "en": "In the dimensionally consistent physical equation U = A √x / (x + B), find the dimensions of A · B.",
+        "hi": "विमीय रूप से संगत समीकरण U = A √x / (x + B) में (U, स्थितिज ऊर्जा; x, दूरी), A · B की विमा ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "[M L³/² T⁻²]",
+          "hi": "[M L³/² T⁻²]"
+        },
+        {
+          "en": "[M L² T⁻²]",
+          "hi": "[M L² T⁻²]"
+        },
+        {
+          "en": "[M L⁷/² T⁻²]",
+          "hi": "[M L⁷/² T⁻²]"
+        },
+        {
+          "en": "[M L⁵/² T⁻²]",
+          "hi": "[M L⁵/² T⁻²]"
+        }
+      ]
+    },
+    {
+      "id": "physics-units-dimensions_Q167",
+      "difficulty": "Hard",
+      "topic": "Error Analysis",
+      "subtopic": "Multi-Variable Sensor Scaling",
+      "question": {
+        "en": "For sensor model theta obeying Z = A^2 B^3 / C^1, if percentage uncertainties in A, B, and C are 1%, 2%, and 3% respectively, find the maximum percentage uncertainty in Z.",
+        "hi": "संवेदक मॉडल theta (Z = A^2 B^3 / C^1) के लिए यदि A, B और C में प्रतिशत अनिश्चितताएँ क्रमशः 1%, 2% और 3% हैं, तो Z में अधिकतम प्रतिशत अनिश्चितता ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "11%",
+          "hi": "11%"
+        },
+        {
+          "en": "12%",
+          "hi": "12%"
+        },
+        {
+          "en": "13%",
+          "hi": "13%"
+        },
+        {
+          "en": "10%",
+          "hi": "10%"
+        }
+      ]
+    },
+    {
+      "id": "physics-units-dimensions_Q168",
+      "difficulty": "Pro Max",
+      "topic": "Dimensional Analysis",
+      "subtopic": "Principle of Homogeneity",
+      "question": {
+        "en": "In the dimensionally consistent physical equation v² = A / x + B t², find the dimensions of A / B.",
+        "hi": "विमीय रूप से संगत समीकरण v² = A / x + B t² में (v, वेग; x, दूरी; t, समय), A / B की विमा ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "[L² T²]",
+          "hi": "[L² T²]"
+        },
+        {
+          "en": "[L³ T²]",
+          "hi": "[L³ T²]"
+        },
+        {
+          "en": "[L³ T⁻²]",
+          "hi": "[L³ T⁻²]"
+        },
+        {
+          "en": "[L T⁴]",
+          "hi": "[L T⁴]"
+        }
+      ]
+    },
+    {
+      "id": "physics-units-dimensions_Q169",
+      "difficulty": "Hard",
+      "topic": "Error Analysis",
+      "subtopic": "Multi-Variable Sensor Scaling",
+      "question": {
+        "en": "For sensor model iota obeying Z = A^3 B^3 / C^1, if percentage uncertainties in A, B, and C are 1%, 2%, and 3% respectively, find the maximum percentage uncertainty in Z.",
+        "hi": "संवेदक मॉडल iota (Z = A^3 B^3 / C^1) के लिए यदि A, B और C में प्रतिशत अनिश्चितताएँ क्रमशः 1%, 2% और 3% हैं, तो Z में अधिकतम प्रतिशत अनिश्चितता ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "12%",
+          "hi": "12%"
+        },
+        {
+          "en": "13%",
+          "hi": "13%"
+        },
+        {
+          "en": "14%",
+          "hi": "14%"
+        },
+        {
+          "en": "11%",
+          "hi": "11%"
+        }
+      ]
+    },
+    {
+      "id": "physics-units-dimensions_Q170",
+      "difficulty": "Pro Max",
+      "topic": "Dimensional Analysis",
+      "subtopic": "Principle of Homogeneity",
+      "question": {
+        "en": "In the dimensionally consistent physical equation E = α t⁻² + β x⁻³, find the dimensions of α / β.",
+        "hi": "विमीय रूप से संगत समीकरण E = α t⁻² + β x⁻³ में (E, ऊर्जा; t, समय; x, दूरी), α / β की विमा ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "[L³ T⁻²]",
+          "hi": "[L³ T⁻²]"
+        },
+        {
+          "en": "[L⁻³ T²]",
+          "hi": "[L⁻³ T²]"
+        },
+        {
+          "en": "[L⁻² T³]",
+          "hi": "[L⁻² T³]"
+        },
+        {
+          "en": "[M L⁻³ T²]",
+          "hi": "[M L⁻³ T²]"
+        }
+      ]
+    },
+    {
+      "id": "physics-units-dimensions_Q171",
+      "difficulty": "Pro Max",
+      "topic": "Error Analysis",
+      "subtopic": "Multi-Variable Sensor Scaling",
+      "question": {
+        "en": "For sensor model kappa obeying Z = A^1 B^1 / C^2, if percentage uncertainties in A, B, and C are 1%, 2%, and 3% respectively, find the maximum percentage uncertainty in Z.",
+        "hi": "संवेदक मॉडल kappa (Z = A^1 B^1 / C^2) के लिए यदि A, B और C में प्रतिशत अनिश्चितताएँ क्रमशः 1%, 2% और 3% हैं, तो Z में अधिकतम प्रतिशत अनिश्चितता ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "10%",
+          "hi": "10%"
+        },
+        {
+          "en": "11%",
+          "hi": "11%"
+        },
+        {
+          "en": "9%",
+          "hi": "9%"
+        },
+        {
+          "en": "8%",
+          "hi": "8%"
+        }
+      ]
+    },
+    {
+      "id": "physics-units-dimensions_Q172",
+      "difficulty": "Pro Max",
+      "topic": "Dimensional Analysis",
+      "subtopic": "Principle of Homogeneity",
+      "question": {
+        "en": "In the dimensionally consistent physical equation τ = C₁ sin(C₂ θ) + C₃ / r, find the dimensions of C₃ / C₁.",
+        "hi": "विमीय रूप से संगत समीकरण τ = C₁ sin(C₂ θ) + C₃ / r में (τ, बल आघूर्ण; θ, कोण; r, दूरी), C₃ / C₁ की विमा ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "[L]",
+          "hi": "[L]"
+        },
+        {
+          "en": "[L⁻¹]",
+          "hi": "[L⁻¹]"
+        },
+        {
+          "en": "[L²]",
+          "hi": "[L²]"
+        },
+        {
+          "en": "[M L T⁻²]",
+          "hi": "[M L T⁻²]"
+        }
+      ]
+    },
+    {
+      "id": "physics-units-dimensions_Q173",
+      "difficulty": "Hard",
+      "topic": "Error Analysis",
+      "subtopic": "Multi-Variable Sensor Scaling",
+      "question": {
+        "en": "For sensor model lambda obeying Z = A^2 B^1 / C^2, if percentage uncertainties in A, B, and C are 1%, 2%, and 3% respectively, find the maximum percentage uncertainty in Z.",
+        "hi": "संवेदक मॉडल lambda (Z = A^2 B^1 / C^2) के लिए यदि A, B और C में प्रतिशत अनिश्चितताएँ क्रमशः 1%, 2% और 3% हैं, तो Z में अधिकतम प्रतिशत अनिश्चितता ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "11%",
+          "hi": "11%"
+        },
+        {
+          "en": "12%",
+          "hi": "12%"
+        },
+        {
+          "en": "9%",
+          "hi": "9%"
+        },
+        {
+          "en": "10%",
+          "hi": "10%"
+        }
+      ]
+    },
+    {
+      "id": "physics-units-dimensions_Q174",
+      "difficulty": "Pro Max",
+      "topic": "Dimensional Analysis",
+      "subtopic": "Principle of Homogeneity",
+      "question": {
+        "en": "In the dimensionally consistent physical equation n = −D (n₂ − n₁)/(x₂ − x₁), find the dimensions of D (diffusion coefficient).",
+        "hi": "विमीय रूप से संगत समीकरण n = −D (n₂ − n₁)/(x₂ − x₁) में (n, कण फ्लक्स (#/m²s); n₁,n₂, संख्या घनत्व (#/m³); x, दूरी), D (विसरण गुणांक) की विमा ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "[L T⁻¹]",
+          "hi": "[L T⁻¹]"
+        },
+        {
+          "en": "[L² T⁻²]",
+          "hi": "[L² T⁻²]"
+        },
+        {
+          "en": "[L⁻¹ T⁻¹]",
+          "hi": "[L⁻¹ T⁻¹]"
+        },
+        {
+          "en": "[L² T⁻¹]",
+          "hi": "[L² T⁻¹]"
+        }
+      ]
+    },
+    {
+      "id": "physics-units-dimensions_Q175",
+      "difficulty": "Hard",
+      "topic": "Error Analysis",
+      "subtopic": "Multi-Variable Sensor Scaling",
+      "question": {
+        "en": "For sensor model mu obeying Z = A^3 B^1 / C^2, if percentage uncertainties in A, B, and C are 1%, 2%, and 3% respectively, find the maximum percentage uncertainty in Z.",
+        "hi": "संवेदक मॉडल mu (Z = A^3 B^1 / C^2) के लिए यदि A, B और C में प्रतिशत अनिश्चितताएँ क्रमशः 1%, 2% और 3% हैं, तो Z में अधिकतम प्रतिशत अनिश्चितता ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "12%",
+          "hi": "12%"
+        },
+        {
+          "en": "13%",
+          "hi": "13%"
+        },
+        {
+          "en": "11%",
+          "hi": "11%"
+        },
+        {
+          "en": "10%",
+          "hi": "10%"
+        }
+      ]
+    },
+    {
+      "id": "physics-units-dimensions_Q176",
+      "difficulty": "Pro Max",
+      "topic": "Dimensional Analysis",
+      "subtopic": "Principle of Homogeneity",
+      "question": {
+        "en": "In the dimensionally consistent physical equation I = I₀ (1 − e^(−t / (R C))), find the dimensions of R · C.",
+        "hi": "विमीय रूप से संगत समीकरण I = I₀ (1 − e^(−t / (R C))) में (I, धारा; t, समय; R, प्रतिरोध), R · C की विमा ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "[T]",
+          "hi": "[T]"
+        },
+        {
+          "en": "[T⁻¹]",
+          "hi": "[T⁻¹]"
+        },
+        {
+          "en": "[M L² T⁻²]",
+          "hi": "[M L² T⁻²]"
+        },
+        {
+          "en": "[A T]",
+          "hi": "[A T]"
+        }
+      ]
+    },
+    {
+      "id": "physics-units-dimensions_Q177",
+      "difficulty": "Pro Max",
+      "topic": "Error Analysis",
+      "subtopic": "Multi-Variable Sensor Scaling",
+      "question": {
+        "en": "For sensor model nu obeying Z = A^1 B^2 / C^2, if percentage uncertainties in A, B, and C are 1%, 2%, and 3% respectively, find the maximum percentage uncertainty in Z.",
+        "hi": "संवेदक मॉडल nu (Z = A^1 B^2 / C^2) के लिए यदि A, B और C में प्रतिशत अनिश्चितताएँ क्रमशः 1%, 2% और 3% हैं, तो Z में अधिकतम प्रतिशत अनिश्चितता ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "12%",
+          "hi": "12%"
+        },
+        {
+          "en": "13%",
+          "hi": "13%"
+        },
+        {
+          "en": "11%",
+          "hi": "11%"
+        },
+        {
+          "en": "10%",
+          "hi": "10%"
+        }
+      ]
+    },
+    {
+      "id": "physics-units-dimensions_Q178",
+      "difficulty": "Easy",
+      "topic": "Measuring Instruments",
+      "subtopic": "Vernier Calipers",
+      "question": {
+        "en": "In a Vernier caliper variant #1, 10 Vernier scale divisions coincide with 9 main scale divisions. If 1 MSD = 0.1 mm, what is its least count?",
+        "hi": "वर्नियर कैलिपर्स मॉडल #1 में 10 वर्नियर पैमाने के भाग 9 मुख्य पैमाने के भागों से मिलते हैं। यदि 1 MSD = 0.1 mm है, तो इसका अल्पतमांक क्या है?"
+      },
+      "options": [
+        {
+          "en": "0.01 mm",
+          "hi": "0.01 mm"
+        },
+        {
+          "en": "0.02 mm",
+          "hi": "0.02 mm"
+        },
+        {
+          "en": "0.005 mm",
+          "hi": "0.005 mm"
+        },
+        {
+          "en": "0.1 mm",
+          "hi": "0.1 mm"
+        }
+      ]
+    },
+    {
+      "id": "physics-units-dimensions_Q179",
+      "difficulty": "Hard",
+      "topic": "Error Analysis",
+      "subtopic": "Multi-Variable Sensor Scaling",
+      "question": {
+        "en": "For sensor model xi obeying Z = A^2 B^2 / C^2, if percentage uncertainties in A, B, and C are 1%, 2%, and 3% respectively, find the maximum percentage uncertainty in Z.",
+        "hi": "संवेदक मॉडल xi (Z = A^2 B^2 / C^2) के लिए यदि A, B और C में प्रतिशत अनिश्चितताएँ क्रमशः 1%, 2% और 3% हैं, तो Z में अधिकतम प्रतिशत अनिश्चितता ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "12%",
+          "hi": "12%"
+        },
+        {
+          "en": "13%",
+          "hi": "13%"
+        },
+        {
+          "en": "14%",
+          "hi": "14%"
+        },
+        {
+          "en": "11%",
+          "hi": "11%"
+        }
+      ]
+    },
+    {
+      "id": "physics-units-dimensions_Q180",
+      "difficulty": "Easy",
+      "topic": "Measuring Instruments",
+      "subtopic": "Vernier Calipers",
+      "question": {
+        "en": "In a Vernier caliper variant #2, 20 Vernier scale divisions coincide with 19 main scale divisions. If 1 MSD = 0.05 cm, what is its least count?",
+        "hi": "वर्नियर कैलिपर्स मॉडल #2 में 20 वर्नियर पैमाने के भाग 19 मुख्य पैमाने के भागों से मिलते हैं। यदि 1 MSD = 0.05 cm है, तो इसका अल्पतमांक क्या है?"
+      },
+      "options": [
+        {
+          "en": "0.0025 cm",
+          "hi": "0.0025 cm"
+        },
+        {
+          "en": "0.005 cm",
+          "hi": "0.005 cm"
+        },
+        {
+          "en": "0.00125 cm",
+          "hi": "0.00125 cm"
+        },
+        {
+          "en": "0.05 cm",
+          "hi": "0.05 cm"
+        }
+      ]
+    },
+    {
+      "id": "physics-units-dimensions_Q181",
+      "difficulty": "Hard",
+      "topic": "Error Analysis",
+      "subtopic": "Multi-Variable Sensor Scaling",
+      "question": {
+        "en": "For sensor model omicron obeying Z = A^3 B^2 / C^2, if percentage uncertainties in A, B, and C are 1%, 2%, and 3% respectively, find the maximum percentage uncertainty in Z.",
+        "hi": "संवेदक मॉडल omicron (Z = A^3 B^2 / C^2) के लिए यदि A, B और C में प्रतिशत अनिश्चितताएँ क्रमशः 1%, 2% और 3% हैं, तो Z में अधिकतम प्रतिशत अनिश्चितता ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "14%",
+          "hi": "14%"
+        },
+        {
+          "en": "13%",
+          "hi": "13%"
+        },
+        {
+          "en": "15%",
+          "hi": "15%"
+        },
+        {
+          "en": "12%",
+          "hi": "12%"
+        }
+      ]
+    },
+    {
+      "id": "physics-units-dimensions_Q182",
+      "difficulty": "Easy",
+      "topic": "Measuring Instruments",
+      "subtopic": "Screw Gauge",
+      "question": {
+        "en": "A micrometer screw gauge (type #1) advances 0.5 mm in one full rotation and has 50 circular scale divisions. Find its least count.",
+        "hi": "एक स्क्रू गेज (प्रकार #1) एक पूर्ण घूर्णन में 0.5 mm आगे बढ़ता है तथा इसके वृत्तीय पैमाने पर 50 भाग हैं। इसका अल्पतमांक ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "0.02 mm",
+          "hi": "0.02 mm"
+        },
+        {
+          "en": "0.005 mm",
+          "hi": "0.005 mm"
+        },
+        {
+          "en": "0.01 mm",
+          "hi": "0.01 mm"
+        },
+        {
+          "en": "0.1 mm",
+          "hi": "0.1 mm"
+        }
+      ]
+    },
+    {
+      "id": "physics-units-dimensions_Q183",
+      "difficulty": "Pro Max",
+      "topic": "Error Analysis",
+      "subtopic": "Multi-Variable Sensor Scaling",
+      "question": {
+        "en": "For sensor model rho obeying Z = A^1 B^3 / C^2, if percentage uncertainties in A, B, and C are 1%, 2%, and 3% respectively, find the maximum percentage uncertainty in Z.",
+        "hi": "संवेदक मॉडल rho (Z = A^1 B^3 / C^2) के लिए यदि A, B और C में प्रतिशत अनिश्चितताएँ क्रमशः 1%, 2% और 3% हैं, तो Z में अधिकतम प्रतिशत अनिश्चितता ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "14%",
+          "hi": "14%"
+        },
+        {
+          "en": "13%",
+          "hi": "13%"
+        },
+        {
+          "en": "15%",
+          "hi": "15%"
+        },
+        {
+          "en": "12%",
+          "hi": "12%"
+        }
+      ]
+    },
+    {
+      "id": "physics-units-dimensions_Q184",
+      "difficulty": "Pro Max",
+      "topic": "Dimensional Analysis",
+      "subtopic": "Fundamental Physical Scales",
+      "question": {
+        "en": "[Pro Max] Express the Planck length l_P purely in terms of gravitational constant G, Planck's constant h, and speed of light c.",
+        "hi": "[Pro Max] प्लांक लंबाई l_P को केवल गुरुत्वाकर्षण नियतांक G, प्लांक नियतांक h तथा प्रकाश की चाल c के पदों में व्यक्त कीजिए।"
+      },
+      "options": [
+        {
+          "en": "√(hG / c²)",
+          "hi": "√(hG / c²)"
+        },
+        {
+          "en": "√(hG / c³)",
+          "hi": "√(hG / c³)"
+        },
+        {
+          "en": "√(hc³ / G)",
+          "hi": "√(hc³ / G)"
+        },
+        {
+          "en": "hG / c³",
+          "hi": "hG / c³"
+        }
+      ]
+    },
+    {
+      "id": "physics-units-dimensions_Q185",
+      "difficulty": "Hard",
+      "topic": "Error Analysis",
+      "subtopic": "Multi-Variable Sensor Scaling",
+      "question": {
+        "en": "For sensor model sigma obeying Z = A^2 B^3 / C^2, if percentage uncertainties in A, B, and C are 1%, 2%, and 3% respectively, find the maximum percentage uncertainty in Z.",
+        "hi": "संवेदक मॉडल sigma (Z = A^2 B^3 / C^2) के लिए यदि A, B और C में प्रतिशत अनिश्चितताएँ क्रमशः 1%, 2% और 3% हैं, तो Z में अधिकतम प्रतिशत अनिश्चितता ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "14%",
+          "hi": "14%"
+        },
+        {
+          "en": "15%",
+          "hi": "15%"
+        },
+        {
+          "en": "16%",
+          "hi": "16%"
+        },
+        {
+          "en": "13%",
+          "hi": "13%"
+        }
+      ]
+    },
+    {
+      "id": "physics-units-dimensions_Q186",
+      "difficulty": "Pro Max",
+      "topic": "Dimensional Analysis",
+      "subtopic": "Fundamental Physical Scales",
+      "question": {
+        "en": "[Pro Max] Express the Planck mass m_P purely in terms of gravitational constant G, Planck's constant h, and speed of light c.",
+        "hi": "[Pro Max] प्लांक द्रव्यमान m_P को केवल गुरुत्वाकर्षण नियतांक G, प्लांक नियतांक h तथा प्रकाश की चाल c के पदों में व्यक्त कीजिए।"
+      },
+      "options": [
+        {
+          "en": "√(hG / c)",
+          "hi": "√(hG / c)"
+        },
+        {
+          "en": "√(Gc / h)",
+          "hi": "√(Gc / h)"
+        },
+        {
+          "en": "hc / G",
+          "hi": "hc / G"
+        },
+        {
+          "en": "√(hc / G)",
+          "hi": "√(hc / G)"
+        }
+      ]
+    },
+    {
+      "id": "physics-units-dimensions_Q187",
+      "difficulty": "Hard",
+      "topic": "Error Analysis",
+      "subtopic": "Multi-Variable Sensor Scaling",
+      "question": {
+        "en": "For sensor model tau obeying Z = A^3 B^3 / C^2, if percentage uncertainties in A, B, and C are 1%, 2%, and 3% respectively, find the maximum percentage uncertainty in Z.",
+        "hi": "संवेदक मॉडल tau (Z = A^3 B^3 / C^2) के लिए यदि A, B और C में प्रतिशत अनिश्चितताएँ क्रमशः 1%, 2% और 3% हैं, तो Z में अधिकतम प्रतिशत अनिश्चितता ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "16%",
+          "hi": "16%"
+        },
+        {
+          "en": "17%",
+          "hi": "17%"
+        },
+        {
+          "en": "15%",
+          "hi": "15%"
+        },
+        {
+          "en": "14%",
+          "hi": "14%"
+        }
+      ]
+    },
+    {
+      "id": "physics-units-dimensions_Q188",
+      "difficulty": "Pro Max",
+      "topic": "Dimensional Analysis",
+      "subtopic": "Fundamental Physical Scales",
+      "question": {
+        "en": "[Pro Max] Express the Planck time t_P purely in terms of gravitational constant G, Planck's constant h, and speed of light c.",
+        "hi": "[Pro Max] प्लांक समय t_P को केवल गुरुत्वाकर्षण नियतांक G, प्लांक नियतांक h तथा प्रकाश की चाल c के पदों में व्यक्त कीजिए।"
+      },
+      "options": [
+        {
+          "en": "√(hG / c³)",
+          "hi": "√(hG / c³)"
+        },
+        {
+          "en": "√(hc⁵ / G)",
+          "hi": "√(hc⁵ / G)"
+        },
+        {
+          "en": "√(hG / c⁵)",
+          "hi": "√(hG / c⁵)"
+        },
+        {
+          "en": "hG / c⁵",
+          "hi": "hG / c⁵"
+        }
+      ]
+    },
+    {
+      "id": "physics-units-dimensions_Q189",
+      "difficulty": "Pro Max",
+      "topic": "Error Analysis",
+      "subtopic": "Multi-Variable Sensor Scaling",
+      "question": {
+        "en": "For sensor model upsilon obeying Z = A^1 B^1 / C^1, if percentage uncertainties in A, B, and C are 1%, 2%, and 3% respectively, find the maximum percentage uncertainty in Z.",
+        "hi": "संवेदक मॉडल upsilon (Z = A^1 B^1 / C^1) के लिए यदि A, B और C में प्रतिशत अनिश्चितताएँ क्रमशः 1%, 2% और 3% हैं, तो Z में अधिकतम प्रतिशत अनिश्चितता ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "6%",
+          "hi": "6%"
+        },
+        {
+          "en": "7%",
+          "hi": "7%"
+        },
+        {
+          "en": "8%",
+          "hi": "8%"
+        },
+        {
+          "en": "5%",
+          "hi": "5%"
+        }
+      ]
+    },
+    {
+      "id": "physics-units-dimensions_Q190",
+      "difficulty": "Pro Max",
+      "topic": "Dimensional Analysis",
+      "subtopic": "Fundamental Physical Scales",
+      "question": {
+        "en": "[Pro Max] Express the characteristic energy scale purely in terms of gravitational constant G, Planck's constant h, and speed of light c.",
+        "hi": "[Pro Max] अभिलाक्षणिक ऊर्जा स्केल को केवल गुरुत्वाकर्षण नियतांक G, प्लांक नियतांक h तथा प्रकाश की चाल c के पदों में व्यक्त कीजिए।"
+      },
+      "options": [
+        {
+          "en": "√(hc⁵ / G)",
+          "hi": "√(hc⁵ / G)"
+        },
+        {
+          "en": "√(hc³ / G)",
+          "hi": "√(hc³ / G)"
+        },
+        {
+          "en": "√(hG / c⁵)",
+          "hi": "√(hG / c⁵)"
+        },
+        {
+          "en": "hc⁵ / G",
+          "hi": "hc⁵ / G"
+        }
+      ]
+    },
+    {
+      "id": "physics-units-dimensions_Q191",
+      "difficulty": "Hard",
+      "topic": "Error Analysis",
+      "subtopic": "Multi-Variable Sensor Scaling",
+      "question": {
+        "en": "For sensor model phi obeying Z = A^2 B^1 / C^1, if percentage uncertainties in A, B, and C are 1%, 2%, and 3% respectively, find the maximum percentage uncertainty in Z.",
+        "hi": "संवेदक मॉडल phi (Z = A^2 B^1 / C^1) के लिए यदि A, B और C में प्रतिशत अनिश्चितताएँ क्रमशः 1%, 2% और 3% हैं, तो Z में अधिकतम प्रतिशत अनिश्चितता ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "8%",
+          "hi": "8%"
+        },
+        {
+          "en": "9%",
+          "hi": "9%"
+        },
+        {
+          "en": "6%",
+          "hi": "6%"
+        },
+        {
+          "en": "7%",
+          "hi": "7%"
+        }
+      ]
+    },
+    {
+      "id": "physics-units-dimensions_Q192",
+      "difficulty": "Pro Max",
+      "topic": "Dimensional Analysis",
+      "subtopic": "Fundamental Physical Scales",
+      "question": {
+        "en": "[Pro Max] Express the characteristic pressure purely in terms of gravitational constant G, Planck's constant h, and speed of light c.",
+        "hi": "[Pro Max] अभिलाक्षणिक दाब को केवल गुरुत्वाकर्षण नियतांक G, प्लांक नियतांक h तथा प्रकाश की चाल c के पदों में व्यक्त कीजिए।"
+      },
+      "options": [
+        {
+          "en": "c⁵ / (h G²)",
+          "hi": "c⁵ / (h G²)"
+        },
+        {
+          "en": "c⁷ / (h G²)",
+          "hi": "c⁷ / (h G²)"
+        },
+        {
+          "en": "c⁷ / (h² G)",
+          "hi": "c⁷ / (h² G)"
+        },
+        {
+          "en": "c³ / (h G)",
+          "hi": "c³ / (h G)"
+        }
+      ]
+    },
+    {
+      "id": "physics-units-dimensions_Q193",
+      "difficulty": "Hard",
+      "topic": "Error Analysis",
+      "subtopic": "Multi-Variable Sensor Scaling",
+      "question": {
+        "en": "For sensor model chi obeying Z = A^3 B^1 / C^1, if percentage uncertainties in A, B, and C are 1%, 2%, and 3% respectively, find the maximum percentage uncertainty in Z.",
+        "hi": "संवेदक मॉडल chi (Z = A^3 B^1 / C^1) के लिए यदि A, B और C में प्रतिशत अनिश्चितताएँ क्रमशः 1%, 2% और 3% हैं, तो Z में अधिकतम प्रतिशत अनिश्चितता ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "8%",
+          "hi": "8%"
+        },
+        {
+          "en": "9%",
+          "hi": "9%"
+        },
+        {
+          "en": "10%",
+          "hi": "10%"
+        },
+        {
+          "en": "7%",
+          "hi": "7%"
+        }
+      ]
+    },
+    {
+      "id": "physics-units-dimensions_Q194",
+      "difficulty": "Pro Max",
+      "topic": "Dimensional Analysis",
+      "subtopic": "Fundamental Physical Scales",
+      "question": {
+        "en": "[Pro Max] Express the characteristic acceleration purely in terms of gravitational constant G, Planck's constant h, and speed of light c.",
+        "hi": "[Pro Max] अभिलाक्षणिक त्वरण को केवल गुरुत्वाकर्षण नियतांक G, प्लांक नियतांक h तथा प्रकाश की चाल c के पदों में व्यक्त कीजिए।"
+      },
+      "options": [
+        {
+          "en": "√(c⁵ / (h G))",
+          "hi": "√(c⁵ / (h G))"
+        },
+        {
+          "en": "√(c⁷ / (h G))",
+          "hi": "√(c⁷ / (h G))"
+        },
+        {
+          "en": "√(h G / c⁷)",
+          "hi": "√(h G / c⁷)"
+        },
+        {
+          "en": "c⁷ / (h G)",
+          "hi": "c⁷ / (h G)"
+        }
+      ]
+    },
+    {
+      "id": "physics-units-dimensions_Q195",
+      "difficulty": "Pro Max",
+      "topic": "Error Analysis",
+      "subtopic": "Multi-Variable Sensor Scaling",
+      "question": {
+        "en": "For sensor model psi obeying Z = A^1 B^2 / C^1, if percentage uncertainties in A, B, and C are 1%, 2%, and 3% respectively, find the maximum percentage uncertainty in Z.",
+        "hi": "संवेदक मॉडल psi (Z = A^1 B^2 / C^1) के लिए यदि A, B और C में प्रतिशत अनिश्चितताएँ क्रमशः 1%, 2% और 3% हैं, तो Z में अधिकतम प्रतिशत अनिश्चितता ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "9%",
+          "hi": "9%"
+        },
+        {
+          "en": "10%",
+          "hi": "10%"
+        },
+        {
+          "en": "7%",
+          "hi": "7%"
+        },
+        {
+          "en": "8%",
+          "hi": "8%"
+        }
+      ]
+    },
+    {
+      "id": "physics-units-dimensions_Q196",
+      "difficulty": "Medium",
+      "topic": "Dimensional Analysis",
+      "subtopic": "Dimensional Ratios",
+      "question": {
+        "en": "What is the dimensional formula of the ratio (Force) / (Torque)?",
+        "hi": "अनुपात (Force) / (Torque) का विमीय सूत्र क्या है?"
+      },
+      "options": [
+        {
+          "en": "[L]",
+          "hi": "[L]"
+        },
+        {
+          "en": "[L⁻²]",
+          "hi": "[L⁻²]"
+        },
+        {
+          "en": "[L⁻¹]",
+          "hi": "[L⁻¹]"
+        },
+        {
+          "en": "[T⁻¹]",
+          "hi": "[T⁻¹]"
+        }
+      ]
+    },
+    {
+      "id": "physics-units-dimensions_Q197",
+      "difficulty": "Hard",
+      "topic": "Error Analysis",
+      "subtopic": "Multi-Variable Sensor Scaling",
+      "question": {
+        "en": "For sensor model omega obeying Z = A^2 B^2 / C^1, if percentage uncertainties in A, B, and C are 1%, 2%, and 3% respectively, find the maximum percentage uncertainty in Z.",
+        "hi": "संवेदक मॉडल omega (Z = A^2 B^2 / C^1) के लिए यदि A, B और C में प्रतिशत अनिश्चितताएँ क्रमशः 1%, 2% और 3% हैं, तो Z में अधिकतम प्रतिशत अनिश्चितता ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "10%",
+          "hi": "10%"
+        },
+        {
+          "en": "11%",
+          "hi": "11%"
+        },
+        {
+          "en": "9%",
+          "hi": "9%"
+        },
+        {
+          "en": "8%",
+          "hi": "8%"
+        }
+      ]
+    },
+    {
+      "id": "physics-units-dimensions_Q198",
+      "difficulty": "Medium",
+      "topic": "Dimensional Analysis",
+      "subtopic": "Dimensional Ratios",
+      "question": {
+        "en": "What is the dimensional formula of the ratio (Work) / (Power)?",
+        "hi": "अनुपात (Work) / (Power) का विमीय सूत्र क्या है?"
+      },
+      "options": [
+        {
+          "en": "[T⁻¹]",
+          "hi": "[T⁻¹]"
+        },
+        {
+          "en": "[L]",
+          "hi": "[L]"
+        },
+        {
+          "en": "[T]",
+          "hi": "[T]"
+        },
+        {
+          "en": "[M]",
+          "hi": "[M]"
+        }
+      ]
+    },
+    {
+      "id": "physics-units-dimensions_Q199",
+      "difficulty": "Hard",
+      "topic": "Error Analysis",
+      "subtopic": "Multi-Variable Sensor Scaling",
+      "question": {
+        "en": "For sensor model auric obeying Z = A^3 B^2 / C^1, if percentage uncertainties in A, B, and C are 1%, 2%, and 3% respectively, find the maximum percentage uncertainty in Z.",
+        "hi": "संवेदक मॉडल auric (Z = A^3 B^2 / C^1) के लिए यदि A, B और C में प्रतिशत अनिश्चितताएँ क्रमशः 1%, 2% और 3% हैं, तो Z में अधिकतम प्रतिशत अनिश्चितता ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "11%",
+          "hi": "11%"
+        },
+        {
+          "en": "10%",
+          "hi": "10%"
+        },
+        {
+          "en": "12%",
+          "hi": "12%"
+        },
+        {
+          "en": "9%",
+          "hi": "9%"
+        }
+      ]
+    },
+    {
+      "id": "physics-units-dimensions_Q200",
+      "difficulty": "Medium",
+      "topic": "Dimensional Analysis",
+      "subtopic": "Dimensional Ratios",
+      "question": {
+        "en": "What is the dimensional formula of the ratio (Angular Momentum) / (Linear Momentum)?",
+        "hi": "अनुपात (Angular Momentum) / (Linear Momentum) का विमीय सूत्र क्या है?"
+      },
+      "options": [
+        {
+          "en": "[L⁻¹]",
+          "hi": "[L⁻¹]"
+        },
+        {
+          "en": "[T]",
+          "hi": "[T]"
+        },
+        {
+          "en": "[M]",
+          "hi": "[M]"
+        },
+        {
+          "en": "[L]",
+          "hi": "[L]"
+        }
+      ]
+    },
+    {
+      "id": "physics-units-dimensions_Q201",
+      "difficulty": "Pro Max",
+      "topic": "Error Analysis",
+      "subtopic": "Multi-Variable Sensor Scaling",
+      "question": {
+        "en": "For sensor model ferric obeying Z = A^1 B^3 / C^1, if percentage uncertainties in A, B, and C are 1%, 2%, and 3% respectively, find the maximum percentage uncertainty in Z.",
+        "hi": "संवेदक मॉडल ferric (Z = A^1 B^3 / C^1) के लिए यदि A, B और C में प्रतिशत अनिश्चितताएँ क्रमशः 1%, 2% और 3% हैं, तो Z में अधिकतम प्रतिशत अनिश्चितता ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "10%",
+          "hi": "10%"
+        },
+        {
+          "en": "11%",
+          "hi": "11%"
+        },
+        {
+          "en": "12%",
+          "hi": "12%"
+        },
+        {
+          "en": "9%",
+          "hi": "9%"
+        }
+      ]
+    },
+    {
+      "id": "physics-units-dimensions_Q202",
+      "difficulty": "Medium",
+      "topic": "Dimensional Analysis",
+      "subtopic": "Dimensional Ratios",
+      "question": {
+        "en": "What is the dimensional formula of the ratio (Pressure) / (Energy Density)?",
+        "hi": "अनुपात (Pressure) / (Energy Density) का विमीय सूत्र क्या है?"
+      },
+      "options": [
+        {
+          "en": "[L]",
+          "hi": "[L]"
+        },
+        {
+          "en": "[M⁰ L⁰ T⁰]",
+          "hi": "[M⁰ L⁰ T⁰]"
+        },
+        {
+          "en": "[T⁻¹]",
+          "hi": "[T⁻¹]"
+        },
+        {
+          "en": "[M]",
+          "hi": "[M]"
+        }
+      ]
+    },
+    {
+      "id": "physics-units-dimensions_Q203",
+      "difficulty": "Hard",
+      "topic": "Error Analysis",
+      "subtopic": "Multi-Variable Sensor Scaling",
+      "question": {
+        "en": "For sensor model cupric obeying Z = A^2 B^3 / C^1, if percentage uncertainties in A, B, and C are 1%, 2%, and 3% respectively, find the maximum percentage uncertainty in Z.",
+        "hi": "संवेदक मॉडल cupric (Z = A^2 B^3 / C^1) के लिए यदि A, B और C में प्रतिशत अनिश्चितताएँ क्रमशः 1%, 2% और 3% हैं, तो Z में अधिकतम प्रतिशत अनिश्चितता ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "11%",
+          "hi": "11%"
+        },
+        {
+          "en": "12%",
+          "hi": "12%"
+        },
+        {
+          "en": "13%",
+          "hi": "13%"
+        },
+        {
+          "en": "10%",
+          "hi": "10%"
+        }
+      ]
+    },
+    {
+      "id": "physics-units-dimensions_Q204",
+      "difficulty": "Medium",
+      "topic": "Dimensional Analysis",
+      "subtopic": "Dimensional Ratios",
+      "question": {
+        "en": "What is the dimensional formula of the ratio (Impulse) / (Linear Momentum)?",
+        "hi": "अनुपात (Impulse) / (Linear Momentum) का विमीय सूत्र क्या है?"
+      },
+      "options": [
+        {
+          "en": "[T]",
+          "hi": "[T]"
+        },
+        {
+          "en": "[M⁰ L⁰ T⁰]",
+          "hi": "[M⁰ L⁰ T⁰]"
+        },
+        {
+          "en": "[T⁻¹]",
+          "hi": "[T⁻¹]"
+        },
+        {
+          "en": "[L]",
+          "hi": "[L]"
+        }
+      ]
+    },
+    {
+      "id": "physics-units-dimensions_Q205",
+      "difficulty": "Hard",
+      "topic": "Error Analysis",
+      "subtopic": "Multi-Variable Sensor Scaling",
+      "question": {
+        "en": "For sensor model zinc obeying Z = A^3 B^3 / C^1, if percentage uncertainties in A, B, and C are 1%, 2%, and 3% respectively, find the maximum percentage uncertainty in Z.",
+        "hi": "संवेदक मॉडल zinc (Z = A^3 B^3 / C^1) के लिए यदि A, B और C में प्रतिशत अनिश्चितताएँ क्रमशः 1%, 2% और 3% हैं, तो Z में अधिकतम प्रतिशत अनिश्चितता ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "12%",
+          "hi": "12%"
+        },
+        {
+          "en": "13%",
+          "hi": "13%"
+        },
+        {
+          "en": "14%",
+          "hi": "14%"
+        },
+        {
+          "en": "11%",
+          "hi": "11%"
+        }
+      ]
+    },
+    {
+      "id": "physics-units-dimensions_Q206",
+      "difficulty": "Medium",
+      "topic": "Dimensional Analysis",
+      "subtopic": "Dimensional Ratios",
+      "question": {
+        "en": "What is the dimensional formula of the ratio (Gravitational Potential) / (Velocity Squared)?",
+        "hi": "अनुपात (Gravitational Potential) / (Velocity Squared) का विमीय सूत्र क्या है?"
+      },
+      "options": [
+        {
+          "en": "[M⁰ L⁰ T⁰]",
+          "hi": "[M⁰ L⁰ T⁰]"
+        },
+        {
+          "en": "[L]",
+          "hi": "[L]"
+        },
+        {
+          "en": "[M]",
+          "hi": "[M]"
+        },
+        {
+          "en": "[T⁻¹]",
+          "hi": "[T⁻¹]"
+        }
+      ]
+    },
+    {
+      "id": "physics-units-dimensions_Q207",
+      "difficulty": "Pro Max",
+      "topic": "Error Analysis",
+      "subtopic": "Multi-Variable Sensor Scaling",
+      "question": {
+        "en": "For sensor model quartz obeying Z = A^1 B^1 / C^2, if percentage uncertainties in A, B, and C are 1%, 2%, and 3% respectively, find the maximum percentage uncertainty in Z.",
+        "hi": "संवेदक मॉडल quartz (Z = A^1 B^1 / C^2) के लिए यदि A, B और C में प्रतिशत अनिश्चितताएँ क्रमशः 1%, 2% और 3% हैं, तो Z में अधिकतम प्रतिशत अनिश्चितता ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "10%",
+          "hi": "10%"
+        },
+        {
+          "en": "11%",
+          "hi": "11%"
+        },
+        {
+          "en": "9%",
+          "hi": "9%"
+        },
+        {
+          "en": "8%",
+          "hi": "8%"
+        }
+      ]
+    },
+    {
+      "id": "physics-units-dimensions_Q208",
+      "difficulty": "Medium",
+      "topic": "Dimensional Analysis",
+      "subtopic": "Dimensional Ratios",
+      "question": {
+        "en": "What is the dimensional formula of the ratio (Electric Field E) / (Magnetic Field B)?",
+        "hi": "अनुपात (Electric Field E) / (Magnetic Field B) का विमीय सूत्र क्या है?"
+      },
+      "options": [
+        {
+          "en": "[L⁻¹ T]",
+          "hi": "[L⁻¹ T]"
+        },
+        {
+          "en": "[L² T⁻²]",
+          "hi": "[L² T⁻²]"
+        },
+        {
+          "en": "[A]",
+          "hi": "[A]"
+        },
+        {
+          "en": "[L T⁻¹]",
+          "hi": "[L T⁻¹]"
+        }
+      ]
+    },
+    {
+      "id": "physics-units-dimensions_Q209",
+      "difficulty": "Hard",
+      "topic": "Error Analysis",
+      "subtopic": "Multi-Variable Sensor Scaling",
+      "question": {
+        "en": "For sensor model silicon obeying Z = A^2 B^1 / C^2, if percentage uncertainties in A, B, and C are 1%, 2%, and 3% respectively, find the maximum percentage uncertainty in Z.",
+        "hi": "संवेदक मॉडल silicon (Z = A^2 B^1 / C^2) के लिए यदि A, B और C में प्रतिशत अनिश्चितताएँ क्रमशः 1%, 2% और 3% हैं, तो Z में अधिकतम प्रतिशत अनिश्चितता ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "11%",
+          "hi": "11%"
+        },
+        {
+          "en": "12%",
+          "hi": "12%"
+        },
+        {
+          "en": "9%",
+          "hi": "9%"
+        },
+        {
+          "en": "10%",
+          "hi": "10%"
+        }
+      ]
+    },
+    {
+      "id": "physics-units-dimensions_Q210",
+      "difficulty": "Medium",
+      "topic": "Dimensional Analysis",
+      "subtopic": "Dimensional Ratios",
+      "question": {
+        "en": "What is the dimensional formula of the ratio (1 / √(μ₀ ε₀)) / (Speed of Light c)?",
+        "hi": "अनुपात (1 / √(μ₀ ε₀)) / (Speed of Light c) का विमीय सूत्र क्या है?"
+      },
+      "options": [
+        {
+          "en": "[L T⁻¹]",
+          "hi": "[L T⁻¹]"
+        },
+        {
+          "en": "[L⁻¹ T]",
+          "hi": "[L⁻¹ T]"
+        },
+        {
+          "en": "[M⁰ L⁰ T⁰]",
+          "hi": "[M⁰ L⁰ T⁰]"
+        },
+        {
+          "en": "[M⁰ L⁰ T⁻¹]",
+          "hi": "[M⁰ L⁰ T⁻¹]"
+        }
+      ]
+    },
+    {
+      "id": "physics-units-dimensions_Q211",
+      "difficulty": "Hard",
+      "topic": "Error Analysis",
+      "subtopic": "Multi-Variable Sensor Scaling",
+      "question": {
+        "en": "For sensor model germanium obeying Z = A^3 B^1 / C^2, if percentage uncertainties in A, B, and C are 1%, 2%, and 3% respectively, find the maximum percentage uncertainty in Z.",
+        "hi": "संवेदक मॉडल germanium (Z = A^3 B^1 / C^2) के लिए यदि A, B और C में प्रतिशत अनिश्चितताएँ क्रमशः 1%, 2% और 3% हैं, तो Z में अधिकतम प्रतिशत अनिश्चितता ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "11%",
+          "hi": "11%"
+        },
+        {
+          "en": "12%",
+          "hi": "12%"
+        },
+        {
+          "en": "13%",
+          "hi": "13%"
+        },
+        {
+          "en": "10%",
+          "hi": "10%"
+        }
+      ]
+    },
+    {
+      "id": "physics-units-dimensions_Q212",
+      "difficulty": "Medium",
+      "topic": "Dimensional Analysis",
+      "subtopic": "Dimensional Ratios",
+      "question": {
+        "en": "What is the dimensional formula of the ratio (Inductance L / Resistance R) / (Time Period T)?",
+        "hi": "अनुपात (Inductance L / Resistance R) / (Time Period T) का विमीय सूत्र क्या है?"
+      },
+      "options": [
+        {
+          "en": "[M⁰ L⁰ T⁰]",
+          "hi": "[M⁰ L⁰ T⁰]"
+        },
+        {
+          "en": "[T]",
+          "hi": "[T]"
+        },
+        {
+          "en": "[T⁻¹]",
+          "hi": "[T⁻¹]"
+        },
+        {
+          "en": "[A]",
+          "hi": "[A]"
+        }
+      ]
+    },
+    {
+      "id": "physics-units-dimensions_Q213",
+      "difficulty": "Pro Max",
+      "topic": "Error Analysis",
+      "subtopic": "Multi-Variable Sensor Scaling",
+      "question": {
+        "en": "For sensor model cobalt obeying Z = A^1 B^2 / C^2, if percentage uncertainties in A, B, and C are 1%, 2%, and 3% respectively, find the maximum percentage uncertainty in Z.",
+        "hi": "संवेदक मॉडल cobalt (Z = A^1 B^2 / C^2) के लिए यदि A, B और C में प्रतिशत अनिश्चितताएँ क्रमशः 1%, 2% और 3% हैं, तो Z में अधिकतम प्रतिशत अनिश्चितता ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "12%",
+          "hi": "12%"
+        },
+        {
+          "en": "13%",
+          "hi": "13%"
+        },
+        {
+          "en": "10%",
+          "hi": "10%"
+        },
+        {
+          "en": "11%",
+          "hi": "11%"
+        }
+      ]
+    },
+    {
+      "id": "physics-units-dimensions_Q214",
+      "difficulty": "Medium",
+      "topic": "Dimensional Analysis",
+      "subtopic": "Dimensional Ratios",
+      "question": {
+        "en": "What is the dimensional formula of the ratio (Capacitance C × Resistance R) / (Frequency ν)?",
+        "hi": "अनुपात (Capacitance C × Resistance R) / (Frequency ν) का विमीय सूत्र क्या है?"
+      },
+      "options": [
+        {
+          "en": "[T]",
+          "hi": "[T]"
+        },
+        {
+          "en": "[T²]",
+          "hi": "[T²]"
+        },
+        {
+          "en": "[T⁻¹]",
+          "hi": "[T⁻¹]"
+        },
+        {
+          "en": "[M⁰ L⁰ T⁰]",
+          "hi": "[M⁰ L⁰ T⁰]"
+        }
+      ]
+    },
+    {
+      "id": "physics-units-dimensions_Q215",
+      "difficulty": "Hard",
+      "topic": "Error Analysis",
+      "subtopic": "Multi-Variable Sensor Scaling",
+      "question": {
+        "en": "For sensor model nickel obeying Z = A^2 B^2 / C^2, if percentage uncertainties in A, B, and C are 1%, 2%, and 3% respectively, find the maximum percentage uncertainty in Z.",
+        "hi": "संवेदक मॉडल nickel (Z = A^2 B^2 / C^2) के लिए यदि A, B और C में प्रतिशत अनिश्चितताएँ क्रमशः 1%, 2% और 3% हैं, तो Z में अधिकतम प्रतिशत अनिश्चितता ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "13%",
+          "hi": "13%"
+        },
+        {
+          "en": "14%",
+          "hi": "14%"
+        },
+        {
+          "en": "11%",
+          "hi": "11%"
+        },
+        {
+          "en": "12%",
+          "hi": "12%"
+        }
+      ]
+    },
+    {
+      "id": "physics-units-dimensions_Q216",
+      "difficulty": "Hard",
+      "topic": "Dimensional Analysis",
+      "subtopic": "Dimensional Ratios",
+      "question": {
+        "en": "What is the dimensional formula of the ratio (Stefan Constant σ) / (Gas Constant R (per mole))?",
+        "hi": "अनुपात (Stefan Constant σ) / (Gas Constant R (per mole)) का विमीय सूत्र क्या है?"
+      },
+      "options": [
+        {
+          "en": "[L² T⁻¹ K⁻³]",
+          "hi": "[L² T⁻¹ K⁻³]"
+        },
+        {
+          "en": "[M L⁻² T⁻¹]",
+          "hi": "[M L⁻² T⁻¹]"
+        },
+        {
+          "en": "[L⁻² T⁻¹ K⁻³ mol]",
+          "hi": "[L⁻² T⁻¹ K⁻³ mol]"
+        },
+        {
+          "en": "[K⁻³]",
+          "hi": "[K⁻³]"
+        }
+      ]
+    },
+    {
+      "id": "physics-units-dimensions_Q217",
+      "difficulty": "Hard",
+      "topic": "Error Analysis",
+      "subtopic": "Multi-Variable Sensor Scaling",
+      "question": {
+        "en": "For sensor model titanium obeying Z = A^3 B^2 / C^2, if percentage uncertainties in A, B, and C are 1%, 2%, and 3% respectively, find the maximum percentage uncertainty in Z.",
+        "hi": "संवेदक मॉडल titanium (Z = A^3 B^2 / C^2) के लिए यदि A, B और C में प्रतिशत अनिश्चितताएँ क्रमशः 1%, 2% और 3% हैं, तो Z में अधिकतम प्रतिशत अनिश्चितता ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "13%",
+          "hi": "13%"
+        },
+        {
+          "en": "14%",
+          "hi": "14%"
+        },
+        {
+          "en": "15%",
+          "hi": "15%"
+        },
+        {
+          "en": "12%",
+          "hi": "12%"
+        }
+      ]
+    },
+    {
+      "id": "physics-units-dimensions_Q218",
+      "difficulty": "Hard",
+      "topic": "Dimensional Analysis",
+      "subtopic": "Dimensional Ratios",
+      "question": {
+        "en": "What is the dimensional formula of the ratio (Young's Modulus) / (Surface Tension)?",
+        "hi": "अनुपात (Young's Modulus) / (Surface Tension) का विमीय सूत्र क्या है?"
+      },
+      "options": [
+        {
+          "en": "[L]",
+          "hi": "[L]"
+        },
+        {
+          "en": "[L⁻¹]",
+          "hi": "[L⁻¹]"
+        },
+        {
+          "en": "[T⁻¹]",
+          "hi": "[T⁻¹]"
+        },
+        {
+          "en": "[M]",
+          "hi": "[M]"
+        }
+      ]
+    },
+    {
+      "id": "physics-units-dimensions_Q219",
+      "difficulty": "Pro Max",
+      "topic": "Error Analysis",
+      "subtopic": "Multi-Variable Sensor Scaling",
+      "question": {
+        "en": "For sensor model tungsten obeying Z = A^1 B^3 / C^2, if percentage uncertainties in A, B, and C are 1%, 2%, and 3% respectively, find the maximum percentage uncertainty in Z.",
+        "hi": "संवेदक मॉडल tungsten (Z = A^1 B^3 / C^2) के लिए यदि A, B और C में प्रतिशत अनिश्चितताएँ क्रमशः 1%, 2% और 3% हैं, तो Z में अधिकतम प्रतिशत अनिश्चितता ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "14%",
+          "hi": "14%"
+        },
+        {
+          "en": "13%",
+          "hi": "13%"
+        },
+        {
+          "en": "15%",
+          "hi": "15%"
+        },
+        {
+          "en": "12%",
+          "hi": "12%"
+        }
+      ]
+    },
+    {
+      "id": "physics-units-dimensions_Q220",
+      "difficulty": "Hard",
+      "topic": "Dimensional Analysis",
+      "subtopic": "Dimensional Ratios",
+      "question": {
+        "en": "What is the dimensional formula of the ratio (Latent Heat) / (Gravitational Potential)?",
+        "hi": "अनुपात (Latent Heat) / (Gravitational Potential) का विमीय सूत्र क्या है?"
+      },
+      "options": [
+        {
+          "en": "[M]",
+          "hi": "[M]"
+        },
+        {
+          "en": "[L]",
+          "hi": "[L]"
+        },
+        {
+          "en": "[M⁰ L⁰ T⁰]",
+          "hi": "[M⁰ L⁰ T⁰]"
+        },
+        {
+          "en": "[T⁻²]",
+          "hi": "[T⁻²]"
+        }
+      ]
+    },
+    {
+      "id": "physics-units-dimensions_Q221",
+      "difficulty": "Hard",
+      "topic": "Error Analysis",
+      "subtopic": "Multi-Variable Sensor Scaling",
+      "question": {
+        "en": "For sensor model platinum obeying Z = A^2 B^3 / C^2, if percentage uncertainties in A, B, and C are 1%, 2%, and 3% respectively, find the maximum percentage uncertainty in Z.",
+        "hi": "संवेदक मॉडल platinum (Z = A^2 B^3 / C^2) के लिए यदि A, B और C में प्रतिशत अनिश्चितताएँ क्रमशः 1%, 2% और 3% हैं, तो Z में अधिकतम प्रतिशत अनिश्चितता ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "15%",
+          "hi": "15%"
+        },
+        {
+          "en": "16%",
+          "hi": "16%"
+        },
+        {
+          "en": "14%",
+          "hi": "14%"
+        },
+        {
+          "en": "13%",
+          "hi": "13%"
+        }
+      ]
+    },
+    {
+      "id": "physics-units-dimensions_Q222",
+      "difficulty": "Hard",
+      "topic": "Dimensional Analysis",
+      "subtopic": "Dimensional Ratios",
+      "question": {
+        "en": "What is the dimensional formula of the ratio (Coefficient of Viscosity) / (Pressure)?",
+        "hi": "अनुपात (Coefficient of Viscosity) / (Pressure) का विमीय सूत्र क्या है?"
+      },
+      "options": [
+        {
+          "en": "[T⁻¹]",
+          "hi": "[T⁻¹]"
+        },
+        {
+          "en": "[L]",
+          "hi": "[L]"
+        },
+        {
+          "en": "[T]",
+          "hi": "[T]"
+        },
+        {
+          "en": "[M]",
+          "hi": "[M]"
+        }
+      ]
+    },
+    {
+      "id": "physics-units-dimensions_Q223",
+      "difficulty": "Hard",
+      "topic": "Error Analysis",
+      "subtopic": "Multi-Variable Sensor Scaling",
+      "question": {
+        "en": "For sensor model silver obeying Z = A^3 B^3 / C^2, if percentage uncertainties in A, B, and C are 1%, 2%, and 3% respectively, find the maximum percentage uncertainty in Z.",
+        "hi": "संवेदक मॉडल silver (Z = A^3 B^3 / C^2) के लिए यदि A, B और C में प्रतिशत अनिश्चितताएँ क्रमशः 1%, 2% और 3% हैं, तो Z में अधिकतम प्रतिशत अनिश्चितता ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "16%",
+          "hi": "16%"
+        },
+        {
+          "en": "17%",
+          "hi": "17%"
+        },
+        {
+          "en": "15%",
+          "hi": "15%"
+        },
+        {
+          "en": "14%",
+          "hi": "14%"
+        }
+      ]
+    },
+    {
+      "id": "physics-units-dimensions_Q224",
+      "difficulty": "Hard",
+      "topic": "Dimensional Analysis",
+      "subtopic": "Dimensional Ratios",
+      "question": {
+        "en": "What is the dimensional formula of the ratio (Thermal Conductivity) / (Stefan Constant × T³)?",
+        "hi": "अनुपात (Thermal Conductivity) / (Stefan Constant × T³) का विमीय सूत्र क्या है?"
+      },
+      "options": [
+        {
+          "en": "[L⁻¹]",
+          "hi": "[L⁻¹]"
+        },
+        {
+          "en": "[K]",
+          "hi": "[K]"
+        },
+        {
+          "en": "[T]",
+          "hi": "[T]"
+        },
+        {
+          "en": "[L]",
+          "hi": "[L]"
+        }
+      ]
+    },
+    {
+      "id": "physics-units-dimensions_Q225",
+      "difficulty": "Pro Max",
+      "topic": "Error Analysis",
+      "subtopic": "Multi-Variable Sensor Scaling",
+      "question": {
+        "en": "For sensor model bronze obeying Z = A^1 B^1 / C^1, if percentage uncertainties in A, B, and C are 1%, 2%, and 3% respectively, find the maximum percentage uncertainty in Z.",
+        "hi": "संवेदक मॉडल bronze (Z = A^1 B^1 / C^1) के लिए यदि A, B और C में प्रतिशत अनिश्चितताएँ क्रमशः 1%, 2% और 3% हैं, तो Z में अधिकतम प्रतिशत अनिश्चितता ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "7%",
+          "hi": "7%"
+        },
+        {
+          "en": "8%",
+          "hi": "8%"
+        },
+        {
+          "en": "6%",
+          "hi": "6%"
+        },
+        {
+          "en": "5%",
+          "hi": "5%"
+        }
+      ]
+    },
+    {
+      "id": "physics-units-dimensions_Q226",
+      "difficulty": "Extreme",
+      "question": {
+        "en": "Olympiad-level: Using dimensional analysis, express the Planck length l_P in terms of gravitational constant G, Planck's constant h, and speed of light c as l_P ∝ G^a h^b c^d. Find (a, b, d).",
+        "hi": "ओलंपियाड स्तर: विमीय विश्लेषण से प्लांक लंबाई l_P को G, h और c के पदों में l_P ∝ G^a h^b c^d लिखें। (a, b, d) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "(1/2, −1/2, −3/2)",
+          "hi": "(1/2, −1/2, −3/2)"
+        },
+        {
+          "en": "(1/2, 1/2, −5/2)",
+          "hi": "(1/2, 1/2, −5/2)"
+        },
+        {
+          "en": "(1/2, 1/2, −3/2)",
+          "hi": "(1/2, 1/2, −3/2)"
+        },
+        {
+          "en": "(1, 1/2, −3/2)",
+          "hi": "(1, 1/2, −3/2)"
+        }
+      ]
+    },
+    {
+      "id": "physics-units-dimensions_Q227",
+      "difficulty": "Extreme",
+      "question": {
+        "en": "Olympiad-level: In Poiseuille's flow Q = πPr⁴/(8ηl), the fractional uncertainties in P, r, η, and l are 2%, 1%, 1%, and 1% respectively. What is the maximum percentage uncertainty in Q?",
+        "hi": "ओलंपियाड स्तर: पॉइज़ुइली प्रवाह Q = πPr⁴/(8ηl) में P, r, η और l की प्रतिशत त्रुटियाँ क्रमशः 2%, 1%, 1% और 1% हैं। Q में अधिकतम प्रतिशत त्रुटि क्या है?"
+      },
+      "options": [
+        {
+          "en": "('10', '10')%",
+          "hi": "('10', '10')%"
+        },
+        {
+          "en": "8%",
+          "hi": "8%"
+        },
+        {
+          "en": "('9', '9')%",
+          "hi": "('9', '9')%"
+        },
+        {
+          "en": "('7', '7')%",
+          "hi": "('7', '7')%"
+        }
+      ]
+    },
+    {
+      "id": "physics-units-dimensions_Q228",
+      "difficulty": "Extreme",
+      "question": {
+        "en": "Olympiad-level: Express the Planck mass m_P in terms of G, h, and c as m_P ∝ G^a h^b c^d. Find (a, b, d).",
+        "hi": "ओलंपियाड स्तर: प्लांक द्रव्यमान m_P को G, h और c के पदों में m_P ∝ G^a h^b c^d लिखें। (a, b, d) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "(−1, 1/2, 1/2)",
+          "hi": "(−1, 1/2, 1/2)"
+        },
+        {
+          "en": "(−1/2, 1/2, −1/2)",
+          "hi": "(−1/2, 1/2, −1/2)"
+        },
+        {
+          "en": "(−1/2, 1/2, 1/2)",
+          "hi": "(−1/2, 1/2, 1/2)"
+        },
+        {
+          "en": "(1/2, 1/2, 1/2)",
+          "hi": "(1/2, 1/2, 1/2)"
+        }
+      ]
+    },
+    {
+      "id": "physics-units-dimensions_Q229",
+      "difficulty": "Hard",
+      "topic": "Error Analysis",
+      "subtopic": "Multi-Variable Sensor Scaling",
+      "question": {
+        "en": "For sensor model brass obeying Z = A^2 B^1 / C^1, if percentage uncertainties in A, B, and C are 1%, 2%, and 3% respectively, find the maximum percentage uncertainty in Z.",
+        "hi": "संवेदक मॉडल brass (Z = A^2 B^1 / C^1) के लिए यदि A, B और C में प्रतिशत अनिश्चितताएँ क्रमशः 1%, 2% और 3% हैं, तो Z में अधिकतम प्रतिशत अनिश्चितता ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "8%",
+          "hi": "8%"
+        },
+        {
+          "en": "9%",
+          "hi": "9%"
+        },
+        {
+          "en": "6%",
+          "hi": "6%"
+        },
+        {
+          "en": "7%",
+          "hi": "7%"
+        }
+      ]
+    },
+    {
+      "id": "physics-units-dimensions_Q230",
+      "difficulty": "Hard",
+      "topic": "Dimensional Analysis",
+      "subtopic": "Dimensional Ratios",
+      "question": {
+        "en": "What is the dimensional formula of the ratio (Magnetic Flux) / (Electric Current)?",
+        "hi": "अनुपात (Magnetic Flux) / (Electric Current) का विमीय सूत्र क्या है?"
+      },
+      "options": [
+        {
+          "en": "[M L² T⁻² A⁻²]",
+          "hi": "[M L² T⁻² A⁻²]"
+        },
+        {
+          "en": "[M L² T⁻³ A⁻²]",
+          "hi": "[M L² T⁻³ A⁻²]"
+        },
+        {
+          "en": "[M L² T⁻² A⁻¹]",
+          "hi": "[M L² T⁻² A⁻¹]"
+        },
+        {
+          "en": "[L² A⁻¹]",
+          "hi": "[L² A⁻¹]"
+        }
+      ]
+    },
+    {
+      "id": "physics-units-dimensions_Q231",
+      "difficulty": "Hard",
+      "topic": "Dimensional Analysis",
+      "subtopic": "Dimensional Ratios",
+      "question": {
+        "en": "What is the dimensional formula of the ratio (Bohr Magneton) / (Planck's Constant)?",
+        "hi": "अनुपात (Bohr Magneton) / (Planck's Constant) का विमीय सूत्र क्या है?"
+      },
+      "options": [
+        {
+          "en": "[M T⁻¹ A]",
+          "hi": "[M T⁻¹ A]"
+        },
+        {
+          "en": "[L² A]",
+          "hi": "[L² A]"
+        },
+        {
+          "en": "[M⁻¹ T A]",
+          "hi": "[M⁻¹ T A]"
+        },
+        {
+          "en": "[M⁻¹ A]",
+          "hi": "[M⁻¹ A]"
+        }
+      ]
+    },
+    {
+      "id": "physics-units-dimensions_Q232",
+      "difficulty": "Hard",
+      "topic": "Dimensional Analysis",
+      "subtopic": "Dimensional Ratios",
+      "question": {
+        "en": "What is the dimensional formula of the ratio (Rydberg Constant) / (Wave Number)?",
+        "hi": "अनुपात (Rydberg Constant) / (Wave Number) का विमीय सूत्र क्या है?"
+      },
+      "options": [
+        {
+          "en": "[L⁻¹]",
+          "hi": "[L⁻¹]"
+        },
+        {
+          "en": "[L]",
+          "hi": "[L]"
+        },
+        {
+          "en": "[T⁻¹]",
+          "hi": "[T⁻¹]"
+        },
+        {
+          "en": "[M⁰ L⁰ T⁰]",
+          "hi": "[M⁰ L⁰ T⁰]"
+        }
+      ]
+    },
+    {
+      "id": "physics-units-dimensions_Q233",
+      "difficulty": "Hard",
+      "topic": "Dimensional Analysis",
+      "subtopic": "Dimensional Ratios",
+      "question": {
+        "en": "What is the dimensional formula of the ratio (Bulk Modulus) / (Compressibility)?",
+        "hi": "अनुपात (Bulk Modulus) / (Compressibility) का विमीय सूत्र क्या है?"
+      },
+      "options": [
+        {
+          "en": "[M² L⁻² T⁻⁴]",
+          "hi": "[M² L⁻² T⁻⁴]"
+        },
+        {
+          "en": "[M⁰ L⁰ T⁰]",
+          "hi": "[M⁰ L⁰ T⁰]"
+        },
+        {
+          "en": "[M L⁻¹ T⁻²]",
+          "hi": "[M L⁻¹ T⁻²]"
+        },
+        {
+          "en": "[M⁻¹ L T²]",
+          "hi": "[M⁻¹ L T²]"
+        }
+      ]
+    },
+    {
+      "id": "physics-units-dimensions_Q234",
+      "difficulty": "Hard",
+      "topic": "Dimensional Analysis",
+      "subtopic": "Dimensional Ratios",
+      "question": {
+        "en": "What is the dimensional formula of the ratio (Specific Heat) / (Entropy per unit mass)?",
+        "hi": "अनुपात (Specific Heat) / (Entropy per unit mass) का विमीय सूत्र क्या है?"
+      },
+      "options": [
+        {
+          "en": "[M⁰ L⁰ T⁰]",
+          "hi": "[M⁰ L⁰ T⁰]"
+        },
+        {
+          "en": "[K]",
+          "hi": "[K]"
+        },
+        {
+          "en": "[K⁻¹]",
+          "hi": "[K⁻¹]"
+        },
+        {
+          "en": "[M]",
+          "hi": "[M]"
+        }
+      ]
+    },
+    {
+      "id": "physics-units-dimensions_Q235",
+      "difficulty": "Hard",
+      "topic": "Unit Systems",
+      "subtopic": "Unit Scaling",
+      "question": {
+        "en": "If the fundamental units of mass, length, and time are multiplied by 2, 2, and 2 respectively, by what factor does the derived unit of Force change (system alpha)?",
+        "hi": "यदि द्रव्यमान, लंबाई और समय के मूल मात्रकों को क्रमशः 2, 2 और 2 गुना कर दिया जाए, तो बल का व्युत्पन्न मात्रक कितने गुना हो जाएगा (प्रणाली alpha)?"
+      },
+      "options": [
+        {
+          "en": "1",
+          "hi": "1"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "1/2",
+          "hi": "1/2"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        }
+      ]
+    },
+    {
+      "id": "physics-units-dimensions_Q236",
+      "difficulty": "Hard",
+      "topic": "Unit Systems",
+      "subtopic": "Numerical Value Conversion",
+      "question": {
+        "en": "In a new system of units where 1 unit mass = 2 kg, 1 unit length = 3 m, and 1 unit time = 2 s, what is the numerical value of 1 SI unit of Force?",
+        "hi": "मात्रक प्रणाली beta में 1 मात्रक द्रव्यमान = 2 kg, 1 मात्रक लंबाई = 3 m और 1 मात्रक समय = 2 s है। बल के 1 SI मात्रक का संख्यात्मक मान क्या होगा?"
+      },
+      "options": [
+        {
+          "en": "4/3",
+          "hi": "4/3"
+        },
+        {
+          "en": "1/3",
+          "hi": "1/3"
+        },
+        {
+          "en": "3/2",
+          "hi": "3/2"
+        },
+        {
+          "en": "2/3",
+          "hi": "2/3"
+        }
+      ]
+    },
+    {
+      "id": "physics-units-dimensions_Q237",
+      "difficulty": "Hard",
+      "topic": "Unit Systems",
+      "subtopic": "Unit Scaling",
+      "question": {
+        "en": "If the fundamental units of mass, length, and time are multiplied by 3, 2, and 2 respectively, by what factor does the derived unit of Force change (system gamma)?",
+        "hi": "यदि द्रव्यमान, लंबाई और समय के मूल मात्रकों को क्रमशः 3, 2 और 2 गुना कर दिया जाए, तो बल का व्युत्पन्न मात्रक कितने गुना हो जाएगा (प्रणाली gamma)?"
+      },
+      "options": [
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "3/2",
+          "hi": "3/2"
+        },
+        {
+          "en": "3/4",
+          "hi": "3/4"
+        },
+        {
+          "en": "2/3",
+          "hi": "2/3"
+        }
+      ]
+    },
+    {
+      "id": "physics-units-dimensions_Q238",
+      "difficulty": "Hard",
+      "topic": "Unit Systems",
+      "subtopic": "Unit Scaling",
+      "question": {
+        "en": "If the fundamental units of mass, length, and time are multiplied by 4, 2, and 2 respectively, by what factor does the derived unit of Force change (system epsilon)?",
+        "hi": "यदि द्रव्यमान, लंबाई और समय के मूल मात्रकों को क्रमशः 4, 2 और 2 गुना कर दिया जाए, तो बल का व्युत्पन्न मात्रक कितने गुना हो जाएगा (प्रणाली epsilon)?"
+      },
+      "options": [
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        },
+        {
+          "en": "1/2",
+          "hi": "1/2"
+        }
+      ]
+    },
+    {
+      "id": "physics-units-dimensions_Q239",
+      "difficulty": "Pro Max",
+      "topic": "Unit Systems",
+      "subtopic": "Unit Scaling",
+      "question": {
+        "en": "If the fundamental units of mass, length, and time are multiplied by 5, 2, and 2 respectively, by what factor does the derived unit of Force change (system eta)?",
+        "hi": "यदि द्रव्यमान, लंबाई और समय के मूल मात्रकों को क्रमशः 5, 2 और 2 गुना कर दिया जाए, तो बल का व्युत्पन्न मात्रक कितने गुना हो जाएगा (प्रणाली eta)?"
+      },
+      "options": [
+        {
+          "en": "5/2",
+          "hi": "5/2"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "5/4",
+          "hi": "5/4"
+        },
+        {
+          "en": "2/5",
+          "hi": "2/5"
+        }
+      ]
+    },
+    {
+      "id": "physics-units-dimensions_Q240",
+      "difficulty": "Pro Max",
+      "topic": "Unit Systems",
+      "subtopic": "Unit Scaling",
+      "question": {
+        "en": "If the fundamental units of mass, length, and time are multiplied by 3, 3, and 2 respectively, by what factor does the derived unit of Force change (system iota)?",
+        "hi": "यदि द्रव्यमान, लंबाई और समय के मूल मात्रकों को क्रमशः 3, 3 और 2 गुना कर दिया जाए, तो बल का व्युत्पन्न मात्रक कितने गुना हो जाएगा (प्रणाली iota)?"
+      },
+      "options": [
+        {
+          "en": "9/4",
+          "hi": "9/4"
+        },
+        {
+          "en": "9/2",
+          "hi": "9/2"
+        },
+        {
+          "en": "9/8",
+          "hi": "9/8"
+        },
+        {
+          "en": "4/9",
+          "hi": "4/9"
+        }
+      ]
+    },
+    {
+      "id": "physics-units-dimensions_Q241",
+      "difficulty": "Hard",
+      "topic": "Unit Systems",
+      "subtopic": "Unit Scaling",
+      "question": {
+        "en": "If the fundamental units of mass, length, and time are multiplied by 2, 2, and 2 respectively, by what factor does the derived unit of Energy change (system alpha)?",
+        "hi": "यदि द्रव्यमान, लंबाई और समय के मूल मात्रकों को क्रमशः 2, 2 और 2 गुना कर दिया जाए, तो ऊर्जा का व्युत्पन्न मात्रक कितने गुना हो जाएगा (प्रणाली alpha)?"
+      },
+      "options": [
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "1/2",
+          "hi": "1/2"
+        }
+      ]
+    },
+    {
+      "id": "physics-units-dimensions_Q242",
+      "difficulty": "Hard",
+      "topic": "Unit Systems",
+      "subtopic": "Numerical Value Conversion",
+      "question": {
+        "en": "In a new system of units where 1 unit mass = 2 kg, 1 unit length = 3 m, and 1 unit time = 2 s, what is the numerical value of 1 SI unit of Energy?",
+        "hi": "मात्रक प्रणाली beta में 1 मात्रक द्रव्यमान = 2 kg, 1 मात्रक लंबाई = 3 m और 1 मात्रक समय = 2 s है। ऊर्जा के 1 SI मात्रक का संख्यात्मक मान क्या होगा?"
+      },
+      "options": [
+        {
+          "en": "4/9",
+          "hi": "4/9"
+        },
+        {
+          "en": "2/9",
+          "hi": "2/9"
+        },
+        {
+          "en": "1/9",
+          "hi": "1/9"
+        },
+        {
+          "en": "9/2",
+          "hi": "9/2"
+        }
+      ]
+    },
+    {
+      "id": "physics-units-dimensions_Q243",
+      "difficulty": "Hard",
+      "topic": "Unit Systems",
+      "subtopic": "Unit Scaling",
+      "question": {
+        "en": "If the fundamental units of mass, length, and time are multiplied by 3, 2, and 2 respectively, by what factor does the derived unit of Energy change (system gamma)?",
+        "hi": "यदि द्रव्यमान, लंबाई और समय के मूल मात्रकों को क्रमशः 3, 2 और 2 गुना कर दिया जाए, तो ऊर्जा का व्युत्पन्न मात्रक कितने गुना हो जाएगा (प्रणाली gamma)?"
+      },
+      "options": [
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "3/2",
+          "hi": "3/2"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "1/3",
+          "hi": "1/3"
+        }
+      ]
+    },
+    {
+      "id": "physics-units-dimensions_Q244",
+      "difficulty": "Hard",
+      "topic": "Unit Systems",
+      "subtopic": "Unit Scaling",
+      "question": {
+        "en": "If the fundamental units of mass, length, and time are multiplied by 4, 2, and 2 respectively, by what factor does the derived unit of Energy change (system epsilon)?",
+        "hi": "यदि द्रव्यमान, लंबाई और समय के मूल मात्रकों को क्रमशः 4, 2 और 2 गुना कर दिया जाए, तो ऊर्जा का व्युत्पन्न मात्रक कितने गुना हो जाएगा (प्रणाली epsilon)?"
+      },
+      "options": [
+        {
+          "en": "8",
+          "hi": "8"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "1/4",
+          "hi": "1/4"
+        }
+      ]
+    },
+    {
+      "id": "physics-units-dimensions_Q245",
+      "difficulty": "Pro Max",
+      "topic": "Unit Systems",
+      "subtopic": "Unit Scaling",
+      "question": {
+        "en": "If the fundamental units of mass, length, and time are multiplied by 5, 2, and 2 respectively, by what factor does the derived unit of Energy change (system eta)?",
+        "hi": "यदि द्रव्यमान, लंबाई और समय के मूल मात्रकों को क्रमशः 5, 2 और 2 गुना कर दिया जाए, तो ऊर्जा का व्युत्पन्न मात्रक कितने गुना हो जाएगा (प्रणाली eta)?"
+      },
+      "options": [
+        {
+          "en": "10",
+          "hi": "10"
+        },
+        {
+          "en": "5/2",
+          "hi": "5/2"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "1/5",
+          "hi": "1/5"
+        }
+      ]
+    },
+    {
+      "id": "physics-units-dimensions_Q246",
+      "difficulty": "Pro Max",
+      "topic": "Unit Systems",
+      "subtopic": "Unit Scaling",
+      "question": {
+        "en": "If the fundamental units of mass, length, and time are multiplied by 3, 3, and 2 respectively, by what factor does the derived unit of Energy change (system iota)?",
+        "hi": "यदि द्रव्यमान, लंबाई और समय के मूल मात्रकों को क्रमशः 3, 3 और 2 गुना कर दिया जाए, तो ऊर्जा का व्युत्पन्न मात्रक कितने गुना हो जाएगा (प्रणाली iota)?"
+      },
+      "options": [
+        {
+          "en": "27/2",
+          "hi": "27/2"
+        },
+        {
+          "en": "27/8",
+          "hi": "27/8"
+        },
+        {
+          "en": "27/4",
+          "hi": "27/4"
+        },
+        {
+          "en": "4/27",
+          "hi": "4/27"
+        }
+      ]
+    },
+    {
+      "id": "physics-units-dimensions_Q247",
+      "difficulty": "Hard",
+      "topic": "Unit Systems",
+      "subtopic": "Unit Scaling",
+      "question": {
+        "en": "If the fundamental units of mass, length, and time are multiplied by 2, 2, and 2 respectively, by what factor does the derived unit of Power change (system alpha)?",
+        "hi": "यदि द्रव्यमान, लंबाई और समय के मूल मात्रकों को क्रमशः 2, 2 और 2 गुना कर दिया जाए, तो शक्ति का व्युत्पन्न मात्रक कितने गुना हो जाएगा (प्रणाली alpha)?"
+      },
+      "options": [
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "1/2",
+          "hi": "1/2"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        }
+      ]
+    },
+    {
+      "id": "physics-units-dimensions_Q248",
+      "difficulty": "Hard",
+      "topic": "Unit Systems",
+      "subtopic": "Numerical Value Conversion",
+      "question": {
+        "en": "In a new system of units where 1 unit mass = 2 kg, 1 unit length = 3 m, and 1 unit time = 2 s, what is the numerical value of 1 SI unit of Power?",
+        "hi": "मात्रक प्रणाली beta में 1 मात्रक द्रव्यमान = 2 kg, 1 मात्रक लंबाई = 3 m और 1 मात्रक समय = 2 s है। शक्ति के 1 SI मात्रक का संख्यात्मक मान क्या होगा?"
+      },
+      "options": [
+        {
+          "en": "4/9",
+          "hi": "4/9"
+        },
+        {
+          "en": "8/9",
+          "hi": "8/9"
+        },
+        {
+          "en": "2/9",
+          "hi": "2/9"
+        },
+        {
+          "en": "9/4",
+          "hi": "9/4"
+        }
+      ]
+    },
+    {
+      "id": "physics-units-dimensions_Q249",
+      "difficulty": "Hard",
+      "topic": "Unit Systems",
+      "subtopic": "Unit Scaling",
+      "question": {
+        "en": "If the fundamental units of mass, length, and time are multiplied by 3, 2, and 2 respectively, by what factor does the derived unit of Power change (system gamma)?",
+        "hi": "यदि द्रव्यमान, लंबाई और समय के मूल मात्रकों को क्रमशः 3, 2 और 2 गुना कर दिया जाए, तो शक्ति का व्युत्पन्न मात्रक कितने गुना हो जाएगा (प्रणाली gamma)?"
+      },
+      "options": [
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "3/4",
+          "hi": "3/4"
+        },
+        {
+          "en": "3/2",
+          "hi": "3/2"
+        },
+        {
+          "en": "2/3",
+          "hi": "2/3"
+        }
+      ]
+    },
+    {
+      "id": "physics-units-dimensions_Q250",
+      "difficulty": "Hard",
+      "topic": "Unit Systems",
+      "subtopic": "Unit Scaling",
+      "question": {
+        "en": "If the fundamental units of mass, length, and time are multiplied by 4, 2, and 2 respectively, by what factor does the derived unit of Power change (system epsilon)?",
+        "hi": "यदि द्रव्यमान, लंबाई और समय के मूल मात्रकों को क्रमशः 4, 2 और 2 गुना कर दिया जाए, तो शक्ति का व्युत्पन्न मात्रक कितने गुना हो जाएगा (प्रणाली epsilon)?"
+      },
+      "options": [
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        },
+        {
+          "en": "1/2",
+          "hi": "1/2"
+        }
+      ]
+    },
+    {
+      "id": "physics-units-dimensions_Q251",
+      "difficulty": "Pro Max",
+      "topic": "Unit Systems",
+      "subtopic": "Unit Scaling",
+      "question": {
+        "en": "If the fundamental units of mass, length, and time are multiplied by 5, 2, and 2 respectively, by what factor does the derived unit of Power change (system eta)?",
+        "hi": "यदि द्रव्यमान, लंबाई और समय के मूल मात्रकों को क्रमशः 5, 2 और 2 गुना कर दिया जाए, तो शक्ति का व्युत्पन्न मात्रक कितने गुना हो जाएगा (प्रणाली eta)?"
+      },
+      "options": [
+        {
+          "en": "5/2",
+          "hi": "5/2"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "5/4",
+          "hi": "5/4"
+        },
+        {
+          "en": "2/5",
+          "hi": "2/5"
+        }
+      ]
+    },
+    {
+      "id": "physics-units-dimensions_Q252",
+      "difficulty": "Pro Max",
+      "topic": "Unit Systems",
+      "subtopic": "Unit Scaling",
+      "question": {
+        "en": "If the fundamental units of mass, length, and time are multiplied by 3, 3, and 2 respectively, by what factor does the derived unit of Power change (system iota)?",
+        "hi": "यदि द्रव्यमान, लंबाई और समय के मूल मात्रकों को क्रमशः 3, 3 और 2 गुना कर दिया जाए, तो शक्ति का व्युत्पन्न मात्रक कितने गुना हो जाएगा (प्रणाली iota)?"
+      },
+      "options": [
+        {
+          "en": "27/4",
+          "hi": "27/4"
+        },
+        {
+          "en": "27/16",
+          "hi": "27/16"
+        },
+        {
+          "en": "8/27",
+          "hi": "8/27"
+        },
+        {
+          "en": "27/8",
+          "hi": "27/8"
+        }
+      ]
+    },
+    {
+      "id": "physics-units-dimensions_Q253",
+      "difficulty": "Hard",
+      "topic": "Unit Systems",
+      "subtopic": "Unit Scaling",
+      "question": {
+        "en": "If the fundamental units of mass, length, and time are multiplied by 2, 2, and 2 respectively, by what factor does the derived unit of Pressure change (system alpha)?",
+        "hi": "यदि द्रव्यमान, लंबाई और समय के मूल मात्रकों को क्रमशः 2, 2 और 2 गुना कर दिया जाए, तो दाब का व्युत्पन्न मात्रक कितने गुना हो जाएगा (प्रणाली alpha)?"
+      },
+      "options": [
+        {
+          "en": "1/2",
+          "hi": "1/2"
+        },
+        {
+          "en": "1/8",
+          "hi": "1/8"
+        },
+        {
+          "en": "1/4",
+          "hi": "1/4"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        }
+      ]
+    },
+    {
+      "id": "physics-units-dimensions_Q254",
+      "difficulty": "Hard",
+      "topic": "Unit Systems",
+      "subtopic": "Numerical Value Conversion",
+      "question": {
+        "en": "In a new system of units where 1 unit mass = 2 kg, 1 unit length = 3 m, and 1 unit time = 2 s, what is the numerical value of 1 SI unit of Pressure?",
+        "hi": "मात्रक प्रणाली beta में 1 मात्रक द्रव्यमान = 2 kg, 1 मात्रक लंबाई = 3 m और 1 मात्रक समय = 2 s है। दाब के 1 SI मात्रक का संख्यात्मक मान क्या होगा?"
+      },
+      "options": [
+        {
+          "en": "12",
+          "hi": "12"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "1/6",
+          "hi": "1/6"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        }
+      ]
+    },
+    {
+      "id": "physics-units-dimensions_Q255",
+      "difficulty": "Hard",
+      "topic": "Unit Systems",
+      "subtopic": "Unit Scaling",
+      "question": {
+        "en": "If the fundamental units of mass, length, and time are multiplied by 3, 2, and 2 respectively, by what factor does the derived unit of Pressure change (system gamma)?",
+        "hi": "यदि द्रव्यमान, लंबाई और समय के मूल मात्रकों को क्रमशः 3, 2 और 2 गुना कर दिया जाए, तो दाब का व्युत्पन्न मात्रक कितने गुना हो जाएगा (प्रणाली gamma)?"
+      },
+      "options": [
+        {
+          "en": "3/4",
+          "hi": "3/4"
+        },
+        {
+          "en": "3/16",
+          "hi": "3/16"
+        },
+        {
+          "en": "3/8",
+          "hi": "3/8"
+        },
+        {
+          "en": "8/3",
+          "hi": "8/3"
+        }
+      ]
+    },
+    {
+      "id": "physics-units-dimensions_Q256",
+      "difficulty": "Hard",
+      "topic": "Unit Systems",
+      "subtopic": "Unit Scaling",
+      "question": {
+        "en": "If the fundamental units of mass, length, and time are multiplied by 4, 2, and 2 respectively, by what factor does the derived unit of Pressure change (system epsilon)?",
+        "hi": "यदि द्रव्यमान, लंबाई और समय के मूल मात्रकों को क्रमशः 4, 2 और 2 गुना कर दिया जाए, तो दाब का व्युत्पन्न मात्रक कितने गुना हो जाएगा (प्रणाली epsilon)?"
+      },
+      "options": [
+        {
+          "en": "1",
+          "hi": "1"
+        },
+        {
+          "en": "1/4",
+          "hi": "1/4"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "1/2",
+          "hi": "1/2"
+        }
+      ]
+    },
+    {
+      "id": "physics-units-dimensions_Q257",
+      "difficulty": "Pro Max",
+      "topic": "Unit Systems",
+      "subtopic": "Unit Scaling",
+      "question": {
+        "en": "If the fundamental units of mass, length, and time are multiplied by 5, 2, and 2 respectively, by what factor does the derived unit of Pressure change (system eta)?",
+        "hi": "यदि द्रव्यमान, लंबाई और समय के मूल मात्रकों को क्रमशः 5, 2 और 2 गुना कर दिया जाए, तो दाब का व्युत्पन्न मात्रक कितने गुना हो जाएगा (प्रणाली eta)?"
+      },
+      "options": [
+        {
+          "en": "5/4",
+          "hi": "5/4"
+        },
+        {
+          "en": "5/16",
+          "hi": "5/16"
+        },
+        {
+          "en": "5/8",
+          "hi": "5/8"
+        },
+        {
+          "en": "8/5",
+          "hi": "8/5"
+        }
+      ]
+    },
+    {
+      "id": "physics-units-dimensions_Q258",
+      "difficulty": "Pro Max",
+      "topic": "Unit Systems",
+      "subtopic": "Unit Scaling",
+      "question": {
+        "en": "If the fundamental units of mass, length, and time are multiplied by 3, 3, and 2 respectively, by what factor does the derived unit of Pressure change (system iota)?",
+        "hi": "यदि द्रव्यमान, लंबाई और समय के मूल मात्रकों को क्रमशः 3, 3 और 2 गुना कर दिया जाए, तो दाब का व्युत्पन्न मात्रक कितने गुना हो जाएगा (प्रणाली iota)?"
+      },
+      "options": [
+        {
+          "en": "1/4",
+          "hi": "1/4"
+        },
+        {
+          "en": "1/2",
+          "hi": "1/2"
+        },
+        {
+          "en": "1/8",
+          "hi": "1/8"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        }
+      ]
+    },
+    {
+      "id": "physics-units-dimensions_Q259",
+      "difficulty": "Hard",
+      "topic": "Unit Systems",
+      "subtopic": "Unit Scaling",
+      "question": {
+        "en": "If the fundamental units of mass, length, and time are multiplied by 2, 2, and 2 respectively, by what factor does the derived unit of Density change (system alpha)?",
+        "hi": "यदि द्रव्यमान, लंबाई और समय के मूल मात्रकों को क्रमशः 2, 2 और 2 गुना कर दिया जाए, तो घनत्व का व्युत्पन्न मात्रक कितने गुना हो जाएगा (प्रणाली alpha)?"
+      },
+      "options": [
+        {
+          "en": "1/2",
+          "hi": "1/2"
+        },
+        {
+          "en": "1/8",
+          "hi": "1/8"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "1/4",
+          "hi": "1/4"
+        }
+      ]
+    },
+    {
+      "id": "physics-units-dimensions_Q260",
+      "difficulty": "Hard",
+      "topic": "Unit Systems",
+      "subtopic": "Numerical Value Conversion",
+      "question": {
+        "en": "In a new system of units where 1 unit mass = 2 kg, 1 unit length = 3 m, and 1 unit time = 2 s, what is the numerical value of 1 SI unit of Density?",
+        "hi": "मात्रक प्रणाली beta में 1 मात्रक द्रव्यमान = 2 kg, 1 मात्रक लंबाई = 3 m और 1 मात्रक समय = 2 s है। घनत्व के 1 SI मात्रक का संख्यात्मक मान क्या होगा?"
+      },
+      "options": [
+        {
+          "en": "27",
+          "hi": "27"
+        },
+        {
+          "en": "27/4",
+          "hi": "27/4"
+        },
+        {
+          "en": "2/27",
+          "hi": "2/27"
+        },
+        {
+          "en": "27/2",
+          "hi": "27/2"
+        }
+      ]
+    },
+    {
+      "id": "physics-units-dimensions_Q261",
+      "difficulty": "Hard",
+      "topic": "Unit Systems",
+      "subtopic": "Unit Scaling",
+      "question": {
+        "en": "If the fundamental units of mass, length, and time are multiplied by 3, 2, and 2 respectively, by what factor does the derived unit of Density change (system gamma)?",
+        "hi": "यदि द्रव्यमान, लंबाई और समय के मूल मात्रकों को क्रमशः 3, 2 और 2 गुना कर दिया जाए, तो घनत्व का व्युत्पन्न मात्रक कितने गुना हो जाएगा (प्रणाली gamma)?"
+      },
+      "options": [
+        {
+          "en": "3/8",
+          "hi": "3/8"
+        },
+        {
+          "en": "3/4",
+          "hi": "3/4"
+        },
+        {
+          "en": "3/16",
+          "hi": "3/16"
+        },
+        {
+          "en": "8/3",
+          "hi": "8/3"
+        }
+      ]
+    },
+    {
+      "id": "physics-units-dimensions_Q262",
+      "difficulty": "Hard",
+      "topic": "Unit Systems",
+      "subtopic": "Unit Scaling",
+      "question": {
+        "en": "If the fundamental units of mass, length, and time are multiplied by 4, 2, and 2 respectively, by what factor does the derived unit of Density change (system epsilon)?",
+        "hi": "यदि द्रव्यमान, लंबाई और समय के मूल मात्रकों को क्रमशः 4, 2 और 2 गुना कर दिया जाए, तो घनत्व का व्युत्पन्न मात्रक कितने गुना हो जाएगा (प्रणाली epsilon)?"
+      },
+      "options": [
+        {
+          "en": "1",
+          "hi": "1"
+        },
+        {
+          "en": "1/4",
+          "hi": "1/4"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "1/2",
+          "hi": "1/2"
+        }
+      ]
+    },
+    {
+      "id": "physics-units-dimensions_Q263",
+      "difficulty": "Pro Max",
+      "topic": "Unit Systems",
+      "subtopic": "Unit Scaling",
+      "question": {
+        "en": "If the fundamental units of mass, length, and time are multiplied by 5, 2, and 2 respectively, by what factor does the derived unit of Density change (system eta)?",
+        "hi": "यदि द्रव्यमान, लंबाई और समय के मूल मात्रकों को क्रमशः 5, 2 और 2 गुना कर दिया जाए, तो घनत्व का व्युत्पन्न मात्रक कितने गुना हो जाएगा (प्रणाली eta)?"
+      },
+      "options": [
+        {
+          "en": "5/4",
+          "hi": "5/4"
+        },
+        {
+          "en": "5/16",
+          "hi": "5/16"
+        },
+        {
+          "en": "8/5",
+          "hi": "8/5"
+        },
+        {
+          "en": "5/8",
+          "hi": "5/8"
+        }
+      ]
+    },
+    {
+      "id": "physics-units-dimensions_Q264",
+      "difficulty": "Pro Max",
+      "topic": "Unit Systems",
+      "subtopic": "Unit Scaling",
+      "question": {
+        "en": "If the fundamental units of mass, length, and time are multiplied by 3, 3, and 2 respectively, by what factor does the derived unit of Density change (system iota)?",
+        "hi": "यदि द्रव्यमान, लंबाई और समय के मूल मात्रकों को क्रमशः 3, 3 और 2 गुना कर दिया जाए, तो घनत्व का व्युत्पन्न मात्रक कितने गुना हो जाएगा (प्रणाली iota)?"
+      },
+      "options": [
+        {
+          "en": "1/9",
+          "hi": "1/9"
+        },
+        {
+          "en": "2/9",
+          "hi": "2/9"
+        },
+        {
+          "en": "1/18",
+          "hi": "1/18"
+        },
+        {
+          "en": "9",
+          "hi": "9"
+        }
+      ]
+    },
+    {
+      "id": "physics-units-dimensions_Q265",
+      "difficulty": "Hard",
+      "topic": "Unit Systems",
+      "subtopic": "Unit Scaling",
+      "question": {
+        "en": "If the fundamental units of mass, length, and time are multiplied by 2, 2, and 2 respectively, by what factor does the derived unit of Surface Tension change (system alpha)?",
+        "hi": "यदि द्रव्यमान, लंबाई और समय के मूल मात्रकों को क्रमशः 2, 2 और 2 गुना कर दिया जाए, तो पृष्ठ तनाव का व्युत्पन्न मात्रक कितने गुना हो जाएगा (प्रणाली alpha)?"
+      },
+      "options": [
+        {
+          "en": "1",
+          "hi": "1"
+        },
+        {
+          "en": "1/2",
+          "hi": "1/2"
+        },
+        {
+          "en": "1/4",
+          "hi": "1/4"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        }
+      ]
+    },
+    {
+      "id": "physics-units-dimensions_Q266",
+      "difficulty": "Hard",
+      "topic": "Unit Systems",
+      "subtopic": "Numerical Value Conversion",
+      "question": {
+        "en": "In a new system of units where 1 unit mass = 2 kg, 1 unit length = 3 m, and 1 unit time = 2 s, what is the numerical value of 1 SI unit of Surface Tension?",
+        "hi": "मात्रक प्रणाली beta में 1 मात्रक द्रव्यमान = 2 kg, 1 मात्रक लंबाई = 3 m और 1 मात्रक समय = 2 s है। पृष्ठ तनाव के 1 SI मात्रक का संख्यात्मक मान क्या होगा?"
+      },
+      "options": [
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        },
+        {
+          "en": "1/2",
+          "hi": "1/2"
+        }
+      ]
+    },
+    {
+      "id": "physics-units-dimensions_Q267",
+      "difficulty": "Hard",
+      "topic": "Unit Systems",
+      "subtopic": "Unit Scaling",
+      "question": {
+        "en": "If the fundamental units of mass, length, and time are multiplied by 3, 2, and 2 respectively, by what factor does the derived unit of Surface Tension change (system gamma)?",
+        "hi": "यदि द्रव्यमान, लंबाई और समय के मूल मात्रकों को क्रमशः 3, 2 और 2 गुना कर दिया जाए, तो पृष्ठ तनाव का व्युत्पन्न मात्रक कितने गुना हो जाएगा (प्रणाली gamma)?"
+      },
+      "options": [
+        {
+          "en": "3/2",
+          "hi": "3/2"
+        },
+        {
+          "en": "3/8",
+          "hi": "3/8"
+        },
+        {
+          "en": "3/4",
+          "hi": "3/4"
+        },
+        {
+          "en": "4/3",
+          "hi": "4/3"
+        }
+      ]
+    },
+    {
+      "id": "physics-units-dimensions_Q268",
+      "difficulty": "Hard",
+      "topic": "Unit Systems",
+      "subtopic": "Unit Scaling",
+      "question": {
+        "en": "If the fundamental units of mass, length, and time are multiplied by 4, 2, and 2 respectively, by what factor does the derived unit of Surface Tension change (system epsilon)?",
+        "hi": "यदि द्रव्यमान, लंबाई और समय के मूल मात्रकों को क्रमशः 4, 2 और 2 गुना कर दिया जाए, तो पृष्ठ तनाव का व्युत्पन्न मात्रक कितने गुना हो जाएगा (प्रणाली epsilon)?"
+      },
+      "options": [
+        {
+          "en": "1",
+          "hi": "1"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "1/2",
+          "hi": "1/2"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        }
+      ]
+    },
+    {
+      "id": "physics-units-dimensions_Q269",
+      "difficulty": "Pro Max",
+      "topic": "Unit Systems",
+      "subtopic": "Unit Scaling",
+      "question": {
+        "en": "If the fundamental units of mass, length, and time are multiplied by 5, 2, and 2 respectively, by what factor does the derived unit of Surface Tension change (system eta)?",
+        "hi": "यदि द्रव्यमान, लंबाई और समय के मूल मात्रकों को क्रमशः 5, 2 और 2 गुना कर दिया जाए, तो पृष्ठ तनाव का व्युत्पन्न मात्रक कितने गुना हो जाएगा (प्रणाली eta)?"
+      },
+      "options": [
+        {
+          "en": "5/2",
+          "hi": "5/2"
+        },
+        {
+          "en": "5/8",
+          "hi": "5/8"
+        },
+        {
+          "en": "5/4",
+          "hi": "5/4"
+        },
+        {
+          "en": "4/5",
+          "hi": "4/5"
+        }
+      ]
+    },
+    {
+      "id": "physics-units-dimensions_Q270",
+      "difficulty": "Pro Max",
+      "topic": "Unit Systems",
+      "subtopic": "Unit Scaling",
+      "question": {
+        "en": "If the fundamental units of mass, length, and time are multiplied by 3, 3, and 2 respectively, by what factor does the derived unit of Surface Tension change (system iota)?",
+        "hi": "यदि द्रव्यमान, लंबाई और समय के मूल मात्रकों को क्रमशः 3, 3 और 2 गुना कर दिया जाए, तो पृष्ठ तनाव का व्युत्पन्न मात्रक कितने गुना हो जाएगा (प्रणाली iota)?"
+      },
+      "options": [
+        {
+          "en": "3/2",
+          "hi": "3/2"
+        },
+        {
+          "en": "3/8",
+          "hi": "3/8"
+        },
+        {
+          "en": "3/4",
+          "hi": "3/4"
+        },
+        {
+          "en": "4/3",
+          "hi": "4/3"
+        }
+      ]
+    },
+    {
+      "id": "physics-units-dimensions_Q271",
+      "difficulty": "Hard",
+      "topic": "Unit Systems",
+      "subtopic": "Unit Scaling",
+      "question": {
+        "en": "If the fundamental units of mass, length, and time are multiplied by 2, 2, and 2 respectively, by what factor does the derived unit of Viscosity change (system alpha)?",
+        "hi": "यदि द्रव्यमान, लंबाई और समय के मूल मात्रकों को क्रमशः 2, 2 और 2 गुना कर दिया जाए, तो श्यानता का व्युत्पन्न मात्रक कितने गुना हो जाएगा (प्रणाली alpha)?"
+      },
+      "options": [
+        {
+          "en": "1",
+          "hi": "1"
+        },
+        {
+          "en": "1/4",
+          "hi": "1/4"
+        },
+        {
+          "en": "1/2",
+          "hi": "1/2"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        }
+      ]
+    },
+    {
+      "id": "physics-units-dimensions_Q272",
+      "difficulty": "Hard",
+      "topic": "Unit Systems",
+      "subtopic": "Numerical Value Conversion",
+      "question": {
+        "en": "In a new system of units where 1 unit mass = 2 kg, 1 unit length = 3 m, and 1 unit time = 2 s, what is the numerical value of 1 SI unit of Viscosity?",
+        "hi": "मात्रक प्रणाली beta में 1 मात्रक द्रव्यमान = 2 kg, 1 मात्रक लंबाई = 3 m और 1 मात्रक समय = 2 s है। श्यानता के 1 SI मात्रक का संख्यात्मक मान क्या होगा?"
+      },
+      "options": [
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "3/2",
+          "hi": "3/2"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "1/3",
+          "hi": "1/3"
+        }
+      ]
+    },
+    {
+      "id": "physics-units-dimensions_Q273",
+      "difficulty": "Hard",
+      "topic": "Unit Systems",
+      "subtopic": "Unit Scaling",
+      "question": {
+        "en": "If the fundamental units of mass, length, and time are multiplied by 3, 2, and 2 respectively, by what factor does the derived unit of Viscosity change (system gamma)?",
+        "hi": "यदि द्रव्यमान, लंबाई और समय के मूल मात्रकों को क्रमशः 3, 2 और 2 गुना कर दिया जाए, तो श्यानता का व्युत्पन्न मात्रक कितने गुना हो जाएगा (प्रणाली gamma)?"
+      },
+      "options": [
+        {
+          "en": "3/2",
+          "hi": "3/2"
+        },
+        {
+          "en": "3/8",
+          "hi": "3/8"
+        },
+        {
+          "en": "4/3",
+          "hi": "4/3"
+        },
+        {
+          "en": "3/4",
+          "hi": "3/4"
+        }
+      ]
+    },
+    {
+      "id": "physics-units-dimensions_Q274",
+      "difficulty": "Hard",
+      "topic": "Unit Systems",
+      "subtopic": "Unit Scaling",
+      "question": {
+        "en": "If the fundamental units of mass, length, and time are multiplied by 4, 2, and 2 respectively, by what factor does the derived unit of Viscosity change (system epsilon)?",
+        "hi": "यदि द्रव्यमान, लंबाई और समय के मूल मात्रकों को क्रमशः 4, 2 और 2 गुना कर दिया जाए, तो श्यानता का व्युत्पन्न मात्रक कितने गुना हो जाएगा (प्रणाली epsilon)?"
+      },
+      "options": [
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "1/2",
+          "hi": "1/2"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        }
+      ]
+    },
+    {
+      "id": "physics-units-dimensions_Q275",
+      "difficulty": "Pro Max",
+      "topic": "Unit Systems",
+      "subtopic": "Unit Scaling",
+      "question": {
+        "en": "If the fundamental units of mass, length, and time are multiplied by 5, 2, and 2 respectively, by what factor does the derived unit of Viscosity change (system eta)?",
+        "hi": "यदि द्रव्यमान, लंबाई और समय के मूल मात्रकों को क्रमशः 5, 2 और 2 गुना कर दिया जाए, तो श्यानता का व्युत्पन्न मात्रक कितने गुना हो जाएगा (प्रणाली eta)?"
+      },
+      "options": [
+        {
+          "en": "5/4",
+          "hi": "5/4"
+        },
+        {
+          "en": "5/2",
+          "hi": "5/2"
+        },
+        {
+          "en": "5/8",
+          "hi": "5/8"
+        },
+        {
+          "en": "4/5",
+          "hi": "4/5"
+        }
+      ]
+    },
+    {
+      "id": "physics-units-dimensions_Q276",
+      "difficulty": "Pro Max",
+      "topic": "Unit Systems",
+      "subtopic": "Unit Scaling",
+      "question": {
+        "en": "If the fundamental units of mass, length, and time are multiplied by 3, 3, and 2 respectively, by what factor does the derived unit of Viscosity change (system iota)?",
+        "hi": "यदि द्रव्यमान, लंबाई और समय के मूल मात्रकों को क्रमशः 3, 3 और 2 गुना कर दिया जाए, तो श्यानता का व्युत्पन्न मात्रक कितने गुना हो जाएगा (प्रणाली iota)?"
+      },
+      "options": [
+        {
+          "en": "1",
+          "hi": "1"
+        },
+        {
+          "en": "1/2",
+          "hi": "1/2"
+        },
+        {
+          "en": "1/4",
+          "hi": "1/4"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        }
+      ]
+    },
+    {
+      "id": "physics-units-dimensions_Q277",
+      "difficulty": "Hard",
+      "topic": "Unit Systems",
+      "subtopic": "Unit Scaling",
+      "question": {
+        "en": "If the fundamental units of mass, length, and time are multiplied by 2, 2, and 2 respectively, by what factor does the derived unit of Angular Momentum change (system alpha)?",
+        "hi": "यदि द्रव्यमान, लंबाई और समय के मूल मात्रकों को क्रमशः 2, 2 और 2 गुना कर दिया जाए, तो कोणीय संवेग का व्युत्पन्न मात्रक कितने गुना हो जाएगा (प्रणाली alpha)?"
+      },
+      "options": [
+        {
+          "en": "8",
+          "hi": "8"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "1/4",
+          "hi": "1/4"
+        }
+      ]
+    },
+    {
+      "id": "physics-units-dimensions_Q278",
+      "difficulty": "Hard",
+      "topic": "Unit Systems",
+      "subtopic": "Numerical Value Conversion",
+      "question": {
+        "en": "In a new system of units where 1 unit mass = 2 kg, 1 unit length = 3 m, and 1 unit time = 2 s, what is the numerical value of 1 SI unit of Angular Momentum?",
+        "hi": "मात्रक प्रणाली beta में 1 मात्रक द्रव्यमान = 2 kg, 1 मात्रक लंबाई = 3 m और 1 मात्रक समय = 2 s है। कोणीय संवेग के 1 SI मात्रक का संख्यात्मक मान क्या होगा?"
+      },
+      "options": [
+        {
+          "en": "2/9",
+          "hi": "2/9"
+        },
+        {
+          "en": "1/18",
+          "hi": "1/18"
+        },
+        {
+          "en": "9",
+          "hi": "9"
+        },
+        {
+          "en": "1/9",
+          "hi": "1/9"
+        }
+      ]
+    },
+    {
+      "id": "physics-units-dimensions_Q279",
+      "difficulty": "Hard",
+      "topic": "Unit Systems",
+      "subtopic": "Unit Scaling",
+      "question": {
+        "en": "If the fundamental units of mass, length, and time are multiplied by 3, 2, and 2 respectively, by what factor does the derived unit of Angular Momentum change (system gamma)?",
+        "hi": "यदि द्रव्यमान, लंबाई और समय के मूल मात्रकों को क्रमशः 3, 2 और 2 गुना कर दिया जाए, तो कोणीय संवेग का व्युत्पन्न मात्रक कितने गुना हो जाएगा (प्रणाली gamma)?"
+      },
+      "options": [
+        {
+          "en": "12",
+          "hi": "12"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "1/6",
+          "hi": "1/6"
+        }
+      ]
+    },
+    {
+      "id": "physics-units-dimensions_Q280",
+      "difficulty": "Hard",
+      "topic": "Unit Systems",
+      "subtopic": "Unit Scaling",
+      "question": {
+        "en": "If the fundamental units of mass, length, and time are multiplied by 4, 2, and 2 respectively, by what factor does the derived unit of Angular Momentum change (system epsilon)?",
+        "hi": "यदि द्रव्यमान, लंबाई और समय के मूल मात्रकों को क्रमशः 4, 2 और 2 गुना कर दिया जाए, तो कोणीय संवेग का व्युत्पन्न मात्रक कितने गुना हो जाएगा (प्रणाली epsilon)?"
+      },
+      "options": [
+        {
+          "en": "16",
+          "hi": "16"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "1/8",
+          "hi": "1/8"
+        },
+        {
+          "en": "8",
+          "hi": "8"
+        }
+      ]
+    },
+    {
+      "id": "physics-units-dimensions_Q281",
+      "difficulty": "Pro Max",
+      "topic": "Unit Systems",
+      "subtopic": "Unit Scaling",
+      "question": {
+        "en": "If the fundamental units of mass, length, and time are multiplied by 5, 2, and 2 respectively, by what factor does the derived unit of Angular Momentum change (system eta)?",
+        "hi": "यदि द्रव्यमान, लंबाई और समय के मूल मात्रकों को क्रमशः 5, 2 और 2 गुना कर दिया जाए, तो कोणीय संवेग का व्युत्पन्न मात्रक कितने गुना हो जाएगा (प्रणाली eta)?"
+      },
+      "options": [
+        {
+          "en": "20",
+          "hi": "20"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "10",
+          "hi": "10"
+        },
+        {
+          "en": "1/10",
+          "hi": "1/10"
+        }
+      ]
+    },
+    {
+      "id": "physics-units-dimensions_Q282",
+      "difficulty": "Pro Max",
+      "topic": "Unit Systems",
+      "subtopic": "Unit Scaling",
+      "question": {
+        "en": "If the fundamental units of mass, length, and time are multiplied by 3, 3, and 2 respectively, by what factor does the derived unit of Angular Momentum change (system iota)?",
+        "hi": "यदि द्रव्यमान, लंबाई और समय के मूल मात्रकों को क्रमशः 3, 3 और 2 गुना कर दिया जाए, तो कोणीय संवेग का व्युत्पन्न मात्रक कितने गुना हो जाएगा (प्रणाली iota)?"
+      },
+      "options": [
+        {
+          "en": "27/2",
+          "hi": "27/2"
+        },
+        {
+          "en": "27",
+          "hi": "27"
+        },
+        {
+          "en": "27/4",
+          "hi": "27/4"
+        },
+        {
+          "en": "2/27",
+          "hi": "2/27"
+        }
+      ]
+    },
+    {
+      "id": "physics-units-dimensions_Q283",
+      "difficulty": "Hard",
+      "topic": "Unit Systems",
+      "subtopic": "Unit Scaling",
+      "question": {
+        "en": "If the fundamental units of mass, length, and time are multiplied by 2, 2, and 2 respectively, by what factor does the derived unit of Gravitational Constant G change (system alpha)?",
+        "hi": "यदि द्रव्यमान, लंबाई और समय के मूल मात्रकों को क्रमशः 2, 2 और 2 गुना कर दिया जाए, तो गुरुत्वाकर्षण नियतांक G का व्युत्पन्न मात्रक कितने गुना हो जाएगा (प्रणाली alpha)?"
+      },
+      "options": [
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        },
+        {
+          "en": "1/2",
+          "hi": "1/2"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        }
+      ]
+    },
+    {
+      "id": "physics-units-dimensions_Q284",
+      "difficulty": "Hard",
+      "topic": "Unit Systems",
+      "subtopic": "Numerical Value Conversion",
+      "question": {
+        "en": "In a new system of units where 1 unit mass = 2 kg, 1 unit length = 3 m, and 1 unit time = 2 s, what is the numerical value of 1 SI unit of Gravitational Constant G?",
+        "hi": "मात्रक प्रणाली beta में 1 मात्रक द्रव्यमान = 2 kg, 1 मात्रक लंबाई = 3 m और 1 मात्रक समय = 2 s है। गुरुत्वाकर्षण नियतांक G के 1 SI मात्रक का संख्यात्मक मान क्या होगा?"
+      },
+      "options": [
+        {
+          "en": "16/27",
+          "hi": "16/27"
+        },
+        {
+          "en": "8/27",
+          "hi": "8/27"
+        },
+        {
+          "en": "4/27",
+          "hi": "4/27"
+        },
+        {
+          "en": "27/8",
+          "hi": "27/8"
+        }
+      ]
+    },
+    {
+      "id": "physics-units-dimensions_Q285",
+      "difficulty": "Hard",
+      "topic": "Unit Systems",
+      "subtopic": "Unit Scaling",
+      "question": {
+        "en": "If the fundamental units of mass, length, and time are multiplied by 3, 2, and 2 respectively, by what factor does the derived unit of Gravitational Constant G change (system gamma)?",
+        "hi": "यदि द्रव्यमान, लंबाई और समय के मूल मात्रकों को क्रमशः 3, 2 और 2 गुना कर दिया जाए, तो गुरुत्वाकर्षण नियतांक G का व्युत्पन्न मात्रक कितने गुना हो जाएगा (प्रणाली gamma)?"
+      },
+      "options": [
+        {
+          "en": "4/3",
+          "hi": "4/3"
+        },
+        {
+          "en": "1/3",
+          "hi": "1/3"
+        },
+        {
+          "en": "3/2",
+          "hi": "3/2"
+        },
+        {
+          "en": "2/3",
+          "hi": "2/3"
+        }
+      ]
+    },
+    {
+      "id": "physics-units-dimensions_Q286",
+      "difficulty": "Hard",
+      "topic": "Unit Systems",
+      "subtopic": "Unit Scaling",
+      "question": {
+        "en": "If the fundamental units of mass, length, and time are multiplied by 4, 2, and 2 respectively, by what factor does the derived unit of Gravitational Constant G change (system epsilon)?",
+        "hi": "यदि द्रव्यमान, लंबाई और समय के मूल मात्रकों को क्रमशः 4, 2 और 2 गुना कर दिया जाए, तो गुरुत्वाकर्षण नियतांक G का व्युत्पन्न मात्रक कितने गुना हो जाएगा (प्रणाली epsilon)?"
+      },
+      "options": [
+        {
+          "en": "1",
+          "hi": "1"
+        },
+        {
+          "en": "1/4",
+          "hi": "1/4"
+        },
+        {
+          "en": "1/2",
+          "hi": "1/2"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        }
+      ]
+    },
+    {
+      "id": "physics-units-dimensions_Q287",
+      "difficulty": "Pro Max",
+      "topic": "Unit Systems",
+      "subtopic": "Unit Scaling",
+      "question": {
+        "en": "If the fundamental units of mass, length, and time are multiplied by 5, 2, and 2 respectively, by what factor does the derived unit of Gravitational Constant G change (system eta)?",
+        "hi": "यदि द्रव्यमान, लंबाई और समय के मूल मात्रकों को क्रमशः 5, 2 और 2 गुना कर दिया जाए, तो गुरुत्वाकर्षण नियतांक G का व्युत्पन्न मात्रक कितने गुना हो जाएगा (प्रणाली eta)?"
+      },
+      "options": [
+        {
+          "en": "4/5",
+          "hi": "4/5"
+        },
+        {
+          "en": "2/5",
+          "hi": "2/5"
+        },
+        {
+          "en": "1/5",
+          "hi": "1/5"
+        },
+        {
+          "en": "5/2",
+          "hi": "5/2"
+        }
+      ]
+    },
+    {
+      "id": "physics-units-dimensions_Q288",
+      "difficulty": "Pro Max",
+      "topic": "Unit Systems",
+      "subtopic": "Unit Scaling",
+      "question": {
+        "en": "If the fundamental units of mass, length, and time are multiplied by 3, 3, and 2 respectively, by what factor does the derived unit of Gravitational Constant G change (system iota)?",
+        "hi": "यदि द्रव्यमान, लंबाई और समय के मूल मात्रकों को क्रमशः 3, 3 और 2 गुना कर दिया जाए, तो गुरुत्वाकर्षण नियतांक G का व्युत्पन्न मात्रक कितने गुना हो जाएगा (प्रणाली iota)?"
+      },
+      "options": [
+        {
+          "en": "9/2",
+          "hi": "9/2"
+        },
+        {
+          "en": "9/8",
+          "hi": "9/8"
+        },
+        {
+          "en": "4/9",
+          "hi": "4/9"
+        },
+        {
+          "en": "9/4",
+          "hi": "9/4"
+        }
+      ]
+    },
+    {
+      "id": "physics-units-dimensions_Q289",
+      "difficulty": "Hard",
+      "topic": "Unit Systems",
+      "subtopic": "Unit Scaling",
+      "question": {
+        "en": "If the fundamental units of mass, length, and time are multiplied by 2, 2, and 2 respectively, by what factor does the derived unit of Moment of Inertia change (system alpha)?",
+        "hi": "यदि द्रव्यमान, लंबाई और समय के मूल मात्रकों को क्रमशः 2, 2 और 2 गुना कर दिया जाए, तो जड़त्व आघूर्ण का व्युत्पन्न मात्रक कितने गुना हो जाएगा (प्रणाली alpha)?"
+      },
+      "options": [
+        {
+          "en": "16",
+          "hi": "16"
+        },
+        {
+          "en": "8",
+          "hi": "8"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "1/8",
+          "hi": "1/8"
+        }
+      ]
+    },
+    {
+      "id": "physics-units-dimensions_Q290",
+      "difficulty": "Hard",
+      "topic": "Unit Systems",
+      "subtopic": "Numerical Value Conversion",
+      "question": {
+        "en": "In a new system of units where 1 unit mass = 2 kg, 1 unit length = 3 m, and 1 unit time = 2 s, what is the numerical value of 1 SI unit of Moment of Inertia?",
+        "hi": "मात्रक प्रणाली beta में 1 मात्रक द्रव्यमान = 2 kg, 1 मात्रक लंबाई = 3 m और 1 मात्रक समय = 2 s है। जड़त्व आघूर्ण के 1 SI मात्रक का संख्यात्मक मान क्या होगा?"
+      },
+      "options": [
+        {
+          "en": "1/9",
+          "hi": "1/9"
+        },
+        {
+          "en": "1/36",
+          "hi": "1/36"
+        },
+        {
+          "en": "1/18",
+          "hi": "1/18"
+        },
+        {
+          "en": "18",
+          "hi": "18"
+        }
+      ]
+    },
+    {
+      "id": "physics-units-dimensions_Q291",
+      "difficulty": "Hard",
+      "topic": "Unit Systems",
+      "subtopic": "Unit Scaling",
+      "question": {
+        "en": "If the fundamental units of mass, length, and time are multiplied by 3, 2, and 2 respectively, by what factor does the derived unit of Moment of Inertia change (system gamma)?",
+        "hi": "यदि द्रव्यमान, लंबाई और समय के मूल मात्रकों को क्रमशः 3, 2 और 2 गुना कर दिया जाए, तो जड़त्व आघूर्ण का व्युत्पन्न मात्रक कितने गुना हो जाएगा (प्रणाली gamma)?"
+      },
+      "options": [
+        {
+          "en": "24",
+          "hi": "24"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "12",
+          "hi": "12"
+        },
+        {
+          "en": "1/12",
+          "hi": "1/12"
+        }
+      ]
+    },
+    {
+      "id": "physics-units-dimensions_Q292",
+      "difficulty": "Hard",
+      "topic": "Unit Systems",
+      "subtopic": "Unit Scaling",
+      "question": {
+        "en": "If the fundamental units of mass, length, and time are multiplied by 4, 2, and 2 respectively, by what factor does the derived unit of Moment of Inertia change (system epsilon)?",
+        "hi": "यदि द्रव्यमान, लंबाई और समय के मूल मात्रकों को क्रमशः 4, 2 और 2 गुना कर दिया जाए, तो जड़त्व आघूर्ण का व्युत्पन्न मात्रक कितने गुना हो जाएगा (प्रणाली epsilon)?"
+      },
+      "options": [
+        {
+          "en": "16",
+          "hi": "16"
+        },
+        {
+          "en": "32",
+          "hi": "32"
+        },
+        {
+          "en": "8",
+          "hi": "8"
+        },
+        {
+          "en": "1/16",
+          "hi": "1/16"
+        }
+      ]
+    },
+    {
+      "id": "physics-units-dimensions_Q293",
+      "difficulty": "Pro Max",
+      "topic": "Unit Systems",
+      "subtopic": "Unit Scaling",
+      "question": {
+        "en": "If the fundamental units of mass, length, and time are multiplied by 5, 2, and 2 respectively, by what factor does the derived unit of Moment of Inertia change (system eta)?",
+        "hi": "यदि द्रव्यमान, लंबाई और समय के मूल मात्रकों को क्रमशः 5, 2 और 2 गुना कर दिया जाए, तो जड़त्व आघूर्ण का व्युत्पन्न मात्रक कितने गुना हो जाएगा (प्रणाली eta)?"
+      },
+      "options": [
+        {
+          "en": "40",
+          "hi": "40"
+        },
+        {
+          "en": "10",
+          "hi": "10"
+        },
+        {
+          "en": "20",
+          "hi": "20"
+        },
+        {
+          "en": "1/20",
+          "hi": "1/20"
+        }
+      ]
+    },
+    {
+      "id": "physics-units-dimensions_Q294",
+      "difficulty": "Pro Max",
+      "topic": "Unit Systems",
+      "subtopic": "Unit Scaling",
+      "question": {
+        "en": "If the fundamental units of mass, length, and time are multiplied by 3, 3, and 2 respectively, by what factor does the derived unit of Moment of Inertia change (system iota)?",
+        "hi": "यदि द्रव्यमान, लंबाई और समय के मूल मात्रकों को क्रमशः 3, 3 और 2 गुना कर दिया जाए, तो जड़त्व आघूर्ण का व्युत्पन्न मात्रक कितने गुना हो जाएगा (प्रणाली iota)?"
+      },
+      "options": [
+        {
+          "en": "27",
+          "hi": "27"
+        },
+        {
+          "en": "54",
+          "hi": "54"
+        },
+        {
+          "en": "27/2",
+          "hi": "27/2"
+        },
+        {
+          "en": "1/27",
+          "hi": "1/27"
+        }
+      ]
+    },
+    {
+      "id": "physics-units-dimensions_Q295",
+      "difficulty": "Hard",
+      "topic": "Unit Systems",
+      "subtopic": "Unit Scaling",
+      "question": {
+        "en": "If the fundamental units of mass, length, and time are multiplied by 2, 2, and 2 respectively, by what factor does the derived unit of Momentum change (system alpha)?",
+        "hi": "यदि द्रव्यमान, लंबाई और समय के मूल मात्रकों को क्रमशः 2, 2 और 2 गुना कर दिया जाए, तो संवेग का व्युत्पन्न मात्रक कितने गुना हो जाएगा (प्रणाली alpha)?"
+      },
+      "options": [
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        },
+        {
+          "en": "1/2",
+          "hi": "1/2"
+        }
+      ]
+    },
+    {
+      "id": "physics-units-dimensions_Q296",
+      "difficulty": "Hard",
+      "topic": "Unit Systems",
+      "subtopic": "Numerical Value Conversion",
+      "question": {
+        "en": "In a new system of units where 1 unit mass = 2 kg, 1 unit length = 3 m, and 1 unit time = 2 s, what is the numerical value of 1 SI unit of Momentum?",
+        "hi": "मात्रक प्रणाली beta में 1 मात्रक द्रव्यमान = 2 kg, 1 मात्रक लंबाई = 3 m और 1 मात्रक समय = 2 s है। संवेग के 1 SI मात्रक का संख्यात्मक मान क्या होगा?"
+      },
+      "options": [
+        {
+          "en": "2/3",
+          "hi": "2/3"
+        },
+        {
+          "en": "1/3",
+          "hi": "1/3"
+        },
+        {
+          "en": "1/6",
+          "hi": "1/6"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        }
+      ]
+    },
+    {
+      "id": "physics-units-dimensions_Q297",
+      "difficulty": "Hard",
+      "topic": "Unit Systems",
+      "subtopic": "Unit Scaling",
+      "question": {
+        "en": "If the fundamental units of mass, length, and time are multiplied by 3, 2, and 2 respectively, by what factor does the derived unit of Momentum change (system gamma)?",
+        "hi": "यदि द्रव्यमान, लंबाई और समय के मूल मात्रकों को क्रमशः 3, 2 और 2 गुना कर दिया जाए, तो संवेग का व्युत्पन्न मात्रक कितने गुना हो जाएगा (प्रणाली gamma)?"
+      },
+      "options": [
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "3/2",
+          "hi": "3/2"
+        },
+        {
+          "en": "1/3",
+          "hi": "1/3"
+        }
+      ]
+    },
+    {
+      "id": "physics-units-dimensions_Q298",
+      "difficulty": "Hard",
+      "topic": "Unit Systems",
+      "subtopic": "Unit Scaling",
+      "question": {
+        "en": "If the fundamental units of mass, length, and time are multiplied by 4, 2, and 2 respectively, by what factor does the derived unit of Momentum change (system epsilon)?",
+        "hi": "यदि द्रव्यमान, लंबाई और समय के मूल मात्रकों को क्रमशः 4, 2 और 2 गुना कर दिया जाए, तो संवेग का व्युत्पन्न मात्रक कितने गुना हो जाएगा (प्रणाली epsilon)?"
+      },
+      "options": [
+        {
+          "en": "8",
+          "hi": "8"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "1/4",
+          "hi": "1/4"
+        }
+      ]
+    },
+    {
+      "id": "physics-units-dimensions_Q299",
+      "difficulty": "Pro Max",
+      "topic": "Unit Systems",
+      "subtopic": "Unit Scaling",
+      "question": {
+        "en": "If the fundamental units of mass, length, and time are multiplied by 5, 2, and 2 respectively, by what factor does the derived unit of Momentum change (system eta)?",
+        "hi": "यदि द्रव्यमान, लंबाई और समय के मूल मात्रकों को क्रमशः 5, 2 और 2 गुना कर दिया जाए, तो संवेग का व्युत्पन्न मात्रक कितने गुना हो जाएगा (प्रणाली eta)?"
+      },
+      "options": [
+        {
+          "en": "10",
+          "hi": "10"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "5/2",
+          "hi": "5/2"
+        },
+        {
+          "en": "1/5",
+          "hi": "1/5"
+        }
+      ]
+    },
+    {
+      "id": "physics-units-dimensions_Q300",
+      "difficulty": "Pro Max",
+      "topic": "Unit Systems",
+      "subtopic": "Unit Scaling",
+      "question": {
+        "en": "If the fundamental units of mass, length, and time are multiplied by 3, 3, and 2 respectively, by what factor does the derived unit of Momentum change (system iota)?",
+        "hi": "यदि द्रव्यमान, लंबाई और समय के मूल मात्रकों को क्रमशः 3, 3 और 2 गुना कर दिया जाए, तो संवेग का व्युत्पन्न मात्रक कितने गुना हो जाएगा (प्रणाली iota)?"
+      },
+      "options": [
+        {
+          "en": "9",
+          "hi": "9"
+        },
+        {
+          "en": "9/2",
+          "hi": "9/2"
+        },
+        {
+          "en": "9/4",
+          "hi": "9/4"
+        },
+        {
+          "en": "2/9",
+          "hi": "2/9"
+        }
+      ]
+    }
+  ],
+  "answerKeys": {
+    "physics-units-dimensions_Q001": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "ΔP/P = 1(ΔA/A) + 2(ΔB/B) + (2/2)(ΔC/C) = 1(1) + 2(2) + (2/2)(1) = 6%.",
+        "hi": "ΔP/P = 1(1) + 2(2) + (2/2)(1) = 6%।"
+      },
+      "steps": {
+        "en": [
+          "Add relative errors weighted by absolute powers.",
+          "Total = 6%."
+        ],
+        "hi": [
+          "घातों के परिमाण से भारित सापेक्ष त्रुटियाँ जोड़ें।",
+          "कुल = 6%।"
+        ]
+      }
+    },
+    "physics-units-dimensions_Q002": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "E = hν ⇒ [h] = [M L² T⁻²]/[T⁻¹] = [M¹ L² T⁻¹].",
+        "hi": "हल: E = hν ⇒ [h] = [M L² T⁻²]/[T⁻¹] = [M¹ L² T⁻¹]."
+      },
+      "steps": {
+        "en": [
+          "Express Planck's constant h in terms of fundamental quantities.",
+          "Obtain [M¹ L² T⁻¹]."
+        ],
+        "hi": [
+          "प्लांक नियतांक h को मूल राशियों के पदों में व्यक्त करें।",
+          "विमीय सूत्र [M¹ L² T⁻¹] प्राप्त होता है।"
+        ]
+      }
+    },
+    "physics-units-dimensions_Q003": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "[Torque] = [M^1 L^2 T^-2]. Scaling M×2, L×2, T×2 scales the unit by (2)^1·(2)^2·(2)^-2 = 2.",
+        "hi": "[बल आघूर्ण] = [M^1 L^2 T^-2] से नया मात्रक (2)^1·(2)^2·(2)^-2 = 2 गुना होगा।"
+      },
+      "steps": {
+        "en": [
+          "[Torque] = [M^1 L^2 T^-2]. Scaling M×2, L×2, T×2 scales the unit by (2)^1·(2)^2·(2)^-2 = 2."
+        ],
+        "hi": [
+          "[बल आघूर्ण] = [M^1 L^2 T^-2] से नया मात्रक (2)^1·(2)^2·(2)^-2 = 2 गुना होगा।"
+        ]
+      }
+    },
+    "physics-units-dimensions_Q004": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "F = 6πηrv ⇒ [η] = [M L T⁻²]/([L][L T⁻¹]) = [M¹ L⁻¹ T⁻¹].",
+        "hi": "हल: F = 6πηrv ⇒ [η] = [M L T⁻²]/([L][L T⁻¹]) = [M¹ L⁻¹ T⁻¹]."
+      },
+      "steps": {
+        "en": [
+          "Express Coefficient of viscosity η in terms of fundamental quantities.",
+          "Obtain [M¹ L⁻¹ T⁻¹]."
+        ],
+        "hi": [
+          "श्यानता गुणांक η को मूल राशियों के पदों में व्यक्त करें।",
+          "विमीय सूत्र [M¹ L⁻¹ T⁻¹] प्राप्त होता है।"
+        ]
+      }
+    },
+    "physics-units-dimensions_Q005": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Using n₁u₁ = n₂u₂, n₂ = (2)^(-1) · (3)^(-2) · (2)^(--2) = 2/9.",
+        "hi": "n₁u₁ = n₂u₂ से n₂ = (2)^(-1) · (3)^(-2) · (2)^(--2) = 2/9।"
+      },
+      "steps": {
+        "en": [
+          "Using n₁u₁ = n₂u₂, n₂ = (2)^(-1) · (3)^(-2) · (2)^(--2) = 2/9."
+        ],
+        "hi": [
+          "n₁u₁ = n₂u₂ से n₂ = (2)^(-1) · (3)^(-2) · (2)^(--2) = 2/9।"
+        ]
+      }
+    },
+    "physics-units-dimensions_Q006": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "S = F/L ⇒ [S] = [M L T⁻²]/[L] = [M¹ L⁰ T⁻²].",
+        "hi": "हल: S = F/L ⇒ [S] = [M L T⁻²]/[L] = [M¹ L⁰ T⁻²]."
+      },
+      "steps": {
+        "en": [
+          "Express Surface tension S in terms of fundamental quantities.",
+          "Obtain [M¹ L⁰ T⁻²]."
+        ],
+        "hi": [
+          "पृष्ठ तनाव S को मूल राशियों के पदों में व्यक्त करें।",
+          "विमीय सूत्र [M¹ L⁰ T⁻²] प्राप्त होता है।"
+        ]
+      }
+    },
+    "physics-units-dimensions_Q007": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "[Torque] = [M^1 L^2 T^-2]. Scaling M×3, L×2, T×2 scales the unit by (3)^1·(2)^2·(2)^-2 = 3.",
+        "hi": "[बल आघूर्ण] = [M^1 L^2 T^-2] से नया मात्रक (3)^1·(2)^2·(2)^-2 = 3 गुना होगा।"
+      },
+      "steps": {
+        "en": [
+          "[Torque] = [M^1 L^2 T^-2]. Scaling M×3, L×2, T×2 scales the unit by (3)^1·(2)^2·(2)^-2 = 3."
+        ],
+        "hi": [
+          "[बल आघूर्ण] = [M^1 L^2 T^-2] से नया मात्रक (3)^1·(2)^2·(2)^-2 = 3 गुना होगा।"
+        ]
+      }
+    },
+    "physics-units-dimensions_Q008": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "G = Fr²/(m₁m₂) ⇒ [G] = [M⁻¹ L³ T⁻²].",
+        "hi": "हल: G = Fr²/(m₁m₂) ⇒ [G] = [M⁻¹ L³ T⁻²]."
+      },
+      "steps": {
+        "en": [
+          "Express Universal gravitational constant G in terms of fundamental quantities.",
+          "Obtain [M⁻¹ L³ T⁻²]."
+        ],
+        "hi": [
+          "सार्वत्रिक गुरुत्वाकर्षण नियतांक G को मूल राशियों के पदों में व्यक्त करें।",
+          "विमीय सूत्र [M⁻¹ L³ T⁻²] प्राप्त होता है।"
+        ]
+      }
+    },
+    "physics-units-dimensions_Q009": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "[Torque] = [M^1 L^2 T^-2]. Scaling M×4, L×2, T×2 scales the unit by (4)^1·(2)^2·(2)^-2 = 4.",
+        "hi": "[बल आघूर्ण] = [M^1 L^2 T^-2] से नया मात्रक (4)^1·(2)^2·(2)^-2 = 4 गुना होगा।"
+      },
+      "steps": {
+        "en": [
+          "[Torque] = [M^1 L^2 T^-2]. Scaling M×4, L×2, T×2 scales the unit by (4)^1·(2)^2·(2)^-2 = 4."
+        ],
+        "hi": [
+          "[बल आघूर्ण] = [M^1 L^2 T^-2] से नया मात्रक (4)^1·(2)^2·(2)^-2 = 4 गुना होगा।"
+        ]
+      }
+    },
+    "physics-units-dimensions_Q010": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "P/A = σT⁴ ⇒ [σ] = [M T⁻³ Θ⁻⁴].",
+        "hi": "हल: P/A = σT⁴ ⇒ [σ] = [M T⁻³ Θ⁻⁴]."
+      },
+      "steps": {
+        "en": [
+          "Express Stefan-Boltzmann constant σ in terms of fundamental quantities.",
+          "Obtain [M¹ L⁰ T⁻³ Θ⁻⁴]."
+        ],
+        "hi": [
+          "स्टीफन-बोल्ट्ज़मान नियतांक σ को मूल राशियों के पदों में व्यक्त करें।",
+          "विमीय सूत्र [M¹ L⁰ T⁻³ Θ⁻⁴] प्राप्त होता है।"
+        ]
+      }
+    },
+    "physics-units-dimensions_Q011": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "[Torque] = [M^1 L^2 T^-2]. Scaling M×5, L×2, T×2 scales the unit by (5)^1·(2)^2·(2)^-2 = 5.",
+        "hi": "[बल आघूर्ण] = [M^1 L^2 T^-2] से नया मात्रक (5)^1·(2)^2·(2)^-2 = 5 गुना होगा।"
+      },
+      "steps": {
+        "en": [
+          "[Torque] = [M^1 L^2 T^-2]. Scaling M×5, L×2, T×2 scales the unit by (5)^1·(2)^2·(2)^-2 = 5."
+        ],
+        "hi": [
+          "[बल आघूर्ण] = [M^1 L^2 T^-2] से नया मात्रक (5)^1·(2)^2·(2)^-2 = 5 गुना होगा।"
+        ]
+      }
+    },
+    "physics-units-dimensions_Q012": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "From F = G m₁m₂/r², [G] = [F r² / m²] = [M L T⁻²][L²]/[M²] = [M⁻¹ L³ T⁻²].",
+        "hi": "F = G m₁m₂/r² से [G] = [M L T⁻²][L²]/[M²] = [M⁻¹ L³ T⁻²]।"
+      },
+      "steps": {
+        "en": [
+          "From F = G m₁m₂/r², [G] = [F r² / m²] = [M L T⁻²][L²]/[M²] = [M⁻¹ L³ T⁻²]."
+        ],
+        "hi": [
+          "F = G m₁m₂/r² से [G] = [M L T⁻²][L²]/[M²] = [M⁻¹ L³ T⁻²]।"
+        ]
+      }
+    },
+    "physics-units-dimensions_Q013": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "From E = hν, [h] = [E]/[ν] = [M L² T⁻²]/[T⁻¹] = [M¹ L² T⁻¹].",
+        "hi": "E = hν से [h] = [M L² T⁻²]/[T⁻¹] = [M¹ L² T⁻¹]।"
+      },
+      "steps": {
+        "en": [
+          "From E = hν, [h] = [E]/[ν] = [M L² T⁻²]/[T⁻¹] = [M¹ L² T⁻¹]."
+        ],
+        "hi": [
+          "E = hν से [h] = [M L² T⁻²]/[T⁻¹] = [M¹ L² T⁻¹]।"
+        ]
+      }
+    },
+    "physics-units-dimensions_Q014": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "From Stokes' law F = 6πηrv, [η] = [M L T⁻²]/([L][L T⁻¹]) = [M¹ L⁻¹ T⁻¹].",
+        "hi": "स्टोक्स नियम F = 6πηrv से [η] = [M¹ L⁻¹ T⁻¹]।"
+      },
+      "steps": {
+        "en": [
+          "From Stokes' law F = 6πηrv, [η] = [M L T⁻²]/([L][L T⁻¹]) = [M¹ L⁻¹ T⁻¹]."
+        ],
+        "hi": [
+          "स्टोक्स नियम F = 6πηrv से [η] = [M¹ L⁻¹ T⁻¹]।"
+        ]
+      }
+    },
+    "physics-units-dimensions_Q015": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "S = F/L, so [S] = [M L T⁻²]/[L] = [M¹ L⁰ T⁻²].",
+        "hi": "S = F/L से [S] = [M¹ L⁰ T⁻²]।"
+      },
+      "steps": {
+        "en": [
+          "S = F/L, so [S] = [M L T⁻²]/[L] = [M¹ L⁰ T⁻²]."
+        ],
+        "hi": [
+          "S = F/L से [S] = [M¹ L⁰ T⁻²]।"
+        ]
+      }
+    },
+    "physics-units-dimensions_Q016": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "From P/A = σT⁴, [σ] = [M L² T⁻³]/[L² K⁴] = [M¹ L⁰ T⁻³ K⁻⁴].",
+        "hi": "P/A = σT⁴ से [σ] = [M¹ L⁰ T⁻³ K⁻⁴]।"
+      },
+      "steps": {
+        "en": [
+          "From P/A = σT⁴, [σ] = [M L² T⁻³]/[L² K⁴] = [M¹ L⁰ T⁻³ K⁻⁴]."
+        ],
+        "hi": [
+          "P/A = σT⁴ से [σ] = [M¹ L⁰ T⁻³ K⁻⁴]।"
+        ]
+      }
+    },
+    "physics-units-dimensions_Q017": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "From E = (3/2)k_B T, [k_B] = [E]/[T_temp] = [M¹ L² T⁻² K⁻¹].",
+        "hi": "E = (3/2)k_B T से [k_B] = [M¹ L² T⁻² K⁻¹]।"
+      },
+      "steps": {
+        "en": [
+          "From E = (3/2)k_B T, [k_B] = [E]/[T_temp] = [M¹ L² T⁻² K⁻¹]."
+        ],
+        "hi": [
+          "E = (3/2)k_B T से [k_B] = [M¹ L² T⁻² K⁻¹]।"
+        ]
+      }
+    },
+    "physics-units-dimensions_Q018": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "From F = q₁q₂/(4πε₀r²), [ε₀] = [A²T²]/([M L T⁻²][L²]) = [M⁻¹ L⁻³ T⁴ A²].",
+        "hi": "कूलॉम नियम से [ε₀] = [M⁻¹ L⁻³ T⁴ A²]।"
+      },
+      "steps": {
+        "en": [
+          "From F = q₁q₂/(4πε₀r²), [ε₀] = [A²T²]/([M L T⁻²][L²]) = [M⁻¹ L⁻³ T⁴ A²]."
+        ],
+        "hi": [
+          "कूलॉम नियम से [ε₀] = [M⁻¹ L⁻³ T⁴ A²]।"
+        ]
+      }
+    },
+    "physics-units-dimensions_Q019": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "From F/L = μ₀I₁I₂/(2πd), [μ₀] = [M L T⁻²]/[A²] = [M¹ L¹ T⁻² A⁻²].",
+        "hi": "F/L = μ₀I₁I₂/(2πd) से [μ₀] = [M¹ L¹ T⁻² A⁻²]।"
+      },
+      "steps": {
+        "en": [
+          "From F/L = μ₀I₁I₂/(2πd), [μ₀] = [M L T⁻²]/[A²] = [M¹ L¹ T⁻² A⁻²]."
+        ],
+        "hi": [
+          "F/L = μ₀I₁I₂/(2πd) से [μ₀] = [M¹ L¹ T⁻² A⁻²]।"
+        ]
+      }
+    },
+    "physics-units-dimensions_Q020": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "From E = ½LI², [L] = [M L² T⁻²]/[A²] = [M¹ L² T⁻² A⁻²].",
+        "hi": "ऊर्जा E = ½LI² से [L] = [M¹ L² T⁻² A⁻²]।"
+      },
+      "steps": {
+        "en": [
+          "From E = ½LI², [L] = [M L² T⁻²]/[A²] = [M¹ L² T⁻² A⁻²]."
+        ],
+        "hi": [
+          "ऊर्जा E = ½LI² से [L] = [M¹ L² T⁻² A⁻²]।"
+        ]
+      }
+    },
+    "physics-units-dimensions_Q021": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "From E = Q²/(2C), [C] = [A²T²]/[M L² T⁻²] = [M⁻¹ L⁻² T⁴ A²].",
+        "hi": "E = Q²/(2C) से [C] = [M⁻¹ L⁻² T⁴ A²]।"
+      },
+      "steps": {
+        "en": [
+          "From E = Q²/(2C), [C] = [A²T²]/[M L² T⁻²] = [M⁻¹ L⁻² T⁴ A²]."
+        ],
+        "hi": [
+          "E = Q²/(2C) से [C] = [M⁻¹ L⁻² T⁴ A²]।"
+        ]
+      }
+    },
+    "physics-units-dimensions_Q022": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "From P = I²R, [R] = [M L² T⁻³]/[A²] = [M¹ L² T⁻³ A⁻²].",
+        "hi": "शक्ति P = I²R से [R] = [M¹ L² T⁻³ A⁻²]।"
+      },
+      "steps": {
+        "en": [
+          "From P = I²R, [R] = [M L² T⁻³]/[A²] = [M¹ L² T⁻³ A⁻²]."
+        ],
+        "hi": [
+          "शक्ति P = I²R से [R] = [M¹ L² T⁻³ A⁻²]।"
+        ]
+      }
+    },
+    "physics-units-dimensions_Q023": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "From ε = -dΦ/dt, [Φ] = [V][T] = [M L² T⁻³ A⁻¹][T] = [M¹ L² T⁻² A⁻¹].",
+        "hi": "ε = -dΦ/dt से [Φ_B] = [M¹ L² T⁻² A⁻¹]।"
+      },
+      "steps": {
+        "en": [
+          "From ε = -dΦ/dt, [Φ] = [V][T] = [M L² T⁻³ A⁻¹][T] = [M¹ L² T⁻² A⁻¹]."
+        ],
+        "hi": [
+          "ε = -dΦ/dt से [Φ_B] = [M¹ L² T⁻² A⁻¹]।"
+        ]
+      }
+    },
+    "physics-units-dimensions_Q024": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "From dQ/dt = κA(ΔT/Δx), [κ] = [M L² T⁻³][L]/([L²][K]) = [M¹ L¹ T⁻³ K⁻¹].",
+        "hi": "dQ/dt = κA(ΔT/Δx) से [κ] = [M¹ L¹ T⁻³ K⁻¹]।"
+      },
+      "steps": {
+        "en": [
+          "From dQ/dt = κA(ΔT/Δx), [κ] = [M L² T⁻³][L]/([L²][K]) = [M¹ L¹ T⁻³ K⁻¹]."
+        ],
+        "hi": [
+          "dQ/dt = κA(ΔT/Δx) से [κ] = [M¹ L¹ T⁻³ K⁻¹]।"
+        ]
+      }
+    },
+    "physics-units-dimensions_Q025": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Y = Stress/Strain, dimensionless strain leaves [Y] = [F/A] = [M¹ L⁻¹ T⁻²].",
+        "hi": "Y = प्रतिबल/विकृति से [Y] = [M¹ L⁻¹ T⁻²]।"
+      },
+      "steps": {
+        "en": [
+          "Y = Stress/Strain, dimensionless strain leaves [Y] = [F/A] = [M¹ L⁻¹ T⁻²]."
+        ],
+        "hi": [
+          "Y = प्रतिबल/विकृति से [Y] = [M¹ L⁻¹ T⁻²]।"
+        ]
+      }
+    },
+    "physics-units-dimensions_Q026": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "L = mvr, so [L] = [M][L T⁻¹][L] = [M¹ L² T⁻¹].",
+        "hi": "L = mvr से [L] = [M¹ L² T⁻¹]।"
+      },
+      "steps": {
+        "en": [
+          "L = mvr, so [L] = [M][L T⁻¹][L] = [M¹ L² T⁻¹]."
+        ],
+        "hi": [
+          "L = mvr से [L] = [M¹ L² T⁻¹]।"
+        ]
+      }
+    },
+    "physics-units-dimensions_Q027": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "τ = r × F, so [τ] = [L][M L T⁻²] = [M¹ L² T⁻²].",
+        "hi": "τ = r × F से [τ] = [M¹ L² T⁻²]।"
+      },
+      "steps": {
+        "en": [
+          "τ = r × F, so [τ] = [L][M L T⁻²] = [M¹ L² T⁻²]."
+        ],
+        "hi": [
+          "τ = r × F से [τ] = [M¹ L² T⁻²]।"
+        ]
+      }
+    },
+    "physics-units-dimensions_Q028": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "I = Σmr², so [I] = [M¹ L² T⁰].",
+        "hi": "I = Σmr² से [I] = [M¹ L² T⁰]।"
+      },
+      "steps": {
+        "en": [
+          "I = Σmr², so [I] = [M¹ L² T⁰]."
+        ],
+        "hi": [
+          "I = Σmr² से [I] = [M¹ L² T⁰]।"
+        ]
+      }
+    },
+    "physics-units-dimensions_Q029": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Q = mL_v, so [L_v] = [M L² T⁻²]/[M] = [M⁰ L² T⁻²].",
+        "hi": "Q = mL_v से [L_v] = [M⁰ L² T⁻²]।"
+      },
+      "steps": {
+        "en": [
+          "Q = mL_v, so [L_v] = [M L² T⁻²]/[M] = [M⁰ L² T⁻²]."
+        ],
+        "hi": [
+          "Q = mL_v से [L_v] = [M⁰ L² T⁻²]।"
+        ]
+      }
+    },
+    "physics-units-dimensions_Q030": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Q = mcΔT, so [c] = [M L² T⁻²]/([M][K]) = [M⁰ L² T⁻² K⁻¹].",
+        "hi": "Q = mcΔT से [c] = [M⁰ L² T⁻² K⁻¹]।"
+      },
+      "steps": {
+        "en": [
+          "Q = mcΔT, so [c] = [M L² T⁻²]/([M][K]) = [M⁰ L² T⁻² K⁻¹]."
+        ],
+        "hi": [
+          "Q = mcΔT से [c] = [M⁰ L² T⁻² K⁻¹]।"
+        ]
+      }
+    },
+    "physics-units-dimensions_Q031": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "From PV = nRT, [R] = [M L² T⁻²]/[mol·K] = [M¹ L² T⁻² K⁻¹ mol⁻¹].",
+        "hi": "PV = nRT से [R] = [M¹ L² T⁻² K⁻¹ mol⁻¹]।"
+      },
+      "steps": {
+        "en": [
+          "From PV = nRT, [R] = [M L² T⁻²]/[mol·K] = [M¹ L² T⁻² K⁻¹ mol⁻¹]."
+        ],
+        "hi": [
+          "PV = nRT से [R] = [M¹ L² T⁻² K⁻¹ mol⁻¹]।"
+        ]
+      }
+    },
+    "physics-units-dimensions_Q032": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "p = qd, so [p] = [AT][L] = [M⁰ L¹ T¹ A¹].",
+        "hi": "p = qd से [p] = [M⁰ L¹ T¹ A¹]।"
+      },
+      "steps": {
+        "en": [
+          "p = qd, so [p] = [AT][L] = [M⁰ L¹ T¹ A¹]."
+        ],
+        "hi": [
+          "p = qd से [p] = [M⁰ L¹ T¹ A¹]।"
+        ]
+      }
+    },
+    "physics-units-dimensions_Q033": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "M_d = NIA, so [M_d] = [A][L²] = [M⁰ L² T⁰ A¹].",
+        "hi": "M_d = NIA से [M_d] = [M⁰ L² T⁰ A¹]।"
+      },
+      "steps": {
+        "en": [
+          "M_d = NIA, so [M_d] = [A][L²] = [M⁰ L² T⁰ A¹]."
+        ],
+        "hi": [
+          "M_d = NIA से [M_d] = [M⁰ L² T⁰ A¹]।"
+        ]
+      }
+    },
+    "physics-units-dimensions_Q034": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "S_p = (1/μ₀)(E × B) represents energy flux (power/area), so [S_p] = [M L² T⁻³]/[L²] = [M¹ L⁰ T⁻³].",
+        "hi": "पॉइंटिंग सदिश ऊर्जा फ्लक्स (शक्ति/क्षेत्रफल) है, अतः [S_p] = [M¹ L⁰ T⁻³]।"
+      },
+      "steps": {
+        "en": [
+          "S_p = (1/μ₀)(E × B) represents energy flux (power/area), so [S_p] = [M L² T⁻³]/[L²] = [M¹ L⁰ T⁻³]."
+        ],
+        "hi": [
+          "पॉइंटिंग सदिश ऊर्जा फ्लक्स (शक्ति/क्षेत्रफल) है, अतः [S_p] = [M¹ L⁰ T⁻³]।"
+        ]
+      }
+    },
+    "physics-units-dimensions_Q035": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "From 1/λ = R_∞(1/n₁² - 1/n₂²), [R_∞] = [L⁻¹] = [M⁰ L⁻¹ T⁰].",
+        "hi": "1/λ = R_∞(1/n₁² - 1/n₂²) से [R_∞] = [M⁰ L⁻¹ T⁰]।"
+      },
+      "steps": {
+        "en": [
+          "From 1/λ = R_∞(1/n₁² - 1/n₂²), [R_∞] = [L⁻¹] = [M⁰ L⁻¹ T⁰]."
+        ],
+        "hi": [
+          "1/λ = R_∞(1/n₁² - 1/n₂²) से [R_∞] = [M⁰ L⁻¹ T⁰]।"
+        ]
+      }
+    },
+    "physics-units-dimensions_Q036": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "B = -V(ΔP/ΔV), so [B] = [P] = [M¹ L⁻¹ T⁻²].",
+        "hi": "B = -V(ΔP/ΔV) से [B] = [M¹ L⁻¹ T⁻²]।"
+      },
+      "steps": {
+        "en": [
+          "B = -V(ΔP/ΔV), so [B] = [P] = [M¹ L⁻¹ T⁻²]."
+        ],
+        "hi": [
+          "B = -V(ΔP/ΔV) से [B] = [M¹ L⁻¹ T⁻²]।"
+        ]
+      }
+    },
+    "physics-units-dimensions_Q037": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "By dimensional analysis in the new base, M = F/a = F/(V/T) = [F¹ V⁻¹ T¹].",
+        "hi": "नए मूल मात्रक तंत्र में विमीय विश्लेषण से M = F/a = F/(V/T) = [F¹ V⁻¹ T¹]."
+      },
+      "steps": {
+        "en": [
+          "By dimensional analysis in the new base, M = F/a = F/(V/T) = [F¹ V⁻¹ T¹]."
+        ],
+        "hi": [
+          "नए मूल मात्रक तंत्र में विमीय विश्लेषण से M = F/a = F/(V/T) = [F¹ V⁻¹ T¹]."
+        ]
+      }
+    },
+    "physics-units-dimensions_Q038": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "By dimensional analysis in the new base, L = V·T = [F⁰ V¹ T¹].",
+        "hi": "नए मूल मात्रक तंत्र में विमीय विश्लेषण से L = V·T = [F⁰ V¹ T¹]."
+      },
+      "steps": {
+        "en": [
+          "By dimensional analysis in the new base, L = V·T = [F⁰ V¹ T¹]."
+        ],
+        "hi": [
+          "नए मूल मात्रक तंत्र में विमीय विश्लेषण से L = V·T = [F⁰ V¹ T¹]."
+        ]
+      }
+    },
+    "physics-units-dimensions_Q039": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "By dimensional analysis in the new base, E = F·d = F·V·T = [F¹ V¹ T¹].",
+        "hi": "नए मूल मात्रक तंत्र में विमीय विश्लेषण से E = F·d = F·V·T = [F¹ V¹ T¹]."
+      },
+      "steps": {
+        "en": [
+          "By dimensional analysis in the new base, E = F·d = F·V·T = [F¹ V¹ T¹]."
+        ],
+        "hi": [
+          "नए मूल मात्रक तंत्र में विमीय विश्लेषण से E = F·d = F·V·T = [F¹ V¹ T¹]."
+        ]
+      }
+    },
+    "physics-units-dimensions_Q040": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "By dimensional analysis in the new base, P = F·V = [F¹ V¹ T⁰].",
+        "hi": "नए मूल मात्रक तंत्र में विमीय विश्लेषण से P = F·V = [F¹ V¹ T⁰]."
+      },
+      "steps": {
+        "en": [
+          "By dimensional analysis in the new base, P = F·V = [F¹ V¹ T⁰]."
+        ],
+        "hi": [
+          "नए मूल मात्रक तंत्र में विमीय विश्लेषण से P = F·V = [F¹ V¹ T⁰]."
+        ]
+      }
+    },
+    "physics-units-dimensions_Q041": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "By dimensional analysis in the new base, p = F·T = [F¹ V⁰ T¹].",
+        "hi": "नए मूल मात्रक तंत्र में विमीय विश्लेषण से p = F·T = [F¹ V⁰ T¹]."
+      },
+      "steps": {
+        "en": [
+          "By dimensional analysis in the new base, p = F·T = [F¹ V⁰ T¹]."
+        ],
+        "hi": [
+          "नए मूल मात्रक तंत्र में विमीय विश्लेषण से p = F·T = [F¹ V⁰ T¹]."
+        ]
+      }
+    },
+    "physics-units-dimensions_Q042": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "By dimensional analysis in the new base, P = F/L² = F/(VT)² = [F¹ V⁻² T⁻²].",
+        "hi": "नए मूल मात्रक तंत्र में विमीय विश्लेषण से P = F/L² = F/(VT)² = [F¹ V⁻² T⁻²]."
+      },
+      "steps": {
+        "en": [
+          "By dimensional analysis in the new base, P = F/L² = F/(VT)² = [F¹ V⁻² T⁻²]."
+        ],
+        "hi": [
+          "नए मूल मात्रक तंत्र में विमीय विश्लेषण से P = F/L² = F/(VT)² = [F¹ V⁻² T⁻²]."
+        ]
+      }
+    },
+    "physics-units-dimensions_Q043": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "By dimensional analysis in the new base, ρ = M/L³ = (FT/V)/(V³T³) = [F¹ V⁻⁴ T⁻²].",
+        "hi": "नए मूल मात्रक तंत्र में विमीय विश्लेषण से ρ = M/L³ = (FT/V)/(V³T³) = [F¹ V⁻⁴ T⁻²]."
+      },
+      "steps": {
+        "en": [
+          "By dimensional analysis in the new base, ρ = M/L³ = (FT/V)/(V³T³) = [F¹ V⁻⁴ T⁻²]."
+        ],
+        "hi": [
+          "नए मूल मात्रक तंत्र में विमीय विश्लेषण से ρ = M/L³ = (FT/V)/(V³T³) = [F¹ V⁻⁴ T⁻²]."
+        ]
+      }
+    },
+    "physics-units-dimensions_Q044": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "By dimensional analysis in the new base, S = F/L = F/(VT) = [F¹ V⁻¹ T⁻¹].",
+        "hi": "नए मूल मात्रक तंत्र में विमीय विश्लेषण से S = F/L = F/(VT) = [F¹ V⁻¹ T⁻¹]."
+      },
+      "steps": {
+        "en": [
+          "By dimensional analysis in the new base, S = F/L = F/(VT) = [F¹ V⁻¹ T⁻¹]."
+        ],
+        "hi": [
+          "नए मूल मात्रक तंत्र में विमीय विश्लेषण से S = F/L = F/(VT) = [F¹ V⁻¹ T⁻¹]."
+        ]
+      }
+    },
+    "physics-units-dimensions_Q045": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "By dimensional analysis in the new base, η = F/(A·dv/dx) = F·T/L² = F·T/(V²T²) = [F¹ V⁻² T⁻¹].",
+        "hi": "नए मूल मात्रक तंत्र में विमीय विश्लेषण से η = F/(A·dv/dx) = F·T/L² = F·T/(V²T²) = [F¹ V⁻² T⁻¹]."
+      },
+      "steps": {
+        "en": [
+          "By dimensional analysis in the new base, η = F/(A·dv/dx) = F·T/L² = F·T/(V²T²) = [F¹ V⁻² T⁻¹]."
+        ],
+        "hi": [
+          "नए मूल मात्रक तंत्र में विमीय विश्लेषण से η = F/(A·dv/dx) = F·T/L² = F·T/(V²T²) = [F¹ V⁻² T⁻¹]."
+        ]
+      }
+    },
+    "physics-units-dimensions_Q046": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "By dimensional analysis in the new base, L_ang = p·r = (FT)(VT) = [F¹ V¹ T²].",
+        "hi": "नए मूल मात्रक तंत्र में विमीय विश्लेषण से L_ang = p·r = (FT)(VT) = [F¹ V¹ T²]."
+      },
+      "steps": {
+        "en": [
+          "By dimensional analysis in the new base, L_ang = p·r = (FT)(VT) = [F¹ V¹ T²]."
+        ],
+        "hi": [
+          "नए मूल मात्रक तंत्र में विमीय विश्लेषण से L_ang = p·r = (FT)(VT) = [F¹ V¹ T²]."
+        ]
+      }
+    },
+    "physics-units-dimensions_Q047": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "By dimensional analysis in the new base, G = F r² / M² = F(V²T²)/(F²T²/V²) = [F⁻¹ V⁴ T²].",
+        "hi": "नए मूल मात्रक तंत्र में विमीय विश्लेषण से G = F r² / M² = F(V²T²)/(F²T²/V²) = [F⁻¹ V⁴ T²]."
+      },
+      "steps": {
+        "en": [
+          "By dimensional analysis in the new base, G = F r² / M² = F(V²T²)/(F²T²/V²) = [F⁻¹ V⁴ T²]."
+        ],
+        "hi": [
+          "नए मूल मात्रक तंत्र में विमीय विश्लेषण से G = F r² / M² = F(V²T²)/(F²T²/V²) = [F⁻¹ V⁴ T²]."
+        ]
+      }
+    },
+    "physics-units-dimensions_Q048": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "By dimensional analysis in the new base, h = E·T = (FVT)·T = [F¹ V¹ T²].",
+        "hi": "नए मूल मात्रक तंत्र में विमीय विश्लेषण से h = E·T = (FVT)·T = [F¹ V¹ T²]."
+      },
+      "steps": {
+        "en": [
+          "By dimensional analysis in the new base, h = E·T = (FVT)·T = [F¹ V¹ T²]."
+        ],
+        "hi": [
+          "नए मूल मात्रक तंत्र में विमीय विश्लेषण से h = E·T = (FVT)·T = [F¹ V¹ T²]."
+        ]
+      }
+    },
+    "physics-units-dimensions_Q049": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "By dimensional analysis in the new base, F = E/(VT) = [E¹ V⁻¹ T⁻¹].",
+        "hi": "नए मूल मात्रक तंत्र में विमीय विश्लेषण से F = E/(VT) = [E¹ V⁻¹ T⁻¹]."
+      },
+      "steps": {
+        "en": [
+          "By dimensional analysis in the new base, F = E/(VT) = [E¹ V⁻¹ T⁻¹]."
+        ],
+        "hi": [
+          "नए मूल मात्रक तंत्र में विमीय विश्लेषण से F = E/(VT) = [E¹ V⁻¹ T⁻¹]."
+        ]
+      }
+    },
+    "physics-units-dimensions_Q050": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "By dimensional analysis in the new base, M = E/V² = [E¹ V⁻² T⁰].",
+        "hi": "नए मूल मात्रक तंत्र में विमीय विश्लेषण से M = E/V² = [E¹ V⁻² T⁰]."
+      },
+      "steps": {
+        "en": [
+          "By dimensional analysis in the new base, M = E/V² = [E¹ V⁻² T⁰]."
+        ],
+        "hi": [
+          "नए मूल मात्रक तंत्र में विमीय विश्लेषण से M = E/V² = [E¹ V⁻² T⁰]."
+        ]
+      }
+    },
+    "physics-units-dimensions_Q051": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "By dimensional analysis in the new base, S = E/A = E/(VT)² = [E¹ V⁻² T⁻²].",
+        "hi": "नए मूल मात्रक तंत्र में विमीय विश्लेषण से S = E/A = E/(VT)² = [E¹ V⁻² T⁻²]."
+      },
+      "steps": {
+        "en": [
+          "By dimensional analysis in the new base, S = E/A = E/(VT)² = [E¹ V⁻² T⁻²]."
+        ],
+        "hi": [
+          "नए मूल मात्रक तंत्र में विमीय विश्लेषण से S = E/A = E/(VT)² = [E¹ V⁻² T⁻²]."
+        ]
+      }
+    },
+    "physics-units-dimensions_Q052": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "By dimensional analysis in the new base, P = E/Vol = E/(VT)³ = [E¹ V⁻³ T⁻³].",
+        "hi": "नए मूल मात्रक तंत्र में विमीय विश्लेषण से P = E/Vol = E/(VT)³ = [E¹ V⁻³ T⁻³]."
+      },
+      "steps": {
+        "en": [
+          "By dimensional analysis in the new base, P = E/Vol = E/(VT)³ = [E¹ V⁻³ T⁻³]."
+        ],
+        "hi": [
+          "नए मूल मात्रक तंत्र में विमीय विश्लेषण से P = E/Vol = E/(VT)³ = [E¹ V⁻³ T⁻³]."
+        ]
+      }
+    },
+    "physics-units-dimensions_Q053": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "By dimensional analysis in the new base, p = E/V = [E¹ V⁻¹ T⁰].",
+        "hi": "नए मूल मात्रक तंत्र में विमीय विश्लेषण से p = E/V = [E¹ V⁻¹ T⁰]."
+      },
+      "steps": {
+        "en": [
+          "By dimensional analysis in the new base, p = E/V = [E¹ V⁻¹ T⁰]."
+        ],
+        "hi": [
+          "नए मूल मात्रक तंत्र में विमीय विश्लेषण से p = E/V = [E¹ V⁻¹ T⁰]."
+        ]
+      }
+    },
+    "physics-units-dimensions_Q054": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "By dimensional analysis in the new base, P_pow = E/T = [E¹ V⁰ T⁻¹].",
+        "hi": "नए मूल मात्रक तंत्र में विमीय विश्लेषण से P_pow = E/T = [E¹ V⁰ T⁻¹]."
+      },
+      "steps": {
+        "en": [
+          "By dimensional analysis in the new base, P_pow = E/T = [E¹ V⁰ T⁻¹]."
+        ],
+        "hi": [
+          "नए मूल मात्रक तंत्र में विमीय विश्लेषण से P_pow = E/T = [E¹ V⁰ T⁻¹]."
+        ]
+      }
+    },
+    "physics-units-dimensions_Q055": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "By dimensional analysis in the new base, ρ = M/L³ = (E/V²)/(V³T³) = [E¹ V⁻⁵ T⁻³].",
+        "hi": "नए मूल मात्रक तंत्र में विमीय विश्लेषण से ρ = M/L³ = (E/V²)/(V³T³) = [E¹ V⁻⁵ T⁻³]."
+      },
+      "steps": {
+        "en": [
+          "By dimensional analysis in the new base, ρ = M/L³ = (E/V²)/(V³T³) = [E¹ V⁻⁵ T⁻³]."
+        ],
+        "hi": [
+          "नए मूल मात्रक तंत्र में विमीय विश्लेषण से ρ = M/L³ = (E/V²)/(V³T³) = [E¹ V⁻⁵ T⁻³]."
+        ]
+      }
+    },
+    "physics-units-dimensions_Q056": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "By dimensional analysis in the new base, Torque has same dimensions as Energy: [E¹ V⁰ T⁰].",
+        "hi": "नए मूल मात्रक तंत्र में विमीय विश्लेषण से Torque has same dimensions as Energy: [E¹ V⁰ T⁰]."
+      },
+      "steps": {
+        "en": [
+          "By dimensional analysis in the new base, Torque has same dimensions as Energy: [E¹ V⁰ T⁰]."
+        ],
+        "hi": [
+          "नए मूल मात्रक तंत्र में विमीय विश्लेषण से Torque has same dimensions as Energy: [E¹ V⁰ T⁰]."
+        ]
+      }
+    },
+    "physics-units-dimensions_Q057": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Maximum relative error = (1/2)(ΔL/L) + (1/2)(Δg/g) = (1×1 + 1×2)/2% = 1.5%.",
+        "hi": "अधिकतम प्रतिशत त्रुटि = (1×1 + 1×2)/2% = 1.5%।"
+      },
+      "steps": {
+        "en": [
+          "Maximum relative error = (1/2)(ΔL/L) + (1/2)(Δg/g) = (1×1 + 1×2)/2% = 1.5%."
+        ],
+        "hi": [
+          "अधिकतम प्रतिशत त्रुटि = (1×1 + 1×2)/2% = 1.5%।"
+        ]
+      }
+    },
+    "physics-units-dimensions_Q058": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Maximum relative error = (1/2)(ΔL/L) + (1/2)(Δg/g) = (1×2 + 1×1)/2% = 1.5%.",
+        "hi": "अधिकतम प्रतिशत त्रुटि = (1×2 + 1×1)/2% = 1.5%।"
+      },
+      "steps": {
+        "en": [
+          "Maximum relative error = (1/2)(ΔL/L) + (1/2)(Δg/g) = (1×2 + 1×1)/2% = 1.5%."
+        ],
+        "hi": [
+          "अधिकतम प्रतिशत त्रुटि = (1×2 + 1×1)/2% = 1.5%।"
+        ]
+      }
+    },
+    "physics-units-dimensions_Q059": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Maximum relative error = (1/2)(ΔL/L) + (1/2)(Δg/g) = (1×1 + 1×3)/2% = 2%.",
+        "hi": "अधिकतम प्रतिशत त्रुटि = (1×1 + 1×3)/2% = 2%।"
+      },
+      "steps": {
+        "en": [
+          "Maximum relative error = (1/2)(ΔL/L) + (1/2)(Δg/g) = (1×1 + 1×3)/2% = 2%."
+        ],
+        "hi": [
+          "अधिकतम प्रतिशत त्रुटि = (1×1 + 1×3)/2% = 2%।"
+        ]
+      }
+    },
+    "physics-units-dimensions_Q060": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Maximum relative error = (1/2)(ΔL/L) + (1/2)(Δg/g) = (1×3 + 1×2)/2% = 2.5%.",
+        "hi": "अधिकतम प्रतिशत त्रुटि = (1×3 + 1×2)/2% = 2.5%।"
+      },
+      "steps": {
+        "en": [
+          "Maximum relative error = (1/2)(ΔL/L) + (1/2)(Δg/g) = (1×3 + 1×2)/2% = 2.5%."
+        ],
+        "hi": [
+          "अधिकतम प्रतिशत त्रुटि = (1×3 + 1×2)/2% = 2.5%।"
+        ]
+      }
+    },
+    "physics-units-dimensions_Q061": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Maximum relative error = (1/2)(ΔL/L) + (1/2)(Δg/g) = (1×2 + 1×3)/2% = 2.5%.",
+        "hi": "अधिकतम प्रतिशत त्रुटि = (1×2 + 1×3)/2% = 2.5%।"
+      },
+      "steps": {
+        "en": [
+          "Maximum relative error = (1/2)(ΔL/L) + (1/2)(Δg/g) = (1×2 + 1×3)/2% = 2.5%."
+        ],
+        "hi": [
+          "अधिकतम प्रतिशत त्रुटि = (1×2 + 1×3)/2% = 2.5%।"
+        ]
+      }
+    },
+    "physics-units-dimensions_Q062": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Maximum relative error = (1/2)(ΔL/L) + (1/2)(Δg/g) = (1×4 + 1×1)/2% = 2.5%.",
+        "hi": "अधिकतम प्रतिशत त्रुटि = (1×4 + 1×1)/2% = 2.5%।"
+      },
+      "steps": {
+        "en": [
+          "Maximum relative error = (1/2)(ΔL/L) + (1/2)(Δg/g) = (1×4 + 1×1)/2% = 2.5%."
+        ],
+        "hi": [
+          "अधिकतम प्रतिशत त्रुटि = (1×4 + 1×1)/2% = 2.5%।"
+        ]
+      }
+    },
+    "physics-units-dimensions_Q063": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Maximum relative error = (1/1)(Δm/m) + (2/1)(Δv/v) = (1×1 + 2×2)/1% = 5%.",
+        "hi": "अधिकतम प्रतिशत त्रुटि = (1×1 + 2×2)/1% = 5%।"
+      },
+      "steps": {
+        "en": [
+          "Maximum relative error = (1/1)(Δm/m) + (2/1)(Δv/v) = (1×1 + 2×2)/1% = 5%."
+        ],
+        "hi": [
+          "अधिकतम प्रतिशत त्रुटि = (1×1 + 2×2)/1% = 5%।"
+        ]
+      }
+    },
+    "physics-units-dimensions_Q064": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Maximum relative error = (1/1)(Δm/m) + (2/1)(Δv/v) = (1×2 + 2×1)/1% = 4%.",
+        "hi": "अधिकतम प्रतिशत त्रुटि = (1×2 + 2×1)/1% = 4%।"
+      },
+      "steps": {
+        "en": [
+          "Maximum relative error = (1/1)(Δm/m) + (2/1)(Δv/v) = (1×2 + 2×1)/1% = 4%."
+        ],
+        "hi": [
+          "अधिकतम प्रतिशत त्रुटि = (1×2 + 2×1)/1% = 4%।"
+        ]
+      }
+    },
+    "physics-units-dimensions_Q065": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Maximum relative error = (1/1)(Δm/m) + (2/1)(Δv/v) = (1×1 + 2×3)/1% = 7%.",
+        "hi": "अधिकतम प्रतिशत त्रुटि = (1×1 + 2×3)/1% = 7%।"
+      },
+      "steps": {
+        "en": [
+          "Maximum relative error = (1/1)(Δm/m) + (2/1)(Δv/v) = (1×1 + 2×3)/1% = 7%."
+        ],
+        "hi": [
+          "अधिकतम प्रतिशत त्रुटि = (1×1 + 2×3)/1% = 7%।"
+        ]
+      }
+    },
+    "physics-units-dimensions_Q066": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Maximum relative error = (1/1)(Δm/m) + (2/1)(Δv/v) = (1×3 + 2×2)/1% = 7%.",
+        "hi": "अधिकतम प्रतिशत त्रुटि = (1×3 + 2×2)/1% = 7%।"
+      },
+      "steps": {
+        "en": [
+          "Maximum relative error = (1/1)(Δm/m) + (2/1)(Δv/v) = (1×3 + 2×2)/1% = 7%."
+        ],
+        "hi": [
+          "अधिकतम प्रतिशत त्रुटि = (1×3 + 2×2)/1% = 7%।"
+        ]
+      }
+    },
+    "physics-units-dimensions_Q067": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Maximum relative error = (1/1)(Δm/m) + (2/1)(Δv/v) = (1×2 + 2×3)/1% = 8%.",
+        "hi": "अधिकतम प्रतिशत त्रुटि = (1×2 + 2×3)/1% = 8%।"
+      },
+      "steps": {
+        "en": [
+          "Maximum relative error = (1/1)(Δm/m) + (2/1)(Δv/v) = (1×2 + 2×3)/1% = 8%."
+        ],
+        "hi": [
+          "अधिकतम प्रतिशत त्रुटि = (1×2 + 2×3)/1% = 8%।"
+        ]
+      }
+    },
+    "physics-units-dimensions_Q068": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Maximum relative error = (1/1)(Δm/m) + (2/1)(Δv/v) = (1×4 + 2×1)/1% = 6%.",
+        "hi": "अधिकतम प्रतिशत त्रुटि = (1×4 + 2×1)/1% = 6%।"
+      },
+      "steps": {
+        "en": [
+          "Maximum relative error = (1/1)(Δm/m) + (2/1)(Δv/v) = (1×4 + 2×1)/1% = 6%."
+        ],
+        "hi": [
+          "अधिकतम प्रतिशत त्रुटि = (1×4 + 2×1)/1% = 6%।"
+        ]
+      }
+    },
+    "physics-units-dimensions_Q069": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Maximum relative error = (1/1)(Δm/m) + (2/1)(Δv/v) = (1×1 + 2×2)/1% = 5%.",
+        "hi": "अधिकतम प्रतिशत त्रुटि = (1×1 + 2×2)/1% = 5%।"
+      },
+      "steps": {
+        "en": [
+          "Maximum relative error = (1/1)(Δm/m) + (2/1)(Δv/v) = (1×1 + 2×2)/1% = 5%."
+        ],
+        "hi": [
+          "अधिकतम प्रतिशत त्रुटि = (1×1 + 2×2)/1% = 5%।"
+        ]
+      }
+    },
+    "physics-units-dimensions_Q070": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Maximum relative error = (1/1)(Δm/m) + (2/1)(Δv/v) = (1×2 + 2×1)/1% = 4%.",
+        "hi": "अधिकतम प्रतिशत त्रुटि = (1×2 + 2×1)/1% = 4%।"
+      },
+      "steps": {
+        "en": [
+          "Maximum relative error = (1/1)(Δm/m) + (2/1)(Δv/v) = (1×2 + 2×1)/1% = 4%."
+        ],
+        "hi": [
+          "अधिकतम प्रतिशत त्रुटि = (1×2 + 2×1)/1% = 4%।"
+        ]
+      }
+    },
+    "physics-units-dimensions_Q071": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Maximum relative error = (1/1)(Δm/m) + (2/1)(Δv/v) = (1×1 + 2×3)/1% = 7%.",
+        "hi": "अधिकतम प्रतिशत त्रुटि = (1×1 + 2×3)/1% = 7%।"
+      },
+      "steps": {
+        "en": [
+          "Maximum relative error = (1/1)(Δm/m) + (2/1)(Δv/v) = (1×1 + 2×3)/1% = 7%."
+        ],
+        "hi": [
+          "अधिकतम प्रतिशत त्रुटि = (1×1 + 2×3)/1% = 7%।"
+        ]
+      }
+    },
+    "physics-units-dimensions_Q072": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Maximum relative error = (1/1)(Δm/m) + (2/1)(Δv/v) = (1×3 + 2×2)/1% = 7%.",
+        "hi": "अधिकतम प्रतिशत त्रुटि = (1×3 + 2×2)/1% = 7%।"
+      },
+      "steps": {
+        "en": [
+          "Maximum relative error = (1/1)(Δm/m) + (2/1)(Δv/v) = (1×3 + 2×2)/1% = 7%."
+        ],
+        "hi": [
+          "अधिकतम प्रतिशत त्रुटि = (1×3 + 2×2)/1% = 7%।"
+        ]
+      }
+    },
+    "physics-units-dimensions_Q073": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Maximum relative error = (1/1)(Δm/m) + (2/1)(Δv/v) = (1×2 + 2×3)/1% = 8%.",
+        "hi": "अधिकतम प्रतिशत त्रुटि = (1×2 + 2×3)/1% = 8%।"
+      },
+      "steps": {
+        "en": [
+          "Maximum relative error = (1/1)(Δm/m) + (2/1)(Δv/v) = (1×2 + 2×3)/1% = 8%."
+        ],
+        "hi": [
+          "अधिकतम प्रतिशत त्रुटि = (1×2 + 2×3)/1% = 8%।"
+        ]
+      }
+    },
+    "physics-units-dimensions_Q074": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Maximum relative error = (1/1)(Δm/m) + (2/1)(Δv/v) = (1×4 + 2×1)/1% = 6%.",
+        "hi": "अधिकतम प्रतिशत त्रुटि = (1×4 + 2×1)/1% = 6%।"
+      },
+      "steps": {
+        "en": [
+          "Maximum relative error = (1/1)(Δm/m) + (2/1)(Δv/v) = (1×4 + 2×1)/1% = 6%."
+        ],
+        "hi": [
+          "अधिकतम प्रतिशत त्रुटि = (1×4 + 2×1)/1% = 6%।"
+        ]
+      }
+    },
+    "physics-units-dimensions_Q075": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Maximum relative error = (2/1)(ΔI/I) + (1/1)(ΔR/R) = (2×1 + 1×2)/1% = 4%.",
+        "hi": "अधिकतम प्रतिशत त्रुटि = (2×1 + 1×2)/1% = 4%।"
+      },
+      "steps": {
+        "en": [
+          "Maximum relative error = (2/1)(ΔI/I) + (1/1)(ΔR/R) = (2×1 + 1×2)/1% = 4%."
+        ],
+        "hi": [
+          "अधिकतम प्रतिशत त्रुटि = (2×1 + 1×2)/1% = 4%।"
+        ]
+      }
+    },
+    "physics-units-dimensions_Q076": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "F = ma = mV/T ⇒ [m] = [F¹ V⁻¹ T¹].",
+        "hi": "हल: F = ma = mV/T ⇒ [m] = [F¹ V⁻¹ T¹]."
+      },
+      "steps": {
+        "en": [
+          "Express Mass in terms of F, V, and T.",
+          "Simplify exponents to get [F¹ V⁻¹ T¹]."
+        ],
+        "hi": [
+          "द्रव्यमान को F, V, T के पदों में लिखें।",
+          "विमीय सूत्र [F¹ V⁻¹ T¹] प्राप्त करें।"
+        ]
+      }
+    },
+    "physics-units-dimensions_Q077": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "[a] = [PV²] and [b] = [V], so [a/b²] = [P] = [M¹ L⁻¹ T⁻²].",
+        "hi": "[a] = [PV²] और [b] = [V], so [a/b²] = [P] = [M¹ L⁻¹ T⁻²]."
+      },
+      "steps": {
+        "en": [
+          "Apply principle of homogeneity of dimensions.",
+          "[a] = [PV²] and [b] = [V], so [a/b²] = [P] = [M¹ L⁻¹ T⁻²]."
+        ],
+        "hi": [
+          "विमीय समांगता का सिद्धांत लागू करें।",
+          "[a] = [PV²] and [b] = [V], so [a/b²] = [P] = [M¹ L⁻¹ T⁻²]."
+        ]
+      }
+    },
+    "physics-units-dimensions_Q078": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "[Torque] = [M^1 L^2 T^-2]. Scaling M×3, L×3, T×2 scales the unit by (3)^1·(3)^2·(2)^-2 = 27/4.",
+        "hi": "[बल आघूर्ण] = [M^1 L^2 T^-2] से नया मात्रक (3)^1·(3)^2·(2)^-2 = 27/4 गुना होगा।"
+      },
+      "steps": {
+        "en": [
+          "[Torque] = [M^1 L^2 T^-2]. Scaling M×3, L×3, T×2 scales the unit by (3)^1·(3)^2·(2)^-2 = 27/4."
+        ],
+        "hi": [
+          "[बल आघूर्ण] = [M^1 L^2 T^-2] से नया मात्रक (3)^1·(3)^2·(2)^-2 = 27/4 गुना होगा।"
+        ]
+      }
+    },
+    "physics-units-dimensions_Q079": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "In 0.00450, leading zeros are non-significant while trailing zero after decimal is significant, giving 3 significant figures.",
+        "hi": "0.00450 में सार्थक अंकों की संख्या 3 है।"
+      },
+      "steps": {
+        "en": [
+          "In 0.00450, leading zeros are non-significant while trailing zero after decimal is significant, giving 3 significant figures."
+        ],
+        "hi": [
+          "0.00450 में सार्थक अंकों की संख्या 3 है।"
+        ]
+      }
+    },
+    "physics-units-dimensions_Q080": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "In 2.300 × 10⁴, all digits in the mantissa 2.300 including trailing zeros after decimal are significant, giving 4 significant figures.",
+        "hi": "2.300 × 10⁴ में सार्थक अंकों की संख्या 4 है।"
+      },
+      "steps": {
+        "en": [
+          "In 2.300 × 10⁴, all digits in the mantissa 2.300 including trailing zeros after decimal are significant, giving 4 significant figures."
+        ],
+        "hi": [
+          "2.300 × 10⁴ में सार्थक अंकों की संख्या 4 है।"
+        ]
+      }
+    },
+    "physics-units-dimensions_Q081": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Maximum relative error = (2/1)(ΔI/I) + (1/1)(ΔR/R) = (2×2 + 1×1)/1% = 5%.",
+        "hi": "अधिकतम प्रतिशत त्रुटि = (2×2 + 1×1)/1% = 5%।"
+      },
+      "steps": {
+        "en": [
+          "Maximum relative error = (2/1)(ΔI/I) + (1/1)(ΔR/R) = (2×2 + 1×1)/1% = 5%."
+        ],
+        "hi": [
+          "अधिकतम प्रतिशत त्रुटि = (2×2 + 1×1)/1% = 5%।"
+        ]
+      }
+    },
+    "physics-units-dimensions_Q082": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "In 5000 (measured without decimal point), trailing zeros in an integer without a decimal point are ambiguous/non-significant, giving 1 significant figures.",
+        "hi": "5000 (measured without decimal point) में सार्थक अंकों की संख्या 1 है।"
+      },
+      "steps": {
+        "en": [
+          "In 5000 (measured without decimal point), trailing zeros in an integer without a decimal point are ambiguous/non-significant, giving 1 significant figures."
+        ],
+        "hi": [
+          "5000 (measured without decimal point) में सार्थक अंकों की संख्या 1 है।"
+        ]
+      }
+    },
+    "physics-units-dimensions_Q083": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Maximum relative error = (2/1)(ΔI/I) + (1/1)(ΔR/R) = (2×1 + 1×3)/1% = 5%.",
+        "hi": "अधिकतम प्रतिशत त्रुटि = (2×1 + 1×3)/1% = 5%।"
+      },
+      "steps": {
+        "en": [
+          "Maximum relative error = (2/1)(ΔI/I) + (1/1)(ΔR/R) = (2×1 + 1×3)/1% = 5%."
+        ],
+        "hi": [
+          "अधिकतम प्रतिशत त्रुटि = (2×1 + 1×3)/1% = 5%।"
+        ]
+      }
+    },
+    "physics-units-dimensions_Q084": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Maximum relative error = (2/1)(ΔI/I) + (1/1)(ΔR/R) = (2×3 + 1×2)/1% = 8%.",
+        "hi": "अधिकतम प्रतिशत त्रुटि = (2×3 + 1×2)/1% = 8%।"
+      },
+      "steps": {
+        "en": [
+          "Maximum relative error = (2/1)(ΔI/I) + (1/1)(ΔR/R) = (2×3 + 1×2)/1% = 8%."
+        ],
+        "hi": [
+          "अधिकतम प्रतिशत त्रुटि = (2×3 + 1×2)/1% = 8%।"
+        ]
+      }
+    },
+    "physics-units-dimensions_Q085": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Maximum relative error = (2/1)(ΔI/I) + (1/1)(ΔR/R) = (2×2 + 1×3)/1% = 7%.",
+        "hi": "अधिकतम प्रतिशत त्रुटि = (2×2 + 1×3)/1% = 7%।"
+      },
+      "steps": {
+        "en": [
+          "Maximum relative error = (2/1)(ΔI/I) + (1/1)(ΔR/R) = (2×2 + 1×3)/1% = 7%."
+        ],
+        "hi": [
+          "अधिकतम प्रतिशत त्रुटि = (2×2 + 1×3)/1% = 7%।"
+        ]
+      }
+    },
+    "physics-units-dimensions_Q086": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Maximum relative error = (2/1)(ΔI/I) + (1/1)(ΔR/R) = (2×4 + 1×1)/1% = 9%.",
+        "hi": "अधिकतम प्रतिशत त्रुटि = (2×4 + 1×1)/1% = 9%।"
+      },
+      "steps": {
+        "en": [
+          "Maximum relative error = (2/1)(ΔI/I) + (1/1)(ΔR/R) = (2×4 + 1×1)/1% = 9%."
+        ],
+        "hi": [
+          "अधिकतम प्रतिशत त्रुटि = (2×4 + 1×1)/1% = 9%।"
+        ]
+      }
+    },
+    "physics-units-dimensions_Q087": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Maximum relative error = (3/1)(Δr/r) + (0/1)(Δπ/π) = (3×1 + 0×2)/1% = 3%.",
+        "hi": "अधिकतम प्रतिशत त्रुटि = (3×1 + 0×2)/1% = 3%।"
+      },
+      "steps": {
+        "en": [
+          "Maximum relative error = (3/1)(Δr/r) + (0/1)(Δπ/π) = (3×1 + 0×2)/1% = 3%."
+        ],
+        "hi": [
+          "अधिकतम प्रतिशत त्रुटि = (3×1 + 0×2)/1% = 3%।"
+        ]
+      }
+    },
+    "physics-units-dimensions_Q088": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Maximum relative error = (3/1)(Δr/r) + (0/1)(Δπ/π) = (3×2 + 0×1)/1% = 6%.",
+        "hi": "अधिकतम प्रतिशत त्रुटि = (3×2 + 0×1)/1% = 6%।"
+      },
+      "steps": {
+        "en": [
+          "Maximum relative error = (3/1)(Δr/r) + (0/1)(Δπ/π) = (3×2 + 0×1)/1% = 6%."
+        ],
+        "hi": [
+          "अधिकतम प्रतिशत त्रुटि = (3×2 + 0×1)/1% = 6%।"
+        ]
+      }
+    },
+    "physics-units-dimensions_Q089": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Maximum relative error = (3/1)(Δr/r) + (0/1)(Δπ/π) = (3×1 + 0×3)/1% = 3%.",
+        "hi": "अधिकतम प्रतिशत त्रुटि = (3×1 + 0×3)/1% = 3%।"
+      },
+      "steps": {
+        "en": [
+          "Maximum relative error = (3/1)(Δr/r) + (0/1)(Δπ/π) = (3×1 + 0×3)/1% = 3%."
+        ],
+        "hi": [
+          "अधिकतम प्रतिशत त्रुटि = (3×1 + 0×3)/1% = 3%।"
+        ]
+      }
+    },
+    "physics-units-dimensions_Q090": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Maximum relative error = (3/1)(Δr/r) + (0/1)(Δπ/π) = (3×3 + 0×2)/1% = 9%.",
+        "hi": "अधिकतम प्रतिशत त्रुटि = (3×3 + 0×2)/1% = 9%।"
+      },
+      "steps": {
+        "en": [
+          "Maximum relative error = (3/1)(Δr/r) + (0/1)(Δπ/π) = (3×3 + 0×2)/1% = 9%."
+        ],
+        "hi": [
+          "अधिकतम प्रतिशत त्रुटि = (3×3 + 0×2)/1% = 9%।"
+        ]
+      }
+    },
+    "physics-units-dimensions_Q091": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Maximum relative error = (3/1)(Δr/r) + (0/1)(Δπ/π) = (3×2 + 0×3)/1% = 6%.",
+        "hi": "अधिकतम प्रतिशत त्रुटि = (3×2 + 0×3)/1% = 6%।"
+      },
+      "steps": {
+        "en": [
+          "Maximum relative error = (3/1)(Δr/r) + (0/1)(Δπ/π) = (3×2 + 0×3)/1% = 6%."
+        ],
+        "hi": [
+          "अधिकतम प्रतिशत त्रुटि = (3×2 + 0×3)/1% = 6%।"
+        ]
+      }
+    },
+    "physics-units-dimensions_Q092": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Maximum relative error = (3/1)(Δr/r) + (0/1)(Δπ/π) = (3×4 + 0×1)/1% = 12%.",
+        "hi": "अधिकतम प्रतिशत त्रुटि = (3×4 + 0×1)/1% = 12%।"
+      },
+      "steps": {
+        "en": [
+          "Maximum relative error = (3/1)(Δr/r) + (0/1)(Δπ/π) = (3×4 + 0×1)/1% = 12%."
+        ],
+        "hi": [
+          "अधिकतम प्रतिशत त्रुटि = (3×4 + 0×1)/1% = 12%।"
+        ]
+      }
+    },
+    "physics-units-dimensions_Q093": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Maximum relative error = (1/1)(ΔM/M) + (2/1)(Δr/r) = (1×1 + 2×2)/1% = 5%.",
+        "hi": "अधिकतम प्रतिशत त्रुटि = (1×1 + 2×2)/1% = 5%।"
+      },
+      "steps": {
+        "en": [
+          "Maximum relative error = (1/1)(ΔM/M) + (2/1)(Δr/r) = (1×1 + 2×2)/1% = 5%."
+        ],
+        "hi": [
+          "अधिकतम प्रतिशत त्रुटि = (1×1 + 2×2)/1% = 5%।"
+        ]
+      }
+    },
+    "physics-units-dimensions_Q094": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Maximum relative error = (1/1)(ΔM/M) + (2/1)(Δr/r) = (1×2 + 2×1)/1% = 4%.",
+        "hi": "अधिकतम प्रतिशत त्रुटि = (1×2 + 2×1)/1% = 4%।"
+      },
+      "steps": {
+        "en": [
+          "Maximum relative error = (1/1)(ΔM/M) + (2/1)(Δr/r) = (1×2 + 2×1)/1% = 4%."
+        ],
+        "hi": [
+          "अधिकतम प्रतिशत त्रुटि = (1×2 + 2×1)/1% = 4%।"
+        ]
+      }
+    },
+    "physics-units-dimensions_Q095": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Maximum relative error = (1/1)(ΔM/M) + (2/1)(Δr/r) = (1×1 + 2×3)/1% = 7%.",
+        "hi": "अधिकतम प्रतिशत त्रुटि = (1×1 + 2×3)/1% = 7%।"
+      },
+      "steps": {
+        "en": [
+          "Maximum relative error = (1/1)(ΔM/M) + (2/1)(Δr/r) = (1×1 + 2×3)/1% = 7%."
+        ],
+        "hi": [
+          "अधिकतम प्रतिशत त्रुटि = (1×1 + 2×3)/1% = 7%।"
+        ]
+      }
+    },
+    "physics-units-dimensions_Q096": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Maximum relative error = (1/1)(ΔM/M) + (2/1)(Δr/r) = (1×3 + 2×2)/1% = 7%.",
+        "hi": "अधिकतम प्रतिशत त्रुटि = (1×3 + 2×2)/1% = 7%।"
+      },
+      "steps": {
+        "en": [
+          "Maximum relative error = (1/1)(ΔM/M) + (2/1)(Δr/r) = (1×3 + 2×2)/1% = 7%."
+        ],
+        "hi": [
+          "अधिकतम प्रतिशत त्रुटि = (1×3 + 2×2)/1% = 7%।"
+        ]
+      }
+    },
+    "physics-units-dimensions_Q097": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Maximum relative error = (1/1)(ΔM/M) + (2/1)(Δr/r) = (1×2 + 2×3)/1% = 8%.",
+        "hi": "अधिकतम प्रतिशत त्रुटि = (1×2 + 2×3)/1% = 8%।"
+      },
+      "steps": {
+        "en": [
+          "Maximum relative error = (1/1)(ΔM/M) + (2/1)(Δr/r) = (1×2 + 2×3)/1% = 8%."
+        ],
+        "hi": [
+          "अधिकतम प्रतिशत त्रुटि = (1×2 + 2×3)/1% = 8%।"
+        ]
+      }
+    },
+    "physics-units-dimensions_Q098": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Maximum relative error = (1/1)(ΔM/M) + (2/1)(Δr/r) = (1×4 + 2×1)/1% = 6%.",
+        "hi": "अधिकतम प्रतिशत त्रुटि = (1×4 + 2×1)/1% = 6%।"
+      },
+      "steps": {
+        "en": [
+          "Maximum relative error = (1/1)(ΔM/M) + (2/1)(Δr/r) = (1×4 + 2×1)/1% = 6%."
+        ],
+        "hi": [
+          "अधिकतम प्रतिशत त्रुटि = (1×4 + 2×1)/1% = 6%।"
+        ]
+      }
+    },
+    "physics-units-dimensions_Q099": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Maximum relative error = (1/1)(ΔC/C) + (2/1)(ΔV/V) = (1×1 + 2×2)/1% = 5%.",
+        "hi": "अधिकतम प्रतिशत त्रुटि = (1×1 + 2×2)/1% = 5%।"
+      },
+      "steps": {
+        "en": [
+          "Maximum relative error = (1/1)(ΔC/C) + (2/1)(ΔV/V) = (1×1 + 2×2)/1% = 5%."
+        ],
+        "hi": [
+          "अधिकतम प्रतिशत त्रुटि = (1×1 + 2×2)/1% = 5%।"
+        ]
+      }
+    },
+    "physics-units-dimensions_Q100": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Maximum relative error = (1/1)(ΔC/C) + (2/1)(ΔV/V) = (1×2 + 2×1)/1% = 4%.",
+        "hi": "अधिकतम प्रतिशत त्रुटि = (1×2 + 2×1)/1% = 4%।"
+      },
+      "steps": {
+        "en": [
+          "Maximum relative error = (1/1)(ΔC/C) + (2/1)(ΔV/V) = (1×2 + 2×1)/1% = 4%."
+        ],
+        "hi": [
+          "अधिकतम प्रतिशत त्रुटि = (1×2 + 2×1)/1% = 4%।"
+        ]
+      }
+    },
+    "physics-units-dimensions_Q101": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Maximum relative error = (1/1)(ΔC/C) + (2/1)(ΔV/V) = (1×1 + 2×3)/1% = 7%.",
+        "hi": "अधिकतम प्रतिशत त्रुटि = (1×1 + 2×3)/1% = 7%।"
+      },
+      "steps": {
+        "en": [
+          "Maximum relative error = (1/1)(ΔC/C) + (2/1)(ΔV/V) = (1×1 + 2×3)/1% = 7%."
+        ],
+        "hi": [
+          "अधिकतम प्रतिशत त्रुटि = (1×1 + 2×3)/1% = 7%।"
+        ]
+      }
+    },
+    "physics-units-dimensions_Q102": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Maximum relative error = (1/1)(ΔC/C) + (2/1)(ΔV/V) = (1×3 + 2×2)/1% = 7%.",
+        "hi": "अधिकतम प्रतिशत त्रुटि = (1×3 + 2×2)/1% = 7%।"
+      },
+      "steps": {
+        "en": [
+          "Maximum relative error = (1/1)(ΔC/C) + (2/1)(ΔV/V) = (1×3 + 2×2)/1% = 7%."
+        ],
+        "hi": [
+          "अधिकतम प्रतिशत त्रुटि = (1×3 + 2×2)/1% = 7%।"
+        ]
+      }
+    },
+    "physics-units-dimensions_Q103": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Maximum relative error = (1/1)(ΔC/C) + (2/1)(ΔV/V) = (1×2 + 2×3)/1% = 8%.",
+        "hi": "अधिकतम प्रतिशत त्रुटि = (1×2 + 2×3)/1% = 8%।"
+      },
+      "steps": {
+        "en": [
+          "Maximum relative error = (1/1)(ΔC/C) + (2/1)(ΔV/V) = (1×2 + 2×3)/1% = 8%."
+        ],
+        "hi": [
+          "अधिकतम प्रतिशत त्रुटि = (1×2 + 2×3)/1% = 8%।"
+        ]
+      }
+    },
+    "physics-units-dimensions_Q104": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Maximum relative error = (1/1)(ΔC/C) + (2/1)(ΔV/V) = (1×4 + 2×1)/1% = 6%.",
+        "hi": "अधिकतम प्रतिशत त्रुटि = (1×4 + 2×1)/1% = 6%।"
+      },
+      "steps": {
+        "en": [
+          "Maximum relative error = (1/1)(ΔC/C) + (2/1)(ΔV/V) = (1×4 + 2×1)/1% = 6%."
+        ],
+        "hi": [
+          "अधिकतम प्रतिशत त्रुटि = (1×4 + 2×1)/1% = 6%।"
+        ]
+      }
+    },
+    "physics-units-dimensions_Q105": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Maximum relative error = (1/1)(ΔL/L) + (2/1)(ΔI/I) = (1×1 + 2×2)/1% = 5%.",
+        "hi": "अधिकतम प्रतिशत त्रुटि = (1×1 + 2×2)/1% = 5%।"
+      },
+      "steps": {
+        "en": [
+          "Maximum relative error = (1/1)(ΔL/L) + (2/1)(ΔI/I) = (1×1 + 2×2)/1% = 5%."
+        ],
+        "hi": [
+          "अधिकतम प्रतिशत त्रुटि = (1×1 + 2×2)/1% = 5%।"
+        ]
+      }
+    },
+    "physics-units-dimensions_Q106": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Maximum relative error = (1/1)(ΔL/L) + (2/1)(ΔI/I) = (1×2 + 2×1)/1% = 4%.",
+        "hi": "अधिकतम प्रतिशत त्रुटि = (1×2 + 2×1)/1% = 4%।"
+      },
+      "steps": {
+        "en": [
+          "Maximum relative error = (1/1)(ΔL/L) + (2/1)(ΔI/I) = (1×2 + 2×1)/1% = 4%."
+        ],
+        "hi": [
+          "अधिकतम प्रतिशत त्रुटि = (1×2 + 2×1)/1% = 4%।"
+        ]
+      }
+    },
+    "physics-units-dimensions_Q107": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Maximum relative error = (1/1)(ΔL/L) + (2/1)(ΔI/I) = (1×1 + 2×3)/1% = 7%.",
+        "hi": "अधिकतम प्रतिशत त्रुटि = (1×1 + 2×3)/1% = 7%।"
+      },
+      "steps": {
+        "en": [
+          "Maximum relative error = (1/1)(ΔL/L) + (2/1)(ΔI/I) = (1×1 + 2×3)/1% = 7%."
+        ],
+        "hi": [
+          "अधिकतम प्रतिशत त्रुटि = (1×1 + 2×3)/1% = 7%।"
+        ]
+      }
+    },
+    "physics-units-dimensions_Q108": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Maximum relative error = (1/1)(ΔL/L) + (2/1)(ΔI/I) = (1×3 + 2×2)/1% = 7%.",
+        "hi": "अधिकतम प्रतिशत त्रुटि = (1×3 + 2×2)/1% = 7%।"
+      },
+      "steps": {
+        "en": [
+          "Maximum relative error = (1/1)(ΔL/L) + (2/1)(ΔI/I) = (1×3 + 2×2)/1% = 7%."
+        ],
+        "hi": [
+          "अधिकतम प्रतिशत त्रुटि = (1×3 + 2×2)/1% = 7%।"
+        ]
+      }
+    },
+    "physics-units-dimensions_Q109": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Maximum relative error = (1/1)(ΔL/L) + (2/1)(ΔI/I) = (1×2 + 2×3)/1% = 8%.",
+        "hi": "अधिकतम प्रतिशत त्रुटि = (1×2 + 2×3)/1% = 8%।"
+      },
+      "steps": {
+        "en": [
+          "Maximum relative error = (1/1)(ΔL/L) + (2/1)(ΔI/I) = (1×2 + 2×3)/1% = 8%."
+        ],
+        "hi": [
+          "अधिकतम प्रतिशत त्रुटि = (1×2 + 2×3)/1% = 8%।"
+        ]
+      }
+    },
+    "physics-units-dimensions_Q110": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Maximum relative error = (1/1)(ΔL/L) + (2/1)(ΔI/I) = (1×4 + 2×1)/1% = 6%.",
+        "hi": "अधिकतम प्रतिशत त्रुटि = (1×4 + 2×1)/1% = 6%।"
+      },
+      "steps": {
+        "en": [
+          "Maximum relative error = (1/1)(ΔL/L) + (2/1)(ΔI/I) = (1×4 + 2×1)/1% = 6%."
+        ],
+        "hi": [
+          "अधिकतम प्रतिशत त्रुटि = (1×4 + 2×1)/1% = 6%।"
+        ]
+      }
+    },
+    "physics-units-dimensions_Q111": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Maximum relative error = (1/1)(ΔF/F) + (2/1)(Δd/d) = (1×1 + 2×2)/1% = 5%.",
+        "hi": "अधिकतम प्रतिशत त्रुटि = (1×1 + 2×2)/1% = 5%।"
+      },
+      "steps": {
+        "en": [
+          "Maximum relative error = (1/1)(ΔF/F) + (2/1)(Δd/d) = (1×1 + 2×2)/1% = 5%."
+        ],
+        "hi": [
+          "अधिकतम प्रतिशत त्रुटि = (1×1 + 2×2)/1% = 5%।"
+        ]
+      }
+    },
+    "physics-units-dimensions_Q112": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Maximum relative error = (1/1)(ΔF/F) + (2/1)(Δd/d) = (1×2 + 2×1)/1% = 4%.",
+        "hi": "अधिकतम प्रतिशत त्रुटि = (1×2 + 2×1)/1% = 4%।"
+      },
+      "steps": {
+        "en": [
+          "Maximum relative error = (1/1)(ΔF/F) + (2/1)(Δd/d) = (1×2 + 2×1)/1% = 4%."
+        ],
+        "hi": [
+          "अधिकतम प्रतिशत त्रुटि = (1×2 + 2×1)/1% = 4%।"
+        ]
+      }
+    },
+    "physics-units-dimensions_Q113": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Maximum relative error = (1/1)(ΔF/F) + (2/1)(Δd/d) = (1×1 + 2×3)/1% = 7%.",
+        "hi": "अधिकतम प्रतिशत त्रुटि = (1×1 + 2×3)/1% = 7%।"
+      },
+      "steps": {
+        "en": [
+          "Maximum relative error = (1/1)(ΔF/F) + (2/1)(Δd/d) = (1×1 + 2×3)/1% = 7%."
+        ],
+        "hi": [
+          "अधिकतम प्रतिशत त्रुटि = (1×1 + 2×3)/1% = 7%।"
+        ]
+      }
+    },
+    "physics-units-dimensions_Q114": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Maximum relative error = (1/1)(ΔF/F) + (2/1)(Δd/d) = (1×3 + 2×2)/1% = 7%.",
+        "hi": "अधिकतम प्रतिशत त्रुटि = (1×3 + 2×2)/1% = 7%।"
+      },
+      "steps": {
+        "en": [
+          "Maximum relative error = (1/1)(ΔF/F) + (2/1)(Δd/d) = (1×3 + 2×2)/1% = 7%."
+        ],
+        "hi": [
+          "अधिकतम प्रतिशत त्रुटि = (1×3 + 2×2)/1% = 7%।"
+        ]
+      }
+    },
+    "physics-units-dimensions_Q115": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Maximum relative error = (1/1)(ΔF/F) + (2/1)(Δd/d) = (1×2 + 2×3)/1% = 8%.",
+        "hi": "अधिकतम प्रतिशत त्रुटि = (1×2 + 2×3)/1% = 8%।"
+      },
+      "steps": {
+        "en": [
+          "Maximum relative error = (1/1)(ΔF/F) + (2/1)(Δd/d) = (1×2 + 2×3)/1% = 8%."
+        ],
+        "hi": [
+          "अधिकतम प्रतिशत त्रुटि = (1×2 + 2×3)/1% = 8%।"
+        ]
+      }
+    },
+    "physics-units-dimensions_Q116": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Maximum relative error = (1/1)(ΔF/F) + (2/1)(Δd/d) = (1×4 + 2×1)/1% = 6%.",
+        "hi": "अधिकतम प्रतिशत त्रुटि = (1×4 + 2×1)/1% = 6%।"
+      },
+      "steps": {
+        "en": [
+          "Maximum relative error = (1/1)(ΔF/F) + (2/1)(Δd/d) = (1×4 + 2×1)/1% = 6%."
+        ],
+        "hi": [
+          "अधिकतम प्रतिशत त्रुटि = (1×4 + 2×1)/1% = 6%।"
+        ]
+      }
+    },
+    "physics-units-dimensions_Q117": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Maximum relative error = (1/2)(ΔM/M) + (1/2)(ΔR/R) = (1×1 + 1×2)/2% = 1.5%.",
+        "hi": "अधिकतम प्रतिशत त्रुटि = (1×1 + 1×2)/2% = 1.5%।"
+      },
+      "steps": {
+        "en": [
+          "Maximum relative error = (1/2)(ΔM/M) + (1/2)(ΔR/R) = (1×1 + 1×2)/2% = 1.5%."
+        ],
+        "hi": [
+          "अधिकतम प्रतिशत त्रुटि = (1×1 + 1×2)/2% = 1.5%।"
+        ]
+      }
+    },
+    "physics-units-dimensions_Q118": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Maximum relative error = (1/2)(ΔM/M) + (1/2)(ΔR/R) = (1×2 + 1×1)/2% = 1.5%.",
+        "hi": "अधिकतम प्रतिशत त्रुटि = (1×2 + 1×1)/2% = 1.5%।"
+      },
+      "steps": {
+        "en": [
+          "Maximum relative error = (1/2)(ΔM/M) + (1/2)(ΔR/R) = (1×2 + 1×1)/2% = 1.5%."
+        ],
+        "hi": [
+          "अधिकतम प्रतिशत त्रुटि = (1×2 + 1×1)/2% = 1.5%।"
+        ]
+      }
+    },
+    "physics-units-dimensions_Q119": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Maximum relative error = (1/2)(ΔM/M) + (1/2)(ΔR/R) = (1×1 + 1×3)/2% = 2%.",
+        "hi": "अधिकतम प्रतिशत त्रुटि = (1×1 + 1×3)/2% = 2%।"
+      },
+      "steps": {
+        "en": [
+          "Maximum relative error = (1/2)(ΔM/M) + (1/2)(ΔR/R) = (1×1 + 1×3)/2% = 2%."
+        ],
+        "hi": [
+          "अधिकतम प्रतिशत त्रुटि = (1×1 + 1×3)/2% = 2%।"
+        ]
+      }
+    },
+    "physics-units-dimensions_Q120": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Maximum relative error = (1/2)(ΔM/M) + (1/2)(ΔR/R) = (1×3 + 1×2)/2% = 2.5%.",
+        "hi": "अधिकतम प्रतिशत त्रुटि = (1×3 + 1×2)/2% = 2.5%।"
+      },
+      "steps": {
+        "en": [
+          "Maximum relative error = (1/2)(ΔM/M) + (1/2)(ΔR/R) = (1×3 + 1×2)/2% = 2.5%."
+        ],
+        "hi": [
+          "अधिकतम प्रतिशत त्रुटि = (1×3 + 1×2)/2% = 2.5%।"
+        ]
+      }
+    },
+    "physics-units-dimensions_Q121": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Maximum relative error = (1/2)(ΔM/M) + (1/2)(ΔR/R) = (1×2 + 1×3)/2% = 2.5%.",
+        "hi": "अधिकतम प्रतिशत त्रुटि = (1×2 + 1×3)/2% = 2.5%।"
+      },
+      "steps": {
+        "en": [
+          "Maximum relative error = (1/2)(ΔM/M) + (1/2)(ΔR/R) = (1×2 + 1×3)/2% = 2.5%."
+        ],
+        "hi": [
+          "अधिकतम प्रतिशत त्रुटि = (1×2 + 1×3)/2% = 2.5%।"
+        ]
+      }
+    },
+    "physics-units-dimensions_Q122": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Maximum relative error = (1/2)(ΔM/M) + (1/2)(ΔR/R) = (1×4 + 1×1)/2% = 2.5%.",
+        "hi": "अधिकतम प्रतिशत त्रुटि = (1×4 + 1×1)/2% = 2.5%।"
+      },
+      "steps": {
+        "en": [
+          "Maximum relative error = (1/2)(ΔM/M) + (1/2)(ΔR/R) = (1×4 + 1×1)/2% = 2.5%."
+        ],
+        "hi": [
+          "अधिकतम प्रतिशत त्रुटि = (1×4 + 1×1)/2% = 2.5%।"
+        ]
+      }
+    },
+    "physics-units-dimensions_Q123": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Maximum relative error = (1/1)(ΔP/P) + (4/1)(Δr/r) = (1×1 + 4×2)/1% = 9%.",
+        "hi": "अधिकतम प्रतिशत त्रुटि = (1×1 + 4×2)/1% = 9%।"
+      },
+      "steps": {
+        "en": [
+          "Maximum relative error = (1/1)(ΔP/P) + (4/1)(Δr/r) = (1×1 + 4×2)/1% = 9%."
+        ],
+        "hi": [
+          "अधिकतम प्रतिशत त्रुटि = (1×1 + 4×2)/1% = 9%।"
+        ]
+      }
+    },
+    "physics-units-dimensions_Q124": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Maximum relative error = (1/1)(ΔP/P) + (4/1)(Δr/r) = (1×2 + 4×1)/1% = 6%.",
+        "hi": "अधिकतम प्रतिशत त्रुटि = (1×2 + 4×1)/1% = 6%।"
+      },
+      "steps": {
+        "en": [
+          "Maximum relative error = (1/1)(ΔP/P) + (4/1)(Δr/r) = (1×2 + 4×1)/1% = 6%."
+        ],
+        "hi": [
+          "अधिकतम प्रतिशत त्रुटि = (1×2 + 4×1)/1% = 6%।"
+        ]
+      }
+    },
+    "physics-units-dimensions_Q125": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Maximum relative error = (1/1)(ΔP/P) + (4/1)(Δr/r) = (1×1 + 4×3)/1% = 13%.",
+        "hi": "अधिकतम प्रतिशत त्रुटि = (1×1 + 4×3)/1% = 13%।"
+      },
+      "steps": {
+        "en": [
+          "Maximum relative error = (1/1)(ΔP/P) + (4/1)(Δr/r) = (1×1 + 4×3)/1% = 13%."
+        ],
+        "hi": [
+          "अधिकतम प्रतिशत त्रुटि = (1×1 + 4×3)/1% = 13%।"
+        ]
+      }
+    },
+    "physics-units-dimensions_Q126": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Maximum relative error = (1/1)(ΔP/P) + (4/1)(Δr/r) = (1×3 + 4×2)/1% = 11%.",
+        "hi": "अधिकतम प्रतिशत त्रुटि = (1×3 + 4×2)/1% = 11%।"
+      },
+      "steps": {
+        "en": [
+          "Maximum relative error = (1/1)(ΔP/P) + (4/1)(Δr/r) = (1×3 + 4×2)/1% = 11%."
+        ],
+        "hi": [
+          "अधिकतम प्रतिशत त्रुटि = (1×3 + 4×2)/1% = 11%।"
+        ]
+      }
+    },
+    "physics-units-dimensions_Q127": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Maximum relative error = (1/1)(ΔP/P) + (4/1)(Δr/r) = (1×2 + 4×3)/1% = 14%.",
+        "hi": "अधिकतम प्रतिशत त्रुटि = (1×2 + 4×3)/1% = 14%।"
+      },
+      "steps": {
+        "en": [
+          "Maximum relative error = (1/1)(ΔP/P) + (4/1)(Δr/r) = (1×2 + 4×3)/1% = 14%."
+        ],
+        "hi": [
+          "अधिकतम प्रतिशत त्रुटि = (1×2 + 4×3)/1% = 14%।"
+        ]
+      }
+    },
+    "physics-units-dimensions_Q128": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Maximum relative error = (1/1)(ΔP/P) + (4/1)(Δr/r) = (1×4 + 4×1)/1% = 8%.",
+        "hi": "अधिकतम प्रतिशत त्रुटि = (1×4 + 4×1)/1% = 8%।"
+      },
+      "steps": {
+        "en": [
+          "Maximum relative error = (1/1)(ΔP/P) + (4/1)(Δr/r) = (1×4 + 4×1)/1% = 8%."
+        ],
+        "hi": [
+          "अधिकतम प्रतिशत त्रुटि = (1×4 + 4×1)/1% = 8%।"
+        ]
+      }
+    },
+    "physics-units-dimensions_Q129": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Maximum relative error = (1/1)(ΔA/A) + (4/1)(ΔT/T) = (1×1 + 4×2)/1% = 9%.",
+        "hi": "अधिकतम प्रतिशत त्रुटि = (1×1 + 4×2)/1% = 9%।"
+      },
+      "steps": {
+        "en": [
+          "Maximum relative error = (1/1)(ΔA/A) + (4/1)(ΔT/T) = (1×1 + 4×2)/1% = 9%."
+        ],
+        "hi": [
+          "अधिकतम प्रतिशत त्रुटि = (1×1 + 4×2)/1% = 9%।"
+        ]
+      }
+    },
+    "physics-units-dimensions_Q130": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Maximum relative error = (1/1)(ΔA/A) + (4/1)(ΔT/T) = (1×2 + 4×1)/1% = 6%.",
+        "hi": "अधिकतम प्रतिशत त्रुटि = (1×2 + 4×1)/1% = 6%।"
+      },
+      "steps": {
+        "en": [
+          "Maximum relative error = (1/1)(ΔA/A) + (4/1)(ΔT/T) = (1×2 + 4×1)/1% = 6%."
+        ],
+        "hi": [
+          "अधिकतम प्रतिशत त्रुटि = (1×2 + 4×1)/1% = 6%।"
+        ]
+      }
+    },
+    "physics-units-dimensions_Q131": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Maximum relative error = (1/1)(ΔA/A) + (4/1)(ΔT/T) = (1×1 + 4×3)/1% = 13%.",
+        "hi": "अधिकतम प्रतिशत त्रुटि = (1×1 + 4×3)/1% = 13%।"
+      },
+      "steps": {
+        "en": [
+          "Maximum relative error = (1/1)(ΔA/A) + (4/1)(ΔT/T) = (1×1 + 4×3)/1% = 13%."
+        ],
+        "hi": [
+          "अधिकतम प्रतिशत त्रुटि = (1×1 + 4×3)/1% = 13%।"
+        ]
+      }
+    },
+    "physics-units-dimensions_Q132": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Maximum relative error = (1/1)(ΔA/A) + (4/1)(ΔT/T) = (1×3 + 4×2)/1% = 11%.",
+        "hi": "अधिकतम प्रतिशत त्रुटि = (1×3 + 4×2)/1% = 11%।"
+      },
+      "steps": {
+        "en": [
+          "Maximum relative error = (1/1)(ΔA/A) + (4/1)(ΔT/T) = (1×3 + 4×2)/1% = 11%."
+        ],
+        "hi": [
+          "अधिकतम प्रतिशत त्रुटि = (1×3 + 4×2)/1% = 11%।"
+        ]
+      }
+    },
+    "physics-units-dimensions_Q133": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Maximum relative error = (1/1)(ΔA/A) + (4/1)(ΔT/T) = (1×2 + 4×3)/1% = 14%.",
+        "hi": "अधिकतम प्रतिशत त्रुटि = (1×2 + 4×3)/1% = 14%।"
+      },
+      "steps": {
+        "en": [
+          "Maximum relative error = (1/1)(ΔA/A) + (4/1)(ΔT/T) = (1×2 + 4×3)/1% = 14%."
+        ],
+        "hi": [
+          "अधिकतम प्रतिशत त्रुटि = (1×2 + 4×3)/1% = 14%।"
+        ]
+      }
+    },
+    "physics-units-dimensions_Q134": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Maximum relative error = (1/1)(ΔA/A) + (4/1)(ΔT/T) = (1×4 + 4×1)/1% = 8%.",
+        "hi": "अधिकतम प्रतिशत त्रुटि = (1×4 + 4×1)/1% = 8%।"
+      },
+      "steps": {
+        "en": [
+          "Maximum relative error = (1/1)(ΔA/A) + (4/1)(ΔT/T) = (1×4 + 4×1)/1% = 8%."
+        ],
+        "hi": [
+          "अधिकतम प्रतिशत त्रुटि = (1×4 + 4×1)/1% = 8%।"
+        ]
+      }
+    },
+    "physics-units-dimensions_Q135": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Maximum relative error = (1/1)(ΔI/I) + (1/1)(Δω/ω) = (1×1 + 1×2)/1% = 3%.",
+        "hi": "अधिकतम प्रतिशत त्रुटि = (1×1 + 1×2)/1% = 3%।"
+      },
+      "steps": {
+        "en": [
+          "Maximum relative error = (1/1)(ΔI/I) + (1/1)(Δω/ω) = (1×1 + 1×2)/1% = 3%."
+        ],
+        "hi": [
+          "अधिकतम प्रतिशत त्रुटि = (1×1 + 1×2)/1% = 3%।"
+        ]
+      }
+    },
+    "physics-units-dimensions_Q136": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Maximum relative error = (1/1)(ΔI/I) + (1/1)(Δω/ω) = (1×2 + 1×1)/1% = 3%.",
+        "hi": "अधिकतम प्रतिशत त्रुटि = (1×2 + 1×1)/1% = 3%।"
+      },
+      "steps": {
+        "en": [
+          "Maximum relative error = (1/1)(ΔI/I) + (1/1)(Δω/ω) = (1×2 + 1×1)/1% = 3%."
+        ],
+        "hi": [
+          "अधिकतम प्रतिशत त्रुटि = (1×2 + 1×1)/1% = 3%।"
+        ]
+      }
+    },
+    "physics-units-dimensions_Q137": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Maximum relative error = (1/1)(ΔI/I) + (1/1)(Δω/ω) = (1×1 + 1×3)/1% = 4%.",
+        "hi": "अधिकतम प्रतिशत त्रुटि = (1×1 + 1×3)/1% = 4%।"
+      },
+      "steps": {
+        "en": [
+          "Maximum relative error = (1/1)(ΔI/I) + (1/1)(Δω/ω) = (1×1 + 1×3)/1% = 4%."
+        ],
+        "hi": [
+          "अधिकतम प्रतिशत त्रुटि = (1×1 + 1×3)/1% = 4%।"
+        ]
+      }
+    },
+    "physics-units-dimensions_Q138": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Maximum relative error = (1/1)(ΔI/I) + (1/1)(Δω/ω) = (1×3 + 1×2)/1% = 5%.",
+        "hi": "अधिकतम प्रतिशत त्रुटि = (1×3 + 1×2)/1% = 5%।"
+      },
+      "steps": {
+        "en": [
+          "Maximum relative error = (1/1)(ΔI/I) + (1/1)(Δω/ω) = (1×3 + 1×2)/1% = 5%."
+        ],
+        "hi": [
+          "अधिकतम प्रतिशत त्रुटि = (1×3 + 1×2)/1% = 5%।"
+        ]
+      }
+    },
+    "physics-units-dimensions_Q139": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Maximum relative error = (1/1)(ΔI/I) + (1/1)(Δω/ω) = (1×2 + 1×3)/1% = 5%.",
+        "hi": "अधिकतम प्रतिशत त्रुटि = (1×2 + 1×3)/1% = 5%।"
+      },
+      "steps": {
+        "en": [
+          "Maximum relative error = (1/1)(ΔI/I) + (1/1)(Δω/ω) = (1×2 + 1×3)/1% = 5%."
+        ],
+        "hi": [
+          "अधिकतम प्रतिशत त्रुटि = (1×2 + 1×3)/1% = 5%।"
+        ]
+      }
+    },
+    "physics-units-dimensions_Q140": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Maximum relative error = (1/1)(ΔI/I) + (1/1)(Δω/ω) = (1×4 + 1×1)/1% = 5%.",
+        "hi": "अधिकतम प्रतिशत त्रुटि = (1×4 + 1×1)/1% = 5%।"
+      },
+      "steps": {
+        "en": [
+          "Maximum relative error = (1/1)(ΔI/I) + (1/1)(Δω/ω) = (1×4 + 1×1)/1% = 5%."
+        ],
+        "hi": [
+          "अधिकतम प्रतिशत त्रुटि = (1×4 + 1×1)/1% = 5%।"
+        ]
+      }
+    },
+    "physics-units-dimensions_Q141": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Maximum relative error = (1/2)(Δm/m) + (1/2)(ΔK/K) = (1×1 + 1×2)/2% = 1.5%.",
+        "hi": "अधिकतम प्रतिशत त्रुटि = (1×1 + 1×2)/2% = 1.5%।"
+      },
+      "steps": {
+        "en": [
+          "Maximum relative error = (1/2)(Δm/m) + (1/2)(ΔK/K) = (1×1 + 1×2)/2% = 1.5%."
+        ],
+        "hi": [
+          "अधिकतम प्रतिशत त्रुटि = (1×1 + 1×2)/2% = 1.5%।"
+        ]
+      }
+    },
+    "physics-units-dimensions_Q142": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Maximum relative error = (1/2)(Δm/m) + (1/2)(ΔK/K) = (1×2 + 1×1)/2% = 1.5%.",
+        "hi": "अधिकतम प्रतिशत त्रुटि = (1×2 + 1×1)/2% = 1.5%।"
+      },
+      "steps": {
+        "en": [
+          "Maximum relative error = (1/2)(Δm/m) + (1/2)(ΔK/K) = (1×2 + 1×1)/2% = 1.5%."
+        ],
+        "hi": [
+          "अधिकतम प्रतिशत त्रुटि = (1×2 + 1×1)/2% = 1.5%।"
+        ]
+      }
+    },
+    "physics-units-dimensions_Q143": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Maximum relative error = (1/2)(Δm/m) + (1/2)(ΔK/K) = (1×1 + 1×3)/2% = 2%.",
+        "hi": "अधिकतम प्रतिशत त्रुटि = (1×1 + 1×3)/2% = 2%।"
+      },
+      "steps": {
+        "en": [
+          "Maximum relative error = (1/2)(Δm/m) + (1/2)(ΔK/K) = (1×1 + 1×3)/2% = 2%."
+        ],
+        "hi": [
+          "अधिकतम प्रतिशत त्रुटि = (1×1 + 1×3)/2% = 2%।"
+        ]
+      }
+    },
+    "physics-units-dimensions_Q144": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Maximum relative error = (1/2)(Δm/m) + (1/2)(ΔK/K) = (1×3 + 1×2)/2% = 2.5%.",
+        "hi": "अधिकतम प्रतिशत त्रुटि = (1×3 + 1×2)/2% = 2.5%।"
+      },
+      "steps": {
+        "en": [
+          "Maximum relative error = (1/2)(Δm/m) + (1/2)(ΔK/K) = (1×3 + 1×2)/2% = 2.5%."
+        ],
+        "hi": [
+          "अधिकतम प्रतिशत त्रुटि = (1×3 + 1×2)/2% = 2.5%।"
+        ]
+      }
+    },
+    "physics-units-dimensions_Q145": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Maximum relative error = (1/2)(Δm/m) + (1/2)(ΔK/K) = (1×2 + 1×3)/2% = 2.5%.",
+        "hi": "अधिकतम प्रतिशत त्रुटि = (1×2 + 1×3)/2% = 2.5%।"
+      },
+      "steps": {
+        "en": [
+          "Maximum relative error = (1/2)(Δm/m) + (1/2)(ΔK/K) = (1×2 + 1×3)/2% = 2.5%."
+        ],
+        "hi": [
+          "अधिकतम प्रतिशत त्रुटि = (1×2 + 1×3)/2% = 2.5%।"
+        ]
+      }
+    },
+    "physics-units-dimensions_Q146": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Maximum relative error = (1/2)(Δm/m) + (1/2)(ΔK/K) = (1×4 + 1×1)/2% = 2.5%.",
+        "hi": "अधिकतम प्रतिशत त्रुटि = (1×4 + 1×1)/2% = 2.5%।"
+      },
+      "steps": {
+        "en": [
+          "Maximum relative error = (1/2)(Δm/m) + (1/2)(ΔK/K) = (1×4 + 1×1)/2% = 2.5%."
+        ],
+        "hi": [
+          "अधिकतम प्रतिशत त्रुटि = (1×4 + 1×1)/2% = 2.5%।"
+        ]
+      }
+    },
+    "physics-units-dimensions_Q147": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Maximum relative error = (1/2)(ΔT/T) + (1/2)(ΔM/M) = (1×1 + 1×2)/2% = 1.5%.",
+        "hi": "अधिकतम प्रतिशत त्रुटि = (1×1 + 1×2)/2% = 1.5%।"
+      },
+      "steps": {
+        "en": [
+          "Maximum relative error = (1/2)(ΔT/T) + (1/2)(ΔM/M) = (1×1 + 1×2)/2% = 1.5%."
+        ],
+        "hi": [
+          "अधिकतम प्रतिशत त्रुटि = (1×1 + 1×2)/2% = 1.5%।"
+        ]
+      }
+    },
+    "physics-units-dimensions_Q148": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Maximum relative error = (1/2)(ΔT/T) + (1/2)(ΔM/M) = (1×2 + 1×1)/2% = 1.5%.",
+        "hi": "अधिकतम प्रतिशत त्रुटि = (1×2 + 1×1)/2% = 1.5%।"
+      },
+      "steps": {
+        "en": [
+          "Maximum relative error = (1/2)(ΔT/T) + (1/2)(ΔM/M) = (1×2 + 1×1)/2% = 1.5%."
+        ],
+        "hi": [
+          "अधिकतम प्रतिशत त्रुटि = (1×2 + 1×1)/2% = 1.5%।"
+        ]
+      }
+    },
+    "physics-units-dimensions_Q149": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Maximum relative error = (1/2)(ΔT/T) + (1/2)(ΔM/M) = (1×1 + 1×3)/2% = 2%.",
+        "hi": "अधिकतम प्रतिशत त्रुटि = (1×1 + 1×3)/2% = 2%।"
+      },
+      "steps": {
+        "en": [
+          "Maximum relative error = (1/2)(ΔT/T) + (1/2)(ΔM/M) = (1×1 + 1×3)/2% = 2%."
+        ],
+        "hi": [
+          "अधिकतम प्रतिशत त्रुटि = (1×1 + 1×3)/2% = 2%।"
+        ]
+      }
+    },
+    "physics-units-dimensions_Q150": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Maximum relative error = (1/2)(ΔT/T) + (1/2)(ΔM/M) = (1×3 + 1×2)/2% = 2.5%.",
+        "hi": "अधिकतम प्रतिशत त्रुटि = (1×3 + 1×2)/2% = 2.5%।"
+      },
+      "steps": {
+        "en": [
+          "Maximum relative error = (1/2)(ΔT/T) + (1/2)(ΔM/M) = (1×3 + 1×2)/2% = 2.5%."
+        ],
+        "hi": [
+          "अधिकतम प्रतिशत त्रुटि = (1×3 + 1×2)/2% = 2.5%।"
+        ]
+      }
+    },
+    "physics-units-dimensions_Q151": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "LC = 1 MSD − 1 VSD = 1/10 mm = 0.1000 mm. Reading = 12 + 4×(1/10) = 12.4 mm.",
+        "hi": "अल्पतमांक LC = 1/10 mm। पाठ्यांक = 12 + 4×(1/10) = 12.4 mm।"
+      },
+      "steps": {
+        "en": [
+          "Compute LC = 1 − (9/10) = 1/10 mm.",
+          "Diameter = 12 + 4/10 = 12.4 mm."
+        ],
+        "hi": [
+          "LC = 1/10 mm निकालें।",
+          "व्यास = 12 + 4/10 = 12.4 mm।"
+        ]
+      }
+    },
+    "physics-units-dimensions_Q152": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Equating dimensions: [L T⁻¹] = [M T⁻²]^a [M L⁻³]^b [L]^c gives −2a = −1 ⇒ a = 1/2, a + b = 0 ⇒ b = −1/2, −3b + c = 1 ⇒ c = −1/2.",
+        "hi": "विमाओं की तुलना करने पर: −2a = −1 ⇒ a = 1/2, b = −1/2, c = −1/2 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Write [v] = [S]^a [ρ]^b [λ]^c in M, L, T.",
+          "Solve linear system for a, b, c to get (1/2, −1/2, −1/2)."
+        ],
+        "hi": [
+          "M, L, T में विमाएँ लिखें।",
+          "समीकरण हल कर (1/2, −1/2, −1/2) प्राप्त करें।"
+        ]
+      }
+    },
+    "physics-units-dimensions_Q153": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "ΔZ/Z = 1(1%) + 1(2%) + 1(3%) = 6%.",
+        "hi": "अधिकतम प्रतिशत त्रुटि ΔZ/Z = 1(1%) + 1(2%) + 1(3%) = 6%।"
+      },
+      "steps": {
+        "en": [
+          "ΔZ/Z = 1(1%) + 1(2%) + 1(3%) = 6%."
+        ],
+        "hi": [
+          "अधिकतम प्रतिशत त्रुटि ΔZ/Z = 1(1%) + 1(2%) + 1(3%) = 6%।"
+        ]
+      }
+    },
+    "physics-units-dimensions_Q154": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Maximum relative error = (1/2)(ΔT/T) + (1/2)(ΔM/M) = (1×2 + 1×3)/2% = 2.5%.",
+        "hi": "अधिकतम प्रतिशत त्रुटि = (1×2 + 1×3)/2% = 2.5%।"
+      },
+      "steps": {
+        "en": [
+          "Maximum relative error = (1/2)(ΔT/T) + (1/2)(ΔM/M) = (1×2 + 1×3)/2% = 2.5%."
+        ],
+        "hi": [
+          "अधिकतम प्रतिशत त्रुटि = (1×2 + 1×3)/2% = 2.5%।"
+        ]
+      }
+    },
+    "physics-units-dimensions_Q155": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "ΔZ/Z = 2(1%) + 1(2%) + 1(3%) = 7%.",
+        "hi": "अधिकतम प्रतिशत त्रुटि ΔZ/Z = 2(1%) + 1(2%) + 1(3%) = 7%।"
+      },
+      "steps": {
+        "en": [
+          "ΔZ/Z = 2(1%) + 1(2%) + 1(3%) = 7%."
+        ],
+        "hi": [
+          "अधिकतम प्रतिशत त्रुटि ΔZ/Z = 2(1%) + 1(2%) + 1(3%) = 7%।"
+        ]
+      }
+    },
+    "physics-units-dimensions_Q156": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Maximum relative error = (1/2)(ΔT/T) + (1/2)(ΔM/M) = (1×4 + 1×1)/2% = 2.5%.",
+        "hi": "अधिकतम प्रतिशत त्रुटि = (1×4 + 1×1)/2% = 2.5%।"
+      },
+      "steps": {
+        "en": [
+          "Maximum relative error = (1/2)(ΔT/T) + (1/2)(ΔM/M) = (1×4 + 1×1)/2% = 2.5%."
+        ],
+        "hi": [
+          "अधिकतम प्रतिशत त्रुटि = (1×4 + 1×1)/2% = 2.5%।"
+        ]
+      }
+    },
+    "physics-units-dimensions_Q157": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "ΔZ/Z = 3(1%) + 1(2%) + 1(3%) = 8%.",
+        "hi": "अधिकतम प्रतिशत त्रुटि ΔZ/Z = 3(1%) + 1(2%) + 1(3%) = 8%।"
+      },
+      "steps": {
+        "en": [
+          "ΔZ/Z = 3(1%) + 1(2%) + 1(3%) = 8%."
+        ],
+        "hi": [
+          "अधिकतम प्रतिशत त्रुटि ΔZ/Z = 3(1%) + 1(2%) + 1(3%) = 8%।"
+        ]
+      }
+    },
+    "physics-units-dimensions_Q158": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "By principle of homogeneity, every additive term in v = α t + β / (γ + t) has identical dimensions and transcendental arguments are dimensionless, yielding [L T⁻²] and [L].",
+        "hi": "सजातीयता के सिद्धांत से समीकरण v = α t + β / (γ + t) में प्रत्येक पद की विमा समान होती है तथा चरघातांकी/त्रिकोणमितीय कोण विमाहीन होते हैं, जिससे [L T⁻²] और [L] प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "By principle of homogeneity, every additive term in v = α t + β / (γ + t) has identical dimensions and transcendental arguments are dimensionless, yielding [L T⁻²] and [L]."
+        ],
+        "hi": [
+          "सजातीयता के सिद्धांत से समीकरण v = α t + β / (γ + t) में प्रत्येक पद की विमा समान होती है तथा चरघातांकी/त्रिकोणमितीय कोण विमाहीन होते हैं, जिससे [L T⁻²] और [L] प्राप्त होता है।"
+        ]
+      }
+    },
+    "physics-units-dimensions_Q159": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "ΔZ/Z = 1(1%) + 2(2%) + 1(3%) = 8%.",
+        "hi": "अधिकतम प्रतिशत त्रुटि ΔZ/Z = 1(1%) + 2(2%) + 1(3%) = 8%।"
+      },
+      "steps": {
+        "en": [
+          "ΔZ/Z = 1(1%) + 2(2%) + 1(3%) = 8%."
+        ],
+        "hi": [
+          "अधिकतम प्रतिशत त्रुटि ΔZ/Z = 1(1%) + 2(2%) + 1(3%) = 8%।"
+        ]
+      }
+    },
+    "physics-units-dimensions_Q160": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "By principle of homogeneity, every additive term in P = a e^(−b x / (k_B T)) has identical dimensions and transcendental arguments are dimensionless, yielding [M L T⁻²].",
+        "hi": "सजातीयता के सिद्धांत से समीकरण P = a e^(−b x / (k_B T)) में प्रत्येक पद की विमा समान होती है तथा चरघातांकी/त्रिकोणमितीय कोण विमाहीन होते हैं, जिससे [M L T⁻²] प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "By principle of homogeneity, every additive term in P = a e^(−b x / (k_B T)) has identical dimensions and transcendental arguments are dimensionless, yielding [M L T⁻²]."
+        ],
+        "hi": [
+          "सजातीयता के सिद्धांत से समीकरण P = a e^(−b x / (k_B T)) में प्रत्येक पद की विमा समान होती है तथा चरघातांकी/त्रिकोणमितीय कोण विमाहीन होते हैं, जिससे [M L T⁻²] प्राप्त होता है।"
+        ]
+      }
+    },
+    "physics-units-dimensions_Q161": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "ΔZ/Z = 2(1%) + 2(2%) + 1(3%) = 9%.",
+        "hi": "अधिकतम प्रतिशत त्रुटि ΔZ/Z = 2(1%) + 2(2%) + 1(3%) = 9%।"
+      },
+      "steps": {
+        "en": [
+          "ΔZ/Z = 2(1%) + 2(2%) + 1(3%) = 9%."
+        ],
+        "hi": [
+          "अधिकतम प्रतिशत त्रुटि ΔZ/Z = 2(1%) + 2(2%) + 1(3%) = 9%।"
+        ]
+      }
+    },
+    "physics-units-dimensions_Q162": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "By principle of homogeneity, every additive term in y = A sin(ω t − k x + φ) has identical dimensions and transcendental arguments are dimensionless, yielding [L T⁻¹].",
+        "hi": "सजातीयता के सिद्धांत से समीकरण y = A sin(ω t − k x + φ) में प्रत्येक पद की विमा समान होती है तथा चरघातांकी/त्रिकोणमितीय कोण विमाहीन होते हैं, जिससे [L T⁻¹] प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "By principle of homogeneity, every additive term in y = A sin(ω t − k x + φ) has identical dimensions and transcendental arguments are dimensionless, yielding [L T⁻¹]."
+        ],
+        "hi": [
+          "सजातीयता के सिद्धांत से समीकरण y = A sin(ω t − k x + φ) में प्रत्येक पद की विमा समान होती है तथा चरघातांकी/त्रिकोणमितीय कोण विमाहीन होते हैं, जिससे [L T⁻¹] प्राप्त होता है।"
+        ]
+      }
+    },
+    "physics-units-dimensions_Q163": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "ΔZ/Z = 3(1%) + 2(2%) + 1(3%) = 10%.",
+        "hi": "अधिकतम प्रतिशत त्रुटि ΔZ/Z = 3(1%) + 2(2%) + 1(3%) = 10%।"
+      },
+      "steps": {
+        "en": [
+          "ΔZ/Z = 3(1%) + 2(2%) + 1(3%) = 10%."
+        ],
+        "hi": [
+          "अधिकतम प्रतिशत त्रुटि ΔZ/Z = 3(1%) + 2(2%) + 1(3%) = 10%।"
+        ]
+      }
+    },
+    "physics-units-dimensions_Q164": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "By principle of homogeneity, every additive term in F = a √x + b t² has identical dimensions and transcendental arguments are dimensionless, yielding [L⁻¹/² T²].",
+        "hi": "सजातीयता के सिद्धांत से समीकरण F = a √x + b t² में प्रत्येक पद की विमा समान होती है तथा चरघातांकी/त्रिकोणमितीय कोण विमाहीन होते हैं, जिससे [L⁻¹/² T²] प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "By principle of homogeneity, every additive term in F = a √x + b t² has identical dimensions and transcendental arguments are dimensionless, yielding [L⁻¹/² T²]."
+        ],
+        "hi": [
+          "सजातीयता के सिद्धांत से समीकरण F = a √x + b t² में प्रत्येक पद की विमा समान होती है तथा चरघातांकी/त्रिकोणमितीय कोण विमाहीन होते हैं, जिससे [L⁻¹/² T²] प्राप्त होता है।"
+        ]
+      }
+    },
+    "physics-units-dimensions_Q165": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "ΔZ/Z = 1(1%) + 3(2%) + 1(3%) = 10%.",
+        "hi": "अधिकतम प्रतिशत त्रुटि ΔZ/Z = 1(1%) + 3(2%) + 1(3%) = 10%।"
+      },
+      "steps": {
+        "en": [
+          "ΔZ/Z = 1(1%) + 3(2%) + 1(3%) = 10%."
+        ],
+        "hi": [
+          "अधिकतम प्रतिशत त्रुटि ΔZ/Z = 1(1%) + 3(2%) + 1(3%) = 10%।"
+        ]
+      }
+    },
+    "physics-units-dimensions_Q166": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "By principle of homogeneity, every additive term in U = A √x / (x + B) has identical dimensions and transcendental arguments are dimensionless, yielding [M L⁵/² T⁻²].",
+        "hi": "सजातीयता के सिद्धांत से समीकरण U = A √x / (x + B) में प्रत्येक पद की विमा समान होती है तथा चरघातांकी/त्रिकोणमितीय कोण विमाहीन होते हैं, जिससे [M L⁵/² T⁻²] प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "By principle of homogeneity, every additive term in U = A √x / (x + B) has identical dimensions and transcendental arguments are dimensionless, yielding [M L⁵/² T⁻²]."
+        ],
+        "hi": [
+          "सजातीयता के सिद्धांत से समीकरण U = A √x / (x + B) में प्रत्येक पद की विमा समान होती है तथा चरघातांकी/त्रिकोणमितीय कोण विमाहीन होते हैं, जिससे [M L⁵/² T⁻²] प्राप्त होता है।"
+        ]
+      }
+    },
+    "physics-units-dimensions_Q167": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "ΔZ/Z = 2(1%) + 3(2%) + 1(3%) = 11%.",
+        "hi": "अधिकतम प्रतिशत त्रुटि ΔZ/Z = 2(1%) + 3(2%) + 1(3%) = 11%।"
+      },
+      "steps": {
+        "en": [
+          "ΔZ/Z = 2(1%) + 3(2%) + 1(3%) = 11%."
+        ],
+        "hi": [
+          "अधिकतम प्रतिशत त्रुटि ΔZ/Z = 2(1%) + 3(2%) + 1(3%) = 11%।"
+        ]
+      }
+    },
+    "physics-units-dimensions_Q168": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "By principle of homogeneity, every additive term in v² = A / x + B t² has identical dimensions and transcendental arguments are dimensionless, yielding [L³ T²].",
+        "hi": "सजातीयता के सिद्धांत से समीकरण v² = A / x + B t² में प्रत्येक पद की विमा समान होती है तथा चरघातांकी/त्रिकोणमितीय कोण विमाहीन होते हैं, जिससे [L³ T²] प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "By principle of homogeneity, every additive term in v² = A / x + B t² has identical dimensions and transcendental arguments are dimensionless, yielding [L³ T²]."
+        ],
+        "hi": [
+          "सजातीयता के सिद्धांत से समीकरण v² = A / x + B t² में प्रत्येक पद की विमा समान होती है तथा चरघातांकी/त्रिकोणमितीय कोण विमाहीन होते हैं, जिससे [L³ T²] प्राप्त होता है।"
+        ]
+      }
+    },
+    "physics-units-dimensions_Q169": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "ΔZ/Z = 3(1%) + 3(2%) + 1(3%) = 12%.",
+        "hi": "अधिकतम प्रतिशत त्रुटि ΔZ/Z = 3(1%) + 3(2%) + 1(3%) = 12%।"
+      },
+      "steps": {
+        "en": [
+          "ΔZ/Z = 3(1%) + 3(2%) + 1(3%) = 12%."
+        ],
+        "hi": [
+          "अधिकतम प्रतिशत त्रुटि ΔZ/Z = 3(1%) + 3(2%) + 1(3%) = 12%।"
+        ]
+      }
+    },
+    "physics-units-dimensions_Q170": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "By principle of homogeneity, every additive term in E = α t⁻² + β x⁻³ has identical dimensions and transcendental arguments are dimensionless, yielding [L⁻³ T²].",
+        "hi": "सजातीयता के सिद्धांत से समीकरण E = α t⁻² + β x⁻³ में प्रत्येक पद की विमा समान होती है तथा चरघातांकी/त्रिकोणमितीय कोण विमाहीन होते हैं, जिससे [L⁻³ T²] प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "By principle of homogeneity, every additive term in E = α t⁻² + β x⁻³ has identical dimensions and transcendental arguments are dimensionless, yielding [L⁻³ T²]."
+        ],
+        "hi": [
+          "सजातीयता के सिद्धांत से समीकरण E = α t⁻² + β x⁻³ में प्रत्येक पद की विमा समान होती है तथा चरघातांकी/त्रिकोणमितीय कोण विमाहीन होते हैं, जिससे [L⁻³ T²] प्राप्त होता है।"
+        ]
+      }
+    },
+    "physics-units-dimensions_Q171": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "ΔZ/Z = 1(1%) + 1(2%) + 2(3%) = 9%.",
+        "hi": "अधिकतम प्रतिशत त्रुटि ΔZ/Z = 1(1%) + 1(2%) + 2(3%) = 9%।"
+      },
+      "steps": {
+        "en": [
+          "ΔZ/Z = 1(1%) + 1(2%) + 2(3%) = 9%."
+        ],
+        "hi": [
+          "अधिकतम प्रतिशत त्रुटि ΔZ/Z = 1(1%) + 1(2%) + 2(3%) = 9%।"
+        ]
+      }
+    },
+    "physics-units-dimensions_Q172": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "By principle of homogeneity, every additive term in τ = C₁ sin(C₂ θ) + C₃ / r has identical dimensions and transcendental arguments are dimensionless, yielding [L].",
+        "hi": "सजातीयता के सिद्धांत से समीकरण τ = C₁ sin(C₂ θ) + C₃ / r में प्रत्येक पद की विमा समान होती है तथा चरघातांकी/त्रिकोणमितीय कोण विमाहीन होते हैं, जिससे [L] प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "By principle of homogeneity, every additive term in τ = C₁ sin(C₂ θ) + C₃ / r has identical dimensions and transcendental arguments are dimensionless, yielding [L]."
+        ],
+        "hi": [
+          "सजातीयता के सिद्धांत से समीकरण τ = C₁ sin(C₂ θ) + C₃ / r में प्रत्येक पद की विमा समान होती है तथा चरघातांकी/त्रिकोणमितीय कोण विमाहीन होते हैं, जिससे [L] प्राप्त होता है।"
+        ]
+      }
+    },
+    "physics-units-dimensions_Q173": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "ΔZ/Z = 2(1%) + 1(2%) + 2(3%) = 10%.",
+        "hi": "अधिकतम प्रतिशत त्रुटि ΔZ/Z = 2(1%) + 1(2%) + 2(3%) = 10%।"
+      },
+      "steps": {
+        "en": [
+          "ΔZ/Z = 2(1%) + 1(2%) + 2(3%) = 10%."
+        ],
+        "hi": [
+          "अधिकतम प्रतिशत त्रुटि ΔZ/Z = 2(1%) + 1(2%) + 2(3%) = 10%।"
+        ]
+      }
+    },
+    "physics-units-dimensions_Q174": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "By principle of homogeneity, every additive term in n = −D (n₂ − n₁)/(x₂ − x₁) has identical dimensions and transcendental arguments are dimensionless, yielding [L² T⁻¹].",
+        "hi": "सजातीयता के सिद्धांत से समीकरण n = −D (n₂ − n₁)/(x₂ − x₁) में प्रत्येक पद की विमा समान होती है तथा चरघातांकी/त्रिकोणमितीय कोण विमाहीन होते हैं, जिससे [L² T⁻¹] प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "By principle of homogeneity, every additive term in n = −D (n₂ − n₁)/(x₂ − x₁) has identical dimensions and transcendental arguments are dimensionless, yielding [L² T⁻¹]."
+        ],
+        "hi": [
+          "सजातीयता के सिद्धांत से समीकरण n = −D (n₂ − n₁)/(x₂ − x₁) में प्रत्येक पद की विमा समान होती है तथा चरघातांकी/त्रिकोणमितीय कोण विमाहीन होते हैं, जिससे [L² T⁻¹] प्राप्त होता है।"
+        ]
+      }
+    },
+    "physics-units-dimensions_Q175": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "ΔZ/Z = 3(1%) + 1(2%) + 2(3%) = 11%.",
+        "hi": "अधिकतम प्रतिशत त्रुटि ΔZ/Z = 3(1%) + 1(2%) + 2(3%) = 11%।"
+      },
+      "steps": {
+        "en": [
+          "ΔZ/Z = 3(1%) + 1(2%) + 2(3%) = 11%."
+        ],
+        "hi": [
+          "अधिकतम प्रतिशत त्रुटि ΔZ/Z = 3(1%) + 1(2%) + 2(3%) = 11%।"
+        ]
+      }
+    },
+    "physics-units-dimensions_Q176": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "By principle of homogeneity, every additive term in I = I₀ (1 − e^(−t / (R C))) has identical dimensions and transcendental arguments are dimensionless, yielding [T].",
+        "hi": "सजातीयता के सिद्धांत से समीकरण I = I₀ (1 − e^(−t / (R C))) में प्रत्येक पद की विमा समान होती है तथा चरघातांकी/त्रिकोणमितीय कोण विमाहीन होते हैं, जिससे [T] प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "By principle of homogeneity, every additive term in I = I₀ (1 − e^(−t / (R C))) has identical dimensions and transcendental arguments are dimensionless, yielding [T]."
+        ],
+        "hi": [
+          "सजातीयता के सिद्धांत से समीकरण I = I₀ (1 − e^(−t / (R C))) में प्रत्येक पद की विमा समान होती है तथा चरघातांकी/त्रिकोणमितीय कोण विमाहीन होते हैं, जिससे [T] प्राप्त होता है।"
+        ]
+      }
+    },
+    "physics-units-dimensions_Q177": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "ΔZ/Z = 1(1%) + 2(2%) + 2(3%) = 11%.",
+        "hi": "अधिकतम प्रतिशत त्रुटि ΔZ/Z = 1(1%) + 2(2%) + 2(3%) = 11%।"
+      },
+      "steps": {
+        "en": [
+          "ΔZ/Z = 1(1%) + 2(2%) + 2(3%) = 11%."
+        ],
+        "hi": [
+          "अधिकतम प्रतिशत त्रुटि ΔZ/Z = 1(1%) + 2(2%) + 2(3%) = 11%।"
+        ]
+      }
+    },
+    "physics-units-dimensions_Q178": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "1 VSD = (9/10) MSD, so LC = 1 MSD − 1 VSD = (1 − 9/10)×0.1 mm = 0.01 mm.",
+        "hi": "अल्पतमांक LC = 1 MSD − 1 VSD = (1 − 9/10)×0.1 mm = 0.01 mm।"
+      },
+      "steps": {
+        "en": [
+          "1 VSD = (9/10) MSD, so LC = 1 MSD − 1 VSD = (1 − 9/10)×0.1 mm = 0.01 mm."
+        ],
+        "hi": [
+          "अल्पतमांक LC = 1 MSD − 1 VSD = (1 − 9/10)×0.1 mm = 0.01 mm।"
+        ]
+      }
+    },
+    "physics-units-dimensions_Q179": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "ΔZ/Z = 2(1%) + 2(2%) + 2(3%) = 12%.",
+        "hi": "अधिकतम प्रतिशत त्रुटि ΔZ/Z = 2(1%) + 2(2%) + 2(3%) = 12%।"
+      },
+      "steps": {
+        "en": [
+          "ΔZ/Z = 2(1%) + 2(2%) + 2(3%) = 12%."
+        ],
+        "hi": [
+          "अधिकतम प्रतिशत त्रुटि ΔZ/Z = 2(1%) + 2(2%) + 2(3%) = 12%।"
+        ]
+      }
+    },
+    "physics-units-dimensions_Q180": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "1 VSD = (19/20) MSD, so LC = 1 MSD − 1 VSD = (1 − 19/20)×0.05 cm = 0.0025 cm.",
+        "hi": "अल्पतमांक LC = 1 MSD − 1 VSD = (1 − 19/20)×0.05 cm = 0.0025 cm।"
+      },
+      "steps": {
+        "en": [
+          "1 VSD = (19/20) MSD, so LC = 1 MSD − 1 VSD = (1 − 19/20)×0.05 cm = 0.0025 cm."
+        ],
+        "hi": [
+          "अल्पतमांक LC = 1 MSD − 1 VSD = (1 − 19/20)×0.05 cm = 0.0025 cm।"
+        ]
+      }
+    },
+    "physics-units-dimensions_Q181": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "ΔZ/Z = 3(1%) + 2(2%) + 2(3%) = 13%.",
+        "hi": "अधिकतम प्रतिशत त्रुटि ΔZ/Z = 3(1%) + 2(2%) + 2(3%) = 13%।"
+      },
+      "steps": {
+        "en": [
+          "ΔZ/Z = 3(1%) + 2(2%) + 2(3%) = 13%."
+        ],
+        "hi": [
+          "अधिकतम प्रतिशत त्रुटि ΔZ/Z = 3(1%) + 2(2%) + 2(3%) = 13%।"
+        ]
+      }
+    },
+    "physics-units-dimensions_Q182": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Least count = Pitch / Total circular divisions = 0.5 / 50 = 0.01 mm.",
+        "hi": "अल्पतमांक = पिच / वृत्तीय भागों की संख्या = 0.5 / 50 = 0.01 mm।"
+      },
+      "steps": {
+        "en": [
+          "Least count = Pitch / Total circular divisions = 0.5 / 50 = 0.01 mm."
+        ],
+        "hi": [
+          "अल्पतमांक = पिच / वृत्तीय भागों की संख्या = 0.5 / 50 = 0.01 mm।"
+        ]
+      }
+    },
+    "physics-units-dimensions_Q183": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "ΔZ/Z = 1(1%) + 3(2%) + 2(3%) = 13%.",
+        "hi": "अधिकतम प्रतिशत त्रुटि ΔZ/Z = 1(1%) + 3(2%) + 2(3%) = 13%।"
+      },
+      "steps": {
+        "en": [
+          "ΔZ/Z = 1(1%) + 3(2%) + 2(3%) = 13%."
+        ],
+        "hi": [
+          "अधिकतम प्रतिशत त्रुटि ΔZ/Z = 1(1%) + 3(2%) + 2(3%) = 13%।"
+        ]
+      }
+    },
+    "physics-units-dimensions_Q184": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Equating [M^0 L^1 T^0] or target dimensions to [G]^a [h]^b [c]^d and solving the 3×3 exponent system gives √(hG / c³).",
+        "hi": "लक्षित विमा को [G]^a [h]^b [c]^d के बराबर रखकर तीन रैखिक समीकरण हल करने पर √(hG / c³) प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Equating [M^0 L^1 T^0] or target dimensions to [G]^a [h]^b [c]^d and solving the 3×3 exponent system gives √(hG / c³)."
+        ],
+        "hi": [
+          "लक्षित विमा को [G]^a [h]^b [c]^d के बराबर रखकर तीन रैखिक समीकरण हल करने पर √(hG / c³) प्राप्त होता है।"
+        ]
+      }
+    },
+    "physics-units-dimensions_Q185": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "ΔZ/Z = 2(1%) + 3(2%) + 2(3%) = 14%.",
+        "hi": "अधिकतम प्रतिशत त्रुटि ΔZ/Z = 2(1%) + 3(2%) + 2(3%) = 14%।"
+      },
+      "steps": {
+        "en": [
+          "ΔZ/Z = 2(1%) + 3(2%) + 2(3%) = 14%."
+        ],
+        "hi": [
+          "अधिकतम प्रतिशत त्रुटि ΔZ/Z = 2(1%) + 3(2%) + 2(3%) = 14%।"
+        ]
+      }
+    },
+    "physics-units-dimensions_Q186": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Equating [M^0 L^1 T^0] or target dimensions to [G]^a [h]^b [c]^d and solving the 3×3 exponent system gives √(hc / G).",
+        "hi": "लक्षित विमा को [G]^a [h]^b [c]^d के बराबर रखकर तीन रैखिक समीकरण हल करने पर √(hc / G) प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Equating [M^0 L^1 T^0] or target dimensions to [G]^a [h]^b [c]^d and solving the 3×3 exponent system gives √(hc / G)."
+        ],
+        "hi": [
+          "लक्षित विमा को [G]^a [h]^b [c]^d के बराबर रखकर तीन रैखिक समीकरण हल करने पर √(hc / G) प्राप्त होता है।"
+        ]
+      }
+    },
+    "physics-units-dimensions_Q187": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "ΔZ/Z = 3(1%) + 3(2%) + 2(3%) = 15%.",
+        "hi": "अधिकतम प्रतिशत त्रुटि ΔZ/Z = 3(1%) + 3(2%) + 2(3%) = 15%।"
+      },
+      "steps": {
+        "en": [
+          "ΔZ/Z = 3(1%) + 3(2%) + 2(3%) = 15%."
+        ],
+        "hi": [
+          "अधिकतम प्रतिशत त्रुटि ΔZ/Z = 3(1%) + 3(2%) + 2(3%) = 15%।"
+        ]
+      }
+    },
+    "physics-units-dimensions_Q188": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Equating [M^0 L^1 T^0] or target dimensions to [G]^a [h]^b [c]^d and solving the 3×3 exponent system gives √(hG / c⁵).",
+        "hi": "लक्षित विमा को [G]^a [h]^b [c]^d के बराबर रखकर तीन रैखिक समीकरण हल करने पर √(hG / c⁵) प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Equating [M^0 L^1 T^0] or target dimensions to [G]^a [h]^b [c]^d and solving the 3×3 exponent system gives √(hG / c⁵)."
+        ],
+        "hi": [
+          "लक्षित विमा को [G]^a [h]^b [c]^d के बराबर रखकर तीन रैखिक समीकरण हल करने पर √(hG / c⁵) प्राप्त होता है।"
+        ]
+      }
+    },
+    "physics-units-dimensions_Q189": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "ΔZ/Z = 1(1%) + 1(2%) + 1(3%) = 6%.",
+        "hi": "अधिकतम प्रतिशत त्रुटि ΔZ/Z = 1(1%) + 1(2%) + 1(3%) = 6%।"
+      },
+      "steps": {
+        "en": [
+          "ΔZ/Z = 1(1%) + 1(2%) + 1(3%) = 6%."
+        ],
+        "hi": [
+          "अधिकतम प्रतिशत त्रुटि ΔZ/Z = 1(1%) + 1(2%) + 1(3%) = 6%।"
+        ]
+      }
+    },
+    "physics-units-dimensions_Q190": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Equating [M^0 L^1 T^0] or target dimensions to [G]^a [h]^b [c]^d and solving the 3×3 exponent system gives √(hc⁵ / G).",
+        "hi": "लक्षित विमा को [G]^a [h]^b [c]^d के बराबर रखकर तीन रैखिक समीकरण हल करने पर √(hc⁵ / G) प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Equating [M^0 L^1 T^0] or target dimensions to [G]^a [h]^b [c]^d and solving the 3×3 exponent system gives √(hc⁵ / G)."
+        ],
+        "hi": [
+          "लक्षित विमा को [G]^a [h]^b [c]^d के बराबर रखकर तीन रैखिक समीकरण हल करने पर √(hc⁵ / G) प्राप्त होता है।"
+        ]
+      }
+    },
+    "physics-units-dimensions_Q191": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "ΔZ/Z = 2(1%) + 1(2%) + 1(3%) = 7%.",
+        "hi": "अधिकतम प्रतिशत त्रुटि ΔZ/Z = 2(1%) + 1(2%) + 1(3%) = 7%।"
+      },
+      "steps": {
+        "en": [
+          "ΔZ/Z = 2(1%) + 1(2%) + 1(3%) = 7%."
+        ],
+        "hi": [
+          "अधिकतम प्रतिशत त्रुटि ΔZ/Z = 2(1%) + 1(2%) + 1(3%) = 7%।"
+        ]
+      }
+    },
+    "physics-units-dimensions_Q192": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Equating [M^0 L^1 T^0] or target dimensions to [G]^a [h]^b [c]^d and solving the 3×3 exponent system gives c⁷ / (h G²).",
+        "hi": "लक्षित विमा को [G]^a [h]^b [c]^d के बराबर रखकर तीन रैखिक समीकरण हल करने पर c⁷ / (h G²) प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Equating [M^0 L^1 T^0] or target dimensions to [G]^a [h]^b [c]^d and solving the 3×3 exponent system gives c⁷ / (h G²)."
+        ],
+        "hi": [
+          "लक्षित विमा को [G]^a [h]^b [c]^d के बराबर रखकर तीन रैखिक समीकरण हल करने पर c⁷ / (h G²) प्राप्त होता है।"
+        ]
+      }
+    },
+    "physics-units-dimensions_Q193": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "ΔZ/Z = 3(1%) + 1(2%) + 1(3%) = 8%.",
+        "hi": "अधिकतम प्रतिशत त्रुटि ΔZ/Z = 3(1%) + 1(2%) + 1(3%) = 8%।"
+      },
+      "steps": {
+        "en": [
+          "ΔZ/Z = 3(1%) + 1(2%) + 1(3%) = 8%."
+        ],
+        "hi": [
+          "अधिकतम प्रतिशत त्रुटि ΔZ/Z = 3(1%) + 1(2%) + 1(3%) = 8%।"
+        ]
+      }
+    },
+    "physics-units-dimensions_Q194": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Equating [M^0 L^1 T^0] or target dimensions to [G]^a [h]^b [c]^d and solving the 3×3 exponent system gives √(c⁷ / (h G)).",
+        "hi": "लक्षित विमा को [G]^a [h]^b [c]^d के बराबर रखकर तीन रैखिक समीकरण हल करने पर √(c⁷ / (h G)) प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Equating [M^0 L^1 T^0] or target dimensions to [G]^a [h]^b [c]^d and solving the 3×3 exponent system gives √(c⁷ / (h G))."
+        ],
+        "hi": [
+          "लक्षित विमा को [G]^a [h]^b [c]^d के बराबर रखकर तीन रैखिक समीकरण हल करने पर √(c⁷ / (h G)) प्राप्त होता है।"
+        ]
+      }
+    },
+    "physics-units-dimensions_Q195": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "ΔZ/Z = 1(1%) + 2(2%) + 1(3%) = 8%.",
+        "hi": "अधिकतम प्रतिशत त्रुटि ΔZ/Z = 1(1%) + 2(2%) + 1(3%) = 8%।"
+      },
+      "steps": {
+        "en": [
+          "ΔZ/Z = 1(1%) + 2(2%) + 1(3%) = 8%."
+        ],
+        "hi": [
+          "अधिकतम प्रतिशत त्रुटि ΔZ/Z = 1(1%) + 2(2%) + 1(3%) = 8%।"
+        ]
+      }
+    },
+    "physics-units-dimensions_Q196": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Dividing the dimensional formula of Force by that of Torque simplifies to [L⁻¹].",
+        "hi": "Force की विमा को Torque की विमा से विभाजित करने पर [L⁻¹] प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Dividing the dimensional formula of Force by that of Torque simplifies to [L⁻¹]."
+        ],
+        "hi": [
+          "Force की विमा को Torque की विमा से विभाजित करने पर [L⁻¹] प्राप्त होता है।"
+        ]
+      }
+    },
+    "physics-units-dimensions_Q197": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "ΔZ/Z = 2(1%) + 2(2%) + 1(3%) = 9%.",
+        "hi": "अधिकतम प्रतिशत त्रुटि ΔZ/Z = 2(1%) + 2(2%) + 1(3%) = 9%।"
+      },
+      "steps": {
+        "en": [
+          "ΔZ/Z = 2(1%) + 2(2%) + 1(3%) = 9%."
+        ],
+        "hi": [
+          "अधिकतम प्रतिशत त्रुटि ΔZ/Z = 2(1%) + 2(2%) + 1(3%) = 9%।"
+        ]
+      }
+    },
+    "physics-units-dimensions_Q198": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Dividing the dimensional formula of Work by that of Power simplifies to [T].",
+        "hi": "Work की विमा को Power की विमा से विभाजित करने पर [T] प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Dividing the dimensional formula of Work by that of Power simplifies to [T]."
+        ],
+        "hi": [
+          "Work की विमा को Power की विमा से विभाजित करने पर [T] प्राप्त होता है।"
+        ]
+      }
+    },
+    "physics-units-dimensions_Q199": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "ΔZ/Z = 3(1%) + 2(2%) + 1(3%) = 10%.",
+        "hi": "अधिकतम प्रतिशत त्रुटि ΔZ/Z = 3(1%) + 2(2%) + 1(3%) = 10%।"
+      },
+      "steps": {
+        "en": [
+          "ΔZ/Z = 3(1%) + 2(2%) + 1(3%) = 10%."
+        ],
+        "hi": [
+          "अधिकतम प्रतिशत त्रुटि ΔZ/Z = 3(1%) + 2(2%) + 1(3%) = 10%।"
+        ]
+      }
+    },
+    "physics-units-dimensions_Q200": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Dividing the dimensional formula of Angular Momentum by that of Linear Momentum simplifies to [L].",
+        "hi": "Angular Momentum की विमा को Linear Momentum की विमा से विभाजित करने पर [L] प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Dividing the dimensional formula of Angular Momentum by that of Linear Momentum simplifies to [L]."
+        ],
+        "hi": [
+          "Angular Momentum की विमा को Linear Momentum की विमा से विभाजित करने पर [L] प्राप्त होता है।"
+        ]
+      }
+    },
+    "physics-units-dimensions_Q201": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "ΔZ/Z = 1(1%) + 3(2%) + 1(3%) = 10%.",
+        "hi": "अधिकतम प्रतिशत त्रुटि ΔZ/Z = 1(1%) + 3(2%) + 1(3%) = 10%।"
+      },
+      "steps": {
+        "en": [
+          "ΔZ/Z = 1(1%) + 3(2%) + 1(3%) = 10%."
+        ],
+        "hi": [
+          "अधिकतम प्रतिशत त्रुटि ΔZ/Z = 1(1%) + 3(2%) + 1(3%) = 10%।"
+        ]
+      }
+    },
+    "physics-units-dimensions_Q202": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Dividing the dimensional formula of Pressure by that of Energy Density simplifies to [M⁰ L⁰ T⁰].",
+        "hi": "Pressure की विमा को Energy Density की विमा से विभाजित करने पर [M⁰ L⁰ T⁰] प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Dividing the dimensional formula of Pressure by that of Energy Density simplifies to [M⁰ L⁰ T⁰]."
+        ],
+        "hi": [
+          "Pressure की विमा को Energy Density की विमा से विभाजित करने पर [M⁰ L⁰ T⁰] प्राप्त होता है।"
+        ]
+      }
+    },
+    "physics-units-dimensions_Q203": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "ΔZ/Z = 2(1%) + 3(2%) + 1(3%) = 11%.",
+        "hi": "अधिकतम प्रतिशत त्रुटि ΔZ/Z = 2(1%) + 3(2%) + 1(3%) = 11%।"
+      },
+      "steps": {
+        "en": [
+          "ΔZ/Z = 2(1%) + 3(2%) + 1(3%) = 11%."
+        ],
+        "hi": [
+          "अधिकतम प्रतिशत त्रुटि ΔZ/Z = 2(1%) + 3(2%) + 1(3%) = 11%।"
+        ]
+      }
+    },
+    "physics-units-dimensions_Q204": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Dividing the dimensional formula of Impulse by that of Linear Momentum simplifies to [M⁰ L⁰ T⁰].",
+        "hi": "Impulse की विमा को Linear Momentum की विमा से विभाजित करने पर [M⁰ L⁰ T⁰] प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Dividing the dimensional formula of Impulse by that of Linear Momentum simplifies to [M⁰ L⁰ T⁰]."
+        ],
+        "hi": [
+          "Impulse की विमा को Linear Momentum की विमा से विभाजित करने पर [M⁰ L⁰ T⁰] प्राप्त होता है।"
+        ]
+      }
+    },
+    "physics-units-dimensions_Q205": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "ΔZ/Z = 3(1%) + 3(2%) + 1(3%) = 12%.",
+        "hi": "अधिकतम प्रतिशत त्रुटि ΔZ/Z = 3(1%) + 3(2%) + 1(3%) = 12%।"
+      },
+      "steps": {
+        "en": [
+          "ΔZ/Z = 3(1%) + 3(2%) + 1(3%) = 12%."
+        ],
+        "hi": [
+          "अधिकतम प्रतिशत त्रुटि ΔZ/Z = 3(1%) + 3(2%) + 1(3%) = 12%।"
+        ]
+      }
+    },
+    "physics-units-dimensions_Q206": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Dividing the dimensional formula of Gravitational Potential by that of Velocity Squared simplifies to [M⁰ L⁰ T⁰].",
+        "hi": "Gravitational Potential की विमा को Velocity Squared की विमा से विभाजित करने पर [M⁰ L⁰ T⁰] प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Dividing the dimensional formula of Gravitational Potential by that of Velocity Squared simplifies to [M⁰ L⁰ T⁰]."
+        ],
+        "hi": [
+          "Gravitational Potential की विमा को Velocity Squared की विमा से विभाजित करने पर [M⁰ L⁰ T⁰] प्राप्त होता है।"
+        ]
+      }
+    },
+    "physics-units-dimensions_Q207": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "ΔZ/Z = 1(1%) + 1(2%) + 2(3%) = 9%.",
+        "hi": "अधिकतम प्रतिशत त्रुटि ΔZ/Z = 1(1%) + 1(2%) + 2(3%) = 9%।"
+      },
+      "steps": {
+        "en": [
+          "ΔZ/Z = 1(1%) + 1(2%) + 2(3%) = 9%."
+        ],
+        "hi": [
+          "अधिकतम प्रतिशत त्रुटि ΔZ/Z = 1(1%) + 1(2%) + 2(3%) = 9%।"
+        ]
+      }
+    },
+    "physics-units-dimensions_Q208": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Dividing the dimensional formula of Electric Field E by that of Magnetic Field B simplifies to [L T⁻¹].",
+        "hi": "Electric Field E की विमा को Magnetic Field B की विमा से विभाजित करने पर [L T⁻¹] प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Dividing the dimensional formula of Electric Field E by that of Magnetic Field B simplifies to [L T⁻¹]."
+        ],
+        "hi": [
+          "Electric Field E की विमा को Magnetic Field B की विमा से विभाजित करने पर [L T⁻¹] प्राप्त होता है।"
+        ]
+      }
+    },
+    "physics-units-dimensions_Q209": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "ΔZ/Z = 2(1%) + 1(2%) + 2(3%) = 10%.",
+        "hi": "अधिकतम प्रतिशत त्रुटि ΔZ/Z = 2(1%) + 1(2%) + 2(3%) = 10%।"
+      },
+      "steps": {
+        "en": [
+          "ΔZ/Z = 2(1%) + 1(2%) + 2(3%) = 10%."
+        ],
+        "hi": [
+          "अधिकतम प्रतिशत त्रुटि ΔZ/Z = 2(1%) + 1(2%) + 2(3%) = 10%।"
+        ]
+      }
+    },
+    "physics-units-dimensions_Q210": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Dividing the dimensional formula of 1 / √(μ₀ ε₀) by that of Speed of Light c simplifies to [M⁰ L⁰ T⁰].",
+        "hi": "1 / √(μ₀ ε₀) की विमा को Speed of Light c की विमा से विभाजित करने पर [M⁰ L⁰ T⁰] प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Dividing the dimensional formula of 1 / √(μ₀ ε₀) by that of Speed of Light c simplifies to [M⁰ L⁰ T⁰]."
+        ],
+        "hi": [
+          "1 / √(μ₀ ε₀) की विमा को Speed of Light c की विमा से विभाजित करने पर [M⁰ L⁰ T⁰] प्राप्त होता है।"
+        ]
+      }
+    },
+    "physics-units-dimensions_Q211": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "ΔZ/Z = 3(1%) + 1(2%) + 2(3%) = 11%.",
+        "hi": "अधिकतम प्रतिशत त्रुटि ΔZ/Z = 3(1%) + 1(2%) + 2(3%) = 11%।"
+      },
+      "steps": {
+        "en": [
+          "ΔZ/Z = 3(1%) + 1(2%) + 2(3%) = 11%."
+        ],
+        "hi": [
+          "अधिकतम प्रतिशत त्रुटि ΔZ/Z = 3(1%) + 1(2%) + 2(3%) = 11%।"
+        ]
+      }
+    },
+    "physics-units-dimensions_Q212": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Dividing the dimensional formula of Inductance L / Resistance R by that of Time Period T simplifies to [M⁰ L⁰ T⁰].",
+        "hi": "Inductance L / Resistance R की विमा को Time Period T की विमा से विभाजित करने पर [M⁰ L⁰ T⁰] प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Dividing the dimensional formula of Inductance L / Resistance R by that of Time Period T simplifies to [M⁰ L⁰ T⁰]."
+        ],
+        "hi": [
+          "Inductance L / Resistance R की विमा को Time Period T की विमा से विभाजित करने पर [M⁰ L⁰ T⁰] प्राप्त होता है।"
+        ]
+      }
+    },
+    "physics-units-dimensions_Q213": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "ΔZ/Z = 1(1%) + 2(2%) + 2(3%) = 11%.",
+        "hi": "अधिकतम प्रतिशत त्रुटि ΔZ/Z = 1(1%) + 2(2%) + 2(3%) = 11%।"
+      },
+      "steps": {
+        "en": [
+          "ΔZ/Z = 1(1%) + 2(2%) + 2(3%) = 11%."
+        ],
+        "hi": [
+          "अधिकतम प्रतिशत त्रुटि ΔZ/Z = 1(1%) + 2(2%) + 2(3%) = 11%।"
+        ]
+      }
+    },
+    "physics-units-dimensions_Q214": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Dividing the dimensional formula of Capacitance C × Resistance R by that of Frequency ν simplifies to [T²].",
+        "hi": "Capacitance C × Resistance R की विमा को Frequency ν की विमा से विभाजित करने पर [T²] प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Dividing the dimensional formula of Capacitance C × Resistance R by that of Frequency ν simplifies to [T²]."
+        ],
+        "hi": [
+          "Capacitance C × Resistance R की विमा को Frequency ν की विमा से विभाजित करने पर [T²] प्राप्त होता है।"
+        ]
+      }
+    },
+    "physics-units-dimensions_Q215": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "ΔZ/Z = 2(1%) + 2(2%) + 2(3%) = 12%.",
+        "hi": "अधिकतम प्रतिशत त्रुटि ΔZ/Z = 2(1%) + 2(2%) + 2(3%) = 12%।"
+      },
+      "steps": {
+        "en": [
+          "ΔZ/Z = 2(1%) + 2(2%) + 2(3%) = 12%."
+        ],
+        "hi": [
+          "अधिकतम प्रतिशत त्रुटि ΔZ/Z = 2(1%) + 2(2%) + 2(3%) = 12%।"
+        ]
+      }
+    },
+    "physics-units-dimensions_Q216": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Dividing the dimensional formula of Stefan Constant σ by that of Gas Constant R (per mole) simplifies to [L⁻² T⁻¹ K⁻³ mol].",
+        "hi": "Stefan Constant σ की विमा को Gas Constant R (per mole) की विमा से विभाजित करने पर [L⁻² T⁻¹ K⁻³ mol] प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Dividing the dimensional formula of Stefan Constant σ by that of Gas Constant R (per mole) simplifies to [L⁻² T⁻¹ K⁻³ mol]."
+        ],
+        "hi": [
+          "Stefan Constant σ की विमा को Gas Constant R (per mole) की विमा से विभाजित करने पर [L⁻² T⁻¹ K⁻³ mol] प्राप्त होता है।"
+        ]
+      }
+    },
+    "physics-units-dimensions_Q217": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "ΔZ/Z = 3(1%) + 2(2%) + 2(3%) = 13%.",
+        "hi": "अधिकतम प्रतिशत त्रुटि ΔZ/Z = 3(1%) + 2(2%) + 2(3%) = 13%।"
+      },
+      "steps": {
+        "en": [
+          "ΔZ/Z = 3(1%) + 2(2%) + 2(3%) = 13%."
+        ],
+        "hi": [
+          "अधिकतम प्रतिशत त्रुटि ΔZ/Z = 3(1%) + 2(2%) + 2(3%) = 13%।"
+        ]
+      }
+    },
+    "physics-units-dimensions_Q218": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Dividing the dimensional formula of Young's Modulus by that of Surface Tension simplifies to [L⁻¹].",
+        "hi": "Young's Modulus की विमा को Surface Tension की विमा से विभाजित करने पर [L⁻¹] प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Dividing the dimensional formula of Young's Modulus by that of Surface Tension simplifies to [L⁻¹]."
+        ],
+        "hi": [
+          "Young's Modulus की विमा को Surface Tension की विमा से विभाजित करने पर [L⁻¹] प्राप्त होता है।"
+        ]
+      }
+    },
+    "physics-units-dimensions_Q219": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "ΔZ/Z = 1(1%) + 3(2%) + 2(3%) = 13%.",
+        "hi": "अधिकतम प्रतिशत त्रुटि ΔZ/Z = 1(1%) + 3(2%) + 2(3%) = 13%।"
+      },
+      "steps": {
+        "en": [
+          "ΔZ/Z = 1(1%) + 3(2%) + 2(3%) = 13%."
+        ],
+        "hi": [
+          "अधिकतम प्रतिशत त्रुटि ΔZ/Z = 1(1%) + 3(2%) + 2(3%) = 13%।"
+        ]
+      }
+    },
+    "physics-units-dimensions_Q220": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Dividing the dimensional formula of Latent Heat by that of Gravitational Potential simplifies to [M⁰ L⁰ T⁰].",
+        "hi": "Latent Heat की विमा को Gravitational Potential की विमा से विभाजित करने पर [M⁰ L⁰ T⁰] प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Dividing the dimensional formula of Latent Heat by that of Gravitational Potential simplifies to [M⁰ L⁰ T⁰]."
+        ],
+        "hi": [
+          "Latent Heat की विमा को Gravitational Potential की विमा से विभाजित करने पर [M⁰ L⁰ T⁰] प्राप्त होता है।"
+        ]
+      }
+    },
+    "physics-units-dimensions_Q221": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "ΔZ/Z = 2(1%) + 3(2%) + 2(3%) = 14%.",
+        "hi": "अधिकतम प्रतिशत त्रुटि ΔZ/Z = 2(1%) + 3(2%) + 2(3%) = 14%।"
+      },
+      "steps": {
+        "en": [
+          "ΔZ/Z = 2(1%) + 3(2%) + 2(3%) = 14%."
+        ],
+        "hi": [
+          "अधिकतम प्रतिशत त्रुटि ΔZ/Z = 2(1%) + 3(2%) + 2(3%) = 14%।"
+        ]
+      }
+    },
+    "physics-units-dimensions_Q222": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Dividing the dimensional formula of Coefficient of Viscosity by that of Pressure simplifies to [T].",
+        "hi": "Coefficient of Viscosity की विमा को Pressure की विमा से विभाजित करने पर [T] प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Dividing the dimensional formula of Coefficient of Viscosity by that of Pressure simplifies to [T]."
+        ],
+        "hi": [
+          "Coefficient of Viscosity की विमा को Pressure की विमा से विभाजित करने पर [T] प्राप्त होता है।"
+        ]
+      }
+    },
+    "physics-units-dimensions_Q223": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "ΔZ/Z = 3(1%) + 3(2%) + 2(3%) = 15%.",
+        "hi": "अधिकतम प्रतिशत त्रुटि ΔZ/Z = 3(1%) + 3(2%) + 2(3%) = 15%।"
+      },
+      "steps": {
+        "en": [
+          "ΔZ/Z = 3(1%) + 3(2%) + 2(3%) = 15%."
+        ],
+        "hi": [
+          "अधिकतम प्रतिशत त्रुटि ΔZ/Z = 3(1%) + 3(2%) + 2(3%) = 15%।"
+        ]
+      }
+    },
+    "physics-units-dimensions_Q224": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Dividing the dimensional formula of Thermal Conductivity by that of Stefan Constant × T³ simplifies to [L].",
+        "hi": "Thermal Conductivity की विमा को Stefan Constant × T³ की विमा से विभाजित करने पर [L] प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Dividing the dimensional formula of Thermal Conductivity by that of Stefan Constant × T³ simplifies to [L]."
+        ],
+        "hi": [
+          "Thermal Conductivity की विमा को Stefan Constant × T³ की विमा से विभाजित करने पर [L] प्राप्त होता है।"
+        ]
+      }
+    },
+    "physics-units-dimensions_Q225": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "ΔZ/Z = 1(1%) + 1(2%) + 1(3%) = 6%.",
+        "hi": "अधिकतम प्रतिशत त्रुटि ΔZ/Z = 1(1%) + 1(2%) + 1(3%) = 6%।"
+      },
+      "steps": {
+        "en": [
+          "ΔZ/Z = 1(1%) + 1(2%) + 1(3%) = 6%."
+        ],
+        "hi": [
+          "अधिकतम प्रतिशत त्रुटि ΔZ/Z = 1(1%) + 1(2%) + 1(3%) = 6%।"
+        ]
+      }
+    },
+    "physics-units-dimensions_Q226": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "[L] = [M⁻¹L³T⁻²]^a [ML²T⁻¹]^b [LT⁻¹]^d ⇒ a = 1/2, b = 1/2, d = −3/2.",
+        "hi": "हल: [L] = [M⁻¹L³T⁻²]^a [ML²T⁻¹]^b [LT⁻¹]^d ⇒ a = 1/2, b = 1/2, d = −3/2."
+      },
+      "steps": {
+        "en": [
+          "Substitute dimensions of G, h, c.",
+          "[L] = [M⁻¹L³T⁻²]^a [ML²T⁻¹]^b [LT⁻¹]^d ⇒ a = 1/2, b = 1/2, d = −3/2."
+        ],
+        "hi": [
+          "G, h, c की विमाएँ रखें।",
+          "[L] = [M⁻¹L³T⁻²]^a [ML²T⁻¹]^b [LT⁻¹]^d ⇒ a = 1/2, b = 1/2, d = −3/2."
+        ]
+      }
+    },
+    "physics-units-dimensions_Q227": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "ΔQ/Q = ΔP/P + 4(Δr/r) + Δη/η + Δl/l = 2 + 4(1) + 1 + 1 = 8%.",
+        "hi": "ΔQ/Q = 2 + 4(1) + 1 + 1 = 8%।"
+      },
+      "steps": {
+        "en": [
+          "Weight r's uncertainty by factor 4.",
+          "Sum all terms: 8%."
+        ],
+        "hi": [
+          "r की त्रुटि को 4 से गुणा करें।",
+          "कुल त्रुटि = 8%।"
+        ]
+      }
+    },
+    "physics-units-dimensions_Q228": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "[M] = [M⁻¹L³T⁻²]^a [ML²T⁻¹]^b [LT⁻¹]^d ⇒ a = −1/2, b = 1/2, d = 1/2.",
+        "hi": "हल: [M] = [M⁻¹L³T⁻²]^a [ML²T⁻¹]^b [LT⁻¹]^d ⇒ a = −1/2, b = 1/2, d = 1/2."
+      },
+      "steps": {
+        "en": [
+          "Substitute dimensions of G, h, c.",
+          "[M] = [M⁻¹L³T⁻²]^a [ML²T⁻¹]^b [LT⁻¹]^d ⇒ a = −1/2, b = 1/2, d = 1/2."
+        ],
+        "hi": [
+          "G, h, c की विमाएँ रखें।",
+          "[M] = [M⁻¹L³T⁻²]^a [ML²T⁻¹]^b [LT⁻¹]^d ⇒ a = −1/2, b = 1/2, d = 1/2."
+        ]
+      }
+    },
+    "physics-units-dimensions_Q229": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "ΔZ/Z = 2(1%) + 1(2%) + 1(3%) = 7%.",
+        "hi": "अधिकतम प्रतिशत त्रुटि ΔZ/Z = 2(1%) + 1(2%) + 1(3%) = 7%।"
+      },
+      "steps": {
+        "en": [
+          "ΔZ/Z = 2(1%) + 1(2%) + 1(3%) = 7%."
+        ],
+        "hi": [
+          "अधिकतम प्रतिशत त्रुटि ΔZ/Z = 2(1%) + 1(2%) + 1(3%) = 7%।"
+        ]
+      }
+    },
+    "physics-units-dimensions_Q230": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Dividing the dimensional formula of Magnetic Flux by that of Electric Current simplifies to [M L² T⁻² A⁻²].",
+        "hi": "Magnetic Flux की विमा को Electric Current की विमा से विभाजित करने पर [M L² T⁻² A⁻²] प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Dividing the dimensional formula of Magnetic Flux by that of Electric Current simplifies to [M L² T⁻² A⁻²]."
+        ],
+        "hi": [
+          "Magnetic Flux की विमा को Electric Current की विमा से विभाजित करने पर [M L² T⁻² A⁻²] प्राप्त होता है।"
+        ]
+      }
+    },
+    "physics-units-dimensions_Q231": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Dividing the dimensional formula of Bohr Magneton by that of Planck's Constant simplifies to [M⁻¹ T A].",
+        "hi": "Bohr Magneton की विमा को Planck's Constant की विमा से विभाजित करने पर [M⁻¹ T A] प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Dividing the dimensional formula of Bohr Magneton by that of Planck's Constant simplifies to [M⁻¹ T A]."
+        ],
+        "hi": [
+          "Bohr Magneton की विमा को Planck's Constant की विमा से विभाजित करने पर [M⁻¹ T A] प्राप्त होता है।"
+        ]
+      }
+    },
+    "physics-units-dimensions_Q232": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Dividing the dimensional formula of Rydberg Constant by that of Wave Number simplifies to [M⁰ L⁰ T⁰].",
+        "hi": "Rydberg Constant की विमा को Wave Number की विमा से विभाजित करने पर [M⁰ L⁰ T⁰] प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Dividing the dimensional formula of Rydberg Constant by that of Wave Number simplifies to [M⁰ L⁰ T⁰]."
+        ],
+        "hi": [
+          "Rydberg Constant की विमा को Wave Number की विमा से विभाजित करने पर [M⁰ L⁰ T⁰] प्राप्त होता है।"
+        ]
+      }
+    },
+    "physics-units-dimensions_Q233": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Dividing the dimensional formula of Bulk Modulus by that of Compressibility simplifies to [M² L⁻² T⁻⁴].",
+        "hi": "Bulk Modulus की विमा को Compressibility की विमा से विभाजित करने पर [M² L⁻² T⁻⁴] प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Dividing the dimensional formula of Bulk Modulus by that of Compressibility simplifies to [M² L⁻² T⁻⁴]."
+        ],
+        "hi": [
+          "Bulk Modulus की विमा को Compressibility की विमा से विभाजित करने पर [M² L⁻² T⁻⁴] प्राप्त होता है।"
+        ]
+      }
+    },
+    "physics-units-dimensions_Q234": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Dividing the dimensional formula of Specific Heat by that of Entropy per unit mass simplifies to [M⁰ L⁰ T⁰].",
+        "hi": "Specific Heat की विमा को Entropy per unit mass की विमा से विभाजित करने पर [M⁰ L⁰ T⁰] प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Dividing the dimensional formula of Specific Heat by that of Entropy per unit mass simplifies to [M⁰ L⁰ T⁰]."
+        ],
+        "hi": [
+          "Specific Heat की विमा को Entropy per unit mass की विमा से विभाजित करने पर [M⁰ L⁰ T⁰] प्राप्त होता है।"
+        ]
+      }
+    },
+    "physics-units-dimensions_Q235": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "[Force] = [M^1 L^1 T^-2]. Scaling M×2, L×2, T×2 scales the unit by (2)^1·(2)^1·(2)^-2 = 1.",
+        "hi": "[बल] = [M^1 L^1 T^-2] से नया मात्रक (2)^1·(2)^1·(2)^-2 = 1 गुना होगा।"
+      },
+      "steps": {
+        "en": [
+          "[Force] = [M^1 L^1 T^-2]. Scaling M×2, L×2, T×2 scales the unit by (2)^1·(2)^1·(2)^-2 = 1."
+        ],
+        "hi": [
+          "[बल] = [M^1 L^1 T^-2] से नया मात्रक (2)^1·(2)^1·(2)^-2 = 1 गुना होगा।"
+        ]
+      }
+    },
+    "physics-units-dimensions_Q236": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Using n₁u₁ = n₂u₂, n₂ = (2)^(-1) · (3)^(-1) · (2)^(--2) = 2/3.",
+        "hi": "n₁u₁ = n₂u₂ से n₂ = (2)^(-1) · (3)^(-1) · (2)^(--2) = 2/3।"
+      },
+      "steps": {
+        "en": [
+          "Using n₁u₁ = n₂u₂, n₂ = (2)^(-1) · (3)^(-1) · (2)^(--2) = 2/3."
+        ],
+        "hi": [
+          "n₁u₁ = n₂u₂ से n₂ = (2)^(-1) · (3)^(-1) · (2)^(--2) = 2/3।"
+        ]
+      }
+    },
+    "physics-units-dimensions_Q237": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "[Force] = [M^1 L^1 T^-2]. Scaling M×3, L×2, T×2 scales the unit by (3)^1·(2)^1·(2)^-2 = 3/2.",
+        "hi": "[बल] = [M^1 L^1 T^-2] से नया मात्रक (3)^1·(2)^1·(2)^-2 = 3/2 गुना होगा।"
+      },
+      "steps": {
+        "en": [
+          "[Force] = [M^1 L^1 T^-2]. Scaling M×3, L×2, T×2 scales the unit by (3)^1·(2)^1·(2)^-2 = 3/2."
+        ],
+        "hi": [
+          "[बल] = [M^1 L^1 T^-2] से नया मात्रक (3)^1·(2)^1·(2)^-2 = 3/2 गुना होगा।"
+        ]
+      }
+    },
+    "physics-units-dimensions_Q238": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "[Force] = [M^1 L^1 T^-2]. Scaling M×4, L×2, T×2 scales the unit by (4)^1·(2)^1·(2)^-2 = 2.",
+        "hi": "[बल] = [M^1 L^1 T^-2] से नया मात्रक (4)^1·(2)^1·(2)^-2 = 2 गुना होगा।"
+      },
+      "steps": {
+        "en": [
+          "[Force] = [M^1 L^1 T^-2]. Scaling M×4, L×2, T×2 scales the unit by (4)^1·(2)^1·(2)^-2 = 2."
+        ],
+        "hi": [
+          "[बल] = [M^1 L^1 T^-2] से नया मात्रक (4)^1·(2)^1·(2)^-2 = 2 गुना होगा।"
+        ]
+      }
+    },
+    "physics-units-dimensions_Q239": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "[Force] = [M^1 L^1 T^-2]. Scaling M×5, L×2, T×2 scales the unit by (5)^1·(2)^1·(2)^-2 = 5/2.",
+        "hi": "[बल] = [M^1 L^1 T^-2] से नया मात्रक (5)^1·(2)^1·(2)^-2 = 5/2 गुना होगा।"
+      },
+      "steps": {
+        "en": [
+          "[Force] = [M^1 L^1 T^-2]. Scaling M×5, L×2, T×2 scales the unit by (5)^1·(2)^1·(2)^-2 = 5/2."
+        ],
+        "hi": [
+          "[बल] = [M^1 L^1 T^-2] से नया मात्रक (5)^1·(2)^1·(2)^-2 = 5/2 गुना होगा।"
+        ]
+      }
+    },
+    "physics-units-dimensions_Q240": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "[Force] = [M^1 L^1 T^-2]. Scaling M×3, L×3, T×2 scales the unit by (3)^1·(3)^1·(2)^-2 = 9/4.",
+        "hi": "[बल] = [M^1 L^1 T^-2] से नया मात्रक (3)^1·(3)^1·(2)^-2 = 9/4 गुना होगा।"
+      },
+      "steps": {
+        "en": [
+          "[Force] = [M^1 L^1 T^-2]. Scaling M×3, L×3, T×2 scales the unit by (3)^1·(3)^1·(2)^-2 = 9/4."
+        ],
+        "hi": [
+          "[बल] = [M^1 L^1 T^-2] से नया मात्रक (3)^1·(3)^1·(2)^-2 = 9/4 गुना होगा।"
+        ]
+      }
+    },
+    "physics-units-dimensions_Q241": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "[Energy] = [M^1 L^2 T^-2]. Scaling M×2, L×2, T×2 scales the unit by (2)^1·(2)^2·(2)^-2 = 2.",
+        "hi": "[ऊर्जा] = [M^1 L^2 T^-2] से नया मात्रक (2)^1·(2)^2·(2)^-2 = 2 गुना होगा।"
+      },
+      "steps": {
+        "en": [
+          "[Energy] = [M^1 L^2 T^-2]. Scaling M×2, L×2, T×2 scales the unit by (2)^1·(2)^2·(2)^-2 = 2."
+        ],
+        "hi": [
+          "[ऊर्जा] = [M^1 L^2 T^-2] से नया मात्रक (2)^1·(2)^2·(2)^-2 = 2 गुना होगा।"
+        ]
+      }
+    },
+    "physics-units-dimensions_Q242": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Using n₁u₁ = n₂u₂, n₂ = (2)^(-1) · (3)^(-2) · (2)^(--2) = 2/9.",
+        "hi": "n₁u₁ = n₂u₂ से n₂ = (2)^(-1) · (3)^(-2) · (2)^(--2) = 2/9।"
+      },
+      "steps": {
+        "en": [
+          "Using n₁u₁ = n₂u₂, n₂ = (2)^(-1) · (3)^(-2) · (2)^(--2) = 2/9."
+        ],
+        "hi": [
+          "n₁u₁ = n₂u₂ से n₂ = (2)^(-1) · (3)^(-2) · (2)^(--2) = 2/9।"
+        ]
+      }
+    },
+    "physics-units-dimensions_Q243": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "[Energy] = [M^1 L^2 T^-2]. Scaling M×3, L×2, T×2 scales the unit by (3)^1·(2)^2·(2)^-2 = 3.",
+        "hi": "[ऊर्जा] = [M^1 L^2 T^-2] से नया मात्रक (3)^1·(2)^2·(2)^-2 = 3 गुना होगा।"
+      },
+      "steps": {
+        "en": [
+          "[Energy] = [M^1 L^2 T^-2]. Scaling M×3, L×2, T×2 scales the unit by (3)^1·(2)^2·(2)^-2 = 3."
+        ],
+        "hi": [
+          "[ऊर्जा] = [M^1 L^2 T^-2] से नया मात्रक (3)^1·(2)^2·(2)^-2 = 3 गुना होगा।"
+        ]
+      }
+    },
+    "physics-units-dimensions_Q244": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "[Energy] = [M^1 L^2 T^-2]. Scaling M×4, L×2, T×2 scales the unit by (4)^1·(2)^2·(2)^-2 = 4.",
+        "hi": "[ऊर्जा] = [M^1 L^2 T^-2] से नया मात्रक (4)^1·(2)^2·(2)^-2 = 4 गुना होगा।"
+      },
+      "steps": {
+        "en": [
+          "[Energy] = [M^1 L^2 T^-2]. Scaling M×4, L×2, T×2 scales the unit by (4)^1·(2)^2·(2)^-2 = 4."
+        ],
+        "hi": [
+          "[ऊर्जा] = [M^1 L^2 T^-2] से नया मात्रक (4)^1·(2)^2·(2)^-2 = 4 गुना होगा।"
+        ]
+      }
+    },
+    "physics-units-dimensions_Q245": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "[Energy] = [M^1 L^2 T^-2]. Scaling M×5, L×2, T×2 scales the unit by (5)^1·(2)^2·(2)^-2 = 5.",
+        "hi": "[ऊर्जा] = [M^1 L^2 T^-2] से नया मात्रक (5)^1·(2)^2·(2)^-2 = 5 गुना होगा।"
+      },
+      "steps": {
+        "en": [
+          "[Energy] = [M^1 L^2 T^-2]. Scaling M×5, L×2, T×2 scales the unit by (5)^1·(2)^2·(2)^-2 = 5."
+        ],
+        "hi": [
+          "[ऊर्जा] = [M^1 L^2 T^-2] से नया मात्रक (5)^1·(2)^2·(2)^-2 = 5 गुना होगा।"
+        ]
+      }
+    },
+    "physics-units-dimensions_Q246": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "[Energy] = [M^1 L^2 T^-2]. Scaling M×3, L×3, T×2 scales the unit by (3)^1·(3)^2·(2)^-2 = 27/4.",
+        "hi": "[ऊर्जा] = [M^1 L^2 T^-2] से नया मात्रक (3)^1·(3)^2·(2)^-2 = 27/4 गुना होगा।"
+      },
+      "steps": {
+        "en": [
+          "[Energy] = [M^1 L^2 T^-2]. Scaling M×3, L×3, T×2 scales the unit by (3)^1·(3)^2·(2)^-2 = 27/4."
+        ],
+        "hi": [
+          "[ऊर्जा] = [M^1 L^2 T^-2] से नया मात्रक (3)^1·(3)^2·(2)^-2 = 27/4 गुना होगा।"
+        ]
+      }
+    },
+    "physics-units-dimensions_Q247": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "[Power] = [M^1 L^2 T^-3]. Scaling M×2, L×2, T×2 scales the unit by (2)^1·(2)^2·(2)^-3 = 1.",
+        "hi": "[शक्ति] = [M^1 L^2 T^-3] से नया मात्रक (2)^1·(2)^2·(2)^-3 = 1 गुना होगा।"
+      },
+      "steps": {
+        "en": [
+          "[Power] = [M^1 L^2 T^-3]. Scaling M×2, L×2, T×2 scales the unit by (2)^1·(2)^2·(2)^-3 = 1."
+        ],
+        "hi": [
+          "[शक्ति] = [M^1 L^2 T^-3] से नया मात्रक (2)^1·(2)^2·(2)^-3 = 1 गुना होगा।"
+        ]
+      }
+    },
+    "physics-units-dimensions_Q248": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Using n₁u₁ = n₂u₂, n₂ = (2)^(-1) · (3)^(-2) · (2)^(--3) = 4/9.",
+        "hi": "n₁u₁ = n₂u₂ से n₂ = (2)^(-1) · (3)^(-2) · (2)^(--3) = 4/9।"
+      },
+      "steps": {
+        "en": [
+          "Using n₁u₁ = n₂u₂, n₂ = (2)^(-1) · (3)^(-2) · (2)^(--3) = 4/9."
+        ],
+        "hi": [
+          "n₁u₁ = n₂u₂ से n₂ = (2)^(-1) · (3)^(-2) · (2)^(--3) = 4/9।"
+        ]
+      }
+    },
+    "physics-units-dimensions_Q249": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "[Power] = [M^1 L^2 T^-3]. Scaling M×3, L×2, T×2 scales the unit by (3)^1·(2)^2·(2)^-3 = 3/2.",
+        "hi": "[शक्ति] = [M^1 L^2 T^-3] से नया मात्रक (3)^1·(2)^2·(2)^-3 = 3/2 गुना होगा।"
+      },
+      "steps": {
+        "en": [
+          "[Power] = [M^1 L^2 T^-3]. Scaling M×3, L×2, T×2 scales the unit by (3)^1·(2)^2·(2)^-3 = 3/2."
+        ],
+        "hi": [
+          "[शक्ति] = [M^1 L^2 T^-3] से नया मात्रक (3)^1·(2)^2·(2)^-3 = 3/2 गुना होगा।"
+        ]
+      }
+    },
+    "physics-units-dimensions_Q250": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "[Power] = [M^1 L^2 T^-3]. Scaling M×4, L×2, T×2 scales the unit by (4)^1·(2)^2·(2)^-3 = 2.",
+        "hi": "[शक्ति] = [M^1 L^2 T^-3] से नया मात्रक (4)^1·(2)^2·(2)^-3 = 2 गुना होगा।"
+      },
+      "steps": {
+        "en": [
+          "[Power] = [M^1 L^2 T^-3]. Scaling M×4, L×2, T×2 scales the unit by (4)^1·(2)^2·(2)^-3 = 2."
+        ],
+        "hi": [
+          "[शक्ति] = [M^1 L^2 T^-3] से नया मात्रक (4)^1·(2)^2·(2)^-3 = 2 गुना होगा।"
+        ]
+      }
+    },
+    "physics-units-dimensions_Q251": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "[Power] = [M^1 L^2 T^-3]. Scaling M×5, L×2, T×2 scales the unit by (5)^1·(2)^2·(2)^-3 = 5/2.",
+        "hi": "[शक्ति] = [M^1 L^2 T^-3] से नया मात्रक (5)^1·(2)^2·(2)^-3 = 5/2 गुना होगा।"
+      },
+      "steps": {
+        "en": [
+          "[Power] = [M^1 L^2 T^-3]. Scaling M×5, L×2, T×2 scales the unit by (5)^1·(2)^2·(2)^-3 = 5/2."
+        ],
+        "hi": [
+          "[शक्ति] = [M^1 L^2 T^-3] से नया मात्रक (5)^1·(2)^2·(2)^-3 = 5/2 गुना होगा।"
+        ]
+      }
+    },
+    "physics-units-dimensions_Q252": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "[Power] = [M^1 L^2 T^-3]. Scaling M×3, L×3, T×2 scales the unit by (3)^1·(3)^2·(2)^-3 = 27/8.",
+        "hi": "[शक्ति] = [M^1 L^2 T^-3] से नया मात्रक (3)^1·(3)^2·(2)^-3 = 27/8 गुना होगा।"
+      },
+      "steps": {
+        "en": [
+          "[Power] = [M^1 L^2 T^-3]. Scaling M×3, L×3, T×2 scales the unit by (3)^1·(3)^2·(2)^-3 = 27/8."
+        ],
+        "hi": [
+          "[शक्ति] = [M^1 L^2 T^-3] से नया मात्रक (3)^1·(3)^2·(2)^-3 = 27/8 गुना होगा।"
+        ]
+      }
+    },
+    "physics-units-dimensions_Q253": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "[Pressure] = [M^1 L^-1 T^-2]. Scaling M×2, L×2, T×2 scales the unit by (2)^1·(2)^-1·(2)^-2 = 1/4.",
+        "hi": "[दाब] = [M^1 L^-1 T^-2] से नया मात्रक (2)^1·(2)^-1·(2)^-2 = 1/4 गुना होगा।"
+      },
+      "steps": {
+        "en": [
+          "[Pressure] = [M^1 L^-1 T^-2]. Scaling M×2, L×2, T×2 scales the unit by (2)^1·(2)^-1·(2)^-2 = 1/4."
+        ],
+        "hi": [
+          "[दाब] = [M^1 L^-1 T^-2] से नया मात्रक (2)^1·(2)^-1·(2)^-2 = 1/4 गुना होगा।"
+        ]
+      }
+    },
+    "physics-units-dimensions_Q254": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Using n₁u₁ = n₂u₂, n₂ = (2)^(-1) · (3)^(--1) · (2)^(--2) = 6.",
+        "hi": "n₁u₁ = n₂u₂ से n₂ = (2)^(-1) · (3)^(--1) · (2)^(--2) = 6।"
+      },
+      "steps": {
+        "en": [
+          "Using n₁u₁ = n₂u₂, n₂ = (2)^(-1) · (3)^(--1) · (2)^(--2) = 6."
+        ],
+        "hi": [
+          "n₁u₁ = n₂u₂ से n₂ = (2)^(-1) · (3)^(--1) · (2)^(--2) = 6।"
+        ]
+      }
+    },
+    "physics-units-dimensions_Q255": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "[Pressure] = [M^1 L^-1 T^-2]. Scaling M×3, L×2, T×2 scales the unit by (3)^1·(2)^-1·(2)^-2 = 3/8.",
+        "hi": "[दाब] = [M^1 L^-1 T^-2] से नया मात्रक (3)^1·(2)^-1·(2)^-2 = 3/8 गुना होगा।"
+      },
+      "steps": {
+        "en": [
+          "[Pressure] = [M^1 L^-1 T^-2]. Scaling M×3, L×2, T×2 scales the unit by (3)^1·(2)^-1·(2)^-2 = 3/8."
+        ],
+        "hi": [
+          "[दाब] = [M^1 L^-1 T^-2] से नया मात्रक (3)^1·(2)^-1·(2)^-2 = 3/8 गुना होगा।"
+        ]
+      }
+    },
+    "physics-units-dimensions_Q256": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "[Pressure] = [M^1 L^-1 T^-2]. Scaling M×4, L×2, T×2 scales the unit by (4)^1·(2)^-1·(2)^-2 = 1/2.",
+        "hi": "[दाब] = [M^1 L^-1 T^-2] से नया मात्रक (4)^1·(2)^-1·(2)^-2 = 1/2 गुना होगा।"
+      },
+      "steps": {
+        "en": [
+          "[Pressure] = [M^1 L^-1 T^-2]. Scaling M×4, L×2, T×2 scales the unit by (4)^1·(2)^-1·(2)^-2 = 1/2."
+        ],
+        "hi": [
+          "[दाब] = [M^1 L^-1 T^-2] से नया मात्रक (4)^1·(2)^-1·(2)^-2 = 1/2 गुना होगा।"
+        ]
+      }
+    },
+    "physics-units-dimensions_Q257": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "[Pressure] = [M^1 L^-1 T^-2]. Scaling M×5, L×2, T×2 scales the unit by (5)^1·(2)^-1·(2)^-2 = 5/8.",
+        "hi": "[दाब] = [M^1 L^-1 T^-2] से नया मात्रक (5)^1·(2)^-1·(2)^-2 = 5/8 गुना होगा।"
+      },
+      "steps": {
+        "en": [
+          "[Pressure] = [M^1 L^-1 T^-2]. Scaling M×5, L×2, T×2 scales the unit by (5)^1·(2)^-1·(2)^-2 = 5/8."
+        ],
+        "hi": [
+          "[दाब] = [M^1 L^-1 T^-2] से नया मात्रक (5)^1·(2)^-1·(2)^-2 = 5/8 गुना होगा।"
+        ]
+      }
+    },
+    "physics-units-dimensions_Q258": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "[Pressure] = [M^1 L^-1 T^-2]. Scaling M×3, L×3, T×2 scales the unit by (3)^1·(3)^-1·(2)^-2 = 1/4.",
+        "hi": "[दाब] = [M^1 L^-1 T^-2] से नया मात्रक (3)^1·(3)^-1·(2)^-2 = 1/4 गुना होगा।"
+      },
+      "steps": {
+        "en": [
+          "[Pressure] = [M^1 L^-1 T^-2]. Scaling M×3, L×3, T×2 scales the unit by (3)^1·(3)^-1·(2)^-2 = 1/4."
+        ],
+        "hi": [
+          "[दाब] = [M^1 L^-1 T^-2] से नया मात्रक (3)^1·(3)^-1·(2)^-2 = 1/4 गुना होगा।"
+        ]
+      }
+    },
+    "physics-units-dimensions_Q259": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "[Density] = [M^1 L^-3 T^0]. Scaling M×2, L×2, T×2 scales the unit by (2)^1·(2)^-3·(2)^0 = 1/4.",
+        "hi": "[घनत्व] = [M^1 L^-3 T^0] से नया मात्रक (2)^1·(2)^-3·(2)^0 = 1/4 गुना होगा।"
+      },
+      "steps": {
+        "en": [
+          "[Density] = [M^1 L^-3 T^0]. Scaling M×2, L×2, T×2 scales the unit by (2)^1·(2)^-3·(2)^0 = 1/4."
+        ],
+        "hi": [
+          "[घनत्व] = [M^1 L^-3 T^0] से नया मात्रक (2)^1·(2)^-3·(2)^0 = 1/4 गुना होगा।"
+        ]
+      }
+    },
+    "physics-units-dimensions_Q260": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Using n₁u₁ = n₂u₂, n₂ = (2)^(-1) · (3)^(--3) · (2)^(-0) = 27/2.",
+        "hi": "n₁u₁ = n₂u₂ से n₂ = (2)^(-1) · (3)^(--3) · (2)^(-0) = 27/2।"
+      },
+      "steps": {
+        "en": [
+          "Using n₁u₁ = n₂u₂, n₂ = (2)^(-1) · (3)^(--3) · (2)^(-0) = 27/2."
+        ],
+        "hi": [
+          "n₁u₁ = n₂u₂ से n₂ = (2)^(-1) · (3)^(--3) · (2)^(-0) = 27/2।"
+        ]
+      }
+    },
+    "physics-units-dimensions_Q261": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "[Density] = [M^1 L^-3 T^0]. Scaling M×3, L×2, T×2 scales the unit by (3)^1·(2)^-3·(2)^0 = 3/8.",
+        "hi": "[घनत्व] = [M^1 L^-3 T^0] से नया मात्रक (3)^1·(2)^-3·(2)^0 = 3/8 गुना होगा।"
+      },
+      "steps": {
+        "en": [
+          "[Density] = [M^1 L^-3 T^0]. Scaling M×3, L×2, T×2 scales the unit by (3)^1·(2)^-3·(2)^0 = 3/8."
+        ],
+        "hi": [
+          "[घनत्व] = [M^1 L^-3 T^0] से नया मात्रक (3)^1·(2)^-3·(2)^0 = 3/8 गुना होगा।"
+        ]
+      }
+    },
+    "physics-units-dimensions_Q262": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "[Density] = [M^1 L^-3 T^0]. Scaling M×4, L×2, T×2 scales the unit by (4)^1·(2)^-3·(2)^0 = 1/2.",
+        "hi": "[घनत्व] = [M^1 L^-3 T^0] से नया मात्रक (4)^1·(2)^-3·(2)^0 = 1/2 गुना होगा।"
+      },
+      "steps": {
+        "en": [
+          "[Density] = [M^1 L^-3 T^0]. Scaling M×4, L×2, T×2 scales the unit by (4)^1·(2)^-3·(2)^0 = 1/2."
+        ],
+        "hi": [
+          "[घनत्व] = [M^1 L^-3 T^0] से नया मात्रक (4)^1·(2)^-3·(2)^0 = 1/2 गुना होगा।"
+        ]
+      }
+    },
+    "physics-units-dimensions_Q263": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "[Density] = [M^1 L^-3 T^0]. Scaling M×5, L×2, T×2 scales the unit by (5)^1·(2)^-3·(2)^0 = 5/8.",
+        "hi": "[घनत्व] = [M^1 L^-3 T^0] से नया मात्रक (5)^1·(2)^-3·(2)^0 = 5/8 गुना होगा।"
+      },
+      "steps": {
+        "en": [
+          "[Density] = [M^1 L^-3 T^0]. Scaling M×5, L×2, T×2 scales the unit by (5)^1·(2)^-3·(2)^0 = 5/8."
+        ],
+        "hi": [
+          "[घनत्व] = [M^1 L^-3 T^0] से नया मात्रक (5)^1·(2)^-3·(2)^0 = 5/8 गुना होगा।"
+        ]
+      }
+    },
+    "physics-units-dimensions_Q264": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "[Density] = [M^1 L^-3 T^0]. Scaling M×3, L×3, T×2 scales the unit by (3)^1·(3)^-3·(2)^0 = 1/9.",
+        "hi": "[घनत्व] = [M^1 L^-3 T^0] से नया मात्रक (3)^1·(3)^-3·(2)^0 = 1/9 गुना होगा।"
+      },
+      "steps": {
+        "en": [
+          "[Density] = [M^1 L^-3 T^0]. Scaling M×3, L×3, T×2 scales the unit by (3)^1·(3)^-3·(2)^0 = 1/9."
+        ],
+        "hi": [
+          "[घनत्व] = [M^1 L^-3 T^0] से नया मात्रक (3)^1·(3)^-3·(2)^0 = 1/9 गुना होगा।"
+        ]
+      }
+    },
+    "physics-units-dimensions_Q265": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "[Surface Tension] = [M^1 L^0 T^-2]. Scaling M×2, L×2, T×2 scales the unit by (2)^1·(2)^0·(2)^-2 = 1/2.",
+        "hi": "[पृष्ठ तनाव] = [M^1 L^0 T^-2] से नया मात्रक (2)^1·(2)^0·(2)^-2 = 1/2 गुना होगा।"
+      },
+      "steps": {
+        "en": [
+          "[Surface Tension] = [M^1 L^0 T^-2]. Scaling M×2, L×2, T×2 scales the unit by (2)^1·(2)^0·(2)^-2 = 1/2."
+        ],
+        "hi": [
+          "[पृष्ठ तनाव] = [M^1 L^0 T^-2] से नया मात्रक (2)^1·(2)^0·(2)^-2 = 1/2 गुना होगा।"
+        ]
+      }
+    },
+    "physics-units-dimensions_Q266": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Using n₁u₁ = n₂u₂, n₂ = (2)^(-1) · (3)^(-0) · (2)^(--2) = 2.",
+        "hi": "n₁u₁ = n₂u₂ से n₂ = (2)^(-1) · (3)^(-0) · (2)^(--2) = 2।"
+      },
+      "steps": {
+        "en": [
+          "Using n₁u₁ = n₂u₂, n₂ = (2)^(-1) · (3)^(-0) · (2)^(--2) = 2."
+        ],
+        "hi": [
+          "n₁u₁ = n₂u₂ से n₂ = (2)^(-1) · (3)^(-0) · (2)^(--2) = 2।"
+        ]
+      }
+    },
+    "physics-units-dimensions_Q267": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "[Surface Tension] = [M^1 L^0 T^-2]. Scaling M×3, L×2, T×2 scales the unit by (3)^1·(2)^0·(2)^-2 = 3/4.",
+        "hi": "[पृष्ठ तनाव] = [M^1 L^0 T^-2] से नया मात्रक (3)^1·(2)^0·(2)^-2 = 3/4 गुना होगा।"
+      },
+      "steps": {
+        "en": [
+          "[Surface Tension] = [M^1 L^0 T^-2]. Scaling M×3, L×2, T×2 scales the unit by (3)^1·(2)^0·(2)^-2 = 3/4."
+        ],
+        "hi": [
+          "[पृष्ठ तनाव] = [M^1 L^0 T^-2] से नया मात्रक (3)^1·(2)^0·(2)^-2 = 3/4 गुना होगा।"
+        ]
+      }
+    },
+    "physics-units-dimensions_Q268": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "[Surface Tension] = [M^1 L^0 T^-2]. Scaling M×4, L×2, T×2 scales the unit by (4)^1·(2)^0·(2)^-2 = 1.",
+        "hi": "[पृष्ठ तनाव] = [M^1 L^0 T^-2] से नया मात्रक (4)^1·(2)^0·(2)^-2 = 1 गुना होगा।"
+      },
+      "steps": {
+        "en": [
+          "[Surface Tension] = [M^1 L^0 T^-2]. Scaling M×4, L×2, T×2 scales the unit by (4)^1·(2)^0·(2)^-2 = 1."
+        ],
+        "hi": [
+          "[पृष्ठ तनाव] = [M^1 L^0 T^-2] से नया मात्रक (4)^1·(2)^0·(2)^-2 = 1 गुना होगा।"
+        ]
+      }
+    },
+    "physics-units-dimensions_Q269": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "[Surface Tension] = [M^1 L^0 T^-2]. Scaling M×5, L×2, T×2 scales the unit by (5)^1·(2)^0·(2)^-2 = 5/4.",
+        "hi": "[पृष्ठ तनाव] = [M^1 L^0 T^-2] से नया मात्रक (5)^1·(2)^0·(2)^-2 = 5/4 गुना होगा।"
+      },
+      "steps": {
+        "en": [
+          "[Surface Tension] = [M^1 L^0 T^-2]. Scaling M×5, L×2, T×2 scales the unit by (5)^1·(2)^0·(2)^-2 = 5/4."
+        ],
+        "hi": [
+          "[पृष्ठ तनाव] = [M^1 L^0 T^-2] से नया मात्रक (5)^1·(2)^0·(2)^-2 = 5/4 गुना होगा।"
+        ]
+      }
+    },
+    "physics-units-dimensions_Q270": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "[Surface Tension] = [M^1 L^0 T^-2]. Scaling M×3, L×3, T×2 scales the unit by (3)^1·(3)^0·(2)^-2 = 3/4.",
+        "hi": "[पृष्ठ तनाव] = [M^1 L^0 T^-2] से नया मात्रक (3)^1·(3)^0·(2)^-2 = 3/4 गुना होगा।"
+      },
+      "steps": {
+        "en": [
+          "[Surface Tension] = [M^1 L^0 T^-2]. Scaling M×3, L×3, T×2 scales the unit by (3)^1·(3)^0·(2)^-2 = 3/4."
+        ],
+        "hi": [
+          "[पृष्ठ तनाव] = [M^1 L^0 T^-2] से नया मात्रक (3)^1·(3)^0·(2)^-2 = 3/4 गुना होगा।"
+        ]
+      }
+    },
+    "physics-units-dimensions_Q271": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "[Viscosity] = [M^1 L^-1 T^-1]. Scaling M×2, L×2, T×2 scales the unit by (2)^1·(2)^-1·(2)^-1 = 1/2.",
+        "hi": "[श्यानता] = [M^1 L^-1 T^-1] से नया मात्रक (2)^1·(2)^-1·(2)^-1 = 1/2 गुना होगा।"
+      },
+      "steps": {
+        "en": [
+          "[Viscosity] = [M^1 L^-1 T^-1]. Scaling M×2, L×2, T×2 scales the unit by (2)^1·(2)^-1·(2)^-1 = 1/2."
+        ],
+        "hi": [
+          "[श्यानता] = [M^1 L^-1 T^-1] से नया मात्रक (2)^1·(2)^-1·(2)^-1 = 1/2 गुना होगा।"
+        ]
+      }
+    },
+    "physics-units-dimensions_Q272": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Using n₁u₁ = n₂u₂, n₂ = (2)^(-1) · (3)^(--1) · (2)^(--1) = 3.",
+        "hi": "n₁u₁ = n₂u₂ से n₂ = (2)^(-1) · (3)^(--1) · (2)^(--1) = 3।"
+      },
+      "steps": {
+        "en": [
+          "Using n₁u₁ = n₂u₂, n₂ = (2)^(-1) · (3)^(--1) · (2)^(--1) = 3."
+        ],
+        "hi": [
+          "n₁u₁ = n₂u₂ से n₂ = (2)^(-1) · (3)^(--1) · (2)^(--1) = 3।"
+        ]
+      }
+    },
+    "physics-units-dimensions_Q273": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "[Viscosity] = [M^1 L^-1 T^-1]. Scaling M×3, L×2, T×2 scales the unit by (3)^1·(2)^-1·(2)^-1 = 3/4.",
+        "hi": "[श्यानता] = [M^1 L^-1 T^-1] से नया मात्रक (3)^1·(2)^-1·(2)^-1 = 3/4 गुना होगा।"
+      },
+      "steps": {
+        "en": [
+          "[Viscosity] = [M^1 L^-1 T^-1]. Scaling M×3, L×2, T×2 scales the unit by (3)^1·(2)^-1·(2)^-1 = 3/4."
+        ],
+        "hi": [
+          "[श्यानता] = [M^1 L^-1 T^-1] से नया मात्रक (3)^1·(2)^-1·(2)^-1 = 3/4 गुना होगा।"
+        ]
+      }
+    },
+    "physics-units-dimensions_Q274": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "[Viscosity] = [M^1 L^-1 T^-1]. Scaling M×4, L×2, T×2 scales the unit by (4)^1·(2)^-1·(2)^-1 = 1.",
+        "hi": "[श्यानता] = [M^1 L^-1 T^-1] से नया मात्रक (4)^1·(2)^-1·(2)^-1 = 1 गुना होगा।"
+      },
+      "steps": {
+        "en": [
+          "[Viscosity] = [M^1 L^-1 T^-1]. Scaling M×4, L×2, T×2 scales the unit by (4)^1·(2)^-1·(2)^-1 = 1."
+        ],
+        "hi": [
+          "[श्यानता] = [M^1 L^-1 T^-1] से नया मात्रक (4)^1·(2)^-1·(2)^-1 = 1 गुना होगा।"
+        ]
+      }
+    },
+    "physics-units-dimensions_Q275": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "[Viscosity] = [M^1 L^-1 T^-1]. Scaling M×5, L×2, T×2 scales the unit by (5)^1·(2)^-1·(2)^-1 = 5/4.",
+        "hi": "[श्यानता] = [M^1 L^-1 T^-1] से नया मात्रक (5)^1·(2)^-1·(2)^-1 = 5/4 गुना होगा।"
+      },
+      "steps": {
+        "en": [
+          "[Viscosity] = [M^1 L^-1 T^-1]. Scaling M×5, L×2, T×2 scales the unit by (5)^1·(2)^-1·(2)^-1 = 5/4."
+        ],
+        "hi": [
+          "[श्यानता] = [M^1 L^-1 T^-1] से नया मात्रक (5)^1·(2)^-1·(2)^-1 = 5/4 गुना होगा।"
+        ]
+      }
+    },
+    "physics-units-dimensions_Q276": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "[Viscosity] = [M^1 L^-1 T^-1]. Scaling M×3, L×3, T×2 scales the unit by (3)^1·(3)^-1·(2)^-1 = 1/2.",
+        "hi": "[श्यानता] = [M^1 L^-1 T^-1] से नया मात्रक (3)^1·(3)^-1·(2)^-1 = 1/2 गुना होगा।"
+      },
+      "steps": {
+        "en": [
+          "[Viscosity] = [M^1 L^-1 T^-1]. Scaling M×3, L×3, T×2 scales the unit by (3)^1·(3)^-1·(2)^-1 = 1/2."
+        ],
+        "hi": [
+          "[श्यानता] = [M^1 L^-1 T^-1] से नया मात्रक (3)^1·(3)^-1·(2)^-1 = 1/2 गुना होगा।"
+        ]
+      }
+    },
+    "physics-units-dimensions_Q277": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "[Angular Momentum] = [M^1 L^2 T^-1]. Scaling M×2, L×2, T×2 scales the unit by (2)^1·(2)^2·(2)^-1 = 4.",
+        "hi": "[कोणीय संवेग] = [M^1 L^2 T^-1] से नया मात्रक (2)^1·(2)^2·(2)^-1 = 4 गुना होगा।"
+      },
+      "steps": {
+        "en": [
+          "[Angular Momentum] = [M^1 L^2 T^-1]. Scaling M×2, L×2, T×2 scales the unit by (2)^1·(2)^2·(2)^-1 = 4."
+        ],
+        "hi": [
+          "[कोणीय संवेग] = [M^1 L^2 T^-1] से नया मात्रक (2)^1·(2)^2·(2)^-1 = 4 गुना होगा।"
+        ]
+      }
+    },
+    "physics-units-dimensions_Q278": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Using n₁u₁ = n₂u₂, n₂ = (2)^(-1) · (3)^(-2) · (2)^(--1) = 1/9.",
+        "hi": "n₁u₁ = n₂u₂ से n₂ = (2)^(-1) · (3)^(-2) · (2)^(--1) = 1/9।"
+      },
+      "steps": {
+        "en": [
+          "Using n₁u₁ = n₂u₂, n₂ = (2)^(-1) · (3)^(-2) · (2)^(--1) = 1/9."
+        ],
+        "hi": [
+          "n₁u₁ = n₂u₂ से n₂ = (2)^(-1) · (3)^(-2) · (2)^(--1) = 1/9।"
+        ]
+      }
+    },
+    "physics-units-dimensions_Q279": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "[Angular Momentum] = [M^1 L^2 T^-1]. Scaling M×3, L×2, T×2 scales the unit by (3)^1·(2)^2·(2)^-1 = 6.",
+        "hi": "[कोणीय संवेग] = [M^1 L^2 T^-1] से नया मात्रक (3)^1·(2)^2·(2)^-1 = 6 गुना होगा।"
+      },
+      "steps": {
+        "en": [
+          "[Angular Momentum] = [M^1 L^2 T^-1]. Scaling M×3, L×2, T×2 scales the unit by (3)^1·(2)^2·(2)^-1 = 6."
+        ],
+        "hi": [
+          "[कोणीय संवेग] = [M^1 L^2 T^-1] से नया मात्रक (3)^1·(2)^2·(2)^-1 = 6 गुना होगा।"
+        ]
+      }
+    },
+    "physics-units-dimensions_Q280": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "[Angular Momentum] = [M^1 L^2 T^-1]. Scaling M×4, L×2, T×2 scales the unit by (4)^1·(2)^2·(2)^-1 = 8.",
+        "hi": "[कोणीय संवेग] = [M^1 L^2 T^-1] से नया मात्रक (4)^1·(2)^2·(2)^-1 = 8 गुना होगा।"
+      },
+      "steps": {
+        "en": [
+          "[Angular Momentum] = [M^1 L^2 T^-1]. Scaling M×4, L×2, T×2 scales the unit by (4)^1·(2)^2·(2)^-1 = 8."
+        ],
+        "hi": [
+          "[कोणीय संवेग] = [M^1 L^2 T^-1] से नया मात्रक (4)^1·(2)^2·(2)^-1 = 8 गुना होगा।"
+        ]
+      }
+    },
+    "physics-units-dimensions_Q281": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "[Angular Momentum] = [M^1 L^2 T^-1]. Scaling M×5, L×2, T×2 scales the unit by (5)^1·(2)^2·(2)^-1 = 10.",
+        "hi": "[कोणीय संवेग] = [M^1 L^2 T^-1] से नया मात्रक (5)^1·(2)^2·(2)^-1 = 10 गुना होगा।"
+      },
+      "steps": {
+        "en": [
+          "[Angular Momentum] = [M^1 L^2 T^-1]. Scaling M×5, L×2, T×2 scales the unit by (5)^1·(2)^2·(2)^-1 = 10."
+        ],
+        "hi": [
+          "[कोणीय संवेग] = [M^1 L^2 T^-1] से नया मात्रक (5)^1·(2)^2·(2)^-1 = 10 गुना होगा।"
+        ]
+      }
+    },
+    "physics-units-dimensions_Q282": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "[Angular Momentum] = [M^1 L^2 T^-1]. Scaling M×3, L×3, T×2 scales the unit by (3)^1·(3)^2·(2)^-1 = 27/2.",
+        "hi": "[कोणीय संवेग] = [M^1 L^2 T^-1] से नया मात्रक (3)^1·(3)^2·(2)^-1 = 27/2 गुना होगा।"
+      },
+      "steps": {
+        "en": [
+          "[Angular Momentum] = [M^1 L^2 T^-1]. Scaling M×3, L×3, T×2 scales the unit by (3)^1·(3)^2·(2)^-1 = 27/2."
+        ],
+        "hi": [
+          "[कोणीय संवेग] = [M^1 L^2 T^-1] से नया मात्रक (3)^1·(3)^2·(2)^-1 = 27/2 गुना होगा।"
+        ]
+      }
+    },
+    "physics-units-dimensions_Q283": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "[Gravitational Constant G] = [M^-1 L^3 T^-2]. Scaling M×2, L×2, T×2 scales the unit by (2)^-1·(2)^3·(2)^-2 = 1.",
+        "hi": "[गुरुत्वाकर्षण नियतांक G] = [M^-1 L^3 T^-2] से नया मात्रक (2)^-1·(2)^3·(2)^-2 = 1 गुना होगा।"
+      },
+      "steps": {
+        "en": [
+          "[Gravitational Constant G] = [M^-1 L^3 T^-2]. Scaling M×2, L×2, T×2 scales the unit by (2)^-1·(2)^3·(2)^-2 = 1."
+        ],
+        "hi": [
+          "[गुरुत्वाकर्षण नियतांक G] = [M^-1 L^3 T^-2] से नया मात्रक (2)^-1·(2)^3·(2)^-2 = 1 गुना होगा।"
+        ]
+      }
+    },
+    "physics-units-dimensions_Q284": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Using n₁u₁ = n₂u₂, n₂ = (2)^(--1) · (3)^(-3) · (2)^(--2) = 8/27.",
+        "hi": "n₁u₁ = n₂u₂ से n₂ = (2)^(--1) · (3)^(-3) · (2)^(--2) = 8/27।"
+      },
+      "steps": {
+        "en": [
+          "Using n₁u₁ = n₂u₂, n₂ = (2)^(--1) · (3)^(-3) · (2)^(--2) = 8/27."
+        ],
+        "hi": [
+          "n₁u₁ = n₂u₂ से n₂ = (2)^(--1) · (3)^(-3) · (2)^(--2) = 8/27।"
+        ]
+      }
+    },
+    "physics-units-dimensions_Q285": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "[Gravitational Constant G] = [M^-1 L^3 T^-2]. Scaling M×3, L×2, T×2 scales the unit by (3)^-1·(2)^3·(2)^-2 = 2/3.",
+        "hi": "[गुरुत्वाकर्षण नियतांक G] = [M^-1 L^3 T^-2] से नया मात्रक (3)^-1·(2)^3·(2)^-2 = 2/3 गुना होगा।"
+      },
+      "steps": {
+        "en": [
+          "[Gravitational Constant G] = [M^-1 L^3 T^-2]. Scaling M×3, L×2, T×2 scales the unit by (3)^-1·(2)^3·(2)^-2 = 2/3."
+        ],
+        "hi": [
+          "[गुरुत्वाकर्षण नियतांक G] = [M^-1 L^3 T^-2] से नया मात्रक (3)^-1·(2)^3·(2)^-2 = 2/3 गुना होगा।"
+        ]
+      }
+    },
+    "physics-units-dimensions_Q286": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "[Gravitational Constant G] = [M^-1 L^3 T^-2]. Scaling M×4, L×2, T×2 scales the unit by (4)^-1·(2)^3·(2)^-2 = 1/2.",
+        "hi": "[गुरुत्वाकर्षण नियतांक G] = [M^-1 L^3 T^-2] से नया मात्रक (4)^-1·(2)^3·(2)^-2 = 1/2 गुना होगा।"
+      },
+      "steps": {
+        "en": [
+          "[Gravitational Constant G] = [M^-1 L^3 T^-2]. Scaling M×4, L×2, T×2 scales the unit by (4)^-1·(2)^3·(2)^-2 = 1/2."
+        ],
+        "hi": [
+          "[गुरुत्वाकर्षण नियतांक G] = [M^-1 L^3 T^-2] से नया मात्रक (4)^-1·(2)^3·(2)^-2 = 1/2 गुना होगा।"
+        ]
+      }
+    },
+    "physics-units-dimensions_Q287": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "[Gravitational Constant G] = [M^-1 L^3 T^-2]. Scaling M×5, L×2, T×2 scales the unit by (5)^-1·(2)^3·(2)^-2 = 2/5.",
+        "hi": "[गुरुत्वाकर्षण नियतांक G] = [M^-1 L^3 T^-2] से नया मात्रक (5)^-1·(2)^3·(2)^-2 = 2/5 गुना होगा।"
+      },
+      "steps": {
+        "en": [
+          "[Gravitational Constant G] = [M^-1 L^3 T^-2]. Scaling M×5, L×2, T×2 scales the unit by (5)^-1·(2)^3·(2)^-2 = 2/5."
+        ],
+        "hi": [
+          "[गुरुत्वाकर्षण नियतांक G] = [M^-1 L^3 T^-2] से नया मात्रक (5)^-1·(2)^3·(2)^-2 = 2/5 गुना होगा।"
+        ]
+      }
+    },
+    "physics-units-dimensions_Q288": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "[Gravitational Constant G] = [M^-1 L^3 T^-2]. Scaling M×3, L×3, T×2 scales the unit by (3)^-1·(3)^3·(2)^-2 = 9/4.",
+        "hi": "[गुरुत्वाकर्षण नियतांक G] = [M^-1 L^3 T^-2] से नया मात्रक (3)^-1·(3)^3·(2)^-2 = 9/4 गुना होगा।"
+      },
+      "steps": {
+        "en": [
+          "[Gravitational Constant G] = [M^-1 L^3 T^-2]. Scaling M×3, L×3, T×2 scales the unit by (3)^-1·(3)^3·(2)^-2 = 9/4."
+        ],
+        "hi": [
+          "[गुरुत्वाकर्षण नियतांक G] = [M^-1 L^3 T^-2] से नया मात्रक (3)^-1·(3)^3·(2)^-2 = 9/4 गुना होगा।"
+        ]
+      }
+    },
+    "physics-units-dimensions_Q289": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "[Moment of Inertia] = [M^1 L^2 T^0]. Scaling M×2, L×2, T×2 scales the unit by (2)^1·(2)^2·(2)^0 = 8.",
+        "hi": "[जड़त्व आघूर्ण] = [M^1 L^2 T^0] से नया मात्रक (2)^1·(2)^2·(2)^0 = 8 गुना होगा।"
+      },
+      "steps": {
+        "en": [
+          "[Moment of Inertia] = [M^1 L^2 T^0]. Scaling M×2, L×2, T×2 scales the unit by (2)^1·(2)^2·(2)^0 = 8."
+        ],
+        "hi": [
+          "[जड़त्व आघूर्ण] = [M^1 L^2 T^0] से नया मात्रक (2)^1·(2)^2·(2)^0 = 8 गुना होगा।"
+        ]
+      }
+    },
+    "physics-units-dimensions_Q290": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Using n₁u₁ = n₂u₂, n₂ = (2)^(-1) · (3)^(-2) · (2)^(-0) = 1/18.",
+        "hi": "n₁u₁ = n₂u₂ से n₂ = (2)^(-1) · (3)^(-2) · (2)^(-0) = 1/18।"
+      },
+      "steps": {
+        "en": [
+          "Using n₁u₁ = n₂u₂, n₂ = (2)^(-1) · (3)^(-2) · (2)^(-0) = 1/18."
+        ],
+        "hi": [
+          "n₁u₁ = n₂u₂ से n₂ = (2)^(-1) · (3)^(-2) · (2)^(-0) = 1/18।"
+        ]
+      }
+    },
+    "physics-units-dimensions_Q291": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "[Moment of Inertia] = [M^1 L^2 T^0]. Scaling M×3, L×2, T×2 scales the unit by (3)^1·(2)^2·(2)^0 = 12.",
+        "hi": "[जड़त्व आघूर्ण] = [M^1 L^2 T^0] से नया मात्रक (3)^1·(2)^2·(2)^0 = 12 गुना होगा।"
+      },
+      "steps": {
+        "en": [
+          "[Moment of Inertia] = [M^1 L^2 T^0]. Scaling M×3, L×2, T×2 scales the unit by (3)^1·(2)^2·(2)^0 = 12."
+        ],
+        "hi": [
+          "[जड़त्व आघूर्ण] = [M^1 L^2 T^0] से नया मात्रक (3)^1·(2)^2·(2)^0 = 12 गुना होगा।"
+        ]
+      }
+    },
+    "physics-units-dimensions_Q292": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "[Moment of Inertia] = [M^1 L^2 T^0]. Scaling M×4, L×2, T×2 scales the unit by (4)^1·(2)^2·(2)^0 = 16.",
+        "hi": "[जड़त्व आघूर्ण] = [M^1 L^2 T^0] से नया मात्रक (4)^1·(2)^2·(2)^0 = 16 गुना होगा।"
+      },
+      "steps": {
+        "en": [
+          "[Moment of Inertia] = [M^1 L^2 T^0]. Scaling M×4, L×2, T×2 scales the unit by (4)^1·(2)^2·(2)^0 = 16."
+        ],
+        "hi": [
+          "[जड़त्व आघूर्ण] = [M^1 L^2 T^0] से नया मात्रक (4)^1·(2)^2·(2)^0 = 16 गुना होगा।"
+        ]
+      }
+    },
+    "physics-units-dimensions_Q293": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "[Moment of Inertia] = [M^1 L^2 T^0]. Scaling M×5, L×2, T×2 scales the unit by (5)^1·(2)^2·(2)^0 = 20.",
+        "hi": "[जड़त्व आघूर्ण] = [M^1 L^2 T^0] से नया मात्रक (5)^1·(2)^2·(2)^0 = 20 गुना होगा।"
+      },
+      "steps": {
+        "en": [
+          "[Moment of Inertia] = [M^1 L^2 T^0]. Scaling M×5, L×2, T×2 scales the unit by (5)^1·(2)^2·(2)^0 = 20."
+        ],
+        "hi": [
+          "[जड़त्व आघूर्ण] = [M^1 L^2 T^0] से नया मात्रक (5)^1·(2)^2·(2)^0 = 20 गुना होगा।"
+        ]
+      }
+    },
+    "physics-units-dimensions_Q294": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "[Moment of Inertia] = [M^1 L^2 T^0]. Scaling M×3, L×3, T×2 scales the unit by (3)^1·(3)^2·(2)^0 = 27.",
+        "hi": "[जड़त्व आघूर्ण] = [M^1 L^2 T^0] से नया मात्रक (3)^1·(3)^2·(2)^0 = 27 गुना होगा।"
+      },
+      "steps": {
+        "en": [
+          "[Moment of Inertia] = [M^1 L^2 T^0]. Scaling M×3, L×3, T×2 scales the unit by (3)^1·(3)^2·(2)^0 = 27."
+        ],
+        "hi": [
+          "[जड़त्व आघूर्ण] = [M^1 L^2 T^0] से नया मात्रक (3)^1·(3)^2·(2)^0 = 27 गुना होगा।"
+        ]
+      }
+    },
+    "physics-units-dimensions_Q295": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "[Momentum] = [M^1 L^1 T^-1]. Scaling M×2, L×2, T×2 scales the unit by (2)^1·(2)^1·(2)^-1 = 2.",
+        "hi": "[संवेग] = [M^1 L^1 T^-1] से नया मात्रक (2)^1·(2)^1·(2)^-1 = 2 गुना होगा।"
+      },
+      "steps": {
+        "en": [
+          "[Momentum] = [M^1 L^1 T^-1]. Scaling M×2, L×2, T×2 scales the unit by (2)^1·(2)^1·(2)^-1 = 2."
+        ],
+        "hi": [
+          "[संवेग] = [M^1 L^1 T^-1] से नया मात्रक (2)^1·(2)^1·(2)^-1 = 2 गुना होगा।"
+        ]
+      }
+    },
+    "physics-units-dimensions_Q296": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Using n₁u₁ = n₂u₂, n₂ = (2)^(-1) · (3)^(-1) · (2)^(--1) = 1/3.",
+        "hi": "n₁u₁ = n₂u₂ से n₂ = (2)^(-1) · (3)^(-1) · (2)^(--1) = 1/3।"
+      },
+      "steps": {
+        "en": [
+          "Using n₁u₁ = n₂u₂, n₂ = (2)^(-1) · (3)^(-1) · (2)^(--1) = 1/3."
+        ],
+        "hi": [
+          "n₁u₁ = n₂u₂ से n₂ = (2)^(-1) · (3)^(-1) · (2)^(--1) = 1/3।"
+        ]
+      }
+    },
+    "physics-units-dimensions_Q297": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "[Momentum] = [M^1 L^1 T^-1]. Scaling M×3, L×2, T×2 scales the unit by (3)^1·(2)^1·(2)^-1 = 3.",
+        "hi": "[संवेग] = [M^1 L^1 T^-1] से नया मात्रक (3)^1·(2)^1·(2)^-1 = 3 गुना होगा।"
+      },
+      "steps": {
+        "en": [
+          "[Momentum] = [M^1 L^1 T^-1]. Scaling M×3, L×2, T×2 scales the unit by (3)^1·(2)^1·(2)^-1 = 3."
+        ],
+        "hi": [
+          "[संवेग] = [M^1 L^1 T^-1] से नया मात्रक (3)^1·(2)^1·(2)^-1 = 3 गुना होगा।"
+        ]
+      }
+    },
+    "physics-units-dimensions_Q298": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "[Momentum] = [M^1 L^1 T^-1]. Scaling M×4, L×2, T×2 scales the unit by (4)^1·(2)^1·(2)^-1 = 4.",
+        "hi": "[संवेग] = [M^1 L^1 T^-1] से नया मात्रक (4)^1·(2)^1·(2)^-1 = 4 गुना होगा।"
+      },
+      "steps": {
+        "en": [
+          "[Momentum] = [M^1 L^1 T^-1]. Scaling M×4, L×2, T×2 scales the unit by (4)^1·(2)^1·(2)^-1 = 4."
+        ],
+        "hi": [
+          "[संवेग] = [M^1 L^1 T^-1] से नया मात्रक (4)^1·(2)^1·(2)^-1 = 4 गुना होगा।"
+        ]
+      }
+    },
+    "physics-units-dimensions_Q299": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "[Momentum] = [M^1 L^1 T^-1]. Scaling M×5, L×2, T×2 scales the unit by (5)^1·(2)^1·(2)^-1 = 5.",
+        "hi": "[संवेग] = [M^1 L^1 T^-1] से नया मात्रक (5)^1·(2)^1·(2)^-1 = 5 गुना होगा।"
+      },
+      "steps": {
+        "en": [
+          "[Momentum] = [M^1 L^1 T^-1]. Scaling M×5, L×2, T×2 scales the unit by (5)^1·(2)^1·(2)^-1 = 5."
+        ],
+        "hi": [
+          "[संवेग] = [M^1 L^1 T^-1] से नया मात्रक (5)^1·(2)^1·(2)^-1 = 5 गुना होगा।"
+        ]
+      }
+    },
+    "physics-units-dimensions_Q300": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "[Momentum] = [M^1 L^1 T^-1]. Scaling M×3, L×3, T×2 scales the unit by (3)^1·(3)^1·(2)^-1 = 9/2.",
+        "hi": "[संवेग] = [M^1 L^1 T^-1] से नया मात्रक (3)^1·(3)^1·(2)^-1 = 9/2 गुना होगा।"
+      },
+      "steps": {
+        "en": [
+          "[Momentum] = [M^1 L^1 T^-1]. Scaling M×3, L×3, T×2 scales the unit by (3)^1·(3)^1·(2)^-1 = 9/2."
+        ],
+        "hi": [
+          "[संवेग] = [M^1 L^1 T^-1] से नया मात्रक (3)^1·(3)^1·(2)^-1 = 9/2 गुना होगा।"
+        ]
+      }
+    }
+  }
+};
+})(window);

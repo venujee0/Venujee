@@ -1,9 +1,21 @@
 // Part 10 Complete Upgrade: Class 11 Physics — Chapter 9: Mechanical Properties of Fluids
 (function () {
   'use strict';
+  var STEP3B_RULES = [{"re": "pressure|pascal|hydrostatic|buoyancy|archimedes|float|manometer", "cEn": "Assumptions & Boundary Conditions: Hydrostatic relation $P = P_0 + \\rho g h$ assumes incompressible fluid ($\rho=\\text{const}$) in static equilibrium ($\\vec{a}_{\\text{rel}}=0$). In an accelerating vessel ($\\vec{a}$), free surface tilts perpendicular to $\\vec{g}_{\\text{eff}} = \\vec{g} - \\vec{a}$.", "cHi": "मान्यताएँ एवं सीमांत शर्तें: $P = P_0 + \\rho g h$ असंपीड्य स्थिर द्रव के लिए मान्य है; त्वरित पात्र में मुक्त पृष्ठ $\\vec{g}_{\\text{eff}} = \\vec{g} - \\vec{a}$ के लंबवत झुक जाता है।", "sEn": "Special Cases & Applications: Ice melting in water leaves level unchanged (since $V_{\\text{disp}} = m_{\\text{ice}}/\\rho_w$); ice with a denser/lighter embedded object drops/keeps level respectively. Submerged buoyancy vanishes in free fall ($g_{\\text{eff}}=0$).", "sHi": "विशेष स्थितियाँ एवं अनुप्रयोग: शुद्ध बर्फ पिघलने पर जल स्तर नहीं बदलता; मुक्त पतन ($g_{\\text{eff}}=0$) में उत्प्लावन बल शून्य हो जाता है।"}, {"re": "bernoulli|continuity|torricelli|venturi|streamline|turbulent|reynolds", "cEn": "Assumptions & Boundary Conditions: Bernoulli equation $P + \\frac{1}{2}\\rho v^2 + \\rho g h = \\text{const}$ applies ONLY along a single streamline for steady, incompressible, non-viscous, irrotational flow.", "cHi": "मान्यताएँ एवं सीमांत शर्तें: बर्नूली प्रमेय केवल स्थायी, असंपीड्य, अश्यान और अघूर्णी प्रवाह में एक ही धारा-रेखा के अनुदिश लागू होती है।", "sEn": "Special Cases & Applications: Torricelli efflux speed $v = \\sqrt{2gh}$ assumes orifice area $a \\ll A$ (tank area); for finite $a/A$, $v = \\sqrt{\\frac{2gh}{1-(a/A)^2}}$. Range on horizontal floor peaks at $h = H/2$ ($R_{\\max}=H$).", "sHi": "विशेष स्थितियाँ एवं अनुप्रयोग: टॉरिसेली बहिःस्राव चाल $v=\\sqrt{2gh}$ में छिद्र क्षेत्रफल $a \\ll A$ माना जाता है; $h=H/2$ पर क्षैतिज परास अधिकतम ($H$) होता है।"}, {"re": "viscosity|stokes|terminal|poiseuille|surface tension|capillar|excess pressure|angle of contact", "cEn": "Assumptions & Boundary Conditions: Stokes’ law $F_v = 6\\pi\\eta r v$ assumes a smooth sphere in an infinite, homogeneous, laminar medium ($\\text{Re} &lt; 1$). Capillary rise $h = \\frac{2T\\cos\\theta}{\\rho g r}$ assumes $r \\ll$ meniscus height.", "cHi": "मान्यताएँ एवं सीमांत शर्तें: स्टोक्स नियम चिकने गोले व स्तरीय प्रवाह ($\\text{Re}&lt;1$) के लिए तथा केशिकत्व $h = \\frac{2T\\cos\\theta}{\\rho g r}$ पतली नली के लिए मान्य है।", "sEn": "Special Cases & Applications: In insufficient-length capillary ($L &lt; h$), liquid NEVER overflows—it rises to the top and adjusts its meniscus radius $R$ so $h_{\\text{max}} = L$ ($\\cos\\theta'$ adjusts). Coalescing $N$ drops releases energy $\\Delta U = 4\\pi R^2 T (N^{1/3}-1)$.", "sHi": "विशेष स्थितियाँ एवं अनुप्रयोग: अपर्याप्त लंबाई की केशनली में द्रव बाहर नहीं गिरता, बल्कि शीर्ष पर वक्रता त्रिज्या बढ़ाकर संतुलित होता है; $N$ बूँदों के मिलने पर ऊर्जा मुक्त होती है।"}];
+  function stripGenericDef(html) {
+    return String(html || '').replace(/<div class="def-box"><b>📘 Definition &amp; Core Meaning:&lt;\/b>[\s\S]*?this topic explains what[\s\S]*?&lt;\/div>/gi, '')
+      .replace(/<div class="def-box"><b>📘 परिभाषा एवं मुख्य अर्थ:&lt;\/b>[\s\S]*?सरल भाषा में समझाई गई हैं।&lt;\/div>/gi, '');
+  }
+  function getStep3bEnrich(title) {
+    for (var k = 0; k < STEP3B_RULES.length; k++) {
+      if (new RegExp(STEP3B_RULES[k].re, 'i').test(title)) return STEP3B_RULES[k];
+    }
+    return STEP3B_RULES[0];
+  }
+
   var CH = window.VENU_CHAPTERS_DATA || [];
   var DG = window.VENU_DG || {};
-  DG['phys9_bern_i2d'] = window.VENU_I2D_SVG('bernoulli_2d');
+  DG['phys9_bern_i2d'] = '<div class="i2d" data-i2d="bernoulli_2d"></div>';
 
   function cleanTitle(str) {
     return String(str || '').replace(/^\d+(?:\.\d+)*\.?\s*/, '').replace(/\s*—\s*अवधारणा$/, '').trim();
@@ -39,7 +51,7 @@
       fx: [['Viscosity & Terminal Speed', 'श्यानता व सीमांत वेग', 'F = ηA(dv/dy) ; F_stokes = 6πηrv ; v_t = 2r²(ρ−σ)g/(9η) ; Re = ρvD/η ; Q = πPr⁴/(8ηL)']],
       derivEn: 'At terminal speed: Weight = Upthrust + Viscous drag ⇒ (4/3)πr³ρg = (4/3)πr³σg + 6πηrv_t ⇒ v_t = 2r²(ρ−σ)g/(9η).',
       derivHi: 'सीमांत वेग पर भार = उत्प्लावन + श्यान बल रखने पर v_t = 2r²(ρ−σ)g/(9η) सिद्ध होता है।',
-      rulesEn: 'Laminar flow holds for Re < 1000, transition 1000–2000, turbulent for Re > 2000. Viscosity of liquids DECREASES with T, while viscosity of gases INCREASES with √T!',
+      rulesEn: 'Laminar flow holds for Re &lt; 1000, transition 1000–2000, turbulent for Re > 2000. Viscosity of liquids DECREASES with T, while viscosity of gases INCREASES with √T!',
       rulesHi: 'ताप बढ़ने पर द्रवों की श्यानता घटती है, जबकि गैसों की श्यानता बढ़ती है!',
       trickEn: 'In Poiseuille’s formula Q = πPr⁴/(8ηL), fluid resistance is R_f = 8ηL/(πr⁴); pipes in series add R_f, in parallel add 1/R_f!',
       trickHi: 'पॉइज़ली प्रवाह में द्रव प्रतिरोध R_f = 8ηL/(πr⁴) विद्युत प्रतिरोध की तरह श्रेणी/समानांतर में जुड़ता है!',
@@ -111,7 +123,7 @@
     var use3D = !!info.has3D;
 
     function buildBody(isHi) {
-      var L = function (e, h) { return isHi ? h : e; }, title = isHi ? tHi : tEn, orig = isHi ? origHi : origEn;
+      var L = function (e, h) { return isHi ? h : e; }, title = isHi ? tHi : tEn, orig = stripGenericDef(isHi ? origHi : origEn);
       var out = '<div class="part-topic" data-part-complete="1">';
       out += '<h3>1. ' + L('Introduction', 'Topic का परिचय (Introduction)') + '</h3><p>' + L('This topic covers <b>' + tEn + '</b> completely—from hydrostatics and fluid dynamics to JEE Advanced surface tension & viscosity.', 'इस टॉपिक में <b>' + tHi + '</b> की पूरी अवधारणा—द्रवस्थैतिकी व गतिकी से लेकर JEE Advanced पृष्ठ तनाव व श्यानता प्रश्नों तक—शामिल है।') + '</p>';
       out += '<h3>2. ' + L('Basic Concept — From Scratch', 'Basic Concept – बिल्कुल शुरुआत से') + '</h3>' + orig;
@@ -120,28 +132,50 @@
       out += '<h3>5. ' + L('Types / Classification', 'सभी प्रकार (Types / Classification)') + '</h3><ul><li>' + L('Hydrostatic, Laminar vs Turbulent Flow, and Interfacial/Capillary regimes in ' + title + '.', title + ' में द्रवस्थैतिक, स्तरीय बनाम विक्षुब्ध प्रवाह और केशिका/पृष्ठ तनाव प्रकार।') + '</li></ul>';
       out += '<h3>6. ' + L('All Necessary Formulas', 'सभी जरूरी Formulas') + '</h3><div class="fbox">' + info.fx.map(function (f) { return '<div class="frow"><div class="fl">' + L(f[0], f[1]) + '</div><div class="fx">' + f[2] + '</div></div>'; }).join('') + '</div>';
       out += '<h3>7. ' + L('Formula Derivation — Step by Step', 'Formula की Derivation – Step by Step') + '</h3><ol><li>' + L(info.derivEn, info.derivHi) + '</li></ol>';
-      out += '<h3>8. ' + L('Rules & Conditions', 'सभी नियम और Conditions') + '</h3><ul><li>' + L(info.rulesEn, info.rulesHi) + '</li></ul>';
+      out += '<h3>8. ' + L('Rules & Conditions', 'सभी नियम और Conditions') + '</h3><ul><li>' + L(info.rulesEn, info.rulesHi) + '</li><li>' + L(getStep3bEnrich(tEn).cEn, getStep3bEnrich(tEn).cHi) + '</li></ul>';
       out += '<h3>9. ' + L('2D Diagrams & Graphs', '2D Diagrams और Graphs') + '</h3><p>' + L('Use the interactive Bernoulli / Fluid diagram below to adjust parameters and observe pressure–speed changes.', 'नीचे दिए गए इंटरैक्टिव द्रव गतिकी सिमुलेटर / आरेख में स्लाइडर चलाकर वेग व दाब बदलाव देखें।') + '</p><div class="slot-2d"></div>';
       if (use3D) out += '<h3>10. ' + L('3D Model / Animation', '3D Model / Animation') + '</h3><p>' + L('Explore the interactive 3D fluid flow / capillary model below.', 'नीचे दिए गए 3D मॉडल में द्रव प्रवाह / केशिका संरचना देखें।') + '</p><div class="slot-3d"></div>';
       out += '<h3>11. ' + L('Solved Examples — Easy to Hard', 'Solved Examples – आसान से कठिन') + '</h3><article class="ex"><div class="exh"><b>' + L('Hard Solved Example', 'कठिन हल किया गया उदाहरण') + '</b><span class="pill">JEE Advanced / Olympiad</span></div><div class="exq">' + L(info.qEn, info.qHi) + '</div><div class="sol-l">' + L('Solution', 'हल') + '</div><div class="exa">' + L(info.sEn, info.sHi) + '</div></article>';
       out += '<h3>12. ' + L('Question Solving Methods', 'अलग-अलग Question Solving Methods') + '</h3><ol><li>' + L('Balance pressure along equal horizontal levels in static fluid, or apply Continuity + Bernoulli along a streamline.', 'स्थिर द्रव में समान क्षैतिज स्तर पर दाब बराबर करें, या धारा-रेखा पर सातत्य + बरनौली समीकरण लगाएँ।') + '</li></ol>';
-      out += '<h3>13. ' + L('Special Cases & Short Tricks', 'Special Cases और Short Tricks') + '</h3><ul><li>' + L(info.trickEn, info.trickHi) + '</li></ul>';
+      out += '<h3>13. ' + L('Special Cases & Short Tricks', 'Special Cases और Short Tricks') + '</h3><ul><li>' + L(info.trickEn, info.trickHi) + '</li><li>' + L(getStep3bEnrich(tEn).sEn, getStep3bEnrich(tEn).sHi) + '</li></ul>';
       out += '<h3>14. ' + L('Common Mistakes & Conceptual Traps', 'Common Mistakes और Conceptual Traps') + '</h3><ul><li>' + L(info.trapEn, info.trapHi) + '</li></ul>';
       out += '<h3>15–17. ' + L('Practice Questions (Board + Level 1 Basic to Level 5 Mastery)', 'अभ्यास प्रश्न (Board + Level 1 से Level 5 Mastery तक)') + '</h3>';
-      [['Level 1 · Basic', L('Apply ' + info.fx[0][2] + ' directly to compute pressure, speed, or rise.', 'सीधे सूत्र से दाब, चाल या ऊँचाई ज्ञात करें।'), L(info.fx[0][2], info.fx[0][2]), L(info.sEn, info.sHi)],
-       ['Level 2 · Intermediate', L('Solve a multi-liquid, U-tube, or bubble-pressure problem on ' + tEn + '.', tHi + ' पर बहु-द्रव, U-नली या बुलबुला दाब प्रश्न हल करें।'), L(info.trickEn, info.trickHi), L(info.sEn, info.sHi)],
-       ['Level 3 · JEE Main', L(info.qEn.replace(/^\[[^\]]+\]\s*/, ''), info.qHi.replace(/^\[[^\]]+\]\s*/, '')), L(info.rulesEn, info.rulesHi), L(info.sEn, info.sHi)],
-       ['Level 4 · JEE Advanced', L(info.qEn, info.qHi), L(info.derivEn, info.derivHi), L(info.sEn, info.sHi)],
-       ['Level 5 · Mastery', L('[Olympiad] Analyze accelerating-frame pressure, tank draining, or insufficient-capillary meniscus in ' + tEn + '.', '[Olympiad] ' + tHi + ' में त्वरित पात्र, टंकी रिक्ति या अपर्याप्त केशिका स्थिति हल करें।'), L(info.derivEn, info.derivHi), L(info.sEn, info.sHi)],
-       ['Board Level', L('State and derive the core theorem/formula of ' + tEn + '.', tHi + ' का मुख्य प्रमेय लिखें व सूत्र की व्युत्पत्ति करें।'), L(info.defEn, info.defHi), L(info.derivEn, info.derivHi)]
-      ].forEach(function (lv, qi) {
-        out += '<article class="practice-question" data-level="' + lv[0] + '"><h4>' + L('Question ', 'प्रश्न ') + (qi + 1) + ' · ' + lv[0] + '</h4><p>' + lv[1] + '</p><details><summary>' + L('Reveal hint', 'संकेत देखें') + '</summary><p>' + lv[2] + '</p></details><details><summary>' + L('Reveal step-by-step solution', 'उत्तर व विधि देखें') + '</summary><p>' + lv[3] + '</p></details></article>';
+      
+  function getHardLevels(enTitle, hiTitle, info, isHi) {
+    var L = function (e, h) { return isHi ? h : e; };
+    var t = enTitle || '';
+    var q4En = info.qEn, q4Hi = info.qHi, s4En = info.sEn, s4Hi = info.sHi;
+    var fx0 = (info.fx && info.fx[0] && info.fx[0][2]) || '';
+    var dEn = info.defEn || '', dHi = info.defHi || '';
+    var drEn = info.derivEn || info.physEn || '', drHi = info.derivHi || info.physHi || '';
+    var trEn = info.trickEn || info.physEn || '', trHi = info.trickHi || info.physHi || '';
+    var l1En, l1Hi, l1sEn, l1sHi, l2En, l2Hi, l2sEn, l2sHi, l3En, l3Hi, l3sEn, l3sHi, l5En, l5Hi, l5sEn, l5sHi;
+    {
+      l1En = 'Find the gauge pressure at a depth of 20 m in water (ρ = 1000 kg/m³, g = 10 m/s²).'; l1Hi = 'पानी में 20 m गहराई पर गेज दाब ज्ञात करें।'; l1sEn = 'P_gauge = ρgh = 1000 × 10 × 20 = 2 × 10⁵ Pa.'; l1sHi = 'P_gauge = ρgh = 1000 × 10 × 20 = 2 × 10⁵ Pa.';
+      l2En = 'Find the excess pressure inside a soap bubble of radius 2 mm (T = 0.03 N/m).'; l2Hi = '2 mm त्रिज्या के साबुन के बुलबुले के भीतर अतिरिक्त दाब ज्ञात करें (T = 0.03 N/m)।'; l2sEn = 'ΔP = 4T/r = 4(0.03)/0.002 = 60 Pa.'; l2sHi = 'ΔP = 4T/r = 4(0.03)/0.002 = 60 Pa.';
+      l3En = '[JEE Main] A cylindrical vessel of height H and cross-section A is filled with water up to height H. A small hole of area a (a ≪ A) is punched at the bottom. Find the time taken for the water level to drop from H to H/4.'; l3Hi = '[JEE Main] H ऊँचाई व A क्षेत्रफल का बेलनाकार पात्र पानी से भरा है। तली में छोटा छेद (क्षेत्रफल a ≪ A) करने पर जल स्तर H से H/4 तक गिरने का समय ज्ञात करें।'; l3sEn = 't = (A/a)√(2/g)(√H − √(H/4)) = (A/a)√(2/g)(√H/2) = (A/a)√(H / (2g)).'; l3sHi = 't = (A/a)√(2/g)(√H − √(H/4)) = (A/a)√(2/g)(√H/2) = (A/a)√(H / (2g)).';
+      l5En = '[Olympiad / Irodov] A vertical U-tube of uniform cross-section has both arms open to air and contains a liquid column of total length L. If the liquid is displaced slightly by x and released, prove it executes SHM and find its time period; also find the radius of the meniscus when two immiscible liquids of densities ρ₁, ρ₂ sit in a rotating U-tube.'; l5Hi = '[Olympiad / Irodov] समरूप अनुप्रस्थ काट की ऊर्ध्वाधर U-नली में L लंबाई का द्रव भरा है। इसे थोड़ा x विस्थापित कर छोड़ने पर आवर्तकाल ज्ञात करें।'; l5sEn = 'Restoring force for displacement x (level difference 2x): F = −(2x A ρ)g, total mass M = ρ A L ⇒ a = −(2g/L)x ⇒ T = 2π √(L / (2g))!'; l5sHi = 'Restoring force for displacement x (level difference 2x): F = −(2x A ρ)g, total mass M = ρ A L ⇒ a = −(2g/L)x ⇒ T = 2π √(L / (2g))!';
+    }
+    return [
+      ['Level 1 · Basic', L(l1En, l1Hi), L('Apply: ' + fx0, 'सूत्र लगाएँ: ' + fx0), L(l1sEn, l1sHi)],
+      ['Level 2 · Intermediate', L(l2En, l2Hi), L(trEn, trHi), L(l2sEn, l2sHi)],
+      ['Level 3 · JEE Main', L(l3En, l3Hi), L(info.rulesEn || trEn, info.rulesHi || trHi), L(l3sEn, l3sHi)],
+      ['Level 4 · JEE Advanced', L(q4En, q4Hi), L(trEn, trHi), L(s4En, s4Hi)],
+      ['Level 5 · Mastery', L(l5En, l5Hi), L(drEn, drHi), L(l5sEn, l5sHi)],
+      ['Board Level', L('State and derive the core relation of ' + enTitle + ': ' + fx0, hiTitle + ' की परिभाषा, भौतिक अर्थ और मुख्य सूत्र (' + fx0 + ') की व्युत्पत्ति लिखें।'), L(dEn, dHi), L(drEn, drHi)]
+    ];
+  }
+
+      getHardLevels(tEn, tHi, info, isHi).forEach(function (lv, qi) {
+        out += '<article class="practice-question" data-level="' + lv[0] + '"><h4>' + L('Question ', 'प्रश्न ') + (qi + 1) + ' · ' + lv[0] + '</h4><p>' + lv[1] + '</p>' +
+          '<details><summary>' + L('Reveal hint', 'संकेत देखें') + '</summary><p>' + lv[2] + '</p></details>' +
+          '<details><summary>' + L('Reveal step-by-step solution', 'उत्तर व विधि देखें') + '</summary><p>' + lv[3] + '</p></details></article>';
       });
       out += '<h3>18. ' + L('Topic Summary & Revision Notes', 'Topic का Summary और Revision Notes') + '</h3><div class="good notes-only"><ul><li>' + L(info.defEn, info.defHi) + '</li><li><b>' + L('Key Formula:', 'मुख्य सूत्र:') + '</b> ' + info.fx[0][2] + '</li></ul></div></div>';
       return out;
     }
 
-    return { h: sec.h, dg: info.dgOverride || sec.dg || null, d3: (use3D ? info.d3Key : null) || sec.d3 || null, cap: sec.cap || { en: tEn, hi: tHi }, cap3: (use3D ? (sec.cap || { en: tEn, hi: tHi }) : null) || sec.cap3 || null, visualPlan: sec.visualPlan || null, photo: sec.photo || null, body: { en: buildBody(false), hi: buildBody(true) } };
+    return { h: sec.h, dg: info.dgOverride || sec.dg || null, d3: use3D ? info.d3Key : null, cap: sec.cap || { en: tEn, hi: tHi }, cap3: use3D ? (sec.cap || { en: tEn, hi: tHi }) : null, body: { en: buildBody(false), hi: buildBody(true) } };
   }
 
   var ch9 = CH.filter(function (c) { return c.id === 'physics-mechanical-fluids'; })[0];

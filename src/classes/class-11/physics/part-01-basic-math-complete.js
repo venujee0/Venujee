@@ -7,17 +7,47 @@
   var D3 = window.VENU_D3 = window.VENU_D3 || {};
 
   // Interactive 2D diagram containers (mounted by interactive-2d.js)
-  DG['phys0_trig_i2d'] = window.VENU_I2D_SVG('trig_approx');
-  DG['phys0_diff_i2d'] = window.VENU_I2D_SVG('diff_slope');
-  DG['phys0_integ_i2d'] = window.VENU_I2D_SVG('integ_area');
-  DG['phys0_binom_i2d'] = window.VENU_I2D_SVG('binom_approx');
+  DG['phys0_trig_i2d'] = '<div class="i2d" data-i2d="trig_approx"></div>';
+  DG['phys0_diff_i2d'] = '<div class="i2d" data-i2d="diff_slope"></div>';
+  DG['phys0_integ_i2d'] = '<div class="i2d" data-i2d="integ_area"></div>';
+  DG['phys0_binom_i2d'] = '<div class="i2d" data-i2d="binom_approx"></div>';
 
   // 3D Gradient Surface ONLY for Topic 0.4 (Vector Calculus: Gradient & Line Integrals)
   D3['grad3d_potential'] = {
     en: '3D Potential Energy Surface U(x,y) & Conservative Force F = −∇U',
     hi: '3D स्थितिज ऊर्जा सतह U(x,y) एवं संरक्षी बल F = −∇U',
-    h: 1.35, duration: 10, view: { yaw: -0.45, pitch: 0.35, zoom: 1 }, params: [],
-    frame: function () {}
+    h: 1.35, duration: 10, view: { yaw: -0.55, pitch: 0.38, zoom: 1.05 },
+    params: [
+      { k: 'k', en: 'Curvature k', hi: 'वक्रता k', min: 0.4, max: 2.0, val: 1.0, step: 0.2 },
+      { k: 'x0', en: 'x₀ position', hi: 'x₀ स्थिति', min: -1.4, max: 1.4, val: 1.0, step: 0.2 },
+      { k: 'y0', en: 'y₀ position', hi: 'y₀ स्थिति', min: -1.4, max: 1.4, val: 0.8, step: 0.2 }
+    ],
+    frame: function (S, t, P, l) {
+      var k = P.k || 1.0, x0 = P.x0 !== undefined ? P.x0 : 1.0, y0 = P.y0 !== undefined ? P.y0 : 0.8;
+      var sc = 0.42;
+      S.arrow([-1.8, -0.7, 0], [1.9, -0.7, 0], 'ink', 1.5);
+      S.arrow([0, -0.7, -1.8], [0, -0.7, 1.9], 'ink', 1.5);
+      S.arrow([0, -0.7, 0], [0, 1.7, 0], 'accent', 1.5);
+      S.text([1.95, -0.7, 0], 'x', 'ink', 10, 'left', true);
+      S.text([0, -0.7, 1.95], 'y', 'ink', 10, 'left', true);
+      S.text([0, 1.8, 0], 'U(x,y)', 'accent', 10, 'center', true);
+      for (var u = -1.5; u <= 1.51; u += 0.5) {
+        var ptsX = [], ptsZ = [];
+        for (var v = -1.5; v <= 1.51; v += 0.25) {
+          ptsX.push([v, -0.7 + sc * k * (v * v + u * u), u]);
+          ptsZ.push([u, -0.7 + sc * k * (u * u + v * v), v]);
+        }
+        S.path(ptsX, 'phys', 1.6, false, false);
+        S.path(ptsZ, 'muted', 1.4, false, false);
+      }
+      var U = 0.5 * k * (x0 * x0 + y0 * y0);
+      var by = -0.7 + sc * k * (x0 * x0 + y0 * y0);
+      S.ball([x0, by, y0], 0.14, 'gold');
+      var fx = -k * x0, fy = -k * y0;
+      S.arrow([x0, by, y0], [x0 + 0.55 * fx, by - 0.15, y0 + 0.55 * fy], 'warn', 2.8);
+      S.text([x0 + 0.6 * fx, by - 0.25, y0 + 0.6 * fy], 'F = −∇U', 'warn', 10, 'center', true);
+      S.hud(0.5, 0.91, 'U = ' + U.toFixed(2) + ' J  |  F = (' + fx.toFixed(2) + ' i + ' + fy.toFixed(2) + ' j) N', 'accent', 10, 'center', true);
+    }
   };
 
   function B(en, hi) { return { en: en, hi: hi }; }
@@ -110,8 +140,8 @@
       '<b>रेडियन:</b> त्रिज्या के बराबर लंबाई के चाप द्वारा केंद्र पर बना कोण। <b>ASTC नियम:</b> प्रथम चतुर्थांश (सभी +), द्वितीय (Sin +), तृतीय (Tan +), चतुर्थ (Cos +)। <b>लघुगणक:</b> यदि aˣ = N हो, तो logₐ(N) = x।'
     ),
     phys: B(
-      'Whenever a physical quantity (like force F, velocity u, or electric field E) acts at an angle θ, cos θ gives the component along the axis and sin θ gives the perpendicular component. For small oscillations (θ < 10°), the circular arc nearly equals the straight vertical chord, so sin θ ≈ θ.',
-      'जब भी कोई भौतिक राशि (जैसे बल F या वेग u) किसी कोण θ पर लगती है, तो cos θ अक्ष के अनुदिश घटक और sin θ लंबवत घटक देता है। छोटे दोलनों (θ < 10°) में वृत्तीय चाप और सीधी जीवा लगभग बराबर हो जाते हैं, इसलिए sin θ ≈ θ।'
+      'Whenever a physical quantity (like force F, velocity u, or electric field E) acts at an angle θ, cos θ gives the component along the axis and sin θ gives the perpendicular component. For small oscillations (θ &lt; 10°), the circular arc nearly equals the straight vertical chord, so sin θ ≈ θ.',
+      'जब भी कोई भौतिक राशि (जैसे बल F या वेग u) किसी कोण θ पर लगती है, तो cos θ अक्ष के अनुदिश घटक और sin θ लंबवत घटक देता है। छोटे दोलनों (θ &lt; 10°) में वृत्तीय चाप और सीधी जीवा लगभग बराबर हो जाते हैं, इसलिए sin θ ≈ θ।'
     ),
     types: {
       en: [
@@ -186,10 +216,11 @@
     },
     questions: [
       qa('Level 1 · Basic', 'Convert 15° into radians.', '15° को रेडियन में बदलें।', 'Multiply by π/180.', 'π/180 से गुणा करें।', '15 × π/180 = π/12 rad.', '15 × π/180 = π/12 rad।'),
-      qa('Level 2 · Intermediate', 'If cos θ = −3/5 and θ lies in Quadrant II, find tan θ.', 'यदि cos θ = −3/5 और θ द्वितीय चतुर्थांश में है, तो tan θ ज्ञात करें।', 'In Q-II, sin θ > 0 and tan θ < 0.', 'द्वितीय चतुर्थांश में sin θ > 0 और tan θ < 0 होता है।', 'sin θ = 4/5 ⇒ tan θ = −4/3.', 'sin θ = 4/5 अतः tan θ = −4/3।'),
-      qa('Level 3 · JEE Main', 'Solve t² − 5t + 6 = 0 for time t, and also find ln(e³) + log₁₀(1000).', 'समय t के लिए t² − 5t + 6 = 0 हल करें और ln(e³) + log₁₀(1000) का मान निकालें।', 'Factorize quadratic and use logₐ(aⁿ) = n.', 'द्विघात के गुणनखंड करें और logₐ(aⁿ) = n लगाएँ।', 't = 2 s or 3 s; ln(e³) + log₁₀(10³) = 3 + 3 = 6.', 't = 2 s या 3 s; ln(e³) + log₁₀(10³) = 3 + 3 = 6।'),
+      qa('Level 2 · Intermediate', 'If cos θ = −3/5 and θ lies in Quadrant II, find tan θ.', 'यदि cos θ = −3/5 और θ द्वितीय चतुर्थांश में है, तो tan θ ज्ञात करें।', 'In Q-II, sin θ > 0 and tan θ &lt; 0.', 'द्वितीय चतुर्थांश में sin θ > 0 और tan θ &lt; 0 होता है।', 'sin θ = 4/5 ⇒ tan θ = −4/3.', 'sin θ = 4/5 अतः tan θ = −4/3।'),
+      qa('Level 3 · JEE Main', '[JEE Main] A block of mass m on a rough horizontal floor (μ = 3/4) is pulled by force F at angle θ above horizontal. Find the minimum force F_min required to move the block and the optimal angle θ.', '[JEE Main] खुरदरे क्षैतिज फर्श (μ = 3/4) पर रखे m द्रव्यमान के गुटके को क्षैतिज से θ कोण ऊपर F बल से खींचा जाता है। गुटके को खिसकाने हेतु न्यूनतम बल F_min व कोण θ ज्ञात करें।', 'Use F = μmg / (cos θ + μ sin θ) and express a cos θ + b sin θ = √(a² + b²) sin(θ + φ).', 'F = μmg / (cos θ + μ sin θ) लिखें और हर को √(1 + μ²) के रूप में अधिकतम करें।', 'Max(cos θ + μ sin θ) = √(1 + μ²) = 5/4 at tan θ = μ = 3/4 (θ = 37°). Thus F_min = (3/4 mg)/(5/4) = 0.6 mg.', 'हर का अधिकतम मान √(1 + μ²) = 5/4 (tan θ = 3/4 ⇒ θ = 37° पर) होगा। अतः F_min = 0.6 mg।'),
       qa('Level 4 · JEE Advanced (Integer)', 'Find the minimum value of f(θ) = 5 + 3 sin θ + 4 cos θ.', 'f(θ) = 5 + 3 sin θ + 4 cos θ का न्यूनतम मान (Integer) ज्ञात करें।', 'Minimum of a sin θ + b cos θ is −√(a² + b²).', 'a sin θ + b cos θ का न्यूनतम मान −√(a² + b²) होता है।', '5 − √(3² + 4²) = 5 − 5 = 0.', '5 − √(3² + 4²) = 5 − 5 = 0।'),
-      qa('Level 5 · Mastery', 'A particle is thrown vertically up with u = 25 m/s (g = 10 m/s²). Using h = ut − ½gt², find both times when h = 20 m and explain why two roots exist.', 'u = 25 m/s से ऊपर फेंके कण (g = 10 m/s²) के लिए h = 20 m पर दोनों समय ज्ञात करें।', 'Solve 5t² − 25t + 20 = 0.', '5t² − 25t + 20 = 0 हल करें।', 't = 1 s (while going up) and t = 4 s (while coming down).', 't = 1 s (ऊपर जाते समय) तथा t = 4 s (नीचे आते समय)।'),
+      qa('Level 5 · Mastery', '[Olympiad / Irodov] A particle is projected at angle θ with speed u over a horizontal plane. Using trigonometry, prove that the envelope of all possible trajectories for fixed u is the parabola y = u²/(2g) − g x²/(2u²), and find the maximum area covered on an incline of angle β.', '[Olympiad / Irodov] निश्चित चाल u से क्षैतिज तल पर किसी भी कोण θ से प्रक्षेपित कणों के सभी पथों का परिवेष्टक (envelope) परवलय y = u²/(2g) − gx²/(2u²) सिद्ध करें।', 'Write y = x tan θ − gx²(1 + tan²θ)/(2u²) as a quadratic in tan θ and set discriminant Δ ≥ 0.', 'y = x tan θ − gx²(1 + tan²θ)/(2u²) को tan θ में द्विघात समीकरण मानकर विविक्तकर Δ ≥ 0 रखें।', 'Quadratic in T = tan θ: (gx²/2u²)T² − x T + (y + gx²/2u²) = 0. Real roots require x² − 4(gx²/2u²)(y + gx²/2u²) ≥ 0 ⇒ y ≤ u²/(2g) − gx²/(2u²).', 'T = tan θ में द्विघात का Δ ≥ 0 रखने पर x² − (2gx²/u²)(y + gx²/2u²) ≥ 0 ⇒ y ≤ u²/(2g) − gx²/(2u²) सिद्ध होता है।'),
+      qa('Level 6 · Ultra Pro Max (IPhO / JEE Adv)', '[Ultra Pro Max] Solve for all real x: log_{cos x}(sin x) + log_{sin x}(cos x) = 2 in (0, π/2), and evaluate the exact sum of roots.', '[Ultra Pro Max] (0, π/2) में log_{cos x}(sin x) + log_{sin x}(cos x) = 2 के सभी वास्तविक हल x ज्ञात करें।', 'Let t = log_{cos x}(sin x), so t + 1/t = 2 ⇒ t = 1 ⇒ sin x = cos x.', 't = log_{cos x}(sin x) मानें ⇒ t + 1/t = 2 ⇒ t = 1 ⇒ sin x = cos x।', 'Since t + 1/t = 2 has unique real solution t = 1, log_{cos x}(sin x) = 1 ⇒ sin x = cos x ⇒ x = π/4 (valid since 0 &lt; cos(π/4) = sin(π/4) = 1/√2 &lt; 1).', 't + 1/t = 2 का अद्वितीय हल t = 1 ⇒ sin x = cos x ⇒ x = π/4 (मान्य क्योंकि आधार 1/√2 ∈ (0,1))।'),
       qa('Board Level', 'State the values of sin 37°, cos 37°, sin 53°, and cos 53° using a 3-4-5 right triangle.', '3-4-5 समकोण त्रिभुज से sin 37°, cos 37°, sin 53° और cos 53° के मान लिखें।', 'Side opposite 37° is 3, opposite 53° is 4, hypotenuse is 5.', '37° के सामने भुजा 3, 53° के सामने 4 और कर्ण 5 है।', 'sin 37° = cos 53° = 3/5; cos 37° = sin 53° = 4/5.', 'sin 37° = cos 53° = 3/5; cos 37° = sin 53° = 4/5।')
     ],
     summary: {
@@ -211,8 +242,8 @@
       'किसी अंतराल Δx में औसत परिवर्तन की दर Δy/Δx (छेदक रेखा का ढाल) होती है। जब Δx अत्यंत सूक्ष्म (Δx → 0) हो जाए, तो छेदक स्पर्शरेखा बन जाती है और यही अनुपात dy/dx कहलाता है।'
     ),
     def: B(
-      '<b>Derivative:</b> dy/dx = lim(Δx→0) [f(x+Δx) − f(x)]/Δx. <b>Maxima/Minima:</b> Stationary points satisfy dy/dx = 0; second derivative d²y/dx² < 0 gives maximum and d²y/dx² > 0 gives minimum.',
-      '<b>अवकलज (Derivative):</b> dy/dx = lim(Δx→0) [f(x+Δx) − f(x)]/Δx। <b>उच्चिष्ठ/निम्निष्ठ:</b> जहाँ dy/dx = 0 हो; यदि d²y/dx² < 0 तो उच्चिष्ठ और d²y/dx² > 0 तो निम्निष्ठ।'
+      '<b>Derivative:</b> dy/dx = lim(Δx→0) [f(x+Δx) − f(x)]/Δx. <b>Maxima/Minima:</b> Stationary points satisfy dy/dx = 0; second derivative d²y/dx² &lt; 0 gives maximum and d²y/dx² > 0 gives minimum.',
+      '<b>अवकलज (Derivative):</b> dy/dx = lim(Δx→0) [f(x+Δx) − f(x)]/Δx। <b>उच्चिष्ठ/निम्निष्ठ:</b> जहाँ dy/dx = 0 हो; यदि d²y/dx² &lt; 0 तो उच्चिष्ठ और d²y/dx² > 0 तो निम्निष्ठ।'
     ),
     phys: B(
       'Geometrically, dy/dx is the slope tan θ of the tangent to the y–x graph. A positive slope means y increases; zero slope means a peak, valley, or momentary rest; negative slope means y decreases.',
@@ -236,7 +267,7 @@
       ['Exp & Log Derivatives', 'चरघातांकी व लॉग अवकलज', 'd(eˣ)/dx = eˣ ; d(ln x)/dx = 1/x'],
       ['Product & Quotient Rule', 'गुणन व भागफल नियम', 'd(uv)/dx = u(dv/dx) + v(du/dx) ; d(u/v)/dx = [v(du/dx) − u(dv/dx)] / v²'],
       ['Chain Rule', 'श्रृंखला नियम', 'd[f(g(x))]/dx = f′(g(x)) · g′(x)'],
-      ['Extrema Condition', 'उच्चिष्ठ–निम्निष्ठ शर्त', 'dy/dx = 0 ; d²y/dx² < 0 (Max) ; d²y/dx² > 0 (Min)']
+      ['Extrema Condition', 'उच्चिष्ठ–निम्निष्ठ शर्त', 'dy/dx = 0 ; d²y/dx² &lt; 0 (Max) ; d²y/dx² > 0 (Min)']
     ],
     deriv: {
       en: [
@@ -271,7 +302,7 @@
     examples: [
       { lvEn: 'Level 1 · Basic', lvHi: 'Level 1 · Basic', qEn: 'If x = 4t³ − 6t + 2, find velocity at t = 2 s.', qHi: 'यदि x = 4t³ − 6t + 2 है, तो t = 2 s पर वेग ज्ञात करें।', aEn: 'v = dx/dt = 12t² − 6. At t = 2 s, v = 12(4) − 6 = 42 m/s.', aHi: 'v = dx/dt = 12t² − 6। t = 2 s पर v = 12(4) − 6 = 42 m/s।' },
       { lvEn: 'Level 3 · JEE Main', lvHi: 'Level 3 · JEE Main', qEn: 'Potential energy U(x) = 2x² − 8x + 10. Find equilibrium position and check stability.', qHi: 'स्थितिज ऊर्जा U(x) = 2x² − 8x + 10 है। संतुलन की स्थिति और उसका प्रकार ज्ञात करें।', aEn: 'F = −dU/dx = −(4x − 8) = 0 ⇒ x = 2 m. d²U/dx² = +4 > 0 ⇒ Stable equilibrium.', aHi: 'F = −dU/dx = −(4x − 8) = 0 ⇒ x = 2 m। d²U/dx² = +4 > 0 ⇒ स्थायी संतुलन।' },
-      { lvEn: 'Level 4 · JEE Advanced', lvHi: 'Level 4 · JEE Advanced', qEn: 'Divide a number 12 into two parts so that their product is maximum.', qHi: 'संख्या 12 को दो भागों में इस प्रकार बाँटें कि उनका गुणनफल अधिकतम हो।', aEn: 'P = x(12 − x) = 12x − x². dP/dx = 12 − 2x = 0 ⇒ x = 6; d²P/dx² = −2 < 0 (Max). Parts: 6, 6.', aHi: 'P = x(12 − x) = 12x − x²। dP/dx = 12 − 2x = 0 ⇒ x = 6; भाग: 6, 6।' }
+      { lvEn: 'Level 4 · JEE Advanced', lvHi: 'Level 4 · JEE Advanced', qEn: 'Divide a number 12 into two parts so that their product is maximum.', qHi: 'संख्या 12 को दो भागों में इस प्रकार बाँटें कि उनका गुणनफल अधिकतम हो।', aEn: 'P = x(12 − x) = 12x − x². dP/dx = 12 − 2x = 0 ⇒ x = 6; d²P/dx² = −2 &lt; 0 (Max). Parts: 6, 6.', aHi: 'P = x(12 − x) = 12x − x²। dP/dx = 12 − 2x = 0 ⇒ x = 6; भाग: 6, 6।' }
     ],
     methods: {
       en: ['Identify independent variable (t or x), apply power/chain rule cleanly, then substitute numerical value at the end.', 'For related rates (e.g. dA/dt = 2πr dr/dt), differentiate both sides w.r.t. time t.'],
@@ -288,14 +319,15 @@
     questions: [
       qa('Level 1 · Basic', 'Differentiate y = 5x⁴ − 3x + 9 with respect to x.', 'y = 5x⁴ − 3x + 9 का x के सापेक्ष अवकलन करें।', 'Use d(xⁿ)/dx = nxⁿ⁻¹.', 'd(xⁿ)/dx = nxⁿ⁻¹ लगाएँ।', 'dy/dx = 20x³ − 3.', 'dy/dx = 20x³ − 3।'),
       qa('Level 2 · Intermediate', 'Find dy/dx for y = sin(3x² + 1).', 'y = sin(3x² + 1) के लिए dy/dx ज्ञात करें।', 'Apply chain rule: cos(3x²+1) × d(3x²+1)/dx.', 'श्रृंखला नियम लगाएँ।', 'dy/dx = 6x cos(3x² + 1).', 'dy/dx = 6x cos(3x² + 1)।'),
-      qa('Level 3 · JEE Main', 'Radius of a spherical balloon increases at 2 cm/s. Find rate of volume increase when r = 5 cm.', 'एक गोलाकार गुब्बारे की त्रिज्या 2 cm/s से बढ़ रही है। r = 5 cm पर आयतन बढ़ने की दर ज्ञात करें।', 'V = (4/3)πr³ ⇒ dV/dt = 4πr²(dr/dt).', 'V = (4/3)πr³ का t के सापेक्ष अवकलन करें।', 'dV/dt = 4π(25)(2) = 200π cm³/s.', 'dV/dt = 4π(25)(2) = 200π cm³/s।'),
+      qa('Level 3 · JEE Main', '[JEE Main] A ladder of length L = 5 m leans against a vertical wall. Its bottom slides away from the wall at 3 m/s. Find the speed of the top end and the angular velocity of the ladder when the bottom is 3 m from the wall.', '[JEE Main] L = 5 m की सीढ़ी ऊर्ध्वाधर दीवार से टिकी है। इसका निचला सिरा 3 m/s से दूर फिसल रहा है। जब निचला सिरा दीवार से 3 m दूर हो, तब ऊपरी सिरे की चाल व कोणीय वेग ज्ञात करें।', 'Differentiate x² + y² = L² w.r.t. t: 2x(dx/dt) + 2y(dy/dt) = 0; also x = L sin θ ⇒ dx/dt = L cos θ (dθ/dt).', 'x² + y² = L² का t के सापेक्ष अवकलन करें: x v_x + y v_y = 0 तथा x = L sin θ का अवकलन करें।', 'At x = 3 m, y = √(25−9) = 4 m. v_y = −(x/y)v_x = −(3/4)(3) = −2.25 m/s (downward). ω = v_x/y = 3/4 = 0.75 rad/s.', 'x = 3 m पर y = 4 m। v_y = −(3/4)×3 = −2.25 m/s (नीचे) तथा ω = 3/4 = 0.75 rad/s।'),
       qa('Level 4 · JEE Advanced (Integer)', 'If t = √x + 3 (SI units), find the acceleration of the particle (in m/s²).', 'यदि t = √x + 3 है, तो कण का त्वरण (m/s² में) ज्ञात करें।', 'Express x in terms of t first: x = (t − 3)².', 'पहले x को t के रूप में लिखें: x = (t − 3)²।', 'v = 2(t − 3), a = dv/dt = 2 m/s².', 'v = 2(t − 3), अतः a = dv/dt = 2 m/s²।'),
-      qa('Level 5 · Mastery', 'Power delivered to external load R by cell (E, r) is P = E²R/(R + r)². Find R for maximum power.', 'सेल (E, r) से बाहरी प्रतिरोध R को मिलने वाली शक्ति P = E²R/(R + r)² है। अधिकतम शक्ति के लिए R ज्ञात करें।', 'Set dP/dR = 0 using quotient rule.', 'भागफल नियम से dP/dR = 0 रखें।', 'dP/dR = 0 ⇒ (R+r)² − 2R(R+r) = 0 ⇒ R = r.', 'dP/dR = 0 से R = r प्राप्त होता है।'),
+      qa('Level 5 · Mastery', '[Olympiad / JEE Adv] A light cone of semi-vertical angle α is inverted and filled with water at constant volume rate Q. Find the rate of rise of water level dh/dt and rate of increase of wetted surface area dS/dt as functions of depth h.', '[Olympiad / JEE Adv] α अर्ध-शीर्ष कोण वाले उल्टे शंकु में Q नियत दर से पानी भरा जा रहा है। गहराई h के फलन के रूप में जल स्तर बढ़ने की दर dh/dt तथा भीगे पृष्ठ क्षेत्रफल बढ़ने की दर dS/dt ज्ञात करें।', 'Write V = (1/3)π r² h = (1/3)π h³ tan²α and S = π r l = π h² tan α sec α, then differentiate w.r.t. t.', 'V = (1/3)π h³ tan²α और वक्र पृष्ठ S = π h² tan α sec α लिखकर t के सापेक्ष अवकलन करें।', 'dh/dt = Q / (π h² tan²α). Since dS/dt = 2π h tan α sec α (dh/dt), substituting dh/dt gives dS/dt = 2Q / (h sin α).', 'dh/dt = Q / (π h² tan²α) तथा dS/dt = 2π h tan α sec α (dh/dt) = 2Q / (h sin α)।'),
+      qa('Level 6 · Ultra Pro Max (IPhO / JEE Adv)', '[Ultra Pro Max] A particle moves along y = e^{−x²} such that its x-component of velocity v_x = dx/dt = c (constant). Find the x-coordinate(s) where the magnitude of y-acceleration |a_y| reaches its global maximum.', '[Ultra Pro Max] एक कण y = e^{−x²} पथ पर नियत क्षैतिज वेग dx/dt = c से चलता है। किस x पर |a_y| का मान वैश्विक अधिकतम होगा?', 'Compute a_y = c²(d²y/dx²) = 2c²(2x² − 1)e^{−x²}, then maximize |a_y| by setting d(a_y)/dx = 0.', 'a_y = c²(d²y/dx²) = 2c²(2x² − 1)e^{−x²} निकालकर d(a_y)/dx = 0 से चरम मान जाँचें।', 'd(a_y)/dx = 4c² x(3 − 2x²)e^{−x²} = 0 gives x = 0 and x = ±√(3/2). Comparing values: |a_y(0)| = 2c², while |a_y(±√1.5)| = 4c² e^{−3/2} ≈ 0.89c². Thus global max is at x = 0!', 'd(a_y)/dx = 0 से x = 0 और x = ±√(3/2) मिलते हैं। तुलना से |a_y(0)| = 2c² > 4c²e^{−1.5}, अतः वैश्विक अधिकतम x = 0 पर है!'),
       qa('Board Level', 'Explain the physical meaning of first and second derivatives of displacement x(t).', 'विस्थापन x(t) के प्रथम और द्वितीय अवकलज का भौतिक अर्थ लिखें।', 'Relate dx/dt to velocity and d²x/dt² to acceleration.', 'dx/dt वेग है और d²x/dt² त्वरण है।', 'dx/dt = instantaneous velocity; d²x/dt² = instantaneous acceleration.', 'dx/dt = तात्क्षणिक वेग तथा d²x/dt² = तात्क्षणिक त्वरण।')
     ],
     summary: {
-      en: ['dy/dx = slope of tangent = instantaneous rate of change.', 'Always differentiate first, plug in values later.', 'dy/dx = 0 with d²y/dx² < 0 (Max) or > 0 (Min).'],
-      hi: ['dy/dx = स्पर्शरेखा का ढाल = तात्क्षणिक परिवर्तन की दर।', 'हमेशा पहले अवकलन करें, फिर मान रखें।', 'dy/dx = 0 पर d²y/dx² < 0 (उच्चिष्ठ) व > 0 (निम्निष्ठ)।']
+      en: ['dy/dx = slope of tangent = instantaneous rate of change.', 'Always differentiate first, plug in values later.', 'dy/dx = 0 with d²y/dx² &lt; 0 (Max) or > 0 (Min).'],
+      hi: ['dy/dx = स्पर्शरेखा का ढाल = तात्क्षणिक परिवर्तन की दर।', 'हमेशा पहले अवकलन करें, फिर मान रखें।', 'dy/dx = 0 पर d²y/dx² &lt; 0 (उच्चिष्ठ) व > 0 (निम्निष्ठ)।']
     }
   });
 
@@ -389,9 +421,10 @@
     questions: [
       qa('Level 1 · Basic', 'Evaluate ∫ (4x³ − cos x) dx.', '∫ (4x³ − cos x) dx का मान ज्ञात करें।', 'Integrate term by term.', 'प्रत्येक पद का अलग समाकलन करें।', 'x⁴ − sin x + C.', 'x⁴ − sin x + C।'),
       qa('Level 2 · Intermediate', 'A particle starts from rest with a = 3t m/s². Find velocity at t = 4 s.', 'एक कण विराम से a = 3t m/s² से चलता है। t = 4 s पर वेग ज्ञात करें।', 'v = ∫₀⁴ a dt.', 'v = ∫₀⁴ a dt लगाएँ।', 'v = [1.5 t²]₀⁴ = 24 m/s.', 'v = [1.5 t²]₀⁴ = 24 m/s।'),
-      qa('Level 3 · JEE Main', 'Find the centre of mass of a rod of length L whose linear mass density is λ(x) = kx.', 'L लंबाई की छड़ का द्रव्यमान केंद्र ज्ञात करें यदि रेखीय घनत्व λ(x) = kx है।', 'x_cm = (∫₀ᴸ x·kx dx) / (∫₀ᴸ kx dx).', 'x_cm = (∫₀ᴸ x·kx dx) / (∫₀ᴸ kx dx) हल करें।', 'x_cm = (kL³/3) / (kL²/2) = 2L/3.', 'x_cm = (kL³/3) / (kL²/2) = 2L/3।'),
+      qa('Level 3 · JEE Main', '[JEE Main] A particle of mass 2 kg starts from rest at x = 0 under a variable force F(x) = (3x² − 4x + 2) N. Find its velocity at x = 4 m.', '[JEE Main] 2 kg का कण x = 0 से विराम से बल F(x) = (3x² − 4x + 2) N के अधीन चलता है। x = 4 m पर इसका वेग ज्ञात करें।', 'Use Work–Energy Theorem: ½mv² = ∫₀⁴ F(x) dx.', 'कार्य–ऊर्जा प्रमेय ½mv² = ∫₀⁴ F(x) dx लगाएँ।', 'W = [x³ − 2x² + 2x]₀⁴ = 64 − 32 + 8 = 40 J. ½(2)v² = 40 ⇒ v = √40 = 2√10 ≈ 6.32 m/s.', 'W = 64 − 32 + 8 = 40 J। ½(2)v² = 40 ⇒ v = √40 ≈ 6.32 m/s।'),
       qa('Level 4 · JEE Advanced (Integer)', 'Evaluate ∫₀^(π/2) (sin x + cos x) dx.', '∫₀^(π/2) (sin x + cos x) dx का मान ज्ञात करें।', 'Integrate to [−cos x + sin x]₀^(π/2).', '[−cos x + sin x]₀^(π/2) में सीमाएँ रखें।', '(0 + 1) − (−1 + 0) = 2.', '(0 + 1) − (−1 + 0) = 2।'),
-      qa('Level 5 · Mastery', 'A particle experiences F = −k/x² from x = a to x = 2a. Find work done by F.', 'x = a से x = 2a तक बल F = −k/x² द्वारा किया गया कार्य ज्ञात करें।', 'Use ∫ x⁻² dx = −1/x.', '∫ x⁻² dx = −1/x उपयोग करें।', 'W = [k/x]ₐ^(2a) = k/(2a) − k/a = −k/(2a).', 'W = [k/x]ₐ^(2a) = −k/(2a)।'),
+      qa('Level 5 · Mastery', '[Olympiad / Irodov] A particle moves along x-axis such that its acceleration is a = −k/x² (starting from rest at x = d). Using integration, find the exact time taken to reach x = d/2 and the total time to reach x = 0.', '[Olympiad / Irodov] x = d पर विराम से प्रारंभ कर एक कण त्वरण a = −k/x² से चलता है। समाकलन द्वारा x = d/2 तक पहुँचने का समय और x = 0 तक पहुँचने का कुल समय ज्ञात करें।', 'Integrate v(dv/dx) = −k/x² to get v(x) = −√[2k(1/x − 1/d)], then substitute x = d cos²θ to evaluate ∫ dx/v(x).', 'v(dv/dx) = −k/x² से v = −√[2k(1/x − 1/d)] निकालें और x = d cos²θ रखकर समाकलन करें।', 'Substituting x = d cos²θ (so x = d → θ = 0, x = d/2 → θ = π/4, x = 0 → θ = π/2): t = √(d³/2k) ∫ (2 cos²θ) dθ = √(d³/2k) [θ + ½ sin 2θ]. For x = d/2: t = √(d³/2k)(π/4 + ½); for x = 0: t = (π/2)√(d³/2k).', 'x = d cos²θ रखने पर t(x = d/2) = √(d³/2k)(π/4 + ½) तथा t(x = 0) = (π/2)√(d³/2k)।'),
+      qa('Level 6 · Ultra Pro Max (IPhO / JEE Adv)', '[Ultra Pro Max] Evaluate the definite integral I = ∫₀^{π/2} [sin²x / (sin x + cos x)] dx using King’s property and symmetry.', '[Ultra Pro Max] किंग प्रगुण (King’s property) से I = ∫₀^{π/2} [sin²x / (sin x + cos x)] dx का सटीक मान ज्ञात करें।', 'Replace x → π/2 − x, add to I to get 2I = ∫₀^{π/2} dx / (sin x + cos x), and write sin x + cos x = √2 cos(x − π/4).', 'x → π/2 − x रखकर जोड़ें: 2I = ∫₀^{π/2} dx/(sin x + cos x); फिर sin x + cos x = √2 cos(x − π/4) लिखें।', '2I = (1/√2) ∫_{−π/4}^{π/4} sec u du = (1/√2) ln[(√2 + 1)/(√2 − 1)] = √2 ln(√2 + 1) ⇒ I = (1/√2) ln(√2 + 1).', '2I = √2 ln(√2 + 1) ⇒ I = (1/√2) ln(√2 + 1)।'),
       qa('Board Level', 'Why do we add an integration constant C in indefinite integrals?', 'अनिश्चित समाकलन में समाकलन नियतांक C क्यों जोड़ा जाता है?', 'Derivative of any constant is zero.', 'किसी भी नियतांक का अवकलज शून्य होता है।', 'Because d[F(x) + C]/dx = f(x) for every constant C.', 'क्योंकि प्रत्येक नियतांक C के लिए d[F(x) + C]/dx = f(x) होता है।')
     ],
     summary: {
@@ -488,9 +521,10 @@
     questions: [
       qa('Level 1 · Basic', 'If U(x, y) = 4x + 3y, find F_x and F_y.', 'यदि U(x, y) = 4x + 3y है, तो F_x और F_y ज्ञात करें।', 'Use F_x = −∂U/∂x.', 'F_x = −∂U/∂x लगाएँ।', 'F_x = −4 N, F_y = −3 N.', 'F_x = −4 N, F_y = −3 N।'),
       qa('Level 2 · Intermediate', 'Is F = (2xy i + x² j) conservative?', 'क्या F = (2xy i + x² j) संरक्षी बल है?', 'Check ∂F_x/∂y vs ∂F_y/∂x.', '∂F_x/∂y व ∂F_y/∂x जाँचें।', 'Both equal 2x, so YES, it is conservative.', 'दोनों 2x के बराबर हैं, अतः हाँ यह संरक्षी है।'),
-      qa('Level 3 · JEE Main', 'Given V(x, y) = 6x − 8y², find electric field E = −∇V at (1, 1).', 'V(x, y) = 6x − 8y² हो तो (1, 1) पर विद्युत क्षेत्र E = −∇V ज्ञात करें।', 'E_x = −∂V/∂x, E_y = −∂V/∂y.', 'E_x = −∂V/∂x, E_y = −∂V/∂y लगाएँ।', 'E = −6i + 16j V/m.', 'E = −6i + 16j V/m।'),
+      qa('Level 3 · JEE Main', '[JEE Main] Potential energy in 3D space is U(x, y, z) = 3x²y − 4yz² + 5z. Find the magnitude of force F = −∇U at point (1, 2, −1) and the work done in moving from (0,0,0) to (1,2,−1).', '[JEE Main] 3D में स्थितिज ऊर्जा U(x,y,z) = 3x²y − 4yz² + 5z है। बिंदु (1, 2, −1) पर बल |F| और (0,0,0) से (1,2,−1) तक कार्य ज्ञात करें।', 'Compute partial derivatives −∂U/∂x, −∂U/∂y, −∂U/∂z; W = U_i − U_f.', 'आंशिक अवकलन से बल के तीनों घटक निकालें तथा W = U(0,0,0) − U(1,2,−1)।', 'F = −6xy î − (3x² − 4z²) ĵ − (−8yz + 5) k̂. At (1,2,−1): F = −12î + 1ĵ − 21k̂ ⇒ |F| = √(144 + 1 + 441) = √586 N. W = 0 − (6 − 8 − 5) = +7 J.', '(1,2,−1) पर F = −12î + ĵ − 21k̂ ⇒ |F| = √586 N और कार्य W = +7 J।'),
       qa('Level 4 · JEE Advanced (Integer)', 'Find work done by F = (3x² i + 2y j) N in moving a particle from (0,0) to (2,3).', 'F = (3x² i + 2y j) N द्वारा (0,0) से (2,3) तक किया गया कार्य (J में) ज्ञात करें।', 'Integrate 3x² dx from 0 to 2 and 2y dy from 0 to 3.', '3x² dx व 2y dy का अलग समाकलन करें।', 'W = [x³]₀² + [y²]₀³ = 8 + 9 = 17 J.', 'W = [x³]₀² + [y²]₀³ = 8 + 9 = 17 J।'),
-      qa('Level 5 · Mastery', 'Using scaling, if terminal speed v_t of a sphere in viscous fluid depends on radius r as v_t ∝ r², how does time to fall height H scale with r?', 'स्केलिंग से बताएँ: यदि सीमांत वेग v_t ∝ r² है, तो H ऊँचाई गिरने का समय r पर कैसे निर्भर करेगा?', 't = H / v_t.', 't = H / v_t उपयोग करें।', 't ∝ r⁻² (halving radius increases fall time 4×).', 't ∝ r⁻² (त्रिज्या आधी करने पर समय 4 गुना होगा)।'),
+      qa('Level 5 · Mastery', '[Olympiad] Using scaling and dimensional analysis of the Navier–Stokes / capillary-gravity regime, show how the time period T of a small droplet oscillating under surface tension σ, density ρ, and radius R scales with R, and find the ratio of periods of two drops of mass m and 8m.', '[Olympiad] पृष्ठ तनाव σ, घनत्व ρ व त्रिज्या R वाली छोटी बूँद के दोलन आवर्तकाल T की R पर निर्भरता स्केलिंग से सिद्ध करें और m व 8m द्रव्यमान की बूँदों के आवर्तकाल का अनुपात निकालें।', 'Set [T] = [ρ]^a [R]^b [σ]^c where [σ] = [M T⁻²].', '[T] = [ρ]^a [R]^b [σ]^c रखकर घातें मिलाएँ।', 'T ∝ √(ρ R³ / σ) ∝ R^{3/2}. Since m ∝ R³, 8m means R₂ = 2R₁ ⇒ T₂/T₁ = 2^{3/2} = 2√2.', 'T ∝ √(ρR³/σ) ∝ R^{3/2}। 8m द्रव्यमान पर R₂ = 2R₁ ⇒ T₂/T₁ = 2√2।'),
+      qa('Level 6 · Ultra Pro Max (IPhO / JEE Adv)', '[Ultra Pro Max] Given force F = [y/(x²+y²)] î − [x/(x²+y²)] ĵ, evaluate the closed-loop line integral ∮ F·dr counterclockwise along the unit circle x² + y² = 1. Why is this nonzero even though ∂F_x/∂y = ∂F_y/∂x for (x,y) ≠ (0,0)?', '[Ultra Pro Max] बल F = [y/(x²+y²)]î − [x/(x²+y²)]ĵ के लिए इकाई वृत्त x²+y²=1 पर बंद पथ समाकल ∮ F·dr का मान ज्ञात करें और बताएँ कि ∂F_x/∂y = ∂F_y/∂x होने पर भी यह शून्य क्यों नहीं है?', 'Parameterize x = cos θ, y = sin θ, dr = (−sin θ î + cos θ ĵ) dθ for θ ∈ [0, 2π].', 'x = cos θ, y = sin θ रखकर θ ∈ [0, 2π] पर समाकलन करें।', 'F·dr = (−sin²θ − cos²θ) dθ = −dθ ⇒ ∮ F·dr = −2π ≠ 0! Stokes’ theorem fails because F is singular at the origin (0,0) inside the loop (not simply connected).', 'F·dr = −dθ ⇒ ∮ F·dr = −2π ≠ 0! मूलबिंदु (0,0) पर F अपरिभाषित (singular) होने के कारण पथ-स्वतंत्रता लागू नहीं होती।'),
       qa('Board Level', 'Define a conservative force and state the value of work done over a closed loop.', 'संरक्षी बल की परिभाषा लिखें तथा बंद पथ पर इसके द्वारा किए गए कार्य का मान बताएँ।', 'Work depends only on endpoints.', 'कार्य केवल प्रारंभिक व अंतिम बिंदु पर निर्भर करता है।', 'Closed loop work ∮ F·dr = 0.', 'बंद पथ पर कुल कार्य ∮ F·dr = 0।')
     ],
     summary: {
@@ -587,9 +621,10 @@
     questions: [
       qa('Level 1 · Basic', 'Find approximate value of 1/(1.03)².', '1/(1.03)² का सन्निकट मान ज्ञात करें।', 'Write as (1 + 0.03)⁻².', '(1 + 0.03)⁻² के रूप में लिखें।', '1 − 2(0.03) = 0.94.', '1 − 2(0.03) = 0.94।'),
       qa('Level 2 · Intermediate', 'If kinetic energy K = ½mv² and v increases by 2%, find % change in K.', 'यदि गतिज ऊर्जा K = ½mv² में वेग 2% बढ़ता है, तो K में % परिवर्तन ज्ञात करें।', 'ΔK/K = 2(Δv/v).', 'ΔK/K = 2(Δv/v) लगाएँ।', '2 × 2% = 4%.', '2 × 2% = 4%।'),
-      qa('Level 3 · JEE Main', 'At height h = 32 km above Earth (R = 6400 km), find % decrease in g.', 'पृथ्वी से h = 32 km ऊँचाई पर (R = 6400 km) g में % कमी ज्ञात करें।', 'Δg/g = 2h/R.', 'Δg/g = 2h/R लगाएँ।', '(2 × 32 / 6400) × 100% = 1%.', '(2 × 32 / 6400) × 100% = 1%।'),
+      qa('Level 3 · JEE Main', '[JEE Main] A simple pendulum clock keeps exact time at 20 °C. If the temperature rises to 40 °C (α = 1.2 × 10⁻⁵ /°C) AND the clock is taken to an altitude h = 3.2 km (R = 6400 km), find the net fractional change in time period ΔT/T and seconds lost per day.', '[JEE Main] एक लोलक घड़ी 20 °C पर सही समय देती है। ताप 40 °C (α = 1.2×10⁻⁵/°C) होने और h = 3.2 km ऊँचाई (R = 6400 km) पर ले जाने पर ΔT/T तथा प्रतिदिन समय हानि ज्ञात करें।', 'Use T ∝ L^{1/2} g^{-1/2} ⇒ ΔT/T = ½(ΔL/L) − ½(Δg/g) = ½ α Δθ + h/R.', 'ΔT/T = ½(ΔL/L) − ½(Δg/g) = ½ α Δθ + h/R उपयोग करें।', 'ΔT/T = 0.5(1.2×10⁻⁵)(20) + 3.2/6400 = 1.2×10⁻⁴ + 5×10⁻⁴ = 6.2×10⁻⁴. Loss/day = 6.2×10⁻⁴ × 86400 ≈ 53.6 s.', 'ΔT/T = 1.2×10⁻⁴ + 5×10⁻⁴ = 6.2×10⁻⁴ ⇒ प्रतिदिन हानि ≈ 53.6 सेकंड।'),
       qa('Level 4 · JEE Advanced (Integer)', 'In Z = A³ B^(1/2) / C², % errors in A, B, C are 1%, 4%, 2%. Find max % error in Z.', 'Z = A³ B^(1/2) / C² में A, B, C की त्रुटियाँ 1%, 4%, 2% हैं। Z में अधिकतम % त्रुटि ज्ञात करें।', 'Sum 3(1) + 0.5(4) + 2(2).', '3(1) + 0.5(4) + 2(2) जोड़ें।', '3 + 2 + 4 = 9%.', '3 + 2 + 4 = 9%।'),
-      qa('Level 5 · Mastery', 'Expand 1/√(1 − v²/c²) up to v⁴/c⁴.', '1/√(1 − v²/c²) का v⁴/c⁴ तक प्रसार करें।', 'Use n = −1/2 in 1 + nx + n(n−1)x²/2.', 'n = −1/2 रखकर x² पद तक प्रसार करें।', '1 + v²/(2c²) + (3/8)v⁴/c⁴.', '1 + v²/(2c²) + (3/8)v⁴/c⁴।'),
+      qa('Level 5 · Mastery', '[Olympiad] A planet moves in a nearly circular orbit of radius r₀ + δr (δr ≪ r₀) under central force F = −k/r^n. Using binomial expansion of effective potential, find the condition on n for a stable circular orbit and the ratio of radial oscillation frequency to orbital frequency.', '[Olympiad] केंद्रीय बल F = −k/r^n के अधीन r₀ + δr की लगभग वृत्तीय कक्षा में द्विपद प्रसार का उपयोग कर स्थायी कक्षा के लिए n की शर्त और त्रिज्य दोलन व कक्षीय आवृत्ति का अनुपात ज्ञात करें।', 'Expand F_net = L²/(mr³) − k/r^n around r₀ where L²/(mr₀³) = k/r₀^n using (1 + δr/r₀)^{-m} ≈ 1 − m δr/r₀.', 'F_net = L²/(mr³) − k/r^n को r₀ के परितः (1 + δr/r₀)^{-m} के द्विपद प्रसार से खोलें।', 'δF = [−3 L²/(m r₀⁴) + n k / r₀^{n+1}] δr = −(k/r₀^{n+1})(3 − n) δr. Restoring force requires 3 − n > 0 ⇒ n &lt; 3. Frequency ratio ω_r / ω_orb = √(3 − n).', 'प्रत्यानयन बल δF = −(k/r₀^{n+1})(3 − n) δr ⇒ स्थायित्व शर्त n &lt; 3 तथा आवृत्ति अनुपात ω_r/ω_orb = √(3 − n)।'),
+      qa('Level 6 · Ultra Pro Max (IPhO / JEE Adv)', '[Ultra Pro Max] Using the exact 2nd-order binomial expansion (1 + x)ⁿ = 1 + nx + n(n−1)x²/2, find the relativistic kinetic energy correction term of order (v/c)⁴ for a particle of mass m moving at speed v ≪ c.', '[Ultra Pro Max] द्वितीय-कोटि द्विपद प्रसार से वेग v ≪ c पर गतिमान द्रव्यमान m की आपेक्षिक गतिज ऊर्जा K = (γ − 1)mc² में (v/c)⁴ कोटि का प्रथम सुधार पद ज्ञात करें।', 'Expand γ = (1 − v²/c²)⁻¹/² up to (v²/c²)² with n = −1/2 and x = −v²/c².', 'n = −1/2 व x = −v²/c² लेकर (1 + x)ⁿ का द्वितीय कोटि तक प्रसार करें।', 'γ − 1 ≈ (1/2)(v²/c²) + (3/8)(v⁴/c⁴) ⇒ K ≈ ½mv² + (3/8) m v⁴/c². The leading relativistic correction is +(3/8)mv⁴/c².', 'K = (γ − 1)mc² ≈ ½mv² + (3/8) m v⁴/c²। अतः प्रथम आपेक्षिक सुधार पद (3/8)mv⁴/c² है।'),
       qa('Board Level', 'Write the condition under which (1 + x)ⁿ ≈ 1 + nx is valid and give one physics example.', '(1 + x)ⁿ ≈ 1 + nx के मान्य होने की शर्त लिखें और भौतिकी से एक उदाहरण दें।', 'State |x| ≪ 1.', '|x| ≪ 1 लिखें।', 'Valid when |x| ≪ 1; e.g., g′ = g(1 + h/R)⁻² ≈ g(1 − 2h/R).', 'शर्त: |x| ≪ 1; उदाहरण: g′ = g(1 + h/R)⁻² ≈ g(1 − 2h/R)।')
     ],
     summary: {

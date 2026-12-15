@@ -25,7 +25,7 @@ const files = [
 ];
 for (const file of files) vm.runInContext(fs.readFileSync(file,"utf8"),context,{filename:file});
 const chapters=window.VENU_CHAPTERS_DATA;
-const chem=chapters.filter(c=>c.cls===11&&c.subject==="chemistry"&&(/-advanced$/.test(c.id)||c.id==="chemistry-practical-organic-analysis-advanced"));
+const chem=chapters.filter(c=>(c.cls===11||c.cls===12)&&c.subject==="chemistry"&&(/-advanced$/.test(c.id)||c.id==="chemistry-practical-organic-analysis-advanced"));
 assert.equal(chem.length,12,"11 supplemental Chemistry chapters plus Practical Organic Chemistry must load");
 let chemLessons=0;
 for(const ch of chem){

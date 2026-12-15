@@ -1,1 +1,12327 @@
-(function(w){'use strict';w.VENU_CHAPTER_MOCK_BANKS=w.VENU_CHAPTER_MOCK_BANKS||{};w.VENU_CHAPTER_MOCK_BANKS["maths-applications-of-integrals"]={"questions": [{"id": "maths-applications-of-integrals_Q001", "difficulty": "medium", "question": {"en": "[JEE Adv] If |z − (-7 + -7i)| ≤ 2, maximum value of |z − (-6 + 8i)| is:", "hi": "[JEE Adv] यदि |z − (-7 + -7i)| ≤ 2 हो, तो |z − (-6 + 8i)| का अधिकतम मान है:"}, "options": [{"en": "13.03", "hi": "13.03"}, {"en": "20.03", "hi": "20.03"}, {"en": "17.03", "hi": "17.03"}, {"en": "15.03", "hi": "15.03"}]}, {"id": "maths-applications-of-integrals_Q002", "difficulty": "medium", "question": {"en": "[Olympiad] Find the remainder when 2^1253 is divided by prime 17:", "hi": "[ओलंपियाड] 2^1253 को अभाज्य 17 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "0", "hi": "0"}, {"en": "1", "hi": "1"}, {"en": "16", "hi": "16"}, {"en": "15", "hi": "15"}]}, {"id": "maths-applications-of-integrals_Q003", "difficulty": "medium", "question": {"en": "[JEE Adv] Evaluate lim(x→0) [tan(15x) − sin(15x)] / x³:", "hi": "[JEE Adv] lim(x→0) [tan(15x) − sin(15x)] / x³ का मान है:"}, "options": [{"en": "3375", "hi": "3375"}, {"en": "7.5", "hi": "7.5"}, {"en": "1687.5", "hi": "1687.5"}, {"en": "562.5", "hi": "562.5"}]}, {"id": "maths-applications-of-integrals_Q004", "difficulty": "medium", "question": {"en": "[JEE Main] For parabola y² = 144x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 144x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "72, (36, 0)", "hi": "72, (36, 0)"}, {"en": "144, (36, 0)", "hi": "144, (36, 0)"}, {"en": "36, (144, 0)", "hi": "36, (144, 0)"}, {"en": "144, (0, 36)", "hi": "144, (0, 36)"}]}, {"id": "maths-applications-of-integrals_Q005", "difficulty": "medium", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 7 dividing (29^7 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (29^7 − 1) को विभाजित करने वाली 7 की अधिकतम घात है:"}, "options": [{"en": "2", "hi": "2"}, {"en": "4", "hi": "4"}, {"en": "3", "hi": "3"}, {"en": "1", "hi": "1"}]}, {"id": "maths-applications-of-integrals_Q006", "difficulty": "medium", "question": {"en": "[JEE Main] Number of ways to choose 7 objects from 16 distinct items is:", "hi": "[JEE Main] 16 भिन्न वस्तुओं में से 7 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "11433", "hi": "11433"}, {"en": "57657600", "hi": "57657600"}, {"en": "11456", "hi": "11456"}, {"en": "11440", "hi": "11440"}]}, {"id": "maths-applications-of-integrals_Q007", "difficulty": "medium", "question": {"en": "[JEE Adv] If |z − (-10 + 6i)| ≤ 5, maximum value of |z − (0 + -4i)| is:", "hi": "[JEE Adv] यदि |z − (-10 + 6i)| ≤ 5 हो, तो |z − (0 + -4i)| का अधिकतम मान है:"}, "options": [{"en": "19.14", "hi": "19.14"}, {"en": "9.14", "hi": "9.14"}, {"en": "14.14", "hi": "14.14"}, {"en": "22.14", "hi": "22.14"}]}, {"id": "maths-applications-of-integrals_Q008", "difficulty": "medium", "question": {"en": "[Olympiad] Find the remainder when 11^320 is divided by prime 13:", "hi": "[ओलंपियाड] 11^320 को अभाज्य 13 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "9", "hi": "9"}, {"en": "12", "hi": "12"}, {"en": "11", "hi": "11"}, {"en": "10", "hi": "10"}]}, {"id": "maths-applications-of-integrals_Q009", "difficulty": "medium", "question": {"en": "[JEE Adv] Evaluate lim(x→0) [tan(14x) − sin(14x)] / x³:", "hi": "[JEE Adv] lim(x→0) [tan(14x) − sin(14x)] / x³ का मान है:"}, "options": [{"en": "2744", "hi": "2744"}, {"en": "457.33", "hi": "457.33"}, {"en": "7.0", "hi": "7.0"}, {"en": "1372.0", "hi": "1372.0"}]}, {"id": "maths-applications-of-integrals_Q010", "difficulty": "medium", "question": {"en": "[JEE Main] For parabola y² = 40x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 40x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "10, (40, 0)", "hi": "10, (40, 0)"}, {"en": "40, (10, 0)", "hi": "40, (10, 0)"}, {"en": "20, (10, 0)", "hi": "20, (10, 0)"}, {"en": "40, (0, 10)", "hi": "40, (0, 10)"}]}, {"id": "maths-applications-of-integrals_Q011", "difficulty": "medium", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 5 dividing (26^625 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (26^625 − 1) को विभाजित करने वाली 5 की अधिकतम घात है:"}, "options": [{"en": "8", "hi": "8"}, {"en": "6", "hi": "6"}, {"en": "5", "hi": "5"}, {"en": "7", "hi": "7"}]}, {"id": "maths-applications-of-integrals_Q012", "difficulty": "medium", "question": {"en": "[JEE Main] Number of ways to choose 7 objects from 12 distinct items is:", "hi": "[JEE Main] 12 भिन्न वस्तुओं में से 7 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "792", "hi": "792"}, {"en": "3991680", "hi": "3991680"}, {"en": "804", "hi": "804"}, {"en": "785", "hi": "785"}]}, {"id": "maths-applications-of-integrals_Q013", "difficulty": "medium", "question": {"en": "[JEE Adv] If |z − (-6 + -11i)| ≤ 6, maximum value of |z − (-11 + -1i)| is:", "hi": "[JEE Adv] यदि |z − (-6 + -11i)| ≤ 6 हो, तो |z − (-11 + -1i)| का अधिकतम मान है:"}, "options": [{"en": "20.18", "hi": "20.18"}, {"en": "11.18", "hi": "11.18"}, {"en": "5.18", "hi": "5.18"}, {"en": "17.18", "hi": "17.18"}]}, {"id": "maths-applications-of-integrals_Q014", "difficulty": "medium", "question": {"en": "[Olympiad] Find the remainder when 10^316 is divided by prime 13:", "hi": "[ओलंपियाड] 10^316 को अभाज्य 13 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "5", "hi": "5"}, {"en": "6", "hi": "6"}, {"en": "4", "hi": "4"}, {"en": "3", "hi": "3"}]}, {"id": "maths-applications-of-integrals_Q015", "difficulty": "medium", "question": {"en": "[JEE Adv] Evaluate lim(x→0) [tan(5x) − sin(5x)] / x³:", "hi": "[JEE Adv] lim(x→0) [tan(5x) − sin(5x)] / x³ का मान है:"}, "options": [{"en": "125", "hi": "125"}, {"en": "2.5", "hi": "2.5"}, {"en": "62.5", "hi": "62.5"}, {"en": "20.83", "hi": "20.83"}]}, {"id": "maths-applications-of-integrals_Q016", "difficulty": "medium", "question": {"en": "[JEE Main] For parabola y² = 152x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 152x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "76, (38, 0)", "hi": "76, (38, 0)"}, {"en": "152, (38, 0)", "hi": "152, (38, 0)"}, {"en": "152, (0, 38)", "hi": "152, (0, 38)"}, {"en": "38, (152, 0)", "hi": "38, (152, 0)"}]}, {"id": "maths-applications-of-integrals_Q017", "difficulty": "medium", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 7 dividing (36^49 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (36^49 − 1) को विभाजित करने वाली 7 की अधिकतम घात है:"}, "options": [{"en": "3", "hi": "3"}, {"en": "2", "hi": "2"}, {"en": "4", "hi": "4"}, {"en": "5", "hi": "5"}]}, {"id": "maths-applications-of-integrals_Q018", "difficulty": "medium", "question": {"en": "[JEE Main] Number of ways to choose 4 objects from 13 distinct items is:", "hi": "[JEE Main] 13 भिन्न वस्तुओं में से 4 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "17160", "hi": "17160"}, {"en": "711", "hi": "711"}, {"en": "715", "hi": "715"}, {"en": "728", "hi": "728"}]}, {"id": "maths-applications-of-integrals_Q019", "difficulty": "medium", "question": {"en": "[JEE Adv] If |z − (3 + -6i)| ≤ 4, maximum value of |z − (-1 + 6i)| is:", "hi": "[JEE Adv] यदि |z − (3 + -6i)| ≤ 4 हो, तो |z − (-1 + 6i)| का अधिकतम मान है:"}, "options": [{"en": "8.65", "hi": "8.65"}, {"en": "19.65", "hi": "19.65"}, {"en": "16.65", "hi": "16.65"}, {"en": "12.65", "hi": "12.65"}]}, {"id": "maths-applications-of-integrals_Q020", "difficulty": "medium", "question": {"en": "[Olympiad] Find the remainder when 4^210 is divided by prime 13:", "hi": "[ओलंपियाड] 4^210 को अभाज्य 13 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "1", "hi": "1"}, {"en": "3", "hi": "3"}, {"en": "2", "hi": "2"}, {"en": "4", "hi": "4"}]}, {"id": "maths-applications-of-integrals_Q021", "difficulty": "medium", "question": {"en": "[JEE Adv] Evaluate lim(x→0) [tan(4x) − sin(4x)] / x³:", "hi": "[JEE Adv] lim(x→0) [tan(4x) − sin(4x)] / x³ का मान है:"}, "options": [{"en": "32.0", "hi": "32.0"}, {"en": "64", "hi": "64"}, {"en": "2.0", "hi": "2.0"}, {"en": "10.67", "hi": "10.67"}]}, {"id": "maths-applications-of-integrals_Q022", "difficulty": "medium", "question": {"en": "[JEE Main] For parabola y² = 32x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 32x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "32, (8, 0)", "hi": "32, (8, 0)"}, {"en": "32, (0, 8)", "hi": "32, (0, 8)"}, {"en": "16, (8, 0)", "hi": "16, (8, 0)"}, {"en": "8, (32, 0)", "hi": "8, (32, 0)"}]}, {"id": "maths-applications-of-integrals_Q023", "difficulty": "medium", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 11 dividing (34^1331 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (34^1331 − 1) को विभाजित करने वाली 11 की अधिकतम घात है:"}, "options": [{"en": "4", "hi": "4"}, {"en": "6", "hi": "6"}, {"en": "3", "hi": "3"}, {"en": "5", "hi": "5"}]}, {"id": "maths-applications-of-integrals_Q024", "difficulty": "medium", "question": {"en": "[JEE Main] Number of ways to choose 3 objects from 13 distinct items is:", "hi": "[JEE Main] 13 भिन्न वस्तुओं में से 3 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "299", "hi": "299"}, {"en": "1716", "hi": "1716"}, {"en": "286", "hi": "286"}, {"en": "283", "hi": "283"}]}, {"id": "maths-applications-of-integrals_Q025", "difficulty": "medium", "question": {"en": "[JEE Adv] If |z − (1 + 6i)| ≤ 2, maximum value of |z − (-6 + 6i)| is:", "hi": "[JEE Adv] यदि |z − (1 + 6i)| ≤ 2 हो, तो |z − (-6 + 6i)| का अधिकतम मान है:"}, "options": [{"en": "5.0", "hi": "5.0"}, {"en": "7.0", "hi": "7.0"}, {"en": "12.0", "hi": "12.0"}, {"en": "9.0", "hi": "9.0"}]}, {"id": "maths-applications-of-integrals_Q026", "difficulty": "medium", "question": {"en": "[Olympiad] Find the remainder when 4^231 is divided by prime 5:", "hi": "[ओलंपियाड] 4^231 को अभाज्य 5 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "4", "hi": "4"}, {"en": "0", "hi": "0"}, {"en": "1", "hi": "1"}, {"en": "2", "hi": "2"}]}, {"id": "maths-applications-of-integrals_Q027", "difficulty": "medium", "question": {"en": "[JEE Adv] Evaluate lim(x→0) [tan(25x) − sin(25x)] / x³:", "hi": "[JEE Adv] lim(x→0) [tan(25x) − sin(25x)] / x³ का मान है:"}, "options": [{"en": "7812.5", "hi": "7812.5"}, {"en": "15625", "hi": "15625"}, {"en": "12.5", "hi": "12.5"}, {"en": "2604.17", "hi": "2604.17"}]}, {"id": "maths-applications-of-integrals_Q028", "difficulty": "medium", "question": {"en": "[JEE Main] For parabola y² = 140x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 140x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "70, (35, 0)", "hi": "70, (35, 0)"}, {"en": "140, (0, 35)", "hi": "140, (0, 35)"}, {"en": "35, (140, 0)", "hi": "35, (140, 0)"}, {"en": "140, (35, 0)", "hi": "140, (35, 0)"}]}, {"id": "maths-applications-of-integrals_Q029", "difficulty": "medium", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 3 dividing (10^9 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (10^9 − 1) को विभाजित करने वाली 3 की अधिकतम घात है:"}, "options": [{"en": "4", "hi": "4"}, {"en": "6", "hi": "6"}, {"en": "3", "hi": "3"}, {"en": "5", "hi": "5"}]}, {"id": "maths-applications-of-integrals_Q030", "difficulty": "medium", "question": {"en": "[JEE Main] Number of ways to choose 2 objects from 10 distinct items is:", "hi": "[JEE Main] 10 भिन्न वस्तुओं में से 2 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "55", "hi": "55"}, {"en": "43", "hi": "43"}, {"en": "45", "hi": "45"}, {"en": "90", "hi": "90"}]}, {"id": "maths-applications-of-integrals_Q031", "difficulty": "medium", "question": {"en": "[JEE Adv] If |z − (-2 + -6i)| ≤ 5, maximum value of |z − (3 + -8i)| is:", "hi": "[JEE Adv] यदि |z − (-2 + -6i)| ≤ 5 हो, तो |z − (3 + -8i)| का अधिकतम मान है:"}, "options": [{"en": "5.39", "hi": "5.39"}, {"en": "10.39", "hi": "10.39"}, {"en": "13.39", "hi": "13.39"}, {"en": "0.39", "hi": "0.39"}]}, {"id": "maths-applications-of-integrals_Q032", "difficulty": "medium", "question": {"en": "[Olympiad] Find the remainder when 8^717 is divided by prime 19:", "hi": "[ओलंपियाड] 8^717 को अभाज्य 19 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "0", "hi": "0"}, {"en": "1", "hi": "1"}, {"en": "2", "hi": "2"}, {"en": "18", "hi": "18"}]}, {"id": "maths-applications-of-integrals_Q033", "difficulty": "medium", "question": {"en": "[JEE Adv] Evaluate lim(x→0) [tan(6x) − sin(6x)] / x³:", "hi": "[JEE Adv] lim(x→0) [tan(6x) − sin(6x)] / x³ का मान है:"}, "options": [{"en": "216", "hi": "216"}, {"en": "3.0", "hi": "3.0"}, {"en": "108.0", "hi": "108.0"}, {"en": "36.0", "hi": "36.0"}]}, {"id": "maths-applications-of-integrals_Q034", "difficulty": "medium", "question": {"en": "[JEE Main] For parabola y² = 44x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 44x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "22, (11, 0)", "hi": "22, (11, 0)"}, {"en": "11, (44, 0)", "hi": "11, (44, 0)"}, {"en": "44, (0, 11)", "hi": "44, (0, 11)"}, {"en": "44, (11, 0)", "hi": "44, (11, 0)"}]}, {"id": "maths-applications-of-integrals_Q035", "difficulty": "medium", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 7 dividing (15^343 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (15^343 − 1) को विभाजित करने वाली 7 की अधिकतम घात है:"}, "options": [{"en": "3", "hi": "3"}, {"en": "5", "hi": "5"}, {"en": "4", "hi": "4"}, {"en": "6", "hi": "6"}]}, {"id": "maths-applications-of-integrals_Q036", "difficulty": "medium", "question": {"en": "[JEE Main] Number of ways to choose 5 objects from 9 distinct items is:", "hi": "[JEE Main] 9 भिन्न वस्तुओं में से 5 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "126", "hi": "126"}, {"en": "15120", "hi": "15120"}, {"en": "135", "hi": "135"}, {"en": "121", "hi": "121"}]}, {"id": "maths-applications-of-integrals_Q037", "difficulty": "medium", "question": {"en": "[JEE Adv] If |z − (3 + 6i)| ≤ 6, maximum value of |z − (-11 + 7i)| is:", "hi": "[JEE Adv] यदि |z − (3 + 6i)| ≤ 6 हो, तो |z − (-11 + 7i)| का अधिकतम मान है:"}, "options": [{"en": "14.04", "hi": "14.04"}, {"en": "20.04", "hi": "20.04"}, {"en": "23.04", "hi": "23.04"}, {"en": "8.04", "hi": "8.04"}]}, {"id": "maths-applications-of-integrals_Q038", "difficulty": "medium", "question": {"en": "[Olympiad] Find the remainder when 9^588 is divided by prime 11:", "hi": "[ओलंपियाड] 9^588 को अभाज्य 11 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "3", "hi": "3"}, {"en": "5", "hi": "5"}, {"en": "6", "hi": "6"}, {"en": "4", "hi": "4"}]}, {"id": "maths-applications-of-integrals_Q039", "difficulty": "medium", "question": {"en": "[JEE Adv] Evaluate lim(x→0) [tan(24x) − sin(24x)] / x³:", "hi": "[JEE Adv] lim(x→0) [tan(24x) − sin(24x)] / x³ का मान है:"}, "options": [{"en": "13824", "hi": "13824"}, {"en": "2304.0", "hi": "2304.0"}, {"en": "6912.0", "hi": "6912.0"}, {"en": "12.0", "hi": "12.0"}]}, {"id": "maths-applications-of-integrals_Q040", "difficulty": "medium", "question": {"en": "[JEE Main] For parabola y² = 180x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 180x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "45, (180, 0)", "hi": "45, (180, 0)"}, {"en": "180, (45, 0)", "hi": "180, (45, 0)"}, {"en": "180, (0, 45)", "hi": "180, (0, 45)"}, {"en": "90, (45, 0)", "hi": "90, (45, 0)"}]}, {"id": "maths-applications-of-integrals_Q041", "difficulty": "medium", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 11 dividing (34^14641 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (34^14641 − 1) को विभाजित करने वाली 11 की अधिकतम घात है:"}, "options": [{"en": "4", "hi": "4"}, {"en": "5", "hi": "5"}, {"en": "7", "hi": "7"}, {"en": "6", "hi": "6"}]}, {"id": "maths-applications-of-integrals_Q042", "difficulty": "medium", "question": {"en": "[JEE Main] Number of ways to choose 3 objects from 12 distinct items is:", "hi": "[JEE Main] 12 भिन्न वस्तुओं में से 3 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "232", "hi": "232"}, {"en": "1320", "hi": "1320"}, {"en": "220", "hi": "220"}, {"en": "217", "hi": "217"}]}, {"id": "maths-applications-of-integrals_Q043", "difficulty": "medium", "question": {"en": "[JEE Adv] If |z − (-9 + -10i)| ≤ 2, maximum value of |z − (6 + -1i)| is:", "hi": "[JEE Adv] यदि |z − (-9 + -10i)| ≤ 2 हो, तो |z − (6 + -1i)| का अधिकतम मान है:"}, "options": [{"en": "19.49", "hi": "19.49"}, {"en": "15.49", "hi": "15.49"}, {"en": "17.49", "hi": "17.49"}, {"en": "22.49", "hi": "22.49"}]}, {"id": "maths-applications-of-integrals_Q044", "difficulty": "medium", "question": {"en": "[Olympiad] Find the remainder when 16^135 is divided by prime 19:", "hi": "[ओलंपियाड] 16^135 को अभाज्य 19 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "3", "hi": "3"}, {"en": "2", "hi": "2"}, {"en": "1", "hi": "1"}, {"en": "4", "hi": "4"}]}, {"id": "maths-applications-of-integrals_Q045", "difficulty": "medium", "question": {"en": "[JEE Adv] Evaluate lim(x→0) [tan(23x) − sin(23x)] / x³:", "hi": "[JEE Adv] lim(x→0) [tan(23x) − sin(23x)] / x³ का मान है:"}, "options": [{"en": "11.5", "hi": "11.5"}, {"en": "2027.83", "hi": "2027.83"}, {"en": "12167", "hi": "12167"}, {"en": "6083.5", "hi": "6083.5"}]}, {"id": "maths-applications-of-integrals_Q046", "difficulty": "medium", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 11 dividing (23^1331 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (23^1331 − 1) को विभाजित करने वाली 11 की अधिकतम घात है:"}, "options": [{"en": "4", "hi": "4"}, {"en": "3", "hi": "3"}, {"en": "5", "hi": "5"}, {"en": "6", "hi": "6"}]}, {"id": "maths-applications-of-integrals_Q047", "difficulty": "medium", "question": {"en": "[JEE Main] Number of ways to choose 4 objects from 8 distinct items is:", "hi": "[JEE Main] 8 भिन्न वस्तुओं में से 4 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "70", "hi": "70"}, {"en": "78", "hi": "78"}, {"en": "66", "hi": "66"}, {"en": "1680", "hi": "1680"}]}, {"id": "maths-applications-of-integrals_Q048", "difficulty": "medium", "question": {"en": "[JEE Adv] If |z − (6 + 12i)| ≤ 5, maximum value of |z − (-11 + 3i)| is:", "hi": "[JEE Adv] यदि |z − (6 + 12i)| ≤ 5 हो, तो |z − (-11 + 3i)| का अधिकतम मान है:"}, "options": [{"en": "24.24", "hi": "24.24"}, {"en": "19.24", "hi": "19.24"}, {"en": "14.24", "hi": "14.24"}, {"en": "27.24", "hi": "27.24"}]}, {"id": "maths-applications-of-integrals_Q049", "difficulty": "medium", "question": {"en": "[Olympiad] Find the remainder when 6^104 is divided by prime 7:", "hi": "[ओलंपियाड] 6^104 को अभाज्य 7 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "1", "hi": "1"}, {"en": "3", "hi": "3"}, {"en": "4", "hi": "4"}, {"en": "2", "hi": "2"}]}, {"id": "maths-applications-of-integrals_Q050", "difficulty": "medium", "question": {"en": "[JEE Adv] Evaluate lim(x→0) [tan(10x) − sin(10x)] / x³:", "hi": "[JEE Adv] lim(x→0) [tan(10x) − sin(10x)] / x³ का मान है:"}, "options": [{"en": "166.67", "hi": "166.67"}, {"en": "5.0", "hi": "5.0"}, {"en": "500.0", "hi": "500.0"}, {"en": "1000", "hi": "1000"}]}, {"id": "maths-applications-of-integrals_Q051", "difficulty": "medium", "question": {"en": "[JEE Main] For parabola y² = 128x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 128x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "128, (0, 32)", "hi": "128, (0, 32)"}, {"en": "32, (128, 0)", "hi": "32, (128, 0)"}, {"en": "64, (32, 0)", "hi": "64, (32, 0)"}, {"en": "128, (32, 0)", "hi": "128, (32, 0)"}]}, {"id": "maths-applications-of-integrals_Q052", "difficulty": "medium", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 11 dividing (56^14641 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (56^14641 − 1) को विभाजित करने वाली 11 की अधिकतम घात है:"}, "options": [{"en": "4", "hi": "4"}, {"en": "5", "hi": "5"}, {"en": "7", "hi": "7"}, {"en": "6", "hi": "6"}]}, {"id": "maths-applications-of-integrals_Q053", "difficulty": "medium", "question": {"en": "[JEE Adv] If |z − (9 + 4i)| ≤ 6, maximum value of |z − (0 + 6i)| is:", "hi": "[JEE Adv] यदि |z − (9 + 4i)| ≤ 6 हो, तो |z − (0 + 6i)| का अधिकतम मान है:"}, "options": [{"en": "15.22", "hi": "15.22"}, {"en": "18.22", "hi": "18.22"}, {"en": "9.22", "hi": "9.22"}, {"en": "3.22", "hi": "3.22"}]}, {"id": "maths-applications-of-integrals_Q054", "difficulty": "medium", "question": {"en": "[Olympiad] Find the remainder when 4^625 is divided by prime 11:", "hi": "[ओलंपियाड] 4^625 को अभाज्य 11 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "1", "hi": "1"}, {"en": "4", "hi": "4"}, {"en": "2", "hi": "2"}, {"en": "3", "hi": "3"}]}, {"id": "maths-applications-of-integrals_Q055", "difficulty": "medium", "question": {"en": "[JEE Adv] Evaluate lim(x→0) [tan(2x) − sin(2x)] / x³:", "hi": "[JEE Adv] lim(x→0) [tan(2x) − sin(2x)] / x³ का मान है:"}, "options": [{"en": "4.0", "hi": "4.0"}, {"en": "1.33", "hi": "1.33"}, {"en": "1.0", "hi": "1.0"}, {"en": "8", "hi": "8"}]}, {"id": "maths-applications-of-integrals_Q056", "difficulty": "medium", "question": {"en": "[JEE Main] For parabola y² = 92x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 92x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "23, (92, 0)", "hi": "23, (92, 0)"}, {"en": "46, (23, 0)", "hi": "46, (23, 0)"}, {"en": "92, (0, 23)", "hi": "92, (0, 23)"}, {"en": "92, (23, 0)", "hi": "92, (23, 0)"}]}, {"id": "maths-applications-of-integrals_Q057", "difficulty": "medium", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 11 dividing (23^14641 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (23^14641 − 1) को विभाजित करने वाली 11 की अधिकतम घात है:"}, "options": [{"en": "7", "hi": "7"}, {"en": "4", "hi": "4"}, {"en": "6", "hi": "6"}, {"en": "5", "hi": "5"}]}, {"id": "maths-applications-of-integrals_Q058", "difficulty": "medium", "question": {"en": "[JEE Main] Number of ways to choose 2 objects from 12 distinct items is:", "hi": "[JEE Main] 12 भिन्न वस्तुओं में से 2 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "132", "hi": "132"}, {"en": "66", "hi": "66"}, {"en": "78", "hi": "78"}, {"en": "64", "hi": "64"}]}, {"id": "maths-applications-of-integrals_Q059", "difficulty": "medium", "question": {"en": "[JEE Adv] If |z − (-6 + 10i)| ≤ 2, maximum value of |z − (7 + -10i)| is:", "hi": "[JEE Adv] यदि |z − (-6 + 10i)| ≤ 2 हो, तो |z − (7 + -10i)| का अधिकतम मान है:"}, "options": [{"en": "28.85", "hi": "28.85"}, {"en": "23.85", "hi": "23.85"}, {"en": "25.85", "hi": "25.85"}, {"en": "21.85", "hi": "21.85"}]}, {"id": "maths-applications-of-integrals_Q060", "difficulty": "medium", "question": {"en": "[Olympiad] Find the remainder when 9^356 is divided by prime 11:", "hi": "[ओलंपियाड] 9^356 को अभाज्य 11 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "10", "hi": "10"}, {"en": "1", "hi": "1"}, {"en": "0", "hi": "0"}, {"en": "9", "hi": "9"}]}, {"id": "maths-applications-of-integrals_Q061", "difficulty": "hard", "question": {"en": "[JEE Main] For parabola y² = 116x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 116x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "58, (29, 0)", "hi": "58, (29, 0)"}, {"en": "116, (29, 0)", "hi": "116, (29, 0)"}, {"en": "29, (116, 0)", "hi": "29, (116, 0)"}, {"en": "116, (0, 29)", "hi": "116, (0, 29)"}]}, {"id": "maths-applications-of-integrals_Q062", "difficulty": "hard", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 5 dividing (16^125 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (16^125 − 1) को विभाजित करने वाली 5 की अधिकतम घात है:"}, "options": [{"en": "3", "hi": "3"}, {"en": "4", "hi": "4"}, {"en": "6", "hi": "6"}, {"en": "5", "hi": "5"}]}, {"id": "maths-applications-of-integrals_Q063", "difficulty": "hard", "question": {"en": "[JEE Main] Number of ways to choose 3 objects from 16 distinct items is:", "hi": "[JEE Main] 16 भिन्न वस्तुओं में से 3 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "560", "hi": "560"}, {"en": "576", "hi": "576"}, {"en": "3360", "hi": "3360"}, {"en": "557", "hi": "557"}]}, {"id": "maths-applications-of-integrals_Q064", "difficulty": "hard", "question": {"en": "[JEE Adv] If |z − (0 + -6i)| ≤ 3, maximum value of |z − (-10 + 0i)| is:", "hi": "[JEE Adv] यदि |z − (0 + -6i)| ≤ 3 हो, तो |z − (-10 + 0i)| का अधिकतम मान है:"}, "options": [{"en": "8.66", "hi": "8.66"}, {"en": "14.66", "hi": "14.66"}, {"en": "17.66", "hi": "17.66"}, {"en": "11.66", "hi": "11.66"}]}, {"id": "maths-applications-of-integrals_Q065", "difficulty": "hard", "question": {"en": "[Olympiad] Find the remainder when 9^1291 is divided by prime 19:", "hi": "[ओलंपियाड] 9^1291 को अभाज्य 19 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "8", "hi": "8"}, {"en": "6", "hi": "6"}, {"en": "9", "hi": "9"}, {"en": "7", "hi": "7"}]}, {"id": "maths-applications-of-integrals_Q066", "difficulty": "hard", "question": {"en": "[JEE Main] For parabola y² = 156x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 156x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "156, (0, 39)", "hi": "156, (0, 39)"}, {"en": "156, (39, 0)", "hi": "156, (39, 0)"}, {"en": "39, (156, 0)", "hi": "39, (156, 0)"}, {"en": "78, (39, 0)", "hi": "78, (39, 0)"}]}, {"id": "maths-applications-of-integrals_Q067", "difficulty": "hard", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 11 dividing (12^1331 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (12^1331 − 1) को विभाजित करने वाली 11 की अधिकतम घात है:"}, "options": [{"en": "5", "hi": "5"}, {"en": "4", "hi": "4"}, {"en": "6", "hi": "6"}, {"en": "3", "hi": "3"}]}, {"id": "maths-applications-of-integrals_Q068", "difficulty": "hard", "question": {"en": "[JEE Adv] If |z − (-2 + 8i)| ≤ 1, maximum value of |z − (-2 + 1i)| is:", "hi": "[JEE Adv] यदि |z − (-2 + 8i)| ≤ 1 हो, तो |z − (-2 + 1i)| का अधिकतम मान है:"}, "options": [{"en": "11.0", "hi": "11.0"}, {"en": "7.0", "hi": "7.0"}, {"en": "8.0", "hi": "8.0"}, {"en": "6.0", "hi": "6.0"}]}, {"id": "maths-applications-of-integrals_Q069", "difficulty": "hard", "question": {"en": "[Olympiad] Find the remainder when 2^79 is divided by prime 5:", "hi": "[ओलंपियाड] 2^79 को अभाज्य 5 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "0", "hi": "0"}, {"en": "4", "hi": "4"}, {"en": "1", "hi": "1"}, {"en": "3", "hi": "3"}]}, {"id": "maths-applications-of-integrals_Q070", "difficulty": "hard", "question": {"en": "[JEE Adv] Evaluate lim(x→0) [tan(7x) − sin(7x)] / x³:", "hi": "[JEE Adv] lim(x→0) [tan(7x) − sin(7x)] / x³ का मान है:"}, "options": [{"en": "57.17", "hi": "57.17"}, {"en": "3.5", "hi": "3.5"}, {"en": "171.5", "hi": "171.5"}, {"en": "343", "hi": "343"}]}, {"id": "maths-applications-of-integrals_Q071", "difficulty": "hard", "question": {"en": "[JEE Main] For parabola y² = 64x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 64x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "32, (16, 0)", "hi": "32, (16, 0)"}, {"en": "64, (16, 0)", "hi": "64, (16, 0)"}, {"en": "16, (64, 0)", "hi": "16, (64, 0)"}, {"en": "64, (0, 16)", "hi": "64, (0, 16)"}]}, {"id": "maths-applications-of-integrals_Q072", "difficulty": "hard", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 11 dividing (34^121 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (34^121 − 1) को विभाजित करने वाली 11 की अधिकतम घात है:"}, "options": [{"en": "3", "hi": "3"}, {"en": "5", "hi": "5"}, {"en": "4", "hi": "4"}, {"en": "2", "hi": "2"}]}, {"id": "maths-applications-of-integrals_Q073", "difficulty": "hard", "question": {"en": "[JEE Adv] If |z − (1 + 3i)| ≤ 2, maximum value of |z − (12 + 1i)| is:", "hi": "[JEE Adv] यदि |z − (1 + 3i)| ≤ 2 हो, तो |z − (12 + 1i)| का अधिकतम मान है:"}, "options": [{"en": "16.18", "hi": "16.18"}, {"en": "13.18", "hi": "13.18"}, {"en": "9.18", "hi": "9.18"}, {"en": "11.18", "hi": "11.18"}]}, {"id": "maths-applications-of-integrals_Q074", "difficulty": "hard", "question": {"en": "[Olympiad] Find the remainder when 3^214 is divided by prime 11:", "hi": "[ओलंपियाड] 3^214 को अभाज्य 11 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "5", "hi": "5"}, {"en": "4", "hi": "4"}, {"en": "6", "hi": "6"}, {"en": "7", "hi": "7"}]}, {"id": "maths-applications-of-integrals_Q075", "difficulty": "hard", "question": {"en": "[JEE Adv] Evaluate lim(x→0) [tan(3x) − sin(3x)] / x³:", "hi": "[JEE Adv] lim(x→0) [tan(3x) − sin(3x)] / x³ का मान है:"}, "options": [{"en": "4.5", "hi": "4.5"}, {"en": "1.5", "hi": "1.5"}, {"en": "27", "hi": "27"}, {"en": "13.5", "hi": "13.5"}]}, {"id": "maths-applications-of-integrals_Q076", "difficulty": "hard", "question": {"en": "[JEE Main] Number of ways to choose 5 objects from 10 distinct items is:", "hi": "[JEE Main] 10 भिन्न वस्तुओं में से 5 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "262", "hi": "262"}, {"en": "252", "hi": "252"}, {"en": "247", "hi": "247"}, {"en": "30240", "hi": "30240"}]}, {"id": "maths-applications-of-integrals_Q077", "difficulty": "hard", "question": {"en": "[JEE Adv] If |z − (9 + 9i)| ≤ 2, maximum value of |z − (-1 + -7i)| is:", "hi": "[JEE Adv] यदि |z − (9 + 9i)| ≤ 2 हो, तो |z − (-1 + -7i)| का अधिकतम मान है:"}, "options": [{"en": "23.87", "hi": "23.87"}, {"en": "18.87", "hi": "18.87"}, {"en": "16.87", "hi": "16.87"}, {"en": "20.87", "hi": "20.87"}]}, {"id": "maths-applications-of-integrals_Q078", "difficulty": "hard", "question": {"en": "[Olympiad] Find the remainder when 2^527 is divided by prime 17:", "hi": "[ओलंपियाड] 2^527 को अभाज्य 17 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "12", "hi": "12"}, {"en": "11", "hi": "11"}, {"en": "9", "hi": "9"}, {"en": "10", "hi": "10"}]}, {"id": "maths-applications-of-integrals_Q079", "difficulty": "hard", "question": {"en": "[JEE Adv] Evaluate lim(x→0) [tan(20x) − sin(20x)] / x³:", "hi": "[JEE Adv] lim(x→0) [tan(20x) − sin(20x)] / x³ का मान है:"}, "options": [{"en": "8000", "hi": "8000"}, {"en": "10.0", "hi": "10.0"}, {"en": "1333.33", "hi": "1333.33"}, {"en": "4000.0", "hi": "4000.0"}]}, {"id": "maths-applications-of-integrals_Q080", "difficulty": "hard", "question": {"en": "[JEE Main] For parabola y² = 36x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 36x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "36, (0, 9)", "hi": "36, (0, 9)"}, {"en": "36, (9, 0)", "hi": "36, (9, 0)"}, {"en": "18, (9, 0)", "hi": "18, (9, 0)"}, {"en": "9, (36, 0)", "hi": "9, (36, 0)"}]}, {"id": "maths-applications-of-integrals_Q081", "difficulty": "hard", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 7 dividing (29^2401 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (29^2401 − 1) को विभाजित करने वाली 7 की अधिकतम घात है:"}, "options": [{"en": "7", "hi": "7"}, {"en": "6", "hi": "6"}, {"en": "4", "hi": "4"}, {"en": "5", "hi": "5"}]}, {"id": "maths-applications-of-integrals_Q082", "difficulty": "hard", "question": {"en": "[JEE Adv] If |z − (8 + 10i)| ≤ 3, maximum value of |z − (4 + -6i)| is:", "hi": "[JEE Adv] यदि |z − (8 + 10i)| ≤ 3 हो, तो |z − (4 + -6i)| का अधिकतम मान है:"}, "options": [{"en": "22.49", "hi": "22.49"}, {"en": "16.49", "hi": "16.49"}, {"en": "19.49", "hi": "19.49"}, {"en": "13.49", "hi": "13.49"}]}, {"id": "maths-applications-of-integrals_Q083", "difficulty": "hard", "question": {"en": "[Olympiad] Find the remainder when 13^667 is divided by prime 17:", "hi": "[ओलंपियाड] 13^667 को अभाज्य 17 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "5", "hi": "5"}, {"en": "4", "hi": "4"}, {"en": "6", "hi": "6"}, {"en": "7", "hi": "7"}]}, {"id": "maths-applications-of-integrals_Q084", "difficulty": "hard", "question": {"en": "[JEE Main] For parabola y² = 84x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 84x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "84, (21, 0)", "hi": "84, (21, 0)"}, {"en": "42, (21, 0)", "hi": "42, (21, 0)"}, {"en": "21, (84, 0)", "hi": "21, (84, 0)"}, {"en": "84, (0, 21)", "hi": "84, (0, 21)"}]}, {"id": "maths-applications-of-integrals_Q085", "difficulty": "hard", "question": {"en": "[JEE Main] Number of ways to choose 6 objects from 11 distinct items is:", "hi": "[JEE Main] 11 भिन्न वस्तुओं में से 6 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "456", "hi": "456"}, {"en": "473", "hi": "473"}, {"en": "462", "hi": "462"}, {"en": "332640", "hi": "332640"}]}, {"id": "maths-applications-of-integrals_Q086", "difficulty": "hard", "question": {"en": "[JEE Adv] If |z − (-1 + -8i)| ≤ 4, maximum value of |z − (4 + -6i)| is:", "hi": "[JEE Adv] यदि |z − (-1 + -8i)| ≤ 4 हो, तो |z − (4 + -6i)| का अधिकतम मान है:"}, "options": [{"en": "9.39", "hi": "9.39"}, {"en": "5.39", "hi": "5.39"}, {"en": "12.39", "hi": "12.39"}, {"en": "1.39", "hi": "1.39"}]}, {"id": "maths-applications-of-integrals_Q087", "difficulty": "hard", "question": {"en": "[Olympiad] Find the remainder when 15^744 is divided by prime 19:", "hi": "[ओलंपियाड] 15^744 को अभाज्य 19 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "14", "hi": "14"}, {"en": "12", "hi": "12"}, {"en": "13", "hi": "13"}, {"en": "11", "hi": "11"}]}, {"id": "maths-applications-of-integrals_Q088", "difficulty": "hard", "question": {"en": "[JEE Adv] Evaluate lim(x→0) [tan(13x) − sin(13x)] / x³:", "hi": "[JEE Adv] lim(x→0) [tan(13x) − sin(13x)] / x³ का मान है:"}, "options": [{"en": "6.5", "hi": "6.5"}, {"en": "2197", "hi": "2197"}, {"en": "366.17", "hi": "366.17"}, {"en": "1098.5", "hi": "1098.5"}]}, {"id": "maths-applications-of-integrals_Q089", "difficulty": "hard", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 7 dividing (36^343 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (36^343 − 1) को विभाजित करने वाली 7 की अधिकतम घात है:"}, "options": [{"en": "5", "hi": "5"}, {"en": "4", "hi": "4"}, {"en": "6", "hi": "6"}, {"en": "3", "hi": "3"}]}, {"id": "maths-applications-of-integrals_Q090", "difficulty": "hard", "question": {"en": "[JEE Adv] If |z − (-3 + -9i)| ≤ 6, maximum value of |z − (-8 + 8i)| is:", "hi": "[JEE Adv] यदि |z − (-3 + -9i)| ≤ 6 हो, तो |z − (-8 + 8i)| का अधिकतम मान है:"}, "options": [{"en": "23.72", "hi": "23.72"}, {"en": "11.72", "hi": "11.72"}, {"en": "17.72", "hi": "17.72"}, {"en": "26.72", "hi": "26.72"}]}, {"id": "maths-applications-of-integrals_Q091", "difficulty": "hard", "question": {"en": "[Olympiad] Find the remainder when 6^98 is divided by prime 19:", "hi": "[ओलंपियाड] 6^98 को अभाज्य 19 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "0", "hi": "0"}, {"en": "18", "hi": "18"}, {"en": "17", "hi": "17"}, {"en": "16", "hi": "16"}]}, {"id": "maths-applications-of-integrals_Q092", "difficulty": "hard", "question": {"en": "[JEE Adv] If |z − (7 + 11i)| ≤ 2, maximum value of |z − (9 + 9i)| is:", "hi": "[JEE Adv] यदि |z − (7 + 11i)| ≤ 2 हो, तो |z − (9 + 9i)| का अधिकतम मान है:"}, "options": [{"en": "2.83", "hi": "2.83"}, {"en": "4.83", "hi": "4.83"}, {"en": "7.83", "hi": "7.83"}, {"en": "0.83", "hi": "0.83"}]}, {"id": "maths-applications-of-integrals_Q093", "difficulty": "hard", "question": {"en": "[Olympiad] Find the remainder when 5^1055 is divided by prime 19:", "hi": "[ओलंपियाड] 5^1055 को अभाज्य 19 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "8", "hi": "8"}, {"en": "7", "hi": "7"}, {"en": "6", "hi": "6"}, {"en": "9", "hi": "9"}]}, {"id": "maths-applications-of-integrals_Q094", "difficulty": "hard", "question": {"en": "[JEE Adv] Evaluate lim(x→0) [tan(11x) − sin(11x)] / x³:", "hi": "[JEE Adv] lim(x→0) [tan(11x) − sin(11x)] / x³ का मान है:"}, "options": [{"en": "1331", "hi": "1331"}, {"en": "665.5", "hi": "665.5"}, {"en": "5.5", "hi": "5.5"}, {"en": "221.83", "hi": "221.83"}]}, {"id": "maths-applications-of-integrals_Q095", "difficulty": "hard", "question": {"en": "[JEE Main] For parabola y² = 80x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 80x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "20, (80, 0)", "hi": "20, (80, 0)"}, {"en": "40, (20, 0)", "hi": "40, (20, 0)"}, {"en": "80, (0, 20)", "hi": "80, (0, 20)"}, {"en": "80, (20, 0)", "hi": "80, (20, 0)"}]}, {"id": "maths-applications-of-integrals_Q096", "difficulty": "hard", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 3 dividing (13^27 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (13^27 − 1) को विभाजित करने वाली 3 की अधिकतम घात है:"}, "options": [{"en": "4", "hi": "4"}, {"en": "3", "hi": "3"}, {"en": "5", "hi": "5"}, {"en": "6", "hi": "6"}]}, {"id": "maths-applications-of-integrals_Q097", "difficulty": "hard", "question": {"en": "[JEE Main] Number of ways to choose 4 objects from 9 distinct items is:", "hi": "[JEE Main] 9 भिन्न वस्तुओं में से 4 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "135", "hi": "135"}, {"en": "122", "hi": "122"}, {"en": "3024", "hi": "3024"}, {"en": "126", "hi": "126"}]}, {"id": "maths-applications-of-integrals_Q098", "difficulty": "hard", "question": {"en": "[JEE Adv] If |z − (2 + 10i)| ≤ 3, maximum value of |z − (-10 + -9i)| is:", "hi": "[JEE Adv] यदि |z − (2 + 10i)| ≤ 3 हो, तो |z − (-10 + -9i)| का अधिकतम मान है:"}, "options": [{"en": "28.47", "hi": "28.47"}, {"en": "19.47", "hi": "19.47"}, {"en": "25.47", "hi": "25.47"}, {"en": "22.47", "hi": "22.47"}]}, {"id": "maths-applications-of-integrals_Q099", "difficulty": "hard", "question": {"en": "[Olympiad] Find the remainder when 3^263 is divided by prime 5:", "hi": "[ओलंपियाड] 3^263 को अभाज्य 5 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "2", "hi": "2"}, {"en": "4", "hi": "4"}, {"en": "0", "hi": "0"}, {"en": "3", "hi": "3"}]}, {"id": "maths-applications-of-integrals_Q100", "difficulty": "hard", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 7 dividing (22^49 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (22^49 − 1) को विभाजित करने वाली 7 की अधिकतम घात है:"}, "options": [{"en": "3", "hi": "3"}, {"en": "4", "hi": "4"}, {"en": "5", "hi": "5"}, {"en": "2", "hi": "2"}]}, {"id": "maths-applications-of-integrals_Q101", "difficulty": "hard", "question": {"en": "[JEE Main] Number of ways to choose 3 objects from 15 distinct items is:", "hi": "[JEE Main] 15 भिन्न वस्तुओं में से 3 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "2730", "hi": "2730"}, {"en": "455", "hi": "455"}, {"en": "452", "hi": "452"}, {"en": "470", "hi": "470"}]}, {"id": "maths-applications-of-integrals_Q102", "difficulty": "hard", "question": {"en": "[JEE Adv] If |z − (-3 + 0i)| ≤ 4, maximum value of |z − (-6 + -10i)| is:", "hi": "[JEE Adv] यदि |z − (-3 + 0i)| ≤ 4 हो, तो |z − (-6 + -10i)| का अधिकतम मान है:"}, "options": [{"en": "10.44", "hi": "10.44"}, {"en": "17.44", "hi": "17.44"}, {"en": "14.44", "hi": "14.44"}, {"en": "6.44", "hi": "6.44"}]}, {"id": "maths-applications-of-integrals_Q103", "difficulty": "hard", "question": {"en": "[Olympiad] Find the remainder when 12^470 is divided by prime 13:", "hi": "[ओलंपियाड] 12^470 को अभाज्य 13 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "1", "hi": "1"}, {"en": "2", "hi": "2"}, {"en": "4", "hi": "4"}, {"en": "3", "hi": "3"}]}, {"id": "maths-applications-of-integrals_Q104", "difficulty": "hard", "question": {"en": "[JEE Main] For parabola y² = 24x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 24x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "12, (6, 0)", "hi": "12, (6, 0)"}, {"en": "24, (0, 6)", "hi": "24, (0, 6)"}, {"en": "24, (6, 0)", "hi": "24, (6, 0)"}, {"en": "6, (24, 0)", "hi": "6, (24, 0)"}]}, {"id": "maths-applications-of-integrals_Q105", "difficulty": "hard", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 5 dividing (6^125 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (6^125 − 1) को विभाजित करने वाली 5 की अधिकतम घात है:"}, "options": [{"en": "6", "hi": "6"}, {"en": "5", "hi": "5"}, {"en": "3", "hi": "3"}, {"en": "4", "hi": "4"}]}, {"id": "maths-applications-of-integrals_Q106", "difficulty": "hard", "question": {"en": "[JEE Main] Number of ways to choose 3 objects from 8 distinct items is:", "hi": "[JEE Main] 8 भिन्न वस्तुओं में से 3 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "56", "hi": "56"}, {"en": "53", "hi": "53"}, {"en": "64", "hi": "64"}, {"en": "336", "hi": "336"}]}, {"id": "maths-applications-of-integrals_Q107", "difficulty": "hard", "question": {"en": "[JEE Adv] If |z − (-8 + -9i)| ≤ 3, maximum value of |z − (3 + 12i)| is:", "hi": "[JEE Adv] यदि |z − (-8 + -9i)| ≤ 3 हो, तो |z − (3 + 12i)| का अधिकतम मान है:"}, "options": [{"en": "20.71", "hi": "20.71"}, {"en": "26.71", "hi": "26.71"}, {"en": "23.71", "hi": "23.71"}, {"en": "29.71", "hi": "29.71"}]}, {"id": "maths-applications-of-integrals_Q108", "difficulty": "hard", "question": {"en": "[Olympiad] Find the remainder when 10^726 is divided by prime 19:", "hi": "[ओलंपियाड] 10^726 को अभाज्य 19 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "13", "hi": "13"}, {"en": "14", "hi": "14"}, {"en": "12", "hi": "12"}, {"en": "11", "hi": "11"}]}, {"id": "maths-applications-of-integrals_Q109", "difficulty": "hard", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 11 dividing (45^11 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (45^11 − 1) को विभाजित करने वाली 11 की अधिकतम घात है:"}, "options": [{"en": "2", "hi": "2"}, {"en": "3", "hi": "3"}, {"en": "1", "hi": "1"}, {"en": "4", "hi": "4"}]}, {"id": "maths-applications-of-integrals_Q110", "difficulty": "hard", "question": {"en": "[JEE Main] Number of ways to choose 6 objects from 12 distinct items is:", "hi": "[JEE Main] 12 भिन्न वस्तुओं में से 6 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "924", "hi": "924"}, {"en": "918", "hi": "918"}, {"en": "936", "hi": "936"}, {"en": "665280", "hi": "665280"}]}, {"id": "maths-applications-of-integrals_Q111", "difficulty": "hard", "question": {"en": "[JEE Adv] If |z − (9 + -11i)| ≤ 3, maximum value of |z − (12 + -10i)| is:", "hi": "[JEE Adv] यदि |z − (9 + -11i)| ≤ 3 हो, तो |z − (12 + -10i)| का अधिकतम मान है:"}, "options": [{"en": "3.16", "hi": "3.16"}, {"en": "0.16", "hi": "0.16"}, {"en": "6.16", "hi": "6.16"}, {"en": "9.16", "hi": "9.16"}]}, {"id": "maths-applications-of-integrals_Q112", "difficulty": "hard", "question": {"en": "[Olympiad] Find the remainder when 2^153 is divided by prime 13:", "hi": "[ओलंपियाड] 2^153 को अभाज्य 13 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "6", "hi": "6"}, {"en": "5", "hi": "5"}, {"en": "7", "hi": "7"}, {"en": "8", "hi": "8"}]}, {"id": "maths-applications-of-integrals_Q113", "difficulty": "hard", "question": {"en": "[JEE Adv] Evaluate lim(x→0) [tan(19x) − sin(19x)] / x³:", "hi": "[JEE Adv] lim(x→0) [tan(19x) − sin(19x)] / x³ का मान है:"}, "options": [{"en": "6859", "hi": "6859"}, {"en": "9.5", "hi": "9.5"}, {"en": "3429.5", "hi": "3429.5"}, {"en": "1143.17", "hi": "1143.17"}]}, {"id": "maths-applications-of-integrals_Q114", "difficulty": "hard", "question": {"en": "[JEE Main] Number of ways to choose 6 objects from 9 distinct items is:", "hi": "[JEE Main] 9 भिन्न वस्तुओं में से 6 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "84", "hi": "84"}, {"en": "78", "hi": "78"}, {"en": "93", "hi": "93"}, {"en": "60480", "hi": "60480"}]}, {"id": "maths-applications-of-integrals_Q115", "difficulty": "hard", "question": {"en": "[JEE Adv] If |z − (0 + 0i)| ≤ 4, maximum value of |z − (-6 + -7i)| is:", "hi": "[JEE Adv] यदि |z − (0 + 0i)| ≤ 4 हो, तो |z − (-6 + -7i)| का अधिकतम मान है:"}, "options": [{"en": "13.22", "hi": "13.22"}, {"en": "5.22", "hi": "5.22"}, {"en": "9.22", "hi": "9.22"}, {"en": "16.22", "hi": "16.22"}]}, {"id": "maths-applications-of-integrals_Q116", "difficulty": "hard", "question": {"en": "[Olympiad] Find the remainder when 11^1100 is divided by prime 19:", "hi": "[ओलंपियाड] 11^1100 को अभाज्य 19 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "9", "hi": "9"}, {"en": "7", "hi": "7"}, {"en": "8", "hi": "8"}, {"en": "10", "hi": "10"}]}, {"id": "maths-applications-of-integrals_Q117", "difficulty": "hard", "question": {"en": "[JEE Adv] Evaluate lim(x→0) [tan(16x) − sin(16x)] / x³:", "hi": "[JEE Adv] lim(x→0) [tan(16x) − sin(16x)] / x³ का मान है:"}, "options": [{"en": "682.67", "hi": "682.67"}, {"en": "2048.0", "hi": "2048.0"}, {"en": "4096", "hi": "4096"}, {"en": "8.0", "hi": "8.0"}]}, {"id": "maths-applications-of-integrals_Q118", "difficulty": "hard", "question": {"en": "[JEE Main] For parabola y² = 12x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 12x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "6, (3, 0)", "hi": "6, (3, 0)"}, {"en": "3, (12, 0)", "hi": "3, (12, 0)"}, {"en": "12, (0, 3)", "hi": "12, (0, 3)"}, {"en": "12, (3, 0)", "hi": "12, (3, 0)"}]}, {"id": "maths-applications-of-integrals_Q119", "difficulty": "hard", "question": {"en": "[JEE Main] Number of ways to choose 3 objects from 9 distinct items is:", "hi": "[JEE Main] 9 भिन्न वस्तुओं में से 3 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "93", "hi": "93"}, {"en": "504", "hi": "504"}, {"en": "84", "hi": "84"}, {"en": "81", "hi": "81"}]}, {"id": "maths-applications-of-integrals_Q120", "difficulty": "hard", "question": {"en": "[JEE Adv] If |z − (-8 + 11i)| ≤ 1, maximum value of |z − (6 + -9i)| is:", "hi": "[JEE Adv] यदि |z − (-8 + 11i)| ≤ 1 हो, तो |z − (6 + -9i)| का अधिकतम मान है:"}, "options": [{"en": "24.41", "hi": "24.41"}, {"en": "25.41", "hi": "25.41"}, {"en": "23.41", "hi": "23.41"}, {"en": "28.41", "hi": "28.41"}]}, {"id": "maths-applications-of-integrals_Q121", "difficulty": "hard", "question": {"en": "[Olympiad] Find the remainder when 4^267 is divided by prime 5:", "hi": "[ओलंपियाड] 4^267 को अभाज्य 5 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "4", "hi": "4"}, {"en": "0", "hi": "0"}, {"en": "1", "hi": "1"}, {"en": "2", "hi": "2"}]}, {"id": "maths-applications-of-integrals_Q122", "difficulty": "hard", "question": {"en": "[JEE Main] Number of ways to choose 4 objects from 11 distinct items is:", "hi": "[JEE Main] 11 भिन्न वस्तुओं में से 4 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "330", "hi": "330"}, {"en": "341", "hi": "341"}, {"en": "7920", "hi": "7920"}, {"en": "326", "hi": "326"}]}, {"id": "maths-applications-of-integrals_Q123", "difficulty": "hard", "question": {"en": "[JEE Adv] If |z − (-2 + 4i)| ≤ 2, maximum value of |z − (-7 + 5i)| is:", "hi": "[JEE Adv] यदि |z − (-2 + 4i)| ≤ 2 हो, तो |z − (-7 + 5i)| का अधिकतम मान है:"}, "options": [{"en": "5.1", "hi": "5.1"}, {"en": "3.1", "hi": "3.1"}, {"en": "10.1", "hi": "10.1"}, {"en": "7.1", "hi": "7.1"}]}, {"id": "maths-applications-of-integrals_Q124", "difficulty": "hard", "question": {"en": "[Olympiad] Find the remainder when 3^34 is divided by prime 7:", "hi": "[ओलंपियाड] 3^34 को अभाज्य 7 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "0", "hi": "0"}, {"en": "6", "hi": "6"}, {"en": "5", "hi": "5"}, {"en": "4", "hi": "4"}]}, {"id": "maths-applications-of-integrals_Q125", "difficulty": "hard", "question": {"en": "[JEE Main] For parabola y² = 164x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 164x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "41, (164, 0)", "hi": "41, (164, 0)"}, {"en": "82, (41, 0)", "hi": "82, (41, 0)"}, {"en": "164, (41, 0)", "hi": "164, (41, 0)"}, {"en": "164, (0, 41)", "hi": "164, (0, 41)"}]}, {"id": "maths-applications-of-integrals_Q126", "difficulty": "hard", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 3 dividing (7^81 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (7^81 − 1) को विभाजित करने वाली 3 की अधिकतम घात है:"}, "options": [{"en": "4", "hi": "4"}, {"en": "5", "hi": "5"}, {"en": "6", "hi": "6"}, {"en": "7", "hi": "7"}]}, {"id": "maths-applications-of-integrals_Q127", "difficulty": "hard", "question": {"en": "[JEE Main] Number of ways to choose 4 objects from 12 distinct items is:", "hi": "[JEE Main] 12 भिन्न वस्तुओं में से 4 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "507", "hi": "507"}, {"en": "495", "hi": "495"}, {"en": "491", "hi": "491"}, {"en": "11880", "hi": "11880"}]}, {"id": "maths-applications-of-integrals_Q128", "difficulty": "hard", "question": {"en": "[JEE Adv] If |z − (10 + 5i)| ≤ 5, maximum value of |z − (1 + 4i)| is:", "hi": "[JEE Adv] यदि |z − (10 + 5i)| ≤ 5 हो, तो |z − (1 + 4i)| का अधिकतम मान है:"}, "options": [{"en": "14.06", "hi": "14.06"}, {"en": "4.06", "hi": "4.06"}, {"en": "17.06", "hi": "17.06"}, {"en": "9.06", "hi": "9.06"}]}, {"id": "maths-applications-of-integrals_Q129", "difficulty": "hard", "question": {"en": "[Olympiad] Find the remainder when 17^978 is divided by prime 19:", "hi": "[ओलंपियाड] 17^978 को अभाज्य 19 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "9", "hi": "9"}, {"en": "8", "hi": "8"}, {"en": "7", "hi": "7"}, {"en": "10", "hi": "10"}]}, {"id": "maths-applications-of-integrals_Q130", "difficulty": "hard", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 11 dividing (12^121 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (12^121 − 1) को विभाजित करने वाली 11 की अधिकतम घात है:"}, "options": [{"en": "2", "hi": "2"}, {"en": "4", "hi": "4"}, {"en": "5", "hi": "5"}, {"en": "3", "hi": "3"}]}, {"id": "maths-applications-of-integrals_Q131", "difficulty": "hard", "question": {"en": "[JEE Main] Number of ways to choose 2 objects from 13 distinct items is:", "hi": "[JEE Main] 13 भिन्न वस्तुओं में से 2 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "76", "hi": "76"}, {"en": "91", "hi": "91"}, {"en": "78", "hi": "78"}, {"en": "156", "hi": "156"}]}, {"id": "maths-applications-of-integrals_Q132", "difficulty": "hard", "question": {"en": "[JEE Adv] If |z − (1 + 11i)| ≤ 4, maximum value of |z − (-6 + 10i)| is:", "hi": "[JEE Adv] यदि |z − (1 + 11i)| ≤ 4 हो, तो |z − (-6 + 10i)| का अधिकतम मान है:"}, "options": [{"en": "3.07", "hi": "3.07"}, {"en": "7.07", "hi": "7.07"}, {"en": "11.07", "hi": "11.07"}, {"en": "14.07", "hi": "14.07"}]}, {"id": "maths-applications-of-integrals_Q133", "difficulty": "hard", "question": {"en": "[Olympiad] Find the remainder when 8^457 is divided by prime 11:", "hi": "[ओलंपियाड] 8^457 को अभाज्य 11 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "3", "hi": "3"}, {"en": "5", "hi": "5"}, {"en": "2", "hi": "2"}, {"en": "4", "hi": "4"}]}, {"id": "maths-applications-of-integrals_Q134", "difficulty": "hard", "question": {"en": "[JEE Adv] Evaluate lim(x→0) [tan(18x) − sin(18x)] / x³:", "hi": "[JEE Adv] lim(x→0) [tan(18x) − sin(18x)] / x³ का मान है:"}, "options": [{"en": "972.0", "hi": "972.0"}, {"en": "5832", "hi": "5832"}, {"en": "9.0", "hi": "9.0"}, {"en": "2916.0", "hi": "2916.0"}]}, {"id": "maths-applications-of-integrals_Q135", "difficulty": "hard", "question": {"en": "[JEE Main] For parabola y² = 48x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 48x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "48, (0, 12)", "hi": "48, (0, 12)"}, {"en": "24, (12, 0)", "hi": "24, (12, 0)"}, {"en": "48, (12, 0)", "hi": "48, (12, 0)"}, {"en": "12, (48, 0)", "hi": "12, (48, 0)"}]}, {"id": "maths-applications-of-integrals_Q136", "difficulty": "hard", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 7 dividing (15^2401 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (15^2401 − 1) को विभाजित करने वाली 7 की अधिकतम घात है:"}, "options": [{"en": "5", "hi": "5"}, {"en": "6", "hi": "6"}, {"en": "7", "hi": "7"}, {"en": "4", "hi": "4"}]}, {"id": "maths-applications-of-integrals_Q137", "difficulty": "hard", "question": {"en": "[JEE Main] Number of ways to choose 6 objects from 16 distinct items is:", "hi": "[JEE Main] 16 भिन्न वस्तुओं में से 6 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "8024", "hi": "8024"}, {"en": "5765760", "hi": "5765760"}, {"en": "8002", "hi": "8002"}, {"en": "8008", "hi": "8008"}]}, {"id": "maths-applications-of-integrals_Q138", "difficulty": "hard", "question": {"en": "[JEE Adv] If |z − (-5 + 10i)| ≤ 3, maximum value of |z − (-5 + 0i)| is:", "hi": "[JEE Adv] यदि |z − (-5 + 10i)| ≤ 3 हो, तो |z − (-5 + 0i)| का अधिकतम मान है:"}, "options": [{"en": "10.0", "hi": "10.0"}, {"en": "13.0", "hi": "13.0"}, {"en": "16.0", "hi": "16.0"}, {"en": "7.0", "hi": "7.0"}]}, {"id": "maths-applications-of-integrals_Q139", "difficulty": "hard", "question": {"en": "[Olympiad] Find the remainder when 3^227 is divided by prime 5:", "hi": "[ओलंपियाड] 3^227 को अभाज्य 5 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "0", "hi": "0"}, {"en": "3", "hi": "3"}, {"en": "2", "hi": "2"}, {"en": "4", "hi": "4"}]}, {"id": "maths-applications-of-integrals_Q140", "difficulty": "hard", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 7 dividing (36^2401 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (36^2401 − 1) को विभाजित करने वाली 7 की अधिकतम घात है:"}, "options": [{"en": "4", "hi": "4"}, {"en": "6", "hi": "6"}, {"en": "5", "hi": "5"}, {"en": "7", "hi": "7"}]}, {"id": "maths-applications-of-integrals_Q141", "difficulty": "hard", "question": {"en": "[JEE Adv] If |z − (10 + 11i)| ≤ 5, maximum value of |z − (-2 + 11i)| is:", "hi": "[JEE Adv] यदि |z − (10 + 11i)| ≤ 5 हो, तो |z − (-2 + 11i)| का अधिकतम मान है:"}, "options": [{"en": "17.0", "hi": "17.0"}, {"en": "20.0", "hi": "20.0"}, {"en": "7.0", "hi": "7.0"}, {"en": "12.0", "hi": "12.0"}]}, {"id": "maths-applications-of-integrals_Q142", "difficulty": "hard", "question": {"en": "[Olympiad] Find the remainder when 4^417 is divided by prime 11:", "hi": "[ओलंपियाड] 4^417 को अभाज्य 11 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "7", "hi": "7"}, {"en": "8", "hi": "8"}, {"en": "6", "hi": "6"}, {"en": "5", "hi": "5"}]}, {"id": "maths-applications-of-integrals_Q143", "difficulty": "hard", "question": {"en": "[JEE Adv] Evaluate lim(x→0) [tan(21x) − sin(21x)] / x³:", "hi": "[JEE Adv] lim(x→0) [tan(21x) − sin(21x)] / x³ का मान है:"}, "options": [{"en": "9261", "hi": "9261"}, {"en": "4630.5", "hi": "4630.5"}, {"en": "1543.5", "hi": "1543.5"}, {"en": "10.5", "hi": "10.5"}]}, {"id": "maths-applications-of-integrals_Q144", "difficulty": "hard", "question": {"en": "[JEE Main] For parabola y² = 120x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 120x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "120, (0, 30)", "hi": "120, (0, 30)"}, {"en": "30, (120, 0)", "hi": "30, (120, 0)"}, {"en": "120, (30, 0)", "hi": "120, (30, 0)"}, {"en": "60, (30, 0)", "hi": "60, (30, 0)"}]}, {"id": "maths-applications-of-integrals_Q145", "difficulty": "hard", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 7 dividing (29^343 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (29^343 − 1) को विभाजित करने वाली 7 की अधिकतम घात है:"}, "options": [{"en": "3", "hi": "3"}, {"en": "6", "hi": "6"}, {"en": "5", "hi": "5"}, {"en": "4", "hi": "4"}]}, {"id": "maths-applications-of-integrals_Q146", "difficulty": "hard", "question": {"en": "[JEE Adv] If |z − (8 + -4i)| ≤ 2, maximum value of |z − (0 + 7i)| is:", "hi": "[JEE Adv] यदि |z − (8 + -4i)| ≤ 2 हो, तो |z − (0 + 7i)| का अधिकतम मान है:"}, "options": [{"en": "15.6", "hi": "15.6"}, {"en": "11.6", "hi": "11.6"}, {"en": "18.6", "hi": "18.6"}, {"en": "13.6", "hi": "13.6"}]}, {"id": "maths-applications-of-integrals_Q147", "difficulty": "hard", "question": {"en": "[Olympiad] Find the remainder when 5^295 is divided by prime 7:", "hi": "[ओलंपियाड] 5^295 को अभाज्य 7 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "0", "hi": "0"}, {"en": "5", "hi": "5"}, {"en": "1", "hi": "1"}, {"en": "6", "hi": "6"}]}, {"id": "maths-applications-of-integrals_Q148", "difficulty": "hard", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 3 dividing (4^27 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (4^27 − 1) को विभाजित करने वाली 3 की अधिकतम घात है:"}, "options": [{"en": "5", "hi": "5"}, {"en": "3", "hi": "3"}, {"en": "4", "hi": "4"}, {"en": "6", "hi": "6"}]}, {"id": "maths-applications-of-integrals_Q149", "difficulty": "hard", "question": {"en": "[JEE Main] Number of ways to choose 7 objects from 13 distinct items is:", "hi": "[JEE Main] 13 भिन्न वस्तुओं में से 7 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "1716", "hi": "1716"}, {"en": "1709", "hi": "1709"}, {"en": "1729", "hi": "1729"}, {"en": "8648640", "hi": "8648640"}]}, {"id": "maths-applications-of-integrals_Q150", "difficulty": "hard", "question": {"en": "[JEE Adv] If |z − (-12 + -3i)| ≤ 2, maximum value of |z − (-7 + -9i)| is:", "hi": "[JEE Adv] यदि |z − (-12 + -3i)| ≤ 2 हो, तो |z − (-7 + -9i)| का अधिकतम मान है:"}, "options": [{"en": "9.81", "hi": "9.81"}, {"en": "12.81", "hi": "12.81"}, {"en": "5.81", "hi": "5.81"}, {"en": "7.81", "hi": "7.81"}]}, {"id": "maths-applications-of-integrals_Q151", "difficulty": "hard", "question": {"en": "[Olympiad] Find the remainder when 5^393 is divided by prime 7:", "hi": "[ओलंपियाड] 5^393 को अभाज्य 7 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "0", "hi": "0"}, {"en": "2", "hi": "2"}, {"en": "6", "hi": "6"}, {"en": "1", "hi": "1"}]}, {"id": "maths-applications-of-integrals_Q152", "difficulty": "hard", "question": {"en": "[JEE Main] For parabola y² = 132x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 132x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "132, (33, 0)", "hi": "132, (33, 0)"}, {"en": "132, (0, 33)", "hi": "132, (0, 33)"}, {"en": "66, (33, 0)", "hi": "66, (33, 0)"}, {"en": "33, (132, 0)", "hi": "33, (132, 0)"}]}, {"id": "maths-applications-of-integrals_Q153", "difficulty": "hard", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 7 dividing (8^49 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (8^49 − 1) को विभाजित करने वाली 7 की अधिकतम घात है:"}, "options": [{"en": "3", "hi": "3"}, {"en": "5", "hi": "5"}, {"en": "4", "hi": "4"}, {"en": "2", "hi": "2"}]}, {"id": "maths-applications-of-integrals_Q154", "difficulty": "hard", "question": {"en": "[JEE Main] Number of ways to choose 4 objects from 14 distinct items is:", "hi": "[JEE Main] 14 भिन्न वस्तुओं में से 4 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "1001", "hi": "1001"}, {"en": "1015", "hi": "1015"}, {"en": "997", "hi": "997"}, {"en": "24024", "hi": "24024"}]}, {"id": "maths-applications-of-integrals_Q155", "difficulty": "hard", "question": {"en": "[JEE Adv] If |z − (-9 + 7i)| ≤ 3, maximum value of |z − (-9 + -1i)| is:", "hi": "[JEE Adv] यदि |z − (-9 + 7i)| ≤ 3 हो, तो |z − (-9 + -1i)| का अधिकतम मान है:"}, "options": [{"en": "14.0", "hi": "14.0"}, {"en": "8.0", "hi": "8.0"}, {"en": "5.0", "hi": "5.0"}, {"en": "11.0", "hi": "11.0"}]}, {"id": "maths-applications-of-integrals_Q156", "difficulty": "hard", "question": {"en": "[Olympiad] Find the remainder when 9^777 is divided by prime 19:", "hi": "[ओलंपियाड] 9^777 को अभाज्य 19 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "9", "hi": "9"}, {"en": "8", "hi": "8"}, {"en": "7", "hi": "7"}, {"en": "10", "hi": "10"}]}, {"id": "maths-applications-of-integrals_Q157", "difficulty": "hard", "question": {"en": "[JEE Adv] Evaluate lim(x→0) [tan(17x) − sin(17x)] / x³:", "hi": "[JEE Adv] lim(x→0) [tan(17x) − sin(17x)] / x³ का मान है:"}, "options": [{"en": "818.83", "hi": "818.83"}, {"en": "8.5", "hi": "8.5"}, {"en": "4913", "hi": "4913"}, {"en": "2456.5", "hi": "2456.5"}]}, {"id": "maths-applications-of-integrals_Q158", "difficulty": "hard", "question": {"en": "[JEE Main] For parabola y² = 136x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 136x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "34, (136, 0)", "hi": "34, (136, 0)"}, {"en": "136, (0, 34)", "hi": "136, (0, 34)"}, {"en": "68, (34, 0)", "hi": "68, (34, 0)"}, {"en": "136, (34, 0)", "hi": "136, (34, 0)"}]}, {"id": "maths-applications-of-integrals_Q159", "difficulty": "hard", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 11 dividing (56^121 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (56^121 − 1) को विभाजित करने वाली 11 की अधिकतम घात है:"}, "options": [{"en": "2", "hi": "2"}, {"en": "3", "hi": "3"}, {"en": "4", "hi": "4"}, {"en": "5", "hi": "5"}]}, {"id": "maths-applications-of-integrals_Q160", "difficulty": "hard", "question": {"en": "[JEE Adv] If |z − (-10 + 7i)| ≤ 6, maximum value of |z − (12 + 2i)| is:", "hi": "[JEE Adv] यदि |z − (-10 + 7i)| ≤ 6 हो, तो |z − (12 + 2i)| का अधिकतम मान है:"}, "options": [{"en": "31.56", "hi": "31.56"}, {"en": "16.56", "hi": "16.56"}, {"en": "28.56", "hi": "28.56"}, {"en": "22.56", "hi": "22.56"}]}, {"id": "maths-applications-of-integrals_Q161", "difficulty": "hard", "question": {"en": "[Olympiad] Find the remainder when 3^616 is divided by prime 13:", "hi": "[ओलंपियाड] 3^616 को अभाज्य 13 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "4", "hi": "4"}, {"en": "5", "hi": "5"}, {"en": "3", "hi": "3"}, {"en": "6", "hi": "6"}]}, {"id": "maths-applications-of-integrals_Q162", "difficulty": "hard", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 11 dividing (45^14641 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (45^14641 − 1) को विभाजित करने वाली 11 की अधिकतम घात है:"}, "options": [{"en": "5", "hi": "5"}, {"en": "6", "hi": "6"}, {"en": "7", "hi": "7"}, {"en": "4", "hi": "4"}]}, {"id": "maths-applications-of-integrals_Q163", "difficulty": "hard", "question": {"en": "[JEE Adv] If |z − (0 + 4i)| ≤ 1, maximum value of |z − (-12 + 9i)| is:", "hi": "[JEE Adv] यदि |z − (0 + 4i)| ≤ 1 हो, तो |z − (-12 + 9i)| का अधिकतम मान है:"}, "options": [{"en": "13.0", "hi": "13.0"}, {"en": "14.0", "hi": "14.0"}, {"en": "12.0", "hi": "12.0"}, {"en": "17.0", "hi": "17.0"}]}, {"id": "maths-applications-of-integrals_Q164", "difficulty": "hard", "question": {"en": "[Olympiad] Find the remainder when 4^269 is divided by prime 17:", "hi": "[ओलंपियाड] 4^269 को अभाज्य 17 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "6", "hi": "6"}, {"en": "5", "hi": "5"}, {"en": "4", "hi": "4"}, {"en": "7", "hi": "7"}]}, {"id": "maths-applications-of-integrals_Q165", "difficulty": "hard", "question": {"en": "[JEE Main] For parabola y² = 96x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 96x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "96, (0, 24)", "hi": "96, (0, 24)"}, {"en": "48, (24, 0)", "hi": "48, (24, 0)"}, {"en": "96, (24, 0)", "hi": "96, (24, 0)"}, {"en": "24, (96, 0)", "hi": "24, (96, 0)"}]}, {"id": "maths-applications-of-integrals_Q166", "difficulty": "hard", "question": {"en": "[JEE Main] Number of ways to choose 7 objects from 14 distinct items is:", "hi": "[JEE Main] 14 भिन्न वस्तुओं में से 7 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "3446", "hi": "3446"}, {"en": "17297280", "hi": "17297280"}, {"en": "3425", "hi": "3425"}, {"en": "3432", "hi": "3432"}]}, {"id": "maths-applications-of-integrals_Q167", "difficulty": "hard", "question": {"en": "[JEE Adv] If |z − (9 + -6i)| ≤ 1, maximum value of |z − (-4 + 11i)| is:", "hi": "[JEE Adv] यदि |z − (9 + -6i)| ≤ 1 हो, तो |z − (-4 + 11i)| का अधिकतम मान है:"}, "options": [{"en": "22.4", "hi": "22.4"}, {"en": "25.4", "hi": "25.4"}, {"en": "21.4", "hi": "21.4"}, {"en": "20.4", "hi": "20.4"}]}, {"id": "maths-applications-of-integrals_Q168", "difficulty": "hard", "question": {"en": "[Olympiad] Find the remainder when 4^742 is divided by prime 11:", "hi": "[ओलंपियाड] 4^742 को अभाज्य 11 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "8", "hi": "8"}, {"en": "5", "hi": "5"}, {"en": "7", "hi": "7"}, {"en": "6", "hi": "6"}]}, {"id": "maths-applications-of-integrals_Q169", "difficulty": "hard", "question": {"en": "[JEE Adv] Evaluate lim(x→0) [tan(22x) − sin(22x)] / x³:", "hi": "[JEE Adv] lim(x→0) [tan(22x) − sin(22x)] / x³ का मान है:"}, "options": [{"en": "11.0", "hi": "11.0"}, {"en": "1774.67", "hi": "1774.67"}, {"en": "5324.0", "hi": "5324.0"}, {"en": "10648", "hi": "10648"}]}, {"id": "maths-applications-of-integrals_Q170", "difficulty": "hard", "question": {"en": "[JEE Main] For parabola y² = 112x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 112x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "56, (28, 0)", "hi": "56, (28, 0)"}, {"en": "112, (0, 28)", "hi": "112, (0, 28)"}, {"en": "112, (28, 0)", "hi": "112, (28, 0)"}, {"en": "28, (112, 0)", "hi": "28, (112, 0)"}]}, {"id": "maths-applications-of-integrals_Q171", "difficulty": "hard", "question": {"en": "[JEE Main] Number of ways to choose 4 objects from 17 distinct items is:", "hi": "[JEE Main] 17 भिन्न वस्तुओं में से 4 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "2397", "hi": "2397"}, {"en": "2376", "hi": "2376"}, {"en": "57120", "hi": "57120"}, {"en": "2380", "hi": "2380"}]}, {"id": "maths-applications-of-integrals_Q172", "difficulty": "hard", "question": {"en": "[JEE Adv] If |z − (-10 + -5i)| ≤ 5, maximum value of |z − (11 + -11i)| is:", "hi": "[JEE Adv] यदि |z − (-10 + -5i)| ≤ 5 हो, तो |z − (11 + -11i)| का अधिकतम मान है:"}, "options": [{"en": "21.84", "hi": "21.84"}, {"en": "29.84", "hi": "29.84"}, {"en": "26.84", "hi": "26.84"}, {"en": "16.84", "hi": "16.84"}]}, {"id": "maths-applications-of-integrals_Q173", "difficulty": "hard", "question": {"en": "[Olympiad] Find the remainder when 4^552 is divided by prime 19:", "hi": "[ओलंपियाड] 4^552 को अभाज्य 19 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "9", "hi": "9"}, {"en": "7", "hi": "7"}, {"en": "8", "hi": "8"}, {"en": "10", "hi": "10"}]}, {"id": "maths-applications-of-integrals_Q174", "difficulty": "hard", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 3 dividing (13^81 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (13^81 − 1) को विभाजित करने वाली 3 की अधिकतम घात है:"}, "options": [{"en": "6", "hi": "6"}, {"en": "5", "hi": "5"}, {"en": "7", "hi": "7"}, {"en": "4", "hi": "4"}]}, {"id": "maths-applications-of-integrals_Q175", "difficulty": "hard", "question": {"en": "[JEE Main] Number of ways to choose 2 objects from 18 distinct items is:", "hi": "[JEE Main] 18 भिन्न वस्तुओं में से 2 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "153", "hi": "153"}, {"en": "306", "hi": "306"}, {"en": "151", "hi": "151"}, {"en": "171", "hi": "171"}]}, {"id": "maths-applications-of-integrals_Q176", "difficulty": "hard", "question": {"en": "[JEE Adv] If |z − (1 + 6i)| ≤ 3, maximum value of |z − (-2 + 7i)| is:", "hi": "[JEE Adv] यदि |z − (1 + 6i)| ≤ 3 हो, तो |z − (-2 + 7i)| का अधिकतम मान है:"}, "options": [{"en": "6.16", "hi": "6.16"}, {"en": "3.16", "hi": "3.16"}, {"en": "9.16", "hi": "9.16"}, {"en": "0.16", "hi": "0.16"}]}, {"id": "maths-applications-of-integrals_Q177", "difficulty": "hard", "question": {"en": "[Olympiad] Find the remainder when 5^1354 is divided by prime 19:", "hi": "[ओलंपियाड] 5^1354 को अभाज्य 19 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "17", "hi": "17"}, {"en": "18", "hi": "18"}, {"en": "0", "hi": "0"}, {"en": "1", "hi": "1"}]}, {"id": "maths-applications-of-integrals_Q178", "difficulty": "hard", "question": {"en": "[JEE Main] For parabola y² = 100x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 100x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "25, (100, 0)", "hi": "25, (100, 0)"}, {"en": "100, (25, 0)", "hi": "100, (25, 0)"}, {"en": "100, (0, 25)", "hi": "100, (0, 25)"}, {"en": "50, (25, 0)", "hi": "50, (25, 0)"}]}, {"id": "maths-applications-of-integrals_Q179", "difficulty": "hard", "question": {"en": "[JEE Main] Number of ways to choose 5 objects from 7 distinct items is:", "hi": "[JEE Main] 7 भिन्न वस्तुओं में से 5 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "2520", "hi": "2520"}, {"en": "16", "hi": "16"}, {"en": "28", "hi": "28"}, {"en": "21", "hi": "21"}]}, {"id": "maths-applications-of-integrals_Q180", "difficulty": "hard", "question": {"en": "[JEE Adv] If |z − (9 + 2i)| ≤ 1, maximum value of |z − (12 + -1i)| is:", "hi": "[JEE Adv] यदि |z − (9 + 2i)| ≤ 1 हो, तो |z − (12 + -1i)| का अधिकतम मान है:"}, "options": [{"en": "5.24", "hi": "5.24"}, {"en": "8.24", "hi": "8.24"}, {"en": "4.24", "hi": "4.24"}, {"en": "3.24", "hi": "3.24"}]}, {"id": "maths-applications-of-integrals_Q181", "difficulty": "hard", "question": {"en": "[Olympiad] Find the remainder when 2^368 is divided by prime 11:", "hi": "[ओलंपियाड] 2^368 को अभाज्य 11 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "4", "hi": "4"}, {"en": "5", "hi": "5"}, {"en": "3", "hi": "3"}, {"en": "6", "hi": "6"}]}, {"id": "maths-applications-of-integrals_Q182", "difficulty": "hard", "question": {"en": "[JEE Main] For parabola y² = 160x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 160x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "40, (160, 0)", "hi": "40, (160, 0)"}, {"en": "80, (40, 0)", "hi": "80, (40, 0)"}, {"en": "160, (0, 40)", "hi": "160, (0, 40)"}, {"en": "160, (40, 0)", "hi": "160, (40, 0)"}]}, {"id": "maths-applications-of-integrals_Q183", "difficulty": "hard", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 11 dividing (56^1331 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (56^1331 − 1) को विभाजित करने वाली 11 की अधिकतम घात है:"}, "options": [{"en": "3", "hi": "3"}, {"en": "4", "hi": "4"}, {"en": "5", "hi": "5"}, {"en": "6", "hi": "6"}]}, {"id": "maths-applications-of-integrals_Q184", "difficulty": "hard", "question": {"en": "[JEE Main] Number of ways to choose 6 objects from 17 distinct items is:", "hi": "[JEE Main] 17 भिन्न वस्तुओं में से 6 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "12370", "hi": "12370"}, {"en": "12376", "hi": "12376"}, {"en": "8910720", "hi": "8910720"}, {"en": "12393", "hi": "12393"}]}, {"id": "maths-applications-of-integrals_Q185", "difficulty": "hard", "question": {"en": "[JEE Adv] If |z − (-12 + 6i)| ≤ 5, maximum value of |z − (11 + 9i)| is:", "hi": "[JEE Adv] यदि |z − (-12 + 6i)| ≤ 5 हो, तो |z − (11 + 9i)| का अधिकतम मान है:"}, "options": [{"en": "28.19", "hi": "28.19"}, {"en": "23.19", "hi": "23.19"}, {"en": "18.19", "hi": "18.19"}, {"en": "31.19", "hi": "31.19"}]}, {"id": "maths-applications-of-integrals_Q186", "difficulty": "hard", "question": {"en": "[Olympiad] Find the remainder when 4^376 is divided by prime 7:", "hi": "[ओलंपियाड] 4^376 को अभाज्य 7 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "5", "hi": "5"}, {"en": "4", "hi": "4"}, {"en": "0", "hi": "0"}, {"en": "6", "hi": "6"}]}, {"id": "maths-applications-of-integrals_Q187", "difficulty": "hard", "question": {"en": "[JEE Main] For parabola y² = 16x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 16x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "8, (4, 0)", "hi": "8, (4, 0)"}, {"en": "4, (16, 0)", "hi": "4, (16, 0)"}, {"en": "16, (0, 4)", "hi": "16, (0, 4)"}, {"en": "16, (4, 0)", "hi": "16, (4, 0)"}]}, {"id": "maths-applications-of-integrals_Q188", "difficulty": "hard", "question": {"en": "[JEE Adv] If |z − (-8 + -7i)| ≤ 2, maximum value of |z − (-11 + -12i)| is:", "hi": "[JEE Adv] यदि |z − (-8 + -7i)| ≤ 2 हो, तो |z − (-11 + -12i)| का अधिकतम मान है:"}, "options": [{"en": "5.83", "hi": "5.83"}, {"en": "3.83", "hi": "3.83"}, {"en": "7.83", "hi": "7.83"}, {"en": "10.83", "hi": "10.83"}]}, {"id": "maths-applications-of-integrals_Q189", "difficulty": "hard", "question": {"en": "[Olympiad] Find the remainder when 3^299 is divided by prime 5:", "hi": "[ओलंपियाड] 3^299 को अभाज्य 5 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "3", "hi": "3"}, {"en": "2", "hi": "2"}, {"en": "0", "hi": "0"}, {"en": "4", "hi": "4"}]}, {"id": "maths-applications-of-integrals_Q190", "difficulty": "hard", "question": {"en": "[JEE Main] For parabola y² = 88x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 88x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "88, (22, 0)", "hi": "88, (22, 0)"}, {"en": "22, (88, 0)", "hi": "22, (88, 0)"}, {"en": "44, (22, 0)", "hi": "44, (22, 0)"}, {"en": "88, (0, 22)", "hi": "88, (0, 22)"}]}, {"id": "maths-applications-of-integrals_Q191", "difficulty": "hard", "question": {"en": "[JEE Adv] If |z − (7 + 3i)| ≤ 3, maximum value of |z − (-6 + -1i)| is:", "hi": "[JEE Adv] यदि |z − (7 + 3i)| ≤ 3 हो, तो |z − (-6 + -1i)| का अधिकतम मान है:"}, "options": [{"en": "10.6", "hi": "10.6"}, {"en": "19.6", "hi": "19.6"}, {"en": "13.6", "hi": "13.6"}, {"en": "16.6", "hi": "16.6"}]}, {"id": "maths-applications-of-integrals_Q192", "difficulty": "hard", "question": {"en": "[Olympiad] Find the remainder when 10^486 is divided by prime 11:", "hi": "[ओलंपियाड] 10^486 को अभाज्य 11 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "1", "hi": "1"}, {"en": "4", "hi": "4"}, {"en": "3", "hi": "3"}, {"en": "2", "hi": "2"}]}, {"id": "maths-applications-of-integrals_Q193", "difficulty": "hard", "question": {"en": "[JEE Main] Number of ways to choose 7 objects from 11 distinct items is:", "hi": "[JEE Main] 11 भिन्न वस्तुओं में से 7 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "323", "hi": "323"}, {"en": "330", "hi": "330"}, {"en": "341", "hi": "341"}, {"en": "1663200", "hi": "1663200"}]}, {"id": "maths-applications-of-integrals_Q194", "difficulty": "hard", "question": {"en": "[JEE Adv] If |z − (9 + -11i)| ≤ 2, maximum value of |z − (-12 + -2i)| is:", "hi": "[JEE Adv] यदि |z − (9 + -11i)| ≤ 2 हो, तो |z − (-12 + -2i)| का अधिकतम मान है:"}, "options": [{"en": "27.85", "hi": "27.85"}, {"en": "24.85", "hi": "24.85"}, {"en": "22.85", "hi": "22.85"}, {"en": "20.85", "hi": "20.85"}]}, {"id": "maths-applications-of-integrals_Q195", "difficulty": "hard", "question": {"en": "[Olympiad] Find the remainder when 16^331 is divided by prime 17:", "hi": "[ओलंपियाड] 16^331 को अभाज्य 17 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "0", "hi": "0"}, {"en": "1", "hi": "1"}, {"en": "16", "hi": "16"}, {"en": "2", "hi": "2"}]}, {"id": "maths-applications-of-integrals_Q196", "difficulty": "hard", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 5 dividing (11^5 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (11^5 − 1) को विभाजित करने वाली 5 की अधिकतम घात है:"}, "options": [{"en": "3", "hi": "3"}, {"en": "4", "hi": "4"}, {"en": "1", "hi": "1"}, {"en": "2", "hi": "2"}]}, {"id": "maths-applications-of-integrals_Q197", "difficulty": "hard", "question": {"en": "[JEE Adv] If |z − (-4 + -2i)| ≤ 6, maximum value of |z − (-6 + 8i)| is:", "hi": "[JEE Adv] यदि |z − (-4 + -2i)| ≤ 6 हो, तो |z − (-6 + 8i)| का अधिकतम मान है:"}, "options": [{"en": "10.2", "hi": "10.2"}, {"en": "4.2", "hi": "4.2"}, {"en": "16.2", "hi": "16.2"}, {"en": "19.2", "hi": "19.2"}]}, {"id": "maths-applications-of-integrals_Q198", "difficulty": "hard", "question": {"en": "[Olympiad] Find the remainder when 4^1158 is divided by prime 19:", "hi": "[ओलंपियाड] 4^1158 को अभाज्य 19 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "11", "hi": "11"}, {"en": "12", "hi": "12"}, {"en": "14", "hi": "14"}, {"en": "13", "hi": "13"}]}, {"id": "maths-applications-of-integrals_Q199", "difficulty": "hard", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 7 dividing (36^7 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (36^7 − 1) को विभाजित करने वाली 7 की अधिकतम घात है:"}, "options": [{"en": "4", "hi": "4"}, {"en": "2", "hi": "2"}, {"en": "3", "hi": "3"}, {"en": "1", "hi": "1"}]}, {"id": "maths-applications-of-integrals_Q200", "difficulty": "hard", "question": {"en": "[JEE Main] Number of ways to choose 6 objects from 10 distinct items is:", "hi": "[JEE Main] 10 भिन्न वस्तुओं में से 6 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "204", "hi": "204"}, {"en": "220", "hi": "220"}, {"en": "210", "hi": "210"}, {"en": "151200", "hi": "151200"}]}, {"id": "maths-applications-of-integrals_Q201", "difficulty": "hard", "question": {"en": "[JEE Adv] If |z − (8 + -1i)| ≤ 1, maximum value of |z − (-2 + -3i)| is:", "hi": "[JEE Adv] यदि |z − (8 + -1i)| ≤ 1 हो, तो |z − (-2 + -3i)| का अधिकतम मान है:"}, "options": [{"en": "9.2", "hi": "9.2"}, {"en": "11.2", "hi": "11.2"}, {"en": "14.2", "hi": "14.2"}, {"en": "10.2", "hi": "10.2"}]}, {"id": "maths-applications-of-integrals_Q202", "difficulty": "hard", "question": {"en": "[Olympiad] Find the remainder when 11^488 is divided by prime 17:", "hi": "[ओलंपियाड] 11^488 को अभाज्य 17 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "1", "hi": "1"}, {"en": "0", "hi": "0"}, {"en": "16", "hi": "16"}, {"en": "2", "hi": "2"}]}, {"id": "maths-applications-of-integrals_Q203", "difficulty": "hard", "question": {"en": "[JEE Main] For parabola y² = 124x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 124x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "31, (124, 0)", "hi": "31, (124, 0)"}, {"en": "62, (31, 0)", "hi": "62, (31, 0)"}, {"en": "124, (0, 31)", "hi": "124, (0, 31)"}, {"en": "124, (31, 0)", "hi": "124, (31, 0)"}]}, {"id": "maths-applications-of-integrals_Q204", "difficulty": "hard", "question": {"en": "[JEE Adv] If |z − (-2 + -1i)| ≤ 3, maximum value of |z − (-6 + 10i)| is:", "hi": "[JEE Adv] यदि |z − (-2 + -1i)| ≤ 3 हो, तो |z − (-6 + 10i)| का अधिकतम मान है:"}, "options": [{"en": "8.7", "hi": "8.7"}, {"en": "11.7", "hi": "11.7"}, {"en": "14.7", "hi": "14.7"}, {"en": "17.7", "hi": "17.7"}]}, {"id": "maths-applications-of-integrals_Q205", "difficulty": "hard", "question": {"en": "[Olympiad] Find the remainder when 4^263 is divided by prime 7:", "hi": "[ओलंपियाड] 4^263 को अभाज्य 7 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "2", "hi": "2"}, {"en": "4", "hi": "4"}, {"en": "3", "hi": "3"}, {"en": "5", "hi": "5"}]}, {"id": "maths-applications-of-integrals_Q206", "difficulty": "hard", "question": {"en": "[JEE Main] For parabola y² = 68x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 68x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "17, (68, 0)", "hi": "17, (68, 0)"}, {"en": "68, (0, 17)", "hi": "68, (0, 17)"}, {"en": "68, (17, 0)", "hi": "68, (17, 0)"}, {"en": "34, (17, 0)", "hi": "34, (17, 0)"}]}, {"id": "maths-applications-of-integrals_Q207", "difficulty": "hard", "question": {"en": "[JEE Main] Number of ways to choose 6 objects from 15 distinct items is:", "hi": "[JEE Main] 15 भिन्न वस्तुओं में से 6 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "5020", "hi": "5020"}, {"en": "5005", "hi": "5005"}, {"en": "4999", "hi": "4999"}, {"en": "3603600", "hi": "3603600"}]}, {"id": "maths-applications-of-integrals_Q208", "difficulty": "hard", "question": {"en": "[JEE Adv] If |z − (8 + 3i)| ≤ 4, maximum value of |z − (10 + 8i)| is:", "hi": "[JEE Adv] यदि |z − (8 + 3i)| ≤ 4 हो, तो |z − (10 + 8i)| का अधिकतम मान है:"}, "options": [{"en": "9.39", "hi": "9.39"}, {"en": "12.39", "hi": "12.39"}, {"en": "1.39", "hi": "1.39"}, {"en": "5.39", "hi": "5.39"}]}, {"id": "maths-applications-of-integrals_Q209", "difficulty": "hard", "question": {"en": "[Olympiad] Find the remainder when 8^71 is divided by prime 11:", "hi": "[ओलंपियाड] 8^71 को अभाज्य 11 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "0", "hi": "0"}, {"en": "10", "hi": "10"}, {"en": "9", "hi": "9"}, {"en": "8", "hi": "8"}]}, {"id": "maths-applications-of-integrals_Q210", "difficulty": "hard", "question": {"en": "[JEE Main] Number of ways to choose 6 objects from 14 distinct items is:", "hi": "[JEE Main] 14 भिन्न वस्तुओं में से 6 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "3003", "hi": "3003"}, {"en": "3017", "hi": "3017"}, {"en": "2162160", "hi": "2162160"}, {"en": "2997", "hi": "2997"}]}, {"id": "maths-applications-of-integrals_Q211", "difficulty": "olympiad", "question": {"en": "[JEE Adv] If |z − (3 + 0i)| ≤ 6, maximum value of |z − (-3 + 10i)| is:", "hi": "[JEE Adv] यदि |z − (3 + 0i)| ≤ 6 हो, तो |z − (-3 + 10i)| का अधिकतम मान है:"}, "options": [{"en": "20.66", "hi": "20.66"}, {"en": "5.66", "hi": "5.66"}, {"en": "11.66", "hi": "11.66"}, {"en": "17.66", "hi": "17.66"}]}, {"id": "maths-applications-of-integrals_Q212", "difficulty": "olympiad", "question": {"en": "[Olympiad] Find the remainder when 4^431 is divided by prime 7:", "hi": "[ओलंपियाड] 4^431 को अभाज्य 7 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "5", "hi": "5"}, {"en": "3", "hi": "3"}, {"en": "4", "hi": "4"}, {"en": "2", "hi": "2"}]}, {"id": "maths-applications-of-integrals_Q213", "difficulty": "olympiad", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 5 dividing (11^125 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (11^125 − 1) को विभाजित करने वाली 5 की अधिकतम घात है:"}, "options": [{"en": "4", "hi": "4"}, {"en": "5", "hi": "5"}, {"en": "3", "hi": "3"}, {"en": "6", "hi": "6"}]}, {"id": "maths-applications-of-integrals_Q214", "difficulty": "olympiad", "question": {"en": "[JEE Main] Number of ways to choose 3 objects from 17 distinct items is:", "hi": "[JEE Main] 17 भिन्न वस्तुओं में से 3 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "680", "hi": "680"}, {"en": "677", "hi": "677"}, {"en": "4080", "hi": "4080"}, {"en": "697", "hi": "697"}]}, {"id": "maths-applications-of-integrals_Q215", "difficulty": "olympiad", "question": {"en": "[JEE Adv] If |z − (-8 + -12i)| ≤ 5, maximum value of |z − (7 + -12i)| is:", "hi": "[JEE Adv] यदि |z − (-8 + -12i)| ≤ 5 हो, तो |z − (7 + -12i)| का अधिकतम मान है:"}, "options": [{"en": "20.0", "hi": "20.0"}, {"en": "10.0", "hi": "10.0"}, {"en": "15.0", "hi": "15.0"}, {"en": "23.0", "hi": "23.0"}]}, {"id": "maths-applications-of-integrals_Q216", "difficulty": "olympiad", "question": {"en": "[Olympiad] Find the remainder when 7^315 is divided by prime 11:", "hi": "[ओलंपियाड] 7^315 को अभाज्य 11 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "0", "hi": "0"}, {"en": "10", "hi": "10"}, {"en": "2", "hi": "2"}, {"en": "1", "hi": "1"}]}, {"id": "maths-applications-of-integrals_Q217", "difficulty": "olympiad", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 3 dividing (7^3 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (7^3 − 1) को विभाजित करने वाली 3 की अधिकतम घात है:"}, "options": [{"en": "2", "hi": "2"}, {"en": "1", "hi": "1"}, {"en": "4", "hi": "4"}, {"en": "3", "hi": "3"}]}, {"id": "maths-applications-of-integrals_Q218", "difficulty": "olympiad", "question": {"en": "[JEE Main] Number of ways to choose 3 objects from 18 distinct items is:", "hi": "[JEE Main] 18 भिन्न वस्तुओं में से 3 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "834", "hi": "834"}, {"en": "4896", "hi": "4896"}, {"en": "813", "hi": "813"}, {"en": "816", "hi": "816"}]}, {"id": "maths-applications-of-integrals_Q219", "difficulty": "olympiad", "question": {"en": "[JEE Adv] If |z − (-9 + -1i)| ≤ 5, maximum value of |z − (7 + -6i)| is:", "hi": "[JEE Adv] यदि |z − (-9 + -1i)| ≤ 5 हो, तो |z − (7 + -6i)| का अधिकतम मान है:"}, "options": [{"en": "21.76", "hi": "21.76"}, {"en": "16.76", "hi": "16.76"}, {"en": "11.76", "hi": "11.76"}, {"en": "24.76", "hi": "24.76"}]}, {"id": "maths-applications-of-integrals_Q220", "difficulty": "olympiad", "question": {"en": "[Olympiad] Find the remainder when 3^55 is divided by prime 7:", "hi": "[ओलंपियाड] 3^55 को अभाज्य 7 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "5", "hi": "5"}, {"en": "4", "hi": "4"}, {"en": "6", "hi": "6"}, {"en": "3", "hi": "3"}]}, {"id": "maths-applications-of-integrals_Q221", "difficulty": "olympiad", "question": {"en": "[JEE Main] For parabola y² = 168x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 168x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "168, (42, 0)", "hi": "168, (42, 0)"}, {"en": "168, (0, 42)", "hi": "168, (0, 42)"}, {"en": "42, (168, 0)", "hi": "42, (168, 0)"}, {"en": "84, (42, 0)", "hi": "84, (42, 0)"}]}, {"id": "maths-applications-of-integrals_Q222", "difficulty": "olympiad", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 7 dividing (8^2401 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (8^2401 − 1) को विभाजित करने वाली 7 की अधिकतम घात है:"}, "options": [{"en": "5", "hi": "5"}, {"en": "4", "hi": "4"}, {"en": "6", "hi": "6"}, {"en": "7", "hi": "7"}]}, {"id": "maths-applications-of-integrals_Q223", "difficulty": "olympiad", "question": {"en": "[JEE Main] Number of ways to choose 3 objects from 7 distinct items is:", "hi": "[JEE Main] 7 भिन्न वस्तुओं में से 3 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "210", "hi": "210"}, {"en": "32", "hi": "32"}, {"en": "42", "hi": "42"}, {"en": "35", "hi": "35"}]}, {"id": "maths-applications-of-integrals_Q224", "difficulty": "olympiad", "question": {"en": "[JEE Adv] If |z − (5 + 3i)| ≤ 2, maximum value of |z − (-5 + 7i)| is:", "hi": "[JEE Adv] यदि |z − (5 + 3i)| ≤ 2 हो, तो |z − (-5 + 7i)| का अधिकतम मान है:"}, "options": [{"en": "15.77", "hi": "15.77"}, {"en": "10.77", "hi": "10.77"}, {"en": "12.77", "hi": "12.77"}, {"en": "8.77", "hi": "8.77"}]}, {"id": "maths-applications-of-integrals_Q225", "difficulty": "olympiad", "question": {"en": "[Olympiad] Find the remainder when 4^371 is divided by prime 19:", "hi": "[ओलंपियाड] 4^371 को अभाज्य 19 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "16", "hi": "16"}, {"en": "0", "hi": "0"}, {"en": "17", "hi": "17"}, {"en": "18", "hi": "18"}]}, {"id": "maths-applications-of-integrals_Q226", "difficulty": "olympiad", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 3 dividing (10^81 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (10^81 − 1) को विभाजित करने वाली 3 की अधिकतम घात है:"}, "options": [{"en": "7", "hi": "7"}, {"en": "8", "hi": "8"}, {"en": "6", "hi": "6"}, {"en": "5", "hi": "5"}]}, {"id": "maths-applications-of-integrals_Q227", "difficulty": "olympiad", "question": {"en": "[JEE Adv] If |z − (1 + -6i)| ≤ 4, maximum value of |z − (6 + -7i)| is:", "hi": "[JEE Adv] यदि |z − (1 + -6i)| ≤ 4 हो, तो |z − (6 + -7i)| का अधिकतम मान है:"}, "options": [{"en": "12.1", "hi": "12.1"}, {"en": "1.1", "hi": "1.1"}, {"en": "9.1", "hi": "9.1"}, {"en": "5.1", "hi": "5.1"}]}, {"id": "maths-applications-of-integrals_Q228", "difficulty": "olympiad", "question": {"en": "[Olympiad] Find the remainder when 10^107 is divided by prime 13:", "hi": "[ओलंपियाड] 10^107 को अभाज्य 13 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "7", "hi": "7"}, {"en": "6", "hi": "6"}, {"en": "5", "hi": "5"}, {"en": "4", "hi": "4"}]}, {"id": "maths-applications-of-integrals_Q229", "difficulty": "olympiad", "question": {"en": "[JEE Main] For parabola y² = 60x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 60x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "60, (15, 0)", "hi": "60, (15, 0)"}, {"en": "15, (60, 0)", "hi": "15, (60, 0)"}, {"en": "60, (0, 15)", "hi": "60, (0, 15)"}, {"en": "30, (15, 0)", "hi": "30, (15, 0)"}]}, {"id": "maths-applications-of-integrals_Q230", "difficulty": "olympiad", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 3 dividing (16^81 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (16^81 − 1) को विभाजित करने वाली 3 की अधिकतम घात है:"}, "options": [{"en": "7", "hi": "7"}, {"en": "6", "hi": "6"}, {"en": "4", "hi": "4"}, {"en": "5", "hi": "5"}]}, {"id": "maths-applications-of-integrals_Q231", "difficulty": "olympiad", "question": {"en": "[JEE Adv] If |z − (11 + -4i)| ≤ 6, maximum value of |z − (-3 + 8i)| is:", "hi": "[JEE Adv] यदि |z − (11 + -4i)| ≤ 6 हो, तो |z − (-3 + 8i)| का अधिकतम मान है:"}, "options": [{"en": "12.44", "hi": "12.44"}, {"en": "27.44", "hi": "27.44"}, {"en": "24.44", "hi": "24.44"}, {"en": "18.44", "hi": "18.44"}]}, {"id": "maths-applications-of-integrals_Q232", "difficulty": "olympiad", "question": {"en": "[Olympiad] Find the remainder when 15^1285 is divided by prime 17:", "hi": "[ओलंपियाड] 15^1285 को अभाज्य 17 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "2", "hi": "2"}, {"en": "5", "hi": "5"}, {"en": "3", "hi": "3"}, {"en": "4", "hi": "4"}]}, {"id": "maths-applications-of-integrals_Q233", "difficulty": "olympiad", "question": {"en": "[JEE Adv] If |z − (9 + 0i)| ≤ 6, maximum value of |z − (-4 + 4i)| is:", "hi": "[JEE Adv] यदि |z − (9 + 0i)| ≤ 6 हो, तो |z − (-4 + 4i)| का अधिकतम मान है:"}, "options": [{"en": "13.6", "hi": "13.6"}, {"en": "22.6", "hi": "22.6"}, {"en": "19.6", "hi": "19.6"}, {"en": "7.6", "hi": "7.6"}]}, {"id": "maths-applications-of-integrals_Q234", "difficulty": "olympiad", "question": {"en": "[Olympiad] Find the remainder when 4^65 is divided by prime 5:", "hi": "[ओलंपियाड] 4^65 को अभाज्य 5 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "2", "hi": "2"}, {"en": "1", "hi": "1"}, {"en": "0", "hi": "0"}, {"en": "4", "hi": "4"}]}, {"id": "maths-applications-of-integrals_Q235", "difficulty": "olympiad", "question": {"en": "[JEE Main] Number of ways to choose 7 objects from 17 distinct items is:", "hi": "[JEE Main] 17 भिन्न वस्तुओं में से 7 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "19465", "hi": "19465"}, {"en": "19441", "hi": "19441"}, {"en": "98017920", "hi": "98017920"}, {"en": "19448", "hi": "19448"}]}, {"id": "maths-applications-of-integrals_Q236", "difficulty": "olympiad", "question": {"en": "[JEE Adv] If |z − (12 + -6i)| ≤ 5, maximum value of |z − (9 + 4i)| is:", "hi": "[JEE Adv] यदि |z − (12 + -6i)| ≤ 5 हो, तो |z − (9 + 4i)| का अधिकतम मान है:"}, "options": [{"en": "5.44", "hi": "5.44"}, {"en": "10.44", "hi": "10.44"}, {"en": "15.44", "hi": "15.44"}, {"en": "18.44", "hi": "18.44"}]}, {"id": "maths-applications-of-integrals_Q237", "difficulty": "olympiad", "question": {"en": "[Olympiad] Find the remainder when 3^292 is divided by prime 7:", "hi": "[ओलंपियाड] 3^292 को अभाज्य 7 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "6", "hi": "6"}, {"en": "5", "hi": "5"}, {"en": "0", "hi": "0"}, {"en": "4", "hi": "4"}]}, {"id": "maths-applications-of-integrals_Q238", "difficulty": "olympiad", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 11 dividing (23^11 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (23^11 − 1) को विभाजित करने वाली 11 की अधिकतम घात है:"}, "options": [{"en": "1", "hi": "1"}, {"en": "3", "hi": "3"}, {"en": "4", "hi": "4"}, {"en": "2", "hi": "2"}]}, {"id": "maths-applications-of-integrals_Q239", "difficulty": "olympiad", "question": {"en": "[JEE Main] Number of ways to choose 5 objects from 13 distinct items is:", "hi": "[JEE Main] 13 भिन्न वस्तुओं में से 5 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "154440", "hi": "154440"}, {"en": "1287", "hi": "1287"}, {"en": "1282", "hi": "1282"}, {"en": "1300", "hi": "1300"}]}, {"id": "maths-applications-of-integrals_Q240", "difficulty": "olympiad", "question": {"en": "[JEE Adv] If |z − (2 + -9i)| ≤ 2, maximum value of |z − (-7 + 12i)| is:", "hi": "[JEE Adv] यदि |z − (2 + -9i)| ≤ 2 हो, तो |z − (-7 + 12i)| का अधिकतम मान है:"}, "options": [{"en": "20.85", "hi": "20.85"}, {"en": "27.85", "hi": "27.85"}, {"en": "22.85", "hi": "22.85"}, {"en": "24.85", "hi": "24.85"}]}, {"id": "maths-applications-of-integrals_Q241", "difficulty": "olympiad", "question": {"en": "[Olympiad] Find the remainder when 16^849 is divided by prime 17:", "hi": "[ओलंपियाड] 16^849 को अभाज्य 17 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "16", "hi": "16"}, {"en": "0", "hi": "0"}, {"en": "2", "hi": "2"}, {"en": "1", "hi": "1"}]}, {"id": "maths-applications-of-integrals_Q242", "difficulty": "olympiad", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 7 dividing (22^7 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (22^7 − 1) को विभाजित करने वाली 7 की अधिकतम घात है:"}, "options": [{"en": "4", "hi": "4"}, {"en": "3", "hi": "3"}, {"en": "1", "hi": "1"}, {"en": "2", "hi": "2"}]}, {"id": "maths-applications-of-integrals_Q243", "difficulty": "olympiad", "question": {"en": "[JEE Adv] If |z − (12 + 12i)| ≤ 1, maximum value of |z − (-7 + 9i)| is:", "hi": "[JEE Adv] यदि |z − (12 + 12i)| ≤ 1 हो, तो |z − (-7 + 9i)| का अधिकतम मान है:"}, "options": [{"en": "19.24", "hi": "19.24"}, {"en": "20.24", "hi": "20.24"}, {"en": "18.24", "hi": "18.24"}, {"en": "23.24", "hi": "23.24"}]}, {"id": "maths-applications-of-integrals_Q244", "difficulty": "olympiad", "question": {"en": "[Olympiad] Find the remainder when 2^392 is divided by prime 11:", "hi": "[ओलंपियाड] 2^392 को अभाज्य 11 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "5", "hi": "5"}, {"en": "7", "hi": "7"}, {"en": "6", "hi": "6"}, {"en": "4", "hi": "4"}]}, {"id": "maths-applications-of-integrals_Q245", "difficulty": "olympiad", "question": {"en": "[JEE Main] Number of ways to choose 2 objects from 9 distinct items is:", "hi": "[JEE Main] 9 भिन्न वस्तुओं में से 2 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "36", "hi": "36"}, {"en": "34", "hi": "34"}, {"en": "45", "hi": "45"}, {"en": "72", "hi": "72"}]}, {"id": "maths-applications-of-integrals_Q246", "difficulty": "olympiad", "question": {"en": "[JEE Adv] If |z − (-8 + -2i)| ≤ 4, maximum value of |z − (-5 + 3i)| is:", "hi": "[JEE Adv] यदि |z − (-8 + -2i)| ≤ 4 हो, तो |z − (-5 + 3i)| का अधिकतम मान है:"}, "options": [{"en": "12.83", "hi": "12.83"}, {"en": "5.83", "hi": "5.83"}, {"en": "9.83", "hi": "9.83"}, {"en": "1.83", "hi": "1.83"}]}, {"id": "maths-applications-of-integrals_Q247", "difficulty": "olympiad", "question": {"en": "[Olympiad] Find the remainder when 5^275 is divided by prime 7:", "hi": "[ओलंपियाड] 5^275 को अभाज्य 7 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "6", "hi": "6"}, {"en": "3", "hi": "3"}, {"en": "4", "hi": "4"}, {"en": "5", "hi": "5"}]}, {"id": "maths-applications-of-integrals_Q248", "difficulty": "olympiad", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 3 dividing (16^9 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (16^9 − 1) को विभाजित करने वाली 3 की अधिकतम घात है:"}, "options": [{"en": "4", "hi": "4"}, {"en": "5", "hi": "5"}, {"en": "2", "hi": "2"}, {"en": "3", "hi": "3"}]}, {"id": "maths-applications-of-integrals_Q249", "difficulty": "olympiad", "question": {"en": "[JEE Adv] If |z − (9 + -5i)| ≤ 3, maximum value of |z − (12 + -7i)| is:", "hi": "[JEE Adv] यदि |z − (9 + -5i)| ≤ 3 हो, तो |z − (12 + -7i)| का अधिकतम मान है:"}, "options": [{"en": "6.61", "hi": "6.61"}, {"en": "9.61", "hi": "9.61"}, {"en": "3.61", "hi": "3.61"}, {"en": "0.61", "hi": "0.61"}]}, {"id": "maths-applications-of-integrals_Q250", "difficulty": "olympiad", "question": {"en": "[Olympiad] Find the remainder when 9^204 is divided by prime 11:", "hi": "[ओलंपियाड] 9^204 को अभाज्य 11 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "6", "hi": "6"}, {"en": "5", "hi": "5"}, {"en": "7", "hi": "7"}, {"en": "8", "hi": "8"}]}, {"id": "maths-applications-of-integrals_Q251", "difficulty": "olympiad", "question": {"en": "[JEE Main] For parabola y² = 56x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 56x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "28, (14, 0)", "hi": "28, (14, 0)"}, {"en": "56, (0, 14)", "hi": "56, (0, 14)"}, {"en": "56, (14, 0)", "hi": "56, (14, 0)"}, {"en": "14, (56, 0)", "hi": "14, (56, 0)"}]}, {"id": "maths-applications-of-integrals_Q252", "difficulty": "olympiad", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 7 dividing (15^7 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (15^7 − 1) को विभाजित करने वाली 7 की अधिकतम घात है:"}, "options": [{"en": "4", "hi": "4"}, {"en": "3", "hi": "3"}, {"en": "1", "hi": "1"}, {"en": "2", "hi": "2"}]}, {"id": "maths-applications-of-integrals_Q253", "difficulty": "olympiad", "question": {"en": "[JEE Main] Number of ways to choose 4 objects from 15 distinct items is:", "hi": "[JEE Main] 15 भिन्न वस्तुओं में से 4 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "1380", "hi": "1380"}, {"en": "1365", "hi": "1365"}, {"en": "1361", "hi": "1361"}, {"en": "32760", "hi": "32760"}]}, {"id": "maths-applications-of-integrals_Q254", "difficulty": "olympiad", "question": {"en": "[JEE Adv] If |z − (9 + 7i)| ≤ 1, maximum value of |z − (3 + -11i)| is:", "hi": "[JEE Adv] यदि |z − (9 + 7i)| ≤ 1 हो, तो |z − (3 + -11i)| का अधिकतम मान है:"}, "options": [{"en": "22.97", "hi": "22.97"}, {"en": "18.97", "hi": "18.97"}, {"en": "19.97", "hi": "19.97"}, {"en": "17.97", "hi": "17.97"}]}, {"id": "maths-applications-of-integrals_Q255", "difficulty": "olympiad", "question": {"en": "[Olympiad] Find the remainder when 2^458 is divided by prime 7:", "hi": "[ओलंपियाड] 2^458 को अभाज्य 7 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "6", "hi": "6"}, {"en": "0", "hi": "0"}, {"en": "4", "hi": "4"}, {"en": "5", "hi": "5"}]}, {"id": "maths-applications-of-integrals_Q256", "difficulty": "olympiad", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 5 dividing (11^625 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (11^625 − 1) को विभाजित करने वाली 5 की अधिकतम घात है:"}, "options": [{"en": "6", "hi": "6"}, {"en": "5", "hi": "5"}, {"en": "7", "hi": "7"}, {"en": "4", "hi": "4"}]}, {"id": "maths-applications-of-integrals_Q257", "difficulty": "olympiad", "question": {"en": "[JEE Main] Number of ways to choose 5 objects from 12 distinct items is:", "hi": "[JEE Main] 12 भिन्न वस्तुओं में से 5 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "95040", "hi": "95040"}, {"en": "787", "hi": "787"}, {"en": "804", "hi": "804"}, {"en": "792", "hi": "792"}]}, {"id": "maths-applications-of-integrals_Q258", "difficulty": "olympiad", "question": {"en": "[JEE Adv] If |z − (-3 + 2i)| ≤ 1, maximum value of |z − (-3 + 10i)| is:", "hi": "[JEE Adv] यदि |z − (-3 + 2i)| ≤ 1 हो, तो |z − (-3 + 10i)| का अधिकतम मान है:"}, "options": [{"en": "9.0", "hi": "9.0"}, {"en": "8.0", "hi": "8.0"}, {"en": "12.0", "hi": "12.0"}, {"en": "7.0", "hi": "7.0"}]}, {"id": "maths-applications-of-integrals_Q259", "difficulty": "olympiad", "question": {"en": "[Olympiad] Find the remainder when 5^187 is divided by prime 13:", "hi": "[ओलंपियाड] 5^187 को अभाज्य 13 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "11", "hi": "11"}, {"en": "10", "hi": "10"}, {"en": "8", "hi": "8"}, {"en": "9", "hi": "9"}]}, {"id": "maths-applications-of-integrals_Q260", "difficulty": "olympiad", "question": {"en": "[JEE Main] For parabola y² = 8x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 8x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "4, (2, 0)", "hi": "4, (2, 0)"}, {"en": "2, (8, 0)", "hi": "2, (8, 0)"}, {"en": "8, (2, 0)", "hi": "8, (2, 0)"}, {"en": "8, (0, 2)", "hi": "8, (0, 2)"}]}, {"id": "maths-applications-of-integrals_Q261", "difficulty": "olympiad", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 11 dividing (45^1331 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (45^1331 − 1) को विभाजित करने वाली 11 की अधिकतम घात है:"}, "options": [{"en": "5", "hi": "5"}, {"en": "3", "hi": "3"}, {"en": "6", "hi": "6"}, {"en": "4", "hi": "4"}]}, {"id": "maths-applications-of-integrals_Q262", "difficulty": "olympiad", "question": {"en": "[JEE Adv] If |z − (-9 + 10i)| ≤ 3, maximum value of |z − (-7 + 12i)| is:", "hi": "[JEE Adv] यदि |z − (-9 + 10i)| ≤ 3 हो, तो |z − (-7 + 12i)| का अधिकतम मान है:"}, "options": [{"en": "5.83", "hi": "5.83"}, {"en": "0.17", "hi": "0.17"}, {"en": "8.83", "hi": "8.83"}, {"en": "2.83", "hi": "2.83"}]}, {"id": "maths-applications-of-integrals_Q263", "difficulty": "olympiad", "question": {"en": "[Olympiad] Find the remainder when 2^34 is divided by prime 5:", "hi": "[ओलंपियाड] 2^34 को अभाज्य 5 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "2", "hi": "2"}, {"en": "4", "hi": "4"}, {"en": "1", "hi": "1"}, {"en": "0", "hi": "0"}]}, {"id": "maths-applications-of-integrals_Q264", "difficulty": "olympiad", "question": {"en": "[JEE Main] Number of ways to choose 6 objects from 18 distinct items is:", "hi": "[JEE Main] 18 भिन्न वस्तुओं में से 6 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "13366080", "hi": "13366080"}, {"en": "18564", "hi": "18564"}, {"en": "18582", "hi": "18582"}, {"en": "18558", "hi": "18558"}]}, {"id": "maths-applications-of-integrals_Q265", "difficulty": "olympiad", "question": {"en": "[JEE Adv] If |z − (8 + 6i)| ≤ 6, maximum value of |z − (0 + -3i)| is:", "hi": "[JEE Adv] यदि |z − (8 + 6i)| ≤ 6 हो, तो |z − (0 + -3i)| का अधिकतम मान है:"}, "options": [{"en": "18.04", "hi": "18.04"}, {"en": "21.04", "hi": "21.04"}, {"en": "6.04", "hi": "6.04"}, {"en": "12.04", "hi": "12.04"}]}, {"id": "maths-applications-of-integrals_Q266", "difficulty": "olympiad", "question": {"en": "[Olympiad] Find the remainder when 7^872 is divided by prime 13:", "hi": "[ओलंपियाड] 7^872 को अभाज्य 13 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "4", "hi": "4"}, {"en": "3", "hi": "3"}, {"en": "5", "hi": "5"}, {"en": "6", "hi": "6"}]}, {"id": "maths-applications-of-integrals_Q267", "difficulty": "olympiad", "question": {"en": "[JEE Main] For parabola y² = 76x, length of latus rectum and focus are:", "hi": "[JEE Main] परवलय y² = 76x की नाभिलंब लंबाई व नाभि निर्देशांक हैं:"}, "options": [{"en": "38, (19, 0)", "hi": "38, (19, 0)"}, {"en": "76, (0, 19)", "hi": "76, (0, 19)"}, {"en": "76, (19, 0)", "hi": "76, (19, 0)"}, {"en": "19, (76, 0)", "hi": "19, (76, 0)"}]}, {"id": "maths-applications-of-integrals_Q268", "difficulty": "olympiad", "question": {"en": "[JEE Adv] If |z − (6 + -1i)| ≤ 5, maximum value of |z − (4 + 6i)| is:", "hi": "[JEE Adv] यदि |z − (6 + -1i)| ≤ 5 हो, तो |z − (4 + 6i)| का अधिकतम मान है:"}, "options": [{"en": "2.28", "hi": "2.28"}, {"en": "12.28", "hi": "12.28"}, {"en": "15.28", "hi": "15.28"}, {"en": "7.28", "hi": "7.28"}]}, {"id": "maths-applications-of-integrals_Q269", "difficulty": "olympiad", "question": {"en": "[Olympiad] Find the remainder when 3^759 is divided by prime 11:", "hi": "[ओलंपियाड] 3^759 को अभाज्य 11 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "5", "hi": "5"}, {"en": "7", "hi": "7"}, {"en": "6", "hi": "6"}, {"en": "4", "hi": "4"}]}, {"id": "maths-applications-of-integrals_Q270", "difficulty": "olympiad", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 3 dividing (4^3 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (4^3 − 1) को विभाजित करने वाली 3 की अधिकतम घात है:"}, "options": [{"en": "3", "hi": "3"}, {"en": "4", "hi": "4"}, {"en": "1", "hi": "1"}, {"en": "2", "hi": "2"}]}, {"id": "maths-applications-of-integrals_Q271", "difficulty": "olympiad", "question": {"en": "[JEE Adv] If |z − (7 + -7i)| ≤ 3, maximum value of |z − (-9 + -8i)| is:", "hi": "[JEE Adv] यदि |z − (7 + -7i)| ≤ 3 हो, तो |z − (-9 + -8i)| का अधिकतम मान है:"}, "options": [{"en": "16.03", "hi": "16.03"}, {"en": "13.03", "hi": "13.03"}, {"en": "22.03", "hi": "22.03"}, {"en": "19.03", "hi": "19.03"}]}, {"id": "maths-applications-of-integrals_Q272", "difficulty": "olympiad", "question": {"en": "[Olympiad] Find the remainder when 5^283 is divided by prime 7:", "hi": "[ओलंपियाड] 5^283 को अभाज्य 7 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "1", "hi": "1"}, {"en": "5", "hi": "5"}, {"en": "6", "hi": "6"}, {"en": "0", "hi": "0"}]}, {"id": "maths-applications-of-integrals_Q273", "difficulty": "olympiad", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 3 dividing (10^27 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (10^27 − 1) को विभाजित करने वाली 3 की अधिकतम घात है:"}, "options": [{"en": "5", "hi": "5"}, {"en": "4", "hi": "4"}, {"en": "6", "hi": "6"}, {"en": "7", "hi": "7"}]}, {"id": "maths-applications-of-integrals_Q274", "difficulty": "olympiad", "question": {"en": "[JEE Adv] If |z − (12 + -2i)| ≤ 1, maximum value of |z − (-8 + 12i)| is:", "hi": "[JEE Adv] यदि |z − (12 + -2i)| ≤ 1 हो, तो |z − (-8 + 12i)| का अधिकतम मान है:"}, "options": [{"en": "25.41", "hi": "25.41"}, {"en": "24.41", "hi": "24.41"}, {"en": "28.41", "hi": "28.41"}, {"en": "23.41", "hi": "23.41"}]}, {"id": "maths-applications-of-integrals_Q275", "difficulty": "olympiad", "question": {"en": "[Olympiad] Find the remainder when 2^401 is divided by prime 7:", "hi": "[ओलंपियाड] 2^401 को अभाज्य 7 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "0", "hi": "0"}, {"en": "5", "hi": "5"}, {"en": "6", "hi": "6"}, {"en": "4", "hi": "4"}]}, {"id": "maths-applications-of-integrals_Q276", "difficulty": "olympiad", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 11 dividing (34^11 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (34^11 − 1) को विभाजित करने वाली 11 की अधिकतम घात है:"}, "options": [{"en": "3", "hi": "3"}, {"en": "2", "hi": "2"}, {"en": "4", "hi": "4"}, {"en": "1", "hi": "1"}]}, {"id": "maths-applications-of-integrals_Q277", "difficulty": "olympiad", "question": {"en": "[JEE Main] Number of ways to choose 5 objects from 15 distinct items is:", "hi": "[JEE Main] 15 भिन्न वस्तुओं में से 5 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "3018", "hi": "3018"}, {"en": "3003", "hi": "3003"}, {"en": "360360", "hi": "360360"}, {"en": "2998", "hi": "2998"}]}, {"id": "maths-applications-of-integrals_Q278", "difficulty": "olympiad", "question": {"en": "[JEE Adv] If |z − (-6 + 3i)| ≤ 6, maximum value of |z − (-2 + 11i)| is:", "hi": "[JEE Adv] यदि |z − (-6 + 3i)| ≤ 6 हो, तो |z − (-2 + 11i)| का अधिकतम मान है:"}, "options": [{"en": "14.94", "hi": "14.94"}, {"en": "8.94", "hi": "8.94"}, {"en": "17.94", "hi": "17.94"}, {"en": "2.94", "hi": "2.94"}]}, {"id": "maths-applications-of-integrals_Q279", "difficulty": "olympiad", "question": {"en": "[Olympiad] Find the remainder when 11^191 is divided by prime 13:", "hi": "[ओलंपियाड] 11^191 को अभाज्य 13 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "6", "hi": "6"}, {"en": "7", "hi": "7"}, {"en": "9", "hi": "9"}, {"en": "8", "hi": "8"}]}, {"id": "maths-applications-of-integrals_Q280", "difficulty": "olympiad", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 7 dividing (8^7 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (8^7 − 1) को विभाजित करने वाली 7 की अधिकतम घात है:"}, "options": [{"en": "1", "hi": "1"}, {"en": "3", "hi": "3"}, {"en": "4", "hi": "4"}, {"en": "2", "hi": "2"}]}, {"id": "maths-applications-of-integrals_Q281", "difficulty": "olympiad", "question": {"en": "[JEE Adv] If |z − (-7 + 1i)| ≤ 5, maximum value of |z − (-6 + 5i)| is:", "hi": "[JEE Adv] यदि |z − (-7 + 1i)| ≤ 5 हो, तो |z − (-6 + 5i)| का अधिकतम मान है:"}, "options": [{"en": "9.12", "hi": "9.12"}, {"en": "12.12", "hi": "12.12"}, {"en": "0.88", "hi": "0.88"}, {"en": "4.12", "hi": "4.12"}]}, {"id": "maths-applications-of-integrals_Q282", "difficulty": "olympiad", "question": {"en": "[Olympiad] Find the remainder when 2^274 is divided by prime 7:", "hi": "[ओलंपियाड] 2^274 को अभाज्य 7 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "5", "hi": "5"}, {"en": "3", "hi": "3"}, {"en": "2", "hi": "2"}, {"en": "4", "hi": "4"}]}, {"id": "maths-applications-of-integrals_Q283", "difficulty": "olympiad", "question": {"en": "[JEE Main] Number of ways to choose 3 objects from 6 distinct items is:", "hi": "[JEE Main] 6 भिन्न वस्तुओं में से 3 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "20", "hi": "20"}, {"en": "17", "hi": "17"}, {"en": "120", "hi": "120"}, {"en": "26", "hi": "26"}]}, {"id": "maths-applications-of-integrals_Q284", "difficulty": "olympiad", "question": {"en": "[JEE Adv] If |z − (-1 + 10i)| ≤ 4, maximum value of |z − (-11 + 3i)| is:", "hi": "[JEE Adv] यदि |z − (-1 + 10i)| ≤ 4 हो, तो |z − (-11 + 3i)| का अधिकतम मान है:"}, "options": [{"en": "19.21", "hi": "19.21"}, {"en": "12.21", "hi": "12.21"}, {"en": "8.21", "hi": "8.21"}, {"en": "16.21", "hi": "16.21"}]}, {"id": "maths-applications-of-integrals_Q285", "difficulty": "olympiad", "question": {"en": "[Olympiad] Find the remainder when 11^838 is divided by prime 13:", "hi": "[ओलंपियाड] 11^838 को अभाज्य 13 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "11", "hi": "11"}, {"en": "0", "hi": "0"}, {"en": "12", "hi": "12"}, {"en": "10", "hi": "10"}]}, {"id": "maths-applications-of-integrals_Q286", "difficulty": "olympiad", "question": {"en": "[JEE Adv] Evaluate lim(x→0) [tan(8x) − sin(8x)] / x³:", "hi": "[JEE Adv] lim(x→0) [tan(8x) − sin(8x)] / x³ का मान है:"}, "options": [{"en": "256.0", "hi": "256.0"}, {"en": "85.33", "hi": "85.33"}, {"en": "512", "hi": "512"}, {"en": "4.0", "hi": "4.0"}]}, {"id": "maths-applications-of-integrals_Q287", "difficulty": "olympiad", "question": {"en": "[JEE Adv] If |z − (-8 + 4i)| ≤ 3, maximum value of |z − (2 + -10i)| is:", "hi": "[JEE Adv] यदि |z − (-8 + 4i)| ≤ 3 हो, तो |z − (2 + -10i)| का अधिकतम मान है:"}, "options": [{"en": "14.2", "hi": "14.2"}, {"en": "23.2", "hi": "23.2"}, {"en": "20.2", "hi": "20.2"}, {"en": "17.2", "hi": "17.2"}]}, {"id": "maths-applications-of-integrals_Q288", "difficulty": "olympiad", "question": {"en": "[Olympiad] Find the remainder when 5^1017 is divided by prime 19:", "hi": "[ओलंपियाड] 5^1017 को अभाज्य 19 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "4", "hi": "4"}, {"en": "2", "hi": "2"}, {"en": "3", "hi": "3"}, {"en": "1", "hi": "1"}]}, {"id": "maths-applications-of-integrals_Q289", "difficulty": "olympiad", "question": {"en": "[JEE Adv] If |z − (-4 + -9i)| ≤ 5, maximum value of |z − (1 + -12i)| is:", "hi": "[JEE Adv] यदि |z − (-4 + -9i)| ≤ 5 हो, तो |z − (1 + -12i)| का अधिकतम मान है:"}, "options": [{"en": "10.83", "hi": "10.83"}, {"en": "0.83", "hi": "0.83"}, {"en": "5.83", "hi": "5.83"}, {"en": "13.83", "hi": "13.83"}]}, {"id": "maths-applications-of-integrals_Q290", "difficulty": "olympiad", "question": {"en": "[Olympiad] Find the remainder when 2^275 is divided by prime 5:", "hi": "[ओलंपियाड] 2^275 को अभाज्य 5 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "4", "hi": "4"}, {"en": "3", "hi": "3"}, {"en": "1", "hi": "1"}, {"en": "0", "hi": "0"}]}, {"id": "maths-applications-of-integrals_Q291", "difficulty": "olympiad", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 5 dividing (21^625 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (21^625 − 1) को विभाजित करने वाली 5 की अधिकतम घात है:"}, "options": [{"en": "7", "hi": "7"}, {"en": "4", "hi": "4"}, {"en": "5", "hi": "5"}, {"en": "6", "hi": "6"}]}, {"id": "maths-applications-of-integrals_Q292", "difficulty": "olympiad", "question": {"en": "[JEE Main] Number of ways to choose 2 objects from 11 distinct items is:", "hi": "[JEE Main] 11 भिन्न वस्तुओं में से 2 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "55", "hi": "55"}, {"en": "110", "hi": "110"}, {"en": "53", "hi": "53"}, {"en": "66", "hi": "66"}]}, {"id": "maths-applications-of-integrals_Q293", "difficulty": "olympiad", "question": {"en": "[JEE Adv] If |z − (3 + 9i)| ≤ 2, maximum value of |z − (4 + -4i)| is:", "hi": "[JEE Adv] यदि |z − (3 + 9i)| ≤ 2 हो, तो |z − (4 + -4i)| का अधिकतम मान है:"}, "options": [{"en": "18.04", "hi": "18.04"}, {"en": "15.04", "hi": "15.04"}, {"en": "13.04", "hi": "13.04"}, {"en": "11.04", "hi": "11.04"}]}, {"id": "maths-applications-of-integrals_Q294", "difficulty": "olympiad", "question": {"en": "[Olympiad] Find the remainder when 6^594 is divided by prime 17:", "hi": "[ओलंपियाड] 6^594 को अभाज्य 17 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "2", "hi": "2"}, {"en": "3", "hi": "3"}, {"en": "5", "hi": "5"}, {"en": "4", "hi": "4"}]}, {"id": "maths-applications-of-integrals_Q295", "difficulty": "olympiad", "question": {"en": "[Olympiad] By LTE Lemma, highest power of 5 dividing (16^5 − 1) is:", "hi": "[ओलंपियाड] LTE प्रमेयिका से (16^5 − 1) को विभाजित करने वाली 5 की अधिकतम घात है:"}, "options": [{"en": "2", "hi": "2"}, {"en": "3", "hi": "3"}, {"en": "4", "hi": "4"}, {"en": "1", "hi": "1"}]}, {"id": "maths-applications-of-integrals_Q296", "difficulty": "olympiad", "question": {"en": "[JEE Adv] If |z − (-3 + -10i)| ≤ 2, maximum value of |z − (-1 + -4i)| is:", "hi": "[JEE Adv] यदि |z − (-3 + -10i)| ≤ 2 हो, तो |z − (-1 + -4i)| का अधिकतम मान है:"}, "options": [{"en": "11.32", "hi": "11.32"}, {"en": "8.32", "hi": "8.32"}, {"en": "6.32", "hi": "6.32"}, {"en": "4.32", "hi": "4.32"}]}, {"id": "maths-applications-of-integrals_Q297", "difficulty": "olympiad", "question": {"en": "[Olympiad] Find the remainder when 14^829 is divided by prime 19:", "hi": "[ओलंपियाड] 14^829 को अभाज्य 19 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "14", "hi": "14"}, {"en": "17", "hi": "17"}, {"en": "16", "hi": "16"}, {"en": "15", "hi": "15"}]}, {"id": "maths-applications-of-integrals_Q298", "difficulty": "olympiad", "question": {"en": "[JEE Main] Number of ways to choose 2 objects from 16 distinct items is:", "hi": "[JEE Main] 16 भिन्न वस्तुओं में से 2 वस्तुएँ चुनने के कुल तरीके हैं:"}, "options": [{"en": "136", "hi": "136"}, {"en": "240", "hi": "240"}, {"en": "118", "hi": "118"}, {"en": "120", "hi": "120"}]}, {"id": "maths-applications-of-integrals_Q299", "difficulty": "olympiad", "question": {"en": "[JEE Adv] If |z − (-2 + 10i)| ≤ 3, maximum value of |z − (9 + -10i)| is:", "hi": "[JEE Adv] यदि |z − (-2 + 10i)| ≤ 3 हो, तो |z − (9 + -10i)| का अधिकतम मान है:"}, "options": [{"en": "28.83", "hi": "28.83"}, {"en": "22.83", "hi": "22.83"}, {"en": "25.83", "hi": "25.83"}, {"en": "19.83", "hi": "19.83"}]}, {"id": "maths-applications-of-integrals_Q300", "difficulty": "olympiad", "question": {"en": "[Olympiad] Find the remainder when 16^1284 is divided by prime 17:", "hi": "[ओलंपियाड] 16^1284 को अभाज्य 17 से भाग देने पर शेषफल ज्ञात करें:"}, "options": [{"en": "4", "hi": "4"}, {"en": "2", "hi": "2"}, {"en": "1", "hi": "1"}, {"en": "3", "hi": "3"}]}], "answerKeys": {"maths-applications-of-integrals_Q001": {"correctOption": 2, "explanation": {"en": "Max = centre distance + radius = 15.03 + 2 = 17.03.", "hi": "अधिकतम = 15.03 + 2 = 17.03।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 17.03."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 17.03।"]}}, "maths-applications-of-integrals_Q002": {"correctOption": 3, "explanation": {"en": "By Fermat's Little Theorem, 2^16 ≡ 1 (mod 17) ⇒ 2^1253 ≡ 2^5 ≡ 15 (mod 17).", "hi": "फर्मा प्रमेय से 2^1253 ≡ 15 (mod 17)।"}, "steps": {"en": ["Use 2^16 ≡ 1 (mod 17).", "Remainder = 15."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 15।"]}}, "maths-applications-of-integrals_Q003": {"correctOption": 2, "explanation": {"en": "tan(15x)(1 − cos(15x))/x³ → 15·(15²/2) = 1687.5.", "hi": "सीमा मान = 1687.5।"}, "steps": {"en": ["Factor tan(kx)(1−cos(kx)).", "Result = 1687.5."], "hi": ["मानक सीमा लगाएँ।", "उत्तर = 1687.5।"]}}, "maths-applications-of-integrals_Q004": {"correctOption": 1, "explanation": {"en": "Latus rectum = 4a = 144, focus = (36, 0).", "hi": "नाभिलंब = 144, नाभि = (36, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 144, focus = (36, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 144, (36, 0)।"]}}, "maths-applications-of-integrals_Q005": {"correctOption": 0, "explanation": {"en": "v_7(29^7−1) = v_7(28) + v_7(7) = 1 + 1 = 2.", "hi": "LTE से v_7 = 1 + 1 = 2।"}, "steps": {"en": ["Apply LTE for odd prime 7.", "v_p = 1 + 1 = 2."], "hi": ["LTE लगाएँ।", "उत्तर = 2।"]}}, "maths-applications-of-integrals_Q006": {"correctOption": 3, "explanation": {"en": "C(16, 7) = 11440.", "hi": "C(16, 7) = 11440।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(16,7) = 11440."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 11440।"]}}, "maths-applications-of-integrals_Q007": {"correctOption": 0, "explanation": {"en": "Max = centre distance + radius = 14.14 + 5 = 19.14.", "hi": "अधिकतम = 14.14 + 5 = 19.14।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 19.14."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 19.14।"]}}, "maths-applications-of-integrals_Q008": {"correctOption": 0, "explanation": {"en": "By Fermat's Little Theorem, 11^12 ≡ 1 (mod 13) ⇒ 11^320 ≡ 11^8 ≡ 9 (mod 13).", "hi": "फर्मा प्रमेय से 11^320 ≡ 9 (mod 13)।"}, "steps": {"en": ["Use 11^12 ≡ 1 (mod 13).", "Remainder = 9."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 9।"]}}, "maths-applications-of-integrals_Q009": {"correctOption": 3, "explanation": {"en": "tan(14x)(1 − cos(14x))/x³ → 14·(14²/2) = 1372.0.", "hi": "सीमा मान = 1372.0।"}, "steps": {"en": ["Factor tan(kx)(1−cos(kx)).", "Result = 1372.0."], "hi": ["मानक सीमा लगाएँ।", "उत्तर = 1372.0।"]}}, "maths-applications-of-integrals_Q010": {"correctOption": 1, "explanation": {"en": "Latus rectum = 4a = 40, focus = (10, 0).", "hi": "नाभिलंब = 40, नाभि = (10, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 40, focus = (10, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 40, (10, 0)।"]}}, "maths-applications-of-integrals_Q011": {"correctOption": 1, "explanation": {"en": "v_5(26^625−1) = v_5(25) + v_5(625) = 2 + 4 = 6.", "hi": "LTE से v_5 = 2 + 4 = 6।"}, "steps": {"en": ["Apply LTE for odd prime 5.", "v_p = 2 + 4 = 6."], "hi": ["LTE लगाएँ।", "उत्तर = 6।"]}}, "maths-applications-of-integrals_Q012": {"correctOption": 0, "explanation": {"en": "C(12, 7) = 792.", "hi": "C(12, 7) = 792।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(12,7) = 792."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 792।"]}}, "maths-applications-of-integrals_Q013": {"correctOption": 3, "explanation": {"en": "Max = centre distance + radius = 11.18 + 6 = 17.18.", "hi": "अधिकतम = 11.18 + 6 = 17.18।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 17.18."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 17.18।"]}}, "maths-applications-of-integrals_Q014": {"correctOption": 3, "explanation": {"en": "By Fermat's Little Theorem, 10^12 ≡ 1 (mod 13) ⇒ 10^316 ≡ 10^4 ≡ 3 (mod 13).", "hi": "फर्मा प्रमेय से 10^316 ≡ 3 (mod 13)।"}, "steps": {"en": ["Use 10^12 ≡ 1 (mod 13).", "Remainder = 3."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 3।"]}}, "maths-applications-of-integrals_Q015": {"correctOption": 2, "explanation": {"en": "tan(5x)(1 − cos(5x))/x³ → 5·(5²/2) = 62.5.", "hi": "सीमा मान = 62.5।"}, "steps": {"en": ["Factor tan(kx)(1−cos(kx)).", "Result = 62.5."], "hi": ["मानक सीमा लगाएँ।", "उत्तर = 62.5।"]}}, "maths-applications-of-integrals_Q016": {"correctOption": 1, "explanation": {"en": "Latus rectum = 4a = 152, focus = (38, 0).", "hi": "नाभिलंब = 152, नाभि = (38, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 152, focus = (38, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 152, (38, 0)।"]}}, "maths-applications-of-integrals_Q017": {"correctOption": 0, "explanation": {"en": "v_7(36^49−1) = v_7(35) + v_7(49) = 1 + 2 = 3.", "hi": "LTE से v_7 = 1 + 2 = 3।"}, "steps": {"en": ["Apply LTE for odd prime 7.", "v_p = 1 + 2 = 3."], "hi": ["LTE लगाएँ।", "उत्तर = 3।"]}}, "maths-applications-of-integrals_Q018": {"correctOption": 2, "explanation": {"en": "C(13, 4) = 715.", "hi": "C(13, 4) = 715।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(13,4) = 715."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 715।"]}}, "maths-applications-of-integrals_Q019": {"correctOption": 2, "explanation": {"en": "Max = centre distance + radius = 12.65 + 4 = 16.65.", "hi": "अधिकतम = 12.65 + 4 = 16.65।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 16.65."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 16.65।"]}}, "maths-applications-of-integrals_Q020": {"correctOption": 0, "explanation": {"en": "By Fermat's Little Theorem, 4^12 ≡ 1 (mod 13) ⇒ 4^210 ≡ 4^6 ≡ 1 (mod 13).", "hi": "फर्मा प्रमेय से 4^210 ≡ 1 (mod 13)।"}, "steps": {"en": ["Use 4^12 ≡ 1 (mod 13).", "Remainder = 1."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 1।"]}}, "maths-applications-of-integrals_Q021": {"correctOption": 0, "explanation": {"en": "tan(4x)(1 − cos(4x))/x³ → 4·(4²/2) = 32.0.", "hi": "सीमा मान = 32.0।"}, "steps": {"en": ["Factor tan(kx)(1−cos(kx)).", "Result = 32.0."], "hi": ["मानक सीमा लगाएँ।", "उत्तर = 32.0।"]}}, "maths-applications-of-integrals_Q022": {"correctOption": 0, "explanation": {"en": "Latus rectum = 4a = 32, focus = (8, 0).", "hi": "नाभिलंब = 32, नाभि = (8, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 32, focus = (8, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 32, (8, 0)।"]}}, "maths-applications-of-integrals_Q023": {"correctOption": 0, "explanation": {"en": "v_11(34^1331−1) = v_11(33) + v_11(1331) = 1 + 3 = 4.", "hi": "LTE से v_11 = 1 + 3 = 4।"}, "steps": {"en": ["Apply LTE for odd prime 11.", "v_p = 1 + 3 = 4."], "hi": ["LTE लगाएँ।", "उत्तर = 4।"]}}, "maths-applications-of-integrals_Q024": {"correctOption": 2, "explanation": {"en": "C(13, 3) = 286.", "hi": "C(13, 3) = 286।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(13,3) = 286."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 286।"]}}, "maths-applications-of-integrals_Q025": {"correctOption": 3, "explanation": {"en": "Max = centre distance + radius = 7.0 + 2 = 9.0.", "hi": "अधिकतम = 7.0 + 2 = 9.0।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 9.0."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 9.0।"]}}, "maths-applications-of-integrals_Q026": {"correctOption": 0, "explanation": {"en": "By Fermat's Little Theorem, 4^4 ≡ 1 (mod 5) ⇒ 4^231 ≡ 4^3 ≡ 4 (mod 5).", "hi": "फर्मा प्रमेय से 4^231 ≡ 4 (mod 5)।"}, "steps": {"en": ["Use 4^4 ≡ 1 (mod 5).", "Remainder = 4."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 4।"]}}, "maths-applications-of-integrals_Q027": {"correctOption": 0, "explanation": {"en": "tan(25x)(1 − cos(25x))/x³ → 25·(25²/2) = 7812.5.", "hi": "सीमा मान = 7812.5।"}, "steps": {"en": ["Factor tan(kx)(1−cos(kx)).", "Result = 7812.5."], "hi": ["मानक सीमा लगाएँ।", "उत्तर = 7812.5।"]}}, "maths-applications-of-integrals_Q028": {"correctOption": 3, "explanation": {"en": "Latus rectum = 4a = 140, focus = (35, 0).", "hi": "नाभिलंब = 140, नाभि = (35, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 140, focus = (35, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 140, (35, 0)।"]}}, "maths-applications-of-integrals_Q029": {"correctOption": 0, "explanation": {"en": "v_3(10^9−1) = v_3(9) + v_3(9) = 2 + 2 = 4.", "hi": "LTE से v_3 = 2 + 2 = 4।"}, "steps": {"en": ["Apply LTE for odd prime 3.", "v_p = 2 + 2 = 4."], "hi": ["LTE लगाएँ।", "उत्तर = 4।"]}}, "maths-applications-of-integrals_Q030": {"correctOption": 2, "explanation": {"en": "C(10, 2) = 45.", "hi": "C(10, 2) = 45।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(10,2) = 45."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 45।"]}}, "maths-applications-of-integrals_Q031": {"correctOption": 1, "explanation": {"en": "Max = centre distance + radius = 5.39 + 5 = 10.39.", "hi": "अधिकतम = 5.39 + 5 = 10.39।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 10.39."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 10.39।"]}}, "maths-applications-of-integrals_Q032": {"correctOption": 3, "explanation": {"en": "By Fermat's Little Theorem, 8^18 ≡ 1 (mod 19) ⇒ 8^717 ≡ 8^15 ≡ 18 (mod 19).", "hi": "फर्मा प्रमेय से 8^717 ≡ 18 (mod 19)।"}, "steps": {"en": ["Use 8^18 ≡ 1 (mod 19).", "Remainder = 18."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 18।"]}}, "maths-applications-of-integrals_Q033": {"correctOption": 2, "explanation": {"en": "tan(6x)(1 − cos(6x))/x³ → 6·(6²/2) = 108.0.", "hi": "सीमा मान = 108.0।"}, "steps": {"en": ["Factor tan(kx)(1−cos(kx)).", "Result = 108.0."], "hi": ["मानक सीमा लगाएँ।", "उत्तर = 108.0।"]}}, "maths-applications-of-integrals_Q034": {"correctOption": 3, "explanation": {"en": "Latus rectum = 4a = 44, focus = (11, 0).", "hi": "नाभिलंब = 44, नाभि = (11, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 44, focus = (11, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 44, (11, 0)।"]}}, "maths-applications-of-integrals_Q035": {"correctOption": 2, "explanation": {"en": "v_7(15^343−1) = v_7(14) + v_7(343) = 1 + 3 = 4.", "hi": "LTE से v_7 = 1 + 3 = 4।"}, "steps": {"en": ["Apply LTE for odd prime 7.", "v_p = 1 + 3 = 4."], "hi": ["LTE लगाएँ।", "उत्तर = 4।"]}}, "maths-applications-of-integrals_Q036": {"correctOption": 0, "explanation": {"en": "C(9, 5) = 126.", "hi": "C(9, 5) = 126।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(9,5) = 126."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 126।"]}}, "maths-applications-of-integrals_Q037": {"correctOption": 1, "explanation": {"en": "Max = centre distance + radius = 14.04 + 6 = 20.04.", "hi": "अधिकतम = 14.04 + 6 = 20.04।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 20.04."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 20.04।"]}}, "maths-applications-of-integrals_Q038": {"correctOption": 0, "explanation": {"en": "By Fermat's Little Theorem, 9^10 ≡ 1 (mod 11) ⇒ 9^588 ≡ 9^8 ≡ 3 (mod 11).", "hi": "फर्मा प्रमेय से 9^588 ≡ 3 (mod 11)।"}, "steps": {"en": ["Use 9^10 ≡ 1 (mod 11).", "Remainder = 3."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 3।"]}}, "maths-applications-of-integrals_Q039": {"correctOption": 2, "explanation": {"en": "tan(24x)(1 − cos(24x))/x³ → 24·(24²/2) = 6912.0.", "hi": "सीमा मान = 6912.0।"}, "steps": {"en": ["Factor tan(kx)(1−cos(kx)).", "Result = 6912.0."], "hi": ["मानक सीमा लगाएँ।", "उत्तर = 6912.0।"]}}, "maths-applications-of-integrals_Q040": {"correctOption": 1, "explanation": {"en": "Latus rectum = 4a = 180, focus = (45, 0).", "hi": "नाभिलंब = 180, नाभि = (45, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 180, focus = (45, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 180, (45, 0)।"]}}, "maths-applications-of-integrals_Q041": {"correctOption": 1, "explanation": {"en": "v_11(34^14641−1) = v_11(33) + v_11(14641) = 1 + 4 = 5.", "hi": "LTE से v_11 = 1 + 4 = 5।"}, "steps": {"en": ["Apply LTE for odd prime 11.", "v_p = 1 + 4 = 5."], "hi": ["LTE लगाएँ।", "उत्तर = 5।"]}}, "maths-applications-of-integrals_Q042": {"correctOption": 2, "explanation": {"en": "C(12, 3) = 220.", "hi": "C(12, 3) = 220।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(12,3) = 220."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 220।"]}}, "maths-applications-of-integrals_Q043": {"correctOption": 0, "explanation": {"en": "Max = centre distance + radius = 17.49 + 2 = 19.49.", "hi": "अधिकतम = 17.49 + 2 = 19.49।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 19.49."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 19.49।"]}}, "maths-applications-of-integrals_Q044": {"correctOption": 2, "explanation": {"en": "By Fermat's Little Theorem, 16^18 ≡ 1 (mod 19) ⇒ 16^135 ≡ 16^9 ≡ 1 (mod 19).", "hi": "फर्मा प्रमेय से 16^135 ≡ 1 (mod 19)।"}, "steps": {"en": ["Use 16^18 ≡ 1 (mod 19).", "Remainder = 1."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 1।"]}}, "maths-applications-of-integrals_Q045": {"correctOption": 3, "explanation": {"en": "tan(23x)(1 − cos(23x))/x³ → 23·(23²/2) = 6083.5.", "hi": "सीमा मान = 6083.5।"}, "steps": {"en": ["Factor tan(kx)(1−cos(kx)).", "Result = 6083.5."], "hi": ["मानक सीमा लगाएँ।", "उत्तर = 6083.5।"]}}, "maths-applications-of-integrals_Q046": {"correctOption": 0, "explanation": {"en": "v_11(23^1331−1) = v_11(22) + v_11(1331) = 1 + 3 = 4.", "hi": "LTE से v_11 = 1 + 3 = 4।"}, "steps": {"en": ["Apply LTE for odd prime 11.", "v_p = 1 + 3 = 4."], "hi": ["LTE लगाएँ।", "उत्तर = 4।"]}}, "maths-applications-of-integrals_Q047": {"correctOption": 0, "explanation": {"en": "C(8, 4) = 70.", "hi": "C(8, 4) = 70।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(8,4) = 70."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 70।"]}}, "maths-applications-of-integrals_Q048": {"correctOption": 0, "explanation": {"en": "Max = centre distance + radius = 19.24 + 5 = 24.24.", "hi": "अधिकतम = 19.24 + 5 = 24.24।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 24.24."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 24.24।"]}}, "maths-applications-of-integrals_Q049": {"correctOption": 0, "explanation": {"en": "By Fermat's Little Theorem, 6^6 ≡ 1 (mod 7) ⇒ 6^104 ≡ 6^2 ≡ 1 (mod 7).", "hi": "फर्मा प्रमेय से 6^104 ≡ 1 (mod 7)।"}, "steps": {"en": ["Use 6^6 ≡ 1 (mod 7).", "Remainder = 1."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 1।"]}}, "maths-applications-of-integrals_Q050": {"correctOption": 2, "explanation": {"en": "tan(10x)(1 − cos(10x))/x³ → 10·(10²/2) = 500.0.", "hi": "सीमा मान = 500.0।"}, "steps": {"en": ["Factor tan(kx)(1−cos(kx)).", "Result = 500.0."], "hi": ["मानक सीमा लगाएँ।", "उत्तर = 500.0।"]}}, "maths-applications-of-integrals_Q051": {"correctOption": 3, "explanation": {"en": "Latus rectum = 4a = 128, focus = (32, 0).", "hi": "नाभिलंब = 128, नाभि = (32, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 128, focus = (32, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 128, (32, 0)।"]}}, "maths-applications-of-integrals_Q052": {"correctOption": 1, "explanation": {"en": "v_11(56^14641−1) = v_11(55) + v_11(14641) = 1 + 4 = 5.", "hi": "LTE से v_11 = 1 + 4 = 5।"}, "steps": {"en": ["Apply LTE for odd prime 11.", "v_p = 1 + 4 = 5."], "hi": ["LTE लगाएँ।", "उत्तर = 5।"]}}, "maths-applications-of-integrals_Q053": {"correctOption": 0, "explanation": {"en": "Max = centre distance + radius = 9.22 + 6 = 15.22.", "hi": "अधिकतम = 9.22 + 6 = 15.22।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 15.22."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 15.22।"]}}, "maths-applications-of-integrals_Q054": {"correctOption": 0, "explanation": {"en": "By Fermat's Little Theorem, 4^10 ≡ 1 (mod 11) ⇒ 4^625 ≡ 4^5 ≡ 1 (mod 11).", "hi": "फर्मा प्रमेय से 4^625 ≡ 1 (mod 11)।"}, "steps": {"en": ["Use 4^10 ≡ 1 (mod 11).", "Remainder = 1."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 1।"]}}, "maths-applications-of-integrals_Q055": {"correctOption": 0, "explanation": {"en": "tan(2x)(1 − cos(2x))/x³ → 2·(2²/2) = 4.0.", "hi": "सीमा मान = 4.0।"}, "steps": {"en": ["Factor tan(kx)(1−cos(kx)).", "Result = 4.0."], "hi": ["मानक सीमा लगाएँ।", "उत्तर = 4.0।"]}}, "maths-applications-of-integrals_Q056": {"correctOption": 3, "explanation": {"en": "Latus rectum = 4a = 92, focus = (23, 0).", "hi": "नाभिलंब = 92, नाभि = (23, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 92, focus = (23, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 92, (23, 0)।"]}}, "maths-applications-of-integrals_Q057": {"correctOption": 3, "explanation": {"en": "v_11(23^14641−1) = v_11(22) + v_11(14641) = 1 + 4 = 5.", "hi": "LTE से v_11 = 1 + 4 = 5।"}, "steps": {"en": ["Apply LTE for odd prime 11.", "v_p = 1 + 4 = 5."], "hi": ["LTE लगाएँ।", "उत्तर = 5।"]}}, "maths-applications-of-integrals_Q058": {"correctOption": 1, "explanation": {"en": "C(12, 2) = 66.", "hi": "C(12, 2) = 66।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(12,2) = 66."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 66।"]}}, "maths-applications-of-integrals_Q059": {"correctOption": 2, "explanation": {"en": "Max = centre distance + radius = 23.85 + 2 = 25.85.", "hi": "अधिकतम = 23.85 + 2 = 25.85।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 25.85."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 25.85।"]}}, "maths-applications-of-integrals_Q060": {"correctOption": 3, "explanation": {"en": "By Fermat's Little Theorem, 9^10 ≡ 1 (mod 11) ⇒ 9^356 ≡ 9^6 ≡ 9 (mod 11).", "hi": "फर्मा प्रमेय से 9^356 ≡ 9 (mod 11)।"}, "steps": {"en": ["Use 9^10 ≡ 1 (mod 11).", "Remainder = 9."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 9।"]}}, "maths-applications-of-integrals_Q061": {"correctOption": 1, "explanation": {"en": "Latus rectum = 4a = 116, focus = (29, 0).", "hi": "नाभिलंब = 116, नाभि = (29, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 116, focus = (29, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 116, (29, 0)।"]}}, "maths-applications-of-integrals_Q062": {"correctOption": 1, "explanation": {"en": "v_5(16^125−1) = v_5(15) + v_5(125) = 1 + 3 = 4.", "hi": "LTE से v_5 = 1 + 3 = 4।"}, "steps": {"en": ["Apply LTE for odd prime 5.", "v_p = 1 + 3 = 4."], "hi": ["LTE लगाएँ।", "उत्तर = 4।"]}}, "maths-applications-of-integrals_Q063": {"correctOption": 0, "explanation": {"en": "C(16, 3) = 560.", "hi": "C(16, 3) = 560।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(16,3) = 560."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 560।"]}}, "maths-applications-of-integrals_Q064": {"correctOption": 1, "explanation": {"en": "Max = centre distance + radius = 11.66 + 3 = 14.66.", "hi": "अधिकतम = 11.66 + 3 = 14.66।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 14.66."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 14.66।"]}}, "maths-applications-of-integrals_Q065": {"correctOption": 1, "explanation": {"en": "By Fermat's Little Theorem, 9^18 ≡ 1 (mod 19) ⇒ 9^1291 ≡ 9^13 ≡ 6 (mod 19).", "hi": "फर्मा प्रमेय से 9^1291 ≡ 6 (mod 19)।"}, "steps": {"en": ["Use 9^18 ≡ 1 (mod 19).", "Remainder = 6."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 6।"]}}, "maths-applications-of-integrals_Q066": {"correctOption": 1, "explanation": {"en": "Latus rectum = 4a = 156, focus = (39, 0).", "hi": "नाभिलंब = 156, नाभि = (39, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 156, focus = (39, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 156, (39, 0)।"]}}, "maths-applications-of-integrals_Q067": {"correctOption": 1, "explanation": {"en": "v_11(12^1331−1) = v_11(11) + v_11(1331) = 1 + 3 = 4.", "hi": "LTE से v_11 = 1 + 3 = 4।"}, "steps": {"en": ["Apply LTE for odd prime 11.", "v_p = 1 + 3 = 4."], "hi": ["LTE लगाएँ।", "उत्तर = 4।"]}}, "maths-applications-of-integrals_Q068": {"correctOption": 2, "explanation": {"en": "Max = centre distance + radius = 7.0 + 1 = 8.0.", "hi": "अधिकतम = 7.0 + 1 = 8.0।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 8.0."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 8.0।"]}}, "maths-applications-of-integrals_Q069": {"correctOption": 3, "explanation": {"en": "By Fermat's Little Theorem, 2^4 ≡ 1 (mod 5) ⇒ 2^79 ≡ 2^3 ≡ 3 (mod 5).", "hi": "फर्मा प्रमेय से 2^79 ≡ 3 (mod 5)।"}, "steps": {"en": ["Use 2^4 ≡ 1 (mod 5).", "Remainder = 3."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 3।"]}}, "maths-applications-of-integrals_Q070": {"correctOption": 2, "explanation": {"en": "tan(7x)(1 − cos(7x))/x³ → 7·(7²/2) = 171.5.", "hi": "सीमा मान = 171.5।"}, "steps": {"en": ["Factor tan(kx)(1−cos(kx)).", "Result = 171.5."], "hi": ["मानक सीमा लगाएँ।", "उत्तर = 171.5।"]}}, "maths-applications-of-integrals_Q071": {"correctOption": 1, "explanation": {"en": "Latus rectum = 4a = 64, focus = (16, 0).", "hi": "नाभिलंब = 64, नाभि = (16, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 64, focus = (16, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 64, (16, 0)।"]}}, "maths-applications-of-integrals_Q072": {"correctOption": 0, "explanation": {"en": "v_11(34^121−1) = v_11(33) + v_11(121) = 1 + 2 = 3.", "hi": "LTE से v_11 = 1 + 2 = 3।"}, "steps": {"en": ["Apply LTE for odd prime 11.", "v_p = 1 + 2 = 3."], "hi": ["LTE लगाएँ।", "उत्तर = 3।"]}}, "maths-applications-of-integrals_Q073": {"correctOption": 1, "explanation": {"en": "Max = centre distance + radius = 11.18 + 2 = 13.18.", "hi": "अधिकतम = 11.18 + 2 = 13.18।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 13.18."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 13.18।"]}}, "maths-applications-of-integrals_Q074": {"correctOption": 1, "explanation": {"en": "By Fermat's Little Theorem, 3^10 ≡ 1 (mod 11) ⇒ 3^214 ≡ 3^4 ≡ 4 (mod 11).", "hi": "फर्मा प्रमेय से 3^214 ≡ 4 (mod 11)।"}, "steps": {"en": ["Use 3^10 ≡ 1 (mod 11).", "Remainder = 4."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 4।"]}}, "maths-applications-of-integrals_Q075": {"correctOption": 3, "explanation": {"en": "tan(3x)(1 − cos(3x))/x³ → 3·(3²/2) = 13.5.", "hi": "सीमा मान = 13.5।"}, "steps": {"en": ["Factor tan(kx)(1−cos(kx)).", "Result = 13.5."], "hi": ["मानक सीमा लगाएँ।", "उत्तर = 13.5।"]}}, "maths-applications-of-integrals_Q076": {"correctOption": 1, "explanation": {"en": "C(10, 5) = 252.", "hi": "C(10, 5) = 252।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(10,5) = 252."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 252।"]}}, "maths-applications-of-integrals_Q077": {"correctOption": 3, "explanation": {"en": "Max = centre distance + radius = 18.87 + 2 = 20.87.", "hi": "अधिकतम = 18.87 + 2 = 20.87।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 20.87."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 20.87।"]}}, "maths-applications-of-integrals_Q078": {"correctOption": 2, "explanation": {"en": "By Fermat's Little Theorem, 2^16 ≡ 1 (mod 17) ⇒ 2^527 ≡ 2^15 ≡ 9 (mod 17).", "hi": "फर्मा प्रमेय से 2^527 ≡ 9 (mod 17)।"}, "steps": {"en": ["Use 2^16 ≡ 1 (mod 17).", "Remainder = 9."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 9।"]}}, "maths-applications-of-integrals_Q079": {"correctOption": 3, "explanation": {"en": "tan(20x)(1 − cos(20x))/x³ → 20·(20²/2) = 4000.0.", "hi": "सीमा मान = 4000.0।"}, "steps": {"en": ["Factor tan(kx)(1−cos(kx)).", "Result = 4000.0."], "hi": ["मानक सीमा लगाएँ।", "उत्तर = 4000.0।"]}}, "maths-applications-of-integrals_Q080": {"correctOption": 1, "explanation": {"en": "Latus rectum = 4a = 36, focus = (9, 0).", "hi": "नाभिलंब = 36, नाभि = (9, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 36, focus = (9, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 36, (9, 0)।"]}}, "maths-applications-of-integrals_Q081": {"correctOption": 3, "explanation": {"en": "v_7(29^2401−1) = v_7(28) + v_7(2401) = 1 + 4 = 5.", "hi": "LTE से v_7 = 1 + 4 = 5।"}, "steps": {"en": ["Apply LTE for odd prime 7.", "v_p = 1 + 4 = 5."], "hi": ["LTE लगाएँ।", "उत्तर = 5।"]}}, "maths-applications-of-integrals_Q082": {"correctOption": 2, "explanation": {"en": "Max = centre distance + radius = 16.49 + 3 = 19.49.", "hi": "अधिकतम = 16.49 + 3 = 19.49।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 19.49."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 19.49।"]}}, "maths-applications-of-integrals_Q083": {"correctOption": 1, "explanation": {"en": "By Fermat's Little Theorem, 13^16 ≡ 1 (mod 17) ⇒ 13^667 ≡ 13^11 ≡ 4 (mod 17).", "hi": "फर्मा प्रमेय से 13^667 ≡ 4 (mod 17)।"}, "steps": {"en": ["Use 13^16 ≡ 1 (mod 17).", "Remainder = 4."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 4।"]}}, "maths-applications-of-integrals_Q084": {"correctOption": 0, "explanation": {"en": "Latus rectum = 4a = 84, focus = (21, 0).", "hi": "नाभिलंब = 84, नाभि = (21, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 84, focus = (21, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 84, (21, 0)।"]}}, "maths-applications-of-integrals_Q085": {"correctOption": 2, "explanation": {"en": "C(11, 6) = 462.", "hi": "C(11, 6) = 462।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(11,6) = 462."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 462।"]}}, "maths-applications-of-integrals_Q086": {"correctOption": 0, "explanation": {"en": "Max = centre distance + radius = 5.39 + 4 = 9.39.", "hi": "अधिकतम = 5.39 + 4 = 9.39।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 9.39."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 9.39।"]}}, "maths-applications-of-integrals_Q087": {"correctOption": 3, "explanation": {"en": "By Fermat's Little Theorem, 15^18 ≡ 1 (mod 19) ⇒ 15^744 ≡ 15^6 ≡ 11 (mod 19).", "hi": "फर्मा प्रमेय से 15^744 ≡ 11 (mod 19)।"}, "steps": {"en": ["Use 15^18 ≡ 1 (mod 19).", "Remainder = 11."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 11।"]}}, "maths-applications-of-integrals_Q088": {"correctOption": 3, "explanation": {"en": "tan(13x)(1 − cos(13x))/x³ → 13·(13²/2) = 1098.5.", "hi": "सीमा मान = 1098.5।"}, "steps": {"en": ["Factor tan(kx)(1−cos(kx)).", "Result = 1098.5."], "hi": ["मानक सीमा लगाएँ।", "उत्तर = 1098.5।"]}}, "maths-applications-of-integrals_Q089": {"correctOption": 1, "explanation": {"en": "v_7(36^343−1) = v_7(35) + v_7(343) = 1 + 3 = 4.", "hi": "LTE से v_7 = 1 + 3 = 4।"}, "steps": {"en": ["Apply LTE for odd prime 7.", "v_p = 1 + 3 = 4."], "hi": ["LTE लगाएँ।", "उत्तर = 4।"]}}, "maths-applications-of-integrals_Q090": {"correctOption": 0, "explanation": {"en": "Max = centre distance + radius = 17.72 + 6 = 23.72.", "hi": "अधिकतम = 17.72 + 6 = 23.72।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 23.72."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 23.72।"]}}, "maths-applications-of-integrals_Q091": {"correctOption": 3, "explanation": {"en": "By Fermat's Little Theorem, 6^18 ≡ 1 (mod 19) ⇒ 6^98 ≡ 6^8 ≡ 16 (mod 19).", "hi": "फर्मा प्रमेय से 6^98 ≡ 16 (mod 19)।"}, "steps": {"en": ["Use 6^18 ≡ 1 (mod 19).", "Remainder = 16."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 16।"]}}, "maths-applications-of-integrals_Q092": {"correctOption": 1, "explanation": {"en": "Max = centre distance + radius = 2.83 + 2 = 4.83.", "hi": "अधिकतम = 2.83 + 2 = 4.83।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 4.83."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 4.83।"]}}, "maths-applications-of-integrals_Q093": {"correctOption": 2, "explanation": {"en": "By Fermat's Little Theorem, 5^18 ≡ 1 (mod 19) ⇒ 5^1055 ≡ 5^11 ≡ 6 (mod 19).", "hi": "फर्मा प्रमेय से 5^1055 ≡ 6 (mod 19)।"}, "steps": {"en": ["Use 5^18 ≡ 1 (mod 19).", "Remainder = 6."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 6।"]}}, "maths-applications-of-integrals_Q094": {"correctOption": 1, "explanation": {"en": "tan(11x)(1 − cos(11x))/x³ → 11·(11²/2) = 665.5.", "hi": "सीमा मान = 665.5।"}, "steps": {"en": ["Factor tan(kx)(1−cos(kx)).", "Result = 665.5."], "hi": ["मानक सीमा लगाएँ।", "उत्तर = 665.5।"]}}, "maths-applications-of-integrals_Q095": {"correctOption": 3, "explanation": {"en": "Latus rectum = 4a = 80, focus = (20, 0).", "hi": "नाभिलंब = 80, नाभि = (20, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 80, focus = (20, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 80, (20, 0)।"]}}, "maths-applications-of-integrals_Q096": {"correctOption": 0, "explanation": {"en": "v_3(13^27−1) = v_3(12) + v_3(27) = 1 + 3 = 4.", "hi": "LTE से v_3 = 1 + 3 = 4।"}, "steps": {"en": ["Apply LTE for odd prime 3.", "v_p = 1 + 3 = 4."], "hi": ["LTE लगाएँ।", "उत्तर = 4।"]}}, "maths-applications-of-integrals_Q097": {"correctOption": 3, "explanation": {"en": "C(9, 4) = 126.", "hi": "C(9, 4) = 126।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(9,4) = 126."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 126।"]}}, "maths-applications-of-integrals_Q098": {"correctOption": 2, "explanation": {"en": "Max = centre distance + radius = 22.47 + 3 = 25.47.", "hi": "अधिकतम = 22.47 + 3 = 25.47।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 25.47."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 25.47।"]}}, "maths-applications-of-integrals_Q099": {"correctOption": 0, "explanation": {"en": "By Fermat's Little Theorem, 3^4 ≡ 1 (mod 5) ⇒ 3^263 ≡ 3^3 ≡ 2 (mod 5).", "hi": "फर्मा प्रमेय से 3^263 ≡ 2 (mod 5)।"}, "steps": {"en": ["Use 3^4 ≡ 1 (mod 5).", "Remainder = 2."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 2।"]}}, "maths-applications-of-integrals_Q100": {"correctOption": 0, "explanation": {"en": "v_7(22^49−1) = v_7(21) + v_7(49) = 1 + 2 = 3.", "hi": "LTE से v_7 = 1 + 2 = 3।"}, "steps": {"en": ["Apply LTE for odd prime 7.", "v_p = 1 + 2 = 3."], "hi": ["LTE लगाएँ।", "उत्तर = 3।"]}}, "maths-applications-of-integrals_Q101": {"correctOption": 1, "explanation": {"en": "C(15, 3) = 455.", "hi": "C(15, 3) = 455।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(15,3) = 455."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 455।"]}}, "maths-applications-of-integrals_Q102": {"correctOption": 2, "explanation": {"en": "Max = centre distance + radius = 10.44 + 4 = 14.44.", "hi": "अधिकतम = 10.44 + 4 = 14.44।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 14.44."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 14.44।"]}}, "maths-applications-of-integrals_Q103": {"correctOption": 0, "explanation": {"en": "By Fermat's Little Theorem, 12^12 ≡ 1 (mod 13) ⇒ 12^470 ≡ 12^2 ≡ 1 (mod 13).", "hi": "फर्मा प्रमेय से 12^470 ≡ 1 (mod 13)।"}, "steps": {"en": ["Use 12^12 ≡ 1 (mod 13).", "Remainder = 1."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 1।"]}}, "maths-applications-of-integrals_Q104": {"correctOption": 2, "explanation": {"en": "Latus rectum = 4a = 24, focus = (6, 0).", "hi": "नाभिलंब = 24, नाभि = (6, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 24, focus = (6, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 24, (6, 0)।"]}}, "maths-applications-of-integrals_Q105": {"correctOption": 3, "explanation": {"en": "v_5(6^125−1) = v_5(5) + v_5(125) = 1 + 3 = 4.", "hi": "LTE से v_5 = 1 + 3 = 4।"}, "steps": {"en": ["Apply LTE for odd prime 5.", "v_p = 1 + 3 = 4."], "hi": ["LTE लगाएँ।", "उत्तर = 4।"]}}, "maths-applications-of-integrals_Q106": {"correctOption": 0, "explanation": {"en": "C(8, 3) = 56.", "hi": "C(8, 3) = 56।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(8,3) = 56."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 56।"]}}, "maths-applications-of-integrals_Q107": {"correctOption": 1, "explanation": {"en": "Max = centre distance + radius = 23.71 + 3 = 26.71.", "hi": "अधिकतम = 23.71 + 3 = 26.71।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 26.71."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 26.71।"]}}, "maths-applications-of-integrals_Q108": {"correctOption": 3, "explanation": {"en": "By Fermat's Little Theorem, 10^18 ≡ 1 (mod 19) ⇒ 10^726 ≡ 10^6 ≡ 11 (mod 19).", "hi": "फर्मा प्रमेय से 10^726 ≡ 11 (mod 19)।"}, "steps": {"en": ["Use 10^18 ≡ 1 (mod 19).", "Remainder = 11."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 11।"]}}, "maths-applications-of-integrals_Q109": {"correctOption": 0, "explanation": {"en": "v_11(45^11−1) = v_11(44) + v_11(11) = 1 + 1 = 2.", "hi": "LTE से v_11 = 1 + 1 = 2।"}, "steps": {"en": ["Apply LTE for odd prime 11.", "v_p = 1 + 1 = 2."], "hi": ["LTE लगाएँ।", "उत्तर = 2।"]}}, "maths-applications-of-integrals_Q110": {"correctOption": 0, "explanation": {"en": "C(12, 6) = 924.", "hi": "C(12, 6) = 924।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(12,6) = 924."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 924।"]}}, "maths-applications-of-integrals_Q111": {"correctOption": 2, "explanation": {"en": "Max = centre distance + radius = 3.16 + 3 = 6.16.", "hi": "अधिकतम = 3.16 + 3 = 6.16।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 6.16."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 6.16।"]}}, "maths-applications-of-integrals_Q112": {"correctOption": 1, "explanation": {"en": "By Fermat's Little Theorem, 2^12 ≡ 1 (mod 13) ⇒ 2^153 ≡ 2^9 ≡ 5 (mod 13).", "hi": "फर्मा प्रमेय से 2^153 ≡ 5 (mod 13)।"}, "steps": {"en": ["Use 2^12 ≡ 1 (mod 13).", "Remainder = 5."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 5।"]}}, "maths-applications-of-integrals_Q113": {"correctOption": 2, "explanation": {"en": "tan(19x)(1 − cos(19x))/x³ → 19·(19²/2) = 3429.5.", "hi": "सीमा मान = 3429.5।"}, "steps": {"en": ["Factor tan(kx)(1−cos(kx)).", "Result = 3429.5."], "hi": ["मानक सीमा लगाएँ।", "उत्तर = 3429.5।"]}}, "maths-applications-of-integrals_Q114": {"correctOption": 0, "explanation": {"en": "C(9, 6) = 84.", "hi": "C(9, 6) = 84।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(9,6) = 84."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 84।"]}}, "maths-applications-of-integrals_Q115": {"correctOption": 0, "explanation": {"en": "Max = centre distance + radius = 9.22 + 4 = 13.22.", "hi": "अधिकतम = 9.22 + 4 = 13.22।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 13.22."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 13.22।"]}}, "maths-applications-of-integrals_Q116": {"correctOption": 1, "explanation": {"en": "By Fermat's Little Theorem, 11^18 ≡ 1 (mod 19) ⇒ 11^1100 ≡ 11^2 ≡ 7 (mod 19).", "hi": "फर्मा प्रमेय से 11^1100 ≡ 7 (mod 19)।"}, "steps": {"en": ["Use 11^18 ≡ 1 (mod 19).", "Remainder = 7."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 7।"]}}, "maths-applications-of-integrals_Q117": {"correctOption": 1, "explanation": {"en": "tan(16x)(1 − cos(16x))/x³ → 16·(16²/2) = 2048.0.", "hi": "सीमा मान = 2048.0।"}, "steps": {"en": ["Factor tan(kx)(1−cos(kx)).", "Result = 2048.0."], "hi": ["मानक सीमा लगाएँ।", "उत्तर = 2048.0।"]}}, "maths-applications-of-integrals_Q118": {"correctOption": 3, "explanation": {"en": "Latus rectum = 4a = 12, focus = (3, 0).", "hi": "नाभिलंब = 12, नाभि = (3, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 12, focus = (3, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 12, (3, 0)।"]}}, "maths-applications-of-integrals_Q119": {"correctOption": 2, "explanation": {"en": "C(9, 3) = 84.", "hi": "C(9, 3) = 84।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(9,3) = 84."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 84।"]}}, "maths-applications-of-integrals_Q120": {"correctOption": 1, "explanation": {"en": "Max = centre distance + radius = 24.41 + 1 = 25.41.", "hi": "अधिकतम = 24.41 + 1 = 25.41।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 25.41."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 25.41।"]}}, "maths-applications-of-integrals_Q121": {"correctOption": 0, "explanation": {"en": "By Fermat's Little Theorem, 4^4 ≡ 1 (mod 5) ⇒ 4^267 ≡ 4^3 ≡ 4 (mod 5).", "hi": "फर्मा प्रमेय से 4^267 ≡ 4 (mod 5)।"}, "steps": {"en": ["Use 4^4 ≡ 1 (mod 5).", "Remainder = 4."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 4।"]}}, "maths-applications-of-integrals_Q122": {"correctOption": 0, "explanation": {"en": "C(11, 4) = 330.", "hi": "C(11, 4) = 330।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(11,4) = 330."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 330।"]}}, "maths-applications-of-integrals_Q123": {"correctOption": 3, "explanation": {"en": "Max = centre distance + radius = 5.1 + 2 = 7.1.", "hi": "अधिकतम = 5.1 + 2 = 7.1।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 7.1."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 7.1।"]}}, "maths-applications-of-integrals_Q124": {"correctOption": 3, "explanation": {"en": "By Fermat's Little Theorem, 3^6 ≡ 1 (mod 7) ⇒ 3^34 ≡ 3^4 ≡ 4 (mod 7).", "hi": "फर्मा प्रमेय से 3^34 ≡ 4 (mod 7)।"}, "steps": {"en": ["Use 3^6 ≡ 1 (mod 7).", "Remainder = 4."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 4।"]}}, "maths-applications-of-integrals_Q125": {"correctOption": 2, "explanation": {"en": "Latus rectum = 4a = 164, focus = (41, 0).", "hi": "नाभिलंब = 164, नाभि = (41, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 164, focus = (41, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 164, (41, 0)।"]}}, "maths-applications-of-integrals_Q126": {"correctOption": 1, "explanation": {"en": "v_3(7^81−1) = v_3(6) + v_3(81) = 1 + 4 = 5.", "hi": "LTE से v_3 = 1 + 4 = 5।"}, "steps": {"en": ["Apply LTE for odd prime 3.", "v_p = 1 + 4 = 5."], "hi": ["LTE लगाएँ।", "उत्तर = 5।"]}}, "maths-applications-of-integrals_Q127": {"correctOption": 1, "explanation": {"en": "C(12, 4) = 495.", "hi": "C(12, 4) = 495।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(12,4) = 495."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 495।"]}}, "maths-applications-of-integrals_Q128": {"correctOption": 0, "explanation": {"en": "Max = centre distance + radius = 9.06 + 5 = 14.06.", "hi": "अधिकतम = 9.06 + 5 = 14.06।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 14.06."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 14.06।"]}}, "maths-applications-of-integrals_Q129": {"correctOption": 2, "explanation": {"en": "By Fermat's Little Theorem, 17^18 ≡ 1 (mod 19) ⇒ 17^978 ≡ 17^6 ≡ 7 (mod 19).", "hi": "फर्मा प्रमेय से 17^978 ≡ 7 (mod 19)।"}, "steps": {"en": ["Use 17^18 ≡ 1 (mod 19).", "Remainder = 7."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 7।"]}}, "maths-applications-of-integrals_Q130": {"correctOption": 3, "explanation": {"en": "v_11(12^121−1) = v_11(11) + v_11(121) = 1 + 2 = 3.", "hi": "LTE से v_11 = 1 + 2 = 3।"}, "steps": {"en": ["Apply LTE for odd prime 11.", "v_p = 1 + 2 = 3."], "hi": ["LTE लगाएँ।", "उत्तर = 3।"]}}, "maths-applications-of-integrals_Q131": {"correctOption": 2, "explanation": {"en": "C(13, 2) = 78.", "hi": "C(13, 2) = 78।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(13,2) = 78."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 78।"]}}, "maths-applications-of-integrals_Q132": {"correctOption": 2, "explanation": {"en": "Max = centre distance + radius = 7.07 + 4 = 11.07.", "hi": "अधिकतम = 7.07 + 4 = 11.07।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 11.07."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 11.07।"]}}, "maths-applications-of-integrals_Q133": {"correctOption": 2, "explanation": {"en": "By Fermat's Little Theorem, 8^10 ≡ 1 (mod 11) ⇒ 8^457 ≡ 8^7 ≡ 2 (mod 11).", "hi": "फर्मा प्रमेय से 8^457 ≡ 2 (mod 11)।"}, "steps": {"en": ["Use 8^10 ≡ 1 (mod 11).", "Remainder = 2."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 2।"]}}, "maths-applications-of-integrals_Q134": {"correctOption": 3, "explanation": {"en": "tan(18x)(1 − cos(18x))/x³ → 18·(18²/2) = 2916.0.", "hi": "सीमा मान = 2916.0।"}, "steps": {"en": ["Factor tan(kx)(1−cos(kx)).", "Result = 2916.0."], "hi": ["मानक सीमा लगाएँ।", "उत्तर = 2916.0।"]}}, "maths-applications-of-integrals_Q135": {"correctOption": 2, "explanation": {"en": "Latus rectum = 4a = 48, focus = (12, 0).", "hi": "नाभिलंब = 48, नाभि = (12, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 48, focus = (12, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 48, (12, 0)।"]}}, "maths-applications-of-integrals_Q136": {"correctOption": 0, "explanation": {"en": "v_7(15^2401−1) = v_7(14) + v_7(2401) = 1 + 4 = 5.", "hi": "LTE से v_7 = 1 + 4 = 5।"}, "steps": {"en": ["Apply LTE for odd prime 7.", "v_p = 1 + 4 = 5."], "hi": ["LTE लगाएँ।", "उत्तर = 5।"]}}, "maths-applications-of-integrals_Q137": {"correctOption": 3, "explanation": {"en": "C(16, 6) = 8008.", "hi": "C(16, 6) = 8008।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(16,6) = 8008."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 8008।"]}}, "maths-applications-of-integrals_Q138": {"correctOption": 1, "explanation": {"en": "Max = centre distance + radius = 10.0 + 3 = 13.0.", "hi": "अधिकतम = 10.0 + 3 = 13.0।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 13.0."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 13.0।"]}}, "maths-applications-of-integrals_Q139": {"correctOption": 2, "explanation": {"en": "By Fermat's Little Theorem, 3^4 ≡ 1 (mod 5) ⇒ 3^227 ≡ 3^3 ≡ 2 (mod 5).", "hi": "फर्मा प्रमेय से 3^227 ≡ 2 (mod 5)।"}, "steps": {"en": ["Use 3^4 ≡ 1 (mod 5).", "Remainder = 2."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 2।"]}}, "maths-applications-of-integrals_Q140": {"correctOption": 2, "explanation": {"en": "v_7(36^2401−1) = v_7(35) + v_7(2401) = 1 + 4 = 5.", "hi": "LTE से v_7 = 1 + 4 = 5।"}, "steps": {"en": ["Apply LTE for odd prime 7.", "v_p = 1 + 4 = 5."], "hi": ["LTE लगाएँ।", "उत्तर = 5।"]}}, "maths-applications-of-integrals_Q141": {"correctOption": 0, "explanation": {"en": "Max = centre distance + radius = 12.0 + 5 = 17.0.", "hi": "अधिकतम = 12.0 + 5 = 17.0।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 17.0."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 17.0।"]}}, "maths-applications-of-integrals_Q142": {"correctOption": 3, "explanation": {"en": "By Fermat's Little Theorem, 4^10 ≡ 1 (mod 11) ⇒ 4^417 ≡ 4^7 ≡ 5 (mod 11).", "hi": "फर्मा प्रमेय से 4^417 ≡ 5 (mod 11)।"}, "steps": {"en": ["Use 4^10 ≡ 1 (mod 11).", "Remainder = 5."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 5।"]}}, "maths-applications-of-integrals_Q143": {"correctOption": 1, "explanation": {"en": "tan(21x)(1 − cos(21x))/x³ → 21·(21²/2) = 4630.5.", "hi": "सीमा मान = 4630.5।"}, "steps": {"en": ["Factor tan(kx)(1−cos(kx)).", "Result = 4630.5."], "hi": ["मानक सीमा लगाएँ।", "उत्तर = 4630.5।"]}}, "maths-applications-of-integrals_Q144": {"correctOption": 2, "explanation": {"en": "Latus rectum = 4a = 120, focus = (30, 0).", "hi": "नाभिलंब = 120, नाभि = (30, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 120, focus = (30, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 120, (30, 0)।"]}}, "maths-applications-of-integrals_Q145": {"correctOption": 3, "explanation": {"en": "v_7(29^343−1) = v_7(28) + v_7(343) = 1 + 3 = 4.", "hi": "LTE से v_7 = 1 + 3 = 4।"}, "steps": {"en": ["Apply LTE for odd prime 7.", "v_p = 1 + 3 = 4."], "hi": ["LTE लगाएँ।", "उत्तर = 4।"]}}, "maths-applications-of-integrals_Q146": {"correctOption": 0, "explanation": {"en": "Max = centre distance + radius = 13.6 + 2 = 15.6.", "hi": "अधिकतम = 13.6 + 2 = 15.6।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 15.6."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 15.6।"]}}, "maths-applications-of-integrals_Q147": {"correctOption": 1, "explanation": {"en": "By Fermat's Little Theorem, 5^6 ≡ 1 (mod 7) ⇒ 5^295 ≡ 5^1 ≡ 5 (mod 7).", "hi": "फर्मा प्रमेय से 5^295 ≡ 5 (mod 7)।"}, "steps": {"en": ["Use 5^6 ≡ 1 (mod 7).", "Remainder = 5."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 5।"]}}, "maths-applications-of-integrals_Q148": {"correctOption": 2, "explanation": {"en": "v_3(4^27−1) = v_3(3) + v_3(27) = 1 + 3 = 4.", "hi": "LTE से v_3 = 1 + 3 = 4।"}, "steps": {"en": ["Apply LTE for odd prime 3.", "v_p = 1 + 3 = 4."], "hi": ["LTE लगाएँ।", "उत्तर = 4।"]}}, "maths-applications-of-integrals_Q149": {"correctOption": 0, "explanation": {"en": "C(13, 7) = 1716.", "hi": "C(13, 7) = 1716।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(13,7) = 1716."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 1716।"]}}, "maths-applications-of-integrals_Q150": {"correctOption": 0, "explanation": {"en": "Max = centre distance + radius = 7.81 + 2 = 9.81.", "hi": "अधिकतम = 7.81 + 2 = 9.81।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 9.81."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 9.81।"]}}, "maths-applications-of-integrals_Q151": {"correctOption": 2, "explanation": {"en": "By Fermat's Little Theorem, 5^6 ≡ 1 (mod 7) ⇒ 5^393 ≡ 5^3 ≡ 6 (mod 7).", "hi": "फर्मा प्रमेय से 5^393 ≡ 6 (mod 7)।"}, "steps": {"en": ["Use 5^6 ≡ 1 (mod 7).", "Remainder = 6."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 6।"]}}, "maths-applications-of-integrals_Q152": {"correctOption": 0, "explanation": {"en": "Latus rectum = 4a = 132, focus = (33, 0).", "hi": "नाभिलंब = 132, नाभि = (33, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 132, focus = (33, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 132, (33, 0)।"]}}, "maths-applications-of-integrals_Q153": {"correctOption": 0, "explanation": {"en": "v_7(8^49−1) = v_7(7) + v_7(49) = 1 + 2 = 3.", "hi": "LTE से v_7 = 1 + 2 = 3।"}, "steps": {"en": ["Apply LTE for odd prime 7.", "v_p = 1 + 2 = 3."], "hi": ["LTE लगाएँ।", "उत्तर = 3।"]}}, "maths-applications-of-integrals_Q154": {"correctOption": 0, "explanation": {"en": "C(14, 4) = 1001.", "hi": "C(14, 4) = 1001।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(14,4) = 1001."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 1001।"]}}, "maths-applications-of-integrals_Q155": {"correctOption": 3, "explanation": {"en": "Max = centre distance + radius = 8.0 + 3 = 11.0.", "hi": "अधिकतम = 8.0 + 3 = 11.0।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 11.0."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 11.0।"]}}, "maths-applications-of-integrals_Q156": {"correctOption": 2, "explanation": {"en": "By Fermat's Little Theorem, 9^18 ≡ 1 (mod 19) ⇒ 9^777 ≡ 9^3 ≡ 7 (mod 19).", "hi": "फर्मा प्रमेय से 9^777 ≡ 7 (mod 19)।"}, "steps": {"en": ["Use 9^18 ≡ 1 (mod 19).", "Remainder = 7."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 7।"]}}, "maths-applications-of-integrals_Q157": {"correctOption": 3, "explanation": {"en": "tan(17x)(1 − cos(17x))/x³ → 17·(17²/2) = 2456.5.", "hi": "सीमा मान = 2456.5।"}, "steps": {"en": ["Factor tan(kx)(1−cos(kx)).", "Result = 2456.5."], "hi": ["मानक सीमा लगाएँ।", "उत्तर = 2456.5।"]}}, "maths-applications-of-integrals_Q158": {"correctOption": 3, "explanation": {"en": "Latus rectum = 4a = 136, focus = (34, 0).", "hi": "नाभिलंब = 136, नाभि = (34, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 136, focus = (34, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 136, (34, 0)।"]}}, "maths-applications-of-integrals_Q159": {"correctOption": 1, "explanation": {"en": "v_11(56^121−1) = v_11(55) + v_11(121) = 1 + 2 = 3.", "hi": "LTE से v_11 = 1 + 2 = 3।"}, "steps": {"en": ["Apply LTE for odd prime 11.", "v_p = 1 + 2 = 3."], "hi": ["LTE लगाएँ।", "उत्तर = 3।"]}}, "maths-applications-of-integrals_Q160": {"correctOption": 2, "explanation": {"en": "Max = centre distance + radius = 22.56 + 6 = 28.56.", "hi": "अधिकतम = 22.56 + 6 = 28.56।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 28.56."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 28.56।"]}}, "maths-applications-of-integrals_Q161": {"correctOption": 2, "explanation": {"en": "By Fermat's Little Theorem, 3^12 ≡ 1 (mod 13) ⇒ 3^616 ≡ 3^4 ≡ 3 (mod 13).", "hi": "फर्मा प्रमेय से 3^616 ≡ 3 (mod 13)।"}, "steps": {"en": ["Use 3^12 ≡ 1 (mod 13).", "Remainder = 3."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 3।"]}}, "maths-applications-of-integrals_Q162": {"correctOption": 0, "explanation": {"en": "v_11(45^14641−1) = v_11(44) + v_11(14641) = 1 + 4 = 5.", "hi": "LTE से v_11 = 1 + 4 = 5।"}, "steps": {"en": ["Apply LTE for odd prime 11.", "v_p = 1 + 4 = 5."], "hi": ["LTE लगाएँ।", "उत्तर = 5।"]}}, "maths-applications-of-integrals_Q163": {"correctOption": 1, "explanation": {"en": "Max = centre distance + radius = 13.0 + 1 = 14.0.", "hi": "अधिकतम = 13.0 + 1 = 14.0।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 14.0."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 14.0।"]}}, "maths-applications-of-integrals_Q164": {"correctOption": 2, "explanation": {"en": "By Fermat's Little Theorem, 4^16 ≡ 1 (mod 17) ⇒ 4^269 ≡ 4^13 ≡ 4 (mod 17).", "hi": "फर्मा प्रमेय से 4^269 ≡ 4 (mod 17)।"}, "steps": {"en": ["Use 4^16 ≡ 1 (mod 17).", "Remainder = 4."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 4।"]}}, "maths-applications-of-integrals_Q165": {"correctOption": 2, "explanation": {"en": "Latus rectum = 4a = 96, focus = (24, 0).", "hi": "नाभिलंब = 96, नाभि = (24, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 96, focus = (24, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 96, (24, 0)।"]}}, "maths-applications-of-integrals_Q166": {"correctOption": 3, "explanation": {"en": "C(14, 7) = 3432.", "hi": "C(14, 7) = 3432।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(14,7) = 3432."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 3432।"]}}, "maths-applications-of-integrals_Q167": {"correctOption": 0, "explanation": {"en": "Max = centre distance + radius = 21.4 + 1 = 22.4.", "hi": "अधिकतम = 21.4 + 1 = 22.4।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 22.4."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 22.4।"]}}, "maths-applications-of-integrals_Q168": {"correctOption": 1, "explanation": {"en": "By Fermat's Little Theorem, 4^10 ≡ 1 (mod 11) ⇒ 4^742 ≡ 4^2 ≡ 5 (mod 11).", "hi": "फर्मा प्रमेय से 4^742 ≡ 5 (mod 11)।"}, "steps": {"en": ["Use 4^10 ≡ 1 (mod 11).", "Remainder = 5."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 5।"]}}, "maths-applications-of-integrals_Q169": {"correctOption": 2, "explanation": {"en": "tan(22x)(1 − cos(22x))/x³ → 22·(22²/2) = 5324.0.", "hi": "सीमा मान = 5324.0।"}, "steps": {"en": ["Factor tan(kx)(1−cos(kx)).", "Result = 5324.0."], "hi": ["मानक सीमा लगाएँ।", "उत्तर = 5324.0।"]}}, "maths-applications-of-integrals_Q170": {"correctOption": 2, "explanation": {"en": "Latus rectum = 4a = 112, focus = (28, 0).", "hi": "नाभिलंब = 112, नाभि = (28, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 112, focus = (28, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 112, (28, 0)।"]}}, "maths-applications-of-integrals_Q171": {"correctOption": 3, "explanation": {"en": "C(17, 4) = 2380.", "hi": "C(17, 4) = 2380।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(17,4) = 2380."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 2380।"]}}, "maths-applications-of-integrals_Q172": {"correctOption": 2, "explanation": {"en": "Max = centre distance + radius = 21.84 + 5 = 26.84.", "hi": "अधिकतम = 21.84 + 5 = 26.84।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 26.84."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 26.84।"]}}, "maths-applications-of-integrals_Q173": {"correctOption": 1, "explanation": {"en": "By Fermat's Little Theorem, 4^18 ≡ 1 (mod 19) ⇒ 4^552 ≡ 4^12 ≡ 7 (mod 19).", "hi": "फर्मा प्रमेय से 4^552 ≡ 7 (mod 19)।"}, "steps": {"en": ["Use 4^18 ≡ 1 (mod 19).", "Remainder = 7."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 7।"]}}, "maths-applications-of-integrals_Q174": {"correctOption": 1, "explanation": {"en": "v_3(13^81−1) = v_3(12) + v_3(81) = 1 + 4 = 5.", "hi": "LTE से v_3 = 1 + 4 = 5।"}, "steps": {"en": ["Apply LTE for odd prime 3.", "v_p = 1 + 4 = 5."], "hi": ["LTE लगाएँ।", "उत्तर = 5।"]}}, "maths-applications-of-integrals_Q175": {"correctOption": 0, "explanation": {"en": "C(18, 2) = 153.", "hi": "C(18, 2) = 153।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(18,2) = 153."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 153।"]}}, "maths-applications-of-integrals_Q176": {"correctOption": 0, "explanation": {"en": "Max = centre distance + radius = 3.16 + 3 = 6.16.", "hi": "अधिकतम = 3.16 + 3 = 6.16।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 6.16."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 6.16।"]}}, "maths-applications-of-integrals_Q177": {"correctOption": 0, "explanation": {"en": "By Fermat's Little Theorem, 5^18 ≡ 1 (mod 19) ⇒ 5^1354 ≡ 5^4 ≡ 17 (mod 19).", "hi": "फर्मा प्रमेय से 5^1354 ≡ 17 (mod 19)।"}, "steps": {"en": ["Use 5^18 ≡ 1 (mod 19).", "Remainder = 17."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 17।"]}}, "maths-applications-of-integrals_Q178": {"correctOption": 1, "explanation": {"en": "Latus rectum = 4a = 100, focus = (25, 0).", "hi": "नाभिलंब = 100, नाभि = (25, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 100, focus = (25, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 100, (25, 0)।"]}}, "maths-applications-of-integrals_Q179": {"correctOption": 3, "explanation": {"en": "C(7, 5) = 21.", "hi": "C(7, 5) = 21।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(7,5) = 21."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 21।"]}}, "maths-applications-of-integrals_Q180": {"correctOption": 0, "explanation": {"en": "Max = centre distance + radius = 4.24 + 1 = 5.24.", "hi": "अधिकतम = 4.24 + 1 = 5.24।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 5.24."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 5.24।"]}}, "maths-applications-of-integrals_Q181": {"correctOption": 2, "explanation": {"en": "By Fermat's Little Theorem, 2^10 ≡ 1 (mod 11) ⇒ 2^368 ≡ 2^8 ≡ 3 (mod 11).", "hi": "फर्मा प्रमेय से 2^368 ≡ 3 (mod 11)।"}, "steps": {"en": ["Use 2^10 ≡ 1 (mod 11).", "Remainder = 3."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 3।"]}}, "maths-applications-of-integrals_Q182": {"correctOption": 3, "explanation": {"en": "Latus rectum = 4a = 160, focus = (40, 0).", "hi": "नाभिलंब = 160, नाभि = (40, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 160, focus = (40, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 160, (40, 0)।"]}}, "maths-applications-of-integrals_Q183": {"correctOption": 1, "explanation": {"en": "v_11(56^1331−1) = v_11(55) + v_11(1331) = 1 + 3 = 4.", "hi": "LTE से v_11 = 1 + 3 = 4।"}, "steps": {"en": ["Apply LTE for odd prime 11.", "v_p = 1 + 3 = 4."], "hi": ["LTE लगाएँ।", "उत्तर = 4।"]}}, "maths-applications-of-integrals_Q184": {"correctOption": 1, "explanation": {"en": "C(17, 6) = 12376.", "hi": "C(17, 6) = 12376।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(17,6) = 12376."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 12376।"]}}, "maths-applications-of-integrals_Q185": {"correctOption": 0, "explanation": {"en": "Max = centre distance + radius = 23.19 + 5 = 28.19.", "hi": "अधिकतम = 23.19 + 5 = 28.19।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 28.19."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 28.19।"]}}, "maths-applications-of-integrals_Q186": {"correctOption": 1, "explanation": {"en": "By Fermat's Little Theorem, 4^6 ≡ 1 (mod 7) ⇒ 4^376 ≡ 4^4 ≡ 4 (mod 7).", "hi": "फर्मा प्रमेय से 4^376 ≡ 4 (mod 7)।"}, "steps": {"en": ["Use 4^6 ≡ 1 (mod 7).", "Remainder = 4."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 4।"]}}, "maths-applications-of-integrals_Q187": {"correctOption": 3, "explanation": {"en": "Latus rectum = 4a = 16, focus = (4, 0).", "hi": "नाभिलंब = 16, नाभि = (4, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 16, focus = (4, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 16, (4, 0)।"]}}, "maths-applications-of-integrals_Q188": {"correctOption": 2, "explanation": {"en": "Max = centre distance + radius = 5.83 + 2 = 7.83.", "hi": "अधिकतम = 5.83 + 2 = 7.83।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 7.83."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 7.83।"]}}, "maths-applications-of-integrals_Q189": {"correctOption": 1, "explanation": {"en": "By Fermat's Little Theorem, 3^4 ≡ 1 (mod 5) ⇒ 3^299 ≡ 3^3 ≡ 2 (mod 5).", "hi": "फर्मा प्रमेय से 3^299 ≡ 2 (mod 5)।"}, "steps": {"en": ["Use 3^4 ≡ 1 (mod 5).", "Remainder = 2."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 2।"]}}, "maths-applications-of-integrals_Q190": {"correctOption": 0, "explanation": {"en": "Latus rectum = 4a = 88, focus = (22, 0).", "hi": "नाभिलंब = 88, नाभि = (22, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 88, focus = (22, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 88, (22, 0)।"]}}, "maths-applications-of-integrals_Q191": {"correctOption": 3, "explanation": {"en": "Max = centre distance + radius = 13.6 + 3 = 16.6.", "hi": "अधिकतम = 13.6 + 3 = 16.6।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 16.6."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 16.6।"]}}, "maths-applications-of-integrals_Q192": {"correctOption": 0, "explanation": {"en": "By Fermat's Little Theorem, 10^10 ≡ 1 (mod 11) ⇒ 10^486 ≡ 10^6 ≡ 1 (mod 11).", "hi": "फर्मा प्रमेय से 10^486 ≡ 1 (mod 11)।"}, "steps": {"en": ["Use 10^10 ≡ 1 (mod 11).", "Remainder = 1."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 1।"]}}, "maths-applications-of-integrals_Q193": {"correctOption": 1, "explanation": {"en": "C(11, 7) = 330.", "hi": "C(11, 7) = 330।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(11,7) = 330."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 330।"]}}, "maths-applications-of-integrals_Q194": {"correctOption": 1, "explanation": {"en": "Max = centre distance + radius = 22.85 + 2 = 24.85.", "hi": "अधिकतम = 22.85 + 2 = 24.85।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 24.85."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 24.85।"]}}, "maths-applications-of-integrals_Q195": {"correctOption": 2, "explanation": {"en": "By Fermat's Little Theorem, 16^16 ≡ 1 (mod 17) ⇒ 16^331 ≡ 16^11 ≡ 16 (mod 17).", "hi": "फर्मा प्रमेय से 16^331 ≡ 16 (mod 17)।"}, "steps": {"en": ["Use 16^16 ≡ 1 (mod 17).", "Remainder = 16."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 16।"]}}, "maths-applications-of-integrals_Q196": {"correctOption": 3, "explanation": {"en": "v_5(11^5−1) = v_5(10) + v_5(5) = 1 + 1 = 2.", "hi": "LTE से v_5 = 1 + 1 = 2।"}, "steps": {"en": ["Apply LTE for odd prime 5.", "v_p = 1 + 1 = 2."], "hi": ["LTE लगाएँ।", "उत्तर = 2।"]}}, "maths-applications-of-integrals_Q197": {"correctOption": 2, "explanation": {"en": "Max = centre distance + radius = 10.2 + 6 = 16.2.", "hi": "अधिकतम = 10.2 + 6 = 16.2।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 16.2."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 16.2।"]}}, "maths-applications-of-integrals_Q198": {"correctOption": 0, "explanation": {"en": "By Fermat's Little Theorem, 4^18 ≡ 1 (mod 19) ⇒ 4^1158 ≡ 4^6 ≡ 11 (mod 19).", "hi": "फर्मा प्रमेय से 4^1158 ≡ 11 (mod 19)।"}, "steps": {"en": ["Use 4^18 ≡ 1 (mod 19).", "Remainder = 11."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 11।"]}}, "maths-applications-of-integrals_Q199": {"correctOption": 1, "explanation": {"en": "v_7(36^7−1) = v_7(35) + v_7(7) = 1 + 1 = 2.", "hi": "LTE से v_7 = 1 + 1 = 2।"}, "steps": {"en": ["Apply LTE for odd prime 7.", "v_p = 1 + 1 = 2."], "hi": ["LTE लगाएँ।", "उत्तर = 2।"]}}, "maths-applications-of-integrals_Q200": {"correctOption": 2, "explanation": {"en": "C(10, 6) = 210.", "hi": "C(10, 6) = 210।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(10,6) = 210."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 210।"]}}, "maths-applications-of-integrals_Q201": {"correctOption": 1, "explanation": {"en": "Max = centre distance + radius = 10.2 + 1 = 11.2.", "hi": "अधिकतम = 10.2 + 1 = 11.2।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 11.2."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 11.2।"]}}, "maths-applications-of-integrals_Q202": {"correctOption": 2, "explanation": {"en": "By Fermat's Little Theorem, 11^16 ≡ 1 (mod 17) ⇒ 11^488 ≡ 11^8 ≡ 16 (mod 17).", "hi": "फर्मा प्रमेय से 11^488 ≡ 16 (mod 17)।"}, "steps": {"en": ["Use 11^16 ≡ 1 (mod 17).", "Remainder = 16."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 16।"]}}, "maths-applications-of-integrals_Q203": {"correctOption": 3, "explanation": {"en": "Latus rectum = 4a = 124, focus = (31, 0).", "hi": "नाभिलंब = 124, नाभि = (31, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 124, focus = (31, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 124, (31, 0)।"]}}, "maths-applications-of-integrals_Q204": {"correctOption": 2, "explanation": {"en": "Max = centre distance + radius = 11.7 + 3 = 14.7.", "hi": "अधिकतम = 11.7 + 3 = 14.7।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 14.7."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 14.7।"]}}, "maths-applications-of-integrals_Q205": {"correctOption": 0, "explanation": {"en": "By Fermat's Little Theorem, 4^6 ≡ 1 (mod 7) ⇒ 4^263 ≡ 4^5 ≡ 2 (mod 7).", "hi": "फर्मा प्रमेय से 4^263 ≡ 2 (mod 7)।"}, "steps": {"en": ["Use 4^6 ≡ 1 (mod 7).", "Remainder = 2."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 2।"]}}, "maths-applications-of-integrals_Q206": {"correctOption": 2, "explanation": {"en": "Latus rectum = 4a = 68, focus = (17, 0).", "hi": "नाभिलंब = 68, नाभि = (17, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 68, focus = (17, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 68, (17, 0)।"]}}, "maths-applications-of-integrals_Q207": {"correctOption": 1, "explanation": {"en": "C(15, 6) = 5005.", "hi": "C(15, 6) = 5005।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(15,6) = 5005."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 5005।"]}}, "maths-applications-of-integrals_Q208": {"correctOption": 0, "explanation": {"en": "Max = centre distance + radius = 5.39 + 4 = 9.39.", "hi": "अधिकतम = 5.39 + 4 = 9.39।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 9.39."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 9.39।"]}}, "maths-applications-of-integrals_Q209": {"correctOption": 3, "explanation": {"en": "By Fermat's Little Theorem, 8^10 ≡ 1 (mod 11) ⇒ 8^71 ≡ 8^1 ≡ 8 (mod 11).", "hi": "फर्मा प्रमेय से 8^71 ≡ 8 (mod 11)।"}, "steps": {"en": ["Use 8^10 ≡ 1 (mod 11).", "Remainder = 8."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 8।"]}}, "maths-applications-of-integrals_Q210": {"correctOption": 0, "explanation": {"en": "C(14, 6) = 3003.", "hi": "C(14, 6) = 3003।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(14,6) = 3003."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 3003।"]}}, "maths-applications-of-integrals_Q211": {"correctOption": 3, "explanation": {"en": "Max = centre distance + radius = 11.66 + 6 = 17.66.", "hi": "अधिकतम = 11.66 + 6 = 17.66।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 17.66."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 17.66।"]}}, "maths-applications-of-integrals_Q212": {"correctOption": 3, "explanation": {"en": "By Fermat's Little Theorem, 4^6 ≡ 1 (mod 7) ⇒ 4^431 ≡ 4^5 ≡ 2 (mod 7).", "hi": "फर्मा प्रमेय से 4^431 ≡ 2 (mod 7)।"}, "steps": {"en": ["Use 4^6 ≡ 1 (mod 7).", "Remainder = 2."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 2।"]}}, "maths-applications-of-integrals_Q213": {"correctOption": 0, "explanation": {"en": "v_5(11^125−1) = v_5(10) + v_5(125) = 1 + 3 = 4.", "hi": "LTE से v_5 = 1 + 3 = 4।"}, "steps": {"en": ["Apply LTE for odd prime 5.", "v_p = 1 + 3 = 4."], "hi": ["LTE लगाएँ।", "उत्तर = 4।"]}}, "maths-applications-of-integrals_Q214": {"correctOption": 0, "explanation": {"en": "C(17, 3) = 680.", "hi": "C(17, 3) = 680।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(17,3) = 680."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 680।"]}}, "maths-applications-of-integrals_Q215": {"correctOption": 0, "explanation": {"en": "Max = centre distance + radius = 15.0 + 5 = 20.0.", "hi": "अधिकतम = 15.0 + 5 = 20.0।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 20.0."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 20.0।"]}}, "maths-applications-of-integrals_Q216": {"correctOption": 1, "explanation": {"en": "By Fermat's Little Theorem, 7^10 ≡ 1 (mod 11) ⇒ 7^315 ≡ 7^5 ≡ 10 (mod 11).", "hi": "फर्मा प्रमेय से 7^315 ≡ 10 (mod 11)।"}, "steps": {"en": ["Use 7^10 ≡ 1 (mod 11).", "Remainder = 10."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 10।"]}}, "maths-applications-of-integrals_Q217": {"correctOption": 0, "explanation": {"en": "v_3(7^3−1) = v_3(6) + v_3(3) = 1 + 1 = 2.", "hi": "LTE से v_3 = 1 + 1 = 2।"}, "steps": {"en": ["Apply LTE for odd prime 3.", "v_p = 1 + 1 = 2."], "hi": ["LTE लगाएँ।", "उत्तर = 2।"]}}, "maths-applications-of-integrals_Q218": {"correctOption": 3, "explanation": {"en": "C(18, 3) = 816.", "hi": "C(18, 3) = 816।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(18,3) = 816."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 816।"]}}, "maths-applications-of-integrals_Q219": {"correctOption": 0, "explanation": {"en": "Max = centre distance + radius = 16.76 + 5 = 21.76.", "hi": "अधिकतम = 16.76 + 5 = 21.76।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 21.76."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 21.76।"]}}, "maths-applications-of-integrals_Q220": {"correctOption": 3, "explanation": {"en": "By Fermat's Little Theorem, 3^6 ≡ 1 (mod 7) ⇒ 3^55 ≡ 3^1 ≡ 3 (mod 7).", "hi": "फर्मा प्रमेय से 3^55 ≡ 3 (mod 7)।"}, "steps": {"en": ["Use 3^6 ≡ 1 (mod 7).", "Remainder = 3."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 3।"]}}, "maths-applications-of-integrals_Q221": {"correctOption": 0, "explanation": {"en": "Latus rectum = 4a = 168, focus = (42, 0).", "hi": "नाभिलंब = 168, नाभि = (42, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 168, focus = (42, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 168, (42, 0)।"]}}, "maths-applications-of-integrals_Q222": {"correctOption": 0, "explanation": {"en": "v_7(8^2401−1) = v_7(7) + v_7(2401) = 1 + 4 = 5.", "hi": "LTE से v_7 = 1 + 4 = 5।"}, "steps": {"en": ["Apply LTE for odd prime 7.", "v_p = 1 + 4 = 5."], "hi": ["LTE लगाएँ।", "उत्तर = 5।"]}}, "maths-applications-of-integrals_Q223": {"correctOption": 3, "explanation": {"en": "C(7, 3) = 35.", "hi": "C(7, 3) = 35।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(7,3) = 35."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 35।"]}}, "maths-applications-of-integrals_Q224": {"correctOption": 2, "explanation": {"en": "Max = centre distance + radius = 10.77 + 2 = 12.77.", "hi": "अधिकतम = 10.77 + 2 = 12.77।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 12.77."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 12.77।"]}}, "maths-applications-of-integrals_Q225": {"correctOption": 0, "explanation": {"en": "By Fermat's Little Theorem, 4^18 ≡ 1 (mod 19) ⇒ 4^371 ≡ 4^11 ≡ 16 (mod 19).", "hi": "फर्मा प्रमेय से 4^371 ≡ 16 (mod 19)।"}, "steps": {"en": ["Use 4^18 ≡ 1 (mod 19).", "Remainder = 16."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 16।"]}}, "maths-applications-of-integrals_Q226": {"correctOption": 2, "explanation": {"en": "v_3(10^81−1) = v_3(9) + v_3(81) = 2 + 4 = 6.", "hi": "LTE से v_3 = 2 + 4 = 6।"}, "steps": {"en": ["Apply LTE for odd prime 3.", "v_p = 2 + 4 = 6."], "hi": ["LTE लगाएँ।", "उत्तर = 6।"]}}, "maths-applications-of-integrals_Q227": {"correctOption": 2, "explanation": {"en": "Max = centre distance + radius = 5.1 + 4 = 9.1.", "hi": "अधिकतम = 5.1 + 4 = 9.1।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 9.1."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 9.1।"]}}, "maths-applications-of-integrals_Q228": {"correctOption": 3, "explanation": {"en": "By Fermat's Little Theorem, 10^12 ≡ 1 (mod 13) ⇒ 10^107 ≡ 10^11 ≡ 4 (mod 13).", "hi": "फर्मा प्रमेय से 10^107 ≡ 4 (mod 13)।"}, "steps": {"en": ["Use 10^12 ≡ 1 (mod 13).", "Remainder = 4."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 4।"]}}, "maths-applications-of-integrals_Q229": {"correctOption": 0, "explanation": {"en": "Latus rectum = 4a = 60, focus = (15, 0).", "hi": "नाभिलंब = 60, नाभि = (15, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 60, focus = (15, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 60, (15, 0)।"]}}, "maths-applications-of-integrals_Q230": {"correctOption": 3, "explanation": {"en": "v_3(16^81−1) = v_3(15) + v_3(81) = 1 + 4 = 5.", "hi": "LTE से v_3 = 1 + 4 = 5।"}, "steps": {"en": ["Apply LTE for odd prime 3.", "v_p = 1 + 4 = 5."], "hi": ["LTE लगाएँ।", "उत्तर = 5।"]}}, "maths-applications-of-integrals_Q231": {"correctOption": 2, "explanation": {"en": "Max = centre distance + radius = 18.44 + 6 = 24.44.", "hi": "अधिकतम = 18.44 + 6 = 24.44।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 24.44."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 24.44।"]}}, "maths-applications-of-integrals_Q232": {"correctOption": 0, "explanation": {"en": "By Fermat's Little Theorem, 15^16 ≡ 1 (mod 17) ⇒ 15^1285 ≡ 15^5 ≡ 2 (mod 17).", "hi": "फर्मा प्रमेय से 15^1285 ≡ 2 (mod 17)।"}, "steps": {"en": ["Use 15^16 ≡ 1 (mod 17).", "Remainder = 2."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 2।"]}}, "maths-applications-of-integrals_Q233": {"correctOption": 2, "explanation": {"en": "Max = centre distance + radius = 13.6 + 6 = 19.6.", "hi": "अधिकतम = 13.6 + 6 = 19.6।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 19.6."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 19.6।"]}}, "maths-applications-of-integrals_Q234": {"correctOption": 3, "explanation": {"en": "By Fermat's Little Theorem, 4^4 ≡ 1 (mod 5) ⇒ 4^65 ≡ 4^1 ≡ 4 (mod 5).", "hi": "फर्मा प्रमेय से 4^65 ≡ 4 (mod 5)।"}, "steps": {"en": ["Use 4^4 ≡ 1 (mod 5).", "Remainder = 4."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 4।"]}}, "maths-applications-of-integrals_Q235": {"correctOption": 3, "explanation": {"en": "C(17, 7) = 19448.", "hi": "C(17, 7) = 19448।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(17,7) = 19448."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 19448।"]}}, "maths-applications-of-integrals_Q236": {"correctOption": 2, "explanation": {"en": "Max = centre distance + radius = 10.44 + 5 = 15.44.", "hi": "अधिकतम = 10.44 + 5 = 15.44।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 15.44."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 15.44।"]}}, "maths-applications-of-integrals_Q237": {"correctOption": 3, "explanation": {"en": "By Fermat's Little Theorem, 3^6 ≡ 1 (mod 7) ⇒ 3^292 ≡ 3^4 ≡ 4 (mod 7).", "hi": "फर्मा प्रमेय से 3^292 ≡ 4 (mod 7)।"}, "steps": {"en": ["Use 3^6 ≡ 1 (mod 7).", "Remainder = 4."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 4।"]}}, "maths-applications-of-integrals_Q238": {"correctOption": 3, "explanation": {"en": "v_11(23^11−1) = v_11(22) + v_11(11) = 1 + 1 = 2.", "hi": "LTE से v_11 = 1 + 1 = 2।"}, "steps": {"en": ["Apply LTE for odd prime 11.", "v_p = 1 + 1 = 2."], "hi": ["LTE लगाएँ।", "उत्तर = 2।"]}}, "maths-applications-of-integrals_Q239": {"correctOption": 1, "explanation": {"en": "C(13, 5) = 1287.", "hi": "C(13, 5) = 1287।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(13,5) = 1287."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 1287।"]}}, "maths-applications-of-integrals_Q240": {"correctOption": 3, "explanation": {"en": "Max = centre distance + radius = 22.85 + 2 = 24.85.", "hi": "अधिकतम = 22.85 + 2 = 24.85।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 24.85."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 24.85।"]}}, "maths-applications-of-integrals_Q241": {"correctOption": 0, "explanation": {"en": "By Fermat's Little Theorem, 16^16 ≡ 1 (mod 17) ⇒ 16^849 ≡ 16^1 ≡ 16 (mod 17).", "hi": "फर्मा प्रमेय से 16^849 ≡ 16 (mod 17)।"}, "steps": {"en": ["Use 16^16 ≡ 1 (mod 17).", "Remainder = 16."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 16।"]}}, "maths-applications-of-integrals_Q242": {"correctOption": 3, "explanation": {"en": "v_7(22^7−1) = v_7(21) + v_7(7) = 1 + 1 = 2.", "hi": "LTE से v_7 = 1 + 1 = 2।"}, "steps": {"en": ["Apply LTE for odd prime 7.", "v_p = 1 + 1 = 2."], "hi": ["LTE लगाएँ।", "उत्तर = 2।"]}}, "maths-applications-of-integrals_Q243": {"correctOption": 1, "explanation": {"en": "Max = centre distance + radius = 19.24 + 1 = 20.24.", "hi": "अधिकतम = 19.24 + 1 = 20.24।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 20.24."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 20.24।"]}}, "maths-applications-of-integrals_Q244": {"correctOption": 3, "explanation": {"en": "By Fermat's Little Theorem, 2^10 ≡ 1 (mod 11) ⇒ 2^392 ≡ 2^2 ≡ 4 (mod 11).", "hi": "फर्मा प्रमेय से 2^392 ≡ 4 (mod 11)।"}, "steps": {"en": ["Use 2^10 ≡ 1 (mod 11).", "Remainder = 4."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 4।"]}}, "maths-applications-of-integrals_Q245": {"correctOption": 0, "explanation": {"en": "C(9, 2) = 36.", "hi": "C(9, 2) = 36।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(9,2) = 36."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 36।"]}}, "maths-applications-of-integrals_Q246": {"correctOption": 2, "explanation": {"en": "Max = centre distance + radius = 5.83 + 4 = 9.83.", "hi": "अधिकतम = 5.83 + 4 = 9.83।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 9.83."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 9.83।"]}}, "maths-applications-of-integrals_Q247": {"correctOption": 1, "explanation": {"en": "By Fermat's Little Theorem, 5^6 ≡ 1 (mod 7) ⇒ 5^275 ≡ 5^5 ≡ 3 (mod 7).", "hi": "फर्मा प्रमेय से 5^275 ≡ 3 (mod 7)।"}, "steps": {"en": ["Use 5^6 ≡ 1 (mod 7).", "Remainder = 3."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 3।"]}}, "maths-applications-of-integrals_Q248": {"correctOption": 3, "explanation": {"en": "v_3(16^9−1) = v_3(15) + v_3(9) = 1 + 2 = 3.", "hi": "LTE से v_3 = 1 + 2 = 3।"}, "steps": {"en": ["Apply LTE for odd prime 3.", "v_p = 1 + 2 = 3."], "hi": ["LTE लगाएँ।", "उत्तर = 3।"]}}, "maths-applications-of-integrals_Q249": {"correctOption": 0, "explanation": {"en": "Max = centre distance + radius = 3.61 + 3 = 6.61.", "hi": "अधिकतम = 3.61 + 3 = 6.61।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 6.61."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 6.61।"]}}, "maths-applications-of-integrals_Q250": {"correctOption": 1, "explanation": {"en": "By Fermat's Little Theorem, 9^10 ≡ 1 (mod 11) ⇒ 9^204 ≡ 9^4 ≡ 5 (mod 11).", "hi": "फर्मा प्रमेय से 9^204 ≡ 5 (mod 11)।"}, "steps": {"en": ["Use 9^10 ≡ 1 (mod 11).", "Remainder = 5."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 5।"]}}, "maths-applications-of-integrals_Q251": {"correctOption": 2, "explanation": {"en": "Latus rectum = 4a = 56, focus = (14, 0).", "hi": "नाभिलंब = 56, नाभि = (14, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 56, focus = (14, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 56, (14, 0)।"]}}, "maths-applications-of-integrals_Q252": {"correctOption": 3, "explanation": {"en": "v_7(15^7−1) = v_7(14) + v_7(7) = 1 + 1 = 2.", "hi": "LTE से v_7 = 1 + 1 = 2।"}, "steps": {"en": ["Apply LTE for odd prime 7.", "v_p = 1 + 1 = 2."], "hi": ["LTE लगाएँ।", "उत्तर = 2।"]}}, "maths-applications-of-integrals_Q253": {"correctOption": 1, "explanation": {"en": "C(15, 4) = 1365.", "hi": "C(15, 4) = 1365।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(15,4) = 1365."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 1365।"]}}, "maths-applications-of-integrals_Q254": {"correctOption": 2, "explanation": {"en": "Max = centre distance + radius = 18.97 + 1 = 19.97.", "hi": "अधिकतम = 18.97 + 1 = 19.97।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 19.97."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 19.97।"]}}, "maths-applications-of-integrals_Q255": {"correctOption": 2, "explanation": {"en": "By Fermat's Little Theorem, 2^6 ≡ 1 (mod 7) ⇒ 2^458 ≡ 2^2 ≡ 4 (mod 7).", "hi": "फर्मा प्रमेय से 2^458 ≡ 4 (mod 7)।"}, "steps": {"en": ["Use 2^6 ≡ 1 (mod 7).", "Remainder = 4."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 4।"]}}, "maths-applications-of-integrals_Q256": {"correctOption": 1, "explanation": {"en": "v_5(11^625−1) = v_5(10) + v_5(625) = 1 + 4 = 5.", "hi": "LTE से v_5 = 1 + 4 = 5।"}, "steps": {"en": ["Apply LTE for odd prime 5.", "v_p = 1 + 4 = 5."], "hi": ["LTE लगाएँ।", "उत्तर = 5।"]}}, "maths-applications-of-integrals_Q257": {"correctOption": 3, "explanation": {"en": "C(12, 5) = 792.", "hi": "C(12, 5) = 792।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(12,5) = 792."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 792।"]}}, "maths-applications-of-integrals_Q258": {"correctOption": 0, "explanation": {"en": "Max = centre distance + radius = 8.0 + 1 = 9.0.", "hi": "अधिकतम = 8.0 + 1 = 9.0।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 9.0."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 9.0।"]}}, "maths-applications-of-integrals_Q259": {"correctOption": 2, "explanation": {"en": "By Fermat's Little Theorem, 5^12 ≡ 1 (mod 13) ⇒ 5^187 ≡ 5^7 ≡ 8 (mod 13).", "hi": "फर्मा प्रमेय से 5^187 ≡ 8 (mod 13)।"}, "steps": {"en": ["Use 5^12 ≡ 1 (mod 13).", "Remainder = 8."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 8।"]}}, "maths-applications-of-integrals_Q260": {"correctOption": 2, "explanation": {"en": "Latus rectum = 4a = 8, focus = (2, 0).", "hi": "नाभिलंब = 8, नाभि = (2, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 8, focus = (2, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 8, (2, 0)।"]}}, "maths-applications-of-integrals_Q261": {"correctOption": 3, "explanation": {"en": "v_11(45^1331−1) = v_11(44) + v_11(1331) = 1 + 3 = 4.", "hi": "LTE से v_11 = 1 + 3 = 4।"}, "steps": {"en": ["Apply LTE for odd prime 11.", "v_p = 1 + 3 = 4."], "hi": ["LTE लगाएँ।", "उत्तर = 4।"]}}, "maths-applications-of-integrals_Q262": {"correctOption": 0, "explanation": {"en": "Max = centre distance + radius = 2.83 + 3 = 5.83.", "hi": "अधिकतम = 2.83 + 3 = 5.83।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 5.83."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 5.83।"]}}, "maths-applications-of-integrals_Q263": {"correctOption": 1, "explanation": {"en": "By Fermat's Little Theorem, 2^4 ≡ 1 (mod 5) ⇒ 2^34 ≡ 2^2 ≡ 4 (mod 5).", "hi": "फर्मा प्रमेय से 2^34 ≡ 4 (mod 5)।"}, "steps": {"en": ["Use 2^4 ≡ 1 (mod 5).", "Remainder = 4."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 4।"]}}, "maths-applications-of-integrals_Q264": {"correctOption": 1, "explanation": {"en": "C(18, 6) = 18564.", "hi": "C(18, 6) = 18564।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(18,6) = 18564."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 18564।"]}}, "maths-applications-of-integrals_Q265": {"correctOption": 0, "explanation": {"en": "Max = centre distance + radius = 12.04 + 6 = 18.04.", "hi": "अधिकतम = 12.04 + 6 = 18.04।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 18.04."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 18.04।"]}}, "maths-applications-of-integrals_Q266": {"correctOption": 1, "explanation": {"en": "By Fermat's Little Theorem, 7^12 ≡ 1 (mod 13) ⇒ 7^872 ≡ 7^8 ≡ 3 (mod 13).", "hi": "फर्मा प्रमेय से 7^872 ≡ 3 (mod 13)।"}, "steps": {"en": ["Use 7^12 ≡ 1 (mod 13).", "Remainder = 3."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 3।"]}}, "maths-applications-of-integrals_Q267": {"correctOption": 2, "explanation": {"en": "Latus rectum = 4a = 76, focus = (19, 0).", "hi": "नाभिलंब = 76, नाभि = (19, 0)।"}, "steps": {"en": ["Compare with y² = 4ax.", "4a = 76, focus = (19, 0)."], "hi": ["y² = 4ax से तुलना करें।", "उत्तर: 76, (19, 0)।"]}}, "maths-applications-of-integrals_Q268": {"correctOption": 1, "explanation": {"en": "Max = centre distance + radius = 7.28 + 5 = 12.28.", "hi": "अधिकतम = 7.28 + 5 = 12.28।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 12.28."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 12.28।"]}}, "maths-applications-of-integrals_Q269": {"correctOption": 3, "explanation": {"en": "By Fermat's Little Theorem, 3^10 ≡ 1 (mod 11) ⇒ 3^759 ≡ 3^9 ≡ 4 (mod 11).", "hi": "फर्मा प्रमेय से 3^759 ≡ 4 (mod 11)।"}, "steps": {"en": ["Use 3^10 ≡ 1 (mod 11).", "Remainder = 4."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 4।"]}}, "maths-applications-of-integrals_Q270": {"correctOption": 3, "explanation": {"en": "v_3(4^3−1) = v_3(3) + v_3(3) = 1 + 1 = 2.", "hi": "LTE से v_3 = 1 + 1 = 2।"}, "steps": {"en": ["Apply LTE for odd prime 3.", "v_p = 1 + 1 = 2."], "hi": ["LTE लगाएँ।", "उत्तर = 2।"]}}, "maths-applications-of-integrals_Q271": {"correctOption": 3, "explanation": {"en": "Max = centre distance + radius = 16.03 + 3 = 19.03.", "hi": "अधिकतम = 16.03 + 3 = 19.03।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 19.03."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 19.03।"]}}, "maths-applications-of-integrals_Q272": {"correctOption": 1, "explanation": {"en": "By Fermat's Little Theorem, 5^6 ≡ 1 (mod 7) ⇒ 5^283 ≡ 5^1 ≡ 5 (mod 7).", "hi": "फर्मा प्रमेय से 5^283 ≡ 5 (mod 7)।"}, "steps": {"en": ["Use 5^6 ≡ 1 (mod 7).", "Remainder = 5."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 5।"]}}, "maths-applications-of-integrals_Q273": {"correctOption": 0, "explanation": {"en": "v_3(10^27−1) = v_3(9) + v_3(27) = 2 + 3 = 5.", "hi": "LTE से v_3 = 2 + 3 = 5।"}, "steps": {"en": ["Apply LTE for odd prime 3.", "v_p = 2 + 3 = 5."], "hi": ["LTE लगाएँ।", "उत्तर = 5।"]}}, "maths-applications-of-integrals_Q274": {"correctOption": 0, "explanation": {"en": "Max = centre distance + radius = 24.41 + 1 = 25.41.", "hi": "अधिकतम = 24.41 + 1 = 25.41।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 25.41."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 25.41।"]}}, "maths-applications-of-integrals_Q275": {"correctOption": 3, "explanation": {"en": "By Fermat's Little Theorem, 2^6 ≡ 1 (mod 7) ⇒ 2^401 ≡ 2^5 ≡ 4 (mod 7).", "hi": "फर्मा प्रमेय से 2^401 ≡ 4 (mod 7)।"}, "steps": {"en": ["Use 2^6 ≡ 1 (mod 7).", "Remainder = 4."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 4।"]}}, "maths-applications-of-integrals_Q276": {"correctOption": 1, "explanation": {"en": "v_11(34^11−1) = v_11(33) + v_11(11) = 1 + 1 = 2.", "hi": "LTE से v_11 = 1 + 1 = 2।"}, "steps": {"en": ["Apply LTE for odd prime 11.", "v_p = 1 + 1 = 2."], "hi": ["LTE लगाएँ।", "उत्तर = 2।"]}}, "maths-applications-of-integrals_Q277": {"correctOption": 1, "explanation": {"en": "C(15, 5) = 3003.", "hi": "C(15, 5) = 3003।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(15,5) = 3003."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 3003।"]}}, "maths-applications-of-integrals_Q278": {"correctOption": 0, "explanation": {"en": "Max = centre distance + radius = 8.94 + 6 = 14.94.", "hi": "अधिकतम = 8.94 + 6 = 14.94।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 14.94."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 14.94।"]}}, "maths-applications-of-integrals_Q279": {"correctOption": 0, "explanation": {"en": "By Fermat's Little Theorem, 11^12 ≡ 1 (mod 13) ⇒ 11^191 ≡ 11^11 ≡ 6 (mod 13).", "hi": "फर्मा प्रमेय से 11^191 ≡ 6 (mod 13)।"}, "steps": {"en": ["Use 11^12 ≡ 1 (mod 13).", "Remainder = 6."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 6।"]}}, "maths-applications-of-integrals_Q280": {"correctOption": 3, "explanation": {"en": "v_7(8^7−1) = v_7(7) + v_7(7) = 1 + 1 = 2.", "hi": "LTE से v_7 = 1 + 1 = 2।"}, "steps": {"en": ["Apply LTE for odd prime 7.", "v_p = 1 + 1 = 2."], "hi": ["LTE लगाएँ।", "उत्तर = 2।"]}}, "maths-applications-of-integrals_Q281": {"correctOption": 0, "explanation": {"en": "Max = centre distance + radius = 4.12 + 5 = 9.12.", "hi": "अधिकतम = 4.12 + 5 = 9.12।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 9.12."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 9.12।"]}}, "maths-applications-of-integrals_Q282": {"correctOption": 2, "explanation": {"en": "By Fermat's Little Theorem, 2^6 ≡ 1 (mod 7) ⇒ 2^274 ≡ 2^4 ≡ 2 (mod 7).", "hi": "फर्मा प्रमेय से 2^274 ≡ 2 (mod 7)।"}, "steps": {"en": ["Use 2^6 ≡ 1 (mod 7).", "Remainder = 2."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 2।"]}}, "maths-applications-of-integrals_Q283": {"correctOption": 0, "explanation": {"en": "C(6, 3) = 20.", "hi": "C(6, 3) = 20।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(6,3) = 20."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 20।"]}}, "maths-applications-of-integrals_Q284": {"correctOption": 3, "explanation": {"en": "Max = centre distance + radius = 12.21 + 4 = 16.21.", "hi": "अधिकतम = 12.21 + 4 = 16.21।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 16.21."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 16.21।"]}}, "maths-applications-of-integrals_Q285": {"correctOption": 3, "explanation": {"en": "By Fermat's Little Theorem, 11^12 ≡ 1 (mod 13) ⇒ 11^838 ≡ 11^10 ≡ 10 (mod 13).", "hi": "फर्मा प्रमेय से 11^838 ≡ 10 (mod 13)।"}, "steps": {"en": ["Use 11^12 ≡ 1 (mod 13).", "Remainder = 10."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 10।"]}}, "maths-applications-of-integrals_Q286": {"correctOption": 0, "explanation": {"en": "tan(8x)(1 − cos(8x))/x³ → 8·(8²/2) = 256.0.", "hi": "सीमा मान = 256.0।"}, "steps": {"en": ["Factor tan(kx)(1−cos(kx)).", "Result = 256.0."], "hi": ["मानक सीमा लगाएँ।", "उत्तर = 256.0।"]}}, "maths-applications-of-integrals_Q287": {"correctOption": 2, "explanation": {"en": "Max = centre distance + radius = 17.2 + 3 = 20.2.", "hi": "अधिकतम = 17.2 + 3 = 20.2।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 20.2."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 20.2।"]}}, "maths-applications-of-integrals_Q288": {"correctOption": 3, "explanation": {"en": "By Fermat's Little Theorem, 5^18 ≡ 1 (mod 19) ⇒ 5^1017 ≡ 5^9 ≡ 1 (mod 19).", "hi": "फर्मा प्रमेय से 5^1017 ≡ 1 (mod 19)।"}, "steps": {"en": ["Use 5^18 ≡ 1 (mod 19).", "Remainder = 1."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 1।"]}}, "maths-applications-of-integrals_Q289": {"correctOption": 0, "explanation": {"en": "Max = centre distance + radius = 5.83 + 5 = 10.83.", "hi": "अधिकतम = 5.83 + 5 = 10.83।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 10.83."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 10.83।"]}}, "maths-applications-of-integrals_Q290": {"correctOption": 1, "explanation": {"en": "By Fermat's Little Theorem, 2^4 ≡ 1 (mod 5) ⇒ 2^275 ≡ 2^3 ≡ 3 (mod 5).", "hi": "फर्मा प्रमेय से 2^275 ≡ 3 (mod 5)।"}, "steps": {"en": ["Use 2^4 ≡ 1 (mod 5).", "Remainder = 3."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 3।"]}}, "maths-applications-of-integrals_Q291": {"correctOption": 2, "explanation": {"en": "v_5(21^625−1) = v_5(20) + v_5(625) = 1 + 4 = 5.", "hi": "LTE से v_5 = 1 + 4 = 5।"}, "steps": {"en": ["Apply LTE for odd prime 5.", "v_p = 1 + 4 = 5."], "hi": ["LTE लगाएँ।", "उत्तर = 5।"]}}, "maths-applications-of-integrals_Q292": {"correctOption": 0, "explanation": {"en": "C(11, 2) = 55.", "hi": "C(11, 2) = 55।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(11,2) = 55."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 55।"]}}, "maths-applications-of-integrals_Q293": {"correctOption": 1, "explanation": {"en": "Max = centre distance + radius = 13.04 + 2 = 15.04.", "hi": "अधिकतम = 13.04 + 2 = 15.04।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 15.04."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 15.04।"]}}, "maths-applications-of-integrals_Q294": {"correctOption": 0, "explanation": {"en": "By Fermat's Little Theorem, 6^16 ≡ 1 (mod 17) ⇒ 6^594 ≡ 6^2 ≡ 2 (mod 17).", "hi": "फर्मा प्रमेय से 6^594 ≡ 2 (mod 17)।"}, "steps": {"en": ["Use 6^16 ≡ 1 (mod 17).", "Remainder = 2."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 2।"]}}, "maths-applications-of-integrals_Q295": {"correctOption": 0, "explanation": {"en": "v_5(16^5−1) = v_5(15) + v_5(5) = 1 + 1 = 2.", "hi": "LTE से v_5 = 1 + 1 = 2।"}, "steps": {"en": ["Apply LTE for odd prime 5.", "v_p = 1 + 1 = 2."], "hi": ["LTE लगाएँ।", "उत्तर = 2।"]}}, "maths-applications-of-integrals_Q296": {"correctOption": 1, "explanation": {"en": "Max = centre distance + radius = 6.32 + 2 = 8.32.", "hi": "अधिकतम = 6.32 + 2 = 8.32।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 8.32."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 8.32।"]}}, "maths-applications-of-integrals_Q297": {"correctOption": 0, "explanation": {"en": "By Fermat's Little Theorem, 14^18 ≡ 1 (mod 19) ⇒ 14^829 ≡ 14^1 ≡ 14 (mod 19).", "hi": "फर्मा प्रमेय से 14^829 ≡ 14 (mod 19)।"}, "steps": {"en": ["Use 14^18 ≡ 1 (mod 19).", "Remainder = 14."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 14।"]}}, "maths-applications-of-integrals_Q298": {"correctOption": 3, "explanation": {"en": "C(16, 2) = 120.", "hi": "C(16, 2) = 120।"}, "steps": {"en": ["Use C(n,r) = n!/(r!(n−r)!).", "C(16,2) = 120."], "hi": ["संचय सूत्र लगाएँ।", "उत्तर = 120।"]}}, "maths-applications-of-integrals_Q299": {"correctOption": 2, "explanation": {"en": "Max = centre distance + radius = 22.83 + 3 = 25.83.", "hi": "अधिकतम = 22.83 + 3 = 25.83।"}, "steps": {"en": ["Apply triangle inequality in Argand plane.", "Max = 25.83."], "hi": ["आर्गंड तल में दूरी + त्रिज्या।", "उत्तर = 25.83।"]}}, "maths-applications-of-integrals_Q300": {"correctOption": 2, "explanation": {"en": "By Fermat's Little Theorem, 16^16 ≡ 1 (mod 17) ⇒ 16^1284 ≡ 16^4 ≡ 1 (mod 17).", "hi": "फर्मा प्रमेय से 16^1284 ≡ 1 (mod 17)।"}, "steps": {"en": ["Use 16^16 ≡ 1 (mod 17).", "Remainder = 1."], "hi": ["फर्मा प्रमेय लगाएँ।", "शेषफल = 1।"]}}}};})(window);
+(function(w){
+  w.VENU_CHAPTER_MOCK_BANKS = w.VENU_CHAPTER_MOCK_BANKS || {};
+  w.VENU_CHAPTER_MOCK_BANKS["maths-applications-of-integrals"] = {
+  "questions": [
+    {
+      "id": "maths-applications-of-integrals_Q001",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Find the area of the region bounded by the two parabolas y² = 4x and x² = 4y.",
+        "hi": "दो परवलयों y² = 4x और x² = 4y से घिरे क्षेत्र का क्षेत्रफल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "16/3",
+          "hi": "16/3"
+        },
+        {
+          "en": "4/3",
+          "hi": "4/3"
+        },
+        {
+          "en": "8/3",
+          "hi": "8/3"
+        },
+        {
+          "en": "32/3",
+          "hi": "32/3"
+        }
+      ]
+    },
+    {
+      "id": "maths-applications-of-integrals_Q002",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Find the area enclosed between the parabola y = x² and the horizontal line y = 4.",
+        "hi": "परवलय y = x² और क्षैतिज रेखा y = 4 के बीच घिरे क्षेत्र का क्षेत्रफल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "32/3",
+          "hi": "32/3"
+        },
+        {
+          "en": "8/3",
+          "hi": "8/3"
+        },
+        {
+          "en": "64/3",
+          "hi": "64/3"
+        },
+        {
+          "en": "16/3",
+          "hi": "16/3"
+        }
+      ]
+    },
+    {
+      "id": "maths-applications-of-integrals_Q003",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Find the total area enclosed by the ellipse x^2/16 + y^2/9 = 1.",
+        "hi": "दीर्घवृत्त x^2/16 + y^2/9 = 1 से घिरा कुल क्षेत्रफल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "12π",
+          "hi": "12π"
+        },
+        {
+          "en": "24π",
+          "hi": "24π"
+        },
+        {
+          "en": "6π",
+          "hi": "6π"
+        },
+        {
+          "en": "16π",
+          "hi": "16π"
+        }
+      ]
+    },
+    {
+      "id": "maths-applications-of-integrals_Q004",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Determine the area bounded by the circle x^2 + y^2 = 25 in the first quadrant.",
+        "hi": "प्रथम चतुर्थांश में वृत्त x^2 + y^2 = 25 से घिरा क्षेत्रफल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "5π",
+          "hi": "5π"
+        },
+        {
+          "en": "25π/4",
+          "hi": "25π/4"
+        },
+        {
+          "en": "25π",
+          "hi": "25π"
+        },
+        {
+          "en": "25π/2",
+          "hi": "25π/2"
+        }
+      ]
+    },
+    {
+      "id": "maths-applications-of-integrals_Q005",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Calculate the area of one arch of y = sin(x) from x = 0 to x = π.",
+        "hi": "x = 0 से x = π तक y = sin(x) के एक चाप का क्षेत्रफल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "π",
+          "hi": "π"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        }
+      ]
+    },
+    {
+      "id": "maths-applications-of-integrals_Q006",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Find the area bounded by y = e^x, the x-axis, x = 0, and x = 2.",
+        "hi": "y = e^x, x-अक्ष, x = 0 और x = 2 से घिरा क्षेत्रफल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "e^2",
+          "hi": "e^2"
+        },
+        {
+          "en": "e^2 + 1",
+          "hi": "e^2 + 1"
+        },
+        {
+          "en": "2e",
+          "hi": "2e"
+        },
+        {
+          "en": "e^2 - 1",
+          "hi": "e^2 - 1"
+        }
+      ]
+    },
+    {
+      "id": "maths-applications-of-integrals_Q007",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Compute the area under y = 1/x from x = 1 to x = 4.",
+        "hi": "x = 1 से x = 4 तक y = 1/x के नीचे का क्षेत्रफल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "2 ln 2",
+          "hi": "2 ln 2"
+        },
+        {
+          "en": "ln 2",
+          "hi": "ln 2"
+        },
+        {
+          "en": "ln 3",
+          "hi": "ln 3"
+        },
+        {
+          "en": "4 ln 2",
+          "hi": "4 ln 2"
+        }
+      ]
+    },
+    {
+      "id": "maths-applications-of-integrals_Q008",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Find the area between y = sin(x) and y = cos(x) on [0, π/4].",
+        "hi": "[0, π/4] पर y = sin(x) और y = cos(x) के बीच का क्षेत्रफल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "2 - √2",
+          "hi": "2 - √2"
+        },
+        {
+          "en": "√2 - 1",
+          "hi": "√2 - 1"
+        },
+        {
+          "en": "√2 + 1",
+          "hi": "√2 + 1"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        }
+      ]
+    },
+    {
+      "id": "maths-applications-of-integrals_Q009",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Area under monic square parabola y = x^2 on [0, 1]:",
+        "hi": "[0, 1] पर मोनिक वर्ग परवलय y = x^2 के नीचे क्षेत्रफल:"
+      },
+      "options": [
+        {
+          "en": "1/6",
+          "hi": "1/6"
+        },
+        {
+          "en": "2/3",
+          "hi": "2/3"
+        },
+        {
+          "en": "1/3",
+          "hi": "1/3"
+        },
+        {
+          "en": "4/3",
+          "hi": "4/3"
+        }
+      ]
+    },
+    {
+      "id": "maths-applications-of-integrals_Q010",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Area under scaled quadratic parabola y = 3x^2 on [0, 1]:",
+        "hi": "[0, 1] पर मापित द्विघात परवलय y = 3x^2 के नीचे क्षेत्रफल:"
+      },
+      "options": [
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "1/2",
+          "hi": "1/2"
+        },
+        {
+          "en": "4/3",
+          "hi": "4/3"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        }
+      ]
+    },
+    {
+      "id": "maths-applications-of-integrals_Q011",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Area under linear ramp function y = 2x + 1 on [0, 1]:",
+        "hi": "[0, 1] पर रैखिक ढाल फलन y = 2x + 1 के नीचे क्षेत्रफल:"
+      },
+      "options": [
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        },
+        {
+          "en": "7/3",
+          "hi": "7/3"
+        }
+      ]
+    },
+    {
+      "id": "maths-applications-of-integrals_Q012",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Area under shifted unit parabola y = x^2 + 1 on [0, 1]:",
+        "hi": "[0, 1] पर स्थानांतरित इकाई परवलय y = x^2 + 1 के नीचे क्षेत्रफल:"
+      },
+      "options": [
+        {
+          "en": "5/3",
+          "hi": "5/3"
+        },
+        {
+          "en": "4/3",
+          "hi": "4/3"
+        },
+        {
+          "en": "7/3",
+          "hi": "7/3"
+        },
+        {
+          "en": "2/3",
+          "hi": "2/3"
+        }
+      ]
+    },
+    {
+      "id": "maths-applications-of-integrals_Q013",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Area under depressed quadratic arc y = 3x^2 + 2 on [0, 1]:",
+        "hi": "[0, 1] पर अवनत द्विघात चाप y = 3x^2 + 2 के नीचे क्षेत्रफल:"
+      },
+      "options": [
+        {
+          "en": "3/2",
+          "hi": "3/2"
+        },
+        {
+          "en": "10/3",
+          "hi": "10/3"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        }
+      ]
+    },
+    {
+      "id": "maths-applications-of-integrals_Q014",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Area under monic trinomial parabola y = 3x^2 + 2x + 1 on [0, 1]:",
+        "hi": "[0, 1] पर मोनिक त्रिपद परवलय y = 3x^2 + 2x + 1 के नीचे क्षेत्रफल:"
+      },
+      "options": [
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "3/2",
+          "hi": "3/2"
+        },
+        {
+          "en": "10/3",
+          "hi": "10/3"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        }
+      ]
+    },
+    {
+      "id": "maths-applications-of-integrals_Q015",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Area under cubic-linear polynomial y = 4x^3 + 2x on [0, 1]:",
+        "hi": "[0, 1] पर त्रिघात-रैखिक बहुपद y = 4x^3 + 2x के नीचे क्षेत्रफल:"
+      },
+      "options": [
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        },
+        {
+          "en": "7/3",
+          "hi": "7/3"
+        }
+      ]
+    },
+    {
+      "id": "maths-applications-of-integrals_Q016",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Area under halved parabola curve y = x^2 / 2 on [0, 1]:",
+        "hi": "[0, 1] पर अर्ध-मापित परवलय y = x^2 / 2 के नीचे क्षेत्रफल:"
+      },
+      "options": [
+        {
+          "en": "1/2",
+          "hi": "1/2"
+        },
+        {
+          "en": "1/6",
+          "hi": "1/6"
+        },
+        {
+          "en": "7/6",
+          "hi": "7/6"
+        },
+        {
+          "en": "1/12",
+          "hi": "1/12"
+        }
+      ]
+    },
+    {
+      "id": "maths-applications-of-integrals_Q017",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Area under fractional-slope line y = x / 2 + 1 on [0, 1]:",
+        "hi": "[0, 1] पर भिन्नात्मक-ढाल रेखा y = x / 2 + 1 के नीचे क्षेत्रफल:"
+      },
+      "options": [
+        {
+          "en": "5/8",
+          "hi": "5/8"
+        },
+        {
+          "en": "19/12",
+          "hi": "19/12"
+        },
+        {
+          "en": "5/4",
+          "hi": "5/4"
+        },
+        {
+          "en": "9/4",
+          "hi": "9/4"
+        }
+      ]
+    },
+    {
+      "id": "maths-applications-of-integrals_Q018",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Area under absolute-value V-curve y = |x| on [0, 1]:",
+        "hi": "[0, 1] पर निरपेक्ष-मान V-वक्र y = |x| के नीचे क्षेत्रफल:"
+      },
+      "options": [
+        {
+          "en": "3/2",
+          "hi": "3/2"
+        },
+        {
+          "en": "1/4",
+          "hi": "1/4"
+        },
+        {
+          "en": "5/6",
+          "hi": "5/6"
+        },
+        {
+          "en": "1/2",
+          "hi": "1/2"
+        }
+      ]
+    },
+    {
+      "id": "maths-applications-of-integrals_Q019",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Area under shifted modulus curve y = |x - 1| on [0, 1]:",
+        "hi": "[0, 1] पर स्थानांतरित मापांक वक्र y = |x - 1| के नीचे क्षेत्रफल:"
+      },
+      "options": [
+        {
+          "en": "1/2",
+          "hi": "1/2"
+        },
+        {
+          "en": "3/2",
+          "hi": "3/2"
+        },
+        {
+          "en": "1/4",
+          "hi": "1/4"
+        },
+        {
+          "en": "5/6",
+          "hi": "5/6"
+        }
+      ]
+    },
+    {
+      "id": "maths-applications-of-integrals_Q020",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Area under upper-parabolic arch y = 10 - x^2 on [0, 1]:",
+        "hi": "[0, 1] पर ऊपरी-परवलयिक चाप y = 10 - x^2 के नीचे क्षेत्रफल:"
+      },
+      "options": [
+        {
+          "en": "10",
+          "hi": "10"
+        },
+        {
+          "en": "29/3",
+          "hi": "29/3"
+        },
+        {
+          "en": "32/3",
+          "hi": "32/3"
+        },
+        {
+          "en": "29/6",
+          "hi": "29/6"
+        }
+      ]
+    },
+    {
+      "id": "maths-applications-of-integrals_Q021",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Area under factored quadratic arch y = x(x + 2) on [0, 1]:",
+        "hi": "[0, 1] पर गुणनखंडित द्विघात चाप y = x(x + 2) के नीचे क्षेत्रफल:"
+      },
+      "options": [
+        {
+          "en": "2/3",
+          "hi": "2/3"
+        },
+        {
+          "en": "5/3",
+          "hi": "5/3"
+        },
+        {
+          "en": "4/3",
+          "hi": "4/3"
+        },
+        {
+          "en": "7/3",
+          "hi": "7/3"
+        }
+      ]
+    },
+    {
+      "id": "maths-applications-of-integrals_Q022",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Area under shifted-square parabola y = (x + 1)^2 on [0, 1]:",
+        "hi": "[0, 1] पर स्थानांतरित-वर्ग परवलय y = (x + 1)^2 के नीचे क्षेत्रफल:"
+      },
+      "options": [
+        {
+          "en": "10/3",
+          "hi": "10/3"
+        },
+        {
+          "en": "7/6",
+          "hi": "7/6"
+        },
+        {
+          "en": "8/3",
+          "hi": "8/3"
+        },
+        {
+          "en": "7/3",
+          "hi": "7/3"
+        }
+      ]
+    },
+    {
+      "id": "maths-applications-of-integrals_Q023",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Area under quartic-quadratic blend y = 5x^4 + 3x^2 on [0, 1]:",
+        "hi": "[0, 1] पर चतुर्थ-द्विघात मिश्रण y = 5x^4 + 3x^2 के नीचे क्षेत्रफल:"
+      },
+      "options": [
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        },
+        {
+          "en": "7/3",
+          "hi": "7/3"
+        }
+      ]
+    },
+    {
+      "id": "maths-applications-of-integrals_Q024",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Area under pure cubic-plus-linear y = x^3 + 2x on [0, 1]:",
+        "hi": "[0, 1] पर शुद्ध त्रिघात-रैखिक y = x^3 + 2x के नीचे क्षेत्रफल:"
+      },
+      "options": [
+        {
+          "en": "19/12",
+          "hi": "19/12"
+        },
+        {
+          "en": "5/4",
+          "hi": "5/4"
+        },
+        {
+          "en": "9/4",
+          "hi": "9/4"
+        },
+        {
+          "en": "5/8",
+          "hi": "5/8"
+        }
+      ]
+    },
+    {
+      "id": "maths-applications-of-integrals_Q025",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Area under pure cubic-square-linear y = x^3 + x^2 + x on [0, 1]:",
+        "hi": "[0, 1] पर शुद्ध त्रिघात-वर्ग-रैखिक y = x^3 + x^2 + x के नीचे क्षेत्रफल:"
+      },
+      "options": [
+        {
+          "en": "13/24",
+          "hi": "13/24"
+        },
+        {
+          "en": "17/12",
+          "hi": "17/12"
+        },
+        {
+          "en": "13/12",
+          "hi": "13/12"
+        },
+        {
+          "en": "25/12",
+          "hi": "25/12"
+        }
+      ]
+    },
+    {
+      "id": "maths-applications-of-integrals_Q026",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Area under subtracted-linear cubic y = 2x^3 - x on [0, 1]:",
+        "hi": "[0, 1] पर घटाव-रैखिक त्रिघात y = 2x^3 - x के नीचे क्षेत्रफल:"
+      },
+      "options": [
+        {
+          "en": "1",
+          "hi": "1"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "1/3",
+          "hi": "1/3"
+        },
+        {
+          "en": "0",
+          "hi": "0"
+        }
+      ]
+    },
+    {
+      "id": "maths-applications-of-integrals_Q027",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Area under factored-root quadratic y = (x + 1)(x + 2) on [0, 1]:",
+        "hi": "[0, 1] पर गुणनखंडित-मूल द्विघात y = (x + 1)(x + 2) के नीचे क्षेत्रफल:"
+      },
+      "options": [
+        {
+          "en": "23/6",
+          "hi": "23/6"
+        },
+        {
+          "en": "29/6",
+          "hi": "29/6"
+        },
+        {
+          "en": "23/12",
+          "hi": "23/12"
+        },
+        {
+          "en": "25/6",
+          "hi": "25/6"
+        }
+      ]
+    },
+    {
+      "id": "maths-applications-of-integrals_Q028",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Area under complete quadratic trinomial y = x^2 + x + 1 on [0, 1]:",
+        "hi": "[0, 1] पर पूर्ण द्विघात त्रिपद y = x^2 + x + 1 के नीचे क्षेत्रफल:"
+      },
+      "options": [
+        {
+          "en": "13/6",
+          "hi": "13/6"
+        },
+        {
+          "en": "11/6",
+          "hi": "11/6"
+        },
+        {
+          "en": "17/6",
+          "hi": "17/6"
+        },
+        {
+          "en": "11/12",
+          "hi": "11/12"
+        }
+      ]
+    },
+    {
+      "id": "maths-applications-of-integrals_Q029",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Area under factored even parabola y = 2(x^2 + 1) on [0, 1]:",
+        "hi": "[0, 1] पर गुणनखंडित सम परवलय y = 2(x^2 + 1) के नीचे क्षेत्रफल:"
+      },
+      "options": [
+        {
+          "en": "4/3",
+          "hi": "4/3"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "8/3",
+          "hi": "8/3"
+        },
+        {
+          "en": "11/3",
+          "hi": "11/3"
+        }
+      ]
+    },
+    {
+      "id": "maths-applications-of-integrals_Q030",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Area under offset cubic quotient y = x^3 / 4 + 1 on [0, 1]:",
+        "hi": "[0, 1] पर विस्थापित त्रिघात भागफल y = x^3 / 4 + 1 के नीचे क्षेत्रफल:"
+      },
+      "options": [
+        {
+          "en": "33/16",
+          "hi": "33/16"
+        },
+        {
+          "en": "17/32",
+          "hi": "17/32"
+        },
+        {
+          "en": "67/48",
+          "hi": "67/48"
+        },
+        {
+          "en": "17/16",
+          "hi": "17/16"
+        }
+      ]
+    },
+    {
+      "id": "maths-applications-of-integrals_Q031",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Area under squared affine binomial y = (2x + 1)^2 on [0, 1]:",
+        "hi": "[0, 1] पर वर्गित रैखिक द्विपद y = (2x + 1)^2 के नीचे क्षेत्रफल:"
+      },
+      "options": [
+        {
+          "en": "13/3",
+          "hi": "13/3"
+        },
+        {
+          "en": "16/3",
+          "hi": "16/3"
+        },
+        {
+          "en": "13/6",
+          "hi": "13/6"
+        },
+        {
+          "en": "14/3",
+          "hi": "14/3"
+        }
+      ]
+    },
+    {
+      "id": "maths-applications-of-integrals_Q032",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Area under cubic-product curve y = x^2(x + 1) on [0, 1]:",
+        "hi": "[0, 1] पर त्रिघात-गुणनफल वक्र y = x^2(x + 1) के नीचे क्षेत्रफल:"
+      },
+      "options": [
+        {
+          "en": "11/12",
+          "hi": "11/12"
+        },
+        {
+          "en": "7/12",
+          "hi": "7/12"
+        },
+        {
+          "en": "19/12",
+          "hi": "19/12"
+        },
+        {
+          "en": "7/24",
+          "hi": "7/24"
+        }
+      ]
+    },
+    {
+      "id": "maths-applications-of-integrals_Q033",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Area under offset cubic power y = (x + 1)^3 - 1 on [0, 1]:",
+        "hi": "[0, 1] पर विस्थापित त्रिघात घात y = (x + 1)^3 - 1 के नीचे क्षेत्रफल:"
+      },
+      "options": [
+        {
+          "en": "11/8",
+          "hi": "11/8"
+        },
+        {
+          "en": "37/12",
+          "hi": "37/12"
+        },
+        {
+          "en": "11/4",
+          "hi": "11/4"
+        },
+        {
+          "en": "15/4",
+          "hi": "15/4"
+        }
+      ]
+    },
+    {
+      "id": "maths-applications-of-integrals_Q034",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Area under reversed quadratic sum y = 3x + x^2 on [0, 1]:",
+        "hi": "[0, 1] पर व्युत्क्रमित द्विघात योग y = 3x + x^2 के नीचे क्षेत्रफल:"
+      },
+      "options": [
+        {
+          "en": "17/6",
+          "hi": "17/6"
+        },
+        {
+          "en": "11/12",
+          "hi": "11/12"
+        },
+        {
+          "en": "13/6",
+          "hi": "13/6"
+        },
+        {
+          "en": "11/6",
+          "hi": "11/6"
+        }
+      ]
+    },
+    {
+      "id": "maths-applications-of-integrals_Q035",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Area under ascending trinomial y = 2 + x + x^2 on [0, 1]:",
+        "hi": "[0, 1] पर आरोही त्रिपद y = 2 + x + x^2 के नीचे क्षेत्रफल:"
+      },
+      "options": [
+        {
+          "en": "17/6",
+          "hi": "17/6"
+        },
+        {
+          "en": "23/6",
+          "hi": "23/6"
+        },
+        {
+          "en": "17/12",
+          "hi": "17/12"
+        },
+        {
+          "en": "19/6",
+          "hi": "19/6"
+        }
+      ]
+    },
+    {
+      "id": "maths-applications-of-integrals_Q036",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Area under concave-down parabola y = 4x - x^2 on [0, 1]:",
+        "hi": "[0, 1] पर अवतल-नीचे परवलय y = 4x - x^2 के नीचे क्षेत्रफल:"
+      },
+      "options": [
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "5/3",
+          "hi": "5/3"
+        },
+        {
+          "en": "8/3",
+          "hi": "8/3"
+        },
+        {
+          "en": "5/6",
+          "hi": "5/6"
+        }
+      ]
+    },
+    {
+      "id": "maths-applications-of-integrals_Q037",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Area under factored concave arch y = x(4 - x) on [0, 1]:",
+        "hi": "[0, 1] पर गुणनखंडित अवतल चाप y = x(4 - x) के नीचे क्षेत्रफल:"
+      },
+      "options": [
+        {
+          "en": "5/6",
+          "hi": "5/6"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "5/3",
+          "hi": "5/3"
+        },
+        {
+          "en": "8/3",
+          "hi": "8/3"
+        }
+      ]
+    },
+    {
+      "id": "maths-applications-of-integrals_Q038",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Area under quartic perfect square y = 1 + 2x^2 + x^4 on [0, 1]:",
+        "hi": "[0, 1] पर चतुर्थ पूर्ण वर्ग y = 1 + 2x^2 + x^4 के नीचे क्षेत्रफल:"
+      },
+      "options": [
+        {
+          "en": "43/15",
+          "hi": "43/15"
+        },
+        {
+          "en": "14/15",
+          "hi": "14/15"
+        },
+        {
+          "en": "11/5",
+          "hi": "11/5"
+        },
+        {
+          "en": "28/15",
+          "hi": "28/15"
+        }
+      ]
+    },
+    {
+      "id": "maths-applications-of-integrals_Q039",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Region bounded by monic square parabola y = x^2 from x = 1 to x = 2:",
+        "hi": "x = 1 से x = 2 तक मोनिक वर्ग परवलय y = x^2 से परिबद्ध क्षेत्र:"
+      },
+      "options": [
+        {
+          "en": "7/3",
+          "hi": "7/3"
+        },
+        {
+          "en": "10/3",
+          "hi": "10/3"
+        },
+        {
+          "en": "7/6",
+          "hi": "7/6"
+        },
+        {
+          "en": "8/3",
+          "hi": "8/3"
+        }
+      ]
+    },
+    {
+      "id": "maths-applications-of-integrals_Q040",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Region bounded by scaled quadratic parabola y = 3x^2 from x = 1 to x = 2:",
+        "hi": "x = 1 से x = 2 तक मापित द्विघात परवलय y = 3x^2 से परिबद्ध क्षेत्र:"
+      },
+      "options": [
+        {
+          "en": "22/3",
+          "hi": "22/3"
+        },
+        {
+          "en": "7",
+          "hi": "7"
+        },
+        {
+          "en": "8",
+          "hi": "8"
+        },
+        {
+          "en": "7/2",
+          "hi": "7/2"
+        }
+      ]
+    },
+    {
+      "id": "maths-applications-of-integrals_Q041",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Region bounded by linear ramp function y = 2x + 1 from x = 1 to x = 2:",
+        "hi": "x = 1 से x = 2 तक रैखिक ढाल फलन y = 2x + 1 से परिबद्ध क्षेत्र:"
+      },
+      "options": [
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "13/3",
+          "hi": "13/3"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        }
+      ]
+    },
+    {
+      "id": "maths-applications-of-integrals_Q042",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Region bounded by shifted unit parabola y = x^2 + 1 from x = 1 to x = 2:",
+        "hi": "x = 1 से x = 2 तक स्थानांतरित इकाई परवलय y = x^2 + 1 से परिबद्ध क्षेत्र:"
+      },
+      "options": [
+        {
+          "en": "13/3",
+          "hi": "13/3"
+        },
+        {
+          "en": "5/3",
+          "hi": "5/3"
+        },
+        {
+          "en": "11/3",
+          "hi": "11/3"
+        },
+        {
+          "en": "10/3",
+          "hi": "10/3"
+        }
+      ]
+    },
+    {
+      "id": "maths-applications-of-integrals_Q043",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Region bounded by depressed quadratic arc y = 3x^2 + 2 from x = 1 to x = 2:",
+        "hi": "x = 1 से x = 2 तक अवनत द्विघात चाप y = 3x^2 + 2 से परिबद्ध क्षेत्र:"
+      },
+      "options": [
+        {
+          "en": "9",
+          "hi": "9"
+        },
+        {
+          "en": "10",
+          "hi": "10"
+        },
+        {
+          "en": "9/2",
+          "hi": "9/2"
+        },
+        {
+          "en": "28/3",
+          "hi": "28/3"
+        }
+      ]
+    },
+    {
+      "id": "maths-applications-of-integrals_Q044",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Region bounded by monic trinomial parabola y = 3x^2 + 2x + 1 from x = 1 to x = 2:",
+        "hi": "x = 1 से x = 2 तक मोनिक त्रिपद परवलय y = 3x^2 + 2x + 1 से परिबद्ध क्षेत्र:"
+      },
+      "options": [
+        {
+          "en": "34/3",
+          "hi": "34/3"
+        },
+        {
+          "en": "11",
+          "hi": "11"
+        },
+        {
+          "en": "12",
+          "hi": "12"
+        },
+        {
+          "en": "11/2",
+          "hi": "11/2"
+        }
+      ]
+    },
+    {
+      "id": "maths-applications-of-integrals_Q045",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Region bounded by cubic-linear polynomial y = 4x^3 + 2x from x = 1 to x = 2:",
+        "hi": "x = 1 से x = 2 तक त्रिघात-रैखिक बहुपद y = 4x^3 + 2x से परिबद्ध क्षेत्र:"
+      },
+      "options": [
+        {
+          "en": "9",
+          "hi": "9"
+        },
+        {
+          "en": "55/3",
+          "hi": "55/3"
+        },
+        {
+          "en": "18",
+          "hi": "18"
+        },
+        {
+          "en": "19",
+          "hi": "19"
+        }
+      ]
+    },
+    {
+      "id": "maths-applications-of-integrals_Q046",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Region bounded by halved parabola curve y = x^2 / 2 from x = 1 to x = 2:",
+        "hi": "x = 1 से x = 2 तक अर्ध-मापित परवलय y = x^2 / 2 से परिबद्ध क्षेत्र:"
+      },
+      "options": [
+        {
+          "en": "13/6",
+          "hi": "13/6"
+        },
+        {
+          "en": "7/12",
+          "hi": "7/12"
+        },
+        {
+          "en": "3/2",
+          "hi": "3/2"
+        },
+        {
+          "en": "7/6",
+          "hi": "7/6"
+        }
+      ]
+    },
+    {
+      "id": "maths-applications-of-integrals_Q047",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Region bounded by fractional-slope line y = x / 2 + 1 from x = 1 to x = 2:",
+        "hi": "x = 1 से x = 2 तक भिन्नात्मक-ढाल रेखा y = x / 2 + 1 से परिबद्ध क्षेत्र:"
+      },
+      "options": [
+        {
+          "en": "7/4",
+          "hi": "7/4"
+        },
+        {
+          "en": "11/4",
+          "hi": "11/4"
+        },
+        {
+          "en": "7/8",
+          "hi": "7/8"
+        },
+        {
+          "en": "25/12",
+          "hi": "25/12"
+        }
+      ]
+    },
+    {
+      "id": "maths-applications-of-integrals_Q048",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Region bounded by reciprocal-square hyperbola y = 12 / x^2 from x = 1 to x = 2:",
+        "hi": "x = 1 से x = 2 तक व्युत्क्रम-वर्ग अतिपरवलय y = 12 / x^2 से परिबद्ध क्षेत्र:"
+      },
+      "options": [
+        {
+          "en": "19/3",
+          "hi": "19/3"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "7",
+          "hi": "7"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        }
+      ]
+    },
+    {
+      "id": "maths-applications-of-integrals_Q049",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Region bounded by absolute-value V-curve y = |x| from x = 1 to x = 2:",
+        "hi": "x = 1 से x = 2 तक निरपेक्ष-मान V-वक्र y = |x| से परिबद्ध क्षेत्र:"
+      },
+      "options": [
+        {
+          "en": "3/4",
+          "hi": "3/4"
+        },
+        {
+          "en": "11/6",
+          "hi": "11/6"
+        },
+        {
+          "en": "3/2",
+          "hi": "3/2"
+        },
+        {
+          "en": "5/2",
+          "hi": "5/2"
+        }
+      ]
+    },
+    {
+      "id": "maths-applications-of-integrals_Q050",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Region bounded by shifted modulus curve y = |x - 1| from x = 1 to x = 2:",
+        "hi": "x = 1 से x = 2 तक स्थानांतरित मापांक वक्र y = |x - 1| से परिबद्ध क्षेत्र:"
+      },
+      "options": [
+        {
+          "en": "3/2",
+          "hi": "3/2"
+        },
+        {
+          "en": "1/4",
+          "hi": "1/4"
+        },
+        {
+          "en": "5/6",
+          "hi": "5/6"
+        },
+        {
+          "en": "1/2",
+          "hi": "1/2"
+        }
+      ]
+    },
+    {
+      "id": "maths-applications-of-integrals_Q051",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Region bounded by upper-parabolic arch y = 10 - x^2 from x = 1 to x = 2:",
+        "hi": "x = 1 से x = 2 तक ऊपरी-परवलयिक चाप y = 10 - x^2 से परिबद्ध क्षेत्र:"
+      },
+      "options": [
+        {
+          "en": "23/3",
+          "hi": "23/3"
+        },
+        {
+          "en": "26/3",
+          "hi": "26/3"
+        },
+        {
+          "en": "23/6",
+          "hi": "23/6"
+        },
+        {
+          "en": "8",
+          "hi": "8"
+        }
+      ]
+    },
+    {
+      "id": "maths-applications-of-integrals_Q052",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Region bounded by factored quadratic arch y = x(x + 2) from x = 1 to x = 2:",
+        "hi": "x = 1 से x = 2 तक गुणनखंडित द्विघात चाप y = x(x + 2) से परिबद्ध क्षेत्र:"
+      },
+      "options": [
+        {
+          "en": "17/3",
+          "hi": "17/3"
+        },
+        {
+          "en": "16/3",
+          "hi": "16/3"
+        },
+        {
+          "en": "19/3",
+          "hi": "19/3"
+        },
+        {
+          "en": "8/3",
+          "hi": "8/3"
+        }
+      ]
+    },
+    {
+      "id": "maths-applications-of-integrals_Q053",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Region bounded by shifted-square parabola y = (x + 1)^2 from x = 1 to x = 2:",
+        "hi": "x = 1 से x = 2 तक स्थानांतरित-वर्ग परवलय y = (x + 1)^2 से परिबद्ध क्षेत्र:"
+      },
+      "options": [
+        {
+          "en": "19/6",
+          "hi": "19/6"
+        },
+        {
+          "en": "20/3",
+          "hi": "20/3"
+        },
+        {
+          "en": "19/3",
+          "hi": "19/3"
+        },
+        {
+          "en": "22/3",
+          "hi": "22/3"
+        }
+      ]
+    },
+    {
+      "id": "maths-applications-of-integrals_Q054",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Region bounded by quartic-quadratic blend y = 5x^4 + 3x^2 from x = 1 to x = 2:",
+        "hi": "x = 1 से x = 2 तक चतुर्थ-द्विघात मिश्रण y = 5x^4 + 3x^2 से परिबद्ध क्षेत्र:"
+      },
+      "options": [
+        {
+          "en": "39",
+          "hi": "39"
+        },
+        {
+          "en": "19",
+          "hi": "19"
+        },
+        {
+          "en": "115/3",
+          "hi": "115/3"
+        },
+        {
+          "en": "38",
+          "hi": "38"
+        }
+      ]
+    },
+    {
+      "id": "maths-applications-of-integrals_Q055",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Region bounded by pure cubic-plus-linear y = x^3 + 2x from x = 1 to x = 2:",
+        "hi": "x = 1 से x = 2 तक शुद्ध त्रिघात-रैखिक y = x^3 + 2x से परिबद्ध क्षेत्र:"
+      },
+      "options": [
+        {
+          "en": "27/4",
+          "hi": "27/4"
+        },
+        {
+          "en": "31/4",
+          "hi": "31/4"
+        },
+        {
+          "en": "27/8",
+          "hi": "27/8"
+        },
+        {
+          "en": "85/12",
+          "hi": "85/12"
+        }
+      ]
+    },
+    {
+      "id": "maths-applications-of-integrals_Q056",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Region bounded by subtracted-linear cubic y = 2x^3 - x from x = 1 to x = 2:",
+        "hi": "x = 1 से x = 2 तक घटाव-रैखिक त्रिघात y = 2x^3 - x से परिबद्ध क्षेत्र:"
+      },
+      "options": [
+        {
+          "en": "19/3",
+          "hi": "19/3"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "7",
+          "hi": "7"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        }
+      ]
+    },
+    {
+      "id": "maths-applications-of-integrals_Q057",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Region bounded by factored-root quadratic y = (x + 1)(x + 2) from x = 1 to x = 2:",
+        "hi": "x = 1 से x = 2 तक गुणनखंडित-मूल द्विघात y = (x + 1)(x + 2) से परिबद्ध क्षेत्र:"
+      },
+      "options": [
+        {
+          "en": "53/12",
+          "hi": "53/12"
+        },
+        {
+          "en": "55/6",
+          "hi": "55/6"
+        },
+        {
+          "en": "53/6",
+          "hi": "53/6"
+        },
+        {
+          "en": "59/6",
+          "hi": "59/6"
+        }
+      ]
+    },
+    {
+      "id": "maths-applications-of-integrals_Q058",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Region bounded by complete quadratic trinomial y = x^2 + x + 1 from x = 1 to x = 2:",
+        "hi": "x = 1 से x = 2 तक पूर्ण द्विघात त्रिपद y = x^2 + x + 1 से परिबद्ध क्षेत्र:"
+      },
+      "options": [
+        {
+          "en": "35/6",
+          "hi": "35/6"
+        },
+        {
+          "en": "29/12",
+          "hi": "29/12"
+        },
+        {
+          "en": "31/6",
+          "hi": "31/6"
+        },
+        {
+          "en": "29/6",
+          "hi": "29/6"
+        }
+      ]
+    },
+    {
+      "id": "maths-applications-of-integrals_Q059",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Region bounded by factored even parabola y = 2(x^2 + 1) from x = 1 to x = 2:",
+        "hi": "x = 1 से x = 2 तक गुणनखंडित सम परवलय y = 2(x^2 + 1) से परिबद्ध क्षेत्र:"
+      },
+      "options": [
+        {
+          "en": "20/3",
+          "hi": "20/3"
+        },
+        {
+          "en": "23/3",
+          "hi": "23/3"
+        },
+        {
+          "en": "10/3",
+          "hi": "10/3"
+        },
+        {
+          "en": "7",
+          "hi": "7"
+        }
+      ]
+    },
+    {
+      "id": "maths-applications-of-integrals_Q060",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Region bounded by offset cubic quotient y = x^3 / 4 + 1 from x = 1 to x = 2:",
+        "hi": "x = 1 से x = 2 तक विस्थापित त्रिघात भागफल y = x^3 / 4 + 1 से परिबद्ध क्षेत्र:"
+      },
+      "options": [
+        {
+          "en": "109/48",
+          "hi": "109/48"
+        },
+        {
+          "en": "31/16",
+          "hi": "31/16"
+        },
+        {
+          "en": "47/16",
+          "hi": "47/16"
+        },
+        {
+          "en": "31/32",
+          "hi": "31/32"
+        }
+      ]
+    },
+    {
+      "id": "maths-applications-of-integrals_Q061",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Region bounded by squared affine binomial y = (2x + 1)^2 from x = 1 to x = 2:",
+        "hi": "x = 1 से x = 2 तक वर्गित रैखिक द्विपद y = (2x + 1)^2 से परिबद्ध क्षेत्र:"
+      },
+      "options": [
+        {
+          "en": "49/6",
+          "hi": "49/6"
+        },
+        {
+          "en": "50/3",
+          "hi": "50/3"
+        },
+        {
+          "en": "49/3",
+          "hi": "49/3"
+        },
+        {
+          "en": "52/3",
+          "hi": "52/3"
+        }
+      ]
+    },
+    {
+      "id": "maths-applications-of-integrals_Q062",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Region bounded by cubic-product curve y = x^2(x + 1) from x = 1 to x = 2:",
+        "hi": "x = 1 से x = 2 तक त्रिघात-गुणनफल वक्र y = x^2(x + 1) से परिबद्ध क्षेत्र:"
+      },
+      "options": [
+        {
+          "en": "85/12",
+          "hi": "85/12"
+        },
+        {
+          "en": "73/24",
+          "hi": "73/24"
+        },
+        {
+          "en": "77/12",
+          "hi": "77/12"
+        },
+        {
+          "en": "73/12",
+          "hi": "73/12"
+        }
+      ]
+    },
+    {
+      "id": "maths-applications-of-integrals_Q063",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Region bounded by offset cubic power y = (x + 1)^3 - 1 from x = 1 to x = 2:",
+        "hi": "x = 1 से x = 2 तक विस्थापित त्रिघात घात y = (x + 1)^3 - 1 से परिबद्ध क्षेत्र:"
+      },
+      "options": [
+        {
+          "en": "61/4",
+          "hi": "61/4"
+        },
+        {
+          "en": "65/4",
+          "hi": "65/4"
+        },
+        {
+          "en": "61/8",
+          "hi": "61/8"
+        },
+        {
+          "en": "187/12",
+          "hi": "187/12"
+        }
+      ]
+    },
+    {
+      "id": "maths-applications-of-integrals_Q064",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Region bounded by reversed quadratic sum y = 3x + x^2 from x = 1 to x = 2:",
+        "hi": "x = 1 से x = 2 तक व्युत्क्रमित द्विघात योग y = 3x + x^2 से परिबद्ध क्षेत्र:"
+      },
+      "options": [
+        {
+          "en": "43/6",
+          "hi": "43/6"
+        },
+        {
+          "en": "41/6",
+          "hi": "41/6"
+        },
+        {
+          "en": "47/6",
+          "hi": "47/6"
+        },
+        {
+          "en": "41/12",
+          "hi": "41/12"
+        }
+      ]
+    },
+    {
+      "id": "maths-applications-of-integrals_Q065",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Region bounded by ascending trinomial y = 2 + x + x^2 from x = 1 to x = 2:",
+        "hi": "x = 1 से x = 2 तक आरोही त्रिपद y = 2 + x + x^2 से परिबद्ध क्षेत्र:"
+      },
+      "options": [
+        {
+          "en": "35/12",
+          "hi": "35/12"
+        },
+        {
+          "en": "37/6",
+          "hi": "37/6"
+        },
+        {
+          "en": "35/6",
+          "hi": "35/6"
+        },
+        {
+          "en": "41/6",
+          "hi": "41/6"
+        }
+      ]
+    },
+    {
+      "id": "maths-applications-of-integrals_Q066",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Region bounded by concave-down parabola y = 4x - x^2 from x = 1 to x = 2:",
+        "hi": "x = 1 से x = 2 तक अवतल-नीचे परवलय y = 4x - x^2 से परिबद्ध क्षेत्र:"
+      },
+      "options": [
+        {
+          "en": "14/3",
+          "hi": "14/3"
+        },
+        {
+          "en": "11/6",
+          "hi": "11/6"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "11/3",
+          "hi": "11/3"
+        }
+      ]
+    },
+    {
+      "id": "maths-applications-of-integrals_Q067",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Region bounded by factored concave arch y = x(4 - x) from x = 1 to x = 2:",
+        "hi": "x = 1 से x = 2 तक गुणनखंडित अवतल चाप y = x(4 - x) से परिबद्ध क्षेत्र:"
+      },
+      "options": [
+        {
+          "en": "11/3",
+          "hi": "11/3"
+        },
+        {
+          "en": "14/3",
+          "hi": "14/3"
+        },
+        {
+          "en": "11/6",
+          "hi": "11/6"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        }
+      ]
+    },
+    {
+      "id": "maths-applications-of-integrals_Q068",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Region bounded by quartic perfect square y = 1 + 2x^2 + x^4 from x = 1 to x = 2:",
+        "hi": "x = 1 से x = 2 तक चतुर्थ पूर्ण वर्ग y = 1 + 2x^2 + x^4 से परिबद्ध क्षेत्र:"
+      },
+      "options": [
+        {
+          "en": "61/5",
+          "hi": "61/5"
+        },
+        {
+          "en": "178/15",
+          "hi": "178/15"
+        },
+        {
+          "en": "193/15",
+          "hi": "193/15"
+        },
+        {
+          "en": "89/15",
+          "hi": "89/15"
+        }
+      ]
+    },
+    {
+      "id": "maths-applications-of-integrals_Q069",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Definite integral of monic square parabola y = x^2 between x = 0 and x = 2:",
+        "hi": "x = 0 और x = 2 के बीच मोनिक वर्ग परवलय y = x^2 का निश्चित समाकलन:"
+      },
+      "options": [
+        {
+          "en": "4/3",
+          "hi": "4/3"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "8/3",
+          "hi": "8/3"
+        },
+        {
+          "en": "11/3",
+          "hi": "11/3"
+        }
+      ]
+    },
+    {
+      "id": "maths-applications-of-integrals_Q070",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Definite integral of scaled quadratic parabola y = 3x^2 between x = 0 and x = 2:",
+        "hi": "x = 0 और x = 2 के बीच मापित द्विघात परवलय y = 3x^2 का निश्चित समाकलन:"
+      },
+      "options": [
+        {
+          "en": "9",
+          "hi": "9"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "25/3",
+          "hi": "25/3"
+        },
+        {
+          "en": "8",
+          "hi": "8"
+        }
+      ]
+    },
+    {
+      "id": "maths-applications-of-integrals_Q071",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Definite integral of linear ramp function y = 2x + 1 between x = 0 and x = 2:",
+        "hi": "x = 0 और x = 2 के बीच रैखिक ढाल फलन y = 2x + 1 का निश्चित समाकलन:"
+      },
+      "options": [
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "7",
+          "hi": "7"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "19/3",
+          "hi": "19/3"
+        }
+      ]
+    },
+    {
+      "id": "maths-applications-of-integrals_Q072",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Definite integral of shifted unit parabola y = x^2 + 1 between x = 0 and x = 2:",
+        "hi": "x = 0 और x = 2 के बीच स्थानांतरित इकाई परवलय y = x^2 + 1 का निश्चित समाकलन:"
+      },
+      "options": [
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "14/3",
+          "hi": "14/3"
+        },
+        {
+          "en": "17/3",
+          "hi": "17/3"
+        },
+        {
+          "en": "7/3",
+          "hi": "7/3"
+        }
+      ]
+    },
+    {
+      "id": "maths-applications-of-integrals_Q073",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Definite integral of depressed quadratic arc y = 3x^2 + 2 between x = 0 and x = 2:",
+        "hi": "x = 0 और x = 2 के बीच अवनत द्विघात चाप y = 3x^2 + 2 का निश्चित समाकलन:"
+      },
+      "options": [
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "37/3",
+          "hi": "37/3"
+        },
+        {
+          "en": "12",
+          "hi": "12"
+        },
+        {
+          "en": "13",
+          "hi": "13"
+        }
+      ]
+    },
+    {
+      "id": "maths-applications-of-integrals_Q074",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Definite integral of monic trinomial parabola y = 3x^2 + 2x + 1 between x = 0 and x = 2:",
+        "hi": "x = 0 और x = 2 के बीच मोनिक त्रिपद परवलय y = 3x^2 + 2x + 1 का निश्चित समाकलन:"
+      },
+      "options": [
+        {
+          "en": "15",
+          "hi": "15"
+        },
+        {
+          "en": "7",
+          "hi": "7"
+        },
+        {
+          "en": "43/3",
+          "hi": "43/3"
+        },
+        {
+          "en": "14",
+          "hi": "14"
+        }
+      ]
+    },
+    {
+      "id": "maths-applications-of-integrals_Q075",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Definite integral of cubic-linear polynomial y = 4x^3 + 2x between x = 0 and x = 2:",
+        "hi": "x = 0 और x = 2 के बीच त्रिघात-रैखिक बहुपद y = 4x^3 + 2x का निश्चित समाकलन:"
+      },
+      "options": [
+        {
+          "en": "20",
+          "hi": "20"
+        },
+        {
+          "en": "21",
+          "hi": "21"
+        },
+        {
+          "en": "10",
+          "hi": "10"
+        },
+        {
+          "en": "61/3",
+          "hi": "61/3"
+        }
+      ]
+    },
+    {
+      "id": "maths-applications-of-integrals_Q076",
+      "difficulty": "Hard",
+      "question": {
+        "en": "Find the area of the smaller region bounded by the ellipse x²/9 + y²/4 = 1 and the straight line x/3 + y/2 = 1.",
+        "hi": "दीर्घवृत्त x²/9 + y²/4 = 1 और सरल रेखा x/3 + y/2 = 1 द्वारा घिरे छोटे क्षेत्र का क्षेत्रफल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "6π/4",
+          "hi": "6π/4"
+        },
+        {
+          "en": "6(π − 2)/2",
+          "hi": "6(π − 2)/2"
+        },
+        {
+          "en": "6(π − 2)/4",
+          "hi": "6(π − 2)/4"
+        },
+        {
+          "en": "6(π + 2)/4",
+          "hi": "6(π + 2)/4"
+        }
+      ]
+    },
+    {
+      "id": "maths-applications-of-integrals_Q077",
+      "difficulty": "Hard",
+      "question": {
+        "en": "Find the area bounded by the curve y = |x − 2| and the line y = 3.",
+        "hi": "वक्र y = |x − 2| और रेखा y = 3 से घिरे क्षेत्र का क्षेत्रफल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "18",
+          "hi": "18"
+        },
+        {
+          "en": "9",
+          "hi": "9"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "9/2",
+          "hi": "9/2"
+        }
+      ]
+    },
+    {
+      "id": "maths-applications-of-integrals_Q078",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Definite integral of halved parabola curve y = x^2 / 2 between x = 0 and x = 2:",
+        "hi": "x = 0 और x = 2 के बीच अर्ध-मापित परवलय y = x^2 / 2 का निश्चित समाकलन:"
+      },
+      "options": [
+        {
+          "en": "5/3",
+          "hi": "5/3"
+        },
+        {
+          "en": "4/3",
+          "hi": "4/3"
+        },
+        {
+          "en": "7/3",
+          "hi": "7/3"
+        },
+        {
+          "en": "2/3",
+          "hi": "2/3"
+        }
+      ]
+    },
+    {
+      "id": "maths-applications-of-integrals_Q079",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Definite integral of fractional-slope line y = x / 2 + 1 between x = 0 and x = 2:",
+        "hi": "x = 0 और x = 2 के बीच भिन्नात्मक-ढाल रेखा y = x / 2 + 1 का निश्चित समाकलन:"
+      },
+      "options": [
+        {
+          "en": "3/2",
+          "hi": "3/2"
+        },
+        {
+          "en": "10/3",
+          "hi": "10/3"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        }
+      ]
+    },
+    {
+      "id": "maths-applications-of-integrals_Q080",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Definite integral of absolute-value V-curve y = |x| between x = 0 and x = 2:",
+        "hi": "x = 0 और x = 2 के बीच निरपेक्ष-मान V-वक्र y = |x| का निश्चित समाकलन:"
+      },
+      "options": [
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        },
+        {
+          "en": "7/3",
+          "hi": "7/3"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        }
+      ]
+    },
+    {
+      "id": "maths-applications-of-integrals_Q081",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Definite integral of shifted modulus curve y = |x - 1| between x = 0 and x = 2:",
+        "hi": "x = 0 और x = 2 के बीच स्थानांतरित मापांक वक्र y = |x - 1| का निश्चित समाकलन:"
+      },
+      "options": [
+        {
+          "en": "1",
+          "hi": "1"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "1/2",
+          "hi": "1/2"
+        },
+        {
+          "en": "4/3",
+          "hi": "4/3"
+        }
+      ]
+    },
+    {
+      "id": "maths-applications-of-integrals_Q082",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Definite integral of upper-parabolic arch y = 10 - x^2 between x = 0 and x = 2:",
+        "hi": "x = 0 और x = 2 के बीच ऊपरी-परवलयिक चाप y = 10 - x^2 का निश्चित समाकलन:"
+      },
+      "options": [
+        {
+          "en": "53/3",
+          "hi": "53/3"
+        },
+        {
+          "en": "52/3",
+          "hi": "52/3"
+        },
+        {
+          "en": "55/3",
+          "hi": "55/3"
+        },
+        {
+          "en": "26/3",
+          "hi": "26/3"
+        }
+      ]
+    },
+    {
+      "id": "maths-applications-of-integrals_Q083",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Definite integral of factored quadratic arch y = x(x + 2) between x = 0 and x = 2:",
+        "hi": "x = 0 और x = 2 के बीच गुणनखंडित द्विघात चाप y = x(x + 2) का निश्चित समाकलन:"
+      },
+      "options": [
+        {
+          "en": "10/3",
+          "hi": "10/3"
+        },
+        {
+          "en": "7",
+          "hi": "7"
+        },
+        {
+          "en": "20/3",
+          "hi": "20/3"
+        },
+        {
+          "en": "23/3",
+          "hi": "23/3"
+        }
+      ]
+    },
+    {
+      "id": "maths-applications-of-integrals_Q084",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Definite integral of shifted-square parabola y = (x + 1)^2 between x = 0 and x = 2:",
+        "hi": "x = 0 और x = 2 के बीच स्थानांतरित-वर्ग परवलय y = (x + 1)^2 का निश्चित समाकलन:"
+      },
+      "options": [
+        {
+          "en": "29/3",
+          "hi": "29/3"
+        },
+        {
+          "en": "13/3",
+          "hi": "13/3"
+        },
+        {
+          "en": "9",
+          "hi": "9"
+        },
+        {
+          "en": "26/3",
+          "hi": "26/3"
+        }
+      ]
+    },
+    {
+      "id": "maths-applications-of-integrals_Q085",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Definite integral of quartic-quadratic blend y = 5x^4 + 3x^2 between x = 0 and x = 2:",
+        "hi": "x = 0 और x = 2 के बीच चतुर्थ-द्विघात मिश्रण y = 5x^4 + 3x^2 का निश्चित समाकलन:"
+      },
+      "options": [
+        {
+          "en": "40",
+          "hi": "40"
+        },
+        {
+          "en": "41",
+          "hi": "41"
+        },
+        {
+          "en": "20",
+          "hi": "20"
+        },
+        {
+          "en": "121/3",
+          "hi": "121/3"
+        }
+      ]
+    },
+    {
+      "id": "maths-applications-of-integrals_Q086",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Definite integral of pure cubic-plus-linear y = x^3 + 2x between x = 0 and x = 2:",
+        "hi": "x = 0 और x = 2 के बीच शुद्ध त्रिघात-रैखिक y = x^3 + 2x का निश्चित समाकलन:"
+      },
+      "options": [
+        {
+          "en": "25/3",
+          "hi": "25/3"
+        },
+        {
+          "en": "8",
+          "hi": "8"
+        },
+        {
+          "en": "9",
+          "hi": "9"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        }
+      ]
+    },
+    {
+      "id": "maths-applications-of-integrals_Q087",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Definite integral of subtracted-linear cubic y = 2x^3 - x between x = 0 and x = 2:",
+        "hi": "x = 0 और x = 2 के बीच घटाव-रैखिक त्रिघात y = 2x^3 - x का निश्चित समाकलन:"
+      },
+      "options": [
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "19/3",
+          "hi": "19/3"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "7",
+          "hi": "7"
+        }
+      ]
+    },
+    {
+      "id": "maths-applications-of-integrals_Q088",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Definite integral of factored-root quadratic y = (x + 1)(x + 2) between x = 0 and x = 2:",
+        "hi": "x = 0 और x = 2 के बीच गुणनखंडित-मूल द्विघात y = (x + 1)(x + 2) का निश्चित समाकलन:"
+      },
+      "options": [
+        {
+          "en": "41/3",
+          "hi": "41/3"
+        },
+        {
+          "en": "19/3",
+          "hi": "19/3"
+        },
+        {
+          "en": "13",
+          "hi": "13"
+        },
+        {
+          "en": "38/3",
+          "hi": "38/3"
+        }
+      ]
+    },
+    {
+      "id": "maths-applications-of-integrals_Q089",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Definite integral of complete quadratic trinomial y = x^2 + x + 1 between x = 0 and x = 2:",
+        "hi": "x = 0 और x = 2 के बीच पूर्ण द्विघात त्रिपद y = x^2 + x + 1 का निश्चित समाकलन:"
+      },
+      "options": [
+        {
+          "en": "20/3",
+          "hi": "20/3"
+        },
+        {
+          "en": "23/3",
+          "hi": "23/3"
+        },
+        {
+          "en": "10/3",
+          "hi": "10/3"
+        },
+        {
+          "en": "7",
+          "hi": "7"
+        }
+      ]
+    },
+    {
+      "id": "maths-applications-of-integrals_Q090",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Definite integral of factored even parabola y = 2(x^2 + 1) between x = 0 and x = 2:",
+        "hi": "x = 0 और x = 2 के बीच गुणनखंडित सम परवलय y = 2(x^2 + 1) का निश्चित समाकलन:"
+      },
+      "options": [
+        {
+          "en": "29/3",
+          "hi": "29/3"
+        },
+        {
+          "en": "28/3",
+          "hi": "28/3"
+        },
+        {
+          "en": "31/3",
+          "hi": "31/3"
+        },
+        {
+          "en": "14/3",
+          "hi": "14/3"
+        }
+      ]
+    },
+    {
+      "id": "maths-applications-of-integrals_Q091",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Definite integral of offset cubic quotient y = x^3 / 4 + 1 between x = 0 and x = 2:",
+        "hi": "x = 0 और x = 2 के बीच विस्थापित त्रिघात भागफल y = x^3 / 4 + 1 का निश्चित समाकलन:"
+      },
+      "options": [
+        {
+          "en": "3/2",
+          "hi": "3/2"
+        },
+        {
+          "en": "10/3",
+          "hi": "10/3"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        }
+      ]
+    },
+    {
+      "id": "maths-applications-of-integrals_Q092",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Definite integral of squared affine binomial y = (2x + 1)^2 between x = 0 and x = 2:",
+        "hi": "x = 0 और x = 2 के बीच वर्गित रैखिक द्विपद y = (2x + 1)^2 का निश्चित समाकलन:"
+      },
+      "options": [
+        {
+          "en": "65/3",
+          "hi": "65/3"
+        },
+        {
+          "en": "31/3",
+          "hi": "31/3"
+        },
+        {
+          "en": "21",
+          "hi": "21"
+        },
+        {
+          "en": "62/3",
+          "hi": "62/3"
+        }
+      ]
+    },
+    {
+      "id": "maths-applications-of-integrals_Q093",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Definite integral of cubic-product curve y = x^2(x + 1) between x = 0 and x = 2:",
+        "hi": "x = 0 और x = 2 के बीच त्रिघात-गुणनफल वक्र y = x^2(x + 1) का निश्चित समाकलन:"
+      },
+      "options": [
+        {
+          "en": "20/3",
+          "hi": "20/3"
+        },
+        {
+          "en": "23/3",
+          "hi": "23/3"
+        },
+        {
+          "en": "10/3",
+          "hi": "10/3"
+        },
+        {
+          "en": "7",
+          "hi": "7"
+        }
+      ]
+    },
+    {
+      "id": "maths-applications-of-integrals_Q094",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Definite integral of offset cubic power y = (x + 1)^3 - 1 between x = 0 and x = 2:",
+        "hi": "x = 0 और x = 2 के बीच विस्थापित त्रिघात घात y = (x + 1)^3 - 1 का निश्चित समाकलन:"
+      },
+      "options": [
+        {
+          "en": "55/3",
+          "hi": "55/3"
+        },
+        {
+          "en": "18",
+          "hi": "18"
+        },
+        {
+          "en": "19",
+          "hi": "19"
+        },
+        {
+          "en": "9",
+          "hi": "9"
+        }
+      ]
+    },
+    {
+      "id": "maths-applications-of-integrals_Q095",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Definite integral of reversed quadratic sum y = 3x + x^2 between x = 0 and x = 2:",
+        "hi": "x = 0 और x = 2 के बीच व्युत्क्रमित द्विघात योग y = 3x + x^2 का निश्चित समाकलन:"
+      },
+      "options": [
+        {
+          "en": "13/3",
+          "hi": "13/3"
+        },
+        {
+          "en": "9",
+          "hi": "9"
+        },
+        {
+          "en": "26/3",
+          "hi": "26/3"
+        },
+        {
+          "en": "29/3",
+          "hi": "29/3"
+        }
+      ]
+    },
+    {
+      "id": "maths-applications-of-integrals_Q096",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Definite integral of ascending trinomial y = 2 + x + x^2 between x = 0 and x = 2:",
+        "hi": "x = 0 और x = 2 के बीच आरोही त्रिपद y = 2 + x + x^2 का निश्चित समाकलन:"
+      },
+      "options": [
+        {
+          "en": "29/3",
+          "hi": "29/3"
+        },
+        {
+          "en": "13/3",
+          "hi": "13/3"
+        },
+        {
+          "en": "9",
+          "hi": "9"
+        },
+        {
+          "en": "26/3",
+          "hi": "26/3"
+        }
+      ]
+    },
+    {
+      "id": "maths-applications-of-integrals_Q097",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Definite integral of concave-down parabola y = 4x - x^2 between x = 0 and x = 2:",
+        "hi": "x = 0 और x = 2 के बीच अवतल-नीचे परवलय y = 4x - x^2 का निश्चित समाकलन:"
+      },
+      "options": [
+        {
+          "en": "16/3",
+          "hi": "16/3"
+        },
+        {
+          "en": "19/3",
+          "hi": "19/3"
+        },
+        {
+          "en": "8/3",
+          "hi": "8/3"
+        },
+        {
+          "en": "17/3",
+          "hi": "17/3"
+        }
+      ]
+    },
+    {
+      "id": "maths-applications-of-integrals_Q098",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Definite integral of factored concave arch y = x(4 - x) between x = 0 and x = 2:",
+        "hi": "x = 0 और x = 2 के बीच गुणनखंडित अवतल चाप y = x(4 - x) का निश्चित समाकलन:"
+      },
+      "options": [
+        {
+          "en": "17/3",
+          "hi": "17/3"
+        },
+        {
+          "en": "16/3",
+          "hi": "16/3"
+        },
+        {
+          "en": "19/3",
+          "hi": "19/3"
+        },
+        {
+          "en": "8/3",
+          "hi": "8/3"
+        }
+      ]
+    },
+    {
+      "id": "maths-applications-of-integrals_Q099",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Definite integral of quartic perfect square y = 1 + 2x^2 + x^4 between x = 0 and x = 2:",
+        "hi": "x = 0 और x = 2 के बीच चतुर्थ पूर्ण वर्ग y = 1 + 2x^2 + x^4 का निश्चित समाकलन:"
+      },
+      "options": [
+        {
+          "en": "103/15",
+          "hi": "103/15"
+        },
+        {
+          "en": "211/15",
+          "hi": "211/15"
+        },
+        {
+          "en": "206/15",
+          "hi": "206/15"
+        },
+        {
+          "en": "221/15",
+          "hi": "221/15"
+        }
+      ]
+    },
+    {
+      "id": "maths-applications-of-integrals_Q100",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Enclosed area for monic square parabola y = x^2 for 1 ≤ x ≤ 3:",
+        "hi": "1 ≤ x ≤ 3 के लिए मोनिक वर्ग परवलय y = x^2 के लिए घिरा क्षेत्रफल:"
+      },
+      "options": [
+        {
+          "en": "29/3",
+          "hi": "29/3"
+        },
+        {
+          "en": "13/3",
+          "hi": "13/3"
+        },
+        {
+          "en": "9",
+          "hi": "9"
+        },
+        {
+          "en": "26/3",
+          "hi": "26/3"
+        }
+      ]
+    },
+    {
+      "id": "maths-applications-of-integrals_Q101",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Enclosed area for scaled quadratic parabola y = 3x^2 for 1 ≤ x ≤ 3:",
+        "hi": "1 ≤ x ≤ 3 के लिए मापित द्विघात परवलय y = 3x^2 के लिए घिरा क्षेत्रफल:"
+      },
+      "options": [
+        {
+          "en": "26",
+          "hi": "26"
+        },
+        {
+          "en": "27",
+          "hi": "27"
+        },
+        {
+          "en": "13",
+          "hi": "13"
+        },
+        {
+          "en": "79/3",
+          "hi": "79/3"
+        }
+      ]
+    },
+    {
+      "id": "maths-applications-of-integrals_Q102",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Enclosed area for linear ramp function y = 2x + 1 for 1 ≤ x ≤ 3:",
+        "hi": "1 ≤ x ≤ 3 के लिए रैखिक ढाल फलन y = 2x + 1 के लिए घिरा क्षेत्रफल:"
+      },
+      "options": [
+        {
+          "en": "31/3",
+          "hi": "31/3"
+        },
+        {
+          "en": "10",
+          "hi": "10"
+        },
+        {
+          "en": "11",
+          "hi": "11"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        }
+      ]
+    },
+    {
+      "id": "maths-applications-of-integrals_Q103",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Enclosed area for shifted unit parabola y = x^2 + 1 for 1 ≤ x ≤ 3:",
+        "hi": "1 ≤ x ≤ 3 के लिए स्थानांतरित इकाई परवलय y = x^2 + 1 के लिए घिरा क्षेत्रफल:"
+      },
+      "options": [
+        {
+          "en": "16/3",
+          "hi": "16/3"
+        },
+        {
+          "en": "11",
+          "hi": "11"
+        },
+        {
+          "en": "32/3",
+          "hi": "32/3"
+        },
+        {
+          "en": "35/3",
+          "hi": "35/3"
+        }
+      ]
+    },
+    {
+      "id": "maths-applications-of-integrals_Q104",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Enclosed area for depressed quadratic arc y = 3x^2 + 2 for 1 ≤ x ≤ 3:",
+        "hi": "1 ≤ x ≤ 3 के लिए अवनत द्विघात चाप y = 3x^2 + 2 के लिए घिरा क्षेत्रफल:"
+      },
+      "options": [
+        {
+          "en": "31",
+          "hi": "31"
+        },
+        {
+          "en": "15",
+          "hi": "15"
+        },
+        {
+          "en": "91/3",
+          "hi": "91/3"
+        },
+        {
+          "en": "30",
+          "hi": "30"
+        }
+      ]
+    },
+    {
+      "id": "maths-applications-of-integrals_Q105",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Enclosed area for monic trinomial parabola y = 3x^2 + 2x + 1 for 1 ≤ x ≤ 3:",
+        "hi": "1 ≤ x ≤ 3 के लिए मोनिक त्रिपद परवलय y = 3x^2 + 2x + 1 के लिए घिरा क्षेत्रफल:"
+      },
+      "options": [
+        {
+          "en": "36",
+          "hi": "36"
+        },
+        {
+          "en": "37",
+          "hi": "37"
+        },
+        {
+          "en": "18",
+          "hi": "18"
+        },
+        {
+          "en": "109/3",
+          "hi": "109/3"
+        }
+      ]
+    },
+    {
+      "id": "maths-applications-of-integrals_Q106",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Enclosed area for cubic-linear polynomial y = 4x^3 + 2x for 1 ≤ x ≤ 3:",
+        "hi": "1 ≤ x ≤ 3 के लिए त्रिघात-रैखिक बहुपद y = 4x^3 + 2x के लिए घिरा क्षेत्रफल:"
+      },
+      "options": [
+        {
+          "en": "265/3",
+          "hi": "265/3"
+        },
+        {
+          "en": "88",
+          "hi": "88"
+        },
+        {
+          "en": "89",
+          "hi": "89"
+        },
+        {
+          "en": "44",
+          "hi": "44"
+        }
+      ]
+    },
+    {
+      "id": "maths-applications-of-integrals_Q107",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Enclosed area for halved parabola curve y = x^2 / 2 for 1 ≤ x ≤ 3:",
+        "hi": "1 ≤ x ≤ 3 के लिए अर्ध-मापित परवलय y = x^2 / 2 के लिए घिरा क्षेत्रफल:"
+      },
+      "options": [
+        {
+          "en": "13/6",
+          "hi": "13/6"
+        },
+        {
+          "en": "14/3",
+          "hi": "14/3"
+        },
+        {
+          "en": "13/3",
+          "hi": "13/3"
+        },
+        {
+          "en": "16/3",
+          "hi": "16/3"
+        }
+      ]
+    },
+    {
+      "id": "maths-applications-of-integrals_Q108",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Enclosed area for fractional-slope line y = x / 2 + 1 for 1 ≤ x ≤ 3:",
+        "hi": "1 ≤ x ≤ 3 के लिए भिन्नात्मक-ढाल रेखा y = x / 2 + 1 के लिए घिरा क्षेत्रफल:"
+      },
+      "options": [
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "13/3",
+          "hi": "13/3"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        }
+      ]
+    },
+    {
+      "id": "maths-applications-of-integrals_Q109",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Enclosed area for reciprocal-square hyperbola y = 12 / x^2 for 1 ≤ x ≤ 3:",
+        "hi": "1 ≤ x ≤ 3 के लिए व्युत्क्रम-वर्ग अतिपरवलय y = 12 / x^2 के लिए घिरा क्षेत्रफल:"
+      },
+      "options": [
+        {
+          "en": "8",
+          "hi": "8"
+        },
+        {
+          "en": "9",
+          "hi": "9"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "25/3",
+          "hi": "25/3"
+        }
+      ]
+    },
+    {
+      "id": "maths-applications-of-integrals_Q110",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Enclosed area for absolute-value V-curve y = |x| for 1 ≤ x ≤ 3:",
+        "hi": "1 ≤ x ≤ 3 के लिए निरपेक्ष-मान V-वक्र y = |x| के लिए घिरा क्षेत्रफल:"
+      },
+      "options": [
+        {
+          "en": "13/3",
+          "hi": "13/3"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        }
+      ]
+    },
+    {
+      "id": "maths-applications-of-integrals_Q111",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Enclosed area for shifted modulus curve y = |x - 1| for 1 ≤ x ≤ 3:",
+        "hi": "1 ≤ x ≤ 3 के लिए स्थानांतरित मापांक वक्र y = |x - 1| के लिए घिरा क्षेत्रफल:"
+      },
+      "options": [
+        {
+          "en": "1",
+          "hi": "1"
+        },
+        {
+          "en": "7/3",
+          "hi": "7/3"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        }
+      ]
+    },
+    {
+      "id": "maths-applications-of-integrals_Q112",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Enclosed area for upper-parabolic arch y = 10 - x^2 for 1 ≤ x ≤ 3:",
+        "hi": "1 ≤ x ≤ 3 के लिए ऊपरी-परवलयिक चाप y = 10 - x^2 के लिए घिरा क्षेत्रफल:"
+      },
+      "options": [
+        {
+          "en": "37/3",
+          "hi": "37/3"
+        },
+        {
+          "en": "17/3",
+          "hi": "17/3"
+        },
+        {
+          "en": "35/3",
+          "hi": "35/3"
+        },
+        {
+          "en": "34/3",
+          "hi": "34/3"
+        }
+      ]
+    },
+    {
+      "id": "maths-applications-of-integrals_Q113",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Enclosed area for factored quadratic arch y = x(x + 2) for 1 ≤ x ≤ 3:",
+        "hi": "1 ≤ x ≤ 3 के लिए गुणनखंडित द्विघात चाप y = x(x + 2) के लिए घिरा क्षेत्रफल:"
+      },
+      "options": [
+        {
+          "en": "50/3",
+          "hi": "50/3"
+        },
+        {
+          "en": "53/3",
+          "hi": "53/3"
+        },
+        {
+          "en": "25/3",
+          "hi": "25/3"
+        },
+        {
+          "en": "17",
+          "hi": "17"
+        }
+      ]
+    },
+    {
+      "id": "maths-applications-of-integrals_Q114",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Enclosed area for shifted-square parabola y = (x + 1)^2 for 1 ≤ x ≤ 3:",
+        "hi": "1 ≤ x ≤ 3 के लिए स्थानांतरित-वर्ग परवलय y = (x + 1)^2 के लिए घिरा क्षेत्रफल:"
+      },
+      "options": [
+        {
+          "en": "19",
+          "hi": "19"
+        },
+        {
+          "en": "56/3",
+          "hi": "56/3"
+        },
+        {
+          "en": "59/3",
+          "hi": "59/3"
+        },
+        {
+          "en": "28/3",
+          "hi": "28/3"
+        }
+      ]
+    },
+    {
+      "id": "maths-applications-of-integrals_Q115",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Enclosed area for quartic-quadratic blend y = 5x^4 + 3x^2 for 1 ≤ x ≤ 3:",
+        "hi": "1 ≤ x ≤ 3 के लिए चतुर्थ-द्विघात मिश्रण y = 5x^4 + 3x^2 के लिए घिरा क्षेत्रफल:"
+      },
+      "options": [
+        {
+          "en": "134",
+          "hi": "134"
+        },
+        {
+          "en": "805/3",
+          "hi": "805/3"
+        },
+        {
+          "en": "268",
+          "hi": "268"
+        },
+        {
+          "en": "269",
+          "hi": "269"
+        }
+      ]
+    },
+    {
+      "id": "maths-applications-of-integrals_Q116",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Enclosed area for pure cubic-plus-linear y = x^3 + 2x for 1 ≤ x ≤ 3:",
+        "hi": "1 ≤ x ≤ 3 के लिए शुद्ध त्रिघात-रैखिक y = x^3 + 2x के लिए घिरा क्षेत्रफल:"
+      },
+      "options": [
+        {
+          "en": "29",
+          "hi": "29"
+        },
+        {
+          "en": "14",
+          "hi": "14"
+        },
+        {
+          "en": "85/3",
+          "hi": "85/3"
+        },
+        {
+          "en": "28",
+          "hi": "28"
+        }
+      ]
+    },
+    {
+      "id": "maths-applications-of-integrals_Q117",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Enclosed area for pure cubic-square-linear y = x^3 + x^2 + x for 1 ≤ x ≤ 3:",
+        "hi": "1 ≤ x ≤ 3 के लिए शुद्ध त्रिघात-वर्ग-रैखिक y = x^3 + x^2 + x के लिए घिरा क्षेत्रफल:"
+      },
+      "options": [
+        {
+          "en": "98/3",
+          "hi": "98/3"
+        },
+        {
+          "en": "101/3",
+          "hi": "101/3"
+        },
+        {
+          "en": "49/3",
+          "hi": "49/3"
+        },
+        {
+          "en": "33",
+          "hi": "33"
+        }
+      ]
+    },
+    {
+      "id": "maths-applications-of-integrals_Q118",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Enclosed area for subtracted-linear cubic y = 2x^3 - x for 1 ≤ x ≤ 3:",
+        "hi": "1 ≤ x ≤ 3 के लिए घटाव-रैखिक त्रिघात y = 2x^3 - x के लिए घिरा क्षेत्रफल:"
+      },
+      "options": [
+        {
+          "en": "109/3",
+          "hi": "109/3"
+        },
+        {
+          "en": "36",
+          "hi": "36"
+        },
+        {
+          "en": "37",
+          "hi": "37"
+        },
+        {
+          "en": "18",
+          "hi": "18"
+        }
+      ]
+    },
+    {
+      "id": "maths-applications-of-integrals_Q119",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Enclosed area for factored-root quadratic y = (x + 1)(x + 2) for 1 ≤ x ≤ 3:",
+        "hi": "1 ≤ x ≤ 3 के लिए गुणनखंडित-मूल द्विघात y = (x + 1)(x + 2) के लिए घिरा क्षेत्रफल:"
+      },
+      "options": [
+        {
+          "en": "37/3",
+          "hi": "37/3"
+        },
+        {
+          "en": "25",
+          "hi": "25"
+        },
+        {
+          "en": "74/3",
+          "hi": "74/3"
+        },
+        {
+          "en": "77/3",
+          "hi": "77/3"
+        }
+      ]
+    },
+    {
+      "id": "maths-applications-of-integrals_Q120",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Enclosed area for complete quadratic trinomial y = x^2 + x + 1 for 1 ≤ x ≤ 3:",
+        "hi": "1 ≤ x ≤ 3 के लिए पूर्ण द्विघात त्रिपद y = x^2 + x + 1 के लिए घिरा क्षेत्रफल:"
+      },
+      "options": [
+        {
+          "en": "47/3",
+          "hi": "47/3"
+        },
+        {
+          "en": "22/3",
+          "hi": "22/3"
+        },
+        {
+          "en": "15",
+          "hi": "15"
+        },
+        {
+          "en": "44/3",
+          "hi": "44/3"
+        }
+      ]
+    },
+    {
+      "id": "maths-applications-of-integrals_Q121",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Enclosed area for factored even parabola y = 2(x^2 + 1) for 1 ≤ x ≤ 3:",
+        "hi": "1 ≤ x ≤ 3 के लिए गुणनखंडित सम परवलय y = 2(x^2 + 1) के लिए घिरा क्षेत्रफल:"
+      },
+      "options": [
+        {
+          "en": "64/3",
+          "hi": "64/3"
+        },
+        {
+          "en": "67/3",
+          "hi": "67/3"
+        },
+        {
+          "en": "32/3",
+          "hi": "32/3"
+        },
+        {
+          "en": "65/3",
+          "hi": "65/3"
+        }
+      ]
+    },
+    {
+      "id": "maths-applications-of-integrals_Q122",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Enclosed area for offset cubic quotient y = x^3 / 4 + 1 for 1 ≤ x ≤ 3:",
+        "hi": "1 ≤ x ≤ 3 के लिए विस्थापित त्रिघात भागफल y = x^3 / 4 + 1 के लिए घिरा क्षेत्रफल:"
+      },
+      "options": [
+        {
+          "en": "22/3",
+          "hi": "22/3"
+        },
+        {
+          "en": "7",
+          "hi": "7"
+        },
+        {
+          "en": "8",
+          "hi": "8"
+        },
+        {
+          "en": "7/2",
+          "hi": "7/2"
+        }
+      ]
+    },
+    {
+      "id": "maths-applications-of-integrals_Q123",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Enclosed area for squared affine binomial y = (2x + 1)^2 for 1 ≤ x ≤ 3:",
+        "hi": "1 ≤ x ≤ 3 के लिए वर्गित रैखिक द्विपद y = (2x + 1)^2 के लिए घिरा क्षेत्रफल:"
+      },
+      "options": [
+        {
+          "en": "79/3",
+          "hi": "79/3"
+        },
+        {
+          "en": "53",
+          "hi": "53"
+        },
+        {
+          "en": "158/3",
+          "hi": "158/3"
+        },
+        {
+          "en": "161/3",
+          "hi": "161/3"
+        }
+      ]
+    },
+    {
+      "id": "maths-applications-of-integrals_Q124",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Enclosed area for cubic-product curve y = x^2(x + 1) for 1 ≤ x ≤ 3:",
+        "hi": "1 ≤ x ≤ 3 के लिए त्रिघात-गुणनफल वक्र y = x^2(x + 1) के लिए घिरा क्षेत्रफल:"
+      },
+      "options": [
+        {
+          "en": "89/3",
+          "hi": "89/3"
+        },
+        {
+          "en": "43/3",
+          "hi": "43/3"
+        },
+        {
+          "en": "29",
+          "hi": "29"
+        },
+        {
+          "en": "86/3",
+          "hi": "86/3"
+        }
+      ]
+    },
+    {
+      "id": "maths-applications-of-integrals_Q125",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Enclosed area for offset cubic power y = (x + 1)^3 - 1 for 1 ≤ x ≤ 3:",
+        "hi": "1 ≤ x ≤ 3 के लिए विस्थापित त्रिघात घात y = (x + 1)^3 - 1 के लिए घिरा क्षेत्रफल:"
+      },
+      "options": [
+        {
+          "en": "58",
+          "hi": "58"
+        },
+        {
+          "en": "59",
+          "hi": "59"
+        },
+        {
+          "en": "29",
+          "hi": "29"
+        },
+        {
+          "en": "175/3",
+          "hi": "175/3"
+        }
+      ]
+    },
+    {
+      "id": "maths-applications-of-integrals_Q126",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Enclosed area for reversed quadratic sum y = 3x + x^2 for 1 ≤ x ≤ 3:",
+        "hi": "1 ≤ x ≤ 3 के लिए व्युत्क्रमित द्विघात योग y = 3x + x^2 के लिए घिरा क्षेत्रफल:"
+      },
+      "options": [
+        {
+          "en": "21",
+          "hi": "21"
+        },
+        {
+          "en": "62/3",
+          "hi": "62/3"
+        },
+        {
+          "en": "65/3",
+          "hi": "65/3"
+        },
+        {
+          "en": "31/3",
+          "hi": "31/3"
+        }
+      ]
+    },
+    {
+      "id": "maths-applications-of-integrals_Q127",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Enclosed area for ascending trinomial y = 2 + x + x^2 for 1 ≤ x ≤ 3:",
+        "hi": "1 ≤ x ≤ 3 के लिए आरोही त्रिपद y = 2 + x + x^2 के लिए घिरा क्षेत्रफल:"
+      },
+      "options": [
+        {
+          "en": "25/3",
+          "hi": "25/3"
+        },
+        {
+          "en": "17",
+          "hi": "17"
+        },
+        {
+          "en": "50/3",
+          "hi": "50/3"
+        },
+        {
+          "en": "53/3",
+          "hi": "53/3"
+        }
+      ]
+    },
+    {
+      "id": "maths-applications-of-integrals_Q128",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Enclosed area for concave-down parabola y = 4x - x^2 for 1 ≤ x ≤ 3:",
+        "hi": "1 ≤ x ≤ 3 के लिए अवतल-नीचे परवलय y = 4x - x^2 के लिए घिरा क्षेत्रफल:"
+      },
+      "options": [
+        {
+          "en": "25/3",
+          "hi": "25/3"
+        },
+        {
+          "en": "11/3",
+          "hi": "11/3"
+        },
+        {
+          "en": "23/3",
+          "hi": "23/3"
+        },
+        {
+          "en": "22/3",
+          "hi": "22/3"
+        }
+      ]
+    },
+    {
+      "id": "maths-applications-of-integrals_Q129",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Enclosed area for factored concave arch y = x(4 - x) for 1 ≤ x ≤ 3:",
+        "hi": "1 ≤ x ≤ 3 के लिए गुणनखंडित अवतल चाप y = x(4 - x) के लिए घिरा क्षेत्रफल:"
+      },
+      "options": [
+        {
+          "en": "22/3",
+          "hi": "22/3"
+        },
+        {
+          "en": "25/3",
+          "hi": "25/3"
+        },
+        {
+          "en": "11/3",
+          "hi": "11/3"
+        },
+        {
+          "en": "23/3",
+          "hi": "23/3"
+        }
+      ]
+    },
+    {
+      "id": "maths-applications-of-integrals_Q130",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Enclosed area for quartic perfect square y = 1 + 2x^2 + x^4 for 1 ≤ x ≤ 3:",
+        "hi": "1 ≤ x ≤ 3 के लिए चतुर्थ पूर्ण वर्ग y = 1 + 2x^2 + x^4 के लिए घिरा क्षेत्रफल:"
+      },
+      "options": [
+        {
+          "en": "1021/15",
+          "hi": "1021/15"
+        },
+        {
+          "en": "1016/15",
+          "hi": "1016/15"
+        },
+        {
+          "en": "1031/15",
+          "hi": "1031/15"
+        },
+        {
+          "en": "508/15",
+          "hi": "508/15"
+        }
+      ]
+    },
+    {
+      "id": "maths-applications-of-integrals_Q131",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Unsigned quadrature of monic square parabola y = x^2 bounded by x = 1, x = 4:",
+        "hi": "x = 1, x = 4 से परिबद्ध मोनिक वर्ग परवलय y = x^2 का अचिह्नित क्षेत्रफल:"
+      },
+      "options": [
+        {
+          "en": "21/2",
+          "hi": "21/2"
+        },
+        {
+          "en": "64/3",
+          "hi": "64/3"
+        },
+        {
+          "en": "21",
+          "hi": "21"
+        },
+        {
+          "en": "22",
+          "hi": "22"
+        }
+      ]
+    },
+    {
+      "id": "maths-applications-of-integrals_Q132",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Unsigned quadrature of scaled quadratic parabola y = 3x^2 bounded by x = 1, x = 4:",
+        "hi": "x = 1, x = 4 से परिबद्ध मापित द्विघात परवलय y = 3x^2 का अचिह्नित क्षेत्रफल:"
+      },
+      "options": [
+        {
+          "en": "64",
+          "hi": "64"
+        },
+        {
+          "en": "63/2",
+          "hi": "63/2"
+        },
+        {
+          "en": "190/3",
+          "hi": "190/3"
+        },
+        {
+          "en": "63",
+          "hi": "63"
+        }
+      ]
+    },
+    {
+      "id": "maths-applications-of-integrals_Q133",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Unsigned quadrature of linear ramp function y = 2x + 1 bounded by x = 1, x = 4:",
+        "hi": "x = 1, x = 4 से परिबद्ध रैखिक ढाल फलन y = 2x + 1 का अचिह्नित क्षेत्रफल:"
+      },
+      "options": [
+        {
+          "en": "18",
+          "hi": "18"
+        },
+        {
+          "en": "19",
+          "hi": "19"
+        },
+        {
+          "en": "9",
+          "hi": "9"
+        },
+        {
+          "en": "55/3",
+          "hi": "55/3"
+        }
+      ]
+    },
+    {
+      "id": "maths-applications-of-integrals_Q134",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Unsigned quadrature of shifted unit parabola y = x^2 + 1 bounded by x = 1, x = 4:",
+        "hi": "x = 1, x = 4 से परिबद्ध स्थानांतरित इकाई परवलय y = x^2 + 1 का अचिह्नित क्षेत्रफल:"
+      },
+      "options": [
+        {
+          "en": "73/3",
+          "hi": "73/3"
+        },
+        {
+          "en": "24",
+          "hi": "24"
+        },
+        {
+          "en": "25",
+          "hi": "25"
+        },
+        {
+          "en": "12",
+          "hi": "12"
+        }
+      ]
+    },
+    {
+      "id": "maths-applications-of-integrals_Q135",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Unsigned quadrature of depressed quadratic arc y = 3x^2 + 2 bounded by x = 1, x = 4:",
+        "hi": "x = 1, x = 4 से परिबद्ध अवनत द्विघात चाप y = 3x^2 + 2 का अचिह्नित क्षेत्रफल:"
+      },
+      "options": [
+        {
+          "en": "69/2",
+          "hi": "69/2"
+        },
+        {
+          "en": "208/3",
+          "hi": "208/3"
+        },
+        {
+          "en": "69",
+          "hi": "69"
+        },
+        {
+          "en": "70",
+          "hi": "70"
+        }
+      ]
+    },
+    {
+      "id": "maths-applications-of-integrals_Q136",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Unsigned quadrature of monic trinomial parabola y = 3x^2 + 2x + 1 bounded by x = 1, x = 4:",
+        "hi": "x = 1, x = 4 से परिबद्ध मोनिक त्रिपद परवलय y = 3x^2 + 2x + 1 का अचिह्नित क्षेत्रफल:"
+      },
+      "options": [
+        {
+          "en": "82",
+          "hi": "82"
+        },
+        {
+          "en": "81/2",
+          "hi": "81/2"
+        },
+        {
+          "en": "244/3",
+          "hi": "244/3"
+        },
+        {
+          "en": "81",
+          "hi": "81"
+        }
+      ]
+    },
+    {
+      "id": "maths-applications-of-integrals_Q137",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Unsigned quadrature of cubic-linear polynomial y = 4x^3 + 2x bounded by x = 1, x = 4:",
+        "hi": "x = 1, x = 4 से परिबद्ध त्रिघात-रैखिक बहुपद y = 4x^3 + 2x का अचिह्नित क्षेत्रफल:"
+      },
+      "options": [
+        {
+          "en": "270",
+          "hi": "270"
+        },
+        {
+          "en": "271",
+          "hi": "271"
+        },
+        {
+          "en": "135",
+          "hi": "135"
+        },
+        {
+          "en": "811/3",
+          "hi": "811/3"
+        }
+      ]
+    },
+    {
+      "id": "maths-applications-of-integrals_Q138",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Unsigned quadrature of halved parabola curve y = x^2 / 2 bounded by x = 1, x = 4:",
+        "hi": "x = 1, x = 4 से परिबद्ध अर्ध-मापित परवलय y = x^2 / 2 का अचिह्नित क्षेत्रफल:"
+      },
+      "options": [
+        {
+          "en": "65/6",
+          "hi": "65/6"
+        },
+        {
+          "en": "21/2",
+          "hi": "21/2"
+        },
+        {
+          "en": "23/2",
+          "hi": "23/2"
+        },
+        {
+          "en": "21/4",
+          "hi": "21/4"
+        }
+      ]
+    },
+    {
+      "id": "maths-applications-of-integrals_Q139",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Unsigned quadrature of fractional-slope line y = x / 2 + 1 bounded by x = 1, x = 4:",
+        "hi": "x = 1, x = 4 से परिबद्ध भिन्नात्मक-ढाल रेखा y = x / 2 + 1 का अचिह्नित क्षेत्रफल:"
+      },
+      "options": [
+        {
+          "en": "27/8",
+          "hi": "27/8"
+        },
+        {
+          "en": "85/12",
+          "hi": "85/12"
+        },
+        {
+          "en": "27/4",
+          "hi": "27/4"
+        },
+        {
+          "en": "31/4",
+          "hi": "31/4"
+        }
+      ]
+    },
+    {
+      "id": "maths-applications-of-integrals_Q140",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Unsigned quadrature of reciprocal-square hyperbola y = 12 / x^2 bounded by x = 1, x = 4:",
+        "hi": "x = 1, x = 4 से परिबद्ध व्युत्क्रम-वर्ग अतिपरवलय y = 12 / x^2 का अचिह्नित क्षेत्रफल:"
+      },
+      "options": [
+        {
+          "en": "10",
+          "hi": "10"
+        },
+        {
+          "en": "9/2",
+          "hi": "9/2"
+        },
+        {
+          "en": "28/3",
+          "hi": "28/3"
+        },
+        {
+          "en": "9",
+          "hi": "9"
+        }
+      ]
+    },
+    {
+      "id": "maths-applications-of-integrals_Q141",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Unsigned quadrature of absolute-value V-curve y = |x| bounded by x = 1, x = 4:",
+        "hi": "x = 1, x = 4 से परिबद्ध निरपेक्ष-मान V-वक्र y = |x| का अचिह्नित क्षेत्रफल:"
+      },
+      "options": [
+        {
+          "en": "15/2",
+          "hi": "15/2"
+        },
+        {
+          "en": "17/2",
+          "hi": "17/2"
+        },
+        {
+          "en": "15/4",
+          "hi": "15/4"
+        },
+        {
+          "en": "47/6",
+          "hi": "47/6"
+        }
+      ]
+    },
+    {
+      "id": "maths-applications-of-integrals_Q142",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Unsigned quadrature of shifted modulus curve y = |x - 1| bounded by x = 1, x = 4:",
+        "hi": "x = 1, x = 4 से परिबद्ध स्थानांतरित मापांक वक्र y = |x - 1| का अचिह्नित क्षेत्रफल:"
+      },
+      "options": [
+        {
+          "en": "29/6",
+          "hi": "29/6"
+        },
+        {
+          "en": "9/2",
+          "hi": "9/2"
+        },
+        {
+          "en": "11/2",
+          "hi": "11/2"
+        },
+        {
+          "en": "9/4",
+          "hi": "9/4"
+        }
+      ]
+    },
+    {
+      "id": "maths-applications-of-integrals_Q143",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Unsigned quadrature of factored quadratic arch y = x(x + 2) bounded by x = 1, x = 4:",
+        "hi": "x = 1, x = 4 से परिबद्ध गुणनखंडित द्विघात चाप y = x(x + 2) का अचिह्नित क्षेत्रफल:"
+      },
+      "options": [
+        {
+          "en": "18",
+          "hi": "18"
+        },
+        {
+          "en": "109/3",
+          "hi": "109/3"
+        },
+        {
+          "en": "36",
+          "hi": "36"
+        },
+        {
+          "en": "37",
+          "hi": "37"
+        }
+      ]
+    },
+    {
+      "id": "maths-applications-of-integrals_Q144",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Unsigned quadrature of shifted-square parabola y = (x + 1)^2 bounded by x = 1, x = 4:",
+        "hi": "x = 1, x = 4 से परिबद्ध स्थानांतरित-वर्ग परवलय y = (x + 1)^2 का अचिह्नित क्षेत्रफल:"
+      },
+      "options": [
+        {
+          "en": "40",
+          "hi": "40"
+        },
+        {
+          "en": "39/2",
+          "hi": "39/2"
+        },
+        {
+          "en": "118/3",
+          "hi": "118/3"
+        },
+        {
+          "en": "39",
+          "hi": "39"
+        }
+      ]
+    },
+    {
+      "id": "maths-applications-of-integrals_Q145",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Unsigned quadrature of quartic-quadratic blend y = 5x^4 + 3x^2 bounded by x = 1, x = 4:",
+        "hi": "x = 1, x = 4 से परिबद्ध चतुर्थ-द्विघात मिश्रण y = 5x^4 + 3x^2 का अचिह्नित क्षेत्रफल:"
+      },
+      "options": [
+        {
+          "en": "1086",
+          "hi": "1086"
+        },
+        {
+          "en": "1087",
+          "hi": "1087"
+        },
+        {
+          "en": "543",
+          "hi": "543"
+        },
+        {
+          "en": "3259/3",
+          "hi": "3259/3"
+        }
+      ]
+    },
+    {
+      "id": "maths-applications-of-integrals_Q146",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Unsigned quadrature of pure cubic-plus-linear y = x^3 + 2x bounded by x = 1, x = 4:",
+        "hi": "x = 1, x = 4 से परिबद्ध शुद्ध त्रिघात-रैखिक y = x^3 + 2x का अचिह्नित क्षेत्रफल:"
+      },
+      "options": [
+        {
+          "en": "949/12",
+          "hi": "949/12"
+        },
+        {
+          "en": "315/4",
+          "hi": "315/4"
+        },
+        {
+          "en": "319/4",
+          "hi": "319/4"
+        },
+        {
+          "en": "315/8",
+          "hi": "315/8"
+        }
+      ]
+    },
+    {
+      "id": "maths-applications-of-integrals_Q147",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Unsigned quadrature of subtracted-linear cubic y = 2x^3 - x bounded by x = 1, x = 4:",
+        "hi": "x = 1, x = 4 से परिबद्ध घटाव-रैखिक त्रिघात y = 2x^3 - x का अचिह्नित क्षेत्रफल:"
+      },
+      "options": [
+        {
+          "en": "60",
+          "hi": "60"
+        },
+        {
+          "en": "361/3",
+          "hi": "361/3"
+        },
+        {
+          "en": "120",
+          "hi": "120"
+        },
+        {
+          "en": "121",
+          "hi": "121"
+        }
+      ]
+    },
+    {
+      "id": "maths-applications-of-integrals_Q148",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Unsigned quadrature of factored-root quadratic y = (x + 1)(x + 2) bounded by x = 1, x = 4:",
+        "hi": "x = 1, x = 4 से परिबद्ध गुणनखंडित-मूल द्विघात y = (x + 1)(x + 2) का अचिह्नित क्षेत्रफल:"
+      },
+      "options": [
+        {
+          "en": "101/2",
+          "hi": "101/2"
+        },
+        {
+          "en": "99/4",
+          "hi": "99/4"
+        },
+        {
+          "en": "299/6",
+          "hi": "299/6"
+        },
+        {
+          "en": "99/2",
+          "hi": "99/2"
+        }
+      ]
+    },
+    {
+      "id": "maths-applications-of-integrals_Q149",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Unsigned quadrature of complete quadratic trinomial y = x^2 + x + 1 bounded by x = 1, x = 4:",
+        "hi": "x = 1, x = 4 से परिबद्ध पूर्ण द्विघात त्रिपद y = x^2 + x + 1 का अचिह्नित क्षेत्रफल:"
+      },
+      "options": [
+        {
+          "en": "63/2",
+          "hi": "63/2"
+        },
+        {
+          "en": "65/2",
+          "hi": "65/2"
+        },
+        {
+          "en": "63/4",
+          "hi": "63/4"
+        },
+        {
+          "en": "191/6",
+          "hi": "191/6"
+        }
+      ]
+    },
+    {
+      "id": "maths-applications-of-integrals_Q150",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Unsigned quadrature of factored even parabola y = 2(x^2 + 1) bounded by x = 1, x = 4:",
+        "hi": "x = 1, x = 4 से परिबद्ध गुणनखंडित सम परवलय y = 2(x^2 + 1) का अचिह्नित क्षेत्रफल:"
+      },
+      "options": [
+        {
+          "en": "145/3",
+          "hi": "145/3"
+        },
+        {
+          "en": "48",
+          "hi": "48"
+        },
+        {
+          "en": "49",
+          "hi": "49"
+        },
+        {
+          "en": "24",
+          "hi": "24"
+        }
+      ]
+    },
+    {
+      "id": "maths-applications-of-integrals_Q151",
+      "difficulty": "Very Hard",
+      "question": {
+        "en": "Find the exact area of the region between y = sin x and y = cos x from x = π/4 to x = 5π/4.",
+        "hi": "x = π/4 से x = 5π/4 तक y = sin x और y = cos x के बीच घिरे क्षेत्र का सटीक क्षेत्रफल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "2√2",
+          "hi": "2√2"
+        },
+        {
+          "en": "√2 + 1",
+          "hi": "√2 + 1"
+        },
+        {
+          "en": "√2 − 1",
+          "hi": "√2 − 1"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        }
+      ]
+    },
+    {
+      "id": "maths-applications-of-integrals_Q152",
+      "difficulty": "Very Hard",
+      "question": {
+        "en": "Find the total area enclosed by the astroid x^(2/3) + y^(2/3) = 2^(2/3).",
+        "hi": "एस्ट्रॉइड x^(2/3) + y^(2/3) = 2^(2/3) द्वारा घिरा कुल क्षेत्रफल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "3/2π",
+          "hi": "3/2π"
+        },
+        {
+          "en": "3π",
+          "hi": "3π"
+        },
+        {
+          "en": "2π",
+          "hi": "2π"
+        },
+        {
+          "en": "4π",
+          "hi": "4π"
+        }
+      ]
+    },
+    {
+      "id": "maths-applications-of-integrals_Q153",
+      "difficulty": "Very Hard",
+      "question": {
+        "en": "Find the exact area of the region bounded by y = sin x, y = cos x, and the y-axis for x ∈ [0, π/4].",
+        "hi": "x ∈ [0, π/4] में y = sin x, y = cos x और y-अक्ष के बीच घिरे क्षेत्र का सटीक क्षेत्रफल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "2√2",
+          "hi": "2√2"
+        },
+        {
+          "en": "√2 − 1",
+          "hi": "√2 − 1"
+        },
+        {
+          "en": "√2 + 1",
+          "hi": "√2 + 1"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        }
+      ]
+    },
+    {
+      "id": "maths-applications-of-integrals_Q154",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Unsigned quadrature of offset cubic quotient y = x^3 / 4 + 1 bounded by x = 1, x = 4:",
+        "hi": "x = 1, x = 4 से परिबद्ध विस्थापित त्रिघात भागफल y = x^3 / 4 + 1 का अचिह्नित क्षेत्रफल:"
+      },
+      "options": [
+        {
+          "en": "303/32",
+          "hi": "303/32"
+        },
+        {
+          "en": "925/48",
+          "hi": "925/48"
+        },
+        {
+          "en": "303/16",
+          "hi": "303/16"
+        },
+        {
+          "en": "319/16",
+          "hi": "319/16"
+        }
+      ]
+    },
+    {
+      "id": "maths-applications-of-integrals_Q155",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Unsigned quadrature of squared affine binomial y = (2x + 1)^2 bounded by x = 1, x = 4:",
+        "hi": "x = 1, x = 4 से परिबद्ध वर्गित रैखिक द्विपद y = (2x + 1)^2 का अचिह्नित क्षेत्रफल:"
+      },
+      "options": [
+        {
+          "en": "118",
+          "hi": "118"
+        },
+        {
+          "en": "117/2",
+          "hi": "117/2"
+        },
+        {
+          "en": "352/3",
+          "hi": "352/3"
+        },
+        {
+          "en": "117",
+          "hi": "117"
+        }
+      ]
+    },
+    {
+      "id": "maths-applications-of-integrals_Q156",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Unsigned quadrature of cubic-product curve y = x^2(x + 1) bounded by x = 1, x = 4:",
+        "hi": "x = 1, x = 4 से परिबद्ध त्रिघात-गुणनफल वक्र y = x^2(x + 1) का अचिह्नित क्षेत्रफल:"
+      },
+      "options": [
+        {
+          "en": "339/4",
+          "hi": "339/4"
+        },
+        {
+          "en": "343/4",
+          "hi": "343/4"
+        },
+        {
+          "en": "339/8",
+          "hi": "339/8"
+        },
+        {
+          "en": "1021/12",
+          "hi": "1021/12"
+        }
+      ]
+    },
+    {
+      "id": "maths-applications-of-integrals_Q157",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Unsigned quadrature of offset cubic power y = (x + 1)^3 - 1 bounded by x = 1, x = 4:",
+        "hi": "x = 1, x = 4 से परिबद्ध विस्थापित त्रिघात घात y = (x + 1)^3 - 1 का अचिह्नित क्षेत्रफल:"
+      },
+      "options": [
+        {
+          "en": "1795/12",
+          "hi": "1795/12"
+        },
+        {
+          "en": "597/4",
+          "hi": "597/4"
+        },
+        {
+          "en": "601/4",
+          "hi": "601/4"
+        },
+        {
+          "en": "597/8",
+          "hi": "597/8"
+        }
+      ]
+    },
+    {
+      "id": "maths-applications-of-integrals_Q158",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Unsigned quadrature of reversed quadratic sum y = 3x + x^2 bounded by x = 1, x = 4:",
+        "hi": "x = 1, x = 4 से परिबद्ध व्युत्क्रमित द्विघात योग y = 3x + x^2 का अचिह्नित क्षेत्रफल:"
+      },
+      "options": [
+        {
+          "en": "87/4",
+          "hi": "87/4"
+        },
+        {
+          "en": "263/6",
+          "hi": "263/6"
+        },
+        {
+          "en": "87/2",
+          "hi": "87/2"
+        },
+        {
+          "en": "89/2",
+          "hi": "89/2"
+        }
+      ]
+    },
+    {
+      "id": "maths-applications-of-integrals_Q159",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Unsigned quadrature of ascending trinomial y = 2 + x + x^2 bounded by x = 1, x = 4:",
+        "hi": "x = 1, x = 4 से परिबद्ध आरोही त्रिपद y = 2 + x + x^2 का अचिह्नित क्षेत्रफल:"
+      },
+      "options": [
+        {
+          "en": "71/2",
+          "hi": "71/2"
+        },
+        {
+          "en": "69/4",
+          "hi": "69/4"
+        },
+        {
+          "en": "209/6",
+          "hi": "209/6"
+        },
+        {
+          "en": "69/2",
+          "hi": "69/2"
+        }
+      ]
+    },
+    {
+      "id": "maths-applications-of-integrals_Q160",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Unsigned quadrature of concave-down parabola y = 4x - x^2 bounded by x = 1, x = 4:",
+        "hi": "x = 1, x = 4 से परिबद्ध अवतल-नीचे परवलय y = 4x - x^2 का अचिह्नित क्षेत्रफल:"
+      },
+      "options": [
+        {
+          "en": "9",
+          "hi": "9"
+        },
+        {
+          "en": "10",
+          "hi": "10"
+        },
+        {
+          "en": "9/2",
+          "hi": "9/2"
+        },
+        {
+          "en": "28/3",
+          "hi": "28/3"
+        }
+      ]
+    },
+    {
+      "id": "maths-applications-of-integrals_Q161",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Unsigned quadrature of factored concave arch y = x(4 - x) bounded by x = 1, x = 4:",
+        "hi": "x = 1, x = 4 से परिबद्ध गुणनखंडित अवतल चाप y = x(4 - x) का अचिह्नित क्षेत्रफल:"
+      },
+      "options": [
+        {
+          "en": "28/3",
+          "hi": "28/3"
+        },
+        {
+          "en": "9",
+          "hi": "9"
+        },
+        {
+          "en": "10",
+          "hi": "10"
+        },
+        {
+          "en": "9/2",
+          "hi": "9/2"
+        }
+      ]
+    },
+    {
+      "id": "maths-applications-of-integrals_Q162",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Unsigned quadrature of quartic perfect square y = 1 + 2x^2 + x^4 bounded by x = 1, x = 4:",
+        "hi": "x = 1, x = 4 से परिबद्ध चतुर्थ पूर्ण वर्ग y = 1 + 2x^2 + x^4 का अचिह्नित क्षेत्रफल:"
+      },
+      "options": [
+        {
+          "en": "624/5",
+          "hi": "624/5"
+        },
+        {
+          "en": "3749/15",
+          "hi": "3749/15"
+        },
+        {
+          "en": "1248/5",
+          "hi": "1248/5"
+        },
+        {
+          "en": "1253/5",
+          "hi": "1253/5"
+        }
+      ]
+    },
+    {
+      "id": "maths-applications-of-integrals_Q163",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Planar measure under monic square parabola y = x^2 doubled over [0, 2]:",
+        "hi": "[0, 2] पर द्विगुणित मोनिक वर्ग परवलय y = x^2 के नीचे समतलीय माप:"
+      },
+      "options": [
+        {
+          "en": "19/3",
+          "hi": "19/3"
+        },
+        {
+          "en": "8/3",
+          "hi": "8/3"
+        },
+        {
+          "en": "17/3",
+          "hi": "17/3"
+        },
+        {
+          "en": "16/3",
+          "hi": "16/3"
+        }
+      ]
+    },
+    {
+      "id": "maths-applications-of-integrals_Q164",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Planar measure under scaled quadratic parabola y = 3x^2 doubled over [0, 2]:",
+        "hi": "[0, 2] पर द्विगुणित मापित द्विघात परवलय y = 3x^2 के नीचे समतलीय माप:"
+      },
+      "options": [
+        {
+          "en": "16",
+          "hi": "16"
+        },
+        {
+          "en": "17",
+          "hi": "17"
+        },
+        {
+          "en": "8",
+          "hi": "8"
+        },
+        {
+          "en": "49/3",
+          "hi": "49/3"
+        }
+      ]
+    },
+    {
+      "id": "maths-applications-of-integrals_Q165",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Planar measure under linear ramp function y = 2x + 1 doubled over [0, 2]:",
+        "hi": "[0, 2] पर द्विगुणित रैखिक ढाल फलन y = 2x + 1 के नीचे समतलीय माप:"
+      },
+      "options": [
+        {
+          "en": "37/3",
+          "hi": "37/3"
+        },
+        {
+          "en": "12",
+          "hi": "12"
+        },
+        {
+          "en": "13",
+          "hi": "13"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        }
+      ]
+    },
+    {
+      "id": "maths-applications-of-integrals_Q166",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Planar measure under shifted unit parabola y = x^2 + 1 doubled over [0, 2]:",
+        "hi": "[0, 2] पर द्विगुणित स्थानांतरित इकाई परवलय y = x^2 + 1 के नीचे समतलीय माप:"
+      },
+      "options": [
+        {
+          "en": "14/3",
+          "hi": "14/3"
+        },
+        {
+          "en": "29/3",
+          "hi": "29/3"
+        },
+        {
+          "en": "28/3",
+          "hi": "28/3"
+        },
+        {
+          "en": "31/3",
+          "hi": "31/3"
+        }
+      ]
+    },
+    {
+      "id": "maths-applications-of-integrals_Q167",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Planar measure under depressed quadratic arc y = 3x^2 + 2 doubled over [0, 2]:",
+        "hi": "[0, 2] पर द्विगुणित अवनत द्विघात चाप y = 3x^2 + 2 के नीचे समतलीय माप:"
+      },
+      "options": [
+        {
+          "en": "25",
+          "hi": "25"
+        },
+        {
+          "en": "12",
+          "hi": "12"
+        },
+        {
+          "en": "73/3",
+          "hi": "73/3"
+        },
+        {
+          "en": "24",
+          "hi": "24"
+        }
+      ]
+    },
+    {
+      "id": "maths-applications-of-integrals_Q168",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Planar measure under monic trinomial parabola y = 3x^2 + 2x + 1 doubled over [0, 2]:",
+        "hi": "[0, 2] पर द्विगुणित मोनिक त्रिपद परवलय y = 3x^2 + 2x + 1 के नीचे समतलीय माप:"
+      },
+      "options": [
+        {
+          "en": "28",
+          "hi": "28"
+        },
+        {
+          "en": "29",
+          "hi": "29"
+        },
+        {
+          "en": "14",
+          "hi": "14"
+        },
+        {
+          "en": "85/3",
+          "hi": "85/3"
+        }
+      ]
+    },
+    {
+      "id": "maths-applications-of-integrals_Q169",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Planar measure under cubic-linear polynomial y = 4x^3 + 2x doubled over [0, 2]:",
+        "hi": "[0, 2] पर द्विगुणित त्रिघात-रैखिक बहुपद y = 4x^3 + 2x के नीचे समतलीय माप:"
+      },
+      "options": [
+        {
+          "en": "121/3",
+          "hi": "121/3"
+        },
+        {
+          "en": "40",
+          "hi": "40"
+        },
+        {
+          "en": "41",
+          "hi": "41"
+        },
+        {
+          "en": "20",
+          "hi": "20"
+        }
+      ]
+    },
+    {
+      "id": "maths-applications-of-integrals_Q170",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Planar measure under halved parabola curve y = x^2 / 2 doubled over [0, 2]:",
+        "hi": "[0, 2] पर द्विगुणित अर्ध-मापित परवलय y = x^2 / 2 के नीचे समतलीय माप:"
+      },
+      "options": [
+        {
+          "en": "4/3",
+          "hi": "4/3"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "8/3",
+          "hi": "8/3"
+        },
+        {
+          "en": "11/3",
+          "hi": "11/3"
+        }
+      ]
+    },
+    {
+      "id": "maths-applications-of-integrals_Q171",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Planar measure under fractional-slope line y = x / 2 + 1 doubled over [0, 2]:",
+        "hi": "[0, 2] पर द्विगुणित भिन्नात्मक-ढाल रेखा y = x / 2 + 1 के नीचे समतलीय माप:"
+      },
+      "options": [
+        {
+          "en": "7",
+          "hi": "7"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "19/3",
+          "hi": "19/3"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        }
+      ]
+    },
+    {
+      "id": "maths-applications-of-integrals_Q172",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Planar measure under absolute-value V-curve y = |x| doubled over [0, 2]:",
+        "hi": "[0, 2] पर द्विगुणित निरपेक्ष-मान V-वक्र y = |x| के नीचे समतलीय माप:"
+      },
+      "options": [
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "13/3",
+          "hi": "13/3"
+        }
+      ]
+    },
+    {
+      "id": "maths-applications-of-integrals_Q173",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Planar measure under shifted modulus curve y = |x - 1| doubled over [0, 2]:",
+        "hi": "[0, 2] पर द्विगुणित स्थानांतरित मापांक वक्र y = |x - 1| के नीचे समतलीय माप:"
+      },
+      "options": [
+        {
+          "en": "7/3",
+          "hi": "7/3"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        }
+      ]
+    },
+    {
+      "id": "maths-applications-of-integrals_Q174",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Planar measure under upper-parabolic arch y = 10 - x^2 doubled over [0, 2]:",
+        "hi": "[0, 2] पर द्विगुणित ऊपरी-परवलयिक चाप y = 10 - x^2 के नीचे समतलीय माप:"
+      },
+      "options": [
+        {
+          "en": "52/3",
+          "hi": "52/3"
+        },
+        {
+          "en": "35",
+          "hi": "35"
+        },
+        {
+          "en": "104/3",
+          "hi": "104/3"
+        },
+        {
+          "en": "107/3",
+          "hi": "107/3"
+        }
+      ]
+    },
+    {
+      "id": "maths-applications-of-integrals_Q175",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Planar measure under factored quadratic arch y = x(x + 2) doubled over [0, 2]:",
+        "hi": "[0, 2] पर द्विगुणित गुणनखंडित द्विघात चाप y = x(x + 2) के नीचे समतलीय माप:"
+      },
+      "options": [
+        {
+          "en": "43/3",
+          "hi": "43/3"
+        },
+        {
+          "en": "20/3",
+          "hi": "20/3"
+        },
+        {
+          "en": "41/3",
+          "hi": "41/3"
+        },
+        {
+          "en": "40/3",
+          "hi": "40/3"
+        }
+      ]
+    },
+    {
+      "id": "maths-applications-of-integrals_Q176",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Planar measure under shifted-square parabola y = (x + 1)^2 doubled over [0, 2]:",
+        "hi": "[0, 2] पर द्विगुणित स्थानांतरित-वर्ग परवलय y = (x + 1)^2 के नीचे समतलीय माप:"
+      },
+      "options": [
+        {
+          "en": "52/3",
+          "hi": "52/3"
+        },
+        {
+          "en": "55/3",
+          "hi": "55/3"
+        },
+        {
+          "en": "26/3",
+          "hi": "26/3"
+        },
+        {
+          "en": "53/3",
+          "hi": "53/3"
+        }
+      ]
+    },
+    {
+      "id": "maths-applications-of-integrals_Q177",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Planar measure under quartic-quadratic blend y = 5x^4 + 3x^2 doubled over [0, 2]:",
+        "hi": "[0, 2] पर द्विगुणित चतुर्थ-द्विघात मिश्रण y = 5x^4 + 3x^2 के नीचे समतलीय माप:"
+      },
+      "options": [
+        {
+          "en": "241/3",
+          "hi": "241/3"
+        },
+        {
+          "en": "80",
+          "hi": "80"
+        },
+        {
+          "en": "81",
+          "hi": "81"
+        },
+        {
+          "en": "40",
+          "hi": "40"
+        }
+      ]
+    },
+    {
+      "id": "maths-applications-of-integrals_Q178",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Planar measure under pure cubic-plus-linear y = x^3 + 2x doubled over [0, 2]:",
+        "hi": "[0, 2] पर द्विगुणित शुद्ध त्रिघात-रैखिक y = x^3 + 2x के नीचे समतलीय माप:"
+      },
+      "options": [
+        {
+          "en": "8",
+          "hi": "8"
+        },
+        {
+          "en": "49/3",
+          "hi": "49/3"
+        },
+        {
+          "en": "16",
+          "hi": "16"
+        },
+        {
+          "en": "17",
+          "hi": "17"
+        }
+      ]
+    },
+    {
+      "id": "maths-applications-of-integrals_Q179",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Planar measure under subtracted-linear cubic y = 2x^3 - x doubled over [0, 2]:",
+        "hi": "[0, 2] पर द्विगुणित घटाव-रैखिक त्रिघात y = 2x^3 - x के नीचे समतलीय माप:"
+      },
+      "options": [
+        {
+          "en": "13",
+          "hi": "13"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "37/3",
+          "hi": "37/3"
+        },
+        {
+          "en": "12",
+          "hi": "12"
+        }
+      ]
+    },
+    {
+      "id": "maths-applications-of-integrals_Q180",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Planar measure under factored-root quadratic y = (x + 1)(x + 2) doubled over [0, 2]:",
+        "hi": "[0, 2] पर द्विगुणित गुणनखंडित-मूल द्विघात y = (x + 1)(x + 2) के नीचे समतलीय माप:"
+      },
+      "options": [
+        {
+          "en": "76/3",
+          "hi": "76/3"
+        },
+        {
+          "en": "79/3",
+          "hi": "79/3"
+        },
+        {
+          "en": "38/3",
+          "hi": "38/3"
+        },
+        {
+          "en": "77/3",
+          "hi": "77/3"
+        }
+      ]
+    },
+    {
+      "id": "maths-applications-of-integrals_Q181",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Planar measure under complete quadratic trinomial y = x^2 + x + 1 doubled over [0, 2]:",
+        "hi": "[0, 2] पर द्विगुणित पूर्ण द्विघात त्रिपद y = x^2 + x + 1 के नीचे समतलीय माप:"
+      },
+      "options": [
+        {
+          "en": "41/3",
+          "hi": "41/3"
+        },
+        {
+          "en": "40/3",
+          "hi": "40/3"
+        },
+        {
+          "en": "43/3",
+          "hi": "43/3"
+        },
+        {
+          "en": "20/3",
+          "hi": "20/3"
+        }
+      ]
+    },
+    {
+      "id": "maths-applications-of-integrals_Q182",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Planar measure under factored even parabola y = 2(x^2 + 1) doubled over [0, 2]:",
+        "hi": "[0, 2] पर द्विगुणित गुणनखंडित सम परवलय y = 2(x^2 + 1) के नीचे समतलीय माप:"
+      },
+      "options": [
+        {
+          "en": "28/3",
+          "hi": "28/3"
+        },
+        {
+          "en": "19",
+          "hi": "19"
+        },
+        {
+          "en": "56/3",
+          "hi": "56/3"
+        },
+        {
+          "en": "59/3",
+          "hi": "59/3"
+        }
+      ]
+    },
+    {
+      "id": "maths-applications-of-integrals_Q183",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Planar measure under offset cubic quotient y = x^3 / 4 + 1 doubled over [0, 2]:",
+        "hi": "[0, 2] पर द्विगुणित विस्थापित त्रिघात भागफल y = x^3 / 4 + 1 के नीचे समतलीय माप:"
+      },
+      "options": [
+        {
+          "en": "7",
+          "hi": "7"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "19/3",
+          "hi": "19/3"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        }
+      ]
+    },
+    {
+      "id": "maths-applications-of-integrals_Q184",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Planar measure under squared affine binomial y = (2x + 1)^2 doubled over [0, 2]:",
+        "hi": "[0, 2] पर द्विगुणित वर्गित रैखिक द्विपद y = (2x + 1)^2 के नीचे समतलीय माप:"
+      },
+      "options": [
+        {
+          "en": "124/3",
+          "hi": "124/3"
+        },
+        {
+          "en": "127/3",
+          "hi": "127/3"
+        },
+        {
+          "en": "62/3",
+          "hi": "62/3"
+        },
+        {
+          "en": "125/3",
+          "hi": "125/3"
+        }
+      ]
+    },
+    {
+      "id": "maths-applications-of-integrals_Q185",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Planar measure under cubic-product curve y = x^2(x + 1) doubled over [0, 2]:",
+        "hi": "[0, 2] पर द्विगुणित त्रिघात-गुणनफल वक्र y = x^2(x + 1) के नीचे समतलीय माप:"
+      },
+      "options": [
+        {
+          "en": "41/3",
+          "hi": "41/3"
+        },
+        {
+          "en": "40/3",
+          "hi": "40/3"
+        },
+        {
+          "en": "43/3",
+          "hi": "43/3"
+        },
+        {
+          "en": "20/3",
+          "hi": "20/3"
+        }
+      ]
+    },
+    {
+      "id": "maths-applications-of-integrals_Q186",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Planar measure under offset cubic power y = (x + 1)^3 - 1 doubled over [0, 2]:",
+        "hi": "[0, 2] पर द्विगुणित विस्थापित त्रिघात घात y = (x + 1)^3 - 1 के नीचे समतलीय माप:"
+      },
+      "options": [
+        {
+          "en": "18",
+          "hi": "18"
+        },
+        {
+          "en": "109/3",
+          "hi": "109/3"
+        },
+        {
+          "en": "36",
+          "hi": "36"
+        },
+        {
+          "en": "37",
+          "hi": "37"
+        }
+      ]
+    },
+    {
+      "id": "maths-applications-of-integrals_Q187",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Planar measure under reversed quadratic sum y = 3x + x^2 doubled over [0, 2]:",
+        "hi": "[0, 2] पर द्विगुणित व्युत्क्रमित द्विघात योग y = 3x + x^2 के नीचे समतलीय माप:"
+      },
+      "options": [
+        {
+          "en": "55/3",
+          "hi": "55/3"
+        },
+        {
+          "en": "26/3",
+          "hi": "26/3"
+        },
+        {
+          "en": "53/3",
+          "hi": "53/3"
+        },
+        {
+          "en": "52/3",
+          "hi": "52/3"
+        }
+      ]
+    },
+    {
+      "id": "maths-applications-of-integrals_Q188",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Planar measure under ascending trinomial y = 2 + x + x^2 doubled over [0, 2]:",
+        "hi": "[0, 2] पर द्विगुणित आरोही त्रिपद y = 2 + x + x^2 के नीचे समतलीय माप:"
+      },
+      "options": [
+        {
+          "en": "52/3",
+          "hi": "52/3"
+        },
+        {
+          "en": "55/3",
+          "hi": "55/3"
+        },
+        {
+          "en": "26/3",
+          "hi": "26/3"
+        },
+        {
+          "en": "53/3",
+          "hi": "53/3"
+        }
+      ]
+    },
+    {
+      "id": "maths-applications-of-integrals_Q189",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Planar measure under concave-down parabola y = 4x - x^2 doubled over [0, 2]:",
+        "hi": "[0, 2] पर द्विगुणित अवतल-नीचे परवलय y = 4x - x^2 के नीचे समतलीय माप:"
+      },
+      "options": [
+        {
+          "en": "11",
+          "hi": "11"
+        },
+        {
+          "en": "32/3",
+          "hi": "32/3"
+        },
+        {
+          "en": "35/3",
+          "hi": "35/3"
+        },
+        {
+          "en": "16/3",
+          "hi": "16/3"
+        }
+      ]
+    },
+    {
+      "id": "maths-applications-of-integrals_Q190",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Planar measure under factored concave arch y = x(4 - x) doubled over [0, 2]:",
+        "hi": "[0, 2] पर द्विगुणित गुणनखंडित अवतल चाप y = x(4 - x) के नीचे समतलीय माप:"
+      },
+      "options": [
+        {
+          "en": "16/3",
+          "hi": "16/3"
+        },
+        {
+          "en": "11",
+          "hi": "11"
+        },
+        {
+          "en": "32/3",
+          "hi": "32/3"
+        },
+        {
+          "en": "35/3",
+          "hi": "35/3"
+        }
+      ]
+    },
+    {
+      "id": "maths-applications-of-integrals_Q191",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Planar measure under quartic perfect square y = 1 + 2x^2 + x^4 doubled over [0, 2]:",
+        "hi": "[0, 2] पर द्विगुणित चतुर्थ पूर्ण वर्ग y = 1 + 2x^2 + x^4 के नीचे समतलीय माप:"
+      },
+      "options": [
+        {
+          "en": "427/15",
+          "hi": "427/15"
+        },
+        {
+          "en": "206/15",
+          "hi": "206/15"
+        },
+        {
+          "en": "139/5",
+          "hi": "139/5"
+        },
+        {
+          "en": "412/15",
+          "hi": "412/15"
+        }
+      ]
+    },
+    {
+      "id": "maths-applications-of-integrals_Q192",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "First-quadrant area of monic square parabola y = x^2 tripled on [1, 2]:",
+        "hi": "[1, 2] पर तिगुना मोनिक वर्ग परवलय y = x^2 का प्रथम-चतुर्थांश क्षेत्रफल:"
+      },
+      "options": [
+        {
+          "en": "7",
+          "hi": "7"
+        },
+        {
+          "en": "8",
+          "hi": "8"
+        },
+        {
+          "en": "7/2",
+          "hi": "7/2"
+        },
+        {
+          "en": "22/3",
+          "hi": "22/3"
+        }
+      ]
+    },
+    {
+      "id": "maths-applications-of-integrals_Q193",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "First-quadrant area of scaled quadratic parabola y = 3x^2 tripled on [1, 2]:",
+        "hi": "[1, 2] पर तिगुना मापित द्विघात परवलय y = 3x^2 का प्रथम-चतुर्थांश क्षेत्रफल:"
+      },
+      "options": [
+        {
+          "en": "64/3",
+          "hi": "64/3"
+        },
+        {
+          "en": "21",
+          "hi": "21"
+        },
+        {
+          "en": "22",
+          "hi": "22"
+        },
+        {
+          "en": "21/2",
+          "hi": "21/2"
+        }
+      ]
+    },
+    {
+      "id": "maths-applications-of-integrals_Q194",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "First-quadrant area of linear ramp function y = 2x + 1 tripled on [1, 2]:",
+        "hi": "[1, 2] पर तिगुना रैखिक ढाल फलन y = 2x + 1 का प्रथम-चतुर्थांश क्षेत्रफल:"
+      },
+      "options": [
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "37/3",
+          "hi": "37/3"
+        },
+        {
+          "en": "12",
+          "hi": "12"
+        },
+        {
+          "en": "13",
+          "hi": "13"
+        }
+      ]
+    },
+    {
+      "id": "maths-applications-of-integrals_Q195",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "First-quadrant area of shifted unit parabola y = x^2 + 1 tripled on [1, 2]:",
+        "hi": "[1, 2] पर तिगुना स्थानांतरित इकाई परवलय y = x^2 + 1 का प्रथम-चतुर्थांश क्षेत्रफल:"
+      },
+      "options": [
+        {
+          "en": "11",
+          "hi": "11"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "31/3",
+          "hi": "31/3"
+        },
+        {
+          "en": "10",
+          "hi": "10"
+        }
+      ]
+    },
+    {
+      "id": "maths-applications-of-integrals_Q196",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "First-quadrant area of depressed quadratic arc y = 3x^2 + 2 tripled on [1, 2]:",
+        "hi": "[1, 2] पर तिगुना अवनत द्विघात चाप y = 3x^2 + 2 का प्रथम-चतुर्थांश क्षेत्रफल:"
+      },
+      "options": [
+        {
+          "en": "27",
+          "hi": "27"
+        },
+        {
+          "en": "28",
+          "hi": "28"
+        },
+        {
+          "en": "27/2",
+          "hi": "27/2"
+        },
+        {
+          "en": "82/3",
+          "hi": "82/3"
+        }
+      ]
+    },
+    {
+      "id": "maths-applications-of-integrals_Q197",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "First-quadrant area of cubic-linear polynomial y = 4x^3 + 2x tripled on [1, 2]:",
+        "hi": "[1, 2] पर तिगुना त्रिघात-रैखिक बहुपद y = 4x^3 + 2x का प्रथम-चतुर्थांश क्षेत्रफल:"
+      },
+      "options": [
+        {
+          "en": "163/3",
+          "hi": "163/3"
+        },
+        {
+          "en": "54",
+          "hi": "54"
+        },
+        {
+          "en": "55",
+          "hi": "55"
+        },
+        {
+          "en": "27",
+          "hi": "27"
+        }
+      ]
+    },
+    {
+      "id": "maths-applications-of-integrals_Q198",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "First-quadrant area of halved parabola curve y = x^2 / 2 tripled on [1, 2]:",
+        "hi": "[1, 2] पर तिगुना अर्ध-मापित परवलय y = x^2 / 2 का प्रथम-चतुर्थांश क्षेत्रफल:"
+      },
+      "options": [
+        {
+          "en": "7/4",
+          "hi": "7/4"
+        },
+        {
+          "en": "23/6",
+          "hi": "23/6"
+        },
+        {
+          "en": "7/2",
+          "hi": "7/2"
+        },
+        {
+          "en": "9/2",
+          "hi": "9/2"
+        }
+      ]
+    },
+    {
+      "id": "maths-applications-of-integrals_Q199",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "First-quadrant area of fractional-slope line y = x / 2 + 1 tripled on [1, 2]:",
+        "hi": "[1, 2] पर तिगुना भिन्नात्मक-ढाल रेखा y = x / 2 + 1 का प्रथम-चतुर्थांश क्षेत्रफल:"
+      },
+      "options": [
+        {
+          "en": "25/4",
+          "hi": "25/4"
+        },
+        {
+          "en": "21/8",
+          "hi": "21/8"
+        },
+        {
+          "en": "67/12",
+          "hi": "67/12"
+        },
+        {
+          "en": "21/4",
+          "hi": "21/4"
+        }
+      ]
+    },
+    {
+      "id": "maths-applications-of-integrals_Q200",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "First-quadrant area of reciprocal-square hyperbola y = 12 / x^2 tripled on [1, 2]:",
+        "hi": "[1, 2] पर तिगुना व्युत्क्रम-वर्ग अतिपरवलय y = 12 / x^2 का प्रथम-चतुर्थांश क्षेत्रफल:"
+      },
+      "options": [
+        {
+          "en": "18",
+          "hi": "18"
+        },
+        {
+          "en": "19",
+          "hi": "19"
+        },
+        {
+          "en": "9",
+          "hi": "9"
+        },
+        {
+          "en": "55/3",
+          "hi": "55/3"
+        }
+      ]
+    },
+    {
+      "id": "maths-applications-of-integrals_Q201",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "First-quadrant area of absolute-value V-curve y = |x| tripled on [1, 2]:",
+        "hi": "[1, 2] पर तिगुना निरपेक्ष-मान V-वक्र y = |x| का प्रथम-चतुर्थांश क्षेत्रफल:"
+      },
+      "options": [
+        {
+          "en": "29/6",
+          "hi": "29/6"
+        },
+        {
+          "en": "9/2",
+          "hi": "9/2"
+        },
+        {
+          "en": "11/2",
+          "hi": "11/2"
+        },
+        {
+          "en": "9/4",
+          "hi": "9/4"
+        }
+      ]
+    },
+    {
+      "id": "maths-applications-of-integrals_Q202",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "First-quadrant area of shifted modulus curve y = |x - 1| tripled on [1, 2]:",
+        "hi": "[1, 2] पर तिगुना स्थानांतरित मापांक वक्र y = |x - 1| का प्रथम-चतुर्थांश क्षेत्रफल:"
+      },
+      "options": [
+        {
+          "en": "3/4",
+          "hi": "3/4"
+        },
+        {
+          "en": "11/6",
+          "hi": "11/6"
+        },
+        {
+          "en": "3/2",
+          "hi": "3/2"
+        },
+        {
+          "en": "5/2",
+          "hi": "5/2"
+        }
+      ]
+    },
+    {
+      "id": "maths-applications-of-integrals_Q203",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "First-quadrant area of upper-parabolic arch y = 10 - x^2 tripled on [1, 2]:",
+        "hi": "[1, 2] पर तिगुना ऊपरी-परवलयिक चाप y = 10 - x^2 का प्रथम-चतुर्थांश क्षेत्रफल:"
+      },
+      "options": [
+        {
+          "en": "24",
+          "hi": "24"
+        },
+        {
+          "en": "23/2",
+          "hi": "23/2"
+        },
+        {
+          "en": "70/3",
+          "hi": "70/3"
+        },
+        {
+          "en": "23",
+          "hi": "23"
+        }
+      ]
+    },
+    {
+      "id": "maths-applications-of-integrals_Q204",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "First-quadrant area of factored quadratic arch y = x(x + 2) tripled on [1, 2]:",
+        "hi": "[1, 2] पर तिगुना गुणनखंडित द्विघात चाप y = x(x + 2) का प्रथम-चतुर्थांश क्षेत्रफल:"
+      },
+      "options": [
+        {
+          "en": "16",
+          "hi": "16"
+        },
+        {
+          "en": "17",
+          "hi": "17"
+        },
+        {
+          "en": "8",
+          "hi": "8"
+        },
+        {
+          "en": "49/3",
+          "hi": "49/3"
+        }
+      ]
+    },
+    {
+      "id": "maths-applications-of-integrals_Q205",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "First-quadrant area of quartic-quadratic blend y = 5x^4 + 3x^2 tripled on [1, 2]:",
+        "hi": "[1, 2] पर तिगुना चतुर्थ-द्विघात मिश्रण y = 5x^4 + 3x^2 का प्रथम-चतुर्थांश क्षेत्रफल:"
+      },
+      "options": [
+        {
+          "en": "343/3",
+          "hi": "343/3"
+        },
+        {
+          "en": "114",
+          "hi": "114"
+        },
+        {
+          "en": "115",
+          "hi": "115"
+        },
+        {
+          "en": "57",
+          "hi": "57"
+        }
+      ]
+    },
+    {
+      "id": "maths-applications-of-integrals_Q206",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "First-quadrant area of pure cubic-plus-linear y = x^3 + 2x tripled on [1, 2]:",
+        "hi": "[1, 2] पर तिगुना शुद्ध त्रिघात-रैखिक y = x^3 + 2x का प्रथम-चतुर्थांश क्षेत्रफल:"
+      },
+      "options": [
+        {
+          "en": "81/8",
+          "hi": "81/8"
+        },
+        {
+          "en": "247/12",
+          "hi": "247/12"
+        },
+        {
+          "en": "81/4",
+          "hi": "81/4"
+        },
+        {
+          "en": "85/4",
+          "hi": "85/4"
+        }
+      ]
+    },
+    {
+      "id": "maths-applications-of-integrals_Q207",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "First-quadrant area of complete quadratic trinomial y = x^2 + x + 1 tripled on [1, 2]:",
+        "hi": "[1, 2] पर तिगुना पूर्ण द्विघात त्रिपद y = x^2 + x + 1 का प्रथम-चतुर्थांश क्षेत्रफल:"
+      },
+      "options": [
+        {
+          "en": "31/2",
+          "hi": "31/2"
+        },
+        {
+          "en": "29/4",
+          "hi": "29/4"
+        },
+        {
+          "en": "89/6",
+          "hi": "89/6"
+        },
+        {
+          "en": "29/2",
+          "hi": "29/2"
+        }
+      ]
+    },
+    {
+      "id": "maths-applications-of-integrals_Q208",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "First-quadrant area of factored even parabola y = 2(x^2 + 1) tripled on [1, 2]:",
+        "hi": "[1, 2] पर तिगुना गुणनखंडित सम परवलय y = 2(x^2 + 1) का प्रथम-चतुर्थांश क्षेत्रफल:"
+      },
+      "options": [
+        {
+          "en": "20",
+          "hi": "20"
+        },
+        {
+          "en": "21",
+          "hi": "21"
+        },
+        {
+          "en": "10",
+          "hi": "10"
+        },
+        {
+          "en": "61/3",
+          "hi": "61/3"
+        }
+      ]
+    },
+    {
+      "id": "maths-applications-of-integrals_Q209",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "First-quadrant area of offset cubic quotient y = x^3 / 4 + 1 tripled on [1, 2]:",
+        "hi": "[1, 2] पर तिगुना विस्थापित त्रिघात भागफल y = x^3 / 4 + 1 का प्रथम-चतुर्थांश क्षेत्रफल:"
+      },
+      "options": [
+        {
+          "en": "295/48",
+          "hi": "295/48"
+        },
+        {
+          "en": "93/16",
+          "hi": "93/16"
+        },
+        {
+          "en": "109/16",
+          "hi": "109/16"
+        },
+        {
+          "en": "93/32",
+          "hi": "93/32"
+        }
+      ]
+    },
+    {
+      "id": "maths-applications-of-integrals_Q210",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "First-quadrant area of squared affine binomial y = (2x + 1)^2 tripled on [1, 2]:",
+        "hi": "[1, 2] पर तिगुना वर्गित रैखिक द्विपद y = (2x + 1)^2 का प्रथम-चतुर्थांश क्षेत्रफल:"
+      },
+      "options": [
+        {
+          "en": "49/2",
+          "hi": "49/2"
+        },
+        {
+          "en": "148/3",
+          "hi": "148/3"
+        },
+        {
+          "en": "49",
+          "hi": "49"
+        },
+        {
+          "en": "50",
+          "hi": "50"
+        }
+      ]
+    },
+    {
+      "id": "maths-applications-of-integrals_Q211",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "First-quadrant area of cubic-product curve y = x^2(x + 1) tripled on [1, 2]:",
+        "hi": "[1, 2] पर तिगुना त्रिघात-गुणनफल वक्र y = x^2(x + 1) का प्रथम-चतुर्थांश क्षेत्रफल:"
+      },
+      "options": [
+        {
+          "en": "77/4",
+          "hi": "77/4"
+        },
+        {
+          "en": "73/8",
+          "hi": "73/8"
+        },
+        {
+          "en": "223/12",
+          "hi": "223/12"
+        },
+        {
+          "en": "73/4",
+          "hi": "73/4"
+        }
+      ]
+    },
+    {
+      "id": "maths-applications-of-integrals_Q212",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "First-quadrant area of reversed quadratic sum y = 3x + x^2 tripled on [1, 2]:",
+        "hi": "[1, 2] पर तिगुना व्युत्क्रमित द्विघात योग y = 3x + x^2 का प्रथम-चतुर्थांश क्षेत्रफल:"
+      },
+      "options": [
+        {
+          "en": "41/2",
+          "hi": "41/2"
+        },
+        {
+          "en": "43/2",
+          "hi": "43/2"
+        },
+        {
+          "en": "41/4",
+          "hi": "41/4"
+        },
+        {
+          "en": "125/6",
+          "hi": "125/6"
+        }
+      ]
+    },
+    {
+      "id": "maths-applications-of-integrals_Q213",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "First-quadrant area of ascending trinomial y = 2 + x + x^2 tripled on [1, 2]:",
+        "hi": "[1, 2] पर तिगुना आरोही त्रिपद y = 2 + x + x^2 का प्रथम-चतुर्थांश क्षेत्रफल:"
+      },
+      "options": [
+        {
+          "en": "107/6",
+          "hi": "107/6"
+        },
+        {
+          "en": "35/2",
+          "hi": "35/2"
+        },
+        {
+          "en": "37/2",
+          "hi": "37/2"
+        },
+        {
+          "en": "35/4",
+          "hi": "35/4"
+        }
+      ]
+    },
+    {
+      "id": "maths-applications-of-integrals_Q214",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "First-quadrant area of concave-down parabola y = 4x - x^2 tripled on [1, 2]:",
+        "hi": "[1, 2] पर तिगुना अवतल-नीचे परवलय y = 4x - x^2 का प्रथम-चतुर्थांश क्षेत्रफल:"
+      },
+      "options": [
+        {
+          "en": "11/2",
+          "hi": "11/2"
+        },
+        {
+          "en": "34/3",
+          "hi": "34/3"
+        },
+        {
+          "en": "11",
+          "hi": "11"
+        },
+        {
+          "en": "12",
+          "hi": "12"
+        }
+      ]
+    },
+    {
+      "id": "maths-applications-of-integrals_Q215",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "First-quadrant area of quartic perfect square y = 1 + 2x^2 + x^4 tripled on [1, 2]:",
+        "hi": "[1, 2] पर तिगुना चतुर्थ पूर्ण वर्ग y = 1 + 2x^2 + x^4 का प्रथम-चतुर्थांश क्षेत्रफल:"
+      },
+      "options": [
+        {
+          "en": "183/5",
+          "hi": "183/5"
+        },
+        {
+          "en": "89/5",
+          "hi": "89/5"
+        },
+        {
+          "en": "539/15",
+          "hi": "539/15"
+        },
+        {
+          "en": "178/5",
+          "hi": "178/5"
+        }
+      ]
+    },
+    {
+      "id": "maths-applications-of-integrals_Q216",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Curve-axis span of monic square parabola y = x^2 halved across (0, 2):",
+        "hi": "(0, 2) पर आधा मोनिक वर्ग परवलय y = x^2 का वक्र-अक्ष विस्तार:"
+      },
+      "options": [
+        {
+          "en": "4/3",
+          "hi": "4/3"
+        },
+        {
+          "en": "7/3",
+          "hi": "7/3"
+        },
+        {
+          "en": "2/3",
+          "hi": "2/3"
+        },
+        {
+          "en": "5/3",
+          "hi": "5/3"
+        }
+      ]
+    },
+    {
+      "id": "maths-applications-of-integrals_Q217",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Curve-axis span of scaled quadratic parabola y = 3x^2 halved across (0, 2):",
+        "hi": "(0, 2) पर आधा मापित द्विघात परवलय y = 3x^2 का वक्र-अक्ष विस्तार:"
+      },
+      "options": [
+        {
+          "en": "13/3",
+          "hi": "13/3"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        }
+      ]
+    },
+    {
+      "id": "maths-applications-of-integrals_Q218",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Curve-axis span of linear ramp function y = 2x + 1 halved across (0, 2):",
+        "hi": "(0, 2) पर आधा रैखिक ढाल फलन y = 2x + 1 का वक्र-अक्ष विस्तार:"
+      },
+      "options": [
+        {
+          "en": "3/2",
+          "hi": "3/2"
+        },
+        {
+          "en": "10/3",
+          "hi": "10/3"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        }
+      ]
+    },
+    {
+      "id": "maths-applications-of-integrals_Q219",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Curve-axis span of shifted unit parabola y = x^2 + 1 halved across (0, 2):",
+        "hi": "(0, 2) पर आधा स्थानांतरित इकाई परवलय y = x^2 + 1 का वक्र-अक्ष विस्तार:"
+      },
+      "options": [
+        {
+          "en": "10/3",
+          "hi": "10/3"
+        },
+        {
+          "en": "7/6",
+          "hi": "7/6"
+        },
+        {
+          "en": "8/3",
+          "hi": "8/3"
+        },
+        {
+          "en": "7/3",
+          "hi": "7/3"
+        }
+      ]
+    },
+    {
+      "id": "maths-applications-of-integrals_Q220",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Curve-axis span of depressed quadratic arc y = 3x^2 + 2 halved across (0, 2):",
+        "hi": "(0, 2) पर आधा अवनत द्विघात चाप y = 3x^2 + 2 का वक्र-अक्ष विस्तार:"
+      },
+      "options": [
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "7",
+          "hi": "7"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "19/3",
+          "hi": "19/3"
+        }
+      ]
+    },
+    {
+      "id": "maths-applications-of-integrals_Q221",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Curve-axis span of cubic-linear polynomial y = 4x^3 + 2x halved across (0, 2):",
+        "hi": "(0, 2) पर आधा त्रिघात-रैखिक बहुपद y = 4x^3 + 2x का वक्र-अक्ष विस्तार:"
+      },
+      "options": [
+        {
+          "en": "31/3",
+          "hi": "31/3"
+        },
+        {
+          "en": "10",
+          "hi": "10"
+        },
+        {
+          "en": "11",
+          "hi": "11"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        }
+      ]
+    },
+    {
+      "id": "maths-applications-of-integrals_Q222",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Curve-axis span of halved parabola curve y = x^2 / 2 halved across (0, 2):",
+        "hi": "(0, 2) पर आधा अर्ध-मापित परवलय y = x^2 / 2 का वक्र-अक्ष विस्तार:"
+      },
+      "options": [
+        {
+          "en": "1/3",
+          "hi": "1/3"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        },
+        {
+          "en": "2/3",
+          "hi": "2/3"
+        },
+        {
+          "en": "5/3",
+          "hi": "5/3"
+        }
+      ]
+    },
+    {
+      "id": "maths-applications-of-integrals_Q223",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Curve-axis span of fractional-slope line y = x / 2 + 1 halved across (0, 2):",
+        "hi": "(0, 2) पर आधा भिन्नात्मक-ढाल रेखा y = x / 2 + 1 का वक्र-अक्ष विस्तार:"
+      },
+      "options": [
+        {
+          "en": "5/2",
+          "hi": "5/2"
+        },
+        {
+          "en": "3/4",
+          "hi": "3/4"
+        },
+        {
+          "en": "11/6",
+          "hi": "11/6"
+        },
+        {
+          "en": "3/2",
+          "hi": "3/2"
+        }
+      ]
+    },
+    {
+      "id": "maths-applications-of-integrals_Q224",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Curve-axis span of absolute-value V-curve y = |x| halved across (0, 2):",
+        "hi": "(0, 2) पर आधा निरपेक्ष-मान V-वक्र y = |x| का वक्र-अक्ष विस्तार:"
+      },
+      "options": [
+        {
+          "en": "1",
+          "hi": "1"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "1/2",
+          "hi": "1/2"
+        },
+        {
+          "en": "4/3",
+          "hi": "4/3"
+        }
+      ]
+    },
+    {
+      "id": "maths-applications-of-integrals_Q225",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Curve-axis span of shifted modulus curve y = |x - 1| halved across (0, 2):",
+        "hi": "(0, 2) पर आधा स्थानांतरित मापांक वक्र y = |x - 1| का वक्र-अक्ष विस्तार:"
+      },
+      "options": [
+        {
+          "en": "5/6",
+          "hi": "5/6"
+        },
+        {
+          "en": "1/2",
+          "hi": "1/2"
+        },
+        {
+          "en": "3/2",
+          "hi": "3/2"
+        },
+        {
+          "en": "1/4",
+          "hi": "1/4"
+        }
+      ]
+    },
+    {
+      "id": "maths-applications-of-integrals_Q226",
+      "difficulty": "Extreme",
+      "question": {
+        "en": "Olympiad-level (Geometric inequalities): Find the area of the set S = {(x, y) ∈ ℝ² : max(|x|, |y|) ≤ 1 and x² + y² ≥ 1}.",
+        "hi": "ओलंपियाड स्तर: समुच्चय S = {(x, y) ∈ ℝ² : max(|x|, |y|) ≤ 1 और x² + y² ≥ 1} का क्षेत्रफल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "2(4 − π)",
+          "hi": "2(4 − π)"
+        },
+        {
+          "en": "1(π − 2)",
+          "hi": "1(π − 2)"
+        },
+        {
+          "en": "1(4 − π)",
+          "hi": "1(4 − π)"
+        },
+        {
+          "en": "1(4 − π/2)",
+          "hi": "1(4 − π/2)"
+        }
+      ]
+    },
+    {
+      "id": "maths-applications-of-integrals_Q227",
+      "difficulty": "Extreme",
+      "question": {
+        "en": "Olympiad-level (Nodal curve loop): Find the area enclosed by the loop of the curve y² = x²(1 − x).",
+        "hi": "ओलंपियाड स्तर: वक्र y² = x²(1 − x) के लूप द्वारा घिरे क्षेत्र का क्षेत्रफल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "4/15",
+          "hi": "4/15"
+        },
+        {
+          "en": "16/15",
+          "hi": "16/15"
+        },
+        {
+          "en": "8/3",
+          "hi": "8/3"
+        },
+        {
+          "en": "8/15",
+          "hi": "8/15"
+        }
+      ]
+    },
+    {
+      "id": "maths-applications-of-integrals_Q228",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Curve-axis span of upper-parabolic arch y = 10 - x^2 halved across (0, 2):",
+        "hi": "(0, 2) पर आधा ऊपरी-परवलयिक चाप y = 10 - x^2 का वक्र-अक्ष विस्तार:"
+      },
+      "options": [
+        {
+          "en": "13/3",
+          "hi": "13/3"
+        },
+        {
+          "en": "9",
+          "hi": "9"
+        },
+        {
+          "en": "26/3",
+          "hi": "26/3"
+        },
+        {
+          "en": "29/3",
+          "hi": "29/3"
+        }
+      ]
+    },
+    {
+      "id": "maths-applications-of-integrals_Q229",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Curve-axis span of factored quadratic arch y = x(x + 2) halved across (0, 2):",
+        "hi": "(0, 2) पर आधा गुणनखंडित द्विघात चाप y = x(x + 2) का वक्र-अक्ष विस्तार:"
+      },
+      "options": [
+        {
+          "en": "13/3",
+          "hi": "13/3"
+        },
+        {
+          "en": "5/3",
+          "hi": "5/3"
+        },
+        {
+          "en": "11/3",
+          "hi": "11/3"
+        },
+        {
+          "en": "10/3",
+          "hi": "10/3"
+        }
+      ]
+    },
+    {
+      "id": "maths-applications-of-integrals_Q230",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Curve-axis span of quartic-quadratic blend y = 5x^4 + 3x^2 halved across (0, 2):",
+        "hi": "(0, 2) पर आधा चतुर्थ-द्विघात मिश्रण y = 5x^4 + 3x^2 का वक्र-अक्ष विस्तार:"
+      },
+      "options": [
+        {
+          "en": "20",
+          "hi": "20"
+        },
+        {
+          "en": "21",
+          "hi": "21"
+        },
+        {
+          "en": "10",
+          "hi": "10"
+        },
+        {
+          "en": "61/3",
+          "hi": "61/3"
+        }
+      ]
+    },
+    {
+      "id": "maths-applications-of-integrals_Q231",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Curve-axis span of pure cubic-plus-linear y = x^3 + 2x halved across (0, 2):",
+        "hi": "(0, 2) पर आधा शुद्ध त्रिघात-रैखिक y = x^3 + 2x का वक्र-अक्ष विस्तार:"
+      },
+      "options": [
+        {
+          "en": "13/3",
+          "hi": "13/3"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        }
+      ]
+    },
+    {
+      "id": "maths-applications-of-integrals_Q232",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Curve-axis span of complete quadratic trinomial y = x^2 + x + 1 halved across (0, 2):",
+        "hi": "(0, 2) पर आधा पूर्ण द्विघात त्रिपद y = x^2 + x + 1 का वक्र-अक्ष विस्तार:"
+      },
+      "options": [
+        {
+          "en": "5/3",
+          "hi": "5/3"
+        },
+        {
+          "en": "11/3",
+          "hi": "11/3"
+        },
+        {
+          "en": "10/3",
+          "hi": "10/3"
+        },
+        {
+          "en": "13/3",
+          "hi": "13/3"
+        }
+      ]
+    },
+    {
+      "id": "maths-applications-of-integrals_Q233",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Curve-axis span of factored even parabola y = 2(x^2 + 1) halved across (0, 2):",
+        "hi": "(0, 2) पर आधा गुणनखंडित सम परवलय y = 2(x^2 + 1) का वक्र-अक्ष विस्तार:"
+      },
+      "options": [
+        {
+          "en": "17/3",
+          "hi": "17/3"
+        },
+        {
+          "en": "7/3",
+          "hi": "7/3"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "14/3",
+          "hi": "14/3"
+        }
+      ]
+    },
+    {
+      "id": "maths-applications-of-integrals_Q234",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Curve-axis span of offset cubic quotient y = x^3 / 4 + 1 halved across (0, 2):",
+        "hi": "(0, 2) पर आधा विस्थापित त्रिघात भागफल y = x^3 / 4 + 1 का वक्र-अक्ष विस्तार:"
+      },
+      "options": [
+        {
+          "en": "3/2",
+          "hi": "3/2"
+        },
+        {
+          "en": "5/2",
+          "hi": "5/2"
+        },
+        {
+          "en": "3/4",
+          "hi": "3/4"
+        },
+        {
+          "en": "11/6",
+          "hi": "11/6"
+        }
+      ]
+    },
+    {
+      "id": "maths-applications-of-integrals_Q235",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Curve-axis span of squared affine binomial y = (2x + 1)^2 halved across (0, 2):",
+        "hi": "(0, 2) पर आधा वर्गित रैखिक द्विपद y = (2x + 1)^2 का वक्र-अक्ष विस्तार:"
+      },
+      "options": [
+        {
+          "en": "32/3",
+          "hi": "32/3"
+        },
+        {
+          "en": "31/3",
+          "hi": "31/3"
+        },
+        {
+          "en": "34/3",
+          "hi": "34/3"
+        },
+        {
+          "en": "31/6",
+          "hi": "31/6"
+        }
+      ]
+    },
+    {
+      "id": "maths-applications-of-integrals_Q236",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Curve-axis span of cubic-product curve y = x^2(x + 1) halved across (0, 2):",
+        "hi": "(0, 2) पर आधा त्रिघात-गुणनफल वक्र y = x^2(x + 1) का वक्र-अक्ष विस्तार:"
+      },
+      "options": [
+        {
+          "en": "5/3",
+          "hi": "5/3"
+        },
+        {
+          "en": "11/3",
+          "hi": "11/3"
+        },
+        {
+          "en": "10/3",
+          "hi": "10/3"
+        },
+        {
+          "en": "13/3",
+          "hi": "13/3"
+        }
+      ]
+    },
+    {
+      "id": "maths-applications-of-integrals_Q237",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Curve-axis span of reversed quadratic sum y = 3x + x^2 halved across (0, 2):",
+        "hi": "(0, 2) पर आधा व्युत्क्रमित द्विघात योग y = 3x + x^2 का वक्र-अक्ष विस्तार:"
+      },
+      "options": [
+        {
+          "en": "16/3",
+          "hi": "16/3"
+        },
+        {
+          "en": "13/6",
+          "hi": "13/6"
+        },
+        {
+          "en": "14/3",
+          "hi": "14/3"
+        },
+        {
+          "en": "13/3",
+          "hi": "13/3"
+        }
+      ]
+    },
+    {
+      "id": "maths-applications-of-integrals_Q238",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Curve-axis span of ascending trinomial y = 2 + x + x^2 halved across (0, 2):",
+        "hi": "(0, 2) पर आधा आरोही त्रिपद y = 2 + x + x^2 का वक्र-अक्ष विस्तार:"
+      },
+      "options": [
+        {
+          "en": "13/3",
+          "hi": "13/3"
+        },
+        {
+          "en": "16/3",
+          "hi": "16/3"
+        },
+        {
+          "en": "13/6",
+          "hi": "13/6"
+        },
+        {
+          "en": "14/3",
+          "hi": "14/3"
+        }
+      ]
+    },
+    {
+      "id": "maths-applications-of-integrals_Q239",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Curve-axis span of concave-down parabola y = 4x - x^2 halved across (0, 2):",
+        "hi": "(0, 2) पर आधा अवतल-नीचे परवलय y = 4x - x^2 का वक्र-अक्ष विस्तार:"
+      },
+      "options": [
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "8/3",
+          "hi": "8/3"
+        },
+        {
+          "en": "11/3",
+          "hi": "11/3"
+        },
+        {
+          "en": "4/3",
+          "hi": "4/3"
+        }
+      ]
+    },
+    {
+      "id": "maths-applications-of-integrals_Q240",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Curve-axis span of quartic perfect square y = 1 + 2x^2 + x^4 halved across (0, 2):",
+        "hi": "(0, 2) पर आधा चतुर्थ पूर्ण वर्ग y = 1 + 2x^2 + x^4 का वक्र-अक्ष विस्तार:"
+      },
+      "options": [
+        {
+          "en": "103/30",
+          "hi": "103/30"
+        },
+        {
+          "en": "36/5",
+          "hi": "36/5"
+        },
+        {
+          "en": "103/15",
+          "hi": "103/15"
+        },
+        {
+          "en": "118/15",
+          "hi": "118/15"
+        }
+      ]
+    },
+    {
+      "id": "maths-applications-of-integrals_Q241",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Riemann area for monic square parabola y = x^2 averaged on [1, 3]:",
+        "hi": "[1, 3] पर औसत मोनिक वर्ग परवलय y = x^2 के लिए रीमान क्षेत्रफल:"
+      },
+      "options": [
+        {
+          "en": "16/3",
+          "hi": "16/3"
+        },
+        {
+          "en": "13/6",
+          "hi": "13/6"
+        },
+        {
+          "en": "14/3",
+          "hi": "14/3"
+        },
+        {
+          "en": "13/3",
+          "hi": "13/3"
+        }
+      ]
+    },
+    {
+      "id": "maths-applications-of-integrals_Q242",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Riemann area for scaled quadratic parabola y = 3x^2 averaged on [1, 3]:",
+        "hi": "[1, 3] पर औसत मापित द्विघात परवलय y = 3x^2 के लिए रीमान क्षेत्रफल:"
+      },
+      "options": [
+        {
+          "en": "13",
+          "hi": "13"
+        },
+        {
+          "en": "14",
+          "hi": "14"
+        },
+        {
+          "en": "13/2",
+          "hi": "13/2"
+        },
+        {
+          "en": "40/3",
+          "hi": "40/3"
+        }
+      ]
+    },
+    {
+      "id": "maths-applications-of-integrals_Q243",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Riemann area for linear ramp function y = 2x + 1 averaged on [1, 3]:",
+        "hi": "[1, 3] पर औसत रैखिक ढाल फलन y = 2x + 1 के लिए रीमान क्षेत्रफल:"
+      },
+      "options": [
+        {
+          "en": "16/3",
+          "hi": "16/3"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "5/2",
+          "hi": "5/2"
+        }
+      ]
+    },
+    {
+      "id": "maths-applications-of-integrals_Q244",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Riemann area for shifted unit parabola y = x^2 + 1 averaged on [1, 3]:",
+        "hi": "[1, 3] पर औसत स्थानांतरित इकाई परवलय y = x^2 + 1 के लिए रीमान क्षेत्रफल:"
+      },
+      "options": [
+        {
+          "en": "8/3",
+          "hi": "8/3"
+        },
+        {
+          "en": "17/3",
+          "hi": "17/3"
+        },
+        {
+          "en": "16/3",
+          "hi": "16/3"
+        },
+        {
+          "en": "19/3",
+          "hi": "19/3"
+        }
+      ]
+    },
+    {
+      "id": "maths-applications-of-integrals_Q245",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Riemann area for depressed quadratic arc y = 3x^2 + 2 averaged on [1, 3]:",
+        "hi": "[1, 3] पर औसत अवनत द्विघात चाप y = 3x^2 + 2 के लिए रीमान क्षेत्रफल:"
+      },
+      "options": [
+        {
+          "en": "16",
+          "hi": "16"
+        },
+        {
+          "en": "15/2",
+          "hi": "15/2"
+        },
+        {
+          "en": "46/3",
+          "hi": "46/3"
+        },
+        {
+          "en": "15",
+          "hi": "15"
+        }
+      ]
+    },
+    {
+      "id": "maths-applications-of-integrals_Q246",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Riemann area for monic trinomial parabola y = 3x^2 + 2x + 1 averaged on [1, 3]:",
+        "hi": "[1, 3] पर औसत मोनिक त्रिपद परवलय y = 3x^2 + 2x + 1 के लिए रीमान क्षेत्रफल:"
+      },
+      "options": [
+        {
+          "en": "18",
+          "hi": "18"
+        },
+        {
+          "en": "19",
+          "hi": "19"
+        },
+        {
+          "en": "9",
+          "hi": "9"
+        },
+        {
+          "en": "55/3",
+          "hi": "55/3"
+        }
+      ]
+    },
+    {
+      "id": "maths-applications-of-integrals_Q247",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Riemann area for cubic-linear polynomial y = 4x^3 + 2x averaged on [1, 3]:",
+        "hi": "[1, 3] पर औसत त्रिघात-रैखिक बहुपद y = 4x^3 + 2x के लिए रीमान क्षेत्रफल:"
+      },
+      "options": [
+        {
+          "en": "133/3",
+          "hi": "133/3"
+        },
+        {
+          "en": "44",
+          "hi": "44"
+        },
+        {
+          "en": "45",
+          "hi": "45"
+        },
+        {
+          "en": "22",
+          "hi": "22"
+        }
+      ]
+    },
+    {
+      "id": "maths-applications-of-integrals_Q248",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Riemann area for halved parabola curve y = x^2 / 2 averaged on [1, 3]:",
+        "hi": "[1, 3] पर औसत अर्ध-मापित परवलय y = x^2 / 2 के लिए रीमान क्षेत्रफल:"
+      },
+      "options": [
+        {
+          "en": "13/12",
+          "hi": "13/12"
+        },
+        {
+          "en": "5/2",
+          "hi": "5/2"
+        },
+        {
+          "en": "13/6",
+          "hi": "13/6"
+        },
+        {
+          "en": "19/6",
+          "hi": "19/6"
+        }
+      ]
+    },
+    {
+      "id": "maths-applications-of-integrals_Q249",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Riemann area for fractional-slope line y = x / 2 + 1 averaged on [1, 3]:",
+        "hi": "[1, 3] पर औसत भिन्नात्मक-ढाल रेखा y = x / 2 + 1 के लिए रीमान क्षेत्रफल:"
+      },
+      "options": [
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        },
+        {
+          "en": "7/3",
+          "hi": "7/3"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        }
+      ]
+    },
+    {
+      "id": "maths-applications-of-integrals_Q250",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Riemann area for reciprocal-square hyperbola y = 12 / x^2 averaged on [1, 3]:",
+        "hi": "[1, 3] पर औसत व्युत्क्रम-वर्ग अतिपरवलय y = 12 / x^2 के लिए रीमान क्षेत्रफल:"
+      },
+      "options": [
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "13/3",
+          "hi": "13/3"
+        }
+      ]
+    },
+    {
+      "id": "maths-applications-of-integrals_Q251",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Riemann area for absolute-value V-curve y = |x| averaged on [1, 3]:",
+        "hi": "[1, 3] पर औसत निरपेक्ष-मान V-वक्र y = |x| के लिए रीमान क्षेत्रफल:"
+      },
+      "options": [
+        {
+          "en": "7/3",
+          "hi": "7/3"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        }
+      ]
+    },
+    {
+      "id": "maths-applications-of-integrals_Q252",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Riemann area for shifted modulus curve y = |x - 1| averaged on [1, 3]:",
+        "hi": "[1, 3] पर औसत स्थानांतरित मापांक वक्र y = |x - 1| के लिए रीमान क्षेत्रफल:"
+      },
+      "options": [
+        {
+          "en": "1/2",
+          "hi": "1/2"
+        },
+        {
+          "en": "4/3",
+          "hi": "4/3"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        }
+      ]
+    },
+    {
+      "id": "maths-applications-of-integrals_Q253",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Riemann area for upper-parabolic arch y = 10 - x^2 averaged on [1, 3]:",
+        "hi": "[1, 3] पर औसत ऊपरी-परवलयिक चाप y = 10 - x^2 के लिए रीमान क्षेत्रफल:"
+      },
+      "options": [
+        {
+          "en": "20/3",
+          "hi": "20/3"
+        },
+        {
+          "en": "17/6",
+          "hi": "17/6"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "17/3",
+          "hi": "17/3"
+        }
+      ]
+    },
+    {
+      "id": "maths-applications-of-integrals_Q254",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Riemann area for factored quadratic arch y = x(x + 2) averaged on [1, 3]:",
+        "hi": "[1, 3] पर औसत गुणनखंडित द्विघात चाप y = x(x + 2) के लिए रीमान क्षेत्रफल:"
+      },
+      "options": [
+        {
+          "en": "25/3",
+          "hi": "25/3"
+        },
+        {
+          "en": "28/3",
+          "hi": "28/3"
+        },
+        {
+          "en": "25/6",
+          "hi": "25/6"
+        },
+        {
+          "en": "26/3",
+          "hi": "26/3"
+        }
+      ]
+    },
+    {
+      "id": "maths-applications-of-integrals_Q255",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Riemann area for shifted-square parabola y = (x + 1)^2 averaged on [1, 3]:",
+        "hi": "[1, 3] पर औसत स्थानांतरित-वर्ग परवलय y = (x + 1)^2 के लिए रीमान क्षेत्रफल:"
+      },
+      "options": [
+        {
+          "en": "29/3",
+          "hi": "29/3"
+        },
+        {
+          "en": "28/3",
+          "hi": "28/3"
+        },
+        {
+          "en": "31/3",
+          "hi": "31/3"
+        },
+        {
+          "en": "14/3",
+          "hi": "14/3"
+        }
+      ]
+    },
+    {
+      "id": "maths-applications-of-integrals_Q256",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Riemann area for quartic-quadratic blend y = 5x^4 + 3x^2 averaged on [1, 3]:",
+        "hi": "[1, 3] पर औसत चतुर्थ-द्विघात मिश्रण y = 5x^4 + 3x^2 के लिए रीमान क्षेत्रफल:"
+      },
+      "options": [
+        {
+          "en": "67",
+          "hi": "67"
+        },
+        {
+          "en": "403/3",
+          "hi": "403/3"
+        },
+        {
+          "en": "134",
+          "hi": "134"
+        },
+        {
+          "en": "135",
+          "hi": "135"
+        }
+      ]
+    },
+    {
+      "id": "maths-applications-of-integrals_Q257",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Riemann area for pure cubic-plus-linear y = x^3 + 2x averaged on [1, 3]:",
+        "hi": "[1, 3] पर औसत शुद्ध त्रिघात-रैखिक y = x^3 + 2x के लिए रीमान क्षेत्रफल:"
+      },
+      "options": [
+        {
+          "en": "15",
+          "hi": "15"
+        },
+        {
+          "en": "7",
+          "hi": "7"
+        },
+        {
+          "en": "43/3",
+          "hi": "43/3"
+        },
+        {
+          "en": "14",
+          "hi": "14"
+        }
+      ]
+    },
+    {
+      "id": "maths-applications-of-integrals_Q258",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Riemann area for subtracted-linear cubic y = 2x^3 - x averaged on [1, 3]:",
+        "hi": "[1, 3] पर औसत घटाव-रैखिक त्रिघात y = 2x^3 - x के लिए रीमान क्षेत्रफल:"
+      },
+      "options": [
+        {
+          "en": "18",
+          "hi": "18"
+        },
+        {
+          "en": "19",
+          "hi": "19"
+        },
+        {
+          "en": "9",
+          "hi": "9"
+        },
+        {
+          "en": "55/3",
+          "hi": "55/3"
+        }
+      ]
+    },
+    {
+      "id": "maths-applications-of-integrals_Q259",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Riemann area for factored-root quadratic y = (x + 1)(x + 2) averaged on [1, 3]:",
+        "hi": "[1, 3] पर औसत गुणनखंडित-मूल द्विघात y = (x + 1)(x + 2) के लिए रीमान क्षेत्रफल:"
+      },
+      "options": [
+        {
+          "en": "38/3",
+          "hi": "38/3"
+        },
+        {
+          "en": "37/3",
+          "hi": "37/3"
+        },
+        {
+          "en": "40/3",
+          "hi": "40/3"
+        },
+        {
+          "en": "37/6",
+          "hi": "37/6"
+        }
+      ]
+    },
+    {
+      "id": "maths-applications-of-integrals_Q260",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Riemann area for complete quadratic trinomial y = x^2 + x + 1 averaged on [1, 3]:",
+        "hi": "[1, 3] पर औसत पूर्ण द्विघात त्रिपद y = x^2 + x + 1 के लिए रीमान क्षेत्रफल:"
+      },
+      "options": [
+        {
+          "en": "11/3",
+          "hi": "11/3"
+        },
+        {
+          "en": "23/3",
+          "hi": "23/3"
+        },
+        {
+          "en": "22/3",
+          "hi": "22/3"
+        },
+        {
+          "en": "25/3",
+          "hi": "25/3"
+        }
+      ]
+    },
+    {
+      "id": "maths-applications-of-integrals_Q261",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Riemann area for factored even parabola y = 2(x^2 + 1) averaged on [1, 3]:",
+        "hi": "[1, 3] पर औसत गुणनखंडित सम परवलय y = 2(x^2 + 1) के लिए रीमान क्षेत्रफल:"
+      },
+      "options": [
+        {
+          "en": "35/3",
+          "hi": "35/3"
+        },
+        {
+          "en": "16/3",
+          "hi": "16/3"
+        },
+        {
+          "en": "11",
+          "hi": "11"
+        },
+        {
+          "en": "32/3",
+          "hi": "32/3"
+        }
+      ]
+    },
+    {
+      "id": "maths-applications-of-integrals_Q262",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Riemann area for offset cubic quotient y = x^3 / 4 + 1 averaged on [1, 3]:",
+        "hi": "[1, 3] पर औसत विस्थापित त्रिघात भागफल y = x^3 / 4 + 1 के लिए रीमान क्षेत्रफल:"
+      },
+      "options": [
+        {
+          "en": "7/2",
+          "hi": "7/2"
+        },
+        {
+          "en": "9/2",
+          "hi": "9/2"
+        },
+        {
+          "en": "7/4",
+          "hi": "7/4"
+        },
+        {
+          "en": "23/6",
+          "hi": "23/6"
+        }
+      ]
+    },
+    {
+      "id": "maths-applications-of-integrals_Q263",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Riemann area for squared affine binomial y = (2x + 1)^2 averaged on [1, 3]:",
+        "hi": "[1, 3] पर औसत वर्गित रैखिक द्विपद y = (2x + 1)^2 के लिए रीमान क्षेत्रफल:"
+      },
+      "options": [
+        {
+          "en": "80/3",
+          "hi": "80/3"
+        },
+        {
+          "en": "79/3",
+          "hi": "79/3"
+        },
+        {
+          "en": "82/3",
+          "hi": "82/3"
+        },
+        {
+          "en": "79/6",
+          "hi": "79/6"
+        }
+      ]
+    },
+    {
+      "id": "maths-applications-of-integrals_Q264",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Riemann area for cubic-product curve y = x^2(x + 1) averaged on [1, 3]:",
+        "hi": "[1, 3] पर औसत त्रिघात-गुणनफल वक्र y = x^2(x + 1) के लिए रीमान क्षेत्रफल:"
+      },
+      "options": [
+        {
+          "en": "43/6",
+          "hi": "43/6"
+        },
+        {
+          "en": "44/3",
+          "hi": "44/3"
+        },
+        {
+          "en": "43/3",
+          "hi": "43/3"
+        },
+        {
+          "en": "46/3",
+          "hi": "46/3"
+        }
+      ]
+    },
+    {
+      "id": "maths-applications-of-integrals_Q265",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Riemann area for offset cubic power y = (x + 1)^3 - 1 averaged on [1, 3]:",
+        "hi": "[1, 3] पर औसत विस्थापित त्रिघात घात y = (x + 1)^3 - 1 के लिए रीमान क्षेत्रफल:"
+      },
+      "options": [
+        {
+          "en": "30",
+          "hi": "30"
+        },
+        {
+          "en": "29/2",
+          "hi": "29/2"
+        },
+        {
+          "en": "88/3",
+          "hi": "88/3"
+        },
+        {
+          "en": "29",
+          "hi": "29"
+        }
+      ]
+    },
+    {
+      "id": "maths-applications-of-integrals_Q266",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Riemann area for reversed quadratic sum y = 3x + x^2 averaged on [1, 3]:",
+        "hi": "[1, 3] पर औसत व्युत्क्रमित द्विघात योग y = 3x + x^2 के लिए रीमान क्षेत्रफल:"
+      },
+      "options": [
+        {
+          "en": "31/3",
+          "hi": "31/3"
+        },
+        {
+          "en": "34/3",
+          "hi": "34/3"
+        },
+        {
+          "en": "31/6",
+          "hi": "31/6"
+        },
+        {
+          "en": "32/3",
+          "hi": "32/3"
+        }
+      ]
+    },
+    {
+      "id": "maths-applications-of-integrals_Q267",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Riemann area for ascending trinomial y = 2 + x + x^2 averaged on [1, 3]:",
+        "hi": "[1, 3] पर औसत आरोही त्रिपद y = 2 + x + x^2 के लिए रीमान क्षेत्रफल:"
+      },
+      "options": [
+        {
+          "en": "26/3",
+          "hi": "26/3"
+        },
+        {
+          "en": "25/3",
+          "hi": "25/3"
+        },
+        {
+          "en": "28/3",
+          "hi": "28/3"
+        },
+        {
+          "en": "25/6",
+          "hi": "25/6"
+        }
+      ]
+    },
+    {
+      "id": "maths-applications-of-integrals_Q268",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Riemann area for concave-down parabola y = 4x - x^2 averaged on [1, 3]:",
+        "hi": "[1, 3] पर औसत अवतल-नीचे परवलय y = 4x - x^2 के लिए रीमान क्षेत्रफल:"
+      },
+      "options": [
+        {
+          "en": "11/6",
+          "hi": "11/6"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "11/3",
+          "hi": "11/3"
+        },
+        {
+          "en": "14/3",
+          "hi": "14/3"
+        }
+      ]
+    },
+    {
+      "id": "maths-applications-of-integrals_Q269",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Riemann area for factored concave arch y = x(4 - x) averaged on [1, 3]:",
+        "hi": "[1, 3] पर औसत गुणनखंडित अवतल चाप y = x(4 - x) के लिए रीमान क्षेत्रफल:"
+      },
+      "options": [
+        {
+          "en": "14/3",
+          "hi": "14/3"
+        },
+        {
+          "en": "11/6",
+          "hi": "11/6"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "11/3",
+          "hi": "11/3"
+        }
+      ]
+    },
+    {
+      "id": "maths-applications-of-integrals_Q270",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Riemann area for quartic perfect square y = 1 + 2x^2 + x^4 averaged on [1, 3]:",
+        "hi": "[1, 3] पर औसत चतुर्थ पूर्ण वर्ग y = 1 + 2x^2 + x^4 के लिए रीमान क्षेत्रफल:"
+      },
+      "options": [
+        {
+          "en": "508/15",
+          "hi": "508/15"
+        },
+        {
+          "en": "523/15",
+          "hi": "523/15"
+        },
+        {
+          "en": "254/15",
+          "hi": "254/15"
+        },
+        {
+          "en": "171/5",
+          "hi": "171/5"
+        }
+      ]
+    },
+    {
+      "id": "maths-applications-of-integrals_Q271",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Integrated magnitude of monic square parabola y = x^2 on [0, 3/2]:",
+        "hi": "[0, 3/2] पर मोनिक वर्ग परवलय y = x^2 का समाकलित परिमाण:"
+      },
+      "options": [
+        {
+          "en": "35/24",
+          "hi": "35/24"
+        },
+        {
+          "en": "9/8",
+          "hi": "9/8"
+        },
+        {
+          "en": "17/8",
+          "hi": "17/8"
+        },
+        {
+          "en": "9/16",
+          "hi": "9/16"
+        }
+      ]
+    },
+    {
+      "id": "maths-applications-of-integrals_Q272",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Integrated magnitude of scaled quadratic parabola y = 3x^2 on [0, 3/2]:",
+        "hi": "[0, 3/2] पर मापित द्विघात परवलय y = 3x^2 का समाकलित परिमाण:"
+      },
+      "options": [
+        {
+          "en": "27/16",
+          "hi": "27/16"
+        },
+        {
+          "en": "89/24",
+          "hi": "89/24"
+        },
+        {
+          "en": "27/8",
+          "hi": "27/8"
+        },
+        {
+          "en": "35/8",
+          "hi": "35/8"
+        }
+      ]
+    },
+    {
+      "id": "maths-applications-of-integrals_Q273",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Integrated magnitude of linear ramp function y = 2x + 1 on [0, 3/2]:",
+        "hi": "[0, 3/2] पर रैखिक ढाल फलन y = 2x + 1 का समाकलित परिमाण:"
+      },
+      "options": [
+        {
+          "en": "19/4",
+          "hi": "19/4"
+        },
+        {
+          "en": "15/8",
+          "hi": "15/8"
+        },
+        {
+          "en": "49/12",
+          "hi": "49/12"
+        },
+        {
+          "en": "15/4",
+          "hi": "15/4"
+        }
+      ]
+    },
+    {
+      "id": "maths-applications-of-integrals_Q274",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Integrated magnitude of shifted unit parabola y = x^2 + 1 on [0, 3/2]:",
+        "hi": "[0, 3/2] पर स्थानांतरित इकाई परवलय y = x^2 + 1 का समाकलित परिमाण:"
+      },
+      "options": [
+        {
+          "en": "21/8",
+          "hi": "21/8"
+        },
+        {
+          "en": "29/8",
+          "hi": "29/8"
+        },
+        {
+          "en": "21/16",
+          "hi": "21/16"
+        },
+        {
+          "en": "71/24",
+          "hi": "71/24"
+        }
+      ]
+    },
+    {
+      "id": "maths-applications-of-integrals_Q275",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Integrated magnitude of depressed quadratic arc y = 3x^2 + 2 on [0, 3/2]:",
+        "hi": "[0, 3/2] पर अवनत द्विघात चाप y = 3x^2 + 2 का समाकलित परिमाण:"
+      },
+      "options": [
+        {
+          "en": "161/24",
+          "hi": "161/24"
+        },
+        {
+          "en": "51/8",
+          "hi": "51/8"
+        },
+        {
+          "en": "59/8",
+          "hi": "59/8"
+        },
+        {
+          "en": "51/16",
+          "hi": "51/16"
+        }
+      ]
+    },
+    {
+      "id": "maths-applications-of-integrals_Q276",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Integrated magnitude of monic trinomial parabola y = 3x^2 + 2x + 1 on [0, 3/2]:",
+        "hi": "[0, 3/2] पर मोनिक त्रिपद परवलय y = 3x^2 + 2x + 1 का समाकलित परिमाण:"
+      },
+      "options": [
+        {
+          "en": "57/16",
+          "hi": "57/16"
+        },
+        {
+          "en": "179/24",
+          "hi": "179/24"
+        },
+        {
+          "en": "57/8",
+          "hi": "57/8"
+        },
+        {
+          "en": "65/8",
+          "hi": "65/8"
+        }
+      ]
+    },
+    {
+      "id": "maths-applications-of-integrals_Q277",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Integrated magnitude of cubic-linear polynomial y = 4x^3 + 2x on [0, 3/2]:",
+        "hi": "[0, 3/2] पर त्रिघात-रैखिक बहुपद y = 4x^3 + 2x का समाकलित परिमाण:"
+      },
+      "options": [
+        {
+          "en": "133/16",
+          "hi": "133/16"
+        },
+        {
+          "en": "117/32",
+          "hi": "117/32"
+        },
+        {
+          "en": "367/48",
+          "hi": "367/48"
+        },
+        {
+          "en": "117/16",
+          "hi": "117/16"
+        }
+      ]
+    },
+    {
+      "id": "maths-applications-of-integrals_Q278",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Integrated magnitude of halved parabola curve y = x^2 / 2 on [0, 3/2]:",
+        "hi": "[0, 3/2] पर अर्ध-मापित परवलय y = x^2 / 2 का समाकलित परिमाण:"
+      },
+      "options": [
+        {
+          "en": "9/16",
+          "hi": "9/16"
+        },
+        {
+          "en": "25/16",
+          "hi": "25/16"
+        },
+        {
+          "en": "9/32",
+          "hi": "9/32"
+        },
+        {
+          "en": "43/48",
+          "hi": "43/48"
+        }
+      ]
+    },
+    {
+      "id": "maths-applications-of-integrals_Q279",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Integrated magnitude of fractional-slope line y = x / 2 + 1 on [0, 3/2]:",
+        "hi": "[0, 3/2] पर भिन्नात्मक-ढाल रेखा y = x / 2 + 1 का समाकलित परिमाण:"
+      },
+      "options": [
+        {
+          "en": "115/48",
+          "hi": "115/48"
+        },
+        {
+          "en": "33/16",
+          "hi": "33/16"
+        },
+        {
+          "en": "49/16",
+          "hi": "49/16"
+        },
+        {
+          "en": "33/32",
+          "hi": "33/32"
+        }
+      ]
+    },
+    {
+      "id": "maths-applications-of-integrals_Q280",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Integrated magnitude of absolute-value V-curve y = |x| on [0, 3/2]:",
+        "hi": "[0, 3/2] पर निरपेक्ष-मान V-वक्र y = |x| का समाकलित परिमाण:"
+      },
+      "options": [
+        {
+          "en": "9/16",
+          "hi": "9/16"
+        },
+        {
+          "en": "35/24",
+          "hi": "35/24"
+        },
+        {
+          "en": "9/8",
+          "hi": "9/8"
+        },
+        {
+          "en": "17/8",
+          "hi": "17/8"
+        }
+      ]
+    },
+    {
+      "id": "maths-applications-of-integrals_Q281",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Integrated magnitude of shifted modulus curve y = |x - 1| on [0, 3/2]:",
+        "hi": "[0, 3/2] पर स्थानांतरित मापांक वक्र y = |x - 1| का समाकलित परिमाण:"
+      },
+      "options": [
+        {
+          "en": "13/8",
+          "hi": "13/8"
+        },
+        {
+          "en": "5/16",
+          "hi": "5/16"
+        },
+        {
+          "en": "23/24",
+          "hi": "23/24"
+        },
+        {
+          "en": "5/8",
+          "hi": "5/8"
+        }
+      ]
+    },
+    {
+      "id": "maths-applications-of-integrals_Q282",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Integrated magnitude of upper-parabolic arch y = 10 - x^2 on [0, 3/2]:",
+        "hi": "[0, 3/2] पर ऊपरी-परवलयिक चाप y = 10 - x^2 का समाकलित परिमाण:"
+      },
+      "options": [
+        {
+          "en": "111/8",
+          "hi": "111/8"
+        },
+        {
+          "en": "119/8",
+          "hi": "119/8"
+        },
+        {
+          "en": "111/16",
+          "hi": "111/16"
+        },
+        {
+          "en": "341/24",
+          "hi": "341/24"
+        }
+      ]
+    },
+    {
+      "id": "maths-applications-of-integrals_Q283",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Integrated magnitude of factored quadratic arch y = x(x + 2) on [0, 3/2]:",
+        "hi": "[0, 3/2] पर गुणनखंडित द्विघात चाप y = x(x + 2) का समाकलित परिमाण:"
+      },
+      "options": [
+        {
+          "en": "89/24",
+          "hi": "89/24"
+        },
+        {
+          "en": "27/8",
+          "hi": "27/8"
+        },
+        {
+          "en": "35/8",
+          "hi": "35/8"
+        },
+        {
+          "en": "27/16",
+          "hi": "27/16"
+        }
+      ]
+    },
+    {
+      "id": "maths-applications-of-integrals_Q284",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Integrated magnitude of shifted-square parabola y = (x + 1)^2 on [0, 3/2]:",
+        "hi": "[0, 3/2] पर स्थानांतरित-वर्ग परवलय y = (x + 1)^2 का समाकलित परिमाण:"
+      },
+      "options": [
+        {
+          "en": "39/16",
+          "hi": "39/16"
+        },
+        {
+          "en": "125/24",
+          "hi": "125/24"
+        },
+        {
+          "en": "39/8",
+          "hi": "39/8"
+        },
+        {
+          "en": "47/8",
+          "hi": "47/8"
+        }
+      ]
+    },
+    {
+      "id": "maths-applications-of-integrals_Q285",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Integrated magnitude of quartic-quadratic blend y = 5x^4 + 3x^2 on [0, 3/2]:",
+        "hi": "[0, 3/2] पर चतुर्थ-द्विघात मिश्रण y = 5x^4 + 3x^2 का समाकलित परिमाण:"
+      },
+      "options": [
+        {
+          "en": "383/32",
+          "hi": "383/32"
+        },
+        {
+          "en": "351/64",
+          "hi": "351/64"
+        },
+        {
+          "en": "1085/96",
+          "hi": "1085/96"
+        },
+        {
+          "en": "351/32",
+          "hi": "351/32"
+        }
+      ]
+    },
+    {
+      "id": "maths-applications-of-integrals_Q286",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Integrated magnitude of pure cubic-plus-linear y = x^3 + 2x on [0, 3/2]:",
+        "hi": "[0, 3/2] पर शुद्ध त्रिघात-रैखिक y = x^3 + 2x का समाकलित परिमाण:"
+      },
+      "options": [
+        {
+          "en": "225/64",
+          "hi": "225/64"
+        },
+        {
+          "en": "289/64",
+          "hi": "289/64"
+        },
+        {
+          "en": "225/128",
+          "hi": "225/128"
+        },
+        {
+          "en": "739/192",
+          "hi": "739/192"
+        }
+      ]
+    },
+    {
+      "id": "maths-applications-of-integrals_Q287",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Integrated magnitude of pure cubic-square-linear y = x^3 + x^2 + x on [0, 3/2]:",
+        "hi": "[0, 3/2] पर शुद्ध त्रिघात-वर्ग-रैखिक y = x^3 + x^2 + x का समाकलित परिमाण:"
+      },
+      "options": [
+        {
+          "en": "739/192",
+          "hi": "739/192"
+        },
+        {
+          "en": "225/64",
+          "hi": "225/64"
+        },
+        {
+          "en": "289/64",
+          "hi": "289/64"
+        },
+        {
+          "en": "225/128",
+          "hi": "225/128"
+        }
+      ]
+    },
+    {
+      "id": "maths-applications-of-integrals_Q288",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Integrated magnitude of subtracted-linear cubic y = 2x^3 - x on [0, 3/2]:",
+        "hi": "[0, 3/2] पर घटाव-रैखिक त्रिघात y = 2x^3 - x का समाकलित परिमाण:"
+      },
+      "options": [
+        {
+          "en": "45/64",
+          "hi": "45/64"
+        },
+        {
+          "en": "167/96",
+          "hi": "167/96"
+        },
+        {
+          "en": "45/32",
+          "hi": "45/32"
+        },
+        {
+          "en": "77/32",
+          "hi": "77/32"
+        }
+      ]
+    },
+    {
+      "id": "maths-applications-of-integrals_Q289",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Integrated magnitude of factored-root quadratic y = (x + 1)(x + 2) on [0, 3/2]:",
+        "hi": "[0, 3/2] पर गुणनखंडित-मूल द्विघात y = (x + 1)(x + 2) का समाकलित परिमाण:"
+      },
+      "options": [
+        {
+          "en": "17/2",
+          "hi": "17/2"
+        },
+        {
+          "en": "15/4",
+          "hi": "15/4"
+        },
+        {
+          "en": "47/6",
+          "hi": "47/6"
+        },
+        {
+          "en": "15/2",
+          "hi": "15/2"
+        }
+      ]
+    },
+    {
+      "id": "maths-applications-of-integrals_Q290",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Integrated magnitude of complete quadratic trinomial y = x^2 + x + 1 on [0, 3/2]:",
+        "hi": "[0, 3/2] पर पूर्ण द्विघात त्रिपद y = x^2 + x + 1 का समाकलित परिमाण:"
+      },
+      "options": [
+        {
+          "en": "15/4",
+          "hi": "15/4"
+        },
+        {
+          "en": "19/4",
+          "hi": "19/4"
+        },
+        {
+          "en": "15/8",
+          "hi": "15/8"
+        },
+        {
+          "en": "49/12",
+          "hi": "49/12"
+        }
+      ]
+    },
+    {
+      "id": "maths-applications-of-integrals_Q291",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Integrated magnitude of factored even parabola y = 2(x^2 + 1) on [0, 3/2]:",
+        "hi": "[0, 3/2] पर गुणनखंडित सम परवलय y = 2(x^2 + 1) का समाकलित परिमाण:"
+      },
+      "options": [
+        {
+          "en": "67/12",
+          "hi": "67/12"
+        },
+        {
+          "en": "21/4",
+          "hi": "21/4"
+        },
+        {
+          "en": "25/4",
+          "hi": "25/4"
+        },
+        {
+          "en": "21/8",
+          "hi": "21/8"
+        }
+      ]
+    },
+    {
+      "id": "maths-applications-of-integrals_Q292",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Integrated magnitude of offset cubic quotient y = x^3 / 4 + 1 on [0, 3/2]:",
+        "hi": "[0, 3/2] पर विस्थापित त्रिघात भागफल y = x^3 / 4 + 1 का समाकलित परिमाण:"
+      },
+      "options": [
+        {
+          "en": "465/512",
+          "hi": "465/512"
+        },
+        {
+          "en": "1651/768",
+          "hi": "1651/768"
+        },
+        {
+          "en": "465/256",
+          "hi": "465/256"
+        },
+        {
+          "en": "721/256",
+          "hi": "721/256"
+        }
+      ]
+    },
+    {
+      "id": "maths-applications-of-integrals_Q293",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Integrated magnitude of squared affine binomial y = (2x + 1)^2 on [0, 3/2]:",
+        "hi": "[0, 3/2] पर वर्गित रैखिक द्विपद y = (2x + 1)^2 का समाकलित परिमाण:"
+      },
+      "options": [
+        {
+          "en": "23/2",
+          "hi": "23/2"
+        },
+        {
+          "en": "21/4",
+          "hi": "21/4"
+        },
+        {
+          "en": "65/6",
+          "hi": "65/6"
+        },
+        {
+          "en": "21/2",
+          "hi": "21/2"
+        }
+      ]
+    },
+    {
+      "id": "maths-applications-of-integrals_Q294",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Integrated magnitude of cubic-product curve y = x^2(x + 1) on [0, 3/2]:",
+        "hi": "[0, 3/2] पर त्रिघात-गुणनफल वक्र y = x^2(x + 1) का समाकलित परिमाण:"
+      },
+      "options": [
+        {
+          "en": "153/64",
+          "hi": "153/64"
+        },
+        {
+          "en": "217/64",
+          "hi": "217/64"
+        },
+        {
+          "en": "153/128",
+          "hi": "153/128"
+        },
+        {
+          "en": "523/192",
+          "hi": "523/192"
+        }
+      ]
+    },
+    {
+      "id": "maths-applications-of-integrals_Q295",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Integrated magnitude of offset cubic power y = (x + 1)^3 - 1 on [0, 3/2]:",
+        "hi": "[0, 3/2] पर विस्थापित त्रिघात घात y = (x + 1)^3 - 1 का समाकलित परिमाण:"
+      },
+      "options": [
+        {
+          "en": "1603/192",
+          "hi": "1603/192"
+        },
+        {
+          "en": "513/64",
+          "hi": "513/64"
+        },
+        {
+          "en": "577/64",
+          "hi": "577/64"
+        },
+        {
+          "en": "513/128",
+          "hi": "513/128"
+        }
+      ]
+    },
+    {
+      "id": "maths-applications-of-integrals_Q296",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Integrated magnitude of reversed quadratic sum y = 3x + x^2 on [0, 3/2]:",
+        "hi": "[0, 3/2] पर व्युत्क्रमित द्विघात योग y = 3x + x^2 का समाकलित परिमाण:"
+      },
+      "options": [
+        {
+          "en": "9/4",
+          "hi": "9/4"
+        },
+        {
+          "en": "29/6",
+          "hi": "29/6"
+        },
+        {
+          "en": "9/2",
+          "hi": "9/2"
+        },
+        {
+          "en": "11/2",
+          "hi": "11/2"
+        }
+      ]
+    },
+    {
+      "id": "maths-applications-of-integrals_Q297",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Integrated magnitude of ascending trinomial y = 2 + x + x^2 on [0, 3/2]:",
+        "hi": "[0, 3/2] पर आरोही त्रिपद y = 2 + x + x^2 का समाकलित परिमाण:"
+      },
+      "options": [
+        {
+          "en": "25/4",
+          "hi": "25/4"
+        },
+        {
+          "en": "21/8",
+          "hi": "21/8"
+        },
+        {
+          "en": "67/12",
+          "hi": "67/12"
+        },
+        {
+          "en": "21/4",
+          "hi": "21/4"
+        }
+      ]
+    },
+    {
+      "id": "maths-applications-of-integrals_Q298",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Integrated magnitude of concave-down parabola y = 4x - x^2 on [0, 3/2]:",
+        "hi": "[0, 3/2] पर अवतल-नीचे परवलय y = 4x - x^2 का समाकलित परिमाण:"
+      },
+      "options": [
+        {
+          "en": "27/8",
+          "hi": "27/8"
+        },
+        {
+          "en": "35/8",
+          "hi": "35/8"
+        },
+        {
+          "en": "27/16",
+          "hi": "27/16"
+        },
+        {
+          "en": "89/24",
+          "hi": "89/24"
+        }
+      ]
+    },
+    {
+      "id": "maths-applications-of-integrals_Q299",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Integrated magnitude of factored concave arch y = x(4 - x) on [0, 3/2]:",
+        "hi": "[0, 3/2] पर गुणनखंडित अवतल चाप y = x(4 - x) का समाकलित परिमाण:"
+      },
+      "options": [
+        {
+          "en": "89/24",
+          "hi": "89/24"
+        },
+        {
+          "en": "27/8",
+          "hi": "27/8"
+        },
+        {
+          "en": "35/8",
+          "hi": "35/8"
+        },
+        {
+          "en": "27/16",
+          "hi": "27/16"
+        }
+      ]
+    },
+    {
+      "id": "maths-applications-of-integrals_Q300",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Integrated magnitude of quartic perfect square y = 1 + 2x^2 + x^4 on [0, 3/2]:",
+        "hi": "[0, 3/2] पर चतुर्थ पूर्ण वर्ग y = 1 + 2x^2 + x^4 का समाकलित परिमाण:"
+      },
+      "options": [
+        {
+          "en": "843/320",
+          "hi": "843/320"
+        },
+        {
+          "en": "2689/480",
+          "hi": "2689/480"
+        },
+        {
+          "en": "843/160",
+          "hi": "843/160"
+        },
+        {
+          "en": "1003/160",
+          "hi": "1003/160"
+        }
+      ]
+    }
+  ],
+  "answerKeys": {
+    "maths-applications-of-integrals_Q001": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Intersection points are (0, 0) and (4, 4). Area = ∫₀^4 (√(4x) − x²/4) dx = 16a²/3 = 16/3.",
+        "hi": "प्रतिच्छेद बिंदु (0, 0) और (4, 4) हैं। क्षेत्रफल = 16a²/3 = 16/3।"
+      },
+      "steps": {
+        "en": [
+          "Find intersection (0, 0) and (4a, 4a).",
+          "Area = 16a²/3 = 16/3."
+        ],
+        "hi": [
+          "प्रतिच्छेद बिंदु निकालकर समाकलन करें।",
+          "क्षेत्रफल = 16/3।"
+        ]
+      }
+    },
+    "maths-applications-of-integrals_Q002": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Intersection is at x = ±2. Area = 2 ∫₀^2 (4 − x²) dx = (4/3)2³ = 32/3.",
+        "hi": "प्रतिच्छेद x = ±2 पर है। क्षेत्रफल = 2 ∫₀^2 (4 − x²) dx = 32/3।"
+      },
+      "steps": {
+        "en": [
+          "Integrate (4 − x²) from −2 to 2.",
+          "Area = 32/3."
+        ],
+        "hi": [
+          "सीमा −k से k तक समाकलन करें।",
+          "क्षेत्रफल = 32/3।"
+        ]
+      }
+    },
+    "maths-applications-of-integrals_Q003": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Area of ellipse x^2/a^2 + y^2/b^2 = 1 is πab = 12π.",
+        "hi": "गणना के अनुसार: Area of ellipse x^2/a^2 + y^2/b^2 = 1 is πab = 12π."
+      },
+      "steps": {
+        "en": [
+          "Area of ellipse x^2/a^2 + y^2/b^2 = 1 is πab = 12π."
+        ],
+        "hi": [
+          "गणना के अनुसार: Area of ellipse x^2/a^2 + y^2/b^2 = 1 is πab = 12π."
+        ]
+      }
+    },
+    "maths-applications-of-integrals_Q004": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Quarter circle area = (1/4)πr^2 = 25π/4.",
+        "hi": "गणना के अनुसार: Quarter circle area = (1/4)πr^2 = 25π/4."
+      },
+      "steps": {
+        "en": [
+          "Quarter circle area = (1/4)πr^2 = 25π/4."
+        ],
+        "hi": [
+          "गणना के अनुसार: Quarter circle area = (1/4)πr^2 = 25π/4."
+        ]
+      }
+    },
+    "maths-applications-of-integrals_Q005": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "∫_0^π sin(x) dx = [-cos(x)]_0^π = 2.",
+        "hi": "गणना के अनुसार: ∫_0^π sin(x) dx = [-cos(x)]_0^π = 2."
+      },
+      "steps": {
+        "en": [
+          "∫_0^π sin(x) dx = [-cos(x)]_0^π = 2."
+        ],
+        "hi": [
+          "गणना के अनुसार: ∫_0^π sin(x) dx = [-cos(x)]_0^π = 2."
+        ]
+      }
+    },
+    "maths-applications-of-integrals_Q006": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "∫_0^2 e^x dx = e^2 - 1.",
+        "hi": "गणना के अनुसार: ∫_0^2 e^x dx = e^2 - 1."
+      },
+      "steps": {
+        "en": [
+          "∫_0^2 e^x dx = e^2 - 1."
+        ],
+        "hi": [
+          "गणना के अनुसार: ∫_0^2 e^x dx = e^2 - 1."
+        ]
+      }
+    },
+    "maths-applications-of-integrals_Q007": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "∫_1^4 (1/x) dx = ln(4) = 2 ln 2.",
+        "hi": "गणना के अनुसार: ∫_1^4 (1/x) dx = ln(4) = 2 ln 2."
+      },
+      "steps": {
+        "en": [
+          "∫_1^4 (1/x) dx = ln(4) = 2 ln 2."
+        ],
+        "hi": [
+          "गणना के अनुसार: ∫_1^4 (1/x) dx = ln(4) = 2 ln 2."
+        ]
+      }
+    },
+    "maths-applications-of-integrals_Q008": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "∫_0^(π/4) (cos x - sin x) dx = √2 - 1.",
+        "hi": "गणना के अनुसार: ∫_0^(π/4) (cos x - sin x) dx = √2 - 1."
+      },
+      "steps": {
+        "en": [
+          "∫_0^(π/4) (cos x - sin x) dx = √2 - 1."
+        ],
+        "hi": [
+          "गणना के अनुसार: ∫_0^(π/4) (cos x - sin x) dx = √2 - 1."
+        ]
+      }
+    },
+    "maths-applications-of-integrals_Q009": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "[monic square parabola | Area under] ∫ x^2 dx = x^3/3 over interval [0, 1] evaluates to 1/3.",
+        "hi": "[monic square parabola | Area under] ∫ x^2 dx = x^3/3 अंतराल [0, 1] का मान है 1/3."
+      },
+      "steps": {
+        "en": [
+          "[monic square parabola | Area under] ∫ x^2 dx = x^3/3 over interval [0, 1] evaluates to 1/3."
+        ],
+        "hi": [
+          "[monic square parabola | Area under] ∫ x^2 dx = x^3/3 अंतराल [0, 1] का मान है 1/3."
+        ]
+      }
+    },
+    "maths-applications-of-integrals_Q010": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "[scaled quadratic parabola | Area under] ∫ 3x^2 dx = x^3 over interval [0, 1] evaluates to 1.",
+        "hi": "[scaled quadratic parabola | Area under] ∫ 3x^2 dx = x^3 अंतराल [0, 1] का मान है 1."
+      },
+      "steps": {
+        "en": [
+          "[scaled quadratic parabola | Area under] ∫ 3x^2 dx = x^3 over interval [0, 1] evaluates to 1."
+        ],
+        "hi": [
+          "[scaled quadratic parabola | Area under] ∫ 3x^2 dx = x^3 अंतराल [0, 1] का मान है 1."
+        ]
+      }
+    },
+    "maths-applications-of-integrals_Q011": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "[linear ramp function | Area under] ∫ (2x+1) dx = x^2 + x over interval [0, 1] evaluates to 2.",
+        "hi": "[linear ramp function | Area under] ∫ (2x+1) dx = x^2 + x अंतराल [0, 1] का मान है 2."
+      },
+      "steps": {
+        "en": [
+          "[linear ramp function | Area under] ∫ (2x+1) dx = x^2 + x over interval [0, 1] evaluates to 2."
+        ],
+        "hi": [
+          "[linear ramp function | Area under] ∫ (2x+1) dx = x^2 + x अंतराल [0, 1] का मान है 2."
+        ]
+      }
+    },
+    "maths-applications-of-integrals_Q012": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "[shifted unit parabola | Area under] ∫ (x^2+1) dx = x^3/3 + x over interval [0, 1] evaluates to 4/3.",
+        "hi": "[shifted unit parabola | Area under] ∫ (x^2+1) dx = x^3/3 + x अंतराल [0, 1] का मान है 4/3."
+      },
+      "steps": {
+        "en": [
+          "[shifted unit parabola | Area under] ∫ (x^2+1) dx = x^3/3 + x over interval [0, 1] evaluates to 4/3."
+        ],
+        "hi": [
+          "[shifted unit parabola | Area under] ∫ (x^2+1) dx = x^3/3 + x अंतराल [0, 1] का मान है 4/3."
+        ]
+      }
+    },
+    "maths-applications-of-integrals_Q013": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "[depressed quadratic arc | Area under] ∫ (3x^2+2) dx = x^3 + 2x over interval [0, 1] evaluates to 3.",
+        "hi": "[depressed quadratic arc | Area under] ∫ (3x^2+2) dx = x^3 + 2x अंतराल [0, 1] का मान है 3."
+      },
+      "steps": {
+        "en": [
+          "[depressed quadratic arc | Area under] ∫ (3x^2+2) dx = x^3 + 2x over interval [0, 1] evaluates to 3."
+        ],
+        "hi": [
+          "[depressed quadratic arc | Area under] ∫ (3x^2+2) dx = x^3 + 2x अंतराल [0, 1] का मान है 3."
+        ]
+      }
+    },
+    "maths-applications-of-integrals_Q014": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "[monic trinomial parabola | Area under] ∫ (3x^2+2x+1) dx = x^3+x^2+x over interval [0, 1] evaluates to 3.",
+        "hi": "[monic trinomial parabola | Area under] ∫ (3x^2+2x+1) dx = x^3+x^2+x अंतराल [0, 1] का मान है 3."
+      },
+      "steps": {
+        "en": [
+          "[monic trinomial parabola | Area under] ∫ (3x^2+2x+1) dx = x^3+x^2+x over interval [0, 1] evaluates to 3."
+        ],
+        "hi": [
+          "[monic trinomial parabola | Area under] ∫ (3x^2+2x+1) dx = x^3+x^2+x अंतराल [0, 1] का मान है 3."
+        ]
+      }
+    },
+    "maths-applications-of-integrals_Q015": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "[cubic-linear polynomial | Area under] ∫ (4x^3+2x) dx = x^4 + x^2 over interval [0, 1] evaluates to 2.",
+        "hi": "[cubic-linear polynomial | Area under] ∫ (4x^3+2x) dx = x^4 + x^2 अंतराल [0, 1] का मान है 2."
+      },
+      "steps": {
+        "en": [
+          "[cubic-linear polynomial | Area under] ∫ (4x^3+2x) dx = x^4 + x^2 over interval [0, 1] evaluates to 2."
+        ],
+        "hi": [
+          "[cubic-linear polynomial | Area under] ∫ (4x^3+2x) dx = x^4 + x^2 अंतराल [0, 1] का मान है 2."
+        ]
+      }
+    },
+    "maths-applications-of-integrals_Q016": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "[halved parabola curve | Area under] ∫ (x^2/2) dx = x^3/6 over interval [0, 1] evaluates to 1/6.",
+        "hi": "[halved parabola curve | Area under] ∫ (x^2/2) dx = x^3/6 अंतराल [0, 1] का मान है 1/6."
+      },
+      "steps": {
+        "en": [
+          "[halved parabola curve | Area under] ∫ (x^2/2) dx = x^3/6 over interval [0, 1] evaluates to 1/6."
+        ],
+        "hi": [
+          "[halved parabola curve | Area under] ∫ (x^2/2) dx = x^3/6 अंतराल [0, 1] का मान है 1/6."
+        ]
+      }
+    },
+    "maths-applications-of-integrals_Q017": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "[fractional-slope line | Area under] ∫ (x/2+1) dx = x^2/4 + x over interval [0, 1] evaluates to 5/4.",
+        "hi": "[fractional-slope line | Area under] ∫ (x/2+1) dx = x^2/4 + x अंतराल [0, 1] का मान है 5/4."
+      },
+      "steps": {
+        "en": [
+          "[fractional-slope line | Area under] ∫ (x/2+1) dx = x^2/4 + x over interval [0, 1] evaluates to 5/4."
+        ],
+        "hi": [
+          "[fractional-slope line | Area under] ∫ (x/2+1) dx = x^2/4 + x अंतराल [0, 1] का मान है 5/4."
+        ]
+      }
+    },
+    "maths-applications-of-integrals_Q018": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "[absolute-value V-curve | Area under] ∫ |x| dx = x^2/2 over interval [0, 1] evaluates to 1/2.",
+        "hi": "[absolute-value V-curve | Area under] ∫ |x| dx = x^2/2 अंतराल [0, 1] का मान है 1/2."
+      },
+      "steps": {
+        "en": [
+          "[absolute-value V-curve | Area under] ∫ |x| dx = x^2/2 over interval [0, 1] evaluates to 1/2."
+        ],
+        "hi": [
+          "[absolute-value V-curve | Area under] ∫ |x| dx = x^2/2 अंतराल [0, 1] का मान है 1/2."
+        ]
+      }
+    },
+    "maths-applications-of-integrals_Q019": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "[shifted modulus curve | Area under] ∫ |x-1| dx over interval [0, 1] evaluates to 1/2.",
+        "hi": "[shifted modulus curve | Area under] ∫ |x-1| dx अंतराल [0, 1] का मान है 1/2."
+      },
+      "steps": {
+        "en": [
+          "[shifted modulus curve | Area under] ∫ |x-1| dx over interval [0, 1] evaluates to 1/2."
+        ],
+        "hi": [
+          "[shifted modulus curve | Area under] ∫ |x-1| dx अंतराल [0, 1] का मान है 1/2."
+        ]
+      }
+    },
+    "maths-applications-of-integrals_Q020": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "[upper-parabolic arch | Area under] ∫ (10-x^2) dx = 10x - x^3/3 over interval [0, 1] evaluates to 29/3.",
+        "hi": "[upper-parabolic arch | Area under] ∫ (10-x^2) dx = 10x - x^3/3 अंतराल [0, 1] का मान है 29/3."
+      },
+      "steps": {
+        "en": [
+          "[upper-parabolic arch | Area under] ∫ (10-x^2) dx = 10x - x^3/3 over interval [0, 1] evaluates to 29/3."
+        ],
+        "hi": [
+          "[upper-parabolic arch | Area under] ∫ (10-x^2) dx = 10x - x^3/3 अंतराल [0, 1] का मान है 29/3."
+        ]
+      }
+    },
+    "maths-applications-of-integrals_Q021": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "[factored quadratic arch | Area under] ∫ (x^2+2x) dx = x^3/3 + x^2 over interval [0, 1] evaluates to 4/3.",
+        "hi": "[factored quadratic arch | Area under] ∫ (x^2+2x) dx = x^3/3 + x^2 अंतराल [0, 1] का मान है 4/3."
+      },
+      "steps": {
+        "en": [
+          "[factored quadratic arch | Area under] ∫ (x^2+2x) dx = x^3/3 + x^2 over interval [0, 1] evaluates to 4/3."
+        ],
+        "hi": [
+          "[factored quadratic arch | Area under] ∫ (x^2+2x) dx = x^3/3 + x^2 अंतराल [0, 1] का मान है 4/3."
+        ]
+      }
+    },
+    "maths-applications-of-integrals_Q022": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "[shifted-square parabola | Area under] ∫ (x+1)^2 dx = (x+1)^3/3 over interval [0, 1] evaluates to 7/3.",
+        "hi": "[shifted-square parabola | Area under] ∫ (x+1)^2 dx = (x+1)^3/3 अंतराल [0, 1] का मान है 7/3."
+      },
+      "steps": {
+        "en": [
+          "[shifted-square parabola | Area under] ∫ (x+1)^2 dx = (x+1)^3/3 over interval [0, 1] evaluates to 7/3."
+        ],
+        "hi": [
+          "[shifted-square parabola | Area under] ∫ (x+1)^2 dx = (x+1)^3/3 अंतराल [0, 1] का मान है 7/3."
+        ]
+      }
+    },
+    "maths-applications-of-integrals_Q023": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "[quartic-quadratic blend | Area under] ∫ (5x^4+3x^2) dx = x^5 + x^3 over interval [0, 1] evaluates to 2.",
+        "hi": "[quartic-quadratic blend | Area under] ∫ (5x^4+3x^2) dx = x^5 + x^3 अंतराल [0, 1] का मान है 2."
+      },
+      "steps": {
+        "en": [
+          "[quartic-quadratic blend | Area under] ∫ (5x^4+3x^2) dx = x^5 + x^3 over interval [0, 1] evaluates to 2."
+        ],
+        "hi": [
+          "[quartic-quadratic blend | Area under] ∫ (5x^4+3x^2) dx = x^5 + x^3 अंतराल [0, 1] का मान है 2."
+        ]
+      }
+    },
+    "maths-applications-of-integrals_Q024": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "[pure cubic-plus-linear | Area under] ∫ (x^3+2x) dx = x^4/4 + x^2 over interval [0, 1] evaluates to 5/4.",
+        "hi": "[pure cubic-plus-linear | Area under] ∫ (x^3+2x) dx = x^4/4 + x^2 अंतराल [0, 1] का मान है 5/4."
+      },
+      "steps": {
+        "en": [
+          "[pure cubic-plus-linear | Area under] ∫ (x^3+2x) dx = x^4/4 + x^2 over interval [0, 1] evaluates to 5/4."
+        ],
+        "hi": [
+          "[pure cubic-plus-linear | Area under] ∫ (x^3+2x) dx = x^4/4 + x^2 अंतराल [0, 1] का मान है 5/4."
+        ]
+      }
+    },
+    "maths-applications-of-integrals_Q025": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "[pure cubic-square-linear | Area under] ∫ (x^3+x^2+x) dx over interval [0, 1] evaluates to 13/12.",
+        "hi": "[pure cubic-square-linear | Area under] ∫ (x^3+x^2+x) dx अंतराल [0, 1] का मान है 13/12."
+      },
+      "steps": {
+        "en": [
+          "[pure cubic-square-linear | Area under] ∫ (x^3+x^2+x) dx over interval [0, 1] evaluates to 13/12."
+        ],
+        "hi": [
+          "[pure cubic-square-linear | Area under] ∫ (x^3+x^2+x) dx अंतराल [0, 1] का मान है 13/12."
+        ]
+      }
+    },
+    "maths-applications-of-integrals_Q026": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "[subtracted-linear cubic | Area under] ∫ (2x^3-x) dx = x^4/2 - x^2/2 over interval [0, 1] evaluates to 0.",
+        "hi": "[subtracted-linear cubic | Area under] ∫ (2x^3-x) dx = x^4/2 - x^2/2 अंतराल [0, 1] का मान है 0."
+      },
+      "steps": {
+        "en": [
+          "[subtracted-linear cubic | Area under] ∫ (2x^3-x) dx = x^4/2 - x^2/2 over interval [0, 1] evaluates to 0."
+        ],
+        "hi": [
+          "[subtracted-linear cubic | Area under] ∫ (2x^3-x) dx = x^4/2 - x^2/2 अंतराल [0, 1] का मान है 0."
+        ]
+      }
+    },
+    "maths-applications-of-integrals_Q027": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "[factored-root quadratic | Area under] ∫ (x^2+3x+2) dx over interval [0, 1] evaluates to 23/6.",
+        "hi": "[factored-root quadratic | Area under] ∫ (x^2+3x+2) dx अंतराल [0, 1] का मान है 23/6."
+      },
+      "steps": {
+        "en": [
+          "[factored-root quadratic | Area under] ∫ (x^2+3x+2) dx over interval [0, 1] evaluates to 23/6."
+        ],
+        "hi": [
+          "[factored-root quadratic | Area under] ∫ (x^2+3x+2) dx अंतराल [0, 1] का मान है 23/6."
+        ]
+      }
+    },
+    "maths-applications-of-integrals_Q028": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "[complete quadratic trinomial | Area under] ∫ (x^2+x+1) dx over interval [0, 1] evaluates to 11/6.",
+        "hi": "[complete quadratic trinomial | Area under] ∫ (x^2+x+1) dx अंतराल [0, 1] का मान है 11/6."
+      },
+      "steps": {
+        "en": [
+          "[complete quadratic trinomial | Area under] ∫ (x^2+x+1) dx over interval [0, 1] evaluates to 11/6."
+        ],
+        "hi": [
+          "[complete quadratic trinomial | Area under] ∫ (x^2+x+1) dx अंतराल [0, 1] का मान है 11/6."
+        ]
+      }
+    },
+    "maths-applications-of-integrals_Q029": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "[factored even parabola | Area under] ∫ 2(x^2+1) dx over interval [0, 1] evaluates to 8/3.",
+        "hi": "[factored even parabola | Area under] ∫ 2(x^2+1) dx अंतराल [0, 1] का मान है 8/3."
+      },
+      "steps": {
+        "en": [
+          "[factored even parabola | Area under] ∫ 2(x^2+1) dx over interval [0, 1] evaluates to 8/3."
+        ],
+        "hi": [
+          "[factored even parabola | Area under] ∫ 2(x^2+1) dx अंतराल [0, 1] का मान है 8/3."
+        ]
+      }
+    },
+    "maths-applications-of-integrals_Q030": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "[offset cubic quotient | Area under] ∫ (x^3/4+1) dx = x^4/16 + x over interval [0, 1] evaluates to 17/16.",
+        "hi": "[offset cubic quotient | Area under] ∫ (x^3/4+1) dx = x^4/16 + x अंतराल [0, 1] का मान है 17/16."
+      },
+      "steps": {
+        "en": [
+          "[offset cubic quotient | Area under] ∫ (x^3/4+1) dx = x^4/16 + x over interval [0, 1] evaluates to 17/16."
+        ],
+        "hi": [
+          "[offset cubic quotient | Area under] ∫ (x^3/4+1) dx = x^4/16 + x अंतराल [0, 1] का मान है 17/16."
+        ]
+      }
+    },
+    "maths-applications-of-integrals_Q031": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "[squared affine binomial | Area under] ∫ (2x+1)^2 dx = (2x+1)^3/6 over interval [0, 1] evaluates to 13/3.",
+        "hi": "[squared affine binomial | Area under] ∫ (2x+1)^2 dx = (2x+1)^3/6 अंतराल [0, 1] का मान है 13/3."
+      },
+      "steps": {
+        "en": [
+          "[squared affine binomial | Area under] ∫ (2x+1)^2 dx = (2x+1)^3/6 over interval [0, 1] evaluates to 13/3."
+        ],
+        "hi": [
+          "[squared affine binomial | Area under] ∫ (2x+1)^2 dx = (2x+1)^3/6 अंतराल [0, 1] का मान है 13/3."
+        ]
+      }
+    },
+    "maths-applications-of-integrals_Q032": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "[cubic-product curve | Area under] ∫ (x^3+x^2) dx over interval [0, 1] evaluates to 7/12.",
+        "hi": "[cubic-product curve | Area under] ∫ (x^3+x^2) dx अंतराल [0, 1] का मान है 7/12."
+      },
+      "steps": {
+        "en": [
+          "[cubic-product curve | Area under] ∫ (x^3+x^2) dx over interval [0, 1] evaluates to 7/12."
+        ],
+        "hi": [
+          "[cubic-product curve | Area under] ∫ (x^3+x^2) dx अंतराल [0, 1] का मान है 7/12."
+        ]
+      }
+    },
+    "maths-applications-of-integrals_Q033": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "[offset cubic power | Area under] ∫ [(x+1)^3-1] dx over interval [0, 1] evaluates to 11/4.",
+        "hi": "[offset cubic power | Area under] ∫ [(x+1)^3-1] dx अंतराल [0, 1] का मान है 11/4."
+      },
+      "steps": {
+        "en": [
+          "[offset cubic power | Area under] ∫ [(x+1)^3-1] dx over interval [0, 1] evaluates to 11/4."
+        ],
+        "hi": [
+          "[offset cubic power | Area under] ∫ [(x+1)^3-1] dx अंतराल [0, 1] का मान है 11/4."
+        ]
+      }
+    },
+    "maths-applications-of-integrals_Q034": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "[reversed quadratic sum | Area under] ∫ (3x+x^2) dx over interval [0, 1] evaluates to 11/6.",
+        "hi": "[reversed quadratic sum | Area under] ∫ (3x+x^2) dx अंतराल [0, 1] का मान है 11/6."
+      },
+      "steps": {
+        "en": [
+          "[reversed quadratic sum | Area under] ∫ (3x+x^2) dx over interval [0, 1] evaluates to 11/6."
+        ],
+        "hi": [
+          "[reversed quadratic sum | Area under] ∫ (3x+x^2) dx अंतराल [0, 1] का मान है 11/6."
+        ]
+      }
+    },
+    "maths-applications-of-integrals_Q035": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "[ascending trinomial | Area under] ∫ (2+x+x^2) dx over interval [0, 1] evaluates to 17/6.",
+        "hi": "[ascending trinomial | Area under] ∫ (2+x+x^2) dx अंतराल [0, 1] का मान है 17/6."
+      },
+      "steps": {
+        "en": [
+          "[ascending trinomial | Area under] ∫ (2+x+x^2) dx over interval [0, 1] evaluates to 17/6."
+        ],
+        "hi": [
+          "[ascending trinomial | Area under] ∫ (2+x+x^2) dx अंतराल [0, 1] का मान है 17/6."
+        ]
+      }
+    },
+    "maths-applications-of-integrals_Q036": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "[concave-down parabola | Area under] ∫ (4x-x^2) dx = 2x^2 - x^3/3 over interval [0, 1] evaluates to 5/3.",
+        "hi": "[concave-down parabola | Area under] ∫ (4x-x^2) dx = 2x^2 - x^3/3 अंतराल [0, 1] का मान है 5/3."
+      },
+      "steps": {
+        "en": [
+          "[concave-down parabola | Area under] ∫ (4x-x^2) dx = 2x^2 - x^3/3 over interval [0, 1] evaluates to 5/3."
+        ],
+        "hi": [
+          "[concave-down parabola | Area under] ∫ (4x-x^2) dx = 2x^2 - x^3/3 अंतराल [0, 1] का मान है 5/3."
+        ]
+      }
+    },
+    "maths-applications-of-integrals_Q037": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "[factored concave arch | Area under] ∫ (4x-x^2) dx = 2x^2 - x^3/3 over interval [0, 1] evaluates to 5/3.",
+        "hi": "[factored concave arch | Area under] ∫ (4x-x^2) dx = 2x^2 - x^3/3 अंतराल [0, 1] का मान है 5/3."
+      },
+      "steps": {
+        "en": [
+          "[factored concave arch | Area under] ∫ (4x-x^2) dx = 2x^2 - x^3/3 over interval [0, 1] evaluates to 5/3."
+        ],
+        "hi": [
+          "[factored concave arch | Area under] ∫ (4x-x^2) dx = 2x^2 - x^3/3 अंतराल [0, 1] का मान है 5/3."
+        ]
+      }
+    },
+    "maths-applications-of-integrals_Q038": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "[quartic perfect square | Area under] ∫ (1+x^2)^2 dx over interval [0, 1] evaluates to 28/15.",
+        "hi": "[quartic perfect square | Area under] ∫ (1+x^2)^2 dx अंतराल [0, 1] का मान है 28/15."
+      },
+      "steps": {
+        "en": [
+          "[quartic perfect square | Area under] ∫ (1+x^2)^2 dx over interval [0, 1] evaluates to 28/15."
+        ],
+        "hi": [
+          "[quartic perfect square | Area under] ∫ (1+x^2)^2 dx अंतराल [0, 1] का मान है 28/15."
+        ]
+      }
+    },
+    "maths-applications-of-integrals_Q039": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "[monic square parabola | Region bounded by] ∫ x^2 dx = x^3/3 over bounds x=1 to x=2 evaluates to 7/3.",
+        "hi": "[monic square parabola | Region bounded by] ∫ x^2 dx = x^3/3 सीमाओं x=1 से x=2 का मान है 7/3."
+      },
+      "steps": {
+        "en": [
+          "[monic square parabola | Region bounded by] ∫ x^2 dx = x^3/3 over bounds x=1 to x=2 evaluates to 7/3."
+        ],
+        "hi": [
+          "[monic square parabola | Region bounded by] ∫ x^2 dx = x^3/3 सीमाओं x=1 से x=2 का मान है 7/3."
+        ]
+      }
+    },
+    "maths-applications-of-integrals_Q040": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "[scaled quadratic parabola | Region bounded by] ∫ 3x^2 dx = x^3 over bounds x=1 to x=2 evaluates to 7.",
+        "hi": "[scaled quadratic parabola | Region bounded by] ∫ 3x^2 dx = x^3 सीमाओं x=1 से x=2 का मान है 7."
+      },
+      "steps": {
+        "en": [
+          "[scaled quadratic parabola | Region bounded by] ∫ 3x^2 dx = x^3 over bounds x=1 to x=2 evaluates to 7."
+        ],
+        "hi": [
+          "[scaled quadratic parabola | Region bounded by] ∫ 3x^2 dx = x^3 सीमाओं x=1 से x=2 का मान है 7."
+        ]
+      }
+    },
+    "maths-applications-of-integrals_Q041": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "[linear ramp function | Region bounded by] ∫ (2x+1) dx = x^2 + x over bounds x=1 to x=2 evaluates to 4.",
+        "hi": "[linear ramp function | Region bounded by] ∫ (2x+1) dx = x^2 + x सीमाओं x=1 से x=2 का मान है 4."
+      },
+      "steps": {
+        "en": [
+          "[linear ramp function | Region bounded by] ∫ (2x+1) dx = x^2 + x over bounds x=1 to x=2 evaluates to 4."
+        ],
+        "hi": [
+          "[linear ramp function | Region bounded by] ∫ (2x+1) dx = x^2 + x सीमाओं x=1 से x=2 का मान है 4."
+        ]
+      }
+    },
+    "maths-applications-of-integrals_Q042": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "[shifted unit parabola | Region bounded by] ∫ (x^2+1) dx = x^3/3 + x over bounds x=1 to x=2 evaluates to 10/3.",
+        "hi": "[shifted unit parabola | Region bounded by] ∫ (x^2+1) dx = x^3/3 + x सीमाओं x=1 से x=2 का मान है 10/3."
+      },
+      "steps": {
+        "en": [
+          "[shifted unit parabola | Region bounded by] ∫ (x^2+1) dx = x^3/3 + x over bounds x=1 to x=2 evaluates to 10/3."
+        ],
+        "hi": [
+          "[shifted unit parabola | Region bounded by] ∫ (x^2+1) dx = x^3/3 + x सीमाओं x=1 से x=2 का मान है 10/3."
+        ]
+      }
+    },
+    "maths-applications-of-integrals_Q043": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "[depressed quadratic arc | Region bounded by] ∫ (3x^2+2) dx = x^3 + 2x over bounds x=1 to x=2 evaluates to 9.",
+        "hi": "[depressed quadratic arc | Region bounded by] ∫ (3x^2+2) dx = x^3 + 2x सीमाओं x=1 से x=2 का मान है 9."
+      },
+      "steps": {
+        "en": [
+          "[depressed quadratic arc | Region bounded by] ∫ (3x^2+2) dx = x^3 + 2x over bounds x=1 to x=2 evaluates to 9."
+        ],
+        "hi": [
+          "[depressed quadratic arc | Region bounded by] ∫ (3x^2+2) dx = x^3 + 2x सीमाओं x=1 से x=2 का मान है 9."
+        ]
+      }
+    },
+    "maths-applications-of-integrals_Q044": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "[monic trinomial parabola | Region bounded by] ∫ (3x^2+2x+1) dx = x^3+x^2+x over bounds x=1 to x=2 evaluates to 11.",
+        "hi": "[monic trinomial parabola | Region bounded by] ∫ (3x^2+2x+1) dx = x^3+x^2+x सीमाओं x=1 से x=2 का मान है 11."
+      },
+      "steps": {
+        "en": [
+          "[monic trinomial parabola | Region bounded by] ∫ (3x^2+2x+1) dx = x^3+x^2+x over bounds x=1 to x=2 evaluates to 11."
+        ],
+        "hi": [
+          "[monic trinomial parabola | Region bounded by] ∫ (3x^2+2x+1) dx = x^3+x^2+x सीमाओं x=1 से x=2 का मान है 11."
+        ]
+      }
+    },
+    "maths-applications-of-integrals_Q045": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "[cubic-linear polynomial | Region bounded by] ∫ (4x^3+2x) dx = x^4 + x^2 over bounds x=1 to x=2 evaluates to 18.",
+        "hi": "[cubic-linear polynomial | Region bounded by] ∫ (4x^3+2x) dx = x^4 + x^2 सीमाओं x=1 से x=2 का मान है 18."
+      },
+      "steps": {
+        "en": [
+          "[cubic-linear polynomial | Region bounded by] ∫ (4x^3+2x) dx = x^4 + x^2 over bounds x=1 to x=2 evaluates to 18."
+        ],
+        "hi": [
+          "[cubic-linear polynomial | Region bounded by] ∫ (4x^3+2x) dx = x^4 + x^2 सीमाओं x=1 से x=2 का मान है 18."
+        ]
+      }
+    },
+    "maths-applications-of-integrals_Q046": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "[halved parabola curve | Region bounded by] ∫ (x^2/2) dx = x^3/6 over bounds x=1 to x=2 evaluates to 7/6.",
+        "hi": "[halved parabola curve | Region bounded by] ∫ (x^2/2) dx = x^3/6 सीमाओं x=1 से x=2 का मान है 7/6."
+      },
+      "steps": {
+        "en": [
+          "[halved parabola curve | Region bounded by] ∫ (x^2/2) dx = x^3/6 over bounds x=1 to x=2 evaluates to 7/6."
+        ],
+        "hi": [
+          "[halved parabola curve | Region bounded by] ∫ (x^2/2) dx = x^3/6 सीमाओं x=1 से x=2 का मान है 7/6."
+        ]
+      }
+    },
+    "maths-applications-of-integrals_Q047": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "[fractional-slope line | Region bounded by] ∫ (x/2+1) dx = x^2/4 + x over bounds x=1 to x=2 evaluates to 7/4.",
+        "hi": "[fractional-slope line | Region bounded by] ∫ (x/2+1) dx = x^2/4 + x सीमाओं x=1 से x=2 का मान है 7/4."
+      },
+      "steps": {
+        "en": [
+          "[fractional-slope line | Region bounded by] ∫ (x/2+1) dx = x^2/4 + x over bounds x=1 to x=2 evaluates to 7/4."
+        ],
+        "hi": [
+          "[fractional-slope line | Region bounded by] ∫ (x/2+1) dx = x^2/4 + x सीमाओं x=1 से x=2 का मान है 7/4."
+        ]
+      }
+    },
+    "maths-applications-of-integrals_Q048": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "[reciprocal-square hyperbola | Region bounded by] ∫ 12/x^2 dx = -12/x over bounds x=1 to x=2 evaluates to 6.",
+        "hi": "[reciprocal-square hyperbola | Region bounded by] ∫ 12/x^2 dx = -12/x सीमाओं x=1 से x=2 का मान है 6."
+      },
+      "steps": {
+        "en": [
+          "[reciprocal-square hyperbola | Region bounded by] ∫ 12/x^2 dx = -12/x over bounds x=1 to x=2 evaluates to 6."
+        ],
+        "hi": [
+          "[reciprocal-square hyperbola | Region bounded by] ∫ 12/x^2 dx = -12/x सीमाओं x=1 से x=2 का मान है 6."
+        ]
+      }
+    },
+    "maths-applications-of-integrals_Q049": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "[absolute-value V-curve | Region bounded by] ∫ |x| dx = x^2/2 over bounds x=1 to x=2 evaluates to 3/2.",
+        "hi": "[absolute-value V-curve | Region bounded by] ∫ |x| dx = x^2/2 सीमाओं x=1 से x=2 का मान है 3/2."
+      },
+      "steps": {
+        "en": [
+          "[absolute-value V-curve | Region bounded by] ∫ |x| dx = x^2/2 over bounds x=1 to x=2 evaluates to 3/2."
+        ],
+        "hi": [
+          "[absolute-value V-curve | Region bounded by] ∫ |x| dx = x^2/2 सीमाओं x=1 से x=2 का मान है 3/2."
+        ]
+      }
+    },
+    "maths-applications-of-integrals_Q050": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "[shifted modulus curve | Region bounded by] ∫ |x-1| dx over bounds x=1 to x=2 evaluates to 1/2.",
+        "hi": "[shifted modulus curve | Region bounded by] ∫ |x-1| dx सीमाओं x=1 से x=2 का मान है 1/2."
+      },
+      "steps": {
+        "en": [
+          "[shifted modulus curve | Region bounded by] ∫ |x-1| dx over bounds x=1 to x=2 evaluates to 1/2."
+        ],
+        "hi": [
+          "[shifted modulus curve | Region bounded by] ∫ |x-1| dx सीमाओं x=1 से x=2 का मान है 1/2."
+        ]
+      }
+    },
+    "maths-applications-of-integrals_Q051": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "[upper-parabolic arch | Region bounded by] ∫ (10-x^2) dx = 10x - x^3/3 over bounds x=1 to x=2 evaluates to 23/3.",
+        "hi": "[upper-parabolic arch | Region bounded by] ∫ (10-x^2) dx = 10x - x^3/3 सीमाओं x=1 से x=2 का मान है 23/3."
+      },
+      "steps": {
+        "en": [
+          "[upper-parabolic arch | Region bounded by] ∫ (10-x^2) dx = 10x - x^3/3 over bounds x=1 to x=2 evaluates to 23/3."
+        ],
+        "hi": [
+          "[upper-parabolic arch | Region bounded by] ∫ (10-x^2) dx = 10x - x^3/3 सीमाओं x=1 से x=2 का मान है 23/3."
+        ]
+      }
+    },
+    "maths-applications-of-integrals_Q052": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "[factored quadratic arch | Region bounded by] ∫ (x^2+2x) dx = x^3/3 + x^2 over bounds x=1 to x=2 evaluates to 16/3.",
+        "hi": "[factored quadratic arch | Region bounded by] ∫ (x^2+2x) dx = x^3/3 + x^2 सीमाओं x=1 से x=2 का मान है 16/3."
+      },
+      "steps": {
+        "en": [
+          "[factored quadratic arch | Region bounded by] ∫ (x^2+2x) dx = x^3/3 + x^2 over bounds x=1 to x=2 evaluates to 16/3."
+        ],
+        "hi": [
+          "[factored quadratic arch | Region bounded by] ∫ (x^2+2x) dx = x^3/3 + x^2 सीमाओं x=1 से x=2 का मान है 16/3."
+        ]
+      }
+    },
+    "maths-applications-of-integrals_Q053": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "[shifted-square parabola | Region bounded by] ∫ (x+1)^2 dx = (x+1)^3/3 over bounds x=1 to x=2 evaluates to 19/3.",
+        "hi": "[shifted-square parabola | Region bounded by] ∫ (x+1)^2 dx = (x+1)^3/3 सीमाओं x=1 से x=2 का मान है 19/3."
+      },
+      "steps": {
+        "en": [
+          "[shifted-square parabola | Region bounded by] ∫ (x+1)^2 dx = (x+1)^3/3 over bounds x=1 to x=2 evaluates to 19/3."
+        ],
+        "hi": [
+          "[shifted-square parabola | Region bounded by] ∫ (x+1)^2 dx = (x+1)^3/3 सीमाओं x=1 से x=2 का मान है 19/3."
+        ]
+      }
+    },
+    "maths-applications-of-integrals_Q054": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "[quartic-quadratic blend | Region bounded by] ∫ (5x^4+3x^2) dx = x^5 + x^3 over bounds x=1 to x=2 evaluates to 38.",
+        "hi": "[quartic-quadratic blend | Region bounded by] ∫ (5x^4+3x^2) dx = x^5 + x^3 सीमाओं x=1 से x=2 का मान है 38."
+      },
+      "steps": {
+        "en": [
+          "[quartic-quadratic blend | Region bounded by] ∫ (5x^4+3x^2) dx = x^5 + x^3 over bounds x=1 to x=2 evaluates to 38."
+        ],
+        "hi": [
+          "[quartic-quadratic blend | Region bounded by] ∫ (5x^4+3x^2) dx = x^5 + x^3 सीमाओं x=1 से x=2 का मान है 38."
+        ]
+      }
+    },
+    "maths-applications-of-integrals_Q055": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "[pure cubic-plus-linear | Region bounded by] ∫ (x^3+2x) dx = x^4/4 + x^2 over bounds x=1 to x=2 evaluates to 27/4.",
+        "hi": "[pure cubic-plus-linear | Region bounded by] ∫ (x^3+2x) dx = x^4/4 + x^2 सीमाओं x=1 से x=2 का मान है 27/4."
+      },
+      "steps": {
+        "en": [
+          "[pure cubic-plus-linear | Region bounded by] ∫ (x^3+2x) dx = x^4/4 + x^2 over bounds x=1 to x=2 evaluates to 27/4."
+        ],
+        "hi": [
+          "[pure cubic-plus-linear | Region bounded by] ∫ (x^3+2x) dx = x^4/4 + x^2 सीमाओं x=1 से x=2 का मान है 27/4."
+        ]
+      }
+    },
+    "maths-applications-of-integrals_Q056": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "[subtracted-linear cubic | Region bounded by] ∫ (2x^3-x) dx = x^4/2 - x^2/2 over bounds x=1 to x=2 evaluates to 6.",
+        "hi": "[subtracted-linear cubic | Region bounded by] ∫ (2x^3-x) dx = x^4/2 - x^2/2 सीमाओं x=1 से x=2 का मान है 6."
+      },
+      "steps": {
+        "en": [
+          "[subtracted-linear cubic | Region bounded by] ∫ (2x^3-x) dx = x^4/2 - x^2/2 over bounds x=1 to x=2 evaluates to 6."
+        ],
+        "hi": [
+          "[subtracted-linear cubic | Region bounded by] ∫ (2x^3-x) dx = x^4/2 - x^2/2 सीमाओं x=1 से x=2 का मान है 6."
+        ]
+      }
+    },
+    "maths-applications-of-integrals_Q057": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "[factored-root quadratic | Region bounded by] ∫ (x^2+3x+2) dx over bounds x=1 to x=2 evaluates to 53/6.",
+        "hi": "[factored-root quadratic | Region bounded by] ∫ (x^2+3x+2) dx सीमाओं x=1 से x=2 का मान है 53/6."
+      },
+      "steps": {
+        "en": [
+          "[factored-root quadratic | Region bounded by] ∫ (x^2+3x+2) dx over bounds x=1 to x=2 evaluates to 53/6."
+        ],
+        "hi": [
+          "[factored-root quadratic | Region bounded by] ∫ (x^2+3x+2) dx सीमाओं x=1 से x=2 का मान है 53/6."
+        ]
+      }
+    },
+    "maths-applications-of-integrals_Q058": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "[complete quadratic trinomial | Region bounded by] ∫ (x^2+x+1) dx over bounds x=1 to x=2 evaluates to 29/6.",
+        "hi": "[complete quadratic trinomial | Region bounded by] ∫ (x^2+x+1) dx सीमाओं x=1 से x=2 का मान है 29/6."
+      },
+      "steps": {
+        "en": [
+          "[complete quadratic trinomial | Region bounded by] ∫ (x^2+x+1) dx over bounds x=1 to x=2 evaluates to 29/6."
+        ],
+        "hi": [
+          "[complete quadratic trinomial | Region bounded by] ∫ (x^2+x+1) dx सीमाओं x=1 से x=2 का मान है 29/6."
+        ]
+      }
+    },
+    "maths-applications-of-integrals_Q059": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "[factored even parabola | Region bounded by] ∫ 2(x^2+1) dx over bounds x=1 to x=2 evaluates to 20/3.",
+        "hi": "[factored even parabola | Region bounded by] ∫ 2(x^2+1) dx सीमाओं x=1 से x=2 का मान है 20/3."
+      },
+      "steps": {
+        "en": [
+          "[factored even parabola | Region bounded by] ∫ 2(x^2+1) dx over bounds x=1 to x=2 evaluates to 20/3."
+        ],
+        "hi": [
+          "[factored even parabola | Region bounded by] ∫ 2(x^2+1) dx सीमाओं x=1 से x=2 का मान है 20/3."
+        ]
+      }
+    },
+    "maths-applications-of-integrals_Q060": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "[offset cubic quotient | Region bounded by] ∫ (x^3/4+1) dx = x^4/16 + x over bounds x=1 to x=2 evaluates to 31/16.",
+        "hi": "[offset cubic quotient | Region bounded by] ∫ (x^3/4+1) dx = x^4/16 + x सीमाओं x=1 से x=2 का मान है 31/16."
+      },
+      "steps": {
+        "en": [
+          "[offset cubic quotient | Region bounded by] ∫ (x^3/4+1) dx = x^4/16 + x over bounds x=1 to x=2 evaluates to 31/16."
+        ],
+        "hi": [
+          "[offset cubic quotient | Region bounded by] ∫ (x^3/4+1) dx = x^4/16 + x सीमाओं x=1 से x=2 का मान है 31/16."
+        ]
+      }
+    },
+    "maths-applications-of-integrals_Q061": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "[squared affine binomial | Region bounded by] ∫ (2x+1)^2 dx = (2x+1)^3/6 over bounds x=1 to x=2 evaluates to 49/3.",
+        "hi": "[squared affine binomial | Region bounded by] ∫ (2x+1)^2 dx = (2x+1)^3/6 सीमाओं x=1 से x=2 का मान है 49/3."
+      },
+      "steps": {
+        "en": [
+          "[squared affine binomial | Region bounded by] ∫ (2x+1)^2 dx = (2x+1)^3/6 over bounds x=1 to x=2 evaluates to 49/3."
+        ],
+        "hi": [
+          "[squared affine binomial | Region bounded by] ∫ (2x+1)^2 dx = (2x+1)^3/6 सीमाओं x=1 से x=2 का मान है 49/3."
+        ]
+      }
+    },
+    "maths-applications-of-integrals_Q062": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "[cubic-product curve | Region bounded by] ∫ (x^3+x^2) dx over bounds x=1 to x=2 evaluates to 73/12.",
+        "hi": "[cubic-product curve | Region bounded by] ∫ (x^3+x^2) dx सीमाओं x=1 से x=2 का मान है 73/12."
+      },
+      "steps": {
+        "en": [
+          "[cubic-product curve | Region bounded by] ∫ (x^3+x^2) dx over bounds x=1 to x=2 evaluates to 73/12."
+        ],
+        "hi": [
+          "[cubic-product curve | Region bounded by] ∫ (x^3+x^2) dx सीमाओं x=1 से x=2 का मान है 73/12."
+        ]
+      }
+    },
+    "maths-applications-of-integrals_Q063": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "[offset cubic power | Region bounded by] ∫ [(x+1)^3-1] dx over bounds x=1 to x=2 evaluates to 61/4.",
+        "hi": "[offset cubic power | Region bounded by] ∫ [(x+1)^3-1] dx सीमाओं x=1 से x=2 का मान है 61/4."
+      },
+      "steps": {
+        "en": [
+          "[offset cubic power | Region bounded by] ∫ [(x+1)^3-1] dx over bounds x=1 to x=2 evaluates to 61/4."
+        ],
+        "hi": [
+          "[offset cubic power | Region bounded by] ∫ [(x+1)^3-1] dx सीमाओं x=1 से x=2 का मान है 61/4."
+        ]
+      }
+    },
+    "maths-applications-of-integrals_Q064": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "[reversed quadratic sum | Region bounded by] ∫ (3x+x^2) dx over bounds x=1 to x=2 evaluates to 41/6.",
+        "hi": "[reversed quadratic sum | Region bounded by] ∫ (3x+x^2) dx सीमाओं x=1 से x=2 का मान है 41/6."
+      },
+      "steps": {
+        "en": [
+          "[reversed quadratic sum | Region bounded by] ∫ (3x+x^2) dx over bounds x=1 to x=2 evaluates to 41/6."
+        ],
+        "hi": [
+          "[reversed quadratic sum | Region bounded by] ∫ (3x+x^2) dx सीमाओं x=1 से x=2 का मान है 41/6."
+        ]
+      }
+    },
+    "maths-applications-of-integrals_Q065": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "[ascending trinomial | Region bounded by] ∫ (2+x+x^2) dx over bounds x=1 to x=2 evaluates to 35/6.",
+        "hi": "[ascending trinomial | Region bounded by] ∫ (2+x+x^2) dx सीमाओं x=1 से x=2 का मान है 35/6."
+      },
+      "steps": {
+        "en": [
+          "[ascending trinomial | Region bounded by] ∫ (2+x+x^2) dx over bounds x=1 to x=2 evaluates to 35/6."
+        ],
+        "hi": [
+          "[ascending trinomial | Region bounded by] ∫ (2+x+x^2) dx सीमाओं x=1 से x=2 का मान है 35/6."
+        ]
+      }
+    },
+    "maths-applications-of-integrals_Q066": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "[concave-down parabola | Region bounded by] ∫ (4x-x^2) dx = 2x^2 - x^3/3 over bounds x=1 to x=2 evaluates to 11/3.",
+        "hi": "[concave-down parabola | Region bounded by] ∫ (4x-x^2) dx = 2x^2 - x^3/3 सीमाओं x=1 से x=2 का मान है 11/3."
+      },
+      "steps": {
+        "en": [
+          "[concave-down parabola | Region bounded by] ∫ (4x-x^2) dx = 2x^2 - x^3/3 over bounds x=1 to x=2 evaluates to 11/3."
+        ],
+        "hi": [
+          "[concave-down parabola | Region bounded by] ∫ (4x-x^2) dx = 2x^2 - x^3/3 सीमाओं x=1 से x=2 का मान है 11/3."
+        ]
+      }
+    },
+    "maths-applications-of-integrals_Q067": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "[factored concave arch | Region bounded by] ∫ (4x-x^2) dx = 2x^2 - x^3/3 over bounds x=1 to x=2 evaluates to 11/3.",
+        "hi": "[factored concave arch | Region bounded by] ∫ (4x-x^2) dx = 2x^2 - x^3/3 सीमाओं x=1 से x=2 का मान है 11/3."
+      },
+      "steps": {
+        "en": [
+          "[factored concave arch | Region bounded by] ∫ (4x-x^2) dx = 2x^2 - x^3/3 over bounds x=1 to x=2 evaluates to 11/3."
+        ],
+        "hi": [
+          "[factored concave arch | Region bounded by] ∫ (4x-x^2) dx = 2x^2 - x^3/3 सीमाओं x=1 से x=2 का मान है 11/3."
+        ]
+      }
+    },
+    "maths-applications-of-integrals_Q068": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "[quartic perfect square | Region bounded by] ∫ (1+x^2)^2 dx over bounds x=1 to x=2 evaluates to 178/15.",
+        "hi": "[quartic perfect square | Region bounded by] ∫ (1+x^2)^2 dx सीमाओं x=1 से x=2 का मान है 178/15."
+      },
+      "steps": {
+        "en": [
+          "[quartic perfect square | Region bounded by] ∫ (1+x^2)^2 dx over bounds x=1 to x=2 evaluates to 178/15."
+        ],
+        "hi": [
+          "[quartic perfect square | Region bounded by] ∫ (1+x^2)^2 dx सीमाओं x=1 से x=2 का मान है 178/15."
+        ]
+      }
+    },
+    "maths-applications-of-integrals_Q069": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "[monic square parabola | Definite integral of] ∫ x^2 dx = x^3/3 over bounds x=0 to x=2 evaluates to 8/3.",
+        "hi": "[monic square parabola | Definite integral of] ∫ x^2 dx = x^3/3 सीमाओं x=0 से x=2 का मान है 8/3."
+      },
+      "steps": {
+        "en": [
+          "[monic square parabola | Definite integral of] ∫ x^2 dx = x^3/3 over bounds x=0 to x=2 evaluates to 8/3."
+        ],
+        "hi": [
+          "[monic square parabola | Definite integral of] ∫ x^2 dx = x^3/3 सीमाओं x=0 से x=2 का मान है 8/3."
+        ]
+      }
+    },
+    "maths-applications-of-integrals_Q070": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "[scaled quadratic parabola | Definite integral of] ∫ 3x^2 dx = x^3 over bounds x=0 to x=2 evaluates to 8.",
+        "hi": "[scaled quadratic parabola | Definite integral of] ∫ 3x^2 dx = x^3 सीमाओं x=0 से x=2 का मान है 8."
+      },
+      "steps": {
+        "en": [
+          "[scaled quadratic parabola | Definite integral of] ∫ 3x^2 dx = x^3 over bounds x=0 to x=2 evaluates to 8."
+        ],
+        "hi": [
+          "[scaled quadratic parabola | Definite integral of] ∫ 3x^2 dx = x^3 सीमाओं x=0 से x=2 का मान है 8."
+        ]
+      }
+    },
+    "maths-applications-of-integrals_Q071": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "[linear ramp function | Definite integral of] ∫ (2x+1) dx = x^2 + x over bounds x=0 to x=2 evaluates to 6.",
+        "hi": "[linear ramp function | Definite integral of] ∫ (2x+1) dx = x^2 + x सीमाओं x=0 से x=2 का मान है 6."
+      },
+      "steps": {
+        "en": [
+          "[linear ramp function | Definite integral of] ∫ (2x+1) dx = x^2 + x over bounds x=0 to x=2 evaluates to 6."
+        ],
+        "hi": [
+          "[linear ramp function | Definite integral of] ∫ (2x+1) dx = x^2 + x सीमाओं x=0 से x=2 का मान है 6."
+        ]
+      }
+    },
+    "maths-applications-of-integrals_Q072": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "[shifted unit parabola | Definite integral of] ∫ (x^2+1) dx = x^3/3 + x over bounds x=0 to x=2 evaluates to 14/3.",
+        "hi": "[shifted unit parabola | Definite integral of] ∫ (x^2+1) dx = x^3/3 + x सीमाओं x=0 से x=2 का मान है 14/3."
+      },
+      "steps": {
+        "en": [
+          "[shifted unit parabola | Definite integral of] ∫ (x^2+1) dx = x^3/3 + x over bounds x=0 to x=2 evaluates to 14/3."
+        ],
+        "hi": [
+          "[shifted unit parabola | Definite integral of] ∫ (x^2+1) dx = x^3/3 + x सीमाओं x=0 से x=2 का मान है 14/3."
+        ]
+      }
+    },
+    "maths-applications-of-integrals_Q073": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "[depressed quadratic arc | Definite integral of] ∫ (3x^2+2) dx = x^3 + 2x over bounds x=0 to x=2 evaluates to 12.",
+        "hi": "[depressed quadratic arc | Definite integral of] ∫ (3x^2+2) dx = x^3 + 2x सीमाओं x=0 से x=2 का मान है 12."
+      },
+      "steps": {
+        "en": [
+          "[depressed quadratic arc | Definite integral of] ∫ (3x^2+2) dx = x^3 + 2x over bounds x=0 to x=2 evaluates to 12."
+        ],
+        "hi": [
+          "[depressed quadratic arc | Definite integral of] ∫ (3x^2+2) dx = x^3 + 2x सीमाओं x=0 से x=2 का मान है 12."
+        ]
+      }
+    },
+    "maths-applications-of-integrals_Q074": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "[monic trinomial parabola | Definite integral of] ∫ (3x^2+2x+1) dx = x^3+x^2+x over bounds x=0 to x=2 evaluates to 14.",
+        "hi": "[monic trinomial parabola | Definite integral of] ∫ (3x^2+2x+1) dx = x^3+x^2+x सीमाओं x=0 से x=2 का मान है 14."
+      },
+      "steps": {
+        "en": [
+          "[monic trinomial parabola | Definite integral of] ∫ (3x^2+2x+1) dx = x^3+x^2+x over bounds x=0 to x=2 evaluates to 14."
+        ],
+        "hi": [
+          "[monic trinomial parabola | Definite integral of] ∫ (3x^2+2x+1) dx = x^3+x^2+x सीमाओं x=0 से x=2 का मान है 14."
+        ]
+      }
+    },
+    "maths-applications-of-integrals_Q075": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "[cubic-linear polynomial | Definite integral of] ∫ (4x^3+2x) dx = x^4 + x^2 over bounds x=0 to x=2 evaluates to 20.",
+        "hi": "[cubic-linear polynomial | Definite integral of] ∫ (4x^3+2x) dx = x^4 + x^2 सीमाओं x=0 से x=2 का मान है 20."
+      },
+      "steps": {
+        "en": [
+          "[cubic-linear polynomial | Definite integral of] ∫ (4x^3+2x) dx = x^4 + x^2 over bounds x=0 to x=2 evaluates to 20."
+        ],
+        "hi": [
+          "[cubic-linear polynomial | Definite integral of] ∫ (4x^3+2x) dx = x^4 + x^2 सीमाओं x=0 से x=2 का मान है 20."
+        ]
+      }
+    },
+    "maths-applications-of-integrals_Q076": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Quarter-ellipse area is πab/4; right triangle below the chord has area ab/2. Difference = ab(π − 2)/4 = 6(π − 2)/4.",
+        "hi": "चतुर्थांश दीर्घवृत्त का क्षेत्रफल πab/4 और त्रिभुज का क्षेत्रफल ab/2 है। अंतर = 6(π − 2)/4।"
+      },
+      "steps": {
+        "en": [
+          "Subtract triangle area (ab/2) from quarter ellipse (πab/4).",
+          "Area = 6(π − 2)/4."
+        ],
+        "hi": [
+          "चतुर्थांश क्षेत्रफल से त्रिभुज क्षेत्रफल घटाएँ।",
+          "क्षेत्रफल = 6(π − 2)/4।"
+        ]
+      }
+    },
+    "maths-applications-of-integrals_Q077": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "The region is an isosceles triangle with vertex (2, 0), base width 2(3) = 6 along y = 3, and height 3. Area = (1/2)(6)(3) = 9.",
+        "hi": "यह (2, 0) शीर्ष, आधार 6 और ऊँचाई 3 वाला त्रिभुज है। क्षेत्रफल = 9।"
+      },
+      "steps": {
+        "en": [
+          "Find intersection points x = a ± b.",
+          "Triangle area = (1/2)(2b)(b) = b² = 9."
+        ],
+        "hi": [
+          "प्रतिच्छेद बिंदु निकालकर त्रिभुज का क्षेत्रफल ज्ञात करें।",
+          "क्षेत्रफल = 9।"
+        ]
+      }
+    },
+    "maths-applications-of-integrals_Q078": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "[halved parabola curve | Definite integral of] ∫ (x^2/2) dx = x^3/6 over bounds x=0 to x=2 evaluates to 4/3.",
+        "hi": "[halved parabola curve | Definite integral of] ∫ (x^2/2) dx = x^3/6 सीमाओं x=0 से x=2 का मान है 4/3."
+      },
+      "steps": {
+        "en": [
+          "[halved parabola curve | Definite integral of] ∫ (x^2/2) dx = x^3/6 over bounds x=0 to x=2 evaluates to 4/3."
+        ],
+        "hi": [
+          "[halved parabola curve | Definite integral of] ∫ (x^2/2) dx = x^3/6 सीमाओं x=0 से x=2 का मान है 4/3."
+        ]
+      }
+    },
+    "maths-applications-of-integrals_Q079": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "[fractional-slope line | Definite integral of] ∫ (x/2+1) dx = x^2/4 + x over bounds x=0 to x=2 evaluates to 3.",
+        "hi": "[fractional-slope line | Definite integral of] ∫ (x/2+1) dx = x^2/4 + x सीमाओं x=0 से x=2 का मान है 3."
+      },
+      "steps": {
+        "en": [
+          "[fractional-slope line | Definite integral of] ∫ (x/2+1) dx = x^2/4 + x over bounds x=0 to x=2 evaluates to 3."
+        ],
+        "hi": [
+          "[fractional-slope line | Definite integral of] ∫ (x/2+1) dx = x^2/4 + x सीमाओं x=0 से x=2 का मान है 3."
+        ]
+      }
+    },
+    "maths-applications-of-integrals_Q080": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "[absolute-value V-curve | Definite integral of] ∫ |x| dx = x^2/2 over bounds x=0 to x=2 evaluates to 2.",
+        "hi": "[absolute-value V-curve | Definite integral of] ∫ |x| dx = x^2/2 सीमाओं x=0 से x=2 का मान है 2."
+      },
+      "steps": {
+        "en": [
+          "[absolute-value V-curve | Definite integral of] ∫ |x| dx = x^2/2 over bounds x=0 to x=2 evaluates to 2."
+        ],
+        "hi": [
+          "[absolute-value V-curve | Definite integral of] ∫ |x| dx = x^2/2 सीमाओं x=0 से x=2 का मान है 2."
+        ]
+      }
+    },
+    "maths-applications-of-integrals_Q081": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "[shifted modulus curve | Definite integral of] ∫ |x-1| dx over bounds x=0 to x=2 evaluates to 1.",
+        "hi": "[shifted modulus curve | Definite integral of] ∫ |x-1| dx सीमाओं x=0 से x=2 का मान है 1."
+      },
+      "steps": {
+        "en": [
+          "[shifted modulus curve | Definite integral of] ∫ |x-1| dx over bounds x=0 to x=2 evaluates to 1."
+        ],
+        "hi": [
+          "[shifted modulus curve | Definite integral of] ∫ |x-1| dx सीमाओं x=0 से x=2 का मान है 1."
+        ]
+      }
+    },
+    "maths-applications-of-integrals_Q082": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "[upper-parabolic arch | Definite integral of] ∫ (10-x^2) dx = 10x - x^3/3 over bounds x=0 to x=2 evaluates to 52/3.",
+        "hi": "[upper-parabolic arch | Definite integral of] ∫ (10-x^2) dx = 10x - x^3/3 सीमाओं x=0 से x=2 का मान है 52/3."
+      },
+      "steps": {
+        "en": [
+          "[upper-parabolic arch | Definite integral of] ∫ (10-x^2) dx = 10x - x^3/3 over bounds x=0 to x=2 evaluates to 52/3."
+        ],
+        "hi": [
+          "[upper-parabolic arch | Definite integral of] ∫ (10-x^2) dx = 10x - x^3/3 सीमाओं x=0 से x=2 का मान है 52/3."
+        ]
+      }
+    },
+    "maths-applications-of-integrals_Q083": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "[factored quadratic arch | Definite integral of] ∫ (x^2+2x) dx = x^3/3 + x^2 over bounds x=0 to x=2 evaluates to 20/3.",
+        "hi": "[factored quadratic arch | Definite integral of] ∫ (x^2+2x) dx = x^3/3 + x^2 सीमाओं x=0 से x=2 का मान है 20/3."
+      },
+      "steps": {
+        "en": [
+          "[factored quadratic arch | Definite integral of] ∫ (x^2+2x) dx = x^3/3 + x^2 over bounds x=0 to x=2 evaluates to 20/3."
+        ],
+        "hi": [
+          "[factored quadratic arch | Definite integral of] ∫ (x^2+2x) dx = x^3/3 + x^2 सीमाओं x=0 से x=2 का मान है 20/3."
+        ]
+      }
+    },
+    "maths-applications-of-integrals_Q084": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "[shifted-square parabola | Definite integral of] ∫ (x+1)^2 dx = (x+1)^3/3 over bounds x=0 to x=2 evaluates to 26/3.",
+        "hi": "[shifted-square parabola | Definite integral of] ∫ (x+1)^2 dx = (x+1)^3/3 सीमाओं x=0 से x=2 का मान है 26/3."
+      },
+      "steps": {
+        "en": [
+          "[shifted-square parabola | Definite integral of] ∫ (x+1)^2 dx = (x+1)^3/3 over bounds x=0 to x=2 evaluates to 26/3."
+        ],
+        "hi": [
+          "[shifted-square parabola | Definite integral of] ∫ (x+1)^2 dx = (x+1)^3/3 सीमाओं x=0 से x=2 का मान है 26/3."
+        ]
+      }
+    },
+    "maths-applications-of-integrals_Q085": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "[quartic-quadratic blend | Definite integral of] ∫ (5x^4+3x^2) dx = x^5 + x^3 over bounds x=0 to x=2 evaluates to 40.",
+        "hi": "[quartic-quadratic blend | Definite integral of] ∫ (5x^4+3x^2) dx = x^5 + x^3 सीमाओं x=0 से x=2 का मान है 40."
+      },
+      "steps": {
+        "en": [
+          "[quartic-quadratic blend | Definite integral of] ∫ (5x^4+3x^2) dx = x^5 + x^3 over bounds x=0 to x=2 evaluates to 40."
+        ],
+        "hi": [
+          "[quartic-quadratic blend | Definite integral of] ∫ (5x^4+3x^2) dx = x^5 + x^3 सीमाओं x=0 से x=2 का मान है 40."
+        ]
+      }
+    },
+    "maths-applications-of-integrals_Q086": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "[pure cubic-plus-linear | Definite integral of] ∫ (x^3+2x) dx = x^4/4 + x^2 over bounds x=0 to x=2 evaluates to 8.",
+        "hi": "[pure cubic-plus-linear | Definite integral of] ∫ (x^3+2x) dx = x^4/4 + x^2 सीमाओं x=0 से x=2 का मान है 8."
+      },
+      "steps": {
+        "en": [
+          "[pure cubic-plus-linear | Definite integral of] ∫ (x^3+2x) dx = x^4/4 + x^2 over bounds x=0 to x=2 evaluates to 8."
+        ],
+        "hi": [
+          "[pure cubic-plus-linear | Definite integral of] ∫ (x^3+2x) dx = x^4/4 + x^2 सीमाओं x=0 से x=2 का मान है 8."
+        ]
+      }
+    },
+    "maths-applications-of-integrals_Q087": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "[subtracted-linear cubic | Definite integral of] ∫ (2x^3-x) dx = x^4/2 - x^2/2 over bounds x=0 to x=2 evaluates to 6.",
+        "hi": "[subtracted-linear cubic | Definite integral of] ∫ (2x^3-x) dx = x^4/2 - x^2/2 सीमाओं x=0 से x=2 का मान है 6."
+      },
+      "steps": {
+        "en": [
+          "[subtracted-linear cubic | Definite integral of] ∫ (2x^3-x) dx = x^4/2 - x^2/2 over bounds x=0 to x=2 evaluates to 6."
+        ],
+        "hi": [
+          "[subtracted-linear cubic | Definite integral of] ∫ (2x^3-x) dx = x^4/2 - x^2/2 सीमाओं x=0 से x=2 का मान है 6."
+        ]
+      }
+    },
+    "maths-applications-of-integrals_Q088": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "[factored-root quadratic | Definite integral of] ∫ (x^2+3x+2) dx over bounds x=0 to x=2 evaluates to 38/3.",
+        "hi": "[factored-root quadratic | Definite integral of] ∫ (x^2+3x+2) dx सीमाओं x=0 से x=2 का मान है 38/3."
+      },
+      "steps": {
+        "en": [
+          "[factored-root quadratic | Definite integral of] ∫ (x^2+3x+2) dx over bounds x=0 to x=2 evaluates to 38/3."
+        ],
+        "hi": [
+          "[factored-root quadratic | Definite integral of] ∫ (x^2+3x+2) dx सीमाओं x=0 से x=2 का मान है 38/3."
+        ]
+      }
+    },
+    "maths-applications-of-integrals_Q089": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "[complete quadratic trinomial | Definite integral of] ∫ (x^2+x+1) dx over bounds x=0 to x=2 evaluates to 20/3.",
+        "hi": "[complete quadratic trinomial | Definite integral of] ∫ (x^2+x+1) dx सीमाओं x=0 से x=2 का मान है 20/3."
+      },
+      "steps": {
+        "en": [
+          "[complete quadratic trinomial | Definite integral of] ∫ (x^2+x+1) dx over bounds x=0 to x=2 evaluates to 20/3."
+        ],
+        "hi": [
+          "[complete quadratic trinomial | Definite integral of] ∫ (x^2+x+1) dx सीमाओं x=0 से x=2 का मान है 20/3."
+        ]
+      }
+    },
+    "maths-applications-of-integrals_Q090": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "[factored even parabola | Definite integral of] ∫ 2(x^2+1) dx over bounds x=0 to x=2 evaluates to 28/3.",
+        "hi": "[factored even parabola | Definite integral of] ∫ 2(x^2+1) dx सीमाओं x=0 से x=2 का मान है 28/3."
+      },
+      "steps": {
+        "en": [
+          "[factored even parabola | Definite integral of] ∫ 2(x^2+1) dx over bounds x=0 to x=2 evaluates to 28/3."
+        ],
+        "hi": [
+          "[factored even parabola | Definite integral of] ∫ 2(x^2+1) dx सीमाओं x=0 से x=2 का मान है 28/3."
+        ]
+      }
+    },
+    "maths-applications-of-integrals_Q091": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "[offset cubic quotient | Definite integral of] ∫ (x^3/4+1) dx = x^4/16 + x over bounds x=0 to x=2 evaluates to 3.",
+        "hi": "[offset cubic quotient | Definite integral of] ∫ (x^3/4+1) dx = x^4/16 + x सीमाओं x=0 से x=2 का मान है 3."
+      },
+      "steps": {
+        "en": [
+          "[offset cubic quotient | Definite integral of] ∫ (x^3/4+1) dx = x^4/16 + x over bounds x=0 to x=2 evaluates to 3."
+        ],
+        "hi": [
+          "[offset cubic quotient | Definite integral of] ∫ (x^3/4+1) dx = x^4/16 + x सीमाओं x=0 से x=2 का मान है 3."
+        ]
+      }
+    },
+    "maths-applications-of-integrals_Q092": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "[squared affine binomial | Definite integral of] ∫ (2x+1)^2 dx = (2x+1)^3/6 over bounds x=0 to x=2 evaluates to 62/3.",
+        "hi": "[squared affine binomial | Definite integral of] ∫ (2x+1)^2 dx = (2x+1)^3/6 सीमाओं x=0 से x=2 का मान है 62/3."
+      },
+      "steps": {
+        "en": [
+          "[squared affine binomial | Definite integral of] ∫ (2x+1)^2 dx = (2x+1)^3/6 over bounds x=0 to x=2 evaluates to 62/3."
+        ],
+        "hi": [
+          "[squared affine binomial | Definite integral of] ∫ (2x+1)^2 dx = (2x+1)^3/6 सीमाओं x=0 से x=2 का मान है 62/3."
+        ]
+      }
+    },
+    "maths-applications-of-integrals_Q093": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "[cubic-product curve | Definite integral of] ∫ (x^3+x^2) dx over bounds x=0 to x=2 evaluates to 20/3.",
+        "hi": "[cubic-product curve | Definite integral of] ∫ (x^3+x^2) dx सीमाओं x=0 से x=2 का मान है 20/3."
+      },
+      "steps": {
+        "en": [
+          "[cubic-product curve | Definite integral of] ∫ (x^3+x^2) dx over bounds x=0 to x=2 evaluates to 20/3."
+        ],
+        "hi": [
+          "[cubic-product curve | Definite integral of] ∫ (x^3+x^2) dx सीमाओं x=0 से x=2 का मान है 20/3."
+        ]
+      }
+    },
+    "maths-applications-of-integrals_Q094": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "[offset cubic power | Definite integral of] ∫ [(x+1)^3-1] dx over bounds x=0 to x=2 evaluates to 18.",
+        "hi": "[offset cubic power | Definite integral of] ∫ [(x+1)^3-1] dx सीमाओं x=0 से x=2 का मान है 18."
+      },
+      "steps": {
+        "en": [
+          "[offset cubic power | Definite integral of] ∫ [(x+1)^3-1] dx over bounds x=0 to x=2 evaluates to 18."
+        ],
+        "hi": [
+          "[offset cubic power | Definite integral of] ∫ [(x+1)^3-1] dx सीमाओं x=0 से x=2 का मान है 18."
+        ]
+      }
+    },
+    "maths-applications-of-integrals_Q095": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "[reversed quadratic sum | Definite integral of] ∫ (3x+x^2) dx over bounds x=0 to x=2 evaluates to 26/3.",
+        "hi": "[reversed quadratic sum | Definite integral of] ∫ (3x+x^2) dx सीमाओं x=0 से x=2 का मान है 26/3."
+      },
+      "steps": {
+        "en": [
+          "[reversed quadratic sum | Definite integral of] ∫ (3x+x^2) dx over bounds x=0 to x=2 evaluates to 26/3."
+        ],
+        "hi": [
+          "[reversed quadratic sum | Definite integral of] ∫ (3x+x^2) dx सीमाओं x=0 से x=2 का मान है 26/3."
+        ]
+      }
+    },
+    "maths-applications-of-integrals_Q096": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "[ascending trinomial | Definite integral of] ∫ (2+x+x^2) dx over bounds x=0 to x=2 evaluates to 26/3.",
+        "hi": "[ascending trinomial | Definite integral of] ∫ (2+x+x^2) dx सीमाओं x=0 से x=2 का मान है 26/3."
+      },
+      "steps": {
+        "en": [
+          "[ascending trinomial | Definite integral of] ∫ (2+x+x^2) dx over bounds x=0 to x=2 evaluates to 26/3."
+        ],
+        "hi": [
+          "[ascending trinomial | Definite integral of] ∫ (2+x+x^2) dx सीमाओं x=0 से x=2 का मान है 26/3."
+        ]
+      }
+    },
+    "maths-applications-of-integrals_Q097": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "[concave-down parabola | Definite integral of] ∫ (4x-x^2) dx = 2x^2 - x^3/3 over bounds x=0 to x=2 evaluates to 16/3.",
+        "hi": "[concave-down parabola | Definite integral of] ∫ (4x-x^2) dx = 2x^2 - x^3/3 सीमाओं x=0 से x=2 का मान है 16/3."
+      },
+      "steps": {
+        "en": [
+          "[concave-down parabola | Definite integral of] ∫ (4x-x^2) dx = 2x^2 - x^3/3 over bounds x=0 to x=2 evaluates to 16/3."
+        ],
+        "hi": [
+          "[concave-down parabola | Definite integral of] ∫ (4x-x^2) dx = 2x^2 - x^3/3 सीमाओं x=0 से x=2 का मान है 16/3."
+        ]
+      }
+    },
+    "maths-applications-of-integrals_Q098": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "By definite integral antiderivative evaluation: [factored concave arch | Definite integral of] ∫ (4x-x^2) dx = 2x^2 - x^3/3 over bounds x=0 to x=2 evaluates to 16/3.",
+        "hi": "By definite integral antiderivative evaluation: [factored concave arch | Definite integral of] ∫ (4x-x^2) dx = 2x^2 - x^3/3 सीमाओं x=0 से x=2 का मान है 16/3."
+      },
+      "steps": {
+        "en": [
+          "By definite integral antiderivative evaluation: [factored concave arch | Definite integral of] ∫ (4x-x^2) dx = 2x^2 - x^3/3 over bounds x=0 to x=2 evaluates to 16/3."
+        ],
+        "hi": [
+          "By definite integral antiderivative evaluation: [factored concave arch | Definite integral of] ∫ (4x-x^2) dx = 2x^2 - x^3/3 सीमाओं x=0 से x=2 का मान है 16/3."
+        ]
+      }
+    },
+    "maths-applications-of-integrals_Q099": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "[quartic perfect square | Definite integral of] ∫ (1+x^2)^2 dx over bounds x=0 to x=2 evaluates to 206/15.",
+        "hi": "[quartic perfect square | Definite integral of] ∫ (1+x^2)^2 dx सीमाओं x=0 से x=2 का मान है 206/15."
+      },
+      "steps": {
+        "en": [
+          "[quartic perfect square | Definite integral of] ∫ (1+x^2)^2 dx over bounds x=0 to x=2 evaluates to 206/15."
+        ],
+        "hi": [
+          "[quartic perfect square | Definite integral of] ∫ (1+x^2)^2 dx सीमाओं x=0 से x=2 का मान है 206/15."
+        ]
+      }
+    },
+    "maths-applications-of-integrals_Q100": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "[monic square parabola | Enclosed area for] ∫ x^2 dx = x^3/3 over domain 1 ≤ x ≤ 3 evaluates to 26/3.",
+        "hi": "[monic square parabola | Enclosed area for] ∫ x^2 dx = x^3/3 over domain 1 ≤ x ≤ 3 का मान है 26/3."
+      },
+      "steps": {
+        "en": [
+          "[monic square parabola | Enclosed area for] ∫ x^2 dx = x^3/3 over domain 1 ≤ x ≤ 3 evaluates to 26/3."
+        ],
+        "hi": [
+          "[monic square parabola | Enclosed area for] ∫ x^2 dx = x^3/3 over domain 1 ≤ x ≤ 3 का मान है 26/3."
+        ]
+      }
+    },
+    "maths-applications-of-integrals_Q101": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "[scaled quadratic parabola | Enclosed area for] ∫ 3x^2 dx = x^3 over domain 1 ≤ x ≤ 3 evaluates to 26.",
+        "hi": "[scaled quadratic parabola | Enclosed area for] ∫ 3x^2 dx = x^3 over domain 1 ≤ x ≤ 3 का मान है 26."
+      },
+      "steps": {
+        "en": [
+          "[scaled quadratic parabola | Enclosed area for] ∫ 3x^2 dx = x^3 over domain 1 ≤ x ≤ 3 evaluates to 26."
+        ],
+        "hi": [
+          "[scaled quadratic parabola | Enclosed area for] ∫ 3x^2 dx = x^3 over domain 1 ≤ x ≤ 3 का मान है 26."
+        ]
+      }
+    },
+    "maths-applications-of-integrals_Q102": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "[linear ramp function | Enclosed area for] ∫ (2x+1) dx = x^2 + x over domain 1 ≤ x ≤ 3 evaluates to 10.",
+        "hi": "[linear ramp function | Enclosed area for] ∫ (2x+1) dx = x^2 + x over domain 1 ≤ x ≤ 3 का मान है 10."
+      },
+      "steps": {
+        "en": [
+          "[linear ramp function | Enclosed area for] ∫ (2x+1) dx = x^2 + x over domain 1 ≤ x ≤ 3 evaluates to 10."
+        ],
+        "hi": [
+          "[linear ramp function | Enclosed area for] ∫ (2x+1) dx = x^2 + x over domain 1 ≤ x ≤ 3 का मान है 10."
+        ]
+      }
+    },
+    "maths-applications-of-integrals_Q103": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "[shifted unit parabola | Enclosed area for] ∫ (x^2+1) dx = x^3/3 + x over domain 1 ≤ x ≤ 3 evaluates to 32/3.",
+        "hi": "[shifted unit parabola | Enclosed area for] ∫ (x^2+1) dx = x^3/3 + x over domain 1 ≤ x ≤ 3 का मान है 32/3."
+      },
+      "steps": {
+        "en": [
+          "[shifted unit parabola | Enclosed area for] ∫ (x^2+1) dx = x^3/3 + x over domain 1 ≤ x ≤ 3 evaluates to 32/3."
+        ],
+        "hi": [
+          "[shifted unit parabola | Enclosed area for] ∫ (x^2+1) dx = x^3/3 + x over domain 1 ≤ x ≤ 3 का मान है 32/3."
+        ]
+      }
+    },
+    "maths-applications-of-integrals_Q104": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "[depressed quadratic arc | Enclosed area for] ∫ (3x^2+2) dx = x^3 + 2x over domain 1 ≤ x ≤ 3 evaluates to 30.",
+        "hi": "[depressed quadratic arc | Enclosed area for] ∫ (3x^2+2) dx = x^3 + 2x over domain 1 ≤ x ≤ 3 का मान है 30."
+      },
+      "steps": {
+        "en": [
+          "[depressed quadratic arc | Enclosed area for] ∫ (3x^2+2) dx = x^3 + 2x over domain 1 ≤ x ≤ 3 evaluates to 30."
+        ],
+        "hi": [
+          "[depressed quadratic arc | Enclosed area for] ∫ (3x^2+2) dx = x^3 + 2x over domain 1 ≤ x ≤ 3 का मान है 30."
+        ]
+      }
+    },
+    "maths-applications-of-integrals_Q105": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "[monic trinomial parabola | Enclosed area for] ∫ (3x^2+2x+1) dx = x^3+x^2+x over domain 1 ≤ x ≤ 3 evaluates to 36.",
+        "hi": "[monic trinomial parabola | Enclosed area for] ∫ (3x^2+2x+1) dx = x^3+x^2+x over domain 1 ≤ x ≤ 3 का मान है 36."
+      },
+      "steps": {
+        "en": [
+          "[monic trinomial parabola | Enclosed area for] ∫ (3x^2+2x+1) dx = x^3+x^2+x over domain 1 ≤ x ≤ 3 evaluates to 36."
+        ],
+        "hi": [
+          "[monic trinomial parabola | Enclosed area for] ∫ (3x^2+2x+1) dx = x^3+x^2+x over domain 1 ≤ x ≤ 3 का मान है 36."
+        ]
+      }
+    },
+    "maths-applications-of-integrals_Q106": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "[cubic-linear polynomial | Enclosed area for] ∫ (4x^3+2x) dx = x^4 + x^2 over domain 1 ≤ x ≤ 3 evaluates to 88.",
+        "hi": "[cubic-linear polynomial | Enclosed area for] ∫ (4x^3+2x) dx = x^4 + x^2 over domain 1 ≤ x ≤ 3 का मान है 88."
+      },
+      "steps": {
+        "en": [
+          "[cubic-linear polynomial | Enclosed area for] ∫ (4x^3+2x) dx = x^4 + x^2 over domain 1 ≤ x ≤ 3 evaluates to 88."
+        ],
+        "hi": [
+          "[cubic-linear polynomial | Enclosed area for] ∫ (4x^3+2x) dx = x^4 + x^2 over domain 1 ≤ x ≤ 3 का मान है 88."
+        ]
+      }
+    },
+    "maths-applications-of-integrals_Q107": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "[halved parabola curve | Enclosed area for] ∫ (x^2/2) dx = x^3/6 over domain 1 ≤ x ≤ 3 evaluates to 13/3.",
+        "hi": "[halved parabola curve | Enclosed area for] ∫ (x^2/2) dx = x^3/6 over domain 1 ≤ x ≤ 3 का मान है 13/3."
+      },
+      "steps": {
+        "en": [
+          "[halved parabola curve | Enclosed area for] ∫ (x^2/2) dx = x^3/6 over domain 1 ≤ x ≤ 3 evaluates to 13/3."
+        ],
+        "hi": [
+          "[halved parabola curve | Enclosed area for] ∫ (x^2/2) dx = x^3/6 over domain 1 ≤ x ≤ 3 का मान है 13/3."
+        ]
+      }
+    },
+    "maths-applications-of-integrals_Q108": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "[fractional-slope line | Enclosed area for] ∫ (x/2+1) dx = x^2/4 + x over domain 1 ≤ x ≤ 3 evaluates to 4.",
+        "hi": "[fractional-slope line | Enclosed area for] ∫ (x/2+1) dx = x^2/4 + x over domain 1 ≤ x ≤ 3 का मान है 4."
+      },
+      "steps": {
+        "en": [
+          "[fractional-slope line | Enclosed area for] ∫ (x/2+1) dx = x^2/4 + x over domain 1 ≤ x ≤ 3 evaluates to 4."
+        ],
+        "hi": [
+          "[fractional-slope line | Enclosed area for] ∫ (x/2+1) dx = x^2/4 + x over domain 1 ≤ x ≤ 3 का मान है 4."
+        ]
+      }
+    },
+    "maths-applications-of-integrals_Q109": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "[reciprocal-square hyperbola | Enclosed area for] ∫ 12/x^2 dx = -12/x over domain 1 ≤ x ≤ 3 evaluates to 8.",
+        "hi": "[reciprocal-square hyperbola | Enclosed area for] ∫ 12/x^2 dx = -12/x over domain 1 ≤ x ≤ 3 का मान है 8."
+      },
+      "steps": {
+        "en": [
+          "[reciprocal-square hyperbola | Enclosed area for] ∫ 12/x^2 dx = -12/x over domain 1 ≤ x ≤ 3 evaluates to 8."
+        ],
+        "hi": [
+          "[reciprocal-square hyperbola | Enclosed area for] ∫ 12/x^2 dx = -12/x over domain 1 ≤ x ≤ 3 का मान है 8."
+        ]
+      }
+    },
+    "maths-applications-of-integrals_Q110": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "[absolute-value V-curve | Enclosed area for] ∫ |x| dx = x^2/2 over domain 1 ≤ x ≤ 3 evaluates to 4.",
+        "hi": "[absolute-value V-curve | Enclosed area for] ∫ |x| dx = x^2/2 over domain 1 ≤ x ≤ 3 का मान है 4."
+      },
+      "steps": {
+        "en": [
+          "[absolute-value V-curve | Enclosed area for] ∫ |x| dx = x^2/2 over domain 1 ≤ x ≤ 3 evaluates to 4."
+        ],
+        "hi": [
+          "[absolute-value V-curve | Enclosed area for] ∫ |x| dx = x^2/2 over domain 1 ≤ x ≤ 3 का मान है 4."
+        ]
+      }
+    },
+    "maths-applications-of-integrals_Q111": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "[shifted modulus curve | Enclosed area for] ∫ |x-1| dx over domain 1 ≤ x ≤ 3 evaluates to 2.",
+        "hi": "[shifted modulus curve | Enclosed area for] ∫ |x-1| dx over domain 1 ≤ x ≤ 3 का मान है 2."
+      },
+      "steps": {
+        "en": [
+          "[shifted modulus curve | Enclosed area for] ∫ |x-1| dx over domain 1 ≤ x ≤ 3 evaluates to 2."
+        ],
+        "hi": [
+          "[shifted modulus curve | Enclosed area for] ∫ |x-1| dx over domain 1 ≤ x ≤ 3 का मान है 2."
+        ]
+      }
+    },
+    "maths-applications-of-integrals_Q112": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "[upper-parabolic arch | Enclosed area for] ∫ (10-x^2) dx = 10x - x^3/3 over domain 1 ≤ x ≤ 3 evaluates to 34/3.",
+        "hi": "[upper-parabolic arch | Enclosed area for] ∫ (10-x^2) dx = 10x - x^3/3 over domain 1 ≤ x ≤ 3 का मान है 34/3."
+      },
+      "steps": {
+        "en": [
+          "[upper-parabolic arch | Enclosed area for] ∫ (10-x^2) dx = 10x - x^3/3 over domain 1 ≤ x ≤ 3 evaluates to 34/3."
+        ],
+        "hi": [
+          "[upper-parabolic arch | Enclosed area for] ∫ (10-x^2) dx = 10x - x^3/3 over domain 1 ≤ x ≤ 3 का मान है 34/3."
+        ]
+      }
+    },
+    "maths-applications-of-integrals_Q113": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "[factored quadratic arch | Enclosed area for] ∫ (x^2+2x) dx = x^3/3 + x^2 over domain 1 ≤ x ≤ 3 evaluates to 50/3.",
+        "hi": "[factored quadratic arch | Enclosed area for] ∫ (x^2+2x) dx = x^3/3 + x^2 over domain 1 ≤ x ≤ 3 का मान है 50/3."
+      },
+      "steps": {
+        "en": [
+          "[factored quadratic arch | Enclosed area for] ∫ (x^2+2x) dx = x^3/3 + x^2 over domain 1 ≤ x ≤ 3 evaluates to 50/3."
+        ],
+        "hi": [
+          "[factored quadratic arch | Enclosed area for] ∫ (x^2+2x) dx = x^3/3 + x^2 over domain 1 ≤ x ≤ 3 का मान है 50/3."
+        ]
+      }
+    },
+    "maths-applications-of-integrals_Q114": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "[shifted-square parabola | Enclosed area for] ∫ (x+1)^2 dx = (x+1)^3/3 over domain 1 ≤ x ≤ 3 evaluates to 56/3.",
+        "hi": "[shifted-square parabola | Enclosed area for] ∫ (x+1)^2 dx = (x+1)^3/3 over domain 1 ≤ x ≤ 3 का मान है 56/3."
+      },
+      "steps": {
+        "en": [
+          "[shifted-square parabola | Enclosed area for] ∫ (x+1)^2 dx = (x+1)^3/3 over domain 1 ≤ x ≤ 3 evaluates to 56/3."
+        ],
+        "hi": [
+          "[shifted-square parabola | Enclosed area for] ∫ (x+1)^2 dx = (x+1)^3/3 over domain 1 ≤ x ≤ 3 का मान है 56/3."
+        ]
+      }
+    },
+    "maths-applications-of-integrals_Q115": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "[quartic-quadratic blend | Enclosed area for] ∫ (5x^4+3x^2) dx = x^5 + x^3 over domain 1 ≤ x ≤ 3 evaluates to 268.",
+        "hi": "[quartic-quadratic blend | Enclosed area for] ∫ (5x^4+3x^2) dx = x^5 + x^3 over domain 1 ≤ x ≤ 3 का मान है 268."
+      },
+      "steps": {
+        "en": [
+          "[quartic-quadratic blend | Enclosed area for] ∫ (5x^4+3x^2) dx = x^5 + x^3 over domain 1 ≤ x ≤ 3 evaluates to 268."
+        ],
+        "hi": [
+          "[quartic-quadratic blend | Enclosed area for] ∫ (5x^4+3x^2) dx = x^5 + x^3 over domain 1 ≤ x ≤ 3 का मान है 268."
+        ]
+      }
+    },
+    "maths-applications-of-integrals_Q116": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "[pure cubic-plus-linear | Enclosed area for] ∫ (x^3+2x) dx = x^4/4 + x^2 over domain 1 ≤ x ≤ 3 evaluates to 28.",
+        "hi": "[pure cubic-plus-linear | Enclosed area for] ∫ (x^3+2x) dx = x^4/4 + x^2 over domain 1 ≤ x ≤ 3 का मान है 28."
+      },
+      "steps": {
+        "en": [
+          "[pure cubic-plus-linear | Enclosed area for] ∫ (x^3+2x) dx = x^4/4 + x^2 over domain 1 ≤ x ≤ 3 evaluates to 28."
+        ],
+        "hi": [
+          "[pure cubic-plus-linear | Enclosed area for] ∫ (x^3+2x) dx = x^4/4 + x^2 over domain 1 ≤ x ≤ 3 का मान है 28."
+        ]
+      }
+    },
+    "maths-applications-of-integrals_Q117": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "[pure cubic-square-linear | Enclosed area for] ∫ (x^3+x^2+x) dx over domain 1 ≤ x ≤ 3 evaluates to 98/3.",
+        "hi": "[pure cubic-square-linear | Enclosed area for] ∫ (x^3+x^2+x) dx over domain 1 ≤ x ≤ 3 का मान है 98/3."
+      },
+      "steps": {
+        "en": [
+          "[pure cubic-square-linear | Enclosed area for] ∫ (x^3+x^2+x) dx over domain 1 ≤ x ≤ 3 evaluates to 98/3."
+        ],
+        "hi": [
+          "[pure cubic-square-linear | Enclosed area for] ∫ (x^3+x^2+x) dx over domain 1 ≤ x ≤ 3 का मान है 98/3."
+        ]
+      }
+    },
+    "maths-applications-of-integrals_Q118": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "[subtracted-linear cubic | Enclosed area for] ∫ (2x^3-x) dx = x^4/2 - x^2/2 over domain 1 ≤ x ≤ 3 evaluates to 36.",
+        "hi": "[subtracted-linear cubic | Enclosed area for] ∫ (2x^3-x) dx = x^4/2 - x^2/2 over domain 1 ≤ x ≤ 3 का मान है 36."
+      },
+      "steps": {
+        "en": [
+          "[subtracted-linear cubic | Enclosed area for] ∫ (2x^3-x) dx = x^4/2 - x^2/2 over domain 1 ≤ x ≤ 3 evaluates to 36."
+        ],
+        "hi": [
+          "[subtracted-linear cubic | Enclosed area for] ∫ (2x^3-x) dx = x^4/2 - x^2/2 over domain 1 ≤ x ≤ 3 का मान है 36."
+        ]
+      }
+    },
+    "maths-applications-of-integrals_Q119": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "[factored-root quadratic | Enclosed area for] ∫ (x^2+3x+2) dx over domain 1 ≤ x ≤ 3 evaluates to 74/3.",
+        "hi": "[factored-root quadratic | Enclosed area for] ∫ (x^2+3x+2) dx over domain 1 ≤ x ≤ 3 का मान है 74/3."
+      },
+      "steps": {
+        "en": [
+          "[factored-root quadratic | Enclosed area for] ∫ (x^2+3x+2) dx over domain 1 ≤ x ≤ 3 evaluates to 74/3."
+        ],
+        "hi": [
+          "[factored-root quadratic | Enclosed area for] ∫ (x^2+3x+2) dx over domain 1 ≤ x ≤ 3 का मान है 74/3."
+        ]
+      }
+    },
+    "maths-applications-of-integrals_Q120": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "[complete quadratic trinomial | Enclosed area for] ∫ (x^2+x+1) dx over domain 1 ≤ x ≤ 3 evaluates to 44/3.",
+        "hi": "[complete quadratic trinomial | Enclosed area for] ∫ (x^2+x+1) dx over domain 1 ≤ x ≤ 3 का मान है 44/3."
+      },
+      "steps": {
+        "en": [
+          "[complete quadratic trinomial | Enclosed area for] ∫ (x^2+x+1) dx over domain 1 ≤ x ≤ 3 evaluates to 44/3."
+        ],
+        "hi": [
+          "[complete quadratic trinomial | Enclosed area for] ∫ (x^2+x+1) dx over domain 1 ≤ x ≤ 3 का मान है 44/3."
+        ]
+      }
+    },
+    "maths-applications-of-integrals_Q121": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "[factored even parabola | Enclosed area for] ∫ 2(x^2+1) dx over domain 1 ≤ x ≤ 3 evaluates to 64/3.",
+        "hi": "[factored even parabola | Enclosed area for] ∫ 2(x^2+1) dx over domain 1 ≤ x ≤ 3 का मान है 64/3."
+      },
+      "steps": {
+        "en": [
+          "[factored even parabola | Enclosed area for] ∫ 2(x^2+1) dx over domain 1 ≤ x ≤ 3 evaluates to 64/3."
+        ],
+        "hi": [
+          "[factored even parabola | Enclosed area for] ∫ 2(x^2+1) dx over domain 1 ≤ x ≤ 3 का मान है 64/3."
+        ]
+      }
+    },
+    "maths-applications-of-integrals_Q122": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "[offset cubic quotient | Enclosed area for] ∫ (x^3/4+1) dx = x^4/16 + x over domain 1 ≤ x ≤ 3 evaluates to 7.",
+        "hi": "[offset cubic quotient | Enclosed area for] ∫ (x^3/4+1) dx = x^4/16 + x over domain 1 ≤ x ≤ 3 का मान है 7."
+      },
+      "steps": {
+        "en": [
+          "[offset cubic quotient | Enclosed area for] ∫ (x^3/4+1) dx = x^4/16 + x over domain 1 ≤ x ≤ 3 evaluates to 7."
+        ],
+        "hi": [
+          "[offset cubic quotient | Enclosed area for] ∫ (x^3/4+1) dx = x^4/16 + x over domain 1 ≤ x ≤ 3 का मान है 7."
+        ]
+      }
+    },
+    "maths-applications-of-integrals_Q123": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "[squared affine binomial | Enclosed area for] ∫ (2x+1)^2 dx = (2x+1)^3/6 over domain 1 ≤ x ≤ 3 evaluates to 158/3.",
+        "hi": "[squared affine binomial | Enclosed area for] ∫ (2x+1)^2 dx = (2x+1)^3/6 over domain 1 ≤ x ≤ 3 का मान है 158/3."
+      },
+      "steps": {
+        "en": [
+          "[squared affine binomial | Enclosed area for] ∫ (2x+1)^2 dx = (2x+1)^3/6 over domain 1 ≤ x ≤ 3 evaluates to 158/3."
+        ],
+        "hi": [
+          "[squared affine binomial | Enclosed area for] ∫ (2x+1)^2 dx = (2x+1)^3/6 over domain 1 ≤ x ≤ 3 का मान है 158/3."
+        ]
+      }
+    },
+    "maths-applications-of-integrals_Q124": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "[cubic-product curve | Enclosed area for] ∫ (x^3+x^2) dx over domain 1 ≤ x ≤ 3 evaluates to 86/3.",
+        "hi": "[cubic-product curve | Enclosed area for] ∫ (x^3+x^2) dx over domain 1 ≤ x ≤ 3 का मान है 86/3."
+      },
+      "steps": {
+        "en": [
+          "[cubic-product curve | Enclosed area for] ∫ (x^3+x^2) dx over domain 1 ≤ x ≤ 3 evaluates to 86/3."
+        ],
+        "hi": [
+          "[cubic-product curve | Enclosed area for] ∫ (x^3+x^2) dx over domain 1 ≤ x ≤ 3 का मान है 86/3."
+        ]
+      }
+    },
+    "maths-applications-of-integrals_Q125": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "[offset cubic power | Enclosed area for] ∫ [(x+1)^3-1] dx over domain 1 ≤ x ≤ 3 evaluates to 58.",
+        "hi": "[offset cubic power | Enclosed area for] ∫ [(x+1)^3-1] dx over domain 1 ≤ x ≤ 3 का मान है 58."
+      },
+      "steps": {
+        "en": [
+          "[offset cubic power | Enclosed area for] ∫ [(x+1)^3-1] dx over domain 1 ≤ x ≤ 3 evaluates to 58."
+        ],
+        "hi": [
+          "[offset cubic power | Enclosed area for] ∫ [(x+1)^3-1] dx over domain 1 ≤ x ≤ 3 का मान है 58."
+        ]
+      }
+    },
+    "maths-applications-of-integrals_Q126": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "[reversed quadratic sum | Enclosed area for] ∫ (3x+x^2) dx over domain 1 ≤ x ≤ 3 evaluates to 62/3.",
+        "hi": "[reversed quadratic sum | Enclosed area for] ∫ (3x+x^2) dx over domain 1 ≤ x ≤ 3 का मान है 62/3."
+      },
+      "steps": {
+        "en": [
+          "[reversed quadratic sum | Enclosed area for] ∫ (3x+x^2) dx over domain 1 ≤ x ≤ 3 evaluates to 62/3."
+        ],
+        "hi": [
+          "[reversed quadratic sum | Enclosed area for] ∫ (3x+x^2) dx over domain 1 ≤ x ≤ 3 का मान है 62/3."
+        ]
+      }
+    },
+    "maths-applications-of-integrals_Q127": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "[ascending trinomial | Enclosed area for] ∫ (2+x+x^2) dx over domain 1 ≤ x ≤ 3 evaluates to 50/3.",
+        "hi": "[ascending trinomial | Enclosed area for] ∫ (2+x+x^2) dx over domain 1 ≤ x ≤ 3 का मान है 50/3."
+      },
+      "steps": {
+        "en": [
+          "[ascending trinomial | Enclosed area for] ∫ (2+x+x^2) dx over domain 1 ≤ x ≤ 3 evaluates to 50/3."
+        ],
+        "hi": [
+          "[ascending trinomial | Enclosed area for] ∫ (2+x+x^2) dx over domain 1 ≤ x ≤ 3 का मान है 50/3."
+        ]
+      }
+    },
+    "maths-applications-of-integrals_Q128": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "[concave-down parabola | Enclosed area for] ∫ (4x-x^2) dx = 2x^2 - x^3/3 over domain 1 ≤ x ≤ 3 evaluates to 22/3.",
+        "hi": "[concave-down parabola | Enclosed area for] ∫ (4x-x^2) dx = 2x^2 - x^3/3 over domain 1 ≤ x ≤ 3 का मान है 22/3."
+      },
+      "steps": {
+        "en": [
+          "[concave-down parabola | Enclosed area for] ∫ (4x-x^2) dx = 2x^2 - x^3/3 over domain 1 ≤ x ≤ 3 evaluates to 22/3."
+        ],
+        "hi": [
+          "[concave-down parabola | Enclosed area for] ∫ (4x-x^2) dx = 2x^2 - x^3/3 over domain 1 ≤ x ≤ 3 का मान है 22/3."
+        ]
+      }
+    },
+    "maths-applications-of-integrals_Q129": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "[factored concave arch | Enclosed area for] ∫ (4x-x^2) dx = 2x^2 - x^3/3 over domain 1 ≤ x ≤ 3 evaluates to 22/3.",
+        "hi": "[factored concave arch | Enclosed area for] ∫ (4x-x^2) dx = 2x^2 - x^3/3 over domain 1 ≤ x ≤ 3 का मान है 22/3."
+      },
+      "steps": {
+        "en": [
+          "[factored concave arch | Enclosed area for] ∫ (4x-x^2) dx = 2x^2 - x^3/3 over domain 1 ≤ x ≤ 3 evaluates to 22/3."
+        ],
+        "hi": [
+          "[factored concave arch | Enclosed area for] ∫ (4x-x^2) dx = 2x^2 - x^3/3 over domain 1 ≤ x ≤ 3 का मान है 22/3."
+        ]
+      }
+    },
+    "maths-applications-of-integrals_Q130": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "[quartic perfect square | Enclosed area for] ∫ (1+x^2)^2 dx over domain 1 ≤ x ≤ 3 evaluates to 1016/15.",
+        "hi": "[quartic perfect square | Enclosed area for] ∫ (1+x^2)^2 dx over domain 1 ≤ x ≤ 3 का मान है 1016/15."
+      },
+      "steps": {
+        "en": [
+          "[quartic perfect square | Enclosed area for] ∫ (1+x^2)^2 dx over domain 1 ≤ x ≤ 3 evaluates to 1016/15."
+        ],
+        "hi": [
+          "[quartic perfect square | Enclosed area for] ∫ (1+x^2)^2 dx over domain 1 ≤ x ≤ 3 का मान है 1016/15."
+        ]
+      }
+    },
+    "maths-applications-of-integrals_Q131": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "[monic square parabola | Unsigned quadrature of] ∫ x^2 dx = x^3/3 over lines x=1 and x=4 evaluates to 21.",
+        "hi": "[monic square parabola | Unsigned quadrature of] ∫ x^2 dx = x^3/3 over lines x=1 and x=4 का मान है 21."
+      },
+      "steps": {
+        "en": [
+          "[monic square parabola | Unsigned quadrature of] ∫ x^2 dx = x^3/3 over lines x=1 and x=4 evaluates to 21."
+        ],
+        "hi": [
+          "[monic square parabola | Unsigned quadrature of] ∫ x^2 dx = x^3/3 over lines x=1 and x=4 का मान है 21."
+        ]
+      }
+    },
+    "maths-applications-of-integrals_Q132": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "[scaled quadratic parabola | Unsigned quadrature of] ∫ 3x^2 dx = x^3 over lines x=1 and x=4 evaluates to 63.",
+        "hi": "[scaled quadratic parabola | Unsigned quadrature of] ∫ 3x^2 dx = x^3 over lines x=1 and x=4 का मान है 63."
+      },
+      "steps": {
+        "en": [
+          "[scaled quadratic parabola | Unsigned quadrature of] ∫ 3x^2 dx = x^3 over lines x=1 and x=4 evaluates to 63."
+        ],
+        "hi": [
+          "[scaled quadratic parabola | Unsigned quadrature of] ∫ 3x^2 dx = x^3 over lines x=1 and x=4 का मान है 63."
+        ]
+      }
+    },
+    "maths-applications-of-integrals_Q133": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "[linear ramp function | Unsigned quadrature of] ∫ (2x+1) dx = x^2 + x over lines x=1 and x=4 evaluates to 18.",
+        "hi": "[linear ramp function | Unsigned quadrature of] ∫ (2x+1) dx = x^2 + x over lines x=1 and x=4 का मान है 18."
+      },
+      "steps": {
+        "en": [
+          "[linear ramp function | Unsigned quadrature of] ∫ (2x+1) dx = x^2 + x over lines x=1 and x=4 evaluates to 18."
+        ],
+        "hi": [
+          "[linear ramp function | Unsigned quadrature of] ∫ (2x+1) dx = x^2 + x over lines x=1 and x=4 का मान है 18."
+        ]
+      }
+    },
+    "maths-applications-of-integrals_Q134": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "[shifted unit parabola | Unsigned quadrature of] ∫ (x^2+1) dx = x^3/3 + x over lines x=1 and x=4 evaluates to 24.",
+        "hi": "[shifted unit parabola | Unsigned quadrature of] ∫ (x^2+1) dx = x^3/3 + x over lines x=1 and x=4 का मान है 24."
+      },
+      "steps": {
+        "en": [
+          "[shifted unit parabola | Unsigned quadrature of] ∫ (x^2+1) dx = x^3/3 + x over lines x=1 and x=4 evaluates to 24."
+        ],
+        "hi": [
+          "[shifted unit parabola | Unsigned quadrature of] ∫ (x^2+1) dx = x^3/3 + x over lines x=1 and x=4 का मान है 24."
+        ]
+      }
+    },
+    "maths-applications-of-integrals_Q135": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "[depressed quadratic arc | Unsigned quadrature of] ∫ (3x^2+2) dx = x^3 + 2x over lines x=1 and x=4 evaluates to 69.",
+        "hi": "[depressed quadratic arc | Unsigned quadrature of] ∫ (3x^2+2) dx = x^3 + 2x over lines x=1 and x=4 का मान है 69."
+      },
+      "steps": {
+        "en": [
+          "[depressed quadratic arc | Unsigned quadrature of] ∫ (3x^2+2) dx = x^3 + 2x over lines x=1 and x=4 evaluates to 69."
+        ],
+        "hi": [
+          "[depressed quadratic arc | Unsigned quadrature of] ∫ (3x^2+2) dx = x^3 + 2x over lines x=1 and x=4 का मान है 69."
+        ]
+      }
+    },
+    "maths-applications-of-integrals_Q136": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "[monic trinomial parabola | Unsigned quadrature of] ∫ (3x^2+2x+1) dx = x^3+x^2+x over lines x=1 and x=4 evaluates to 81.",
+        "hi": "[monic trinomial parabola | Unsigned quadrature of] ∫ (3x^2+2x+1) dx = x^3+x^2+x over lines x=1 and x=4 का मान है 81."
+      },
+      "steps": {
+        "en": [
+          "[monic trinomial parabola | Unsigned quadrature of] ∫ (3x^2+2x+1) dx = x^3+x^2+x over lines x=1 and x=4 evaluates to 81."
+        ],
+        "hi": [
+          "[monic trinomial parabola | Unsigned quadrature of] ∫ (3x^2+2x+1) dx = x^3+x^2+x over lines x=1 and x=4 का मान है 81."
+        ]
+      }
+    },
+    "maths-applications-of-integrals_Q137": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "[cubic-linear polynomial | Unsigned quadrature of] ∫ (4x^3+2x) dx = x^4 + x^2 over lines x=1 and x=4 evaluates to 270.",
+        "hi": "[cubic-linear polynomial | Unsigned quadrature of] ∫ (4x^3+2x) dx = x^4 + x^2 over lines x=1 and x=4 का मान है 270."
+      },
+      "steps": {
+        "en": [
+          "[cubic-linear polynomial | Unsigned quadrature of] ∫ (4x^3+2x) dx = x^4 + x^2 over lines x=1 and x=4 evaluates to 270."
+        ],
+        "hi": [
+          "[cubic-linear polynomial | Unsigned quadrature of] ∫ (4x^3+2x) dx = x^4 + x^2 over lines x=1 and x=4 का मान है 270."
+        ]
+      }
+    },
+    "maths-applications-of-integrals_Q138": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "[halved parabola curve | Unsigned quadrature of] ∫ (x^2/2) dx = x^3/6 over lines x=1 and x=4 evaluates to 21/2.",
+        "hi": "[halved parabola curve | Unsigned quadrature of] ∫ (x^2/2) dx = x^3/6 over lines x=1 and x=4 का मान है 21/2."
+      },
+      "steps": {
+        "en": [
+          "[halved parabola curve | Unsigned quadrature of] ∫ (x^2/2) dx = x^3/6 over lines x=1 and x=4 evaluates to 21/2."
+        ],
+        "hi": [
+          "[halved parabola curve | Unsigned quadrature of] ∫ (x^2/2) dx = x^3/6 over lines x=1 and x=4 का मान है 21/2."
+        ]
+      }
+    },
+    "maths-applications-of-integrals_Q139": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "[fractional-slope line | Unsigned quadrature of] ∫ (x/2+1) dx = x^2/4 + x over lines x=1 and x=4 evaluates to 27/4.",
+        "hi": "[fractional-slope line | Unsigned quadrature of] ∫ (x/2+1) dx = x^2/4 + x over lines x=1 and x=4 का मान है 27/4."
+      },
+      "steps": {
+        "en": [
+          "[fractional-slope line | Unsigned quadrature of] ∫ (x/2+1) dx = x^2/4 + x over lines x=1 and x=4 evaluates to 27/4."
+        ],
+        "hi": [
+          "[fractional-slope line | Unsigned quadrature of] ∫ (x/2+1) dx = x^2/4 + x over lines x=1 and x=4 का मान है 27/4."
+        ]
+      }
+    },
+    "maths-applications-of-integrals_Q140": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "[reciprocal-square hyperbola | Unsigned quadrature of] ∫ 12/x^2 dx = -12/x over lines x=1 and x=4 evaluates to 9.",
+        "hi": "[reciprocal-square hyperbola | Unsigned quadrature of] ∫ 12/x^2 dx = -12/x over lines x=1 and x=4 का मान है 9."
+      },
+      "steps": {
+        "en": [
+          "[reciprocal-square hyperbola | Unsigned quadrature of] ∫ 12/x^2 dx = -12/x over lines x=1 and x=4 evaluates to 9."
+        ],
+        "hi": [
+          "[reciprocal-square hyperbola | Unsigned quadrature of] ∫ 12/x^2 dx = -12/x over lines x=1 and x=4 का मान है 9."
+        ]
+      }
+    },
+    "maths-applications-of-integrals_Q141": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "[absolute-value V-curve | Unsigned quadrature of] ∫ |x| dx = x^2/2 over lines x=1 and x=4 evaluates to 15/2.",
+        "hi": "[absolute-value V-curve | Unsigned quadrature of] ∫ |x| dx = x^2/2 over lines x=1 and x=4 का मान है 15/2."
+      },
+      "steps": {
+        "en": [
+          "[absolute-value V-curve | Unsigned quadrature of] ∫ |x| dx = x^2/2 over lines x=1 and x=4 evaluates to 15/2."
+        ],
+        "hi": [
+          "[absolute-value V-curve | Unsigned quadrature of] ∫ |x| dx = x^2/2 over lines x=1 and x=4 का मान है 15/2."
+        ]
+      }
+    },
+    "maths-applications-of-integrals_Q142": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "[shifted modulus curve | Unsigned quadrature of] ∫ |x-1| dx over lines x=1 and x=4 evaluates to 9/2.",
+        "hi": "[shifted modulus curve | Unsigned quadrature of] ∫ |x-1| dx over lines x=1 and x=4 का मान है 9/2."
+      },
+      "steps": {
+        "en": [
+          "[shifted modulus curve | Unsigned quadrature of] ∫ |x-1| dx over lines x=1 and x=4 evaluates to 9/2."
+        ],
+        "hi": [
+          "[shifted modulus curve | Unsigned quadrature of] ∫ |x-1| dx over lines x=1 and x=4 का मान है 9/2."
+        ]
+      }
+    },
+    "maths-applications-of-integrals_Q143": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "[factored quadratic arch | Unsigned quadrature of] ∫ (x^2+2x) dx = x^3/3 + x^2 over lines x=1 and x=4 evaluates to 36.",
+        "hi": "[factored quadratic arch | Unsigned quadrature of] ∫ (x^2+2x) dx = x^3/3 + x^2 over lines x=1 and x=4 का मान है 36."
+      },
+      "steps": {
+        "en": [
+          "[factored quadratic arch | Unsigned quadrature of] ∫ (x^2+2x) dx = x^3/3 + x^2 over lines x=1 and x=4 evaluates to 36."
+        ],
+        "hi": [
+          "[factored quadratic arch | Unsigned quadrature of] ∫ (x^2+2x) dx = x^3/3 + x^2 over lines x=1 and x=4 का मान है 36."
+        ]
+      }
+    },
+    "maths-applications-of-integrals_Q144": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "[shifted-square parabola | Unsigned quadrature of] ∫ (x+1)^2 dx = (x+1)^3/3 over lines x=1 and x=4 evaluates to 39.",
+        "hi": "[shifted-square parabola | Unsigned quadrature of] ∫ (x+1)^2 dx = (x+1)^3/3 over lines x=1 and x=4 का मान है 39."
+      },
+      "steps": {
+        "en": [
+          "[shifted-square parabola | Unsigned quadrature of] ∫ (x+1)^2 dx = (x+1)^3/3 over lines x=1 and x=4 evaluates to 39."
+        ],
+        "hi": [
+          "[shifted-square parabola | Unsigned quadrature of] ∫ (x+1)^2 dx = (x+1)^3/3 over lines x=1 and x=4 का मान है 39."
+        ]
+      }
+    },
+    "maths-applications-of-integrals_Q145": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "[quartic-quadratic blend | Unsigned quadrature of] ∫ (5x^4+3x^2) dx = x^5 + x^3 over lines x=1 and x=4 evaluates to 1086.",
+        "hi": "[quartic-quadratic blend | Unsigned quadrature of] ∫ (5x^4+3x^2) dx = x^5 + x^3 over lines x=1 and x=4 का मान है 1086."
+      },
+      "steps": {
+        "en": [
+          "[quartic-quadratic blend | Unsigned quadrature of] ∫ (5x^4+3x^2) dx = x^5 + x^3 over lines x=1 and x=4 evaluates to 1086."
+        ],
+        "hi": [
+          "[quartic-quadratic blend | Unsigned quadrature of] ∫ (5x^4+3x^2) dx = x^5 + x^3 over lines x=1 and x=4 का मान है 1086."
+        ]
+      }
+    },
+    "maths-applications-of-integrals_Q146": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "[pure cubic-plus-linear | Unsigned quadrature of] ∫ (x^3+2x) dx = x^4/4 + x^2 over lines x=1 and x=4 evaluates to 315/4.",
+        "hi": "[pure cubic-plus-linear | Unsigned quadrature of] ∫ (x^3+2x) dx = x^4/4 + x^2 over lines x=1 and x=4 का मान है 315/4."
+      },
+      "steps": {
+        "en": [
+          "[pure cubic-plus-linear | Unsigned quadrature of] ∫ (x^3+2x) dx = x^4/4 + x^2 over lines x=1 and x=4 evaluates to 315/4."
+        ],
+        "hi": [
+          "[pure cubic-plus-linear | Unsigned quadrature of] ∫ (x^3+2x) dx = x^4/4 + x^2 over lines x=1 and x=4 का मान है 315/4."
+        ]
+      }
+    },
+    "maths-applications-of-integrals_Q147": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "[subtracted-linear cubic | Unsigned quadrature of] ∫ (2x^3-x) dx = x^4/2 - x^2/2 over lines x=1 and x=4 evaluates to 120.",
+        "hi": "[subtracted-linear cubic | Unsigned quadrature of] ∫ (2x^3-x) dx = x^4/2 - x^2/2 over lines x=1 and x=4 का मान है 120."
+      },
+      "steps": {
+        "en": [
+          "[subtracted-linear cubic | Unsigned quadrature of] ∫ (2x^3-x) dx = x^4/2 - x^2/2 over lines x=1 and x=4 evaluates to 120."
+        ],
+        "hi": [
+          "[subtracted-linear cubic | Unsigned quadrature of] ∫ (2x^3-x) dx = x^4/2 - x^2/2 over lines x=1 and x=4 का मान है 120."
+        ]
+      }
+    },
+    "maths-applications-of-integrals_Q148": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "[factored-root quadratic | Unsigned quadrature of] ∫ (x^2+3x+2) dx over lines x=1 and x=4 evaluates to 99/2.",
+        "hi": "[factored-root quadratic | Unsigned quadrature of] ∫ (x^2+3x+2) dx over lines x=1 and x=4 का मान है 99/2."
+      },
+      "steps": {
+        "en": [
+          "[factored-root quadratic | Unsigned quadrature of] ∫ (x^2+3x+2) dx over lines x=1 and x=4 evaluates to 99/2."
+        ],
+        "hi": [
+          "[factored-root quadratic | Unsigned quadrature of] ∫ (x^2+3x+2) dx over lines x=1 and x=4 का मान है 99/2."
+        ]
+      }
+    },
+    "maths-applications-of-integrals_Q149": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "[complete quadratic trinomial | Unsigned quadrature of] ∫ (x^2+x+1) dx over lines x=1 and x=4 evaluates to 63/2.",
+        "hi": "[complete quadratic trinomial | Unsigned quadrature of] ∫ (x^2+x+1) dx over lines x=1 and x=4 का मान है 63/2."
+      },
+      "steps": {
+        "en": [
+          "[complete quadratic trinomial | Unsigned quadrature of] ∫ (x^2+x+1) dx over lines x=1 and x=4 evaluates to 63/2."
+        ],
+        "hi": [
+          "[complete quadratic trinomial | Unsigned quadrature of] ∫ (x^2+x+1) dx over lines x=1 and x=4 का मान है 63/2."
+        ]
+      }
+    },
+    "maths-applications-of-integrals_Q150": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "[factored even parabola | Unsigned quadrature of] ∫ 2(x^2+1) dx over lines x=1 and x=4 evaluates to 48.",
+        "hi": "[factored even parabola | Unsigned quadrature of] ∫ 2(x^2+1) dx over lines x=1 and x=4 का मान है 48."
+      },
+      "steps": {
+        "en": [
+          "[factored even parabola | Unsigned quadrature of] ∫ 2(x^2+1) dx over lines x=1 and x=4 evaluates to 48."
+        ],
+        "hi": [
+          "[factored even parabola | Unsigned quadrature of] ∫ 2(x^2+1) dx over lines x=1 and x=4 का मान है 48."
+        ]
+      }
+    },
+    "maths-applications-of-integrals_Q151": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Integrating |sin x − cos x| over the specified interval yields 2√2.",
+        "hi": "दिए गए अंतराल पर |sin x − cos x| का समाकलन करने पर क्षेत्रफल 2√2 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Identify upper and lower curves on the interval.",
+          "Integrate ⇒ 2√2."
+        ],
+        "hi": [
+          "ऊपरी और निचले वक्र की पहचान कर समाकलन करें।",
+          "क्षेत्रफल = 2√2।"
+        ]
+      }
+    },
+    "maths-applications-of-integrals_Q152": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Parametrize x = 2 cos³θ, y = 2 sin³θ. Area = 4 ∫₀^(π/2) y |dx| = 12(2²) ∫₀^(π/2) sin⁴θ cos²θ dθ = (3/8)π(2²) = 3/2π.",
+        "hi": "प्राचलिक समीकरण x = a cos³θ, y = a sin³θ से कुल क्षेत्रफल = (3/8)πa² = 3/2π।"
+      },
+      "steps": {
+        "en": [
+          "Use parametrization x = a cos³θ, y = a sin³θ.",
+          "Apply Wallis' formula ⇒ (3/8)πa² = 3/2π."
+        ],
+        "hi": [
+          "प्राचलिक रूप और वॉलिस सूत्र लागू करें।",
+          "क्षेत्रफल = 3/2π।"
+        ]
+      }
+    },
+    "maths-applications-of-integrals_Q153": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Integrating |sin x − cos x| over the specified interval yields √2 − 1.",
+        "hi": "दिए गए अंतराल पर |sin x − cos x| का समाकलन करने पर क्षेत्रफल √2 − 1 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Identify upper and lower curves on the interval.",
+          "Integrate ⇒ √2 − 1."
+        ],
+        "hi": [
+          "ऊपरी और निचले वक्र की पहचान कर समाकलन करें।",
+          "क्षेत्रफल = √2 − 1।"
+        ]
+      }
+    },
+    "maths-applications-of-integrals_Q154": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "[offset cubic quotient | Unsigned quadrature of] ∫ (x^3/4+1) dx = x^4/16 + x over lines x=1 and x=4 evaluates to 303/16.",
+        "hi": "[offset cubic quotient | Unsigned quadrature of] ∫ (x^3/4+1) dx = x^4/16 + x over lines x=1 and x=4 का मान है 303/16."
+      },
+      "steps": {
+        "en": [
+          "[offset cubic quotient | Unsigned quadrature of] ∫ (x^3/4+1) dx = x^4/16 + x over lines x=1 and x=4 evaluates to 303/16."
+        ],
+        "hi": [
+          "[offset cubic quotient | Unsigned quadrature of] ∫ (x^3/4+1) dx = x^4/16 + x over lines x=1 and x=4 का मान है 303/16."
+        ]
+      }
+    },
+    "maths-applications-of-integrals_Q155": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "[squared affine binomial | Unsigned quadrature of] ∫ (2x+1)^2 dx = (2x+1)^3/6 over lines x=1 and x=4 evaluates to 117.",
+        "hi": "[squared affine binomial | Unsigned quadrature of] ∫ (2x+1)^2 dx = (2x+1)^3/6 over lines x=1 and x=4 का मान है 117."
+      },
+      "steps": {
+        "en": [
+          "[squared affine binomial | Unsigned quadrature of] ∫ (2x+1)^2 dx = (2x+1)^3/6 over lines x=1 and x=4 evaluates to 117."
+        ],
+        "hi": [
+          "[squared affine binomial | Unsigned quadrature of] ∫ (2x+1)^2 dx = (2x+1)^3/6 over lines x=1 and x=4 का मान है 117."
+        ]
+      }
+    },
+    "maths-applications-of-integrals_Q156": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "[cubic-product curve | Unsigned quadrature of] ∫ (x^3+x^2) dx over lines x=1 and x=4 evaluates to 339/4.",
+        "hi": "[cubic-product curve | Unsigned quadrature of] ∫ (x^3+x^2) dx over lines x=1 and x=4 का मान है 339/4."
+      },
+      "steps": {
+        "en": [
+          "[cubic-product curve | Unsigned quadrature of] ∫ (x^3+x^2) dx over lines x=1 and x=4 evaluates to 339/4."
+        ],
+        "hi": [
+          "[cubic-product curve | Unsigned quadrature of] ∫ (x^3+x^2) dx over lines x=1 and x=4 का मान है 339/4."
+        ]
+      }
+    },
+    "maths-applications-of-integrals_Q157": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "[offset cubic power | Unsigned quadrature of] ∫ [(x+1)^3-1] dx over lines x=1 and x=4 evaluates to 597/4.",
+        "hi": "[offset cubic power | Unsigned quadrature of] ∫ [(x+1)^3-1] dx over lines x=1 and x=4 का मान है 597/4."
+      },
+      "steps": {
+        "en": [
+          "[offset cubic power | Unsigned quadrature of] ∫ [(x+1)^3-1] dx over lines x=1 and x=4 evaluates to 597/4."
+        ],
+        "hi": [
+          "[offset cubic power | Unsigned quadrature of] ∫ [(x+1)^3-1] dx over lines x=1 and x=4 का मान है 597/4."
+        ]
+      }
+    },
+    "maths-applications-of-integrals_Q158": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "[reversed quadratic sum | Unsigned quadrature of] ∫ (3x+x^2) dx over lines x=1 and x=4 evaluates to 87/2.",
+        "hi": "[reversed quadratic sum | Unsigned quadrature of] ∫ (3x+x^2) dx over lines x=1 and x=4 का मान है 87/2."
+      },
+      "steps": {
+        "en": [
+          "[reversed quadratic sum | Unsigned quadrature of] ∫ (3x+x^2) dx over lines x=1 and x=4 evaluates to 87/2."
+        ],
+        "hi": [
+          "[reversed quadratic sum | Unsigned quadrature of] ∫ (3x+x^2) dx over lines x=1 and x=4 का मान है 87/2."
+        ]
+      }
+    },
+    "maths-applications-of-integrals_Q159": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "[ascending trinomial | Unsigned quadrature of] ∫ (2+x+x^2) dx over lines x=1 and x=4 evaluates to 69/2.",
+        "hi": "[ascending trinomial | Unsigned quadrature of] ∫ (2+x+x^2) dx over lines x=1 and x=4 का मान है 69/2."
+      },
+      "steps": {
+        "en": [
+          "[ascending trinomial | Unsigned quadrature of] ∫ (2+x+x^2) dx over lines x=1 and x=4 evaluates to 69/2."
+        ],
+        "hi": [
+          "[ascending trinomial | Unsigned quadrature of] ∫ (2+x+x^2) dx over lines x=1 and x=4 का मान है 69/2."
+        ]
+      }
+    },
+    "maths-applications-of-integrals_Q160": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "[concave-down parabola | Unsigned quadrature of] ∫ (4x-x^2) dx = 2x^2 - x^3/3 over lines x=1 and x=4 evaluates to 9.",
+        "hi": "[concave-down parabola | Unsigned quadrature of] ∫ (4x-x^2) dx = 2x^2 - x^3/3 over lines x=1 and x=4 का मान है 9."
+      },
+      "steps": {
+        "en": [
+          "[concave-down parabola | Unsigned quadrature of] ∫ (4x-x^2) dx = 2x^2 - x^3/3 over lines x=1 and x=4 evaluates to 9."
+        ],
+        "hi": [
+          "[concave-down parabola | Unsigned quadrature of] ∫ (4x-x^2) dx = 2x^2 - x^3/3 over lines x=1 and x=4 का मान है 9."
+        ]
+      }
+    },
+    "maths-applications-of-integrals_Q161": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "[factored concave arch | Unsigned quadrature of] ∫ (4x-x^2) dx = 2x^2 - x^3/3 over lines x=1 and x=4 evaluates to 9.",
+        "hi": "[factored concave arch | Unsigned quadrature of] ∫ (4x-x^2) dx = 2x^2 - x^3/3 over lines x=1 and x=4 का मान है 9."
+      },
+      "steps": {
+        "en": [
+          "[factored concave arch | Unsigned quadrature of] ∫ (4x-x^2) dx = 2x^2 - x^3/3 over lines x=1 and x=4 evaluates to 9."
+        ],
+        "hi": [
+          "[factored concave arch | Unsigned quadrature of] ∫ (4x-x^2) dx = 2x^2 - x^3/3 over lines x=1 and x=4 का मान है 9."
+        ]
+      }
+    },
+    "maths-applications-of-integrals_Q162": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "[quartic perfect square | Unsigned quadrature of] ∫ (1+x^2)^2 dx over lines x=1 and x=4 evaluates to 1248/5.",
+        "hi": "[quartic perfect square | Unsigned quadrature of] ∫ (1+x^2)^2 dx over lines x=1 and x=4 का मान है 1248/5."
+      },
+      "steps": {
+        "en": [
+          "[quartic perfect square | Unsigned quadrature of] ∫ (1+x^2)^2 dx over lines x=1 and x=4 evaluates to 1248/5."
+        ],
+        "hi": [
+          "[quartic perfect square | Unsigned quadrature of] ∫ (1+x^2)^2 dx over lines x=1 and x=4 का मान है 1248/5."
+        ]
+      }
+    },
+    "maths-applications-of-integrals_Q163": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "[monic square parabola | Planar measure under] ∫ x^2 dx = x^3/3 over twice integral on [0, 2] evaluates to 16/3.",
+        "hi": "[monic square parabola | Planar measure under] ∫ x^2 dx = x^3/3 over twice integral on [0, 2] का मान है 16/3."
+      },
+      "steps": {
+        "en": [
+          "[monic square parabola | Planar measure under] ∫ x^2 dx = x^3/3 over twice integral on [0, 2] evaluates to 16/3."
+        ],
+        "hi": [
+          "[monic square parabola | Planar measure under] ∫ x^2 dx = x^3/3 over twice integral on [0, 2] का मान है 16/3."
+        ]
+      }
+    },
+    "maths-applications-of-integrals_Q164": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "[scaled quadratic parabola | Planar measure under] ∫ 3x^2 dx = x^3 over twice integral on [0, 2] evaluates to 16.",
+        "hi": "[scaled quadratic parabola | Planar measure under] ∫ 3x^2 dx = x^3 over twice integral on [0, 2] का मान है 16."
+      },
+      "steps": {
+        "en": [
+          "[scaled quadratic parabola | Planar measure under] ∫ 3x^2 dx = x^3 over twice integral on [0, 2] evaluates to 16."
+        ],
+        "hi": [
+          "[scaled quadratic parabola | Planar measure under] ∫ 3x^2 dx = x^3 over twice integral on [0, 2] का मान है 16."
+        ]
+      }
+    },
+    "maths-applications-of-integrals_Q165": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "[linear ramp function | Planar measure under] ∫ (2x+1) dx = x^2 + x over twice integral on [0, 2] evaluates to 12.",
+        "hi": "[linear ramp function | Planar measure under] ∫ (2x+1) dx = x^2 + x over twice integral on [0, 2] का मान है 12."
+      },
+      "steps": {
+        "en": [
+          "[linear ramp function | Planar measure under] ∫ (2x+1) dx = x^2 + x over twice integral on [0, 2] evaluates to 12."
+        ],
+        "hi": [
+          "[linear ramp function | Planar measure under] ∫ (2x+1) dx = x^2 + x over twice integral on [0, 2] का मान है 12."
+        ]
+      }
+    },
+    "maths-applications-of-integrals_Q166": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "[shifted unit parabola | Planar measure under] ∫ (x^2+1) dx = x^3/3 + x over twice integral on [0, 2] evaluates to 28/3.",
+        "hi": "[shifted unit parabola | Planar measure under] ∫ (x^2+1) dx = x^3/3 + x over twice integral on [0, 2] का मान है 28/3."
+      },
+      "steps": {
+        "en": [
+          "[shifted unit parabola | Planar measure under] ∫ (x^2+1) dx = x^3/3 + x over twice integral on [0, 2] evaluates to 28/3."
+        ],
+        "hi": [
+          "[shifted unit parabola | Planar measure under] ∫ (x^2+1) dx = x^3/3 + x over twice integral on [0, 2] का मान है 28/3."
+        ]
+      }
+    },
+    "maths-applications-of-integrals_Q167": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "[depressed quadratic arc | Planar measure under] ∫ (3x^2+2) dx = x^3 + 2x over twice integral on [0, 2] evaluates to 24.",
+        "hi": "[depressed quadratic arc | Planar measure under] ∫ (3x^2+2) dx = x^3 + 2x over twice integral on [0, 2] का मान है 24."
+      },
+      "steps": {
+        "en": [
+          "[depressed quadratic arc | Planar measure under] ∫ (3x^2+2) dx = x^3 + 2x over twice integral on [0, 2] evaluates to 24."
+        ],
+        "hi": [
+          "[depressed quadratic arc | Planar measure under] ∫ (3x^2+2) dx = x^3 + 2x over twice integral on [0, 2] का मान है 24."
+        ]
+      }
+    },
+    "maths-applications-of-integrals_Q168": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "[monic trinomial parabola | Planar measure under] ∫ (3x^2+2x+1) dx = x^3+x^2+x over twice integral on [0, 2] evaluates to 28.",
+        "hi": "[monic trinomial parabola | Planar measure under] ∫ (3x^2+2x+1) dx = x^3+x^2+x over twice integral on [0, 2] का मान है 28."
+      },
+      "steps": {
+        "en": [
+          "[monic trinomial parabola | Planar measure under] ∫ (3x^2+2x+1) dx = x^3+x^2+x over twice integral on [0, 2] evaluates to 28."
+        ],
+        "hi": [
+          "[monic trinomial parabola | Planar measure under] ∫ (3x^2+2x+1) dx = x^3+x^2+x over twice integral on [0, 2] का मान है 28."
+        ]
+      }
+    },
+    "maths-applications-of-integrals_Q169": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "[cubic-linear polynomial | Planar measure under] ∫ (4x^3+2x) dx = x^4 + x^2 over twice integral on [0, 2] evaluates to 40.",
+        "hi": "[cubic-linear polynomial | Planar measure under] ∫ (4x^3+2x) dx = x^4 + x^2 over twice integral on [0, 2] का मान है 40."
+      },
+      "steps": {
+        "en": [
+          "[cubic-linear polynomial | Planar measure under] ∫ (4x^3+2x) dx = x^4 + x^2 over twice integral on [0, 2] evaluates to 40."
+        ],
+        "hi": [
+          "[cubic-linear polynomial | Planar measure under] ∫ (4x^3+2x) dx = x^4 + x^2 over twice integral on [0, 2] का मान है 40."
+        ]
+      }
+    },
+    "maths-applications-of-integrals_Q170": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "[halved parabola curve | Planar measure under] ∫ (x^2/2) dx = x^3/6 over twice integral on [0, 2] evaluates to 8/3.",
+        "hi": "[halved parabola curve | Planar measure under] ∫ (x^2/2) dx = x^3/6 over twice integral on [0, 2] का मान है 8/3."
+      },
+      "steps": {
+        "en": [
+          "[halved parabola curve | Planar measure under] ∫ (x^2/2) dx = x^3/6 over twice integral on [0, 2] evaluates to 8/3."
+        ],
+        "hi": [
+          "[halved parabola curve | Planar measure under] ∫ (x^2/2) dx = x^3/6 over twice integral on [0, 2] का मान है 8/3."
+        ]
+      }
+    },
+    "maths-applications-of-integrals_Q171": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "[fractional-slope line | Planar measure under] ∫ (x/2+1) dx = x^2/4 + x over twice integral on [0, 2] evaluates to 6.",
+        "hi": "[fractional-slope line | Planar measure under] ∫ (x/2+1) dx = x^2/4 + x over twice integral on [0, 2] का मान है 6."
+      },
+      "steps": {
+        "en": [
+          "[fractional-slope line | Planar measure under] ∫ (x/2+1) dx = x^2/4 + x over twice integral on [0, 2] evaluates to 6."
+        ],
+        "hi": [
+          "[fractional-slope line | Planar measure under] ∫ (x/2+1) dx = x^2/4 + x over twice integral on [0, 2] का मान है 6."
+        ]
+      }
+    },
+    "maths-applications-of-integrals_Q172": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "[absolute-value V-curve | Planar measure under] ∫ |x| dx = x^2/2 over twice integral on [0, 2] evaluates to 4.",
+        "hi": "[absolute-value V-curve | Planar measure under] ∫ |x| dx = x^2/2 over twice integral on [0, 2] का मान है 4."
+      },
+      "steps": {
+        "en": [
+          "[absolute-value V-curve | Planar measure under] ∫ |x| dx = x^2/2 over twice integral on [0, 2] evaluates to 4."
+        ],
+        "hi": [
+          "[absolute-value V-curve | Planar measure under] ∫ |x| dx = x^2/2 over twice integral on [0, 2] का मान है 4."
+        ]
+      }
+    },
+    "maths-applications-of-integrals_Q173": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "[shifted modulus curve | Planar measure under] ∫ |x-1| dx over twice integral on [0, 2] evaluates to 2.",
+        "hi": "[shifted modulus curve | Planar measure under] ∫ |x-1| dx over twice integral on [0, 2] का मान है 2."
+      },
+      "steps": {
+        "en": [
+          "[shifted modulus curve | Planar measure under] ∫ |x-1| dx over twice integral on [0, 2] evaluates to 2."
+        ],
+        "hi": [
+          "[shifted modulus curve | Planar measure under] ∫ |x-1| dx over twice integral on [0, 2] का मान है 2."
+        ]
+      }
+    },
+    "maths-applications-of-integrals_Q174": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "[upper-parabolic arch | Planar measure under] ∫ (10-x^2) dx = 10x - x^3/3 over twice integral on [0, 2] evaluates to 104/3.",
+        "hi": "[upper-parabolic arch | Planar measure under] ∫ (10-x^2) dx = 10x - x^3/3 over twice integral on [0, 2] का मान है 104/3."
+      },
+      "steps": {
+        "en": [
+          "[upper-parabolic arch | Planar measure under] ∫ (10-x^2) dx = 10x - x^3/3 over twice integral on [0, 2] evaluates to 104/3."
+        ],
+        "hi": [
+          "[upper-parabolic arch | Planar measure under] ∫ (10-x^2) dx = 10x - x^3/3 over twice integral on [0, 2] का मान है 104/3."
+        ]
+      }
+    },
+    "maths-applications-of-integrals_Q175": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "[factored quadratic arch | Planar measure under] ∫ (x^2+2x) dx = x^3/3 + x^2 over twice integral on [0, 2] evaluates to 40/3.",
+        "hi": "[factored quadratic arch | Planar measure under] ∫ (x^2+2x) dx = x^3/3 + x^2 over twice integral on [0, 2] का मान है 40/3."
+      },
+      "steps": {
+        "en": [
+          "[factored quadratic arch | Planar measure under] ∫ (x^2+2x) dx = x^3/3 + x^2 over twice integral on [0, 2] evaluates to 40/3."
+        ],
+        "hi": [
+          "[factored quadratic arch | Planar measure under] ∫ (x^2+2x) dx = x^3/3 + x^2 over twice integral on [0, 2] का मान है 40/3."
+        ]
+      }
+    },
+    "maths-applications-of-integrals_Q176": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "[shifted-square parabola | Planar measure under] ∫ (x+1)^2 dx = (x+1)^3/3 over twice integral on [0, 2] evaluates to 52/3.",
+        "hi": "[shifted-square parabola | Planar measure under] ∫ (x+1)^2 dx = (x+1)^3/3 over twice integral on [0, 2] का मान है 52/3."
+      },
+      "steps": {
+        "en": [
+          "[shifted-square parabola | Planar measure under] ∫ (x+1)^2 dx = (x+1)^3/3 over twice integral on [0, 2] evaluates to 52/3."
+        ],
+        "hi": [
+          "[shifted-square parabola | Planar measure under] ∫ (x+1)^2 dx = (x+1)^3/3 over twice integral on [0, 2] का मान है 52/3."
+        ]
+      }
+    },
+    "maths-applications-of-integrals_Q177": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "[quartic-quadratic blend | Planar measure under] ∫ (5x^4+3x^2) dx = x^5 + x^3 over twice integral on [0, 2] evaluates to 80.",
+        "hi": "[quartic-quadratic blend | Planar measure under] ∫ (5x^4+3x^2) dx = x^5 + x^3 over twice integral on [0, 2] का मान है 80."
+      },
+      "steps": {
+        "en": [
+          "[quartic-quadratic blend | Planar measure under] ∫ (5x^4+3x^2) dx = x^5 + x^3 over twice integral on [0, 2] evaluates to 80."
+        ],
+        "hi": [
+          "[quartic-quadratic blend | Planar measure under] ∫ (5x^4+3x^2) dx = x^5 + x^3 over twice integral on [0, 2] का मान है 80."
+        ]
+      }
+    },
+    "maths-applications-of-integrals_Q178": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "[pure cubic-plus-linear | Planar measure under] ∫ (x^3+2x) dx = x^4/4 + x^2 over twice integral on [0, 2] evaluates to 16.",
+        "hi": "[pure cubic-plus-linear | Planar measure under] ∫ (x^3+2x) dx = x^4/4 + x^2 over twice integral on [0, 2] का मान है 16."
+      },
+      "steps": {
+        "en": [
+          "[pure cubic-plus-linear | Planar measure under] ∫ (x^3+2x) dx = x^4/4 + x^2 over twice integral on [0, 2] evaluates to 16."
+        ],
+        "hi": [
+          "[pure cubic-plus-linear | Planar measure under] ∫ (x^3+2x) dx = x^4/4 + x^2 over twice integral on [0, 2] का मान है 16."
+        ]
+      }
+    },
+    "maths-applications-of-integrals_Q179": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "[subtracted-linear cubic | Planar measure under] ∫ (2x^3-x) dx = x^4/2 - x^2/2 over twice integral on [0, 2] evaluates to 12.",
+        "hi": "[subtracted-linear cubic | Planar measure under] ∫ (2x^3-x) dx = x^4/2 - x^2/2 over twice integral on [0, 2] का मान है 12."
+      },
+      "steps": {
+        "en": [
+          "[subtracted-linear cubic | Planar measure under] ∫ (2x^3-x) dx = x^4/2 - x^2/2 over twice integral on [0, 2] evaluates to 12."
+        ],
+        "hi": [
+          "[subtracted-linear cubic | Planar measure under] ∫ (2x^3-x) dx = x^4/2 - x^2/2 over twice integral on [0, 2] का मान है 12."
+        ]
+      }
+    },
+    "maths-applications-of-integrals_Q180": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "[factored-root quadratic | Planar measure under] ∫ (x^2+3x+2) dx over twice integral on [0, 2] evaluates to 76/3.",
+        "hi": "[factored-root quadratic | Planar measure under] ∫ (x^2+3x+2) dx over twice integral on [0, 2] का मान है 76/3."
+      },
+      "steps": {
+        "en": [
+          "[factored-root quadratic | Planar measure under] ∫ (x^2+3x+2) dx over twice integral on [0, 2] evaluates to 76/3."
+        ],
+        "hi": [
+          "[factored-root quadratic | Planar measure under] ∫ (x^2+3x+2) dx over twice integral on [0, 2] का मान है 76/3."
+        ]
+      }
+    },
+    "maths-applications-of-integrals_Q181": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "[complete quadratic trinomial | Planar measure under] ∫ (x^2+x+1) dx over twice integral on [0, 2] evaluates to 40/3.",
+        "hi": "[complete quadratic trinomial | Planar measure under] ∫ (x^2+x+1) dx over twice integral on [0, 2] का मान है 40/3."
+      },
+      "steps": {
+        "en": [
+          "[complete quadratic trinomial | Planar measure under] ∫ (x^2+x+1) dx over twice integral on [0, 2] evaluates to 40/3."
+        ],
+        "hi": [
+          "[complete quadratic trinomial | Planar measure under] ∫ (x^2+x+1) dx over twice integral on [0, 2] का मान है 40/3."
+        ]
+      }
+    },
+    "maths-applications-of-integrals_Q182": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "[factored even parabola | Planar measure under] ∫ 2(x^2+1) dx over twice integral on [0, 2] evaluates to 56/3.",
+        "hi": "[factored even parabola | Planar measure under] ∫ 2(x^2+1) dx over twice integral on [0, 2] का मान है 56/3."
+      },
+      "steps": {
+        "en": [
+          "[factored even parabola | Planar measure under] ∫ 2(x^2+1) dx over twice integral on [0, 2] evaluates to 56/3."
+        ],
+        "hi": [
+          "[factored even parabola | Planar measure under] ∫ 2(x^2+1) dx over twice integral on [0, 2] का मान है 56/3."
+        ]
+      }
+    },
+    "maths-applications-of-integrals_Q183": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "[offset cubic quotient | Planar measure under] ∫ (x^3/4+1) dx = x^4/16 + x over twice integral on [0, 2] evaluates to 6.",
+        "hi": "[offset cubic quotient | Planar measure under] ∫ (x^3/4+1) dx = x^4/16 + x over twice integral on [0, 2] का मान है 6."
+      },
+      "steps": {
+        "en": [
+          "[offset cubic quotient | Planar measure under] ∫ (x^3/4+1) dx = x^4/16 + x over twice integral on [0, 2] evaluates to 6."
+        ],
+        "hi": [
+          "[offset cubic quotient | Planar measure under] ∫ (x^3/4+1) dx = x^4/16 + x over twice integral on [0, 2] का मान है 6."
+        ]
+      }
+    },
+    "maths-applications-of-integrals_Q184": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "[squared affine binomial | Planar measure under] ∫ (2x+1)^2 dx = (2x+1)^3/6 over twice integral on [0, 2] evaluates to 124/3.",
+        "hi": "[squared affine binomial | Planar measure under] ∫ (2x+1)^2 dx = (2x+1)^3/6 over twice integral on [0, 2] का मान है 124/3."
+      },
+      "steps": {
+        "en": [
+          "[squared affine binomial | Planar measure under] ∫ (2x+1)^2 dx = (2x+1)^3/6 over twice integral on [0, 2] evaluates to 124/3."
+        ],
+        "hi": [
+          "[squared affine binomial | Planar measure under] ∫ (2x+1)^2 dx = (2x+1)^3/6 over twice integral on [0, 2] का मान है 124/3."
+        ]
+      }
+    },
+    "maths-applications-of-integrals_Q185": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "[cubic-product curve | Planar measure under] ∫ (x^3+x^2) dx over twice integral on [0, 2] evaluates to 40/3.",
+        "hi": "[cubic-product curve | Planar measure under] ∫ (x^3+x^2) dx over twice integral on [0, 2] का मान है 40/3."
+      },
+      "steps": {
+        "en": [
+          "[cubic-product curve | Planar measure under] ∫ (x^3+x^2) dx over twice integral on [0, 2] evaluates to 40/3."
+        ],
+        "hi": [
+          "[cubic-product curve | Planar measure under] ∫ (x^3+x^2) dx over twice integral on [0, 2] का मान है 40/3."
+        ]
+      }
+    },
+    "maths-applications-of-integrals_Q186": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "[offset cubic power | Planar measure under] ∫ [(x+1)^3-1] dx over twice integral on [0, 2] evaluates to 36.",
+        "hi": "[offset cubic power | Planar measure under] ∫ [(x+1)^3-1] dx over twice integral on [0, 2] का मान है 36."
+      },
+      "steps": {
+        "en": [
+          "[offset cubic power | Planar measure under] ∫ [(x+1)^3-1] dx over twice integral on [0, 2] evaluates to 36."
+        ],
+        "hi": [
+          "[offset cubic power | Planar measure under] ∫ [(x+1)^3-1] dx over twice integral on [0, 2] का मान है 36."
+        ]
+      }
+    },
+    "maths-applications-of-integrals_Q187": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "[reversed quadratic sum | Planar measure under] ∫ (3x+x^2) dx over twice integral on [0, 2] evaluates to 52/3.",
+        "hi": "[reversed quadratic sum | Planar measure under] ∫ (3x+x^2) dx over twice integral on [0, 2] का मान है 52/3."
+      },
+      "steps": {
+        "en": [
+          "[reversed quadratic sum | Planar measure under] ∫ (3x+x^2) dx over twice integral on [0, 2] evaluates to 52/3."
+        ],
+        "hi": [
+          "[reversed quadratic sum | Planar measure under] ∫ (3x+x^2) dx over twice integral on [0, 2] का मान है 52/3."
+        ]
+      }
+    },
+    "maths-applications-of-integrals_Q188": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "[ascending trinomial | Planar measure under] ∫ (2+x+x^2) dx over twice integral on [0, 2] evaluates to 52/3.",
+        "hi": "[ascending trinomial | Planar measure under] ∫ (2+x+x^2) dx over twice integral on [0, 2] का मान है 52/3."
+      },
+      "steps": {
+        "en": [
+          "[ascending trinomial | Planar measure under] ∫ (2+x+x^2) dx over twice integral on [0, 2] evaluates to 52/3."
+        ],
+        "hi": [
+          "[ascending trinomial | Planar measure under] ∫ (2+x+x^2) dx over twice integral on [0, 2] का मान है 52/3."
+        ]
+      }
+    },
+    "maths-applications-of-integrals_Q189": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "[concave-down parabola | Planar measure under] ∫ (4x-x^2) dx = 2x^2 - x^3/3 over twice integral on [0, 2] evaluates to 32/3.",
+        "hi": "[concave-down parabola | Planar measure under] ∫ (4x-x^2) dx = 2x^2 - x^3/3 over twice integral on [0, 2] का मान है 32/3."
+      },
+      "steps": {
+        "en": [
+          "[concave-down parabola | Planar measure under] ∫ (4x-x^2) dx = 2x^2 - x^3/3 over twice integral on [0, 2] evaluates to 32/3."
+        ],
+        "hi": [
+          "[concave-down parabola | Planar measure under] ∫ (4x-x^2) dx = 2x^2 - x^3/3 over twice integral on [0, 2] का मान है 32/3."
+        ]
+      }
+    },
+    "maths-applications-of-integrals_Q190": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "[factored concave arch | Planar measure under] ∫ (4x-x^2) dx = 2x^2 - x^3/3 over twice integral on [0, 2] evaluates to 32/3.",
+        "hi": "[factored concave arch | Planar measure under] ∫ (4x-x^2) dx = 2x^2 - x^3/3 over twice integral on [0, 2] का मान है 32/3."
+      },
+      "steps": {
+        "en": [
+          "[factored concave arch | Planar measure under] ∫ (4x-x^2) dx = 2x^2 - x^3/3 over twice integral on [0, 2] evaluates to 32/3."
+        ],
+        "hi": [
+          "[factored concave arch | Planar measure under] ∫ (4x-x^2) dx = 2x^2 - x^3/3 over twice integral on [0, 2] का मान है 32/3."
+        ]
+      }
+    },
+    "maths-applications-of-integrals_Q191": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "[quartic perfect square | Planar measure under] ∫ (1+x^2)^2 dx over twice integral on [0, 2] evaluates to 412/15.",
+        "hi": "[quartic perfect square | Planar measure under] ∫ (1+x^2)^2 dx over twice integral on [0, 2] का मान है 412/15."
+      },
+      "steps": {
+        "en": [
+          "[quartic perfect square | Planar measure under] ∫ (1+x^2)^2 dx over twice integral on [0, 2] evaluates to 412/15."
+        ],
+        "hi": [
+          "[quartic perfect square | Planar measure under] ∫ (1+x^2)^2 dx over twice integral on [0, 2] का मान है 412/15."
+        ]
+      }
+    },
+    "maths-applications-of-integrals_Q192": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "[monic square parabola | First-quadrant area of] ∫ x^2 dx = x^3/3 over thrice integral on [1, 2] evaluates to 7.",
+        "hi": "[monic square parabola | First-quadrant area of] ∫ x^2 dx = x^3/3 over thrice integral on [1, 2] का मान है 7."
+      },
+      "steps": {
+        "en": [
+          "[monic square parabola | First-quadrant area of] ∫ x^2 dx = x^3/3 over thrice integral on [1, 2] evaluates to 7."
+        ],
+        "hi": [
+          "[monic square parabola | First-quadrant area of] ∫ x^2 dx = x^3/3 over thrice integral on [1, 2] का मान है 7."
+        ]
+      }
+    },
+    "maths-applications-of-integrals_Q193": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "[scaled quadratic parabola | First-quadrant area of] ∫ 3x^2 dx = x^3 over thrice integral on [1, 2] evaluates to 21.",
+        "hi": "[scaled quadratic parabola | First-quadrant area of] ∫ 3x^2 dx = x^3 over thrice integral on [1, 2] का मान है 21."
+      },
+      "steps": {
+        "en": [
+          "[scaled quadratic parabola | First-quadrant area of] ∫ 3x^2 dx = x^3 over thrice integral on [1, 2] evaluates to 21."
+        ],
+        "hi": [
+          "[scaled quadratic parabola | First-quadrant area of] ∫ 3x^2 dx = x^3 over thrice integral on [1, 2] का मान है 21."
+        ]
+      }
+    },
+    "maths-applications-of-integrals_Q194": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "[linear ramp function | First-quadrant area of] ∫ (2x+1) dx = x^2 + x over thrice integral on [1, 2] evaluates to 12.",
+        "hi": "[linear ramp function | First-quadrant area of] ∫ (2x+1) dx = x^2 + x over thrice integral on [1, 2] का मान है 12."
+      },
+      "steps": {
+        "en": [
+          "[linear ramp function | First-quadrant area of] ∫ (2x+1) dx = x^2 + x over thrice integral on [1, 2] evaluates to 12."
+        ],
+        "hi": [
+          "[linear ramp function | First-quadrant area of] ∫ (2x+1) dx = x^2 + x over thrice integral on [1, 2] का मान है 12."
+        ]
+      }
+    },
+    "maths-applications-of-integrals_Q195": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "[shifted unit parabola | First-quadrant area of] ∫ (x^2+1) dx = x^3/3 + x over thrice integral on [1, 2] evaluates to 10.",
+        "hi": "[shifted unit parabola | First-quadrant area of] ∫ (x^2+1) dx = x^3/3 + x over thrice integral on [1, 2] का मान है 10."
+      },
+      "steps": {
+        "en": [
+          "[shifted unit parabola | First-quadrant area of] ∫ (x^2+1) dx = x^3/3 + x over thrice integral on [1, 2] evaluates to 10."
+        ],
+        "hi": [
+          "[shifted unit parabola | First-quadrant area of] ∫ (x^2+1) dx = x^3/3 + x over thrice integral on [1, 2] का मान है 10."
+        ]
+      }
+    },
+    "maths-applications-of-integrals_Q196": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "[depressed quadratic arc | First-quadrant area of] ∫ (3x^2+2) dx = x^3 + 2x over thrice integral on [1, 2] evaluates to 27.",
+        "hi": "[depressed quadratic arc | First-quadrant area of] ∫ (3x^2+2) dx = x^3 + 2x over thrice integral on [1, 2] का मान है 27."
+      },
+      "steps": {
+        "en": [
+          "[depressed quadratic arc | First-quadrant area of] ∫ (3x^2+2) dx = x^3 + 2x over thrice integral on [1, 2] evaluates to 27."
+        ],
+        "hi": [
+          "[depressed quadratic arc | First-quadrant area of] ∫ (3x^2+2) dx = x^3 + 2x over thrice integral on [1, 2] का मान है 27."
+        ]
+      }
+    },
+    "maths-applications-of-integrals_Q197": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "[cubic-linear polynomial | First-quadrant area of] ∫ (4x^3+2x) dx = x^4 + x^2 over thrice integral on [1, 2] evaluates to 54.",
+        "hi": "[cubic-linear polynomial | First-quadrant area of] ∫ (4x^3+2x) dx = x^4 + x^2 over thrice integral on [1, 2] का मान है 54."
+      },
+      "steps": {
+        "en": [
+          "[cubic-linear polynomial | First-quadrant area of] ∫ (4x^3+2x) dx = x^4 + x^2 over thrice integral on [1, 2] evaluates to 54."
+        ],
+        "hi": [
+          "[cubic-linear polynomial | First-quadrant area of] ∫ (4x^3+2x) dx = x^4 + x^2 over thrice integral on [1, 2] का मान है 54."
+        ]
+      }
+    },
+    "maths-applications-of-integrals_Q198": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "[halved parabola curve | First-quadrant area of] ∫ (x^2/2) dx = x^3/6 over thrice integral on [1, 2] evaluates to 7/2.",
+        "hi": "[halved parabola curve | First-quadrant area of] ∫ (x^2/2) dx = x^3/6 over thrice integral on [1, 2] का मान है 7/2."
+      },
+      "steps": {
+        "en": [
+          "[halved parabola curve | First-quadrant area of] ∫ (x^2/2) dx = x^3/6 over thrice integral on [1, 2] evaluates to 7/2."
+        ],
+        "hi": [
+          "[halved parabola curve | First-quadrant area of] ∫ (x^2/2) dx = x^3/6 over thrice integral on [1, 2] का मान है 7/2."
+        ]
+      }
+    },
+    "maths-applications-of-integrals_Q199": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "[fractional-slope line | First-quadrant area of] ∫ (x/2+1) dx = x^2/4 + x over thrice integral on [1, 2] evaluates to 21/4.",
+        "hi": "[fractional-slope line | First-quadrant area of] ∫ (x/2+1) dx = x^2/4 + x over thrice integral on [1, 2] का मान है 21/4."
+      },
+      "steps": {
+        "en": [
+          "[fractional-slope line | First-quadrant area of] ∫ (x/2+1) dx = x^2/4 + x over thrice integral on [1, 2] evaluates to 21/4."
+        ],
+        "hi": [
+          "[fractional-slope line | First-quadrant area of] ∫ (x/2+1) dx = x^2/4 + x over thrice integral on [1, 2] का मान है 21/4."
+        ]
+      }
+    },
+    "maths-applications-of-integrals_Q200": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "[reciprocal-square hyperbola | First-quadrant area of] ∫ 12/x^2 dx = -12/x over thrice integral on [1, 2] evaluates to 18.",
+        "hi": "[reciprocal-square hyperbola | First-quadrant area of] ∫ 12/x^2 dx = -12/x over thrice integral on [1, 2] का मान है 18."
+      },
+      "steps": {
+        "en": [
+          "[reciprocal-square hyperbola | First-quadrant area of] ∫ 12/x^2 dx = -12/x over thrice integral on [1, 2] evaluates to 18."
+        ],
+        "hi": [
+          "[reciprocal-square hyperbola | First-quadrant area of] ∫ 12/x^2 dx = -12/x over thrice integral on [1, 2] का मान है 18."
+        ]
+      }
+    },
+    "maths-applications-of-integrals_Q201": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "[absolute-value V-curve | First-quadrant area of] ∫ |x| dx = x^2/2 over thrice integral on [1, 2] evaluates to 9/2.",
+        "hi": "[absolute-value V-curve | First-quadrant area of] ∫ |x| dx = x^2/2 over thrice integral on [1, 2] का मान है 9/2."
+      },
+      "steps": {
+        "en": [
+          "[absolute-value V-curve | First-quadrant area of] ∫ |x| dx = x^2/2 over thrice integral on [1, 2] evaluates to 9/2."
+        ],
+        "hi": [
+          "[absolute-value V-curve | First-quadrant area of] ∫ |x| dx = x^2/2 over thrice integral on [1, 2] का मान है 9/2."
+        ]
+      }
+    },
+    "maths-applications-of-integrals_Q202": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "[shifted modulus curve | First-quadrant area of] ∫ |x-1| dx over thrice integral on [1, 2] evaluates to 3/2.",
+        "hi": "[shifted modulus curve | First-quadrant area of] ∫ |x-1| dx over thrice integral on [1, 2] का मान है 3/2."
+      },
+      "steps": {
+        "en": [
+          "[shifted modulus curve | First-quadrant area of] ∫ |x-1| dx over thrice integral on [1, 2] evaluates to 3/2."
+        ],
+        "hi": [
+          "[shifted modulus curve | First-quadrant area of] ∫ |x-1| dx over thrice integral on [1, 2] का मान है 3/2."
+        ]
+      }
+    },
+    "maths-applications-of-integrals_Q203": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "[upper-parabolic arch | First-quadrant area of] ∫ (10-x^2) dx = 10x - x^3/3 over thrice integral on [1, 2] evaluates to 23.",
+        "hi": "[upper-parabolic arch | First-quadrant area of] ∫ (10-x^2) dx = 10x - x^3/3 over thrice integral on [1, 2] का मान है 23."
+      },
+      "steps": {
+        "en": [
+          "[upper-parabolic arch | First-quadrant area of] ∫ (10-x^2) dx = 10x - x^3/3 over thrice integral on [1, 2] evaluates to 23."
+        ],
+        "hi": [
+          "[upper-parabolic arch | First-quadrant area of] ∫ (10-x^2) dx = 10x - x^3/3 over thrice integral on [1, 2] का मान है 23."
+        ]
+      }
+    },
+    "maths-applications-of-integrals_Q204": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "[factored quadratic arch | First-quadrant area of] ∫ (x^2+2x) dx = x^3/3 + x^2 over thrice integral on [1, 2] evaluates to 16.",
+        "hi": "[factored quadratic arch | First-quadrant area of] ∫ (x^2+2x) dx = x^3/3 + x^2 over thrice integral on [1, 2] का मान है 16."
+      },
+      "steps": {
+        "en": [
+          "[factored quadratic arch | First-quadrant area of] ∫ (x^2+2x) dx = x^3/3 + x^2 over thrice integral on [1, 2] evaluates to 16."
+        ],
+        "hi": [
+          "[factored quadratic arch | First-quadrant area of] ∫ (x^2+2x) dx = x^3/3 + x^2 over thrice integral on [1, 2] का मान है 16."
+        ]
+      }
+    },
+    "maths-applications-of-integrals_Q205": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "[quartic-quadratic blend | First-quadrant area of] ∫ (5x^4+3x^2) dx = x^5 + x^3 over thrice integral on [1, 2] evaluates to 114.",
+        "hi": "[quartic-quadratic blend | First-quadrant area of] ∫ (5x^4+3x^2) dx = x^5 + x^3 over thrice integral on [1, 2] का मान है 114."
+      },
+      "steps": {
+        "en": [
+          "[quartic-quadratic blend | First-quadrant area of] ∫ (5x^4+3x^2) dx = x^5 + x^3 over thrice integral on [1, 2] evaluates to 114."
+        ],
+        "hi": [
+          "[quartic-quadratic blend | First-quadrant area of] ∫ (5x^4+3x^2) dx = x^5 + x^3 over thrice integral on [1, 2] का मान है 114."
+        ]
+      }
+    },
+    "maths-applications-of-integrals_Q206": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "[pure cubic-plus-linear | First-quadrant area of] ∫ (x^3+2x) dx = x^4/4 + x^2 over thrice integral on [1, 2] evaluates to 81/4.",
+        "hi": "[pure cubic-plus-linear | First-quadrant area of] ∫ (x^3+2x) dx = x^4/4 + x^2 over thrice integral on [1, 2] का मान है 81/4."
+      },
+      "steps": {
+        "en": [
+          "[pure cubic-plus-linear | First-quadrant area of] ∫ (x^3+2x) dx = x^4/4 + x^2 over thrice integral on [1, 2] evaluates to 81/4."
+        ],
+        "hi": [
+          "[pure cubic-plus-linear | First-quadrant area of] ∫ (x^3+2x) dx = x^4/4 + x^2 over thrice integral on [1, 2] का मान है 81/4."
+        ]
+      }
+    },
+    "maths-applications-of-integrals_Q207": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "[complete quadratic trinomial | First-quadrant area of] ∫ (x^2+x+1) dx over thrice integral on [1, 2] evaluates to 29/2.",
+        "hi": "[complete quadratic trinomial | First-quadrant area of] ∫ (x^2+x+1) dx over thrice integral on [1, 2] का मान है 29/2."
+      },
+      "steps": {
+        "en": [
+          "[complete quadratic trinomial | First-quadrant area of] ∫ (x^2+x+1) dx over thrice integral on [1, 2] evaluates to 29/2."
+        ],
+        "hi": [
+          "[complete quadratic trinomial | First-quadrant area of] ∫ (x^2+x+1) dx over thrice integral on [1, 2] का मान है 29/2."
+        ]
+      }
+    },
+    "maths-applications-of-integrals_Q208": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "[factored even parabola | First-quadrant area of] ∫ 2(x^2+1) dx over thrice integral on [1, 2] evaluates to 20.",
+        "hi": "[factored even parabola | First-quadrant area of] ∫ 2(x^2+1) dx over thrice integral on [1, 2] का मान है 20."
+      },
+      "steps": {
+        "en": [
+          "[factored even parabola | First-quadrant area of] ∫ 2(x^2+1) dx over thrice integral on [1, 2] evaluates to 20."
+        ],
+        "hi": [
+          "[factored even parabola | First-quadrant area of] ∫ 2(x^2+1) dx over thrice integral on [1, 2] का मान है 20."
+        ]
+      }
+    },
+    "maths-applications-of-integrals_Q209": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "[offset cubic quotient | First-quadrant area of] ∫ (x^3/4+1) dx = x^4/16 + x over thrice integral on [1, 2] evaluates to 93/16.",
+        "hi": "[offset cubic quotient | First-quadrant area of] ∫ (x^3/4+1) dx = x^4/16 + x over thrice integral on [1, 2] का मान है 93/16."
+      },
+      "steps": {
+        "en": [
+          "[offset cubic quotient | First-quadrant area of] ∫ (x^3/4+1) dx = x^4/16 + x over thrice integral on [1, 2] evaluates to 93/16."
+        ],
+        "hi": [
+          "[offset cubic quotient | First-quadrant area of] ∫ (x^3/4+1) dx = x^4/16 + x over thrice integral on [1, 2] का मान है 93/16."
+        ]
+      }
+    },
+    "maths-applications-of-integrals_Q210": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "[squared affine binomial | First-quadrant area of] ∫ (2x+1)^2 dx = (2x+1)^3/6 over thrice integral on [1, 2] evaluates to 49.",
+        "hi": "[squared affine binomial | First-quadrant area of] ∫ (2x+1)^2 dx = (2x+1)^3/6 over thrice integral on [1, 2] का मान है 49."
+      },
+      "steps": {
+        "en": [
+          "[squared affine binomial | First-quadrant area of] ∫ (2x+1)^2 dx = (2x+1)^3/6 over thrice integral on [1, 2] evaluates to 49."
+        ],
+        "hi": [
+          "[squared affine binomial | First-quadrant area of] ∫ (2x+1)^2 dx = (2x+1)^3/6 over thrice integral on [1, 2] का मान है 49."
+        ]
+      }
+    },
+    "maths-applications-of-integrals_Q211": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "[cubic-product curve | First-quadrant area of] ∫ (x^3+x^2) dx over thrice integral on [1, 2] evaluates to 73/4.",
+        "hi": "[cubic-product curve | First-quadrant area of] ∫ (x^3+x^2) dx over thrice integral on [1, 2] का मान है 73/4."
+      },
+      "steps": {
+        "en": [
+          "[cubic-product curve | First-quadrant area of] ∫ (x^3+x^2) dx over thrice integral on [1, 2] evaluates to 73/4."
+        ],
+        "hi": [
+          "[cubic-product curve | First-quadrant area of] ∫ (x^3+x^2) dx over thrice integral on [1, 2] का मान है 73/4."
+        ]
+      }
+    },
+    "maths-applications-of-integrals_Q212": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "[reversed quadratic sum | First-quadrant area of] ∫ (3x+x^2) dx over thrice integral on [1, 2] evaluates to 41/2.",
+        "hi": "[reversed quadratic sum | First-quadrant area of] ∫ (3x+x^2) dx over thrice integral on [1, 2] का मान है 41/2."
+      },
+      "steps": {
+        "en": [
+          "[reversed quadratic sum | First-quadrant area of] ∫ (3x+x^2) dx over thrice integral on [1, 2] evaluates to 41/2."
+        ],
+        "hi": [
+          "[reversed quadratic sum | First-quadrant area of] ∫ (3x+x^2) dx over thrice integral on [1, 2] का मान है 41/2."
+        ]
+      }
+    },
+    "maths-applications-of-integrals_Q213": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "[ascending trinomial | First-quadrant area of] ∫ (2+x+x^2) dx over thrice integral on [1, 2] evaluates to 35/2.",
+        "hi": "[ascending trinomial | First-quadrant area of] ∫ (2+x+x^2) dx over thrice integral on [1, 2] का मान है 35/2."
+      },
+      "steps": {
+        "en": [
+          "[ascending trinomial | First-quadrant area of] ∫ (2+x+x^2) dx over thrice integral on [1, 2] evaluates to 35/2."
+        ],
+        "hi": [
+          "[ascending trinomial | First-quadrant area of] ∫ (2+x+x^2) dx over thrice integral on [1, 2] का मान है 35/2."
+        ]
+      }
+    },
+    "maths-applications-of-integrals_Q214": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "[concave-down parabola | First-quadrant area of] ∫ (4x-x^2) dx = 2x^2 - x^3/3 over thrice integral on [1, 2] evaluates to 11.",
+        "hi": "[concave-down parabola | First-quadrant area of] ∫ (4x-x^2) dx = 2x^2 - x^3/3 over thrice integral on [1, 2] का मान है 11."
+      },
+      "steps": {
+        "en": [
+          "[concave-down parabola | First-quadrant area of] ∫ (4x-x^2) dx = 2x^2 - x^3/3 over thrice integral on [1, 2] evaluates to 11."
+        ],
+        "hi": [
+          "[concave-down parabola | First-quadrant area of] ∫ (4x-x^2) dx = 2x^2 - x^3/3 over thrice integral on [1, 2] का मान है 11."
+        ]
+      }
+    },
+    "maths-applications-of-integrals_Q215": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "[quartic perfect square | First-quadrant area of] ∫ (1+x^2)^2 dx over thrice integral on [1, 2] evaluates to 178/5.",
+        "hi": "[quartic perfect square | First-quadrant area of] ∫ (1+x^2)^2 dx over thrice integral on [1, 2] का मान है 178/5."
+      },
+      "steps": {
+        "en": [
+          "[quartic perfect square | First-quadrant area of] ∫ (1+x^2)^2 dx over thrice integral on [1, 2] evaluates to 178/5."
+        ],
+        "hi": [
+          "[quartic perfect square | First-quadrant area of] ∫ (1+x^2)^2 dx over thrice integral on [1, 2] का मान है 178/5."
+        ]
+      }
+    },
+    "maths-applications-of-integrals_Q216": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "[monic square parabola | Curve-axis span of] ∫ x^2 dx = x^3/3 over half integral on (0, 2) evaluates to 4/3.",
+        "hi": "[monic square parabola | Curve-axis span of] ∫ x^2 dx = x^3/3 over half integral on (0, 2) का मान है 4/3."
+      },
+      "steps": {
+        "en": [
+          "[monic square parabola | Curve-axis span of] ∫ x^2 dx = x^3/3 over half integral on (0, 2) evaluates to 4/3."
+        ],
+        "hi": [
+          "[monic square parabola | Curve-axis span of] ∫ x^2 dx = x^3/3 over half integral on (0, 2) का मान है 4/3."
+        ]
+      }
+    },
+    "maths-applications-of-integrals_Q217": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "[scaled quadratic parabola | Curve-axis span of] ∫ 3x^2 dx = x^3 over half integral on (0, 2) evaluates to 4.",
+        "hi": "[scaled quadratic parabola | Curve-axis span of] ∫ 3x^2 dx = x^3 over half integral on (0, 2) का मान है 4."
+      },
+      "steps": {
+        "en": [
+          "[scaled quadratic parabola | Curve-axis span of] ∫ 3x^2 dx = x^3 over half integral on (0, 2) evaluates to 4."
+        ],
+        "hi": [
+          "[scaled quadratic parabola | Curve-axis span of] ∫ 3x^2 dx = x^3 over half integral on (0, 2) का मान है 4."
+        ]
+      }
+    },
+    "maths-applications-of-integrals_Q218": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "[linear ramp function | Curve-axis span of] ∫ (2x+1) dx = x^2 + x over half integral on (0, 2) evaluates to 3.",
+        "hi": "[linear ramp function | Curve-axis span of] ∫ (2x+1) dx = x^2 + x over half integral on (0, 2) का मान है 3."
+      },
+      "steps": {
+        "en": [
+          "[linear ramp function | Curve-axis span of] ∫ (2x+1) dx = x^2 + x over half integral on (0, 2) evaluates to 3."
+        ],
+        "hi": [
+          "[linear ramp function | Curve-axis span of] ∫ (2x+1) dx = x^2 + x over half integral on (0, 2) का मान है 3."
+        ]
+      }
+    },
+    "maths-applications-of-integrals_Q219": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "[shifted unit parabola | Curve-axis span of] ∫ (x^2+1) dx = x^3/3 + x over half integral on (0, 2) evaluates to 7/3.",
+        "hi": "[shifted unit parabola | Curve-axis span of] ∫ (x^2+1) dx = x^3/3 + x over half integral on (0, 2) का मान है 7/3."
+      },
+      "steps": {
+        "en": [
+          "[shifted unit parabola | Curve-axis span of] ∫ (x^2+1) dx = x^3/3 + x over half integral on (0, 2) evaluates to 7/3."
+        ],
+        "hi": [
+          "[shifted unit parabola | Curve-axis span of] ∫ (x^2+1) dx = x^3/3 + x over half integral on (0, 2) का मान है 7/3."
+        ]
+      }
+    },
+    "maths-applications-of-integrals_Q220": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "[depressed quadratic arc | Curve-axis span of] ∫ (3x^2+2) dx = x^3 + 2x over half integral on (0, 2) evaluates to 6.",
+        "hi": "[depressed quadratic arc | Curve-axis span of] ∫ (3x^2+2) dx = x^3 + 2x over half integral on (0, 2) का मान है 6."
+      },
+      "steps": {
+        "en": [
+          "[depressed quadratic arc | Curve-axis span of] ∫ (3x^2+2) dx = x^3 + 2x over half integral on (0, 2) evaluates to 6."
+        ],
+        "hi": [
+          "[depressed quadratic arc | Curve-axis span of] ∫ (3x^2+2) dx = x^3 + 2x over half integral on (0, 2) का मान है 6."
+        ]
+      }
+    },
+    "maths-applications-of-integrals_Q221": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "[cubic-linear polynomial | Curve-axis span of] ∫ (4x^3+2x) dx = x^4 + x^2 over half integral on (0, 2) evaluates to 10.",
+        "hi": "[cubic-linear polynomial | Curve-axis span of] ∫ (4x^3+2x) dx = x^4 + x^2 over half integral on (0, 2) का मान है 10."
+      },
+      "steps": {
+        "en": [
+          "[cubic-linear polynomial | Curve-axis span of] ∫ (4x^3+2x) dx = x^4 + x^2 over half integral on (0, 2) evaluates to 10."
+        ],
+        "hi": [
+          "[cubic-linear polynomial | Curve-axis span of] ∫ (4x^3+2x) dx = x^4 + x^2 over half integral on (0, 2) का मान है 10."
+        ]
+      }
+    },
+    "maths-applications-of-integrals_Q222": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "[halved parabola curve | Curve-axis span of] ∫ (x^2/2) dx = x^3/6 over half integral on (0, 2) evaluates to 2/3.",
+        "hi": "[halved parabola curve | Curve-axis span of] ∫ (x^2/2) dx = x^3/6 over half integral on (0, 2) का मान है 2/3."
+      },
+      "steps": {
+        "en": [
+          "[halved parabola curve | Curve-axis span of] ∫ (x^2/2) dx = x^3/6 over half integral on (0, 2) evaluates to 2/3."
+        ],
+        "hi": [
+          "[halved parabola curve | Curve-axis span of] ∫ (x^2/2) dx = x^3/6 over half integral on (0, 2) का मान है 2/3."
+        ]
+      }
+    },
+    "maths-applications-of-integrals_Q223": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "[fractional-slope line | Curve-axis span of] ∫ (x/2+1) dx = x^2/4 + x over half integral on (0, 2) evaluates to 3/2.",
+        "hi": "[fractional-slope line | Curve-axis span of] ∫ (x/2+1) dx = x^2/4 + x over half integral on (0, 2) का मान है 3/2."
+      },
+      "steps": {
+        "en": [
+          "[fractional-slope line | Curve-axis span of] ∫ (x/2+1) dx = x^2/4 + x over half integral on (0, 2) evaluates to 3/2."
+        ],
+        "hi": [
+          "[fractional-slope line | Curve-axis span of] ∫ (x/2+1) dx = x^2/4 + x over half integral on (0, 2) का मान है 3/2."
+        ]
+      }
+    },
+    "maths-applications-of-integrals_Q224": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "[absolute-value V-curve | Curve-axis span of] ∫ |x| dx = x^2/2 over half integral on (0, 2) evaluates to 1.",
+        "hi": "[absolute-value V-curve | Curve-axis span of] ∫ |x| dx = x^2/2 over half integral on (0, 2) का मान है 1."
+      },
+      "steps": {
+        "en": [
+          "[absolute-value V-curve | Curve-axis span of] ∫ |x| dx = x^2/2 over half integral on (0, 2) evaluates to 1."
+        ],
+        "hi": [
+          "[absolute-value V-curve | Curve-axis span of] ∫ |x| dx = x^2/2 over half integral on (0, 2) का मान है 1."
+        ]
+      }
+    },
+    "maths-applications-of-integrals_Q225": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "[shifted modulus curve | Curve-axis span of] ∫ |x-1| dx over half integral on (0, 2) evaluates to 1/2.",
+        "hi": "[shifted modulus curve | Curve-axis span of] ∫ |x-1| dx over half integral on (0, 2) का मान है 1/2."
+      },
+      "steps": {
+        "en": [
+          "[shifted modulus curve | Curve-axis span of] ∫ |x-1| dx over half integral on (0, 2) evaluates to 1/2."
+        ],
+        "hi": [
+          "[shifted modulus curve | Curve-axis span of] ∫ |x-1| dx over half integral on (0, 2) का मान है 1/2."
+        ]
+      }
+    },
+    "maths-applications-of-integrals_Q226": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "max(|x|, |y|) ≤ 1 is a square of side 2 (area 4), and x² + y² < 1 is the inscribed circle of radius 1 (area 1π). Subtracting gives 1(4 − π).",
+        "hi": "max(|x|, |y|) ≤ 1 भुजा 2 का वर्ग है और x² + y² < 1 अंतःवृत्त है। शेष क्षेत्रफल = 1(4 − π)।"
+      },
+      "steps": {
+        "en": [
+          "Identify square [−r, r]² and inscribed disk x²+y² ≤ r².",
+          "Area = 4r² − πr² = 1(4 − π)."
+        ],
+        "hi": [
+          "वर्ग और अंतःवृत्त के क्षेत्रफलों का अंतर लें।",
+          "क्षेत्रफल = 1(4 − π)।"
+        ]
+      }
+    },
+    "maths-applications-of-integrals_Q227": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "The loop spans 0 ≤ x ≤ 1. Area = 2 ∫₀^1 x√(1 − x) dx. Substituting u = 1 − x gives 2 ∫₀^1 (1−u)√u du = 8(1)^(5/2)/15 = 8/15.",
+        "hi": "लूप 0 ≤ x ≤ 1 में स्थित है। u = 1 − x रखने पर क्षेत्रफल = 8(1)^(5/2)/15 = 8/15 प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Integrate 2x√(1−x) from 0 to 1.",
+          "Substitute u = 1−x ⇒ 8/15."
+        ],
+        "hi": [
+          "0 से a तक समाकलन करें।",
+          "क्षेत्रफल = 8/15।"
+        ]
+      }
+    },
+    "maths-applications-of-integrals_Q228": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "[upper-parabolic arch | Curve-axis span of] ∫ (10-x^2) dx = 10x - x^3/3 over half integral on (0, 2) evaluates to 26/3.",
+        "hi": "[upper-parabolic arch | Curve-axis span of] ∫ (10-x^2) dx = 10x - x^3/3 over half integral on (0, 2) का मान है 26/3."
+      },
+      "steps": {
+        "en": [
+          "[upper-parabolic arch | Curve-axis span of] ∫ (10-x^2) dx = 10x - x^3/3 over half integral on (0, 2) evaluates to 26/3."
+        ],
+        "hi": [
+          "[upper-parabolic arch | Curve-axis span of] ∫ (10-x^2) dx = 10x - x^3/3 over half integral on (0, 2) का मान है 26/3."
+        ]
+      }
+    },
+    "maths-applications-of-integrals_Q229": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "[factored quadratic arch | Curve-axis span of] ∫ (x^2+2x) dx = x^3/3 + x^2 over half integral on (0, 2) evaluates to 10/3.",
+        "hi": "[factored quadratic arch | Curve-axis span of] ∫ (x^2+2x) dx = x^3/3 + x^2 over half integral on (0, 2) का मान है 10/3."
+      },
+      "steps": {
+        "en": [
+          "[factored quadratic arch | Curve-axis span of] ∫ (x^2+2x) dx = x^3/3 + x^2 over half integral on (0, 2) evaluates to 10/3."
+        ],
+        "hi": [
+          "[factored quadratic arch | Curve-axis span of] ∫ (x^2+2x) dx = x^3/3 + x^2 over half integral on (0, 2) का मान है 10/3."
+        ]
+      }
+    },
+    "maths-applications-of-integrals_Q230": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "[quartic-quadratic blend | Curve-axis span of] ∫ (5x^4+3x^2) dx = x^5 + x^3 over half integral on (0, 2) evaluates to 20.",
+        "hi": "[quartic-quadratic blend | Curve-axis span of] ∫ (5x^4+3x^2) dx = x^5 + x^3 over half integral on (0, 2) का मान है 20."
+      },
+      "steps": {
+        "en": [
+          "[quartic-quadratic blend | Curve-axis span of] ∫ (5x^4+3x^2) dx = x^5 + x^3 over half integral on (0, 2) evaluates to 20."
+        ],
+        "hi": [
+          "[quartic-quadratic blend | Curve-axis span of] ∫ (5x^4+3x^2) dx = x^5 + x^3 over half integral on (0, 2) का मान है 20."
+        ]
+      }
+    },
+    "maths-applications-of-integrals_Q231": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "[pure cubic-plus-linear | Curve-axis span of] ∫ (x^3+2x) dx = x^4/4 + x^2 over half integral on (0, 2) evaluates to 4.",
+        "hi": "[pure cubic-plus-linear | Curve-axis span of] ∫ (x^3+2x) dx = x^4/4 + x^2 over half integral on (0, 2) का मान है 4."
+      },
+      "steps": {
+        "en": [
+          "[pure cubic-plus-linear | Curve-axis span of] ∫ (x^3+2x) dx = x^4/4 + x^2 over half integral on (0, 2) evaluates to 4."
+        ],
+        "hi": [
+          "[pure cubic-plus-linear | Curve-axis span of] ∫ (x^3+2x) dx = x^4/4 + x^2 over half integral on (0, 2) का मान है 4."
+        ]
+      }
+    },
+    "maths-applications-of-integrals_Q232": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "[complete quadratic trinomial | Curve-axis span of] ∫ (x^2+x+1) dx over half integral on (0, 2) evaluates to 10/3.",
+        "hi": "[complete quadratic trinomial | Curve-axis span of] ∫ (x^2+x+1) dx over half integral on (0, 2) का मान है 10/3."
+      },
+      "steps": {
+        "en": [
+          "[complete quadratic trinomial | Curve-axis span of] ∫ (x^2+x+1) dx over half integral on (0, 2) evaluates to 10/3."
+        ],
+        "hi": [
+          "[complete quadratic trinomial | Curve-axis span of] ∫ (x^2+x+1) dx over half integral on (0, 2) का मान है 10/3."
+        ]
+      }
+    },
+    "maths-applications-of-integrals_Q233": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "[factored even parabola | Curve-axis span of] ∫ 2(x^2+1) dx over half integral on (0, 2) evaluates to 14/3.",
+        "hi": "[factored even parabola | Curve-axis span of] ∫ 2(x^2+1) dx over half integral on (0, 2) का मान है 14/3."
+      },
+      "steps": {
+        "en": [
+          "[factored even parabola | Curve-axis span of] ∫ 2(x^2+1) dx over half integral on (0, 2) evaluates to 14/3."
+        ],
+        "hi": [
+          "[factored even parabola | Curve-axis span of] ∫ 2(x^2+1) dx over half integral on (0, 2) का मान है 14/3."
+        ]
+      }
+    },
+    "maths-applications-of-integrals_Q234": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "[offset cubic quotient | Curve-axis span of] ∫ (x^3/4+1) dx = x^4/16 + x over half integral on (0, 2) evaluates to 3/2.",
+        "hi": "[offset cubic quotient | Curve-axis span of] ∫ (x^3/4+1) dx = x^4/16 + x over half integral on (0, 2) का मान है 3/2."
+      },
+      "steps": {
+        "en": [
+          "[offset cubic quotient | Curve-axis span of] ∫ (x^3/4+1) dx = x^4/16 + x over half integral on (0, 2) evaluates to 3/2."
+        ],
+        "hi": [
+          "[offset cubic quotient | Curve-axis span of] ∫ (x^3/4+1) dx = x^4/16 + x over half integral on (0, 2) का मान है 3/2."
+        ]
+      }
+    },
+    "maths-applications-of-integrals_Q235": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "[squared affine binomial | Curve-axis span of] ∫ (2x+1)^2 dx = (2x+1)^3/6 over half integral on (0, 2) evaluates to 31/3.",
+        "hi": "[squared affine binomial | Curve-axis span of] ∫ (2x+1)^2 dx = (2x+1)^3/6 over half integral on (0, 2) का मान है 31/3."
+      },
+      "steps": {
+        "en": [
+          "[squared affine binomial | Curve-axis span of] ∫ (2x+1)^2 dx = (2x+1)^3/6 over half integral on (0, 2) evaluates to 31/3."
+        ],
+        "hi": [
+          "[squared affine binomial | Curve-axis span of] ∫ (2x+1)^2 dx = (2x+1)^3/6 over half integral on (0, 2) का मान है 31/3."
+        ]
+      }
+    },
+    "maths-applications-of-integrals_Q236": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "[cubic-product curve | Curve-axis span of] ∫ (x^3+x^2) dx over half integral on (0, 2) evaluates to 10/3.",
+        "hi": "[cubic-product curve | Curve-axis span of] ∫ (x^3+x^2) dx over half integral on (0, 2) का मान है 10/3."
+      },
+      "steps": {
+        "en": [
+          "[cubic-product curve | Curve-axis span of] ∫ (x^3+x^2) dx over half integral on (0, 2) evaluates to 10/3."
+        ],
+        "hi": [
+          "[cubic-product curve | Curve-axis span of] ∫ (x^3+x^2) dx over half integral on (0, 2) का मान है 10/3."
+        ]
+      }
+    },
+    "maths-applications-of-integrals_Q237": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "[reversed quadratic sum | Curve-axis span of] ∫ (3x+x^2) dx over half integral on (0, 2) evaluates to 13/3.",
+        "hi": "[reversed quadratic sum | Curve-axis span of] ∫ (3x+x^2) dx over half integral on (0, 2) का मान है 13/3."
+      },
+      "steps": {
+        "en": [
+          "[reversed quadratic sum | Curve-axis span of] ∫ (3x+x^2) dx over half integral on (0, 2) evaluates to 13/3."
+        ],
+        "hi": [
+          "[reversed quadratic sum | Curve-axis span of] ∫ (3x+x^2) dx over half integral on (0, 2) का मान है 13/3."
+        ]
+      }
+    },
+    "maths-applications-of-integrals_Q238": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "[ascending trinomial | Curve-axis span of] ∫ (2+x+x^2) dx over half integral on (0, 2) evaluates to 13/3.",
+        "hi": "[ascending trinomial | Curve-axis span of] ∫ (2+x+x^2) dx over half integral on (0, 2) का मान है 13/3."
+      },
+      "steps": {
+        "en": [
+          "[ascending trinomial | Curve-axis span of] ∫ (2+x+x^2) dx over half integral on (0, 2) evaluates to 13/3."
+        ],
+        "hi": [
+          "[ascending trinomial | Curve-axis span of] ∫ (2+x+x^2) dx over half integral on (0, 2) का मान है 13/3."
+        ]
+      }
+    },
+    "maths-applications-of-integrals_Q239": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "[concave-down parabola | Curve-axis span of] ∫ (4x-x^2) dx = 2x^2 - x^3/3 over half integral on (0, 2) evaluates to 8/3.",
+        "hi": "[concave-down parabola | Curve-axis span of] ∫ (4x-x^2) dx = 2x^2 - x^3/3 over half integral on (0, 2) का मान है 8/3."
+      },
+      "steps": {
+        "en": [
+          "[concave-down parabola | Curve-axis span of] ∫ (4x-x^2) dx = 2x^2 - x^3/3 over half integral on (0, 2) evaluates to 8/3."
+        ],
+        "hi": [
+          "[concave-down parabola | Curve-axis span of] ∫ (4x-x^2) dx = 2x^2 - x^3/3 over half integral on (0, 2) का मान है 8/3."
+        ]
+      }
+    },
+    "maths-applications-of-integrals_Q240": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "[quartic perfect square | Curve-axis span of] ∫ (1+x^2)^2 dx over half integral on (0, 2) evaluates to 103/15.",
+        "hi": "[quartic perfect square | Curve-axis span of] ∫ (1+x^2)^2 dx over half integral on (0, 2) का मान है 103/15."
+      },
+      "steps": {
+        "en": [
+          "[quartic perfect square | Curve-axis span of] ∫ (1+x^2)^2 dx over half integral on (0, 2) evaluates to 103/15."
+        ],
+        "hi": [
+          "[quartic perfect square | Curve-axis span of] ∫ (1+x^2)^2 dx over half integral on (0, 2) का मान है 103/15."
+        ]
+      }
+    },
+    "maths-applications-of-integrals_Q241": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "[monic square parabola | Riemann area for] ∫ x^2 dx = x^3/3 over mean value on [1, 3] evaluates to 13/3.",
+        "hi": "[monic square parabola | Riemann area for] ∫ x^2 dx = x^3/3 over mean value on [1, 3] का मान है 13/3."
+      },
+      "steps": {
+        "en": [
+          "[monic square parabola | Riemann area for] ∫ x^2 dx = x^3/3 over mean value on [1, 3] evaluates to 13/3."
+        ],
+        "hi": [
+          "[monic square parabola | Riemann area for] ∫ x^2 dx = x^3/3 over mean value on [1, 3] का मान है 13/3."
+        ]
+      }
+    },
+    "maths-applications-of-integrals_Q242": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "[scaled quadratic parabola | Riemann area for] ∫ 3x^2 dx = x^3 over mean value on [1, 3] evaluates to 13.",
+        "hi": "[scaled quadratic parabola | Riemann area for] ∫ 3x^2 dx = x^3 over mean value on [1, 3] का मान है 13."
+      },
+      "steps": {
+        "en": [
+          "[scaled quadratic parabola | Riemann area for] ∫ 3x^2 dx = x^3 over mean value on [1, 3] evaluates to 13."
+        ],
+        "hi": [
+          "[scaled quadratic parabola | Riemann area for] ∫ 3x^2 dx = x^3 over mean value on [1, 3] का मान है 13."
+        ]
+      }
+    },
+    "maths-applications-of-integrals_Q243": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "[linear ramp function | Riemann area for] ∫ (2x+1) dx = x^2 + x over mean value on [1, 3] evaluates to 5.",
+        "hi": "[linear ramp function | Riemann area for] ∫ (2x+1) dx = x^2 + x over mean value on [1, 3] का मान है 5."
+      },
+      "steps": {
+        "en": [
+          "[linear ramp function | Riemann area for] ∫ (2x+1) dx = x^2 + x over mean value on [1, 3] evaluates to 5."
+        ],
+        "hi": [
+          "[linear ramp function | Riemann area for] ∫ (2x+1) dx = x^2 + x over mean value on [1, 3] का मान है 5."
+        ]
+      }
+    },
+    "maths-applications-of-integrals_Q244": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "[shifted unit parabola | Riemann area for] ∫ (x^2+1) dx = x^3/3 + x over mean value on [1, 3] evaluates to 16/3.",
+        "hi": "[shifted unit parabola | Riemann area for] ∫ (x^2+1) dx = x^3/3 + x over mean value on [1, 3] का मान है 16/3."
+      },
+      "steps": {
+        "en": [
+          "[shifted unit parabola | Riemann area for] ∫ (x^2+1) dx = x^3/3 + x over mean value on [1, 3] evaluates to 16/3."
+        ],
+        "hi": [
+          "[shifted unit parabola | Riemann area for] ∫ (x^2+1) dx = x^3/3 + x over mean value on [1, 3] का मान है 16/3."
+        ]
+      }
+    },
+    "maths-applications-of-integrals_Q245": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "[depressed quadratic arc | Riemann area for] ∫ (3x^2+2) dx = x^3 + 2x over mean value on [1, 3] evaluates to 15.",
+        "hi": "[depressed quadratic arc | Riemann area for] ∫ (3x^2+2) dx = x^3 + 2x over mean value on [1, 3] का मान है 15."
+      },
+      "steps": {
+        "en": [
+          "[depressed quadratic arc | Riemann area for] ∫ (3x^2+2) dx = x^3 + 2x over mean value on [1, 3] evaluates to 15."
+        ],
+        "hi": [
+          "[depressed quadratic arc | Riemann area for] ∫ (3x^2+2) dx = x^3 + 2x over mean value on [1, 3] का मान है 15."
+        ]
+      }
+    },
+    "maths-applications-of-integrals_Q246": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "[monic trinomial parabola | Riemann area for] ∫ (3x^2+2x+1) dx = x^3+x^2+x over mean value on [1, 3] evaluates to 18.",
+        "hi": "[monic trinomial parabola | Riemann area for] ∫ (3x^2+2x+1) dx = x^3+x^2+x over mean value on [1, 3] का मान है 18."
+      },
+      "steps": {
+        "en": [
+          "[monic trinomial parabola | Riemann area for] ∫ (3x^2+2x+1) dx = x^3+x^2+x over mean value on [1, 3] evaluates to 18."
+        ],
+        "hi": [
+          "[monic trinomial parabola | Riemann area for] ∫ (3x^2+2x+1) dx = x^3+x^2+x over mean value on [1, 3] का मान है 18."
+        ]
+      }
+    },
+    "maths-applications-of-integrals_Q247": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "[cubic-linear polynomial | Riemann area for] ∫ (4x^3+2x) dx = x^4 + x^2 over mean value on [1, 3] evaluates to 44.",
+        "hi": "[cubic-linear polynomial | Riemann area for] ∫ (4x^3+2x) dx = x^4 + x^2 over mean value on [1, 3] का मान है 44."
+      },
+      "steps": {
+        "en": [
+          "[cubic-linear polynomial | Riemann area for] ∫ (4x^3+2x) dx = x^4 + x^2 over mean value on [1, 3] evaluates to 44."
+        ],
+        "hi": [
+          "[cubic-linear polynomial | Riemann area for] ∫ (4x^3+2x) dx = x^4 + x^2 over mean value on [1, 3] का मान है 44."
+        ]
+      }
+    },
+    "maths-applications-of-integrals_Q248": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "[halved parabola curve | Riemann area for] ∫ (x^2/2) dx = x^3/6 over mean value on [1, 3] evaluates to 13/6.",
+        "hi": "[halved parabola curve | Riemann area for] ∫ (x^2/2) dx = x^3/6 over mean value on [1, 3] का मान है 13/6."
+      },
+      "steps": {
+        "en": [
+          "[halved parabola curve | Riemann area for] ∫ (x^2/2) dx = x^3/6 over mean value on [1, 3] evaluates to 13/6."
+        ],
+        "hi": [
+          "[halved parabola curve | Riemann area for] ∫ (x^2/2) dx = x^3/6 over mean value on [1, 3] का मान है 13/6."
+        ]
+      }
+    },
+    "maths-applications-of-integrals_Q249": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "[fractional-slope line | Riemann area for] ∫ (x/2+1) dx = x^2/4 + x over mean value on [1, 3] evaluates to 2.",
+        "hi": "[fractional-slope line | Riemann area for] ∫ (x/2+1) dx = x^2/4 + x over mean value on [1, 3] का मान है 2."
+      },
+      "steps": {
+        "en": [
+          "[fractional-slope line | Riemann area for] ∫ (x/2+1) dx = x^2/4 + x over mean value on [1, 3] evaluates to 2."
+        ],
+        "hi": [
+          "[fractional-slope line | Riemann area for] ∫ (x/2+1) dx = x^2/4 + x over mean value on [1, 3] का मान है 2."
+        ]
+      }
+    },
+    "maths-applications-of-integrals_Q250": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "[reciprocal-square hyperbola | Riemann area for] ∫ 12/x^2 dx = -12/x over mean value on [1, 3] evaluates to 4.",
+        "hi": "[reciprocal-square hyperbola | Riemann area for] ∫ 12/x^2 dx = -12/x over mean value on [1, 3] का मान है 4."
+      },
+      "steps": {
+        "en": [
+          "[reciprocal-square hyperbola | Riemann area for] ∫ 12/x^2 dx = -12/x over mean value on [1, 3] evaluates to 4."
+        ],
+        "hi": [
+          "[reciprocal-square hyperbola | Riemann area for] ∫ 12/x^2 dx = -12/x over mean value on [1, 3] का मान है 4."
+        ]
+      }
+    },
+    "maths-applications-of-integrals_Q251": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "[absolute-value V-curve | Riemann area for] ∫ |x| dx = x^2/2 over mean value on [1, 3] evaluates to 2.",
+        "hi": "[absolute-value V-curve | Riemann area for] ∫ |x| dx = x^2/2 over mean value on [1, 3] का मान है 2."
+      },
+      "steps": {
+        "en": [
+          "[absolute-value V-curve | Riemann area for] ∫ |x| dx = x^2/2 over mean value on [1, 3] evaluates to 2."
+        ],
+        "hi": [
+          "[absolute-value V-curve | Riemann area for] ∫ |x| dx = x^2/2 over mean value on [1, 3] का मान है 2."
+        ]
+      }
+    },
+    "maths-applications-of-integrals_Q252": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "[shifted modulus curve | Riemann area for] ∫ |x-1| dx over mean value on [1, 3] evaluates to 1.",
+        "hi": "[shifted modulus curve | Riemann area for] ∫ |x-1| dx over mean value on [1, 3] का मान है 1."
+      },
+      "steps": {
+        "en": [
+          "[shifted modulus curve | Riemann area for] ∫ |x-1| dx over mean value on [1, 3] evaluates to 1."
+        ],
+        "hi": [
+          "[shifted modulus curve | Riemann area for] ∫ |x-1| dx over mean value on [1, 3] का मान है 1."
+        ]
+      }
+    },
+    "maths-applications-of-integrals_Q253": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "[upper-parabolic arch | Riemann area for] ∫ (10-x^2) dx = 10x - x^3/3 over mean value on [1, 3] evaluates to 17/3.",
+        "hi": "[upper-parabolic arch | Riemann area for] ∫ (10-x^2) dx = 10x - x^3/3 over mean value on [1, 3] का मान है 17/3."
+      },
+      "steps": {
+        "en": [
+          "[upper-parabolic arch | Riemann area for] ∫ (10-x^2) dx = 10x - x^3/3 over mean value on [1, 3] evaluates to 17/3."
+        ],
+        "hi": [
+          "[upper-parabolic arch | Riemann area for] ∫ (10-x^2) dx = 10x - x^3/3 over mean value on [1, 3] का मान है 17/3."
+        ]
+      }
+    },
+    "maths-applications-of-integrals_Q254": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "[factored quadratic arch | Riemann area for] ∫ (x^2+2x) dx = x^3/3 + x^2 over mean value on [1, 3] evaluates to 25/3.",
+        "hi": "[factored quadratic arch | Riemann area for] ∫ (x^2+2x) dx = x^3/3 + x^2 over mean value on [1, 3] का मान है 25/3."
+      },
+      "steps": {
+        "en": [
+          "[factored quadratic arch | Riemann area for] ∫ (x^2+2x) dx = x^3/3 + x^2 over mean value on [1, 3] evaluates to 25/3."
+        ],
+        "hi": [
+          "[factored quadratic arch | Riemann area for] ∫ (x^2+2x) dx = x^3/3 + x^2 over mean value on [1, 3] का मान है 25/3."
+        ]
+      }
+    },
+    "maths-applications-of-integrals_Q255": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "[shifted-square parabola | Riemann area for] ∫ (x+1)^2 dx = (x+1)^3/3 over mean value on [1, 3] evaluates to 28/3.",
+        "hi": "[shifted-square parabola | Riemann area for] ∫ (x+1)^2 dx = (x+1)^3/3 over mean value on [1, 3] का मान है 28/3."
+      },
+      "steps": {
+        "en": [
+          "[shifted-square parabola | Riemann area for] ∫ (x+1)^2 dx = (x+1)^3/3 over mean value on [1, 3] evaluates to 28/3."
+        ],
+        "hi": [
+          "[shifted-square parabola | Riemann area for] ∫ (x+1)^2 dx = (x+1)^3/3 over mean value on [1, 3] का मान है 28/3."
+        ]
+      }
+    },
+    "maths-applications-of-integrals_Q256": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "[quartic-quadratic blend | Riemann area for] ∫ (5x^4+3x^2) dx = x^5 + x^3 over mean value on [1, 3] evaluates to 134.",
+        "hi": "[quartic-quadratic blend | Riemann area for] ∫ (5x^4+3x^2) dx = x^5 + x^3 over mean value on [1, 3] का मान है 134."
+      },
+      "steps": {
+        "en": [
+          "[quartic-quadratic blend | Riemann area for] ∫ (5x^4+3x^2) dx = x^5 + x^3 over mean value on [1, 3] evaluates to 134."
+        ],
+        "hi": [
+          "[quartic-quadratic blend | Riemann area for] ∫ (5x^4+3x^2) dx = x^5 + x^3 over mean value on [1, 3] का मान है 134."
+        ]
+      }
+    },
+    "maths-applications-of-integrals_Q257": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "[pure cubic-plus-linear | Riemann area for] ∫ (x^3+2x) dx = x^4/4 + x^2 over mean value on [1, 3] evaluates to 14.",
+        "hi": "[pure cubic-plus-linear | Riemann area for] ∫ (x^3+2x) dx = x^4/4 + x^2 over mean value on [1, 3] का मान है 14."
+      },
+      "steps": {
+        "en": [
+          "[pure cubic-plus-linear | Riemann area for] ∫ (x^3+2x) dx = x^4/4 + x^2 over mean value on [1, 3] evaluates to 14."
+        ],
+        "hi": [
+          "[pure cubic-plus-linear | Riemann area for] ∫ (x^3+2x) dx = x^4/4 + x^2 over mean value on [1, 3] का मान है 14."
+        ]
+      }
+    },
+    "maths-applications-of-integrals_Q258": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "[subtracted-linear cubic | Riemann area for] ∫ (2x^3-x) dx = x^4/2 - x^2/2 over mean value on [1, 3] evaluates to 18.",
+        "hi": "[subtracted-linear cubic | Riemann area for] ∫ (2x^3-x) dx = x^4/2 - x^2/2 over mean value on [1, 3] का मान है 18."
+      },
+      "steps": {
+        "en": [
+          "[subtracted-linear cubic | Riemann area for] ∫ (2x^3-x) dx = x^4/2 - x^2/2 over mean value on [1, 3] evaluates to 18."
+        ],
+        "hi": [
+          "[subtracted-linear cubic | Riemann area for] ∫ (2x^3-x) dx = x^4/2 - x^2/2 over mean value on [1, 3] का मान है 18."
+        ]
+      }
+    },
+    "maths-applications-of-integrals_Q259": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "[factored-root quadratic | Riemann area for] ∫ (x^2+3x+2) dx over mean value on [1, 3] evaluates to 37/3.",
+        "hi": "[factored-root quadratic | Riemann area for] ∫ (x^2+3x+2) dx over mean value on [1, 3] का मान है 37/3."
+      },
+      "steps": {
+        "en": [
+          "[factored-root quadratic | Riemann area for] ∫ (x^2+3x+2) dx over mean value on [1, 3] evaluates to 37/3."
+        ],
+        "hi": [
+          "[factored-root quadratic | Riemann area for] ∫ (x^2+3x+2) dx over mean value on [1, 3] का मान है 37/3."
+        ]
+      }
+    },
+    "maths-applications-of-integrals_Q260": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "[complete quadratic trinomial | Riemann area for] ∫ (x^2+x+1) dx over mean value on [1, 3] evaluates to 22/3.",
+        "hi": "[complete quadratic trinomial | Riemann area for] ∫ (x^2+x+1) dx over mean value on [1, 3] का मान है 22/3."
+      },
+      "steps": {
+        "en": [
+          "[complete quadratic trinomial | Riemann area for] ∫ (x^2+x+1) dx over mean value on [1, 3] evaluates to 22/3."
+        ],
+        "hi": [
+          "[complete quadratic trinomial | Riemann area for] ∫ (x^2+x+1) dx over mean value on [1, 3] का मान है 22/3."
+        ]
+      }
+    },
+    "maths-applications-of-integrals_Q261": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "[factored even parabola | Riemann area for] ∫ 2(x^2+1) dx over mean value on [1, 3] evaluates to 32/3.",
+        "hi": "[factored even parabola | Riemann area for] ∫ 2(x^2+1) dx over mean value on [1, 3] का मान है 32/3."
+      },
+      "steps": {
+        "en": [
+          "[factored even parabola | Riemann area for] ∫ 2(x^2+1) dx over mean value on [1, 3] evaluates to 32/3."
+        ],
+        "hi": [
+          "[factored even parabola | Riemann area for] ∫ 2(x^2+1) dx over mean value on [1, 3] का मान है 32/3."
+        ]
+      }
+    },
+    "maths-applications-of-integrals_Q262": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "[offset cubic quotient | Riemann area for] ∫ (x^3/4+1) dx = x^4/16 + x over mean value on [1, 3] evaluates to 7/2.",
+        "hi": "[offset cubic quotient | Riemann area for] ∫ (x^3/4+1) dx = x^4/16 + x over mean value on [1, 3] का मान है 7/2."
+      },
+      "steps": {
+        "en": [
+          "[offset cubic quotient | Riemann area for] ∫ (x^3/4+1) dx = x^4/16 + x over mean value on [1, 3] evaluates to 7/2."
+        ],
+        "hi": [
+          "[offset cubic quotient | Riemann area for] ∫ (x^3/4+1) dx = x^4/16 + x over mean value on [1, 3] का मान है 7/2."
+        ]
+      }
+    },
+    "maths-applications-of-integrals_Q263": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "[squared affine binomial | Riemann area for] ∫ (2x+1)^2 dx = (2x+1)^3/6 over mean value on [1, 3] evaluates to 79/3.",
+        "hi": "[squared affine binomial | Riemann area for] ∫ (2x+1)^2 dx = (2x+1)^3/6 over mean value on [1, 3] का मान है 79/3."
+      },
+      "steps": {
+        "en": [
+          "[squared affine binomial | Riemann area for] ∫ (2x+1)^2 dx = (2x+1)^3/6 over mean value on [1, 3] evaluates to 79/3."
+        ],
+        "hi": [
+          "[squared affine binomial | Riemann area for] ∫ (2x+1)^2 dx = (2x+1)^3/6 over mean value on [1, 3] का मान है 79/3."
+        ]
+      }
+    },
+    "maths-applications-of-integrals_Q264": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "[cubic-product curve | Riemann area for] ∫ (x^3+x^2) dx over mean value on [1, 3] evaluates to 43/3.",
+        "hi": "[cubic-product curve | Riemann area for] ∫ (x^3+x^2) dx over mean value on [1, 3] का मान है 43/3."
+      },
+      "steps": {
+        "en": [
+          "[cubic-product curve | Riemann area for] ∫ (x^3+x^2) dx over mean value on [1, 3] evaluates to 43/3."
+        ],
+        "hi": [
+          "[cubic-product curve | Riemann area for] ∫ (x^3+x^2) dx over mean value on [1, 3] का मान है 43/3."
+        ]
+      }
+    },
+    "maths-applications-of-integrals_Q265": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "[offset cubic power | Riemann area for] ∫ [(x+1)^3-1] dx over mean value on [1, 3] evaluates to 29.",
+        "hi": "[offset cubic power | Riemann area for] ∫ [(x+1)^3-1] dx over mean value on [1, 3] का मान है 29."
+      },
+      "steps": {
+        "en": [
+          "[offset cubic power | Riemann area for] ∫ [(x+1)^3-1] dx over mean value on [1, 3] evaluates to 29."
+        ],
+        "hi": [
+          "[offset cubic power | Riemann area for] ∫ [(x+1)^3-1] dx over mean value on [1, 3] का मान है 29."
+        ]
+      }
+    },
+    "maths-applications-of-integrals_Q266": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "[reversed quadratic sum | Riemann area for] ∫ (3x+x^2) dx over mean value on [1, 3] evaluates to 31/3.",
+        "hi": "[reversed quadratic sum | Riemann area for] ∫ (3x+x^2) dx over mean value on [1, 3] का मान है 31/3."
+      },
+      "steps": {
+        "en": [
+          "[reversed quadratic sum | Riemann area for] ∫ (3x+x^2) dx over mean value on [1, 3] evaluates to 31/3."
+        ],
+        "hi": [
+          "[reversed quadratic sum | Riemann area for] ∫ (3x+x^2) dx over mean value on [1, 3] का मान है 31/3."
+        ]
+      }
+    },
+    "maths-applications-of-integrals_Q267": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "[ascending trinomial | Riemann area for] ∫ (2+x+x^2) dx over mean value on [1, 3] evaluates to 25/3.",
+        "hi": "[ascending trinomial | Riemann area for] ∫ (2+x+x^2) dx over mean value on [1, 3] का मान है 25/3."
+      },
+      "steps": {
+        "en": [
+          "[ascending trinomial | Riemann area for] ∫ (2+x+x^2) dx over mean value on [1, 3] evaluates to 25/3."
+        ],
+        "hi": [
+          "[ascending trinomial | Riemann area for] ∫ (2+x+x^2) dx over mean value on [1, 3] का मान है 25/3."
+        ]
+      }
+    },
+    "maths-applications-of-integrals_Q268": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "[concave-down parabola | Riemann area for] ∫ (4x-x^2) dx = 2x^2 - x^3/3 over mean value on [1, 3] evaluates to 11/3.",
+        "hi": "[concave-down parabola | Riemann area for] ∫ (4x-x^2) dx = 2x^2 - x^3/3 over mean value on [1, 3] का मान है 11/3."
+      },
+      "steps": {
+        "en": [
+          "[concave-down parabola | Riemann area for] ∫ (4x-x^2) dx = 2x^2 - x^3/3 over mean value on [1, 3] evaluates to 11/3."
+        ],
+        "hi": [
+          "[concave-down parabola | Riemann area for] ∫ (4x-x^2) dx = 2x^2 - x^3/3 over mean value on [1, 3] का मान है 11/3."
+        ]
+      }
+    },
+    "maths-applications-of-integrals_Q269": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "[factored concave arch | Riemann area for] ∫ (4x-x^2) dx = 2x^2 - x^3/3 over mean value on [1, 3] evaluates to 11/3.",
+        "hi": "[factored concave arch | Riemann area for] ∫ (4x-x^2) dx = 2x^2 - x^3/3 over mean value on [1, 3] का मान है 11/3."
+      },
+      "steps": {
+        "en": [
+          "[factored concave arch | Riemann area for] ∫ (4x-x^2) dx = 2x^2 - x^3/3 over mean value on [1, 3] evaluates to 11/3."
+        ],
+        "hi": [
+          "[factored concave arch | Riemann area for] ∫ (4x-x^2) dx = 2x^2 - x^3/3 over mean value on [1, 3] का मान है 11/3."
+        ]
+      }
+    },
+    "maths-applications-of-integrals_Q270": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "[quartic perfect square | Riemann area for] ∫ (1+x^2)^2 dx over mean value on [1, 3] evaluates to 508/15.",
+        "hi": "[quartic perfect square | Riemann area for] ∫ (1+x^2)^2 dx over mean value on [1, 3] का मान है 508/15."
+      },
+      "steps": {
+        "en": [
+          "[quartic perfect square | Riemann area for] ∫ (1+x^2)^2 dx over mean value on [1, 3] evaluates to 508/15."
+        ],
+        "hi": [
+          "[quartic perfect square | Riemann area for] ∫ (1+x^2)^2 dx over mean value on [1, 3] का मान है 508/15."
+        ]
+      }
+    },
+    "maths-applications-of-integrals_Q271": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "[monic square parabola | Integrated magnitude of] ∫ x^2 dx = x^3/3 over interval [0, 3/2] evaluates to 9/8.",
+        "hi": "[monic square parabola | Integrated magnitude of] ∫ x^2 dx = x^3/3 अंतराल [0, 3/2] का मान है 9/8."
+      },
+      "steps": {
+        "en": [
+          "[monic square parabola | Integrated magnitude of] ∫ x^2 dx = x^3/3 over interval [0, 3/2] evaluates to 9/8."
+        ],
+        "hi": [
+          "[monic square parabola | Integrated magnitude of] ∫ x^2 dx = x^3/3 अंतराल [0, 3/2] का मान है 9/8."
+        ]
+      }
+    },
+    "maths-applications-of-integrals_Q272": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "[scaled quadratic parabola | Integrated magnitude of] ∫ 3x^2 dx = x^3 over interval [0, 3/2] evaluates to 27/8.",
+        "hi": "[scaled quadratic parabola | Integrated magnitude of] ∫ 3x^2 dx = x^3 अंतराल [0, 3/2] का मान है 27/8."
+      },
+      "steps": {
+        "en": [
+          "[scaled quadratic parabola | Integrated magnitude of] ∫ 3x^2 dx = x^3 over interval [0, 3/2] evaluates to 27/8."
+        ],
+        "hi": [
+          "[scaled quadratic parabola | Integrated magnitude of] ∫ 3x^2 dx = x^3 अंतराल [0, 3/2] का मान है 27/8."
+        ]
+      }
+    },
+    "maths-applications-of-integrals_Q273": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "[linear ramp function | Integrated magnitude of] ∫ (2x+1) dx = x^2 + x over interval [0, 3/2] evaluates to 15/4.",
+        "hi": "[linear ramp function | Integrated magnitude of] ∫ (2x+1) dx = x^2 + x अंतराल [0, 3/2] का मान है 15/4."
+      },
+      "steps": {
+        "en": [
+          "[linear ramp function | Integrated magnitude of] ∫ (2x+1) dx = x^2 + x over interval [0, 3/2] evaluates to 15/4."
+        ],
+        "hi": [
+          "[linear ramp function | Integrated magnitude of] ∫ (2x+1) dx = x^2 + x अंतराल [0, 3/2] का मान है 15/4."
+        ]
+      }
+    },
+    "maths-applications-of-integrals_Q274": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "[shifted unit parabola | Integrated magnitude of] ∫ (x^2+1) dx = x^3/3 + x over interval [0, 3/2] evaluates to 21/8.",
+        "hi": "[shifted unit parabola | Integrated magnitude of] ∫ (x^2+1) dx = x^3/3 + x अंतराल [0, 3/2] का मान है 21/8."
+      },
+      "steps": {
+        "en": [
+          "[shifted unit parabola | Integrated magnitude of] ∫ (x^2+1) dx = x^3/3 + x over interval [0, 3/2] evaluates to 21/8."
+        ],
+        "hi": [
+          "[shifted unit parabola | Integrated magnitude of] ∫ (x^2+1) dx = x^3/3 + x अंतराल [0, 3/2] का मान है 21/8."
+        ]
+      }
+    },
+    "maths-applications-of-integrals_Q275": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "[depressed quadratic arc | Integrated magnitude of] ∫ (3x^2+2) dx = x^3 + 2x over interval [0, 3/2] evaluates to 51/8.",
+        "hi": "[depressed quadratic arc | Integrated magnitude of] ∫ (3x^2+2) dx = x^3 + 2x अंतराल [0, 3/2] का मान है 51/8."
+      },
+      "steps": {
+        "en": [
+          "[depressed quadratic arc | Integrated magnitude of] ∫ (3x^2+2) dx = x^3 + 2x over interval [0, 3/2] evaluates to 51/8."
+        ],
+        "hi": [
+          "[depressed quadratic arc | Integrated magnitude of] ∫ (3x^2+2) dx = x^3 + 2x अंतराल [0, 3/2] का मान है 51/8."
+        ]
+      }
+    },
+    "maths-applications-of-integrals_Q276": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "[monic trinomial parabola | Integrated magnitude of] ∫ (3x^2+2x+1) dx = x^3+x^2+x over interval [0, 3/2] evaluates to 57/8.",
+        "hi": "[monic trinomial parabola | Integrated magnitude of] ∫ (3x^2+2x+1) dx = x^3+x^2+x अंतराल [0, 3/2] का मान है 57/8."
+      },
+      "steps": {
+        "en": [
+          "[monic trinomial parabola | Integrated magnitude of] ∫ (3x^2+2x+1) dx = x^3+x^2+x over interval [0, 3/2] evaluates to 57/8."
+        ],
+        "hi": [
+          "[monic trinomial parabola | Integrated magnitude of] ∫ (3x^2+2x+1) dx = x^3+x^2+x अंतराल [0, 3/2] का मान है 57/8."
+        ]
+      }
+    },
+    "maths-applications-of-integrals_Q277": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "[cubic-linear polynomial | Integrated magnitude of] ∫ (4x^3+2x) dx = x^4 + x^2 over interval [0, 3/2] evaluates to 117/16.",
+        "hi": "[cubic-linear polynomial | Integrated magnitude of] ∫ (4x^3+2x) dx = x^4 + x^2 अंतराल [0, 3/2] का मान है 117/16."
+      },
+      "steps": {
+        "en": [
+          "[cubic-linear polynomial | Integrated magnitude of] ∫ (4x^3+2x) dx = x^4 + x^2 over interval [0, 3/2] evaluates to 117/16."
+        ],
+        "hi": [
+          "[cubic-linear polynomial | Integrated magnitude of] ∫ (4x^3+2x) dx = x^4 + x^2 अंतराल [0, 3/2] का मान है 117/16."
+        ]
+      }
+    },
+    "maths-applications-of-integrals_Q278": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "[halved parabola curve | Integrated magnitude of] ∫ (x^2/2) dx = x^3/6 over interval [0, 3/2] evaluates to 9/16.",
+        "hi": "[halved parabola curve | Integrated magnitude of] ∫ (x^2/2) dx = x^3/6 अंतराल [0, 3/2] का मान है 9/16."
+      },
+      "steps": {
+        "en": [
+          "[halved parabola curve | Integrated magnitude of] ∫ (x^2/2) dx = x^3/6 over interval [0, 3/2] evaluates to 9/16."
+        ],
+        "hi": [
+          "[halved parabola curve | Integrated magnitude of] ∫ (x^2/2) dx = x^3/6 अंतराल [0, 3/2] का मान है 9/16."
+        ]
+      }
+    },
+    "maths-applications-of-integrals_Q279": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "[fractional-slope line | Integrated magnitude of] ∫ (x/2+1) dx = x^2/4 + x over interval [0, 3/2] evaluates to 33/16.",
+        "hi": "[fractional-slope line | Integrated magnitude of] ∫ (x/2+1) dx = x^2/4 + x अंतराल [0, 3/2] का मान है 33/16."
+      },
+      "steps": {
+        "en": [
+          "[fractional-slope line | Integrated magnitude of] ∫ (x/2+1) dx = x^2/4 + x over interval [0, 3/2] evaluates to 33/16."
+        ],
+        "hi": [
+          "[fractional-slope line | Integrated magnitude of] ∫ (x/2+1) dx = x^2/4 + x अंतराल [0, 3/2] का मान है 33/16."
+        ]
+      }
+    },
+    "maths-applications-of-integrals_Q280": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "[absolute-value V-curve | Integrated magnitude of] ∫ |x| dx = x^2/2 over interval [0, 3/2] evaluates to 9/8.",
+        "hi": "[absolute-value V-curve | Integrated magnitude of] ∫ |x| dx = x^2/2 अंतराल [0, 3/2] का मान है 9/8."
+      },
+      "steps": {
+        "en": [
+          "[absolute-value V-curve | Integrated magnitude of] ∫ |x| dx = x^2/2 over interval [0, 3/2] evaluates to 9/8."
+        ],
+        "hi": [
+          "[absolute-value V-curve | Integrated magnitude of] ∫ |x| dx = x^2/2 अंतराल [0, 3/2] का मान है 9/8."
+        ]
+      }
+    },
+    "maths-applications-of-integrals_Q281": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "[shifted modulus curve | Integrated magnitude of] ∫ |x-1| dx over interval [0, 3/2] evaluates to 5/8.",
+        "hi": "[shifted modulus curve | Integrated magnitude of] ∫ |x-1| dx अंतराल [0, 3/2] का मान है 5/8."
+      },
+      "steps": {
+        "en": [
+          "[shifted modulus curve | Integrated magnitude of] ∫ |x-1| dx over interval [0, 3/2] evaluates to 5/8."
+        ],
+        "hi": [
+          "[shifted modulus curve | Integrated magnitude of] ∫ |x-1| dx अंतराल [0, 3/2] का मान है 5/8."
+        ]
+      }
+    },
+    "maths-applications-of-integrals_Q282": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "[upper-parabolic arch | Integrated magnitude of] ∫ (10-x^2) dx = 10x - x^3/3 over interval [0, 3/2] evaluates to 111/8.",
+        "hi": "[upper-parabolic arch | Integrated magnitude of] ∫ (10-x^2) dx = 10x - x^3/3 अंतराल [0, 3/2] का मान है 111/8."
+      },
+      "steps": {
+        "en": [
+          "[upper-parabolic arch | Integrated magnitude of] ∫ (10-x^2) dx = 10x - x^3/3 over interval [0, 3/2] evaluates to 111/8."
+        ],
+        "hi": [
+          "[upper-parabolic arch | Integrated magnitude of] ∫ (10-x^2) dx = 10x - x^3/3 अंतराल [0, 3/2] का मान है 111/8."
+        ]
+      }
+    },
+    "maths-applications-of-integrals_Q283": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "[factored quadratic arch | Integrated magnitude of] ∫ (x^2+2x) dx = x^3/3 + x^2 over interval [0, 3/2] evaluates to 27/8.",
+        "hi": "[factored quadratic arch | Integrated magnitude of] ∫ (x^2+2x) dx = x^3/3 + x^2 अंतराल [0, 3/2] का मान है 27/8."
+      },
+      "steps": {
+        "en": [
+          "[factored quadratic arch | Integrated magnitude of] ∫ (x^2+2x) dx = x^3/3 + x^2 over interval [0, 3/2] evaluates to 27/8."
+        ],
+        "hi": [
+          "[factored quadratic arch | Integrated magnitude of] ∫ (x^2+2x) dx = x^3/3 + x^2 अंतराल [0, 3/2] का मान है 27/8."
+        ]
+      }
+    },
+    "maths-applications-of-integrals_Q284": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "[shifted-square parabola | Integrated magnitude of] ∫ (x+1)^2 dx = (x+1)^3/3 over interval [0, 3/2] evaluates to 39/8.",
+        "hi": "[shifted-square parabola | Integrated magnitude of] ∫ (x+1)^2 dx = (x+1)^3/3 अंतराल [0, 3/2] का मान है 39/8."
+      },
+      "steps": {
+        "en": [
+          "[shifted-square parabola | Integrated magnitude of] ∫ (x+1)^2 dx = (x+1)^3/3 over interval [0, 3/2] evaluates to 39/8."
+        ],
+        "hi": [
+          "[shifted-square parabola | Integrated magnitude of] ∫ (x+1)^2 dx = (x+1)^3/3 अंतराल [0, 3/2] का मान है 39/8."
+        ]
+      }
+    },
+    "maths-applications-of-integrals_Q285": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "[quartic-quadratic blend | Integrated magnitude of] ∫ (5x^4+3x^2) dx = x^5 + x^3 over interval [0, 3/2] evaluates to 351/32.",
+        "hi": "[quartic-quadratic blend | Integrated magnitude of] ∫ (5x^4+3x^2) dx = x^5 + x^3 अंतराल [0, 3/2] का मान है 351/32."
+      },
+      "steps": {
+        "en": [
+          "[quartic-quadratic blend | Integrated magnitude of] ∫ (5x^4+3x^2) dx = x^5 + x^3 over interval [0, 3/2] evaluates to 351/32."
+        ],
+        "hi": [
+          "[quartic-quadratic blend | Integrated magnitude of] ∫ (5x^4+3x^2) dx = x^5 + x^3 अंतराल [0, 3/2] का मान है 351/32."
+        ]
+      }
+    },
+    "maths-applications-of-integrals_Q286": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "[pure cubic-plus-linear | Integrated magnitude of] ∫ (x^3+2x) dx = x^4/4 + x^2 over interval [0, 3/2] evaluates to 225/64.",
+        "hi": "[pure cubic-plus-linear | Integrated magnitude of] ∫ (x^3+2x) dx = x^4/4 + x^2 अंतराल [0, 3/2] का मान है 225/64."
+      },
+      "steps": {
+        "en": [
+          "[pure cubic-plus-linear | Integrated magnitude of] ∫ (x^3+2x) dx = x^4/4 + x^2 over interval [0, 3/2] evaluates to 225/64."
+        ],
+        "hi": [
+          "[pure cubic-plus-linear | Integrated magnitude of] ∫ (x^3+2x) dx = x^4/4 + x^2 अंतराल [0, 3/2] का मान है 225/64."
+        ]
+      }
+    },
+    "maths-applications-of-integrals_Q287": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "[pure cubic-square-linear | Integrated magnitude of] ∫ (x^3+x^2+x) dx over interval [0, 3/2] evaluates to 225/64.",
+        "hi": "[pure cubic-square-linear | Integrated magnitude of] ∫ (x^3+x^2+x) dx अंतराल [0, 3/2] का मान है 225/64."
+      },
+      "steps": {
+        "en": [
+          "[pure cubic-square-linear | Integrated magnitude of] ∫ (x^3+x^2+x) dx over interval [0, 3/2] evaluates to 225/64."
+        ],
+        "hi": [
+          "[pure cubic-square-linear | Integrated magnitude of] ∫ (x^3+x^2+x) dx अंतराल [0, 3/2] का मान है 225/64."
+        ]
+      }
+    },
+    "maths-applications-of-integrals_Q288": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "[subtracted-linear cubic | Integrated magnitude of] ∫ (2x^3-x) dx = x^4/2 - x^2/2 over interval [0, 3/2] evaluates to 45/32.",
+        "hi": "[subtracted-linear cubic | Integrated magnitude of] ∫ (2x^3-x) dx = x^4/2 - x^2/2 अंतराल [0, 3/2] का मान है 45/32."
+      },
+      "steps": {
+        "en": [
+          "[subtracted-linear cubic | Integrated magnitude of] ∫ (2x^3-x) dx = x^4/2 - x^2/2 over interval [0, 3/2] evaluates to 45/32."
+        ],
+        "hi": [
+          "[subtracted-linear cubic | Integrated magnitude of] ∫ (2x^3-x) dx = x^4/2 - x^2/2 अंतराल [0, 3/2] का मान है 45/32."
+        ]
+      }
+    },
+    "maths-applications-of-integrals_Q289": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "[factored-root quadratic | Integrated magnitude of] ∫ (x^2+3x+2) dx over interval [0, 3/2] evaluates to 15/2.",
+        "hi": "[factored-root quadratic | Integrated magnitude of] ∫ (x^2+3x+2) dx अंतराल [0, 3/2] का मान है 15/2."
+      },
+      "steps": {
+        "en": [
+          "[factored-root quadratic | Integrated magnitude of] ∫ (x^2+3x+2) dx over interval [0, 3/2] evaluates to 15/2."
+        ],
+        "hi": [
+          "[factored-root quadratic | Integrated magnitude of] ∫ (x^2+3x+2) dx अंतराल [0, 3/2] का मान है 15/2."
+        ]
+      }
+    },
+    "maths-applications-of-integrals_Q290": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "[complete quadratic trinomial | Integrated magnitude of] ∫ (x^2+x+1) dx over interval [0, 3/2] evaluates to 15/4.",
+        "hi": "[complete quadratic trinomial | Integrated magnitude of] ∫ (x^2+x+1) dx अंतराल [0, 3/2] का मान है 15/4."
+      },
+      "steps": {
+        "en": [
+          "[complete quadratic trinomial | Integrated magnitude of] ∫ (x^2+x+1) dx over interval [0, 3/2] evaluates to 15/4."
+        ],
+        "hi": [
+          "[complete quadratic trinomial | Integrated magnitude of] ∫ (x^2+x+1) dx अंतराल [0, 3/2] का मान है 15/4."
+        ]
+      }
+    },
+    "maths-applications-of-integrals_Q291": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "[factored even parabola | Integrated magnitude of] ∫ 2(x^2+1) dx over interval [0, 3/2] evaluates to 21/4.",
+        "hi": "[factored even parabola | Integrated magnitude of] ∫ 2(x^2+1) dx अंतराल [0, 3/2] का मान है 21/4."
+      },
+      "steps": {
+        "en": [
+          "[factored even parabola | Integrated magnitude of] ∫ 2(x^2+1) dx over interval [0, 3/2] evaluates to 21/4."
+        ],
+        "hi": [
+          "[factored even parabola | Integrated magnitude of] ∫ 2(x^2+1) dx अंतराल [0, 3/2] का मान है 21/4."
+        ]
+      }
+    },
+    "maths-applications-of-integrals_Q292": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "[offset cubic quotient | Integrated magnitude of] ∫ (x^3/4+1) dx = x^4/16 + x over interval [0, 3/2] evaluates to 465/256.",
+        "hi": "[offset cubic quotient | Integrated magnitude of] ∫ (x^3/4+1) dx = x^4/16 + x अंतराल [0, 3/2] का मान है 465/256."
+      },
+      "steps": {
+        "en": [
+          "[offset cubic quotient | Integrated magnitude of] ∫ (x^3/4+1) dx = x^4/16 + x over interval [0, 3/2] evaluates to 465/256."
+        ],
+        "hi": [
+          "[offset cubic quotient | Integrated magnitude of] ∫ (x^3/4+1) dx = x^4/16 + x अंतराल [0, 3/2] का मान है 465/256."
+        ]
+      }
+    },
+    "maths-applications-of-integrals_Q293": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "[squared affine binomial | Integrated magnitude of] ∫ (2x+1)^2 dx = (2x+1)^3/6 over interval [0, 3/2] evaluates to 21/2.",
+        "hi": "[squared affine binomial | Integrated magnitude of] ∫ (2x+1)^2 dx = (2x+1)^3/6 अंतराल [0, 3/2] का मान है 21/2."
+      },
+      "steps": {
+        "en": [
+          "[squared affine binomial | Integrated magnitude of] ∫ (2x+1)^2 dx = (2x+1)^3/6 over interval [0, 3/2] evaluates to 21/2."
+        ],
+        "hi": [
+          "[squared affine binomial | Integrated magnitude of] ∫ (2x+1)^2 dx = (2x+1)^3/6 अंतराल [0, 3/2] का मान है 21/2."
+        ]
+      }
+    },
+    "maths-applications-of-integrals_Q294": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "[cubic-product curve | Integrated magnitude of] ∫ (x^3+x^2) dx over interval [0, 3/2] evaluates to 153/64.",
+        "hi": "[cubic-product curve | Integrated magnitude of] ∫ (x^3+x^2) dx अंतराल [0, 3/2] का मान है 153/64."
+      },
+      "steps": {
+        "en": [
+          "[cubic-product curve | Integrated magnitude of] ∫ (x^3+x^2) dx over interval [0, 3/2] evaluates to 153/64."
+        ],
+        "hi": [
+          "[cubic-product curve | Integrated magnitude of] ∫ (x^3+x^2) dx अंतराल [0, 3/2] का मान है 153/64."
+        ]
+      }
+    },
+    "maths-applications-of-integrals_Q295": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "[offset cubic power | Integrated magnitude of] ∫ [(x+1)^3-1] dx over interval [0, 3/2] evaluates to 513/64.",
+        "hi": "[offset cubic power | Integrated magnitude of] ∫ [(x+1)^3-1] dx अंतराल [0, 3/2] का मान है 513/64."
+      },
+      "steps": {
+        "en": [
+          "[offset cubic power | Integrated magnitude of] ∫ [(x+1)^3-1] dx over interval [0, 3/2] evaluates to 513/64."
+        ],
+        "hi": [
+          "[offset cubic power | Integrated magnitude of] ∫ [(x+1)^3-1] dx अंतराल [0, 3/2] का मान है 513/64."
+        ]
+      }
+    },
+    "maths-applications-of-integrals_Q296": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "[reversed quadratic sum | Integrated magnitude of] ∫ (3x+x^2) dx over interval [0, 3/2] evaluates to 9/2.",
+        "hi": "[reversed quadratic sum | Integrated magnitude of] ∫ (3x+x^2) dx अंतराल [0, 3/2] का मान है 9/2."
+      },
+      "steps": {
+        "en": [
+          "[reversed quadratic sum | Integrated magnitude of] ∫ (3x+x^2) dx over interval [0, 3/2] evaluates to 9/2."
+        ],
+        "hi": [
+          "[reversed quadratic sum | Integrated magnitude of] ∫ (3x+x^2) dx अंतराल [0, 3/2] का मान है 9/2."
+        ]
+      }
+    },
+    "maths-applications-of-integrals_Q297": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "[ascending trinomial | Integrated magnitude of] ∫ (2+x+x^2) dx over interval [0, 3/2] evaluates to 21/4.",
+        "hi": "[ascending trinomial | Integrated magnitude of] ∫ (2+x+x^2) dx अंतराल [0, 3/2] का मान है 21/4."
+      },
+      "steps": {
+        "en": [
+          "[ascending trinomial | Integrated magnitude of] ∫ (2+x+x^2) dx over interval [0, 3/2] evaluates to 21/4."
+        ],
+        "hi": [
+          "[ascending trinomial | Integrated magnitude of] ∫ (2+x+x^2) dx अंतराल [0, 3/2] का मान है 21/4."
+        ]
+      }
+    },
+    "maths-applications-of-integrals_Q298": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "[concave-down parabola | Integrated magnitude of] ∫ (4x-x^2) dx = 2x^2 - x^3/3 over interval [0, 3/2] evaluates to 27/8.",
+        "hi": "[concave-down parabola | Integrated magnitude of] ∫ (4x-x^2) dx = 2x^2 - x^3/3 अंतराल [0, 3/2] का मान है 27/8."
+      },
+      "steps": {
+        "en": [
+          "[concave-down parabola | Integrated magnitude of] ∫ (4x-x^2) dx = 2x^2 - x^3/3 over interval [0, 3/2] evaluates to 27/8."
+        ],
+        "hi": [
+          "[concave-down parabola | Integrated magnitude of] ∫ (4x-x^2) dx = 2x^2 - x^3/3 अंतराल [0, 3/2] का मान है 27/8."
+        ]
+      }
+    },
+    "maths-applications-of-integrals_Q299": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "[factored concave arch | Integrated magnitude of] ∫ (4x-x^2) dx = 2x^2 - x^3/3 over interval [0, 3/2] evaluates to 27/8.",
+        "hi": "[factored concave arch | Integrated magnitude of] ∫ (4x-x^2) dx = 2x^2 - x^3/3 अंतराल [0, 3/2] का मान है 27/8."
+      },
+      "steps": {
+        "en": [
+          "[factored concave arch | Integrated magnitude of] ∫ (4x-x^2) dx = 2x^2 - x^3/3 over interval [0, 3/2] evaluates to 27/8."
+        ],
+        "hi": [
+          "[factored concave arch | Integrated magnitude of] ∫ (4x-x^2) dx = 2x^2 - x^3/3 अंतराल [0, 3/2] का मान है 27/8."
+        ]
+      }
+    },
+    "maths-applications-of-integrals_Q300": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "[quartic perfect square | Integrated magnitude of] ∫ (1+x^2)^2 dx over interval [0, 3/2] evaluates to 843/160.",
+        "hi": "[quartic perfect square | Integrated magnitude of] ∫ (1+x^2)^2 dx अंतराल [0, 3/2] का मान है 843/160."
+      },
+      "steps": {
+        "en": [
+          "[quartic perfect square | Integrated magnitude of] ∫ (1+x^2)^2 dx over interval [0, 3/2] evaluates to 843/160."
+        ],
+        "hi": [
+          "[quartic perfect square | Integrated magnitude of] ∫ (1+x^2)^2 dx अंतराल [0, 3/2] का मान है 843/160."
+        ]
+      }
+    }
+  }
+};
+})(window);

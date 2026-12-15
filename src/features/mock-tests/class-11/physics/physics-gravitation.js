@@ -1,1 +1,12907 @@
-(function(w){'use strict';w.VENU_CHAPTER_MOCK_BANKS=w.VENU_CHAPTER_MOCK_BANKS||{};w.VENU_CHAPTER_MOCK_BANKS["physics-gravitation"]={"questions": [{"id": "physics-gravitation_Q001", "difficulty": "medium", "question": {"en": "[JEE Adv] A particle is launched at u = 15 m/s at θ = 60° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 15 m/s व θ = 60° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "2.81 m", "hi": "2.81 m"}, {"en": "22.5 m", "hi": "22.5 m"}, {"en": "11.26 m", "hi": "11.26 m"}, {"en": "5.63 m", "hi": "5.63 m"}]}, {"id": "physics-gravitation_Q002", "difficulty": "medium", "question": {"en": "[JEE Main] Masses 5 kg and 36 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 5 kg व 36 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "99.8 N", "hi": "99.8 N"}, {"en": "205 N", "hi": "205 N"}, {"en": "87.8 N", "hi": "87.8 N"}, {"en": "50 N", "hi": "50 N"}]}, {"id": "physics-gravitation_Q003", "difficulty": "medium", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 13 kg, R = 7 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 13 kg, R = 7 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "955.5 kg·m²", "hi": "955.5 kg·m²"}, {"en": "318.5 kg·m²", "hi": "318.5 kg·m²"}, {"en": "159.25 kg·m²", "hi": "159.25 kg·m²"}, {"en": "796.25 kg·m²", "hi": "796.25 kg·m²"}]}, {"id": "physics-gravitation_Q004", "difficulty": "medium", "question": {"en": "[JEE Main] A reversible Carnot engine works between 970 K and 244 K. Its maximum efficiency is:", "hi": "[JEE Main] 970 K व 244 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "56.14%", "hi": "56.14%"}, {"en": "87.35%", "hi": "87.35%"}, {"en": "74.85%", "hi": "74.85%"}, {"en": "25.15%", "hi": "25.15%"}]}, {"id": "physics-gravitation_Q005", "difficulty": "medium", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 20 Ω, L = 3 H, C = 8 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 20 Ω, L = 3 H, C = 8 μF) का गुणता कारक Q है:"}, "options": [{"en": "61.24", "hi": "61.24"}, {"en": "30.62", "hi": "30.62"}, {"en": "45.62", "hi": "45.62"}, {"en": "15.31", "hi": "15.31"}]}, {"id": "physics-gravitation_Q006", "difficulty": "medium", "question": {"en": "[JEE Main] Sound source (600 Hz) approaches a stationary listener at 59 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 600 Hz ध्वनि स्रोत 59 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "725.98 Hz", "hi": "725.98 Hz"}, {"en": "511.28 Hz", "hi": "511.28 Hz"}, {"en": "743.98 Hz", "hi": "743.98 Hz"}, {"en": "600 Hz", "hi": "600 Hz"}]}, {"id": "physics-gravitation_Q007", "difficulty": "medium", "question": {"en": "[Olympiad] Block (5 kg) slides on smooth wedge (12 kg, θ = 37°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 12 kg, 37° वेज पर 5 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "2.941 m/s²", "hi": "2.941 m/s²"}, {"en": "3.48 m/s²", "hi": "3.48 m/s²"}, {"en": "6.018 m/s²", "hi": "6.018 m/s²"}, {"en": "1.74 m/s²", "hi": "1.74 m/s²"}]}, {"id": "physics-gravitation_Q008", "difficulty": "medium", "question": {"en": "[JEE Main/Adv] For Gravitation: if Z = A^1 B^4 / C^2 with % errors 2.9%, 3.0%, 0.6%, maximum % error in Z is:", "hi": "[JEE Main/Adv] गुरुत्वाकर्षण: यदि Z = A^1 B^4 / C^2 में % त्रुटियाँ क्रमशः 2.9%, 3.0%, 0.6% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "7.9%", "hi": "7.9%"}, {"en": "16.1%", "hi": "16.1%"}, {"en": "17.5%", "hi": "17.5%"}, {"en": "6.5%", "hi": "6.5%"}]}, {"id": "physics-gravitation_Q009", "difficulty": "medium", "question": {"en": "[JEE Adv] A particle is launched at u = 42 m/s at θ = 60° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 42 m/s व θ = 60° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "88.2 m", "hi": "88.2 m"}, {"en": "44.1 m", "hi": "44.1 m"}, {"en": "22.05 m", "hi": "22.05 m"}, {"en": "176.4 m", "hi": "176.4 m"}]}, {"id": "physics-gravitation_Q010", "difficulty": "medium", "question": {"en": "[JEE Main] Masses 12 kg and 20 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 12 kg व 20 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "162.0 N", "hi": "162.0 N"}, {"en": "120 N", "hi": "120 N"}, {"en": "160 N", "hi": "160 N"}, {"en": "150.0 N", "hi": "150.0 N"}]}, {"id": "physics-gravitation_Q011", "difficulty": "medium", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 15 kg, R = 7 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 15 kg, R = 7 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "183.75 kg·m²", "hi": "183.75 kg·m²"}, {"en": "918.75 kg·m²", "hi": "918.75 kg·m²"}, {"en": "1102.5 kg·m²", "hi": "1102.5 kg·m²"}, {"en": "367.5 kg·m²", "hi": "367.5 kg·m²"}]}, {"id": "physics-gravitation_Q012", "difficulty": "medium", "question": {"en": "[JEE Main] A reversible Carnot engine works between 1081 K and 235 K. Its maximum efficiency is:", "hi": "[JEE Main] 1081 K व 235 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "78.26%", "hi": "78.26%"}, {"en": "58.7%", "hi": "58.7%"}, {"en": "21.74%", "hi": "21.74%"}, {"en": "90.76%", "hi": "90.76%"}]}, {"id": "physics-gravitation_Q013", "difficulty": "medium", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 56 Ω, L = 4 H, C = 1 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 56 Ω, L = 4 H, C = 1 μF) का गुणता कारक Q है:"}, "options": [{"en": "35.71", "hi": "35.71"}, {"en": "50.71", "hi": "50.71"}, {"en": "17.86", "hi": "17.86"}, {"en": "71.42", "hi": "71.42"}]}, {"id": "physics-gravitation_Q014", "difficulty": "medium", "question": {"en": "[JEE Main] Sound source (432 Hz) approaches a stationary listener at 37 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 432 Hz ध्वनि स्रोत 37 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "389.6 Hz", "hi": "389.6 Hz"}, {"en": "484.75 Hz", "hi": "484.75 Hz"}, {"en": "502.75 Hz", "hi": "502.75 Hz"}, {"en": "432 Hz", "hi": "432 Hz"}]}, {"id": "physics-gravitation_Q015", "difficulty": "medium", "question": {"en": "[Olympiad] Block (2 kg) slides on smooth wedge (5 kg, θ = 37°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 5 kg, 37° वेज पर 2 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "6.018 m/s²", "hi": "6.018 m/s²"}, {"en": "3.358 m/s²", "hi": "3.358 m/s²"}, {"en": "2.857 m/s²", "hi": "2.857 m/s²"}, {"en": "1.679 m/s²", "hi": "1.679 m/s²"}]}, {"id": "physics-gravitation_Q016", "difficulty": "medium", "question": {"en": "[JEE Main/Adv] For Gravitation: if Z = A^5 B^3 / C^2 with % errors 2.6%, 1.4%, 1.1%, maximum % error in Z is:", "hi": "[JEE Main/Adv] गुरुत्वाकर्षण: यदि Z = A^5 B^3 / C^2 में % त्रुटियाँ क्रमशः 2.6%, 1.4%, 1.1% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "11.0%", "hi": "11.0%"}, {"en": "5.1%", "hi": "5.1%"}, {"en": "19.4%", "hi": "19.4%"}, {"en": "20.8%", "hi": "20.8%"}]}, {"id": "physics-gravitation_Q017", "difficulty": "medium", "question": {"en": "[JEE Adv] A particle is launched at u = 60 m/s at θ = 75° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 60 m/s व θ = 75° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "48.24 m", "hi": "48.24 m"}, {"en": "24.12 m", "hi": "24.12 m"}, {"en": "12.06 m", "hi": "12.06 m"}, {"en": "360.0 m", "hi": "360.0 m"}]}, {"id": "physics-gravitation_Q018", "difficulty": "medium", "question": {"en": "[JEE Main] Masses 13 kg and 23 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 13 kg व 23 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "130 N", "hi": "130 N"}, {"en": "180 N", "hi": "180 N"}, {"en": "178.11 N", "hi": "178.11 N"}, {"en": "166.11 N", "hi": "166.11 N"}]}, {"id": "physics-gravitation_Q019", "difficulty": "medium", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 20 kg, R = 2 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 20 kg, R = 2 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "40.0 kg·m²", "hi": "40.0 kg·m²"}, {"en": "20.0 kg·m²", "hi": "20.0 kg·m²"}, {"en": "100.0 kg·m²", "hi": "100.0 kg·m²"}, {"en": "120.0 kg·m²", "hi": "120.0 kg·m²"}]}, {"id": "physics-gravitation_Q020", "difficulty": "medium", "question": {"en": "[JEE Main] A reversible Carnot engine works between 1022 K and 282 K. Its maximum efficiency is:", "hi": "[JEE Main] 1022 K व 282 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "54.31%", "hi": "54.31%"}, {"en": "84.91%", "hi": "84.91%"}, {"en": "72.41%", "hi": "72.41%"}, {"en": "27.59%", "hi": "27.59%"}]}, {"id": "physics-gravitation_Q021", "difficulty": "medium", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 45 Ω, L = 2 H, C = 10 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 45 Ω, L = 2 H, C = 10 μF) का गुणता कारक Q है:"}, "options": [{"en": "19.88", "hi": "19.88"}, {"en": "9.94", "hi": "9.94"}, {"en": "4.97", "hi": "4.97"}, {"en": "24.94", "hi": "24.94"}]}, {"id": "physics-gravitation_Q022", "difficulty": "medium", "question": {"en": "[JEE Main] Sound source (943 Hz) approaches a stationary listener at 58 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 943 Hz ध्वनि स्रोत 58 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "1154.95 Hz", "hi": "1154.95 Hz"}, {"en": "943 Hz", "hi": "943 Hz"}, {"en": "1136.95 Hz", "hi": "1136.95 Hz"}, {"en": "805.58 Hz", "hi": "805.58 Hz"}]}, {"id": "physics-gravitation_Q023", "difficulty": "medium", "question": {"en": "[Olympiad] Block (1 kg) slides on smooth wedge (8 kg, θ = 30°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 8 kg, 30° वेज पर 1 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "0.525 m/s²", "hi": "0.525 m/s²"}, {"en": "1.111 m/s²", "hi": "1.111 m/s²"}, {"en": "1.05 m/s²", "hi": "1.05 m/s²"}, {"en": "5.0 m/s²", "hi": "5.0 m/s²"}]}, {"id": "physics-gravitation_Q024", "difficulty": "medium", "question": {"en": "[JEE Main/Adv] For Gravitation: if Z = A^5 B^3 / C^2 with % errors 1.5%, 3.5%, 1.0%, maximum % error in Z is:", "hi": "[JEE Main/Adv] गुरुत्वाकर्षण: यदि Z = A^5 B^3 / C^2 में % त्रुटियाँ क्रमशः 1.5%, 3.5%, 1.0% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "21.4%", "hi": "21.4%"}, {"en": "1.0%", "hi": "1.0%"}, {"en": "20.0%", "hi": "20.0%"}, {"en": "6.0%", "hi": "6.0%"}]}, {"id": "physics-gravitation_Q025", "difficulty": "medium", "question": {"en": "[JEE Adv] A particle is launched at u = 46 m/s at θ = 60° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 46 m/s व θ = 60° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "26.45 m", "hi": "26.45 m"}, {"en": "105.8 m", "hi": "105.8 m"}, {"en": "52.9 m", "hi": "52.9 m"}, {"en": "211.6 m", "hi": "211.6 m"}]}, {"id": "physics-gravitation_Q026", "difficulty": "medium", "question": {"en": "[JEE Main] Masses 15 kg and 35 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 15 kg व 35 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "222.0 N", "hi": "222.0 N"}, {"en": "210.0 N", "hi": "210.0 N"}, {"en": "150 N", "hi": "150 N"}, {"en": "250 N", "hi": "250 N"}]}, {"id": "physics-gravitation_Q027", "difficulty": "medium", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 8 kg, R = 2 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 8 kg, R = 2 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "8.0 kg·m²", "hi": "8.0 kg·m²"}, {"en": "16.0 kg·m²", "hi": "16.0 kg·m²"}, {"en": "48.0 kg·m²", "hi": "48.0 kg·m²"}, {"en": "40.0 kg·m²", "hi": "40.0 kg·m²"}]}, {"id": "physics-gravitation_Q028", "difficulty": "medium", "question": {"en": "[JEE Main] A reversible Carnot engine works between 1170 K and 229 K. Its maximum efficiency is:", "hi": "[JEE Main] 1170 K व 229 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "60.32%", "hi": "60.32%"}, {"en": "92.93%", "hi": "92.93%"}, {"en": "19.57%", "hi": "19.57%"}, {"en": "80.43%", "hi": "80.43%"}]}, {"id": "physics-gravitation_Q029", "difficulty": "medium", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 53 Ω, L = 5 H, C = 2 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 53 Ω, L = 5 H, C = 2 μF) का गुणता कारक Q है:"}, "options": [{"en": "59.66", "hi": "59.66"}, {"en": "14.91", "hi": "14.91"}, {"en": "29.83", "hi": "29.83"}, {"en": "44.83", "hi": "44.83"}]}, {"id": "physics-gravitation_Q030", "difficulty": "medium", "question": {"en": "[JEE Main] Sound source (271 Hz) approaches a stationary listener at 42 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 271 Hz ध्वनि स्रोत 42 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "271 Hz", "hi": "271 Hz"}, {"en": "309.19 Hz", "hi": "309.19 Hz"}, {"en": "327.19 Hz", "hi": "327.19 Hz"}, {"en": "241.2 Hz", "hi": "241.2 Hz"}]}, {"id": "physics-gravitation_Q031", "difficulty": "medium", "question": {"en": "[Olympiad] Block (2 kg) slides on smooth wedge (4 kg, θ = 30°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 4 kg, 30° वेज पर 2 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "3.85 m/s²", "hi": "3.85 m/s²"}, {"en": "3.333 m/s²", "hi": "3.333 m/s²"}, {"en": "1.925 m/s²", "hi": "1.925 m/s²"}, {"en": "5.0 m/s²", "hi": "5.0 m/s²"}]}, {"id": "physics-gravitation_Q032", "difficulty": "medium", "question": {"en": "[JEE Main/Adv] For Gravitation: if Z = A^2 B^4 / C^2 with % errors 2.9%, 2.8%, 0.4%, maximum % error in Z is:", "hi": "[JEE Main/Adv] गुरुत्वाकर्षण: यदि Z = A^2 B^4 / C^2 में % त्रुटियाँ क्रमशः 2.9%, 2.8%, 0.4% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "4.6%", "hi": "4.6%"}, {"en": "19.2%", "hi": "19.2%"}, {"en": "6.1%", "hi": "6.1%"}, {"en": "17.8%", "hi": "17.8%"}]}, {"id": "physics-gravitation_Q033", "difficulty": "medium", "question": {"en": "[JEE Adv] A particle is launched at u = 20 m/s at θ = 53° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 20 m/s व θ = 53° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "7.25 m", "hi": "7.25 m"}, {"en": "40.0 m", "hi": "40.0 m"}, {"en": "28.98 m", "hi": "28.98 m"}, {"en": "14.49 m", "hi": "14.49 m"}]}, {"id": "physics-gravitation_Q034", "difficulty": "medium", "question": {"en": "[JEE Main] Masses 6 kg and 32 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 6 kg व 32 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "190 N", "hi": "190 N"}, {"en": "101.05 N", "hi": "101.05 N"}, {"en": "113.05 N", "hi": "113.05 N"}, {"en": "60 N", "hi": "60 N"}]}, {"id": "physics-gravitation_Q035", "difficulty": "medium", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 2 kg, R = 8 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 2 kg, R = 8 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "64.0 kg·m²", "hi": "64.0 kg·m²"}, {"en": "32.0 kg·m²", "hi": "32.0 kg·m²"}, {"en": "160.0 kg·m²", "hi": "160.0 kg·m²"}, {"en": "192.0 kg·m²", "hi": "192.0 kg·m²"}]}, {"id": "physics-gravitation_Q036", "difficulty": "medium", "question": {"en": "[JEE Main] A reversible Carnot engine works between 1172 K and 261 K. Its maximum efficiency is:", "hi": "[JEE Main] 1172 K व 261 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "90.23%", "hi": "90.23%"}, {"en": "58.3%", "hi": "58.3%"}, {"en": "77.73%", "hi": "77.73%"}, {"en": "22.27%", "hi": "22.27%"}]}, {"id": "physics-gravitation_Q037", "difficulty": "medium", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 57 Ω, L = 9 H, C = 4 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 57 Ω, L = 9 H, C = 4 μF) का गुणता कारक Q है:"}, "options": [{"en": "26.32", "hi": "26.32"}, {"en": "13.16", "hi": "13.16"}, {"en": "52.64", "hi": "52.64"}, {"en": "41.32", "hi": "41.32"}]}, {"id": "physics-gravitation_Q038", "difficulty": "medium", "question": {"en": "[JEE Main] Sound source (871 Hz) approaches a stationary listener at 31 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 871 Hz ध्वनि स्रोत 31 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "958.38 Hz", "hi": "958.38 Hz"}, {"en": "871 Hz", "hi": "871 Hz"}, {"en": "798.22 Hz", "hi": "798.22 Hz"}, {"en": "976.38 Hz", "hi": "976.38 Hz"}]}, {"id": "physics-gravitation_Q039", "difficulty": "medium", "question": {"en": "[Olympiad] Block (2 kg) slides on smooth wedge (10 kg, θ = 37°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 10 kg, 37° वेज पर 2 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "6.018 m/s²", "hi": "6.018 m/s²"}, {"en": "1.792 m/s²", "hi": "1.792 m/s²"}, {"en": "1.667 m/s²", "hi": "1.667 m/s²"}, {"en": "0.896 m/s²", "hi": "0.896 m/s²"}]}, {"id": "physics-gravitation_Q040", "difficulty": "medium", "question": {"en": "[JEE Main/Adv] For Gravitation: if Z = A^5 B^2 / C^4 with % errors 1.3%, 2.7%, 2.5%, maximum % error in Z is:", "hi": "[JEE Main/Adv] गुरुत्वाकर्षण: यदि Z = A^5 B^2 / C^4 में % त्रुटियाँ क्रमशः 1.3%, 2.7%, 2.5% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "6.5%", "hi": "6.5%"}, {"en": "11.1%", "hi": "11.1%"}, {"en": "23.3%", "hi": "23.3%"}, {"en": "21.9%", "hi": "21.9%"}]}, {"id": "physics-gravitation_Q041", "difficulty": "medium", "question": {"en": "[JEE Adv] A particle is launched at u = 41 m/s at θ = 45° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 41 m/s व θ = 45° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "84.05 m", "hi": "84.05 m"}, {"en": "42.02 m", "hi": "42.02 m"}, {"en": "168.1 m", "hi": "168.1 m"}, {"en": "84.05 m (alt 1)", "hi": "84.05 m (alt 1)"}]}, {"id": "physics-gravitation_Q042", "difficulty": "medium", "question": {"en": "[JEE Main] Masses 4 kg and 32 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 4 kg व 32 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "40 N", "hi": "40 N"}, {"en": "180 N", "hi": "180 N"}, {"en": "71.11 N", "hi": "71.11 N"}, {"en": "83.11 N", "hi": "83.11 N"}]}, {"id": "physics-gravitation_Q043", "difficulty": "medium", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 8 kg, R = 4 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 8 kg, R = 4 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "64.0 kg·m²", "hi": "64.0 kg·m²"}, {"en": "160.0 kg·m²", "hi": "160.0 kg·m²"}, {"en": "32.0 kg·m²", "hi": "32.0 kg·m²"}, {"en": "192.0 kg·m²", "hi": "192.0 kg·m²"}]}, {"id": "physics-gravitation_Q044", "difficulty": "medium", "question": {"en": "[JEE Main] A reversible Carnot engine works between 1162 K and 292 K. Its maximum efficiency is:", "hi": "[JEE Main] 1162 K व 292 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "56.15%", "hi": "56.15%"}, {"en": "25.13%", "hi": "25.13%"}, {"en": "74.87%", "hi": "74.87%"}, {"en": "87.37%", "hi": "87.37%"}]}, {"id": "physics-gravitation_Q045", "difficulty": "medium", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 11 Ω, L = 5 H, C = 4 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 11 Ω, L = 5 H, C = 4 μF) का गुणता कारक Q है:"}, "options": [{"en": "116.64", "hi": "116.64"}, {"en": "203.28", "hi": "203.28"}, {"en": "101.64", "hi": "101.64"}, {"en": "50.82", "hi": "50.82"}]}, {"id": "physics-gravitation_Q046", "difficulty": "medium", "question": {"en": "[JEE Main] Sound source (896 Hz) approaches a stationary listener at 77 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 896 Hz ध्वनि स्रोत 77 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "1158.33 Hz", "hi": "1158.33 Hz"}, {"en": "1176.33 Hz", "hi": "1176.33 Hz"}, {"en": "896 Hz", "hi": "896 Hz"}, {"en": "730.55 Hz", "hi": "730.55 Hz"}]}, {"id": "physics-gravitation_Q047", "difficulty": "medium", "question": {"en": "[Olympiad] Block (2 kg) slides on smooth wedge (8 kg, θ = 53°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 8 kg, 53° वेज पर 2 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "2.0 m/s²", "hi": "2.0 m/s²"}, {"en": "7.986 m/s²", "hi": "7.986 m/s²"}, {"en": "2.072 m/s²", "hi": "2.072 m/s²"}, {"en": "1.036 m/s²", "hi": "1.036 m/s²"}]}, {"id": "physics-gravitation_Q048", "difficulty": "medium", "question": {"en": "[JEE Main/Adv] For Gravitation: if Z = A^4 B^4 / C^2 with % errors 2.6%, 2.6%, 1.9%, maximum % error in Z is:", "hi": "[JEE Main/Adv] गुरुत्वाकर्षण: यदि Z = A^4 B^4 / C^2 में % त्रुटियाँ क्रमशः 2.6%, 2.6%, 1.9% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "3.8%", "hi": "3.8%"}, {"en": "7.1%", "hi": "7.1%"}, {"en": "26.0%", "hi": "26.0%"}, {"en": "24.6%", "hi": "24.6%"}]}, {"id": "physics-gravitation_Q049", "difficulty": "medium", "question": {"en": "[JEE Adv] A particle is launched at u = 53 m/s at θ = 45° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 53 m/s व θ = 45° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "140.45 m (alt 1)", "hi": "140.45 m (alt 1)"}, {"en": "140.45 m", "hi": "140.45 m"}, {"en": "280.9 m", "hi": "280.9 m"}, {"en": "70.22 m", "hi": "70.22 m"}]}, {"id": "physics-gravitation_Q050", "difficulty": "medium", "question": {"en": "[JEE Main] Masses 14 kg and 36 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 14 kg व 36 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "140 N", "hi": "140 N"}, {"en": "250 N", "hi": "250 N"}, {"en": "201.6 N", "hi": "201.6 N"}, {"en": "213.6 N", "hi": "213.6 N"}]}, {"id": "physics-gravitation_Q051", "difficulty": "medium", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 24 kg, R = 2 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 24 kg, R = 2 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "48.0 kg·m²", "hi": "48.0 kg·m²"}, {"en": "24.0 kg·m²", "hi": "24.0 kg·m²"}, {"en": "120.0 kg·m²", "hi": "120.0 kg·m²"}, {"en": "144.0 kg·m²", "hi": "144.0 kg·m²"}]}, {"id": "physics-gravitation_Q052", "difficulty": "medium", "question": {"en": "[JEE Main] A reversible Carnot engine works between 980 K and 364 K. Its maximum efficiency is:", "hi": "[JEE Main] 980 K व 364 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "37.14%", "hi": "37.14%"}, {"en": "62.86%", "hi": "62.86%"}, {"en": "47.14%", "hi": "47.14%"}, {"en": "75.36%", "hi": "75.36%"}]}, {"id": "physics-gravitation_Q053", "difficulty": "medium", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 65 Ω, L = 8 H, C = 4 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 65 Ω, L = 8 H, C = 4 μF) का गुणता कारक Q है:"}, "options": [{"en": "36.76", "hi": "36.76"}, {"en": "10.88", "hi": "10.88"}, {"en": "43.52", "hi": "43.52"}, {"en": "21.76", "hi": "21.76"}]}, {"id": "physics-gravitation_Q054", "difficulty": "medium", "question": {"en": "[JEE Main] Sound source (650 Hz) approaches a stationary listener at 84 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 650 Hz ध्वनि स्रोत 84 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "881.28 Hz", "hi": "881.28 Hz"}, {"en": "863.28 Hz", "hi": "863.28 Hz"}, {"en": "521.23 Hz", "hi": "521.23 Hz"}, {"en": "650 Hz", "hi": "650 Hz"}]}, {"id": "physics-gravitation_Q055", "difficulty": "medium", "question": {"en": "[Olympiad] Block (2 kg) slides on smooth wedge (4 kg, θ = 60°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 4 kg, 60° वेज पर 2 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "1.575 m/s²", "hi": "1.575 m/s²"}, {"en": "8.66 m/s²", "hi": "8.66 m/s²"}, {"en": "3.15 m/s²", "hi": "3.15 m/s²"}, {"en": "3.333 m/s²", "hi": "3.333 m/s²"}]}, {"id": "physics-gravitation_Q056", "difficulty": "medium", "question": {"en": "[JEE Main/Adv] For Gravitation: if Z = A^2 B^2 / C^3 with % errors 0.7%, 3.5%, 1.5%, maximum % error in Z is:", "hi": "[JEE Main/Adv] गुरुत्वाकर्षण: यदि Z = A^2 B^2 / C^3 में % त्रुटियाँ क्रमशः 0.7%, 3.5%, 1.5% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "1.1%", "hi": "1.1%"}, {"en": "14.3%", "hi": "14.3%"}, {"en": "12.9%", "hi": "12.9%"}, {"en": "5.7%", "hi": "5.7%"}]}, {"id": "physics-gravitation_Q057", "difficulty": "medium", "question": {"en": "[JEE Adv] A particle is launched at u = 50 m/s at θ = 75° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 50 m/s व θ = 75° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "8.38 m", "hi": "8.38 m"}, {"en": "33.5 m", "hi": "33.5 m"}, {"en": "250.0 m", "hi": "250.0 m"}, {"en": "16.75 m", "hi": "16.75 m"}]}, {"id": "physics-gravitation_Q058", "difficulty": "medium", "question": {"en": "[JEE Main] Masses 4 kg and 19 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 4 kg व 19 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "78.09 N", "hi": "78.09 N"}, {"en": "40 N", "hi": "40 N"}, {"en": "115 N", "hi": "115 N"}, {"en": "66.09 N", "hi": "66.09 N"}]}, {"id": "physics-gravitation_Q059", "difficulty": "medium", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 12 kg, R = 6 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 12 kg, R = 6 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "648.0 kg·m²", "hi": "648.0 kg·m²"}, {"en": "108.0 kg·m²", "hi": "108.0 kg·m²"}, {"en": "540.0 kg·m²", "hi": "540.0 kg·m²"}, {"en": "216.0 kg·m²", "hi": "216.0 kg·m²"}]}, {"id": "physics-gravitation_Q060", "difficulty": "medium", "question": {"en": "[JEE Main] A reversible Carnot engine works between 465 K and 328 K. Its maximum efficiency is:", "hi": "[JEE Main] 465 K व 328 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "41.96%", "hi": "41.96%"}, {"en": "29.46%", "hi": "29.46%"}, {"en": "70.54%", "hi": "70.54%"}, {"en": "22.09%", "hi": "22.09%"}]}, {"id": "physics-gravitation_Q061", "difficulty": "hard", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 32 Ω, L = 1 H, C = 1 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 32 Ω, L = 1 H, C = 1 μF) का गुणता कारक Q है:"}, "options": [{"en": "15.62", "hi": "15.62"}, {"en": "46.25", "hi": "46.25"}, {"en": "62.5", "hi": "62.5"}, {"en": "31.25", "hi": "31.25"}]}, {"id": "physics-gravitation_Q062", "difficulty": "hard", "question": {"en": "[JEE Main] Sound source (479 Hz) approaches a stationary listener at 17 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 479 Hz ध्वनि स्रोत 17 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "522.21 Hz", "hi": "522.21 Hz"}, {"en": "479 Hz", "hi": "479 Hz"}, {"en": "456.19 Hz", "hi": "456.19 Hz"}, {"en": "504.21 Hz", "hi": "504.21 Hz"}]}, {"id": "physics-gravitation_Q063", "difficulty": "hard", "question": {"en": "[Olympiad] Block (2 kg) slides on smooth wedge (9 kg, θ = 30°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 9 kg, 30° वेज पर 2 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "1.818 m/s²", "hi": "1.818 m/s²"}, {"en": "0.912 m/s²", "hi": "0.912 m/s²"}, {"en": "1.824 m/s²", "hi": "1.824 m/s²"}, {"en": "5.0 m/s²", "hi": "5.0 m/s²"}]}, {"id": "physics-gravitation_Q064", "difficulty": "hard", "question": {"en": "[JEE Main/Adv] For Gravitation: if Z = A^5 B^2 / C^1 with % errors 0.6%, 0.3%, 1.3%, maximum % error in Z is:", "hi": "[JEE Main/Adv] गुरुत्वाकर्षण: यदि Z = A^5 B^2 / C^1 में % त्रुटियाँ क्रमशः 0.6%, 0.3%, 1.3% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "2.2%", "hi": "2.2%"}, {"en": "6.3%", "hi": "6.3%"}, {"en": "4.9%", "hi": "4.9%"}, {"en": "3.7%", "hi": "3.7%"}]}, {"id": "physics-gravitation_Q065", "difficulty": "hard", "question": {"en": "[JEE Adv] A particle is launched at u = 62 m/s at θ = 60° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 62 m/s व θ = 60° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "384.4 m", "hi": "384.4 m"}, {"en": "192.2 m", "hi": "192.2 m"}, {"en": "48.05 m", "hi": "48.05 m"}, {"en": "96.1 m", "hi": "96.1 m"}]}, {"id": "physics-gravitation_Q066", "difficulty": "hard", "question": {"en": "[JEE Main] Masses 6 kg and 36 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 6 kg व 36 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "210 N", "hi": "210 N"}, {"en": "60 N", "hi": "60 N"}, {"en": "102.86 N", "hi": "102.86 N"}, {"en": "114.86 N", "hi": "114.86 N"}]}, {"id": "physics-gravitation_Q067", "difficulty": "hard", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 19 kg, R = 5 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 19 kg, R = 5 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "118.75 kg·m²", "hi": "118.75 kg·m²"}, {"en": "237.5 kg·m²", "hi": "237.5 kg·m²"}, {"en": "712.5 kg·m²", "hi": "712.5 kg·m²"}, {"en": "593.75 kg·m²", "hi": "593.75 kg·m²"}]}, {"id": "physics-gravitation_Q068", "difficulty": "hard", "question": {"en": "[JEE Main] A reversible Carnot engine works between 671 K and 279 K. Its maximum efficiency is:", "hi": "[JEE Main] 671 K व 279 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "41.58%", "hi": "41.58%"}, {"en": "43.81%", "hi": "43.81%"}, {"en": "70.92%", "hi": "70.92%"}, {"en": "58.42%", "hi": "58.42%"}]}, {"id": "physics-gravitation_Q069", "difficulty": "hard", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 72 Ω, L = 8 H, C = 25 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 72 Ω, L = 8 H, C = 25 μF) का गुणता कारक Q है:"}, "options": [{"en": "7.86", "hi": "7.86"}, {"en": "15.72", "hi": "15.72"}, {"en": "3.93", "hi": "3.93"}, {"en": "22.86", "hi": "22.86"}]}, {"id": "physics-gravitation_Q070", "difficulty": "hard", "question": {"en": "[JEE Main] Sound source (431 Hz) approaches a stationary listener at 84 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 431 Hz ध्वनि स्रोत 84 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "345.61 Hz", "hi": "345.61 Hz"}, {"en": "431 Hz", "hi": "431 Hz"}, {"en": "590.42 Hz", "hi": "590.42 Hz"}, {"en": "572.42 Hz", "hi": "572.42 Hz"}]}, {"id": "physics-gravitation_Q071", "difficulty": "hard", "question": {"en": "[Olympiad] Block (2 kg) slides on smooth wedge (13 kg, θ = 53°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 13 kg, 53° वेज पर 2 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "1.346 m/s²", "hi": "1.346 m/s²"}, {"en": "0.673 m/s²", "hi": "0.673 m/s²"}, {"en": "1.333 m/s²", "hi": "1.333 m/s²"}, {"en": "7.986 m/s²", "hi": "7.986 m/s²"}]}, {"id": "physics-gravitation_Q072", "difficulty": "hard", "question": {"en": "[JEE Main/Adv] For Gravitation: if Z = A^2 B^4 / C^2 with % errors 0.3%, 3.5%, 2.8%, maximum % error in Z is:", "hi": "[JEE Main/Adv] गुरुत्वाकर्षण: यदि Z = A^2 B^4 / C^2 में % त्रुटियाँ क्रमशः 0.3%, 3.5%, 2.8% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "6.6%", "hi": "6.6%"}, {"en": "20.2%", "hi": "20.2%"}, {"en": "7.8%", "hi": "7.8%"}, {"en": "21.6%", "hi": "21.6%"}]}, {"id": "physics-gravitation_Q073", "difficulty": "hard", "question": {"en": "[JEE Adv] A particle is launched at u = 18 m/s at θ = 53° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 18 m/s व θ = 53° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "32.4 m", "hi": "32.4 m"}, {"en": "23.46 m", "hi": "23.46 m"}, {"en": "5.87 m", "hi": "5.87 m"}, {"en": "11.73 m", "hi": "11.73 m"}]}, {"id": "physics-gravitation_Q074", "difficulty": "hard", "question": {"en": "[JEE Main] Masses 13 kg and 20 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 13 kg व 20 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "157.58 N", "hi": "157.58 N"}, {"en": "165 N", "hi": "165 N"}, {"en": "169.58 N", "hi": "169.58 N"}, {"en": "130 N", "hi": "130 N"}]}, {"id": "physics-gravitation_Q075", "difficulty": "hard", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 5 kg, R = 3 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 5 kg, R = 3 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "67.5 kg·m²", "hi": "67.5 kg·m²"}, {"en": "22.5 kg·m²", "hi": "22.5 kg·m²"}, {"en": "11.25 kg·m²", "hi": "11.25 kg·m²"}, {"en": "56.25 kg·m²", "hi": "56.25 kg·m²"}]}, {"id": "physics-gravitation_Q076", "difficulty": "hard", "question": {"en": "[JEE Main] A reversible Carnot engine works between 1005 K and 213 K. Its maximum efficiency is:", "hi": "[JEE Main] 1005 K व 213 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "59.11%", "hi": "59.11%"}, {"en": "91.31%", "hi": "91.31%"}, {"en": "78.81%", "hi": "78.81%"}, {"en": "21.19%", "hi": "21.19%"}]}, {"id": "physics-gravitation_Q077", "difficulty": "hard", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 61 Ω, L = 4 H, C = 2 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 61 Ω, L = 4 H, C = 2 μF) का गुणता कारक Q है:"}, "options": [{"en": "46.36", "hi": "46.36"}, {"en": "23.18", "hi": "23.18"}, {"en": "38.18", "hi": "38.18"}, {"en": "11.59", "hi": "11.59"}]}, {"id": "physics-gravitation_Q078", "difficulty": "hard", "question": {"en": "[JEE Main] Sound source (333 Hz) approaches a stationary listener at 73 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 333 Hz ध्वनि स्रोत 73 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "424.04 Hz", "hi": "424.04 Hz"}, {"en": "333 Hz", "hi": "333 Hz"}, {"en": "442.04 Hz", "hi": "442.04 Hz"}, {"en": "274.14 Hz", "hi": "274.14 Hz"}]}, {"id": "physics-gravitation_Q079", "difficulty": "hard", "question": {"en": "[Olympiad] Block (4 kg) slides on smooth wedge (6 kg, θ = 53°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 6 kg, 53° वेज पर 4 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "2.248 m/s²", "hi": "2.248 m/s²"}, {"en": "7.986 m/s²", "hi": "7.986 m/s²"}, {"en": "4.496 m/s²", "hi": "4.496 m/s²"}, {"en": "4.0 m/s²", "hi": "4.0 m/s²"}]}, {"id": "physics-gravitation_Q080", "difficulty": "hard", "question": {"en": "[JEE Main/Adv] For Gravitation: if Z = A^6 B^1 / C^3 with % errors 3.2%, 0.3%, 0.3%, maximum % error in Z is:", "hi": "[JEE Main/Adv] गुरुत्वाकर्षण: यदि Z = A^6 B^1 / C^3 में % त्रुटियाँ क्रमशः 3.2%, 0.3%, 0.3% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "19.8%", "hi": "19.8%"}, {"en": "20.4%", "hi": "20.4%"}, {"en": "3.8%", "hi": "3.8%"}, {"en": "21.8%", "hi": "21.8%"}]}, {"id": "physics-gravitation_Q081", "difficulty": "hard", "question": {"en": "[JEE Adv] A particle is launched at u = 58 m/s at θ = 60° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 58 m/s व θ = 60° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "84.1 m", "hi": "84.1 m"}, {"en": "336.4 m", "hi": "336.4 m"}, {"en": "42.05 m", "hi": "42.05 m"}, {"en": "168.2 m", "hi": "168.2 m"}]}, {"id": "physics-gravitation_Q082", "difficulty": "hard", "question": {"en": "[JEE Main] Masses 4 kg and 44 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 4 kg व 44 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "85.33 N", "hi": "85.33 N"}, {"en": "73.33 N", "hi": "73.33 N"}, {"en": "240 N", "hi": "240 N"}, {"en": "40 N", "hi": "40 N"}]}, {"id": "physics-gravitation_Q083", "difficulty": "hard", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 15 kg, R = 5 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 15 kg, R = 5 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "562.5 kg·m²", "hi": "562.5 kg·m²"}, {"en": "187.5 kg·m²", "hi": "187.5 kg·m²"}, {"en": "468.75 kg·m²", "hi": "468.75 kg·m²"}, {"en": "93.75 kg·m²", "hi": "93.75 kg·m²"}]}, {"id": "physics-gravitation_Q084", "difficulty": "hard", "question": {"en": "[JEE Main] A reversible Carnot engine works between 1157 K and 331 K. Its maximum efficiency is:", "hi": "[JEE Main] 1157 K व 331 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "71.39%", "hi": "71.39%"}, {"en": "53.54%", "hi": "53.54%"}, {"en": "28.61%", "hi": "28.61%"}, {"en": "83.89%", "hi": "83.89%"}]}, {"id": "physics-gravitation_Q085", "difficulty": "hard", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 60 Ω, L = 4 H, C = 25 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 60 Ω, L = 4 H, C = 25 μF) का गुणता कारक Q है:"}, "options": [{"en": "3.33", "hi": "3.33"}, {"en": "21.67", "hi": "21.67"}, {"en": "13.34", "hi": "13.34"}, {"en": "6.67", "hi": "6.67"}]}, {"id": "physics-gravitation_Q086", "difficulty": "hard", "question": {"en": "[JEE Main] Sound source (391 Hz) approaches a stationary listener at 68 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 391 Hz ध्वनि स्रोत 68 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "325.83 Hz", "hi": "325.83 Hz"}, {"en": "488.75 Hz", "hi": "488.75 Hz"}, {"en": "506.75 Hz", "hi": "506.75 Hz"}, {"en": "391 Hz", "hi": "391 Hz"}]}, {"id": "physics-gravitation_Q087", "difficulty": "hard", "question": {"en": "[Olympiad] Block (1 kg) slides on smooth wedge (2 kg, θ = 45°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 2 kg, 45° वेज पर 1 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "3.333 m/s²", "hi": "3.333 m/s²"}, {"en": "2.0 m/s²", "hi": "2.0 m/s²"}, {"en": "4.0 m/s²", "hi": "4.0 m/s²"}, {"en": "7.071 m/s²", "hi": "7.071 m/s²"}]}, {"id": "physics-gravitation_Q088", "difficulty": "hard", "question": {"en": "[JEE Main/Adv] For Gravitation: if Z = A^1 B^4 / C^3 with % errors 3.1%, 0.4%, 1.2%, maximum % error in Z is:", "hi": "[JEE Main/Adv] गुरुत्वाकर्षण: यदि Z = A^1 B^4 / C^3 में % त्रुटियाँ क्रमशः 3.1%, 0.4%, 1.2% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "8.3%", "hi": "8.3%"}, {"en": "5.1%", "hi": "5.1%"}, {"en": "9.7%", "hi": "9.7%"}, {"en": "4.7%", "hi": "4.7%"}]}, {"id": "physics-gravitation_Q089", "difficulty": "hard", "question": {"en": "[JEE Adv] A particle is launched at u = 10 m/s at θ = 37° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 10 m/s व θ = 37° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "6.38 m", "hi": "6.38 m"}, {"en": "3.19 m", "hi": "3.19 m"}, {"en": "10.0 m", "hi": "10.0 m"}, {"en": "12.76 m", "hi": "12.76 m"}]}, {"id": "physics-gravitation_Q090", "difficulty": "hard", "question": {"en": "[JEE Main] Masses 15 kg and 36 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 15 kg व 36 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "211.76 N", "hi": "211.76 N"}, {"en": "255 N", "hi": "255 N"}, {"en": "150 N", "hi": "150 N"}, {"en": "223.76 N", "hi": "223.76 N"}]}, {"id": "physics-gravitation_Q091", "difficulty": "hard", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 3 kg, R = 6 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 3 kg, R = 6 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "27.0 kg·m²", "hi": "27.0 kg·m²"}, {"en": "135.0 kg·m²", "hi": "135.0 kg·m²"}, {"en": "54.0 kg·m²", "hi": "54.0 kg·m²"}, {"en": "162.0 kg·m²", "hi": "162.0 kg·m²"}]}, {"id": "physics-gravitation_Q092", "difficulty": "hard", "question": {"en": "[JEE Main] A reversible Carnot engine works between 1003 K and 311 K. Its maximum efficiency is:", "hi": "[JEE Main] 1003 K व 311 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "81.49%", "hi": "81.49%"}, {"en": "68.99%", "hi": "68.99%"}, {"en": "31.01%", "hi": "31.01%"}, {"en": "51.74%", "hi": "51.74%"}]}, {"id": "physics-gravitation_Q093", "difficulty": "hard", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 46 Ω, L = 4 H, C = 10 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 46 Ω, L = 4 H, C = 10 μF) का गुणता कारक Q है:"}, "options": [{"en": "27.5", "hi": "27.5"}, {"en": "6.88", "hi": "6.88"}, {"en": "13.75", "hi": "13.75"}, {"en": "28.75", "hi": "28.75"}]}, {"id": "physics-gravitation_Q094", "difficulty": "hard", "question": {"en": "[JEE Main] Sound source (484 Hz) approaches a stationary listener at 30 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 484 Hz ध्वनि स्रोत 30 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "530.84 Hz", "hi": "530.84 Hz"}, {"en": "444.76 Hz", "hi": "444.76 Hz"}, {"en": "484 Hz", "hi": "484 Hz"}, {"en": "548.84 Hz", "hi": "548.84 Hz"}]}, {"id": "physics-gravitation_Q095", "difficulty": "hard", "question": {"en": "[Olympiad] Block (5 kg) slides on smooth wedge (15 kg, θ = 60°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 15 kg, 60° वेज पर 5 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "2.5 m/s²", "hi": "2.5 m/s²"}, {"en": "1.155 m/s²", "hi": "1.155 m/s²"}, {"en": "2.31 m/s²", "hi": "2.31 m/s²"}, {"en": "8.66 m/s²", "hi": "8.66 m/s²"}]}, {"id": "physics-gravitation_Q096", "difficulty": "hard", "question": {"en": "[JEE Main/Adv] For Gravitation: if Z = A^1 B^4 / C^3 with % errors 0.5%, 2.5%, 1.9%, maximum % error in Z is:", "hi": "[JEE Main/Adv] गुरुत्वाकर्षण: यदि Z = A^1 B^4 / C^3 में % त्रुटियाँ क्रमशः 0.5%, 2.5%, 1.9% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "3.8%", "hi": "3.8%"}, {"en": "16.2%", "hi": "16.2%"}, {"en": "4.9%", "hi": "4.9%"}, {"en": "17.6%", "hi": "17.6%"}]}, {"id": "physics-gravitation_Q097", "difficulty": "hard", "question": {"en": "[JEE Adv] A particle is launched at u = 12 m/s at θ = 75° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 12 m/s व θ = 75° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "0.48 m", "hi": "0.48 m"}, {"en": "14.4 m", "hi": "14.4 m"}, {"en": "0.96 m", "hi": "0.96 m"}, {"en": "1.92 m", "hi": "1.92 m"}]}, {"id": "physics-gravitation_Q098", "difficulty": "hard", "question": {"en": "[JEE Main] Masses 12 kg and 42 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 12 kg व 42 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "198.67 N", "hi": "198.67 N"}, {"en": "120 N", "hi": "120 N"}, {"en": "270 N", "hi": "270 N"}, {"en": "186.67 N", "hi": "186.67 N"}]}, {"id": "physics-gravitation_Q099", "difficulty": "hard", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 2 kg, R = 12 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 2 kg, R = 12 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "360.0 kg·m²", "hi": "360.0 kg·m²"}, {"en": "72.0 kg·m²", "hi": "72.0 kg·m²"}, {"en": "432.0 kg·m²", "hi": "432.0 kg·m²"}, {"en": "144.0 kg·m²", "hi": "144.0 kg·m²"}]}, {"id": "physics-gravitation_Q100", "difficulty": "hard", "question": {"en": "[JEE Main] A reversible Carnot engine works between 1200 K and 367 K. Its maximum efficiency is:", "hi": "[JEE Main] 1200 K व 367 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "52.06%", "hi": "52.06%"}, {"en": "69.42%", "hi": "69.42%"}, {"en": "30.58%", "hi": "30.58%"}, {"en": "81.92%", "hi": "81.92%"}]}, {"id": "physics-gravitation_Q101", "difficulty": "hard", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 22 Ω, L = 4 H, C = 16 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 22 Ω, L = 4 H, C = 16 μF) का गुणता कारक Q है:"}, "options": [{"en": "11.37", "hi": "11.37"}, {"en": "37.73", "hi": "37.73"}, {"en": "22.73", "hi": "22.73"}, {"en": "45.46", "hi": "45.46"}]}, {"id": "physics-gravitation_Q102", "difficulty": "hard", "question": {"en": "[JEE Main] Sound source (845 Hz) approaches a stationary listener at 16 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 845 Hz ध्वनि स्रोत 16 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "845 Hz", "hi": "845 Hz"}, {"en": "807.02 Hz", "hi": "807.02 Hz"}, {"en": "886.73 Hz", "hi": "886.73 Hz"}, {"en": "904.73 Hz", "hi": "904.73 Hz"}]}, {"id": "physics-gravitation_Q103", "difficulty": "hard", "question": {"en": "[Olympiad] Block (5 kg) slides on smooth wedge (8 kg, θ = 60°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 8 kg, 60° वेज पर 5 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "3.686 m/s²", "hi": "3.686 m/s²"}, {"en": "8.66 m/s²", "hi": "8.66 m/s²"}, {"en": "1.843 m/s²", "hi": "1.843 m/s²"}, {"en": "3.846 m/s²", "hi": "3.846 m/s²"}]}, {"id": "physics-gravitation_Q104", "difficulty": "hard", "question": {"en": "[JEE Main/Adv] For Gravitation: if Z = A^4 B^2 / C^2 with % errors 0.4%, 3.1%, 3.3%, maximum % error in Z is:", "hi": "[JEE Main/Adv] गुरुत्वाकर्षण: यदि Z = A^4 B^2 / C^2 में % त्रुटियाँ क्रमशः 0.4%, 3.1%, 3.3% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "15.8%", "hi": "15.8%"}, {"en": "6.8%", "hi": "6.8%"}, {"en": "2.0%", "hi": "2.0%"}, {"en": "14.4%", "hi": "14.4%"}]}, {"id": "physics-gravitation_Q105", "difficulty": "hard", "question": {"en": "[JEE Adv] A particle is launched at u = 47 m/s at θ = 53° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 47 m/s व θ = 53° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "160.02 m", "hi": "160.02 m"}, {"en": "40.01 m", "hi": "40.01 m"}, {"en": "80.01 m", "hi": "80.01 m"}, {"en": "220.9 m", "hi": "220.9 m"}]}, {"id": "physics-gravitation_Q106", "difficulty": "hard", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 12 kg, R = 4 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 12 kg, R = 4 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "288.0 kg·m²", "hi": "288.0 kg·m²"}, {"en": "96.0 kg·m²", "hi": "96.0 kg·m²"}, {"en": "240.0 kg·m²", "hi": "240.0 kg·m²"}, {"en": "48.0 kg·m²", "hi": "48.0 kg·m²"}]}, {"id": "physics-gravitation_Q107", "difficulty": "hard", "question": {"en": "[JEE Main] A reversible Carnot engine works between 1021 K and 268 K. Its maximum efficiency is:", "hi": "[JEE Main] 1021 K व 268 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "86.25%", "hi": "86.25%"}, {"en": "73.75%", "hi": "73.75%"}, {"en": "55.31%", "hi": "55.31%"}, {"en": "26.25%", "hi": "26.25%"}]}, {"id": "physics-gravitation_Q108", "difficulty": "hard", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 13 Ω, L = 8 H, C = 16 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 13 Ω, L = 8 H, C = 16 μF) का गुणता कारक Q है:"}, "options": [{"en": "27.2", "hi": "27.2"}, {"en": "54.39", "hi": "54.39"}, {"en": "108.78", "hi": "108.78"}, {"en": "69.39", "hi": "69.39"}]}, {"id": "physics-gravitation_Q109", "difficulty": "hard", "question": {"en": "[JEE Main] Sound source (347 Hz) approaches a stationary listener at 20 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 347 Hz ध्वनि स्रोत 20 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "327.72 Hz", "hi": "327.72 Hz"}, {"en": "347 Hz", "hi": "347 Hz"}, {"en": "386.69 Hz", "hi": "386.69 Hz"}, {"en": "368.69 Hz", "hi": "368.69 Hz"}]}, {"id": "physics-gravitation_Q110", "difficulty": "hard", "question": {"en": "[Olympiad] Block (5 kg) slides on smooth wedge (6 kg, θ = 53°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 6 kg, 53° वेज पर 5 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "5.23 m/s²", "hi": "5.23 m/s²"}, {"en": "7.986 m/s²", "hi": "7.986 m/s²"}, {"en": "2.615 m/s²", "hi": "2.615 m/s²"}, {"en": "4.545 m/s²", "hi": "4.545 m/s²"}]}, {"id": "physics-gravitation_Q111", "difficulty": "hard", "question": {"en": "[JEE Main/Adv] For Gravitation: if Z = A^3 B^1 / C^3 with % errors 2.0%, 2.9%, 2.2%, maximum % error in Z is:", "hi": "[JEE Main/Adv] गुरुत्वाकर्षण: यदि Z = A^3 B^1 / C^3 में % त्रुटियाँ क्रमशः 2.0%, 2.9%, 2.2% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "15.5%", "hi": "15.5%"}, {"en": "9.7%", "hi": "9.7%"}, {"en": "16.9%", "hi": "16.9%"}, {"en": "7.1%", "hi": "7.1%"}]}, {"id": "physics-gravitation_Q112", "difficulty": "hard", "question": {"en": "[JEE Adv] A particle is launched at u = 62 m/s at θ = 30° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 62 m/s व θ = 30° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "144.15 m", "hi": "144.15 m"}, {"en": "288.3 m", "hi": "288.3 m"}, {"en": "384.4 m", "hi": "384.4 m"}, {"en": "576.6 m", "hi": "576.6 m"}]}, {"id": "physics-gravitation_Q113", "difficulty": "hard", "question": {"en": "[JEE Main] Masses 8 kg and 19 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 8 kg व 19 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "80 N", "hi": "80 N"}, {"en": "124.59 N", "hi": "124.59 N"}, {"en": "135 N", "hi": "135 N"}, {"en": "112.59 N", "hi": "112.59 N"}]}, {"id": "physics-gravitation_Q114", "difficulty": "hard", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 25 kg, R = 5 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 25 kg, R = 5 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "156.25 kg·m²", "hi": "156.25 kg·m²"}, {"en": "312.5 kg·m²", "hi": "312.5 kg·m²"}, {"en": "937.5 kg·m²", "hi": "937.5 kg·m²"}, {"en": "781.25 kg·m²", "hi": "781.25 kg·m²"}]}, {"id": "physics-gravitation_Q115", "difficulty": "hard", "question": {"en": "[JEE Main] A reversible Carnot engine works between 517 K and 405 K. Its maximum efficiency is:", "hi": "[JEE Main] 517 K व 405 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "34.16%", "hi": "34.16%"}, {"en": "21.66%", "hi": "21.66%"}, {"en": "16.25%", "hi": "16.25%"}, {"en": "78.34%", "hi": "78.34%"}]}, {"id": "physics-gravitation_Q116", "difficulty": "hard", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 5 Ω, L = 6 H, C = 1 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 5 Ω, L = 6 H, C = 1 μF) का गुणता कारक Q है:"}, "options": [{"en": "979.8", "hi": "979.8"}, {"en": "244.95", "hi": "244.95"}, {"en": "504.9", "hi": "504.9"}, {"en": "489.9", "hi": "489.9"}]}, {"id": "physics-gravitation_Q117", "difficulty": "hard", "question": {"en": "[JEE Main] Sound source (669 Hz) approaches a stationary listener at 39 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 669 Hz ध्वनि स्रोत 39 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "755.68 Hz", "hi": "755.68 Hz"}, {"en": "669 Hz", "hi": "669 Hz"}, {"en": "773.68 Hz", "hi": "773.68 Hz"}, {"en": "600.16 Hz", "hi": "600.16 Hz"}]}, {"id": "physics-gravitation_Q118", "difficulty": "hard", "question": {"en": "[Olympiad] Block (3 kg) slides on smooth wedge (7 kg, θ = 30°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 7 kg, 30° वेज पर 3 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "3.0 m/s²", "hi": "3.0 m/s²"}, {"en": "3.352 m/s²", "hi": "3.352 m/s²"}, {"en": "5.0 m/s²", "hi": "5.0 m/s²"}, {"en": "1.676 m/s²", "hi": "1.676 m/s²"}]}, {"id": "physics-gravitation_Q119", "difficulty": "hard", "question": {"en": "[JEE Main/Adv] For Gravitation: if Z = A^6 B^4 / C^4 with % errors 2.4%, 1.2%, 2.9%, maximum % error in Z is:", "hi": "[JEE Main/Adv] गुरुत्वाकर्षण: यदि Z = A^6 B^4 / C^4 में % त्रुटियाँ क्रमशः 2.4%, 1.2%, 2.9% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "21.2%", "hi": "21.2%"}, {"en": "32.2%", "hi": "32.2%"}, {"en": "30.8%", "hi": "30.8%"}, {"en": "6.5%", "hi": "6.5%"}]}, {"id": "physics-gravitation_Q120", "difficulty": "hard", "question": {"en": "[JEE Adv] A particle is launched at u = 64 m/s at θ = 37° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 64 m/s व θ = 37° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "522.5 m", "hi": "522.5 m"}, {"en": "261.25 m", "hi": "261.25 m"}, {"en": "130.62 m", "hi": "130.62 m"}, {"en": "409.6 m", "hi": "409.6 m"}]}, {"id": "physics-gravitation_Q121", "difficulty": "hard", "question": {"en": "[JEE Main] Masses 9 kg and 35 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 9 kg व 35 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "143.18 N", "hi": "143.18 N"}, {"en": "155.18 N", "hi": "155.18 N"}, {"en": "220 N", "hi": "220 N"}, {"en": "90 N", "hi": "90 N"}]}, {"id": "physics-gravitation_Q122", "difficulty": "hard", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 21 kg, R = 3 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 21 kg, R = 3 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "94.5 kg·m²", "hi": "94.5 kg·m²"}, {"en": "236.25 kg·m²", "hi": "236.25 kg·m²"}, {"en": "47.25 kg·m²", "hi": "47.25 kg·m²"}, {"en": "283.5 kg·m²", "hi": "283.5 kg·m²"}]}, {"id": "physics-gravitation_Q123", "difficulty": "hard", "question": {"en": "[JEE Main] A reversible Carnot engine works between 597 K and 374 K. Its maximum efficiency is:", "hi": "[JEE Main] 597 K व 374 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "28.01%", "hi": "28.01%"}, {"en": "37.35%", "hi": "37.35%"}, {"en": "49.85%", "hi": "49.85%"}, {"en": "62.65%", "hi": "62.65%"}]}, {"id": "physics-gravitation_Q124", "difficulty": "hard", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 15 Ω, L = 3 H, C = 4 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 15 Ω, L = 3 H, C = 4 μF) का गुणता कारक Q है:"}, "options": [{"en": "28.87", "hi": "28.87"}, {"en": "115.48", "hi": "115.48"}, {"en": "57.74", "hi": "57.74"}, {"en": "72.74", "hi": "72.74"}]}, {"id": "physics-gravitation_Q125", "difficulty": "hard", "question": {"en": "[JEE Main] Sound source (835 Hz) approaches a stationary listener at 49 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 835 Hz ध्वनि स्रोत 49 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "729.82 Hz", "hi": "729.82 Hz"}, {"en": "993.6 Hz", "hi": "993.6 Hz"}, {"en": "975.6 Hz", "hi": "975.6 Hz"}, {"en": "835 Hz", "hi": "835 Hz"}]}, {"id": "physics-gravitation_Q126", "difficulty": "hard", "question": {"en": "[Olympiad] Block (3 kg) slides on smooth wedge (6 kg, θ = 30°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 6 kg, 30° वेज पर 3 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "5.0 m/s²", "hi": "5.0 m/s²"}, {"en": "1.925 m/s²", "hi": "1.925 m/s²"}, {"en": "3.85 m/s²", "hi": "3.85 m/s²"}, {"en": "3.333 m/s²", "hi": "3.333 m/s²"}]}, {"id": "physics-gravitation_Q127", "difficulty": "hard", "question": {"en": "[JEE Main/Adv] For Gravitation: if Z = A^4 B^3 / C^3 with % errors 2.7%, 2.3%, 0.5%, maximum % error in Z is:", "hi": "[JEE Main/Adv] गुरुत्वाकर्षण: यदि Z = A^4 B^3 / C^3 में % त्रुटियाँ क्रमशः 2.7%, 2.3%, 0.5% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "5.4%", "hi": "5.4%"}, {"en": "5.5%", "hi": "5.5%"}, {"en": "19.2%", "hi": "19.2%"}, {"en": "20.6%", "hi": "20.6%"}]}, {"id": "physics-gravitation_Q128", "difficulty": "hard", "question": {"en": "[JEE Adv] A particle is launched at u = 37 m/s at θ = 45° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 37 m/s व θ = 45° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "68.45 m", "hi": "68.45 m"}, {"en": "34.23 m", "hi": "34.23 m"}, {"en": "136.9 m", "hi": "136.9 m"}, {"en": "68.45 m (alt 1)", "hi": "68.45 m (alt 1)"}]}, {"id": "physics-gravitation_Q129", "difficulty": "hard", "question": {"en": "[JEE Main] Masses 14 kg and 19 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 14 kg व 19 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "161.21 N", "hi": "161.21 N"}, {"en": "165 N", "hi": "165 N"}, {"en": "140 N", "hi": "140 N"}, {"en": "173.21 N", "hi": "173.21 N"}]}, {"id": "physics-gravitation_Q130", "difficulty": "hard", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 13 kg, R = 4 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 13 kg, R = 4 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "104.0 kg·m²", "hi": "104.0 kg·m²"}, {"en": "312.0 kg·m²", "hi": "312.0 kg·m²"}, {"en": "52.0 kg·m²", "hi": "52.0 kg·m²"}, {"en": "260.0 kg·m²", "hi": "260.0 kg·m²"}]}, {"id": "physics-gravitation_Q131", "difficulty": "hard", "question": {"en": "[JEE Main] A reversible Carnot engine works between 960 K and 336 K. Its maximum efficiency is:", "hi": "[JEE Main] 960 K व 336 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "77.5%", "hi": "77.5%"}, {"en": "48.75%", "hi": "48.75%"}, {"en": "65.0%", "hi": "65.0%"}, {"en": "35.0%", "hi": "35.0%"}]}, {"id": "physics-gravitation_Q132", "difficulty": "hard", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 72 Ω, L = 7 H, C = 16 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 72 Ω, L = 7 H, C = 16 μF) का गुणता कारक Q है:"}, "options": [{"en": "24.19", "hi": "24.19"}, {"en": "18.38", "hi": "18.38"}, {"en": "4.59", "hi": "4.59"}, {"en": "9.19", "hi": "9.19"}]}, {"id": "physics-gravitation_Q133", "difficulty": "hard", "question": {"en": "[JEE Main] Sound source (895 Hz) approaches a stationary listener at 51 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 895 Hz ध्वनि स्रोत 51 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "1052.94 Hz", "hi": "1052.94 Hz"}, {"en": "895 Hz", "hi": "895 Hz"}, {"en": "778.26 Hz", "hi": "778.26 Hz"}, {"en": "1070.94 Hz", "hi": "1070.94 Hz"}]}, {"id": "physics-gravitation_Q134", "difficulty": "hard", "question": {"en": "[Olympiad] Block (3 kg) slides on smooth wedge (6 kg, θ = 45°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 6 kg, 45° वेज पर 3 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "2.0 m/s²", "hi": "2.0 m/s²"}, {"en": "3.333 m/s²", "hi": "3.333 m/s²"}, {"en": "4.0 m/s²", "hi": "4.0 m/s²"}, {"en": "7.071 m/s²", "hi": "7.071 m/s²"}]}, {"id": "physics-gravitation_Q135", "difficulty": "hard", "question": {"en": "[JEE Main/Adv] For Gravitation: if Z = A^1 B^2 / C^4 with % errors 3.1%, 2.9%, 2.0%, maximum % error in Z is:", "hi": "[JEE Main/Adv] गुरुत्वाकर्षण: यदि Z = A^1 B^2 / C^4 में % त्रुटियाँ क्रमशः 3.1%, 2.9%, 2.0% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "18.3%", "hi": "18.3%"}, {"en": "16.9%", "hi": "16.9%"}, {"en": "5.3%", "hi": "5.3%"}, {"en": "8.0%", "hi": "8.0%"}]}, {"id": "physics-gravitation_Q136", "difficulty": "hard", "question": {"en": "[JEE Adv] A particle is launched at u = 18 m/s at θ = 15° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 18 m/s व θ = 15° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "32.4 m", "hi": "32.4 m"}, {"en": "60.46 m", "hi": "60.46 m"}, {"en": "30.23 m", "hi": "30.23 m"}, {"en": "15.12 m", "hi": "15.12 m"}]}, {"id": "physics-gravitation_Q137", "difficulty": "hard", "question": {"en": "[JEE Main] Masses 10 kg and 39 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 10 kg व 39 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "245 N", "hi": "245 N"}, {"en": "159.18 N", "hi": "159.18 N"}, {"en": "171.18 N", "hi": "171.18 N"}, {"en": "100 N", "hi": "100 N"}]}, {"id": "physics-gravitation_Q138", "difficulty": "hard", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 7 kg, R = 12 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 7 kg, R = 12 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "504.0 kg·m²", "hi": "504.0 kg·m²"}, {"en": "1260.0 kg·m²", "hi": "1260.0 kg·m²"}, {"en": "1512.0 kg·m²", "hi": "1512.0 kg·m²"}, {"en": "252.0 kg·m²", "hi": "252.0 kg·m²"}]}, {"id": "physics-gravitation_Q139", "difficulty": "hard", "question": {"en": "[JEE Main] A reversible Carnot engine works between 579 K and 238 K. Its maximum efficiency is:", "hi": "[JEE Main] 579 K व 238 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "44.17%", "hi": "44.17%"}, {"en": "58.89%", "hi": "58.89%"}, {"en": "71.39%", "hi": "71.39%"}, {"en": "41.11%", "hi": "41.11%"}]}, {"id": "physics-gravitation_Q140", "difficulty": "hard", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 6 Ω, L = 6 H, C = 25 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 6 Ω, L = 6 H, C = 25 μF) का गुणता कारक Q है:"}, "options": [{"en": "96.65", "hi": "96.65"}, {"en": "40.83", "hi": "40.83"}, {"en": "81.65", "hi": "81.65"}, {"en": "163.3", "hi": "163.3"}]}, {"id": "physics-gravitation_Q141", "difficulty": "hard", "question": {"en": "[JEE Main] Sound source (759 Hz) approaches a stationary listener at 47 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 759 Hz ध्वनि स्रोत 47 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "666.82 Hz", "hi": "666.82 Hz"}, {"en": "759 Hz", "hi": "759 Hz"}, {"en": "880.75 Hz", "hi": "880.75 Hz"}, {"en": "898.75 Hz", "hi": "898.75 Hz"}]}, {"id": "physics-gravitation_Q142", "difficulty": "hard", "question": {"en": "[Olympiad] Block (5 kg) slides on smooth wedge (8 kg, θ = 45°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 8 kg, 45° वेज पर 5 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "3.846 m/s²", "hi": "3.846 m/s²"}, {"en": "4.762 m/s²", "hi": "4.762 m/s²"}, {"en": "7.071 m/s²", "hi": "7.071 m/s²"}, {"en": "2.381 m/s²", "hi": "2.381 m/s²"}]}, {"id": "physics-gravitation_Q143", "difficulty": "hard", "question": {"en": "[JEE Main/Adv] For Gravitation: if Z = A^4 B^2 / C^3 with % errors 0.8%, 2.0%, 1.0%, maximum % error in Z is:", "hi": "[JEE Main/Adv] गुरुत्वाकर्षण: यदि Z = A^4 B^2 / C^3 में % त्रुटियाँ क्रमशः 0.8%, 2.0%, 1.0% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "11.6%", "hi": "11.6%"}, {"en": "2.2%", "hi": "2.2%"}, {"en": "10.2%", "hi": "10.2%"}, {"en": "3.8%", "hi": "3.8%"}]}, {"id": "physics-gravitation_Q144", "difficulty": "hard", "question": {"en": "[JEE Adv] A particle is launched at u = 26 m/s at θ = 15° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 26 m/s व θ = 15° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "126.14 m", "hi": "126.14 m"}, {"en": "67.6 m", "hi": "67.6 m"}, {"en": "63.07 m", "hi": "63.07 m"}, {"en": "31.54 m", "hi": "31.54 m"}]}, {"id": "physics-gravitation_Q145", "difficulty": "hard", "question": {"en": "[JEE Main] Masses 15 kg and 19 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 15 kg व 19 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "167.65 N", "hi": "167.65 N"}, {"en": "179.65 N", "hi": "179.65 N"}, {"en": "150 N", "hi": "150 N"}, {"en": "170 N", "hi": "170 N"}]}, {"id": "physics-gravitation_Q146", "difficulty": "hard", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 24 kg, R = 8 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 24 kg, R = 8 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "768.0 kg·m²", "hi": "768.0 kg·m²"}, {"en": "2304.0 kg·m²", "hi": "2304.0 kg·m²"}, {"en": "1920.0 kg·m²", "hi": "1920.0 kg·m²"}, {"en": "384.0 kg·m²", "hi": "384.0 kg·m²"}]}, {"id": "physics-gravitation_Q147", "difficulty": "hard", "question": {"en": "[JEE Main] A reversible Carnot engine works between 1124 K and 357 K. Its maximum efficiency is:", "hi": "[JEE Main] 1124 K व 357 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "80.74%", "hi": "80.74%"}, {"en": "31.76%", "hi": "31.76%"}, {"en": "68.24%", "hi": "68.24%"}, {"en": "51.18%", "hi": "51.18%"}]}, {"id": "physics-gravitation_Q148", "difficulty": "hard", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 6 Ω, L = 1 H, C = 10 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 6 Ω, L = 1 H, C = 10 μF) का गुणता कारक Q है:"}, "options": [{"en": "52.7", "hi": "52.7"}, {"en": "67.7", "hi": "67.7"}, {"en": "105.4", "hi": "105.4"}, {"en": "26.35", "hi": "26.35"}]}, {"id": "physics-gravitation_Q149", "difficulty": "hard", "question": {"en": "[JEE Main] Sound source (542 Hz) approaches a stationary listener at 43 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 542 Hz ध्वनि स्रोत 43 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "481.15 Hz", "hi": "481.15 Hz"}, {"en": "542 Hz", "hi": "542 Hz"}, {"en": "638.47 Hz", "hi": "638.47 Hz"}, {"en": "620.47 Hz", "hi": "620.47 Hz"}]}, {"id": "physics-gravitation_Q150", "difficulty": "hard", "question": {"en": "[Olympiad] Block (4 kg) slides on smooth wedge (14 kg, θ = 45°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 14 kg, 45° वेज पर 4 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "2.222 m/s²", "hi": "2.222 m/s²"}, {"en": "7.071 m/s²", "hi": "7.071 m/s²"}, {"en": "2.5 m/s²", "hi": "2.5 m/s²"}, {"en": "1.25 m/s²", "hi": "1.25 m/s²"}]}, {"id": "physics-gravitation_Q151", "difficulty": "hard", "question": {"en": "[JEE Main/Adv] For Gravitation: if Z = A^3 B^4 / C^3 with % errors 1.5%, 2.1%, 3.3%, maximum % error in Z is:", "hi": "[JEE Main/Adv] गुरुत्वाकर्षण: यदि Z = A^3 B^4 / C^3 में % त्रुटियाँ क्रमशः 1.5%, 2.1%, 3.3% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "22.8%", "hi": "22.8%"}, {"en": "24.2%", "hi": "24.2%"}, {"en": "6.0%", "hi": "6.0%"}, {"en": "6.9%", "hi": "6.9%"}]}, {"id": "physics-gravitation_Q152", "difficulty": "hard", "question": {"en": "[JEE Adv] A particle is launched at u = 25 m/s at θ = 30° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 25 m/s व θ = 30° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "23.44 m", "hi": "23.44 m"}, {"en": "46.88 m", "hi": "46.88 m"}, {"en": "62.5 m", "hi": "62.5 m"}, {"en": "93.76 m", "hi": "93.76 m"}]}, {"id": "physics-gravitation_Q153", "difficulty": "hard", "question": {"en": "[JEE Main] Masses 13 kg and 38 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 13 kg व 38 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "255 N", "hi": "255 N"}, {"en": "193.73 N", "hi": "193.73 N"}, {"en": "130 N", "hi": "130 N"}, {"en": "205.73 N", "hi": "205.73 N"}]}, {"id": "physics-gravitation_Q154", "difficulty": "hard", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 18 kg, R = 7 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 18 kg, R = 7 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "1102.5 kg·m²", "hi": "1102.5 kg·m²"}, {"en": "1323.0 kg·m²", "hi": "1323.0 kg·m²"}, {"en": "220.5 kg·m²", "hi": "220.5 kg·m²"}, {"en": "441.0 kg·m²", "hi": "441.0 kg·m²"}]}, {"id": "physics-gravitation_Q155", "difficulty": "hard", "question": {"en": "[JEE Main] A reversible Carnot engine works between 1009 K and 300 K. Its maximum efficiency is:", "hi": "[JEE Main] 1009 K व 300 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "70.27%", "hi": "70.27%"}, {"en": "29.73%", "hi": "29.73%"}, {"en": "82.77%", "hi": "82.77%"}, {"en": "52.7%", "hi": "52.7%"}]}, {"id": "physics-gravitation_Q156", "difficulty": "hard", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 37 Ω, L = 9 H, C = 8 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 37 Ω, L = 9 H, C = 8 μF) का गुणता कारक Q है:"}, "options": [{"en": "14.34", "hi": "14.34"}, {"en": "43.67", "hi": "43.67"}, {"en": "57.34", "hi": "57.34"}, {"en": "28.67", "hi": "28.67"}]}, {"id": "physics-gravitation_Q157", "difficulty": "hard", "question": {"en": "[JEE Main] Sound source (529 Hz) approaches a stationary listener at 85 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 529 Hz ध्वनि स्रोत 85 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "723.33 Hz", "hi": "723.33 Hz"}, {"en": "423.2 Hz", "hi": "423.2 Hz"}, {"en": "705.33 Hz", "hi": "705.33 Hz"}, {"en": "529 Hz", "hi": "529 Hz"}]}, {"id": "physics-gravitation_Q158", "difficulty": "hard", "question": {"en": "[Olympiad] Block (3 kg) slides on smooth wedge (14 kg, θ = 60°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 14 kg, 60° वेज पर 3 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "0.799 m/s²", "hi": "0.799 m/s²"}, {"en": "1.765 m/s²", "hi": "1.765 m/s²"}, {"en": "8.66 m/s²", "hi": "8.66 m/s²"}, {"en": "1.598 m/s²", "hi": "1.598 m/s²"}]}, {"id": "physics-gravitation_Q159", "difficulty": "hard", "question": {"en": "[JEE Main/Adv] For Gravitation: if Z = A^1 B^4 / C^2 with % errors 2.8%, 0.5%, 0.5%, maximum % error in Z is:", "hi": "[JEE Main/Adv] गुरुत्वाकर्षण: यदि Z = A^1 B^4 / C^2 में % त्रुटियाँ क्रमशः 2.8%, 0.5%, 0.5% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "7.2%", "hi": "7.2%"}, {"en": "5.8%", "hi": "5.8%"}, {"en": "3.8%", "hi": "3.8%"}, {"en": "1.8%", "hi": "1.8%"}]}, {"id": "physics-gravitation_Q160", "difficulty": "hard", "question": {"en": "[JEE Adv] A particle is launched at u = 65 m/s at θ = 37° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 65 m/s व θ = 37° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "538.96 m", "hi": "538.96 m"}, {"en": "134.74 m", "hi": "134.74 m"}, {"en": "269.48 m", "hi": "269.48 m"}, {"en": "422.5 m", "hi": "422.5 m"}]}, {"id": "physics-gravitation_Q161", "difficulty": "hard", "question": {"en": "[JEE Main] Masses 15 kg and 43 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 15 kg व 43 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "290 N", "hi": "290 N"}, {"en": "222.41 N", "hi": "222.41 N"}, {"en": "234.41 N", "hi": "234.41 N"}, {"en": "150 N", "hi": "150 N"}]}, {"id": "physics-gravitation_Q162", "difficulty": "hard", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 8 kg, R = 9 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 8 kg, R = 9 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "324.0 kg·m²", "hi": "324.0 kg·m²"}, {"en": "972.0 kg·m²", "hi": "972.0 kg·m²"}, {"en": "162.0 kg·m²", "hi": "162.0 kg·m²"}, {"en": "810.0 kg·m²", "hi": "810.0 kg·m²"}]}, {"id": "physics-gravitation_Q163", "difficulty": "hard", "question": {"en": "[JEE Main] A reversible Carnot engine works between 1144 K and 354 K. Its maximum efficiency is:", "hi": "[JEE Main] 1144 K व 354 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "69.06%", "hi": "69.06%"}, {"en": "30.94%", "hi": "30.94%"}, {"en": "51.8%", "hi": "51.8%"}, {"en": "81.56%", "hi": "81.56%"}]}, {"id": "physics-gravitation_Q164", "difficulty": "hard", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 71 Ω, L = 1 H, C = 25 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 71 Ω, L = 1 H, C = 25 μF) का गुणता कारक Q है:"}, "options": [{"en": "5.64", "hi": "5.64"}, {"en": "17.82", "hi": "17.82"}, {"en": "1.41", "hi": "1.41"}, {"en": "2.82", "hi": "2.82"}]}, {"id": "physics-gravitation_Q165", "difficulty": "hard", "question": {"en": "[JEE Main] Sound source (339 Hz) approaches a stationary listener at 22 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 339 Hz ध्वनि स्रोत 22 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "339 Hz", "hi": "339 Hz"}, {"en": "380.45 Hz", "hi": "380.45 Hz"}, {"en": "362.45 Hz", "hi": "362.45 Hz"}, {"en": "318.4 Hz", "hi": "318.4 Hz"}]}, {"id": "physics-gravitation_Q166", "difficulty": "hard", "question": {"en": "[Olympiad] Block (1 kg) slides on smooth wedge (10 kg, θ = 45°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 10 kg, 45° वेज पर 1 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "0.952 m/s²", "hi": "0.952 m/s²"}, {"en": "0.476 m/s²", "hi": "0.476 m/s²"}, {"en": "7.071 m/s²", "hi": "7.071 m/s²"}, {"en": "0.909 m/s²", "hi": "0.909 m/s²"}]}, {"id": "physics-gravitation_Q167", "difficulty": "hard", "question": {"en": "[JEE Main/Adv] For Gravitation: if Z = A^2 B^5 / C^1 with % errors 0.8%, 1.7%, 1.7%, maximum % error in Z is:", "hi": "[JEE Main/Adv] गुरुत्वाकर्षण: यदि Z = A^2 B^5 / C^1 में % त्रुटियाँ क्रमशः 0.8%, 1.7%, 1.7% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "11.8%", "hi": "11.8%"}, {"en": "13.2%", "hi": "13.2%"}, {"en": "5.2%", "hi": "5.2%"}, {"en": "4.2%", "hi": "4.2%"}]}, {"id": "physics-gravitation_Q168", "difficulty": "hard", "question": {"en": "[JEE Adv] A particle is launched at u = 48 m/s at θ = 15° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 48 m/s व θ = 15° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "107.48 m", "hi": "107.48 m"}, {"en": "230.4 m", "hi": "230.4 m"}, {"en": "429.94 m", "hi": "429.94 m"}, {"en": "214.97 m", "hi": "214.97 m"}]}, {"id": "physics-gravitation_Q169", "difficulty": "hard", "question": {"en": "[JEE Main] Masses 10 kg and 32 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 10 kg व 32 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "152.38 N", "hi": "152.38 N"}, {"en": "100 N", "hi": "100 N"}, {"en": "210 N", "hi": "210 N"}, {"en": "164.38 N", "hi": "164.38 N"}]}, {"id": "physics-gravitation_Q170", "difficulty": "hard", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 8 kg, R = 6 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 8 kg, R = 6 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "432.0 kg·m²", "hi": "432.0 kg·m²"}, {"en": "72.0 kg·m²", "hi": "72.0 kg·m²"}, {"en": "144.0 kg·m²", "hi": "144.0 kg·m²"}, {"en": "360.0 kg·m²", "hi": "360.0 kg·m²"}]}, {"id": "physics-gravitation_Q171", "difficulty": "hard", "question": {"en": "[JEE Main] A reversible Carnot engine works between 518 K and 367 K. Its maximum efficiency is:", "hi": "[JEE Main] 518 K व 367 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "41.65%", "hi": "41.65%"}, {"en": "21.86%", "hi": "21.86%"}, {"en": "70.85%", "hi": "70.85%"}, {"en": "29.15%", "hi": "29.15%"}]}, {"id": "physics-gravitation_Q172", "difficulty": "hard", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 44 Ω, L = 8 H, C = 1 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 44 Ω, L = 8 H, C = 1 μF) का गुणता कारक Q है:"}, "options": [{"en": "128.56", "hi": "128.56"}, {"en": "79.28", "hi": "79.28"}, {"en": "64.28", "hi": "64.28"}, {"en": "32.14", "hi": "32.14"}]}, {"id": "physics-gravitation_Q173", "difficulty": "hard", "question": {"en": "[JEE Main] Sound source (710 Hz) approaches a stationary listener at 30 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 710 Hz ध्वनि स्रोत 30 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "710 Hz", "hi": "710 Hz"}, {"en": "796.71 Hz", "hi": "796.71 Hz"}, {"en": "652.43 Hz", "hi": "652.43 Hz"}, {"en": "778.71 Hz", "hi": "778.71 Hz"}]}, {"id": "physics-gravitation_Q174", "difficulty": "hard", "question": {"en": "[Olympiad] Block (2 kg) slides on smooth wedge (10 kg, θ = 60°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 10 kg, 60° वेज पर 2 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "1.667 m/s²", "hi": "1.667 m/s²"}, {"en": "1.506 m/s²", "hi": "1.506 m/s²"}, {"en": "0.753 m/s²", "hi": "0.753 m/s²"}, {"en": "8.66 m/s²", "hi": "8.66 m/s²"}]}, {"id": "physics-gravitation_Q175", "difficulty": "hard", "question": {"en": "[JEE Main/Adv] For Gravitation: if Z = A^4 B^1 / C^1 with % errors 2.8%, 2.9%, 3.1%, maximum % error in Z is:", "hi": "[JEE Main/Adv] गुरुत्वाकर्षण: यदि Z = A^4 B^1 / C^1 में % त्रुटियाँ क्रमशः 2.8%, 2.9%, 3.1% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "18.6%", "hi": "18.6%"}, {"en": "11.4%", "hi": "11.4%"}, {"en": "8.8%", "hi": "8.8%"}, {"en": "17.2%", "hi": "17.2%"}]}, {"id": "physics-gravitation_Q176", "difficulty": "hard", "question": {"en": "[JEE Adv] A particle is launched at u = 54 m/s at θ = 15° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 54 m/s व θ = 15° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "544.14 m", "hi": "544.14 m"}, {"en": "136.03 m", "hi": "136.03 m"}, {"en": "291.6 m", "hi": "291.6 m"}, {"en": "272.07 m", "hi": "272.07 m"}]}, {"id": "physics-gravitation_Q177", "difficulty": "hard", "question": {"en": "[JEE Main] Masses 13 kg and 24 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 13 kg व 24 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "185 N", "hi": "185 N"}, {"en": "180.65 N", "hi": "180.65 N"}, {"en": "130 N", "hi": "130 N"}, {"en": "168.65 N", "hi": "168.65 N"}]}, {"id": "physics-gravitation_Q178", "difficulty": "hard", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 17 kg, R = 7 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 17 kg, R = 7 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "1249.5 kg·m²", "hi": "1249.5 kg·m²"}, {"en": "416.5 kg·m²", "hi": "416.5 kg·m²"}, {"en": "208.25 kg·m²", "hi": "208.25 kg·m²"}, {"en": "1041.25 kg·m²", "hi": "1041.25 kg·m²"}]}, {"id": "physics-gravitation_Q179", "difficulty": "hard", "question": {"en": "[JEE Main] A reversible Carnot engine works between 1143 K and 279 K. Its maximum efficiency is:", "hi": "[JEE Main] 1143 K व 279 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "75.59%", "hi": "75.59%"}, {"en": "24.41%", "hi": "24.41%"}, {"en": "88.09%", "hi": "88.09%"}, {"en": "56.69%", "hi": "56.69%"}]}, {"id": "physics-gravitation_Q180", "difficulty": "hard", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 41 Ω, L = 7 H, C = 10 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 41 Ω, L = 7 H, C = 10 μF) का गुणता कारक Q है:"}, "options": [{"en": "10.21", "hi": "10.21"}, {"en": "20.41", "hi": "20.41"}, {"en": "35.41", "hi": "35.41"}, {"en": "40.82", "hi": "40.82"}]}, {"id": "physics-gravitation_Q181", "difficulty": "hard", "question": {"en": "[JEE Main] Sound source (351 Hz) approaches a stationary listener at 66 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 351 Hz ध्वनि स्रोत 66 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "351 Hz", "hi": "351 Hz"}, {"en": "293.94 Hz", "hi": "293.94 Hz"}, {"en": "435.55 Hz", "hi": "435.55 Hz"}, {"en": "453.55 Hz", "hi": "453.55 Hz"}]}, {"id": "physics-gravitation_Q182", "difficulty": "hard", "question": {"en": "[Olympiad] Block (1 kg) slides on smooth wedge (10 kg, θ = 53°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 10 kg, 53° वेज पर 1 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "0.452 m/s²", "hi": "0.452 m/s²"}, {"en": "0.909 m/s²", "hi": "0.909 m/s²"}, {"en": "0.904 m/s²", "hi": "0.904 m/s²"}, {"en": "7.986 m/s²", "hi": "7.986 m/s²"}]}, {"id": "physics-gravitation_Q183", "difficulty": "hard", "question": {"en": "[JEE Main/Adv] For Gravitation: if Z = A^6 B^4 / C^1 with % errors 2.8%, 1.6%, 3.1%, maximum % error in Z is:", "hi": "[JEE Main/Adv] गुरुत्वाकर्षण: यदि Z = A^6 B^4 / C^1 में % त्रुटियाँ क्रमशः 2.8%, 1.6%, 3.1% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "26.3%", "hi": "26.3%"}, {"en": "13.5%", "hi": "13.5%"}, {"en": "27.7%", "hi": "27.7%"}, {"en": "7.5%", "hi": "7.5%"}]}, {"id": "physics-gravitation_Q184", "difficulty": "hard", "question": {"en": "[JEE Adv] A particle is launched at u = 51 m/s at θ = 53° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 51 m/s व θ = 53° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "47.1 m", "hi": "47.1 m"}, {"en": "94.2 m", "hi": "94.2 m"}, {"en": "260.1 m", "hi": "260.1 m"}, {"en": "188.4 m", "hi": "188.4 m"}]}, {"id": "physics-gravitation_Q185", "difficulty": "hard", "question": {"en": "[JEE Main] Masses 8 kg and 21 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 8 kg व 21 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "115.86 N", "hi": "115.86 N"}, {"en": "145 N", "hi": "145 N"}, {"en": "80 N", "hi": "80 N"}, {"en": "127.86 N", "hi": "127.86 N"}]}, {"id": "physics-gravitation_Q186", "difficulty": "hard", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 3 kg, R = 10 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 3 kg, R = 10 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "450.0 kg·m²", "hi": "450.0 kg·m²"}, {"en": "75.0 kg·m²", "hi": "75.0 kg·m²"}, {"en": "150.0 kg·m²", "hi": "150.0 kg·m²"}, {"en": "375.0 kg·m²", "hi": "375.0 kg·m²"}]}, {"id": "physics-gravitation_Q187", "difficulty": "hard", "question": {"en": "[JEE Main] A reversible Carnot engine works between 1018 K and 301 K. Its maximum efficiency is:", "hi": "[JEE Main] 1018 K व 301 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "29.57%", "hi": "29.57%"}, {"en": "82.93%", "hi": "82.93%"}, {"en": "70.43%", "hi": "70.43%"}, {"en": "52.82%", "hi": "52.82%"}]}, {"id": "physics-gravitation_Q188", "difficulty": "hard", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 36 Ω, L = 6 H, C = 16 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 36 Ω, L = 6 H, C = 16 μF) का गुणता कारक Q है:"}, "options": [{"en": "32.01", "hi": "32.01"}, {"en": "8.51", "hi": "8.51"}, {"en": "34.02", "hi": "34.02"}, {"en": "17.01", "hi": "17.01"}]}, {"id": "physics-gravitation_Q189", "difficulty": "hard", "question": {"en": "[JEE Main] Sound source (490 Hz) approaches a stationary listener at 31 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 490 Hz ध्वनि स्रोत 31 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "449.06 Hz", "hi": "449.06 Hz"}, {"en": "557.16 Hz", "hi": "557.16 Hz"}, {"en": "490 Hz", "hi": "490 Hz"}, {"en": "539.16 Hz", "hi": "539.16 Hz"}]}, {"id": "physics-gravitation_Q190", "difficulty": "hard", "question": {"en": "[Olympiad] Block (5 kg) slides on smooth wedge (7 kg, θ = 30°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 7 kg, 30° वेज पर 5 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "5.0 m/s²", "hi": "5.0 m/s²"}, {"en": "2.624 m/s²", "hi": "2.624 m/s²"}, {"en": "5.248 m/s²", "hi": "5.248 m/s²"}, {"en": "4.167 m/s²", "hi": "4.167 m/s²"}]}, {"id": "physics-gravitation_Q191", "difficulty": "hard", "question": {"en": "[JEE Main/Adv] For Gravitation: if Z = A^4 B^4 / C^4 with % errors 0.6%, 0.2%, 2.6%, maximum % error in Z is:", "hi": "[JEE Main/Adv] गुरुत्वाकर्षण: यदि Z = A^4 B^4 / C^4 में % त्रुटियाँ क्रमशः 0.6%, 0.2%, 2.6% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "13.6%", "hi": "13.6%"}, {"en": "15.0%", "hi": "15.0%"}, {"en": "3.4%", "hi": "3.4%"}, {"en": "12.0%", "hi": "12.0%"}]}, {"id": "physics-gravitation_Q192", "difficulty": "hard", "question": {"en": "[JEE Adv] A particle is launched at u = 42 m/s at θ = 45° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 42 m/s व θ = 45° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "44.1 m", "hi": "44.1 m"}, {"en": "88.2 m", "hi": "88.2 m"}, {"en": "176.4 m", "hi": "176.4 m"}, {"en": "88.2 m (alt 1)", "hi": "88.2 m (alt 1)"}]}, {"id": "physics-gravitation_Q193", "difficulty": "hard", "question": {"en": "[JEE Main] Masses 3 kg and 40 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 3 kg व 40 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "30 N", "hi": "30 N"}, {"en": "215 N", "hi": "215 N"}, {"en": "55.81 N", "hi": "55.81 N"}, {"en": "67.81 N", "hi": "67.81 N"}]}, {"id": "physics-gravitation_Q194", "difficulty": "hard", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 20 kg, R = 12 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 20 kg, R = 12 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "4320.0 kg·m²", "hi": "4320.0 kg·m²"}, {"en": "3600.0 kg·m²", "hi": "3600.0 kg·m²"}, {"en": "720.0 kg·m²", "hi": "720.0 kg·m²"}, {"en": "1440.0 kg·m²", "hi": "1440.0 kg·m²"}]}, {"id": "physics-gravitation_Q195", "difficulty": "hard", "question": {"en": "[JEE Main] A reversible Carnot engine works between 591 K and 262 K. Its maximum efficiency is:", "hi": "[JEE Main] 591 K व 262 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "55.67%", "hi": "55.67%"}, {"en": "41.75%", "hi": "41.75%"}, {"en": "68.17%", "hi": "68.17%"}, {"en": "44.33%", "hi": "44.33%"}]}, {"id": "physics-gravitation_Q196", "difficulty": "hard", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 37 Ω, L = 4 H, C = 10 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 37 Ω, L = 4 H, C = 10 μF) का गुणता कारक Q है:"}, "options": [{"en": "8.54", "hi": "8.54"}, {"en": "17.09", "hi": "17.09"}, {"en": "34.18", "hi": "34.18"}, {"en": "32.09", "hi": "32.09"}]}, {"id": "physics-gravitation_Q197", "difficulty": "hard", "question": {"en": "[JEE Main] Sound source (511 Hz) approaches a stationary listener at 50 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 511 Hz ध्वनि स्रोत 50 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "617.1 Hz", "hi": "617.1 Hz"}, {"en": "445.49 Hz", "hi": "445.49 Hz"}, {"en": "599.1 Hz", "hi": "599.1 Hz"}, {"en": "511 Hz", "hi": "511 Hz"}]}, {"id": "physics-gravitation_Q198", "difficulty": "hard", "question": {"en": "[Olympiad] Block (3 kg) slides on smooth wedge (13 kg, θ = 53°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 13 kg, 53° वेज पर 3 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "1.934 m/s²", "hi": "1.934 m/s²"}, {"en": "7.986 m/s²", "hi": "7.986 m/s²"}, {"en": "1.875 m/s²", "hi": "1.875 m/s²"}, {"en": "0.967 m/s²", "hi": "0.967 m/s²"}]}, {"id": "physics-gravitation_Q199", "difficulty": "hard", "question": {"en": "[JEE Main/Adv] For Gravitation: if Z = A^2 B^2 / C^3 with % errors 2.6%, 0.2%, 3.0%, maximum % error in Z is:", "hi": "[JEE Main/Adv] गुरुत्वाकर्षण: यदि Z = A^2 B^2 / C^3 में % त्रुटियाँ क्रमशः 2.6%, 0.2%, 3.0% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "13.8%", "hi": "13.8%"}, {"en": "5.8%", "hi": "5.8%"}, {"en": "16.0%", "hi": "16.0%"}, {"en": "14.6%", "hi": "14.6%"}]}, {"id": "physics-gravitation_Q200", "difficulty": "hard", "question": {"en": "[JEE Main] Masses 14 kg and 24 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 14 kg व 24 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "140 N", "hi": "140 N"}, {"en": "190 N", "hi": "190 N"}, {"en": "188.84 N", "hi": "188.84 N"}, {"en": "176.84 N", "hi": "176.84 N"}]}, {"id": "physics-gravitation_Q201", "difficulty": "hard", "question": {"en": "[JEE Main] A reversible Carnot engine works between 857 K and 252 K. Its maximum efficiency is:", "hi": "[JEE Main] 857 K व 252 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "70.6%", "hi": "70.6%"}, {"en": "52.95%", "hi": "52.95%"}, {"en": "29.4%", "hi": "29.4%"}, {"en": "83.1%", "hi": "83.1%"}]}, {"id": "physics-gravitation_Q202", "difficulty": "hard", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 74 Ω, L = 9 H, C = 16 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 74 Ω, L = 9 H, C = 16 μF) का गुणता कारक Q है:"}, "options": [{"en": "25.14", "hi": "25.14"}, {"en": "20.28", "hi": "20.28"}, {"en": "5.07", "hi": "5.07"}, {"en": "10.14", "hi": "10.14"}]}, {"id": "physics-gravitation_Q203", "difficulty": "hard", "question": {"en": "[JEE Main] Sound source (940 Hz) approaches a stationary listener at 26 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 940 Hz ध्वनि स्रोत 26 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "940 Hz", "hi": "940 Hz"}, {"en": "1017.83 Hz", "hi": "1017.83 Hz"}, {"en": "873.22 Hz", "hi": "873.22 Hz"}, {"en": "1035.83 Hz", "hi": "1035.83 Hz"}]}, {"id": "physics-gravitation_Q204", "difficulty": "hard", "question": {"en": "[Olympiad] Block (1 kg) slides on smooth wedge (1 kg, θ = 60°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 1 kg, 60° वेज पर 1 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "2.474 m/s²", "hi": "2.474 m/s²"}, {"en": "8.66 m/s²", "hi": "8.66 m/s²"}, {"en": "5.0 m/s²", "hi": "5.0 m/s²"}, {"en": "4.948 m/s²", "hi": "4.948 m/s²"}]}, {"id": "physics-gravitation_Q205", "difficulty": "hard", "question": {"en": "[JEE Main/Adv] For Gravitation: if Z = A^3 B^5 / C^1 with % errors 2.9%, 1.5%, 1.4%, maximum % error in Z is:", "hi": "[JEE Main/Adv] गुरुत्वाकर्षण: यदि Z = A^3 B^5 / C^1 में % त्रुटियाँ क्रमशः 2.9%, 1.5%, 1.4% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "5.8%", "hi": "5.8%"}, {"en": "19.0%", "hi": "19.0%"}, {"en": "17.6%", "hi": "17.6%"}, {"en": "2.6%", "hi": "2.6%"}]}, {"id": "physics-gravitation_Q206", "difficulty": "hard", "question": {"en": "[JEE Adv] A particle is launched at u = 57 m/s at θ = 45° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 57 m/s व θ = 45° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "81.22 m", "hi": "81.22 m"}, {"en": "162.45 m", "hi": "162.45 m"}, {"en": "162.45 m (alt 1)", "hi": "162.45 m (alt 1)"}, {"en": "324.9 m", "hi": "324.9 m"}]}, {"id": "physics-gravitation_Q207", "difficulty": "hard", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 13 kg, R = 5 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 13 kg, R = 5 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "162.5 kg·m²", "hi": "162.5 kg·m²"}, {"en": "81.25 kg·m²", "hi": "81.25 kg·m²"}, {"en": "406.25 kg·m²", "hi": "406.25 kg·m²"}, {"en": "487.5 kg·m²", "hi": "487.5 kg·m²"}]}, {"id": "physics-gravitation_Q208", "difficulty": "hard", "question": {"en": "[JEE Main] A reversible Carnot engine works between 539 K and 259 K. Its maximum efficiency is:", "hi": "[JEE Main] 539 K व 259 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "48.05%", "hi": "48.05%"}, {"en": "38.96%", "hi": "38.96%"}, {"en": "51.95%", "hi": "51.95%"}, {"en": "64.45%", "hi": "64.45%"}]}, {"id": "physics-gravitation_Q209", "difficulty": "hard", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 39 Ω, L = 1 H, C = 8 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 39 Ω, L = 1 H, C = 8 μF) का गुणता कारक Q है:"}, "options": [{"en": "4.54", "hi": "4.54"}, {"en": "18.14", "hi": "18.14"}, {"en": "24.07", "hi": "24.07"}, {"en": "9.07", "hi": "9.07"}]}, {"id": "physics-gravitation_Q210", "difficulty": "hard", "question": {"en": "[JEE Main] Sound source (819 Hz) approaches a stationary listener at 66 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 819 Hz ध्वनि स्रोत 66 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "1016.28 Hz", "hi": "1016.28 Hz"}, {"en": "1034.28 Hz", "hi": "1034.28 Hz"}, {"en": "819 Hz", "hi": "819 Hz"}, {"en": "685.86 Hz", "hi": "685.86 Hz"}]}, {"id": "physics-gravitation_Q211", "difficulty": "olympiad", "question": {"en": "[Olympiad] Block (5 kg) slides on smooth wedge (11 kg, θ = 53°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 11 kg, 53° वेज पर 5 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "3.125 m/s²", "hi": "3.125 m/s²"}, {"en": "3.388 m/s²", "hi": "3.388 m/s²"}, {"en": "1.694 m/s²", "hi": "1.694 m/s²"}, {"en": "7.986 m/s²", "hi": "7.986 m/s²"}]}, {"id": "physics-gravitation_Q212", "difficulty": "olympiad", "question": {"en": "[JEE Main/Adv] For Gravitation: if Z = A^1 B^2 / C^4 with % errors 2.8%, 2.3%, 2.0%, maximum % error in Z is:", "hi": "[JEE Main/Adv] गुरुत्वाकर्षण: यदि Z = A^1 B^2 / C^4 में % त्रुटियाँ क्रमशः 2.8%, 2.3%, 2.0% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "6.2%", "hi": "6.2%"}, {"en": "15.4%", "hi": "15.4%"}, {"en": "16.8%", "hi": "16.8%"}, {"en": "7.1%", "hi": "7.1%"}]}, {"id": "physics-gravitation_Q213", "difficulty": "olympiad", "question": {"en": "[JEE Adv] A particle is launched at u = 59 m/s at θ = 30° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 59 m/s व θ = 30° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "130.54 m", "hi": "130.54 m"}, {"en": "348.1 m", "hi": "348.1 m"}, {"en": "522.16 m", "hi": "522.16 m"}, {"en": "261.08 m", "hi": "261.08 m"}]}, {"id": "physics-gravitation_Q214", "difficulty": "olympiad", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 11 kg, R = 11 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 11 kg, R = 11 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "1663.75 kg·m²", "hi": "1663.75 kg·m²"}, {"en": "332.75 kg·m²", "hi": "332.75 kg·m²"}, {"en": "665.5 kg·m²", "hi": "665.5 kg·m²"}, {"en": "1996.5 kg·m²", "hi": "1996.5 kg·m²"}]}, {"id": "physics-gravitation_Q215", "difficulty": "olympiad", "question": {"en": "[JEE Main] A reversible Carnot engine works between 917 K and 216 K. Its maximum efficiency is:", "hi": "[JEE Main] 917 K व 216 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "76.44%", "hi": "76.44%"}, {"en": "88.94%", "hi": "88.94%"}, {"en": "23.56%", "hi": "23.56%"}, {"en": "57.33%", "hi": "57.33%"}]}, {"id": "physics-gravitation_Q216", "difficulty": "olympiad", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 7 Ω, L = 8 H, C = 10 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 7 Ω, L = 8 H, C = 10 μF) का गुणता कारक Q है:"}, "options": [{"en": "255.56", "hi": "255.56"}, {"en": "63.89", "hi": "63.89"}, {"en": "142.78", "hi": "142.78"}, {"en": "127.78", "hi": "127.78"}]}, {"id": "physics-gravitation_Q217", "difficulty": "olympiad", "question": {"en": "[JEE Main] Sound source (483 Hz) approaches a stationary listener at 70 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 483 Hz ध्वनि स्रोत 70 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "400.54 Hz", "hi": "400.54 Hz"}, {"en": "483 Hz", "hi": "483 Hz"}, {"en": "608.22 Hz", "hi": "608.22 Hz"}, {"en": "626.22 Hz", "hi": "626.22 Hz"}]}, {"id": "physics-gravitation_Q218", "difficulty": "olympiad", "question": {"en": "[Olympiad] Block (3 kg) slides on smooth wedge (8 kg, θ = 37°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 8 kg, 37° वेज पर 3 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "1.587 m/s²", "hi": "1.587 m/s²"}, {"en": "2.727 m/s²", "hi": "2.727 m/s²"}, {"en": "6.018 m/s²", "hi": "6.018 m/s²"}, {"en": "3.174 m/s²", "hi": "3.174 m/s²"}]}, {"id": "physics-gravitation_Q219", "difficulty": "olympiad", "question": {"en": "[JEE Main/Adv] For Gravitation: if Z = A^2 B^4 / C^3 with % errors 3.0%, 3.4%, 1.8%, maximum % error in Z is:", "hi": "[JEE Main/Adv] गुरुत्वाकर्षण: यदि Z = A^2 B^4 / C^3 में % त्रुटियाँ क्रमशः 3.0%, 3.4%, 1.8% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "8.2%", "hi": "8.2%"}, {"en": "26.4%", "hi": "26.4%"}, {"en": "25.0%", "hi": "25.0%"}, {"en": "2.2%", "hi": "2.2%"}]}, {"id": "physics-gravitation_Q220", "difficulty": "olympiad", "question": {"en": "[JEE Adv] A particle is launched at u = 19 m/s at θ = 60° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 19 m/s व θ = 60° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "4.51 m", "hi": "4.51 m"}, {"en": "9.03 m", "hi": "9.03 m"}, {"en": "36.1 m", "hi": "36.1 m"}, {"en": "18.06 m", "hi": "18.06 m"}]}, {"id": "physics-gravitation_Q221", "difficulty": "olympiad", "question": {"en": "[JEE Main] Masses 12 kg and 41 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 12 kg व 41 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "120 N", "hi": "120 N"}, {"en": "265 N", "hi": "265 N"}, {"en": "185.66 N", "hi": "185.66 N"}, {"en": "197.66 N", "hi": "197.66 N"}]}, {"id": "physics-gravitation_Q222", "difficulty": "olympiad", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 24 kg, R = 3 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 24 kg, R = 3 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "324.0 kg·m²", "hi": "324.0 kg·m²"}, {"en": "108.0 kg·m²", "hi": "108.0 kg·m²"}, {"en": "54.0 kg·m²", "hi": "54.0 kg·m²"}, {"en": "270.0 kg·m²", "hi": "270.0 kg·m²"}]}, {"id": "physics-gravitation_Q223", "difficulty": "olympiad", "question": {"en": "[JEE Main] A reversible Carnot engine works between 923 K and 368 K. Its maximum efficiency is:", "hi": "[JEE Main] 923 K व 368 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "39.87%", "hi": "39.87%"}, {"en": "45.1%", "hi": "45.1%"}, {"en": "72.63%", "hi": "72.63%"}, {"en": "60.13%", "hi": "60.13%"}]}, {"id": "physics-gravitation_Q224", "difficulty": "olympiad", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 44 Ω, L = 8 H, C = 4 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 44 Ω, L = 8 H, C = 4 μF) का गुणता कारक Q है:"}, "options": [{"en": "16.07", "hi": "16.07"}, {"en": "47.14", "hi": "47.14"}, {"en": "32.14", "hi": "32.14"}, {"en": "64.28", "hi": "64.28"}]}, {"id": "physics-gravitation_Q225", "difficulty": "olympiad", "question": {"en": "[JEE Main] Sound source (605 Hz) approaches a stationary listener at 37 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 605 Hz ध्वनि स्रोत 37 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "545.62 Hz", "hi": "545.62 Hz"}, {"en": "678.88 Hz", "hi": "678.88 Hz"}, {"en": "696.88 Hz", "hi": "696.88 Hz"}, {"en": "605 Hz", "hi": "605 Hz"}]}, {"id": "physics-gravitation_Q226", "difficulty": "olympiad", "question": {"en": "[Olympiad] Block (1 kg) slides on smooth wedge (1 kg, θ = 45°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 1 kg, 45° वेज पर 1 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "6.666 m/s²", "hi": "6.666 m/s²"}, {"en": "5.0 m/s²", "hi": "5.0 m/s²"}, {"en": "7.071 m/s²", "hi": "7.071 m/s²"}, {"en": "3.333 m/s²", "hi": "3.333 m/s²"}]}, {"id": "physics-gravitation_Q227", "difficulty": "olympiad", "question": {"en": "[JEE Main/Adv] For Gravitation: if Z = A^5 B^5 / C^1 with % errors 2.7%, 2.7%, 2.9%, maximum % error in Z is:", "hi": "[JEE Main/Adv] गुरुत्वाकर्षण: यदि Z = A^5 B^5 / C^1 में % त्रुटियाँ क्रमशः 2.7%, 2.7%, 2.9% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "29.9%", "hi": "29.9%"}, {"en": "8.3%", "hi": "8.3%"}, {"en": "31.3%", "hi": "31.3%"}, {"en": "2.9%", "hi": "2.9%"}]}, {"id": "physics-gravitation_Q228", "difficulty": "olympiad", "question": {"en": "[JEE Adv] A particle is launched at u = 40 m/s at θ = 15° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 40 m/s व θ = 15° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "160.0 m", "hi": "160.0 m"}, {"en": "149.28 m", "hi": "149.28 m"}, {"en": "74.64 m", "hi": "74.64 m"}, {"en": "298.56 m", "hi": "298.56 m"}]}, {"id": "physics-gravitation_Q229", "difficulty": "olympiad", "question": {"en": "[JEE Main] Masses 11 kg and 25 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 11 kg व 25 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "152.78 N", "hi": "152.78 N"}, {"en": "164.78 N", "hi": "164.78 N"}, {"en": "180 N", "hi": "180 N"}, {"en": "110 N", "hi": "110 N"}]}, {"id": "physics-gravitation_Q230", "difficulty": "olympiad", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 3 kg, R = 2 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 3 kg, R = 2 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "15.0 kg·m²", "hi": "15.0 kg·m²"}, {"en": "18.0 kg·m²", "hi": "18.0 kg·m²"}, {"en": "3.0 kg·m²", "hi": "3.0 kg·m²"}, {"en": "6.0 kg·m²", "hi": "6.0 kg·m²"}]}, {"id": "physics-gravitation_Q231", "difficulty": "olympiad", "question": {"en": "[JEE Main] A reversible Carnot engine works between 943 K and 309 K. Its maximum efficiency is:", "hi": "[JEE Main] 943 K व 309 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "50.42%", "hi": "50.42%"}, {"en": "79.73%", "hi": "79.73%"}, {"en": "32.77%", "hi": "32.77%"}, {"en": "67.23%", "hi": "67.23%"}]}, {"id": "physics-gravitation_Q232", "difficulty": "olympiad", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 17 Ω, L = 4 H, C = 2 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 17 Ω, L = 4 H, C = 2 μF) का गुणता कारक Q है:"}, "options": [{"en": "166.38", "hi": "166.38"}, {"en": "98.19", "hi": "98.19"}, {"en": "83.19", "hi": "83.19"}, {"en": "41.59", "hi": "41.59"}]}, {"id": "physics-gravitation_Q233", "difficulty": "olympiad", "question": {"en": "[JEE Main] Sound source (947 Hz) approaches a stationary listener at 41 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 947 Hz ध्वनि स्रोत 41 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "1076.86 Hz", "hi": "1076.86 Hz"}, {"en": "947 Hz", "hi": "947 Hz"}, {"en": "1094.86 Hz", "hi": "1094.86 Hz"}, {"en": "845.09 Hz", "hi": "845.09 Hz"}]}, {"id": "physics-gravitation_Q234", "difficulty": "olympiad", "question": {"en": "[Olympiad] Block (5 kg) slides on smooth wedge (12 kg, θ = 53°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 12 kg, 53° वेज पर 5 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "7.986 m/s²", "hi": "7.986 m/s²"}, {"en": "2.941 m/s²", "hi": "2.941 m/s²"}, {"en": "3.164 m/s²", "hi": "3.164 m/s²"}, {"en": "1.582 m/s²", "hi": "1.582 m/s²"}]}, {"id": "physics-gravitation_Q235", "difficulty": "olympiad", "question": {"en": "[JEE Main/Adv] For Gravitation: if Z = A^4 B^3 / C^1 with % errors 2.6%, 3.2%, 2.6%, maximum % error in Z is:", "hi": "[JEE Main/Adv] गुरुत्वाकर्षण: यदि Z = A^4 B^3 / C^1 में % त्रुटियाँ क्रमशः 2.6%, 3.2%, 2.6% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "24.0%", "hi": "24.0%"}, {"en": "22.6%", "hi": "22.6%"}, {"en": "8.4%", "hi": "8.4%"}, {"en": "3.4%", "hi": "3.4%"}]}, {"id": "physics-gravitation_Q236", "difficulty": "olympiad", "question": {"en": "[JEE Adv] A particle is launched at u = 59 m/s at θ = 45° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 59 m/s व θ = 45° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "174.05 m", "hi": "174.05 m"}, {"en": "174.05 m (alt 1)", "hi": "174.05 m (alt 1)"}, {"en": "87.03 m", "hi": "87.03 m"}, {"en": "348.1 m", "hi": "348.1 m"}]}, {"id": "physics-gravitation_Q237", "difficulty": "olympiad", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 6 kg, R = 3 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 6 kg, R = 3 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "67.5 kg·m²", "hi": "67.5 kg·m²"}, {"en": "81.0 kg·m²", "hi": "81.0 kg·m²"}, {"en": "13.5 kg·m²", "hi": "13.5 kg·m²"}, {"en": "27.0 kg·m²", "hi": "27.0 kg·m²"}]}, {"id": "physics-gravitation_Q238", "difficulty": "olympiad", "question": {"en": "[JEE Main] A reversible Carnot engine works between 879 K and 280 K. Its maximum efficiency is:", "hi": "[JEE Main] 879 K व 280 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "80.65%", "hi": "80.65%"}, {"en": "31.85%", "hi": "31.85%"}, {"en": "51.11%", "hi": "51.11%"}, {"en": "68.15%", "hi": "68.15%"}]}, {"id": "physics-gravitation_Q239", "difficulty": "olympiad", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 74 Ω, L = 3 H, C = 16 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 74 Ω, L = 3 H, C = 16 μF) का गुणता कारक Q है:"}, "options": [{"en": "2.92", "hi": "2.92"}, {"en": "11.7", "hi": "11.7"}, {"en": "5.85", "hi": "5.85"}, {"en": "20.85", "hi": "20.85"}]}, {"id": "physics-gravitation_Q240", "difficulty": "olympiad", "question": {"en": "[JEE Main] Sound source (429 Hz) approaches a stationary listener at 73 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 429 Hz ध्वनि स्रोत 73 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "546.29 Hz", "hi": "546.29 Hz"}, {"en": "429 Hz", "hi": "429 Hz"}, {"en": "353.17 Hz", "hi": "353.17 Hz"}, {"en": "564.29 Hz", "hi": "564.29 Hz"}]}, {"id": "physics-gravitation_Q241", "difficulty": "olympiad", "question": {"en": "[Olympiad] Block (2 kg) slides on smooth wedge (14 kg, θ = 60°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 14 kg, 60° वेज पर 2 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "0.559 m/s²", "hi": "0.559 m/s²"}, {"en": "1.25 m/s²", "hi": "1.25 m/s²"}, {"en": "8.66 m/s²", "hi": "8.66 m/s²"}, {"en": "1.118 m/s²", "hi": "1.118 m/s²"}]}, {"id": "physics-gravitation_Q242", "difficulty": "olympiad", "question": {"en": "[JEE Main/Adv] For Gravitation: if Z = A^3 B^5 / C^1 with % errors 0.6%, 1.4%, 1.2%, maximum % error in Z is:", "hi": "[JEE Main/Adv] गुरुत्वाकर्षण: यदि Z = A^3 B^5 / C^1 में % त्रुटियाँ क्रमशः 0.6%, 1.4%, 1.2% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "11.4%", "hi": "11.4%"}, {"en": "4.0%", "hi": "4.0%"}, {"en": "10.0%", "hi": "10.0%"}, {"en": "3.2%", "hi": "3.2%"}]}, {"id": "physics-gravitation_Q243", "difficulty": "olympiad", "question": {"en": "[JEE Adv] A particle is launched at u = 22 m/s at θ = 75° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 22 m/s व θ = 75° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "1.62 m", "hi": "1.62 m"}, {"en": "3.24 m", "hi": "3.24 m"}, {"en": "48.4 m", "hi": "48.4 m"}, {"en": "6.48 m", "hi": "6.48 m"}]}, {"id": "physics-gravitation_Q244", "difficulty": "olympiad", "question": {"en": "[JEE Main] Masses 7 kg and 35 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 7 kg व 35 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "210 N", "hi": "210 N"}, {"en": "116.67 N", "hi": "116.67 N"}, {"en": "128.67 N", "hi": "128.67 N"}, {"en": "70 N", "hi": "70 N"}]}, {"id": "physics-gravitation_Q245", "difficulty": "olympiad", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 5 kg, R = 11 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 5 kg, R = 11 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "151.25 kg·m²", "hi": "151.25 kg·m²"}, {"en": "907.5 kg·m²", "hi": "907.5 kg·m²"}, {"en": "756.25 kg·m²", "hi": "756.25 kg·m²"}, {"en": "302.5 kg·m²", "hi": "302.5 kg·m²"}]}, {"id": "physics-gravitation_Q246", "difficulty": "olympiad", "question": {"en": "[JEE Main] A reversible Carnot engine works between 660 K and 399 K. Its maximum efficiency is:", "hi": "[JEE Main] 660 K व 399 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "29.66%", "hi": "29.66%"}, {"en": "52.05%", "hi": "52.05%"}, {"en": "60.45%", "hi": "60.45%"}, {"en": "39.55%", "hi": "39.55%"}]}, {"id": "physics-gravitation_Q247", "difficulty": "olympiad", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 71 Ω, L = 5 H, C = 2 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 71 Ω, L = 5 H, C = 2 μF) का गुणता कारक Q है:"}, "options": [{"en": "22.27", "hi": "22.27"}, {"en": "11.13", "hi": "11.13"}, {"en": "37.27", "hi": "37.27"}, {"en": "44.54", "hi": "44.54"}]}, {"id": "physics-gravitation_Q248", "difficulty": "olympiad", "question": {"en": "[JEE Main] Sound source (584 Hz) approaches a stationary listener at 25 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 584 Hz ध्वनि स्रोत 25 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "630.35 Hz", "hi": "630.35 Hz"}, {"en": "648.35 Hz", "hi": "648.35 Hz"}, {"en": "544.0 Hz", "hi": "544.0 Hz"}, {"en": "584 Hz", "hi": "584 Hz"}]}, {"id": "physics-gravitation_Q249", "difficulty": "olympiad", "question": {"en": "[Olympiad] Block (5 kg) slides on smooth wedge (2 kg, θ = 60°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 2 kg, 60° वेज पर 5 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "7.143 m/s²", "hi": "7.143 m/s²"}, {"en": "3.765 m/s²", "hi": "3.765 m/s²"}, {"en": "7.53 m/s²", "hi": "7.53 m/s²"}, {"en": "8.66 m/s²", "hi": "8.66 m/s²"}]}, {"id": "physics-gravitation_Q250", "difficulty": "olympiad", "question": {"en": "[JEE Main/Adv] For Gravitation: if Z = A^1 B^5 / C^3 with % errors 2.1%, 1.3%, 2.9%, maximum % error in Z is:", "hi": "[JEE Main/Adv] गुरुत्वाकर्षण: यदि Z = A^1 B^5 / C^3 में % त्रुटियाँ क्रमशः 2.1%, 1.3%, 2.9% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "6.3%", "hi": "6.3%"}, {"en": "18.7%", "hi": "18.7%"}, {"en": "4.3%", "hi": "4.3%"}, {"en": "17.3%", "hi": "17.3%"}]}, {"id": "physics-gravitation_Q251", "difficulty": "olympiad", "question": {"en": "[JEE Adv] A particle is launched at u = 43 m/s at θ = 45° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 43 m/s व θ = 45° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "184.9 m", "hi": "184.9 m"}, {"en": "92.45 m", "hi": "92.45 m"}, {"en": "46.23 m", "hi": "46.23 m"}, {"en": "92.45 m (alt 1)", "hi": "92.45 m (alt 1)"}]}, {"id": "physics-gravitation_Q252", "difficulty": "olympiad", "question": {"en": "[JEE Main] Masses 4 kg and 39 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 4 kg व 39 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "72.56 N", "hi": "72.56 N"}, {"en": "40 N", "hi": "40 N"}, {"en": "215 N", "hi": "215 N"}, {"en": "84.56 N", "hi": "84.56 N"}]}, {"id": "physics-gravitation_Q253", "difficulty": "olympiad", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 21 kg, R = 8 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 21 kg, R = 8 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "336.0 kg·m²", "hi": "336.0 kg·m²"}, {"en": "1680.0 kg·m²", "hi": "1680.0 kg·m²"}, {"en": "672.0 kg·m²", "hi": "672.0 kg·m²"}, {"en": "2016.0 kg·m²", "hi": "2016.0 kg·m²"}]}, {"id": "physics-gravitation_Q254", "difficulty": "olympiad", "question": {"en": "[JEE Main] A reversible Carnot engine works between 814 K and 215 K. Its maximum efficiency is:", "hi": "[JEE Main] 814 K व 215 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "86.09%", "hi": "86.09%"}, {"en": "73.59%", "hi": "73.59%"}, {"en": "26.41%", "hi": "26.41%"}, {"en": "55.19%", "hi": "55.19%"}]}, {"id": "physics-gravitation_Q255", "difficulty": "olympiad", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 56 Ω, L = 8 H, C = 1 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 56 Ω, L = 8 H, C = 1 μF) का गुणता कारक Q है:"}, "options": [{"en": "25.25", "hi": "25.25"}, {"en": "101.02", "hi": "101.02"}, {"en": "50.51", "hi": "50.51"}, {"en": "65.51", "hi": "65.51"}]}, {"id": "physics-gravitation_Q256", "difficulty": "olympiad", "question": {"en": "[JEE Main] Sound source (634 Hz) approaches a stationary listener at 55 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 634 Hz ध्वनि स्रोत 55 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "774.35 Hz", "hi": "774.35 Hz"}, {"en": "634 Hz", "hi": "634 Hz"}, {"en": "545.72 Hz", "hi": "545.72 Hz"}, {"en": "756.35 Hz", "hi": "756.35 Hz"}]}, {"id": "physics-gravitation_Q257", "difficulty": "olympiad", "question": {"en": "[Olympiad] Block (2 kg) slides on smooth wedge (2 kg, θ = 30°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 2 kg, 30° वेज पर 2 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "3.464 m/s² (alt 1)", "hi": "3.464 m/s² (alt 1)"}, {"en": "5.0 m/s²", "hi": "5.0 m/s²"}, {"en": "6.928 m/s²", "hi": "6.928 m/s²"}, {"en": "3.464 m/s²", "hi": "3.464 m/s²"}]}, {"id": "physics-gravitation_Q258", "difficulty": "olympiad", "question": {"en": "[JEE Main/Adv] For Gravitation: if Z = A^6 B^1 / C^3 with % errors 1.7%, 0.4%, 0.8%, maximum % error in Z is:", "hi": "[JEE Main/Adv] गुरुत्वाकर्षण: यदि Z = A^6 B^1 / C^3 में % त्रुटियाँ क्रमशः 1.7%, 0.4%, 0.8% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "2.9%", "hi": "2.9%"}, {"en": "13.0%", "hi": "13.0%"}, {"en": "14.4%", "hi": "14.4%"}, {"en": "12.2%", "hi": "12.2%"}]}, {"id": "physics-gravitation_Q259", "difficulty": "olympiad", "question": {"en": "[JEE Adv] A particle is launched at u = 12 m/s at θ = 45° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 12 m/s व θ = 45° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "7.2 m (alt 1)", "hi": "7.2 m (alt 1)"}, {"en": "14.4 m", "hi": "14.4 m"}, {"en": "7.2 m", "hi": "7.2 m"}, {"en": "3.6 m", "hi": "3.6 m"}]}, {"id": "physics-gravitation_Q260", "difficulty": "olympiad", "question": {"en": "[JEE Main] Masses 16 kg and 37 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 16 kg व 37 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "235.4 N", "hi": "235.4 N"}, {"en": "223.4 N", "hi": "223.4 N"}, {"en": "265 N", "hi": "265 N"}, {"en": "160 N", "hi": "160 N"}]}, {"id": "physics-gravitation_Q261", "difficulty": "olympiad", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 22 kg, R = 10 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 22 kg, R = 10 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "1100.0 kg·m²", "hi": "1100.0 kg·m²"}, {"en": "3300.0 kg·m²", "hi": "3300.0 kg·m²"}, {"en": "550.0 kg·m²", "hi": "550.0 kg·m²"}, {"en": "2750.0 kg·m²", "hi": "2750.0 kg·m²"}]}, {"id": "physics-gravitation_Q262", "difficulty": "olympiad", "question": {"en": "[JEE Main] A reversible Carnot engine works between 550 K and 252 K. Its maximum efficiency is:", "hi": "[JEE Main] 550 K व 252 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "66.68%", "hi": "66.68%"}, {"en": "40.63%", "hi": "40.63%"}, {"en": "54.18%", "hi": "54.18%"}, {"en": "45.82%", "hi": "45.82%"}]}, {"id": "physics-gravitation_Q263", "difficulty": "olympiad", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 59 Ω, L = 1 H, C = 4 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 59 Ω, L = 1 H, C = 4 μF) का गुणता कारक Q है:"}, "options": [{"en": "8.47", "hi": "8.47"}, {"en": "4.24", "hi": "4.24"}, {"en": "16.94", "hi": "16.94"}, {"en": "23.47", "hi": "23.47"}]}, {"id": "physics-gravitation_Q264", "difficulty": "olympiad", "question": {"en": "[JEE Main] Sound source (531 Hz) approaches a stationary listener at 83 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 531 Hz ध्वनि स्रोत 83 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "702.49 Hz", "hi": "702.49 Hz"}, {"en": "426.81 Hz", "hi": "426.81 Hz"}, {"en": "531 Hz", "hi": "531 Hz"}, {"en": "720.49 Hz", "hi": "720.49 Hz"}]}, {"id": "physics-gravitation_Q265", "difficulty": "olympiad", "question": {"en": "[Olympiad] Block (2 kg) slides on smooth wedge (12 kg, θ = 37°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 12 kg, 37° वेज पर 2 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "1.51 m/s²", "hi": "1.51 m/s²"}, {"en": "0.755 m/s²", "hi": "0.755 m/s²"}, {"en": "6.018 m/s²", "hi": "6.018 m/s²"}, {"en": "1.429 m/s²", "hi": "1.429 m/s²"}]}, {"id": "physics-gravitation_Q266", "difficulty": "olympiad", "question": {"en": "[JEE Main/Adv] For Gravitation: if Z = A^4 B^3 / C^2 with % errors 2.3%, 1.2%, 1.8%, maximum % error in Z is:", "hi": "[JEE Main/Adv] गुरुत्वाकर्षण: यदि Z = A^4 B^3 / C^2 में % त्रुटियाँ क्रमशः 2.3%, 1.2%, 1.8% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "5.3%", "hi": "5.3%"}, {"en": "17.8%", "hi": "17.8%"}, {"en": "9.2%", "hi": "9.2%"}, {"en": "16.4%", "hi": "16.4%"}]}, {"id": "physics-gravitation_Q267", "difficulty": "olympiad", "question": {"en": "[JEE Adv] A particle is launched at u = 43 m/s at θ = 15° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 43 m/s व θ = 15° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "86.25 m", "hi": "86.25 m"}, {"en": "172.51 m", "hi": "172.51 m"}, {"en": "345.02 m", "hi": "345.02 m"}, {"en": "184.9 m", "hi": "184.9 m"}]}, {"id": "physics-gravitation_Q268", "difficulty": "olympiad", "question": {"en": "[JEE Main] Masses 6 kg and 37 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 6 kg व 37 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "115.26 N", "hi": "115.26 N"}, {"en": "60 N", "hi": "60 N"}, {"en": "103.26 N", "hi": "103.26 N"}, {"en": "215 N", "hi": "215 N"}]}, {"id": "physics-gravitation_Q269", "difficulty": "olympiad", "question": {"en": "[JEE Main] A reversible Carnot engine works between 1115 K and 311 K. Its maximum efficiency is:", "hi": "[JEE Main] 1115 K व 311 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "27.89%", "hi": "27.89%"}, {"en": "72.11%", "hi": "72.11%"}, {"en": "84.61%", "hi": "84.61%"}, {"en": "54.08%", "hi": "54.08%"}]}, {"id": "physics-gravitation_Q270", "difficulty": "olympiad", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 77 Ω, L = 6 H, C = 8 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 77 Ω, L = 6 H, C = 8 μF) का गुणता कारक Q है:"}, "options": [{"en": "5.62", "hi": "5.62"}, {"en": "22.5", "hi": "22.5"}, {"en": "26.25", "hi": "26.25"}, {"en": "11.25", "hi": "11.25"}]}, {"id": "physics-gravitation_Q271", "difficulty": "olympiad", "question": {"en": "[JEE Main] Sound source (666 Hz) approaches a stationary listener at 27 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 666 Hz ध्वनि स्रोत 27 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "723.45 Hz", "hi": "723.45 Hz"}, {"en": "617.0 Hz", "hi": "617.0 Hz"}, {"en": "666 Hz", "hi": "666 Hz"}, {"en": "741.45 Hz", "hi": "741.45 Hz"}]}, {"id": "physics-gravitation_Q272", "difficulty": "olympiad", "question": {"en": "[Olympiad] Block (5 kg) slides on smooth wedge (10 kg, θ = 53°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 10 kg, 53° वेज पर 5 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "1.822 m/s²", "hi": "1.822 m/s²"}, {"en": "7.986 m/s²", "hi": "7.986 m/s²"}, {"en": "3.333 m/s²", "hi": "3.333 m/s²"}, {"en": "3.644 m/s²", "hi": "3.644 m/s²"}]}, {"id": "physics-gravitation_Q273", "difficulty": "olympiad", "question": {"en": "[JEE Main/Adv] For Gravitation: if Z = A^3 B^5 / C^1 with % errors 3.3%, 2.7%, 2.7%, maximum % error in Z is:", "hi": "[JEE Main/Adv] गुरुत्वाकर्षण: यदि Z = A^3 B^5 / C^1 में % त्रुटियाँ क्रमशः 3.3%, 2.7%, 2.7% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "27.5%", "hi": "27.5%"}, {"en": "0.9%", "hi": "0.9%"}, {"en": "8.7%", "hi": "8.7%"}, {"en": "26.1%", "hi": "26.1%"}]}, {"id": "physics-gravitation_Q274", "difficulty": "olympiad", "question": {"en": "[JEE Adv] A particle is launched at u = 53 m/s at θ = 30° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 53 m/s व θ = 30° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "280.9 m", "hi": "280.9 m"}, {"en": "421.36 m", "hi": "421.36 m"}, {"en": "105.34 m", "hi": "105.34 m"}, {"en": "210.68 m", "hi": "210.68 m"}]}, {"id": "physics-gravitation_Q275", "difficulty": "olympiad", "question": {"en": "[JEE Main] Masses 11 kg and 30 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 11 kg व 30 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "160.98 N", "hi": "160.98 N"}, {"en": "205 N", "hi": "205 N"}, {"en": "172.98 N", "hi": "172.98 N"}, {"en": "110 N", "hi": "110 N"}]}, {"id": "physics-gravitation_Q276", "difficulty": "olympiad", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 16 kg, R = 3 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 16 kg, R = 3 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "180.0 kg·m²", "hi": "180.0 kg·m²"}, {"en": "216.0 kg·m²", "hi": "216.0 kg·m²"}, {"en": "72.0 kg·m²", "hi": "72.0 kg·m²"}, {"en": "36.0 kg·m²", "hi": "36.0 kg·m²"}]}, {"id": "physics-gravitation_Q277", "difficulty": "olympiad", "question": {"en": "[JEE Main] A reversible Carnot engine works between 602 K and 250 K. Its maximum efficiency is:", "hi": "[JEE Main] 602 K व 250 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "41.53%", "hi": "41.53%"}, {"en": "58.47%", "hi": "58.47%"}, {"en": "43.85%", "hi": "43.85%"}, {"en": "70.97%", "hi": "70.97%"}]}, {"id": "physics-gravitation_Q278", "difficulty": "olympiad", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 43 Ω, L = 5 H, C = 25 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 43 Ω, L = 5 H, C = 25 μF) का गुणता कारक Q है:"}, "options": [{"en": "5.2", "hi": "5.2"}, {"en": "20.8", "hi": "20.8"}, {"en": "25.4", "hi": "25.4"}, {"en": "10.4", "hi": "10.4"}]}, {"id": "physics-gravitation_Q279", "difficulty": "olympiad", "question": {"en": "[JEE Main] Sound source (806 Hz) approaches a stationary listener at 59 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 806 Hz ध्वनि स्रोत 59 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "993.23 Hz", "hi": "993.23 Hz"}, {"en": "975.23 Hz", "hi": "975.23 Hz"}, {"en": "686.82 Hz", "hi": "686.82 Hz"}, {"en": "806 Hz", "hi": "806 Hz"}]}, {"id": "physics-gravitation_Q280", "difficulty": "olympiad", "question": {"en": "[Olympiad] Block (4 kg) slides on smooth wedge (1 kg, θ = 37°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 1 kg, 37° वेज पर 4 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "8.0 m/s²", "hi": "8.0 m/s²"}, {"en": "6.018 m/s²", "hi": "6.018 m/s²"}, {"en": "7.851 m/s²", "hi": "7.851 m/s²"}, {"en": "15.702 m/s²", "hi": "15.702 m/s²"}]}, {"id": "physics-gravitation_Q281", "difficulty": "olympiad", "question": {"en": "[JEE Main/Adv] For Gravitation: if Z = A^2 B^4 / C^1 with % errors 0.7%, 1.0%, 0.6%, maximum % error in Z is:", "hi": "[JEE Main/Adv] गुरुत्वाकर्षण: यदि Z = A^2 B^4 / C^1 में % त्रुटियाँ क्रमशः 0.7%, 1.0%, 0.6% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "2.3%", "hi": "2.3%"}, {"en": "7.4%", "hi": "7.4%"}, {"en": "6.0%", "hi": "6.0%"}, {"en": "2.0%", "hi": "2.0%"}]}, {"id": "physics-gravitation_Q282", "difficulty": "olympiad", "question": {"en": "[JEE Adv] A particle is launched at u = 63 m/s at θ = 53° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 63 m/s व θ = 53° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "143.75 m", "hi": "143.75 m"}, {"en": "287.5 m", "hi": "287.5 m"}, {"en": "396.9 m", "hi": "396.9 m"}, {"en": "71.88 m", "hi": "71.88 m"}]}, {"id": "physics-gravitation_Q283", "difficulty": "olympiad", "question": {"en": "[JEE Main] Masses 17 kg and 20 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 17 kg व 20 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "185 N", "hi": "185 N"}, {"en": "183.78 N", "hi": "183.78 N"}, {"en": "195.78 N", "hi": "195.78 N"}, {"en": "170 N", "hi": "170 N"}]}, {"id": "physics-gravitation_Q284", "difficulty": "olympiad", "question": {"en": "[JEE Main] A reversible Carnot engine works between 503 K and 262 K. Its maximum efficiency is:", "hi": "[JEE Main] 503 K व 262 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "35.93%", "hi": "35.93%"}, {"en": "60.41%", "hi": "60.41%"}, {"en": "47.91%", "hi": "47.91%"}, {"en": "52.09%", "hi": "52.09%"}]}, {"id": "physics-gravitation_Q285", "difficulty": "olympiad", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 12 Ω, L = 8 H, C = 2 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 12 Ω, L = 8 H, C = 2 μF) का गुणता कारक Q है:"}, "options": [{"en": "333.34", "hi": "333.34"}, {"en": "181.67", "hi": "181.67"}, {"en": "166.67", "hi": "166.67"}, {"en": "83.33", "hi": "83.33"}]}, {"id": "physics-gravitation_Q286", "difficulty": "olympiad", "question": {"en": "[JEE Main] Sound source (932 Hz) approaches a stationary listener at 46 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 932 Hz ध्वनि स्रोत 46 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "932 Hz", "hi": "932 Hz"}, {"en": "1095.82 Hz", "hi": "1095.82 Hz"}, {"en": "820.93 Hz", "hi": "820.93 Hz"}, {"en": "1077.82 Hz", "hi": "1077.82 Hz"}]}, {"id": "physics-gravitation_Q287", "difficulty": "olympiad", "question": {"en": "[Olympiad] Block (4 kg) slides on smooth wedge (12 kg, θ = 37°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 12 kg, 37° वेज पर 4 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "2.86 m/s²", "hi": "2.86 m/s²"}, {"en": "6.018 m/s²", "hi": "6.018 m/s²"}, {"en": "1.43 m/s²", "hi": "1.43 m/s²"}, {"en": "2.5 m/s²", "hi": "2.5 m/s²"}]}, {"id": "physics-gravitation_Q288", "difficulty": "olympiad", "question": {"en": "[JEE Main/Adv] For Gravitation: if Z = A^6 B^5 / C^2 with % errors 3.2%, 1.4%, 0.7%, maximum % error in Z is:", "hi": "[JEE Main/Adv] गुरुत्वाकर्षण: यदि Z = A^6 B^5 / C^2 में % त्रुटियाँ क्रमशः 3.2%, 1.4%, 0.7% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "27.6%", "hi": "27.6%"}, {"en": "5.3%", "hi": "5.3%"}, {"en": "13.6%", "hi": "13.6%"}, {"en": "29.0%", "hi": "29.0%"}]}, {"id": "physics-gravitation_Q289", "difficulty": "olympiad", "question": {"en": "[JEE Adv] A particle is launched at u = 21 m/s at θ = 45° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 21 m/s व θ = 45° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "44.1 m", "hi": "44.1 m"}, {"en": "22.05 m (alt 1)", "hi": "22.05 m (alt 1)"}, {"en": "11.03 m", "hi": "11.03 m"}, {"en": "22.05 m", "hi": "22.05 m"}]}, {"id": "physics-gravitation_Q290", "difficulty": "olympiad", "question": {"en": "[JEE Main] Masses 14 kg and 35 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 14 kg व 35 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "245 N", "hi": "245 N"}, {"en": "200.0 N", "hi": "200.0 N"}, {"en": "140 N", "hi": "140 N"}, {"en": "212.0 N", "hi": "212.0 N"}]}, {"id": "physics-gravitation_Q291", "difficulty": "olympiad", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 22 kg, R = 11 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 22 kg, R = 11 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "1331.0 kg·m²", "hi": "1331.0 kg·m²"}, {"en": "3993.0 kg·m²", "hi": "3993.0 kg·m²"}, {"en": "665.5 kg·m²", "hi": "665.5 kg·m²"}, {"en": "3327.5 kg·m²", "hi": "3327.5 kg·m²"}]}, {"id": "physics-gravitation_Q292", "difficulty": "olympiad", "question": {"en": "[JEE Main] A reversible Carnot engine works between 1123 K and 399 K. Its maximum efficiency is:", "hi": "[JEE Main] 1123 K व 399 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "64.47%", "hi": "64.47%"}, {"en": "48.35%", "hi": "48.35%"}, {"en": "35.53%", "hi": "35.53%"}, {"en": "76.97%", "hi": "76.97%"}]}, {"id": "physics-gravitation_Q293", "difficulty": "olympiad", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 79 Ω, L = 2 H, C = 25 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 79 Ω, L = 2 H, C = 25 μF) का गुणता कारक Q है:"}, "options": [{"en": "1.79", "hi": "1.79"}, {"en": "7.16", "hi": "7.16"}, {"en": "3.58", "hi": "3.58"}, {"en": "18.58", "hi": "18.58"}]}, {"id": "physics-gravitation_Q294", "difficulty": "olympiad", "question": {"en": "[JEE Main] Sound source (646 Hz) approaches a stationary listener at 22 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 646 Hz ध्वनि स्रोत 22 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "708.69 Hz", "hi": "708.69 Hz"}, {"en": "690.69 Hz", "hi": "690.69 Hz"}, {"en": "606.74 Hz", "hi": "606.74 Hz"}, {"en": "646 Hz", "hi": "646 Hz"}]}, {"id": "physics-gravitation_Q295", "difficulty": "olympiad", "question": {"en": "[Olympiad] Block (5 kg) slides on smooth wedge (4 kg, θ = 30°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 4 kg, 30° वेज पर 5 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "8.248 m/s²", "hi": "8.248 m/s²"}, {"en": "4.124 m/s²", "hi": "4.124 m/s²"}, {"en": "5.0 m/s²", "hi": "5.0 m/s²"}, {"en": "5.556 m/s²", "hi": "5.556 m/s²"}]}, {"id": "physics-gravitation_Q296", "difficulty": "olympiad", "question": {"en": "[JEE Main/Adv] For Gravitation: if Z = A^5 B^1 / C^4 with % errors 1.4%, 2.1%, 0.6%, maximum % error in Z is:", "hi": "[JEE Main/Adv] गुरुत्वाकर्षण: यदि Z = A^5 B^1 / C^4 में % त्रुटियाँ क्रमशः 1.4%, 2.1%, 0.6% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "11.5%", "hi": "11.5%"}, {"en": "4.1%", "hi": "4.1%"}, {"en": "12.9%", "hi": "12.9%"}, {"en": "7.3%", "hi": "7.3%"}]}, {"id": "physics-gravitation_Q297", "difficulty": "olympiad", "question": {"en": "[JEE Adv] A particle is launched at u = 31 m/s at θ = 75° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 31 m/s व θ = 75° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "12.88 m", "hi": "12.88 m"}, {"en": "3.22 m", "hi": "3.22 m"}, {"en": "6.44 m", "hi": "6.44 m"}, {"en": "96.1 m", "hi": "96.1 m"}]}, {"id": "physics-gravitation_Q298", "difficulty": "olympiad", "question": {"en": "[JEE Main] Masses 13 kg and 22 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 13 kg व 22 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "175 N", "hi": "175 N"}, {"en": "130 N", "hi": "130 N"}, {"en": "163.43 N", "hi": "163.43 N"}, {"en": "175.43 N", "hi": "175.43 N"}]}, {"id": "physics-gravitation_Q299", "difficulty": "olympiad", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 13 kg, R = 6 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 13 kg, R = 6 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "117.0 kg·m²", "hi": "117.0 kg·m²"}, {"en": "234.0 kg·m²", "hi": "234.0 kg·m²"}, {"en": "585.0 kg·m²", "hi": "585.0 kg·m²"}, {"en": "702.0 kg·m²", "hi": "702.0 kg·m²"}]}, {"id": "physics-gravitation_Q300", "difficulty": "olympiad", "question": {"en": "[JEE Main] A reversible Carnot engine works between 495 K and 219 K. Its maximum efficiency is:", "hi": "[JEE Main] 495 K व 219 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "55.76%", "hi": "55.76%"}, {"en": "41.82%", "hi": "41.82%"}, {"en": "68.26%", "hi": "68.26%"}, {"en": "44.24%", "hi": "44.24%"}]}], "answerKeys": {"physics-gravitation_Q001": {"correctOption": 3, "explanation": {"en": "v_top = 15 cos60°, R = v_top²/g = 5.63 m.", "hi": "R = (u cos60°)²/g = 5.63 m।"}, "steps": {"en": ["At peak, v = 15 cos60°.", "R = v²/10 = 5.63 m."], "hi": ["शीर्ष पर v = 15 cos60°।", "R = 5.63 m।"]}}, "physics-gravitation_Q002": {"correctOption": 2, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 87.8 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 87.8 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 87.8 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 87.8 N।"]}}, "physics-gravitation_Q003": {"correctOption": 3, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 796.25 kg·m².", "hi": "I = 1.25 MR² = 796.25 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 796.25 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 796.25 kg·m²।"]}}, "physics-gravitation_Q004": {"correctOption": 2, "explanation": {"en": "η = (1 − 244/970)×100% = 74.85%.", "hi": "η = (1 − 244/970)×100% = 74.85%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 74.85%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 74.85%।"]}}, "physics-gravitation_Q005": {"correctOption": 1, "explanation": {"en": "Q = (1/R)√(L/C) = 30.62.", "hi": "Q = (1/R)√(L/C) = 30.62।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 30.62."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 30.62।"]}}, "physics-gravitation_Q006": {"correctOption": 0, "explanation": {"en": "f′ = f·v/(v − v_s) = 725.98 Hz.", "hi": "f′ = 725.98 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 725.98 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 725.98 Hz।"]}}, "physics-gravitation_Q007": {"correctOption": 3, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 1.74 m/s².", "hi": "a_w = 1.74 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 1.74 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 1.74 m/s²।"]}}, "physics-gravitation_Q008": {"correctOption": 1, "explanation": {"en": "ΔZ/Z = 1(2.9%) + 4(3.0%) + 2(0.6%) = 16.1%.", "hi": "ΔZ/Z = 16.1%।"}, "steps": {"en": ["Sum weighted % errors: 1(2.9)+4(3.0)+2(0.6).", "Total = 16.1%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 16.1%।"]}}, "physics-gravitation_Q009": {"correctOption": 1, "explanation": {"en": "v_top = 42 cos60°, R = v_top²/g = 44.1 m.", "hi": "R = (u cos60°)²/g = 44.1 m।"}, "steps": {"en": ["At peak, v = 42 cos60°.", "R = v²/10 = 44.1 m."], "hi": ["शीर्ष पर v = 42 cos60°।", "R = 44.1 m।"]}}, "physics-gravitation_Q010": {"correctOption": 3, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 150.0 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 150.0 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 150.0 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 150.0 N।"]}}, "physics-gravitation_Q011": {"correctOption": 1, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 918.75 kg·m².", "hi": "I = 1.25 MR² = 918.75 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 918.75 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 918.75 kg·m²।"]}}, "physics-gravitation_Q012": {"correctOption": 0, "explanation": {"en": "η = (1 − 235/1081)×100% = 78.26%.", "hi": "η = (1 − 235/1081)×100% = 78.26%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 78.26%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 78.26%।"]}}, "physics-gravitation_Q013": {"correctOption": 0, "explanation": {"en": "Q = (1/R)√(L/C) = 35.71.", "hi": "Q = (1/R)√(L/C) = 35.71।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 35.71."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 35.71।"]}}, "physics-gravitation_Q014": {"correctOption": 1, "explanation": {"en": "f′ = f·v/(v − v_s) = 484.75 Hz.", "hi": "f′ = 484.75 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 484.75 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 484.75 Hz।"]}}, "physics-gravitation_Q015": {"correctOption": 3, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 1.679 m/s².", "hi": "a_w = 1.679 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 1.679 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 1.679 m/s²।"]}}, "physics-gravitation_Q016": {"correctOption": 2, "explanation": {"en": "ΔZ/Z = 5(2.6%) + 3(1.4%) + 2(1.1%) = 19.4%.", "hi": "ΔZ/Z = 19.4%।"}, "steps": {"en": ["Sum weighted % errors: 5(2.6)+3(1.4)+2(1.1).", "Total = 19.4%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 19.4%।"]}}, "physics-gravitation_Q017": {"correctOption": 1, "explanation": {"en": "v_top = 60 cos75°, R = v_top²/g = 24.12 m.", "hi": "R = (u cos75°)²/g = 24.12 m।"}, "steps": {"en": ["At peak, v = 60 cos75°.", "R = v²/10 = 24.12 m."], "hi": ["शीर्ष पर v = 60 cos75°।", "R = 24.12 m।"]}}, "physics-gravitation_Q018": {"correctOption": 3, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 166.11 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 166.11 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 166.11 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 166.11 N।"]}}, "physics-gravitation_Q019": {"correctOption": 2, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 100.0 kg·m².", "hi": "I = 1.25 MR² = 100.0 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 100.0 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 100.0 kg·m²।"]}}, "physics-gravitation_Q020": {"correctOption": 2, "explanation": {"en": "η = (1 − 282/1022)×100% = 72.41%.", "hi": "η = (1 − 282/1022)×100% = 72.41%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 72.41%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 72.41%।"]}}, "physics-gravitation_Q021": {"correctOption": 1, "explanation": {"en": "Q = (1/R)√(L/C) = 9.94.", "hi": "Q = (1/R)√(L/C) = 9.94।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 9.94."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 9.94।"]}}, "physics-gravitation_Q022": {"correctOption": 2, "explanation": {"en": "f′ = f·v/(v − v_s) = 1136.95 Hz.", "hi": "f′ = 1136.95 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 1136.95 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 1136.95 Hz।"]}}, "physics-gravitation_Q023": {"correctOption": 0, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 0.525 m/s².", "hi": "a_w = 0.525 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 0.525 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 0.525 m/s²।"]}}, "physics-gravitation_Q024": {"correctOption": 2, "explanation": {"en": "ΔZ/Z = 5(1.5%) + 3(3.5%) + 2(1.0%) = 20.0%.", "hi": "ΔZ/Z = 20.0%।"}, "steps": {"en": ["Sum weighted % errors: 5(1.5)+3(3.5)+2(1.0).", "Total = 20.0%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 20.0%।"]}}, "physics-gravitation_Q025": {"correctOption": 2, "explanation": {"en": "v_top = 46 cos60°, R = v_top²/g = 52.9 m.", "hi": "R = (u cos60°)²/g = 52.9 m।"}, "steps": {"en": ["At peak, v = 46 cos60°.", "R = v²/10 = 52.9 m."], "hi": ["शीर्ष पर v = 46 cos60°।", "R = 52.9 m।"]}}, "physics-gravitation_Q026": {"correctOption": 1, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 210.0 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 210.0 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 210.0 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 210.0 N।"]}}, "physics-gravitation_Q027": {"correctOption": 3, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 40.0 kg·m².", "hi": "I = 1.25 MR² = 40.0 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 40.0 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 40.0 kg·m²।"]}}, "physics-gravitation_Q028": {"correctOption": 3, "explanation": {"en": "η = (1 − 229/1170)×100% = 80.43%.", "hi": "η = (1 − 229/1170)×100% = 80.43%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 80.43%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 80.43%।"]}}, "physics-gravitation_Q029": {"correctOption": 2, "explanation": {"en": "Q = (1/R)√(L/C) = 29.83.", "hi": "Q = (1/R)√(L/C) = 29.83।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 29.83."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 29.83।"]}}, "physics-gravitation_Q030": {"correctOption": 1, "explanation": {"en": "f′ = f·v/(v − v_s) = 309.19 Hz.", "hi": "f′ = 309.19 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 309.19 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 309.19 Hz।"]}}, "physics-gravitation_Q031": {"correctOption": 2, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 1.925 m/s².", "hi": "a_w = 1.925 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 1.925 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 1.925 m/s²।"]}}, "physics-gravitation_Q032": {"correctOption": 3, "explanation": {"en": "ΔZ/Z = 2(2.9%) + 4(2.8%) + 2(0.4%) = 17.8%.", "hi": "ΔZ/Z = 17.8%।"}, "steps": {"en": ["Sum weighted % errors: 2(2.9)+4(2.8)+2(0.4).", "Total = 17.8%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 17.8%।"]}}, "physics-gravitation_Q033": {"correctOption": 3, "explanation": {"en": "v_top = 20 cos53°, R = v_top²/g = 14.49 m.", "hi": "R = (u cos53°)²/g = 14.49 m।"}, "steps": {"en": ["At peak, v = 20 cos53°.", "R = v²/10 = 14.49 m."], "hi": ["शीर्ष पर v = 20 cos53°।", "R = 14.49 m।"]}}, "physics-gravitation_Q034": {"correctOption": 1, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 101.05 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 101.05 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 101.05 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 101.05 N।"]}}, "physics-gravitation_Q035": {"correctOption": 2, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 160.0 kg·m².", "hi": "I = 1.25 MR² = 160.0 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 160.0 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 160.0 kg·m²।"]}}, "physics-gravitation_Q036": {"correctOption": 2, "explanation": {"en": "η = (1 − 261/1172)×100% = 77.73%.", "hi": "η = (1 − 261/1172)×100% = 77.73%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 77.73%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 77.73%।"]}}, "physics-gravitation_Q037": {"correctOption": 0, "explanation": {"en": "Q = (1/R)√(L/C) = 26.32.", "hi": "Q = (1/R)√(L/C) = 26.32।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 26.32."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 26.32।"]}}, "physics-gravitation_Q038": {"correctOption": 0, "explanation": {"en": "f′ = f·v/(v − v_s) = 958.38 Hz.", "hi": "f′ = 958.38 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 958.38 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 958.38 Hz।"]}}, "physics-gravitation_Q039": {"correctOption": 3, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 0.896 m/s².", "hi": "a_w = 0.896 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 0.896 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 0.896 m/s²।"]}}, "physics-gravitation_Q040": {"correctOption": 3, "explanation": {"en": "ΔZ/Z = 5(1.3%) + 2(2.7%) + 4(2.5%) = 21.9%.", "hi": "ΔZ/Z = 21.9%।"}, "steps": {"en": ["Sum weighted % errors: 5(1.3)+2(2.7)+4(2.5).", "Total = 21.9%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 21.9%।"]}}, "physics-gravitation_Q041": {"correctOption": 0, "explanation": {"en": "v_top = 41 cos45°, R = v_top²/g = 84.05 m.", "hi": "R = (u cos45°)²/g = 84.05 m।"}, "steps": {"en": ["At peak, v = 41 cos45°.", "R = v²/10 = 84.05 m."], "hi": ["शीर्ष पर v = 41 cos45°।", "R = 84.05 m।"]}}, "physics-gravitation_Q042": {"correctOption": 2, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 71.11 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 71.11 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 71.11 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 71.11 N।"]}}, "physics-gravitation_Q043": {"correctOption": 1, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 160.0 kg·m².", "hi": "I = 1.25 MR² = 160.0 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 160.0 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 160.0 kg·m²।"]}}, "physics-gravitation_Q044": {"correctOption": 2, "explanation": {"en": "η = (1 − 292/1162)×100% = 74.87%.", "hi": "η = (1 − 292/1162)×100% = 74.87%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 74.87%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 74.87%।"]}}, "physics-gravitation_Q045": {"correctOption": 2, "explanation": {"en": "Q = (1/R)√(L/C) = 101.64.", "hi": "Q = (1/R)√(L/C) = 101.64।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 101.64."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 101.64।"]}}, "physics-gravitation_Q046": {"correctOption": 0, "explanation": {"en": "f′ = f·v/(v − v_s) = 1158.33 Hz.", "hi": "f′ = 1158.33 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 1158.33 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 1158.33 Hz।"]}}, "physics-gravitation_Q047": {"correctOption": 3, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 1.036 m/s².", "hi": "a_w = 1.036 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 1.036 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 1.036 m/s²।"]}}, "physics-gravitation_Q048": {"correctOption": 3, "explanation": {"en": "ΔZ/Z = 4(2.6%) + 4(2.6%) + 2(1.9%) = 24.6%.", "hi": "ΔZ/Z = 24.6%।"}, "steps": {"en": ["Sum weighted % errors: 4(2.6)+4(2.6)+2(1.9).", "Total = 24.6%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 24.6%।"]}}, "physics-gravitation_Q049": {"correctOption": 1, "explanation": {"en": "v_top = 53 cos45°, R = v_top²/g = 140.45 m.", "hi": "R = (u cos45°)²/g = 140.45 m।"}, "steps": {"en": ["At peak, v = 53 cos45°.", "R = v²/10 = 140.45 m."], "hi": ["शीर्ष पर v = 53 cos45°।", "R = 140.45 m।"]}}, "physics-gravitation_Q050": {"correctOption": 2, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 201.6 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 201.6 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 201.6 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 201.6 N।"]}}, "physics-gravitation_Q051": {"correctOption": 2, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 120.0 kg·m².", "hi": "I = 1.25 MR² = 120.0 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 120.0 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 120.0 kg·m²।"]}}, "physics-gravitation_Q052": {"correctOption": 1, "explanation": {"en": "η = (1 − 364/980)×100% = 62.86%.", "hi": "η = (1 − 364/980)×100% = 62.86%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 62.86%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 62.86%।"]}}, "physics-gravitation_Q053": {"correctOption": 3, "explanation": {"en": "Q = (1/R)√(L/C) = 21.76.", "hi": "Q = (1/R)√(L/C) = 21.76।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 21.76."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 21.76।"]}}, "physics-gravitation_Q054": {"correctOption": 1, "explanation": {"en": "f′ = f·v/(v − v_s) = 863.28 Hz.", "hi": "f′ = 863.28 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 863.28 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 863.28 Hz।"]}}, "physics-gravitation_Q055": {"correctOption": 0, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 1.575 m/s².", "hi": "a_w = 1.575 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 1.575 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 1.575 m/s²।"]}}, "physics-gravitation_Q056": {"correctOption": 2, "explanation": {"en": "ΔZ/Z = 2(0.7%) + 2(3.5%) + 3(1.5%) = 12.9%.", "hi": "ΔZ/Z = 12.9%।"}, "steps": {"en": ["Sum weighted % errors: 2(0.7)+2(3.5)+3(1.5).", "Total = 12.9%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 12.9%।"]}}, "physics-gravitation_Q057": {"correctOption": 3, "explanation": {"en": "v_top = 50 cos75°, R = v_top²/g = 16.75 m.", "hi": "R = (u cos75°)²/g = 16.75 m।"}, "steps": {"en": ["At peak, v = 50 cos75°.", "R = v²/10 = 16.75 m."], "hi": ["शीर्ष पर v = 50 cos75°।", "R = 16.75 m।"]}}, "physics-gravitation_Q058": {"correctOption": 3, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 66.09 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 66.09 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 66.09 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 66.09 N।"]}}, "physics-gravitation_Q059": {"correctOption": 2, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 540.0 kg·m².", "hi": "I = 1.25 MR² = 540.0 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 540.0 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 540.0 kg·m²।"]}}, "physics-gravitation_Q060": {"correctOption": 1, "explanation": {"en": "η = (1 − 328/465)×100% = 29.46%.", "hi": "η = (1 − 328/465)×100% = 29.46%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 29.46%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 29.46%।"]}}, "physics-gravitation_Q061": {"correctOption": 3, "explanation": {"en": "Q = (1/R)√(L/C) = 31.25.", "hi": "Q = (1/R)√(L/C) = 31.25।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 31.25."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 31.25।"]}}, "physics-gravitation_Q062": {"correctOption": 3, "explanation": {"en": "f′ = f·v/(v − v_s) = 504.21 Hz.", "hi": "f′ = 504.21 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 504.21 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 504.21 Hz।"]}}, "physics-gravitation_Q063": {"correctOption": 1, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 0.912 m/s².", "hi": "a_w = 0.912 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 0.912 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 0.912 m/s²।"]}}, "physics-gravitation_Q064": {"correctOption": 2, "explanation": {"en": "ΔZ/Z = 5(0.6%) + 2(0.3%) + 1(1.3%) = 4.9%.", "hi": "ΔZ/Z = 4.9%।"}, "steps": {"en": ["Sum weighted % errors: 5(0.6)+2(0.3)+1(1.3).", "Total = 4.9%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 4.9%।"]}}, "physics-gravitation_Q065": {"correctOption": 3, "explanation": {"en": "v_top = 62 cos60°, R = v_top²/g = 96.1 m.", "hi": "R = (u cos60°)²/g = 96.1 m।"}, "steps": {"en": ["At peak, v = 62 cos60°.", "R = v²/10 = 96.1 m."], "hi": ["शीर्ष पर v = 62 cos60°।", "R = 96.1 m।"]}}, "physics-gravitation_Q066": {"correctOption": 2, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 102.86 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 102.86 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 102.86 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 102.86 N।"]}}, "physics-gravitation_Q067": {"correctOption": 3, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 593.75 kg·m².", "hi": "I = 1.25 MR² = 593.75 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 593.75 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 593.75 kg·m²।"]}}, "physics-gravitation_Q068": {"correctOption": 3, "explanation": {"en": "η = (1 − 279/671)×100% = 58.42%.", "hi": "η = (1 − 279/671)×100% = 58.42%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 58.42%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 58.42%।"]}}, "physics-gravitation_Q069": {"correctOption": 0, "explanation": {"en": "Q = (1/R)√(L/C) = 7.86.", "hi": "Q = (1/R)√(L/C) = 7.86।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 7.86."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 7.86।"]}}, "physics-gravitation_Q070": {"correctOption": 3, "explanation": {"en": "f′ = f·v/(v − v_s) = 572.42 Hz.", "hi": "f′ = 572.42 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 572.42 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 572.42 Hz।"]}}, "physics-gravitation_Q071": {"correctOption": 1, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 0.673 m/s².", "hi": "a_w = 0.673 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 0.673 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 0.673 m/s²।"]}}, "physics-gravitation_Q072": {"correctOption": 1, "explanation": {"en": "ΔZ/Z = 2(0.3%) + 4(3.5%) + 2(2.8%) = 20.2%.", "hi": "ΔZ/Z = 20.2%।"}, "steps": {"en": ["Sum weighted % errors: 2(0.3)+4(3.5)+2(2.8).", "Total = 20.2%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 20.2%।"]}}, "physics-gravitation_Q073": {"correctOption": 3, "explanation": {"en": "v_top = 18 cos53°, R = v_top²/g = 11.73 m.", "hi": "R = (u cos53°)²/g = 11.73 m।"}, "steps": {"en": ["At peak, v = 18 cos53°.", "R = v²/10 = 11.73 m."], "hi": ["शीर्ष पर v = 18 cos53°।", "R = 11.73 m।"]}}, "physics-gravitation_Q074": {"correctOption": 0, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 157.58 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 157.58 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 157.58 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 157.58 N।"]}}, "physics-gravitation_Q075": {"correctOption": 3, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 56.25 kg·m².", "hi": "I = 1.25 MR² = 56.25 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 56.25 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 56.25 kg·m²।"]}}, "physics-gravitation_Q076": {"correctOption": 2, "explanation": {"en": "η = (1 − 213/1005)×100% = 78.81%.", "hi": "η = (1 − 213/1005)×100% = 78.81%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 78.81%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 78.81%।"]}}, "physics-gravitation_Q077": {"correctOption": 1, "explanation": {"en": "Q = (1/R)√(L/C) = 23.18.", "hi": "Q = (1/R)√(L/C) = 23.18।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 23.18."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 23.18।"]}}, "physics-gravitation_Q078": {"correctOption": 0, "explanation": {"en": "f′ = f·v/(v − v_s) = 424.04 Hz.", "hi": "f′ = 424.04 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 424.04 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 424.04 Hz।"]}}, "physics-gravitation_Q079": {"correctOption": 0, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 2.248 m/s².", "hi": "a_w = 2.248 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 2.248 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 2.248 m/s²।"]}}, "physics-gravitation_Q080": {"correctOption": 1, "explanation": {"en": "ΔZ/Z = 6(3.2%) + 1(0.3%) + 3(0.3%) = 20.4%.", "hi": "ΔZ/Z = 20.4%।"}, "steps": {"en": ["Sum weighted % errors: 6(3.2)+1(0.3)+3(0.3).", "Total = 20.4%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 20.4%।"]}}, "physics-gravitation_Q081": {"correctOption": 0, "explanation": {"en": "v_top = 58 cos60°, R = v_top²/g = 84.1 m.", "hi": "R = (u cos60°)²/g = 84.1 m।"}, "steps": {"en": ["At peak, v = 58 cos60°.", "R = v²/10 = 84.1 m."], "hi": ["शीर्ष पर v = 58 cos60°।", "R = 84.1 m।"]}}, "physics-gravitation_Q082": {"correctOption": 1, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 73.33 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 73.33 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 73.33 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 73.33 N।"]}}, "physics-gravitation_Q083": {"correctOption": 2, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 468.75 kg·m².", "hi": "I = 1.25 MR² = 468.75 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 468.75 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 468.75 kg·m²।"]}}, "physics-gravitation_Q084": {"correctOption": 0, "explanation": {"en": "η = (1 − 331/1157)×100% = 71.39%.", "hi": "η = (1 − 331/1157)×100% = 71.39%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 71.39%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 71.39%।"]}}, "physics-gravitation_Q085": {"correctOption": 3, "explanation": {"en": "Q = (1/R)√(L/C) = 6.67.", "hi": "Q = (1/R)√(L/C) = 6.67।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 6.67."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 6.67।"]}}, "physics-gravitation_Q086": {"correctOption": 1, "explanation": {"en": "f′ = f·v/(v − v_s) = 488.75 Hz.", "hi": "f′ = 488.75 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 488.75 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 488.75 Hz।"]}}, "physics-gravitation_Q087": {"correctOption": 1, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 2.0 m/s².", "hi": "a_w = 2.0 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 2.0 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 2.0 m/s²।"]}}, "physics-gravitation_Q088": {"correctOption": 0, "explanation": {"en": "ΔZ/Z = 1(3.1%) + 4(0.4%) + 3(1.2%) = 8.3%.", "hi": "ΔZ/Z = 8.3%।"}, "steps": {"en": ["Sum weighted % errors: 1(3.1)+4(0.4)+3(1.2).", "Total = 8.3%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 8.3%।"]}}, "physics-gravitation_Q089": {"correctOption": 0, "explanation": {"en": "v_top = 10 cos37°, R = v_top²/g = 6.38 m.", "hi": "R = (u cos37°)²/g = 6.38 m।"}, "steps": {"en": ["At peak, v = 10 cos37°.", "R = v²/10 = 6.38 m."], "hi": ["शीर्ष पर v = 10 cos37°।", "R = 6.38 m।"]}}, "physics-gravitation_Q090": {"correctOption": 0, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 211.76 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 211.76 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 211.76 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 211.76 N।"]}}, "physics-gravitation_Q091": {"correctOption": 1, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 135.0 kg·m².", "hi": "I = 1.25 MR² = 135.0 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 135.0 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 135.0 kg·m²।"]}}, "physics-gravitation_Q092": {"correctOption": 1, "explanation": {"en": "η = (1 − 311/1003)×100% = 68.99%.", "hi": "η = (1 − 311/1003)×100% = 68.99%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 68.99%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 68.99%।"]}}, "physics-gravitation_Q093": {"correctOption": 2, "explanation": {"en": "Q = (1/R)√(L/C) = 13.75.", "hi": "Q = (1/R)√(L/C) = 13.75।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 13.75."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 13.75।"]}}, "physics-gravitation_Q094": {"correctOption": 0, "explanation": {"en": "f′ = f·v/(v − v_s) = 530.84 Hz.", "hi": "f′ = 530.84 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 530.84 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 530.84 Hz।"]}}, "physics-gravitation_Q095": {"correctOption": 1, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 1.155 m/s².", "hi": "a_w = 1.155 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 1.155 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 1.155 m/s²।"]}}, "physics-gravitation_Q096": {"correctOption": 1, "explanation": {"en": "ΔZ/Z = 1(0.5%) + 4(2.5%) + 3(1.9%) = 16.2%.", "hi": "ΔZ/Z = 16.2%।"}, "steps": {"en": ["Sum weighted % errors: 1(0.5)+4(2.5)+3(1.9).", "Total = 16.2%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 16.2%।"]}}, "physics-gravitation_Q097": {"correctOption": 2, "explanation": {"en": "v_top = 12 cos75°, R = v_top²/g = 0.96 m.", "hi": "R = (u cos75°)²/g = 0.96 m।"}, "steps": {"en": ["At peak, v = 12 cos75°.", "R = v²/10 = 0.96 m."], "hi": ["शीर्ष पर v = 12 cos75°।", "R = 0.96 m।"]}}, "physics-gravitation_Q098": {"correctOption": 3, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 186.67 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 186.67 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 186.67 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 186.67 N।"]}}, "physics-gravitation_Q099": {"correctOption": 0, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 360.0 kg·m².", "hi": "I = 1.25 MR² = 360.0 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 360.0 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 360.0 kg·m²।"]}}, "physics-gravitation_Q100": {"correctOption": 1, "explanation": {"en": "η = (1 − 367/1200)×100% = 69.42%.", "hi": "η = (1 − 367/1200)×100% = 69.42%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 69.42%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 69.42%।"]}}, "physics-gravitation_Q101": {"correctOption": 2, "explanation": {"en": "Q = (1/R)√(L/C) = 22.73.", "hi": "Q = (1/R)√(L/C) = 22.73।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 22.73."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 22.73।"]}}, "physics-gravitation_Q102": {"correctOption": 2, "explanation": {"en": "f′ = f·v/(v − v_s) = 886.73 Hz.", "hi": "f′ = 886.73 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 886.73 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 886.73 Hz।"]}}, "physics-gravitation_Q103": {"correctOption": 2, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 1.843 m/s².", "hi": "a_w = 1.843 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 1.843 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 1.843 m/s²।"]}}, "physics-gravitation_Q104": {"correctOption": 3, "explanation": {"en": "ΔZ/Z = 4(0.4%) + 2(3.1%) + 2(3.3%) = 14.4%.", "hi": "ΔZ/Z = 14.4%।"}, "steps": {"en": ["Sum weighted % errors: 4(0.4)+2(3.1)+2(3.3).", "Total = 14.4%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 14.4%।"]}}, "physics-gravitation_Q105": {"correctOption": 2, "explanation": {"en": "v_top = 47 cos53°, R = v_top²/g = 80.01 m.", "hi": "R = (u cos53°)²/g = 80.01 m।"}, "steps": {"en": ["At peak, v = 47 cos53°.", "R = v²/10 = 80.01 m."], "hi": ["शीर्ष पर v = 47 cos53°।", "R = 80.01 m।"]}}, "physics-gravitation_Q106": {"correctOption": 2, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 240.0 kg·m².", "hi": "I = 1.25 MR² = 240.0 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 240.0 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 240.0 kg·m²।"]}}, "physics-gravitation_Q107": {"correctOption": 1, "explanation": {"en": "η = (1 − 268/1021)×100% = 73.75%.", "hi": "η = (1 − 268/1021)×100% = 73.75%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 73.75%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 73.75%।"]}}, "physics-gravitation_Q108": {"correctOption": 1, "explanation": {"en": "Q = (1/R)√(L/C) = 54.39.", "hi": "Q = (1/R)√(L/C) = 54.39।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 54.39."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 54.39।"]}}, "physics-gravitation_Q109": {"correctOption": 3, "explanation": {"en": "f′ = f·v/(v − v_s) = 368.69 Hz.", "hi": "f′ = 368.69 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 368.69 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 368.69 Hz।"]}}, "physics-gravitation_Q110": {"correctOption": 2, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 2.615 m/s².", "hi": "a_w = 2.615 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 2.615 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 2.615 m/s²।"]}}, "physics-gravitation_Q111": {"correctOption": 0, "explanation": {"en": "ΔZ/Z = 3(2.0%) + 1(2.9%) + 3(2.2%) = 15.5%.", "hi": "ΔZ/Z = 15.5%।"}, "steps": {"en": ["Sum weighted % errors: 3(2.0)+1(2.9)+3(2.2).", "Total = 15.5%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 15.5%।"]}}, "physics-gravitation_Q112": {"correctOption": 1, "explanation": {"en": "v_top = 62 cos30°, R = v_top²/g = 288.3 m.", "hi": "R = (u cos30°)²/g = 288.3 m।"}, "steps": {"en": ["At peak, v = 62 cos30°.", "R = v²/10 = 288.3 m."], "hi": ["शीर्ष पर v = 62 cos30°।", "R = 288.3 m।"]}}, "physics-gravitation_Q113": {"correctOption": 3, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 112.59 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 112.59 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 112.59 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 112.59 N।"]}}, "physics-gravitation_Q114": {"correctOption": 3, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 781.25 kg·m².", "hi": "I = 1.25 MR² = 781.25 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 781.25 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 781.25 kg·m²।"]}}, "physics-gravitation_Q115": {"correctOption": 1, "explanation": {"en": "η = (1 − 405/517)×100% = 21.66%.", "hi": "η = (1 − 405/517)×100% = 21.66%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 21.66%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 21.66%।"]}}, "physics-gravitation_Q116": {"correctOption": 3, "explanation": {"en": "Q = (1/R)√(L/C) = 489.9.", "hi": "Q = (1/R)√(L/C) = 489.9।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 489.9."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 489.9।"]}}, "physics-gravitation_Q117": {"correctOption": 0, "explanation": {"en": "f′ = f·v/(v − v_s) = 755.68 Hz.", "hi": "f′ = 755.68 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 755.68 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 755.68 Hz।"]}}, "physics-gravitation_Q118": {"correctOption": 3, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 1.676 m/s².", "hi": "a_w = 1.676 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 1.676 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 1.676 m/s²।"]}}, "physics-gravitation_Q119": {"correctOption": 2, "explanation": {"en": "ΔZ/Z = 6(2.4%) + 4(1.2%) + 4(2.9%) = 30.8%.", "hi": "ΔZ/Z = 30.8%।"}, "steps": {"en": ["Sum weighted % errors: 6(2.4)+4(1.2)+4(2.9).", "Total = 30.8%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 30.8%।"]}}, "physics-gravitation_Q120": {"correctOption": 1, "explanation": {"en": "v_top = 64 cos37°, R = v_top²/g = 261.25 m.", "hi": "R = (u cos37°)²/g = 261.25 m।"}, "steps": {"en": ["At peak, v = 64 cos37°.", "R = v²/10 = 261.25 m."], "hi": ["शीर्ष पर v = 64 cos37°।", "R = 261.25 m।"]}}, "physics-gravitation_Q121": {"correctOption": 0, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 143.18 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 143.18 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 143.18 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 143.18 N।"]}}, "physics-gravitation_Q122": {"correctOption": 1, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 236.25 kg·m².", "hi": "I = 1.25 MR² = 236.25 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 236.25 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 236.25 kg·m²।"]}}, "physics-gravitation_Q123": {"correctOption": 1, "explanation": {"en": "η = (1 − 374/597)×100% = 37.35%.", "hi": "η = (1 − 374/597)×100% = 37.35%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 37.35%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 37.35%।"]}}, "physics-gravitation_Q124": {"correctOption": 2, "explanation": {"en": "Q = (1/R)√(L/C) = 57.74.", "hi": "Q = (1/R)√(L/C) = 57.74।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 57.74."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 57.74।"]}}, "physics-gravitation_Q125": {"correctOption": 2, "explanation": {"en": "f′ = f·v/(v − v_s) = 975.6 Hz.", "hi": "f′ = 975.6 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 975.6 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 975.6 Hz।"]}}, "physics-gravitation_Q126": {"correctOption": 1, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 1.925 m/s².", "hi": "a_w = 1.925 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 1.925 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 1.925 m/s²।"]}}, "physics-gravitation_Q127": {"correctOption": 2, "explanation": {"en": "ΔZ/Z = 4(2.7%) + 3(2.3%) + 3(0.5%) = 19.2%.", "hi": "ΔZ/Z = 19.2%।"}, "steps": {"en": ["Sum weighted % errors: 4(2.7)+3(2.3)+3(0.5).", "Total = 19.2%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 19.2%।"]}}, "physics-gravitation_Q128": {"correctOption": 0, "explanation": {"en": "v_top = 37 cos45°, R = v_top²/g = 68.45 m.", "hi": "R = (u cos45°)²/g = 68.45 m।"}, "steps": {"en": ["At peak, v = 37 cos45°.", "R = v²/10 = 68.45 m."], "hi": ["शीर्ष पर v = 37 cos45°।", "R = 68.45 m।"]}}, "physics-gravitation_Q129": {"correctOption": 0, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 161.21 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 161.21 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 161.21 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 161.21 N।"]}}, "physics-gravitation_Q130": {"correctOption": 3, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 260.0 kg·m².", "hi": "I = 1.25 MR² = 260.0 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 260.0 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 260.0 kg·m²।"]}}, "physics-gravitation_Q131": {"correctOption": 2, "explanation": {"en": "η = (1 − 336/960)×100% = 65.0%.", "hi": "η = (1 − 336/960)×100% = 65.0%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 65.0%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 65.0%।"]}}, "physics-gravitation_Q132": {"correctOption": 3, "explanation": {"en": "Q = (1/R)√(L/C) = 9.19.", "hi": "Q = (1/R)√(L/C) = 9.19।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 9.19."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 9.19।"]}}, "physics-gravitation_Q133": {"correctOption": 0, "explanation": {"en": "f′ = f·v/(v − v_s) = 1052.94 Hz.", "hi": "f′ = 1052.94 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 1052.94 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 1052.94 Hz।"]}}, "physics-gravitation_Q134": {"correctOption": 0, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 2.0 m/s².", "hi": "a_w = 2.0 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 2.0 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 2.0 m/s²।"]}}, "physics-gravitation_Q135": {"correctOption": 1, "explanation": {"en": "ΔZ/Z = 1(3.1%) + 2(2.9%) + 4(2.0%) = 16.9%.", "hi": "ΔZ/Z = 16.9%।"}, "steps": {"en": ["Sum weighted % errors: 1(3.1)+2(2.9)+4(2.0).", "Total = 16.9%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 16.9%।"]}}, "physics-gravitation_Q136": {"correctOption": 2, "explanation": {"en": "v_top = 18 cos15°, R = v_top²/g = 30.23 m.", "hi": "R = (u cos15°)²/g = 30.23 m।"}, "steps": {"en": ["At peak, v = 18 cos15°.", "R = v²/10 = 30.23 m."], "hi": ["शीर्ष पर v = 18 cos15°।", "R = 30.23 m।"]}}, "physics-gravitation_Q137": {"correctOption": 1, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 159.18 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 159.18 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 159.18 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 159.18 N।"]}}, "physics-gravitation_Q138": {"correctOption": 1, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 1260.0 kg·m².", "hi": "I = 1.25 MR² = 1260.0 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 1260.0 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 1260.0 kg·m²।"]}}, "physics-gravitation_Q139": {"correctOption": 1, "explanation": {"en": "η = (1 − 238/579)×100% = 58.89%.", "hi": "η = (1 − 238/579)×100% = 58.89%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 58.89%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 58.89%।"]}}, "physics-gravitation_Q140": {"correctOption": 2, "explanation": {"en": "Q = (1/R)√(L/C) = 81.65.", "hi": "Q = (1/R)√(L/C) = 81.65।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 81.65."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 81.65।"]}}, "physics-gravitation_Q141": {"correctOption": 2, "explanation": {"en": "f′ = f·v/(v − v_s) = 880.75 Hz.", "hi": "f′ = 880.75 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 880.75 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 880.75 Hz।"]}}, "physics-gravitation_Q142": {"correctOption": 3, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 2.381 m/s².", "hi": "a_w = 2.381 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 2.381 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 2.381 m/s²।"]}}, "physics-gravitation_Q143": {"correctOption": 2, "explanation": {"en": "ΔZ/Z = 4(0.8%) + 2(2.0%) + 3(1.0%) = 10.2%.", "hi": "ΔZ/Z = 10.2%।"}, "steps": {"en": ["Sum weighted % errors: 4(0.8)+2(2.0)+3(1.0).", "Total = 10.2%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 10.2%।"]}}, "physics-gravitation_Q144": {"correctOption": 2, "explanation": {"en": "v_top = 26 cos15°, R = v_top²/g = 63.07 m.", "hi": "R = (u cos15°)²/g = 63.07 m।"}, "steps": {"en": ["At peak, v = 26 cos15°.", "R = v²/10 = 63.07 m."], "hi": ["शीर्ष पर v = 26 cos15°।", "R = 63.07 m।"]}}, "physics-gravitation_Q145": {"correctOption": 0, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 167.65 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 167.65 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 167.65 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 167.65 N।"]}}, "physics-gravitation_Q146": {"correctOption": 2, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 1920.0 kg·m².", "hi": "I = 1.25 MR² = 1920.0 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 1920.0 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 1920.0 kg·m²।"]}}, "physics-gravitation_Q147": {"correctOption": 2, "explanation": {"en": "η = (1 − 357/1124)×100% = 68.24%.", "hi": "η = (1 − 357/1124)×100% = 68.24%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 68.24%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 68.24%।"]}}, "physics-gravitation_Q148": {"correctOption": 0, "explanation": {"en": "Q = (1/R)√(L/C) = 52.7.", "hi": "Q = (1/R)√(L/C) = 52.7।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 52.7."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 52.7।"]}}, "physics-gravitation_Q149": {"correctOption": 3, "explanation": {"en": "f′ = f·v/(v − v_s) = 620.47 Hz.", "hi": "f′ = 620.47 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 620.47 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 620.47 Hz।"]}}, "physics-gravitation_Q150": {"correctOption": 3, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 1.25 m/s².", "hi": "a_w = 1.25 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 1.25 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 1.25 m/s²।"]}}, "physics-gravitation_Q151": {"correctOption": 0, "explanation": {"en": "ΔZ/Z = 3(1.5%) + 4(2.1%) + 3(3.3%) = 22.8%.", "hi": "ΔZ/Z = 22.8%।"}, "steps": {"en": ["Sum weighted % errors: 3(1.5)+4(2.1)+3(3.3).", "Total = 22.8%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 22.8%।"]}}, "physics-gravitation_Q152": {"correctOption": 1, "explanation": {"en": "v_top = 25 cos30°, R = v_top²/g = 46.88 m.", "hi": "R = (u cos30°)²/g = 46.88 m।"}, "steps": {"en": ["At peak, v = 25 cos30°.", "R = v²/10 = 46.88 m."], "hi": ["शीर्ष पर v = 25 cos30°।", "R = 46.88 m।"]}}, "physics-gravitation_Q153": {"correctOption": 1, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 193.73 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 193.73 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 193.73 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 193.73 N।"]}}, "physics-gravitation_Q154": {"correctOption": 0, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 1102.5 kg·m².", "hi": "I = 1.25 MR² = 1102.5 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 1102.5 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 1102.5 kg·m²।"]}}, "physics-gravitation_Q155": {"correctOption": 0, "explanation": {"en": "η = (1 − 300/1009)×100% = 70.27%.", "hi": "η = (1 − 300/1009)×100% = 70.27%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 70.27%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 70.27%।"]}}, "physics-gravitation_Q156": {"correctOption": 3, "explanation": {"en": "Q = (1/R)√(L/C) = 28.67.", "hi": "Q = (1/R)√(L/C) = 28.67।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 28.67."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 28.67।"]}}, "physics-gravitation_Q157": {"correctOption": 2, "explanation": {"en": "f′ = f·v/(v − v_s) = 705.33 Hz.", "hi": "f′ = 705.33 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 705.33 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 705.33 Hz।"]}}, "physics-gravitation_Q158": {"correctOption": 0, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 0.799 m/s².", "hi": "a_w = 0.799 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 0.799 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 0.799 m/s²।"]}}, "physics-gravitation_Q159": {"correctOption": 1, "explanation": {"en": "ΔZ/Z = 1(2.8%) + 4(0.5%) + 2(0.5%) = 5.8%.", "hi": "ΔZ/Z = 5.8%।"}, "steps": {"en": ["Sum weighted % errors: 1(2.8)+4(0.5)+2(0.5).", "Total = 5.8%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 5.8%।"]}}, "physics-gravitation_Q160": {"correctOption": 2, "explanation": {"en": "v_top = 65 cos37°, R = v_top²/g = 269.48 m.", "hi": "R = (u cos37°)²/g = 269.48 m।"}, "steps": {"en": ["At peak, v = 65 cos37°.", "R = v²/10 = 269.48 m."], "hi": ["शीर्ष पर v = 65 cos37°।", "R = 269.48 m।"]}}, "physics-gravitation_Q161": {"correctOption": 1, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 222.41 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 222.41 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 222.41 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 222.41 N।"]}}, "physics-gravitation_Q162": {"correctOption": 3, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 810.0 kg·m².", "hi": "I = 1.25 MR² = 810.0 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 810.0 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 810.0 kg·m²।"]}}, "physics-gravitation_Q163": {"correctOption": 0, "explanation": {"en": "η = (1 − 354/1144)×100% = 69.06%.", "hi": "η = (1 − 354/1144)×100% = 69.06%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 69.06%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 69.06%।"]}}, "physics-gravitation_Q164": {"correctOption": 3, "explanation": {"en": "Q = (1/R)√(L/C) = 2.82.", "hi": "Q = (1/R)√(L/C) = 2.82।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 2.82."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 2.82।"]}}, "physics-gravitation_Q165": {"correctOption": 2, "explanation": {"en": "f′ = f·v/(v − v_s) = 362.45 Hz.", "hi": "f′ = 362.45 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 362.45 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 362.45 Hz।"]}}, "physics-gravitation_Q166": {"correctOption": 1, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 0.476 m/s².", "hi": "a_w = 0.476 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 0.476 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 0.476 m/s²।"]}}, "physics-gravitation_Q167": {"correctOption": 0, "explanation": {"en": "ΔZ/Z = 2(0.8%) + 5(1.7%) + 1(1.7%) = 11.8%.", "hi": "ΔZ/Z = 11.8%।"}, "steps": {"en": ["Sum weighted % errors: 2(0.8)+5(1.7)+1(1.7).", "Total = 11.8%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 11.8%।"]}}, "physics-gravitation_Q168": {"correctOption": 3, "explanation": {"en": "v_top = 48 cos15°, R = v_top²/g = 214.97 m.", "hi": "R = (u cos15°)²/g = 214.97 m।"}, "steps": {"en": ["At peak, v = 48 cos15°.", "R = v²/10 = 214.97 m."], "hi": ["शीर्ष पर v = 48 cos15°।", "R = 214.97 m।"]}}, "physics-gravitation_Q169": {"correctOption": 0, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 152.38 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 152.38 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 152.38 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 152.38 N।"]}}, "physics-gravitation_Q170": {"correctOption": 3, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 360.0 kg·m².", "hi": "I = 1.25 MR² = 360.0 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 360.0 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 360.0 kg·m²।"]}}, "physics-gravitation_Q171": {"correctOption": 3, "explanation": {"en": "η = (1 − 367/518)×100% = 29.15%.", "hi": "η = (1 − 367/518)×100% = 29.15%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 29.15%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 29.15%।"]}}, "physics-gravitation_Q172": {"correctOption": 2, "explanation": {"en": "Q = (1/R)√(L/C) = 64.28.", "hi": "Q = (1/R)√(L/C) = 64.28।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 64.28."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 64.28।"]}}, "physics-gravitation_Q173": {"correctOption": 3, "explanation": {"en": "f′ = f·v/(v − v_s) = 778.71 Hz.", "hi": "f′ = 778.71 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 778.71 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 778.71 Hz।"]}}, "physics-gravitation_Q174": {"correctOption": 2, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 0.753 m/s².", "hi": "a_w = 0.753 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 0.753 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 0.753 m/s²।"]}}, "physics-gravitation_Q175": {"correctOption": 3, "explanation": {"en": "ΔZ/Z = 4(2.8%) + 1(2.9%) + 1(3.1%) = 17.2%.", "hi": "ΔZ/Z = 17.2%।"}, "steps": {"en": ["Sum weighted % errors: 4(2.8)+1(2.9)+1(3.1).", "Total = 17.2%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 17.2%।"]}}, "physics-gravitation_Q176": {"correctOption": 3, "explanation": {"en": "v_top = 54 cos15°, R = v_top²/g = 272.07 m.", "hi": "R = (u cos15°)²/g = 272.07 m।"}, "steps": {"en": ["At peak, v = 54 cos15°.", "R = v²/10 = 272.07 m."], "hi": ["शीर्ष पर v = 54 cos15°।", "R = 272.07 m।"]}}, "physics-gravitation_Q177": {"correctOption": 3, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 168.65 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 168.65 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 168.65 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 168.65 N।"]}}, "physics-gravitation_Q178": {"correctOption": 3, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 1041.25 kg·m².", "hi": "I = 1.25 MR² = 1041.25 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 1041.25 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 1041.25 kg·m²।"]}}, "physics-gravitation_Q179": {"correctOption": 0, "explanation": {"en": "η = (1 − 279/1143)×100% = 75.59%.", "hi": "η = (1 − 279/1143)×100% = 75.59%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 75.59%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 75.59%।"]}}, "physics-gravitation_Q180": {"correctOption": 1, "explanation": {"en": "Q = (1/R)√(L/C) = 20.41.", "hi": "Q = (1/R)√(L/C) = 20.41।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 20.41."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 20.41।"]}}, "physics-gravitation_Q181": {"correctOption": 2, "explanation": {"en": "f′ = f·v/(v − v_s) = 435.55 Hz.", "hi": "f′ = 435.55 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 435.55 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 435.55 Hz।"]}}, "physics-gravitation_Q182": {"correctOption": 0, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 0.452 m/s².", "hi": "a_w = 0.452 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 0.452 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 0.452 m/s²।"]}}, "physics-gravitation_Q183": {"correctOption": 0, "explanation": {"en": "ΔZ/Z = 6(2.8%) + 4(1.6%) + 1(3.1%) = 26.3%.", "hi": "ΔZ/Z = 26.3%।"}, "steps": {"en": ["Sum weighted % errors: 6(2.8)+4(1.6)+1(3.1).", "Total = 26.3%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 26.3%।"]}}, "physics-gravitation_Q184": {"correctOption": 1, "explanation": {"en": "v_top = 51 cos53°, R = v_top²/g = 94.2 m.", "hi": "R = (u cos53°)²/g = 94.2 m।"}, "steps": {"en": ["At peak, v = 51 cos53°.", "R = v²/10 = 94.2 m."], "hi": ["शीर्ष पर v = 51 cos53°।", "R = 94.2 m।"]}}, "physics-gravitation_Q185": {"correctOption": 0, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 115.86 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 115.86 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 115.86 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 115.86 N।"]}}, "physics-gravitation_Q186": {"correctOption": 3, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 375.0 kg·m².", "hi": "I = 1.25 MR² = 375.0 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 375.0 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 375.0 kg·m²।"]}}, "physics-gravitation_Q187": {"correctOption": 2, "explanation": {"en": "η = (1 − 301/1018)×100% = 70.43%.", "hi": "η = (1 − 301/1018)×100% = 70.43%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 70.43%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 70.43%।"]}}, "physics-gravitation_Q188": {"correctOption": 3, "explanation": {"en": "Q = (1/R)√(L/C) = 17.01.", "hi": "Q = (1/R)√(L/C) = 17.01।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 17.01."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 17.01।"]}}, "physics-gravitation_Q189": {"correctOption": 3, "explanation": {"en": "f′ = f·v/(v − v_s) = 539.16 Hz.", "hi": "f′ = 539.16 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 539.16 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 539.16 Hz।"]}}, "physics-gravitation_Q190": {"correctOption": 1, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 2.624 m/s².", "hi": "a_w = 2.624 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 2.624 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 2.624 m/s²।"]}}, "physics-gravitation_Q191": {"correctOption": 0, "explanation": {"en": "ΔZ/Z = 4(0.6%) + 4(0.2%) + 4(2.6%) = 13.6%.", "hi": "ΔZ/Z = 13.6%।"}, "steps": {"en": ["Sum weighted % errors: 4(0.6)+4(0.2)+4(2.6).", "Total = 13.6%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 13.6%।"]}}, "physics-gravitation_Q192": {"correctOption": 1, "explanation": {"en": "v_top = 42 cos45°, R = v_top²/g = 88.2 m.", "hi": "R = (u cos45°)²/g = 88.2 m।"}, "steps": {"en": ["At peak, v = 42 cos45°.", "R = v²/10 = 88.2 m."], "hi": ["शीर्ष पर v = 42 cos45°।", "R = 88.2 m।"]}}, "physics-gravitation_Q193": {"correctOption": 2, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 55.81 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 55.81 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 55.81 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 55.81 N।"]}}, "physics-gravitation_Q194": {"correctOption": 1, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 3600.0 kg·m².", "hi": "I = 1.25 MR² = 3600.0 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 3600.0 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 3600.0 kg·m²।"]}}, "physics-gravitation_Q195": {"correctOption": 0, "explanation": {"en": "η = (1 − 262/591)×100% = 55.67%.", "hi": "η = (1 − 262/591)×100% = 55.67%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 55.67%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 55.67%।"]}}, "physics-gravitation_Q196": {"correctOption": 1, "explanation": {"en": "Q = (1/R)√(L/C) = 17.09.", "hi": "Q = (1/R)√(L/C) = 17.09।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 17.09."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 17.09।"]}}, "physics-gravitation_Q197": {"correctOption": 2, "explanation": {"en": "f′ = f·v/(v − v_s) = 599.1 Hz.", "hi": "f′ = 599.1 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 599.1 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 599.1 Hz।"]}}, "physics-gravitation_Q198": {"correctOption": 3, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 0.967 m/s².", "hi": "a_w = 0.967 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 0.967 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 0.967 m/s²।"]}}, "physics-gravitation_Q199": {"correctOption": 3, "explanation": {"en": "ΔZ/Z = 2(2.6%) + 2(0.2%) + 3(3.0%) = 14.6%.", "hi": "ΔZ/Z = 14.6%।"}, "steps": {"en": ["Sum weighted % errors: 2(2.6)+2(0.2)+3(3.0).", "Total = 14.6%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 14.6%।"]}}, "physics-gravitation_Q200": {"correctOption": 3, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 176.84 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 176.84 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 176.84 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 176.84 N।"]}}, "physics-gravitation_Q201": {"correctOption": 0, "explanation": {"en": "η = (1 − 252/857)×100% = 70.6%.", "hi": "η = (1 − 252/857)×100% = 70.6%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 70.6%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 70.6%।"]}}, "physics-gravitation_Q202": {"correctOption": 3, "explanation": {"en": "Q = (1/R)√(L/C) = 10.14.", "hi": "Q = (1/R)√(L/C) = 10.14।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 10.14."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 10.14।"]}}, "physics-gravitation_Q203": {"correctOption": 1, "explanation": {"en": "f′ = f·v/(v − v_s) = 1017.83 Hz.", "hi": "f′ = 1017.83 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 1017.83 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 1017.83 Hz।"]}}, "physics-gravitation_Q204": {"correctOption": 0, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 2.474 m/s².", "hi": "a_w = 2.474 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 2.474 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 2.474 m/s²।"]}}, "physics-gravitation_Q205": {"correctOption": 2, "explanation": {"en": "ΔZ/Z = 3(2.9%) + 5(1.5%) + 1(1.4%) = 17.6%.", "hi": "ΔZ/Z = 17.6%।"}, "steps": {"en": ["Sum weighted % errors: 3(2.9)+5(1.5)+1(1.4).", "Total = 17.6%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 17.6%।"]}}, "physics-gravitation_Q206": {"correctOption": 1, "explanation": {"en": "v_top = 57 cos45°, R = v_top²/g = 162.45 m.", "hi": "R = (u cos45°)²/g = 162.45 m।"}, "steps": {"en": ["At peak, v = 57 cos45°.", "R = v²/10 = 162.45 m."], "hi": ["शीर्ष पर v = 57 cos45°।", "R = 162.45 m।"]}}, "physics-gravitation_Q207": {"correctOption": 2, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 406.25 kg·m².", "hi": "I = 1.25 MR² = 406.25 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 406.25 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 406.25 kg·m²।"]}}, "physics-gravitation_Q208": {"correctOption": 2, "explanation": {"en": "η = (1 − 259/539)×100% = 51.95%.", "hi": "η = (1 − 259/539)×100% = 51.95%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 51.95%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 51.95%।"]}}, "physics-gravitation_Q209": {"correctOption": 3, "explanation": {"en": "Q = (1/R)√(L/C) = 9.07.", "hi": "Q = (1/R)√(L/C) = 9.07।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 9.07."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 9.07।"]}}, "physics-gravitation_Q210": {"correctOption": 0, "explanation": {"en": "f′ = f·v/(v − v_s) = 1016.28 Hz.", "hi": "f′ = 1016.28 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 1016.28 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 1016.28 Hz।"]}}, "physics-gravitation_Q211": {"correctOption": 2, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 1.694 m/s².", "hi": "a_w = 1.694 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 1.694 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 1.694 m/s²।"]}}, "physics-gravitation_Q212": {"correctOption": 1, "explanation": {"en": "ΔZ/Z = 1(2.8%) + 2(2.3%) + 4(2.0%) = 15.4%.", "hi": "ΔZ/Z = 15.4%।"}, "steps": {"en": ["Sum weighted % errors: 1(2.8)+2(2.3)+4(2.0).", "Total = 15.4%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 15.4%।"]}}, "physics-gravitation_Q213": {"correctOption": 3, "explanation": {"en": "v_top = 59 cos30°, R = v_top²/g = 261.08 m.", "hi": "R = (u cos30°)²/g = 261.08 m।"}, "steps": {"en": ["At peak, v = 59 cos30°.", "R = v²/10 = 261.08 m."], "hi": ["शीर्ष पर v = 59 cos30°।", "R = 261.08 m।"]}}, "physics-gravitation_Q214": {"correctOption": 0, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 1663.75 kg·m².", "hi": "I = 1.25 MR² = 1663.75 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 1663.75 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 1663.75 kg·m²।"]}}, "physics-gravitation_Q215": {"correctOption": 0, "explanation": {"en": "η = (1 − 216/917)×100% = 76.44%.", "hi": "η = (1 − 216/917)×100% = 76.44%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 76.44%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 76.44%।"]}}, "physics-gravitation_Q216": {"correctOption": 3, "explanation": {"en": "Q = (1/R)√(L/C) = 127.78.", "hi": "Q = (1/R)√(L/C) = 127.78।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 127.78."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 127.78।"]}}, "physics-gravitation_Q217": {"correctOption": 2, "explanation": {"en": "f′ = f·v/(v − v_s) = 608.22 Hz.", "hi": "f′ = 608.22 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 608.22 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 608.22 Hz।"]}}, "physics-gravitation_Q218": {"correctOption": 0, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 1.587 m/s².", "hi": "a_w = 1.587 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 1.587 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 1.587 m/s²।"]}}, "physics-gravitation_Q219": {"correctOption": 2, "explanation": {"en": "ΔZ/Z = 2(3.0%) + 4(3.4%) + 3(1.8%) = 25.0%.", "hi": "ΔZ/Z = 25.0%।"}, "steps": {"en": ["Sum weighted % errors: 2(3.0)+4(3.4)+3(1.8).", "Total = 25.0%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 25.0%।"]}}, "physics-gravitation_Q220": {"correctOption": 1, "explanation": {"en": "v_top = 19 cos60°, R = v_top²/g = 9.03 m.", "hi": "R = (u cos60°)²/g = 9.03 m।"}, "steps": {"en": ["At peak, v = 19 cos60°.", "R = v²/10 = 9.03 m."], "hi": ["शीर्ष पर v = 19 cos60°।", "R = 9.03 m।"]}}, "physics-gravitation_Q221": {"correctOption": 2, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 185.66 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 185.66 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 185.66 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 185.66 N।"]}}, "physics-gravitation_Q222": {"correctOption": 3, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 270.0 kg·m².", "hi": "I = 1.25 MR² = 270.0 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 270.0 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 270.0 kg·m²।"]}}, "physics-gravitation_Q223": {"correctOption": 3, "explanation": {"en": "η = (1 − 368/923)×100% = 60.13%.", "hi": "η = (1 − 368/923)×100% = 60.13%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 60.13%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 60.13%।"]}}, "physics-gravitation_Q224": {"correctOption": 2, "explanation": {"en": "Q = (1/R)√(L/C) = 32.14.", "hi": "Q = (1/R)√(L/C) = 32.14।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 32.14."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 32.14।"]}}, "physics-gravitation_Q225": {"correctOption": 1, "explanation": {"en": "f′ = f·v/(v − v_s) = 678.88 Hz.", "hi": "f′ = 678.88 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 678.88 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 678.88 Hz।"]}}, "physics-gravitation_Q226": {"correctOption": 3, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 3.333 m/s².", "hi": "a_w = 3.333 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 3.333 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 3.333 m/s²।"]}}, "physics-gravitation_Q227": {"correctOption": 0, "explanation": {"en": "ΔZ/Z = 5(2.7%) + 5(2.7%) + 1(2.9%) = 29.9%.", "hi": "ΔZ/Z = 29.9%।"}, "steps": {"en": ["Sum weighted % errors: 5(2.7)+5(2.7)+1(2.9).", "Total = 29.9%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 29.9%।"]}}, "physics-gravitation_Q228": {"correctOption": 1, "explanation": {"en": "v_top = 40 cos15°, R = v_top²/g = 149.28 m.", "hi": "R = (u cos15°)²/g = 149.28 m।"}, "steps": {"en": ["At peak, v = 40 cos15°.", "R = v²/10 = 149.28 m."], "hi": ["शीर्ष पर v = 40 cos15°।", "R = 149.28 m।"]}}, "physics-gravitation_Q229": {"correctOption": 0, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 152.78 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 152.78 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 152.78 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 152.78 N।"]}}, "physics-gravitation_Q230": {"correctOption": 0, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 15.0 kg·m².", "hi": "I = 1.25 MR² = 15.0 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 15.0 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 15.0 kg·m²।"]}}, "physics-gravitation_Q231": {"correctOption": 3, "explanation": {"en": "η = (1 − 309/943)×100% = 67.23%.", "hi": "η = (1 − 309/943)×100% = 67.23%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 67.23%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 67.23%।"]}}, "physics-gravitation_Q232": {"correctOption": 2, "explanation": {"en": "Q = (1/R)√(L/C) = 83.19.", "hi": "Q = (1/R)√(L/C) = 83.19।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 83.19."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 83.19।"]}}, "physics-gravitation_Q233": {"correctOption": 0, "explanation": {"en": "f′ = f·v/(v − v_s) = 1076.86 Hz.", "hi": "f′ = 1076.86 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 1076.86 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 1076.86 Hz।"]}}, "physics-gravitation_Q234": {"correctOption": 3, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 1.582 m/s².", "hi": "a_w = 1.582 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 1.582 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 1.582 m/s²।"]}}, "physics-gravitation_Q235": {"correctOption": 1, "explanation": {"en": "ΔZ/Z = 4(2.6%) + 3(3.2%) + 1(2.6%) = 22.6%.", "hi": "ΔZ/Z = 22.6%।"}, "steps": {"en": ["Sum weighted % errors: 4(2.6)+3(3.2)+1(2.6).", "Total = 22.6%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 22.6%।"]}}, "physics-gravitation_Q236": {"correctOption": 0, "explanation": {"en": "v_top = 59 cos45°, R = v_top²/g = 174.05 m.", "hi": "R = (u cos45°)²/g = 174.05 m।"}, "steps": {"en": ["At peak, v = 59 cos45°.", "R = v²/10 = 174.05 m."], "hi": ["शीर्ष पर v = 59 cos45°।", "R = 174.05 m।"]}}, "physics-gravitation_Q237": {"correctOption": 0, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 67.5 kg·m².", "hi": "I = 1.25 MR² = 67.5 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 67.5 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 67.5 kg·m²।"]}}, "physics-gravitation_Q238": {"correctOption": 3, "explanation": {"en": "η = (1 − 280/879)×100% = 68.15%.", "hi": "η = (1 − 280/879)×100% = 68.15%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 68.15%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 68.15%।"]}}, "physics-gravitation_Q239": {"correctOption": 2, "explanation": {"en": "Q = (1/R)√(L/C) = 5.85.", "hi": "Q = (1/R)√(L/C) = 5.85।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 5.85."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 5.85।"]}}, "physics-gravitation_Q240": {"correctOption": 0, "explanation": {"en": "f′ = f·v/(v − v_s) = 546.29 Hz.", "hi": "f′ = 546.29 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 546.29 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 546.29 Hz।"]}}, "physics-gravitation_Q241": {"correctOption": 0, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 0.559 m/s².", "hi": "a_w = 0.559 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 0.559 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 0.559 m/s²।"]}}, "physics-gravitation_Q242": {"correctOption": 2, "explanation": {"en": "ΔZ/Z = 3(0.6%) + 5(1.4%) + 1(1.2%) = 10.0%.", "hi": "ΔZ/Z = 10.0%।"}, "steps": {"en": ["Sum weighted % errors: 3(0.6)+5(1.4)+1(1.2).", "Total = 10.0%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 10.0%।"]}}, "physics-gravitation_Q243": {"correctOption": 1, "explanation": {"en": "v_top = 22 cos75°, R = v_top²/g = 3.24 m.", "hi": "R = (u cos75°)²/g = 3.24 m।"}, "steps": {"en": ["At peak, v = 22 cos75°.", "R = v²/10 = 3.24 m."], "hi": ["शीर्ष पर v = 22 cos75°।", "R = 3.24 m।"]}}, "physics-gravitation_Q244": {"correctOption": 1, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 116.67 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 116.67 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 116.67 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 116.67 N।"]}}, "physics-gravitation_Q245": {"correctOption": 2, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 756.25 kg·m².", "hi": "I = 1.25 MR² = 756.25 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 756.25 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 756.25 kg·m²।"]}}, "physics-gravitation_Q246": {"correctOption": 3, "explanation": {"en": "η = (1 − 399/660)×100% = 39.55%.", "hi": "η = (1 − 399/660)×100% = 39.55%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 39.55%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 39.55%।"]}}, "physics-gravitation_Q247": {"correctOption": 0, "explanation": {"en": "Q = (1/R)√(L/C) = 22.27.", "hi": "Q = (1/R)√(L/C) = 22.27।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 22.27."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 22.27।"]}}, "physics-gravitation_Q248": {"correctOption": 0, "explanation": {"en": "f′ = f·v/(v − v_s) = 630.35 Hz.", "hi": "f′ = 630.35 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 630.35 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 630.35 Hz।"]}}, "physics-gravitation_Q249": {"correctOption": 1, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 3.765 m/s².", "hi": "a_w = 3.765 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 3.765 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 3.765 m/s²।"]}}, "physics-gravitation_Q250": {"correctOption": 3, "explanation": {"en": "ΔZ/Z = 1(2.1%) + 5(1.3%) + 3(2.9%) = 17.3%.", "hi": "ΔZ/Z = 17.3%।"}, "steps": {"en": ["Sum weighted % errors: 1(2.1)+5(1.3)+3(2.9).", "Total = 17.3%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 17.3%।"]}}, "physics-gravitation_Q251": {"correctOption": 1, "explanation": {"en": "v_top = 43 cos45°, R = v_top²/g = 92.45 m.", "hi": "R = (u cos45°)²/g = 92.45 m।"}, "steps": {"en": ["At peak, v = 43 cos45°.", "R = v²/10 = 92.45 m."], "hi": ["शीर्ष पर v = 43 cos45°।", "R = 92.45 m।"]}}, "physics-gravitation_Q252": {"correctOption": 0, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 72.56 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 72.56 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 72.56 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 72.56 N।"]}}, "physics-gravitation_Q253": {"correctOption": 1, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 1680.0 kg·m².", "hi": "I = 1.25 MR² = 1680.0 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 1680.0 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 1680.0 kg·m²।"]}}, "physics-gravitation_Q254": {"correctOption": 1, "explanation": {"en": "η = (1 − 215/814)×100% = 73.59%.", "hi": "η = (1 − 215/814)×100% = 73.59%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 73.59%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 73.59%।"]}}, "physics-gravitation_Q255": {"correctOption": 2, "explanation": {"en": "Q = (1/R)√(L/C) = 50.51.", "hi": "Q = (1/R)√(L/C) = 50.51।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 50.51."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 50.51।"]}}, "physics-gravitation_Q256": {"correctOption": 3, "explanation": {"en": "f′ = f·v/(v − v_s) = 756.35 Hz.", "hi": "f′ = 756.35 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 756.35 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 756.35 Hz।"]}}, "physics-gravitation_Q257": {"correctOption": 3, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 3.464 m/s².", "hi": "a_w = 3.464 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 3.464 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 3.464 m/s²।"]}}, "physics-gravitation_Q258": {"correctOption": 1, "explanation": {"en": "ΔZ/Z = 6(1.7%) + 1(0.4%) + 3(0.8%) = 13.0%.", "hi": "ΔZ/Z = 13.0%।"}, "steps": {"en": ["Sum weighted % errors: 6(1.7)+1(0.4)+3(0.8).", "Total = 13.0%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 13.0%।"]}}, "physics-gravitation_Q259": {"correctOption": 2, "explanation": {"en": "v_top = 12 cos45°, R = v_top²/g = 7.2 m.", "hi": "R = (u cos45°)²/g = 7.2 m।"}, "steps": {"en": ["At peak, v = 12 cos45°.", "R = v²/10 = 7.2 m."], "hi": ["शीर्ष पर v = 12 cos45°।", "R = 7.2 m।"]}}, "physics-gravitation_Q260": {"correctOption": 1, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 223.4 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 223.4 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 223.4 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 223.4 N।"]}}, "physics-gravitation_Q261": {"correctOption": 3, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 2750.0 kg·m².", "hi": "I = 1.25 MR² = 2750.0 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 2750.0 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 2750.0 kg·m²।"]}}, "physics-gravitation_Q262": {"correctOption": 2, "explanation": {"en": "η = (1 − 252/550)×100% = 54.18%.", "hi": "η = (1 − 252/550)×100% = 54.18%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 54.18%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 54.18%।"]}}, "physics-gravitation_Q263": {"correctOption": 0, "explanation": {"en": "Q = (1/R)√(L/C) = 8.47.", "hi": "Q = (1/R)√(L/C) = 8.47।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 8.47."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 8.47।"]}}, "physics-gravitation_Q264": {"correctOption": 0, "explanation": {"en": "f′ = f·v/(v − v_s) = 702.49 Hz.", "hi": "f′ = 702.49 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 702.49 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 702.49 Hz।"]}}, "physics-gravitation_Q265": {"correctOption": 1, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 0.755 m/s².", "hi": "a_w = 0.755 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 0.755 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 0.755 m/s²।"]}}, "physics-gravitation_Q266": {"correctOption": 3, "explanation": {"en": "ΔZ/Z = 4(2.3%) + 3(1.2%) + 2(1.8%) = 16.4%.", "hi": "ΔZ/Z = 16.4%।"}, "steps": {"en": ["Sum weighted % errors: 4(2.3)+3(1.2)+2(1.8).", "Total = 16.4%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 16.4%।"]}}, "physics-gravitation_Q267": {"correctOption": 1, "explanation": {"en": "v_top = 43 cos15°, R = v_top²/g = 172.51 m.", "hi": "R = (u cos15°)²/g = 172.51 m।"}, "steps": {"en": ["At peak, v = 43 cos15°.", "R = v²/10 = 172.51 m."], "hi": ["शीर्ष पर v = 43 cos15°।", "R = 172.51 m।"]}}, "physics-gravitation_Q268": {"correctOption": 2, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 103.26 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 103.26 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 103.26 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 103.26 N।"]}}, "physics-gravitation_Q269": {"correctOption": 1, "explanation": {"en": "η = (1 − 311/1115)×100% = 72.11%.", "hi": "η = (1 − 311/1115)×100% = 72.11%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 72.11%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 72.11%।"]}}, "physics-gravitation_Q270": {"correctOption": 3, "explanation": {"en": "Q = (1/R)√(L/C) = 11.25.", "hi": "Q = (1/R)√(L/C) = 11.25।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 11.25."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 11.25।"]}}, "physics-gravitation_Q271": {"correctOption": 0, "explanation": {"en": "f′ = f·v/(v − v_s) = 723.45 Hz.", "hi": "f′ = 723.45 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 723.45 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 723.45 Hz।"]}}, "physics-gravitation_Q272": {"correctOption": 0, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 1.822 m/s².", "hi": "a_w = 1.822 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 1.822 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 1.822 m/s²।"]}}, "physics-gravitation_Q273": {"correctOption": 3, "explanation": {"en": "ΔZ/Z = 3(3.3%) + 5(2.7%) + 1(2.7%) = 26.1%.", "hi": "ΔZ/Z = 26.1%।"}, "steps": {"en": ["Sum weighted % errors: 3(3.3)+5(2.7)+1(2.7).", "Total = 26.1%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 26.1%।"]}}, "physics-gravitation_Q274": {"correctOption": 3, "explanation": {"en": "v_top = 53 cos30°, R = v_top²/g = 210.68 m.", "hi": "R = (u cos30°)²/g = 210.68 m।"}, "steps": {"en": ["At peak, v = 53 cos30°.", "R = v²/10 = 210.68 m."], "hi": ["शीर्ष पर v = 53 cos30°।", "R = 210.68 m।"]}}, "physics-gravitation_Q275": {"correctOption": 0, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 160.98 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 160.98 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 160.98 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 160.98 N।"]}}, "physics-gravitation_Q276": {"correctOption": 0, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 180.0 kg·m².", "hi": "I = 1.25 MR² = 180.0 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 180.0 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 180.0 kg·m²।"]}}, "physics-gravitation_Q277": {"correctOption": 1, "explanation": {"en": "η = (1 − 250/602)×100% = 58.47%.", "hi": "η = (1 − 250/602)×100% = 58.47%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 58.47%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 58.47%।"]}}, "physics-gravitation_Q278": {"correctOption": 3, "explanation": {"en": "Q = (1/R)√(L/C) = 10.4.", "hi": "Q = (1/R)√(L/C) = 10.4।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 10.4."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 10.4।"]}}, "physics-gravitation_Q279": {"correctOption": 1, "explanation": {"en": "f′ = f·v/(v − v_s) = 975.23 Hz.", "hi": "f′ = 975.23 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 975.23 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 975.23 Hz।"]}}, "physics-gravitation_Q280": {"correctOption": 2, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 7.851 m/s².", "hi": "a_w = 7.851 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 7.851 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 7.851 m/s²।"]}}, "physics-gravitation_Q281": {"correctOption": 2, "explanation": {"en": "ΔZ/Z = 2(0.7%) + 4(1.0%) + 1(0.6%) = 6.0%.", "hi": "ΔZ/Z = 6.0%।"}, "steps": {"en": ["Sum weighted % errors: 2(0.7)+4(1.0)+1(0.6).", "Total = 6.0%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 6.0%।"]}}, "physics-gravitation_Q282": {"correctOption": 0, "explanation": {"en": "v_top = 63 cos53°, R = v_top²/g = 143.75 m.", "hi": "R = (u cos53°)²/g = 143.75 m।"}, "steps": {"en": ["At peak, v = 63 cos53°.", "R = v²/10 = 143.75 m."], "hi": ["शीर्ष पर v = 63 cos53°।", "R = 143.75 m।"]}}, "physics-gravitation_Q283": {"correctOption": 1, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 183.78 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 183.78 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 183.78 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 183.78 N।"]}}, "physics-gravitation_Q284": {"correctOption": 2, "explanation": {"en": "η = (1 − 262/503)×100% = 47.91%.", "hi": "η = (1 − 262/503)×100% = 47.91%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 47.91%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 47.91%।"]}}, "physics-gravitation_Q285": {"correctOption": 2, "explanation": {"en": "Q = (1/R)√(L/C) = 166.67.", "hi": "Q = (1/R)√(L/C) = 166.67।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 166.67."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 166.67।"]}}, "physics-gravitation_Q286": {"correctOption": 3, "explanation": {"en": "f′ = f·v/(v − v_s) = 1077.82 Hz.", "hi": "f′ = 1077.82 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 1077.82 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 1077.82 Hz।"]}}, "physics-gravitation_Q287": {"correctOption": 2, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 1.43 m/s².", "hi": "a_w = 1.43 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 1.43 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 1.43 m/s²।"]}}, "physics-gravitation_Q288": {"correctOption": 0, "explanation": {"en": "ΔZ/Z = 6(3.2%) + 5(1.4%) + 2(0.7%) = 27.6%.", "hi": "ΔZ/Z = 27.6%।"}, "steps": {"en": ["Sum weighted % errors: 6(3.2)+5(1.4)+2(0.7).", "Total = 27.6%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 27.6%।"]}}, "physics-gravitation_Q289": {"correctOption": 3, "explanation": {"en": "v_top = 21 cos45°, R = v_top²/g = 22.05 m.", "hi": "R = (u cos45°)²/g = 22.05 m।"}, "steps": {"en": ["At peak, v = 21 cos45°.", "R = v²/10 = 22.05 m."], "hi": ["शीर्ष पर v = 21 cos45°।", "R = 22.05 m।"]}}, "physics-gravitation_Q290": {"correctOption": 1, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 200.0 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 200.0 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 200.0 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 200.0 N।"]}}, "physics-gravitation_Q291": {"correctOption": 3, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 3327.5 kg·m².", "hi": "I = 1.25 MR² = 3327.5 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 3327.5 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 3327.5 kg·m²।"]}}, "physics-gravitation_Q292": {"correctOption": 0, "explanation": {"en": "η = (1 − 399/1123)×100% = 64.47%.", "hi": "η = (1 − 399/1123)×100% = 64.47%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 64.47%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 64.47%।"]}}, "physics-gravitation_Q293": {"correctOption": 2, "explanation": {"en": "Q = (1/R)√(L/C) = 3.58.", "hi": "Q = (1/R)√(L/C) = 3.58।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 3.58."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 3.58।"]}}, "physics-gravitation_Q294": {"correctOption": 1, "explanation": {"en": "f′ = f·v/(v − v_s) = 690.69 Hz.", "hi": "f′ = 690.69 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 690.69 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 690.69 Hz।"]}}, "physics-gravitation_Q295": {"correctOption": 1, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 4.124 m/s².", "hi": "a_w = 4.124 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 4.124 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 4.124 m/s²।"]}}, "physics-gravitation_Q296": {"correctOption": 0, "explanation": {"en": "ΔZ/Z = 5(1.4%) + 1(2.1%) + 4(0.6%) = 11.5%.", "hi": "ΔZ/Z = 11.5%।"}, "steps": {"en": ["Sum weighted % errors: 5(1.4)+1(2.1)+4(0.6).", "Total = 11.5%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 11.5%।"]}}, "physics-gravitation_Q297": {"correctOption": 2, "explanation": {"en": "v_top = 31 cos75°, R = v_top²/g = 6.44 m.", "hi": "R = (u cos75°)²/g = 6.44 m।"}, "steps": {"en": ["At peak, v = 31 cos75°.", "R = v²/10 = 6.44 m."], "hi": ["शीर्ष पर v = 31 cos75°।", "R = 6.44 m।"]}}, "physics-gravitation_Q298": {"correctOption": 2, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 163.43 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 163.43 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 163.43 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 163.43 N।"]}}, "physics-gravitation_Q299": {"correctOption": 2, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 585.0 kg·m².", "hi": "I = 1.25 MR² = 585.0 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 585.0 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 585.0 kg·m²।"]}}, "physics-gravitation_Q300": {"correctOption": 0, "explanation": {"en": "η = (1 − 219/495)×100% = 55.76%.", "hi": "η = (1 − 219/495)×100% = 55.76%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 55.76%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 55.76%।"]}}}};})(window);
+window.VENU_CHAPTER_MOCK_BANKS = window.VENU_CHAPTER_MOCK_BANKS || {};
+window.VENU_CHAPTER_MOCK_BANKS["physics-gravitation"] = {
+  "questions": [
+    {
+      "id": "physics-gravitation_Q001",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "At a small height h = 10 km above Earth's surface, the acceleration due to gravity has the same value as at a depth d below the surface (h, d ≪ R_E). Find d.",
+        "hi": "पृथ्वी की सतह से अल्प ऊँचाई h = 10 km पर गुरुत्वीय त्वरण का मान सतह से d गहराई पर मान के बराबर है (h, d ≪ R_E)। d का मान ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "25",
+          "hi": "25"
+        },
+        {
+          "en": "30",
+          "hi": "30"
+        },
+        {
+          "en": "20 km",
+          "hi": "20 km"
+        },
+        {
+          "en": "15",
+          "hi": "15"
+        }
+      ]
+    },
+    {
+      "id": "physics-gravitation_Q002",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "A satellite orbits a planet in a circular orbit of radius R with time period 2 hours. What will be the time period of another satellite in a circular orbit of radius 4R around the same planet?",
+        "hi": "एक उपग्रह किसी ग्रह के चारों ओर R त्रिज्या की वृत्ताकार कक्षा में 2 घंटे के आवर्तकाल से परिक्रमा करता है। उसी ग्रह के चारों ओर 4R त्रिज्या की कक्षा में दूसरे उपग्रह का आवर्तकाल क्या होगा?"
+      },
+      "options": [
+        {
+          "en": "18",
+          "hi": "18"
+        },
+        {
+          "en": "8",
+          "hi": "8"
+        },
+        {
+          "en": "14",
+          "hi": "14"
+        },
+        {
+          "en": "16 hours",
+          "hi": "16 घंटे"
+        }
+      ]
+    },
+    {
+      "id": "physics-gravitation_Q003",
+      "difficulty": "Easy",
+      "topic": "Gravitational Field",
+      "subtopic": "Hollow Spherical Shell",
+      "question": {
+        "en": "What is the gravitational field strength everywhere inside a uniform thin spherical shell?",
+        "hi": "एकसमान पतले गोलीय कोश के भीतर प्रत्येक बिंदु पर गुरुत्वीय क्षेत्र की तीव्रता कितनी होती है?"
+      },
+      "options": [
+        {
+          "en": "GM/R²",
+          "hi": "GM/R²"
+        },
+        {
+          "en": "GM/(2R²)",
+          "hi": "GM/(2R²)"
+        },
+        {
+          "en": "Zero",
+          "hi": "शून्य"
+        },
+        {
+          "en": "2GM/R²",
+          "hi": "2GM/R²"
+        }
+      ]
+    },
+    {
+      "id": "physics-gravitation_Q004",
+      "difficulty": "Easy",
+      "topic": "Escape Velocity",
+      "subtopic": "Mass & Angle Independence",
+      "question": {
+        "en": "Escape velocity from Earth's surface depends on which of the following?",
+        "hi": "पृथ्वी की सतह से पलायन वेग निम्नलिखित में से किस पर निर्भर करता है?"
+      },
+      "options": [
+        {
+          "en": "Mass of the launched projectile",
+          "hi": "प्रक्षेपित पिंड के द्रव्यमान पर"
+        },
+        {
+          "en": "Launch angle relative to horizon",
+          "hi": "क्षैतिज से प्रक्षेपण कोण पर"
+        },
+        {
+          "en": "Both projectile mass and Earth's radius",
+          "hi": "प्रक्षेप्य द्रव्यमान और पृथ्वी की त्रिज्या दोनों पर"
+        },
+        {
+          "en": "Earth's mass and radius only",
+          "hi": "केवल पृथ्वी के द्रव्यमान और त्रिज्या पर"
+        }
+      ]
+    },
+    {
+      "id": "physics-gravitation_Q005",
+      "difficulty": "Medium",
+      "topic": "Kepler's Laws",
+      "subtopic": "Areal Velocity Conservation",
+      "question": {
+        "en": "Kepler's second law (equal areas swept in equal times) is a direct consequence of the conservation of:",
+        "hi": "केप्लर का द्वितीय नियम (समान समय में समान क्षेत्रफल) किसके संरक्षण का प्रत्यक्ष परिणाम है?"
+      },
+      "options": [
+        {
+          "en": "Linear momentum",
+          "hi": "रेखीय संवेग"
+        },
+        {
+          "en": "Kinetic energy",
+          "hi": "गतिज ऊर्जा"
+        },
+        {
+          "en": "Gravitational potential",
+          "hi": "गुरुत्वीय विभव"
+        },
+        {
+          "en": "Angular momentum",
+          "hi": "कोणीय संवेग"
+        }
+      ]
+    },
+    {
+      "id": "physics-gravitation_Q006",
+      "difficulty": "Medium",
+      "topic": "Orbital Mechanics",
+      "subtopic": "Total Energy Sign",
+      "question": {
+        "en": "For a satellite in a bound circular orbit with kinetic energy K, what are its potential energy U and total mechanical energy E?",
+        "hi": "बंधित वृत्ताकार कक्षा में गतिज ऊर्जा K वाले उपग्रह की स्थितिज ऊर्जा U और कुल ऊर्जा E क्या होती हैं?"
+      },
+      "options": [
+        {
+          "en": "U = −K and E = 0",
+          "hi": "U = −K और E = 0"
+        },
+        {
+          "en": "U = −2K and E = −K",
+          "hi": "U = −2K और E = −K"
+        },
+        {
+          "en": "U = 2K and E = 3K",
+          "hi": "U = 2K और E = 3K"
+        },
+        {
+          "en": "U = −K/2 and E = K/2",
+          "hi": "U = −K/2 और E = K/2"
+        }
+      ]
+    },
+    {
+      "id": "physics-gravitation_Q007",
+      "difficulty": "Hard",
+      "topic": "Gravitational Acceleration",
+      "subtopic": "Earth Rotation Effect",
+      "question": {
+        "en": "How does Earth's rotation about its polar axis affect the apparent acceleration due to gravity g' at the poles?",
+        "hi": "पृथ्वी का अपनी ध्रुवीय अक्ष के परितः घूर्णन ध्रुवों पर प्रभावी गुरुत्वीय त्वरण g' को कैसे प्रभावित करता है?"
+      },
+      "options": [
+        {
+          "en": "It reduces g' by ω²R",
+          "hi": "यह g' को ω²R कम करता है"
+        },
+        {
+          "en": "It increases g' by ω²R",
+          "hi": "यह g' को ω²R बढ़ाता है"
+        },
+        {
+          "en": "It has zero effect at the poles",
+          "hi": "ध्रुवों पर इसका कोई प्रभाव नहीं पड़ता"
+        },
+        {
+          "en": "It halves g'",
+          "hi": "यह g' को आधा कर देता है"
+        }
+      ]
+    },
+    {
+      "id": "physics-gravitation_Q008",
+      "difficulty": "Pro Max",
+      "topic": "Tunnel Through Earth",
+      "subtopic": "SHM Time Period",
+      "question": {
+        "en": "A particle is dropped into a smooth straight tunnel dug along a chord of a uniform Earth of surface gravity g and radius R. Its oscillation period is:",
+        "hi": "समान घनत्व की पृथ्वी (सतह पर g, त्रिज्या R) की किसी जीवा के अनुदिश बनी चिकनी सुरंग में गिराए गए कण के दोलन का आवर्तकाल क्या होगा?"
+      },
+      "options": [
+        {
+          "en": "2π√(R / g)",
+          "hi": "2π√(R / g)"
+        },
+        {
+          "en": "2π√(R / 2g)",
+          "hi": "2π√(R / 2g)"
+        },
+        {
+          "en": "π√(R / g)",
+          "hi": "π√(R / g)"
+        },
+        {
+          "en": "2π√(2R / g)",
+          "hi": "2π√(2R / g)"
+        }
+      ]
+    },
+    {
+      "id": "physics-gravitation_Q009",
+      "difficulty": "Easy",
+      "topic": "Variation of g",
+      "subtopic": "Altitude Reduction",
+      "question": {
+        "en": "An instrument weighs 40 N on Earth's surface in a precision laboratory experiment. What is its weight at altitude h = 1R?",
+        "hi": "एक सटीक प्रयोगशाला प्रयोग में एक उपकरण का भार पृथ्वी की सतह पर 40 N है। h = 1R ऊँचाई पर इसका भार कितना होगा?"
+      },
+      "options": [
+        {
+          "en": "10 N",
+          "hi": "10 N"
+        },
+        {
+          "en": "20 N",
+          "hi": "20 N"
+        },
+        {
+          "en": "40 N",
+          "hi": "40 N"
+        },
+        {
+          "en": "1 N",
+          "hi": "1 N"
+        }
+      ]
+    },
+    {
+      "id": "physics-gravitation_Q010",
+      "difficulty": "Easy",
+      "topic": "Variation of g",
+      "subtopic": "Depth Inside Earth",
+      "question": {
+        "en": "Assuming uniform density in a precision laboratory experiment, a 40 N mass is lowered to depth d = R/2. Find its weight there.",
+        "hi": "एक सटीक प्रयोगशाला प्रयोग में एकसमान घनत्व मानते हुए 40 N के पिंड को d = R/2 गहराई पर ले जाया जाता है। वहाँ इसका भार ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "40 N",
+          "hi": "40 N"
+        },
+        {
+          "en": "20 N",
+          "hi": "20 N"
+        },
+        {
+          "en": "30 N",
+          "hi": "30 N"
+        },
+        {
+          "en": "10 N",
+          "hi": "10 N"
+        }
+      ]
+    },
+    {
+      "id": "physics-gravitation_Q011",
+      "difficulty": "Medium",
+      "topic": "Kepler's Laws",
+      "subtopic": "Orbital Period Scaling",
+      "question": {
+        "en": "A planet orbits a star with period 1 year(s) in a precision laboratory experiment. What would its period be at 4 times the orbital radius?",
+        "hi": "एक सटीक प्रयोगशाला प्रयोग में एक ग्रह तारे की परिक्रमा 1 वर्ष में करता है। 4 गुना कक्षीय त्रिज्या पर इसका आवर्तकाल क्या होगा?"
+      },
+      "options": [
+        {
+          "en": "8 years",
+          "hi": "8 वर्ष"
+        },
+        {
+          "en": "4 years",
+          "hi": "4 वर्ष"
+        },
+        {
+          "en": "2 years",
+          "hi": "2 वर्ष"
+        },
+        {
+          "en": "12 years",
+          "hi": "12 वर्ष"
+        }
+      ]
+    },
+    {
+      "id": "physics-gravitation_Q012",
+      "difficulty": "Medium",
+      "topic": "Escape Velocity",
+      "subtopic": "Constant-Density Scaling",
+      "question": {
+        "en": "A planet has the same mean density as a reference world with v_e = 11 km/s in a precision laboratory experiment, but 2× its radius. Find its escape velocity.",
+        "hi": "एक सटीक प्रयोगशाला प्रयोग में एक ग्रह का औसत घनत्व v_e = 11 km/s वाले ग्रह के समान है, परंतु त्रिज्या 2 गुना है। इसका पलायन वेग ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "44 km/s",
+          "hi": "44 km/s"
+        },
+        {
+          "en": "22 km/s",
+          "hi": "22 km/s"
+        },
+        {
+          "en": "11 km/s",
+          "hi": "11 km/s"
+        },
+        {
+          "en": "27 km/s",
+          "hi": "27 km/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-gravitation_Q013",
+      "difficulty": "Medium",
+      "topic": "Orbital Energy",
+      "subtopic": "Escape Energy from Orbit",
+      "question": {
+        "en": "A satellite in a low circular orbit has kinetic energy 100 MJ in a precision laboratory experiment. What total energy must be supplied to let it escape?",
+        "hi": "एक सटीक प्रयोगशाला प्रयोग में निम्न वृत्ताकार कक्षा में उपग्रह की गतिज ऊर्जा 100 MJ है। पलायन के लिए कितनी अतिरिक्त ऊर्जा देनी होगी?"
+      },
+      "options": [
+        {
+          "en": "200 MJ",
+          "hi": "200 MJ"
+        },
+        {
+          "en": "400 MJ",
+          "hi": "400 MJ"
+        },
+        {
+          "en": "50 MJ",
+          "hi": "50 MJ"
+        },
+        {
+          "en": "100 MJ",
+          "hi": "100 MJ"
+        }
+      ]
+    },
+    {
+      "id": "physics-gravitation_Q014",
+      "difficulty": "Easy",
+      "topic": "Newton's Law of Gravitation",
+      "subtopic": "Inverse-Square Separation",
+      "question": {
+        "en": "Two masses attract with force 16 N in a precision laboratory experiment. If their separation is multiplied by 2, what is the new force?",
+        "hi": "एक सटीक प्रयोगशाला प्रयोग में दो द्रव्यमानों के बीच आकर्षण बल 16 N है। यदि उनके बीच की दूरी 2 गुना कर दी जाए, तो नया बल क्या होगा?"
+      },
+      "options": [
+        {
+          "en": "8 N",
+          "hi": "8 N"
+        },
+        {
+          "en": "4 N",
+          "hi": "4 N"
+        },
+        {
+          "en": "32 N",
+          "hi": "32 N"
+        },
+        {
+          "en": "7 N",
+          "hi": "7 N"
+        }
+      ]
+    },
+    {
+      "id": "physics-gravitation_Q015",
+      "difficulty": "Hard",
+      "topic": "Gravitational Field",
+      "subtopic": "Null Field Point",
+      "question": {
+        "en": "Masses M and 4M lie 9 m apart in a precision laboratory experiment. How far from mass M is the net gravitational field zero?",
+        "hi": "एक सटीक प्रयोगशाला प्रयोग में M और 4M द्रव्यमान 9 m की दूरी पर स्थित हैं। M से कितनी दूरी पर कुल गुरुत्वीय क्षेत्र शून्य होगा?"
+      },
+      "options": [
+        {
+          "en": "6 m",
+          "hi": "6 m"
+        },
+        {
+          "en": "3 m",
+          "hi": "3 m"
+        },
+        {
+          "en": "4 m",
+          "hi": "4 m"
+        },
+        {
+          "en": "5 m",
+          "hi": "5 m"
+        }
+      ]
+    },
+    {
+      "id": "physics-gravitation_Q016",
+      "difficulty": "Hard",
+      "topic": "Gravitational Potential Energy",
+      "subtopic": "Large-Height Lifting Work",
+      "question": {
+        "en": "If mgR = 20 MJ for a satellite in a precision laboratory experiment, find the work needed to lift it from Earth's surface to height 1R.",
+        "hi": "एक सटीक प्रयोगशाला प्रयोग में किसी उपग्रह के लिए mgR = 20 MJ है। इसे पृथ्वी की सतह से 1R ऊँचाई तक ले जाने में कितना कार्य लगेगा?"
+      },
+      "options": [
+        {
+          "en": "10 MJ",
+          "hi": "10 MJ"
+        },
+        {
+          "en": "20 MJ",
+          "hi": "20 MJ"
+        },
+        {
+          "en": "1 MJ",
+          "hi": "1 MJ"
+        },
+        {
+          "en": "2 MJ",
+          "hi": "2 MJ"
+        }
+      ]
+    },
+    {
+      "id": "physics-gravitation_Q017",
+      "difficulty": "Hard",
+      "topic": "Binary Stars",
+      "subtopic": "Orbital Speed Scaling",
+      "question": {
+        "en": "Two identical stars orbit their center of mass at speed 10 km/s in a precision laboratory experiment. If their separation becomes 4× larger, find the new orbital speed.",
+        "hi": "एक सटीक प्रयोगशाला प्रयोग में दो समान तारे अपने द्रव्यमान केंद्र के परितः 10 km/s चाल से घूमते हैं। यदि उनके बीच की दूरी 4 गुना हो जाए, तो नई कक्षीय चाल क्या होगी?"
+      },
+      "options": [
+        {
+          "en": "10 km/s",
+          "hi": "10 km/s"
+        },
+        {
+          "en": "20 km/s",
+          "hi": "20 km/s"
+        },
+        {
+          "en": "5 km/s",
+          "hi": "5 km/s"
+        },
+        {
+          "en": "2 km/s",
+          "hi": "2 km/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-gravitation_Q018",
+      "difficulty": "Medium",
+      "topic": "Gravitational Potential",
+      "subtopic": "Two-Mass Midpoint Potential",
+      "question": {
+        "en": "Point masses 2M and 3M are separated by 2a in a precision laboratory experiment. What is the gravitational potential at their midpoint?",
+        "hi": "एक सटीक प्रयोगशाला प्रयोग में 2M और 3M बिंदु द्रव्यमान 2a दूरी पर हैं। उनके मध्य बिंदु पर गुरुत्वीय विभव कितना है?"
+      },
+      "options": [
+        {
+          "en": "−1 GM/a",
+          "hi": "−1 GM/a"
+        },
+        {
+          "en": "−5 GM/a",
+          "hi": "−5 GM/a"
+        },
+        {
+          "en": "−10 GM/a",
+          "hi": "−10 GM/a"
+        },
+        {
+          "en": "+5 GM/a",
+          "hi": "+5 GM/a"
+        }
+      ]
+    },
+    {
+      "id": "physics-gravitation_Q019",
+      "difficulty": "Medium",
+      "topic": "Kepler's Laws",
+      "subtopic": "Perihelion-Aphelion Speeds",
+      "question": {
+        "en": "A comet in a precision laboratory experiment has aphelion distance 4 AU with speed 6 km/s and perihelion distance 2 AU. Find its perihelion speed.",
+        "hi": "एक सटीक प्रयोगशाला प्रयोग में एक धूमकेतु की अपसौर दूरी 4 AU पर चाल 6 km/s है और उपसौर दूरी 2 AU है। इसकी उपसौर चाल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "12 km/s",
+          "hi": "12 km/s"
+        },
+        {
+          "en": "6 km/s",
+          "hi": "6 km/s"
+        },
+        {
+          "en": "24 km/s",
+          "hi": "24 km/s"
+        },
+        {
+          "en": "3 km/s",
+          "hi": "3 km/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-gravitation_Q020",
+      "difficulty": "Pro Max",
+      "topic": "Gravitational Energy",
+      "subtopic": "Impact Speed from Finite Height",
+      "question": {
+        "en": "On a planet with escape speed 12 km/s in a precision laboratory experiment, a meteorite is released from rest at height h = R/3. Find its impact speed.",
+        "hi": "एक सटीक प्रयोगशाला प्रयोग में 12 km/s पलायन वेग वाले ग्रह पर R/3 ऊँचाई से विराम से छोड़ा गया उल्कापिंड सतह पर किस चाल से टकराएगा?"
+      },
+      "options": [
+        {
+          "en": "6 km/s",
+          "hi": "6 km/s"
+        },
+        {
+          "en": "12 km/s",
+          "hi": "12 km/s"
+        },
+        {
+          "en": "9 km/s",
+          "hi": "9 km/s"
+        },
+        {
+          "en": "24 km/s",
+          "hi": "24 km/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-gravitation_Q021",
+      "difficulty": "Easy",
+      "topic": "Variation of g",
+      "subtopic": "Altitude Reduction",
+      "question": {
+        "en": "An instrument weighs 90 N on Earth's surface for an ideal mechanical assembly. What is its weight at altitude h = 2R?",
+        "hi": "एक आदर्श यांत्रिक विन्यास के लिए एक उपकरण का भार पृथ्वी की सतह पर 90 N है। h = 2R ऊँचाई पर इसका भार कितना होगा?"
+      },
+      "options": [
+        {
+          "en": "10 N",
+          "hi": "10 N"
+        },
+        {
+          "en": "30 N",
+          "hi": "30 N"
+        },
+        {
+          "en": "45 N",
+          "hi": "45 N"
+        },
+        {
+          "en": "20 N",
+          "hi": "20 N"
+        }
+      ]
+    },
+    {
+      "id": "physics-gravitation_Q022",
+      "difficulty": "Easy",
+      "topic": "Variation of g",
+      "subtopic": "Depth Inside Earth",
+      "question": {
+        "en": "Assuming uniform density for an ideal mechanical assembly, a 60 N mass is lowered to depth d = R/3. Find its weight there.",
+        "hi": "एक आदर्श यांत्रिक विन्यास के लिए एकसमान घनत्व मानते हुए 60 N के पिंड को d = R/3 गहराई पर ले जाया जाता है। वहाँ इसका भार ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "20 N",
+          "hi": "20 N"
+        },
+        {
+          "en": "60 N",
+          "hi": "60 N"
+        },
+        {
+          "en": "50 N",
+          "hi": "50 N"
+        },
+        {
+          "en": "40 N",
+          "hi": "40 N"
+        }
+      ]
+    },
+    {
+      "id": "physics-gravitation_Q023",
+      "difficulty": "Medium",
+      "topic": "Kepler's Laws",
+      "subtopic": "Orbital Period Scaling",
+      "question": {
+        "en": "A planet orbits a star with period 1 year(s) for an ideal mechanical assembly. What would its period be at 9 times the orbital radius?",
+        "hi": "एक आदर्श यांत्रिक विन्यास के लिए एक ग्रह तारे की परिक्रमा 1 वर्ष में करता है। 9 गुना कक्षीय त्रिज्या पर इसका आवर्तकाल क्या होगा?"
+      },
+      "options": [
+        {
+          "en": "9 years",
+          "hi": "9 वर्ष"
+        },
+        {
+          "en": "3 years",
+          "hi": "3 वर्ष"
+        },
+        {
+          "en": "27 years",
+          "hi": "27 वर्ष"
+        },
+        {
+          "en": "31 years",
+          "hi": "31 वर्ष"
+        }
+      ]
+    },
+    {
+      "id": "physics-gravitation_Q024",
+      "difficulty": "Medium",
+      "topic": "Escape Velocity",
+      "subtopic": "Constant-Density Scaling",
+      "question": {
+        "en": "A planet has the same mean density as a reference world with v_e = 11 km/s for an ideal mechanical assembly, but 3× its radius. Find its escape velocity.",
+        "hi": "एक आदर्श यांत्रिक विन्यास के लिए एक ग्रह का औसत घनत्व v_e = 11 km/s वाले ग्रह के समान है, परंतु त्रिज्या 3 गुना है। इसका पलायन वेग ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "99 km/s",
+          "hi": "99 km/s"
+        },
+        {
+          "en": "11 km/s",
+          "hi": "11 km/s"
+        },
+        {
+          "en": "38 km/s",
+          "hi": "38 km/s"
+        },
+        {
+          "en": "33 km/s",
+          "hi": "33 km/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-gravitation_Q025",
+      "difficulty": "Medium",
+      "topic": "Orbital Energy",
+      "subtopic": "Escape Energy from Orbit",
+      "question": {
+        "en": "A satellite in a low circular orbit has kinetic energy 200 MJ for an ideal mechanical assembly. What total energy must be supplied to let it escape?",
+        "hi": "एक आदर्श यांत्रिक विन्यास के लिए निम्न वृत्ताकार कक्षा में उपग्रह की गतिज ऊर्जा 200 MJ है। पलायन के लिए कितनी अतिरिक्त ऊर्जा देनी होगी?"
+      },
+      "options": [
+        {
+          "en": "400 MJ",
+          "hi": "400 MJ"
+        },
+        {
+          "en": "800 MJ",
+          "hi": "800 MJ"
+        },
+        {
+          "en": "200 MJ",
+          "hi": "200 MJ"
+        },
+        {
+          "en": "100 MJ",
+          "hi": "100 MJ"
+        }
+      ]
+    },
+    {
+      "id": "physics-gravitation_Q026",
+      "difficulty": "Easy",
+      "topic": "Newton's Law of Gravitation",
+      "subtopic": "Inverse-Square Separation",
+      "question": {
+        "en": "Two masses attract with force 32 N for an ideal mechanical assembly. If their separation is multiplied by 2, what is the new force?",
+        "hi": "एक आदर्श यांत्रिक विन्यास के लिए दो द्रव्यमानों के बीच आकर्षण बल 32 N है। यदि उनके बीच की दूरी 2 गुना कर दी जाए, तो नया बल क्या होगा?"
+      },
+      "options": [
+        {
+          "en": "8 N",
+          "hi": "8 N"
+        },
+        {
+          "en": "16 N",
+          "hi": "16 N"
+        },
+        {
+          "en": "64 N",
+          "hi": "64 N"
+        },
+        {
+          "en": "11 N",
+          "hi": "11 N"
+        }
+      ]
+    },
+    {
+      "id": "physics-gravitation_Q027",
+      "difficulty": "Hard",
+      "topic": "Gravitational Field",
+      "subtopic": "Null Field Point",
+      "question": {
+        "en": "Masses M and 9M lie 12 m apart for an ideal mechanical assembly. How far from mass M is the net gravitational field zero?",
+        "hi": "एक आदर्श यांत्रिक विन्यास के लिए M और 9M द्रव्यमान 12 m की दूरी पर स्थित हैं। M से कितनी दूरी पर कुल गुरुत्वीय क्षेत्र शून्य होगा?"
+      },
+      "options": [
+        {
+          "en": "9 m",
+          "hi": "9 m"
+        },
+        {
+          "en": "6 m",
+          "hi": "6 m"
+        },
+        {
+          "en": "3 m",
+          "hi": "3 m"
+        },
+        {
+          "en": "5 m",
+          "hi": "5 m"
+        }
+      ]
+    },
+    {
+      "id": "physics-gravitation_Q028",
+      "difficulty": "Hard",
+      "topic": "Gravitational Potential Energy",
+      "subtopic": "Large-Height Lifting Work",
+      "question": {
+        "en": "If mgR = 30 MJ for a satellite for an ideal mechanical assembly, find the work needed to lift it from Earth's surface to height 2R.",
+        "hi": "एक आदर्श यांत्रिक विन्यास के लिए किसी उपग्रह के लिए mgR = 30 MJ है। इसे पृथ्वी की सतह से 2R ऊँचाई तक ले जाने में कितना कार्य लगेगा?"
+      },
+      "options": [
+        {
+          "en": "20 MJ",
+          "hi": "20 MJ"
+        },
+        {
+          "en": "30 MJ",
+          "hi": "30 MJ"
+        },
+        {
+          "en": "10 MJ",
+          "hi": "10 MJ"
+        },
+        {
+          "en": "40 MJ",
+          "hi": "40 MJ"
+        }
+      ]
+    },
+    {
+      "id": "physics-gravitation_Q029",
+      "difficulty": "Hard",
+      "topic": "Binary Stars",
+      "subtopic": "Orbital Speed Scaling",
+      "question": {
+        "en": "Two identical stars orbit their center of mass at speed 20 km/s for an ideal mechanical assembly. If their separation becomes 4× larger, find the new orbital speed.",
+        "hi": "एक आदर्श यांत्रिक विन्यास के लिए दो समान तारे अपने द्रव्यमान केंद्र के परितः 20 km/s चाल से घूमते हैं। यदि उनके बीच की दूरी 4 गुना हो जाए, तो नई कक्षीय चाल क्या होगी?"
+      },
+      "options": [
+        {
+          "en": "20 km/s",
+          "hi": "20 km/s"
+        },
+        {
+          "en": "40 km/s",
+          "hi": "40 km/s"
+        },
+        {
+          "en": "5 km/s",
+          "hi": "5 km/s"
+        },
+        {
+          "en": "10 km/s",
+          "hi": "10 km/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-gravitation_Q030",
+      "difficulty": "Medium",
+      "topic": "Gravitational Potential",
+      "subtopic": "Two-Mass Midpoint Potential",
+      "question": {
+        "en": "Point masses 3M and 3M are separated by 2a for an ideal mechanical assembly. What is the gravitational potential at their midpoint?",
+        "hi": "एक आदर्श यांत्रिक विन्यास के लिए 3M और 3M बिंदु द्रव्यमान 2a दूरी पर हैं। उनके मध्य बिंदु पर गुरुत्वीय विभव कितना है?"
+      },
+      "options": [
+        {
+          "en": "−0 GM/a",
+          "hi": "−0 GM/a"
+        },
+        {
+          "en": "−6 GM/a",
+          "hi": "−6 GM/a"
+        },
+        {
+          "en": "−12 GM/a",
+          "hi": "−12 GM/a"
+        },
+        {
+          "en": "+6 GM/a",
+          "hi": "+6 GM/a"
+        }
+      ]
+    },
+    {
+      "id": "physics-gravitation_Q031",
+      "difficulty": "Medium",
+      "topic": "Kepler's Laws",
+      "subtopic": "Perihelion-Aphelion Speeds",
+      "question": {
+        "en": "A comet for an ideal mechanical assembly has aphelion distance 6 AU with speed 8 km/s and perihelion distance 3 AU. Find its perihelion speed.",
+        "hi": "एक आदर्श यांत्रिक विन्यास के लिए एक धूमकेतु की अपसौर दूरी 6 AU पर चाल 8 km/s है और उपसौर दूरी 3 AU है। इसकी उपसौर चाल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "8 km/s",
+          "hi": "8 km/s"
+        },
+        {
+          "en": "32 km/s",
+          "hi": "32 km/s"
+        },
+        {
+          "en": "16 km/s",
+          "hi": "16 km/s"
+        },
+        {
+          "en": "4 km/s",
+          "hi": "4 km/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-gravitation_Q032",
+      "difficulty": "Pro Max",
+      "topic": "Gravitational Energy",
+      "subtopic": "Impact Speed from Finite Height",
+      "question": {
+        "en": "On a planet with escape speed 14 km/s for an ideal mechanical assembly, a meteorite is released from rest at height h = R/3. Find its impact speed.",
+        "hi": "एक आदर्श यांत्रिक विन्यास के लिए 14 km/s पलायन वेग वाले ग्रह पर R/3 ऊँचाई से विराम से छोड़ा गया उल्कापिंड सतह पर किस चाल से टकराएगा?"
+      },
+      "options": [
+        {
+          "en": "14 km/s",
+          "hi": "14 km/s"
+        },
+        {
+          "en": "10 km/s",
+          "hi": "10 km/s"
+        },
+        {
+          "en": "7 km/s",
+          "hi": "7 km/s"
+        },
+        {
+          "en": "28 km/s",
+          "hi": "28 km/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-gravitation_Q033",
+      "difficulty": "Easy",
+      "topic": "Variation of g",
+      "subtopic": "Altitude Reduction",
+      "question": {
+        "en": "An instrument weighs 160 N on Earth's surface during a controlled physics trial. What is its weight at altitude h = 3R?",
+        "hi": "एक नियंत्रित भौतिकी परीक्षण के दौरान एक उपकरण का भार पृथ्वी की सतह पर 160 N है। h = 3R ऊँचाई पर इसका भार कितना होगा?"
+      },
+      "options": [
+        {
+          "en": "40 N",
+          "hi": "40 N"
+        },
+        {
+          "en": "53 N",
+          "hi": "53 N"
+        },
+        {
+          "en": "10 N",
+          "hi": "10 N"
+        },
+        {
+          "en": "20 N",
+          "hi": "20 N"
+        }
+      ]
+    },
+    {
+      "id": "physics-gravitation_Q034",
+      "difficulty": "Easy",
+      "topic": "Variation of g",
+      "subtopic": "Depth Inside Earth",
+      "question": {
+        "en": "Assuming uniform density during a controlled physics trial, a 80 N mass is lowered to depth d = R/4. Find its weight there.",
+        "hi": "एक नियंत्रित भौतिकी परीक्षण के दौरान एकसमान घनत्व मानते हुए 80 N के पिंड को d = R/4 गहराई पर ले जाया जाता है। वहाँ इसका भार ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "20 N",
+          "hi": "20 N"
+        },
+        {
+          "en": "80 N",
+          "hi": "80 N"
+        },
+        {
+          "en": "60 N",
+          "hi": "60 N"
+        },
+        {
+          "en": "70 N",
+          "hi": "70 N"
+        }
+      ]
+    },
+    {
+      "id": "physics-gravitation_Q035",
+      "difficulty": "Medium",
+      "topic": "Kepler's Laws",
+      "subtopic": "Orbital Period Scaling",
+      "question": {
+        "en": "A planet orbits a star with period 1 year(s) during a controlled physics trial. What would its period be at 16 times the orbital radius?",
+        "hi": "एक नियंत्रित भौतिकी परीक्षण के दौरान एक ग्रह तारे की परिक्रमा 1 वर्ष में करता है। 16 गुना कक्षीय त्रिज्या पर इसका आवर्तकाल क्या होगा?"
+      },
+      "options": [
+        {
+          "en": "16 years",
+          "hi": "16 वर्ष"
+        },
+        {
+          "en": "64 years",
+          "hi": "64 वर्ष"
+        },
+        {
+          "en": "4 years",
+          "hi": "4 वर्ष"
+        },
+        {
+          "en": "68 years",
+          "hi": "68 वर्ष"
+        }
+      ]
+    },
+    {
+      "id": "physics-gravitation_Q036",
+      "difficulty": "Medium",
+      "topic": "Escape Velocity",
+      "subtopic": "Constant-Density Scaling",
+      "question": {
+        "en": "A planet has the same mean density as a reference world with v_e = 11 km/s during a controlled physics trial, but 4× its radius. Find its escape velocity.",
+        "hi": "एक नियंत्रित भौतिकी परीक्षण के दौरान एक ग्रह का औसत घनत्व v_e = 11 km/s वाले ग्रह के समान है, परंतु त्रिज्या 4 गुना है। इसका पलायन वेग ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "44 km/s",
+          "hi": "44 km/s"
+        },
+        {
+          "en": "176 km/s",
+          "hi": "176 km/s"
+        },
+        {
+          "en": "11 km/s",
+          "hi": "11 km/s"
+        },
+        {
+          "en": "49 km/s",
+          "hi": "49 km/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-gravitation_Q037",
+      "difficulty": "Medium",
+      "topic": "Orbital Energy",
+      "subtopic": "Escape Energy from Orbit",
+      "question": {
+        "en": "A satellite in a low circular orbit has kinetic energy 300 MJ during a controlled physics trial. What total energy must be supplied to let it escape?",
+        "hi": "एक नियंत्रित भौतिकी परीक्षण के दौरान निम्न वृत्ताकार कक्षा में उपग्रह की गतिज ऊर्जा 300 MJ है। पलायन के लिए कितनी अतिरिक्त ऊर्जा देनी होगी?"
+      },
+      "options": [
+        {
+          "en": "300 MJ",
+          "hi": "300 MJ"
+        },
+        {
+          "en": "600 MJ",
+          "hi": "600 MJ"
+        },
+        {
+          "en": "1200 MJ",
+          "hi": "1200 MJ"
+        },
+        {
+          "en": "150 MJ",
+          "hi": "150 MJ"
+        }
+      ]
+    },
+    {
+      "id": "physics-gravitation_Q038",
+      "difficulty": "Easy",
+      "topic": "Newton's Law of Gravitation",
+      "subtopic": "Inverse-Square Separation",
+      "question": {
+        "en": "Two masses attract with force 48 N during a controlled physics trial. If their separation is multiplied by 2, what is the new force?",
+        "hi": "एक नियंत्रित भौतिकी परीक्षण के दौरान दो द्रव्यमानों के बीच आकर्षण बल 48 N है। यदि उनके बीच की दूरी 2 गुना कर दी जाए, तो नया बल क्या होगा?"
+      },
+      "options": [
+        {
+          "en": "12 N",
+          "hi": "12 N"
+        },
+        {
+          "en": "24 N",
+          "hi": "24 N"
+        },
+        {
+          "en": "96 N",
+          "hi": "96 N"
+        },
+        {
+          "en": "15 N",
+          "hi": "15 N"
+        }
+      ]
+    },
+    {
+      "id": "physics-gravitation_Q039",
+      "difficulty": "Hard",
+      "topic": "Gravitational Field",
+      "subtopic": "Null Field Point",
+      "question": {
+        "en": "Masses M and 16M lie 15 m apart during a controlled physics trial. How far from mass M is the net gravitational field zero?",
+        "hi": "एक नियंत्रित भौतिकी परीक्षण के दौरान M और 16M द्रव्यमान 15 m की दूरी पर स्थित हैं। M से कितनी दूरी पर कुल गुरुत्वीय क्षेत्र शून्य होगा?"
+      },
+      "options": [
+        {
+          "en": "3 m",
+          "hi": "3 m"
+        },
+        {
+          "en": "12 m",
+          "hi": "12 m"
+        },
+        {
+          "en": "7 m",
+          "hi": "7 m"
+        },
+        {
+          "en": "5 m",
+          "hi": "5 m"
+        }
+      ]
+    },
+    {
+      "id": "physics-gravitation_Q040",
+      "difficulty": "Hard",
+      "topic": "Gravitational Potential Energy",
+      "subtopic": "Large-Height Lifting Work",
+      "question": {
+        "en": "If mgR = 40 MJ for a satellite during a controlled physics trial, find the work needed to lift it from Earth's surface to height 3R.",
+        "hi": "एक नियंत्रित भौतिकी परीक्षण के दौरान किसी उपग्रह के लिए mgR = 40 MJ है। इसे पृथ्वी की सतह से 3R ऊँचाई तक ले जाने में कितना कार्य लगेगा?"
+      },
+      "options": [
+        {
+          "en": "40 MJ",
+          "hi": "40 MJ"
+        },
+        {
+          "en": "10 MJ",
+          "hi": "10 MJ"
+        },
+        {
+          "en": "60 MJ",
+          "hi": "60 MJ"
+        },
+        {
+          "en": "30 MJ",
+          "hi": "30 MJ"
+        }
+      ]
+    },
+    {
+      "id": "physics-gravitation_Q041",
+      "difficulty": "Hard",
+      "topic": "Binary Stars",
+      "subtopic": "Orbital Speed Scaling",
+      "question": {
+        "en": "Two identical stars orbit their center of mass at speed 30 km/s during a controlled physics trial. If their separation becomes 4× larger, find the new orbital speed.",
+        "hi": "एक नियंत्रित भौतिकी परीक्षण के दौरान दो समान तारे अपने द्रव्यमान केंद्र के परितः 30 km/s चाल से घूमते हैं। यदि उनके बीच की दूरी 4 गुना हो जाए, तो नई कक्षीय चाल क्या होगी?"
+      },
+      "options": [
+        {
+          "en": "30 km/s",
+          "hi": "30 km/s"
+        },
+        {
+          "en": "60 km/s",
+          "hi": "60 km/s"
+        },
+        {
+          "en": "7 km/s",
+          "hi": "7 km/s"
+        },
+        {
+          "en": "15 km/s",
+          "hi": "15 km/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-gravitation_Q042",
+      "difficulty": "Medium",
+      "topic": "Gravitational Potential",
+      "subtopic": "Two-Mass Midpoint Potential",
+      "question": {
+        "en": "Point masses 4M and 3M are separated by 2a during a controlled physics trial. What is the gravitational potential at their midpoint?",
+        "hi": "एक नियंत्रित भौतिकी परीक्षण के दौरान 4M और 3M बिंदु द्रव्यमान 2a दूरी पर हैं। उनके मध्य बिंदु पर गुरुत्वीय विभव कितना है?"
+      },
+      "options": [
+        {
+          "en": "−7 GM/a",
+          "hi": "−7 GM/a"
+        },
+        {
+          "en": "−1 GM/a",
+          "hi": "−1 GM/a"
+        },
+        {
+          "en": "−14 GM/a",
+          "hi": "−14 GM/a"
+        },
+        {
+          "en": "+7 GM/a",
+          "hi": "+7 GM/a"
+        }
+      ]
+    },
+    {
+      "id": "physics-gravitation_Q043",
+      "difficulty": "Medium",
+      "topic": "Kepler's Laws",
+      "subtopic": "Perihelion-Aphelion Speeds",
+      "question": {
+        "en": "A comet during a controlled physics trial has aphelion distance 8 AU with speed 10 km/s and perihelion distance 4 AU. Find its perihelion speed.",
+        "hi": "एक नियंत्रित भौतिकी परीक्षण के दौरान एक धूमकेतु की अपसौर दूरी 8 AU पर चाल 10 km/s है और उपसौर दूरी 4 AU है। इसकी उपसौर चाल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "10 km/s",
+          "hi": "10 km/s"
+        },
+        {
+          "en": "40 km/s",
+          "hi": "40 km/s"
+        },
+        {
+          "en": "5 km/s",
+          "hi": "5 km/s"
+        },
+        {
+          "en": "20 km/s",
+          "hi": "20 km/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-gravitation_Q044",
+      "difficulty": "Pro Max",
+      "topic": "Gravitational Energy",
+      "subtopic": "Impact Speed from Finite Height",
+      "question": {
+        "en": "On a planet with escape speed 16 km/s during a controlled physics trial, a meteorite is released from rest at height h = R/3. Find its impact speed.",
+        "hi": "एक नियंत्रित भौतिकी परीक्षण के दौरान 16 km/s पलायन वेग वाले ग्रह पर R/3 ऊँचाई से विराम से छोड़ा गया उल्कापिंड सतह पर किस चाल से टकराएगा?"
+      },
+      "options": [
+        {
+          "en": "16 km/s",
+          "hi": "16 km/s"
+        },
+        {
+          "en": "11 km/s",
+          "hi": "11 km/s"
+        },
+        {
+          "en": "32 km/s",
+          "hi": "32 km/s"
+        },
+        {
+          "en": "8 km/s",
+          "hi": "8 km/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-gravitation_Q045",
+      "difficulty": "Easy",
+      "topic": "Variation of g",
+      "subtopic": "Altitude Reduction",
+      "question": {
+        "en": "An instrument weighs 250 N on Earth's surface in a calibrated measurement setup. What is its weight at altitude h = 4R?",
+        "hi": "एक अंशांकित मापन व्यवस्था में एक उपकरण का भार पृथ्वी की सतह पर 250 N है। h = 4R ऊँचाई पर इसका भार कितना होगा?"
+      },
+      "options": [
+        {
+          "en": "10 N",
+          "hi": "10 N"
+        },
+        {
+          "en": "50 N",
+          "hi": "50 N"
+        },
+        {
+          "en": "62 N",
+          "hi": "62 N"
+        },
+        {
+          "en": "20 N",
+          "hi": "20 N"
+        }
+      ]
+    },
+    {
+      "id": "physics-gravitation_Q046",
+      "difficulty": "Easy",
+      "topic": "Variation of g",
+      "subtopic": "Depth Inside Earth",
+      "question": {
+        "en": "Assuming uniform density in a calibrated measurement setup, a 100 N mass is lowered to depth d = R/5. Find its weight there.",
+        "hi": "एक अंशांकित मापन व्यवस्था में एकसमान घनत्व मानते हुए 100 N के पिंड को d = R/5 गहराई पर ले जाया जाता है। वहाँ इसका भार ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "80 N",
+          "hi": "80 N"
+        },
+        {
+          "en": "20 N",
+          "hi": "20 N"
+        },
+        {
+          "en": "100 N",
+          "hi": "100 N"
+        },
+        {
+          "en": "90 N",
+          "hi": "90 N"
+        }
+      ]
+    },
+    {
+      "id": "physics-gravitation_Q047",
+      "difficulty": "Medium",
+      "topic": "Kepler's Laws",
+      "subtopic": "Orbital Period Scaling",
+      "question": {
+        "en": "A planet orbits a star with period 2 year(s) in a calibrated measurement setup. What would its period be at 4 times the orbital radius?",
+        "hi": "एक अंशांकित मापन व्यवस्था में एक ग्रह तारे की परिक्रमा 2 वर्ष में करता है। 4 गुना कक्षीय त्रिज्या पर इसका आवर्तकाल क्या होगा?"
+      },
+      "options": [
+        {
+          "en": "16 years",
+          "hi": "16 वर्ष"
+        },
+        {
+          "en": "8 years",
+          "hi": "8 वर्ष"
+        },
+        {
+          "en": "4 years",
+          "hi": "4 वर्ष"
+        },
+        {
+          "en": "20 years",
+          "hi": "20 वर्ष"
+        }
+      ]
+    },
+    {
+      "id": "physics-gravitation_Q048",
+      "difficulty": "Medium",
+      "topic": "Escape Velocity",
+      "subtopic": "Constant-Density Scaling",
+      "question": {
+        "en": "A planet has the same mean density as a reference world with v_e = 11 km/s in a calibrated measurement setup, but 5× its radius. Find its escape velocity.",
+        "hi": "एक अंशांकित मापन व्यवस्था में एक ग्रह का औसत घनत्व v_e = 11 km/s वाले ग्रह के समान है, परंतु त्रिज्या 5 गुना है। इसका पलायन वेग ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "275 km/s",
+          "hi": "275 km/s"
+        },
+        {
+          "en": "11 km/s",
+          "hi": "11 km/s"
+        },
+        {
+          "en": "55 km/s",
+          "hi": "55 km/s"
+        },
+        {
+          "en": "60 km/s",
+          "hi": "60 km/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-gravitation_Q049",
+      "difficulty": "Medium",
+      "topic": "Orbital Energy",
+      "subtopic": "Escape Energy from Orbit",
+      "question": {
+        "en": "A satellite in a low circular orbit has kinetic energy 400 MJ in a calibrated measurement setup. What total energy must be supplied to let it escape?",
+        "hi": "एक अंशांकित मापन व्यवस्था में निम्न वृत्ताकार कक्षा में उपग्रह की गतिज ऊर्जा 400 MJ है। पलायन के लिए कितनी अतिरिक्त ऊर्जा देनी होगी?"
+      },
+      "options": [
+        {
+          "en": "800 MJ",
+          "hi": "800 MJ"
+        },
+        {
+          "en": "1600 MJ",
+          "hi": "1600 MJ"
+        },
+        {
+          "en": "400 MJ",
+          "hi": "400 MJ"
+        },
+        {
+          "en": "200 MJ",
+          "hi": "200 MJ"
+        }
+      ]
+    },
+    {
+      "id": "physics-gravitation_Q050",
+      "difficulty": "Easy",
+      "topic": "Newton's Law of Gravitation",
+      "subtopic": "Inverse-Square Separation",
+      "question": {
+        "en": "Two masses attract with force 64 N in a calibrated measurement setup. If their separation is multiplied by 2, what is the new force?",
+        "hi": "एक अंशांकित मापन व्यवस्था में दो द्रव्यमानों के बीच आकर्षण बल 64 N है। यदि उनके बीच की दूरी 2 गुना कर दी जाए, तो नया बल क्या होगा?"
+      },
+      "options": [
+        {
+          "en": "32 N",
+          "hi": "32 N"
+        },
+        {
+          "en": "16 N",
+          "hi": "16 N"
+        },
+        {
+          "en": "128 N",
+          "hi": "128 N"
+        },
+        {
+          "en": "19 N",
+          "hi": "19 N"
+        }
+      ]
+    },
+    {
+      "id": "physics-gravitation_Q051",
+      "difficulty": "Hard",
+      "topic": "Gravitational Field",
+      "subtopic": "Null Field Point",
+      "question": {
+        "en": "Masses M and 25M lie 18 m apart in a calibrated measurement setup. How far from mass M is the net gravitational field zero?",
+        "hi": "एक अंशांकित मापन व्यवस्था में M और 25M द्रव्यमान 18 m की दूरी पर स्थित हैं। M से कितनी दूरी पर कुल गुरुत्वीय क्षेत्र शून्य होगा?"
+      },
+      "options": [
+        {
+          "en": "3 m",
+          "hi": "3 m"
+        },
+        {
+          "en": "15 m",
+          "hi": "15 m"
+        },
+        {
+          "en": "9 m",
+          "hi": "9 m"
+        },
+        {
+          "en": "5 m",
+          "hi": "5 m"
+        }
+      ]
+    },
+    {
+      "id": "physics-gravitation_Q052",
+      "difficulty": "Hard",
+      "topic": "Gravitational Potential Energy",
+      "subtopic": "Large-Height Lifting Work",
+      "question": {
+        "en": "If mgR = 50 MJ for a satellite in a calibrated measurement setup, find the work needed to lift it from Earth's surface to height 4R.",
+        "hi": "एक अंशांकित मापन व्यवस्था में किसी उपग्रह के लिए mgR = 50 MJ है। इसे पृथ्वी की सतह से 4R ऊँचाई तक ले जाने में कितना कार्य लगेगा?"
+      },
+      "options": [
+        {
+          "en": "50 MJ",
+          "hi": "50 MJ"
+        },
+        {
+          "en": "10 MJ",
+          "hi": "10 MJ"
+        },
+        {
+          "en": "40 MJ",
+          "hi": "40 MJ"
+        },
+        {
+          "en": "80 MJ",
+          "hi": "80 MJ"
+        }
+      ]
+    },
+    {
+      "id": "physics-gravitation_Q053",
+      "difficulty": "Hard",
+      "topic": "Binary Stars",
+      "subtopic": "Orbital Speed Scaling",
+      "question": {
+        "en": "Two identical stars orbit their center of mass at speed 40 km/s in a calibrated measurement setup. If their separation becomes 4× larger, find the new orbital speed.",
+        "hi": "एक अंशांकित मापन व्यवस्था में दो समान तारे अपने द्रव्यमान केंद्र के परितः 40 km/s चाल से घूमते हैं। यदि उनके बीच की दूरी 4 गुना हो जाए, तो नई कक्षीय चाल क्या होगी?"
+      },
+      "options": [
+        {
+          "en": "40 km/s",
+          "hi": "40 km/s"
+        },
+        {
+          "en": "80 km/s",
+          "hi": "80 km/s"
+        },
+        {
+          "en": "10 km/s",
+          "hi": "10 km/s"
+        },
+        {
+          "en": "20 km/s",
+          "hi": "20 km/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-gravitation_Q054",
+      "difficulty": "Medium",
+      "topic": "Gravitational Potential",
+      "subtopic": "Two-Mass Midpoint Potential",
+      "question": {
+        "en": "Point masses 5M and 3M are separated by 2a in a calibrated measurement setup. What is the gravitational potential at their midpoint?",
+        "hi": "एक अंशांकित मापन व्यवस्था में 5M और 3M बिंदु द्रव्यमान 2a दूरी पर हैं। उनके मध्य बिंदु पर गुरुत्वीय विभव कितना है?"
+      },
+      "options": [
+        {
+          "en": "−2 GM/a",
+          "hi": "−2 GM/a"
+        },
+        {
+          "en": "−16 GM/a",
+          "hi": "−16 GM/a"
+        },
+        {
+          "en": "+8 GM/a",
+          "hi": "+8 GM/a"
+        },
+        {
+          "en": "−8 GM/a",
+          "hi": "−8 GM/a"
+        }
+      ]
+    },
+    {
+      "id": "physics-gravitation_Q055",
+      "difficulty": "Medium",
+      "topic": "Kepler's Laws",
+      "subtopic": "Perihelion-Aphelion Speeds",
+      "question": {
+        "en": "A comet in a calibrated measurement setup has aphelion distance 10 AU with speed 12 km/s and perihelion distance 5 AU. Find its perihelion speed.",
+        "hi": "एक अंशांकित मापन व्यवस्था में एक धूमकेतु की अपसौर दूरी 10 AU पर चाल 12 km/s है और उपसौर दूरी 5 AU है। इसकी उपसौर चाल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "12 km/s",
+          "hi": "12 km/s"
+        },
+        {
+          "en": "24 km/s",
+          "hi": "24 km/s"
+        },
+        {
+          "en": "48 km/s",
+          "hi": "48 km/s"
+        },
+        {
+          "en": "6 km/s",
+          "hi": "6 km/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-gravitation_Q056",
+      "difficulty": "Pro Max",
+      "topic": "Gravitational Energy",
+      "subtopic": "Impact Speed from Finite Height",
+      "question": {
+        "en": "On a planet with escape speed 18 km/s in a calibrated measurement setup, a meteorite is released from rest at height h = R/3. Find its impact speed.",
+        "hi": "एक अंशांकित मापन व्यवस्था में 18 km/s पलायन वेग वाले ग्रह पर R/3 ऊँचाई से विराम से छोड़ा गया उल्कापिंड सतह पर किस चाल से टकराएगा?"
+      },
+      "options": [
+        {
+          "en": "18 km/s",
+          "hi": "18 km/s"
+        },
+        {
+          "en": "12 km/s",
+          "hi": "12 km/s"
+        },
+        {
+          "en": "9 km/s",
+          "hi": "9 km/s"
+        },
+        {
+          "en": "36 km/s",
+          "hi": "36 km/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-gravitation_Q057",
+      "difficulty": "Easy",
+      "topic": "Variation of g",
+      "subtopic": "Altitude Reduction",
+      "question": {
+        "en": "An instrument weighs 60 N on Earth's surface within an isolated physical system. What is its weight at altitude h = 1R?",
+        "hi": "एक विलगित भौतिक निकाय के भीतर एक उपकरण का भार पृथ्वी की सतह पर 60 N है। h = 1R ऊँचाई पर इसका भार कितना होगा?"
+      },
+      "options": [
+        {
+          "en": "30 N",
+          "hi": "30 N"
+        },
+        {
+          "en": "60 N",
+          "hi": "60 N"
+        },
+        {
+          "en": "25 N",
+          "hi": "25 N"
+        },
+        {
+          "en": "15 N",
+          "hi": "15 N"
+        }
+      ]
+    },
+    {
+      "id": "physics-gravitation_Q058",
+      "difficulty": "Easy",
+      "topic": "Variation of g",
+      "subtopic": "Depth Inside Earth",
+      "question": {
+        "en": "Assuming uniform density within an isolated physical system, a 120 N mass is lowered to depth d = R/6. Find its weight there.",
+        "hi": "एक विलगित भौतिक निकाय के भीतर एकसमान घनत्व मानते हुए 120 N के पिंड को d = R/6 गहराई पर ले जाया जाता है। वहाँ इसका भार ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "20 N",
+          "hi": "20 N"
+        },
+        {
+          "en": "120 N",
+          "hi": "120 N"
+        },
+        {
+          "en": "110 N",
+          "hi": "110 N"
+        },
+        {
+          "en": "100 N",
+          "hi": "100 N"
+        }
+      ]
+    },
+    {
+      "id": "physics-gravitation_Q059",
+      "difficulty": "Medium",
+      "topic": "Kepler's Laws",
+      "subtopic": "Orbital Period Scaling",
+      "question": {
+        "en": "A planet orbits a star with period 2 year(s) within an isolated physical system. What would its period be at 9 times the orbital radius?",
+        "hi": "एक विलगित भौतिक निकाय के भीतर एक ग्रह तारे की परिक्रमा 2 वर्ष में करता है। 9 गुना कक्षीय त्रिज्या पर इसका आवर्तकाल क्या होगा?"
+      },
+      "options": [
+        {
+          "en": "18 years",
+          "hi": "18 वर्ष"
+        },
+        {
+          "en": "54 years",
+          "hi": "54 वर्ष"
+        },
+        {
+          "en": "6 years",
+          "hi": "6 वर्ष"
+        },
+        {
+          "en": "58 years",
+          "hi": "58 वर्ष"
+        }
+      ]
+    },
+    {
+      "id": "physics-gravitation_Q060",
+      "difficulty": "Medium",
+      "topic": "Escape Velocity",
+      "subtopic": "Constant-Density Scaling",
+      "question": {
+        "en": "A planet has the same mean density as a reference world with v_e = 11 km/s within an isolated physical system, but 6× its radius. Find its escape velocity.",
+        "hi": "एक विलगित भौतिक निकाय के भीतर एक ग्रह का औसत घनत्व v_e = 11 km/s वाले ग्रह के समान है, परंतु त्रिज्या 6 गुना है। इसका पलायन वेग ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "396 km/s",
+          "hi": "396 km/s"
+        },
+        {
+          "en": "66 km/s",
+          "hi": "66 km/s"
+        },
+        {
+          "en": "11 km/s",
+          "hi": "11 km/s"
+        },
+        {
+          "en": "71 km/s",
+          "hi": "71 km/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-gravitation_Q061",
+      "difficulty": "Medium",
+      "topic": "Orbital Energy",
+      "subtopic": "Escape Energy from Orbit",
+      "question": {
+        "en": "A satellite in a low circular orbit has kinetic energy 500 MJ within an isolated physical system. What total energy must be supplied to let it escape?",
+        "hi": "एक विलगित भौतिक निकाय के भीतर निम्न वृत्ताकार कक्षा में उपग्रह की गतिज ऊर्जा 500 MJ है। पलायन के लिए कितनी अतिरिक्त ऊर्जा देनी होगी?"
+      },
+      "options": [
+        {
+          "en": "1000 MJ",
+          "hi": "1000 MJ"
+        },
+        {
+          "en": "2000 MJ",
+          "hi": "2000 MJ"
+        },
+        {
+          "en": "250 MJ",
+          "hi": "250 MJ"
+        },
+        {
+          "en": "500 MJ",
+          "hi": "500 MJ"
+        }
+      ]
+    },
+    {
+      "id": "physics-gravitation_Q062",
+      "difficulty": "Easy",
+      "topic": "Newton's Law of Gravitation",
+      "subtopic": "Inverse-Square Separation",
+      "question": {
+        "en": "Two masses attract with force 80 N within an isolated physical system. If their separation is multiplied by 2, what is the new force?",
+        "hi": "एक विलगित भौतिक निकाय के भीतर दो द्रव्यमानों के बीच आकर्षण बल 80 N है। यदि उनके बीच की दूरी 2 गुना कर दी जाए, तो नया बल क्या होगा?"
+      },
+      "options": [
+        {
+          "en": "20 N",
+          "hi": "20 N"
+        },
+        {
+          "en": "40 N",
+          "hi": "40 N"
+        },
+        {
+          "en": "160 N",
+          "hi": "160 N"
+        },
+        {
+          "en": "23 N",
+          "hi": "23 N"
+        }
+      ]
+    },
+    {
+      "id": "physics-gravitation_Q063",
+      "difficulty": "Hard",
+      "topic": "Gravitational Field",
+      "subtopic": "Null Field Point",
+      "question": {
+        "en": "Masses M and 4M lie 12 m apart within an isolated physical system. How far from mass M is the net gravitational field zero?",
+        "hi": "एक विलगित भौतिक निकाय के भीतर M और 4M द्रव्यमान 12 m की दूरी पर स्थित हैं। M से कितनी दूरी पर कुल गुरुत्वीय क्षेत्र शून्य होगा?"
+      },
+      "options": [
+        {
+          "en": "8 m",
+          "hi": "8 m"
+        },
+        {
+          "en": "6 m",
+          "hi": "6 m"
+        },
+        {
+          "en": "1 m",
+          "hi": "1 m"
+        },
+        {
+          "en": "4 m",
+          "hi": "4 m"
+        }
+      ]
+    },
+    {
+      "id": "physics-gravitation_Q064",
+      "difficulty": "Hard",
+      "topic": "Gravitational Potential Energy",
+      "subtopic": "Large-Height Lifting Work",
+      "question": {
+        "en": "If mgR = 30 MJ for a satellite within an isolated physical system, find the work needed to lift it from Earth's surface to height 1R.",
+        "hi": "एक विलगित भौतिक निकाय के भीतर किसी उपग्रह के लिए mgR = 30 MJ है। इसे पृथ्वी की सतह से 1R ऊँचाई तक ले जाने में कितना कार्य लगेगा?"
+      },
+      "options": [
+        {
+          "en": "30 MJ",
+          "hi": "30 MJ"
+        },
+        {
+          "en": "25 MJ",
+          "hi": "25 MJ"
+        },
+        {
+          "en": "1 MJ",
+          "hi": "1 MJ"
+        },
+        {
+          "en": "15 MJ",
+          "hi": "15 MJ"
+        }
+      ]
+    },
+    {
+      "id": "physics-gravitation_Q065",
+      "difficulty": "Hard",
+      "topic": "Binary Stars",
+      "subtopic": "Orbital Speed Scaling",
+      "question": {
+        "en": "Two identical stars orbit their center of mass at speed 50 km/s within an isolated physical system. If their separation becomes 4× larger, find the new orbital speed.",
+        "hi": "एक विलगित भौतिक निकाय के भीतर दो समान तारे अपने द्रव्यमान केंद्र के परितः 50 km/s चाल से घूमते हैं। यदि उनके बीच की दूरी 4 गुना हो जाए, तो नई कक्षीय चाल क्या होगी?"
+      },
+      "options": [
+        {
+          "en": "50 km/s",
+          "hi": "50 km/s"
+        },
+        {
+          "en": "100 km/s",
+          "hi": "100 km/s"
+        },
+        {
+          "en": "12 km/s",
+          "hi": "12 km/s"
+        },
+        {
+          "en": "25 km/s",
+          "hi": "25 km/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-gravitation_Q066",
+      "difficulty": "Medium",
+      "topic": "Gravitational Potential",
+      "subtopic": "Two-Mass Midpoint Potential",
+      "question": {
+        "en": "Point masses 6M and 3M are separated by 2a within an isolated physical system. What is the gravitational potential at their midpoint?",
+        "hi": "एक विलगित भौतिक निकाय के भीतर 6M और 3M बिंदु द्रव्यमान 2a दूरी पर हैं। उनके मध्य बिंदु पर गुरुत्वीय विभव कितना है?"
+      },
+      "options": [
+        {
+          "en": "−3 GM/a",
+          "hi": "−3 GM/a"
+        },
+        {
+          "en": "−18 GM/a",
+          "hi": "−18 GM/a"
+        },
+        {
+          "en": "+9 GM/a",
+          "hi": "+9 GM/a"
+        },
+        {
+          "en": "−9 GM/a",
+          "hi": "−9 GM/a"
+        }
+      ]
+    },
+    {
+      "id": "physics-gravitation_Q067",
+      "difficulty": "Medium",
+      "topic": "Kepler's Laws",
+      "subtopic": "Perihelion-Aphelion Speeds",
+      "question": {
+        "en": "A comet within an isolated physical system has aphelion distance 6 AU with speed 14 km/s and perihelion distance 2 AU. Find its perihelion speed.",
+        "hi": "एक विलगित भौतिक निकाय के भीतर एक धूमकेतु की अपसौर दूरी 6 AU पर चाल 14 km/s है और उपसौर दूरी 2 AU है। इसकी उपसौर चाल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "14 km/s",
+          "hi": "14 km/s"
+        },
+        {
+          "en": "84 km/s",
+          "hi": "84 km/s"
+        },
+        {
+          "en": "45 km/s",
+          "hi": "45 km/s"
+        },
+        {
+          "en": "42 km/s",
+          "hi": "42 km/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-gravitation_Q068",
+      "difficulty": "Pro Max",
+      "topic": "Gravitational Energy",
+      "subtopic": "Impact Speed from Finite Height",
+      "question": {
+        "en": "On a planet with escape speed 20 km/s within an isolated physical system, a meteorite is released from rest at height h = R/3. Find its impact speed.",
+        "hi": "एक विलगित भौतिक निकाय के भीतर 20 km/s पलायन वेग वाले ग्रह पर R/3 ऊँचाई से विराम से छोड़ा गया उल्कापिंड सतह पर किस चाल से टकराएगा?"
+      },
+      "options": [
+        {
+          "en": "20 km/s",
+          "hi": "20 km/s"
+        },
+        {
+          "en": "13 km/s",
+          "hi": "13 km/s"
+        },
+        {
+          "en": "10 km/s",
+          "hi": "10 km/s"
+        },
+        {
+          "en": "40 km/s",
+          "hi": "40 km/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-gravitation_Q069",
+      "difficulty": "Easy",
+      "topic": "Variation of g",
+      "subtopic": "Altitude Reduction",
+      "question": {
+        "en": "An instrument weighs 135 N on Earth's surface during a benchtop test observation. What is its weight at altitude h = 2R?",
+        "hi": "एक बेंचटॉप परीक्षण अवलोकन के दौरान एक उपकरण का भार पृथ्वी की सतह पर 135 N है। h = 2R ऊँचाई पर इसका भार कितना होगा?"
+      },
+      "options": [
+        {
+          "en": "15 N",
+          "hi": "15 N"
+        },
+        {
+          "en": "45 N",
+          "hi": "45 N"
+        },
+        {
+          "en": "67 N",
+          "hi": "67 N"
+        },
+        {
+          "en": "30 N",
+          "hi": "30 N"
+        }
+      ]
+    },
+    {
+      "id": "physics-gravitation_Q070",
+      "difficulty": "Easy",
+      "topic": "Variation of g",
+      "subtopic": "Depth Inside Earth",
+      "question": {
+        "en": "Assuming uniform density during a benchtop test observation, a 60 N mass is lowered to depth d = R/2. Find its weight there.",
+        "hi": "एक बेंचटॉप परीक्षण अवलोकन के दौरान एकसमान घनत्व मानते हुए 60 N के पिंड को d = R/2 गहराई पर ले जाया जाता है। वहाँ इसका भार ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "60 N",
+          "hi": "60 N"
+        },
+        {
+          "en": "40 N",
+          "hi": "40 N"
+        },
+        {
+          "en": "15 N",
+          "hi": "15 N"
+        },
+        {
+          "en": "30 N",
+          "hi": "30 N"
+        }
+      ]
+    },
+    {
+      "id": "physics-gravitation_Q071",
+      "difficulty": "Medium",
+      "topic": "Kepler's Laws",
+      "subtopic": "Orbital Period Scaling",
+      "question": {
+        "en": "A planet orbits a star with period 2 year(s) during a benchtop test observation. What would its period be at 16 times the orbital radius?",
+        "hi": "एक बेंचटॉप परीक्षण अवलोकन के दौरान एक ग्रह तारे की परिक्रमा 2 वर्ष में करता है। 16 गुना कक्षीय त्रिज्या पर इसका आवर्तकाल क्या होगा?"
+      },
+      "options": [
+        {
+          "en": "32 years",
+          "hi": "32 वर्ष"
+        },
+        {
+          "en": "8 years",
+          "hi": "8 वर्ष"
+        },
+        {
+          "en": "132 years",
+          "hi": "132 वर्ष"
+        },
+        {
+          "en": "128 years",
+          "hi": "128 वर्ष"
+        }
+      ]
+    },
+    {
+      "id": "physics-gravitation_Q072",
+      "difficulty": "Medium",
+      "topic": "Escape Velocity",
+      "subtopic": "Constant-Density Scaling",
+      "question": {
+        "en": "A planet has the same mean density as a reference world with v_e = 12 km/s during a benchtop test observation, but 2× its radius. Find its escape velocity.",
+        "hi": "एक बेंचटॉप परीक्षण अवलोकन के दौरान एक ग्रह का औसत घनत्व v_e = 12 km/s वाले ग्रह के समान है, परंतु त्रिज्या 2 गुना है। इसका पलायन वेग ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "48 km/s",
+          "hi": "48 km/s"
+        },
+        {
+          "en": "12 km/s",
+          "hi": "12 km/s"
+        },
+        {
+          "en": "24 km/s",
+          "hi": "24 km/s"
+        },
+        {
+          "en": "29 km/s",
+          "hi": "29 km/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-gravitation_Q073",
+      "difficulty": "Medium",
+      "topic": "Orbital Energy",
+      "subtopic": "Escape Energy from Orbit",
+      "question": {
+        "en": "A satellite in a low circular orbit has kinetic energy 600 MJ during a benchtop test observation. What total energy must be supplied to let it escape?",
+        "hi": "एक बेंचटॉप परीक्षण अवलोकन के दौरान निम्न वृत्ताकार कक्षा में उपग्रह की गतिज ऊर्जा 600 MJ है। पलायन के लिए कितनी अतिरिक्त ऊर्जा देनी होगी?"
+      },
+      "options": [
+        {
+          "en": "600 MJ",
+          "hi": "600 MJ"
+        },
+        {
+          "en": "1200 MJ",
+          "hi": "1200 MJ"
+        },
+        {
+          "en": "2400 MJ",
+          "hi": "2400 MJ"
+        },
+        {
+          "en": "300 MJ",
+          "hi": "300 MJ"
+        }
+      ]
+    },
+    {
+      "id": "physics-gravitation_Q074",
+      "difficulty": "Easy",
+      "topic": "Newton's Law of Gravitation",
+      "subtopic": "Inverse-Square Separation",
+      "question": {
+        "en": "Two masses attract with force 96 N during a benchtop test observation. If their separation is multiplied by 2, what is the new force?",
+        "hi": "एक बेंचटॉप परीक्षण अवलोकन के दौरान दो द्रव्यमानों के बीच आकर्षण बल 96 N है। यदि उनके बीच की दूरी 2 गुना कर दी जाए, तो नया बल क्या होगा?"
+      },
+      "options": [
+        {
+          "en": "24 N",
+          "hi": "24 N"
+        },
+        {
+          "en": "48 N",
+          "hi": "48 N"
+        },
+        {
+          "en": "192 N",
+          "hi": "192 N"
+        },
+        {
+          "en": "27 N",
+          "hi": "27 N"
+        }
+      ]
+    },
+    {
+      "id": "physics-gravitation_Q075",
+      "difficulty": "Hard",
+      "topic": "Gravitational Field",
+      "subtopic": "Null Field Point",
+      "question": {
+        "en": "Masses M and 9M lie 16 m apart during a benchtop test observation. How far from mass M is the net gravitational field zero?",
+        "hi": "एक बेंचटॉप परीक्षण अवलोकन के दौरान M और 9M द्रव्यमान 16 m की दूरी पर स्थित हैं। M से कितनी दूरी पर कुल गुरुत्वीय क्षेत्र शून्य होगा?"
+      },
+      "options": [
+        {
+          "en": "12 m",
+          "hi": "12 m"
+        },
+        {
+          "en": "4 m",
+          "hi": "4 m"
+        },
+        {
+          "en": "8 m",
+          "hi": "8 m"
+        },
+        {
+          "en": "6 m",
+          "hi": "6 m"
+        }
+      ]
+    },
+    {
+      "id": "physics-gravitation_Q076",
+      "difficulty": "Hard",
+      "question": {
+        "en": "A planet has mass 8 times Earth's mass and radius 2 times Earth's radius. If Earth's escape velocity is 11.2 km/s, find the escape velocity on this planet.",
+        "hi": "एक ग्रह का द्रव्यमान पृथ्वी के द्रव्यमान का 8 गुना और त्रिज्या पृथ्वी की त्रिज्या की 2 गुनी है। यदि पृथ्वी पर पलायन वेग 11.2 km/s है, तो इस ग्रह पर पलायन वेग ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "22.4 km/s",
+          "hi": "22.4 km/s"
+        },
+        {
+          "en": "28",
+          "hi": "28"
+        },
+        {
+          "en": "44.8",
+          "hi": "44.8"
+        },
+        {
+          "en": "11.2",
+          "hi": "11.2"
+        }
+      ]
+    },
+    {
+      "id": "physics-gravitation_Q077",
+      "difficulty": "Hard",
+      "question": {
+        "en": "A particle of mass m is released from rest on the axis of a fixed uniform ring of mass M and radius R at a distance √3 R from its center. Find its speed as it passes through the center.",
+        "hi": "M द्रव्यमान और R त्रिज्या के स्थिर एकसमान वलय के अक्ष पर केंद्र से √3 R दूरी पर विरामावस्था से छोड़े गए m द्रव्यमान के कण की केंद्र से गुजरते समय चाल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "√(GM/R)",
+          "hi": "√(GM/R)"
+        },
+        {
+          "en": "√(2GM/R)",
+          "hi": "√(2GM/R)"
+        },
+        {
+          "en": "√(3GM/2R)",
+          "hi": "√(3GM/2R)"
+        },
+        {
+          "en": "√(GM/2R)",
+          "hi": "√(GM/2R)"
+        }
+      ]
+    },
+    {
+      "id": "physics-gravitation_Q078",
+      "difficulty": "Hard",
+      "topic": "Gravitational Potential Energy",
+      "subtopic": "Large-Height Lifting Work",
+      "question": {
+        "en": "If mgR = 45 MJ for a satellite during a benchtop test observation, find the work needed to lift it from Earth's surface to height 2R.",
+        "hi": "एक बेंचटॉप परीक्षण अवलोकन के दौरान किसी उपग्रह के लिए mgR = 45 MJ है। इसे पृथ्वी की सतह से 2R ऊँचाई तक ले जाने में कितना कार्य लगेगा?"
+      },
+      "options": [
+        {
+          "en": "30 MJ",
+          "hi": "30 MJ"
+        },
+        {
+          "en": "45 MJ",
+          "hi": "45 MJ"
+        },
+        {
+          "en": "15 MJ",
+          "hi": "15 MJ"
+        },
+        {
+          "en": "40 MJ",
+          "hi": "40 MJ"
+        }
+      ]
+    },
+    {
+      "id": "physics-gravitation_Q079",
+      "difficulty": "Hard",
+      "topic": "Binary Stars",
+      "subtopic": "Orbital Speed Scaling",
+      "question": {
+        "en": "Two identical stars orbit their center of mass at speed 60 km/s during a benchtop test observation. If their separation becomes 4× larger, find the new orbital speed.",
+        "hi": "एक बेंचटॉप परीक्षण अवलोकन के दौरान दो समान तारे अपने द्रव्यमान केंद्र के परितः 60 km/s चाल से घूमते हैं। यदि उनके बीच की दूरी 4 गुना हो जाए, तो नई कक्षीय चाल क्या होगी?"
+      },
+      "options": [
+        {
+          "en": "30 km/s",
+          "hi": "30 km/s"
+        },
+        {
+          "en": "60 km/s",
+          "hi": "60 km/s"
+        },
+        {
+          "en": "120 km/s",
+          "hi": "120 km/s"
+        },
+        {
+          "en": "15 km/s",
+          "hi": "15 km/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-gravitation_Q080",
+      "difficulty": "Medium",
+      "topic": "Gravitational Potential",
+      "subtopic": "Two-Mass Midpoint Potential",
+      "question": {
+        "en": "Point masses 2M and 4M are separated by 2a during a benchtop test observation. What is the gravitational potential at their midpoint?",
+        "hi": "एक बेंचटॉप परीक्षण अवलोकन के दौरान 2M और 4M बिंदु द्रव्यमान 2a दूरी पर हैं। उनके मध्य बिंदु पर गुरुत्वीय विभव कितना है?"
+      },
+      "options": [
+        {
+          "en": "−2 GM/a",
+          "hi": "−2 GM/a"
+        },
+        {
+          "en": "−12 GM/a",
+          "hi": "−12 GM/a"
+        },
+        {
+          "en": "−6 GM/a",
+          "hi": "−6 GM/a"
+        },
+        {
+          "en": "+6 GM/a",
+          "hi": "+6 GM/a"
+        }
+      ]
+    },
+    {
+      "id": "physics-gravitation_Q081",
+      "difficulty": "Medium",
+      "topic": "Kepler's Laws",
+      "subtopic": "Perihelion-Aphelion Speeds",
+      "question": {
+        "en": "A comet during a benchtop test observation has aphelion distance 9 AU with speed 6 km/s and perihelion distance 3 AU. Find its perihelion speed.",
+        "hi": "एक बेंचटॉप परीक्षण अवलोकन के दौरान एक धूमकेतु की अपसौर दूरी 9 AU पर चाल 6 km/s है और उपसौर दूरी 3 AU है। इसकी उपसौर चाल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "6 km/s",
+          "hi": "6 km/s"
+        },
+        {
+          "en": "36 km/s",
+          "hi": "36 km/s"
+        },
+        {
+          "en": "18 km/s",
+          "hi": "18 km/s"
+        },
+        {
+          "en": "2 km/s",
+          "hi": "2 km/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-gravitation_Q082",
+      "difficulty": "Pro Max",
+      "topic": "Gravitational Energy",
+      "subtopic": "Impact Speed from Finite Height",
+      "question": {
+        "en": "On a planet with escape speed 22 km/s during a benchtop test observation, a meteorite is released from rest at height h = R/3. Find its impact speed.",
+        "hi": "एक बेंचटॉप परीक्षण अवलोकन के दौरान 22 km/s पलायन वेग वाले ग्रह पर R/3 ऊँचाई से विराम से छोड़ा गया उल्कापिंड सतह पर किस चाल से टकराएगा?"
+      },
+      "options": [
+        {
+          "en": "22 km/s",
+          "hi": "22 km/s"
+        },
+        {
+          "en": "14 km/s",
+          "hi": "14 km/s"
+        },
+        {
+          "en": "11 km/s",
+          "hi": "11 km/s"
+        },
+        {
+          "en": "44 km/s",
+          "hi": "44 km/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-gravitation_Q083",
+      "difficulty": "Easy",
+      "topic": "Variation of g",
+      "subtopic": "Altitude Reduction",
+      "question": {
+        "en": "An instrument weighs 240 N on Earth's surface for a standard reference apparatus. What is its weight at altitude h = 3R?",
+        "hi": "एक मानक संदर्भ उपकरण के लिए एक उपकरण का भार पृथ्वी की सतह पर 240 N है। h = 3R ऊँचाई पर इसका भार कितना होगा?"
+      },
+      "options": [
+        {
+          "en": "60 N",
+          "hi": "60 N"
+        },
+        {
+          "en": "15 N",
+          "hi": "15 N"
+        },
+        {
+          "en": "80 N",
+          "hi": "80 N"
+        },
+        {
+          "en": "30 N",
+          "hi": "30 N"
+        }
+      ]
+    },
+    {
+      "id": "physics-gravitation_Q084",
+      "difficulty": "Easy",
+      "topic": "Variation of g",
+      "subtopic": "Depth Inside Earth",
+      "question": {
+        "en": "Assuming uniform density for a standard reference apparatus, a 90 N mass is lowered to depth d = R/3. Find its weight there.",
+        "hi": "एक मानक संदर्भ उपकरण के लिए एकसमान घनत्व मानते हुए 90 N के पिंड को d = R/3 गहराई पर ले जाया जाता है। वहाँ इसका भार ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "60 N",
+          "hi": "60 N"
+        },
+        {
+          "en": "30 N",
+          "hi": "30 N"
+        },
+        {
+          "en": "90 N",
+          "hi": "90 N"
+        },
+        {
+          "en": "70 N",
+          "hi": "70 N"
+        }
+      ]
+    },
+    {
+      "id": "physics-gravitation_Q085",
+      "difficulty": "Medium",
+      "topic": "Kepler's Laws",
+      "subtopic": "Orbital Period Scaling",
+      "question": {
+        "en": "A planet orbits a star with period 3 year(s) for a standard reference apparatus. What would its period be at 4 times the orbital radius?",
+        "hi": "एक मानक संदर्भ उपकरण के लिए एक ग्रह तारे की परिक्रमा 3 वर्ष में करता है। 4 गुना कक्षीय त्रिज्या पर इसका आवर्तकाल क्या होगा?"
+      },
+      "options": [
+        {
+          "en": "24 years",
+          "hi": "24 वर्ष"
+        },
+        {
+          "en": "12 years",
+          "hi": "12 वर्ष"
+        },
+        {
+          "en": "6 years",
+          "hi": "6 वर्ष"
+        },
+        {
+          "en": "28 years",
+          "hi": "28 वर्ष"
+        }
+      ]
+    },
+    {
+      "id": "physics-gravitation_Q086",
+      "difficulty": "Medium",
+      "topic": "Escape Velocity",
+      "subtopic": "Constant-Density Scaling",
+      "question": {
+        "en": "A planet has the same mean density as a reference world with v_e = 12 km/s for a standard reference apparatus, but 3× its radius. Find its escape velocity.",
+        "hi": "एक मानक संदर्भ उपकरण के लिए एक ग्रह का औसत घनत्व v_e = 12 km/s वाले ग्रह के समान है, परंतु त्रिज्या 3 गुना है। इसका पलायन वेग ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "108 km/s",
+          "hi": "108 km/s"
+        },
+        {
+          "en": "12 km/s",
+          "hi": "12 km/s"
+        },
+        {
+          "en": "41 km/s",
+          "hi": "41 km/s"
+        },
+        {
+          "en": "36 km/s",
+          "hi": "36 km/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-gravitation_Q087",
+      "difficulty": "Medium",
+      "topic": "Orbital Energy",
+      "subtopic": "Escape Energy from Orbit",
+      "question": {
+        "en": "A satellite in a low circular orbit has kinetic energy 700 MJ for a standard reference apparatus. What total energy must be supplied to let it escape?",
+        "hi": "एक मानक संदर्भ उपकरण के लिए निम्न वृत्ताकार कक्षा में उपग्रह की गतिज ऊर्जा 700 MJ है। पलायन के लिए कितनी अतिरिक्त ऊर्जा देनी होगी?"
+      },
+      "options": [
+        {
+          "en": "700 MJ",
+          "hi": "700 MJ"
+        },
+        {
+          "en": "1400 MJ",
+          "hi": "1400 MJ"
+        },
+        {
+          "en": "2800 MJ",
+          "hi": "2800 MJ"
+        },
+        {
+          "en": "350 MJ",
+          "hi": "350 MJ"
+        }
+      ]
+    },
+    {
+      "id": "physics-gravitation_Q088",
+      "difficulty": "Easy",
+      "topic": "Newton's Law of Gravitation",
+      "subtopic": "Inverse-Square Separation",
+      "question": {
+        "en": "Two masses attract with force 18 N for a standard reference apparatus. If their separation is multiplied by 3, what is the new force?",
+        "hi": "एक मानक संदर्भ उपकरण के लिए दो द्रव्यमानों के बीच आकर्षण बल 18 N है। यदि उनके बीच की दूरी 3 गुना कर दी जाए, तो नया बल क्या होगा?"
+      },
+      "options": [
+        {
+          "en": "6 N",
+          "hi": "6 N"
+        },
+        {
+          "en": "54 N",
+          "hi": "54 N"
+        },
+        {
+          "en": "5 N",
+          "hi": "5 N"
+        },
+        {
+          "en": "2 N",
+          "hi": "2 N"
+        }
+      ]
+    },
+    {
+      "id": "physics-gravitation_Q089",
+      "difficulty": "Hard",
+      "topic": "Gravitational Field",
+      "subtopic": "Null Field Point",
+      "question": {
+        "en": "Masses M and 16M lie 20 m apart for a standard reference apparatus. How far from mass M is the net gravitational field zero?",
+        "hi": "एक मानक संदर्भ उपकरण के लिए M और 16M द्रव्यमान 20 m की दूरी पर स्थित हैं। M से कितनी दूरी पर कुल गुरुत्वीय क्षेत्र शून्य होगा?"
+      },
+      "options": [
+        {
+          "en": "16 m",
+          "hi": "16 m"
+        },
+        {
+          "en": "4 m",
+          "hi": "4 m"
+        },
+        {
+          "en": "10 m",
+          "hi": "10 m"
+        },
+        {
+          "en": "6 m",
+          "hi": "6 m"
+        }
+      ]
+    },
+    {
+      "id": "physics-gravitation_Q090",
+      "difficulty": "Hard",
+      "topic": "Gravitational Potential Energy",
+      "subtopic": "Large-Height Lifting Work",
+      "question": {
+        "en": "If mgR = 60 MJ for a satellite for a standard reference apparatus, find the work needed to lift it from Earth's surface to height 3R.",
+        "hi": "एक मानक संदर्भ उपकरण के लिए किसी उपग्रह के लिए mgR = 60 MJ है। इसे पृथ्वी की सतह से 3R ऊँचाई तक ले जाने में कितना कार्य लगेगा?"
+      },
+      "options": [
+        {
+          "en": "45 MJ",
+          "hi": "45 MJ"
+        },
+        {
+          "en": "60 MJ",
+          "hi": "60 MJ"
+        },
+        {
+          "en": "15 MJ",
+          "hi": "15 MJ"
+        },
+        {
+          "en": "55 MJ",
+          "hi": "55 MJ"
+        }
+      ]
+    },
+    {
+      "id": "physics-gravitation_Q091",
+      "difficulty": "Hard",
+      "topic": "Binary Stars",
+      "subtopic": "Orbital Speed Scaling",
+      "question": {
+        "en": "Two identical stars orbit their center of mass at speed 70 km/s for a standard reference apparatus. If their separation becomes 4× larger, find the new orbital speed.",
+        "hi": "एक मानक संदर्भ उपकरण के लिए दो समान तारे अपने द्रव्यमान केंद्र के परितः 70 km/s चाल से घूमते हैं। यदि उनके बीच की दूरी 4 गुना हो जाए, तो नई कक्षीय चाल क्या होगी?"
+      },
+      "options": [
+        {
+          "en": "35 km/s",
+          "hi": "35 km/s"
+        },
+        {
+          "en": "70 km/s",
+          "hi": "70 km/s"
+        },
+        {
+          "en": "140 km/s",
+          "hi": "140 km/s"
+        },
+        {
+          "en": "17 km/s",
+          "hi": "17 km/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-gravitation_Q092",
+      "difficulty": "Medium",
+      "topic": "Gravitational Potential",
+      "subtopic": "Two-Mass Midpoint Potential",
+      "question": {
+        "en": "Point masses 3M and 4M are separated by 2a for a standard reference apparatus. What is the gravitational potential at their midpoint?",
+        "hi": "एक मानक संदर्भ उपकरण के लिए 3M और 4M बिंदु द्रव्यमान 2a दूरी पर हैं। उनके मध्य बिंदु पर गुरुत्वीय विभव कितना है?"
+      },
+      "options": [
+        {
+          "en": "−7 GM/a",
+          "hi": "−7 GM/a"
+        },
+        {
+          "en": "−1 GM/a",
+          "hi": "−1 GM/a"
+        },
+        {
+          "en": "−14 GM/a",
+          "hi": "−14 GM/a"
+        },
+        {
+          "en": "+7 GM/a",
+          "hi": "+7 GM/a"
+        }
+      ]
+    },
+    {
+      "id": "physics-gravitation_Q093",
+      "difficulty": "Medium",
+      "topic": "Kepler's Laws",
+      "subtopic": "Perihelion-Aphelion Speeds",
+      "question": {
+        "en": "A comet for a standard reference apparatus has aphelion distance 12 AU with speed 8 km/s and perihelion distance 4 AU. Find its perihelion speed.",
+        "hi": "एक मानक संदर्भ उपकरण के लिए एक धूमकेतु की अपसौर दूरी 12 AU पर चाल 8 km/s है और उपसौर दूरी 4 AU है। इसकी उपसौर चाल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "8 km/s",
+          "hi": "8 km/s"
+        },
+        {
+          "en": "24 km/s",
+          "hi": "24 km/s"
+        },
+        {
+          "en": "48 km/s",
+          "hi": "48 km/s"
+        },
+        {
+          "en": "27 km/s",
+          "hi": "27 km/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-gravitation_Q094",
+      "difficulty": "Pro Max",
+      "topic": "Gravitational Energy",
+      "subtopic": "Impact Speed from Finite Height",
+      "question": {
+        "en": "On a planet with escape speed 24 km/s for a standard reference apparatus, a meteorite is released from rest at height h = R/3. Find its impact speed.",
+        "hi": "एक मानक संदर्भ उपकरण के लिए 24 km/s पलायन वेग वाले ग्रह पर R/3 ऊँचाई से विराम से छोड़ा गया उल्कापिंड सतह पर किस चाल से टकराएगा?"
+      },
+      "options": [
+        {
+          "en": "12 km/s",
+          "hi": "12 km/s"
+        },
+        {
+          "en": "24 km/s",
+          "hi": "24 km/s"
+        },
+        {
+          "en": "15 km/s",
+          "hi": "15 km/s"
+        },
+        {
+          "en": "48 km/s",
+          "hi": "48 km/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-gravitation_Q095",
+      "difficulty": "Easy",
+      "topic": "Variation of g",
+      "subtopic": "Altitude Reduction",
+      "question": {
+        "en": "An instrument weighs 375 N on Earth's surface in an idealized theoretical model. What is its weight at altitude h = 4R?",
+        "hi": "एक आदर्श सैद्धांतिक मॉडल में एक उपकरण का भार पृथ्वी की सतह पर 375 N है। h = 4R ऊँचाई पर इसका भार कितना होगा?"
+      },
+      "options": [
+        {
+          "en": "15 N",
+          "hi": "15 N"
+        },
+        {
+          "en": "75 N",
+          "hi": "75 N"
+        },
+        {
+          "en": "93 N",
+          "hi": "93 N"
+        },
+        {
+          "en": "30 N",
+          "hi": "30 N"
+        }
+      ]
+    },
+    {
+      "id": "physics-gravitation_Q096",
+      "difficulty": "Easy",
+      "topic": "Variation of g",
+      "subtopic": "Depth Inside Earth",
+      "question": {
+        "en": "Assuming uniform density in an idealized theoretical model, a 120 N mass is lowered to depth d = R/4. Find its weight there.",
+        "hi": "एक आदर्श सैद्धांतिक मॉडल में एकसमान घनत्व मानते हुए 120 N के पिंड को d = R/4 गहराई पर ले जाया जाता है। वहाँ इसका भार ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "90 N",
+          "hi": "90 N"
+        },
+        {
+          "en": "30 N",
+          "hi": "30 N"
+        },
+        {
+          "en": "120 N",
+          "hi": "120 N"
+        },
+        {
+          "en": "100 N",
+          "hi": "100 N"
+        }
+      ]
+    },
+    {
+      "id": "physics-gravitation_Q097",
+      "difficulty": "Medium",
+      "topic": "Kepler's Laws",
+      "subtopic": "Orbital Period Scaling",
+      "question": {
+        "en": "A planet orbits a star with period 3 year(s) in an idealized theoretical model. What would its period be at 9 times the orbital radius?",
+        "hi": "एक आदर्श सैद्धांतिक मॉडल में एक ग्रह तारे की परिक्रमा 3 वर्ष में करता है। 9 गुना कक्षीय त्रिज्या पर इसका आवर्तकाल क्या होगा?"
+      },
+      "options": [
+        {
+          "en": "27 years",
+          "hi": "27 वर्ष"
+        },
+        {
+          "en": "9 years",
+          "hi": "9 वर्ष"
+        },
+        {
+          "en": "81 years",
+          "hi": "81 वर्ष"
+        },
+        {
+          "en": "85 years",
+          "hi": "85 वर्ष"
+        }
+      ]
+    },
+    {
+      "id": "physics-gravitation_Q098",
+      "difficulty": "Medium",
+      "topic": "Escape Velocity",
+      "subtopic": "Constant-Density Scaling",
+      "question": {
+        "en": "A planet has the same mean density as a reference world with v_e = 12 km/s in an idealized theoretical model, but 4× its radius. Find its escape velocity.",
+        "hi": "एक आदर्श सैद्धांतिक मॉडल में एक ग्रह का औसत घनत्व v_e = 12 km/s वाले ग्रह के समान है, परंतु त्रिज्या 4 गुना है। इसका पलायन वेग ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "192 km/s",
+          "hi": "192 km/s"
+        },
+        {
+          "en": "12 km/s",
+          "hi": "12 km/s"
+        },
+        {
+          "en": "48 km/s",
+          "hi": "48 km/s"
+        },
+        {
+          "en": "53 km/s",
+          "hi": "53 km/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-gravitation_Q099",
+      "difficulty": "Medium",
+      "topic": "Orbital Energy",
+      "subtopic": "Escape Energy from Orbit",
+      "question": {
+        "en": "A satellite in a low circular orbit has kinetic energy 800 MJ in an idealized theoretical model. What total energy must be supplied to let it escape?",
+        "hi": "एक आदर्श सैद्धांतिक मॉडल में निम्न वृत्ताकार कक्षा में उपग्रह की गतिज ऊर्जा 800 MJ है। पलायन के लिए कितनी अतिरिक्त ऊर्जा देनी होगी?"
+      },
+      "options": [
+        {
+          "en": "1600 MJ",
+          "hi": "1600 MJ"
+        },
+        {
+          "en": "3200 MJ",
+          "hi": "3200 MJ"
+        },
+        {
+          "en": "800 MJ",
+          "hi": "800 MJ"
+        },
+        {
+          "en": "400 MJ",
+          "hi": "400 MJ"
+        }
+      ]
+    },
+    {
+      "id": "physics-gravitation_Q100",
+      "difficulty": "Easy",
+      "topic": "Newton's Law of Gravitation",
+      "subtopic": "Inverse-Square Separation",
+      "question": {
+        "en": "Two masses attract with force 27 N in an idealized theoretical model. If their separation is multiplied by 3, what is the new force?",
+        "hi": "एक आदर्श सैद्धांतिक मॉडल में दो द्रव्यमानों के बीच आकर्षण बल 27 N है। यदि उनके बीच की दूरी 3 गुना कर दी जाए, तो नया बल क्या होगा?"
+      },
+      "options": [
+        {
+          "en": "9 N",
+          "hi": "9 N"
+        },
+        {
+          "en": "81 N",
+          "hi": "81 N"
+        },
+        {
+          "en": "6 N",
+          "hi": "6 N"
+        },
+        {
+          "en": "3 N",
+          "hi": "3 N"
+        }
+      ]
+    },
+    {
+      "id": "physics-gravitation_Q101",
+      "difficulty": "Hard",
+      "topic": "Gravitational Field",
+      "subtopic": "Null Field Point",
+      "question": {
+        "en": "Masses M and 25M lie 24 m apart in an idealized theoretical model. How far from mass M is the net gravitational field zero?",
+        "hi": "एक आदर्श सैद्धांतिक मॉडल में M और 25M द्रव्यमान 24 m की दूरी पर स्थित हैं। M से कितनी दूरी पर कुल गुरुत्वीय क्षेत्र शून्य होगा?"
+      },
+      "options": [
+        {
+          "en": "20 m",
+          "hi": "20 m"
+        },
+        {
+          "en": "12 m",
+          "hi": "12 m"
+        },
+        {
+          "en": "4 m",
+          "hi": "4 m"
+        },
+        {
+          "en": "6 m",
+          "hi": "6 m"
+        }
+      ]
+    },
+    {
+      "id": "physics-gravitation_Q102",
+      "difficulty": "Hard",
+      "topic": "Gravitational Potential Energy",
+      "subtopic": "Large-Height Lifting Work",
+      "question": {
+        "en": "If mgR = 75 MJ for a satellite in an idealized theoretical model, find the work needed to lift it from Earth's surface to height 4R.",
+        "hi": "एक आदर्श सैद्धांतिक मॉडल में किसी उपग्रह के लिए mgR = 75 MJ है। इसे पृथ्वी की सतह से 4R ऊँचाई तक ले जाने में कितना कार्य लगेगा?"
+      },
+      "options": [
+        {
+          "en": "60 MJ",
+          "hi": "60 MJ"
+        },
+        {
+          "en": "75 MJ",
+          "hi": "75 MJ"
+        },
+        {
+          "en": "15 MJ",
+          "hi": "15 MJ"
+        },
+        {
+          "en": "70 MJ",
+          "hi": "70 MJ"
+        }
+      ]
+    },
+    {
+      "id": "physics-gravitation_Q103",
+      "difficulty": "Hard",
+      "topic": "Binary Stars",
+      "subtopic": "Orbital Speed Scaling",
+      "question": {
+        "en": "Two identical stars orbit their center of mass at speed 80 km/s in an idealized theoretical model. If their separation becomes 4× larger, find the new orbital speed.",
+        "hi": "एक आदर्श सैद्धांतिक मॉडल में दो समान तारे अपने द्रव्यमान केंद्र के परितः 80 km/s चाल से घूमते हैं। यदि उनके बीच की दूरी 4 गुना हो जाए, तो नई कक्षीय चाल क्या होगी?"
+      },
+      "options": [
+        {
+          "en": "80 km/s",
+          "hi": "80 km/s"
+        },
+        {
+          "en": "160 km/s",
+          "hi": "160 km/s"
+        },
+        {
+          "en": "40 km/s",
+          "hi": "40 km/s"
+        },
+        {
+          "en": "20 km/s",
+          "hi": "20 km/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-gravitation_Q104",
+      "difficulty": "Medium",
+      "topic": "Gravitational Potential",
+      "subtopic": "Two-Mass Midpoint Potential",
+      "question": {
+        "en": "Point masses 4M and 4M are separated by 2a in an idealized theoretical model. What is the gravitational potential at their midpoint?",
+        "hi": "एक आदर्श सैद्धांतिक मॉडल में 4M और 4M बिंदु द्रव्यमान 2a दूरी पर हैं। उनके मध्य बिंदु पर गुरुत्वीय विभव कितना है?"
+      },
+      "options": [
+        {
+          "en": "−8 GM/a",
+          "hi": "−8 GM/a"
+        },
+        {
+          "en": "−0 GM/a",
+          "hi": "−0 GM/a"
+        },
+        {
+          "en": "−16 GM/a",
+          "hi": "−16 GM/a"
+        },
+        {
+          "en": "+8 GM/a",
+          "hi": "+8 GM/a"
+        }
+      ]
+    },
+    {
+      "id": "physics-gravitation_Q105",
+      "difficulty": "Medium",
+      "topic": "Kepler's Laws",
+      "subtopic": "Perihelion-Aphelion Speeds",
+      "question": {
+        "en": "A comet in an idealized theoretical model has aphelion distance 15 AU with speed 10 km/s and perihelion distance 5 AU. Find its perihelion speed.",
+        "hi": "एक आदर्श सैद्धांतिक मॉडल में एक धूमकेतु की अपसौर दूरी 15 AU पर चाल 10 km/s है और उपसौर दूरी 5 AU है। इसकी उपसौर चाल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "10 km/s",
+          "hi": "10 km/s"
+        },
+        {
+          "en": "60 km/s",
+          "hi": "60 km/s"
+        },
+        {
+          "en": "33 km/s",
+          "hi": "33 km/s"
+        },
+        {
+          "en": "30 km/s",
+          "hi": "30 km/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-gravitation_Q106",
+      "difficulty": "Pro Max",
+      "topic": "Gravitational Energy",
+      "subtopic": "Impact Speed from Finite Height",
+      "question": {
+        "en": "On a planet with escape speed 26 km/s in an idealized theoretical model, a meteorite is released from rest at height h = R/3. Find its impact speed.",
+        "hi": "एक आदर्श सैद्धांतिक मॉडल में 26 km/s पलायन वेग वाले ग्रह पर R/3 ऊँचाई से विराम से छोड़ा गया उल्कापिंड सतह पर किस चाल से टकराएगा?"
+      },
+      "options": [
+        {
+          "en": "26 km/s",
+          "hi": "26 km/s"
+        },
+        {
+          "en": "16 km/s",
+          "hi": "16 km/s"
+        },
+        {
+          "en": "13 km/s",
+          "hi": "13 km/s"
+        },
+        {
+          "en": "52 km/s",
+          "hi": "52 km/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-gravitation_Q107",
+      "difficulty": "Easy",
+      "topic": "Variation of g",
+      "subtopic": "Altitude Reduction",
+      "question": {
+        "en": "An instrument weighs 80 N on Earth's surface during an analytical evaluation. What is its weight at altitude h = 1R?",
+        "hi": "एक विश्लेषणात्मक मूल्यांकन के दौरान एक उपकरण का भार पृथ्वी की सतह पर 80 N है। h = 1R ऊँचाई पर इसका भार कितना होगा?"
+      },
+      "options": [
+        {
+          "en": "20 N",
+          "hi": "20 N"
+        },
+        {
+          "en": "40 N",
+          "hi": "40 N"
+        },
+        {
+          "en": "80 N",
+          "hi": "80 N"
+        },
+        {
+          "en": "30 N",
+          "hi": "30 N"
+        }
+      ]
+    },
+    {
+      "id": "physics-gravitation_Q108",
+      "difficulty": "Easy",
+      "topic": "Variation of g",
+      "subtopic": "Depth Inside Earth",
+      "question": {
+        "en": "Assuming uniform density during an analytical evaluation, a 150 N mass is lowered to depth d = R/5. Find its weight there.",
+        "hi": "एक विश्लेषणात्मक मूल्यांकन के दौरान एकसमान घनत्व मानते हुए 150 N के पिंड को d = R/5 गहराई पर ले जाया जाता है। वहाँ इसका भार ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "120 N",
+          "hi": "120 N"
+        },
+        {
+          "en": "30 N",
+          "hi": "30 N"
+        },
+        {
+          "en": "150 N",
+          "hi": "150 N"
+        },
+        {
+          "en": "130 N",
+          "hi": "130 N"
+        }
+      ]
+    },
+    {
+      "id": "physics-gravitation_Q109",
+      "difficulty": "Medium",
+      "topic": "Kepler's Laws",
+      "subtopic": "Orbital Period Scaling",
+      "question": {
+        "en": "A planet orbits a star with period 3 year(s) during an analytical evaluation. What would its period be at 16 times the orbital radius?",
+        "hi": "एक विश्लेषणात्मक मूल्यांकन के दौरान एक ग्रह तारे की परिक्रमा 3 वर्ष में करता है। 16 गुना कक्षीय त्रिज्या पर इसका आवर्तकाल क्या होगा?"
+      },
+      "options": [
+        {
+          "en": "192 years",
+          "hi": "192 वर्ष"
+        },
+        {
+          "en": "48 years",
+          "hi": "48 वर्ष"
+        },
+        {
+          "en": "12 years",
+          "hi": "12 वर्ष"
+        },
+        {
+          "en": "196 years",
+          "hi": "196 वर्ष"
+        }
+      ]
+    },
+    {
+      "id": "physics-gravitation_Q110",
+      "difficulty": "Medium",
+      "topic": "Escape Velocity",
+      "subtopic": "Constant-Density Scaling",
+      "question": {
+        "en": "A planet has the same mean density as a reference world with v_e = 12 km/s during an analytical evaluation, but 5× its radius. Find its escape velocity.",
+        "hi": "एक विश्लेषणात्मक मूल्यांकन के दौरान एक ग्रह का औसत घनत्व v_e = 12 km/s वाले ग्रह के समान है, परंतु त्रिज्या 5 गुना है। इसका पलायन वेग ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "300 km/s",
+          "hi": "300 km/s"
+        },
+        {
+          "en": "60 km/s",
+          "hi": "60 km/s"
+        },
+        {
+          "en": "12 km/s",
+          "hi": "12 km/s"
+        },
+        {
+          "en": "65 km/s",
+          "hi": "65 km/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-gravitation_Q111",
+      "difficulty": "Medium",
+      "topic": "Orbital Energy",
+      "subtopic": "Escape Energy from Orbit",
+      "question": {
+        "en": "A satellite in a low circular orbit has kinetic energy 900 MJ during an analytical evaluation. What total energy must be supplied to let it escape?",
+        "hi": "एक विश्लेषणात्मक मूल्यांकन के दौरान निम्न वृत्ताकार कक्षा में उपग्रह की गतिज ऊर्जा 900 MJ है। पलायन के लिए कितनी अतिरिक्त ऊर्जा देनी होगी?"
+      },
+      "options": [
+        {
+          "en": "1800 MJ",
+          "hi": "1800 MJ"
+        },
+        {
+          "en": "3600 MJ",
+          "hi": "3600 MJ"
+        },
+        {
+          "en": "900 MJ",
+          "hi": "900 MJ"
+        },
+        {
+          "en": "450 MJ",
+          "hi": "450 MJ"
+        }
+      ]
+    },
+    {
+      "id": "physics-gravitation_Q112",
+      "difficulty": "Easy",
+      "topic": "Newton's Law of Gravitation",
+      "subtopic": "Inverse-Square Separation",
+      "question": {
+        "en": "Two masses attract with force 36 N during an analytical evaluation. If their separation is multiplied by 3, what is the new force?",
+        "hi": "एक विश्लेषणात्मक मूल्यांकन के दौरान दो द्रव्यमानों के बीच आकर्षण बल 36 N है। यदि उनके बीच की दूरी 3 गुना कर दी जाए, तो नया बल क्या होगा?"
+      },
+      "options": [
+        {
+          "en": "4 N",
+          "hi": "4 N"
+        },
+        {
+          "en": "12 N",
+          "hi": "12 N"
+        },
+        {
+          "en": "108 N",
+          "hi": "108 N"
+        },
+        {
+          "en": "7 N",
+          "hi": "7 N"
+        }
+      ]
+    },
+    {
+      "id": "physics-gravitation_Q113",
+      "difficulty": "Hard",
+      "topic": "Gravitational Field",
+      "subtopic": "Null Field Point",
+      "question": {
+        "en": "Masses M and 4M lie 15 m apart during an analytical evaluation. How far from mass M is the net gravitational field zero?",
+        "hi": "एक विश्लेषणात्मक मूल्यांकन के दौरान M और 4M द्रव्यमान 15 m की दूरी पर स्थित हैं। M से कितनी दूरी पर कुल गुरुत्वीय क्षेत्र शून्य होगा?"
+      },
+      "options": [
+        {
+          "en": "10 m",
+          "hi": "10 m"
+        },
+        {
+          "en": "5 m",
+          "hi": "5 m"
+        },
+        {
+          "en": "7 m",
+          "hi": "7 m"
+        },
+        {
+          "en": "1 m",
+          "hi": "1 m"
+        }
+      ]
+    },
+    {
+      "id": "physics-gravitation_Q114",
+      "difficulty": "Hard",
+      "topic": "Gravitational Potential Energy",
+      "subtopic": "Large-Height Lifting Work",
+      "question": {
+        "en": "If mgR = 40 MJ for a satellite during an analytical evaluation, find the work needed to lift it from Earth's surface to height 1R.",
+        "hi": "एक विश्लेषणात्मक मूल्यांकन के दौरान किसी उपग्रह के लिए mgR = 40 MJ है। इसे पृथ्वी की सतह से 1R ऊँचाई तक ले जाने में कितना कार्य लगेगा?"
+      },
+      "options": [
+        {
+          "en": "40 MJ",
+          "hi": "40 MJ"
+        },
+        {
+          "en": "30 MJ",
+          "hi": "30 MJ"
+        },
+        {
+          "en": "20 MJ",
+          "hi": "20 MJ"
+        },
+        {
+          "en": "1 MJ",
+          "hi": "1 MJ"
+        }
+      ]
+    },
+    {
+      "id": "physics-gravitation_Q115",
+      "difficulty": "Hard",
+      "topic": "Binary Stars",
+      "subtopic": "Orbital Speed Scaling",
+      "question": {
+        "en": "Two identical stars orbit their center of mass at speed 10 km/s during an analytical evaluation. If their separation becomes 4× larger, find the new orbital speed.",
+        "hi": "एक विश्लेषणात्मक मूल्यांकन के दौरान दो समान तारे अपने द्रव्यमान केंद्र के परितः 10 km/s चाल से घूमते हैं। यदि उनके बीच की दूरी 4 गुना हो जाए, तो नई कक्षीय चाल क्या होगी?"
+      },
+      "options": [
+        {
+          "en": "5 km/s",
+          "hi": "5 km/s"
+        },
+        {
+          "en": "10 km/s",
+          "hi": "10 km/s"
+        },
+        {
+          "en": "20 km/s",
+          "hi": "20 km/s"
+        },
+        {
+          "en": "2 km/s",
+          "hi": "2 km/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-gravitation_Q116",
+      "difficulty": "Medium",
+      "topic": "Gravitational Potential",
+      "subtopic": "Two-Mass Midpoint Potential",
+      "question": {
+        "en": "Point masses 5M and 4M are separated by 2a during an analytical evaluation. What is the gravitational potential at their midpoint?",
+        "hi": "एक विश्लेषणात्मक मूल्यांकन के दौरान 5M और 4M बिंदु द्रव्यमान 2a दूरी पर हैं। उनके मध्य बिंदु पर गुरुत्वीय विभव कितना है?"
+      },
+      "options": [
+        {
+          "en": "−9 GM/a",
+          "hi": "−9 GM/a"
+        },
+        {
+          "en": "−1 GM/a",
+          "hi": "−1 GM/a"
+        },
+        {
+          "en": "−18 GM/a",
+          "hi": "−18 GM/a"
+        },
+        {
+          "en": "+9 GM/a",
+          "hi": "+9 GM/a"
+        }
+      ]
+    },
+    {
+      "id": "physics-gravitation_Q117",
+      "difficulty": "Medium",
+      "topic": "Kepler's Laws",
+      "subtopic": "Perihelion-Aphelion Speeds",
+      "question": {
+        "en": "A comet during an analytical evaluation has aphelion distance 8 AU with speed 12 km/s and perihelion distance 2 AU. Find its perihelion speed.",
+        "hi": "एक विश्लेषणात्मक मूल्यांकन के दौरान एक धूमकेतु की अपसौर दूरी 8 AU पर चाल 12 km/s है और उपसौर दूरी 2 AU है। इसकी उपसौर चाल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "12 km/s",
+          "hi": "12 km/s"
+        },
+        {
+          "en": "48 km/s",
+          "hi": "48 km/s"
+        },
+        {
+          "en": "96 km/s",
+          "hi": "96 km/s"
+        },
+        {
+          "en": "3 km/s",
+          "hi": "3 km/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-gravitation_Q118",
+      "difficulty": "Pro Max",
+      "topic": "Gravitational Energy",
+      "subtopic": "Impact Speed from Finite Height",
+      "question": {
+        "en": "On a planet with escape speed 28 km/s during an analytical evaluation, a meteorite is released from rest at height h = R/3. Find its impact speed.",
+        "hi": "एक विश्लेषणात्मक मूल्यांकन के दौरान 28 km/s पलायन वेग वाले ग्रह पर R/3 ऊँचाई से विराम से छोड़ा गया उल्कापिंड सतह पर किस चाल से टकराएगा?"
+      },
+      "options": [
+        {
+          "en": "28 km/s",
+          "hi": "28 km/s"
+        },
+        {
+          "en": "17 km/s",
+          "hi": "17 km/s"
+        },
+        {
+          "en": "56 km/s",
+          "hi": "56 km/s"
+        },
+        {
+          "en": "14 km/s",
+          "hi": "14 km/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-gravitation_Q119",
+      "difficulty": "Easy",
+      "topic": "Variation of g",
+      "subtopic": "Altitude Reduction",
+      "question": {
+        "en": "An instrument weighs 180 N on Earth's surface under frictionless standard conditions. What is its weight at altitude h = 2R?",
+        "hi": "घर्षणरहित मानक परिस्थितियों में एक उपकरण का भार पृथ्वी की सतह पर 180 N है। h = 2R ऊँचाई पर इसका भार कितना होगा?"
+      },
+      "options": [
+        {
+          "en": "60 N",
+          "hi": "60 N"
+        },
+        {
+          "en": "90 N",
+          "hi": "90 N"
+        },
+        {
+          "en": "20 N",
+          "hi": "20 N"
+        },
+        {
+          "en": "40 N",
+          "hi": "40 N"
+        }
+      ]
+    },
+    {
+      "id": "physics-gravitation_Q120",
+      "difficulty": "Easy",
+      "topic": "Variation of g",
+      "subtopic": "Depth Inside Earth",
+      "question": {
+        "en": "Assuming uniform density under frictionless standard conditions, a 180 N mass is lowered to depth d = R/6. Find its weight there.",
+        "hi": "घर्षणरहित मानक परिस्थितियों में एकसमान घनत्व मानते हुए 180 N के पिंड को d = R/6 गहराई पर ले जाया जाता है। वहाँ इसका भार ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "150 N",
+          "hi": "150 N"
+        },
+        {
+          "en": "30 N",
+          "hi": "30 N"
+        },
+        {
+          "en": "180 N",
+          "hi": "180 N"
+        },
+        {
+          "en": "160 N",
+          "hi": "160 N"
+        }
+      ]
+    },
+    {
+      "id": "physics-gravitation_Q121",
+      "difficulty": "Medium",
+      "topic": "Kepler's Laws",
+      "subtopic": "Orbital Period Scaling",
+      "question": {
+        "en": "A planet orbits a star with period 4 year(s) under frictionless standard conditions. What would its period be at 4 times the orbital radius?",
+        "hi": "घर्षणरहित मानक परिस्थितियों में एक ग्रह तारे की परिक्रमा 4 वर्ष में करता है। 4 गुना कक्षीय त्रिज्या पर इसका आवर्तकाल क्या होगा?"
+      },
+      "options": [
+        {
+          "en": "16 years",
+          "hi": "16 वर्ष"
+        },
+        {
+          "en": "8 years",
+          "hi": "8 वर्ष"
+        },
+        {
+          "en": "36 years",
+          "hi": "36 वर्ष"
+        },
+        {
+          "en": "32 years",
+          "hi": "32 वर्ष"
+        }
+      ]
+    },
+    {
+      "id": "physics-gravitation_Q122",
+      "difficulty": "Medium",
+      "topic": "Escape Velocity",
+      "subtopic": "Constant-Density Scaling",
+      "question": {
+        "en": "A planet has the same mean density as a reference world with v_e = 12 km/s under frictionless standard conditions, but 6× its radius. Find its escape velocity.",
+        "hi": "घर्षणरहित मानक परिस्थितियों में एक ग्रह का औसत घनत्व v_e = 12 km/s वाले ग्रह के समान है, परंतु त्रिज्या 6 गुना है। इसका पलायन वेग ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "432 km/s",
+          "hi": "432 km/s"
+        },
+        {
+          "en": "72 km/s",
+          "hi": "72 km/s"
+        },
+        {
+          "en": "12 km/s",
+          "hi": "12 km/s"
+        },
+        {
+          "en": "77 km/s",
+          "hi": "77 km/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-gravitation_Q123",
+      "difficulty": "Medium",
+      "topic": "Orbital Energy",
+      "subtopic": "Escape Energy from Orbit",
+      "question": {
+        "en": "A satellite in a low circular orbit has kinetic energy 1000 MJ under frictionless standard conditions. What total energy must be supplied to let it escape?",
+        "hi": "घर्षणरहित मानक परिस्थितियों में निम्न वृत्ताकार कक्षा में उपग्रह की गतिज ऊर्जा 1000 MJ है। पलायन के लिए कितनी अतिरिक्त ऊर्जा देनी होगी?"
+      },
+      "options": [
+        {
+          "en": "2000 MJ",
+          "hi": "2000 MJ"
+        },
+        {
+          "en": "4000 MJ",
+          "hi": "4000 MJ"
+        },
+        {
+          "en": "1000 MJ",
+          "hi": "1000 MJ"
+        },
+        {
+          "en": "500 MJ",
+          "hi": "500 MJ"
+        }
+      ]
+    },
+    {
+      "id": "physics-gravitation_Q124",
+      "difficulty": "Easy",
+      "topic": "Newton's Law of Gravitation",
+      "subtopic": "Inverse-Square Separation",
+      "question": {
+        "en": "Two masses attract with force 45 N under frictionless standard conditions. If their separation is multiplied by 3, what is the new force?",
+        "hi": "घर्षणरहित मानक परिस्थितियों में दो द्रव्यमानों के बीच आकर्षण बल 45 N है। यदि उनके बीच की दूरी 3 गुना कर दी जाए, तो नया बल क्या होगा?"
+      },
+      "options": [
+        {
+          "en": "5 N",
+          "hi": "5 N"
+        },
+        {
+          "en": "15 N",
+          "hi": "15 N"
+        },
+        {
+          "en": "135 N",
+          "hi": "135 N"
+        },
+        {
+          "en": "8 N",
+          "hi": "8 N"
+        }
+      ]
+    },
+    {
+      "id": "physics-gravitation_Q125",
+      "difficulty": "Hard",
+      "topic": "Gravitational Field",
+      "subtopic": "Null Field Point",
+      "question": {
+        "en": "Masses M and 9M lie 20 m apart under frictionless standard conditions. How far from mass M is the net gravitational field zero?",
+        "hi": "घर्षणरहित मानक परिस्थितियों में M और 9M द्रव्यमान 20 m की दूरी पर स्थित हैं। M से कितनी दूरी पर कुल गुरुत्वीय क्षेत्र शून्य होगा?"
+      },
+      "options": [
+        {
+          "en": "15 m",
+          "hi": "15 m"
+        },
+        {
+          "en": "5 m",
+          "hi": "5 m"
+        },
+        {
+          "en": "10 m",
+          "hi": "10 m"
+        },
+        {
+          "en": "7 m",
+          "hi": "7 m"
+        }
+      ]
+    },
+    {
+      "id": "physics-gravitation_Q126",
+      "difficulty": "Hard",
+      "topic": "Gravitational Potential Energy",
+      "subtopic": "Large-Height Lifting Work",
+      "question": {
+        "en": "If mgR = 60 MJ for a satellite under frictionless standard conditions, find the work needed to lift it from Earth's surface to height 2R.",
+        "hi": "घर्षणरहित मानक परिस्थितियों में किसी उपग्रह के लिए mgR = 60 MJ है। इसे पृथ्वी की सतह से 2R ऊँचाई तक ले जाने में कितना कार्य लगेगा?"
+      },
+      "options": [
+        {
+          "en": "40 MJ",
+          "hi": "40 MJ"
+        },
+        {
+          "en": "60 MJ",
+          "hi": "60 MJ"
+        },
+        {
+          "en": "20 MJ",
+          "hi": "20 MJ"
+        },
+        {
+          "en": "50 MJ",
+          "hi": "50 MJ"
+        }
+      ]
+    },
+    {
+      "id": "physics-gravitation_Q127",
+      "difficulty": "Hard",
+      "topic": "Binary Stars",
+      "subtopic": "Orbital Speed Scaling",
+      "question": {
+        "en": "Two identical stars orbit their center of mass at speed 20 km/s under frictionless standard conditions. If their separation becomes 4× larger, find the new orbital speed.",
+        "hi": "घर्षणरहित मानक परिस्थितियों में दो समान तारे अपने द्रव्यमान केंद्र के परितः 20 km/s चाल से घूमते हैं। यदि उनके बीच की दूरी 4 गुना हो जाए, तो नई कक्षीय चाल क्या होगी?"
+      },
+      "options": [
+        {
+          "en": "20 km/s",
+          "hi": "20 km/s"
+        },
+        {
+          "en": "40 km/s",
+          "hi": "40 km/s"
+        },
+        {
+          "en": "5 km/s",
+          "hi": "5 km/s"
+        },
+        {
+          "en": "10 km/s",
+          "hi": "10 km/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-gravitation_Q128",
+      "difficulty": "Medium",
+      "topic": "Gravitational Potential",
+      "subtopic": "Two-Mass Midpoint Potential",
+      "question": {
+        "en": "Point masses 6M and 4M are separated by 2a under frictionless standard conditions. What is the gravitational potential at their midpoint?",
+        "hi": "घर्षणरहित मानक परिस्थितियों में 6M और 4M बिंदु द्रव्यमान 2a दूरी पर हैं। उनके मध्य बिंदु पर गुरुत्वीय विभव कितना है?"
+      },
+      "options": [
+        {
+          "en": "−2 GM/a",
+          "hi": "−2 GM/a"
+        },
+        {
+          "en": "−20 GM/a",
+          "hi": "−20 GM/a"
+        },
+        {
+          "en": "−10 GM/a",
+          "hi": "−10 GM/a"
+        },
+        {
+          "en": "+10 GM/a",
+          "hi": "+10 GM/a"
+        }
+      ]
+    },
+    {
+      "id": "physics-gravitation_Q129",
+      "difficulty": "Medium",
+      "topic": "Kepler's Laws",
+      "subtopic": "Perihelion-Aphelion Speeds",
+      "question": {
+        "en": "A comet under frictionless standard conditions has aphelion distance 12 AU with speed 14 km/s and perihelion distance 3 AU. Find its perihelion speed.",
+        "hi": "घर्षणरहित मानक परिस्थितियों में एक धूमकेतु की अपसौर दूरी 12 AU पर चाल 14 km/s है और उपसौर दूरी 3 AU है। इसकी उपसौर चाल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "14 km/s",
+          "hi": "14 km/s"
+        },
+        {
+          "en": "56 km/s",
+          "hi": "56 km/s"
+        },
+        {
+          "en": "112 km/s",
+          "hi": "112 km/s"
+        },
+        {
+          "en": "59 km/s",
+          "hi": "59 km/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-gravitation_Q130",
+      "difficulty": "Pro Max",
+      "topic": "Gravitational Energy",
+      "subtopic": "Impact Speed from Finite Height",
+      "question": {
+        "en": "On a planet with escape speed 30 km/s under frictionless standard conditions, a meteorite is released from rest at height h = R/3. Find its impact speed.",
+        "hi": "घर्षणरहित मानक परिस्थितियों में 30 km/s पलायन वेग वाले ग्रह पर R/3 ऊँचाई से विराम से छोड़ा गया उल्कापिंड सतह पर किस चाल से टकराएगा?"
+      },
+      "options": [
+        {
+          "en": "30 km/s",
+          "hi": "30 km/s"
+        },
+        {
+          "en": "18 km/s",
+          "hi": "18 km/s"
+        },
+        {
+          "en": "60 km/s",
+          "hi": "60 km/s"
+        },
+        {
+          "en": "15 km/s",
+          "hi": "15 km/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-gravitation_Q131",
+      "difficulty": "Easy",
+      "topic": "Variation of g",
+      "subtopic": "Altitude Reduction",
+      "question": {
+        "en": "An instrument weighs 320 N on Earth's surface for a steady-state physical configuration. What is its weight at altitude h = 3R?",
+        "hi": "एक स्थायी-अवस्था भौतिक विन्यास के लिए एक उपकरण का भार पृथ्वी की सतह पर 320 N है। h = 3R ऊँचाई पर इसका भार कितना होगा?"
+      },
+      "options": [
+        {
+          "en": "20 N",
+          "hi": "20 N"
+        },
+        {
+          "en": "80 N",
+          "hi": "80 N"
+        },
+        {
+          "en": "106 N",
+          "hi": "106 N"
+        },
+        {
+          "en": "40 N",
+          "hi": "40 N"
+        }
+      ]
+    },
+    {
+      "id": "physics-gravitation_Q132",
+      "difficulty": "Easy",
+      "topic": "Variation of g",
+      "subtopic": "Depth Inside Earth",
+      "question": {
+        "en": "Assuming uniform density for a steady-state physical configuration, a 80 N mass is lowered to depth d = R/2. Find its weight there.",
+        "hi": "एक स्थायी-अवस्था भौतिक विन्यास के लिए एकसमान घनत्व मानते हुए 80 N के पिंड को d = R/2 गहराई पर ले जाया जाता है। वहाँ इसका भार ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "40 N",
+          "hi": "40 N"
+        },
+        {
+          "en": "80 N",
+          "hi": "80 N"
+        },
+        {
+          "en": "50 N",
+          "hi": "50 N"
+        },
+        {
+          "en": "20 N",
+          "hi": "20 N"
+        }
+      ]
+    },
+    {
+      "id": "physics-gravitation_Q133",
+      "difficulty": "Medium",
+      "topic": "Kepler's Laws",
+      "subtopic": "Orbital Period Scaling",
+      "question": {
+        "en": "A planet orbits a star with period 4 year(s) for a steady-state physical configuration. What would its period be at 9 times the orbital radius?",
+        "hi": "एक स्थायी-अवस्था भौतिक विन्यास के लिए एक ग्रह तारे की परिक्रमा 4 वर्ष में करता है। 9 गुना कक्षीय त्रिज्या पर इसका आवर्तकाल क्या होगा?"
+      },
+      "options": [
+        {
+          "en": "36 years",
+          "hi": "36 वर्ष"
+        },
+        {
+          "en": "12 years",
+          "hi": "12 वर्ष"
+        },
+        {
+          "en": "112 years",
+          "hi": "112 वर्ष"
+        },
+        {
+          "en": "108 years",
+          "hi": "108 वर्ष"
+        }
+      ]
+    },
+    {
+      "id": "physics-gravitation_Q134",
+      "difficulty": "Medium",
+      "topic": "Escape Velocity",
+      "subtopic": "Constant-Density Scaling",
+      "question": {
+        "en": "A planet has the same mean density as a reference world with v_e = 13 km/s for a steady-state physical configuration, but 2× its radius. Find its escape velocity.",
+        "hi": "एक स्थायी-अवस्था भौतिक विन्यास के लिए एक ग्रह का औसत घनत्व v_e = 13 km/s वाले ग्रह के समान है, परंतु त्रिज्या 2 गुना है। इसका पलायन वेग ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "52 km/s",
+          "hi": "52 km/s"
+        },
+        {
+          "en": "13 km/s",
+          "hi": "13 km/s"
+        },
+        {
+          "en": "26 km/s",
+          "hi": "26 km/s"
+        },
+        {
+          "en": "31 km/s",
+          "hi": "31 km/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-gravitation_Q135",
+      "difficulty": "Medium",
+      "topic": "Orbital Energy",
+      "subtopic": "Escape Energy from Orbit",
+      "question": {
+        "en": "A satellite in a low circular orbit has kinetic energy 100 MJ for a steady-state physical configuration. What total energy must be supplied to let it escape?",
+        "hi": "एक स्थायी-अवस्था भौतिक विन्यास के लिए निम्न वृत्ताकार कक्षा में उपग्रह की गतिज ऊर्जा 100 MJ है। पलायन के लिए कितनी अतिरिक्त ऊर्जा देनी होगी?"
+      },
+      "options": [
+        {
+          "en": "100 MJ",
+          "hi": "100 MJ"
+        },
+        {
+          "en": "200 MJ",
+          "hi": "200 MJ"
+        },
+        {
+          "en": "400 MJ",
+          "hi": "400 MJ"
+        },
+        {
+          "en": "50 MJ",
+          "hi": "50 MJ"
+        }
+      ]
+    },
+    {
+      "id": "physics-gravitation_Q136",
+      "difficulty": "Easy",
+      "topic": "Newton's Law of Gravitation",
+      "subtopic": "Inverse-Square Separation",
+      "question": {
+        "en": "Two masses attract with force 54 N for a steady-state physical configuration. If their separation is multiplied by 3, what is the new force?",
+        "hi": "एक स्थायी-अवस्था भौतिक विन्यास के लिए दो द्रव्यमानों के बीच आकर्षण बल 54 N है। यदि उनके बीच की दूरी 3 गुना कर दी जाए, तो नया बल क्या होगा?"
+      },
+      "options": [
+        {
+          "en": "18 N",
+          "hi": "18 N"
+        },
+        {
+          "en": "162 N",
+          "hi": "162 N"
+        },
+        {
+          "en": "9 N",
+          "hi": "9 N"
+        },
+        {
+          "en": "6 N",
+          "hi": "6 N"
+        }
+      ]
+    },
+    {
+      "id": "physics-gravitation_Q137",
+      "difficulty": "Hard",
+      "topic": "Gravitational Field",
+      "subtopic": "Null Field Point",
+      "question": {
+        "en": "Masses M and 16M lie 25 m apart for a steady-state physical configuration. How far from mass M is the net gravitational field zero?",
+        "hi": "एक स्थायी-अवस्था भौतिक विन्यास के लिए M और 16M द्रव्यमान 25 m की दूरी पर स्थित हैं। M से कितनी दूरी पर कुल गुरुत्वीय क्षेत्र शून्य होगा?"
+      },
+      "options": [
+        {
+          "en": "20 m",
+          "hi": "20 m"
+        },
+        {
+          "en": "12 m",
+          "hi": "12 m"
+        },
+        {
+          "en": "5 m",
+          "hi": "5 m"
+        },
+        {
+          "en": "7 m",
+          "hi": "7 m"
+        }
+      ]
+    },
+    {
+      "id": "physics-gravitation_Q138",
+      "difficulty": "Hard",
+      "topic": "Gravitational Potential Energy",
+      "subtopic": "Large-Height Lifting Work",
+      "question": {
+        "en": "If mgR = 80 MJ for a satellite for a steady-state physical configuration, find the work needed to lift it from Earth's surface to height 3R.",
+        "hi": "एक स्थायी-अवस्था भौतिक विन्यास के लिए किसी उपग्रह के लिए mgR = 80 MJ है। इसे पृथ्वी की सतह से 3R ऊँचाई तक ले जाने में कितना कार्य लगेगा?"
+      },
+      "options": [
+        {
+          "en": "80 MJ",
+          "hi": "80 MJ"
+        },
+        {
+          "en": "60 MJ",
+          "hi": "60 MJ"
+        },
+        {
+          "en": "20 MJ",
+          "hi": "20 MJ"
+        },
+        {
+          "en": "70 MJ",
+          "hi": "70 MJ"
+        }
+      ]
+    },
+    {
+      "id": "physics-gravitation_Q139",
+      "difficulty": "Hard",
+      "topic": "Binary Stars",
+      "subtopic": "Orbital Speed Scaling",
+      "question": {
+        "en": "Two identical stars orbit their center of mass at speed 30 km/s for a steady-state physical configuration. If their separation becomes 4× larger, find the new orbital speed.",
+        "hi": "एक स्थायी-अवस्था भौतिक विन्यास के लिए दो समान तारे अपने द्रव्यमान केंद्र के परितः 30 km/s चाल से घूमते हैं। यदि उनके बीच की दूरी 4 गुना हो जाए, तो नई कक्षीय चाल क्या होगी?"
+      },
+      "options": [
+        {
+          "en": "15 km/s",
+          "hi": "15 km/s"
+        },
+        {
+          "en": "30 km/s",
+          "hi": "30 km/s"
+        },
+        {
+          "en": "60 km/s",
+          "hi": "60 km/s"
+        },
+        {
+          "en": "7 km/s",
+          "hi": "7 km/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-gravitation_Q140",
+      "difficulty": "Medium",
+      "topic": "Gravitational Potential",
+      "subtopic": "Two-Mass Midpoint Potential",
+      "question": {
+        "en": "Point masses 2M and 5M are separated by 2a for a steady-state physical configuration. What is the gravitational potential at their midpoint?",
+        "hi": "एक स्थायी-अवस्था भौतिक विन्यास के लिए 2M और 5M बिंदु द्रव्यमान 2a दूरी पर हैं। उनके मध्य बिंदु पर गुरुत्वीय विभव कितना है?"
+      },
+      "options": [
+        {
+          "en": "−3 GM/a",
+          "hi": "−3 GM/a"
+        },
+        {
+          "en": "−7 GM/a",
+          "hi": "−7 GM/a"
+        },
+        {
+          "en": "−14 GM/a",
+          "hi": "−14 GM/a"
+        },
+        {
+          "en": "+7 GM/a",
+          "hi": "+7 GM/a"
+        }
+      ]
+    },
+    {
+      "id": "physics-gravitation_Q141",
+      "difficulty": "Medium",
+      "topic": "Kepler's Laws",
+      "subtopic": "Perihelion-Aphelion Speeds",
+      "question": {
+        "en": "A comet for a steady-state physical configuration has aphelion distance 16 AU with speed 6 km/s and perihelion distance 4 AU. Find its perihelion speed.",
+        "hi": "एक स्थायी-अवस्था भौतिक विन्यास के लिए एक धूमकेतु की अपसौर दूरी 16 AU पर चाल 6 km/s है और उपसौर दूरी 4 AU है। इसकी उपसौर चाल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "6 km/s",
+          "hi": "6 km/s"
+        },
+        {
+          "en": "48 km/s",
+          "hi": "48 km/s"
+        },
+        {
+          "en": "24 km/s",
+          "hi": "24 km/s"
+        },
+        {
+          "en": "27 km/s",
+          "hi": "27 km/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-gravitation_Q142",
+      "difficulty": "Pro Max",
+      "topic": "Gravitational Energy",
+      "subtopic": "Impact Speed from Finite Height",
+      "question": {
+        "en": "On a planet with escape speed 32 km/s for a steady-state physical configuration, a meteorite is released from rest at height h = R/3. Find its impact speed.",
+        "hi": "एक स्थायी-अवस्था भौतिक विन्यास के लिए 32 km/s पलायन वेग वाले ग्रह पर R/3 ऊँचाई से विराम से छोड़ा गया उल्कापिंड सतह पर किस चाल से टकराएगा?"
+      },
+      "options": [
+        {
+          "en": "32 km/s",
+          "hi": "32 km/s"
+        },
+        {
+          "en": "19 km/s",
+          "hi": "19 km/s"
+        },
+        {
+          "en": "16 km/s",
+          "hi": "16 km/s"
+        },
+        {
+          "en": "64 km/s",
+          "hi": "64 km/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-gravitation_Q143",
+      "difficulty": "Easy",
+      "topic": "Variation of g",
+      "subtopic": "Altitude Reduction",
+      "question": {
+        "en": "An instrument weighs 500 N on Earth's surface in a classroom demonstration rig. What is its weight at altitude h = 4R?",
+        "hi": "एक कक्षा प्रदर्शन उपकरण में एक उपकरण का भार पृथ्वी की सतह पर 500 N है। h = 4R ऊँचाई पर इसका भार कितना होगा?"
+      },
+      "options": [
+        {
+          "en": "100 N",
+          "hi": "100 N"
+        },
+        {
+          "en": "125 N",
+          "hi": "125 N"
+        },
+        {
+          "en": "20 N",
+          "hi": "20 N"
+        },
+        {
+          "en": "40 N",
+          "hi": "40 N"
+        }
+      ]
+    },
+    {
+      "id": "physics-gravitation_Q144",
+      "difficulty": "Easy",
+      "topic": "Variation of g",
+      "subtopic": "Depth Inside Earth",
+      "question": {
+        "en": "Assuming uniform density in a classroom demonstration rig, a 120 N mass is lowered to depth d = R/3. Find its weight there.",
+        "hi": "एक कक्षा प्रदर्शन उपकरण में एकसमान घनत्व मानते हुए 120 N के पिंड को d = R/3 गहराई पर ले जाया जाता है। वहाँ इसका भार ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "40 N",
+          "hi": "40 N"
+        },
+        {
+          "en": "80 N",
+          "hi": "80 N"
+        },
+        {
+          "en": "120 N",
+          "hi": "120 N"
+        },
+        {
+          "en": "90 N",
+          "hi": "90 N"
+        }
+      ]
+    },
+    {
+      "id": "physics-gravitation_Q145",
+      "difficulty": "Medium",
+      "topic": "Kepler's Laws",
+      "subtopic": "Orbital Period Scaling",
+      "question": {
+        "en": "A planet orbits a star with period 4 year(s) in a classroom demonstration rig. What would its period be at 16 times the orbital radius?",
+        "hi": "एक कक्षा प्रदर्शन उपकरण में एक ग्रह तारे की परिक्रमा 4 वर्ष में करता है। 16 गुना कक्षीय त्रिज्या पर इसका आवर्तकाल क्या होगा?"
+      },
+      "options": [
+        {
+          "en": "64 years",
+          "hi": "64 वर्ष"
+        },
+        {
+          "en": "16 years",
+          "hi": "16 वर्ष"
+        },
+        {
+          "en": "256 years",
+          "hi": "256 वर्ष"
+        },
+        {
+          "en": "260 years",
+          "hi": "260 वर्ष"
+        }
+      ]
+    },
+    {
+      "id": "physics-gravitation_Q146",
+      "difficulty": "Medium",
+      "topic": "Escape Velocity",
+      "subtopic": "Constant-Density Scaling",
+      "question": {
+        "en": "A planet has the same mean density as a reference world with v_e = 13 km/s in a classroom demonstration rig, but 3× its radius. Find its escape velocity.",
+        "hi": "एक कक्षा प्रदर्शन उपकरण में एक ग्रह का औसत घनत्व v_e = 13 km/s वाले ग्रह के समान है, परंतु त्रिज्या 3 गुना है। इसका पलायन वेग ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "117 km/s",
+          "hi": "117 km/s"
+        },
+        {
+          "en": "39 km/s",
+          "hi": "39 km/s"
+        },
+        {
+          "en": "13 km/s",
+          "hi": "13 km/s"
+        },
+        {
+          "en": "44 km/s",
+          "hi": "44 km/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-gravitation_Q147",
+      "difficulty": "Medium",
+      "topic": "Orbital Energy",
+      "subtopic": "Escape Energy from Orbit",
+      "question": {
+        "en": "A satellite in a low circular orbit has kinetic energy 200 MJ in a classroom demonstration rig. What total energy must be supplied to let it escape?",
+        "hi": "एक कक्षा प्रदर्शन उपकरण में निम्न वृत्ताकार कक्षा में उपग्रह की गतिज ऊर्जा 200 MJ है। पलायन के लिए कितनी अतिरिक्त ऊर्जा देनी होगी?"
+      },
+      "options": [
+        {
+          "en": "400 MJ",
+          "hi": "400 MJ"
+        },
+        {
+          "en": "800 MJ",
+          "hi": "800 MJ"
+        },
+        {
+          "en": "100 MJ",
+          "hi": "100 MJ"
+        },
+        {
+          "en": "200 MJ",
+          "hi": "200 MJ"
+        }
+      ]
+    },
+    {
+      "id": "physics-gravitation_Q148",
+      "difficulty": "Easy",
+      "topic": "Newton's Law of Gravitation",
+      "subtopic": "Inverse-Square Separation",
+      "question": {
+        "en": "Two masses attract with force 63 N in a classroom demonstration rig. If their separation is multiplied by 3, what is the new force?",
+        "hi": "एक कक्षा प्रदर्शन उपकरण में दो द्रव्यमानों के बीच आकर्षण बल 63 N है। यदि उनके बीच की दूरी 3 गुना कर दी जाए, तो नया बल क्या होगा?"
+      },
+      "options": [
+        {
+          "en": "21 N",
+          "hi": "21 N"
+        },
+        {
+          "en": "7 N",
+          "hi": "7 N"
+        },
+        {
+          "en": "189 N",
+          "hi": "189 N"
+        },
+        {
+          "en": "10 N",
+          "hi": "10 N"
+        }
+      ]
+    },
+    {
+      "id": "physics-gravitation_Q149",
+      "difficulty": "Hard",
+      "topic": "Gravitational Field",
+      "subtopic": "Null Field Point",
+      "question": {
+        "en": "Masses M and 25M lie 30 m apart in a classroom demonstration rig. How far from mass M is the net gravitational field zero?",
+        "hi": "एक कक्षा प्रदर्शन उपकरण में M और 25M द्रव्यमान 30 m की दूरी पर स्थित हैं। M से कितनी दूरी पर कुल गुरुत्वीय क्षेत्र शून्य होगा?"
+      },
+      "options": [
+        {
+          "en": "25 m",
+          "hi": "25 m"
+        },
+        {
+          "en": "5 m",
+          "hi": "5 m"
+        },
+        {
+          "en": "15 m",
+          "hi": "15 m"
+        },
+        {
+          "en": "7 m",
+          "hi": "7 m"
+        }
+      ]
+    },
+    {
+      "id": "physics-gravitation_Q150",
+      "difficulty": "Hard",
+      "topic": "Gravitational Potential Energy",
+      "subtopic": "Large-Height Lifting Work",
+      "question": {
+        "en": "If mgR = 100 MJ for a satellite in a classroom demonstration rig, find the work needed to lift it from Earth's surface to height 4R.",
+        "hi": "एक कक्षा प्रदर्शन उपकरण में किसी उपग्रह के लिए mgR = 100 MJ है। इसे पृथ्वी की सतह से 4R ऊँचाई तक ले जाने में कितना कार्य लगेगा?"
+      },
+      "options": [
+        {
+          "en": "100 MJ",
+          "hi": "100 MJ"
+        },
+        {
+          "en": "80 MJ",
+          "hi": "80 MJ"
+        },
+        {
+          "en": "20 MJ",
+          "hi": "20 MJ"
+        },
+        {
+          "en": "90 MJ",
+          "hi": "90 MJ"
+        }
+      ]
+    },
+    {
+      "id": "physics-gravitation_Q151",
+      "difficulty": "Very Hard",
+      "question": {
+        "en": "A smooth straight tunnel is dug along a diameter of Earth (uniform density, radius R, surface gravity g). A particle is dropped from the surface. What is the value of v²/(gR) when the particle is at distance R/2 from Earth's center?",
+        "hi": "पृथ्वी (एकसमान घनत्व, त्रिज्या R, सतह पर गुरुत्व g) के व्यास के अनुदिश एक चिकनी सुरंग खोदी गई है। सतह से एक कण छोड़ा जाता है। पृथ्वी के केंद्र से R/2 दूरी पर v²/(gR) का मान क्या होगा?"
+      },
+      "options": [
+        {
+          "en": "3/4",
+          "hi": "3/4"
+        },
+        {
+          "en": "5/4",
+          "hi": "5/4"
+        },
+        {
+          "en": "1/2",
+          "hi": "1/2"
+        },
+        {
+          "en": "1/4",
+          "hi": "1/4"
+        }
+      ]
+    },
+    {
+      "id": "physics-gravitation_Q152",
+      "difficulty": "Very Hard",
+      "question": {
+        "en": "Two stars of masses 2M and 5M revolve around their common center of mass under mutual gravitation in circular orbits. Find the ratio of their kinetic energies K₁/K₂.",
+        "hi": "2M और 5M द्रव्यमान के दो तारे परस्पर गुरुत्वाकर्षण के अंतर्गत अपने उभयनिष्ठ द्रव्यमान केंद्र के चारों ओर वृत्ताकार कक्षाओं में घूमते हैं। उनकी गतिज ऊर्जाओं का अनुपात K₁/K₂ ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "2/5",
+          "hi": "2/5"
+        },
+        {
+          "en": "25/4",
+          "hi": "25/4"
+        },
+        {
+          "en": "7/2",
+          "hi": "7/2"
+        },
+        {
+          "en": "5/2",
+          "hi": "5/2"
+        }
+      ]
+    },
+    {
+      "id": "physics-gravitation_Q153",
+      "difficulty": "Hard",
+      "topic": "Binary Stars",
+      "subtopic": "Orbital Speed Scaling",
+      "question": {
+        "en": "Two identical stars orbit their center of mass at speed 40 km/s in a classroom demonstration rig. If their separation becomes 4× larger, find the new orbital speed.",
+        "hi": "एक कक्षा प्रदर्शन उपकरण में दो समान तारे अपने द्रव्यमान केंद्र के परितः 40 km/s चाल से घूमते हैं। यदि उनके बीच की दूरी 4 गुना हो जाए, तो नई कक्षीय चाल क्या होगी?"
+      },
+      "options": [
+        {
+          "en": "40 km/s",
+          "hi": "40 km/s"
+        },
+        {
+          "en": "80 km/s",
+          "hi": "80 km/s"
+        },
+        {
+          "en": "20 km/s",
+          "hi": "20 km/s"
+        },
+        {
+          "en": "10 km/s",
+          "hi": "10 km/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-gravitation_Q154",
+      "difficulty": "Medium",
+      "topic": "Gravitational Potential",
+      "subtopic": "Two-Mass Midpoint Potential",
+      "question": {
+        "en": "Point masses 3M and 5M are separated by 2a in a classroom demonstration rig. What is the gravitational potential at their midpoint?",
+        "hi": "एक कक्षा प्रदर्शन उपकरण में 3M और 5M बिंदु द्रव्यमान 2a दूरी पर हैं। उनके मध्य बिंदु पर गुरुत्वीय विभव कितना है?"
+      },
+      "options": [
+        {
+          "en": "−2 GM/a",
+          "hi": "−2 GM/a"
+        },
+        {
+          "en": "−16 GM/a",
+          "hi": "−16 GM/a"
+        },
+        {
+          "en": "+8 GM/a",
+          "hi": "+8 GM/a"
+        },
+        {
+          "en": "−8 GM/a",
+          "hi": "−8 GM/a"
+        }
+      ]
+    },
+    {
+      "id": "physics-gravitation_Q155",
+      "difficulty": "Medium",
+      "topic": "Kepler's Laws",
+      "subtopic": "Perihelion-Aphelion Speeds",
+      "question": {
+        "en": "A comet in a classroom demonstration rig has aphelion distance 20 AU with speed 8 km/s and perihelion distance 5 AU. Find its perihelion speed.",
+        "hi": "एक कक्षा प्रदर्शन उपकरण में एक धूमकेतु की अपसौर दूरी 20 AU पर चाल 8 km/s है और उपसौर दूरी 5 AU है। इसकी उपसौर चाल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "8 km/s",
+          "hi": "8 km/s"
+        },
+        {
+          "en": "32 km/s",
+          "hi": "32 km/s"
+        },
+        {
+          "en": "64 km/s",
+          "hi": "64 km/s"
+        },
+        {
+          "en": "2 km/s",
+          "hi": "2 km/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-gravitation_Q156",
+      "difficulty": "Pro Max",
+      "topic": "Gravitational Energy",
+      "subtopic": "Impact Speed from Finite Height",
+      "question": {
+        "en": "On a planet with escape speed 34 km/s in a classroom demonstration rig, a meteorite is released from rest at height h = R/3. Find its impact speed.",
+        "hi": "एक कक्षा प्रदर्शन उपकरण में 34 km/s पलायन वेग वाले ग्रह पर R/3 ऊँचाई से विराम से छोड़ा गया उल्कापिंड सतह पर किस चाल से टकराएगा?"
+      },
+      "options": [
+        {
+          "en": "34 km/s",
+          "hi": "34 km/s"
+        },
+        {
+          "en": "17 km/s",
+          "hi": "17 km/s"
+        },
+        {
+          "en": "20 km/s",
+          "hi": "20 km/s"
+        },
+        {
+          "en": "68 km/s",
+          "hi": "68 km/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-gravitation_Q157",
+      "difficulty": "Easy",
+      "topic": "Variation of g",
+      "subtopic": "Altitude Reduction",
+      "question": {
+        "en": "An instrument weighs 100 N on Earth's surface across a uniform test specimen. What is its weight at altitude h = 1R?",
+        "hi": "एक समरूप परीक्षण नमूने पर एक उपकरण का भार पृथ्वी की सतह पर 100 N है। h = 1R ऊँचाई पर इसका भार कितना होगा?"
+      },
+      "options": [
+        {
+          "en": "50 N",
+          "hi": "50 N"
+        },
+        {
+          "en": "100 N",
+          "hi": "100 N"
+        },
+        {
+          "en": "35 N",
+          "hi": "35 N"
+        },
+        {
+          "en": "25 N",
+          "hi": "25 N"
+        }
+      ]
+    },
+    {
+      "id": "physics-gravitation_Q158",
+      "difficulty": "Easy",
+      "topic": "Variation of g",
+      "subtopic": "Depth Inside Earth",
+      "question": {
+        "en": "Assuming uniform density across a uniform test specimen, a 160 N mass is lowered to depth d = R/4. Find its weight there.",
+        "hi": "एक समरूप परीक्षण नमूने पर एकसमान घनत्व मानते हुए 160 N के पिंड को d = R/4 गहराई पर ले जाया जाता है। वहाँ इसका भार ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "40 N",
+          "hi": "40 N"
+        },
+        {
+          "en": "120 N",
+          "hi": "120 N"
+        },
+        {
+          "en": "160 N",
+          "hi": "160 N"
+        },
+        {
+          "en": "130 N",
+          "hi": "130 N"
+        }
+      ]
+    },
+    {
+      "id": "physics-gravitation_Q159",
+      "difficulty": "Medium",
+      "topic": "Kepler's Laws",
+      "subtopic": "Orbital Period Scaling",
+      "question": {
+        "en": "A planet orbits a star with period 5 year(s) across a uniform test specimen. What would its period be at 4 times the orbital radius?",
+        "hi": "एक समरूप परीक्षण नमूने पर एक ग्रह तारे की परिक्रमा 5 वर्ष में करता है। 4 गुना कक्षीय त्रिज्या पर इसका आवर्तकाल क्या होगा?"
+      },
+      "options": [
+        {
+          "en": "40 years",
+          "hi": "40 वर्ष"
+        },
+        {
+          "en": "20 years",
+          "hi": "20 वर्ष"
+        },
+        {
+          "en": "10 years",
+          "hi": "10 वर्ष"
+        },
+        {
+          "en": "44 years",
+          "hi": "44 वर्ष"
+        }
+      ]
+    },
+    {
+      "id": "physics-gravitation_Q160",
+      "difficulty": "Medium",
+      "topic": "Escape Velocity",
+      "subtopic": "Constant-Density Scaling",
+      "question": {
+        "en": "A planet has the same mean density as a reference world with v_e = 13 km/s across a uniform test specimen, but 4× its radius. Find its escape velocity.",
+        "hi": "एक समरूप परीक्षण नमूने पर एक ग्रह का औसत घनत्व v_e = 13 km/s वाले ग्रह के समान है, परंतु त्रिज्या 4 गुना है। इसका पलायन वेग ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "208 km/s",
+          "hi": "208 km/s"
+        },
+        {
+          "en": "52 km/s",
+          "hi": "52 km/s"
+        },
+        {
+          "en": "13 km/s",
+          "hi": "13 km/s"
+        },
+        {
+          "en": "57 km/s",
+          "hi": "57 km/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-gravitation_Q161",
+      "difficulty": "Medium",
+      "topic": "Orbital Energy",
+      "subtopic": "Escape Energy from Orbit",
+      "question": {
+        "en": "A satellite in a low circular orbit has kinetic energy 300 MJ across a uniform test specimen. What total energy must be supplied to let it escape?",
+        "hi": "एक समरूप परीक्षण नमूने पर निम्न वृत्ताकार कक्षा में उपग्रह की गतिज ऊर्जा 300 MJ है। पलायन के लिए कितनी अतिरिक्त ऊर्जा देनी होगी?"
+      },
+      "options": [
+        {
+          "en": "300 MJ",
+          "hi": "300 MJ"
+        },
+        {
+          "en": "600 MJ",
+          "hi": "600 MJ"
+        },
+        {
+          "en": "1200 MJ",
+          "hi": "1200 MJ"
+        },
+        {
+          "en": "150 MJ",
+          "hi": "150 MJ"
+        }
+      ]
+    },
+    {
+      "id": "physics-gravitation_Q162",
+      "difficulty": "Easy",
+      "topic": "Newton's Law of Gravitation",
+      "subtopic": "Inverse-Square Separation",
+      "question": {
+        "en": "Two masses attract with force 16 N across a uniform test specimen. If their separation is multiplied by 2, what is the new force?",
+        "hi": "एक समरूप परीक्षण नमूने पर दो द्रव्यमानों के बीच आकर्षण बल 16 N है। यदि उनके बीच की दूरी 2 गुना कर दी जाए, तो नया बल क्या होगा?"
+      },
+      "options": [
+        {
+          "en": "8 N",
+          "hi": "8 N"
+        },
+        {
+          "en": "32 N",
+          "hi": "32 N"
+        },
+        {
+          "en": "4 N",
+          "hi": "4 N"
+        },
+        {
+          "en": "7 N",
+          "hi": "7 N"
+        }
+      ]
+    },
+    {
+      "id": "physics-gravitation_Q163",
+      "difficulty": "Hard",
+      "topic": "Gravitational Field",
+      "subtopic": "Null Field Point",
+      "question": {
+        "en": "Masses M and 4M lie 18 m apart across a uniform test specimen. How far from mass M is the net gravitational field zero?",
+        "hi": "एक समरूप परीक्षण नमूने पर M और 4M द्रव्यमान 18 m की दूरी पर स्थित हैं। M से कितनी दूरी पर कुल गुरुत्वीय क्षेत्र शून्य होगा?"
+      },
+      "options": [
+        {
+          "en": "12 m",
+          "hi": "12 m"
+        },
+        {
+          "en": "9 m",
+          "hi": "9 m"
+        },
+        {
+          "en": "8 m",
+          "hi": "8 m"
+        },
+        {
+          "en": "6 m",
+          "hi": "6 m"
+        }
+      ]
+    },
+    {
+      "id": "physics-gravitation_Q164",
+      "difficulty": "Hard",
+      "topic": "Gravitational Potential Energy",
+      "subtopic": "Large-Height Lifting Work",
+      "question": {
+        "en": "If mgR = 50 MJ for a satellite across a uniform test specimen, find the work needed to lift it from Earth's surface to height 1R.",
+        "hi": "एक समरूप परीक्षण नमूने पर किसी उपग्रह के लिए mgR = 50 MJ है। इसे पृथ्वी की सतह से 1R ऊँचाई तक ले जाने में कितना कार्य लगेगा?"
+      },
+      "options": [
+        {
+          "en": "50 MJ",
+          "hi": "50 MJ"
+        },
+        {
+          "en": "35 MJ",
+          "hi": "35 MJ"
+        },
+        {
+          "en": "1 MJ",
+          "hi": "1 MJ"
+        },
+        {
+          "en": "25 MJ",
+          "hi": "25 MJ"
+        }
+      ]
+    },
+    {
+      "id": "physics-gravitation_Q165",
+      "difficulty": "Hard",
+      "topic": "Binary Stars",
+      "subtopic": "Orbital Speed Scaling",
+      "question": {
+        "en": "Two identical stars orbit their center of mass at speed 50 km/s across a uniform test specimen. If their separation becomes 4× larger, find the new orbital speed.",
+        "hi": "एक समरूप परीक्षण नमूने पर दो समान तारे अपने द्रव्यमान केंद्र के परितः 50 km/s चाल से घूमते हैं। यदि उनके बीच की दूरी 4 गुना हो जाए, तो नई कक्षीय चाल क्या होगी?"
+      },
+      "options": [
+        {
+          "en": "50 km/s",
+          "hi": "50 km/s"
+        },
+        {
+          "en": "100 km/s",
+          "hi": "100 km/s"
+        },
+        {
+          "en": "25 km/s",
+          "hi": "25 km/s"
+        },
+        {
+          "en": "12 km/s",
+          "hi": "12 km/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-gravitation_Q166",
+      "difficulty": "Medium",
+      "topic": "Gravitational Potential",
+      "subtopic": "Two-Mass Midpoint Potential",
+      "question": {
+        "en": "Point masses 4M and 5M are separated by 2a across a uniform test specimen. What is the gravitational potential at their midpoint?",
+        "hi": "एक समरूप परीक्षण नमूने पर 4M और 5M बिंदु द्रव्यमान 2a दूरी पर हैं। उनके मध्य बिंदु पर गुरुत्वीय विभव कितना है?"
+      },
+      "options": [
+        {
+          "en": "−1 GM/a",
+          "hi": "−1 GM/a"
+        },
+        {
+          "en": "−18 GM/a",
+          "hi": "−18 GM/a"
+        },
+        {
+          "en": "+9 GM/a",
+          "hi": "+9 GM/a"
+        },
+        {
+          "en": "−9 GM/a",
+          "hi": "−9 GM/a"
+        }
+      ]
+    },
+    {
+      "id": "physics-gravitation_Q167",
+      "difficulty": "Medium",
+      "topic": "Kepler's Laws",
+      "subtopic": "Perihelion-Aphelion Speeds",
+      "question": {
+        "en": "A comet across a uniform test specimen has aphelion distance 4 AU with speed 10 km/s and perihelion distance 2 AU. Find its perihelion speed.",
+        "hi": "एक समरूप परीक्षण नमूने पर एक धूमकेतु की अपसौर दूरी 4 AU पर चाल 10 km/s है और उपसौर दूरी 2 AU है। इसकी उपसौर चाल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "10 km/s",
+          "hi": "10 km/s"
+        },
+        {
+          "en": "40 km/s",
+          "hi": "40 km/s"
+        },
+        {
+          "en": "5 km/s",
+          "hi": "5 km/s"
+        },
+        {
+          "en": "20 km/s",
+          "hi": "20 km/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-gravitation_Q168",
+      "difficulty": "Pro Max",
+      "topic": "Gravitational Energy",
+      "subtopic": "Impact Speed from Finite Height",
+      "question": {
+        "en": "On a planet with escape speed 36 km/s across a uniform test specimen, a meteorite is released from rest at height h = R/3. Find its impact speed.",
+        "hi": "एक समरूप परीक्षण नमूने पर 36 km/s पलायन वेग वाले ग्रह पर R/3 ऊँचाई से विराम से छोड़ा गया उल्कापिंड सतह पर किस चाल से टकराएगा?"
+      },
+      "options": [
+        {
+          "en": "36 km/s",
+          "hi": "36 km/s"
+        },
+        {
+          "en": "21 km/s",
+          "hi": "21 km/s"
+        },
+        {
+          "en": "18 km/s",
+          "hi": "18 km/s"
+        },
+        {
+          "en": "72 km/s",
+          "hi": "72 km/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-gravitation_Q169",
+      "difficulty": "Easy",
+      "topic": "Variation of g",
+      "subtopic": "Altitude Reduction",
+      "question": {
+        "en": "An instrument weighs 225 N on Earth's surface within a closed diagnostic chamber. What is its weight at altitude h = 2R?",
+        "hi": "एक बंद निदान कक्ष के भीतर एक उपकरण का भार पृथ्वी की सतह पर 225 N है। h = 2R ऊँचाई पर इसका भार कितना होगा?"
+      },
+      "options": [
+        {
+          "en": "75 N",
+          "hi": "75 N"
+        },
+        {
+          "en": "25 N",
+          "hi": "25 N"
+        },
+        {
+          "en": "112 N",
+          "hi": "112 N"
+        },
+        {
+          "en": "50 N",
+          "hi": "50 N"
+        }
+      ]
+    },
+    {
+      "id": "physics-gravitation_Q170",
+      "difficulty": "Easy",
+      "topic": "Variation of g",
+      "subtopic": "Depth Inside Earth",
+      "question": {
+        "en": "Assuming uniform density within a closed diagnostic chamber, a 200 N mass is lowered to depth d = R/5. Find its weight there.",
+        "hi": "एक बंद निदान कक्ष के भीतर एकसमान घनत्व मानते हुए 200 N के पिंड को d = R/5 गहराई पर ले जाया जाता है। वहाँ इसका भार ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "160 N",
+          "hi": "160 N"
+        },
+        {
+          "en": "40 N",
+          "hi": "40 N"
+        },
+        {
+          "en": "200 N",
+          "hi": "200 N"
+        },
+        {
+          "en": "170 N",
+          "hi": "170 N"
+        }
+      ]
+    },
+    {
+      "id": "physics-gravitation_Q171",
+      "difficulty": "Medium",
+      "topic": "Kepler's Laws",
+      "subtopic": "Orbital Period Scaling",
+      "question": {
+        "en": "A planet orbits a star with period 5 year(s) within a closed diagnostic chamber. What would its period be at 9 times the orbital radius?",
+        "hi": "एक बंद निदान कक्ष के भीतर एक ग्रह तारे की परिक्रमा 5 वर्ष में करता है। 9 गुना कक्षीय त्रिज्या पर इसका आवर्तकाल क्या होगा?"
+      },
+      "options": [
+        {
+          "en": "45 years",
+          "hi": "45 वर्ष"
+        },
+        {
+          "en": "135 years",
+          "hi": "135 वर्ष"
+        },
+        {
+          "en": "15 years",
+          "hi": "15 वर्ष"
+        },
+        {
+          "en": "139 years",
+          "hi": "139 वर्ष"
+        }
+      ]
+    },
+    {
+      "id": "physics-gravitation_Q172",
+      "difficulty": "Medium",
+      "topic": "Escape Velocity",
+      "subtopic": "Constant-Density Scaling",
+      "question": {
+        "en": "A planet has the same mean density as a reference world with v_e = 13 km/s within a closed diagnostic chamber, but 5× its radius. Find its escape velocity.",
+        "hi": "एक बंद निदान कक्ष के भीतर एक ग्रह का औसत घनत्व v_e = 13 km/s वाले ग्रह के समान है, परंतु त्रिज्या 5 गुना है। इसका पलायन वेग ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "325 km/s",
+          "hi": "325 km/s"
+        },
+        {
+          "en": "13 km/s",
+          "hi": "13 km/s"
+        },
+        {
+          "en": "65 km/s",
+          "hi": "65 km/s"
+        },
+        {
+          "en": "70 km/s",
+          "hi": "70 km/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-gravitation_Q173",
+      "difficulty": "Medium",
+      "topic": "Orbital Energy",
+      "subtopic": "Escape Energy from Orbit",
+      "question": {
+        "en": "A satellite in a low circular orbit has kinetic energy 400 MJ within a closed diagnostic chamber. What total energy must be supplied to let it escape?",
+        "hi": "एक बंद निदान कक्ष के भीतर निम्न वृत्ताकार कक्षा में उपग्रह की गतिज ऊर्जा 400 MJ है। पलायन के लिए कितनी अतिरिक्त ऊर्जा देनी होगी?"
+      },
+      "options": [
+        {
+          "en": "800 MJ",
+          "hi": "800 MJ"
+        },
+        {
+          "en": "1600 MJ",
+          "hi": "1600 MJ"
+        },
+        {
+          "en": "200 MJ",
+          "hi": "200 MJ"
+        },
+        {
+          "en": "400 MJ",
+          "hi": "400 MJ"
+        }
+      ]
+    },
+    {
+      "id": "physics-gravitation_Q174",
+      "difficulty": "Easy",
+      "topic": "Newton's Law of Gravitation",
+      "subtopic": "Inverse-Square Separation",
+      "question": {
+        "en": "Two masses attract with force 32 N within a closed diagnostic chamber. If their separation is multiplied by 2, what is the new force?",
+        "hi": "एक बंद निदान कक्ष के भीतर दो द्रव्यमानों के बीच आकर्षण बल 32 N है। यदि उनके बीच की दूरी 2 गुना कर दी जाए, तो नया बल क्या होगा?"
+      },
+      "options": [
+        {
+          "en": "16 N",
+          "hi": "16 N"
+        },
+        {
+          "en": "64 N",
+          "hi": "64 N"
+        },
+        {
+          "en": "8 N",
+          "hi": "8 N"
+        },
+        {
+          "en": "11 N",
+          "hi": "11 N"
+        }
+      ]
+    },
+    {
+      "id": "physics-gravitation_Q175",
+      "difficulty": "Hard",
+      "topic": "Gravitational Field",
+      "subtopic": "Null Field Point",
+      "question": {
+        "en": "Masses M and 9M lie 24 m apart within a closed diagnostic chamber. How far from mass M is the net gravitational field zero?",
+        "hi": "एक बंद निदान कक्ष के भीतर M और 9M द्रव्यमान 24 m की दूरी पर स्थित हैं। M से कितनी दूरी पर कुल गुरुत्वीय क्षेत्र शून्य होगा?"
+      },
+      "options": [
+        {
+          "en": "18 m",
+          "hi": "18 m"
+        },
+        {
+          "en": "12 m",
+          "hi": "12 m"
+        },
+        {
+          "en": "6 m",
+          "hi": "6 m"
+        },
+        {
+          "en": "8 m",
+          "hi": "8 m"
+        }
+      ]
+    },
+    {
+      "id": "physics-gravitation_Q176",
+      "difficulty": "Hard",
+      "topic": "Gravitational Potential Energy",
+      "subtopic": "Large-Height Lifting Work",
+      "question": {
+        "en": "If mgR = 75 MJ for a satellite within a closed diagnostic chamber, find the work needed to lift it from Earth's surface to height 2R.",
+        "hi": "एक बंद निदान कक्ष के भीतर किसी उपग्रह के लिए mgR = 75 MJ है। इसे पृथ्वी की सतह से 2R ऊँचाई तक ले जाने में कितना कार्य लगेगा?"
+      },
+      "options": [
+        {
+          "en": "75 MJ",
+          "hi": "75 MJ"
+        },
+        {
+          "en": "25 MJ",
+          "hi": "25 MJ"
+        },
+        {
+          "en": "60 MJ",
+          "hi": "60 MJ"
+        },
+        {
+          "en": "50 MJ",
+          "hi": "50 MJ"
+        }
+      ]
+    },
+    {
+      "id": "physics-gravitation_Q177",
+      "difficulty": "Hard",
+      "topic": "Binary Stars",
+      "subtopic": "Orbital Speed Scaling",
+      "question": {
+        "en": "Two identical stars orbit their center of mass at speed 60 km/s within a closed diagnostic chamber. If their separation becomes 4× larger, find the new orbital speed.",
+        "hi": "एक बंद निदान कक्ष के भीतर दो समान तारे अपने द्रव्यमान केंद्र के परितः 60 km/s चाल से घूमते हैं। यदि उनके बीच की दूरी 4 गुना हो जाए, तो नई कक्षीय चाल क्या होगी?"
+      },
+      "options": [
+        {
+          "en": "60 km/s",
+          "hi": "60 km/s"
+        },
+        {
+          "en": "30 km/s",
+          "hi": "30 km/s"
+        },
+        {
+          "en": "120 km/s",
+          "hi": "120 km/s"
+        },
+        {
+          "en": "15 km/s",
+          "hi": "15 km/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-gravitation_Q178",
+      "difficulty": "Medium",
+      "topic": "Gravitational Potential",
+      "subtopic": "Two-Mass Midpoint Potential",
+      "question": {
+        "en": "Point masses 5M and 5M are separated by 2a within a closed diagnostic chamber. What is the gravitational potential at their midpoint?",
+        "hi": "एक बंद निदान कक्ष के भीतर 5M और 5M बिंदु द्रव्यमान 2a दूरी पर हैं। उनके मध्य बिंदु पर गुरुत्वीय विभव कितना है?"
+      },
+      "options": [
+        {
+          "en": "−10 GM/a",
+          "hi": "−10 GM/a"
+        },
+        {
+          "en": "−0 GM/a",
+          "hi": "−0 GM/a"
+        },
+        {
+          "en": "−20 GM/a",
+          "hi": "−20 GM/a"
+        },
+        {
+          "en": "+10 GM/a",
+          "hi": "+10 GM/a"
+        }
+      ]
+    },
+    {
+      "id": "physics-gravitation_Q179",
+      "difficulty": "Medium",
+      "topic": "Kepler's Laws",
+      "subtopic": "Perihelion-Aphelion Speeds",
+      "question": {
+        "en": "A comet within a closed diagnostic chamber has aphelion distance 6 AU with speed 12 km/s and perihelion distance 3 AU. Find its perihelion speed.",
+        "hi": "एक बंद निदान कक्ष के भीतर एक धूमकेतु की अपसौर दूरी 6 AU पर चाल 12 km/s है और उपसौर दूरी 3 AU है। इसकी उपसौर चाल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "12 km/s",
+          "hi": "12 km/s"
+        },
+        {
+          "en": "48 km/s",
+          "hi": "48 km/s"
+        },
+        {
+          "en": "6 km/s",
+          "hi": "6 km/s"
+        },
+        {
+          "en": "24 km/s",
+          "hi": "24 km/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-gravitation_Q180",
+      "difficulty": "Pro Max",
+      "topic": "Gravitational Energy",
+      "subtopic": "Impact Speed from Finite Height",
+      "question": {
+        "en": "On a planet with escape speed 38 km/s within a closed diagnostic chamber, a meteorite is released from rest at height h = R/3. Find its impact speed.",
+        "hi": "एक बंद निदान कक्ष के भीतर 38 km/s पलायन वेग वाले ग्रह पर R/3 ऊँचाई से विराम से छोड़ा गया उल्कापिंड सतह पर किस चाल से टकराएगा?"
+      },
+      "options": [
+        {
+          "en": "38 km/s",
+          "hi": "38 km/s"
+        },
+        {
+          "en": "22 km/s",
+          "hi": "22 km/s"
+        },
+        {
+          "en": "76 km/s",
+          "hi": "76 km/s"
+        },
+        {
+          "en": "19 km/s",
+          "hi": "19 km/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-gravitation_Q181",
+      "difficulty": "Easy",
+      "topic": "Variation of g",
+      "subtopic": "Altitude Reduction",
+      "question": {
+        "en": "An instrument weighs 400 N on Earth's surface for an equilibrium verification run. What is its weight at altitude h = 3R?",
+        "hi": "एक साम्यावस्था सत्यापन परीक्षण के लिए एक उपकरण का भार पृथ्वी की सतह पर 400 N है। h = 3R ऊँचाई पर इसका भार कितना होगा?"
+      },
+      "options": [
+        {
+          "en": "100 N",
+          "hi": "100 N"
+        },
+        {
+          "en": "133 N",
+          "hi": "133 N"
+        },
+        {
+          "en": "50 N",
+          "hi": "50 N"
+        },
+        {
+          "en": "25 N",
+          "hi": "25 N"
+        }
+      ]
+    },
+    {
+      "id": "physics-gravitation_Q182",
+      "difficulty": "Easy",
+      "topic": "Variation of g",
+      "subtopic": "Depth Inside Earth",
+      "question": {
+        "en": "Assuming uniform density for an equilibrium verification run, a 240 N mass is lowered to depth d = R/6. Find its weight there.",
+        "hi": "एक साम्यावस्था सत्यापन परीक्षण के लिए एकसमान घनत्व मानते हुए 240 N के पिंड को d = R/6 गहराई पर ले जाया जाता है। वहाँ इसका भार ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "200 N",
+          "hi": "200 N"
+        },
+        {
+          "en": "40 N",
+          "hi": "40 N"
+        },
+        {
+          "en": "240 N",
+          "hi": "240 N"
+        },
+        {
+          "en": "210 N",
+          "hi": "210 N"
+        }
+      ]
+    },
+    {
+      "id": "physics-gravitation_Q183",
+      "difficulty": "Medium",
+      "topic": "Kepler's Laws",
+      "subtopic": "Orbital Period Scaling",
+      "question": {
+        "en": "A planet orbits a star with period 5 year(s) for an equilibrium verification run. What would its period be at 16 times the orbital radius?",
+        "hi": "एक साम्यावस्था सत्यापन परीक्षण के लिए एक ग्रह तारे की परिक्रमा 5 वर्ष में करता है। 16 गुना कक्षीय त्रिज्या पर इसका आवर्तकाल क्या होगा?"
+      },
+      "options": [
+        {
+          "en": "80 years",
+          "hi": "80 वर्ष"
+        },
+        {
+          "en": "20 years",
+          "hi": "20 वर्ष"
+        },
+        {
+          "en": "320 years",
+          "hi": "320 वर्ष"
+        },
+        {
+          "en": "324 years",
+          "hi": "324 वर्ष"
+        }
+      ]
+    },
+    {
+      "id": "physics-gravitation_Q184",
+      "difficulty": "Medium",
+      "topic": "Escape Velocity",
+      "subtopic": "Constant-Density Scaling",
+      "question": {
+        "en": "A planet has the same mean density as a reference world with v_e = 13 km/s for an equilibrium verification run, but 6× its radius. Find its escape velocity.",
+        "hi": "एक साम्यावस्था सत्यापन परीक्षण के लिए एक ग्रह का औसत घनत्व v_e = 13 km/s वाले ग्रह के समान है, परंतु त्रिज्या 6 गुना है। इसका पलायन वेग ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "468 km/s",
+          "hi": "468 km/s"
+        },
+        {
+          "en": "13 km/s",
+          "hi": "13 km/s"
+        },
+        {
+          "en": "78 km/s",
+          "hi": "78 km/s"
+        },
+        {
+          "en": "83 km/s",
+          "hi": "83 km/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-gravitation_Q185",
+      "difficulty": "Medium",
+      "topic": "Orbital Energy",
+      "subtopic": "Escape Energy from Orbit",
+      "question": {
+        "en": "A satellite in a low circular orbit has kinetic energy 500 MJ for an equilibrium verification run. What total energy must be supplied to let it escape?",
+        "hi": "एक साम्यावस्था सत्यापन परीक्षण के लिए निम्न वृत्ताकार कक्षा में उपग्रह की गतिज ऊर्जा 500 MJ है। पलायन के लिए कितनी अतिरिक्त ऊर्जा देनी होगी?"
+      },
+      "options": [
+        {
+          "en": "1000 MJ",
+          "hi": "1000 MJ"
+        },
+        {
+          "en": "500 MJ",
+          "hi": "500 MJ"
+        },
+        {
+          "en": "2000 MJ",
+          "hi": "2000 MJ"
+        },
+        {
+          "en": "250 MJ",
+          "hi": "250 MJ"
+        }
+      ]
+    },
+    {
+      "id": "physics-gravitation_Q186",
+      "difficulty": "Easy",
+      "topic": "Newton's Law of Gravitation",
+      "subtopic": "Inverse-Square Separation",
+      "question": {
+        "en": "Two masses attract with force 48 N for an equilibrium verification run. If their separation is multiplied by 2, what is the new force?",
+        "hi": "एक साम्यावस्था सत्यापन परीक्षण के लिए दो द्रव्यमानों के बीच आकर्षण बल 48 N है। यदि उनके बीच की दूरी 2 गुना कर दी जाए, तो नया बल क्या होगा?"
+      },
+      "options": [
+        {
+          "en": "24 N",
+          "hi": "24 N"
+        },
+        {
+          "en": "96 N",
+          "hi": "96 N"
+        },
+        {
+          "en": "15 N",
+          "hi": "15 N"
+        },
+        {
+          "en": "12 N",
+          "hi": "12 N"
+        }
+      ]
+    },
+    {
+      "id": "physics-gravitation_Q187",
+      "difficulty": "Hard",
+      "topic": "Gravitational Field",
+      "subtopic": "Null Field Point",
+      "question": {
+        "en": "Masses M and 16M lie 30 m apart for an equilibrium verification run. How far from mass M is the net gravitational field zero?",
+        "hi": "एक साम्यावस्था सत्यापन परीक्षण के लिए M और 16M द्रव्यमान 30 m की दूरी पर स्थित हैं। M से कितनी दूरी पर कुल गुरुत्वीय क्षेत्र शून्य होगा?"
+      },
+      "options": [
+        {
+          "en": "6 m",
+          "hi": "6 m"
+        },
+        {
+          "en": "24 m",
+          "hi": "24 m"
+        },
+        {
+          "en": "15 m",
+          "hi": "15 m"
+        },
+        {
+          "en": "8 m",
+          "hi": "8 m"
+        }
+      ]
+    },
+    {
+      "id": "physics-gravitation_Q188",
+      "difficulty": "Hard",
+      "topic": "Gravitational Potential Energy",
+      "subtopic": "Large-Height Lifting Work",
+      "question": {
+        "en": "If mgR = 100 MJ for a satellite for an equilibrium verification run, find the work needed to lift it from Earth's surface to height 3R.",
+        "hi": "एक साम्यावस्था सत्यापन परीक्षण के लिए किसी उपग्रह के लिए mgR = 100 MJ है। इसे पृथ्वी की सतह से 3R ऊँचाई तक ले जाने में कितना कार्य लगेगा?"
+      },
+      "options": [
+        {
+          "en": "100 MJ",
+          "hi": "100 MJ"
+        },
+        {
+          "en": "25 MJ",
+          "hi": "25 MJ"
+        },
+        {
+          "en": "85 MJ",
+          "hi": "85 MJ"
+        },
+        {
+          "en": "75 MJ",
+          "hi": "75 MJ"
+        }
+      ]
+    },
+    {
+      "id": "physics-gravitation_Q189",
+      "difficulty": "Hard",
+      "topic": "Binary Stars",
+      "subtopic": "Orbital Speed Scaling",
+      "question": {
+        "en": "Two identical stars orbit their center of mass at speed 70 km/s for an equilibrium verification run. If their separation becomes 4× larger, find the new orbital speed.",
+        "hi": "एक साम्यावस्था सत्यापन परीक्षण के लिए दो समान तारे अपने द्रव्यमान केंद्र के परितः 70 km/s चाल से घूमते हैं। यदि उनके बीच की दूरी 4 गुना हो जाए, तो नई कक्षीय चाल क्या होगी?"
+      },
+      "options": [
+        {
+          "en": "70 km/s",
+          "hi": "70 km/s"
+        },
+        {
+          "en": "140 km/s",
+          "hi": "140 km/s"
+        },
+        {
+          "en": "35 km/s",
+          "hi": "35 km/s"
+        },
+        {
+          "en": "17 km/s",
+          "hi": "17 km/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-gravitation_Q190",
+      "difficulty": "Medium",
+      "topic": "Gravitational Potential",
+      "subtopic": "Two-Mass Midpoint Potential",
+      "question": {
+        "en": "Point masses 6M and 5M are separated by 2a for an equilibrium verification run. What is the gravitational potential at their midpoint?",
+        "hi": "एक साम्यावस्था सत्यापन परीक्षण के लिए 6M और 5M बिंदु द्रव्यमान 2a दूरी पर हैं। उनके मध्य बिंदु पर गुरुत्वीय विभव कितना है?"
+      },
+      "options": [
+        {
+          "en": "−1 GM/a",
+          "hi": "−1 GM/a"
+        },
+        {
+          "en": "−11 GM/a",
+          "hi": "−11 GM/a"
+        },
+        {
+          "en": "−22 GM/a",
+          "hi": "−22 GM/a"
+        },
+        {
+          "en": "+11 GM/a",
+          "hi": "+11 GM/a"
+        }
+      ]
+    },
+    {
+      "id": "physics-gravitation_Q191",
+      "difficulty": "Medium",
+      "topic": "Kepler's Laws",
+      "subtopic": "Perihelion-Aphelion Speeds",
+      "question": {
+        "en": "A comet for an equilibrium verification run has aphelion distance 8 AU with speed 14 km/s and perihelion distance 4 AU. Find its perihelion speed.",
+        "hi": "एक साम्यावस्था सत्यापन परीक्षण के लिए एक धूमकेतु की अपसौर दूरी 8 AU पर चाल 14 km/s है और उपसौर दूरी 4 AU है। इसकी उपसौर चाल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "14 km/s",
+          "hi": "14 km/s"
+        },
+        {
+          "en": "28 km/s",
+          "hi": "28 km/s"
+        },
+        {
+          "en": "56 km/s",
+          "hi": "56 km/s"
+        },
+        {
+          "en": "7 km/s",
+          "hi": "7 km/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-gravitation_Q192",
+      "difficulty": "Pro Max",
+      "topic": "Gravitational Energy",
+      "subtopic": "Impact Speed from Finite Height",
+      "question": {
+        "en": "On a planet with escape speed 40 km/s for an equilibrium verification run, a meteorite is released from rest at height h = R/3. Find its impact speed.",
+        "hi": "एक साम्यावस्था सत्यापन परीक्षण के लिए 40 km/s पलायन वेग वाले ग्रह पर R/3 ऊँचाई से विराम से छोड़ा गया उल्कापिंड सतह पर किस चाल से टकराएगा?"
+      },
+      "options": [
+        {
+          "en": "40 km/s",
+          "hi": "40 km/s"
+        },
+        {
+          "en": "23 km/s",
+          "hi": "23 km/s"
+        },
+        {
+          "en": "80 km/s",
+          "hi": "80 km/s"
+        },
+        {
+          "en": "20 km/s",
+          "hi": "20 km/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-gravitation_Q193",
+      "difficulty": "Easy",
+      "topic": "Variation of g",
+      "subtopic": "Altitude Reduction",
+      "question": {
+        "en": "An instrument weighs 625 N on Earth's surface in a high-accuracy sensor test. What is its weight at altitude h = 4R?",
+        "hi": "एक उच्च-सटीकता संवेदक परीक्षण में एक उपकरण का भार पृथ्वी की सतह पर 625 N है। h = 4R ऊँचाई पर इसका भार कितना होगा?"
+      },
+      "options": [
+        {
+          "en": "125 N",
+          "hi": "125 N"
+        },
+        {
+          "en": "25 N",
+          "hi": "25 N"
+        },
+        {
+          "en": "156 N",
+          "hi": "156 N"
+        },
+        {
+          "en": "50 N",
+          "hi": "50 N"
+        }
+      ]
+    },
+    {
+      "id": "physics-gravitation_Q194",
+      "difficulty": "Easy",
+      "topic": "Variation of g",
+      "subtopic": "Depth Inside Earth",
+      "question": {
+        "en": "Assuming uniform density in a high-accuracy sensor test, a 100 N mass is lowered to depth d = R/2. Find its weight there.",
+        "hi": "एक उच्च-सटीकता संवेदक परीक्षण में एकसमान घनत्व मानते हुए 100 N के पिंड को d = R/2 गहराई पर ले जाया जाता है। वहाँ इसका भार ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "50 N",
+          "hi": "50 N"
+        },
+        {
+          "en": "100 N",
+          "hi": "100 N"
+        },
+        {
+          "en": "60 N",
+          "hi": "60 N"
+        },
+        {
+          "en": "25 N",
+          "hi": "25 N"
+        }
+      ]
+    },
+    {
+      "id": "physics-gravitation_Q195",
+      "difficulty": "Medium",
+      "topic": "Kepler's Laws",
+      "subtopic": "Orbital Period Scaling",
+      "question": {
+        "en": "A planet orbits a star with period 6 year(s) in a high-accuracy sensor test. What would its period be at 4 times the orbital radius?",
+        "hi": "एक उच्च-सटीकता संवेदक परीक्षण में एक ग्रह तारे की परिक्रमा 6 वर्ष में करता है। 4 गुना कक्षीय त्रिज्या पर इसका आवर्तकाल क्या होगा?"
+      },
+      "options": [
+        {
+          "en": "48 years",
+          "hi": "48 वर्ष"
+        },
+        {
+          "en": "24 years",
+          "hi": "24 वर्ष"
+        },
+        {
+          "en": "12 years",
+          "hi": "12 वर्ष"
+        },
+        {
+          "en": "52 years",
+          "hi": "52 वर्ष"
+        }
+      ]
+    },
+    {
+      "id": "physics-gravitation_Q196",
+      "difficulty": "Medium",
+      "topic": "Escape Velocity",
+      "subtopic": "Constant-Density Scaling",
+      "question": {
+        "en": "A planet has the same mean density as a reference world with v_e = 14 km/s in a high-accuracy sensor test, but 2× its radius. Find its escape velocity.",
+        "hi": "एक उच्च-सटीकता संवेदक परीक्षण में एक ग्रह का औसत घनत्व v_e = 14 km/s वाले ग्रह के समान है, परंतु त्रिज्या 2 गुना है। इसका पलायन वेग ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "56 km/s",
+          "hi": "56 km/s"
+        },
+        {
+          "en": "28 km/s",
+          "hi": "28 km/s"
+        },
+        {
+          "en": "14 km/s",
+          "hi": "14 km/s"
+        },
+        {
+          "en": "33 km/s",
+          "hi": "33 km/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-gravitation_Q197",
+      "difficulty": "Medium",
+      "topic": "Orbital Energy",
+      "subtopic": "Escape Energy from Orbit",
+      "question": {
+        "en": "A satellite in a low circular orbit has kinetic energy 600 MJ in a high-accuracy sensor test. What total energy must be supplied to let it escape?",
+        "hi": "एक उच्च-सटीकता संवेदक परीक्षण में निम्न वृत्ताकार कक्षा में उपग्रह की गतिज ऊर्जा 600 MJ है। पलायन के लिए कितनी अतिरिक्त ऊर्जा देनी होगी?"
+      },
+      "options": [
+        {
+          "en": "1200 MJ",
+          "hi": "1200 MJ"
+        },
+        {
+          "en": "2400 MJ",
+          "hi": "2400 MJ"
+        },
+        {
+          "en": "300 MJ",
+          "hi": "300 MJ"
+        },
+        {
+          "en": "600 MJ",
+          "hi": "600 MJ"
+        }
+      ]
+    },
+    {
+      "id": "physics-gravitation_Q198",
+      "difficulty": "Easy",
+      "topic": "Newton's Law of Gravitation",
+      "subtopic": "Inverse-Square Separation",
+      "question": {
+        "en": "Two masses attract with force 64 N in a high-accuracy sensor test. If their separation is multiplied by 2, what is the new force?",
+        "hi": "एक उच्च-सटीकता संवेदक परीक्षण में दो द्रव्यमानों के बीच आकर्षण बल 64 N है। यदि उनके बीच की दूरी 2 गुना कर दी जाए, तो नया बल क्या होगा?"
+      },
+      "options": [
+        {
+          "en": "32 N",
+          "hi": "32 N"
+        },
+        {
+          "en": "128 N",
+          "hi": "128 N"
+        },
+        {
+          "en": "16 N",
+          "hi": "16 N"
+        },
+        {
+          "en": "19 N",
+          "hi": "19 N"
+        }
+      ]
+    },
+    {
+      "id": "physics-gravitation_Q199",
+      "difficulty": "Hard",
+      "topic": "Gravitational Field",
+      "subtopic": "Null Field Point",
+      "question": {
+        "en": "Masses M and 25M lie 36 m apart in a high-accuracy sensor test. How far from mass M is the net gravitational field zero?",
+        "hi": "एक उच्च-सटीकता संवेदक परीक्षण में M और 25M द्रव्यमान 36 m की दूरी पर स्थित हैं। M से कितनी दूरी पर कुल गुरुत्वीय क्षेत्र शून्य होगा?"
+      },
+      "options": [
+        {
+          "en": "30 m",
+          "hi": "30 m"
+        },
+        {
+          "en": "6 m",
+          "hi": "6 m"
+        },
+        {
+          "en": "18 m",
+          "hi": "18 m"
+        },
+        {
+          "en": "8 m",
+          "hi": "8 m"
+        }
+      ]
+    },
+    {
+      "id": "physics-gravitation_Q200",
+      "difficulty": "Hard",
+      "topic": "Gravitational Potential Energy",
+      "subtopic": "Large-Height Lifting Work",
+      "question": {
+        "en": "If mgR = 125 MJ for a satellite in a high-accuracy sensor test, find the work needed to lift it from Earth's surface to height 4R.",
+        "hi": "एक उच्च-सटीकता संवेदक परीक्षण में किसी उपग्रह के लिए mgR = 125 MJ है। इसे पृथ्वी की सतह से 4R ऊँचाई तक ले जाने में कितना कार्य लगेगा?"
+      },
+      "options": [
+        {
+          "en": "125 MJ",
+          "hi": "125 MJ"
+        },
+        {
+          "en": "25 MJ",
+          "hi": "25 MJ"
+        },
+        {
+          "en": "100 MJ",
+          "hi": "100 MJ"
+        },
+        {
+          "en": "110 MJ",
+          "hi": "110 MJ"
+        }
+      ]
+    },
+    {
+      "id": "physics-gravitation_Q201",
+      "difficulty": "Hard",
+      "topic": "Binary Stars",
+      "subtopic": "Orbital Speed Scaling",
+      "question": {
+        "en": "Two identical stars orbit their center of mass at speed 80 km/s in a high-accuracy sensor test. If their separation becomes 4× larger, find the new orbital speed.",
+        "hi": "एक उच्च-सटीकता संवेदक परीक्षण में दो समान तारे अपने द्रव्यमान केंद्र के परितः 80 km/s चाल से घूमते हैं। यदि उनके बीच की दूरी 4 गुना हो जाए, तो नई कक्षीय चाल क्या होगी?"
+      },
+      "options": [
+        {
+          "en": "40 km/s",
+          "hi": "40 km/s"
+        },
+        {
+          "en": "80 km/s",
+          "hi": "80 km/s"
+        },
+        {
+          "en": "160 km/s",
+          "hi": "160 km/s"
+        },
+        {
+          "en": "20 km/s",
+          "hi": "20 km/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-gravitation_Q202",
+      "difficulty": "Medium",
+      "topic": "Gravitational Potential",
+      "subtopic": "Two-Mass Midpoint Potential",
+      "question": {
+        "en": "Point masses 2M and 6M are separated by 2a in a high-accuracy sensor test. What is the gravitational potential at their midpoint?",
+        "hi": "एक उच्च-सटीकता संवेदक परीक्षण में 2M और 6M बिंदु द्रव्यमान 2a दूरी पर हैं। उनके मध्य बिंदु पर गुरुत्वीय विभव कितना है?"
+      },
+      "options": [
+        {
+          "en": "−4 GM/a",
+          "hi": "−4 GM/a"
+        },
+        {
+          "en": "−16 GM/a",
+          "hi": "−16 GM/a"
+        },
+        {
+          "en": "+8 GM/a",
+          "hi": "+8 GM/a"
+        },
+        {
+          "en": "−8 GM/a",
+          "hi": "−8 GM/a"
+        }
+      ]
+    },
+    {
+      "id": "physics-gravitation_Q203",
+      "difficulty": "Medium",
+      "topic": "Kepler's Laws",
+      "subtopic": "Perihelion-Aphelion Speeds",
+      "question": {
+        "en": "A comet in a high-accuracy sensor test has aphelion distance 10 AU with speed 6 km/s and perihelion distance 5 AU. Find its perihelion speed.",
+        "hi": "एक उच्च-सटीकता संवेदक परीक्षण में एक धूमकेतु की अपसौर दूरी 10 AU पर चाल 6 km/s है और उपसौर दूरी 5 AU है। इसकी उपसौर चाल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "6 km/s",
+          "hi": "6 km/s"
+        },
+        {
+          "en": "24 km/s",
+          "hi": "24 km/s"
+        },
+        {
+          "en": "3 km/s",
+          "hi": "3 km/s"
+        },
+        {
+          "en": "12 km/s",
+          "hi": "12 km/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-gravitation_Q204",
+      "difficulty": "Pro Max",
+      "topic": "Gravitational Energy",
+      "subtopic": "Impact Speed from Finite Height",
+      "question": {
+        "en": "On a planet with escape speed 42 km/s in a high-accuracy sensor test, a meteorite is released from rest at height h = R/3. Find its impact speed.",
+        "hi": "एक उच्च-सटीकता संवेदक परीक्षण में 42 km/s पलायन वेग वाले ग्रह पर R/3 ऊँचाई से विराम से छोड़ा गया उल्कापिंड सतह पर किस चाल से टकराएगा?"
+      },
+      "options": [
+        {
+          "en": "42 km/s",
+          "hi": "42 km/s"
+        },
+        {
+          "en": "24 km/s",
+          "hi": "24 km/s"
+        },
+        {
+          "en": "84 km/s",
+          "hi": "84 km/s"
+        },
+        {
+          "en": "21 km/s",
+          "hi": "21 km/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-gravitation_Q205",
+      "difficulty": "Easy",
+      "topic": "Variation of g",
+      "subtopic": "Altitude Reduction",
+      "question": {
+        "en": "An instrument weighs 120 N on Earth's surface during a dynamic response study. What is its weight at altitude h = 1R?",
+        "hi": "एक गतिक अनुक्रिया अध्ययन के दौरान एक उपकरण का भार पृथ्वी की सतह पर 120 N है। h = 1R ऊँचाई पर इसका भार कितना होगा?"
+      },
+      "options": [
+        {
+          "en": "60 N",
+          "hi": "60 N"
+        },
+        {
+          "en": "120 N",
+          "hi": "120 N"
+        },
+        {
+          "en": "40 N",
+          "hi": "40 N"
+        },
+        {
+          "en": "30 N",
+          "hi": "30 N"
+        }
+      ]
+    },
+    {
+      "id": "physics-gravitation_Q206",
+      "difficulty": "Easy",
+      "topic": "Variation of g",
+      "subtopic": "Depth Inside Earth",
+      "question": {
+        "en": "Assuming uniform density during a dynamic response study, a 150 N mass is lowered to depth d = R/3. Find its weight there.",
+        "hi": "एक गतिक अनुक्रिया अध्ययन के दौरान एकसमान घनत्व मानते हुए 150 N के पिंड को d = R/3 गहराई पर ले जाया जाता है। वहाँ इसका भार ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "50 N",
+          "hi": "50 N"
+        },
+        {
+          "en": "100 N",
+          "hi": "100 N"
+        },
+        {
+          "en": "150 N",
+          "hi": "150 N"
+        },
+        {
+          "en": "110 N",
+          "hi": "110 N"
+        }
+      ]
+    },
+    {
+      "id": "physics-gravitation_Q207",
+      "difficulty": "Medium",
+      "topic": "Kepler's Laws",
+      "subtopic": "Orbital Period Scaling",
+      "question": {
+        "en": "A planet orbits a star with period 6 year(s) during a dynamic response study. What would its period be at 9 times the orbital radius?",
+        "hi": "एक गतिक अनुक्रिया अध्ययन के दौरान एक ग्रह तारे की परिक्रमा 6 वर्ष में करता है। 9 गुना कक्षीय त्रिज्या पर इसका आवर्तकाल क्या होगा?"
+      },
+      "options": [
+        {
+          "en": "54 years",
+          "hi": "54 वर्ष"
+        },
+        {
+          "en": "162 years",
+          "hi": "162 वर्ष"
+        },
+        {
+          "en": "18 years",
+          "hi": "18 वर्ष"
+        },
+        {
+          "en": "166 years",
+          "hi": "166 वर्ष"
+        }
+      ]
+    },
+    {
+      "id": "physics-gravitation_Q208",
+      "difficulty": "Medium",
+      "topic": "Escape Velocity",
+      "subtopic": "Constant-Density Scaling",
+      "question": {
+        "en": "A planet has the same mean density as a reference world with v_e = 14 km/s during a dynamic response study, but 3× its radius. Find its escape velocity.",
+        "hi": "एक गतिक अनुक्रिया अध्ययन के दौरान एक ग्रह का औसत घनत्व v_e = 14 km/s वाले ग्रह के समान है, परंतु त्रिज्या 3 गुना है। इसका पलायन वेग ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "42 km/s",
+          "hi": "42 km/s"
+        },
+        {
+          "en": "126 km/s",
+          "hi": "126 km/s"
+        },
+        {
+          "en": "14 km/s",
+          "hi": "14 km/s"
+        },
+        {
+          "en": "47 km/s",
+          "hi": "47 km/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-gravitation_Q209",
+      "difficulty": "Medium",
+      "topic": "Orbital Energy",
+      "subtopic": "Escape Energy from Orbit",
+      "question": {
+        "en": "A satellite in a low circular orbit has kinetic energy 700 MJ during a dynamic response study. What total energy must be supplied to let it escape?",
+        "hi": "एक गतिक अनुक्रिया अध्ययन के दौरान निम्न वृत्ताकार कक्षा में उपग्रह की गतिज ऊर्जा 700 MJ है। पलायन के लिए कितनी अतिरिक्त ऊर्जा देनी होगी?"
+      },
+      "options": [
+        {
+          "en": "1400 MJ",
+          "hi": "1400 MJ"
+        },
+        {
+          "en": "700 MJ",
+          "hi": "700 MJ"
+        },
+        {
+          "en": "2800 MJ",
+          "hi": "2800 MJ"
+        },
+        {
+          "en": "350 MJ",
+          "hi": "350 MJ"
+        }
+      ]
+    },
+    {
+      "id": "physics-gravitation_Q210",
+      "difficulty": "Easy",
+      "topic": "Newton's Law of Gravitation",
+      "subtopic": "Inverse-Square Separation",
+      "question": {
+        "en": "Two masses attract with force 80 N during a dynamic response study. If their separation is multiplied by 2, what is the new force?",
+        "hi": "एक गतिक अनुक्रिया अध्ययन के दौरान दो द्रव्यमानों के बीच आकर्षण बल 80 N है। यदि उनके बीच की दूरी 2 गुना कर दी जाए, तो नया बल क्या होगा?"
+      },
+      "options": [
+        {
+          "en": "40 N",
+          "hi": "40 N"
+        },
+        {
+          "en": "160 N",
+          "hi": "160 N"
+        },
+        {
+          "en": "23 N",
+          "hi": "23 N"
+        },
+        {
+          "en": "20 N",
+          "hi": "20 N"
+        }
+      ]
+    },
+    {
+      "id": "physics-gravitation_Q211",
+      "difficulty": "Hard",
+      "topic": "Gravitational Field",
+      "subtopic": "Null Field Point",
+      "question": {
+        "en": "Masses M and 4M lie 21 m apart during a dynamic response study. How far from mass M is the net gravitational field zero?",
+        "hi": "एक गतिक अनुक्रिया अध्ययन के दौरान M और 4M द्रव्यमान 21 m की दूरी पर स्थित हैं। M से कितनी दूरी पर कुल गुरुत्वीय क्षेत्र शून्य होगा?"
+      },
+      "options": [
+        {
+          "en": "14 m",
+          "hi": "14 m"
+        },
+        {
+          "en": "10 m",
+          "hi": "10 m"
+        },
+        {
+          "en": "7 m",
+          "hi": "7 m"
+        },
+        {
+          "en": "9 m",
+          "hi": "9 m"
+        }
+      ]
+    },
+    {
+      "id": "physics-gravitation_Q212",
+      "difficulty": "Hard",
+      "topic": "Gravitational Potential Energy",
+      "subtopic": "Large-Height Lifting Work",
+      "question": {
+        "en": "If mgR = 60 MJ for a satellite during a dynamic response study, find the work needed to lift it from Earth's surface to height 1R.",
+        "hi": "एक गतिक अनुक्रिया अध्ययन के दौरान किसी उपग्रह के लिए mgR = 60 MJ है। इसे पृथ्वी की सतह से 1R ऊँचाई तक ले जाने में कितना कार्य लगेगा?"
+      },
+      "options": [
+        {
+          "en": "60 MJ",
+          "hi": "60 MJ"
+        },
+        {
+          "en": "30 MJ",
+          "hi": "30 MJ"
+        },
+        {
+          "en": "40 MJ",
+          "hi": "40 MJ"
+        },
+        {
+          "en": "1 MJ",
+          "hi": "1 MJ"
+        }
+      ]
+    },
+    {
+      "id": "physics-gravitation_Q213",
+      "difficulty": "Medium",
+      "topic": "Gravitation",
+      "subtopic": "Escape vs Orbital Velocity",
+      "question": {
+        "en": "A satellite orbits close to a planet's surface at speed v₀. By what factor must its speed be multiplied to escape the planet's gravity?",
+        "hi": "एक उपग्रह किसी ग्रह की सतह के निकट v₀ चाल से परिक्रमा कर रहा है। ग्रह के गुरुत्व से पलायन करने हेतु इसकी चाल को किस गुणक से गुणा करना होगा?"
+      },
+      "options": [
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "√2 (about 1.414)",
+          "hi": "√2 (लगभग 1.414)"
+        },
+        {
+          "en": "1 / √2",
+          "hi": "1 / √2"
+        },
+        {
+          "en": "√3",
+          "hi": "√3"
+        }
+      ]
+    },
+    {
+      "id": "physics-gravitation_Q214",
+      "difficulty": "Medium",
+      "topic": "Gravitational Potential",
+      "subtopic": "Two-Mass Midpoint Potential",
+      "question": {
+        "en": "Point masses 3M and 6M are separated by 2a during a dynamic response study. What is the gravitational potential at their midpoint?",
+        "hi": "एक गतिक अनुक्रिया अध्ययन के दौरान 3M और 6M बिंदु द्रव्यमान 2a दूरी पर हैं। उनके मध्य बिंदु पर गुरुत्वीय विभव कितना है?"
+      },
+      "options": [
+        {
+          "en": "−3 GM/a",
+          "hi": "−3 GM/a"
+        },
+        {
+          "en": "−9 GM/a",
+          "hi": "−9 GM/a"
+        },
+        {
+          "en": "−18 GM/a",
+          "hi": "−18 GM/a"
+        },
+        {
+          "en": "+9 GM/a",
+          "hi": "+9 GM/a"
+        }
+      ]
+    },
+    {
+      "id": "physics-gravitation_Q215",
+      "difficulty": "Medium",
+      "topic": "Kepler's Laws",
+      "subtopic": "Perihelion-Aphelion Speeds",
+      "question": {
+        "en": "A comet during a dynamic response study has aphelion distance 6 AU with speed 8 km/s and perihelion distance 2 AU. Find its perihelion speed.",
+        "hi": "एक गतिक अनुक्रिया अध्ययन के दौरान एक धूमकेतु की अपसौर दूरी 6 AU पर चाल 8 km/s है और उपसौर दूरी 2 AU है। इसकी उपसौर चाल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "24 km/s",
+          "hi": "24 km/s"
+        },
+        {
+          "en": "8 km/s",
+          "hi": "8 km/s"
+        },
+        {
+          "en": "48 km/s",
+          "hi": "48 km/s"
+        },
+        {
+          "en": "27 km/s",
+          "hi": "27 km/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-gravitation_Q216",
+      "difficulty": "Pro Max",
+      "topic": "Gravitational Energy",
+      "subtopic": "Impact Speed from Finite Height",
+      "question": {
+        "en": "On a planet with escape speed 44 km/s during a dynamic response study, a meteorite is released from rest at height h = R/3. Find its impact speed.",
+        "hi": "एक गतिक अनुक्रिया अध्ययन के दौरान 44 km/s पलायन वेग वाले ग्रह पर R/3 ऊँचाई से विराम से छोड़ा गया उल्कापिंड सतह पर किस चाल से टकराएगा?"
+      },
+      "options": [
+        {
+          "en": "44 km/s",
+          "hi": "44 km/s"
+        },
+        {
+          "en": "25 km/s",
+          "hi": "25 km/s"
+        },
+        {
+          "en": "88 km/s",
+          "hi": "88 km/s"
+        },
+        {
+          "en": "22 km/s",
+          "hi": "22 km/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-gravitation_Q217",
+      "difficulty": "Easy",
+      "topic": "Variation of g",
+      "subtopic": "Altitude Reduction",
+      "question": {
+        "en": "An instrument weighs 270 N on Earth's surface on an optical-grade test bench. What is its weight at altitude h = 2R?",
+        "hi": "एक प्रकाशीय-श्रेणी परीक्षण बेंच पर एक उपकरण का भार पृथ्वी की सतह पर 270 N है। h = 2R ऊँचाई पर इसका भार कितना होगा?"
+      },
+      "options": [
+        {
+          "en": "30 N",
+          "hi": "30 N"
+        },
+        {
+          "en": "90 N",
+          "hi": "90 N"
+        },
+        {
+          "en": "135 N",
+          "hi": "135 N"
+        },
+        {
+          "en": "60 N",
+          "hi": "60 N"
+        }
+      ]
+    },
+    {
+      "id": "physics-gravitation_Q218",
+      "difficulty": "Easy",
+      "topic": "Variation of g",
+      "subtopic": "Depth Inside Earth",
+      "question": {
+        "en": "Assuming uniform density on an optical-grade test bench, a 200 N mass is lowered to depth d = R/4. Find its weight there.",
+        "hi": "एक प्रकाशीय-श्रेणी परीक्षण बेंच पर एकसमान घनत्व मानते हुए 200 N के पिंड को d = R/4 गहराई पर ले जाया जाता है। वहाँ इसका भार ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "150 N",
+          "hi": "150 N"
+        },
+        {
+          "en": "50 N",
+          "hi": "50 N"
+        },
+        {
+          "en": "200 N",
+          "hi": "200 N"
+        },
+        {
+          "en": "160 N",
+          "hi": "160 N"
+        }
+      ]
+    },
+    {
+      "id": "physics-gravitation_Q219",
+      "difficulty": "Medium",
+      "topic": "Kepler's Laws",
+      "subtopic": "Orbital Period Scaling",
+      "question": {
+        "en": "A planet orbits a star with period 6 year(s) on an optical-grade test bench. What would its period be at 16 times the orbital radius?",
+        "hi": "एक प्रकाशीय-श्रेणी परीक्षण बेंच पर एक ग्रह तारे की परिक्रमा 6 वर्ष में करता है। 16 गुना कक्षीय त्रिज्या पर इसका आवर्तकाल क्या होगा?"
+      },
+      "options": [
+        {
+          "en": "96 years",
+          "hi": "96 वर्ष"
+        },
+        {
+          "en": "384 years",
+          "hi": "384 वर्ष"
+        },
+        {
+          "en": "24 years",
+          "hi": "24 वर्ष"
+        },
+        {
+          "en": "388 years",
+          "hi": "388 वर्ष"
+        }
+      ]
+    },
+    {
+      "id": "physics-gravitation_Q220",
+      "difficulty": "Medium",
+      "topic": "Escape Velocity",
+      "subtopic": "Constant-Density Scaling",
+      "question": {
+        "en": "A planet has the same mean density as a reference world with v_e = 14 km/s on an optical-grade test bench, but 4× its radius. Find its escape velocity.",
+        "hi": "एक प्रकाशीय-श्रेणी परीक्षण बेंच पर एक ग्रह का औसत घनत्व v_e = 14 km/s वाले ग्रह के समान है, परंतु त्रिज्या 4 गुना है। इसका पलायन वेग ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "56 km/s",
+          "hi": "56 km/s"
+        },
+        {
+          "en": "224 km/s",
+          "hi": "224 km/s"
+        },
+        {
+          "en": "14 km/s",
+          "hi": "14 km/s"
+        },
+        {
+          "en": "61 km/s",
+          "hi": "61 km/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-gravitation_Q221",
+      "difficulty": "Medium",
+      "topic": "Orbital Energy",
+      "subtopic": "Escape Energy from Orbit",
+      "question": {
+        "en": "A satellite in a low circular orbit has kinetic energy 800 MJ on an optical-grade test bench. What total energy must be supplied to let it escape?",
+        "hi": "एक प्रकाशीय-श्रेणी परीक्षण बेंच पर निम्न वृत्ताकार कक्षा में उपग्रह की गतिज ऊर्जा 800 MJ है। पलायन के लिए कितनी अतिरिक्त ऊर्जा देनी होगी?"
+      },
+      "options": [
+        {
+          "en": "1600 MJ",
+          "hi": "1600 MJ"
+        },
+        {
+          "en": "3200 MJ",
+          "hi": "3200 MJ"
+        },
+        {
+          "en": "800 MJ",
+          "hi": "800 MJ"
+        },
+        {
+          "en": "400 MJ",
+          "hi": "400 MJ"
+        }
+      ]
+    },
+    {
+      "id": "physics-gravitation_Q222",
+      "difficulty": "Easy",
+      "topic": "Newton's Law of Gravitation",
+      "subtopic": "Inverse-Square Separation",
+      "question": {
+        "en": "Two masses attract with force 96 N on an optical-grade test bench. If their separation is multiplied by 2, what is the new force?",
+        "hi": "एक प्रकाशीय-श्रेणी परीक्षण बेंच पर दो द्रव्यमानों के बीच आकर्षण बल 96 N है। यदि उनके बीच की दूरी 2 गुना कर दी जाए, तो नया बल क्या होगा?"
+      },
+      "options": [
+        {
+          "en": "48 N",
+          "hi": "48 N"
+        },
+        {
+          "en": "24 N",
+          "hi": "24 N"
+        },
+        {
+          "en": "192 N",
+          "hi": "192 N"
+        },
+        {
+          "en": "27 N",
+          "hi": "27 N"
+        }
+      ]
+    },
+    {
+      "id": "physics-gravitation_Q223",
+      "difficulty": "Hard",
+      "topic": "Gravitational Field",
+      "subtopic": "Null Field Point",
+      "question": {
+        "en": "Masses M and 9M lie 28 m apart on an optical-grade test bench. How far from mass M is the net gravitational field zero?",
+        "hi": "एक प्रकाशीय-श्रेणी परीक्षण बेंच पर M और 9M द्रव्यमान 28 m की दूरी पर स्थित हैं। M से कितनी दूरी पर कुल गुरुत्वीय क्षेत्र शून्य होगा?"
+      },
+      "options": [
+        {
+          "en": "21 m",
+          "hi": "21 m"
+        },
+        {
+          "en": "14 m",
+          "hi": "14 m"
+        },
+        {
+          "en": "7 m",
+          "hi": "7 m"
+        },
+        {
+          "en": "9 m",
+          "hi": "9 m"
+        }
+      ]
+    },
+    {
+      "id": "physics-gravitation_Q224",
+      "difficulty": "Hard",
+      "topic": "Gravitational Potential Energy",
+      "subtopic": "Large-Height Lifting Work",
+      "question": {
+        "en": "If mgR = 90 MJ for a satellite on an optical-grade test bench, find the work needed to lift it from Earth's surface to height 2R.",
+        "hi": "एक प्रकाशीय-श्रेणी परीक्षण बेंच पर किसी उपग्रह के लिए mgR = 90 MJ है। इसे पृथ्वी की सतह से 2R ऊँचाई तक ले जाने में कितना कार्य लगेगा?"
+      },
+      "options": [
+        {
+          "en": "60 MJ",
+          "hi": "60 MJ"
+        },
+        {
+          "en": "90 MJ",
+          "hi": "90 MJ"
+        },
+        {
+          "en": "30 MJ",
+          "hi": "30 MJ"
+        },
+        {
+          "en": "70 MJ",
+          "hi": "70 MJ"
+        }
+      ]
+    },
+    {
+      "id": "physics-gravitation_Q225",
+      "difficulty": "Hard",
+      "topic": "Binary Stars",
+      "subtopic": "Orbital Speed Scaling",
+      "question": {
+        "en": "Two identical stars orbit their center of mass at speed 20 km/s on an optical-grade test bench. If their separation becomes 4× larger, find the new orbital speed.",
+        "hi": "एक प्रकाशीय-श्रेणी परीक्षण बेंच पर दो समान तारे अपने द्रव्यमान केंद्र के परितः 20 km/s चाल से घूमते हैं। यदि उनके बीच की दूरी 4 गुना हो जाए, तो नई कक्षीय चाल क्या होगी?"
+      },
+      "options": [
+        {
+          "en": "20 km/s",
+          "hi": "20 km/s"
+        },
+        {
+          "en": "40 km/s",
+          "hi": "40 km/s"
+        },
+        {
+          "en": "10 km/s",
+          "hi": "10 km/s"
+        },
+        {
+          "en": "5 km/s",
+          "hi": "5 km/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-gravitation_Q226",
+      "difficulty": "Extreme",
+      "question": {
+        "en": "Olympiad-level: Inside a uniform solid sphere of radius R and surface gravitational field g₀, a spherical cavity of radius R/4 is hollowed out with its center at distance R/2 from the sphere's center. Find the magnitude of the uniform gravitational field inside the cavity (in units of g₀).",
+        "hi": "ओलंपियाड स्तर: R त्रिज्या और सतही गुरुत्वीय क्षेत्र g₀ वाले एकसमान ठोस गोले के भीतर R/4 त्रिज्या की एक गोलाकार गुहा बनाई जाती है जिसका केंद्र गोले के केंद्र से R/2 दूरी पर है। गुहा के भीतर एकसमान गुरुत्वीय क्षेत्र का परिमाण (g₀ के मात्रक में) ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "1",
+          "hi": "1"
+        },
+        {
+          "en": "5/4",
+          "hi": "5/4"
+        },
+        {
+          "en": "1/2",
+          "hi": "1/2"
+        },
+        {
+          "en": "1/4",
+          "hi": "1/4"
+        }
+      ]
+    },
+    {
+      "id": "physics-gravitation_Q227",
+      "difficulty": "Extreme",
+      "question": {
+        "en": "Olympiad-level: A satellite is in a circular orbit of radius R around a planet. Its speed is instantaneously boosted tangentially so that its new speed satisfies v² = (5/4)GM/R. Find the ratio r_max / R of its maximum distance from the planet's center to R.",
+        "hi": "ओलंपियाड स्तर: एक उपग्रह किसी ग्रह के चारों ओर R त्रिज्या की वृत्ताकार कक्षा में है। इसकी चाल को स्पर्शरेखीय रूप से बढ़ाकर v² = (5/4)GM/R कर दिया जाता है। ग्रह के केंद्र से इसकी अधिकतम दूरी और R का अनुपात r_max / R ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "5/3",
+          "hi": "5/3"
+        },
+        {
+          "en": "5/2",
+          "hi": "5/2"
+        },
+        {
+          "en": "4/3",
+          "hi": "4/3"
+        },
+        {
+          "en": "8/3",
+          "hi": "8/3"
+        }
+      ]
+    },
+    {
+      "id": "physics-gravitation_Q228",
+      "difficulty": "Medium",
+      "topic": "Gravitational Potential",
+      "subtopic": "Two-Mass Midpoint Potential",
+      "question": {
+        "en": "Point masses 4M and 6M are separated by 2a on an optical-grade test bench. What is the gravitational potential at their midpoint?",
+        "hi": "एक प्रकाशीय-श्रेणी परीक्षण बेंच पर 4M और 6M बिंदु द्रव्यमान 2a दूरी पर हैं। उनके मध्य बिंदु पर गुरुत्वीय विभव कितना है?"
+      },
+      "options": [
+        {
+          "en": "−2 GM/a",
+          "hi": "−2 GM/a"
+        },
+        {
+          "en": "−10 GM/a",
+          "hi": "−10 GM/a"
+        },
+        {
+          "en": "−20 GM/a",
+          "hi": "−20 GM/a"
+        },
+        {
+          "en": "+10 GM/a",
+          "hi": "+10 GM/a"
+        }
+      ]
+    },
+    {
+      "id": "physics-gravitation_Q229",
+      "difficulty": "Medium",
+      "topic": "Kepler's Laws",
+      "subtopic": "Perihelion-Aphelion Speeds",
+      "question": {
+        "en": "A comet on an optical-grade test bench has aphelion distance 9 AU with speed 10 km/s and perihelion distance 3 AU. Find its perihelion speed.",
+        "hi": "एक प्रकाशीय-श्रेणी परीक्षण बेंच पर एक धूमकेतु की अपसौर दूरी 9 AU पर चाल 10 km/s है और उपसौर दूरी 3 AU है। इसकी उपसौर चाल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "10 km/s",
+          "hi": "10 km/s"
+        },
+        {
+          "en": "60 km/s",
+          "hi": "60 km/s"
+        },
+        {
+          "en": "33 km/s",
+          "hi": "33 km/s"
+        },
+        {
+          "en": "30 km/s",
+          "hi": "30 km/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-gravitation_Q230",
+      "difficulty": "Pro Max",
+      "topic": "Gravitational Energy",
+      "subtopic": "Impact Speed from Finite Height",
+      "question": {
+        "en": "On a planet with escape speed 46 km/s on an optical-grade test bench, a meteorite is released from rest at height h = R/3. Find its impact speed.",
+        "hi": "एक प्रकाशीय-श्रेणी परीक्षण बेंच पर 46 km/s पलायन वेग वाले ग्रह पर R/3 ऊँचाई से विराम से छोड़ा गया उल्कापिंड सतह पर किस चाल से टकराएगा?"
+      },
+      "options": [
+        {
+          "en": "23 km/s",
+          "hi": "23 km/s"
+        },
+        {
+          "en": "46 km/s",
+          "hi": "46 km/s"
+        },
+        {
+          "en": "26 km/s",
+          "hi": "26 km/s"
+        },
+        {
+          "en": "92 km/s",
+          "hi": "92 km/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-gravitation_Q231",
+      "difficulty": "Easy",
+      "topic": "Variation of g",
+      "subtopic": "Altitude Reduction",
+      "question": {
+        "en": "An instrument weighs 480 N on Earth's surface in a cryogenic calibration unit. What is its weight at altitude h = 3R?",
+        "hi": "एक क्रायोजेनिक अंशांकन इकाई में एक उपकरण का भार पृथ्वी की सतह पर 480 N है। h = 3R ऊँचाई पर इसका भार कितना होगा?"
+      },
+      "options": [
+        {
+          "en": "120 N",
+          "hi": "120 N"
+        },
+        {
+          "en": "30 N",
+          "hi": "30 N"
+        },
+        {
+          "en": "160 N",
+          "hi": "160 N"
+        },
+        {
+          "en": "60 N",
+          "hi": "60 N"
+        }
+      ]
+    },
+    {
+      "id": "physics-gravitation_Q232",
+      "difficulty": "Easy",
+      "topic": "Variation of g",
+      "subtopic": "Depth Inside Earth",
+      "question": {
+        "en": "Assuming uniform density in a cryogenic calibration unit, a 250 N mass is lowered to depth d = R/5. Find its weight there.",
+        "hi": "एक क्रायोजेनिक अंशांकन इकाई में एकसमान घनत्व मानते हुए 250 N के पिंड को d = R/5 गहराई पर ले जाया जाता है। वहाँ इसका भार ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "50 N",
+          "hi": "50 N"
+        },
+        {
+          "en": "250 N",
+          "hi": "250 N"
+        },
+        {
+          "en": "200 N",
+          "hi": "200 N"
+        },
+        {
+          "en": "210 N",
+          "hi": "210 N"
+        }
+      ]
+    },
+    {
+      "id": "physics-gravitation_Q233",
+      "difficulty": "Medium",
+      "topic": "Kepler's Laws",
+      "subtopic": "Orbital Period Scaling",
+      "question": {
+        "en": "A planet orbits a star with period 7 year(s) in a cryogenic calibration unit. What would its period be at 4 times the orbital radius?",
+        "hi": "एक क्रायोजेनिक अंशांकन इकाई में एक ग्रह तारे की परिक्रमा 7 वर्ष में करता है। 4 गुना कक्षीय त्रिज्या पर इसका आवर्तकाल क्या होगा?"
+      },
+      "options": [
+        {
+          "en": "28 years",
+          "hi": "28 वर्ष"
+        },
+        {
+          "en": "14 years",
+          "hi": "14 वर्ष"
+        },
+        {
+          "en": "56 years",
+          "hi": "56 वर्ष"
+        },
+        {
+          "en": "60 years",
+          "hi": "60 वर्ष"
+        }
+      ]
+    },
+    {
+      "id": "physics-gravitation_Q234",
+      "difficulty": "Medium",
+      "topic": "Escape Velocity",
+      "subtopic": "Constant-Density Scaling",
+      "question": {
+        "en": "A planet has the same mean density as a reference world with v_e = 14 km/s in a cryogenic calibration unit, but 5× its radius. Find its escape velocity.",
+        "hi": "एक क्रायोजेनिक अंशांकन इकाई में एक ग्रह का औसत घनत्व v_e = 14 km/s वाले ग्रह के समान है, परंतु त्रिज्या 5 गुना है। इसका पलायन वेग ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "350 km/s",
+          "hi": "350 km/s"
+        },
+        {
+          "en": "14 km/s",
+          "hi": "14 km/s"
+        },
+        {
+          "en": "75 km/s",
+          "hi": "75 km/s"
+        },
+        {
+          "en": "70 km/s",
+          "hi": "70 km/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-gravitation_Q235",
+      "difficulty": "Medium",
+      "topic": "Orbital Energy",
+      "subtopic": "Escape Energy from Orbit",
+      "question": {
+        "en": "A satellite in a low circular orbit has kinetic energy 900 MJ in a cryogenic calibration unit. What total energy must be supplied to let it escape?",
+        "hi": "एक क्रायोजेनिक अंशांकन इकाई में निम्न वृत्ताकार कक्षा में उपग्रह की गतिज ऊर्जा 900 MJ है। पलायन के लिए कितनी अतिरिक्त ऊर्जा देनी होगी?"
+      },
+      "options": [
+        {
+          "en": "1800 MJ",
+          "hi": "1800 MJ"
+        },
+        {
+          "en": "3600 MJ",
+          "hi": "3600 MJ"
+        },
+        {
+          "en": "900 MJ",
+          "hi": "900 MJ"
+        },
+        {
+          "en": "450 MJ",
+          "hi": "450 MJ"
+        }
+      ]
+    },
+    {
+      "id": "physics-gravitation_Q236",
+      "difficulty": "Easy",
+      "topic": "Newton's Law of Gravitation",
+      "subtopic": "Inverse-Square Separation",
+      "question": {
+        "en": "Two masses attract with force 18 N in a cryogenic calibration unit. If their separation is multiplied by 3, what is the new force?",
+        "hi": "एक क्रायोजेनिक अंशांकन इकाई में दो द्रव्यमानों के बीच आकर्षण बल 18 N है। यदि उनके बीच की दूरी 3 गुना कर दी जाए, तो नया बल क्या होगा?"
+      },
+      "options": [
+        {
+          "en": "6 N",
+          "hi": "6 N"
+        },
+        {
+          "en": "54 N",
+          "hi": "54 N"
+        },
+        {
+          "en": "2 N",
+          "hi": "2 N"
+        },
+        {
+          "en": "5 N",
+          "hi": "5 N"
+        }
+      ]
+    },
+    {
+      "id": "physics-gravitation_Q237",
+      "difficulty": "Hard",
+      "topic": "Gravitational Field",
+      "subtopic": "Null Field Point",
+      "question": {
+        "en": "Masses M and 16M lie 35 m apart in a cryogenic calibration unit. How far from mass M is the net gravitational field zero?",
+        "hi": "एक क्रायोजेनिक अंशांकन इकाई में M और 16M द्रव्यमान 35 m की दूरी पर स्थित हैं। M से कितनी दूरी पर कुल गुरुत्वीय क्षेत्र शून्य होगा?"
+      },
+      "options": [
+        {
+          "en": "7 m",
+          "hi": "7 m"
+        },
+        {
+          "en": "28 m",
+          "hi": "28 m"
+        },
+        {
+          "en": "17 m",
+          "hi": "17 m"
+        },
+        {
+          "en": "9 m",
+          "hi": "9 m"
+        }
+      ]
+    },
+    {
+      "id": "physics-gravitation_Q238",
+      "difficulty": "Hard",
+      "topic": "Gravitational Potential Energy",
+      "subtopic": "Large-Height Lifting Work",
+      "question": {
+        "en": "If mgR = 120 MJ for a satellite in a cryogenic calibration unit, find the work needed to lift it from Earth's surface to height 3R.",
+        "hi": "एक क्रायोजेनिक अंशांकन इकाई में किसी उपग्रह के लिए mgR = 120 MJ है। इसे पृथ्वी की सतह से 3R ऊँचाई तक ले जाने में कितना कार्य लगेगा?"
+      },
+      "options": [
+        {
+          "en": "120 MJ",
+          "hi": "120 MJ"
+        },
+        {
+          "en": "30 MJ",
+          "hi": "30 MJ"
+        },
+        {
+          "en": "100 MJ",
+          "hi": "100 MJ"
+        },
+        {
+          "en": "90 MJ",
+          "hi": "90 MJ"
+        }
+      ]
+    },
+    {
+      "id": "physics-gravitation_Q239",
+      "difficulty": "Hard",
+      "topic": "Binary Stars",
+      "subtopic": "Orbital Speed Scaling",
+      "question": {
+        "en": "Two identical stars orbit their center of mass at speed 30 km/s in a cryogenic calibration unit. If their separation becomes 4× larger, find the new orbital speed.",
+        "hi": "एक क्रायोजेनिक अंशांकन इकाई में दो समान तारे अपने द्रव्यमान केंद्र के परितः 30 km/s चाल से घूमते हैं। यदि उनके बीच की दूरी 4 गुना हो जाए, तो नई कक्षीय चाल क्या होगी?"
+      },
+      "options": [
+        {
+          "en": "30 km/s",
+          "hi": "30 km/s"
+        },
+        {
+          "en": "15 km/s",
+          "hi": "15 km/s"
+        },
+        {
+          "en": "60 km/s",
+          "hi": "60 km/s"
+        },
+        {
+          "en": "7 km/s",
+          "hi": "7 km/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-gravitation_Q240",
+      "difficulty": "Medium",
+      "topic": "Gravitational Potential",
+      "subtopic": "Two-Mass Midpoint Potential",
+      "question": {
+        "en": "Point masses 5M and 6M are separated by 2a in a cryogenic calibration unit. What is the gravitational potential at their midpoint?",
+        "hi": "एक क्रायोजेनिक अंशांकन इकाई में 5M और 6M बिंदु द्रव्यमान 2a दूरी पर हैं। उनके मध्य बिंदु पर गुरुत्वीय विभव कितना है?"
+      },
+      "options": [
+        {
+          "en": "−11 GM/a",
+          "hi": "−11 GM/a"
+        },
+        {
+          "en": "−1 GM/a",
+          "hi": "−1 GM/a"
+        },
+        {
+          "en": "−22 GM/a",
+          "hi": "−22 GM/a"
+        },
+        {
+          "en": "+11 GM/a",
+          "hi": "+11 GM/a"
+        }
+      ]
+    },
+    {
+      "id": "physics-gravitation_Q241",
+      "difficulty": "Medium",
+      "topic": "Kepler's Laws",
+      "subtopic": "Perihelion-Aphelion Speeds",
+      "question": {
+        "en": "A comet in a cryogenic calibration unit has aphelion distance 12 AU with speed 12 km/s and perihelion distance 4 AU. Find its perihelion speed.",
+        "hi": "एक क्रायोजेनिक अंशांकन इकाई में एक धूमकेतु की अपसौर दूरी 12 AU पर चाल 12 km/s है और उपसौर दूरी 4 AU है। इसकी उपसौर चाल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "12 km/s",
+          "hi": "12 km/s"
+        },
+        {
+          "en": "36 km/s",
+          "hi": "36 km/s"
+        },
+        {
+          "en": "72 km/s",
+          "hi": "72 km/s"
+        },
+        {
+          "en": "4 km/s",
+          "hi": "4 km/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-gravitation_Q242",
+      "difficulty": "Pro Max",
+      "topic": "Gravitational Energy",
+      "subtopic": "Impact Speed from Finite Height",
+      "question": {
+        "en": "On a planet with escape speed 48 km/s in a cryogenic calibration unit, a meteorite is released from rest at height h = R/3. Find its impact speed.",
+        "hi": "एक क्रायोजेनिक अंशांकन इकाई में 48 km/s पलायन वेग वाले ग्रह पर R/3 ऊँचाई से विराम से छोड़ा गया उल्कापिंड सतह पर किस चाल से टकराएगा?"
+      },
+      "options": [
+        {
+          "en": "48 km/s",
+          "hi": "48 km/s"
+        },
+        {
+          "en": "24 km/s",
+          "hi": "24 km/s"
+        },
+        {
+          "en": "27 km/s",
+          "hi": "27 km/s"
+        },
+        {
+          "en": "96 km/s",
+          "hi": "96 km/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-gravitation_Q243",
+      "difficulty": "Easy",
+      "topic": "Variation of g",
+      "subtopic": "Altitude Reduction",
+      "question": {
+        "en": "An instrument weighs 750 N on Earth's surface for a multi-stage engineering prototype. What is its weight at altitude h = 4R?",
+        "hi": "एक बहु-चरणीय अभियांत्रिकी प्रोटोटाइप के लिए एक उपकरण का भार पृथ्वी की सतह पर 750 N है। h = 4R ऊँचाई पर इसका भार कितना होगा?"
+      },
+      "options": [
+        {
+          "en": "30 N",
+          "hi": "30 N"
+        },
+        {
+          "en": "150 N",
+          "hi": "150 N"
+        },
+        {
+          "en": "187 N",
+          "hi": "187 N"
+        },
+        {
+          "en": "60 N",
+          "hi": "60 N"
+        }
+      ]
+    },
+    {
+      "id": "physics-gravitation_Q244",
+      "difficulty": "Easy",
+      "topic": "Variation of g",
+      "subtopic": "Depth Inside Earth",
+      "question": {
+        "en": "Assuming uniform density for a multi-stage engineering prototype, a 300 N mass is lowered to depth d = R/6. Find its weight there.",
+        "hi": "एक बहु-चरणीय अभियांत्रिकी प्रोटोटाइप के लिए एकसमान घनत्व मानते हुए 300 N के पिंड को d = R/6 गहराई पर ले जाया जाता है। वहाँ इसका भार ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "50 N",
+          "hi": "50 N"
+        },
+        {
+          "en": "300 N",
+          "hi": "300 N"
+        },
+        {
+          "en": "260 N",
+          "hi": "260 N"
+        },
+        {
+          "en": "250 N",
+          "hi": "250 N"
+        }
+      ]
+    },
+    {
+      "id": "physics-gravitation_Q245",
+      "difficulty": "Medium",
+      "topic": "Kepler's Laws",
+      "subtopic": "Orbital Period Scaling",
+      "question": {
+        "en": "A planet orbits a star with period 7 year(s) for a multi-stage engineering prototype. What would its period be at 9 times the orbital radius?",
+        "hi": "एक बहु-चरणीय अभियांत्रिकी प्रोटोटाइप के लिए एक ग्रह तारे की परिक्रमा 7 वर्ष में करता है। 9 गुना कक्षीय त्रिज्या पर इसका आवर्तकाल क्या होगा?"
+      },
+      "options": [
+        {
+          "en": "63 years",
+          "hi": "63 वर्ष"
+        },
+        {
+          "en": "189 years",
+          "hi": "189 वर्ष"
+        },
+        {
+          "en": "21 years",
+          "hi": "21 वर्ष"
+        },
+        {
+          "en": "193 years",
+          "hi": "193 वर्ष"
+        }
+      ]
+    },
+    {
+      "id": "physics-gravitation_Q246",
+      "difficulty": "Medium",
+      "topic": "Escape Velocity",
+      "subtopic": "Constant-Density Scaling",
+      "question": {
+        "en": "A planet has the same mean density as a reference world with v_e = 14 km/s for a multi-stage engineering prototype, but 6× its radius. Find its escape velocity.",
+        "hi": "एक बहु-चरणीय अभियांत्रिकी प्रोटोटाइप के लिए एक ग्रह का औसत घनत्व v_e = 14 km/s वाले ग्रह के समान है, परंतु त्रिज्या 6 गुना है। इसका पलायन वेग ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "504 km/s",
+          "hi": "504 km/s"
+        },
+        {
+          "en": "84 km/s",
+          "hi": "84 km/s"
+        },
+        {
+          "en": "14 km/s",
+          "hi": "14 km/s"
+        },
+        {
+          "en": "89 km/s",
+          "hi": "89 km/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-gravitation_Q247",
+      "difficulty": "Medium",
+      "topic": "Orbital Energy",
+      "subtopic": "Escape Energy from Orbit",
+      "question": {
+        "en": "A satellite in a low circular orbit has kinetic energy 1000 MJ for a multi-stage engineering prototype. What total energy must be supplied to let it escape?",
+        "hi": "एक बहु-चरणीय अभियांत्रिकी प्रोटोटाइप के लिए निम्न वृत्ताकार कक्षा में उपग्रह की गतिज ऊर्जा 1000 MJ है। पलायन के लिए कितनी अतिरिक्त ऊर्जा देनी होगी?"
+      },
+      "options": [
+        {
+          "en": "2000 MJ",
+          "hi": "2000 MJ"
+        },
+        {
+          "en": "1000 MJ",
+          "hi": "1000 MJ"
+        },
+        {
+          "en": "4000 MJ",
+          "hi": "4000 MJ"
+        },
+        {
+          "en": "500 MJ",
+          "hi": "500 MJ"
+        }
+      ]
+    },
+    {
+      "id": "physics-gravitation_Q248",
+      "difficulty": "Easy",
+      "topic": "Newton's Law of Gravitation",
+      "subtopic": "Inverse-Square Separation",
+      "question": {
+        "en": "Two masses attract with force 27 N for a multi-stage engineering prototype. If their separation is multiplied by 3, what is the new force?",
+        "hi": "एक बहु-चरणीय अभियांत्रिकी प्रोटोटाइप के लिए दो द्रव्यमानों के बीच आकर्षण बल 27 N है। यदि उनके बीच की दूरी 3 गुना कर दी जाए, तो नया बल क्या होगा?"
+      },
+      "options": [
+        {
+          "en": "3 N",
+          "hi": "3 N"
+        },
+        {
+          "en": "9 N",
+          "hi": "9 N"
+        },
+        {
+          "en": "81 N",
+          "hi": "81 N"
+        },
+        {
+          "en": "6 N",
+          "hi": "6 N"
+        }
+      ]
+    },
+    {
+      "id": "physics-gravitation_Q249",
+      "difficulty": "Hard",
+      "topic": "Gravitational Field",
+      "subtopic": "Null Field Point",
+      "question": {
+        "en": "Masses M and 25M lie 42 m apart for a multi-stage engineering prototype. How far from mass M is the net gravitational field zero?",
+        "hi": "एक बहु-चरणीय अभियांत्रिकी प्रोटोटाइप के लिए M और 25M द्रव्यमान 42 m की दूरी पर स्थित हैं। M से कितनी दूरी पर कुल गुरुत्वीय क्षेत्र शून्य होगा?"
+      },
+      "options": [
+        {
+          "en": "7 m",
+          "hi": "7 m"
+        },
+        {
+          "en": "35 m",
+          "hi": "35 m"
+        },
+        {
+          "en": "21 m",
+          "hi": "21 m"
+        },
+        {
+          "en": "9 m",
+          "hi": "9 m"
+        }
+      ]
+    },
+    {
+      "id": "physics-gravitation_Q250",
+      "difficulty": "Hard",
+      "topic": "Gravitational Potential Energy",
+      "subtopic": "Large-Height Lifting Work",
+      "question": {
+        "en": "If mgR = 150 MJ for a satellite for a multi-stage engineering prototype, find the work needed to lift it from Earth's surface to height 4R.",
+        "hi": "एक बहु-चरणीय अभियांत्रिकी प्रोटोटाइप के लिए किसी उपग्रह के लिए mgR = 150 MJ है। इसे पृथ्वी की सतह से 4R ऊँचाई तक ले जाने में कितना कार्य लगेगा?"
+      },
+      "options": [
+        {
+          "en": "150 MJ",
+          "hi": "150 MJ"
+        },
+        {
+          "en": "30 MJ",
+          "hi": "30 MJ"
+        },
+        {
+          "en": "120 MJ",
+          "hi": "120 MJ"
+        },
+        {
+          "en": "130 MJ",
+          "hi": "130 MJ"
+        }
+      ]
+    },
+    {
+      "id": "physics-gravitation_Q251",
+      "difficulty": "Hard",
+      "topic": "Binary Stars",
+      "subtopic": "Orbital Speed Scaling",
+      "question": {
+        "en": "Two identical stars orbit their center of mass at speed 40 km/s for a multi-stage engineering prototype. If their separation becomes 4× larger, find the new orbital speed.",
+        "hi": "एक बहु-चरणीय अभियांत्रिकी प्रोटोटाइप के लिए दो समान तारे अपने द्रव्यमान केंद्र के परितः 40 km/s चाल से घूमते हैं। यदि उनके बीच की दूरी 4 गुना हो जाए, तो नई कक्षीय चाल क्या होगी?"
+      },
+      "options": [
+        {
+          "en": "40 km/s",
+          "hi": "40 km/s"
+        },
+        {
+          "en": "80 km/s",
+          "hi": "80 km/s"
+        },
+        {
+          "en": "10 km/s",
+          "hi": "10 km/s"
+        },
+        {
+          "en": "20 km/s",
+          "hi": "20 km/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-gravitation_Q252",
+      "difficulty": "Medium",
+      "topic": "Gravitational Potential",
+      "subtopic": "Two-Mass Midpoint Potential",
+      "question": {
+        "en": "Point masses 6M and 6M are separated by 2a for a multi-stage engineering prototype. What is the gravitational potential at their midpoint?",
+        "hi": "एक बहु-चरणीय अभियांत्रिकी प्रोटोटाइप के लिए 6M और 6M बिंदु द्रव्यमान 2a दूरी पर हैं। उनके मध्य बिंदु पर गुरुत्वीय विभव कितना है?"
+      },
+      "options": [
+        {
+          "en": "−0 GM/a",
+          "hi": "−0 GM/a"
+        },
+        {
+          "en": "−12 GM/a",
+          "hi": "−12 GM/a"
+        },
+        {
+          "en": "−24 GM/a",
+          "hi": "−24 GM/a"
+        },
+        {
+          "en": "+12 GM/a",
+          "hi": "+12 GM/a"
+        }
+      ]
+    },
+    {
+      "id": "physics-gravitation_Q253",
+      "difficulty": "Medium",
+      "topic": "Kepler's Laws",
+      "subtopic": "Perihelion-Aphelion Speeds",
+      "question": {
+        "en": "A comet for a multi-stage engineering prototype has aphelion distance 15 AU with speed 14 km/s and perihelion distance 5 AU. Find its perihelion speed.",
+        "hi": "एक बहु-चरणीय अभियांत्रिकी प्रोटोटाइप के लिए एक धूमकेतु की अपसौर दूरी 15 AU पर चाल 14 km/s है और उपसौर दूरी 5 AU है। इसकी उपसौर चाल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "14 km/s",
+          "hi": "14 km/s"
+        },
+        {
+          "en": "84 km/s",
+          "hi": "84 km/s"
+        },
+        {
+          "en": "45 km/s",
+          "hi": "45 km/s"
+        },
+        {
+          "en": "42 km/s",
+          "hi": "42 km/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-gravitation_Q254",
+      "difficulty": "Pro Max",
+      "topic": "Gravitational Energy",
+      "subtopic": "Impact Speed from Finite Height",
+      "question": {
+        "en": "On a planet with escape speed 50 km/s for a multi-stage engineering prototype, a meteorite is released from rest at height h = R/3. Find its impact speed.",
+        "hi": "एक बहु-चरणीय अभियांत्रिकी प्रोटोटाइप के लिए 50 km/s पलायन वेग वाले ग्रह पर R/3 ऊँचाई से विराम से छोड़ा गया उल्कापिंड सतह पर किस चाल से टकराएगा?"
+      },
+      "options": [
+        {
+          "en": "50 km/s",
+          "hi": "50 km/s"
+        },
+        {
+          "en": "28 km/s",
+          "hi": "28 km/s"
+        },
+        {
+          "en": "100 km/s",
+          "hi": "100 km/s"
+        },
+        {
+          "en": "25 km/s",
+          "hi": "25 km/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-gravitation_Q255",
+      "difficulty": "Easy",
+      "topic": "Variation of g",
+      "subtopic": "Altitude Reduction",
+      "question": {
+        "en": "An instrument weighs 140 N on Earth's surface within a shielded vacuum enclosure. What is its weight at altitude h = 1R?",
+        "hi": "एक परिरक्षित निर्वात आवरण के भीतर एक उपकरण का भार पृथ्वी की सतह पर 140 N है। h = 1R ऊँचाई पर इसका भार कितना होगा?"
+      },
+      "options": [
+        {
+          "en": "70 N",
+          "hi": "70 N"
+        },
+        {
+          "en": "140 N",
+          "hi": "140 N"
+        },
+        {
+          "en": "45 N",
+          "hi": "45 N"
+        },
+        {
+          "en": "35 N",
+          "hi": "35 N"
+        }
+      ]
+    },
+    {
+      "id": "physics-gravitation_Q256",
+      "difficulty": "Easy",
+      "topic": "Variation of g",
+      "subtopic": "Depth Inside Earth",
+      "question": {
+        "en": "Assuming uniform density within a shielded vacuum enclosure, a 120 N mass is lowered to depth d = R/2. Find its weight there.",
+        "hi": "एक परिरक्षित निर्वात आवरण के भीतर एकसमान घनत्व मानते हुए 120 N के पिंड को d = R/2 गहराई पर ले जाया जाता है। वहाँ इसका भार ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "120 N",
+          "hi": "120 N"
+        },
+        {
+          "en": "60 N",
+          "hi": "60 N"
+        },
+        {
+          "en": "70 N",
+          "hi": "70 N"
+        },
+        {
+          "en": "30 N",
+          "hi": "30 N"
+        }
+      ]
+    },
+    {
+      "id": "physics-gravitation_Q257",
+      "difficulty": "Medium",
+      "topic": "Kepler's Laws",
+      "subtopic": "Orbital Period Scaling",
+      "question": {
+        "en": "A planet orbits a star with period 7 year(s) within a shielded vacuum enclosure. What would its period be at 16 times the orbital radius?",
+        "hi": "एक परिरक्षित निर्वात आवरण के भीतर एक ग्रह तारे की परिक्रमा 7 वर्ष में करता है। 16 गुना कक्षीय त्रिज्या पर इसका आवर्तकाल क्या होगा?"
+      },
+      "options": [
+        {
+          "en": "112 years",
+          "hi": "112 वर्ष"
+        },
+        {
+          "en": "28 years",
+          "hi": "28 वर्ष"
+        },
+        {
+          "en": "448 years",
+          "hi": "448 वर्ष"
+        },
+        {
+          "en": "452 years",
+          "hi": "452 वर्ष"
+        }
+      ]
+    },
+    {
+      "id": "physics-gravitation_Q258",
+      "difficulty": "Medium",
+      "topic": "Escape Velocity",
+      "subtopic": "Constant-Density Scaling",
+      "question": {
+        "en": "A planet has the same mean density as a reference world with v_e = 15 km/s within a shielded vacuum enclosure, but 2× its radius. Find its escape velocity.",
+        "hi": "एक परिरक्षित निर्वात आवरण के भीतर एक ग्रह का औसत घनत्व v_e = 15 km/s वाले ग्रह के समान है, परंतु त्रिज्या 2 गुना है। इसका पलायन वेग ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "60 km/s",
+          "hi": "60 km/s"
+        },
+        {
+          "en": "15 km/s",
+          "hi": "15 km/s"
+        },
+        {
+          "en": "35 km/s",
+          "hi": "35 km/s"
+        },
+        {
+          "en": "30 km/s",
+          "hi": "30 km/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-gravitation_Q259",
+      "difficulty": "Medium",
+      "topic": "Orbital Energy",
+      "subtopic": "Escape Energy from Orbit",
+      "question": {
+        "en": "A satellite in a low circular orbit has kinetic energy 100 MJ within a shielded vacuum enclosure. What total energy must be supplied to let it escape?",
+        "hi": "एक परिरक्षित निर्वात आवरण के भीतर निम्न वृत्ताकार कक्षा में उपग्रह की गतिज ऊर्जा 100 MJ है। पलायन के लिए कितनी अतिरिक्त ऊर्जा देनी होगी?"
+      },
+      "options": [
+        {
+          "en": "100 MJ",
+          "hi": "100 MJ"
+        },
+        {
+          "en": "200 MJ",
+          "hi": "200 MJ"
+        },
+        {
+          "en": "400 MJ",
+          "hi": "400 MJ"
+        },
+        {
+          "en": "50 MJ",
+          "hi": "50 MJ"
+        }
+      ]
+    },
+    {
+      "id": "physics-gravitation_Q260",
+      "difficulty": "Easy",
+      "topic": "Newton's Law of Gravitation",
+      "subtopic": "Inverse-Square Separation",
+      "question": {
+        "en": "Two masses attract with force 36 N within a shielded vacuum enclosure. If their separation is multiplied by 3, what is the new force?",
+        "hi": "एक परिरक्षित निर्वात आवरण के भीतर दो द्रव्यमानों के बीच आकर्षण बल 36 N है। यदि उनके बीच की दूरी 3 गुना कर दी जाए, तो नया बल क्या होगा?"
+      },
+      "options": [
+        {
+          "en": "4 N",
+          "hi": "4 N"
+        },
+        {
+          "en": "12 N",
+          "hi": "12 N"
+        },
+        {
+          "en": "108 N",
+          "hi": "108 N"
+        },
+        {
+          "en": "7 N",
+          "hi": "7 N"
+        }
+      ]
+    },
+    {
+      "id": "physics-gravitation_Q261",
+      "difficulty": "Hard",
+      "topic": "Gravitational Field",
+      "subtopic": "Null Field Point",
+      "question": {
+        "en": "Masses M and 4M lie 24 m apart within a shielded vacuum enclosure. How far from mass M is the net gravitational field zero?",
+        "hi": "एक परिरक्षित निर्वात आवरण के भीतर M और 4M द्रव्यमान 24 m की दूरी पर स्थित हैं। M से कितनी दूरी पर कुल गुरुत्वीय क्षेत्र शून्य होगा?"
+      },
+      "options": [
+        {
+          "en": "16 m",
+          "hi": "16 m"
+        },
+        {
+          "en": "12 m",
+          "hi": "12 m"
+        },
+        {
+          "en": "10 m",
+          "hi": "10 m"
+        },
+        {
+          "en": "8 m",
+          "hi": "8 m"
+        }
+      ]
+    },
+    {
+      "id": "physics-gravitation_Q262",
+      "difficulty": "Hard",
+      "topic": "Gravitational Potential Energy",
+      "subtopic": "Large-Height Lifting Work",
+      "question": {
+        "en": "If mgR = 70 MJ for a satellite within a shielded vacuum enclosure, find the work needed to lift it from Earth's surface to height 1R.",
+        "hi": "एक परिरक्षित निर्वात आवरण के भीतर किसी उपग्रह के लिए mgR = 70 MJ है। इसे पृथ्वी की सतह से 1R ऊँचाई तक ले जाने में कितना कार्य लगेगा?"
+      },
+      "options": [
+        {
+          "en": "35 MJ",
+          "hi": "35 MJ"
+        },
+        {
+          "en": "70 MJ",
+          "hi": "70 MJ"
+        },
+        {
+          "en": "45 MJ",
+          "hi": "45 MJ"
+        },
+        {
+          "en": "1 MJ",
+          "hi": "1 MJ"
+        }
+      ]
+    },
+    {
+      "id": "physics-gravitation_Q263",
+      "difficulty": "Hard",
+      "topic": "Binary Stars",
+      "subtopic": "Orbital Speed Scaling",
+      "question": {
+        "en": "Two identical stars orbit their center of mass at speed 50 km/s within a shielded vacuum enclosure. If their separation becomes 4× larger, find the new orbital speed.",
+        "hi": "एक परिरक्षित निर्वात आवरण के भीतर दो समान तारे अपने द्रव्यमान केंद्र के परितः 50 km/s चाल से घूमते हैं। यदि उनके बीच की दूरी 4 गुना हो जाए, तो नई कक्षीय चाल क्या होगी?"
+      },
+      "options": [
+        {
+          "en": "25 km/s",
+          "hi": "25 km/s"
+        },
+        {
+          "en": "50 km/s",
+          "hi": "50 km/s"
+        },
+        {
+          "en": "100 km/s",
+          "hi": "100 km/s"
+        },
+        {
+          "en": "12 km/s",
+          "hi": "12 km/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-gravitation_Q264",
+      "difficulty": "Medium",
+      "topic": "Gravitational Potential",
+      "subtopic": "Two-Mass Midpoint Potential",
+      "question": {
+        "en": "Point masses 2M and 7M are separated by 2a within a shielded vacuum enclosure. What is the gravitational potential at their midpoint?",
+        "hi": "एक परिरक्षित निर्वात आवरण के भीतर 2M और 7M बिंदु द्रव्यमान 2a दूरी पर हैं। उनके मध्य बिंदु पर गुरुत्वीय विभव कितना है?"
+      },
+      "options": [
+        {
+          "en": "−5 GM/a",
+          "hi": "−5 GM/a"
+        },
+        {
+          "en": "−18 GM/a",
+          "hi": "−18 GM/a"
+        },
+        {
+          "en": "+9 GM/a",
+          "hi": "+9 GM/a"
+        },
+        {
+          "en": "−9 GM/a",
+          "hi": "−9 GM/a"
+        }
+      ]
+    },
+    {
+      "id": "physics-gravitation_Q265",
+      "difficulty": "Medium",
+      "topic": "Kepler's Laws",
+      "subtopic": "Perihelion-Aphelion Speeds",
+      "question": {
+        "en": "A comet within a shielded vacuum enclosure has aphelion distance 8 AU with speed 6 km/s and perihelion distance 2 AU. Find its perihelion speed.",
+        "hi": "एक परिरक्षित निर्वात आवरण के भीतर एक धूमकेतु की अपसौर दूरी 8 AU पर चाल 6 km/s है और उपसौर दूरी 2 AU है। इसकी उपसौर चाल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "6 km/s",
+          "hi": "6 km/s"
+        },
+        {
+          "en": "48 km/s",
+          "hi": "48 km/s"
+        },
+        {
+          "en": "24 km/s",
+          "hi": "24 km/s"
+        },
+        {
+          "en": "27 km/s",
+          "hi": "27 km/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-gravitation_Q266",
+      "difficulty": "Pro Max",
+      "topic": "Gravitational Energy",
+      "subtopic": "Impact Speed from Finite Height",
+      "question": {
+        "en": "On a planet with escape speed 52 km/s within a shielded vacuum enclosure, a meteorite is released from rest at height h = R/3. Find its impact speed.",
+        "hi": "एक परिरक्षित निर्वात आवरण के भीतर 52 km/s पलायन वेग वाले ग्रह पर R/3 ऊँचाई से विराम से छोड़ा गया उल्कापिंड सतह पर किस चाल से टकराएगा?"
+      },
+      "options": [
+        {
+          "en": "52 km/s",
+          "hi": "52 km/s"
+        },
+        {
+          "en": "29 km/s",
+          "hi": "29 km/s"
+        },
+        {
+          "en": "104 km/s",
+          "hi": "104 km/s"
+        },
+        {
+          "en": "26 km/s",
+          "hi": "26 km/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-gravitation_Q267",
+      "difficulty": "Easy",
+      "topic": "Variation of g",
+      "subtopic": "Altitude Reduction",
+      "question": {
+        "en": "An instrument weighs 315 N on Earth's surface during a harmonic stability check. What is its weight at altitude h = 2R?",
+        "hi": "एक आवर्ती स्थिरता जाँच के दौरान एक उपकरण का भार पृथ्वी की सतह पर 315 N है। h = 2R ऊँचाई पर इसका भार कितना होगा?"
+      },
+      "options": [
+        {
+          "en": "35 N",
+          "hi": "35 N"
+        },
+        {
+          "en": "105 N",
+          "hi": "105 N"
+        },
+        {
+          "en": "157 N",
+          "hi": "157 N"
+        },
+        {
+          "en": "70 N",
+          "hi": "70 N"
+        }
+      ]
+    },
+    {
+      "id": "physics-gravitation_Q268",
+      "difficulty": "Easy",
+      "topic": "Variation of g",
+      "subtopic": "Depth Inside Earth",
+      "question": {
+        "en": "Assuming uniform density during a harmonic stability check, a 180 N mass is lowered to depth d = R/3. Find its weight there.",
+        "hi": "एक आवर्ती स्थिरता जाँच के दौरान एकसमान घनत्व मानते हुए 180 N के पिंड को d = R/3 गहराई पर ले जाया जाता है। वहाँ इसका भार ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "60 N",
+          "hi": "60 N"
+        },
+        {
+          "en": "120 N",
+          "hi": "120 N"
+        },
+        {
+          "en": "180 N",
+          "hi": "180 N"
+        },
+        {
+          "en": "130 N",
+          "hi": "130 N"
+        }
+      ]
+    },
+    {
+      "id": "physics-gravitation_Q269",
+      "difficulty": "Medium",
+      "topic": "Kepler's Laws",
+      "subtopic": "Orbital Period Scaling",
+      "question": {
+        "en": "A planet orbits a star with period 8 year(s) during a harmonic stability check. What would its period be at 4 times the orbital radius?",
+        "hi": "एक आवर्ती स्थिरता जाँच के दौरान एक ग्रह तारे की परिक्रमा 8 वर्ष में करता है। 4 गुना कक्षीय त्रिज्या पर इसका आवर्तकाल क्या होगा?"
+      },
+      "options": [
+        {
+          "en": "64 years",
+          "hi": "64 वर्ष"
+        },
+        {
+          "en": "32 years",
+          "hi": "32 वर्ष"
+        },
+        {
+          "en": "16 years",
+          "hi": "16 वर्ष"
+        },
+        {
+          "en": "68 years",
+          "hi": "68 वर्ष"
+        }
+      ]
+    },
+    {
+      "id": "physics-gravitation_Q270",
+      "difficulty": "Medium",
+      "topic": "Escape Velocity",
+      "subtopic": "Constant-Density Scaling",
+      "question": {
+        "en": "A planet has the same mean density as a reference world with v_e = 15 km/s during a harmonic stability check, but 3× its radius. Find its escape velocity.",
+        "hi": "एक आवर्ती स्थिरता जाँच के दौरान एक ग्रह का औसत घनत्व v_e = 15 km/s वाले ग्रह के समान है, परंतु त्रिज्या 3 गुना है। इसका पलायन वेग ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "45 km/s",
+          "hi": "45 km/s"
+        },
+        {
+          "en": "135 km/s",
+          "hi": "135 km/s"
+        },
+        {
+          "en": "15 km/s",
+          "hi": "15 km/s"
+        },
+        {
+          "en": "50 km/s",
+          "hi": "50 km/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-gravitation_Q271",
+      "difficulty": "Medium",
+      "topic": "Orbital Energy",
+      "subtopic": "Escape Energy from Orbit",
+      "question": {
+        "en": "A satellite in a low circular orbit has kinetic energy 200 MJ during a harmonic stability check. What total energy must be supplied to let it escape?",
+        "hi": "एक आवर्ती स्थिरता जाँच के दौरान निम्न वृत्ताकार कक्षा में उपग्रह की गतिज ऊर्जा 200 MJ है। पलायन के लिए कितनी अतिरिक्त ऊर्जा देनी होगी?"
+      },
+      "options": [
+        {
+          "en": "400 MJ",
+          "hi": "400 MJ"
+        },
+        {
+          "en": "800 MJ",
+          "hi": "800 MJ"
+        },
+        {
+          "en": "200 MJ",
+          "hi": "200 MJ"
+        },
+        {
+          "en": "100 MJ",
+          "hi": "100 MJ"
+        }
+      ]
+    },
+    {
+      "id": "physics-gravitation_Q272",
+      "difficulty": "Easy",
+      "topic": "Newton's Law of Gravitation",
+      "subtopic": "Inverse-Square Separation",
+      "question": {
+        "en": "Two masses attract with force 45 N during a harmonic stability check. If their separation is multiplied by 3, what is the new force?",
+        "hi": "एक आवर्ती स्थिरता जाँच के दौरान दो द्रव्यमानों के बीच आकर्षण बल 45 N है। यदि उनके बीच की दूरी 3 गुना कर दी जाए, तो नया बल क्या होगा?"
+      },
+      "options": [
+        {
+          "en": "15 N",
+          "hi": "15 N"
+        },
+        {
+          "en": "135 N",
+          "hi": "135 N"
+        },
+        {
+          "en": "8 N",
+          "hi": "8 N"
+        },
+        {
+          "en": "5 N",
+          "hi": "5 N"
+        }
+      ]
+    },
+    {
+      "id": "physics-gravitation_Q273",
+      "difficulty": "Hard",
+      "topic": "Gravitational Field",
+      "subtopic": "Null Field Point",
+      "question": {
+        "en": "Masses M and 9M lie 32 m apart during a harmonic stability check. How far from mass M is the net gravitational field zero?",
+        "hi": "एक आवर्ती स्थिरता जाँच के दौरान M और 9M द्रव्यमान 32 m की दूरी पर स्थित हैं। M से कितनी दूरी पर कुल गुरुत्वीय क्षेत्र शून्य होगा?"
+      },
+      "options": [
+        {
+          "en": "24 m",
+          "hi": "24 m"
+        },
+        {
+          "en": "8 m",
+          "hi": "8 m"
+        },
+        {
+          "en": "16 m",
+          "hi": "16 m"
+        },
+        {
+          "en": "10 m",
+          "hi": "10 m"
+        }
+      ]
+    },
+    {
+      "id": "physics-gravitation_Q274",
+      "difficulty": "Hard",
+      "topic": "Gravitational Potential Energy",
+      "subtopic": "Large-Height Lifting Work",
+      "question": {
+        "en": "If mgR = 105 MJ for a satellite during a harmonic stability check, find the work needed to lift it from Earth's surface to height 2R.",
+        "hi": "एक आवर्ती स्थिरता जाँच के दौरान किसी उपग्रह के लिए mgR = 105 MJ है। इसे पृथ्वी की सतह से 2R ऊँचाई तक ले जाने में कितना कार्य लगेगा?"
+      },
+      "options": [
+        {
+          "en": "70 MJ",
+          "hi": "70 MJ"
+        },
+        {
+          "en": "105 MJ",
+          "hi": "105 MJ"
+        },
+        {
+          "en": "35 MJ",
+          "hi": "35 MJ"
+        },
+        {
+          "en": "80 MJ",
+          "hi": "80 MJ"
+        }
+      ]
+    },
+    {
+      "id": "physics-gravitation_Q275",
+      "difficulty": "Hard",
+      "topic": "Binary Stars",
+      "subtopic": "Orbital Speed Scaling",
+      "question": {
+        "en": "Two identical stars orbit their center of mass at speed 60 km/s during a harmonic stability check. If their separation becomes 4× larger, find the new orbital speed.",
+        "hi": "एक आवर्ती स्थिरता जाँच के दौरान दो समान तारे अपने द्रव्यमान केंद्र के परितः 60 km/s चाल से घूमते हैं। यदि उनके बीच की दूरी 4 गुना हो जाए, तो नई कक्षीय चाल क्या होगी?"
+      },
+      "options": [
+        {
+          "en": "30 km/s",
+          "hi": "30 km/s"
+        },
+        {
+          "en": "60 km/s",
+          "hi": "60 km/s"
+        },
+        {
+          "en": "120 km/s",
+          "hi": "120 km/s"
+        },
+        {
+          "en": "15 km/s",
+          "hi": "15 km/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-gravitation_Q276",
+      "difficulty": "Medium",
+      "topic": "Gravitational Potential",
+      "subtopic": "Two-Mass Midpoint Potential",
+      "question": {
+        "en": "Point masses 3M and 7M are separated by 2a during a harmonic stability check. What is the gravitational potential at their midpoint?",
+        "hi": "एक आवर्ती स्थिरता जाँच के दौरान 3M और 7M बिंदु द्रव्यमान 2a दूरी पर हैं। उनके मध्य बिंदु पर गुरुत्वीय विभव कितना है?"
+      },
+      "options": [
+        {
+          "en": "−10 GM/a",
+          "hi": "−10 GM/a"
+        },
+        {
+          "en": "−4 GM/a",
+          "hi": "−4 GM/a"
+        },
+        {
+          "en": "−20 GM/a",
+          "hi": "−20 GM/a"
+        },
+        {
+          "en": "+10 GM/a",
+          "hi": "+10 GM/a"
+        }
+      ]
+    },
+    {
+      "id": "physics-gravitation_Q277",
+      "difficulty": "Medium",
+      "topic": "Kepler's Laws",
+      "subtopic": "Perihelion-Aphelion Speeds",
+      "question": {
+        "en": "A comet during a harmonic stability check has aphelion distance 12 AU with speed 8 km/s and perihelion distance 3 AU. Find its perihelion speed.",
+        "hi": "एक आवर्ती स्थिरता जाँच के दौरान एक धूमकेतु की अपसौर दूरी 12 AU पर चाल 8 km/s है और उपसौर दूरी 3 AU है। इसकी उपसौर चाल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "8 km/s",
+          "hi": "8 km/s"
+        },
+        {
+          "en": "64 km/s",
+          "hi": "64 km/s"
+        },
+        {
+          "en": "32 km/s",
+          "hi": "32 km/s"
+        },
+        {
+          "en": "2 km/s",
+          "hi": "2 km/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-gravitation_Q278",
+      "difficulty": "Pro Max",
+      "topic": "Gravitational Energy",
+      "subtopic": "Impact Speed from Finite Height",
+      "question": {
+        "en": "On a planet with escape speed 54 km/s during a harmonic stability check, a meteorite is released from rest at height h = R/3. Find its impact speed.",
+        "hi": "एक आवर्ती स्थिरता जाँच के दौरान 54 km/s पलायन वेग वाले ग्रह पर R/3 ऊँचाई से विराम से छोड़ा गया उल्कापिंड सतह पर किस चाल से टकराएगा?"
+      },
+      "options": [
+        {
+          "en": "27 km/s",
+          "hi": "27 km/s"
+        },
+        {
+          "en": "54 km/s",
+          "hi": "54 km/s"
+        },
+        {
+          "en": "30 km/s",
+          "hi": "30 km/s"
+        },
+        {
+          "en": "108 km/s",
+          "hi": "108 km/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-gravitation_Q279",
+      "difficulty": "Easy",
+      "topic": "Variation of g",
+      "subtopic": "Altitude Reduction",
+      "question": {
+        "en": "An instrument weighs 560 N on Earth's surface in a quantitative verification exercise. What is its weight at altitude h = 3R?",
+        "hi": "एक मात्रात्मक सत्यापन अभ्यास में एक उपकरण का भार पृथ्वी की सतह पर 560 N है। h = 3R ऊँचाई पर इसका भार कितना होगा?"
+      },
+      "options": [
+        {
+          "en": "140 N",
+          "hi": "140 N"
+        },
+        {
+          "en": "35 N",
+          "hi": "35 N"
+        },
+        {
+          "en": "186 N",
+          "hi": "186 N"
+        },
+        {
+          "en": "70 N",
+          "hi": "70 N"
+        }
+      ]
+    },
+    {
+      "id": "physics-gravitation_Q280",
+      "difficulty": "Easy",
+      "topic": "Variation of g",
+      "subtopic": "Depth Inside Earth",
+      "question": {
+        "en": "Assuming uniform density in a quantitative verification exercise, a 240 N mass is lowered to depth d = R/4. Find its weight there.",
+        "hi": "एक मात्रात्मक सत्यापन अभ्यास में एकसमान घनत्व मानते हुए 240 N के पिंड को d = R/4 गहराई पर ले जाया जाता है। वहाँ इसका भार ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "60 N",
+          "hi": "60 N"
+        },
+        {
+          "en": "240 N",
+          "hi": "240 N"
+        },
+        {
+          "en": "190 N",
+          "hi": "190 N"
+        },
+        {
+          "en": "180 N",
+          "hi": "180 N"
+        }
+      ]
+    },
+    {
+      "id": "physics-gravitation_Q281",
+      "difficulty": "Medium",
+      "topic": "Kepler's Laws",
+      "subtopic": "Orbital Period Scaling",
+      "question": {
+        "en": "A planet orbits a star with period 8 year(s) in a quantitative verification exercise. What would its period be at 9 times the orbital radius?",
+        "hi": "एक मात्रात्मक सत्यापन अभ्यास में एक ग्रह तारे की परिक्रमा 8 वर्ष में करता है। 9 गुना कक्षीय त्रिज्या पर इसका आवर्तकाल क्या होगा?"
+      },
+      "options": [
+        {
+          "en": "72 years",
+          "hi": "72 वर्ष"
+        },
+        {
+          "en": "24 years",
+          "hi": "24 वर्ष"
+        },
+        {
+          "en": "216 years",
+          "hi": "216 वर्ष"
+        },
+        {
+          "en": "220 years",
+          "hi": "220 वर्ष"
+        }
+      ]
+    },
+    {
+      "id": "physics-gravitation_Q282",
+      "difficulty": "Medium",
+      "topic": "Escape Velocity",
+      "subtopic": "Constant-Density Scaling",
+      "question": {
+        "en": "A planet has the same mean density as a reference world with v_e = 15 km/s in a quantitative verification exercise, but 4× its radius. Find its escape velocity.",
+        "hi": "एक मात्रात्मक सत्यापन अभ्यास में एक ग्रह का औसत घनत्व v_e = 15 km/s वाले ग्रह के समान है, परंतु त्रिज्या 4 गुना है। इसका पलायन वेग ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "60 km/s",
+          "hi": "60 km/s"
+        },
+        {
+          "en": "240 km/s",
+          "hi": "240 km/s"
+        },
+        {
+          "en": "15 km/s",
+          "hi": "15 km/s"
+        },
+        {
+          "en": "65 km/s",
+          "hi": "65 km/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-gravitation_Q283",
+      "difficulty": "Medium",
+      "topic": "Orbital Energy",
+      "subtopic": "Escape Energy from Orbit",
+      "question": {
+        "en": "A satellite in a low circular orbit has kinetic energy 300 MJ in a quantitative verification exercise. What total energy must be supplied to let it escape?",
+        "hi": "एक मात्रात्मक सत्यापन अभ्यास में निम्न वृत्ताकार कक्षा में उपग्रह की गतिज ऊर्जा 300 MJ है। पलायन के लिए कितनी अतिरिक्त ऊर्जा देनी होगी?"
+      },
+      "options": [
+        {
+          "en": "300 MJ",
+          "hi": "300 MJ"
+        },
+        {
+          "en": "600 MJ",
+          "hi": "600 MJ"
+        },
+        {
+          "en": "1200 MJ",
+          "hi": "1200 MJ"
+        },
+        {
+          "en": "150 MJ",
+          "hi": "150 MJ"
+        }
+      ]
+    },
+    {
+      "id": "physics-gravitation_Q284",
+      "difficulty": "Easy",
+      "topic": "Newton's Law of Gravitation",
+      "subtopic": "Inverse-Square Separation",
+      "question": {
+        "en": "Two masses attract with force 54 N in a quantitative verification exercise. If their separation is multiplied by 3, what is the new force?",
+        "hi": "एक मात्रात्मक सत्यापन अभ्यास में दो द्रव्यमानों के बीच आकर्षण बल 54 N है। यदि उनके बीच की दूरी 3 गुना कर दी जाए, तो नया बल क्या होगा?"
+      },
+      "options": [
+        {
+          "en": "6 N",
+          "hi": "6 N"
+        },
+        {
+          "en": "18 N",
+          "hi": "18 N"
+        },
+        {
+          "en": "162 N",
+          "hi": "162 N"
+        },
+        {
+          "en": "9 N",
+          "hi": "9 N"
+        }
+      ]
+    },
+    {
+      "id": "physics-gravitation_Q285",
+      "difficulty": "Hard",
+      "topic": "Gravitational Field",
+      "subtopic": "Null Field Point",
+      "question": {
+        "en": "Masses M and 16M lie 40 m apart in a quantitative verification exercise. How far from mass M is the net gravitational field zero?",
+        "hi": "एक मात्रात्मक सत्यापन अभ्यास में M और 16M द्रव्यमान 40 m की दूरी पर स्थित हैं। M से कितनी दूरी पर कुल गुरुत्वीय क्षेत्र शून्य होगा?"
+      },
+      "options": [
+        {
+          "en": "32 m",
+          "hi": "32 m"
+        },
+        {
+          "en": "8 m",
+          "hi": "8 m"
+        },
+        {
+          "en": "20 m",
+          "hi": "20 m"
+        },
+        {
+          "en": "10 m",
+          "hi": "10 m"
+        }
+      ]
+    },
+    {
+      "id": "physics-gravitation_Q286",
+      "difficulty": "Hard",
+      "topic": "Gravitational Potential Energy",
+      "subtopic": "Large-Height Lifting Work",
+      "question": {
+        "en": "If mgR = 140 MJ for a satellite in a quantitative verification exercise, find the work needed to lift it from Earth's surface to height 3R.",
+        "hi": "एक मात्रात्मक सत्यापन अभ्यास में किसी उपग्रह के लिए mgR = 140 MJ है। इसे पृथ्वी की सतह से 3R ऊँचाई तक ले जाने में कितना कार्य लगेगा?"
+      },
+      "options": [
+        {
+          "en": "140 MJ",
+          "hi": "140 MJ"
+        },
+        {
+          "en": "35 MJ",
+          "hi": "35 MJ"
+        },
+        {
+          "en": "115 MJ",
+          "hi": "115 MJ"
+        },
+        {
+          "en": "105 MJ",
+          "hi": "105 MJ"
+        }
+      ]
+    },
+    {
+      "id": "physics-gravitation_Q287",
+      "difficulty": "Hard",
+      "topic": "Gravitation",
+      "subtopic": "Hollow Spherical Shell Field",
+      "question": {
+        "en": "What is the gravitational field intensity inside a uniform hollow spherical shell of mass M and radius R at distance r < R from its center?",
+        "hi": "M द्रव्यमान और R त्रिज्या वाले एकसमान खोखले गोलीय कोश के भीतर केंद्र से r < R दूरी पर गुरुत्वीय क्षेत्र की तीव्रता कितनी होती है?"
+      },
+      "options": [
+        {
+          "en": "GM / R² directed radially inward",
+          "hi": "त्रिज्यतः अंदर की ओर GM / R²"
+        },
+        {
+          "en": "GM r / R³ directed radially inward",
+          "hi": "त्रिज्यतः अंदर की ओर GM r / R³"
+        },
+        {
+          "en": "GM / r² directed radially outward",
+          "hi": "त्रिज्यतः बाहर की ओर GM / r²"
+        },
+        {
+          "en": "Zero everywhere inside the cavity",
+          "hi": "कोटर के भीतर सर्वत्र शून्य"
+        }
+      ]
+    },
+    {
+      "id": "physics-gravitation_Q288",
+      "difficulty": "Medium",
+      "topic": "Gravitational Potential",
+      "subtopic": "Two-Mass Midpoint Potential",
+      "question": {
+        "en": "Point masses 4M and 7M are separated by 2a in a quantitative verification exercise. What is the gravitational potential at their midpoint?",
+        "hi": "एक मात्रात्मक सत्यापन अभ्यास में 4M और 7M बिंदु द्रव्यमान 2a दूरी पर हैं। उनके मध्य बिंदु पर गुरुत्वीय विभव कितना है?"
+      },
+      "options": [
+        {
+          "en": "−11 GM/a",
+          "hi": "−11 GM/a"
+        },
+        {
+          "en": "−3 GM/a",
+          "hi": "−3 GM/a"
+        },
+        {
+          "en": "−22 GM/a",
+          "hi": "−22 GM/a"
+        },
+        {
+          "en": "+11 GM/a",
+          "hi": "+11 GM/a"
+        }
+      ]
+    },
+    {
+      "id": "physics-gravitation_Q289",
+      "difficulty": "Medium",
+      "topic": "Kepler's Laws",
+      "subtopic": "Perihelion-Aphelion Speeds",
+      "question": {
+        "en": "A comet in a quantitative verification exercise has aphelion distance 16 AU with speed 10 km/s and perihelion distance 4 AU. Find its perihelion speed.",
+        "hi": "एक मात्रात्मक सत्यापन अभ्यास में एक धूमकेतु की अपसौर दूरी 16 AU पर चाल 10 km/s है और उपसौर दूरी 4 AU है। इसकी उपसौर चाल ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "40 km/s",
+          "hi": "40 km/s"
+        },
+        {
+          "en": "10 km/s",
+          "hi": "10 km/s"
+        },
+        {
+          "en": "80 km/s",
+          "hi": "80 km/s"
+        },
+        {
+          "en": "43 km/s",
+          "hi": "43 km/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-gravitation_Q290",
+      "difficulty": "Pro Max",
+      "topic": "Gravitational Energy",
+      "subtopic": "Impact Speed from Finite Height",
+      "question": {
+        "en": "On a planet with escape speed 56 km/s in a quantitative verification exercise, a meteorite is released from rest at height h = R/3. Find its impact speed.",
+        "hi": "एक मात्रात्मक सत्यापन अभ्यास में 56 km/s पलायन वेग वाले ग्रह पर R/3 ऊँचाई से विराम से छोड़ा गया उल्कापिंड सतह पर किस चाल से टकराएगा?"
+      },
+      "options": [
+        {
+          "en": "56 km/s",
+          "hi": "56 km/s"
+        },
+        {
+          "en": "31 km/s",
+          "hi": "31 km/s"
+        },
+        {
+          "en": "28 km/s",
+          "hi": "28 km/s"
+        },
+        {
+          "en": "112 km/s",
+          "hi": "112 km/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-gravitation_Q291",
+      "difficulty": "Easy",
+      "topic": "Variation of g",
+      "subtopic": "Altitude Reduction",
+      "question": {
+        "en": "An instrument weighs 875 N on Earth's surface for a symmetric boundary arrangement. What is its weight at altitude h = 4R?",
+        "hi": "एक सममित सीमा व्यवस्था के लिए एक उपकरण का भार पृथ्वी की सतह पर 875 N है। h = 4R ऊँचाई पर इसका भार कितना होगा?"
+      },
+      "options": [
+        {
+          "en": "175 N",
+          "hi": "175 N"
+        },
+        {
+          "en": "35 N",
+          "hi": "35 N"
+        },
+        {
+          "en": "218 N",
+          "hi": "218 N"
+        },
+        {
+          "en": "70 N",
+          "hi": "70 N"
+        }
+      ]
+    },
+    {
+      "id": "physics-gravitation_Q292",
+      "difficulty": "Easy",
+      "topic": "Variation of g",
+      "subtopic": "Depth Inside Earth",
+      "question": {
+        "en": "Assuming uniform density for a symmetric boundary arrangement, a 300 N mass is lowered to depth d = R/5. Find its weight there.",
+        "hi": "एक सममित सीमा व्यवस्था के लिए एकसमान घनत्व मानते हुए 300 N के पिंड को d = R/5 गहराई पर ले जाया जाता है। वहाँ इसका भार ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "240 N",
+          "hi": "240 N"
+        },
+        {
+          "en": "60 N",
+          "hi": "60 N"
+        },
+        {
+          "en": "300 N",
+          "hi": "300 N"
+        },
+        {
+          "en": "250 N",
+          "hi": "250 N"
+        }
+      ]
+    },
+    {
+      "id": "physics-gravitation_Q293",
+      "difficulty": "Medium",
+      "topic": "Kepler's Laws",
+      "subtopic": "Orbital Period Scaling",
+      "question": {
+        "en": "A planet orbits a star with period 8 year(s) for a symmetric boundary arrangement. What would its period be at 16 times the orbital radius?",
+        "hi": "एक सममित सीमा व्यवस्था के लिए एक ग्रह तारे की परिक्रमा 8 वर्ष में करता है। 16 गुना कक्षीय त्रिज्या पर इसका आवर्तकाल क्या होगा?"
+      },
+      "options": [
+        {
+          "en": "128 years",
+          "hi": "128 वर्ष"
+        },
+        {
+          "en": "512 years",
+          "hi": "512 वर्ष"
+        },
+        {
+          "en": "32 years",
+          "hi": "32 वर्ष"
+        },
+        {
+          "en": "516 years",
+          "hi": "516 वर्ष"
+        }
+      ]
+    },
+    {
+      "id": "physics-gravitation_Q294",
+      "difficulty": "Medium",
+      "topic": "Escape Velocity",
+      "subtopic": "Constant-Density Scaling",
+      "question": {
+        "en": "A planet has the same mean density as a reference world with v_e = 15 km/s for a symmetric boundary arrangement, but 5× its radius. Find its escape velocity.",
+        "hi": "एक सममित सीमा व्यवस्था के लिए एक ग्रह का औसत घनत्व v_e = 15 km/s वाले ग्रह के समान है, परंतु त्रिज्या 5 गुना है। इसका पलायन वेग ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "375 km/s",
+          "hi": "375 km/s"
+        },
+        {
+          "en": "75 km/s",
+          "hi": "75 km/s"
+        },
+        {
+          "en": "15 km/s",
+          "hi": "15 km/s"
+        },
+        {
+          "en": "80 km/s",
+          "hi": "80 km/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-gravitation_Q295",
+      "difficulty": "Medium",
+      "topic": "Orbital Energy",
+      "subtopic": "Escape Energy from Orbit",
+      "question": {
+        "en": "A satellite in a low circular orbit has kinetic energy 400 MJ for a symmetric boundary arrangement. What total energy must be supplied to let it escape?",
+        "hi": "एक सममित सीमा व्यवस्था के लिए निम्न वृत्ताकार कक्षा में उपग्रह की गतिज ऊर्जा 400 MJ है। पलायन के लिए कितनी अतिरिक्त ऊर्जा देनी होगी?"
+      },
+      "options": [
+        {
+          "en": "800 MJ",
+          "hi": "800 MJ"
+        },
+        {
+          "en": "400 MJ",
+          "hi": "400 MJ"
+        },
+        {
+          "en": "1600 MJ",
+          "hi": "1600 MJ"
+        },
+        {
+          "en": "200 MJ",
+          "hi": "200 MJ"
+        }
+      ]
+    },
+    {
+      "id": "physics-gravitation_Q296",
+      "difficulty": "Easy",
+      "topic": "Newton's Law of Gravitation",
+      "subtopic": "Inverse-Square Separation",
+      "question": {
+        "en": "Two masses attract with force 63 N for a symmetric boundary arrangement. If their separation is multiplied by 3, what is the new force?",
+        "hi": "एक सममित सीमा व्यवस्था के लिए दो द्रव्यमानों के बीच आकर्षण बल 63 N है। यदि उनके बीच की दूरी 3 गुना कर दी जाए, तो नया बल क्या होगा?"
+      },
+      "options": [
+        {
+          "en": "21 N",
+          "hi": "21 N"
+        },
+        {
+          "en": "7 N",
+          "hi": "7 N"
+        },
+        {
+          "en": "189 N",
+          "hi": "189 N"
+        },
+        {
+          "en": "10 N",
+          "hi": "10 N"
+        }
+      ]
+    },
+    {
+      "id": "physics-gravitation_Q297",
+      "difficulty": "Hard",
+      "topic": "Gravitational Field",
+      "subtopic": "Null Field Point",
+      "question": {
+        "en": "Masses M and 25M lie 48 m apart for a symmetric boundary arrangement. How far from mass M is the net gravitational field zero?",
+        "hi": "एक सममित सीमा व्यवस्था के लिए M और 25M द्रव्यमान 48 m की दूरी पर स्थित हैं। M से कितनी दूरी पर कुल गुरुत्वीय क्षेत्र शून्य होगा?"
+      },
+      "options": [
+        {
+          "en": "40 m",
+          "hi": "40 m"
+        },
+        {
+          "en": "8 m",
+          "hi": "8 m"
+        },
+        {
+          "en": "24 m",
+          "hi": "24 m"
+        },
+        {
+          "en": "10 m",
+          "hi": "10 m"
+        }
+      ]
+    },
+    {
+      "id": "physics-gravitation_Q298",
+      "difficulty": "Hard",
+      "topic": "Gravitational Potential Energy",
+      "subtopic": "Large-Height Lifting Work",
+      "question": {
+        "en": "If mgR = 175 MJ for a satellite for a symmetric boundary arrangement, find the work needed to lift it from Earth's surface to height 4R.",
+        "hi": "एक सममित सीमा व्यवस्था के लिए किसी उपग्रह के लिए mgR = 175 MJ है। इसे पृथ्वी की सतह से 4R ऊँचाई तक ले जाने में कितना कार्य लगेगा?"
+      },
+      "options": [
+        {
+          "en": "175 MJ",
+          "hi": "175 MJ"
+        },
+        {
+          "en": "35 MJ",
+          "hi": "35 MJ"
+        },
+        {
+          "en": "150 MJ",
+          "hi": "150 MJ"
+        },
+        {
+          "en": "140 MJ",
+          "hi": "140 MJ"
+        }
+      ]
+    },
+    {
+      "id": "physics-gravitation_Q299",
+      "difficulty": "Hard",
+      "topic": "Binary Stars",
+      "subtopic": "Orbital Speed Scaling",
+      "question": {
+        "en": "Two identical stars orbit their center of mass at speed 80 km/s for a symmetric boundary arrangement. If their separation becomes 4× larger, find the new orbital speed.",
+        "hi": "एक सममित सीमा व्यवस्था के लिए दो समान तारे अपने द्रव्यमान केंद्र के परितः 80 km/s चाल से घूमते हैं। यदि उनके बीच की दूरी 4 गुना हो जाए, तो नई कक्षीय चाल क्या होगी?"
+      },
+      "options": [
+        {
+          "en": "80 km/s",
+          "hi": "80 km/s"
+        },
+        {
+          "en": "160 km/s",
+          "hi": "160 km/s"
+        },
+        {
+          "en": "20 km/s",
+          "hi": "20 km/s"
+        },
+        {
+          "en": "40 km/s",
+          "hi": "40 km/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-gravitation_Q300",
+      "difficulty": "Medium",
+      "topic": "Gravitational Potential",
+      "subtopic": "Two-Mass Midpoint Potential",
+      "question": {
+        "en": "Point masses 5M and 7M are separated by 2a for a symmetric boundary arrangement. What is the gravitational potential at their midpoint?",
+        "hi": "एक सममित सीमा व्यवस्था के लिए 5M और 7M बिंदु द्रव्यमान 2a दूरी पर हैं। उनके मध्य बिंदु पर गुरुत्वीय विभव कितना है?"
+      },
+      "options": [
+        {
+          "en": "−2 GM/a",
+          "hi": "−2 GM/a"
+        },
+        {
+          "en": "−24 GM/a",
+          "hi": "−24 GM/a"
+        },
+        {
+          "en": "+12 GM/a",
+          "hi": "+12 GM/a"
+        },
+        {
+          "en": "−12 GM/a",
+          "hi": "−12 GM/a"
+        }
+      ]
+    }
+  ],
+  "answerKeys": {
+    "physics-gravitation_Q001": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "For h, d ≪ R_E: g(1 − 2h/R_E) = g(1 − d/R_E) ⇒ d = 2h = 20 km.",
+        "hi": "अल्प ऊँचाई व गहराई के लिए g(1 − 2h/R_E) = g(1 − d/R_E) ⇒ d = 2h = 20 km।"
+      },
+      "steps": {
+        "en": [
+          "Use g_h ≈ g(1 − 2h/R) and g_d = g(1 − d/R).",
+          "Equating gives d = 2h = 20 km."
+        ],
+        "hi": [
+          "g_h ≈ g(1 − 2h/R) और g_d = g(1 − d/R) का उपयोग करें।",
+          "d = 2h = 20 km।"
+        ]
+      }
+    },
+    "physics-gravitation_Q002": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "By Kepler's third law, T² ∝ r³ ⇒ T₂ = T₁(4)^(3/2) = 2×8 = 16 hours.",
+        "hi": "केप्लर के तृतीय नियम से T² ∝ r³ ⇒ T₂ = 16 घंटे।"
+      },
+      "steps": {
+        "en": [
+          "Apply T₂/T₁ = (r₂/r₁)^(3/2).",
+          "T₂ = 16 hours."
+        ],
+        "hi": [
+          "T₂/T₁ = (r₂/r₁)^(3/2) लागू करें।",
+          "T₂ = 16 घंटे।"
+        ]
+      }
+    },
+    "physics-gravitation_Q003": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "By Gauss's law for gravitation, no mass is enclosed inside any concentric Gaussian sphere of radius r < R, so g_in = 0.",
+        "hi": "गुरुत्वाकर्षण के गाउस नियम से गोलीय कोश के भीतर परिबद्ध द्रव्यमान शून्य होने से क्षेत्र शून्य होता है।"
+      },
+      "steps": {
+        "en": [
+          "By Gauss's law for gravitation, no mass is enclosed inside any concentric Gaussian sphere of radius r < R, so g_in = 0."
+        ],
+        "hi": [
+          "गुरुत्वाकर्षण के गाउस नियम से गोलीय कोश के भीतर परिबद्ध द्रव्यमान शून्य होने से क्षेत्र शून्य होता है।"
+        ]
+      }
+    },
+    "physics-gravitation_Q004": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "From v_e = √(2GM/R), escape velocity is independent of the projectile's mass and launch direction (neglecting air drag).",
+        "hi": "v_e = √(2GM/R) प्रक्षेप्य के द्रव्यमान और प्रक्षेपण कोण से स्वतंत्र होता है।"
+      },
+      "steps": {
+        "en": [
+          "From v_e = √(2GM/R), escape velocity is independent of the projectile's mass and launch direction (neglecting air drag)."
+        ],
+        "hi": [
+          "v_e = √(2GM/R) प्रक्षेप्य के द्रव्यमान और प्रक्षेपण कोण से स्वतंत्र होता है।"
+        ]
+      }
+    },
+    "physics-gravitation_Q005": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Because gravitational force is purely central (τ = r × F = 0), angular momentum L is conserved and dA/dt = L/(2m) is constant.",
+        "hi": "गुरुत्वाकर्षण केंद्रीय बल होने से बल-आघूर्ण शून्य होता है, अतः कोणीय संवेग L और क्षेत्रीय वेग L/(2m) नियत रहते हैं।"
+      },
+      "steps": {
+        "en": [
+          "Because gravitational force is purely central (τ = r × F = 0), angular momentum L is conserved and dA/dt = L/(2m) is constant."
+        ],
+        "hi": [
+          "गुरुत्वाकर्षण केंद्रीय बल होने से बल-आघूर्ण शून्य होता है, अतः कोणीय संवेग L और क्षेत्रीय वेग L/(2m) नियत रहते हैं।"
+        ]
+      }
+    },
+    "physics-gravitation_Q006": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "By the virial theorem for 1/r potential, K = GMm/(2r), U = −GMm/r = −2K, and E = K + U = −K.",
+        "hi": "1/r विभव के लिए K = GMm/(2r), U = −2K और कुल ऊर्जा E = −K होती है।"
+      },
+      "steps": {
+        "en": [
+          "By the virial theorem for 1/r potential, K = GMm/(2r), U = −GMm/r = −2K, and E = K + U = −K."
+        ],
+        "hi": [
+          "1/r विभव के लिए K = GMm/(2r), U = −2K और कुल ऊर्जा E = −K होती है।"
+        ]
+      }
+    },
+    "physics-gravitation_Q007": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Since g'(λ) = g − ω²R cos²λ and latitude λ = 90° at the poles (cos 90° = 0), rotation causes no reduction at the poles.",
+        "hi": "g'(λ) = g − ω²R cos²λ में ध्रुवों पर λ = 90° होने से cos λ = 0, अतः घूर्णन का कोई प्रभाव नहीं होता।"
+      },
+      "steps": {
+        "en": [
+          "Since g'(λ) = g − ω²R cos²λ and latitude λ = 90° at the poles (cos 90° = 0), rotation causes no reduction at the poles."
+        ],
+        "hi": [
+          "g'(λ) = g − ω²R cos²λ में ध्रुवों पर λ = 90° होने से cos λ = 0, अतः घूर्णन का कोई प्रभाव नहीं होता।"
+        ]
+      }
+    },
+    "physics-gravitation_Q008": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Along any chord, the restoring force component is −(mg/R)x regardless of chord angle, giving T = 2π√(R/g) ≈ 84.6 min.",
+        "hi": "किसी भी जीवा के अनुदिश प्रत्यानयन बल −(mg/R)x होता है, अतः आवर्तकाल सदैव 2π√(R/g) रहता है।"
+      },
+      "steps": {
+        "en": [
+          "Along any chord, the restoring force component is −(mg/R)x regardless of chord angle, giving T = 2π√(R/g) ≈ 84.6 min."
+        ],
+        "hi": [
+          "किसी भी जीवा के अनुदिश प्रत्यानयन बल −(mg/R)x होता है, अतः आवर्तकाल सदैव 2π√(R/g) रहता है।"
+        ]
+      }
+    },
+    "physics-gravitation_Q009": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "At height h = 1R, g' = g/(1 + 1)² = g/4, so weight = 40/4 = 10 N.",
+        "hi": "h = 1R पर g' = g/4, अतः भार = 10 N।"
+      },
+      "steps": {
+        "en": [
+          "At height h = 1R, g' = g/(1 + 1)² = g/4, so weight = 40/4 = 10 N."
+        ],
+        "hi": [
+          "h = 1R पर g' = g/4, अतः भार = 10 N।"
+        ]
+      }
+    },
+    "physics-gravitation_Q010": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Inside Earth, g_d = g(1 − d/R) = g(1 − 1/2), so W_d = 40 × (1/2) = 20 N.",
+        "hi": "गहराई पर g_d = g(1 − 1/2), अतः भार = 20 N।"
+      },
+      "steps": {
+        "en": [
+          "Inside Earth, g_d = g(1 − d/R) = g(1 − 1/2), so W_d = 40 × (1/2) = 20 N."
+        ],
+        "hi": [
+          "गहराई पर g_d = g(1 − 1/2), अतः भार = 20 N।"
+        ]
+      }
+    },
+    "physics-gravitation_Q011": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "By Kepler's third law T² ∝ r³, T₂ = 1 × (4)^(3/2) = 1 × 8 = 8 years.",
+        "hi": "केप्लर के तृतीय नियम T² ∝ r³ से T₂ = 8 वर्ष।"
+      },
+      "steps": {
+        "en": [
+          "By Kepler's third law T² ∝ r³, T₂ = 1 × (4)^(3/2) = 1 × 8 = 8 years."
+        ],
+        "hi": [
+          "केप्लर के तृतीय नियम T² ∝ r³ से T₂ = 8 वर्ष।"
+        ]
+      }
+    },
+    "physics-gravitation_Q012": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Since M ∝ ρR³, v_e = √(2GM/R) ∝ R√ρ. Thus v_e becomes 2 × 11 = 22 km/s.",
+        "hi": "समान घनत्व पर v_e ∝ R होने से पलायन वेग 2 × 11 = 22 km/s हो जाता है।"
+      },
+      "steps": {
+        "en": [
+          "Since M ∝ ρR³, v_e = √(2GM/R) ∝ R√ρ. Thus v_e becomes 2 × 11 = 22 km/s."
+        ],
+        "hi": [
+          "समान घनत्व पर v_e ∝ R होने से पलायन वेग 2 × 11 = 22 km/s हो जाता है।"
+        ]
+      }
+    },
+    "physics-gravitation_Q013": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "In circular orbit total energy E = −K = −100 MJ, so supplying +100 MJ brings E to 0 (escape).",
+        "hi": "वृत्ताकार कक्षा में कुल ऊर्जा E = −K = −100 MJ होती है, अतः पलायन हेतु +100 MJ ऊर्जा आवश्यक है।"
+      },
+      "steps": {
+        "en": [
+          "In circular orbit total energy E = −K = −100 MJ, so supplying +100 MJ brings E to 0 (escape)."
+        ],
+        "hi": [
+          "वृत्ताकार कक्षा में कुल ऊर्जा E = −K = −100 MJ होती है, अतः पलायन हेतु +100 MJ ऊर्जा आवश्यक है।"
+        ]
+      }
+    },
+    "physics-gravitation_Q014": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "By F ∝ 1/r², increasing separation by 2× reduces force by 4× to 4 N.",
+        "hi": "F ∝ 1/r² से दूरी 2 गुना करने पर बल 4 N रह जाता है।"
+      },
+      "steps": {
+        "en": [
+          "By F ∝ 1/r², increasing separation by 2× reduces force by 4× to 4 N."
+        ],
+        "hi": [
+          "F ∝ 1/r² से दूरी 2 गुना करने पर बल 4 N रह जाता है।"
+        ]
+      }
+    },
+    "physics-gravitation_Q015": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Equating GM/x² = G(4M)/(d−x)² gives (d−x)/x = 2 ⇒ x = 9/3 = 3 m.",
+        "hi": "GM/x² = G(4M)/(d−x)² से x = 9/3 = 3 m प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Equating GM/x² = G(4M)/(d−x)² gives (d−x)/x = 2 ⇒ x = 9/3 = 3 m."
+        ],
+        "hi": [
+          "GM/x² = G(4M)/(d−x)² से x = 9/3 = 3 m प्राप्त होता है।"
+        ]
+      }
+    },
+    "physics-gravitation_Q016": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Work ΔU = mgR[1 − 1/(1+1)] = 20 × (1/2) = 10 MJ.",
+        "hi": "कार्य ΔU = mgR·n/(n+1) = 10 MJ।"
+      },
+      "steps": {
+        "en": [
+          "Work ΔU = mgR[1 − 1/(1+1)] = 20 × (1/2) = 10 MJ."
+        ],
+        "hi": [
+          "कार्य ΔU = mgR·n/(n+1) = 10 MJ।"
+        ]
+      }
+    },
+    "physics-gravitation_Q017": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Since GM/(4R²) = v²/R ⇒ v ∝ 1/√R, quadrupling separation halves orbital speed to 5 km/s.",
+        "hi": "v ∝ 1/√R होने से दूरी 4 गुना करने पर चाल आधी होकर 5 km/s रह जाती है।"
+      },
+      "steps": {
+        "en": [
+          "Since GM/(4R²) = v²/R ⇒ v ∝ 1/√R, quadrupling separation halves orbital speed to 5 km/s."
+        ],
+        "hi": [
+          "v ∝ 1/√R होने से दूरी 4 गुना करने पर चाल आधी होकर 5 km/s रह जाती है।"
+        ]
+      }
+    },
+    "physics-gravitation_Q018": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Scalar potentials add: V = −G(2M)/a − G(3M)/a = −5 GM/a.",
+        "hi": "अदिश विभव जुड़ते हैं: V = −(2 + 3)GM/a = −5 GM/a।"
+      },
+      "steps": {
+        "en": [
+          "Scalar potentials add: V = −G(2M)/a − G(3M)/a = −5 GM/a."
+        ],
+        "hi": [
+          "अदिश विभव जुड़ते हैं: V = −(2 + 3)GM/a = −5 GM/a।"
+        ]
+      }
+    },
+    "physics-gravitation_Q019": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "By angular momentum conservation v_p r_p = v_a r_a, v_p = 6 × (4/2) = 12 km/s.",
+        "hi": "कोणीय संवेग संरक्षण v_p r_p = v_a r_a से v_p = 12 km/s।"
+      },
+      "steps": {
+        "en": [
+          "By angular momentum conservation v_p r_p = v_a r_a, v_p = 6 × (4/2) = 12 km/s."
+        ],
+        "hi": [
+          "कोणीय संवेग संरक्षण v_p r_p = v_a r_a से v_p = 12 km/s।"
+        ]
+      }
+    },
+    "physics-gravitation_Q020": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "By energy conservation ½v² = GM(1/R − 3/(4R)) = GM/(4R) = v_e²/8 ⇒ wait: ½v² = GM(1/R − 1/(4R/3)) = GM/(4R) = ¼(½v_e²), so v = v_e/2 = 6 km/s.",
+        "hi": "ऊर्जा संरक्षण से v² = v_e²/4, अतः टकराने की चाल v = v_e/2 = 6 km/s।"
+      },
+      "steps": {
+        "en": [
+          "By energy conservation ½v² = GM(1/R − 3/(4R)) = GM/(4R) = v_e²/8 ⇒ wait: ½v² = GM(1/R − 1/(4R/3)) = GM/(4R) = ¼(½v_e²), so v = v_e/2 = 6 km/s."
+        ],
+        "hi": [
+          "ऊर्जा संरक्षण से v² = v_e²/4, अतः टकराने की चाल v = v_e/2 = 6 km/s।"
+        ]
+      }
+    },
+    "physics-gravitation_Q021": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "At height h = 2R, g' = g/(1 + 2)² = g/9, so weight = 90/9 = 10 N.",
+        "hi": "h = 2R पर g' = g/9, अतः भार = 10 N।"
+      },
+      "steps": {
+        "en": [
+          "At height h = 2R, g' = g/(1 + 2)² = g/9, so weight = 90/9 = 10 N."
+        ],
+        "hi": [
+          "h = 2R पर g' = g/9, अतः भार = 10 N।"
+        ]
+      }
+    },
+    "physics-gravitation_Q022": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Inside Earth, g_d = g(1 − d/R) = g(1 − 1/3), so W_d = 60 × (2/3) = 40 N.",
+        "hi": "गहराई पर g_d = g(1 − 1/3), अतः भार = 40 N।"
+      },
+      "steps": {
+        "en": [
+          "Inside Earth, g_d = g(1 − d/R) = g(1 − 1/3), so W_d = 60 × (2/3) = 40 N."
+        ],
+        "hi": [
+          "गहराई पर g_d = g(1 − 1/3), अतः भार = 40 N।"
+        ]
+      }
+    },
+    "physics-gravitation_Q023": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "By Kepler's third law T² ∝ r³, T₂ = 1 × (9)^(3/2) = 1 × 27 = 27 years.",
+        "hi": "केप्लर के तृतीय नियम T² ∝ r³ से T₂ = 27 वर्ष।"
+      },
+      "steps": {
+        "en": [
+          "By Kepler's third law T² ∝ r³, T₂ = 1 × (9)^(3/2) = 1 × 27 = 27 years."
+        ],
+        "hi": [
+          "केप्लर के तृतीय नियम T² ∝ r³ से T₂ = 27 वर्ष।"
+        ]
+      }
+    },
+    "physics-gravitation_Q024": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Since M ∝ ρR³, v_e = √(2GM/R) ∝ R√ρ. Thus v_e becomes 3 × 11 = 33 km/s.",
+        "hi": "समान घनत्व पर v_e ∝ R होने से पलायन वेग 3 × 11 = 33 km/s हो जाता है।"
+      },
+      "steps": {
+        "en": [
+          "Since M ∝ ρR³, v_e = √(2GM/R) ∝ R√ρ. Thus v_e becomes 3 × 11 = 33 km/s."
+        ],
+        "hi": [
+          "समान घनत्व पर v_e ∝ R होने से पलायन वेग 3 × 11 = 33 km/s हो जाता है।"
+        ]
+      }
+    },
+    "physics-gravitation_Q025": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "In circular orbit total energy E = −K = −200 MJ, so supplying +200 MJ brings E to 0 (escape).",
+        "hi": "वृत्ताकार कक्षा में कुल ऊर्जा E = −K = −200 MJ होती है, अतः पलायन हेतु +200 MJ ऊर्जा आवश्यक है।"
+      },
+      "steps": {
+        "en": [
+          "In circular orbit total energy E = −K = −200 MJ, so supplying +200 MJ brings E to 0 (escape)."
+        ],
+        "hi": [
+          "वृत्ताकार कक्षा में कुल ऊर्जा E = −K = −200 MJ होती है, अतः पलायन हेतु +200 MJ ऊर्जा आवश्यक है।"
+        ]
+      }
+    },
+    "physics-gravitation_Q026": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "By F ∝ 1/r², increasing separation by 2× reduces force by 4× to 8 N.",
+        "hi": "F ∝ 1/r² से दूरी 2 गुना करने पर बल 8 N रह जाता है।"
+      },
+      "steps": {
+        "en": [
+          "By F ∝ 1/r², increasing separation by 2× reduces force by 4× to 8 N."
+        ],
+        "hi": [
+          "F ∝ 1/r² से दूरी 2 गुना करने पर बल 8 N रह जाता है।"
+        ]
+      }
+    },
+    "physics-gravitation_Q027": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Equating GM/x² = G(9M)/(d−x)² gives (d−x)/x = 3 ⇒ x = 12/4 = 3 m.",
+        "hi": "GM/x² = G(9M)/(d−x)² से x = 12/4 = 3 m प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Equating GM/x² = G(9M)/(d−x)² gives (d−x)/x = 3 ⇒ x = 12/4 = 3 m."
+        ],
+        "hi": [
+          "GM/x² = G(9M)/(d−x)² से x = 12/4 = 3 m प्राप्त होता है।"
+        ]
+      }
+    },
+    "physics-gravitation_Q028": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Work ΔU = mgR[1 − 1/(1+2)] = 30 × (2/3) = 20 MJ.",
+        "hi": "कार्य ΔU = mgR·n/(n+1) = 20 MJ।"
+      },
+      "steps": {
+        "en": [
+          "Work ΔU = mgR[1 − 1/(1+2)] = 30 × (2/3) = 20 MJ."
+        ],
+        "hi": [
+          "कार्य ΔU = mgR·n/(n+1) = 20 MJ।"
+        ]
+      }
+    },
+    "physics-gravitation_Q029": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Since GM/(4R²) = v²/R ⇒ v ∝ 1/√R, quadrupling separation halves orbital speed to 10 km/s.",
+        "hi": "v ∝ 1/√R होने से दूरी 4 गुना करने पर चाल आधी होकर 10 km/s रह जाती है।"
+      },
+      "steps": {
+        "en": [
+          "Since GM/(4R²) = v²/R ⇒ v ∝ 1/√R, quadrupling separation halves orbital speed to 10 km/s."
+        ],
+        "hi": [
+          "v ∝ 1/√R होने से दूरी 4 गुना करने पर चाल आधी होकर 10 km/s रह जाती है।"
+        ]
+      }
+    },
+    "physics-gravitation_Q030": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Scalar potentials add: V = −G(3M)/a − G(3M)/a = −6 GM/a.",
+        "hi": "अदिश विभव जुड़ते हैं: V = −(3 + 3)GM/a = −6 GM/a।"
+      },
+      "steps": {
+        "en": [
+          "Scalar potentials add: V = −G(3M)/a − G(3M)/a = −6 GM/a."
+        ],
+        "hi": [
+          "अदिश विभव जुड़ते हैं: V = −(3 + 3)GM/a = −6 GM/a।"
+        ]
+      }
+    },
+    "physics-gravitation_Q031": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "By angular momentum conservation v_p r_p = v_a r_a, v_p = 8 × (6/3) = 16 km/s.",
+        "hi": "कोणीय संवेग संरक्षण v_p r_p = v_a r_a से v_p = 16 km/s।"
+      },
+      "steps": {
+        "en": [
+          "By angular momentum conservation v_p r_p = v_a r_a, v_p = 8 × (6/3) = 16 km/s."
+        ],
+        "hi": [
+          "कोणीय संवेग संरक्षण v_p r_p = v_a r_a से v_p = 16 km/s।"
+        ]
+      }
+    },
+    "physics-gravitation_Q032": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "By energy conservation ½v² = GM(1/R − 3/(4R)) = GM/(4R) = v_e²/8 ⇒ wait: ½v² = GM(1/R − 1/(4R/3)) = GM/(4R) = ¼(½v_e²), so v = v_e/2 = 7 km/s.",
+        "hi": "ऊर्जा संरक्षण से v² = v_e²/4, अतः टकराने की चाल v = v_e/2 = 7 km/s।"
+      },
+      "steps": {
+        "en": [
+          "By energy conservation ½v² = GM(1/R − 3/(4R)) = GM/(4R) = v_e²/8 ⇒ wait: ½v² = GM(1/R − 1/(4R/3)) = GM/(4R) = ¼(½v_e²), so v = v_e/2 = 7 km/s."
+        ],
+        "hi": [
+          "ऊर्जा संरक्षण से v² = v_e²/4, अतः टकराने की चाल v = v_e/2 = 7 km/s।"
+        ]
+      }
+    },
+    "physics-gravitation_Q033": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "At height h = 3R, g' = g/(1 + 3)² = g/16, so weight = 160/16 = 10 N.",
+        "hi": "h = 3R पर g' = g/16, अतः भार = 10 N।"
+      },
+      "steps": {
+        "en": [
+          "At height h = 3R, g' = g/(1 + 3)² = g/16, so weight = 160/16 = 10 N."
+        ],
+        "hi": [
+          "h = 3R पर g' = g/16, अतः भार = 10 N।"
+        ]
+      }
+    },
+    "physics-gravitation_Q034": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Inside Earth, g_d = g(1 − d/R) = g(1 − 1/4), so W_d = 80 × (3/4) = 60 N.",
+        "hi": "गहराई पर g_d = g(1 − 1/4), अतः भार = 60 N।"
+      },
+      "steps": {
+        "en": [
+          "Inside Earth, g_d = g(1 − d/R) = g(1 − 1/4), so W_d = 80 × (3/4) = 60 N."
+        ],
+        "hi": [
+          "गहराई पर g_d = g(1 − 1/4), अतः भार = 60 N।"
+        ]
+      }
+    },
+    "physics-gravitation_Q035": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "By Kepler's third law T² ∝ r³, T₂ = 1 × (16)^(3/2) = 1 × 64 = 64 years.",
+        "hi": "केप्लर के तृतीय नियम T² ∝ r³ से T₂ = 64 वर्ष।"
+      },
+      "steps": {
+        "en": [
+          "By Kepler's third law T² ∝ r³, T₂ = 1 × (16)^(3/2) = 1 × 64 = 64 years."
+        ],
+        "hi": [
+          "केप्लर के तृतीय नियम T² ∝ r³ से T₂ = 64 वर्ष।"
+        ]
+      }
+    },
+    "physics-gravitation_Q036": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Since M ∝ ρR³, v_e = √(2GM/R) ∝ R√ρ. Thus v_e becomes 4 × 11 = 44 km/s.",
+        "hi": "समान घनत्व पर v_e ∝ R होने से पलायन वेग 4 × 11 = 44 km/s हो जाता है।"
+      },
+      "steps": {
+        "en": [
+          "Since M ∝ ρR³, v_e = √(2GM/R) ∝ R√ρ. Thus v_e becomes 4 × 11 = 44 km/s."
+        ],
+        "hi": [
+          "समान घनत्व पर v_e ∝ R होने से पलायन वेग 4 × 11 = 44 km/s हो जाता है।"
+        ]
+      }
+    },
+    "physics-gravitation_Q037": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "In circular orbit total energy E = −K = −300 MJ, so supplying +300 MJ brings E to 0 (escape).",
+        "hi": "वृत्ताकार कक्षा में कुल ऊर्जा E = −K = −300 MJ होती है, अतः पलायन हेतु +300 MJ ऊर्जा आवश्यक है।"
+      },
+      "steps": {
+        "en": [
+          "In circular orbit total energy E = −K = −300 MJ, so supplying +300 MJ brings E to 0 (escape)."
+        ],
+        "hi": [
+          "वृत्ताकार कक्षा में कुल ऊर्जा E = −K = −300 MJ होती है, अतः पलायन हेतु +300 MJ ऊर्जा आवश्यक है।"
+        ]
+      }
+    },
+    "physics-gravitation_Q038": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "By F ∝ 1/r², increasing separation by 2× reduces force by 4× to 12 N.",
+        "hi": "F ∝ 1/r² से दूरी 2 गुना करने पर बल 12 N रह जाता है।"
+      },
+      "steps": {
+        "en": [
+          "By F ∝ 1/r², increasing separation by 2× reduces force by 4× to 12 N."
+        ],
+        "hi": [
+          "F ∝ 1/r² से दूरी 2 गुना करने पर बल 12 N रह जाता है।"
+        ]
+      }
+    },
+    "physics-gravitation_Q039": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Equating GM/x² = G(16M)/(d−x)² gives (d−x)/x = 4 ⇒ x = 15/5 = 3 m.",
+        "hi": "GM/x² = G(16M)/(d−x)² से x = 15/5 = 3 m प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Equating GM/x² = G(16M)/(d−x)² gives (d−x)/x = 4 ⇒ x = 15/5 = 3 m."
+        ],
+        "hi": [
+          "GM/x² = G(16M)/(d−x)² से x = 15/5 = 3 m प्राप्त होता है।"
+        ]
+      }
+    },
+    "physics-gravitation_Q040": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Work ΔU = mgR[1 − 1/(1+3)] = 40 × (3/4) = 30 MJ.",
+        "hi": "कार्य ΔU = mgR·n/(n+1) = 30 MJ।"
+      },
+      "steps": {
+        "en": [
+          "Work ΔU = mgR[1 − 1/(1+3)] = 40 × (3/4) = 30 MJ."
+        ],
+        "hi": [
+          "कार्य ΔU = mgR·n/(n+1) = 30 MJ।"
+        ]
+      }
+    },
+    "physics-gravitation_Q041": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Since GM/(4R²) = v²/R ⇒ v ∝ 1/√R, quadrupling separation halves orbital speed to 15 km/s.",
+        "hi": "v ∝ 1/√R होने से दूरी 4 गुना करने पर चाल आधी होकर 15 km/s रह जाती है।"
+      },
+      "steps": {
+        "en": [
+          "Since GM/(4R²) = v²/R ⇒ v ∝ 1/√R, quadrupling separation halves orbital speed to 15 km/s."
+        ],
+        "hi": [
+          "v ∝ 1/√R होने से दूरी 4 गुना करने पर चाल आधी होकर 15 km/s रह जाती है।"
+        ]
+      }
+    },
+    "physics-gravitation_Q042": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Scalar potentials add: V = −G(4M)/a − G(3M)/a = −7 GM/a.",
+        "hi": "अदिश विभव जुड़ते हैं: V = −(4 + 3)GM/a = −7 GM/a।"
+      },
+      "steps": {
+        "en": [
+          "Scalar potentials add: V = −G(4M)/a − G(3M)/a = −7 GM/a."
+        ],
+        "hi": [
+          "अदिश विभव जुड़ते हैं: V = −(4 + 3)GM/a = −7 GM/a।"
+        ]
+      }
+    },
+    "physics-gravitation_Q043": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "By angular momentum conservation v_p r_p = v_a r_a, v_p = 10 × (8/4) = 20 km/s.",
+        "hi": "कोणीय संवेग संरक्षण v_p r_p = v_a r_a से v_p = 20 km/s।"
+      },
+      "steps": {
+        "en": [
+          "By angular momentum conservation v_p r_p = v_a r_a, v_p = 10 × (8/4) = 20 km/s."
+        ],
+        "hi": [
+          "कोणीय संवेग संरक्षण v_p r_p = v_a r_a से v_p = 20 km/s।"
+        ]
+      }
+    },
+    "physics-gravitation_Q044": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "By energy conservation ½v² = GM(1/R − 3/(4R)) = GM/(4R) = v_e²/8 ⇒ wait: ½v² = GM(1/R − 1/(4R/3)) = GM/(4R) = ¼(½v_e²), so v = v_e/2 = 8 km/s.",
+        "hi": "ऊर्जा संरक्षण से v² = v_e²/4, अतः टकराने की चाल v = v_e/2 = 8 km/s।"
+      },
+      "steps": {
+        "en": [
+          "By energy conservation ½v² = GM(1/R − 3/(4R)) = GM/(4R) = v_e²/8 ⇒ wait: ½v² = GM(1/R − 1/(4R/3)) = GM/(4R) = ¼(½v_e²), so v = v_e/2 = 8 km/s."
+        ],
+        "hi": [
+          "ऊर्जा संरक्षण से v² = v_e²/4, अतः टकराने की चाल v = v_e/2 = 8 km/s।"
+        ]
+      }
+    },
+    "physics-gravitation_Q045": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "At height h = 4R, g' = g/(1 + 4)² = g/25, so weight = 250/25 = 10 N.",
+        "hi": "h = 4R पर g' = g/25, अतः भार = 10 N।"
+      },
+      "steps": {
+        "en": [
+          "At height h = 4R, g' = g/(1 + 4)² = g/25, so weight = 250/25 = 10 N."
+        ],
+        "hi": [
+          "h = 4R पर g' = g/25, अतः भार = 10 N।"
+        ]
+      }
+    },
+    "physics-gravitation_Q046": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Inside Earth, g_d = g(1 − d/R) = g(1 − 1/5), so W_d = 100 × (4/5) = 80 N.",
+        "hi": "गहराई पर g_d = g(1 − 1/5), अतः भार = 80 N।"
+      },
+      "steps": {
+        "en": [
+          "Inside Earth, g_d = g(1 − d/R) = g(1 − 1/5), so W_d = 100 × (4/5) = 80 N."
+        ],
+        "hi": [
+          "गहराई पर g_d = g(1 − 1/5), अतः भार = 80 N।"
+        ]
+      }
+    },
+    "physics-gravitation_Q047": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "By Kepler's third law T² ∝ r³, T₂ = 2 × (4)^(3/2) = 2 × 8 = 16 years.",
+        "hi": "केप्लर के तृतीय नियम T² ∝ r³ से T₂ = 16 वर्ष।"
+      },
+      "steps": {
+        "en": [
+          "By Kepler's third law T² ∝ r³, T₂ = 2 × (4)^(3/2) = 2 × 8 = 16 years."
+        ],
+        "hi": [
+          "केप्लर के तृतीय नियम T² ∝ r³ से T₂ = 16 वर्ष।"
+        ]
+      }
+    },
+    "physics-gravitation_Q048": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Since M ∝ ρR³, v_e = √(2GM/R) ∝ R√ρ. Thus v_e becomes 5 × 11 = 55 km/s.",
+        "hi": "समान घनत्व पर v_e ∝ R होने से पलायन वेग 5 × 11 = 55 km/s हो जाता है।"
+      },
+      "steps": {
+        "en": [
+          "Since M ∝ ρR³, v_e = √(2GM/R) ∝ R√ρ. Thus v_e becomes 5 × 11 = 55 km/s."
+        ],
+        "hi": [
+          "समान घनत्व पर v_e ∝ R होने से पलायन वेग 5 × 11 = 55 km/s हो जाता है।"
+        ]
+      }
+    },
+    "physics-gravitation_Q049": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "In circular orbit total energy E = −K = −400 MJ, so supplying +400 MJ brings E to 0 (escape).",
+        "hi": "वृत्ताकार कक्षा में कुल ऊर्जा E = −K = −400 MJ होती है, अतः पलायन हेतु +400 MJ ऊर्जा आवश्यक है।"
+      },
+      "steps": {
+        "en": [
+          "In circular orbit total energy E = −K = −400 MJ, so supplying +400 MJ brings E to 0 (escape)."
+        ],
+        "hi": [
+          "वृत्ताकार कक्षा में कुल ऊर्जा E = −K = −400 MJ होती है, अतः पलायन हेतु +400 MJ ऊर्जा आवश्यक है।"
+        ]
+      }
+    },
+    "physics-gravitation_Q050": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "By F ∝ 1/r², increasing separation by 2× reduces force by 4× to 16 N.",
+        "hi": "F ∝ 1/r² से दूरी 2 गुना करने पर बल 16 N रह जाता है।"
+      },
+      "steps": {
+        "en": [
+          "By F ∝ 1/r², increasing separation by 2× reduces force by 4× to 16 N."
+        ],
+        "hi": [
+          "F ∝ 1/r² से दूरी 2 गुना करने पर बल 16 N रह जाता है।"
+        ]
+      }
+    },
+    "physics-gravitation_Q051": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Equating GM/x² = G(25M)/(d−x)² gives (d−x)/x = 5 ⇒ x = 18/6 = 3 m.",
+        "hi": "GM/x² = G(25M)/(d−x)² से x = 18/6 = 3 m प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Equating GM/x² = G(25M)/(d−x)² gives (d−x)/x = 5 ⇒ x = 18/6 = 3 m."
+        ],
+        "hi": [
+          "GM/x² = G(25M)/(d−x)² से x = 18/6 = 3 m प्राप्त होता है।"
+        ]
+      }
+    },
+    "physics-gravitation_Q052": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Work ΔU = mgR[1 − 1/(1+4)] = 50 × (4/5) = 40 MJ.",
+        "hi": "कार्य ΔU = mgR·n/(n+1) = 40 MJ।"
+      },
+      "steps": {
+        "en": [
+          "Work ΔU = mgR[1 − 1/(1+4)] = 50 × (4/5) = 40 MJ."
+        ],
+        "hi": [
+          "कार्य ΔU = mgR·n/(n+1) = 40 MJ।"
+        ]
+      }
+    },
+    "physics-gravitation_Q053": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Since GM/(4R²) = v²/R ⇒ v ∝ 1/√R, quadrupling separation halves orbital speed to 20 km/s.",
+        "hi": "v ∝ 1/√R होने से दूरी 4 गुना करने पर चाल आधी होकर 20 km/s रह जाती है।"
+      },
+      "steps": {
+        "en": [
+          "Since GM/(4R²) = v²/R ⇒ v ∝ 1/√R, quadrupling separation halves orbital speed to 20 km/s."
+        ],
+        "hi": [
+          "v ∝ 1/√R होने से दूरी 4 गुना करने पर चाल आधी होकर 20 km/s रह जाती है।"
+        ]
+      }
+    },
+    "physics-gravitation_Q054": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Scalar potentials add: V = −G(5M)/a − G(3M)/a = −8 GM/a.",
+        "hi": "अदिश विभव जुड़ते हैं: V = −(5 + 3)GM/a = −8 GM/a।"
+      },
+      "steps": {
+        "en": [
+          "Scalar potentials add: V = −G(5M)/a − G(3M)/a = −8 GM/a."
+        ],
+        "hi": [
+          "अदिश विभव जुड़ते हैं: V = −(5 + 3)GM/a = −8 GM/a।"
+        ]
+      }
+    },
+    "physics-gravitation_Q055": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "By angular momentum conservation v_p r_p = v_a r_a, v_p = 12 × (10/5) = 24 km/s.",
+        "hi": "कोणीय संवेग संरक्षण v_p r_p = v_a r_a से v_p = 24 km/s।"
+      },
+      "steps": {
+        "en": [
+          "By angular momentum conservation v_p r_p = v_a r_a, v_p = 12 × (10/5) = 24 km/s."
+        ],
+        "hi": [
+          "कोणीय संवेग संरक्षण v_p r_p = v_a r_a से v_p = 24 km/s।"
+        ]
+      }
+    },
+    "physics-gravitation_Q056": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "By energy conservation ½v² = GM(1/R − 3/(4R)) = GM/(4R) = v_e²/8 ⇒ wait: ½v² = GM(1/R − 1/(4R/3)) = GM/(4R) = ¼(½v_e²), so v = v_e/2 = 9 km/s.",
+        "hi": "ऊर्जा संरक्षण से v² = v_e²/4, अतः टकराने की चाल v = v_e/2 = 9 km/s।"
+      },
+      "steps": {
+        "en": [
+          "By energy conservation ½v² = GM(1/R − 3/(4R)) = GM/(4R) = v_e²/8 ⇒ wait: ½v² = GM(1/R − 1/(4R/3)) = GM/(4R) = ¼(½v_e²), so v = v_e/2 = 9 km/s."
+        ],
+        "hi": [
+          "ऊर्जा संरक्षण से v² = v_e²/4, अतः टकराने की चाल v = v_e/2 = 9 km/s।"
+        ]
+      }
+    },
+    "physics-gravitation_Q057": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "At height h = 1R, g' = g/(1 + 1)² = g/4, so weight = 60/4 = 15 N.",
+        "hi": "h = 1R पर g' = g/4, अतः भार = 15 N।"
+      },
+      "steps": {
+        "en": [
+          "At height h = 1R, g' = g/(1 + 1)² = g/4, so weight = 60/4 = 15 N."
+        ],
+        "hi": [
+          "h = 1R पर g' = g/4, अतः भार = 15 N।"
+        ]
+      }
+    },
+    "physics-gravitation_Q058": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Inside Earth, g_d = g(1 − d/R) = g(1 − 1/6), so W_d = 120 × (5/6) = 100 N.",
+        "hi": "गहराई पर g_d = g(1 − 1/6), अतः भार = 100 N।"
+      },
+      "steps": {
+        "en": [
+          "Inside Earth, g_d = g(1 − d/R) = g(1 − 1/6), so W_d = 120 × (5/6) = 100 N."
+        ],
+        "hi": [
+          "गहराई पर g_d = g(1 − 1/6), अतः भार = 100 N।"
+        ]
+      }
+    },
+    "physics-gravitation_Q059": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "By Kepler's third law T² ∝ r³, T₂ = 2 × (9)^(3/2) = 2 × 27 = 54 years.",
+        "hi": "केप्लर के तृतीय नियम T² ∝ r³ से T₂ = 54 वर्ष।"
+      },
+      "steps": {
+        "en": [
+          "By Kepler's third law T² ∝ r³, T₂ = 2 × (9)^(3/2) = 2 × 27 = 54 years."
+        ],
+        "hi": [
+          "केप्लर के तृतीय नियम T² ∝ r³ से T₂ = 54 वर्ष।"
+        ]
+      }
+    },
+    "physics-gravitation_Q060": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Since M ∝ ρR³, v_e = √(2GM/R) ∝ R√ρ. Thus v_e becomes 6 × 11 = 66 km/s.",
+        "hi": "समान घनत्व पर v_e ∝ R होने से पलायन वेग 6 × 11 = 66 km/s हो जाता है।"
+      },
+      "steps": {
+        "en": [
+          "Since M ∝ ρR³, v_e = √(2GM/R) ∝ R√ρ. Thus v_e becomes 6 × 11 = 66 km/s."
+        ],
+        "hi": [
+          "समान घनत्व पर v_e ∝ R होने से पलायन वेग 6 × 11 = 66 km/s हो जाता है।"
+        ]
+      }
+    },
+    "physics-gravitation_Q061": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "In circular orbit total energy E = −K = −500 MJ, so supplying +500 MJ brings E to 0 (escape).",
+        "hi": "वृत्ताकार कक्षा में कुल ऊर्जा E = −K = −500 MJ होती है, अतः पलायन हेतु +500 MJ ऊर्जा आवश्यक है।"
+      },
+      "steps": {
+        "en": [
+          "In circular orbit total energy E = −K = −500 MJ, so supplying +500 MJ brings E to 0 (escape)."
+        ],
+        "hi": [
+          "वृत्ताकार कक्षा में कुल ऊर्जा E = −K = −500 MJ होती है, अतः पलायन हेतु +500 MJ ऊर्जा आवश्यक है।"
+        ]
+      }
+    },
+    "physics-gravitation_Q062": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "By F ∝ 1/r², increasing separation by 2× reduces force by 4× to 20 N.",
+        "hi": "F ∝ 1/r² से दूरी 2 गुना करने पर बल 20 N रह जाता है।"
+      },
+      "steps": {
+        "en": [
+          "By F ∝ 1/r², increasing separation by 2× reduces force by 4× to 20 N."
+        ],
+        "hi": [
+          "F ∝ 1/r² से दूरी 2 गुना करने पर बल 20 N रह जाता है।"
+        ]
+      }
+    },
+    "physics-gravitation_Q063": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Equating GM/x² = G(4M)/(d−x)² gives (d−x)/x = 2 ⇒ x = 12/3 = 4 m.",
+        "hi": "GM/x² = G(4M)/(d−x)² से x = 12/3 = 4 m प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Equating GM/x² = G(4M)/(d−x)² gives (d−x)/x = 2 ⇒ x = 12/3 = 4 m."
+        ],
+        "hi": [
+          "GM/x² = G(4M)/(d−x)² से x = 12/3 = 4 m प्राप्त होता है।"
+        ]
+      }
+    },
+    "physics-gravitation_Q064": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Work ΔU = mgR[1 − 1/(1+1)] = 30 × (1/2) = 15 MJ.",
+        "hi": "कार्य ΔU = mgR·n/(n+1) = 15 MJ।"
+      },
+      "steps": {
+        "en": [
+          "Work ΔU = mgR[1 − 1/(1+1)] = 30 × (1/2) = 15 MJ."
+        ],
+        "hi": [
+          "कार्य ΔU = mgR·n/(n+1) = 15 MJ।"
+        ]
+      }
+    },
+    "physics-gravitation_Q065": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Since GM/(4R²) = v²/R ⇒ v ∝ 1/√R, quadrupling separation halves orbital speed to 25 km/s.",
+        "hi": "v ∝ 1/√R होने से दूरी 4 गुना करने पर चाल आधी होकर 25 km/s रह जाती है।"
+      },
+      "steps": {
+        "en": [
+          "Since GM/(4R²) = v²/R ⇒ v ∝ 1/√R, quadrupling separation halves orbital speed to 25 km/s."
+        ],
+        "hi": [
+          "v ∝ 1/√R होने से दूरी 4 गुना करने पर चाल आधी होकर 25 km/s रह जाती है।"
+        ]
+      }
+    },
+    "physics-gravitation_Q066": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Scalar potentials add: V = −G(6M)/a − G(3M)/a = −9 GM/a.",
+        "hi": "अदिश विभव जुड़ते हैं: V = −(6 + 3)GM/a = −9 GM/a।"
+      },
+      "steps": {
+        "en": [
+          "Scalar potentials add: V = −G(6M)/a − G(3M)/a = −9 GM/a."
+        ],
+        "hi": [
+          "अदिश विभव जुड़ते हैं: V = −(6 + 3)GM/a = −9 GM/a।"
+        ]
+      }
+    },
+    "physics-gravitation_Q067": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "By angular momentum conservation v_p r_p = v_a r_a, v_p = 14 × (6/2) = 42 km/s.",
+        "hi": "कोणीय संवेग संरक्षण v_p r_p = v_a r_a से v_p = 42 km/s।"
+      },
+      "steps": {
+        "en": [
+          "By angular momentum conservation v_p r_p = v_a r_a, v_p = 14 × (6/2) = 42 km/s."
+        ],
+        "hi": [
+          "कोणीय संवेग संरक्षण v_p r_p = v_a r_a से v_p = 42 km/s।"
+        ]
+      }
+    },
+    "physics-gravitation_Q068": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "By energy conservation ½v² = GM(1/R − 3/(4R)) = GM/(4R) = v_e²/8 ⇒ wait: ½v² = GM(1/R − 1/(4R/3)) = GM/(4R) = ¼(½v_e²), so v = v_e/2 = 10 km/s.",
+        "hi": "ऊर्जा संरक्षण से v² = v_e²/4, अतः टकराने की चाल v = v_e/2 = 10 km/s।"
+      },
+      "steps": {
+        "en": [
+          "By energy conservation ½v² = GM(1/R − 3/(4R)) = GM/(4R) = v_e²/8 ⇒ wait: ½v² = GM(1/R − 1/(4R/3)) = GM/(4R) = ¼(½v_e²), so v = v_e/2 = 10 km/s."
+        ],
+        "hi": [
+          "ऊर्जा संरक्षण से v² = v_e²/4, अतः टकराने की चाल v = v_e/2 = 10 km/s।"
+        ]
+      }
+    },
+    "physics-gravitation_Q069": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "At height h = 2R, g' = g/(1 + 2)² = g/9, so weight = 135/9 = 15 N.",
+        "hi": "h = 2R पर g' = g/9, अतः भार = 15 N।"
+      },
+      "steps": {
+        "en": [
+          "At height h = 2R, g' = g/(1 + 2)² = g/9, so weight = 135/9 = 15 N."
+        ],
+        "hi": [
+          "h = 2R पर g' = g/9, अतः भार = 15 N।"
+        ]
+      }
+    },
+    "physics-gravitation_Q070": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Inside Earth, g_d = g(1 − d/R) = g(1 − 1/2), so W_d = 60 × (1/2) = 30 N.",
+        "hi": "गहराई पर g_d = g(1 − 1/2), अतः भार = 30 N।"
+      },
+      "steps": {
+        "en": [
+          "Inside Earth, g_d = g(1 − d/R) = g(1 − 1/2), so W_d = 60 × (1/2) = 30 N."
+        ],
+        "hi": [
+          "गहराई पर g_d = g(1 − 1/2), अतः भार = 30 N।"
+        ]
+      }
+    },
+    "physics-gravitation_Q071": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "By Kepler's third law T² ∝ r³, T₂ = 2 × (16)^(3/2) = 2 × 64 = 128 years.",
+        "hi": "केप्लर के तृतीय नियम T² ∝ r³ से T₂ = 128 वर्ष।"
+      },
+      "steps": {
+        "en": [
+          "By Kepler's third law T² ∝ r³, T₂ = 2 × (16)^(3/2) = 2 × 64 = 128 years."
+        ],
+        "hi": [
+          "केप्लर के तृतीय नियम T² ∝ r³ से T₂ = 128 वर्ष।"
+        ]
+      }
+    },
+    "physics-gravitation_Q072": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Since M ∝ ρR³, v_e = √(2GM/R) ∝ R√ρ. Thus v_e becomes 2 × 12 = 24 km/s.",
+        "hi": "समान घनत्व पर v_e ∝ R होने से पलायन वेग 2 × 12 = 24 km/s हो जाता है।"
+      },
+      "steps": {
+        "en": [
+          "Since M ∝ ρR³, v_e = √(2GM/R) ∝ R√ρ. Thus v_e becomes 2 × 12 = 24 km/s."
+        ],
+        "hi": [
+          "समान घनत्व पर v_e ∝ R होने से पलायन वेग 2 × 12 = 24 km/s हो जाता है।"
+        ]
+      }
+    },
+    "physics-gravitation_Q073": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "In circular orbit total energy E = −K = −600 MJ, so supplying +600 MJ brings E to 0 (escape).",
+        "hi": "वृत्ताकार कक्षा में कुल ऊर्जा E = −K = −600 MJ होती है, अतः पलायन हेतु +600 MJ ऊर्जा आवश्यक है।"
+      },
+      "steps": {
+        "en": [
+          "In circular orbit total energy E = −K = −600 MJ, so supplying +600 MJ brings E to 0 (escape)."
+        ],
+        "hi": [
+          "वृत्ताकार कक्षा में कुल ऊर्जा E = −K = −600 MJ होती है, अतः पलायन हेतु +600 MJ ऊर्जा आवश्यक है।"
+        ]
+      }
+    },
+    "physics-gravitation_Q074": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "By F ∝ 1/r², increasing separation by 2× reduces force by 4× to 24 N.",
+        "hi": "F ∝ 1/r² से दूरी 2 गुना करने पर बल 24 N रह जाता है।"
+      },
+      "steps": {
+        "en": [
+          "By F ∝ 1/r², increasing separation by 2× reduces force by 4× to 24 N."
+        ],
+        "hi": [
+          "F ∝ 1/r² से दूरी 2 गुना करने पर बल 24 N रह जाता है।"
+        ]
+      }
+    },
+    "physics-gravitation_Q075": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Equating GM/x² = G(9M)/(d−x)² gives (d−x)/x = 3 ⇒ x = 16/4 = 4 m.",
+        "hi": "GM/x² = G(9M)/(d−x)² से x = 16/4 = 4 m प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Equating GM/x² = G(9M)/(d−x)² gives (d−x)/x = 3 ⇒ x = 16/4 = 4 m."
+        ],
+        "hi": [
+          "GM/x² = G(9M)/(d−x)² से x = 16/4 = 4 m प्राप्त होता है।"
+        ]
+      }
+    },
+    "physics-gravitation_Q076": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "v_e = √(2GM/R) ⇒ v_p = v_E √(8/2) = 2 × 11.2 = 22.4 km/s.",
+        "hi": "v_e = √(2GM/R) ⇒ v_p = v_E √(8/2) = 22.4 km/s।"
+      },
+      "steps": {
+        "en": [
+          "Use v_e ∝ √(M/R).",
+          "v_p = 2 × 11.2 = 22.4 km/s."
+        ],
+        "hi": [
+          "v_e ∝ √(M/R) का उपयोग करें।",
+          "v_p = 22.4 km/s।"
+        ]
+      }
+    },
+    "physics-gravitation_Q077": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "U_i = −GM/√(R²+3R²) = −GM/(2R) and U_f = −GM/R. Thus ½mv² = GM/(2R) ⇒ v = √(GM/R).",
+        "hi": "U_i = −GM/√(R²+3R²) = −GM/(2R) और U_f = −GM/R. Thus ½mv² = GM/(2R) ⇒ v = √(GM/R)."
+      },
+      "steps": {
+        "en": [
+          "Apply energy conservation U_i = U_f + ½mv².",
+          "U_i = −GM/√(R²+3R²) = −GM/(2R) and U_f = −GM/R. Thus ½mv² = GM/(2R) ⇒ v = √(GM/R)."
+        ],
+        "hi": [
+          "ऊर्जा संरक्षण लागू करें।",
+          "U_i = −GM/√(R²+3R²) = −GM/(2R) and U_f = −GM/R. Thus ½mv² = GM/(2R) ⇒ v = √(GM/R)."
+        ]
+      }
+    },
+    "physics-gravitation_Q078": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Work ΔU = mgR[1 − 1/(1+2)] = 45 × (2/3) = 30 MJ.",
+        "hi": "कार्य ΔU = mgR·n/(n+1) = 30 MJ।"
+      },
+      "steps": {
+        "en": [
+          "Work ΔU = mgR[1 − 1/(1+2)] = 45 × (2/3) = 30 MJ."
+        ],
+        "hi": [
+          "कार्य ΔU = mgR·n/(n+1) = 30 MJ।"
+        ]
+      }
+    },
+    "physics-gravitation_Q079": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Since GM/(4R²) = v²/R ⇒ v ∝ 1/√R, quadrupling separation halves orbital speed to 30 km/s.",
+        "hi": "v ∝ 1/√R होने से दूरी 4 गुना करने पर चाल आधी होकर 30 km/s रह जाती है।"
+      },
+      "steps": {
+        "en": [
+          "Since GM/(4R²) = v²/R ⇒ v ∝ 1/√R, quadrupling separation halves orbital speed to 30 km/s."
+        ],
+        "hi": [
+          "v ∝ 1/√R होने से दूरी 4 गुना करने पर चाल आधी होकर 30 km/s रह जाती है।"
+        ]
+      }
+    },
+    "physics-gravitation_Q080": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Scalar potentials add: V = −G(2M)/a − G(4M)/a = −6 GM/a.",
+        "hi": "अदिश विभव जुड़ते हैं: V = −(2 + 4)GM/a = −6 GM/a।"
+      },
+      "steps": {
+        "en": [
+          "Scalar potentials add: V = −G(2M)/a − G(4M)/a = −6 GM/a."
+        ],
+        "hi": [
+          "अदिश विभव जुड़ते हैं: V = −(2 + 4)GM/a = −6 GM/a।"
+        ]
+      }
+    },
+    "physics-gravitation_Q081": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "By angular momentum conservation v_p r_p = v_a r_a, v_p = 6 × (9/3) = 18 km/s.",
+        "hi": "कोणीय संवेग संरक्षण v_p r_p = v_a r_a से v_p = 18 km/s।"
+      },
+      "steps": {
+        "en": [
+          "By angular momentum conservation v_p r_p = v_a r_a, v_p = 6 × (9/3) = 18 km/s."
+        ],
+        "hi": [
+          "कोणीय संवेग संरक्षण v_p r_p = v_a r_a से v_p = 18 km/s।"
+        ]
+      }
+    },
+    "physics-gravitation_Q082": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "By energy conservation ½v² = GM(1/R − 3/(4R)) = GM/(4R) = v_e²/8 ⇒ wait: ½v² = GM(1/R − 1/(4R/3)) = GM/(4R) = ¼(½v_e²), so v = v_e/2 = 11 km/s.",
+        "hi": "ऊर्जा संरक्षण से v² = v_e²/4, अतः टकराने की चाल v = v_e/2 = 11 km/s।"
+      },
+      "steps": {
+        "en": [
+          "By energy conservation ½v² = GM(1/R − 3/(4R)) = GM/(4R) = v_e²/8 ⇒ wait: ½v² = GM(1/R − 1/(4R/3)) = GM/(4R) = ¼(½v_e²), so v = v_e/2 = 11 km/s."
+        ],
+        "hi": [
+          "ऊर्जा संरक्षण से v² = v_e²/4, अतः टकराने की चाल v = v_e/2 = 11 km/s।"
+        ]
+      }
+    },
+    "physics-gravitation_Q083": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "At height h = 3R, g' = g/(1 + 3)² = g/16, so weight = 240/16 = 15 N.",
+        "hi": "h = 3R पर g' = g/16, अतः भार = 15 N।"
+      },
+      "steps": {
+        "en": [
+          "At height h = 3R, g' = g/(1 + 3)² = g/16, so weight = 240/16 = 15 N."
+        ],
+        "hi": [
+          "h = 3R पर g' = g/16, अतः भार = 15 N।"
+        ]
+      }
+    },
+    "physics-gravitation_Q084": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Inside Earth, g_d = g(1 − d/R) = g(1 − 1/3), so W_d = 90 × (2/3) = 60 N.",
+        "hi": "गहराई पर g_d = g(1 − 1/3), अतः भार = 60 N।"
+      },
+      "steps": {
+        "en": [
+          "Inside Earth, g_d = g(1 − d/R) = g(1 − 1/3), so W_d = 90 × (2/3) = 60 N."
+        ],
+        "hi": [
+          "गहराई पर g_d = g(1 − 1/3), अतः भार = 60 N।"
+        ]
+      }
+    },
+    "physics-gravitation_Q085": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "By Kepler's third law T² ∝ r³, T₂ = 3 × (4)^(3/2) = 3 × 8 = 24 years.",
+        "hi": "केप्लर के तृतीय नियम T² ∝ r³ से T₂ = 24 वर्ष।"
+      },
+      "steps": {
+        "en": [
+          "By Kepler's third law T² ∝ r³, T₂ = 3 × (4)^(3/2) = 3 × 8 = 24 years."
+        ],
+        "hi": [
+          "केप्लर के तृतीय नियम T² ∝ r³ से T₂ = 24 वर्ष।"
+        ]
+      }
+    },
+    "physics-gravitation_Q086": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Since M ∝ ρR³, v_e = √(2GM/R) ∝ R√ρ. Thus v_e becomes 3 × 12 = 36 km/s.",
+        "hi": "समान घनत्व पर v_e ∝ R होने से पलायन वेग 3 × 12 = 36 km/s हो जाता है।"
+      },
+      "steps": {
+        "en": [
+          "Since M ∝ ρR³, v_e = √(2GM/R) ∝ R√ρ. Thus v_e becomes 3 × 12 = 36 km/s."
+        ],
+        "hi": [
+          "समान घनत्व पर v_e ∝ R होने से पलायन वेग 3 × 12 = 36 km/s हो जाता है।"
+        ]
+      }
+    },
+    "physics-gravitation_Q087": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "In circular orbit total energy E = −K = −700 MJ, so supplying +700 MJ brings E to 0 (escape).",
+        "hi": "वृत्ताकार कक्षा में कुल ऊर्जा E = −K = −700 MJ होती है, अतः पलायन हेतु +700 MJ ऊर्जा आवश्यक है।"
+      },
+      "steps": {
+        "en": [
+          "In circular orbit total energy E = −K = −700 MJ, so supplying +700 MJ brings E to 0 (escape)."
+        ],
+        "hi": [
+          "वृत्ताकार कक्षा में कुल ऊर्जा E = −K = −700 MJ होती है, अतः पलायन हेतु +700 MJ ऊर्जा आवश्यक है।"
+        ]
+      }
+    },
+    "physics-gravitation_Q088": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "By F ∝ 1/r², increasing separation by 3× reduces force by 9× to 2 N.",
+        "hi": "F ∝ 1/r² से दूरी 3 गुना करने पर बल 2 N रह जाता है।"
+      },
+      "steps": {
+        "en": [
+          "By F ∝ 1/r², increasing separation by 3× reduces force by 9× to 2 N."
+        ],
+        "hi": [
+          "F ∝ 1/r² से दूरी 3 गुना करने पर बल 2 N रह जाता है।"
+        ]
+      }
+    },
+    "physics-gravitation_Q089": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Equating GM/x² = G(16M)/(d−x)² gives (d−x)/x = 4 ⇒ x = 20/5 = 4 m.",
+        "hi": "GM/x² = G(16M)/(d−x)² से x = 20/5 = 4 m प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Equating GM/x² = G(16M)/(d−x)² gives (d−x)/x = 4 ⇒ x = 20/5 = 4 m."
+        ],
+        "hi": [
+          "GM/x² = G(16M)/(d−x)² से x = 20/5 = 4 m प्राप्त होता है।"
+        ]
+      }
+    },
+    "physics-gravitation_Q090": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Work ΔU = mgR[1 − 1/(1+3)] = 60 × (3/4) = 45 MJ.",
+        "hi": "कार्य ΔU = mgR·n/(n+1) = 45 MJ।"
+      },
+      "steps": {
+        "en": [
+          "Work ΔU = mgR[1 − 1/(1+3)] = 60 × (3/4) = 45 MJ."
+        ],
+        "hi": [
+          "कार्य ΔU = mgR·n/(n+1) = 45 MJ।"
+        ]
+      }
+    },
+    "physics-gravitation_Q091": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Since GM/(4R²) = v²/R ⇒ v ∝ 1/√R, quadrupling separation halves orbital speed to 35 km/s.",
+        "hi": "v ∝ 1/√R होने से दूरी 4 गुना करने पर चाल आधी होकर 35 km/s रह जाती है।"
+      },
+      "steps": {
+        "en": [
+          "Since GM/(4R²) = v²/R ⇒ v ∝ 1/√R, quadrupling separation halves orbital speed to 35 km/s."
+        ],
+        "hi": [
+          "v ∝ 1/√R होने से दूरी 4 गुना करने पर चाल आधी होकर 35 km/s रह जाती है।"
+        ]
+      }
+    },
+    "physics-gravitation_Q092": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Scalar potentials add: V = −G(3M)/a − G(4M)/a = −7 GM/a.",
+        "hi": "अदिश विभव जुड़ते हैं: V = −(3 + 4)GM/a = −7 GM/a।"
+      },
+      "steps": {
+        "en": [
+          "Scalar potentials add: V = −G(3M)/a − G(4M)/a = −7 GM/a."
+        ],
+        "hi": [
+          "अदिश विभव जुड़ते हैं: V = −(3 + 4)GM/a = −7 GM/a।"
+        ]
+      }
+    },
+    "physics-gravitation_Q093": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "By angular momentum conservation v_p r_p = v_a r_a, v_p = 8 × (12/4) = 24 km/s.",
+        "hi": "कोणीय संवेग संरक्षण v_p r_p = v_a r_a से v_p = 24 km/s।"
+      },
+      "steps": {
+        "en": [
+          "By angular momentum conservation v_p r_p = v_a r_a, v_p = 8 × (12/4) = 24 km/s."
+        ],
+        "hi": [
+          "कोणीय संवेग संरक्षण v_p r_p = v_a r_a से v_p = 24 km/s।"
+        ]
+      }
+    },
+    "physics-gravitation_Q094": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "By energy conservation ½v² = GM(1/R − 3/(4R)) = GM/(4R) = v_e²/8 ⇒ wait: ½v² = GM(1/R − 1/(4R/3)) = GM/(4R) = ¼(½v_e²), so v = v_e/2 = 12 km/s.",
+        "hi": "ऊर्जा संरक्षण से v² = v_e²/4, अतः टकराने की चाल v = v_e/2 = 12 km/s।"
+      },
+      "steps": {
+        "en": [
+          "By energy conservation ½v² = GM(1/R − 3/(4R)) = GM/(4R) = v_e²/8 ⇒ wait: ½v² = GM(1/R − 1/(4R/3)) = GM/(4R) = ¼(½v_e²), so v = v_e/2 = 12 km/s."
+        ],
+        "hi": [
+          "ऊर्जा संरक्षण से v² = v_e²/4, अतः टकराने की चाल v = v_e/2 = 12 km/s।"
+        ]
+      }
+    },
+    "physics-gravitation_Q095": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "At height h = 4R, g' = g/(1 + 4)² = g/25, so weight = 375/25 = 15 N.",
+        "hi": "h = 4R पर g' = g/25, अतः भार = 15 N।"
+      },
+      "steps": {
+        "en": [
+          "At height h = 4R, g' = g/(1 + 4)² = g/25, so weight = 375/25 = 15 N."
+        ],
+        "hi": [
+          "h = 4R पर g' = g/25, अतः भार = 15 N।"
+        ]
+      }
+    },
+    "physics-gravitation_Q096": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Inside Earth, g_d = g(1 − d/R) = g(1 − 1/4), so W_d = 120 × (3/4) = 90 N.",
+        "hi": "गहराई पर g_d = g(1 − 1/4), अतः भार = 90 N।"
+      },
+      "steps": {
+        "en": [
+          "Inside Earth, g_d = g(1 − d/R) = g(1 − 1/4), so W_d = 120 × (3/4) = 90 N."
+        ],
+        "hi": [
+          "गहराई पर g_d = g(1 − 1/4), अतः भार = 90 N।"
+        ]
+      }
+    },
+    "physics-gravitation_Q097": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "By Kepler's third law T² ∝ r³, T₂ = 3 × (9)^(3/2) = 3 × 27 = 81 years.",
+        "hi": "केप्लर के तृतीय नियम T² ∝ r³ से T₂ = 81 वर्ष।"
+      },
+      "steps": {
+        "en": [
+          "By Kepler's third law T² ∝ r³, T₂ = 3 × (9)^(3/2) = 3 × 27 = 81 years."
+        ],
+        "hi": [
+          "केप्लर के तृतीय नियम T² ∝ r³ से T₂ = 81 वर्ष।"
+        ]
+      }
+    },
+    "physics-gravitation_Q098": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Since M ∝ ρR³, v_e = √(2GM/R) ∝ R√ρ. Thus v_e becomes 4 × 12 = 48 km/s.",
+        "hi": "समान घनत्व पर v_e ∝ R होने से पलायन वेग 4 × 12 = 48 km/s हो जाता है।"
+      },
+      "steps": {
+        "en": [
+          "Since M ∝ ρR³, v_e = √(2GM/R) ∝ R√ρ. Thus v_e becomes 4 × 12 = 48 km/s."
+        ],
+        "hi": [
+          "समान घनत्व पर v_e ∝ R होने से पलायन वेग 4 × 12 = 48 km/s हो जाता है।"
+        ]
+      }
+    },
+    "physics-gravitation_Q099": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "In circular orbit total energy E = −K = −800 MJ, so supplying +800 MJ brings E to 0 (escape).",
+        "hi": "वृत्ताकार कक्षा में कुल ऊर्जा E = −K = −800 MJ होती है, अतः पलायन हेतु +800 MJ ऊर्जा आवश्यक है।"
+      },
+      "steps": {
+        "en": [
+          "In circular orbit total energy E = −K = −800 MJ, so supplying +800 MJ brings E to 0 (escape)."
+        ],
+        "hi": [
+          "वृत्ताकार कक्षा में कुल ऊर्जा E = −K = −800 MJ होती है, अतः पलायन हेतु +800 MJ ऊर्जा आवश्यक है।"
+        ]
+      }
+    },
+    "physics-gravitation_Q100": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "By F ∝ 1/r², increasing separation by 3× reduces force by 9× to 3 N.",
+        "hi": "F ∝ 1/r² से दूरी 3 गुना करने पर बल 3 N रह जाता है।"
+      },
+      "steps": {
+        "en": [
+          "By F ∝ 1/r², increasing separation by 3× reduces force by 9× to 3 N."
+        ],
+        "hi": [
+          "F ∝ 1/r² से दूरी 3 गुना करने पर बल 3 N रह जाता है।"
+        ]
+      }
+    },
+    "physics-gravitation_Q101": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Equating GM/x² = G(25M)/(d−x)² gives (d−x)/x = 5 ⇒ x = 24/6 = 4 m.",
+        "hi": "GM/x² = G(25M)/(d−x)² से x = 24/6 = 4 m प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Equating GM/x² = G(25M)/(d−x)² gives (d−x)/x = 5 ⇒ x = 24/6 = 4 m."
+        ],
+        "hi": [
+          "GM/x² = G(25M)/(d−x)² से x = 24/6 = 4 m प्राप्त होता है।"
+        ]
+      }
+    },
+    "physics-gravitation_Q102": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Work ΔU = mgR[1 − 1/(1+4)] = 75 × (4/5) = 60 MJ.",
+        "hi": "कार्य ΔU = mgR·n/(n+1) = 60 MJ।"
+      },
+      "steps": {
+        "en": [
+          "Work ΔU = mgR[1 − 1/(1+4)] = 75 × (4/5) = 60 MJ."
+        ],
+        "hi": [
+          "कार्य ΔU = mgR·n/(n+1) = 60 MJ।"
+        ]
+      }
+    },
+    "physics-gravitation_Q103": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Since GM/(4R²) = v²/R ⇒ v ∝ 1/√R, quadrupling separation halves orbital speed to 40 km/s.",
+        "hi": "v ∝ 1/√R होने से दूरी 4 गुना करने पर चाल आधी होकर 40 km/s रह जाती है।"
+      },
+      "steps": {
+        "en": [
+          "Since GM/(4R²) = v²/R ⇒ v ∝ 1/√R, quadrupling separation halves orbital speed to 40 km/s."
+        ],
+        "hi": [
+          "v ∝ 1/√R होने से दूरी 4 गुना करने पर चाल आधी होकर 40 km/s रह जाती है।"
+        ]
+      }
+    },
+    "physics-gravitation_Q104": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Scalar potentials add: V = −G(4M)/a − G(4M)/a = −8 GM/a.",
+        "hi": "अदिश विभव जुड़ते हैं: V = −(4 + 4)GM/a = −8 GM/a।"
+      },
+      "steps": {
+        "en": [
+          "Scalar potentials add: V = −G(4M)/a − G(4M)/a = −8 GM/a."
+        ],
+        "hi": [
+          "अदिश विभव जुड़ते हैं: V = −(4 + 4)GM/a = −8 GM/a।"
+        ]
+      }
+    },
+    "physics-gravitation_Q105": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "By angular momentum conservation v_p r_p = v_a r_a, v_p = 10 × (15/5) = 30 km/s.",
+        "hi": "कोणीय संवेग संरक्षण v_p r_p = v_a r_a से v_p = 30 km/s।"
+      },
+      "steps": {
+        "en": [
+          "By angular momentum conservation v_p r_p = v_a r_a, v_p = 10 × (15/5) = 30 km/s."
+        ],
+        "hi": [
+          "कोणीय संवेग संरक्षण v_p r_p = v_a r_a से v_p = 30 km/s।"
+        ]
+      }
+    },
+    "physics-gravitation_Q106": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "By energy conservation ½v² = GM(1/R − 3/(4R)) = GM/(4R) = v_e²/8 ⇒ wait: ½v² = GM(1/R − 1/(4R/3)) = GM/(4R) = ¼(½v_e²), so v = v_e/2 = 13 km/s.",
+        "hi": "ऊर्जा संरक्षण से v² = v_e²/4, अतः टकराने की चाल v = v_e/2 = 13 km/s।"
+      },
+      "steps": {
+        "en": [
+          "By energy conservation ½v² = GM(1/R − 3/(4R)) = GM/(4R) = v_e²/8 ⇒ wait: ½v² = GM(1/R − 1/(4R/3)) = GM/(4R) = ¼(½v_e²), so v = v_e/2 = 13 km/s."
+        ],
+        "hi": [
+          "ऊर्जा संरक्षण से v² = v_e²/4, अतः टकराने की चाल v = v_e/2 = 13 km/s।"
+        ]
+      }
+    },
+    "physics-gravitation_Q107": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "At height h = 1R, g' = g/(1 + 1)² = g/4, so weight = 80/4 = 20 N.",
+        "hi": "h = 1R पर g' = g/4, अतः भार = 20 N।"
+      },
+      "steps": {
+        "en": [
+          "At height h = 1R, g' = g/(1 + 1)² = g/4, so weight = 80/4 = 20 N."
+        ],
+        "hi": [
+          "h = 1R पर g' = g/4, अतः भार = 20 N।"
+        ]
+      }
+    },
+    "physics-gravitation_Q108": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Inside Earth, g_d = g(1 − d/R) = g(1 − 1/5), so W_d = 150 × (4/5) = 120 N.",
+        "hi": "गहराई पर g_d = g(1 − 1/5), अतः भार = 120 N।"
+      },
+      "steps": {
+        "en": [
+          "Inside Earth, g_d = g(1 − d/R) = g(1 − 1/5), so W_d = 150 × (4/5) = 120 N."
+        ],
+        "hi": [
+          "गहराई पर g_d = g(1 − 1/5), अतः भार = 120 N।"
+        ]
+      }
+    },
+    "physics-gravitation_Q109": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "By Kepler's third law T² ∝ r³, T₂ = 3 × (16)^(3/2) = 3 × 64 = 192 years.",
+        "hi": "केप्लर के तृतीय नियम T² ∝ r³ से T₂ = 192 वर्ष।"
+      },
+      "steps": {
+        "en": [
+          "By Kepler's third law T² ∝ r³, T₂ = 3 × (16)^(3/2) = 3 × 64 = 192 years."
+        ],
+        "hi": [
+          "केप्लर के तृतीय नियम T² ∝ r³ से T₂ = 192 वर्ष।"
+        ]
+      }
+    },
+    "physics-gravitation_Q110": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Since M ∝ ρR³, v_e = √(2GM/R) ∝ R√ρ. Thus v_e becomes 5 × 12 = 60 km/s.",
+        "hi": "समान घनत्व पर v_e ∝ R होने से पलायन वेग 5 × 12 = 60 km/s हो जाता है।"
+      },
+      "steps": {
+        "en": [
+          "Since M ∝ ρR³, v_e = √(2GM/R) ∝ R√ρ. Thus v_e becomes 5 × 12 = 60 km/s."
+        ],
+        "hi": [
+          "समान घनत्व पर v_e ∝ R होने से पलायन वेग 5 × 12 = 60 km/s हो जाता है।"
+        ]
+      }
+    },
+    "physics-gravitation_Q111": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "In circular orbit total energy E = −K = −900 MJ, so supplying +900 MJ brings E to 0 (escape).",
+        "hi": "वृत्ताकार कक्षा में कुल ऊर्जा E = −K = −900 MJ होती है, अतः पलायन हेतु +900 MJ ऊर्जा आवश्यक है।"
+      },
+      "steps": {
+        "en": [
+          "In circular orbit total energy E = −K = −900 MJ, so supplying +900 MJ brings E to 0 (escape)."
+        ],
+        "hi": [
+          "वृत्ताकार कक्षा में कुल ऊर्जा E = −K = −900 MJ होती है, अतः पलायन हेतु +900 MJ ऊर्जा आवश्यक है।"
+        ]
+      }
+    },
+    "physics-gravitation_Q112": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "By F ∝ 1/r², increasing separation by 3× reduces force by 9× to 4 N.",
+        "hi": "F ∝ 1/r² से दूरी 3 गुना करने पर बल 4 N रह जाता है।"
+      },
+      "steps": {
+        "en": [
+          "By F ∝ 1/r², increasing separation by 3× reduces force by 9× to 4 N."
+        ],
+        "hi": [
+          "F ∝ 1/r² से दूरी 3 गुना करने पर बल 4 N रह जाता है।"
+        ]
+      }
+    },
+    "physics-gravitation_Q113": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Equating GM/x² = G(4M)/(d−x)² gives (d−x)/x = 2 ⇒ x = 15/3 = 5 m.",
+        "hi": "GM/x² = G(4M)/(d−x)² से x = 15/3 = 5 m प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Equating GM/x² = G(4M)/(d−x)² gives (d−x)/x = 2 ⇒ x = 15/3 = 5 m."
+        ],
+        "hi": [
+          "GM/x² = G(4M)/(d−x)² से x = 15/3 = 5 m प्राप्त होता है।"
+        ]
+      }
+    },
+    "physics-gravitation_Q114": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Work ΔU = mgR[1 − 1/(1+1)] = 40 × (1/2) = 20 MJ.",
+        "hi": "कार्य ΔU = mgR·n/(n+1) = 20 MJ।"
+      },
+      "steps": {
+        "en": [
+          "Work ΔU = mgR[1 − 1/(1+1)] = 40 × (1/2) = 20 MJ."
+        ],
+        "hi": [
+          "कार्य ΔU = mgR·n/(n+1) = 20 MJ।"
+        ]
+      }
+    },
+    "physics-gravitation_Q115": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Since GM/(4R²) = v²/R ⇒ v ∝ 1/√R, quadrupling separation halves orbital speed to 5 km/s.",
+        "hi": "v ∝ 1/√R होने से दूरी 4 गुना करने पर चाल आधी होकर 5 km/s रह जाती है।"
+      },
+      "steps": {
+        "en": [
+          "Since GM/(4R²) = v²/R ⇒ v ∝ 1/√R, quadrupling separation halves orbital speed to 5 km/s."
+        ],
+        "hi": [
+          "v ∝ 1/√R होने से दूरी 4 गुना करने पर चाल आधी होकर 5 km/s रह जाती है।"
+        ]
+      }
+    },
+    "physics-gravitation_Q116": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Scalar potentials add: V = −G(5M)/a − G(4M)/a = −9 GM/a.",
+        "hi": "अदिश विभव जुड़ते हैं: V = −(5 + 4)GM/a = −9 GM/a।"
+      },
+      "steps": {
+        "en": [
+          "Scalar potentials add: V = −G(5M)/a − G(4M)/a = −9 GM/a."
+        ],
+        "hi": [
+          "अदिश विभव जुड़ते हैं: V = −(5 + 4)GM/a = −9 GM/a।"
+        ]
+      }
+    },
+    "physics-gravitation_Q117": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "By angular momentum conservation v_p r_p = v_a r_a, v_p = 12 × (8/2) = 48 km/s.",
+        "hi": "कोणीय संवेग संरक्षण v_p r_p = v_a r_a से v_p = 48 km/s।"
+      },
+      "steps": {
+        "en": [
+          "By angular momentum conservation v_p r_p = v_a r_a, v_p = 12 × (8/2) = 48 km/s."
+        ],
+        "hi": [
+          "कोणीय संवेग संरक्षण v_p r_p = v_a r_a से v_p = 48 km/s।"
+        ]
+      }
+    },
+    "physics-gravitation_Q118": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "By energy conservation ½v² = GM(1/R − 3/(4R)) = GM/(4R) = v_e²/8 ⇒ wait: ½v² = GM(1/R − 1/(4R/3)) = GM/(4R) = ¼(½v_e²), so v = v_e/2 = 14 km/s.",
+        "hi": "ऊर्जा संरक्षण से v² = v_e²/4, अतः टकराने की चाल v = v_e/2 = 14 km/s।"
+      },
+      "steps": {
+        "en": [
+          "By energy conservation ½v² = GM(1/R − 3/(4R)) = GM/(4R) = v_e²/8 ⇒ wait: ½v² = GM(1/R − 1/(4R/3)) = GM/(4R) = ¼(½v_e²), so v = v_e/2 = 14 km/s."
+        ],
+        "hi": [
+          "ऊर्जा संरक्षण से v² = v_e²/4, अतः टकराने की चाल v = v_e/2 = 14 km/s।"
+        ]
+      }
+    },
+    "physics-gravitation_Q119": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "At height h = 2R, g' = g/(1 + 2)² = g/9, so weight = 180/9 = 20 N.",
+        "hi": "h = 2R पर g' = g/9, अतः भार = 20 N।"
+      },
+      "steps": {
+        "en": [
+          "At height h = 2R, g' = g/(1 + 2)² = g/9, so weight = 180/9 = 20 N."
+        ],
+        "hi": [
+          "h = 2R पर g' = g/9, अतः भार = 20 N।"
+        ]
+      }
+    },
+    "physics-gravitation_Q120": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Inside Earth, g_d = g(1 − d/R) = g(1 − 1/6), so W_d = 180 × (5/6) = 150 N.",
+        "hi": "गहराई पर g_d = g(1 − 1/6), अतः भार = 150 N।"
+      },
+      "steps": {
+        "en": [
+          "Inside Earth, g_d = g(1 − d/R) = g(1 − 1/6), so W_d = 180 × (5/6) = 150 N."
+        ],
+        "hi": [
+          "गहराई पर g_d = g(1 − 1/6), अतः भार = 150 N।"
+        ]
+      }
+    },
+    "physics-gravitation_Q121": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "By Kepler's third law T² ∝ r³, T₂ = 4 × (4)^(3/2) = 4 × 8 = 32 years.",
+        "hi": "केप्लर के तृतीय नियम T² ∝ r³ से T₂ = 32 वर्ष।"
+      },
+      "steps": {
+        "en": [
+          "By Kepler's third law T² ∝ r³, T₂ = 4 × (4)^(3/2) = 4 × 8 = 32 years."
+        ],
+        "hi": [
+          "केप्लर के तृतीय नियम T² ∝ r³ से T₂ = 32 वर्ष।"
+        ]
+      }
+    },
+    "physics-gravitation_Q122": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Since M ∝ ρR³, v_e = √(2GM/R) ∝ R√ρ. Thus v_e becomes 6 × 12 = 72 km/s.",
+        "hi": "समान घनत्व पर v_e ∝ R होने से पलायन वेग 6 × 12 = 72 km/s हो जाता है।"
+      },
+      "steps": {
+        "en": [
+          "Since M ∝ ρR³, v_e = √(2GM/R) ∝ R√ρ. Thus v_e becomes 6 × 12 = 72 km/s."
+        ],
+        "hi": [
+          "समान घनत्व पर v_e ∝ R होने से पलायन वेग 6 × 12 = 72 km/s हो जाता है।"
+        ]
+      }
+    },
+    "physics-gravitation_Q123": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "In circular orbit total energy E = −K = −1000 MJ, so supplying +1000 MJ brings E to 0 (escape).",
+        "hi": "वृत्ताकार कक्षा में कुल ऊर्जा E = −K = −1000 MJ होती है, अतः पलायन हेतु +1000 MJ ऊर्जा आवश्यक है।"
+      },
+      "steps": {
+        "en": [
+          "In circular orbit total energy E = −K = −1000 MJ, so supplying +1000 MJ brings E to 0 (escape)."
+        ],
+        "hi": [
+          "वृत्ताकार कक्षा में कुल ऊर्जा E = −K = −1000 MJ होती है, अतः पलायन हेतु +1000 MJ ऊर्जा आवश्यक है।"
+        ]
+      }
+    },
+    "physics-gravitation_Q124": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "By F ∝ 1/r², increasing separation by 3× reduces force by 9× to 5 N.",
+        "hi": "F ∝ 1/r² से दूरी 3 गुना करने पर बल 5 N रह जाता है।"
+      },
+      "steps": {
+        "en": [
+          "By F ∝ 1/r², increasing separation by 3× reduces force by 9× to 5 N."
+        ],
+        "hi": [
+          "F ∝ 1/r² से दूरी 3 गुना करने पर बल 5 N रह जाता है।"
+        ]
+      }
+    },
+    "physics-gravitation_Q125": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Equating GM/x² = G(9M)/(d−x)² gives (d−x)/x = 3 ⇒ x = 20/4 = 5 m.",
+        "hi": "GM/x² = G(9M)/(d−x)² से x = 20/4 = 5 m प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Equating GM/x² = G(9M)/(d−x)² gives (d−x)/x = 3 ⇒ x = 20/4 = 5 m."
+        ],
+        "hi": [
+          "GM/x² = G(9M)/(d−x)² से x = 20/4 = 5 m प्राप्त होता है।"
+        ]
+      }
+    },
+    "physics-gravitation_Q126": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Work ΔU = mgR[1 − 1/(1+2)] = 60 × (2/3) = 40 MJ.",
+        "hi": "कार्य ΔU = mgR·n/(n+1) = 40 MJ।"
+      },
+      "steps": {
+        "en": [
+          "Work ΔU = mgR[1 − 1/(1+2)] = 60 × (2/3) = 40 MJ."
+        ],
+        "hi": [
+          "कार्य ΔU = mgR·n/(n+1) = 40 MJ।"
+        ]
+      }
+    },
+    "physics-gravitation_Q127": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Since GM/(4R²) = v²/R ⇒ v ∝ 1/√R, quadrupling separation halves orbital speed to 10 km/s.",
+        "hi": "v ∝ 1/√R होने से दूरी 4 गुना करने पर चाल आधी होकर 10 km/s रह जाती है।"
+      },
+      "steps": {
+        "en": [
+          "Since GM/(4R²) = v²/R ⇒ v ∝ 1/√R, quadrupling separation halves orbital speed to 10 km/s."
+        ],
+        "hi": [
+          "v ∝ 1/√R होने से दूरी 4 गुना करने पर चाल आधी होकर 10 km/s रह जाती है।"
+        ]
+      }
+    },
+    "physics-gravitation_Q128": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Scalar potentials add: V = −G(6M)/a − G(4M)/a = −10 GM/a.",
+        "hi": "अदिश विभव जुड़ते हैं: V = −(6 + 4)GM/a = −10 GM/a।"
+      },
+      "steps": {
+        "en": [
+          "Scalar potentials add: V = −G(6M)/a − G(4M)/a = −10 GM/a."
+        ],
+        "hi": [
+          "अदिश विभव जुड़ते हैं: V = −(6 + 4)GM/a = −10 GM/a।"
+        ]
+      }
+    },
+    "physics-gravitation_Q129": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "By angular momentum conservation v_p r_p = v_a r_a, v_p = 14 × (12/3) = 56 km/s.",
+        "hi": "कोणीय संवेग संरक्षण v_p r_p = v_a r_a से v_p = 56 km/s।"
+      },
+      "steps": {
+        "en": [
+          "By angular momentum conservation v_p r_p = v_a r_a, v_p = 14 × (12/3) = 56 km/s."
+        ],
+        "hi": [
+          "कोणीय संवेग संरक्षण v_p r_p = v_a r_a से v_p = 56 km/s।"
+        ]
+      }
+    },
+    "physics-gravitation_Q130": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "By energy conservation ½v² = GM(1/R − 3/(4R)) = GM/(4R) = v_e²/8 ⇒ wait: ½v² = GM(1/R − 1/(4R/3)) = GM/(4R) = ¼(½v_e²), so v = v_e/2 = 15 km/s.",
+        "hi": "ऊर्जा संरक्षण से v² = v_e²/4, अतः टकराने की चाल v = v_e/2 = 15 km/s।"
+      },
+      "steps": {
+        "en": [
+          "By energy conservation ½v² = GM(1/R − 3/(4R)) = GM/(4R) = v_e²/8 ⇒ wait: ½v² = GM(1/R − 1/(4R/3)) = GM/(4R) = ¼(½v_e²), so v = v_e/2 = 15 km/s."
+        ],
+        "hi": [
+          "ऊर्जा संरक्षण से v² = v_e²/4, अतः टकराने की चाल v = v_e/2 = 15 km/s।"
+        ]
+      }
+    },
+    "physics-gravitation_Q131": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "At height h = 3R, g' = g/(1 + 3)² = g/16, so weight = 320/16 = 20 N.",
+        "hi": "h = 3R पर g' = g/16, अतः भार = 20 N।"
+      },
+      "steps": {
+        "en": [
+          "At height h = 3R, g' = g/(1 + 3)² = g/16, so weight = 320/16 = 20 N."
+        ],
+        "hi": [
+          "h = 3R पर g' = g/16, अतः भार = 20 N।"
+        ]
+      }
+    },
+    "physics-gravitation_Q132": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Inside Earth, g_d = g(1 − d/R) = g(1 − 1/2), so W_d = 80 × (1/2) = 40 N.",
+        "hi": "गहराई पर g_d = g(1 − 1/2), अतः भार = 40 N।"
+      },
+      "steps": {
+        "en": [
+          "Inside Earth, g_d = g(1 − d/R) = g(1 − 1/2), so W_d = 80 × (1/2) = 40 N."
+        ],
+        "hi": [
+          "गहराई पर g_d = g(1 − 1/2), अतः भार = 40 N।"
+        ]
+      }
+    },
+    "physics-gravitation_Q133": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "By Kepler's third law T² ∝ r³, T₂ = 4 × (9)^(3/2) = 4 × 27 = 108 years.",
+        "hi": "केप्लर के तृतीय नियम T² ∝ r³ से T₂ = 108 वर्ष।"
+      },
+      "steps": {
+        "en": [
+          "By Kepler's third law T² ∝ r³, T₂ = 4 × (9)^(3/2) = 4 × 27 = 108 years."
+        ],
+        "hi": [
+          "केप्लर के तृतीय नियम T² ∝ r³ से T₂ = 108 वर्ष।"
+        ]
+      }
+    },
+    "physics-gravitation_Q134": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Since M ∝ ρR³, v_e = √(2GM/R) ∝ R√ρ. Thus v_e becomes 2 × 13 = 26 km/s.",
+        "hi": "समान घनत्व पर v_e ∝ R होने से पलायन वेग 2 × 13 = 26 km/s हो जाता है।"
+      },
+      "steps": {
+        "en": [
+          "Since M ∝ ρR³, v_e = √(2GM/R) ∝ R√ρ. Thus v_e becomes 2 × 13 = 26 km/s."
+        ],
+        "hi": [
+          "समान घनत्व पर v_e ∝ R होने से पलायन वेग 2 × 13 = 26 km/s हो जाता है।"
+        ]
+      }
+    },
+    "physics-gravitation_Q135": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "In circular orbit total energy E = −K = −100 MJ, so supplying +100 MJ brings E to 0 (escape).",
+        "hi": "वृत्ताकार कक्षा में कुल ऊर्जा E = −K = −100 MJ होती है, अतः पलायन हेतु +100 MJ ऊर्जा आवश्यक है।"
+      },
+      "steps": {
+        "en": [
+          "In circular orbit total energy E = −K = −100 MJ, so supplying +100 MJ brings E to 0 (escape)."
+        ],
+        "hi": [
+          "वृत्ताकार कक्षा में कुल ऊर्जा E = −K = −100 MJ होती है, अतः पलायन हेतु +100 MJ ऊर्जा आवश्यक है।"
+        ]
+      }
+    },
+    "physics-gravitation_Q136": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "By F ∝ 1/r², increasing separation by 3× reduces force by 9× to 6 N.",
+        "hi": "F ∝ 1/r² से दूरी 3 गुना करने पर बल 6 N रह जाता है।"
+      },
+      "steps": {
+        "en": [
+          "By F ∝ 1/r², increasing separation by 3× reduces force by 9× to 6 N."
+        ],
+        "hi": [
+          "F ∝ 1/r² से दूरी 3 गुना करने पर बल 6 N रह जाता है।"
+        ]
+      }
+    },
+    "physics-gravitation_Q137": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Equating GM/x² = G(16M)/(d−x)² gives (d−x)/x = 4 ⇒ x = 25/5 = 5 m.",
+        "hi": "GM/x² = G(16M)/(d−x)² से x = 25/5 = 5 m प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Equating GM/x² = G(16M)/(d−x)² gives (d−x)/x = 4 ⇒ x = 25/5 = 5 m."
+        ],
+        "hi": [
+          "GM/x² = G(16M)/(d−x)² से x = 25/5 = 5 m प्राप्त होता है।"
+        ]
+      }
+    },
+    "physics-gravitation_Q138": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Work ΔU = mgR[1 − 1/(1+3)] = 80 × (3/4) = 60 MJ.",
+        "hi": "कार्य ΔU = mgR·n/(n+1) = 60 MJ।"
+      },
+      "steps": {
+        "en": [
+          "Work ΔU = mgR[1 − 1/(1+3)] = 80 × (3/4) = 60 MJ."
+        ],
+        "hi": [
+          "कार्य ΔU = mgR·n/(n+1) = 60 MJ।"
+        ]
+      }
+    },
+    "physics-gravitation_Q139": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Since GM/(4R²) = v²/R ⇒ v ∝ 1/√R, quadrupling separation halves orbital speed to 15 km/s.",
+        "hi": "v ∝ 1/√R होने से दूरी 4 गुना करने पर चाल आधी होकर 15 km/s रह जाती है।"
+      },
+      "steps": {
+        "en": [
+          "Since GM/(4R²) = v²/R ⇒ v ∝ 1/√R, quadrupling separation halves orbital speed to 15 km/s."
+        ],
+        "hi": [
+          "v ∝ 1/√R होने से दूरी 4 गुना करने पर चाल आधी होकर 15 km/s रह जाती है।"
+        ]
+      }
+    },
+    "physics-gravitation_Q140": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Scalar potentials add: V = −G(2M)/a − G(5M)/a = −7 GM/a.",
+        "hi": "अदिश विभव जुड़ते हैं: V = −(2 + 5)GM/a = −7 GM/a।"
+      },
+      "steps": {
+        "en": [
+          "Scalar potentials add: V = −G(2M)/a − G(5M)/a = −7 GM/a."
+        ],
+        "hi": [
+          "अदिश विभव जुड़ते हैं: V = −(2 + 5)GM/a = −7 GM/a।"
+        ]
+      }
+    },
+    "physics-gravitation_Q141": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "By angular momentum conservation v_p r_p = v_a r_a, v_p = 6 × (16/4) = 24 km/s.",
+        "hi": "कोणीय संवेग संरक्षण v_p r_p = v_a r_a से v_p = 24 km/s।"
+      },
+      "steps": {
+        "en": [
+          "By angular momentum conservation v_p r_p = v_a r_a, v_p = 6 × (16/4) = 24 km/s."
+        ],
+        "hi": [
+          "कोणीय संवेग संरक्षण v_p r_p = v_a r_a से v_p = 24 km/s।"
+        ]
+      }
+    },
+    "physics-gravitation_Q142": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "By energy conservation ½v² = GM(1/R − 3/(4R)) = GM/(4R) = v_e²/8 ⇒ wait: ½v² = GM(1/R − 1/(4R/3)) = GM/(4R) = ¼(½v_e²), so v = v_e/2 = 16 km/s.",
+        "hi": "ऊर्जा संरक्षण से v² = v_e²/4, अतः टकराने की चाल v = v_e/2 = 16 km/s।"
+      },
+      "steps": {
+        "en": [
+          "By energy conservation ½v² = GM(1/R − 3/(4R)) = GM/(4R) = v_e²/8 ⇒ wait: ½v² = GM(1/R − 1/(4R/3)) = GM/(4R) = ¼(½v_e²), so v = v_e/2 = 16 km/s."
+        ],
+        "hi": [
+          "ऊर्जा संरक्षण से v² = v_e²/4, अतः टकराने की चाल v = v_e/2 = 16 km/s।"
+        ]
+      }
+    },
+    "physics-gravitation_Q143": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "At height h = 4R, g' = g/(1 + 4)² = g/25, so weight = 500/25 = 20 N.",
+        "hi": "h = 4R पर g' = g/25, अतः भार = 20 N।"
+      },
+      "steps": {
+        "en": [
+          "At height h = 4R, g' = g/(1 + 4)² = g/25, so weight = 500/25 = 20 N."
+        ],
+        "hi": [
+          "h = 4R पर g' = g/25, अतः भार = 20 N।"
+        ]
+      }
+    },
+    "physics-gravitation_Q144": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Inside Earth, g_d = g(1 − d/R) = g(1 − 1/3), so W_d = 120 × (2/3) = 80 N.",
+        "hi": "गहराई पर g_d = g(1 − 1/3), अतः भार = 80 N।"
+      },
+      "steps": {
+        "en": [
+          "Inside Earth, g_d = g(1 − d/R) = g(1 − 1/3), so W_d = 120 × (2/3) = 80 N."
+        ],
+        "hi": [
+          "गहराई पर g_d = g(1 − 1/3), अतः भार = 80 N।"
+        ]
+      }
+    },
+    "physics-gravitation_Q145": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "By Kepler's third law T² ∝ r³, T₂ = 4 × (16)^(3/2) = 4 × 64 = 256 years.",
+        "hi": "केप्लर के तृतीय नियम T² ∝ r³ से T₂ = 256 वर्ष।"
+      },
+      "steps": {
+        "en": [
+          "By Kepler's third law T² ∝ r³, T₂ = 4 × (16)^(3/2) = 4 × 64 = 256 years."
+        ],
+        "hi": [
+          "केप्लर के तृतीय नियम T² ∝ r³ से T₂ = 256 वर्ष।"
+        ]
+      }
+    },
+    "physics-gravitation_Q146": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Since M ∝ ρR³, v_e = √(2GM/R) ∝ R√ρ. Thus v_e becomes 3 × 13 = 39 km/s.",
+        "hi": "समान घनत्व पर v_e ∝ R होने से पलायन वेग 3 × 13 = 39 km/s हो जाता है।"
+      },
+      "steps": {
+        "en": [
+          "Since M ∝ ρR³, v_e = √(2GM/R) ∝ R√ρ. Thus v_e becomes 3 × 13 = 39 km/s."
+        ],
+        "hi": [
+          "समान घनत्व पर v_e ∝ R होने से पलायन वेग 3 × 13 = 39 km/s हो जाता है।"
+        ]
+      }
+    },
+    "physics-gravitation_Q147": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "In circular orbit total energy E = −K = −200 MJ, so supplying +200 MJ brings E to 0 (escape).",
+        "hi": "वृत्ताकार कक्षा में कुल ऊर्जा E = −K = −200 MJ होती है, अतः पलायन हेतु +200 MJ ऊर्जा आवश्यक है।"
+      },
+      "steps": {
+        "en": [
+          "In circular orbit total energy E = −K = −200 MJ, so supplying +200 MJ brings E to 0 (escape)."
+        ],
+        "hi": [
+          "वृत्ताकार कक्षा में कुल ऊर्जा E = −K = −200 MJ होती है, अतः पलायन हेतु +200 MJ ऊर्जा आवश्यक है।"
+        ]
+      }
+    },
+    "physics-gravitation_Q148": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "By F ∝ 1/r², increasing separation by 3× reduces force by 9× to 7 N.",
+        "hi": "F ∝ 1/r² से दूरी 3 गुना करने पर बल 7 N रह जाता है।"
+      },
+      "steps": {
+        "en": [
+          "By F ∝ 1/r², increasing separation by 3× reduces force by 9× to 7 N."
+        ],
+        "hi": [
+          "F ∝ 1/r² से दूरी 3 गुना करने पर बल 7 N रह जाता है।"
+        ]
+      }
+    },
+    "physics-gravitation_Q149": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Equating GM/x² = G(25M)/(d−x)² gives (d−x)/x = 5 ⇒ x = 30/6 = 5 m.",
+        "hi": "GM/x² = G(25M)/(d−x)² से x = 30/6 = 5 m प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Equating GM/x² = G(25M)/(d−x)² gives (d−x)/x = 5 ⇒ x = 30/6 = 5 m."
+        ],
+        "hi": [
+          "GM/x² = G(25M)/(d−x)² से x = 30/6 = 5 m प्राप्त होता है।"
+        ]
+      }
+    },
+    "physics-gravitation_Q150": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Work ΔU = mgR[1 − 1/(1+4)] = 100 × (4/5) = 80 MJ.",
+        "hi": "कार्य ΔU = mgR·n/(n+1) = 80 MJ।"
+      },
+      "steps": {
+        "en": [
+          "Work ΔU = mgR[1 − 1/(1+4)] = 100 × (4/5) = 80 MJ."
+        ],
+        "hi": [
+          "कार्य ΔU = mgR·n/(n+1) = 80 MJ।"
+        ]
+      }
+    },
+    "physics-gravitation_Q151": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Potential inside uniform sphere is V(r) = −GM(3R² − r²)/(2R³). ΔV from R to R/2 gives v² = gR(1 − 1/2²) ⇒ v²/(gR) = 3/4.",
+        "hi": "एकसमान गोले के भीतर विभव अंतर से v² = gR(1 − 1/2²) ⇒ v²/(gR) = 3/4।"
+      },
+      "steps": {
+        "en": [
+          "Use U(r) = −GMm(3R² − r²)/(2R³) or SHM v² = ω²(R² − r²).",
+          "With ω² = g/R and r = R/2, v²/(gR) = 3/4."
+        ],
+        "hi": [
+          "SHM सूत्र v² = (g/R)(R² − r²) का उपयोग करें।",
+          "v²/(gR) = 3/4।"
+        ]
+      }
+    },
+    "physics-gravitation_Q152": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Both stars share the same angular speed ω, and m₁r₁ = m₂r₂ ⇒ r₁/r₂ = m₂/m₁. Since K = ½mω²r² = ½Lω with equal ω, K₁/K₂ = (m₁r₁²)/(m₂r₂²) = r₁/r₂ = m₂/m₁ = 5/2.",
+        "hi": "दोनों तारों का कोणीय वेग ω समान है और m₁r₁ = m₂r₂। अतः K₁/K₂ = (m₁r₁²)/(m₂r₂²) = m₂/m₁ = 5/2।"
+      },
+      "steps": {
+        "en": [
+          "Use m₁r₁ = m₂r₂ and equal ω.",
+          "K₁/K₂ = m₂/m₁ = 5/2."
+        ],
+        "hi": [
+          "m₁r₁ = m₂r₂ तथा समान ω का उपयोग करें।",
+          "K₁/K₂ = 5/2।"
+        ]
+      }
+    },
+    "physics-gravitation_Q153": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Since GM/(4R²) = v²/R ⇒ v ∝ 1/√R, quadrupling separation halves orbital speed to 20 km/s.",
+        "hi": "v ∝ 1/√R होने से दूरी 4 गुना करने पर चाल आधी होकर 20 km/s रह जाती है।"
+      },
+      "steps": {
+        "en": [
+          "Since GM/(4R²) = v²/R ⇒ v ∝ 1/√R, quadrupling separation halves orbital speed to 20 km/s."
+        ],
+        "hi": [
+          "v ∝ 1/√R होने से दूरी 4 गुना करने पर चाल आधी होकर 20 km/s रह जाती है।"
+        ]
+      }
+    },
+    "physics-gravitation_Q154": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Scalar potentials add: V = −G(3M)/a − G(5M)/a = −8 GM/a.",
+        "hi": "अदिश विभव जुड़ते हैं: V = −(3 + 5)GM/a = −8 GM/a।"
+      },
+      "steps": {
+        "en": [
+          "Scalar potentials add: V = −G(3M)/a − G(5M)/a = −8 GM/a."
+        ],
+        "hi": [
+          "अदिश विभव जुड़ते हैं: V = −(3 + 5)GM/a = −8 GM/a।"
+        ]
+      }
+    },
+    "physics-gravitation_Q155": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "By angular momentum conservation v_p r_p = v_a r_a, v_p = 8 × (20/5) = 32 km/s.",
+        "hi": "कोणीय संवेग संरक्षण v_p r_p = v_a r_a से v_p = 32 km/s।"
+      },
+      "steps": {
+        "en": [
+          "By angular momentum conservation v_p r_p = v_a r_a, v_p = 8 × (20/5) = 32 km/s."
+        ],
+        "hi": [
+          "कोणीय संवेग संरक्षण v_p r_p = v_a r_a से v_p = 32 km/s।"
+        ]
+      }
+    },
+    "physics-gravitation_Q156": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "By energy conservation ½v² = GM(1/R − 3/(4R)) = GM/(4R) = v_e²/8 ⇒ wait: ½v² = GM(1/R − 1/(4R/3)) = GM/(4R) = ¼(½v_e²), so v = v_e/2 = 17 km/s.",
+        "hi": "ऊर्जा संरक्षण से v² = v_e²/4, अतः टकराने की चाल v = v_e/2 = 17 km/s।"
+      },
+      "steps": {
+        "en": [
+          "By energy conservation ½v² = GM(1/R − 3/(4R)) = GM/(4R) = v_e²/8 ⇒ wait: ½v² = GM(1/R − 1/(4R/3)) = GM/(4R) = ¼(½v_e²), so v = v_e/2 = 17 km/s."
+        ],
+        "hi": [
+          "ऊर्जा संरक्षण से v² = v_e²/4, अतः टकराने की चाल v = v_e/2 = 17 km/s।"
+        ]
+      }
+    },
+    "physics-gravitation_Q157": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "At height h = 1R, g' = g/(1 + 1)² = g/4, so weight = 100/4 = 25 N.",
+        "hi": "h = 1R पर g' = g/4, अतः भार = 25 N।"
+      },
+      "steps": {
+        "en": [
+          "At height h = 1R, g' = g/(1 + 1)² = g/4, so weight = 100/4 = 25 N."
+        ],
+        "hi": [
+          "h = 1R पर g' = g/4, अतः भार = 25 N।"
+        ]
+      }
+    },
+    "physics-gravitation_Q158": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Inside Earth, g_d = g(1 − d/R) = g(1 − 1/4), so W_d = 160 × (3/4) = 120 N.",
+        "hi": "गहराई पर g_d = g(1 − 1/4), अतः भार = 120 N।"
+      },
+      "steps": {
+        "en": [
+          "Inside Earth, g_d = g(1 − d/R) = g(1 − 1/4), so W_d = 160 × (3/4) = 120 N."
+        ],
+        "hi": [
+          "गहराई पर g_d = g(1 − 1/4), अतः भार = 120 N।"
+        ]
+      }
+    },
+    "physics-gravitation_Q159": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "By Kepler's third law T² ∝ r³, T₂ = 5 × (4)^(3/2) = 5 × 8 = 40 years.",
+        "hi": "केप्लर के तृतीय नियम T² ∝ r³ से T₂ = 40 वर्ष।"
+      },
+      "steps": {
+        "en": [
+          "By Kepler's third law T² ∝ r³, T₂ = 5 × (4)^(3/2) = 5 × 8 = 40 years."
+        ],
+        "hi": [
+          "केप्लर के तृतीय नियम T² ∝ r³ से T₂ = 40 वर्ष।"
+        ]
+      }
+    },
+    "physics-gravitation_Q160": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Since M ∝ ρR³, v_e = √(2GM/R) ∝ R√ρ. Thus v_e becomes 4 × 13 = 52 km/s.",
+        "hi": "समान घनत्व पर v_e ∝ R होने से पलायन वेग 4 × 13 = 52 km/s हो जाता है।"
+      },
+      "steps": {
+        "en": [
+          "Since M ∝ ρR³, v_e = √(2GM/R) ∝ R√ρ. Thus v_e becomes 4 × 13 = 52 km/s."
+        ],
+        "hi": [
+          "समान घनत्व पर v_e ∝ R होने से पलायन वेग 4 × 13 = 52 km/s हो जाता है।"
+        ]
+      }
+    },
+    "physics-gravitation_Q161": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "In circular orbit total energy E = −K = −300 MJ, so supplying +300 MJ brings E to 0 (escape).",
+        "hi": "वृत्ताकार कक्षा में कुल ऊर्जा E = −K = −300 MJ होती है, अतः पलायन हेतु +300 MJ ऊर्जा आवश्यक है।"
+      },
+      "steps": {
+        "en": [
+          "In circular orbit total energy E = −K = −300 MJ, so supplying +300 MJ brings E to 0 (escape)."
+        ],
+        "hi": [
+          "वृत्ताकार कक्षा में कुल ऊर्जा E = −K = −300 MJ होती है, अतः पलायन हेतु +300 MJ ऊर्जा आवश्यक है।"
+        ]
+      }
+    },
+    "physics-gravitation_Q162": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "By F ∝ 1/r², increasing separation by 2× reduces force by 4× to 4 N.",
+        "hi": "F ∝ 1/r² से दूरी 2 गुना करने पर बल 4 N रह जाता है।"
+      },
+      "steps": {
+        "en": [
+          "By F ∝ 1/r², increasing separation by 2× reduces force by 4× to 4 N."
+        ],
+        "hi": [
+          "F ∝ 1/r² से दूरी 2 गुना करने पर बल 4 N रह जाता है।"
+        ]
+      }
+    },
+    "physics-gravitation_Q163": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Equating GM/x² = G(4M)/(d−x)² gives (d−x)/x = 2 ⇒ x = 18/3 = 6 m.",
+        "hi": "GM/x² = G(4M)/(d−x)² से x = 18/3 = 6 m प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Equating GM/x² = G(4M)/(d−x)² gives (d−x)/x = 2 ⇒ x = 18/3 = 6 m."
+        ],
+        "hi": [
+          "GM/x² = G(4M)/(d−x)² से x = 18/3 = 6 m प्राप्त होता है।"
+        ]
+      }
+    },
+    "physics-gravitation_Q164": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Work ΔU = mgR[1 − 1/(1+1)] = 50 × (1/2) = 25 MJ.",
+        "hi": "कार्य ΔU = mgR·n/(n+1) = 25 MJ।"
+      },
+      "steps": {
+        "en": [
+          "Work ΔU = mgR[1 − 1/(1+1)] = 50 × (1/2) = 25 MJ."
+        ],
+        "hi": [
+          "कार्य ΔU = mgR·n/(n+1) = 25 MJ।"
+        ]
+      }
+    },
+    "physics-gravitation_Q165": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Since GM/(4R²) = v²/R ⇒ v ∝ 1/√R, quadrupling separation halves orbital speed to 25 km/s.",
+        "hi": "v ∝ 1/√R होने से दूरी 4 गुना करने पर चाल आधी होकर 25 km/s रह जाती है।"
+      },
+      "steps": {
+        "en": [
+          "Since GM/(4R²) = v²/R ⇒ v ∝ 1/√R, quadrupling separation halves orbital speed to 25 km/s."
+        ],
+        "hi": [
+          "v ∝ 1/√R होने से दूरी 4 गुना करने पर चाल आधी होकर 25 km/s रह जाती है।"
+        ]
+      }
+    },
+    "physics-gravitation_Q166": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Scalar potentials add: V = −G(4M)/a − G(5M)/a = −9 GM/a.",
+        "hi": "अदिश विभव जुड़ते हैं: V = −(4 + 5)GM/a = −9 GM/a।"
+      },
+      "steps": {
+        "en": [
+          "Scalar potentials add: V = −G(4M)/a − G(5M)/a = −9 GM/a."
+        ],
+        "hi": [
+          "अदिश विभव जुड़ते हैं: V = −(4 + 5)GM/a = −9 GM/a।"
+        ]
+      }
+    },
+    "physics-gravitation_Q167": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "By angular momentum conservation v_p r_p = v_a r_a, v_p = 10 × (4/2) = 20 km/s.",
+        "hi": "कोणीय संवेग संरक्षण v_p r_p = v_a r_a से v_p = 20 km/s।"
+      },
+      "steps": {
+        "en": [
+          "By angular momentum conservation v_p r_p = v_a r_a, v_p = 10 × (4/2) = 20 km/s."
+        ],
+        "hi": [
+          "कोणीय संवेग संरक्षण v_p r_p = v_a r_a से v_p = 20 km/s।"
+        ]
+      }
+    },
+    "physics-gravitation_Q168": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "By energy conservation ½v² = GM(1/R − 3/(4R)) = GM/(4R) = v_e²/8 ⇒ wait: ½v² = GM(1/R − 1/(4R/3)) = GM/(4R) = ¼(½v_e²), so v = v_e/2 = 18 km/s.",
+        "hi": "ऊर्जा संरक्षण से v² = v_e²/4, अतः टकराने की चाल v = v_e/2 = 18 km/s।"
+      },
+      "steps": {
+        "en": [
+          "By energy conservation ½v² = GM(1/R − 3/(4R)) = GM/(4R) = v_e²/8 ⇒ wait: ½v² = GM(1/R − 1/(4R/3)) = GM/(4R) = ¼(½v_e²), so v = v_e/2 = 18 km/s."
+        ],
+        "hi": [
+          "ऊर्जा संरक्षण से v² = v_e²/4, अतः टकराने की चाल v = v_e/2 = 18 km/s।"
+        ]
+      }
+    },
+    "physics-gravitation_Q169": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "At height h = 2R, g' = g/(1 + 2)² = g/9, so weight = 225/9 = 25 N.",
+        "hi": "h = 2R पर g' = g/9, अतः भार = 25 N।"
+      },
+      "steps": {
+        "en": [
+          "At height h = 2R, g' = g/(1 + 2)² = g/9, so weight = 225/9 = 25 N."
+        ],
+        "hi": [
+          "h = 2R पर g' = g/9, अतः भार = 25 N।"
+        ]
+      }
+    },
+    "physics-gravitation_Q170": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Inside Earth, g_d = g(1 − d/R) = g(1 − 1/5), so W_d = 200 × (4/5) = 160 N.",
+        "hi": "गहराई पर g_d = g(1 − 1/5), अतः भार = 160 N।"
+      },
+      "steps": {
+        "en": [
+          "Inside Earth, g_d = g(1 − d/R) = g(1 − 1/5), so W_d = 200 × (4/5) = 160 N."
+        ],
+        "hi": [
+          "गहराई पर g_d = g(1 − 1/5), अतः भार = 160 N।"
+        ]
+      }
+    },
+    "physics-gravitation_Q171": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "By Kepler's third law T² ∝ r³, T₂ = 5 × (9)^(3/2) = 5 × 27 = 135 years.",
+        "hi": "केप्लर के तृतीय नियम T² ∝ r³ से T₂ = 135 वर्ष।"
+      },
+      "steps": {
+        "en": [
+          "By Kepler's third law T² ∝ r³, T₂ = 5 × (9)^(3/2) = 5 × 27 = 135 years."
+        ],
+        "hi": [
+          "केप्लर के तृतीय नियम T² ∝ r³ से T₂ = 135 वर्ष।"
+        ]
+      }
+    },
+    "physics-gravitation_Q172": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Since M ∝ ρR³, v_e = √(2GM/R) ∝ R√ρ. Thus v_e becomes 5 × 13 = 65 km/s.",
+        "hi": "समान घनत्व पर v_e ∝ R होने से पलायन वेग 5 × 13 = 65 km/s हो जाता है।"
+      },
+      "steps": {
+        "en": [
+          "Since M ∝ ρR³, v_e = √(2GM/R) ∝ R√ρ. Thus v_e becomes 5 × 13 = 65 km/s."
+        ],
+        "hi": [
+          "समान घनत्व पर v_e ∝ R होने से पलायन वेग 5 × 13 = 65 km/s हो जाता है।"
+        ]
+      }
+    },
+    "physics-gravitation_Q173": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "In circular orbit total energy E = −K = −400 MJ, so supplying +400 MJ brings E to 0 (escape).",
+        "hi": "वृत्ताकार कक्षा में कुल ऊर्जा E = −K = −400 MJ होती है, अतः पलायन हेतु +400 MJ ऊर्जा आवश्यक है।"
+      },
+      "steps": {
+        "en": [
+          "In circular orbit total energy E = −K = −400 MJ, so supplying +400 MJ brings E to 0 (escape)."
+        ],
+        "hi": [
+          "वृत्ताकार कक्षा में कुल ऊर्जा E = −K = −400 MJ होती है, अतः पलायन हेतु +400 MJ ऊर्जा आवश्यक है।"
+        ]
+      }
+    },
+    "physics-gravitation_Q174": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "By F ∝ 1/r², increasing separation by 2× reduces force by 4× to 8 N.",
+        "hi": "F ∝ 1/r² से दूरी 2 गुना करने पर बल 8 N रह जाता है।"
+      },
+      "steps": {
+        "en": [
+          "By F ∝ 1/r², increasing separation by 2× reduces force by 4× to 8 N."
+        ],
+        "hi": [
+          "F ∝ 1/r² से दूरी 2 गुना करने पर बल 8 N रह जाता है।"
+        ]
+      }
+    },
+    "physics-gravitation_Q175": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Equating GM/x² = G(9M)/(d−x)² gives (d−x)/x = 3 ⇒ x = 24/4 = 6 m.",
+        "hi": "GM/x² = G(9M)/(d−x)² से x = 24/4 = 6 m प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Equating GM/x² = G(9M)/(d−x)² gives (d−x)/x = 3 ⇒ x = 24/4 = 6 m."
+        ],
+        "hi": [
+          "GM/x² = G(9M)/(d−x)² से x = 24/4 = 6 m प्राप्त होता है।"
+        ]
+      }
+    },
+    "physics-gravitation_Q176": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Work ΔU = mgR[1 − 1/(1+2)] = 75 × (2/3) = 50 MJ.",
+        "hi": "कार्य ΔU = mgR·n/(n+1) = 50 MJ।"
+      },
+      "steps": {
+        "en": [
+          "Work ΔU = mgR[1 − 1/(1+2)] = 75 × (2/3) = 50 MJ."
+        ],
+        "hi": [
+          "कार्य ΔU = mgR·n/(n+1) = 50 MJ।"
+        ]
+      }
+    },
+    "physics-gravitation_Q177": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Since GM/(4R²) = v²/R ⇒ v ∝ 1/√R, quadrupling separation halves orbital speed to 30 km/s.",
+        "hi": "v ∝ 1/√R होने से दूरी 4 गुना करने पर चाल आधी होकर 30 km/s रह जाती है।"
+      },
+      "steps": {
+        "en": [
+          "Since GM/(4R²) = v²/R ⇒ v ∝ 1/√R, quadrupling separation halves orbital speed to 30 km/s."
+        ],
+        "hi": [
+          "v ∝ 1/√R होने से दूरी 4 गुना करने पर चाल आधी होकर 30 km/s रह जाती है।"
+        ]
+      }
+    },
+    "physics-gravitation_Q178": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Scalar potentials add: V = −G(5M)/a − G(5M)/a = −10 GM/a.",
+        "hi": "अदिश विभव जुड़ते हैं: V = −(5 + 5)GM/a = −10 GM/a।"
+      },
+      "steps": {
+        "en": [
+          "Scalar potentials add: V = −G(5M)/a − G(5M)/a = −10 GM/a."
+        ],
+        "hi": [
+          "अदिश विभव जुड़ते हैं: V = −(5 + 5)GM/a = −10 GM/a।"
+        ]
+      }
+    },
+    "physics-gravitation_Q179": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "By angular momentum conservation v_p r_p = v_a r_a, v_p = 12 × (6/3) = 24 km/s.",
+        "hi": "कोणीय संवेग संरक्षण v_p r_p = v_a r_a से v_p = 24 km/s।"
+      },
+      "steps": {
+        "en": [
+          "By angular momentum conservation v_p r_p = v_a r_a, v_p = 12 × (6/3) = 24 km/s."
+        ],
+        "hi": [
+          "कोणीय संवेग संरक्षण v_p r_p = v_a r_a से v_p = 24 km/s।"
+        ]
+      }
+    },
+    "physics-gravitation_Q180": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "By energy conservation ½v² = GM(1/R − 3/(4R)) = GM/(4R) = v_e²/8 ⇒ wait: ½v² = GM(1/R − 1/(4R/3)) = GM/(4R) = ¼(½v_e²), so v = v_e/2 = 19 km/s.",
+        "hi": "ऊर्जा संरक्षण से v² = v_e²/4, अतः टकराने की चाल v = v_e/2 = 19 km/s।"
+      },
+      "steps": {
+        "en": [
+          "By energy conservation ½v² = GM(1/R − 3/(4R)) = GM/(4R) = v_e²/8 ⇒ wait: ½v² = GM(1/R − 1/(4R/3)) = GM/(4R) = ¼(½v_e²), so v = v_e/2 = 19 km/s."
+        ],
+        "hi": [
+          "ऊर्जा संरक्षण से v² = v_e²/4, अतः टकराने की चाल v = v_e/2 = 19 km/s।"
+        ]
+      }
+    },
+    "physics-gravitation_Q181": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "At height h = 3R, g' = g/(1 + 3)² = g/16, so weight = 400/16 = 25 N.",
+        "hi": "h = 3R पर g' = g/16, अतः भार = 25 N।"
+      },
+      "steps": {
+        "en": [
+          "At height h = 3R, g' = g/(1 + 3)² = g/16, so weight = 400/16 = 25 N."
+        ],
+        "hi": [
+          "h = 3R पर g' = g/16, अतः भार = 25 N।"
+        ]
+      }
+    },
+    "physics-gravitation_Q182": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Inside Earth, g_d = g(1 − d/R) = g(1 − 1/6), so W_d = 240 × (5/6) = 200 N.",
+        "hi": "गहराई पर g_d = g(1 − 1/6), अतः भार = 200 N।"
+      },
+      "steps": {
+        "en": [
+          "Inside Earth, g_d = g(1 − d/R) = g(1 − 1/6), so W_d = 240 × (5/6) = 200 N."
+        ],
+        "hi": [
+          "गहराई पर g_d = g(1 − 1/6), अतः भार = 200 N।"
+        ]
+      }
+    },
+    "physics-gravitation_Q183": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "By Kepler's third law T² ∝ r³, T₂ = 5 × (16)^(3/2) = 5 × 64 = 320 years.",
+        "hi": "केप्लर के तृतीय नियम T² ∝ r³ से T₂ = 320 वर्ष।"
+      },
+      "steps": {
+        "en": [
+          "By Kepler's third law T² ∝ r³, T₂ = 5 × (16)^(3/2) = 5 × 64 = 320 years."
+        ],
+        "hi": [
+          "केप्लर के तृतीय नियम T² ∝ r³ से T₂ = 320 वर्ष।"
+        ]
+      }
+    },
+    "physics-gravitation_Q184": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Since M ∝ ρR³, v_e = √(2GM/R) ∝ R√ρ. Thus v_e becomes 6 × 13 = 78 km/s.",
+        "hi": "समान घनत्व पर v_e ∝ R होने से पलायन वेग 6 × 13 = 78 km/s हो जाता है।"
+      },
+      "steps": {
+        "en": [
+          "Since M ∝ ρR³, v_e = √(2GM/R) ∝ R√ρ. Thus v_e becomes 6 × 13 = 78 km/s."
+        ],
+        "hi": [
+          "समान घनत्व पर v_e ∝ R होने से पलायन वेग 6 × 13 = 78 km/s हो जाता है।"
+        ]
+      }
+    },
+    "physics-gravitation_Q185": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "In circular orbit total energy E = −K = −500 MJ, so supplying +500 MJ brings E to 0 (escape).",
+        "hi": "वृत्ताकार कक्षा में कुल ऊर्जा E = −K = −500 MJ होती है, अतः पलायन हेतु +500 MJ ऊर्जा आवश्यक है।"
+      },
+      "steps": {
+        "en": [
+          "In circular orbit total energy E = −K = −500 MJ, so supplying +500 MJ brings E to 0 (escape)."
+        ],
+        "hi": [
+          "वृत्ताकार कक्षा में कुल ऊर्जा E = −K = −500 MJ होती है, अतः पलायन हेतु +500 MJ ऊर्जा आवश्यक है।"
+        ]
+      }
+    },
+    "physics-gravitation_Q186": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "By F ∝ 1/r², increasing separation by 2× reduces force by 4× to 12 N.",
+        "hi": "F ∝ 1/r² से दूरी 2 गुना करने पर बल 12 N रह जाता है।"
+      },
+      "steps": {
+        "en": [
+          "By F ∝ 1/r², increasing separation by 2× reduces force by 4× to 12 N."
+        ],
+        "hi": [
+          "F ∝ 1/r² से दूरी 2 गुना करने पर बल 12 N रह जाता है।"
+        ]
+      }
+    },
+    "physics-gravitation_Q187": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Equating GM/x² = G(16M)/(d−x)² gives (d−x)/x = 4 ⇒ x = 30/5 = 6 m.",
+        "hi": "GM/x² = G(16M)/(d−x)² से x = 30/5 = 6 m प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Equating GM/x² = G(16M)/(d−x)² gives (d−x)/x = 4 ⇒ x = 30/5 = 6 m."
+        ],
+        "hi": [
+          "GM/x² = G(16M)/(d−x)² से x = 30/5 = 6 m प्राप्त होता है।"
+        ]
+      }
+    },
+    "physics-gravitation_Q188": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Work ΔU = mgR[1 − 1/(1+3)] = 100 × (3/4) = 75 MJ.",
+        "hi": "कार्य ΔU = mgR·n/(n+1) = 75 MJ।"
+      },
+      "steps": {
+        "en": [
+          "Work ΔU = mgR[1 − 1/(1+3)] = 100 × (3/4) = 75 MJ."
+        ],
+        "hi": [
+          "कार्य ΔU = mgR·n/(n+1) = 75 MJ।"
+        ]
+      }
+    },
+    "physics-gravitation_Q189": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Since GM/(4R²) = v²/R ⇒ v ∝ 1/√R, quadrupling separation halves orbital speed to 35 km/s.",
+        "hi": "v ∝ 1/√R होने से दूरी 4 गुना करने पर चाल आधी होकर 35 km/s रह जाती है।"
+      },
+      "steps": {
+        "en": [
+          "Since GM/(4R²) = v²/R ⇒ v ∝ 1/√R, quadrupling separation halves orbital speed to 35 km/s."
+        ],
+        "hi": [
+          "v ∝ 1/√R होने से दूरी 4 गुना करने पर चाल आधी होकर 35 km/s रह जाती है।"
+        ]
+      }
+    },
+    "physics-gravitation_Q190": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Scalar potentials add: V = −G(6M)/a − G(5M)/a = −11 GM/a.",
+        "hi": "अदिश विभव जुड़ते हैं: V = −(6 + 5)GM/a = −11 GM/a।"
+      },
+      "steps": {
+        "en": [
+          "Scalar potentials add: V = −G(6M)/a − G(5M)/a = −11 GM/a."
+        ],
+        "hi": [
+          "अदिश विभव जुड़ते हैं: V = −(6 + 5)GM/a = −11 GM/a।"
+        ]
+      }
+    },
+    "physics-gravitation_Q191": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "By angular momentum conservation v_p r_p = v_a r_a, v_p = 14 × (8/4) = 28 km/s.",
+        "hi": "कोणीय संवेग संरक्षण v_p r_p = v_a r_a से v_p = 28 km/s।"
+      },
+      "steps": {
+        "en": [
+          "By angular momentum conservation v_p r_p = v_a r_a, v_p = 14 × (8/4) = 28 km/s."
+        ],
+        "hi": [
+          "कोणीय संवेग संरक्षण v_p r_p = v_a r_a से v_p = 28 km/s।"
+        ]
+      }
+    },
+    "physics-gravitation_Q192": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "By energy conservation ½v² = GM(1/R − 3/(4R)) = GM/(4R) = v_e²/8 ⇒ wait: ½v² = GM(1/R − 1/(4R/3)) = GM/(4R) = ¼(½v_e²), so v = v_e/2 = 20 km/s.",
+        "hi": "ऊर्जा संरक्षण से v² = v_e²/4, अतः टकराने की चाल v = v_e/2 = 20 km/s।"
+      },
+      "steps": {
+        "en": [
+          "By energy conservation ½v² = GM(1/R − 3/(4R)) = GM/(4R) = v_e²/8 ⇒ wait: ½v² = GM(1/R − 1/(4R/3)) = GM/(4R) = ¼(½v_e²), so v = v_e/2 = 20 km/s."
+        ],
+        "hi": [
+          "ऊर्जा संरक्षण से v² = v_e²/4, अतः टकराने की चाल v = v_e/2 = 20 km/s।"
+        ]
+      }
+    },
+    "physics-gravitation_Q193": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "At height h = 4R, g' = g/(1 + 4)² = g/25, so weight = 625/25 = 25 N.",
+        "hi": "h = 4R पर g' = g/25, अतः भार = 25 N।"
+      },
+      "steps": {
+        "en": [
+          "At height h = 4R, g' = g/(1 + 4)² = g/25, so weight = 625/25 = 25 N."
+        ],
+        "hi": [
+          "h = 4R पर g' = g/25, अतः भार = 25 N।"
+        ]
+      }
+    },
+    "physics-gravitation_Q194": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Inside Earth, g_d = g(1 − d/R) = g(1 − 1/2), so W_d = 100 × (1/2) = 50 N.",
+        "hi": "गहराई पर g_d = g(1 − 1/2), अतः भार = 50 N।"
+      },
+      "steps": {
+        "en": [
+          "Inside Earth, g_d = g(1 − d/R) = g(1 − 1/2), so W_d = 100 × (1/2) = 50 N."
+        ],
+        "hi": [
+          "गहराई पर g_d = g(1 − 1/2), अतः भार = 50 N।"
+        ]
+      }
+    },
+    "physics-gravitation_Q195": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "By Kepler's third law T² ∝ r³, T₂ = 6 × (4)^(3/2) = 6 × 8 = 48 years.",
+        "hi": "केप्लर के तृतीय नियम T² ∝ r³ से T₂ = 48 वर्ष।"
+      },
+      "steps": {
+        "en": [
+          "By Kepler's third law T² ∝ r³, T₂ = 6 × (4)^(3/2) = 6 × 8 = 48 years."
+        ],
+        "hi": [
+          "केप्लर के तृतीय नियम T² ∝ r³ से T₂ = 48 वर्ष।"
+        ]
+      }
+    },
+    "physics-gravitation_Q196": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Since M ∝ ρR³, v_e = √(2GM/R) ∝ R√ρ. Thus v_e becomes 2 × 14 = 28 km/s.",
+        "hi": "समान घनत्व पर v_e ∝ R होने से पलायन वेग 2 × 14 = 28 km/s हो जाता है।"
+      },
+      "steps": {
+        "en": [
+          "Since M ∝ ρR³, v_e = √(2GM/R) ∝ R√ρ. Thus v_e becomes 2 × 14 = 28 km/s."
+        ],
+        "hi": [
+          "समान घनत्व पर v_e ∝ R होने से पलायन वेग 2 × 14 = 28 km/s हो जाता है।"
+        ]
+      }
+    },
+    "physics-gravitation_Q197": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "In circular orbit total energy E = −K = −600 MJ, so supplying +600 MJ brings E to 0 (escape).",
+        "hi": "वृत्ताकार कक्षा में कुल ऊर्जा E = −K = −600 MJ होती है, अतः पलायन हेतु +600 MJ ऊर्जा आवश्यक है।"
+      },
+      "steps": {
+        "en": [
+          "In circular orbit total energy E = −K = −600 MJ, so supplying +600 MJ brings E to 0 (escape)."
+        ],
+        "hi": [
+          "वृत्ताकार कक्षा में कुल ऊर्जा E = −K = −600 MJ होती है, अतः पलायन हेतु +600 MJ ऊर्जा आवश्यक है।"
+        ]
+      }
+    },
+    "physics-gravitation_Q198": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "By F ∝ 1/r², increasing separation by 2× reduces force by 4× to 16 N.",
+        "hi": "F ∝ 1/r² से दूरी 2 गुना करने पर बल 16 N रह जाता है।"
+      },
+      "steps": {
+        "en": [
+          "By F ∝ 1/r², increasing separation by 2× reduces force by 4× to 16 N."
+        ],
+        "hi": [
+          "F ∝ 1/r² से दूरी 2 गुना करने पर बल 16 N रह जाता है।"
+        ]
+      }
+    },
+    "physics-gravitation_Q199": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Equating GM/x² = G(25M)/(d−x)² gives (d−x)/x = 5 ⇒ x = 36/6 = 6 m.",
+        "hi": "GM/x² = G(25M)/(d−x)² से x = 36/6 = 6 m प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Equating GM/x² = G(25M)/(d−x)² gives (d−x)/x = 5 ⇒ x = 36/6 = 6 m."
+        ],
+        "hi": [
+          "GM/x² = G(25M)/(d−x)² से x = 36/6 = 6 m प्राप्त होता है।"
+        ]
+      }
+    },
+    "physics-gravitation_Q200": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Work ΔU = mgR[1 − 1/(1+4)] = 125 × (4/5) = 100 MJ.",
+        "hi": "कार्य ΔU = mgR·n/(n+1) = 100 MJ।"
+      },
+      "steps": {
+        "en": [
+          "Work ΔU = mgR[1 − 1/(1+4)] = 125 × (4/5) = 100 MJ."
+        ],
+        "hi": [
+          "कार्य ΔU = mgR·n/(n+1) = 100 MJ।"
+        ]
+      }
+    },
+    "physics-gravitation_Q201": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Since GM/(4R²) = v²/R ⇒ v ∝ 1/√R, quadrupling separation halves orbital speed to 40 km/s.",
+        "hi": "v ∝ 1/√R होने से दूरी 4 गुना करने पर चाल आधी होकर 40 km/s रह जाती है।"
+      },
+      "steps": {
+        "en": [
+          "Since GM/(4R²) = v²/R ⇒ v ∝ 1/√R, quadrupling separation halves orbital speed to 40 km/s."
+        ],
+        "hi": [
+          "v ∝ 1/√R होने से दूरी 4 गुना करने पर चाल आधी होकर 40 km/s रह जाती है।"
+        ]
+      }
+    },
+    "physics-gravitation_Q202": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Scalar potentials add: V = −G(2M)/a − G(6M)/a = −8 GM/a.",
+        "hi": "अदिश विभव जुड़ते हैं: V = −(2 + 6)GM/a = −8 GM/a।"
+      },
+      "steps": {
+        "en": [
+          "Scalar potentials add: V = −G(2M)/a − G(6M)/a = −8 GM/a."
+        ],
+        "hi": [
+          "अदिश विभव जुड़ते हैं: V = −(2 + 6)GM/a = −8 GM/a।"
+        ]
+      }
+    },
+    "physics-gravitation_Q203": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "By angular momentum conservation v_p r_p = v_a r_a, v_p = 6 × (10/5) = 12 km/s.",
+        "hi": "कोणीय संवेग संरक्षण v_p r_p = v_a r_a से v_p = 12 km/s।"
+      },
+      "steps": {
+        "en": [
+          "By angular momentum conservation v_p r_p = v_a r_a, v_p = 6 × (10/5) = 12 km/s."
+        ],
+        "hi": [
+          "कोणीय संवेग संरक्षण v_p r_p = v_a r_a से v_p = 12 km/s।"
+        ]
+      }
+    },
+    "physics-gravitation_Q204": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "By energy conservation ½v² = GM(1/R − 3/(4R)) = GM/(4R) = v_e²/8 ⇒ wait: ½v² = GM(1/R − 1/(4R/3)) = GM/(4R) = ¼(½v_e²), so v = v_e/2 = 21 km/s.",
+        "hi": "ऊर्जा संरक्षण से v² = v_e²/4, अतः टकराने की चाल v = v_e/2 = 21 km/s।"
+      },
+      "steps": {
+        "en": [
+          "By energy conservation ½v² = GM(1/R − 3/(4R)) = GM/(4R) = v_e²/8 ⇒ wait: ½v² = GM(1/R − 1/(4R/3)) = GM/(4R) = ¼(½v_e²), so v = v_e/2 = 21 km/s."
+        ],
+        "hi": [
+          "ऊर्जा संरक्षण से v² = v_e²/4, अतः टकराने की चाल v = v_e/2 = 21 km/s।"
+        ]
+      }
+    },
+    "physics-gravitation_Q205": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "At height h = 1R, g' = g/(1 + 1)² = g/4, so weight = 120/4 = 30 N.",
+        "hi": "h = 1R पर g' = g/4, अतः भार = 30 N।"
+      },
+      "steps": {
+        "en": [
+          "At height h = 1R, g' = g/(1 + 1)² = g/4, so weight = 120/4 = 30 N."
+        ],
+        "hi": [
+          "h = 1R पर g' = g/4, अतः भार = 30 N।"
+        ]
+      }
+    },
+    "physics-gravitation_Q206": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Inside Earth, g_d = g(1 − d/R) = g(1 − 1/3), so W_d = 150 × (2/3) = 100 N.",
+        "hi": "गहराई पर g_d = g(1 − 1/3), अतः भार = 100 N।"
+      },
+      "steps": {
+        "en": [
+          "Inside Earth, g_d = g(1 − d/R) = g(1 − 1/3), so W_d = 150 × (2/3) = 100 N."
+        ],
+        "hi": [
+          "गहराई पर g_d = g(1 − 1/3), अतः भार = 100 N।"
+        ]
+      }
+    },
+    "physics-gravitation_Q207": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "By Kepler's third law T² ∝ r³, T₂ = 6 × (9)^(3/2) = 6 × 27 = 162 years.",
+        "hi": "केप्लर के तृतीय नियम T² ∝ r³ से T₂ = 162 वर्ष।"
+      },
+      "steps": {
+        "en": [
+          "By Kepler's third law T² ∝ r³, T₂ = 6 × (9)^(3/2) = 6 × 27 = 162 years."
+        ],
+        "hi": [
+          "केप्लर के तृतीय नियम T² ∝ r³ से T₂ = 162 वर्ष।"
+        ]
+      }
+    },
+    "physics-gravitation_Q208": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Since M ∝ ρR³, v_e = √(2GM/R) ∝ R√ρ. Thus v_e becomes 3 × 14 = 42 km/s.",
+        "hi": "समान घनत्व पर v_e ∝ R होने से पलायन वेग 3 × 14 = 42 km/s हो जाता है।"
+      },
+      "steps": {
+        "en": [
+          "Since M ∝ ρR³, v_e = √(2GM/R) ∝ R√ρ. Thus v_e becomes 3 × 14 = 42 km/s."
+        ],
+        "hi": [
+          "समान घनत्व पर v_e ∝ R होने से पलायन वेग 3 × 14 = 42 km/s हो जाता है।"
+        ]
+      }
+    },
+    "physics-gravitation_Q209": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "In circular orbit total energy E = −K = −700 MJ, so supplying +700 MJ brings E to 0 (escape).",
+        "hi": "वृत्ताकार कक्षा में कुल ऊर्जा E = −K = −700 MJ होती है, अतः पलायन हेतु +700 MJ ऊर्जा आवश्यक है।"
+      },
+      "steps": {
+        "en": [
+          "In circular orbit total energy E = −K = −700 MJ, so supplying +700 MJ brings E to 0 (escape)."
+        ],
+        "hi": [
+          "वृत्ताकार कक्षा में कुल ऊर्जा E = −K = −700 MJ होती है, अतः पलायन हेतु +700 MJ ऊर्जा आवश्यक है।"
+        ]
+      }
+    },
+    "physics-gravitation_Q210": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "By F ∝ 1/r², increasing separation by 2× reduces force by 4× to 20 N.",
+        "hi": "F ∝ 1/r² से दूरी 2 गुना करने पर बल 20 N रह जाता है।"
+      },
+      "steps": {
+        "en": [
+          "By F ∝ 1/r², increasing separation by 2× reduces force by 4× to 20 N."
+        ],
+        "hi": [
+          "F ∝ 1/r² से दूरी 2 गुना करने पर बल 20 N रह जाता है।"
+        ]
+      }
+    },
+    "physics-gravitation_Q211": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Equating GM/x² = G(4M)/(d−x)² gives (d−x)/x = 2 ⇒ x = 21/3 = 7 m.",
+        "hi": "GM/x² = G(4M)/(d−x)² से x = 21/3 = 7 m प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Equating GM/x² = G(4M)/(d−x)² gives (d−x)/x = 2 ⇒ x = 21/3 = 7 m."
+        ],
+        "hi": [
+          "GM/x² = G(4M)/(d−x)² से x = 21/3 = 7 m प्राप्त होता है।"
+        ]
+      }
+    },
+    "physics-gravitation_Q212": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Work ΔU = mgR[1 − 1/(1+1)] = 60 × (1/2) = 30 MJ.",
+        "hi": "कार्य ΔU = mgR·n/(n+1) = 30 MJ।"
+      },
+      "steps": {
+        "en": [
+          "Work ΔU = mgR[1 − 1/(1+1)] = 60 × (1/2) = 30 MJ."
+        ],
+        "hi": [
+          "कार्य ΔU = mgR·n/(n+1) = 30 MJ।"
+        ]
+      }
+    },
+    "physics-gravitation_Q213": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Near the surface, orbital speed v₀ = √(GM/R) and escape speed v_e = √(2GM/R) = √2 · v₀.",
+        "hi": "सतह के निकट कक्षीय चाल v₀ = √(GM/R) तथा पलायन वेग v_e = √(2GM/R) = √2 · v₀ होता है।"
+      },
+      "steps": {
+        "en": [
+          "Near the surface, orbital speed v₀ = √(GM/R) and escape speed v_e = √(2GM/R) = √2 · v₀."
+        ],
+        "hi": [
+          "सतह के निकट कक्षीय चाल v₀ = √(GM/R) तथा पलायन वेग v_e = √(2GM/R) = √2 · v₀ होता है।"
+        ]
+      }
+    },
+    "physics-gravitation_Q214": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Scalar potentials add: V = −G(3M)/a − G(6M)/a = −9 GM/a.",
+        "hi": "अदिश विभव जुड़ते हैं: V = −(3 + 6)GM/a = −9 GM/a।"
+      },
+      "steps": {
+        "en": [
+          "Scalar potentials add: V = −G(3M)/a − G(6M)/a = −9 GM/a."
+        ],
+        "hi": [
+          "अदिश विभव जुड़ते हैं: V = −(3 + 6)GM/a = −9 GM/a।"
+        ]
+      }
+    },
+    "physics-gravitation_Q215": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "By angular momentum conservation v_p r_p = v_a r_a, v_p = 8 × (6/2) = 24 km/s.",
+        "hi": "कोणीय संवेग संरक्षण v_p r_p = v_a r_a से v_p = 24 km/s।"
+      },
+      "steps": {
+        "en": [
+          "By angular momentum conservation v_p r_p = v_a r_a, v_p = 8 × (6/2) = 24 km/s."
+        ],
+        "hi": [
+          "कोणीय संवेग संरक्षण v_p r_p = v_a r_a से v_p = 24 km/s।"
+        ]
+      }
+    },
+    "physics-gravitation_Q216": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "By energy conservation ½v² = GM(1/R − 3/(4R)) = GM/(4R) = v_e²/8 ⇒ wait: ½v² = GM(1/R − 1/(4R/3)) = GM/(4R) = ¼(½v_e²), so v = v_e/2 = 22 km/s.",
+        "hi": "ऊर्जा संरक्षण से v² = v_e²/4, अतः टकराने की चाल v = v_e/2 = 22 km/s।"
+      },
+      "steps": {
+        "en": [
+          "By energy conservation ½v² = GM(1/R − 3/(4R)) = GM/(4R) = v_e²/8 ⇒ wait: ½v² = GM(1/R − 1/(4R/3)) = GM/(4R) = ¼(½v_e²), so v = v_e/2 = 22 km/s."
+        ],
+        "hi": [
+          "ऊर्जा संरक्षण से v² = v_e²/4, अतः टकराने की चाल v = v_e/2 = 22 km/s।"
+        ]
+      }
+    },
+    "physics-gravitation_Q217": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "At height h = 2R, g' = g/(1 + 2)² = g/9, so weight = 270/9 = 30 N.",
+        "hi": "h = 2R पर g' = g/9, अतः भार = 30 N।"
+      },
+      "steps": {
+        "en": [
+          "At height h = 2R, g' = g/(1 + 2)² = g/9, so weight = 270/9 = 30 N."
+        ],
+        "hi": [
+          "h = 2R पर g' = g/9, अतः भार = 30 N।"
+        ]
+      }
+    },
+    "physics-gravitation_Q218": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Inside Earth, g_d = g(1 − d/R) = g(1 − 1/4), so W_d = 200 × (3/4) = 150 N.",
+        "hi": "गहराई पर g_d = g(1 − 1/4), अतः भार = 150 N।"
+      },
+      "steps": {
+        "en": [
+          "Inside Earth, g_d = g(1 − d/R) = g(1 − 1/4), so W_d = 200 × (3/4) = 150 N."
+        ],
+        "hi": [
+          "गहराई पर g_d = g(1 − 1/4), अतः भार = 150 N।"
+        ]
+      }
+    },
+    "physics-gravitation_Q219": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "By Kepler's third law T² ∝ r³, T₂ = 6 × (16)^(3/2) = 6 × 64 = 384 years.",
+        "hi": "केप्लर के तृतीय नियम T² ∝ r³ से T₂ = 384 वर्ष।"
+      },
+      "steps": {
+        "en": [
+          "By Kepler's third law T² ∝ r³, T₂ = 6 × (16)^(3/2) = 6 × 64 = 384 years."
+        ],
+        "hi": [
+          "केप्लर के तृतीय नियम T² ∝ r³ से T₂ = 384 वर्ष।"
+        ]
+      }
+    },
+    "physics-gravitation_Q220": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Since M ∝ ρR³, v_e = √(2GM/R) ∝ R√ρ. Thus v_e becomes 4 × 14 = 56 km/s.",
+        "hi": "समान घनत्व पर v_e ∝ R होने से पलायन वेग 4 × 14 = 56 km/s हो जाता है।"
+      },
+      "steps": {
+        "en": [
+          "Since M ∝ ρR³, v_e = √(2GM/R) ∝ R√ρ. Thus v_e becomes 4 × 14 = 56 km/s."
+        ],
+        "hi": [
+          "समान घनत्व पर v_e ∝ R होने से पलायन वेग 4 × 14 = 56 km/s हो जाता है।"
+        ]
+      }
+    },
+    "physics-gravitation_Q221": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "In circular orbit total energy E = −K = −800 MJ, so supplying +800 MJ brings E to 0 (escape).",
+        "hi": "वृत्ताकार कक्षा में कुल ऊर्जा E = −K = −800 MJ होती है, अतः पलायन हेतु +800 MJ ऊर्जा आवश्यक है।"
+      },
+      "steps": {
+        "en": [
+          "In circular orbit total energy E = −K = −800 MJ, so supplying +800 MJ brings E to 0 (escape)."
+        ],
+        "hi": [
+          "वृत्ताकार कक्षा में कुल ऊर्जा E = −K = −800 MJ होती है, अतः पलायन हेतु +800 MJ ऊर्जा आवश्यक है।"
+        ]
+      }
+    },
+    "physics-gravitation_Q222": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "By F ∝ 1/r², increasing separation by 2× reduces force by 4× to 24 N.",
+        "hi": "F ∝ 1/r² से दूरी 2 गुना करने पर बल 24 N रह जाता है।"
+      },
+      "steps": {
+        "en": [
+          "By F ∝ 1/r², increasing separation by 2× reduces force by 4× to 24 N."
+        ],
+        "hi": [
+          "F ∝ 1/r² से दूरी 2 गुना करने पर बल 24 N रह जाता है।"
+        ]
+      }
+    },
+    "physics-gravitation_Q223": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Equating GM/x² = G(9M)/(d−x)² gives (d−x)/x = 3 ⇒ x = 28/4 = 7 m.",
+        "hi": "GM/x² = G(9M)/(d−x)² से x = 28/4 = 7 m प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Equating GM/x² = G(9M)/(d−x)² gives (d−x)/x = 3 ⇒ x = 28/4 = 7 m."
+        ],
+        "hi": [
+          "GM/x² = G(9M)/(d−x)² से x = 28/4 = 7 m प्राप्त होता है।"
+        ]
+      }
+    },
+    "physics-gravitation_Q224": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Work ΔU = mgR[1 − 1/(1+2)] = 90 × (2/3) = 60 MJ.",
+        "hi": "कार्य ΔU = mgR·n/(n+1) = 60 MJ।"
+      },
+      "steps": {
+        "en": [
+          "Work ΔU = mgR[1 − 1/(1+2)] = 90 × (2/3) = 60 MJ."
+        ],
+        "hi": [
+          "कार्य ΔU = mgR·n/(n+1) = 60 MJ।"
+        ]
+      }
+    },
+    "physics-gravitation_Q225": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Since GM/(4R²) = v²/R ⇒ v ∝ 1/√R, quadrupling separation halves orbital speed to 10 km/s.",
+        "hi": "v ∝ 1/√R होने से दूरी 4 गुना करने पर चाल आधी होकर 10 km/s रह जाती है।"
+      },
+      "steps": {
+        "en": [
+          "Since GM/(4R²) = v²/R ⇒ v ∝ 1/√R, quadrupling separation halves orbital speed to 10 km/s."
+        ],
+        "hi": [
+          "v ∝ 1/√R होने से दूरी 4 गुना करने पर चाल आधी होकर 10 km/s रह जाती है।"
+        ]
+      }
+    },
+    "physics-gravitation_Q226": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "By superposition (full sphere minus cavity sphere), g_cav = (4πGρ/3)(r⃗ − (r⃗ − a⃗)) = (4πGρ/3)a⃗ = (a/R)g₀ = g₀/2.",
+        "hi": "अध्यारोपण सिद्धांत से गुहा के भीतर क्षेत्र एकसमान तथा (a/R)g₀ = g₀/2 होता है।"
+      },
+      "steps": {
+        "en": [
+          "Superpose full sphere (+ρ) and cavity sphere (−ρ).",
+          "g_cav = (a/R)g₀ = 1/2 g₀."
+        ],
+        "hi": [
+          "पूर्ण गोले (+ρ) और गुहा गोले (−ρ) का अध्यारोपण करें।",
+          "g_cav = 1/2 g₀।"
+        ]
+      }
+    },
+    "physics-gravitation_Q227": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Specific energy ε = v²/2 − GM/R = −(2 − 5/4)GM/(2R) = −GM/(2a) ⇒ 2a = 2R/(2 − 5/4). Since r_min = R, r_max = 2a − R = 5/3R.",
+        "hi": "विशिष्ट ऊर्जा ε = −GM/(2a) से 2a = 2R/(2 − k) मिलता है। चूँकि r_min = R, अतः r_max/R = 2a/R − 1 = 5/3।"
+      },
+      "steps": {
+        "en": [
+          "Equate specific energy v²/2 − GM/R to −GM/(2a).",
+          "Use r_max + r_min = 2a with r_min = R to get r_max/R = 5/3."
+        ],
+        "hi": [
+          "विशिष्ट ऊर्जा को −GM/(2a) के बराबर करें।",
+          "r_max/R = 5/3 प्राप्त करें।"
+        ]
+      }
+    },
+    "physics-gravitation_Q228": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Scalar potentials add: V = −G(4M)/a − G(6M)/a = −10 GM/a.",
+        "hi": "अदिश विभव जुड़ते हैं: V = −(4 + 6)GM/a = −10 GM/a।"
+      },
+      "steps": {
+        "en": [
+          "Scalar potentials add: V = −G(4M)/a − G(6M)/a = −10 GM/a."
+        ],
+        "hi": [
+          "अदिश विभव जुड़ते हैं: V = −(4 + 6)GM/a = −10 GM/a।"
+        ]
+      }
+    },
+    "physics-gravitation_Q229": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "By angular momentum conservation v_p r_p = v_a r_a, v_p = 10 × (9/3) = 30 km/s.",
+        "hi": "कोणीय संवेग संरक्षण v_p r_p = v_a r_a से v_p = 30 km/s।"
+      },
+      "steps": {
+        "en": [
+          "By angular momentum conservation v_p r_p = v_a r_a, v_p = 10 × (9/3) = 30 km/s."
+        ],
+        "hi": [
+          "कोणीय संवेग संरक्षण v_p r_p = v_a r_a से v_p = 30 km/s।"
+        ]
+      }
+    },
+    "physics-gravitation_Q230": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "By energy conservation ½v² = GM(1/R − 3/(4R)) = GM/(4R) = v_e²/8 ⇒ wait: ½v² = GM(1/R − 1/(4R/3)) = GM/(4R) = ¼(½v_e²), so v = v_e/2 = 23 km/s.",
+        "hi": "ऊर्जा संरक्षण से v² = v_e²/4, अतः टकराने की चाल v = v_e/2 = 23 km/s।"
+      },
+      "steps": {
+        "en": [
+          "By energy conservation ½v² = GM(1/R − 3/(4R)) = GM/(4R) = v_e²/8 ⇒ wait: ½v² = GM(1/R − 1/(4R/3)) = GM/(4R) = ¼(½v_e²), so v = v_e/2 = 23 km/s."
+        ],
+        "hi": [
+          "ऊर्जा संरक्षण से v² = v_e²/4, अतः टकराने की चाल v = v_e/2 = 23 km/s।"
+        ]
+      }
+    },
+    "physics-gravitation_Q231": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "At height h = 3R, g' = g/(1 + 3)² = g/16, so weight = 480/16 = 30 N.",
+        "hi": "h = 3R पर g' = g/16, अतः भार = 30 N।"
+      },
+      "steps": {
+        "en": [
+          "At height h = 3R, g' = g/(1 + 3)² = g/16, so weight = 480/16 = 30 N."
+        ],
+        "hi": [
+          "h = 3R पर g' = g/16, अतः भार = 30 N।"
+        ]
+      }
+    },
+    "physics-gravitation_Q232": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Inside Earth, g_d = g(1 − d/R) = g(1 − 1/5), so W_d = 250 × (4/5) = 200 N.",
+        "hi": "गहराई पर g_d = g(1 − 1/5), अतः भार = 200 N।"
+      },
+      "steps": {
+        "en": [
+          "Inside Earth, g_d = g(1 − d/R) = g(1 − 1/5), so W_d = 250 × (4/5) = 200 N."
+        ],
+        "hi": [
+          "गहराई पर g_d = g(1 − 1/5), अतः भार = 200 N।"
+        ]
+      }
+    },
+    "physics-gravitation_Q233": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "By Kepler's third law T² ∝ r³, T₂ = 7 × (4)^(3/2) = 7 × 8 = 56 years.",
+        "hi": "केप्लर के तृतीय नियम T² ∝ r³ से T₂ = 56 वर्ष।"
+      },
+      "steps": {
+        "en": [
+          "By Kepler's third law T² ∝ r³, T₂ = 7 × (4)^(3/2) = 7 × 8 = 56 years."
+        ],
+        "hi": [
+          "केप्लर के तृतीय नियम T² ∝ r³ से T₂ = 56 वर्ष।"
+        ]
+      }
+    },
+    "physics-gravitation_Q234": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Since M ∝ ρR³, v_e = √(2GM/R) ∝ R√ρ. Thus v_e becomes 5 × 14 = 70 km/s.",
+        "hi": "समान घनत्व पर v_e ∝ R होने से पलायन वेग 5 × 14 = 70 km/s हो जाता है।"
+      },
+      "steps": {
+        "en": [
+          "Since M ∝ ρR³, v_e = √(2GM/R) ∝ R√ρ. Thus v_e becomes 5 × 14 = 70 km/s."
+        ],
+        "hi": [
+          "समान घनत्व पर v_e ∝ R होने से पलायन वेग 5 × 14 = 70 km/s हो जाता है।"
+        ]
+      }
+    },
+    "physics-gravitation_Q235": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "In circular orbit total energy E = −K = −900 MJ, so supplying +900 MJ brings E to 0 (escape).",
+        "hi": "वृत्ताकार कक्षा में कुल ऊर्जा E = −K = −900 MJ होती है, अतः पलायन हेतु +900 MJ ऊर्जा आवश्यक है।"
+      },
+      "steps": {
+        "en": [
+          "In circular orbit total energy E = −K = −900 MJ, so supplying +900 MJ brings E to 0 (escape)."
+        ],
+        "hi": [
+          "वृत्ताकार कक्षा में कुल ऊर्जा E = −K = −900 MJ होती है, अतः पलायन हेतु +900 MJ ऊर्जा आवश्यक है।"
+        ]
+      }
+    },
+    "physics-gravitation_Q236": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "By F ∝ 1/r², increasing separation by 3× reduces force by 9× to 2 N.",
+        "hi": "F ∝ 1/r² से दूरी 3 गुना करने पर बल 2 N रह जाता है।"
+      },
+      "steps": {
+        "en": [
+          "By F ∝ 1/r², increasing separation by 3× reduces force by 9× to 2 N."
+        ],
+        "hi": [
+          "F ∝ 1/r² से दूरी 3 गुना करने पर बल 2 N रह जाता है।"
+        ]
+      }
+    },
+    "physics-gravitation_Q237": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Equating GM/x² = G(16M)/(d−x)² gives (d−x)/x = 4 ⇒ x = 35/5 = 7 m.",
+        "hi": "GM/x² = G(16M)/(d−x)² से x = 35/5 = 7 m प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Equating GM/x² = G(16M)/(d−x)² gives (d−x)/x = 4 ⇒ x = 35/5 = 7 m."
+        ],
+        "hi": [
+          "GM/x² = G(16M)/(d−x)² से x = 35/5 = 7 m प्राप्त होता है।"
+        ]
+      }
+    },
+    "physics-gravitation_Q238": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Work ΔU = mgR[1 − 1/(1+3)] = 120 × (3/4) = 90 MJ.",
+        "hi": "कार्य ΔU = mgR·n/(n+1) = 90 MJ।"
+      },
+      "steps": {
+        "en": [
+          "Work ΔU = mgR[1 − 1/(1+3)] = 120 × (3/4) = 90 MJ."
+        ],
+        "hi": [
+          "कार्य ΔU = mgR·n/(n+1) = 90 MJ।"
+        ]
+      }
+    },
+    "physics-gravitation_Q239": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Since GM/(4R²) = v²/R ⇒ v ∝ 1/√R, quadrupling separation halves orbital speed to 15 km/s.",
+        "hi": "v ∝ 1/√R होने से दूरी 4 गुना करने पर चाल आधी होकर 15 km/s रह जाती है।"
+      },
+      "steps": {
+        "en": [
+          "Since GM/(4R²) = v²/R ⇒ v ∝ 1/√R, quadrupling separation halves orbital speed to 15 km/s."
+        ],
+        "hi": [
+          "v ∝ 1/√R होने से दूरी 4 गुना करने पर चाल आधी होकर 15 km/s रह जाती है।"
+        ]
+      }
+    },
+    "physics-gravitation_Q240": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Scalar potentials add: V = −G(5M)/a − G(6M)/a = −11 GM/a.",
+        "hi": "अदिश विभव जुड़ते हैं: V = −(5 + 6)GM/a = −11 GM/a।"
+      },
+      "steps": {
+        "en": [
+          "Scalar potentials add: V = −G(5M)/a − G(6M)/a = −11 GM/a."
+        ],
+        "hi": [
+          "अदिश विभव जुड़ते हैं: V = −(5 + 6)GM/a = −11 GM/a।"
+        ]
+      }
+    },
+    "physics-gravitation_Q241": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "By angular momentum conservation v_p r_p = v_a r_a, v_p = 12 × (12/4) = 36 km/s.",
+        "hi": "कोणीय संवेग संरक्षण v_p r_p = v_a r_a से v_p = 36 km/s।"
+      },
+      "steps": {
+        "en": [
+          "By angular momentum conservation v_p r_p = v_a r_a, v_p = 12 × (12/4) = 36 km/s."
+        ],
+        "hi": [
+          "कोणीय संवेग संरक्षण v_p r_p = v_a r_a से v_p = 36 km/s।"
+        ]
+      }
+    },
+    "physics-gravitation_Q242": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "By energy conservation ½v² = GM(1/R − 3/(4R)) = GM/(4R) = v_e²/8 ⇒ wait: ½v² = GM(1/R − 1/(4R/3)) = GM/(4R) = ¼(½v_e²), so v = v_e/2 = 24 km/s.",
+        "hi": "ऊर्जा संरक्षण से v² = v_e²/4, अतः टकराने की चाल v = v_e/2 = 24 km/s।"
+      },
+      "steps": {
+        "en": [
+          "By energy conservation ½v² = GM(1/R − 3/(4R)) = GM/(4R) = v_e²/8 ⇒ wait: ½v² = GM(1/R − 1/(4R/3)) = GM/(4R) = ¼(½v_e²), so v = v_e/2 = 24 km/s."
+        ],
+        "hi": [
+          "ऊर्जा संरक्षण से v² = v_e²/4, अतः टकराने की चाल v = v_e/2 = 24 km/s।"
+        ]
+      }
+    },
+    "physics-gravitation_Q243": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "At height h = 4R, g' = g/(1 + 4)² = g/25, so weight = 750/25 = 30 N.",
+        "hi": "h = 4R पर g' = g/25, अतः भार = 30 N।"
+      },
+      "steps": {
+        "en": [
+          "At height h = 4R, g' = g/(1 + 4)² = g/25, so weight = 750/25 = 30 N."
+        ],
+        "hi": [
+          "h = 4R पर g' = g/25, अतः भार = 30 N।"
+        ]
+      }
+    },
+    "physics-gravitation_Q244": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Inside Earth, g_d = g(1 − d/R) = g(1 − 1/6), so W_d = 300 × (5/6) = 250 N.",
+        "hi": "गहराई पर g_d = g(1 − 1/6), अतः भार = 250 N।"
+      },
+      "steps": {
+        "en": [
+          "Inside Earth, g_d = g(1 − d/R) = g(1 − 1/6), so W_d = 300 × (5/6) = 250 N."
+        ],
+        "hi": [
+          "गहराई पर g_d = g(1 − 1/6), अतः भार = 250 N।"
+        ]
+      }
+    },
+    "physics-gravitation_Q245": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "By Kepler's third law T² ∝ r³, T₂ = 7 × (9)^(3/2) = 7 × 27 = 189 years.",
+        "hi": "केप्लर के तृतीय नियम T² ∝ r³ से T₂ = 189 वर्ष।"
+      },
+      "steps": {
+        "en": [
+          "By Kepler's third law T² ∝ r³, T₂ = 7 × (9)^(3/2) = 7 × 27 = 189 years."
+        ],
+        "hi": [
+          "केप्लर के तृतीय नियम T² ∝ r³ से T₂ = 189 वर्ष।"
+        ]
+      }
+    },
+    "physics-gravitation_Q246": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Since M ∝ ρR³, v_e = √(2GM/R) ∝ R√ρ. Thus v_e becomes 6 × 14 = 84 km/s.",
+        "hi": "समान घनत्व पर v_e ∝ R होने से पलायन वेग 6 × 14 = 84 km/s हो जाता है।"
+      },
+      "steps": {
+        "en": [
+          "Since M ∝ ρR³, v_e = √(2GM/R) ∝ R√ρ. Thus v_e becomes 6 × 14 = 84 km/s."
+        ],
+        "hi": [
+          "समान घनत्व पर v_e ∝ R होने से पलायन वेग 6 × 14 = 84 km/s हो जाता है।"
+        ]
+      }
+    },
+    "physics-gravitation_Q247": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "In circular orbit total energy E = −K = −1000 MJ, so supplying +1000 MJ brings E to 0 (escape).",
+        "hi": "वृत्ताकार कक्षा में कुल ऊर्जा E = −K = −1000 MJ होती है, अतः पलायन हेतु +1000 MJ ऊर्जा आवश्यक है।"
+      },
+      "steps": {
+        "en": [
+          "In circular orbit total energy E = −K = −1000 MJ, so supplying +1000 MJ brings E to 0 (escape)."
+        ],
+        "hi": [
+          "वृत्ताकार कक्षा में कुल ऊर्जा E = −K = −1000 MJ होती है, अतः पलायन हेतु +1000 MJ ऊर्जा आवश्यक है।"
+        ]
+      }
+    },
+    "physics-gravitation_Q248": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "By F ∝ 1/r², increasing separation by 3× reduces force by 9× to 3 N.",
+        "hi": "F ∝ 1/r² से दूरी 3 गुना करने पर बल 3 N रह जाता है।"
+      },
+      "steps": {
+        "en": [
+          "By F ∝ 1/r², increasing separation by 3× reduces force by 9× to 3 N."
+        ],
+        "hi": [
+          "F ∝ 1/r² से दूरी 3 गुना करने पर बल 3 N रह जाता है।"
+        ]
+      }
+    },
+    "physics-gravitation_Q249": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Equating GM/x² = G(25M)/(d−x)² gives (d−x)/x = 5 ⇒ x = 42/6 = 7 m.",
+        "hi": "GM/x² = G(25M)/(d−x)² से x = 42/6 = 7 m प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Equating GM/x² = G(25M)/(d−x)² gives (d−x)/x = 5 ⇒ x = 42/6 = 7 m."
+        ],
+        "hi": [
+          "GM/x² = G(25M)/(d−x)² से x = 42/6 = 7 m प्राप्त होता है।"
+        ]
+      }
+    },
+    "physics-gravitation_Q250": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Work ΔU = mgR[1 − 1/(1+4)] = 150 × (4/5) = 120 MJ.",
+        "hi": "कार्य ΔU = mgR·n/(n+1) = 120 MJ।"
+      },
+      "steps": {
+        "en": [
+          "Work ΔU = mgR[1 − 1/(1+4)] = 150 × (4/5) = 120 MJ."
+        ],
+        "hi": [
+          "कार्य ΔU = mgR·n/(n+1) = 120 MJ।"
+        ]
+      }
+    },
+    "physics-gravitation_Q251": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Since GM/(4R²) = v²/R ⇒ v ∝ 1/√R, quadrupling separation halves orbital speed to 20 km/s.",
+        "hi": "v ∝ 1/√R होने से दूरी 4 गुना करने पर चाल आधी होकर 20 km/s रह जाती है।"
+      },
+      "steps": {
+        "en": [
+          "Since GM/(4R²) = v²/R ⇒ v ∝ 1/√R, quadrupling separation halves orbital speed to 20 km/s."
+        ],
+        "hi": [
+          "v ∝ 1/√R होने से दूरी 4 गुना करने पर चाल आधी होकर 20 km/s रह जाती है।"
+        ]
+      }
+    },
+    "physics-gravitation_Q252": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Scalar potentials add: V = −G(6M)/a − G(6M)/a = −12 GM/a.",
+        "hi": "अदिश विभव जुड़ते हैं: V = −(6 + 6)GM/a = −12 GM/a।"
+      },
+      "steps": {
+        "en": [
+          "Scalar potentials add: V = −G(6M)/a − G(6M)/a = −12 GM/a."
+        ],
+        "hi": [
+          "अदिश विभव जुड़ते हैं: V = −(6 + 6)GM/a = −12 GM/a।"
+        ]
+      }
+    },
+    "physics-gravitation_Q253": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "By angular momentum conservation v_p r_p = v_a r_a, v_p = 14 × (15/5) = 42 km/s.",
+        "hi": "कोणीय संवेग संरक्षण v_p r_p = v_a r_a से v_p = 42 km/s।"
+      },
+      "steps": {
+        "en": [
+          "By angular momentum conservation v_p r_p = v_a r_a, v_p = 14 × (15/5) = 42 km/s."
+        ],
+        "hi": [
+          "कोणीय संवेग संरक्षण v_p r_p = v_a r_a से v_p = 42 km/s।"
+        ]
+      }
+    },
+    "physics-gravitation_Q254": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "By energy conservation ½v² = GM(1/R − 3/(4R)) = GM/(4R) = v_e²/8 ⇒ wait: ½v² = GM(1/R − 1/(4R/3)) = GM/(4R) = ¼(½v_e²), so v = v_e/2 = 25 km/s.",
+        "hi": "ऊर्जा संरक्षण से v² = v_e²/4, अतः टकराने की चाल v = v_e/2 = 25 km/s।"
+      },
+      "steps": {
+        "en": [
+          "By energy conservation ½v² = GM(1/R − 3/(4R)) = GM/(4R) = v_e²/8 ⇒ wait: ½v² = GM(1/R − 1/(4R/3)) = GM/(4R) = ¼(½v_e²), so v = v_e/2 = 25 km/s."
+        ],
+        "hi": [
+          "ऊर्जा संरक्षण से v² = v_e²/4, अतः टकराने की चाल v = v_e/2 = 25 km/s।"
+        ]
+      }
+    },
+    "physics-gravitation_Q255": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "At height h = 1R, g' = g/(1 + 1)² = g/4, so weight = 140/4 = 35 N.",
+        "hi": "h = 1R पर g' = g/4, अतः भार = 35 N।"
+      },
+      "steps": {
+        "en": [
+          "At height h = 1R, g' = g/(1 + 1)² = g/4, so weight = 140/4 = 35 N."
+        ],
+        "hi": [
+          "h = 1R पर g' = g/4, अतः भार = 35 N।"
+        ]
+      }
+    },
+    "physics-gravitation_Q256": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Inside Earth, g_d = g(1 − d/R) = g(1 − 1/2), so W_d = 120 × (1/2) = 60 N.",
+        "hi": "गहराई पर g_d = g(1 − 1/2), अतः भार = 60 N।"
+      },
+      "steps": {
+        "en": [
+          "Inside Earth, g_d = g(1 − d/R) = g(1 − 1/2), so W_d = 120 × (1/2) = 60 N."
+        ],
+        "hi": [
+          "गहराई पर g_d = g(1 − 1/2), अतः भार = 60 N।"
+        ]
+      }
+    },
+    "physics-gravitation_Q257": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "By Kepler's third law T² ∝ r³, T₂ = 7 × (16)^(3/2) = 7 × 64 = 448 years.",
+        "hi": "केप्लर के तृतीय नियम T² ∝ r³ से T₂ = 448 वर्ष।"
+      },
+      "steps": {
+        "en": [
+          "By Kepler's third law T² ∝ r³, T₂ = 7 × (16)^(3/2) = 7 × 64 = 448 years."
+        ],
+        "hi": [
+          "केप्लर के तृतीय नियम T² ∝ r³ से T₂ = 448 वर्ष।"
+        ]
+      }
+    },
+    "physics-gravitation_Q258": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Since M ∝ ρR³, v_e = √(2GM/R) ∝ R√ρ. Thus v_e becomes 2 × 15 = 30 km/s.",
+        "hi": "समान घनत्व पर v_e ∝ R होने से पलायन वेग 2 × 15 = 30 km/s हो जाता है।"
+      },
+      "steps": {
+        "en": [
+          "Since M ∝ ρR³, v_e = √(2GM/R) ∝ R√ρ. Thus v_e becomes 2 × 15 = 30 km/s."
+        ],
+        "hi": [
+          "समान घनत्व पर v_e ∝ R होने से पलायन वेग 2 × 15 = 30 km/s हो जाता है।"
+        ]
+      }
+    },
+    "physics-gravitation_Q259": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "In circular orbit total energy E = −K = −100 MJ, so supplying +100 MJ brings E to 0 (escape).",
+        "hi": "वृत्ताकार कक्षा में कुल ऊर्जा E = −K = −100 MJ होती है, अतः पलायन हेतु +100 MJ ऊर्जा आवश्यक है।"
+      },
+      "steps": {
+        "en": [
+          "In circular orbit total energy E = −K = −100 MJ, so supplying +100 MJ brings E to 0 (escape)."
+        ],
+        "hi": [
+          "वृत्ताकार कक्षा में कुल ऊर्जा E = −K = −100 MJ होती है, अतः पलायन हेतु +100 MJ ऊर्जा आवश्यक है।"
+        ]
+      }
+    },
+    "physics-gravitation_Q260": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "By F ∝ 1/r², increasing separation by 3× reduces force by 9× to 4 N.",
+        "hi": "F ∝ 1/r² से दूरी 3 गुना करने पर बल 4 N रह जाता है।"
+      },
+      "steps": {
+        "en": [
+          "By F ∝ 1/r², increasing separation by 3× reduces force by 9× to 4 N."
+        ],
+        "hi": [
+          "F ∝ 1/r² से दूरी 3 गुना करने पर बल 4 N रह जाता है।"
+        ]
+      }
+    },
+    "physics-gravitation_Q261": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Equating GM/x² = G(4M)/(d−x)² gives (d−x)/x = 2 ⇒ x = 24/3 = 8 m.",
+        "hi": "GM/x² = G(4M)/(d−x)² से x = 24/3 = 8 m प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Equating GM/x² = G(4M)/(d−x)² gives (d−x)/x = 2 ⇒ x = 24/3 = 8 m."
+        ],
+        "hi": [
+          "GM/x² = G(4M)/(d−x)² से x = 24/3 = 8 m प्राप्त होता है।"
+        ]
+      }
+    },
+    "physics-gravitation_Q262": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Work ΔU = mgR[1 − 1/(1+1)] = 70 × (1/2) = 35 MJ.",
+        "hi": "कार्य ΔU = mgR·n/(n+1) = 35 MJ।"
+      },
+      "steps": {
+        "en": [
+          "Work ΔU = mgR[1 − 1/(1+1)] = 70 × (1/2) = 35 MJ."
+        ],
+        "hi": [
+          "कार्य ΔU = mgR·n/(n+1) = 35 MJ।"
+        ]
+      }
+    },
+    "physics-gravitation_Q263": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Since GM/(4R²) = v²/R ⇒ v ∝ 1/√R, quadrupling separation halves orbital speed to 25 km/s.",
+        "hi": "v ∝ 1/√R होने से दूरी 4 गुना करने पर चाल आधी होकर 25 km/s रह जाती है।"
+      },
+      "steps": {
+        "en": [
+          "Since GM/(4R²) = v²/R ⇒ v ∝ 1/√R, quadrupling separation halves orbital speed to 25 km/s."
+        ],
+        "hi": [
+          "v ∝ 1/√R होने से दूरी 4 गुना करने पर चाल आधी होकर 25 km/s रह जाती है।"
+        ]
+      }
+    },
+    "physics-gravitation_Q264": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Scalar potentials add: V = −G(2M)/a − G(7M)/a = −9 GM/a.",
+        "hi": "अदिश विभव जुड़ते हैं: V = −(2 + 7)GM/a = −9 GM/a।"
+      },
+      "steps": {
+        "en": [
+          "Scalar potentials add: V = −G(2M)/a − G(7M)/a = −9 GM/a."
+        ],
+        "hi": [
+          "अदिश विभव जुड़ते हैं: V = −(2 + 7)GM/a = −9 GM/a।"
+        ]
+      }
+    },
+    "physics-gravitation_Q265": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "By angular momentum conservation v_p r_p = v_a r_a, v_p = 6 × (8/2) = 24 km/s.",
+        "hi": "कोणीय संवेग संरक्षण v_p r_p = v_a r_a से v_p = 24 km/s।"
+      },
+      "steps": {
+        "en": [
+          "By angular momentum conservation v_p r_p = v_a r_a, v_p = 6 × (8/2) = 24 km/s."
+        ],
+        "hi": [
+          "कोणीय संवेग संरक्षण v_p r_p = v_a r_a से v_p = 24 km/s।"
+        ]
+      }
+    },
+    "physics-gravitation_Q266": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "By energy conservation ½v² = GM(1/R − 3/(4R)) = GM/(4R) = v_e²/8 ⇒ wait: ½v² = GM(1/R − 1/(4R/3)) = GM/(4R) = ¼(½v_e²), so v = v_e/2 = 26 km/s.",
+        "hi": "ऊर्जा संरक्षण से v² = v_e²/4, अतः टकराने की चाल v = v_e/2 = 26 km/s।"
+      },
+      "steps": {
+        "en": [
+          "By energy conservation ½v² = GM(1/R − 3/(4R)) = GM/(4R) = v_e²/8 ⇒ wait: ½v² = GM(1/R − 1/(4R/3)) = GM/(4R) = ¼(½v_e²), so v = v_e/2 = 26 km/s."
+        ],
+        "hi": [
+          "ऊर्जा संरक्षण से v² = v_e²/4, अतः टकराने की चाल v = v_e/2 = 26 km/s।"
+        ]
+      }
+    },
+    "physics-gravitation_Q267": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "At height h = 2R, g' = g/(1 + 2)² = g/9, so weight = 315/9 = 35 N.",
+        "hi": "h = 2R पर g' = g/9, अतः भार = 35 N।"
+      },
+      "steps": {
+        "en": [
+          "At height h = 2R, g' = g/(1 + 2)² = g/9, so weight = 315/9 = 35 N."
+        ],
+        "hi": [
+          "h = 2R पर g' = g/9, अतः भार = 35 N।"
+        ]
+      }
+    },
+    "physics-gravitation_Q268": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Inside Earth, g_d = g(1 − d/R) = g(1 − 1/3), so W_d = 180 × (2/3) = 120 N.",
+        "hi": "गहराई पर g_d = g(1 − 1/3), अतः भार = 120 N।"
+      },
+      "steps": {
+        "en": [
+          "Inside Earth, g_d = g(1 − d/R) = g(1 − 1/3), so W_d = 180 × (2/3) = 120 N."
+        ],
+        "hi": [
+          "गहराई पर g_d = g(1 − 1/3), अतः भार = 120 N।"
+        ]
+      }
+    },
+    "physics-gravitation_Q269": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "By Kepler's third law T² ∝ r³, T₂ = 8 × (4)^(3/2) = 8 × 8 = 64 years.",
+        "hi": "केप्लर के तृतीय नियम T² ∝ r³ से T₂ = 64 वर्ष।"
+      },
+      "steps": {
+        "en": [
+          "By Kepler's third law T² ∝ r³, T₂ = 8 × (4)^(3/2) = 8 × 8 = 64 years."
+        ],
+        "hi": [
+          "केप्लर के तृतीय नियम T² ∝ r³ से T₂ = 64 वर्ष।"
+        ]
+      }
+    },
+    "physics-gravitation_Q270": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Since M ∝ ρR³, v_e = √(2GM/R) ∝ R√ρ. Thus v_e becomes 3 × 15 = 45 km/s.",
+        "hi": "समान घनत्व पर v_e ∝ R होने से पलायन वेग 3 × 15 = 45 km/s हो जाता है।"
+      },
+      "steps": {
+        "en": [
+          "Since M ∝ ρR³, v_e = √(2GM/R) ∝ R√ρ. Thus v_e becomes 3 × 15 = 45 km/s."
+        ],
+        "hi": [
+          "समान घनत्व पर v_e ∝ R होने से पलायन वेग 3 × 15 = 45 km/s हो जाता है।"
+        ]
+      }
+    },
+    "physics-gravitation_Q271": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "In circular orbit total energy E = −K = −200 MJ, so supplying +200 MJ brings E to 0 (escape).",
+        "hi": "वृत्ताकार कक्षा में कुल ऊर्जा E = −K = −200 MJ होती है, अतः पलायन हेतु +200 MJ ऊर्जा आवश्यक है।"
+      },
+      "steps": {
+        "en": [
+          "In circular orbit total energy E = −K = −200 MJ, so supplying +200 MJ brings E to 0 (escape)."
+        ],
+        "hi": [
+          "वृत्ताकार कक्षा में कुल ऊर्जा E = −K = −200 MJ होती है, अतः पलायन हेतु +200 MJ ऊर्जा आवश्यक है।"
+        ]
+      }
+    },
+    "physics-gravitation_Q272": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "By F ∝ 1/r², increasing separation by 3× reduces force by 9× to 5 N.",
+        "hi": "F ∝ 1/r² से दूरी 3 गुना करने पर बल 5 N रह जाता है।"
+      },
+      "steps": {
+        "en": [
+          "By F ∝ 1/r², increasing separation by 3× reduces force by 9× to 5 N."
+        ],
+        "hi": [
+          "F ∝ 1/r² से दूरी 3 गुना करने पर बल 5 N रह जाता है।"
+        ]
+      }
+    },
+    "physics-gravitation_Q273": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Equating GM/x² = G(9M)/(d−x)² gives (d−x)/x = 3 ⇒ x = 32/4 = 8 m.",
+        "hi": "GM/x² = G(9M)/(d−x)² से x = 32/4 = 8 m प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Equating GM/x² = G(9M)/(d−x)² gives (d−x)/x = 3 ⇒ x = 32/4 = 8 m."
+        ],
+        "hi": [
+          "GM/x² = G(9M)/(d−x)² से x = 32/4 = 8 m प्राप्त होता है।"
+        ]
+      }
+    },
+    "physics-gravitation_Q274": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Work ΔU = mgR[1 − 1/(1+2)] = 105 × (2/3) = 70 MJ.",
+        "hi": "कार्य ΔU = mgR·n/(n+1) = 70 MJ।"
+      },
+      "steps": {
+        "en": [
+          "Work ΔU = mgR[1 − 1/(1+2)] = 105 × (2/3) = 70 MJ."
+        ],
+        "hi": [
+          "कार्य ΔU = mgR·n/(n+1) = 70 MJ।"
+        ]
+      }
+    },
+    "physics-gravitation_Q275": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Since GM/(4R²) = v²/R ⇒ v ∝ 1/√R, quadrupling separation halves orbital speed to 30 km/s.",
+        "hi": "v ∝ 1/√R होने से दूरी 4 गुना करने पर चाल आधी होकर 30 km/s रह जाती है।"
+      },
+      "steps": {
+        "en": [
+          "Since GM/(4R²) = v²/R ⇒ v ∝ 1/√R, quadrupling separation halves orbital speed to 30 km/s."
+        ],
+        "hi": [
+          "v ∝ 1/√R होने से दूरी 4 गुना करने पर चाल आधी होकर 30 km/s रह जाती है।"
+        ]
+      }
+    },
+    "physics-gravitation_Q276": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Scalar potentials add: V = −G(3M)/a − G(7M)/a = −10 GM/a.",
+        "hi": "अदिश विभव जुड़ते हैं: V = −(3 + 7)GM/a = −10 GM/a।"
+      },
+      "steps": {
+        "en": [
+          "Scalar potentials add: V = −G(3M)/a − G(7M)/a = −10 GM/a."
+        ],
+        "hi": [
+          "अदिश विभव जुड़ते हैं: V = −(3 + 7)GM/a = −10 GM/a।"
+        ]
+      }
+    },
+    "physics-gravitation_Q277": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "By angular momentum conservation v_p r_p = v_a r_a, v_p = 8 × (12/3) = 32 km/s.",
+        "hi": "कोणीय संवेग संरक्षण v_p r_p = v_a r_a से v_p = 32 km/s।"
+      },
+      "steps": {
+        "en": [
+          "By angular momentum conservation v_p r_p = v_a r_a, v_p = 8 × (12/3) = 32 km/s."
+        ],
+        "hi": [
+          "कोणीय संवेग संरक्षण v_p r_p = v_a r_a से v_p = 32 km/s।"
+        ]
+      }
+    },
+    "physics-gravitation_Q278": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "By energy conservation ½v² = GM(1/R − 3/(4R)) = GM/(4R) = v_e²/8 ⇒ wait: ½v² = GM(1/R − 1/(4R/3)) = GM/(4R) = ¼(½v_e²), so v = v_e/2 = 27 km/s.",
+        "hi": "ऊर्जा संरक्षण से v² = v_e²/4, अतः टकराने की चाल v = v_e/2 = 27 km/s।"
+      },
+      "steps": {
+        "en": [
+          "By energy conservation ½v² = GM(1/R − 3/(4R)) = GM/(4R) = v_e²/8 ⇒ wait: ½v² = GM(1/R − 1/(4R/3)) = GM/(4R) = ¼(½v_e²), so v = v_e/2 = 27 km/s."
+        ],
+        "hi": [
+          "ऊर्जा संरक्षण से v² = v_e²/4, अतः टकराने की चाल v = v_e/2 = 27 km/s।"
+        ]
+      }
+    },
+    "physics-gravitation_Q279": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "At height h = 3R, g' = g/(1 + 3)² = g/16, so weight = 560/16 = 35 N.",
+        "hi": "h = 3R पर g' = g/16, अतः भार = 35 N।"
+      },
+      "steps": {
+        "en": [
+          "At height h = 3R, g' = g/(1 + 3)² = g/16, so weight = 560/16 = 35 N."
+        ],
+        "hi": [
+          "h = 3R पर g' = g/16, अतः भार = 35 N।"
+        ]
+      }
+    },
+    "physics-gravitation_Q280": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Inside Earth, g_d = g(1 − d/R) = g(1 − 1/4), so W_d = 240 × (3/4) = 180 N.",
+        "hi": "गहराई पर g_d = g(1 − 1/4), अतः भार = 180 N।"
+      },
+      "steps": {
+        "en": [
+          "Inside Earth, g_d = g(1 − d/R) = g(1 − 1/4), so W_d = 240 × (3/4) = 180 N."
+        ],
+        "hi": [
+          "गहराई पर g_d = g(1 − 1/4), अतः भार = 180 N।"
+        ]
+      }
+    },
+    "physics-gravitation_Q281": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "By Kepler's third law T² ∝ r³, T₂ = 8 × (9)^(3/2) = 8 × 27 = 216 years.",
+        "hi": "केप्लर के तृतीय नियम T² ∝ r³ से T₂ = 216 वर्ष।"
+      },
+      "steps": {
+        "en": [
+          "By Kepler's third law T² ∝ r³, T₂ = 8 × (9)^(3/2) = 8 × 27 = 216 years."
+        ],
+        "hi": [
+          "केप्लर के तृतीय नियम T² ∝ r³ से T₂ = 216 वर्ष।"
+        ]
+      }
+    },
+    "physics-gravitation_Q282": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Since M ∝ ρR³, v_e = √(2GM/R) ∝ R√ρ. Thus v_e becomes 4 × 15 = 60 km/s.",
+        "hi": "समान घनत्व पर v_e ∝ R होने से पलायन वेग 4 × 15 = 60 km/s हो जाता है।"
+      },
+      "steps": {
+        "en": [
+          "Since M ∝ ρR³, v_e = √(2GM/R) ∝ R√ρ. Thus v_e becomes 4 × 15 = 60 km/s."
+        ],
+        "hi": [
+          "समान घनत्व पर v_e ∝ R होने से पलायन वेग 4 × 15 = 60 km/s हो जाता है।"
+        ]
+      }
+    },
+    "physics-gravitation_Q283": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "In circular orbit total energy E = −K = −300 MJ, so supplying +300 MJ brings E to 0 (escape).",
+        "hi": "वृत्ताकार कक्षा में कुल ऊर्जा E = −K = −300 MJ होती है, अतः पलायन हेतु +300 MJ ऊर्जा आवश्यक है।"
+      },
+      "steps": {
+        "en": [
+          "In circular orbit total energy E = −K = −300 MJ, so supplying +300 MJ brings E to 0 (escape)."
+        ],
+        "hi": [
+          "वृत्ताकार कक्षा में कुल ऊर्जा E = −K = −300 MJ होती है, अतः पलायन हेतु +300 MJ ऊर्जा आवश्यक है।"
+        ]
+      }
+    },
+    "physics-gravitation_Q284": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "By F ∝ 1/r², increasing separation by 3× reduces force by 9× to 6 N.",
+        "hi": "F ∝ 1/r² से दूरी 3 गुना करने पर बल 6 N रह जाता है।"
+      },
+      "steps": {
+        "en": [
+          "By F ∝ 1/r², increasing separation by 3× reduces force by 9× to 6 N."
+        ],
+        "hi": [
+          "F ∝ 1/r² से दूरी 3 गुना करने पर बल 6 N रह जाता है।"
+        ]
+      }
+    },
+    "physics-gravitation_Q285": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Equating GM/x² = G(16M)/(d−x)² gives (d−x)/x = 4 ⇒ x = 40/5 = 8 m.",
+        "hi": "GM/x² = G(16M)/(d−x)² से x = 40/5 = 8 m प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Equating GM/x² = G(16M)/(d−x)² gives (d−x)/x = 4 ⇒ x = 40/5 = 8 m."
+        ],
+        "hi": [
+          "GM/x² = G(16M)/(d−x)² से x = 40/5 = 8 m प्राप्त होता है।"
+        ]
+      }
+    },
+    "physics-gravitation_Q286": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Work ΔU = mgR[1 − 1/(1+3)] = 140 × (3/4) = 105 MJ.",
+        "hi": "कार्य ΔU = mgR·n/(n+1) = 105 MJ।"
+      },
+      "steps": {
+        "en": [
+          "Work ΔU = mgR[1 − 1/(1+3)] = 140 × (3/4) = 105 MJ."
+        ],
+        "hi": [
+          "कार्य ΔU = mgR·n/(n+1) = 105 MJ।"
+        ]
+      }
+    },
+    "physics-gravitation_Q287": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "By Newton's shell theorem (Gauss's law for gravity), zero mass is enclosed inside radius r < R, so gravitational field is identically zero.",
+        "hi": "न्यूटन के कोश प्रमेय से r < R त्रिज्या के भीतर परिबद्ध द्रव्यमान शून्य होने के कारण गुरुत्वीय क्षेत्र तीव्रता सर्वत्र शून्य होती है।"
+      },
+      "steps": {
+        "en": [
+          "By Newton's shell theorem (Gauss's law for gravity), zero mass is enclosed inside radius r < R, so gravitational field is identically zero."
+        ],
+        "hi": [
+          "न्यूटन के कोश प्रमेय से r < R त्रिज्या के भीतर परिबद्ध द्रव्यमान शून्य होने के कारण गुरुत्वीय क्षेत्र तीव्रता सर्वत्र शून्य होती है।"
+        ]
+      }
+    },
+    "physics-gravitation_Q288": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Scalar potentials add: V = −G(4M)/a − G(7M)/a = −11 GM/a.",
+        "hi": "अदिश विभव जुड़ते हैं: V = −(4 + 7)GM/a = −11 GM/a।"
+      },
+      "steps": {
+        "en": [
+          "Scalar potentials add: V = −G(4M)/a − G(7M)/a = −11 GM/a."
+        ],
+        "hi": [
+          "अदिश विभव जुड़ते हैं: V = −(4 + 7)GM/a = −11 GM/a।"
+        ]
+      }
+    },
+    "physics-gravitation_Q289": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "By angular momentum conservation v_p r_p = v_a r_a, v_p = 10 × (16/4) = 40 km/s.",
+        "hi": "कोणीय संवेग संरक्षण v_p r_p = v_a r_a से v_p = 40 km/s।"
+      },
+      "steps": {
+        "en": [
+          "By angular momentum conservation v_p r_p = v_a r_a, v_p = 10 × (16/4) = 40 km/s."
+        ],
+        "hi": [
+          "कोणीय संवेग संरक्षण v_p r_p = v_a r_a से v_p = 40 km/s।"
+        ]
+      }
+    },
+    "physics-gravitation_Q290": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "By energy conservation ½v² = GM(1/R − 3/(4R)) = GM/(4R) = v_e²/8 ⇒ wait: ½v² = GM(1/R − 1/(4R/3)) = GM/(4R) = ¼(½v_e²), so v = v_e/2 = 28 km/s.",
+        "hi": "ऊर्जा संरक्षण से v² = v_e²/4, अतः टकराने की चाल v = v_e/2 = 28 km/s।"
+      },
+      "steps": {
+        "en": [
+          "By energy conservation ½v² = GM(1/R − 3/(4R)) = GM/(4R) = v_e²/8 ⇒ wait: ½v² = GM(1/R − 1/(4R/3)) = GM/(4R) = ¼(½v_e²), so v = v_e/2 = 28 km/s."
+        ],
+        "hi": [
+          "ऊर्जा संरक्षण से v² = v_e²/4, अतः टकराने की चाल v = v_e/2 = 28 km/s।"
+        ]
+      }
+    },
+    "physics-gravitation_Q291": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "At height h = 4R, g' = g/(1 + 4)² = g/25, so weight = 875/25 = 35 N.",
+        "hi": "h = 4R पर g' = g/25, अतः भार = 35 N।"
+      },
+      "steps": {
+        "en": [
+          "At height h = 4R, g' = g/(1 + 4)² = g/25, so weight = 875/25 = 35 N."
+        ],
+        "hi": [
+          "h = 4R पर g' = g/25, अतः भार = 35 N।"
+        ]
+      }
+    },
+    "physics-gravitation_Q292": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Inside Earth, g_d = g(1 − d/R) = g(1 − 1/5), so W_d = 300 × (4/5) = 240 N.",
+        "hi": "गहराई पर g_d = g(1 − 1/5), अतः भार = 240 N।"
+      },
+      "steps": {
+        "en": [
+          "Inside Earth, g_d = g(1 − d/R) = g(1 − 1/5), so W_d = 300 × (4/5) = 240 N."
+        ],
+        "hi": [
+          "गहराई पर g_d = g(1 − 1/5), अतः भार = 240 N।"
+        ]
+      }
+    },
+    "physics-gravitation_Q293": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "By Kepler's third law T² ∝ r³, T₂ = 8 × (16)^(3/2) = 8 × 64 = 512 years.",
+        "hi": "केप्लर के तृतीय नियम T² ∝ r³ से T₂ = 512 वर्ष।"
+      },
+      "steps": {
+        "en": [
+          "By Kepler's third law T² ∝ r³, T₂ = 8 × (16)^(3/2) = 8 × 64 = 512 years."
+        ],
+        "hi": [
+          "केप्लर के तृतीय नियम T² ∝ r³ से T₂ = 512 वर्ष।"
+        ]
+      }
+    },
+    "physics-gravitation_Q294": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Since M ∝ ρR³, v_e = √(2GM/R) ∝ R√ρ. Thus v_e becomes 5 × 15 = 75 km/s.",
+        "hi": "समान घनत्व पर v_e ∝ R होने से पलायन वेग 5 × 15 = 75 km/s हो जाता है।"
+      },
+      "steps": {
+        "en": [
+          "Since M ∝ ρR³, v_e = √(2GM/R) ∝ R√ρ. Thus v_e becomes 5 × 15 = 75 km/s."
+        ],
+        "hi": [
+          "समान घनत्व पर v_e ∝ R होने से पलायन वेग 5 × 15 = 75 km/s हो जाता है।"
+        ]
+      }
+    },
+    "physics-gravitation_Q295": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "In circular orbit total energy E = −K = −400 MJ, so supplying +400 MJ brings E to 0 (escape).",
+        "hi": "वृत्ताकार कक्षा में कुल ऊर्जा E = −K = −400 MJ होती है, अतः पलायन हेतु +400 MJ ऊर्जा आवश्यक है।"
+      },
+      "steps": {
+        "en": [
+          "In circular orbit total energy E = −K = −400 MJ, so supplying +400 MJ brings E to 0 (escape)."
+        ],
+        "hi": [
+          "वृत्ताकार कक्षा में कुल ऊर्जा E = −K = −400 MJ होती है, अतः पलायन हेतु +400 MJ ऊर्जा आवश्यक है।"
+        ]
+      }
+    },
+    "physics-gravitation_Q296": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "By F ∝ 1/r², increasing separation by 3× reduces force by 9× to 7 N.",
+        "hi": "F ∝ 1/r² से दूरी 3 गुना करने पर बल 7 N रह जाता है।"
+      },
+      "steps": {
+        "en": [
+          "By F ∝ 1/r², increasing separation by 3× reduces force by 9× to 7 N."
+        ],
+        "hi": [
+          "F ∝ 1/r² से दूरी 3 गुना करने पर बल 7 N रह जाता है।"
+        ]
+      }
+    },
+    "physics-gravitation_Q297": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Equating GM/x² = G(25M)/(d−x)² gives (d−x)/x = 5 ⇒ x = 48/6 = 8 m.",
+        "hi": "GM/x² = G(25M)/(d−x)² से x = 48/6 = 8 m प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Equating GM/x² = G(25M)/(d−x)² gives (d−x)/x = 5 ⇒ x = 48/6 = 8 m."
+        ],
+        "hi": [
+          "GM/x² = G(25M)/(d−x)² से x = 48/6 = 8 m प्राप्त होता है।"
+        ]
+      }
+    },
+    "physics-gravitation_Q298": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Work ΔU = mgR[1 − 1/(1+4)] = 175 × (4/5) = 140 MJ.",
+        "hi": "कार्य ΔU = mgR·n/(n+1) = 140 MJ।"
+      },
+      "steps": {
+        "en": [
+          "Work ΔU = mgR[1 − 1/(1+4)] = 175 × (4/5) = 140 MJ."
+        ],
+        "hi": [
+          "कार्य ΔU = mgR·n/(n+1) = 140 MJ।"
+        ]
+      }
+    },
+    "physics-gravitation_Q299": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Since GM/(4R²) = v²/R ⇒ v ∝ 1/√R, quadrupling separation halves orbital speed to 40 km/s.",
+        "hi": "v ∝ 1/√R होने से दूरी 4 गुना करने पर चाल आधी होकर 40 km/s रह जाती है।"
+      },
+      "steps": {
+        "en": [
+          "Since GM/(4R²) = v²/R ⇒ v ∝ 1/√R, quadrupling separation halves orbital speed to 40 km/s."
+        ],
+        "hi": [
+          "v ∝ 1/√R होने से दूरी 4 गुना करने पर चाल आधी होकर 40 km/s रह जाती है।"
+        ]
+      }
+    },
+    "physics-gravitation_Q300": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Scalar potentials add: V = −G(5M)/a − G(7M)/a = −12 GM/a.",
+        "hi": "अदिश विभव जुड़ते हैं: V = −(5 + 7)GM/a = −12 GM/a।"
+      },
+      "steps": {
+        "en": [
+          "Scalar potentials add: V = −G(5M)/a − G(7M)/a = −12 GM/a."
+        ],
+        "hi": [
+          "अदिश विभव जुड़ते हैं: V = −(5 + 7)GM/a = −12 GM/a।"
+        ]
+      }
+    }
+  }
+};

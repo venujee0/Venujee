@@ -81,7 +81,39 @@ var app=document.getElementById('app');
 var pager=document.getElementById('pager');
 var reduce=window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 var cur={book:false,prev:'',next:''};
-var activeMockTest=null,activeMockAnswers={},activeMockSubmitted=false;
+var activeMockTest=null,activeMockAnswers={},activeMockSubmitted=false,activeMockPersisted=false,activeMockAttemptId='',activeMockStartedAt=0,activeMockFinishedAt=0;
+function getClassTestCtx(){
+  var u=window.VENU_AUTH&&window.VENU_AUTH.currentUser;
+  if(u&&(u.id||u.uid))return {uid:String(u.id||u.uid),isGuest:!!u.isAnonymous};
+  return {uid:'guest',isGuest:true};
+}
+function classTestKey(){return 'venu.activeClassTest.'+getClassTestCtx().uid;}
+function saveClassTestState(){
+  if(!activeMockTest)return;
+  var ctx=getClassTestCtx();
+  LS.set(classTestKey(),JSON.stringify({
+    uid:ctx.uid,isGuest:ctx.isGuest,attemptId:activeMockAttemptId,
+    questions:activeMockTest,answers:activeMockAnswers,submitted:!!activeMockSubmitted,
+    persisted:!!activeMockPersisted,startedAt:activeMockStartedAt,finishedAt:activeMockFinishedAt
+  }));
+}
+function loadClassTestState(){
+  var ctx=getClassTestCtx(),raw=LS.get(classTestKey());
+  if(!raw)return false;
+  try{
+    var d=JSON.parse(raw);
+    if(!d||d.uid!==ctx.uid||!Array.isArray(d.questions)||!d.questions.length)return false;
+    activeMockTest=d.questions;
+    activeMockAnswers=d.answers||{};
+    activeMockSubmitted=!!d.submitted;
+    activeMockPersisted=!!d.persisted;
+    activeMockAttemptId=d.attemptId||'';
+    activeMockStartedAt=d.startedAt||Date.now();
+    activeMockFinishedAt=d.finishedAt||0;
+    return true;
+  }catch(e){return false;}
+}
+function clearClassTestState(){LS.set(classTestKey(),'');}
 
 function t(o){if(o==null){console.warn('Venu JEE: missing bilingual text value');return '';}if(typeof o==='string')return o;return o[lang]||o.en||o.hi||''}
 function ot(o){return (typeof o==='string')?o:o[lang]}
@@ -207,10 +239,10 @@ function testView(cls,psub,chapter){
   }
   if(cls===11&&psub==='maths'&&chapter==='sets-relations'){
     var bank=window.VenuJEEQuestionBank||{},keys=window.VenuJEEAnswerKeys||{};
-    if(!activeMockTest){try{activeMockTest=window.VenuJEEMockTestGenerator.generateTest(bank,keys);}catch(err){app.innerHTML='<div class="in test"><h1>Sets &amp; Relations</h1><div class="mock-instructions"><b>'+word('Test bank is not ready yet.','टेस्ट बैंक अभी तैयार नहीं है।')+'</b><p>'+esc(err.message)+'</p></div></div>';return;}}
+    if(!activeMockTest&&!loadClassTestState()){try{activeMockTest=window.VenuJEEMockTestGenerator.generateTest(bank,keys);activeMockAnswers={};activeMockSubmitted=false;activeMockPersisted=false;activeMockStartedAt=Date.now();activeMockFinishedAt=0;activeMockAttemptId='att_cls_sets_relations_'+activeMockStartedAt+'_'+Math.random().toString(36).slice(2,7);saveClassTestState();}catch(err){app.innerHTML='<div class="in test"><h1>Sets &amp; Relations</h1><div class="mock-instructions"><b>'+word('Test bank is not ready yet.','टेस्ट बैंक अभी तैयार नहीं है।')+'</b><p>'+esc(err.message)+'</p></div></div>';return;}}
     var lang=hi?'hi':'en',html='<div class="in test"><p class="crumb"><a href="#t11-maths">‹ '+word('Mathematics chapters','गणित के अध्याय')+'</a></p><h1>Sets &amp; Relations</h1><p class="sub">'+word('20 questions · Randomly selected from all available difficulty pools · No repeated question','20 प्रश्न · उपलब्ध सभी कठिनाई स्तरों से यादृच्छिक चयन · कोई प्रश्न दोहराया नहीं जाएगा')+'</p>';
     if(activeMockSubmitted){var score=0;activeMockTest.forEach(function(q){if(activeMockAnswers[q.id]===keys[q.id].correctOption)score++;});html+='<div class="mock-instructions"><b>'+word('Your score: ','तुम्हारा स्कोर: ')+score+' / 20</b><p>'+word('Correct answers are shown with explanations below.','नीचे सही उत्तर और उनकी व्याख्याएँ दी गई हैं।')+'</p></div>';}
-    activeMockTest.forEach(function(q,i){var k=keys[q.id],selected=activeMockAnswers[q.id],correct=selected===k.correctOption;html+='<section class="vj-question-card" aria-labelledby="vj-'+q.id+'"><div class="vj-question-head"><b>'+word('Question','प्रश्न')+' '+(i+1)+'</b><span>'+word(q.difficulty==='easy'?'Easy':q.difficulty==='medium'?'Medium':'Hard',q.difficulty==='easy'?'आसान':q.difficulty==='medium'?'मध्यम':'कठिन')+'</span></div><h2 id="vj-'+q.id+'">'+esc(q.question[lang])+'</h2><div class="vj-options">';q.options.forEach(function(o,j){html+='<label class="vj-option"><input type="radio" name="'+esc(q.id)+'" value="'+j+'" data-vj-answer'+(selected===j?' checked':'')+(activeMockSubmitted?' disabled':'')+'><span><b>('+String.fromCharCode(65+j)+')</b> '+esc(o[lang])+'</span></label>';});html+='</div>';if(activeMockSubmitted){html+='<div class="vj-explanation '+(correct?'is-correct':'is-wrong')+'"><b>'+word(correct?'Correct':'Correct answer','सही उत्तर')+': ('+String.fromCharCode(65+k.correctOption)+')</b><p>'+esc(k.explanation[lang])+'</p></div>';}html+='</section>';});
+    activeMockTest.forEach(function(q,i){var k=keys[q.id],selected=activeMockAnswers[q.id],correct=selected===k.correctOption;html+='<section class="vj-question-card" aria-labelledby="vj-'+q.id+'"><div class="vj-question-head"><b>'+word('Question','प्रश्न')+' '+(i+1)+'</b><span>'+word(q.difficulty==='Moderate'?'Moderate':q.difficulty==='Hard'?'Hard':q.difficulty==='Very Hard'?'Very Hard':q.difficulty==='Extreme'?'Extreme':q.difficulty==='easy'?'Easy':q.difficulty==='medium'?'Medium':'Hard',q.difficulty==='Moderate'?'मध्यम':q.difficulty==='Hard'?'कठिन':q.difficulty==='Very Hard'?'अति कठिन':q.difficulty==='Extreme'?'चरम':q.difficulty==='easy'?'आसान':q.difficulty==='medium'?'मध्यम':'कठिन')+'</span></div><h2 id="vj-'+q.id+'">'+esc(q.question[lang])+'</h2><div class="vj-options">';q.options.forEach(function(o,j){html+='<label class="vj-option"><input type="radio" name="'+esc(q.id)+'" value="'+j+'" data-vj-answer'+(selected===j?' checked':'')+(activeMockSubmitted?' disabled':'')+'><span><b>('+String.fromCharCode(65+j)+')</b> '+esc(o[lang])+'</span></label>';});html+='</div>';if(activeMockSubmitted){html+='<div class="vj-explanation '+(correct?'is-correct':'is-wrong')+'"><b>'+word(correct?'Correct':'Correct answer','सही उत्तर')+': ('+String.fromCharCode(65+k.correctOption)+')</b><p>'+esc(k.explanation[lang])+'</p></div>';}html+='</section>';});
     if(!activeMockSubmitted)html+='<button class="btn pri" type="button" data-vj-submit>'+word('Submit test','टेस्ट जमा करें')+'</button>';else html+='<button class="btn pri" type="button" data-vj-restart>'+word('Start a fresh test','नया टेस्ट शुरू करें')+'</button>';html+='</div>';app.innerHTML=html;return;
   }
   app.innerHTML='<div class="in test"><h1>'+t(U.testWord)+' · '+t(CLS[cls].name)+'</h1><div class="mock-instructions"><b>'+t(U.soon)+'</b><p>'+t(U.noQ)+'</p></div></div>';
@@ -218,6 +250,7 @@ function testView(cls,psub,chapter){
 
 /* ---------- routing ---------- */
 function route(anim,top){
+  if(window.VENU_AUTH_LOCKED||window.VENU_AUTH_SCREEN){pager.hidden=true;cur={book:false,prev:'',next:''};return;}
   var h=location.hash.slice(1), m;
   if(/^(mock|mock-|mock11|mock12|pyq|instructions)/.test(h)){pager.hidden=true;cur={book:false,prev:'',next:''};return;}
   if((m=/^b(11|12)-(physics|chemistry|maths)(?:-(toc|p(\d+)))?$/.exec(h))){
@@ -255,7 +288,7 @@ window.addEventListener('venu:languagechange',function(){
   if(/^(mock|mock-|mock11|mock12|pyq|instructions)/.test(h)){syncSeg();return}
   var y=window.scrollY;route(false,false);syncSeg();window.scrollTo(0,y);
 });
-app.addEventListener('change',function(e){var a=e.target&&e.target.closest?e.target.closest('[data-vj-answer]'):null;if(a&&!activeMockSubmitted)activeMockAnswers[a.name]=Number(a.value);});
+app.addEventListener('change',function(e){var a=e.target&&e.target.closest?e.target.closest('[data-vj-answer]'):null;if(a&&!activeMockSubmitted){activeMockAnswers[a.name]=Number(a.value);saveClassTestState();}});
 app.addEventListener('click',function(e){
   var elementButton=e.target&&e.target.closest?e.target.closest('[data-pt-element]'):null;
   if(elementButton){
@@ -300,9 +333,45 @@ app.addEventListener('click',function(e){
     return;
   }
   var submit=e.target&&e.target.closest?e.target.closest('[data-vj-submit]'):null;
-  if(submit&&activeMockTest){activeMockSubmitted=true;route(false,false);return;}
+  if(submit&&activeMockTest&&!activeMockSubmitted){
+    activeMockSubmitted=true;
+    activeMockFinishedAt=Date.now();
+    if(!activeMockPersisted){
+      activeMockPersisted=true;
+      var keys=window.VenuJEEAnswerKeys||{};
+      var correct=0,wrong=0,blank=0;
+      activeMockTest.forEach(function(q){
+        var k=keys[q.id],a=activeMockAnswers[q.id];
+        if(a===undefined)blank++;
+        else if(k&&a===k.correctOption)correct++;
+        else wrong++;
+      });
+      var score=correct*4-wrong,totalMarks=activeMockTest.length*4,attempted=correct+wrong;
+      var accuracy=attempted?Math.round(correct/attempted*100):0;
+      var elapsedSec=activeMockStartedAt?Math.max(0,Math.floor((activeMockFinishedAt-activeMockStartedAt)/1000)):0;
+      var ctx=getClassTestCtx();
+      var payload={
+        attemptId:activeMockAttemptId||('att_cls_'+Date.now()),
+        uid:ctx.uid,isGuest:ctx.isGuest,kind:'classTest',chapterId:'sets-relations',
+        routeHash:'t11-maths-sets-relations',title:'Sets & Relations',submitted:true,
+        startedAt:activeMockStartedAt||activeMockFinishedAt,finishedAt:activeMockFinishedAt,
+        elapsedSec:elapsedSec,score:score,totalMarks:totalMarks,correct:correct,wrong:wrong,
+        blank:blank,attempted:attempted,accuracy:accuracy,totalQuestions:activeMockTest.length,
+        answers:Object.assign({},activeMockAnswers),
+        questionIds:activeMockTest.map(function(q){return q.id;})
+      };
+      saveClassTestState();
+      if(window.VENU_DATA&&typeof window.VENU_DATA.recordAttempt==='function'){
+        Promise.resolve(window.VENU_DATA.recordAttempt('classTest',payload)).catch(function(){});
+      }
+    }else{
+      saveClassTestState();
+    }
+    route(false,false);
+    return;
+  }
   var restart=e.target&&e.target.closest?e.target.closest('[data-vj-restart]'):null;
-  if(restart){activeMockTest=null;activeMockAnswers={};activeMockSubmitted=false;testView(11,'maths','sets-relations');return;}
+  if(restart){clearClassTestState();activeMockTest=null;activeMockAnswers={};activeMockSubmitted=false;activeMockPersisted=false;activeMockAttemptId='';activeMockStartedAt=0;activeMockFinishedAt=0;testView(11,'maths','sets-relations');return;}
   var d=e.target.closest('[data-done]');
   if(d){var on=toggleDone(d.getAttribute('data-done'));d.setAttribute('aria-pressed',String(on));d.textContent=on?t(U.marked):t(U.mark);}
 });
@@ -337,9 +406,7 @@ document.addEventListener('keydown',function(e){
 window.addEventListener('hashchange',function(){if(window.VENU_AUTH_LOCKED){syncSeg();return;}window.VENU_AUTH_SCREEN='';route(true,true);syncSeg()});
 
 syncSeg();
-// Authentication renders the locked login/profile screen before this module loads.
-// Do not let the initial book route replace that screen during startup.
-if (!window.VENU_AUTH_LOCKED) route(false,false);
+route(false,false);
 
 // Expose the existing chapter/test data to the separate Mock Test navigation layer.
 window.VENU_TESTS={11:[],12:[]};

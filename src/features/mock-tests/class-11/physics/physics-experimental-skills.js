@@ -1,1 +1,12519 @@
-(function(w){'use strict';w.VENU_CHAPTER_MOCK_BANKS=w.VENU_CHAPTER_MOCK_BANKS||{};w.VENU_CHAPTER_MOCK_BANKS["physics-experimental-skills"]={"questions": [{"id": "physics-experimental-skills_Q001", "difficulty": "medium", "question": {"en": "[JEE Adv] A particle is launched at u = 26 m/s at θ = 75° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 26 m/s व θ = 75° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "4.53 m", "hi": "4.53 m"}, {"en": "2.27 m", "hi": "2.27 m"}, {"en": "9.06 m", "hi": "9.06 m"}, {"en": "67.6 m", "hi": "67.6 m"}]}, {"id": "physics-experimental-skills_Q002", "difficulty": "medium", "question": {"en": "[JEE Main] Masses 2 kg and 28 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 2 kg व 28 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "49.33 N", "hi": "49.33 N"}, {"en": "37.33 N", "hi": "37.33 N"}, {"en": "20 N", "hi": "20 N"}, {"en": "150 N", "hi": "150 N"}]}, {"id": "physics-experimental-skills_Q003", "difficulty": "medium", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 4 kg, R = 2 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 4 kg, R = 2 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "4.0 kg·m²", "hi": "4.0 kg·m²"}, {"en": "20.0 kg·m²", "hi": "20.0 kg·m²"}, {"en": "8.0 kg·m²", "hi": "8.0 kg·m²"}, {"en": "24.0 kg·m²", "hi": "24.0 kg·m²"}]}, {"id": "physics-experimental-skills_Q004", "difficulty": "medium", "question": {"en": "[JEE Main] A reversible Carnot engine works between 598 K and 209 K. Its maximum efficiency is:", "hi": "[JEE Main] 598 K व 209 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "77.55%", "hi": "77.55%"}, {"en": "48.79%", "hi": "48.79%"}, {"en": "34.95%", "hi": "34.95%"}, {"en": "65.05%", "hi": "65.05%"}]}, {"id": "physics-experimental-skills_Q005", "difficulty": "medium", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 69 Ω, L = 6 H, C = 1 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 69 Ω, L = 6 H, C = 1 μF) का गुणता कारक Q है:"}, "options": [{"en": "71.0", "hi": "71.0"}, {"en": "50.5", "hi": "50.5"}, {"en": "35.5", "hi": "35.5"}, {"en": "17.75", "hi": "17.75"}]}, {"id": "physics-experimental-skills_Q006", "difficulty": "medium", "question": {"en": "[JEE Main] Sound source (475 Hz) approaches a stationary listener at 77 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 475 Hz ध्वनि स्रोत 77 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "614.07 Hz", "hi": "614.07 Hz"}, {"en": "387.29 Hz", "hi": "387.29 Hz"}, {"en": "632.07 Hz", "hi": "632.07 Hz"}, {"en": "475 Hz", "hi": "475 Hz"}]}, {"id": "physics-experimental-skills_Q007", "difficulty": "medium", "question": {"en": "[Olympiad] Block (4 kg) slides on smooth wedge (12 kg, θ = 37°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 12 kg, 37° वेज पर 4 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "6.018 m/s²", "hi": "6.018 m/s²"}, {"en": "2.86 m/s²", "hi": "2.86 m/s²"}, {"en": "2.5 m/s²", "hi": "2.5 m/s²"}, {"en": "1.43 m/s²", "hi": "1.43 m/s²"}]}, {"id": "physics-experimental-skills_Q008", "difficulty": "medium", "question": {"en": "[JEE Main/Adv] For Experimental Skills and Practical Physics: if Z = A^5 B^4 / C^1 with % errors 3.4%, 2.2%, 3.2%, maximum % error in Z is:", "hi": "[JEE Main/Adv] प्रयोगात्मक कौशल और प्रायोगिक भौतिकी: यदि Z = A^5 B^4 / C^1 में % त्रुटियाँ क्रमशः 3.4%, 2.2%, 3.2% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "11.4%", "hi": "11.4%"}, {"en": "30.4%", "hi": "30.4%"}, {"en": "8.8%", "hi": "8.8%"}, {"en": "29.0%", "hi": "29.0%"}]}, {"id": "physics-experimental-skills_Q009", "difficulty": "medium", "question": {"en": "[JEE Adv] A particle is launched at u = 14 m/s at θ = 75° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 14 m/s व θ = 75° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "1.31 m", "hi": "1.31 m"}, {"en": "0.66 m", "hi": "0.66 m"}, {"en": "2.62 m", "hi": "2.62 m"}, {"en": "19.6 m", "hi": "19.6 m"}]}, {"id": "physics-experimental-skills_Q010", "difficulty": "medium", "question": {"en": "[JEE Main] Masses 18 kg and 38 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 18 kg व 38 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "256.29 N", "hi": "256.29 N"}, {"en": "244.29 N", "hi": "244.29 N"}, {"en": "180 N", "hi": "180 N"}, {"en": "280 N", "hi": "280 N"}]}, {"id": "physics-experimental-skills_Q011", "difficulty": "medium", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 5 kg, R = 4 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 5 kg, R = 4 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "20.0 kg·m²", "hi": "20.0 kg·m²"}, {"en": "100.0 kg·m²", "hi": "100.0 kg·m²"}, {"en": "120.0 kg·m²", "hi": "120.0 kg·m²"}, {"en": "40.0 kg·m²", "hi": "40.0 kg·m²"}]}, {"id": "physics-experimental-skills_Q012", "difficulty": "medium", "question": {"en": "[JEE Main] A reversible Carnot engine works between 1174 K and 292 K. Its maximum efficiency is:", "hi": "[JEE Main] 1174 K व 292 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "24.87%", "hi": "24.87%"}, {"en": "75.13%", "hi": "75.13%"}, {"en": "56.35%", "hi": "56.35%"}, {"en": "87.63%", "hi": "87.63%"}]}, {"id": "physics-experimental-skills_Q013", "difficulty": "medium", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 38 Ω, L = 5 H, C = 4 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 38 Ω, L = 5 H, C = 4 μF) का गुणता कारक Q है:"}, "options": [{"en": "14.71", "hi": "14.71"}, {"en": "29.42", "hi": "29.42"}, {"en": "58.84", "hi": "58.84"}, {"en": "44.42", "hi": "44.42"}]}, {"id": "physics-experimental-skills_Q014", "difficulty": "medium", "question": {"en": "[JEE Main] Sound source (811 Hz) approaches a stationary listener at 33 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 811 Hz ध्वनि स्रोत 33 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "739.25 Hz", "hi": "739.25 Hz"}, {"en": "811 Hz", "hi": "811 Hz"}, {"en": "916.18 Hz", "hi": "916.18 Hz"}, {"en": "898.18 Hz", "hi": "898.18 Hz"}]}, {"id": "physics-experimental-skills_Q015", "difficulty": "medium", "question": {"en": "[Olympiad] Block (3 kg) slides on smooth wedge (11 kg, θ = 30°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 11 kg, 30° वेज पर 3 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "5.0 m/s²", "hi": "5.0 m/s²"}, {"en": "2.212 m/s²", "hi": "2.212 m/s²"}, {"en": "2.143 m/s²", "hi": "2.143 m/s²"}, {"en": "1.106 m/s²", "hi": "1.106 m/s²"}]}, {"id": "physics-experimental-skills_Q016", "difficulty": "medium", "question": {"en": "[JEE Main/Adv] For Experimental Skills and Practical Physics: if Z = A^6 B^4 / C^3 with % errors 0.8%, 1.8%, 3.2%, maximum % error in Z is:", "hi": "[JEE Main/Adv] प्रयोगात्मक कौशल और प्रायोगिक भौतिकी: यदि Z = A^6 B^4 / C^3 में % त्रुटियाँ क्रमशः 0.8%, 1.8%, 3.2% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "23.0%", "hi": "23.0%"}, {"en": "21.6%", "hi": "21.6%"}, {"en": "5.8%", "hi": "5.8%"}, {"en": "7.2%", "hi": "7.2%"}]}, {"id": "physics-experimental-skills_Q017", "difficulty": "medium", "question": {"en": "[JEE Adv] A particle is launched at u = 13 m/s at θ = 60° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 13 m/s व θ = 60° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "2.12 m", "hi": "2.12 m"}, {"en": "16.9 m", "hi": "16.9 m"}, {"en": "8.46 m", "hi": "8.46 m"}, {"en": "4.23 m", "hi": "4.23 m"}]}, {"id": "physics-experimental-skills_Q018", "difficulty": "medium", "question": {"en": "[JEE Main] Masses 17 kg and 43 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 17 kg व 43 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "255.67 N", "hi": "255.67 N"}, {"en": "243.67 N", "hi": "243.67 N"}, {"en": "170 N", "hi": "170 N"}, {"en": "300 N", "hi": "300 N"}]}, {"id": "physics-experimental-skills_Q019", "difficulty": "medium", "question": {"en": "[JEE Main] A reversible Carnot engine works between 832 K and 350 K. Its maximum efficiency is:", "hi": "[JEE Main] 832 K व 350 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "57.93%", "hi": "57.93%"}, {"en": "43.45%", "hi": "43.45%"}, {"en": "42.07%", "hi": "42.07%"}, {"en": "70.43%", "hi": "70.43%"}]}, {"id": "physics-experimental-skills_Q020", "difficulty": "medium", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 57 Ω, L = 8 H, C = 1 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 57 Ω, L = 8 H, C = 1 μF) का गुणता कारक Q है:"}, "options": [{"en": "24.81", "hi": "24.81"}, {"en": "64.62", "hi": "64.62"}, {"en": "99.24", "hi": "99.24"}, {"en": "49.62", "hi": "49.62"}]}, {"id": "physics-experimental-skills_Q021", "difficulty": "medium", "question": {"en": "[JEE Main] Sound source (276 Hz) approaches a stationary listener at 58 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 276 Hz ध्वनि स्रोत 58 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "235.78 Hz", "hi": "235.78 Hz"}, {"en": "276 Hz", "hi": "276 Hz"}, {"en": "350.77 Hz", "hi": "350.77 Hz"}, {"en": "332.77 Hz", "hi": "332.77 Hz"}]}, {"id": "physics-experimental-skills_Q022", "difficulty": "medium", "question": {"en": "[Olympiad] Block (1 kg) slides on smooth wedge (15 kg, θ = 45°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 15 kg, 45° वेज पर 1 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "7.071 m/s²", "hi": "7.071 m/s²"}, {"en": "0.625 m/s²", "hi": "0.625 m/s²"}, {"en": "0.323 m/s²", "hi": "0.323 m/s²"}, {"en": "0.646 m/s²", "hi": "0.646 m/s²"}]}, {"id": "physics-experimental-skills_Q023", "difficulty": "medium", "question": {"en": "[JEE Main/Adv] For Experimental Skills and Practical Physics: if Z = A^4 B^1 / C^4 with % errors 1.8%, 1.0%, 1.1%, maximum % error in Z is:", "hi": "[JEE Main/Adv] प्रयोगात्मक कौशल और प्रायोगिक भौतिकी: यदि Z = A^4 B^1 / C^4 में % त्रुटियाँ क्रमशः 1.8%, 1.0%, 1.1% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "14.0%", "hi": "14.0%"}, {"en": "12.6%", "hi": "12.6%"}, {"en": "3.9%", "hi": "3.9%"}, {"en": "10.6%", "hi": "10.6%"}]}, {"id": "physics-experimental-skills_Q024", "difficulty": "medium", "question": {"en": "[JEE Adv] A particle is launched at u = 46 m/s at θ = 37° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 46 m/s व θ = 37° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "67.48 m", "hi": "67.48 m"}, {"en": "269.92 m", "hi": "269.92 m"}, {"en": "134.96 m", "hi": "134.96 m"}, {"en": "211.6 m", "hi": "211.6 m"}]}, {"id": "physics-experimental-skills_Q025", "difficulty": "medium", "question": {"en": "[JEE Main] Masses 11 kg and 41 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 11 kg व 41 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "185.46 N", "hi": "185.46 N"}, {"en": "110 N", "hi": "110 N"}, {"en": "260 N", "hi": "260 N"}, {"en": "173.46 N", "hi": "173.46 N"}]}, {"id": "physics-experimental-skills_Q026", "difficulty": "medium", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 13 kg, R = 2 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 13 kg, R = 2 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "78.0 kg·m²", "hi": "78.0 kg·m²"}, {"en": "65.0 kg·m²", "hi": "65.0 kg·m²"}, {"en": "13.0 kg·m²", "hi": "13.0 kg·m²"}, {"en": "26.0 kg·m²", "hi": "26.0 kg·m²"}]}, {"id": "physics-experimental-skills_Q027", "difficulty": "medium", "question": {"en": "[JEE Main] A reversible Carnot engine works between 704 K and 254 K. Its maximum efficiency is:", "hi": "[JEE Main] 704 K व 254 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "76.42%", "hi": "76.42%"}, {"en": "36.08%", "hi": "36.08%"}, {"en": "47.94%", "hi": "47.94%"}, {"en": "63.92%", "hi": "63.92%"}]}, {"id": "physics-experimental-skills_Q028", "difficulty": "medium", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 34 Ω, L = 6 H, C = 8 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 34 Ω, L = 6 H, C = 8 μF) का गुणता कारक Q है:"}, "options": [{"en": "40.47", "hi": "40.47"}, {"en": "12.73", "hi": "12.73"}, {"en": "25.47", "hi": "25.47"}, {"en": "50.94", "hi": "50.94"}]}, {"id": "physics-experimental-skills_Q029", "difficulty": "medium", "question": {"en": "[JEE Main] Sound source (369 Hz) approaches a stationary listener at 31 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 369 Hz ध्वनि स्रोत 31 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "369 Hz", "hi": "369 Hz"}, {"en": "338.17 Hz", "hi": "338.17 Hz"}, {"en": "406.02 Hz", "hi": "406.02 Hz"}, {"en": "424.02 Hz", "hi": "424.02 Hz"}]}, {"id": "physics-experimental-skills_Q030", "difficulty": "medium", "question": {"en": "[Olympiad] Block (5 kg) slides on smooth wedge (8 kg, θ = 53°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 8 kg, 53° वेज पर 5 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "3.846 m/s²", "hi": "3.846 m/s²"}, {"en": "2.148 m/s²", "hi": "2.148 m/s²"}, {"en": "7.986 m/s²", "hi": "7.986 m/s²"}, {"en": "4.296 m/s²", "hi": "4.296 m/s²"}]}, {"id": "physics-experimental-skills_Q031", "difficulty": "medium", "question": {"en": "[JEE Main/Adv] For Experimental Skills and Practical Physics: if Z = A^2 B^4 / C^2 with % errors 1.9%, 0.9%, 1.2%, maximum % error in Z is:", "hi": "[JEE Main/Adv] प्रयोगात्मक कौशल और प्रायोगिक भौतिकी: यदि Z = A^2 B^4 / C^2 में % त्रुटियाँ क्रमशः 1.9%, 0.9%, 1.2% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "2.6%", "hi": "2.6%"}, {"en": "11.2%", "hi": "11.2%"}, {"en": "4.0%", "hi": "4.0%"}, {"en": "9.8%", "hi": "9.8%"}]}, {"id": "physics-experimental-skills_Q032", "difficulty": "medium", "question": {"en": "[JEE Adv] A particle is launched at u = 64 m/s at θ = 53° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 64 m/s व θ = 53° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "409.6 m", "hi": "409.6 m"}, {"en": "296.7 m", "hi": "296.7 m"}, {"en": "148.35 m", "hi": "148.35 m"}, {"en": "74.17 m", "hi": "74.17 m"}]}, {"id": "physics-experimental-skills_Q033", "difficulty": "medium", "question": {"en": "[JEE Main] Masses 8 kg and 23 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 8 kg व 23 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "80 N", "hi": "80 N"}, {"en": "118.71 N", "hi": "118.71 N"}, {"en": "155 N", "hi": "155 N"}, {"en": "130.71 N", "hi": "130.71 N"}]}, {"id": "physics-experimental-skills_Q034", "difficulty": "medium", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 5 kg, R = 5 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 5 kg, R = 5 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "187.5 kg·m²", "hi": "187.5 kg·m²"}, {"en": "31.25 kg·m²", "hi": "31.25 kg·m²"}, {"en": "62.5 kg·m²", "hi": "62.5 kg·m²"}, {"en": "156.25 kg·m²", "hi": "156.25 kg·m²"}]}, {"id": "physics-experimental-skills_Q035", "difficulty": "medium", "question": {"en": "[JEE Main] A reversible Carnot engine works between 900 K and 282 K. Its maximum efficiency is:", "hi": "[JEE Main] 900 K व 282 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "68.67%", "hi": "68.67%"}, {"en": "31.33%", "hi": "31.33%"}, {"en": "81.17%", "hi": "81.17%"}, {"en": "51.5%", "hi": "51.5%"}]}, {"id": "physics-experimental-skills_Q036", "difficulty": "medium", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 13 Ω, L = 9 H, C = 10 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 13 Ω, L = 9 H, C = 10 μF) का गुणता कारक Q है:"}, "options": [{"en": "87.98", "hi": "87.98"}, {"en": "72.98", "hi": "72.98"}, {"en": "145.96", "hi": "145.96"}, {"en": "36.49", "hi": "36.49"}]}, {"id": "physics-experimental-skills_Q037", "difficulty": "medium", "question": {"en": "[JEE Main] Sound source (257 Hz) approaches a stationary listener at 62 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 257 Hz ध्वनि स्रोत 62 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "257 Hz", "hi": "257 Hz"}, {"en": "332.32 Hz", "hi": "332.32 Hz"}, {"en": "217.36 Hz", "hi": "217.36 Hz"}, {"en": "314.32 Hz", "hi": "314.32 Hz"}]}, {"id": "physics-experimental-skills_Q038", "difficulty": "medium", "question": {"en": "[Olympiad] Block (2 kg) slides on smooth wedge (10 kg, θ = 60°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 10 kg, 60° वेज पर 2 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "1.506 m/s²", "hi": "1.506 m/s²"}, {"en": "0.753 m/s²", "hi": "0.753 m/s²"}, {"en": "1.667 m/s²", "hi": "1.667 m/s²"}, {"en": "8.66 m/s²", "hi": "8.66 m/s²"}]}, {"id": "physics-experimental-skills_Q039", "difficulty": "medium", "question": {"en": "[JEE Main/Adv] For Experimental Skills and Practical Physics: if Z = A^2 B^3 / C^4 with % errors 1.2%, 0.7%, 1.0%, maximum % error in Z is:", "hi": "[JEE Main/Adv] प्रयोगात्मक कौशल और प्रायोगिक भौतिकी: यदि Z = A^2 B^3 / C^4 में % त्रुटियाँ क्रमशः 1.2%, 0.7%, 1.0% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "8.5%", "hi": "8.5%"}, {"en": "9.9%", "hi": "9.9%"}, {"en": "2.9%", "hi": "2.9%"}, {"en": "4.3%", "hi": "4.3%"}]}, {"id": "physics-experimental-skills_Q040", "difficulty": "medium", "question": {"en": "[JEE Adv] A particle is launched at u = 24 m/s at θ = 30° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 24 m/s व θ = 30° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "43.2 m", "hi": "43.2 m"}, {"en": "21.6 m", "hi": "21.6 m"}, {"en": "57.6 m", "hi": "57.6 m"}, {"en": "86.4 m", "hi": "86.4 m"}]}, {"id": "physics-experimental-skills_Q041", "difficulty": "medium", "question": {"en": "[JEE Main] Masses 3 kg and 27 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 3 kg व 27 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "150 N", "hi": "150 N"}, {"en": "66.0 N", "hi": "66.0 N"}, {"en": "54.0 N", "hi": "54.0 N"}, {"en": "30 N", "hi": "30 N"}]}, {"id": "physics-experimental-skills_Q042", "difficulty": "medium", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 13 kg, R = 8 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 13 kg, R = 8 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "1040.0 kg·m²", "hi": "1040.0 kg·m²"}, {"en": "1248.0 kg·m²", "hi": "1248.0 kg·m²"}, {"en": "416.0 kg·m²", "hi": "416.0 kg·m²"}, {"en": "208.0 kg·m²", "hi": "208.0 kg·m²"}]}, {"id": "physics-experimental-skills_Q043", "difficulty": "medium", "question": {"en": "[JEE Main] A reversible Carnot engine works between 806 K and 236 K. Its maximum efficiency is:", "hi": "[JEE Main] 806 K व 236 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "83.22%", "hi": "83.22%"}, {"en": "29.28%", "hi": "29.28%"}, {"en": "53.04%", "hi": "53.04%"}, {"en": "70.72%", "hi": "70.72%"}]}, {"id": "physics-experimental-skills_Q044", "difficulty": "medium", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 45 Ω, L = 6 H, C = 2 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 45 Ω, L = 6 H, C = 2 μF) का गुणता कारक Q है:"}, "options": [{"en": "53.49", "hi": "53.49"}, {"en": "19.25", "hi": "19.25"}, {"en": "76.98", "hi": "76.98"}, {"en": "38.49", "hi": "38.49"}]}, {"id": "physics-experimental-skills_Q045", "difficulty": "medium", "question": {"en": "[JEE Main] Sound source (588 Hz) approaches a stationary listener at 11 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 588 Hz ध्वनि स्रोत 11 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "607.66 Hz", "hi": "607.66 Hz"}, {"en": "569.57 Hz", "hi": "569.57 Hz"}, {"en": "588 Hz", "hi": "588 Hz"}, {"en": "625.66 Hz", "hi": "625.66 Hz"}]}, {"id": "physics-experimental-skills_Q046", "difficulty": "medium", "question": {"en": "[Olympiad] Block (4 kg) slides on smooth wedge (13 kg, θ = 30°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 13 kg, 30° वेज पर 4 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "5.0 m/s²", "hi": "5.0 m/s²"}, {"en": "1.237 m/s²", "hi": "1.237 m/s²"}, {"en": "2.474 m/s²", "hi": "2.474 m/s²"}, {"en": "2.353 m/s²", "hi": "2.353 m/s²"}]}, {"id": "physics-experimental-skills_Q047", "difficulty": "medium", "question": {"en": "[JEE Main/Adv] For Experimental Skills and Practical Physics: if Z = A^5 B^5 / C^4 with % errors 2.9%, 1.0%, 1.1%, maximum % error in Z is:", "hi": "[JEE Main/Adv] प्रयोगात्मक कौशल और प्रायोगिक भौतिकी: यदि Z = A^5 B^5 / C^4 में % त्रुटियाँ क्रमशः 2.9%, 1.0%, 1.1% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "25.3%", "hi": "25.3%"}, {"en": "23.9%", "hi": "23.9%"}, {"en": "13.9%", "hi": "13.9%"}, {"en": "5.0%", "hi": "5.0%"}]}, {"id": "physics-experimental-skills_Q048", "difficulty": "medium", "question": {"en": "[JEE Adv] A particle is launched at u = 17 m/s at θ = 53° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 17 m/s व θ = 53° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "5.24 m", "hi": "5.24 m"}, {"en": "10.47 m", "hi": "10.47 m"}, {"en": "20.94 m", "hi": "20.94 m"}, {"en": "28.9 m", "hi": "28.9 m"}]}, {"id": "physics-experimental-skills_Q049", "difficulty": "medium", "question": {"en": "[JEE Main] Masses 17 kg and 29 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 17 kg व 29 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "230 N", "hi": "230 N"}, {"en": "226.35 N", "hi": "226.35 N"}, {"en": "170 N", "hi": "170 N"}, {"en": "214.35 N", "hi": "214.35 N"}]}, {"id": "physics-experimental-skills_Q050", "difficulty": "medium", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 14 kg, R = 3 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 14 kg, R = 3 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "157.5 kg·m²", "hi": "157.5 kg·m²"}, {"en": "189.0 kg·m²", "hi": "189.0 kg·m²"}, {"en": "63.0 kg·m²", "hi": "63.0 kg·m²"}, {"en": "31.5 kg·m²", "hi": "31.5 kg·m²"}]}, {"id": "physics-experimental-skills_Q051", "difficulty": "medium", "question": {"en": "[JEE Main] A reversible Carnot engine works between 1135 K and 205 K. Its maximum efficiency is:", "hi": "[JEE Main] 1135 K व 205 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "18.06%", "hi": "18.06%"}, {"en": "81.94%", "hi": "81.94%"}, {"en": "94.44%", "hi": "94.44%"}, {"en": "61.45%", "hi": "61.45%"}]}, {"id": "physics-experimental-skills_Q052", "difficulty": "medium", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 13 Ω, L = 6 H, C = 4 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 13 Ω, L = 6 H, C = 4 μF) का गुणता कारक Q है:"}, "options": [{"en": "47.1", "hi": "47.1"}, {"en": "94.21", "hi": "94.21"}, {"en": "109.21", "hi": "109.21"}, {"en": "188.42", "hi": "188.42"}]}, {"id": "physics-experimental-skills_Q053", "difficulty": "medium", "question": {"en": "[JEE Main] Sound source (556 Hz) approaches a stationary listener at 47 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 556 Hz ध्वनि स्रोत 47 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "663.19 Hz", "hi": "663.19 Hz"}, {"en": "556 Hz", "hi": "556 Hz"}, {"en": "645.19 Hz", "hi": "645.19 Hz"}, {"en": "488.48 Hz", "hi": "488.48 Hz"}]}, {"id": "physics-experimental-skills_Q054", "difficulty": "medium", "question": {"en": "[Olympiad] Block (1 kg) slides on smooth wedge (5 kg, θ = 60°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 5 kg, 60° वेज पर 1 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "1.667 m/s²", "hi": "1.667 m/s²"}, {"en": "8.66 m/s²", "hi": "8.66 m/s²"}, {"en": "0.753 m/s²", "hi": "0.753 m/s²"}, {"en": "1.506 m/s²", "hi": "1.506 m/s²"}]}, {"id": "physics-experimental-skills_Q055", "difficulty": "medium", "question": {"en": "[JEE Main/Adv] For Experimental Skills and Practical Physics: if Z = A^3 B^5 / C^3 with % errors 0.7%, 2.7%, 3.4%, maximum % error in Z is:", "hi": "[JEE Main/Adv] प्रयोगात्मक कौशल और प्रायोगिक भौतिकी: यदि Z = A^3 B^5 / C^3 में % त्रुटियाँ क्रमशः 0.7%, 2.7%, 3.4% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "6.8%", "hi": "6.8%"}, {"en": "25.8%", "hi": "25.8%"}, {"en": "27.2%", "hi": "27.2%"}, {"en": "1.2%", "hi": "1.2%"}]}, {"id": "physics-experimental-skills_Q056", "difficulty": "medium", "question": {"en": "[JEE Adv] A particle is launched at u = 43 m/s at θ = 75° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 43 m/s व θ = 75° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "6.2 m", "hi": "6.2 m"}, {"en": "184.9 m", "hi": "184.9 m"}, {"en": "12.39 m", "hi": "12.39 m"}, {"en": "24.78 m", "hi": "24.78 m"}]}, {"id": "physics-experimental-skills_Q057", "difficulty": "medium", "question": {"en": "[JEE Main] Masses 13 kg and 41 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 13 kg व 41 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "130 N", "hi": "130 N"}, {"en": "270 N", "hi": "270 N"}, {"en": "197.41 N", "hi": "197.41 N"}, {"en": "209.41 N", "hi": "209.41 N"}]}, {"id": "physics-experimental-skills_Q058", "difficulty": "medium", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 8 kg, R = 8 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 8 kg, R = 8 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "640.0 kg·m²", "hi": "640.0 kg·m²"}, {"en": "768.0 kg·m²", "hi": "768.0 kg·m²"}, {"en": "256.0 kg·m²", "hi": "256.0 kg·m²"}, {"en": "128.0 kg·m²", "hi": "128.0 kg·m²"}]}, {"id": "physics-experimental-skills_Q059", "difficulty": "medium", "question": {"en": "[JEE Main] A reversible Carnot engine works between 918 K and 396 K. Its maximum efficiency is:", "hi": "[JEE Main] 918 K व 396 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "42.64%", "hi": "42.64%"}, {"en": "69.36%", "hi": "69.36%"}, {"en": "56.86%", "hi": "56.86%"}, {"en": "43.14%", "hi": "43.14%"}]}, {"id": "physics-experimental-skills_Q060", "difficulty": "medium", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 12 Ω, L = 1 H, C = 10 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 12 Ω, L = 1 H, C = 10 μF) का गुणता कारक Q है:"}, "options": [{"en": "26.35", "hi": "26.35"}, {"en": "52.7", "hi": "52.7"}, {"en": "41.35", "hi": "41.35"}, {"en": "13.18", "hi": "13.18"}]}, {"id": "physics-experimental-skills_Q061", "difficulty": "hard", "question": {"en": "[JEE Main] Sound source (853 Hz) approaches a stationary listener at 12 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 853 Hz ध्वनि स्रोत 12 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "853 Hz", "hi": "853 Hz"}, {"en": "902.21 Hz", "hi": "902.21 Hz"}, {"en": "823.92 Hz", "hi": "823.92 Hz"}, {"en": "884.21 Hz", "hi": "884.21 Hz"}]}, {"id": "physics-experimental-skills_Q062", "difficulty": "hard", "question": {"en": "[Olympiad] Block (5 kg) slides on smooth wedge (7 kg, θ = 30°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 7 kg, 30° वेज पर 5 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "2.624 m/s²", "hi": "2.624 m/s²"}, {"en": "5.0 m/s²", "hi": "5.0 m/s²"}, {"en": "5.248 m/s²", "hi": "5.248 m/s²"}, {"en": "4.167 m/s²", "hi": "4.167 m/s²"}]}, {"id": "physics-experimental-skills_Q063", "difficulty": "hard", "question": {"en": "[JEE Main/Adv] For Experimental Skills and Practical Physics: if Z = A^6 B^1 / C^1 with % errors 1.5%, 2.5%, 2.6%, maximum % error in Z is:", "hi": "[JEE Main/Adv] प्रयोगात्मक कौशल और प्रायोगिक भौतिकी: यदि Z = A^6 B^1 / C^1 में % त्रुटियाँ क्रमशः 1.5%, 2.5%, 2.6% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "14.1%", "hi": "14.1%"}, {"en": "9.1%", "hi": "9.1%"}, {"en": "6.6%", "hi": "6.6%"}, {"en": "15.5%", "hi": "15.5%"}]}, {"id": "physics-experimental-skills_Q064", "difficulty": "hard", "question": {"en": "[JEE Adv] A particle is launched at u = 64 m/s at θ = 60° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 64 m/s व θ = 60° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "102.4 m", "hi": "102.4 m"}, {"en": "409.6 m", "hi": "409.6 m"}, {"en": "204.8 m", "hi": "204.8 m"}, {"en": "51.2 m", "hi": "51.2 m"}]}, {"id": "physics-experimental-skills_Q065", "difficulty": "hard", "question": {"en": "[JEE Main] Masses 12 kg and 39 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 12 kg व 39 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "183.53 N", "hi": "183.53 N"}, {"en": "195.53 N", "hi": "195.53 N"}, {"en": "255 N", "hi": "255 N"}, {"en": "120 N", "hi": "120 N"}]}, {"id": "physics-experimental-skills_Q066", "difficulty": "hard", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 19 kg, R = 1 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 19 kg, R = 1 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "28.5 kg·m²", "hi": "28.5 kg·m²"}, {"en": "23.75 kg·m²", "hi": "23.75 kg·m²"}, {"en": "9.5 kg·m²", "hi": "9.5 kg·m²"}, {"en": "4.75 kg·m²", "hi": "4.75 kg·m²"}]}, {"id": "physics-experimental-skills_Q067", "difficulty": "hard", "question": {"en": "[JEE Main] A reversible Carnot engine works between 897 K and 219 K. Its maximum efficiency is:", "hi": "[JEE Main] 897 K व 219 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "56.69%", "hi": "56.69%"}, {"en": "75.59%", "hi": "75.59%"}, {"en": "24.41%", "hi": "24.41%"}, {"en": "88.09%", "hi": "88.09%"}]}, {"id": "physics-experimental-skills_Q068", "difficulty": "hard", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 55 Ω, L = 3 H, C = 4 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 55 Ω, L = 3 H, C = 4 μF) का गुणता कारक Q है:"}, "options": [{"en": "31.5", "hi": "31.5"}, {"en": "7.88", "hi": "7.88"}, {"en": "15.75", "hi": "15.75"}, {"en": "30.75", "hi": "30.75"}]}, {"id": "physics-experimental-skills_Q069", "difficulty": "hard", "question": {"en": "[JEE Main] Sound source (812 Hz) approaches a stationary listener at 84 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 812 Hz ध्वनि स्रोत 84 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "1096.44 Hz", "hi": "1096.44 Hz"}, {"en": "812 Hz", "hi": "812 Hz"}, {"en": "651.13 Hz", "hi": "651.13 Hz"}, {"en": "1078.44 Hz", "hi": "1078.44 Hz"}]}, {"id": "physics-experimental-skills_Q070", "difficulty": "hard", "question": {"en": "[Olympiad] Block (1 kg) slides on smooth wedge (6 kg, θ = 30°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 6 kg, 30° वेज पर 1 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "0.693 m/s²", "hi": "0.693 m/s²"}, {"en": "5.0 m/s²", "hi": "5.0 m/s²"}, {"en": "1.429 m/s²", "hi": "1.429 m/s²"}, {"en": "1.386 m/s²", "hi": "1.386 m/s²"}]}, {"id": "physics-experimental-skills_Q071", "difficulty": "hard", "question": {"en": "[JEE Main/Adv] For Experimental Skills and Practical Physics: if Z = A^1 B^1 / C^2 with % errors 1.1%, 1.3%, 3.1%, maximum % error in Z is:", "hi": "[JEE Main/Adv] प्रयोगात्मक कौशल और प्रायोगिक भौतिकी: यदि Z = A^1 B^1 / C^2 में % त्रुटियाँ क्रमशः 1.1%, 1.3%, 3.1% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "6.0%", "hi": "6.0%"}, {"en": "8.6%", "hi": "8.6%"}, {"en": "10.0%", "hi": "10.0%"}, {"en": "5.5%", "hi": "5.5%"}]}, {"id": "physics-experimental-skills_Q072", "difficulty": "hard", "question": {"en": "[JEE Adv] A particle is launched at u = 36 m/s at θ = 75° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 36 m/s व θ = 75° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "4.34 m", "hi": "4.34 m"}, {"en": "17.36 m", "hi": "17.36 m"}, {"en": "8.68 m", "hi": "8.68 m"}, {"en": "129.6 m", "hi": "129.6 m"}]}, {"id": "physics-experimental-skills_Q073", "difficulty": "hard", "question": {"en": "[JEE Main] Masses 13 kg and 33 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 13 kg व 33 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "230 N", "hi": "230 N"}, {"en": "198.52 N", "hi": "198.52 N"}, {"en": "130 N", "hi": "130 N"}, {"en": "186.52 N", "hi": "186.52 N"}]}, {"id": "physics-experimental-skills_Q074", "difficulty": "hard", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 3 kg, R = 5 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 3 kg, R = 5 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "112.5 kg·m²", "hi": "112.5 kg·m²"}, {"en": "93.75 kg·m²", "hi": "93.75 kg·m²"}, {"en": "18.75 kg·m²", "hi": "18.75 kg·m²"}, {"en": "37.5 kg·m²", "hi": "37.5 kg·m²"}]}, {"id": "physics-experimental-skills_Q075", "difficulty": "hard", "question": {"en": "[JEE Main] A reversible Carnot engine works between 1018 K and 390 K. Its maximum efficiency is:", "hi": "[JEE Main] 1018 K व 390 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "74.19%", "hi": "74.19%"}, {"en": "61.69%", "hi": "61.69%"}, {"en": "46.27%", "hi": "46.27%"}, {"en": "38.31%", "hi": "38.31%"}]}, {"id": "physics-experimental-skills_Q076", "difficulty": "hard", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 51 Ω, L = 7 H, C = 8 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 51 Ω, L = 7 H, C = 8 μF) का गुणता कारक Q है:"}, "options": [{"en": "18.34", "hi": "18.34"}, {"en": "33.34", "hi": "33.34"}, {"en": "9.17", "hi": "9.17"}, {"en": "36.68", "hi": "36.68"}]}, {"id": "physics-experimental-skills_Q077", "difficulty": "hard", "question": {"en": "[JEE Main] Sound source (590 Hz) approaches a stationary listener at 16 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 590 Hz ध्वनि स्रोत 16 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "563.48 Hz", "hi": "563.48 Hz"}, {"en": "637.14 Hz", "hi": "637.14 Hz"}, {"en": "590 Hz", "hi": "590 Hz"}, {"en": "619.14 Hz", "hi": "619.14 Hz"}]}, {"id": "physics-experimental-skills_Q078", "difficulty": "hard", "question": {"en": "[JEE Main/Adv] For Experimental Skills and Practical Physics: if Z = A^1 B^3 / C^3 with % errors 1.4%, 0.7%, 3.3%, maximum % error in Z is:", "hi": "[JEE Main/Adv] प्रयोगात्मक कौशल और प्रायोगिक भौतिकी: यदि Z = A^1 B^3 / C^3 में % त्रुटियाँ क्रमशः 1.4%, 0.7%, 3.3% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "5.4%", "hi": "5.4%"}, {"en": "13.4%", "hi": "13.4%"}, {"en": "14.8%", "hi": "14.8%"}, {"en": "9.2%", "hi": "9.2%"}]}, {"id": "physics-experimental-skills_Q079", "difficulty": "hard", "question": {"en": "[JEE Adv] A particle is launched at u = 53 m/s at θ = 53° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 53 m/s व θ = 53° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "203.48 m", "hi": "203.48 m"}, {"en": "101.74 m", "hi": "101.74 m"}, {"en": "50.87 m", "hi": "50.87 m"}, {"en": "280.9 m", "hi": "280.9 m"}]}, {"id": "physics-experimental-skills_Q080", "difficulty": "hard", "question": {"en": "[JEE Main] Masses 4 kg and 35 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 4 kg व 35 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "71.79 N", "hi": "71.79 N"}, {"en": "195 N", "hi": "195 N"}, {"en": "83.79 N", "hi": "83.79 N"}, {"en": "40 N", "hi": "40 N"}]}, {"id": "physics-experimental-skills_Q081", "difficulty": "hard", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 22 kg, R = 4 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 22 kg, R = 4 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "176.0 kg·m²", "hi": "176.0 kg·m²"}, {"en": "440.0 kg·m²", "hi": "440.0 kg·m²"}, {"en": "88.0 kg·m²", "hi": "88.0 kg·m²"}, {"en": "528.0 kg·m²", "hi": "528.0 kg·m²"}]}, {"id": "physics-experimental-skills_Q082", "difficulty": "hard", "question": {"en": "[JEE Main] A reversible Carnot engine works between 748 K and 400 K. Its maximum efficiency is:", "hi": "[JEE Main] 748 K व 400 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "53.48%", "hi": "53.48%"}, {"en": "46.52%", "hi": "46.52%"}, {"en": "59.02%", "hi": "59.02%"}, {"en": "34.89%", "hi": "34.89%"}]}, {"id": "physics-experimental-skills_Q083", "difficulty": "hard", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 21 Ω, L = 3 H, C = 16 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 21 Ω, L = 3 H, C = 16 μF) का गुणता कारक Q है:"}, "options": [{"en": "20.62", "hi": "20.62"}, {"en": "35.62", "hi": "35.62"}, {"en": "41.24", "hi": "41.24"}, {"en": "10.31", "hi": "10.31"}]}, {"id": "physics-experimental-skills_Q084", "difficulty": "hard", "question": {"en": "[JEE Main] Sound source (753 Hz) approaches a stationary listener at 24 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 753 Hz ध्वनि स्रोत 24 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "828.19 Hz", "hi": "828.19 Hz"}, {"en": "703.35 Hz", "hi": "703.35 Hz"}, {"en": "753 Hz", "hi": "753 Hz"}, {"en": "810.19 Hz", "hi": "810.19 Hz"}]}, {"id": "physics-experimental-skills_Q085", "difficulty": "hard", "question": {"en": "[Olympiad] Block (5 kg) slides on smooth wedge (6 kg, θ = 53°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 6 kg, 53° वेज पर 5 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "4.545 m/s²", "hi": "4.545 m/s²"}, {"en": "7.986 m/s²", "hi": "7.986 m/s²"}, {"en": "2.615 m/s²", "hi": "2.615 m/s²"}, {"en": "5.23 m/s²", "hi": "5.23 m/s²"}]}, {"id": "physics-experimental-skills_Q086", "difficulty": "hard", "question": {"en": "[JEE Main/Adv] For Experimental Skills and Practical Physics: if Z = A^6 B^2 / C^3 with % errors 1.1%, 1.5%, 3.5%, maximum % error in Z is:", "hi": "[JEE Main/Adv] प्रयोगात्मक कौशल और प्रायोगिक भौतिकी: यदि Z = A^6 B^2 / C^3 में % त्रुटियाँ क्रमशः 1.1%, 1.5%, 3.5% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "21.5%", "hi": "21.5%"}, {"en": "20.1%", "hi": "20.1%"}, {"en": "6.1%", "hi": "6.1%"}, {"en": "14.1%", "hi": "14.1%"}]}, {"id": "physics-experimental-skills_Q087", "difficulty": "hard", "question": {"en": "[JEE Adv] A particle is launched at u = 40 m/s at θ = 37° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 40 m/s व θ = 37° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "204.1 m", "hi": "204.1 m"}, {"en": "160.0 m", "hi": "160.0 m"}, {"en": "102.05 m", "hi": "102.05 m"}, {"en": "51.02 m", "hi": "51.02 m"}]}, {"id": "physics-experimental-skills_Q088", "difficulty": "hard", "question": {"en": "[JEE Main] Masses 6 kg and 33 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 6 kg व 33 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "60 N", "hi": "60 N"}, {"en": "113.54 N", "hi": "113.54 N"}, {"en": "195 N", "hi": "195 N"}, {"en": "101.54 N", "hi": "101.54 N"}]}, {"id": "physics-experimental-skills_Q089", "difficulty": "hard", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 6 kg, R = 1 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 6 kg, R = 1 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "1.5 kg·m²", "hi": "1.5 kg·m²"}, {"en": "7.5 kg·m²", "hi": "7.5 kg·m²"}, {"en": "3.0 kg·m²", "hi": "3.0 kg·m²"}, {"en": "9.0 kg·m²", "hi": "9.0 kg·m²"}]}, {"id": "physics-experimental-skills_Q090", "difficulty": "hard", "question": {"en": "[JEE Main] A reversible Carnot engine works between 1065 K and 299 K. Its maximum efficiency is:", "hi": "[JEE Main] 1065 K व 299 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "28.08%", "hi": "28.08%"}, {"en": "53.94%", "hi": "53.94%"}, {"en": "71.92%", "hi": "71.92%"}, {"en": "84.42%", "hi": "84.42%"}]}, {"id": "physics-experimental-skills_Q091", "difficulty": "hard", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 73 Ω, L = 8 H, C = 1 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 73 Ω, L = 8 H, C = 1 μF) का गुणता कारक Q है:"}, "options": [{"en": "38.75", "hi": "38.75"}, {"en": "53.75", "hi": "53.75"}, {"en": "77.5", "hi": "77.5"}, {"en": "19.38", "hi": "19.38"}]}, {"id": "physics-experimental-skills_Q092", "difficulty": "hard", "question": {"en": "[JEE Main] Sound source (284 Hz) approaches a stationary listener at 55 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 284 Hz ध्वनि स्रोत 55 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "244.46 Hz", "hi": "244.46 Hz"}, {"en": "356.81 Hz", "hi": "356.81 Hz"}, {"en": "284 Hz", "hi": "284 Hz"}, {"en": "338.81 Hz", "hi": "338.81 Hz"}]}, {"id": "physics-experimental-skills_Q093", "difficulty": "hard", "question": {"en": "[Olympiad] Block (1 kg) slides on smooth wedge (6 kg, θ = 60°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 6 kg, 60° वेज पर 1 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "0.642 m/s²", "hi": "0.642 m/s²"}, {"en": "1.429 m/s²", "hi": "1.429 m/s²"}, {"en": "8.66 m/s²", "hi": "8.66 m/s²"}, {"en": "1.284 m/s²", "hi": "1.284 m/s²"}]}, {"id": "physics-experimental-skills_Q094", "difficulty": "hard", "question": {"en": "[JEE Main/Adv] For Experimental Skills and Practical Physics: if Z = A^2 B^2 / C^2 with % errors 0.8%, 0.7%, 2.5%, maximum % error in Z is:", "hi": "[JEE Main/Adv] प्रयोगात्मक कौशल और प्रायोगिक भौतिकी: यदि Z = A^2 B^2 / C^2 में % त्रुटियाँ क्रमशः 0.8%, 0.7%, 2.5% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "4.0%", "hi": "4.0%"}, {"en": "5.2%", "hi": "5.2%"}, {"en": "8.0%", "hi": "8.0%"}, {"en": "9.4%", "hi": "9.4%"}]}, {"id": "physics-experimental-skills_Q095", "difficulty": "hard", "question": {"en": "[JEE Adv] A particle is launched at u = 22 m/s at θ = 45° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 22 m/s व θ = 45° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "48.4 m", "hi": "48.4 m"}, {"en": "24.2 m (alt 1)", "hi": "24.2 m (alt 1)"}, {"en": "24.2 m", "hi": "24.2 m"}, {"en": "12.1 m", "hi": "12.1 m"}]}, {"id": "physics-experimental-skills_Q096", "difficulty": "hard", "question": {"en": "[JEE Main] Masses 7 kg and 19 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 7 kg व 19 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "114.31 N", "hi": "114.31 N"}, {"en": "130 N", "hi": "130 N"}, {"en": "70 N", "hi": "70 N"}, {"en": "102.31 N", "hi": "102.31 N"}]}, {"id": "physics-experimental-skills_Q097", "difficulty": "hard", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 23 kg, R = 1 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 23 kg, R = 1 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "11.5 kg·m²", "hi": "11.5 kg·m²"}, {"en": "5.75 kg·m²", "hi": "5.75 kg·m²"}, {"en": "34.5 kg·m²", "hi": "34.5 kg·m²"}, {"en": "28.75 kg·m²", "hi": "28.75 kg·m²"}]}, {"id": "physics-experimental-skills_Q098", "difficulty": "hard", "question": {"en": "[JEE Main] A reversible Carnot engine works between 938 K and 289 K. Its maximum efficiency is:", "hi": "[JEE Main] 938 K व 289 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "51.89%", "hi": "51.89%"}, {"en": "81.69%", "hi": "81.69%"}, {"en": "69.19%", "hi": "69.19%"}, {"en": "30.81%", "hi": "30.81%"}]}, {"id": "physics-experimental-skills_Q099", "difficulty": "hard", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 31 Ω, L = 8 H, C = 4 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 31 Ω, L = 8 H, C = 4 μF) का गुणता कारक Q है:"}, "options": [{"en": "45.62", "hi": "45.62"}, {"en": "22.81", "hi": "22.81"}, {"en": "91.24", "hi": "91.24"}, {"en": "60.62", "hi": "60.62"}]}, {"id": "physics-experimental-skills_Q100", "difficulty": "hard", "question": {"en": "[JEE Main] Sound source (341 Hz) approaches a stationary listener at 18 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 341 Hz ध्वनि स्रोत 18 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "323.85 Hz", "hi": "323.85 Hz"}, {"en": "378.06 Hz", "hi": "378.06 Hz"}, {"en": "341 Hz", "hi": "341 Hz"}, {"en": "360.06 Hz", "hi": "360.06 Hz"}]}, {"id": "physics-experimental-skills_Q101", "difficulty": "hard", "question": {"en": "[Olympiad] Block (5 kg) slides on smooth wedge (2 kg, θ = 53°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 2 kg, 53° वेज पर 5 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "7.986 m/s²", "hi": "7.986 m/s²"}, {"en": "7.143 m/s²", "hi": "7.143 m/s²"}, {"en": "4.631 m/s²", "hi": "4.631 m/s²"}, {"en": "9.262 m/s²", "hi": "9.262 m/s²"}]}, {"id": "physics-experimental-skills_Q102", "difficulty": "hard", "question": {"en": "[JEE Main/Adv] For Experimental Skills and Practical Physics: if Z = A^4 B^3 / C^4 with % errors 3.2%, 1.2%, 3.1%, maximum % error in Z is:", "hi": "[JEE Main/Adv] प्रयोगात्मक कौशल और प्रायोगिक भौतिकी: यदि Z = A^4 B^3 / C^4 में % त्रुटियाँ क्रमशः 3.2%, 1.2%, 3.1% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "21.6%", "hi": "21.6%"}, {"en": "30.2%", "hi": "30.2%"}, {"en": "28.8%", "hi": "28.8%"}, {"en": "7.5%", "hi": "7.5%"}]}, {"id": "physics-experimental-skills_Q103", "difficulty": "hard", "question": {"en": "[JEE Adv] A particle is launched at u = 30 m/s at θ = 30° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 30 m/s व θ = 30° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "67.5 m", "hi": "67.5 m"}, {"en": "33.75 m", "hi": "33.75 m"}, {"en": "135.0 m", "hi": "135.0 m"}, {"en": "90.0 m", "hi": "90.0 m"}]}, {"id": "physics-experimental-skills_Q104", "difficulty": "hard", "question": {"en": "[JEE Main] Masses 4 kg and 40 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 4 kg व 40 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "40 N", "hi": "40 N"}, {"en": "72.73 N", "hi": "72.73 N"}, {"en": "84.73 N", "hi": "84.73 N"}, {"en": "220 N", "hi": "220 N"}]}, {"id": "physics-experimental-skills_Q105", "difficulty": "hard", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 6 kg, R = 8 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 6 kg, R = 8 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "96.0 kg·m²", "hi": "96.0 kg·m²"}, {"en": "576.0 kg·m²", "hi": "576.0 kg·m²"}, {"en": "480.0 kg·m²", "hi": "480.0 kg·m²"}, {"en": "192.0 kg·m²", "hi": "192.0 kg·m²"}]}, {"id": "physics-experimental-skills_Q106", "difficulty": "hard", "question": {"en": "[JEE Main] A reversible Carnot engine works between 467 K and 351 K. Its maximum efficiency is:", "hi": "[JEE Main] 467 K व 351 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "37.34%", "hi": "37.34%"}, {"en": "75.16%", "hi": "75.16%"}, {"en": "18.63%", "hi": "18.63%"}, {"en": "24.84%", "hi": "24.84%"}]}, {"id": "physics-experimental-skills_Q107", "difficulty": "hard", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 74 Ω, L = 3 H, C = 25 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 74 Ω, L = 3 H, C = 25 μF) का गुणता कारक Q है:"}, "options": [{"en": "19.68", "hi": "19.68"}, {"en": "2.34", "hi": "2.34"}, {"en": "9.36", "hi": "9.36"}, {"en": "4.68", "hi": "4.68"}]}, {"id": "physics-experimental-skills_Q108", "difficulty": "hard", "question": {"en": "[JEE Main] Sound source (508 Hz) approaches a stationary listener at 40 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 508 Hz ध्वनि स्रोत 40 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "454.53 Hz", "hi": "454.53 Hz"}, {"en": "575.73 Hz", "hi": "575.73 Hz"}, {"en": "508 Hz", "hi": "508 Hz"}, {"en": "593.73 Hz", "hi": "593.73 Hz"}]}, {"id": "physics-experimental-skills_Q109", "difficulty": "hard", "question": {"en": "[Olympiad] Block (5 kg) slides on smooth wedge (4 kg, θ = 30°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 4 kg, 30° वेज पर 5 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "5.556 m/s²", "hi": "5.556 m/s²"}, {"en": "8.248 m/s²", "hi": "8.248 m/s²"}, {"en": "5.0 m/s²", "hi": "5.0 m/s²"}, {"en": "4.124 m/s²", "hi": "4.124 m/s²"}]}, {"id": "physics-experimental-skills_Q110", "difficulty": "hard", "question": {"en": "[JEE Main/Adv] For Experimental Skills and Practical Physics: if Z = A^3 B^1 / C^1 with % errors 0.5%, 3.5%, 1.8%, maximum % error in Z is:", "hi": "[JEE Main/Adv] प्रयोगात्मक कौशल और प्रायोगिक भौतिकी: यदि Z = A^3 B^1 / C^1 में % त्रुटियाँ क्रमशः 0.5%, 3.5%, 1.8% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "5.8%", "hi": "5.8%"}, {"en": "0.2%", "hi": "0.2%"}, {"en": "6.8%", "hi": "6.8%"}, {"en": "8.2%", "hi": "8.2%"}]}, {"id": "physics-experimental-skills_Q111", "difficulty": "hard", "question": {"en": "[JEE Adv] A particle is launched at u = 62 m/s at θ = 53° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 62 m/s व θ = 53° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "278.44 m", "hi": "278.44 m"}, {"en": "69.61 m", "hi": "69.61 m"}, {"en": "384.4 m", "hi": "384.4 m"}, {"en": "139.22 m", "hi": "139.22 m"}]}, {"id": "physics-experimental-skills_Q112", "difficulty": "hard", "question": {"en": "[JEE Main] Masses 11 kg and 38 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 11 kg व 38 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "182.61 N", "hi": "182.61 N"}, {"en": "110 N", "hi": "110 N"}, {"en": "245 N", "hi": "245 N"}, {"en": "170.61 N", "hi": "170.61 N"}]}, {"id": "physics-experimental-skills_Q113", "difficulty": "hard", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 22 kg, R = 6 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 22 kg, R = 6 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "1188.0 kg·m²", "hi": "1188.0 kg·m²"}, {"en": "198.0 kg·m²", "hi": "198.0 kg·m²"}, {"en": "396.0 kg·m²", "hi": "396.0 kg·m²"}, {"en": "990.0 kg·m²", "hi": "990.0 kg·m²"}]}, {"id": "physics-experimental-skills_Q114", "difficulty": "hard", "question": {"en": "[JEE Main] A reversible Carnot engine works between 1199 K and 419 K. Its maximum efficiency is:", "hi": "[JEE Main] 1199 K व 419 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "34.95%", "hi": "34.95%"}, {"en": "77.55%", "hi": "77.55%"}, {"en": "65.05%", "hi": "65.05%"}, {"en": "48.79%", "hi": "48.79%"}]}, {"id": "physics-experimental-skills_Q115", "difficulty": "hard", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 66 Ω, L = 4 H, C = 16 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 66 Ω, L = 4 H, C = 16 μF) का गुणता कारक Q है:"}, "options": [{"en": "7.58", "hi": "7.58"}, {"en": "15.16", "hi": "15.16"}, {"en": "22.58", "hi": "22.58"}, {"en": "3.79", "hi": "3.79"}]}, {"id": "physics-experimental-skills_Q116", "difficulty": "hard", "question": {"en": "[JEE Main] Sound source (366 Hz) approaches a stationary listener at 41 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 366 Hz ध्वनि स्रोत 41 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "434.19 Hz", "hi": "434.19 Hz"}, {"en": "416.19 Hz", "hi": "416.19 Hz"}, {"en": "326.61 Hz", "hi": "326.61 Hz"}, {"en": "366 Hz", "hi": "366 Hz"}]}, {"id": "physics-experimental-skills_Q117", "difficulty": "hard", "question": {"en": "[Olympiad] Block (1 kg) slides on smooth wedge (6 kg, θ = 37°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 6 kg, 37° वेज पर 1 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "1.51 m/s²", "hi": "1.51 m/s²"}, {"en": "1.429 m/s²", "hi": "1.429 m/s²"}, {"en": "0.755 m/s²", "hi": "0.755 m/s²"}, {"en": "6.018 m/s²", "hi": "6.018 m/s²"}]}, {"id": "physics-experimental-skills_Q118", "difficulty": "hard", "question": {"en": "[JEE Main/Adv] For Experimental Skills and Practical Physics: if Z = A^2 B^5 / C^3 with % errors 1.7%, 1.1%, 0.3%, maximum % error in Z is:", "hi": "[JEE Main/Adv] प्रयोगात्मक कौशल और प्रायोगिक भौतिकी: यदि Z = A^2 B^5 / C^3 में % त्रुटियाँ क्रमशः 1.7%, 1.1%, 0.3% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "9.8%", "hi": "9.8%"}, {"en": "1.2%", "hi": "1.2%"}, {"en": "11.2%", "hi": "11.2%"}, {"en": "3.1%", "hi": "3.1%"}]}, {"id": "physics-experimental-skills_Q119", "difficulty": "hard", "question": {"en": "[JEE Adv] A particle is launched at u = 23 m/s at θ = 53° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 23 m/s व θ = 53° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "9.58 m", "hi": "9.58 m"}, {"en": "52.9 m", "hi": "52.9 m"}, {"en": "38.32 m", "hi": "38.32 m"}, {"en": "19.16 m", "hi": "19.16 m"}]}, {"id": "physics-experimental-skills_Q120", "difficulty": "hard", "question": {"en": "[JEE Main] Masses 16 kg and 28 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 16 kg व 28 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "160 N", "hi": "160 N"}, {"en": "220 N", "hi": "220 N"}, {"en": "215.64 N", "hi": "215.64 N"}, {"en": "203.64 N", "hi": "203.64 N"}]}, {"id": "physics-experimental-skills_Q121", "difficulty": "hard", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 16 kg, R = 6 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 16 kg, R = 6 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "864.0 kg·m²", "hi": "864.0 kg·m²"}, {"en": "144.0 kg·m²", "hi": "144.0 kg·m²"}, {"en": "288.0 kg·m²", "hi": "288.0 kg·m²"}, {"en": "720.0 kg·m²", "hi": "720.0 kg·m²"}]}, {"id": "physics-experimental-skills_Q122", "difficulty": "hard", "question": {"en": "[JEE Main] A reversible Carnot engine works between 1032 K and 377 K. Its maximum efficiency is:", "hi": "[JEE Main] 1032 K व 377 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "75.97%", "hi": "75.97%"}, {"en": "36.53%", "hi": "36.53%"}, {"en": "63.47%", "hi": "63.47%"}, {"en": "47.6%", "hi": "47.6%"}]}, {"id": "physics-experimental-skills_Q123", "difficulty": "hard", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 46 Ω, L = 4 H, C = 25 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 46 Ω, L = 4 H, C = 25 μF) का गुणता कारक Q है:"}, "options": [{"en": "8.7", "hi": "8.7"}, {"en": "4.35", "hi": "4.35"}, {"en": "23.7", "hi": "23.7"}, {"en": "17.4", "hi": "17.4"}]}, {"id": "physics-experimental-skills_Q124", "difficulty": "hard", "question": {"en": "[JEE Main] Sound source (820 Hz) approaches a stationary listener at 54 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 820 Hz ध्वनि स्रोत 54 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "820 Hz", "hi": "820 Hz"}, {"en": "974.83 Hz", "hi": "974.83 Hz"}, {"en": "992.83 Hz", "hi": "992.83 Hz"}, {"en": "707.61 Hz", "hi": "707.61 Hz"}]}, {"id": "physics-experimental-skills_Q125", "difficulty": "hard", "question": {"en": "[Olympiad] Block (3 kg) slides on smooth wedge (14 kg, θ = 37°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 14 kg, 37° वेज पर 3 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "6.018 m/s²", "hi": "6.018 m/s²"}, {"en": "1.912 m/s²", "hi": "1.912 m/s²"}, {"en": "1.765 m/s²", "hi": "1.765 m/s²"}, {"en": "0.956 m/s²", "hi": "0.956 m/s²"}]}, {"id": "physics-experimental-skills_Q126", "difficulty": "hard", "question": {"en": "[JEE Main/Adv] For Experimental Skills and Practical Physics: if Z = A^5 B^3 / C^4 with % errors 2.9%, 1.5%, 2.6%, maximum % error in Z is:", "hi": "[JEE Main/Adv] प्रयोगात्मक कौशल और प्रायोगिक भौतिकी: यदि Z = A^5 B^3 / C^4 में % त्रुटियाँ क्रमशः 2.9%, 1.5%, 2.6% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "7.0%", "hi": "7.0%"}, {"en": "20.4%", "hi": "20.4%"}, {"en": "30.8%", "hi": "30.8%"}, {"en": "29.4%", "hi": "29.4%"}]}, {"id": "physics-experimental-skills_Q127", "difficulty": "hard", "question": {"en": "[JEE Adv] A particle is launched at u = 30 m/s at θ = 60° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 30 m/s व θ = 60° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "11.25 m", "hi": "11.25 m"}, {"en": "22.5 m", "hi": "22.5 m"}, {"en": "90.0 m", "hi": "90.0 m"}, {"en": "45.0 m", "hi": "45.0 m"}]}, {"id": "physics-experimental-skills_Q128", "difficulty": "hard", "question": {"en": "[JEE Main] Masses 3 kg and 45 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 3 kg व 45 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "56.25 N", "hi": "56.25 N"}, {"en": "30 N", "hi": "30 N"}, {"en": "240 N", "hi": "240 N"}, {"en": "68.25 N", "hi": "68.25 N"}]}, {"id": "physics-experimental-skills_Q129", "difficulty": "hard", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 6 kg, R = 6 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 6 kg, R = 6 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "324.0 kg·m²", "hi": "324.0 kg·m²"}, {"en": "54.0 kg·m²", "hi": "54.0 kg·m²"}, {"en": "108.0 kg·m²", "hi": "108.0 kg·m²"}, {"en": "270.0 kg·m²", "hi": "270.0 kg·m²"}]}, {"id": "physics-experimental-skills_Q130", "difficulty": "hard", "question": {"en": "[JEE Main] A reversible Carnot engine works between 822 K and 220 K. Its maximum efficiency is:", "hi": "[JEE Main] 822 K व 220 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "54.93%", "hi": "54.93%"}, {"en": "73.24%", "hi": "73.24%"}, {"en": "85.74%", "hi": "85.74%"}, {"en": "26.76%", "hi": "26.76%"}]}, {"id": "physics-experimental-skills_Q131", "difficulty": "hard", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 42 Ω, L = 9 H, C = 4 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 42 Ω, L = 9 H, C = 4 μF) का गुणता कारक Q है:"}, "options": [{"en": "35.71", "hi": "35.71"}, {"en": "50.71", "hi": "50.71"}, {"en": "71.42", "hi": "71.42"}, {"en": "17.86", "hi": "17.86"}]}, {"id": "physics-experimental-skills_Q132", "difficulty": "hard", "question": {"en": "[JEE Main] Sound source (870 Hz) approaches a stationary listener at 23 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 870 Hz ध्वनि स्रोत 23 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "933.12 Hz", "hi": "933.12 Hz"}, {"en": "814.88 Hz", "hi": "814.88 Hz"}, {"en": "870 Hz", "hi": "870 Hz"}, {"en": "951.12 Hz", "hi": "951.12 Hz"}]}, {"id": "physics-experimental-skills_Q133", "difficulty": "hard", "question": {"en": "[Olympiad] Block (3 kg) slides on smooth wedge (9 kg, θ = 53°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 9 kg, 53° वेज पर 3 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "2.642 m/s²", "hi": "2.642 m/s²"}, {"en": "1.321 m/s²", "hi": "1.321 m/s²"}, {"en": "7.986 m/s²", "hi": "7.986 m/s²"}, {"en": "2.5 m/s²", "hi": "2.5 m/s²"}]}, {"id": "physics-experimental-skills_Q134", "difficulty": "hard", "question": {"en": "[JEE Main/Adv] For Experimental Skills and Practical Physics: if Z = A^6 B^3 / C^2 with % errors 1.9%, 3.4%, 3.1%, maximum % error in Z is:", "hi": "[JEE Main/Adv] प्रयोगात्मक कौशल और प्रायोगिक भौतिकी: यदि Z = A^6 B^3 / C^2 में % त्रुटियाँ क्रमशः 1.9%, 3.4%, 3.1% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "27.8%", "hi": "27.8%"}, {"en": "7.4%", "hi": "7.4%"}, {"en": "8.4%", "hi": "8.4%"}, {"en": "29.2%", "hi": "29.2%"}]}, {"id": "physics-experimental-skills_Q135", "difficulty": "hard", "question": {"en": "[JEE Adv] A particle is launched at u = 24 m/s at θ = 45° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 24 m/s व θ = 45° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "28.8 m", "hi": "28.8 m"}, {"en": "28.8 m (alt 1)", "hi": "28.8 m (alt 1)"}, {"en": "14.4 m", "hi": "14.4 m"}, {"en": "57.6 m", "hi": "57.6 m"}]}, {"id": "physics-experimental-skills_Q136", "difficulty": "hard", "question": {"en": "[JEE Main] Masses 16 kg and 41 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 16 kg व 41 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "160 N", "hi": "160 N"}, {"en": "230.18 N", "hi": "230.18 N"}, {"en": "285 N", "hi": "285 N"}, {"en": "242.18 N", "hi": "242.18 N"}]}, {"id": "physics-experimental-skills_Q137", "difficulty": "hard", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 5 kg, R = 12 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 5 kg, R = 12 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "900.0 kg·m²", "hi": "900.0 kg·m²"}, {"en": "360.0 kg·m²", "hi": "360.0 kg·m²"}, {"en": "180.0 kg·m²", "hi": "180.0 kg·m²"}, {"en": "1080.0 kg·m²", "hi": "1080.0 kg·m²"}]}, {"id": "physics-experimental-skills_Q138", "difficulty": "hard", "question": {"en": "[JEE Main] A reversible Carnot engine works between 1099 K and 292 K. Its maximum efficiency is:", "hi": "[JEE Main] 1099 K व 292 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "85.93%", "hi": "85.93%"}, {"en": "55.07%", "hi": "55.07%"}, {"en": "73.43%", "hi": "73.43%"}, {"en": "26.57%", "hi": "26.57%"}]}, {"id": "physics-experimental-skills_Q139", "difficulty": "hard", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 57 Ω, L = 4 H, C = 16 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 57 Ω, L = 4 H, C = 16 μF) का गुणता कारक Q है:"}, "options": [{"en": "8.77", "hi": "8.77"}, {"en": "23.77", "hi": "23.77"}, {"en": "4.38", "hi": "4.38"}, {"en": "17.54", "hi": "17.54"}]}, {"id": "physics-experimental-skills_Q140", "difficulty": "hard", "question": {"en": "[JEE Main] Sound source (780 Hz) approaches a stationary listener at 38 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 780 Hz ध्वनि स्रोत 38 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "701.59 Hz", "hi": "701.59 Hz"}, {"en": "878.15 Hz", "hi": "878.15 Hz"}, {"en": "780 Hz", "hi": "780 Hz"}, {"en": "896.15 Hz", "hi": "896.15 Hz"}]}, {"id": "physics-experimental-skills_Q141", "difficulty": "hard", "question": {"en": "[Olympiad] Block (4 kg) slides on smooth wedge (14 kg, θ = 37°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 14 kg, 37° वेज पर 4 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "1.244 m/s²", "hi": "1.244 m/s²"}, {"en": "2.222 m/s²", "hi": "2.222 m/s²"}, {"en": "2.488 m/s²", "hi": "2.488 m/s²"}, {"en": "6.018 m/s²", "hi": "6.018 m/s²"}]}, {"id": "physics-experimental-skills_Q142", "difficulty": "hard", "question": {"en": "[JEE Main/Adv] For Experimental Skills and Practical Physics: if Z = A^2 B^5 / C^2 with % errors 0.8%, 0.7%, 1.1%, maximum % error in Z is:", "hi": "[JEE Main/Adv] प्रयोगात्मक कौशल और प्रायोगिक भौतिकी: यदि Z = A^2 B^5 / C^2 में % त्रुटियाँ क्रमशः 0.8%, 0.7%, 1.1% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "8.7%", "hi": "8.7%"}, {"en": "2.6%", "hi": "2.6%"}, {"en": "0.3%", "hi": "0.3%"}, {"en": "7.3%", "hi": "7.3%"}]}, {"id": "physics-experimental-skills_Q143", "difficulty": "hard", "question": {"en": "[JEE Adv] A particle is launched at u = 62 m/s at θ = 60° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 62 m/s व θ = 60° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "48.05 m", "hi": "48.05 m"}, {"en": "192.2 m", "hi": "192.2 m"}, {"en": "384.4 m", "hi": "384.4 m"}, {"en": "96.1 m", "hi": "96.1 m"}]}, {"id": "physics-experimental-skills_Q144", "difficulty": "hard", "question": {"en": "[JEE Main] Masses 2 kg and 27 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 2 kg व 27 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "49.24 N", "hi": "49.24 N"}, {"en": "20 N", "hi": "20 N"}, {"en": "37.24 N", "hi": "37.24 N"}, {"en": "145 N", "hi": "145 N"}]}, {"id": "physics-experimental-skills_Q145", "difficulty": "hard", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 15 kg, R = 9 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 15 kg, R = 9 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "1518.75 kg·m²", "hi": "1518.75 kg·m²"}, {"en": "303.75 kg·m²", "hi": "303.75 kg·m²"}, {"en": "607.5 kg·m²", "hi": "607.5 kg·m²"}, {"en": "1822.5 kg·m²", "hi": "1822.5 kg·m²"}]}, {"id": "physics-experimental-skills_Q146", "difficulty": "hard", "question": {"en": "[JEE Main] A reversible Carnot engine works between 1009 K and 408 K. Its maximum efficiency is:", "hi": "[JEE Main] 1009 K व 408 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "72.06%", "hi": "72.06%"}, {"en": "40.44%", "hi": "40.44%"}, {"en": "59.56%", "hi": "59.56%"}, {"en": "44.67%", "hi": "44.67%"}]}, {"id": "physics-experimental-skills_Q147", "difficulty": "hard", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 67 Ω, L = 8 H, C = 10 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 67 Ω, L = 8 H, C = 10 μF) का गुणता कारक Q है:"}, "options": [{"en": "6.67", "hi": "6.67"}, {"en": "13.35", "hi": "13.35"}, {"en": "28.35", "hi": "28.35"}, {"en": "26.7", "hi": "26.7"}]}, {"id": "physics-experimental-skills_Q148", "difficulty": "hard", "question": {"en": "[JEE Main] Sound source (884 Hz) approaches a stationary listener at 21 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 884 Hz ध्वनि स्रोत 21 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "832.58 Hz", "hi": "832.58 Hz"}, {"en": "960.19 Hz", "hi": "960.19 Hz"}, {"en": "942.19 Hz", "hi": "942.19 Hz"}, {"en": "884 Hz", "hi": "884 Hz"}]}, {"id": "physics-experimental-skills_Q149", "difficulty": "hard", "question": {"en": "[Olympiad] Block (5 kg) slides on smooth wedge (4 kg, θ = 45°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 4 kg, 45° वेज पर 5 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "5.556 m/s²", "hi": "5.556 m/s²"}, {"en": "7.071 m/s²", "hi": "7.071 m/s²"}, {"en": "3.846 m/s²", "hi": "3.846 m/s²"}, {"en": "7.692 m/s²", "hi": "7.692 m/s²"}]}, {"id": "physics-experimental-skills_Q150", "difficulty": "hard", "question": {"en": "[JEE Main/Adv] For Experimental Skills and Practical Physics: if Z = A^5 B^1 / C^4 with % errors 1.2%, 3.5%, 1.8%, maximum % error in Z is:", "hi": "[JEE Main/Adv] प्रयोगात्मक कौशल और प्रायोगिक भौतिकी: यदि Z = A^5 B^1 / C^4 में % त्रुटियाँ क्रमशः 1.2%, 3.5%, 1.8% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "16.7%", "hi": "16.7%"}, {"en": "6.5%", "hi": "6.5%"}, {"en": "9.7%", "hi": "9.7%"}, {"en": "18.1%", "hi": "18.1%"}]}, {"id": "physics-experimental-skills_Q151", "difficulty": "hard", "question": {"en": "[JEE Adv] A particle is launched at u = 36 m/s at θ = 60° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 36 m/s व θ = 60° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "32.4 m", "hi": "32.4 m"}, {"en": "64.8 m", "hi": "64.8 m"}, {"en": "16.2 m", "hi": "16.2 m"}, {"en": "129.6 m", "hi": "129.6 m"}]}, {"id": "physics-experimental-skills_Q152", "difficulty": "hard", "question": {"en": "[JEE Main] Masses 8 kg and 31 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 8 kg व 31 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "80 N", "hi": "80 N"}, {"en": "127.18 N", "hi": "127.18 N"}, {"en": "195 N", "hi": "195 N"}, {"en": "139.18 N", "hi": "139.18 N"}]}, {"id": "physics-experimental-skills_Q153", "difficulty": "hard", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 4 kg, R = 8 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 4 kg, R = 8 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "128.0 kg·m²", "hi": "128.0 kg·m²"}, {"en": "64.0 kg·m²", "hi": "64.0 kg·m²"}, {"en": "320.0 kg·m²", "hi": "320.0 kg·m²"}, {"en": "384.0 kg·m²", "hi": "384.0 kg·m²"}]}, {"id": "physics-experimental-skills_Q154", "difficulty": "hard", "question": {"en": "[JEE Main] A reversible Carnot engine works between 454 K and 413 K. Its maximum efficiency is:", "hi": "[JEE Main] 454 K व 413 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "21.53%", "hi": "21.53%"}, {"en": "9.03%", "hi": "9.03%"}, {"en": "90.97%", "hi": "90.97%"}, {"en": "6.77%", "hi": "6.77%"}]}, {"id": "physics-experimental-skills_Q155", "difficulty": "hard", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 51 Ω, L = 1 H, C = 8 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 51 Ω, L = 1 H, C = 8 μF) का गुणता कारक Q है:"}, "options": [{"en": "3.46", "hi": "3.46"}, {"en": "6.93", "hi": "6.93"}, {"en": "21.93", "hi": "21.93"}, {"en": "13.86", "hi": "13.86"}]}, {"id": "physics-experimental-skills_Q156", "difficulty": "hard", "question": {"en": "[JEE Main] Sound source (537 Hz) approaches a stationary listener at 62 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 537 Hz ध्वनि स्रोत 62 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "454.18 Hz", "hi": "454.18 Hz"}, {"en": "674.76 Hz", "hi": "674.76 Hz"}, {"en": "656.76 Hz", "hi": "656.76 Hz"}, {"en": "537 Hz", "hi": "537 Hz"}]}, {"id": "physics-experimental-skills_Q157", "difficulty": "hard", "question": {"en": "[Olympiad] Block (1 kg) slides on smooth wedge (13 kg, θ = 30°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 13 kg, 30° वेज पर 1 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "0.654 m/s²", "hi": "0.654 m/s²"}, {"en": "0.327 m/s²", "hi": "0.327 m/s²"}, {"en": "5.0 m/s²", "hi": "5.0 m/s²"}, {"en": "0.714 m/s²", "hi": "0.714 m/s²"}]}, {"id": "physics-experimental-skills_Q158", "difficulty": "hard", "question": {"en": "[JEE Main/Adv] For Experimental Skills and Practical Physics: if Z = A^1 B^2 / C^4 with % errors 0.8%, 0.9%, 1.6%, maximum % error in Z is:", "hi": "[JEE Main/Adv] प्रयोगात्मक कौशल और प्रायोगिक भौतिकी: यदि Z = A^1 B^2 / C^4 में % त्रुटियाँ क्रमशः 0.8%, 0.9%, 1.6% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "5.4%", "hi": "5.4%"}, {"en": "9.0%", "hi": "9.0%"}, {"en": "3.3%", "hi": "3.3%"}, {"en": "10.4%", "hi": "10.4%"}]}, {"id": "physics-experimental-skills_Q159", "difficulty": "hard", "question": {"en": "[JEE Adv] A particle is launched at u = 13 m/s at θ = 30° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 13 m/s व θ = 30° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "16.9 m", "hi": "16.9 m"}, {"en": "25.36 m", "hi": "25.36 m"}, {"en": "12.68 m", "hi": "12.68 m"}, {"en": "6.34 m", "hi": "6.34 m"}]}, {"id": "physics-experimental-skills_Q160", "difficulty": "hard", "question": {"en": "[JEE Main] Masses 9 kg and 43 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 9 kg व 43 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "90 N", "hi": "90 N"}, {"en": "160.85 N", "hi": "160.85 N"}, {"en": "260 N", "hi": "260 N"}, {"en": "148.85 N", "hi": "148.85 N"}]}, {"id": "physics-experimental-skills_Q161", "difficulty": "hard", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 8 kg, R = 6 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 8 kg, R = 6 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "72.0 kg·m²", "hi": "72.0 kg·m²"}, {"en": "432.0 kg·m²", "hi": "432.0 kg·m²"}, {"en": "360.0 kg·m²", "hi": "360.0 kg·m²"}, {"en": "144.0 kg·m²", "hi": "144.0 kg·m²"}]}, {"id": "physics-experimental-skills_Q162", "difficulty": "hard", "question": {"en": "[JEE Main] A reversible Carnot engine works between 1183 K and 232 K. Its maximum efficiency is:", "hi": "[JEE Main] 1183 K व 232 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "92.89%", "hi": "92.89%"}, {"en": "60.29%", "hi": "60.29%"}, {"en": "19.61%", "hi": "19.61%"}, {"en": "80.39%", "hi": "80.39%"}]}, {"id": "physics-experimental-skills_Q163", "difficulty": "hard", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 41 Ω, L = 5 H, C = 8 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 41 Ω, L = 5 H, C = 8 μF) का गुणता कारक Q है:"}, "options": [{"en": "9.64", "hi": "9.64"}, {"en": "38.56", "hi": "38.56"}, {"en": "19.28", "hi": "19.28"}, {"en": "34.28", "hi": "34.28"}]}, {"id": "physics-experimental-skills_Q164", "difficulty": "hard", "question": {"en": "[JEE Main] Sound source (405 Hz) approaches a stationary listener at 36 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 405 Hz ध्वनि स्रोत 36 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "470.96 Hz", "hi": "470.96 Hz"}, {"en": "452.96 Hz", "hi": "452.96 Hz"}, {"en": "366.22 Hz", "hi": "366.22 Hz"}, {"en": "405 Hz", "hi": "405 Hz"}]}, {"id": "physics-experimental-skills_Q165", "difficulty": "hard", "question": {"en": "[Olympiad] Block (3 kg) slides on smooth wedge (1 kg, θ = 37°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 1 kg, 37° वेज पर 3 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "6.91 m/s²", "hi": "6.91 m/s²"}, {"en": "13.82 m/s²", "hi": "13.82 m/s²"}, {"en": "7.5 m/s²", "hi": "7.5 m/s²"}, {"en": "6.018 m/s²", "hi": "6.018 m/s²"}]}, {"id": "physics-experimental-skills_Q166", "difficulty": "hard", "question": {"en": "[JEE Main/Adv] For Experimental Skills and Practical Physics: if Z = A^6 B^4 / C^2 with % errors 1.7%, 2.9%, 2.1%, maximum % error in Z is:", "hi": "[JEE Main/Adv] प्रयोगात्मक कौशल और प्रायोगिक भौतिकी: यदि Z = A^6 B^4 / C^2 में % त्रुटियाँ क्रमशः 1.7%, 2.9%, 2.1% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "6.7%", "hi": "6.7%"}, {"en": "26.0%", "hi": "26.0%"}, {"en": "2.8%", "hi": "2.8%"}, {"en": "27.4%", "hi": "27.4%"}]}, {"id": "physics-experimental-skills_Q167", "difficulty": "hard", "question": {"en": "[JEE Adv] A particle is launched at u = 62 m/s at θ = 75° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 62 m/s व θ = 75° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "12.88 m", "hi": "12.88 m"}, {"en": "25.75 m", "hi": "25.75 m"}, {"en": "384.4 m", "hi": "384.4 m"}, {"en": "51.5 m", "hi": "51.5 m"}]}, {"id": "physics-experimental-skills_Q168", "difficulty": "hard", "question": {"en": "[JEE Main] Masses 16 kg and 40 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 16 kg व 40 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "240.57 N", "hi": "240.57 N"}, {"en": "280 N", "hi": "280 N"}, {"en": "160 N", "hi": "160 N"}, {"en": "228.57 N", "hi": "228.57 N"}]}, {"id": "physics-experimental-skills_Q169", "difficulty": "hard", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 19 kg, R = 9 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 19 kg, R = 9 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "384.75 kg·m²", "hi": "384.75 kg·m²"}, {"en": "2308.5 kg·m²", "hi": "2308.5 kg·m²"}, {"en": "769.5 kg·m²", "hi": "769.5 kg·m²"}, {"en": "1923.75 kg·m²", "hi": "1923.75 kg·m²"}]}, {"id": "physics-experimental-skills_Q170", "difficulty": "hard", "question": {"en": "[JEE Main] A reversible Carnot engine works between 486 K and 248 K. Its maximum efficiency is:", "hi": "[JEE Main] 486 K व 248 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "51.03%", "hi": "51.03%"}, {"en": "36.73%", "hi": "36.73%"}, {"en": "61.47%", "hi": "61.47%"}, {"en": "48.97%", "hi": "48.97%"}]}, {"id": "physics-experimental-skills_Q171", "difficulty": "hard", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 57 Ω, L = 6 H, C = 2 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 57 Ω, L = 6 H, C = 2 μF) का गुणता कारक Q है:"}, "options": [{"en": "30.39", "hi": "30.39"}, {"en": "15.2", "hi": "15.2"}, {"en": "45.39", "hi": "45.39"}, {"en": "60.78", "hi": "60.78"}]}, {"id": "physics-experimental-skills_Q172", "difficulty": "hard", "question": {"en": "[JEE Main] Sound source (345 Hz) approaches a stationary listener at 37 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 345 Hz ध्वनि स्रोत 37 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "387.13 Hz", "hi": "387.13 Hz"}, {"en": "345 Hz", "hi": "345 Hz"}, {"en": "311.14 Hz", "hi": "311.14 Hz"}, {"en": "405.13 Hz", "hi": "405.13 Hz"}]}, {"id": "physics-experimental-skills_Q173", "difficulty": "hard", "question": {"en": "[Olympiad] Block (1 kg) slides on smooth wedge (8 kg, θ = 53°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 8 kg, 53° वेज पर 1 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "1.112 m/s²", "hi": "1.112 m/s²"}, {"en": "7.986 m/s²", "hi": "7.986 m/s²"}, {"en": "0.556 m/s²", "hi": "0.556 m/s²"}, {"en": "1.111 m/s²", "hi": "1.111 m/s²"}]}, {"id": "physics-experimental-skills_Q174", "difficulty": "hard", "question": {"en": "[JEE Main/Adv] For Experimental Skills and Practical Physics: if Z = A^4 B^3 / C^2 with % errors 1.1%, 2.7%, 0.4%, maximum % error in Z is:", "hi": "[JEE Main/Adv] प्रयोगात्मक कौशल और प्रायोगिक भौतिकी: यदि Z = A^4 B^3 / C^2 में % त्रुटियाँ क्रमशः 1.1%, 2.7%, 0.4% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "2.9%", "hi": "2.9%"}, {"en": "4.2%", "hi": "4.2%"}, {"en": "14.7%", "hi": "14.7%"}, {"en": "13.3%", "hi": "13.3%"}]}, {"id": "physics-experimental-skills_Q175", "difficulty": "hard", "question": {"en": "[JEE Adv] A particle is launched at u = 33 m/s at θ = 30° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 33 m/s व θ = 30° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "163.34 m", "hi": "163.34 m"}, {"en": "108.9 m", "hi": "108.9 m"}, {"en": "81.67 m", "hi": "81.67 m"}, {"en": "40.84 m", "hi": "40.84 m"}]}, {"id": "physics-experimental-skills_Q176", "difficulty": "hard", "question": {"en": "[JEE Main] Masses 8 kg and 33 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 8 kg व 33 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "205 N", "hi": "205 N"}, {"en": "80 N", "hi": "80 N"}, {"en": "140.78 N", "hi": "140.78 N"}, {"en": "128.78 N", "hi": "128.78 N"}]}, {"id": "physics-experimental-skills_Q177", "difficulty": "hard", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 11 kg, R = 2 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 11 kg, R = 2 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "55.0 kg·m²", "hi": "55.0 kg·m²"}, {"en": "11.0 kg·m²", "hi": "11.0 kg·m²"}, {"en": "22.0 kg·m²", "hi": "22.0 kg·m²"}, {"en": "66.0 kg·m²", "hi": "66.0 kg·m²"}]}, {"id": "physics-experimental-skills_Q178", "difficulty": "hard", "question": {"en": "[JEE Main] A reversible Carnot engine works between 500 K and 417 K. Its maximum efficiency is:", "hi": "[JEE Main] 500 K व 417 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "16.6%", "hi": "16.6%"}, {"en": "83.4%", "hi": "83.4%"}, {"en": "29.1%", "hi": "29.1%"}, {"en": "12.45%", "hi": "12.45%"}]}, {"id": "physics-experimental-skills_Q179", "difficulty": "hard", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 66 Ω, L = 2 H, C = 1 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 66 Ω, L = 2 H, C = 1 μF) का गुणता कारक Q है:"}, "options": [{"en": "21.43", "hi": "21.43"}, {"en": "10.71", "hi": "10.71"}, {"en": "42.86", "hi": "42.86"}, {"en": "36.43", "hi": "36.43"}]}, {"id": "physics-experimental-skills_Q180", "difficulty": "hard", "question": {"en": "[JEE Main] Sound source (585 Hz) approaches a stationary listener at 47 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 585 Hz ध्वनि स्रोत 47 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "678.84 Hz", "hi": "678.84 Hz"}, {"en": "696.84 Hz", "hi": "696.84 Hz"}, {"en": "513.95 Hz", "hi": "513.95 Hz"}, {"en": "585 Hz", "hi": "585 Hz"}]}, {"id": "physics-experimental-skills_Q181", "difficulty": "hard", "question": {"en": "[Olympiad] Block (2 kg) slides on smooth wedge (12 kg, θ = 30°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 12 kg, 30° वेज पर 2 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "0.693 m/s²", "hi": "0.693 m/s²"}, {"en": "1.429 m/s²", "hi": "1.429 m/s²"}, {"en": "5.0 m/s²", "hi": "5.0 m/s²"}, {"en": "1.386 m/s²", "hi": "1.386 m/s²"}]}, {"id": "physics-experimental-skills_Q182", "difficulty": "hard", "question": {"en": "[JEE Main/Adv] For Experimental Skills and Practical Physics: if Z = A^1 B^5 / C^3 with % errors 3.4%, 1.8%, 1.8%, maximum % error in Z is:", "hi": "[JEE Main/Adv] प्रयोगात्मक कौशल और प्रायोगिक भौतिकी: यदि Z = A^1 B^5 / C^3 में % त्रुटियाँ क्रमशः 3.4%, 1.8%, 1.8% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "0.2%", "hi": "0.2%"}, {"en": "7.0%", "hi": "7.0%"}, {"en": "17.8%", "hi": "17.8%"}, {"en": "19.2%", "hi": "19.2%"}]}, {"id": "physics-experimental-skills_Q183", "difficulty": "hard", "question": {"en": "[JEE Adv] A particle is launched at u = 40 m/s at θ = 30° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 40 m/s व θ = 30° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "60.0 m", "hi": "60.0 m"}, {"en": "160.0 m", "hi": "160.0 m"}, {"en": "120.0 m", "hi": "120.0 m"}, {"en": "240.0 m", "hi": "240.0 m"}]}, {"id": "physics-experimental-skills_Q184", "difficulty": "hard", "question": {"en": "[JEE Main] Masses 8 kg and 42 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 8 kg व 42 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "250 N", "hi": "250 N"}, {"en": "80 N", "hi": "80 N"}, {"en": "134.4 N", "hi": "134.4 N"}, {"en": "146.4 N", "hi": "146.4 N"}]}, {"id": "physics-experimental-skills_Q185", "difficulty": "hard", "question": {"en": "[JEE Main] A reversible Carnot engine works between 780 K and 315 K. Its maximum efficiency is:", "hi": "[JEE Main] 780 K व 315 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "44.71%", "hi": "44.71%"}, {"en": "59.62%", "hi": "59.62%"}, {"en": "72.12%", "hi": "72.12%"}, {"en": "40.38%", "hi": "40.38%"}]}, {"id": "physics-experimental-skills_Q186", "difficulty": "hard", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 29 Ω, L = 3 H, C = 16 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 29 Ω, L = 3 H, C = 16 μF) का गुणता कारक Q है:"}, "options": [{"en": "29.86", "hi": "29.86"}, {"en": "14.93", "hi": "14.93"}, {"en": "7.46", "hi": "7.46"}, {"en": "29.93", "hi": "29.93"}]}, {"id": "physics-experimental-skills_Q187", "difficulty": "hard", "question": {"en": "[JEE Main] Sound source (728 Hz) approaches a stationary listener at 12 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 728 Hz ध्वनि स्रोत 12 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "728 Hz", "hi": "728 Hz"}, {"en": "703.18 Hz", "hi": "703.18 Hz"}, {"en": "772.63 Hz", "hi": "772.63 Hz"}, {"en": "754.63 Hz", "hi": "754.63 Hz"}]}, {"id": "physics-experimental-skills_Q188", "difficulty": "hard", "question": {"en": "[Olympiad] Block (3 kg) slides on smooth wedge (10 kg, θ = 37°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 10 kg, 37° वेज पर 3 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "1.301 m/s²", "hi": "1.301 m/s²"}, {"en": "2.602 m/s²", "hi": "2.602 m/s²"}, {"en": "2.308 m/s²", "hi": "2.308 m/s²"}, {"en": "6.018 m/s²", "hi": "6.018 m/s²"}]}, {"id": "physics-experimental-skills_Q189", "difficulty": "hard", "question": {"en": "[JEE Main/Adv] For Experimental Skills and Practical Physics: if Z = A^2 B^2 / C^2 with % errors 2.9%, 3.5%, 2.9%, maximum % error in Z is:", "hi": "[JEE Main/Adv] प्रयोगात्मक कौशल और प्रायोगिक भौतिकी: यदि Z = A^2 B^2 / C^2 में % त्रुटियाँ क्रमशः 2.9%, 3.5%, 2.9% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "18.6%", "hi": "18.6%"}, {"en": "20.0%", "hi": "20.0%"}, {"en": "4.6%", "hi": "4.6%"}, {"en": "9.3%", "hi": "9.3%"}]}, {"id": "physics-experimental-skills_Q190", "difficulty": "hard", "question": {"en": "[JEE Adv] A particle is launched at u = 37 m/s at θ = 37° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 37 m/s व θ = 37° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "43.66 m", "hi": "43.66 m"}, {"en": "87.32 m", "hi": "87.32 m"}, {"en": "136.9 m", "hi": "136.9 m"}, {"en": "174.64 m", "hi": "174.64 m"}]}, {"id": "physics-experimental-skills_Q191", "difficulty": "hard", "question": {"en": "[JEE Main] Masses 15 kg and 40 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 15 kg व 40 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "230.18 N", "hi": "230.18 N"}, {"en": "218.18 N", "hi": "218.18 N"}, {"en": "150 N", "hi": "150 N"}, {"en": "275 N", "hi": "275 N"}]}, {"id": "physics-experimental-skills_Q192", "difficulty": "hard", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 12 kg, R = 7 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 12 kg, R = 7 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "147.0 kg·m²", "hi": "147.0 kg·m²"}, {"en": "735.0 kg·m²", "hi": "735.0 kg·m²"}, {"en": "882.0 kg·m²", "hi": "882.0 kg·m²"}, {"en": "294.0 kg·m²", "hi": "294.0 kg·m²"}]}, {"id": "physics-experimental-skills_Q193", "difficulty": "hard", "question": {"en": "[JEE Main] A reversible Carnot engine works between 542 K and 347 K. Its maximum efficiency is:", "hi": "[JEE Main] 542 K व 347 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "35.98%", "hi": "35.98%"}, {"en": "64.02%", "hi": "64.02%"}, {"en": "26.98%", "hi": "26.98%"}, {"en": "48.48%", "hi": "48.48%"}]}, {"id": "physics-experimental-skills_Q194", "difficulty": "hard", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 52 Ω, L = 2 H, C = 4 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 52 Ω, L = 2 H, C = 4 μF) का गुणता कारक Q है:"}, "options": [{"en": "6.8", "hi": "6.8"}, {"en": "28.6", "hi": "28.6"}, {"en": "27.2", "hi": "27.2"}, {"en": "13.6", "hi": "13.6"}]}, {"id": "physics-experimental-skills_Q195", "difficulty": "hard", "question": {"en": "[JEE Main] Sound source (915 Hz) approaches a stationary listener at 38 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 915 Hz ध्वनि स्रोत 38 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "1048.13 Hz", "hi": "1048.13 Hz"}, {"en": "915 Hz", "hi": "915 Hz"}, {"en": "823.02 Hz", "hi": "823.02 Hz"}, {"en": "1030.13 Hz", "hi": "1030.13 Hz"}]}, {"id": "physics-experimental-skills_Q196", "difficulty": "hard", "question": {"en": "[Olympiad] Block (3 kg) slides on smooth wedge (11 kg, θ = 45°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 11 kg, 45° वेज पर 3 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "1.2 m/s²", "hi": "1.2 m/s²"}, {"en": "2.143 m/s²", "hi": "2.143 m/s²"}, {"en": "7.071 m/s²", "hi": "7.071 m/s²"}, {"en": "2.4 m/s²", "hi": "2.4 m/s²"}]}, {"id": "physics-experimental-skills_Q197", "difficulty": "hard", "question": {"en": "[JEE Main/Adv] For Experimental Skills and Practical Physics: if Z = A^4 B^3 / C^1 with % errors 1.2%, 1.9%, 1.6%, maximum % error in Z is:", "hi": "[JEE Main/Adv] प्रयोगात्मक कौशल और प्रायोगिक भौतिकी: यदि Z = A^4 B^3 / C^1 में % त्रुटियाँ क्रमशः 1.2%, 1.9%, 1.6% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "4.7%", "hi": "4.7%"}, {"en": "13.5%", "hi": "13.5%"}, {"en": "12.1%", "hi": "12.1%"}, {"en": "0.7%", "hi": "0.7%"}]}, {"id": "physics-experimental-skills_Q198", "difficulty": "hard", "question": {"en": "[JEE Adv] A particle is launched at u = 22 m/s at θ = 15° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 22 m/s व θ = 15° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "22.58 m", "hi": "22.58 m"}, {"en": "48.4 m", "hi": "48.4 m"}, {"en": "45.16 m", "hi": "45.16 m"}, {"en": "90.32 m", "hi": "90.32 m"}]}, {"id": "physics-experimental-skills_Q199", "difficulty": "hard", "question": {"en": "[JEE Main] Masses 3 kg and 20 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 3 kg व 20 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "30 N", "hi": "30 N"}, {"en": "52.17 N", "hi": "52.17 N"}, {"en": "115 N", "hi": "115 N"}, {"en": "64.17 N", "hi": "64.17 N"}]}, {"id": "physics-experimental-skills_Q200", "difficulty": "hard", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 7 kg, R = 11 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 7 kg, R = 11 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "1270.5 kg·m²", "hi": "1270.5 kg·m²"}, {"en": "423.5 kg·m²", "hi": "423.5 kg·m²"}, {"en": "211.75 kg·m²", "hi": "211.75 kg·m²"}, {"en": "1058.75 kg·m²", "hi": "1058.75 kg·m²"}]}, {"id": "physics-experimental-skills_Q201", "difficulty": "hard", "question": {"en": "[JEE Main] A reversible Carnot engine works between 787 K and 295 K. Its maximum efficiency is:", "hi": "[JEE Main] 787 K व 295 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "75.02%", "hi": "75.02%"}, {"en": "37.48%", "hi": "37.48%"}, {"en": "62.52%", "hi": "62.52%"}, {"en": "46.89%", "hi": "46.89%"}]}, {"id": "physics-experimental-skills_Q202", "difficulty": "hard", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 23 Ω, L = 6 H, C = 10 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 23 Ω, L = 6 H, C = 10 μF) का गुणता कारक Q है:"}, "options": [{"en": "16.84", "hi": "16.84"}, {"en": "33.68", "hi": "33.68"}, {"en": "67.36", "hi": "67.36"}, {"en": "48.68", "hi": "48.68"}]}, {"id": "physics-experimental-skills_Q203", "difficulty": "hard", "question": {"en": "[JEE Main] Sound source (289 Hz) approaches a stationary listener at 85 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 289 Hz ध्वनि स्रोत 85 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "231.2 Hz", "hi": "231.2 Hz"}, {"en": "385.33 Hz", "hi": "385.33 Hz"}, {"en": "403.33 Hz", "hi": "403.33 Hz"}, {"en": "289 Hz", "hi": "289 Hz"}]}, {"id": "physics-experimental-skills_Q204", "difficulty": "hard", "question": {"en": "[Olympiad] Block (4 kg) slides on smooth wedge (5 kg, θ = 53°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 5 kg, 53° वेज पर 4 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "4.444 m/s²", "hi": "4.444 m/s²"}, {"en": "5.092 m/s²", "hi": "5.092 m/s²"}, {"en": "7.986 m/s²", "hi": "7.986 m/s²"}, {"en": "2.546 m/s²", "hi": "2.546 m/s²"}]}, {"id": "physics-experimental-skills_Q205", "difficulty": "hard", "question": {"en": "[JEE Main/Adv] For Experimental Skills and Practical Physics: if Z = A^1 B^2 / C^2 with % errors 2.8%, 0.4%, 3.3%, maximum % error in Z is:", "hi": "[JEE Main/Adv] प्रयोगात्मक कौशल और प्रायोगिक भौतिकी: यदि Z = A^1 B^2 / C^2 में % त्रुटियाँ क्रमशः 2.8%, 0.4%, 3.3% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "10.2%", "hi": "10.2%"}, {"en": "8.6%", "hi": "8.6%"}, {"en": "6.5%", "hi": "6.5%"}, {"en": "11.6%", "hi": "11.6%"}]}, {"id": "physics-experimental-skills_Q206", "difficulty": "hard", "question": {"en": "[JEE Main] Masses 10 kg and 21 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 10 kg व 21 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "100 N", "hi": "100 N"}, {"en": "147.48 N", "hi": "147.48 N"}, {"en": "135.48 N", "hi": "135.48 N"}, {"en": "155 N", "hi": "155 N"}]}, {"id": "physics-experimental-skills_Q207", "difficulty": "hard", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 14 kg, R = 6 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 14 kg, R = 6 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "252.0 kg·m²", "hi": "252.0 kg·m²"}, {"en": "126.0 kg·m²", "hi": "126.0 kg·m²"}, {"en": "756.0 kg·m²", "hi": "756.0 kg·m²"}, {"en": "630.0 kg·m²", "hi": "630.0 kg·m²"}]}, {"id": "physics-experimental-skills_Q208", "difficulty": "hard", "question": {"en": "[JEE Main] A reversible Carnot engine works between 482 K and 404 K. Its maximum efficiency is:", "hi": "[JEE Main] 482 K व 404 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "12.13%", "hi": "12.13%"}, {"en": "28.68%", "hi": "28.68%"}, {"en": "16.18%", "hi": "16.18%"}, {"en": "83.82%", "hi": "83.82%"}]}, {"id": "physics-experimental-skills_Q209", "difficulty": "hard", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 54 Ω, L = 6 H, C = 4 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 54 Ω, L = 6 H, C = 4 μF) का गुणता कारक Q है:"}, "options": [{"en": "37.68", "hi": "37.68"}, {"en": "22.68", "hi": "22.68"}, {"en": "11.34", "hi": "11.34"}, {"en": "45.36", "hi": "45.36"}]}, {"id": "physics-experimental-skills_Q210", "difficulty": "hard", "question": {"en": "[JEE Main] Sound source (489 Hz) approaches a stationary listener at 37 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 489 Hz ध्वनि स्रोत 37 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "441.01 Hz", "hi": "441.01 Hz"}, {"en": "548.71 Hz", "hi": "548.71 Hz"}, {"en": "566.71 Hz", "hi": "566.71 Hz"}, {"en": "489 Hz", "hi": "489 Hz"}]}, {"id": "physics-experimental-skills_Q211", "difficulty": "olympiad", "question": {"en": "[Olympiad] Block (3 kg) slides on smooth wedge (2 kg, θ = 45°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 2 kg, 45° वेज पर 3 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "4.286 m/s²", "hi": "4.286 m/s²"}, {"en": "6.0 m/s²", "hi": "6.0 m/s²"}, {"en": "7.071 m/s²", "hi": "7.071 m/s²"}, {"en": "8.572 m/s²", "hi": "8.572 m/s²"}]}, {"id": "physics-experimental-skills_Q212", "difficulty": "olympiad", "question": {"en": "[JEE Main/Adv] For Experimental Skills and Practical Physics: if Z = A^4 B^1 / C^1 with % errors 3.5%, 1.1%, 2.4%, maximum % error in Z is:", "hi": "[JEE Main/Adv] प्रयोगात्मक कौशल और प्रायोगिक भौतिकी: यदि Z = A^4 B^1 / C^1 में % त्रुटियाँ क्रमशः 3.5%, 1.1%, 2.4% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "18.9%", "hi": "18.9%"}, {"en": "7.0%", "hi": "7.0%"}, {"en": "17.5%", "hi": "17.5%"}, {"en": "15.3%", "hi": "15.3%"}]}, {"id": "physics-experimental-skills_Q213", "difficulty": "olympiad", "question": {"en": "[JEE Adv] A particle is launched at u = 51 m/s at θ = 53° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 51 m/s व θ = 53° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "94.2 m", "hi": "94.2 m"}, {"en": "260.1 m", "hi": "260.1 m"}, {"en": "188.4 m", "hi": "188.4 m"}, {"en": "47.1 m", "hi": "47.1 m"}]}, {"id": "physics-experimental-skills_Q214", "difficulty": "olympiad", "question": {"en": "[JEE Main] Masses 17 kg and 44 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 17 kg व 44 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "245.25 N", "hi": "245.25 N"}, {"en": "170 N", "hi": "170 N"}, {"en": "305 N", "hi": "305 N"}, {"en": "257.25 N", "hi": "257.25 N"}]}, {"id": "physics-experimental-skills_Q215", "difficulty": "olympiad", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 9 kg, R = 7 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 9 kg, R = 7 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "551.25 kg·m²", "hi": "551.25 kg·m²"}, {"en": "661.5 kg·m²", "hi": "661.5 kg·m²"}, {"en": "110.25 kg·m²", "hi": "110.25 kg·m²"}, {"en": "220.5 kg·m²", "hi": "220.5 kg·m²"}]}, {"id": "physics-experimental-skills_Q216", "difficulty": "olympiad", "question": {"en": "[JEE Main] A reversible Carnot engine works between 804 K and 225 K. Its maximum efficiency is:", "hi": "[JEE Main] 804 K व 225 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "54.01%", "hi": "54.01%"}, {"en": "84.51%", "hi": "84.51%"}, {"en": "27.99%", "hi": "27.99%"}, {"en": "72.01%", "hi": "72.01%"}]}, {"id": "physics-experimental-skills_Q217", "difficulty": "olympiad", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 22 Ω, L = 5 H, C = 25 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 22 Ω, L = 5 H, C = 25 μF) का गुणता कारक Q है:"}, "options": [{"en": "40.66", "hi": "40.66"}, {"en": "10.16", "hi": "10.16"}, {"en": "20.33", "hi": "20.33"}, {"en": "35.33", "hi": "35.33"}]}, {"id": "physics-experimental-skills_Q218", "difficulty": "olympiad", "question": {"en": "[JEE Main] Sound source (529 Hz) approaches a stationary listener at 64 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 529 Hz ध्वनि स्रोत 64 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "651.67 Hz", "hi": "651.67 Hz"}, {"en": "445.2 Hz", "hi": "445.2 Hz"}, {"en": "669.67 Hz", "hi": "669.67 Hz"}, {"en": "529 Hz", "hi": "529 Hz"}]}, {"id": "physics-experimental-skills_Q219", "difficulty": "olympiad", "question": {"en": "[Olympiad] Block (4 kg) slides on smooth wedge (14 kg, θ = 53°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 14 kg, 53° वेज पर 4 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "1.162 m/s²", "hi": "1.162 m/s²"}, {"en": "7.986 m/s²", "hi": "7.986 m/s²"}, {"en": "2.222 m/s²", "hi": "2.222 m/s²"}, {"en": "2.324 m/s²", "hi": "2.324 m/s²"}]}, {"id": "physics-experimental-skills_Q220", "difficulty": "olympiad", "question": {"en": "[JEE Main/Adv] For Experimental Skills and Practical Physics: if Z = A^4 B^5 / C^2 with % errors 2.9%, 2.1%, 2.8%, maximum % error in Z is:", "hi": "[JEE Main/Adv] प्रयोगात्मक कौशल और प्रायोगिक भौतिकी: यदि Z = A^4 B^5 / C^2 में % त्रुटियाँ क्रमशः 2.9%, 2.1%, 2.8% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "29.1%", "hi": "29.1%"}, {"en": "27.7%", "hi": "27.7%"}, {"en": "6.7%", "hi": "6.7%"}, {"en": "7.8%", "hi": "7.8%"}]}, {"id": "physics-experimental-skills_Q221", "difficulty": "olympiad", "question": {"en": "[JEE Adv] A particle is launched at u = 12 m/s at θ = 37° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 12 m/s व θ = 37° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "4.59 m", "hi": "4.59 m"}, {"en": "18.36 m", "hi": "18.36 m"}, {"en": "9.18 m", "hi": "9.18 m"}, {"en": "14.4 m", "hi": "14.4 m"}]}, {"id": "physics-experimental-skills_Q222", "difficulty": "olympiad", "question": {"en": "[JEE Main] Masses 14 kg and 45 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 14 kg व 45 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "213.56 N", "hi": "213.56 N"}, {"en": "225.56 N", "hi": "225.56 N"}, {"en": "140 N", "hi": "140 N"}, {"en": "295 N", "hi": "295 N"}]}, {"id": "physics-experimental-skills_Q223", "difficulty": "olympiad", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 13 kg, R = 5 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 13 kg, R = 5 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "406.25 kg·m²", "hi": "406.25 kg·m²"}, {"en": "81.25 kg·m²", "hi": "81.25 kg·m²"}, {"en": "162.5 kg·m²", "hi": "162.5 kg·m²"}, {"en": "487.5 kg·m²", "hi": "487.5 kg·m²"}]}, {"id": "physics-experimental-skills_Q224", "difficulty": "olympiad", "question": {"en": "[JEE Main] A reversible Carnot engine works between 553 K and 346 K. Its maximum efficiency is:", "hi": "[JEE Main] 553 K व 346 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "49.93%", "hi": "49.93%"}, {"en": "37.43%", "hi": "37.43%"}, {"en": "62.57%", "hi": "62.57%"}, {"en": "28.07%", "hi": "28.07%"}]}, {"id": "physics-experimental-skills_Q225", "difficulty": "olympiad", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 65 Ω, L = 3 H, C = 1 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 65 Ω, L = 3 H, C = 1 μF) का गुणता कारक Q है:"}, "options": [{"en": "41.65", "hi": "41.65"}, {"en": "26.65", "hi": "26.65"}, {"en": "13.32", "hi": "13.32"}, {"en": "53.3", "hi": "53.3"}]}, {"id": "physics-experimental-skills_Q226", "difficulty": "olympiad", "question": {"en": "[JEE Main] Sound source (917 Hz) approaches a stationary listener at 41 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 917 Hz ध्वनि स्रोत 41 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "818.32 Hz", "hi": "818.32 Hz"}, {"en": "1042.74 Hz", "hi": "1042.74 Hz"}, {"en": "1060.74 Hz", "hi": "1060.74 Hz"}, {"en": "917 Hz", "hi": "917 Hz"}]}, {"id": "physics-experimental-skills_Q227", "difficulty": "olympiad", "question": {"en": "[Olympiad] Block (4 kg) slides on smooth wedge (3 kg, θ = 30°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 3 kg, 30° वेज पर 4 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "5.714 m/s²", "hi": "5.714 m/s²"}, {"en": "4.33 m/s²", "hi": "4.33 m/s²"}, {"en": "8.66 m/s²", "hi": "8.66 m/s²"}, {"en": "5.0 m/s²", "hi": "5.0 m/s²"}]}, {"id": "physics-experimental-skills_Q228", "difficulty": "olympiad", "question": {"en": "[JEE Main/Adv] For Experimental Skills and Practical Physics: if Z = A^5 B^4 / C^1 with % errors 2.2%, 3.0%, 2.1%, maximum % error in Z is:", "hi": "[JEE Main/Adv] प्रयोगात्मक कौशल और प्रायोगिक भौतिकी: यदि Z = A^5 B^4 / C^1 में % त्रुटियाँ क्रमशः 2.2%, 3.0%, 2.1% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "26.5%", "hi": "26.5%"}, {"en": "1.1%", "hi": "1.1%"}, {"en": "7.3%", "hi": "7.3%"}, {"en": "25.1%", "hi": "25.1%"}]}, {"id": "physics-experimental-skills_Q229", "difficulty": "olympiad", "question": {"en": "[JEE Adv] A particle is launched at u = 57 m/s at θ = 53° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 57 m/s व θ = 53° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "58.84 m", "hi": "58.84 m"}, {"en": "324.9 m", "hi": "324.9 m"}, {"en": "235.34 m", "hi": "235.34 m"}, {"en": "117.67 m", "hi": "117.67 m"}]}, {"id": "physics-experimental-skills_Q230", "difficulty": "olympiad", "question": {"en": "[JEE Main] Masses 11 kg and 23 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 11 kg व 23 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "110 N", "hi": "110 N"}, {"en": "160.82 N", "hi": "160.82 N"}, {"en": "148.82 N", "hi": "148.82 N"}, {"en": "170 N", "hi": "170 N"}]}, {"id": "physics-experimental-skills_Q231", "difficulty": "olympiad", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 18 kg, R = 8 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 18 kg, R = 8 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "1728.0 kg·m²", "hi": "1728.0 kg·m²"}, {"en": "288.0 kg·m²", "hi": "288.0 kg·m²"}, {"en": "1440.0 kg·m²", "hi": "1440.0 kg·m²"}, {"en": "576.0 kg·m²", "hi": "576.0 kg·m²"}]}, {"id": "physics-experimental-skills_Q232", "difficulty": "olympiad", "question": {"en": "[JEE Main] A reversible Carnot engine works between 696 K and 242 K. Its maximum efficiency is:", "hi": "[JEE Main] 696 K व 242 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "65.23%", "hi": "65.23%"}, {"en": "48.92%", "hi": "48.92%"}, {"en": "77.73%", "hi": "77.73%"}, {"en": "34.77%", "hi": "34.77%"}]}, {"id": "physics-experimental-skills_Q233", "difficulty": "olympiad", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 16 Ω, L = 4 H, C = 25 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 16 Ω, L = 4 H, C = 25 μF) का गुणता कारक Q है:"}, "options": [{"en": "40.0", "hi": "40.0"}, {"en": "12.5", "hi": "12.5"}, {"en": "25.0", "hi": "25.0"}, {"en": "50.0", "hi": "50.0"}]}, {"id": "physics-experimental-skills_Q234", "difficulty": "olympiad", "question": {"en": "[JEE Main] Sound source (741 Hz) approaches a stationary listener at 53 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 741 Hz ध्वनि स्रोत 53 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "877.84 Hz", "hi": "877.84 Hz"}, {"en": "895.84 Hz", "hi": "895.84 Hz"}, {"en": "641.07 Hz", "hi": "641.07 Hz"}, {"en": "741 Hz", "hi": "741 Hz"}]}, {"id": "physics-experimental-skills_Q235", "difficulty": "olympiad", "question": {"en": "[Olympiad] Block (5 kg) slides on smooth wedge (2 kg, θ = 30°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 2 kg, 30° वेज पर 5 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "5.0 m/s²", "hi": "5.0 m/s²"}, {"en": "13.324 m/s²", "hi": "13.324 m/s²"}, {"en": "7.143 m/s²", "hi": "7.143 m/s²"}, {"en": "6.662 m/s²", "hi": "6.662 m/s²"}]}, {"id": "physics-experimental-skills_Q236", "difficulty": "olympiad", "question": {"en": "[JEE Main/Adv] For Experimental Skills and Practical Physics: if Z = A^5 B^1 / C^1 with % errors 1.7%, 1.6%, 1.5%, maximum % error in Z is:", "hi": "[JEE Main/Adv] प्रयोगात्मक कौशल और प्रायोगिक भौतिकी: यदि Z = A^5 B^1 / C^1 में % त्रुटियाँ क्रमशः 1.7%, 1.6%, 1.5% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "11.6%", "hi": "11.6%"}, {"en": "13.0%", "hi": "13.0%"}, {"en": "8.4%", "hi": "8.4%"}, {"en": "4.8%", "hi": "4.8%"}]}, {"id": "physics-experimental-skills_Q237", "difficulty": "olympiad", "question": {"en": "[JEE Adv] A particle is launched at u = 65 m/s at θ = 30° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 65 m/s व θ = 30° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "158.44 m", "hi": "158.44 m"}, {"en": "422.5 m", "hi": "422.5 m"}, {"en": "633.76 m", "hi": "633.76 m"}, {"en": "316.88 m", "hi": "316.88 m"}]}, {"id": "physics-experimental-skills_Q238", "difficulty": "olympiad", "question": {"en": "[JEE Main] Masses 9 kg and 41 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 9 kg व 41 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "250 N", "hi": "250 N"}, {"en": "90 N", "hi": "90 N"}, {"en": "159.6 N", "hi": "159.6 N"}, {"en": "147.6 N", "hi": "147.6 N"}]}, {"id": "physics-experimental-skills_Q239", "difficulty": "olympiad", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 14 kg, R = 10 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 14 kg, R = 10 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "2100.0 kg·m²", "hi": "2100.0 kg·m²"}, {"en": "1750.0 kg·m²", "hi": "1750.0 kg·m²"}, {"en": "350.0 kg·m²", "hi": "350.0 kg·m²"}, {"en": "700.0 kg·m²", "hi": "700.0 kg·m²"}]}, {"id": "physics-experimental-skills_Q240", "difficulty": "olympiad", "question": {"en": "[JEE Main] A reversible Carnot engine works between 955 K and 274 K. Its maximum efficiency is:", "hi": "[JEE Main] 955 K व 274 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "83.81%", "hi": "83.81%"}, {"en": "53.48%", "hi": "53.48%"}, {"en": "71.31%", "hi": "71.31%"}, {"en": "28.69%", "hi": "28.69%"}]}, {"id": "physics-experimental-skills_Q241", "difficulty": "olympiad", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 55 Ω, L = 2 H, C = 10 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 55 Ω, L = 2 H, C = 10 μF) का गुणता कारक Q है:"}, "options": [{"en": "4.07", "hi": "4.07"}, {"en": "16.26", "hi": "16.26"}, {"en": "8.13", "hi": "8.13"}, {"en": "23.13", "hi": "23.13"}]}, {"id": "physics-experimental-skills_Q242", "difficulty": "olympiad", "question": {"en": "[JEE Main] Sound source (890 Hz) approaches a stationary listener at 27 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 890 Hz ध्वनि स्रोत 27 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "890 Hz", "hi": "890 Hz"}, {"en": "824.52 Hz", "hi": "824.52 Hz"}, {"en": "966.77 Hz", "hi": "966.77 Hz"}, {"en": "984.77 Hz", "hi": "984.77 Hz"}]}, {"id": "physics-experimental-skills_Q243", "difficulty": "olympiad", "question": {"en": "[Olympiad] Block (4 kg) slides on smooth wedge (9 kg, θ = 60°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 9 kg, 60° वेज पर 4 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "2.886 m/s²", "hi": "2.886 m/s²"}, {"en": "8.66 m/s²", "hi": "8.66 m/s²"}, {"en": "3.077 m/s²", "hi": "3.077 m/s²"}, {"en": "1.443 m/s²", "hi": "1.443 m/s²"}]}, {"id": "physics-experimental-skills_Q244", "difficulty": "olympiad", "question": {"en": "[JEE Main/Adv] For Experimental Skills and Practical Physics: if Z = A^5 B^3 / C^4 with % errors 2.4%, 2.2%, 1.8%, maximum % error in Z is:", "hi": "[JEE Main/Adv] प्रयोगात्मक कौशल और प्रायोगिक भौतिकी: यदि Z = A^5 B^3 / C^4 में % त्रुटियाँ क्रमशः 2.4%, 2.2%, 1.8% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "27.2%", "hi": "27.2%"}, {"en": "25.8%", "hi": "25.8%"}, {"en": "6.4%", "hi": "6.4%"}, {"en": "12.6%", "hi": "12.6%"}]}, {"id": "physics-experimental-skills_Q245", "difficulty": "olympiad", "question": {"en": "[JEE Adv] A particle is launched at u = 52 m/s at θ = 75° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 52 m/s व θ = 75° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "18.11 m", "hi": "18.11 m"}, {"en": "270.4 m", "hi": "270.4 m"}, {"en": "36.22 m", "hi": "36.22 m"}, {"en": "9.05 m", "hi": "9.05 m"}]}, {"id": "physics-experimental-skills_Q246", "difficulty": "olympiad", "question": {"en": "[JEE Main] Masses 3 kg and 41 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 3 kg व 41 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "67.91 N", "hi": "67.91 N"}, {"en": "220 N", "hi": "220 N"}, {"en": "30 N", "hi": "30 N"}, {"en": "55.91 N", "hi": "55.91 N"}]}, {"id": "physics-experimental-skills_Q247", "difficulty": "olympiad", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 9 kg, R = 5 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 9 kg, R = 5 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "337.5 kg·m²", "hi": "337.5 kg·m²"}, {"en": "56.25 kg·m²", "hi": "56.25 kg·m²"}, {"en": "112.5 kg·m²", "hi": "112.5 kg·m²"}, {"en": "281.25 kg·m²", "hi": "281.25 kg·m²"}]}, {"id": "physics-experimental-skills_Q248", "difficulty": "olympiad", "question": {"en": "[JEE Main] A reversible Carnot engine works between 1107 K and 391 K. Its maximum efficiency is:", "hi": "[JEE Main] 1107 K व 391 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "64.68%", "hi": "64.68%"}, {"en": "35.32%", "hi": "35.32%"}, {"en": "48.51%", "hi": "48.51%"}, {"en": "77.18%", "hi": "77.18%"}]}, {"id": "physics-experimental-skills_Q249", "difficulty": "olympiad", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 43 Ω, L = 3 H, C = 2 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 43 Ω, L = 3 H, C = 2 μF) का गुणता कारक Q है:"}, "options": [{"en": "43.48", "hi": "43.48"}, {"en": "28.48", "hi": "28.48"}, {"en": "14.24", "hi": "14.24"}, {"en": "56.96", "hi": "56.96"}]}, {"id": "physics-experimental-skills_Q250", "difficulty": "olympiad", "question": {"en": "[JEE Main] Sound source (450 Hz) approaches a stationary listener at 35 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 450 Hz ध्वनि स्रोत 35 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "519.64 Hz", "hi": "519.64 Hz"}, {"en": "450 Hz", "hi": "450 Hz"}, {"en": "408.0 Hz", "hi": "408.0 Hz"}, {"en": "501.64 Hz", "hi": "501.64 Hz"}]}, {"id": "physics-experimental-skills_Q251", "difficulty": "olympiad", "question": {"en": "[Olympiad] Block (5 kg) slides on smooth wedge (11 kg, θ = 30°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 11 kg, 30° वेज पर 5 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "1.767 m/s²", "hi": "1.767 m/s²"}, {"en": "5.0 m/s²", "hi": "5.0 m/s²"}, {"en": "3.125 m/s²", "hi": "3.125 m/s²"}, {"en": "3.534 m/s²", "hi": "3.534 m/s²"}]}, {"id": "physics-experimental-skills_Q252", "difficulty": "olympiad", "question": {"en": "[JEE Main/Adv] For Experimental Skills and Practical Physics: if Z = A^3 B^5 / C^3 with % errors 2.4%, 0.5%, 0.9%, maximum % error in Z is:", "hi": "[JEE Main/Adv] प्रयोगात्मक कौशल और प्रायोगिक भौतिकी: यदि Z = A^3 B^5 / C^3 में % त्रुटियाँ क्रमशः 2.4%, 0.5%, 0.9% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "12.4%", "hi": "12.4%"}, {"en": "13.8%", "hi": "13.8%"}, {"en": "3.8%", "hi": "3.8%"}, {"en": "7.4%", "hi": "7.4%"}]}, {"id": "physics-experimental-skills_Q253", "difficulty": "olympiad", "question": {"en": "[JEE Adv] A particle is launched at u = 41 m/s at θ = 75° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 41 m/s व θ = 75° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "11.26 m", "hi": "11.26 m"}, {"en": "5.63 m", "hi": "5.63 m"}, {"en": "168.1 m", "hi": "168.1 m"}, {"en": "22.52 m", "hi": "22.52 m"}]}, {"id": "physics-experimental-skills_Q254", "difficulty": "olympiad", "question": {"en": "[JEE Main] Masses 4 kg and 37 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 4 kg व 37 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "72.2 N", "hi": "72.2 N"}, {"en": "40 N", "hi": "40 N"}, {"en": "84.2 N", "hi": "84.2 N"}, {"en": "205 N", "hi": "205 N"}]}, {"id": "physics-experimental-skills_Q255", "difficulty": "olympiad", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 21 kg, R = 12 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 21 kg, R = 12 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "756.0 kg·m²", "hi": "756.0 kg·m²"}, {"en": "1512.0 kg·m²", "hi": "1512.0 kg·m²"}, {"en": "4536.0 kg·m²", "hi": "4536.0 kg·m²"}, {"en": "3780.0 kg·m²", "hi": "3780.0 kg·m²"}]}, {"id": "physics-experimental-skills_Q256", "difficulty": "olympiad", "question": {"en": "[JEE Main] A reversible Carnot engine works between 1086 K and 371 K. Its maximum efficiency is:", "hi": "[JEE Main] 1086 K व 371 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "65.84%", "hi": "65.84%"}, {"en": "34.16%", "hi": "34.16%"}, {"en": "49.38%", "hi": "49.38%"}, {"en": "78.34%", "hi": "78.34%"}]}, {"id": "physics-experimental-skills_Q257", "difficulty": "olympiad", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 18 Ω, L = 2 H, C = 4 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 18 Ω, L = 2 H, C = 4 μF) का गुणता कारक Q है:"}, "options": [{"en": "19.64", "hi": "19.64"}, {"en": "78.56", "hi": "78.56"}, {"en": "39.28", "hi": "39.28"}, {"en": "54.28", "hi": "54.28"}]}, {"id": "physics-experimental-skills_Q258", "difficulty": "olympiad", "question": {"en": "[JEE Main] Sound source (864 Hz) approaches a stationary listener at 79 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 864 Hz ध्वनि स्रोत 79 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "1143.52 Hz", "hi": "1143.52 Hz"}, {"en": "864 Hz", "hi": "864 Hz"}, {"en": "701.1 Hz", "hi": "701.1 Hz"}, {"en": "1125.52 Hz", "hi": "1125.52 Hz"}]}, {"id": "physics-experimental-skills_Q259", "difficulty": "olympiad", "question": {"en": "[Olympiad] Block (2 kg) slides on smooth wedge (13 kg, θ = 45°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 13 kg, 45° वेज पर 2 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "1.333 m/s²", "hi": "1.333 m/s²"}, {"en": "0.714 m/s²", "hi": "0.714 m/s²"}, {"en": "1.428 m/s²", "hi": "1.428 m/s²"}, {"en": "7.071 m/s²", "hi": "7.071 m/s²"}]}, {"id": "physics-experimental-skills_Q260", "difficulty": "olympiad", "question": {"en": "[JEE Main/Adv] For Experimental Skills and Practical Physics: if Z = A^5 B^1 / C^4 with % errors 1.8%, 2.1%, 1.9%, maximum % error in Z is:", "hi": "[JEE Main/Adv] प्रयोगात्मक कौशल और प्रायोगिक भौतिकी: यदि Z = A^5 B^1 / C^4 में % त्रुटियाँ क्रमशः 1.8%, 2.1%, 1.9% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "18.7%", "hi": "18.7%"}, {"en": "20.1%", "hi": "20.1%"}, {"en": "14.5%", "hi": "14.5%"}, {"en": "5.8%", "hi": "5.8%"}]}, {"id": "physics-experimental-skills_Q261", "difficulty": "olympiad", "question": {"en": "[JEE Adv] A particle is launched at u = 65 m/s at θ = 15° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 65 m/s व θ = 15° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "394.2 m", "hi": "394.2 m"}, {"en": "197.1 m", "hi": "197.1 m"}, {"en": "788.4 m", "hi": "788.4 m"}, {"en": "422.5 m", "hi": "422.5 m"}]}, {"id": "physics-experimental-skills_Q262", "difficulty": "olympiad", "question": {"en": "[JEE Main] Masses 6 kg and 44 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 6 kg व 44 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "117.6 N", "hi": "117.6 N"}, {"en": "250 N", "hi": "250 N"}, {"en": "105.6 N", "hi": "105.6 N"}, {"en": "60 N", "hi": "60 N"}]}, {"id": "physics-experimental-skills_Q263", "difficulty": "olympiad", "question": {"en": "[JEE Main] A reversible Carnot engine works between 453 K and 229 K. Its maximum efficiency is:", "hi": "[JEE Main] 453 K व 229 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "49.45%", "hi": "49.45%"}, {"en": "61.95%", "hi": "61.95%"}, {"en": "37.09%", "hi": "37.09%"}, {"en": "50.55%", "hi": "50.55%"}]}, {"id": "physics-experimental-skills_Q264", "difficulty": "olympiad", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 55 Ω, L = 8 H, C = 2 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 55 Ω, L = 8 H, C = 2 μF) का गुणता कारक Q है:"}, "options": [{"en": "72.72", "hi": "72.72"}, {"en": "18.18", "hi": "18.18"}, {"en": "51.36", "hi": "51.36"}, {"en": "36.36", "hi": "36.36"}]}, {"id": "physics-experimental-skills_Q265", "difficulty": "olympiad", "question": {"en": "[JEE Main] Sound source (377 Hz) approaches a stationary listener at 49 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 377 Hz ध्वनि स्रोत 49 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "440.48 Hz", "hi": "440.48 Hz"}, {"en": "458.48 Hz", "hi": "458.48 Hz"}, {"en": "329.51 Hz", "hi": "329.51 Hz"}, {"en": "377 Hz", "hi": "377 Hz"}]}, {"id": "physics-experimental-skills_Q266", "difficulty": "olympiad", "question": {"en": "[Olympiad] Block (4 kg) slides on smooth wedge (8 kg, θ = 37°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 8 kg, 37° वेज पर 4 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "4.07 m/s²", "hi": "4.07 m/s²"}, {"en": "2.035 m/s²", "hi": "2.035 m/s²"}, {"en": "6.018 m/s²", "hi": "6.018 m/s²"}, {"en": "3.333 m/s²", "hi": "3.333 m/s²"}]}, {"id": "physics-experimental-skills_Q267", "difficulty": "olympiad", "question": {"en": "[JEE Main/Adv] For Experimental Skills and Practical Physics: if Z = A^2 B^5 / C^3 with % errors 0.7%, 1.7%, 1.0%, maximum % error in Z is:", "hi": "[JEE Main/Adv] प्रयोगात्मक कौशल और प्रायोगिक भौतिकी: यदि Z = A^2 B^5 / C^3 में % त्रुटियाँ क्रमशः 0.7%, 1.7%, 1.0% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "14.3%", "hi": "14.3%"}, {"en": "4.1%", "hi": "4.1%"}, {"en": "12.9%", "hi": "12.9%"}, {"en": "3.4%", "hi": "3.4%"}]}, {"id": "physics-experimental-skills_Q268", "difficulty": "olympiad", "question": {"en": "[JEE Adv] A particle is launched at u = 28 m/s at θ = 30° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 28 m/s व θ = 30° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "117.6 m", "hi": "117.6 m"}, {"en": "29.4 m", "hi": "29.4 m"}, {"en": "78.4 m", "hi": "78.4 m"}, {"en": "58.8 m", "hi": "58.8 m"}]}, {"id": "physics-experimental-skills_Q269", "difficulty": "olympiad", "question": {"en": "[JEE Main] Masses 16 kg and 22 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 16 kg व 22 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "197.26 N", "hi": "197.26 N"}, {"en": "160 N", "hi": "160 N"}, {"en": "185.26 N", "hi": "185.26 N"}, {"en": "190 N", "hi": "190 N"}]}, {"id": "physics-experimental-skills_Q270", "difficulty": "olympiad", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 5 kg, R = 1 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 5 kg, R = 1 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "6.25 kg·m²", "hi": "6.25 kg·m²"}, {"en": "1.25 kg·m²", "hi": "1.25 kg·m²"}, {"en": "7.5 kg·m²", "hi": "7.5 kg·m²"}, {"en": "2.5 kg·m²", "hi": "2.5 kg·m²"}]}, {"id": "physics-experimental-skills_Q271", "difficulty": "olympiad", "question": {"en": "[JEE Main] A reversible Carnot engine works between 456 K and 278 K. Its maximum efficiency is:", "hi": "[JEE Main] 456 K व 278 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "60.96%", "hi": "60.96%"}, {"en": "29.28%", "hi": "29.28%"}, {"en": "39.04%", "hi": "39.04%"}, {"en": "51.54%", "hi": "51.54%"}]}, {"id": "physics-experimental-skills_Q272", "difficulty": "olympiad", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 79 Ω, L = 7 H, C = 25 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 79 Ω, L = 7 H, C = 25 μF) का गुणता कारक Q है:"}, "options": [{"en": "21.7", "hi": "21.7"}, {"en": "13.4", "hi": "13.4"}, {"en": "3.35", "hi": "3.35"}, {"en": "6.7", "hi": "6.7"}]}, {"id": "physics-experimental-skills_Q273", "difficulty": "olympiad", "question": {"en": "[JEE Main] Sound source (782 Hz) approaches a stationary listener at 66 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 782 Hz ध्वनि स्रोत 66 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "988.36 Hz", "hi": "988.36 Hz"}, {"en": "970.36 Hz", "hi": "970.36 Hz"}, {"en": "782 Hz", "hi": "782 Hz"}, {"en": "654.88 Hz", "hi": "654.88 Hz"}]}, {"id": "physics-experimental-skills_Q274", "difficulty": "olympiad", "question": {"en": "[Olympiad] Block (1 kg) slides on smooth wedge (7 kg, θ = 30°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 7 kg, 30° वेज पर 1 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "1.194 m/s²", "hi": "1.194 m/s²"}, {"en": "1.25 m/s²", "hi": "1.25 m/s²"}, {"en": "5.0 m/s²", "hi": "5.0 m/s²"}, {"en": "0.597 m/s²", "hi": "0.597 m/s²"}]}, {"id": "physics-experimental-skills_Q275", "difficulty": "olympiad", "question": {"en": "[JEE Main/Adv] For Experimental Skills and Practical Physics: if Z = A^4 B^4 / C^3 with % errors 2.3%, 2.9%, 1.0%, maximum % error in Z is:", "hi": "[JEE Main/Adv] प्रयोगात्मक कौशल और प्रायोगिक भौतिकी: यदि Z = A^4 B^4 / C^3 में % त्रुटियाँ क्रमशः 2.3%, 2.9%, 1.0% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "23.8%", "hi": "23.8%"}, {"en": "25.2%", "hi": "25.2%"}, {"en": "6.2%", "hi": "6.2%"}, {"en": "0.6%", "hi": "0.6%"}]}, {"id": "physics-experimental-skills_Q276", "difficulty": "olympiad", "question": {"en": "[JEE Adv] A particle is launched at u = 14 m/s at θ = 30° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 14 m/s व θ = 30° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "14.7 m", "hi": "14.7 m"}, {"en": "29.4 m", "hi": "29.4 m"}, {"en": "19.6 m", "hi": "19.6 m"}, {"en": "7.35 m", "hi": "7.35 m"}]}, {"id": "physics-experimental-skills_Q277", "difficulty": "olympiad", "question": {"en": "[JEE Main] Masses 17 kg and 33 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 17 kg व 33 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "170 N", "hi": "170 N"}, {"en": "224.4 N", "hi": "224.4 N"}, {"en": "250 N", "hi": "250 N"}, {"en": "236.4 N", "hi": "236.4 N"}]}, {"id": "physics-experimental-skills_Q278", "difficulty": "olympiad", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 7 kg, R = 4 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 7 kg, R = 4 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "56.0 kg·m²", "hi": "56.0 kg·m²"}, {"en": "140.0 kg·m²", "hi": "140.0 kg·m²"}, {"en": "168.0 kg·m²", "hi": "168.0 kg·m²"}, {"en": "28.0 kg·m²", "hi": "28.0 kg·m²"}]}, {"id": "physics-experimental-skills_Q279", "difficulty": "olympiad", "question": {"en": "[JEE Main] A reversible Carnot engine works between 1199 K and 224 K. Its maximum efficiency is:", "hi": "[JEE Main] 1199 K व 224 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "18.68%", "hi": "18.68%"}, {"en": "60.99%", "hi": "60.99%"}, {"en": "81.32%", "hi": "81.32%"}, {"en": "93.82%", "hi": "93.82%"}]}, {"id": "physics-experimental-skills_Q280", "difficulty": "olympiad", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 30 Ω, L = 6 H, C = 4 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 30 Ω, L = 6 H, C = 4 μF) का गुणता कारक Q है:"}, "options": [{"en": "81.64", "hi": "81.64"}, {"en": "40.82", "hi": "40.82"}, {"en": "20.41", "hi": "20.41"}, {"en": "55.82", "hi": "55.82"}]}, {"id": "physics-experimental-skills_Q281", "difficulty": "olympiad", "question": {"en": "[JEE Main] Sound source (275 Hz) approaches a stationary listener at 75 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 275 Hz ध्वनि स्रोत 75 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "275 Hz", "hi": "275 Hz"}, {"en": "370.83 Hz", "hi": "370.83 Hz"}, {"en": "225.3 Hz", "hi": "225.3 Hz"}, {"en": "352.83 Hz", "hi": "352.83 Hz"}]}, {"id": "physics-experimental-skills_Q282", "difficulty": "olympiad", "question": {"en": "[Olympiad] Block (2 kg) slides on smooth wedge (12 kg, θ = 53°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 12 kg, 53° वेज पर 2 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "1.429 m/s²", "hi": "1.429 m/s²"}, {"en": "1.448 m/s²", "hi": "1.448 m/s²"}, {"en": "0.724 m/s²", "hi": "0.724 m/s²"}, {"en": "7.986 m/s²", "hi": "7.986 m/s²"}]}, {"id": "physics-experimental-skills_Q283", "difficulty": "olympiad", "question": {"en": "[JEE Main/Adv] For Experimental Skills and Practical Physics: if Z = A^4 B^3 / C^4 with % errors 2.0%, 2.7%, 2.9%, maximum % error in Z is:", "hi": "[JEE Main/Adv] प्रयोगात्मक कौशल और प्रायोगिक भौतिकी: यदि Z = A^4 B^3 / C^4 में % त्रुटियाँ क्रमशः 2.0%, 2.7%, 2.9% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "27.7%", "hi": "27.7%"}, {"en": "29.1%", "hi": "29.1%"}, {"en": "7.6%", "hi": "7.6%"}, {"en": "11.5%", "hi": "11.5%"}]}, {"id": "physics-experimental-skills_Q284", "difficulty": "olympiad", "question": {"en": "[JEE Adv] A particle is launched at u = 14 m/s at θ = 15° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 14 m/s व θ = 15° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "36.58 m", "hi": "36.58 m"}, {"en": "18.29 m", "hi": "18.29 m"}, {"en": "9.14 m", "hi": "9.14 m"}, {"en": "19.6 m", "hi": "19.6 m"}]}, {"id": "physics-experimental-skills_Q285", "difficulty": "olympiad", "question": {"en": "[JEE Main] Masses 5 kg and 43 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 5 kg व 43 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "101.58 N", "hi": "101.58 N"}, {"en": "240 N", "hi": "240 N"}, {"en": "89.58 N", "hi": "89.58 N"}, {"en": "50 N", "hi": "50 N"}]}, {"id": "physics-experimental-skills_Q286", "difficulty": "olympiad", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 18 kg, R = 10 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 18 kg, R = 10 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "900.0 kg·m²", "hi": "900.0 kg·m²"}, {"en": "2700.0 kg·m²", "hi": "2700.0 kg·m²"}, {"en": "2250.0 kg·m²", "hi": "2250.0 kg·m²"}, {"en": "450.0 kg·m²", "hi": "450.0 kg·m²"}]}, {"id": "physics-experimental-skills_Q287", "difficulty": "olympiad", "question": {"en": "[JEE Main] A reversible Carnot engine works between 996 K and 217 K. Its maximum efficiency is:", "hi": "[JEE Main] 996 K व 217 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "21.79%", "hi": "21.79%"}, {"en": "58.66%", "hi": "58.66%"}, {"en": "78.21%", "hi": "78.21%"}, {"en": "90.71%", "hi": "90.71%"}]}, {"id": "physics-experimental-skills_Q288", "difficulty": "olympiad", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 30 Ω, L = 6 H, C = 16 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 30 Ω, L = 6 H, C = 16 μF) का गुणता कारक Q है:"}, "options": [{"en": "10.21", "hi": "10.21"}, {"en": "20.41", "hi": "20.41"}, {"en": "40.82", "hi": "40.82"}, {"en": "35.41", "hi": "35.41"}]}, {"id": "physics-experimental-skills_Q289", "difficulty": "olympiad", "question": {"en": "[JEE Main] Sound source (269 Hz) approaches a stationary listener at 52 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 269 Hz ध्वनि स्रोत 52 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "317.57 Hz", "hi": "317.57 Hz"}, {"en": "335.57 Hz", "hi": "335.57 Hz"}, {"en": "233.32 Hz", "hi": "233.32 Hz"}, {"en": "269 Hz", "hi": "269 Hz"}]}, {"id": "physics-experimental-skills_Q290", "difficulty": "olympiad", "question": {"en": "[Olympiad] Block (3 kg) slides on smooth wedge (13 kg, θ = 30°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 13 kg, 30° वेज पर 3 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "0.945 m/s²", "hi": "0.945 m/s²"}, {"en": "5.0 m/s²", "hi": "5.0 m/s²"}, {"en": "1.875 m/s²", "hi": "1.875 m/s²"}, {"en": "1.89 m/s²", "hi": "1.89 m/s²"}]}, {"id": "physics-experimental-skills_Q291", "difficulty": "olympiad", "question": {"en": "[JEE Main/Adv] For Experimental Skills and Practical Physics: if Z = A^3 B^4 / C^1 with % errors 2.9%, 3.4%, 1.3%, maximum % error in Z is:", "hi": "[JEE Main/Adv] प्रयोगात्मक कौशल और प्रायोगिक भौतिकी: यदि Z = A^3 B^4 / C^1 में % त्रुटियाँ क्रमशः 2.9%, 3.4%, 1.3% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "3.6%", "hi": "3.6%"}, {"en": "23.6%", "hi": "23.6%"}, {"en": "25.0%", "hi": "25.0%"}, {"en": "7.6%", "hi": "7.6%"}]}, {"id": "physics-experimental-skills_Q292", "difficulty": "olympiad", "question": {"en": "[JEE Adv] A particle is launched at u = 59 m/s at θ = 75° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 59 m/s व θ = 75° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "348.1 m", "hi": "348.1 m"}, {"en": "23.32 m", "hi": "23.32 m"}, {"en": "46.64 m", "hi": "46.64 m"}, {"en": "11.66 m", "hi": "11.66 m"}]}, {"id": "physics-experimental-skills_Q293", "difficulty": "olympiad", "question": {"en": "[JEE Main] Masses 10 kg and 43 kg hang over a smooth pulley (g = 10 m/s²). String tension is:", "hi": "[JEE Main] चिकनी घिरनी पर 10 kg व 43 kg द्रव्यमान लटके हैं (g = 10 m/s²)। डोरी में तनाव है:"}, "options": [{"en": "174.26 N", "hi": "174.26 N"}, {"en": "265 N", "hi": "265 N"}, {"en": "100 N", "hi": "100 N"}, {"en": "162.26 N", "hi": "162.26 N"}]}, {"id": "physics-experimental-skills_Q294", "difficulty": "olympiad", "question": {"en": "[JEE Main] Moment of inertia of a uniform disc (M = 13 kg, R = 7 m) about a tangent in its plane is:", "hi": "[JEE Main] एकसमान चकती (M = 13 kg, R = 7 m) का इसके तल में स्पर्शरेखा के परितः जड़त्व आघूर्ण है:"}, "options": [{"en": "318.5 kg·m²", "hi": "318.5 kg·m²"}, {"en": "159.25 kg·m²", "hi": "159.25 kg·m²"}, {"en": "796.25 kg·m²", "hi": "796.25 kg·m²"}, {"en": "955.5 kg·m²", "hi": "955.5 kg·m²"}]}, {"id": "physics-experimental-skills_Q295", "difficulty": "olympiad", "question": {"en": "[JEE Main] A reversible Carnot engine works between 704 K and 282 K. Its maximum efficiency is:", "hi": "[JEE Main] 704 K व 282 K के बीच कार्यरत कार्नो इंजन की अधिकतम दक्षता होगी:"}, "options": [{"en": "40.06%", "hi": "40.06%"}, {"en": "44.95%", "hi": "44.95%"}, {"en": "72.44%", "hi": "72.44%"}, {"en": "59.94%", "hi": "59.94%"}]}, {"id": "physics-experimental-skills_Q296", "difficulty": "olympiad", "question": {"en": "[JEE Adv] Series LCR circuit at resonance has R = 40 Ω, L = 8 H, C = 16 μF. Quality factor Q is:", "hi": "[JEE Adv] अनुनाद पर श्रेणी LCR परिपथ (R = 40 Ω, L = 8 H, C = 16 μF) का गुणता कारक Q है:"}, "options": [{"en": "8.84", "hi": "8.84"}, {"en": "17.68", "hi": "17.68"}, {"en": "35.36", "hi": "35.36"}, {"en": "32.68", "hi": "32.68"}]}, {"id": "physics-experimental-skills_Q297", "difficulty": "olympiad", "question": {"en": "[JEE Main] Sound source (355 Hz) approaches a stationary listener at 85 m/s (v = 340 m/s). Apparent frequency is:", "hi": "[JEE Main] 355 Hz ध्वनि स्रोत 85 m/s से स्थिर श्रोता की ओर आ रहा है (v = 340 m/s)। आभासी आवृत्ति है:"}, "options": [{"en": "355 Hz", "hi": "355 Hz"}, {"en": "491.33 Hz", "hi": "491.33 Hz"}, {"en": "284.0 Hz", "hi": "284.0 Hz"}, {"en": "473.33 Hz", "hi": "473.33 Hz"}]}, {"id": "physics-experimental-skills_Q298", "difficulty": "olympiad", "question": {"en": "[Olympiad] Block (2 kg) slides on smooth wedge (2 kg, θ = 37°) on smooth floor (g = 10 m/s²). Wedge acceleration is:", "hi": "[ओलंपियाड] चिकने फर्श पर 2 kg, 37° वेज पर 2 kg गुटका फिसलता है। वेज का क्षैतिज त्वरण है:"}, "options": [{"en": "6.018 m/s²", "hi": "6.018 m/s²"}, {"en": "5.0 m/s²", "hi": "5.0 m/s²"}, {"en": "7.056 m/s²", "hi": "7.056 m/s²"}, {"en": "3.528 m/s²", "hi": "3.528 m/s²"}]}, {"id": "physics-experimental-skills_Q299", "difficulty": "olympiad", "question": {"en": "[JEE Main/Adv] For Experimental Skills and Practical Physics: if Z = A^6 B^2 / C^1 with % errors 0.4%, 3.2%, 3.1%, maximum % error in Z is:", "hi": "[JEE Main/Adv] प्रयोगात्मक कौशल और प्रायोगिक भौतिकी: यदि Z = A^6 B^2 / C^1 में % त्रुटियाँ क्रमशः 0.4%, 3.2%, 3.1% हैं, तो Z में अधिकतम % त्रुटि होगी:"}, "options": [{"en": "6.7%", "hi": "6.7%"}, {"en": "0.9%", "hi": "0.9%"}, {"en": "13.3%", "hi": "13.3%"}, {"en": "11.9%", "hi": "11.9%"}]}, {"id": "physics-experimental-skills_Q300", "difficulty": "olympiad", "question": {"en": "[JEE Adv] A particle is launched at u = 59 m/s at θ = 37° to horizontal (g = 10 m/s²). Radius of curvature at peak is:", "hi": "[JEE Adv] u = 59 m/s व θ = 37° पर प्रक्षेपित कण की उच्चतम बिंदु पर वक्रता त्रिज्या (g = 10 m/s²) है:"}, "options": [{"en": "348.1 m", "hi": "348.1 m"}, {"en": "111.01 m", "hi": "111.01 m"}, {"en": "444.04 m", "hi": "444.04 m"}, {"en": "222.02 m", "hi": "222.02 m"}]}], "answerKeys": {"physics-experimental-skills_Q001": {"correctOption": 0, "explanation": {"en": "v_top = 26 cos75°, R = v_top²/g = 4.53 m.", "hi": "R = (u cos75°)²/g = 4.53 m।"}, "steps": {"en": ["At peak, v = 26 cos75°.", "R = v²/10 = 4.53 m."], "hi": ["शीर्ष पर v = 26 cos75°।", "R = 4.53 m।"]}}, "physics-experimental-skills_Q002": {"correctOption": 1, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 37.33 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 37.33 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 37.33 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 37.33 N।"]}}, "physics-experimental-skills_Q003": {"correctOption": 1, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 20.0 kg·m².", "hi": "I = 1.25 MR² = 20.0 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 20.0 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 20.0 kg·m²।"]}}, "physics-experimental-skills_Q004": {"correctOption": 3, "explanation": {"en": "η = (1 − 209/598)×100% = 65.05%.", "hi": "η = (1 − 209/598)×100% = 65.05%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 65.05%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 65.05%।"]}}, "physics-experimental-skills_Q005": {"correctOption": 2, "explanation": {"en": "Q = (1/R)√(L/C) = 35.5.", "hi": "Q = (1/R)√(L/C) = 35.5।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 35.5."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 35.5।"]}}, "physics-experimental-skills_Q006": {"correctOption": 0, "explanation": {"en": "f′ = f·v/(v − v_s) = 614.07 Hz.", "hi": "f′ = 614.07 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 614.07 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 614.07 Hz।"]}}, "physics-experimental-skills_Q007": {"correctOption": 3, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 1.43 m/s².", "hi": "a_w = 1.43 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 1.43 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 1.43 m/s²।"]}}, "physics-experimental-skills_Q008": {"correctOption": 3, "explanation": {"en": "ΔZ/Z = 5(3.4%) + 4(2.2%) + 1(3.2%) = 29.0%.", "hi": "ΔZ/Z = 29.0%।"}, "steps": {"en": ["Sum weighted % errors: 5(3.4)+4(2.2)+1(3.2).", "Total = 29.0%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 29.0%।"]}}, "physics-experimental-skills_Q009": {"correctOption": 0, "explanation": {"en": "v_top = 14 cos75°, R = v_top²/g = 1.31 m.", "hi": "R = (u cos75°)²/g = 1.31 m।"}, "steps": {"en": ["At peak, v = 14 cos75°.", "R = v²/10 = 1.31 m."], "hi": ["शीर्ष पर v = 14 cos75°।", "R = 1.31 m।"]}}, "physics-experimental-skills_Q010": {"correctOption": 1, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 244.29 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 244.29 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 244.29 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 244.29 N।"]}}, "physics-experimental-skills_Q011": {"correctOption": 1, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 100.0 kg·m².", "hi": "I = 1.25 MR² = 100.0 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 100.0 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 100.0 kg·m²।"]}}, "physics-experimental-skills_Q012": {"correctOption": 1, "explanation": {"en": "η = (1 − 292/1174)×100% = 75.13%.", "hi": "η = (1 − 292/1174)×100% = 75.13%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 75.13%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 75.13%।"]}}, "physics-experimental-skills_Q013": {"correctOption": 1, "explanation": {"en": "Q = (1/R)√(L/C) = 29.42.", "hi": "Q = (1/R)√(L/C) = 29.42।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 29.42."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 29.42।"]}}, "physics-experimental-skills_Q014": {"correctOption": 3, "explanation": {"en": "f′ = f·v/(v − v_s) = 898.18 Hz.", "hi": "f′ = 898.18 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 898.18 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 898.18 Hz।"]}}, "physics-experimental-skills_Q015": {"correctOption": 3, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 1.106 m/s².", "hi": "a_w = 1.106 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 1.106 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 1.106 m/s²।"]}}, "physics-experimental-skills_Q016": {"correctOption": 1, "explanation": {"en": "ΔZ/Z = 6(0.8%) + 4(1.8%) + 3(3.2%) = 21.6%.", "hi": "ΔZ/Z = 21.6%।"}, "steps": {"en": ["Sum weighted % errors: 6(0.8)+4(1.8)+3(3.2).", "Total = 21.6%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 21.6%।"]}}, "physics-experimental-skills_Q017": {"correctOption": 3, "explanation": {"en": "v_top = 13 cos60°, R = v_top²/g = 4.23 m.", "hi": "R = (u cos60°)²/g = 4.23 m।"}, "steps": {"en": ["At peak, v = 13 cos60°.", "R = v²/10 = 4.23 m."], "hi": ["शीर्ष पर v = 13 cos60°।", "R = 4.23 m।"]}}, "physics-experimental-skills_Q018": {"correctOption": 1, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 243.67 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 243.67 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 243.67 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 243.67 N।"]}}, "physics-experimental-skills_Q019": {"correctOption": 0, "explanation": {"en": "η = (1 − 350/832)×100% = 57.93%.", "hi": "η = (1 − 350/832)×100% = 57.93%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 57.93%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 57.93%।"]}}, "physics-experimental-skills_Q020": {"correctOption": 3, "explanation": {"en": "Q = (1/R)√(L/C) = 49.62.", "hi": "Q = (1/R)√(L/C) = 49.62।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 49.62."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 49.62।"]}}, "physics-experimental-skills_Q021": {"correctOption": 3, "explanation": {"en": "f′ = f·v/(v − v_s) = 332.77 Hz.", "hi": "f′ = 332.77 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 332.77 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 332.77 Hz।"]}}, "physics-experimental-skills_Q022": {"correctOption": 2, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 0.323 m/s².", "hi": "a_w = 0.323 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 0.323 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 0.323 m/s²।"]}}, "physics-experimental-skills_Q023": {"correctOption": 1, "explanation": {"en": "ΔZ/Z = 4(1.8%) + 1(1.0%) + 4(1.1%) = 12.6%.", "hi": "ΔZ/Z = 12.6%।"}, "steps": {"en": ["Sum weighted % errors: 4(1.8)+1(1.0)+4(1.1).", "Total = 12.6%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 12.6%।"]}}, "physics-experimental-skills_Q024": {"correctOption": 2, "explanation": {"en": "v_top = 46 cos37°, R = v_top²/g = 134.96 m.", "hi": "R = (u cos37°)²/g = 134.96 m।"}, "steps": {"en": ["At peak, v = 46 cos37°.", "R = v²/10 = 134.96 m."], "hi": ["शीर्ष पर v = 46 cos37°।", "R = 134.96 m।"]}}, "physics-experimental-skills_Q025": {"correctOption": 3, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 173.46 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 173.46 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 173.46 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 173.46 N।"]}}, "physics-experimental-skills_Q026": {"correctOption": 1, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 65.0 kg·m².", "hi": "I = 1.25 MR² = 65.0 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 65.0 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 65.0 kg·m²।"]}}, "physics-experimental-skills_Q027": {"correctOption": 3, "explanation": {"en": "η = (1 − 254/704)×100% = 63.92%.", "hi": "η = (1 − 254/704)×100% = 63.92%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 63.92%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 63.92%।"]}}, "physics-experimental-skills_Q028": {"correctOption": 2, "explanation": {"en": "Q = (1/R)√(L/C) = 25.47.", "hi": "Q = (1/R)√(L/C) = 25.47।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 25.47."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 25.47।"]}}, "physics-experimental-skills_Q029": {"correctOption": 2, "explanation": {"en": "f′ = f·v/(v − v_s) = 406.02 Hz.", "hi": "f′ = 406.02 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 406.02 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 406.02 Hz।"]}}, "physics-experimental-skills_Q030": {"correctOption": 1, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 2.148 m/s².", "hi": "a_w = 2.148 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 2.148 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 2.148 m/s²।"]}}, "physics-experimental-skills_Q031": {"correctOption": 3, "explanation": {"en": "ΔZ/Z = 2(1.9%) + 4(0.9%) + 2(1.2%) = 9.8%.", "hi": "ΔZ/Z = 9.8%।"}, "steps": {"en": ["Sum weighted % errors: 2(1.9)+4(0.9)+2(1.2).", "Total = 9.8%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 9.8%।"]}}, "physics-experimental-skills_Q032": {"correctOption": 2, "explanation": {"en": "v_top = 64 cos53°, R = v_top²/g = 148.35 m.", "hi": "R = (u cos53°)²/g = 148.35 m।"}, "steps": {"en": ["At peak, v = 64 cos53°.", "R = v²/10 = 148.35 m."], "hi": ["शीर्ष पर v = 64 cos53°।", "R = 148.35 m।"]}}, "physics-experimental-skills_Q033": {"correctOption": 1, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 118.71 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 118.71 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 118.71 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 118.71 N।"]}}, "physics-experimental-skills_Q034": {"correctOption": 3, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 156.25 kg·m².", "hi": "I = 1.25 MR² = 156.25 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 156.25 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 156.25 kg·m²।"]}}, "physics-experimental-skills_Q035": {"correctOption": 0, "explanation": {"en": "η = (1 − 282/900)×100% = 68.67%.", "hi": "η = (1 − 282/900)×100% = 68.67%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 68.67%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 68.67%।"]}}, "physics-experimental-skills_Q036": {"correctOption": 1, "explanation": {"en": "Q = (1/R)√(L/C) = 72.98.", "hi": "Q = (1/R)√(L/C) = 72.98।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 72.98."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 72.98।"]}}, "physics-experimental-skills_Q037": {"correctOption": 3, "explanation": {"en": "f′ = f·v/(v − v_s) = 314.32 Hz.", "hi": "f′ = 314.32 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 314.32 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 314.32 Hz।"]}}, "physics-experimental-skills_Q038": {"correctOption": 1, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 0.753 m/s².", "hi": "a_w = 0.753 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 0.753 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 0.753 m/s²।"]}}, "physics-experimental-skills_Q039": {"correctOption": 0, "explanation": {"en": "ΔZ/Z = 2(1.2%) + 3(0.7%) + 4(1.0%) = 8.5%.", "hi": "ΔZ/Z = 8.5%।"}, "steps": {"en": ["Sum weighted % errors: 2(1.2)+3(0.7)+4(1.0).", "Total = 8.5%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 8.5%।"]}}, "physics-experimental-skills_Q040": {"correctOption": 0, "explanation": {"en": "v_top = 24 cos30°, R = v_top²/g = 43.2 m.", "hi": "R = (u cos30°)²/g = 43.2 m।"}, "steps": {"en": ["At peak, v = 24 cos30°.", "R = v²/10 = 43.2 m."], "hi": ["शीर्ष पर v = 24 cos30°।", "R = 43.2 m।"]}}, "physics-experimental-skills_Q041": {"correctOption": 2, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 54.0 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 54.0 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 54.0 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 54.0 N।"]}}, "physics-experimental-skills_Q042": {"correctOption": 0, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 1040.0 kg·m².", "hi": "I = 1.25 MR² = 1040.0 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 1040.0 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 1040.0 kg·m²।"]}}, "physics-experimental-skills_Q043": {"correctOption": 3, "explanation": {"en": "η = (1 − 236/806)×100% = 70.72%.", "hi": "η = (1 − 236/806)×100% = 70.72%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 70.72%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 70.72%।"]}}, "physics-experimental-skills_Q044": {"correctOption": 3, "explanation": {"en": "Q = (1/R)√(L/C) = 38.49.", "hi": "Q = (1/R)√(L/C) = 38.49।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 38.49."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 38.49।"]}}, "physics-experimental-skills_Q045": {"correctOption": 0, "explanation": {"en": "f′ = f·v/(v − v_s) = 607.66 Hz.", "hi": "f′ = 607.66 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 607.66 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 607.66 Hz।"]}}, "physics-experimental-skills_Q046": {"correctOption": 1, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 1.237 m/s².", "hi": "a_w = 1.237 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 1.237 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 1.237 m/s²।"]}}, "physics-experimental-skills_Q047": {"correctOption": 1, "explanation": {"en": "ΔZ/Z = 5(2.9%) + 5(1.0%) + 4(1.1%) = 23.9%.", "hi": "ΔZ/Z = 23.9%।"}, "steps": {"en": ["Sum weighted % errors: 5(2.9)+5(1.0)+4(1.1).", "Total = 23.9%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 23.9%।"]}}, "physics-experimental-skills_Q048": {"correctOption": 1, "explanation": {"en": "v_top = 17 cos53°, R = v_top²/g = 10.47 m.", "hi": "R = (u cos53°)²/g = 10.47 m।"}, "steps": {"en": ["At peak, v = 17 cos53°.", "R = v²/10 = 10.47 m."], "hi": ["शीर्ष पर v = 17 cos53°।", "R = 10.47 m।"]}}, "physics-experimental-skills_Q049": {"correctOption": 3, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 214.35 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 214.35 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 214.35 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 214.35 N।"]}}, "physics-experimental-skills_Q050": {"correctOption": 0, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 157.5 kg·m².", "hi": "I = 1.25 MR² = 157.5 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 157.5 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 157.5 kg·m²।"]}}, "physics-experimental-skills_Q051": {"correctOption": 1, "explanation": {"en": "η = (1 − 205/1135)×100% = 81.94%.", "hi": "η = (1 − 205/1135)×100% = 81.94%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 81.94%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 81.94%।"]}}, "physics-experimental-skills_Q052": {"correctOption": 1, "explanation": {"en": "Q = (1/R)√(L/C) = 94.21.", "hi": "Q = (1/R)√(L/C) = 94.21।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 94.21."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 94.21।"]}}, "physics-experimental-skills_Q053": {"correctOption": 2, "explanation": {"en": "f′ = f·v/(v − v_s) = 645.19 Hz.", "hi": "f′ = 645.19 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 645.19 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 645.19 Hz।"]}}, "physics-experimental-skills_Q054": {"correctOption": 2, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 0.753 m/s².", "hi": "a_w = 0.753 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 0.753 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 0.753 m/s²।"]}}, "physics-experimental-skills_Q055": {"correctOption": 1, "explanation": {"en": "ΔZ/Z = 3(0.7%) + 5(2.7%) + 3(3.4%) = 25.8%.", "hi": "ΔZ/Z = 25.8%।"}, "steps": {"en": ["Sum weighted % errors: 3(0.7)+5(2.7)+3(3.4).", "Total = 25.8%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 25.8%।"]}}, "physics-experimental-skills_Q056": {"correctOption": 2, "explanation": {"en": "v_top = 43 cos75°, R = v_top²/g = 12.39 m.", "hi": "R = (u cos75°)²/g = 12.39 m।"}, "steps": {"en": ["At peak, v = 43 cos75°.", "R = v²/10 = 12.39 m."], "hi": ["शीर्ष पर v = 43 cos75°।", "R = 12.39 m।"]}}, "physics-experimental-skills_Q057": {"correctOption": 2, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 197.41 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 197.41 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 197.41 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 197.41 N।"]}}, "physics-experimental-skills_Q058": {"correctOption": 0, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 640.0 kg·m².", "hi": "I = 1.25 MR² = 640.0 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 640.0 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 640.0 kg·m²।"]}}, "physics-experimental-skills_Q059": {"correctOption": 2, "explanation": {"en": "η = (1 − 396/918)×100% = 56.86%.", "hi": "η = (1 − 396/918)×100% = 56.86%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 56.86%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 56.86%।"]}}, "physics-experimental-skills_Q060": {"correctOption": 0, "explanation": {"en": "Q = (1/R)√(L/C) = 26.35.", "hi": "Q = (1/R)√(L/C) = 26.35।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 26.35."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 26.35।"]}}, "physics-experimental-skills_Q061": {"correctOption": 3, "explanation": {"en": "f′ = f·v/(v − v_s) = 884.21 Hz.", "hi": "f′ = 884.21 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 884.21 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 884.21 Hz।"]}}, "physics-experimental-skills_Q062": {"correctOption": 0, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 2.624 m/s².", "hi": "a_w = 2.624 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 2.624 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 2.624 m/s²।"]}}, "physics-experimental-skills_Q063": {"correctOption": 0, "explanation": {"en": "ΔZ/Z = 6(1.5%) + 1(2.5%) + 1(2.6%) = 14.1%.", "hi": "ΔZ/Z = 14.1%।"}, "steps": {"en": ["Sum weighted % errors: 6(1.5)+1(2.5)+1(2.6).", "Total = 14.1%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 14.1%।"]}}, "physics-experimental-skills_Q064": {"correctOption": 0, "explanation": {"en": "v_top = 64 cos60°, R = v_top²/g = 102.4 m.", "hi": "R = (u cos60°)²/g = 102.4 m।"}, "steps": {"en": ["At peak, v = 64 cos60°.", "R = v²/10 = 102.4 m."], "hi": ["शीर्ष पर v = 64 cos60°।", "R = 102.4 m।"]}}, "physics-experimental-skills_Q065": {"correctOption": 0, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 183.53 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 183.53 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 183.53 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 183.53 N।"]}}, "physics-experimental-skills_Q066": {"correctOption": 1, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 23.75 kg·m².", "hi": "I = 1.25 MR² = 23.75 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 23.75 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 23.75 kg·m²।"]}}, "physics-experimental-skills_Q067": {"correctOption": 1, "explanation": {"en": "η = (1 − 219/897)×100% = 75.59%.", "hi": "η = (1 − 219/897)×100% = 75.59%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 75.59%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 75.59%।"]}}, "physics-experimental-skills_Q068": {"correctOption": 2, "explanation": {"en": "Q = (1/R)√(L/C) = 15.75.", "hi": "Q = (1/R)√(L/C) = 15.75।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 15.75."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 15.75।"]}}, "physics-experimental-skills_Q069": {"correctOption": 3, "explanation": {"en": "f′ = f·v/(v − v_s) = 1078.44 Hz.", "hi": "f′ = 1078.44 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 1078.44 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 1078.44 Hz।"]}}, "physics-experimental-skills_Q070": {"correctOption": 0, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 0.693 m/s².", "hi": "a_w = 0.693 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 0.693 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 0.693 m/s²।"]}}, "physics-experimental-skills_Q071": {"correctOption": 1, "explanation": {"en": "ΔZ/Z = 1(1.1%) + 1(1.3%) + 2(3.1%) = 8.6%.", "hi": "ΔZ/Z = 8.6%।"}, "steps": {"en": ["Sum weighted % errors: 1(1.1)+1(1.3)+2(3.1).", "Total = 8.6%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 8.6%।"]}}, "physics-experimental-skills_Q072": {"correctOption": 2, "explanation": {"en": "v_top = 36 cos75°, R = v_top²/g = 8.68 m.", "hi": "R = (u cos75°)²/g = 8.68 m।"}, "steps": {"en": ["At peak, v = 36 cos75°.", "R = v²/10 = 8.68 m."], "hi": ["शीर्ष पर v = 36 cos75°।", "R = 8.68 m।"]}}, "physics-experimental-skills_Q073": {"correctOption": 3, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 186.52 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 186.52 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 186.52 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 186.52 N।"]}}, "physics-experimental-skills_Q074": {"correctOption": 1, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 93.75 kg·m².", "hi": "I = 1.25 MR² = 93.75 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 93.75 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 93.75 kg·m²।"]}}, "physics-experimental-skills_Q075": {"correctOption": 1, "explanation": {"en": "η = (1 − 390/1018)×100% = 61.69%.", "hi": "η = (1 − 390/1018)×100% = 61.69%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 61.69%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 61.69%।"]}}, "physics-experimental-skills_Q076": {"correctOption": 0, "explanation": {"en": "Q = (1/R)√(L/C) = 18.34.", "hi": "Q = (1/R)√(L/C) = 18.34।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 18.34."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 18.34।"]}}, "physics-experimental-skills_Q077": {"correctOption": 3, "explanation": {"en": "f′ = f·v/(v − v_s) = 619.14 Hz.", "hi": "f′ = 619.14 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 619.14 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 619.14 Hz।"]}}, "physics-experimental-skills_Q078": {"correctOption": 1, "explanation": {"en": "ΔZ/Z = 1(1.4%) + 3(0.7%) + 3(3.3%) = 13.4%.", "hi": "ΔZ/Z = 13.4%।"}, "steps": {"en": ["Sum weighted % errors: 1(1.4)+3(0.7)+3(3.3).", "Total = 13.4%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 13.4%।"]}}, "physics-experimental-skills_Q079": {"correctOption": 1, "explanation": {"en": "v_top = 53 cos53°, R = v_top²/g = 101.74 m.", "hi": "R = (u cos53°)²/g = 101.74 m।"}, "steps": {"en": ["At peak, v = 53 cos53°.", "R = v²/10 = 101.74 m."], "hi": ["शीर्ष पर v = 53 cos53°।", "R = 101.74 m।"]}}, "physics-experimental-skills_Q080": {"correctOption": 0, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 71.79 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 71.79 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 71.79 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 71.79 N।"]}}, "physics-experimental-skills_Q081": {"correctOption": 1, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 440.0 kg·m².", "hi": "I = 1.25 MR² = 440.0 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 440.0 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 440.0 kg·m²।"]}}, "physics-experimental-skills_Q082": {"correctOption": 1, "explanation": {"en": "η = (1 − 400/748)×100% = 46.52%.", "hi": "η = (1 − 400/748)×100% = 46.52%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 46.52%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 46.52%।"]}}, "physics-experimental-skills_Q083": {"correctOption": 0, "explanation": {"en": "Q = (1/R)√(L/C) = 20.62.", "hi": "Q = (1/R)√(L/C) = 20.62।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 20.62."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 20.62।"]}}, "physics-experimental-skills_Q084": {"correctOption": 3, "explanation": {"en": "f′ = f·v/(v − v_s) = 810.19 Hz.", "hi": "f′ = 810.19 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 810.19 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 810.19 Hz।"]}}, "physics-experimental-skills_Q085": {"correctOption": 2, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 2.615 m/s².", "hi": "a_w = 2.615 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 2.615 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 2.615 m/s²।"]}}, "physics-experimental-skills_Q086": {"correctOption": 1, "explanation": {"en": "ΔZ/Z = 6(1.1%) + 2(1.5%) + 3(3.5%) = 20.1%.", "hi": "ΔZ/Z = 20.1%।"}, "steps": {"en": ["Sum weighted % errors: 6(1.1)+2(1.5)+3(3.5).", "Total = 20.1%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 20.1%।"]}}, "physics-experimental-skills_Q087": {"correctOption": 2, "explanation": {"en": "v_top = 40 cos37°, R = v_top²/g = 102.05 m.", "hi": "R = (u cos37°)²/g = 102.05 m।"}, "steps": {"en": ["At peak, v = 40 cos37°.", "R = v²/10 = 102.05 m."], "hi": ["शीर्ष पर v = 40 cos37°।", "R = 102.05 m।"]}}, "physics-experimental-skills_Q088": {"correctOption": 3, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 101.54 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 101.54 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 101.54 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 101.54 N।"]}}, "physics-experimental-skills_Q089": {"correctOption": 1, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 7.5 kg·m².", "hi": "I = 1.25 MR² = 7.5 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 7.5 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 7.5 kg·m²।"]}}, "physics-experimental-skills_Q090": {"correctOption": 2, "explanation": {"en": "η = (1 − 299/1065)×100% = 71.92%.", "hi": "η = (1 − 299/1065)×100% = 71.92%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 71.92%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 71.92%।"]}}, "physics-experimental-skills_Q091": {"correctOption": 0, "explanation": {"en": "Q = (1/R)√(L/C) = 38.75.", "hi": "Q = (1/R)√(L/C) = 38.75।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 38.75."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 38.75।"]}}, "physics-experimental-skills_Q092": {"correctOption": 3, "explanation": {"en": "f′ = f·v/(v − v_s) = 338.81 Hz.", "hi": "f′ = 338.81 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 338.81 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 338.81 Hz।"]}}, "physics-experimental-skills_Q093": {"correctOption": 0, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 0.642 m/s².", "hi": "a_w = 0.642 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 0.642 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 0.642 m/s²।"]}}, "physics-experimental-skills_Q094": {"correctOption": 2, "explanation": {"en": "ΔZ/Z = 2(0.8%) + 2(0.7%) + 2(2.5%) = 8.0%.", "hi": "ΔZ/Z = 8.0%।"}, "steps": {"en": ["Sum weighted % errors: 2(0.8)+2(0.7)+2(2.5).", "Total = 8.0%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 8.0%।"]}}, "physics-experimental-skills_Q095": {"correctOption": 2, "explanation": {"en": "v_top = 22 cos45°, R = v_top²/g = 24.2 m.", "hi": "R = (u cos45°)²/g = 24.2 m।"}, "steps": {"en": ["At peak, v = 22 cos45°.", "R = v²/10 = 24.2 m."], "hi": ["शीर्ष पर v = 22 cos45°।", "R = 24.2 m।"]}}, "physics-experimental-skills_Q096": {"correctOption": 3, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 102.31 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 102.31 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 102.31 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 102.31 N।"]}}, "physics-experimental-skills_Q097": {"correctOption": 3, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 28.75 kg·m².", "hi": "I = 1.25 MR² = 28.75 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 28.75 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 28.75 kg·m²।"]}}, "physics-experimental-skills_Q098": {"correctOption": 2, "explanation": {"en": "η = (1 − 289/938)×100% = 69.19%.", "hi": "η = (1 − 289/938)×100% = 69.19%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 69.19%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 69.19%।"]}}, "physics-experimental-skills_Q099": {"correctOption": 0, "explanation": {"en": "Q = (1/R)√(L/C) = 45.62.", "hi": "Q = (1/R)√(L/C) = 45.62।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 45.62."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 45.62।"]}}, "physics-experimental-skills_Q100": {"correctOption": 3, "explanation": {"en": "f′ = f·v/(v − v_s) = 360.06 Hz.", "hi": "f′ = 360.06 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 360.06 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 360.06 Hz।"]}}, "physics-experimental-skills_Q101": {"correctOption": 2, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 4.631 m/s².", "hi": "a_w = 4.631 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 4.631 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 4.631 m/s²।"]}}, "physics-experimental-skills_Q102": {"correctOption": 2, "explanation": {"en": "ΔZ/Z = 4(3.2%) + 3(1.2%) + 4(3.1%) = 28.8%.", "hi": "ΔZ/Z = 28.8%।"}, "steps": {"en": ["Sum weighted % errors: 4(3.2)+3(1.2)+4(3.1).", "Total = 28.8%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 28.8%।"]}}, "physics-experimental-skills_Q103": {"correctOption": 0, "explanation": {"en": "v_top = 30 cos30°, R = v_top²/g = 67.5 m.", "hi": "R = (u cos30°)²/g = 67.5 m।"}, "steps": {"en": ["At peak, v = 30 cos30°.", "R = v²/10 = 67.5 m."], "hi": ["शीर्ष पर v = 30 cos30°।", "R = 67.5 m।"]}}, "physics-experimental-skills_Q104": {"correctOption": 1, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 72.73 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 72.73 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 72.73 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 72.73 N।"]}}, "physics-experimental-skills_Q105": {"correctOption": 2, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 480.0 kg·m².", "hi": "I = 1.25 MR² = 480.0 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 480.0 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 480.0 kg·m²।"]}}, "physics-experimental-skills_Q106": {"correctOption": 3, "explanation": {"en": "η = (1 − 351/467)×100% = 24.84%.", "hi": "η = (1 − 351/467)×100% = 24.84%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 24.84%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 24.84%।"]}}, "physics-experimental-skills_Q107": {"correctOption": 3, "explanation": {"en": "Q = (1/R)√(L/C) = 4.68.", "hi": "Q = (1/R)√(L/C) = 4.68।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 4.68."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 4.68।"]}}, "physics-experimental-skills_Q108": {"correctOption": 1, "explanation": {"en": "f′ = f·v/(v − v_s) = 575.73 Hz.", "hi": "f′ = 575.73 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 575.73 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 575.73 Hz।"]}}, "physics-experimental-skills_Q109": {"correctOption": 3, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 4.124 m/s².", "hi": "a_w = 4.124 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 4.124 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 4.124 m/s²।"]}}, "physics-experimental-skills_Q110": {"correctOption": 2, "explanation": {"en": "ΔZ/Z = 3(0.5%) + 1(3.5%) + 1(1.8%) = 6.8%.", "hi": "ΔZ/Z = 6.8%।"}, "steps": {"en": ["Sum weighted % errors: 3(0.5)+1(3.5)+1(1.8).", "Total = 6.8%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 6.8%।"]}}, "physics-experimental-skills_Q111": {"correctOption": 3, "explanation": {"en": "v_top = 62 cos53°, R = v_top²/g = 139.22 m.", "hi": "R = (u cos53°)²/g = 139.22 m।"}, "steps": {"en": ["At peak, v = 62 cos53°.", "R = v²/10 = 139.22 m."], "hi": ["शीर्ष पर v = 62 cos53°।", "R = 139.22 m।"]}}, "physics-experimental-skills_Q112": {"correctOption": 3, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 170.61 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 170.61 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 170.61 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 170.61 N।"]}}, "physics-experimental-skills_Q113": {"correctOption": 3, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 990.0 kg·m².", "hi": "I = 1.25 MR² = 990.0 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 990.0 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 990.0 kg·m²।"]}}, "physics-experimental-skills_Q114": {"correctOption": 2, "explanation": {"en": "η = (1 − 419/1199)×100% = 65.05%.", "hi": "η = (1 − 419/1199)×100% = 65.05%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 65.05%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 65.05%।"]}}, "physics-experimental-skills_Q115": {"correctOption": 0, "explanation": {"en": "Q = (1/R)√(L/C) = 7.58.", "hi": "Q = (1/R)√(L/C) = 7.58।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 7.58."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 7.58।"]}}, "physics-experimental-skills_Q116": {"correctOption": 1, "explanation": {"en": "f′ = f·v/(v − v_s) = 416.19 Hz.", "hi": "f′ = 416.19 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 416.19 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 416.19 Hz।"]}}, "physics-experimental-skills_Q117": {"correctOption": 2, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 0.755 m/s².", "hi": "a_w = 0.755 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 0.755 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 0.755 m/s²।"]}}, "physics-experimental-skills_Q118": {"correctOption": 0, "explanation": {"en": "ΔZ/Z = 2(1.7%) + 5(1.1%) + 3(0.3%) = 9.8%.", "hi": "ΔZ/Z = 9.8%।"}, "steps": {"en": ["Sum weighted % errors: 2(1.7)+5(1.1)+3(0.3).", "Total = 9.8%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 9.8%।"]}}, "physics-experimental-skills_Q119": {"correctOption": 3, "explanation": {"en": "v_top = 23 cos53°, R = v_top²/g = 19.16 m.", "hi": "R = (u cos53°)²/g = 19.16 m।"}, "steps": {"en": ["At peak, v = 23 cos53°.", "R = v²/10 = 19.16 m."], "hi": ["शीर्ष पर v = 23 cos53°।", "R = 19.16 m।"]}}, "physics-experimental-skills_Q120": {"correctOption": 3, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 203.64 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 203.64 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 203.64 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 203.64 N।"]}}, "physics-experimental-skills_Q121": {"correctOption": 3, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 720.0 kg·m².", "hi": "I = 1.25 MR² = 720.0 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 720.0 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 720.0 kg·m²।"]}}, "physics-experimental-skills_Q122": {"correctOption": 2, "explanation": {"en": "η = (1 − 377/1032)×100% = 63.47%.", "hi": "η = (1 − 377/1032)×100% = 63.47%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 63.47%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 63.47%।"]}}, "physics-experimental-skills_Q123": {"correctOption": 0, "explanation": {"en": "Q = (1/R)√(L/C) = 8.7.", "hi": "Q = (1/R)√(L/C) = 8.7।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 8.7."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 8.7।"]}}, "physics-experimental-skills_Q124": {"correctOption": 1, "explanation": {"en": "f′ = f·v/(v − v_s) = 974.83 Hz.", "hi": "f′ = 974.83 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 974.83 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 974.83 Hz।"]}}, "physics-experimental-skills_Q125": {"correctOption": 3, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 0.956 m/s².", "hi": "a_w = 0.956 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 0.956 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 0.956 m/s²।"]}}, "physics-experimental-skills_Q126": {"correctOption": 3, "explanation": {"en": "ΔZ/Z = 5(2.9%) + 3(1.5%) + 4(2.6%) = 29.4%.", "hi": "ΔZ/Z = 29.4%।"}, "steps": {"en": ["Sum weighted % errors: 5(2.9)+3(1.5)+4(2.6).", "Total = 29.4%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 29.4%।"]}}, "physics-experimental-skills_Q127": {"correctOption": 1, "explanation": {"en": "v_top = 30 cos60°, R = v_top²/g = 22.5 m.", "hi": "R = (u cos60°)²/g = 22.5 m।"}, "steps": {"en": ["At peak, v = 30 cos60°.", "R = v²/10 = 22.5 m."], "hi": ["शीर्ष पर v = 30 cos60°।", "R = 22.5 m।"]}}, "physics-experimental-skills_Q128": {"correctOption": 0, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 56.25 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 56.25 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 56.25 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 56.25 N।"]}}, "physics-experimental-skills_Q129": {"correctOption": 3, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 270.0 kg·m².", "hi": "I = 1.25 MR² = 270.0 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 270.0 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 270.0 kg·m²।"]}}, "physics-experimental-skills_Q130": {"correctOption": 1, "explanation": {"en": "η = (1 − 220/822)×100% = 73.24%.", "hi": "η = (1 − 220/822)×100% = 73.24%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 73.24%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 73.24%।"]}}, "physics-experimental-skills_Q131": {"correctOption": 0, "explanation": {"en": "Q = (1/R)√(L/C) = 35.71.", "hi": "Q = (1/R)√(L/C) = 35.71।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 35.71."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 35.71।"]}}, "physics-experimental-skills_Q132": {"correctOption": 0, "explanation": {"en": "f′ = f·v/(v − v_s) = 933.12 Hz.", "hi": "f′ = 933.12 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 933.12 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 933.12 Hz।"]}}, "physics-experimental-skills_Q133": {"correctOption": 1, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 1.321 m/s².", "hi": "a_w = 1.321 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 1.321 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 1.321 m/s²।"]}}, "physics-experimental-skills_Q134": {"correctOption": 0, "explanation": {"en": "ΔZ/Z = 6(1.9%) + 3(3.4%) + 2(3.1%) = 27.8%.", "hi": "ΔZ/Z = 27.8%।"}, "steps": {"en": ["Sum weighted % errors: 6(1.9)+3(3.4)+2(3.1).", "Total = 27.8%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 27.8%।"]}}, "physics-experimental-skills_Q135": {"correctOption": 0, "explanation": {"en": "v_top = 24 cos45°, R = v_top²/g = 28.8 m.", "hi": "R = (u cos45°)²/g = 28.8 m।"}, "steps": {"en": ["At peak, v = 24 cos45°.", "R = v²/10 = 28.8 m."], "hi": ["शीर्ष पर v = 24 cos45°।", "R = 28.8 m।"]}}, "physics-experimental-skills_Q136": {"correctOption": 1, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 230.18 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 230.18 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 230.18 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 230.18 N।"]}}, "physics-experimental-skills_Q137": {"correctOption": 0, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 900.0 kg·m².", "hi": "I = 1.25 MR² = 900.0 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 900.0 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 900.0 kg·m²।"]}}, "physics-experimental-skills_Q138": {"correctOption": 2, "explanation": {"en": "η = (1 − 292/1099)×100% = 73.43%.", "hi": "η = (1 − 292/1099)×100% = 73.43%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 73.43%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 73.43%।"]}}, "physics-experimental-skills_Q139": {"correctOption": 0, "explanation": {"en": "Q = (1/R)√(L/C) = 8.77.", "hi": "Q = (1/R)√(L/C) = 8.77।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 8.77."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 8.77।"]}}, "physics-experimental-skills_Q140": {"correctOption": 1, "explanation": {"en": "f′ = f·v/(v − v_s) = 878.15 Hz.", "hi": "f′ = 878.15 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 878.15 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 878.15 Hz।"]}}, "physics-experimental-skills_Q141": {"correctOption": 0, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 1.244 m/s².", "hi": "a_w = 1.244 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 1.244 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 1.244 m/s²।"]}}, "physics-experimental-skills_Q142": {"correctOption": 3, "explanation": {"en": "ΔZ/Z = 2(0.8%) + 5(0.7%) + 2(1.1%) = 7.3%.", "hi": "ΔZ/Z = 7.3%।"}, "steps": {"en": ["Sum weighted % errors: 2(0.8)+5(0.7)+2(1.1).", "Total = 7.3%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 7.3%।"]}}, "physics-experimental-skills_Q143": {"correctOption": 3, "explanation": {"en": "v_top = 62 cos60°, R = v_top²/g = 96.1 m.", "hi": "R = (u cos60°)²/g = 96.1 m।"}, "steps": {"en": ["At peak, v = 62 cos60°.", "R = v²/10 = 96.1 m."], "hi": ["शीर्ष पर v = 62 cos60°।", "R = 96.1 m।"]}}, "physics-experimental-skills_Q144": {"correctOption": 2, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 37.24 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 37.24 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 37.24 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 37.24 N।"]}}, "physics-experimental-skills_Q145": {"correctOption": 0, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 1518.75 kg·m².", "hi": "I = 1.25 MR² = 1518.75 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 1518.75 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 1518.75 kg·m²।"]}}, "physics-experimental-skills_Q146": {"correctOption": 2, "explanation": {"en": "η = (1 − 408/1009)×100% = 59.56%.", "hi": "η = (1 − 408/1009)×100% = 59.56%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 59.56%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 59.56%।"]}}, "physics-experimental-skills_Q147": {"correctOption": 1, "explanation": {"en": "Q = (1/R)√(L/C) = 13.35.", "hi": "Q = (1/R)√(L/C) = 13.35।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 13.35."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 13.35।"]}}, "physics-experimental-skills_Q148": {"correctOption": 2, "explanation": {"en": "f′ = f·v/(v − v_s) = 942.19 Hz.", "hi": "f′ = 942.19 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 942.19 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 942.19 Hz।"]}}, "physics-experimental-skills_Q149": {"correctOption": 2, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 3.846 m/s².", "hi": "a_w = 3.846 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 3.846 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 3.846 m/s²।"]}}, "physics-experimental-skills_Q150": {"correctOption": 0, "explanation": {"en": "ΔZ/Z = 5(1.2%) + 1(3.5%) + 4(1.8%) = 16.7%.", "hi": "ΔZ/Z = 16.7%।"}, "steps": {"en": ["Sum weighted % errors: 5(1.2)+1(3.5)+4(1.8).", "Total = 16.7%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 16.7%।"]}}, "physics-experimental-skills_Q151": {"correctOption": 0, "explanation": {"en": "v_top = 36 cos60°, R = v_top²/g = 32.4 m.", "hi": "R = (u cos60°)²/g = 32.4 m।"}, "steps": {"en": ["At peak, v = 36 cos60°.", "R = v²/10 = 32.4 m."], "hi": ["शीर्ष पर v = 36 cos60°।", "R = 32.4 m।"]}}, "physics-experimental-skills_Q152": {"correctOption": 1, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 127.18 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 127.18 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 127.18 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 127.18 N।"]}}, "physics-experimental-skills_Q153": {"correctOption": 2, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 320.0 kg·m².", "hi": "I = 1.25 MR² = 320.0 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 320.0 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 320.0 kg·m²।"]}}, "physics-experimental-skills_Q154": {"correctOption": 1, "explanation": {"en": "η = (1 − 413/454)×100% = 9.03%.", "hi": "η = (1 − 413/454)×100% = 9.03%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 9.03%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 9.03%।"]}}, "physics-experimental-skills_Q155": {"correctOption": 1, "explanation": {"en": "Q = (1/R)√(L/C) = 6.93.", "hi": "Q = (1/R)√(L/C) = 6.93।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 6.93."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 6.93।"]}}, "physics-experimental-skills_Q156": {"correctOption": 2, "explanation": {"en": "f′ = f·v/(v − v_s) = 656.76 Hz.", "hi": "f′ = 656.76 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 656.76 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 656.76 Hz।"]}}, "physics-experimental-skills_Q157": {"correctOption": 1, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 0.327 m/s².", "hi": "a_w = 0.327 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 0.327 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 0.327 m/s²।"]}}, "physics-experimental-skills_Q158": {"correctOption": 1, "explanation": {"en": "ΔZ/Z = 1(0.8%) + 2(0.9%) + 4(1.6%) = 9.0%.", "hi": "ΔZ/Z = 9.0%।"}, "steps": {"en": ["Sum weighted % errors: 1(0.8)+2(0.9)+4(1.6).", "Total = 9.0%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 9.0%।"]}}, "physics-experimental-skills_Q159": {"correctOption": 2, "explanation": {"en": "v_top = 13 cos30°, R = v_top²/g = 12.68 m.", "hi": "R = (u cos30°)²/g = 12.68 m।"}, "steps": {"en": ["At peak, v = 13 cos30°.", "R = v²/10 = 12.68 m."], "hi": ["शीर्ष पर v = 13 cos30°।", "R = 12.68 m।"]}}, "physics-experimental-skills_Q160": {"correctOption": 3, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 148.85 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 148.85 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 148.85 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 148.85 N।"]}}, "physics-experimental-skills_Q161": {"correctOption": 2, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 360.0 kg·m².", "hi": "I = 1.25 MR² = 360.0 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 360.0 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 360.0 kg·m²।"]}}, "physics-experimental-skills_Q162": {"correctOption": 3, "explanation": {"en": "η = (1 − 232/1183)×100% = 80.39%.", "hi": "η = (1 − 232/1183)×100% = 80.39%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 80.39%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 80.39%।"]}}, "physics-experimental-skills_Q163": {"correctOption": 2, "explanation": {"en": "Q = (1/R)√(L/C) = 19.28.", "hi": "Q = (1/R)√(L/C) = 19.28।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 19.28."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 19.28।"]}}, "physics-experimental-skills_Q164": {"correctOption": 1, "explanation": {"en": "f′ = f·v/(v − v_s) = 452.96 Hz.", "hi": "f′ = 452.96 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 452.96 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 452.96 Hz।"]}}, "physics-experimental-skills_Q165": {"correctOption": 0, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 6.91 m/s².", "hi": "a_w = 6.91 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 6.91 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 6.91 m/s²।"]}}, "physics-experimental-skills_Q166": {"correctOption": 1, "explanation": {"en": "ΔZ/Z = 6(1.7%) + 4(2.9%) + 2(2.1%) = 26.0%.", "hi": "ΔZ/Z = 26.0%।"}, "steps": {"en": ["Sum weighted % errors: 6(1.7)+4(2.9)+2(2.1).", "Total = 26.0%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 26.0%।"]}}, "physics-experimental-skills_Q167": {"correctOption": 1, "explanation": {"en": "v_top = 62 cos75°, R = v_top²/g = 25.75 m.", "hi": "R = (u cos75°)²/g = 25.75 m।"}, "steps": {"en": ["At peak, v = 62 cos75°.", "R = v²/10 = 25.75 m."], "hi": ["शीर्ष पर v = 62 cos75°।", "R = 25.75 m।"]}}, "physics-experimental-skills_Q168": {"correctOption": 3, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 228.57 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 228.57 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 228.57 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 228.57 N।"]}}, "physics-experimental-skills_Q169": {"correctOption": 3, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 1923.75 kg·m².", "hi": "I = 1.25 MR² = 1923.75 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 1923.75 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 1923.75 kg·m²।"]}}, "physics-experimental-skills_Q170": {"correctOption": 3, "explanation": {"en": "η = (1 − 248/486)×100% = 48.97%.", "hi": "η = (1 − 248/486)×100% = 48.97%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 48.97%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 48.97%।"]}}, "physics-experimental-skills_Q171": {"correctOption": 0, "explanation": {"en": "Q = (1/R)√(L/C) = 30.39.", "hi": "Q = (1/R)√(L/C) = 30.39।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 30.39."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 30.39।"]}}, "physics-experimental-skills_Q172": {"correctOption": 0, "explanation": {"en": "f′ = f·v/(v − v_s) = 387.13 Hz.", "hi": "f′ = 387.13 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 387.13 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 387.13 Hz।"]}}, "physics-experimental-skills_Q173": {"correctOption": 2, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 0.556 m/s².", "hi": "a_w = 0.556 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 0.556 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 0.556 m/s²।"]}}, "physics-experimental-skills_Q174": {"correctOption": 3, "explanation": {"en": "ΔZ/Z = 4(1.1%) + 3(2.7%) + 2(0.4%) = 13.3%.", "hi": "ΔZ/Z = 13.3%।"}, "steps": {"en": ["Sum weighted % errors: 4(1.1)+3(2.7)+2(0.4).", "Total = 13.3%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 13.3%।"]}}, "physics-experimental-skills_Q175": {"correctOption": 2, "explanation": {"en": "v_top = 33 cos30°, R = v_top²/g = 81.67 m.", "hi": "R = (u cos30°)²/g = 81.67 m।"}, "steps": {"en": ["At peak, v = 33 cos30°.", "R = v²/10 = 81.67 m."], "hi": ["शीर्ष पर v = 33 cos30°।", "R = 81.67 m।"]}}, "physics-experimental-skills_Q176": {"correctOption": 3, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 128.78 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 128.78 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 128.78 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 128.78 N।"]}}, "physics-experimental-skills_Q177": {"correctOption": 0, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 55.0 kg·m².", "hi": "I = 1.25 MR² = 55.0 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 55.0 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 55.0 kg·m²।"]}}, "physics-experimental-skills_Q178": {"correctOption": 0, "explanation": {"en": "η = (1 − 417/500)×100% = 16.6%.", "hi": "η = (1 − 417/500)×100% = 16.6%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 16.6%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 16.6%।"]}}, "physics-experimental-skills_Q179": {"correctOption": 0, "explanation": {"en": "Q = (1/R)√(L/C) = 21.43.", "hi": "Q = (1/R)√(L/C) = 21.43।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 21.43."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 21.43।"]}}, "physics-experimental-skills_Q180": {"correctOption": 0, "explanation": {"en": "f′ = f·v/(v − v_s) = 678.84 Hz.", "hi": "f′ = 678.84 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 678.84 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 678.84 Hz।"]}}, "physics-experimental-skills_Q181": {"correctOption": 0, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 0.693 m/s².", "hi": "a_w = 0.693 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 0.693 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 0.693 m/s²।"]}}, "physics-experimental-skills_Q182": {"correctOption": 2, "explanation": {"en": "ΔZ/Z = 1(3.4%) + 5(1.8%) + 3(1.8%) = 17.8%.", "hi": "ΔZ/Z = 17.8%।"}, "steps": {"en": ["Sum weighted % errors: 1(3.4)+5(1.8)+3(1.8).", "Total = 17.8%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 17.8%।"]}}, "physics-experimental-skills_Q183": {"correctOption": 2, "explanation": {"en": "v_top = 40 cos30°, R = v_top²/g = 120.0 m.", "hi": "R = (u cos30°)²/g = 120.0 m।"}, "steps": {"en": ["At peak, v = 40 cos30°.", "R = v²/10 = 120.0 m."], "hi": ["शीर्ष पर v = 40 cos30°।", "R = 120.0 m।"]}}, "physics-experimental-skills_Q184": {"correctOption": 2, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 134.4 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 134.4 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 134.4 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 134.4 N।"]}}, "physics-experimental-skills_Q185": {"correctOption": 1, "explanation": {"en": "η = (1 − 315/780)×100% = 59.62%.", "hi": "η = (1 − 315/780)×100% = 59.62%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 59.62%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 59.62%।"]}}, "physics-experimental-skills_Q186": {"correctOption": 1, "explanation": {"en": "Q = (1/R)√(L/C) = 14.93.", "hi": "Q = (1/R)√(L/C) = 14.93।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 14.93."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 14.93।"]}}, "physics-experimental-skills_Q187": {"correctOption": 3, "explanation": {"en": "f′ = f·v/(v − v_s) = 754.63 Hz.", "hi": "f′ = 754.63 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 754.63 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 754.63 Hz।"]}}, "physics-experimental-skills_Q188": {"correctOption": 0, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 1.301 m/s².", "hi": "a_w = 1.301 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 1.301 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 1.301 m/s²।"]}}, "physics-experimental-skills_Q189": {"correctOption": 0, "explanation": {"en": "ΔZ/Z = 2(2.9%) + 2(3.5%) + 2(2.9%) = 18.6%.", "hi": "ΔZ/Z = 18.6%।"}, "steps": {"en": ["Sum weighted % errors: 2(2.9)+2(3.5)+2(2.9).", "Total = 18.6%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 18.6%।"]}}, "physics-experimental-skills_Q190": {"correctOption": 1, "explanation": {"en": "v_top = 37 cos37°, R = v_top²/g = 87.32 m.", "hi": "R = (u cos37°)²/g = 87.32 m।"}, "steps": {"en": ["At peak, v = 37 cos37°.", "R = v²/10 = 87.32 m."], "hi": ["शीर्ष पर v = 37 cos37°।", "R = 87.32 m।"]}}, "physics-experimental-skills_Q191": {"correctOption": 1, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 218.18 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 218.18 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 218.18 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 218.18 N।"]}}, "physics-experimental-skills_Q192": {"correctOption": 1, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 735.0 kg·m².", "hi": "I = 1.25 MR² = 735.0 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 735.0 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 735.0 kg·m²।"]}}, "physics-experimental-skills_Q193": {"correctOption": 0, "explanation": {"en": "η = (1 − 347/542)×100% = 35.98%.", "hi": "η = (1 − 347/542)×100% = 35.98%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 35.98%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 35.98%।"]}}, "physics-experimental-skills_Q194": {"correctOption": 3, "explanation": {"en": "Q = (1/R)√(L/C) = 13.6.", "hi": "Q = (1/R)√(L/C) = 13.6।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 13.6."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 13.6।"]}}, "physics-experimental-skills_Q195": {"correctOption": 3, "explanation": {"en": "f′ = f·v/(v − v_s) = 1030.13 Hz.", "hi": "f′ = 1030.13 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 1030.13 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 1030.13 Hz।"]}}, "physics-experimental-skills_Q196": {"correctOption": 0, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 1.2 m/s².", "hi": "a_w = 1.2 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 1.2 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 1.2 m/s²।"]}}, "physics-experimental-skills_Q197": {"correctOption": 2, "explanation": {"en": "ΔZ/Z = 4(1.2%) + 3(1.9%) + 1(1.6%) = 12.1%.", "hi": "ΔZ/Z = 12.1%।"}, "steps": {"en": ["Sum weighted % errors: 4(1.2)+3(1.9)+1(1.6).", "Total = 12.1%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 12.1%।"]}}, "physics-experimental-skills_Q198": {"correctOption": 2, "explanation": {"en": "v_top = 22 cos15°, R = v_top²/g = 45.16 m.", "hi": "R = (u cos15°)²/g = 45.16 m।"}, "steps": {"en": ["At peak, v = 22 cos15°.", "R = v²/10 = 45.16 m."], "hi": ["शीर्ष पर v = 22 cos15°।", "R = 45.16 m।"]}}, "physics-experimental-skills_Q199": {"correctOption": 1, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 52.17 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 52.17 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 52.17 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 52.17 N।"]}}, "physics-experimental-skills_Q200": {"correctOption": 3, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 1058.75 kg·m².", "hi": "I = 1.25 MR² = 1058.75 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 1058.75 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 1058.75 kg·m²।"]}}, "physics-experimental-skills_Q201": {"correctOption": 2, "explanation": {"en": "η = (1 − 295/787)×100% = 62.52%.", "hi": "η = (1 − 295/787)×100% = 62.52%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 62.52%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 62.52%।"]}}, "physics-experimental-skills_Q202": {"correctOption": 1, "explanation": {"en": "Q = (1/R)√(L/C) = 33.68.", "hi": "Q = (1/R)√(L/C) = 33.68।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 33.68."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 33.68।"]}}, "physics-experimental-skills_Q203": {"correctOption": 1, "explanation": {"en": "f′ = f·v/(v − v_s) = 385.33 Hz.", "hi": "f′ = 385.33 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 385.33 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 385.33 Hz।"]}}, "physics-experimental-skills_Q204": {"correctOption": 3, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 2.546 m/s².", "hi": "a_w = 2.546 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 2.546 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 2.546 m/s²।"]}}, "physics-experimental-skills_Q205": {"correctOption": 0, "explanation": {"en": "ΔZ/Z = 1(2.8%) + 2(0.4%) + 2(3.3%) = 10.2%.", "hi": "ΔZ/Z = 10.2%।"}, "steps": {"en": ["Sum weighted % errors: 1(2.8)+2(0.4)+2(3.3).", "Total = 10.2%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 10.2%।"]}}, "physics-experimental-skills_Q206": {"correctOption": 2, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 135.48 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 135.48 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 135.48 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 135.48 N।"]}}, "physics-experimental-skills_Q207": {"correctOption": 3, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 630.0 kg·m².", "hi": "I = 1.25 MR² = 630.0 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 630.0 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 630.0 kg·m²।"]}}, "physics-experimental-skills_Q208": {"correctOption": 2, "explanation": {"en": "η = (1 − 404/482)×100% = 16.18%.", "hi": "η = (1 − 404/482)×100% = 16.18%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 16.18%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 16.18%।"]}}, "physics-experimental-skills_Q209": {"correctOption": 1, "explanation": {"en": "Q = (1/R)√(L/C) = 22.68.", "hi": "Q = (1/R)√(L/C) = 22.68।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 22.68."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 22.68।"]}}, "physics-experimental-skills_Q210": {"correctOption": 1, "explanation": {"en": "f′ = f·v/(v − v_s) = 548.71 Hz.", "hi": "f′ = 548.71 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 548.71 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 548.71 Hz।"]}}, "physics-experimental-skills_Q211": {"correctOption": 0, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 4.286 m/s².", "hi": "a_w = 4.286 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 4.286 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 4.286 m/s²।"]}}, "physics-experimental-skills_Q212": {"correctOption": 2, "explanation": {"en": "ΔZ/Z = 4(3.5%) + 1(1.1%) + 1(2.4%) = 17.5%.", "hi": "ΔZ/Z = 17.5%।"}, "steps": {"en": ["Sum weighted % errors: 4(3.5)+1(1.1)+1(2.4).", "Total = 17.5%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 17.5%।"]}}, "physics-experimental-skills_Q213": {"correctOption": 0, "explanation": {"en": "v_top = 51 cos53°, R = v_top²/g = 94.2 m.", "hi": "R = (u cos53°)²/g = 94.2 m।"}, "steps": {"en": ["At peak, v = 51 cos53°.", "R = v²/10 = 94.2 m."], "hi": ["शीर्ष पर v = 51 cos53°।", "R = 94.2 m।"]}}, "physics-experimental-skills_Q214": {"correctOption": 0, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 245.25 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 245.25 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 245.25 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 245.25 N।"]}}, "physics-experimental-skills_Q215": {"correctOption": 0, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 551.25 kg·m².", "hi": "I = 1.25 MR² = 551.25 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 551.25 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 551.25 kg·m²।"]}}, "physics-experimental-skills_Q216": {"correctOption": 3, "explanation": {"en": "η = (1 − 225/804)×100% = 72.01%.", "hi": "η = (1 − 225/804)×100% = 72.01%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 72.01%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 72.01%।"]}}, "physics-experimental-skills_Q217": {"correctOption": 2, "explanation": {"en": "Q = (1/R)√(L/C) = 20.33.", "hi": "Q = (1/R)√(L/C) = 20.33।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 20.33."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 20.33।"]}}, "physics-experimental-skills_Q218": {"correctOption": 0, "explanation": {"en": "f′ = f·v/(v − v_s) = 651.67 Hz.", "hi": "f′ = 651.67 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 651.67 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 651.67 Hz।"]}}, "physics-experimental-skills_Q219": {"correctOption": 0, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 1.162 m/s².", "hi": "a_w = 1.162 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 1.162 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 1.162 m/s²।"]}}, "physics-experimental-skills_Q220": {"correctOption": 1, "explanation": {"en": "ΔZ/Z = 4(2.9%) + 5(2.1%) + 2(2.8%) = 27.7%.", "hi": "ΔZ/Z = 27.7%।"}, "steps": {"en": ["Sum weighted % errors: 4(2.9)+5(2.1)+2(2.8).", "Total = 27.7%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 27.7%।"]}}, "physics-experimental-skills_Q221": {"correctOption": 2, "explanation": {"en": "v_top = 12 cos37°, R = v_top²/g = 9.18 m.", "hi": "R = (u cos37°)²/g = 9.18 m।"}, "steps": {"en": ["At peak, v = 12 cos37°.", "R = v²/10 = 9.18 m."], "hi": ["शीर्ष पर v = 12 cos37°।", "R = 9.18 m।"]}}, "physics-experimental-skills_Q222": {"correctOption": 0, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 213.56 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 213.56 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 213.56 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 213.56 N।"]}}, "physics-experimental-skills_Q223": {"correctOption": 0, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 406.25 kg·m².", "hi": "I = 1.25 MR² = 406.25 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 406.25 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 406.25 kg·m²।"]}}, "physics-experimental-skills_Q224": {"correctOption": 1, "explanation": {"en": "η = (1 − 346/553)×100% = 37.43%.", "hi": "η = (1 − 346/553)×100% = 37.43%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 37.43%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 37.43%।"]}}, "physics-experimental-skills_Q225": {"correctOption": 1, "explanation": {"en": "Q = (1/R)√(L/C) = 26.65.", "hi": "Q = (1/R)√(L/C) = 26.65।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 26.65."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 26.65।"]}}, "physics-experimental-skills_Q226": {"correctOption": 1, "explanation": {"en": "f′ = f·v/(v − v_s) = 1042.74 Hz.", "hi": "f′ = 1042.74 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 1042.74 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 1042.74 Hz।"]}}, "physics-experimental-skills_Q227": {"correctOption": 1, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 4.33 m/s².", "hi": "a_w = 4.33 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 4.33 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 4.33 m/s²।"]}}, "physics-experimental-skills_Q228": {"correctOption": 3, "explanation": {"en": "ΔZ/Z = 5(2.2%) + 4(3.0%) + 1(2.1%) = 25.1%.", "hi": "ΔZ/Z = 25.1%।"}, "steps": {"en": ["Sum weighted % errors: 5(2.2)+4(3.0)+1(2.1).", "Total = 25.1%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 25.1%।"]}}, "physics-experimental-skills_Q229": {"correctOption": 3, "explanation": {"en": "v_top = 57 cos53°, R = v_top²/g = 117.67 m.", "hi": "R = (u cos53°)²/g = 117.67 m।"}, "steps": {"en": ["At peak, v = 57 cos53°.", "R = v²/10 = 117.67 m."], "hi": ["शीर्ष पर v = 57 cos53°।", "R = 117.67 m।"]}}, "physics-experimental-skills_Q230": {"correctOption": 2, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 148.82 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 148.82 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 148.82 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 148.82 N।"]}}, "physics-experimental-skills_Q231": {"correctOption": 2, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 1440.0 kg·m².", "hi": "I = 1.25 MR² = 1440.0 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 1440.0 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 1440.0 kg·m²।"]}}, "physics-experimental-skills_Q232": {"correctOption": 0, "explanation": {"en": "η = (1 − 242/696)×100% = 65.23%.", "hi": "η = (1 − 242/696)×100% = 65.23%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 65.23%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 65.23%।"]}}, "physics-experimental-skills_Q233": {"correctOption": 2, "explanation": {"en": "Q = (1/R)√(L/C) = 25.0.", "hi": "Q = (1/R)√(L/C) = 25.0।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 25.0."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 25.0।"]}}, "physics-experimental-skills_Q234": {"correctOption": 0, "explanation": {"en": "f′ = f·v/(v − v_s) = 877.84 Hz.", "hi": "f′ = 877.84 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 877.84 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 877.84 Hz।"]}}, "physics-experimental-skills_Q235": {"correctOption": 3, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 6.662 m/s².", "hi": "a_w = 6.662 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 6.662 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 6.662 m/s²।"]}}, "physics-experimental-skills_Q236": {"correctOption": 0, "explanation": {"en": "ΔZ/Z = 5(1.7%) + 1(1.6%) + 1(1.5%) = 11.6%.", "hi": "ΔZ/Z = 11.6%।"}, "steps": {"en": ["Sum weighted % errors: 5(1.7)+1(1.6)+1(1.5).", "Total = 11.6%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 11.6%।"]}}, "physics-experimental-skills_Q237": {"correctOption": 3, "explanation": {"en": "v_top = 65 cos30°, R = v_top²/g = 316.88 m.", "hi": "R = (u cos30°)²/g = 316.88 m।"}, "steps": {"en": ["At peak, v = 65 cos30°.", "R = v²/10 = 316.88 m."], "hi": ["शीर्ष पर v = 65 cos30°।", "R = 316.88 m।"]}}, "physics-experimental-skills_Q238": {"correctOption": 3, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 147.6 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 147.6 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 147.6 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 147.6 N।"]}}, "physics-experimental-skills_Q239": {"correctOption": 1, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 1750.0 kg·m².", "hi": "I = 1.25 MR² = 1750.0 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 1750.0 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 1750.0 kg·m²।"]}}, "physics-experimental-skills_Q240": {"correctOption": 2, "explanation": {"en": "η = (1 − 274/955)×100% = 71.31%.", "hi": "η = (1 − 274/955)×100% = 71.31%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 71.31%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 71.31%।"]}}, "physics-experimental-skills_Q241": {"correctOption": 2, "explanation": {"en": "Q = (1/R)√(L/C) = 8.13.", "hi": "Q = (1/R)√(L/C) = 8.13।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 8.13."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 8.13।"]}}, "physics-experimental-skills_Q242": {"correctOption": 2, "explanation": {"en": "f′ = f·v/(v − v_s) = 966.77 Hz.", "hi": "f′ = 966.77 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 966.77 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 966.77 Hz।"]}}, "physics-experimental-skills_Q243": {"correctOption": 3, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 1.443 m/s².", "hi": "a_w = 1.443 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 1.443 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 1.443 m/s²।"]}}, "physics-experimental-skills_Q244": {"correctOption": 1, "explanation": {"en": "ΔZ/Z = 5(2.4%) + 3(2.2%) + 4(1.8%) = 25.8%.", "hi": "ΔZ/Z = 25.8%।"}, "steps": {"en": ["Sum weighted % errors: 5(2.4)+3(2.2)+4(1.8).", "Total = 25.8%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 25.8%।"]}}, "physics-experimental-skills_Q245": {"correctOption": 0, "explanation": {"en": "v_top = 52 cos75°, R = v_top²/g = 18.11 m.", "hi": "R = (u cos75°)²/g = 18.11 m।"}, "steps": {"en": ["At peak, v = 52 cos75°.", "R = v²/10 = 18.11 m."], "hi": ["शीर्ष पर v = 52 cos75°।", "R = 18.11 m।"]}}, "physics-experimental-skills_Q246": {"correctOption": 3, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 55.91 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 55.91 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 55.91 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 55.91 N।"]}}, "physics-experimental-skills_Q247": {"correctOption": 3, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 281.25 kg·m².", "hi": "I = 1.25 MR² = 281.25 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 281.25 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 281.25 kg·m²।"]}}, "physics-experimental-skills_Q248": {"correctOption": 0, "explanation": {"en": "η = (1 − 391/1107)×100% = 64.68%.", "hi": "η = (1 − 391/1107)×100% = 64.68%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 64.68%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 64.68%।"]}}, "physics-experimental-skills_Q249": {"correctOption": 1, "explanation": {"en": "Q = (1/R)√(L/C) = 28.48.", "hi": "Q = (1/R)√(L/C) = 28.48।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 28.48."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 28.48।"]}}, "physics-experimental-skills_Q250": {"correctOption": 3, "explanation": {"en": "f′ = f·v/(v − v_s) = 501.64 Hz.", "hi": "f′ = 501.64 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 501.64 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 501.64 Hz।"]}}, "physics-experimental-skills_Q251": {"correctOption": 0, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 1.767 m/s².", "hi": "a_w = 1.767 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 1.767 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 1.767 m/s²।"]}}, "physics-experimental-skills_Q252": {"correctOption": 0, "explanation": {"en": "ΔZ/Z = 3(2.4%) + 5(0.5%) + 3(0.9%) = 12.4%.", "hi": "ΔZ/Z = 12.4%।"}, "steps": {"en": ["Sum weighted % errors: 3(2.4)+5(0.5)+3(0.9).", "Total = 12.4%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 12.4%।"]}}, "physics-experimental-skills_Q253": {"correctOption": 0, "explanation": {"en": "v_top = 41 cos75°, R = v_top²/g = 11.26 m.", "hi": "R = (u cos75°)²/g = 11.26 m।"}, "steps": {"en": ["At peak, v = 41 cos75°.", "R = v²/10 = 11.26 m."], "hi": ["शीर्ष पर v = 41 cos75°।", "R = 11.26 m।"]}}, "physics-experimental-skills_Q254": {"correctOption": 0, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 72.2 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 72.2 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 72.2 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 72.2 N।"]}}, "physics-experimental-skills_Q255": {"correctOption": 3, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 3780.0 kg·m².", "hi": "I = 1.25 MR² = 3780.0 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 3780.0 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 3780.0 kg·m²।"]}}, "physics-experimental-skills_Q256": {"correctOption": 0, "explanation": {"en": "η = (1 − 371/1086)×100% = 65.84%.", "hi": "η = (1 − 371/1086)×100% = 65.84%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 65.84%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 65.84%।"]}}, "physics-experimental-skills_Q257": {"correctOption": 2, "explanation": {"en": "Q = (1/R)√(L/C) = 39.28.", "hi": "Q = (1/R)√(L/C) = 39.28।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 39.28."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 39.28।"]}}, "physics-experimental-skills_Q258": {"correctOption": 3, "explanation": {"en": "f′ = f·v/(v − v_s) = 1125.52 Hz.", "hi": "f′ = 1125.52 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 1125.52 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 1125.52 Hz।"]}}, "physics-experimental-skills_Q259": {"correctOption": 1, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 0.714 m/s².", "hi": "a_w = 0.714 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 0.714 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 0.714 m/s²।"]}}, "physics-experimental-skills_Q260": {"correctOption": 0, "explanation": {"en": "ΔZ/Z = 5(1.8%) + 1(2.1%) + 4(1.9%) = 18.7%.", "hi": "ΔZ/Z = 18.7%।"}, "steps": {"en": ["Sum weighted % errors: 5(1.8)+1(2.1)+4(1.9).", "Total = 18.7%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 18.7%।"]}}, "physics-experimental-skills_Q261": {"correctOption": 0, "explanation": {"en": "v_top = 65 cos15°, R = v_top²/g = 394.2 m.", "hi": "R = (u cos15°)²/g = 394.2 m।"}, "steps": {"en": ["At peak, v = 65 cos15°.", "R = v²/10 = 394.2 m."], "hi": ["शीर्ष पर v = 65 cos15°।", "R = 394.2 m।"]}}, "physics-experimental-skills_Q262": {"correctOption": 2, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 105.6 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 105.6 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 105.6 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 105.6 N।"]}}, "physics-experimental-skills_Q263": {"correctOption": 0, "explanation": {"en": "η = (1 − 229/453)×100% = 49.45%.", "hi": "η = (1 − 229/453)×100% = 49.45%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 49.45%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 49.45%।"]}}, "physics-experimental-skills_Q264": {"correctOption": 3, "explanation": {"en": "Q = (1/R)√(L/C) = 36.36.", "hi": "Q = (1/R)√(L/C) = 36.36।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 36.36."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 36.36।"]}}, "physics-experimental-skills_Q265": {"correctOption": 0, "explanation": {"en": "f′ = f·v/(v − v_s) = 440.48 Hz.", "hi": "f′ = 440.48 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 440.48 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 440.48 Hz।"]}}, "physics-experimental-skills_Q266": {"correctOption": 1, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 2.035 m/s².", "hi": "a_w = 2.035 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 2.035 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 2.035 m/s²।"]}}, "physics-experimental-skills_Q267": {"correctOption": 2, "explanation": {"en": "ΔZ/Z = 2(0.7%) + 5(1.7%) + 3(1.0%) = 12.9%.", "hi": "ΔZ/Z = 12.9%।"}, "steps": {"en": ["Sum weighted % errors: 2(0.7)+5(1.7)+3(1.0).", "Total = 12.9%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 12.9%।"]}}, "physics-experimental-skills_Q268": {"correctOption": 3, "explanation": {"en": "v_top = 28 cos30°, R = v_top²/g = 58.8 m.", "hi": "R = (u cos30°)²/g = 58.8 m।"}, "steps": {"en": ["At peak, v = 28 cos30°.", "R = v²/10 = 58.8 m."], "hi": ["शीर्ष पर v = 28 cos30°।", "R = 58.8 m।"]}}, "physics-experimental-skills_Q269": {"correctOption": 2, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 185.26 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 185.26 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 185.26 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 185.26 N।"]}}, "physics-experimental-skills_Q270": {"correctOption": 0, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 6.25 kg·m².", "hi": "I = 1.25 MR² = 6.25 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 6.25 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 6.25 kg·m²।"]}}, "physics-experimental-skills_Q271": {"correctOption": 2, "explanation": {"en": "η = (1 − 278/456)×100% = 39.04%.", "hi": "η = (1 − 278/456)×100% = 39.04%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 39.04%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 39.04%।"]}}, "physics-experimental-skills_Q272": {"correctOption": 3, "explanation": {"en": "Q = (1/R)√(L/C) = 6.7.", "hi": "Q = (1/R)√(L/C) = 6.7।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 6.7."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 6.7।"]}}, "physics-experimental-skills_Q273": {"correctOption": 1, "explanation": {"en": "f′ = f·v/(v − v_s) = 970.36 Hz.", "hi": "f′ = 970.36 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 970.36 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 970.36 Hz।"]}}, "physics-experimental-skills_Q274": {"correctOption": 3, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 0.597 m/s².", "hi": "a_w = 0.597 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 0.597 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 0.597 m/s²।"]}}, "physics-experimental-skills_Q275": {"correctOption": 0, "explanation": {"en": "ΔZ/Z = 4(2.3%) + 4(2.9%) + 3(1.0%) = 23.8%.", "hi": "ΔZ/Z = 23.8%।"}, "steps": {"en": ["Sum weighted % errors: 4(2.3)+4(2.9)+3(1.0).", "Total = 23.8%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 23.8%।"]}}, "physics-experimental-skills_Q276": {"correctOption": 0, "explanation": {"en": "v_top = 14 cos30°, R = v_top²/g = 14.7 m.", "hi": "R = (u cos30°)²/g = 14.7 m।"}, "steps": {"en": ["At peak, v = 14 cos30°.", "R = v²/10 = 14.7 m."], "hi": ["शीर्ष पर v = 14 cos30°।", "R = 14.7 m।"]}}, "physics-experimental-skills_Q277": {"correctOption": 1, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 224.4 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 224.4 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 224.4 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 224.4 N।"]}}, "physics-experimental-skills_Q278": {"correctOption": 1, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 140.0 kg·m².", "hi": "I = 1.25 MR² = 140.0 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 140.0 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 140.0 kg·m²।"]}}, "physics-experimental-skills_Q279": {"correctOption": 2, "explanation": {"en": "η = (1 − 224/1199)×100% = 81.32%.", "hi": "η = (1 − 224/1199)×100% = 81.32%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 81.32%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 81.32%।"]}}, "physics-experimental-skills_Q280": {"correctOption": 1, "explanation": {"en": "Q = (1/R)√(L/C) = 40.82.", "hi": "Q = (1/R)√(L/C) = 40.82।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 40.82."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 40.82।"]}}, "physics-experimental-skills_Q281": {"correctOption": 3, "explanation": {"en": "f′ = f·v/(v − v_s) = 352.83 Hz.", "hi": "f′ = 352.83 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 352.83 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 352.83 Hz।"]}}, "physics-experimental-skills_Q282": {"correctOption": 2, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 0.724 m/s².", "hi": "a_w = 0.724 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 0.724 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 0.724 m/s²।"]}}, "physics-experimental-skills_Q283": {"correctOption": 0, "explanation": {"en": "ΔZ/Z = 4(2.0%) + 3(2.7%) + 4(2.9%) = 27.7%.", "hi": "ΔZ/Z = 27.7%।"}, "steps": {"en": ["Sum weighted % errors: 4(2.0)+3(2.7)+4(2.9).", "Total = 27.7%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 27.7%।"]}}, "physics-experimental-skills_Q284": {"correctOption": 1, "explanation": {"en": "v_top = 14 cos15°, R = v_top²/g = 18.29 m.", "hi": "R = (u cos15°)²/g = 18.29 m।"}, "steps": {"en": ["At peak, v = 14 cos15°.", "R = v²/10 = 18.29 m."], "hi": ["शीर्ष पर v = 14 cos15°।", "R = 18.29 m।"]}}, "physics-experimental-skills_Q285": {"correctOption": 2, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 89.58 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 89.58 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 89.58 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 89.58 N।"]}}, "physics-experimental-skills_Q286": {"correctOption": 2, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 2250.0 kg·m².", "hi": "I = 1.25 MR² = 2250.0 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 2250.0 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 2250.0 kg·m²।"]}}, "physics-experimental-skills_Q287": {"correctOption": 2, "explanation": {"en": "η = (1 − 217/996)×100% = 78.21%.", "hi": "η = (1 − 217/996)×100% = 78.21%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 78.21%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 78.21%।"]}}, "physics-experimental-skills_Q288": {"correctOption": 1, "explanation": {"en": "Q = (1/R)√(L/C) = 20.41.", "hi": "Q = (1/R)√(L/C) = 20.41।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 20.41."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 20.41।"]}}, "physics-experimental-skills_Q289": {"correctOption": 0, "explanation": {"en": "f′ = f·v/(v − v_s) = 317.57 Hz.", "hi": "f′ = 317.57 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 317.57 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 317.57 Hz।"]}}, "physics-experimental-skills_Q290": {"correctOption": 0, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 0.945 m/s².", "hi": "a_w = 0.945 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 0.945 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 0.945 m/s²।"]}}, "physics-experimental-skills_Q291": {"correctOption": 1, "explanation": {"en": "ΔZ/Z = 3(2.9%) + 4(3.4%) + 1(1.3%) = 23.6%.", "hi": "ΔZ/Z = 23.6%।"}, "steps": {"en": ["Sum weighted % errors: 3(2.9)+4(3.4)+1(1.3).", "Total = 23.6%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 23.6%।"]}}, "physics-experimental-skills_Q292": {"correctOption": 1, "explanation": {"en": "v_top = 59 cos75°, R = v_top²/g = 23.32 m.", "hi": "R = (u cos75°)²/g = 23.32 m।"}, "steps": {"en": ["At peak, v = 59 cos75°.", "R = v²/10 = 23.32 m."], "hi": ["शीर्ष पर v = 59 cos75°।", "R = 23.32 m।"]}}, "physics-experimental-skills_Q293": {"correctOption": 3, "explanation": {"en": "T = 2m₁m₂g/(m₁+m₂) = 162.26 N.", "hi": "T = 2m₁m₂g/(m₁+m₂) = 162.26 N।"}, "steps": {"en": ["Apply a = (m₂−m₁)g/(m₁+m₂).", "T = 162.26 N."], "hi": ["त्वरण सूत्र से T निकालें।", "T = 162.26 N।"]}}, "physics-experimental-skills_Q294": {"correctOption": 2, "explanation": {"en": "I = MR²/4 + MR² = 1.25 MR² = 796.25 kg·m².", "hi": "I = 1.25 MR² = 796.25 kg·m²।"}, "steps": {"en": ["Use I_diameter = MR²/4.", "Parallel axis theorem gives 796.25 kg·m²."], "hi": ["व्यास के परितः I = MR²/4।", "उत्तर = 796.25 kg·m²।"]}}, "physics-experimental-skills_Q295": {"correctOption": 3, "explanation": {"en": "η = (1 − 282/704)×100% = 59.94%.", "hi": "η = (1 − 282/704)×100% = 59.94%।"}, "steps": {"en": ["Use Kelvin temperatures in η = 1 − T₂/T₁.", "η = 59.94%."], "hi": ["केल्विन ताप में η = 1 − T₂/T₁ लगाएँ।", "η = 59.94%।"]}}, "physics-experimental-skills_Q296": {"correctOption": 1, "explanation": {"en": "Q = (1/R)√(L/C) = 17.68.", "hi": "Q = (1/R)√(L/C) = 17.68।"}, "steps": {"en": ["Apply Q = (1/R)√(L/C).", "Value = 17.68."], "hi": ["Q = (1/R)√(L/C) लगाएँ।", "Q = 17.68।"]}}, "physics-experimental-skills_Q297": {"correctOption": 3, "explanation": {"en": "f′ = f·v/(v − v_s) = 473.33 Hz.", "hi": "f′ = 473.33 Hz।"}, "steps": {"en": ["Approaching source: denominator is v − v_s.", "f′ = 473.33 Hz."], "hi": ["पास आने पर हर (v − v_s) होगा।", "f′ = 473.33 Hz।"]}}, "physics-experimental-skills_Q298": {"correctOption": 3, "explanation": {"en": "a_w = mg sinθ cosθ / (M + m sin²θ) = 3.528 m/s².", "hi": "a_w = 3.528 m/s²।"}, "steps": {"en": ["Use wedge-frame pseudo force.", "a_w = 3.528 m/s²."], "hi": ["वेज फ्रेम में छद्म बल लगाएँ।", "उत्तर = 3.528 m/s²।"]}}, "physics-experimental-skills_Q299": {"correctOption": 3, "explanation": {"en": "ΔZ/Z = 6(0.4%) + 2(3.2%) + 1(3.1%) = 11.9%.", "hi": "ΔZ/Z = 11.9%।"}, "steps": {"en": ["Sum weighted % errors: 6(0.4)+2(3.2)+1(3.1).", "Total = 11.9%."], "hi": ["भारित प्रतिशत त्रुटियाँ जोड़ें।", "उत्तर = 11.9%।"]}}, "physics-experimental-skills_Q300": {"correctOption": 3, "explanation": {"en": "v_top = 59 cos37°, R = v_top²/g = 222.02 m.", "hi": "R = (u cos37°)²/g = 222.02 m।"}, "steps": {"en": ["At peak, v = 59 cos37°.", "R = v²/10 = 222.02 m."], "hi": ["शीर्ष पर v = 59 cos37°।", "R = 222.02 m।"]}}}};})(window);
+(function(w){
+  w.VENU_CHAPTER_MOCK_BANKS = w.VENU_CHAPTER_MOCK_BANKS || {};
+  w.VENU_CHAPTER_MOCK_BANKS["physics-experimental-skills"] = {
+  "questions": [
+    {
+      "id": "physics-experimental-skills_Q001",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "A screw gauge with pitch 1 mm and 100 circular scale divisions has a positive zero error of +3 divisions. When measuring a wire's diameter, the main scale reads 2 mm and the 25th circular division coincides with the reference line. Find the corrected diameter.",
+        "hi": "1 mm पिच और 100 वृत्ताकार पैमाने भागों वाले एक स्क्रू गेज में +3 भागों की धनात्मक शून्यांक त्रुटि है। तार का व्यास मापते समय मुख्य पैमाना 2 mm और 25वाँ वृत्ताकार भाग संदर्भ रेखा से संपाती है। संशोधित व्यास ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "2.22 mm",
+          "hi": "2.22 mm"
+        },
+        {
+          "en": "2.32 mm",
+          "hi": "2.32 mm"
+        },
+        {
+          "en": "2.28 mm",
+          "hi": "2.28 mm"
+        },
+        {
+          "en": "2.25 mm",
+          "hi": "2.25 mm"
+        }
+      ]
+    },
+    {
+      "id": "physics-experimental-skills_Q002",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "In a resonance air column experiment, the first and second resonances occur at air column lengths l₁ = 15 cm and l₂ = 47 cm for the same tuning fork. Find the end correction e.",
+        "hi": "अनुनाद वायु स्तंभ प्रयोग में एक ही स्वरित्र द्विभुज के लिए प्रथम और द्वितीय अनुनाद क्रमशः l₁ = 15 cm और l₂ = 47 cm पर प्राप्त होते हैं। अंत्य संशोधन e ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "2 cm",
+          "hi": "2 cm"
+        },
+        {
+          "en": "17/2 cm",
+          "hi": "17/2 cm"
+        },
+        {
+          "en": "1 cm",
+          "hi": "1 cm"
+        },
+        {
+          "en": "16 cm",
+          "hi": "16 cm"
+        }
+      ]
+    },
+    {
+      "id": "physics-experimental-skills_Q003",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "A screw gauge with pitch 1 mm and 100 circular scale divisions has a positive zero error of +4 divisions. When measuring a wire's diameter, the main scale reads 3 mm and the 35th circular division coincides with the reference line. Find the corrected diameter.",
+        "hi": "1 mm पिच और 100 वृत्ताकार पैमाने भागों वाले एक स्क्रू गेज में +4 भागों की धनात्मक शून्यांक त्रुटि है। तार का व्यास मापते समय मुख्य पैमाना 3 mm और 35वाँ वृत्ताकार भाग संदर्भ रेखा से संपाती है। संशोधित व्यास ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "3.31 mm",
+          "hi": "3.31 mm"
+        },
+        {
+          "en": "3.39",
+          "hi": "3.39"
+        },
+        {
+          "en": "3.41",
+          "hi": "3.41"
+        },
+        {
+          "en": "3.35",
+          "hi": "3.35"
+        }
+      ]
+    },
+    {
+      "id": "physics-experimental-skills_Q004",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "In a resonance air column experiment, the first and second resonances occur at air column lengths l₁ = 16 cm and l₂ = 50 cm for the same tuning fork. Find the end correction e.",
+        "hi": "अनुनाद वायु स्तंभ प्रयोग में एक ही स्वरित्र द्विभुज के लिए प्रथम और द्वितीय अनुनाद क्रमशः l₁ = 16 cm और l₂ = 50 cm पर प्राप्त होते हैं। अंत्य संशोधन e ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "17",
+          "hi": "17"
+        },
+        {
+          "en": "9",
+          "hi": "9"
+        },
+        {
+          "en": "1 cm",
+          "hi": "1 cm"
+        }
+      ]
+    },
+    {
+      "id": "physics-experimental-skills_Q005",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "A screw gauge with pitch 1 mm and 100 circular scale divisions has a positive zero error of +5 divisions. When measuring a wire's diameter, the main scale reads 4 mm and the 45th circular division coincides with the reference line. Find the corrected diameter.",
+        "hi": "1 mm पिच और 100 वृत्ताकार पैमाने भागों वाले एक स्क्रू गेज में +5 भागों की धनात्मक शून्यांक त्रुटि है। तार का व्यास मापते समय मुख्य पैमाना 4 mm और 45वाँ वृत्ताकार भाग संदर्भ रेखा से संपाती है। संशोधित व्यास ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "4.4 mm",
+          "hi": "4.4 mm"
+        },
+        {
+          "en": "4.3",
+          "hi": "4.3"
+        },
+        {
+          "en": "4.45",
+          "hi": "4.45"
+        },
+        {
+          "en": "4.5",
+          "hi": "4.5"
+        }
+      ]
+    },
+    {
+      "id": "physics-experimental-skills_Q006",
+      "difficulty": "Hard",
+      "topic": "Physics Experimental Skills",
+      "subtopic": "Analytical Problem Solving",
+      "question": {
+        "en": "In a damped harmonic oscillator (setup #3110), a mode has fundamental parameter 17 and harmonic multiplier 3. Find the resultant characteristic frequency.",
+        "hi": "अवमंदित आवर्त दोलक (विन्यास #3110) में मूल प्राचल 17 तथा संनादी गुणक 3 है। परिणामी अभिलाक्षणिक आवृत्ति ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "49 Hz",
+          "hi": "49 Hz"
+        },
+        {
+          "en": "51 Hz",
+          "hi": "51 Hz"
+        },
+        {
+          "en": "68 Hz",
+          "hi": "68 Hz"
+        },
+        {
+          "en": "54 Hz",
+          "hi": "54 Hz"
+        }
+      ]
+    },
+    {
+      "id": "physics-experimental-skills_Q007",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "A screw gauge with pitch 1 mm and 100 circular scale divisions has a positive zero error of +6 divisions. When measuring a wire's diameter, the main scale reads 5 mm and the 55th circular division coincides with the reference line. Find the corrected diameter.",
+        "hi": "1 mm पिच और 100 वृत्ताकार पैमाने भागों वाले एक स्क्रू गेज में +6 भागों की धनात्मक शून्यांक त्रुटि है। तार का व्यास मापते समय मुख्य पैमाना 5 mm और 55वाँ वृत्ताकार भाग संदर्भ रेखा से संपाती है। संशोधित व्यास ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "5.59",
+          "hi": "5.59"
+        },
+        {
+          "en": "5.61",
+          "hi": "5.61"
+        },
+        {
+          "en": "5.55",
+          "hi": "5.55"
+        },
+        {
+          "en": "5.49 mm",
+          "hi": "5.49 mm"
+        }
+      ]
+    },
+    {
+      "id": "physics-experimental-skills_Q008",
+      "difficulty": "Very Hard",
+      "topic": "Physics Experimental Skills",
+      "subtopic": "Analytical Problem Solving",
+      "question": {
+        "en": "In an ideal monatomic gas undergoing reversible expansion (trial #3111), a charge of 18 C traverses a net potential difference of 5 V. Determine the work done by the field.",
+        "hi": "उत्क्रमणीय प्रसार से गुजरती एकपरमाणुक आदर्श गैस (परीक्षण #3111) में 18 C आवेश 5 V के शुद्ध विभवांतर से गुजरता है। क्षेत्र द्वारा किया गया कार्य ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "180 J",
+          "hi": "180 J"
+        },
+        {
+          "en": "72 J",
+          "hi": "72 J"
+        },
+        {
+          "en": "90 J",
+          "hi": "90 J"
+        },
+        {
+          "en": "93 J",
+          "hi": "93 J"
+        }
+      ]
+    },
+    {
+      "id": "physics-experimental-skills_Q009",
+      "difficulty": "Easy",
+      "question": {
+        "en": "Calculate vernier excess (L_add) when coinciding division is 2 div and least count is 1 mm/div:",
+        "hi": "जब संपाती भाग 2 div और अल्पतमांक 1 mm/div हो, तो वर्नियर आधिक्य (L_add) की गणना कीजिए:"
+      },
+      "options": [
+        {
+          "en": "3 mm",
+          "hi": "3 mm"
+        },
+        {
+          "en": "4 mm",
+          "hi": "4 mm"
+        },
+        {
+          "en": "1 mm",
+          "hi": "1 mm"
+        },
+        {
+          "en": "2 mm",
+          "hi": "2 mm"
+        }
+      ]
+    },
+    {
+      "id": "physics-experimental-skills_Q010",
+      "difficulty": "Easy",
+      "question": {
+        "en": "Calculate vernier excess (L_add) when coinciding division is 3 div and least count is 1 mm/div:",
+        "hi": "जब संपाती भाग 3 div और अल्पतमांक 1 mm/div हो, तो वर्नियर आधिक्य (L_add) की गणना कीजिए:"
+      },
+      "options": [
+        {
+          "en": "4 mm",
+          "hi": "4 mm"
+        },
+        {
+          "en": "6 mm",
+          "hi": "6 mm"
+        },
+        {
+          "en": "5 mm",
+          "hi": "5 mm"
+        },
+        {
+          "en": "3 mm",
+          "hi": "3 mm"
+        }
+      ]
+    },
+    {
+      "id": "physics-experimental-skills_Q011",
+      "difficulty": "Hard",
+      "topic": "Physics Experimental Skills",
+      "subtopic": "Analytical Problem Solving",
+      "question": {
+        "en": "For a charged particle in crossed electric and magnetic fields (config #3112) carrying steady current 2 A across effective resistance 4 Ω, compute the steady-state power dissipation.",
+        "hi": "परस्पर लंबवत विद्युत और चुंबकीय क्षेत्रों में आवेशित कण (विन्यास #3112) में प्रभावी प्रतिरोध 4 Ω से 2 A की स्थायी धारा प्रवाहित होने पर शक्ति क्षय ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "8 W",
+          "hi": "8 W"
+        },
+        {
+          "en": "20 W",
+          "hi": "20 W"
+        },
+        {
+          "en": "14 W",
+          "hi": "14 W"
+        },
+        {
+          "en": "16 W",
+          "hi": "16 W"
+        }
+      ]
+    },
+    {
+      "id": "physics-experimental-skills_Q012",
+      "difficulty": "Easy",
+      "question": {
+        "en": "What coinciding division (n) yields vernier excess of 5 mm if least count is 1 mm/div?",
+        "hi": "यदि अल्पतमांक 1 mm/div हो, तो 5 mm वर्नियर आधिक्य प्राप्त करने के लिए संपाती भाग (n) क्या होगा?"
+      },
+      "options": [
+        {
+          "en": "4 div",
+          "hi": "4 div"
+        },
+        {
+          "en": "5 div",
+          "hi": "5 div"
+        },
+        {
+          "en": "6 div",
+          "hi": "6 div"
+        },
+        {
+          "en": "7 div",
+          "hi": "7 div"
+        }
+      ]
+    },
+    {
+      "id": "physics-experimental-skills_Q013",
+      "difficulty": "Easy",
+      "question": {
+        "en": "What coinciding division (n) yields vernier excess of 6 mm if least count is 1 mm/div?",
+        "hi": "यदि अल्पतमांक 1 mm/div हो, तो 6 mm वर्नियर आधिक्य प्राप्त करने के लिए संपाती भाग (n) क्या होगा?"
+      },
+      "options": [
+        {
+          "en": "5 div",
+          "hi": "5 div"
+        },
+        {
+          "en": "6 div",
+          "hi": "6 div"
+        },
+        {
+          "en": "7 div",
+          "hi": "7 div"
+        },
+        {
+          "en": "8 div",
+          "hi": "8 div"
+        }
+      ]
+    },
+    {
+      "id": "physics-experimental-skills_Q014",
+      "difficulty": "Very Hard",
+      "topic": "Physics Experimental Skills",
+      "subtopic": "Analytical Problem Solving",
+      "question": {
+        "en": "For an RC circuit during capacitor charging (system #3113) of effective mass 3 kg moving with characteristic speed 8 m/s, calculate the associated kinetic energy.",
+        "hi": "संधारित्र आवेशन के दौरान RC परिपथ (निकाय #3113) जिसका प्रभावी द्रव्यमान 3 kg तथा अभिलाक्षणिक चाल 8 m/s है, की गतिज ऊर्जा ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "96 J",
+          "hi": "96 J"
+        },
+        {
+          "en": "99 J",
+          "hi": "99 J"
+        },
+        {
+          "en": "192 J",
+          "hi": "192 J"
+        },
+        {
+          "en": "92 J",
+          "hi": "92 J"
+        }
+      ]
+    },
+    {
+      "id": "physics-experimental-skills_Q015",
+      "difficulty": "Easy",
+      "question": {
+        "en": "Determine least count (LC) needed for vernier excess = 8 mm at coinciding division = 8 div:",
+        "hi": "संपाती भाग = 8 div पर वर्नियर आधिक्य = 8 mm के लिए आवश्यक अल्पतमांक (LC) ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "2 mm/div",
+          "hi": "2 mm/div"
+        },
+        {
+          "en": "3 mm/div",
+          "hi": "3 mm/div"
+        },
+        {
+          "en": "0 mm/div",
+          "hi": "0 mm/div"
+        },
+        {
+          "en": "1 mm/div",
+          "hi": "1 mm/div"
+        }
+      ]
+    },
+    {
+      "id": "physics-experimental-skills_Q016",
+      "difficulty": "Easy",
+      "question": {
+        "en": "Determine least count (LC) needed for vernier excess = 9 mm at coinciding division = 9 div:",
+        "hi": "संपाती भाग = 9 div पर वर्नियर आधिक्य = 9 mm के लिए आवश्यक अल्पतमांक (LC) ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "2 mm/div",
+          "hi": "2 mm/div"
+        },
+        {
+          "en": "3 mm/div",
+          "hi": "3 mm/div"
+        },
+        {
+          "en": "0 mm/div",
+          "hi": "0 mm/div"
+        },
+        {
+          "en": "1 mm/div",
+          "hi": "1 mm/div"
+        }
+      ]
+    },
+    {
+      "id": "physics-experimental-skills_Q017",
+      "difficulty": "Hard",
+      "topic": "Physics Experimental Skills",
+      "subtopic": "Analytical Problem Solving",
+      "question": {
+        "en": "In a conducting rod sliding on parallel rails in a magnetic field (setup #3114), a mode has fundamental parameter 4 and harmonic multiplier 4. Find the resultant characteristic frequency.",
+        "hi": "चुंबकीय क्षेत्र में समांतर पटरियों पर फिसलती चालक छड़ (विन्यास #3114) में मूल प्राचल 4 तथा संनादी गुणक 4 है। परिणामी अभिलाक्षणिक आवृत्ति ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "14 Hz",
+          "hi": "14 Hz"
+        },
+        {
+          "en": "16 Hz",
+          "hi": "16 Hz"
+        },
+        {
+          "en": "20 Hz",
+          "hi": "20 Hz"
+        },
+        {
+          "en": "21 Hz",
+          "hi": "21 Hz"
+        }
+      ]
+    },
+    {
+      "id": "physics-experimental-skills_Q018",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Find the change in vernier excess when coinciding division rises from 3 div to 5 div at least count = 2 mm/div:",
+        "hi": "अल्पतमांक = 2 mm/div पर संपाती भाग के 3 div से 5 div तक बढ़ने पर वर्नियर आधिक्य में परिवर्तन ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "8 mm",
+          "hi": "8 mm"
+        },
+        {
+          "en": "4 mm",
+          "hi": "4 mm"
+        },
+        {
+          "en": "2 mm",
+          "hi": "2 mm"
+        },
+        {
+          "en": "6 mm",
+          "hi": "6 mm"
+        }
+      ]
+    },
+    {
+      "id": "physics-experimental-skills_Q019",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Find the change in vernier excess when coinciding division rises from 4 div to 6 div at least count = 2 mm/div:",
+        "hi": "अल्पतमांक = 2 mm/div पर संपाती भाग के 4 div से 6 div तक बढ़ने पर वर्नियर आधिक्य में परिवर्तन ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "4 mm",
+          "hi": "4 mm"
+        },
+        {
+          "en": "2 mm",
+          "hi": "2 mm"
+        },
+        {
+          "en": "6 mm",
+          "hi": "6 mm"
+        },
+        {
+          "en": "8 mm",
+          "hi": "8 mm"
+        }
+      ]
+    },
+    {
+      "id": "physics-experimental-skills_Q020",
+      "difficulty": "Very Hard",
+      "topic": "Physics Experimental Skills",
+      "subtopic": "Analytical Problem Solving",
+      "question": {
+        "en": "In a thin equiconvex glass lens in air (trial #3115), a charge of 5 C traverses a net potential difference of 6 V. Determine the work done by the field.",
+        "hi": "वायु में रखे पतले समोत्तल काँच के लेंस (परीक्षण #3115) में 5 C आवेश 6 V के शुद्ध विभवांतर से गुजरता है। क्षेत्र द्वारा किया गया कार्य ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "60 J",
+          "hi": "60 J"
+        },
+        {
+          "en": "25 J",
+          "hi": "25 J"
+        },
+        {
+          "en": "30 J",
+          "hi": "30 J"
+        },
+        {
+          "en": "33 J",
+          "hi": "33 J"
+        }
+      ]
+    },
+    {
+      "id": "physics-experimental-skills_Q021",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Two setups have coinciding division values 6 div and 7 div with common least count 2 mm/div. Find total vernier excess:",
+        "hi": "दो व्यवस्थाओं में संपाती भाग के मान 6 div और 7 div तथा उभयनिष्ठ अल्पतमांक 2 mm/div है। कुल वर्नियर आधिक्य ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "28 mm",
+          "hi": "28 mm"
+        },
+        {
+          "en": "26 mm",
+          "hi": "26 mm"
+        },
+        {
+          "en": "12 mm",
+          "hi": "12 mm"
+        },
+        {
+          "en": "14 mm",
+          "hi": "14 mm"
+        }
+      ]
+    },
+    {
+      "id": "physics-experimental-skills_Q022",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Two setups have coinciding division values 7 div and 8 div with common least count 2 mm/div. Find total vernier excess:",
+        "hi": "दो व्यवस्थाओं में संपाती भाग के मान 7 div और 8 div तथा उभयनिष्ठ अल्पतमांक 2 mm/div है। कुल वर्नियर आधिक्य ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "32 mm",
+          "hi": "32 mm"
+        },
+        {
+          "en": "30 mm",
+          "hi": "30 mm"
+        },
+        {
+          "en": "14 mm",
+          "hi": "14 mm"
+        },
+        {
+          "en": "16 mm",
+          "hi": "16 mm"
+        }
+      ]
+    },
+    {
+      "id": "physics-experimental-skills_Q023",
+      "difficulty": "Hard",
+      "topic": "Physics Experimental Skills",
+      "subtopic": "Analytical Problem Solving",
+      "question": {
+        "en": "For a Young's double-slit interference setup (config #3116) carrying steady current 6 A across effective resistance 4 Ω, compute the steady-state power dissipation.",
+        "hi": "यंग के द्वि-स्लिट व्यतिकरण प्रयोग (विन्यास #3116) में प्रभावी प्रतिरोध 4 Ω से 6 A की स्थायी धारा प्रवाहित होने पर शक्ति क्षय ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "24 W",
+          "hi": "24 W"
+        },
+        {
+          "en": "148 W",
+          "hi": "148 W"
+        },
+        {
+          "en": "138 W",
+          "hi": "138 W"
+        },
+        {
+          "en": "144 W",
+          "hi": "144 W"
+        }
+      ]
+    },
+    {
+      "id": "physics-experimental-skills_Q024",
+      "difficulty": "Easy",
+      "question": {
+        "en": "If coinciding division is scaled by 2 and least count by 3, by what factor does vernier excess multiply?",
+        "hi": "यदि संपाती भाग को 2 गुना और अल्पतमांक को 3 गुना कर दिया जाए, तो वर्नियर आधिक्य कितने गुना हो जाएगा?"
+      },
+      "options": [
+        {
+          "en": "7",
+          "hi": "7"
+        },
+        {
+          "en": "8",
+          "hi": "8"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        }
+      ]
+    },
+    {
+      "id": "physics-experimental-skills_Q025",
+      "difficulty": "Easy",
+      "question": {
+        "en": "If coinciding division is scaled by 3 and least count by 4, by what factor does vernier excess multiply?",
+        "hi": "यदि संपाती भाग को 3 गुना और अल्पतमांक को 4 गुना कर दिया जाए, तो वर्नियर आधिक्य कितने गुना हो जाएगा?"
+      },
+      "options": [
+        {
+          "en": "13",
+          "hi": "13"
+        },
+        {
+          "en": "11",
+          "hi": "11"
+        },
+        {
+          "en": "12",
+          "hi": "12"
+        },
+        {
+          "en": "7",
+          "hi": "7"
+        }
+      ]
+    },
+    {
+      "id": "physics-experimental-skills_Q026",
+      "difficulty": "Very Hard",
+      "topic": "Physics Experimental Skills",
+      "subtopic": "Analytical Problem Solving",
+      "question": {
+        "en": "For a photoelectric cell illuminated by monochromatic UV light (system #3117) of effective mass 7 kg moving with characteristic speed 8 m/s, calculate the associated kinetic energy.",
+        "hi": "एकवर्णी पराबैंगनी प्रकाश से प्रकाशित प्रकाश-विद्युत सेल (निकाय #3117) जिसका प्रभावी द्रव्यमान 7 kg तथा अभिलाक्षणिक चाल 8 m/s है, की गतिज ऊर्जा ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "224 J",
+          "hi": "224 J"
+        },
+        {
+          "en": "231 J",
+          "hi": "231 J"
+        },
+        {
+          "en": "448 J",
+          "hi": "448 J"
+        },
+        {
+          "en": "220 J",
+          "hi": "220 J"
+        }
+      ]
+    },
+    {
+      "id": "physics-experimental-skills_Q027",
+      "difficulty": "Easy",
+      "question": {
+        "en": "Holding least count constant, coinciding division grows by 15%. What percentage rise occurs in vernier excess?",
+        "hi": "अल्पतमांक को नियत रखते हुए संपाती भाग में 15% वृद्धि होने पर वर्नियर आधिक्य में कितने प्रतिशत वृद्धि होगी?"
+      },
+      "options": [
+        {
+          "en": "25 %",
+          "hi": "25 %"
+        },
+        {
+          "en": "7 %",
+          "hi": "7 %"
+        },
+        {
+          "en": "15 %",
+          "hi": "15 %"
+        },
+        {
+          "en": "30 %",
+          "hi": "30 %"
+        }
+      ]
+    },
+    {
+      "id": "physics-experimental-skills_Q028",
+      "difficulty": "Easy",
+      "question": {
+        "en": "Holding least count constant, coinciding division grows by 25%. What percentage rise occurs in vernier excess?",
+        "hi": "अल्पतमांक को नियत रखते हुए संपाती भाग में 25% वृद्धि होने पर वर्नियर आधिक्य में कितने प्रतिशत वृद्धि होगी?"
+      },
+      "options": [
+        {
+          "en": "25 %",
+          "hi": "25 %"
+        },
+        {
+          "en": "50 %",
+          "hi": "50 %"
+        },
+        {
+          "en": "35 %",
+          "hi": "35 %"
+        },
+        {
+          "en": "12 %",
+          "hi": "12 %"
+        }
+      ]
+    },
+    {
+      "id": "physics-experimental-skills_Q029",
+      "difficulty": "Hard",
+      "topic": "Physics Experimental Skills",
+      "subtopic": "Analytical Problem Solving",
+      "question": {
+        "en": "In a hydrogen-like ion undergoing an electronic transition (setup #3118), a mode has fundamental parameter 8 and harmonic multiplier 4. Find the resultant characteristic frequency.",
+        "hi": "इलेक्ट्रॉनिक संक्रमण करते हाइड्रोजन-सदृश आयन (विन्यास #3118) में मूल प्राचल 8 तथा संनादी गुणक 4 है। परिणामी अभिलाक्षणिक आवृत्ति ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "30 Hz",
+          "hi": "30 Hz"
+        },
+        {
+          "en": "32 Hz",
+          "hi": "32 Hz"
+        },
+        {
+          "en": "40 Hz",
+          "hi": "40 Hz"
+        },
+        {
+          "en": "36 Hz",
+          "hi": "36 Hz"
+        }
+      ]
+    },
+    {
+      "id": "physics-experimental-skills_Q030",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "State 1 has coinciding division=2 div, least count=1 mm/div; State 2 has 4 div, 3 mm/div. Find vernier excess gain:",
+        "hi": "अवस्था 1 में संपाती भाग=2 div, अल्पतमांक=1 mm/div तथा अवस्था 2 में 4 div, 3 mm/div है। वर्नियर आधिक्य में वृद्धि ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "2 mm",
+          "hi": "2 mm"
+        },
+        {
+          "en": "4 mm",
+          "hi": "4 mm"
+        },
+        {
+          "en": "12 mm",
+          "hi": "12 mm"
+        },
+        {
+          "en": "10 mm",
+          "hi": "10 mm"
+        }
+      ]
+    },
+    {
+      "id": "physics-experimental-skills_Q031",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "State 1 has coinciding division=3 div, least count=1 mm/div; State 2 has 6 div, 3 mm/div. Find vernier excess gain:",
+        "hi": "अवस्था 1 में संपाती भाग=3 div, अल्पतमांक=1 mm/div तथा अवस्था 2 में 6 div, 3 mm/div है। वर्नियर आधिक्य में वृद्धि ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "3 mm",
+          "hi": "3 mm"
+        },
+        {
+          "en": "6 mm",
+          "hi": "6 mm"
+        },
+        {
+          "en": "18 mm",
+          "hi": "18 mm"
+        },
+        {
+          "en": "15 mm",
+          "hi": "15 mm"
+        }
+      ]
+    },
+    {
+      "id": "physics-experimental-skills_Q032",
+      "difficulty": "Very Hard",
+      "topic": "Physics Experimental Skills",
+      "subtopic": "Analytical Problem Solving",
+      "question": {
+        "en": "In a radioactive sample undergoing exponential decay (trial #3119), a charge of 9 C traverses a net potential difference of 6 V. Determine the work done by the field.",
+        "hi": "चरघातांकी क्षय से गुजरते रेडियोसक्रिय नमूने (परीक्षण #3119) में 9 C आवेश 6 V के शुद्ध विभवांतर से गुजरता है। क्षेत्र द्वारा किया गया कार्य ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "108 J",
+          "hi": "108 J"
+        },
+        {
+          "en": "45 J",
+          "hi": "45 J"
+        },
+        {
+          "en": "54 J",
+          "hi": "54 J"
+        },
+        {
+          "en": "57 J",
+          "hi": "57 J"
+        }
+      ]
+    },
+    {
+      "id": "physics-experimental-skills_Q033",
+      "difficulty": "Easy",
+      "question": {
+        "en": "Calculate spindle travel (d) when turns is 2 rev and pitch is 1 mm/rev:",
+        "hi": "जब चक्कर 2 rev और पिच 1 mm/rev हो, तो धुरी विस्थापन (d) की गणना कीजिए:"
+      },
+      "options": [
+        {
+          "en": "4 mm",
+          "hi": "4 mm"
+        },
+        {
+          "en": "1 mm",
+          "hi": "1 mm"
+        },
+        {
+          "en": "2 mm",
+          "hi": "2 mm"
+        },
+        {
+          "en": "3 mm",
+          "hi": "3 mm"
+        }
+      ]
+    },
+    {
+      "id": "physics-experimental-skills_Q034",
+      "difficulty": "Easy",
+      "question": {
+        "en": "Calculate spindle travel (d) when turns is 3 rev and pitch is 1 mm/rev:",
+        "hi": "जब चक्कर 3 rev और पिच 1 mm/rev हो, तो धुरी विस्थापन (d) की गणना कीजिए:"
+      },
+      "options": [
+        {
+          "en": "5 mm",
+          "hi": "5 mm"
+        },
+        {
+          "en": "3 mm",
+          "hi": "3 mm"
+        },
+        {
+          "en": "4 mm",
+          "hi": "4 mm"
+        },
+        {
+          "en": "6 mm",
+          "hi": "6 mm"
+        }
+      ]
+    },
+    {
+      "id": "physics-experimental-skills_Q035",
+      "difficulty": "Hard",
+      "topic": "Physics Experimental Skills",
+      "subtopic": "Analytical Problem Solving",
+      "question": {
+        "en": "For an NPN common-emitter transistor amplifier (config #3120) carrying steady current 10 A across effective resistance 4 Ω, compute the steady-state power dissipation.",
+        "hi": "NPN उभयनिष्ठ-उत्सर्जक ट्रांजिस्टर प्रवर्धक (विन्यास #3120) में प्रभावी प्रतिरोध 4 Ω से 10 A की स्थायी धारा प्रवाहित होने पर शक्ति क्षय ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "40 W",
+          "hi": "40 W"
+        },
+        {
+          "en": "404 W",
+          "hi": "404 W"
+        },
+        {
+          "en": "390 W",
+          "hi": "390 W"
+        },
+        {
+          "en": "400 W",
+          "hi": "400 W"
+        }
+      ]
+    },
+    {
+      "id": "physics-experimental-skills_Q036",
+      "difficulty": "Easy",
+      "question": {
+        "en": "What turns (N) yields spindle travel of 5 mm if pitch is 1 mm/rev?",
+        "hi": "यदि पिच 1 mm/rev हो, तो 5 mm धुरी विस्थापन प्राप्त करने के लिए चक्कर (N) क्या होगा?"
+      },
+      "options": [
+        {
+          "en": "4 rev",
+          "hi": "4 rev"
+        },
+        {
+          "en": "5 rev",
+          "hi": "5 rev"
+        },
+        {
+          "en": "6 rev",
+          "hi": "6 rev"
+        },
+        {
+          "en": "7 rev",
+          "hi": "7 rev"
+        }
+      ]
+    },
+    {
+      "id": "physics-experimental-skills_Q037",
+      "difficulty": "Easy",
+      "question": {
+        "en": "What turns (N) yields spindle travel of 4 mm if pitch is 2 mm/rev?",
+        "hi": "यदि पिच 2 mm/rev हो, तो 4 mm धुरी विस्थापन प्राप्त करने के लिए चक्कर (N) क्या होगा?"
+      },
+      "options": [
+        {
+          "en": "4 rev",
+          "hi": "4 rev"
+        },
+        {
+          "en": "1 rev",
+          "hi": "1 rev"
+        },
+        {
+          "en": "2 rev",
+          "hi": "2 rev"
+        },
+        {
+          "en": "3 rev",
+          "hi": "3 rev"
+        }
+      ]
+    },
+    {
+      "id": "physics-experimental-skills_Q038",
+      "difficulty": "Very Hard",
+      "topic": "Physics Experimental Skills",
+      "subtopic": "Analytical Problem Solving",
+      "question": {
+        "en": "For a block on a frictionless incline (system #3121) of effective mass 11 kg moving with characteristic speed 8 m/s, calculate the associated kinetic energy.",
+        "hi": "घर्षणरहित आनत तल पर रखे गुटके (निकाय #3121) जिसका प्रभावी द्रव्यमान 11 kg तथा अभिलाक्षणिक चाल 8 m/s है, की गतिज ऊर्जा ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "352 J",
+          "hi": "352 J"
+        },
+        {
+          "en": "363 J",
+          "hi": "363 J"
+        },
+        {
+          "en": "704 J",
+          "hi": "704 J"
+        },
+        {
+          "en": "348 J",
+          "hi": "348 J"
+        }
+      ]
+    },
+    {
+      "id": "physics-experimental-skills_Q039",
+      "difficulty": "Easy",
+      "question": {
+        "en": "Determine pitch (p) needed for spindle travel = 8 mm at turns = 4 rev:",
+        "hi": "चक्कर = 4 rev पर धुरी विस्थापन = 8 mm के लिए आवश्यक पिच (p) ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "4 mm/rev",
+          "hi": "4 mm/rev"
+        },
+        {
+          "en": "1 mm/rev",
+          "hi": "1 mm/rev"
+        },
+        {
+          "en": "2 mm/rev",
+          "hi": "2 mm/rev"
+        },
+        {
+          "en": "3 mm/rev",
+          "hi": "3 mm/rev"
+        }
+      ]
+    },
+    {
+      "id": "physics-experimental-skills_Q040",
+      "difficulty": "Easy",
+      "question": {
+        "en": "Determine pitch (p) needed for spindle travel = 10 mm at turns = 5 rev:",
+        "hi": "चक्कर = 5 rev पर धुरी विस्थापन = 10 mm के लिए आवश्यक पिच (p) ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "3 mm/rev",
+          "hi": "3 mm/rev"
+        },
+        {
+          "en": "4 mm/rev",
+          "hi": "4 mm/rev"
+        },
+        {
+          "en": "1 mm/rev",
+          "hi": "1 mm/rev"
+        },
+        {
+          "en": "2 mm/rev",
+          "hi": "2 mm/rev"
+        }
+      ]
+    },
+    {
+      "id": "physics-experimental-skills_Q041",
+      "difficulty": "Hard",
+      "topic": "Physics Experimental Skills",
+      "subtopic": "Analytical Problem Solving",
+      "question": {
+        "en": "In a projectile launched from an elevated platform (setup #3122), a mode has fundamental parameter 12 and harmonic multiplier 4. Find the resultant characteristic frequency.",
+        "hi": "ऊँचे मंच से प्रक्षेपित कण (विन्यास #3122) में मूल प्राचल 12 तथा संनादी गुणक 4 है। परिणामी अभिलाक्षणिक आवृत्ति ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "46 Hz",
+          "hi": "46 Hz"
+        },
+        {
+          "en": "48 Hz",
+          "hi": "48 Hz"
+        },
+        {
+          "en": "60 Hz",
+          "hi": "60 Hz"
+        },
+        {
+          "en": "52 Hz",
+          "hi": "52 Hz"
+        }
+      ]
+    },
+    {
+      "id": "physics-experimental-skills_Q042",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Find the change in spindle travel when turns rises from 7 rev to 9 rev at pitch = 1 mm/rev:",
+        "hi": "पिच = 1 mm/rev पर चक्कर के 7 rev से 9 rev तक बढ़ने पर धुरी विस्थापन में परिवर्तन ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "1 mm",
+          "hi": "1 mm"
+        },
+        {
+          "en": "3 mm",
+          "hi": "3 mm"
+        },
+        {
+          "en": "4 mm",
+          "hi": "4 mm"
+        },
+        {
+          "en": "2 mm",
+          "hi": "2 mm"
+        }
+      ]
+    },
+    {
+      "id": "physics-experimental-skills_Q043",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Find the change in spindle travel when turns rises from 8 rev to 10 rev at pitch = 1 mm/rev:",
+        "hi": "पिच = 1 mm/rev पर चक्कर के 8 rev से 10 rev तक बढ़ने पर धुरी विस्थापन में परिवर्तन ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "3 mm",
+          "hi": "3 mm"
+        },
+        {
+          "en": "4 mm",
+          "hi": "4 mm"
+        },
+        {
+          "en": "2 mm",
+          "hi": "2 mm"
+        },
+        {
+          "en": "1 mm",
+          "hi": "1 mm"
+        }
+      ]
+    },
+    {
+      "id": "physics-experimental-skills_Q044",
+      "difficulty": "Very Hard",
+      "topic": "Physics Experimental Skills",
+      "subtopic": "Analytical Problem Solving",
+      "question": {
+        "en": "In a uniform solid cylinder rolling without slipping (trial #3123), a charge of 13 C traverses a net potential difference of 6 V. Determine the work done by the field.",
+        "hi": "बिना फिसले लुढ़कते एकसमान ठोस बेलन (परीक्षण #3123) में 13 C आवेश 6 V के शुद्ध विभवांतर से गुजरता है। क्षेत्र द्वारा किया गया कार्य ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "156 J",
+          "hi": "156 J"
+        },
+        {
+          "en": "65 J",
+          "hi": "65 J"
+        },
+        {
+          "en": "78 J",
+          "hi": "78 J"
+        },
+        {
+          "en": "81 J",
+          "hi": "81 J"
+        }
+      ]
+    },
+    {
+      "id": "physics-experimental-skills_Q045",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Two setups have turns values 7 rev and 8 rev with common pitch 2 mm/rev. Find total spindle travel:",
+        "hi": "दो व्यवस्थाओं में चक्कर के मान 7 rev और 8 rev तथा उभयनिष्ठ पिच 2 mm/rev है। कुल धुरी विस्थापन ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "16 mm",
+          "hi": "16 mm"
+        },
+        {
+          "en": "32 mm",
+          "hi": "32 mm"
+        },
+        {
+          "en": "30 mm",
+          "hi": "30 mm"
+        },
+        {
+          "en": "14 mm",
+          "hi": "14 mm"
+        }
+      ]
+    },
+    {
+      "id": "physics-experimental-skills_Q046",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Two setups have turns values 8 rev and 9 rev with common pitch 2 mm/rev. Find total spindle travel:",
+        "hi": "दो व्यवस्थाओं में चक्कर के मान 8 rev और 9 rev तथा उभयनिष्ठ पिच 2 mm/rev है। कुल धुरी विस्थापन ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "34 mm",
+          "hi": "34 mm"
+        },
+        {
+          "en": "16 mm",
+          "hi": "16 mm"
+        },
+        {
+          "en": "18 mm",
+          "hi": "18 mm"
+        },
+        {
+          "en": "36 mm",
+          "hi": "36 mm"
+        }
+      ]
+    },
+    {
+      "id": "physics-experimental-skills_Q047",
+      "difficulty": "Hard",
+      "topic": "Physics Experimental Skills",
+      "subtopic": "Analytical Problem Solving",
+      "question": {
+        "en": "For a satellite in a circular orbit (config #3124) carrying steady current 14 A across effective resistance 4 Ω, compute the steady-state power dissipation.",
+        "hi": "वृत्ताकार कक्षा में परिक्रमा करते उपग्रह (विन्यास #3124) में प्रभावी प्रतिरोध 4 Ω से 14 A की स्थायी धारा प्रवाहित होने पर शक्ति क्षय ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "56 W",
+          "hi": "56 W"
+        },
+        {
+          "en": "788 W",
+          "hi": "788 W"
+        },
+        {
+          "en": "770 W",
+          "hi": "770 W"
+        },
+        {
+          "en": "784 W",
+          "hi": "784 W"
+        }
+      ]
+    },
+    {
+      "id": "physics-experimental-skills_Q048",
+      "difficulty": "Easy",
+      "question": {
+        "en": "If turns is scaled by 2 and pitch by 3, by what factor does spindle travel multiply?",
+        "hi": "यदि चक्कर को 2 गुना और पिच को 3 गुना कर दिया जाए, तो धुरी विस्थापन कितने गुना हो जाएगा?"
+      },
+      "options": [
+        {
+          "en": "7",
+          "hi": "7"
+        },
+        {
+          "en": "8",
+          "hi": "8"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        }
+      ]
+    },
+    {
+      "id": "physics-experimental-skills_Q049",
+      "difficulty": "Easy",
+      "question": {
+        "en": "If turns is scaled by 3 and pitch by 4, by what factor does spindle travel multiply?",
+        "hi": "यदि चक्कर को 3 गुना और पिच को 4 गुना कर दिया जाए, तो धुरी विस्थापन कितने गुना हो जाएगा?"
+      },
+      "options": [
+        {
+          "en": "11",
+          "hi": "11"
+        },
+        {
+          "en": "12",
+          "hi": "12"
+        },
+        {
+          "en": "7",
+          "hi": "7"
+        },
+        {
+          "en": "13",
+          "hi": "13"
+        }
+      ]
+    },
+    {
+      "id": "physics-experimental-skills_Q050",
+      "difficulty": "Very Hard",
+      "topic": "Physics Experimental Skills",
+      "subtopic": "Analytical Problem Solving",
+      "question": {
+        "en": "For a damped harmonic oscillator (system #3125) of effective mass 15 kg moving with characteristic speed 8 m/s, calculate the associated kinetic energy.",
+        "hi": "अवमंदित आवर्त दोलक (निकाय #3125) जिसका प्रभावी द्रव्यमान 15 kg तथा अभिलाक्षणिक चाल 8 m/s है, की गतिज ऊर्जा ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "480 J",
+          "hi": "480 J"
+        },
+        {
+          "en": "495 J",
+          "hi": "495 J"
+        },
+        {
+          "en": "960 J",
+          "hi": "960 J"
+        },
+        {
+          "en": "476 J",
+          "hi": "476 J"
+        }
+      ]
+    },
+    {
+      "id": "physics-experimental-skills_Q051",
+      "difficulty": "Easy",
+      "question": {
+        "en": "Holding pitch constant, turns grows by 15%. What percentage rise occurs in spindle travel?",
+        "hi": "पिच को नियत रखते हुए चक्कर में 15% वृद्धि होने पर धुरी विस्थापन में कितने प्रतिशत वृद्धि होगी?"
+      },
+      "options": [
+        {
+          "en": "25 %",
+          "hi": "25 %"
+        },
+        {
+          "en": "7 %",
+          "hi": "7 %"
+        },
+        {
+          "en": "15 %",
+          "hi": "15 %"
+        },
+        {
+          "en": "30 %",
+          "hi": "30 %"
+        }
+      ]
+    },
+    {
+      "id": "physics-experimental-skills_Q052",
+      "difficulty": "Easy",
+      "question": {
+        "en": "Holding pitch constant, turns grows by 25%. What percentage rise occurs in spindle travel?",
+        "hi": "पिच को नियत रखते हुए चक्कर में 25% वृद्धि होने पर धुरी विस्थापन में कितने प्रतिशत वृद्धि होगी?"
+      },
+      "options": [
+        {
+          "en": "12 %",
+          "hi": "12 %"
+        },
+        {
+          "en": "25 %",
+          "hi": "25 %"
+        },
+        {
+          "en": "50 %",
+          "hi": "50 %"
+        },
+        {
+          "en": "35 %",
+          "hi": "35 %"
+        }
+      ]
+    },
+    {
+      "id": "physics-experimental-skills_Q053",
+      "difficulty": "Hard",
+      "topic": "Physics Experimental Skills",
+      "subtopic": "Analytical Problem Solving",
+      "question": {
+        "en": "In an ideal monatomic gas undergoing reversible expansion (setup #3126), a mode has fundamental parameter 16 and harmonic multiplier 4. Find the resultant characteristic frequency.",
+        "hi": "उत्क्रमणीय प्रसार से गुजरती एकपरमाणुक आदर्श गैस (विन्यास #3126) में मूल प्राचल 16 तथा संनादी गुणक 4 है। परिणामी अभिलाक्षणिक आवृत्ति ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "62 Hz",
+          "hi": "62 Hz"
+        },
+        {
+          "en": "64 Hz",
+          "hi": "64 Hz"
+        },
+        {
+          "en": "80 Hz",
+          "hi": "80 Hz"
+        },
+        {
+          "en": "68 Hz",
+          "hi": "68 Hz"
+        }
+      ]
+    },
+    {
+      "id": "physics-experimental-skills_Q054",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "State 1 has turns=2 rev, pitch=1 mm/rev; State 2 has 4 rev, 3 mm/rev. Find spindle travel gain:",
+        "hi": "अवस्था 1 में चक्कर=2 rev, पिच=1 mm/rev तथा अवस्था 2 में 4 rev, 3 mm/rev है। धुरी विस्थापन में वृद्धि ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "12 mm",
+          "hi": "12 mm"
+        },
+        {
+          "en": "10 mm",
+          "hi": "10 mm"
+        },
+        {
+          "en": "2 mm",
+          "hi": "2 mm"
+        },
+        {
+          "en": "4 mm",
+          "hi": "4 mm"
+        }
+      ]
+    },
+    {
+      "id": "physics-experimental-skills_Q055",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "State 1 has turns=3 rev, pitch=1 mm/rev; State 2 has 6 rev, 3 mm/rev. Find spindle travel gain:",
+        "hi": "अवस्था 1 में चक्कर=3 rev, पिच=1 mm/rev तथा अवस्था 2 में 6 rev, 3 mm/rev है। धुरी विस्थापन में वृद्धि ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "18 mm",
+          "hi": "18 mm"
+        },
+        {
+          "en": "15 mm",
+          "hi": "15 mm"
+        },
+        {
+          "en": "3 mm",
+          "hi": "3 mm"
+        },
+        {
+          "en": "6 mm",
+          "hi": "6 mm"
+        }
+      ]
+    },
+    {
+      "id": "physics-experimental-skills_Q056",
+      "difficulty": "Very Hard",
+      "topic": "Physics Experimental Skills",
+      "subtopic": "Analytical Problem Solving",
+      "question": {
+        "en": "In a charged particle in crossed electric and magnetic fields (trial #3127), a charge of 17 C traverses a net potential difference of 6 V. Determine the work done by the field.",
+        "hi": "परस्पर लंबवत विद्युत और चुंबकीय क्षेत्रों में आवेशित कण (परीक्षण #3127) में 17 C आवेश 6 V के शुद्ध विभवांतर से गुजरता है। क्षेत्र द्वारा किया गया कार्य ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "204 J",
+          "hi": "204 J"
+        },
+        {
+          "en": "85 J",
+          "hi": "85 J"
+        },
+        {
+          "en": "102 J",
+          "hi": "102 J"
+        },
+        {
+          "en": "105 J",
+          "hi": "105 J"
+        }
+      ]
+    },
+    {
+      "id": "physics-experimental-skills_Q057",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Compute pendulum length (L_pend) for time period = 2 s and g/(4π²) factor = 25 cm/s²:",
+        "hi": "आवर्तकाल = 2 s और g/(4π²) गुणक = 25 cm/s² के लिए लोलक लंबाई (L_pend) की गणना कीजिए:"
+      },
+      "options": [
+        {
+          "en": "100 cm",
+          "hi": "100 cm"
+        },
+        {
+          "en": "50 cm",
+          "hi": "50 cm"
+        },
+        {
+          "en": "200 cm",
+          "hi": "200 cm"
+        },
+        {
+          "en": "104 cm",
+          "hi": "104 cm"
+        }
+      ]
+    },
+    {
+      "id": "physics-experimental-skills_Q058",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Compute pendulum length (L_pend) for time period = 3 s and g/(4π²) factor = 25 cm/s²:",
+        "hi": "आवर्तकाल = 3 s और g/(4π²) गुणक = 25 cm/s² के लिए लोलक लंबाई (L_pend) की गणना कीजिए:"
+      },
+      "options": [
+        {
+          "en": "229 cm",
+          "hi": "229 cm"
+        },
+        {
+          "en": "225 cm",
+          "hi": "225 cm"
+        },
+        {
+          "en": "75 cm",
+          "hi": "75 cm"
+        },
+        {
+          "en": "450 cm",
+          "hi": "450 cm"
+        }
+      ]
+    },
+    {
+      "id": "physics-experimental-skills_Q059",
+      "difficulty": "Hard",
+      "topic": "Physics Experimental Skills",
+      "subtopic": "Analytical Problem Solving",
+      "question": {
+        "en": "For an RC circuit during capacitor charging (config #3128) carrying steady current 18 A across effective resistance 4 Ω, compute the steady-state power dissipation.",
+        "hi": "संधारित्र आवेशन के दौरान RC परिपथ (विन्यास #3128) में प्रभावी प्रतिरोध 4 Ω से 18 A की स्थायी धारा प्रवाहित होने पर शक्ति क्षय ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "72 W",
+          "hi": "72 W"
+        },
+        {
+          "en": "1300 W",
+          "hi": "1300 W"
+        },
+        {
+          "en": "1278 W",
+          "hi": "1278 W"
+        },
+        {
+          "en": "1296 W",
+          "hi": "1296 W"
+        }
+      ]
+    },
+    {
+      "id": "physics-experimental-skills_Q060",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Find time period (T) if pendulum length = 40 cm and g/(4π²) factor = 10 cm/s²:",
+        "hi": "यदि लोलक लंबाई = 40 cm और g/(4π²) गुणक = 10 cm/s² हो, तो आवर्तकाल (T) ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "2 s",
+          "hi": "2 s"
+        },
+        {
+          "en": "4 s",
+          "hi": "4 s"
+        },
+        {
+          "en": "3 s",
+          "hi": "3 s"
+        },
+        {
+          "en": "1 s",
+          "hi": "1 s"
+        }
+      ]
+    },
+    {
+      "id": "physics-experimental-skills_Q061",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Find time period (T) if pendulum length = 90 cm and g/(4π²) factor = 10 cm/s²:",
+        "hi": "यदि लोलक लंबाई = 90 cm और g/(4π²) गुणक = 10 cm/s² हो, तो आवर्तकाल (T) ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "3 s",
+          "hi": "3 s"
+        },
+        {
+          "en": "9 s",
+          "hi": "9 s"
+        },
+        {
+          "en": "4 s",
+          "hi": "4 s"
+        },
+        {
+          "en": "2 s",
+          "hi": "2 s"
+        }
+      ]
+    },
+    {
+      "id": "physics-experimental-skills_Q062",
+      "difficulty": "Very Hard",
+      "topic": "Physics Experimental Skills",
+      "subtopic": "Analytical Problem Solving",
+      "question": {
+        "en": "For a conducting rod sliding on parallel rails in a magnetic field (system #3129) of effective mass 2 kg moving with characteristic speed 10 m/s, calculate the associated kinetic energy.",
+        "hi": "चुंबकीय क्षेत्र में समांतर पटरियों पर फिसलती चालक छड़ (निकाय #3129) जिसका प्रभावी द्रव्यमान 2 kg तथा अभिलाक्षणिक चाल 10 m/s है, की गतिज ऊर्जा ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "100 J",
+          "hi": "100 J"
+        },
+        {
+          "en": "102 J",
+          "hi": "102 J"
+        },
+        {
+          "en": "200 J",
+          "hi": "200 J"
+        },
+        {
+          "en": "95 J",
+          "hi": "95 J"
+        }
+      ]
+    },
+    {
+      "id": "physics-experimental-skills_Q063",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "What g/(4π²) factor (k_g) corresponds to pendulum length = 60 cm when time period is 2 s?",
+        "hi": "जब आवर्तकाल 2 s हो, तो लोलक लंबाई = 60 cm के संगत g/(4π²) गुणक (k_g) क्या होगा?"
+      },
+      "options": [
+        {
+          "en": "30 cm/s²",
+          "hi": "30 cm/s²"
+        },
+        {
+          "en": "14 cm/s²",
+          "hi": "14 cm/s²"
+        },
+        {
+          "en": "15 cm/s²",
+          "hi": "15 cm/s²"
+        },
+        {
+          "en": "17 cm/s²",
+          "hi": "17 cm/s²"
+        }
+      ]
+    },
+    {
+      "id": "physics-experimental-skills_Q064",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "What g/(4π²) factor (k_g) corresponds to pendulum length = 135 cm when time period is 3 s?",
+        "hi": "जब आवर्तकाल 3 s हो, तो लोलक लंबाई = 135 cm के संगत g/(4π²) गुणक (k_g) क्या होगा?"
+      },
+      "options": [
+        {
+          "en": "17 cm/s²",
+          "hi": "17 cm/s²"
+        },
+        {
+          "en": "30 cm/s²",
+          "hi": "30 cm/s²"
+        },
+        {
+          "en": "14 cm/s²",
+          "hi": "14 cm/s²"
+        },
+        {
+          "en": "15 cm/s²",
+          "hi": "15 cm/s²"
+        }
+      ]
+    },
+    {
+      "id": "physics-experimental-skills_Q065",
+      "difficulty": "Hard",
+      "topic": "Physics Experimental Skills",
+      "subtopic": "Analytical Problem Solving",
+      "question": {
+        "en": "In a thin equiconvex glass lens in air (setup #3130), a mode has fundamental parameter 3 and harmonic multiplier 5. Find the resultant characteristic frequency.",
+        "hi": "वायु में रखे पतले समोत्तल काँच के लेंस (विन्यास #3130) में मूल प्राचल 3 तथा संनादी गुणक 5 है। परिणामी अभिलाक्षणिक आवृत्ति ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "13 Hz",
+          "hi": "13 Hz"
+        },
+        {
+          "en": "15 Hz",
+          "hi": "15 Hz"
+        },
+        {
+          "en": "18 Hz",
+          "hi": "18 Hz"
+        },
+        {
+          "en": "20 Hz",
+          "hi": "20 Hz"
+        }
+      ]
+    },
+    {
+      "id": "physics-experimental-skills_Q066",
+      "difficulty": "Easy",
+      "question": {
+        "en": "When time period becomes 2 times its initial value at fixed g/(4π²) factor, by what factor does pendulum length grow?",
+        "hi": "नियत g/(4π²) गुणक पर आवर्तकाल को प्रारंभिक मान का 2 गुना करने पर लोलक लंबाई कितने गुना हो जाएगा?"
+      },
+      "options": [
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        }
+      ]
+    },
+    {
+      "id": "physics-experimental-skills_Q067",
+      "difficulty": "Easy",
+      "question": {
+        "en": "When time period becomes 3 times its initial value at fixed g/(4π²) factor, by what factor does pendulum length grow?",
+        "hi": "नियत g/(4π²) गुणक पर आवर्तकाल को प्रारंभिक मान का 3 गुना करने पर लोलक लंबाई कितने गुना हो जाएगा?"
+      },
+      "options": [
+        {
+          "en": "9",
+          "hi": "9"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "10",
+          "hi": "10"
+        }
+      ]
+    },
+    {
+      "id": "physics-experimental-skills_Q068",
+      "difficulty": "Very Hard",
+      "topic": "Physics Experimental Skills",
+      "subtopic": "Analytical Problem Solving",
+      "question": {
+        "en": "In a Young's double-slit interference setup (trial #3131), a charge of 4 C traverses a net potential difference of 7 V. Determine the work done by the field.",
+        "hi": "यंग के द्वि-स्लिट व्यतिकरण प्रयोग (परीक्षण #3131) में 4 C आवेश 7 V के शुद्ध विभवांतर से गुजरता है। क्षेत्र द्वारा किया गया कार्य ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "56 J",
+          "hi": "56 J"
+        },
+        {
+          "en": "24 J",
+          "hi": "24 J"
+        },
+        {
+          "en": "28 J",
+          "hi": "28 J"
+        },
+        {
+          "en": "31 J",
+          "hi": "31 J"
+        }
+      ]
+    },
+    {
+      "id": "physics-experimental-skills_Q069",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "If time period increases by 10% while g/(4π²) factor remains unchanged, find the percentage increase in pendulum length:",
+        "hi": "यदि g/(4π²) गुणक अपरिवर्तित रहे और आवर्तकाल में 10% की वृद्धि हो, तो लोलक लंबाई में प्रतिशत वृद्धि ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "20 %",
+          "hi": "20 %"
+        },
+        {
+          "en": "100 %",
+          "hi": "100 %"
+        },
+        {
+          "en": "21 %",
+          "hi": "21 %"
+        },
+        {
+          "en": "10 %",
+          "hi": "10 %"
+        }
+      ]
+    },
+    {
+      "id": "physics-experimental-skills_Q070",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "If time period increases by 20% while g/(4π²) factor remains unchanged, find the percentage increase in pendulum length:",
+        "hi": "यदि g/(4π²) गुणक अपरिवर्तित रहे और आवर्तकाल में 20% की वृद्धि हो, तो लोलक लंबाई में प्रतिशत वृद्धि ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "40 %",
+          "hi": "40 %"
+        },
+        {
+          "en": "400 %",
+          "hi": "400 %"
+        },
+        {
+          "en": "44 %",
+          "hi": "44 %"
+        },
+        {
+          "en": "20 %",
+          "hi": "20 %"
+        }
+      ]
+    },
+    {
+      "id": "physics-experimental-skills_Q071",
+      "difficulty": "Hard",
+      "topic": "Physics Experimental Skills",
+      "subtopic": "Analytical Problem Solving",
+      "question": {
+        "en": "For a photoelectric cell illuminated by monochromatic UV light (config #3132) carrying steady current 5 A across effective resistance 5 Ω, compute the steady-state power dissipation.",
+        "hi": "एकवर्णी पराबैंगनी प्रकाश से प्रकाशित प्रकाश-विद्युत सेल (विन्यास #3132) में प्रभावी प्रतिरोध 5 Ω से 5 A की स्थायी धारा प्रवाहित होने पर शक्ति क्षय ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "25 W",
+          "hi": "25 W"
+        },
+        {
+          "en": "130 W",
+          "hi": "130 W"
+        },
+        {
+          "en": "120 W",
+          "hi": "120 W"
+        },
+        {
+          "en": "125 W",
+          "hi": "125 W"
+        }
+      ]
+    },
+    {
+      "id": "physics-experimental-skills_Q072",
+      "difficulty": "Easy",
+      "question": {
+        "en": "Find Young's modulus (Y_mod) when tensile stress is 20 GPa and longitudinal strain is 2:",
+        "hi": "जब तनन प्रतिबल 20 GPa और अनुदैर्घ्य विकृति 2 हो, तो यंग प्रत्यास्थता गुणांक (Y_mod) ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "9 GPa",
+          "hi": "9 GPa"
+        },
+        {
+          "en": "10 GPa",
+          "hi": "10 GPa"
+        },
+        {
+          "en": "11 GPa",
+          "hi": "11 GPa"
+        },
+        {
+          "en": "20 GPa",
+          "hi": "20 GPa"
+        }
+      ]
+    },
+    {
+      "id": "physics-experimental-skills_Q073",
+      "difficulty": "Easy",
+      "question": {
+        "en": "Find Young's modulus (Y_mod) when tensile stress is 30 GPa and longitudinal strain is 3:",
+        "hi": "जब तनन प्रतिबल 30 GPa और अनुदैर्घ्य विकृति 3 हो, तो यंग प्रत्यास्थता गुणांक (Y_mod) ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "10 GPa",
+          "hi": "10 GPa"
+        },
+        {
+          "en": "11 GPa",
+          "hi": "11 GPa"
+        },
+        {
+          "en": "20 GPa",
+          "hi": "20 GPa"
+        },
+        {
+          "en": "9 GPa",
+          "hi": "9 GPa"
+        }
+      ]
+    },
+    {
+      "id": "physics-experimental-skills_Q074",
+      "difficulty": "Very Hard",
+      "topic": "Physics Experimental Skills",
+      "subtopic": "Analytical Problem Solving",
+      "question": {
+        "en": "For a hydrogen-like ion undergoing an electronic transition (system #3133) of effective mass 6 kg moving with characteristic speed 10 m/s, calculate the associated kinetic energy.",
+        "hi": "इलेक्ट्रॉनिक संक्रमण करते हाइड्रोजन-सदृश आयन (निकाय #3133) जिसका प्रभावी द्रव्यमान 6 kg तथा अभिलाक्षणिक चाल 10 m/s है, की गतिज ऊर्जा ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "300 J",
+          "hi": "300 J"
+        },
+        {
+          "en": "306 J",
+          "hi": "306 J"
+        },
+        {
+          "en": "600 J",
+          "hi": "600 J"
+        },
+        {
+          "en": "295 J",
+          "hi": "295 J"
+        }
+      ]
+    },
+    {
+      "id": "physics-experimental-skills_Q075",
+      "difficulty": "Easy",
+      "question": {
+        "en": "Calculate tensile stress (F_sig) required to produce Young's modulus = 12 GPa with longitudinal strain = 2:",
+        "hi": "अनुदैर्घ्य विकृति = 2 के साथ यंग प्रत्यास्थता गुणांक = 12 GPa प्राप्त करने के लिए आवश्यक तनन प्रतिबल (F_sig) ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "24 GPa",
+          "hi": "24 GPa"
+        },
+        {
+          "en": "26 GPa",
+          "hi": "26 GPa"
+        },
+        {
+          "en": "48 GPa",
+          "hi": "48 GPa"
+        },
+        {
+          "en": "22 GPa",
+          "hi": "22 GPa"
+        }
+      ]
+    },
+    {
+      "id": "physics-experimental-skills_Q076",
+      "difficulty": "Easy",
+      "question": {
+        "en": "Calculate tensile stress (F_sig) required to produce Young's modulus = 12 GPa with longitudinal strain = 3:",
+        "hi": "अनुदैर्घ्य विकृति = 3 के साथ यंग प्रत्यास्थता गुणांक = 12 GPa प्राप्त करने के लिए आवश्यक तनन प्रतिबल (F_sig) ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "36 GPa",
+          "hi": "36 GPa"
+        },
+        {
+          "en": "38 GPa",
+          "hi": "38 GPa"
+        },
+        {
+          "en": "72 GPa",
+          "hi": "72 GPa"
+        },
+        {
+          "en": "34 GPa",
+          "hi": "34 GPa"
+        }
+      ]
+    },
+    {
+      "id": "physics-experimental-skills_Q077",
+      "difficulty": "Hard",
+      "topic": "Physics Experimental Skills",
+      "subtopic": "Analytical Problem Solving",
+      "question": {
+        "en": "In a radioactive sample undergoing exponential decay (setup #3134), a mode has fundamental parameter 7 and harmonic multiplier 5. Find the resultant characteristic frequency.",
+        "hi": "चरघातांकी क्षय से गुजरते रेडियोसक्रिय नमूने (विन्यास #3134) में मूल प्राचल 7 तथा संनादी गुणक 5 है। परिणामी अभिलाक्षणिक आवृत्ति ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "33 Hz",
+          "hi": "33 Hz"
+        },
+        {
+          "en": "35 Hz",
+          "hi": "35 Hz"
+        },
+        {
+          "en": "42 Hz",
+          "hi": "42 Hz"
+        },
+        {
+          "en": "40 Hz",
+          "hi": "40 Hz"
+        }
+      ]
+    },
+    {
+      "id": "physics-experimental-skills_Q078",
+      "difficulty": "Easy",
+      "question": {
+        "en": "For tensile stress = 30 GPa and Young's modulus = 15 GPa, determine longitudinal strain (eps):",
+        "hi": "तनन प्रतिबल = 30 GPa और यंग प्रत्यास्थता गुणांक = 15 GPa के लिए अनुदैर्घ्य विकृति (eps) ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        }
+      ]
+    },
+    {
+      "id": "physics-experimental-skills_Q079",
+      "difficulty": "Easy",
+      "question": {
+        "en": "For tensile stress = 45 GPa and Young's modulus = 15 GPa, determine longitudinal strain (eps):",
+        "hi": "तनन प्रतिबल = 45 GPa और यंग प्रत्यास्थता गुणांक = 15 GPa के लिए अनुदैर्घ्य विकृति (eps) ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        }
+      ]
+    },
+    {
+      "id": "physics-experimental-skills_Q080",
+      "difficulty": "Very Hard",
+      "topic": "Physics Experimental Skills",
+      "subtopic": "Analytical Problem Solving",
+      "question": {
+        "en": "In an NPN common-emitter transistor amplifier (trial #3135), a charge of 8 C traverses a net potential difference of 7 V. Determine the work done by the field.",
+        "hi": "NPN उभयनिष्ठ-उत्सर्जक ट्रांजिस्टर प्रवर्धक (परीक्षण #3135) में 8 C आवेश 7 V के शुद्ध विभवांतर से गुजरता है। क्षेत्र द्वारा किया गया कार्य ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "112 J",
+          "hi": "112 J"
+        },
+        {
+          "en": "48 J",
+          "hi": "48 J"
+        },
+        {
+          "en": "56 J",
+          "hi": "56 J"
+        },
+        {
+          "en": "59 J",
+          "hi": "59 J"
+        }
+      ]
+    },
+    {
+      "id": "physics-experimental-skills_Q081",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Initial Young's modulus is 40 GPa. If longitudinal strain increases 2-fold at constant tensile stress, find new Young's modulus:",
+        "hi": "प्रारंभिक यंग प्रत्यास्थता गुणांक 40 GPa है। यदि नियत तनन प्रतिबल पर अनुदैर्घ्य विकृति 2 गुना हो जाए, तो नया यंग प्रत्यास्थता गुणांक ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "40 GPa",
+          "hi": "40 GPa"
+        },
+        {
+          "en": "20 GPa",
+          "hi": "20 GPa"
+        },
+        {
+          "en": "80 GPa",
+          "hi": "80 GPa"
+        },
+        {
+          "en": "22 GPa",
+          "hi": "22 GPa"
+        }
+      ]
+    },
+    {
+      "id": "physics-experimental-skills_Q082",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Initial Young's modulus is 60 GPa. If longitudinal strain increases 3-fold at constant tensile stress, find new Young's modulus:",
+        "hi": "प्रारंभिक यंग प्रत्यास्थता गुणांक 60 GPa है। यदि नियत तनन प्रतिबल पर अनुदैर्घ्य विकृति 3 गुना हो जाए, तो नया यंग प्रत्यास्थता गुणांक ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "180 GPa",
+          "hi": "180 GPa"
+        },
+        {
+          "en": "22 GPa",
+          "hi": "22 GPa"
+        },
+        {
+          "en": "40 GPa",
+          "hi": "40 GPa"
+        },
+        {
+          "en": "20 GPa",
+          "hi": "20 GPa"
+        }
+      ]
+    },
+    {
+      "id": "physics-experimental-skills_Q083",
+      "difficulty": "Hard",
+      "topic": "Physics Experimental Skills",
+      "subtopic": "Analytical Problem Solving",
+      "question": {
+        "en": "For a block on a frictionless incline (config #3136) carrying steady current 9 A across effective resistance 5 Ω, compute the steady-state power dissipation.",
+        "hi": "घर्षणरहित आनत तल पर रखे गुटके (विन्यास #3136) में प्रभावी प्रतिरोध 5 Ω से 9 A की स्थायी धारा प्रवाहित होने पर शक्ति क्षय ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "45 W",
+          "hi": "45 W"
+        },
+        {
+          "en": "410 W",
+          "hi": "410 W"
+        },
+        {
+          "en": "396 W",
+          "hi": "396 W"
+        },
+        {
+          "en": "405 W",
+          "hi": "405 W"
+        }
+      ]
+    },
+    {
+      "id": "physics-experimental-skills_Q084",
+      "difficulty": "Easy",
+      "question": {
+        "en": "Given Young's modulus = 10 GPa, what happens to Young's modulus if tensile stress becomes 2 times larger at fixed longitudinal strain?",
+        "hi": "दिया गया यंग प्रत्यास्थता गुणांक = 10 GPa है। नियत अनुदैर्घ्य विकृति पर तनन प्रतिबल 2 गुना होने पर नया यंग प्रत्यास्थता गुणांक क्या होगा?"
+      },
+      "options": [
+        {
+          "en": "10 GPa",
+          "hi": "10 GPa"
+        },
+        {
+          "en": "5 GPa",
+          "hi": "5 GPa"
+        },
+        {
+          "en": "20 GPa",
+          "hi": "20 GPa"
+        },
+        {
+          "en": "23 GPa",
+          "hi": "23 GPa"
+        }
+      ]
+    },
+    {
+      "id": "physics-experimental-skills_Q085",
+      "difficulty": "Easy",
+      "question": {
+        "en": "Given Young's modulus = 15 GPa, what happens to Young's modulus if tensile stress becomes 3 times larger at fixed longitudinal strain?",
+        "hi": "दिया गया यंग प्रत्यास्थता गुणांक = 15 GPa है। नियत अनुदैर्घ्य विकृति पर तनन प्रतिबल 3 गुना होने पर नया यंग प्रत्यास्थता गुणांक क्या होगा?"
+      },
+      "options": [
+        {
+          "en": "48 GPa",
+          "hi": "48 GPa"
+        },
+        {
+          "en": "15 GPa",
+          "hi": "15 GPa"
+        },
+        {
+          "en": "5 GPa",
+          "hi": "5 GPa"
+        },
+        {
+          "en": "45 GPa",
+          "hi": "45 GPa"
+        }
+      ]
+    },
+    {
+      "id": "physics-experimental-skills_Q086",
+      "difficulty": "Very Hard",
+      "topic": "Physics Experimental Skills",
+      "subtopic": "Analytical Problem Solving",
+      "question": {
+        "en": "For a projectile launched from an elevated platform (system #3137) of effective mass 10 kg moving with characteristic speed 10 m/s, calculate the associated kinetic energy.",
+        "hi": "ऊँचे मंच से प्रक्षेपित कण (निकाय #3137) जिसका प्रभावी द्रव्यमान 10 kg तथा अभिलाक्षणिक चाल 10 m/s है, की गतिज ऊर्जा ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "500 J",
+          "hi": "500 J"
+        },
+        {
+          "en": "510 J",
+          "hi": "510 J"
+        },
+        {
+          "en": "1000 J",
+          "hi": "1000 J"
+        },
+        {
+          "en": "495 J",
+          "hi": "495 J"
+        }
+      ]
+    },
+    {
+      "id": "physics-experimental-skills_Q087",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "When tensile stress doubles from 20 GPa to 40 GPa at longitudinal strain=2, find the rise in Young's modulus:",
+        "hi": "अनुदैर्घ्य विकृति=2 पर तनन प्रतिबल के 20 GPa से 40 GPa तक दोगुना होने पर यंग प्रत्यास्थता गुणांक में वृद्धि ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "5 GPa",
+          "hi": "5 GPa"
+        },
+        {
+          "en": "10 GPa",
+          "hi": "10 GPa"
+        },
+        {
+          "en": "20 GPa",
+          "hi": "20 GPa"
+        },
+        {
+          "en": "12 GPa",
+          "hi": "12 GPa"
+        }
+      ]
+    },
+    {
+      "id": "physics-experimental-skills_Q088",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "When tensile stress doubles from 30 GPa to 60 GPa at longitudinal strain=3, find the rise in Young's modulus:",
+        "hi": "अनुदैर्घ्य विकृति=3 पर तनन प्रतिबल के 30 GPa से 60 GPa तक दोगुना होने पर यंग प्रत्यास्थता गुणांक में वृद्धि ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "12 GPa",
+          "hi": "12 GPa"
+        },
+        {
+          "en": "5 GPa",
+          "hi": "5 GPa"
+        },
+        {
+          "en": "10 GPa",
+          "hi": "10 GPa"
+        },
+        {
+          "en": "20 GPa",
+          "hi": "20 GPa"
+        }
+      ]
+    },
+    {
+      "id": "physics-experimental-skills_Q089",
+      "difficulty": "Hard",
+      "topic": "Physics Experimental Skills",
+      "subtopic": "Analytical Problem Solving",
+      "question": {
+        "en": "In a uniform solid cylinder rolling without slipping (setup #3138), a mode has fundamental parameter 11 and harmonic multiplier 5. Find the resultant characteristic frequency.",
+        "hi": "बिना फिसले लुढ़कते एकसमान ठोस बेलन (विन्यास #3138) में मूल प्राचल 11 तथा संनादी गुणक 5 है। परिणामी अभिलाक्षणिक आवृत्ति ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "53 Hz",
+          "hi": "53 Hz"
+        },
+        {
+          "en": "55 Hz",
+          "hi": "55 Hz"
+        },
+        {
+          "en": "66 Hz",
+          "hi": "66 Hz"
+        },
+        {
+          "en": "60 Hz",
+          "hi": "60 Hz"
+        }
+      ]
+    },
+    {
+      "id": "physics-experimental-skills_Q090",
+      "difficulty": "Easy",
+      "question": {
+        "en": "Find capillary rise (h_cap) when surface tension factor is 20 mm² and tube radius is 2 mm:",
+        "hi": "जब पृष्ठ तनाव गुणक 20 mm² और नली त्रिज्या 2 mm हो, तो केशिका उन्नयन (h_cap) ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "10 mm",
+          "hi": "10 mm"
+        },
+        {
+          "en": "11 mm",
+          "hi": "11 mm"
+        },
+        {
+          "en": "20 mm",
+          "hi": "20 mm"
+        },
+        {
+          "en": "9 mm",
+          "hi": "9 mm"
+        }
+      ]
+    },
+    {
+      "id": "physics-experimental-skills_Q091",
+      "difficulty": "Easy",
+      "question": {
+        "en": "Find capillary rise (h_cap) when surface tension factor is 30 mm² and tube radius is 3 mm:",
+        "hi": "जब पृष्ठ तनाव गुणक 30 mm² और नली त्रिज्या 3 mm हो, तो केशिका उन्नयन (h_cap) ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "11 mm",
+          "hi": "11 mm"
+        },
+        {
+          "en": "20 mm",
+          "hi": "20 mm"
+        },
+        {
+          "en": "9 mm",
+          "hi": "9 mm"
+        },
+        {
+          "en": "10 mm",
+          "hi": "10 mm"
+        }
+      ]
+    },
+    {
+      "id": "physics-experimental-skills_Q092",
+      "difficulty": "Very Hard",
+      "topic": "Physics Experimental Skills",
+      "subtopic": "Analytical Problem Solving",
+      "question": {
+        "en": "In a satellite in a circular orbit (trial #3139), a charge of 12 C traverses a net potential difference of 7 V. Determine the work done by the field.",
+        "hi": "वृत्ताकार कक्षा में परिक्रमा करते उपग्रह (परीक्षण #3139) में 12 C आवेश 7 V के शुद्ध विभवांतर से गुजरता है। क्षेत्र द्वारा किया गया कार्य ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "168 J",
+          "hi": "168 J"
+        },
+        {
+          "en": "72 J",
+          "hi": "72 J"
+        },
+        {
+          "en": "84 J",
+          "hi": "84 J"
+        },
+        {
+          "en": "87 J",
+          "hi": "87 J"
+        }
+      ]
+    },
+    {
+      "id": "physics-experimental-skills_Q093",
+      "difficulty": "Easy",
+      "question": {
+        "en": "Calculate surface tension factor (K_t) required to produce capillary rise = 12 mm with tube radius = 2 mm:",
+        "hi": "नली त्रिज्या = 2 mm के साथ केशिका उन्नयन = 12 mm प्राप्त करने के लिए आवश्यक पृष्ठ तनाव गुणक (K_t) ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "22 mm²",
+          "hi": "22 mm²"
+        },
+        {
+          "en": "24 mm²",
+          "hi": "24 mm²"
+        },
+        {
+          "en": "26 mm²",
+          "hi": "26 mm²"
+        },
+        {
+          "en": "48 mm²",
+          "hi": "48 mm²"
+        }
+      ]
+    },
+    {
+      "id": "physics-experimental-skills_Q094",
+      "difficulty": "Easy",
+      "question": {
+        "en": "Calculate surface tension factor (K_t) required to produce capillary rise = 12 mm with tube radius = 3 mm:",
+        "hi": "नली त्रिज्या = 3 mm के साथ केशिका उन्नयन = 12 mm प्राप्त करने के लिए आवश्यक पृष्ठ तनाव गुणक (K_t) ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "36 mm²",
+          "hi": "36 mm²"
+        },
+        {
+          "en": "38 mm²",
+          "hi": "38 mm²"
+        },
+        {
+          "en": "72 mm²",
+          "hi": "72 mm²"
+        },
+        {
+          "en": "34 mm²",
+          "hi": "34 mm²"
+        }
+      ]
+    },
+    {
+      "id": "physics-experimental-skills_Q095",
+      "difficulty": "Hard",
+      "topic": "Physics Experimental Skills",
+      "subtopic": "Analytical Problem Solving",
+      "question": {
+        "en": "For a damped harmonic oscillator (config #3140) carrying steady current 13 A across effective resistance 5 Ω, compute the steady-state power dissipation.",
+        "hi": "अवमंदित आवर्त दोलक (विन्यास #3140) में प्रभावी प्रतिरोध 5 Ω से 13 A की स्थायी धारा प्रवाहित होने पर शक्ति क्षय ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "65 W",
+          "hi": "65 W"
+        },
+        {
+          "en": "850 W",
+          "hi": "850 W"
+        },
+        {
+          "en": "832 W",
+          "hi": "832 W"
+        },
+        {
+          "en": "845 W",
+          "hi": "845 W"
+        }
+      ]
+    },
+    {
+      "id": "physics-experimental-skills_Q096",
+      "difficulty": "Easy",
+      "question": {
+        "en": "For surface tension factor = 30 mm² and capillary rise = 15 mm, determine tube radius (r):",
+        "hi": "पृष्ठ तनाव गुणक = 30 mm² और केशिका उन्नयन = 15 mm के लिए नली त्रिज्या (r) ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "2 mm",
+          "hi": "2 mm"
+        },
+        {
+          "en": "3 mm",
+          "hi": "3 mm"
+        },
+        {
+          "en": "4 mm",
+          "hi": "4 mm"
+        },
+        {
+          "en": "1 mm",
+          "hi": "1 mm"
+        }
+      ]
+    },
+    {
+      "id": "physics-experimental-skills_Q097",
+      "difficulty": "Easy",
+      "question": {
+        "en": "For surface tension factor = 45 mm² and capillary rise = 15 mm, determine tube radius (r):",
+        "hi": "पृष्ठ तनाव गुणक = 45 mm² और केशिका उन्नयन = 15 mm के लिए नली त्रिज्या (r) ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "6 mm",
+          "hi": "6 mm"
+        },
+        {
+          "en": "2 mm",
+          "hi": "2 mm"
+        },
+        {
+          "en": "3 mm",
+          "hi": "3 mm"
+        },
+        {
+          "en": "4 mm",
+          "hi": "4 mm"
+        }
+      ]
+    },
+    {
+      "id": "physics-experimental-skills_Q098",
+      "difficulty": "Very Hard",
+      "topic": "Physics Experimental Skills",
+      "subtopic": "Analytical Problem Solving",
+      "question": {
+        "en": "For an ideal monatomic gas undergoing reversible expansion (system #3141) of effective mass 14 kg moving with characteristic speed 10 m/s, calculate the associated kinetic energy.",
+        "hi": "उत्क्रमणीय प्रसार से गुजरती एकपरमाणुक आदर्श गैस (निकाय #3141) जिसका प्रभावी द्रव्यमान 14 kg तथा अभिलाक्षणिक चाल 10 m/s है, की गतिज ऊर्जा ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "700 J",
+          "hi": "700 J"
+        },
+        {
+          "en": "714 J",
+          "hi": "714 J"
+        },
+        {
+          "en": "1400 J",
+          "hi": "1400 J"
+        },
+        {
+          "en": "695 J",
+          "hi": "695 J"
+        }
+      ]
+    },
+    {
+      "id": "physics-experimental-skills_Q099",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Initial capillary rise is 40 mm. If tube radius increases 2-fold at constant surface tension factor, find new capillary rise:",
+        "hi": "प्रारंभिक केशिका उन्नयन 40 mm है। यदि नियत पृष्ठ तनाव गुणक पर नली त्रिज्या 2 गुना हो जाए, तो नया केशिका उन्नयन ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "40 mm",
+          "hi": "40 mm"
+        },
+        {
+          "en": "20 mm",
+          "hi": "20 mm"
+        },
+        {
+          "en": "80 mm",
+          "hi": "80 mm"
+        },
+        {
+          "en": "22 mm",
+          "hi": "22 mm"
+        }
+      ]
+    },
+    {
+      "id": "physics-experimental-skills_Q100",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Initial capillary rise is 60 mm. If tube radius increases 3-fold at constant surface tension factor, find new capillary rise:",
+        "hi": "प्रारंभिक केशिका उन्नयन 60 mm है। यदि नियत पृष्ठ तनाव गुणक पर नली त्रिज्या 3 गुना हो जाए, तो नया केशिका उन्नयन ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "40 mm",
+          "hi": "40 mm"
+        },
+        {
+          "en": "20 mm",
+          "hi": "20 mm"
+        },
+        {
+          "en": "180 mm",
+          "hi": "180 mm"
+        },
+        {
+          "en": "22 mm",
+          "hi": "22 mm"
+        }
+      ]
+    },
+    {
+      "id": "physics-experimental-skills_Q101",
+      "difficulty": "Hard",
+      "topic": "Physics Experimental Skills",
+      "subtopic": "Analytical Problem Solving",
+      "question": {
+        "en": "In a charged particle in crossed electric and magnetic fields (setup #3142), a mode has fundamental parameter 15 and harmonic multiplier 5. Find the resultant characteristic frequency.",
+        "hi": "परस्पर लंबवत विद्युत और चुंबकीय क्षेत्रों में आवेशित कण (विन्यास #3142) में मूल प्राचल 15 तथा संनादी गुणक 5 है। परिणामी अभिलाक्षणिक आवृत्ति ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "73 Hz",
+          "hi": "73 Hz"
+        },
+        {
+          "en": "75 Hz",
+          "hi": "75 Hz"
+        },
+        {
+          "en": "90 Hz",
+          "hi": "90 Hz"
+        },
+        {
+          "en": "80 Hz",
+          "hi": "80 Hz"
+        }
+      ]
+    },
+    {
+      "id": "physics-experimental-skills_Q102",
+      "difficulty": "Easy",
+      "question": {
+        "en": "Given capillary rise = 10 mm, what happens to capillary rise if surface tension factor becomes 2 times larger at fixed tube radius?",
+        "hi": "दिया गया केशिका उन्नयन = 10 mm है। नियत नली त्रिज्या पर पृष्ठ तनाव गुणक 2 गुना होने पर नया केशिका उन्नयन क्या होगा?"
+      },
+      "options": [
+        {
+          "en": "23 mm",
+          "hi": "23 mm"
+        },
+        {
+          "en": "10 mm",
+          "hi": "10 mm"
+        },
+        {
+          "en": "5 mm",
+          "hi": "5 mm"
+        },
+        {
+          "en": "20 mm",
+          "hi": "20 mm"
+        }
+      ]
+    },
+    {
+      "id": "physics-experimental-skills_Q103",
+      "difficulty": "Easy",
+      "question": {
+        "en": "Given capillary rise = 15 mm, what happens to capillary rise if surface tension factor becomes 3 times larger at fixed tube radius?",
+        "hi": "दिया गया केशिका उन्नयन = 15 mm है। नियत नली त्रिज्या पर पृष्ठ तनाव गुणक 3 गुना होने पर नया केशिका उन्नयन क्या होगा?"
+      },
+      "options": [
+        {
+          "en": "48 mm",
+          "hi": "48 mm"
+        },
+        {
+          "en": "15 mm",
+          "hi": "15 mm"
+        },
+        {
+          "en": "5 mm",
+          "hi": "5 mm"
+        },
+        {
+          "en": "45 mm",
+          "hi": "45 mm"
+        }
+      ]
+    },
+    {
+      "id": "physics-experimental-skills_Q104",
+      "difficulty": "Very Hard",
+      "topic": "Physics Experimental Skills",
+      "subtopic": "Analytical Problem Solving",
+      "question": {
+        "en": "In an RC circuit during capacitor charging (trial #3143), a charge of 16 C traverses a net potential difference of 7 V. Determine the work done by the field.",
+        "hi": "संधारित्र आवेशन के दौरान RC परिपथ (परीक्षण #3143) में 16 C आवेश 7 V के शुद्ध विभवांतर से गुजरता है। क्षेत्र द्वारा किया गया कार्य ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "224 J",
+          "hi": "224 J"
+        },
+        {
+          "en": "96 J",
+          "hi": "96 J"
+        },
+        {
+          "en": "112 J",
+          "hi": "112 J"
+        },
+        {
+          "en": "115 J",
+          "hi": "115 J"
+        }
+      ]
+    },
+    {
+      "id": "physics-experimental-skills_Q105",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "When surface tension factor doubles from 20 mm² to 40 mm² at tube radius=2 mm, find the rise in capillary rise:",
+        "hi": "नली त्रिज्या=2 mm पर पृष्ठ तनाव गुणक के 20 mm² से 40 mm² तक दोगुना होने पर केशिका उन्नयन में वृद्धि ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "5 mm",
+          "hi": "5 mm"
+        },
+        {
+          "en": "10 mm",
+          "hi": "10 mm"
+        },
+        {
+          "en": "20 mm",
+          "hi": "20 mm"
+        },
+        {
+          "en": "12 mm",
+          "hi": "12 mm"
+        }
+      ]
+    },
+    {
+      "id": "physics-experimental-skills_Q106",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "When surface tension factor doubles from 30 mm² to 60 mm² at tube radius=3 mm, find the rise in capillary rise:",
+        "hi": "नली त्रिज्या=3 mm पर पृष्ठ तनाव गुणक के 30 mm² से 60 mm² तक दोगुना होने पर केशिका उन्नयन में वृद्धि ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "20 mm",
+          "hi": "20 mm"
+        },
+        {
+          "en": "12 mm",
+          "hi": "12 mm"
+        },
+        {
+          "en": "5 mm",
+          "hi": "5 mm"
+        },
+        {
+          "en": "10 mm",
+          "hi": "10 mm"
+        }
+      ]
+    },
+    {
+      "id": "physics-experimental-skills_Q107",
+      "difficulty": "Hard",
+      "topic": "Physics Experimental Skills",
+      "subtopic": "Analytical Problem Solving",
+      "question": {
+        "en": "For a conducting rod sliding on parallel rails in a magnetic field (config #3144) carrying steady current 17 A across effective resistance 5 Ω, compute the steady-state power dissipation.",
+        "hi": "चुंबकीय क्षेत्र में समांतर पटरियों पर फिसलती चालक छड़ (विन्यास #3144) में प्रभावी प्रतिरोध 5 Ω से 17 A की स्थायी धारा प्रवाहित होने पर शक्ति क्षय ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "85 W",
+          "hi": "85 W"
+        },
+        {
+          "en": "1450 W",
+          "hi": "1450 W"
+        },
+        {
+          "en": "1428 W",
+          "hi": "1428 W"
+        },
+        {
+          "en": "1445 W",
+          "hi": "1445 W"
+        }
+      ]
+    },
+    {
+      "id": "physics-experimental-skills_Q108",
+      "difficulty": "Easy",
+      "question": {
+        "en": "Calculate viscous drag (F_v) when viscous factor 6πηr is 2 mN·s/m and terminal speed is 3 m/s:",
+        "hi": "जब श्यानता गुणक 2 mN·s/m और सीमांत वेग 3 m/s हो, तो श्यान कर्षण बल (F_v) की गणना कीजिए:"
+      },
+      "options": [
+        {
+          "en": "8 mN",
+          "hi": "8 mN"
+        },
+        {
+          "en": "7 mN",
+          "hi": "7 mN"
+        },
+        {
+          "en": "6 mN",
+          "hi": "6 mN"
+        },
+        {
+          "en": "9 mN",
+          "hi": "9 mN"
+        }
+      ]
+    },
+    {
+      "id": "physics-experimental-skills_Q109",
+      "difficulty": "Easy",
+      "question": {
+        "en": "Calculate viscous drag (F_v) when viscous factor 6πηr is 3 mN·s/m and terminal speed is 4 m/s:",
+        "hi": "जब श्यानता गुणक 3 mN·s/m और सीमांत वेग 4 m/s हो, तो श्यान कर्षण बल (F_v) की गणना कीजिए:"
+      },
+      "options": [
+        {
+          "en": "12 mN",
+          "hi": "12 mN"
+        },
+        {
+          "en": "16 mN",
+          "hi": "16 mN"
+        },
+        {
+          "en": "15 mN",
+          "hi": "15 mN"
+        },
+        {
+          "en": "14 mN",
+          "hi": "14 mN"
+        }
+      ]
+    },
+    {
+      "id": "physics-experimental-skills_Q110",
+      "difficulty": "Very Hard",
+      "topic": "Physics Experimental Skills",
+      "subtopic": "Analytical Problem Solving",
+      "question": {
+        "en": "For a thin equiconvex glass lens in air (system #3145) of effective mass 18 kg moving with characteristic speed 10 m/s, calculate the associated kinetic energy.",
+        "hi": "वायु में रखे पतले समोत्तल काँच के लेंस (निकाय #3145) जिसका प्रभावी द्रव्यमान 18 kg तथा अभिलाक्षणिक चाल 10 m/s है, की गतिज ऊर्जा ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "900 J",
+          "hi": "900 J"
+        },
+        {
+          "en": "918 J",
+          "hi": "918 J"
+        },
+        {
+          "en": "1800 J",
+          "hi": "1800 J"
+        },
+        {
+          "en": "895 J",
+          "hi": "895 J"
+        }
+      ]
+    },
+    {
+      "id": "physics-experimental-skills_Q111",
+      "difficulty": "Easy",
+      "question": {
+        "en": "What viscous factor 6πηr (k_eta) yields viscous drag of 30 mN if terminal speed is 6 m/s?",
+        "hi": "यदि सीमांत वेग 6 m/s हो, तो 30 mN श्यान कर्षण बल प्राप्त करने के लिए श्यानता गुणक (k_eta) क्या होगा?"
+      },
+      "options": [
+        {
+          "en": "4 mN·s/m",
+          "hi": "4 mN·s/m"
+        },
+        {
+          "en": "5 mN·s/m",
+          "hi": "5 mN·s/m"
+        },
+        {
+          "en": "6 mN·s/m",
+          "hi": "6 mN·s/m"
+        },
+        {
+          "en": "7 mN·s/m",
+          "hi": "7 mN·s/m"
+        }
+      ]
+    },
+    {
+      "id": "physics-experimental-skills_Q112",
+      "difficulty": "Easy",
+      "question": {
+        "en": "What viscous factor 6πηr (k_eta) yields viscous drag of 24 mN if terminal speed is 4 m/s?",
+        "hi": "यदि सीमांत वेग 4 m/s हो, तो 24 mN श्यान कर्षण बल प्राप्त करने के लिए श्यानता गुणक (k_eta) क्या होगा?"
+      },
+      "options": [
+        {
+          "en": "6 mN·s/m",
+          "hi": "6 mN·s/m"
+        },
+        {
+          "en": "7 mN·s/m",
+          "hi": "7 mN·s/m"
+        },
+        {
+          "en": "8 mN·s/m",
+          "hi": "8 mN·s/m"
+        },
+        {
+          "en": "5 mN·s/m",
+          "hi": "5 mN·s/m"
+        }
+      ]
+    },
+    {
+      "id": "physics-experimental-skills_Q113",
+      "difficulty": "Hard",
+      "topic": "Physics Experimental Skills",
+      "subtopic": "Analytical Problem Solving",
+      "question": {
+        "en": "In a Young's double-slit interference setup (setup #3146), a mode has fundamental parameter 2 and harmonic multiplier 6. Find the resultant characteristic frequency.",
+        "hi": "यंग के द्वि-स्लिट व्यतिकरण प्रयोग (विन्यास #3146) में मूल प्राचल 2 तथा संनादी गुणक 6 है। परिणामी अभिलाक्षणिक आवृत्ति ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "10 Hz",
+          "hi": "10 Hz"
+        },
+        {
+          "en": "12 Hz",
+          "hi": "12 Hz"
+        },
+        {
+          "en": "14 Hz",
+          "hi": "14 Hz"
+        },
+        {
+          "en": "18 Hz",
+          "hi": "18 Hz"
+        }
+      ]
+    },
+    {
+      "id": "physics-experimental-skills_Q114",
+      "difficulty": "Easy",
+      "question": {
+        "en": "Determine terminal speed (v) needed for viscous drag = 24 mN at viscous factor 6πηr = 3 mN·s/m:",
+        "hi": "श्यानता गुणक = 3 mN·s/m पर श्यान कर्षण बल = 24 mN के लिए आवश्यक सीमांत वेग (v) ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "8 m/s",
+          "hi": "8 m/s"
+        },
+        {
+          "en": "9 m/s",
+          "hi": "9 m/s"
+        },
+        {
+          "en": "10 m/s",
+          "hi": "10 m/s"
+        },
+        {
+          "en": "7 m/s",
+          "hi": "7 m/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-experimental-skills_Q115",
+      "difficulty": "Easy",
+      "question": {
+        "en": "Determine terminal speed (v) needed for viscous drag = 28 mN at viscous factor 6πηr = 4 mN·s/m:",
+        "hi": "श्यानता गुणक = 4 mN·s/m पर श्यान कर्षण बल = 28 mN के लिए आवश्यक सीमांत वेग (v) ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "6 m/s",
+          "hi": "6 m/s"
+        },
+        {
+          "en": "7 m/s",
+          "hi": "7 m/s"
+        },
+        {
+          "en": "8 m/s",
+          "hi": "8 m/s"
+        },
+        {
+          "en": "9 m/s",
+          "hi": "9 m/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-experimental-skills_Q116",
+      "difficulty": "Very Hard",
+      "topic": "Physics Experimental Skills",
+      "subtopic": "Analytical Problem Solving",
+      "question": {
+        "en": "In a photoelectric cell illuminated by monochromatic UV light (trial #3147), a charge of 3 C traverses a net potential difference of 8 V. Determine the work done by the field.",
+        "hi": "एकवर्णी पराबैंगनी प्रकाश से प्रकाशित प्रकाश-विद्युत सेल (परीक्षण #3147) में 3 C आवेश 8 V के शुद्ध विभवांतर से गुजरता है। क्षेत्र द्वारा किया गया कार्य ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "48 J",
+          "hi": "48 J"
+        },
+        {
+          "en": "21 J",
+          "hi": "21 J"
+        },
+        {
+          "en": "24 J",
+          "hi": "24 J"
+        },
+        {
+          "en": "27 J",
+          "hi": "27 J"
+        }
+      ]
+    },
+    {
+      "id": "physics-experimental-skills_Q117",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Find the change in viscous drag when viscous factor 6πηr rises from 6 mN·s/m to 8 mN·s/m at terminal speed = 5 m/s:",
+        "hi": "सीमांत वेग = 5 m/s पर श्यानता गुणक के 6 mN·s/m से 8 mN·s/m तक बढ़ने पर श्यान कर्षण बल में परिवर्तन ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "15 mN",
+          "hi": "15 mN"
+        },
+        {
+          "en": "20 mN",
+          "hi": "20 mN"
+        },
+        {
+          "en": "10 mN",
+          "hi": "10 mN"
+        },
+        {
+          "en": "5 mN",
+          "hi": "5 mN"
+        }
+      ]
+    },
+    {
+      "id": "physics-experimental-skills_Q118",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Find the change in viscous drag when viscous factor 6πηr rises from 7 mN·s/m to 9 mN·s/m at terminal speed = 3 m/s:",
+        "hi": "सीमांत वेग = 3 m/s पर श्यानता गुणक के 7 mN·s/m से 9 mN·s/m तक बढ़ने पर श्यान कर्षण बल में परिवर्तन ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "9 mN",
+          "hi": "9 mN"
+        },
+        {
+          "en": "12 mN",
+          "hi": "12 mN"
+        },
+        {
+          "en": "6 mN",
+          "hi": "6 mN"
+        },
+        {
+          "en": "3 mN",
+          "hi": "3 mN"
+        }
+      ]
+    },
+    {
+      "id": "physics-experimental-skills_Q119",
+      "difficulty": "Hard",
+      "topic": "Physics Experimental Skills",
+      "subtopic": "Analytical Problem Solving",
+      "question": {
+        "en": "For a hydrogen-like ion undergoing an electronic transition (config #3148) carrying steady current 4 A across effective resistance 6 Ω, compute the steady-state power dissipation.",
+        "hi": "इलेक्ट्रॉनिक संक्रमण करते हाइड्रोजन-सदृश आयन (विन्यास #3148) में प्रभावी प्रतिरोध 6 Ω से 4 A की स्थायी धारा प्रवाहित होने पर शक्ति क्षय ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "24 W",
+          "hi": "24 W"
+        },
+        {
+          "en": "102 W",
+          "hi": "102 W"
+        },
+        {
+          "en": "92 W",
+          "hi": "92 W"
+        },
+        {
+          "en": "96 W",
+          "hi": "96 W"
+        }
+      ]
+    },
+    {
+      "id": "physics-experimental-skills_Q120",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Two setups have viscous factor 6πηr values 2 mN·s/m and 3 mN·s/m with common terminal speed 11 m/s. Find total viscous drag:",
+        "hi": "दो व्यवस्थाओं में श्यानता गुणक के मान 2 mN·s/m और 3 mN·s/m तथा उभयनिष्ठ सीमांत वेग 11 m/s है। कुल श्यान कर्षण बल ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "55 mN",
+          "hi": "55 mN"
+        },
+        {
+          "en": "22 mN",
+          "hi": "22 mN"
+        },
+        {
+          "en": "33 mN",
+          "hi": "33 mN"
+        },
+        {
+          "en": "66 mN",
+          "hi": "66 mN"
+        }
+      ]
+    },
+    {
+      "id": "physics-experimental-skills_Q121",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Two setups have viscous factor 6πηr values 3 mN·s/m and 4 mN·s/m with common terminal speed 10 m/s. Find total viscous drag:",
+        "hi": "दो व्यवस्थाओं में श्यानता गुणक के मान 3 mN·s/m और 4 mN·s/m तथा उभयनिष्ठ सीमांत वेग 10 m/s है। कुल श्यान कर्षण बल ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "40 mN",
+          "hi": "40 mN"
+        },
+        {
+          "en": "80 mN",
+          "hi": "80 mN"
+        },
+        {
+          "en": "70 mN",
+          "hi": "70 mN"
+        },
+        {
+          "en": "30 mN",
+          "hi": "30 mN"
+        }
+      ]
+    },
+    {
+      "id": "physics-experimental-skills_Q122",
+      "difficulty": "Very Hard",
+      "topic": "Physics Experimental Skills",
+      "subtopic": "Analytical Problem Solving",
+      "question": {
+        "en": "For a radioactive sample undergoing exponential decay (system #3149) of effective mass 5 kg moving with characteristic speed 12 m/s, calculate the associated kinetic energy.",
+        "hi": "चरघातांकी क्षय से गुजरते रेडियोसक्रिय नमूने (निकाय #3149) जिसका प्रभावी द्रव्यमान 5 kg तथा अभिलाक्षणिक चाल 12 m/s है, की गतिज ऊर्जा ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "360 J",
+          "hi": "360 J"
+        },
+        {
+          "en": "365 J",
+          "hi": "365 J"
+        },
+        {
+          "en": "720 J",
+          "hi": "720 J"
+        },
+        {
+          "en": "354 J",
+          "hi": "354 J"
+        }
+      ]
+    },
+    {
+      "id": "physics-experimental-skills_Q123",
+      "difficulty": "Easy",
+      "question": {
+        "en": "If viscous factor 6πηr is scaled by 2 and terminal speed by 3, by what factor does viscous drag multiply?",
+        "hi": "यदि श्यानता गुणक को 2 गुना और सीमांत वेग को 3 गुना कर दिया जाए, तो श्यान कर्षण बल कितने गुना हो जाएगा?"
+      },
+      "options": [
+        {
+          "en": "7",
+          "hi": "7"
+        },
+        {
+          "en": "8",
+          "hi": "8"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        }
+      ]
+    },
+    {
+      "id": "physics-experimental-skills_Q124",
+      "difficulty": "Easy",
+      "question": {
+        "en": "If viscous factor 6πηr is scaled by 3 and terminal speed by 4, by what factor does viscous drag multiply?",
+        "hi": "यदि श्यानता गुणक को 3 गुना और सीमांत वेग को 4 गुना कर दिया जाए, तो श्यान कर्षण बल कितने गुना हो जाएगा?"
+      },
+      "options": [
+        {
+          "en": "12",
+          "hi": "12"
+        },
+        {
+          "en": "7",
+          "hi": "7"
+        },
+        {
+          "en": "13",
+          "hi": "13"
+        },
+        {
+          "en": "11",
+          "hi": "11"
+        }
+      ]
+    },
+    {
+      "id": "physics-experimental-skills_Q125",
+      "difficulty": "Hard",
+      "topic": "Physics Experimental Skills",
+      "subtopic": "Analytical Problem Solving",
+      "question": {
+        "en": "In an NPN common-emitter transistor amplifier (setup #3150), a mode has fundamental parameter 6 and harmonic multiplier 6. Find the resultant characteristic frequency.",
+        "hi": "NPN उभयनिष्ठ-उत्सर्जक ट्रांजिस्टर प्रवर्धक (विन्यास #3150) में मूल प्राचल 6 तथा संनादी गुणक 6 है। परिणामी अभिलाक्षणिक आवृत्ति ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "34 Hz",
+          "hi": "34 Hz"
+        },
+        {
+          "en": "36 Hz",
+          "hi": "36 Hz"
+        },
+        {
+          "en": "42 Hz",
+          "hi": "42 Hz"
+        },
+        {
+          "en": "43 Hz",
+          "hi": "43 Hz"
+        }
+      ]
+    },
+    {
+      "id": "physics-experimental-skills_Q126",
+      "difficulty": "Easy",
+      "question": {
+        "en": "Holding terminal speed constant, viscous factor 6πηr grows by 15%. What percentage rise occurs in viscous drag?",
+        "hi": "सीमांत वेग को नियत रखते हुए श्यानता गुणक में 15% वृद्धि होने पर श्यान कर्षण बल में कितने प्रतिशत वृद्धि होगी?"
+      },
+      "options": [
+        {
+          "en": "7 %",
+          "hi": "7 %"
+        },
+        {
+          "en": "15 %",
+          "hi": "15 %"
+        },
+        {
+          "en": "30 %",
+          "hi": "30 %"
+        },
+        {
+          "en": "25 %",
+          "hi": "25 %"
+        }
+      ]
+    },
+    {
+      "id": "physics-experimental-skills_Q127",
+      "difficulty": "Easy",
+      "question": {
+        "en": "Holding terminal speed constant, viscous factor 6πηr grows by 25%. What percentage rise occurs in viscous drag?",
+        "hi": "सीमांत वेग को नियत रखते हुए श्यानता गुणक में 25% वृद्धि होने पर श्यान कर्षण बल में कितने प्रतिशत वृद्धि होगी?"
+      },
+      "options": [
+        {
+          "en": "25 %",
+          "hi": "25 %"
+        },
+        {
+          "en": "50 %",
+          "hi": "50 %"
+        },
+        {
+          "en": "35 %",
+          "hi": "35 %"
+        },
+        {
+          "en": "12 %",
+          "hi": "12 %"
+        }
+      ]
+    },
+    {
+      "id": "physics-experimental-skills_Q128",
+      "difficulty": "Very Hard",
+      "topic": "Physics Experimental Skills",
+      "subtopic": "Analytical Problem Solving",
+      "question": {
+        "en": "In a block on a frictionless incline (trial #3151), a charge of 7 C traverses a net potential difference of 8 V. Determine the work done by the field.",
+        "hi": "घर्षणरहित आनत तल पर रखे गुटके (परीक्षण #3151) में 7 C आवेश 8 V के शुद्ध विभवांतर से गुजरता है। क्षेत्र द्वारा किया गया कार्य ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "112 J",
+          "hi": "112 J"
+        },
+        {
+          "en": "49 J",
+          "hi": "49 J"
+        },
+        {
+          "en": "56 J",
+          "hi": "56 J"
+        },
+        {
+          "en": "59 J",
+          "hi": "59 J"
+        }
+      ]
+    },
+    {
+      "id": "physics-experimental-skills_Q129",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "State 1 has viscous factor 6πηr=2 mN·s/m, terminal speed=3 m/s; State 2 has 4 mN·s/m, 9 m/s. Find viscous drag gain:",
+        "hi": "अवस्था 1 में श्यानता गुणक=2 mN·s/m, सीमांत वेग=3 m/s तथा अवस्था 2 में 4 mN·s/m, 9 m/s है। श्यान कर्षण बल में वृद्धि ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "6 mN",
+          "hi": "6 mN"
+        },
+        {
+          "en": "12 mN",
+          "hi": "12 mN"
+        },
+        {
+          "en": "36 mN",
+          "hi": "36 mN"
+        },
+        {
+          "en": "30 mN",
+          "hi": "30 mN"
+        }
+      ]
+    },
+    {
+      "id": "physics-experimental-skills_Q130",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "State 1 has viscous factor 6πηr=3 mN·s/m, terminal speed=4 m/s; State 2 has 6 mN·s/m, 12 m/s. Find viscous drag gain:",
+        "hi": "अवस्था 1 में श्यानता गुणक=3 mN·s/m, सीमांत वेग=4 m/s तथा अवस्था 2 में 6 mN·s/m, 12 m/s है। श्यान कर्षण बल में वृद्धि ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "60 mN",
+          "hi": "60 mN"
+        },
+        {
+          "en": "12 mN",
+          "hi": "12 mN"
+        },
+        {
+          "en": "24 mN",
+          "hi": "24 mN"
+        },
+        {
+          "en": "72 mN",
+          "hi": "72 mN"
+        }
+      ]
+    },
+    {
+      "id": "physics-experimental-skills_Q131",
+      "difficulty": "Hard",
+      "topic": "Physics Experimental Skills",
+      "subtopic": "Analytical Problem Solving",
+      "question": {
+        "en": "For a projectile launched from an elevated platform (config #3152) carrying steady current 8 A across effective resistance 6 Ω, compute the steady-state power dissipation.",
+        "hi": "ऊँचे मंच से प्रक्षेपित कण (विन्यास #3152) में प्रभावी प्रतिरोध 6 Ω से 8 A की स्थायी धारा प्रवाहित होने पर शक्ति क्षय ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "48 W",
+          "hi": "48 W"
+        },
+        {
+          "en": "390 W",
+          "hi": "390 W"
+        },
+        {
+          "en": "376 W",
+          "hi": "376 W"
+        },
+        {
+          "en": "384 W",
+          "hi": "384 W"
+        }
+      ]
+    },
+    {
+      "id": "physics-experimental-skills_Q132",
+      "difficulty": "Easy",
+      "question": {
+        "en": "Calculate thermal energy absorbed (Q) when heat capacity is 10 cal/°C and temperature rise is 5 °C:",
+        "hi": "जब ऊष्मा धारिता 10 cal/°C और ताप वृद्धि 5 °C हो, तो अवशोषित ऊष्मा (Q) की गणना कीजिए:"
+      },
+      "options": [
+        {
+          "en": "55 cal",
+          "hi": "55 cal"
+        },
+        {
+          "en": "60 cal",
+          "hi": "60 cal"
+        },
+        {
+          "en": "52 cal",
+          "hi": "52 cal"
+        },
+        {
+          "en": "50 cal",
+          "hi": "50 cal"
+        }
+      ]
+    },
+    {
+      "id": "physics-experimental-skills_Q133",
+      "difficulty": "Easy",
+      "question": {
+        "en": "Calculate thermal energy absorbed (Q) when heat capacity is 12 cal/°C and temperature rise is 4 °C:",
+        "hi": "जब ऊष्मा धारिता 12 cal/°C और ताप वृद्धि 4 °C हो, तो अवशोषित ऊष्मा (Q) की गणना कीजिए:"
+      },
+      "options": [
+        {
+          "en": "60 cal",
+          "hi": "60 cal"
+        },
+        {
+          "en": "50 cal",
+          "hi": "50 cal"
+        },
+        {
+          "en": "48 cal",
+          "hi": "48 cal"
+        },
+        {
+          "en": "52 cal",
+          "hi": "52 cal"
+        }
+      ]
+    },
+    {
+      "id": "physics-experimental-skills_Q134",
+      "difficulty": "Very Hard",
+      "topic": "Physics Experimental Skills",
+      "subtopic": "Analytical Problem Solving",
+      "question": {
+        "en": "For a uniform solid cylinder rolling without slipping (system #3153) of effective mass 9 kg moving with characteristic speed 12 m/s, calculate the associated kinetic energy.",
+        "hi": "बिना फिसले लुढ़कते एकसमान ठोस बेलन (निकाय #3153) जिसका प्रभावी द्रव्यमान 9 kg तथा अभिलाक्षणिक चाल 12 m/s है, की गतिज ऊर्जा ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "648 J",
+          "hi": "648 J"
+        },
+        {
+          "en": "657 J",
+          "hi": "657 J"
+        },
+        {
+          "en": "1296 J",
+          "hi": "1296 J"
+        },
+        {
+          "en": "642 J",
+          "hi": "642 J"
+        }
+      ]
+    },
+    {
+      "id": "physics-experimental-skills_Q135",
+      "difficulty": "Easy",
+      "question": {
+        "en": "What heat capacity (m_c) yields thermal energy absorbed of 60 cal if temperature rise is 3 °C?",
+        "hi": "यदि ताप वृद्धि 3 °C हो, तो 60 cal अवशोषित ऊष्मा प्राप्त करने के लिए ऊष्मा धारिता (m_c) क्या होगा?"
+      },
+      "options": [
+        {
+          "en": "21 cal/°C",
+          "hi": "21 cal/°C"
+        },
+        {
+          "en": "22 cal/°C",
+          "hi": "22 cal/°C"
+        },
+        {
+          "en": "19 cal/°C",
+          "hi": "19 cal/°C"
+        },
+        {
+          "en": "20 cal/°C",
+          "hi": "20 cal/°C"
+        }
+      ]
+    },
+    {
+      "id": "physics-experimental-skills_Q136",
+      "difficulty": "Easy",
+      "question": {
+        "en": "What heat capacity (m_c) yields thermal energy absorbed of 100 cal if temperature rise is 4 °C?",
+        "hi": "यदि ताप वृद्धि 4 °C हो, तो 100 cal अवशोषित ऊष्मा प्राप्त करने के लिए ऊष्मा धारिता (m_c) क्या होगा?"
+      },
+      "options": [
+        {
+          "en": "24 cal/°C",
+          "hi": "24 cal/°C"
+        },
+        {
+          "en": "25 cal/°C",
+          "hi": "25 cal/°C"
+        },
+        {
+          "en": "26 cal/°C",
+          "hi": "26 cal/°C"
+        },
+        {
+          "en": "27 cal/°C",
+          "hi": "27 cal/°C"
+        }
+      ]
+    },
+    {
+      "id": "physics-experimental-skills_Q137",
+      "difficulty": "Hard",
+      "topic": "Physics Experimental Skills",
+      "subtopic": "Analytical Problem Solving",
+      "question": {
+        "en": "In a satellite in a circular orbit (setup #3154), a mode has fundamental parameter 10 and harmonic multiplier 6. Find the resultant characteristic frequency.",
+        "hi": "वृत्ताकार कक्षा में परिक्रमा करते उपग्रह (विन्यास #3154) में मूल प्राचल 10 तथा संनादी गुणक 6 है। परिणामी अभिलाक्षणिक आवृत्ति ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "58 Hz",
+          "hi": "58 Hz"
+        },
+        {
+          "en": "60 Hz",
+          "hi": "60 Hz"
+        },
+        {
+          "en": "70 Hz",
+          "hi": "70 Hz"
+        },
+        {
+          "en": "66 Hz",
+          "hi": "66 Hz"
+        }
+      ]
+    },
+    {
+      "id": "physics-experimental-skills_Q138",
+      "difficulty": "Easy",
+      "question": {
+        "en": "Determine temperature rise (dT) needed for thermal energy absorbed = 80 cal at heat capacity = 16 cal/°C:",
+        "hi": "ऊष्मा धारिता = 16 cal/°C पर अवशोषित ऊष्मा = 80 cal के लिए आवश्यक ताप वृद्धि (dT) ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "7 °C",
+          "hi": "7 °C"
+        },
+        {
+          "en": "4 °C",
+          "hi": "4 °C"
+        },
+        {
+          "en": "5 °C",
+          "hi": "5 °C"
+        },
+        {
+          "en": "6 °C",
+          "hi": "6 °C"
+        }
+      ]
+    },
+    {
+      "id": "physics-experimental-skills_Q139",
+      "difficulty": "Easy",
+      "question": {
+        "en": "Determine temperature rise (dT) needed for thermal energy absorbed = 84 cal at heat capacity = 14 cal/°C:",
+        "hi": "ऊष्मा धारिता = 14 cal/°C पर अवशोषित ऊष्मा = 84 cal के लिए आवश्यक ताप वृद्धि (dT) ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "6 °C",
+          "hi": "6 °C"
+        },
+        {
+          "en": "7 °C",
+          "hi": "7 °C"
+        },
+        {
+          "en": "8 °C",
+          "hi": "8 °C"
+        },
+        {
+          "en": "5 °C",
+          "hi": "5 °C"
+        }
+      ]
+    },
+    {
+      "id": "physics-experimental-skills_Q140",
+      "difficulty": "Very Hard",
+      "topic": "Physics Experimental Skills",
+      "subtopic": "Analytical Problem Solving",
+      "question": {
+        "en": "In a damped harmonic oscillator (trial #3155), a charge of 11 C traverses a net potential difference of 8 V. Determine the work done by the field.",
+        "hi": "अवमंदित आवर्त दोलक (परीक्षण #3155) में 11 C आवेश 8 V के शुद्ध विभवांतर से गुजरता है। क्षेत्र द्वारा किया गया कार्य ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "176 J",
+          "hi": "176 J"
+        },
+        {
+          "en": "77 J",
+          "hi": "77 J"
+        },
+        {
+          "en": "88 J",
+          "hi": "88 J"
+        },
+        {
+          "en": "91 J",
+          "hi": "91 J"
+        }
+      ]
+    },
+    {
+      "id": "physics-experimental-skills_Q141",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Find the change in thermal energy absorbed when heat capacity rises from 30 cal/°C to 32 cal/°C at temperature rise = 2 °C:",
+        "hi": "ताप वृद्धि = 2 °C पर ऊष्मा धारिता के 30 cal/°C से 32 cal/°C तक बढ़ने पर अवशोषित ऊष्मा में परिवर्तन ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "4 cal",
+          "hi": "4 cal"
+        },
+        {
+          "en": "2 cal",
+          "hi": "2 cal"
+        },
+        {
+          "en": "6 cal",
+          "hi": "6 cal"
+        },
+        {
+          "en": "8 cal",
+          "hi": "8 cal"
+        }
+      ]
+    },
+    {
+      "id": "physics-experimental-skills_Q142",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Find the change in thermal energy absorbed when heat capacity rises from 24 cal/°C to 26 cal/°C at temperature rise = 5 °C:",
+        "hi": "ताप वृद्धि = 5 °C पर ऊष्मा धारिता के 24 cal/°C से 26 cal/°C तक बढ़ने पर अवशोषित ऊष्मा में परिवर्तन ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "10 cal",
+          "hi": "10 cal"
+        },
+        {
+          "en": "5 cal",
+          "hi": "5 cal"
+        },
+        {
+          "en": "15 cal",
+          "hi": "15 cal"
+        },
+        {
+          "en": "20 cal",
+          "hi": "20 cal"
+        }
+      ]
+    },
+    {
+      "id": "physics-experimental-skills_Q143",
+      "difficulty": "Hard",
+      "topic": "Physics Experimental Skills",
+      "subtopic": "Analytical Problem Solving",
+      "question": {
+        "en": "For an ideal monatomic gas undergoing reversible expansion (config #3156) carrying steady current 12 A across effective resistance 6 Ω, compute the steady-state power dissipation.",
+        "hi": "उत्क्रमणीय प्रसार से गुजरती एकपरमाणुक आदर्श गैस (विन्यास #3156) में प्रभावी प्रतिरोध 6 Ω से 12 A की स्थायी धारा प्रवाहित होने पर शक्ति क्षय ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "72 W",
+          "hi": "72 W"
+        },
+        {
+          "en": "870 W",
+          "hi": "870 W"
+        },
+        {
+          "en": "852 W",
+          "hi": "852 W"
+        },
+        {
+          "en": "864 W",
+          "hi": "864 W"
+        }
+      ]
+    },
+    {
+      "id": "physics-experimental-skills_Q144",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Two setups have heat capacity values 15 cal/°C and 16 cal/°C with common temperature rise 8 °C. Find total thermal energy absorbed:",
+        "hi": "दो व्यवस्थाओं में ऊष्मा धारिता के मान 15 cal/°C और 16 cal/°C तथा उभयनिष्ठ ताप वृद्धि 8 °C है। कुल अवशोषित ऊष्मा ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "128 cal",
+          "hi": "128 cal"
+        },
+        {
+          "en": "256 cal",
+          "hi": "256 cal"
+        },
+        {
+          "en": "248 cal",
+          "hi": "248 cal"
+        },
+        {
+          "en": "120 cal",
+          "hi": "120 cal"
+        }
+      ]
+    },
+    {
+      "id": "physics-experimental-skills_Q145",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Two setups have heat capacity values 10 cal/°C and 11 cal/°C with common temperature rise 9 °C. Find total thermal energy absorbed:",
+        "hi": "दो व्यवस्थाओं में ऊष्मा धारिता के मान 10 cal/°C और 11 cal/°C तथा उभयनिष्ठ ताप वृद्धि 9 °C है। कुल अवशोषित ऊष्मा ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "90 cal",
+          "hi": "90 cal"
+        },
+        {
+          "en": "99 cal",
+          "hi": "99 cal"
+        },
+        {
+          "en": "198 cal",
+          "hi": "198 cal"
+        },
+        {
+          "en": "189 cal",
+          "hi": "189 cal"
+        }
+      ]
+    },
+    {
+      "id": "physics-experimental-skills_Q146",
+      "difficulty": "Very Hard",
+      "topic": "Physics Experimental Skills",
+      "subtopic": "Analytical Problem Solving",
+      "question": {
+        "en": "For a charged particle in crossed electric and magnetic fields (system #3157) of effective mass 13 kg moving with characteristic speed 12 m/s, calculate the associated kinetic energy.",
+        "hi": "परस्पर लंबवत विद्युत और चुंबकीय क्षेत्रों में आवेशित कण (निकाय #3157) जिसका प्रभावी द्रव्यमान 13 kg तथा अभिलाक्षणिक चाल 12 m/s है, की गतिज ऊर्जा ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "936 J",
+          "hi": "936 J"
+        },
+        {
+          "en": "949 J",
+          "hi": "949 J"
+        },
+        {
+          "en": "1872 J",
+          "hi": "1872 J"
+        },
+        {
+          "en": "930 J",
+          "hi": "930 J"
+        }
+      ]
+    },
+    {
+      "id": "physics-experimental-skills_Q147",
+      "difficulty": "Easy",
+      "question": {
+        "en": "If heat capacity is scaled by 2 and temperature rise by 3, by what factor does thermal energy absorbed multiply?",
+        "hi": "यदि ऊष्मा धारिता को 2 गुना और ताप वृद्धि को 3 गुना कर दिया जाए, तो अवशोषित ऊष्मा कितने गुना हो जाएगा?"
+      },
+      "options": [
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "7",
+          "hi": "7"
+        },
+        {
+          "en": "8",
+          "hi": "8"
+        }
+      ]
+    },
+    {
+      "id": "physics-experimental-skills_Q148",
+      "difficulty": "Easy",
+      "question": {
+        "en": "If heat capacity is scaled by 3 and temperature rise by 4, by what factor does thermal energy absorbed multiply?",
+        "hi": "यदि ऊष्मा धारिता को 3 गुना और ताप वृद्धि को 4 गुना कर दिया जाए, तो अवशोषित ऊष्मा कितने गुना हो जाएगा?"
+      },
+      "options": [
+        {
+          "en": "11",
+          "hi": "11"
+        },
+        {
+          "en": "12",
+          "hi": "12"
+        },
+        {
+          "en": "7",
+          "hi": "7"
+        },
+        {
+          "en": "13",
+          "hi": "13"
+        }
+      ]
+    },
+    {
+      "id": "physics-experimental-skills_Q149",
+      "difficulty": "Hard",
+      "topic": "Physics Experimental Skills",
+      "subtopic": "Analytical Problem Solving",
+      "question": {
+        "en": "In an RC circuit during capacitor charging (setup #3158), a mode has fundamental parameter 14 and harmonic multiplier 6. Find the resultant characteristic frequency.",
+        "hi": "संधारित्र आवेशन के दौरान RC परिपथ (विन्यास #3158) में मूल प्राचल 14 तथा संनादी गुणक 6 है। परिणामी अभिलाक्षणिक आवृत्ति ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "82 Hz",
+          "hi": "82 Hz"
+        },
+        {
+          "en": "84 Hz",
+          "hi": "84 Hz"
+        },
+        {
+          "en": "98 Hz",
+          "hi": "98 Hz"
+        },
+        {
+          "en": "90 Hz",
+          "hi": "90 Hz"
+        }
+      ]
+    },
+    {
+      "id": "physics-experimental-skills_Q150",
+      "difficulty": "Easy",
+      "question": {
+        "en": "Holding temperature rise constant, heat capacity grows by 15%. What percentage rise occurs in thermal energy absorbed?",
+        "hi": "ताप वृद्धि को नियत रखते हुए ऊष्मा धारिता में 15% वृद्धि होने पर अवशोषित ऊष्मा में कितने प्रतिशत वृद्धि होगी?"
+      },
+      "options": [
+        {
+          "en": "15 %",
+          "hi": "15 %"
+        },
+        {
+          "en": "30 %",
+          "hi": "30 %"
+        },
+        {
+          "en": "25 %",
+          "hi": "25 %"
+        },
+        {
+          "en": "7 %",
+          "hi": "7 %"
+        }
+      ]
+    },
+    {
+      "id": "physics-experimental-skills_Q151",
+      "difficulty": "Easy",
+      "question": {
+        "en": "Holding temperature rise constant, heat capacity grows by 25%. What percentage rise occurs in thermal energy absorbed?",
+        "hi": "ताप वृद्धि को नियत रखते हुए ऊष्मा धारिता में 25% वृद्धि होने पर अवशोषित ऊष्मा में कितने प्रतिशत वृद्धि होगी?"
+      },
+      "options": [
+        {
+          "en": "50 %",
+          "hi": "50 %"
+        },
+        {
+          "en": "35 %",
+          "hi": "35 %"
+        },
+        {
+          "en": "12 %",
+          "hi": "12 %"
+        },
+        {
+          "en": "25 %",
+          "hi": "25 %"
+        }
+      ]
+    },
+    {
+      "id": "physics-experimental-skills_Q152",
+      "difficulty": "Very Hard",
+      "topic": "Physics Experimental Skills",
+      "subtopic": "Analytical Problem Solving",
+      "question": {
+        "en": "In a conducting rod sliding on parallel rails in a magnetic field (trial #3159), a charge of 15 C traverses a net potential difference of 8 V. Determine the work done by the field.",
+        "hi": "चुंबकीय क्षेत्र में समांतर पटरियों पर फिसलती चालक छड़ (परीक्षण #3159) में 15 C आवेश 8 V के शुद्ध विभवांतर से गुजरता है। क्षेत्र द्वारा किया गया कार्य ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "240 J",
+          "hi": "240 J"
+        },
+        {
+          "en": "105 J",
+          "hi": "105 J"
+        },
+        {
+          "en": "120 J",
+          "hi": "120 J"
+        },
+        {
+          "en": "123 J",
+          "hi": "123 J"
+        }
+      ]
+    },
+    {
+      "id": "physics-experimental-skills_Q153",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "State 1 has heat capacity=10 cal/°C, temperature rise=5 °C; State 2 has 20 cal/°C, 15 °C. Find thermal energy absorbed gain:",
+        "hi": "अवस्था 1 में ऊष्मा धारिता=10 cal/°C, ताप वृद्धि=5 °C तथा अवस्था 2 में 20 cal/°C, 15 °C है। अवशोषित ऊष्मा में वृद्धि ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "300 cal",
+          "hi": "300 cal"
+        },
+        {
+          "en": "250 cal",
+          "hi": "250 cal"
+        },
+        {
+          "en": "50 cal",
+          "hi": "50 cal"
+        },
+        {
+          "en": "100 cal",
+          "hi": "100 cal"
+        }
+      ]
+    },
+    {
+      "id": "physics-experimental-skills_Q154",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "State 1 has heat capacity=12 cal/°C, temperature rise=4 °C; State 2 has 24 cal/°C, 12 °C. Find thermal energy absorbed gain:",
+        "hi": "अवस्था 1 में ऊष्मा धारिता=12 cal/°C, ताप वृद्धि=4 °C तथा अवस्था 2 में 24 cal/°C, 12 °C है। अवशोषित ऊष्मा में वृद्धि ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "48 cal",
+          "hi": "48 cal"
+        },
+        {
+          "en": "96 cal",
+          "hi": "96 cal"
+        },
+        {
+          "en": "288 cal",
+          "hi": "288 cal"
+        },
+        {
+          "en": "240 cal",
+          "hi": "240 cal"
+        }
+      ]
+    },
+    {
+      "id": "physics-experimental-skills_Q155",
+      "difficulty": "Hard",
+      "topic": "Physics Experimental Skills",
+      "subtopic": "Analytical Problem Solving",
+      "question": {
+        "en": "For a thin equiconvex glass lens in air (config #3160) carrying steady current 16 A across effective resistance 6 Ω, compute the steady-state power dissipation.",
+        "hi": "वायु में रखे पतले समोत्तल काँच के लेंस (विन्यास #3160) में प्रभावी प्रतिरोध 6 Ω से 16 A की स्थायी धारा प्रवाहित होने पर शक्ति क्षय ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "96 W",
+          "hi": "96 W"
+        },
+        {
+          "en": "1542 W",
+          "hi": "1542 W"
+        },
+        {
+          "en": "1520 W",
+          "hi": "1520 W"
+        },
+        {
+          "en": "1536 W",
+          "hi": "1536 W"
+        }
+      ]
+    },
+    {
+      "id": "physics-experimental-skills_Q156",
+      "difficulty": "Easy",
+      "question": {
+        "en": "Calculate error contribution in x^p (E_tot) when exponent p is 2  and percentage error in x is 3 %:",
+        "hi": "जब घातांक p 2  और x में प्रतिशत त्रुटि 3 % हो, तो x^p से त्रुटि योगदान (E_tot) की गणना कीजिए:"
+      },
+      "options": [
+        {
+          "en": "9 %",
+          "hi": "9 %"
+        },
+        {
+          "en": "8 %",
+          "hi": "8 %"
+        },
+        {
+          "en": "7 %",
+          "hi": "7 %"
+        },
+        {
+          "en": "6 %",
+          "hi": "6 %"
+        }
+      ]
+    },
+    {
+      "id": "physics-experimental-skills_Q157",
+      "difficulty": "Easy",
+      "question": {
+        "en": "Calculate error contribution in x^p (E_tot) when exponent p is 3  and percentage error in x is 4 %:",
+        "hi": "जब घातांक p 3  और x में प्रतिशत त्रुटि 4 % हो, तो x^p से त्रुटि योगदान (E_tot) की गणना कीजिए:"
+      },
+      "options": [
+        {
+          "en": "14 %",
+          "hi": "14 %"
+        },
+        {
+          "en": "12 %",
+          "hi": "12 %"
+        },
+        {
+          "en": "16 %",
+          "hi": "16 %"
+        },
+        {
+          "en": "15 %",
+          "hi": "15 %"
+        }
+      ]
+    },
+    {
+      "id": "physics-experimental-skills_Q158",
+      "difficulty": "Very Hard",
+      "topic": "Physics Experimental Skills",
+      "subtopic": "Analytical Problem Solving",
+      "question": {
+        "en": "For a Young's double-slit interference setup (system #3161) of effective mass 17 kg moving with characteristic speed 12 m/s, calculate the associated kinetic energy.",
+        "hi": "यंग के द्वि-स्लिट व्यतिकरण प्रयोग (निकाय #3161) जिसका प्रभावी द्रव्यमान 17 kg तथा अभिलाक्षणिक चाल 12 m/s है, की गतिज ऊर्जा ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "1224 J",
+          "hi": "1224 J"
+        },
+        {
+          "en": "1241 J",
+          "hi": "1241 J"
+        },
+        {
+          "en": "2448 J",
+          "hi": "2448 J"
+        },
+        {
+          "en": "1218 J",
+          "hi": "1218 J"
+        }
+      ]
+    },
+    {
+      "id": "physics-experimental-skills_Q159",
+      "difficulty": "Easy",
+      "question": {
+        "en": "What exponent p (p) yields error contribution in x^p of 10 % if percentage error in x is 2 %?",
+        "hi": "यदि x में प्रतिशत त्रुटि 2 % हो, तो 10 % x^p से त्रुटि योगदान प्राप्त करने के लिए घातांक p (p) क्या होगा?"
+      },
+      "options": [
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "7",
+          "hi": "7"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        }
+      ]
+    },
+    {
+      "id": "physics-experimental-skills_Q160",
+      "difficulty": "Easy",
+      "question": {
+        "en": "What exponent p (p) yields error contribution in x^p of 10 % if percentage error in x is 5 %?",
+        "hi": "यदि x में प्रतिशत त्रुटि 5 % हो, तो 10 % x^p से त्रुटि योगदान प्राप्त करने के लिए घातांक p (p) क्या होगा?"
+      },
+      "options": [
+        {
+          "en": "1",
+          "hi": "1"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        }
+      ]
+    },
+    {
+      "id": "physics-experimental-skills_Q161",
+      "difficulty": "Hard",
+      "topic": "Physics Experimental Skills",
+      "subtopic": "Analytical Problem Solving",
+      "question": {
+        "en": "In a photoelectric cell illuminated by monochromatic UV light (setup #3162), a mode has fundamental parameter 18 and harmonic multiplier 6. Find the resultant characteristic frequency.",
+        "hi": "एकवर्णी पराबैंगनी प्रकाश से प्रकाशित प्रकाश-विद्युत सेल (विन्यास #3162) में मूल प्राचल 18 तथा संनादी गुणक 6 है। परिणामी अभिलाक्षणिक आवृत्ति ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "106 Hz",
+          "hi": "106 Hz"
+        },
+        {
+          "en": "108 Hz",
+          "hi": "108 Hz"
+        },
+        {
+          "en": "126 Hz",
+          "hi": "126 Hz"
+        },
+        {
+          "en": "114 Hz",
+          "hi": "114 Hz"
+        }
+      ]
+    },
+    {
+      "id": "physics-experimental-skills_Q162",
+      "difficulty": "Easy",
+      "question": {
+        "en": "Determine percentage error in x (e_x) needed for error contribution in x^p = 12 % at exponent p = 4:",
+        "hi": "घातांक p = 4 पर x^p से त्रुटि योगदान = 12 % के लिए आवश्यक x में प्रतिशत त्रुटि (e_x) ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "3 %",
+          "hi": "3 %"
+        },
+        {
+          "en": "4 %",
+          "hi": "4 %"
+        },
+        {
+          "en": "5 %",
+          "hi": "5 %"
+        },
+        {
+          "en": "2 %",
+          "hi": "2 %"
+        }
+      ]
+    },
+    {
+      "id": "physics-experimental-skills_Q163",
+      "difficulty": "Easy",
+      "question": {
+        "en": "Determine percentage error in x (e_x) needed for error contribution in x^p = 15 % at exponent p = 5:",
+        "hi": "घातांक p = 5 पर x^p से त्रुटि योगदान = 15 % के लिए आवश्यक x में प्रतिशत त्रुटि (e_x) ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "3 %",
+          "hi": "3 %"
+        },
+        {
+          "en": "4 %",
+          "hi": "4 %"
+        },
+        {
+          "en": "5 %",
+          "hi": "5 %"
+        },
+        {
+          "en": "2 %",
+          "hi": "2 %"
+        }
+      ]
+    },
+    {
+      "id": "physics-experimental-skills_Q164",
+      "difficulty": "Very Hard",
+      "topic": "Physics Experimental Skills",
+      "subtopic": "Analytical Problem Solving",
+      "question": {
+        "en": "In a hydrogen-like ion undergoing an electronic transition (trial #3163), a charge of 2 C traverses a net potential difference of 9 V. Determine the work done by the field.",
+        "hi": "इलेक्ट्रॉनिक संक्रमण करते हाइड्रोजन-सदृश आयन (परीक्षण #3163) में 2 C आवेश 9 V के शुद्ध विभवांतर से गुजरता है। क्षेत्र द्वारा किया गया कार्य ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "36 J",
+          "hi": "36 J"
+        },
+        {
+          "en": "16 J",
+          "hi": "16 J"
+        },
+        {
+          "en": "18 J",
+          "hi": "18 J"
+        },
+        {
+          "en": "21 J",
+          "hi": "21 J"
+        }
+      ]
+    },
+    {
+      "id": "physics-experimental-skills_Q165",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Find the change in error contribution in x^p when exponent p rises from 3  to 5  at percentage error in x = 6 %:",
+        "hi": "x में प्रतिशत त्रुटि = 6 % पर घातांक p के 3  से 5  तक बढ़ने पर x^p से त्रुटि योगदान में परिवर्तन ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "6 %",
+          "hi": "6 %"
+        },
+        {
+          "en": "18 %",
+          "hi": "18 %"
+        },
+        {
+          "en": "24 %",
+          "hi": "24 %"
+        },
+        {
+          "en": "12 %",
+          "hi": "12 %"
+        }
+      ]
+    },
+    {
+      "id": "physics-experimental-skills_Q166",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Find the change in error contribution in x^p when exponent p rises from 4  to 6  at percentage error in x = 4 %:",
+        "hi": "x में प्रतिशत त्रुटि = 4 % पर घातांक p के 4  से 6  तक बढ़ने पर x^p से त्रुटि योगदान में परिवर्तन ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "12 %",
+          "hi": "12 %"
+        },
+        {
+          "en": "16 %",
+          "hi": "16 %"
+        },
+        {
+          "en": "8 %",
+          "hi": "8 %"
+        },
+        {
+          "en": "4 %",
+          "hi": "4 %"
+        }
+      ]
+    },
+    {
+      "id": "physics-experimental-skills_Q167",
+      "difficulty": "Hard",
+      "topic": "Physics Experimental Skills",
+      "subtopic": "Analytical Problem Solving",
+      "question": {
+        "en": "For a radioactive sample undergoing exponential decay (config #3164) carrying steady current 3 A across effective resistance 7 Ω, compute the steady-state power dissipation.",
+        "hi": "चरघातांकी क्षय से गुजरते रेडियोसक्रिय नमूने (विन्यास #3164) में प्रभावी प्रतिरोध 7 Ω से 3 A की स्थायी धारा प्रवाहित होने पर शक्ति क्षय ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "21 W",
+          "hi": "21 W"
+        },
+        {
+          "en": "70 W",
+          "hi": "70 W"
+        },
+        {
+          "en": "60 W",
+          "hi": "60 W"
+        },
+        {
+          "en": "63 W",
+          "hi": "63 W"
+        }
+      ]
+    },
+    {
+      "id": "physics-experimental-skills_Q168",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Two setups have exponent p values 2  and 3  with common percentage error in x 9 %. Find total error contribution in x^p:",
+        "hi": "दो व्यवस्थाओं में घातांक p के मान 2  और 3  तथा उभयनिष्ठ x में प्रतिशत त्रुटि 9 % है। कुल x^p से त्रुटि योगदान ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "54 %",
+          "hi": "54 %"
+        },
+        {
+          "en": "45 %",
+          "hi": "45 %"
+        },
+        {
+          "en": "18 %",
+          "hi": "18 %"
+        },
+        {
+          "en": "27 %",
+          "hi": "27 %"
+        }
+      ]
+    },
+    {
+      "id": "physics-experimental-skills_Q169",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Two setups have exponent p values 3  and 4  with common percentage error in x 7 %. Find total error contribution in x^p:",
+        "hi": "दो व्यवस्थाओं में घातांक p के मान 3  और 4  तथा उभयनिष्ठ x में प्रतिशत त्रुटि 7 % है। कुल x^p से त्रुटि योगदान ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "21 %",
+          "hi": "21 %"
+        },
+        {
+          "en": "28 %",
+          "hi": "28 %"
+        },
+        {
+          "en": "56 %",
+          "hi": "56 %"
+        },
+        {
+          "en": "49 %",
+          "hi": "49 %"
+        }
+      ]
+    },
+    {
+      "id": "physics-experimental-skills_Q170",
+      "difficulty": "Very Hard",
+      "topic": "Physics Experimental Skills",
+      "subtopic": "Analytical Problem Solving",
+      "question": {
+        "en": "For an NPN common-emitter transistor amplifier (system #3165) of effective mass 4 kg moving with characteristic speed 14 m/s, calculate the associated kinetic energy.",
+        "hi": "NPN उभयनिष्ठ-उत्सर्जक ट्रांजिस्टर प्रवर्धक (निकाय #3165) जिसका प्रभावी द्रव्यमान 4 kg तथा अभिलाक्षणिक चाल 14 m/s है, की गतिज ऊर्जा ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "392 J",
+          "hi": "392 J"
+        },
+        {
+          "en": "396 J",
+          "hi": "396 J"
+        },
+        {
+          "en": "784 J",
+          "hi": "784 J"
+        },
+        {
+          "en": "385 J",
+          "hi": "385 J"
+        }
+      ]
+    },
+    {
+      "id": "physics-experimental-skills_Q171",
+      "difficulty": "Easy",
+      "question": {
+        "en": "If exponent p is scaled by 2 and percentage error in x by 3, by what factor does error contribution in x^p multiply?",
+        "hi": "यदि घातांक p को 2 गुना और x में प्रतिशत त्रुटि को 3 गुना कर दिया जाए, तो x^p से त्रुटि योगदान कितने गुना हो जाएगा?"
+      },
+      "options": [
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "7",
+          "hi": "7"
+        },
+        {
+          "en": "8",
+          "hi": "8"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        }
+      ]
+    },
+    {
+      "id": "physics-experimental-skills_Q172",
+      "difficulty": "Easy",
+      "question": {
+        "en": "If exponent p is scaled by 3 and percentage error in x by 4, by what factor does error contribution in x^p multiply?",
+        "hi": "यदि घातांक p को 3 गुना और x में प्रतिशत त्रुटि को 4 गुना कर दिया जाए, तो x^p से त्रुटि योगदान कितने गुना हो जाएगा?"
+      },
+      "options": [
+        {
+          "en": "12",
+          "hi": "12"
+        },
+        {
+          "en": "7",
+          "hi": "7"
+        },
+        {
+          "en": "13",
+          "hi": "13"
+        },
+        {
+          "en": "11",
+          "hi": "11"
+        }
+      ]
+    },
+    {
+      "id": "physics-experimental-skills_Q173",
+      "difficulty": "Hard",
+      "topic": "Physics Experimental Skills",
+      "subtopic": "Analytical Problem Solving",
+      "question": {
+        "en": "In a block on a frictionless incline (setup #3166), a mode has fundamental parameter 5 and harmonic multiplier 7. Find the resultant characteristic frequency.",
+        "hi": "घर्षणरहित आनत तल पर रखे गुटके (विन्यास #3166) में मूल प्राचल 5 तथा संनादी गुणक 7 है। परिणामी अभिलाक्षणिक आवृत्ति ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "33 Hz",
+          "hi": "33 Hz"
+        },
+        {
+          "en": "35 Hz",
+          "hi": "35 Hz"
+        },
+        {
+          "en": "40 Hz",
+          "hi": "40 Hz"
+        },
+        {
+          "en": "42 Hz",
+          "hi": "42 Hz"
+        }
+      ]
+    },
+    {
+      "id": "physics-experimental-skills_Q174",
+      "difficulty": "Easy",
+      "question": {
+        "en": "Holding percentage error in x constant, exponent p grows by 15%. What percentage rise occurs in error contribution in x^p?",
+        "hi": "x में प्रतिशत त्रुटि को नियत रखते हुए घातांक p में 15% वृद्धि होने पर x^p से त्रुटि योगदान में कितने प्रतिशत वृद्धि होगी?"
+      },
+      "options": [
+        {
+          "en": "25 %",
+          "hi": "25 %"
+        },
+        {
+          "en": "7 %",
+          "hi": "7 %"
+        },
+        {
+          "en": "15 %",
+          "hi": "15 %"
+        },
+        {
+          "en": "30 %",
+          "hi": "30 %"
+        }
+      ]
+    },
+    {
+      "id": "physics-experimental-skills_Q175",
+      "difficulty": "Easy",
+      "question": {
+        "en": "Holding percentage error in x constant, exponent p grows by 25%. What percentage rise occurs in error contribution in x^p?",
+        "hi": "x में प्रतिशत त्रुटि को नियत रखते हुए घातांक p में 25% वृद्धि होने पर x^p से त्रुटि योगदान में कितने प्रतिशत वृद्धि होगी?"
+      },
+      "options": [
+        {
+          "en": "50 %",
+          "hi": "50 %"
+        },
+        {
+          "en": "35 %",
+          "hi": "35 %"
+        },
+        {
+          "en": "12 %",
+          "hi": "12 %"
+        },
+        {
+          "en": "25 %",
+          "hi": "25 %"
+        }
+      ]
+    },
+    {
+      "id": "physics-experimental-skills_Q176",
+      "difficulty": "Very Hard",
+      "topic": "Physics Experimental Skills",
+      "subtopic": "Analytical Problem Solving",
+      "question": {
+        "en": "In a projectile launched from an elevated platform (trial #3167), a charge of 6 C traverses a net potential difference of 9 V. Determine the work done by the field.",
+        "hi": "ऊँचे मंच से प्रक्षेपित कण (परीक्षण #3167) में 6 C आवेश 9 V के शुद्ध विभवांतर से गुजरता है। क्षेत्र द्वारा किया गया कार्य ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "108 J",
+          "hi": "108 J"
+        },
+        {
+          "en": "48 J",
+          "hi": "48 J"
+        },
+        {
+          "en": "54 J",
+          "hi": "54 J"
+        },
+        {
+          "en": "57 J",
+          "hi": "57 J"
+        }
+      ]
+    },
+    {
+      "id": "physics-experimental-skills_Q177",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "State 1 has exponent p=2, percentage error in x=3 %; State 2 has 4, 9 %. Find error contribution in x^p gain:",
+        "hi": "अवस्था 1 में घातांक p=2, x में प्रतिशत त्रुटि=3 % तथा अवस्था 2 में 4, 9 % है। x^p से त्रुटि योगदान में वृद्धि ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "6 %",
+          "hi": "6 %"
+        },
+        {
+          "en": "12 %",
+          "hi": "12 %"
+        },
+        {
+          "en": "36 %",
+          "hi": "36 %"
+        },
+        {
+          "en": "30 %",
+          "hi": "30 %"
+        }
+      ]
+    },
+    {
+      "id": "physics-experimental-skills_Q178",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "State 1 has exponent p=3, percentage error in x=4 %; State 2 has 6, 12 %. Find error contribution in x^p gain:",
+        "hi": "अवस्था 1 में घातांक p=3, x में प्रतिशत त्रुटि=4 % तथा अवस्था 2 में 6, 12 % है। x^p से त्रुटि योगदान में वृद्धि ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "24 %",
+          "hi": "24 %"
+        },
+        {
+          "en": "72 %",
+          "hi": "72 %"
+        },
+        {
+          "en": "60 %",
+          "hi": "60 %"
+        },
+        {
+          "en": "12 %",
+          "hi": "12 %"
+        }
+      ]
+    },
+    {
+      "id": "physics-experimental-skills_Q179",
+      "difficulty": "Hard",
+      "topic": "Physics Experimental Skills",
+      "subtopic": "Analytical Problem Solving",
+      "question": {
+        "en": "For a uniform solid cylinder rolling without slipping (config #3168) carrying steady current 7 A across effective resistance 7 Ω, compute the steady-state power dissipation.",
+        "hi": "बिना फिसले लुढ़कते एकसमान ठोस बेलन (विन्यास #3168) में प्रभावी प्रतिरोध 7 Ω से 7 A की स्थायी धारा प्रवाहित होने पर शक्ति क्षय ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "49 W",
+          "hi": "49 W"
+        },
+        {
+          "en": "350 W",
+          "hi": "350 W"
+        },
+        {
+          "en": "336 W",
+          "hi": "336 W"
+        },
+        {
+          "en": "343 W",
+          "hi": "343 W"
+        }
+      ]
+    },
+    {
+      "id": "physics-experimental-skills_Q180",
+      "difficulty": "Easy",
+      "question": {
+        "en": "Find sound speed (v_snd) when wavelength is 340 m and time period is 1 s:",
+        "hi": "जब तरंगदैर्घ्य 340 m और आवर्तकाल 1 s हो, तो ध्वनि चाल (v_snd) ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "339 m/s",
+          "hi": "339 m/s"
+        },
+        {
+          "en": "340 m/s",
+          "hi": "340 m/s"
+        },
+        {
+          "en": "341 m/s",
+          "hi": "341 m/s"
+        },
+        {
+          "en": "680 m/s",
+          "hi": "680 m/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-experimental-skills_Q181",
+      "difficulty": "Easy",
+      "question": {
+        "en": "Find sound speed (v_snd) when wavelength is 680 m and time period is 2 s:",
+        "hi": "जब तरंगदैर्घ्य 680 m और आवर्तकाल 2 s हो, तो ध्वनि चाल (v_snd) ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "341 m/s",
+          "hi": "341 m/s"
+        },
+        {
+          "en": "680 m/s",
+          "hi": "680 m/s"
+        },
+        {
+          "en": "339 m/s",
+          "hi": "339 m/s"
+        },
+        {
+          "en": "340 m/s",
+          "hi": "340 m/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-experimental-skills_Q182",
+      "difficulty": "Very Hard",
+      "topic": "Physics Experimental Skills",
+      "subtopic": "Analytical Problem Solving",
+      "question": {
+        "en": "For a satellite in a circular orbit (system #3169) of effective mass 8 kg moving with characteristic speed 14 m/s, calculate the associated kinetic energy.",
+        "hi": "वृत्ताकार कक्षा में परिक्रमा करते उपग्रह (निकाय #3169) जिसका प्रभावी द्रव्यमान 8 kg तथा अभिलाक्षणिक चाल 14 m/s है, की गतिज ऊर्जा ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "784 J",
+          "hi": "784 J"
+        },
+        {
+          "en": "792 J",
+          "hi": "792 J"
+        },
+        {
+          "en": "1568 J",
+          "hi": "1568 J"
+        },
+        {
+          "en": "777 J",
+          "hi": "777 J"
+        }
+      ]
+    },
+    {
+      "id": "physics-experimental-skills_Q183",
+      "difficulty": "Easy",
+      "question": {
+        "en": "Calculate wavelength (lam) required to produce sound speed = 330 m/s with time period = 1 s:",
+        "hi": "आवर्तकाल = 1 s के साथ ध्वनि चाल = 330 m/s प्राप्त करने के लिए आवश्यक तरंगदैर्घ्य (lam) ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "660 m",
+          "hi": "660 m"
+        },
+        {
+          "en": "328 m",
+          "hi": "328 m"
+        },
+        {
+          "en": "330 m",
+          "hi": "330 m"
+        },
+        {
+          "en": "332 m",
+          "hi": "332 m"
+        }
+      ]
+    },
+    {
+      "id": "physics-experimental-skills_Q184",
+      "difficulty": "Easy",
+      "question": {
+        "en": "Calculate wavelength (lam) required to produce sound speed = 330 m/s with time period = 2 s:",
+        "hi": "आवर्तकाल = 2 s के साथ ध्वनि चाल = 330 m/s प्राप्त करने के लिए आवश्यक तरंगदैर्घ्य (lam) ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "660 m",
+          "hi": "660 m"
+        },
+        {
+          "en": "662 m",
+          "hi": "662 m"
+        },
+        {
+          "en": "1320 m",
+          "hi": "1320 m"
+        },
+        {
+          "en": "658 m",
+          "hi": "658 m"
+        }
+      ]
+    },
+    {
+      "id": "physics-experimental-skills_Q185",
+      "difficulty": "Hard",
+      "topic": "Physics Experimental Skills",
+      "subtopic": "Analytical Problem Solving",
+      "question": {
+        "en": "In a damped harmonic oscillator (setup #3170), a mode has fundamental parameter 9 and harmonic multiplier 7. Find the resultant characteristic frequency.",
+        "hi": "अवमंदित आवर्त दोलक (विन्यास #3170) में मूल प्राचल 9 तथा संनादी गुणक 7 है। परिणामी अभिलाक्षणिक आवृत्ति ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "61 Hz",
+          "hi": "61 Hz"
+        },
+        {
+          "en": "63 Hz",
+          "hi": "63 Hz"
+        },
+        {
+          "en": "72 Hz",
+          "hi": "72 Hz"
+        },
+        {
+          "en": "70 Hz",
+          "hi": "70 Hz"
+        }
+      ]
+    },
+    {
+      "id": "physics-experimental-skills_Q186",
+      "difficulty": "Easy",
+      "question": {
+        "en": "For wavelength = 350 m and sound speed = 350 m/s, determine time period (T):",
+        "hi": "तरंगदैर्घ्य = 350 m और ध्वनि चाल = 350 m/s के लिए आवर्तकाल (T) ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "2 s",
+          "hi": "2 s"
+        },
+        {
+          "en": "0 s",
+          "hi": "0 s"
+        },
+        {
+          "en": "3 s",
+          "hi": "3 s"
+        },
+        {
+          "en": "1 s",
+          "hi": "1 s"
+        }
+      ]
+    },
+    {
+      "id": "physics-experimental-skills_Q187",
+      "difficulty": "Easy",
+      "question": {
+        "en": "For wavelength = 700 m and sound speed = 350 m/s, determine time period (T):",
+        "hi": "तरंगदैर्घ्य = 700 m और ध्वनि चाल = 350 m/s के लिए आवर्तकाल (T) ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "1 s",
+          "hi": "1 s"
+        },
+        {
+          "en": "2 s",
+          "hi": "2 s"
+        },
+        {
+          "en": "3 s",
+          "hi": "3 s"
+        },
+        {
+          "en": "4 s",
+          "hi": "4 s"
+        }
+      ]
+    },
+    {
+      "id": "physics-experimental-skills_Q188",
+      "difficulty": "Very Hard",
+      "topic": "Physics Experimental Skills",
+      "subtopic": "Analytical Problem Solving",
+      "question": {
+        "en": "In an ideal monatomic gas undergoing reversible expansion (trial #3171), a charge of 10 C traverses a net potential difference of 9 V. Determine the work done by the field.",
+        "hi": "उत्क्रमणीय प्रसार से गुजरती एकपरमाणुक आदर्श गैस (परीक्षण #3171) में 10 C आवेश 9 V के शुद्ध विभवांतर से गुजरता है। क्षेत्र द्वारा किया गया कार्य ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "180 J",
+          "hi": "180 J"
+        },
+        {
+          "en": "80 J",
+          "hi": "80 J"
+        },
+        {
+          "en": "90 J",
+          "hi": "90 J"
+        },
+        {
+          "en": "93 J",
+          "hi": "93 J"
+        }
+      ]
+    },
+    {
+      "id": "physics-experimental-skills_Q189",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Initial sound speed is 640 m/s. If time period increases 2-fold at constant wavelength, find new sound speed:",
+        "hi": "प्रारंभिक ध्वनि चाल 640 m/s है। यदि नियत तरंगदैर्घ्य पर आवर्तकाल 2 गुना हो जाए, तो नया ध्वनि चाल ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "320 m/s",
+          "hi": "320 m/s"
+        },
+        {
+          "en": "1280 m/s",
+          "hi": "1280 m/s"
+        },
+        {
+          "en": "322 m/s",
+          "hi": "322 m/s"
+        },
+        {
+          "en": "640 m/s",
+          "hi": "640 m/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-experimental-skills_Q190",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Initial sound speed is 960 m/s. If time period increases 3-fold at constant wavelength, find new sound speed:",
+        "hi": "प्रारंभिक ध्वनि चाल 960 m/s है। यदि नियत तरंगदैर्घ्य पर आवर्तकाल 3 गुना हो जाए, तो नया ध्वनि चाल ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "322 m/s",
+          "hi": "322 m/s"
+        },
+        {
+          "en": "640 m/s",
+          "hi": "640 m/s"
+        },
+        {
+          "en": "320 m/s",
+          "hi": "320 m/s"
+        },
+        {
+          "en": "2880 m/s",
+          "hi": "2880 m/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-experimental-skills_Q191",
+      "difficulty": "Hard",
+      "topic": "Physics Experimental Skills",
+      "subtopic": "Analytical Problem Solving",
+      "question": {
+        "en": "For a charged particle in crossed electric and magnetic fields (config #3172) carrying steady current 11 A across effective resistance 7 Ω, compute the steady-state power dissipation.",
+        "hi": "परस्पर लंबवत विद्युत और चुंबकीय क्षेत्रों में आवेशित कण (विन्यास #3172) में प्रभावी प्रतिरोध 7 Ω से 11 A की स्थायी धारा प्रवाहित होने पर शक्ति क्षय ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "77 W",
+          "hi": "77 W"
+        },
+        {
+          "en": "854 W",
+          "hi": "854 W"
+        },
+        {
+          "en": "836 W",
+          "hi": "836 W"
+        },
+        {
+          "en": "847 W",
+          "hi": "847 W"
+        }
+      ]
+    },
+    {
+      "id": "physics-experimental-skills_Q192",
+      "difficulty": "Easy",
+      "question": {
+        "en": "Given sound speed = 360 m/s, what happens to sound speed if wavelength becomes 2 times larger at fixed time period?",
+        "hi": "दिया गया ध्वनि चाल = 360 m/s है। नियत आवर्तकाल पर तरंगदैर्घ्य 2 गुना होने पर नया ध्वनि चाल क्या होगा?"
+      },
+      "options": [
+        {
+          "en": "723 m/s",
+          "hi": "723 m/s"
+        },
+        {
+          "en": "360 m/s",
+          "hi": "360 m/s"
+        },
+        {
+          "en": "180 m/s",
+          "hi": "180 m/s"
+        },
+        {
+          "en": "720 m/s",
+          "hi": "720 m/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-experimental-skills_Q193",
+      "difficulty": "Easy",
+      "question": {
+        "en": "Given sound speed = 360 m/s, what happens to sound speed if wavelength becomes 3 times larger at fixed time period?",
+        "hi": "दिया गया ध्वनि चाल = 360 m/s है। नियत आवर्तकाल पर तरंगदैर्घ्य 3 गुना होने पर नया ध्वनि चाल क्या होगा?"
+      },
+      "options": [
+        {
+          "en": "1080 m/s",
+          "hi": "1080 m/s"
+        },
+        {
+          "en": "1083 m/s",
+          "hi": "1083 m/s"
+        },
+        {
+          "en": "360 m/s",
+          "hi": "360 m/s"
+        },
+        {
+          "en": "120 m/s",
+          "hi": "120 m/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-experimental-skills_Q194",
+      "difficulty": "Very Hard",
+      "topic": "Physics Experimental Skills",
+      "subtopic": "Analytical Problem Solving",
+      "question": {
+        "en": "For an RC circuit during capacitor charging (system #3173) of effective mass 12 kg moving with characteristic speed 14 m/s, calculate the associated kinetic energy.",
+        "hi": "संधारित्र आवेशन के दौरान RC परिपथ (निकाय #3173) जिसका प्रभावी द्रव्यमान 12 kg तथा अभिलाक्षणिक चाल 14 m/s है, की गतिज ऊर्जा ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "1176 J",
+          "hi": "1176 J"
+        },
+        {
+          "en": "1188 J",
+          "hi": "1188 J"
+        },
+        {
+          "en": "2352 J",
+          "hi": "2352 J"
+        },
+        {
+          "en": "1169 J",
+          "hi": "1169 J"
+        }
+      ]
+    },
+    {
+      "id": "physics-experimental-skills_Q195",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "When wavelength doubles from 340 m to 680 m at time period=1 s, find the rise in sound speed:",
+        "hi": "आवर्तकाल=1 s पर तरंगदैर्घ्य के 340 m से 680 m तक दोगुना होने पर ध्वनि चाल में वृद्धि ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "342 m/s",
+          "hi": "342 m/s"
+        },
+        {
+          "en": "170 m/s",
+          "hi": "170 m/s"
+        },
+        {
+          "en": "340 m/s",
+          "hi": "340 m/s"
+        },
+        {
+          "en": "680 m/s",
+          "hi": "680 m/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-experimental-skills_Q196",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "When wavelength doubles from 680 m to 1360 m at time period=2 s, find the rise in sound speed:",
+        "hi": "आवर्तकाल=2 s पर तरंगदैर्घ्य के 680 m से 1360 m तक दोगुना होने पर ध्वनि चाल में वृद्धि ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "680 m/s",
+          "hi": "680 m/s"
+        },
+        {
+          "en": "342 m/s",
+          "hi": "342 m/s"
+        },
+        {
+          "en": "170 m/s",
+          "hi": "170 m/s"
+        },
+        {
+          "en": "340 m/s",
+          "hi": "340 m/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-experimental-skills_Q197",
+      "difficulty": "Hard",
+      "topic": "Physics Experimental Skills",
+      "subtopic": "Analytical Problem Solving",
+      "question": {
+        "en": "In a conducting rod sliding on parallel rails in a magnetic field (setup #3174), a mode has fundamental parameter 13 and harmonic multiplier 7. Find the resultant characteristic frequency.",
+        "hi": "चुंबकीय क्षेत्र में समांतर पटरियों पर फिसलती चालक छड़ (विन्यास #3174) में मूल प्राचल 13 तथा संनादी गुणक 7 है। परिणामी अभिलाक्षणिक आवृत्ति ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "89 Hz",
+          "hi": "89 Hz"
+        },
+        {
+          "en": "91 Hz",
+          "hi": "91 Hz"
+        },
+        {
+          "en": "104 Hz",
+          "hi": "104 Hz"
+        },
+        {
+          "en": "98 Hz",
+          "hi": "98 Hz"
+        }
+      ]
+    },
+    {
+      "id": "physics-experimental-skills_Q198",
+      "difficulty": "Easy",
+      "question": {
+        "en": "Calculate sound wavelength (λ) when length difference (l₂-l₁) is 15 cm and half-wave factor is 1 :",
+        "hi": "जब लंबाई अंतर 15 cm और अर्ध-तरंग गुणक 1  हो, तो ध्वनि तरंगदैर्घ्य (λ) की गणना कीजिए:"
+      },
+      "options": [
+        {
+          "en": "31 cm",
+          "hi": "31 cm"
+        },
+        {
+          "en": "30 cm",
+          "hi": "30 cm"
+        },
+        {
+          "en": "32 cm",
+          "hi": "32 cm"
+        },
+        {
+          "en": "60 cm",
+          "hi": "60 cm"
+        }
+      ]
+    },
+    {
+      "id": "physics-experimental-skills_Q199",
+      "difficulty": "Easy",
+      "question": {
+        "en": "Calculate sound wavelength (λ) when length difference (l₂-l₁) is 16 cm and half-wave factor is 1 :",
+        "hi": "जब लंबाई अंतर 16 cm और अर्ध-तरंग गुणक 1  हो, तो ध्वनि तरंगदैर्घ्य (λ) की गणना कीजिए:"
+      },
+      "options": [
+        {
+          "en": "64 cm",
+          "hi": "64 cm"
+        },
+        {
+          "en": "33 cm",
+          "hi": "33 cm"
+        },
+        {
+          "en": "32 cm",
+          "hi": "32 cm"
+        },
+        {
+          "en": "34 cm",
+          "hi": "34 cm"
+        }
+      ]
+    },
+    {
+      "id": "physics-experimental-skills_Q200",
+      "difficulty": "Very Hard",
+      "topic": "Physics Experimental Skills",
+      "subtopic": "Analytical Problem Solving",
+      "question": {
+        "en": "In a thin equiconvex glass lens in air (trial #3175), a charge of 14 C traverses a net potential difference of 9 V. Determine the work done by the field.",
+        "hi": "वायु में रखे पतले समोत्तल काँच के लेंस (परीक्षण #3175) में 14 C आवेश 9 V के शुद्ध विभवांतर से गुजरता है। क्षेत्र द्वारा किया गया कार्य ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "252 J",
+          "hi": "252 J"
+        },
+        {
+          "en": "112 J",
+          "hi": "112 J"
+        },
+        {
+          "en": "126 J",
+          "hi": "126 J"
+        },
+        {
+          "en": "129 J",
+          "hi": "129 J"
+        }
+      ]
+    },
+    {
+      "id": "physics-experimental-skills_Q201",
+      "difficulty": "Easy",
+      "question": {
+        "en": "What length difference (l₂-l₁) (dL) yields sound wavelength of 36 cm if half-wave factor is 1?",
+        "hi": "यदि अर्ध-तरंग गुणक 1 हो, तो 36 cm ध्वनि तरंगदैर्घ्य प्राप्त करने के लिए लंबाई अंतर (dL) क्या होगा?"
+      },
+      "options": [
+        {
+          "en": "17 cm",
+          "hi": "17 cm"
+        },
+        {
+          "en": "18 cm",
+          "hi": "18 cm"
+        },
+        {
+          "en": "19 cm",
+          "hi": "19 cm"
+        },
+        {
+          "en": "20 cm",
+          "hi": "20 cm"
+        }
+      ]
+    },
+    {
+      "id": "physics-experimental-skills_Q202",
+      "difficulty": "Easy",
+      "question": {
+        "en": "What length difference (l₂-l₁) (dL) yields sound wavelength of 38 cm if half-wave factor is 1?",
+        "hi": "यदि अर्ध-तरंग गुणक 1 हो, तो 38 cm ध्वनि तरंगदैर्घ्य प्राप्त करने के लिए लंबाई अंतर (dL) क्या होगा?"
+      },
+      "options": [
+        {
+          "en": "21 cm",
+          "hi": "21 cm"
+        },
+        {
+          "en": "18 cm",
+          "hi": "18 cm"
+        },
+        {
+          "en": "19 cm",
+          "hi": "19 cm"
+        },
+        {
+          "en": "20 cm",
+          "hi": "20 cm"
+        }
+      ]
+    },
+    {
+      "id": "physics-experimental-skills_Q203",
+      "difficulty": "Hard",
+      "topic": "Physics Experimental Skills",
+      "subtopic": "Analytical Problem Solving",
+      "question": {
+        "en": "For a Young's double-slit interference setup (config #3176) carrying steady current 15 A across effective resistance 7 Ω, compute the steady-state power dissipation.",
+        "hi": "यंग के द्वि-स्लिट व्यतिकरण प्रयोग (विन्यास #3176) में प्रभावी प्रतिरोध 7 Ω से 15 A की स्थायी धारा प्रवाहित होने पर शक्ति क्षय ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "105 W",
+          "hi": "105 W"
+        },
+        {
+          "en": "1582 W",
+          "hi": "1582 W"
+        },
+        {
+          "en": "1560 W",
+          "hi": "1560 W"
+        },
+        {
+          "en": "1575 W",
+          "hi": "1575 W"
+        }
+      ]
+    },
+    {
+      "id": "physics-experimental-skills_Q204",
+      "difficulty": "Easy",
+      "question": {
+        "en": "Determine half-wave factor (2) needed for sound wavelength = 42 cm at length difference (l₂-l₁) = 21 cm:",
+        "hi": "लंबाई अंतर = 21 cm पर ध्वनि तरंगदैर्घ्य = 42 cm के लिए आवश्यक अर्ध-तरंग गुणक (2) ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "0",
+          "hi": "0"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        }
+      ]
+    },
+    {
+      "id": "physics-experimental-skills_Q205",
+      "difficulty": "Easy",
+      "question": {
+        "en": "Determine half-wave factor (2) needed for sound wavelength = 44 cm at length difference (l₂-l₁) = 22 cm:",
+        "hi": "लंबाई अंतर = 22 cm पर ध्वनि तरंगदैर्घ्य = 44 cm के लिए आवश्यक अर्ध-तरंग गुणक (2) ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "0",
+          "hi": "0"
+        },
+        {
+          "en": "1",
+          "hi": "1"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        }
+      ]
+    },
+    {
+      "id": "physics-experimental-skills_Q206",
+      "difficulty": "Very Hard",
+      "topic": "Physics Experimental Skills",
+      "subtopic": "Analytical Problem Solving",
+      "question": {
+        "en": "For a photoelectric cell illuminated by monochromatic UV light (system #3177) of effective mass 16 kg moving with characteristic speed 14 m/s, calculate the associated kinetic energy.",
+        "hi": "एकवर्णी पराबैंगनी प्रकाश से प्रकाशित प्रकाश-विद्युत सेल (निकाय #3177) जिसका प्रभावी द्रव्यमान 16 kg तथा अभिलाक्षणिक चाल 14 m/s है, की गतिज ऊर्जा ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "1568 J",
+          "hi": "1568 J"
+        },
+        {
+          "en": "1584 J",
+          "hi": "1584 J"
+        },
+        {
+          "en": "3136 J",
+          "hi": "3136 J"
+        },
+        {
+          "en": "1561 J",
+          "hi": "1561 J"
+        }
+      ]
+    },
+    {
+      "id": "physics-experimental-skills_Q207",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Find the change in sound wavelength when length difference (l₂-l₁) rises from 24 cm to 26 cm at half-wave factor = 1:",
+        "hi": "अर्ध-तरंग गुणक = 1 पर लंबाई अंतर के 24 cm से 26 cm तक बढ़ने पर ध्वनि तरंगदैर्घ्य में परिवर्तन ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "6 cm",
+          "hi": "6 cm"
+        },
+        {
+          "en": "8 cm",
+          "hi": "8 cm"
+        },
+        {
+          "en": "4 cm",
+          "hi": "4 cm"
+        },
+        {
+          "en": "2 cm",
+          "hi": "2 cm"
+        }
+      ]
+    },
+    {
+      "id": "physics-experimental-skills_Q208",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Find the change in sound wavelength when length difference (l₂-l₁) rises from 25 cm to 27 cm at half-wave factor = 1:",
+        "hi": "अर्ध-तरंग गुणक = 1 पर लंबाई अंतर के 25 cm से 27 cm तक बढ़ने पर ध्वनि तरंगदैर्घ्य में परिवर्तन ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "6 cm",
+          "hi": "6 cm"
+        },
+        {
+          "en": "8 cm",
+          "hi": "8 cm"
+        },
+        {
+          "en": "4 cm",
+          "hi": "4 cm"
+        },
+        {
+          "en": "2 cm",
+          "hi": "2 cm"
+        }
+      ]
+    },
+    {
+      "id": "physics-experimental-skills_Q209",
+      "difficulty": "Hard",
+      "topic": "Physics Experimental Skills",
+      "subtopic": "Analytical Problem Solving",
+      "question": {
+        "en": "In a hydrogen-like ion undergoing an electronic transition (setup #3178), a mode has fundamental parameter 17 and harmonic multiplier 7. Find the resultant characteristic frequency.",
+        "hi": "इलेक्ट्रॉनिक संक्रमण करते हाइड्रोजन-सदृश आयन (विन्यास #3178) में मूल प्राचल 17 तथा संनादी गुणक 7 है। परिणामी अभिलाक्षणिक आवृत्ति ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "117 Hz",
+          "hi": "117 Hz"
+        },
+        {
+          "en": "119 Hz",
+          "hi": "119 Hz"
+        },
+        {
+          "en": "136 Hz",
+          "hi": "136 Hz"
+        },
+        {
+          "en": "126 Hz",
+          "hi": "126 Hz"
+        }
+      ]
+    },
+    {
+      "id": "physics-experimental-skills_Q210",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Two setups have length difference (l₂-l₁) values 27 cm and 28 cm with common half-wave factor 1. Find total sound wavelength:",
+        "hi": "दो व्यवस्थाओं में लंबाई अंतर के मान 27 cm और 28 cm तथा उभयनिष्ठ अर्ध-तरंग गुणक 1 है। कुल ध्वनि तरंगदैर्घ्य ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "56 cm",
+          "hi": "56 cm"
+        },
+        {
+          "en": "112 cm",
+          "hi": "112 cm"
+        },
+        {
+          "en": "110 cm",
+          "hi": "110 cm"
+        },
+        {
+          "en": "54 cm",
+          "hi": "54 cm"
+        }
+      ]
+    },
+    {
+      "id": "physics-experimental-skills_Q211",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Two setups have length difference (l₂-l₁) values 28 cm and 29 cm with common half-wave factor 1. Find total sound wavelength:",
+        "hi": "दो व्यवस्थाओं में लंबाई अंतर के मान 28 cm और 29 cm तथा उभयनिष्ठ अर्ध-तरंग गुणक 1 है। कुल ध्वनि तरंगदैर्घ्य ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "58 cm",
+          "hi": "58 cm"
+        },
+        {
+          "en": "116 cm",
+          "hi": "116 cm"
+        },
+        {
+          "en": "114 cm",
+          "hi": "114 cm"
+        },
+        {
+          "en": "56 cm",
+          "hi": "56 cm"
+        }
+      ]
+    },
+    {
+      "id": "physics-experimental-skills_Q212",
+      "difficulty": "Very Hard",
+      "topic": "Physics Experimental Skills",
+      "subtopic": "Analytical Problem Solving",
+      "question": {
+        "en": "In a radioactive sample undergoing exponential decay (trial #3179), a charge of 18 C traverses a net potential difference of 9 V. Determine the work done by the field.",
+        "hi": "चरघातांकी क्षय से गुजरते रेडियोसक्रिय नमूने (परीक्षण #3179) में 18 C आवेश 9 V के शुद्ध विभवांतर से गुजरता है। क्षेत्र द्वारा किया गया कार्य ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "324 J",
+          "hi": "324 J"
+        },
+        {
+          "en": "144 J",
+          "hi": "144 J"
+        },
+        {
+          "en": "162 J",
+          "hi": "162 J"
+        },
+        {
+          "en": "165 J",
+          "hi": "165 J"
+        }
+      ]
+    },
+    {
+      "id": "physics-experimental-skills_Q213",
+      "difficulty": "Easy",
+      "question": {
+        "en": "If length difference (l₂-l₁) is scaled by 2 and half-wave factor by 3, by what factor does sound wavelength multiply?",
+        "hi": "यदि लंबाई अंतर को 2 गुना और अर्ध-तरंग गुणक को 3 गुना कर दिया जाए, तो ध्वनि तरंगदैर्घ्य कितने गुना हो जाएगा?"
+      },
+      "options": [
+        {
+          "en": "7",
+          "hi": "7"
+        },
+        {
+          "en": "8",
+          "hi": "8"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        }
+      ]
+    },
+    {
+      "id": "physics-experimental-skills_Q214",
+      "difficulty": "Easy",
+      "question": {
+        "en": "If length difference (l₂-l₁) is scaled by 3 and half-wave factor by 4, by what factor does sound wavelength multiply?",
+        "hi": "यदि लंबाई अंतर को 3 गुना और अर्ध-तरंग गुणक को 4 गुना कर दिया जाए, तो ध्वनि तरंगदैर्घ्य कितने गुना हो जाएगा?"
+      },
+      "options": [
+        {
+          "en": "7",
+          "hi": "7"
+        },
+        {
+          "en": "13",
+          "hi": "13"
+        },
+        {
+          "en": "11",
+          "hi": "11"
+        },
+        {
+          "en": "12",
+          "hi": "12"
+        }
+      ]
+    },
+    {
+      "id": "physics-experimental-skills_Q215",
+      "difficulty": "Hard",
+      "topic": "Physics Experimental Skills",
+      "subtopic": "Analytical Problem Solving",
+      "question": {
+        "en": "For an NPN common-emitter transistor amplifier (config #3180) carrying steady current 2 A across effective resistance 8 Ω, compute the steady-state power dissipation.",
+        "hi": "NPN उभयनिष्ठ-उत्सर्जक ट्रांजिस्टर प्रवर्धक (विन्यास #3180) में प्रभावी प्रतिरोध 8 Ω से 2 A की स्थायी धारा प्रवाहित होने पर शक्ति क्षय ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "16 W",
+          "hi": "16 W"
+        },
+        {
+          "en": "40 W",
+          "hi": "40 W"
+        },
+        {
+          "en": "30 W",
+          "hi": "30 W"
+        },
+        {
+          "en": "32 W",
+          "hi": "32 W"
+        }
+      ]
+    },
+    {
+      "id": "physics-experimental-skills_Q216",
+      "difficulty": "Easy",
+      "question": {
+        "en": "Holding half-wave factor constant, length difference (l₂-l₁) grows by 15%. What percentage rise occurs in sound wavelength?",
+        "hi": "अर्ध-तरंग गुणक को नियत रखते हुए लंबाई अंतर में 15% वृद्धि होने पर ध्वनि तरंगदैर्घ्य में कितने प्रतिशत वृद्धि होगी?"
+      },
+      "options": [
+        {
+          "en": "30 %",
+          "hi": "30 %"
+        },
+        {
+          "en": "25 %",
+          "hi": "25 %"
+        },
+        {
+          "en": "7 %",
+          "hi": "7 %"
+        },
+        {
+          "en": "15 %",
+          "hi": "15 %"
+        }
+      ]
+    },
+    {
+      "id": "physics-experimental-skills_Q217",
+      "difficulty": "Easy",
+      "question": {
+        "en": "Holding half-wave factor constant, length difference (l₂-l₁) grows by 25%. What percentage rise occurs in sound wavelength?",
+        "hi": "अर्ध-तरंग गुणक को नियत रखते हुए लंबाई अंतर में 25% वृद्धि होने पर ध्वनि तरंगदैर्घ्य में कितने प्रतिशत वृद्धि होगी?"
+      },
+      "options": [
+        {
+          "en": "50 %",
+          "hi": "50 %"
+        },
+        {
+          "en": "35 %",
+          "hi": "35 %"
+        },
+        {
+          "en": "12 %",
+          "hi": "12 %"
+        },
+        {
+          "en": "25 %",
+          "hi": "25 %"
+        }
+      ]
+    },
+    {
+      "id": "physics-experimental-skills_Q218",
+      "difficulty": "Very Hard",
+      "topic": "Physics Experimental Skills",
+      "subtopic": "Analytical Problem Solving",
+      "question": {
+        "en": "For a block on a frictionless incline (system #3181) of effective mass 3 kg moving with characteristic speed 16 m/s, calculate the associated kinetic energy.",
+        "hi": "घर्षणरहित आनत तल पर रखे गुटके (निकाय #3181) जिसका प्रभावी द्रव्यमान 3 kg तथा अभिलाक्षणिक चाल 16 m/s है, की गतिज ऊर्जा ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "384 J",
+          "hi": "384 J"
+        },
+        {
+          "en": "387 J",
+          "hi": "387 J"
+        },
+        {
+          "en": "768 J",
+          "hi": "768 J"
+        },
+        {
+          "en": "376 J",
+          "hi": "376 J"
+        }
+      ]
+    },
+    {
+      "id": "physics-experimental-skills_Q219",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "State 1 has length difference (l₂-l₁)=15 cm, half-wave factor=1; State 2 has 30 cm, 3. Find sound wavelength gain:",
+        "hi": "अवस्था 1 में लंबाई अंतर=15 cm, अर्ध-तरंग गुणक=1 तथा अवस्था 2 में 30 cm, 3 है। ध्वनि तरंगदैर्घ्य में वृद्धि ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "150 cm",
+          "hi": "150 cm"
+        },
+        {
+          "en": "30 cm",
+          "hi": "30 cm"
+        },
+        {
+          "en": "60 cm",
+          "hi": "60 cm"
+        },
+        {
+          "en": "180 cm",
+          "hi": "180 cm"
+        }
+      ]
+    },
+    {
+      "id": "physics-experimental-skills_Q220",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "State 1 has length difference (l₂-l₁)=16 cm, half-wave factor=1; State 2 has 32 cm, 3. Find sound wavelength gain:",
+        "hi": "अवस्था 1 में लंबाई अंतर=16 cm, अर्ध-तरंग गुणक=1 तथा अवस्था 2 में 32 cm, 3 है। ध्वनि तरंगदैर्घ्य में वृद्धि ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "192 cm",
+          "hi": "192 cm"
+        },
+        {
+          "en": "160 cm",
+          "hi": "160 cm"
+        },
+        {
+          "en": "32 cm",
+          "hi": "32 cm"
+        },
+        {
+          "en": "64 cm",
+          "hi": "64 cm"
+        }
+      ]
+    },
+    {
+      "id": "physics-experimental-skills_Q221",
+      "difficulty": "Hard",
+      "topic": "Physics Experimental Skills",
+      "subtopic": "Analytical Problem Solving",
+      "question": {
+        "en": "In a projectile launched from an elevated platform (setup #3182), a mode has fundamental parameter 4 and harmonic multiplier 8. Find the resultant characteristic frequency.",
+        "hi": "ऊँचे मंच से प्रक्षेपित कण (विन्यास #3182) में मूल प्राचल 4 तथा संनादी गुणक 8 है। परिणामी अभिलाक्षणिक आवृत्ति ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "30 Hz",
+          "hi": "30 Hz"
+        },
+        {
+          "en": "32 Hz",
+          "hi": "32 Hz"
+        },
+        {
+          "en": "36 Hz",
+          "hi": "36 Hz"
+        },
+        {
+          "en": "40 Hz",
+          "hi": "40 Hz"
+        }
+      ]
+    },
+    {
+      "id": "physics-experimental-skills_Q222",
+      "difficulty": "Easy",
+      "question": {
+        "en": "Calculate vertical rise (h_sag) when full turns is 2 rev and screw pitch is 1 mm/rev:",
+        "hi": "जब पूर्ण चक्कर 2 rev और स्क्रू पिच 1 mm/rev हो, तो ऊर्ध्व उत्थान (h_sag) की गणना कीजिए:"
+      },
+      "options": [
+        {
+          "en": "3 mm",
+          "hi": "3 mm"
+        },
+        {
+          "en": "4 mm",
+          "hi": "4 mm"
+        },
+        {
+          "en": "1 mm",
+          "hi": "1 mm"
+        },
+        {
+          "en": "2 mm",
+          "hi": "2 mm"
+        }
+      ]
+    },
+    {
+      "id": "physics-experimental-skills_Q223",
+      "difficulty": "Easy",
+      "question": {
+        "en": "Calculate vertical rise (h_sag) when full turns is 3 rev and screw pitch is 1 mm/rev:",
+        "hi": "जब पूर्ण चक्कर 3 rev और स्क्रू पिच 1 mm/rev हो, तो ऊर्ध्व उत्थान (h_sag) की गणना कीजिए:"
+      },
+      "options": [
+        {
+          "en": "3 mm",
+          "hi": "3 mm"
+        },
+        {
+          "en": "4 mm",
+          "hi": "4 mm"
+        },
+        {
+          "en": "6 mm",
+          "hi": "6 mm"
+        },
+        {
+          "en": "5 mm",
+          "hi": "5 mm"
+        }
+      ]
+    },
+    {
+      "id": "physics-experimental-skills_Q224",
+      "difficulty": "Very Hard",
+      "topic": "Physics Experimental Skills",
+      "subtopic": "Analytical Problem Solving",
+      "question": {
+        "en": "In a uniform solid cylinder rolling without slipping (trial #3183), a charge of 5 C traverses a net potential difference of 10 V. Determine the work done by the field.",
+        "hi": "बिना फिसले लुढ़कते एकसमान ठोस बेलन (परीक्षण #3183) में 5 C आवेश 10 V के शुद्ध विभवांतर से गुजरता है। क्षेत्र द्वारा किया गया कार्य ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "100 J",
+          "hi": "100 J"
+        },
+        {
+          "en": "45 J",
+          "hi": "45 J"
+        },
+        {
+          "en": "50 J",
+          "hi": "50 J"
+        },
+        {
+          "en": "53 J",
+          "hi": "53 J"
+        }
+      ]
+    },
+    {
+      "id": "physics-experimental-skills_Q225",
+      "difficulty": "Easy",
+      "question": {
+        "en": "What full turns (n_rot) yields vertical rise of 5 mm if screw pitch is 1 mm/rev?",
+        "hi": "यदि स्क्रू पिच 1 mm/rev हो, तो 5 mm ऊर्ध्व उत्थान प्राप्त करने के लिए पूर्ण चक्कर (n_rot) क्या होगा?"
+      },
+      "options": [
+        {
+          "en": "6 rev",
+          "hi": "6 rev"
+        },
+        {
+          "en": "7 rev",
+          "hi": "7 rev"
+        },
+        {
+          "en": "4 rev",
+          "hi": "4 rev"
+        },
+        {
+          "en": "5 rev",
+          "hi": "5 rev"
+        }
+      ]
+    },
+    {
+      "id": "physics-experimental-skills_Q226",
+      "difficulty": "Easy",
+      "question": {
+        "en": "What full turns (n_rot) yields vertical rise of 6 mm if screw pitch is 1 mm/rev?",
+        "hi": "यदि स्क्रू पिच 1 mm/rev हो, तो 6 mm ऊर्ध्व उत्थान प्राप्त करने के लिए पूर्ण चक्कर (n_rot) क्या होगा?"
+      },
+      "options": [
+        {
+          "en": "7 rev",
+          "hi": "7 rev"
+        },
+        {
+          "en": "8 rev",
+          "hi": "8 rev"
+        },
+        {
+          "en": "5 rev",
+          "hi": "5 rev"
+        },
+        {
+          "en": "6 rev",
+          "hi": "6 rev"
+        }
+      ]
+    },
+    {
+      "id": "physics-experimental-skills_Q227",
+      "difficulty": "Hard",
+      "topic": "Physics Experimental Skills",
+      "subtopic": "Analytical Problem Solving",
+      "question": {
+        "en": "For a satellite in a circular orbit (config #3184) carrying steady current 6 A across effective resistance 8 Ω, compute the steady-state power dissipation.",
+        "hi": "वृत्ताकार कक्षा में परिक्रमा करते उपग्रह (विन्यास #3184) में प्रभावी प्रतिरोध 8 Ω से 6 A की स्थायी धारा प्रवाहित होने पर शक्ति क्षय ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "48 W",
+          "hi": "48 W"
+        },
+        {
+          "en": "296 W",
+          "hi": "296 W"
+        },
+        {
+          "en": "282 W",
+          "hi": "282 W"
+        },
+        {
+          "en": "288 W",
+          "hi": "288 W"
+        }
+      ]
+    },
+    {
+      "id": "physics-experimental-skills_Q228",
+      "difficulty": "Easy",
+      "question": {
+        "en": "Determine screw pitch (p_sph) needed for vertical rise = 6 mm at full turns = 3 rev:",
+        "hi": "पूर्ण चक्कर = 3 rev पर ऊर्ध्व उत्थान = 6 mm के लिए आवश्यक स्क्रू पिच (p_sph) ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "1 mm/rev",
+          "hi": "1 mm/rev"
+        },
+        {
+          "en": "2 mm/rev",
+          "hi": "2 mm/rev"
+        },
+        {
+          "en": "3 mm/rev",
+          "hi": "3 mm/rev"
+        },
+        {
+          "en": "4 mm/rev",
+          "hi": "4 mm/rev"
+        }
+      ]
+    },
+    {
+      "id": "physics-experimental-skills_Q229",
+      "difficulty": "Easy",
+      "question": {
+        "en": "Determine screw pitch (p_sph) needed for vertical rise = 8 mm at full turns = 4 rev:",
+        "hi": "पूर्ण चक्कर = 4 rev पर ऊर्ध्व उत्थान = 8 mm के लिए आवश्यक स्क्रू पिच (p_sph) ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "2 mm/rev",
+          "hi": "2 mm/rev"
+        },
+        {
+          "en": "3 mm/rev",
+          "hi": "3 mm/rev"
+        },
+        {
+          "en": "4 mm/rev",
+          "hi": "4 mm/rev"
+        },
+        {
+          "en": "1 mm/rev",
+          "hi": "1 mm/rev"
+        }
+      ]
+    },
+    {
+      "id": "physics-experimental-skills_Q230",
+      "difficulty": "Very Hard",
+      "topic": "Physics Experimental Skills",
+      "subtopic": "Analytical Problem Solving",
+      "question": {
+        "en": "For a damped harmonic oscillator (system #3185) of effective mass 7 kg moving with characteristic speed 16 m/s, calculate the associated kinetic energy.",
+        "hi": "अवमंदित आवर्त दोलक (निकाय #3185) जिसका प्रभावी द्रव्यमान 7 kg तथा अभिलाक्षणिक चाल 16 m/s है, की गतिज ऊर्जा ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "896 J",
+          "hi": "896 J"
+        },
+        {
+          "en": "903 J",
+          "hi": "903 J"
+        },
+        {
+          "en": "1792 J",
+          "hi": "1792 J"
+        },
+        {
+          "en": "888 J",
+          "hi": "888 J"
+        }
+      ]
+    },
+    {
+      "id": "physics-experimental-skills_Q231",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Find the change in vertical rise when full turns rises from 6 rev to 8 rev at screw pitch = 2 mm/rev:",
+        "hi": "स्क्रू पिच = 2 mm/rev पर पूर्ण चक्कर के 6 rev से 8 rev तक बढ़ने पर ऊर्ध्व उत्थान में परिवर्तन ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "6 mm",
+          "hi": "6 mm"
+        },
+        {
+          "en": "8 mm",
+          "hi": "8 mm"
+        },
+        {
+          "en": "4 mm",
+          "hi": "4 mm"
+        },
+        {
+          "en": "2 mm",
+          "hi": "2 mm"
+        }
+      ]
+    },
+    {
+      "id": "physics-experimental-skills_Q232",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Find the change in vertical rise when full turns rises from 7 rev to 9 rev at screw pitch = 1 mm/rev:",
+        "hi": "स्क्रू पिच = 1 mm/rev पर पूर्ण चक्कर के 7 rev से 9 rev तक बढ़ने पर ऊर्ध्व उत्थान में परिवर्तन ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "2 mm",
+          "hi": "2 mm"
+        },
+        {
+          "en": "1 mm",
+          "hi": "1 mm"
+        },
+        {
+          "en": "3 mm",
+          "hi": "3 mm"
+        },
+        {
+          "en": "4 mm",
+          "hi": "4 mm"
+        }
+      ]
+    },
+    {
+      "id": "physics-experimental-skills_Q233",
+      "difficulty": "Hard",
+      "topic": "Physics Experimental Skills",
+      "subtopic": "Analytical Problem Solving",
+      "question": {
+        "en": "In an ideal monatomic gas undergoing reversible expansion (setup #3186), a mode has fundamental parameter 8 and harmonic multiplier 8. Find the resultant characteristic frequency.",
+        "hi": "उत्क्रमणीय प्रसार से गुजरती एकपरमाणुक आदर्श गैस (विन्यास #3186) में मूल प्राचल 8 तथा संनादी गुणक 8 है। परिणामी अभिलाक्षणिक आवृत्ति ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "62 Hz",
+          "hi": "62 Hz"
+        },
+        {
+          "en": "64 Hz",
+          "hi": "64 Hz"
+        },
+        {
+          "en": "72 Hz",
+          "hi": "72 Hz"
+        },
+        {
+          "en": "73 Hz",
+          "hi": "73 Hz"
+        }
+      ]
+    },
+    {
+      "id": "physics-experimental-skills_Q234",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Two setups have full turns values 9 rev and 10 rev with common screw pitch 1 mm/rev. Find total vertical rise:",
+        "hi": "दो व्यवस्थाओं में पूर्ण चक्कर के मान 9 rev और 10 rev तथा उभयनिष्ठ स्क्रू पिच 1 mm/rev है। कुल ऊर्ध्व उत्थान ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "9 mm",
+          "hi": "9 mm"
+        },
+        {
+          "en": "10 mm",
+          "hi": "10 mm"
+        },
+        {
+          "en": "20 mm",
+          "hi": "20 mm"
+        },
+        {
+          "en": "19 mm",
+          "hi": "19 mm"
+        }
+      ]
+    },
+    {
+      "id": "physics-experimental-skills_Q235",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Two setups have full turns values 7 rev and 8 rev with common screw pitch 2 mm/rev. Find total vertical rise:",
+        "hi": "दो व्यवस्थाओं में पूर्ण चक्कर के मान 7 rev और 8 rev तथा उभयनिष्ठ स्क्रू पिच 2 mm/rev है। कुल ऊर्ध्व उत्थान ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "16 mm",
+          "hi": "16 mm"
+        },
+        {
+          "en": "32 mm",
+          "hi": "32 mm"
+        },
+        {
+          "en": "30 mm",
+          "hi": "30 mm"
+        },
+        {
+          "en": "14 mm",
+          "hi": "14 mm"
+        }
+      ]
+    },
+    {
+      "id": "physics-experimental-skills_Q236",
+      "difficulty": "Very Hard",
+      "topic": "Physics Experimental Skills",
+      "subtopic": "Analytical Problem Solving",
+      "question": {
+        "en": "In a charged particle in crossed electric and magnetic fields (trial #3187), a charge of 9 C traverses a net potential difference of 10 V. Determine the work done by the field.",
+        "hi": "परस्पर लंबवत विद्युत और चुंबकीय क्षेत्रों में आवेशित कण (परीक्षण #3187) में 9 C आवेश 10 V के शुद्ध विभवांतर से गुजरता है। क्षेत्र द्वारा किया गया कार्य ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "180 J",
+          "hi": "180 J"
+        },
+        {
+          "en": "81 J",
+          "hi": "81 J"
+        },
+        {
+          "en": "90 J",
+          "hi": "90 J"
+        },
+        {
+          "en": "93 J",
+          "hi": "93 J"
+        }
+      ]
+    },
+    {
+      "id": "physics-experimental-skills_Q237",
+      "difficulty": "Easy",
+      "question": {
+        "en": "If full turns is scaled by 2 and screw pitch by 3, by what factor does vertical rise multiply?",
+        "hi": "यदि पूर्ण चक्कर को 2 गुना और स्क्रू पिच को 3 गुना कर दिया जाए, तो ऊर्ध्व उत्थान कितने गुना हो जाएगा?"
+      },
+      "options": [
+        {
+          "en": "7",
+          "hi": "7"
+        },
+        {
+          "en": "8",
+          "hi": "8"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        }
+      ]
+    },
+    {
+      "id": "physics-experimental-skills_Q238",
+      "difficulty": "Easy",
+      "question": {
+        "en": "If full turns is scaled by 3 and screw pitch by 4, by what factor does vertical rise multiply?",
+        "hi": "यदि पूर्ण चक्कर को 3 गुना और स्क्रू पिच को 4 गुना कर दिया जाए, तो ऊर्ध्व उत्थान कितने गुना हो जाएगा?"
+      },
+      "options": [
+        {
+          "en": "13",
+          "hi": "13"
+        },
+        {
+          "en": "11",
+          "hi": "11"
+        },
+        {
+          "en": "12",
+          "hi": "12"
+        },
+        {
+          "en": "7",
+          "hi": "7"
+        }
+      ]
+    },
+    {
+      "id": "physics-experimental-skills_Q239",
+      "difficulty": "Hard",
+      "topic": "Physics Experimental Skills",
+      "subtopic": "Analytical Problem Solving",
+      "question": {
+        "en": "For an RC circuit during capacitor charging (config #3188) carrying steady current 10 A across effective resistance 8 Ω, compute the steady-state power dissipation.",
+        "hi": "संधारित्र आवेशन के दौरान RC परिपथ (विन्यास #3188) में प्रभावी प्रतिरोध 8 Ω से 10 A की स्थायी धारा प्रवाहित होने पर शक्ति क्षय ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "80 W",
+          "hi": "80 W"
+        },
+        {
+          "en": "808 W",
+          "hi": "808 W"
+        },
+        {
+          "en": "790 W",
+          "hi": "790 W"
+        },
+        {
+          "en": "800 W",
+          "hi": "800 W"
+        }
+      ]
+    },
+    {
+      "id": "physics-experimental-skills_Q240",
+      "difficulty": "Easy",
+      "question": {
+        "en": "Holding screw pitch constant, full turns grows by 15%. What percentage rise occurs in vertical rise?",
+        "hi": "स्क्रू पिच को नियत रखते हुए पूर्ण चक्कर में 15% वृद्धि होने पर ऊर्ध्व उत्थान में कितने प्रतिशत वृद्धि होगी?"
+      },
+      "options": [
+        {
+          "en": "7 %",
+          "hi": "7 %"
+        },
+        {
+          "en": "15 %",
+          "hi": "15 %"
+        },
+        {
+          "en": "30 %",
+          "hi": "30 %"
+        },
+        {
+          "en": "25 %",
+          "hi": "25 %"
+        }
+      ]
+    },
+    {
+      "id": "physics-experimental-skills_Q241",
+      "difficulty": "Easy",
+      "question": {
+        "en": "Holding screw pitch constant, full turns grows by 25%. What percentage rise occurs in vertical rise?",
+        "hi": "स्क्रू पिच को नियत रखते हुए पूर्ण चक्कर में 25% वृद्धि होने पर ऊर्ध्व उत्थान में कितने प्रतिशत वृद्धि होगी?"
+      },
+      "options": [
+        {
+          "en": "12 %",
+          "hi": "12 %"
+        },
+        {
+          "en": "25 %",
+          "hi": "25 %"
+        },
+        {
+          "en": "50 %",
+          "hi": "50 %"
+        },
+        {
+          "en": "35 %",
+          "hi": "35 %"
+        }
+      ]
+    },
+    {
+      "id": "physics-experimental-skills_Q242",
+      "difficulty": "Very Hard",
+      "topic": "Physics Experimental Skills",
+      "subtopic": "Analytical Problem Solving",
+      "question": {
+        "en": "For a conducting rod sliding on parallel rails in a magnetic field (system #3189) of effective mass 11 kg moving with characteristic speed 16 m/s, calculate the associated kinetic energy.",
+        "hi": "चुंबकीय क्षेत्र में समांतर पटरियों पर फिसलती चालक छड़ (निकाय #3189) जिसका प्रभावी द्रव्यमान 11 kg तथा अभिलाक्षणिक चाल 16 m/s है, की गतिज ऊर्जा ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "1408 J",
+          "hi": "1408 J"
+        },
+        {
+          "en": "1419 J",
+          "hi": "1419 J"
+        },
+        {
+          "en": "2816 J",
+          "hi": "2816 J"
+        },
+        {
+          "en": "1400 J",
+          "hi": "1400 J"
+        }
+      ]
+    },
+    {
+      "id": "physics-experimental-skills_Q243",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "State 1 has full turns=2 rev, screw pitch=1 mm/rev; State 2 has 4 rev, 3 mm/rev. Find vertical rise gain:",
+        "hi": "अवस्था 1 में पूर्ण चक्कर=2 rev, स्क्रू पिच=1 mm/rev तथा अवस्था 2 में 4 rev, 3 mm/rev है। ऊर्ध्व उत्थान में वृद्धि ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "2 mm",
+          "hi": "2 mm"
+        },
+        {
+          "en": "4 mm",
+          "hi": "4 mm"
+        },
+        {
+          "en": "12 mm",
+          "hi": "12 mm"
+        },
+        {
+          "en": "10 mm",
+          "hi": "10 mm"
+        }
+      ]
+    },
+    {
+      "id": "physics-experimental-skills_Q244",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "State 1 has full turns=3 rev, screw pitch=1 mm/rev; State 2 has 6 rev, 3 mm/rev. Find vertical rise gain:",
+        "hi": "अवस्था 1 में पूर्ण चक्कर=3 rev, स्क्रू पिच=1 mm/rev तथा अवस्था 2 में 6 rev, 3 mm/rev है। ऊर्ध्व उत्थान में वृद्धि ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "6 mm",
+          "hi": "6 mm"
+        },
+        {
+          "en": "18 mm",
+          "hi": "18 mm"
+        },
+        {
+          "en": "15 mm",
+          "hi": "15 mm"
+        },
+        {
+          "en": "3 mm",
+          "hi": "3 mm"
+        }
+      ]
+    },
+    {
+      "id": "physics-experimental-skills_Q245",
+      "difficulty": "Hard",
+      "topic": "Physics Experimental Skills",
+      "subtopic": "Analytical Problem Solving",
+      "question": {
+        "en": "In a thin equiconvex glass lens in air (setup #3190), a mode has fundamental parameter 12 and harmonic multiplier 8. Find the resultant characteristic frequency.",
+        "hi": "वायु में रखे पतले समोत्तल काँच के लेंस (विन्यास #3190) में मूल प्राचल 12 तथा संनादी गुणक 8 है। परिणामी अभिलाक्षणिक आवृत्ति ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "94 Hz",
+          "hi": "94 Hz"
+        },
+        {
+          "en": "96 Hz",
+          "hi": "96 Hz"
+        },
+        {
+          "en": "108 Hz",
+          "hi": "108 Hz"
+        },
+        {
+          "en": "104 Hz",
+          "hi": "104 Hz"
+        }
+      ]
+    },
+    {
+      "id": "physics-experimental-skills_Q246",
+      "difficulty": "Easy",
+      "question": {
+        "en": "Calculate water equivalent (W_eq) when copper mass is 50 g and specific heat ratio is 1:",
+        "hi": "जब ताँबा द्रव्यमान 50 g और विशिष्ट ऊष्मा अनुपात 1 हो, तो जल तुल्यांक (W_eq) की गणना कीजिए:"
+      },
+      "options": [
+        {
+          "en": "51 g",
+          "hi": "51 g"
+        },
+        {
+          "en": "100 g",
+          "hi": "100 g"
+        },
+        {
+          "en": "52 g",
+          "hi": "52 g"
+        },
+        {
+          "en": "50 g",
+          "hi": "50 g"
+        }
+      ]
+    },
+    {
+      "id": "physics-experimental-skills_Q247",
+      "difficulty": "Easy",
+      "question": {
+        "en": "Calculate water equivalent (W_eq) when copper mass is 60 g and specific heat ratio is 1:",
+        "hi": "जब ताँबा द्रव्यमान 60 g और विशिष्ट ऊष्मा अनुपात 1 हो, तो जल तुल्यांक (W_eq) की गणना कीजिए:"
+      },
+      "options": [
+        {
+          "en": "61 g",
+          "hi": "61 g"
+        },
+        {
+          "en": "120 g",
+          "hi": "120 g"
+        },
+        {
+          "en": "62 g",
+          "hi": "62 g"
+        },
+        {
+          "en": "60 g",
+          "hi": "60 g"
+        }
+      ]
+    },
+    {
+      "id": "physics-experimental-skills_Q248",
+      "difficulty": "Very Hard",
+      "topic": "Physics Experimental Skills",
+      "subtopic": "Analytical Problem Solving",
+      "question": {
+        "en": "In a Young's double-slit interference setup (trial #3191), a charge of 13 C traverses a net potential difference of 10 V. Determine the work done by the field.",
+        "hi": "यंग के द्वि-स्लिट व्यतिकरण प्रयोग (परीक्षण #3191) में 13 C आवेश 10 V के शुद्ध विभवांतर से गुजरता है। क्षेत्र द्वारा किया गया कार्य ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "260 J",
+          "hi": "260 J"
+        },
+        {
+          "en": "117 J",
+          "hi": "117 J"
+        },
+        {
+          "en": "130 J",
+          "hi": "130 J"
+        },
+        {
+          "en": "133 J",
+          "hi": "133 J"
+        }
+      ]
+    },
+    {
+      "id": "physics-experimental-skills_Q249",
+      "difficulty": "Easy",
+      "question": {
+        "en": "What copper mass (m_cal) yields water equivalent of 80 g if specific heat ratio is 1?",
+        "hi": "यदि विशिष्ट ऊष्मा अनुपात 1 हो, तो 80 g जल तुल्यांक प्राप्त करने के लिए ताँबा द्रव्यमान (m_cal) क्या होगा?"
+      },
+      "options": [
+        {
+          "en": "80 g",
+          "hi": "80 g"
+        },
+        {
+          "en": "81 g",
+          "hi": "81 g"
+        },
+        {
+          "en": "82 g",
+          "hi": "82 g"
+        },
+        {
+          "en": "79 g",
+          "hi": "79 g"
+        }
+      ]
+    },
+    {
+      "id": "physics-experimental-skills_Q250",
+      "difficulty": "Easy",
+      "question": {
+        "en": "What copper mass (m_cal) yields water equivalent of 90 g if specific heat ratio is 1?",
+        "hi": "यदि विशिष्ट ऊष्मा अनुपात 1 हो, तो 90 g जल तुल्यांक प्राप्त करने के लिए ताँबा द्रव्यमान (m_cal) क्या होगा?"
+      },
+      "options": [
+        {
+          "en": "90 g",
+          "hi": "90 g"
+        },
+        {
+          "en": "91 g",
+          "hi": "91 g"
+        },
+        {
+          "en": "92 g",
+          "hi": "92 g"
+        },
+        {
+          "en": "89 g",
+          "hi": "89 g"
+        }
+      ]
+    },
+    {
+      "id": "physics-experimental-skills_Q251",
+      "difficulty": "Hard",
+      "topic": "Physics Experimental Skills",
+      "subtopic": "Analytical Problem Solving",
+      "question": {
+        "en": "For a photoelectric cell illuminated by monochromatic UV light (config #3192) carrying steady current 14 A across effective resistance 8 Ω, compute the steady-state power dissipation.",
+        "hi": "एकवर्णी पराबैंगनी प्रकाश से प्रकाशित प्रकाश-विद्युत सेल (विन्यास #3192) में प्रभावी प्रतिरोध 8 Ω से 14 A की स्थायी धारा प्रवाहित होने पर शक्ति क्षय ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "112 W",
+          "hi": "112 W"
+        },
+        {
+          "en": "1576 W",
+          "hi": "1576 W"
+        },
+        {
+          "en": "1554 W",
+          "hi": "1554 W"
+        },
+        {
+          "en": "1568 W",
+          "hi": "1568 W"
+        }
+      ]
+    },
+    {
+      "id": "physics-experimental-skills_Q252",
+      "difficulty": "Easy",
+      "question": {
+        "en": "Determine specific heat ratio (s_sp) needed for water equivalent = 120 g at copper mass = 60 g:",
+        "hi": "ताँबा द्रव्यमान = 60 g पर जल तुल्यांक = 120 g के लिए आवश्यक विशिष्ट ऊष्मा अनुपात (s_sp) ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "1",
+          "hi": "1"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        }
+      ]
+    },
+    {
+      "id": "physics-experimental-skills_Q253",
+      "difficulty": "Easy",
+      "question": {
+        "en": "Determine specific heat ratio (s_sp) needed for water equivalent = 140 g at copper mass = 70 g:",
+        "hi": "ताँबा द्रव्यमान = 70 g पर जल तुल्यांक = 140 g के लिए आवश्यक विशिष्ट ऊष्मा अनुपात (s_sp) ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "1",
+          "hi": "1"
+        },
+        {
+          "en": "2",
+          "hi": "2"
+        },
+        {
+          "en": "3",
+          "hi": "3"
+        },
+        {
+          "en": "4",
+          "hi": "4"
+        }
+      ]
+    },
+    {
+      "id": "physics-experimental-skills_Q254",
+      "difficulty": "Very Hard",
+      "topic": "Physics Experimental Skills",
+      "subtopic": "Analytical Problem Solving",
+      "question": {
+        "en": "For a hydrogen-like ion undergoing an electronic transition (system #3193) of effective mass 15 kg moving with characteristic speed 16 m/s, calculate the associated kinetic energy.",
+        "hi": "इलेक्ट्रॉनिक संक्रमण करते हाइड्रोजन-सदृश आयन (निकाय #3193) जिसका प्रभावी द्रव्यमान 15 kg तथा अभिलाक्षणिक चाल 16 m/s है, की गतिज ऊर्जा ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "1920 J",
+          "hi": "1920 J"
+        },
+        {
+          "en": "1935 J",
+          "hi": "1935 J"
+        },
+        {
+          "en": "3840 J",
+          "hi": "3840 J"
+        },
+        {
+          "en": "1912 J",
+          "hi": "1912 J"
+        }
+      ]
+    },
+    {
+      "id": "physics-experimental-skills_Q255",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Find the change in water equivalent when copper mass rises from 90 g to 92 g at specific heat ratio = 2:",
+        "hi": "विशिष्ट ऊष्मा अनुपात = 2 पर ताँबा द्रव्यमान के 90 g से 92 g तक बढ़ने पर जल तुल्यांक में परिवर्तन ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "4 g",
+          "hi": "4 g"
+        },
+        {
+          "en": "2 g",
+          "hi": "2 g"
+        },
+        {
+          "en": "6 g",
+          "hi": "6 g"
+        },
+        {
+          "en": "8 g",
+          "hi": "8 g"
+        }
+      ]
+    },
+    {
+      "id": "physics-experimental-skills_Q256",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Find the change in water equivalent when copper mass rises from 100 g to 102 g at specific heat ratio = 1:",
+        "hi": "विशिष्ट ऊष्मा अनुपात = 1 पर ताँबा द्रव्यमान के 100 g से 102 g तक बढ़ने पर जल तुल्यांक में परिवर्तन ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "4 g",
+          "hi": "4 g"
+        },
+        {
+          "en": "2 g",
+          "hi": "2 g"
+        },
+        {
+          "en": "1 g",
+          "hi": "1 g"
+        },
+        {
+          "en": "3 g",
+          "hi": "3 g"
+        }
+      ]
+    },
+    {
+      "id": "physics-experimental-skills_Q257",
+      "difficulty": "Hard",
+      "topic": "Physics Experimental Skills",
+      "subtopic": "Analytical Problem Solving",
+      "question": {
+        "en": "In a radioactive sample undergoing exponential decay (setup #3194), a mode has fundamental parameter 16 and harmonic multiplier 8. Find the resultant characteristic frequency.",
+        "hi": "चरघातांकी क्षय से गुजरते रेडियोसक्रिय नमूने (विन्यास #3194) में मूल प्राचल 16 तथा संनादी गुणक 8 है। परिणामी अभिलाक्षणिक आवृत्ति ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "126 Hz",
+          "hi": "126 Hz"
+        },
+        {
+          "en": "128 Hz",
+          "hi": "128 Hz"
+        },
+        {
+          "en": "144 Hz",
+          "hi": "144 Hz"
+        },
+        {
+          "en": "136 Hz",
+          "hi": "136 Hz"
+        }
+      ]
+    },
+    {
+      "id": "physics-experimental-skills_Q258",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Two setups have copper mass values 120 g and 121 g with common specific heat ratio 1. Find total water equivalent:",
+        "hi": "दो व्यवस्थाओं में ताँबा द्रव्यमान के मान 120 g और 121 g तथा उभयनिष्ठ विशिष्ट ऊष्मा अनुपात 1 है। कुल जल तुल्यांक ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "121 g",
+          "hi": "121 g"
+        },
+        {
+          "en": "242 g",
+          "hi": "242 g"
+        },
+        {
+          "en": "241 g",
+          "hi": "241 g"
+        },
+        {
+          "en": "120 g",
+          "hi": "120 g"
+        }
+      ]
+    },
+    {
+      "id": "physics-experimental-skills_Q259",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Two setups have copper mass values 130 g and 131 g with common specific heat ratio 1. Find total water equivalent:",
+        "hi": "दो व्यवस्थाओं में ताँबा द्रव्यमान के मान 130 g और 131 g तथा उभयनिष्ठ विशिष्ट ऊष्मा अनुपात 1 है। कुल जल तुल्यांक ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "130 g",
+          "hi": "130 g"
+        },
+        {
+          "en": "131 g",
+          "hi": "131 g"
+        },
+        {
+          "en": "262 g",
+          "hi": "262 g"
+        },
+        {
+          "en": "261 g",
+          "hi": "261 g"
+        }
+      ]
+    },
+    {
+      "id": "physics-experimental-skills_Q260",
+      "difficulty": "Very Hard",
+      "topic": "Physics Experimental Skills",
+      "subtopic": "Analytical Problem Solving",
+      "question": {
+        "en": "In an NPN common-emitter transistor amplifier (trial #3195), a charge of 17 C traverses a net potential difference of 10 V. Determine the work done by the field.",
+        "hi": "NPN उभयनिष्ठ-उत्सर्जक ट्रांजिस्टर प्रवर्धक (परीक्षण #3195) में 17 C आवेश 10 V के शुद्ध विभवांतर से गुजरता है। क्षेत्र द्वारा किया गया कार्य ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "340 J",
+          "hi": "340 J"
+        },
+        {
+          "en": "153 J",
+          "hi": "153 J"
+        },
+        {
+          "en": "170 J",
+          "hi": "170 J"
+        },
+        {
+          "en": "173 J",
+          "hi": "173 J"
+        }
+      ]
+    },
+    {
+      "id": "physics-experimental-skills_Q261",
+      "difficulty": "Easy",
+      "question": {
+        "en": "If copper mass is scaled by 2 and specific heat ratio by 3, by what factor does water equivalent multiply?",
+        "hi": "यदि ताँबा द्रव्यमान को 2 गुना और विशिष्ट ऊष्मा अनुपात को 3 गुना कर दिया जाए, तो जल तुल्यांक कितने गुना हो जाएगा?"
+      },
+      "options": [
+        {
+          "en": "8",
+          "hi": "8"
+        },
+        {
+          "en": "6",
+          "hi": "6"
+        },
+        {
+          "en": "5",
+          "hi": "5"
+        },
+        {
+          "en": "7",
+          "hi": "7"
+        }
+      ]
+    },
+    {
+      "id": "physics-experimental-skills_Q262",
+      "difficulty": "Easy",
+      "question": {
+        "en": "If copper mass is scaled by 3 and specific heat ratio by 4, by what factor does water equivalent multiply?",
+        "hi": "यदि ताँबा द्रव्यमान को 3 गुना और विशिष्ट ऊष्मा अनुपात को 4 गुना कर दिया जाए, तो जल तुल्यांक कितने गुना हो जाएगा?"
+      },
+      "options": [
+        {
+          "en": "7",
+          "hi": "7"
+        },
+        {
+          "en": "13",
+          "hi": "13"
+        },
+        {
+          "en": "11",
+          "hi": "11"
+        },
+        {
+          "en": "12",
+          "hi": "12"
+        }
+      ]
+    },
+    {
+      "id": "physics-experimental-skills_Q263",
+      "difficulty": "Hard",
+      "topic": "Physics Experimental Skills",
+      "subtopic": "Analytical Problem Solving",
+      "question": {
+        "en": "For a block on a frictionless incline (config #3196) carrying steady current 18 A across effective resistance 8 Ω, compute the steady-state power dissipation.",
+        "hi": "घर्षणरहित आनत तल पर रखे गुटके (विन्यास #3196) में प्रभावी प्रतिरोध 8 Ω से 18 A की स्थायी धारा प्रवाहित होने पर शक्ति क्षय ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "144 W",
+          "hi": "144 W"
+        },
+        {
+          "en": "2600 W",
+          "hi": "2600 W"
+        },
+        {
+          "en": "2574 W",
+          "hi": "2574 W"
+        },
+        {
+          "en": "2592 W",
+          "hi": "2592 W"
+        }
+      ]
+    },
+    {
+      "id": "physics-experimental-skills_Q264",
+      "difficulty": "Easy",
+      "question": {
+        "en": "Holding specific heat ratio constant, copper mass grows by 15%. What percentage rise occurs in water equivalent?",
+        "hi": "विशिष्ट ऊष्मा अनुपात को नियत रखते हुए ताँबा द्रव्यमान में 15% वृद्धि होने पर जल तुल्यांक में कितने प्रतिशत वृद्धि होगी?"
+      },
+      "options": [
+        {
+          "en": "7 %",
+          "hi": "7 %"
+        },
+        {
+          "en": "15 %",
+          "hi": "15 %"
+        },
+        {
+          "en": "30 %",
+          "hi": "30 %"
+        },
+        {
+          "en": "25 %",
+          "hi": "25 %"
+        }
+      ]
+    },
+    {
+      "id": "physics-experimental-skills_Q265",
+      "difficulty": "Easy",
+      "question": {
+        "en": "Holding specific heat ratio constant, copper mass grows by 25%. What percentage rise occurs in water equivalent?",
+        "hi": "विशिष्ट ऊष्मा अनुपात को नियत रखते हुए ताँबा द्रव्यमान में 25% वृद्धि होने पर जल तुल्यांक में कितने प्रतिशत वृद्धि होगी?"
+      },
+      "options": [
+        {
+          "en": "25 %",
+          "hi": "25 %"
+        },
+        {
+          "en": "50 %",
+          "hi": "50 %"
+        },
+        {
+          "en": "35 %",
+          "hi": "35 %"
+        },
+        {
+          "en": "12 %",
+          "hi": "12 %"
+        }
+      ]
+    },
+    {
+      "id": "physics-experimental-skills_Q266",
+      "difficulty": "Very Hard",
+      "topic": "Physics Experimental Skills",
+      "subtopic": "Analytical Problem Solving",
+      "question": {
+        "en": "For a projectile launched from an elevated platform (system #3197) of effective mass 2 kg moving with characteristic speed 18 m/s, calculate the associated kinetic energy.",
+        "hi": "ऊँचे मंच से प्रक्षेपित कण (निकाय #3197) जिसका प्रभावी द्रव्यमान 2 kg तथा अभिलाक्षणिक चाल 18 m/s है, की गतिज ऊर्जा ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "324 J",
+          "hi": "324 J"
+        },
+        {
+          "en": "326 J",
+          "hi": "326 J"
+        },
+        {
+          "en": "648 J",
+          "hi": "648 J"
+        },
+        {
+          "en": "315 J",
+          "hi": "315 J"
+        }
+      ]
+    },
+    {
+      "id": "physics-experimental-skills_Q267",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "State 1 has copper mass=50 g, specific heat ratio=1; State 2 has 100 g, 3. Find water equivalent gain:",
+        "hi": "अवस्था 1 में ताँबा द्रव्यमान=50 g, विशिष्ट ऊष्मा अनुपात=1 तथा अवस्था 2 में 100 g, 3 है। जल तुल्यांक में वृद्धि ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "300 g",
+          "hi": "300 g"
+        },
+        {
+          "en": "250 g",
+          "hi": "250 g"
+        },
+        {
+          "en": "50 g",
+          "hi": "50 g"
+        },
+        {
+          "en": "100 g",
+          "hi": "100 g"
+        }
+      ]
+    },
+    {
+      "id": "physics-experimental-skills_Q268",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "State 1 has copper mass=60 g, specific heat ratio=1; State 2 has 120 g, 3. Find water equivalent gain:",
+        "hi": "अवस्था 1 में ताँबा द्रव्यमान=60 g, विशिष्ट ऊष्मा अनुपात=1 तथा अवस्था 2 में 120 g, 3 है। जल तुल्यांक में वृद्धि ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "360 g",
+          "hi": "360 g"
+        },
+        {
+          "en": "300 g",
+          "hi": "300 g"
+        },
+        {
+          "en": "60 g",
+          "hi": "60 g"
+        },
+        {
+          "en": "120 g",
+          "hi": "120 g"
+        }
+      ]
+    },
+    {
+      "id": "physics-experimental-skills_Q269",
+      "difficulty": "Hard",
+      "topic": "Physics Experimental Skills",
+      "subtopic": "Analytical Problem Solving",
+      "question": {
+        "en": "In a uniform solid cylinder rolling without slipping (setup #3198), a mode has fundamental parameter 3 and harmonic multiplier 9. Find the resultant characteristic frequency.",
+        "hi": "बिना फिसले लुढ़कते एकसमान ठोस बेलन (विन्यास #3198) में मूल प्राचल 3 तथा संनादी गुणक 9 है। परिणामी अभिलाक्षणिक आवृत्ति ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "25 Hz",
+          "hi": "25 Hz"
+        },
+        {
+          "en": "27 Hz",
+          "hi": "27 Hz"
+        },
+        {
+          "en": "30 Hz",
+          "hi": "30 Hz"
+        },
+        {
+          "en": "36 Hz",
+          "hi": "36 Hz"
+        }
+      ]
+    },
+    {
+      "id": "physics-experimental-skills_Q270",
+      "difficulty": "Easy",
+      "question": {
+        "en": "Find fluid viscosity (eta_visc) when viscous drag is 20 mN and 6πrv factor is 2 m²/s:",
+        "hi": "जब श्यान बल 20 mN और 6πrv गुणक 2 m²/s हो, तो द्रव श्यानता (eta_visc) ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "20 mPa·s",
+          "hi": "20 mPa·s"
+        },
+        {
+          "en": "9 mPa·s",
+          "hi": "9 mPa·s"
+        },
+        {
+          "en": "10 mPa·s",
+          "hi": "10 mPa·s"
+        },
+        {
+          "en": "11 mPa·s",
+          "hi": "11 mPa·s"
+        }
+      ]
+    },
+    {
+      "id": "physics-experimental-skills_Q271",
+      "difficulty": "Easy",
+      "question": {
+        "en": "Find fluid viscosity (eta_visc) when viscous drag is 30 mN and 6πrv factor is 3 m²/s:",
+        "hi": "जब श्यान बल 30 mN और 6πrv गुणक 3 m²/s हो, तो द्रव श्यानता (eta_visc) ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "10 mPa·s",
+          "hi": "10 mPa·s"
+        },
+        {
+          "en": "11 mPa·s",
+          "hi": "11 mPa·s"
+        },
+        {
+          "en": "20 mPa·s",
+          "hi": "20 mPa·s"
+        },
+        {
+          "en": "9 mPa·s",
+          "hi": "9 mPa·s"
+        }
+      ]
+    },
+    {
+      "id": "physics-experimental-skills_Q272",
+      "difficulty": "Very Hard",
+      "topic": "Physics Experimental Skills",
+      "subtopic": "Analytical Problem Solving",
+      "question": {
+        "en": "In a satellite in a circular orbit (trial #3199), a charge of 4 C traverses a net potential difference of 11 V. Determine the work done by the field.",
+        "hi": "वृत्ताकार कक्षा में परिक्रमा करते उपग्रह (परीक्षण #3199) में 4 C आवेश 11 V के शुद्ध विभवांतर से गुजरता है। क्षेत्र द्वारा किया गया कार्य ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "88 J",
+          "hi": "88 J"
+        },
+        {
+          "en": "40 J",
+          "hi": "40 J"
+        },
+        {
+          "en": "44 J",
+          "hi": "44 J"
+        },
+        {
+          "en": "47 J",
+          "hi": "47 J"
+        }
+      ]
+    },
+    {
+      "id": "physics-experimental-skills_Q273",
+      "difficulty": "Easy",
+      "question": {
+        "en": "Calculate viscous drag (F_d) required to produce fluid viscosity = 12 mPa·s with 6πrv factor = 2 m²/s:",
+        "hi": "6πrv गुणक = 2 m²/s के साथ द्रव श्यानता = 12 mPa·s प्राप्त करने के लिए आवश्यक श्यान बल (F_d) ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "48 mN",
+          "hi": "48 mN"
+        },
+        {
+          "en": "22 mN",
+          "hi": "22 mN"
+        },
+        {
+          "en": "24 mN",
+          "hi": "24 mN"
+        },
+        {
+          "en": "26 mN",
+          "hi": "26 mN"
+        }
+      ]
+    },
+    {
+      "id": "physics-experimental-skills_Q274",
+      "difficulty": "Easy",
+      "question": {
+        "en": "Calculate viscous drag (F_d) required to produce fluid viscosity = 12 mPa·s with 6πrv factor = 3 m²/s:",
+        "hi": "6πrv गुणक = 3 m²/s के साथ द्रव श्यानता = 12 mPa·s प्राप्त करने के लिए आवश्यक श्यान बल (F_d) ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "72 mN",
+          "hi": "72 mN"
+        },
+        {
+          "en": "34 mN",
+          "hi": "34 mN"
+        },
+        {
+          "en": "36 mN",
+          "hi": "36 mN"
+        },
+        {
+          "en": "38 mN",
+          "hi": "38 mN"
+        }
+      ]
+    },
+    {
+      "id": "physics-experimental-skills_Q275",
+      "difficulty": "Hard",
+      "topic": "Physics Experimental Skills",
+      "subtopic": "Analytical Problem Solving",
+      "question": {
+        "en": "For a damped harmonic oscillator (config #3200) carrying steady current 5 A across effective resistance 9 Ω, compute the steady-state power dissipation.",
+        "hi": "अवमंदित आवर्त दोलक (विन्यास #3200) में प्रभावी प्रतिरोध 9 Ω से 5 A की स्थायी धारा प्रवाहित होने पर शक्ति क्षय ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "45 W",
+          "hi": "45 W"
+        },
+        {
+          "en": "234 W",
+          "hi": "234 W"
+        },
+        {
+          "en": "220 W",
+          "hi": "220 W"
+        },
+        {
+          "en": "225 W",
+          "hi": "225 W"
+        }
+      ]
+    },
+    {
+      "id": "physics-experimental-skills_Q276",
+      "difficulty": "Easy",
+      "question": {
+        "en": "For viscous drag = 30 mN and fluid viscosity = 15 mPa·s, determine 6πrv factor (k_rv):",
+        "hi": "श्यान बल = 30 mN और द्रव श्यानता = 15 mPa·s के लिए 6πrv गुणक (k_rv) ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "2 m²/s",
+          "hi": "2 m²/s"
+        },
+        {
+          "en": "3 m²/s",
+          "hi": "3 m²/s"
+        },
+        {
+          "en": "4 m²/s",
+          "hi": "4 m²/s"
+        },
+        {
+          "en": "1 m²/s",
+          "hi": "1 m²/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-experimental-skills_Q277",
+      "difficulty": "Easy",
+      "question": {
+        "en": "For viscous drag = 45 mN and fluid viscosity = 15 mPa·s, determine 6πrv factor (k_rv):",
+        "hi": "श्यान बल = 45 mN और द्रव श्यानता = 15 mPa·s के लिए 6πrv गुणक (k_rv) ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "3 m²/s",
+          "hi": "3 m²/s"
+        },
+        {
+          "en": "4 m²/s",
+          "hi": "4 m²/s"
+        },
+        {
+          "en": "6 m²/s",
+          "hi": "6 m²/s"
+        },
+        {
+          "en": "2 m²/s",
+          "hi": "2 m²/s"
+        }
+      ]
+    },
+    {
+      "id": "physics-experimental-skills_Q278",
+      "difficulty": "Very Hard",
+      "topic": "Physics Experimental Skills",
+      "subtopic": "Analytical Problem Solving",
+      "question": {
+        "en": "For an ideal monatomic gas undergoing reversible expansion (system #3201) of effective mass 6 kg moving with characteristic speed 18 m/s, calculate the associated kinetic energy.",
+        "hi": "उत्क्रमणीय प्रसार से गुजरती एकपरमाणुक आदर्श गैस (निकाय #3201) जिसका प्रभावी द्रव्यमान 6 kg तथा अभिलाक्षणिक चाल 18 m/s है, की गतिज ऊर्जा ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "972 J",
+          "hi": "972 J"
+        },
+        {
+          "en": "978 J",
+          "hi": "978 J"
+        },
+        {
+          "en": "1944 J",
+          "hi": "1944 J"
+        },
+        {
+          "en": "963 J",
+          "hi": "963 J"
+        }
+      ]
+    },
+    {
+      "id": "physics-experimental-skills_Q279",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Initial fluid viscosity is 40 mPa·s. If 6πrv factor increases 2-fold at constant viscous drag, find new fluid viscosity:",
+        "hi": "प्रारंभिक द्रव श्यानता 40 mPa·s है। यदि नियत श्यान बल पर 6πrv गुणक 2 गुना हो जाए, तो नया द्रव श्यानता ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "22 mPa·s",
+          "hi": "22 mPa·s"
+        },
+        {
+          "en": "40 mPa·s",
+          "hi": "40 mPa·s"
+        },
+        {
+          "en": "20 mPa·s",
+          "hi": "20 mPa·s"
+        },
+        {
+          "en": "80 mPa·s",
+          "hi": "80 mPa·s"
+        }
+      ]
+    },
+    {
+      "id": "physics-experimental-skills_Q280",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Initial fluid viscosity is 60 mPa·s. If 6πrv factor increases 3-fold at constant viscous drag, find new fluid viscosity:",
+        "hi": "प्रारंभिक द्रव श्यानता 60 mPa·s है। यदि नियत श्यान बल पर 6πrv गुणक 3 गुना हो जाए, तो नया द्रव श्यानता ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "40 mPa·s",
+          "hi": "40 mPa·s"
+        },
+        {
+          "en": "20 mPa·s",
+          "hi": "20 mPa·s"
+        },
+        {
+          "en": "180 mPa·s",
+          "hi": "180 mPa·s"
+        },
+        {
+          "en": "22 mPa·s",
+          "hi": "22 mPa·s"
+        }
+      ]
+    },
+    {
+      "id": "physics-experimental-skills_Q281",
+      "difficulty": "Hard",
+      "topic": "Physics Experimental Skills",
+      "subtopic": "Analytical Problem Solving",
+      "question": {
+        "en": "In a charged particle in crossed electric and magnetic fields (setup #3202), a mode has fundamental parameter 7 and harmonic multiplier 9. Find the resultant characteristic frequency.",
+        "hi": "परस्पर लंबवत विद्युत और चुंबकीय क्षेत्रों में आवेशित कण (विन्यास #3202) में मूल प्राचल 7 तथा संनादी गुणक 9 है। परिणामी अभिलाक्षणिक आवृत्ति ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "61 Hz",
+          "hi": "61 Hz"
+        },
+        {
+          "en": "63 Hz",
+          "hi": "63 Hz"
+        },
+        {
+          "en": "70 Hz",
+          "hi": "70 Hz"
+        },
+        {
+          "en": "72 Hz",
+          "hi": "72 Hz"
+        }
+      ]
+    },
+    {
+      "id": "physics-experimental-skills_Q282",
+      "difficulty": "Easy",
+      "question": {
+        "en": "Given fluid viscosity = 10 mPa·s, what happens to fluid viscosity if viscous drag becomes 2 times larger at fixed 6πrv factor?",
+        "hi": "दिया गया द्रव श्यानता = 10 mPa·s है। नियत 6πrv गुणक पर श्यान बल 2 गुना होने पर नया द्रव श्यानता क्या होगा?"
+      },
+      "options": [
+        {
+          "en": "20 mPa·s",
+          "hi": "20 mPa·s"
+        },
+        {
+          "en": "23 mPa·s",
+          "hi": "23 mPa·s"
+        },
+        {
+          "en": "10 mPa·s",
+          "hi": "10 mPa·s"
+        },
+        {
+          "en": "5 mPa·s",
+          "hi": "5 mPa·s"
+        }
+      ]
+    },
+    {
+      "id": "physics-experimental-skills_Q283",
+      "difficulty": "Easy",
+      "question": {
+        "en": "Given fluid viscosity = 15 mPa·s, what happens to fluid viscosity if viscous drag becomes 3 times larger at fixed 6πrv factor?",
+        "hi": "दिया गया द्रव श्यानता = 15 mPa·s है। नियत 6πrv गुणक पर श्यान बल 3 गुना होने पर नया द्रव श्यानता क्या होगा?"
+      },
+      "options": [
+        {
+          "en": "48 mPa·s",
+          "hi": "48 mPa·s"
+        },
+        {
+          "en": "15 mPa·s",
+          "hi": "15 mPa·s"
+        },
+        {
+          "en": "5 mPa·s",
+          "hi": "5 mPa·s"
+        },
+        {
+          "en": "45 mPa·s",
+          "hi": "45 mPa·s"
+        }
+      ]
+    },
+    {
+      "id": "physics-experimental-skills_Q284",
+      "difficulty": "Very Hard",
+      "topic": "Physics Experimental Skills",
+      "subtopic": "Analytical Problem Solving",
+      "question": {
+        "en": "In an RC circuit during capacitor charging (trial #3203), a charge of 8 C traverses a net potential difference of 11 V. Determine the work done by the field.",
+        "hi": "संधारित्र आवेशन के दौरान RC परिपथ (परीक्षण #3203) में 8 C आवेश 11 V के शुद्ध विभवांतर से गुजरता है। क्षेत्र द्वारा किया गया कार्य ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "176 J",
+          "hi": "176 J"
+        },
+        {
+          "en": "80 J",
+          "hi": "80 J"
+        },
+        {
+          "en": "88 J",
+          "hi": "88 J"
+        },
+        {
+          "en": "91 J",
+          "hi": "91 J"
+        }
+      ]
+    },
+    {
+      "id": "physics-experimental-skills_Q285",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "When viscous drag doubles from 20 mN to 40 mN at 6πrv factor=2 m²/s, find the rise in fluid viscosity:",
+        "hi": "6πrv गुणक=2 m²/s पर श्यान बल के 20 mN से 40 mN तक दोगुना होने पर द्रव श्यानता में वृद्धि ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "12 mPa·s",
+          "hi": "12 mPa·s"
+        },
+        {
+          "en": "5 mPa·s",
+          "hi": "5 mPa·s"
+        },
+        {
+          "en": "10 mPa·s",
+          "hi": "10 mPa·s"
+        },
+        {
+          "en": "20 mPa·s",
+          "hi": "20 mPa·s"
+        }
+      ]
+    },
+    {
+      "id": "physics-experimental-skills_Q286",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "When viscous drag doubles from 30 mN to 60 mN at 6πrv factor=3 m²/s, find the rise in fluid viscosity:",
+        "hi": "6πrv गुणक=3 m²/s पर श्यान बल के 30 mN से 60 mN तक दोगुना होने पर द्रव श्यानता में वृद्धि ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "5 mPa·s",
+          "hi": "5 mPa·s"
+        },
+        {
+          "en": "10 mPa·s",
+          "hi": "10 mPa·s"
+        },
+        {
+          "en": "20 mPa·s",
+          "hi": "20 mPa·s"
+        },
+        {
+          "en": "12 mPa·s",
+          "hi": "12 mPa·s"
+        }
+      ]
+    },
+    {
+      "id": "physics-experimental-skills_Q287",
+      "difficulty": "Hard",
+      "topic": "Physics Experimental Skills",
+      "subtopic": "Analytical Problem Solving",
+      "question": {
+        "en": "For a conducting rod sliding on parallel rails in a magnetic field (config #3204) carrying steady current 9 A across effective resistance 9 Ω, compute the steady-state power dissipation.",
+        "hi": "चुंबकीय क्षेत्र में समांतर पटरियों पर फिसलती चालक छड़ (विन्यास #3204) में प्रभावी प्रतिरोध 9 Ω से 9 A की स्थायी धारा प्रवाहित होने पर शक्ति क्षय ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "81 W",
+          "hi": "81 W"
+        },
+        {
+          "en": "738 W",
+          "hi": "738 W"
+        },
+        {
+          "en": "720 W",
+          "hi": "720 W"
+        },
+        {
+          "en": "729 W",
+          "hi": "729 W"
+        }
+      ]
+    },
+    {
+      "id": "physics-experimental-skills_Q288",
+      "difficulty": "Easy",
+      "question": {
+        "en": "Calculate total stopwatch time (t_tot) when oscillations is 10  and time period is 2 s:",
+        "hi": "जब दोलन संख्या 10  और आवर्तकाल 2 s हो, तो कुल स्टॉपवॉच समय (t_tot) की गणना कीजिए:"
+      },
+      "options": [
+        {
+          "en": "20 s",
+          "hi": "20 s"
+        },
+        {
+          "en": "22 s",
+          "hi": "22 s"
+        },
+        {
+          "en": "30 s",
+          "hi": "30 s"
+        },
+        {
+          "en": "21 s",
+          "hi": "21 s"
+        }
+      ]
+    },
+    {
+      "id": "physics-experimental-skills_Q289",
+      "difficulty": "Easy",
+      "question": {
+        "en": "Calculate total stopwatch time (t_tot) when oscillations is 15  and time period is 2 s:",
+        "hi": "जब दोलन संख्या 15  और आवर्तकाल 2 s हो, तो कुल स्टॉपवॉच समय (t_tot) की गणना कीजिए:"
+      },
+      "options": [
+        {
+          "en": "30 s",
+          "hi": "30 s"
+        },
+        {
+          "en": "32 s",
+          "hi": "32 s"
+        },
+        {
+          "en": "45 s",
+          "hi": "45 s"
+        },
+        {
+          "en": "31 s",
+          "hi": "31 s"
+        }
+      ]
+    },
+    {
+      "id": "physics-experimental-skills_Q290",
+      "difficulty": "Very Hard",
+      "topic": "Physics Experimental Skills",
+      "subtopic": "Analytical Problem Solving",
+      "question": {
+        "en": "For a thin equiconvex glass lens in air (system #3205) of effective mass 10 kg moving with characteristic speed 18 m/s, calculate the associated kinetic energy.",
+        "hi": "वायु में रखे पतले समोत्तल काँच के लेंस (निकाय #3205) जिसका प्रभावी द्रव्यमान 10 kg तथा अभिलाक्षणिक चाल 18 m/s है, की गतिज ऊर्जा ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "1620 J",
+          "hi": "1620 J"
+        },
+        {
+          "en": "1630 J",
+          "hi": "1630 J"
+        },
+        {
+          "en": "3240 J",
+          "hi": "3240 J"
+        },
+        {
+          "en": "1611 J",
+          "hi": "1611 J"
+        }
+      ]
+    },
+    {
+      "id": "physics-experimental-skills_Q291",
+      "difficulty": "Easy",
+      "question": {
+        "en": "What oscillations (N_osc) yields total stopwatch time of 50 s if time period is 2 s?",
+        "hi": "यदि आवर्तकाल 2 s हो, तो 50 s कुल स्टॉपवॉच समय प्राप्त करने के लिए दोलन संख्या (N_osc) क्या होगा?"
+      },
+      "options": [
+        {
+          "en": "26",
+          "hi": "26"
+        },
+        {
+          "en": "27",
+          "hi": "27"
+        },
+        {
+          "en": "24",
+          "hi": "24"
+        },
+        {
+          "en": "25",
+          "hi": "25"
+        }
+      ]
+    },
+    {
+      "id": "physics-experimental-skills_Q292",
+      "difficulty": "Easy",
+      "question": {
+        "en": "What oscillations (N_osc) yields total stopwatch time of 60 s if time period is 2 s?",
+        "hi": "यदि आवर्तकाल 2 s हो, तो 60 s कुल स्टॉपवॉच समय प्राप्त करने के लिए दोलन संख्या (N_osc) क्या होगा?"
+      },
+      "options": [
+        {
+          "en": "31",
+          "hi": "31"
+        },
+        {
+          "en": "32",
+          "hi": "32"
+        },
+        {
+          "en": "29",
+          "hi": "29"
+        },
+        {
+          "en": "30",
+          "hi": "30"
+        }
+      ]
+    },
+    {
+      "id": "physics-experimental-skills_Q293",
+      "difficulty": "Hard",
+      "topic": "Physics Experimental Skills",
+      "subtopic": "Analytical Problem Solving",
+      "question": {
+        "en": "In a Young's double-slit interference setup (setup #3206), a mode has fundamental parameter 11 and harmonic multiplier 9. Find the resultant characteristic frequency.",
+        "hi": "यंग के द्वि-स्लिट व्यतिकरण प्रयोग (विन्यास #3206) में मूल प्राचल 11 तथा संनादी गुणक 9 है। परिणामी अभिलाक्षणिक आवृत्ति ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "97 Hz",
+          "hi": "97 Hz"
+        },
+        {
+          "en": "99 Hz",
+          "hi": "99 Hz"
+        },
+        {
+          "en": "110 Hz",
+          "hi": "110 Hz"
+        },
+        {
+          "en": "108 Hz",
+          "hi": "108 Hz"
+        }
+      ]
+    },
+    {
+      "id": "physics-experimental-skills_Q294",
+      "difficulty": "Easy",
+      "question": {
+        "en": "Determine time period (T) needed for total stopwatch time = 45 s at oscillations = 15:",
+        "hi": "दोलन संख्या = 15 पर कुल स्टॉपवॉच समय = 45 s के लिए आवश्यक आवर्तकाल (T) ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "4 s",
+          "hi": "4 s"
+        },
+        {
+          "en": "5 s",
+          "hi": "5 s"
+        },
+        {
+          "en": "2 s",
+          "hi": "2 s"
+        },
+        {
+          "en": "3 s",
+          "hi": "3 s"
+        }
+      ]
+    },
+    {
+      "id": "physics-experimental-skills_Q295",
+      "difficulty": "Easy",
+      "question": {
+        "en": "Determine time period (T) needed for total stopwatch time = 60 s at oscillations = 20:",
+        "hi": "दोलन संख्या = 20 पर कुल स्टॉपवॉच समय = 60 s के लिए आवश्यक आवर्तकाल (T) ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "4 s",
+          "hi": "4 s"
+        },
+        {
+          "en": "5 s",
+          "hi": "5 s"
+        },
+        {
+          "en": "2 s",
+          "hi": "2 s"
+        },
+        {
+          "en": "3 s",
+          "hi": "3 s"
+        }
+      ]
+    },
+    {
+      "id": "physics-experimental-skills_Q296",
+      "difficulty": "Very Hard",
+      "topic": "Physics Experimental Skills",
+      "subtopic": "Analytical Problem Solving",
+      "question": {
+        "en": "In a photoelectric cell illuminated by monochromatic UV light (trial #3207), a charge of 12 C traverses a net potential difference of 11 V. Determine the work done by the field.",
+        "hi": "एकवर्णी पराबैंगनी प्रकाश से प्रकाशित प्रकाश-विद्युत सेल (परीक्षण #3207) में 12 C आवेश 11 V के शुद्ध विभवांतर से गुजरता है। क्षेत्र द्वारा किया गया कार्य ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "264 J",
+          "hi": "264 J"
+        },
+        {
+          "en": "120 J",
+          "hi": "120 J"
+        },
+        {
+          "en": "132 J",
+          "hi": "132 J"
+        },
+        {
+          "en": "135 J",
+          "hi": "135 J"
+        }
+      ]
+    },
+    {
+      "id": "physics-experimental-skills_Q297",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Find the change in total stopwatch time when oscillations rises from 30  to 32  at time period = 3 s:",
+        "hi": "आवर्तकाल = 3 s पर दोलन संख्या के 30  से 32  तक बढ़ने पर कुल स्टॉपवॉच समय में परिवर्तन ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "12 s",
+          "hi": "12 s"
+        },
+        {
+          "en": "6 s",
+          "hi": "6 s"
+        },
+        {
+          "en": "3 s",
+          "hi": "3 s"
+        },
+        {
+          "en": "9 s",
+          "hi": "9 s"
+        }
+      ]
+    },
+    {
+      "id": "physics-experimental-skills_Q298",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Find the change in total stopwatch time when oscillations rises from 10  to 12  at time period = 4 s:",
+        "hi": "आवर्तकाल = 4 s पर दोलन संख्या के 10  से 12  तक बढ़ने पर कुल स्टॉपवॉच समय में परिवर्तन ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "8 s",
+          "hi": "8 s"
+        },
+        {
+          "en": "4 s",
+          "hi": "4 s"
+        },
+        {
+          "en": "12 s",
+          "hi": "12 s"
+        },
+        {
+          "en": "16 s",
+          "hi": "16 s"
+        }
+      ]
+    },
+    {
+      "id": "physics-experimental-skills_Q299",
+      "difficulty": "Hard",
+      "topic": "Physics Experimental Skills",
+      "subtopic": "Analytical Problem Solving",
+      "question": {
+        "en": "For a hydrogen-like ion undergoing an electronic transition (config #3208) carrying steady current 13 A across effective resistance 9 Ω, compute the steady-state power dissipation.",
+        "hi": "इलेक्ट्रॉनिक संक्रमण करते हाइड्रोजन-सदृश आयन (विन्यास #3208) में प्रभावी प्रतिरोध 9 Ω से 13 A की स्थायी धारा प्रवाहित होने पर शक्ति क्षय ज्ञात कीजिए।"
+      },
+      "options": [
+        {
+          "en": "117 W",
+          "hi": "117 W"
+        },
+        {
+          "en": "1530 W",
+          "hi": "1530 W"
+        },
+        {
+          "en": "1508 W",
+          "hi": "1508 W"
+        },
+        {
+          "en": "1521 W",
+          "hi": "1521 W"
+        }
+      ]
+    },
+    {
+      "id": "physics-experimental-skills_Q300",
+      "difficulty": "Moderate",
+      "question": {
+        "en": "Two setups have oscillations values 20  and 21  with common time period 4 s. Find total total stopwatch time:",
+        "hi": "दो व्यवस्थाओं में दोलन संख्या के मान 20  और 21  तथा उभयनिष्ठ आवर्तकाल 4 s है। कुल कुल स्टॉपवॉच समय ज्ञात कीजिए:"
+      },
+      "options": [
+        {
+          "en": "164 s",
+          "hi": "164 s"
+        },
+        {
+          "en": "80 s",
+          "hi": "80 s"
+        },
+        {
+          "en": "84 s",
+          "hi": "84 s"
+        },
+        {
+          "en": "168 s",
+          "hi": "168 s"
+        }
+      ]
+    }
+  ],
+  "answerKeys": {
+    "physics-experimental-skills_Q001": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "LC = 1/100 = 0.01 mm. Observed = 2 + 25×0.01 = 2.25 mm. Subtracting zero error (+0.03 mm) gives 2.22 mm.",
+        "hi": "LC = 0.01 mm। प्रेक्षित पाठ्यांक 2.25 mm में से शून्यांक त्रुटि +0.03 mm घटाने पर 2.22 mm प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Compute LC = 0.01 mm and zero error = +0.01×{ze} mm.",
+          "Corrected = Observed − Zero Error = 2.22 mm."
+        ],
+        "hi": [
+          "LC = 0.01 mm और शून्यांक त्रुटि निकालें।",
+          "संशोधित व्यास = 2.22 mm।"
+        ]
+      }
+    },
+    "physics-experimental-skills_Q002": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "l₁ + e = λ/4 and l₂ + e = 3λ/4 ⇒ l₂ + e = 3(l₁ + e) ⇒ e = (l₂ − 3l₁)/2 = 1 cm.",
+        "hi": "l₁ + e = λ/4 और l₂ + e = 3λ/4 से e = (l₂ − 3l₁)/2 = 1 cm।"
+      },
+      "steps": {
+        "en": [
+          "Use l₂ + e = 3(l₁ + e).",
+          "e = (47 − 3×15)/2 = 1 cm."
+        ],
+        "hi": [
+          "l₂ + e = 3(l₁ + e) लागू करें।",
+          "e = 1 cm।"
+        ]
+      }
+    },
+    "physics-experimental-skills_Q003": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "LC = 1/100 = 0.01 mm. Observed = 3 + 35×0.01 = 3.35 mm. Subtracting zero error (+0.04 mm) gives 3.31 mm.",
+        "hi": "LC = 0.01 mm। प्रेक्षित पाठ्यांक 3.35 mm में से शून्यांक त्रुटि +0.04 mm घटाने पर 3.31 mm प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Compute LC = 0.01 mm and zero error = +0.01×{ze} mm.",
+          "Corrected = Observed − Zero Error = 3.31 mm."
+        ],
+        "hi": [
+          "LC = 0.01 mm और शून्यांक त्रुटि निकालें।",
+          "संशोधित व्यास = 3.31 mm।"
+        ]
+      }
+    },
+    "physics-experimental-skills_Q004": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "l₁ + e = λ/4 and l₂ + e = 3λ/4 ⇒ l₂ + e = 3(l₁ + e) ⇒ e = (l₂ − 3l₁)/2 = 1 cm.",
+        "hi": "l₁ + e = λ/4 और l₂ + e = 3λ/4 से e = (l₂ − 3l₁)/2 = 1 cm।"
+      },
+      "steps": {
+        "en": [
+          "Use l₂ + e = 3(l₁ + e).",
+          "e = (50 − 3×16)/2 = 1 cm."
+        ],
+        "hi": [
+          "l₂ + e = 3(l₁ + e) लागू करें।",
+          "e = 1 cm।"
+        ]
+      }
+    },
+    "physics-experimental-skills_Q005": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "LC = 1/100 = 0.01 mm. Observed = 4 + 45×0.01 = 4.45 mm. Subtracting zero error (+0.05 mm) gives 4.40 mm.",
+        "hi": "LC = 0.01 mm। प्रेक्षित पाठ्यांक 4.45 mm में से शून्यांक त्रुटि +0.05 mm घटाने पर 4.40 mm प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Compute LC = 0.01 mm and zero error = +0.01×{ze} mm.",
+          "Corrected = Observed − Zero Error = 4.40 mm."
+        ],
+        "hi": [
+          "LC = 0.01 mm और शून्यांक त्रुटि निकालें।",
+          "संशोधित व्यास = 4.40 mm।"
+        ]
+      }
+    },
+    "physics-experimental-skills_Q006": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Resultant frequency f = 17 × 3 = 51 Hz.",
+        "hi": "परिणामी आवृत्ति f = 17 × 3 = 51 Hz।"
+      },
+      "steps": {
+        "en": [
+          "Resultant frequency f = 17 × 3 = 51 Hz."
+        ],
+        "hi": [
+          "परिणामी आवृत्ति f = 17 × 3 = 51 Hz।"
+        ]
+      }
+    },
+    "physics-experimental-skills_Q007": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "LC = 1/100 = 0.01 mm. Observed = 5 + 55×0.01 = 5.55 mm. Subtracting zero error (+0.06 mm) gives 5.49 mm.",
+        "hi": "LC = 0.01 mm। प्रेक्षित पाठ्यांक 5.55 mm में से शून्यांक त्रुटि +0.06 mm घटाने पर 5.49 mm प्राप्त होता है।"
+      },
+      "steps": {
+        "en": [
+          "Compute LC = 0.01 mm and zero error = +0.01×{ze} mm.",
+          "Corrected = Observed − Zero Error = 5.49 mm."
+        ],
+        "hi": [
+          "LC = 0.01 mm और शून्यांक त्रुटि निकालें।",
+          "संशोधित व्यास = 5.49 mm।"
+        ]
+      }
+    },
+    "physics-experimental-skills_Q008": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Work done W = q ΔV = 18 × 5 = 90 J.",
+        "hi": "किया गया कार्य W = q ΔV = 18 × 5 = 90 J।"
+      },
+      "steps": {
+        "en": [
+          "Work done W = q ΔV = 18 × 5 = 90 J."
+        ],
+        "hi": [
+          "किया गया कार्य W = q ΔV = 18 × 5 = 90 J।"
+        ]
+      }
+    },
+    "physics-experimental-skills_Q009": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Using L_add = 1·n·LC = 1×2×1 = 2 mm.",
+        "hi": "सूत्र L_add = 1·n·LC से L_add = 1×2×1 = 2 mm।"
+      },
+      "steps": {
+        "en": [
+          "Using L_add = 1·n·LC = 1×2×1 = 2 mm."
+        ],
+        "hi": [
+          "सूत्र L_add = 1·n·LC से L_add = 1×2×1 = 2 mm।"
+        ]
+      }
+    },
+    "physics-experimental-skills_Q010": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Using L_add = 1·n·LC = 1×3×1 = 3 mm.",
+        "hi": "सूत्र L_add = 1·n·LC से L_add = 1×3×1 = 3 mm।"
+      },
+      "steps": {
+        "en": [
+          "Using L_add = 1·n·LC = 1×3×1 = 3 mm."
+        ],
+        "hi": [
+          "सूत्र L_add = 1·n·LC से L_add = 1×3×1 = 3 mm।"
+        ]
+      }
+    },
+    "physics-experimental-skills_Q011": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Power P = I²R = (2)² × 4 = 16 W.",
+        "hi": "शक्ति P = I²R = (2)² × 4 = 16 W।"
+      },
+      "steps": {
+        "en": [
+          "Power P = I²R = (2)² × 4 = 16 W."
+        ],
+        "hi": [
+          "शक्ति P = I²R = (2)² × 4 = 16 W।"
+        ]
+      }
+    },
+    "physics-experimental-skills_Q012": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Rearranging gives n = L_add/(1·LC) = 5/(1×1) = 5 div.",
+        "hi": "पुनर्व्यवस्थित करने पर n = L_add/(1·LC) = 5/(1×1) = 5 div।"
+      },
+      "steps": {
+        "en": [
+          "Rearranging gives n = L_add/(1·LC) = 5/(1×1) = 5 div."
+        ],
+        "hi": [
+          "पुनर्व्यवस्थित करने पर n = L_add/(1·LC) = 5/(1×1) = 5 div।"
+        ]
+      }
+    },
+    "physics-experimental-skills_Q013": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Rearranging gives n = L_add/(1·LC) = 6/(1×1) = 6 div.",
+        "hi": "पुनर्व्यवस्थित करने पर n = L_add/(1·LC) = 6/(1×1) = 6 div।"
+      },
+      "steps": {
+        "en": [
+          "Rearranging gives n = L_add/(1·LC) = 6/(1×1) = 6 div."
+        ],
+        "hi": [
+          "पुनर्व्यवस्थित करने पर n = L_add/(1·LC) = 6/(1×1) = 6 div।"
+        ]
+      }
+    },
+    "physics-experimental-skills_Q014": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Kinetic energy K = (1/2) m v² = 0.5 × 3 × (8)² = 96 J.",
+        "hi": "गतिज ऊर्जा K = (1/2) m v² = 0.5 × 3 × (8)² = 96 J।"
+      },
+      "steps": {
+        "en": [
+          "Kinetic energy K = (1/2) m v² = 0.5 × 3 × (8)² = 96 J."
+        ],
+        "hi": [
+          "गतिज ऊर्जा K = (1/2) m v² = 0.5 × 3 × (8)² = 96 J।"
+        ]
+      }
+    },
+    "physics-experimental-skills_Q015": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Solving LC = L_add/(1·n) = 8/(1×8) = 1 mm/div.",
+        "hi": "हल करने पर LC = L_add/(1·n) = 8/(1×8) = 1 mm/div।"
+      },
+      "steps": {
+        "en": [
+          "Solving LC = L_add/(1·n) = 8/(1×8) = 1 mm/div."
+        ],
+        "hi": [
+          "हल करने पर LC = L_add/(1·n) = 8/(1×8) = 1 mm/div।"
+        ]
+      }
+    },
+    "physics-experimental-skills_Q016": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Solving LC = L_add/(1·n) = 9/(1×9) = 1 mm/div.",
+        "hi": "हल करने पर LC = L_add/(1·n) = 9/(1×9) = 1 mm/div।"
+      },
+      "steps": {
+        "en": [
+          "Solving LC = L_add/(1·n) = 9/(1×9) = 1 mm/div."
+        ],
+        "hi": [
+          "हल करने पर LC = L_add/(1·n) = 9/(1×9) = 1 mm/div।"
+        ]
+      }
+    },
+    "physics-experimental-skills_Q017": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Resultant frequency f = 4 × 4 = 16 Hz.",
+        "hi": "परिणामी आवृत्ति f = 4 × 4 = 16 Hz।"
+      },
+      "steps": {
+        "en": [
+          "Resultant frequency f = 4 × 4 = 16 Hz."
+        ],
+        "hi": [
+          "परिणामी आवृत्ति f = 4 × 4 = 16 Hz।"
+        ]
+      }
+    },
+    "physics-experimental-skills_Q018": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "ΔL_add = 1·(5 - 3)·2 = 4 mm.",
+        "hi": "ΔL_add = 1·(5 - 3)·2 = 4 mm।"
+      },
+      "steps": {
+        "en": [
+          "ΔL_add = 1·(5 - 3)·2 = 4 mm."
+        ],
+        "hi": [
+          "ΔL_add = 1·(5 - 3)·2 = 4 mm।"
+        ]
+      }
+    },
+    "physics-experimental-skills_Q019": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "ΔL_add = 1·(6 - 4)·2 = 4 mm.",
+        "hi": "ΔL_add = 1·(6 - 4)·2 = 4 mm।"
+      },
+      "steps": {
+        "en": [
+          "ΔL_add = 1·(6 - 4)·2 = 4 mm."
+        ],
+        "hi": [
+          "ΔL_add = 1·(6 - 4)·2 = 4 mm।"
+        ]
+      }
+    },
+    "physics-experimental-skills_Q020": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Work done W = q ΔV = 5 × 6 = 30 J.",
+        "hi": "किया गया कार्य W = q ΔV = 5 × 6 = 30 J।"
+      },
+      "steps": {
+        "en": [
+          "Work done W = q ΔV = 5 × 6 = 30 J."
+        ],
+        "hi": [
+          "किया गया कार्य W = q ΔV = 5 × 6 = 30 J।"
+        ]
+      }
+    },
+    "physics-experimental-skills_Q021": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Sum L_add_total = 1·(6 + 7)·2 = 26 mm.",
+        "hi": "कुल L_add_total = 1·(6 + 7)·2 = 26 mm।"
+      },
+      "steps": {
+        "en": [
+          "Sum L_add_total = 1·(6 + 7)·2 = 26 mm."
+        ],
+        "hi": [
+          "कुल L_add_total = 1·(6 + 7)·2 = 26 mm।"
+        ]
+      }
+    },
+    "physics-experimental-skills_Q022": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Sum L_add_total = 1·(7 + 8)·2 = 30 mm.",
+        "hi": "कुल L_add_total = 1·(7 + 8)·2 = 30 mm।"
+      },
+      "steps": {
+        "en": [
+          "Sum L_add_total = 1·(7 + 8)·2 = 30 mm."
+        ],
+        "hi": [
+          "कुल L_add_total = 1·(7 + 8)·2 = 30 mm।"
+        ]
+      }
+    },
+    "physics-experimental-skills_Q023": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Power P = I²R = (6)² × 4 = 144 W.",
+        "hi": "शक्ति P = I²R = (6)² × 4 = 144 W।"
+      },
+      "steps": {
+        "en": [
+          "Power P = I²R = (6)² × 4 = 144 W."
+        ],
+        "hi": [
+          "शक्ति P = I²R = (6)² × 4 = 144 W।"
+        ]
+      }
+    },
+    "physics-experimental-skills_Q024": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Ratio L_add'/L_add = 2 × 3 = 6.",
+        "hi": "अनुपात L_add'/L_add = 2 × 3 = 6।"
+      },
+      "steps": {
+        "en": [
+          "Ratio L_add'/L_add = 2 × 3 = 6."
+        ],
+        "hi": [
+          "अनुपात L_add'/L_add = 2 × 3 = 6।"
+        ]
+      }
+    },
+    "physics-experimental-skills_Q025": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Ratio L_add'/L_add = 3 × 4 = 12.",
+        "hi": "अनुपात L_add'/L_add = 3 × 4 = 12।"
+      },
+      "steps": {
+        "en": [
+          "Ratio L_add'/L_add = 3 × 4 = 12."
+        ],
+        "hi": [
+          "अनुपात L_add'/L_add = 3 × 4 = 12।"
+        ]
+      }
+    },
+    "physics-experimental-skills_Q026": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Kinetic energy K = (1/2) m v² = 0.5 × 7 × (8)² = 224 J.",
+        "hi": "गतिज ऊर्जा K = (1/2) m v² = 0.5 × 7 × (8)² = 224 J।"
+      },
+      "steps": {
+        "en": [
+          "Kinetic energy K = (1/2) m v² = 0.5 × 7 × (8)² = 224 J."
+        ],
+        "hi": [
+          "गतिज ऊर्जा K = (1/2) m v² = 0.5 × 7 × (8)² = 224 J।"
+        ]
+      }
+    },
+    "physics-experimental-skills_Q027": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Linear dependence L_add ∝ n gives ΔL_add/L_add = 15%.",
+        "hi": "रेखीय निर्भरता L_add ∝ n से ΔL_add/L_add = 15%।"
+      },
+      "steps": {
+        "en": [
+          "Linear dependence L_add ∝ n gives ΔL_add/L_add = 15%."
+        ],
+        "hi": [
+          "रेखीय निर्भरता L_add ∝ n से ΔL_add/L_add = 15%।"
+        ]
+      }
+    },
+    "physics-experimental-skills_Q028": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Linear dependence L_add ∝ n gives ΔL_add/L_add = 25%.",
+        "hi": "रेखीय निर्भरता L_add ∝ n से ΔL_add/L_add = 25%।"
+      },
+      "steps": {
+        "en": [
+          "Linear dependence L_add ∝ n gives ΔL_add/L_add = 25%."
+        ],
+        "hi": [
+          "रेखीय निर्भरता L_add ∝ n से ΔL_add/L_add = 25%।"
+        ]
+      }
+    },
+    "physics-experimental-skills_Q029": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Resultant frequency f = 8 × 4 = 32 Hz.",
+        "hi": "परिणामी आवृत्ति f = 8 × 4 = 32 Hz।"
+      },
+      "steps": {
+        "en": [
+          "Resultant frequency f = 8 × 4 = 32 Hz."
+        ],
+        "hi": [
+          "परिणामी आवृत्ति f = 8 × 4 = 32 Hz।"
+        ]
+      }
+    },
+    "physics-experimental-skills_Q030": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "L_add₂ - L_add₁ = 1·(4·3 - 2·1) = 10 mm.",
+        "hi": "L_add₂ - L_add₁ = 10 mm।"
+      },
+      "steps": {
+        "en": [
+          "L_add₂ - L_add₁ = 1·(4·3 - 2·1) = 10 mm."
+        ],
+        "hi": [
+          "L_add₂ - L_add₁ = 10 mm।"
+        ]
+      }
+    },
+    "physics-experimental-skills_Q031": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "L_add₂ - L_add₁ = 1·(6·3 - 3·1) = 15 mm.",
+        "hi": "L_add₂ - L_add₁ = 15 mm।"
+      },
+      "steps": {
+        "en": [
+          "L_add₂ - L_add₁ = 1·(6·3 - 3·1) = 15 mm."
+        ],
+        "hi": [
+          "L_add₂ - L_add₁ = 15 mm।"
+        ]
+      }
+    },
+    "physics-experimental-skills_Q032": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Work done W = q ΔV = 9 × 6 = 54 J.",
+        "hi": "किया गया कार्य W = q ΔV = 9 × 6 = 54 J।"
+      },
+      "steps": {
+        "en": [
+          "Work done W = q ΔV = 9 × 6 = 54 J."
+        ],
+        "hi": [
+          "किया गया कार्य W = q ΔV = 9 × 6 = 54 J।"
+        ]
+      }
+    },
+    "physics-experimental-skills_Q033": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Using d = 1·N·p = 1×2×1 = 2 mm.",
+        "hi": "सूत्र d = 1·N·p से d = 1×2×1 = 2 mm।"
+      },
+      "steps": {
+        "en": [
+          "Using d = 1·N·p = 1×2×1 = 2 mm."
+        ],
+        "hi": [
+          "सूत्र d = 1·N·p से d = 1×2×1 = 2 mm।"
+        ]
+      }
+    },
+    "physics-experimental-skills_Q034": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Using d = 1·N·p = 1×3×1 = 3 mm.",
+        "hi": "सूत्र d = 1·N·p से d = 1×3×1 = 3 mm।"
+      },
+      "steps": {
+        "en": [
+          "Using d = 1·N·p = 1×3×1 = 3 mm."
+        ],
+        "hi": [
+          "सूत्र d = 1·N·p से d = 1×3×1 = 3 mm।"
+        ]
+      }
+    },
+    "physics-experimental-skills_Q035": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Power P = I²R = (10)² × 4 = 400 W.",
+        "hi": "शक्ति P = I²R = (10)² × 4 = 400 W।"
+      },
+      "steps": {
+        "en": [
+          "Power P = I²R = (10)² × 4 = 400 W."
+        ],
+        "hi": [
+          "शक्ति P = I²R = (10)² × 4 = 400 W।"
+        ]
+      }
+    },
+    "physics-experimental-skills_Q036": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Rearranging gives N = d/(1·p) = 5/(1×1) = 5 rev.",
+        "hi": "पुनर्व्यवस्थित करने पर N = d/(1·p) = 5/(1×1) = 5 rev।"
+      },
+      "steps": {
+        "en": [
+          "Rearranging gives N = d/(1·p) = 5/(1×1) = 5 rev."
+        ],
+        "hi": [
+          "पुनर्व्यवस्थित करने पर N = d/(1·p) = 5/(1×1) = 5 rev।"
+        ]
+      }
+    },
+    "physics-experimental-skills_Q037": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Rearranging gives N = d/(1·p) = 4/(1×2) = 2 rev.",
+        "hi": "पुनर्व्यवस्थित करने पर N = d/(1·p) = 4/(1×2) = 2 rev।"
+      },
+      "steps": {
+        "en": [
+          "Rearranging gives N = d/(1·p) = 4/(1×2) = 2 rev."
+        ],
+        "hi": [
+          "पुनर्व्यवस्थित करने पर N = d/(1·p) = 4/(1×2) = 2 rev।"
+        ]
+      }
+    },
+    "physics-experimental-skills_Q038": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Kinetic energy K = (1/2) m v² = 0.5 × 11 × (8)² = 352 J.",
+        "hi": "गतिज ऊर्जा K = (1/2) m v² = 0.5 × 11 × (8)² = 352 J।"
+      },
+      "steps": {
+        "en": [
+          "Kinetic energy K = (1/2) m v² = 0.5 × 11 × (8)² = 352 J."
+        ],
+        "hi": [
+          "गतिज ऊर्जा K = (1/2) m v² = 0.5 × 11 × (8)² = 352 J।"
+        ]
+      }
+    },
+    "physics-experimental-skills_Q039": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Solving p = d/(1·N) = 8/(1×4) = 2 mm/rev.",
+        "hi": "हल करने पर p = d/(1·N) = 8/(1×4) = 2 mm/rev।"
+      },
+      "steps": {
+        "en": [
+          "Solving p = d/(1·N) = 8/(1×4) = 2 mm/rev."
+        ],
+        "hi": [
+          "हल करने पर p = d/(1·N) = 8/(1×4) = 2 mm/rev।"
+        ]
+      }
+    },
+    "physics-experimental-skills_Q040": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Solving p = d/(1·N) = 10/(1×5) = 2 mm/rev.",
+        "hi": "हल करने पर p = d/(1·N) = 10/(1×5) = 2 mm/rev।"
+      },
+      "steps": {
+        "en": [
+          "Solving p = d/(1·N) = 10/(1×5) = 2 mm/rev."
+        ],
+        "hi": [
+          "हल करने पर p = d/(1·N) = 10/(1×5) = 2 mm/rev।"
+        ]
+      }
+    },
+    "physics-experimental-skills_Q041": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Resultant frequency f = 12 × 4 = 48 Hz.",
+        "hi": "परिणामी आवृत्ति f = 12 × 4 = 48 Hz।"
+      },
+      "steps": {
+        "en": [
+          "Resultant frequency f = 12 × 4 = 48 Hz."
+        ],
+        "hi": [
+          "परिणामी आवृत्ति f = 12 × 4 = 48 Hz।"
+        ]
+      }
+    },
+    "physics-experimental-skills_Q042": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Δd = 1·(9 - 7)·1 = 2 mm.",
+        "hi": "Δd = 1·(9 - 7)·1 = 2 mm।"
+      },
+      "steps": {
+        "en": [
+          "Δd = 1·(9 - 7)·1 = 2 mm."
+        ],
+        "hi": [
+          "Δd = 1·(9 - 7)·1 = 2 mm।"
+        ]
+      }
+    },
+    "physics-experimental-skills_Q043": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Δd = 1·(10 - 8)·1 = 2 mm.",
+        "hi": "Δd = 1·(10 - 8)·1 = 2 mm।"
+      },
+      "steps": {
+        "en": [
+          "Δd = 1·(10 - 8)·1 = 2 mm."
+        ],
+        "hi": [
+          "Δd = 1·(10 - 8)·1 = 2 mm।"
+        ]
+      }
+    },
+    "physics-experimental-skills_Q044": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Work done W = q ΔV = 13 × 6 = 78 J.",
+        "hi": "किया गया कार्य W = q ΔV = 13 × 6 = 78 J।"
+      },
+      "steps": {
+        "en": [
+          "Work done W = q ΔV = 13 × 6 = 78 J."
+        ],
+        "hi": [
+          "किया गया कार्य W = q ΔV = 13 × 6 = 78 J।"
+        ]
+      }
+    },
+    "physics-experimental-skills_Q045": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Sum d_total = 1·(7 + 8)·2 = 30 mm.",
+        "hi": "कुल d_total = 1·(7 + 8)·2 = 30 mm।"
+      },
+      "steps": {
+        "en": [
+          "Sum d_total = 1·(7 + 8)·2 = 30 mm."
+        ],
+        "hi": [
+          "कुल d_total = 1·(7 + 8)·2 = 30 mm।"
+        ]
+      }
+    },
+    "physics-experimental-skills_Q046": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Sum d_total = 1·(8 + 9)·2 = 34 mm.",
+        "hi": "कुल d_total = 1·(8 + 9)·2 = 34 mm।"
+      },
+      "steps": {
+        "en": [
+          "Sum d_total = 1·(8 + 9)·2 = 34 mm."
+        ],
+        "hi": [
+          "कुल d_total = 1·(8 + 9)·2 = 34 mm।"
+        ]
+      }
+    },
+    "physics-experimental-skills_Q047": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Power P = I²R = (14)² × 4 = 784 W.",
+        "hi": "शक्ति P = I²R = (14)² × 4 = 784 W।"
+      },
+      "steps": {
+        "en": [
+          "Power P = I²R = (14)² × 4 = 784 W."
+        ],
+        "hi": [
+          "शक्ति P = I²R = (14)² × 4 = 784 W।"
+        ]
+      }
+    },
+    "physics-experimental-skills_Q048": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Ratio d'/d = 2 × 3 = 6.",
+        "hi": "अनुपात d'/d = 2 × 3 = 6।"
+      },
+      "steps": {
+        "en": [
+          "Ratio d'/d = 2 × 3 = 6."
+        ],
+        "hi": [
+          "अनुपात d'/d = 2 × 3 = 6।"
+        ]
+      }
+    },
+    "physics-experimental-skills_Q049": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Ratio d'/d = 3 × 4 = 12.",
+        "hi": "अनुपात d'/d = 3 × 4 = 12।"
+      },
+      "steps": {
+        "en": [
+          "Ratio d'/d = 3 × 4 = 12."
+        ],
+        "hi": [
+          "अनुपात d'/d = 3 × 4 = 12।"
+        ]
+      }
+    },
+    "physics-experimental-skills_Q050": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Kinetic energy K = (1/2) m v² = 0.5 × 15 × (8)² = 480 J.",
+        "hi": "गतिज ऊर्जा K = (1/2) m v² = 0.5 × 15 × (8)² = 480 J।"
+      },
+      "steps": {
+        "en": [
+          "Kinetic energy K = (1/2) m v² = 0.5 × 15 × (8)² = 480 J."
+        ],
+        "hi": [
+          "गतिज ऊर्जा K = (1/2) m v² = 0.5 × 15 × (8)² = 480 J।"
+        ]
+      }
+    },
+    "physics-experimental-skills_Q051": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Linear dependence d ∝ N gives Δd/d = 15%.",
+        "hi": "रेखीय निर्भरता d ∝ N से Δd/d = 15%।"
+      },
+      "steps": {
+        "en": [
+          "Linear dependence d ∝ N gives Δd/d = 15%."
+        ],
+        "hi": [
+          "रेखीय निर्भरता d ∝ N से Δd/d = 15%।"
+        ]
+      }
+    },
+    "physics-experimental-skills_Q052": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Linear dependence d ∝ N gives Δd/d = 25%.",
+        "hi": "रेखीय निर्भरता d ∝ N से Δd/d = 25%।"
+      },
+      "steps": {
+        "en": [
+          "Linear dependence d ∝ N gives Δd/d = 25%."
+        ],
+        "hi": [
+          "रेखीय निर्भरता d ∝ N से Δd/d = 25%।"
+        ]
+      }
+    },
+    "physics-experimental-skills_Q053": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Resultant frequency f = 16 × 4 = 64 Hz.",
+        "hi": "परिणामी आवृत्ति f = 16 × 4 = 64 Hz।"
+      },
+      "steps": {
+        "en": [
+          "Resultant frequency f = 16 × 4 = 64 Hz."
+        ],
+        "hi": [
+          "परिणामी आवृत्ति f = 16 × 4 = 64 Hz।"
+        ]
+      }
+    },
+    "physics-experimental-skills_Q054": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "d₂ - d₁ = 1·(4·3 - 2·1) = 10 mm.",
+        "hi": "d₂ - d₁ = 10 mm।"
+      },
+      "steps": {
+        "en": [
+          "d₂ - d₁ = 1·(4·3 - 2·1) = 10 mm."
+        ],
+        "hi": [
+          "d₂ - d₁ = 10 mm।"
+        ]
+      }
+    },
+    "physics-experimental-skills_Q055": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "d₂ - d₁ = 1·(6·3 - 3·1) = 15 mm.",
+        "hi": "d₂ - d₁ = 15 mm।"
+      },
+      "steps": {
+        "en": [
+          "d₂ - d₁ = 1·(6·3 - 3·1) = 15 mm."
+        ],
+        "hi": [
+          "d₂ - d₁ = 15 mm।"
+        ]
+      }
+    },
+    "physics-experimental-skills_Q056": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Work done W = q ΔV = 17 × 6 = 102 J.",
+        "hi": "किया गया कार्य W = q ΔV = 17 × 6 = 102 J।"
+      },
+      "steps": {
+        "en": [
+          "Work done W = q ΔV = 17 × 6 = 102 J."
+        ],
+        "hi": [
+          "किया गया कार्य W = q ΔV = 17 × 6 = 102 J।"
+        ]
+      }
+    },
+    "physics-experimental-skills_Q057": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Formula L_pend = 1·T²·k_g = 1×2²×25 = 100 cm.",
+        "hi": "सूत्र L_pend = 1·T²·k_g = 100 cm।"
+      },
+      "steps": {
+        "en": [
+          "Formula L_pend = 1·T²·k_g = 1×2²×25 = 100 cm."
+        ],
+        "hi": [
+          "सूत्र L_pend = 1·T²·k_g = 100 cm।"
+        ]
+      }
+    },
+    "physics-experimental-skills_Q058": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Formula L_pend = 1·T²·k_g = 1×3²×25 = 225 cm.",
+        "hi": "सूत्र L_pend = 1·T²·k_g = 225 cm।"
+      },
+      "steps": {
+        "en": [
+          "Formula L_pend = 1·T²·k_g = 1×3²×25 = 225 cm."
+        ],
+        "hi": [
+          "सूत्र L_pend = 1·T²·k_g = 225 cm।"
+        ]
+      }
+    },
+    "physics-experimental-skills_Q059": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Power P = I²R = (18)² × 4 = 1296 W.",
+        "hi": "शक्ति P = I²R = (18)² × 4 = 1296 W।"
+      },
+      "steps": {
+        "en": [
+          "Power P = I²R = (18)² × 4 = 1296 W."
+        ],
+        "hi": [
+          "शक्ति P = I²R = (18)² × 4 = 1296 W।"
+        ]
+      }
+    },
+    "physics-experimental-skills_Q060": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Taking square root: T = √(L_pend/(1·k_g)) = 2 s.",
+        "hi": "वर्गमूल लेने पर: T = √(L_pend/(1·k_g)) = 2 s।"
+      },
+      "steps": {
+        "en": [
+          "Taking square root: T = √(L_pend/(1·k_g)) = 2 s."
+        ],
+        "hi": [
+          "वर्गमूल लेने पर: T = √(L_pend/(1·k_g)) = 2 s।"
+        ]
+      }
+    },
+    "physics-experimental-skills_Q061": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Taking square root: T = √(L_pend/(1·k_g)) = 3 s.",
+        "hi": "वर्गमूल लेने पर: T = √(L_pend/(1·k_g)) = 3 s।"
+      },
+      "steps": {
+        "en": [
+          "Taking square root: T = √(L_pend/(1·k_g)) = 3 s."
+        ],
+        "hi": [
+          "वर्गमूल लेने पर: T = √(L_pend/(1·k_g)) = 3 s।"
+        ]
+      }
+    },
+    "physics-experimental-skills_Q062": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Kinetic energy K = (1/2) m v² = 0.5 × 2 × (10)² = 100 J.",
+        "hi": "गतिज ऊर्जा K = (1/2) m v² = 0.5 × 2 × (10)² = 100 J।"
+      },
+      "steps": {
+        "en": [
+          "Kinetic energy K = (1/2) m v² = 0.5 × 2 × (10)² = 100 J."
+        ],
+        "hi": [
+          "गतिज ऊर्जा K = (1/2) m v² = 0.5 × 2 × (10)² = 100 J।"
+        ]
+      }
+    },
+    "physics-experimental-skills_Q063": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Dividing gives k_g = L_pend/(1·T²) = 15 cm/s².",
+        "hi": "भाग देने पर k_g = L_pend/(1·T²) = 15 cm/s²।"
+      },
+      "steps": {
+        "en": [
+          "Dividing gives k_g = L_pend/(1·T²) = 15 cm/s²."
+        ],
+        "hi": [
+          "भाग देने पर k_g = L_pend/(1·T²) = 15 cm/s²।"
+        ]
+      }
+    },
+    "physics-experimental-skills_Q064": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Dividing gives k_g = L_pend/(1·T²) = 15 cm/s².",
+        "hi": "भाग देने पर k_g = L_pend/(1·T²) = 15 cm/s²।"
+      },
+      "steps": {
+        "en": [
+          "Dividing gives k_g = L_pend/(1·T²) = 15 cm/s²."
+        ],
+        "hi": [
+          "भाग देने पर k_g = L_pend/(1·T²) = 15 cm/s²।"
+        ]
+      }
+    },
+    "physics-experimental-skills_Q065": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Resultant frequency f = 3 × 5 = 15 Hz.",
+        "hi": "परिणामी आवृत्ति f = 3 × 5 = 15 Hz।"
+      },
+      "steps": {
+        "en": [
+          "Resultant frequency f = 3 × 5 = 15 Hz."
+        ],
+        "hi": [
+          "परिणामी आवृत्ति f = 3 × 5 = 15 Hz।"
+        ]
+      }
+    },
+    "physics-experimental-skills_Q066": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Quadratic dependence L_pend ∝ T² gives factor 2² = 4.",
+        "hi": "द्विघात निर्भरता L_pend ∝ T² से गुणक 2² = 4।"
+      },
+      "steps": {
+        "en": [
+          "Quadratic dependence L_pend ∝ T² gives factor 2² = 4."
+        ],
+        "hi": [
+          "द्विघात निर्भरता L_pend ∝ T² से गुणक 2² = 4।"
+        ]
+      }
+    },
+    "physics-experimental-skills_Q067": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Quadratic dependence L_pend ∝ T² gives factor 3² = 9.",
+        "hi": "द्विघात निर्भरता L_pend ∝ T² से गुणक 3² = 9।"
+      },
+      "steps": {
+        "en": [
+          "Quadratic dependence L_pend ∝ T² gives factor 3² = 9."
+        ],
+        "hi": [
+          "द्विघात निर्भरता L_pend ∝ T² से गुणक 3² = 9।"
+        ]
+      }
+    },
+    "physics-experimental-skills_Q068": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Work done W = q ΔV = 4 × 7 = 28 J.",
+        "hi": "किया गया कार्य W = q ΔV = 4 × 7 = 28 J।"
+      },
+      "steps": {
+        "en": [
+          "Work done W = q ΔV = 4 × 7 = 28 J."
+        ],
+        "hi": [
+          "किया गया कार्य W = q ΔV = 4 × 7 = 28 J।"
+        ]
+      }
+    },
+    "physics-experimental-skills_Q069": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Percentage change = (1 + 10/100)²×100 - 100 = 21%.",
+        "hi": "प्रतिशत परिवर्तन = (1 + 10/100)²×100 - 100 = 21%।"
+      },
+      "steps": {
+        "en": [
+          "Percentage change = (1 + 10/100)²×100 - 100 = 21%."
+        ],
+        "hi": [
+          "प्रतिशत परिवर्तन = (1 + 10/100)²×100 - 100 = 21%।"
+        ]
+      }
+    },
+    "physics-experimental-skills_Q070": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Percentage change = (1 + 20/100)²×100 - 100 = 44%.",
+        "hi": "प्रतिशत परिवर्तन = (1 + 20/100)²×100 - 100 = 44%।"
+      },
+      "steps": {
+        "en": [
+          "Percentage change = (1 + 20/100)²×100 - 100 = 44%."
+        ],
+        "hi": [
+          "प्रतिशत परिवर्तन = (1 + 20/100)²×100 - 100 = 44%।"
+        ]
+      }
+    },
+    "physics-experimental-skills_Q071": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Power P = I²R = (5)² × 5 = 125 W.",
+        "hi": "शक्ति P = I²R = (5)² × 5 = 125 W।"
+      },
+      "steps": {
+        "en": [
+          "Power P = I²R = (5)² × 5 = 125 W."
+        ],
+        "hi": [
+          "शक्ति P = I²R = (5)² × 5 = 125 W।"
+        ]
+      }
+    },
+    "physics-experimental-skills_Q072": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Y_mod = 20/2 = 10 GPa.",
+        "hi": "Y_mod = 20/2 = 10 GPa।"
+      },
+      "steps": {
+        "en": [
+          "Y_mod = 20/2 = 10 GPa."
+        ],
+        "hi": [
+          "Y_mod = 20/2 = 10 GPa।"
+        ]
+      }
+    },
+    "physics-experimental-skills_Q073": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Y_mod = 30/3 = 10 GPa.",
+        "hi": "Y_mod = 30/3 = 10 GPa।"
+      },
+      "steps": {
+        "en": [
+          "Y_mod = 30/3 = 10 GPa."
+        ],
+        "hi": [
+          "Y_mod = 30/3 = 10 GPa।"
+        ]
+      }
+    },
+    "physics-experimental-skills_Q074": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Kinetic energy K = (1/2) m v² = 0.5 × 6 × (10)² = 300 J.",
+        "hi": "गतिज ऊर्जा K = (1/2) m v² = 0.5 × 6 × (10)² = 300 J।"
+      },
+      "steps": {
+        "en": [
+          "Kinetic energy K = (1/2) m v² = 0.5 × 6 × (10)² = 300 J."
+        ],
+        "hi": [
+          "गतिज ऊर्जा K = (1/2) m v² = 0.5 × 6 × (10)² = 300 J।"
+        ]
+      }
+    },
+    "physics-experimental-skills_Q075": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "From F_sig = Y_mod·eps = 12×2 = 24 GPa.",
+        "hi": "F_sig = Y_mod·eps = 24 GPa।"
+      },
+      "steps": {
+        "en": [
+          "From F_sig = Y_mod·eps = 12×2 = 24 GPa."
+        ],
+        "hi": [
+          "F_sig = Y_mod·eps = 24 GPa।"
+        ]
+      }
+    },
+    "physics-experimental-skills_Q076": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "From F_sig = Y_mod·eps = 12×3 = 36 GPa.",
+        "hi": "F_sig = Y_mod·eps = 36 GPa।"
+      },
+      "steps": {
+        "en": [
+          "From F_sig = Y_mod·eps = 12×3 = 36 GPa."
+        ],
+        "hi": [
+          "F_sig = Y_mod·eps = 36 GPa।"
+        ]
+      }
+    },
+    "physics-experimental-skills_Q077": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Resultant frequency f = 7 × 5 = 35 Hz.",
+        "hi": "परिणामी आवृत्ति f = 7 × 5 = 35 Hz।"
+      },
+      "steps": {
+        "en": [
+          "Resultant frequency f = 7 × 5 = 35 Hz."
+        ],
+        "hi": [
+          "परिणामी आवृत्ति f = 7 × 5 = 35 Hz।"
+        ]
+      }
+    },
+    "physics-experimental-skills_Q078": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Inverting gives eps = F_sig/Y_mod = 30/15 = 2 .",
+        "hi": "व्युत्क्रम से eps = 2 ।"
+      },
+      "steps": {
+        "en": [
+          "Inverting gives eps = F_sig/Y_mod = 30/15 = 2 ."
+        ],
+        "hi": [
+          "व्युत्क्रम से eps = 2 ।"
+        ]
+      }
+    },
+    "physics-experimental-skills_Q079": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Inverting gives eps = F_sig/Y_mod = 45/15 = 3 .",
+        "hi": "व्युत्क्रम से eps = 3 ।"
+      },
+      "steps": {
+        "en": [
+          "Inverting gives eps = F_sig/Y_mod = 45/15 = 3 ."
+        ],
+        "hi": [
+          "व्युत्क्रम से eps = 3 ।"
+        ]
+      }
+    },
+    "physics-experimental-skills_Q080": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Work done W = q ΔV = 8 × 7 = 56 J.",
+        "hi": "किया गया कार्य W = q ΔV = 8 × 7 = 56 J।"
+      },
+      "steps": {
+        "en": [
+          "Work done W = q ΔV = 8 × 7 = 56 J."
+        ],
+        "hi": [
+          "किया गया कार्य W = q ΔV = 8 × 7 = 56 J।"
+        ]
+      }
+    },
+    "physics-experimental-skills_Q081": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Since Y_mod ∝ 1/eps, Y_mod' = 40/2 = 20 GPa.",
+        "hi": "चूँकि Y_mod ∝ 1/eps, Y_mod' = 40/2 = 20 GPa।"
+      },
+      "steps": {
+        "en": [
+          "Since Y_mod ∝ 1/eps, Y_mod' = 40/2 = 20 GPa."
+        ],
+        "hi": [
+          "चूँकि Y_mod ∝ 1/eps, Y_mod' = 40/2 = 20 GPa।"
+        ]
+      }
+    },
+    "physics-experimental-skills_Q082": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Since Y_mod ∝ 1/eps, Y_mod' = 60/3 = 20 GPa.",
+        "hi": "चूँकि Y_mod ∝ 1/eps, Y_mod' = 60/3 = 20 GPa।"
+      },
+      "steps": {
+        "en": [
+          "Since Y_mod ∝ 1/eps, Y_mod' = 60/3 = 20 GPa."
+        ],
+        "hi": [
+          "चूँकि Y_mod ∝ 1/eps, Y_mod' = 60/3 = 20 GPa।"
+        ]
+      }
+    },
+    "physics-experimental-skills_Q083": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Power P = I²R = (9)² × 5 = 405 W.",
+        "hi": "शक्ति P = I²R = (9)² × 5 = 405 W।"
+      },
+      "steps": {
+        "en": [
+          "Power P = I²R = (9)² × 5 = 405 W."
+        ],
+        "hi": [
+          "शक्ति P = I²R = (9)² × 5 = 405 W।"
+        ]
+      }
+    },
+    "physics-experimental-skills_Q084": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Direct proportionality Y_mod ∝ F_sig gives Y_mod' = 2×10 = 20 GPa.",
+        "hi": "समानुपातिता Y_mod ∝ F_sig से Y_mod' = 2×10 = 20 GPa।"
+      },
+      "steps": {
+        "en": [
+          "Direct proportionality Y_mod ∝ F_sig gives Y_mod' = 2×10 = 20 GPa."
+        ],
+        "hi": [
+          "समानुपातिता Y_mod ∝ F_sig से Y_mod' = 2×10 = 20 GPa।"
+        ]
+      }
+    },
+    "physics-experimental-skills_Q085": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Direct proportionality Y_mod ∝ F_sig gives Y_mod' = 3×15 = 45 GPa.",
+        "hi": "समानुपातिता Y_mod ∝ F_sig से Y_mod' = 3×15 = 45 GPa।"
+      },
+      "steps": {
+        "en": [
+          "Direct proportionality Y_mod ∝ F_sig gives Y_mod' = 3×15 = 45 GPa."
+        ],
+        "hi": [
+          "समानुपातिता Y_mod ∝ F_sig से Y_mod' = 3×15 = 45 GPa।"
+        ]
+      }
+    },
+    "physics-experimental-skills_Q086": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Kinetic energy K = (1/2) m v² = 0.5 × 10 × (10)² = 500 J.",
+        "hi": "गतिज ऊर्जा K = (1/2) m v² = 0.5 × 10 × (10)² = 500 J।"
+      },
+      "steps": {
+        "en": [
+          "Kinetic energy K = (1/2) m v² = 0.5 × 10 × (10)² = 500 J."
+        ],
+        "hi": [
+          "गतिज ऊर्जा K = (1/2) m v² = 0.5 × 10 × (10)² = 500 J।"
+        ]
+      }
+    },
+    "physics-experimental-skills_Q087": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "ΔY_mod = 1·(40-20)/2 = 10 GPa.",
+        "hi": "ΔY_mod = 10 GPa।"
+      },
+      "steps": {
+        "en": [
+          "ΔY_mod = 1·(40-20)/2 = 10 GPa."
+        ],
+        "hi": [
+          "ΔY_mod = 10 GPa।"
+        ]
+      }
+    },
+    "physics-experimental-skills_Q088": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "ΔY_mod = 1·(60-30)/3 = 10 GPa.",
+        "hi": "ΔY_mod = 10 GPa।"
+      },
+      "steps": {
+        "en": [
+          "ΔY_mod = 1·(60-30)/3 = 10 GPa."
+        ],
+        "hi": [
+          "ΔY_mod = 10 GPa।"
+        ]
+      }
+    },
+    "physics-experimental-skills_Q089": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Resultant frequency f = 11 × 5 = 55 Hz.",
+        "hi": "परिणामी आवृत्ति f = 11 × 5 = 55 Hz।"
+      },
+      "steps": {
+        "en": [
+          "Resultant frequency f = 11 × 5 = 55 Hz."
+        ],
+        "hi": [
+          "परिणामी आवृत्ति f = 11 × 5 = 55 Hz।"
+        ]
+      }
+    },
+    "physics-experimental-skills_Q090": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "h_cap = 20/2 = 10 mm.",
+        "hi": "h_cap = 20/2 = 10 mm।"
+      },
+      "steps": {
+        "en": [
+          "h_cap = 20/2 = 10 mm."
+        ],
+        "hi": [
+          "h_cap = 20/2 = 10 mm।"
+        ]
+      }
+    },
+    "physics-experimental-skills_Q091": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "h_cap = 30/3 = 10 mm.",
+        "hi": "h_cap = 30/3 = 10 mm।"
+      },
+      "steps": {
+        "en": [
+          "h_cap = 30/3 = 10 mm."
+        ],
+        "hi": [
+          "h_cap = 30/3 = 10 mm।"
+        ]
+      }
+    },
+    "physics-experimental-skills_Q092": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Work done W = q ΔV = 12 × 7 = 84 J.",
+        "hi": "किया गया कार्य W = q ΔV = 12 × 7 = 84 J।"
+      },
+      "steps": {
+        "en": [
+          "Work done W = q ΔV = 12 × 7 = 84 J."
+        ],
+        "hi": [
+          "किया गया कार्य W = q ΔV = 12 × 7 = 84 J।"
+        ]
+      }
+    },
+    "physics-experimental-skills_Q093": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "From K_t = h_cap·r = 12×2 = 24 mm².",
+        "hi": "K_t = h_cap·r = 24 mm²।"
+      },
+      "steps": {
+        "en": [
+          "From K_t = h_cap·r = 12×2 = 24 mm²."
+        ],
+        "hi": [
+          "K_t = h_cap·r = 24 mm²।"
+        ]
+      }
+    },
+    "physics-experimental-skills_Q094": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "From K_t = h_cap·r = 12×3 = 36 mm².",
+        "hi": "K_t = h_cap·r = 36 mm²।"
+      },
+      "steps": {
+        "en": [
+          "From K_t = h_cap·r = 12×3 = 36 mm²."
+        ],
+        "hi": [
+          "K_t = h_cap·r = 36 mm²।"
+        ]
+      }
+    },
+    "physics-experimental-skills_Q095": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Power P = I²R = (13)² × 5 = 845 W.",
+        "hi": "शक्ति P = I²R = (13)² × 5 = 845 W।"
+      },
+      "steps": {
+        "en": [
+          "Power P = I²R = (13)² × 5 = 845 W."
+        ],
+        "hi": [
+          "शक्ति P = I²R = (13)² × 5 = 845 W।"
+        ]
+      }
+    },
+    "physics-experimental-skills_Q096": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Inverting gives r = K_t/h_cap = 30/15 = 2 mm.",
+        "hi": "व्युत्क्रम से r = 2 mm।"
+      },
+      "steps": {
+        "en": [
+          "Inverting gives r = K_t/h_cap = 30/15 = 2 mm."
+        ],
+        "hi": [
+          "व्युत्क्रम से r = 2 mm।"
+        ]
+      }
+    },
+    "physics-experimental-skills_Q097": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Inverting gives r = K_t/h_cap = 45/15 = 3 mm.",
+        "hi": "व्युत्क्रम से r = 3 mm।"
+      },
+      "steps": {
+        "en": [
+          "Inverting gives r = K_t/h_cap = 45/15 = 3 mm."
+        ],
+        "hi": [
+          "व्युत्क्रम से r = 3 mm।"
+        ]
+      }
+    },
+    "physics-experimental-skills_Q098": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Kinetic energy K = (1/2) m v² = 0.5 × 14 × (10)² = 700 J.",
+        "hi": "गतिज ऊर्जा K = (1/2) m v² = 0.5 × 14 × (10)² = 700 J।"
+      },
+      "steps": {
+        "en": [
+          "Kinetic energy K = (1/2) m v² = 0.5 × 14 × (10)² = 700 J."
+        ],
+        "hi": [
+          "गतिज ऊर्जा K = (1/2) m v² = 0.5 × 14 × (10)² = 700 J।"
+        ]
+      }
+    },
+    "physics-experimental-skills_Q099": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Since h_cap ∝ 1/r, h_cap' = 40/2 = 20 mm.",
+        "hi": "चूँकि h_cap ∝ 1/r, h_cap' = 40/2 = 20 mm।"
+      },
+      "steps": {
+        "en": [
+          "Since h_cap ∝ 1/r, h_cap' = 40/2 = 20 mm."
+        ],
+        "hi": [
+          "चूँकि h_cap ∝ 1/r, h_cap' = 40/2 = 20 mm।"
+        ]
+      }
+    },
+    "physics-experimental-skills_Q100": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Since h_cap ∝ 1/r, h_cap' = 60/3 = 20 mm.",
+        "hi": "चूँकि h_cap ∝ 1/r, h_cap' = 60/3 = 20 mm।"
+      },
+      "steps": {
+        "en": [
+          "Since h_cap ∝ 1/r, h_cap' = 60/3 = 20 mm."
+        ],
+        "hi": [
+          "चूँकि h_cap ∝ 1/r, h_cap' = 60/3 = 20 mm।"
+        ]
+      }
+    },
+    "physics-experimental-skills_Q101": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Resultant frequency f = 15 × 5 = 75 Hz.",
+        "hi": "परिणामी आवृत्ति f = 15 × 5 = 75 Hz।"
+      },
+      "steps": {
+        "en": [
+          "Resultant frequency f = 15 × 5 = 75 Hz."
+        ],
+        "hi": [
+          "परिणामी आवृत्ति f = 15 × 5 = 75 Hz।"
+        ]
+      }
+    },
+    "physics-experimental-skills_Q102": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Direct proportionality h_cap ∝ K_t gives h_cap' = 2×10 = 20 mm.",
+        "hi": "समानुपातिता h_cap ∝ K_t से h_cap' = 2×10 = 20 mm।"
+      },
+      "steps": {
+        "en": [
+          "Direct proportionality h_cap ∝ K_t gives h_cap' = 2×10 = 20 mm."
+        ],
+        "hi": [
+          "समानुपातिता h_cap ∝ K_t से h_cap' = 2×10 = 20 mm।"
+        ]
+      }
+    },
+    "physics-experimental-skills_Q103": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Direct proportionality h_cap ∝ K_t gives h_cap' = 3×15 = 45 mm.",
+        "hi": "समानुपातिता h_cap ∝ K_t से h_cap' = 3×15 = 45 mm।"
+      },
+      "steps": {
+        "en": [
+          "Direct proportionality h_cap ∝ K_t gives h_cap' = 3×15 = 45 mm."
+        ],
+        "hi": [
+          "समानुपातिता h_cap ∝ K_t से h_cap' = 3×15 = 45 mm।"
+        ]
+      }
+    },
+    "physics-experimental-skills_Q104": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Work done W = q ΔV = 16 × 7 = 112 J.",
+        "hi": "किया गया कार्य W = q ΔV = 16 × 7 = 112 J।"
+      },
+      "steps": {
+        "en": [
+          "Work done W = q ΔV = 16 × 7 = 112 J."
+        ],
+        "hi": [
+          "किया गया कार्य W = q ΔV = 16 × 7 = 112 J।"
+        ]
+      }
+    },
+    "physics-experimental-skills_Q105": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Δh_cap = 1·(40-20)/2 = 10 mm.",
+        "hi": "Δh_cap = 10 mm।"
+      },
+      "steps": {
+        "en": [
+          "Δh_cap = 1·(40-20)/2 = 10 mm."
+        ],
+        "hi": [
+          "Δh_cap = 10 mm।"
+        ]
+      }
+    },
+    "physics-experimental-skills_Q106": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Δh_cap = 1·(60-30)/3 = 10 mm.",
+        "hi": "Δh_cap = 10 mm।"
+      },
+      "steps": {
+        "en": [
+          "Δh_cap = 1·(60-30)/3 = 10 mm."
+        ],
+        "hi": [
+          "Δh_cap = 10 mm।"
+        ]
+      }
+    },
+    "physics-experimental-skills_Q107": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Power P = I²R = (17)² × 5 = 1445 W.",
+        "hi": "शक्ति P = I²R = (17)² × 5 = 1445 W।"
+      },
+      "steps": {
+        "en": [
+          "Power P = I²R = (17)² × 5 = 1445 W."
+        ],
+        "hi": [
+          "शक्ति P = I²R = (17)² × 5 = 1445 W।"
+        ]
+      }
+    },
+    "physics-experimental-skills_Q108": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Using F_v = 1·k_eta·v = 1×2×3 = 6 mN.",
+        "hi": "सूत्र F_v = 1·k_eta·v से F_v = 1×2×3 = 6 mN।"
+      },
+      "steps": {
+        "en": [
+          "Using F_v = 1·k_eta·v = 1×2×3 = 6 mN."
+        ],
+        "hi": [
+          "सूत्र F_v = 1·k_eta·v से F_v = 1×2×3 = 6 mN।"
+        ]
+      }
+    },
+    "physics-experimental-skills_Q109": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Using F_v = 1·k_eta·v = 1×3×4 = 12 mN.",
+        "hi": "सूत्र F_v = 1·k_eta·v से F_v = 1×3×4 = 12 mN।"
+      },
+      "steps": {
+        "en": [
+          "Using F_v = 1·k_eta·v = 1×3×4 = 12 mN."
+        ],
+        "hi": [
+          "सूत्र F_v = 1·k_eta·v से F_v = 1×3×4 = 12 mN।"
+        ]
+      }
+    },
+    "physics-experimental-skills_Q110": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Kinetic energy K = (1/2) m v² = 0.5 × 18 × (10)² = 900 J.",
+        "hi": "गतिज ऊर्जा K = (1/2) m v² = 0.5 × 18 × (10)² = 900 J।"
+      },
+      "steps": {
+        "en": [
+          "Kinetic energy K = (1/2) m v² = 0.5 × 18 × (10)² = 900 J."
+        ],
+        "hi": [
+          "गतिज ऊर्जा K = (1/2) m v² = 0.5 × 18 × (10)² = 900 J।"
+        ]
+      }
+    },
+    "physics-experimental-skills_Q111": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Rearranging gives k_eta = F_v/(1·v) = 30/(1×6) = 5 mN·s/m.",
+        "hi": "पुनर्व्यवस्थित करने पर k_eta = F_v/(1·v) = 30/(1×6) = 5 mN·s/m।"
+      },
+      "steps": {
+        "en": [
+          "Rearranging gives k_eta = F_v/(1·v) = 30/(1×6) = 5 mN·s/m."
+        ],
+        "hi": [
+          "पुनर्व्यवस्थित करने पर k_eta = F_v/(1·v) = 30/(1×6) = 5 mN·s/m।"
+        ]
+      }
+    },
+    "physics-experimental-skills_Q112": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Rearranging gives k_eta = F_v/(1·v) = 24/(1×4) = 6 mN·s/m.",
+        "hi": "पुनर्व्यवस्थित करने पर k_eta = F_v/(1·v) = 24/(1×4) = 6 mN·s/m।"
+      },
+      "steps": {
+        "en": [
+          "Rearranging gives k_eta = F_v/(1·v) = 24/(1×4) = 6 mN·s/m."
+        ],
+        "hi": [
+          "पुनर्व्यवस्थित करने पर k_eta = F_v/(1·v) = 24/(1×4) = 6 mN·s/m।"
+        ]
+      }
+    },
+    "physics-experimental-skills_Q113": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Resultant frequency f = 2 × 6 = 12 Hz.",
+        "hi": "परिणामी आवृत्ति f = 2 × 6 = 12 Hz।"
+      },
+      "steps": {
+        "en": [
+          "Resultant frequency f = 2 × 6 = 12 Hz."
+        ],
+        "hi": [
+          "परिणामी आवृत्ति f = 2 × 6 = 12 Hz।"
+        ]
+      }
+    },
+    "physics-experimental-skills_Q114": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Solving v = F_v/(1·k_eta) = 24/(1×3) = 8 m/s.",
+        "hi": "हल करने पर v = F_v/(1·k_eta) = 24/(1×3) = 8 m/s।"
+      },
+      "steps": {
+        "en": [
+          "Solving v = F_v/(1·k_eta) = 24/(1×3) = 8 m/s."
+        ],
+        "hi": [
+          "हल करने पर v = F_v/(1·k_eta) = 24/(1×3) = 8 m/s।"
+        ]
+      }
+    },
+    "physics-experimental-skills_Q115": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Solving v = F_v/(1·k_eta) = 28/(1×4) = 7 m/s.",
+        "hi": "हल करने पर v = F_v/(1·k_eta) = 28/(1×4) = 7 m/s।"
+      },
+      "steps": {
+        "en": [
+          "Solving v = F_v/(1·k_eta) = 28/(1×4) = 7 m/s."
+        ],
+        "hi": [
+          "हल करने पर v = F_v/(1·k_eta) = 28/(1×4) = 7 m/s।"
+        ]
+      }
+    },
+    "physics-experimental-skills_Q116": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Work done W = q ΔV = 3 × 8 = 24 J.",
+        "hi": "किया गया कार्य W = q ΔV = 3 × 8 = 24 J।"
+      },
+      "steps": {
+        "en": [
+          "Work done W = q ΔV = 3 × 8 = 24 J."
+        ],
+        "hi": [
+          "किया गया कार्य W = q ΔV = 3 × 8 = 24 J।"
+        ]
+      }
+    },
+    "physics-experimental-skills_Q117": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "ΔF_v = 1·(8 - 6)·5 = 10 mN.",
+        "hi": "ΔF_v = 1·(8 - 6)·5 = 10 mN।"
+      },
+      "steps": {
+        "en": [
+          "ΔF_v = 1·(8 - 6)·5 = 10 mN."
+        ],
+        "hi": [
+          "ΔF_v = 1·(8 - 6)·5 = 10 mN।"
+        ]
+      }
+    },
+    "physics-experimental-skills_Q118": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "ΔF_v = 1·(9 - 7)·3 = 6 mN.",
+        "hi": "ΔF_v = 1·(9 - 7)·3 = 6 mN।"
+      },
+      "steps": {
+        "en": [
+          "ΔF_v = 1·(9 - 7)·3 = 6 mN."
+        ],
+        "hi": [
+          "ΔF_v = 1·(9 - 7)·3 = 6 mN।"
+        ]
+      }
+    },
+    "physics-experimental-skills_Q119": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Power P = I²R = (4)² × 6 = 96 W.",
+        "hi": "शक्ति P = I²R = (4)² × 6 = 96 W।"
+      },
+      "steps": {
+        "en": [
+          "Power P = I²R = (4)² × 6 = 96 W."
+        ],
+        "hi": [
+          "शक्ति P = I²R = (4)² × 6 = 96 W।"
+        ]
+      }
+    },
+    "physics-experimental-skills_Q120": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Sum F_v_total = 1·(2 + 3)·11 = 55 mN.",
+        "hi": "कुल F_v_total = 1·(2 + 3)·11 = 55 mN।"
+      },
+      "steps": {
+        "en": [
+          "Sum F_v_total = 1·(2 + 3)·11 = 55 mN."
+        ],
+        "hi": [
+          "कुल F_v_total = 1·(2 + 3)·11 = 55 mN।"
+        ]
+      }
+    },
+    "physics-experimental-skills_Q121": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Sum F_v_total = 1·(3 + 4)·10 = 70 mN.",
+        "hi": "कुल F_v_total = 1·(3 + 4)·10 = 70 mN।"
+      },
+      "steps": {
+        "en": [
+          "Sum F_v_total = 1·(3 + 4)·10 = 70 mN."
+        ],
+        "hi": [
+          "कुल F_v_total = 1·(3 + 4)·10 = 70 mN।"
+        ]
+      }
+    },
+    "physics-experimental-skills_Q122": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Kinetic energy K = (1/2) m v² = 0.5 × 5 × (12)² = 360 J.",
+        "hi": "गतिज ऊर्जा K = (1/2) m v² = 0.5 × 5 × (12)² = 360 J।"
+      },
+      "steps": {
+        "en": [
+          "Kinetic energy K = (1/2) m v² = 0.5 × 5 × (12)² = 360 J."
+        ],
+        "hi": [
+          "गतिज ऊर्जा K = (1/2) m v² = 0.5 × 5 × (12)² = 360 J।"
+        ]
+      }
+    },
+    "physics-experimental-skills_Q123": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Ratio F_v'/F_v = 2 × 3 = 6.",
+        "hi": "अनुपात F_v'/F_v = 2 × 3 = 6।"
+      },
+      "steps": {
+        "en": [
+          "Ratio F_v'/F_v = 2 × 3 = 6."
+        ],
+        "hi": [
+          "अनुपात F_v'/F_v = 2 × 3 = 6।"
+        ]
+      }
+    },
+    "physics-experimental-skills_Q124": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Ratio F_v'/F_v = 3 × 4 = 12.",
+        "hi": "अनुपात F_v'/F_v = 3 × 4 = 12।"
+      },
+      "steps": {
+        "en": [
+          "Ratio F_v'/F_v = 3 × 4 = 12."
+        ],
+        "hi": [
+          "अनुपात F_v'/F_v = 3 × 4 = 12।"
+        ]
+      }
+    },
+    "physics-experimental-skills_Q125": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Resultant frequency f = 6 × 6 = 36 Hz.",
+        "hi": "परिणामी आवृत्ति f = 6 × 6 = 36 Hz।"
+      },
+      "steps": {
+        "en": [
+          "Resultant frequency f = 6 × 6 = 36 Hz."
+        ],
+        "hi": [
+          "परिणामी आवृत्ति f = 6 × 6 = 36 Hz।"
+        ]
+      }
+    },
+    "physics-experimental-skills_Q126": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Linear dependence F_v ∝ k_eta gives ΔF_v/F_v = 15%.",
+        "hi": "रेखीय निर्भरता F_v ∝ k_eta से ΔF_v/F_v = 15%।"
+      },
+      "steps": {
+        "en": [
+          "Linear dependence F_v ∝ k_eta gives ΔF_v/F_v = 15%."
+        ],
+        "hi": [
+          "रेखीय निर्भरता F_v ∝ k_eta से ΔF_v/F_v = 15%।"
+        ]
+      }
+    },
+    "physics-experimental-skills_Q127": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Linear dependence F_v ∝ k_eta gives ΔF_v/F_v = 25%.",
+        "hi": "रेखीय निर्भरता F_v ∝ k_eta से ΔF_v/F_v = 25%।"
+      },
+      "steps": {
+        "en": [
+          "Linear dependence F_v ∝ k_eta gives ΔF_v/F_v = 25%."
+        ],
+        "hi": [
+          "रेखीय निर्भरता F_v ∝ k_eta से ΔF_v/F_v = 25%।"
+        ]
+      }
+    },
+    "physics-experimental-skills_Q128": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Work done W = q ΔV = 7 × 8 = 56 J.",
+        "hi": "किया गया कार्य W = q ΔV = 7 × 8 = 56 J।"
+      },
+      "steps": {
+        "en": [
+          "Work done W = q ΔV = 7 × 8 = 56 J."
+        ],
+        "hi": [
+          "किया गया कार्य W = q ΔV = 7 × 8 = 56 J।"
+        ]
+      }
+    },
+    "physics-experimental-skills_Q129": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "F_v₂ - F_v₁ = 1·(4·9 - 2·3) = 30 mN.",
+        "hi": "F_v₂ - F_v₁ = 30 mN।"
+      },
+      "steps": {
+        "en": [
+          "F_v₂ - F_v₁ = 1·(4·9 - 2·3) = 30 mN."
+        ],
+        "hi": [
+          "F_v₂ - F_v₁ = 30 mN।"
+        ]
+      }
+    },
+    "physics-experimental-skills_Q130": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "F_v₂ - F_v₁ = 1·(6·12 - 3·4) = 60 mN.",
+        "hi": "F_v₂ - F_v₁ = 60 mN।"
+      },
+      "steps": {
+        "en": [
+          "F_v₂ - F_v₁ = 1·(6·12 - 3·4) = 60 mN."
+        ],
+        "hi": [
+          "F_v₂ - F_v₁ = 60 mN।"
+        ]
+      }
+    },
+    "physics-experimental-skills_Q131": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Power P = I²R = (8)² × 6 = 384 W.",
+        "hi": "शक्ति P = I²R = (8)² × 6 = 384 W।"
+      },
+      "steps": {
+        "en": [
+          "Power P = I²R = (8)² × 6 = 384 W."
+        ],
+        "hi": [
+          "शक्ति P = I²R = (8)² × 6 = 384 W।"
+        ]
+      }
+    },
+    "physics-experimental-skills_Q132": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Using Q = 1·m_c·dT = 1×10×5 = 50 cal.",
+        "hi": "सूत्र Q = 1·m_c·dT से Q = 1×10×5 = 50 cal।"
+      },
+      "steps": {
+        "en": [
+          "Using Q = 1·m_c·dT = 1×10×5 = 50 cal."
+        ],
+        "hi": [
+          "सूत्र Q = 1·m_c·dT से Q = 1×10×5 = 50 cal।"
+        ]
+      }
+    },
+    "physics-experimental-skills_Q133": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Using Q = 1·m_c·dT = 1×12×4 = 48 cal.",
+        "hi": "सूत्र Q = 1·m_c·dT से Q = 1×12×4 = 48 cal।"
+      },
+      "steps": {
+        "en": [
+          "Using Q = 1·m_c·dT = 1×12×4 = 48 cal."
+        ],
+        "hi": [
+          "सूत्र Q = 1·m_c·dT से Q = 1×12×4 = 48 cal।"
+        ]
+      }
+    },
+    "physics-experimental-skills_Q134": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Kinetic energy K = (1/2) m v² = 0.5 × 9 × (12)² = 648 J.",
+        "hi": "गतिज ऊर्जा K = (1/2) m v² = 0.5 × 9 × (12)² = 648 J।"
+      },
+      "steps": {
+        "en": [
+          "Kinetic energy K = (1/2) m v² = 0.5 × 9 × (12)² = 648 J."
+        ],
+        "hi": [
+          "गतिज ऊर्जा K = (1/2) m v² = 0.5 × 9 × (12)² = 648 J।"
+        ]
+      }
+    },
+    "physics-experimental-skills_Q135": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Rearranging gives m_c = Q/(1·dT) = 60/(1×3) = 20 cal/°C.",
+        "hi": "पुनर्व्यवस्थित करने पर m_c = Q/(1·dT) = 60/(1×3) = 20 cal/°C।"
+      },
+      "steps": {
+        "en": [
+          "Rearranging gives m_c = Q/(1·dT) = 60/(1×3) = 20 cal/°C."
+        ],
+        "hi": [
+          "पुनर्व्यवस्थित करने पर m_c = Q/(1·dT) = 60/(1×3) = 20 cal/°C।"
+        ]
+      }
+    },
+    "physics-experimental-skills_Q136": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Rearranging gives m_c = Q/(1·dT) = 100/(1×4) = 25 cal/°C.",
+        "hi": "पुनर्व्यवस्थित करने पर m_c = Q/(1·dT) = 100/(1×4) = 25 cal/°C।"
+      },
+      "steps": {
+        "en": [
+          "Rearranging gives m_c = Q/(1·dT) = 100/(1×4) = 25 cal/°C."
+        ],
+        "hi": [
+          "पुनर्व्यवस्थित करने पर m_c = Q/(1·dT) = 100/(1×4) = 25 cal/°C।"
+        ]
+      }
+    },
+    "physics-experimental-skills_Q137": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Resultant frequency f = 10 × 6 = 60 Hz.",
+        "hi": "परिणामी आवृत्ति f = 10 × 6 = 60 Hz।"
+      },
+      "steps": {
+        "en": [
+          "Resultant frequency f = 10 × 6 = 60 Hz."
+        ],
+        "hi": [
+          "परिणामी आवृत्ति f = 10 × 6 = 60 Hz।"
+        ]
+      }
+    },
+    "physics-experimental-skills_Q138": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Solving dT = Q/(1·m_c) = 80/(1×16) = 5 °C.",
+        "hi": "हल करने पर dT = Q/(1·m_c) = 80/(1×16) = 5 °C।"
+      },
+      "steps": {
+        "en": [
+          "Solving dT = Q/(1·m_c) = 80/(1×16) = 5 °C."
+        ],
+        "hi": [
+          "हल करने पर dT = Q/(1·m_c) = 80/(1×16) = 5 °C।"
+        ]
+      }
+    },
+    "physics-experimental-skills_Q139": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Solving dT = Q/(1·m_c) = 84/(1×14) = 6 °C.",
+        "hi": "हल करने पर dT = Q/(1·m_c) = 84/(1×14) = 6 °C।"
+      },
+      "steps": {
+        "en": [
+          "Solving dT = Q/(1·m_c) = 84/(1×14) = 6 °C."
+        ],
+        "hi": [
+          "हल करने पर dT = Q/(1·m_c) = 84/(1×14) = 6 °C।"
+        ]
+      }
+    },
+    "physics-experimental-skills_Q140": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Work done W = q ΔV = 11 × 8 = 88 J.",
+        "hi": "किया गया कार्य W = q ΔV = 11 × 8 = 88 J।"
+      },
+      "steps": {
+        "en": [
+          "Work done W = q ΔV = 11 × 8 = 88 J."
+        ],
+        "hi": [
+          "किया गया कार्य W = q ΔV = 11 × 8 = 88 J।"
+        ]
+      }
+    },
+    "physics-experimental-skills_Q141": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "ΔQ = 1·(32 - 30)·2 = 4 cal.",
+        "hi": "ΔQ = 1·(32 - 30)·2 = 4 cal।"
+      },
+      "steps": {
+        "en": [
+          "ΔQ = 1·(32 - 30)·2 = 4 cal."
+        ],
+        "hi": [
+          "ΔQ = 1·(32 - 30)·2 = 4 cal।"
+        ]
+      }
+    },
+    "physics-experimental-skills_Q142": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "ΔQ = 1·(26 - 24)·5 = 10 cal.",
+        "hi": "ΔQ = 1·(26 - 24)·5 = 10 cal।"
+      },
+      "steps": {
+        "en": [
+          "ΔQ = 1·(26 - 24)·5 = 10 cal."
+        ],
+        "hi": [
+          "ΔQ = 1·(26 - 24)·5 = 10 cal।"
+        ]
+      }
+    },
+    "physics-experimental-skills_Q143": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Power P = I²R = (12)² × 6 = 864 W.",
+        "hi": "शक्ति P = I²R = (12)² × 6 = 864 W।"
+      },
+      "steps": {
+        "en": [
+          "Power P = I²R = (12)² × 6 = 864 W."
+        ],
+        "hi": [
+          "शक्ति P = I²R = (12)² × 6 = 864 W।"
+        ]
+      }
+    },
+    "physics-experimental-skills_Q144": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Sum Q_total = 1·(15 + 16)·8 = 248 cal.",
+        "hi": "कुल Q_total = 1·(15 + 16)·8 = 248 cal।"
+      },
+      "steps": {
+        "en": [
+          "Sum Q_total = 1·(15 + 16)·8 = 248 cal."
+        ],
+        "hi": [
+          "कुल Q_total = 1·(15 + 16)·8 = 248 cal।"
+        ]
+      }
+    },
+    "physics-experimental-skills_Q145": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Sum Q_total = 1·(10 + 11)·9 = 189 cal.",
+        "hi": "कुल Q_total = 1·(10 + 11)·9 = 189 cal।"
+      },
+      "steps": {
+        "en": [
+          "Sum Q_total = 1·(10 + 11)·9 = 189 cal."
+        ],
+        "hi": [
+          "कुल Q_total = 1·(10 + 11)·9 = 189 cal।"
+        ]
+      }
+    },
+    "physics-experimental-skills_Q146": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Kinetic energy K = (1/2) m v² = 0.5 × 13 × (12)² = 936 J.",
+        "hi": "गतिज ऊर्जा K = (1/2) m v² = 0.5 × 13 × (12)² = 936 J।"
+      },
+      "steps": {
+        "en": [
+          "Kinetic energy K = (1/2) m v² = 0.5 × 13 × (12)² = 936 J."
+        ],
+        "hi": [
+          "गतिज ऊर्जा K = (1/2) m v² = 0.5 × 13 × (12)² = 936 J।"
+        ]
+      }
+    },
+    "physics-experimental-skills_Q147": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Ratio Q'/Q = 2 × 3 = 6.",
+        "hi": "अनुपात Q'/Q = 2 × 3 = 6।"
+      },
+      "steps": {
+        "en": [
+          "Ratio Q'/Q = 2 × 3 = 6."
+        ],
+        "hi": [
+          "अनुपात Q'/Q = 2 × 3 = 6।"
+        ]
+      }
+    },
+    "physics-experimental-skills_Q148": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Ratio Q'/Q = 3 × 4 = 12.",
+        "hi": "अनुपात Q'/Q = 3 × 4 = 12।"
+      },
+      "steps": {
+        "en": [
+          "Ratio Q'/Q = 3 × 4 = 12."
+        ],
+        "hi": [
+          "अनुपात Q'/Q = 3 × 4 = 12।"
+        ]
+      }
+    },
+    "physics-experimental-skills_Q149": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Resultant frequency f = 14 × 6 = 84 Hz.",
+        "hi": "परिणामी आवृत्ति f = 14 × 6 = 84 Hz।"
+      },
+      "steps": {
+        "en": [
+          "Resultant frequency f = 14 × 6 = 84 Hz."
+        ],
+        "hi": [
+          "परिणामी आवृत्ति f = 14 × 6 = 84 Hz।"
+        ]
+      }
+    },
+    "physics-experimental-skills_Q150": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Linear dependence Q ∝ m_c gives ΔQ/Q = 15%.",
+        "hi": "रेखीय निर्भरता Q ∝ m_c से ΔQ/Q = 15%।"
+      },
+      "steps": {
+        "en": [
+          "Linear dependence Q ∝ m_c gives ΔQ/Q = 15%."
+        ],
+        "hi": [
+          "रेखीय निर्भरता Q ∝ m_c से ΔQ/Q = 15%।"
+        ]
+      }
+    },
+    "physics-experimental-skills_Q151": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Linear dependence Q ∝ m_c gives ΔQ/Q = 25%.",
+        "hi": "रेखीय निर्भरता Q ∝ m_c से ΔQ/Q = 25%।"
+      },
+      "steps": {
+        "en": [
+          "Linear dependence Q ∝ m_c gives ΔQ/Q = 25%."
+        ],
+        "hi": [
+          "रेखीय निर्भरता Q ∝ m_c से ΔQ/Q = 25%।"
+        ]
+      }
+    },
+    "physics-experimental-skills_Q152": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Work done W = q ΔV = 15 × 8 = 120 J.",
+        "hi": "किया गया कार्य W = q ΔV = 15 × 8 = 120 J।"
+      },
+      "steps": {
+        "en": [
+          "Work done W = q ΔV = 15 × 8 = 120 J."
+        ],
+        "hi": [
+          "किया गया कार्य W = q ΔV = 15 × 8 = 120 J।"
+        ]
+      }
+    },
+    "physics-experimental-skills_Q153": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Q₂ - Q₁ = 1·(20·15 - 10·5) = 250 cal.",
+        "hi": "Q₂ - Q₁ = 250 cal।"
+      },
+      "steps": {
+        "en": [
+          "Q₂ - Q₁ = 1·(20·15 - 10·5) = 250 cal."
+        ],
+        "hi": [
+          "Q₂ - Q₁ = 250 cal।"
+        ]
+      }
+    },
+    "physics-experimental-skills_Q154": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Q₂ - Q₁ = 1·(24·12 - 12·4) = 240 cal.",
+        "hi": "Q₂ - Q₁ = 240 cal।"
+      },
+      "steps": {
+        "en": [
+          "Q₂ - Q₁ = 1·(24·12 - 12·4) = 240 cal."
+        ],
+        "hi": [
+          "Q₂ - Q₁ = 240 cal।"
+        ]
+      }
+    },
+    "physics-experimental-skills_Q155": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Power P = I²R = (16)² × 6 = 1536 W.",
+        "hi": "शक्ति P = I²R = (16)² × 6 = 1536 W।"
+      },
+      "steps": {
+        "en": [
+          "Power P = I²R = (16)² × 6 = 1536 W."
+        ],
+        "hi": [
+          "शक्ति P = I²R = (16)² × 6 = 1536 W।"
+        ]
+      }
+    },
+    "physics-experimental-skills_Q156": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Using E_tot = 1·p·e_x = 1×2×3 = 6 %.",
+        "hi": "सूत्र E_tot = 1·p·e_x से E_tot = 1×2×3 = 6 %।"
+      },
+      "steps": {
+        "en": [
+          "Using E_tot = 1·p·e_x = 1×2×3 = 6 %."
+        ],
+        "hi": [
+          "सूत्र E_tot = 1·p·e_x से E_tot = 1×2×3 = 6 %।"
+        ]
+      }
+    },
+    "physics-experimental-skills_Q157": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Using E_tot = 1·p·e_x = 1×3×4 = 12 %.",
+        "hi": "सूत्र E_tot = 1·p·e_x से E_tot = 1×3×4 = 12 %।"
+      },
+      "steps": {
+        "en": [
+          "Using E_tot = 1·p·e_x = 1×3×4 = 12 %."
+        ],
+        "hi": [
+          "सूत्र E_tot = 1·p·e_x से E_tot = 1×3×4 = 12 %।"
+        ]
+      }
+    },
+    "physics-experimental-skills_Q158": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Kinetic energy K = (1/2) m v² = 0.5 × 17 × (12)² = 1224 J.",
+        "hi": "गतिज ऊर्जा K = (1/2) m v² = 0.5 × 17 × (12)² = 1224 J।"
+      },
+      "steps": {
+        "en": [
+          "Kinetic energy K = (1/2) m v² = 0.5 × 17 × (12)² = 1224 J."
+        ],
+        "hi": [
+          "गतिज ऊर्जा K = (1/2) m v² = 0.5 × 17 × (12)² = 1224 J।"
+        ]
+      }
+    },
+    "physics-experimental-skills_Q159": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Rearranging gives p = E_tot/(1·e_x) = 10/(1×2) = 5 .",
+        "hi": "पुनर्व्यवस्थित करने पर p = E_tot/(1·e_x) = 10/(1×2) = 5 ।"
+      },
+      "steps": {
+        "en": [
+          "Rearranging gives p = E_tot/(1·e_x) = 10/(1×2) = 5 ."
+        ],
+        "hi": [
+          "पुनर्व्यवस्थित करने पर p = E_tot/(1·e_x) = 10/(1×2) = 5 ।"
+        ]
+      }
+    },
+    "physics-experimental-skills_Q160": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Rearranging gives p = E_tot/(1·e_x) = 10/(1×5) = 2 .",
+        "hi": "पुनर्व्यवस्थित करने पर p = E_tot/(1·e_x) = 10/(1×5) = 2 ।"
+      },
+      "steps": {
+        "en": [
+          "Rearranging gives p = E_tot/(1·e_x) = 10/(1×5) = 2 ."
+        ],
+        "hi": [
+          "पुनर्व्यवस्थित करने पर p = E_tot/(1·e_x) = 10/(1×5) = 2 ।"
+        ]
+      }
+    },
+    "physics-experimental-skills_Q161": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Resultant frequency f = 18 × 6 = 108 Hz.",
+        "hi": "परिणामी आवृत्ति f = 18 × 6 = 108 Hz।"
+      },
+      "steps": {
+        "en": [
+          "Resultant frequency f = 18 × 6 = 108 Hz."
+        ],
+        "hi": [
+          "परिणामी आवृत्ति f = 18 × 6 = 108 Hz।"
+        ]
+      }
+    },
+    "physics-experimental-skills_Q162": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Solving e_x = E_tot/(1·p) = 12/(1×4) = 3 %.",
+        "hi": "हल करने पर e_x = E_tot/(1·p) = 12/(1×4) = 3 %।"
+      },
+      "steps": {
+        "en": [
+          "Solving e_x = E_tot/(1·p) = 12/(1×4) = 3 %."
+        ],
+        "hi": [
+          "हल करने पर e_x = E_tot/(1·p) = 12/(1×4) = 3 %।"
+        ]
+      }
+    },
+    "physics-experimental-skills_Q163": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Solving e_x = E_tot/(1·p) = 15/(1×5) = 3 %.",
+        "hi": "हल करने पर e_x = E_tot/(1·p) = 15/(1×5) = 3 %।"
+      },
+      "steps": {
+        "en": [
+          "Solving e_x = E_tot/(1·p) = 15/(1×5) = 3 %."
+        ],
+        "hi": [
+          "हल करने पर e_x = E_tot/(1·p) = 15/(1×5) = 3 %।"
+        ]
+      }
+    },
+    "physics-experimental-skills_Q164": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Work done W = q ΔV = 2 × 9 = 18 J.",
+        "hi": "किया गया कार्य W = q ΔV = 2 × 9 = 18 J।"
+      },
+      "steps": {
+        "en": [
+          "Work done W = q ΔV = 2 × 9 = 18 J."
+        ],
+        "hi": [
+          "किया गया कार्य W = q ΔV = 2 × 9 = 18 J।"
+        ]
+      }
+    },
+    "physics-experimental-skills_Q165": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "ΔE_tot = 1·(5 - 3)·6 = 12 %.",
+        "hi": "ΔE_tot = 1·(5 - 3)·6 = 12 %।"
+      },
+      "steps": {
+        "en": [
+          "ΔE_tot = 1·(5 - 3)·6 = 12 %."
+        ],
+        "hi": [
+          "ΔE_tot = 1·(5 - 3)·6 = 12 %।"
+        ]
+      }
+    },
+    "physics-experimental-skills_Q166": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "ΔE_tot = 1·(6 - 4)·4 = 8 %.",
+        "hi": "ΔE_tot = 1·(6 - 4)·4 = 8 %।"
+      },
+      "steps": {
+        "en": [
+          "ΔE_tot = 1·(6 - 4)·4 = 8 %."
+        ],
+        "hi": [
+          "ΔE_tot = 1·(6 - 4)·4 = 8 %।"
+        ]
+      }
+    },
+    "physics-experimental-skills_Q167": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Power P = I²R = (3)² × 7 = 63 W.",
+        "hi": "शक्ति P = I²R = (3)² × 7 = 63 W।"
+      },
+      "steps": {
+        "en": [
+          "Power P = I²R = (3)² × 7 = 63 W."
+        ],
+        "hi": [
+          "शक्ति P = I²R = (3)² × 7 = 63 W।"
+        ]
+      }
+    },
+    "physics-experimental-skills_Q168": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Sum E_tot_total = 1·(2 + 3)·9 = 45 %.",
+        "hi": "कुल E_tot_total = 1·(2 + 3)·9 = 45 %।"
+      },
+      "steps": {
+        "en": [
+          "Sum E_tot_total = 1·(2 + 3)·9 = 45 %."
+        ],
+        "hi": [
+          "कुल E_tot_total = 1·(2 + 3)·9 = 45 %।"
+        ]
+      }
+    },
+    "physics-experimental-skills_Q169": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Sum E_tot_total = 1·(3 + 4)·7 = 49 %.",
+        "hi": "कुल E_tot_total = 1·(3 + 4)·7 = 49 %।"
+      },
+      "steps": {
+        "en": [
+          "Sum E_tot_total = 1·(3 + 4)·7 = 49 %."
+        ],
+        "hi": [
+          "कुल E_tot_total = 1·(3 + 4)·7 = 49 %।"
+        ]
+      }
+    },
+    "physics-experimental-skills_Q170": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Kinetic energy K = (1/2) m v² = 0.5 × 4 × (14)² = 392 J.",
+        "hi": "गतिज ऊर्जा K = (1/2) m v² = 0.5 × 4 × (14)² = 392 J।"
+      },
+      "steps": {
+        "en": [
+          "Kinetic energy K = (1/2) m v² = 0.5 × 4 × (14)² = 392 J."
+        ],
+        "hi": [
+          "गतिज ऊर्जा K = (1/2) m v² = 0.5 × 4 × (14)² = 392 J।"
+        ]
+      }
+    },
+    "physics-experimental-skills_Q171": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Ratio E_tot'/E_tot = 2 × 3 = 6.",
+        "hi": "अनुपात E_tot'/E_tot = 2 × 3 = 6।"
+      },
+      "steps": {
+        "en": [
+          "Ratio E_tot'/E_tot = 2 × 3 = 6."
+        ],
+        "hi": [
+          "अनुपात E_tot'/E_tot = 2 × 3 = 6।"
+        ]
+      }
+    },
+    "physics-experimental-skills_Q172": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Ratio E_tot'/E_tot = 3 × 4 = 12.",
+        "hi": "अनुपात E_tot'/E_tot = 3 × 4 = 12।"
+      },
+      "steps": {
+        "en": [
+          "Ratio E_tot'/E_tot = 3 × 4 = 12."
+        ],
+        "hi": [
+          "अनुपात E_tot'/E_tot = 3 × 4 = 12।"
+        ]
+      }
+    },
+    "physics-experimental-skills_Q173": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Resultant frequency f = 5 × 7 = 35 Hz.",
+        "hi": "परिणामी आवृत्ति f = 5 × 7 = 35 Hz।"
+      },
+      "steps": {
+        "en": [
+          "Resultant frequency f = 5 × 7 = 35 Hz."
+        ],
+        "hi": [
+          "परिणामी आवृत्ति f = 5 × 7 = 35 Hz।"
+        ]
+      }
+    },
+    "physics-experimental-skills_Q174": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Linear dependence E_tot ∝ p gives ΔE_tot/E_tot = 15%.",
+        "hi": "रेखीय निर्भरता E_tot ∝ p से ΔE_tot/E_tot = 15%।"
+      },
+      "steps": {
+        "en": [
+          "Linear dependence E_tot ∝ p gives ΔE_tot/E_tot = 15%."
+        ],
+        "hi": [
+          "रेखीय निर्भरता E_tot ∝ p से ΔE_tot/E_tot = 15%।"
+        ]
+      }
+    },
+    "physics-experimental-skills_Q175": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Linear dependence E_tot ∝ p gives ΔE_tot/E_tot = 25%.",
+        "hi": "रेखीय निर्भरता E_tot ∝ p से ΔE_tot/E_tot = 25%।"
+      },
+      "steps": {
+        "en": [
+          "Linear dependence E_tot ∝ p gives ΔE_tot/E_tot = 25%."
+        ],
+        "hi": [
+          "रेखीय निर्भरता E_tot ∝ p से ΔE_tot/E_tot = 25%।"
+        ]
+      }
+    },
+    "physics-experimental-skills_Q176": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Work done W = q ΔV = 6 × 9 = 54 J.",
+        "hi": "किया गया कार्य W = q ΔV = 6 × 9 = 54 J।"
+      },
+      "steps": {
+        "en": [
+          "Work done W = q ΔV = 6 × 9 = 54 J."
+        ],
+        "hi": [
+          "किया गया कार्य W = q ΔV = 6 × 9 = 54 J।"
+        ]
+      }
+    },
+    "physics-experimental-skills_Q177": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "E_tot₂ - E_tot₁ = 1·(4·9 - 2·3) = 30 %.",
+        "hi": "E_tot₂ - E_tot₁ = 30 %।"
+      },
+      "steps": {
+        "en": [
+          "E_tot₂ - E_tot₁ = 1·(4·9 - 2·3) = 30 %."
+        ],
+        "hi": [
+          "E_tot₂ - E_tot₁ = 30 %।"
+        ]
+      }
+    },
+    "physics-experimental-skills_Q178": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "E_tot₂ - E_tot₁ = 1·(6·12 - 3·4) = 60 %.",
+        "hi": "E_tot₂ - E_tot₁ = 60 %।"
+      },
+      "steps": {
+        "en": [
+          "E_tot₂ - E_tot₁ = 1·(6·12 - 3·4) = 60 %."
+        ],
+        "hi": [
+          "E_tot₂ - E_tot₁ = 60 %।"
+        ]
+      }
+    },
+    "physics-experimental-skills_Q179": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Power P = I²R = (7)² × 7 = 343 W.",
+        "hi": "शक्ति P = I²R = (7)² × 7 = 343 W।"
+      },
+      "steps": {
+        "en": [
+          "Power P = I²R = (7)² × 7 = 343 W."
+        ],
+        "hi": [
+          "शक्ति P = I²R = (7)² × 7 = 343 W।"
+        ]
+      }
+    },
+    "physics-experimental-skills_Q180": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "v_snd = 340/1 = 340 m/s.",
+        "hi": "v_snd = 340/1 = 340 m/s।"
+      },
+      "steps": {
+        "en": [
+          "v_snd = 340/1 = 340 m/s."
+        ],
+        "hi": [
+          "v_snd = 340/1 = 340 m/s।"
+        ]
+      }
+    },
+    "physics-experimental-skills_Q181": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "v_snd = 680/2 = 340 m/s.",
+        "hi": "v_snd = 680/2 = 340 m/s।"
+      },
+      "steps": {
+        "en": [
+          "v_snd = 680/2 = 340 m/s."
+        ],
+        "hi": [
+          "v_snd = 680/2 = 340 m/s।"
+        ]
+      }
+    },
+    "physics-experimental-skills_Q182": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Kinetic energy K = (1/2) m v² = 0.5 × 8 × (14)² = 784 J.",
+        "hi": "गतिज ऊर्जा K = (1/2) m v² = 0.5 × 8 × (14)² = 784 J।"
+      },
+      "steps": {
+        "en": [
+          "Kinetic energy K = (1/2) m v² = 0.5 × 8 × (14)² = 784 J."
+        ],
+        "hi": [
+          "गतिज ऊर्जा K = (1/2) m v² = 0.5 × 8 × (14)² = 784 J।"
+        ]
+      }
+    },
+    "physics-experimental-skills_Q183": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "From lam = v_snd·T = 330×1 = 330 m.",
+        "hi": "lam = v_snd·T = 330 m।"
+      },
+      "steps": {
+        "en": [
+          "From lam = v_snd·T = 330×1 = 330 m."
+        ],
+        "hi": [
+          "lam = v_snd·T = 330 m।"
+        ]
+      }
+    },
+    "physics-experimental-skills_Q184": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "From lam = v_snd·T = 330×2 = 660 m.",
+        "hi": "lam = v_snd·T = 660 m।"
+      },
+      "steps": {
+        "en": [
+          "From lam = v_snd·T = 330×2 = 660 m."
+        ],
+        "hi": [
+          "lam = v_snd·T = 660 m।"
+        ]
+      }
+    },
+    "physics-experimental-skills_Q185": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Resultant frequency f = 9 × 7 = 63 Hz.",
+        "hi": "परिणामी आवृत्ति f = 9 × 7 = 63 Hz।"
+      },
+      "steps": {
+        "en": [
+          "Resultant frequency f = 9 × 7 = 63 Hz."
+        ],
+        "hi": [
+          "परिणामी आवृत्ति f = 9 × 7 = 63 Hz।"
+        ]
+      }
+    },
+    "physics-experimental-skills_Q186": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Inverting gives T = lam/v_snd = 350/350 = 1 s.",
+        "hi": "व्युत्क्रम से T = 1 s।"
+      },
+      "steps": {
+        "en": [
+          "Inverting gives T = lam/v_snd = 350/350 = 1 s."
+        ],
+        "hi": [
+          "व्युत्क्रम से T = 1 s।"
+        ]
+      }
+    },
+    "physics-experimental-skills_Q187": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Inverting gives T = lam/v_snd = 700/350 = 2 s.",
+        "hi": "व्युत्क्रम से T = 2 s।"
+      },
+      "steps": {
+        "en": [
+          "Inverting gives T = lam/v_snd = 700/350 = 2 s."
+        ],
+        "hi": [
+          "व्युत्क्रम से T = 2 s।"
+        ]
+      }
+    },
+    "physics-experimental-skills_Q188": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Work done W = q ΔV = 10 × 9 = 90 J.",
+        "hi": "किया गया कार्य W = q ΔV = 10 × 9 = 90 J।"
+      },
+      "steps": {
+        "en": [
+          "Work done W = q ΔV = 10 × 9 = 90 J."
+        ],
+        "hi": [
+          "किया गया कार्य W = q ΔV = 10 × 9 = 90 J।"
+        ]
+      }
+    },
+    "physics-experimental-skills_Q189": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Since v_snd ∝ 1/T, v_snd' = 640/2 = 320 m/s.",
+        "hi": "चूँकि v_snd ∝ 1/T, v_snd' = 640/2 = 320 m/s।"
+      },
+      "steps": {
+        "en": [
+          "Since v_snd ∝ 1/T, v_snd' = 640/2 = 320 m/s."
+        ],
+        "hi": [
+          "चूँकि v_snd ∝ 1/T, v_snd' = 640/2 = 320 m/s।"
+        ]
+      }
+    },
+    "physics-experimental-skills_Q190": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Since v_snd ∝ 1/T, v_snd' = 960/3 = 320 m/s.",
+        "hi": "चूँकि v_snd ∝ 1/T, v_snd' = 960/3 = 320 m/s।"
+      },
+      "steps": {
+        "en": [
+          "Since v_snd ∝ 1/T, v_snd' = 960/3 = 320 m/s."
+        ],
+        "hi": [
+          "चूँकि v_snd ∝ 1/T, v_snd' = 960/3 = 320 m/s।"
+        ]
+      }
+    },
+    "physics-experimental-skills_Q191": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Power P = I²R = (11)² × 7 = 847 W.",
+        "hi": "शक्ति P = I²R = (11)² × 7 = 847 W।"
+      },
+      "steps": {
+        "en": [
+          "Power P = I²R = (11)² × 7 = 847 W."
+        ],
+        "hi": [
+          "शक्ति P = I²R = (11)² × 7 = 847 W।"
+        ]
+      }
+    },
+    "physics-experimental-skills_Q192": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Direct proportionality v_snd ∝ lam gives v_snd' = 2×360 = 720 m/s.",
+        "hi": "समानुपातिता v_snd ∝ lam से v_snd' = 2×360 = 720 m/s।"
+      },
+      "steps": {
+        "en": [
+          "Direct proportionality v_snd ∝ lam gives v_snd' = 2×360 = 720 m/s."
+        ],
+        "hi": [
+          "समानुपातिता v_snd ∝ lam से v_snd' = 2×360 = 720 m/s।"
+        ]
+      }
+    },
+    "physics-experimental-skills_Q193": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Direct proportionality v_snd ∝ lam gives v_snd' = 3×360 = 1080 m/s.",
+        "hi": "समानुपातिता v_snd ∝ lam से v_snd' = 3×360 = 1080 m/s।"
+      },
+      "steps": {
+        "en": [
+          "Direct proportionality v_snd ∝ lam gives v_snd' = 3×360 = 1080 m/s."
+        ],
+        "hi": [
+          "समानुपातिता v_snd ∝ lam से v_snd' = 3×360 = 1080 m/s।"
+        ]
+      }
+    },
+    "physics-experimental-skills_Q194": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Kinetic energy K = (1/2) m v² = 0.5 × 12 × (14)² = 1176 J.",
+        "hi": "गतिज ऊर्जा K = (1/2) m v² = 0.5 × 12 × (14)² = 1176 J।"
+      },
+      "steps": {
+        "en": [
+          "Kinetic energy K = (1/2) m v² = 0.5 × 12 × (14)² = 1176 J."
+        ],
+        "hi": [
+          "गतिज ऊर्जा K = (1/2) m v² = 0.5 × 12 × (14)² = 1176 J।"
+        ]
+      }
+    },
+    "physics-experimental-skills_Q195": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Δv_snd = 1·(680-340)/1 = 340 m/s.",
+        "hi": "Δv_snd = 340 m/s।"
+      },
+      "steps": {
+        "en": [
+          "Δv_snd = 1·(680-340)/1 = 340 m/s."
+        ],
+        "hi": [
+          "Δv_snd = 340 m/s।"
+        ]
+      }
+    },
+    "physics-experimental-skills_Q196": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Δv_snd = 1·(1360-680)/2 = 340 m/s.",
+        "hi": "Δv_snd = 340 m/s।"
+      },
+      "steps": {
+        "en": [
+          "Δv_snd = 1·(1360-680)/2 = 340 m/s."
+        ],
+        "hi": [
+          "Δv_snd = 340 m/s।"
+        ]
+      }
+    },
+    "physics-experimental-skills_Q197": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Resultant frequency f = 13 × 7 = 91 Hz.",
+        "hi": "परिणामी आवृत्ति f = 13 × 7 = 91 Hz।"
+      },
+      "steps": {
+        "en": [
+          "Resultant frequency f = 13 × 7 = 91 Hz."
+        ],
+        "hi": [
+          "परिणामी आवृत्ति f = 13 × 7 = 91 Hz।"
+        ]
+      }
+    },
+    "physics-experimental-skills_Q198": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Using λ = 2·dL·2 = 2×15×1 = 30 cm.",
+        "hi": "सूत्र λ = 2·dL·2 से λ = 2×15×1 = 30 cm।"
+      },
+      "steps": {
+        "en": [
+          "Using λ = 2·dL·2 = 2×15×1 = 30 cm."
+        ],
+        "hi": [
+          "सूत्र λ = 2·dL·2 से λ = 2×15×1 = 30 cm।"
+        ]
+      }
+    },
+    "physics-experimental-skills_Q199": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Using λ = 2·dL·2 = 2×16×1 = 32 cm.",
+        "hi": "सूत्र λ = 2·dL·2 से λ = 2×16×1 = 32 cm।"
+      },
+      "steps": {
+        "en": [
+          "Using λ = 2·dL·2 = 2×16×1 = 32 cm."
+        ],
+        "hi": [
+          "सूत्र λ = 2·dL·2 से λ = 2×16×1 = 32 cm।"
+        ]
+      }
+    },
+    "physics-experimental-skills_Q200": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Work done W = q ΔV = 14 × 9 = 126 J.",
+        "hi": "किया गया कार्य W = q ΔV = 14 × 9 = 126 J।"
+      },
+      "steps": {
+        "en": [
+          "Work done W = q ΔV = 14 × 9 = 126 J."
+        ],
+        "hi": [
+          "किया गया कार्य W = q ΔV = 14 × 9 = 126 J।"
+        ]
+      }
+    },
+    "physics-experimental-skills_Q201": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Rearranging gives dL = λ/(2·2) = 36/(2×1) = 18 cm.",
+        "hi": "पुनर्व्यवस्थित करने पर dL = λ/(2·2) = 36/(2×1) = 18 cm।"
+      },
+      "steps": {
+        "en": [
+          "Rearranging gives dL = λ/(2·2) = 36/(2×1) = 18 cm."
+        ],
+        "hi": [
+          "पुनर्व्यवस्थित करने पर dL = λ/(2·2) = 36/(2×1) = 18 cm।"
+        ]
+      }
+    },
+    "physics-experimental-skills_Q202": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Rearranging gives dL = λ/(2·2) = 38/(2×1) = 19 cm.",
+        "hi": "पुनर्व्यवस्थित करने पर dL = λ/(2·2) = 38/(2×1) = 19 cm।"
+      },
+      "steps": {
+        "en": [
+          "Rearranging gives dL = λ/(2·2) = 38/(2×1) = 19 cm."
+        ],
+        "hi": [
+          "पुनर्व्यवस्थित करने पर dL = λ/(2·2) = 38/(2×1) = 19 cm।"
+        ]
+      }
+    },
+    "physics-experimental-skills_Q203": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Power P = I²R = (15)² × 7 = 1575 W.",
+        "hi": "शक्ति P = I²R = (15)² × 7 = 1575 W।"
+      },
+      "steps": {
+        "en": [
+          "Power P = I²R = (15)² × 7 = 1575 W."
+        ],
+        "hi": [
+          "शक्ति P = I²R = (15)² × 7 = 1575 W।"
+        ]
+      }
+    },
+    "physics-experimental-skills_Q204": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Solving 2 = λ/(2·dL) = 42/(2×21) = 1 .",
+        "hi": "हल करने पर 2 = λ/(2·dL) = 42/(2×21) = 1 ।"
+      },
+      "steps": {
+        "en": [
+          "Solving 2 = λ/(2·dL) = 42/(2×21) = 1 ."
+        ],
+        "hi": [
+          "हल करने पर 2 = λ/(2·dL) = 42/(2×21) = 1 ।"
+        ]
+      }
+    },
+    "physics-experimental-skills_Q205": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Solving 2 = λ/(2·dL) = 44/(2×22) = 1 .",
+        "hi": "हल करने पर 2 = λ/(2·dL) = 44/(2×22) = 1 ।"
+      },
+      "steps": {
+        "en": [
+          "Solving 2 = λ/(2·dL) = 44/(2×22) = 1 ."
+        ],
+        "hi": [
+          "हल करने पर 2 = λ/(2·dL) = 44/(2×22) = 1 ।"
+        ]
+      }
+    },
+    "physics-experimental-skills_Q206": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Kinetic energy K = (1/2) m v² = 0.5 × 16 × (14)² = 1568 J.",
+        "hi": "गतिज ऊर्जा K = (1/2) m v² = 0.5 × 16 × (14)² = 1568 J।"
+      },
+      "steps": {
+        "en": [
+          "Kinetic energy K = (1/2) m v² = 0.5 × 16 × (14)² = 1568 J."
+        ],
+        "hi": [
+          "गतिज ऊर्जा K = (1/2) m v² = 0.5 × 16 × (14)² = 1568 J।"
+        ]
+      }
+    },
+    "physics-experimental-skills_Q207": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Δλ = 2·(26 - 24)·1 = 4 cm.",
+        "hi": "Δλ = 2·(26 - 24)·1 = 4 cm।"
+      },
+      "steps": {
+        "en": [
+          "Δλ = 2·(26 - 24)·1 = 4 cm."
+        ],
+        "hi": [
+          "Δλ = 2·(26 - 24)·1 = 4 cm।"
+        ]
+      }
+    },
+    "physics-experimental-skills_Q208": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Δλ = 2·(27 - 25)·1 = 4 cm.",
+        "hi": "Δλ = 2·(27 - 25)·1 = 4 cm।"
+      },
+      "steps": {
+        "en": [
+          "Δλ = 2·(27 - 25)·1 = 4 cm."
+        ],
+        "hi": [
+          "Δλ = 2·(27 - 25)·1 = 4 cm।"
+        ]
+      }
+    },
+    "physics-experimental-skills_Q209": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Resultant frequency f = 17 × 7 = 119 Hz.",
+        "hi": "परिणामी आवृत्ति f = 17 × 7 = 119 Hz।"
+      },
+      "steps": {
+        "en": [
+          "Resultant frequency f = 17 × 7 = 119 Hz."
+        ],
+        "hi": [
+          "परिणामी आवृत्ति f = 17 × 7 = 119 Hz।"
+        ]
+      }
+    },
+    "physics-experimental-skills_Q210": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Sum λ_total = 2·(27 + 28)·1 = 110 cm.",
+        "hi": "कुल λ_total = 2·(27 + 28)·1 = 110 cm।"
+      },
+      "steps": {
+        "en": [
+          "Sum λ_total = 2·(27 + 28)·1 = 110 cm."
+        ],
+        "hi": [
+          "कुल λ_total = 2·(27 + 28)·1 = 110 cm।"
+        ]
+      }
+    },
+    "physics-experimental-skills_Q211": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Sum λ_total = 2·(28 + 29)·1 = 114 cm.",
+        "hi": "कुल λ_total = 2·(28 + 29)·1 = 114 cm।"
+      },
+      "steps": {
+        "en": [
+          "Sum λ_total = 2·(28 + 29)·1 = 114 cm."
+        ],
+        "hi": [
+          "कुल λ_total = 2·(28 + 29)·1 = 114 cm।"
+        ]
+      }
+    },
+    "physics-experimental-skills_Q212": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Work done W = q ΔV = 18 × 9 = 162 J.",
+        "hi": "किया गया कार्य W = q ΔV = 18 × 9 = 162 J।"
+      },
+      "steps": {
+        "en": [
+          "Work done W = q ΔV = 18 × 9 = 162 J."
+        ],
+        "hi": [
+          "किया गया कार्य W = q ΔV = 18 × 9 = 162 J।"
+        ]
+      }
+    },
+    "physics-experimental-skills_Q213": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Ratio λ'/λ = 2 × 3 = 6.",
+        "hi": "अनुपात λ'/λ = 2 × 3 = 6।"
+      },
+      "steps": {
+        "en": [
+          "Ratio λ'/λ = 2 × 3 = 6."
+        ],
+        "hi": [
+          "अनुपात λ'/λ = 2 × 3 = 6।"
+        ]
+      }
+    },
+    "physics-experimental-skills_Q214": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Ratio λ'/λ = 3 × 4 = 12.",
+        "hi": "अनुपात λ'/λ = 3 × 4 = 12।"
+      },
+      "steps": {
+        "en": [
+          "Ratio λ'/λ = 3 × 4 = 12."
+        ],
+        "hi": [
+          "अनुपात λ'/λ = 3 × 4 = 12।"
+        ]
+      }
+    },
+    "physics-experimental-skills_Q215": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Power P = I²R = (2)² × 8 = 32 W.",
+        "hi": "शक्ति P = I²R = (2)² × 8 = 32 W।"
+      },
+      "steps": {
+        "en": [
+          "Power P = I²R = (2)² × 8 = 32 W."
+        ],
+        "hi": [
+          "शक्ति P = I²R = (2)² × 8 = 32 W।"
+        ]
+      }
+    },
+    "physics-experimental-skills_Q216": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Linear dependence λ ∝ dL gives Δλ/λ = 15%.",
+        "hi": "रेखीय निर्भरता λ ∝ dL से Δλ/λ = 15%।"
+      },
+      "steps": {
+        "en": [
+          "Linear dependence λ ∝ dL gives Δλ/λ = 15%."
+        ],
+        "hi": [
+          "रेखीय निर्भरता λ ∝ dL से Δλ/λ = 15%।"
+        ]
+      }
+    },
+    "physics-experimental-skills_Q217": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Linear dependence λ ∝ dL gives Δλ/λ = 25%.",
+        "hi": "रेखीय निर्भरता λ ∝ dL से Δλ/λ = 25%।"
+      },
+      "steps": {
+        "en": [
+          "Linear dependence λ ∝ dL gives Δλ/λ = 25%."
+        ],
+        "hi": [
+          "रेखीय निर्भरता λ ∝ dL से Δλ/λ = 25%।"
+        ]
+      }
+    },
+    "physics-experimental-skills_Q218": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Kinetic energy K = (1/2) m v² = 0.5 × 3 × (16)² = 384 J.",
+        "hi": "गतिज ऊर्जा K = (1/2) m v² = 0.5 × 3 × (16)² = 384 J।"
+      },
+      "steps": {
+        "en": [
+          "Kinetic energy K = (1/2) m v² = 0.5 × 3 × (16)² = 384 J."
+        ],
+        "hi": [
+          "गतिज ऊर्जा K = (1/2) m v² = 0.5 × 3 × (16)² = 384 J।"
+        ]
+      }
+    },
+    "physics-experimental-skills_Q219": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "λ₂ - λ₁ = 2·(30·3 - 15·1) = 150 cm.",
+        "hi": "λ₂ - λ₁ = 150 cm।"
+      },
+      "steps": {
+        "en": [
+          "λ₂ - λ₁ = 2·(30·3 - 15·1) = 150 cm."
+        ],
+        "hi": [
+          "λ₂ - λ₁ = 150 cm।"
+        ]
+      }
+    },
+    "physics-experimental-skills_Q220": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "λ₂ - λ₁ = 2·(32·3 - 16·1) = 160 cm.",
+        "hi": "λ₂ - λ₁ = 160 cm।"
+      },
+      "steps": {
+        "en": [
+          "λ₂ - λ₁ = 2·(32·3 - 16·1) = 160 cm."
+        ],
+        "hi": [
+          "λ₂ - λ₁ = 160 cm।"
+        ]
+      }
+    },
+    "physics-experimental-skills_Q221": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Resultant frequency f = 4 × 8 = 32 Hz.",
+        "hi": "परिणामी आवृत्ति f = 4 × 8 = 32 Hz।"
+      },
+      "steps": {
+        "en": [
+          "Resultant frequency f = 4 × 8 = 32 Hz."
+        ],
+        "hi": [
+          "परिणामी आवृत्ति f = 4 × 8 = 32 Hz।"
+        ]
+      }
+    },
+    "physics-experimental-skills_Q222": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Using h_sag = 1·n_rot·p_sph = 1×2×1 = 2 mm.",
+        "hi": "सूत्र h_sag = 1·n_rot·p_sph से h_sag = 1×2×1 = 2 mm।"
+      },
+      "steps": {
+        "en": [
+          "Using h_sag = 1·n_rot·p_sph = 1×2×1 = 2 mm."
+        ],
+        "hi": [
+          "सूत्र h_sag = 1·n_rot·p_sph से h_sag = 1×2×1 = 2 mm।"
+        ]
+      }
+    },
+    "physics-experimental-skills_Q223": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Using h_sag = 1·n_rot·p_sph = 1×3×1 = 3 mm.",
+        "hi": "सूत्र h_sag = 1·n_rot·p_sph से h_sag = 1×3×1 = 3 mm।"
+      },
+      "steps": {
+        "en": [
+          "Using h_sag = 1·n_rot·p_sph = 1×3×1 = 3 mm."
+        ],
+        "hi": [
+          "सूत्र h_sag = 1·n_rot·p_sph से h_sag = 1×3×1 = 3 mm।"
+        ]
+      }
+    },
+    "physics-experimental-skills_Q224": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Work done W = q ΔV = 5 × 10 = 50 J.",
+        "hi": "किया गया कार्य W = q ΔV = 5 × 10 = 50 J।"
+      },
+      "steps": {
+        "en": [
+          "Work done W = q ΔV = 5 × 10 = 50 J."
+        ],
+        "hi": [
+          "किया गया कार्य W = q ΔV = 5 × 10 = 50 J।"
+        ]
+      }
+    },
+    "physics-experimental-skills_Q225": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Rearranging gives n_rot = h_sag/(1·p_sph) = 5/(1×1) = 5 rev.",
+        "hi": "पुनर्व्यवस्थित करने पर n_rot = h_sag/(1·p_sph) = 5/(1×1) = 5 rev।"
+      },
+      "steps": {
+        "en": [
+          "Rearranging gives n_rot = h_sag/(1·p_sph) = 5/(1×1) = 5 rev."
+        ],
+        "hi": [
+          "पुनर्व्यवस्थित करने पर n_rot = h_sag/(1·p_sph) = 5/(1×1) = 5 rev।"
+        ]
+      }
+    },
+    "physics-experimental-skills_Q226": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Rearranging gives n_rot = h_sag/(1·p_sph) = 6/(1×1) = 6 rev.",
+        "hi": "पुनर्व्यवस्थित करने पर n_rot = h_sag/(1·p_sph) = 6/(1×1) = 6 rev।"
+      },
+      "steps": {
+        "en": [
+          "Rearranging gives n_rot = h_sag/(1·p_sph) = 6/(1×1) = 6 rev."
+        ],
+        "hi": [
+          "पुनर्व्यवस्थित करने पर n_rot = h_sag/(1·p_sph) = 6/(1×1) = 6 rev।"
+        ]
+      }
+    },
+    "physics-experimental-skills_Q227": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Power P = I²R = (6)² × 8 = 288 W.",
+        "hi": "शक्ति P = I²R = (6)² × 8 = 288 W।"
+      },
+      "steps": {
+        "en": [
+          "Power P = I²R = (6)² × 8 = 288 W."
+        ],
+        "hi": [
+          "शक्ति P = I²R = (6)² × 8 = 288 W।"
+        ]
+      }
+    },
+    "physics-experimental-skills_Q228": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Solving p_sph = h_sag/(1·n_rot) = 6/(1×3) = 2 mm/rev.",
+        "hi": "हल करने पर p_sph = h_sag/(1·n_rot) = 6/(1×3) = 2 mm/rev।"
+      },
+      "steps": {
+        "en": [
+          "Solving p_sph = h_sag/(1·n_rot) = 6/(1×3) = 2 mm/rev."
+        ],
+        "hi": [
+          "हल करने पर p_sph = h_sag/(1·n_rot) = 6/(1×3) = 2 mm/rev।"
+        ]
+      }
+    },
+    "physics-experimental-skills_Q229": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Solving p_sph = h_sag/(1·n_rot) = 8/(1×4) = 2 mm/rev.",
+        "hi": "हल करने पर p_sph = h_sag/(1·n_rot) = 8/(1×4) = 2 mm/rev।"
+      },
+      "steps": {
+        "en": [
+          "Solving p_sph = h_sag/(1·n_rot) = 8/(1×4) = 2 mm/rev."
+        ],
+        "hi": [
+          "हल करने पर p_sph = h_sag/(1·n_rot) = 8/(1×4) = 2 mm/rev।"
+        ]
+      }
+    },
+    "physics-experimental-skills_Q230": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Kinetic energy K = (1/2) m v² = 0.5 × 7 × (16)² = 896 J.",
+        "hi": "गतिज ऊर्जा K = (1/2) m v² = 0.5 × 7 × (16)² = 896 J।"
+      },
+      "steps": {
+        "en": [
+          "Kinetic energy K = (1/2) m v² = 0.5 × 7 × (16)² = 896 J."
+        ],
+        "hi": [
+          "गतिज ऊर्जा K = (1/2) m v² = 0.5 × 7 × (16)² = 896 J।"
+        ]
+      }
+    },
+    "physics-experimental-skills_Q231": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Δh_sag = 1·(8 - 6)·2 = 4 mm.",
+        "hi": "Δh_sag = 1·(8 - 6)·2 = 4 mm।"
+      },
+      "steps": {
+        "en": [
+          "Δh_sag = 1·(8 - 6)·2 = 4 mm."
+        ],
+        "hi": [
+          "Δh_sag = 1·(8 - 6)·2 = 4 mm।"
+        ]
+      }
+    },
+    "physics-experimental-skills_Q232": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Δh_sag = 1·(9 - 7)·1 = 2 mm.",
+        "hi": "Δh_sag = 1·(9 - 7)·1 = 2 mm।"
+      },
+      "steps": {
+        "en": [
+          "Δh_sag = 1·(9 - 7)·1 = 2 mm."
+        ],
+        "hi": [
+          "Δh_sag = 1·(9 - 7)·1 = 2 mm।"
+        ]
+      }
+    },
+    "physics-experimental-skills_Q233": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Resultant frequency f = 8 × 8 = 64 Hz.",
+        "hi": "परिणामी आवृत्ति f = 8 × 8 = 64 Hz।"
+      },
+      "steps": {
+        "en": [
+          "Resultant frequency f = 8 × 8 = 64 Hz."
+        ],
+        "hi": [
+          "परिणामी आवृत्ति f = 8 × 8 = 64 Hz।"
+        ]
+      }
+    },
+    "physics-experimental-skills_Q234": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Sum h_sag_total = 1·(9 + 10)·1 = 19 mm.",
+        "hi": "कुल h_sag_total = 1·(9 + 10)·1 = 19 mm।"
+      },
+      "steps": {
+        "en": [
+          "Sum h_sag_total = 1·(9 + 10)·1 = 19 mm."
+        ],
+        "hi": [
+          "कुल h_sag_total = 1·(9 + 10)·1 = 19 mm।"
+        ]
+      }
+    },
+    "physics-experimental-skills_Q235": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Sum h_sag_total = 1·(7 + 8)·2 = 30 mm.",
+        "hi": "कुल h_sag_total = 1·(7 + 8)·2 = 30 mm।"
+      },
+      "steps": {
+        "en": [
+          "Sum h_sag_total = 1·(7 + 8)·2 = 30 mm."
+        ],
+        "hi": [
+          "कुल h_sag_total = 1·(7 + 8)·2 = 30 mm।"
+        ]
+      }
+    },
+    "physics-experimental-skills_Q236": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Work done W = q ΔV = 9 × 10 = 90 J.",
+        "hi": "किया गया कार्य W = q ΔV = 9 × 10 = 90 J।"
+      },
+      "steps": {
+        "en": [
+          "Work done W = q ΔV = 9 × 10 = 90 J."
+        ],
+        "hi": [
+          "किया गया कार्य W = q ΔV = 9 × 10 = 90 J।"
+        ]
+      }
+    },
+    "physics-experimental-skills_Q237": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Ratio h_sag'/h_sag = 2 × 3 = 6.",
+        "hi": "अनुपात h_sag'/h_sag = 2 × 3 = 6।"
+      },
+      "steps": {
+        "en": [
+          "Ratio h_sag'/h_sag = 2 × 3 = 6."
+        ],
+        "hi": [
+          "अनुपात h_sag'/h_sag = 2 × 3 = 6।"
+        ]
+      }
+    },
+    "physics-experimental-skills_Q238": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Ratio h_sag'/h_sag = 3 × 4 = 12.",
+        "hi": "अनुपात h_sag'/h_sag = 3 × 4 = 12।"
+      },
+      "steps": {
+        "en": [
+          "Ratio h_sag'/h_sag = 3 × 4 = 12."
+        ],
+        "hi": [
+          "अनुपात h_sag'/h_sag = 3 × 4 = 12।"
+        ]
+      }
+    },
+    "physics-experimental-skills_Q239": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Power P = I²R = (10)² × 8 = 800 W.",
+        "hi": "शक्ति P = I²R = (10)² × 8 = 800 W।"
+      },
+      "steps": {
+        "en": [
+          "Power P = I²R = (10)² × 8 = 800 W."
+        ],
+        "hi": [
+          "शक्ति P = I²R = (10)² × 8 = 800 W।"
+        ]
+      }
+    },
+    "physics-experimental-skills_Q240": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Linear dependence h_sag ∝ n_rot gives Δh_sag/h_sag = 15%.",
+        "hi": "रेखीय निर्भरता h_sag ∝ n_rot से Δh_sag/h_sag = 15%।"
+      },
+      "steps": {
+        "en": [
+          "Linear dependence h_sag ∝ n_rot gives Δh_sag/h_sag = 15%."
+        ],
+        "hi": [
+          "रेखीय निर्भरता h_sag ∝ n_rot से Δh_sag/h_sag = 15%।"
+        ]
+      }
+    },
+    "physics-experimental-skills_Q241": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Linear dependence h_sag ∝ n_rot gives Δh_sag/h_sag = 25%.",
+        "hi": "रेखीय निर्भरता h_sag ∝ n_rot से Δh_sag/h_sag = 25%।"
+      },
+      "steps": {
+        "en": [
+          "Linear dependence h_sag ∝ n_rot gives Δh_sag/h_sag = 25%."
+        ],
+        "hi": [
+          "रेखीय निर्भरता h_sag ∝ n_rot से Δh_sag/h_sag = 25%।"
+        ]
+      }
+    },
+    "physics-experimental-skills_Q242": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Kinetic energy K = (1/2) m v² = 0.5 × 11 × (16)² = 1408 J.",
+        "hi": "गतिज ऊर्जा K = (1/2) m v² = 0.5 × 11 × (16)² = 1408 J।"
+      },
+      "steps": {
+        "en": [
+          "Kinetic energy K = (1/2) m v² = 0.5 × 11 × (16)² = 1408 J."
+        ],
+        "hi": [
+          "गतिज ऊर्जा K = (1/2) m v² = 0.5 × 11 × (16)² = 1408 J।"
+        ]
+      }
+    },
+    "physics-experimental-skills_Q243": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "h_sag₂ - h_sag₁ = 1·(4·3 - 2·1) = 10 mm.",
+        "hi": "h_sag₂ - h_sag₁ = 10 mm।"
+      },
+      "steps": {
+        "en": [
+          "h_sag₂ - h_sag₁ = 1·(4·3 - 2·1) = 10 mm."
+        ],
+        "hi": [
+          "h_sag₂ - h_sag₁ = 10 mm।"
+        ]
+      }
+    },
+    "physics-experimental-skills_Q244": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "h_sag₂ - h_sag₁ = 1·(6·3 - 3·1) = 15 mm.",
+        "hi": "h_sag₂ - h_sag₁ = 15 mm।"
+      },
+      "steps": {
+        "en": [
+          "h_sag₂ - h_sag₁ = 1·(6·3 - 3·1) = 15 mm."
+        ],
+        "hi": [
+          "h_sag₂ - h_sag₁ = 15 mm।"
+        ]
+      }
+    },
+    "physics-experimental-skills_Q245": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Resultant frequency f = 12 × 8 = 96 Hz.",
+        "hi": "परिणामी आवृत्ति f = 12 × 8 = 96 Hz।"
+      },
+      "steps": {
+        "en": [
+          "Resultant frequency f = 12 × 8 = 96 Hz."
+        ],
+        "hi": [
+          "परिणामी आवृत्ति f = 12 × 8 = 96 Hz।"
+        ]
+      }
+    },
+    "physics-experimental-skills_Q246": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Using W_eq = 1·m_cal·s_sp = 1×50×1 = 50 g.",
+        "hi": "सूत्र W_eq = 1·m_cal·s_sp से W_eq = 1×50×1 = 50 g।"
+      },
+      "steps": {
+        "en": [
+          "Using W_eq = 1·m_cal·s_sp = 1×50×1 = 50 g."
+        ],
+        "hi": [
+          "सूत्र W_eq = 1·m_cal·s_sp से W_eq = 1×50×1 = 50 g।"
+        ]
+      }
+    },
+    "physics-experimental-skills_Q247": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Using W_eq = 1·m_cal·s_sp = 1×60×1 = 60 g.",
+        "hi": "सूत्र W_eq = 1·m_cal·s_sp से W_eq = 1×60×1 = 60 g।"
+      },
+      "steps": {
+        "en": [
+          "Using W_eq = 1·m_cal·s_sp = 1×60×1 = 60 g."
+        ],
+        "hi": [
+          "सूत्र W_eq = 1·m_cal·s_sp से W_eq = 1×60×1 = 60 g।"
+        ]
+      }
+    },
+    "physics-experimental-skills_Q248": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Work done W = q ΔV = 13 × 10 = 130 J.",
+        "hi": "किया गया कार्य W = q ΔV = 13 × 10 = 130 J।"
+      },
+      "steps": {
+        "en": [
+          "Work done W = q ΔV = 13 × 10 = 130 J."
+        ],
+        "hi": [
+          "किया गया कार्य W = q ΔV = 13 × 10 = 130 J।"
+        ]
+      }
+    },
+    "physics-experimental-skills_Q249": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Rearranging gives m_cal = W_eq/(1·s_sp) = 80/(1×1) = 80 g.",
+        "hi": "पुनर्व्यवस्थित करने पर m_cal = W_eq/(1·s_sp) = 80/(1×1) = 80 g।"
+      },
+      "steps": {
+        "en": [
+          "Rearranging gives m_cal = W_eq/(1·s_sp) = 80/(1×1) = 80 g."
+        ],
+        "hi": [
+          "पुनर्व्यवस्थित करने पर m_cal = W_eq/(1·s_sp) = 80/(1×1) = 80 g।"
+        ]
+      }
+    },
+    "physics-experimental-skills_Q250": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Rearranging gives m_cal = W_eq/(1·s_sp) = 90/(1×1) = 90 g.",
+        "hi": "पुनर्व्यवस्थित करने पर m_cal = W_eq/(1·s_sp) = 90/(1×1) = 90 g।"
+      },
+      "steps": {
+        "en": [
+          "Rearranging gives m_cal = W_eq/(1·s_sp) = 90/(1×1) = 90 g."
+        ],
+        "hi": [
+          "पुनर्व्यवस्थित करने पर m_cal = W_eq/(1·s_sp) = 90/(1×1) = 90 g।"
+        ]
+      }
+    },
+    "physics-experimental-skills_Q251": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Power P = I²R = (14)² × 8 = 1568 W.",
+        "hi": "शक्ति P = I²R = (14)² × 8 = 1568 W।"
+      },
+      "steps": {
+        "en": [
+          "Power P = I²R = (14)² × 8 = 1568 W."
+        ],
+        "hi": [
+          "शक्ति P = I²R = (14)² × 8 = 1568 W।"
+        ]
+      }
+    },
+    "physics-experimental-skills_Q252": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Solving s_sp = W_eq/(1·m_cal) = 120/(1×60) = 2 .",
+        "hi": "हल करने पर s_sp = W_eq/(1·m_cal) = 120/(1×60) = 2 ।"
+      },
+      "steps": {
+        "en": [
+          "Solving s_sp = W_eq/(1·m_cal) = 120/(1×60) = 2 ."
+        ],
+        "hi": [
+          "हल करने पर s_sp = W_eq/(1·m_cal) = 120/(1×60) = 2 ।"
+        ]
+      }
+    },
+    "physics-experimental-skills_Q253": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Solving s_sp = W_eq/(1·m_cal) = 140/(1×70) = 2 .",
+        "hi": "हल करने पर s_sp = W_eq/(1·m_cal) = 140/(1×70) = 2 ।"
+      },
+      "steps": {
+        "en": [
+          "Solving s_sp = W_eq/(1·m_cal) = 140/(1×70) = 2 ."
+        ],
+        "hi": [
+          "हल करने पर s_sp = W_eq/(1·m_cal) = 140/(1×70) = 2 ।"
+        ]
+      }
+    },
+    "physics-experimental-skills_Q254": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Kinetic energy K = (1/2) m v² = 0.5 × 15 × (16)² = 1920 J.",
+        "hi": "गतिज ऊर्जा K = (1/2) m v² = 0.5 × 15 × (16)² = 1920 J।"
+      },
+      "steps": {
+        "en": [
+          "Kinetic energy K = (1/2) m v² = 0.5 × 15 × (16)² = 1920 J."
+        ],
+        "hi": [
+          "गतिज ऊर्जा K = (1/2) m v² = 0.5 × 15 × (16)² = 1920 J।"
+        ]
+      }
+    },
+    "physics-experimental-skills_Q255": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "ΔW_eq = 1·(92 - 90)·2 = 4 g.",
+        "hi": "ΔW_eq = 1·(92 - 90)·2 = 4 g।"
+      },
+      "steps": {
+        "en": [
+          "ΔW_eq = 1·(92 - 90)·2 = 4 g."
+        ],
+        "hi": [
+          "ΔW_eq = 1·(92 - 90)·2 = 4 g।"
+        ]
+      }
+    },
+    "physics-experimental-skills_Q256": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "ΔW_eq = 1·(102 - 100)·1 = 2 g.",
+        "hi": "ΔW_eq = 1·(102 - 100)·1 = 2 g।"
+      },
+      "steps": {
+        "en": [
+          "ΔW_eq = 1·(102 - 100)·1 = 2 g."
+        ],
+        "hi": [
+          "ΔW_eq = 1·(102 - 100)·1 = 2 g।"
+        ]
+      }
+    },
+    "physics-experimental-skills_Q257": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Resultant frequency f = 16 × 8 = 128 Hz.",
+        "hi": "परिणामी आवृत्ति f = 16 × 8 = 128 Hz।"
+      },
+      "steps": {
+        "en": [
+          "Resultant frequency f = 16 × 8 = 128 Hz."
+        ],
+        "hi": [
+          "परिणामी आवृत्ति f = 16 × 8 = 128 Hz।"
+        ]
+      }
+    },
+    "physics-experimental-skills_Q258": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Sum W_eq_total = 1·(120 + 121)·1 = 241 g.",
+        "hi": "कुल W_eq_total = 1·(120 + 121)·1 = 241 g।"
+      },
+      "steps": {
+        "en": [
+          "Sum W_eq_total = 1·(120 + 121)·1 = 241 g."
+        ],
+        "hi": [
+          "कुल W_eq_total = 1·(120 + 121)·1 = 241 g।"
+        ]
+      }
+    },
+    "physics-experimental-skills_Q259": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Sum W_eq_total = 1·(130 + 131)·1 = 261 g.",
+        "hi": "कुल W_eq_total = 1·(130 + 131)·1 = 261 g।"
+      },
+      "steps": {
+        "en": [
+          "Sum W_eq_total = 1·(130 + 131)·1 = 261 g."
+        ],
+        "hi": [
+          "कुल W_eq_total = 1·(130 + 131)·1 = 261 g।"
+        ]
+      }
+    },
+    "physics-experimental-skills_Q260": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Work done W = q ΔV = 17 × 10 = 170 J.",
+        "hi": "किया गया कार्य W = q ΔV = 17 × 10 = 170 J।"
+      },
+      "steps": {
+        "en": [
+          "Work done W = q ΔV = 17 × 10 = 170 J."
+        ],
+        "hi": [
+          "किया गया कार्य W = q ΔV = 17 × 10 = 170 J।"
+        ]
+      }
+    },
+    "physics-experimental-skills_Q261": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Ratio W_eq'/W_eq = 2 × 3 = 6.",
+        "hi": "अनुपात W_eq'/W_eq = 2 × 3 = 6।"
+      },
+      "steps": {
+        "en": [
+          "Ratio W_eq'/W_eq = 2 × 3 = 6."
+        ],
+        "hi": [
+          "अनुपात W_eq'/W_eq = 2 × 3 = 6।"
+        ]
+      }
+    },
+    "physics-experimental-skills_Q262": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Ratio W_eq'/W_eq = 3 × 4 = 12.",
+        "hi": "अनुपात W_eq'/W_eq = 3 × 4 = 12।"
+      },
+      "steps": {
+        "en": [
+          "Ratio W_eq'/W_eq = 3 × 4 = 12."
+        ],
+        "hi": [
+          "अनुपात W_eq'/W_eq = 3 × 4 = 12।"
+        ]
+      }
+    },
+    "physics-experimental-skills_Q263": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Power P = I²R = (18)² × 8 = 2592 W.",
+        "hi": "शक्ति P = I²R = (18)² × 8 = 2592 W।"
+      },
+      "steps": {
+        "en": [
+          "Power P = I²R = (18)² × 8 = 2592 W."
+        ],
+        "hi": [
+          "शक्ति P = I²R = (18)² × 8 = 2592 W।"
+        ]
+      }
+    },
+    "physics-experimental-skills_Q264": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Linear dependence W_eq ∝ m_cal gives ΔW_eq/W_eq = 15%.",
+        "hi": "रेखीय निर्भरता W_eq ∝ m_cal से ΔW_eq/W_eq = 15%।"
+      },
+      "steps": {
+        "en": [
+          "Linear dependence W_eq ∝ m_cal gives ΔW_eq/W_eq = 15%."
+        ],
+        "hi": [
+          "रेखीय निर्भरता W_eq ∝ m_cal से ΔW_eq/W_eq = 15%।"
+        ]
+      }
+    },
+    "physics-experimental-skills_Q265": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Linear dependence W_eq ∝ m_cal gives ΔW_eq/W_eq = 25%.",
+        "hi": "रेखीय निर्भरता W_eq ∝ m_cal से ΔW_eq/W_eq = 25%।"
+      },
+      "steps": {
+        "en": [
+          "Linear dependence W_eq ∝ m_cal gives ΔW_eq/W_eq = 25%."
+        ],
+        "hi": [
+          "रेखीय निर्भरता W_eq ∝ m_cal से ΔW_eq/W_eq = 25%।"
+        ]
+      }
+    },
+    "physics-experimental-skills_Q266": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Kinetic energy K = (1/2) m v² = 0.5 × 2 × (18)² = 324 J.",
+        "hi": "गतिज ऊर्जा K = (1/2) m v² = 0.5 × 2 × (18)² = 324 J।"
+      },
+      "steps": {
+        "en": [
+          "Kinetic energy K = (1/2) m v² = 0.5 × 2 × (18)² = 324 J."
+        ],
+        "hi": [
+          "गतिज ऊर्जा K = (1/2) m v² = 0.5 × 2 × (18)² = 324 J।"
+        ]
+      }
+    },
+    "physics-experimental-skills_Q267": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "W_eq₂ - W_eq₁ = 1·(100·3 - 50·1) = 250 g.",
+        "hi": "W_eq₂ - W_eq₁ = 250 g।"
+      },
+      "steps": {
+        "en": [
+          "W_eq₂ - W_eq₁ = 1·(100·3 - 50·1) = 250 g."
+        ],
+        "hi": [
+          "W_eq₂ - W_eq₁ = 250 g।"
+        ]
+      }
+    },
+    "physics-experimental-skills_Q268": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "W_eq₂ - W_eq₁ = 1·(120·3 - 60·1) = 300 g.",
+        "hi": "W_eq₂ - W_eq₁ = 300 g।"
+      },
+      "steps": {
+        "en": [
+          "W_eq₂ - W_eq₁ = 1·(120·3 - 60·1) = 300 g."
+        ],
+        "hi": [
+          "W_eq₂ - W_eq₁ = 300 g।"
+        ]
+      }
+    },
+    "physics-experimental-skills_Q269": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Resultant frequency f = 3 × 9 = 27 Hz.",
+        "hi": "परिणामी आवृत्ति f = 3 × 9 = 27 Hz।"
+      },
+      "steps": {
+        "en": [
+          "Resultant frequency f = 3 × 9 = 27 Hz."
+        ],
+        "hi": [
+          "परिणामी आवृत्ति f = 3 × 9 = 27 Hz।"
+        ]
+      }
+    },
+    "physics-experimental-skills_Q270": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "eta_visc = 20/2 = 10 mPa·s.",
+        "hi": "eta_visc = 20/2 = 10 mPa·s।"
+      },
+      "steps": {
+        "en": [
+          "eta_visc = 20/2 = 10 mPa·s."
+        ],
+        "hi": [
+          "eta_visc = 20/2 = 10 mPa·s।"
+        ]
+      }
+    },
+    "physics-experimental-skills_Q271": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "eta_visc = 30/3 = 10 mPa·s.",
+        "hi": "eta_visc = 30/3 = 10 mPa·s।"
+      },
+      "steps": {
+        "en": [
+          "eta_visc = 30/3 = 10 mPa·s."
+        ],
+        "hi": [
+          "eta_visc = 30/3 = 10 mPa·s।"
+        ]
+      }
+    },
+    "physics-experimental-skills_Q272": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Work done W = q ΔV = 4 × 11 = 44 J.",
+        "hi": "किया गया कार्य W = q ΔV = 4 × 11 = 44 J।"
+      },
+      "steps": {
+        "en": [
+          "Work done W = q ΔV = 4 × 11 = 44 J."
+        ],
+        "hi": [
+          "किया गया कार्य W = q ΔV = 4 × 11 = 44 J।"
+        ]
+      }
+    },
+    "physics-experimental-skills_Q273": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "From F_d = eta_visc·k_rv = 12×2 = 24 mN.",
+        "hi": "F_d = eta_visc·k_rv = 24 mN।"
+      },
+      "steps": {
+        "en": [
+          "From F_d = eta_visc·k_rv = 12×2 = 24 mN."
+        ],
+        "hi": [
+          "F_d = eta_visc·k_rv = 24 mN।"
+        ]
+      }
+    },
+    "physics-experimental-skills_Q274": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "From F_d = eta_visc·k_rv = 12×3 = 36 mN.",
+        "hi": "F_d = eta_visc·k_rv = 36 mN।"
+      },
+      "steps": {
+        "en": [
+          "From F_d = eta_visc·k_rv = 12×3 = 36 mN."
+        ],
+        "hi": [
+          "F_d = eta_visc·k_rv = 36 mN।"
+        ]
+      }
+    },
+    "physics-experimental-skills_Q275": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Power P = I²R = (5)² × 9 = 225 W.",
+        "hi": "शक्ति P = I²R = (5)² × 9 = 225 W।"
+      },
+      "steps": {
+        "en": [
+          "Power P = I²R = (5)² × 9 = 225 W."
+        ],
+        "hi": [
+          "शक्ति P = I²R = (5)² × 9 = 225 W।"
+        ]
+      }
+    },
+    "physics-experimental-skills_Q276": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Inverting gives k_rv = F_d/eta_visc = 30/15 = 2 m²/s.",
+        "hi": "व्युत्क्रम से k_rv = 2 m²/s।"
+      },
+      "steps": {
+        "en": [
+          "Inverting gives k_rv = F_d/eta_visc = 30/15 = 2 m²/s."
+        ],
+        "hi": [
+          "व्युत्क्रम से k_rv = 2 m²/s।"
+        ]
+      }
+    },
+    "physics-experimental-skills_Q277": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Inverting gives k_rv = F_d/eta_visc = 45/15 = 3 m²/s.",
+        "hi": "व्युत्क्रम से k_rv = 3 m²/s।"
+      },
+      "steps": {
+        "en": [
+          "Inverting gives k_rv = F_d/eta_visc = 45/15 = 3 m²/s."
+        ],
+        "hi": [
+          "व्युत्क्रम से k_rv = 3 m²/s।"
+        ]
+      }
+    },
+    "physics-experimental-skills_Q278": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Kinetic energy K = (1/2) m v² = 0.5 × 6 × (18)² = 972 J.",
+        "hi": "गतिज ऊर्जा K = (1/2) m v² = 0.5 × 6 × (18)² = 972 J।"
+      },
+      "steps": {
+        "en": [
+          "Kinetic energy K = (1/2) m v² = 0.5 × 6 × (18)² = 972 J."
+        ],
+        "hi": [
+          "गतिज ऊर्जा K = (1/2) m v² = 0.5 × 6 × (18)² = 972 J।"
+        ]
+      }
+    },
+    "physics-experimental-skills_Q279": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Since eta_visc ∝ 1/k_rv, eta_visc' = 40/2 = 20 mPa·s.",
+        "hi": "चूँकि eta_visc ∝ 1/k_rv, eta_visc' = 40/2 = 20 mPa·s।"
+      },
+      "steps": {
+        "en": [
+          "Since eta_visc ∝ 1/k_rv, eta_visc' = 40/2 = 20 mPa·s."
+        ],
+        "hi": [
+          "चूँकि eta_visc ∝ 1/k_rv, eta_visc' = 40/2 = 20 mPa·s।"
+        ]
+      }
+    },
+    "physics-experimental-skills_Q280": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Since eta_visc ∝ 1/k_rv, eta_visc' = 60/3 = 20 mPa·s.",
+        "hi": "चूँकि eta_visc ∝ 1/k_rv, eta_visc' = 60/3 = 20 mPa·s।"
+      },
+      "steps": {
+        "en": [
+          "Since eta_visc ∝ 1/k_rv, eta_visc' = 60/3 = 20 mPa·s."
+        ],
+        "hi": [
+          "चूँकि eta_visc ∝ 1/k_rv, eta_visc' = 60/3 = 20 mPa·s।"
+        ]
+      }
+    },
+    "physics-experimental-skills_Q281": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Resultant frequency f = 7 × 9 = 63 Hz.",
+        "hi": "परिणामी आवृत्ति f = 7 × 9 = 63 Hz।"
+      },
+      "steps": {
+        "en": [
+          "Resultant frequency f = 7 × 9 = 63 Hz."
+        ],
+        "hi": [
+          "परिणामी आवृत्ति f = 7 × 9 = 63 Hz।"
+        ]
+      }
+    },
+    "physics-experimental-skills_Q282": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Direct proportionality eta_visc ∝ F_d gives eta_visc' = 2×10 = 20 mPa·s.",
+        "hi": "समानुपातिता eta_visc ∝ F_d से eta_visc' = 2×10 = 20 mPa·s।"
+      },
+      "steps": {
+        "en": [
+          "Direct proportionality eta_visc ∝ F_d gives eta_visc' = 2×10 = 20 mPa·s."
+        ],
+        "hi": [
+          "समानुपातिता eta_visc ∝ F_d से eta_visc' = 2×10 = 20 mPa·s।"
+        ]
+      }
+    },
+    "physics-experimental-skills_Q283": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Direct proportionality eta_visc ∝ F_d gives eta_visc' = 3×15 = 45 mPa·s.",
+        "hi": "समानुपातिता eta_visc ∝ F_d से eta_visc' = 3×15 = 45 mPa·s।"
+      },
+      "steps": {
+        "en": [
+          "Direct proportionality eta_visc ∝ F_d gives eta_visc' = 3×15 = 45 mPa·s."
+        ],
+        "hi": [
+          "समानुपातिता eta_visc ∝ F_d से eta_visc' = 3×15 = 45 mPa·s।"
+        ]
+      }
+    },
+    "physics-experimental-skills_Q284": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Work done W = q ΔV = 8 × 11 = 88 J.",
+        "hi": "किया गया कार्य W = q ΔV = 8 × 11 = 88 J।"
+      },
+      "steps": {
+        "en": [
+          "Work done W = q ΔV = 8 × 11 = 88 J."
+        ],
+        "hi": [
+          "किया गया कार्य W = q ΔV = 8 × 11 = 88 J।"
+        ]
+      }
+    },
+    "physics-experimental-skills_Q285": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Δeta_visc = 1·(40-20)/2 = 10 mPa·s.",
+        "hi": "Δeta_visc = 10 mPa·s।"
+      },
+      "steps": {
+        "en": [
+          "Δeta_visc = 1·(40-20)/2 = 10 mPa·s."
+        ],
+        "hi": [
+          "Δeta_visc = 10 mPa·s।"
+        ]
+      }
+    },
+    "physics-experimental-skills_Q286": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Δeta_visc = 1·(60-30)/3 = 10 mPa·s.",
+        "hi": "Δeta_visc = 10 mPa·s।"
+      },
+      "steps": {
+        "en": [
+          "Δeta_visc = 1·(60-30)/3 = 10 mPa·s."
+        ],
+        "hi": [
+          "Δeta_visc = 10 mPa·s।"
+        ]
+      }
+    },
+    "physics-experimental-skills_Q287": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Power P = I²R = (9)² × 9 = 729 W.",
+        "hi": "शक्ति P = I²R = (9)² × 9 = 729 W।"
+      },
+      "steps": {
+        "en": [
+          "Power P = I²R = (9)² × 9 = 729 W."
+        ],
+        "hi": [
+          "शक्ति P = I²R = (9)² × 9 = 729 W।"
+        ]
+      }
+    },
+    "physics-experimental-skills_Q288": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Using t_tot = 1·N_osc·T = 1×10×2 = 20 s.",
+        "hi": "सूत्र t_tot = 1·N_osc·T से t_tot = 1×10×2 = 20 s।"
+      },
+      "steps": {
+        "en": [
+          "Using t_tot = 1·N_osc·T = 1×10×2 = 20 s."
+        ],
+        "hi": [
+          "सूत्र t_tot = 1·N_osc·T से t_tot = 1×10×2 = 20 s।"
+        ]
+      }
+    },
+    "physics-experimental-skills_Q289": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Using t_tot = 1·N_osc·T = 1×15×2 = 30 s.",
+        "hi": "सूत्र t_tot = 1·N_osc·T से t_tot = 1×15×2 = 30 s।"
+      },
+      "steps": {
+        "en": [
+          "Using t_tot = 1·N_osc·T = 1×15×2 = 30 s."
+        ],
+        "hi": [
+          "सूत्र t_tot = 1·N_osc·T से t_tot = 1×15×2 = 30 s।"
+        ]
+      }
+    },
+    "physics-experimental-skills_Q290": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Kinetic energy K = (1/2) m v² = 0.5 × 10 × (18)² = 1620 J.",
+        "hi": "गतिज ऊर्जा K = (1/2) m v² = 0.5 × 10 × (18)² = 1620 J।"
+      },
+      "steps": {
+        "en": [
+          "Kinetic energy K = (1/2) m v² = 0.5 × 10 × (18)² = 1620 J."
+        ],
+        "hi": [
+          "गतिज ऊर्जा K = (1/2) m v² = 0.5 × 10 × (18)² = 1620 J।"
+        ]
+      }
+    },
+    "physics-experimental-skills_Q291": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Rearranging gives N_osc = t_tot/(1·T) = 50/(1×2) = 25 .",
+        "hi": "पुनर्व्यवस्थित करने पर N_osc = t_tot/(1·T) = 50/(1×2) = 25 ।"
+      },
+      "steps": {
+        "en": [
+          "Rearranging gives N_osc = t_tot/(1·T) = 50/(1×2) = 25 ."
+        ],
+        "hi": [
+          "पुनर्व्यवस्थित करने पर N_osc = t_tot/(1·T) = 50/(1×2) = 25 ।"
+        ]
+      }
+    },
+    "physics-experimental-skills_Q292": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Rearranging gives N_osc = t_tot/(1·T) = 60/(1×2) = 30 .",
+        "hi": "पुनर्व्यवस्थित करने पर N_osc = t_tot/(1·T) = 60/(1×2) = 30 ।"
+      },
+      "steps": {
+        "en": [
+          "Rearranging gives N_osc = t_tot/(1·T) = 60/(1×2) = 30 ."
+        ],
+        "hi": [
+          "पुनर्व्यवस्थित करने पर N_osc = t_tot/(1·T) = 60/(1×2) = 30 ।"
+        ]
+      }
+    },
+    "physics-experimental-skills_Q293": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Resultant frequency f = 11 × 9 = 99 Hz.",
+        "hi": "परिणामी आवृत्ति f = 11 × 9 = 99 Hz।"
+      },
+      "steps": {
+        "en": [
+          "Resultant frequency f = 11 × 9 = 99 Hz."
+        ],
+        "hi": [
+          "परिणामी आवृत्ति f = 11 × 9 = 99 Hz।"
+        ]
+      }
+    },
+    "physics-experimental-skills_Q294": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Solving T = t_tot/(1·N_osc) = 45/(1×15) = 3 s.",
+        "hi": "हल करने पर T = t_tot/(1·N_osc) = 45/(1×15) = 3 s।"
+      },
+      "steps": {
+        "en": [
+          "Solving T = t_tot/(1·N_osc) = 45/(1×15) = 3 s."
+        ],
+        "hi": [
+          "हल करने पर T = t_tot/(1·N_osc) = 45/(1×15) = 3 s।"
+        ]
+      }
+    },
+    "physics-experimental-skills_Q295": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Solving T = t_tot/(1·N_osc) = 60/(1×20) = 3 s.",
+        "hi": "हल करने पर T = t_tot/(1·N_osc) = 60/(1×20) = 3 s।"
+      },
+      "steps": {
+        "en": [
+          "Solving T = t_tot/(1·N_osc) = 60/(1×20) = 3 s."
+        ],
+        "hi": [
+          "हल करने पर T = t_tot/(1·N_osc) = 60/(1×20) = 3 s।"
+        ]
+      }
+    },
+    "physics-experimental-skills_Q296": {
+      "correctOption": 2,
+      "explanation": {
+        "en": "Work done W = q ΔV = 12 × 11 = 132 J.",
+        "hi": "किया गया कार्य W = q ΔV = 12 × 11 = 132 J।"
+      },
+      "steps": {
+        "en": [
+          "Work done W = q ΔV = 12 × 11 = 132 J."
+        ],
+        "hi": [
+          "किया गया कार्य W = q ΔV = 12 × 11 = 132 J।"
+        ]
+      }
+    },
+    "physics-experimental-skills_Q297": {
+      "correctOption": 1,
+      "explanation": {
+        "en": "Δt_tot = 1·(32 - 30)·3 = 6 s.",
+        "hi": "Δt_tot = 1·(32 - 30)·3 = 6 s।"
+      },
+      "steps": {
+        "en": [
+          "Δt_tot = 1·(32 - 30)·3 = 6 s."
+        ],
+        "hi": [
+          "Δt_tot = 1·(32 - 30)·3 = 6 s।"
+        ]
+      }
+    },
+    "physics-experimental-skills_Q298": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Δt_tot = 1·(12 - 10)·4 = 8 s.",
+        "hi": "Δt_tot = 1·(12 - 10)·4 = 8 s।"
+      },
+      "steps": {
+        "en": [
+          "Δt_tot = 1·(12 - 10)·4 = 8 s."
+        ],
+        "hi": [
+          "Δt_tot = 1·(12 - 10)·4 = 8 s।"
+        ]
+      }
+    },
+    "physics-experimental-skills_Q299": {
+      "correctOption": 3,
+      "explanation": {
+        "en": "Power P = I²R = (13)² × 9 = 1521 W.",
+        "hi": "शक्ति P = I²R = (13)² × 9 = 1521 W।"
+      },
+      "steps": {
+        "en": [
+          "Power P = I²R = (13)² × 9 = 1521 W."
+        ],
+        "hi": [
+          "शक्ति P = I²R = (13)² × 9 = 1521 W।"
+        ]
+      }
+    },
+    "physics-experimental-skills_Q300": {
+      "correctOption": 0,
+      "explanation": {
+        "en": "Sum t_tot_total = 1·(20 + 21)·4 = 164 s.",
+        "hi": "कुल t_tot_total = 1·(20 + 21)·4 = 164 s।"
+      },
+      "steps": {
+        "en": [
+          "Sum t_tot_total = 1·(20 + 21)·4 = 164 s."
+        ],
+        "hi": [
+          "कुल t_tot_total = 1·(20 + 21)·4 = 164 s।"
+        ]
+      }
+    }
+  }
+};
+})(window);

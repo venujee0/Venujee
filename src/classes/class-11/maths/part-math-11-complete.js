@@ -7,10 +7,10 @@
   var CH = window.VENU_CHAPTERS_DATA || [];
   var DG = window.VENU_DG || {};
 
-  DG['math_venn_i2d'] = window.VENU_I2D_SVG('math_venn_2d');
-  DG['math_complex_i2d'] = window.VENU_I2D_SVG('math_complex_2d');
-  DG['math_conic_i2d'] = window.VENU_I2D_SVG('math_conic_2d');
-  DG['math_calc_i2d'] = window.VENU_I2D_SVG('math_calc_2d');
+  DG['math_venn_i2d'] = '<div class="i2d" data-i2d="math_venn_2d"></div>';
+  DG['math_complex_i2d'] = '<div class="i2d" data-i2d="math_complex_2d"></div>';
+  DG['math_conic_i2d'] = '<div class="i2d" data-i2d="math_conic_2d"></div>';
+  DG['math_calc_i2d'] = '<div class="i2d" data-i2d="math_calc_2d"></div>';
 
   function cleanTitle(str) {
     return String(str || '').replace(/^\d+(?:\.\d+)*\.?\s*/, '').replace(/\s*—\s*अवधारणा$/, '').trim();
@@ -198,6 +198,8 @@
       sHi: 'आपतित किरण व दर्पण का प्रतिच्छेद बिंदु (−6, −11/2) है। आपतित किरण पर बिंदु (5, 0) का दर्पण में प्रतिबिंब (−67/13, 88/13) है। इन दोनों से गुजरने वाली परावर्तित किरण: 29x − 2y + 163 = 0।'
     },
     'maths-conic-sections': {
+      has3D: true,
+      d3Key: 'conic3d',
       dg: 'math_conic_i2d',
       defEn: '<b>Conic Section:</b> Locus of point P with PS / PM = e (eccentricity): Circle (e = 0), Parabola (e = 1), Ellipse (0 < e < 1), Hyperbola (e > 1). <b>Standard Equations:</b> y² = 4ax; x²/a² + y²/b² = 1 (b² = a²(1−e²)); x²/a² − y²/b² = 1 (b² = a²(e²−1)).',
       defHi: '<b>शांकव परिच्छेद:</b> PS/PM = e: वृत्त (e=0), परवलय (e=1), दीर्घवृत्त (0<e<1), अतिपरवलय (e>1)। मानक समीकरण: y²=4ax, x²/a²+y²/b²=1, x²/a²−y²/b²=1।',
@@ -341,10 +343,11 @@
       return out;
     }
 
-    return Object.assign({}, sec, { h: sec.h, dg: sec.dg || info.dg || null, d3: sec.d3 || (use3D ? info.d3Key : null), cap: sec.cap || { en: tEn, hi: tHi }, cap3: sec.cap3 || (use3D ? (sec.cap || { en: tEn, hi: tHi }) : null), visualPlan: sec.visualPlan || null, photo: sec.photo || null, body: { en: buildBody(false), hi: buildBody(true) } });
+    return { h: sec.h, dg: info.dg || sec.dg || null, d3: use3D ? info.d3Key : null, cap: sec.cap || { en: tEn, hi: tHi }, cap3: use3D ? (sec.cap || { en: tEn, hi: tHi }) : null, body: { en: buildBody(false), hi: buildBody(true) } };
   }
 
   Object.keys(BANK).forEach(function (cid) {
+    if (cid === 'maths-sets' || cid === 'maths-trigonometric-functions') return;
     var ch = CH.filter(function (c) { return c.id === cid; })[0];
     if (ch && Array.isArray(ch.sections)) {
       ch.sections = ch.sections.map(function (s) { return upgradeSection(cid, s); });

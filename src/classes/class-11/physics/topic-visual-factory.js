@@ -201,7 +201,7 @@ function frame(S,kind,s,l,t,P){
 chapters.forEach(function(ch){
  if(targetIds.indexOf(ch.id)<0)return;
  ch.sections.forEach(function(s,i){
-  if(!s.h||/practice exercise/i.test(s.h.en||''))return;
+  if(!s.h||/practice exercise/i.test(s.h.en||'')||(s.body&&/data-part-complete/.test(s.body.en||'')))return;
   var kind=kindFor(ch.id,s.h.en);
   var id=String(s.id||('topic-'+i)).replace(/[^A-Za-z0-9_]/g,'_');
   var chapterKey=String(ch.id).replace(/[^A-Za-z0-9_]/g,'_');var dk='physics_topic2d_'+chapterKey+'_'+id,mk='physics_topic3d_'+chapterKey+'_'+id;

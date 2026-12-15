@@ -1,4 +1,4 @@
-// Deterministic motion helpers shared by the future GLB viewer and physics topics.
+// Deterministic motion helpers shared by the GLB viewer and physics topics.
 (function(root){
   'use strict';
   function finite(n,fallback){n=Number(n);return Number.isFinite(n)?n:(fallback||0);}
@@ -21,21 +21,43 @@
     }
     return samples[samples.length-1];
   }
+  var GEAR_PROFILE={
+    R:{min:-8,max:0,accelFactor:0.75},
+    N:{min:-8,max:35,accelFactor:0},
+    '1':{min:0,max:12,accelFactor:1.15},
+    '2':{min:0,max:24,accelFactor:0.9},
+    '3':{min:0,max:35,accelFactor:0.7},
+    F:{min:0,max:35,accelFactor:1.0}
+  };
   function stepDrive(d,dt){
     dt=clamp(finite(dt),0,0.05);
     var old=finite(d.speed),acc=0;
+    var gear=GEAR_PROFILE[d.gear]||GEAR_PROFILE.F;
+    var baseAccel=clamp(finite(d.throttleAccel,3.2),0.5,8.0);
     d.elapsed=finite(d.elapsed)+dt;
     if(d.brake){acc=old===0?0:-Math.sign(old)*7.5;}
-    else if(d.throttle){acc=d.gear==='R'?-2.4:3.2;}
+    else if(d.throttle&&gear.accelFactor>0){acc=d.gear==='R'?-baseAccel*gear.accelFactor:baseAccel*gear.accelFactor;}
     else if(Math.abs(old)>0.001){acc=-Math.sign(old)*0.22;}
-    d.speed=clamp(old+acc*dt,-8,35);
+    var nextSpeed=old+acc*dt;
+    if(!d.brake&&d.throttle&&gear.accelFactor>0){
+      if(d.gear==='R')nextSpeed=clamp(nextSpeed,gear.min,35);
+      else if(nextSpeed>gear.max&&old<=gear.max)nextSpeed=gear.max;
+    }
+    d.speed=clamp(nextSpeed,-8,35);
     if(d.brake&&old*d.speed<=0)d.speed=0;
     d.acceleration=dt>0?(d.speed-old)/dt:0;
     var step=(old+d.speed)*0.5*dt;
     d.displacement=finite(d.displacement)+step;
     d.distance=finite(d.distance)+Math.abs(step);
     d.sceneX=clamp(-5+d.displacement*0.42,-10,10);
+    if(Array.isArray(d.history)){
+      var last=d.history[d.history.length-1];
+      if(!last||(d.elapsed-last.t)>=0.08){
+        d.history.push({t:d.elapsed,x:d.displacement,v:d.speed,a:d.acceleration});
+        if(d.history.length>180)d.history.shift();
+      }
+    }
     return d;
   }
-  root.VENU_MOTION_KINEMATICS={wheelAngle:wheelAngle,wheelAngularSpeed:wheelAngularSpeed,gait:gait,poseAtTime:poseAtTime,stepDrive:stepDrive};
+  root.VENU_MOTION_KINEMATICS={wheelAngle:wheelAngle,wheelAngularSpeed:wheelAngularSpeed,gait:gait,poseAtTime:poseAtTime,stepDrive:stepDrive,GEAR_PROFILE:GEAR_PROFILE};
 })(window);

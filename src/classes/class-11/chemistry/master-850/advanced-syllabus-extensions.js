@@ -56,6 +56,20 @@ units.forEach(function(u,i){
   var hi='<p><b>अवधारणा:</b> '+t[3]+'</p><p><b>मुख्य संबंध:</b> '+t[4]+'</p><p><b>उदाहरण/अनुप्रयोग:</b> '+t[6]+'</p><p><b>चरणबद्ध विधि:</b> प्रजाति और परिस्थितियाँ पहचानें; नियम/अभिक्रिया लिखें; परमाणु और आवेश संतुलित करें; इकाइयों सहित मान रखें; मान्यताएँ और रासायनिक संभवता जाँचें।</p><p><b>स्तर:</b> JEE Advanced विस्तारित अध्ययन; Main/Board आवश्यकता के लिए वर्तमान सिलेबस जाँचें।</p>';
   return {topicId:u[0]+'-'+(j+1),h:B((i+10)+'.'+(j+1)+' '+t[0],(i+10)+'.'+(j+1)+' '+t[1]),body:B(en,hi),level:'JEE Advanced'};
  });
- CH.push({id:u[0],cls:11,subject:'chemistry',ord:i+10,title:B(u[1],u[2]),blurb:B('Advanced syllabus extension · '+sections.length+' focused lessons.','उन्नत पाठ्यक्रम विस्तार · '+sections.length+' केंद्रित पाठ।'),sections:sections,formulas:[],examples:[],rev:{en:['Write balanced equations and identify conditions.','Show units, assumptions and intermediate reasoning.','Separate syllabus requirements from enrichment.'],hi:['संतुलित समीकरण और परिस्थितियाँ लिखें।','इकाइयाँ, मान्यताएँ और मध्यवर्ती तर्क दिखाएँ।','अनिवार्य सिलेबस और अतिरिक्त अध्ययन अलग रखें.']}});
+ var META={
+  'chemistry-states-of-matter-advanced':{cls:11,ord:10,tag:B('Deleted in CBSE & JEE Main · Included in JEE Adv 2026–27 (LEGACY/OPTIONAL)','CBSE एवं JEE Main से हटाया गया · JEE Adv 2026–27 में शामिल (LEGACY/OPTIONAL)')},
+  'chemistry-solid-state-advanced':{cls:12,ord:12,tag:B('Deleted in CBSE & JEE Main · Included in JEE Adv 2026–27 (LEGACY/OPTIONAL)','CBSE एवं JEE Main से हटाया गया · JEE Adv 2026–27 में शामिल (LEGACY/OPTIONAL)')},
+  'chemistry-surface-chemistry-advanced':{cls:12,ord:13,tag:B('Deleted in CBSE & JEE Main Theory (Sols in Practicals) · Included in JEE Adv 2026–27 (LEGACY/OPTIONAL)','CBSE एवं JEE Main थ्योरी से हटाया गया (प्रायोगिक में केवल सॉल) · JEE Adv 2026–27 में शामिल (LEGACY/OPTIONAL)')},
+  'chemistry-hydrogen-advanced':{cls:11,ord:11,tag:B('Deleted in CBSE & JEE Main · Included in JEE Adv 2026–27 (LEGACY/OPTIONAL)','CBSE एवं JEE Main से हटाया गया · JEE Adv 2026–27 में शामिल (LEGACY/OPTIONAL)')},
+  'chemistry-s-block-advanced':{cls:11,ord:12,tag:B('Deleted in CBSE & JEE Main · Included in JEE Adv 2026–27 (LEGACY/OPTIONAL)','CBSE एवं JEE Main से हटाया गया · JEE Adv 2026–27 में शामिल (LEGACY/OPTIONAL)')},
+  'chemistry-p-block-advanced':{cls:12,ord:14,tag:B('Deleted in CBSE · Included in JEE Main (Unit 10) & JEE Adv 2026–27','CBSE से हटाया गया · JEE Main (इकाई 10) एवं JEE Adv 2026–27 में शामिल')},
+  'chemistry-metallurgy-advanced':{cls:12,ord:15,tag:B('Deleted in CBSE & JEE Main · Included in JEE Adv 2026–27 (LEGACY/OPTIONAL)','CBSE एवं JEE Main से हटाया गया · JEE Adv 2026–27 में शामिल (LEGACY/OPTIONAL)')},
+  'chemistry-qualitative-analysis-advanced':{cls:11,ord:13,tag:B('JEE Main Unit 20 Practical Chemistry & JEE Adv 2026–27','JEE Main इकाई 20 प्रायोगिक रसायन एवं JEE Adv 2026–27')},
+  'chemistry-environmental-advanced':{cls:11,ord:14,tag:B('Deleted in CBSE & JEE Main · Included in JEE Adv 2026–27 (LEGACY/OPTIONAL)','CBSE एवं JEE Main से हटाया गया · JEE Adv 2026–27 में शामिल (LEGACY/OPTIONAL)')},
+  'chemistry-polymers-advanced':{cls:12,ord:16,tag:B('Deleted in CBSE & JEE Main · Included in JEE Adv 2026–27 (LEGACY/OPTIONAL)','CBSE एवं JEE Main से हटाया गया · JEE Adv 2026–27 में शामिल (LEGACY/OPTIONAL)')},
+  'chemistry-everyday-life-advanced':{cls:12,ord:17,tag:B('Deleted in CBSE & JEE Main · Included in JEE Adv 2026–27 (LEGACY/OPTIONAL)','CBSE एवं JEE Main से हटाया गया · JEE Adv 2026–27 में शामिल (LEGACY/OPTIONAL)')}
+ };
+ var m=META[u[0]]||{cls:11,ord:i+10,tag:null};
+ CH.push({id:u[0],cls:m.cls,subject:'chemistry',ord:m.ord,syllabusTag:m.tag,title:B(u[1],u[2]),blurb:B('Advanced syllabus extension · '+sections.length+' focused lessons.','उन्नत पाठ्यक्रम विस्तार · '+sections.length+' केंद्रित पाठ।'),sections:sections,formulas:[],examples:[],rev:{en:['Write balanced equations and identify conditions.','Show units, assumptions and intermediate reasoning.','Separate syllabus requirements from enrichment.'],hi:['संतुलित समीकरण और परिस्थितियाँ लिखें।','इकाइयाँ, मान्यताएँ और मध्यवर्ती तर्क दिखाएँ।','अनिवार्य सिलेबस और अतिरिक्त अध्ययन अलग रखें.']}});
 });
 })(window);
